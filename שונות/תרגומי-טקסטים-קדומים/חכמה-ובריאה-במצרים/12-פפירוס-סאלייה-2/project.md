@@ -146,6 +146,74 @@ by chapter only (not in the Tanakh files).
 - `check_bible_quotes.py` reads any `` `…` (ספר ch:v) `` – a Ben Sira citation in that shape is mis-read as a Tanakh
   verse: cite non-canonical books by chapter in words.
 
+## NH 11,6–14,11 (Round 9 run 4, translator 2, 2026-11-16)
+
+### Scope
+All 35 lines of the Hymn to Hapy (the end of the roll), with the colophon and dedication. One small lacuna (11,8).
+Sallier's copy is very corrupt; the TLA's `⟨ ⟩` / `{ }` followed; the TLA's own "??" passages (11,8, 13,5, 13,7) kept
+with `?` / `*…*`.
+
+### Sources consulted
+`data NH` (`--wit`: pChester Beatty V, pAnastasi VII), `tr NH`, `lexmap` / `lex`; the earlier AH / KH choices.
+
+### Decisions
+- Ḥꜥpj `חַעְפִּי` (with the article `הַחַעְפִּי` for pꜣ Ḥꜥpj, 14,11); `יְאֹר` absent (no jtrw); `מבול` absent.
+- The opening `הלל לחַעְפִּי: שלום לפניך, חעפי` (dwꜣ `הלל` as KH 11,4; j:nḏ ḥr=k `שלום לפניך` as BD 63, PT486).
+- The colophon `בא הוא, בטוב, בנחת,` (§14.5.4) byte for byte; the dedication is shorter in the Egyptian
+  (`לכָּא של סופר בית־האוצר קָאגַבּוּ.`), so the Hebrew drops exactly "המשובח, המעולה, הטוב בהתנהגות".
+- Hymn words: swꜣḏ / wꜣḏ `הוריק` / `ירוק` (the refrain `ירוק, מסתתר!`); kꜣp `הסתתר` (jmn keeps `נסתר`); wbn
+  `זרח`; ḥꜥꜥw.t `ששון`, ršw.t `שמחה`, ḫntš `חדווה`; nhꜣm `הריע`; ḥsi̯ `זמר`; sšm.w "form" `צורה` / "guidance" `הנהגה`;
+  šmsw `בני־לוויה`; tpḥ.t `מערה`; ḏfꜣw `מחיה`; kꜣ.w `מזון`; sm.w `עשב`; wḏꜣ `אוצר`, šnw.t `אסם`; snṯr `קטורת` (HC);
+  sft `טבח`; wdn `הקריב`; ḫrp (verb) `הוליך`; sḫpr `המהווה` (here creation of plants; §14.5.4's `הקים` reads badly
+  with crops: a split for the finalization); šps `אציל`; Mḥw `ארץ־הצפון`; Sobek `סוֹבֶּךְ`, Neith `נֵית`, Thebes
+  `וָאסֶת`, the Dwꜣ.t `הַדּוּאַת`, Wꜣḏ-wr `הַיָּרֹק־הַגָּדוֹל`; grg "hunt" `צד` (≠ grg "lie" `כזב`, 13,10); nfr "fire"
+  `אש` (a homonym of nfr "good").
+- Gates met: sbꜣ.t "laughter" `שחוק` (the root צחק is sbṯ's); bn.t "harp" → `כינור` because `נבל` is caught by the
+  fool-word gate (`נָבָל`) – a gate false positive, see Proposals; tšꜣ "boundary" `גבול` (licensed after the tool fix
+  below).
+
+### Open decisions for the user
+- 14,2 bn.t: `כינור` (a lyre) stands for the harp only because of the gate; `נֵבֶל` would be the right word.
+- 14,7: present (`מקריבים לך`), the TLA purpose ("damit man …").
+
+### Progress log
+- Drafted 11,6–14,11 in one pass, `fill` + `verify`; `tr` read after the draft. Gate hits fixed (`האלים` vocalized,
+  `צחוק`, `נבל`, `גבול`); quotes fixed (Deut 11:11, Ps 65:10).
+- **Tool fix (minimal, reported):** the `גבול` licence lacked tšꜣ / tla169650, the same lemma as Amenemope's tꜣš
+  (`lexmap tla169650` = AM 1.19, 7.12 `גבולות`); added to `egypt_tools.py` line 658; `selftest` 54 / 0.
+- Passes: (a) fidelity – negations (12,7, 14,8–14,9 "nn … rḫ"), brackets; (b) consistency – the repeat 12,8–12,9 /
+  14,2–14,3 (`מריעים / לך בני־דורך וילדיך` – 14,3 lacks =k after ḏꜣm.w, and the Hebrew drops it), the colophon; (c)
+  Hebrew – the clean text read; `verify NH --strict` 0, quotes 0, `build NH`.
+
+### The text on its own terms
+- 11,6–11,8: the Inundation comes "out of the earth", hidden, dark by day; rain abroad is "the sky coming down".
+- 11,10–12,2: a low Nile means no cakes for the gods and theft among great and small: cult and society hang on the
+  flood.
+- 12,2–12,3: the rise is a "rising" (wbn, the sun's verb); joy is bodily – every vertebra laughs, every tooth bared.
+- 12,6: "one does not carpenter in stone": wood, ships and crafts depend on the flood.
+- 12,7–12,8: the god without servants, unseen, whose cave is "not found in writings" – the limit of the scribe's
+  knowledge.
+- 13,2: Sobek "bares his teeth" (the jbḥ pun with 12,3); the flood as vomit – an image not coarse to the Egyptian.
+- 14,2: "one does not eat lapis lazuli": grain before gold.
+- 14,10: the creator, "the Lord of All", is Hapi's son: the water is before everything.
+
+### Key parallels
+- 12,4: [equivalent] Ps 104:14 – grass for the cattle, bread from the earth (the Aten hymn's world).
+- 12,5: [equivalent] Ps 65:10 – the water that enriches the land.
+- 11,8: [divergence] Deut 11:10–11 – the land drinking rain against Egypt's river.
+- 13,3: [divergence] Ps 104:9 – God sets the waters a boundary; Hapi has none.
+- 11,6: [equivalent] Gen 2:6 – the water rising "from the earth".
+
+### Lines shared with other texts
+- 14,11 = AH 3,7–3,8 / KH 11,5 (the colophon, the shortened dedication).
+
+### Proposals for the shared renderings
+1. Ḥꜥpj in a hymn: `חַעְפִּי` / `הַחַעְפִּי`; swꜣḏ `הוריק`, wꜣḏ `ירוק`, kꜣp `הסתתר`, wbn `זרח`.
+2. The joy words: ḥꜥꜥw.t `ששון`, ršw.t `שמחה`, ḫntš `חדווה`, nhꜣm `הריע`.
+3. Gate: exempt `נבל` where the source has bn.t "harp" (the fool gate should license it by bn.t / its lemma id).
+4. Licences by lemma id: tšꜣ (tla169650) added to the `גבול` licence (done here).
+5. sḫpr: a split by object (`הקים` a person / building, `הִוָּה` plants and creatures) for the finalization.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
@@ -190,3 +258,17 @@ Generated by `../build_parallels_index.py` from the **הקבלה** bullets of th
 | 11,4 | ⟨dwꜣ⟩ nṯr ⟨n⟩ jt =⟨k⟩ mw,t ={f} =⟨k⟩ ḏḏ{.yw.pl} ⟨tw⟩ ḥr wꜣ,t n.t{t} ꜥnḫ.w.pl m =kı͗ nn ={j} ⟨rḏi̯.n⟩ =⟨j⟩ m-ḥr =k ⟨n⟩ ms.w.pl n(.w) ms.w.pl =⟨k⟩ | הלל את האל בעבור אביך ואמך, אשר שמו אותך על דרך החיים. הנה אֵלֶּה, אשר שמתי לפניך, לבני בניך. | `וְדֶרֶךְ חַיִּים תּוֹכְחוֹת מוּסָר` (משלי ו:כג) | equivalent | "דרך החיים" והמוסר; במשלי – התוכחה היא הדרך, כאן – ההורים ששמו את הבן על הדרך (בית הספר). |
 | 11,4 | ⟨dwꜣ⟩ nṯr ⟨n⟩ jt =⟨k⟩ mw,t ={f} =⟨k⟩ ḏḏ{.yw.pl} ⟨tw⟩ ḥr wꜣ,t n.t{t} ꜥnḫ.w.pl m =kı͗ nn ={j} ⟨rḏi̯.n⟩ =⟨j⟩ m-ḥr =k ⟨n⟩ ms.w.pl n(.w) ms.w.pl =⟨k⟩ | הלל את האל בעבור אביך ואמך, אשר שמו אותך על דרך החיים. הנה אֵלֶּה, אשר שמתי לפניך, לבני בניך. | `טוֹב יַנְחִיל בְּנֵי-בָנִים` (משלי יג:כב) | equivalent | המוסר כירושה "לבני בניך". |
 | 11,5 | jwi̯ =s pw nfr m-ḥtp jn ⟨kꜣ⟩ ⟨n(,j)⟩ ḥsi̯ jqr nfr b[j]ꜣ,t zẖꜣ,w-pr-ḥḏ Qꜣi̯-gꜣb.w n(,j) pr-ḥḏ n(,j) pr-ꜥꜣ […] | בא הוא, בטוב, בנחת, לכָּא של המשובח, המעולה, הטוב בהתנהגות, סופר בית־האוצר קָאגַבּוּ, של בית־האוצר של פַּרְעֹה […] | `וַיֹּאמֶר פַּרְעֹה אֶל יוֹסֵף` (בראשית מא:מא) | cognate | `פַּרְעֹה` הוא *pr-ꜥꜣ*, "הבית הגדול" (§4.2, מלה שאולה). |
+
+### Parallels index (NH)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 11,6 | dwꜣ.ww ={j} Ḥꜥpj j:nḏ [ḥr] =k Ḥꜥpj ⸢pri̯⸣ ⸢m⸣ tꜣ jyi̯.y{t} r sꜥnḫ{.pl} Km,t jmn ={j} | הלל לחַעְפִּי: שלום לפניך, חעפי, היוצא מן הארץ, הבא להחיות את כֵּמֶת! נסתר | `וְאֵד יַעֲלֶה מִן הָאָרֶץ וְהִשְׁקָה אֶת כָּל פְּנֵי הָאֲדָמָה` (בראשית ב:ו) | equivalent | המים העולים "מן הארץ" ומשקים; במצרים – הגאות עולה ממעמקי האדמה (ממערות יב), לא יורדת מן השמים. |
+| 11,8 | sꜥnḫ{.pl} jb.pl […] jb nb{.t} sswrj ḫꜣs,t bw tm wꜣ,wwt p,t hꜣi̯.yt mri̯ tʾ Gbw | להחיות את הגדיים […] כל צמא; המרווה את המדבר – לא רחוקים השמים היורדים?; האוהב את לחם גֶּבּ, | `לִמְטַר הַשָּׁמַיִם תִּשְׁתֶּה מָּיִם` (דברים יא:יא) | divergence | ארץ ישראל שותה מטר שמים, ומצרים משקה "ברגל" (יא:י); כאן חעפי הוא גם הגשם "היורד" על המדבר: הגשם של הארצות הזרות נחשב לנילוס שבשמים. |
+| 12,2 | mnmn,t (n.t) tꜣ (r-)ḏr =f jw wr.pl šrjw⟨.pl⟩ ḥr nmj wšb.tw r(m)ṯ.pl ḫft ḫsf =f jw qd ={f} ⟨sw⟩ H̱nm,w wbn =f ḫr tꜣ ⟨m⟩ ḥꜥꜥ(,wt) | מקנה הארץ כולה, כשהגדולים והקטנים גונבים; משיבים בני האדם (את הדין) כשהוא מייסר, אחרי שבנה אותו חְנוּם. זורח הוא – והרי הארץ בששון, | `וַיִּבֶן יְהוָה אֱלֹהִים אֶת הַצֵּלָע` (בראשית ב:כב) | equivalent | הפועל "בנה" ליצירת אדם (*qd*, §4.3); כאן חנום, האל הקדר, "בנה" את חעפי – או את האדם. |
+| 12,4 | ḏfꜣ,w qmꜣm nfr.pl nb{.t} nb šf,yt nḏm stp,w sḥtp pw jm =f sḫpr s{tj}m,w n mnmn,t rḏi̯.w | המחיה, היוצר כל טוב; אדון המורא, מתוק־המובחר – מרצה הוא אשר בו; המהווה עשב למקנה, הנותן | `מַצְמִיחַ חָצִיר לַבְּהֵמָה וְעֵשֶׂב לַעֲבֹדַת הָאָדָם לְהוֹצִיא לֶחֶם מִן הָאָרֶץ` (תהלים קד:יד) | equivalent | עשב למקנה ולחם לאדם; בתהלים – מעשה האל ומטר השמים, כאן – מעשה הגאות. מוטיב משותף (והמנון אטון, הקרוב לתהלים קד, קרוב גם לכאן). |
+| 12,5 | sfnd =tw n nṯr nb{.t} sntrj tp,{t}j pꜣ n,tj r-ḫt =f jṯi̯ m tꜣ 2{.n} mḥ wḏꜣ.pl s⟨wsḫ⟩ šnw,t.pl rḏi̯.w ꜣḫ,t ⟨n⟩ nmḥ.pl | שיטבחו לכל אל; הקטורת ושמן־הראשית – הוא אשר תחתיו, הלוכד בשתי הארצות; הממלא את האוצרות, המרחיב את האסמים, הנותן נכסים לדלים; | `פָּקַדְתָּ הָאָרֶץ וַתְּשֹׁקְקֶהָ רַבַּת תַּעְשְׁרֶנָּה` (תהלים סה:י) | equivalent | המים הממלאים את הארץ שפע; בתהלים – "פֶּלֶג אֱלֹהִים", כאן – האל המים עצמו. |
+| 12,8 | nn rḫ =tw bw n,tw =f nn gmi̯ tpḥ,t =⟨f⟩ ⟨m⟩ zẖꜣ,w ⟨mw⟩ ⟨nꜥ.y⟩ n,tj? tnw =f nn sšm,w.pl m jb =k nhꜣm | אין יודעים את המקום אשר הוא בו, אין מוצאים את מערתו בכתבים; מים זורמים, אשר אין מבחינים בו; אין הנהגה בלבך. מריעים | `כָּל הַנְּחָלִים הֹלְכִים אֶל הַיָּם … אֶל מְקוֹם שֶׁהַנְּחָלִים הֹלְכִים` (קהלת א:ז) | equivalent | מקום המים שאין יודעים; מוטיב משותף של חכמה ("מקור הנחלים" כסוד). |
+| 13,3 | sswrj wꜥ m jri̯.n ky nn wpi̯.t ḥnꜥ =f jri̯ ḥtp,w nn ⟨ky⟩? r-gs N,t ⟨tmm⟩ jri̯ n =f tšꜣ | המרווה את האחד במה שעשה האחר – אין מתדיינים עמו; העושה נחת – אין (אחר) לצד נֵית; אשר לא נעשה לו גבול. | `גְּבוּל-שַׂמְתָּ בַּל-יַעֲבֹרוּן` (תהלים קד:ט) | divergence | בתהלים שם האל גבול למים; כאן – אין גבול לחעפי. |
+| 13,8 | mꜣꜣ.n.tw z nb ẖr.j ḫꜥ,w.pl =f nn jr,j m-pḥ,w(j) jr,j nn ḥbs.y ḥbs.y nn sẖkr.tw | נראה כל איש נושא נשקו; אין חבר מאחורי חבר; אין לבוש מי שהיה לבוש, אין מקשטים | `כִּי בֵן מְנַבֵּל אָב … אֹיְבֵי אִישׁ אַנְשֵׁי בֵיתוֹ` (מיכה ז:ו) | equivalent | מוטיב משותף של "הארץ ההפוכה": אין איש סומך על חברו (ראו גם נפרתי). |
+| 14,5 | ḥꜣ~n~rʾ sšnj šrjw ꜣḫ,t nb(.t) ⟨m⟩? ṯs.pl tp,tj sjm,w nb m-ꜥ ẖrd.w.pl{.n} =k | הלוואי שושן קטן! כל דבר הוא התנובה המובחרת; כל עשב ביד ילדיך, | `כְּשׁוֹשַׁנָּה בֵּין הַחוֹחִים` (שיר השירים ב:ב) | cognate | `שׁוֹשָׁן` שאול מן המצרית *sšn* (§4.2). |
+| 14,6 | smḫ.n sw wnm.w bw-nfr ḫꜣ~n~⸢rʾ⸣ ⟨ḥr⟩ jwy,t pꜣ tꜣ hꜣi̯.yt ⟨ḥr⟩ ftft ḥwi̯ ⟨n⟩ =n Ḥꜥpj | שכחו אותו האוכלים; הטוב מפוזר ברובעים; הארץ הזאת יורדת בדילוג. זרום לנו, חעפי: | `הֶהָרִים רָקְדוּ כְאֵילִים גְּבָעוֹת כִּבְנֵי צֹאן` (תהלים קיד:ד) | equivalent | הארץ "מדלגת" בשמחה; מוטיב משותף של הטבע הרוקד. |
