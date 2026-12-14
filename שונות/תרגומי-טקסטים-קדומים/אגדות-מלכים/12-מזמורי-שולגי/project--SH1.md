@@ -99,7 +99,7 @@
    the proverbs (c3 A52) have *šukur* `רומח`. One of the two moves (proposal: the proverbs to `חנית`).
 4. **Sling bullets:** *im-dug* = `כדורי־הטיט` (36), because *a₂-sag₃* is `אבן־קלע` (canon EB) in the same passage;
    Lugalbanda (LC 257, 262) has *im-dug* `אבני־הקלע`.
-5. **Axe:** *dur₁₀* = `קרדום` (341); Lugalbanda has *dur₁₀(-gag)* `כשיל` – decide one (`כשיל` is a biblical axe word too, a
+5. **Axe – decided after SH2:** *dur₁₀* = `כשיל` (341 aligned); *tun₃* `קרדום`. Original note: Lugalbanda has *dur₁₀(-gag)* `כשיל` – decide one (`כשיל` is a biblical axe word too, a
    reasonable match; the *ḫa-zi-in* `גרזן` stays).
 6. **Assembly:** *unken* `כינוס` (223) beside *puḫrum* `אספה` (226, = Lugalbanda, Enmerkar), both in one passage.
 7. **Collisions kept from the canon:** *ra* and *sag₃* both `הכה` (canon *gu₃ ra* `הכה קול`; KL *sag₃* `הכה`); *tud*

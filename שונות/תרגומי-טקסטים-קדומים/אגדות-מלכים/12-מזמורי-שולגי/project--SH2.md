@@ -38,7 +38,7 @@
 - **ETCSL corrections (SHD):** 216/217 "kill" is *šu gi₄* "return the hand" = `גמול` / *gi₄*; 351 "fattened" is *gi₄-a* "returned"; 388 "raise your head" is *gu₂ us₂* "press the neck"; 234 "pure lapis" – *kug* is the noun "silver" (as 378).
 
 ## Open decisions
-- *tun₃* (SHD 224, 339) `קרדום` (canon) collides with *dur₁₀* `קרדום` (SH1, approved). Proposal: keep both, or *tun₃* `גרזן` – the coordinator's call.
+- **Decided (coordinator, after SH2):** *tun₃* `קרדום` (canon); *dur₁₀* and *dur₁₀-gag* `כשיל` – SHB 341 aligned. *uš₂* / *u₃-mun* `דם` and *ki-ur₃* / *šubtum* `מאורה` kept, split noted at the lines.
 - *ki-ur₃* and *šubtum* both `מאורה` (SHD); *uš₂* and *u₃-mun* both `דם` (SHD 156, 192, 195–196); *a₂-tuku* and *a₂-ĝal₂* both `בעל־זרוע` (SHC A135, A141).
 - Splits by sense (deliberate): *kar* `נמלט` / `רציף` (in the name כר־גשתינה, 376); *bal* `שפך` / `הפך` (225, 340); *gaz* `הרג` / `נשבר`; *bur₂* `פשר` (SHC A111) / `שחרר`; *ensi* `שואל` (SHC A103) vs *ensi₂* `מושל`; *zid* "right side" `ימין` (SHD 297) vs `נאמן` elsewhere; *us₂* `הצמיד` / `קשר` (mooring, SHD 377).
 - SHD 211 *ga-am₃-mi-aĝ₂* read with ORACC as *gaz* `אהרוג` (as 212, 214).
@@ -51,7 +51,7 @@
 - *si-im* / *a₂-la₂* `תוף־הסִּים` / `תוף־האָלָא` (SHD 366).
 
 ## Gate bugs
-- `הבדיל` "the tin" (SHC A13, *an-na*) trips the reserved `הבדיל` ("separated"); written `של בדיל`. A definite-article exemption for *an-na* would help.
+- `הבדיל` "the tin" (SHC A13) tripped the reserved `הבדיל` – **fixed** (now licensed by *nagga*); A13 restored to `לפגיון הַבְּדִיל`.
 - `שבו` "in which" trips the `שוב` gate (SHC A14, SHD 226, 342); written `שֶׁבּוֹ`.
-- `קטורת` is reserved even for an incense ingredient (SHC A102); written `מחתה`.
+- `קטורת` – **fixed** (licensed by *šim*); SHC A102 keeps `מחתה`, since *niĝ₂-na* is the censer itself.
 - The "fully vocalized" check fires on short lines made mostly of names (SHC A106, B93, C10; SHD 376); fixed by leaving a name unvocalized at a later occurrence.
