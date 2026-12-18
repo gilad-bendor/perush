@@ -48,7 +48,7 @@ In the apparatus, Sanskrit and Avestan words are written in Latin transliteratio
   §7 at every occurrence.
 
 ## 3. Names (binding; checked by script: where the source regex matches the folded line, the Hebrew must be in it)
-Rows marked **(RV 7)** or **(RV 2)** apply to the whole-book projects only – Book 7 (Round 7 run 1) and Book 2 (Round 8 run 3) – both kinds to both books. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
+Rows marked **(RV 7)**, **(RV 2)** or **(RV 3)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3) and Book 3 (Round 9 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
 s, ṛ = r, ϑ = th, ə = e, spaces around words). A name used as a common noun in another text (Agni = fire, Mitra =
 friend, Vṛtra = obstacle) is written here only for the texts where it is a name (§3.2 says how the common noun is
 rendered).
@@ -137,6 +137,16 @@ rendered).
 | Dabhīti (RV 2) | ` dabhit` | `דַּבְּהִיטִי` |  | Indra's protégé (2.13, 2.15) |
 | Sinīvālī (RV 2) | ` siniva` | `סִינִיוָאלִי` |  | the goddess of the new moon and of offspring (2.32) |
 | Rākā (RV 2) | ` rak(?:a\|am\|e)\b` | `רָאקָא` |  | the goddess of the full moon (2.32) |
+| Kuśika (RV 3) | ` kusik` | `קוּשִׁיקָה` |  | Viśvāmitra's clan (pl. *kuśikā́saḥ* "the Kuśikas" `בני קוּשִׁיקָה`, as the Gṛtsamadas; Round 9 run 1) |
+| Vipāś (RV 3) | ` vipa(?:t\|sam)\b` | `וִיפָּאשׁ` |  | the river of 3.33 (the Beas) |
+| Śutudrī (RV 3) | ` (?:s\|c?ch)utudri` | `שׁוּטוּדְרִי` |  | the river of 3.33 (the Sutlej) |
+| Devaśravas (RV 3) | ` devasrav` | `דֵּוַשְׁרַוַס` |  | one of the two Bhāratas who churned the fire (3.23) |
+| Devavāta (RV 3) | `(?<=devasrava) devavatah\b` | `דֵּוַוָאטָה` |  | the other (3.23.2b; not *devávant*, 7.18.22a) |
+| the Kīkaṭas (RV 3) | ` kikat` | `קִיקַטָה` |  | a people whose cows give no milk to the sacrifice (3.53.14) |
+| Pramaganda (RV 3) | ` pramagand` | `פְּרַמַגַנְדָה` |  | their chief (3.53.14) |
+| Sasarparī (RV 3) | ` sasarpar` | `סַסַרְפַּרִי` |  | the speech given by Jamadagni's line (3.53.15–16) |
+| Jamadagni (RV 3) | ` jamadagn` | `גַ'מַדַגְנִי` |  | the seer (3.53.15–16, 3.62.18) |
+| the Saudhanvanas (RV 3) | ` saudhanvan` | `בְּנֵי סוּדְהַנְוַן` |  | the Ṛbhus, "sons of Sudhanvan" (3.60) |
 
 ### 3.2 Common nouns that are names elsewhere
 - *agní* outside the RV (ŚB, AB, KU, MBh): `אֵשׁ` (the fire), and `אַגְנִי` only where the text speaks of the god.
@@ -345,6 +355,26 @@ Proposals; later translators follow the merged table):
 | *bráhmaṇas páti* | `בְּרַהְמַנַסְפַּתִי` | §3.1 (the name); *bŕ̥haspáti* `בְּרִהַסְפַּתִי` – the same god, two names, kept apart as the hymns keep them |
 | *apā́ṃ nápāt* | `נכד המים` | §3.1 (RV 7) |
 
+### 5.7 The Rigveda, Book 3 (Round 9 run 1; pre-set by the coordinator before the first line, from `vedic_tools.py freq RV3` and the book's repeated pādas)
+Book 3 is the hymnal of the Viśvāmitras (the Kuśikas): 29 hymns to Agni (3.1–29), 24 to Indra (3.30–53, with the
+dialogue of Viśvāmitra and the rivers, 3.33), the All-Gods' "one great lordship" (3.55), and the closing hymns with the
+Gāyatrī (3.62.10). **Books 7 and 2 bind every lemma they fixed** (§5.5, §5.6, §11.10–§11.28; `freq` and `lexmap` print
+them) – one Hebrew per lemma across the three books. Pre-set here (translator 1 may revise a row, with a reason, in its
+Proposals; later translators follow the merged table):
+| Source | Hebrew | Why / note |
+|---|---|---|
+| *mahád devā́nām asuratvám ékam* | `גדולה היא שררת הָאֵלִים האחת` | the refrain of 3.55 (22×, F12): *asuratvá* `שְׂרָרָה` ("lordship", the *ásura*'s quality; *ásura* keeps Book 7's transliteration `אַסוּרָה`); `אסורות` would read "forbidden" – never transliterate the abstract; Deut 6:4 only in the apparatus, as a shared motif ([divergence]: one lordship of many gods) |
+| *śunáṃ huvema maghávānam índram / asmín bháre nŕ̥tamaṃ vā́jasātau / śr̥ṇvántam ugrám ūtáye samátsu / ghnántaṃ vr̥trā́ṇi saṃjítaṃ dhánānām* | `למזל נקרא נא לבעל־השפע, אינדרה,` / `לגברי ביותר בפשיטה הזאת, בזכייה בפרס,` / `השומע, העז, לסיוע בהתגוששויות,` / `ההורג מחסומים, מנצח־ההון.` | the Viśvāmitra Indra refrain (12×: 3.30.22, 31.22, 32.17, 34.11, 35.11, 36.11, 38.10, 39.9, 43.8, 48.5, 49.5, 50.5; F13): *śuná* `מַזָּל` ("luck, success", Geldner *zum Glück*; `הצלחה` is √*sādh*'s `הביא להצלחה`; Book 2's *śū́na* "lack" `חוסר` is another word – check the accent), √*hū* `קרא` (Book 7), *bhára* `פשיטה` (Book 7), *nŕ̥tama* `הגברי ביותר` (Book 7), *vā́jasāti* `זכייה בפרס` (Book 7), *ūtí* `סיוע`, *samád* `התגוששות` (Book 7), *vr̥trá* pl. `מחסומים` (§5.5), *saṃjít* = *dhanajít* `מנצח־ההון` (Book 2) |
+| *íḷām agne purudáṃsaṃ saníṃ góḥ / śaśvattamáṃ hávamānāya sādha / syā́n naḥ sūnús tánayo vijā́vā / ágne sā́ te sumatír bhūtv asmé* | `רוויה, אַגְנִי, רבת־נפלאות, זכייה בפרות,` / `תמיד־ביותר, לקורא (לך), הבא להצלחה;` / `יהי לנו בן, תולדה, מגופנו;` / `אַגְנִי, יהי רצונך הטוב הזה עמנו.` | the Agni refrain (7×: 3.1.23, 5.11, 6.11, 7.11, 15.7, 22.5, 23.5; F14): *íḷā* `רְוָיָה` (Book 7 *íḍā*; the goddess Iḷā of the Āprī hymn 3.4.8 `אִילָה`), *purudáṃsa* `רב־הנפלאות` (Book 7), *saní* `זכייה` (Books 7, 2), *śaśvattamá* `תמיד־ביותר` (Book 2), √*sādh* `הביא להצלחה` (Books 7, 2), *tánaya* `תולדה`, *vijā́van* `מגופנו` ("bodily, own": Grassmann, MW, Geldner; translator 1, 2026-11-15), *sumatí* `רצון טוב` |
+| *asuratvá* | `שְׂרָרָה` | see F12 (also outside 3.55) |
+| *śuná* | `מַזָּל` | see F13 |
+| *íḷā*, *iḷā́yās padé* | `רְוָיָה`, `בְּעִקְּבוֹת הָרְוָיָה` | the "track of Refreshment" where the fire is set down (3.23.4, 3.29.3–4): the cow-goddess's footprint – say so in the note |
+| *yū́pa* | `עַמּוּד הַזֶּבַח` | 3.8 (§5.4); *vánaspáti* "lord of the wood" `אדון־היער` (Books 7 and 2; translator 1) |
+| *araṇí*, √*manth* | `עֲצֵי־הַשִּׁפְשׁוּף` (Book 7), `חָבַץ` (*mathitá* `שנחבץ`) | the fire drill: the lower and the upper stick, the mother and the father of Agni; √*manth* "churn" = Hebrew `חבץ` (churning milk), the coordinator's ruling of 2026-12-18 (the pre-set `חבט` "beat" was wrong; translator 3 found the dictionaries for "churn") |
+| *puroḍā́ś* | `עוּגַת־זֶבַח` | Book 7 (7.18.6a); 3.28, 3.52 |
+| *Viśvāmitra*, *Gāthin* | §3.1 | 3.33, 3.53 (*gāthin* is not in the text; the father's name only in the Anukramaṇī) |
+| *tát savitúr váreṇyam bhárgo devásya dhīmahi / dhíyo yó naḥ pracodáyāt* | (translator 7; read Jamison on 3.62.10 first) | the Gāyatrī (3.62.10): *dhīmahi* is √*dhā* (root aorist optative middle: "may we receive / set in us"), not √*dhī* "meditate" (the later reading – put it in the note); *váreṇya* `הראוי־לבחירה` (Book 2); *bhárgas* `זוהר` → check `lexmap`; √*cud* caus. `דרבן` (Book 7) |
+
 ## 6. (reserved for the LXX layer – not applicable: no Greek)
 
 ## 7. Reserved and gated words, and traps (checked by `vedic_tools.py verify`; `gates` prints the regexes)
@@ -391,6 +421,15 @@ where the fire-offering is near.
 | F9 | `brhad vadema vidathe suvirah` | `נדבר נא \(בקול\) רם במועצה רבי־גיבורים` | RV 2, the Gṛtsamada refrain closing 22 hymns ("May we speak loftily at the ritual distribution, rich in heroes"; Round 8 run 3) |
 | F10 | `somasya ta mada indras cakara` | `בהתבסמות הסומה את אלה עשה אינדרה` | RV 2.15.2–9d ("These things Indra did in the exhilaration of soma") |
 | F11 | `sa janasa indrah` | `הוא אנשים אינדרה` | RV 2.12.1–14d ("He, o peoples, is Indra"; written `הוא – אנשים! – אינדרה`) |
+| F12 | `mahad devanam asuratvam ekam` | `גדולה היא שררת האלים האחת` | RV 3.55.1–22d ("Great is the one lordship of the gods"; Round 9 run 1) |
+| F13 | `sunam huvema maghavanam indram` | `למזל נקרא נא לבעל־השפע אינדרה` | RV 3, the Indra refrain, pāda a (12×; F13–F13c together) |
+| F13b | `asmin bhare nrtamam vajasatau` | `לגברי ביותר בפשיטה הזאת בזכייה בפרס` | pāda b |
+| F13c | `srnvantam ugram utaye samatsu` | `השומע העז לסיוע בהתגוששויות` | pāda c |
+| F13d | `ghnantam vrtrani samjitam dhananam` | `ההורג מחסומים מנצח־ההון` | pāda d |
+| F14 | `ilam agne purudamsam sanim goh` | `רוויה אגני רבת־נפלאות זכייה בפרות` | RV 3, the Agni refrain, pāda a (7×) |
+| F14b | `sasvattamam havamanaya sadha` | `תמיד־ביותר לקורא \(לך\) הבא להצלחה` | pāda b |
+| F14c | `syan nah sunus tanayo vijava` | `יהי לנו בן תולדה מגופנו` | pāda c |
+| F14d | `agne sa te sumatir bhutv asme` | `אגני יהי רצונך הטוב הזה עמנו` | pāda d |
 
 
 ## 9. Repeated lines and the dossier
@@ -426,6 +465,9 @@ where the fire-offering is near.
 | RV2.1 16d | err | `נדבר נא גדולות במועצה, רבי־גיבורים.` |
 | RV2.12 1d | ok | `הוא – אנשים! – אינדרה.` |
 | RV2.28 5a | err | `התר ממני את החטא כמו חבל;` |
+| RV3.55 1d | ok | `גדולה היא שררת הָאֵלִים האחת.` |
+| RV3.55 2d | err | `גדולה היא אלוהות הָאֵלִים האחת.` |
+| RV3.30 22a | ok | `למזל נקרא נא לבעל־השפע, אינדרה,` |
 | AB7 15.2e | ok | `שוכבים כל חטאיו, הרוגים ביגיעה שבדרך.` |
 
 ## 11. Merged from the translators (numbered by part; the coordinator)
@@ -719,3 +761,67 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 **Kept:** *ucátha* / *ukthá* both `אמירה` (two nouns of √*vac* in one sense; the Avestan pair is *ukthá*'s only);
 *majmán* `עוצמה` beside *śávas* `עָצְמָה` (every free word of strength is another lemma's: *ójas* `חוסן`, *sáhas* `עוז`,
 *tavasyà* `עוצם`, *mahimán* `גדולה`, *máhas* `רוממות`, *vīryà* `גבורה`, *dyumná* `הדר`) – reasons in the batch report.
+
+### 11.29 RV 3.1–3.7 (Book 3, translator 1 = part 1; merged 2026-11-15)
+- F14 revised (b `תמיד־ביותר, לקורא (לך), הבא להצלחה`, c `יהי לנו בן, תולדה, מגופנו`; §5.7, §8); every copy follows.
+- *vánaspáti* `אדון־היער` (Books 2, 7); Tanūnapāt `נכד־גופו` (translated, as Apāṃ Napāt `נכד המים`); the Āprī lines
+  shared with 7.2 / 2.3 copied character for character; *íḍ* / *íḷā* `רוויה`, the goddess `אִילָה` (3.4.8b).
+- Names written by hand (no row): the Bhṛgus `בני בְּרִגוּ`, *viśvā́mitrāḥ* `בני וִישְׁוָמִיטְרָה`; *dhiṣáṇā* `דְּהִישַׁנָה`.
+- √*daśasy* `חנן` (3.7.10d: no "forgive"); *énas* `עוון`.
+- Splits left for the round's harmonization (kept by sense): *jániman* "birth" `לידה` / Book 7 "generations" `דורות`;
+  √*vañc* `התפתל` / Book 7 `סטה`; *yogyā́* `רתמה` / Book 7 `מפעל`; *ágra* "tip" `קצה` (adverb *ágre* `בתחילה`).
+
+### 11.30 RV 3.8–3.17 (Book 3, translator 2 = part 2; merged 2026-11-15)
+- 3.8 (the post): *sváru* `יתד־הזבח` (Book 7), √*añj* `קישט` (never `משח`), √*śri* `השעין` / `הִשָּׁעֵן`, *caṣā́la*
+  `טבעת־הראש`, *haṃsá* `אווז`; *yū́pa* is not in the hymn (`עמוד הזבח` in the title and notes only).
+- *mathitá* `שנחבט` (√*manth* `חבט`, §5.7; "stolen" in the note); *ásredhant* `בלי כשל`, *devayā́* `המתחנן לאלים`,
+  *vyùṣṭi* `בהפציע`, *śárman* pl. `מחסות`.
+- Tool: `שמחי`, `שבחי` exempted from the חַי gate (false hits). Left for the harmonization: *sunīthá* and *supráṇīti*
+  both `טוב־ההנהגה` (2.8.2a).
+
+### 11.31 RV 3.18–3.29 (Book 3, translator 3 = part 3; merged 2026-12-18)
+- √*manth* `חבץ` everywhere (3.9.5d, 3.23, 3.29; the coordinator's ruling: "churn", not `חבט` "beat"); *araṇí*
+  `עצי־השפשוף` (Book 7; KU2 4.8a `מקלות האש` left for the harmonization); Narāśaṃsa `קילוס־הגברים` (Books 7, 2);
+  *iḷā́yās padé* `בעקבות הָרְוָיָה`; *āsurá* (3.29.11a) `עובר האַסוּרָה`.
+- 3.27.13b *tirás* `דרך` (Book 7). Left for the harmonization: 3.22.1c *sápti* `רתום` against Books 7 / 2 `סוס־מרוץ`.
+- Tool: `build`'s closing verify and the corpus-wide search skip units whose git-ignored base is missing (TITUS
+  unreachable on a fresh VM); `selftest` still needs the ŚB base (its two ŚB test lines).
+
+### 11.32 RV 3.30–3.33 (Book 3, translator 4 = part 4; merged 2026-12-18)
+- F13 confirmed as pre-set (§8); *śuná* `מזל` (Grassmann "Gedeihen, Glück"), *śū́na* "lack" `חוסר` (3.33.13d; Zurich
+  files both under *śuná*); *subhága* `טוב־המזל` keeps its root (a second lemma on מזל, left for the harmonization).
+- *índrasya kárma súkr̥tā purū́ṇi* `מעשי אינדרה – עשויים היטב, רבים.` (3.30.13d, 3.32.8a; 3.34.6b follows); 3.30.20 is
+  the first copy of 3.50.4.
+- The Vṛtra name row fires on the plural common noun *vr̥trā́ṇi*: every F13d copy carries `[היתר שם: וְרִטְרָה …]`
+  (as Books 7 and 2 do for *vr̥trá* "obstacle").
+- 3.33: speakers in the headings; Viśvāmitra named only in notes and intro (the text says "son of Kuśika"). New: √*vr̥*
+  "cover" `חסם`, *manthín* `החבוץ`, *prasavá* `האצה`, √*śvañc* `התרכן`.
+
+### 11.33 RV 3.34–3.43 (Book 3, translator 5 = part 5; merged 2026-12-18)
+- F13 copied in 3.34, 35, 36, 38, 39, 43 (with the Vṛtra escape); first copies made here: 3.36.2d = 3.43.7a,
+  3.37.11a/d = 3.40.8a/9c, 3.40.4a = 3.42.5a.
+- √*vr̥* "hold back" `חסם` (3.34.3a keeps the pun on *vr̥trá*), "cover" `כסה`, *ápa* √*vr̥* `פתח`, √*vr̥* 2 `בחר`;
+  √*i* `הלך`, √*gam* `בא`; the Vala vocabulary of part 4 (*gotrá* `רפת`, *usríyā* `הוורודה`, Vala `וָלָה`).
+- Collisions avoided by grep: *makhá* `הקרבי`, *kukṣí* `לחיים` (Grassmann "belly"; `כרס` is AB 7's), *sákmya* `תכונה`,
+  *mūrá* `חפוזים`. Left for the harmonization: ví √*muc* `התיר`; *vástra* `בגד` / 2.14.3d `שמיכות`; *vándana* `הוקרה` /
+  7.21.5b `החנפנויות`; √*vyac* and pári √*vr̥* both `הקיף`.
+- Tool: the `חושך` gate licensed by the compound *tamo-* too; `לשבת` "to sit" exempted from the שבת gate.
+
+### 11.34 RV 3.44–3.53 (Book 3, translator 6 = part 6; merged 2026-12-18)
+- F13 copied (3.48.5, 3.49.5, 3.50.5); 3.50.4 = 3.30.20; 3.52.7d = 3.47.2b; 3.48.4b = 7.101.3b.
+- 3.53: names per §3.1 (RV 3); new names written by hand (Śāryāta, Naicāśākha, Palasti, Vibhvan; the trees *khadira*,
+  *spandana*, *śiṃśapā*, *śimbala*); the curse stanzas 21–24 have no √*śap* (no ארר): √*dviṣ* `שנא`, *padīṣṭa* `ייפול נא`.
+- *karambhá* `דייסת־שעורה`, *ákṣa* `ציר`, *vīḷú* `קשה`, *rā́sabha* `עַיִר`. 3.50.3a *supārá* `נוח לחצייה` carries a
+  `[היתר שער: נוח …]` (the נָח gate is kept strict: `נוח` is also "rest", the root of Noah's name).
+- Left for the harmonization: *kukṣí* `לחיים` (three places; Grassmann "belly"); *pakvá* `בשל` / `אפוי`; 3.44.2a
+  *arcayaḥ* `הבהקת` against √*r̥c* `זימר`.
+
+### 11.35 RV 3.54–3.62 (Book 3, translator 7 = part 7; merged 2026-12-18)
+- F12 confirmed as pre-set (22 copies). The Gāyatrī (3.62.10): `את ההיא – של סַוִיטָר – הראויה־לבחירה,` / `יִפְעַת
+  הָאֵל נשים נא (בתוכנו),` / `אשר את הגויותינו ידרבן.` – *dhīmahi* √*dhā* `שם` (the later "meditate" in the note);
+  *bhárgas* `יִפְעָה` (`זוהר`, `זיו`, `נגה` are *tejas* / *várcas*, *bhānú*, *pā́jas*'s).
+- 3.54.5a copies 10.129.6a; Mitra `מִיטְרָה` always vocalized, *mitrá* "ally" `רֵעַ`; 3.59.1a follows 7.36.2d.
+- 3rd-person imperatives without `נא`, optatives and precatives with `נא` (the part's practice; the corpus is uneven –
+  for the harmonization).
+- 3.55.2a *juhuranta* read with Grassmann / Geldner / Renou as √*hvr̥* `התעה` (Zurich: √*hr̥̄*). Left for the
+  harmonization: *védas* `ידע` / `רכוש`; *sajātyà*, *pratīcī́na*, *padá* `עקבות` / `מדרך`.

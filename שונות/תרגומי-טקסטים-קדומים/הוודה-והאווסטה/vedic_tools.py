@@ -81,11 +81,13 @@ P6 = "6-המהמר-והצפרדעים"
 P7 = "7-ריגוודה-ספר-ז"
 P8 = "8-קטהה-אופנישד"
 P9 = "9-ריגוודה-ספר-ב"
+P10 = "10-ריגוודה-ספר-ג"
 PROJECT_TITLES = {P1: "מזמורי הראשית של הריגוודה", P2: "אינדרה והנחש (ריגוודה א 32)", P3: "המבול ההודו־איראני",
                   P4: "העקדה: שונהשפה, הקרבן המחליף, נצ'יקטס", P5: "יאמה והמתים", P6: "המהמר והצפרדעים",
                   P7: "הריגוודה, ספר ז: ספר בית וסישטהה",
                   P8: "קטהה אופנישד: נצ'יקטס אצל המוות",
-                  P9: "הריגוודה, ספר ב: ספר בית גְּרִטְסַמַדָה"}
+                  P9: "הריגוודה, ספר ב: ספר בית גְּרִטְסַמַדָה",
+                  P10: "הריגוודה, ספר ג: ספר בית וִישְׁוָמִיטְרָה"}
 # a project whose clean translation also embeds a text that lives in another project (Round 7 run 1: RV 7.103, the
 # frogs, moved into the whole Book 7; project 6 keeps its title and embeds it)
 PROJECT_EMBEDS = {P6: ["RV10.34", "RV7.103"],
@@ -158,16 +160,29 @@ assert len(B2_ADDRESSEES) == 43
 for _h in range(1, 44):
     UNITS[f"RV2.{_h}"] = (P9, f"ריגוודה ב {_heb_num(_h)}: {B2_ADDRESSEES[_h - 1]}", "rv", (2, _h))
 B2_KEYS = [f"RV2.{_h}" for _h in range(1, 44)]
-BOOK_KEYS = {7: B7_KEYS, 2: B2_KEYS}
-# the whole-book projects: their name rows "(RV 7)" / "(RV 2)" and the stricter short licences apply to both
-RV_BOOK_PROJECTS = (P7, P9)
+# Rigveda Book 3 whole (Round 9 run 1): the addressees of VedaWeb's TEI (the Anukramaṇī), as fallback headings
+B3_ADDRESSEES = (
+    "אל אגני|אל אגני ואישוונרה|אל אגני ואישוונרה|שיר האפרי|אל אגני|אל אגני|אל אגני|אל עמוד הזבח|אל אגני|אל אגני|"
+    "אל אגני|אל אינדרה ואגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני או אל כל האלים|"
+    "אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני ואישוונרה|אל אגני|אל אגני|אל אגני|אל אינדרה|"
+    "אל אינדרה|אל אינדרה|וישוומיטרה והנהרות|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|"
+    "אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|"
+    "אל אינדרה|אל אינדרה|אל אינדרה|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל האשווינים|אל מיטרה|אל הרבהו ואינדרה|"
+    "אל השחר|לאלים שונים").split("|")
+assert len(B3_ADDRESSEES) == 62
+for _h in range(1, 63):
+    UNITS[f"RV3.{_h}"] = (P10, f"ריגוודה ג {_heb_num(_h)}: {B3_ADDRESSEES[_h - 1]}", "rv", (3, _h))
+B3_KEYS = [f"RV3.{_h}" for _h in range(1, 63)]
+BOOK_KEYS = {7: B7_KEYS, 2: B2_KEYS, 3: B3_KEYS}
+# the whole-book projects: their name rows "(RV 7)" / "(RV 2)" / "(RV 3)" and the stricter short licences apply to all
+RV_BOOK_PROJECTS = (P7, P9, P10)
 
 
 def expand_keys(ks):
     """'RV7' (or 'B7') = all of Book 7; 'RV7.1-17' = a range of its hymns; the same for Book 2 ('RV2', 'RV2.1-10')."""
     out = []
     for k in ks:
-        m = re.fullmatch(r"(?:RV|B)([27])(?:\.(\d+)-(\d+))?", k)
+        m = re.fullmatch(r"(?:RV|B)([237])(?:\.(\d+)-(\d+))?", k)
         if m:
             bk = int(m.group(1))
             a, b = (int(m.group(2)), int(m.group(3))) if m.group(2) else (1, len(BOOK_KEYS[bk]))
@@ -362,8 +377,11 @@ def _write_tsv(path, rows, head):
             fh.write("\t".join(r) + "\n")
 
 
-def cmd_convert():
+def cmd_convert(only=None):
+    """Every unit, or only the KEYs given (Round 9 run 1: `convert RV3` – a fresh VM need not have every TEI)."""
     for key, (proj, title, kind, spec) in UNITS.items():
+        if only and key not in only:
+            continue
         if kind == "rv":
             n = convert_rv(*spec)
         elif kind == "titus_sb":
@@ -559,7 +577,7 @@ RESERVED = [
     (W + alt("כפר", "כפרה", "כופר", "יכפר", "הכפורים", "כפורים") + E, r"(?:iva| na |nna ).*(?:gav| go| ga| dhen|vrs|vats|usr)|(?:gav| go| ga| dhen|vrs|vats|usr).*(?:iva| na )", "the root כפר never – except the simile כְּ־ + פַּר / פָּרָה 'like a bull / cow' where the source has iva / ná with a cattle word (write it vocalized)"),
     # --- only for the source's own counterpart (renderings §5.2) ---
     (W + alt("נחש", "הנחש", "נחשים", "הנחשים", "נחשי", "נחשה") + E, r" ahi| ahe| azh| azi| sarp| ahin", "נָחָשׁ only for áhi / Av. aži / sarpá"),
-    (W + alt("חושך", "חשך", "החושך", "החשך", "חשכה", "חשיכה", "בחושך", "בחשך", "מחושך") + E, r"tama|tamis|tamas|andha|temah|tqma|tqm", "חֹשֶׁךְ only for támas / andhá (Av. təmah)"),
+    (W + alt("חושך", "חשך", "החושך", "החשך", "חשכה", "חשיכה", "בחושך", "בחשך", "מחושך") + E, r"tama|tamis|tamas|(?<![a-z])tamo|andha|temah|tqma|tqm", "חֹשֶׁךְ only for támas / andhá (Av. təmah)"),
     (W + alt("רוח", "רוחות", "הרוח", "הרוחות", "רוחו", "ברוח", "רוחי", "לרוח") + E, r"vat|vay|vaat|vayu|mainii|mainy|manyu", "רוּחַ only for vā́ta / vāyú (Av. vāta) – the wind – and Av. mainiiu 'spirit'; ātmán = נֶפֶשׁ, prāṇá = נְשִׁימָה"),
     (W + alt("זרע", "הזרע", "זרעו", "זרעים", "זרעה", "זרעם", "לזרע", "מזרע") + E, r"ret|bij|taoxm|tauxm|taox|garbh|vap", "זֶרַע only for rétas / bī́ja / Av. taoxman (and √vap 'sow')"),
     (W + alt("קשת", "הקשת", "קשתו", "בקשת", "קשתי") + E, r"dhanu|dhanv|thanva|indradhan", "קֶשֶׁת only for dhánus (Gen 9:13 in the apparatus)"),
@@ -717,7 +735,7 @@ def _find_word(heb, hp):
 # whole words that contain a gated string but are another word (guidelines §5.2: exempt them, do not make translators
 # write around them); Round 7 run 1: the forms of בִּקֵּשׁ contain קשת
 EXEMPT_RX = r"[ובלמהכש]{0,3}(?:מ|נ|ת|י)?בי?קש(?:ת|תי|תם|תן|ות|תו|תה)"  # every form of בִּקֵּשׁ / בַּקָּשָׁה (קשת)
-EXEMPT_WORDS = {"לשאול", "לשאל", "מבקשת", "בקשת", "ביקשת", "מבקשות", "בקשתי", "ביקשתי", "בקשתם", "ביקשתם", "ובקשת", "ומבקשת"}
+EXEMPT_WORDS = {"לשבת", "ולשבת", "שמחי", "שבחי", "ושבחי", "לשאול", "לשאל", "מבקשת", "בקשת", "ביקשת", "מבקשות", "בקשתי", "ביקשתי", "בקשתם", "ביקשתם", "ובקשת", "ומבקשת"}
 
 
 def _whole_word(s, m):
@@ -747,7 +765,7 @@ def check_line(key, lab, heb, body, out, first_seen=None):
             out.append(f"RESERVED {key} {lab}: «{m.group(0).strip()}» – {why}\n    {heb}\n    src: {src}")
             bad += 1
     for rx, hv, hp, star, what in names():
-        if not re.search(rx, srcf) or ("(RV)" in what and UNITS[key][2] != "rv") or (("(RV 7)" in what or "(RV 2)" in what) and UNITS[key][0] not in RV_BOOK_PROJECTS) \
+        if not re.search(rx, srcf) or ("(RV)" in what and UNITS[key][2] != "rv") or (re.search(r"\(RV \d+\)", what) and UNITS[key][0] not in RV_BOOK_PROJECTS) \
                 or ("(AB)" in what and UNITS[key][2] != "titus_ab"):
             continue
         if not _heb_has(plain, hp):
@@ -868,11 +886,9 @@ def verify(keys, strict=False):
         bad += check_dossier()
     allh = all_hebrew()
     groups = {}
-    for k2 in UNITS:
-        for r in rows(k2):
-            nk = fold(r["text"])
-            if nk and len(nk.split()) >= 3:
-                groups.setdefault(nk, []).append((k2, r["label"]))
+    for k2, lab2, nk in _corpus():
+        if nk and len(nk.split()) >= 3:
+            groups.setdefault(nk, []).append((k2, lab2))
     nd = 0
     print("\nRepeated lines (identical folded source) with different Hebrew (justify in the apparatus or fix):")
     for nk, lst in groups.items():
@@ -891,7 +907,15 @@ def verify(keys, strict=False):
 
 # ---------------------------------------------------------------- data, tr, fill, dictionaries, lemma, lexmap, grep
 def _corpus():
-    return [(k2, r["label"], fold(r["text"])) for k2 in UNITS for r in rows(k2)]
+    """Every unit's folded lines. A unit whose git-ignored local base is missing (a fresh VM where TITUS is unreachable:
+    `sources_sync.py fetch` cannot restore its pages) is skipped with a note, so the other units' work goes on (Round 9 run 1)."""
+    out = []
+    for k2 in UNITS:
+        try:
+            out += [(k2, r["label"], fold(r["text"])) for r in rows(k2)]
+        except FileNotFoundError as e:
+            print(f"(note: {k2} skipped in the repeated-line search – its local base is missing: {e.filename})", file=sys.stderr)
+    return out
 
 
 def _similar(key, lab, nk, corpus, allh, thr=0.8):
@@ -1302,7 +1326,17 @@ def build(keys=None):
         text = GENERATED.format(src=f"translation--head.rtl.md and {src}") + head + "\n\n" + "\n\n---\n\n".join(parts) + "\n"
         open(os.path.join(pdir, "translation.rtl.md"), "w", encoding="utf-8").write(text)
         print(f"{proj}/translation.rtl.md: {len(ks)} text(s)")
-    return verify(present_keys())
+    return verify([k for k in present_keys() if _base_ok(k)])
+
+
+def _base_ok(k):
+    """False (with a note) for a unit whose git-ignored local base is missing (a fresh VM; Round 9 run 1)."""
+    try:
+        rows(k)
+        return True
+    except FileNotFoundError as e:
+        print(f"(note: {k} not verified – its local base is missing: {e.filename})", file=sys.stderr)
+        return False
 
 
 def main():
@@ -1310,10 +1344,10 @@ def main():
     if not a:
         sys.exit(__doc__)
     cmd, rest = a[0], [x for x in a[1:] if not x.startswith("--")]
-    if cmd in ("verify", "build"):
+    if cmd in ("verify", "build", "convert"):
         rest = expand_keys(rest)
     if cmd == "convert":
-        return cmd_convert()
+        return cmd_convert(rest)
     if cmd == "units":
         return cmd_units()
     if cmd == "data" and rest:
