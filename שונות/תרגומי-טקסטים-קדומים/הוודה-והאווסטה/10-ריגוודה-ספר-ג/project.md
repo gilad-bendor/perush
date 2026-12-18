@@ -783,5 +783,150 @@ After the fixes: `build RV3.30-33`; `verify RV3.1-33 --strict`: no problems (the
 - 3.30.16b *ní … jahí* `רסק` beside *jahí* `הרוג` (6c, 16d): "strike down" – kept, with the translator's √*han* question.
 - √*yā* is `בא` (3.33.3a, 9b, 10b) and `הלך` (3.33.2b, 6d, 12d) inside one hymn, as in the corpus; not changed here.
 
+## RV3.34–3.43 (part 5: Indra – the conquests, the soma invitations, the poet as craftsman; translator 5, Round 9 run 1)
+
+### Scope
+RV 3.34–3.43, 355 pādas, all to Indra: 3.34 (44; the list of what Indra "won"), 3.35 (44; yoking the bays, "drink with Agni's
+tongue"), 3.36 (44; the ancient and the new soma, rivers to the sea), 3.37 (34, gāyatrī; Śatakratu), 3.38 (40; the riddle
+hymn of the poet "like a carpenter", the bull Asura, Savitṛ), 3.39 (36; the thought born of the heart, the Fathers who
+fought for the cows, the Navagvas and Daśagvas), 3.40–3.42 (27 each, gāyatrī soma invitations; 3.42.9 the Kuśikas name
+themselves), 3.43 (32; "will you not make me a seer?"). Ten annotated files, ten intros, built (`build RV3.34-43`);
+`verify RV3.34-43 --strict`: no problems (one justified repeated-line difference, below); `check_bible_quotes.py` on all
+my files: 0 problems. F13 closes 3.34, 35, 36, 38, 39, 43 (identical to 3.30.22, with the `[היתר שם: וְרִטְרָה …]` escape).
+
+### Sources consulted
+The Zurich text and morphology (`data`); Grassmann (`gra`) and Monier-Williams (`mw`) for every hapax and hard word
+(*makhá*, *pūrvayā́van*, *śárdhanīti* / *várpaṇīti*, *uśádhak*, *abhiṣṭí*, *barháṇā*, *sahodā́*, *dhī́raṇa*, *abhíkratu*,
+*tapuṣpā́*, √*gras*, *śóṇa*, *sadŕ̥ś*, *dhānā́*, *brahmayúj*, *vītápr̥ṣṭha*, *súśruta*, *vŕ̥ṣaparvan*, *víhāyas*, *vŕ̥ṣadhūta*,
+*ámatra*, *virapśín*, *hastín*, *bharítra*, *hradá*, *kukṣí*, *somadhā́na*, *vā́rtrahatya*, *pr̥tanāṣā́hya*, *puruṣṭutá*,
+*carṣaṇīdhŕ̥t*, *pr̥tsutúr*, *dyumnín*, *sudhúra*, *manodhŕ̥t*, *praṇī́*, *mánovāta*, *svárocis*, *sákmya*, *vāyúkeśa*,
+*gopā́jihva*, √*sū* 2, *yamasū́*, *náma*, *vandhureṣṭhā́*, *namovŕ̥dh*, *sudhúr*, *sváṅga*, *súsammr̥ṣṭa*, *mūrá* 2); `freq
+RV3.34-43`, `lexmap` and `grep --all` for every recurring lemma; after drafting each hymn `tr` (Griffith, Grassmann,
+Geldner, Elizarenkova, Renou; quoted only from its output). **Jamison not consulted** (not on this VM; the files' headers
+say so). The parallels of the other corpora were taken from their annotated files (`grep`).
+
+### Decisions
+- **F13** copied from 3.30.22 character for character in all six hymns. In 3.38 Indra is named for the first time in the
+  refrain, so 10a vocalizes `אִינְדְּרָה` (the verifier's first-occurrence rule; the formula and repeated-line checks read
+  the unvocalized line and pass).
+- **Repeated lines copied:** 3.34.6b = 3.30.13d; 3.35.1b = 7.23.4c; 3.35.4d = 3.29.16d (8d copies its opening); 3.35.5b =
+  2.18.3d; 3.39.6c = 2.11.5a; 3.38.8b = 7.38.1b; 3.41.7a = 7.31.4a; 3.35.6c ≈ 10.14.5d (`שישבת` for `שישב`: Yama there,
+  Indra addressed here – the one justified difference). First copies for later parts: 3.36.2d (= 3.43.7a, copied),
+  3.37.11a, 11d (= 3.40.8a, 9c, copied), 3.40.4a (= 3.42.5a, copied).
+- **√*vr̥* 1 by sense, as reviewer 4 ruled:** "hold back" `חסם` (3.34.3a *índro vr̥trám avr̥ṇot* `אינדרה חסם את וְרִטְרָה` – the
+  pun on *vr̥trá* kept, Renou "a bloqué le (démon) Bloqueur"); "cover" `כסה` (3.38.8d *ápi … vavre* `כיסה`); *ápa* √*vr̥*
+  "open" `פתח` (3.43.7d); √*vr̥* 2 "choose" `בחר` (3.36.8d, 3.37.9c, 3.39.7a). √*i* `הלך` (*éhi* 3.35.6a `לֵךְ הנה`, vocalized
+  so the imperative reads), √*gam* `בא`, √*yā* `בוא`, √*mā* `מדד` (3.38.3c, 7b, 7d).
+- **New words (selection):** *makhá* `הקרבי` (`הלוחם` is *yudhmá*, 2.21.3b); *pūrbhíd* `מבקע־המבצרים`; *vidádvasu*
+  `מוצא־הטוב`; *śárdhanīti* / *várpaṇīti* `נוהג־בגדוד` / `נוהג־בתואר` (a pair); *abhiṣṭí* m. `בעל־החסות`; *pūrvayā́van*
+  `ההולך־ראשון`; *dhī́raṇa* `העולזים־בהגות`; *abhíkratu* `היהירים`; *vívāc* as agent `המתנצחים`; *tapuṣpā́* `שותי־החם`;
+  √*gras* `זלל` (horses; √*ad* `אכל` is the god's eating); *śóṇa* `אדמוני`; *dhānā́* `גרעינים`, *dhānā́vant*
+  `בעלת־הגרעינים`; *brahmayúj* `רתומי־הנוסח`; *bráhmavāhas* `מובל־הנוסחים`; *vītápr̥ṣṭha* `חלקי־הגב`; *súśruta*
+  `נשמע־היטב`; *vŕ̥ṣaparvan* `חזק־הפרקים`; *víhāyas* `כביר`; *vŕ̥ṣadhūta* `מנוער־הפרים`; *ámatra* 1 `סוחף` (`כלי` is
+  *ámatra* 2); *virapśín* `שופע־כוח`; *hradá* `אגם`; *bharítra* `זרוע`; *vā́rtrahatya* `של הריגת־וְרִטְרָה`;
+  *pr̥tanāṣā́hya* `גבירה־על־הקרבות`; *abhimātiṣā́hya* `גבירה־על־המתנכלים`; *puruṣṭutá* `זה־שרבים־משבחים־אותו`
+  (as *puruhūtá*); *carṣaṇīdhŕ̥t* `מחזיק־העמים`; *pr̥tsutúr* `המכריעות־בקרבות`; *dyumnín* `בעל־ההדר`; *táṣṭar* `מחשל`;
+  √*dhī* `הגה`; *sudhúra* / *sudhúr* `טוב־המוט`; *manodhŕ̥t* `מחזיקי־המחשבה`; *praṇī́* `הנהגה`; *mánovāta* `שזכתה בהן
+  המחשבה`; *svárocis* `בעל־האור־העצמי`; *sákmya* `תכונה` (`מהות` is the Kaṭha's *sattva*); *vāyúkeśa* `בעלי
+  שיער־הרוח` (`רוּחַ` licensed by *vāyú*); *gopā́jihva* `בעל לשון־הרועה`; √*sū* 2 `ילד` (7.20.5b); *yamá* "twin" `תאום`,
+  *yamasū́* `יולדת־התאומים` (`[היתר שם: יָמָה]`); *tamohán* `הורגי־החושך` (`[היתר שער: חושך]`: *támas* as *tamo-*);
+  *ninditár* `מגנה`; *yodhá* `נלחמים`; *mā́hināvant* `הנשגב`; *daṃsánāvant* `בעל־הנפלאות`; *padvánt* / *śaphávant*
+  `בעל־הרגליים` / `בעל־הפרסות`; *náma* `מרעה (?)`; *sómavr̥ddha* `שגדל־בסוֹמָה`; *tā́tr̥pi* `המשביע`; *tvā́dāta*
+  `ניתן־ממך`; √*hary* (Zurich √*hr̥* 2) `השתוקק`; *haripriya* `אוהב־הצהבהבים`; *barhiṣṭhā́* `העומד־על־מצע־העשב` (not
+  *bárhiṣṭha* `הרם ביותר`); *okyà* `מעון`; *dhanaṃjayá* = *dhanajít* `מנצח־ההון`; *dadhr̥ṣá* `נועז` (as *dhr̥ṣṇú*);
+  *vandhureṣṭhā́* `העומד־על־מושב־המרכבה`; *namovŕ̥dh* `מגדיל־הקידה`; *ghr̥táprayas* `שמעדני חמאה מזוקקת`; *sváṅga*
+  `יפה־האברים`; *vándana* `הוקרה`; *ā́tā* `מסגרת`; *súsammr̥ṣṭa* `מוברש היטב`; *mūrá* 2 `חפוז` (`נמהרים (?)` is 7.18.9c's).
+- **Plural soma** *sómāḥ* `מנות־הסוֹמָה` (Book 7 `מנות־הסומה`; the Soma name check needs `סוֹמָה` in the line).
+- **The bays' dual** `שני הצהבהבים` / `שני הסוסים` outside `( )`, as the book's dual convention (reviewer 2's open item).
+- **Vocalized for reading:** `שָׂם` / `שָׂמִים` (3.34.5b, 3.38.3a, 5d, 3.39.6d: "put", not "there" / "heaven"), `הָאֵלֶּה`
+  (3.34.8c, the deva trap), `לֵךְ`, `בּוֹא` (copied), `יַשְׁהוּ` (copied).
+
+### Open decisions for the user
+- 3.34.7c *vivásvataḥ sádane*: the name Vivasvant `וִיוַסְוַנְט` (Griffith) – Geldner and Renou read the common noun "of the
+  sacrificer"; kept as the name (the verifier's row fires), noted.
+- 3.36.8a *kukṣí* `לחיים` (as 2.11.11c, one Hebrew per lemma) though Grassmann gives "Bauch" and Geldner / Renou "Seiten"
+  / "flancs": the harmonization may prefer `כרס` – but `כרס` is AB 7's *udara*.
+- 3.36.2b *r̥bhú* as the name `רִבְּהוּ` (Geldner "(wie) R̥bhu") against Renou's adjective "habile".
+- 3.38 (the riddle hymn): the subjects of 4a, 5a, 5c ("the two grandsons of heaven") and 9a are disputed (Grassmann:
+  Mitra–Varuṇa and Agni; Renou: Indra and Varuṇa, Heaven and Earth); the lines keep the source's words, the notes give
+  the readings. 8a *nákir me* is elliptic (no verb) and stays so.
+- 3.38.9d *māyínaḥ* NOM.PL (Zurich, kept) against Renou's GEN.SG "of (Agni) the artificer".
+- 3.40.2b √*hary* "long for" `השתוקק`: Zurich files it under √*hr̥* 2, which `lexmap` folds with √*hr̥̄* "be angry"
+  `זעף` – a lemma-folding artefact, not a collision.
+
+### Progress log
+- Drafted hymn by hymn with a scratch generator (grammar from the Zurich tags; meaning glosses seeded from the corpus and
+  overridden lemma by lemma – 120 overrides; the Hebrew per word by hand); each hymn saved, `fill`-ed and `verify`-ed as
+  soon as drafted; `tr` read after each draft and the notes aligned (3.34: *māyínām* is a genitive – `(את תחבולות)
+  בעלי־התחבולות הפר`, not an object; *vívāc* the disputants; 3.35: *svā́hā* an exclamation; *sámbhr̥ta* qualifies the
+  sacrifice).
+- **Pass (a) fidelity:** a coverage script (every unbracketed word of each line is a פירוק rendering): 5 fixes (3.37.3b,
+  3.38.1a, 1b, 6d, 3.40.3a – a doubled `את (הזבח)` removed); moods re-read (injunctives *dhāḥ* 3.36.1a, 10c as requests,
+  with notes; subjunctives `תשתה`, `יובילו`, `יבוא`, `תעשה`; optatives with `נא`).
+- **Pass (b) consistency:** a script compared every lemma → Hebrew of the part with the rest of the corpus, and the new
+  Hebrew words were grepped in reverse (`--all`): four collisions fixed (*makhá* `הלוחם` → `הקרבי`; *kukṣí* `כרסים` →
+  `לחיים`; *sákmya* `מהות` → `תכונה`; *mūrá* `נמהרים` → `חפוזים`).
+- **Pass (c) Hebrew:** the generated `translation-RV3.34 … 43.rtl.md` read; four homographs vocalized (`שָׂם`, `שָׂמִים`).
+- §7.4 (the root חטא, `פשע`, `סליחה`, `וידוי`, `חרון`) and the reserved words grepped in lines, notes, footnotes and
+  intros: none (two notes' "never `משח`" and a footnote's "creation" wording removed).
+- `build RV3.34-43`; `verify RV3.34-43 --strict` and `verify RV3.1-43 --strict`: no problems; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- **Indra's winnings as a list** (3.34.8–10): five times *sasā́na* / *asanot* "he won" – light, waters, earth, heaven,
+  horses, sun, the cow, gold, plants, days, trees, the air: the cosmos as booty.
+- **The blocker blocked** (3.34.3a): Indra "blocked Vṛtra" (*vr̥trám avr̥ṇot*), the root of the demon's name turned on him.
+- **The poet harnesses the god's horses with his words** (3.35.2b, 4a "with the formulation I yoke for you the
+  formulation-yoked"); the god is asked not to be held by "the other sacrificers" (3.35.5) – the rivalry of patrons.
+- **Four ways to drink** (3.35.9–10): by Agni's tongue, by his own power, from the Adhvaryu's hand, from the Hotar's
+  offering – the fire as the god's mouth.
+- **The soma as old and new** (3.36.3cd): "as you drank the ancient somas, so drink today, newer!"; the god grows with each
+  pressing and the earth "did not encompass him" (4c).
+- **The poet as carpenter** (3.38.1a, 2b): the song is "forged" like a chariot, and the ancient poets "forged heaven"; they
+  "measured" the two world-halves and "set apart the two great ones that had clashed" (3c–d) – the making of the world
+  as craft and song.
+- **Seeing in the mind** (3.38.6c): "I saw there, having come in thought" – the poet's vision of the Gandharvas.
+- **The song is born** (3.39.1–3): from the heart, "fashioned with praise", awake at dawn, clothed in white; it is the
+  "Fathers' thought, born of old"; "the twin-bearer bore twins" as the word "flew and stood on the tip of the tongue".
+- **The Fathers who fought for the cows** (3.39.4–6): the ancestors (Navagvas, Daśagvas) with Indra free the cows and
+  the sun "dwelling in darkness"; "he chose light from darkness, discerning" (7a).
+- **The divine helpers as ferrymen** (3.39.8d *supārā́saḥ* `נוחים־לחצייה`).
+- **The songs lick the god like cows their calf** (3.41.5); "do not expose the praiser to blame!" (6c).
+- **The poet's ambition** (3.43.5): "will you not make me herdsman of the people, king, a seer who has drunk the
+  soma?" – soma as the drink of vision; the falcon who brought it (7b).
+
+### Key parallels
+- 3.39.5d – [equivalent] Gen 1:2 `וְחֹשֶׁךְ עַל פְּנֵי תְהוֹם`: the light hidden in darkness before it is set free; here the sun
+  already exists and Indra "finds" it.
+- 3.39.7a – [equivalent] Gen 1:4 `וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ`: choosing light out of darkness,
+  "discerning"; the god chooses, he does not make.
+- 3.38.3d – [divergence] Gen 1:7 `וַיַּבְדֵּל בֵּין הַמַּיִם …`, with Enūma eliš IV 137 (Marduk splits Tiamat "like a
+  drying-fish, in two") and the Sumerian prologue "when heaven had been separated from earth" (Gilgameš, Enkidu and
+  the Netherworld 8): the world's halves set apart – here by poets, of two "clashing" halves.
+- 3.36.4c – [equivalent] 1 Kgs 8:27 `הִנֵּה הַשָּׁמַיִם וּשְׁמֵי הַשָּׁמַיִם לֹא יְכַלְכְּלוּךָ`: the world too small for the
+  god (as 3.32.7d).
+- Every parallel is a shared motif of cultures that never met (said in each bullet).
+
+### Proposals for the shared renderings
+- **F13 unchanged**; the vocalized first-occurrence `אִינְדְּרָה` in 3.38.10a is a legitimate variant (checks read the
+  unvocalized line) – worth a sentence in §8.
+- **New recurring words** (Decisions above), above all: *táṣṭar* `מחשל` / √*takṣ* `חישל` for the poet's craft; *sudhúra*
+  / *sudhúr* `טוב־המוט`; *dhānā́* `גרעינים`; *gávāśir* `המעורב בחלב`, *yávāśir* `המעורב בשעורה` (confirmed); *sómāḥ*
+  `מנות־הסוֹמָה`; *vŕ̥ṣadhūta* `מנוער־הפרים` (3.36.2d = 3.43.7a); √*hary* `השתוקק`; *puruṣṭutá* `זה־שרבים־משבחים־אותו`.
+- **Names in the files only:** the Navagvas `הַנַּוַגְוָה`, the Daśagvas `הַדַּשַׁגְוָה` (10.14.6a, 2.34.12a), the
+  Gandharvas `הַגַּנְדְהַרְוָה` (10.10.4c).
+- **Splits for the harmonization:** ví √*muc* "unyoke" `התיר` (3.35.3c, 3.41.8a, 3.43.1c) beside √*muc* `שחרר` (as
+  reviewer 4 kept *vimúcya*); *vástra* `בגד` (3.39.2c) / 2.14.3d `שמיכות`; *vándana* `הוקרה` / 7.21.5b `החנפנויות ()`;
+  *hastín* "handed" `בעלי־הידיים` / KU `פיל`; √*vyac* `הקיף` (Book 7) beside pári √*vr̥* `הקיף` (reviewer 4) – one Hebrew
+  for two lemmas; *dákṣiṇa* "right" `ימין` beside *dákṣiṇā* `שכר־הכוהנים` (the pun of 3.39.6d).
+- **Tool:** the `חושך` gate's licence should take *tamo-* in compounds (*tamohán*, 3.39.3d; escaped with
+  `[היתר שער]`); the `שבת` gate correctly passes `שישבת` (word-initial ש) but blocked `לשבת` "to sit" (3.41.9c, rewritten
+  `לישיבה על`) – an exemption like the Egyptian corpus's would spare later translators.
+
+### Lessons for the guidelines
+- **A formula copied "character for character" meets the first-occurrence vocalization rule** where the refrain is the
+  hymn's first naming of the god (3.38): vocalize there; the checks compare unvocalized text.
+- **Reverse-grep every new Hebrew word across all corpora before the hand-off:** four of this part's new words were
+  another lemma's Hebrew (`הלוחם`, `כרס`, `מהות`, `נמהרים`), invisible to a lemma → Hebrew check.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)

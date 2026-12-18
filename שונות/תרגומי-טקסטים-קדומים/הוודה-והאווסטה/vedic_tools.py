@@ -577,7 +577,7 @@ RESERVED = [
     (W + alt("כפר", "כפרה", "כופר", "יכפר", "הכפורים", "כפורים") + E, r"(?:iva| na |nna ).*(?:gav| go| ga| dhen|vrs|vats|usr)|(?:gav| go| ga| dhen|vrs|vats|usr).*(?:iva| na )", "the root כפר never – except the simile כְּ־ + פַּר / פָּרָה 'like a bull / cow' where the source has iva / ná with a cattle word (write it vocalized)"),
     # --- only for the source's own counterpart (renderings §5.2) ---
     (W + alt("נחש", "הנחש", "נחשים", "הנחשים", "נחשי", "נחשה") + E, r" ahi| ahe| azh| azi| sarp| ahin", "נָחָשׁ only for áhi / Av. aži / sarpá"),
-    (W + alt("חושך", "חשך", "החושך", "החשך", "חשכה", "חשיכה", "בחושך", "בחשך", "מחושך") + E, r"tama|tamis|tamas|andha|temah|tqma|tqm", "חֹשֶׁךְ only for támas / andhá (Av. təmah)"),
+    (W + alt("חושך", "חשך", "החושך", "החשך", "חשכה", "חשיכה", "בחושך", "בחשך", "מחושך") + E, r"tama|tamis|tamas|(?<![a-z])tamo|andha|temah|tqma|tqm", "חֹשֶׁךְ only for támas / andhá (Av. təmah)"),
     (W + alt("רוח", "רוחות", "הרוח", "הרוחות", "רוחו", "ברוח", "רוחי", "לרוח") + E, r"vat|vay|vaat|vayu|mainii|mainy|manyu", "רוּחַ only for vā́ta / vāyú (Av. vāta) – the wind – and Av. mainiiu 'spirit'; ātmán = נֶפֶשׁ, prāṇá = נְשִׁימָה"),
     (W + alt("זרע", "הזרע", "זרעו", "זרעים", "זרעה", "זרעם", "לזרע", "מזרע") + E, r"ret|bij|taoxm|tauxm|taox|garbh|vap", "זֶרַע only for rétas / bī́ja / Av. taoxman (and √vap 'sow')"),
     (W + alt("קשת", "הקשת", "קשתו", "בקשת", "קשתי") + E, r"dhanu|dhanv|thanva|indradhan", "קֶשֶׁת only for dhánus (Gen 9:13 in the apparatus)"),
@@ -735,7 +735,7 @@ def _find_word(heb, hp):
 # whole words that contain a gated string but are another word (guidelines §5.2: exempt them, do not make translators
 # write around them); Round 7 run 1: the forms of בִּקֵּשׁ contain קשת
 EXEMPT_RX = r"[ובלמהכש]{0,3}(?:מ|נ|ת|י)?בי?קש(?:ת|תי|תם|תן|ות|תו|תה)"  # every form of בִּקֵּשׁ / בַּקָּשָׁה (קשת)
-EXEMPT_WORDS = {"שמחי", "שבחי", "ושבחי", "לשאול", "לשאל", "מבקשת", "בקשת", "ביקשת", "מבקשות", "בקשתי", "ביקשתי", "בקשתם", "ביקשתם", "ובקשת", "ומבקשת"}
+EXEMPT_WORDS = {"לשבת", "ולשבת", "שמחי", "שבחי", "ושבחי", "לשאול", "לשאל", "מבקשת", "בקשת", "ביקשת", "מבקשות", "בקשתי", "ביקשתי", "בקשתם", "ביקשתם", "ובקשת", "ומבקשת"}
 
 
 def _whole_word(s, m):

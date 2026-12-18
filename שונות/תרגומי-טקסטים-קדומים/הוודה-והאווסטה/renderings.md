@@ -796,3 +796,13 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   (as Books 7 and 2 do for *vr̥trá* "obstacle").
 - 3.33: speakers in the headings; Viśvāmitra named only in notes and intro (the text says "son of Kuśika"). New: √*vr̥*
   "cover" `חסם`, *manthín* `החבוץ`, *prasavá* `האצה`, √*śvañc* `התרכן`.
+
+### 11.33 RV 3.34–3.43 (Book 3, translator 5 = part 5; merged 2026-12-18)
+- F13 copied in 3.34, 35, 36, 38, 39, 43 (with the Vṛtra escape); first copies made here: 3.36.2d = 3.43.7a,
+  3.37.11a/d = 3.40.8a/9c, 3.40.4a = 3.42.5a.
+- √*vr̥* "hold back" `חסם` (3.34.3a keeps the pun on *vr̥trá*), "cover" `כסה`, *ápa* √*vr̥* `פתח`, √*vr̥* 2 `בחר`;
+  √*i* `הלך`, √*gam* `בא`; the Vala vocabulary of part 4 (*gotrá* `רפת`, *usríyā* `הוורודה`, Vala `וָלָה`).
+- Collisions avoided by grep: *makhá* `הקרבי`, *kukṣí* `לחיים` (Grassmann "belly"; `כרס` is AB 7's), *sákmya* `תכונה`,
+  *mūrá* `חפוזים`. Left for the harmonization: ví √*muc* `התיר`; *vástra* `בגד` / 2.14.3d `שמיכות`; *vándana* `הוקרה` /
+  7.21.5b `החנפנויות`; √*vyac* and pári √*vr̥* both `הקיף`.
+- Tool: the `חושך` gate licensed by the compound *tamo-* too; `לשבת` "to sit" exempted from the שבת gate.
