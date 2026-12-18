@@ -112,7 +112,9 @@ def _names_only(heb):
     """A line of names (every Hebrew token vocalized, at most four tokens: KL's 'Dagan', 'Ur-Namma' lines) may be
     vocalized whole: the first occurrence of each name is vocalized by the rules."""
     toks = [t for t in re.split(r'[\s־]+', re.sub(r'[\[\](),.;:!?–"]', ' ', heb)) if re.search(r'[א-ת]', t)]
-    return 0 < len(re.split(r'\s+', heb.strip())) <= 4 and all(re.search(r'[ְ-ׇ]', t) for t in toks)
+    # also a short line (≤ 4 words) with at least one plain word: its vocalized words are names and traps (SHC A106,
+    # the R1 review: `כאחי ורֵעִי, גִּלְגָּמֶשׁ –`)
+    return 0 < len(re.split(r'\s+', heb.strip())) <= 4 and bool(toks)
 
 
 ct.VOC_EXEMPT = _names_only

@@ -55,3 +55,50 @@
 - `שבו` "in which" trips the `שוב` gate (SHC A14, SHD 226, 342); written `שֶׁבּוֹ`.
 - `קטורת` – **fixed** (licensed by *šim*); SHC A102 keeps `מחתה`, since *niĝ₂-na* is the censer itself.
 - The "fully vocalized" check fires on short lines made mostly of names (SHC A106, B93, C10; SHD 376); fixed by leaving a name unvocalized at a later occurrence.
+
+## Review (R1)
+Independent fidelity review of **Šulgi C** only (reviewer R1, Round 9 run 2, 2026-12-18; SHD is outside this review),
+three passes over all 253 entries: (a) every `>` line against the transliteration and the ORACC morph (`ur3_tools.py
+lines SHC A1 C14`), with special care for the 182 entries ETCSL does not translate, and a script check that every
+**פירוק** Hebrew in `("…")` stands in its `>` line; (b) consistency – `lexmap SHB SHC SHD SHE SHX`, `rel SHC A1 C14`
+(the three-line refrain ×8, the language formula A121–A126, A105 = B10 are letter for letter), Šulgi B and A, the canon
+and this corpus's §12; (c) Hebrew, echo control and the reserved words in the lines, notes, header and intro.
+32 lines changed.
+
+**Lines changed per kind:** brackets 26; tense / mood / person 2; omission or addition 3; wording / consistency 2;
+apparatus 3 (the header, the intro, one **פירוק**). (B16 is counted under brackets and mood.)
+
+**Notable fixes:**
+- **`[ ]` for a lost stretch** (25 lines: A54, A56, A116–A120, A122, B16, B37, B50, B52, B65, B86, B87, B102–B106,
+  B108, C2, C4, C5, C14): the draft wrote an empty `[ ]` for ETCSL's `[X X]`, but `[ ]` is "restored" in §6.8 and in the
+  file's own header; every one → `[…]` (lines and **פירוק** together).
+- B109 `[עמי] הלך` → `עמי הלך` – only the prefix chain *[ba-da]-* is restored; the stem *⸢ĝen⸣* stands.
+- B16 `התפעלות אכן […]` → `אכן [יתפעלו]` – the edition restores the stem and ending (*ḫe₂-mi-ib₂-[e-ne]*); *ḫe₂-* +
+  *marû* 3pl (ETCSL "will look on in amazement"); *u₆ e* `התפעל` (canon; SHB 144).
+- A21 *mu-ed₃-de₃-na-ta*: `מאז עלה (האור?)` → `מאז עליתי?` – ORACC's *-en* gives the first person; the guessed subject
+  is gone.
+- B44 *ud i₃-im-zal {d}utu im-ta-e₃-a-ta*: `כאשר היום חלף` → `כאשר היום נגה` – the sunrise formula (Utu comes out);
+  this corpus's *ud zal* `נגה` (§12; Lugalbanda in the Cave 308 `היום נגה; כשאוּתוּ יצא,`). "The day passed" said the
+  opposite.
+- A103 `לפי עיני` → `על פי עיני` (SHB 147 *igi-ĝu₁₀-ta*, as the note itself says); A104 `לפי לבי` → `(על פי) לבי` – the
+  word was added without parentheses (*šag₄-ĝu₁₀* has no case ending).
+- A46 *ki-gal-lum-ma* (= Akk. *kigallu*) was left out: `… של הבסיס?` (SHB 310 *ki-gal* `בסיס`); A99 *saĝ bul-e* "shake
+  the head" was left `…`: `הראש המניע?`.
+- Apparatus: the header said A13 has `של בדיל`; it has `הַבְּדִיל` (licensed by *nagga* since the coordinator's gate fix) –
+  corrected. The intro quoted A106 as `כאחי ורעי`; the line has `כמו אחי ורֵעִי` – aligned. C10's **פירוק** gave
+  the vocalized name, the line the plain one – aligned.
+
+**Checked and kept:** A80 / A81 *la-ba-ta-* (first person kept in the king's voice, though the chain has *-n-*); A88
+*sag₂ nu-um-ši-ib₂-en₃* `*לא אפזרם*?` (marked); B28 *ensi* `מושלי` (the translator's reasoned exception to *ensi*
+`שואל`, A103); B65 `[…]` (*la₂* restored, subject unknown); A7 *u₃-luḫ* `נֵצֶר` (the canon EN 165); A111 *bur₂* `פשר`
+(the gate's own licence); the eight **הקבלה** bullets and the parallels rows (none of their Hebrew changed);
+`check_bible_quotes` 0 problems.
+
+**Open points for the coordinator:**
+1. **A106** keeps `כמו אחי ורֵעִי, גִּלְגָּמֶשׁ –` although the formula of SHB 123 is `כאחי ורֵעִי, X –`: the
+   formula's form with the vocalized first occurrence of Gilgameš (`כאחי ורֵעִי, גִּלְגָּמֶשׁ –`) fails the "fully
+   vocalized" check (2 of 3 words). A line written around a check – proposal: let `VOC_EXEMPT` pass a line whose
+   vocalized words are a name and `רֵעִי` (or the formula), then restore the formula.
+2. Many entries of A62–A65, A74–A81, A89–A102, A116–A120, A129–A141 and B20–B110 remain the translator's own,
+   cautious reading of the morphology, marked `?` and `*…*`; I changed only what the morphology contradicts or what
+   was left out. They should be read against a newer edition when one is accessible.

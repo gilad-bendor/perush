@@ -163,3 +163,37 @@ Names: Šulgi `שׁוּלְגִּי`; Nanibgal `נַנִּיבְּגַל`; Nisab
   ש־בור): written around at first; the gate was fixed by the coordinator and the natural forms restored.
 - `שבו` "in it" (35, 46, 350) trips the `שוב` gate as before (the known homograph); written `שֶׁבּוֹ` (passes).
 - None forced a paraphrase of meaning.
+
+## Review (R1)
+Independent fidelity review (reviewer R1, Round 9 run 2, 2026-12-18), three passes over all 385 entries: (a) every
+`>` line against the transliteration and the ORACC morph (`ur3_tools.py lines SHB 1 385`), and a script check that
+every **פירוק** Hebrew in `("…")` stands in its `>` line; (b) consistency – `lexmap SHB SHC SHD SHE SHX`, `rel SHB 1 385`
+(every match ≥ 0.85: the refrain, 40 = SA 79, 73 = 283, 129 / 331, 384 = LA 108, 385 = SA 102 are letter for letter),
+Šulgi A and the canon's renderings; (c) Hebrew, echo control and the reserved words in the lines, notes, header and intro.
+The draft is careful; 6 lines changed.
+
+**Lines changed per kind:** brackets 2 (205, 254); tense / mood / person / voice 3 (172, 179, 188); omission or
+addition 1 (301); wording / consistency 0 (179, found by `rel`, is counted under voice); apparatus only 0 (the
+bullets of every changed line were updated with it).
+
+**Notable fixes:**
+- 205, 254: `[אני]` → `אני` – only the copula ending *-me-en* is restored (`⸢ĝal₂⸣-[la-me-en]`, `šum₂-⸢mu⸣-[me-en]`):
+  an ending restored inside a word takes no bracket (§6.8; 252–253, whose stems are restored, keep theirs).
+- 172 *gi-di … nu-um-me*: `לא אעשה` → `אינני עושה` – a description of the king's practice in *marû*, present like the
+  rest of the music passage (the header's own rule; ETCSL "I do not make").
+- 188 *šu nu-bar-re* (*marû*): `לא שילחה` → `אינה משלחת` – the line is not a past negation; ETCSL reads "before she
+  released", and `טרם` is avoided (Gen 2:5 is ETCSL's classic false echo).
+- 179 *saĝ im-gi₄-a*: `כאשר הראש הושב` → `כאשר הראש שב` – intransitive (*im-*), as the identical line in the Sumerian
+  Gilgameš poems (HB 10 `בגבול החיים – ראש שב;`).
+- 301: `לכל מהלך־רגליו` → `(לכל) מהלך־רגליו` – "all" is ETCSL's "wherever", not a word of the line.
+
+**Checked and kept:** the split renderings the translator recorded (*gaz*, *gid₂*, *la₂*, *tar*, *zi*; *ḫur-saĝ*
+`רכס` sg. 379 / `הררים` 345 – the canon's §5.10 rule); 212 `[הפונה אליו]` (the nominal half *gu₃* of the compound is
+restored, the stem *de₂* damaged: bracketed whole, defensible); 99 *na-* + *marû* `אַל`; the 37 **הקבלה** bullets
+(tags and verses; `check_bible_quotes` 0 problems); the notes' reserved words occur only as bookkeeping ("`יושר`, not
+`צדק`"), never as idiom.
+
+**Open points for the coordinator:**
+1. 87, 105, 240 and 345–347 stay almost wholly `…` (ETCSL too gives "1 line unclear"): accepted.
+2. 212 – whether a compound verb whose nominal part alone is restored should be bracketed whole (here) or not at all;
+   one rule for the corpus would settle it.

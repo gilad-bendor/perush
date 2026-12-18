@@ -979,6 +979,14 @@ apply to every key, as §14.4 says (they had been given to the hymns only; KL, R
 `מֶשְׁחֶה` licensed past the `משחה` gate); `כפר־בר` "like a wild bull" no longer trips the `כפר` gate (UN's `כמו פר־בר`
 may stay); `מָגֵן` "shield" no longer trips the `גן` gate (Magan `מָגָן` keeps it).
 
+**Review R1 (SHB, SHC; 2026-12-18).** SHB 6 lines (brackets on a restored *-me-en*, *marû* tense, an added word),
+SHC 32 (25 empty `[ ]` → `[…]`, person / mood, omissions, the sunrise formula `נגה` as §12); details in
+`project--SH1.md`, `project--SH2.md`. Coordinator's decisions: (1) SHC A106 takes SHB 123's formula `כאחי ורֵעִי, X –`
+(`גִּלְגָּמֶשׁ`); the vocalized-line exemption of `ur3_tools.py` now covers any line of ≤ 4 words; (2) a compound verb
+(*N + V*) whose nominal half alone is restored: bracket only the Hebrew word(s) that render the restored half (the
+partial-restoration rule applied word by word); (3) the SHC lines that ETCSL leaves untranslated stay cautious readings,
+to be re-read against a newer edition (the report).
+
 ## Changelog
 - 2026-11-07: §12.6.1–§12.6.5 merged after each part (LC1, LC2, LZ1, LZ2, ES); *alan* reversed to `פֶּסֶל` (§12.6.3).
 - 2026-11-07: §12 the Uruk cycle (projects 5–7: LC, LZ, ES) – names, grammar, formulas, reserved and gated words, the plan of the parts; fixed by the Round 6 run 3 coordinator before the first part.
