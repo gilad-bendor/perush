@@ -815,3 +815,13 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   `[היתר שער: נוח …]` (the נָח gate is kept strict: `נוח` is also "rest", the root of Noah's name).
 - Left for the harmonization: *kukṣí* `לחיים` (three places; Grassmann "belly"); *pakvá* `בשל` / `אפוי`; 3.44.2a
   *arcayaḥ* `הבהקת` against √*r̥c* `זימר`.
+
+### 11.35 RV 3.54–3.62 (Book 3, translator 7 = part 7; merged 2026-12-18)
+- F12 confirmed as pre-set (22 copies). The Gāyatrī (3.62.10): `את ההיא – של סַוִיטָר – הראויה־לבחירה,` / `יִפְעַת
+  הָאֵל נשים נא (בתוכנו),` / `אשר את הגויותינו ידרבן.` – *dhīmahi* √*dhā* `שם` (the later "meditate" in the note);
+  *bhárgas* `יִפְעָה` (`זוהר`, `זיו`, `נגה` are *tejas* / *várcas*, *bhānú*, *pā́jas*'s).
+- 3.54.5a copies 10.129.6a; Mitra `מִיטְרָה` always vocalized, *mitrá* "ally" `רֵעַ`; 3.59.1a follows 7.36.2d.
+- 3rd-person imperatives without `נא`, optatives and precatives with `נא` (the part's practice; the corpus is uneven –
+  for the harmonization).
+- 3.55.2a *juhuranta* read with Grassmann / Geldner / Renou as √*hvr̥* `התעה` (Zurich: √*hr̥̄*). Left for the
+  harmonization: *védas* `ידע` / `רכוש`; *sajātyà*, *pratīcī́na*, *padá* `עקבות` / `מדרך`.

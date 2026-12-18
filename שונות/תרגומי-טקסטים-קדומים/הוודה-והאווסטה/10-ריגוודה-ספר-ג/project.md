@@ -1195,5 +1195,138 @@ After the fixes: `build RV3.44-53`; `verify RV3.1-53 --strict`: no problems (the
 - The open decisions of translator 6 (3.44.2a, 3.45.2c, 3.47.5b, 3.50.3a, 3.51.12a, 3.53.5d, 16c, 22ab) stand: each
   reading was checked against `tr` and the dictionaries and is defensible.
 
+## RV3.54–3.62 (part 7: the All-Gods and the one lordship, the Aśvins, Mitra, the Ṛbhus, Dawn, the Gāyatrī; translator 7, Round 9 run 1)
+
+### Scope
+RV 3.54–3.62, 413 pādas: the All-Gods 3.54 (88; the poet's question 5a = RV 10.129.6a; "the One" 8c), **3.55** (88; the refrain
+F12 in all 22 stanzas), 3.56 (32; the hymn of threes), 3.57 (24; the thought as a milk-cow); the Aśvins 3.58 (36); **Mitra
+3.59** (32; the only hymn to Mitra alone; tristubh 1–5, gāyatrī 6–9); the Ṛbhus 3.60 (28; `בְּנֵי סוּדְהַנְוַן`); Dawn 3.61 (28);
+**3.62** (57; pairs of stanzas to Indra–Varuṇa, Bṛhaspati, Pūṣan, Savitṛ, Soma, Mitra–Varuṇa; **the Gāyatrī 10**; Jamadagni
+18). Nine annotated files, nine intros, built (`build RV3.54-62`); `verify RV3.54-62 --strict`: no problems (two justified
+repeated-line differences, below); `verify RV3 --strict`: no problems; `check_bible_quotes.py` on all my files: 0.
+
+### Sources consulted
+The Zurich text and morphology (`data`); Grassmann (`gra`) and Monier-Williams (`mw`) for the hapaxes and hard words
+(*kārín*, *r̥dūdára*, *ákava*, *hitámitra*, *ākṣít*, *anūrúdh*, *ápravīta*, *palitá*, *yamyà*, *tryávi*, *sadhrīcīná*,
+*padajñā́*, *tripājasyá*, *vedyā́*, *bandhútā*, *prátijūtivarpas*, *devatvá*, *sukr̥tyā́*, *sahásraṇītha*, *hóman*,
+*svásara*, *bhárgas* …); `freq RV3.54-62`, `lexmap` and `grep --all` for every recurring lemma; after drafting each hymn
+`tr` (Griffith, Grassmann, Geldner, Elizarenkova, Renou; quoted only from its output). **Jamison not consulted** (not
+reachable on this VM; the files' headers say so). The session operator hook was not run by this agent (it runs git, which
+the coordinator's brief forbids; the coordinator's session had set the context).
+
+### Decisions
+- **F12 kept as pre-set, all 22 copies identical:** `גדולה היא שררת הָאֵלִים האחת.` (3.55.1–22d). *asuratvá* `שְׂרָרָה`
+  (the abstract of *ásura*; never transliterated: `אסורות` would read "forbidden"); *ásura* keeps `אַסוּרָה` (3.56.8b
+  `גיבורי האַסוּרָה`). `היא` is the copula of the nominal sentence. Deut 6:4 only in the apparatus (3.55.1d, 3.54.8c),
+  [divergence], said in words: one lordship shared by many gods, not one god.
+- **The Gāyatrī (3.62.10):** `את ההיא – של סַוִיטָר – הראויה־לבחירה,` / `יִפְעַת הָאֵל נשים נא (בתוכנו),` / `אשר את
+  הגויותינו ידרבן.` – *dhīmahi* = √*dhā* root aorist optative middle 1 pl (Zurich): `נשים נא (בתוכנו)` (√*dhā* `שם`, one
+  Hebrew per lemma; the middle "take to oneself, receive": Geldner "empfingen", Grassmann "erlangten", Griffith "attain");
+  the later reading "meditate" (√*dhī*) is in the note, the intro and a footnote, with the plain statement that the line
+  asks no more than to receive the radiance and to have thoughts impelled. *váreṇya* `הראוי־לבחירה` (Book 2; feminine here
+  for `יִפְעָה`); *bhárgas* **`יִפְעָה`** (new: Grassmann "Glanz", MW "radiance, lustre"; `זוהר` is *tejas* / *várcas*,
+  `זיו` *bhānú*, `נגה` *pā́jas*, `הדר` *dyumná*); *prá* √*cud* caus. `ידרבן` (Book 7 `דרבן`; Zurich: subjunctive); *yáḥ*
+  (masc.) = Savitṛ, not the radiance (said in the note).
+- **3.54.5a** copied from RV 10.129.6a character for character (`מי יודע בוודאות? מי יכריז כאן:`); 5b on its own words
+  (`אֶל הָאֵלִים איזה שביל הולך יחד?`), no Gen 1 wording; the parallel given is Job 38:19 ("which is the way"), not Gen 1.
+- **3.54.8c "the One":** `על הרוטט, על היציב – על הכל – אדון האחד,` (√*pat* 2 `היה אדון`, Book 7's `בהיותו אדון`; *éka*
+  `אחד`); the note says the hymn does not name the One.
+- **Mitra 3.59:** `מִיטְרָה` vocalized at every occurrence; 1a follows 7.36.2d (`… מִיטְרָה מיישר, כשהוא נאמר`): *yātayati*
+  (caus. of √*yat*) `מיישר`, *yātayájjana* `מיישר־האנשים`; the common noun *mitrá* "ally, friend" `רֵעַ` (renderings §3.2)
+  in 3.58.4d `כמו רֵעִים` and the compound *hitámitra* 3.55.21b `שקבע רֵעִים` (the Mitra regex does not fire on either).
+  3.59.4cd copied from 3.1.21cd.
+- **Repeated lines:** 3.54.11b = 3.56.5d in folded form, but 3.56.5d has the feminine plural *pátyamānāḥ* (the water
+  women of 5c): `בהיותן אדונות` against `בהיותו אדון` – justified in the apparatus. 3.59.4d copies 3.1.21d (with `נהיה נא`;
+  RV 10.14.6d's shorter Hebrew is an older difference). Also copied: 3.55.19a = RV 10.10.5b, 3.56.3d = RV 7.101.6a, 3.62.8c =
+  3.52.3c, 3.62.18c = RV 7.66.19c.
+- **Mood:** 3rd-person imperatives without `נא` (`ישמע`, `יובילו`), optative and precative with `נא` (`נדבר נא`, `אשיג נא`,
+  `אַל יזניח נא` 3.54.21c precative); prohibitive *mā́* + injunctive `אַל` (3.55.2ab).
+- **Causatives:** middle causatives of √*mad* / √*ran* as reflexive causatives (`מבסמים (את עצמם)` 3.54.2d, 12c;
+  `מעליזים (את עצמם)` 3.57.2c); `הוֹשֵׁב`, `הַשְׁקֵה` (3.57.5d), `מיניקות` (3.55.12b *dhāpáyete*), `מגדיל` (3.62.15a),
+  `מיישר` (3.59.1a); *patáyanti* (3.55.3a) is causative in form, intransitive in sense (`עפים`, noted).
+- **New words (selection):** *kārín* `בעלי־הרינה` (3.54.14b; `זמר`, `מרנן`, `צהלה` taken); *śaśayá* `שופע`; *ápravīta*
+  `שלא עוברו`; *dvimātár* / *trimātár* `בן־שתי־האמהות` / `בן־שלוש־האמהות`; *abandhaná* `שאינו קשור`; *ráṇya* `שמח`,
+  *raṇyavā́c* `שמחי־הדיבור` (with *suráṇa*; `משמח` is *mandrá*'s); *palitá* `האפור`; *yamyà* `תאומים`; *tryávi*
+  `בן־שנה־וחצי`; *sadhrīcīná* `מתכנס`; *vedyā́* `תכסיסים` (Grassmann "listige Anschläge"); *tripājasyá*
+  `בעל־שלוש־הבטנים`, *tryudhán* `בעל־שלושה־עטינים`, *tryanīká* `בעל־שלוש־הפנים`; √*vic* `המבדיל` (KU 2.2a; `הבחין` is
+  √*cit*'s); *dyotaní* `ההברקה`; *suvŕ̥t* `קלת־הגלגול`; *ávarti* `עוני`; *ádrijūta* `מורצת־באבנים`; *devatvá* `האֵלוּת`
+  (vocalized; `אלוהות` is gated, renderings §10); *sukr̥tyā́* `עשיית־הטוב`; *hóman* `נסיכה` (`נסך` is *hótrā*'s);
+  *bandhútā* `קרבה` (with *bándhu*); *syū́man* `תפר`; *śúcivrata* `צחי־התקנה`; *ánāmin* `שאינו מתכופף`.
+- **Escapes:** `[היתר שם: יָמִי]` 3.54.3d (*yā́mi* "I beg"); `[היתר שם: בְּהָארַטִי]` 3.55.4c (*bhárati* "bears");
+  `[היתר שם: בְּהַגָה]` 3.60.1d (*bhāgá* "share").
+
+### Open decisions for the user
+- 3.54.9d *vyùta* `הנפרדת` (Zurich √*u*; Geldner "abgesondert"); the stanza 9 is hard (the "kinship from the great father").
+- 3.55.1b *akṣára* `הבלתי־כלה` – the later "syllable, the Word" (Geldner, Renou) only in the note.
+- 3.55.2a *juhuranta*: Zurich √*hr̥̄* "be angry" (`זעף`), Grassmann / Geldner / Renou √*hvr̥* "go astray": `יתעו` (a split
+  under one Zurich lemma; RV 7 has `תתעה` there too).
+- 3.60.1b *védas* "knowledge" (Geldner) `בידע` against the corpus's `רכוש` for the same Zurich lemma *védas* 2.
+- 3.62.5c *cake*: Zurich 1st person `אני חושק`, Geldner 3rd ("Er liebt"). 3.62.17c *drā́ghiṣṭhābhiḥ* `בארוכות־ביותר (?)`.
+- 3.56.8a *dūṇáśa* `שקשה להשמידם` (Book 7) against Geldner "schwer erreichbar".
+
+### Progress log
+- Drafted hymn by hymn with the part-5/6 scratch generator (copied to `t7/`; a compact viewer of each pāda's Zurich forms
+  with the corpus's Hebrew per lemma); each hymn saved, `fill`-ed and `verify`-ed as soon as drafted; `tr` read after
+  forming my reading of each hymn.
+- **Pass (a) fidelity:** the coverage script (line words ↔ פירוק renderings): 10 fixes – words added outside `( )` (3.58.2b
+  `(אל)`, 3.62.1c `(הוא)`, 3.54.17b `ש(אתם)`), a doubled relative (3.60.2abc `ביכולות שבהן`, not `שביכולות, שבהן`), tokens
+  aligned (3.56.2b, 3.58.1c, 3.60.7c, 3.61.2c, 3.62.16ab); every *ná*, mood and tense re-read.
+- **Pass (b) consistency:** a fresh `lexmap` and the part-6 reverse script over my labels: *uttamá* back to `הגבוה ביותר`,
+  *úpara* `תחתונות` (3.56); *kārín* moved off `הצוהלים` (= *āṅgūṣá* `צהלה`, 3.58.5b); the always-vocalized `אֵל` / `אֵלִים` /
+  `אֵלֶּה` / `אֶל` / `אַל` set in ≈ 30 lines (verifier traps).
+- **Pass (c) Hebrew:** the generated `translation-RV3.54 … 62.rtl.md` read.
+- Intros and "ההקשר": every quotation checked by script against the lines (one misquote fixed, 3.57 `המתוקה` → `אשר
+  מתוקה`; glosses put in single quotes so they are not read as quotations).
+- §7.4 words, Gen 1 wording and biblical idiom grepped in lines, notes and intros: none.
+- `build RV3.54-62`; `verify RV3.54-62 --strict` and `verify RV3 --strict`: no problems; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- **A question no one answers** (3.54.5): "Who knows truly … which path goes to the gods?" – only the gods' lowest seats are
+  seen; the rest are "in the far, secret ordinances".
+- **The One over all** (3.54.8): Heaven and Earth carry the gods and do not sway, but "the One" is lord over what moves and
+  what stands, walks and flies – unnamed.
+- **Kinship with the father** (3.54.9): the poet "remembers" "our kinship from the great father, the begetter".
+- **One lordship of many gods** (3.55): the refrain makes *asuratvá* – the power of an *ásura*, a lord – single and shared;
+  each stanza shows it in a riddle of nature.
+- **Virgin birth of fire** (3.55.4–7): the plants "pregnant, give birth – unimpregnated"; the fire is "the calf with two
+  mothers", "unbound".
+- **Night and Dawn as two footprints** (3.55.11, 15): "the dark and the reddish – two sisters"; "one secret, the other
+  manifest"; one path, two directions.
+- **The world in threes** (3.56): three earths, three seats, the bull with three bellies, udders, faces; Savitṛ "three
+  times a day".
+- **Thought as a cow** (3.57.1): the poet's thought is a cow "without a herdsman" that the discerning one found.
+- **Mitra the contract** (3.59.1): "Mitra, when he is spoken, aligns the people" – the god is the word for "alliance".
+- **Craftsmen become gods** (3.60): the Ṛbhus won divinity by their work – the cups, the cow from the hide, Indra's horses.
+- **Dawn old and young** (3.61.1, 4): "ancient, goddess, young"; "like a woman undoing a seam".
+- **Receiving the god's radiance** (3.62.10): the worshippers ask to "set in themselves" Savitṛ's radiance, so that he
+  impels their thoughts – the line later recited at every dawn.
+
+### Key parallels
+- 3.55.1d (and 3.54.8c) – [divergence] Deut 6:4 `שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד`: "one" at the centre of a
+  declaration about the divine; here one lordship shared by many gods.
+- 3.54.5a – [equivalent] Job 38:19 `אֵי-זֶה הַדֶּרֶךְ יִשְׁכָּן-אוֹר`: the way to a place no human sees; with RV 10.129.6 in
+  this corpus (the same pāda).
+- 3.62.10b – [divergence] Num 6:25 `יָאֵר יְהוָה פָּנָיו אֵלֶיךָ`: the god's light reaching the worshipper; here the
+  worshippers take the radiance into themselves.
+- Every parallel is a shared motif of cultures that never met (said in each bullet).
+
+### Proposals for the shared renderings
+- **F12 unchanged:** `גדולה היא שררת הָאֵלִים האחת.` (22 identical copies).
+- **The Gāyatrī** (for §5.7's row): `את ההיא – של סַוִיטָר – הראויה־לבחירה,` / `יִפְעַת הָאֵל נשים נא (בתוכנו),` / `אשר את
+  הגויותינו ידרבן.`; *bhárgas* `יִפְעָה` (new recurring word: elsewhere in the RV also of Agni, per Grassmann).
+- **New names (files only; no §3.1 row needed):** Jahnu `גַ'הְנוּ` (3.58.6b, *jahnā́vī* "the Jahnu clan" `ב(שבט) גַ'הְנוּ`);
+  Vāja `וָאגַ'ה` (note to 3.60.5a, the youngest Ṛbhu; *vā́javant* keeps `בעל־הפרס`); Āyu `אָיוּ` (*āyú* as the ancestor's
+  people: 3.59.9a `בני־אָיוּ`, 3.60.7c `לאָיוּ`, as 2.2.8d).
+- **New words:** *kārín* `בעלי־הרינה`, *devatvá* `האֵלוּת`, *ráṇya* `שמח`, *śaśayá* `שופע`, *vedyā́* `תכסיס`, √*vic*
+  `הבדיל`, *hóman* `נסיכה`, *syū́man* `תפר`.
+- **For the harmonization:** *sajātyà* `קרבת־הלידה` (3.54.16b, beside *bandhupŕ̥ch* `שואלי־הקרבה`) against 2.1.5b `הקרבה`;
+  *pratīcī́na* `פונה` (3.55.8b) against RV 10.18.14a `הבא`; *padá* `עקבות` (3.55.1b, 2b, 15a, with §5.7's `בעקבות הָרְוָיָה`)
+  against `מדרך` (3.54.7b); *rocaná* as an adjective `הזוהרת` (3.61.5d) against the noun `אזור־האור`; *védas* 2 (above).
+
+### Lessons for the guidelines
+- **A verifier trap list is the cheapest vocalization pass**: the `deva` trap flagged every unvocalized `אל` in a line that
+  has a god in it; vocalizing all prepositions and prohibitives (`אֶל`, `אַל`) in such hymns at drafting time saves a pass.
+- **Write glosses in an intro in single quotes**: the quotation checker reads every `"…"` as a quotation of the lines.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)
