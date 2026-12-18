@@ -198,3 +198,36 @@ Read `renderings.md` §12 before your first line (names, key terms, the gates ad
 - **For Kirta (1.14–1.16), EUPT is rank 1 for readings** (renderings §12.3): look at `ugarit_tools.py eupt KEY LABEL`
   for each line *before* you translate the reading (its transliteration only), and at its translation and notes after.
   Where EUPT reads differently from the backticked CUC line, translate EUPT's reading and say so in the פירוק.
+
+## 10. The corpus completed (Round 9 run 5, 2026-12-18)
+
+Read `renderings.md` **§13** before your first line (the new names, key terms, the letter formulas, the new gates), and
+§12.9 (the ritual words). Then:
+- **New tools:** `python3 -I -B ugarit_tools.py freq KEY…` (the commonest lemmas of your tablets, with the Hebrew the
+  corpus already gave them) – run it first and follow the corpus's Hebrew; `lexmap '<regex>'` (lemma → every Hebrew it
+  got in the פירוק bullets; ◆ marks a lemma with two Hebrew words) – check every new word against it (★ one lemma, one
+  Hebrew). **Write each פירוק segment as `` `form` – *lemma* … ("Hebrew") ``** (the lemma in `*…*`, the Hebrew in
+  `("…")`): `lexmap` reads exactly that shape.
+- **Save each tablet to disk as soon as it is drafted** (a short tablet is one save; a long one, by sections), then run
+  `fill` and `verify <KEY>`. A quota stop or a VM restart loses at most the tablet in progress (this round lost a whole
+  part to a restart).
+- **Brackets** (the commonest reviewer fix in every corpus): a word whose root, or most of it, is restored in CUC →
+  the Hebrew word in `[ ]`; a restored ending, suffix or one letter of a surviving word → no bracket; `⸢ ⸣` (damaged
+  but read) → no bracket, `?` only if the reading is doubtful; a lost stretch → `[…]`; never `[ ]` empty. A word that
+  KTU³ restores from a parallel copy keeps the bracket and the note "restored after <KEY> <label>".
+- **Copies:** 1.41 / 1.87, and 1.85 / 1.71 / 1.72, and the letters' formulas: `pars KEY` shows every near-identical
+  line with the Hebrew already given – copy it word for word where the Ugaritic is the same, change exactly what
+  differs, and say `[מקבילה: <KEY> <label>]`.
+- **Lists** (the rituals, the omens, the recipes) are translated as lists, line by line, in the tablet's order and
+  with its own breaks; the gods' names, the animals and the quantities exactly as the tablet has them. The apparatus of a
+  list line can be short (a פירוק of its new words; the notes where the ritual means something); every *first*
+  occurrence of a god, an offering or a month gets its note.
+- **Letters**: one short `## ` heading per letter section (the address and greeting, the body, the postscript); the
+  translator of the first letters fixes the formulas of §13.3 after reading five letters (its Proposals), and every
+  later letter copies them. A letter's notes say who writes to whom (as far as known), when, and what is at stake.
+- **The project section** (§7) may be one section per tablet group, not per tablet, for the short tablets (letters,
+  lists): `## KTU 2.10–2.17 (letters, part 1)` with a line per tablet under each of its sub-headings.
+- **Project heads:** the translator of a project's first new tablet writes `<project>/translation--head.rtl.md` if the
+  project has none (a `# ` title and a short Hebrew introduction to the project, with the signs; never a bold opening).
+- **Rank 3 never from memory** (guidelines §5.2): Pardee, del Olmo Lete, Hawley are not in the folder – "the usual
+  reading" or a scholar's name with the reading in a few words when you are sure; no quotation.
