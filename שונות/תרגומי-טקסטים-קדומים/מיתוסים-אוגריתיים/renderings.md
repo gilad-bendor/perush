@@ -814,3 +814,16 @@ The root כשף only for *kšp*; `קֶסֶם` only for *qsm*; `חוֹבֵר` onl
 `מְעוֹנֵן`, `נִיחוֹחַ` never; `חַטָּאת` only for *ḫṭʾ*, `אָשָׁם` only for *aṯm*, `קָרְבָּן` only for *qrb* (and 1.6's *gmn*),
 `עֹלָה` (noun) never (the verb עלה licensed by *ʿly*); `חֲלוֹם` only for *ḥlm*. The letter formulas of §13.3 (scoped to
 the keys 2.x).
+
+### 13.6 Merged after translator 1 (KTU 1.92, 1.101, 1.133, 1.96, 1.169, 1.124, 1.65, 1.93, 1.179), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`2-מיתוסים-ולחשים/project.md`, "KTU 1.92 … 1.179"). New one-lemma renderings, binding for the
+run's later translators: *mḫr* (II) `מוכס` / *mḫr* (I) `מחיר`; *pḫr* (II) `פחר`; *bṯy* / *bṯt* `מביש` / `מבישה`; *kšp*
+`מכשף`; *ḥbr* (II) `חובר`; *dbb* (II) `*מזיק*`; *ydy* `ידה`; *ʿrm* `עָרוֹם`; *mṯpṭ* (oracle) `משפט`; *nad* `נאד`; *mr* `מור`;
+*trḥ* `*פך*`; *ḫl* `חיל`; *mḥy* `מחה`; *dṯn* `דשן`; *šrp* `שרפה`; *qdm* D `קידם`; *rḥṣ* tD `התרחץ`; *kbkb* `כוכב`; *brq*
+`ברק`; *rʿt* `רעם`; *knr* `כינור`; *mrbd* `מרבד`; *ḫlpn* `חליפה`; *ank* `אנוכי`; *mlkt* `מלכה`; *nḫl* `נחל`; *tl* `תל`;
+*spr* `ספר`; *ʿmd* `עמוד` [cognate]; *ḥnn* `חֲנִינָה`, *ḥnt* `חַנּוֹת` (Ps 77:10); *ṯwb* `שוב` (CUC's "Teššub" rejected).
+1.133 copies 1.5 I:12–22; 1.101:15–19 copy 1.3 II–III. **Ilimilku's colophon string:** `סופר: אִלִימִלְכּוּ הַשּׁוּבָּנִי,
+תלמיד אַתְנוּ־פּוּרְלִנִּי`. **Collisions settled by the coordinator:** *alt* (II) "support" moved from `עמודי` to `אַדְנֵי`
+(1.2 III:17, 1.6 VI:27; Job 38:6 `אֲדָנֶיהָ`), so *ʿmd* keeps its cognate; 1.17 I:16 *ḥnt* `בחנינתו` → `בחַנּוֹתוֹ`. Tool:
+the `גד` gate no longer reads `בגד` as ב־גד. (§9's test string for 1.169:10 is a gate test, not the drafted line.)

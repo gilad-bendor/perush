@@ -378,7 +378,7 @@ RESERVED = [
     (W + alt("ממשלה", "ממשלת", "ממשל", "משל", "ימשול", "משלה", "ממשלתו", "המושל", "מושל") + E, r"mšl", "the root משל never without mšl (Gen 1:16, 18; 3:16)"),
     (W + alt("שרט", "שרטת", "קרחה", "יתגודדו", "התגודד", "גדוד") + E, r"qrḥ|gdd|šrṭ", "the mourning words of Lev 19:28, 21:5, Deut 14:1 only for their cognates"),
     (W + alt("ידיד", "ידידי", "ידידו", "ידידות", "ידידת") + E, r"ydd|\byd\b|ddym", "יְדִיד only for ydd [cognate] (Deut 33:12): mdd = חֲבִיב"),
-    (W + alt("גד", "גדי", "הגדי", "גדיים", "גדיה") + E, r"\bgd\b|gdy|gdm|npṣ", "גַּד (coriander) only for gd [cognate] (Ex 16:31): the 'kid' reading of KTU 1.23:14 is rejected"),
+    (r"(?<![א-ת])(?!בגד)[ובלמהכש]{0,3}" + alt("גד", "גדי", "הגדי", "גדיים", "גדיה") + E, r"\bgd\b|gdy|gdm|npṣ", "גַּד (coriander) only for gd [cognate] (Ex 16:31): the 'kid' reading of KTU 1.23:14 is rejected"),
     (W + alt("אור", "האור", "אורו", "אורה", "אורות", "מאור", "מאורות", "המאור") + E, r"\bar\b|\bir\b|ảr|\bủr\b|\bur\b|ỉr|ảr|nyr|\bnr\b", "אוֹר only for ar 'light' [cognate] (Gen 1:3): nrt = נֵר; מָאוֹר never (Gen 1:14–16)"),
     (W + alt("חושך", "חשך", "החושך", "חשכה", "חשיכה", "חשכת") + E, r"ḥšk|ẓlm|ġlm", "חֹשֶׁךְ only for ḥšk / ẓlm (Gen 1:2)"),
     # Round 5 run 3 (the epics: Aqhat, Kirta, the Rephaim, KTU 1.40)

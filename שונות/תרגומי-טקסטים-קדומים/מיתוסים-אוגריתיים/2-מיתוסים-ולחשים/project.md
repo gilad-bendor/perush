@@ -703,6 +703,200 @@ the lord of the great gods consults Ditanu about a sick child), **1.179** (43, a
 with Ilimilku's colophon), **1.65** (19, a litany of El's names), **1.93** (10, a broken speech of Baal). Base CUC v0.2.8;
 renderings §13. Damaged lines are translated whole with their gaps (guidelines §1: they belong to a corpus).
 
+## KTU 1.92, 1.101, 1.133, 1.96, 1.169, 1.124, 1.65, 1.93, 1.179 (Round 9 run 5, translator 1)
+
+Translator 1 of Round 9 run 5, 2026-12-18. One section for the nine short tablets (brief §10), one line per tablet
+under each sub-heading. Files: `annotated-<KEY>.rtl.md`, `translation--intro-<KEY>.rtl.md`, generated
+`translation-<KEY>.rtl.md` for each key; the project's first head file `translation--head.rtl.md` (written now: the
+project had none); `translation.rtl.md` rebuilt (`build` scoped to these keys).
+
+### Scope
+
+All 202 CUC lines, every line translated with its gaps:
+- **1.92** (40, reverse only; 20–22 lost, 23–40 broken at the left): Athtart the huntress in the steppe – spring, deep,
+  hind and bull, spear and stick; she feeds Yarikh and Kothar; she dresses in linen and "lifts a glint like the
+  stars"; Baal (Dmrn) desires her and comes down; "do not give (yourself) to spread a bed"; Mot's appetite speech
+  restored on Baal's desire (36–37, KTU³ after 1.5 I:14–15).
+- **1.101** (19; 10 on the left edge, 9 on the reverse): Baal enthroned "like the seat of a mountain", seven
+  lightnings, eight *storehouses* of thunder, the shaft of lightning, dew between his eyes, horns, head in the storm;
+  11–14 broken; 15–19 = Anat washing and playing her lyre (1.3 II–III).
+- **1.133** (19): a second version of Mot's appetite speech (1.5 I:12–22), in short lines, with a different order and
+  ending ("seven myriads", "son of gods", "beloved of El, the hero", "the awe of the prince").
+- **1.96** (14): the charm against the (evil) eye – the eye that goes about, devours its brother's flesh without a
+  knife and drinks his blood without a cup; the chain that returns it from gatekeeper to potter to tax collector to
+  the wizard and the witch.
+- **1.169** (22; 18–22 broken): a charm against the sorcerers who struck a young man; Horon drives out the *kšpm* and
+  *ḥbrm*; the sufferer told "do not fall, do not stammer"; "I enter the house – you shall not enter".
+- **1.124** (16): the lord of the great gods consults Ditanu about a sick child; the prescription (myrrh, a new flask,
+  tamarisk? in the houses of Horon and Baal); the wiping given to the fish and the dog.
+- **1.65** (19): a litany of El's family, qualities and gods, and eight "by the X of El" lines.
+- **1.93** (10; 6–9 broken): "A cow casts a word on the mountain … the word of Baal I will hear … woe!"
+- **1.179** (43; the left side lost; 23–27 almost empty): a healing charm by the stars of the gods and the deep; "the
+  secret of Baal", river, wadi, sea, "the mound of Baal"; Horon enters his house, the queen answers; Ilimilku's
+  colophon (40) and its continuation (41–43).
+
+### Sources consulted
+
+- CUC v0.2.8 (KTU³) through `ugarit_tools.py data / pars / lex / lexmap / freq / dulat`; DULAT through CUC's lexicon.
+- `pars` for every key: 1.133 ↔ 1.5 I:12–22; 1.101 ↔ 1.3 II:31–33, III:4–7; 1.92 ↔ 1.14 IV:6, 1.4 V:59–60; 1.179:40 ↔
+  1.17 VI:56; and the colophon of 1.6 VI:54–58.
+- Rank 3 (Pardee, del Olmo Lete, Wyatt) is not in the folder: never quoted; "the usual reading" only where sure.
+- ≈ 90 verses printed with `check_bible_quotes.py --show` before quoting; the checker run over all my files.
+
+### Decisions
+
+- **Names:** `עַתְּתַרְת הַצַּיֶּדֶת` (§13.1; *ṣwdt* the G participle in plene spelling, rendered by the agent noun),
+  `תְּבִיל` (1.92:1), `דִּמְרָן` (Baal's title, as 1.4 VII:39), `דִּתָּן` (CUC splits it into *d* "of" – rejected),
+  `תַּרְמָן וְשׁוּנַם` (1.65:4: *ṯrmn* for the usual *ṯkmn*; the colophon's `תַּרְמָן`), `חַשׁ`, `אַדַּד` (*add* = Hadad,
+  [cognate] `הֲדַד`), `תַּמְךְ`, `רַחְבָּן`, `קַטִּי`, `*יַסַּס*` (1.179:11, perhaps Ḫasis miswritten), Athirat (1.65:5;
+  CUC's "back of the head" rejected) and Athtart the goddess (1.92, 1.179:18; CUC's default TN (II) rejected).
+- **CUC parses rejected** (they matter): *tṯb* "returned / will return" is *ṯwb* `שוב`, not the Hurrian god Teššub
+  (1.92:8, 1.96:9–13); *bty* in 1.96:6, 11 is *bṯy* "evildoer" spelt with *t*, not "house"; *bl* in 1.96:4–5 and
+  1.169:7 is "without", not "beer"; *nn* in 1.124:4, 13 is the object suffix, not a person; *ydy* (1.169:1) the verb
+  "cast" of 1.100:5, *ʿl* the preposition (not "offspring", 1.92:5, 1.179:4).
+- **One Hebrew per word in the evil-eye chain** (1.96): *ʿn* `עין` always; *ṯġr* (II) `שוער`, *pḫr* (II) `פחר`
+  (Mishnaic/Aramaic "potter", [cognate]), *mḫr* (II) `מוכס`, *bṯy* / *bṯt* `מביש` / `מבישה` (root *bṯ* = `בוש`;
+  Prov 10:5 `בֵּן מֵבִישׁ`), *ṯwb* `תשוב`: lines 9–13 identical in Hebrew as in Ugaritic.
+- **1.133 copies 1.5 I** word for word where the Ugaritic is the same (3, 5, 8, 11 identical; 2, 4, 6, 7, 9, 10 change
+  exactly what differs); *ym . sk* (9–10) kept as the tablet divides it (`כוס יָם` / `*סך*? נהר`), 1.5's one word *ymsk*
+  `ימסוך` in the note.
+- **1.101:15–19 copy 1.3 II:31–33, III:4–7** (`הוּצַק שמן שָׁלוֹם בקערה`, `נֵבֶל אל חיקה, שָׁרָה …`); new only
+  `אחזה כינורה בידה` and `שָׁרָה דוֹד האדיר` (no *l*). The numerical climax `שבעה ברקים, / שמונה *אוצרות*? רעם` kept;
+  *y[ry]* = `[יוֹרֶה]`, which holds both readings (the early rain, CUC; "he shoots", the verb).
+- **1.92 key words:** *ʿn* (4) `עין` (a spring; the same Hebrew word as the eye of 1.96), *thmt* `תהום` [cognate],
+  *glṯ* `*סָעֲרָה*` (DULAT's verb "jump", but the noun *glṯ* "storm" in 1.101:7 `סַעַר`), *aylt* `אַיָּלָה`, *ṯr* `שׁוֹר`,
+  *ẓl* `צֵל` (one Hebrew for the lemma; the note gives DULAT's "reflection, glint"), *ḥmd* `חָמַד` [cognate]
+  (tagged only with Prov 6:25 and Exod 20:13 – a woman's beauty / a neighbour's wife; Gen 3:6 a note only),
+  *rmy* `רָמָה` "threw" (not `הֵרִים`), *rbd* `לִרְבֹּד` [cognate, Prov 7:16].
+- **1.169:** the gate line 9 as §9 fixes it (`מכשפים, *מזיקים* – יְגָרֵשׁ חוֹרָן;`); line 10 departs from §9's test
+  string: *ġlm* = `עלם` (§4.2; DULAT has only "boy"), *dʿtm* = `דעות` (*dʿt* (I) "knowledge"; `ידעוני` not used: the
+  word is not *ydʿny*); *il yštk ʿrm* = `אֵל ישיתך עָרוֹם?` (DULAT *ʿrm* "naked"; CUC's "city" in the note);
+  *bn adm* `בֶּן אָדָם` [cognate]; *gḫṭ* `תסלק` (`גרש` is *grš*'s); *ʿlg* `תגמגם` (the cognate `עִלֵּג` only as a noun:
+  in the note).
+- **1.124:** *mṯpẓ* = *mṯpṭ* `משפט` (as 1.2 III:18), with *šʾl* `שאל`: Num 27:21's own pair; *nad* `נאד`, *mr* `מור`,
+  *trḥ* `*פך*`, *bnt* `*אשל*?` (`ערער` is *ʿrʿr*'s), *ḫl* `חיל`, *mḥy* `מחה`, *mlakk* `מַלְאָכְךָ`.
+- **1.65:** *nṣbt* = `*חיבת*` (DULAT "predilection", in a list of El's favours) – **not** `מַצֵּבָה`, although the gate
+  would license it through *nṣb*: the stele reading stays in the note; *ḥnn* `חֲנִינַת`; *dṯn* `דשן` [cognate]; *nit*
+  `*כילף*` (`גרזן` is *mšḫṭ*'s), *ṣmd* `קרדום`, *knt* `*יציבות*`, *ġdyn* `*מזון*` (`מחיה` is *mġd*'s).
+- **1.179:** *ḥnt il* = `חַנּוֹת אֵל` (Ps 77:10's very words; see Proposals for 1.17 I:16), *arbʿtm* `ארבעתיים` (2 Sam
+  12:6), *qṣḥ* `קצח`, *ʿpʿp* `עפעפיים`, *dʿt* (II) "sweat" `זיעה`, *prṯt* `*רז*` (`סוד` is *sd*'s), *pslt* (II) `פסל`
+  (not 1.5 VI:18's *pslt* `*מחלפות*`), *ḫlpn* `חליפה`, *mrbd* `מרבד`, *ʿrb* (33) `נכנס` (CUC's noun "entry" in the
+  note), *ank mlkt* `אנוכי, המלכה`; the colophon (40) copies 1.17 VI:56 / 1.6 VI:54–55 (`[סופר: אִלִימִלְכּוּ] הַשּׁוּבָּנִי,
+  תלמיד אַתְנוּ־פּוּרְלִנִּי`, the brackets this tablet's).
+- **1.93:** *ndy* `תְּנַדֶּה` (1.4 VI:32), *rgm* `מילה` even as the cow's "voice" (one Hebrew for the lemma; she
+  speaks in the first person), *tʿlgt* `*גמגום*` (the noun of *ʿlg*), *i* `אִי`.
+
+### Open decisions for the user
+
+- 1.169:13 *ʿrm*: "naked" (`עָרוֹם?`, chosen) or "city" (CUC).
+- 1.65:7 *nṣbt*: "predilection" (`*חיבת*`, chosen) or "stele" (`מַצֶּבֶת`).
+- 1.92:4–5: *ʿn* a spring (chosen) or the verb "she looked"; *glṯ* "storm, surge" or "jump".
+- 1.124:16 *mr*: "myrrh" (chosen, as 5, 7) or "bitterness" (`מַר`).
+- 1.101:4 *iṣr* "storehouses?" (the usual reading; DULAT "?"); 1.101:5 *ṭly* "dew" (chosen) or Tallay.
+- 1.96:5–6 *tpnn*: "distort" (DULAT, chosen) or "turn back".
+
+### Progress log
+
+- Drafted in the order 1.92, 1.101, 1.133, 1.96, 1.169, 1.124, 1.65, 1.93, 1.179; each saved at once, `fill`, `verify KEY`
+  and the quote check run after each.
+- **(a) fidelity:** brackets checked against CUC line by line (1.101:8 `[י]שאל` → `ישאל`: only the prefix is
+  restored; 1.93:3 `מיל[ה]` → `מילה`; 1.92:31 a missing space after `[…]`); speech marks closed (1.92:35, 1.124:10,
+  1.179:36).
+- **(b) consistency:** `lexmap` over the whole corpus for every lemma of these tablets: 1.101:8 *kṯ* moved from `כד`
+  (*kd*'s and *kt*'s) to `*בקבוק*?`; 1.92:25 `בגד־ירוק` → `*ירוקה*` (`בֶּגֶד` is *npṣ*'s; the `גד` gate also caught it,
+  below); shared lines checked against 1.5 I, 1.3 II–III, 1.17 VI:56.
+- **(c) Hebrew:** the generated translation read whole; `*יִרְאָה*` vocalized (1.92:31: unvocalized "he will see");
+  `בַּבִּצָּה` (not "egg"), `עֶבֶד` (noun), `שָׁם` (not `שֵׁם`) vocalized.
+- **Quotes:** nine citations rewritten from `` `…`, Book `` or `(Book `…`)` to `` `…` (Book) `` so the checker sees them;
+  two quotations first written from memory were wrong (Ezek 27:6, Gen 4:22) and were corrected after printing.
+  `check_bible_quotes.py` over all my files: 0 problems. `verify <9 keys> --strict`: 0 problems; `selftest`: 61 lines,
+  0 failures.
+
+### The text on its own terms
+
+- **A goddess who hunts and then feeds the gods** (1.92:2–17): the huntress, the steppe, the spring, the spear – and
+  the game served to Yarikh and Kothar; the same household of gods as El's banquet (1.114).
+- **Desire without judgement** (1.92:29–37): Baal "desires" Athtart as a god desires a goddess; the scribe (or KTU³)
+  can describe it in the words of Mot's hunger – appetite is appetite, for food, for love, for life.
+- **The storm god as a king on a mountain** (1.101:1–7): seated "like a mountain", like the flood-tide; his weapons
+  are seven lightnings and eight storehouses of thunder, his crown horns, his head in the storm, dew between his eyes.
+- **Death as a throat** (1.133): the same speech copied twice in Ugarit, the second time in short lines – a school text
+  or a liturgical excerpt; a well-known poem lived in more than one shape.
+- **The eye as a creature** (1.96:1–6): it walks about, sees a brother's beauty, devours without knife or cup – envy
+  pictured as cannibal hunger; the town's professions (gatekeeper, potter, tax collector) are its suspected owners.
+- **Sending evil back** (1.96:9–13): the chain returns the eye step by step to the wizard and the witch who sent it.
+- **Leaving like smoke through the window** (1.169:3–4): every evil is sent to its own place – smoke to the sky,
+  snake between the pillars, ibex to the mountain, lion to the lair.
+- **The sick young man spoken to** (1.169:11–17): "do not fall, do not stammer, let your tongue not stray": the
+  symptoms of bewitchment, addressed directly; "the god shall set you back as a man".
+- **The dead ancestor as a physician** (1.124): a god consults Ditanu, the dead founder of the dynasty, for a sick
+  child; the cure is myrrh in two temples, and the illness wiped off and given to a fish and a dog.
+- **El's qualities as presences** (1.65): grace, favour, peace beside lance, axe, mace, fat and burnt offering – the
+  god's attributes and tools invoked one by one.
+- **The stars as gods' stars** (1.179:8–12): every god has a star; the healing charm speaks to them by night.
+- **A scribe's pride and secrecy** (1.179:40–42): Ilimilku signs a charm too; "there is none who teaches him".
+
+### Key parallels
+
+- 1.124:3 *šʾl … mṯpṭ* ↔ Num 27:21 `וְשָׁאַל לוֹ בְּמִשְׁפַּט הָאוּרִים` [cognate]: the same pair of words for consulting
+  a higher authority (here a dead ancestor).
+- 1.179:39 *ḥnt il* ↔ Ps 77:10 `הֲשָׁכַח חַנּוֹת אֵל` [cognate]: the same two words.
+- 1.169:9–10 *kšpm*, *ḥbrm* ↔ Exod 22:17, Deut 18:10–11 [cognate]: the Torah's banned sorcerer and charmer, here the
+  enemies the charm expels.
+- 1.96:2–4 the eye against the brother, eating his flesh ↔ Deut 28:54–55, Deut 15:9, Prov 23:6 [equivalent].
+- 1.133:2–3 ↔ Hab 2:5, Isa 5:14 [cognate]: the wide "appetite" of death.
+- 1.101:1–4 ↔ Ps 29:10 (enthroned at the flood), Ps 18:14–15, Jer 10:13 (lightnings and storehouses), Mic 5:4 (seven
+  … eight).
+- 1.169:3 ↔ Hos 13:3 `וּכְעָשָׁן מֵאֲרֻבָּה` [cognate *urbt*]; 1.169:15 *bn adm* ↔ Ezek 2:1, Ps 8:5 [cognate].
+- 1.65:6, 8 grace and peace of El ↔ Exod 34:6, Num 6:25–26 [equivalent].
+- 1.92:29 *ḥmd* ↔ Prov 6:25, Exod 20:13 [cognate]; 1.92:35 *rbd* ↔ Prov 7:16 [cognate].
+- 1.179:15 *arbʿtm* ↔ 2 Sam 12:6 `אַרְבַּעְתָּיִם` [cognate].
+
+### Lines shared with other tablets
+
+- 1.133:1–11 ↔ 1.5 I:12–22 (each line marked `[מקבילה: 1.5 I:…]`; identical Hebrew in 3, 5, 8, 11).
+- 1.101:15–19 ↔ 1.3 II:31–33, III:4–7 (marked; differences: `אחזה כינורה בידה`, no *l* before *dd*).
+- 1.92:12 ↔ 1.16 I:47 (`רומחה … אחזה`); 1.92:15 ↔ 1.14 IV:6 (`השור, אביה, אֵל`); 1.92:36–37 restored after 1.5 I:14–15
+  (`אוֹ תַּאֲוַת`); 1.92:39–40 ↔ 1.4 V:59–60.
+- 1.179:40 ↔ 1.17 VI:56 and 1.6 VI:54–55 (the same Hebrew; brackets per tablet); 1.179:28 = 37 (`ותיקן אשר בתוכו`).
+- 1.169:9 = renderings §9's gate line.
+
+### Proposals for the shared renderings
+
+1. **New one-lemma renderings** (for the rituals, divination and letters translators): *ṣwdt* `הַצַּיֶּדֶת`; *ḥmd*
+   `חָמַד`; *glṯ* `סַעַר` (vb `*סָעַר*`); *ġpy* `*הבחין*`; *šbr* `מקל`; *rmy* `רָמָה` "throw"; *rbd* `רָבַד`, *mrbd* `מרבד`;
+   *hwy* `*השתוקק*`; *rgbt* `*יִרְאָה*`; *brq* `ברק`, *rʿt* `רעם`, *tliyt* `ניצחון`; *knr* `כינור`, *rimt* `נבל`; *ysmsm*
+   `יפהפה`; *šir* `שְׁאֵר`; *l bl* "without" `בלי`; *pnn* `*עיוות*`; *bṯy* / *bṯt* `מביש` / `מבישה`; *mḫr* (II) `מוכס`,
+   *mḫr* (I) `מחיר`; *pḫr* (II) `פחר`; *ydy* (I) `ידה` (`מְיַדֶּה`); *dbb* (II) `*מזיק*`; *gḫṭ* `סילק`; *qṭr* `קיטור`;
+   *yʿl* `יעל`; *sk* (II) `סֹךְ`; *ẓm* `צום`; *miyt* `בִּצָּה`; *kšp* `מכשף`; *ḥbr* (II) `חובר`; *dʿt* (I) `דעת` (pl.
+   `דעות`), *dʿt* (II) `זיעה`; *mk* `מך`; *ʿlg* `גמגם`, *tʿlgt* `גמגום`; *ʿrm* `עָרוֹם`; *anšt* `אנושה`; *bn* (tD/L)
+   `התבונן`; *ṯb* L `שׁוֹבֵב`; *adn ilm rbm* `אֲדוֹן הָאֵלִים הָרַבִּים`; *mṯpṭ* (oracle) `משפט`; *yld* `ילד`; *nad* `נאד`;
+   *mr* (I) `מור`; *trḥ* `*פך*`; *ḫl* `חיל`; *mḥy* `מחה`; *ḥnn* `חֲנִינָה`; *nṣbt* `*חיבה*`; *dṯn* `דשן`; *nit*
+   `*כילף*`; *knt* `*יציבות*`; *ġdyn* `*מזון*`; *ndy* `נדה`; *i* `אִי`; *kbkb* `כוכב`; *qṣḥ* `קצח`; *ʿpʿp* `עפעף`; *ḥmm*
+   `חום`; *arbʿtm* `ארבעתיים`; *prṯt* `*רז*`; *nḫl* `נחל`; *tl* `תל`; *pslt* (II) `פסל`; *ḫlpn* `חליפה`; *hpk* `הפך`;
+   *ḥdr* `חדר`; *ank* `אנוכי`; *mlkt* `מלכה` (confirms §13.3); *ilht* `הָאֵלוֹת`; *qdm* D `קידם`; *yrtḥṣ* `יתרחץ` (as
+   §13.2's purification formula).
+2. **The colophon string** for any later Ilimilku colophon: `סופר: אִלִימִלְכּוּ הַשּׁוּבָּנִי, תלמיד אַתְנוּ־פּוּרְלִנִּי`
+   (1.6 VI:54–55, 1.17 VI:56, 1.179:40).
+3. **Collision – *ʿmd* / *alt*:** *ʿmd* (1.169:3) takes its cognate `עמוד`; *alt* "support" (1.2 III:17, 1.6 VI:27)
+   has `עמודי` and should move (e.g. `*כַּנֵּי*`, `*אדני*`) – the cognate keeps the word (guidelines §5.2).
+4. **Collision – *ḥnt*:** 1.17 I:16 renders *ḥnt* `בחנינתו`; this run gives *ḥnt il* `חַנּוֹת אֵל` (Ps 77:10's own form)
+   and *ḥnn* (1.65:6) `חֲנִינַת`. Proposed: 1.17 I:16 → `בחַנּוֹתוֹ`, so each lemma keeps its own cognate.
+5. **Gate quirk (not blocking now):** the `גד` gate reads `בגד` "garment" as ב־גד (1.92:25 draft); `בֶּגֶד` is
+   licensed only through *npṣ*. A later translator who needs `בגד` for *npṣ*-free lines (e.g. a ritual's garments)
+   will meet it: exempt the whole word `בגד` / `בגדי` / `בגדיו` from the `גד` gate.
+6. **renderings §9's 1.169:10 test string** (`חוברים, ונער? יודעים – לך`) no longer matches the drafted line
+   (`חוברים, ועלם?, דעות – לך!`): *ġlm* is `עלם` by §4.2, and `יודעים` would read *dʿt* as a participle; the gate test
+   itself still passes.
+
+### Lessons for the guidelines
+
+- **CUC's machine parse of the short charms defaults to the wrong homonym in exactly the words that carry the
+  meaning** (*tṯb* as the Hurrian god Teššub, *ʿṯtrt* always TN (II), *dtn* split into *d* "of", *bty* "house", *bl*
+  "beer", *nn* a personal name): read every DN/TN and every functor parse against the line's sense before translating.
+- **Quotations from memory still slip in under time pressure** (two of ≈ 90 here): the print-first rule must be
+  followed even for a "well-known" verse in a note.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
