@@ -928,5 +928,50 @@ say so). The parallels of the other corpora were taken from their annotated file
 - **Reverse-grep every new Hebrew word across all corpora before the hand-off:** four of this part's new words were
   another lemma's Hebrew (`הלוחם`, `כרס`, `מהות`, `נמהרים`), invisible to a lemma → Hebrew check.
 
+### Review (reviewer 5)
+Independent fidelity review of all 355 pādas (2026-12-18; Jamison not consulted – not on this VM; `tr` and `gra` / `mw`
+are the check): every `>` line read beside its Zurich forms and tags and the per-word Hebrew and meaning gloss of its
+פירוק (viewer script); `lexmap` over the whole corpus, every part-5 lemma marked "more than one Hebrew" screened by script
+against Books 7 / 2 / parts 1–4 (the flags were inflection, folded homonyms – *dhānā́* / *dhána*, √*vas* "wear" / "dwell" /
+"desire", *mā́* / √*mā* – or splits already recorded); every quoted Latin / Cyrillic wording in notes and intros checked by
+script against `tr`, the dictionary ones against `gra` / `mw`; every quotation in the intros and "ההקשר" paragraphs
+checked by script against the lines; §7.4 and biblical idiom grepped in lines, notes and intros (none); F13 3.34.11 =
+35.11 = 36.11 = 39.9 = 43.8 = 3.30.22 (identical), 3.38.10 differs only by the vocalized first-occurrence `אִינְדְּרָה`;
+**echo control in 3.38–3.39:** 3.38.3d `שמו בנפרד` and 3.39.5d `השוכן בחושך` (*támas*) keep to the Sanskrit; Gen 1 only
+in the הקבלה bullets. **2 lines fixed**, plus glosses, notes, intros. After the fixes: `build RV3.34-43`; `verify RV3.1-43
+--strict`: no problems (the three justified differences: 3.35.6c / 10.14.5d `שישבת` – the absolutive has no person,
+Indra is addressed –, 3.1.21d / 10.14.6d, 3.17.4d / 2.40.1d); `check_bible_quotes.py`: 0.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| 3.34.5c | `הבחין את ההגויות האלה` | `עשה מובחנות את ההגויות האלה` | *ácetayat* is the causative stem *cetáya-* "make perceptible" (Geldner "gab … ein", Renou "a mis en lumière"); Book 7's causatives 7.86.7c `עשה … מבחינים`, 7.80.2d `עשתה מובחנים`; `הבחין` is the plain verb (*ciketa*) |
+| 3.39.7a | `מכיר (ההבדל)` | `מכיר (את השוני)` | echo control: the supplement drew on the root בדל of Gen 1:4 in the very verse the הקבלה bullet sets beside it; *vi-jānán* is √*jñā* `הכיר` |
+
+- **פירוק glosses:** *īmahe* √*yā* 2 "אשר" → "להתחנן, לבקש" (3.37.3b, 6b, 3.42.6c); *patyate* √*pat* 2 "לעוף" → "לשלוט, להיות
+  אדון" (3.36.4b); *vivyāca* √*vyac* "קיפל, גלל" → "להקיף, להכיל" (3.36.4c, 8b); *śríyaḥ* *śrī́* "השעין" → "תפארת"
+  (3.38.4b); √*r̥* "עם ví: להיפרץ" → "להניע" (3.34.2b) / "עם sám: להתנגש" (3.38.3d); *avr̥ṇot* "עם ápa: לפתוח" → "לכסות,
+  לעצור" (3.34.3a); *yemúḥ* "הושיט" → "להושיט; לרסן" (3.38.3c); *yáśas* "נכבד" → "כבוד" (3.40.6c); 3.41.2a a broken
+  parenthesis closed.
+- **Notes:** 3.34.5c and 3.39.7a follow the lines; Grassmann misquoted and made exact: *bhū́ridātra* ("viele Gaben habend,
+  gabenreich", not "reiche Gaben spendend"), *ráṇa* ("Ergötzen, Lust, Freude"; "Kampf (als Gegenstand der Lust)", not
+  "Lust, Kampflust"), *śurúdh* ("der Starke, der Held", f. "stärkender Trank", not "Kraft, Stärkung").
+- **Intros / "ההקשר" (quotations made exact or claims cut back to the lines):** 3.34 "שלושה בתים" (8–10; the context had
+  "five", the intro "two") and `"מניע … את הקול"`, `"עזר קדימה לצבע האָרְיָה"`; 3.35 `(אותו)` removed from a quotation;
+  3.37 "to prevail in the contests for prize, splendour and fame" → the lines' own "גובר "בפרסים"", "בהדרים … ובתהילות"
+  לגבור "על המתנכלים""; 3.38 `"ראיתי שם – אחרי שבאתי במחשבה –"` (1 sg., quoted as 3 sg.), the two kings `שָׂמִים (להם)`
+  the rule (not "hold"); 3.39 `"ערה, במועצה מקולסת"` (the song, f.), `"אבותינו, נלחמים על הפרות"`, `באו` (√*gam*); 3.40
+  `"… אנו קוראים"`; 3.41 `"רדוף … אחר"`; 3.43 `"בוא, פונה הנה …"`, `"אשר בהתבסמות ממנו …"`.
+- Checked and kept: 3.37.1c `מפנים הנה` (*tvā́* = *tvā ā́*: Zurich parses the preverb; the note's *ā́ vartayāmasi* is right);
+  3.41.7b *jarāmahe* `ניעורים` (Geldner "wach", Renou "veillons"); 3.38.3c `ריסנו` (= 7.66.10c).
+
+**Rulings left for the coordinator:**
+- F13 in 3.38.10a: `אִינְדְּרָה` vocalized because the refrain is the hymn's first naming of Indra (the verifier's per-file
+  rule); the letters are identical to 3.30.22a. Accept as the formula's one variant (translator's proposal), or exempt
+  formula lines from the first-occurrence rule.
+- 3.36.8a *kukṣí* `לחיים` (Grassmann "Bauch", Geldner "Seiten", Renou "flancs") for one Hebrew per lemma with 2.11.11c –
+  both places may want `בטן` (`כרס` is AB 7's *udara*; `בטן` is *jaṭhára*, so a new word would be needed: `כרסים`?).
+- 3.42.9b *pratnám* `כמו (בימים) העתיקים`: `כמו` stands outside `( )` for the adverb "as of old"; `מקדם` would avoid it.
+- 3.43.4c *juṣāṇáḥ* `מתענג בסחיטה` beside `התענג על` (3.40.8c, 3.43.2d): Hebrew government only, kept.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)
