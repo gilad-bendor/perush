@@ -5,3 +5,6 @@ lead; only what the user alone can decide is listed here.
 
 ## Run 4 (the Egyptian Instructions) – none
 Its open readings are scholarly cruxes, marked `?` in the lines and listed in the report; none needs the user.
+
+## Run 2 (Ur III kingship) – none
+Its open readings (UN 180, 194, 210 …) are flagged in the lines and listed in the report.
