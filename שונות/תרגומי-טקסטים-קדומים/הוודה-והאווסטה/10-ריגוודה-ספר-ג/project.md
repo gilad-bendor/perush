@@ -734,5 +734,54 @@ consulted** (not on this VM; the files' headers say so). No other authority is c
 - **A coverage script (line words ↔ פירוק renderings) finds the added pronouns and copulas that reviewers have been
   fixing**: six in this part, all fixed before the review.
 
+### Review (reviewer 4)
+Independent fidelity review of all 296 pādas (2026-12-18; Jamison not consulted – not on this VM; `tr` and `gra` / `mw`
+are the check): every `>` line read beside its Zurich forms and tags and the per-word Hebrew and meaning gloss of its
+פירוק (viewer script); `lexmap` over the whole corpus, every part-4 lemma marked "more than one Hebrew" compared by
+script against Books 7 / 2 / parts 1–3 / RV 10 (the flags were inflection, folded homonyms or recorded splits, except
+those fixed below); every Latin / Cyrillic quotation in the notes and intros checked against `tr` (the Grassmann ones
+against `gra`); §7.4 and biblical idiom grepped in lines, notes and intros (none); F13 3.30.22 = 3.31.22 = 3.32.17
+(identical, `verify` formulas); 3.33's headings against the speakers of the lines; names vocalized at first occurrence;
+the intros and "ההקשר" paragraphs against the lines. **11 lines fixed**, plus two headings, glosses, notes and intros.
+After the fixes: `build RV3.30-33`; `verify RV3.1-33 --strict`: no problems (the two justified differences, 10.14.6d and
+2.40.1d; `verify RV3 --strict` adds only the 29 undrafted hymns 3.34–3.62); `check_bible_quotes.py`: 0.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| 3.30.13c | `בגדולתה` | `בגדולה` | *mahinā́* has no pronoun (Geldner's "in ihrer Herrlichkeit" adds it) |
+| 3.31.7b | `את עוברו` | `את העובר` | *gárbham* has no pronoun |
+| 3.31.12d | `נעצו לרווחה` | `קבעו לרווחה` | √*mi* `קבע` (3.30.4d `קבועים`, RV 10.18.13d `יקבע`); the note already pointed to 3.30.4d |
+| 3.32.6d | `את החוסם סביב את האֵלוֹת` | `את המקיף את האֵלוֹת` | *vavrivā́ṃsam pári*: pári √*vr̥* "enclose" is `הקיף` (2.17.1c, 2.23.18c, 7.33.5b; Geldner "eingeschlossen", Renou "bloqué tout autour"); bare √*vr̥* "cover" `כסה` (2.14.2a, the same participle; RV 10); `חסם` stays for √*vr̥* "hold back" (3.32.9d, 16b, 3.33.4c = 7.82.6d, 2.24.5b, 2.25.3c) |
+| 3.32.12b | `סעודת־הזבח של סוחט־הסוֹמָה` | `סעודת־הזבח, שהסוֹמָה נסחט (בה)` | *sutásomaḥ* is NOM, an adjective of *miyédhaḥ* (the note said so; Geldner, Renou), not a genitive |
+| 3.33.3b | `הגענו` | `באנו` | √*gam* `בא` (3.31.7a, 14c *aganma* `באנו`) |
+| 3.33.5a | `נרגענה` | `הירגענה` | *rámadhvam* is 2 pl. imperative; `נרגענה` is not a Hebrew imperative (Book 7 `נרגע` kept) |
+| 3.33.5b | `במהלכיכן` | `במהלכים (שלכן)` | no pronoun in *évaiḥ* |
+| 3.33.7d | `באו המים` | `הלכו המים` | √*i* `הלך` (3.33.2d, 3.30.6b, 3.31.14b) |
+| 3.33.9d | `בזרמיכן` | `בזרמים (שלכן)` | no pronoun in *srotyā́bhiḥ* |
+| 3.33.12d | `את בטניכן` | `את הבטנים (שלכן)` | no pronoun in *vakṣáṇāḥ* |
+
+- **Headings:** 3.33 section 10 `הנהרות: נתכופף לך` → `אתכופף לך` (the line is 1 sg. *naṃsai*); section 5 follows 5a.
+- **פירוק glosses:** 3.30.7a *dhā́yu* "צמא (?)" → "נדיב (?); סיפוק (?)"; 3.32.6d, 9d, 16b, 3.33.4c √*vr̥* "לכסות; עם ápa:
+  לפתוח" → "לכסות; עם pári: להקיף" / "לכסות, לעצור"; 3.33.2c *samārāṇé* and 13d *aratām* (√*r̥*: "עם ví: להיפרץ" → "עם
+  sám ā́: להיפגש" / "עם ā́: להגיע"); 3.33.12c *iṣáyantīḥ* "לשלח" → "לרענן"; 3.33.13a *śamyā́* "?" → "יתד העול".
+- **Notes:** 3.30.7a rewritten: Grassmann has two words – *dhā́yu* "freigiebig" (only here) and *dhāyú* "durstig" (7.36.4b
+  `הרעבים (?)`) – so `סיפוק (?)` / `הרעבים (?)` is **not a split** (two lemmas by accent, as *śuná* / *śū́na*); the note had
+  given "durstig" for this place. 3.32.4d Geldner misquote made exact ("er des Vr̥tra …", not "der des …"); 3.30.13c,
+  3.31.7b, 3.31.12d, 3.32.6d, 3.32.12b, 3.33.3b, 5a, 7d notes follow the lines.
+- **Intros / "ההקשר":** 3.32 `"החוסם סביב את האֵלוֹת"` → `"המקיף את האֵלוֹת"`; 3.33 `נרגענה` → `הירגענה`, and "ההקשר"
+  `"חפר" את אפיקן` → `"חפר" אותן` (6a says "dug us"). The other intros say nothing the lines do not.
+- The part's Decisions above still list 3.33.5a `נרגענה` and √*vr̥* `חסם` at 3.32.6d (the translator's history).
+
+**Rulings left for the coordinator:**
+- √*vr̥* across the corpus, by sense: "cover" `כסה` (2.11.5b, 2.14.2a, RV 10.16.7b, 10.18.11d) – part 1's 3.3.5c *ā́vr̥tam*
+  `עטוף` is the one outlier (`מכוסה`?); pári √*vr̥* "enclose" `הקיף`; "hold back" `חסם` – Book 7's 7.32.16d `עוצרים` is the
+  outlier there (`חוסמים`?).
+- 3.31.16c *kavíbhiḥ pavítraiḥ* `במסננות משוררים` (copied from 3.1.5b) renders an instrumental as a construct; Renou "les
+  filtres (que sont) les poètes". Keep in both, or `בידי משוררים, במסננות` in both.
+- 3.32.1d *vimúcya* `אחרי שהתרת` (vi-√*muc* "unyoke", with the noun *vimócana* `התרה`, 2.37.5b, 3.30.12d) beside √*muc*
+  `שחרר` (Books 7, 2; 3.31.8d, 3.33.13b): kept by sense.
+- 3.30.16b *ní … jahí* `רסק` beside *jahí* `הרוג` (6c, 16d): "strike down" – kept, with the translator's √*han* question.
+- √*yā* is `בא` (3.33.3a, 9b, 10b) and `הלך` (3.33.2b, 6d, 12d) inside one hymn, as in the corpus; not changed here.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)
