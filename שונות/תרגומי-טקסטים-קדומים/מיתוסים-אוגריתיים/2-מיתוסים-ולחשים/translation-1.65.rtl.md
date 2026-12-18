@@ -33,4 +33,4 @@ To change the text, edit those files and run: python3 -I -B ../ugarit_tools.py b
 **16** בשרפת אֵל,  
 **17** ב*יציבות* אֵל,  
 **18** ב*מזון* אֵל,  
-**19** [בצ]יד [אֵ]ל.  
+**19** [בציד אֵל].  

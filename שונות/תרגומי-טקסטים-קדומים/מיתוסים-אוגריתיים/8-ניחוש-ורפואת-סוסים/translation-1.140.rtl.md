@@ -22,5 +22,5 @@ To change the text, edit those files and run: python3 -I -B ../ugarit_tools.py b
 **10** רמחי [המלך, המלך]  
 **11** לא יפיק [משפחה].  
 **12** בו …  
-**13** תחיה  
+**13** תחיה?  
 **14** כי [תלד אישה]  

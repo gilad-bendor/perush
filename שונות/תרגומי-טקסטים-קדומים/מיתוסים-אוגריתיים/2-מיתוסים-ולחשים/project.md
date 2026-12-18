@@ -759,7 +759,8 @@ All 202 CUC lines, every line translated with its gaps:
   Prov 10:5 `בֵּן מֵבִישׁ`), *ṯwb* `תשוב`: lines 9–13 identical in Hebrew as in Ugaritic.
 - **1.133 copies 1.5 I** word for word where the Ugaritic is the same (3, 5, 8, 11 identical; 2, 4, 6, 7, 9, 10 change
   exactly what differs); *ym . sk* (9–10) kept as the tablet divides it (`כוס יָם` / `*סך*? נהר`), 1.5's one word *ymsk*
-  `ימסוך` in the note.
+  `ימסוך` in the note. (Reviewer, Round 9 run 5: there is no divider there, only the line end, which splits *ymsk* –
+  9–10 now copy 1.5 I:21–22, `אוֹ כוס ימסוך` / `נהר; אוֹ`.)
 - **1.101:15–19 copy 1.3 II:31–33, III:4–7** (`הוּצַק שמן שָׁלוֹם בקערה`, `נֵבֶל אל חיקה, שָׁרָה …`); new only
   `אחזה כינורה בידה` and `שָׁרָה דוֹד האדיר` (no *l*). The numerical climax `שבעה ברקים, / שמונה *אוצרות*? רעם` kept;
   *y[ry]* = `[יוֹרֶה]`, which holds both readings (the early rain, CUC; "he shoots", the verb).
