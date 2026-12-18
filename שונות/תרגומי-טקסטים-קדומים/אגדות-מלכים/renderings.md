@@ -821,7 +821,201 @@ urāk*, *innaḫū*, *…anwanda*, *uzakki*, *ušaqqûšunu*) wait for ORACC's e
 SAGA/DU10, NUMUN, ALAM) and `צלמי`. **All four projects drafted: `verify AN AK RE ID --strict` OK (1,651 entries).**
 
 
+## 14. Ur III kingship: the long Šulgi hymns, the Death of Ur-Namma, the Sumerian King List whole (projects 12–14; Round 9 run 2, 2026-11-15) – fixed before the first part
+Fixed by the coordinator from the bases (ETCSL 2.4.2.02–05, 2.4.2.24, 2.4.1.1, 2.1.1, 2.1.2; ORACC Q000396–399, Q000416,
+Q000386, Q000371–372, lemma + morph) and the earlier corpora. The rows are drafts for "look for", never "translate as"
+(guidelines §5.2 ★): the translator reads the transliteration first, may revise a row at its first occurrence with the
+reason in `project--<part>.md`; after the merge the row binds. Tool: `ur3_tools.py` (keys SHB SHC SHD SHE SHX, UN, KL RL).
+
+### 14.0 What binds, in this order
+1. **The Šulgi hymns (project 12)** are royal hymns of the same school as Šulgi A, which is translated in the school
+   canon (`../קנון-בית-הטבלה/1-העשירייה/annotated-SA.rtl.md`): **`../קנון-בית-הטבלה/renderings.md` binds them whole**
+   (names §1, key terms §2, the formulas §3 and the merged proposals §5: self-praise *X-me-en* = `X אני`, the doxology
+   `X – תְּהִלָּה!`, the fitness, wisdom, justice and school words), and its Psalm gates apply (`ur3_tools.py` gives the
+   hymns the canon's RESERVED_C). Then this corpus's §12 (the Uruk cycle: Lugalbanda, Ninsumun, Kulaba, the journey and
+   messenger formulas) and the temple corpus (royal and building words).
+2. **The Death of Ur-Namma (project 13):** the netherworld corpus (`../העולם-התחתון/renderings.md`: *kur* = `הָאָרֶץ`,
+   never `שְׁאוֹל`; Ereškigal, Nergal, Namtar, the cult of the dead), the Death of Bilgameš (`../אפוס-גילגמש/renderings.md`
+   §23: a king's death, his gifts to the netherworld's gods – the closest text; the refrain `X – שכב, ולא יקום עוד.`),
+   the city laments (`../קינות-על-ערים/renderings.md`: the lament words, *ud* `סְעָרָה`, *er₂* `דִּמְעָה`, *i-lu* …), and
+   Ur-Namma's own law prologue (`../חוקים-ובריתות/6-…`: his name and epithets, the orphan/widow formula).
+3. **The King List and the Rulers of Lagaš (project 14):** the flood references (`../סיפורי-המבול-המסופוטמיים/6-אזכורי-המבול/`
+   §1 = KL 1–47, §4 = RL 1–31, 99–108, 117–124) bind their formulas, and **their lines are already in the skeletons**
+   (copied with their apparatus): revise a copied line only by the later rules, and then the coordinator revises the
+   flood references identically (`ur3_tools.py verify KL|RL` checks the identity).
+
+### 14.1 Names (★ = vocalized at every occurrence; checked by TRAPS)
+| Source | Hebrew | Notes |
+|---|---|---|
+| Šulgi; Ur-Namma; Amar-Suen; Šu-Suen; Ibbi-Suen | שׁוּלְגִּי; אוּר־נַמָּה (plain `אור־נמה`, 55× in the law corpus; `אורנמה` is a trap); אֲמַר־סוּאֵן; שׁוּ־סוּאֵן; אִבִּי־סוּאֵן | |
+| Ninsumun; Lugalbanda; Bilgameš (Šulgi's "brother") | נִינְסוּמוּן; לוּגַלְבַּנְדָּה; גִּלְגָּמֶשׁ (the Sumerian poems' form, `3-השירים-השומריים/`, 474×; corrected at the KL1 merge – `בילגמש` is a minority form) | §12; `../אפוס-גילגמש/renderings.md` §23 |
+| Urim ★; Nibru; Unug; Kulaba; Kiš ★; Lagaš; Girsu; Eridug; Isin; Larsa; Akšak; Agade ★; Mari ★; Ḫamazi | אוּר; נִיפּוּר; אוּרוּךְ; כּוּלַבָּה; כִּישׁ; לַגַשׁ; גִּירְסוּ; אֶרִידוּ; אִיסִין; לַרְסָה; אַכְשַׁךְ; אַגָּדֶה; מָארִי; חַמָזִי | the canon §1, the flood references; `לגש` unvocalized reads "to approach" – vocalize at the first occurrence per entry block |
+| Elam; Anšan; Marḫaši; Simaški; Gutium; Martu (Amorites); Subir | עֵילָם [cognate, Gen 10:22]; אַנְשָׁן; מַרְחַשִׁי; שִׁימַשְׁכִּי; גּוּטִיּוּם; מַרְתּוּ; שׁוּבִּיר (the canon's form) | `מרתו` (Martu) reads "his bitterness": vocalize |
+| Nanna ★; Suen; Ningal; Utu ★; Inana ★; An ★; Enlil; Ninlil; Enki; Ninḫursaĝa; Nisaba; Ninurta; Nuska | as the canon §1 | |
+| Ereškigal ★; Nergal; Namtar; Ninazu; Ningišzida; Dumuzid; Gilgameš in the netherworld (*bil₃-ga-mes*); Ḫuškia; Nungal; Ninĝišzida's throne-bearer | אֶרֶשְׁכִּיגַל; נֵרְגַּל (corrected at the UN1 merge); נַמְתָּר; נִינְאָזוּ; נִינְגִּישְׁזִידָה; דּוּמוּזִי; גִּלְגָּמֶשׁ; חוּשְׁכִּיָּה; נוּנְגַּל | the netherworld corpus |
+| the King List's kings | transcribed from ETCSL as the flood references do (`אֲלוּלִים`, `אֶנְמֶנְלוּאַנָּה`), vocalized at the first occurrence; a biblical-looking name is a trap to note, never assimilated (Etana `אֵתָנָה`, Enmerkar `אֶנְמֶרְכַּר`, Lugalbanda, Dumuzid, Gilgameš `גִּלְגָּמֶשׁ`, Sargon `סַרְגּוֹן`, Ku-Baba `כּוּ־בָּבָא`) | names already fixed in other projects keep their form |
+The rest: transcribed from the base and recorded in the part's proposals.
+
+### 14.2 Formulas (the first copy fixes them; checked after the merge)
+| Source | Hebrew | Where |
+|---|---|---|
+| KL *mu N i₃-ak*; *N lugal / mu-bi N ib₂-ak*; *X{ki} ba-šub*; *nam-lugal-bi Y-še₃ ba-de₆*; *nam-lugal an-ta ed₃-de₃-a-ba* | `עשה N שנה.`; `N מלכים – / עשו שנותיהם: N.`; `X נפלה,`; `מלכותה – לY / הובלה.`; `כאשר המלוכה ירדה מן השמים,` (the flood references, binding) | KL passim |
+| KL *X{ki} {ĝiš}tukul ba-an-sag₃* (a city "struck with weapons") | the first copy (KL 93) fixes it | KL passim |
+| KL *X dumu Y-ke₄* "X, son of Y"; *lu₂ …* epithets ("a shepherd", "a fisherman") | the first copy fixes them | KL |
+| the hymns' self-praise *X-me-en*; *ĝe₂₆-e* | `X אני`; `אני` (canon §5.1) | SHB–SHX |
+| the doxology *X za₃-mi₂* | `X – תְּהִלָּה!` | the hymns' ends |
+| *gu₃ … de₂*; *inim … gi₄* | `פונה אל`; `משיב … דבר` | passim |
+| UN's lament refrains (Ur-Namma's laments 166–196) and the gift list (each god's gift) | the first copy fixes them; command ↔ execution in the same words and order (§5.2) | UN |
+
+### 14.3 Key terms (pre-set; grep before changing)
+*nam-lugal* `מלוכה` in KL (the flood references), `מלכות` in the hymns (canon §2) – kept by text, noted; *bala*
+`תְּקוּפָה` (harmonization 2026-11-09); *lugal* `מלך`; *ensi₂* `מושל`; *sipad* `רועה`; *a-ma-ru* `מבול` [equivalent]
+(gated: only *a-ma-ru*); *ki-mu-ra* / *ki-maḫ* `קבר` (gated: the burial); *kur* `הָאָרֶץ` (the netherworld; never
+`שְׁאוֹל`); *gidim* `אִט` ★; *ki-sikil* `עַלְמָה`; *dam* `בן־זוג` / `רעיה`?: the translator of SHX decides
+(gated: `רעיה`, `חתן`, `דודי` only with *dam*, *nitalam*, *e₂-gi₄-a*, *mu-ud-na*); *e₂-dub-ba-a* `בית הטבלה`;
+*dub-sar* `סופר`; *maš₂-šu-gid₂-gid₂* `הַבּוֹחֵן` (= *bārû*, the wisdom corpus); *eme* `לָשׁוֹן` (§0.3); *kaskal* `דרך`;
+*danna* `בֵּרוּ` ★ (Gilgameš; the double hour of Šulgi's run).
+
+### 14.4 Reserved and gated (RESERVED_U in `ur3_tools.py`, every key; the hymns also RESERVED_C of the canon)
+- **Never in a `>` line** (apparatus only): `תולדות` (Gen 5:1), the begetting verbs `ויחי` / `ויולד` / `הוליד`
+  (Gen 5; 11 – the King List has "son of", never "begot"), `ממלכה` (`וַתְּהִי רֵאשִׁית מַמְלַכְתּוֹ בָּבֶל` (בראשית י:י)), `מלאך`, `נביא` /
+  `נבואה`; and the canon's Psalm words (`הלל`, `משיח`, `צדק`, `חסד` …) in every key.
+- **Gated:** `מבול`, `אחר(י) המבול` only *a-ma-ru*; `ציד` / `צייד` only a hunting word (Gen 10:9 `גִּבֹּר צַיִד`: KL
+  has no hunter, Šulgi B hunts); `קבר` / `קבורה` only *ki-mu-ra*, *ki-maḫ*; the Song of Songs' `דודי`, `רעיתי`, `חתן`
+  only the marriage words (SHX; `כלה` is free: it is also "finished"); `גיבור` (the canon's gate: *ur-saĝ*, *kalag* …).
+- **Traps:** Ur-Namma `אוּר־נַמָּה` (written as one word `אורנמה`, "Ur-Namma" reads as "light"), the canon's (Keš,
+  Nanna, Agade, Dagan) and the corpus-wide ones (Inana, Utu, Urim, An, Sumer, *me*).
+
+### 14.5 What to look for ("look for", never "translate as")
+- **The King List:** kingship "descending from heaven" and passing from city to city (Gen 10:8–12, Nimrod's kingdom);
+  the reign lengths shrinking after the flood (Gen 5; 11:10–32; Ps 90:10); the epithets of humble origins (a shepherd,
+  a fisherman, a cupbearer, the tavern-keeper Ku-Baba – 1 Sam 9; 2 Sam 7:8; Amos 7:14); Etana "who went up to heaven"
+  (§10); Gilgameš "whose father was a phantom"; a city "struck with weapons" and kingship carried away (Dan 2:21;
+  4:14, the Most High rules the kingdom of men); the single line of kingship that ignores parallel dynasties – the list as
+  ideology (the books of Kings' synchronisms; 1 Kgs 14:19–20 summary formulas `וַיִּמְלֹךְ … שָׁנָה`, ↔ *mu N i₃-ak*).
+- **The Rulers of Lagaš:** mankind without tools after the flood (Gen 9:20; 4:20–22); the rulers who dig canals.
+- **The Šulgi hymns:** the king's run Nibru–Urim in one day (1 Kgs 18:46; 2 Sam 18:19–27); the king at school, who knows
+  the scribal art, music, languages, omen-reading (1 Kgs 5:9–14 Solomon; Dan 1:4, 17); the king as judge (1 Kgs 3:16–28;
+  Ps 72); the lion hunt (1 Sam 17:34–37); the king's divine birth and his "brother" Bilgameš (Ps 2:7; 2 Sam 7:14); the
+  sacred marriage with Inana in Uruk (SHX; the Song of Songs [divergence]; Ps 45); the hymn that asks to be recited for
+  ever (Ps 72:15–17; Ps 89).
+- **The Death of Ur-Namma:** the king who dies in battle and is "abandoned like a broken jar" (Jer 22:28; 2 Kgs 23:29–30
+  Josiah); the burial with his donkeys and chariot, the gifts to each netherworld god (1 Sam 28; Isa 14:9–20, the kings
+  of Sheol who greet the dead king); the king's own lament from below – his house unfinished, his wife unembraced (Deut
+  20:5–7; 28:30); the justice of the gods questioned (Job; Eccl 9:2); Ur-Namma made a judge in the netherworld beside
+  Gilgameš.
+
+### 14.6 The plan of the parts (one agent at a time; the coordinator merges proposals into §14.7 after each part)
+| Part | Lines | Translator |
+|---|---|---|
+| KL1 | the King List 48–431 with A–D (388 new; 1–47 copied) | translator A |
+| RL1 | the Rulers of Lagaš (106 new; 49 copied) | A, resumed |
+| SH1 | Šulgi B (385) | translator B |
+| SH2 | Šulgi C (253) + D (262) | B, resumed |
+| SH3 | Šulgi E (221) + X (155) | B, resumed |
+| UN1 | the Death of Ur-Namma, both versions (396) | translator C |
+Then independent fidelity reviewers (as time allows: the hymns; UN; KL + RL), and the coordinator's consistency pass.
+
+### 14.7 Merged from the parts
+**KL1 (the King List 48–431, A–D; translator A; merged 2026-11-15).** 388 entries, three passes; `verify KL` OK,
+excerpt OK. Its formulas, words, occupations and the names' first-occurrence forms are binding as written in
+`14-רשימת-המלכים-השומרית/project--KL1.md` ("Proposals"): above all *X {ĝiš}tukul ba-an-sag₃* = `X בנשק הוכתה,`;
+*PN dumu X-ke₄* = `PN, בן X`; *lugal-am₃* = `היה מלך,`; *ab-ba-ni X* = `אביו – X,`; *šu-niĝin₂* = `סך הכול`; *bala*
+`תקופה`; *tukul* `נשק`; *sag₃* `הכה`. Coordinator's decisions: (1) Gilgameš = `גִּלְגָּמֶשׁ` (the Sumerian poems; §14.1
+corrected); (2) Etana = `אֵתָנָה` (the corpus form), applied to the flood references' notes (§1 47, §5 9) too; (3) the
+mark `{N}` for a number taken from another manuscript than the composite's lead (ETCSL's notes) is accepted – it is
+the guidelines' recension-tag brace (§6.8) used around words, and the intro explains it; (4) KL 1 `[המלו]כה` →
+`המלוכה` (only the prefix *nam-* is restored: the partial-restoration rule), applied to both copies; KL 43 `בְּכִישׁ`
+applied to the flood references §1 (`annotated.rtl.md`, `translation.rtl.md`); (5) gate bugs fixed in `ur3_tools.py`:
+the corpus-wide `פדה` gate licensed by *pad₃* (Meš-Ane-pada), `בור` by Būr-Suen; a line made only of vocalized names
+(≤ 4 words) is exempt from the "fully vocalized" check (a hook `VOC_EXEMPT` in `canon_tools.py`). The translator's
+written-around spellings `מֶשְׁאַנֶּפַּדָּא`, `בּוּרְסוּאֵן` stay (both are fair transcriptions).
+
+**RL1 (the Rulers of Lagaš, 106 new entries; translator A, resumed; merged 2026-11-15).** Three passes; `verify RL`
+OK. Its proposals (`14-רשימת-המלכים-השומרית/project--RL1.md`) bind. Coordinator's decisions: its 10 revisions of the
+copied lines applied to the flood references §4 (`annotated.rtl.md`, `translation.rtl.md`): *{gi}dusu* `סל` alone
+(12 `הסל`, 108 `סלים`: the Sumerian has no *saḫar*, the `עפר` gate was right), 100 *igi ḫuš* read, 103 / 118 plene,
+20 `לַגַשׁ`, `…` for `...`; *kabar* `רועה־בקר` kept apart from *sipad* `רועה`; `אלוהו (האישי): X,` keeps the
+parenthesis in every copy (a formula); the `גן` gate licensed by *gana₂* (`ur3_tools.py`).
+
+**SH1 (Šulgi B, 385 entries; translator B; merged 2026-11-15).** Three passes; `verify SHB` OK. Its proposals
+(`12-מזמורי-שולגי/project--SH1.md`: the refrain *niĝ₂ ak-a-ĝa₂ … ga-buluĝ₅*, `מיום מתי – עד ימים רחוקים –`, `מאחר ש…
+בידי מצוי`, `לאם אשר ילדה אותי, נִינְסוּמוּן –`, `של זרועי – אֵלַת־הַמָּגֵן היא; של חוזקי – שירו הוא.` and ≈ 90 words)
+bind SH2–SH3. Coordinator's decisions: (1) Subir = `שׁוּבִּיר` (the canon's form, which binds the hymns; §14.1's
+`סוּבִּיר` corrected; SHB to be aligned by its translator in SH2); (2) the weapons as drafted: *šukur* `חנית`,
+*ĝiš-gid₂-da* `רומח` (the proverbs' *šukur* `רומח` is a split for the lead), *im-dug* `כדורי־הטיט`, *dur₁₀* `קרדום`;
+(3) *unken* `כינוס` (Akk. *puḫrum* keeps `אספה`); (4) kept: *tillug* / *am-si* both `פיל` (a split by sense, noted);
+(5) gate fix in `ur3_tools.py`: the verb `שבר` (`שבור`, `לשבור`) no longer trips the `בור` gate.
+
+**SH2 (Šulgi C 253, Šulgi D 262; translator B, resumed; merged 2026-11-16).** Three passes; `verify SHC`, `SHD`, `SHB`
+OK; SHB aligned to `שׁוּבִּיר`. Šulgi C: ETCSL's English covers only A1–A17, B1–B16 – 182 entries are our own reading
+from the morphology (marked `?`, `*…*`). Its proposals (`12-מזמורי-שולגי/project--SH2.md`) bind SH3. The vow (SHD
+211–234) and its fulfilment (331–348) in the same Hebrew, person and tense changed (the vow's restored `[פיזרתי]` /
+`פיזר` is the one intended "same source, different Hebrew"). Coordinator's decisions: (1) *tun₃* keeps `קרדום` (the
+canon); *dur₁₀* (alone and in *dur₁₀-gag*) = `כשיל` (Lugalbanda's precedent; SHB 341 to be aligned in SH3);
+(2) kept by sense, noted: *uš₂* / *u₃-mun* both `דם`, *ki-ur₃* / *šubtum* both `מאורה`; (3) gate fixes in
+`ur3_tools.py`: `הַבְּדִיל` "the tin" licensed by *nagga*, `קטורת` by *šim*; `שבו` "in it" is written vocalized `שֶׁבּוֹ`
+(the canon's gate_view lets it pass).
+
+**SH3 (Šulgi E 221, Šulgi X 155; translator B′, a new agent after the quota stop – the first could not be resumed;
+merged 2026-12-18).** Three passes; `verify SHE`, `SHX` OK. It followed SH1–SH2's strings (`project--SH1.md`,
+`project--SH2.md`, `lexmap`). Its proposals (`12-מזמורי-שולגי/project--SH3.md`: the refrain `– עליהם שמו ושמו.`, `שלא
+יעבור מן הבינה, שמן הפה לא ייפול`, `מקום־הטקס`, `מקדש־הסהר`, the fate formulas `לשולגי, הרועה הנאמן של שׁוּמֶר – גורל
+גוזר:` / `גורל טוב – אגזור לו!`, ≈ 90 words) bind. Coordinator's decisions: (1) **§14.5 corrected:** Šulgi X has no
+Gilgameš and no marriage words – it is a voyage of four fates (Inana in Emesal, Utu, Ninazu, Nanna); the `dam` row of
+§14.3 stays open (no occurrence in these texts); (2) SHE 249 follows the grammar (the singer comes to the scribe),
+against ETCSL – a finding, noted; (3) ≈ 15 obscure lines left word for word and marked uncertain – accepted; (4) gate
+fix: `מרטיט` / `הרטיט` "make tremble" no longer trips the `טיט` gate (`ur3_tools.py`); SHX 113's `מרטט` may stay.
+
+**UN1 (the Death of Ur-Namma, 396 entries – the Nibru version and the Susa version, copied where the Sumerian is the
+same; translator C; merged 2026-12-18).** Three passes; `verify UN --strict` OK. Its proposals (`13-מות-אור-נמה/project--UN1.md`:
+the gift formula `הרועה אוּר־נַמָּה – בהיכלו – מגיש.` / `בהיכלה` for a goddess – the intended "same source, different
+Hebrew"; the laments' refrains) bind. Its פירוק segments end with `("…")` so that `lexmap` reads them. Coordinator's
+decisions: (1) Ninsumun = `נִינְסוּמוּן` in these Sumerian texts (the canon, Šulgi A–X; the Akkadian epic's and the
+Bilgameš poems' `נִינְסוּן` noted, a split by language for the lead); (2) Nergal = `נֵרְגַּל` (the Cuthaean Legend §11.1,
+the majority; §14.1 corrected); (3) the road words by source word: *ḫar-ra-an* `אורח`, *kaskal* `דרך`, Susa *a-ra₂*
+`נוהג`; *za-ḫa-da* `מַעֲצָד` (`כֵּילַף` is Akk. *kalappu*'s); (4) tool fixes (`ur3_tools.py`): the canon's Psalm gates now
+apply to every key, as §14.4 says (they had been given to the hymns only; KL, RL, UN pass them – the King List's Meš-ḫe
+`מֶשְׁחֶה` licensed past the `משחה` gate); `כפר־בר` "like a wild bull" no longer trips the `כפר` gate (UN's `כמו פר־בר`
+may stay); `מָגֵן` "shield" no longer trips the `גן` gate (Magan `מָגָן` keeps it).
+
+**Review R1 (SHB, SHC; 2026-12-18).** SHB 6 lines (brackets on a restored *-me-en*, *marû* tense, an added word),
+SHC 32 (25 empty `[ ]` → `[…]`, person / mood, omissions, the sunrise formula `נגה` as §12); details in
+`project--SH1.md`, `project--SH2.md`. Coordinator's decisions: (1) SHC A106 takes SHB 123's formula `כאחי ורֵעִי, X –`
+(`גִּלְגָּמֶשׁ`); the vocalized-line exemption of `ur3_tools.py` now covers any line of ≤ 4 words; (2) a compound verb
+(*N + V*) whose nominal half alone is restored: bracket only the Hebrew word(s) that render the restored half (the
+partial-restoration rule applied word by word); (3) the SHC lines that ETCSL leaves untranslated stay cautious readings,
+to be re-read against a newer edition (the report).
+
+**Review R2 (SHD, SHE, SHX; 2026-12-18).** SHD 46 lines (43 brackets: 22 empty `[ ]` → `[…]`, 11 standing words
+unbracketed, 5 restored verb stems bracketed; *kur-re* restored to 151; *gaba-ĝal₂* `התקיף`), SHE 17, SHX 8 (mostly
+consistency: SH3 had drifted from SHB–SHD and the canon). **These strings replace SH3's Proposals where they differ:**
+*maškim* `נְצִיב` (the 2026-11-15 harmonization), *nu-banda₃* `ממונה`, *an-ur₂* `שורש השמים`, *ilar* `מקל־הקלע`,
+*ušum* `צפע`, *dub₂* `הרעיש`, *ki-in-dar* `סדק־הסלע`, *sumun₂* `פרת־בר`, *a* `מים` (`זרע` is *numun*'s), *mitum*
+`מִתּוּם`; *ḫul-du*, *rib*, *šita₂* as the canon. Coordinator's decisions: (1) the bracket rule (R1 + R2): a restored
+ending, or *-me-en* alone → no bracket; a restored verb stem → the Hebrew verb bracketed; a compound verb with only its
+nominal half restored → only that word bracketed; an empty lacuna `[…]`; (2) the drums take the canon's names (SA 53):
+*šem₅* / *si-im* `תוף־השֶׁם`, *a₂-la₂* `תוף־האָלָה` (SHD 366, SHE; applied by the coordinator); (3) SHC A109 *lu₂
+ḫul-ĝal₂* `איש הרע` stays – another word than *ḫul-du* `עושה־הרע`; (4) the intros' legends now list `[…]`; (5) SHX's
+notes may speak of "sacred marriage" as the scholars' term, the text itself has none (§14.5).
+
+**Review R3 (UN; 2026-12-18).** 21 lines (13 brackets by the rule above, 2 tense – 14 *marû* `אינו יוצא`, 28 *ḫamṭu*
+`לא צמח` –, 6 wording: 196 `בדיני` (`משפט` is gated; *di* `דין`), S.B8 `לא יקום עוד` as the Death of Bilgameš's refrain);
+104 Dumuzid / `תַּמּוּז` tagged [cognate] (the name), [absent] (the motif); the Susa = Nibru identity checked line by
+line. Coordinator's decisions: (1) *mitum* = `מִתּוּם` (transcribed) in every text of this run – UN 88, S.C21, S.C25 moved
+from `אַלָּה` (which is the prophecies' *narʾantu*); the Lament for Ur's `מֵפִיץ` is a split for the lead; (2) a
+half-restored noun (*ki-en-[gi]*, *dub-[sar]*): the partial-restoration rule – if a root syllable of the word is
+preserved, no bracket; if only a determinative or a prefix survives, the whole word in brackets; (3) *ba-ra-* (negative
+in 180, 210; the plain prefix chain *ba-* + *ra-* in 6–7, 18, 182) and 194's *ḫe₂-* + *ḫamṭu* read as a wish are left
+as drafted, recorded as open readings in the report.
+
+**Review R4 (KL, RL; 2026-12-18).** KL 8 lines (restored `[עשה]` / `[מלך]`, Kiš ★, `3 ימים ו־1/2`), RL 9 (brackets,
+`נתן (להם)`, `לָעוֹלֶה` vocalized beside the offering); every KL number checked against ETCSL by script: equal. RL 99 and
+102 revised in the excerpt too – applied to the flood references. Kept: `PN, בן Y` (KL) / `PN, בן Y,` (RL), punctuation
+only; KL 353A Šumer unbracketed (*⸢ki⸣* survives). **Projects 12–14 complete (first draft)**: report `../reports/round-9/run-2.md`.
+
 ## Changelog
+- 2026-11-15 / 12-18: §14 Ur III kingship (projects 12–14: SHB SHC SHD SHE SHX, UN, KL, RL) – what binds, names, formulas, key terms, gates, what to look for, the plan; §14.7 the merges of six parts and four reviews.
 - 2026-11-07: §12.6.1–§12.6.5 merged after each part (LC1, LC2, LZ1, LZ2, ES); *alan* reversed to `פֶּסֶל` (§12.6.3).
 - 2026-11-07: §12 the Uruk cycle (projects 5–7: LC, LZ, ES) – names, grammar, formulas, reserved and gated words, the plan of the parts; fixed by the Round 6 run 3 coordinator before the first part.
 - 2026-11-02: §11.7 the 2026-11-02 harmonization (*aggu* `קֶצֶף`).
