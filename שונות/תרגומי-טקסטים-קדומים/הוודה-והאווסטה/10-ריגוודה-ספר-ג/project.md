@@ -585,5 +585,154 @@ for `חבט` / proposed `חבץ` were rewritten to the ruling (§11.31). `build 
 - The part-3 section above still records `חבט` in Decisions / Open decisions / Proposals as the translator's history;
   §11.31 supersedes it.
 
+## RV3.30–3.33 (part 4: Indra 3.30–3.32 and the poet and the rivers 3.33; translator 4, Round 9 run 1)
+
+### Scope
+RV 3.30–3.33, 296 pādas: Indra 3.30 (88; "where are those heroic deeds of yours?"; 22 = the first copy of F13), 3.31 (88;
+the birth riddle of 1–3 and the cows in the rock: Saramā, the Aṅgirases), 3.32 (68; the midday pressing), 3.33 (52; the
+dialogue of the poet, "son of Kuśika", with the rivers Vipāś and Śutudrī). Four annotated files, four intros, built
+(`build RV3.30-33`); `verify RV3.30-33 --strict`: no problems (0 repeated-line differences); `check_bible_quotes.py` on
+all my files: 0 problems. `selftest` stops on the missing TITUS base (`sb_1.8.1.tsv`), as recorded by part 3.
+
+### Sources consulted
+The Zurich text and morphology (`data`); Grassmann (`gra`) and Monier-Williams (`mw`) for the hapaxes and hard words
+(*śuná* / *śū́na*, *alātr̥ṇá*, *yāmakośá*, *kúṇāru*, *sahádānu*, *prareká*, *salalū́ka*, *kī́vant*, *naptī́*, *séka*, *tā́nva*,
+*nidhā́na*, *śiśnátha*, *sphigī́*, *amarmán*, *manthín*, *sárgatakta*, *kiṃyú*, √*hās*, √*śvañc*, √*ghuṣ*, *pariṣád*,
+*adhoakṣá*, *śámyā*, *yóktra*, *vyènas*); `freq RV3.30-33`, `lexmap` and `grep --all` for every recurring lemma; after
+drafting each hymn `tr` (Griffith, Grassmann, Geldner, Elizarenkova, Renou; quoted only from its output). **Jamison not
+consulted** (not on this VM; the files' headers say so). No other authority is cited.
+
+### Decisions
+- **F13 kept as pre-set** (3.30.22 = 3.31.22 = 3.32.17, identical; the formulas pass `verify`). *śunám* is *śuná* (accent
+  on the second syllable): Grassmann "Gedeihen, Wohlergehen, Glück, Segen", with √*hū* "zum Gedeihen" at exactly this
+  place ({264,22}); MW "growth, success, prosperity"; Geldner "Um Glück", Renou "Pour la chance". `למזל` stands. Book 2's
+  `חוסר` belongs to *śū́na* "lack" (Grassmann's separate entry), which Book 3 has at 3.33.13d (`אל חוסר`): the two words
+  are kept apart and the note at both places says why. Zurich lemmatizes Book 2's *śū́na* lines as *śuná* (2.27.17b,
+  7.1.11a): a lemma slip for `lexmap`, not a Hebrew collision. F13d carries `[היתר שם: וְרִטְרָה …]` (the Vṛtra name row
+  fires on the plural *vr̥trā́ṇi* in Book 3), as does 3.30.4b.
+- ***índrasya kárma súkr̥tā purū́ṇi*** (3.30.13d = 3.32.8a; 3.34.6b later): `מעשי אינדרה – עשויים היטב, רבים.` – a nominal
+  sentence that works both after 3.30.13c's colon and as 3.32.8a's statement (Geldner and Renou read both as "Indra's
+  many deeds are well done").
+- **3.33, the speakers** in the headings, by content (Geldner, Renou): narrator 1–2, the poet 3, the rivers 4, the poet
+  5, the rivers 6, the poet 7, the rivers 8, the poet 9, the rivers 10, the poet 11, the crossing 12–13. The text does not
+  name Viśvāmitra (5d "son of Kuśika"); the intro and note say "according to tradition". Names: Vipāś `וִיפָּאשׁ`,
+  Śutudrī `שׁוּטוּדְרִי`, *kuśikásya sūnúḥ* `בן קוּשִׁיקָה`, *bharatā́ḥ* `בני בְּהַרַטָה`, Savitṛ `סַוִיטָר`; *yāmaḥ* (6d)
+  `[היתר שם: יָמָה …]`. 10cd: *pīpyānā́ yóṣā* `כנערה גואה` (√*pī* `גאה`, *yóṣā* `נערה`), *kanyā̀* `עלמה`, √*śvañc* middle
+  `אתרכן` (Grassmann "sich … zuneigen, sich ihm hingeben"; new).
+- **The vr̥trá rule** (renderings §5.5): neuter plural `מחסומים`; masculine singular = the serpent `וְרִטְרָה` (3.30.8c,
+  3.32.4c, 6a, 3.33.6b).
+- **New or confirmed recurring words** (Book 7 / 2 / 3 precedents followed where `lexmap` had them): √*manth* →
+  *manthín* `החבוץ` (the churned soma, 3.32.2a; §11.31); *sómapati* `אדון־הסוֹמָה`; *mā́dhyaṃdina sávana* `סחיטת
+  הצהריים` (3.28); √*pruth* `נחר`; *márman* / *amarmán* `מקום פגיע` / `חסר־מקום־פגיע`; *sphigī́* `ירך`; *kṣám* `תבל`;
+  √*vr̥* 1 "cover, obstruct" `חסם` (3.32.6d, 9d, 16b; 3.33.4c – the root of *vr̥trá* `מחסום`; *ápa* √*vr̥* "open" `פתח`);
+  √*viṣ* 2 `הכין` / `מוכן` (Book 7); *pariṣád* `הצרים־סביב`; *paridhí* `גדר`; √*rad* `חפר`; *prasavá* `האצה` (√*sū*);
+  *sárgatakta* `השועט־בזרם`; *yugá* `עידן` (Book 7); √*ghuṣ* `השמיע`; *supārá* `נוח לחצייה` (Book 7); *adhoakṣá* `מתחת לסרן`; *śámyā* `יתד־העול`; *yóktra* `רצועה`; *áduṣkr̥t* `שלא עשה רע`; *vyènas* `שאין בו עוון`
+  (*énas* `עוון`); *aghnyá* m. du. `השוורים שאין להורגם`; *grā́ma* `מחנה` (Book 7); *jénya* `בת־המולד` (Book 7 `המולד`);
+  *nidhā́na* `בית־גנזים` (*nidhí* keeps `מטמון`); *tā́nva* `בן־הגוף`; *naptī́* `נכדה`; *séka* `שפיכה`; *ákṣarā*
+  `הבלתי־כלה (?)` (KU); *śiśnátha* `התקפה`; *skámbhana* `עמוד־תמך`; *vásudhiti* `משכן־הטוב` (Book 7); *carátha* `הנע`;
+  *dhánutar* `רץ`; *sányaṃs* `ישן יותר`; *mahā́vrāta* `בעל־החבורה־הגדולה` (*vrā́ta* `חבורה`, 3.27); *tuvikūrmí*
+  `עצום־המעש`; *ŕ̥ghāvant* `המתפרע` (`סוער` is *śuṣmín*'s); *yāmakośá* `ארגזי־המסע (?)`; *alātr̥ṇá* `שאינו מוסר דבר`;
+  *kúṇāru* `משותק־הזרוע` (an adjective, Grassmann; Geldner / Renou a name, in the note); *prareká* `עודף` (√*ric*);
+  *hántva* `ראוי־להריגה`; *kī́vant* `עד כמה`, *salalū́ka* `מהסס (?)`; *kārúdhāyas* `מזין־הפייטנים`; *séktar* `יוצק`;
+  *kaláśa* `כד`; *iṣáyant* `נותן־רענון`; √*śās* `מורה` (3.31.1a; Book 7 `כוון` is also √*r̥j*'s `מכוון` – kept apart here).
+- **Corrections inside the part during the passes:** 3.30.9a *iṣirá* `המרעננת` (Book 7; the draft had `נמרצת`); 3.31.6c
+  and 3.33.6c √*nī* `הנהיג` (§11.15; the draft had `הוביל`, √*vah*'s); 3.32.9d *śarád* `הסתווים` (Book 7); 3.32.5b
+  *śáśvant* `לאין ספור` (Book 7); 3.33.5a √*ram* `נרגענה` (Book 7 `נרגע`); 3.31.4c, 3.32.4a, 7c, 9a, 3.33.4d, 11c:
+  words outside `( )` and pronouns put in brackets or tied to their source word.
+- **Repeated lines:** 3.31.18cd = 3.1.19ab (copied); 3.32.8c ≈ 10.121.1c (copied, *yáḥ* for *sá*); 3.33.3d ≈ 10.17.11c
+  (copied where identical); 3.31.16c ≈ 3.1.5b, 3.30.2c ≈ 3.1.20c, 3.31.14d ≈ 3.30.21d (aligned). First copies for later
+  parts: 3.30.20 = 3.50.4 (all four pādas), 3.30.13d = 3.34.6b, F13 (3.34–3.50).
+- **Escapes:** `[היתר שם]` for *vivásvatī* "the shining one" (3.30.13b, not Vivasvant), *bhága* "portion" (3.30.18d, 19a),
+  *saraṇyú* "rushing" (3.32.5d, not Saraṇyū), *yāmaḥ* (3.33.6d), the plural *vr̥trá*; `[סטייה מן הנוסחה]` at 3.32.11a: F2
+  in the second person (*áhann áhim* "you slew the serpent" `הרגת את הנחש`).
+
+### Open decisions for the user
+- 3.30.7a *dhā́yu* `סיפוק (?)` (Geldner "Genüge (?)", Elizarenkova, Renou: an object) against the Book 7 precedent
+  `הרעבים ()` (Grassmann "durstig"; Zurich NOM, an adjective): a split by reading.
+- 3.31.1–2 (the father and the daughter): the referents are disputed (Geldner: Agni's birth from Heaven's seed in his
+  daughter; Renou: Agni going to "his granddaughter"); the lines keep the source's words (`נכדת־הבת`, `השפיכה של הבת`)
+  and the notes give both.
+- 3.31.6ab (Geldner: direct speech, future; Renou: Indra the subject) – the Hebrew keeps the injunctive past with Saramā
+  as subject.
+- 3.32.14b *pā́rya* `המעביר` (Book 7) where Geldner has "entscheidend": kept for one Hebrew per lemma.
+- 3.33.13a Zurich's *hantu* PL with the singular subject *ūrmíḥ*: rendered singular (`יכה`); √*han* with yoke-pins as
+  object ("strike up", Geldner "emporheben") – `יכה`, not Book 7's `הרג` / `ריסק`.
+
+### Progress log
+- Drafted hymn by hymn from the Zurich data with a scratch generator (grammar decoded from the tags; meaning glosses from a
+  per-lemma table seeded from the corpus and then read and corrected lemma by lemma – 310 overrides, *ná* forced per
+  occurrence; the Hebrew per word by hand); each hymn saved, `fill`-ed and `verify`-ed as soon as drafted; `tr` read
+  after each draft.
+- **Pass (a) fidelity:** a coverage script (every unbracketed word of each line is a פירוק rendering, and the reverse):
+  six lines fixed (added copula and pronouns bracketed, 3.31.4c and 8c, 3.32.1b, 3c token alignment); the tenses and moods
+  re-read (injunctives by context, subjunctives `נשמע` / `אתכופף`, the optatives with `נא`, 3.30.18b's *-si* imperative in a
+  *yád* clause).
+- **Pass (b) consistency:** a script compared every lemma → Hebrew of the part with `lexmap` over the rest of the corpus
+  (84 flags; most inflection or folded homonyms); the fixes are listed under Decisions.
+- **Pass (c) Hebrew:** the generated `translation-RV3.30 … 33.rtl.md` read; the intros and "ההקשר" paragraphs re-read
+  against the lines and aligned (Kuṇāru not named, "the cow" not "the fresh one", "for him" removed, the river crossing
+  stated only as 11–12 have it).
+- §7.4 (the root חטא, `פשע`, `סליחה`, `וידוי`, `חרון`) and biblical idiom grepped in lines, notes and intros: none.
+- `build RV3.30-33`; `verify RV3.30-33 --strict`: no problems; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- **The questioning of the god** (3.30.3d "where are those heroic deeds of yours, bull?"; 17c "how long have you made
+  yourself a waverer (?)"): the poet challenges Indra to show his strength again.
+- **The cosmos in one hand and on one hip** (3.30.5d "only a fist for you"; 3.32.7cd Heaven and Earth "did not measure"
+  his greatness; 3.32.11d "with one hip you clothed the earth").
+- **The riddle of the cow** (3.30.14): "the raw one carries the cooked" – the warm milk in the living cow is one of
+  Indra's deeds (13d).
+- **Fire born of father and daughter** (3.31.1–3): a riddle of incestuous begetting, answered "Agni was born".
+- **The cows in the rock** (3.31.4–12): Saramā finds the breach, the seven poets sing it open, the rock "ripens its
+  embryo"; the light is "known out of the darkness"; the Aṅgirases' session is "even now" repeated.
+- **Song as a path** (3.31.5c "they found the whole path of order"; 9b "a path to immortality"; 19b "new I make … the one
+  born long ago").
+- **The sacrifice strengthens the god** (3.32.12 "the sacrifice helped your vajra in the serpent-slaying").
+- **The god who drank at birth** (3.32.9–10) and **the vital spot of the invulnerable** (3.32.4cd).
+- **The ferryman's call** (3.32.14d): both sides call Indra "as one going by boat".
+- **Persuading a river** (3.33): the poet does not command the waters; he flatters, explains, bows ("homage to you", say
+  the rivers), and the rivers consent "as a swelling young woman, as a maiden to a young man" – and ask in return to be
+  remembered in the song (8ab).
+- **The oxen who did no wrong** (3.33.13cd): the last care is for the draught animals.
+
+### Key parallels
+- 3.30.5d – [equivalent] Isa 40:12 `מִי מָדַד בְּשָׁעֳלוֹ מַיִם וְשָׁמַיִם בַּזֶּרֶת תִּכֵּן`: the cosmos in the god's
+  hand (here a fist that closes on it).
+- 3.32.7d – [equivalent] 1 Kgs 8:27 `הִנֵּה הַשָּׁמַיִם וּשְׁמֵי הַשָּׁמַיִם לֹא יְכַלְכְּלוּךָ`: the world too small
+  for the god.
+- 3.32.11a – [equivalent / divergence] Ps 74:13 `אַתָּה פוֹרַרְתָּ בְעָזְּךָ יָם`, Isa 27:1 `לִוְיָתָן נָחָשׁ בָּרִחַ`:
+  the god kills the serpent of the waters; here the serpent "lies around" the waters and his death frees them (with
+  Baal and Yamm, Marduk and Tiamat in the fifth-day dossier).
+- 3.33.12a – [divergence] Josh 3:16 `וַיַּעַמְדוּ הַמַּיִם הַיֹּרְדִים מִלְמַעְלָה … וְהָעָם עָבְרוּ נֶגֶד יְרִיחוֹ`:
+  a people crosses a river whose waters give way; in the Rigveda the rivers are persuaded by speech and consent.
+- 3.30.14b – [equivalent] Judg 14:14 `מֵהָאֹכֵל יָצָא מַאֲכָל וּמֵעַז יָצָא מָתוֹק`: a riddle of reversal and sweetness.
+- 3.33.8b – [equivalent] Ps 102:19, 78:6: the word kept for later generations.
+- Every parallel is a shared motif of cultures that never met (said in each bullet).
+
+### Proposals for the shared renderings
+- **F13 unchanged** (all four pādas as in §8): `למזל נקרא נא לבעל־השפע, אינדרה,` / `לגברי ביותר בפשיטה הזאת, בזכייה
+  בפרס,` / `השומע, העז, לסיוע בהתגוששויות,` / `ההורג מחסומים, מנצח־ההון.` – a §5.7 note: *śuná* `מזל` ≠ *śū́na* `חוסר`
+  (3.33.13d); the compounds of *bhága* keep `טוב־המזל` (*subhága*, Book 7; 3.33.3b) – a shared Hebrew root across two
+  lemmas that the coordinator may want to record.
+- **F13d and the Vṛtra row:** the §3.1 Vṛtra regex fires on every *vr̥trá* in Book 3 (the "(RV 1.32)" scope does not stop
+  it here): either scope the row to RV1.32 in the tool, or keep the escape in every F13d copy (done in 3.30–3.32).
+- ***índrasya kárma súkr̥tā purū́ṇi*** `מעשי אינדרה – עשויים היטב, רבים.` for 3.34.6b (translator 5).
+- **3.30.20 = 3.50.4** (first copy here) for translator 6.
+- **New recurring words:** √*vr̥* 1 `חסם` (with *ápa* `פתח`); √*viṣ* 2 `הכין`; *prasavá* `האצה`; *sárgatakta*
+  `השועט־בזרם`; *manthín* `החבוץ`; *márman* `מקום פגיע`; √*śvañc* `התרכן`; *vyènas* `שאין בו עוון`; *pariṣád*
+  `הצרים־סביב`; *kṣám* `תבל` (Book 7).
+- **Names in the files only** (no §3.1 row needed, no verifier hit): Saramā `סַרַמָא` (3.31.6a); *dhiṣáṇā* `דְּהִישַׁנָה`
+  (3.31.13a, 3.32.14a, as part 1).
+- **Splits for the harmonization:** *dhā́yu* `סיפוק (?)` / Book 7 `הרעבים ()`; *avamá* "nearest" `הקרובים ביותר`
+  (3.30.16a) / Book 7 `התחתון ביותר`; √*śās* `מורה` / Book 7 `כוון` (= √*r̥j* `מכוון`); √*jñā* `הכיר` (3.30.13c, 3.31.4b, 5d)
+  beside the corpus's `ידע`; *ūrvá* `מכלאה` also for "like a sea (?)" (3.30.19c; Geldner, Renou "Meer").
+
+### Lessons for the guidelines
+- **Check the accent of a formula word against the dictionary entry, not the lemma**: Zurich files *śū́na* "lack" under
+  *śuná* in Books 2 and 7, so `lexmap` showed F13's *śuná* with Book 2's `חוסר`; Grassmann's two entries (with the RV
+  places) separated them in one lookup.
+- **A coverage script (line words ↔ פירוק renderings) finds the added pronouns and copulas that reviewers have been
+  fixing**: six in this part, all fixed before the review.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)

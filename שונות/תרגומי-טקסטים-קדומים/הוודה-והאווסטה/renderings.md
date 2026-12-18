@@ -786,3 +786,13 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - 3.27.13b *tirás* `דרך` (Book 7). Left for the harmonization: 3.22.1c *sápti* `רתום` against Books 7 / 2 `סוס־מרוץ`.
 - Tool: `build`'s closing verify and the corpus-wide search skip units whose git-ignored base is missing (TITUS
   unreachable on a fresh VM); `selftest` still needs the ŚB base (its two ŚB test lines).
+
+### 11.32 RV 3.30–3.33 (Book 3, translator 4 = part 4; merged 2026-12-18)
+- F13 confirmed as pre-set (§8); *śuná* `מזל` (Grassmann "Gedeihen, Glück"), *śū́na* "lack" `חוסר` (3.33.13d; Zurich
+  files both under *śuná*); *subhága* `טוב־המזל` keeps its root (a second lemma on מזל, left for the harmonization).
+- *índrasya kárma súkr̥tā purū́ṇi* `מעשי אינדרה – עשויים היטב, רבים.` (3.30.13d, 3.32.8a; 3.34.6b follows); 3.30.20 is
+  the first copy of 3.50.4.
+- The Vṛtra name row fires on the plural common noun *vr̥trā́ṇi*: every F13d copy carries `[היתר שם: וְרִטְרָה …]`
+  (as Books 7 and 2 do for *vr̥trá* "obstacle").
+- 3.33: speakers in the headings; Viśvāmitra named only in notes and intro (the text says "son of Kuśika"). New: √*vr̥*
+  "cover" `חסם`, *manthín* `החבוץ`, *prasavá* `האצה`, √*śvañc* `התרכן`.
