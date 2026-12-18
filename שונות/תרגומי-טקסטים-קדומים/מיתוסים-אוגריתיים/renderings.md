@@ -827,3 +827,16 @@ run's later translators: *mḫr* (II) `מוכס` / *mḫr* (I) `מחיר`; *pḫ
 תלמיד אַתְנוּ־פּוּרְלִנִּי`. **Collisions settled by the coordinator:** *alt* (II) "support" moved from `עמודי` to `אַדְנֵי`
 (1.2 III:17, 1.6 VI:27; Job 38:6 `אֲדָנֶיהָ`), so *ʿmd* keeps its cognate; 1.17 I:16 *ḥnt* `בחנינתו` → `בחַנּוֹתוֹ`. Tool:
 the `גד` gate no longer reads `בגד` as ב־גד. (§9's test string for 1.169:10 is a gate test, not the drafted line.)
+
+### 13.7 Merged after translator 2 (project 8: KTU 1.85, 1.71, 1.72, 1.103, 1.140, 1.163, 1.78, 1.86, 1.127), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`8-ניחוש-ורפואת-סוסים/project.md`). **The recipe formula** (1.85, copied into 1.71, 1.72):
+*k X śśw* = `כי X סוס`, *ydk aḥdh w yṣq b aph* = `יוּדַךְ יחדו וְיוּצַק באפו.` (both passive: DULAT's *dkk* "be pounded";
+§13.2's active draft withdrawn). **The omen strings** (fixed at first occurrence): protasis `ואין X בו` (1.103), `כי תלד
+אישה` (1.140), *hm* `אם`; apodoses `המדינה תיספה`, `רעב יִכּוֹן במדינה`, `המלך יאחז את מדינת אויבו`, `האויב יספה את
+בהמת המדינה`, `המלך לא יפיק משפחה`, `האויב ישדד את המדינה`, `האלים ייטשו את המדינה`, `מדינת האויב תיספה`. *bnš* =
+`אֱנוֹשׁ` (always vocalized), pl. `בני אֱנוֹשׁ` – binding for the letters ("a man, personnel"); *at* (II) `אות`; *ḥdṯ* (II)
+"new moon" `חֹדֶשׁ`; *ḫyr* `חִיָּר`; *št* (II) `*שֵׁת*` (transcribed). About 70 more one-lemma renderings in the project's
+Proposals. **Collisions left as noted splits** (minor; for the lead): *ḥwt* `מדינה` here / *mdnt* `מדינות` (1.3 II:16,
+the cognate in the sense "town"); *ḥmr* `חמור` here / *pḥl* `חמור` (1.4 IV:5, 9). The translator drafted vocalized and
+stripped by script (a ★ breach, recorded; every line re-read).
