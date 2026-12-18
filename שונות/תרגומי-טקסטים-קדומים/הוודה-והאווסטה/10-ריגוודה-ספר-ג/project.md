@@ -543,5 +543,47 @@ with them.
 - **A form/lemma/tag comparison of every פירוק against the base** (a 40-line script) confirms a whole saved part in
   seconds and frees the reading for the Hebrew lines, the intros and the notes, where this part's errors were.
 
+### Review (reviewer 3)
+Independent fidelity review of all 316 pādas (2026-12-18; Jamison not consulted – not on this VM): every `>` line
+read beside its Zurich forms and tags and the per-word Hebrew of its פירוק (viewer script); a coverage script (every
+unbracketed Hebrew word of a line is a פירוק rendering); every meaning gloss of the part listed by lemma and read;
+`lexmap` over the part's lemmas against Books 7 / 2 / parts 1–2 (scripted; the flags were inflection, folded homonyms
+or the recorded splits); every Latin / Cyrillic quotation in the notes and intros checked against `tr` (the Grassmann
+and MW ones are dictionary entries); §7.4 and biblical idiom grepped in lines, notes and intros (none); F14 3.22.5 =
+3.23.5 = 3.1.23 (`verify` formulas); names vocalized at first occurrence; the intros and "ההקשר" paragraphs against
+the lines. **First, the coordinator's ruling of §11.31 applied:** √*manth* / *mathitá* `חבץ` in every line, פירוק,
+note, heading and intro of 3.9, 3.22, 3.23 and 3.29 (`נחבט` → `נחבץ`, `חבטו` → `חבצו`, `חִבְטוּ` → `חִבְצוּ`,
+`חובטים` → `חובצים`, `נחבוט` → `נחבוץ`, `לחבוט` → `לחבוץ`, `חבטה` → `חביצה`: *adhimánthana* `מצע־החביצה`,
+*sunirmátha* `חביצה טובה`; the heading of 3.29.5–9 `חִבְצוּ, גברים!`); the notes of 3.23.1a and 3.29.1a that argued
+for `חבט` / proposed `חבץ` were rewritten to the ruling (§11.31). `build RV3.9`. **Lines fixed: 8 by the ruling
+(3.9.5d, 3.23.1a, 2a, 3.29.1a, 1d, 5a, 6a, 12a) + 2 by review.** After the fixes: `build RV3.18-29`; `verify RV3.1-29
+--strict`: no problems (the two justified differences, 10.14.6d and 2.40.1d); `check_bible_quotes.py`: 0.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| 3.27.3b | `(ל)ריסון – של האֵל – (של) זוכי־הפרס!` | `(ל)ריסון – של האֵל – את זוכי־הפרס!` | *vājínaḥ* is ACC.PL (Zurich), the object of *yámam* ("to rein"); Geldner and Renou read it so ("deine, des Gottes, Siegesrosse zu lenken") – the note had claimed they read a genitive |
+| 3.22.2d | `סוער הוא, הזיו הזה, גועש, …` | `סוער (הוא) הזיו הזה, גועש, …` | *sá* was rendered twice (`הוא` and `הזה`); the פירוק now gives `הזה` |
+
+- **פירוק glosses:** *amŕ̥ta* N "בן אלמוות" → "אלמוות" (3.23.1d, 3.26.7b; 3.25.2b "אלמוות; בן אלמוות"); *dyū́n*
+  "שמים" → "יום, שמים" (3.23.2d, Hebrew `הימים`).
+- **Notes:** 3.27.3a √*śak* "לוכל" → "להיות מסוגל" (left over); 3.27.3b rewritten (above); two misquotes made exact:
+  3.25.3 Geldner ("… die allen Völkern gehörenden, unsterblichen Göttinnen", not "… die unsterblichen Göttinnen"),
+  3.27.3 Geldner.
+- **Intros / "ההקשר":** 3.28 intro "הגדל בנסך" (6a: *ā́hutim* is the object of *juṣásva*, not "grown by the
+  oblation" – the note says so) → `"הגָּדֵל" … להתענג – בנסך, בעוגת־הזבח`; 3.19 "ההקשר" `ומקבץ את קהל־האֵלִים` →
+  the line's `בוחר`; 3.27 "ההקשר" `לידתו "בהגות"` → the line's `"בהגות נעשה"`.
+
+**Rulings left for the coordinator:**
+- Pronominal suffixes that only resume a word of the same pāda: 3.18.1d `נגדן` (*práti* with *pratīcī́ḥ*), 3.26.8b
+  `לפיו` (*ánu* with *jyótiḥ*), 3.26.7d `בשמי` (*nā́ma* beside *asmi*) – kept; `(נגדן)` / `נגד` … if the rule is strict.
+- 3.29.15a *amitrāyúdhaḥ* F.PL (Zurich, with *prayā́ḥ*) rendered as the Kuśikas `הנלחמים` (translator's note) – keep,
+  or `הנלחמות` with the simile's *prayā́ḥ*?
+- 3.25.2b *amŕ̥tāya* M (Zurich) `לאלמוות` (neuter sense, with Elizarenkova / Renou; Geldner "des Unsterblichen") – kept.
+- 3.28.5d / 3.26.3d *jā́gr̥vi* `הער` ("the wakeful one") can be misread as the imperative "awaken!" (esp. 3.28.5d,
+  before `!`) – left unvocalized, as 3.24.3a `ער`; vocalize `הֶעֵר` if the coordinator wants it.
+- 3.28 intro / "ההקשר" "עוגות אורז" – *puroḍā́ś* may be of rice or barley; the lines do not say.
+- The part-3 section above still records `חבט` in Decisions / Open decisions / Proposals as the translator's history;
+  §11.31 supersedes it.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)

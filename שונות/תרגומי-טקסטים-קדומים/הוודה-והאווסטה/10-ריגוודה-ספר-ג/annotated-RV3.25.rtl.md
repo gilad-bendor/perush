@@ -40,7 +40,7 @@
 ### 2b
 `sanóti vā́jam amŕ̥tāya bhū́ṣan`
 > זוכה בפרס, מתייצב לאלמוות.
-- **פירוק:** `sanóti` – √san "לזכות", הווה פעיל 3 יחיד ("זוכה"); `vā́jam` – vā́ja- "פרס", זכר יחסת המושא ("בפרס"); `amŕ̥tāya` – amŕ̥ta- "בן אלמוות", זכר יחסת הנתינה ("לאלמוות"); `bhū́ṣan` – √bhūṣ "להתייצב", בינוני הווה פעיל, זכר נושא ("מתייצב").
+- **פירוק:** `sanóti` – √san "לזכות", הווה פעיל 3 יחיד ("זוכה"); `vā́jam` – vā́ja- "פרס", זכר יחסת המושא ("בפרס"); `amŕ̥tāya` – amŕ̥ta- "אלמוות; בן אלמוות", זכר יחסת הנתינה ("לאלמוות"); `bhū́ṣan` – √bhūṣ "להתייצב", בינוני הווה פעיל, זכר נושא ("מתייצב").
 - **תרגומים:** גלדנר: "er der zum (Empfang des) Unsterblichen bereit ist"; רנו: "en s'équipant pour (la fonction) immortel(le)".
 - **הערות:** √*bhūṣ* `התייצב` (3.3.2c, 3.12.9b). *amŕ̥tāya* – כאן כנראה "לאלמוות" (המופשט); גלדנר: "zum (Empfang des) Unsterblichen".
 
@@ -62,7 +62,7 @@
 `ā́ bhāti devī́ amŕ̥te ámūraḥ`
 > הנה זורח על שתי האֵלוֹת, בנות־האלמוות – שאינו שוטה,
 - **פירוק:** `ā́` – ā́ "הנה (מילת כיוון)", מילת כיוון ("הנה"); `bhāti` – √bhā "לזרוח", הווה פעיל 3 יחיד ("זורח על"); `devī́` – devī́- "אלה", נקבה זוגי יחסת המושא ("שתי האֵלוֹת"); `amŕ̥te` – amŕ̥ta- "בן אלמוות", נקבה זוגי יחסת המושא ("בנות־האלמוות"); `ámūraḥ` – ámūra- "שאינו שוטה", זכר נושא ("שאינו שוטה").
-- **תרגומים:** גלדנר: "Agni beleuchtet Himmel und Erde … die unsterblichen Göttinnen"; רנו: "Agni illumine le Ciel et la Terre".
+- **תרגומים:** גלדנר: "Agni beleuchtet Himmel und Erde, die allen Völkern gehörenden, unsterblichen Göttinnen"; רנו: "Agni illumine le Ciel et la Terre".
 - **הערות:** *ā́ bhāti* עם מושא: "זורח על" (√*bhā* `זרח`, ספר ז; גלדנר "beleuchtet"). *ámūra* `שאינו שוטה` (3.19.1b).
 
 ### 3c
