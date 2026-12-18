@@ -14,7 +14,20 @@ While Drash has a high degree of freedom (the preacher allows himself to create 
 
 The dictionary contains only **primitive definitions**: concepts whose meaning cannot be derived from other concepts in the dictionary or from root analysis. Derived concepts (such as נחש, קין, הבל, and most of the characters and places) are established within the commentary segments themselves.
 
-### Concepts of Light: Thoughts
+### Sky and Earth: The Sub-Verbal (Subconscious) Experience of Existence
+
+The layer of sky and earth contains ideas - or, more accurately, *experiences* - that reside in a "primordial" place in the brain: a place without words - a place that we share with animals.
+These experiences can indeed be described in words - in a thousand different ways, through creative imagery - but no single description manages to express the experience in full.
+
+- **מים** (water) = chaos, the unknown, the threatening, the promising. The chaos may come from outside - from events in the world - or from within - from emotions and drives: a force that bursts in upon us and is beyond our control.
+  Water is both menacing and yearning, and it pushes the culture to act. Hence water also symbolizes motivation (fear/aspiration): water is needed to achieve change and development, and without water, stagnation sets in (per the dictionary: **death**).
+- **ארץ** (earth/land) = the experience of existence: the basic **subconscious** way in which a culture understands itself in relation to the world - an intuition of how the world operates around it.
+  The names of specific places represent different systems of existential experience.
+  The following proverb nicely illustrates the concept of "ארץ": "You can take the boy out of the village, but you can't take the village out of the boy" - the experience of "who I am in relation to the world" was shaped and imprinted in the child's soul in the village environment, in a way that the experiences of the big city struggle to erase.
+- **שמים** (sky/heavens) = the basic **subconscious** way in which a culture understands the boundary between "us" and "the terrible outside": between what can be manipulated and what is beyond reach.
+  Literally and technically - שמים is "שָׁם מים" ("there - water"): there lies the terrible outside - absolute chaos, beyond any control.
+
+### Concepts of Light: Attention and Contemplation
 
 - **אור** (light) / **ראייה** (seeing) = contemplation, public discourse, the activation of a kind of "collective consciousness".
   Light and seeing may remain at the level of awareness, not yet fully named (see "saying = naming" below) - not necessarily crystallized in a coherent way.
@@ -27,23 +40,13 @@ The dictionary contains only **primitive definitions**: concepts whose meaning c
 
 ### Concepts of Speech: The Ideational / Theoretical Layer
 
-- **אמירה** (saying) / **שמיעה** (hearing) = naming (giving a name), identification, articulation. "Saying" is the naming of a new concept or process, and "hearing" is the internalization of a saying that comes from outside.
+- **אמירה** (saying) / **שמיעה** (hearing) = naming (giving a name), putting into words, precision. "Saying" is the naming of a new concept or process, and "hearing" is the internalization of a saying that comes from outside.
   The act of saying is so consequential that stories can sometimes be summarized through the sequence of sayings within them.
   Saying - the giving of a name - is what makes genuine public discourse possible: discourse without adequate names is "crippled" discourse.
-- **קריאה** (calling by a name, or calling to someone) = the institutionalization of an idea in the culture's consciousness - as something future developments can rely upon (**sedimentation**).
-  Saying creates an idea - and some ideas are "called": they become a built-in part of the culture.
+- **קריאה** (calling by a name, or calling to someone) = the **sedimentation** of an idea in the culture's consciousness - as something future developments can rely upon.
+  Saying creates an idea - and some ideas are "called": they become a built-in, taken-for-granted part of the culture.
 
 For an extended treatment and the connection to modern concepts - see [דיון על אמירה וקריאה](נספחים-לפירוש/בראשית-א--דיון-על-אמירה-וקריאה.rtl.md).
-
-### Sky and Earth: The Subconscious Experience of Existence
-
-- **מים** (water) = chaos, the unknown, the threatening, the promising. The chaos may come from outside - from events in the world - or from within - from emotions and drives: a force that bursts in upon us and is beyond our control.
-  Water is both menacing and yearning, and it pushes the culture to act. Hence water also symbolizes motivation (fear/aspiration): water is needed to achieve change and development, and without water, stagnation sets in (per the dictionary: **death**).
-- **ארץ** (earth/land) = the experience of existence: the basic **subconscious** way in which a culture understands itself in relation to the world - an intuition of how the world operates around it.
-  The names of specific places represent different systems of existential experience.
-  The following proverb nicely illustrates the concept of "ארץ": "You can take the boy out of the village, but you can't take the village out of the boy" - the experience of "who I am in relation to the world" was shaped and imprinted in the child's soul in the village environment, in a way that the experiences of the big city struggle to erase.
-- **שמים** (sky/heavens) = the basic **subconscious** way in which a culture understands the boundary between "us" and "the terrible outside": between what can be manipulated and what is beyond reach.
-  Literally and technically - שמים is "שָׁם מים" ("there - water"): there lies the terrible outside - absolute chaos, beyond any control.
 
 ### The Material World - A Scale of Complexity
 
@@ -69,8 +72,8 @@ For an extended treatment and the connection to modern concepts - see [דיון 
   For example, `כָּל הַחַיָּה` (per the dictionary - חיה = narrative) means "narratives of the totalizing kind - narratives that aspire to explain the whole of their domain" - and not "each and every narrative".
   In other words: "כל" is not a quantity but a quality - it signals that this X aspires to totalize the whole of its domain.
 
-- **אדמה** (soil) = the general population in the relevant context. The אדם (a specific culture) is built from a *patch* of soil: `וַיִּיצֶר יְהוָה אֱלֹהִים אֶת הָאָדָם עָפָר מִן הָאֲדָמָה`.
-  **עפר** (dust) = the individuals that make up a society: `כִּי עָפָר אַתָּה וְאֶל עָפָר תָּשׁוּב`.
+- **עפר** (dust) = the individuals that make up a society: `כִּי עָפָר אַתָּה וְאֶל עָפָר תָּשׁוּב`.
+  **אדמה** (soil) = the general population in the relevant context. The אדם (a specific culture) is built from a *patch* of soil: `וַיִּיצֶר יְהוָה אֱלֹהִים אֶת הָאָדָם עָפָר מִן הָאֲדָמָה`.
 
 - **טוב** (good) = things that *feel* right and worthy. Usually - things that are desirable according to social morality - the right path that society expects a person to walk.
   **רע** (bad/evil) = things that *feel* unworthy. Usually - things that are forbidden according to social morality - behaviors that society considers immoral.
@@ -88,7 +91,7 @@ For an extended treatment and the connection to modern concepts - see [דיון 
   - **כבד** (heavy) = something imposing, hard to move, impossible to ignore. Honor.
   - **קל** (light) = something of trivial value, easy to move - something one need not reckon with, something one may dismiss.
 
-- **פנים** (face; פְּנֵי, עַל-פְּנֵי, לִפְנֵי) = in-the-way-of, according-to-the-principles-of, what is already known about something.
+- **פנים** (face; פְּנֵי, עַל-פְּנֵי, לִפְנֵי) = in-the-way-of, according-to-the-principles-of, what is already known about something. "פנים" - akin to "אוֹפֶן" (manner, way).
   **אחור** (back, behind) = in another or unknown way, hidden and unknown.
   (Fun fact: in ancient cultures, the image was: the front is what you see - that is, the past; and the back is what you cannot see - that is, the future. Today the image is reversed: the future is in front of you, and the past is behind you.)
 
