@@ -9,7 +9,7 @@ Parent session: `session_01UnH1L5Ecu2xd3wqo1VLE9o` (title `Round9: …`), branch
 | 4 (EG2) | the Egyptian Instructions, each whole papyrus | `session_01UnH1L3E7bBNgvE4pJb8rfP` | `translation-round-9-run-4` | 2026-11-15 22:29 UTC, range B | **done** 2026-12-18 14:28 UTC (668 lines, nine keys, projects 11–15; report `run-4.md`, commit 370499bd); archived |
 | 3 (UP1) | the principal Upaniṣads + Aitareya Brāhmaṇa 7–8 | – | – | – | waiting: TITUS (Kena, Muṇḍaka, Kauṣītaki; the AB base) unreachable since 14 Dec |
 | 5 (LE1) | the Ugaritic corpus completed | `session_01UnH1L2ZLTMqdPiSmrKzMV3` | `translation-round-9-run-5` | 2026-12-18 ≈ 20:20 UTC, range A | **done** 2026-12-18 23:52 UTC (89 tablets, 2,069 lines; report `run-5.md`, commit 843edeb3); archived |
-| 6 (LE2) | Aramaic: Ahiqar + the Elephantine archives (new language) | (below) | `translation-round-9-run-6` | 2026-12-18 ≈ 23:55 UTC, range A | running |
+| 6 (LE2) | Aramaic: Ahiqar + the Elephantine archives (new language) | `session_01UnH1L4Tw4cUkBjNnyLKsmV` | `translation-round-9-run-6` | 2026-12-18 ≈ 23:55 UTC, range A | running |
 
 All six runs are approved (none is a LARGE text; `reports/program-2026-11--for-approval.md`). Range B (until Mon 16 Nov
 07:00 UTC) allows three agents: three runs in three different corpora, one agent each. Round 8's run 6 (AVS1) still
