@@ -1009,7 +1009,13 @@ preserved, no bracket; if only a determinative or a prefix survives, the whole w
 in 180, 210; the plain prefix chain *ba-* + *ra-* in 6–7, 18, 182) and 194's *ḫe₂-* + *ḫamṭu* read as a wish are left
 as drafted, recorded as open readings in the report.
 
+**Review R4 (KL, RL; 2026-12-18).** KL 8 lines (restored `[עשה]` / `[מלך]`, Kiš ★, `3 ימים ו־1/2`), RL 9 (brackets,
+`נתן (להם)`, `לָעוֹלֶה` vocalized beside the offering); every KL number checked against ETCSL by script: equal. RL 99 and
+102 revised in the excerpt too – applied to the flood references. Kept: `PN, בן Y` (KL) / `PN, בן Y,` (RL), punctuation
+only; KL 353A Šumer unbracketed (*⸢ki⸣* survives). **Projects 12–14 complete (first draft)**: report `../reports/round-9/run-2.md`.
+
 ## Changelog
+- 2026-11-15 / 12-18: §14 Ur III kingship (projects 12–14: SHB SHC SHD SHE SHX, UN, KL, RL) – what binds, names, formulas, key terms, gates, what to look for, the plan; §14.7 the merges of six parts and four reviews.
 - 2026-11-07: §12.6.1–§12.6.5 merged after each part (LC1, LC2, LZ1, LZ2, ES); *alan* reversed to `פֶּסֶל` (§12.6.3).
 - 2026-11-07: §12 the Uruk cycle (projects 5–7: LC, LZ, ES) – names, grammar, formulas, reserved and gated words, the plan of the parts; fixed by the Round 6 run 3 coordinator before the first part.
 - 2026-11-02: §11.7 the 2026-11-02 harmonization (*aggu* `קֶצֶף`).
