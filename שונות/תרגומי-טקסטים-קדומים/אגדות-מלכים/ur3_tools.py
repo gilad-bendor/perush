@@ -84,8 +84,11 @@ RESERVED_U = {
     B + P + r'(מלאך|מלאכי|מלאכים)' + E: [],
     B + P + r'(נביא|נביאים|נבואה|ניבא)' + E: [],
 }
+for _k in list(ct.RESERVED_C):   # the King List's Meš-ḫe `מֶשְׁחֶה` (KL 126) is not `משחה` "anointing"
+    if '(משיח|' in _k:
+        ct.RESERVED_C[_k] = ct.RESERVED_C[_k] + [r'meš₃-ḫe|mes-ḫe|meš-ḫe']
 for _k in KEYS:
-    ct.nw.RESERVED_KEY[_k] = (ct.RESERVED_C if _k in HYMNS else {}) | RESERVED_U
+    ct.nw.RESERVED_KEY[_k] = ct.RESERVED_C | RESERVED_U   # the canon's Psalm gates in every key (§14.4; fixed at the UN1 merge)
     ct.nw.TRAPS_KEY[_k] = dict(ct.TRAPS_C) | {
         'אורנמה': ('Ur-Namma (אוּר־נַמָּה)', r'ur-{d}namma|ur-namma'),
         'אור־נמה': ('Ur-Namma (אוּר־נַמָּה)', r'ur-{d}namma|ur-namma'),
@@ -121,6 +124,8 @@ def gate_view(heb):
     """canon_tools.gate_view, and the verb `שבר` "break" (`שבור`, `לשבור`, `נשבור` …) is not ש / ל + `בור` "pit"
     (SH1, 2026-11-15)."""
     heb = re.sub(r'(?<![א-ת])(ו?[לנמ]?)ש(בור|בורה|בורים)(?![א-ת])', lambda m: m.group(1) + 'שבר', _gate_view(heb))
+    heb = re.sub(r'(?<![א-ת])(ו?[כב]?)פר־בר(?![א-ת])', r'\1שור־בר', heb)  # `כפר־בר` "like a wild bull" is not `כפר` (UN1)
+    heb = re.sub(r'(?<![א-ת])(ו?[הבכל]?)מ([ָ]?)גֵ?ן(?![א-ת])', lambda m: m.group(0) if 'ָ' in m.group(0) else m.group(1) + 'צינה', heb)  # `מָגֵן` "shield" (Magan `מָגָן` keeps its gate)
     heb = re.sub(r'(?<![א-ת])(ו?[ה]?)(מרטיט|מרטיטה|מרטיטים|הרטיט|הרטיטה|ירטיט)(?![א-ת])', r'\1רעד', heb)  # `טיט` in `הרטיט` (SH3)
     return heb
 

@@ -852,7 +852,7 @@ reason in `project--<part>.md`; after the merge the row binds. Tool: `ur3_tools.
 | Urim ★; Nibru; Unug; Kulaba; Kiš ★; Lagaš; Girsu; Eridug; Isin; Larsa; Akšak; Agade ★; Mari ★; Ḫamazi | אוּר; נִיפּוּר; אוּרוּךְ; כּוּלַבָּה; כִּישׁ; לַגַשׁ; גִּירְסוּ; אֶרִידוּ; אִיסִין; לַרְסָה; אַכְשַׁךְ; אַגָּדֶה; מָארִי; חַמָזִי | the canon §1, the flood references; `לגש` unvocalized reads "to approach" – vocalize at the first occurrence per entry block |
 | Elam; Anšan; Marḫaši; Simaški; Gutium; Martu (Amorites); Subir | עֵילָם [cognate, Gen 10:22]; אַנְשָׁן; מַרְחַשִׁי; שִׁימַשְׁכִּי; גּוּטִיּוּם; מַרְתּוּ; שׁוּבִּיר (the canon's form) | `מרתו` (Martu) reads "his bitterness": vocalize |
 | Nanna ★; Suen; Ningal; Utu ★; Inana ★; An ★; Enlil; Ninlil; Enki; Ninḫursaĝa; Nisaba; Ninurta; Nuska | as the canon §1 | |
-| Ereškigal ★; Nergal; Namtar; Ninazu; Ningišzida; Dumuzid; Gilgameš in the netherworld (*bil₃-ga-mes*); Ḫuškia; Nungal; Ninĝišzida's throne-bearer | אֶרֶשְׁכִּיגַל; נֶרְגַּל; נַמְתָּר; נִינְאָזוּ; נִינְגִּישְׁזִידָה; דּוּמוּזִי; גִּלְגָּמֶשׁ; חוּשְׁכִּיָּה; נוּנְגַּל | the netherworld corpus |
+| Ereškigal ★; Nergal; Namtar; Ninazu; Ningišzida; Dumuzid; Gilgameš in the netherworld (*bil₃-ga-mes*); Ḫuškia; Nungal; Ninĝišzida's throne-bearer | אֶרֶשְׁכִּיגַל; נֵרְגַּל (corrected at the UN1 merge); נַמְתָּר; נִינְאָזוּ; נִינְגִּישְׁזִידָה; דּוּמוּזִי; גִּלְגָּמֶשׁ; חוּשְׁכִּיָּה; נוּנְגַּל | the netherworld corpus |
 | the King List's kings | transcribed from ETCSL as the flood references do (`אֲלוּלִים`, `אֶנְמֶנְלוּאַנָּה`), vocalized at the first occurrence; a biblical-looking name is a trap to note, never assimilated (Etana `אֵתָנָה`, Enmerkar `אֶנְמֶרְכַּר`, Lugalbanda, Dumuzid, Gilgameš `גִּלְגָּמֶשׁ`, Sargon `סַרְגּוֹן`, Ku-Baba `כּוּ־בָּבָא`) | names already fixed in other projects keep their form |
 The rest: transcribed from the base and recorded in the part's proposals.
 
@@ -966,6 +966,18 @@ Gilgameš and no marriage words – it is a voyage of four fates (Inana in Emesa
 §14.3 stays open (no occurrence in these texts); (2) SHE 249 follows the grammar (the singer comes to the scribe),
 against ETCSL – a finding, noted; (3) ≈ 15 obscure lines left word for word and marked uncertain – accepted; (4) gate
 fix: `מרטיט` / `הרטיט` "make tremble" no longer trips the `טיט` gate (`ur3_tools.py`); SHX 113's `מרטט` may stay.
+
+**UN1 (the Death of Ur-Namma, 396 entries – the Nibru version and the Susa version, copied where the Sumerian is the
+same; translator C; merged 2026-12-18).** Three passes; `verify UN --strict` OK. Its proposals (`13-מות-אור-נמה/project--UN1.md`:
+the gift formula `הרועה אוּר־נַמָּה – בהיכלו – מגיש.` / `בהיכלה` for a goddess – the intended "same source, different
+Hebrew"; the laments' refrains) bind. Its פירוק segments end with `("…")` so that `lexmap` reads them. Coordinator's
+decisions: (1) Ninsumun = `נִינְסוּמוּן` in these Sumerian texts (the canon, Šulgi A–X; the Akkadian epic's and the
+Bilgameš poems' `נִינְסוּן` noted, a split by language for the lead); (2) Nergal = `נֵרְגַּל` (the Cuthaean Legend §11.1,
+the majority; §14.1 corrected); (3) the road words by source word: *ḫar-ra-an* `אורח`, *kaskal* `דרך`, Susa *a-ra₂*
+`נוהג`; *za-ḫa-da* `מַעֲצָד` (`כֵּילַף` is Akk. *kalappu*'s); (4) tool fixes (`ur3_tools.py`): the canon's Psalm gates now
+apply to every key, as §14.4 says (they had been given to the hymns only; KL, RL, UN pass them – the King List's Meš-ḫe
+`מֶשְׁחֶה` licensed past the `משחה` gate); `כפר־בר` "like a wild bull" no longer trips the `כפר` gate (UN's `כמו פר־בר`
+may stay); `מָגֵן` "shield" no longer trips the `גן` gate (Magan `מָגָן` keeps it).
 
 ## Changelog
 - 2026-11-07: §12.6.1–§12.6.5 merged after each part (LC1, LC2, LZ1, LZ2, ES); *alan* reversed to `פֶּסֶל` (§12.6.3).
