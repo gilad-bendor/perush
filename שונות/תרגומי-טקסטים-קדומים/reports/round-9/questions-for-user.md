@@ -19,3 +19,6 @@ Its open readings (UN 180, 194, 210 …) are flagged in the lines and listed in 
    down).
 Its open readings (3.1.1, 3.31.1–2, 3.38, 3.55.2 …) are settled by the lead as drafted, with the alternatives in the
 notes.
+
+## Run 5 (Ugarit completed) – none
+Its open readings (1.78:1, 1.86:1, 2.72, the Hurrian lines of 1.111 / 1.132) are settled by the lead as drafted, with the alternatives in the notes.
