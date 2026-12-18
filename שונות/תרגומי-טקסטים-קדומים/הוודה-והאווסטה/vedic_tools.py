@@ -1326,7 +1326,17 @@ def build(keys=None):
         text = GENERATED.format(src=f"translation--head.rtl.md and {src}") + head + "\n\n" + "\n\n---\n\n".join(parts) + "\n"
         open(os.path.join(pdir, "translation.rtl.md"), "w", encoding="utf-8").write(text)
         print(f"{proj}/translation.rtl.md: {len(ks)} text(s)")
-    return verify(present_keys())
+    return verify([k for k in present_keys() if _base_ok(k)])
+
+
+def _base_ok(k):
+    """False (with a note) for a unit whose git-ignored local base is missing (a fresh VM; Round 9 run 1)."""
+    try:
+        rows(k)
+        return True
+    except FileNotFoundError as e:
+        print(f"(note: {k} not verified – its local base is missing: {e.filename})", file=sys.stderr)
+        return False
 
 
 def main():

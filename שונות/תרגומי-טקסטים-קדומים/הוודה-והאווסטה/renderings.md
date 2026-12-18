@@ -370,7 +370,7 @@ Proposals; later translators follow the merged table):
 | *śuná* | `מַזָּל` | see F13 |
 | *íḷā*, *iḷā́yās padé* | `רְוָיָה`, `בְּעִקְּבוֹת הָרְוָיָה` | the "track of Refreshment" where the fire is set down (3.23.4, 3.29.3–4): the cow-goddess's footprint – say so in the note |
 | *yū́pa* | `עַמּוּד הַזֶּבַח` | 3.8 (§5.4); *vánaspáti* "lord of the wood" `אדון־היער` (Books 7 and 2; translator 1) |
-| *araṇí*, √*manth* | `עֵץ הַהַצָּתָה`, `חָבַט` → **check Book 7 / Book 2 first** (`lexmap '^arani'`, `'^manth'`): the churning of the fire (3.23, 3.29) | the fire drill: the lower and the upper stick, the mother and the father of Agni |
+| *araṇí*, √*manth* | `עֲצֵי־הַשִּׁפְשׁוּף` (Book 7), `חָבַץ` (*mathitá* `שנחבץ`) | the fire drill: the lower and the upper stick, the mother and the father of Agni; √*manth* "churn" = Hebrew `חבץ` (churning milk), the coordinator's ruling of 2026-12-18 (the pre-set `חבט` "beat" was wrong; translator 3 found the dictionaries for "churn") |
 | *puroḍā́ś* | `עוּגַת־זֶבַח` | Book 7 (7.18.6a); 3.28, 3.52 |
 | *Viśvāmitra*, *Gāthin* | §3.1 | 3.33, 3.53 (*gāthin* is not in the text; the father's name only in the Anukramaṇī) |
 | *tát savitúr váreṇyam bhárgo devásya dhīmahi / dhíyo yó naḥ pracodáyāt* | (translator 7; read Jamison on 3.62.10 first) | the Gāyatrī (3.62.10): *dhīmahi* is √*dhā* (root aorist optative middle: "may we receive / set in us"), not √*dhī* "meditate" (the later reading – put it in the note); *váreṇya* `הראוי־לבחירה` (Book 2); *bhárgas* `זוהר` → check `lexmap`; √*cud* caus. `דרבן` (Book 7) |
@@ -778,3 +778,11 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   *vyùṣṭi* `בהפציע`, *śárman* pl. `מחסות`.
 - Tool: `שמחי`, `שבחי` exempted from the חַי gate (false hits). Left for the harmonization: *sunīthá* and *supráṇīti*
   both `טוב־ההנהגה` (2.8.2a).
+
+### 11.31 RV 3.18–3.29 (Book 3, translator 3 = part 3; merged 2026-12-18)
+- √*manth* `חבץ` everywhere (3.9.5d, 3.23, 3.29; the coordinator's ruling: "churn", not `חבט` "beat"); *araṇí*
+  `עצי־השפשוף` (Book 7; KU2 4.8a `מקלות האש` left for the harmonization); Narāśaṃsa `קילוס־הגברים` (Books 7, 2);
+  *iḷā́yās padé* `בעקבות הָרְוָיָה`; *āsurá* (3.29.11a) `עובר האַסוּרָה`.
+- 3.27.13b *tirás* `דרך` (Book 7). Left for the harmonization: 3.22.1c *sápti* `רתום` against Books 7 / 2 `סוס־מרוץ`.
+- Tool: `build`'s closing verify and the corpus-wide search skip units whose git-ignored base is missing (TITUS
+  unreachable on a fresh VM); `selftest` still needs the ŚB base (its two ŚB test lines).

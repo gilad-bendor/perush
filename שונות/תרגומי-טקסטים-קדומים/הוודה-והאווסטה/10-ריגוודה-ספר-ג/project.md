@@ -404,5 +404,144 @@ grammar fields match Zurich throughout. **2 lines fixed**, plus glosses, notes a
   ("(the call) by the priests"). The gloss "כוהני הפולחן" differs in wording only from the Hebrew `אנשי־הטקס`.
 - 3.12.7b *úpa* is rendered only inside `(אליכם)`.
 
+## RV3.18–3.29 (part 3: Agni 3.18–3.28 and the fire drill 3.29; translator 3, Round 9 run 1)
+
+### Scope
+RV 3.18–3.29, 316 pādas: Agni 3.18 (20), 3.19 (20; the choice of the Hotar), 3.20 (20; Agni and the All-Gods at dawn),
+3.21 (20; the fat drops of the animal sacrifice), 3.22 (20; the *purīṣya* fires; 5 = F14), **3.23 (20; the fire churned
+by Devaśravas and Devavāta, the "track of Refreshment"; 5 = F14)**, 3.24 (16), 3.25 (15), Vaiśvānara 3.26 (36; "I am
+Agni", 7), 3.27 (45), 3.28 (20; the cakes of the three pressings), **3.29 (64; the fire drill)**. The first translator 3
+drafted 3.18–3.28 and stopped on a quota limit (3.18–3.23 built, 3.24–3.28 not); this restarted translator 3 checked
+those drafts as its own (below), drafted 3.29, built and verified the part. Twelve annotated files, twelve intros;
+`build RV3.18-29`; `verify RV3.18-29 --strict`: no problems (0 repeated-line differences); `check_bible_quotes.py` on all
+part-3 files: 0 problems.
+
+### Sources consulted
+The Zurich text and morphology (`data`); Grassmann (`gra`) and Monier-Williams (`mw`); `freq RV3.29`, `lexmap` (the whole
+map, scripted against Books 7 / 2 / 3.1–17 and RV 10) and `grep --all`; `tr` (Griffith, Grassmann, Geldner,
+Elizarenkova, Renou) after drafting each stanza group. **Jamison not consulted**: the commentary is not on this VM
+(`sources/Jamison--Rigveda-commentary/` holds only its README; the UCLA site refuses scripts, prompt note of 2026-12-18).
+The saved drafts 3.18–3.28 cited Jamison ~95 times (English wordings such as "glossy forearms", "arenas of competition",
+"teamed steed", "fertile soil", "the crackling", and his views on single words). They were written on a VM without
+the file, so they could not be checked against the text and were probably quoted from memory (guidelines §5.2,
+"Sanskrit and Avestan": require `tr` / the text before any quotation). **Every Jamison attribution was removed**: the
+English wordings were deleted; observations that can be read off the text (ring composition, word counts, the
+-thitaḥ / -dhitaḥ rhyme, a word's repetition) were kept as our own; readings that need an authority were kept only
+where `tr` shows them (Geldner, Renou) or were reworded as possibilities ("אפשר", "ייתכן"). Each file's header now
+says that Jamison was not available. Unverified names (Oldenberg, Sāyaṇa, Thieme, K. Hoffmann, Klein, Kümmel) were removed
+with them.
+
+### Decisions
+- **√*manth* `חבט`, one Hebrew** (renderings §5.7, §11.30; 3.9.5d): the first draft of 3.23 had `חבץ` ("churn") against
+  the merged row; 3.23.1a `נחבט החוצה`, 2a `חבטו`, the notes, heading and intro were aligned, and 3.29 follows
+  (*manthāma* `נחבוט`, *mánthata* `חִבְטוּ`, *mánthanti* `חובטים`, *nírmathita* `נחבט החוצה`, *adhimánthana*
+  `מצע־החבטה`, *sunirmátha* `חבטה טובה`). The dictionaries' sense ("twirl, churn", Grassmann *quirlen*) is in the notes;
+  see Proposals.
+- **The fire drill (3.29):** *aráṇi* `עצי־השפשוף` (Book 7, 7.1.1a; not the §5.7 draft `עץ ההצתה`); the lower stick
+  *viśpátnī* `אדונת־השבט` (2.32.7c) and *uttānā́* `בפשוקה` (2.10.3a, the same image); *prajánana* `כלי־ההולדה`;
+  *garbhíṇī* `הרות` (as KU2 4.8b); *právītā* `כשנרדפה` (√*vī* `רדף אחר`, with *prá* "impregnated": the note);
+  *aruṣástūpa* `בעל־הציצה־האדמדמה`; *íḷāyāḥ putráḥ* `בן הָרְוָיָה` and *iḷā́yās padé* `בעקבות הָרְוָיָה` (as 3.23.4b);
+  *nā́bhi* `טבור`; Tanūnapāt `נכד־גופו`, Narāśaṃsa `קילוס־הגברים`, Mātariśvan `מָאטַרִישְׁוַן` (3.4 / 3.2 / 3.5);
+  *āsurá* `(עובר) האַסוּרָה` and *ásura* `אַסוּרָה` (14d); *sárga* `שילוח`, *sárīman* `מרוצה`; *saptáhotar*
+  `בעל־שבעת־כוהני־הקריאה`; *sanakā́t* `מאז ומעולם` (as *sanā́t*); *agrū́* `רווקה` (7.96.4a); √*rabh* `אחז` (new);
+  *vīḷújambha* `איתן־הלסתות`; *asremán* `שאין בו כשל`; *ádvayant* `שאין בו כפילות` (not *advayāvín*'s
+  `חסר־כפל־הלב`); *prayā́* `שעטה`; *dyumnávant* `בעל־הדר`; *devāvī́* `רודף־האֵלִים` (√*vī*); *ánivr̥ta* `בלתי מעוכב`;
+  *tŕ̥ṇa* `עשב`; ní √*miṣ* `מעפעף` (RV 10.190.2d). 12d copies 3.10.7b character for character.
+- **Imperatives vocalized** where the past is spelled alike: `חִבְטוּ`, `הוֹלִידוּ`, `עֲשׂוּ`, `הַגְדֵּל` (3.29).
+- **3.29.15a** *amitrāyúdhaḥ*: Zurich F.PL (agreeing with *prayā́ḥ*); the Hebrew follows Grassmann and Renou (the Kuśikas
+  fight): `הנלחמים`, said in the note.
+- **Fixes in the saved drafts (as my own, beyond the Jamison removals):** 3.26.3cd *naḥ* moved back into its own pāda
+  (`הוא, אַגְנִי, לנו – …` / `ישים אוצר …`: the draft had carried `לנו` into 3d, against the one-line rule);
+  3.28.4d `אינם מפרים – במועצות – החכמים` (the draft's `במועצות החכמים` read as a construct, "the councils of the
+  wise"); 3.27.13b *tirás* `דרך` (Book 7's word, 7.9.2d; was `מבעד ל־`); 3.23.4b the פירוק Hebrew of *íḷāyāḥ* / *padé*
+  was swapped; glosses: *dhíṣṇya* "השייך למקום הפולחן" (was "הקדוש": the קדש gate's root, even in a gloss),
+  √*śak* "להיות מסוגל" (was "לוכל"); 3.22.2a note "בתים" → "שורות"; 3.28.6a the note says *ā́hutim* is an object of
+  *juṣásva* (Geldner, Renou).
+- **Intros and "ההקשר" paragraphs aligned with the lines:** 3.18 (a misquote, `רבות־השקר הן`); 3.21 (2d "for the men of
+  the sacrifice" → `לנו`; 5b the subjunctive `נִתֵּן` was told as "they offer"); 3.22 ("like a race-horse that won" →
+  the line's words); 3.23 (`חבט`); 3.25 ("kindled in the house of the waters" → `של המים` … `בבית`); 3.26 (9d is
+  "carry across", not "protect"); 3.27 (four misquotes in word order; *dákṣa* as father and son, the first person of
+  10a); 3.28 (`כי תתרצה`, not "if"; 4d).
+- **F14** 3.22.5 = 3.23.5 = 3.1.23 character for character (checked by hash; `verify` formulas pass).
+
+### Open decisions for the user
+- √*manth* `חבט` (binding) against `חבץ` (the dictionaries' "churn"; first draft of 3.23): one Hebrew for 3.9.5d, 3.23,
+  3.29 – Proposals.
+- 3.29.11a *āsurá* `עובר האַסוּרָה` ("the Asura's embryo", Renou "fils de l'Asura") against an adjective ("the asuric
+  embryo", Geldner); 3.29.9a `עֲשׂוּ עשן פר` – attributive (Geldner "riesigen Rauch") or predicative (Renou "Rendez la
+  fumée mâle"); the Hebrew allows both.
+- 3.22.1c *sápti* `רתום` against Books 7 / 2 `סוס־מרוץ` (there *átya* stands beside it in the same pāda).
+- 3.29.2a *aráṇi* `עצי־השפשוף` (RV) against KU2 4.8a `מקלות האש` – the Kaṭha quotes this very pāda.
+
+### Progress log
+- **Check of the saved drafts 3.18–3.28 (252 pādas):** a script compared every פירוק segment with the Zurich base
+  (form, lemma, every grammatical tag): all forms and lemmas match, every grammar field agrees (only the homonym marks
+  ⁱ and the label "גורם" for CAUS differ in form). Every `>` line was then read against its source and decoded morphology
+  (viewer script: source / tags / line / per-word Hebrew), every gloss listed by lemma (485 pairs) and read once, every
+  intro read against its lines. No `@` was left unfilled; every pāda had its פירוק.
+- **3.29 drafted** from the Zurich data with a generator (grammar decoded from the tags, meaning glosses written per
+  lemma by hand, no defaults), saved, `fill`-ed, `verify`-ed; `tr` read after the draft (it decided 15a's gender; the notes cite Geldner / Renou / Grassmann where they decide).
+- **Pass (a) fidelity:** 3.29.11b `כאשר הוא נולד` → `כאשר נולד` (no added pronoun); 3.29.15a gender (above); the part-3
+  fixes listed under Decisions.
+- **Pass (b) consistency:** the whole `lexmap` scripted for every lemma of 3.18–3.29 against the other books' Hebrew
+  (46 flagged, read one by one: inflection, homonyms folded by `lexmap`, or the recorded splits); *tirás* aligned.
+- **Pass (c) Hebrew:** the generated `translation-RV3.18 … 29.rtl.md` read through.
+- §7.4 (the root חטא, `פשע`, `סליחה`, `וידוי`, `חרון`) and the §7.1–7.2 roots grepped in lines, notes and intros: none
+  (`משח` only in "never `משח`" and in `משחק`).
+- `build RV3.18-29`; `verify RV3.18-29 --strict`: no problems; `check_bible_quotes.py`: 0 (tested once with three
+  deliberately corrupted quotations: all three caught). **Tool:** `build` and `selftest` end with a FileNotFoundError on
+  the missing TITUS base `sources/TITUS/sb_1.8.1.tsv` (the corpus-wide verify that follows the build), after every
+  generated file is written; `verify` itself only notes the missing bases.
+
+### The text on its own terms
+- **Fire-making as begetting** (3.29.1–5): the tools are laid out ("the churning-board", "the begetting-tool"), the
+  lower stick is "the mistress of the clan", "the outstretched one"; "as soon as she was pursued she bore the bull";
+  the same men are told "churn!" and "beget!" (5a, 5d) – the ritual act and the birth are one verb.
+- **The embryo in the wood** (3.29.2ab): Jātavedas lies in the two sticks "like an embryo, well placed in
+  pregnant women" – the fire exists before it is seen.
+- **Ten sisters, unmarried** (3.29.13c–d; 3.23.3a "ten fingers"): the fingers that hold the newborn – a riddle.
+- **The names of the stages of a life** (3.29.11): Tanūnapāt as embryo, Narāśaṃsa when born, Mātariśvan "when he
+  measured himself in the mother", and at last "the rush of the wind" – the Āprī names read as a biography of the fire.
+- **Mortals beget the immortal** (3.29.13a; 3.27.9c "the father of Dakṣa", 10b "(son) of Dakṣa").
+- **The place of the fire is the earth's navel and the cow's footprint** (3.23.4, 3.29.4): "in the track of
+  Refreshment … in the navel, on the face of the earth".
+- **The family and its fire** (3.29.15; 3.26.1–3): the Kuśikas, "first-born of the formulation", raise their
+  formulation, and "each one, in the house, kindled Agni"; 3.18.4c names the Viśvāmitras.
+- **The fire that never sleeps** (3.29.14c): "he does not blink, day by day".
+- **The fat and the cake** (3.21, 3.28): the animal sacrifice's dripping fat, given "from the middle"; the rice cake
+  at the three pressings, "of yesterday".
+- **"I am Agni"** (3.26.7): the fire speaks: "ghee is my eye, immortality in my mouth … an offering am I by name".
+
+### Key parallels
+- 3.29.2a – [equivalent] `כַּעֲצָמִים בְּבֶטֶן הַמְּלֵאָה` (קהלת יא:ה): the hidden embryo in the full womb; in Qohelet
+  the image of what cannot be known (beside "the way of the wind"), here the fire hidden in the wood (with "the wind" in
+  11d) – a shared motif of cultures that never met.
+- 3.29.4b – [equivalent] `יֹשְׁבֵי עַל טַבּוּר הָאָרֶץ` (יחזקאל לח:יב), `מֵעִם טַבּוּר הָאָרֶץ` (שופטים ט:לז): "the navel
+  of the earth" as the centre; here the fire's place on the altar.
+- 3.29.14c – [equivalent] `הִנֵּה לֹא-יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל` (תהלים קכא:ד): the god who never sleeps;
+  here the ever-burning household fire.
+
+### Proposals for the shared renderings
+- **√*manth*:** keep `חבט` (as merged) or move all of Book 3 at once to `חבץ` ("churn", Grassmann *quirlen*, MW "churn,
+  produce fire by friction"; 3.9.5d, 3.23.1a, 2a, 3.29.1d, 5a, 6a, 12a, and *adhimánthana*, *sunirmátha*). The
+  dictionaries favour `חבץ`; the change is mechanical.
+- **§5.7 *araṇí*:** `עֵץ־הַשִּׁפְשׁוּף` (Book 7, 7.1.1a), not `עץ ההצתה`; KU2 4.8a `מקלות האש` (the Kaṭha quotes
+  RV 3.29.2) for the round's harmonization.
+- **New recurring words:** *adhimánthana* `מצע־החבטה`, *prajánana* `כלי־ההולדה`, *uttānā́* (the lower stick) `פשוקה`,
+  *viśpátnī* `אדונת־השבט`, √*rabh* `אחז`, *agrū́* `רווקה`, *prayā́* `שעטה`, *sárīman* `מרוצה`, *dyumnávant*
+  `בעל־הדר`, *devāvī́* `רודף־האֵלִים`, *saptáhotar* `בעל־שבעת־כוהני־הקריאה`, *āsurá* `(של) האַסוּרָה`, *ádvayant*
+  `שאין בו כפילות`; from the saved drafts: *stoká* `אֵגֶל`, *médas* `חֵלֶב` (vocalized), *purīṣyà* `של הקרקע־הפורייה (?)`,
+  *cāyú* `מתבונן`, *párīṇas* `שפיעה`, *vrā́ta* `חבורה` (beside *gaṇá* `להקה`; RV 10.34.8a `להקה` a split for the
+  harmonization).
+- **Splits for the harmonization:** *sápti* `רתום` (3.22.1c) / `סוס־מרוץ`; *prayā́* `שעטה` / *prāyá* `יציאה` (two
+  lemmas that `lexmap` folds together).
+
+### Lessons for the guidelines
+- **A restarted translator must check the saved drafts' citations, not only their lines**: a draft written on a VM
+  without the commentary file cited it ~95 times, with English wordings; the restart removed them. A brief that says
+  "source not reachable" should also say "remove what earlier drafts quoted from it".
+- **A form/lemma/tag comparison of every פירוק against the base** (a 40-line script) confirms a whole saved part in
+  seconds and frees the reading for the Hebrew lines, the intros and the notes, where this part's errors were.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)
