@@ -840,3 +840,18 @@ All Proposals accepted (`8-ניחוש-ורפואת-סוסים/project.md`). **Th
 Proposals. **Collisions left as noted splits** (minor; for the lead): *ḥwt* `מדינה` here / *mdnt* `מדינות` (1.3 II:16,
 the cognate in the sense "town"); *ḥmr* `חמור` here / *pḥl* `חמור` (1.4 IV:5, 9). The translator drafted vocalized and
 stripped by script (a ★ breach, recorded; every line re-read).
+
+### 13.8 Merged after translator 3, rituals part A (KTU 1.41, 1.87, 1.43, 1.46, 1.104, 1.105, 1.106, 1.109), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`7-טקסים/project.md`). **The king's formulas** (copied from 1.119): `יתרחץ המלך, בָּר`; `בא
+שַׁפְּשׁ – וחוֹל המלך` (split over two lines: `בא שַׁפְּשׁ` / `– וחוֹל המלך`). **The calendar:** *b ym ḥdṯ* `ביום החֹדֶשׁ`
+(Ezek 46:1), *b ym mlat* `ביום המְּלֵאָה`, dates as 1.119 (`בשלושה־עשר` …), composite numbers literal (`שתיים לעשרים`),
+bare days as ordinals (`בחמישי`), *ʿlm* (II) `למחרת` / *ym ʿlm* `יום המחרת`, *ṣbu špš* `*שקיעת* שַׁפְּשׁ`, *kmm* `כמו
+כן`, *rgm yṯṯb* `מלה ישיב` / *ṯṯb rgm* `הָשֵׁב מלה` (= the letters' `מִלָּה הָשֵׁב`), the months `ביֶרַח רֵאשׁ־הַיַּיִן`,
+`חִיָּר`; *šm* `שֵׂיִים`, *qyl* `ייפלו`; *ilib* without suffix `אֵל־אָב`. Names and ≈ 70 one-lemma renderings (*mṯbt*
+`מושבות`, *azmr* `זמורה`, *uṯkl* `אשכול`, *gg* `גג`, *ḫmn* `חַמָּן`, *slm* `סֻלָּם`, *mʿlt* `מעלות`, *šlḥmt* `סעודה`, *mzn*
+`מאזניים` …): the project's Decisions. **Collisions settled by the coordinator:** *ʿšrt* (I) = `משתה` everywhere (DULAT
+"banquet", Kirta's precedent): 1.119's `*מעשר*` and 1.46:11, 1.109:5 move to `משתה`, with Gen 28:22's `מַעֲשֵׂר` kept as a
+note (applied by the translator in part B); *gṯr* a divine name `גַּתָּר` in the lists / the adjective `הגיבור` (1.108) –
+a split by sense, noted; *qyl* G `נפל` / Št (1.17 II:25) `סר` by sense. Tool note: `lexmap` reads every `("…")` of a
+פירוק as a rendering – glosses in parentheses must use other quotes.

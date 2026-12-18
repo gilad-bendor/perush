@@ -200,6 +200,163 @@ the full moon, the offerings – two copies that restore each other: one Hebrew 
 calendar, the cult of the dead kings). Base CUC v0.2.8; §12.9's ritual words bind (renderings §13.2); the 1.41 formula of
 the king's purification is fixed by its translator and copied into 1.87 and every other copy.
 
+## KTU 1.41, 1.87, 1.43, 1.46, 1.104, 1.105, 1.106, 1.109 (the rituals, part A)
+
+Translator 3 of Round 9 run 5, 2026-12-18. Part B (1.111 …) follows after the coordinator's merge.
+
+### Scope
+- **1.41** (55; rev., low.e.): the month of Rišu-yêni (the vintage): the first cluster for El on the new-moon day, the
+  king's ablution on the 13th, the offering list of 1.39 (12–19), oil, honey, wine and flour, the altar steps, the
+  spring (*nbk*), days 5–7, "the day becomes free … the king becomes free" at sunset, and **the eight huts of vine
+  branches on the roof** (50–52). Much restored from 1.87.
+- **1.87** (61): the second copy of 1.41 (1–53 = 1.41:1–49, other line breaks), then a short rite of another month
+  (*šmʿt*?, 54–57) and a list of persons with numbers (58–61).
+- **1.43** (26): ʿAṯtartu-ḫr and then the *gṯrm* enter the royal palace; gifts of clothing and gold; the king, in Hurrian
+  dress, goes on foot after the gods, seven times.
+- **1.46** (18, broken on the right): new-moon offerings to the great gods; the 14th (ablution) and the full-moon day;
+  10–17 = 1.109:1–13.
+- **1.104** (29 very short lines, many damaged): "request" of the gods; days 9–10; sanctuary, chapel (*ḫmn*), garments.
+- **1.105** (27): offerings in the pit (*ġb*) to Rašap-mhbn and the brazier; the month Ḫiyyaru (new moon, 14th, 18th).
+- **1.106** (33): Rašap of the locust, three unknown (royal?) names; the king's house, Yariḫ and Nikkal, a singer before
+  the king; in the garden: the fish stew, "return the word … the king is free", the 25th (ablution), the meal.
+- **1.109** (37): the 14th and the full-moon day; three god lists (the temple of Baal of Ugarit, the *šlmm*, the window);
+  the wave offering, the *gṯrm*, Baal of Ṣapan "in the tamarisk", the brazier, the Lady's table, "the next day".
+
+### Sources consulted
+CUC v0.2.8 (KTU³) through `data`, `pars`, `freq`, `lex`, `lexmap`, `dulat`; the corpus files (renderings §12.9, §13);
+the three earlier ritual tablets (1.40, 1.119, 1.39) and 1.78 (project 8); the Hebrew Bible through
+`check_bible_quotes.py --show`. Rank 3 (Pardee 1999/2002, del Olmo Lete) not in the folder: named only as "the usual
+reading", never quoted.
+
+### Decisions
+- **The ritual formulas** (fixed at their first occurrence in 1.41, copied everywhere; listed in the 1.41 header):
+  *b yrḫ X* `ביֶרַח X`; *b ym ḥdṯ* `ביום החֹדֶשׁ` (with the article: = `בְּיוֹם הַחֹדֶשׁ`, Ezek 46:1; 1.78:1's `יום חֹדֶשׁ` has
+  no *b*); *b ym mlat* `ביום המְּלֵאָה`; the dates *b ṯlṯt / arbʿt / ṯmnt ʿšrt* `בשלושה־ / בארבעה־ / בשמונה־עשר` (as
+  1.119); the composite numbers *ṯn l ʿšrm*, *ṯmn l ṯlṯm*, *ḫmš l ʿšrm* literally `שתיים לעשרים`, `שמונה לשלושים`,
+  `בחמש לעשרים` (the Ugaritic form kept, the value in the note); bare ordinal days *b ḫmš / ṯdṯ / šbʿ / ṯlṯ / ṯmn* →
+  `בחמישי / בשישי / בשביעי / בשלישי / בשמיני` (Kirta's `בשביעי`); **`יתרחץ המלך, בָּר`** and **`בא שַׁפְּשׁ – וחוֹל המלך`**
+  copied from 1.119 (the formula split across lines keeps its dash: `בא שַׁפְּשׁ` / `– וחוֹל המלך`); *ṣbu špš (w ḥl X)*
+  `*שקיעת* שַׁפְּשׁ – וחוֹל X` (1.19 IV:47's `*שקיעת*`); *ʿlm* (II) "the next day" `למחרת`, *ym ʿlm* `יום המחרת` (apart
+  from *ʿlm* (I) `עוֹלָם`; CUC's "ʿl + m" rejected everywhere); *rgm yṯṯb* `מלה ישיב`, *ṯṯb rgm* `הָשֵׁב מלה`, *ṯb rgm*
+  `שוב מלה` (the letter formula `מִלָּה הָשֵׁב` of §13.3, *rgm* n. `מִלָּה`); *kmm* `כמו כן`; *šrp w šlmm* as 1.39.
+- **Month names:** *riš yn* `רֵאשׁ־הַיַּיִן` (by sense, §13.1; *Rīšu-yêni* in the note); *ḫyr* `חִיָּר` (project 8); 1.87:54
+  *šmʿt* `שְׁמַעַת?` (unknown).
+- **Prescriptive tense:** prefix forms in the instructions → Hebrew future (`יתרחץ`, `יֵשֵׁב`, `יזבח`, `ייפלו`); infinitives
+  → infinitive absolute (`מָחֹה`, `קָרֹא`, `הָשֵׁב`, `שוב`); *w* + suffix form → `ועלה` (the Torah's instruction form).
+- **1.39's Hebrew copied** into 1.41:12–19 and 1.87:13–21 (and the later god lists) string for string; differences
+  only where the tablets differ (1.41:13 ⟨dqt⟩ omitted; 1.41:18 *mlu dṯt w ksm* against 1.39's *dṯt w kšm*).
+- **The vintage huts (1.41:50–52):** *mṯbt* `מושבות` (the corpus's *mṯb* `מוֹשָׁב`; DULAT "hut"; `סֻכָּה` is *skt*'s, not used),
+  *azmr* `זמורה` [cognate], *gg* `גג`; the Sukkot comparison (Lev 23:39–43, Neh 8:16) in the הקבלה and a footnote,
+  with its limits (no one is said to sit in them; no joy, no four species).
+- **New one-lemma renderings** (all checked with `lexmap` / `grep --all`): *uṯkl* `אשכול`; *šmtr* `קטיפת` (not `כריתה`:
+  Num 13:23's `וַיִּכְרְתוּ`); *argmn* `מס` (§10); *dd* (II) `דּוּד` (the pot; 1 Sam 2:14), *dd ilš* `*דּוֹד*־אִלְשׁ`; *ʿdb*
+  `תקן` (corpus); *ntk* `יִתַּךְ`; *urbt* (cult window) `אֲרוּבָּה`; *ksm* `כוסמת`; *mʿrb* (I) `*הכניסה*` (`מערב` avoided); *mr*
+  `מור`, *rqḥ* `רֹקַח`, *nbt* `נֹפֶת`; *mtnt* sg. `מותן`; *ḥtm* `*חיטים*`; *kd* `כד`; *prs* `*פְּרָס*`; *mʿlt* `מעלות`; *mdbḥ*
+  `מזבח`; *nbk* `נֵבֶךְ` (cognate of *mbk* `נִבְכֵי`); *ridn* (DN) `רִאדַן`; *ilib* `אֵל־אָב` (no suffix: §12.2's suffixed
+  forms otherwise); *ʿly* (II) `*עלייתו*`; *prgl ṣqrn* `פַּרְגַּל־צַקְרָן`; *id* `בשעה ש־`; *k lbh* `כִּלְבּוֹ`; *ṣp* (II)
+  `*רקומים*`, *ṣp* (III) `*כבשה לבנה*`; *ʿṯtrt ḫr* `עַתְּתַרְת־חֻר`; *gb* (I) `גֵּב` (§10); *ʿšr ʿšr* `*משתה, משתה*`; *trmt*
+  `תְּרוּמָה` (§10); *ktn* `כותונת`; *ušpġt* `*אֻשְׁפַּגַּת*`; *mzn* `מאזניים` (`משקל` avoided: *ṯql* is `שקל`); *drk* `*דרך*`;
+  *ṯql* `שקל`; *ksp ṭb* `כסף טוב` (licensed by *ṭb*); *ap w npš* `אף ונפש`; *ʿnth* `עֲנָתוֹ`, *ʿntm* `עֲנָתוֹת`; *ḏkr*
+  (*dkrm*) `זכרים` (1.119); *slm* `סֻלָּם`; *pʿnm* `ברגליים`; *slḫ* `*לַח*` (not `סלח`); *mlat* `מְלֵאָה`; *qyl* `ייפלו`
+  (*ql* `נפל`, §6.3); *rmš* `רַמְשׁ`; *ʿṯtpl* `עַתְּתַפַּל`; *bʿl knp* `בעל כָּנָף`; *bbt* `בִּבִּת`; *ʿnt ṣpn* `עֲנָת צָפוֹן`;
+  *iršt* `אֲרֶשֶׁת` (§10); *spl* `סֵפֶל`; *ḫmn* `חַמָּן` [cognate, Lev 26:30]; *npṣ* `בגדים`; *šr* (II) `שָּׁר`, *šr* vb `ישיר`;
+  *ġb* `בּוֹר` (§10 `*בור*`); *ḫršḫ* `*חַרְשַׁח*`; *tzġ* `*תַּזְגּ*`; *gt* `גַּת`; *ʿrk* (II) `*ערוכות*`, *ʿrk* vb `נערך`; *nskt*
+  `נֶסֶךְ`; *ḥgb* `חָגָב`; *tar* `*תֹּאַר*`; *yd* "monument" `*יד*`; *šbšlt* `*תבשיל*`; *šlḥmt* `סעודה` (the root of *lḥm*
+  `סעד`); *ʾṣl* `נאצל`; *uz* `אַוָּז`; *ddmš* `דַּדְמִשׁ`; *il tʿḏr* `אֵל העזרה`; *bʿl ḫlb* `בעל חַלַבּ` (Aleppo); *ḥlš* `חִלְשׁ`;
+  *ġṣb* untranslated (`…`); *qẓrt* `כִּירָה`; *ṯlḥn* `שולחן`; *š* pl. *šm* `שֵׂיִים`.
+- **Names transcribed:** `אִלְשׁ`, `רִאדַן`, `פַּרְגַּל־צַקְרָן`, `הַגַּתָּרִים` / `גַּתָּר`, `רַמְשׁ`, `עַתְּתַפַּל`, `תַּמְרָם?`, `רֶשֶׁף־מַהְבַּן`,
+  `אִתְּתַקַּב`, `בַּתְבַּת`, `יַדְבִּאִל`, `יַרְשִׁאִל`, `עַמְתַּר`, `דַּדְמִשׁ`; the persons of 1.87:58–61.
+- **Readings against CUC's machine parse** (each said in the פירוק): *ʿlm* "next day" (not *ʿl*); *ḥl* (II) "free" (not
+  "strength"); *bt* "house" (not "daughter") in the lists; *nkl* Nikkal (1.41:26; 1.106:14, where DULAT has the verb);
+  *ṯʿ* "offering" (1.46:1, as 1.39); *kbd* "liver" (not "total"); 1.41:47 *hl ym* read *ḥl* (the formula, DULAT, 1.87:51).
+- **Scribal errors kept and noted:** 1.41:3 *ṯlṯṯ*, 1.41:20 *dbh*, 1.41:9 *ʿgml*, 1.87:35 *bqtm*, 1.87:44 *ʿšrm* (for
+  *ʿṣrm*?), 1.109:12 *kkdm*, 1.106:11 *pdr.y*.
+
+### Open decisions for the user
+- 1.41:50–52: *mṯbt* `מושבות` (the corpus's *mṯb*) or a word for "hut" (`צריפים`); `סֻכָּה` deliberately not used.
+- *ʿšrt* (I): `*מעשר*` (1.119's tithe reading, kept in 1.46:11 / 1.109:5) against `משתה` (Kirta 1.16 I:62; 1.43:2 here) –
+  one Hebrew should be chosen for the lemma; DULAT says "banquet" everywhere.
+- *gṯr* / *gṯrm* as a divine name `גַּתָּר` / `הַגַּתָּרִים` (1.43, 1.109) against 1.108's adjective `הגיבור` (and *ġzr* `גיבור`).
+- 1.41:47 *hl ym*: read as *ḥl* `וחוֹל היום` (chosen) or the deictic `הִנֵּה היום` (CUC's letter).
+- *ṣbu špš* "sunset" (DULAT, chosen, `*שקיעת*`) or "sunrise".
+- 1.43:2 *ʿšr ʿšr*: noun twice (chosen) or "a banquet shall be given".
+- 1.106:18 *gn*: the garden (chosen) or the month Gn.
+
+### Progress log
+- Drafted unvocalized and plene (names at first occurrence, §5.3 words and ambiguous words vocalized), in the order
+  1.41, 1.87, 1.43, 1.46, 1.104, 1.105, 1.106, 1.109; each saved, filled and verified before the next (0 problems each).
+- Pass (a) fidelity: brackets checked against the partial-restoration rule (1.41:10, 11, 27, 29 fixed before the first
+  verify); words split across lines translated where they begin (1.87 throughout, 1.41:28/38, 1.105:19, 1.106:3, 21);
+  one restored sign in a word → no bracket.
+- Pass (b) consistency: `lexmap` over the eight tablets: every recurring lemma one Hebrew (accepted splits: *ṣp* II/III,
+  *ʿlm* I/II, *mtnt* sg./du., *id* here / 1.163); 1.41 ↔ 1.87 and 1.46 ↔ 1.109 copied word for word; 1.39's and 1.119's
+  strings reproduced; `verify --strict`: 0 repeated-line differences in these keys.
+- Pass (c) Hebrew: read all eight generated translations; a stray `("ייאמר")` in 1.41:53's פירוק removed (it misled
+  `lexmap`); 1.43:3's note wording.
+- `build 1.41 1.87 1.43 1.46 1.104 1.105 1.106 1.109`; `verify <those> --strict` → 0 problems; `check_bible_quotes.py`
+  over the 25 files → 0 (three fixed: 1.41:30 unresolved, 1.41:49 1 Kgs 11:5, 1.46:2 Judg 16:23).
+- The project had no `translation--head.rtl.md`: written (title, the formulas, the signs).
+
+### The text on its own terms
+- Holiness has a calendar and a body: the king washes on the 13th / 14th / 18th / 25th and is "pure"; at sunset he is
+  "free" again – the day itself becomes "free" first (1.41:47–48): the sacred is a state one enters and leaves by the sun.
+- The moon structures the month: the new-moon day and "the day of fullness" are the two poles (1.41:1, 1.46:11,
+  1.109:3), and the moon god and his wife Nikkal receive cattle on them.
+- The first of the harvest belongs to El: the vintage month opens with a cluster cut for him as a *šlmm* (1.41:2).
+- Things of the cult are persons: the brazier, the Lady's table, the chapel, the sanctuary, the altar-steps, the spring
+  each receive a ram (1.105:2, 1.109:30–31, 1.106:13–14, 1.41:23–24, 32).
+- The gods live in the palace: their statues are dressed, given gold, and brought in procession, the king walking
+  behind them on foot, "seven times, for all of them" (1.43).
+- A cosmopolitan pantheon: Baal of Aleppo, Hurrian goddesses and garments, Rašap "of the locust", Anat in the plural
+  (`עֲנָתוֹת`) and in local forms (of Ṣapan, of Ḥlš, "his Anat").
+- A liturgy with words: "return the word", the singer's "song of glory before the king", the hands lifted to heaven
+  (1.41:55; 1.106:15–16, 23, 32).
+
+### Key parallels
+- [equivalent] Lev 23:42 `בַּסֻּכֹּת תֵּשְׁבוּ שִׁבְעַת יָמִים`; [cognate] Neh 8:16 `אִישׁ עַל גַּגּוֹ` – the huts of vine
+  branches (*mṯbt azmr*, from the root ישב) on the roof in the vintage month, for seven days (1.41:47–51).
+- [cognate] Num 13:23 `זְמוֹרָה וְאֶשְׁכּוֹל` – *azmr*, *uṯkl* (1.41:2, 51).
+- [cognate] Ezek 46:1 `וּבְיוֹם הַחֹדֶשׁ` – *b ym ḥdṯ*, a ruler's new-moon rite; [equivalent] Ps 81:4 `בַחֹדֶשׁ … בַּכֵּסֶה`
+  – new moon and full moon as the two feast days.
+- [divergence] Ex 20:22 (repository numbering) `וְלֹא תַעֲלֶה בְמַעֲלֹת עַל מִזְבְּחִי` – *mʿlt mdbḥt* "the steps of the
+  altars", and the king "goes up" to them (1.41:23–24, 37).
+- [cognate] Gen 28:12 `סֻלָּם` – *slm* "staircase" (1.43:21); [cognate] Josh 21:18 `עֲנָתוֹת` – *ʿntm*, Anat in the
+  plural (1.43:17).
+- [equivalent] 2 Sam 6:13 – the king in the procession that brings the god into the royal city, with sacrifices (1.43:24).
+- [cognate] Deut 32:40 `כִּי אֶשָּׂא אֶל שָׁמַיִם יָדִי` – *yšu … šmm ydh* (1.41:55).
+- [cognate] Lev 26:30 `חַמָּנֵיכֶם` – *ḫmn* (1.104:16, 1.106:13); 2 Sam 18:18 `יַד אַבְשָׁלוֹם` – *yd* "monument"
+  (1.106:17); Lev 10:10 `הַחֹל` – *ḥl* (every copy of the formula).
+
+### Lines shared with other tablets
+- 1.41 ↔ 1.87 (1.41:1–49 = 1.87:1–53): one Hebrew; the differences listed in 1.87's notes (1.87 has no *pnh*, no *mlu*,
+  *dd ilš* preserved, *ilhm dqt* for 1.41's restored *il*, *aṯrt* added at 38, *l šmn* for *dd šmn*, *yt* for *ym*).
+- 1.41:12–19 = 1.39:3–10 (1.39's strings); 1.41:3, 1.87:3–4, 55, 1.46:10, 1.105:19–20, 1.106:26–27, 1.109:2 = 1.119:5;
+  1.41:47–48, 53, 1.87:52, 56–57, 1.46:9–10, 1.106:23–24, 33 = 1.119:4.
+- 1.46:10–17 = 1.109:1–13.
+
+### Proposals for the shared renderings
+- **The ritual-calendar formulas** of the Decisions above, for every later ritual tablet (part B): `ביום החֹדֶשׁ`,
+  `ביום המְּלֵאָה`, `ביֶרַח X`, `בשלושה־ / בארבעה־ / בשמונה־עשר`, `בשתיים לעשרים` (composite numbers literally),
+  `בחמישי / בשישי / בשביעי`, `למחרת` / `יום המחרת` (*ʿlm* II), `*שקיעת* שַׁפְּשׁ – וחוֹל X`, `מלה ישיב` / `הָשֵׁב מלה` /
+  `שוב מלה`, `כמו כן` (*kmm*), `ייפלו` (*qyl*), `שֵׂיִים` (*šm*).
+- Names: `רֵאשׁ־הַיַּיִן`, `אִלְשׁ`, `רִאדַן`, `פַּרְגַּל־צַקְרָן`, `עַתְּתַרְת־חֻר`, `גַּתָּר` / `הַגַּתָּרִים`, `רַמְשׁ`,
+  `עַתְּתַפַּל`, `בעל כָּנָף`, `עֲנָת צָפוֹן`, `רֶשֶׁף־מַהְבַּן`, `רֶשֶׁף־חָגָב`, `רֶשֶׁף־בִּבִּת`, `אִתְּתַקַּב`, `בַּתְבַּת`,
+  `דַּדְמִשׁ`, `אֵל העזרה`, `בעל חַלַבּ`, `עֲנָת חִלְשׁ`; *ilib* without suffix `אֵל־אָב`.
+- The one-lemma list of the Decisions (*mṯb* `מושב` for the huts; *azmr* `זמורה`; *uṯkl* `אשכול`; *ḫmn* `חַמָּן`; *slm*
+  `סֻלָּם`; *nbk* `נֵבֶךְ`; *dd* (II) `דּוּד`; *mʿlt* `מעלות`; *ʿly* (II) `*עלייה*`; *šlḥmt* `סעודה`; *qẓrt* `כִּירָה`; *ḫršḫ*
+  `*חַרְשַׁח*`; *ġb* `בּוֹר` …).
+- **Collisions for the lead:** *ʿšrt* (I) `*מעשר*` (1.119, kept) / `משתה` (Kirta; 1.43); *gṯr* DN `גַּתָּר` / 1.108 `הגיבור`;
+  *qyl* `נפל` here and in 1.17 (§10) / 1.17 II:25 `סר` (Št *yštql* "arrive": another sense); *ilib* `אֵל־אָב` / `אֵל־אביו`
+  (suffix only).
+- Tool: none needed; the gates passed every line (`גדלה`, `קודש`, `נפש`, `טוב`, `ארובה`, `גן`, `דג`, `כסא`, `אור` licensed).
+
+### Lessons for the guidelines
+- Two copies with different line breaks: translate a word split across lines in the line where it begins, and let the
+  later copy's note list every difference from the first copy (1.41 / 1.87): `verify` sees no repeated lines here, so
+  the identity of the Hebrew is the translator's job, word by word.
+- A Hebrew word in a פירוק's quoted gloss in the `("…")` shape is read by `lexmap` as a rendering: write glosses
+  without parentheses.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
