@@ -1388,5 +1388,82 @@ the intro ("Savitṛ, the dawn god").
 - The open decisions of translator 7 (3.54.9d, 3.55.1b, 2a, 3.60.1b, 3.62.5c, 17c, 3.56.8a) stand: each reading was checked
   against `tr` and the dictionaries and is defensible.
 
+## Consistency pass (Book 3; Round 9 run 1)
+One Hebrew per lemma across Book 3 and against Books 7 and 2 (★). Method: `lexmap` over the corpus, then a scratch
+script over the פירוק bullets of every `annotated-RV3.*`, `RV2.*` and `RV7.*` file, each segment tied to its Zurich lemma
+with the homonym number (so √*hā* 1 / 2, √*iṣ* 1 / 2, √*vr̥* 1 / 2, √*i* 1 / 2 stay apart), the Hebrew reduced to stems
+(prefixes, number, gender, suffixes folded); every Book-3 lemma whose stems split inside the book or against Books 7 / 2
+was checked against its lines (318 candidates in a loose pass, 133 in a strict one – most of them inflection, particles,
+preverb senses and homographs). Before each new Hebrew word: `lexmap` / `grep --all` for another lemma using it.
+**48 `>` lines changed, all in Book 3** (none in Books 7 / 2), each with its פירוק and the notes that quote it, plus the
+intros of 3.9, 3.12, 3.25, 3.42, 3.44, 3.51, 3.53 and the "ההקשר" heads of 3.40, 3.42, 3.44, 3.51, 3.53 (and 3.53's
+section heading); no changed line is a repeated line (F12–F14 and the `data` repeats untouched). `build RV3`;
+`verify RV3 --strict`: 0 problems (the 5 known repeated-line differences, none touched); `check_bible_quotes.py`: 0.
+
+| Lemma | Before | After | Lines | Why |
+|---|---|---|---|---|
+| 3rd-person imperative | `יגדל נא`, `יתפתלו נא`, `ירצו נא לשים`, `ירדפו נא`, `יעזרו נא`, `יעשו נא`, `יגדילו נא`, `יושיט נא`, `ירוצו נא`, `יעלוז נא`, `ישיג נא` | the same without `נא` | 3.1.2a, 3.6.2d, 3.8.6d, 7c, 8c, 8d, 10d, 3.10.6a, 3.13.4b, 3.14.3a, 3.42.8c, 3.51.12a | Books 7 / 2 together: about 195 3rd-person imperatives without `נא`, 43 with (Book 7 183 : 17); optatives and precatives take `נא` (Book 7 11 : 3). Book 3 had 48 : 14. Kept with `נא`: 3.4.8d, 3.4.11d (copies of 7.2.8d, 11d). Kept without: F14's *syā́t* `יהי` (the formula; `יהי` is itself a jussive) and 3.33.11a *saṃtáreyuḥ* (a `כאשר` clause) |
+| √*kā* | `חשק`, `חושק` | `השתוקק`, `משתוקק` (with ל־) | 3.3.3d, 10a, 3.5.2c, 3.9.2a, 3.62.5c | Book 7 7.27.1c, 2.31.7c (Book 2's pass); `חשק` is *kā́ma*'s |
+| √*hary* (Zurich √*hr̥* 2) | `השתוקק`, `משתוקק` | `הִתְאַוֵּה`, `מתאווה` | 3.40.2b, 3.44.2a, 2b, 5a | `השתוקק` is √*kā*'s (above); the verb `התאווה` is used by no other lemma (the noun `תאוות־` of the *-yā́* instrumentals is another form). 3.6.4b *háryamāṇa* keeps `רצוי` (passive, = *haryatá* `רצוי`) |
+| *saṃdŕ̥ś* "appearance" | `במראות` | `להופעות` | 3.5.2c | Book 7 7.88.2a, 2.1.12b `הופעה` (Book 2's pass); "seeing" stays `ראייה` (3.38.1d `לראייה`, 2.13.5a) |
+| √*iṣ* 1 (*iṣitá*, *índreṣita*) | `משוגר`, `משוגרים`, `משוגרות` | `מוזעק`, `מוזעקים`, `מוזעקות` | 3.3.2d, 3.4.3d, 3.12.1c, 3.32.4c, 16c, 3.33.2a, 11b, 3.42.3b, 3.60.5c, 3.62.12c | Book 7 (7.33.13a, 7.39.1d, 7.43.1b, 7.73.3c, 7.87.3d), 2.38.5d; `שגר` is √*hi*'s in all three books (3.31.16d, 3.46.5c, 3.53.24c) |
+| √*jñā* | `יודעים`, `ביודעך`, `יודעות`, `יודעת` | `מכירים`, `בהכירך`, `מכירות`, `מכירה` | 3.7.5a, 3.29.10c, 3.31.4c, 6d | Book 3's own ten `הכיר` and Book 7 (7.44.4b, 7.54.1a); `ידע` is √*vid*'s |
+| √*hā* 2 "leave" | `יעזוב`, `תעזוב` | `ינטוש`, `תנטוש` | 3.53.20b, 21d | Book 7 (7.5.3b, 7.18.15d, 7.68.7b), 2.24.7d, 2.38.6c (Book 2's pass). 3.53.19d *áva jīhipaḥ* (causative "make us be left behind") keeps `תשאיר` |
+| *yā́ma* | `מסע` | `נסיעה` | 3.53.19d | Book 7 `בנסיעה`, `נסיעתכם` |
+| √*inv* (Zurich √*i* 2) | `מזרזים` | `מקדמים` | 3.4.5b | Book 7 7.84.2a, 2.5.2d `קידם`; the other √*i* 2 lines (3.3.2a, 6c *īyate* "goes") are √*ī* and keep `הולך` |
+| √*yat* "vie" | `משתדלים` | `נאבקים` | 3.58.8b | Book 7 7.76.5b, 7.93.5b, 3.16.4c; `השתדל` is √*śak*'s (the note's "Book 2" precedent does not exist) |
+| √*vr̥* 1 "cover" | `עטוף` | `מכוסה` | 3.3.5c | Book 7 7.27.2d, Book 2 (2.11.5b, 2.14.2a), RV 10.16.7b; `עטף` is √*vyā*'s. The פירוק's gloss "לבחור" (√*vr̥* 2) corrected to "לכסות" |
+| *tán* (*tánā*) | `ברצף` | `בהמשך` | 3.25.1b, 3.27.9c | 2.2.1b, 7.104.10d |
+| *udvát* | `אל המעלות` | `אל הגבהים` | 3.2.10c | Book 7 7.50.4a (*nivát* `שקעים` already shared) |
+| *ásta* | `(היא) הבית`, `הביתה` | `(היא) המשכן`, `אל המשכן` | 3.53.4a, 6a | Book 7 (7.1.2a, 7.37.4b, 6c). `בית` is *dáma*'s and *gr̥há*'s; `משכן` also *sadhástha*'s – Book 7's collision, followed |
+| √*yā* "come" | `אתם הולכים` | `אתם באים` | 3.60.4a | to the pressed soma, i.e. toward the sacrifice: the `בא` / `הלך` rule below |
+| *nítya* | `משלך` | `קבועה` | 3.15.2c | Books 7 / 2 (7.88.6a, 2.2.11d – the same collocation *nítye toké* `בעולל קבוע`, 2.27.12b) and Book 3 (3.25.5b, 3.53.24c) |
+
+**Splits kept (by the source's sense or lemma), with the reason:**
+- *jániman* "birth" `לידה` (3.1.4d, 20a) / "generations" `דורות` (3.4.10d, 3.31.8b, 3.38.2a, 8d, 3.54.8a; Books 7 / 2): two
+  senses of one stem (Grassmann "Geburt; Geschlecht"); 3.1.4d "at his birth", 3.1.20a "your ancient births" (Geldner).
+- √*yā* `בא` / `הלך`: one rule, by direction, as Book 7 does (7.9.5a, 7.74.6a, 7.83.1b, 7.95.1c, 7.98.1d `הלך`): toward
+  the speaker or the sacrifice (often with *ā́*) `בא`, away or along a road `הלך` (3.33.2b, 6d, 12d, 3.53.5a, 6a
+  *prá yāhi*, 3.61.4b); Book 3's lines fit it but 3.60.4a, changed (table). Book 2's `נוסע` (5×) is for the lead.
+- ví √*muc* "unyoke" `התיר` (3.32.1d, 3.35.3c, 3.41.8a, 3.43.1c; Book 2's noun *vimócana* `התרה`) / √*muc* "release"
+  `שחרר` (3.31.8d, 3.33.13b, 3.53.11b; Books 7 / 2): the preverb's sense. `התיר` is also √*sā*'s ("untie", Books 7 / 2) –
+  one sense, "loosen the knot / the harness"; for the lead.
+- *kukṣí* `לחיים` (3.36.8a, 3.51.12a; 2.11.11c): kept with Book 2 – Jamison reads the dual as "cheeks" (X.28.2), and
+  `כרס` (AB 7's *udara*) and `בטן` (*jaṭhára*) are taken; Grassmann's "Bauch" and Geldner's "Seiten" are in the notes.
+- *pakvá* `אפוי` "cooked" (3.30.14b = 2.40.2c, the cooked milk in the raw cow) / `בשל` "ripe" (3.45.4c, the fruit).
+- *padá* `עקבות` "footprint, track" (3.5.5a, 6c, 3.7.7b, 3.23.4b, 3.29.4a, 3.55.1b, 15a; §5.7's `בעקבות הָרְוָיָה`) /
+  `מדרך` "step, standing place" (3.54.7b; 7.41.6b, 2.35.14a).
+- √*śās* `מורה` "instruct" (3.31.1a, Geldner "zurechtweisend") / `כוון` "direct" (3.1.2c; Books 7 / 2): sense, as Book 2
+  kept `ייסר`; `מכוון` in 3.31.1a would also clash with √*r̥j* `מכוון` two pādas later (3.31.1c).
+- *sápti* `רתום` (3.22.1c *átyaṃ ná sáptim*): the pāda names both horse words, and *átya* has `סוס־מרוץ`.
+- *ádri* "pressing stone" `אבן` / "the rock" of Vala `סלע` (3.31.6a, 7b, 3.32.16b); *ágra* "tip" `קצה` / *ágre* `בתחילה`;
+  *avamá* "nearest" (3.30.16a); *úttara* "later" (3.33.8b); *rocaná* adj. `הזוהרת` (3.61.5d) / noun `אזור־האור`;
+  *vivásvatī* "the shining one" (3.30.13b) / the name Vivasvant; *śayú* "lying" (3.55.6a) / the name Śayu (7.68.8b);
+  *yogyā́* "harness" `רתמה` (3.6.6a) / "undertaking" `מפעל` (7.70.4b); √*piś* `עיצב` "fashion" (3.60.2a); √*yu* 2
+  "separate" `מופרד` (3.54.7a, 3.55.4b, 3.57.1b; = 7.104.15c) / "keep away" `הסיר`; *ríp* "earth" / "deceit"; *védas*
+  1 / 2; *aktú*; √*r̥c* `הבהקת` (3.44.2a, the *arcáya-* stem); √*tij* desid. "endure"; preverb senses (*sám* √*r̥*
+  `חיבר`, *prá* √*brū* `הכריז`, √*vid* 2 `הסכים`).
+- √*as* 2 "throw" `השליך` (3.24.1b, 3.30.17d, 3.53.22d): one Hebrew in Book 3; Books 7 / 2 are split themselves (7.104.25c
+  `הטילו`, 2.24.8c `יורה`), and `השליך` is also Book 7's √*vyadh* – for the lead.
+- √*vañc* `התפתל` (3.6.1a, 2d, 3.39.1a) / 7.21.3c `סטו`: Book 3's three lines kept (Grassmann "sich krümmen, wanken");
+  proposed below.
+- *agrū́* `רווקה` (3.29.13c; Grassmann "unvermählt") / 7.2.5d `כצעירות`: Book 3 kept (*yuvatí* has `צעירה`); proposed
+  below.
+- *vástra* `בגד` (3.39.2c) / 2.14.3d `בשמיכות` (horse blankets in a simile): proposed below.
+- Kept collisions left by the parts: *sunīthá* / *supráṇīti* `טוב־ההנהגה`; √*vyac* / pári √*vr̥* `הקיף`; *vrā́ta* `חבורה` /
+  RV 10.34.8a `להקה`; √*svad* `הטעם` (3.14.7d, 3.54.22a) / `טעם`; *vándana*, *dhā́yu*, *sajātyà*, *pratīcī́na* (one line
+  each, no Book 7 / 2 lemma to follow).
+
+**For the lead (Book 7 / 2 lines not touched):**
+- √*yā* 2 "implore": 7.25.5b `מבקשים`, 7.29.1d `כשמבקשים ממך`, 7.32.5a `מתבקש`, 7.91.2c `המבקש`, 7.94.9b `אנו מבקשים`,
+  7.95.4c `מבוקשת` → `מתחננים` … (Book 7's own majority, Book 2, Book 3's eleven; `ביקש` is √*iṣ* 2's).
+- √*jñā*: 2.3.10c `היודע (את הדרך)` → `המכיר (את הדרך)`; 2.10.6a `ידע נא` → `יכיר נא`.
+- *padá*: 2.10.1b *iḷás padé* `במדרך הרוויה` → `בעקבות הרוויה` (§5.7 and 3.23.4b, 3.29.4a).
+- √*vr̥* 1 "hold back": 7.32.16d `עוצרים` → `חוסמים`.
+- *agrū́*: 7.2.5d `כצעירות` → `כרווקות`; √*vañc*: 7.21.3c `סטו` → `התפתלו`; *vástra*: 2.14.3d `בשמיכות` → `בבגדים`.
+- 3rd-person imperatives: Book 2's 26 with `נא` (e.g. 2.3.9c `יתיר נא`, 2.3.10c `ינהיג נא`, 2.34.12b `ישגרו נא`) and Book
+  7's 15 outside the Āprī copies, against about 195 without – a rule for the renderings (§8) would close it.
+- √*yā* "go": Book 2's `נוסע` (2.1.6c, 2.27.12c, 2.38.3a, 2.39.3d, 2.41.7b) against the `בא` / `הלך` rule above.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)
