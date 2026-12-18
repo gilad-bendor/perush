@@ -59,3 +59,8 @@ lines identical; names vocalized at their first occurrence; the intros say nothi
   text on its own terms, Key parallels, Proposals for the shared renderings, Lessons for the guidelines), inserted above
   `## Parallels index`.
 - `data` and `freq` read every unit of the corpus; if a source is missing (a fresh VM), say so in your message.
+- **From 2026-12-18 (range A, a fresh VM): Jamison's commentary is not reachable** – rigvedacommentary.alc.ucla.edu
+  now answers scripts with a bot challenge (CrowdSec); do not try to get around it. The rank-3 check is `tr` (Griffith,
+  Geldner, Grassmann, Elizarenkova, Renou) and the dictionaries (`gra`, `mw`); say "Jamison not consulted" in your
+  section. TITUS is unreachable too: `data` / `verify` skip the ŚB / AB units in the corpus-wide repeated-line search
+  (a note on stderr) – harmless for Book 3.
