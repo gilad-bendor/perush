@@ -886,3 +886,15 @@ article, a note on dUTU-ši; the goddess `שַׁפְּשׁ`). **One-lemma render
 `נמצא`, *ʿry* `ערום`, *šll* `שלל`, *byt* `לן`, *amṣ* `אמיץ`, *ul* `כוח`, *idn* `רשות`, *dbr* (I) `דברים` (a noted split
 from the formula's *tḥm* `דְּבַר`). Names in the project's Proposals (names with qubbuts written plene, so that the gates
 read them whole: `נוּחַשֶּׁה`). Print stubs added for projects 8 and 9.
+
+### 13.11 Merged after translator 4, letters part B (26 letters, KTU 2.68–2.112), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`9-מכתבים/project.md`, part B). Formula variants: `ינצרוכם, ישלימוכם`; `ישלימוך, ינצרוך` (where
+the tablet reverses them); `ושלום לX!`; *hnn* `כאן`; *hln hn* `הֵן, הנה`. One-lemma renderings (full list in the
+project): *amt* `אמה`, *mšmʿt* `משמעת` (1 Sam 22:14), *khn* `כוהן`, *nkr* `נכרי`, *ʿprm* `*עפירים*` (the ʿApiru;
+`עברים` never, the old link a note), *mlk rb* `המלך הרב` (Ps 48:3; `גָּדוֹל` stays gated), *kḥd* `כיחד`, *šnʾ* `שנא`,
+*plṭ* N `נפלט`, *nzq* `ניזוק`, *bšl* `בישל`, *šdd* `שודד`, *ṯql* `שקל`, *ʿr* (I) `עיר` / (II) `עַיִר`, *mṣqt* `מצוקה`,
+*ḫṭʾ* `חטא`, *dnt* `צרה`, *mlḥmt* `מלחמה`, *ṯlṯid* `שלוש פעמים`. Kept splits, noted at their lines: *pit* `פאה` / `גבול`
+(2.75:7), *alp* `בקר` / `שוורים` (2.91:3), *knt* `יציבות` / `עת` (2.98:10). **Collision settled by the coordinator:**
+*lḥm* (II) "fight" (2.82) keeps its cognate `נִלְחַם`; *mḫṣ* Gt (the Baal Cycle, 1.3 II:6, 23, 29, III:46) moved from
+`נלחמה` / `נלחמתי` to `נאבקה` / `נאבקתי`.

@@ -199,4 +199,127 @@ Translator 4 of Round 9 run 5, 2026-12-18 (part A; part B follows after the merg
 - **A place name hidden as an "unknown word"** in one letter (*tyndr*) was identified by another letter (*ṯydr*, "the
   king spent the night at"): read the whole group before fixing an unknown word's note.
 
+## KTU 2.68–2.112 (letters, part B: 26 letters, 570 lines)
+
+Translator 4 of Round 9 run 5, 2026-12-18 (part B, after the merge of part A as renderings §13.10). Drafted in the
+order given (2.68 … 2.112); each saved, filled and verified before the next; unvocalized and plene from the first
+character (names at first occurrence and §5.3 words vocalized; names plene, no qubuts). `freq` run first; every
+shared lemma follows part A's Hebrew (`lexmap`).
+
+### Scope
+- 2.68 (17): Urġtṯb to the queen, his lady: formulas only (9–13 restored).
+- 2.69 (7): fragment ("ten … the king … from afar … to them").
+- 2.70 (29): Pnḥṯ and Yrmhd to their lord Ydrm: Bn-ʿYn questioned the lord's maid, she "denied it" (*kḥd*), he took two shekels from her; the servants get no food; "all that your servant has".
+- 2.71 (19): Talmiyanu to Pzy: the store (*ʿdn*), "put nothing in your heart until I come", "give to the merchant".
+- 2.72 (45): the king to his mother: the guards she keeps sending, "my heart is broken"; the daughter of the king of Amurru – Yabninu brought 100 (shekels of) gold to the king of Amurru and "took oil in his horn and poured it on the head of the daughter of the king of Amurru"; "all her sin". 1–9 restored, 33–45 broken.
+- 2.73 (23): fragmentary late letter: caravans through the lands, "the land shall not perish", embers in my house, the queen's people, hunters and dyers.
+- 2.75 (12): a servant to the king: a border with Carchemish; "and Baal knows".
+- 2.80 (12): fragment: numbers, "arrived", "plundered".
+- 2.82 (21): a son to the queen his mother: "six days I fought all the time … whether ʿAbdimilku lives or dies – I will fight!".
+- 2.84 (24): to Gr: a sister, garments (*md*), oxen, a maid, "struck" – a family dispute.
+- 2.85 (37): two letters of ʿZilt: to Urtn and Bḏmr (plural greeting formula) and to "my father, my sister".
+- 2.86 (24): Anntn to his lord Ḫḏmrt: the long peace-question; "let my lord not *bʿr* the house of his servant from his hand".
+- 2.87 (34): Abniya to her brothers Urtṯb and Urtn: gifts by Bnil; "the heart of your sister is sick"; no one asks, no one gives; the oath "by your life and by my life".
+- 2.88 (40): the queen to Urtn (a house with rooms and baths; "let nothing go out of your mouth until I come"; "your head will perish!") + Ilimilku to Urtn.
+- 2.89 (21): the *skn* to the queen: barley, roasted grain, oils, vinegar, olives "for the sustenance of my lady".
+- 2.90 (24): the queen to Yrmhd: the worker of her estate (*gt*) who left and returned to Yrmhd's house – "put him in the hands of my messengers".
+- 2.91 (11): to "my lord": twenty trained oxen injured on the road.
+- 2.97 (21): ʿZn to the king: priests (*khnm*), compensation, "his sanctuary", the Hittite *uryn* official.
+- 2.98 (37): "your servant" to "the Sun, the great king, my lord": donkeys and guards; "Artṯb gathered ʿapiru with him and devastated the land of your servant"; "guard the land".
+- 2.101 (17): the *skn* to the queen: list words, "your answer".
+- 2.103 (33): broken letter of the sister of 2.87 ("the heart of your sister"; Bnil).
+- 2.104 (13): ʿṯty to her brother Urtn: "three days – for there is no food".
+- 2.108 (14): "all the men who are *ḫbṯ* – eight: put them in a document".
+- 2.110 (8), 2.111 (12), 2.112 (15): short fragments (the *maryannu*; "which I request"; "a foreigner … night").
+
+### Sources consulted
+As in part A (CUC through `data`, DULAT through `dulat`, `lex`, `lexmap`, `freq`, `pars`); no rank-3 wording quoted.
+The "famous" readings were checked against the tablets: no letter of part B reports enemy ships (the famous reports of that kind are
+Akkadian letters, outside this corpus); the late-crisis letters here are 2.73, 2.82, 2.98, 2.104 (and
+2.61, 2.33, 2.39 of part A), each translated from its own words.
+
+### Decisions
+- **Formulas** copied from §13.10 byte for byte; variations as the Ugaritic varies: plural `ינצרוכם, ישלימוכם`
+  (2.85:8); reversed order `ישלימוך, ינצרוך` (2.71, 2.85, 2.104); `ושלום לבעלנו!` for *p šlm l bʿlny* (2.70); *hln hn*
+  in the "here" slot kept as their own words `הֵן, הנה` (2.85:9: *hlny* `פֹּה` only for *hlny/hnny*); *hnn* "here" `כאן`
+  (2.89:5, beside *hlny* `פֹּה`); the formula's *qlt* is a name in 2.72:12 (`בן־קְלַת`, marked `[סטייה מן הנוסחה]`).
+- **New one-lemma renderings:** *amt* `אמה` [cognate]; *kḥd* `כיחד` [cognate, Gen 47:18]; *ṯql* `שקל`; *ḫpn* `כסות`;
+  *mšmʿt* `משמעת` [cognate, 1 Sam 22:14]; *mṣqt* `מצוקה` [cognate]; *qrn* `קרן`; *ḫṭʾ* `חטא` (licensed); *šnʾ* `שנא`;
+  *mrdt* `*שטיחים*`; *pit* "boundary" `גבול` (a sense split from `פאה`, noted); *annu* `זה`; *plṭ* N `נפלט`; *lḥm* (II)
+  "fight" `נלחם` [cognate] (collides with *mḫṣ* Gt `נלחם`: see Proposals); *šqp* `*השקיף*`; *ikmy* `יהי מה`; *md*
+  `מַד` [cognate]; *uškny* `האושכני`; *ʿr* (II) "donkey" `עַיִר`; *ʿr* (I) "city" `עיר`; *sp* `סַף`; *išpr* `*עוגות*`;
+  *kbl* `*כבלים*`; *znt* `מזון`; *dnt* `צרה`; *ḥdr* `חדר`; *mrḥṣ* `מרחצות`; *gʿt* `געייה` [cognate, 1 Sam 6:12]; *nzq*
+  `ניזוק` [cognate]; *lmd* `מלומד` [cognate, Jer 31:17]; *ntb* `נתיב`; *kd* `כד`; *šʿrm* `שעורים`; *zt* `זית`; *nʿr*
+  (II) `*קלי*`; *nr* "lamp" `נר`; *gt* `גת` (an estate); *an* (II) `אנה`; *hndh* `הֵנָּה`; *khn* `כוהן` [cognate];
+  *šlmt* (II) `*שילומים*`; *uryn* `*אוריין*`; *nqy* `*נקי*`; *rb* in *mlk rb* `המלך הרב` [cognate, Ps 48:3; `גָּדוֹל`
+  stays gated]; *ṯlṯid* `שלוש פעמים`; *šdd* `שודד` (§13.7); *ʿprm* `*עפירים*` (the ʿApiru, transcribed: never
+  `עברים`); *mlḥmt* `מלחמה`; *rqḥ* `רקח`; *ʿdn* (II) `*אסם*`; *ḥpr* `*צידה*`; *bšl* `בישל`; *mryn* `מריננו`; *nkr*
+  `נכרי`; *ll* `ליל`; *ṯbt* `שֶׁבֶת` (licensed).
+- **Names:** `אוּרְגִּתֶּשׁוּב`, `יַדְרַם`, `פַּנְחַת`, `יַרְמְהַד`, `בֶּן־עַיִן`, `פַּזִּי`, `בֶּן־קְלַת`, `בֶּן־אֲלִיַּי`, `אֲמוּרּוּ`
+  (Amurru; Hebrew `אֱמֹרִי` only in a note), `עַבְדְּמִלְכּוּ`, `גֵּר`, `אַבְרַחַד`?, `אוּרְתֶּנּוּ`, `בִּדְמַר`, `עַזִּילַת`,
+  `חַדְמַרַת`, `אַנַּנְתַּנוּ`, `נִכְּלִי`, `אַבְנִיָּה`, `אוּרְתֶּשׁוּב`, `בְּנָאִל`, `אַגְלַתֶּנּוּ`, `אַלְנִי`, `סַנְגַר`,
+  `אוּנַג`, `אִלִימִלְכּוּ` (as the scribe), `עַזְּנוּ`, `אוּפּ`, `אַנְזַח`, `אַתְדַן`, `אַרְתֶּשׁוּב`, `עַתְּתַי`; months
+  `חִיָּר` (§13.7), `חִיתַר`.
+
+### Open decisions for the user
+- 2.98:25 *ʿprm*: rendered `*עפירים*` (the ʿApiru), not "dust" (CUC) and never `עברים`; the old ʿApiru/Hebrew link is
+  only named in the note as debated.
+- 2.72:17–33: whether the anointing of the princess of Amurru is a betrothal (the reading taken) or part of the
+  divorce affair known from the Akkadian documents.
+- 2.82:9 *lḥm* (II) `נלחם`, the cognate, against *mḫṣ* Gt `נלחם` (renderings §10): proposal below.
+
+### Progress log
+- All 26 letters drafted, filled, verified; 26 intros. Pass (a) fidelity: a bracket script over every line (restored
+  stems in `[ ]`, restored endings without), fixed in 2.72, 2.73, 2.75, 2.88, 2.90, 2.98, 2.101, 2.103; 2.71 was found
+  missing by the script and drafted. Pass (b) consistency: `lexmap` over part B against part A (iky, mnm, kll, rgm, šyt,
+  ṯwb, ʿm, bnš, ḫbṯ/ḫpṯ, adt, bʿly the same strings); the `אלה` trap fixed with `הָאֵלֶּה` (2.73:15), `כָּלָה`
+  vocalized (2.72:43). Pass (c) Hebrew: the `>` lines read through; additions marked `( )`.
+- `build` (all 51 keys), `verify` all 51 keys `--strict` → 0 problems (two repeated-line differences, both justified
+  in the apparatus: 2.75:5 "to the king" in the wish against the address; 2.72:24/32); `check_bible_quotes.py
+  9-מכתבים/*.rtl.md` → 0.
+
+### The text on its own terms
+- 2.87, 2.103, 2.104: **a sister's letters** – "the heart of your sister is sick", "no one asks after me, no one gives
+  to me", an oath "by your life and by my life"; "three days – for there is no food".
+- 2.72: **the queen mother and her son** – "my heart is broken"; and a royal marriage sealed with oil from a horn.
+- 2.88, 2.90, 2.89: **the queen as a ruler of her household** – threats ("your head will perish!"), secrecy ("let
+  nothing go out of your mouth until I come"), a runaway worker reclaimed, the pantry of the queen listed.
+- 2.70, 2.86, 2.91, 2.108: **servants and their lords** – a maid questioned and robbed of two shekels, food withheld,
+  "all that your servant has"; "let my lord not remove (his hand) from the house of his servant"; injured oxen; the
+  list of the eight *ḫbṯ* to be written "in a document".
+- 2.82, 2.98, 2.73: **war and the end** – "six days I fought", "whether he lives or dies, I will fight"; the ʿApiru
+  and the devastated land; "the land shall not perish".
+- 2.97, 2.98: **the empire** – the Hittite *uryn* official, "the Sun, the great king", the escorts and donkeys.
+
+### Key parallels
+- 2.98:8 *mlk rb* "the great king" ↔ `קִרְיַת מֶלֶךְ רָב` (Ps 48:3) – [cognate].
+- 2.72:30–31 oil from a horn poured on the head ↔ 1 Sam 10:1 `וַיִּצֹק עַל רֹאשׁוֹ` – [cognate] / [divergence] (betrothal, not kingship).
+- 2.72:11 *mšmʿt mlk* ↔ 1 Sam 22:14 `מִשְׁמַעְתֶּךָ` (David's bodyguard command) – [cognate].
+- 2.72:16 "my heart is broken" ↔ Ps 69:21 – [cognate]; 2.72:21 *mṣqt* ↔ Deut 28:53 – [cognate].
+- 2.82:17–21 "whether he lives or dies – I will fight" ↔ 2 Sam 15:21 (Ittai) – [equivalent].
+- 2.88:21–22 "let nothing go out of your mouth until I come" ↔ Josh 6:10 – [equivalent].
+- 2.87:12 "by your life" ↔ 1 Sam 1:26 `חֵי נַפְשְׁךָ` – [cognate]; 2.70:13 *kḥd* ↔ Gen 47:18 – [cognate].
+- 2.91:2–4 oxen lowing on the road, "trained" ↔ 1 Sam 6:12, Jer 31:17 – [cognate].
+
+### Lines shared with other tablets
+- All formula lines identical with part A where the Ugaritic is (`pars`; `verify` 0 differences except the two
+  justified above). 2.108:5 = 7; 2.90:8 ≈ 10; 2.87:8 ≈ 2.103:11; 2.87 / 2.103 share Bnil, the garments and the
+  "sick heart".
+
+### Proposals for the shared renderings
+1. Formula variants (add to §13.10): `ינצרוכם, ישלימוכם` (plural); reversed `ישלימוך, ינצרוך`; `ושלום לX!` (*p šlm l
+   X*); *hnn* "here" `כאן`; *hln hn* `הֵן, הנה` (not `פֹּה`).
+2. The new one-lemma renderings and names under Decisions (binding for any later letter).
+3. **Collision:** *lḥm* (II) "fight" (2.82) is the cognate of `נִלְחַם`, which renderings §10 gave to *mḫṣ* Gt (1.3 –
+   1.6). By the cognate rule *lḥm* keeps `נלחם`; *mḫṣ* Gt could move to `התכתש` / `נאבק` – for the lead (a Baal Cycle
+   change).
+4. **Split noted:** *pit* `פאה` (1.17) / `גבול` (2.75:7, "border"); *alp* `בקר` / `שוורים` (2.91:3, draught oxen);
+   *knt* `יציבות` / `עת` (2.98:10).
+
+### Lessons for the guidelines
+- **A script that checks brackets also checks completeness**: it found a letter of the part (2.71) that had not been
+  drafted – run it over the whole key list, not only over the files on disk.
+- **A word reserved against a false echo may meet its own historical debate** (*ʿprm*, the ʿApiru): transcribe, and
+  put the debate in the note.
+
 ## Parallels index
