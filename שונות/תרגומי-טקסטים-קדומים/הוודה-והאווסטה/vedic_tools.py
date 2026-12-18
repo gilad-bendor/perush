@@ -886,11 +886,9 @@ def verify(keys, strict=False):
         bad += check_dossier()
     allh = all_hebrew()
     groups = {}
-    for k2 in UNITS:
-        for r in rows(k2):
-            nk = fold(r["text"])
-            if nk and len(nk.split()) >= 3:
-                groups.setdefault(nk, []).append((k2, r["label"]))
+    for k2, lab2, nk in _corpus():
+        if nk and len(nk.split()) >= 3:
+            groups.setdefault(nk, []).append((k2, lab2))
     nd = 0
     print("\nRepeated lines (identical folded source) with different Hebrew (justify in the apparatus or fix):")
     for nk, lst in groups.items():
@@ -909,7 +907,15 @@ def verify(keys, strict=False):
 
 # ---------------------------------------------------------------- data, tr, fill, dictionaries, lemma, lexmap, grep
 def _corpus():
-    return [(k2, r["label"], fold(r["text"])) for k2 in UNITS for r in rows(k2)]
+    """Every unit's folded lines. A unit whose git-ignored local base is missing (a fresh VM where TITUS is unreachable:
+    `sources_sync.py fetch` cannot restore its pages) is skipped with a note, so the other units' work goes on (Round 9 run 1)."""
+    out = []
+    for k2 in UNITS:
+        try:
+            out += [(k2, r["label"], fold(r["text"])) for r in rows(k2)]
+        except FileNotFoundError as e:
+            print(f"(note: {k2} skipped in the repeated-line search – its local base is missing: {e.filename})", file=sys.stderr)
+    return out
 
 
 def _similar(key, lab, nk, corpus, allh, thr=0.8):
