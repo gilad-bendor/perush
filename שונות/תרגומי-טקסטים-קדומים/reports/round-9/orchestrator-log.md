@@ -8,7 +8,7 @@ Parent session: `session_01UnH1L5Ecu2xd3wqo1VLE9o` (title `Round9: …`), branch
 | 2 (SU2) | Ur III kingship (Šulgi B, C, D, E, X; the Death of Ur-Namma; the Sumerian King List + the Rulers of Lagaš) | `session_01UnH1L4DeL8S5tewv4esBMo` | `translation-round-9-run-2` | 2026-11-15 22:29 UTC, range B | **done** 2026-12-18 16:44 UTC (2,256 entries, `אגדות-מלכים/` projects 12–14; report `run-2.md`, commit 1b45c762); archived |
 | 4 (EG2) | the Egyptian Instructions, each whole papyrus | `session_01UnH1L3E7bBNgvE4pJb8rfP` | `translation-round-9-run-4` | 2026-11-15 22:29 UTC, range B | **done** 2026-12-18 14:28 UTC (668 lines, nine keys, projects 11–15; report `run-4.md`, commit 370499bd); archived |
 | 3 (UP1) | the principal Upaniṣads + Aitareya Brāhmaṇa 7–8 | – | – | – | waiting: TITUS (Kena, Muṇḍaka, Kauṣītaki; the AB base) unreachable since 14 Dec |
-| 5 (LE1) | the Ugaritic corpus completed | (below) | `translation-round-9-run-5` | 2026-12-18 ≈ 20:20 UTC, range A | running |
+| 5 (LE1) | the Ugaritic corpus completed | `session_01UnH1L2ZLTMqdPiSmrKzMV3` | `translation-round-9-run-5` | 2026-12-18 ≈ 20:20 UTC, range A | running |
 | 6 (LE2) | Aramaic: Ahiqar + the Elephantine archives (new language) | – | – | – | waiting for a slot |
 
 All six runs are approved (none is a LARGE text; `reports/program-2026-11--for-approval.md`). Range B (until Mon 16 Nov
@@ -29,3 +29,4 @@ Resume order in range A (one agent): run 4 (nearest the end), then run 2, then r
 - 2026-12-18 14:30 UTC: run 4 done (no questions for the user; its cross-corpus items inside the Egyptian corpus and its gate fixes are for the finalization); run 2 resumed (range A, one agent).
 - 2026-12-18 16:45 UTC: run 2 done (no questions for the user; its splits for the finalization); run 1 resumed (range A, one agent). Note for `history.md`: a sub-agent stopped by a quota stop cannot be resumed after a VM restart ("no longer has the saved settings of agent …"); run 2 replaced its translator from the predecessor's proposals.
 - 2026-12-18 20:15 UTC: run 1 done; its two person-only items (Jamison's PDFs; the network) to questions-for-user.md; its readings settled as drafted (alternatives in the notes). Run 5 (Ugarit) launched next, ahead of run 3, because TITUS (run 3's base for three texts) still does not answer.
+- Correction: range B is Mon 00:00 Israel = **Sun 20 Dec 22:00 UTC** – Mon 21 Dec 07:00 UTC (the earlier check-in texts said "Mon 21 Dec 22:00 UTC" by mistake).
