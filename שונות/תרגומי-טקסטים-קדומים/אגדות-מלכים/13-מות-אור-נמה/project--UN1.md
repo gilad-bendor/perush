@@ -26,19 +26,19 @@
 | 8 | `⸢an⸣-ne₂ inim kug-ga du₃-a mu-un-kur₂ šag₄ AN X sug₄-ga-am₃` | אַן – את הדבר הטהור, העשוי – שינה; הלב … … ריק הוא. | במדבר כג:יט | [divergence] | אַן "שינה" את דברו הטהור – מול האל שאינו מכזב |
 | 9 | `⸢{d}en⸣-lil₂-le nam tar-ra du₃-a ⸢šu⸣ lul [mi]-ni-ib-bal` | אֶנְלִיל – את הגורל הנגזר, העשוי – ביד כוזבת העביר. | איוב ט:כב | [divergence] | אֶנְלִיל העביר את הגורל "ביד כוזבת": תלונה על צדקת האלים |
 | 12 | `{d}nu-⸢dim₂-mud⸣ ⸢itima⸣(gloss: ma)-a-ka ba-an-kur₉ šag₄-ka-tab-ba ba-an-nu₂` | נוּדִימּוּד אל חדר־המשכב נכנס, בצום שכב. | שמואל ב יב:טז | [equivalent] | צום ושכיבה של אבל (אֶנְקִי; דוד) |
-| 14 | `{d}utu an-⸢na?⸣ nu-um-ed₂-e ud-de₃ i-si-iš im-la₂` | אוּתוּ בשמים לא יצא; היום – יללה תלה. | עמוס ח:ט; עמוס ח:י | [equivalent] | השמש שאינה יוצאת ביום האבל |
+| 14 | `{d}utu an-⸢na?⸣ nu-um-ed₂-e ud-de₃ i-si-iš im-la₂` | אוּתוּ בשמים אינו יוצא; היום – יללה תלה. | עמוס ח:ט; עמוס ח:י | [equivalent] | השמש שאינה יוצאת ביום האבל |
 | 16 | `⸢ama lugal⸣-la ⸢kug⸣ {d}nin-sumun₂-na a šag₄-ĝu₁₀ im-me` | אם המלך, הטהורה נִינְסוּמוּן – "הוי, לבי!" אומרת. | שמואל ב יט:א | [equivalent] | זעקת ההורה על הבן המת |
 | 19 | `⸢sila⸣ daĝal ki-a-ne-di ĝal₂-la-ba ⸢er₂ gig⸣ i₃-še₈-še₈` | בכיכר, מקום־השעשוע אשר בה – דמעות מרות בוכה. | איכה ב:כא | [equivalent] | הכיכר כמקום הבכי |
 | 20 | `nam-lu₂-ulu₃ X li-bi […] X X u₃ dug₃ nu-mu-un-ku-ku` | האנושות – … שמחתה? […] … … – שינה טובה אינם ישנים. | אסתר ו:א | [equivalent] | השינה הנודדת |
 | 21 | `i-⸢lu sipad⸣ zid ba-dab₅-ba-na ud mi-ni-ib-zal-e` | בנהי על הרועה הנאמן אשר נאחז – את היום מעבירה. | ירמיהו לא:יד | [equivalent] | *i-lu* = `נְהִי`; האם הבוכה על בנה |
 | 23 | `[še gu]-nu a-gar₃-re mu₂-a-⸢bi⸣ zi kalam-ma ba-su` | [השעורה] המנומרת, אשר באחו צמחה, חיי המולדת – טבעה. | יואל א:י | [equivalent] | היבול כחלק מן האבל |
-| 28 | `edin-edin-e u₂ ⸢sag₉?⸣-[ga] nu-mu-⸢un-mu₂⸣ u₂-a-nir ba-an-mu₂` | בערבות – עשב נאה אינו צומח; עשב־האנחה צמח. | איוב לא:מ | [equivalent] | צמח רע במקום הטוב; "עשב־האנחה" |
-| 35 | `mas-su ⸢ki-en-gi-ra-ke₄?⸣ [(X) i₃]-nu₂ tur₅-ra-am₃` | מנהיג שׁוּמֶר – [(…) שוכב], חולה הוא. | ישעיהו לח:א | [equivalent] | המלך החולה למוות |
+| 28 | `edin-edin-e u₂ ⸢sag₉?⸣-[ga] nu-mu-⸢un-mu₂⸣ u₂-a-nir ba-an-mu₂` | בערבות – עשב נאה לא צמח; עשב־האנחה צמח. | איוב לא:מ | [equivalent] | צמח רע במקום הטוב; "עשב־האנחה" |
+| 35 | `mas-su ⸢ki-en-gi-ra-ke₄?⸣ [(X) i₃]-nu₂ tur₅-ra-am₃` | מנהיג שׁוּמֶר – [(…)] שוכב, חולה הוא. | ישעיהו לח:א | [equivalent] | המלך החולה למוות |
 | 41 | `⸢urim₂⸣[{ki}]-⸢ma⸣ im-te ur-{d}namma e₂-zu₂-ra-aḫ-⸢a⸣ X-kur₉` | לאוּר קרב; אוּר־נַמָּה – אל בית־הזוּרָח? – נכנס. | מלכים ב כג:ל | [divergence] | יאשיהו מובא מת מן הקרב אל עירו; אוּר־נַמָּה עוד חי (הערות) |
 | 45 | `teš₂ kalam-ma-ka ba-šub(gloss: ub) ḫur-saĝ-gin₇ ba-gul` | בגאון המולדת – נפל; כרכס – נהרס. | שמואל ב א:יט | [equivalent] | המלך הנופל כ"צבי"/"גאון" העם, בקינה על מלך שנפל בקרב |
 | 46 | `⸢tir⸣ [ḫa-šu]-⸢ur₂⸣-ra-gin₇ im-ma-sug₄ me-dim₂-bi ba-kur₂` | כיער [עצי־החַשּׁוּר] – התרוקן; מבנהו – שֻׁנָּה. | ישעיהו י:לד | [equivalent] | המלך כיער הנכרת |
 | 51 | `ud ⸢dug₄⸣-ga-ni sa₂ mu-ni-⸢ib?⸣-dug₄ a-la-na ba-ra-⸢e₃⸣` | יומו האמור – השיגו; מעליצותו יצא. | תהלים פט:מו; תהלים קב:כה | [equivalent] | מות המלך בעודו צעיר |
-| 52 | `⸢sizkur₂⸣ niĝ₂ dug₃-ga la-ba-an-tag-ge šu gig ba-ni-X-[gid₂]` | התפילה, הדבר הטוב – לא נוגעים (בה); יד מרה – … הושיטו. | בראשית ד:ה | [equivalent], [divergence] | המנחה שאינה מתקבלת – בלי סיבה (קין: בגלל מעשהו) |
+| 52 | `⸢sizkur₂⸣ niĝ₂ dug₃-ga la-ba-an-tag-ge šu gig ba-ni-X-[gid₂]` | התפילה, הדבר הטוב – לא נוגעים (בה); יד מרה – … [הושיטו]. | בראשית ד:ה | [equivalent], [divergence] | המנחה שאינה מתקבלת – בלי סיבה (קין: בגלל מעשהו) |
 | 54 | `an ⸢muš₃?-am₃⸣ X ⸢la-ba-e-gub⸣ ud-bi la-ba-ni-ib-si` | אַן – ב"רַב!" … לא עמד; את ימיו לא מילא. | שמות כג:כו; שמואל ב כד:טז | [divergence], [equivalent] | "רב!" שעוצר מכה; האל ש"ממלא" ימים – כאן לא מילא |
 | 55 | `inim {d}⸢en⸣-lil₂-la₂ dug₄-ga-še₃ ur₅ ⸢zi-zi⸣ la-ba-ĝal₂` | בעבור הדבר אשר אֶנְלִיל אמר – קימה – אין. | איוב יד:יב | [equivalent] | שכיבה בלי קימה; = פזמון "מות גִּלְגָּמֶשׁ" |
 | 58 | `a-⸢gin₇ ki-lul⸣-la ur-{d}namma dug gaz-gin₇ a-ba-ni-in-taka₄-aš` | איך – במקום הרצח – את אוּר־נַמָּה, ככד רצוץ, עזבו! | ירמיהו כב:כח; תהלים לא:יג; מלכים ב כג:כט | [equivalent], [divergence] | "ככד רצוץ" נעזב ↔ "כלי אין חפץ בו" (כניהו); מלך שנפל בקרב (יאשיהו) |
@@ -46,7 +46,7 @@
 | 64 | `erin₂ lugal-da ⸢i₃⸣-re₇-eš-a er₂ mu-da-ab-us₂-e` | הצבא, אשר עם המלך הלכו – דמעה עמו מלווים. | דברי הימים ב לה:כד | [equivalent] | אבל הצבא והעם על מלך שנפל |
 | 65 | `dilmun{ki}-gin₇ ⸢kur⸣ ki nu-zu-na {ĝiš}ma₂-bi ba-da-ab-su` | כדִּלְמוּן – בארץ, מקום שאינם יודעים – ספינתם טבעה. | ירמיהו כב:כח | [equivalent] | "מקום שאינם יודעים" ↔ "הארץ אשר לא ידעו" – באותו פסוק של "כלי אין חפץ בו" (58): שתי התמונות יחד |
 | 70 | `lugal X [anše]-ni ba-da-dur₂-ru anše ki mu-un-di-ni-ib-tum₂` | המלך – … [חמוריו] עמו ישבו; את החמורים ארצה עמו נשאו. | ישעיהו יד:יח | [absent] | קבורת בהמות עם המלך (ממצאי קברי אוּר); אין במקרא |
-| 73 | `⸢kaskal⸣ [kur]-ra in-di₃ sug₄-ga-am₃` | הדרך אל הארץ – שביל ריק הוא. | איוב טז:כב | [equivalent] | הדרך אל המוות כדרך שאין חוזרים בה |
+| 73 | `⸢kaskal⸣ [kur]-ra in-di₃ sug₄-ga-am₃` | הדרך אל [הארץ] – שביל ריק הוא. | איוב טז:כב | [equivalent] | הדרך אל המוות כדרך שאין חוזרים בה |
 | 74 | `⸢lugal⸣-[da] {ĝiš}gigir ba-da-šu₂ ḫar-ra-an im-ma-da-suḫ₃ šu nu-um-ma-ni₁₀-ni₁₀` | עם המלך – המרכבה עֻטְּפָה, האורח שובשה; אין סובב (בה). | דברי הימים ב לה:כד | [divergence] | מרכבת המלך הפצוע (יאשיהו) – כאן היא "עֻטְּפָה" עמו |
 | 76 | `⸢i₃-du₈ gal kur⸣-ra 7-bi niĝ₂-ba ba-ab-šum₂-mu` | לשוערים הגדולים של הארץ, לשבעתם – מַתַּת נותן. | ישעיהו לח:י | [divergence] | שערי השאול: במקרא אין שוערים שמקבלים מתנות |
 | 77 | `lugal mu tuku ba-ug₅-ge-eš-a` | המלכים בעלי־השם אשר מתו, | ישעיהו יד:ט; איוב ג:יד | [equivalent] | המלכים המתים בעולם התחתון |
@@ -55,12 +55,12 @@
 | 83 | `u₂ kur-ra sis-am₃ a kur-ra mun₄-na-am₃` | עשב הארץ – מריר הוא; מי הארץ – מלוחים הם. | דברים כו:יד | [absent], [equivalent] | מזון המתים: המקרא אינו מתארו; התורה אוסרת לתת מן המעשר למת |
 | 84 | `sipad zid ĝarza kur-ra-ke₄ šag₄-ga-ni mu-un-zu` | הרועה הנאמן – את פולחן הארץ – בלבו ידע. | דברים יח:ט; דברים יח:יא | [absent] | ידיעת "פולחן הארץ" – בתורה תועבה, כאן מעלת המלך |
 | 87 | `gud du₇ maš₂ du₇ udu niga en-na ab-laḫ₄-a` | שור שלם, גדי שלם, כבש מפוטם – ככל אשר הובאו. | ויקרא כב:כא | [equivalent] | הקרבן השלם (`שלם`; `תמים` שמור) |
-| 88 | `{ĝiš}mitum₂ {ĝiš}pan gal e₂-mar-uru₅ {ĝiš}gag-pan ĝiri₂ zu₂ galam` | אַלָּה, קשת גדולה, אשפה, חצי־קשת, פגיון־שן העשוי בתחכום, | איוב לט:כג; יחזקאל לב:כז | [equivalent] | הגיבורים היורדים עם כלי נשקם; `אַשְׁפָּה` |
+| 88 | `{ĝiš}mitum₂ {ĝiš}pan gal e₂-mar-uru₅ {ĝiš}gag-pan ĝiri₂ zu₂ galam` | מִתּוּם, קשת גדולה, אשפה, חצי־קשת, פגיון־שן העשוי בתחכום, | איוב לט:כג; יחזקאל לב:כז | [equivalent] | הגיבורים היורדים עם כלי נשקם; `אַשְׁפָּה` |
 | 90 | `{d}nergal {d}en-lil₂ kur-ra-ra` | לנֵרְגַּל, אֶנְלִיל של הארץ – | מלכים ב יז:ל | [cognate] | נֵרְגַּל – אותו אל, בשמו, במקרא |
 | 95 | `⸢{d}⸣gilgameš₃ lugal kur-ra-ke₄` | לגִּלְגָּמֶשׁ, מלך הארץ – | איוב יח:יד | [absent] | אין במקרא מלך בעולם התחתון מלבד המוות |
 | 98 | `tug₂ dugud {tug₂}zulumḫi {tug₂}pala₃ nam-nin-a` | בגד כבד, בגד־זוּלוּמְחִי, הפַּלָּה – בגד הגבירות, | בראשית כד:נג | [equivalent] | בגדים כמתנה לאשה נכבדה |
 | 103 | `ĝidru kug-⸢sig₁₇⸣ nam-en-na šu za-gin₃-še₃ X X` | שרביט זהב של אדנות, אל יד ספיר … … | שמות כד:י | [equivalent] | *za-gin₃* = לזורית = `סַפִּיר` המקראי |
-| 104 | `{d}dumu-zid dam ki aĝ₂ {d}inana-ra` | לדּוּמוּזִי, בעלה האהוב של אִינַנָּה – | יחזקאל ח:יד | [absent] | דּוּמוּזִי = "התמוז" של יחזקאל; `תַּמּוּז` לא נכתב |
+| 104 | `{d}dumu-zid dam ki aĝ₂ {d}inana-ra` | לדּוּמוּזִי, בעלה האהוב של אִינַנָּה – | יחזקאל ח:יד | [cognate], [absent] | דּוּמוּזִי = "התמוז" של יחזקאל (השם); דּוּמוּזִי המקבל מתנות בארץ – אין במקרא; `תַּמּוּז` לא נכתב |
 | 106 | `gi₁₆-sa šu du₇-a ḫar kug-sig₁₇ ma₂-gur₈ BI X sig₁₀?-ga` | אוצר שלם־המעשה, צמיד זהב, … ספינת־המָגוּר … *מוטל*?, | בראשית כד:מז | [equivalent] | הצמיד כמתנת כבוד |
 | 107 | `{na₄}gug kug? ⸢niĝ₂⸣ gaba diĝir-re-e-ne` | אֹדֶם טהור, דבר (ל)חזה האלים – | שמות כח:יז | [equivalent] | האודם על החזה (החושן) |
 | 120 | `{na₄}kišib za-gin₃ ba-da-ra i₃-la₂-a` | חותם ספיר, התלוי על מחט, | ירמיהו כב:כד | [equivalent] | החותם כחפץ אישי יקר |
@@ -100,7 +100,7 @@
 | 239 | `iri-zu-ta mi₂ ⸢zid⸣ dug₄-ga di si sa₂ kud-kud` | מעירך – טיפוח של אמת נאמר?; דין של יושר דן. | תהלים עב:ב | [equivalent] | המלך השופט ביושר; `צדק`, `משפט` לא נכתבו |
 | 240 | `dumu ḪI RI X [(X)] en {d}nin-ĝiš-zid-da za₃-mi₂` | בן … … … [(…)] – האדון נינגישזידה – תְּהִלָּה! | תהלים מא:יד | [equivalent] | חתימת שיר בברכת האל; *za₃-mi₂* `תְּהִלָּה` |
 | S.A7 | `nam ur-{d}namma ⸢mu⸣-un-bal-e-eš-am₃` | את גורל אוּר־נַמָּה – הפכו, | במדבר כג:יט | [divergence] | שושן: "את הגורל הפכו" – מחריף את ניפור 17 |
-| S.B8 | `ḫur nu-un-da-an-zig₃ igi-ĝal₂ kur-kur-ra i₃-nu₂ ĝiš-⸢la₂?⸣-[bi …]` | עוד אינו יכול לקום; הנבון של הארצות – שוכב; שלוותו? […] | איוב יד:יב | [equivalent] | שושן: "עוד אינו יכול לקום" – קרוב יותר לפזמון "מות גִּלְגָּמֶשׁ" ולאיוב |
+| S.B8 | `ḫur nu-un-da-an-zig₃ igi-ĝal₂ kur-kur-ra i₃-nu₂ ĝiš-⸢la₂?⸣-[bi …]` | לא יקום עוד; הנבון של הארצות – שוכב; שלוותו? […] | איוב יד:יב | [equivalent] | שושן: "לא יקום עוד" – קרוב יותר לפזמון "מות גִּלְגָּמֶשׁ" ולאיוב |
 | S.B18 | `[X X (X)] X (X) [(X X)] [ur]-⸢{d}⸣namma dug ⸢gaz⸣ im-mi-ni-taka₄-e` | [… … (…)] … (…) [(… …)] את אוּר־נַמָּה – כד רצוץ – עוזבים. | ירמיהו כב:כח | [equivalent] | שושן: הוא עצמו "כד רצוץ" (בלי "כ") |
 | S.C35 | `ešgiri₂ šibir {ĝiš}ma-nu nam-sipad-da nam-en-na tum₂-ma` | מטה ומקל־רועים של עץ־מָנוּ, ההולמים רוֹעוּת ואדנות, | תהלים כג:ד | [equivalent] | מקל הרועה; המלך כרועה |
 | S.D16 | `an lugal dug₄-ga-a-ni dug₄-ga-a-ni nu-⸢kur₂⸣-X` | "אַן, המלך – את אמרתו, את אמרתו – אין לשנות! | במדבר כג:יט | [equivalent] | דבר אַן שאין לשנות |
@@ -125,7 +125,7 @@
    judge together (*e-ne-ne* "they", S.C72) and adds that the Anuna now "touch the bread" (S.C65) – the answer to the
    refused offerings of 52.
 3. **Death as "going out", "lying down", being "carried to the ground".** The refrain *sipad zid ba-ra-ab-e₃* `את הרועה
-   הנאמן – הוציא` (6–7, 18), the sickness refrain `– שוכב, חולה הוא.` (35–37), Susa's `עוד אינו יכול לקום` (S.B8, the
+   הנאמן – הוציא` (6–7, 18), the sickness refrain `– שוכב, חולה הוא.` (35–37), Susa's `לא יקום עוד` (S.B8, the
    Death of Bilgameš's *ḫur … zi*), the burial told only as "the donkeys – to the ground with him they carried" (70; no
    grave word in the poem).
 4. **The king abandoned "like a smashed jar"** (58) – the founder of a dynasty, fallen in battle "in the place of murder";
@@ -208,7 +208,7 @@
 `עליצות` (= SHB), *la-la* `עונג`, *ur₂* `חיק`, *dub₃* `ברך`, *peš* `עִבָּה`, *buluĝ₃* `גידל`, *ḫi-li* `חן`, *til* `כלה` /
 `כִּלָּה`, *sug₄* `ריק` / `התרוקן`, *taka₄* `עזב`, *dug gaz* `כד רצוץ`, *ki-lul-la* `מקום הרצח`, *gigir* `מרכבה`, *niĝ₂-šu*
 `עגלה`, *umbin* (wheel) `אופן`, *šu₂* `עטף`, *dul* `כיסה`, *suḫ₃* `שיבש`, *šu niĝin* `סבב`, *anše* `חמור` (*anše edin*
-`חמור הערבה`), *erin₂* `צבא` [cognate via *ṣābu*], *mitum* `אַלָּה` ★ (vocalized), *imittum* `אִימִיתוּם`, *e₂-mar-uru₅* /
+`חמור הערבה`), *erin₂* `צבא` [cognate via *ṣābu*], *mitum* `מִתּוּם` (the coordinator, after R3: as Šulgi D, E), *imittum* `אִימִיתוּם`, *e₂-mar-uru₅* /
 Susa *a-ma-ru* `אשפה` (Gudea), *gag-pan* / *gag-ti* `חץ־הקשת`, *ĝiri₂* `פגיון`, *lu-ub₂* `תרמיל־עור`, *ĝiš-gid₂-da* `רומח`
 (SH1), *gur₂₁* `צִנָּה` (SHD), *za-ḫa-da* `מַעֲצָד`, *giĝ₄* / *aga* (axe) `גרזן`, *tug₂* `בגד`, *pala₃ nam-nin* `הַפַּלָּה,
 בגד הגבירות` (Inana's Descent), *zulumḫi* `זוּלוּמְחִי`, *ĝidru* `שרביט`, *ešgiri₂* `מטה`, *šibir* `מקל־רועים`, *nam-sipad*
@@ -231,3 +231,46 @@ bal* `העביר ביד`), *alan* `פֶּסֶל`. **Names:** Ur-Namma `אוּר�
 2. **`מגן` "shield"** is caught by the `גן` gate (ה/מ + גן): *gur₂₁* written `צִנָּה` (which SHD also uses, so no harm),
    but a plain `מגן` should be licensed by a shield word (*gur₂₁*, *arītu*) as Magan was.
 3. The canon's Psalm gates (RESERVED_C) are not applied to UN although §14.4 names every key (Open decision 11).
+
+## Review (R3)
+Independent review (R3, Round 9 run 2, 2026-12-18), three passes over all 396 entries: (a) fidelity against
+`ur3_tools.py lines UN` (ETCSL + ORACC morph); (b) consistency – `rel UN S.A1 S.D20` (every Susa line against its Nibru
+line), `lexmap UN`, the gift formula and the refrains, the Death of Bilgameš (`../אפוס-גילגמש/renderings.md` §23) and the
+netherworld corpus; (c) Hebrew, the reserved words in lines, notes and intros, the הקבלה tags and the parallels table.
+The draft is careful: the Susa lines follow Nibru wherever the Sumerian is the same, and every difference checked was
+grounded in the Sumerian (case, *ḫamṭu* / *marû*, another word).
+
+**`>` lines changed: 21** – brackets 13, tense 2, wording / consistency 6 (omissions: 0). Apparatus: 5 (below).
+- **Brackets (13; the §14.7 rule):** restored verb stems now bracketed – 52 `[הושיטו]`, 199 `[נכנסה]`, 202 `[ראתה]`
+  (*igi … [du₈]*: only the verb); restored nouns – 73 `אל [הארץ]` (*[kur]-ra*), S.C67 `[בארץ]`; standing words
+  unbracketed – 35 `[(…)] שוכב` (*[(X) i₃]-nu₂*: only the prefix is restored), 34 `שׁוּמֶר, [עֲדִי]` (*ki-en-[gi-ra]*,
+  as S.B5 and 47 `במושב`), S.A12 `מפקח־התעלות שלו […]` (*-[bi]*, an ending); lacunae – 30 `[ …]` → `[…]`, 241
+  `מלכי [… (…)]` (ETCSL `[X (X)]`), S.C29 `[(…)]` (*-[da (X)]*: the restored *-da* is not a lacuna), S.B17 `אֶנ־…`
+  (an illegible sign, not a lacuna), 105B a stray `…` before `ספיר` (the determinative).
+- **Tense (2):** 14 *nu-um-ed₂-e* (*marû*) `לא יצא` → `אינו יוצא`; 28 *nu-mu-un-mu₂* (*ḫamṭu*, beside *ba-an-mu₂*
+  `צמח`) `אינו צומח` → `לא צמח` (פירוק adjusted).
+- **Wording / consistency (6):** 196 `במשפטי` → `בדיני` – `מִשְׁפָּט` is reserved in this file's own header and *di* =
+  `דין` (DB, the 2026-11-09 harmonization); the header's summary `"במשפטו"` → `"בדינו"` too. S.B8 *ḫur nu-un-da-an-zig₃*
+  `עוד אינו יכול לקום` → `לא יקום עוד` – the Death of Bilgameš's refrain (*ḫur nu-mu-e-da-an-zi-zi* `ולא יקום עוד`,
+  §14.0 binding) renders the same *-da-* without `יכול`; the table row and Key finding 3 follow. S.C44, S.C49 vocalized
+  as their Nibru lines (112, 118; the header's "in Susa again"); S.C61 `[שור *רענן*]` as S.C20; 124 spacing.
+- **Apparatus (5):** 104 הקבלה `[absent]` → `[cognate]` (Dumuzid = `תַּמּוּז`, the same name through Akk. *Duʾūzu*,
+  §6.4.3's rule for names) + `[absent]` for the motif; its table row too. 196 פירוק and הערות (`דין`). The intro
+  (`translation--intro-UN.rtl.md`): the king is "taken out" by "the evil" (*ḫul-ĝal₂*, 6), not by "the gods". The table
+  rows of 14, 28, 35, 52, 73 follow their lines.
+- **Checked, no change:** the gift formula (`בהיכלו` / `בהיכלה`, S.C56 `הגיש` for *ḫamṭu* *im-mi-tag*); the laments'
+  refrains (21 / 167 / 175 / S.A10; 148–153 / S.C76–S.C81: *marû* → `אינו מכלה` justified); *di kud* / *ka-aš bar* =
+  `דן דין` / `הכריע הכרעה` (DB); `שְׁאוֹל` in no line (only in quoted verses and notes); the reserved words in notes are
+  discussions of the rule. `verify UN --strict`: 0 problems (the 4 "same source, different Hebrew" notes are the intended
+  `בהיכלו` / `בהיכלה` split); `check_bible_quotes` on the three files: 0 problems.
+
+**Open points for the coordinator**
+1. *mitum* has three Hebrews in the folder: UN 88, S.C21, S.C25 `אַלָּה`; Šulgi D, E `מִתּוּם` (R2's string); the Lament
+   for Ur `מֵפִיץ` (its project.md) – the city laments bind UN (§14.0), R2 binds the hymns. One rendering for the run?
+2. 34 / 127 / 229 / S.C16: a word with half its signs restored (*ki-en-[gi-ra]*, *dub-[sar*, *a₂-[dam*, *[za-pa]-aĝ₂*)
+   is bracketed in some lines and not in others; I unbracketed only 34's `שׁוּמֶר` (most of the name stands, as S.B5).
+   A one-line rule for a half-restored noun would settle it.
+3. *ba-ra-* (ORACC "bara.V"): read as the plain prefix chain in 6–7, 18, 182 (`הוציא`, `נסחפה`) and as the negative
+   *bara-* in 180 (`אינו יוצא?`, with ETCSL) and 210 (`בל השעינו`) – left as drafted; the morph does not decide it.
+4. 194 *ḫe₂-na-du₁₂-uš* (*ḫe₂-* + a *ḫamṭu* plural) is drafted as a wish (`ינגנו!`) against the header's rule (*ḫe₂-* +
+   *ḫamṭu* = `אכן`); the context (the dead king's request) supports it – left, flagged.

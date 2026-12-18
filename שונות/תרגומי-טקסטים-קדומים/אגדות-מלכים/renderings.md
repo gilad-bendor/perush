@@ -999,6 +999,16 @@ nominal half restored → only that word bracketed; an empty lacuna `[…]`; (2)
 ḫul-ĝal₂* `איש הרע` stays – another word than *ḫul-du* `עושה־הרע`; (4) the intros' legends now list `[…]`; (5) SHX's
 notes may speak of "sacred marriage" as the scholars' term, the text itself has none (§14.5).
 
+**Review R3 (UN; 2026-12-18).** 21 lines (13 brackets by the rule above, 2 tense – 14 *marû* `אינו יוצא`, 28 *ḫamṭu*
+`לא צמח` –, 6 wording: 196 `בדיני` (`משפט` is gated; *di* `דין`), S.B8 `לא יקום עוד` as the Death of Bilgameš's refrain);
+104 Dumuzid / `תַּמּוּז` tagged [cognate] (the name), [absent] (the motif); the Susa = Nibru identity checked line by
+line. Coordinator's decisions: (1) *mitum* = `מִתּוּם` (transcribed) in every text of this run – UN 88, S.C21, S.C25 moved
+from `אַלָּה` (which is the prophecies' *narʾantu*); the Lament for Ur's `מֵפִיץ` is a split for the lead; (2) a
+half-restored noun (*ki-en-[gi]*, *dub-[sar]*): the partial-restoration rule – if a root syllable of the word is
+preserved, no bracket; if only a determinative or a prefix survives, the whole word in brackets; (3) *ba-ra-* (negative
+in 180, 210; the plain prefix chain *ba-* + *ra-* in 6–7, 18, 182) and 194's *ḫe₂-* + *ḫamṭu* read as a wish are left
+as drafted, recorded as open readings in the report.
+
 ## Changelog
 - 2026-11-07: §12.6.1–§12.6.5 merged after each part (LC1, LC2, LZ1, LZ2, ES); *alan* reversed to `פֶּסֶל` (§12.6.3).
 - 2026-11-07: §12 the Uruk cycle (projects 5–7: LC, LZ, ES) – names, grammar, formulas, reserved and gated words, the plan of the parts; fixed by the Round 6 run 3 coordinator before the first part.
