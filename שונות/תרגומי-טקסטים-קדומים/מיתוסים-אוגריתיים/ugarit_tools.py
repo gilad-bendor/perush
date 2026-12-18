@@ -23,11 +23,16 @@ python3 -I -B from any folder.
     python3 -I -B ugarit_tools.py eupt KEY [FROM [TO]] [--tr]  EUPT's edition of Kirta (1.14–1.16): transliteration,
                                                           epigraphy, vocalization, morphology; --tr adds its German /
                                                           English translation and notes (read them after drafting)
+    python3 -I -B ugarit_tools.py lexmap ['<regex>']       lemma → the Hebrew given it in the פירוק bullets (◆ = more
+                                                          than one Hebrew: a collision to justify or fix)
+    python3 -I -B ugarit_tools.py freq KEY…                the commonest DULAT lemmas of the tablets, with their Hebrew so far
     python3 -I -B ugarit_tools.py gates                    print the reserved / gated words, traps and formulas
     python3 -I -B ugarit_tools.py selftest                 run the gates on the test lines of renderings.md §9
 
 KEY = a KTU tablet number (1.1 … 1.6, 1.23, 1.24, 1.114, 1.100, 1.107, 1.108, 1.82, 1.83; Round 5 run 3: 1.17–1.19
-Aqhat, 1.14–1.16 Kirta, 1.20–1.22 + 1.161 the Rephaim, 1.40, 1.119, 1.39 the rituals); its annotated file is
+Aqhat, 1.14–1.16 Kirta, 1.20–1.22 + 1.161 the Rephaim, 1.40, 1.119, 1.39 the rituals; Round 9 run 5: nine more myths
+and charms, twenty more rituals, the divination and horse texts (project 8), 51 letters KTU 2.x (project 9)); its
+annotated file is
 <project>/annotated-<KEY>.rtl.md. Labels are CUC's (= KTU's): "III:38" (column:line) or "62" (one-column tablets).
 
 The base text is the Copenhagen Ugaritic Corpus (../sources/CUC/, git-ignored; restore with
@@ -98,9 +103,33 @@ UNITS = {
     "1.119": (P7, "תפילה לבעל בעת מצור (KTU 1.119)"),
     "1.39": (P7, "רשימת זבחים (KTU 1.39)"),
 }
+# Round 9 run 5 (2026-12-18): the Ugaritic corpus completed (renderings §13)
+P8 = "8-ניחוש-ורפואת-סוסים"
+P9 = "9-מכתבים"
+for _k, _t in [("1.92", "עַתְּתַרְת הציידת"), ("1.101", "בַּעַל על הר צָפוֹן"), ("1.133", "דברי מוֹת"),
+               ("1.96", "לחש נגד העין"), ("1.169", "לחש נגד המכשפים"), ("1.124", "דִּתָּן והילד החולה"),
+               ("1.179", "לחש הכוכבים"), ("1.65", "רשימת שמות אֵל"), ("1.93", "קטע שיר (KTU 1.93)")]:
+    UNITS[_k] = (P2, f"{_t} (KTU {_k})" if "KTU" not in _t else _t)
+for _k in ["1.41", "1.87", "1.43", "1.46", "1.104", "1.105", "1.106", "1.109", "1.111", "1.112", "1.115", "1.130",
+           "1.132", "1.162", "1.164", "1.168", "1.173", "1.175", "1.90", "1.91"]:
+    UNITS[_k] = (P7, f"טקס (KTU {_k})")
+for _k, _t in [("1.86", "ספר החלומות"), ("1.103", "אותות הלידה"), ("1.127", "זבחים ואותות"),
+               ("1.163", "אותות הירח"), ("1.140", "אותות הלידה, טבלה שנייה"), ("1.78", "הליקוי"),
+               ("1.85", "רפואת הסוסים"), ("1.71", "רפואת הסוסים, העתק"), ("1.72", "רפואת הסוסים, העתק שני")]:
+    UNITS[_k] = (P8, f"{_t} (KTU {_k})")
+LETTERS = ["2.5", "2.8", "2.10", "2.11", "2.12", "2.13", "2.14", "2.15", "2.16", "2.17", "2.26", "2.30", "2.32", "2.33",
+           "2.36", "2.38", "2.39", "2.40", "2.42", "2.49", "2.60", "2.61", "2.62", "2.63", "2.64", "2.68", "2.69", "2.70",
+           "2.71", "2.72", "2.73", "2.75", "2.80", "2.82", "2.84", "2.85", "2.86", "2.87", "2.88", "2.89", "2.90", "2.91",
+           "2.97", "2.98", "2.101", "2.103", "2.104", "2.108", "2.110", "2.111", "2.112"]
+for _k in LETTERS:
+    UNITS[_k] = (P9, f"מכתב (KTU {_k})")
+NEW_R9 = set(UNITS) - {"1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.23", "1.24", "1.114", "1.100", "1.107", "1.108",
+                       "1.82", "1.83", "1.17", "1.18", "1.19", "1.14", "1.15", "1.16", "1.20", "1.21", "1.22", "1.161",
+                       "1.40", "1.119", "1.39"}
 PROJECT_TITLES = {P1: "מחזור בעל (KTU 1.1–1.6)", P2: "מיתוסים ולחשים קצרים מאוגרית",
                   P4: "אַקְהָת (KTU 1.17–1.19)", P5: "כִּרְתָּא (KTU 1.14–1.16)",
-                  P6: "הָרְפָאִים (KTU 1.20–1.22)", P7: "טקסים מאוגרית (KTU 1.40 …)"}
+                  P6: "הָרְפָאִים (KTU 1.20–1.22)", P7: "טקסים מאוגרית (KTU 1.40 …)",
+                  P8: "ניחוש ורפואת סוסים מאוגרית", P9: "מכתבים מאוגרית (KTU 2)"}
 NIQ = "֑-ֽֿ-ׇ"
 
 
@@ -349,7 +378,7 @@ RESERVED = [
     (W + alt("ממשלה", "ממשלת", "ממשל", "משל", "ימשול", "משלה", "ממשלתו", "המושל", "מושל") + E, r"mšl", "the root משל never without mšl (Gen 1:16, 18; 3:16)"),
     (W + alt("שרט", "שרטת", "קרחה", "יתגודדו", "התגודד", "גדוד") + E, r"qrḥ|gdd|šrṭ", "the mourning words of Lev 19:28, 21:5, Deut 14:1 only for their cognates"),
     (W + alt("ידיד", "ידידי", "ידידו", "ידידות", "ידידת") + E, r"ydd|\byd\b|ddym", "יְדִיד only for ydd [cognate] (Deut 33:12): mdd = חֲבִיב"),
-    (W + alt("גד", "גדי", "הגדי", "גדיים", "גדיה") + E, r"\bgd\b|gdy|gdm|npṣ", "גַּד (coriander) only for gd [cognate] (Ex 16:31): the 'kid' reading of KTU 1.23:14 is rejected"),
+    (r"(?<![א-ת])(?!בגד)[ובלמהכש]{0,3}" + alt("גד", "גדי", "הגדי", "גדיים", "גדיה") + E, r"\bgd\b|gdy|gdm|npṣ", "גַּד (coriander) only for gd [cognate] (Ex 16:31): the 'kid' reading of KTU 1.23:14 is rejected"),
     (W + alt("אור", "האור", "אורו", "אורה", "אורות", "מאור", "מאורות", "המאור") + E, r"\bar\b|\bir\b|ảr|\bủr\b|\bur\b|ỉr|ảr|nyr|\bnr\b", "אוֹר only for ar 'light' [cognate] (Gen 1:3): nrt = נֵר; מָאוֹר never (Gen 1:14–16)"),
     (W + alt("חושך", "חשך", "החושך", "חשכה", "חשיכה", "חשכת") + E, r"ḥšk|ẓlm|ġlm", "חֹשֶׁךְ only for ḥšk / ẓlm (Gen 1:2)"),
     # Round 5 run 3 (the epics: Aqhat, Kirta, the Rephaim, KTU 1.40)
@@ -362,6 +391,22 @@ RESERVED = [
     (W + alt("כפר", "כיפר", "כפרה", "כפורים", "כיפורים", "יכפר", "לכפר", "מכפר", "כפרת", "כופר", "כפרו") + E, r"kpr",
      "the root כפר only for kpr (henna, `כֹּפֶר`): KTU 1.40's npy is not kpr – Lev 16's `כִּפֶּר` is the finding"),
     (W + alt("נדר", "נדרו", "נדרה", "נדרי", "ידור", "אדור", "נודר", "נדרים", "נדרתי") + E, r"ndr|mḏr|nḏr", "נֶדֶר / נָדַר only for ndr (and the noun mḏr, 1.119:30) [cognate] (Gen 28:20)"),
+    # Round 9 run 5 (2026-12-18): charms, divination, rituals, letters (renderings §13.5)
+    (W + alt("כשף", "כישף", "כשפים", "כשפיה", "מכשף", "מכשפה", "מכשפים", "המכשפים", "מכשפות", "כשפה", "כשפו") + E, r"kšp",
+     "the root כשף only for kšp [cognate] (Exod 22:17, Deut 18:10)"),
+    (W + alt("קסם", "קוסם", "קוסמים", "קסמים", "הקוסם", "קסמו") + E, r"qsm", "קֶסֶם / קוֹסֵם only for qsm (Deut 18:10)"),
+    (r"(?<![א-ת])[ובלהכ]{0,2}" + alt("אוב", "אובות", "האוב", "מעונן", "עונן", "מעוננים") + E, None,
+     "Deut 18:10–11's `אוֹב`, `מְעוֹנֵן` never (no Ugaritic cognate): the apparatus compares them"),
+    (W + alt("חובר", "חוברים", "החוברים", "חובר חבר") + E, r"ḥbr", "חֹבֵר (Deut 18:11 `וְחֹבֵר חָבֶר`) only for ḥbr (II) 'exorcist, charmer' [cognate]"),
+    (W + alt("ידעוני", "ידעונים", "הידעוני", "הידעונים") + E, r"ydʿ|dʿt|dʿ\b", "יִדְּעֹנִי (Deut 18:11) only for a ydʿ word, and only if the meaning is the same (a note)"),
+    (W + alt("חטאת", "החטאת", "חטאות") + E, r"ḫṭ|ḥṭ", "חַטָּאת (Lev 4) only for a ḫṭʾ word [cognate]"),
+    (W + alt("אשם", "האשם", "אשמה", "אשמות") + E, r"aṯm|ảṯm|ʾṯm", "אָשָׁם (Lev 5) only for aṯm [cognate]"),
+    (W + alt("קרבן", "קורבן", "קרבנות", "קורבנות", "קרבנו", "קורבנו") + E, r"qrb|gmn", "קָרְבָּן (Lev 1:2) only for a qrb word [cognate] (and gmn, 1.6 I: `*קָרְבַּן*`): ṯʿ = הגשה, dbḥ = זבח"),
+    (W + alt("ניחוח", "ניחח") + E, None, "רֵיחַ נִיחוֹחַ (Gen 8:21, Lev 1:9) never"),
+    (W + alt("עולה", "עולת", "עולות") + E, r"ʿly|ʿl\b|ʿlt|yʿl|tʿl|šʿly|ʿlyt|šʿl",
+     "עֹלָה (Lev 1) never as a noun (šrp = שְׂרֵפָה [equivalent]); the forms of עלה 'go up' are licensed by ʿly"),
+    (W + alt("חלום", "חלומות", "החלום", "החלומות", "חלומו", "חלומי", "חלם", "חלמתי", "חולם") + E, r"ḥlm",
+     "חֲלוֹם only for ḥlm (I) [cognate] (Gen 37, 40–41; Deut 13:2)"),
 ]
 
 V = NIQ
@@ -431,6 +476,13 @@ FORMULAS = [
     (r"\bmt rpi\b", r"אי?ש[ \-־]רפא", "mt rpi = `אִישׁ רָפִא` (renderings §12)"),
     (r"\bmt hrnmy\b", r"אי?ש[ \-־](?:ה)?הרנמי", "mt hrnmy = `אִישׁ הַהַרְנַמִּי` (renderings §12)"),
     (r"\bbdqt ʿrpt\b", r"בדק (?:ב)?ענני?ם?|בדק בעננים", "bdqt ʿrpt = `בֶּדֶק בָּעֲנָנִים` (§6.9)"),
+    # Round 9 run 5: the letter formulas (renderings §13.3; scoped to the letters, keys 2.x)
+    (r"^tḥm\b", r"(?:^|\s)ו?דבר", "tḥm X = `דְּבַר X` (§13.3)", "2."),
+    (r"\bl pʿn\b", r"לרגלי", "l pʿn X = `לְרַגְלֵי X` (§13.3)", "2."),
+    (r"\bqlt\b", r"נפלתי", "qlt = `נָפַלְתִּי` (§13.3; *ql* = `נָפַל`, §6.3)", "2."),
+    (r"\bšbʿd\b", r"שבע פעמים", "šbʿd = `שֶׁבַע פְּעָמִים` (§13.3)", "2."),
+    (r"\bmrḥqtm\b|\bmrḥqm\b", r"מרחוק", "mrḥqtm = `מֵרָחוֹק` [cognate] (§13.3)", "2."),
+    (r"\btġrk\b|\btġrkm\b|\btġrkn\b", r"ינצרו", "ilm tġrk = `הָאֵלִים יִנְצְרוּךָ` (§13.3; nġr = נצר, 1.6 IV:23–24)", "2."),
 ]
 
 # fixed lines are read from renderings.md §7 (table: | KEY label(s) | source | Hebrew |)
@@ -453,7 +505,7 @@ def fixed_lines():
             continue
         heb = cells[2].strip("`").strip()
         for lab in re.split(r";\s*", cells[0]):
-            m = re.match(r"^(1\.\d+) (\S+)$", lab.strip())
+            m = re.match(r"^([12]\.\d+) (\S+)$", lab.strip())
             if m:
                 out[(m.group(1), m.group(2))] = (cells[1].strip("`"), heb)
     return out
@@ -485,7 +537,10 @@ def check_line(key, lab, heb, body, fixed, first_names, out):
     if re.search(r"\bil\b|\bilm\b|\bilh\b|\bilhm\b", src) and not re.search(r"אֵ", heb) and re.search(r"(?<![א-ת])[ובלהכש]?אל(?:ים|י)?(?![א-ת֑-ׇ])", heb):
         out.append(f"UNVOCALIZED {key} {lab}: El / the gods: the source has il(m), the Hebrew no vocalized אֵל / אֵלִים\n    {heb}")
         bad += 1
-    for srx, hrx, what in FORMULAS:
+    for f in FORMULAS:
+        srx, hrx, what = f[:3]
+        if len(f) > 3 and not key.startswith(f[3]):
+            continue
         if re.search(srx, src) and not re.search(hrx, nopunct(plain)):
             if "[סטייה מן הנוסחה" in body:
                 continue
@@ -662,7 +717,7 @@ def cmd_data(key, a=None, b=None):
 
 def cmd_fill(path):
     path = os.path.abspath(path)
-    m = re.search(r"annotated-(1\.\d+)\.rtl\.md$", path)
+    m = re.search(r"annotated-([12]\.\d+)\.rtl\.md$", path)
     if not m or m.group(1) not in UNITS:
         sys.exit("not an annotated-<KEY>.rtl.md file")
     key = m.group(1)
@@ -782,6 +837,60 @@ def cmd_dulat(pat):
             print(f"{c[1]}\tDULAT p. {c[2]}\t{c[3]} {c[4]}\t{c[5]}")
 
 
+def _lexmap_data():
+    """{lemma: {hebrew: [KEY label, …]}} from the פירוק bullets: segments `form` – *lemma* … ("Hebrew")."""
+    out = {}
+    for k in present_keys():
+        lab = None
+        for l in open(annotated_path(k), encoding="utf-8"):
+            m = re.match(r"^### (\S+)\s*$", l)
+            if m:
+                lab = m.group(1)
+                continue
+            if not l.startswith("- **פירוק:**") or lab is None:
+                continue
+            for seg in re.split(r";\s+(?=`)", l[len("- **פירוק:**"):]):
+                mm = re.search(r"\*([^*]+)\*", seg)
+                hh = re.search(r'\("([^"]+)"\)', seg)
+                if not mm or not hh or not mm.group(1).split():
+                    continue
+                lem = _norm_lemma(mm.group(1).split()[0]).lower()
+                heb = strip_marks(hh.group(1))
+                out.setdefault(lem, {}).setdefault(heb, []).append(f"{k} {lab}")
+    return out
+
+
+def cmd_lexmap(pat=None):
+    """lemma → the Hebrew it was given in the פירוק bullets (with counts and the first places): finds collisions."""
+    d = _lexmap_data()
+    rx = re.compile(pat) if pat else None
+    for lem in sorted(d):
+        if rx and not rx.search(lem) and not any(rx.search(h) for h in d[lem]):
+            continue
+        hs = sorted(d[lem].items(), key=lambda x: -len(x[1]))
+        flag = "  ◆" if len(hs) > 1 else ""
+        print(f"{lem}{flag}: " + " | ".join(f"{h} ×{len(v)} ({', '.join(v[:3])})" for h, v in hs))
+
+
+def cmd_freq(keys, top=120):
+    """The commonest DULAT lemmas of KEY… (CUC's first parse per word) with the Hebrew the corpus has given them."""
+    from collections import Counter
+    c = Counter()
+    for k in keys:
+        for r in rows(k):
+            seen = set()
+            rev = [p for p in (r.get("reviewed") or []) if (p[2] or "?").strip() not in ("?", "")]
+            for p in (rev or r.get("parse") or []):
+                lem = _norm_lemma(((p[2] or "").split(";")[0]).strip()).lower()
+                if lem and lem != "?" and (p[0], lem) not in seen:
+                    seen.add((p[0], lem))
+                    c[lem] += 1
+    d = _lexmap_data()
+    for lem, n in c.most_common(top):
+        hs = sorted((d.get(lem) or {}).items(), key=lambda x: -len(x[1]))
+        print(f"{n:4d}  {lem:14s} " + (" | ".join(f"{h} ×{len(v)}" for h, v in hs[:4]) or "—"))
+
+
 def cmd_gates():
     print("RESERVED (Hebrew regex | licensed by | why):")
     for rx, allow, why in RESERVED:
@@ -790,8 +899,8 @@ def cmd_gates():
     for rx, cond, why in TRAPS:
         print(f"  {rx}  [{cond}]  {why}")
     print("\nFORMULAS:")
-    for s, h, w in FORMULAS:
-        print(f"  {s}  →  {h}   ({w})")
+    for f in FORMULAS:
+        print(f"  {f[0]}  →  {f[1]}   ({f[2]})" + (f"  [keys {f[3]}…]" if len(f) > 3 else ""))
 
 
 def cmd_selftest():
@@ -808,7 +917,7 @@ def cmd_selftest():
         cells = [c.strip() for c in l.strip().strip("|").split("|")]
         if len(cells) < 3:
             continue
-        m = re.match(r"^(1\.\d+) (\S+)$", cells[0])
+        m = re.match(r"^([12]\.\d+) (\S+)$", cells[0])
         if not m:
             continue
         key, lab = m.groups()
@@ -952,6 +1061,10 @@ def main():
         return cmd_eupt(*rest[:3], tr=tr)
     if cmd == "dulat" and rest:
         return cmd_dulat(rest[0])
+    if cmd == "lexmap":
+        return cmd_lexmap(rest[0] if rest else None)
+    if cmd == "freq" and rest:
+        return cmd_freq(rest)
     if cmd == "gates":
         return cmd_gates()
     if cmd == "selftest":
