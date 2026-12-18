@@ -855,3 +855,16 @@ bare days as ordinals (`בחמישי`), *ʿlm* (II) `למחרת` / *ym ʿlm* `י
 note (applied by the translator in part B); *gṯr* a divine name `גַּתָּר` in the lists / the adjective `הגיבור` (1.108) –
 a split by sense, noted; *qyl* G `נפל` / Št (1.17 II:25) `סר` by sense. Tool note: `lexmap` reads every `("…")` of a
 פירוק as a rendering – glosses in parentheses must use other quotes.
+
+### 13.9 Merged after translator 3, rituals part B (KTU 1.111, 1.112, 1.115, 1.130, 1.132, 1.162, 1.164, 1.168, 1.173, 1.175, 1.90, 1.91), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`7-טקסים/project.md`, part B). The coordinator's decisions of §13.8 applied (*ʿšrt* `משתה` in
+1.46, 1.109, 1.119; 1.119:32's verb *nʿšr* → `נזמין`, as the corpus's *ʿšr* `הזמין`). Part A's formulas copied
+everywhere; *ʿšt ʿšrh* `עַשְׁתֵּי־עשר` [cognate] (Num 7:72). **The Hurrian lines** (1.111, 1.132): not translated word for
+word – the divine names identified, Hurrian *-d(a)* `ל־`, *in* `אֵל`, *in atnd* `לאֵל־אָב` (the Hurrian twin of *ilib*),
+unknown words transcribed in italics; names `תֶּשֻּׁב` ★, `קוּשֻׁח`, `שִׁמִגִּי`, `אַלַּנִי`, `חֻדֶן־חֻדֶלֻּר`, `חֶבַּת` (the
+Hittite-Hurrian corpus's form). New one-lemma renderings: *ḥll* / *ḥlt* (II) `חילול`, *rbd ʿrš* `רבד ערש` (Prov 7:16
+[cognate]), *tr* `תּוֹר`, *šqy* `משקה`, *ḥẓ* `חֵץ`, *ršpm* `הָרְשָׁפִים`, *šin* `*סְאוֹנִים*`, *qr* `קיר`, *mrrt* `מְרֹרָה`,
+*ḥmṣ* `חומץ`, *mlḥt* `מלח`, *phy* `ראה`, *nṣl* `ניצל`, *ndd* `נדד`, *ḥrk* `חרך`, *mṣb* `*מַצָּב*`, *tgmr* `*סך*`;
+*alit* `אדירה`. **Decided by the coordinator:** *kbd* (II) "exact total" (the accounting word) = `בסך הכול` (1.91:36; the
+letters and lists follow), apart from *kbd* (I) "liver" `כָּבֵד` and the verb *kbd* D `כִּבֵּד`.
