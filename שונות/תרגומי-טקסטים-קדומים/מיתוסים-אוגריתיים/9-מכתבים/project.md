@@ -40,4 +40,163 @@ KTU's (= CUC's): the obverse and reverse continue one count (`### <line>`; the s
 
 - 2026-12-18: keys in `ugarit_tools.py` (project 9), renderings §13, gates tested (`selftest`).
 
+## KTU 2.5–2.64 (letters, part A: 25 letters, 460 lines)
+
+Translator 4 of Round 9 run 5, 2026-12-18 (part A; part B follows after the merge). Drafted in the order 2.13, 2.30,
+2.11, 2.12, 2.16 (the formula letters), 2.14, 2.15, 2.10, 2.5, 2.8, 2.17, 2.26, 2.32, 2.33, 2.36, 2.38, 2.39, 2.40,
+2.42, 2.49, 2.60, 2.61, 2.62, 2.63, 2.64. Unvocalized and plene from the first character (names at first occurrence,
+§5.3 words and ambiguous words vocalized).
+
+### Scope
+- 2.13 (18): the king to "the queen, my mother"; formulas; "Ṯ(y)ndr"; "the face of the king shone on us". Whole.
+- 2.30 (24): the king to the queen mother; the courier Ysny; "if Ḫatti goes up … send I will send"; "put nothing in your heart". Whole (ll. 1–11 damaged edges).
+- 2.11 (18): Talmiyanu and Aḫatmilku to "my mother, our lady"; formulas only. Whole.
+- 2.12 (15): Talmiyanu to "the queen, my lady"; "seven times and seven times"; formulas only. Whole.
+- 2.16 (20): Talmiyanu to Ṯarriyelli his mother: "I entered before the Sun, and the face of the Sun shone on me". Whole.
+- 2.14 (19): Iwrdn to Iwrpḫn "my son, my brother": ask Ṯarriyelli whether she said my name to the king. Whole.
+- 2.15 (10): Gnryn to Milkyatnu: "be gracious to me before the king", a permit for oil. Whole, obscure.
+- 2.10 (19): Iwrdr to Plsy: "crushed, they were crushed"; "the hand of the gods here is like death, very strong". Whole.
+- 2.5 (7): a short note "to the head of …"; mostly unread.
+- 2.8 (6): line ends only.
+- 2.17 (16): (address lost) "I did not bring the ḫbṯ-men nor their silver"; Pġsdb the šml; "my lord the skn". 10–16 broken.
+- 2.26 (21): the king to Ḥyil: wood for the house of Dml, quotas on Ar, Ubrʿy, Mlk, Atlg; "do not overcharge".
+- 2.32 (11): second halves of lines: talents of copper, "all your price".
+- 2.33 (39): Irrṯrm to the queen: the enemy in Mukiš, Mount Amn, the 2000 horses, "enemies pressed me". 1–19 begin broken.
+- 2.36 (22): Puduḫepa, queen of Ḫatti, to Niqmaddu: gold of the tribute, "you did not come to me", the road (toll) of Egypt, Nuḫašše, the king of Carchemish. Edges broken.
+- 2.38 (27): the king of Tyre to the king of Ugarit "my brother": the ship sent to Egypt caught in "a mighty rain", grain saved, ship stripped at Acco. Whole.
+- 2.39 (35): the Sun to ʿAmmurapi: "a servant, his sglt, are you"; "a year, two years – why do you not come?"; "there is no food in your land" – "the Sun will perish"; "the enemy is upon us". 22–31 broken.
+- 2.40 (19): Ṯpṭbʿl to the king from Lwsnd (Lawazantiya?): "I watch with the king"; the king of Syr fled.
+- 2.42 (27): the "chief of the hundred" to the king: prayer to Baal Ṣapan, Šapšu ʿlm, Athtart, Anat and the gods of Alṯy for Nimmureya (Amenhotep III); ten times sent; minas; ships and merchants. 14th c.
+- 2.49 (15): "word of the king to the king …"; mostly short broken lines.
+- 2.60 (6): six one-word lines.
+- 2.61 (13): to Ġrdn "my lord": the ḫrn-man struck the guard, plundered the town, burnt the grain on the threshing floors, the vineyards destroyed; "know, know!". Whole.
+- 2.62 (17): short broken lines: the Manda, vessels taken, rods and messengers.
+- 2.63 (16): Wrbl to the king: "why did you not send one to ask after my well-being?". 11–16 broken.
+- 2.64 (20): two letters on one tablet to Yabninu: Talmiyanu "your son" (1–8), ʿAbdilt "your servant" (9–20).
+
+### Sources consulted
+- CUC v0.2.8 through `ugarit_tools.py data` (machine parses; CUC's "reviewed" parse is empty in all these letters but 2.38);
+  DULAT through `ugarit_tools.py dulat`; `lex`, `lexmap`, `pars`, `grep --all`; the Akkadian/Sumerian letters of
+  `../../קולות-היום-יום/3-מכתבים/` for the address formula. Rank 3 (Pardee, Hawley, Cunchillos) not in the folder: no
+  wording quoted; readings named only in general ("the usual reading"). No RS numbers given (none on disk; removed from
+  the drafts).
+
+### Decisions
+- **The formula table** (Proposals, first item) – fixed after the five formula letters, then copied byte for byte.
+- **špš as the Hittite king's title** (2.16, 2.36, 2.39, 2.40): `הַשַּׁפְּשׁ` – the corpus's form of the name, with the
+  article as a title (`שֶׁמֶשׁ` is "never" by renderings §5.1); every first occurrence per file has a note "the Sun, the
+  Hittite king's title (dUTU-ši, 'My Sun')". The goddess in a list (2.42:7 *špš ʿlm*) stays `שַׁפְּשׁ` without article
+  (`שַׁפְּשׁ עוֹלָם`). 2.39:21 *špšn tubd*: the verb is feminine – the title keeps the goddess's gender (noted).
+- **Names:** persons with *-u* where the reconstruction has it (as `נִקְמַדּוּ`): `תַּלְמִיָּנוּ`, `אֲחַתְמִלְכּוּ`,
+  `גַּנְרִיָּנוּ`, `מִלְכְּיַתְנוּ`, `נוּרָנוּ`, `יַבְנִנּוּ`, `גַּרְדָּנוּ`, `אִלְתַּחְמוּ`; Hurrian and other foreign names as
+  read: `אִוְרִדֶּן`, `אִוְרִפְחֶן`, `אִוְרִדֶּר`, `פִּלְסִי`, `תַרְגְּדָס`, `כַּלְבִּיָּה`, `אִיתְלוּם`, `פַּגְסִדּוּב`,
+  `חַיְאִל`, `אִרִּתַרּוּמָה`, `פּוּדוּחֶפָּה` (Puduḫepa), `תִּפְטִבַּעַל`, `וַרְבַּל`, `עַבְדְּאִלַּת`, `יַסְנִי`; the corpus's
+  `תַּרְיֶלִּי`, `נִקְמַדּוּ`, `עַמּוּרָפִי`. Gods: `דַּמַּל` (2.26). Places: biblical forms `צוֹר`, `עַכּוֹ`, `מִצְרַיִם`,
+  `כַּרְכְּמִישׁ`, `צָפוֹן`; transcribed `אוּגָרִית`, `אַלַתִּי` (§13.1, Alashiya; Elishah of Gen 10:4 / Ezek 27:7 in a
+  note only), `מוּגִּשׁ` (Mukiš), `נוּחַשֶּׁה` (Nuḫašše), `לַוְּסַנְד` (Lawazantiya?), `סִיר`, `אָר`, `אוּבְּרַעְיָה`,
+  `אַתְלַג`, `קַט`, `עֵרְיָה`, `תִּינְדַּר` / `תִּידַר` (one place, 2.13, 2.30, 2.33), `הַר אַמָּן` (Amanus; Song 4:8 `אֲמָנָה`
+  in a note only), `נִמּוּרְיָה` (Nimmureya). All plene in the strip (`נֻ` → `נוּ` etc.).
+- **One lemma, one Hebrew (new):** *ḫbṯ* `חָפְשִׁי` [cognate]; *uḏr* `רץ`; *dḥṣ* `דאג`; *yḥl* `התייאש` (the Hebrew
+  cognate `יחל` means "hope": noted); *mhk(m)* `מאומה`; *mnm* `כל` (formula and outside); *kll* `הכול`; *hlny* /
+  *hnny* `פֹּה`; *hln* `הֵן` (as *hl*); *iky* `איך` [cognate]; *lḥ* (II) `לוח` [cognate]; *šml* `סוחר`; *mkr* `מוכר`
+  [cognate]; *skn* (I) "prefect" `סוֹכֵן` [cognate, Isa 22:15] (apart from §12.2's *skn* stela `מצבה`); *sglt* `סְגוּלָּה`
+  [cognate]; *uk* `אַךְ` [cognate] (`אָכֵן` stays *l* III); *šil* `שואל`; *bnny* `מתווך`; *tmtt* `צוות`; *gšm* `גשם`;
+  *škḥ* N `נמצא` (`שכח` false friend); *ʿry* `ערום` (1.16's precedent); *dn* (II) `כלי`; *kkr* `ככר`; *ṯlṯ* (V)
+  `נחושת`; *mn* (III) `מָנֶה`; *ʿšrid* `עשר פעמים`; *ṯnid* `פעמיים`; *mit* `מאה`; *amṣ* `אמיץ`; *ḫrd* `משמר` (1.103);
+  *ʿtq* `נעתק` (§12.7); *hbṭ* `חבט`; *šll* `שלל`; *bʿr* `בער`; *ul* `כוח` (`חיל` is *ḫl*'s); *byt* `לן`; *nwr* `האיר`;
+  *idn* `רשות`; *ʾṯr* (vb) `*צעד*`; *iblbl* `*שליח*`; *ʿlṣ* `עליצה`; *qrt* `קריה`; *dbr* (I) `דבר` (plural, apart from
+  *tḥm* `דְּבַר` in the formula: noted split).
+- **Readings against CUC's machine parse** (each in its פירוק): 2.13:16 *l* asseverative; 2.30:16 *ḫt* = Ḫatti (not
+  "break"), 2.30:17 *ʿl* = *ʿly* "go up"; 2.10:6 *klby* a name (not "my dog"); 2.10:12 *p* "here", *kmtm* "like death";
+  2.10:13 *ʿz* "strong" (not "goat"); 2.17:1 *ḫbṯ* adj. (not "flee"); 2.26:10 *ar* a town (not "light"); 2.33:26 *ytnhm*
+  one word (the divider is deleted); 2.38:25 *ʿryt* 3 f. (the ship); 2.61:12 *ḫlqt* 3 f. (the town); 2.64:10 *rgm*
+  imperative.
+
+### Open decisions for the user
+- 2.33 *ṯh* (DULAT "neighbour") rendered `*השכן*` in italics in three lines: the sense of the whole passage depends on it.
+- 2.13 / 2.30 *t(y)ndr* (= 2.33 *ṯydr*): kept transcribed, in italics.
+- 2.42: dated by Nimmureya to the 14th century (Amenhotep III) – the head says so; whether the writer is in Alashiya
+  (the gods of Alṯy) or on the way to Egypt is open.
+
+### Progress log
+- Drafted all 25 letters, each saved, filled and `verify`ed as drafted; intros for all 25; the project head written.
+- Pass (a) fidelity: brackets checked by script against CUC (whole words in `[ ]` only where the stem is restored; 2.36,
+  2.42 fixed); 2.39:32 an addition removed; 2.15:7 person corrected (3 sg. with Gnryn as subject).
+- Pass (b) consistency: `lexmap` over the letters (one Hebrew per lemma; *iky* aligned to `איך` in 2.14; *qrt* `קריה` in
+  2.49; *byt* lemma fixed in 2.33); formulas checked by `verify` (0 departures); the repeated lines (2.14 10/15, 11/16)
+  identical.
+- Pass (c) Hebrew: read the generated `translation-<KEY>.rtl.md`; needless niqqud removed (2.13); qubuts in names made
+  plene (`נוּחַשֶּׁה` – the unvocalized `נחשה` had tripped the `נחש` gate, correctly: the plene spelling is the fix);
+  the `אלה` trap fixed with `הָאֵלֶּה` (2.33).
+- `build <keys>`, `verify <keys> --strict` → 0 problems; `check_bible_quotes.py 9-מכתבים/*.rtl.md` → 0 (one remembered
+  verse, Gen 31:7, caught by the checker and corrected).
+
+### The text on its own terms
+- 2.13, 2.30, 2.16: **the queen mother** – the king falls at his mother's feet, reports his journeys to the Hittite court,
+  and calms her: "do not be distressed, put nothing in your heart", "let mother rejoice greatly and do not despair".
+- 2.12, 2.64: **letters that are only formulas** – fourteen prostrations "from afar" and a request for word: the letter
+  as an act of loyalty, the body replaced by the written gesture (`מרחוק` says so).
+- 2.16:8–9, 2.13:17–18: **the shining face** of the overlord – "the Sun" (a title that keeps the goddess's gender, 2.39:21)
+  whose face shines on the vassal.
+- 2.39:7, 12: **the vassal as property** – "a servant, his *sglt*, are you"; and in return "his lord guards (him)".
+- 2.36, 2.39: **the empire's complaints** – "you did not come to me", "a year, two years"; tribute in gold; and at the end
+  hunger: "there is no food in your land … the Sun will perish".
+- 2.10:11–13: **the plague** as "the hand of the gods … like death, very strong".
+- 2.38: **the sea** – a ship to Egypt, a winter storm, a crew that saves the grain, a neighbour king who returns everything,
+  a ship "naked" at Acco.
+- 2.33, 2.61, 2.39:31, 2.62: **the end** – the enemy in Mukiš, horses demanded, "enemies pressed me, I will not leave my
+  wife and my boys before the enemy"; grain burnt on the threshing floors, vineyards destroyed, "our town perished – know,
+  know!"; "the enemy is upon us".
+- 2.14, 2.15, 2.63: **the court as a web of favours** – reaching the king through the queen, "be gracious to me before the
+  king", a permit for oil, and the duty to "ask after (someone's) peace".
+- 2.26: **administration** – wood for a temple laid on villages by quota, and an official told not to overcharge.
+
+### Key parallels
+- 2.39:7, 12 *sglt* = `סְגֻלָּה` (Exod 19:5, Deut 7:6): the vassal as the overlord's property – [cognate].
+- 2.12:8 "seven times and seven times" ↔ Jacob before Esau, Gen 33:3 – [equivalent] (genre formula).
+- 2.13:13 *šlm* … *rgm ṯṯb* ↔ Gen 37:14 `רְאֵה אֶת שְׁלוֹם אַחֶיךָ … וַהֲשִׁבֵנִי דָּבָר` – [cognate].
+- 2.16:9, 2.13:18 the shining face ↔ Prov 16:15, Num 6:25 – [equivalent].
+- 2.10:12–13 "the hand of the gods here, like death, very strong" ↔ 1 Sam 5:11 (`כָּבְדָה מְאֹד יַד הָאֱלֹהִים שָׁם`) and Song
+  8:6 (`עַזָּה כַמָּוֶת`) – [equivalent] / [cognate].
+- 2.30:22–24, 2.38:26–27 "put nothing in your heart" ↔ 2 Sam 13:20 `אַל תָּשִׁיתִי אֶת לִבֵּךְ` – [cognate].
+- 2.33:27 "enemies pressed me" (*šṣq*) ↔ Deut 28:53 `אֲשֶׁר יָצִיק לְךָ אֹיְבֶךָ` – [cognate].
+- 2.61:9 grain and vineyards burnt (*bʿr*) ↔ Judg 15:5 – [cognate].
+- 2.63:8 "one who asks after my peace" ↔ 1 Sam 25:5 – [cognate]; 2.17:8 *skn* ↔ Isa 22:15 `הַסֹּכֵן` – [cognate].
+
+### Lines shared with other tablets
+- The formulas are copied across the 25 letters (table below); `pars` shows them; `verify` reports 0 differences.
+  Deliberate variations follow the Ugaritic: dual *qlny* `נפלנו`, *ʿmny* "with us (two)" `עמנו` (2.11), plural address
+  `ינצרוכם` not needed yet; `מלה תָּשִׁיב` for the prefix form *tṯṯb* (2.12, 2.16).
+- 2.13:5 = 2.30:4; 2.13:7–8 = 2.30:6–7 = 2.38:4–5 (in part); 2.14:10–11 = 15–16 (identical Hebrew).
+
+### Proposals for the shared renderings
+1. **The letter formulas (renderings §13.3, fixed):**
+
+| Ugaritic | Hebrew (fixed) | Reason / change from the draft |
+|---|---|---|
+| *l X rgm* | `אל X אמור:` (unvocalized, as in the Akkadian letters; `אֱמוֹר` only in 2.13:2, the first) | byte-identical with the Akkadian/Sumerian letters of קולות-היום-יום (`אל אחיי אמור:`): one formula across languages; the draft's defective `אֱמֹר` written plene |
+| *tḥm X* | `דְּבַר X:` | as drafted; vocalized (unvocalized `דבר` reads "spoke") |
+| *l pʿn X … qlt* | `לרגלי X … נפלתי` (`נפלנו` for dual *qlny*) | as drafted |
+| *šbʿd w šbʿ(i)d*; *ṯnid šbʿd* | `שבע פעמים ושבע פעמים`; `פעמיים שבע פעמים` | as drafted; *ṯnid* added |
+| *mrḥqtm*, *mrḥqm* | `מרחוק` | as drafted |
+| *yšlm lk*; *l X yšlm* | `יהי לך שלום!`; `לX יהי שלום!` | as drafted (the verb by its noun: `יִשְׁלַם` reads "be paid") |
+| *ilm tġrk tšlmk* | `האֵלִים ינצרוך, ישלימוך!` (*ily ugrt*: `אֵלֵי אוּגָרִית ינצרוך`) | as drafted; unvocalized `ינצרוך` covers m. and f. |
+| *hlny / hnny ʿmny kll šlm* | `פֹּה, עמדי, הכול שלום` (with *ʿmn* / dual *ʿmny* `עמנו`; with *mid* `הכול מאוד שלום`) | **revised:** *hlny* / *hnny* `פֹּה`, not `הִנֵּה` – the two forms fill one slot (2.11:10 vs 2.13:9), DULAT gives *hnny* "here", and the formula is a here/there pair with *ṯmny* `שם`; `הִנֵּה` stays *hn*'s, `הֵן` *hl*'s (and *hln*'s). `עמדי`, not `עמי` ("my people") |
+| *ṯmny / ṯmt ʿm X mnm šlm* | `שם, עם X, כל שלום –` | **revised:** *mnm* is an indefinite pronoun ("whatever, all that"), not a question: `כל שלום`, not `מה שלום` (a question) nor the draft's dash-less string |
+| *rgm ṯṯb (l X)*; *rgm tṯṯb* | `מלה הָשֵׁב (לX)`; `מלה תָּשִׁיב` | as §13.8 |
+| *adt*, *adn*, *bʿly* | `אדונתי` (`אֲדוֹנָתִי` first), `אדוני`, `בַּעֲלִי` | as drafted |
+| *špš* (the Hittite king) | `הַשַּׁפְּשׁ` | new: title with the article; the goddess `שַׁפְּשׁ` |
+
+2. The new one-lemma renderings and names listed under Decisions above (binding for part B).
+3. **Gate note (no change asked):** a name with qubuts strips to a reserved string (`נֻחַשֶּׁה` → `נחשה` hit `נחש`); the
+   plene spelling `נוּחַשֶּׁה` is right anyway – a reminder for every translator to write names plene.
+
+### Lessons for the guidelines
+- **A formula's slot can be filled by two lemmas** (*hlny* / *hnny*): fix the formula by its slot and its partner (here /
+  there), not by one lemma's dictionary gloss.
+- **A name written with qubuts strips to a defective string that a gate can read as a word**: write names plene from the
+  first draft (`נוּ`, not `נֻ`).
+- **A place name hidden as an "unknown word"** in one letter (*tyndr*) was identified by another letter (*ṯydr*, "the
+  king spent the night at"): read the whole group before fixing an unknown word's note.
+
 ## Parallels index

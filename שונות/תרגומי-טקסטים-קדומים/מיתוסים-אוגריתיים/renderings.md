@@ -868,3 +868,21 @@ Hittite-Hurrian corpus's form). New one-lemma renderings: *ḥll* / *ḥlt* (II)
 *ḥmṣ* `חומץ`, *mlḥt* `מלח`, *phy* `ראה`, *nṣl* `ניצל`, *ndd* `נדד`, *ḥrk* `חרך`, *mṣb* `*מַצָּב*`, *tgmr* `*סך*`;
 *alit* `אדירה`. **Decided by the coordinator:** *kbd* (II) "exact total" (the accounting word) = `בסך הכול` (1.91:36; the
 letters and lists follow), apart from *kbd* (I) "liver" `כָּבֵד` and the verb *kbd* D `כִּבֵּד`.
+
+### 13.10 Merged after translator 4, letters part A (25 letters, KTU 2.5–2.64), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`9-מכתבים/project.md`). **The letter formulas, fixed (binding for every letter):**
+*l X rgm* `אל X אמור:` (plene, byte-identical with the Akkadian letters of `קולות-היום-יום/`); *tḥm X* `דְּבַר X:`; *l pʿn
+X … qlt* `לרגלי X … נפלתי` (dual *qlny* `נפלנו`); *šbʿd w šbʿ(i)d* `שבע פעמים ושבע פעמים`, *ṯnid šbʿd* `פעמיים שבע פעמים`;
+*mrḥqtm* `מרחוק`; *yšlm lk* `יהי לך שלום!`, *l X yšlm* `לX יהי שלום!`; *ilm tġrk tšlmk* `האֵלִים ינצרוך, ישלימוך!`;
+*hlny / hnny ʿmny kll šlm* `פֹּה, עמדי, הכול שלום` (revised: *hlny* / *hnny* "here", the pair of *ṯmny* `שם`; `הִנֵּה`
+stays *hn*'s); *ṯmny / ṯmt ʿm X mnm šlm* `שם, עם X, כל שלום –` (revised: *mnm* "whatever", not a question); *rgm ṯṯb*
+`מלה הָשֵׁב`; *adt* `אדונתי`, *adn* `אדוני`, *bʿly* `בַּעֲלִי`; *špš* as the Hittite king's title `הַשַּׁפְּשׁ` (with the
+article, a note on dUTU-ši; the goddess `שַׁפְּשׁ`). **One-lemma renderings:** *ḫbṯ* `חָפְשִׁי` (DULAT "emancipated"; with
+1.4 V's *ḫpṯt*), *uḏr* `רץ`, *sglt* `סְגוּלָּה` [cognate, Exod 19:5], *skn* (I) "prefect" `סוֹכֵן` [cognate, Isa 22:15] /
+*skn* "stela" `מצבה`, *šml* `סוחר`, *mkr* `מוכר`, *šil* `שואל`, *bnny* `מתווך`, *mit* `מאה`, *dḥṣ* `דאג`, *yḥl*
+`התייאש`, *mhk* `מאומה`, *mnm* `כל`, *kll* `הכול`, *iky* `איך`, *uk* `אַךְ`, *lḥ* (II) `לוח`, *dn* (II) `כלי`, *kkr* `ככר`,
+*ṯlṯ* (V) `נחושת` (the 2026-10-30 harmonization: copper), *mn* (III) `מָנֶה`, *ʿšrid* `עשר פעמים`, *gšm* `גשם`, *škḥ* N
+`נמצא`, *ʿry* `ערום`, *šll* `שלל`, *byt* `לן`, *amṣ* `אמיץ`, *ul* `כוח`, *idn* `רשות`, *dbr* (I) `דברים` (a noted split
+from the formula's *tḥm* `דְּבַר`). Names in the project's Proposals (names with qubbuts written plene, so that the gates
+read them whole: `נוּחַשֶּׁה`). Print stubs added for projects 8 and 9.
