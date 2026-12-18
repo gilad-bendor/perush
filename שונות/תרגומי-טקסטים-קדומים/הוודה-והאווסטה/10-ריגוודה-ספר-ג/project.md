@@ -973,5 +973,184 @@ Indra is addressed –, 3.1.21d / 10.14.6d, 3.17.4d / 2.40.1d); `check_bible_quo
 - 3.42.9b *pratnám* `כמו (בימים) העתיקים`: `כמו` stands outside `( )` for the adverb "as of old"; `מקדם` would avoid it.
 - 3.43.4c *juṣāṇáḥ* `מתענג בסחיטה` beside `התענג על` (3.40.8c, 3.43.2d): Hebrew government only, kept.
 
+## RV3.44–3.53 (part 6: Indra – the bays, the newborn drinker, the cakes; Viśvāmitra, the Bharatas and Sudās; translator 6, Round 9 run 1)
+
+### Scope
+RV 3.44–3.53, 308 pādas: Indra 3.44 (20, bṛhatī; the *hari-* sound-play), 3.45 (20; the peacock-haired bays, "let no one
+hold you like snarers a bird"), 3.46 (20; "the well of thoughts"), 3.47 (20; with the Maruts), 3.48 (20; the newborn
+Indra drinks the soma as his mother's milk; F13), 3.49 (20; "crusher of obstacles"; F13), 3.50 (20; *svā́hā*; stanza 4 =
+3.30.20; F13), 3.51 (45; jagatī / triṣṭubh / gāyatrī: the songs go to Indra; Śāryāta), 3.52 (28; the cakes, grains and
+gruel at the three pressings – cf. 3.28), **3.53** (95; Indra and Parvata; the poet holding the god's hem; the Aṅgirases
+who give to Viśvāmitra; Viśvāmitra and Sudās, the horse released "for wealth"; "this formulation of Viśvāmitra protects
+the Bharata people" 12; the Kīkaṭas and Pramaganda 14; Sasarparī 15–16; the chariot charm 17–20; the stanzas against the
+enemy 21–24). Ten annotated files, ten intros, built (`build RV3.44-53`); `verify RV3.44-53 --strict`: no problems (one
+justified repeated-line difference, below); `check_bible_quotes.py` on all my files: 0 problems.
+
+### Sources consulted
+The Zurich text and morphology (`data`); Grassmann (`gra`) and Monier-Williams (`mw`) for every hapax and hard word
+(*haryatá*, *háridhāyas*, *hárivarpas*, *harít*, *hárita*, *mayū́raroman*, *pāśín*, *vr̥trakhādá*, *darmá*, *abhisvaré*,
+*ārujá*, *kulyā́*, *aṅkín*, *sampā́raṇa*, *svayú*, *smáddiṣṭi*, *ájūryant*, *vŕ̥ṣṇya*, *dhanaspŕ̥t*, *ápratīta*, *śāsá*,
+*viśvāsáh*, *gáviṣṭi*, *kanī́na*, *rásāśir*, *giriṣṭhā́*, *turāṣáh*, *vibhvataṣṭá*, *ghaná*, *hariṣṭhā́*, *pr̥thujráyas*,
+*vyānaśí*, *kārá*, *vastár*, *túmra*, *mimikṣú*, *jávas*, *√iṣaṇy*, *śākín*, *vājasáni*, *dhāmasác*, *ākará*, *stúbh*,
+*niṣṣídh*, *dā́tivāra*, *rādha*, *karambhín*, *pacatyà*, *vadhūyú*, *tū́rṇyartha*, *karambhá*, *apūpá*, *naicāśākhá*,
+*sasarparī́*, *pakṣyà*, *palastijamadagní*, *īṣā́*, *pātalyà*, *áriṣṭanemi*, *anaḍváh*, *khadirá*, *spandaná*, *śiṃśápā*,
+*lodhá*, *apapitvá*, *jyā̀vāja*, *ukhā́*, *ánr̥tupā*, *devajā́*); `freq RV3.44-53`, `lexmap` and `grep --all` for every
+recurring lemma; after drafting each hymn `tr` (Griffith, Grassmann, Geldner, Elizarenkova, Renou; quoted only from its
+output – every Latin / Cyrillic quotation in the notes checked by script against `tr`, the dictionary ones against
+`gra` / `mw`). **Jamison not consulted** (not reachable on this VM; the files' headers say so). The Ugaritic parallel
+(3.53.2c) was taken from its annotated file (`../../מיתוסים-אוגריתיים/1-מחזור-בעל/annotated-1.6.rtl.md`, II 9–11).
+
+### Decisions
+- **F13** (3.48.5, 3.49.5, 3.50.5) copied from 3.30.22 character for character, with the `[היתר שם: וְרִטְרָה …]` escape
+  in 5d (the entries are identical to 3.43.8, checked by `diff`). **3.50.4 = 3.30.20** copied (all four pādas, with their
+  פירוק); **3.52.7d = 3.47.2b** (first copy here); **3.53.6c = 5c**; **3.48.4b = 7.101.3b**; **3.50.2d = 7.29.1c** (and
+  3.51.10c follows its wording); **3.53.16c** aligned with 7.80.2a (`שָׂמָה לה חיים חדשים`), **3.53.18d** with 7.16.6b (`כי
+  אתה …`), **3.53.7b** with RV 10.10.2c.
+- **The one repeated-line difference:** 3.53.7d *sahasrasāvé prá tiranta ā́yuḥ* = 7.103.10d `בסחיטת־האלף מאריכות את
+  החיים` – there the frogs (Hebrew feminine), here the patrons, the Aṅgirases (masculine): `מאריכים`. Justified in the
+  apparatus.
+- **The *hari-* hymn 3.44:** *hári* `צהבהב` (Book 7), *hárita* `ירקרק` (7.103), *harít* `צהבהבה`, *háryaśva*
+  `בעל־הסוסים־הצהבהבים`, *haryatá* `רצוי` (2.21.1d), √*hary* `השתוקק` (3.40.2b); new *háridhāyas* `מזין־הצהבהב`,
+  *hárivarpas* `צהבהב־התואר` (*várpas* `תואר`). The sound-play is explained in the notes and the intro, not imitated.
+  3.44.2a *arcayaḥ* (Zurich √*r̥c*, injunctive; the stem *arcáya-* "make shine": Geldner, Renou) `הבהקת` – a split by sense
+  from √*r̥c* "sing" `זימר` (3.51.4b `זַמְּרוּ`), recorded.
+- **3.48, the newborn drinker:** *pīyū́ṣa* `חלב־הבכורה` (2.13.1d), *ū́dhar* `עטין`, *upasthā́ya* `אחרי שעמד ליד` (√*sthā*),
+  √*īḍ* `התפלל` (the infant "prayed for food"); *kanī́na* `רך־השנים` (*yúvan* keeps `צעיר`); √*muṣ* `גזל`; *camū́* `קערה`.
+- **3.52, the cakes:** *puroḍā́ś* `עוגת־זבח` (§5.7), *pacatyà* `מבושלת` (3.28.2a), *dhānā́* `גרעינים`, *karambhá*
+  `דייסת־שעורה` (Grassmann "Gerstenbrei"; bare `דייסה` is *odana*, KU 1.2.25a), *karambhín* `בעל־דייסת־השעורה`, *apūpá*
+  `עוגה`, *apūpávant* `בעל־העוגה`; the three pressings `סחיטת־הבוקר` (3.28), `סחיטת הצהריים`, `הסחיטה השלישית`.
+- **3.53, names** (§3.1 "(RV 3)" rows): Kīkaṭas `קִיקַטָה`, Pramaganda `פְּרַמַגַנְדָה`, Sasarparī `סַסַרְפַּרִי`, Jamadagni
+  `גַ'מַדַגְנִי`, Sudās `סוּדָאס`, the Bharatas `בְּהַרַטָה` (*bharatásya putrā́ḥ* `בני בְּהַרַטָה`, *bhā́rata jána* `העם של
+  בְּהַרַטָה`), the Kuśikas `בני קוּשִׁיקָה`, Viśvāmitra `וִישְׁוָמִיטְרָה` (pl. `בני וִישְׁוָמִיטְרָה`, 3.1.21b). *indrāparvatā*
+  `אִינְדְּרָה וההר` (*párvata* keeps `הר`, §5.2; the god Parvata in the note).
+- **3.53.12** `של וִישְׁוָמִיטְרָה – מגונן – / הנוסח הזה על העם של בְּהַרַטָה.` (√*rakṣ* `גונן`, *bráhman* `נוסח`).
+- **3.53.21–24 (against the enemy):** the lines have no √*śap*, so the gated root ארר is not used at all; √*dviṣ* `שנא`
+  (Book 7), *padīṣṭa* (precative) `ייפול נא`, *prāṇá* `נשימה`, √*hā* `עזב`; no curse or magic vocabulary in lines, notes or
+  intros (the note on 21c says only "ordinary verbs, no √*śap*"). The late tradition that these stanzas are aimed at
+  Vasiṣṭha is mentioned in one note as Sāyaṇa's, with "the text names no one".
+- **3.53.17–20 (the chariot charm):** *ákṣa* (axle) `ציר` (7.33.4b), *vīḷú* `קשה` (Book 2 *vīḷudveṣas* `קשה־השנאה`;
+  *sthirá* keeps `איתן`), *vīḷitá* `מוקשה`, *vīḷáyasva* `הִתְקַשֵּׁה`; *yugá* "yoke" `עול` (§11.25); *īṣā́* `יצול`; *pātalyà*
+  transliterated `פָּטַלְיָה` ("a part of the chariot", Grassmann; *śámyā* keeps `יתד־העול`); *áriṣṭanemi*
+  `בעל־החישוק־שלא־ניזוק` (*nemí* `חישוק`); *anaḍváh* `שור־המשא`; *vánaspáti* `אדון־היער` (the wooden chariot); the trees
+  *khadirá* `קְהַדִירָה` (transliterated so that the Bible's acacia `שִׁטָּה` is not evoked), *spandaná* `סְפַּנְדַנָה`, *śiṃśápā*
+  `שִׁימְשַׁפָּא`.
+- **Other new words (selection):** *rā́sabha* `עַיִר` (vocalized; *gardabhá* `חמור`); *nidhā́na* `בית־גנזים` (3.31.2b, kept for
+  one Hebrew per lemma: "where the chariot is put away"); *kalyā́ṇa* `יפה` (`נאה` is *śubhrá*'s); *suráṇa* as a noun
+  `שמחה־טובה` (3.3.9a adj. `השמח־היטב`); √*priyāy* `התיידד`; *jyā̀vāja* `בעל־תנופת־המיתר`; *apapitvá* `נסיגה` / *prapitvá*
+  `התקדמות` (7.41.4b); *lodhá* `לוֹדְהָה` (transliterated); *ukhā́* `סיר` (*carú* keeps `קדרה`); *phéna* `קצף`; *pakṣyà* `בת־הצד
+  (?)`; *mimāya* (√*mā* 2) `געתה`; *ámati* `דלות` (Book 7); *āśír* `תערובת־החלב`; *kārá* `התמודדות` (`תחרות` is *spŕ̥dh*'s);
+  *purumāyá* `בעל־התחבולות־הרבות` (`רב־התחבולות` is *māyāvín*'s); *vājasáni* `הזוכה בפרס` (as *vā́jasāti* `זכייה בפרס`;
+  *vājín* keeps `זוכה־הפרס`); *dhanaspŕ̥t* `מחלץ־ההון` (√*spr̥* `הציל`); *darmá* `מבקיע` (√*dr̥*); √*ruj* compounds
+  `מנפץ־וָלָה`, `מנפץ`; *vr̥trakhādá* `אוכל־וְרִטְרָה`; *smáddiṣṭi* `מקצה־יחד (?)` (√*diś* `הקצה`; Geldner "gleichmäßig
+  zuteilend"); *śāsá* `המכוון` (√*śās*, Book 7); *stúbh* `פזמון`; √*panasy* `נערץ` (3.1.13d *pániṣṭha*); *niṣṣídh*
+  `תשורה`; *ākará* `מוציא־הטוב`; √*iṣaṇy* `גַּיֵּס`; *jávas* `מרוצה`; *túmra* `חסון`; √*dad* `ינצור`; *dhāmasác*
+  `המתלווה־לתחומים`; *pakvá* "ripe" `בשל` (3.45.4c) – a split by sense from `אפוי` (2.40.2c, 3.30.14b, milk "cooked" in the
+  cow), recorded.
+- **The vr̥trá rule:** 3.47.3d *áhan vr̥trám* `הרגת את וְרִטְרָה` (Indra's myth: the name); 3.53.11c *rā́jā vr̥tráṃ
+  jaṅghanat* `המלך את המחסום יהרוג ויהרוג` (the king's enemy: Geldner "den Feind"; Renou "Vr̥tra"), with the escape.
+- **Causatives as causatives:** 3.46.2d `הָבֵא למלחמה`, `הַשְׁכֵּן`; 3.48.3c `מסיר הלאה`; 3.53.11a *cetáyadhvam* `עשו את עצמכם
+  מובחנים` (as 3.34.5c); 3.53.19d *jīhipaḥ* `אל תשאיר`; 3.53.23c *hāsayanti* `מריצים להתחרות`.
+- **Escapes:** `[היתר שם: יָמָה]` at 3.45.1c (*yaman* "may they hold") and 3.53.19d (*yā́ma* "journey"); `[היתר שם: בְּהַגָה]`
+  at 3.49.4d (*bhāgá*); `[היתר שם: וְרִטְרָה]` at 3.49.1d, 3.53.11c and in every F13d; **`[היתר שער: נוח]` at 3.50.3a** –
+  *supārá* `נוח לחצייה` (Book 7, 3.33.9c `נוחות לחצייה`) in the singular is blocked by the נָח gate (§7.1), which passes
+  the plural forms: the established Hebrew kept, the escape recorded (see Proposals).
+
+### Open decisions for the user
+- 3.44.2a *arcayaḥ* `הבהקת` ("made shine") against √*r̥c* `זימר` elsewhere: one lemma in Zurich, two senses (Grassmann:
+  "shine" is the older sense).
+- 3.45.2c *abhisvaré* `מאחורי (?)` (Grassmann "hinter") against Geldner / Renou "who urges with his voice".
+- 3.47.5b *śāsá* `המכוון` (MW "commander, ruler, chastiser") – √*śās* is `כוון` in Book 7 but `מורה` in part 4.
+- 3.50.3a *mimikṣú* `המבקש־להתערב (?)` (Geldner, from √*mikṣ*) against Grassmann's "reichlich strömend" (√*mih*).
+- 3.51.12a *kukṣí* `לחיים` follows part 5's decision for one Hebrew per lemma; here too "belly / flanks" (Grassmann,
+  Geldner, Renou) – the harmonization's `כרס`/`בטן` question applies to three places now.
+- 3.53.5d *vājíno rā́sabhasya* read as one animal (Geldner "den siegreichen Esel") or two (Renou).
+- 3.53.16c *pakṣyà* `בת־הצד (?)` (Geldner "on my side", Renou "winged", Grassmann "of half-months").
+- 3.53.22ab: the subject of "heats the axe, cuts the śimbala" is unstated; kept as `(הוא)`.
+
+### Progress log
+- Drafted hymn by hymn with translator 5's scratch generator (copied to `t6/`; grammar from the Zurich tags; meaning
+  glosses seeded from the corpus and overridden lemma by lemma – ≈ 300 overrides; the simile *ná* glossed automatically by
+  its Hebrew; the Hebrew per word by hand); each hymn saved, `fill`-ed and `verify`-ed as soon as drafted, its intro
+  written and `build` run; `tr` read after forming my reading of each hymn.
+- **Pass (a) fidelity:** a coverage script (line words ↔ פירוק renderings): three token fixes (3.46.2c `של ההוויה`,
+  3.52.3b, 3.53.15c); pronouns added as subjects put in `( )` (3.53.22a, b); moods re-read (precatives 3.50.1d `תגשים נא`,
+  3.53.21c `ייפול נא`; subjunctives 3.53.3a–b, 4c–d, 11c–d, 13c; injunctives with *mā́* as prohibitions 3.45.1c, 3.53.2a,
+  17b, 19d, 20b).
+- **Pass (b) consistency:** a lemma → Hebrew comparison with the rest of the corpus and a reverse check (every Hebrew
+  string of my files against other lemmas): five collisions fixed – *kārá* `תחרות` → `התמודדות`; *purumāyá* `רב־התחבולות`
+  → `בעל־התחבולות־הרבות`; *karambhá* `דייסה` → `דייסת־שעורה`; *kalyā́ṇa* `נאה` → `יפה`; 3.53.23c `בתחרות` → `להתחרות`.
+- **Pass (c) Hebrew:** the generated `translation-RV3.44 … 53.rtl.md` read; one punctuation fix (3.47.3c).
+- **Intros and "ההקשר":** every quotation checked by script against the lines: about a dozen misquotes made exact (word order in
+  3.45.4c, `הבלתי־מזדקן`, `הארץ־והשמים`, `גדולות עשה`, 3.53.12 as its two lines stand, …); one claim cut from the 3.53
+  intro (the horse sacrifice stays in the note of 11b, as "probably").
+- §7.4 and curse / magic vocabulary grepped in lines, notes and intros: none (the only hits were `האחרון`).
+- `build RV3.44-53`; `verify RV3.44-53 --strict`: no problems; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- **A hymn made of one sound** (3.44): *hári*, *hárita*, *harít*, *haryatá*, √*hary* in nearly every pāda – the god, his
+  horses, his chariot, his weapon, heaven, earth and the soma all "golden".
+- **The weapon is the drink** (3.44.5): the white, eager vajra "covered with bright ones" is "the pressed (soma)" – Indra
+  uncovers both at once.
+- **Rival sacrificers** (3.45.1c–d): "let no one hold you like snarers a bird; pass them by as a desert".
+- **The god as a well** (3.46.4): "the well of thoughts", into whom the somas flow "as streams into the sea"; Heaven and
+  Earth carry the soma for him "as a mother the embryo" (5).
+- **The newborn who drank first** (3.48): on the day of his birth, standing by his mother, the infant asks for food and
+  looks to the soma "as to an udder" – the soma is his colostrum; then he overpowers his father Tvaṣṭṛ and steals it.
+- **The Maruts as fellow-drinkers** (3.47, 3.51.7–9): the god "gave them a share", and they "strengthened" him; they cheer
+  him now.
+- **Earth pays tribute** (3.51.5): the earth carries goods, and heavens, plants, waters, streams and trees "guard the wealth
+  for Indra".
+- **A meal in three courses** (3.52): grains, barley-gruel, cake and the *puroḍā́ś*, one set per pressing; the gruel for
+  Pūṣan, the grains for the horses.
+- **Holding the god's hem** (3.53.2c): the poet grasps Indra's garment "as a son his father's", then lets him go home to his
+  wife (4–6): "on both sides you have a goal".
+- **The poet's power over the river and the king** (3.53.9–12): the seer "held back the flowing river", brought Sudās, set
+  the horse free "for wealth", and his "formulation protects the Bharata people".
+- **A cow that gives no milk to the gods** (3.53.14): the Kīkaṭas' cattle are useless to the sacrifice; their wealth should
+  pass to the poet's people.
+- **Speech as a lowing cow** (3.53.15–16): Sasarparī, given by Jamadagni's line, "lowed loud", "pressing away poverty",
+  and spread "fame among the gods".
+- **The charm for the road** (3.53.17–20): oxen, axle, pole, yoke, felly, the woods of the chariot are each addressed;
+  "axle, hard, hardened – harden!"; "in well-being, to the houses, to the halt, to the unyoking".
+- **Wishing harm without cursing** (3.53.21): "who hates us, may he fall below; whom we hate, may breath leave him" –
+  plain verbs of hating and falling, no word of cursing.
+
+### Key parallels
+- 3.53.2c – [equivalent] 1 Sam 15:27 `וַיַּחֲזֵק בִּכְנַף מְעִילוֹ וַיִּקָּרַע`, Zech 8:23 `וְהֶחֱזִיקוּ בִּכְנַף אִישׁ
+  יְהוּדִי`: grasping the hem of one who is leaving; with Anat seizing Mot "by the hem of his garment" (KTU 1.6 II 10).
+- 3.53.9b – [equivalent] 2 Kgs 2:8 `וַיַּכֶּה אֶת הַמַּיִם וַיֵּחָצוּ הֵנָּה וָהֵנָּה`: a man of god holds back a river.
+- 3.53.12d – [divergence] Num 6:24 `יְבָרֶכְךָ יְהוָה וְיִשְׁמְרֶךָ`: words that guard a people – here the poet's own
+  formulation protects, there the god.
+- 3.53.21d – [equivalent] Ps 139:21–22 `הֲלוֹא-מְשַׂנְאֶיךָ יְהוָה אֶשְׂנָא`, `תַּכְלִית שִׂנְאָה שְׂנֵאתִים`: open
+  hatred of the enemy spoken before the god.
+- 3.53.23d – [equivalent] Deut 22:10 `לֹא תַחֲרֹשׁ בְּשׁוֹר וּבַחֲמֹר יַחְדָּו`: animals that do not belong together.
+- 3.46.4d – [equivalent] Eccl 1:7 `כָּל הַנְּחָלִים הֹלְכִים אֶל הַיָּם וְהַיָּם אֵינֶנּוּ מָלֵא`: streams into the sea.
+- 3.51.5b – [equivalent] Ps 24:1 `לַיהוָה הָאָרֶץ וּמְלוֹאָהּ`: the earth and its goods belong to the god.
+- 3.45.4c – [equivalent] Isa 17:6 `וְנִשְׁאַר בּוֹ עוֹלֵלֹת כְּנֹקֶף זַיִת`: beating the tree for its fruit.
+- Every parallel is a shared motif of cultures that never met (said in each bullet).
+
+### Proposals for the shared renderings
+- **F13 unchanged** (three more copies, identical).
+- **New names** (files only; no §3.1 row needed – none fires on another text): Śāryāta `שָׁארְיָאטָה` (3.51.7b),
+  Naicāśākha `נַיְצָ'אשָׁאקָה` (3.53.14d), Palasti `פַּלַסְטִי` (3.53.16d, `בני פַּלַסְטִי ובני גַ'מַדַגְנִי`), Vibhvan
+  `וִיבְּהְוַן` (3.49.1c), the trees *khadirá* `קְהַדִירָה`, *spandaná* `סְפַּנְדַנָה`, *śiṃśápā* `שִׁימְשַׁפָּא`, *śimbalá*
+  `שִׁימְבַּלָה`, the animal *lodhá* `לוֹדְהָה`, the chariot part *pātalyà* `פָּטַלְיָה`. *indrāparvatā* `אִינְדְּרָה וההר`.
+- **New recurring words:** *karambhá* `דייסת־שעורה`, *apūpá* `עוגה`, *dhānā́* `גרעינים` (confirmed), *ákṣa* (axle) `ציר`,
+  *yugá* (yoke) `עול`, *vīḷú* `קשה`, *rā́sabha* `עַיִר`, *gardabhá* `חמור`, √*dviṣ* `שנא`, *prāṇá* `נשימה` (confirmed),
+  *ukhā́* `סיר`.
+- **Tool:** the נָח gate (§7.1) blocks the singular `נוח` of *supārá* `נוח לחצייה` while passing `נוחים` / `נוחות`: either a
+  licence for *supārá* (and *sukhá* if it comes) or a rule that `נוח־` / `נוח ל־` is the adjective; escaped here
+  (3.50.3a).
+- **For the harmonization:** *pakvá* `אפוי` / `בשל` (by sense); √*r̥c* `זימר` / `הבהקת` (3.44.2a); *smáddiṣṭi* `מקצה־יחד (?)`
+  / 7.18.23b `מאומנים יחד ()`; *nidhā́na* `בית־גנזים` (also the chariot's "garage" here); *suráṇa* noun / adj.; *kukṣí*
+  `לחיים` (now three places).
+
+### Lessons for the guidelines
+- **Check every quotation in an intro or a context paragraph by script against the lines** (the quoted strings, split at
+  `…`, must occur in the unvocalized `>` lines): about a dozen misquotes of this part were found that way before the review – word
+  order changed when paraphrasing, an article or a pronoun added, a maqaf compound split.
+- **A reverse check (every Hebrew string of a part against every other lemma's Hebrew) finds what a lemma → Hebrew check
+  cannot**: five collisions here (`תחרות` twice, `רב־התחבולות`, `דייסה`, `נאה`), all in words new to the part.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)

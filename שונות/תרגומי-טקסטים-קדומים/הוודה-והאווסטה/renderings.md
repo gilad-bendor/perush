@@ -806,3 +806,12 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   *mūrá* `חפוזים`. Left for the harmonization: ví √*muc* `התיר`; *vástra* `בגד` / 2.14.3d `שמיכות`; *vándana* `הוקרה` /
   7.21.5b `החנפנויות`; √*vyac* and pári √*vr̥* both `הקיף`.
 - Tool: the `חושך` gate licensed by the compound *tamo-* too; `לשבת` "to sit" exempted from the שבת gate.
+
+### 11.34 RV 3.44–3.53 (Book 3, translator 6 = part 6; merged 2026-12-18)
+- F13 copied (3.48.5, 3.49.5, 3.50.5); 3.50.4 = 3.30.20; 3.52.7d = 3.47.2b; 3.48.4b = 7.101.3b.
+- 3.53: names per §3.1 (RV 3); new names written by hand (Śāryāta, Naicāśākha, Palasti, Vibhvan; the trees *khadira*,
+  *spandana*, *śiṃśapā*, *śimbala*); the curse stanzas 21–24 have no √*śap* (no ארר): √*dviṣ* `שנא`, *padīṣṭa* `ייפול נא`.
+- *karambhá* `דייסת־שעורה`, *ákṣa* `ציר`, *vīḷú* `קשה`, *rā́sabha* `עַיִר`. 3.50.3a *supārá* `נוח לחצייה` carries a
+  `[היתר שער: נוח …]` (the נָח gate is kept strict: `נוח` is also "rest", the root of Noah's name).
+- Left for the harmonization: *kukṣí* `לחיים` (three places; Grassmann "belly"); *pakvá* `בשל` / `אפוי`; 3.44.2a
+  *arcayaḥ* `הבהקת` against √*r̥c* `זימר`.
