@@ -6,7 +6,7 @@ Parent session: `session_01UnH1L5Ecu2xd3wqo1VLE9o` (title `Round9: …`), branch
 |---|---|---|---|---|---|
 | 1 (RV3) | the Rigveda, Book 3 whole | `session_01UnH1L48TYUEUVt6JnsYPak` | `translation-round-9-run-1` | 2026-11-15 22:29 UTC, range B | paused (RUN PAUSED, 2026-12-14): parts 1–2 (RV 3.1–3.17) drafted and reviewed; part 3 drafted to 3.28, saved at a685d9df |
 | 2 (SU2) | Ur III kingship (Šulgi B, C, D, E, X; the Death of Ur-Namma; the Sumerian King List + the Rulers of Lagaš) | `session_01UnH1L4DeL8S5tewv4esBMo` | `translation-round-9-run-2` | 2026-11-15 22:29 UTC, range B | paused (2026-12-14): the King List + the Rulers of Lagaš, Šulgi B, C, D done and verified (87beac28); next Šulgi E + X, then the Death of Ur-Namma, reviews |
-| 4 (EG2) | the Egyptian Instructions, each whole papyrus | `session_01UnH1L3E7bBNgvE4pJb8rfP` | `translation-round-9-run-4` | 2026-11-15 22:29 UTC, range B | paused (2026-12-14): Kagemni, Ptahhotep (Prisse whole), Amenemhat, Khakheperreseneb, the Nile hymn, the Satire done; Neferti drafted (94b958c8); next Neferti's review, Any, reviews |
+| 4 (EG2) | the Egyptian Instructions, each whole papyrus | `session_01UnH1L3E7bBNgvE4pJb8rfP` | `translation-round-9-run-4` | 2026-11-15 22:29 UTC, range B | **done** 2026-12-18 14:28 UTC (668 lines, nine keys, projects 11–15; report `run-4.md`, commit 370499bd); archived |
 | 3 (UP1) | the principal Upaniṣads + Aitareya Brāhmaṇa 7–8 | – | – | – | waiting for a slot |
 | 5 (LE1) | the Ugaritic corpus completed | – | – | – | waiting for a slot |
 | 6 (LE2) | Aramaic: Ahiqar + the Elephantine archives (new language) | – | – | – | waiting for a slot |
@@ -25,3 +25,5 @@ waits for the user's approval and is not part of this round.
   the next range (A, Fri 18 Dec 13:21 UTC), where it resumes one run at a time (the most advanced first).
 
 Resume order in range A (one agent): run 4 (nearest the end), then run 2, then run 1; the waiting runs 3, 5, 6 when slots allow.
+
+- 2026-12-18 14:30 UTC: run 4 done (no questions for the user; its cross-corpus items inside the Egyptian corpus and its gate fixes are for the finalization); run 2 resumed (range A, one agent).
