@@ -23,7 +23,7 @@ To change the text, edit those files and run: python3 -I -B ../ugarit_tools.py b
 ## הכוהנים והקודש (8–21)
 
 **8** […]…  
-**9** כאשר … , ו  
+**9** כאשר …, ו  
 **10** הכוהנים לפניו,  
 **11** ו*שילומיו*  
 **12** *זן*?, ו…  
