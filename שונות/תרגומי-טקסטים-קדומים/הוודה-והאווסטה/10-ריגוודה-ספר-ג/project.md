@@ -1152,5 +1152,48 @@ output – every Latin / Cyrillic quotation in the notes checked by script again
 - **A reverse check (every Hebrew string of a part against every other lemma's Hebrew) finds what a lemma → Hebrew check
   cannot**: five collisions here (`תחרות` twice, `רב־התחבולות`, `דייסה`, `נאה`), all in words new to the part.
 
+### Review (reviewer 6)
+Independent fidelity review of all 308 pādas (2026-12-18; Jamison not consulted – not on this VM; `tr` and `gra` / `mw`
+are the check): every `>` line read beside its Zurich forms and tags, Geldner / Renou, and the per-word Hebrew and meaning
+gloss of its פירוק (viewer script); a script checked that every פירוק rendering occurs in its line; `lexmap` over the whole
+corpus, every part-6 lemma marked "more than one Hebrew" screened by script against Books 7 / 2 / parts 1–5 (the flags were
+inflection, folded homonyms – *sasa* / *śāsá*, *aja* –, or splits already recorded: *pakvá*, *smáddiṣṭi*, *nidhā́na*);
+every Latin-script quotation in notes and intros checked by script against `tr`, the Grassmann / MW ones against `gra` /
+`mw` (all found); every Hebrew quotation in the intros and "ההקשר" paragraphs checked by script against the lines; §7.4,
+ארר, the כשף family and biblical idiom grepped in lines, notes and intros (none; 3.53.21–24 render √*dviṣ*, √*pad*, √*hā*,
+*prāṇá* by their own Hebrew); F13 3.48.5 = 49.5 = 50.5 = 3.30.22 and 3.50.4 = 3.30.20 (verify: identical); speakers and
+addressees of 3.53 checked (1–2, 4–6, 14, 18, 21, 24 to Indra; 3a–b the adhvaryu; 10–11 the Kuśikas; 12 and 16d the poet in
+the 1st person; 19 the axle; 23a "people"). **No `>` line needed a fix**; 11 glosses and 11 intro / context passages fixed.
+After the fixes: `build RV3.44-53`; `verify RV3.1-53 --strict`: no problems (the four justified differences: 3.35.6c,
+3.1.21d, 3.17.4d, and 3.53.7d / 7.103.10d `מאריכים` – the patrons, not the frogs); `check_bible_quotes.py`: 0.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| 3.46.5c, 3.52.2c (gloss) | *mr̥janti*, *sisrate* "3 יחיד" | "3 רבים" | Zurich mis-tags the plural; the lines and notes already read plural |
+| 3.50.1a, 3.51.9c (gloss) | *pibatu* "ציווי … 2 יחיד" | "3 יחיד" | Zurich's "SG.2" is wrong (`ישתה`; the notes said so) |
+| 3.53.19a (gloss) | *vyayasva* "ציווי הווה פעיל" | "בינוני" | *-sva* is middle (Zurich "ACT") |
+| 3.51.12a (gloss) | √*aś* "להיות" | "להשיג" | the lemma is √*aś* "reach" (`ישיג`), not √*as* |
+| 3.52.6b (gloss) | *ā́hutam* √*hu* "לקרוא" | "לנסוך" | √*hu* "pour, offer" (`הנסוכה`), not √*hū* |
+| 3.50.1d, 3.53.21c (gloss) | *r̥dhyāḥ*, *padīṣṭa* "אאוריסט … 3 יחיד" | "פרקטיב אאוריסט …" | the mood, as the notes and the corpus's other precatives |
+| 3.49.4b, 3.53.7b, 7d; 3.51.1d, 3.52.8c (gloss) | *vásubhiḥ* "טוּב"; *diváḥ* ("של השמים"); *tirante* "לעבור"; *divé-dive* "שמים" | "…; ברבים: הוַסוּ (אלים)"; ("השמים"); "…; עם prá: להאריך"; "שמים; יום" | the gloss / rendering fits the Hebrew of the line |
+| 3.45 intro | "– זובחים אחרים, שהיו רוצים לעכב אותו אצלם"; "דימוי של קציר" | cut; "דימוי של ניעור פרי" | the line says only "(אנשים) כלשהם"; beating fruit off a tree is no harvest of grain |
+| 3.46 intro | "הסוֹמָה הוא עובר" | "את הסוֹמָה … כמו אם את העובר – נושאות" | a simile, not an identity |
+| 3.48 intro | "הסוֹמָה הוא חלב האם של האל" | cut | the lines say "חלב־הבכורה של הגבעול", "(כאל) עטין" |
+| 3.49 intro / context | "המשורר אומר לעצמו"; "דוהר … "כסוס דוהר""; "נוסע "כמו מרכבה""; "עובר עליו" | "המזמור פותח"; ""במאבקים חש כסוס דוהר""; the line's own words; "עובר (עליו)" | *śáṃsa* has no stated addressee; quotations as the lines stand |
+| 3.50 intro / context | "שָׂמוּ את הסוֹמָה המעורב בחלב, ואת אִינְדְּרָה "לבכורה"" | "המהללים את אִינְדְּרָה "שָׂמוּ" את הסוֹמָה – "המבקש־להתערב (?) בפרות" – "נוח־לחצייה", "לבכורה, להזנה"" | *índram* is the object of *gr̥ṇānā́ḥ* (Geldner); *mimikṣú* is uncertain |
+| 3.53 intro | "כדי שהמלך יגבר "קדימה, אחורה, מעלה""; "הן אינן חולבות לזבח" | ""המלך את המחסום יהרוג ויהרוג – קדימה, אחורה, מעלה""; ""לא את תערובת־החלב חולבות"" | no purpose clause and no "prevail" in 11c; "for the sacrifice" is not in 14b |
+
+**Rulings left for the coordinator:**
+- 3rd-person imperatives with or without `נא`: part 6 has both (3.51.12a *aśnotu* `ישיג נא`, 3.51.11c *mamattu* `יבסם`,
+  3.53.17c `ינצור`); the corpus too (about 50 of 300 with `נא`). Kept; a rule (`נא` only for optative / precative) would
+  touch every book.
+- 3.53.9b √*stambh* `תמך` ("he propped the river"; Geldner "staute", Renou "a étayé (en le freinant)") kept for one
+  Hebrew per lemma; `עצר` would follow the sense here.
+- 3.53 heading and notes of 17–20 call the stanzas `לחש` ("charm"); not a curse word and not in a line – kept.
+- 3.52.5d `אל (אותך) בשירים מתפלל` (*úpa … ī́ṭṭe*): `אל` without its pronoun is awkward Hebrew; `אלי(ך)` or `(אליך)` would
+  be cleaner – left to the harmonization's bracket rules.
+- The open decisions of translator 6 (3.44.2a, 3.45.2c, 3.47.5b, 3.50.3a, 3.51.12a, 3.53.5d, 16c, 22ab) stand: each
+  reading was checked against `tr` and the dictionaries and is defensible.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)
