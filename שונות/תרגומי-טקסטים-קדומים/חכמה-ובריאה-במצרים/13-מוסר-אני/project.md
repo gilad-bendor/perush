@@ -140,6 +140,105 @@ the TLA's emendations. No other translation quoted.
 - Print every verse before quoting it – again: 11 quotations from memory failed the first check (Ex 20:12 is
   כ:יא in this Tanakh's numbering).
 
+## AN 18.1–23.17 (Round 9 run 4, translator 3, part 2, 2026-12-18)
+
+### Scope
+AN 18.1–23.17: 109 entries, all complete (the placeholder is removed). The text: death's messenger; the maxims of the
+opening repeated in B's wording (18.4–21.10 ≈ AD Dx+1.1–7.6); the crowd and the court; the akh; the wife in her
+house; the angry superior and the district commander; then the epilogue – Khonshotep's reply ("everyone follows his
+nature"), Any's answer (the bull, the lion, the horse, the dog, the monkey, the goose, the Nubian; the crooked stick),
+the son's second objection ("man is the god's second"; wisdom is the god's gift), the father's last word (the infant
+who "finds his mouth" and asks for bread). **No colophon**: pBoulaq 4 ends with 23.17, so the §14.5.1 colophon string
+is not used. `translation--intro-AN.rtl.md` now describes the whole text.
+
+### Sources consulted
+AED-TEI (`data AN 18.1 23.17`), the witnesses (pDeM 1, pGuimet, pSaqqara, pChester Beatty V, oDeM, oGardiner 357),
+the TLA's German (`tr`) after drafting.
+
+### Decisions
+- **The repeated passages** (18.4 = 15.1; 18.9–21.10 ≈ AD Dx+1.1–7.6): AD's Hebrew copied wherever the Egyptian agrees,
+  each entry marked `[מקבילה: …]`, every difference of B named (e.g. 18.11 ꜣḫ.t `אחוזותיך` for D's ḫ.t; 20.9 B's jqꜣt
+  "loss" against D's jqr "excellent"; 21.4 B `לנצח` against D `בכל יום`; 21.10 B *wšb n nb-ꜥnḫ* "answers to the Lord
+  of Life" against D *šbn m ꜥnḫ 2.nw* "mixed with a second life" – one a corruption of the other).
+- **AD aligned to B** after the TLA's reading: AD Dx+2.0/2.2 `"[אכן], | מה (זה)?" – בעל־ריבך חזק הוא` (jḫ closes the cry,
+  as AN 18.17 "מה אעשה?"); AD Dx+4.1 rwj `הסתלקות` (AN 18.7, 20.1, 21.19, 22.7).
+- **New words:** wšb (verb) `ענה` – the dialogue formula *jw wšb zẖꜣ.w X n jt=f / zꜣ=f* = `ואז ענה הסופר X לאביו / לבנו`
+  (22.13, 22.17, 23.7, 23.11; `השיב` stays ꜥn's); ꜣḫ "the spirit of the dead" `אָח` (22.1–22.2, 23.11; formula
+  exemption noted); ḥꜥwy `שֵׁבֶט` (20.10, the beating stick, [equivalent] Prov 10:13), šꜣbd `מטה`, tjwr `מטה` (a split
+  to settle); mnḥ `נער`; jnw "nature" `טבע`; ꜥrq "cleverness" `תבונה`; ḫꜣnj "foolish" `טיפש`; ḥtꜣ `קרע`; ꜥšꜣ.t
+  `המון`, mšꜥ `קהל`, ꜥḥꜥw `קהל` (two lemmas, one Hebrew: for review); bw-rḫ=j `מי־שאינני־מכיר`; Ḫꜣrw `החָארוּ`;
+  kꜣjry.t `הקָּאִירִית` (`קוֹף` is gf's); twt (statues) `דמויות` (licensed); snq `היניקה`; šw.w "dry land" `ארץ צחיחה`
+  (`יבשה` is šwi̯'s).
+- **Sense splits recorded:** fꜣi̯ `הרים` (arms) / `נשא` (carry); šdi̯ `הוציא` / `גידול` / `קרא`; jṯꜣ `שלל` / `נטל`;
+  mtrtw `נכון` / `ישר`; tjr `חריצות` / `עזות`; hꜣd `פלש` (18.6, as AM) / `הפריז` (17.6); bjꜣy.t `פלא` (D) / `אורקל` (B).
+- **Gate workarounds (not bends):** 18.10 `במצוקה` (`בעוני` trips the Deut 26:14 `באוני` gate), 22.4 `היכן` (`איפה`
+  is the oipe's), 22.10 `כְּרַע` vocalized (the prefix class reads `כרע` as כ+`רע`), `הִתְרוֹעֵעַ` vocalized.
+- Two formula exemptions written in the entries: 19.4 (`m-jri̯` at the line end), 22.1 (ꜣḫ = the akh, not "better").
+
+### Open decisions for the user
+- 22.6 `ראשה. כל השלול – מוכן בבית` and 22.12–22.13 (the district commander's men) are obscure; translated with `?`.
+- tjwr and šꜣbd both `מטה`; ꜥḥꜥw and mšꜥ both `קהל`: pick one each at the finalization.
+
+### Progress log
+- Drafted 18.1–23.17 (rough Hebrew first), then read `tr`, then wrote the entries; `fill`, `verify AN --strict`.
+- Pass (a) fidelity: the TLA's speaker attribution in 23.15–23.16 adopted (son: "the infant wants only the breast";
+  father: "he finds his mouth"); 21.12 `אחרי שהודיעו עליך`; 22.10 *sḫ.t* "blow" kept against the TLA's emendation.
+- Pass (b) consistency: every 18–21 line checked against its AD counterpart (copied Hebrew, differences annotated);
+  one read of AD + AN together: AD 2.0/2.2, 4.1 aligned; nḏnḏ, gmḥ, mḥ jb, ḫnms, mtr, rmṯ, wn.w, sbꜣ.yt consistent.
+- Pass (c) Hebrew: read `translation-AN.rtl.md` 18–23; 19.6 `לא ייעשה הוא לאדון`, quotation marks of the dialogue.
+- `verify AD AN --strict`: 0 problems; `build AD AN`; `check_bible_quotes.py` on all files: 0 problems.
+
+### The text on its own terms (Any as a whole)
+- A teaching for the ordinary official: house, wife, son, festival fees, neighbours, the district commander – the
+  world of a temple scribe in New Kingdom Thebes (AD 2.2–2.7; AN 16.1–16.8, 22.10–22.13).
+- Thrift and the turning year: the river changes course, "the rich man of last year is a vagrant this year"; bread
+  stays, men pass (AD 7.2–7.6; AN 21.4–21.10).
+- The mother's debt and the mother's god: double her bread, carry her as she carried you; her raised arms are heard
+  (AD 6.3–7.1; AN 20.17–21.3).
+- Office is not inherited but learned: "the office has no child"; the scribe's hand makes the official (AD 4.3–4.6;
+  AN 20.4–20.7), and the son wishes he could "be brought to his father's place" (22.14).
+- Speech: the belly is a storehouse wider than a granary, the heart its gatekeeper; the hard answer "stands under the
+  stick", the sweet word is a "remedy" for an angry superior (AD 5.1–5.5; AN 20.8–20.11, 22.7–22.9).
+- Personal piety: silent prayer, revenge left to the god ("give him to the god … you will see what the god does"),
+  the god who judges the true man when his fate comes (AN 17.2–17.3, 20.11–20.12, 21.14–21.16).
+- "The god of this land is the light in the sky, his images are on earth" (AN 20.16): a solar theology on the eve of
+  Amarna.
+- The dead are present: water for the parents, a tomb prepared in time, and the akh who steals cattle and troubles
+  the household unless appeased (AN 17.4, 17.14, 22.1–22.3).
+- The wife as mistress of her house: do not inspect her; "joy – when your hand is with hers" (AN 22.3–22.5).
+- The epilogue's question – can teaching change nature? – answered with the trained animals, the foreigner who learns
+  Egyptian and the crooked stick straightened (AN 22.14–23.17): a defence of education unique among the Instructions.
+
+### Key parallels (Any as a whole)
+- AN 16.13–16.16, the woman "from outside", deep water ↔ Prov 2:16, 5:3, 7:5–27, 23:27 (the strongest literary contact).
+- AN 23.13–23.14, the crooked stick straightened ↔ [divergence] `מְעֻוָּת לֹא יוּכַל לִתְקֹן` (קהלת א:טו); [equivalent] Prov 22:15;
+  the son's "nature" (22.14–22.15) ↔ Prov 22:6 and Jer 13:23.
+- AN 21.14 revenge left to the god ↔ Prov 20:22 (and Amenemope 22.7).
+- AN 20.10, 22.7–22.8, the soft answer and the stick ↔ Prov 15:1, 16:24 (`מַרְפֵּא`), 25:15, 10:13.
+- AN 17.6–17.10, the drunkard ↔ Prov 23:20, 23:29–35.
+- AD 6.3–7.1 / AN 20.17–21.3, the mother ↔ Ex 20:11 (this edition), Prov 23:22, Ex 22:22.
+- AD 7.2 / AN 21.4, bread stays, men pass ↔ Qoh 1:4; AN 18.1–18.3 death's hour ↔ Qoh 9:12.
+- AN 23.6, the Nubian taught Egyptian ↔ Dan 1:4; AN 23.1–23.4 the animals ↔ Isa 1:3, 11:7.
+- AN 17.2 silent prayer ↔ 1 Sam 1:13.
+
+### Lines shared with other texts
+AN 18.4 = AN 15.1; AN 18.9–21.10 ≈ AD Dx+1.1–Dx+7.6 (all marked); AN 21.11 ≈ D x+7,7 (the join line); AN 21.16–21.20,
+22.1–22.4 ≈ pDeM 1 x+8 and pGuimet 1–2 (noted); AN 20.17–20.19 ≈ pSaqqara 13–15.
+
+### Proposals for the shared renderings
+1. The dialogue formula `jw wšb zẖꜣ.w X n jt=f / n zꜣ=f zẖꜣ.w Y` = `ואז ענה הסופר X לאביו / לבנו, הסופר Y:`; wšb (verb)
+   `עָנָה` (ꜥn keeps `הֵשִׁיב`).
+2. ꜣḫ "spirit of the dead" `אָח` (vocalized), with the formula exemption when the ꜣḫ … r gate fires.
+3. ḥꜥwy "beating stick" `שֵׁבֶט`; šꜣbd / tjwr `מַטֶּה` (one of them to move); mꜣw.t `מַקֵּל`.
+4. jnw "nature" `טֶבַע`; ꜥrq `תְּבוּנָה`; ḫꜣnj `טִפֵּשׁ`; mnḥ `נַעַר`.
+5. kꜣjry.t (a monkey) `קָאִירִית` (transliterated: `קוֹף` is gf's); Ḫꜣrw `חָארוּ`.
+6. Gate refinements for the tool: the `באוני` gate should not fire on `בעוני`; the ḫnms trap's prefix class reads
+   `כרע` ("kneel") as כ+`רע` (both handled here by other words / vocalization).
+
+### Lessons for the guidelines
+- Where one text survives in two keys (AD / AN), draft the earlier key with the later one's parallels in view: the TLA
+  reads some cruces only in the fuller witness (AD 2.0/2.2 corrected from AN 18.17).
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
@@ -196,3 +295,40 @@ Generated by `../build_parallels_index.py` from the **הקבלה** bullets of th
 | 17.14 | smnḫ s,t.ṱ =k n,tj m tꜣ jn(,t) ⟨dwꜣ,t⟩ ḥꜣp(.t) ẖꜣ,t.ṱ =k | שפר את מקומך אשר בגיא־המתים, הַדּוּאַת המסתירה את גופתך; | `לְאַבְרָהָם לַאֲחֻזַּת קָבֶר` (בראשית כג:כ) | equivalent | הכנת הקבר בחיים |
 | 17.14 | smnḫ s,t.ṱ =k n,tj m tꜣ jn(,t) ⟨dwꜣ,t⟩ ḥꜣp(.t) ẖꜣ,t.ṱ =k | שפר את מקומך אשר בגיא־המתים, הַדּוּאַת המסתירה את גופתך; | `לְאַבְרָהָם לַאֲחֻזַּת קָבֶר` (בראשית כג:כ) | divergence | בתנ"ך הקבר הוא אחוזה משפחתית ותו לא, ואילו כאן הוא "מקום" שיש לשפר ולצייד לחיי המת. |
 | 17.16 | jꜣ{t}w⟨.pl⟩ ꜥꜣ⟨.pl⟩ ḥtp =k m-ẖnw šnꜥ =sn bw ḫpr | הזקנים הגדולים – תנוח בתוך חדרי־קבורתם. לא נהיה | `וַיִּשְׁכַּב דָּוִד עִם-אֲבֹתָיו וַיִּקָּבֵר בְּעִיר דָּוִד` (מלכים א ב:י) | equivalent | המנוחה עם האבות, ליד קבריהם; מוטיב משותף. |
+| 18.1 | jpw,t(j) j ṯꜣy =k gmi̯{.ṱ} =f ⟨tw⟩ grg.ṱ j~yꜣ bw srf =⟨f⟩ n =k ⟨r⟩-ḏd m =k jyi̯ | השליח, ליטול אותך – ימצא אותך מוכן. אכן, אין הוא נרגע בשבילך, לאמור: "הנה הבא | `כִּי גַּם לֹא יֵדַע הָאָדָם אֶת עִתּוֹ` (קהלת ט:יב) | equivalent | המוות בא בלי הודעה; מוטיב משותף. |
+| 18.7 | rwj r r(m)ṯ rq.ꜣy{,t} m-jri̯ jri̯ =f n =k ⟨m⟩ jr,j ḫnms wꜥ mtrtw mꜣꜥj | הסתלקות מאדם עוין; אל תעשה אותו לך חבר. הִתְרוֹעֵעַ עם אחד נכון, אמיתי, | `אַל-תִּתְרַע אֶת-בַּעַל אָף` (משלי כב:כד) | equivalent | אל תתרועע עם איש כעס; מוטיב משותף (ובמוסר אמנמופה, AM 11.13). |
+| 18.12 | ḏḏ.tj pꜣ šrj jni̯.tw =f m pꜣ ꜥꜣ mj ḏbꜣ jni̯ [bs]w? ꜥnḫ sbꜣ.y | נותנים את המעט – מובא הוא כגדול, כמתנה המביאה [תוצאה]?; יחיה המלומד | `מַתָּן אָדָם יַרְחִיב לוֹ וְלִפְנֵי גְדֹלִים יַנְחֶנּוּ` (משלי יח:טז) | equivalent | המתנה הקטנה המביאה תועלת גדולה; מוטיב משותף. |
+| 18.14 | pri̯ dbḥ⟨.ṱ⟩ bw ḫpr z jw =f ꜥšꜣ nni̯ ḥsi̯[.tw] =k m z (n)? sḫr.w =f | תצא מבקש. אין איש מגיע (לכלום) כשהוא מרבה ברפיון; ישבחו אותך כאיש של עצתו. | `עַד-מָתַי עָצֵל תִּשְׁכָּב` (משלי ו:ט) | equivalent | העצל שאינו מגיע לכלום; מוטיב משותף. |
+| 20.3 | rnmm =sn jw jb.pl =sn tw≡k nfr.ṱ nw n =k qn,w tw≡k wꜥ.wj.ṱ ={k} […] tw≡k ⟨m⟩ wꜥ.wj{.ṱ} =k gmi̯ =k mhꜣ,tjw.ṱ =k | בוכים הם כפי לבותיהם. טוב לך? – מביטים אליך הרבים; לבדך אתה? […] אתה בבדידותך – תמצא את משפחתך. | `טוֹב שָׁכֵן קָרוֹב מֵאָח רָחוֹק` (משלי כז:י) | equivalent | מי נמצא לצדך בעת צרה; מוטיב משותף (כאן להפך: בבדידות – המשפחה). |
+| 20.6 | n (j)m(,j)-r(ʾ)-ḫtm(,t) wr.w.pl (ḥr) jp zẖꜣ,w ⟨m⟩? ḏr,t.ṱ =f jꜣ,tw nn-wn ⟨m⟩-dj =st šrj pꜣy =sn nmḥ | לממונה־על־החותם. הגדולים מחשיבים את הסופר (בעבור) ידו. המשרה – אין לה ולד; הדל שלהם – | `וַיֹּאמֶר מָה הָעֵרָבוֹן אֲשֶׁר אֶתֶּן-לָךְ וַתֹּאמֶר חֹתָמְךָ` (בראשית לח:יח) | cognate | `חוֹתָם` – מלת השאלה המצרית *ḫtm* (§4.2):  – החותם כסמל סמכות. |
+| 20.9 | r(m)ṯ ḥr ns{,t} =f zꜣw tw jri̯.y =k jqꜣt jr ẖ,t r(m)ṯ wsḫ ⟨st⟩ r šnw.tj.pl jw =st mḥ.ṱ ⟨m⟩ wšb,t nb.t | אדם בגלל לשונו. הישמר, פן תעשה הפסד. הנה בטן האדם – רחבה היא משני אסמים, ומלאה בכל תשובה. | `מַיִם עֲמֻקִּים עֵצָה בְלֶב-אִישׁ` (משלי כ:ה) | equivalent | הבטן / הלב כמחסן עמוק של דברים; מוטיב משותף (ראו AD Dx+5.2). |
+| 20.10 | j:jri̯.j =k stp tꜣ nfr j ḏd =sw? jw tꜣ b{w}j⟨n⟩ ḏdḥ.ṱ m ẖ,t.ṱ =k wšb,t nḫt.ṱ ꜥḥꜥ.ṱ ⟨ẖr⟩ ḥꜥwjy | תבחר את הטובה לאמרה, והרעה כלואה בבטנך. תשובה חזקה – עומדת תחת שבט. | `מַעֲנֶה-רַּךְ יָשִׁיב חֵמָה; וּדְבַר-עֶצֶב יַעֲלֶה-אָף` (משלי טו:א) | equivalent | התשובה הרכה מול הקשה |
+| 20.10 | j:jri̯.j =k stp tꜣ nfr j ḏd =sw? jw tꜣ b{w}j⟨n⟩ ḏdḥ.ṱ m ẖ,t.ṱ =k wšb,t nḫt.ṱ ꜥḥꜥ.ṱ ⟨ẖr⟩ ḥꜥwjy | תבחר את הטובה לאמרה, והרעה כלואה בבטנך. תשובה חזקה – עומדת תחת שבט. | `וְשֵׁבֶט לְגֵו חֲסַר-לֵב` (משלי י:יג) | equivalent | השבט לגב מי שמדבר בלי לב. *ḥꜥwy* – `שֵׁבֶט`, המלה הטבעית למקל ההכאה; תיוג |
+| 20.10 | j:jri̯.j =k stp tꜣ nfr j ḏd =sw? jw tꜣ b{w}j⟨n⟩ ḏdḥ.ṱ m ẖ,t.ṱ =k wšb,t nḫt.ṱ ꜥḥꜥ.ṱ ⟨ẖr⟩ ḥꜥwjy | תבחר את הטובה לאמרה, והרעה כלואה בבטנך. תשובה חזקה – עומדת תחת שבט. | `וְשֵׁבֶט לְגֵו חֲסַר-לֵב` (משלי י:יג) | equivalent |  |
+| 20.12 | pꜣ nṯr (ḥr) wpi̯ pꜣ mꜣꜥ,ṱ jw pꜣy =f šꜣy,t jwi̯ ⟨r⟩ jṯꜣy =f wdn ⟨n⟩ nṯr =kwj zꜣw tw r | האל – שופט הוא את האמיתי, כשגורלו בא ליטול אותו. הקרב לאלך, הישמר מ | `אֶת-הַצַּדִּיק וְאֶת-הָרָשָׁע יִשְׁפֹּט הָאֱלֹהִים` (קהלת ג:יז) | equivalent | האל שופט ברגע הקץ; מוטיב משותף. |
+| 20.16 | pꜣ n,tj (ḥr) sꜥꜣi̯{srj} =⟨f⟩ jr nṯr tꜣ pn pꜣ šw ⟨m⟩ ḥr(,t) jw nꜣy =f tjtwy ḥr-tp tꜣ ḏḏ.tj sntrj | את המגדל אותו. הנה אל הארץ הזאת – האור שבשמים, ודמויותיו על הארץ; נותנים קטורת | `וַיִּבְרָא אֱלֹהִים אֶת-הָאָדָם בְּצַלְמוֹ` (בראשית א:כז) | divergence | במקרא האדם הוא "צלם" האל; כאן הפסלים במקדשים הם "דמויותיו" על הארץ, והקטורת היא מזונם. *twt* = `דְּמוּת` (§4.4, מורשה). |
+| 20.17 | m kꜣy =st m-mn(,t) ⟨r⟩ sꜣrd nb{t}-ḫꜥ j:q(ꜣ)b pꜣ ꜥq j:ḏi̯ ={j} n =k mw,t =k fꜣj sw mj fꜣj =sw | כמזונן בכל יום, לחזק את אדון־ההופעות. כפול את הלחם אשר נתנה לך אמך; שא אותה כפי שנשאה אותך. | `כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ לְמַעַן יַאֲרִכוּן יָמֶיךָ` (שמות כ:יא) | equivalent | ראו AD Dx+6.3. |
+| 20.19 | sw m-rʾ-ꜥ mndjdj =st m rʾ =k m 3 rnp,t jw =⟨st⟩ r(w)d.ṱ f{ꜣn}⟨t⟩ ḥs =k bw f{ꜣn}⟨t⟩ jb =⟨st⟩ (r)-ḏd jri̯.y =j | את עצמה שוב: שדיה בפיך שלוש שנים, כשהיא מתמידה; נגעלה צואתך – לא נגעל לבה, לאמור: "אעשה | `וַתֵּינֶק אֶת-בְּנָהּ עַד-גָמְלָהּ אֹתוֹ` (שמואל א א:כג) | equivalent | ראו AD Dx+6.5. |
+| 21.3 | mtw =st tm fꜣj ꜥ.wj.du =st n pꜣ nṯr mtw =f sḏm sbḥ =st jmi̯ =k w(n)m ꜥq,w | ושלא תרים את זרועותיה אל האל, וישמע את צעקתה. אל תאכל לחם | `כִּי אִם צָעֹק יִצְעַק אֵלַי שָׁמֹעַ אֶשְׁמַע צַעֲקָתוֹ` (שמות כב:כב) | equivalent | ראו AD Dx+7.1; כאן "צעקתה" כמו במקרא. |
+| 21.4 | jw kꜣy ꜥḥꜥ mtw =k tm jꜣwi̯ n =f ḏr,t.ṱ =k ⟨j⟩r pꜣ ꜥq,w sw d(j) r-(n)ḥḥ jw r(m)ṯ | כשאחר עומד, ולא תושיט לו את ידך. הנה הלחם – כאן הוא לנצח, ובני האדם – | `דּוֹר הֹלֵךְ וְדוֹר בָּא וְהָאָרֶץ לְעוֹלָם עֹמָדֶת` (קהלת א:ד) | equivalent | ראו AD Dx+7.2. |
+| 21.7 | r mḥ ẖ,t =k jw bw rḫ ⟨pḥ.wj⟩ =k (m)-my,tj? my,tj? jyꜣj pꜣy =k wn ḏi̯ ={j} n =k kꜣy nfr | למלא את בטנך, כשאינך יודע את קצך; כמו כן – כבא הם נכסיך; ייתן לך אחר טוב. | `כִּי גַּם לֹא יֵדַע הָאָדָם אֶת עִתּוֹ` (קהלת ט:יב) | equivalent | ראו AD Dx+7.4. |
+| 21.9 | ꜥꜣ.wy ḫpr m šw,w wḏb,y ḫpr m dwꜣ,wwt bw ḫpr r(m)ṯ ⟨m⟩ wꜥ | הגדולים נהיו לארץ צחיחה, הגדות נהיו למעמקים. אין בני האדם נהיים ל(עניין) אחד: | `יָשֵׂם מִדְבָּר לַאֲגַם-מַיִם` (תהלים קז:לה) | equivalent | הפיכת המים ליבשה ולהפך; במקרא – מעשה האל, כאן – מהלך הנהר. מוטיב משותף. |
+| 21.12 | r(m)ṯ m pr ={k} =⟨f⟩ ꜥq =k jw =k smy.ṱ wnn =f (ḥr) ḏd n =k jꜣtw.ṱ m rʾ =f jw =k pw~ṯꜣ.ṱ | אצל אדם בביתו; תיכנס אחרי שהודיעו עליך. יאמר לך: "מהולל!" בפיו, כשאתה נלעג | `בְּפִיו שָׁלוֹם אֶת-רֵעֵהוּ יְדַבֵּר וּבְקִרְבּוֹ יָשִׂים אָרְבּוֹ` (ירמיהו ט:ז) | equivalent | שלום בפה ולעג בלב; מוטיב משותף. |
+| 21.14 | ⟨m-jri̯⟩ sḫsḫ ⟨r⟩ pḥww pꜣ ⟨pḥ⟩ tw jmm sw n pꜣ nṯr wḥꜣm =k sw m-mn,t n pꜣ nṯr | אל תחיש לתקוף את התוקף אותך: תן אותו לאל; חזור עליו בכל יום לאל, | `אַל-תֹּאמַר אֲשַׁלְּמָה-רָע; קַוֵּה לַיהוָה וְיֹשַׁע לָךְ` (משלי כ:כב); `לִי נָקָם וְשִׁלֵּם` (דברים לב:לה) | equivalent | אל תנקום, השאר זאת לאל; אותה עצה בדיוק, מוטיב משותף (ובמוסר אמנמופה, AM 22.7: `שב לך בזרועות האל`). גם . |
+| 22.3 | (ḥr) ḏi̯.t ẖny m pr ={f} jw ḥꜣ,ty⟨.pl⟩ (ḥr)? tjmḥ st (ḥr) nḥi̯.ṱ =f r-ḏr,ww m-rʾ-ꜥ jmi̯ =k r(w)d z(,t)-ḥm,t m pr =st jw =k rḫ.ṱ mnḫ(,t) =sw | מהומה בבית, הלבבות מתפלגים, ומבקשים אותו כולם גם כן. אל תפקח על אשה בביתה, כשאתה יודע את מעלתה. | `בָּטַח בָּהּ לֵב בַּעְלָהּ; וְשָׁלָל לֹא יֶחְסָר` (משלי לא:יא) | equivalent | האשה המוכשרת שבעלה סומך עליה; מוטיב משותף. |
+| 22.6 | ḥꜣwt,tj m-rʾ-ꜥ jṯꜣy nb{.t} grg m pr smn ḥꜣ,ty ꜣs jmi̯ =⸢k⸣ šm m-sꜣ z(,t)-ḥm,t m-ḏi̯.ꜣyt ṯꜣy =st […] ṯꜣy =st ⟨n⟩ | ראשה. כל השלול – מוכן בבית. קבע את הלבב הממהר. אל תלך אחרי אשה; אל תניח שתיטול […] תיטול | `הוֹלֵךְ אַחֲרֶיהָ פִּתְאֹם: כְּשׁוֹר אֶל-טֶבַח יָבֹא` (משלי ז:כב) | equivalent | ההולך אחרי האשה; מוטיב משותף (ראו 16.13–16.17). |
+| 22.7 | ḥꜣ,tj =k jmi̯ =k wšb n ḥr(,j) qnd jmm jri̯.y =tw n =f m rwj j:ḏd pꜣ nḏm jw =f (ḥr) ḏd pꜣ dḥꜣj pẖr(,t) sḥtp | את לבבך. אל תענה לממונה כועס; תן שיפעלו למענו בהסתלקות. אמור את הנעים כשהוא אומר את ה… – תרופה המרצה | `צוּף-דְּבַשׁ אִמְרֵי-נֹעַם; מָתוֹק לַנֶּפֶשׁ וּמַרְפֵּא לָעָצֶם` (משלי טז:כד) | equivalent | הדבר הנעים כתרופה ("מַרְפֵּא") |
+| 22.7 | ḥꜣ,tj =k jmi̯ =k wšb n ḥr(,j) qnd jmm jri̯.y =tw n =f m rwj j:ḏd pꜣ nḏm jw =f (ḥr) ḏd pꜣ dḥꜣj pẖr(,t) sḥtp | את לבבך. אל תענה לממונה כועס; תן שיפעלו למענו בהסתלקות. אמור את הנעים כשהוא אומר את ה… – תרופה המרצה | `מַעֲנֶה-רַּךְ יָשִׁיב חֵמָה` (משלי טו:א) | equivalent | התשובה הרכה לכועס |
+| 22.7 | ḥꜣ,tj =k jmi̯ =k wšb n ḥr(,j) qnd jmm jri̯.y =tw n =f m rwj j:ḏd pꜣ nḏm jw =f (ḥr) ḏd pꜣ dḥꜣj pẖr(,t) sḥtp | את לבבך. אל תענה לממונה כועס; תן שיפעלו למענו בהסתלקות. אמור את הנעים כשהוא אומר את ה… – תרופה המרצה | `בְּאֹרֶךְ אַפַּיִם יְפֻתֶּה קָצִין` (משלי כה:טו) | equivalent | השר הכועס מתפתה בסבלנות. |
+| 22.15 | z-nb{.t} r jnw =f mntwk z pw m-rʾ-pw qꜣj nꜣy =f ꜣb,w jw mdw,t =f nb.t stp zꜣ (ḥr) jp bjn m-ḥꜥ,t =f j:ḏd =f ḫnw | כל אדם לפי טבעו. אתה – "איש הוא!", או "רמות משאלותיו!", וכל דבריו מובחרים; הבן מחשב רע מעצמו, אומר הוא פתגם | `חֲנֹךְ לַנַּעַר עַל-פִּי דַרְכּוֹ גַּם כִּי-יַזְקִין לֹא-יָסוּר מִמֶּנָּה` (משלי כב:ו) | equivalent | החינוך לפי טבע הנער |
+| 22.15 | z-nb{.t} r jnw =f mntwk z pw m-rʾ-pw qꜣj nꜣy =f ꜣb,w jw mdw,t =f nb.t stp zꜣ (ḥr) jp bjn m-ḥꜥ,t =f j:ḏd =f ḫnw | כל אדם לפי טבעו. אתה – "איש הוא!", או "רמות משאלותיו!", וכל דבריו מובחרים; הבן מחשב רע מעצמו, אומר הוא פתגם | `הֲיַהֲפֹךְ כּוּשִׁי עוֹרוֹ וְנָמֵר חֲבַרְבֻּרֹתָיו` (ירמיהו יג:כג) | divergence | כאן הבן טוען שהטבע אינו ניתן לשינוי, ומשלי – שהחינוך קובע לכל החיים. ראו גם  – הטבע שאינו משתנה. |
+| 22.18 | ⟨n⟩ zꜣ =f zẖꜣ,w Ḫnsw-ḥtp m-jri̯ mḥ jb =k ⟨m⟩ nꜣy spi.y whꜣy zꜣw tw jri̯.y =k n =k nꜣy =k sbḥy st gꜣ~wꜣ~šw | לבנו, הסופר חוֹנְסוּ־חֹתֶפּ: "אל תבטח במעשים הכושלים האלה. הישמר מלעשות לך את צעקותיך – עקומות הן | `מְעֻוָּת לֹא יוּכַל לִתְקֹן` (קהלת א:טו) | divergence | קהלת: העקום לא ייתקן; אני: הטענות "העקומות" של הבן ייושרו, כמו העץ העקום (23.13–23.14). |
+| 23.1 | ꜥḥꜣ.w smꜣm ⟨m⟩ tꜣ mḏ,t ḫm =f ḫꜣꜥ bꜣy dḫ{.t} =f bjꜣ,t.ṱ =f smn =f sbꜣ,yt.ṱ =f | הלוחם, ההורג בדיר – אינו יודע לעזוב את הזירה; משיל הוא את התנהגותו, מקבע את מוסרו, | `יָדַע שׁוֹר קֹנֵהוּ וַחֲמוֹר אֵבוּס בְּעָלָיו` (ישעיהו א:ג) | equivalent | השור והחמור "יודעים" את בעליהם; גם בישעיהו החיות לומדות טוב מן האדם. מוטיב משותף. |
+| 23.2 | sw m jꜣrw n ⟨wšꜣ⟩ pꜣ mꜣj ḥs(ꜣ) ḫꜣꜥ =f m {r}⟨n⟩šny =f snj =f ꜥꜣ | והוא במראה בהמת־פיטום. האריה הפרא – עוזב את סערתו, נדמה הוא לחמור | `וְאַרְיֵה כַּבָּקָר יֹאכַל-תֶּבֶן` (ישעיהו יא:ז) | equivalent | האריה שנעשה כבהמת בית; בישעיהו – חזון אחרית הימים, כאן – אילוף. |
+| 23.2 | sw m jꜣrw n ⟨wšꜣ⟩ pꜣ mꜣj ḥs(ꜣ) ḫꜣꜥ =f m {r}⟨n⟩šny =f snj =f ꜥꜣ | והוא במראה בהמת־פיטום. האריה הפרא – עוזב את סערתו, נדמה הוא לחמור | `וְאַרְיֵה כַּבָּקָר יֹאכַל-תֶּבֶן` (ישעיהו יא:ז) | divergence |  |
+| 23.6 | mdw,t r(m)ṯ n Km,t Ḫꜣrw ḫꜣs,ty nb.t my,tj j:ḏd ={j} jri̯.y =j m jꜣ,tw nb.t sḏm =k | את דברי בני האדם של כֵּמֶת, את החָארוּ, כל בן־ארצות־החוץ כמו כן. אמור: "אעשה כל משרה", ותשמע, | `וּלְלַמְּדָם סֵפֶר וּלְשׁוֹן כַּשְׂדִּים` (דניאל א:ד) | equivalent | הנערים הזרים לומדים את לשון הממלכה וכתבה; מוטיב משותף של חינוך הזר בחצר. |
+| 23.9 | n nṯr pꜣy =sn n,t-ꜥ sḏm z ẖri wšb,t.ṱ =f ⟨jn⟩ rḫ wꜥ sn,nw =f ḫpr ꜥšꜣ,t m wnḏw.w nb{.t} ⟨jn⟩ rḫ wꜥ | של האל: מנהגם – לשמוע איש בתשובתו. היודע אחד את עמיתו? נהיה ההמון לכל הקבוצות; היודע אחד | `וַתְּחַסְּרֵהוּ מְּעַט מֵאֱלֹהִים` (תהלים ח:ו) | equivalent | האדם "שני לאל" (23.8–23.9); מוטיב משותף של מעמד האדם. |
+| 23.13 | pꜣ ḫt gꜣ~wꜣ~šw ḫꜣꜥ m sḫ,t jw ḥ(w)i̯ =f ⟨n⟩ šw ḫꜣb(,t) jni̯ n =f sw pꜣ ḥmꜣm jri̯.y =f | העץ העקום, העזוב בשדה, כשמשליכים אותו לשמש ולצל – מביא אותו האומן, ו | `מְעֻוָּת לֹא יוּכַל לִתְקֹן` (קהלת א:טו) | divergence | העקום אינו ניתן לתיקון; אני – האומן מיישר את העץ העקום. המשל המצרי עונה הפוך לקהלת. |
+| 23.13 | pꜣ ḫt gꜣ~wꜣ~šw ḫꜣꜥ m sḫ,t jw ḥ(w)i̯ =f ⟨n⟩ šw ḫꜣb(,t) jni̯ n =f sw pꜣ ḥmꜣm jri̯.y =f | העץ העקום, העזוב בשדה, כשמשליכים אותו לשמש ולצל – מביא אותו האומן, ו | `אִוֶּלֶת קְשׁוּרָה בְלֶב-נָעַר; שֵׁבֶט מוּסָר יַרְחִיקֶנָּה מִמֶּנּוּ` (משלי כב:טו) | equivalent | החינוך גובר על טבע הנער; מוטיב משותף. |
+| 23.16 | pꜣ nḫn n,tj m qnj m mw,t =f jw ḥꜣ,tj =f pw snq =f ptrj ḫr =f gmi̯ =f rʾ =f | התינוק אשר בחיק אמו – משאלת לבבו היא היניקה". "ראה", אומר הוא, "מוצא הוא את פיו | `כְּגָמֻל עֲלֵי אִמּוֹ` (תהלים קלא:ב) | equivalent | התינוק על אמו |
+| 23.16 | pꜣ nḫn n,tj m qnj m mw,t =f jw ḥꜣ,tj =f pw snq =f ptrj ḫr =f gmi̯ =f rʾ =f | התינוק אשר בחיק אמו – משאלת לבבו היא היניקה". "ראה", אומר הוא, "מוצא הוא את פיו | `גְּמוּלֵי מֵחָלָב עַתִּיקֵי מִשָּׁדָיִם` (ישעיהו כח:ט) | equivalent | הגמול מן החלב כמי שמוכן ללמוד. מוטיב משותף. |

@@ -500,4 +500,782 @@
 - **תרגומים:** ה־TLA: "Kein Vorwurf entsteht, wenn man dies anstrebt (wörtl.: für das Es-Tun). Gut geht es dem, der derart gerüstet/vorbereitet ist. Wird dein (Todes)bote kommen, um dich mitzunehmen, (dann) wird er 〈dich〉 gerüstet/bereit finden" – כמו כאן.
 - **הערות:** "יבוא אשר לך" – השליח (של המוות), שבא לקחת את האדם (18.1). המשפט נשבר בכתב היד אחרי תווית הקניין, ואנו שומרים את השבירה.
 
-<!-- טרם תורגם: 18.1–23.17 -->
+## השליח והמוות (18.1–18.3)
+
+### 18.1
+`jpw,t(j) j ṯꜣy =k gmi̯{.ṱ} =f ⟨tw⟩ grg.ṱ j~yꜣ bw srf =⟨f⟩ n =k ⟨r⟩-ḏd m =k jyi̯`
+> השליח, ליטול אותך – ימצא אותך מוכן. אכן, אין הוא נרגע בשבילך, לאמור: "הנה הבא
+- **פירוק:** `jpw,t(j)` – *wpw.tj* "שליח" ("השליח"); `j ṯꜣy=k` – *r* + *ṯꜣi̯* "ליטול" ("ליטול אותך"); `gmi̯{.ṱ}=f ⟨tw⟩` – *gmi̯*, *sḏm=f* ("ימצא אותך"); `grg.ṱ` – *grg* "להיות מוכן", סטטיב (17.17) ("מוכן"); `j~yꜣ` – "אכן!" ("אכן"); `bw srf=⟨f⟩` – *bw sḏm=f* + *srf* "להירגע" (17.12) ("אין הוא נרגע"); `n=k` – ("בשבילך"); `⟨r⟩-ḏd` – "לאמור" (§3a) ("לאמור"); `m=k` – "הנה" ("הנה"); `jyi̯` – *jwi̯*, בינוני ("הבא").
+- **תרגומים:** ה־TLA: "Wahrlich, 〈er〉 macht es sich deinetwegen nicht bequem (d.h. er wartet nicht …) mit der Begründung …: ‚Siehe, der, der gekommen ist, … er hat sich (schon) vor dir fertig gemacht.‘" – כמו כאן.
+- **הקבלה:** [equivalent] `כִּי גַּם לֹא יֵדַע הָאָדָם אֶת עִתּוֹ` (קהלת ט:יב) – המוות בא בלי הודעה; מוטיב משותף.
+- **הערות:** **"השליח"** – שליח המוות, הממשיך את 17.17 ("יבוא אשר לך"); המוות כשליח של האל, שאינו ממתין.
+
+### 18.2
+`ḥr.y =f sw r-ḥꜣ,t.ṱ =k m-jri̯ ḏd tw≡j m rn(n) j ṯꜣy =k ⟨wj⟩? jw b(w) rḫ =k pꜣy =k m(w)t jwi̯`
+> מתכונן לפניך!". אל תאמר: "בחור אֲנִי – (מכדי) שתיטול אותי", כשאינך יודע את מותך. בא
+- **פירוק:** `ḥr.y=f sw` – *ḥri̯* "להתכונן" (15.12) ("מתכונן"); `r-ḥꜣ,t.ṱ=k` – ("לפניך"); `m-jri̯ ḏd` – ("אל תאמר"); `tw≡j m rn(n)` – ההווה הראשון + *rnn* "בחור" (16.2) ("בחור אֲנִי"); `j ṯꜣy=k ⟨wj⟩?` – ("שתיטול אותי"); `jw b(w) rḫ=k` – ("כשאינך יודע"); `pꜣy=k m(w)t` – ("את מותך"); `jwi̯` – *jwi̯*, *sḏm=f* ("בא").
+- **תרגומים:** ה־TLA: "Sage nicht: ‚Ich bin ein zu junger Bursche, als daß du 〈mich〉 mitnimmst‘, weil du (den Augenblick) deines Todes nicht kennst" – כמו כאן.
+- **הערות:** "אֲנִי" – כינוי הגוף (לא שם הסופר).
+
+### 18.3
+`pꜣ m(w)t ⟨ḫnp⟩ =f pꜣ nḫn pꜣ n,tj m qnj mw,t =f mj pꜣ n,tj jri̯.y =f j[ꜣ]{t}w(,t)`
+> המוות – חוטף הוא את התינוק אשר בחיק אמו, כמו את אשר עשה את זקנתו.
+- **פירוק:** `pꜣ m(w)t` – ("המוות"); `⟨ḫnp⟩=f` – *ḫnp* "לחטוף" (תיקון המהדיר) ("חוטף הוא"); `pꜣ nḫn` – *nḫn* "תינוק" ("את התינוק"); `pꜣ n,tj m qnj mw,t=f` – *qnj* "חיק" ("אשר בחיק אמו"); `mj pꜣ n,tj jri̯.y=f` – ("כמו את אשר עשה"); `j[ꜣ]{t}w(,t)` – *jꜣw.t* "זקנה" ("את זקנתו").
+- **תרגומים:** ה־TLA: "Wird der Tod kommen, (dann) wird er das Kind, … das (noch) auf dem Schoß seiner Mutter ist, {geleiten} 〈rauben〉, ebenso wie den, der alt geworden ist" – כמו כאן.
+- **הערות:** **"התינוק אשר בחיק אמו"** – אותו צירוף חוזר בסוף המוסר (23.16), שם במשל הגדילה.
+
+## עצות חוזרות: המעשים המצוינים, הקניין והבית (18.4–19.9)
+
+### 18.4
+`ptrj tw≡j (ḥr) ḏd n =k nꜣy sp.y mnḫ n,tj jp m jb =k j:jri̯ sw`
+> ראה, אֲנִי אומר לך את המעשים המצוינים האלה, הנחשבים בלבך: עשה אותם,
+- **פירוק:** `ptrj` – "ראה!" ("ראה"); `tw≡j (ḥr) ḏd` – ("אֲנִי אומר"); `n=k` – ("לך"); `nꜣy sp.y mnḫ` – ("את המעשים המצוינים האלה"); `n,tj jp m jb=k` – ("הנחשבים בלבך"); `j:jri̯ sw` – ("עשה אותם").
+- **תרגומים:** ה־TLA: "Schau, ich sage dir diese vorzüglichen Taten, die sich in deinem Herzen auszahlen … Wende sie an" – כמו כאן.
+- **הערות:** [מקבילה: AN 15.1] – אותה שורה, כאן בלי שחזורים; העברית מועתקת.
+
+### 18.5
+`ḫpr =k m nfr wꜣi̯.ww ḏww nb{.t} jr =k zꜣw tw r sp ⟨n⟩ s{n}ꜥḏꜣ r mdw,t bn sw`
+> ותהיה טוב, ירחק כל רע ממך. הישמר ממקרה של זיוף, מדבר שאיננו (אמת).
+- **פירוק:** `ḫpr=k m nfr` – (15.2) ("ותהיה טוב"); `wꜣi̯.ww ḏww nb{.t} jr=k` – (15.5) ("ירחק כל רע ממך"); `zꜣw tw r sp ⟨n⟩ s{n}ꜥḏꜣ` – (15.9) ("הישמר ממקרה של זיוף"); `r mdw,t` – ("מדבר"); `bn sw` – "שאינו" ("שאיננו").
+- **תרגומים:** ה־TLA: "Hüte dich vor Falschaussage … und vor ungesagten Worten (wörtl.: vor einem Wort, es existiert nicht)!" – ה־TLA "דבר שלא נאמר"; אנו "דבר שאיננו (אמת)", בדומה ל"ראשית" של 15.9.
+
+### 18.6
+`hꜣd tw ꜥḏꜣ.w m-ẖnw ẖ,t z tjtj jw bw srf =⟨f⟩ ⟨r⟩ dwꜣ,ww jri̯`
+> פלוש אל השקר שבבטן: איש חסר־מנוחה, אשר אינו נרגע עד הבוקר – עשה
+- **פירוק:** `hꜣd tw` – *hꜣd* "לפלוש, לתקוף" (AM 7.15: `תפלש`), ציווי ("פלוש"); `ꜥḏꜣ.w` – *ꜥḏꜣ* "שקר" (§4.1) ("אל השקר"); `m-ẖnw ẖ,t` – ("שבבטן"); `z tjtj` – *tjtj* "חסר מנוחה" ("איש חסר־מנוחה"); `jw bw srf=⟨f⟩` – ("אשר אינו נרגע"); `⟨r⟩ dwꜣ,ww` – ("עד הבוקר"); `jri̯` – ציווי ("עשה").
+- **תרגומים:** ה־TLA: "Bezwinge das Unrecht in (deinem) Innern (wörtl.: Bauch)! (O) rastloser … Mann, 〈der〉 nicht 〈bis zum〉 Morgen ruht, halte (dich) fern von einem rebellischen … Menschen!" – כמו כאן; *hꜣd* כאן כמו באמנמופה, "לפלוש", ולא "להפריז" (17.6).
+
+### 18.7
+`rwj r r(m)ṯ rq.ꜣy{,t} m-jri̯ jri̯ =f n =k ⟨m⟩ jr,j ḫnms wꜥ mtrtw mꜣꜥj`
+> הסתלקות מאדם עוין; אל תעשה אותו לך חבר. הִתְרוֹעֵעַ עם אחד נכון, אמיתי,
+- **פירוק:** `rwj` – *rwj* "הסתלקות" ("הסתלקות"); `r r(m)ṯ rq.ꜣy{,t}` – *rqi̯* "להיות עוין", בינוני ("מאדם עוין"); `m-jri̯ jri̯=f n=k ⟨m⟩ jr,j` – *jry* "חבר" (§14.3) ("אל תעשה אותו לך חבר"); `ḫnms` – *ḫnms* "להתרועע" (§14.5.2) ("התרועע"); `wꜥ` – ("עם אחד"); `mtrtw` – "נכון" (17.4) ("נכון"); `mꜣꜥj` – *mꜣꜥ* "אמיתי" (§4.1) ("אמיתי").
+- **תרגומים:** ה־TLA: "Mache ihn dir nicht 〈zum〉 Gefährten. Freunde dich an mit einem, der wahrhaft aufrichtig … ist" – כמו כאן.
+- **הקבלה:** [equivalent] `אַל-תִּתְרַע אֶת-בַּעַל אָף` (משלי כב:כד) – אל תתרועע עם איש כעס; מוטיב משותף (ובמוסר אמנמופה, AM 11.13).
+
+### 18.8
+`jw mꜣꜣ =k jri̯.n =f jw pꜣy =k mtrtw (ḥr) jṯi̯ pꜣy =f mḫꜣ.y pꜣy =sn`
+> כשראית את אשר עשה, וכשנכונותך מתמודדת עם שלו – שקולה תהיה
+- **פירוק:** `jw mꜣꜣ=k` – *mꜣꜣ* "לראות" ("כשראית"); `jri̯.n=f` – צורה זיקתית ("את אשר עשה"); `jw pꜣy=k mtrtw` – *mtrtw* "נכונות" ("וכשנכונותך"); `(ḥr) jṯi̯` – *jṯi̯* "לקחת; להתמודד" ("מתמודדת"); `pꜣy=f` – ("עם שלו"); `mḫꜣ.y` – *mḫꜣ* "להיות שקול" ("שקולה תהיה"); `pꜣy=sn` – תווית קניין לשם העצם של 18.9 ("שלהם", שם).
+- **תרגומים:** ה־TLA: "wenn du gesehen hast, was er gemacht hat, und wenn deine Aufrichtigkeit es mit der seinigen aufnehmen kann …, damit ihre … Verbrüderung sich ausgleicht" – כמו כאן; "שלהם" עבר בעברית לשורה הבאה.
+- **הערות:** *mḫꜣ* "שקול" – מאותו שורש כמו *mḫꜣ.t* "המאזניים" (§4.3): החברות כמאזניים מאוזנים.
+
+### 18.9
+`snsn swḏꜣ ḏr,t⟨.ṱ⟩ =k n pꜣ n,tj m pr =k ḫpr nkt (ḥr) mki̯.ṱ =f m-jri̯ ḫj~n~rʾ ⟨m⟩? ḏr,t.ṱ =k m`
+> ההתחברות שלהם. שמור את ידך לאשר בביתך: נהיה קניין בנצירתו; אל תפזר (אותו) בידך ל
+- **פירוק:** `snsn` – *snsn* "התחברות" (AD Dx+3.7) ("ההתחברות שלהם"); `swḏꜣ` – *swḏꜣ* "לשמור" (AD Dx+1.4) ("שמור"); `ḏr,t⟨.ṱ⟩=k` – ("את ידך"); `n pꜣ n,tj m pr=k` – ("לאשר בביתך"); `ḫpr nkt (ḥr) mki̯.ṱ=f` – (AD Dx+1.1) ("נהיה קניין בנצירתו"); `m-jri̯ ḫj~n~rʾ` – *ḫꜣnr* "לפזר" ("אל תפזר"); `⟨m⟩? ḏr,t.ṱ=k` – ("בידך"); `m` – ("ל").
+- **תרגומים:** ה־TLA: "Bewahre deine Kraft (?) zugunsten dessen, der … in deinem Haus ist! (Denn) Besitz wird entstehen, wenn er/es … gehütet wird. Verschleudere (es) nicht 〈mit〉 deiner Hand an den unbekannten Menschen" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+1.1] – "נהיה קניין בנצירתו; אל תפזר" מועתק מן הפתיחה.
+
+### 18.10
+`r(m)ṯ ḫm jwi̯ ={f} n =k m ⟨ws⟩mw ḏḏ ꜣḫ,tw r s,t mss =sn […] mss =sn jwi̯ =f n =k m-wḥꜣm`
+> אדם שאינו יודע, הבא אליך במצוקה. נותנים אחוזות במקום שהן מניבות […] ריביתן – באה היא אליך שוב.
+- **פירוק:** `r(m)ṯ ḫm` – *ḫm* "לא לדעת", בינוני ("אדם שאינו יודע"); `jwi̯={f} n=k` – ("הבא אליך"); `m ⟨ws⟩mw` – *wsmw* "מצוקה" ("במצוקה"; `בעוני` נמנע – שער דברים כו:יד); `ḏḏ` – *rḏi̯*, סביל ("נותנים"); `ꜣḫ,tw` – *ꜣḫ.t* "אחוזה, רכוש" (16.8) ("אחוזות"); `r s,t mss=sn` – *mss* "להניב ריבית" ("במקום שהן מניבות"); `[…]` – אבד; `mss=sn` – "ריבית" ("ריביתן"); `jwi̯=f n=k m-wḥꜣm` – ("באה היא אליך שוב").
+- **תרגומים:** ה־TLA: "Besitztümer sollen an der Stelle eingesetzt werden, wo sie Frucht tragen (wörtl.: gebären, d.h. Zinsen erzielen), damit dieser (der Zins) wiederum … zu dir kommt" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+1.2–1.3] – שם: "תיתן רכוש אל [המקום] […]". **"מניבות"** – במצרית "יולדות" (*msi̯*): הרכוש "יולד" רווח.
+
+### 18.11
+`jri̯ wḏꜣi ⟨n⟩ ꜣḫ,tw.ṱ =k ḥr ḏs =k gmi̯ sw r(m)ṯ.ṱ =k ḥr wꜣ,t.ṱ =k`
+> עשה אוצר לאחוזותיך בעצמך; ימצאו אותו אנשיך על דרכך.
+- **פירוק:** `jri̯` – ("עשה"); `wḏꜣi` – *wḏꜣ* "אוצר" ("אוצר"); `⟨n⟩ ꜣḫ,tw.ṱ=k` – ("לאחוזותיך"); `ḥr ḏs=k` – ("בעצמך"); `gmi̯ sw` – ("ימצאו אותו"); `r(m)ṯ.ṱ=k` – ("אנשיך"); `ḥr wꜣ,t.ṱ=k` – ("על דרכך").
+- **תרגומים:** ה־TLA: "Mache deinetwegen (?) einen Speicher 〈für〉 deinen Besitz, damit deine Leute ihn auf deinem Weg … finden" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+1.2] – "[עשה] [אוצר] [לרכושך] בעצמך; ימצאו אנשיך את דרכו?": כאן *ꜣḫ.t* במקום *ḫ.t* ("אחוזותיך" במקום "רכושך") ו"על דרכך" במקום "את דרכו".
+
+### 18.12
+`ḏḏ.tj pꜣ šrj jni̯.tw =f m pꜣ ꜥꜣ mj ḏbꜣ jni̯ [bs]w? ꜥnḫ sbꜣ.y`
+> נותנים את המעט – מובא הוא כגדול, כמתנה המביאה [תוצאה]?; יחיה המלומד
+- **פירוק:** `ḏḏ.tj` – *rḏi̯*, סביל ("נותנים"); `pꜣ šrj` – ("את המעט"); `jni̯.tw=f` – ("מובא הוא"); `m pꜣ ꜥꜣ` – ("כגדול"); `mj ḏbꜣ` – *ḏbꜣ* "תשלום, מתנה (שוחד)" ("כמתנה"); `jni̯` – בינוני ("המביאה"); `[bs]w?` – "תוצאה" ("[תוצאה]?"); `ꜥnḫ sbꜣ.y` – (AD Dx+1.3) ("יחיה המלומד").
+- **תרגומים:** ה־TLA: "Das Kleine sollte (weg)gegeben werden, damit es als Großes (zurück)gebracht wird, wie eine (kleine) Bezahlung/Bestechung, die ein (großes) Ergebnis bringt. Vom Haus des Dummen lebt der Unterrichtete" – כמו כאן; *ḏbꜣ* – `מתנה` (`שֹׁחַד` לעולם לא, §5.1).
+- **הקבלה:** [equivalent] `מַתָּן אָדָם יַרְחִיב לוֹ וְלִפְנֵי גְדֹלִים יַנְחֶנּוּ` (משלי יח:טז) – המתנה הקטנה המביאה תועלת גדולה; מוטיב משותף.
+- **הערות:** [מקבילה: AD Dx+1.3] – "מובא הוא כדבר־יקר גדול … יחיה המלומד".
+
+### 18.13
+`m pr swgꜣ.y swḏꜣ pꜣy =k gmi̯ =k sw jmm jr,t.ṱ =k ⟨r⟩? wn tm =k`
+> מבית השוטה. שמור את שלך – תמצא אותו; תן את עינך על נכסיך, פן
+- **פירוק:** `m pr swgꜣ.y` – (AD Dx+1.4) ("מבית השוטה"); `swḏꜣ pꜣy=k` – ("שמור את שלך"); `gmi̯=k sw` – ("תמצא אותו"); `jmm jr,t.ṱ=k` – ("תן את עינך"); `⟨r⟩? wn` – *wn.w* "נכסים" ("על נכסיך"); `tm=k` – ("פן").
+- **תרגומים:** ה־TLA: "Vom Haus des Dummen lebt der Unterrichtete. Bewahre das Deinige, damit du es vorfinden wirst …! Halte dein Auge 〈auf〉 das Vermögen, damit du nicht als Bettler endest" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+1.4] – "יהיו עיניך על נכסיך" שם; כאן "תן את עינך".
+
+### 18.14
+`pri̯ dbḥ⟨.ṱ⟩ bw ḫpr z jw =f ꜥšꜣ nni̯ ḥsi̯[.tw] =k m z (n)? sḫr.w =f`
+> תצא מבקש. אין איש מגיע (לכלום) כשהוא מרבה ברפיון; ישבחו אותך כאיש של עצתו.
+- **פירוק:** `pri̯` – ("תצא"); `dbḥ⟨.ṱ⟩` – *dbḥ* "לבקש" ("מבקש"); `bw ḫpr z` – *bw sḏm=f* של *ḫpr* "להגיע (לכלום)" ("אין איש מגיע (לכלום)"); `jw=f ꜥšꜣ` – ("כשהוא מרבה"); `nni̯` – *nni̯* "רפיון" ("ברפיון"); `ḥsi̯[.tw]=k` – ("ישבחו אותך"); `m z (n)? sḫr.w=f` – *sḫr* "עצה" (§14.5.1) ("כאיש של עצתו").
+- **תרגומים:** ה־TLA: "Ein Mann bringt es zu nichts, der/wenn er häufig träge/faul ist. Mögest du gepriesen [werden] (?) als ein Mann, der zu seinen Plänen steht (?)" – כמו כאן.
+- **הקבלה:** [equivalent] `עַד-מָתַי עָצֵל תִּשְׁכָּב` (משלי ו:ט) – העצל שאינו מגיע לכלום; מוטיב משותף.
+
+### 18.15
+`jmi̯ =k snsn ḥm kꜣy jw rn =f ḫnš ⟨n⟩ bjꜣ,t bjn(.t) jw =f ⟨m⟩ srj ꜥꜣ bw rḫ =tw sꜥḥꜥ =f`
+> אל תתחבר לאיש־השררה של אחר, כששמו מסריח בגלל התנהגות רעה, כשהוא שר גדול: אין יכולים להעמיד אותו לדין
+- **פירוק:** `jmi̯=k snsn` – ("אל תתחבר"); `ḥm kꜣy` – *ḥm* "בעל סמכות" ("לאיש־השררה של אחר"); `jw rn=f ḫnš` – (16.17) ("כששמו מסריח"); `⟨n⟩ bjꜣ,t bjn(.t)` – ("בגלל התנהגות רעה"); `jw=f ⟨m⟩ srj ꜥꜣ` – ("כשהוא שר גדול"); `bw rḫ=tw` – ("אין יכולים"); `sꜥḥꜥ=f` – *sꜥḥꜥ* "להעמיד (לדין)" ("להעמיד אותו לדין").
+- **תרגומים:** ה־TLA: "Du sollst dich nicht anfreunden mit der Autoritätsperson eines Anderen, der 〈wegen〉 seines schlechten Verhaltens in üblem Ruf steht (wörtl.: indem sein Name stinkt), wenn er ein hoher Beamter ist. Man kann ihn nicht (juristisch) belangen …" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+1.5–1.6] – שם *ḥm* בהשלמת המהדיר ובנטוי; כאן הוא כתוב, ולכן בלי נטוי.
+
+### 18.16
+`⟨r⟩ ꜥn n =f wšb jṯꜣy ḥm =f šzp m-ḏr,t⟨.ṱ⟩ =f j⸢ꜣ⸣ =tw m-sꜣ =f r spḥ =f`
+> ולהשיב לו תשובה. נוטל איש־שררתו את הקבלה בידו, כשרודפים אחריו לאסור אותו,
+- **פירוק:** `⟨r⟩ ꜥn n=f wšb` – (AD Dx+1.6) ("ולהשיב לו תשובה"); `jṯꜣy` – *jṯꜣ* "ליטול" (AD Dx+3.5) ("נוטל"); `ḥm=f` – ("איש־שררתו"); `šzp` – "קבלה" (16.7) ("את הקבלה"); `m-ḏr,t⟨.ṱ⟩=f` – ("בידו"); `j⸢ꜣ⸣=tw m-sꜣ=f` – (AD Dx+2.0) ("כשרודפים אחריו"); `r spḥ=f` – *spḥ* "לאסור" ("לאסור אותו").
+- **תרגומים:** ה־TLA: "(Denn:) Seine Autoritätsperson würde eine Quittung in seine Hand nehmen, wenn man … hinter ihm her ist, um ihn zu verhaften" – כמו כאן.
+
+### 18.17
+`r nḥm pꜣ n,tj m pr =f jw =k jꜣd.ṱ (r)-ḏd jri̯.y =j jḫ pꜣy =k jr,j-ḏd`
+> ליטול את אשר בביתו, ואתה אומלל, לאמור: "מה אעשה?" – בעל־דינך
+- **פירוק:** `r nḥm` – *nḥm* "ליטול" (במובן זה, §14.5.5) ("ליטול"); `pꜣ n,tj m pr=f` – ("את אשר בביתו"); `jw=k jꜣd.ṱ` – *jꜣd* "אומלל" (§4.3) ("ואתה אומלל"); `(r)-ḏd` – ("לאמור"); `jri̯.y=j jḫ` – ("מה אעשה?"); `pꜣy=k jr,j-ḏd` – *jry-ḏd* "בעל דין" ("בעל־דינך").
+- **תרגומים:** ה־TLA: "… und um das, was in seinem Haus ist, zu beschlagnahmen, wobei du elend dran bist und sagst: ‚Was soll ich tun?‘ Dein Prozeßgegner ist (zu) mächtig" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+2.0–2.2] – בפתיחה אותו רצף: הרודפים, הנכסים שנעלמו, "מה (זה)?", "בעל־ריבך חזק הוא". *jry-ḏd* (B) – `בעל־דין`; *jry-n-ꜥḥꜣ* (D) – `בעל־ריב`.
+
+### 19.1
+`nḫt.ṱ r rḏi̯.t rḫ =k ⟨tp-rd⟩ (n) z jw =f (ḥr) wḫꜣḫ grg pr =f jri̯ n =k ḥ⟨s⟩b`
+> חזק. כדי לתת לך לדעת את הכלל של איש המבקש לכונן את ביתו: עשה לך גינה,
+- **פירוק:** `nḫt.ṱ` – ("חזק"); `r rḏi̯.t rḫ=k` – ("כדי לתת לך לדעת"); `⟨tp-rd⟩ (n) z` – (AD Dx+2.2) ("את הכלל של איש"); `jw=f (ḥr) wḫꜣḫ` – ("המבקש"); `grg pr=f` – ("לכונן את ביתו"); `jri̯ n=k ḥ⟨s⟩b` – *ḥsp.t* "גינה" ("עשה לך גינה").
+- **תרגומים:** ה־TLA: "Um dich zu informieren über die {irdische Existenz eines Mannes} 〈Anweisungen für einen Mann〉, der … seinen Haushalt zu gründen versucht/wünscht: Leg dir einen Garten an!" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+2.2–2.3; פפירוס צ'סטר ביטי V, 2.9].
+
+### 19.2
+`jnḥ n =k bꜣ⟨n⟩d,t m-ḥꜣ,t tꜣy =k skꜣ dgꜣj n =k ⟨nh,t⟩ m-ẖnw`
+> גדור לך ערוגה לפני שדה־החריש שלך; נטע לך שקמה בתוכה –
+- **פירוק:** `jnḥ n=k` – ("גדור לך"); `bꜣ⟨n⟩d,t` – ("ערוגה"); `m-ḥꜣ,t` – "לפני" ("לפני"); `tꜣy=k skꜣ` – ("שדה־החריש שלך"); `dgꜣj n=k` – ("נטע לך"); `⟨nh,t⟩` – ("שקמה"); `m-ẖnw` – ("בתוכה").
+- **תרגומים:** ה־TLA: "Umzäune dir ein Kürbisbeet (?) im vorderen Bereich deines Pflugackers! Pflanze dir eine Sykomore darin" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+2.3–2.4] – שם "מעבר לשדה־החריש".
+
+### 19.3
+`hꜣp st m swꜣ.w nb{.t} m pr =k mtw =k mḥ ḏr,t⟨.ṱ⟩ =k ⟨m⟩ ḥw~rw~rw nb.t n,tj jr,t.ṱ =k (ḥr) gmḥ =w`
+> (כ)חוק הוא בכל סביבות ביתך – ותמלא את ידך בכל פרח אשר עינך מציצה בהם.
+- **פירוק:** `hꜣp st` – *hp* "חוק", "לנהוג כחוק" (§14.5.1: `חוֹק`) ("(כ)חוק הוא"); `m swꜣ.w nb{.t} m pr=k` – ("בכל סביבות ביתך"); `mtw=k mḥ` – הקוניונקטיב + *mḥ* "למלא" ("ותמלא"); `ḏr,t⟨.ṱ⟩=k ⟨m⟩ ḥw~rw~rw nb.t` – ("את ידך בכל פרח"); `n,tj jr,t.ṱ=k (ḥr) gmḥ=w` – (AD Dx+2.4–2.5) ("אשר עינך מציצה בהם").
+- **תרגומים:** ה־TLA: "– das gehört sich so (wörtl.: das ist vorschriftsmäßig) in jeder Umgebung deines Hauses – und fülle deine Hand mit allen Blumen, die dein Auge erblickt" – כמו כאן.
+
+### 19.4
+`tw≡tw (ḥr) gꜣbi̯ m-jm =sn r-ḏr,ww spi-nfr pꜣ tm ḫꜣꜥ =w m-jri̯`
+> חסרים להם כולם. מעשה טוב – שלא לעזוב אותם. אל
+- **פירוק:** `tw≡tw (ḥr) gꜣbi̯` – ("חסרים"); `m-jm=sn` – ("להם"); `r-ḏr,ww` – ("כולם"); `spi-nfr` – ("מעשה טוב"); `pꜣ tm ḫꜣꜥ=w` – ("שלא לעזוב אותם"); `m-jri̯` – ("אל").
+- **תרגומים:** ה־TLA: "Man braucht sie alle dringend … Eine gute Sache ist es, sie nicht zu vernachlässigen" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+2.5] – העברית מועתקת ("[חסרים] להם כולם. מעשה טוב – שלא לעזוב אותם"); כאן אחריה *m-jri̯* ולא *m mḥ*. [סטייה מן הנוסחה: *m-jri̯* בסוף השורה, והפועל בשורה הבאה ("אל | תבטח")]
+
+### 19.5
+`mḥ jb =k ⟨m⟩ ꜣḫ,tw kꜣy zꜣw tw jri̯.y =k n =k m-jri̯ hꜣn =k ⟨n⟩ […] ⟨ḥr⟩ nkt kꜣy`
+> תבטח ברכוש של אחר. הישמר – תעשה לך (בעצמך); אל תישען […] על קניין של אחר,
+- **פירוק:** `mḥ jb=k` – *mḥ jb* "לבטוח" (AH 1,3) ("תבטח"); `⟨m⟩ ꜣḫ,tw kꜣy` – *ꜣḫ.t* ("ברכוש של אחר"); `zꜣw tw` – ("הישמר"); `jri̯.y=k n=k` – ("תעשה לך"); `m-jri̯ hꜣn=k` – *hꜣn* "להישען" ("אל תישען"); `⟨n⟩ […]` – אבד; `⟨ḥr⟩ nkt kꜣy` – *nkt* "קניין" ("על קניין של אחר").
+- **תרגומים:** ה־TLA: "Vertrau nicht 〈auf〉 den Besitz eines anderen! Hüte dich davor, damit du für dich (selbst) arbeitest! Verlaß … dich nicht auf die Sachen … eines anderen" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+2.5–2.6] – שם השורה נשברת בין *mḥ* ל־*jb=k* ("אל תמלא | את לבך"), כאן *mḥ jb=k* יחד: `תבטח` (AH). *ꜣḫ.t* כאן `רכוש` (כמו *ḫ.t* ב־D).
+
+### 19.6
+`bw jri̯.y =f ṯsj m pr =k j:qd{nwjw} n =k pr gmi̯ =k jn{n}(.w) msdd`
+> לא ייעשה הוא לאדון בביתך. בנה לך בית – תמצא תוצרת; שנא
+- **פירוק:** `bw jri̯.y=f` – *bw sḏm=f* ("לא ייעשה הוא"); `ṯsj` – *ṯsj* "אדון, מושל" ("לאדון"); `m pr=k` – ("בביתך"); `j:qd{nwjw} n=k pr` – (AD Dx+2.7) ("בנה לך בית"); `gmi̯=k jn{n}(.w)` – ("תמצא תוצרת"); `msdd` – ("שנא").
+- **תרגומים:** ה־TLA: "… damit er nicht den Gebieter in deinem Haus spielt! Bau dir ein Haus, damit du Erzeugnisse … vorfinden wirst! Lehne ein *mtmt*-Gebäude (?) ab!" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+2.6–2.7] – ב־D "אין משל? … / כבד הוא בביתך"; ב־B "לא יהיה אדון בביתך".
+
+### 19.7
+`mtmt m-jri̯ ḏd wn pr m-dj.ꜣyt jt mw,t m pr n pꜣ ⟨mn⟩ ḫ{n}⟨r⟩ =w hꜣi̯.y =k`
+> *מתמת*?. אל תאמר: "יש בית לאב ולאם"; "בבית של פלוני", יאמרו. תרד
+- **פירוק:** `mtmt` – בניין לא ידוע ("*מתמת*?"); `m-jri̯ ḏd` – ("אל תאמר"); `wn pr` – ("יש בית"); `m-dj.ꜣyt jt mw,t` – ("לאב ולאם"); `m pr n pꜣ ⟨mn⟩` – ("בבית של פלוני"); `ḫ{n}⟨r⟩=w` – *ḫr* "לומר" ("יאמרו"); `hꜣi̯.y=k` – *hꜣi̯* "לרדת, להיכנס אל" (16.6) ("תרד").
+- **תרגומים:** ה־TLA: "Sag nicht: ‚(Mein) Vater und (meine) Mutter haben ein Haus‘! (Denn) ‚Es ist (?) das Haus von … Herrn Soundso‘, sagt man. Du sollst (aber) in eine (Erb)teilung mit deinem Bruder einsteigen" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+3.1]. *mtmt* – כנראה בניין שאינו שלך (ה־TLA: "בניין־*mtmt*"); המובן לא ידוע.
+
+### 19.8
+`m p(s)š{nw} r-ḥnꜥ sn =k jw pꜣy =k m-dj =k ⟨wḏꜣ⟩ ḏi̯ ={j} nṯr =kwj ḫpr n =k`
+> לחלוקה עם אחיך, ושלך – אצלך, שלם. ייתן אלך שיהיו לך
+- **פירוק:** `m p(s)š{nw}` – *psš.t* ("לחלוקה"); `r-ḥnꜥ sn=k` – ("עם אחיך"); `jw pꜣy=k m-dj=k` – ("ושלך – אצלך"); `⟨wḏꜣ⟩` – *wḏꜣ* "שלם" ("שלם"); `ḏi̯={j} nṯr=kwj` – ("ייתן אלך"); `ḫpr n=k` – ("שיהיו לך").
+- **תרגומים:** ה־TLA: "… wenn das Deinige {ein Vorratshaus} 〈unverletzt〉 bei dir ist … Möge dein Gott dafür sorgen, daß dir Kinder zuteil werden" – כמו כאן.
+
+### 19.9
+`ms[.pl] [pr] jt ={k} =⟨n⟩ ⟨ḫr⟩ =sn ḫr ḥq{n}⟨r⟩ z ḫr sꜣi̯ =f m pr =f mtw ={j} nꜣy =f jnby`
+> ילדים: "[בית] אבינו", יאמרו. רעב איש, ישבע בביתו – וחומותיו
+- **פירוק:** `ms[.pl]` – ("ילדים"); `[pr] jt={k}=⟨n⟩` – ("[בית] אבינו"); `⟨ḫr⟩=sn` – ("יאמרו"); `ḫr ḥq{n}⟨r⟩ z` – צורת *ḫr sḏm=f* ("רעב איש"); `ḫr sꜣi̯=f m pr=f` – ("ישבע בביתו"); `mtw={j} nꜣy=f jnby` – ("וחומותיו").
+- **תרגומים:** ה־TLA: "‚[Haus] {deines} 〈unseres〉 Vaters‘ … sagen sie. Ob ein Mann hungern (oder) ob er sich sättigen wird in seinem Haus, seine Mauern werden ihn verbergen" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+3.2].
+
+## הזקן, המשרה והדיבור (19.10–20.11)
+
+### 19.10
+`ḥꜣp =f jmi̯ =k jri̯ jw,tj ḥꜣ,tj ={k} =f jw ḏi̯ nṯr =kwj wn jmi̯ =k ḥmsi̯`
+> מסתירות אותו. אל תעשה עצמך כמי שאין לו לבב, כשנתן אלך נכסים. אל תשב
+- **פירוק:** `ḥꜣp=f` – ("מסתירות אותו"); `jmi̯=k jri̯ jw,tj ḥꜣ,tj={k}=f` – (AD Dx+3.3) ("אל תעשה עצמך כמי שאין לו לבב"); `jw ḏi̯ nṯr=kwj wn` – ("כשנתן אלך נכסים"); `jmi̯=k ḥmsi̯` – ("אל תשב").
+- **תרגומים:** ה־TLA: "Du sollst dich nicht gedankenlos verhalten …, wenn dein Gott (dir) Vermögen gegeben hat. Du sollst dich nicht hinsetzen …" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+3.3] – העברית מועתקת; "אלך" (*nṯr=k*) במקום "האל", כמו בכתוב.
+
+### 19.11
+`jw kꜣy ꜥḥꜥ jw =f jꜣ{,t}wi̯ jr =k m-rʾ-p[w] jw =f sꜥꜣy ={k} j:r ={f} =⟨k⟩`
+> כשאחר עומד, כשהוא זקן ממך, או כשהוא הוגדל ממך
+- **פירוק:** `jw kꜣy ꜥḥꜥ` – ("כשאחר עומד"); `jw=f jꜣ{,t}wi̯ jr=k` – *jꜣwi̯* "להזקין", סטטיב ("כשהוא זקן ממך"); `m-rʾ-p[w]` – ("או"); `jw=f sꜥꜣy={k} j:r={f}=⟨k⟩` – ("כשהוא הוגדל ממך").
+- **תרגומים:** ה־TLA: "wenn ein anderer steht, der älter ist als du, oder der ein wichtigeres Amt erreicht hat als du" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+3.3–3.4] – D מוסיף "או כשהוא צעיר ממך".
+
+### 19.12
+`m jꜣ,tw.ṱ =f nn-wn ṯꜣy ⟨n⟩ bj(ꜣ),t nfr(.t) mdw{,t} =f ⟨m⟩ bjꜣ,t bjn(.t)`
+> במשרתו. אין גינוי להתנהגות טובה; מדברים בו על התנהגות רעה.
+- **פירוק:** `m jꜣ,tw.ṱ=f` – ("במשרתו"); `nn-wn ṯꜣy` – ("אין גינוי"); `⟨n⟩ bj(ꜣ),t nfr(.t)` – ("להתנהגות טובה"); `mdw{,t}=f` – סביל ("מדברים בו"); `⟨m⟩ bjꜣ,t bjn(.t)` – ("על התנהגות רעה").
+- **תרגומים:** ה־TLA: "Es gibt keinen Tadel für gutes Benehmen. Er … wird (nur/aber) über schlechtes Benehmen ausgesprochen werden" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+3.4–3.5] – D: "התנהגות גסה" (*ꜥꜣ.t*), B: "רעה" (*bjn.t*).
+
+### 19.13
+`j:šm tw r mj,t ⟨n,t-ꜥ⟩ rꜥ-nb dgꜣsꜣ =k ⟨r⟩ s,t nmt,t ni~m dj`
+> לך בשביל המנהג בכל יום; תצעד אל מקום הצעדה. "מי כאן?"
+- **פירוק:** `j:šm tw` – ("לך"); `r mj,t ⟨n,t-ꜥ⟩` – *mj.t* "שביל" (17.13) + *nt-ꜥ* ("בשביל המנהג"); `rꜥ-nb` – ("בכל יום"); `dgꜣsꜣ=k` – *dgs* "לצעוד" (13.x+3) ("תצעד"); `⟨r⟩ s,t nmt,t` – ("אל מקום הצעדה"); `ni~m dj` – "מי כאן?" ("מי כאן?").
+- **תרגומים:** ה־TLA: "Geh jeden Tag auf dem Pfad der Gepflogenheiten …, damit du nach der üblichen Vorgehensweise … auftrittst. ‚Wer ist hier/da?‘ sagt man ständig" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+3.5] "לך על פי המנהג [של כל יום]". **"מי כאן?"** – כל אחד נשאל מי הוא ומה מעמדו (19.14–19.15).
+
+### 19.14
+`ḫr =tw rꜥ-nb jꜣ,tw (ḥr) jṯꜣy hꜣp =st nḏnḏtj z(,t)-ḥm,t jṯꜣy`
+> אומרים בכל יום. המשרה – נוטלת את חוקה. שאל את האשה: "מי
+- **פירוק:** `ḫr=tw` – ("אומרים"); `rꜥ-nb` – ("בכל יום"); `jꜣ,tw (ḥr) jṯꜣy hꜣp=st` – (AD Dx+3.5) ("המשרה – נוטלת את חוקה"); `nḏnḏtj z(,t)-ḥm,t` – ("שאל את האשה"); `jṯꜣy` – "מי?" ("מי").
+- **תרגומים:** ה־TLA: "(Denn) ein Amt nimmt sich seine Regeln … Frage eine Frau, wer/was ihr Ehemann ist" – כמו כאן.
+
+### 19.15
+`hꜣj =st nḏnḏ z ẖr jꜣ,tw.ṱ =f m-jri̯ ḏd bjn r ẖn.w nb{.t}`
+> בעלה?"; שאל את האיש על משרתו. אל תאמר רעה על כל קרוב
+- **פירוק:** `hꜣj=st` – ("בעלה"); `nḏnḏ z ẖr jꜣ,tw.ṱ=f` – ("שאל את האיש על משרתו"); `m-jri̯ ḏd bjn` – ("אל תאמר רעה"); `r ẖn.w nb{.t}` – ("על כל קרוב").
+- **תרגומים:** ה־TLA: "(Aber) frage einen Mann nach seinem Amt. Sag nichts Böses gegen irgendeinen Nahestehenden …" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+3.6].
+
+### 19.16
+`{ḫrw}⟨tj⟩tw m hꜣrw ṯtṯt =k pnꜥ =f jm =k gmi̯ =k sw m nfr m trj`
+> שלך ביום הריב שלך; יתהפך הוא אליך, ותמצא אותו טוב בעת
+- **פירוק:** `{ḫrw}⟨tj⟩tw` – כינוי קניין עצמאי ("שלך"); `m hꜣrw ṯtṯt=k` – ("ביום הריב שלך"); `pnꜥ=f jm=k` – *pnꜥ* "להתהפך" ("יתהפך הוא אליך"); `gmi̯=k sw m nfr` – ("ותמצא אותו טוב"); `m trj` – ("בעת").
+- **תרגומים:** ה־TLA: "… am Tag deines Zankens, damit er sich dir (hinterher) wieder zuwendet. (Dann) wirst du ihn als einen Guten … vorfinden, in dem Moment, wenn du dich wieder … verbrüderst" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+3.7] – ב־D "תתהפך" (אתה), ב־B "יתהפך הוא".
+
+### 20.1
+`pꜣy =k snsn gꜣb jwi̯ gmi̯ =k sw r fꜣj pꜣ ḏrjḏrj jri̯.y =f rwj jr nꜣ`
+> ההתחברות שלך. בא מחסור? – תמצא אותו (נכון) לשאת את הנכרי, (עד) שיעשה הוא הסתלקות. הנה
+- **פירוק:** `pꜣy=k snsn` – ("ההתחברות שלך"); `gꜣb jwi̯` – *gꜣb* "מחסור, נזק" + *jwi̯*, סטטיב ("בא מחסור?"); `gmi̯=k sw` – ("תמצא אותו"); `r fꜣj` – *fꜣi̯* "לשאת" ("לשאת"); `pꜣ ḏrjḏrj` – *ḏrḏr* "נכרי" (§14.3) ("את הנכרי"); `jri̯.y=f rwj` – ("שיעשה הוא הסתלקות"); `jr nꜣ` – ("הנה").
+- **תרגומים:** ה־TLA: "(Und) ist Mangel eingetreten? (Dann) wirst du ihn … vorfinden, um den Fremden zu ertragen, damit er … verschwindet" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+4.1] – "… נכרי; נותן הוא הסתלקות". *fꜣi̯* – "להרים" (AD Dx+7.1, AN 15.16) ו"לשאת" (כאן, 20.17, 23.4): פיצול לפי המובן.
+
+### 20.2
+`sp.y n ꜣḫ,t ={w} n z ḏrjḏrj wgꜣgg n pꜣ sn nhꜣm n =k r(m)ṯ.ṱ =k ⟨m⟩ rš.wj`
+> המעשים המועילים לאיש הנכרי – פגיעה הם לאח. צוהלים לך אנשיך בשמחה,
+- **פירוק:** `sp.y n ꜣḫ,t={w}` – *ꜣḫ* "מועיל" (§4.3) ("המעשים המועילים"); `n z ḏrjḏrj` – ("לאיש הנכרי"); `wgꜣgg` – *wgꜣg* "פגיעה, נזק" ("פגיעה הם"); `n pꜣ sn` – ("לאח"); `nhꜣm n=k` – ("צוהלים לך"); `r(m)ṯ.ṱ=k` – ("אנשיך"); `⟨m⟩ rš.wj` – ("בשמחה").
+- **תרגומים:** ה־TLA: "Was die für einen fremden Mann … nützlichen Taten angeht: (sie sind) etwas Schädliches für den Bruder. Deine Leute werden dir freudevoll zujubeln" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+4.1–4.2] "צוהלים לך … [אנשיך] [בשמחה]".
+
+### 20.3
+`rnmm =sn jw jb.pl =sn tw≡k nfr.ṱ nw n =k qn,w tw≡k wꜥ.wj.ṱ ={k} […] tw≡k ⟨m⟩ wꜥ.wj{.ṱ} =k gmi̯ =k mhꜣ,tjw.ṱ =k`
+> בוכים הם כפי לבותיהם. טוב לך? – מביטים אליך הרבים; לבדך אתה? […] אתה בבדידותך – תמצא את משפחתך.
+- **פירוק:** `rnmm=sn` – *rmi̯* "לבכות" (AD Dx+4.2) ("בוכים הם"); `jw jb.pl=sn` – ("כפי לבותיהם"); `tw≡k nfr.ṱ` – ("טוב לך?"); `nw n=k qn,w` – *nw* "להביט" + *qnw* "הרבים" ("מביטים אליך הרבים"); `tw≡k wꜥ.wj.ṱ` – ("לבדך אתה?"); `[…]` – אבד; `tw≡k ⟨m⟩ wꜥ.wj{.ṱ}=k` – ("אתה בבדידותך"); `gmi̯=k mhꜣ,tjw.ṱ=k` – *mhꜣ.wt* "משפחה" ("תמצא את משפחתך").
+- **תרגומים:** ה־TLA: "(aber) sie werden ihren Herzen … entsprechend weinen. Du fühlst dich wohl? (Dann) werden viele dich … beobachten … Du bist einsam? (Dann) wirst du deine Sippe … vorfinden" – כמו כאן.
+- **הקבלה:** [equivalent] `טוֹב שָׁכֵן קָרוֹב מֵאָח רָחוֹק` (משלי כז:י) – מי נמצא לצדך בעת צרה; מוטיב משותף (כאן להפך: בבדידות – המשפחה).
+- **הערות:** [מקבילה: AD Dx+4.2] – "יבכו עליך כפי לבם".
+
+### 20.4
+`jw jri̯.y =tw j:ḏd.ṱ =k nb{.t} jw =k sšjsꜣ.ṱ m zẖꜣ,ww ꜥq m zẖꜣ,ww jmm sn m jb =k ḫpr`
+> עושים כל אשר תאמר, כשאתה מיומן בכתבים. היכנס אל הכתבים, תן אותם בלבך – יהיה
+- **פירוק:** `jw jri̯.y=tw j:ḏd.ṱ=k nb{.t}` – ("עושים כל אשר תאמר"); `jw=k sšjsꜣ.ṱ m zẖꜣ,ww` – ("כשאתה מיומן בכתבים"); `ꜥq m zẖꜣ,ww` – ("היכנס אל הכתבים"); `jmm sn m jb=k` – ("תן אותם בלבך"); `ḫpr` – ("יהיה").
+- **תרגומים:** ה־TLA: "Man pflegt alles zu tun, was du sagst, wenn du erfahren in den Schriften bist. Mach dich mit den Schriften vertraut … Bring sie in deinem Herzen unter" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+4.3] – העברית מועתקת, בלי השחזורים של D.
+
+### 20.5
+`j:ḏd.ṱ =k nb{.t} mnḫ jr ḏḏ zẖꜣ,w r jꜣ,tw nb.t jw =f ⟨r⟩ nḏnḏtj zẖꜣ,ww nn-wn zꜣ ⟨n⟩ (j)m(,j)-r(ʾ)-pr-ḥḏ nn-wn jwꜥꜥ{.wj}`
+> כל אשר תאמר מצוין. כשנותנים סופר למשרה כלשהי, ישאל הוא את הכתבים. אין בן לממונה־על־בית־הכסף, אין יורש
+- **פירוק:** `j:ḏd.ṱ=k nb{.t} mnḫ` – (15.7) ("כל אשר תאמר מצוין"); `jr ḏḏ zẖꜣ,w` – *jr* "אם, כש־" + *rḏi̯* סביל ("כשנותנים סופר"); `r jꜣ,tw nb.t` – ("למשרה כלשהי"); `jw=f ⟨r⟩ nḏnḏtj` – העתיד השלישי + *nḏnḏ* "לשאול" ("ישאל הוא"); `zẖꜣ,ww` – ("את הכתבים"); `nn-wn zꜣ ⟨n⟩ (j)m(,j)-r(ʾ)-pr-ḥḏ` – (AD Dx+4.6) ("אין בן לממונה־על־בית־הכסף"); `nn-wn jwꜥꜥ{.wj}` – *jwꜥ* "יורש" ("אין יורש").
+- **תרגומים:** ה־TLA: "Wenn ein Schreiber in irgendein Amt eingesetzt wird, dann wird/muß er die Schriften zu Rate ziehen. Der Schatzhausvorsteher hat keinen Sohn. Der Siegelbewahrer/Schatzmeister hat keinen Erben" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+4.4–4.6; אוסטרקון גרדינר 357, Rto 3].
+
+### 20.6
+`n (j)m(,j)-r(ʾ)-ḫtm(,t) wr.w.pl (ḥr) jp zẖꜣ,w ⟨m⟩? ḏr,t.ṱ =f jꜣ,tw nn-wn ⟨m⟩-dj =st šrj pꜣy =sn nmḥ`
+> לממונה־על־החותם. הגדולים מחשיבים את הסופר (בעבור) ידו. המשרה – אין לה ולד; הדל שלהם –
+- **פירוק:** `n (j)m(,j)-r(ʾ)-ḫtm(,t)` – *jmj-rʾ ḫtm.t* "הממונה על החותם" (*ḫtm* = `חוֹתָם`, §4.2) ("לממונה־על־החותם"); `wr.w.pl` – ("הגדולים"); `(ḥr) jp` – *jp* "להחשיב, למנות" ("מחשיבים"); `zẖꜣ,w` – ("את הסופר"); `⟨m⟩? ḏr,t.ṱ=f` – ("(בעבור) ידו"); `jꜣ,tw nn-wn ⟨m⟩-dj=st šrj` – ("המשרה – אין לה ולד"); `pꜣy=sn nmḥ` – ("הדל שלהם").
+- **תרגומים:** ה־TLA: "Die Großen schätzen den Schreiber wegen (?) seiner (fähigen) Hand. Das Amt, es hat kein Kind. Sein (des Amtes) ‚Lehnsmann‘ ist …" – כמו כאן.
+- **הקבלה:** [cognate] `חוֹתָם` – מלת השאלה המצרית *ḫtm* (§4.2): `וַיֹּאמֶר מָה הָעֵרָבוֹן אֲשֶׁר אֶתֶּן-לָךְ וַתֹּאמֶר חֹתָמְךָ` (בראשית לח:יח) – החותם כסמל סמכות.
+- **הערות:** [מקבילה: AD Dx+4.6–4.7] – D: "השר? – הסופר בידו; המשרה – אין לה ולד".
+
+### 20.7
+`ḫrw.ṱ =f pꜣy =sn srj mk.ṱ =f jmi̯ =k wṯsꜣ jb =k n pꜣ z ḏrjḏrj r rḏi̯.t`
+> צרכו, השר שלהם – הגנתו. אל תכריז את לבך לאיש הנכרי, כדי לתת
+- **פירוק:** `ḫrw.ṱ=f` – *ḫr.t* "צורך" ("צרכו"); `pꜣy=sn srj` – ("השר שלהם"); `mk.ṱ=f` – *mk.t* "הגנה" ("הגנתו"); `jmi̯=k wṯsꜣ jb=k` – (AD Dx+4.7) ("אל תכריז את לבך"); `n pꜣ z ḏrjḏrj` – ("לאיש הנכרי"); `r rḏi̯.t` – ("כדי לתת").
+- **תרגומים:** ה־TLA: "… ist das, was er … für seinen Unterhalt braucht … Sein … hoher Beamter ist sein … Schutz … Du sollst dein Herz … nicht hochheben/aussprechen vor dem fremden Mann" – כמו כאן.
+
+### 20.8
+`gmi̯{.tw} =f rʾ =k ={j} ꜣs smy sn.nw pri̯ m rʾ =k wḥꜣm ={k} =⟨f⟩ sw jri̯.y =k rq.ꜣy whꜣn`
+> שימצא את דבר־פיך ממהר. שמועה פסולה היוצאת מפיך – יחזור עליה, ותעשה (לך) יריב; נהרס
+- **פירוק:** `gmi̯{.tw}=f` – ("שימצא"); `rʾ=k={j}` – *rʾ* "אמרה, דבר־פה" ("את דבר־פיך"); `ꜣs` – *ꜣs* "למהר", סטטיב ("ממהר"); `smy sn.nw` – (AD Dx+5.1) ("שמועה פסולה"); `pri̯ m rʾ=k` – ("היוצאת מפיך"); `wḥꜣm={k}=⟨f⟩ sw` – ("יחזור עליה"); `jri̯.y=k rq.ꜣy` – ("ותעשה (לך) יריב"); `whꜣn` – סביל ("נהרס").
+- **תרגומים:** ה־TLA: "… um ihm (nicht) die Möglichkeit zu geben, deinen Spruch … (als) voreilig einzustufen. (Denn) eine zweitklassige Äußerung … Er wird es/sie wiederholen, so daß du als Gegner gelten wirst" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+5.1] – העברית מועתקת, ביחיד ("שמועה") כמו כאן.
+
+### 20.9
+`r(m)ṯ ḥr ns{,t} =f zꜣw tw jri̯.y =k jqꜣt jr ẖ,t r(m)ṯ wsḫ ⟨st⟩ r šnw.tj.pl jw =st mḥ.ṱ ⟨m⟩ wšb,t nb.t`
+> אדם בגלל לשונו. הישמר, פן תעשה הפסד. הנה בטן האדם – רחבה היא משני אסמים, ומלאה בכל תשובה.
+- **פירוק:** `r(m)ṯ ḥr ns{,t}=f` – (AD Dx+5.2) ("אדם בגלל לשונו"); `zꜣw tw` – ("הישמר"); `jri̯.y=k jqꜣt` – *jqꜣt* "הפסד" ("פן תעשה הפסד"); `jr ẖ,t r(m)ṯ` – ("הנה בטן האדם"); `wsḫ ⟨st⟩ r šnw.tj.pl` – זוגי ("רחבה היא משני אסמים"); `jw=st mḥ.ṱ` – ("ומלאה"); `⟨m⟩ wšb,t nb.t` – ("בכל תשובה").
+- **תרגומים:** ה־TLA: "Hüte dich davor, daß du einen Verlust erleidest! Was den Bauch eines Menschen angeht, 〈er〉 ist geräumiger als die (staatliche) Doppelscheune, wobei er voll ist mit allen möglichen Antworten" – כמו כאן.
+- **הקבלה:** [equivalent] `מַיִם עֲמֻקִּים עֵצָה בְלֶב-אִישׁ` (משלי כ:ה) – הבטן / הלב כמחסן עמוק של דברים; מוטיב משותף (ראו AD Dx+5.2).
+- **הערות:** [מקבילה: AD Dx+5.2] – B כותב *jqꜣt* "הפסד" במקום *jqr* "מעולה" של D ("ותעשה כראוי"): שינוי של המעתיק, המשנה את העצה. "שני אסמים" – אסמי המדינה (המכונים "האסם הכפול").
+
+### 20.10
+`j:jri̯.j =k stp tꜣ nfr j ḏd =sw? jw tꜣ b{w}j⟨n⟩ ḏdḥ.ṱ m ẖ,t.ṱ =k wšb,t nḫt.ṱ ꜥḥꜥ.ṱ ⟨ẖr⟩ ḥꜥwjy`
+> תבחר את הטובה לאמרה, והרעה כלואה בבטנך. תשובה חזקה – עומדת תחת שבט.
+- **פירוק:** `j:jri̯.j=k stp` – צורת הדגשה + *stp* "לבחור" ("תבחר"); `tꜣ nfr` – ("את הטובה"); `j ḏd=sw?` – ("לאמרה"); `jw tꜣ b{w}j⟨n⟩ ḏdḥ.ṱ` – (AD Dx+5.4) ("והרעה כלואה"); `m ẖ,t.ṱ=k` – ("בבטנך"); `wšb,t nḫt.ṱ` – ("תשובה חזקה"); `ꜥḥꜥ.ṱ ⟨ẖr⟩ ḥꜥwjy` – *ḥꜥwy* "מקל להכאה" ("עומדת תחת שבט").
+- **תרגומים:** ה־TLA: "Du wirst/mußt das Gute auswählen, um es zu sagen (?), wobei … das Schlechte in deinem Bauch eingesperrt bleibt. Eine aggressive Antwort … birgt das Risiko einer Prügelstrafe in sich (wörtl.: ist unter den Stock gestellt)" – כמו כאן.
+- **הקבלה:** [equivalent] `מַעֲנֶה-רַּךְ יָשִׁיב חֵמָה; וּדְבַר-עֶצֶב יַעֲלֶה-אָף` (משלי טו:א) – התשובה הרכה מול הקשה; [equivalent] `וְשֵׁבֶט לְגֵו חֲסַר-לֵב` (משלי י:יג) – השבט לגב מי שמדבר בלי לב. *ḥꜥwy* – `שֵׁבֶט`, המלה הטבעית למקל ההכאה; תיוג [equivalent].
+- **הערות:** [מקבילה: AD Dx+5.3–5.4] – "תעשה הוצאה מכל מובחר; כלא את הרע". *stp* – `בחר` (הפועל; AD: "מובחר").
+
+### 20.11
+`j:ḏd m pꜣ nḏm mri̯ =tw j~y[ꜣ] b[n] j[w] =k m-dj =j r-(n)ḥḥ ⟨r⟩? ꜥn wšb ⟨n⟩ pꜣ thꜣj tw m-grg m-sꜣ`
+> אמור מן הנעים, האהוב. אכן, לא תהיה אצלי לנצח, להשיב תשובה לעובר עליך בכזב אחר כך.
+- **פירוק:** `j:ḏd m pꜣ nḏm` – (AD Dx+5.4–5.5) ("אמור מן הנעים"); `mri̯=tw` – צורה זיקתית ("האהוב"); `j~y[ꜣ]` – ("אכן"); `b[n] j[w]=k m-dj=j` – *bn* + העתיד השלישי ("לא תהיה אצלי"); `r-(n)ḥḥ` – *nḥḥ* "נצח" (§4.4) ("לנצח"); `⟨r⟩? ꜥn wšb` – ("להשיב תשובה"); `⟨n⟩ pꜣ thꜣj tw` – *thi̯* "לעבור על" (16.4) ("לעובר עליך"); `m-grg` – *grg* "כזב" (§11.3) ("בכזב"); `m-sꜣ` – ("אחר כך").
+- **תרגומים:** ה־TLA: "Sag nur (?) das Angenehme, das man liebt. Wahrlich, du wirst nicht für immer bei mir sein, 〈um〉 (?) den zur Rechenschaft zu ziehen, der dich hinterher (?) auf lügnerische Weise (?) angegriffen hat" – כמו כאן.
+- **הערות:** **"לא תהיה אצלי לנצח"** – האב לא יהיה תמיד לצדו של הבן להגן עליו; לכן – האל (20.12). עד S (3) קרוב מאוד.
+
+## האל, האם והלחם (20.12–21.10)
+
+### 20.12
+`pꜣ nṯr (ḥr) wpi̯ pꜣ mꜣꜥ,ṱ jw pꜣy =f šꜣy,t jwi̯ ⟨r⟩ jṯꜣy =f wdn ⟨n⟩ nṯr =kwj zꜣw tw r`
+> האל – שופט הוא את האמיתי, כשגורלו בא ליטול אותו. הקרב לאלך, הישמר מ
+- **פירוק:** `pꜣ nṯr` – ("האל"); `(ḥr) wpi̯` – *wpi̯* "לשפוט, להפריד" ("שופט הוא"); `pꜣ mꜣꜥ,ṱ` – *mꜣꜥ.tj* "אמיתי" ("את האמיתי"); `jw pꜣy=f šꜣy,t jwi̯` – *šꜣy.t* "גורל" ("כשגורלו בא"); `⟨r⟩ jṯꜣy=f` – *jṯꜣ* "ליטול" ("ליטול אותו"); `wdn ⟨n⟩ nṯr=kwj` – ("הקרב לאלך"); `zꜣw tw r` – ("הישמר מ").
+- **תרגומים:** ה־TLA: "Der Gott richtet/erkennt den Gerechten, wenn sein … Schicksal gekommen ist, um ihn fortzunehmen. Opfere deinem Gott! Hüte dich vor seinem Tabu!" – ה־TLA "den Gerechten"; אנו `הָאֲמִתִּי` (*mꜣꜥ*, §4.1; `צַדִּיק` לעולם לא). עד S (4): "האל שופט את האמיתי".
+- **הקבלה:** [equivalent] `אֶת-הַצַּדִּיק וְאֶת-הָרָשָׁע יִשְׁפֹּט הָאֱלֹהִים` (קהלת ג:יז) – האל שופט ברגע הקץ; מוטיב משותף.
+- **הערות:** **"גורלו"** (*šꜣy.t*) – מאותו שורש כמו שַׁאי, אל הגורל (§3.1).
+
+### 20.13
+`⟨bw,t⟩.ṱ =f jmi̯ =k nḏnḏ sšm,w =f m-jri̯ wstn =f m-ḫt ḫꜥi̯ =f m-jri̯ ẖnẖni =f r`
+> תועבתו. אל תשאל את צורות־התהלוכה שלו; אל תצעד חופשי אצלו אחרי שהופיע; אל תידחק אליו כדי
+- **פירוק:** `⟨bw,t⟩.ṱ=f` – ("תועבתו"); `jmi̯=k nḏnḏ sšm,w=f` – (AD Dx+5.5) ("אל תשאל את צורות־התהלוכה שלו"); `m-jri̯ wstn=f` – ("אל תצעד חופשי אצלו"); `m-ḫt ḫꜥi̯=f` – ("אחרי שהופיע"); `m-jri̯ ẖnẖni=f` – *ẖnẖn* "להידחק" ("אל תידחק אליו"); `r` – ("כדי").
+- **תרגומים:** ה־TLA: "Du sollst seine Prozessionsstatue nicht hinterfragen! (?) Erlaube dir keine Freiheiten mit ihm nach seinem Erscheinen! Drängle dich nicht an ihn heran, um ihn zu tragen!" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+5.5–5.6; פפירוס סקארה 7–8].
+
+### 20.14
+`fꜣj.ṱ =f jmi̯ =k sꜥsꜥ{srj} b~pꜣy,t zꜣw tw j:ḏi̯ =f ḥꜣ,ww m ḫwꜣ,ṱ =f j:nw ⟨m⟩ jr,t⟨.ṱ⟩ =k`
+> לשאת אותו. אל תטריד את האורקל. הישמר! נותן הוא תוספת ממחסהו. הבט בעינך
+- **פירוק:** `fꜣj.ṱ=f` – ("לשאת אותו"); `jmi̯=k sꜥsꜥ{srj}` – *sꜥsꜥ* "להטריד" ("אל תטריד"); `b~pꜣy,t` – *bjꜣy.t* "אורקל" ("את האורקל"); `zꜣw tw` – ("הישמר"); `j:ḏi̯=f ḥꜣ,ww` – ("נותן הוא תוספת"); `m ḫwꜣ,ṱ=f` – ("ממחסהו"); `j:nw ⟨m⟩ jr,t⟨.ṱ⟩=k` – ("הבט בעינך").
+- **תרגומים:** ה־TLA: "Du sollst das Orakel nicht stören/manipulieren (?)! Hüte dich! Von seinem Schutz wird er (dir) (dann) noch mehr geben …" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+5.6–5.7] – D: "בפלא אשר עשה" (*bjꜣy.t*); כאן אותה מלה בכתיב אחר, "אורקל": שם `פלא` במובן "אות של האל", כאן תשובת האל לשואלים. פיצול לפי המובן.
+
+### 20.15
+`r pꜣy =f sḫr.w qnd mtw =k ⟨sn⟩ ⟨tꜣ⟩ m rn =f sw (ḥr) ḏi̯.t bꜣ.pl ⟨m⟩ ḥḥ n jꜣrw ⟨r⟩ sꜥꜣi̯{srj}`
+> על עניין כעסו, ונשק את הארץ בשמו. נותן הוא עצמה באלפי אלפים מראות, כדי לגדל
+- **פירוק:** `r pꜣy=f sḫr.w qnd` – (AD Dx+5.7–6.1) ("על עניין כעסו"); `mtw=k ⟨sn⟩ ⟨tꜣ⟩` – *sn tꜣ* "לנשק את הארץ" ("ונשק את הארץ"); `m rn=f` – ("בשמו"); `sw (ḥr) ḏi̯.t bꜣ.pl` – *bꜣ.w* "עצמה" ("נותן הוא עצמה"); `⟨m⟩ ḥḥ n jꜣrw` – *ḥḥ* "מיליון" + *jrw* "מראה" (14.11) ("באלפי אלפים מראות"); `⟨r⟩ sꜥꜣi̯{srj}` – ("כדי לגדל").
+- **תרגומים:** ה־TLA: "… und küsse die Erde in seinem Namen! Er zeigt (seine) Macht 〈in〉 Millionen von Formen, 〈um〉 den groß zu machen, der ihn groß macht" – כמו כאן.
+- **הערות:** *sn tꜣ* – "נשיקת הארץ" (16.8 כשם עצם: `ההשתחוויה`). **"אלפי אלפים מראות"** – האל המצרי מופיע בצורות רבות; *ḥḥ* "מיליון" = `אלפי אלפים`, כמו בספר המתים (§12).
+
+### 20.16
+`pꜣ n,tj (ḥr) sꜥꜣi̯{srj} =⟨f⟩ jr nṯr tꜣ pn pꜣ šw ⟨m⟩ ḥr(,t) jw nꜣy =f tjtwy ḥr-tp tꜣ ḏḏ.tj sntrj`
+> את המגדל אותו. הנה אל הארץ הזאת – האור שבשמים, ודמויותיו על הארץ; נותנים קטורת
+- **פירוק:** `pꜣ n,tj (ḥr) sꜥꜣi̯{srj}=⟨f⟩` – ("את המגדל אותו"); `jr nṯr tꜣ pn` – ("הנה אל הארץ הזאת"); `pꜣ šw ⟨m⟩ ḥr(,t)` – *šw* "אור" + *ḥr.t* "שמים" ("האור שבשמים"); `jw nꜣy=f tjtwy` – *twt* "פסל, דמות" (§4.4: `דְּמוּת`) ("ודמויותיו"); `ḥr-tp tꜣ` – ("על הארץ"); `ḏḏ.tj` – סביל ("נותנים"); `sntrj` – ("קטורת").
+- **תרגומים:** ה־TLA: "Was den Gott dieses Landes angeht, (das ist) das Licht/der Lichtgott 〈im〉 Himmel, wobei seine Statuen auf Erden sind. Möge Weihrauch täglich als ihre Nahrung gegeben werden" – כמו כאן.
+- **הקבלה:** [divergence] `וַיִּבְרָא אֱלֹהִים אֶת-הָאָדָם בְּצַלְמוֹ` (בראשית א:כז) – במקרא האדם הוא "צלם" האל; כאן הפסלים במקדשים הם "דמויותיו" על הארץ, והקטורת היא מזונם. *twt* = `דְּמוּת` (§4.4, מורשה).
+- **הערות:** **"אל הארץ הזאת – האור שבשמים"** – אחד הניסוחים הקרובים ביותר במוסר ל"אל אחד" של השמש: האל של מצרים הוא האור בשמים, והפסלים הרבים – דמויותיו. (תקופת אני – לפני אחנאתון או בסמוך אליו.)
+
+### 20.17
+`m kꜣy =st m-mn(,t) ⟨r⟩ sꜣrd nb{t}-ḫꜥ j:q(ꜣ)b pꜣ ꜥq j:ḏi̯ ={j} n =k mw,t =k fꜣj sw mj fꜣj =sw`
+> כמזונן בכל יום, לחזק את אדון־ההופעות. כפול את הלחם אשר נתנה לך אמך; שא אותה כפי שנשאה אותך.
+- **פירוק:** `m kꜣy=st` – ("כמזונן"); `m-mn(,t)` – ("בכל יום"); `⟨r⟩ sꜣrd` – *srwd* "לחזק" ("לחזק"); `nb{t}-ḫꜥ` – "אדון ההופעות" ("את אדון־ההופעות"); `j:q(ꜣ)b pꜣ ꜥq` – (AD Dx+6.3) ("כפול את הלחם"); `j:ḏi̯={j} n=k mw,t=k` – ("אשר נתנה לך אמך"); `fꜣj sw mj fꜣj=sw` – *fꜣi̯* "לשאת" ("שא אותה כפי שנשאה אותך").
+- **תרגומים:** ה־TLA: "… um den Herrn der Erscheinungen … zu stärken. Verdoppele … das Essen, das dir deine Mutter gegeben hat! Trage (d.h. unterstütze) sie, wie sie dich getragen hat!" – כמו כאן.
+- **הקבלה:** [equivalent] `כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ לְמַעַן יַאֲרִכוּן יָמֶיךָ` (שמות כ:יא) – ראו AD Dx+6.3.
+- **הערות:** [מקבילה: AD Dx+6.3; פפירוס סקארה 13–14] – העברית "כפול את הלחם אשר נתנה לך אמך" מועתקת.
+
+### 20.18
+`tw jri̯.y =st qnw ꜣ[t]p.ṱ m-j⟨m⟩ =k jw bw ⟨ḏd⟩ =sw wꜣḥ n =j tw≡k msi̯.ṱ m-ḫt ꜣbdw.ṱ =k nḥb =st`
+> עשתה הרבה, טעונה בך, ולא אמרה: "הנח לי!"; נולדת אחרי חודשיך; רתמה היא
+- **פירוק:** `tw jri̯.y=st qnw` – ("עשתה הרבה"); `ꜣ[t]p.ṱ m-j⟨m⟩=k` – ("טעונה בך"); `jw bw ⟨ḏd⟩=sw` – ("ולא אמרה"); `wꜣḥ n=j` – *wꜣḥ* "להניח" ("הנח לי!"); `tw≡k msi̯.ṱ m-ḫt ꜣbdw.ṱ=k` – ("נולדת אחרי חודשיך"); `nḥb=st` – ("רתמה היא").
+- **תרגומים:** ה־TLA: "Sie hat sich abgemüht …, mit dir beladen …, ohne daß sie 〈gesagt hat〉: ‚Laß von mir ab!‘ … Du bist nach deinen Monaten geboren. Sie hat sich wiederum … angeschirrt" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+6.4–6.5] – D: "ולא אמרה: '[אוף]!'?"; B ו־S: "הנח לי!".
+
+### 20.19
+`sw m-rʾ-ꜥ mndjdj =st m rʾ =k m 3 rnp,t jw =⟨st⟩ r(w)d.ṱ f{ꜣn}⟨t⟩ ḥs =k bw f{ꜣn}⟨t⟩ jb =⟨st⟩ (r)-ḏd jri̯.y =j`
+> את עצמה שוב: שדיה בפיך שלוש שנים, כשהיא מתמידה; נגעלה צואתך – לא נגעל לבה, לאמור: "אעשה
+- **פירוק:** `sw m-rʾ-ꜥ` – ("את עצמה שוב"); `mndjdj=st m rʾ=k` – ("שדיה בפיך"); `m 3 rnp,t` – ("שלוש שנים"); `jw=⟨st⟩ r(w)d.ṱ` – *rwd* "להתמיד" ("כשהיא מתמידה"); `f{ꜣn}⟨t⟩ ḥs=k` – *fnṯ* "להיגעל" + *ḥs* "צואה" ("נגעלה צואתך"); `bw f{ꜣn}⟨t⟩ jb=⟨st⟩` – ("לא נגעל לבה"); `(r)-ḏd jri̯.y=j` – ("לאמור: "אעשה").
+- **תרגומים:** ה־TLA: "Ihre Brüste waren in deinem Mund für drei Jahre, während 〈sie〉 durchhielt … Dein Kot war ekelhaft; (aber) 〈ihr〉 Herz ekelte (sich) nicht mit den Worten: ‚Was soll ich machen?‘" – כמו כאן; "מה" בראש 20.20.
+- **הקבלה:** [equivalent] `וַתֵּינֶק אֶת-בְּנָהּ עַד-גָמְלָהּ אֹתוֹ` (שמואל א א:כג) – ראו AD Dx+6.5.
+- **הערות:** [מקבילה: AD Dx+6.5–6.6] – "לבה (לא היה) לומר לי: 'לָמָּה?'"; כאן השלילה כתובה, ו"נגעלה צואתך" מוסיף פרט מוחשי מעולם האמהות.
+
+### 20.20
+`jḫ ḏi̯{.tw} =sw ⟨tw⟩ r ꜥ,t-sbꜣy m-ḫt sbꜣy.tw =k r zẖꜣ,ww jw =st mn.ṱ r-ḥr(,j) =kwj m-mn(,t) ẖri ꜥq,w`
+> מה?". נתנה אותך לבית־הספר, כשלומדת בכתבים; נשארת היא עליך בכל יום, עם לחם
+- **פירוק:** `jḫ` – "מה?" ("מה?"); `ḏi̯{.tw}=sw ⟨tw⟩` – ("נתנה אותך"); `r ꜥ,t-sbꜣy` – *ꜥ.t-sbꜣ* "בית־הספר" (§14.5.4) ("לבית־הספר"); `m-ḫt sbꜣy.tw=k` – *sbꜣ*, סביל ("כשלומדת"); `r zẖꜣ,ww` – ("בכתבים"); `jw=st mn.ṱ` – *mn* "להישאר" ("נשארת היא"); `r-ḥr(,j)=kwj` – ("עליך"); `m-mn(,t)` – ("בכל יום"); `ẖri ꜥq,w` – ("עם לחם").
+- **תרגומים:** ה־TLA: "Sie hat dich in die Schule gebracht …, als du in den Schriften unterrichtet wurdest, wobei sie täglich für dich sorgte (?; wörtl.: über dir … blieb) mit Brot und Bier aus ihrem Haus" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+6.6] – "[נתנה] [ש]תלומד [בכתב]". **"עם לחם ושכר מביתה"** – התלמיד בבית הספר קיבל את מזונו מן הבית; בתיאורי בית הספר המצרי (מוסר חתי) זו תמונה חוזרת.
+
+### 21.1
+`ḥ(n)q{n}(,t) m pr =st tw≡k ⟨m⟩ mnḥ jri̯.y =k n =k ḥm,t tw≡k grg.ṱ m pr =k jmm jr,t.ṱ =k`
+> ושֵׁכָר מביתה. נער אתה? – קח לך אשה. מכונן אתה בביתך? – תן את עינך
+- **פירוק:** `ḥ(n)q{n}(,t)` – ("ושֵׁכָר"); `m pr=st` – ("מביתה"); `tw≡k ⟨m⟩ mnḥ` – *mnḥ* "נער (לא נשוי)" ("נער אתה?"); `jri̯.y=k n=k ḥm,t` – (16.1) ("קח לך אשה"); `tw≡k grg.ṱ m pr=k` – *grg* "לכונן (בית)" ("מכונן אתה בביתך?"); `jmm jr,t.ṱ=k` – ("תן את עינך").
+- **תרגומים:** ה־TLA: "Du bist ein junger Mann/(unverheirateter) Bursche? (Dann) sollst du dir eine Ehefrau zulegen. Du bist (schon) mit deinem Haushalt ausgestattet? (Dann) richte dein Augenmerk …" – כמו כאן.
+- **הערות:** *mnḥ* – `נער` (מלה רביעית ל"צעיר", אחרי `עלם`, `בחור`, `צעיר`): הצעיר הלא נשוי.
+
+### 21.2
+`n pꜣ msi̯.ṱ{n} =k pꜣ šdi̯ =k nb{.t} m-my.tj jri̯ mw,t =k m-ḏi̯.ꜣyt ṯꜣy =st n =k`
+> אל לידתך, אל כל גידולך כמו כן, אשר עשתה אמך. אל תניח שתגנה אותך,
+- **פירוק:** `n pꜣ msi̯.ṱ{n}=k` – ("אל לידתך"); `pꜣ šdi̯=k nb{.t}` – *šdi̯* "להוציא; לגדל (ילד)" ("אל כל גידולך"); `m-my.tj` – ("כמו כן"); `jri̯ mw,t=k` – ("אשר עשתה אמך"); `m-ḏi̯.ꜣyt ṯꜣy=st n=k` – (AD Dx+6.7) ("אל תניח שתגנה אותך").
+- **תרגומים:** ה־TLA: "… auf das dich-Gebären und ebenso auf jedes dich-Aufziehen, was deine Mutter getan hat … Gib keinen Anlaß, daß sie dich tadelt" – כמו כאן.
+- **הערות:** *šdi̯* – `הוציא` (AD Dx+5.4, AN 16.16) וכאן "גידול": פיצול לפי המובן.
+
+### 21.3
+`mtw =st tm fꜣj ꜥ.wj.du =st n pꜣ nṯr mtw =f sḏm sbḥ =st jmi̯ =k w(n)m ꜥq,w`
+> ושלא תרים את זרועותיה אל האל, וישמע את צעקתה. אל תאכל לחם
+- **פירוק:** `mtw=st tm fꜣj ꜥ.wj.du=st` – (AD Dx+7.1) ("ושלא תרים את זרועותיה"); `n pꜣ nṯr` – ("אל האל"); `mtw=f sḏm` – ("וישמע"); `sbḥ=st` – *sbḥ* "צעקה" (17.2) ("את צעקתה"); `jmi̯=k w(n)m ꜥq,w` – ("אל תאכל לחם").
+- **תרגומים:** ה־TLA: "… daß sie ihre Arme {nicht} zu dem (persönlichen) Gott erhebt, (und) daß er ihr Geschrei (er)hört. Du sollst keine Speisen essen …" – כמו כאן.
+- **הקבלה:** [equivalent] `כִּי אִם צָעֹק יִצְעַק אֵלַי שָׁמֹעַ אֶשְׁמַע צַעֲקָתוֹ` (שמות כב:כב) – ראו AD Dx+7.1; כאן "צעקתה" כמו במקרא.
+- **הערות:** [מקבילה: AD Dx+7.1].
+
+### 21.4
+`jw kꜣy ꜥḥꜥ mtw =k tm jꜣwi̯ n =f ḏr,t.ṱ =k ⟨j⟩r pꜣ ꜥq,w sw d(j) r-(n)ḥḥ jw r(m)ṯ`
+> כשאחר עומד, ולא תושיט לו את ידך. הנה הלחם – כאן הוא לנצח, ובני האדם –
+- **פירוק:** `jw kꜣy ꜥḥꜥ` – ("כשאחר עומד"); `mtw=k tm jꜣwi̯ n=f ḏr,t.ṱ=k` – (AD Dx+7.2) ("ולא תושיט לו את ידך"); `⟨j⟩r pꜣ ꜥq,w` – ("הנה הלחם"); `sw d(j)` – ("כאן הוא"); `r-(n)ḥḥ` – ("לנצח"); `jw r(m)ṯ` – ("ובני האדם").
+- **תרגומים:** ה־TLA: "Was die Speisen angeht: sie sind hier für immer, während ein Mensch es nicht ist" – כמו כאן.
+- **הקבלה:** [equivalent] `דּוֹר הֹלֵךְ וְדוֹר בָּא וְהָאָרֶץ לְעוֹלָם עֹמָדֶת` (קהלת א:ד) – ראו AD Dx+7.2.
+- **הערות:** [מקבילה: AD Dx+7.2] – D "בכל יום", B "לנצח".
+
+### 21.5
+`pꜣ n,tj bn sw wnn pꜣ wꜥ wsr jw kꜣy nmḥ jw pꜣ ꜥq,w mn`
+> הם אשר אינם. האחד – עשיר, והאחר – דל; והלחם נשאר,
+- **פירוק:** `pꜣ n,tj bn sw wnn` – ("הם אשר אינם"); `pꜣ wꜥ wsr` – *wsr* "להיות עשיר", סטטיב ("האחד – עשיר"); `jw kꜣy nmḥ` – ("והאחר – דל"); `jw pꜣ ꜥq,w mn` – ("והלחם נשאר").
+- **תרגומים:** ה־TLA: "(Auch) wenn der eine reich und ein anderer arm ist, die Speisen bleiben …" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+7.2–7.3] – D: "אחד הולך, כש[אחר] [נשאר]"; B משנה: עשיר ודל.
+
+### 21.6
+`jri̯.y =f ⟨n⟩? sn.nw jr pꜣ wsr m trj snf sw ⟨m⟩ qꜣ~rw~jw m tꜣ rnp,t m-jri̯ ꜥꜣf`
+> עושה הוא (לו) עמית. הנה העשיר בעת אשתקד – נווד הוא השנה. אל תאכל בגרגרנות
+- **פירוק:** `jri̯.y=f ⟨n⟩? sn.nw` – ("עושה הוא (לו) עמית"); `jr pꜣ wsr` – ("הנה העשיר"); `m trj snf` – ("בעת אשתקד"); `sw ⟨m⟩ qꜣ~rw~jw` – ("נווד הוא"); `m tꜣ rnp,t` – ("השנה"); `m-jri̯ ꜥꜣf` – ("אל תאכל בגרגרנות").
+- **תרגומים:** ה־TLA: "… damit sie die Rolle des Gefährten wahrnehmen (?) … Was den Reichen im Laufe des vergangenen Jahres angeht …, er ist ein Vagabund in diesem Jahr. Sei nicht gierig" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+7.3].
+
+### 21.7
+`r mḥ ẖ,t =k jw bw rḫ ⟨pḥ.wj⟩ =k (m)-my,tj? my,tj? jyꜣj pꜣy =k wn ḏi̯ ={j} n =k kꜣy nfr`
+> למלא את בטנך, כשאינך יודע את קצך; כמו כן – כבא הם נכסיך; ייתן לך אחר טוב.
+- **פירוק:** `r mḥ ẖ,t=k` – ("למלא את בטנך"); `jw bw rḫ ⟨pḥ.wj⟩=k` – ("כשאינך יודע את קצך"); `(m)-my,tj? my,tj? jyꜣj` – "כמו כן; כבא" ("כמו כן – כבא"); `pꜣy=k wn` – ("הם נכסיך"); `ḏi̯={j} n=k kꜣy nfr` – ("ייתן לך אחר טוב").
+- **תרגומים:** ה־TLA: "… weil {deine Kraft} 〈dein Ende〉 ebenfalls (?) unbekannt ist. Dein Vermögen ist wie etwas, das kommt (und geht) … Ein anderer könnte dir Gutes geben" – כמו כאן.
+- **הקבלה:** [equivalent] `כִּי גַּם לֹא יֵדַע הָאָדָם אֶת עִתּוֹ` (קהלת ט:יב) – ראו AD Dx+7.4.
+- **הערות:** [מקבילה: AD Dx+7.4].
+
+### 21.8
+`rwjꜣj pꜣ ḫd n pꜣ mw ⟨n⟩ snf sw ⟨m⟩ kꜣy ꜥ m tꜣ rnp,t wꜣḏ-wrj⟨.pl⟩`
+> סר אפיק המים של אשתקד; בפלג אחר הוא השנה. הירוקים־הגדולים
+- **פירוק:** `rwjꜣj` – ("סר"); `pꜣ ḫd n pꜣ mw` – ("אפיק המים"); `⟨n⟩ snf` – ("של אשתקד"); `sw ⟨m⟩ kꜣy ꜥ` – ("בפלג אחר הוא"); `m tꜣ rnp,t` – ("השנה"); `wꜣḏ-wrj⟨.pl⟩` – ("הירוקים־הגדולים").
+- **תרגומים:** ה־TLA: "Der Flußlauf des Wassers vom (?) vergangenen Jahr ist weggezogen … Er ist ein anderer Wasserarm … in diesem Jahr. Große Wasserflächen …" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+7.5] – B מוסיף "אחר".
+
+### 21.9
+`ꜥꜣ.wy ḫpr m šw,w wḏb,y ḫpr m dwꜣ,wwt bw ḫpr r(m)ṯ ⟨m⟩ wꜥ`
+> הגדולים נהיו לארץ צחיחה, הגדות נהיו למעמקים. אין בני האדם נהיים ל(עניין) אחד:
+- **פירוק:** `ꜥꜣ.wy` – ("הגדולים"); `ḫpr m šw,w` – *šw.w* "ארץ יבשה" ("נהיו לארץ צחיחה"); `wḏb,y` – *wḏb* "גדה" ("הגדות"); `ḫpr m dwꜣ,wwt` – ("נהיו למעמקים"); `bw ḫpr r(m)ṯ` – ("אין בני האדם נהיים"); `⟨m⟩ wꜥ` – ("ל(עניין) אחד").
+- **תרגומים:** ה־TLA: "Große Wasserflächen sind zu trockenem Gebiet geworden. Uferland ist zu Tief(wasser) geworden. Ein Mensch entwickelt sich nicht 〈auf〉 eine einzige Art" – כמו כאן.
+- **הקבלה:** [equivalent] `יָשֵׂם מִדְבָּר לַאֲגַם-מַיִם` (תהלים קז:לה) – הפיכת המים ליבשה ולהפך; במקרא – מעשה האל, כאן – מהלך הנהר. מוטיב משותף.
+- **הערות:** [מקבילה: AD Dx+7.5–7.6]. `ארץ צחיחה` – `יבשה` / `חרבה` שמורים למלה *šwi̯* (§11.4); *šw.w* קרובה לה, ואנו בוחרים מלה ניטרלית.
+
+### 21.10
+`sḫr.w sw (ḥr) wšb ⟨n⟩ nb{.t}-ꜥnḫ jmm jr,t.ṱ =k ⟨r⟩? pꜣy =k wn ḥꜥꜣ m-rʾ-pw qꜣj`
+> עניין – עונה הוא לאדון־החיים. תן את עינך על נכסיך, שפלים או רמים.
+- **פירוק:** `sḫr.w` – ("עניין"); `sw (ḥr) wšb` – *wšb* "לענות" (22.13: `ואז ענה`) ("עונה הוא"); `⟨n⟩ nb{.t}-ꜥnḫ` – "אדון החיים" ("לאדון־החיים"); `jmm jr,t.ṱ=k` – ("תן את עינך"); `⟨r⟩? pꜣy=k wn` – ("על נכסיך"); `ḥꜥꜣ` – *ḥwꜥ* "שפל, קצר" ("שפלים"); `m-rʾ-pw qꜣj` – ("או רמים").
+- **תרגומים:** ה־TLA: "Er ist dem Herrn des Lebens Antwort schuldig. (?) Halte dein Auge 〈auf〉 dein Vermögen, sei es klein … oder groß" – כמו כאן.
+- **הערות:** [מקבילה: AD Dx+7.6] – D: "מעורב הוא בחיים שניים" (*šbn m ꜥnḫ 2.nw*); B: "עונה הוא לאדון־החיים" (*wšb n nb-ꜥnḫ*) – שני הנוסחים נשמעים דומה (*šbn* / *wšb*; *ꜥnḫ* בשניהם) ואחד מהם שיבוש של השני. "אדון־החיים" – כינוי לאל (ולארון המתים): האדם עומד לדין. *wšb* כפועל – `ענה` (`השיב` הוא *ꜥn*), כאן במובן "נותן דין וחשבון" (ה־TLA).
+
+## בבית אחר, בהמון ובבית הדין (21.11–21.20)
+
+### 21.11
+`bn nfr jwnꜣ šm m-ḥr =f dgꜣsꜣj =k ⟨r⟩ s,t nmt,t jmi̯ =k wstn`
+> לא טוב ללכת לפניו; תצעד אל מקום הצעדה. אל תצעד חופשי
+- **פירוק:** `bn nfr` – ("לא טוב"); `jwnꜣ` – שלילה כפולה (כתיב) – לא תורגמה; `šm m-ḥr=f` – ("ללכת לפניו"); `dgꜣsꜣj=k ⟨r⟩ s,t nmt,t` – (19.13) ("תצעד אל מקום הצעדה"); `jmi̯=k wstn` – ("אל תצעד חופשי").
+- **תרגומים:** ה־TLA: "Draufloszugehen ist nicht gut. Du sollst nach der üblichen Vorgehensweise … auftreten. Du sollst dir keine Freiheiten mit einem Mann in {deinem} 〈seinem〉 Haus erlauben" – כמו כאן.
+- **הערות:** [מקבילה: D x+7,7 (AN 13.x+3)] – "אין טוב בהליכה לפניו; תצעד אל מקום הצעדה": הפסוק שבו מצטרפים שני העדים; כאן הוא חוזר בשלמותו.
+
+### 21.12
+`r(m)ṯ m pr ={k} =⟨f⟩ ꜥq =k jw =k smy.ṱ wnn =f (ḥr) ḏd n =k jꜣtw.ṱ m rʾ =f jw =k pw~ṯꜣ.ṱ`
+> אצל אדם בביתו; תיכנס אחרי שהודיעו עליך. יאמר לך: "מהולל!" בפיו, כשאתה נלעג
+- **פירוק:** `r(m)ṯ m pr={k}=⟨f⟩` – ("אצל אדם בביתו"); `ꜥq=k` – ("תיכנס"); `jw=k smy.ṱ` – *smj* "להודיע", סטטיב ("אחרי שהודיעו עליך"); `wnn=f (ḥr) ḏd n=k` – ("יאמר לך"); `jꜣtw.ṱ` – *jꜣw* "להלל" ("מהולל!"); `m rʾ=f` – ("בפיו"); `jw=k pw~ṯꜣ.ṱ` – *pwṯꜣ* "ללעוג" ("כשאתה נלעג").
+- **תרגומים:** ה־TLA: "(Und) du wirst (erst) eintreten, wenn du angemeldet bist. (Denn auch wenn) er dir ‚du Gepriesener!‘ (d.h. Willkommen!) mit seiner Zunge … sagt, bist du doch in seinen Gedanken verspottet" – כמו כאן.
+- **הקבלה:** [equivalent] `בְּפִיו שָׁלוֹם אֶת-רֵעֵהוּ יְדַבֵּר וּבְקִרְבּוֹ יָשִׂים אָרְבּוֹ` (ירמיהו ט:ז) – שלום בפה ולעג בלב; מוטיב משותף.
+
+### 21.13
+`m sḫr.w =f ḏḏ =tw pꜣ ⟨šb,w⟩ ⟨n⟩ pꜣ msdd ⟨ḏfꜣ,w⟩ n jyi̯ ⟨jw⟩? bw ꜥš.jw n =f`
+> בעצתו. נותנים מנה לשנוא, מחיה לבא בלי שקראו לו.
+- **פירוק:** `m sḫr.w=f` – ("בעצתו"); `ḏḏ=tw` – ("נותנים"); `pꜣ ⟨šb,w⟩` – *šbw* "מנה" ("מנה"); `⟨n⟩ pꜣ msdd` – ("לשנוא"); `⟨ḏfꜣ,w⟩` – *ḏfꜣw* "מחיה" (§14.5.5) ("מחיה"); `n jyi̯` – ("לבא"); `⟨jw⟩? bw ꜥš.jw n=f` – ("בלי שקראו לו").
+- **תרגומים:** ה־TLA: "Man wird … die Nahrung dem Unerwünschten … geben und … Speisen dem, der uneingeladen … kommt" – כמו כאן.
+
+### 21.14
+`⟨m-jri̯⟩ sḫsḫ ⟨r⟩ pḥww pꜣ ⟨pḥ⟩ tw jmm sw n pꜣ nṯr wḥꜣm =k sw m-mn,t n pꜣ nṯr`
+> אל תחיש לתקוף את התוקף אותך: תן אותו לאל; חזור עליו בכל יום לאל,
+- **פירוק:** `⟨m-jri̯⟩ sḫsḫ` – *sḫsḫ* "למהר" ("אל תחיש"); `⟨r⟩ pḥww` – (15.12) ("לתקוף"); `pꜣ ⟨pḥ⟩ tw` – ("את התוקף אותך"); `jmm sw n pꜣ nṯr` – ("תן אותו לאל"); `wḥꜣm=k sw` – ("חזור עליו"); `m-mn,t` – ("בכל יום"); `n pꜣ nṯr` – ("לאל").
+- **תרגומים:** ה־TLA: "Beeile dich nicht, 〈um〉 den anzugreifen, … der dich 〈angegriffen hat〉! Überlaß … ihn dem (persönlichen) Gott! Du sollst ihn täglich dem … Gott erneut melden" – כמו כאן.
+- **הקבלה:** [equivalent] `אַל-תֹּאמַר אֲשַׁלְּמָה-רָע; קַוֵּה לַיהוָה וְיֹשַׁע לָךְ` (משלי כ:כב) – אל תנקום, השאר זאת לאל; אותה עצה בדיוק, מוטיב משותף (ובמוסר אמנמופה, AM 22.7: `שב לך בזרועות האל`). גם `לִי נָקָם וְשִׁלֵּם` (דברים לב:לה).
+
+### 21.15
+`jw dwꜣ,ww my,tj pꜣ-hꜣrw j:jri̯ =k ptrj pꜣ jri̯ ={j} pꜣ nṯr jw`
+> והמחר – כהיום; תראה את אשר יעשה האל, כש
+- **פירוק:** `jw dwꜣ,ww` – ("והמחר"); `my,tj pꜣ-hꜣrw` – ("כהיום"); `j:jri̯=k ptrj` – צורת הדגשה + *ptr* "לראות" ("תראה"); `pꜣ jri̯={j} pꜣ nṯr` – ("את אשר יעשה האל"); `jw` – ("כש").
+- **תרגומים:** ה־TLA: "… wobei der morgige Tag ähnlich wie der heutige ist … (Aber erst) wenn er den geschunden haben wird, der dich geschunden hat, wirst du sehen, was der … Gott getan hat" – כמו כאן.
+
+### 21.16
+`ḥtꜣ =f pꜣ ḥtꜣ tw jmi̯ =k ꜥq m ꜥšꜣ,t jw gmi̯ =k sw ṯsj.ṱ`
+> יקרע הוא את הקורע אותך. אל תיכנס אל ההמון, כשאתה מוצא אותו ערוך
+- **פירוק:** `ḥtꜣ=f` – *ḥtꜣ* "לקרוע (לסחבות)" ("יקרע הוא"); `pꜣ ḥtꜣ tw` – ("את הקורע אותך"); `jmi̯=k ꜥq` – ("אל תיכנס"); `m ꜥšꜣ,t` – *ꜥšꜣ.t* "המון" ("אל ההמון"); `jw gmi̯=k sw` – ("כשאתה מוצא אותו"); `ṯsj.ṱ` – *ṯsi̯* "להיערך", סטטיב ("ערוך").
+- **תרגומים:** ה־TLA: "Du sollst nicht in eine Menschenmenge hineingehen, wenn du festgestellt hast, daß sie angesichts einer Prügelei versammelt/aufgestellt ist" – כמו כאן.
+- **הערות:** [מקבילה: פפירוס דיר אל־מדינה 1, x+8,4; פפירוס גימה 1.1] – עצת ההמון מופיעה בשני העדים בשורות שאבדו בבולאק 4 (14.1–5).
+
+### 21.17
+`m-bꜣḥ qnqn m-jri̯ snj m swꜣ,ww nb{.t} wḏꜣ =k r pꜣy =sn ⟨wbn⟩`
+> לפני מכות. אל תחלוף בכל סביבותיהם – תהיה שלם מן הפציעה שלהם,
+- **פירוק:** `m-bꜣḥ qnqn` – *qnqn* "להכות" (14.15) ("לפני מכות"); `m-jri̯ snj` – *zni̯* "לחלוף" (16.14) ("אל תחלוף"); `m swꜣ,ww nb{.t}` – ("בכל סביבותיהם"); `wḏꜣ=k` – ("תהיה שלם"); `r pꜣy=sn ⟨wbn⟩` – *wbn* "פצע" ("מן הפציעה שלהם").
+- **תרגומים:** ה־TLA: "Geh (auch) nicht irgendwo in der Umgebung vorbei, damit du vor … den Verletzungen … bewahrt bleibst" – כמו כאן.
+
+### 21.18
+`tm =w ṯꜣy.ṱ =k r tꜣ qnb,t m-bꜣḥ sr.y m-ḫt jri̯ mtrtw`
+> פן ייטלו אותך אל מועצת־השופטים לפני השרים, אחרי שנעשתה עדות.
+- **פירוק:** `tm=w ṯꜣy.ṱ=k` – *tm* + *ṯꜣi̯* "ליטול" ("פן ייטלו אותך"); `r tꜣ qnb,t` – (16.17) ("אל מועצת־השופטים"); `m-bꜣḥ sr.y` – ("לפני השרים"); `m-ḫt jri̯ mtrtw` – *mtr* "עדות" ("אחרי שנעשתה עדות").
+- **תרגומים:** ה־TLA: "(und) damit man dich nicht vor Gericht schleppt im Angesicht der hohen Beamten, wenn eine Zeugenaussage gemacht wird" – כמו כאן.
+
+### 21.19
+`j:jri̯ rwj r r(m)ṯ rq,ꜣy jw ḥꜣ,ty gr{rʾ} m-ẖnw pꜣ`
+> עשה הסתלקות מאנשים עוינים, כשהלבב שותק בתוך ה
+- **פירוק:** `j:jri̯ rwj` – (18.6–18.7) ("עשה הסתלקות"); `r r(m)ṯ rq,ꜣy` – ("מאנשים עוינים"); `jw ḥꜣ,ty gr{rʾ}` – *gr* "לשתוק", סטטיב ("כשהלבב שותק"); `m-ẖnw pꜣ` – ("בתוך ה").
+- **תרגומים:** ה־TLA: "Halte (dich) fern von rebellierenden Leuten, wobei das Herz inmitten der Menge still ist" – כמו כאן.
+- **הערות:** "הלבב השותק" – השותק (*gr*) כמידת האדם המושלם (17.1).
+
+### 21.20
+`mšꜥ bw ṯꜣy =tw kꜣy r tꜣ qnb,t bw snḥ =tw bw-rḫ≡j sḥtp`
+> קהל. אין נוטלים אחר אל מועצת־השופטים; אין כובלים את מי־שאינני־מכיר. רַצֵּה
+- **פירוק:** `mšꜥ` – *mšꜥ* "קהל, פלוגה" ("קהל"); `bw ṯꜣy=tw kꜣy` – ("אין נוטלים אחר"); `r tꜣ qnb,t` – ("אל מועצת־השופטים"); `bw snḥ=tw` – *snḥ* "לכבול" ("אין כובלים"); `bw-rḫ≡j` – "מי־שאינני־מכיר" (שם עצם) ("את מי־שאינני־מכיר"); `sḥtp` – *sḥtp* "לרצות", ציווי ("רַצֵּה").
+- **תרגומים:** ה־TLA: "Man schleppt keinen Fremden … vor Gericht. Man fesselt keinen Unbekannten (wörtl.: einen Ich-kenne-(ihn)-nicht). Stelle den Ach-Geist/Dämon zufrieden!" – כמו כאן.
+- **הערות:** **"מי־שאינני־מכיר"** (*bw-rḫ=j*) – שם עצם מצרי מן המשפט "אינני מכיר (אותו)": האלמוני. מי שעומד מן הצד – אין מי שיזהה אותו ויגרור אותו לדין.
+
+## האח, האשה והממונה (22.1–22.13)
+
+### 22.1
+`⟨ꜣḫ⟩ jri̯ mri̯.n =f wꜥb tw n =f ⟨m⟩ tꜣy =f b,tw wḏꜣ =k r nꜣy =f wgꜣgg qn,w zꜣw ⟨tw⟩ ⟨r⟩ jꜣq,w nb{.t} pꜣ tp{t}-n-jꜣ,tw`
+> את האָח; עשה את אשר אהב, היטהר לו מתועבתו – תהיה שלם מפגיעותיו הרבות. הישמר מכל חורבן; הבהמה
+- **פירוק:** `⟨ꜣḫ⟩` – *ꜣḫ* "רוח המת המזוכה" (§4.1: `אָח`) ("את האָח"); `jri̯ mri̯.n=f` – ("עשה את אשר אהב"); `wꜥb tw n=f` – *wꜥb* "להיטהר" ("היטהר לו"); `⟨m⟩ tꜣy=f b,tw` – ("מתועבתו"); `wḏꜣ=k` – ("תהיה שלם"); `r nꜣy=f wgꜣgg qn,w` – (20.2) ("מפגיעותיו הרבות"); `zꜣw ⟨tw⟩ ⟨r⟩ jꜣq,w nb{.t}` – *jꜣqw* "חורבן" ("הישמר מכל חורבן"); `pꜣ tp{t}-n-jꜣ,tw` – "מבחר הבהמות" ("הבהמה").
+- **תרגומים:** ה־TLA: "Stelle den Ach-Geist/Dämon zufrieden! Tue das, was er mag! Halte dich seinetwegen rein 〈von〉 dem, was er verabscheut, damit du wohlbehalten vor den vielen von ihm verursachten Schädigungen sein wirst. Hüte 〈dich vor〉 jeglichem Schaden!" – כמו כאן; ה־TLA "Dämon".
+- **הערות:** [סטייה מן הנוסחה: ꜣḫ "אָח", רוח המת; אין כאן השוואה] **"האָח"** (*ꜣḫ*) – רוח מת, שיכולה להזיק לחיים: היא שגונבת את הבהמה ומזיקה בגורן (22.2) ומביאה מהומה לבית (22.3). את המתים צריך "לרצות" במנחה ובטהרה. *wꜥb* – `טהור` (`נָקִי` לעולם לא).
+
+### 22.2
+`jṯꜣy m sḫ,t mntwf jri̯ my,tj jr jqꜣ{,tw} ⟨m⟩ ḏnw m sḫ,t pꜣ ꜣḫ ḫr =tw m-r(ʾ)-{n}⟨ꜥ⟩ wnn =f`
+> השלולה בשדה – הוא העושה כמוה; הנה ההפסד בגורן שבשדה – "האָח!" אומרים גם כן. כשהוא נותן
+- **פירוק:** `jṯꜣy` – *jṯꜣ* "לשלול, לגנוב", סטטיב (AD Dx+2.0) ("השלולה"); `m sḫ,t` – ("בשדה"); `mntwf jri̯ my,tj` – ("הוא העושה כמוה"); `jr jqꜣ{,tw}` – *jqꜣt* "הפסד" (20.9) ("הנה ההפסד"); `⟨m⟩ ḏnw m sḫ,t` – *ḏnw* "גורן" ("בגורן שבשדה"); `pꜣ ꜣḫ` – ("האָח"); `ḫr=tw m-r(ʾ)-{n}⟨ꜥ⟩` – ("אומרים גם כן"); `wnn=f` – ("כשהוא").
+- **תרגומים:** ה־TLA: "Das domestizierte Kleinvieh ist vom/auf dem Feld gestohlen worden? Er ist es, der so etwas tut. Was Schäden … 〈auf〉 dem Dreschplatz auf dem Feld angeht: ‚(Das ist) der Ach-Geist/Dämon!‘ sagt man auch" – כמו כאן.
+
+### 22.3
+`(ḥr) ḏi̯.t ẖny m pr ={f} jw ḥꜣ,ty⟨.pl⟩ (ḥr)? tjmḥ st (ḥr) nḥi̯.ṱ =f r-ḏr,ww m-rʾ-ꜥ jmi̯ =k r(w)d z(,t)-ḥm,t m pr =st jw =k rḫ.ṱ mnḫ(,t) =sw`
+> מהומה בבית, הלבבות מתפלגים, ומבקשים אותו כולם גם כן. אל תפקח על אשה בביתה, כשאתה יודע את מעלתה.
+- **פירוק:** `(ḥr) ḏi̯.t ẖny` – *ẖny* "מהומה" ("נותן מהומה"); `m pr={f}` – ("בבית"); `jw ḥꜣ,ty⟨.pl⟩ (ḥr)? tjmḥ` – *tjmḥ* "להתפלג" ("הלבבות מתפלגים"); `st (ḥr) nḥi̯.ṱ=f` – *nḥi̯* "לבקש" ("ומבקשים אותו"); `r-ḏr,ww m-rʾ-ꜥ` – ("כולם גם כן"); `jmi̯=k r(w)d` – *rwḏ* "לפקח" ("אל תפקח"); `z(,t)-ḥm,t m pr=st` – ("על אשה בביתה"); `jw=k rḫ.ṱ mnḫ(,t)=sw` – *mnḫ.t* "מעלה" ("כשאתה יודע את מעלתה").
+- **תרגומים:** ה־TLA: "Wenn er Unruhe in {s}einem Haus verursacht, wenden die Herzen sich … ab … Auch dann flehen sie … ihn alle zusammen an. Du sollst eine Frau nicht in ihrem Haus kontrollieren, wenn du ihre Tüchtigkeit kennst!" – כמו כאן.
+- **הקבלה:** [equivalent] `בָּטַח בָּהּ לֵב בַּעְלָהּ; וְשָׁלָל לֹא יֶחְסָר` (משלי לא:יא) – האשה המוכשרת שבעלה סומך עליה; מוטיב משותף.
+- **הערות:** [מקבילה: פפירוס גימה 2.1–2.2] – ושם גם תאריך בין השורות. **"אל תפקח על אשה בביתה"** – הבית הוא תחומה של האשה, "גברת הבית" (*nb.t pr*); הבעל המתערב בו מביא מהומה.
+
+### 22.4
+`m-jri̯ ḏd n =sst sw tnj jni̯ n =n j:ḏi̯.w =st r tꜣ s,t mnḫ(.t) j:nw ⟨m⟩ jr,t.ṱ =k jw =k gr.ṱ ꜥmꜣm =k nꜣy =st`
+> אל תאמר לה: "היכן הוא? הביאי לנו!" – כשהיא שמה אותו במקום המצוין. הבט בעיניך כשאתה שותק – תכיר את
+- **פירוק:** `m-jri̯ ḏd n=sst` – ("אל תאמר לה"); `sw tnj` – "היכן הוא?" ("היכן הוא?"); `jni̯ n=n` – ("הביאי לנו"); `j:ḏi̯.w=st` – צורת הדגשה ("כשהיא שמה אותו"); `r tꜣ s,t mnḫ(.t)` – ("במקום המצוין"); `j:nw ⟨m⟩ jr,t.ṱ=k` – ("הבט בעיניך"); `jw=k gr.ṱ` – ("כשאתה שותק"); `ꜥmꜣm=k` – ("תכיר"); `nꜣy=st` – ("את").
+- **תרגומים:** ה־TLA: "Sag ihr nicht: ‚Wo ist es? Bring (es) uns!‘ (Denn) an die richtige … Stelle hat sie (es) gelegt. Beobachte mit deinem Auge, während du schweigst, damit du ihre Stärken erkennst" – כמו כאן; *tnj* "היכן" – `היכן` (`איפה` שמורה לאֵיפָה, §5.2).
+
+### 22.5
+`tj~rʾ rš,wt jw ḏr,t⟨.ṱ⟩ =k ḥnꜥ =st qn,w d(j) jw bw rḫ =w j:jri̯ pꜣ z ꜣbb ḏi̯.t ẖny m pr =f jw bw gmi̯ =f pꜣy =f`
+> חריצותה; שמחה – כשידך עם ידה. רבים כאן שאינם יודעים. יחדל האיש לעשות מהומה בביתו, כשאינו מוצא את
+- **פירוק:** `tj~rʾ` – *tjr* "חריצות" (15.17) ("חריצותה"); `rš,wt` – ("שמחה"); `jw ḏr,t⟨.ṱ⟩=k ḥnꜥ=st` – ("כשידך עם ידה"); `qn,w d(j)` – ("רבים כאן"); `jw bw rḫ=w` – ("שאינם יודעים"); `j:jri̯ pꜣ z ꜣbb` – *ꜣb* "לחדול" (14.18) ("יחדל האיש"); `ḏi̯.t ẖny m pr=f` – ("לעשות מהומה בביתו"); `jw bw gmi̯=f pꜣy=f` – ("כשאינו מוצא את").
+- **תרגומים:** ה־TLA: "(Es herrscht) Freude, wenn deine Hand in der ihren ist … Hier sind viele, die (das) nicht wissen. Der Mann soll vermeiden, Unruhe in seinem Haus zu verbreiten …, (und zwar) auch dann, wenn er ihren Anfang … nicht findet" – כמו כאן.
+- **הערות:** **"שמחה – כשידך עם ידה"** – אחד המשפטים היפים במוסר על הנישואים: לא שלטון אלא יד ביד.
+
+### 22.6
+`ḥꜣwt,tj m-rʾ-ꜥ jṯꜣy nb{.t} grg m pr smn ḥꜣ,ty ꜣs jmi̯ =⸢k⸣ šm m-sꜣ z(,t)-ḥm,t m-ḏi̯.ꜣyt ṯꜣy =st […] ṯꜣy =st ⟨n⟩`
+> ראשה. כל השלול – מוכן בבית. קבע את הלבב הממהר. אל תלך אחרי אשה; אל תניח שתיטול […] תיטול
+- **פירוק:** `ḥꜣwt,tj` – *ḥꜣwtj* "ראש, ראשית" ("ראשה"); `m-rʾ-ꜥ` – ("גם"); `jṯꜣy nb{.t}` – ("כל השלול"); `grg m pr` – ("מוכן בבית"); `smn ḥꜣ,ty ꜣs` – *smn* "לקבע" ("קבע את הלבב הממהר"); `jmi̯=⸢k⸣ šm m-sꜣ z(,t)-ḥm,t` – ("אל תלך אחרי אשה"); `m-ḏi̯.ꜣyt ṯꜣy=st` – ("אל תניח שתיטול"); `[…]` – אבד; `ṯꜣy=st ⟨n⟩` – ("תיטול").
+- **תרגומים:** ה־TLA: "(Denn) alles, was weggenommen wurde, ist im Haus hergerichtet. (?) Mach das eilige Herz standfest! Du sollst einer Frau nicht hinterherlaufen …! Laß nicht zu, daß sie dein Herz ergreift …!" – כמו כאן; ה־TLA קורא את השני "tadeln", אך בתרגום "ergreift".
+- **הקבלה:** [equivalent] `הוֹלֵךְ אַחֲרֶיהָ פִּתְאֹם: כְּשׁוֹר אֶל-טֶבַח יָבֹא` (משלי ז:כב) – ההולך אחרי האשה; מוטיב משותף (ראו 16.13–16.17).
+
+### 22.7
+`ḥꜣ,tj =k jmi̯ =k wšb n ḥr(,j) qnd jmm jri̯.y =tw n =f m rwj j:ḏd pꜣ nḏm jw =f (ḥr) ḏd pꜣ dḥꜣj pẖr(,t) sḥtp`
+> את לבבך. אל תענה לממונה כועס; תן שיפעלו למענו בהסתלקות. אמור את הנעים כשהוא אומר את ה… – תרופה המרצה
+- **פירוק:** `ḥꜣ,tj=k` – ("את לבבך"); `jmi̯=k wšb` – *wšb* "לענות" ("אל תענה"); `n ḥr(,j) qnd` – ("לממונה כועס"); `jmm jri̯.y=tw n=f` – ("תן שיפעלו למענו"); `m rwj` – ("בהסתלקות"); `j:ḏd pꜣ nḏm` – ("אמור את הנעים"); `jw=f (ḥr) ḏd pꜣ` – ("כשהוא אומר את ה"); `dḥꜣj` – לא זוהה ("…"); `pẖr(,t)` – "תרופה" ("תרופה"); `sḥtp` – *sḥtp* "לרצות", בינוני (21.20) ("המרצה").
+- **תרגומים:** ה־TLA: "Du sollst einem wütenden Vorgesetzen nicht antworten. Sorg dafür, daß man aus der Entfernung … für ihn handelt! Sag das, was süß ist …, wenn er das sagt, was bitter ist! (Das ist) ein Heilmittel, das sein Herz beruhigt" – ה־TLA קורא `dḥꜣj` "מר"; המאגר אינו מזהה אותו, ואנו כותבים `…`.
+- **הקבלה:** [equivalent] `צוּף-דְּבַשׁ אִמְרֵי-נֹעַם; מָתוֹק לַנֶּפֶשׁ וּמַרְפֵּא לָעָצֶם` (משלי טז:כד) – הדבר הנעים כתרופה ("מַרְפֵּא"); [equivalent] `מַעֲנֶה-רַּךְ יָשִׁיב חֵמָה` (משלי טו:א) – התשובה הרכה לכועס; [equivalent] `בְּאֹרֶךְ אַפַּיִם יְפֻתֶּה קָצִין` (משלי כה:טו) – השר הכועס מתפתה בסבלנות.
+
+### 22.8
+`jb =f wšb ꜥḥꜣ.ww ẖri šꜣbdy whꜣn nꜣy =k tj~rʾ tm bj(ꜣ),t.ṱ =k qnd wpi̯⟨.ṱ⟩ =k`
+> את לבו. תשובה לוחמנית – נושאת מטה. הרוס את עזותך, פן תשפוט אותך התנהגותך הכועסת.
+- **פירוק:** `jb=f` – ("את לבו"); `wšb ꜥḥꜣ.ww` – *ꜥḥꜣ* "לוחם" ("תשובה לוחמנית"); `ẖri šꜣbdy` – *šꜣbd* "מטה (להכאה)" ("נושאת מטה"); `whꜣn` – *whn* "להרוס", ציווי (AD Dx+5.1) ("הרוס"); `nꜣy=k tj~rʾ` – *tjr* "עזות, להיטות" ("את עזותך"); `tm` – ("פן"); `bj(ꜣ),t.ṱ=k qnd` – ("התנהגותך הכועסת"); `wpi̯⟨.ṱ⟩=k` – *wpi̯* "לשפוט" (20.12) ("תשפוט אותך").
+- **תרגומים:** ה־TLA: "Eine kämpferische Antwort bringt Stock(schläge) mit sich … Laß deine Angriffslust zusammenbrechen, damit dein wütendes Benehmen dich nicht richtet …!" – כמו כאן.
+- **הערות:** [מקבילה: 20.10] "תשובה חזקה – עומדת תחת שבט". *tjr* – `חריצות` (22.5) ו`עזות` (כאן): פיצול לפי המובן; ה־TLA "Stärke" / "Angriffslust".
+
+### 22.9
+`m-jri̯ ḥḏi̯ jb ḥr ḏs =k pnꜥ{t} =f ḥs,w(t).ṱ =f ꜣs m-sꜣ wnw,t.ṱ =f nꜣḥꜣj jw nꜣy =k mdw,t hꜣr{t} m jb`
+> אל תזיק ללב בגלל עצמך: יתהפך הוא, חסדו ממהר אחרי שעתו המסוכנת, כשדבריך ערבים ללב,
+- **פירוק:** `m-jri̯ ḥḏi̯ jb` – *ḥḏi̯* "להזיק" (§12) ("אל תזיק ללב"); `ḥr ḏs=k` – ("בגלל עצמך"); `pnꜥ{t}=f` – (19.16) ("יתהפך הוא"); `ḥs,w(t).ṱ=f` – *ḥsw.t* "חסד, טובה" ("חסדו"); `ꜣs` – ("ממהר"); `m-sꜣ wnw,t.ṱ=f nꜣḥꜣj` – *wnw.t* "שעה" + *nḥꜣ* "מסוכן" ("אחרי שעתו המסוכנת"); `jw nꜣy=k mdw,t` – ("כשדבריך"); `hꜣr{t} m jb` – *hꜣr* "להיות ערב" ("ערבים ללב").
+- **תרגומים:** ה־TLA: "Fühle dich nicht gekränkt wegen dir selbst! Er wird (dir) bald wieder seine Gunst zuwenden nach seiner ungemütlichen (wörtl.: gefährlichen) Stunde, wenn deine Worte dem Herzen angenehm sind" – כמו כאן.
+
+### 22.10
+`hꜣn jb ={j} r šzp =w wḫꜣḫ n =k gr ḫꜣm =k ⟨n⟩ pꜣ jri̯ =f ḫnms n ⟨ꜣṯ,w⟩ n jwꜣy,t.ṱ =k m-ḏi̯.ꜣyt`
+> וייאות הלב לקבל אותם. בקש לך שתיקה; כְּרַע לאשר הוא עושה. הִתְרוֹעֵעַ עם מפקד רובעך; אל תניח
+- **פירוק:** `hꜣn jb={j}` – *hꜣn* "להיאות, להסכים" ("וייאות הלב"); `r šzp=w` – ("לקבל אותם"); `wḫꜣḫ n=k gr` – *gr* "שתיקה" (§14.5.1) ("בקש לך שתיקה"); `ḫꜣm=k` – *ḫꜣm* "לכרוע" ("כרע"); `⟨n⟩ pꜣ jri̯=f` – ("לאשר הוא עושה"); `ḫnms` – ("התרועע"); `n ⟨ꜣṯ,w⟩` – *ꜣṯw* "מפקד" ("עם מפקד"); `n jwꜣy,t.ṱ=k` – *jwy.t* "רובע" (KH) ("רובעך"); `m-ḏi̯.ꜣyt` – ("אל תניח").
+- **תרגומים:** ה־TLA: "… so daß das Herz geneigt ist, sie anzunehmen. Wähle dir die Beherrschung (wörtl.: Suche dir das Schweigen), damit du dich dem, was er tut, beugst! Freunde dich mit dem … Kommandant deines Viertels an!" – כמו כאן.
+- **הערות:** *hꜣn* – `נאות` (19.5 *hꜣn* "להישען" – מלה אחרת במאגר).
+
+### 22.11
+`jri̯.y =f ⟨sḫ⟩,ṱ =k jmm n =f ⟨šb,w⟩ jw wn m pr =k m-jri̯ wni̯.ṱ =f ⟨m⟩? nꜣy =f dbḥ j:ḏd n =f jꜣ,tw.ṱ jꜣ =tw ḥr-tp tꜣ`
+> שיעשה בך מכה. תן לו מנה כשיש נכסים בביתך; אל תזניח אותו בבקשותיו. אמור לו: "מהולל!" כשנמצאים על פני הארץ.
+- **פירוק:** `jri̯.y=f ⟨sḫ⟩,ṱ=k` – *sḫ.t* "מכה" ("שיעשה בך מכה"); `jmm n=f ⟨šb,w⟩` – ("תן לו מנה"); `jw wn m pr=k` – ("כשיש נכסים בביתך"); `m-jri̯ wni̯.ṱ=f` – *wni̯* "להזניח" (AM 26.11) ("אל תזניח אותו"); `⟨m⟩? nꜣy=f dbḥ` – ("בבקשותיו"); `j:ḏd n=f jꜣ,tw.ṱ` – ("אמור לו: "מהולל!""); `jꜣ=tw ḥr-tp tꜣ` – ("כשנמצאים על פני הארץ").
+- **תרגומים:** ה־TLA: "Laß nicht zu, daß er dich 〈beherrscht〉 (?)! Gib ihm … Speisen, wenn dein Haushalt über Vermögen verfügt! Übergehe ihn nicht 〈in/bei〉 seinen Bitten! Sag ihm ‚du Gepriesener!‘ …, während/solange man auf Erden ist" – ה־TLA מתקן ל"שישלוט בך"; אנו לפי הכתוב *sḫ.t* "מכה".
+
+### 22.12
+`m~n ṯꜣy n pꜣ jri̯ =f j:yꜣ jw,tj dj,w bn n =f drp,w ꜥnḫ =f ⟨m⟩ ⟨ḥ(ꜣ)b,yt⟩ gmi̯ =f mr? =k jꜣ =tw (ḥr)? kfꜣ ḫꜣꜥ =f`
+> אין גינוי לעושה זאת. אכן, מי שאין לו צידה – אין לו מאכל; חי הוא מקורבנות־החג; ימצא את אנשי־ביתך כשחושפים, יעזוב
+- **פירוק:** `m~n ṯꜣy n pꜣ jri̯=f` – (17.17) ("אין גינוי לעושה זאת"); `j:yꜣ` – ("אכן"); `jw,tj dj,w` – *djw* "צידה, מנה קצובה" ("מי שאין לו צידה"); `bn n=f drp,w` – *drpw* "מאכל" ("אין לו מאכל"); `ꜥnḫ=f ⟨m⟩ ⟨ḥ(ꜣ)b,yt⟩` – *ḥꜣb.yt* "קורבנות החג" ("חי הוא מקורבנות־החג"); `gmi̯=f mr?=k` – *mr* "אנשי בית" (AH 1,4) ("ימצא את אנשי־ביתך"); `jꜣ=tw (ḥr)? kfꜣ` – *kfꜣ* "לחשוף" ("כשחושפים"); `ḫꜣꜥ=f` – ("יעזוב").
+- **תרגומים:** ה־TLA: "Es gibt keinen Vorwurf, wenn man so handelt … Wahrlich, wer ohne Proviant … ist, hat keine Nahrung. (Nur) von … Festgaben lebt er. Er wird/möge sich unter deinen Anhängern einfinden (?) … Er wird/möge dich wegen deiner Güte (in Ruhe) lassen" – כמו כאן.
+- **הערות:** המפקד ושליחיו חיים ממה שהאוכלוסייה נותנת להם: מי שמאכיל אותם – מוגן.
+
+### 22.13
+`tj m-sꜣ pꜣy =k nfr ꜥq =k r dmy (m)-ḥꜣ,t hꜣ~tj~hꜣ~tj pri̯ =k jw =k wḏꜣ.ṱ m ḏr,t ={k} =⟨f⟩ jw wšb zẖꜣ,w Ḫnsw-ḥtp`
+> אותך בגלל טובך; תיכנס אל העיר לפני ההמולה?, תצא כשאתה שלם מידו. ואז ענה הסופר חוֹנְסוּ־חֹתֶפּ
+- **פירוק:** `tj` – ("אותך"); `m-sꜣ pꜣy=k nfr` – ("בגלל טובך"); `ꜥq=k r dmy` – ("תיכנס אל העיר"); `(m)-ḥꜣ,t hꜣ~tj~hꜣ~tj` – *htht* "המולה" ("לפני ההמולה?"); `pri̯=k` – ("תצא"); `jw=k wḏꜣ.ṱ` – ("כשאתה שלם"); `m ḏr,t={k}=⟨f⟩` – ("מידו"); `jw wšb` – *jw* + *sḏm=f* של *wšb* "לענות" (סיפור) ("ואז ענה"); `zẖꜣ,w` – ("הסופר"); `Ḫnsw-ḥtp` – ("חוֹנְסוּ־חֹתֶפּ").
+- **תרגומים:** ה־TLA: "Du wirst in die Stadt hineingehen vor dem Tumult (?), (und) du wirst herausgehen, indem du sicher … vor {deinem} 〈seinem〉 Zugriff … bist (?). Der Schreiber Chonsuhotep antwortete seinem Vater/Lehrer, dem Schreiber Any:" – כמו כאן.
+- **הערות:** **"ואז ענה"** – כאן מתחיל הדו־שיח שבסוף המוסר: הבן עונה לאביו, והאב משיב (22.17, 23.7, 23.11). החיבור היחיד מסוגו במוסר המצרי: התלמיד מתווכח עם המורה. **חוֹנְסוּ־חֹתֶפּ** – "חוֹנְסוּ (אל הירח של תבי) מרוצה".
+
+## תשובת הבן ותשובת האב (22.14–23.17)
+
+### 22.14
+`⟨n⟩ jt =f zẖꜣ,w J~⟨ni⟩~y ḥꜣ~n~rʾ n =j my,tj jw =j rḫ.ṱ m-qd{nw} =k kꜣy jri̯.y =j nꜣy =k mtrtw jni̯ =tw zꜣ r s,t jt =⟨f⟩ jdḥ`
+> לאביו, הסופר אָנִי: "הלוואי ואהיה כמוך, כשאֲנִי יודע כמותך! אז אעשה את הדרכותיך, ויביאו את הבן אל מקום אביו. נמשך
+- **פירוק:** `⟨n⟩ jt=f` – ("לאביו"); `zẖꜣ,w J~⟨ni⟩~y` – *Jnj* (§14.2: `אָנִי` ★) ("הסופר אָנִי"); `ḥꜣ~n~rʾ n=j my,tj` – *ḥꜣnrʾ* מלית משאלה ("הלוואי ואהיה כמוך"); `jw=j rḫ.ṱ` – ("כשאֲנִי יודע"); `m-qd{nw}=k` – "כמותך" ("כמותך"); `kꜣy jri̯.y=j` – צורת *kꜣ sḏm=f* (תוצאה) ("אז אעשה"); `nꜣy=k mtrtw` – *mtr* "הדרכה" (16.2) ("את הדרכותיך"); `jni̯=tw zꜣ r s,t jt=⟨f⟩` – ("ויביאו את הבן אל מקום אביו"); `jdḥ` – *jdḥ* "למשוך" ("נמשך").
+- **תרגומים:** ה־TLA: "Wäre ich doch ebenso …, wobei ich in deiner Art weise wäre! Dann würde ich deine Belehrungen befolgen, damit ein Sohn auf den Posten seines Vaters gebracht würde. (Aber) ein jeder zieht seiner (angeborenen) Natur … entsprechend (durch das Leben)" – כמו כאן.
+- **הערות:** **"אָנִי"** – שם הסופר (`אָנִי` ★); באותה שורה כינוי הגוף `אֲנִי`. **"אל מקום אביו"** – הבן ירש את משרת אביו, אילו היה כמוהו – בניגוד ל"המשרה אין לה ולד" (20.6): הבן מבין שהמשרה תלויה בלימוד, ושהוא אינו מסוגל לו.
+
+### 22.15
+`z-nb{.t} r jnw =f mntwk z pw m-rʾ-pw qꜣj nꜣy =f ꜣb,w jw mdw,t =f nb.t stp zꜣ (ḥr) jp bjn m-ḥꜥ,t =f j:ḏd =f ḫnw`
+> כל אדם לפי טבעו. אתה – "איש הוא!", או "רמות משאלותיו!", וכל דבריו מובחרים; הבן מחשב רע מעצמו, אומר הוא פתגם
+- **פירוק:** `z-nb{.t}` – ("כל אדם"); `r jnw=f` – *jnw* "טבע" ("לפי טבעו"); `mntwk` – ("אתה"); `z pw` – ("איש הוא"); `m-rʾ-pw qꜣj nꜣy=f ꜣb,w` – *ꜣbw* "משאלה" ("או רמות משאלותיו"); `jw mdw,t=f nb.t stp` – ("וכל דבריו מובחרים"); `zꜣ (ḥr) jp bjn` – *jp* "לחשב" ("הבן מחשב רע"); `m-ḥꜥ,t=f` – ("מעצמו"); `j:ḏd=f ḫnw` – *ḫnw* "פתגם" ("אומר הוא פתגם").
+- **תרגומים:** ה־TLA: "Dir gehören (die Aussprachen): ‚Das ist ein Mann (von Rang)‘ oder ‚Hoch sind seine Wünsche …, während seine ganzen Reden erlesen sind.‘ (Aber) ein/der Sohn urteilt … von sich aus schlecht. Nur aus/mittels einer Buchrolle sagt er ein geflügeltes Wort" – כמו כאן.
+- **הקבלה:** [equivalent] `חֲנֹךְ לַנַּעַר עַל-פִּי דַרְכּוֹ גַּם כִּי-יַזְקִין לֹא-יָסוּר מִמֶּנָּה` (משלי כב:ו) – החינוך לפי טבע הנער; [divergence] כאן הבן טוען שהטבע אינו ניתן לשינוי, ומשלי – שהחינוך קובע לכל החיים. ראו גם `הֲיַהֲפֹךְ כּוּשִׁי עוֹרוֹ וְנָמֵר חֲבַרְבֻּרֹתָיו` (ירמיהו יג:כג) – הטבע שאינו משתנה.
+- **הערות:** **"כל אדם לפי טבעו"** (*jnw*) – טענת הבן: יש אנשים שנולדו לדבר בחכמה (האב), ויש שאינם יכולים, ואינם יכולים ללמוד זאת. זו השאלה הגדולה של המוסר המצרי: האם המוסר יכול לשנות את האדם?
+
+### 22.16
+`m ꜥr,w jw nꜣy =k mdw,t hrꜣ m jb hꜣn jb r šzp =w ḥꜣ,tj rš.wj m-dj.ꜣyt ꜥšꜣ,t mnḫ(,t) =k tw≡tw`
+> מן המגילה; ודבריך ערבים ללב – נאות הלב לקבל אותם. הלבב שמח אצל המון מעלותיך;
+- **פירוק:** `m ꜥr,w` – (16.6) ("מן המגילה"); `jw nꜣy=k mdw,t hrꜣ m jb` – (22.9) ("ודבריך ערבים ללב"); `hꜣn jb r šzp=w` – (22.10) ("נאות הלב לקבל אותם"); `ḥꜣ,tj rš.wj` – ("הלבב שמח"); `m-dj.ꜣyt ꜥšꜣ,t mnḫ(,t)=k` – ("אצל המון מעלותיך").
+- **תרגומים:** ה־TLA: "… wohingegen deine Worte dem Herzen angenehm sind, damit … das Herz geneigt ist, sie anzunehmen. Das Herz ist erfreut über die Vielzahl deiner (rednerischen) Vorzüge" – כמו כאן.
+
+### 22.17
+`(ḥr) fꜣj n =k mꜣw(ṯ) bw jri̯ ꜥḏdj sbꜣ,yt mtrtw ḫpr ꜥr,w ḥr ns{,t} =f jw wšb zẖꜣ,w J~ni~y`
+> מרימים אליך מחשבה?. אין עלם עושה מוסר והדרכה, אף שנהייתה מגילה על לשונו". ואז ענה הסופר אָנִי
+- **פירוק:** `tw≡tw (ḥr) fꜣj n=k` – ("מרימים אליך"); `mꜣw(ṯ)` – *mꜣwṯ* "מחשבה" ("מחשבה?"); `bw jri̯ ꜥḏdj` – ("אין עלם עושה"); `sbꜣ,yt mtrtw` – (כותרת לוח ברלין: `מוסר והדרכה`) ("מוסר והדרכה"); `ḫpr ꜥr,w ḥr ns{,t}=f` – ("אף שנהייתה מגילה על לשונו"); `jw wšb zẖꜣ,w J~ni~y` – ("ואז ענה הסופר אָנִי").
+- **תרגומים:** ה־TLA: "Man hebt einen Gedanken zu dir … hoch. (Aber) ein junger Bursche verfaßt keine Erziehungslehre. (Nur) auf seiner Zunge manifestiert sich eine Schriftrolle. Der Schreiber Ani antwortete …" – כמו כאן.
+- **הערות:** **"מוסר והדרכה"** (*sbꜣ.yt mtr.t*) – שם הסוגה עצמה, כמו בכותרת המוסר (`translation--intro-AD`): הבן אומר שעלם אינו יכול לכתוב "מוסר" – הוא רק משנן את המגילה בעל פה.
+
+### 22.18
+`⟨n⟩ zꜣ =f zẖꜣ,w Ḫnsw-ḥtp m-jri̯ mḥ jb =k ⟨m⟩ nꜣy spi.y whꜣy zꜣw tw jri̯.y =k n =k nꜣy =k sbḥy st gꜣ~wꜣ~šw`
+> לבנו, הסופר חוֹנְסוּ־חֹתֶפּ: "אל תבטח במעשים הכושלים האלה. הישמר מלעשות לך את צעקותיך – עקומות הן
+- **פירוק:** `⟨n⟩ zꜣ=f zẖꜣ,w Ḫnsw-ḥtp` – ("לבנו, הסופר חוֹנְסוּ־חֹתֶפּ"); `m-jri̯ mḥ jb=k` – ("אל תבטח"); `⟨m⟩ nꜣy spi.y whꜣy` – *whꜣ* "לכשול" ("במעשים הכושלים האלה"); `zꜣw tw jri̯.y=k n=k` – ("הישמר מלעשות לך"); `nꜣy=k sbḥy` – *sbḥ* "צעקה, תלונה" ("את צעקותיך"); `st gꜣ~wꜣ~šw` – *gꜣwš* "להיות עקום" ("עקומות הן").
+- **תרגומים:** ה־TLA: "Vertrau nicht auf (wörtl.: fülle dein Herz nicht mit) diesen verfehlten Tatsachen! Hüte dich, dir deine Klagen zu verfassen! Sie sind meiner Meinung nach verzerrt (wörtl.: Sie sind krumm/schief in meinem Herzen)" – כמו כאן.
+- **הקבלה:** [divergence] `מְעֻוָּת לֹא יוּכַל לִתְקֹן` (קהלת א:טו) – קהלת: העקום לא ייתקן; אני: הטענות "העקומות" של הבן ייושרו, כמו העץ העקום (23.13–23.14).
+- **הערות:** **"עקומות"** (*gꜣwš*) – אותה מלה כמו "העץ העקום" (23.13): האב משיב במשל שמתחיל ממלת הבן עצמה.
+
+### 22.19
+`m jb =j jw =j ⟨r⟩ mtrtw.ṱ =k ḥr-r{ʾ.wj} =w ⸢bn⸣ [šr]j jwnꜣ nꜣy =n mdw,t j:ḏd =k ꜣbb ⟨šdi̯⟩ jm =sn pꜣ kꜣ`
+> בלבי, ואדריך אותך עליהן. לא קטנים דברינו, אשר אמרת: 'חדלתי לקרוא בהם'. השור
+- **פירוק:** `m jb=j` – ("בלבי"); `jw=j ⟨r⟩ mtrtw.ṱ=k` – העתיד השלישי + *mtr* "להדריך" ("ואדריך אותך"); `ḥr-r{ʾ.wj}=w` – ("עליהן"); `⸢bn⸣ [šr]j` – ("לא קטנים"); `jwnꜣ` – (שלילה כפולה, כתיב); `nꜣy=n mdw,t` – ("דברינו"); `j:ḏd=k` – ("אשר אמרת"); `ꜣbb ⟨šdi̯⟩ jm=sn` – *ꜣb* "לחדול" + *šdi̯* "לקרוא" ("'חדלתי לקרוא בהם'"); `pꜣ kꜣ` – ("השור").
+- **תרגומים:** ה־TLA: "Ich werde dich ihretwegen unterrichten. Nicht [unbedeutend/gering] sind unsere (schriftlichen) Reden, von denen du gesagt hast, daß du aufgehört hast, … in ihnen 〈zu lesen〉. Der Kampfstier …" – כמו כאן.
+- **הערות:** *šdi̯* "לקרוא" (תיקון המהדיר) – "להוציא" (AD Dx+5.4) במובן "להוציא מן הכתב בקול": `לקרוא` כאן, פיצול לפי המובן.
+
+### 23.1
+`ꜥḥꜣ.w smꜣm ⟨m⟩ tꜣ mḏ,t ḫm =f ḫꜣꜥ bꜣy dḫ{.t} =f bjꜣ,t.ṱ =f smn =f sbꜣ,yt.ṱ =f`
+> הלוחם, ההורג בדיר – אינו יודע לעזוב את הזירה; משיל הוא את התנהגותו, מקבע את מוסרו,
+- **פירוק:** `ꜥḥꜣ.w` – *ꜥḥꜣ* "להילחם", בינוני ("הלוחם"); `smꜣm` – *smꜣ* "להרוג" (§4.4) ("ההורג"); `⟨m⟩ tꜣ mḏ,t` – *mḏ.t* "דיר" (AD Dx+5.3) ("בדיר"); `ḫm=f` – *ḫm* "לא לדעת" ("אינו יודע"); `ḫꜣꜥ` – ("לעזוב"); `bꜣy` – *bꜣy* "זירת קרב (של שוורים)" ("את הזירה"); `dḫ{.t}=f` – *dḫ* "להשיל" ("משיל הוא"); `bjꜣ,t.ṱ=f` – ("את התנהגותו"); `smn=f` – ("מקבע"); `sbꜣ,yt.ṱ=f` – *sbꜣ.yt* "מוסר" (§4.3) ("את מוסרו").
+- **תרגומים:** ה־TLA: "Der Kampfstier …, der (schon) 〈auf〉 der Koppel … tötete, er wußte nicht, (wie) der Kampfplatz zu verlassen ist. Er hat sein (natürliches) Verhalten abgeworfen, (und) er hat seine Dressur (wörtl.: Erziehung) (in sich) gefestigt" – כמו כאן; ה־TLA "Dressur" ל־*sbꜣ.yt*; אנו `מוסר`, כי זו המלה ("המוסר של השור").
+- **הקבלה:** [equivalent] `יָדַע שׁוֹר קֹנֵהוּ וַחֲמוֹר אֵבוּס בְּעָלָיו` (ישעיהו א:ג) – השור והחמור "יודעים" את בעליהם; גם בישעיהו החיות לומדות טוב מן האדם. מוטיב משותף.
+- **הערות:** **"מקבע את מוסרו"** – משחק מכוון: אותה מלה, *sbꜣ.yt*, שם הסוגה ("מוסר אני"), נאמרת על אילוף השור. אם השור לומד מוסר, גם הבן יכול.
+
+### 23.2
+`sw m jꜣrw n ⟨wšꜣ⟩ pꜣ mꜣj ḥs(ꜣ) ḫꜣꜥ =f m {r}⟨n⟩šny =f snj =f ꜥꜣ`
+> והוא במראה בהמת־פיטום. האריה הפרא – עוזב את סערתו, נדמה הוא לחמור
+- **פירוק:** `sw m jꜣrw n ⟨wšꜣ⟩` – *jrw* "מראה" (14.11) + *wšꜣ* "בהמת פיטום" ("והוא במראה בהמת־פיטום"); `pꜣ mꜣj ḥs(ꜣ)` – ("האריה הפרא"); `ḫꜣꜥ=f m {r}⟨n⟩šny=f` – *nšnj* "סערה, זעם" ("עוזב את סערתו"); `snj=f` – *snj* "להידמות" ("נדמה הוא"); `ꜥꜣ` – ("לחמור").
+- **תרגומים:** ה־TLA: "Er sieht (jetzt) aus wie ein … Mastrind … Der wilde Löwe, er hat von seinem Fauchen abgelassen; (und) er hat sich dem i-ahenden … Esel angeglichen" – כמו כאן.
+- **הקבלה:** [equivalent] `וְאַרְיֵה כַּבָּקָר יֹאכַל-תֶּבֶן` (ישעיהו יא:ז) – האריה שנעשה כבהמת בית; בישעיהו – חזון אחרית הימים, כאן – אילוף. [divergence].
+
+### 23.3
+`jm pꜣ ssim{t} (ḥr) ꜥq ẖri nḥb =f pꜣ sḏm (ḥr) šm ⟨r-b~n~rʾ⟩ pꜣ ṯsm{t} pn sw (ḥr) sḏm`
+> הנואק. הסוס נכנס תחת עולו; השומע יוצא החוצה. הכלב הזה – שומע הוא
+- **פירוק:** `jm` – *jm* "לנאוק, לקונן", בינוני ("הנואק"); `pꜣ ssim{t}` – ("הסוס"); `(ḥr) ꜥq ẖri nḥb=f` – *nḥb* "עול" (AD Dx+6.5: "רתמה") ("נכנס תחת עולו"); `pꜣ sḏm` – *sḏm* "לשמוע, לציית", בינוני ("השומע"); `(ḥr) šm ⟨r-b~n~rʾ⟩` – ("יוצא החוצה"); `pꜣ ṯsm{t} pn` – ("הכלב הזה"); `sw (ḥr) sḏm` – ("שומע הוא").
+- **תרגומים:** ה־TLA: "Das Pferd tritt unter sein Joch; das gehorchende (Tier) geht … 〈nach draußen〉. Der Hund da, er hört ein Wort/gehorcht Worten" – כמו כאן.
+- **הערות:** **"השומע"** (*sḏm*) – הפועל המרכזי של ספרות המוסר (§14.3): "לשמוע" הוא "לציית". הסוס והכלב "שומעים"; הבן טוען שאינו יכול לשמוע.
+
+### 23.4
+`mdw,t sw (ḥr) šm m-sꜣ nb =f tꜣ kꜣjry(,t) (ḥr) fꜣj pꜣ mꜥ~qw~rw~jw jw bw fꜣj sw mw,t =st`
+> דבר, הולך הוא אחרי אדונו. הקָּאִירִית נושאת את הדלי, ולא נשאה אותה אמה.
+- **פירוק:** `mdw,t` – ("דבר"); `sw (ḥr) šm m-sꜣ nb=f` – ("הולך הוא אחרי אדונו"); `tꜣ kꜣjry(,t)` – *kꜣjry.t* מין קוף ("הקָּאִירִית"); `(ḥr) fꜣj` – *fꜣi̯* "לשאת" ("נושאת"); `pꜣ mꜥ~qw~rw~jw` – *mꜥqrw* "דלי" ("את הדלי"); `jw bw fꜣj sw mw,t=st` – ("ולא נשאה אותה אמה").
+- **תרגומים:** ה־TLA: "(und) er geht hinter seinem Herrn her. Die *kjry*-Äffin trägt die Situla, obwohl ihre Mutter sie nicht getragen hat" – כמו כאן.
+- **הערות:** **"הקָּאִירִית"** – קופה מאולפת (*kꜣjry.t*); `קוֹף` שמור ל־*gf* (§4.2), ולכן השם המצרי. "ולא נשאה אותה אמה" – כלומר: לא למדה זאת מן הטבע, ובכל זאת נושאת את הדלי; כנגד "כל אדם לפי טבעו" של הבן.
+
+### 23.5
+`tꜣ srj(,t) hꜣi̯.y.ṱ m qbwḥ jꜣ =tw m-sꜣ =st ḥḏn =st m tꜣ jꜣd,t tw≡tw (ḥr) sbꜣy Nḥs,j`
+> האווזה – יורדת מן הצנן, כשרודפים אחריה, ונמצאת ברשת בעל כורחה. מלמדים את הנובי
+- **פירוק:** `tꜣ srj(,t)` – *srj.t* "אווזה" ("האווזה"); `hꜣi̯.y.ṱ` – *hꜣi̯* "לרדת" ("יורדת"); `m qbwḥ` – *qbḥw* "המקומות הצוננים (של עופות המים)" ("מן הצנן"); `jꜣ=tw m-sꜣ=st` – ("כשרודפים אחריה"); `ḥḏn=st` – *ḥḏn* "להיות בעל כורחו" ("בעל כורחה"); `m tꜣ jꜣd,t` – *jꜣd.t* "רשת" ("ונמצאת ברשת"); `tw≡tw (ḥr) sbꜣy` – ("מלמדים"); `Nḥs,j` – ("את הנובי").
+- **תרגומים:** ה־TLA: "Die (weibliche) Gans ist aus den kühlen Gegenden … hergezogen, obwohl man hinter ihr her ist, damit sie unfreiwillig im Netz ist. Man lehrt den Nubier …" – כמו כאן.
+
+### 23.6
+`mdw,t r(m)ṯ n Km,t Ḫꜣrw ḫꜣs,ty nb.t my,tj j:ḏd ={j} jri̯.y =j m jꜣ,tw nb.t sḏm =k`
+> את דברי בני האדם של כֵּמֶת, את החָארוּ, כל בן־ארצות־החוץ כמו כן. אמור: "אעשה כל משרה", ותשמע,
+- **פירוק:** `mdw,t r(m)ṯ n Km,t` – *Km.t* (§3.2: `כֵּמֶת`) ("את דברי בני האדם של כֵּמֶת"); `Ḫꜣrw` – "החָארוּ" (תושבי סוריה־כנען) ("את החָארוּ"); `ḫꜣs,ty nb.t` – *ḫꜣs.tj* "בן ארץ חוץ (הררית)" ("כל בן־ארצות־החוץ"); `my,tj` – ("כמו כן"); `j:ḏd={j} jri̯.y=j m jꜣ,tw nb.t` – ("אמור: "אעשה כל משרה""); `sḏm=k` – ("ותשמע").
+- **תרגומים:** ה־TLA: "Man lehrt den Nubier die ägyptische Sprache (wörtl.: die Reden eines Menschen Ägyptens), den Syrer und jeden (sonstigen) Ausländer ebenso. Sag: ‚Ich werde mich mit jedem Amt/Beruf beschäftigen!‘" – כמו כאן.
+- **הקבלה:** [equivalent] `וּלְלַמְּדָם סֵפֶר וּלְשׁוֹן כַּשְׂדִּים` (דניאל א:ד) – הנערים הזרים לומדים את לשון הממלכה וכתבה; מוטיב משותף של חינוך הזר בחצר.
+- **הערות:** **כֵּמֶת** – "השחורה", שמה של מצרים (§3.2). **החָארוּ** (*Ḫꜣrw*) – כינוי מצרי לתושבי ארץ כנען וסוריה (קשור אולי ל"חֹרִי" שבמקרא, בראשית לו:כ – קשר שנוי במחלוקת). אם זרים לומדים מצרית – כל אחד יכול ללמוד.
+
+### 23.7
+`rḫ =k pꜣ jri̯ =w jw wšb zẖꜣ,w Ḫnsw-ḥtp ⟨n⟩ ⟨jt⟩ =f zẖꜣ,w J~ni~y m-jri̯ ꜥšj? […] ⟨n⟩ꜥšj ⟨m⟩ nꜣy =k nḫt tw≡j`
+> ותדע את מעשיהם". ואז ענה הסופר חוֹנְסוּ־חֹתֶפּ לאביו, הסופר אָנִי: "אל תתרברב? […] בכוחותיך; אֲנִי
+- **פירוק:** `rḫ=k pꜣ jri̯=w` – ("ותדע את מעשיהם"); `jw wšb zẖꜣ,w Ḫnsw-ḥtp` – ("ואז ענה הסופר חוֹנְסוּ־חֹתֶפּ"); `⟨n⟩ ⟨jt⟩=f zẖꜣ,w J~ni~y` – ("לאביו, הסופר אָנִי"); `m-jri̯ ꜥšj?` – *ꜥšj* "להתרברב (?)" ("אל תתרברב?"); `[…]` – אבד; `⟨n⟩ꜥšj ⟨m⟩ nꜣy=k nḫt` – *nḫt* "כוח" ("בכוחותיך"); `tw≡j` – ("אֲנִי").
+- **תרגומים:** ה־TLA: "Du sollst zuhören/gehorchen, damit du ihre Vorgehensweise … kennst. Der Schreiber Chonsuhotep antwortete seinem {Sohn} 〈Vater〉, dem Schreiber Any: Rufe (?) nicht deine Stärken hervor! … Ich bin von deinen Plänen erbeutet/einverleibt" – כמו כאן; המהדיר מתקן "לבנו" ל"לאביו".
+
+### 23.8
+`ḥꜥrw.ṱ m sḫr.w =k bw ḫpr z jw =f (ḥr) ḫꜣꜥ ꜥ =f ⟨r⟩ sḏm wšb r s,t.ṱ =f jr r(m)ṯ sn,nw`
+> גזול בעצותיך. אין איש נהיה (למשהו) כשהוא מניח את זרועו לשמוע תשובה במקומו. הנה האדם – עמית
+- **פירוק:** `ḥꜥrw.ṱ` – *ḥwrꜥ* "לגזול", סטטיב (§4.3: `גָּזַל`) ("גזול"); `m sḫr.w=k` – ("בעצותיך"); `bw ḫpr z` – ("אין איש נהיה"); `jw=f (ḥr) ḫꜣꜥ ꜥ=f` – ("כשהוא מניח את זרועו"); `⟨r⟩ sḏm wšb` – ("לשמוע תשובה"); `r s,t.ṱ=f` – ("במקומו"); `jr r(m)ṯ` – ("הנה האדם"); `sn,nw` – *snnw* "עמית, שני" ("עמית").
+- **תרגומים:** ה־TLA: "Ich bin … durch deine Art/Pläne beraubt. Ein Mann, der seinen Arm … ablegt, 〈um〉 stattdessen eine Aussage anzuhören, bringt es zu nichts. (?) Was den Menschen angeht, (er ist) ähnlich wie Gott (wörtl.: der Zweite von Gott)" – כמו כאן.
+
+### 23.9
+`n nṯr pꜣy =sn n,t-ꜥ sḏm z ẖri wšb,t.ṱ =f ⟨jn⟩ rḫ wꜥ sn,nw =f ḫpr ꜥšꜣ,t m wnḏw.w nb{.t} ⟨jn⟩ rḫ wꜥ`
+> של האל: מנהגם – לשמוע איש בתשובתו. היודע אחד את עמיתו? נהיה ההמון לכל הקבוצות; היודע אחד
+- **פירוק:** `n nṯr` – ("של האל"); `pꜣy=sn n,t-ꜥ` – ("מנהגם"); `sḏm z ẖri wšb,t.ṱ=f` – ("לשמוע איש בתשובתו"); `⟨jn⟩ rḫ wꜥ sn,nw=f` – ("היודע אחד את עמיתו?"); `ḫpr ꜥšꜣ,t` – ("נהיה ההמון"); `m wnḏw.w nb{.t}` – *wnḏw* "קבוצה, מין" ("לכל הקבוצות"); `⟨jn⟩ rḫ wꜥ` – ("היודע אחד").
+- **תרגומים:** ה־TLA: "Ihr (beider) Gewohnheit ist, einen Mann mit seiner Aussage anzuhören. (Aber) kennt der eine seinen Gefährten (wirklich)? Die Masse hat sich in alle (möglichen) Richtungen entwickelt. Hat (auch nur) einer seine Belehrung verstanden?" – כמו כאן.
+- **הקבלה:** [equivalent] `וַתְּחַסְּרֵהוּ מְּעַט מֵאֱלֹהִים` (תהלים ח:ו) – האדם "שני לאל" (23.8–23.9); מוטיב משותף של מעמד האדם.
+- **הערות:** **"האדם – עמית של האל"** (*snnw n nṯr*) – "השני של האל": מעמד גבוה לאדם בפי הבן, כדי לטעון שהאדם, כמו האל, אינו משתנה מכפייה.
+
+### 23.10
+`sbꜣ,y(t).ṱ =f ḫpr wꜥ ẖri ḥꜣ,tj ḥꜣ,tj jw pꜣ ꜥḥꜥ,y nb{.t} ḫꜣ{n}jnj j:ḏd.ṱ =k nb{.t} mnḫ m jri̯`
+> את מוסרו? נהיה האחד בעל לבב, לבב, וכל הקהל – טיפש. כל אשר תאמר – מצוין במעשה;
+- **פירוק:** `sbꜣ,y(t).ṱ=f` – ("את מוסרו"); `ḫpr wꜥ` – ("נהיה האחד"); `ẖri ḥꜣ,tj ḥꜣ,tj` – ("בעל לבב, לבב"); `jw pꜣ ꜥḥꜥ,y nb{.t}` – *ꜥḥꜥw* "קהל, המון" ("וכל הקהל"); `ḫꜣ{n}jnj` – *ḫꜣnj* "טיפש" ("טיפש"); `j:ḏd.ṱ=k nb{.t}` – ("כל אשר תאמר"); `mnḫ m jri̯` – ("מצוין במעשה").
+- **תרגומים:** ה־TLA: "Ein Einziger ist mit gutem Verstand (wörtl.: mit Herz Herz) entstanden, während die ganze Menschenmenge töricht … ist. Alles, was du gesagt hast, ist vorzüglich als Handlung" – כמו כאן.
+- **הערות:** *ḫꜣnj* "טיפש" – `טיפש`, כי `כְּסִיל` (*wḫꜣ*) ו`שׁוֹטֶה` (*swgꜣ*) תפוסים, ו`אֱוִיל` / `סָכָל` אסורים (§14.4).
+
+### 23.11
+`st ⟨wḏꜥ⟩ m-ḏr ꜣḫ j:ḏd ={j} n pꜣ nṯr j:ḏi̯ ={j} n =k ꜥrq.w jmm ⟨sw⟩ ⸢ḥr⸣ wꜣ,t.ṱ =k jw wšb`
+> נידונים הם בידי אָח. אמור לאל הנותן לך תבונה: "תן אותו על דרכך!" ואז ענה
+- **פירוק:** `st ⟨wḏꜥ⟩` – *wḏꜥ* "לדון, להכריע" (§14.5.2: `דָּן`) ("נידונים הם"); `m-ḏr ꜣḫ` – *ꜣḫ* "אָח" ("בידי אָח"); `j:ḏd={j} n pꜣ nṯr` – ("אמור לאל"); `j:ḏi̯={j} n=k ꜥrq.w` – *ꜥrq* "תבונה" ("הנותן לך תבונה"); `jmm ⟨sw⟩ ⸢ḥr⸣ wꜣ,t.ṱ=k` – ("תן אותו על דרכך"); `jw wšb` – ("ואז ענה").
+- **תרגומים:** ה־TLA: "(Aber) es ist durch einen … Ach-Geist 〈bestimmt/entschieden worden〉. Sag dem (persönlichen) Gott, der dir Klugheit gegeben hat: ‚Setz {sie/es} 〈ihn〉 (?) auf deinen Weg!‘" – כמו כאן.
+- **הערות:** הבן מסיים בטענה דטרמיניסטית: הדברים "נידונים בידי אָח" (רוח), והתבונה היא מתנת האל – לא תוצאת לימוד.
+
+### 23.12
+`zẖꜣ,w J~ni~y ⟨n⟩ zꜣ =f zẖꜣ,w Ḫnsw-ḥtp j:ḫꜣꜥ ḥꜣj =k r nꜣy mdw,t qn,w n,tj wꜣi̯.ww r sḏm =w`
+> הסופר אָנִי לבנו, הסופר חוֹנְסוּ־חֹתֶפּ: "הפנה עורף לדברים הרבים האלה, העומדים להישמע.
+- **פירוק:** `zẖꜣ,w J~ni~y` – ("הסופר אָנִי"); `⟨n⟩ zꜣ=f zẖꜣ,w Ḫnsw-ḥtp` – ("לבנו, הסופר חוֹנְסוּ־חֹתֶפּ"); `j:ḫꜣꜥ ḥꜣj=k` – *ḫꜣꜥ* "להניח" + *ḥꜣ* "עורף" ("הפנה עורף"); `r nꜣy mdw,t qn,w` – ("לדברים הרבים האלה"); `n,tj wꜣi̯.ww r sḏm=w` – *wꜣi̯* "לעמוד (לעשות)" ("העומדים להישמע").
+- **תרגומים:** ה־TLA: "Der Schreiber Ani antwortete seinem Sohn, dem Schreiber Chonsuhotep: Laß diese vielen Worte hinter dir, die gerade gehört wurden" – כמו כאן.
+- **הערות:** *ḫꜣꜥ ḥꜣ* "לשים עורף" – לעזוב מאחור; `הפנה עורף` (*ḫꜣꜥ* = `עזב` במקומות אחרים).
+
+### 23.13
+`pꜣ ḫt gꜣ~wꜣ~šw ḫꜣꜥ m sḫ,t jw ḥ(w)i̯ =f ⟨n⟩ šw ḫꜣb(,t) jni̯ n =f sw pꜣ ḥmꜣm jri̯.y =f`
+> העץ העקום, העזוב בשדה, כשמשליכים אותו לשמש ולצל – מביא אותו האומן, ו
+- **פירוק:** `pꜣ ḫt` – ("העץ"); `gꜣ~wꜣ~šw` – (22.18) ("העקום"); `ḫꜣꜥ m sḫ,t` – *ḫꜣꜥ*, בינוני סביל ("העזוב בשדה"); `jw ḥ(w)i̯=f` – *ḥwi̯* "להשליך", סביל ("כשמשליכים אותו"); `⟨n⟩ šw ḫꜣb(,t)` – *šw* "שמש" + *ḫꜣbt* "צל" ("לשמש ולצל"); `jni̯ n=f sw` – ("מביא אותו"); `pꜣ ḥmꜣm` – *ḥmww* "אומן" ("האומן"); `jri̯.y=f` – עזר ("ו").
+- **תרגומים:** ה־TLA: "Das krumme Holz, zurückgelassen auf dem Feld, nachdem es für die Sonne und den Schatten (weg)geworfen wurde: der (Holz)-Handwerker hat es sich geholt …" – כמו כאן.
+- **הקבלה:** [divergence] `מְעֻוָּת לֹא יוּכַל לִתְקֹן` (קהלת א:טו) – העקום אינו ניתן לתיקון; אני – האומן מיישר את העץ העקום. המשל המצרי עונה הפוך לקהלת.
+- **הקבלה:** [equivalent] `אִוֶּלֶת קְשׁוּרָה בְלֶב-נָעַר; שֵׁבֶט מוּסָר יַרְחִיקֶנָּה מִמֶּנּוּ` (משלי כב:טו) – החינוך גובר על טבע הנער; מוטיב משותף.
+
+### 23.14
+`sꜥq(ꜣ) =f jri̯.y =f sw ⟨m⟩ tjwr (n) wr,w pꜣ ḫt mtrtw jri̯.y =f s⟨w⟩ m ḏr,t? pꜣ ḥꜣ,tj ḫm jp`
+> מיישר אותו, עושה אותו מטה של גדול; העץ הישר – עושה אותו (חלק) מרכבה?. הו הלבב שאינו יודע לחשב,
+- **פירוק:** `sꜥq(ꜣ)=f` – *sꜥqꜣ* "ליישר" ("מיישר אותו"); `jri̯.y=f sw ⟨m⟩ tjwr (n) wr,w` – *tjwr* "מטה" ("עושה אותו מטה של גדול"); `pꜣ ḫt mtrtw` – *mtrtw* "ישר" ("העץ הישר"); `jri̯.y=f s⟨w⟩ m ḏr,t?` – *ḏr.t* "חלק מרכבה" ("עושה אותו (חלק) מרכבה?"); `pꜣ ḥꜣ,tj` – ("הו הלבב"); `ḫm jp` – *ḫm* "לא לדעת" + *jp* "לחשב" ("שאינו יודע לחשב").
+- **תרגומים:** ה־TLA: "… damit er es begradigt und damit er es 〈zu〉 einem Würdenstab eines Großen … macht. Das gerade Holz, er hat es zu einem *ḏr.t*-Wagenteil … gemacht … O (du) *ḥꜣtj*-Herz, das nicht richtig einschätzen … kann" – כמו כאן.
+- **הערות:** **"מטה של גדול"** – מקל השררה של נכבד: העץ העקום והשליך נעשה סמל כבוד. *mtrtw* – `נכון` (17.4, 18.7) וכאן `ישר` (מובן פיזי). *tjwr* – `מטה`; גם *šꜣbd* (22.8) `מטה`: שתי מלים בעברית אחת (פיצול להכרעה).
+
+### 23.15
+`jn jw jb =k (r) ḏi̯.t ꜥrq ={n}? m-rʾ-pw tw≡k whꜣj.ṱ ptrj ḫr =f pꜣy =f my,tj pꜣ rḫ tj~rʾ~jw m ḏr,t.ṱ =f`
+> האם ייתן לבך תבונה, או כושל אתה?" "ראה", אומר הוא, "דומה לו היודע, החרוץ בידו:
+- **פירוק:** `jn jw jb=k (r) ḏi̯.t ꜥrq` – ("האם ייתן לבך תבונה"); `m-rʾ-pw tw≡k whꜣj.ṱ` – ("או כושל אתה?"); `ptrj` – ("ראה"); `ḫr=f` – ("אומר הוא"); `pꜣy=f my,tj` – ("דומה לו"); `pꜣ rḫ` – ("היודע"); `tj~rʾ~jw m ḏr,t.ṱ=f` – *tjr* "חרוץ" (15.17) ("החרוץ בידו").
+- **תרגומים:** ה־TLA: "… wird dein *jb*-Herz (dir) Klugheit verleihen …, oder bist du gescheitert/verdorben? ‚Beachte (doch)‘, sagt er (gemeint: der Sohn), ‚(o du,) sein … Ebenbild, (o du) handgreiflicher Weiser …'" – כמו כאן; ה־TLA מייחס את "ראה, אומר הוא" לבן, ואת 23.16 לאב.
+- **הערות:** *ḥꜣ.tj* (23.14) ו־*jb* (כאן) – שני הלבבות המצריים (§4.1), `לבב` ו`לב`: האב פונה ל"לבב" שאינו יודע לחשב, ושואל אם "הלב" ייתן תבונה.
+
+### 23.16
+`pꜣ nḫn n,tj m qnj m mw,t =f jw ḥꜣ,tj =f pw snq =f ptrj ḫr =f gmi̯ =f rʾ =f`
+> התינוק אשר בחיק אמו – משאלת לבבו היא היניקה". "ראה", אומר הוא, "מוצא הוא את פיו
+- **פירוק:** `pꜣ nḫn n,tj m qnj m mw,t=f` – (18.3) ("התינוק אשר בחיק אמו"); `jw ḥꜣ,tj=f pw` – ("משאלת לבבו היא"); `snq=f` – *snq* "להיניק" ("היניקה"); `ptrj ḫr=f` – ("ראה, אומר הוא"); `gmi̯=f rʾ=f` – ("מוצא הוא את פיו").
+- **תרגומים:** ה־TLA: "das Kind, das auf dem Schoß seiner Mutter ist, dessen (einziger) Wunsch es ist, gesäugt zu werden … ‚(Aber) schau‘, sagt er (gemeint: der Vater), ‚es … ist mündig geworden (wörtl.: er hat seinen Mund gefunden …)" – כמו כאן.
+- **הקבלה:** [equivalent] `כְּגָמֻל עֲלֵי אִמּוֹ` (תהלים קלא:ב) – התינוק על אמו; [equivalent] `גְּמוּלֵי מֵחָלָב עַתִּיקֵי מִשָּׁדָיִם` (ישעיהו כח:ט) – הגמול מן החלב כמי שמוכן ללמוד. מוטיב משותף.
+- **הערות:** **"התינוק אשר בחיק אמו"** – אותה תמונה כמו 18.3, שם המוות חוטף אותו; כאן הוא גדל.
+
+### 23.17
+`j ḏd jmm n =j ꜥq,w`
+> לומר: 'תן לי לחם!'".
+- **פירוק:** `j ḏd` – *r* + *ḏd* ("לומר"); `jmm n=j ꜥq,w` – ("תן לי לחם").
+- **תרגומים:** ה־TLA: "〈um〉 zu sagen: ‚Gib mir Brot (statt Muttermilch, d.h. das Kind entwickelt sich weiter)!‘" – כמו כאן.
+- **הערות:** **סוף המוסר** – בבולאק 4 אין כאן קולופון; העמוד מסתיים במשפט האב, והטקסט נקטע (או מסתיים) בלי נוסחת הסיום הקבועה (§14.5.1). התשובה האחרונה: התינוק שרצה רק את השד "מוצא את פיו" ומבקש לחם – הטבע משתנה עם הגדילה. כך נסגר הוויכוח: הלחם, שנפתח בו המוסר (לחם האם, הלחם הנשאר), הוא גם המלה האחרונה.
