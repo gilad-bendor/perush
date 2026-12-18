@@ -82,3 +82,33 @@
 1. **`גן`** (corpus-wide RESERVED, licence *kiri₆*/*magan*) hits the canal name *gana₂-ḫi-li-an-na* `גַּנָּה־…` (148):
    written `גַּנָּא־חִילִי־אַנָּה`. License *gana₂* (or exempt the maqaf-joined name).
 2. (Copied 117, 120: the old "fully vocalized" flag on name lines is gone with the coordinator's fix.)
+
+## Review (R4)
+Independent reviewer R4 (Round 9 run 2, 2026-12-18): three passes over all 155 entries – (a) fidelity against the
+transliteration, the ORACC morph and ETCSL's notes, every number checked by script (`[X] × 60 + 1`, `[X] + 360`, `120`
+for *2 šu-ši*: all equal ETCSL's); (b) the KL formulas and RL's own (`אלוהו (האישי): X,`, `את התעלה X [חפר],`) tallied
+by script; (c) lines, notes and intro scanned for the reserved and gated strings.
+
+**Lines changed: 9** – brackets 6, omission/addition 1, wording (Hebrew / echo) 2; apparatus: notes at 99, 102, 111,
+116, 175, 179, and the intro's legend (`[…]`).
+- **99** `[עשה … שנה.]` → `[עשה …] שנה.` – *mu [X i₃-ak]*: *mu* survives (as 134, 136, 142; RL1's "= KL 150" does
+  not hold – there *mu* is restored too).
+- **102, 130** `עשה N שנה.` → `[עשה] N שנה.` – *i₃-[ak]*: a restored verb stem (the bracket rule; KL 154).
+- **167** `…אֶנְדַּאִינְסִי` → `[…]אֶנְדַּאִינְסִי` – the first sign is restored *[X]*, as 176 `[…]דּוּ`.
+- **175** `אלוהו (האישי): נִינְאָזוּ,` → `[אלוהו (האישי)]: נִינְאָזוּ,` – *[diĝir-ra]-ni*: only the suffix survives (as 190).
+- **179** `[אלוהו (האישי): …, עשה] 120 שנה.` → `[אלוהו (האישי): …], עשה 120 [שנה].` – *mu* restored, *i₃-ak* preserved.
+- **116** `כמתנה נתן להם.` → `כמתנה נתן (להם).` – *mu-ni-rig₇* has no dative.
+- **111** `לעולה` → `לָעוֹלֶה` – unvocalized it reads `עֹלָה` (the burnt offering), beside the "offering" of 110: a hidden echo.
+- **129** `בן כואה,` → `בן כואה?,` – the name's `?` as at 127.
+
+**Revisions of the copied flood-reference lines** (to apply to the flood references §4; `verify RL` reports exactly
+these two meanwhile):
+- **99:** `[עשה … שנה.]` → `[עשה …] שנה.`
+- **102:** `עשה 2,760 שנה.` → `[עשה] 2,760 שנה.`
+
+**Open points for the coordinator.**
+1. `PN, בן Y,` (with the line-end comma, from the flood references) vs KL's `PN, בן Y` – see `project--KL1.md`, R4 1.
+2. 10 `[עוד לא] יצאה` (copied): only the negative prefix *[nu]-* is restored; kept bracketed (it carries the whole
+   negation), unchanged.
+3. The copied note of 26 (`עולם בלי השקיה … עולם בראשיתי`) and 118 (`ותולדות שם`) speak of the Bible in the apparatus –
+   allowed by §14.4; left.

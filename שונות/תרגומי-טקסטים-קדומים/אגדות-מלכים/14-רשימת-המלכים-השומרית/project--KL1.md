@@ -163,3 +163,34 @@
    `שַׁרְכַּלִּי־שַׁרִּי` (281), `אַרְגַנְדֵאָה` (189) lightly vocalized. Count maqaf-joined names as one token, or exempt
    lines whose tokens are all names.
 4. (Documentation) `../renderings.md` §14.1's `בִּילְגָּמֶשׁ` "71×" does not match the Sumerian poems (open decision 1).
+
+## Review (R4)
+Independent reviewer R4 (Round 9 run 2, 2026-12-18): three passes over all 435 entries – (a) fidelity against the
+transliteration and the ORACC morph, every number checked by script against ETCSL (digits, `+ X`, `[ ]`, `{N}` for
+*ms. X has:*, the *šu-ši* conversions 181, 183, 187, 188, 336, 338; the *has instead* variants in the notes): **all
+numbers equal ETCSL's**; (b) the formulas tallied by script over KL and RL (`X בנשק הוכתה,`, `מלכותה לY הובלה.`,
+`PN, בן Y`, `עשה N שנה.`, `N מלכים –`, `עשו שנותיהם: N.`, `סך הכול`, `N פעמים –`, `בלב X.`): no deviation beyond
+the justified ones; (c) the `>` lines, notes, header and intro scanned for the reserved and gated strings.
+
+**Lines changed: 8** – brackets 4, wording/consistency 4 (3 of them the ★ vocalization), tense/mood/person 0, omission 0;
+apparatus: the header's names paragraph, the note of 224, a **פירוק** at 53 and at 353A, and the intro's legend (`[…]`).
+- **53** `עשה {300} שנה.` → `[עשה] {300} שנה.` – *i₃-[ak]*: the verb stem is restored (the bracket rule; as 154 `[עשה] 36 שנה.`).
+- **370A** `… עשה 6 חודשים.` → `… [עשה] 6 חודשים.` – *⸢in⸣-[ak]*, same.
+- **335** `אוּתוּ־חֶגַל [היה מלך],` → `אוּתוּ־חֶגַל היה [מלך],` – only *lugal* is restored; the copula *-am₃* stands.
+- **353A** `את יסוד [שׁוּמֶר] [עקר].` → `את יסוד שׁוּמֶר [עקר].` – *⸢ki⸣-[en-gi-ra]*: the first syllable of the noun
+  survives (R3's half-restored-noun rule: a root syllable preserved → no bracket).
+- **224, 244** `בכיש –` → `בְּכִישׁ –` – Kiš ★ at every occurrence; the "fully vocalized" bug is gone (≤ 4 words exempt);
+  **343** `שולגי` → `שׁוּלְגִּי` (first occurrence, same reason). The header's exception note removed (open decision 3 settled).
+- **379** `[… 3 1/2 ימים]` → `[… 3 ימים ו־1/2]` – the same *3 1/2 ud* as 51.
+
+**Revisions of the copied flood-reference lines (KL 1–47):** none.
+
+**Open points for the coordinator.**
+1. `PN, בן Y` ends without a comma in KL (21 lines) but with one in RL (`PN, בן Y,`, 8 lines, among them the copied
+   118, 121, 123): line-end punctuation only; harmonize or keep each text's own.
+2. `ur3_tools.py lexmap KL RL` reads nothing (the **פירוק** segments are not in the `("…")` form UN1 used); I checked
+   lemma ↔ Hebrew with my own script from the `` `x` "…" `` pairs: only splits by sense (*mu* `שנה` / `שם`; *nam-lugal*
+   `מלוכה` / `מלכותה`).
+3. 353A: if *ki* alone is held not to be "a root syllable" of *ki-en-gi*, restore the bracket.
+4. Notes use `גיבור` for "protagonist" (13×) and the copied note of 41 `כאילו העולם נברא שנית` (apparatus; not a
+   `>` line; left). `translation.rtl.md` was not rebuilt (no `build`).
