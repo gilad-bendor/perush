@@ -957,6 +957,16 @@ canon); *dur₁₀* (alone and in *dur₁₀-gag*) = `כשיל` (Lugalbanda's pr
 `ur3_tools.py`: `הַבְּדִיל` "the tin" licensed by *nagga*, `קטורת` by *šim*; `שבו` "in it" is written vocalized `שֶׁבּוֹ`
 (the canon's gate_view lets it pass).
 
+**SH3 (Šulgi E 221, Šulgi X 155; translator B′, a new agent after the quota stop – the first could not be resumed;
+merged 2026-12-18).** Three passes; `verify SHE`, `SHX` OK. It followed SH1–SH2's strings (`project--SH1.md`,
+`project--SH2.md`, `lexmap`). Its proposals (`12-מזמורי-שולגי/project--SH3.md`: the refrain `– עליהם שמו ושמו.`, `שלא
+יעבור מן הבינה, שמן הפה לא ייפול`, `מקום־הטקס`, `מקדש־הסהר`, the fate formulas `לשולגי, הרועה הנאמן של שׁוּמֶר – גורל
+גוזר:` / `גורל טוב – אגזור לו!`, ≈ 90 words) bind. Coordinator's decisions: (1) **§14.5 corrected:** Šulgi X has no
+Gilgameš and no marriage words – it is a voyage of four fates (Inana in Emesal, Utu, Ninazu, Nanna); the `dam` row of
+§14.3 stays open (no occurrence in these texts); (2) SHE 249 follows the grammar (the singer comes to the scribe),
+against ETCSL – a finding, noted; (3) ≈ 15 obscure lines left word for word and marked uncertain – accepted; (4) gate
+fix: `מרטיט` / `הרטיט` "make tremble" no longer trips the `טיט` gate (`ur3_tools.py`); SHX 113's `מרטט` may stay.
+
 ## Changelog
 - 2026-11-07: §12.6.1–§12.6.5 merged after each part (LC1, LC2, LZ1, LZ2, ES); *alan* reversed to `פֶּסֶל` (§12.6.3).
 - 2026-11-07: §12 the Uruk cycle (projects 5–7: LC, LZ, ES) – names, grammar, formulas, reserved and gated words, the plan of the parts; fixed by the Round 6 run 3 coordinator before the first part.

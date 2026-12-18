@@ -121,6 +121,7 @@ def gate_view(heb):
     """canon_tools.gate_view, and the verb `שבר` "break" (`שבור`, `לשבור`, `נשבור` …) is not ש / ל + `בור` "pit"
     (SH1, 2026-11-15)."""
     heb = re.sub(r'(?<![א-ת])(ו?[לנמ]?)ש(בור|בורה|בורים)(?![א-ת])', lambda m: m.group(1) + 'שבר', _gate_view(heb))
+    heb = re.sub(r'(?<![א-ת])(ו?[ה]?)(מרטיט|מרטיטה|מרטיטים|הרטיט|הרטיטה|ירטיט)(?![א-ת])', r'\1רעד', heb)  # `טיט` in `הרטיט` (SH3)
     return heb
 
 
