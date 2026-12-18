@@ -1328,5 +1328,65 @@ the coordinator's brief forbids; the coordinator's session had set the context).
   has a god in it; vocalizing all prepositions and prohibitives (`אֶל`, `אַל`) in such hymns at drafting time saves a pass.
 - **Write glosses in an intro in single quotes**: the quotation checker reads every `"…"` as a quotation of the lines.
 
+### Review (reviewer 7)
+Independent fidelity review of all 413 pādas (2026-12-18; Jamison not consulted, since it cannot be reached on this VM; `tr` and `gra` / `mw` were the check).
+Every `>` line was read beside its Zurich forms and tags, Geldner / Renou, and the per-word Hebrew and meaning gloss of its
+פירוק (viewer script). A coverage script checked that every line word occurs in its פירוק renderings. `lexmap` was run over the
+whole corpus, and every part-7 lemma marked "more than one Hebrew" was screened against Books 7 / 2 / parts 1–6. The flags were
+inflection, preverb senses (*prá* √*brū* `מכריז`, *ádhi* √*i* `זכר`, *áva* √*ci* `פירק`, *pári* √*vr̥j* `עקף`), folded
+homonyms (√*dhā* 1 / 2, √*su* / √*sū*, √*viś* / √*viṣ*, *védya* / *vedyā́*, Book 7's name Śayu / *śayú*), or splits already
+recorded. Those include *mitrá* `רֵעַ`, *padá*, *pratīcī́na*, *rocaná*, *védas*, and √*piś* `עיצב` "fashion the cups" against Book 7's
+`קישט` "adorn". Four further checks were made:
+- **F12:** 22 identical copies.
+- **Repeated lines:** 3.54.5a = 10.129.6a (identical); verify's two part-7 differences (3.56.5d fem. pl., 3.59.4d / 10.14.6d)
+  are justified in the apparatus.
+- **Mitra:** vocalized everywhere; the other names are vocalized at first occurrence.
+- **Echo control:** §7.4 words, the root ברא, Gen 1 / Deut 6:4 wording and biblical idiom were grepped in lines, notes and
+  intros; none occur in a line.
+
+**The Gāyatrī (3.62.10):** *dhīmahi* = √*dhā* root aorist optative middle 1 pl (Zurich) → `נשים נא (בתוכנו)` is correct. `הגויותינו`
+is the corpus's plural of *dhī́* (`הגויות`, Books 7 / 2 / 3.3.8b) with the suffix. *pracodáyāt* (subjunctive) → `ידרבן` is correct.
+The tr quotations (Geldner, Grassmann, Griffith, Elizarenkova) and Grassmann's *bhárgas* "Glanz" (also of Agni) are verified. Three
+places were trimmed to what the line says: the note ("the line fits the dawn tradition: it addresses the dawn god"), the הקבלה
+and the context paragraph ("so that he moves their thoughts", a purpose clause the relative *yáḥ … pracodáyāt* does not have), and
+the intro ("Savitṛ, the dawn god").
+
+**Fixes:** 3 lines, 42 glosses and 13 note / intro / context passages. After the fixes: `build RV3.54-62`; `verify RV3.54-62 --strict` and
+`verify RV3 --strict` report no problems (the known differences are justified); `check_bible_quotes.py` reports 0.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| 3.54.7d | `אז אומרות שמות זוגות.` | `אז אומרות (לעצמן) שמות זוגות.` | *bruvāte* is middle: "call themselves, are called" (Geldner, Renou); note added |
+| 3.54.5d, 3.55.20b | `(אלה)`, `אלה` | `(אֵלֶּה)`, `אֵלֶּה` | the pronoun reads as "goddess" in a hymn to the gods (§7.3 trap; the part vocalizes it elsewhere) |
+| 3.54.8c, 11b, 15a; 3.56.3c, 5d (gloss) | √*pat* "לעוף" | "להיות אדון" | √*pat* 2 (`אדון`); only 3.55.3a *patayanti* is √*pat* 1 |
+| 3.54.21d, 3.57.2d, 3.59.2d (gloss) | √*aś* "להיות" | "להשיג" | √*aś* "reach" (`אשיג`, `משיגה`), not √*as* |
+| 3.54.3d, 3.62.11c (gloss) | √*yā* "אשר" | "להתחנן" | √*yā* 2 "beg" |
+| 3.59.1d, 5d (gloss) | √*hu* "לקרוא" | "לנסוך" | √*hu* "pour" (`נסכו`), not √*hū* |
+| 3.55.10a (gloss) | *pāti* √*pā* "לשתות" | "לשמור" | √*pā* 1 "protect" (`שומר`) |
+| 3.55.1a, 12b; 3.57.3c; 3.62.5c; 3.61.4a (gloss) | √*vas* "לחפוץ"; √*dhā* "לשים"; √*vāś* "לחפוץ"; √*kā* "מה"; √*ci* "לתבוע" | "להאיר, להפציע"; "לינוק; גורם: להיניק"; "לגעות"; "לחשוק"; "לאסוף; עם áva: לפרק" | the lemma's real meaning, matching the line (`הפציעו`, `מיניקות`, `גועות`, `חושק`, `המפרקת`) |
+| 3.56.2a, 5c; 3.55.6a; 3.58.2c; 3.60.2a, 3b (gloss) | *ṣáṣ* "ישן"; *bhārá* "פשיטה"; *ápya* "ידידות"; *śayú* "שייו"; *paṇí* "יד"; √*piś* "למעוך"; *apás* "מפעל" | "שש"; "משא"; "מימי"; "שוכב"; "פַּנִי, קמצן"; "לעצב, לקשט"; "עושה, פעלתן" | wrong dictionary sense (homonym or mis-fill); the lines were already right |
+| 3.54.9d (gloss) | √*u* "–" | "לארוג (?); עם ví: נפרד (גלדנר), מיושר (MW)" | empty gloss; MW cites this verse ("levelled, as a road") |
+| 3.54.11b; 3.56.5d, 6a, 6b, 7a, 8d (gloss) | *dyú* "שמים" | "שמים; יום" | the gloss fits the Hebrew `ביום`, `יום יום` |
+| 3.54.9a, 21c; 3.55.2a, 13b; 3.57.2d; 3.58.4d; 3.59.1a; 3.60.1b; 3.62.1c, 3d (gloss) | *ádhi* √*i* "ללכת"; *mr̥dhyāḥ* "אאוריסט"; √*hr̥̄* "זעף"; *bhū́* "היה"; *vásavaḥ* "טוּב"; *mitrā́saḥ* "מיטרה"; *yātayati* "להיאבק"; *védas* "רכוש"; *yáśas* "נכבד"; *hótrā* "כהונת הקריאה" | "; עם ádhi: לזכור"; "פרקטיב אאוריסט"; "לזעוף (Zurich); כאן כ־√hvr̥: לתעות"; "ישות, עולם"; "; ברבים: הוַסוּ"; "רע, בעל ברית"; "; גורם: ליישר"; "ידע (כאן); רכוש"; "כבוד; נכבד"; "נסך; כהונת הקריאה" | the gloss fits the line's Hebrew and mood |
+| 3.54.5a (note) | "שם השאלה היא "מאין נולדה" הבריאה" | "… "מאין נולדה, מאין – ההשלחה הזאת?" (10.129.6b)" | the corpus's own Hebrew of 10.129.6b; no ברא wording in the apparatus |
+| 3.54.8c (note) | "הוא העיקרון השולט על כל הקיים" | "הוא "אדון" על כל הקיים, והמזמור אינו אומר מהו" | "principle" is more than the line says |
+| 3.54 intro | "אותה שאלה, באותן מילים, שואל המזמור על הראשית" | only the first pāda is identical; there the question is 'whence was it born', here the path to the gods | 5b differs from 10.129.6b |
+| 3.55 context | "פעולה אחת של האלים" | "את השררה האחת של האלים" | the refrain speaks of one lordship, not one act |
+| 3.56 intro | "שלוש הגדולות עמדו למטה" | "… עמדו תחתונות" | misquote of 2c |
+| 3.59 intro, context | "כשקוראים בשמו, כשכורתים ברית, האנשים מתיישבים זה עם זה" | "כשנאמר השם, כלומר ההסכם, הוא מיישר את האנשים זה עם זה" | follows the line (`מיישר`), without the idiom `כרת ברית` |
+| 3.61.7d (note) | – | the subject of `חילקה` is *māyā́* (Griffith, Grassmann); Geldner / Renou / Elizarenkova read "he" (the bull) | the feminine verb needed its reason |
+| 3.62.10b (note, הקבלה), context, intro | "אל השחר"; "כדי שיניע את מחשבותיהם" | `סַוִיטָר, "המאיץ"`; `אשר "ידרבן" את מחשבותיהם` | Savitṛ is not Dawn; the line has a relative clause, not a purpose clause |
+
+**Rulings left for the coordinator:**
+- *prá* √*brū* `מכריז` (3.54.10a) shares `הכריז` with *prá* √*vac* (5a, the 10.129.6a copy). Kept as a preverb sense, though √*brū* is `אמר`.
+- 3.54.22a *svádasva* (middle) `הַטְעֵם` follows 3.14.7d. Geldner "laß dir schmecken" would rather be "התענג על הטעם"; left
+  for the harmonization of √*svad* (`טעם` / `הטעים`).
+- 3.55 context and intro name Agni as "the common king" of 4a (Geldner, Renou); the line does not name him. Kept as the
+  standard reading.
+- 3.61.7a *uṣásām iṣaṇyán* `את השחרים מגייס`: Geldner reads "longing for the dawns", Grassmann "urging". √*iṣaṇy* `גייס`
+  (3.50.3d) is kept.
+- The open decisions of translator 7 (3.54.9d, 3.55.1b, 2a, 3.60.1b, 3.62.5c, 17c, 3.56.8a) stand: each reading was checked
+  against `tr` and the dictionaries and is defensible.
+
 ## Parallels index
 (Generated at the end from the translators' sections and the הקבלה bullets; see `../parallels-index.md`.)
