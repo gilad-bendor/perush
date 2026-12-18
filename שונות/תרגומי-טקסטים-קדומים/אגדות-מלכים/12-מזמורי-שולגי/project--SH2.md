@@ -48,7 +48,7 @@
 - *šu gi₄* = `גמול … השיב` (SHD 216, 218, 332, 334, 354), in line with guidelines §6.7 *gimilla turru* `הֵשִׁיב גְּמוּל`.
 - *nam (dug₃) tar* `גזר גורל (טוב)` throughout SHD 383–387 – never `בֵּרַךְ`.
 - *u₂-dug₄* / *lamma* `רוּחַ־הַמָּגֵן` / `אֵלַת־הַמָּגֵן` (SHD 221, 253, 337), with canon NG 87.
-- *si-im* / *a₂-la₂* `תוף־הסִּים` / `תוף־האָלָא` (SHD 366).
+- *si-im* / *a₂-la₂* `תוף־השֶׁם` / `תוף־האָלָה` (SHD 366).
 
 ## Gate bugs
 - `הבדיל` "the tin" (SHC A13) tripped the reserved `הבדיל` – **fixed** (now licensed by *nagga*); A13 restored to `לפגיון הַבְּדִיל`.
@@ -102,3 +102,44 @@ apparatus 3 (the header, the intro, one **פירוק**). (B16 is counted under b
 2. Many entries of A62–A65, A74–A81, A89–A102, A116–A120, A129–A141 and B20–B110 remain the translator's own,
    cautious reading of the morphology, marked `?` and `*…*`; I changed only what the morphology contradicts or what
    was left out. They should be read against a newer edition when one is accessible.
+
+## Review (R2)
+Independent fidelity review of **Šulgi D** (reviewer R2, Round 9 run 2, 2026-12-18; SHC was R1's), three passes over
+all 262 entries: (a) every `>` line against the transliteration and the ORACC morph (`ur3_tools.py lines SHD 1 397`),
+ETCSL's English after; a script check that every **פירוק** Hebrew in `("…")` stands in its `>` line; (b) consistency –
+`lexmap SHB SHC SHD SHE SHX`, the canon's renderings, the refrains (14–17 = 36–39 = 61–64; the walk refrain ×6; the vow
+211–234 = 331–348); (c) Hebrew, echo control, the header and the intro. **46 lines changed.**
+
+**Lines changed per kind:** brackets 43; omission 1; wording / consistency 2; apparatus: the intro's legend (`[…]` –
+חסר), the notes of 19, 226, 292, 333.
+
+**Notable fixes:**
+- **`[ ]` → `[…]`** (22 lines: 57, 58, 136, 137, 138, 149, 154, 156, 157, 160, 195, 208–210, 254, 288, 302, 304, 365,
+  368, 382, 397), as R1 in SHC; 135 `על ה[ ] …` → `על […] …`, 137 `[אל ה ]…` → `אל […]` (*-še₃* stands).
+- **A whole word bracketed for a restored ending** (the partial-restoration rule): 22 `עיר [הורס ומהרס אתה]` → `עיר הורס
+  ומהרס אתה` (*gul-[gul-me-en₃]*); 24, 54 `[כ]…` → `כ…`; 155 `[על] ראשו` → `על ראשו`; 229 `[נבהלה]` → `נבהלה`; 252 `אל
+  [החלום]` → `אל החלום`; 226 `אֲרִינָה [אצמיח]` → `אֲרִינָה אצמיח` (only the prefixes are restored).
+- **A standing word inside the brackets:** 48 `[ספינת המגור הטהורה, …]` → `ספינת המגור [הטהורה], [העולה על השמים]`;
+  228 `[אחרי שאת העיר הרסתי, …]` → `אחרי שאת העיר [הרסתי], את [החומה השַׁתִּי]` (*iri* stands); 234 `של [ההר – …]` →
+  `של ההר – [בנאדות ובשקי־עור אעשה]` (*⸢kur⸣*); 306, 311, 318 the refrain bracketed where the signs stand (`הנאמן`,
+  `שׁוּמֶר`); 331 `[… – בספינה] הרכיב` → `[את קטני ההר] – בספינה [הרכיב]`.
+- **A restored stem left unbracketed** (R1's practice, SHC B16): 166 `[אאחז]`, 312 `בל [יצא]`, 333 `לא [האריך]`, 377 `אכן
+  [קשר]`; 227 `[בקרקע יבקעו]!` (*ki ḫe₂-dar-dar-re* wholly restored, the note said so).
+- **151 omission:** *kur-re [X]* was left out: `… מחוכם יצא?` → `על ההר – […] מחוכם יצא?`.
+- **292** Gilgameš vocalized at his only occurrence, `גִּלְגָּמֶשׁ`, as the header promises. **19** *gaba-ĝal₂* `בעל
+  ההתייצבות` → `התקיף` (SH3's merged `תקיף`, SHX 134; SHC A14's noun "confrontation" stays).
+
+**Checked and kept:** 211 *aĝ₂* read *gaz*; 312 *bara-*; 1 `[בעל עין]` (only *igi* restored; `בעל` renders the genitive);
+40 `ב[בטן]`; the *ḫe₂-* + *marû* lines of the king's speech (171, 180–192) as asseverative future with `אכן`; the
+eleven **הקבלה** bullets and the parallels rows (no Hebrew changed); `verify SHD --strict` OK (230/346 intended);
+`check_bible_quotes` 0 problems.
+
+**Open points for the coordinator:**
+1. **Restored stems:** the translators bracketed a verb whose stem alone is restored in some lines (60, 186, 249, 365, 367)
+   and not in others (166, 312, 333, 377). I followed R1 (B16, B109): stem restored → the Hebrew verb in brackets; only
+   prefixes or endings restored → no brackets. Please fix the rule in §14.7 (the brief's "whole restored words only" can
+   be read the other way).
+2. **366** *si-im* / *a₂-la₂* `תוף־השֶׁם` / `תוף־האָלָה` (SH2's merged proposal) differs from the canon, which binds the
+   hymns: SA 53 *šem₅ a₂-la₂-e* `בתופי־השֶׁם ובתופי־האָלָה`. Not changed (a merged decision); for the harmonization.
+3. *mitum* `מִתּוּם` (158, 190) is kept, and SHE 196 / SHX 62 are aligned to it (see `project--SH3.md`, Review R2).
+4. The SHB and SHC intros still have the old legend (`…` – חסר או לא מובן) without `[…]`.

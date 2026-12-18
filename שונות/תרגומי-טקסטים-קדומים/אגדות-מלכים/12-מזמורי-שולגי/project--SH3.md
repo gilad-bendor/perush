@@ -31,10 +31,10 @@
 | SHE 74–81 | tukum-bi en₃-du-ĝu₁₀ mu-ĝu₁₀ um-ta-ĝa₂-ar | אם את זמרותיי – את שמי ממנו יסיר | דברים כט:יט | [equivalent] | The erasure of a name as the gravest offence and its curse. |
 | SHE 85 | še na-ni-ib-dim₂-e | שעורה אַל יעצב | דברים כח:לח | [equivalent] | The barren field in the covenant and inscription curses. |
 | SHE 96 | niĝ₂ 2 giĝ₄ … 1 sila₃ še ḫe₂-sam₂-e | בדבר של 2 שקלים – בעירו – 1 סִילָה שעורה יקנה | מלכים ב ו:כה; מלכים ב ז:א | [equivalent] | Famine told by the price of food – about 600 times the Ur III price. |
-| SHE 155 | nar gal nu-banda₃ nam-nar-ra | הזמר הגדול, מפקח הזמרוּת | מלכים א ה:יב | [equivalent] | The king as musician (David's tradition too). |
+| SHE 155 | nar gal nu-banda₃ nam-nar-ra | הזמר הגדול, ממונה הזמרוּת | מלכים א ה:יב | [equivalent] | The king as musician (David's tradition too). |
 | SHE 197–199 | numun nam-lu₂-ulu₃ ba-i-i-ta … ĝidru nam-lugal-la₂ nu-mu-na-ta-an-šum₂ | מאז יצא זרע האנושות … שרביט מלכות לא נתן לו | מלכים א ג:יב | [equivalent] | The king without equal since the beginning. |
 | SHE 205 | ud su₃-ra₂-aš šu-a bal-e-de₃ | לימים ארוכים – להעביר ביד | תהלים קב:יט | [equivalent] | Fame transmitted to later generations. |
-| SHE 215 | piriĝ umbin-še-ba sumun₂ dab₅-dab₅-gin₇ | כלביא האוחז ואוחז פרה בציפורניו | מיכה ה:ז | [equivalent] | The lion tearing its prey as the image of overwhelming force. |
+| SHE 215 | piriĝ umbin-še-ba sumun₂ dab₅-dab₅-gin₇ | כלביא האוחז ואוחז פרת־בר בציפורניו | מיכה ה:ז | [equivalent] | The lion tearing its prey as the image of overwhelming force. |
 | SHE 235 | gu₂-ba ĝiri₃ bi₂-gub | על צווארו רגל הצבתי | יהושע י:כד | [equivalent] | The foot on the neck of the defeated (= SHB 26). |
 | SHE 246 | mul-an kug-gin₇ bi₂-sar | ככוכבי שמים טהורים – כתבתי | איוב יט:כג; דניאל יב:ג | [equivalent] / [divergence] | Writing to defeat oblivion (Job); stars and permanence – for Šulgi the script is the stars, in Daniel the people. |
 | SHE 249 | nar-e dub-sar ḫe₂-en-ši-tum₂ | הזמר – אל הסופר – *יבוא* | ירמיהו לו:יח | [equivalent] | Mouth and book: singer and scribe (in Šulgi from the tablet to the voice). |
@@ -157,3 +157,54 @@ E-šumeša `אֵשׁוּמֵשָׁה`; Gutium `גּוּטִיּוּם`; Ninazu `
   said", now `פיזור לא ייאמר להם?`; not a bug.
 - `פוך` unvocalized is flagged (reads `הפוך`): written `פּוּךְ` as the verifier asks – fine.
 - None forced a paraphrase of meaning.
+
+## Review (R2)
+Independent fidelity review of **Šulgi E** (221 entries) and **Šulgi X** (155) (reviewer R2, Round 9 run 2,
+2026-12-18), three passes each: (a) every `>` line against the transliteration and the ORACC morph (`ur3_tools.py
+lines`), ETCSL after; a script check of the **פירוק** Hebrew against the `>` lines; (b) consistency with SHB–SHD and with
+the canon, which binds the hymns whole (§14.0) – `lexmap SHB SHC SHD SHE SHX`, and a script that looks up every ORACC
+lemma of SHE/SHX in `../קנון-בית-הטבלה/renderings.md`; the self-praise *X-me-en* `X אני` / `X אתה`, the fate formulas
+(SHX 36 = 38, 81 = 133 = SHD 383), the refrain `– עליהם שמו ושמו.`, SHX 4 = 92 = SHD 377 – all held; (c) Hebrew, echo
+control and the reserved words in lines, notes, header and intros. **SHE 17 lines, SHX 8 lines changed.**
+
+**Lines changed per kind:** SHE – brackets 2 (80, 102), wording / consistency 15; SHX – brackets 2 (2, 81), wording /
+consistency 6 (incl. 106, a missing dash). Apparatus: SHE 1 (`הטקס` → `הטקסט`), the headers' word lists (SHE `המִתּוּם`,
+`ממונה הזמרוּת`, `כצפע`; SHX `המִתּוּם`), both intros' legend (`[…]` – חסר), SHX intro `מברך אותו וגוזר לו גורל` →
+`גוזר לו גורל` (the hymns keep `בֵּרַךְ` out; SHX 36's own note), parallels rows SHE 155, 215.
+
+**Notable fixes – SH3's words that drifted from SH1–SH2 or the canon (`before → after`, why):**
+- *maškim* SHE 43, 81 `ממונה` → `נציב` (the canon's 2026-11-15 harmonization: *maškim* = `נְצִיב` in every corpus);
+  *nu-banda₃* SHE 155 `מפקח` → `ממונה` (the canon: *nu-banda₃* keeps `ממונה`).
+- *an-ur₂* SHE 221 `שולי שמים` → `שורש שמים` (the canon IB 112 `שורש השמים`; SHD 248).
+- *ilar* SHE 224, SHX 65 `מקל־הזריקה` → `מקל־הקלע` (the canon `מקל־קלע`; SHD 188 has the same pair `במקל־הקלע ובצִנָּה`).
+- *ušum* SHE 216 `כדרקון` → `כצפע` (SHD 171; *ušumgal* keeps `דרקון־ענק`).
+- *dub₂* SHE 218 `הרטטתי` → `הרעשתי`, SHX 113 `מרטט` → `מרעיש` (SA 66 *gu₃ … dub₂* `קול אכן הרעיש`; SHD 137) – also
+  removes SHX 113's gate workaround.
+- *ki-(in-)dar* SHE 228 `בנקיקים` → `בסדקי־הסלע`, 252 `מן הנקיק` → `מסדק־הסלע` (SHC C4, SHD 196, Enmerkar 335).
+- *ḫul-du* SHE 232 `איש־הרע` → `עושה־הרע` (the canon); *rib* SHE 238 `מופלג` → `נעלה` (the canon); *šita₂* SHE 196
+  `אַלָּה` → `מַפֵּץ` (the canon KH 52, EB 19; `אַלָּה` is *šita*'s).
+- *sumun₂* SHE 215 `פרה` → `פרת־בר`, SHX 84 `פרה צעירה` → `פרת־בר צעירה` (SHB 341A, SHD 302, the canon; SH3's own list
+  keeps *ab₂* `פרה` apart); *tuku₄* SHE 28 `*המנענעים*` → `*המרעידים*` (SH3's own *tuku₄* `הרעיד`).
+- *a* "water, semen" SHE 116 `*זרע* השודדים` → `*מֵי* השודדים`, SHX 93 `זרע … ברחם הטהור` → `מים … בבטן הטהורה`
+  (SHB 11, SHC A4, SHD 40 `מימיך – ב[בטן] הטהורה – הוטלו`; the headers reserve `זרע` for *numun*).
+- *mitum* SHE 196, SHX 62 `מִיטוּם` → `מִתּוּם` (SHD 158, 190, drafted first; *t* → `ת`, `ט` is for *ṭ*).
+- Brackets: SHE 80 `[יצאו]`, 102 `*ביד [יטילו]*` (the stem restored); SHX 81 `גורל [גוזר]` (*mu-ni-[ib₂-tar-re]*);
+  SHX 2 `[אל אוּרוּךְ]` → `[אל] אוּרוּךְ` (*unug{ki}-⸢ge⸣* stands in part).
+
+**Checked and kept:** SHE 249 (the coordinator's decision); SHE 240 *ḫe₂-ĝal₂*; the na- lines (58, 83–87, 115–117, 241,
+254) and *bara-* (44–46); SHE 85, SHX 138 Ezina `דָּגָן` (the canon); SHX 14–41 the Emesal *-a-gin₇* series and
+*du₁₀-* = *ga-*; SHX 104 `[גיבור] אתה` (the noun restored, *-me-en* stands); the **הקבלה** bullets and rows (Hebrew changed
+only in SHE 155, 215); `verify SHE --strict`, `verify SHX --strict` OK; `check_bible_quotes` 0 problems.
+
+**Open points for the coordinator:**
+1. The **Proposals** list above still has the superseded strings (*maškim* `ממונה`, *nu-banda₃* `מפקח`, *an-ur₂*
+   `שולי השמים`, *ilar* `מקל־זריקה`, *ki-(in-)dar* `נקיק`, *ušum* `דרקון`, *dub₂* `הרטיט`, *mitum* `מִיטוּם`, *rib*
+   `מופלג`, *ḫul-du* `איש־הרע`); the §14.7 SH3 paragraph ("≈ 90 words bind") should take the forms above. The gate fix
+   for `מרטיט` (§14.7 (4)) is no longer needed by SHX.
+2. *mitum*: I chose SHD's `מִתּוּם` over SH3's merged `מִיטוּם` (two merged forms conflicted); reverse all four if the
+   coordinator prefers `מִיטוּם`.
+3. SHC A109 (R1's key) has `איש הרע` for *ḫul-du*; the canon has `עושה־הרע`.
+4. Restored verb stems bracketed (see `project--SH2.md`, Review R2, open point 1).
+5. SHX's notes and intro still speak of the "sacred marriage" (SHX 9 `כחתן הפולחן`, 15 `הכנת הכלה`, 139 `כחתן`) as the
+   scholars' frame; no marriage word is in a `>` line, so I left them; the coordinator may want them softened after
+   §14.7 (1).

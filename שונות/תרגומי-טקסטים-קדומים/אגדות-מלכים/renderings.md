@@ -987,6 +987,18 @@ SHC 32 (25 empty `[ ]` → `[…]`, person / mood, omissions, the sunrise formul
 partial-restoration rule applied word by word); (3) the SHC lines that ETCSL leaves untranslated stay cautious readings,
 to be re-read against a newer edition (the report).
 
+**Review R2 (SHD, SHE, SHX; 2026-12-18).** SHD 46 lines (43 brackets: 22 empty `[ ]` → `[…]`, 11 standing words
+unbracketed, 5 restored verb stems bracketed; *kur-re* restored to 151; *gaba-ĝal₂* `התקיף`), SHE 17, SHX 8 (mostly
+consistency: SH3 had drifted from SHB–SHD and the canon). **These strings replace SH3's Proposals where they differ:**
+*maškim* `נְצִיב` (the 2026-11-15 harmonization), *nu-banda₃* `ממונה`, *an-ur₂* `שורש השמים`, *ilar* `מקל־הקלע`,
+*ušum* `צפע`, *dub₂* `הרעיש`, *ki-in-dar* `סדק־הסלע`, *sumun₂* `פרת־בר`, *a* `מים` (`זרע` is *numun*'s), *mitum*
+`מִתּוּם`; *ḫul-du*, *rib*, *šita₂* as the canon. Coordinator's decisions: (1) the bracket rule (R1 + R2): a restored
+ending, or *-me-en* alone → no bracket; a restored verb stem → the Hebrew verb bracketed; a compound verb with only its
+nominal half restored → only that word bracketed; an empty lacuna `[…]`; (2) the drums take the canon's names (SA 53):
+*šem₅* / *si-im* `תוף־השֶׁם`, *a₂-la₂* `תוף־האָלָה` (SHD 366, SHE; applied by the coordinator); (3) SHC A109 *lu₂
+ḫul-ĝal₂* `איש הרע` stays – another word than *ḫul-du* `עושה־הרע`; (4) the intros' legends now list `[…]`; (5) SHX's
+notes may speak of "sacred marriage" as the scholars' term, the text itself has none (§14.5).
+
 ## Changelog
 - 2026-11-07: §12.6.1–§12.6.5 merged after each part (LC1, LC2, LZ1, LZ2, ES); *alan* reversed to `פֶּסֶל` (§12.6.3).
 - 2026-11-07: §12 the Uruk cycle (projects 5–7: LC, LZ, ES) – names, grammar, formulas, reserved and gated words, the plan of the parts; fixed by the Round 6 run 3 coordinator before the first part.
