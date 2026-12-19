@@ -735,5 +735,71 @@ differences), `check_bible_quotes.py` (0). Jamison not consulted.
 - 4.28 has a Renou layer in `tr` (the section above says none for these hymns); no note quotes him, the header is left.
 - Kept as recorded: 4.27.2b *āsa* 1sg; 4.22.2c the Paruṣṇī; 4.21.8d *yádi* `כאשר` (6a `אם`; both in Books 2, 3).
 
+## RV4.30–4.32 (part 5a: the catalogue of Indra's deeds and Dawn's cart, "with which help?", Indra and the Gotamas; translator 5, Round 10 run 1)
+
+### Scope
+RV 4.30–4.32, 191 pādas: 4.30 (74; the deeds, each opened by `שבו וגם` / `וגם`; Dawn's cart 8–11; the closing
+blessing 24), 4.31 (45; "with which help?" 1–3, the `אותנו` stanzas 10–13), 4.32 (72; the Gotamas 9, 12; the gifts
+17–21; the two bay horses 22–24). Part 5 continues in a later session with the Ṛbhu hymns 4.33–4.36. Three annotated
+files, three intros, built (`build RV4.30-32`); `verify RV4.30-32 --strict`: 0 problems, 0 repeated-line differences;
+`check_bible_quotes.py` on my files: 0 (no Bible verse quoted).
+
+### Sources consulted
+The Zurich text and morphology (`data`); `freq RV4.30-32`; `lexmap` for the uncommon lemmas (√*vadh*, √*muṣāy*, *vanú*,
+√*śnath*, *manyú*, *agrū́*, *carṣaṇí*, *abhíṣṭi*, *cyautná*, *uttamá*, *várṣiṣṭha*, *bhūridā́*, √*śrath*, √*śubh*, *matí* …)
+and `grep` for the new Hebrew words; the פירוק skeletons were generated from `data` with the commonest gloss of each
+lemma in the drafted files (a scratch script), then every Hebrew word filled by hand. `tr` (Geldner) after drafting:
+every German wording in the notes is from `tr`; first-draft quotations from memory were all replaced. Jamison not
+consulted (not reachable); `gra` / `mw` not run (time).
+
+### Decisions
+- **4.30 refrain:** *yátrotá* `שבו וגם` (4a, 6a), *utá* opening stanzas 12–18 `וגם` throughout; *kím ā́d utā́si
+  vr̥trahan* (7a) and *sá ghéd utā́si vr̥trahan* (22a) share `וגם אתה, הורג־ורטרה`; *ā́tiraḥ* `העברת` in 3c and 7c alike.
+- √*vadh* `קטל` (RV 7.46.4a; 8d, 15b, 18c) – Book 2 `יכה`, 4.17.3c `הכה`: a split for the consistency pass.
+  √*muṣāy* `בזז` (RV 7.18.19b); √*śnath* `דקר`; √*piṣ* `מעך` (Books 2, 3); *uṣás* `שַׁחַר` without the article.
+- New names (vocalized at the first occurrence): Etaśa `אֵטַשָׁה`, Kulitara (*kaulitará* `בן קוּלִיטַרָה`), Varcin
+  `וַרְצִ'ין`, Turvaśa and Yadu `טוּרְוַשָׁה ויַדוּ`, Sarayu `סַרַיוּ`, Arṇa and Citraratha `אַרְנָה וצִ'יטְרַרַתְהָה`; Vipāś
+  `וִיפָּאשׁ` (§3.1 RV 3); Gotamas `בני גּוֹטַמָה` (§3.1 RV 4).
+- *úttara* `גבוה` (`עליון` is *paramá*'s); *uttamá* `הגבוה ביותר` (Book 2) – the same Hebrew as *várṣiṣṭha* (Book 3),
+  an existing split, noted at 4.31.15c. *carṣaṇí* `העמים` (`אדם` reserved).
+- 4.32.16 = 3.52.3 copied character for character (`>` lines and פירוק). 4.32.4a, similar to 7.31.4a / 3.41.7a, differs
+  where the source differs (*tvé sácā* `בך יחד`).
+- New words: √*maṃh* `העניק` (*máṃhiṣṭha* `המעניק ביותר`); *āmúr* `משחית`; *bhūridā́* `רב־נתינה` (as *bhūridā́van*);
+  *khārī́* `דלי`; *vyáti* `צמד` (?); *kanīnakā́* `בובה`; *drupadá* `כַּן־עץ`; *ánu √śrath* `קיפח` (by the compound;
+  √*śrath* elsewhere `התיר`).
+
+### Open decisions for the user
+- 4.30.3ab: whether the gods fought Indra "not even for this" (Geldner: did not fight) – the Hebrew keeps the order of
+  the source and the note says how to read it.
+- 4.30.24a *ādure*: an epithet `*שומר*` (?) or a name (Geldner "Āduri").
+
+### Progress log
+- 10:38 start; 10:42 4.30 drafted and saved; 10:46 4.31; 10:49 4.32; then the checks, the `tr` corrections, this
+  section. All three hymns done; no stanza left.
+
+### The text on its own terms
+- 4.30 is a list held together by one word (*utá* "and also") – the deeds are not narrated, only pointed to, as if the
+  hearers knew each story. "There lies her cart, smashed, in the Vipāś" (11ab) points to a place: a story fixed to a
+  landmark.
+- A god strikes the Dawn, "the daughter of heaven", and the hymn counts it among his "manly deeds" (8ab) without a word
+  of judgment; the same Indra guides "the blind and the lame" (19b). Might and kindness are one list.
+- 4.31–4.32: the request is counted out – a hundred, a thousand, "ten jars of gold"; "much, not little, bring" (4.32.20b).
+  The god is "common to all" (4.32.13), and so each family must call louder.
+
+### Key parallels
+- 4.30.17: Indra "who knows" brings across the river Turvaśa and Yadu "who could not swim" – compare the crossing of the
+  sea in Exodus; a shared motif (a god leads a people over water) of cultures that never met. Not quoted.
+
+### Proposals for the shared renderings
+- Names for §3.1 (RV 4): Etaśa `אֵטַשָׁה`, Kulitara `קוּלִיטַרָה`, Varcin `וַרְצִ'ין`, Turvaśa `טוּרְוַשָׁה`, Yadu `יַדוּ`,
+  Sarayu `סַרַיוּ`, Arṇa `אַרְנָה`, Citraratha `צִ'יטְרַרַתְהָה`.
+- √*maṃh* `העניק` / *máṃhiṣṭha* `המעניק ביותר` (recurring in Books 1, 8); √*vadh* `קטל` for the merge (vs `הכה`, `יכה`).
+- *paúṃsya* pl. `מעשי־הזכרות` (sg. `זכרות`); *uttamá* / *várṣiṣṭha* split to resolve.
+
+### Lessons for the guidelines
+- Generating the פירוק skeleton (lemma, commonest gloss, grammar in Hebrew) from `data` saves most of the drafting
+  time; the Hebrew words stay hand-made. A `skel` command in `vedic_tools.py` would serve every translator.
+- Never quote a rank-3 wording before running `tr`: most of my first-draft German quotations (4.30) were wrong and were replaced.
+
 ## Parallels index
 (generated at the end of the run)
