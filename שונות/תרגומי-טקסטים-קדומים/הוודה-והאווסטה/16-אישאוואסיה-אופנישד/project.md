@@ -31,7 +31,7 @@ The whole Īśā Upaniṣad (Kāṇva; = Vājasaneyi Saṃhitā 40), 18 verses =
 ### Decisions
 - *īś* (the Lord) `השליט` (the root of √*īś* `שולט`, RV); not `ה'`, `אֱלֹהִים` or `אדון` (*páti*'s; KU2's *īśāna* `אדון` is another word). *vāsya* `יש לעטוף` (MW "to be covered or enveloped, ĪśUp."); the alternative "to be dwelt in" in the note.
 - √*gṛdh* `חמד` – the natural Hebrew, a real hidden echo, tagged [equivalent] Ex 20:13 `לֹא תַחְמֹד`.
-- *vidyā* / *avidyā* `ידיעה` / `אי־הידיעה` (KU); *sambhūti* / *sambhava* `הוויה`, *asambhūti* / *asambhava* `אי־הוויה` (`התהווה` is *sám √vṛt*'s; `הִוָּוּת` was rejected because its plene form reads `הַוּוֹת` "ruin"); *vināśa* `כיליון`.
+- *vidyā* / *avidyā* `ידיעה` / `אי־הידיעה` (KU); *sambhūti* / *sambhava* `היווצרות`, *asambhūti* / *asambhava* `אי־היווצרות` (`התהווה` is *sám √vṛt*'s, `הוויה` RV *bhuvana*'s – changed from `הוויה` at part 2; `הִוָּוּת` was rejected because its plene form reads `הַוּוֹת` "ruin"); *vināśa* `כיליון`.
 - *kavi* `משורר` (renderings §5.1), *manīṣin* `בעל־התבונה` (RV), *paribhū* `הסובב`, *svayambhū* `הקיים־מעצמו` (KU2 4.1a), vi-√*dhā* `חילק`.
 - *asurya* `של האַסוּרָה` (*ásura* §5.1; Hume's variant *a-sūrya* "sunless" in the note); 3a copies KU1 1.3b's structure (`…, באמת, העולמות ההם`).
 - √*ej* `רוטט` (RV), *pūṣan* `פּוּשָׁן`, *yama* (16a) `יָמָה` – the name, as §3.1 requires (Hume "Controller", noted), *prājāpatya* `בן פְּרַגָ'אפַּתִי`, *raśmi* `מיתר` (RV: the sun's cords).
@@ -51,7 +51,7 @@ The whole Īśā Upaniṣad (Kāṇva; = Vājasaneyi Saṃhitā 40), 18 verses =
 ### Progress log
 - Drafted 36/36 in five sections; `fill`, `verify ISA` (gate: `(אדם)` → `(איש)`; trap: `אֶל`); a placeholder parallel and a guessed Kaṭha wording found in pass (a) and removed.
 - Pass (b): `lexmap` alignment: √*ej* `זע` → `רוטט`, *manīṣin* → `בעל־התבונה`, *śāśvata* → `התמידיות`, √*yu* → `הסר`; 13b = 10b identical; 12a–b, 14b follow 9a–b, 11b.
-- Pass (c): `הִוָּוּת` → `הוויה` (plene reading).
+- Pass (c): `הִוָּוּת` → `היווצרות` (plene reading).
 - `check_bible_quotes.py`: 0; `verify ISA --strict`: 0 problems.
 
 ### The text on its own terms
@@ -75,7 +75,7 @@ The whole Īśā Upaniṣad (Kāṇva; = Vājasaneyi Saṃhitā 40), 18 verses =
 |---|---|---|
 | *īś*, *īśa* (the Lord) | `השליט` | never `ה'` / `אֱלֹהִים`; √*īś* `שולט` |
 | √*gṛdh* | `חמד` | [equivalent] Ex 20:13 |
-| *sambhūti*, *sambhava* / *a-* | `הוויה` / `אי־הוויה` | |
+| *sambhūti*, *sambhava* / *a-* | `היווצרות` / `אי־היווצרות` | |
 | *vināśa* | `כיליון` | |
 | *svayambhū* | `הקיים־מעצמו` | KU2 |
 | *kavi* | `משורר` | §5.1 |
