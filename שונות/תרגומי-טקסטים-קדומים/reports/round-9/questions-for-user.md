@@ -22,3 +22,6 @@ notes.
 
 ## Run 5 (Ugarit completed) – none
 Its open readings (1.78:1, 1.86:1, 2.72, the Hurrian lines of 1.111 / 1.132) are settled by the lead as drafted, with the alternatives in the notes.
+
+## Run 6 (Aramaic: Ahiqar and Elephantine) – none
+Note: the Ananiah archive (in the plan's 943 lines) has no open base; 608 lines were done.
