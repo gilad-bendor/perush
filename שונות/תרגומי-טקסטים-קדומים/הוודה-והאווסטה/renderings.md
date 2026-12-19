@@ -889,3 +889,10 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - Refrains: `כשיודעים את הָאֵל – משתחררים מכל החבלים.` (5×); `המקיף היחיד של הכול` (4×); `יחבר אותנו נא בשכל בהיר.`; verses shared with the Kaṭha and the RV copy their Hebrew (SVU 3.13, 3.20, 4.17, 4.20, 6.12–14; 3.14–15 = RV 10.90.1–2; 4.13b = F1).
 - MAU: *pāda* `רבע` (RV 10.90), *mātrā* `יסוד`, *akṣara* `הברה` (the pun noted), *vaiśvānara* `וַאישְׁוָנָרָה` (the name rule), *taijasa* `בן־הזוהר`, *prājña* `בן־הבינה`, *caturtha* `הרביעי` – a mix kept (the coordinator).
 - For the Muṇḍaka: SVU 4.6 = Muṇḍaka 3.1.1 (copy), 4.7 ~ 3.1.2.
+
+### 11.40 The Praśna and Muṇḍaka Upaniṣads (Round 9 run 3, translator U = part 5; merged 2026-12-19)
+- PRU names: Sukeśan Bhāradvāja `סוּקֵשַׁן בְּהָארַדְוָאגַ'ה`, Śaibya Satyakāma `שַׁיְבְּיָה סַטְיַקָאמָה`, Sauryāyaṇin Gārgya `סָאוּרְיָאיַנִין גָּארְגְּיָה`, Kausalya Āśvalāyana `קָאוּסַלְיָה אָשְׁוַלָאיַנָה`, Bhārgava Vaidarbhi `בְּהָארְגַּוָה וַיְדַרְבְּהִי`, Kabandhin Kātyāyana `קַבַּנְדְּהִין קָאטְיָאיַנָה`, Pippalāda `פִּיפַּלָאדָה`.
+- Formulas: `ואז שאל אותו X:`, `אמר לו:` (MUU too), `על כך – בית זה:`, `כחישורים בטבור המרכבה`, *ṛcābhyuktam* `זה נאמר בפסוק:`, *somya* `יקירי`; the rivers into the sea (PRU 6.5 = MUU 3.2.15a) one Hebrew.
+- Terms: *rayi* `עושר` ("matter" here, noted), *kalā* `חלק`, *puṇya* `כשר` (KSU2 2.3.2a changed from `מבורך`, which had passed the ברך gate by accident), *viddhi* `פגע` (the pun noted); MUU "truth alone conquers" `האמת לבדה מנצחת, לא אי־הסדר.`; copied verses: MUU 1.2.12 = KU1 2.5, 2.2.19–20 = KU2 5.15, 3.1.1–3 = SVU 4.6–7, 3.2.5–6 = KU1 2.23.
+- **Base problems:** MUU (DCS) lacks 1.1.2ab and *satyavāhāya*, *agrāhyam avarṇam* (1.1.6), *nāma* (1.1.9) – noted, not filled; PRU (GRETIL) has seven copying errors translated as corrected (noted at their lines) and a mis-segmented 4.10–11.
+- **For the reviewers:** the splits marked `(?)` (*śarīra*, *yoni*, *bāla*, *raśmi*, *kratu*, *tejas*); one Hebrew for several lemmas (`מחשבה` for *manas* / *dhī* / *citta*; `הבלתי־כלה` *akṣara* vs *avyaya* in KSU1); gates that pass by accident (grep ברך, טוב, דמות in all nine texts).
