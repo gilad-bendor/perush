@@ -118,3 +118,43 @@
 with `חטר` for `שבט`; 105–106 the soft tongue that breaks bones (Prov 25:15); 188 = Prov 27:7; 207 = Jer 9:22; 139
 `בר בטני` = Prov 31:2; 132 = Job 12:11; 104 / 107 the king's word (Qoh 8:4, Prov 20:2); 165 the bramble fable (Judg 9).
 
+
+## Independent review (2026-12-19)
+
+Three passes over all 224 entries (fidelity, consistency, Hebrew), plus the apparatus and the intro. **35 `>` lines
+changed**: fidelity 15, brackets 10, consistency 5 (+ 3 פירוק bullets), Hebrew 6 (some lines in two kinds), readings 2.
+`build AH`, `verify AH` 0 problems, `check_bible_quotes` 0.
+
+**Main fixes:**
+- *Meaning / grammar:* 43 `ירעכ` was `*רָעֵךְ*` ("your (f.) friend") – Cowley's "has injured you(?)": now `*יָרַע לְךָ*`;
+  33–34 Cowley's restored `אכל` (start of 34) translated in its own line, not as `(אכל)` in 33 (one line = one line);
+  37 `שני` added beside the numeral `2` – removed; 64 `ויבאש` (Hebrew "stink", a false friend) → `וְיֵרַע`
+  (Neh 13:8); 92–93 imperfects rendered as participles (`ושומע`, `מחווה`, `ששותה`, `משקהו`) → `וישמע`, `יחווה`,
+  `שישתה`, `וישקהו`; 164 restored `לא` rendered as the prohibitive `אַל` → `[לא]`; 166 `לכל מי` → `למי` (no `כל`);
+  219 `ו[אשתו]` → `ואישה` (`אנת[ה]`, Moore "a woman"); words added without `( )`: 9 `לו`, 10 `והוא`, 107 `הוא`;
+  83 Cowley's `אל[פנא` was `[מוסר]` (Proverbs' key word) → `[לימוד]` (`אלפ` = `למד`, line 80).
+- *Brackets:* a restored single letter or ending bracketed (103 `[אַל]`, 141 `[ו]אַל`, 161, 164 `[עם]`, 165 `[רוב]`,
+  210 `[יבוא]`), a visible word inside the brackets (59 `אשר`, 86 `ולא`), split brackets merged (196), 186 a
+  conjecture in `( )` inside a word (`(בי)ת`) → `[בבית?]` (Moore's reading, noted).
+- *Consistency:* 46 `שזבכ` `הצלתיך` → `חילצתיך` (the renderings' ruling: `שיזב` = `חִלֵּץ`, `הִצִּיל` = *nṣl*, line
+  81; also the intro and the note at 49); 73 `יסתבלונ` `יובלו` (collided with *ybl* H `הוביל`) → `יכולכלו` (*sbl* D =
+  `כלכל`; Moore "supported"); 90 `ינשא` once `ישא`, once `[ויישא]` → `[וישא]`; 118 `פגע` `פגש` → `פגע` (as 89
+  `פגיעתם`); 142 `תעבר` `תיכנס` (= *ʿll*, 84, 206) → `תעבור`; bullets 39, 56, 77 still said `אנשים` for `גבריא`.
+- *Hebrew:* 3 a missing opening quote; vocalized 54 `וְיַחֲיֵנִי` (H, as 51 `החייתיך`), 147 `יִדְעַךְ`, 194 `רְחַק`;
+  184/186 the half-vocalized `הסָּס` → `הַסָּס`. No defective spellings or niqqud fragments left; no vav-consecutive.
+- *Apparatus / intro:* 140 `עד חמס` (Exod 23:1) was [cognate] – the papyrus has `שהד`: now [equivalent] (`חמס`
+  cognate); the intro's `דברו` (for `מלת מלך`) → `מילתו`, `במקל` → `בחֹטֶר`, `הציל` → `חילץ`.
+
+**Decisions:**
+- **96: Moore/TAD's reading translated, tagged `{TAD}`**: `בני, אַל תקלל (את) היום עד תראה [לילה].` Cowley's
+  `אל ת[ב]ט יתרא עד תחוה [כל מ]לה` rests on a restored letter and an `יתרא` with no fitting sense; Moore's
+  `אל תל[ו]ט יומא עד תחזה [לי]לה` gives a whole saying. `לוט` = `קילל`, as 151 `ילוטונ` `יקללו`. Cowley's reading
+  stays in the base and in the entry.
+- **120: tagged `{TAD}`** – the translator already followed Moore's `⸢ד⸣בא` "the bear" for Cowley's `רבא`, without the
+  tag; now `{TAD}`, `הדוב` unstarred, `הטלאים` unbracketed (Moore sees the stem). The first half is the same in both.
+
+**Left open:** 61 Cowley's restored `זכי` stays untranslated (his own translation skips it; noted); 4 `(נשען עליהם)`
+kept (Cowley's "relied"), though 28, 43, 55, 60 have the same construction without it; 105's tag [divergence] marks a
+false friend (`ענוה` "poverty"), not a parallel; 97 `כזי` rendered `כי` (renderings: `כאשר`) by sense; 109's gnomic
+perfects rendered as participles (Moore has the present). A prefix letter before a bracketed stem (`ו[יועץ`) is kept –
+it is the corpus's convention (C15, C27, C31 …).
