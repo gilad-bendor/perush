@@ -378,8 +378,8 @@
 
 ### 2.6.11a
 `tad yathaitacchrīmattamaṃ yaśasvitamaṃ tejasvitamam iti śastreṣu bhavati evaṃ haiva sa sarveṣu bhūteṣu śrīmattamo yaśasvitamastejasvitamo bhavati ya evaṃ veda`
-> כשם שהיא המצליחה ביותר, המכובדת ביותר, הזוהרת ביותר בין דברי השבח – כך הוא המצליח ביותר, המכובד ביותר, הזוהר ביותר בין כל היצורים – מי שיודע כך.
-- **פירוק:** `tat yathā` ("כשם ש־"); `etat` ("היא"); `śrīmattamam` ("המצליחה ביותר"); `yaśasvitamam` ("המכובדת ביותר"); `tejasvitamam` ("הזוהרת ביותר"); `iti` ("–"); `śastreṣu` – śastra- "דבר שבח (מדוקלם)" ("בין דברי השבח"); `bhavati` ("–"); `evam ha eva` ("כך"); `saḥ` ("הוא"); `sarveṣu bhūteṣu` ("בין כל היצורים"); `śrīmattamaḥ` ("המצליח ביותר"); `yaśasvitamaḥ` ("המכובד ביותר"); `tejasvitamaḥ` ("הזוהר ביותר"); `bhavati` ("–"); `yaḥ evam veda` ("מי שיודע כך").
+> כשם שהיא המצליחה ביותר, המכובדת ביותר, הזוהרת ביותר בין הדקלומים – כך הוא המצליח ביותר, המכובד ביותר, הזוהר ביותר בין כל היצורים – מי שיודע כך.
+- **פירוק:** `tat yathā` ("כשם ש־"); `etat` ("היא"); `śrīmattamam` ("המצליחה ביותר"); `yaśasvitamam` ("המכובדת ביותר"); `tejasvitamam` ("הזוהרת ביותר"); `iti` ("–"); `śastreṣu` – śastra- "דקלום (של שבח)" ("בין הדקלומים"; כבאַיְטַרֵיָה בְּרַהְמַנָה 8 וטַיְתִּירִיָּה 1.8.5a; harmonization 2026-12-19); `bhavati` ("–"); `evam ha eva` ("כך"); `saḥ` ("הוא"); `sarveṣu bhūteṣu` ("בין כל היצורים"); `śrīmattamaḥ` ("המצליח ביותר"); `yaśasvitamaḥ` ("המכובד ביותר"); `tejasvitamaḥ` ("הזוהר ביותר"); `bhavati` ("–"); `yaḥ evam veda` ("מי שיודע כך").
 
 ### 2.6.12a
 `tad etad aiṣṭikaṃ karma yam ātmānam adhvaryuḥ saṃskaroti tasmin yajurmayaṃ pravayati`

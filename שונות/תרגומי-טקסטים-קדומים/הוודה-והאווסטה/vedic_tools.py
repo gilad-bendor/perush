@@ -471,6 +471,9 @@ def convert_dcs(name):
                 text = re.sub(r"(?:(?<=\s)|^)_(?=\s|$)", b, text, count=1)
             rows.append((f"{pre}.{len(line_ids)}{LETTERS[nsub]}", text, " ‖ ".join(words)))
             nsub += 1
+    if not rows:  # the raw conllu/ is git-ignored: without it, keep the committed TSV (Round 9 harmonization: a bare `convert` emptied them)
+        print(f"(note: {name}: no DCS CoNLL-U in {DCS_DIR} – the committed TSV kept)", file=sys.stderr)
+        return 0
     _write_tsv(os.path.join(SRC, "DCS", name), rows,
                f"{what}, DCS (Hellwig, Digital Corpus of Sanskrit, CC BY 4.0; github.com/OliverHellwig/sanskrit, dcs/data/conllu). "
                "label = section + DCS line + sentence letter; text = DCS's analysed text (sandhi resolved, compounds split; DCS's '_' "

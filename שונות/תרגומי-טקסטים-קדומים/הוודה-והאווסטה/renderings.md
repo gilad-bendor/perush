@@ -919,3 +919,25 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 ### 11.44 Review R3: ISA, KENA, AIU, TU (Round 9 run 3; merged 2026-12-19; tables in `review--*.md`)
 - 44 lines fixed (24 `>` lines): the present of √*bhū* (*bhavati*) `נעשה` (16 refrain lines had the past `נהיה`); *yaśas* `כבוד` (TU), √*mṛj* `מירק` (`טיהר` is √*pū*'s), *puṇya* `כשר`, TU3 3.10.11a = F15; reserved words removed from notes and intros (ברא, `דמות`, `משכן`, `אלוהי`, ברך / קדש).
 - **The coordinator's rulings (applied in the final consistency pass, R4):** *raśmi* of the sun `קרן` (ISA 16a, PRU 1.6 / 1.8 move from `מיתר`; `מיתר` stays for a rein or string); *pāpman* `חטא` / *pāpa* (adj.) `רע` (by part of speech, every text); *yajus* `אמרת־הזבח` (AB8 moves); *yogakṣema* `רכישה ושמירה` (AB8 moves); *ślokakṛt* `מחבר־הבית` (TU3 3.10.49a: `עושה־הבית` reads "house-maker").
+
+### 11.45 2026-12-19 harmonization (after Round 9; batch C, `../reports/round-9/harmonization-batch-C.md`)
+- **Binding from now on** (supersedes the older rows that differ): √*yā* 2 "implore" `התחנן` in every book (§11.20's `ביקש`
+  superseded; a passive or passive-sense middle is turned active: 7.32.5a `אל … מתחננים`, 7.95.4c `שמתחננים אליה`);
+  √*jñā* `הכיר` (`ידע` is √*vid*'s); *iḷás / iḷā́yās padé* `בעקבות הרוויה` (§5.7) in Book 2 too; √*vr̥* 1 "hold back"
+  `חסם`; *agrū́* `רווקה`; √*vañc* `התפתל` (SVU 4.3b `מתנודד`, an old man tottering, kept by sense); *vástra* `בגד`;
+  *araṇí* `עֵץ־הַשִּׁפְשׁוּף` in every text (the Kaṭha quotes RV 3.29.2; SVU 1.14a–15a, AB 7.7.4b too: `עצי־ההצתה` is
+  *samidh*'s); *avyaya* `שאינו פוחת` (`בלתי־כלה` is *akṣara*'s); *śastra* `דקלום` (TU, KSU as AB); *dhī* `הגות` in the
+  Śvetāśvatara's Saṃhitā verses (SVU 2.1a, 2.3a, 2.4a = RV 5.81.1, beside *manas* `מחשבה`).
+- **√*yā* "go":** toward the speaker or the sacrifice `בא` (also by chariot, 7.91.5b); away or along `הלך`; travel by
+  chariot or steeds `נסע` (7.75.6c, 7.78.2c; 2.1.6c, 2.27.12c, 2.27.16c, 2.38.3a). Book 2's 2.39.3d, 2.41.7b `סעו` → `בואו`.
+- **The 3rd-person imperative:** the Hebrew jussive / imperfect **without `נא`** (≈ 300 lines in every book against 47);
+  where the bare form reads as a past (a פ"י verb: `ישב`, `ישבו`, `יצקו`), niqqud disambiguates (`יֵשֵׁב`, `יֵשְׁבוּ`,
+  `יִצְקוּ`), not `נא`. `נא` stays with the optative / precative and the 1st person (e.g. 7.88.4c `ינהיג נא`, 2.10.6a
+  `יכיר נא`, 7.94.9c `נזכה נא`) and with a 2nd-person Hebrew for a 3rd-person Sanskrit (MBh 3.185.25c `שמע נא`).
+- **Lines changed (72 `>` lines; 2.3.10c in two items):** RV 7.25.5b, 7.29.1d, 7.32.5a, 7.91.2c, 7.94.9b, 7.95.4c; 2.3.10c, 2.10.6a, 2.10.1b,
+  7.32.16d, 7.2.5d, 7.21.3c, 2.14.3d, 2.39.3d, 2.41.7b; KU2 4.8a, SVU 1.14a, 1.15a, AB 7.7.4b (AB7.1-12); KU1 3.15a;
+  TU1 1.8.5a, KSU2 2.6.11a; SVU 2.1a, 2.3a, 2.4a; `נא` dropped: RV 7.1.10b, 14a, 18c; 7.2.6d, 8d, 11d (= 3.4.8d, 11d);
+  7.3.10c; 7.4.2a, 8d, 10c; 7.20.10c; 7.21.9c, 10c; 7.22.9c; 7.23.6c; 7.25.3b; 7.28.1b; 7.97.3c, 4a; 2.2.5a; 2.3.1d,
+  2d, 5a, 5c, 8d, 9c, 9d, 10c; 2.4.2c; 2.5.7b; 2.11.15a; 2.20.3b; 2.23.6d; 2.28.1b; 2.33.1a; 2.34.12b, 15d; 2.37.3a,
+  4d; 2.40.4d, 6a, 6b, 6c; 2.41.20c, 21b; AB 8.19.1a (×6 in the line). Titles / intros: RV 3.29 (`עצי השפשוף ולידת
+  אַגְנִי`, the heading of 1–4), RV 3.23's intro, the Kaṭha's KU2 intro.
