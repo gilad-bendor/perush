@@ -9,7 +9,7 @@ Parent session: `session_01UnH1L49T4oPpvu2fGJe72j` (title `Round10: …`), branc
 | 3 (EG3) | the Eloquent Peasant, the Man and his Ba, Ipuwer; the Late Ramesside Letters | | | | waiting |
 | 4 (HI2) | the Hittite prayers | | | | waiting |
 | 5 (AK2) | Old Babylonian hymns and prayers | | | | waiting |
-| 6 (UP2) | the Bṛhadāraṇyaka Upaniṣad whole | – | – | – | **skipped: a LARGE text, waits for the user's approval** (`reports/program-2026-11--for-approval.md` §1) |
+| 6 (UP2) | the Bṛhadāraṇyaka Upaniṣad whole | | | | waiting (**approved by the user 2026-12-19**) |
 
 Runs 1–5 are approved (none is a LARGE text). Round 8's run 6 (AVS1) and this round's run 6 (UP2) wait for the user.
 Range A (until Sat 19 Dec 11:19 UTC) allows one agent: run 1 first (it completes the Rigveda, the program's order);
@@ -20,3 +20,5 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 - 2026-12-19 09:42 UTC: check-in – run 1 at 942 / 2,247 pādas pushed (4.1–4.20; reviewer 3 on 4.16–4.20); quota allowed.
 - 2026-12-19 10:43 UTC: check-in – run 1 at RV 4.1–4.29 done, 4.30–4.32 drafting; it pauses itself at range A's end (11:19 UTC). Next: range B, Sun 20 Dec 22:00 UTC – resume run 1, launch runs 2 and 3.
 - 2026-12-19 11:04 UTC: run 1 RUN PAUSED at range A's end – RV 4.1–4.33 drafted (1,474 / 2,247 pādas), 4.1–4.32 reviewed, verify 0 problems; branch at d44c7fa9. (Its message says 'Mon 21 Dec 22:00 UTC'; range B is Sun 20 Dec 22:00 UTC – the parent's wake-up is set for that.)
+| 7 (AVS1, extra) | the Yasna's Young Avestan chapters (Round 8 run 6) | | | | waiting (**approved by the user 2026-12-19**; taken if the ranges allow, else first in Round 11) |
+- 2026-12-19 19:26 UTC: the Round 9 orchestrator relayed the user's "I approve" (verified in its transcript, 19:25 UTC) for UP2 and AVS1: run 6 back in the round, AVS1 added as extra run 7. No Google Drive folder named `perush-jamison` yet (checked). Order in range B: run 1 resumed + runs 2, 3; then 4, 5, 6, 7 as slots free.
