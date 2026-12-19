@@ -110,9 +110,9 @@
 
 ### 8a
 `sa paryagāc chukram akāyam avraṇam asnāviraṃ śuddham apāpaviddham`
-> הוא הקיף (הכל) – הבוהק, חסר־הגוף, חסר־הפצע, חסר־הגידים, הטהור, שלא ננקב בחטא;
-- **פירוק:** `saḥ` ("הוא"); `paryagāt` – pari-√gā "להקיף", אאוריסט 3 יחיד ("הקיף"); `śukram` – śukrá- "בוהק" ("הבוהק"); `akāyam` – a-kāya- ("חסר־הגוף"); `avraṇam` – a-vraṇa- "בלי פצע" ("חסר־הפצע"); `asnāviram` – a-snāvira- "בלי גידים" ("חסר־הגידים"); `śuddham` – śuddhá- ("הטהור"); `apāpaviddham` – a-pāpa-viddha- "שלא נוקב ברע" ("שלא ננקב בחטא").
-- **תרגומים:** הְיוּם: "He has environed. The bright, the bodiless, the scatheless, The sinewless, the pure (suddha), unpierced by evil (a-papa-viddha)!" – כמונו. *pāpá* `חטא`, כבפרוזה של הקורפוס (`../renderings.md` §7.4).
+> הוא הקיף (הכל) – הבוהק, חסר־הגוף, חסר־הפצע, חסר־הגידים, הטהור, שלא ננקב ברע;
+- **פירוק:** `saḥ` ("הוא"); `paryagāt` – pari-√gā "להקיף", אאוריסט 3 יחיד ("הקיף"); `śukram` – śukrá- "בוהק" ("הבוהק"); `akāyam` – a-kāya- ("חסר־הגוף"); `avraṇam` – a-vraṇa- "בלי פצע" ("חסר־הפצע"); `asnāviram` – a-snāvira- "בלי גידים" ("חסר־הגידים"); `śuddham` – śuddhá- ("הטהור"); `apāpaviddham` – a-pāpa-viddha- "שלא נוקב ברע" ("שלא ננקב ברע").
+- **תרגומים:** הְיוּם: "He has environed. The bright, the bodiless, the scatheless, The sinewless, the pure (suddha), unpierced by evil (a-papa-viddha)!" – כמונו. *pāpá* `רע`; `חטא` שמור ל־*pāpmán* (`../renderings.md` §11.44).
 - **הערות:** **המין משתנה:** *saḥ* (זכר) – ואחריו תארים בנייטרי (*śukram* …): מה שהיה "הוא" נעשה "זה" באמצע המשפט.
 
 ### 8b
@@ -220,10 +220,10 @@
 
 ### 16a
 `pūṣann ekarṣe yama sūrya prājāpatya vyūha raśmīn samūha tejaḥ`
-> פּוּשָׁן, החוזה היחיד, יָמָה, שמש, בן פְּרַגָ'אפַּתִי – פזר את מיתריך, אסוף את זוהרך!
-- **פירוק:** `pūṣan` ("פּוּשָׁן"); `ekarṣe` – eka-ŕ̥ṣi- "החוזה היחיד", פנייה ("החוזה היחיד"); `yama` – yamá- "רוסן, מושל; יָמָה", פנייה ("יָמָה"); `sūrya` – sū́rya- "שמש" ("שמש"); `prājāpatya` – prājāpatyá- "בן פְּרַגָ'אפַּתִי" ("בן פְּרַגָ'אפַּתִי"); `vyūha` – vi-√ūh "לפזר, להפריד", ציווי 2 יחיד ("פזר"); `raśmīn` – raśmí- "קרן, מיתר", רבים ("את מיתריך"); `samūha` – sam-√ūh "לאסוף", ציווי ("אסוף"); `tejaḥ` ("את זוהרך").
-- **תרגומים:** הְיוּם: "O Nourisher (pusan), the sole Seer (ekarsi), O Controller (yama), O Sun (surya), offspring of Prajapati, spread forth thy rays! Gather thy brilliance (tejas)!" – הְיוּם מתרגם *yama* "Controller"; העברית `יָמָה` – השם, מלך המתים ובן השמש (*vivasvant*) בריגוודה, שהקורפוס מחייב בכל מקום שהשם מופיע (`../renderings.md` §3.1); ההערה אומרת את הקריאה של הְיוּם. *raśmí* `מיתר` (`../renderings.md` §11.1; ריגוודה 7.36.1b: מיתרי השמש).
-- **הערות:** **שמות השמש:** הגוסס קורא לשמש בכל שמותיה – ובהם יָמָה, מלך המתים, שאליו הוא הולך. "פזר את מיתריך, אסוף את זוהרך" – שיתמעט האור המסנוור, ויוכל לראות מה שמאחוריו.
+> פּוּשָׁן, החוזה היחיד, יָמָה, שמש, בן פְּרַגָ'אפַּתִי – פזר את קרניך, אסוף את זוהרך!
+- **פירוק:** `pūṣan` ("פּוּשָׁן"); `ekarṣe` – eka-ŕ̥ṣi- "החוזה היחיד", פנייה ("החוזה היחיד"); `yama` – yamá- "רוסן, מושל; יָמָה", פנייה ("יָמָה"); `sūrya` – sū́rya- "שמש" ("שמש"); `prājāpatya` – prājāpatyá- "בן פְּרַגָ'אפַּתִי" ("בן פְּרַגָ'אפַּתִי"); `vyūha` – vi-√ūh "לפזר, להפריד", ציווי 2 יחיד ("פזר"); `raśmīn` – raśmí- "קרן, מיתר", רבים ("את קרניך"); `samūha` – sam-√ūh "לאסוף", ציווי ("אסוף"); `tejaḥ` ("את זוהרך").
+- **תרגומים:** הְיוּם: "O Nourisher (pusan), the sole Seer (ekarsi), O Controller (yama), O Sun (surya), offspring of Prajapati, spread forth thy rays! Gather thy brilliance (tejas)!" – הְיוּם מתרגם *yama* "Controller"; העברית `יָמָה` – השם, מלך המתים ובן השמש (*vivasvant*) בריגוודה, שהקורפוס מחייב בכל מקום שהשם מופיע (`../renderings.md` §3.1); ההערה אומרת את הקריאה של הְיוּם. *raśmí* של השמש `קרן` (`../renderings.md` §11.44; `מיתר` רק למושכה או למיתר, ריגוודה 7.36.1b).
+- **הערות:** **שמות השמש:** הגוסס קורא לשמש בכל שמותיה – ובהם יָמָה, מלך המתים, שאליו הוא הולך. "פזר את קרניך, אסוף את זוהרך" – שיתמעט האור המסנוור, ויוכל לראות מה שמאחוריו.
 
 ### 16b
 `yat te rūpaṃ kalyāṇatamaṃ tat te paśyāmi yo 'sāv asau puruṣaḥ so 'ham asmi`
