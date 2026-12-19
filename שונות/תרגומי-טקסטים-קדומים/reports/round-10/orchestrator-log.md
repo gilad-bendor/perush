@@ -16,3 +16,4 @@ Range A (until Sat 19 Dec 11:19 UTC) allows one agent: run 1 first (it completes
 range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed beside runs 2 and 3, then 4 and 5.
 
 - 2026-12-19 07:45 UTC: the round started; gate GO range=A agents=1; run 1 launched.
+- 2026-12-19 08:41 UTC: check-in – run 1 alive (RV 4.1–4.4 drafted, reviewed and committed; translator 2 on 4.5–4.15); gate GO range=A.
