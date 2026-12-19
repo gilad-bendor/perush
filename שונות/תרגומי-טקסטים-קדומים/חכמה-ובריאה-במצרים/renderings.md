@@ -418,6 +418,11 @@ parallels table.
 | AN 22.17 | ok | `הַסּוֹפֵר אָנִי` |
 | AN 22.17 | err | `אִשָּׁה זָרָה` |
 | PH 12,10 | ok | `הֶחָכָם` |
+| AN 18.10 | ok | `הבא אליך בעוני` |
+| AN 18.10 | err | `אל תסרב לו` |
+| AN 22.10 | ok | `בקש לך שתיקה; כרע לאשר הוא עושה` |
+| AN 22.10 | err | `התרועע עם רע` |
+| NU8 64K.21 | err | `נכנסתי כבער` |
 | NF 1 | err | `הַנָּבִיא` |
 | NF 1 | err | `הַמּוֹשִׁיעַ` |
 | KP R1 | err | `הֲבֵל הֲבָלִים` |
@@ -685,7 +690,7 @@ their Egyptian word: the root שכב (sḏr, nk), `בֶּגֶד` (ḥbs …), th
 ### 11.12 Round 5 run 6 – the Shipwrecked Sailor (1–189), merged 2026-11-01 (translator 4)
 1. **Frame and court:** šms.w `מלווה`, ḥꜣ.tj-ꜥ `נגיד` (as Sinuhe); jqr `מצוין` (mnḫ keeps `מעולה`) – one word ties 1, 183, 188.
 2. **The sea:** wꜣḏ-wr `הירוק־הגדול` (literal; `ים` is the Semitic loanword y~mꜥ's, §11.7); nšnj "storm, rage" `רוגז` (`זעם` is
-   qnd.t's; `זעף` would pre-empt Jonah 1:15, left to the apparatus).
+   qnd.t's – since the 2026-12-19 harmonization ꜣd's, qnd.t is `כעס`, §14.6; `זעף` would pre-empt Jonah 1:15, left to the apparatus).
 3. **Verbs:** hꜣi̯ `ירד` everywhere (the star "came down", 129–130: no Isa 14:12 `נָפַלְתָּ` in the line); sbṯ `לעג` (as AM 24.9:
    the corpus precedent wins over the tale gate's licence for `צחק`); rḏj "put" `הוּשַׂם`; zbj-n-sḏ.t `שילוח־לשלהבת`; dp "taste" `טעם`.
 4. **Fixed by the consistency pass against the parallel texts:** zꜣtw `רצפה` (BD 111), sr `הכריז` (BD 50), zb.t `משלוח` (WE's qnj
@@ -1332,3 +1337,20 @@ this section adds what the Instructions need. A brief says "look for", never "tr
 - **14.5.5 Translator 2, NH 11,6–14,11, KP R1–V6, NF 1–71, merged 2026-12-18** (the run stopped at the 5-hour limit on 2026-11-16 with NF drafted and reviewed; resumed in range A): rḏi̯ n=k "I show you (the land)" `אַצִּיג לְפָנֶיךָ`; jꜥrꜥ.t `אוּרֵאוּס`; ḫtmw `נוֹשֵׂא־הַחוֹתָם`; shꜣ `מְבוּכָה` / `נָבוֹךְ`; mn.t `מַכְאוֹב`; ḏfꜣw `מִחְיָה`; nt "flood" `שֶׁטֶף`; names `חֶקָא־עַנְגֶ׳`, `חֶן־נֶחֶן`, `הַתְּמֶחוּ`. The `גבול` licence gained tšꜣ / tla169650 (the same lemma as AM's tꜣš; the translator's minimal fix, kept). For the finalization: nḥm `הציל` / `נטל` (a split by sense); NF's doubled analyses print as `[…]` (the tool's ` / ` treatment is Amenemope's only).
 - **14.5.6 Translator 3, AD Dx+1.1–Dx+7.6 and AN 13.x+1–17.17, merged 2026-12-18** (`13-מוסר-אני/project.md`): the interlinear dates `החודש הראשון של עונת־ההצפה, היום השלישי` (SI R5's pattern); Nefertari `נֶפֶרְתָּרִי`; nḏnḏ `שָׁאַל`, gmḥ `הֵצִיץ`, qnd `כָּעַס`, ꜣd `זָעַם`, wṯs `הִכְרִיז`, mtr (verb) `הֵעִיד`, "instruct" `הִדְרִיךְ` (mtr.w `עֵד` ★); wn.w `נְכָסִים`; ṯꜣy `גִּנּוּי`; snnw "second-rate" `פָּסוּל`; ẖ.t "generations" `דּוֹרוֹת`; jn.t `גֵּיא־הַמֵּתִים`; ꜥḏd `עֶלֶם`, rnn `בָּחוּר`, ḥwn `צָעִיר`; bꜣk.w "wage" `תְּמוּרָה`; ḫnš `הִסְרִיחַ` (KH), ṯnḥ `מִצְמֵץ` (AM). Splits by sense for the finalization: hꜣd (AM `פלש` / AN `הפריז`), zni̯ (`חרג` / `חולפת`), ky-ḏd (BD `נוסח אחר` / AN `במלים אחרות`), dwꜣ.t "abyss" `מעמקים` (AD 7.6, against the netherworld `הַדּוּאַת`). `לשאול` stays barred (guidelines §6.7: reads "to Sheol"): `לִשְׁאָלְךָ`.
 - **14.5.7 Translator 3, AN 18.1–23.17, merged 2026-12-18:** Any whole (no colophon: pBoulaq 4 ends at 23.17). AN 18.9–21.10 repeat AD Dx+1.1–7.6: AD's Hebrew copied where the Egyptian agrees, every difference named (`[מקבילה]`); AD 2.0/2.2 and 4.1 aligned to B. The dialogue formula jw wšb zẖꜣ.w X `וְאָז עָנָה הַסּוֹפֵר X לְאָבִיו / לִבְנוֹ` (wšb `עָנָה`, ꜥn `הֵשִׁיב`); ꜣḫ "spirit" `אָח` (corpus); ḥꜥwy `שֵׁבֶט`; jnw "nature" `טֶבַע`; ꜥrq `תְּבוּנָה`; ḫꜣnj `טִפֵּשׁ`; mnḥ `נַעַר`; kꜣjry.t `קָאִירִית` (`קוֹף` is gf's); Ḫꜣrw `חָארוּ`. Collisions left to the reviewer: tjwr / šꜣbd both `מטה`, ꜥḥꜥw / mšꜥ both `קהל`. Gate workarounds to fix in the tool at the finalization: `בעוני` (poverty) trips the Deut 26:14 `באוני` gate; `כרע` trips the Re trap (vocalized `כְּרַע`).
+
+### 14.6 2026-12-19 harmonization (after Round 9; the lead's batch A, `../reports/round-9/harmonization-batch-A.md`)
+2026-12-19 harmonization (after Round 9): **changed** – ḫm (tla116920) "the ignorant" `בּוּר` corpus-wide (WE 6,25, NU7 116.3,
+PH, KP; `בַּעַר` gone): AM 27.10 `לַבּוּר`, 27.11 `הַבּוּר`, NU8 64K.21 `כְּבוּר` (its `[היתר שער]` removed; the root בער is now
+never licensed); ḫsf "ward off" `הָדַף` (MK, SI, BD, UN; `הִרְחִיק` is dr's, `ייסר` stays the "punish" sense): KH 8,1 and 8,3
+`אינו הודף את בתו?`, NF 28 `תהדוף`, KP V5 `הדיפת ניב`; jmj.t-pr (tla854489) `שְׁטַר־בַּיִת` (NU1 17.63, the earliest): PH 10,5
+`עושה הוא שטר־בית`; ḥnwtj (tla107390, the crocodile "Greedy One") `הַבַּלְעָן` (`רַעַבְתָּן` is skn's, KG 1,9): AM 8.2; qnd /
+qnd.t `כַּעַס` (AD, AN ×4; `זעם` stays ꜣd's, NU ×5, AN 15.13): TB 3,8 `בכעס`, MR E28 `רב־הכעס`; nšnj `רוֹגֶז` (§11.12, SS, BD,
+UN7): PH 12,8 `אחרי הרוגז`, UN6 255.11 `תשים היא רוגז`, AN 23.2 `עוזב את רוגזו`. **Gate fixes** (`egypt_tools.py`; the plain
+words restored): `בעוני` (ע, poverty) is not Deut 26:14's `בְאֹנִי` – AN 18.10 wsmw `בעוני` (`מצוקה` stays gꜣw.t's, NH 13,1);
+`כרע` "kneel" (ḫꜣm, ksi̯) is not כ + `רע` in the Re / friend traps – AN 22.10 `כרע` unvocalized; the refusal gate takes the
+imperfect prefixes (`תסרב`, `ימאן` …); `lexmap` reads a multi-word segment by its italic lemma and a quote that runs on;
+the repeated-line check ignores a lacuna `[…]` (NU5 132.1 / 132-2.1). Tests in §9. **Kept** (by sense or construction,
+recorded in the entries): nḥm `הציל` / `נטל`; wṯs `הרים` (lift) / `פיאר` (extol) / `הכריז` (wṯs jb "disclose") / `הלשין`
+(wṯs.t); hꜣd `פלש` / AN 17.6 `הפריז`; zni̯ `חרג` / AN 16.14 `חולפת`; ky-ḏd `נוסח אחר` (a variant) / AN 17.5 `במלים אחרות`;
+dwꜣ.t "abyss" (tla854583, another lemma) `מעמקים` / the Duat `הַדּוּאַת`; nḏnḏ ḥnꜥ "take counsel with" `התייעץ` (PH 5,8) /
+nḏnḏ X "ask" `שאל`; ꜣd / ḏnd `זעם` (a synonym pair, as mꜣj / rw `אריה`); sḫpr by sense (open sub-split for the lead).

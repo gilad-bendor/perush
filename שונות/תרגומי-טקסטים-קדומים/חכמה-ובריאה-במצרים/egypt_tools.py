@@ -701,7 +701,7 @@ RESERVED = [
     (W + alt("בגד", "בגדו", "בגדים", "בגדיו", "הבגד", "הבגדים", "בגדי", "בגדה", "בגדיה") + E,
      r"ḥbs|dꜣj|mnḫ|šs\b|šsr|ḥꜣ,tj|sḏꜣ|dꜣjw|jfd|sšd|ḥbs\.w", "בֶּגֶד only for a garment word (ḥbs, dꜣjw, mnḫ.t …) [Gen 39:12–18: the garment left in her hand]", TALES),
     (W + alt("צחק", "לצחק", "צחוק", "מצחק", "צחקה", "צחקו", "ויצחק", "יצחק", "ותצחק") + E, r"sbṯ|zbṯ|sbt", "the root צחק only for sbṯ 'laugh' (Gen 39:14, 17 `לְצַחֶק בָּנוּ`; Gen 18:12–15)", TALES),
-    (W + alt("מאן", "מיאן", "וימאן", "ימאן", "מאנה", "מאנו", "מסרב", "סירב", "סרב", "סירבה") + E, None, "the refusal verbs never (Gen 39:8 `וַיְמָאֵן`): render the Egyptian by its own sense", TALES),
+    (W + r"(?:[אתינ]?" + alt("מאן", "מאנו", "סרב", "סרבו", "סרבי") + "|" + alt("מיאן", "מאנה", "מסרב", "מסרבת", "מסרבים", "סירב", "סירבה", "סירבו", "סירבתי", "מיאנה", "מיאנו") + ")" + E, None, "the refusal verbs never (Gen 39:8 `וַיְמָאֵן`): render the Egyptian by its own sense", TALES),
     (W + alt("חרה", "ויחר", "יחר", "חרון", "חרי", "חרונו", "חרתה") + E, None, "the root חרה never (Gen 39:19 `וַיִּחַר אַפּוֹ`): the Egyptian anger words by their own sense (the leopard simile literal)", TALES),
     (W + alt("סהר", "הסהר", "בסהר") + E, None, "`בֵּית הַסֹּהַר` never (Gen 39:20)", TALES),
     (W + alt("עברי", "העברי", "עבריה", "עברים", "העברים", "עבריות") + E, None, "עִבְרִי never", TALES),
@@ -718,8 +718,8 @@ RESERVED = [
     (W + alt("נקי", "נקיה", "נקיים", "נקיתי", "ונקי", "נקיון", "ניקיון") + E, None, "נָקִי never (Ps 24:4 `נְקִי כַפַּיִם`; the wisdom corpus's reservation): wꜥb = טָהוֹר", TALES),
     (W + alt("בר", "ובר") + r"\s+" + alt("לבב", "לב") + E, None, "`בַּר לֵבָב` never (Ps 24:4)", TALES),
     (W + alt("נשך", "בנשך", "הנשך", "תרבית") + E, r"tla62220|pzḥ|p\{n\}⟨z⟩ḥ|psḥ", "נֶשֶׁךְ / תַּרְבִּית never (Ps 15:5; Lev 25:36–37); the verb `נָשַׁךְ` 'bite' licensed by pzḥ (Round 8 run 1)", TALES),
-    (W + alt("אוני", "באוני", "בעוני") + E, None, "`בְאֹנִי` never (Deut 26:14)", TALES),
-    (W + alt("בער", "ביער", "בערתי", "ביערתי", "תבער", "יבער", "בוער", "בוערת", "בערה", "הבערה") + E, r"(?<![\w,.-])ḫm(?![\w,-])", "the root בער never (Deut 26:13–14 `בִּעַרְתִּי`): the fire / removal verbs by their own sense", TALES),
+    (W + alt("אוני", "באוני") + E, None, "`בְאֹנִי` never (Deut 26:14)", TALES),
+    (W + alt("בער", "ביער", "בערתי", "ביערתי", "תבער", "יבער", "בוער", "בוערת", "בערה", "הבערה") + E, None, "the root בער never (Deut 26:13–14 `בִּעַרְתִּי`): the fire / removal verbs by their own sense", TALES),
     # Deut 8:8 (Sinuhe's land of Yaa): the seven species only for their Egyptian words
     (W + alt("תאנה", "תאנים", "התאנים", "תאנתו", "תאני") + E, r"dꜣb|dꜣb\.w|nḥ,t|nh,t", "תְּאֵנָה only for dꜣb 'fig' [equivalent Deut 8:8]", TALES),
     (W + alt("גפן", "הגפן", "גפנים", "ענבים", "הענבים", "ענב", "ענבי") + E, r"jꜣrr|jꜣrr,t|jrp|jꜣ~jr", "גֶּפֶן / עֲנָבִים only for jꜣrr.t 'grapes, vine' [equivalent Deut 8:8]", TALES),
@@ -843,11 +843,14 @@ def check_line(key, lab, heb, body, fixed, out):
                 continue
             out.append(f"RESERVED {key} {lab}: {why}\n    {heb}\n    src: {src}")
             bad += 1
+    hv = heb
+    if re.search(r"ḫꜣm|ksi̯|\bks\b", license_text(key, lab)):   # `כרע` 'kneel' (AN 22.10 ḫꜣm), not כ + רע (the Re / friend traps)
+        hv = re.sub(r"(?<![א-ת])ו?כרע(?![א-ת])", " ", heb)
     for t in TRAPS:
         rx, cond, why = t[:3]
         if len(t) > 3 and key not in t[3]:   # a trap scoped to a key set (Round 9 run 4)
             continue
-        if re.search(rx, heb) and lic(cond, key, lab):
+        if re.search(rx, hv) and lic(cond, key, lab):
             out.append(f"UNVOCALIZED {key} {lab}: {why}\n    {heb}")
             bad += 1
     for ent in FORMULAS:
@@ -1049,7 +1052,7 @@ def verify(keys, strict=False):
         hs = [h for h in hs if h[2]]
         if len(hs) < 2 or (keys and not any(h[0] in keys for h in hs)):
             continue
-        if len({nopunct(strip_marks(h[2])) for h in hs}) > 1:
+        if len({nopunct(strip_marks(h[2]).replace("…", " ")) for h in hs}) > 1:
             nd += 1
             print(f"- {nk}")
             for k2, lab, h in hs:
@@ -1286,7 +1289,7 @@ def lexmap():
     if _LEXMAP is not None:
         return _LEXMAP
     out = {}
-    seg = re.compile(r"`([^`]+)`\s*[–-][^`]*?\(\"([^\"]+)\"\)")
+    seg = re.compile(r"`([^`]+)`\s*[–-][^`]*?\(\"([^\"]+)\"")
     for key in present_keys():
         ra = read_annotated(key)
         if not ra:
@@ -1309,6 +1312,12 @@ def lexmap():
             for sm in seg.finditer(m.group(1)):
                 f = plain_src(sm.group(1)).replace(" ", "")
                 lem = forms.get(f)
+                it = re.search(r"\*([^*]+)\*", sm.group(0))
+                if not lem and it:   # `jw=f ⟨ꜥrq⟩` – *ꜥrq* …: the one word of the segment that the italic lemma names
+                    key_it = re.sub(r"[.,=]|i̯", "", it.group(1))
+                    hits = {forms[t] for t in (plain_src(x) for x in sm.group(1).split())
+                            if t in forms and len(key_it) > 1 and re.sub(r"[.,=]|i̯", "", t).startswith(key_it)}
+                    lem = hits.pop() if len(hits) == 1 else None
                 if not lem or not re.search(r"[א-ת]", sm.group(2)):
                     continue
                 h = re.sub(f"[{NIQ}]", "", sm.group(2)).strip()

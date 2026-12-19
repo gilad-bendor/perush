@@ -1712,7 +1712,7 @@ B57/B230 use `עורף` in idioms of sꜣ "back": noted); psḏ "back" `גַּב
 | ḫt-ṯꜣw / ḥpt.w / bḏꜣ / tꜣy.t / wḏ.wyt / smꜣ.t / wgꜣ.yw / nf.w / dp.t | `התורן` / `בסיס־התורן` / `ראש־התורן` / `המפרש` / `כַּן־ההגה` / `קורת־האורך` / `הצלעות` / `הספן` / `הספינה` | 99B | new ship words |
 | jtrw | `יְאֹר` [cognate: loanword] | 99B.29 | §4.2 |
 | ꜣw.t-ꜥ "gift" | `מתנה` | 99B.36–37 | SI B175 `מתנות` (TB 11,5's `תשורה` is another word) |
-| ḫm "the ignorant" | `בַּעַר` ★ | 64K.21 | AM 27.10–11; passed the בער gate with `[היתר שער: כבער – …]` |
+| ḫm "the ignorant" | `בּוּר` (2026-12-19 harmonization; was `בַּעַר` ★) | 64K.21 | as NU7 116.3 (the same phrase), WE 6,25, PH, AM 27.10–11; the gate pass is gone (the root בער is never licensed) |
 | wpi̯ (between two parties) | `פסק בין` | 4.1 | TB 6,5 `הפוסק בין`; NU2's `פילח` stays for opening roads (a split by sense) |
 | tꜣš (verb) | `תחם` | 4.1, 99B.26 | NU7 113.6 (the noun keeps `גְּבוּל`) |
 | sjp | `בדק` / `הפקיד` | 188.3 / 188.5 | the two senses of one lemma (NU1 `אחראי־הבדיקה`, NU2 `הפקדתי`), each by the TLA's sense |
@@ -1723,7 +1723,7 @@ B57/B230 use `עורף` in idioms of sꜣ "back": noted); psḏ "back" `גַּב
 | ꜥw "interpreter" | `המתורגמן` | 96.8 | BD 125, 99 |
 | Names | `חוזה־מאחוריו` (Mꜣꜣ-ḥꜣ=f), `פוער־הארץ` (wbꜣ-tꜣ), `מתאחד־עם־הארץ` (zmꜣ-tꜣ), `הזוללים` (Ꜣẖb.yw), `אדון־העם` (nb-rḫ.yt), `"החובקת"` (jnq.t, the net), `צֶ׳כֶּם` (Ṯkm), `אִינֶדֶבּוּ` (Jndb.w), `מֶרְוֶר` (Mnevis), `מֶרֶת` (Mr.t), `אִיגֶרֶת` (NU5), `וֶצֶ׳נֶת` (Wṯn.t), `וֶנוּ` (Wnw, Hermopolis), `חַאסְתִּי` (Den), `אָכֶר` (Aker; pl. NU3's `האָכֶרוּ`), `סוֹכַּר` (Sokar), `חֶנוּ` | | transparent names translated as names, opaque ones transliterated (§12.2) |
 
-**Gate passes (recorded in the entries):** 64K.21 `[היתר שער: כבער …]` (AM's ḫm, not Deut 26:13's root); 99B.18 `[היתר
+**Gate passes (recorded in the entries):** 64K.21 `[היתר שער: כבער …]` (AM's ḫm, not Deut 26:13's root; removed 2026-12-19: ḫm is `בּוּר`); 99B.18 `[היתר
 שער: העור …]` (mskꜣ "hide": the `עור` gate licenses only jnm, dḥr and kꜣmn); 99B.9 `[סטייה מן הנוסחה: …]` (the
 "better X than Y" formula fired on the vocative ꜣḫ + r "to"). Trap fixes: `הָאֵלֶּה` and `בָּא` ("came") vocalized.
 
