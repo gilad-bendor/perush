@@ -696,5 +696,44 @@ files and overridden per lemma) wrote the files; every segment's Hebrew was chec
 - **A precedent's collocation outranks a lemma's majority Hebrew**: *tanvàḥ* + √*ric* is `מסר` in 10.10.7c, so 4.24.3b
   follows it, and the other senses of √*ric* keep their words.
 
+### Review (reviewer 4)
+Independent fidelity review of RV 4.21–4.29 (297 pādas), each `>` line against the Zurich text and morphology (`data`)
+and its פירוק (by reading, and by script both ways: every פירוק Hebrew in its line, every line word covered by the
+פירוק or by `( )`); the four F16 copies (4.21.11–4.24.11) diffed against 4.16.21 – `>` lines and פירוק identical;
+4.24.9–10 word by word (word order kept; 3sg *acarat* `נקב`, 1sg *akāniṣam* `נתרציתי`, 3sg *arirecīt*, 3pl *duhanti*,
+3sg *krīṇāti*, subj. *jáṅghanat* / *dadat*: all as the source); 4.26–4.27: no speaker words in the lines, *śyená* `נץ`
+everywhere, the flight's tenses as the morphology (injunctives *bhárat*, *patat*, *sr̥ját*, *kṣipát* past; 4.26.5a
+*bhárad yádi* `אם יביא` with Geldner / Elizarenkova "ob er … bringen werde"; 4.27.5d–e subj. `ישים`); `lexmap` both ways
+(part 4's lemmas against Books 7, 2, 3, and every part-4 Hebrew against the lemmas that hold it); a word-bounded scan of
+lines, notes, intros and תרגומים bullets for §7.4 / reserved words (חטא, `פשע`, `סליחה`, `וידוי`, `חרון`, `תהום`,
+`רקיע`, `שאול`, `צלע`, `נשר`, confess / forgive / sin, Jamison) – clean (only `ונשרפו`); every Latin-script wording
+checked by script against `tr`, and the dictionary ones against `gra` / `mw` (all exact). **6 `>` lines changed**, their
+פירוק and notes, 1 heading, 7 intros; `build RV4.21-29`, `verify RV4.1-29 --strict` (no problems, 0 repeated-line
+differences), `check_bible_quotes.py` (0). Jamison not consulted.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| 4.21.4a | `של עושר כבד` | `של עושר עבה` | *sthūrá* `כבד` collided with *gurú* `כבד` / `כבדה` (7.56.19d, 4.5.6b); Grassmann "stark, dick, wuchtig"; `עבה` is free in the Vedic corpus |
+| 4.21.6d | `אשר הוא הגדול שלנו` | `אשר (הוא) הגדול שלנו` | no copula in the source: an added word outside `( )` |
+| 4.22.4d | `בגבריות` | `כגברים` | *nr̥vát* (adverb, Grassmann "nach Männer Art", Geldner "wie Männer") collided with *nr̥mṇá* `גבריות` (Book 7; 4.22.9b); the adjective is `רבת־גברים` (7.26.1d) |
+| 4.25.5c | `אהוב על אִינְדְּרָה המתמסר` | `אהוב על אִינְדְּרָה – המתמסר` | *manāyúḥ* is the subject ("dear to Indra is the devoted one"), not an epithet of Indra |
+| 4.28.4d | `גמול` | `פירעון` | *ápaciti* collided with *pratī́tya* `גמול` (7.68.6b); Grassmann "Bestrafung, Vergeltung"; `פירעון` is free |
+| 4.28.5d | `אף כמו התבל` | `אף (כמו) התבל` | *cit* is "even"; the "as" (Geldner "wie die aufgebrochene Erde") is added: in `( )` |
+| 4.27 heading 3–4 | `החץ של קְרִישָׁאנוּ` | `קְרִישָׁאנוּ היורה` | the lines have no arrow (*jyā́* bowstring, *ástar* archer) |
+| intros 4.21, 4.22, 4.23, 4.25, 4.26, 4.27, 4.29 | "שותף־המשתה של המקריבים", "המקריבים יושבים", "האל הנח"; "הנשק"; "נהנה", "את חודיו", "שתי המחצות נחלבות"; "הנחים"; "עף", "מביא"; "נשא את הסוֹמָה", "הסוֹמָה כבר בכד"; "ולא אל זבחו של היריב" | the lines' own words (`יושבים (ליד) האבן`, `מחזיקת־הפר`, `על הזבח מתענג`, `את הפנים החדים`, `שתי הפרות העליונות`, `שפרקו (את הרתמה)`, `שולח`, `הביא`, `נשא אותו`, `העסיס הבוהק`); the 4.29 gloss removed | the intros say nothing the lines do not (the theft's object in 4.27.4 is only *īm*; 4.26.5b is *asarji* "was sent"; 4.26.6c *bharat* is past) |
+
+**Rulings for the coordinator:**
+- *sudhī́* `טובי־ההגות` (4.21.8d, and part 1's 4.2.14d) shares its Hebrew with *svādhī́* (7.2.5a, 2.28.2b, 3.8.4d) – one
+  of them needs another word (not changed: two parts).
+- *tuvyójas* `רב־החוסן` (4.22.8d) = Book 7's *svójas* (7.20.3c): Book 7's is the outlier (`רב־` is *tuvi-*'s).
+- *ŕ̥ghāvan* `המתפרץ` (4.24.8a, from √*r̥ghāy* `התפרץ`, 4.16) = 7.42.1b *nabhanyà* `של המתפרץ`; *ākāyyà* `המבוקש`
+  (4.29.5d) = 4.4.7d *iṣṭí* `המבוקש` (part 1; elsewhere *iṣṭí* is `חיפוש`); *r̥ñjasāná* `*המתקדם*` (italic hapax) beside
+  3.2.11a √*ji* `מתקדם` – left as drafted.
+- *áma* `באימה` (4.17.7b, 4.22.3d) against 7.34.19b `בהסתערויות` – kept: `הסתערות` is *sámr̥ti*'s (1.32.6c, 7.60.10a,
+  4.16.17c), so Book 7's line is the one to move. *mūrá* `השוטות` (4.26.7d, with *ámūra* `שאינו שוטה`) against 3.43.6d
+  `החפוזים`.
+- 4.28 has a Renou layer in `tr` (the section above says none for these hymns); no note quotes him, the header is left.
+- Kept as recorded: 4.27.2b *āsa* 1sg; 4.22.2c the Paruṣṇī; 4.21.8d *yádi* `כאשר` (6a `אם`; both in Books 2, 3).
+
 ## Parallels index
 (generated at the end of the run)
