@@ -49,7 +49,20 @@ text; `python3 -I -B ../vedic_tools.py units`). Round 10 run 1 (2026-12-19 →),
 | 6 | 4.37–4.48 | 341 | the Ṛbhus 4.37; **Dadhikrā the racehorse 4.38–4.40**; Indra and Varuṇa 4.41, **4.42: "I am king Varuṇa" / Trasadasyu's birth**; the Aśvins 4.43–4.45; Vāyu and Indra 4.46–4.48 (F17) |
 | 7 | 4.49–4.58 | 316 | Indra and Bṛhaspati 4.49–4.50; **Dawn 4.51–4.52**; Savitr 4.53–4.54; the All-Gods 4.55; Heaven and Earth 4.56; **4.57: the lord of the field, the furrow, the plough**; **4.58: the ghee – "four horns, three feet, two heads, seven hands"** |
 
-<!-- The translators insert their sections here, above "## Parallels index". -->
+- **State at the end of range A (2026-12-19 11:05 UTC; the run paused until range B, Mon 21 Dec 22:00 UTC):** parts 1–4
+  drafted and reviewed (4.1–4.29); part 5 cut in three – 5a 4.30–4.32 drafted and reviewed, 5b 4.33 drafted (not yet
+  reviewed), 5c 4.34–4.36 not begun. Next: review 4.33 (+ draft 4.34–4.36, review), parts 6 and 7 with their reviews,
+  the consistency pass with Books 7, 2, 3, the open coordinator rulings in the reviews (√*nādh* / √*yā* 2, √*vadh*,
+  *dúrya*, *sudhī́* / *svādhī́* …), the §3.1 names of 4.30–4.33, then the run's end (parallels index, shared files, report).
+
+<!-- The translators insert their sections here, above "## RV4.33 (part 5b; translator 5b, Round 10 run 1)
+- Done: annotated, intro, build; `verify RV4.33 --strict` → 0 problems; Bible quotes: none (0 problems).
+- Decisions: names וָאגַ'ה, וִיבְּהְוַן (as Book 3), רִבְּהוּ; *camasá* `כוס` (§5.9); *r̥bhukṣā́* `שליט־הרבהו` (as before); *apás* adj. `העושים`; *svadhā́* `כוח עצמי`; *takṣ* `חישל`; *póṣa*/*puṣṭí* both `שגשוג` (one root); *mitrá* 10d = "friend/pact" (name gate exempted in the note).
+- 11b *ná r̥té śrāntásya*: read *r̥té* as "without" (Griffith, Geldner, Grassmann), not Zurich's *r̥tá* "rite" (Elizarenkova, Renou); both readings in the note.
+- Open: 4c *bhā́sas* (`זוהר`; others "fodder", "dung"); 7a–b the 12 days with Agohya (`הבלתי־נסתר`); 5d *panayat*; 6d *ven* `ערג`.
+- **Proposals:** new words – *vā́tajūta* `מונע ברוח`, *nareṣṭhā́* `שגבר עומד עליו`, *viśvajū́* `מניע־הכל`, *sukṣétra* `שדה טוב`, *ágohya* `בלתי־נסתר`, *mádhupsaras* `בעל טעם הדבש`, *páriviṣṭi* `שירות`, *veṣáṇa* `עבודה`; for 4.34–37 keep the three names and `כוס` as here.
+
+## Parallels index". -->
 
 ## RV4.1–4.4 (part 1: the first Agni hymns – Varuṇa, the Aṅgirases, the "how?" litany, the demon-killer; translator 1, Round 10 run 1)
 
