@@ -14,10 +14,21 @@ file; the reserved words and traps (§5, §7) are in the tool (`vedic_tools.py g
 | VD2 | Vīdēvdād 2 (Yima) | CAB, the basis edition's linguistic corpus (= Geldner's numbering; local TSV) | the stanza (`1`…`43`) |
 | AB7 | Aitareya Brāhmaṇa 7.13–18 (Śunaḥśepa) | TITUS (Aufrecht 1879; local TSV) | the TITUS line inside a sentence (`13.1a`) – prose lines and the gāthās' half-verses |
 | KU1 | Kaṭha Upaniṣad, adhyāya 1 (vallīs 1–3) | GRETIL TEI (CC BY-NC-SA; committed TSV) | the half-verse (`1.1a` = vallī 1, verse 1, first half) |
+| AB7.1-12, AB7.19-34, AB8 | Aitareya Brāhmaṇa 7.1–12, 7.19–34, 8.1–28 (Round 9 run 3; with AB7 = the whole of pañcikās 7–8) | DCS (Hellwig's Digital Corpus of Sanskrit, CC BY 4.0; committed TSVs, `../sources/DCS/`): the analysed text with a lemma and morphology per word | khaṇḍa + DCS line + sentence (`13.2b`); one DCS sentence = one Hebrew line |
+| AIU, TU1–3, KSU1–4, KENA, MUU | the Aitareya, Taittirīya, Kauṣītaki (= Śāṅkhāyana Āraṇyaka 3–6), Kena (= Jaiminīya Upaniṣad Brāhmaṇa 4.18–21) and Muṇḍaka Upaniṣads (Round 9 run 3) | DCS, as above | section(s) + DCS line + sentence (`1.2.3a`: TU vallī 1, anuvāka 2, DCS line 3, first sentence); a verse is usually one or two DCS lines |
+| ISA, PRU, MAU, SVU | the Īśā (Kāṇva), Praśna, Māṇḍūkya and Śvetāśvatara Upaniṣads (Round 9 run 3) | GRETIL TEI (CC BY-NC-SA 4.0; committed TSVs): the root text (Īśā, Praśna: the bold text inside Śaṅkara's commentary) | ISA, SVU: the half-verse (`1a`; `1.1a`); PRU, MAU: section + sentence at the daṇḍas (`1.2b`; `7a`) |
 
 - The **TITUS texts are written without word division** where Weber and Aufrecht print Devanāgarī-style sandhi
   (`avanégyamudakamā́jahruryáthedám`): the `פירוק` divides the words. The edition's abbreviation dots (`...`, ŚB 1.2.3.6)
   stand for repeated phrases: the Hebrew expands them in `( )`.
+- **The DCS text (Round 9 run 3)** is an *analysed* text, not the transmitted one: sandhi is resolved and compounds are
+  split (`kena iṣitam patati` for *keneṣitaṃ patati*, `sarva vidyā pratiṣṭhām`); a few AB 8 chapters keep the sandhi
+  text. DCS's `_` (an unanalysed particle) is replaced by the word's lemma. **DCS can omit a line** (Muṇḍaka 1.1.2ab
+  *atharvaṇe yāṃ pravadeta brahmā …* is not in it): compare every section with Hume 1921 / Keith 1920 and record each
+  gap in the annotated file (`[…]` + a note), never fill it from memory.
+- **The GRETIL Praśna** marks the root text in bold inside Śaṅkara's commentary, and the input bolded commentary words
+  in places (2.9: corrected in `vedic_tools.py` `PRASNA_FIX`): compare each section with Hume, and report any further
+  commentary words.
 - **The CAB text** separates words by dots (`yimō. srīrō.`), marks emendations with `+`, and keeps the long repeated
   blocks of Vd 2 in full (unlike its "without repetitions" label).
 - RV 1.32 is **aligned with the fifth-day dossier** (`../מיתוסים-אוגריתיים/3-תיק-היום-החמישי/annotated-RV.rtl.md`,
@@ -375,6 +386,30 @@ Proposals; later translators follow the merged table):
 | *Viśvāmitra*, *Gāthin* | §3.1 | 3.33, 3.53 (*gāthin* is not in the text; the father's name only in the Anukramaṇī) |
 | *tát savitúr váreṇyam bhárgo devásya dhīmahi / dhíyo yó naḥ pracodáyāt* | (translator 7; read Jamison on 3.62.10 first) | the Gāyatrī (3.62.10): *dhīmahi* is √*dhā* (root aorist optative middle: "may we receive / set in us"), not √*dhī* "meditate" (the later reading – put it in the note); *váreṇya* `הראוי־לבחירה` (Book 2); *bhárgas* `זוהר` → check `lexmap`; √*cud* caus. `דרבן` (Book 7) |
 
+### 5.8 The Upaniṣads and the Aitareya Brāhmaṇa 7–8 (Round 9 run 3; pre-set by the coordinator before the first line from the Kaṭha's and AB 7.13–18's precedents – drafts, which the dictionaries and the first translator may overrule with a reason)
+| Source | Hebrew | Not | Why |
+|---|---|---|---|
+| *ātmán* | `נֶפֶשׁ` (the reflexive "himself" by sense: `עצמו`) | `נְשָׁמָה` (never), `עצמי` | the Kaṭha and AB 7.13 precedent; a first-occurrence note per text: "the self" |
+| *bráhman* (n.) | `נֹסַח` (*brahmaloka* `עולם הנוסח`) | `אלוהות`, `האחד` | the Kaṭha's decision ("also in the Upaniṣad", renderings §11.7): one Hebrew from the Rigveda's "formulation" to the Upaniṣads' absolute – the note at its first occurrence in each text says what the word has become |
+| *brahmán* (m., the priest) / *brāhmaṇá* | `כוהן־הנוסח` / `ברהמין` | | AB 7.16 / KU precedents |
+| *Brahmā* (the god, Muṇḍaka 1.1.1, Kauṣītaki 1) | `בְּרַהְמָא` | `נֹסַח` | the masculine personal god |
+| *prāṇá* (pl. "the breaths, the vital powers") | `נְשִׁימָה` / `הנשימות` | `רוּחַ`, `נְשָׁמָה` (§7) | §7.2 |
+| *mánas* / *vā́c* / *cákṣus* / *śrótra* (the faculties) | `מחשבה` / `דיבור` / `ראייה` / `שמיעה`; the organ itself `עין` / `אוזן` / `פה` by context | | the faculties as the Upaniṣads count them; one Hebrew each across the texts |
+| *amŕ̥ta* (n.), *amṛtatvá* / *amŕ̥ta* (adj.) | `אלמוות` / `בן־אלמוות` | | precedent |
+| *satyá* / *r̥tá* | `אמת` / `סֵדֶר` | | precedent |
+| *tápas* | `להט` | `סיגוף` | precedent (the heat of ascetic effort; the note says so) |
+| *śraddhā́* | `אמונה` | | precedent (Book 7 = Av.) |
+| *vidyā́* / *avidyā́* | `ידיעה` / `אי־הידיעה` | | precedent (KU) |
+| *loká* | `עולם` | | precedent |
+| *ánna* | `מזון` | `לחם` | precedent |
+| *ākāśá* | `חלל` | `רקיע` (§7.1), `שמים` | "the open space, ether" |
+| *ānandá* | `עונג` | `אושר` (*śám*'s) | TU 2–3 |
+| *puruṣa* | `אָדָם` (§7.2) | | precedent (RV 10.90; KU) |
+| *om* | `אוֹם` | | AB 7.18 precedent |
+| *ya evaṃ veda* | `מי שיודע כך` | | F15 |
+| *agni* / *vāyu* / *āditya* / *candramas* | the god by name where the text speaks of the god (`אַגְנִי`; Vāyu `וָאיוּ`) – else the thing: `אֵשׁ` / `רוּחַ` / `שֶׁמֶשׁ` / `יָרֵחַ` | | §3.2 |
+| *upa-√ās* | (the first translator fixes one verb: "venerate / contemplate X as Y") | | Kena 1.4–8, TU, KSU, Praśna |
+
 ## 6. (reserved for the LXX layer – not applicable: no Greek)
 
 ## 7. Reserved and gated words, and traps (checked by `vedic_tools.py verify`; `gates` prints the regexes)
@@ -414,7 +449,8 @@ where the fire-offering is near.
 | F3 | `peresat zarathustro ahurem mazdam` | `שאל זרתושטרה את אהורה מזדה` | Vd 2.1 (the question formula) |
 | F4 | `ahura mazda mainiio spenista datare gaethanam astuuaitinam asaum` | `אהורה מזדה, הרוח הנדיבה ביותר, מעמיד בעלי החיים בעלי העצמות, נאמן הסדר` | Vd 2.1 (fixed by the VD translator, §11.3; *dātar* `מעמיד` since 2026-11-02, §11.9) |
 | F4b | `datare gaethanam astuuaitinam asaum` | `מעמיד בעלי החיים בעלי העצמות, נאמן הסדר` | Vd 2.39, 42, 43 (the short address) |
-| F5 | `sa hovaca` | `אמר` | ŚB, AB: "he said" |
+| F5 | `sah? h[ao] ?u?vaca` | `אמר` | ŚB, AB: "he said" (DCS's analysed form *saḥ ha uvāca* added in Round 9 run 3) |
+| F15 | ` yah? evam veda` | `מי שיודע כך` | the Brāhmaṇas' and Upaniṣads' "he who knows thus" (Round 9 run 3; pre-set – the first translator may revise it with a reason) |
 | F6 | `yuyam pata svastibhih sada nah` | `אתם, שמרו עלינו בשלום תמיד` | RV 7, the Vasiṣṭha refrain closing 76 hymns ("Do you protect us always with well-being"; Round 7 run 1) |
 | F7 | `mrla suksatra mrlaya` | `רחם, טוב־השלטון, רחם` | RV 7.89.1–4c (the refrain to Varuṇa) |
 | F8 | `ta apo devir iha mam avantu` | `המים האלה, האלות, יעזרו לי כאן` | RV 7.49.1–4d |
