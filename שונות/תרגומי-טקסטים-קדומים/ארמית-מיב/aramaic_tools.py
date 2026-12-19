@@ -43,7 +43,7 @@ P1, P2, P3 = "1-דברי-אחיקר", "2-ארכיון-מבטחיה", "3-מכתב
 TEXTS = {
     "AH": ("ahiqar.tsv", P1, "דברי אחיקר", "TAD C1.1", 12283),
     # the Mibtahiah archive, in TAD order (B2.1-4, 6-11; B2.5 = Cowley 48 is a 5-line fragment, left out)
-    "C5": ("C05.tsv", P2, "היתר בנייה על חומה (קאולי 5)", "TAD B2.1", 11898),
+    "C5": ("C05.tsv", P2, "היתר בנייה על קיר (קאולי 5)", "TAD B2.1", 11898),
     "C6": ("C06.tsv", P2, "ויתור על קרקע (קאולי 6)", "TAD B2.2", 12364),
     "C8": ("C08.tsv", P2, "מחסיה נותן בית לבתו מבטחיה (קאולי 8)", "TAD B2.3", 12365),
     "C9": ("C09.tsv", P2, "זכות שימוש לחתן (קאולי 9)", "TAD B2.4", 12366),
@@ -116,10 +116,10 @@ RESERVED = [
     (W(r"שליט|שליטה|שליטים"), r"שליט|שלט", "שַׁלִּיט only for šlyṭ"),
     (W(r"אלוהי|אלהי"), r"אלה", "אֱלֹהֵי (הַשָּׁמַיִם) only for ʾlh (šmyʾ)"),
     # never in a line (the apparatus discusses them)
-    (W(r"שבט"), r"(?!)", "שֵׁבֶט never: Ahiqar has ḥṭr (Prov 13:24 has שבט: the apparatus)"),
+    (W(r"שבט"), r"שבט", "שֵׁבֶט never: Ahiqar has ḥṭr (Prov 13:24 has שבט: the apparatus); the month שְׁבָט is licensed by its own name"),
     (W(r"אלוהים|אלהים|האלוהים|האלהים"), r"(?!)", "אֱלֹהִים never (ʾlhyʾ = הָאֵלִים / ʾlhʾ = הָאֵל)"),
     (W(r"ברית|תורה|מצוה|מצווה"), r"(?!)", "ברית / תורה / מצווה never (none in these texts)"),
-    (W(r"משיח|נביא|מלאך"), r"(?!)", "משיח / נביא / מלאך never"),
+    (W(r"משיח|נביא|מלאך"), r"נרשה", "משיח / נביא / מלאך never (licence: נרשה, whose Hebrew is the verb נָבִיא 'we shall bring (suit)')"),
     (W(r"שאול|גיהנום"), r"(?!)", "שאול never (Ahiqar's dead go to no named place)"),
 ]
 # words that must be vocalized in a `>` line (unvocalized they read as another word)

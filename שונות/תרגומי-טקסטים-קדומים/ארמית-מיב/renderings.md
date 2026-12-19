@@ -26,7 +26,7 @@ are drafts (§5.2): the first translator of each text may revise a row with a re
 - **Perfect** → Hebrew past. **Imperfect** → future, or modal (wish, purpose) by context; the short (jussive) forms with
   `אל` → `אַל` + future. **Participle** → the Hebrew participle (present), also in the narrative's "he says" (`אמר`).
 - **Stems:** Peal = qal; Pael = piel (factitive / intensive); Haphel / Aphel = hiphil; Shaphel (שיזב "save", שכלל) =
-  hiphil / piel by function (`שֵׁיזִב` → `הִצִּיל`); Hithpeel / Ithpeel = nifal (passive) or hitpael (reflexive) by
+  hiphil / piel by function (`שֵׁיזִב` → `חִלֵּץ`; `הִצִּיל` is the cognate *nṣl*'s – ruled 2026-12-19); Hithpeel / Ithpeel = nifal (passive) or hitpael (reflexive) by
   function; the internal passive (`יהיב`, `שים`) = pual / hofal / nifal.
 - **The emphatic state** (`-א`) → the article where Hebrew wants one; the absolute → no article. Don't add the article
   to every emphatic noun of the legal formulas (`ספרא זנה` = `הַסֵּפֶר הַזֶּה`, but `ביתא` "the house" as context).
