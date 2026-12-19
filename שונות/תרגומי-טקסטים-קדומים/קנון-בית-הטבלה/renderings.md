@@ -197,7 +197,7 @@ Coordinator: T1's open decisions 1–5 of project 1 stand as drafted (the *nir-�
   *zi-šag₄-ĝal₂* `חיוּת`; *al di* `ביקש`; *zu₂ keše₂* `חגורה`; *ĝiri₂-ur₃* `פגיון`; *kuš gur₂₁* `צִנָּה` (`מגן` avoided:
   Magan / the `גן` gate); *ugnim* `מחנה`; *ummud* `נאד`; *sed* `צונן`; *šag₄ dugud* `כבד־לב`; *dim₂-ma* `טעם`; *da-ri₂*
   `לנצח`; *ḫa-lam* `אבד`; *šub* `השליך` / `נפל`; *a-na* `מה`; *in-nin₉* `הגבירה`. Names: Šulgi `שׁוּלְגִּי`, Ninsumun
-  `נִינְסוּמוּן`, Šakkan `שַׁכַּן` ★, Nin-egala `נִין־אֵגַלָּה`, Lugalbanda `לוּגַלְבַּנְדָּה`, Nunamnir `נוּנַמְנִיר`,
+  `נִינְסוּן`, Šakkan `שַׁכַּן` ★, Nin-egala `נִין־אֵגַלָּה`, Lugalbanda `לוּגַלְבַּנְדָּה`, Nunamnir `נוּנַמְנִיר`,
   Ĝaĝišua `גַּגִּישׁוּאַה`, Utaulu `אוּתָאוּלוּ`, E-šumeša `אֵשׁוּמֵשָׁה`, E-babbar `אֵבַּבַּר`; festival *eš₃-eš₃* `אֵשְׁאֵשׁ`;
   *saĝ-ur-saĝ* `סַגּוּרְסַג`.
 
@@ -333,3 +333,4 @@ Coordinator: 25 – the workarounds stand (EB 174 `תוף` for *ub*; NG 113–11
 - EB 15, 40, 99: *ḫur-saĝ-ĝa₂* is a locative after the stem's ĝ, not "my" (ORACC's misparse).
 - The splits by sense the reviewer kept are listed in `1-העשירייה/project.md` § Review R3 and accepted by the coordinator.
 - 2026-11-15 harmonization (after Round 8) (`../reports/round-8/harmonization-batch-B.md`): *maškim* = `נְצִיב` confirmed in every corpus (Gudea B ix 23, LI 499′ moved); *nam-en* = `אַדְנוּת` (IB 4, 107 `כהונת־האֵן` → `לאדנות` / `של האדנות`; the note keeps the en-priestess); *la-la* = `עֹנֶג`, its Akkadian equivalent *lalû*'s (IB 88 `שעונגו בַּל שָׁב`, 147 `עונג – הרחיק והרחיק`, 148 `עונג טעונה`, SA 73 `מלא העונג`; `עתרת` is *nuḫšu*'s); *in-di₃* = `שְׁבִיל` (EB 51, 110 `את שביליי`; `דרך` is *kaskal*'s). Run 2's gate workarounds restored, the gates licensed in `canon_tools.py`: EB 174 `תֹּף־אוּבּ` (`אוב` licensed by *ub*), NG 113–114 `את מבחרו` (`מבחר` is not מ + `בחר`), EB 46, 105 `שֶׁבּוֹ` (the vocalized homograph passes the `שוב` gate), KH 46 `עשרה בּוּר … חמישה בּוּר` (`בור` licensed by *bur₃*); KH 112 `הכוהן־לָל` kept (the cross-corpus form of priest titles, `כּוֹהֵן־` + the title). Kept: *u₃-sumun₂* / *immal₂* both `פרת־הבר`; *sa-par₃* `מכמורת`; *kaskal* `דרך` beside *a-ra₂* and the *ĝiri₃* idioms; Dagan `דָּגָן`.
+- 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`): Ninsumun = `נִינְסוּן` (one name in both languages, as the Gilgameš corpus): SA 7 `בן ילוד נינסון אני;` (+ notes, the names row). Confirmed: *nam-lugal* `מַלְכוּת` (now every corpus), *ĝiš-gid₂-da* `רֹמַח` (now also LU 220, LZ 319, 385), *šukur* `חֲנִית`, *unken* `אֲסֵפָה`. Recorded, kept by sense: *ra* / *sag₃* `הכה`, *tud* / *ugu* `ילד`, *tillug* / *am-si* `פיל`, *uš₂* / *u₃-mun* `דם`, *ki-ur₃* / *šubtum* `מאורה` (the batch report, B).

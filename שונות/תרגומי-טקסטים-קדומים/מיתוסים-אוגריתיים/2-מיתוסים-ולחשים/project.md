@@ -693,6 +693,211 @@ lashes, the sea – two tails" (3–7); "*tan*? into a muzzle you put, you bind 
 - Before building a key parallel, check that the base text actually reads the key word; famous readings are sometimes
   emendations.
 
+## Round 9 run 5 (2026-12-18): the corpus's remaining myths, hymns and charms (coordinator)
+
+Nine more tablets (plan: levant-arabia-04; with the eight above, every mythic and magical tablet CUC holds; 1.10–1.13
+are not in CUC and have no open base): **KTU 1.92** (40, Athtart the huntress in the steppe, Baal's desire), **1.101**
+(19, Baal enthroned on Ṣapan with his seven lightnings; Anat's lyre), **1.133** (19, Mot's speech of appetite), **1.96**
+(14, the charm against the evil eye), **1.169** (22, the charm against sorcerers who torment a youth), **1.124** (16,
+the lord of the great gods consults Ditanu about a sick child), **1.179** (43, a star incantation; its left edge lost,
+with Ilimilku's colophon), **1.65** (19, a litany of El's names), **1.93** (10, a broken speech of Baal). Base CUC v0.2.8;
+renderings §13. Damaged lines are translated whole with their gaps (guidelines §1: they belong to a corpus).
+
+## KTU 1.92, 1.101, 1.133, 1.96, 1.169, 1.124, 1.65, 1.93, 1.179 (Round 9 run 5, translator 1)
+
+Translator 1 of Round 9 run 5, 2026-12-18. One section for the nine short tablets (brief §10), one line per tablet
+under each sub-heading. Files: `annotated-<KEY>.rtl.md`, `translation--intro-<KEY>.rtl.md`, generated
+`translation-<KEY>.rtl.md` for each key; the project's first head file `translation--head.rtl.md` (written now: the
+project had none); `translation.rtl.md` rebuilt (`build` scoped to these keys).
+
+### Scope
+
+All 202 CUC lines, every line translated with its gaps:
+- **1.92** (40, reverse only; 20–22 lost, 23–40 broken at the left): Athtart the huntress in the steppe – spring, deep,
+  hind and bull, spear and stick; she feeds Yarikh and Kothar; she dresses in linen and "lifts a glint like the
+  stars"; Baal (Dmrn) desires her and comes down; "do not give (yourself) to spread a bed"; Mot's appetite speech
+  restored on Baal's desire (36–37, KTU³ after 1.5 I:14–15).
+- **1.101** (19; 10 on the left edge, 9 on the reverse): Baal enthroned "like the seat of a mountain", seven
+  lightnings, eight *storehouses* of thunder, the shaft of lightning, dew between his eyes, horns, head in the storm;
+  11–14 broken; 15–19 = Anat washing and playing her lyre (1.3 II–III).
+- **1.133** (19): a second version of Mot's appetite speech (1.5 I:12–22), in short lines, with a different order and
+  ending ("seven myriads", "son of gods", "beloved of El, the hero", "the awe of the prince").
+- **1.96** (14): the charm against the (evil) eye – the eye that goes about, devours its brother's flesh without a
+  knife and drinks his blood without a cup; the chain that returns it from gatekeeper to potter to tax collector to
+  the wizard and the witch.
+- **1.169** (22; 18–22 broken): a charm against the sorcerers who struck a young man; Horon drives out the *kšpm* and
+  *ḥbrm*; the sufferer told "do not fall, do not stammer"; "I enter the house – you shall not enter".
+- **1.124** (16): the lord of the great gods consults Ditanu about a sick child; the prescription (myrrh, a new flask,
+  tamarisk? in the houses of Horon and Baal); the wiping given to the fish and the dog.
+- **1.65** (19): a litany of El's family, qualities and gods, and eight "by the X of El" lines.
+- **1.93** (10; 6–9 broken): "A cow casts a word on the mountain … the word of Baal I will hear … woe!"
+- **1.179** (43; the left side lost; 23–27 almost empty): a healing charm by the stars of the gods and the deep; "the
+  secret of Baal", river, wadi, sea, "the mound of Baal"; Horon enters his house, the queen answers; Ilimilku's
+  colophon (40) and its continuation (41–43).
+
+### Sources consulted
+
+- CUC v0.2.8 (KTU³) through `ugarit_tools.py data / pars / lex / lexmap / freq / dulat`; DULAT through CUC's lexicon.
+- `pars` for every key: 1.133 ↔ 1.5 I:12–22; 1.101 ↔ 1.3 II:31–33, III:4–7; 1.92 ↔ 1.14 IV:6, 1.4 V:59–60; 1.179:40 ↔
+  1.17 VI:56; and the colophon of 1.6 VI:54–58.
+- Rank 3 (Pardee, del Olmo Lete, Wyatt) is not in the folder: never quoted; "the usual reading" only where sure.
+- ≈ 90 verses printed with `check_bible_quotes.py --show` before quoting; the checker run over all my files.
+
+### Decisions
+
+- **Names:** `עַתְּתַרְת הַצַּיֶּדֶת` (§13.1; *ṣwdt* the G participle in plene spelling, rendered by the agent noun),
+  `תְּבִיל` (1.92:1), `דִּמְרָן` (Baal's title, as 1.4 VII:39), `דִּתָּן` (CUC splits it into *d* "of" – rejected),
+  `תַּרְמָן וְשׁוּנַם` (1.65:4: *ṯrmn* for the usual *ṯkmn*; the colophon's `תַּרְמָן`), `חַשׁ`, `אַדַּד` (*add* = Hadad,
+  [cognate] `הֲדַד`), `תַּמְךְ`, `רַחְבָּן`, `קַטִּי`, `*יַסַּס*` (1.179:11, perhaps Ḫasis miswritten), Athirat (1.65:5;
+  CUC's "back of the head" rejected) and Athtart the goddess (1.92, 1.179:18; CUC's default TN (II) rejected).
+- **CUC parses rejected** (they matter): *tṯb* "returned / will return" is *ṯwb* `שוב`, not the Hurrian god Teššub
+  (1.92:8, 1.96:9–13); *bty* in 1.96:6, 11 is *bṯy* "evildoer" spelt with *t*, not "house"; *bl* in 1.96:4–5 and
+  1.169:7 is "without", not "beer"; *nn* in 1.124:4, 13 is the object suffix, not a person; *ydy* (1.169:1) the verb
+  "cast" of 1.100:5, *ʿl* the preposition (not "offspring", 1.92:5, 1.179:4).
+- **One Hebrew per word in the evil-eye chain** (1.96): *ʿn* `עין` always; *ṯġr* (II) `שוער`, *pḫr* (II) `פחר`
+  (Mishnaic/Aramaic "potter", [cognate]), *mḫr* (II) `מוכס`, *bṯy* / *bṯt* `מביש` / `מבישה` (root *bṯ* = `בוש`;
+  Prov 10:5 `בֵּן מֵבִישׁ`), *ṯwb* `תשוב`: lines 9–13 identical in Hebrew as in Ugaritic.
+- **1.133 copies 1.5 I** word for word where the Ugaritic is the same (3, 5, 8, 11 identical; 2, 4, 6, 7, 9, 10 change
+  exactly what differs); *ym . sk* (9–10) kept as the tablet divides it (`כוס יָם` / `*סך*? נהר`), 1.5's one word *ymsk*
+  `ימסוך` in the note. (Reviewer, Round 9 run 5: there is no divider there, only the line end, which splits *ymsk* –
+  9–10 now copy 1.5 I:21–22, `אוֹ כוס ימסוך` / `נהר; אוֹ`.)
+- **1.101:15–19 copy 1.3 II:31–33, III:4–7** (`הוּצַק שמן שָׁלוֹם בקערה`, `נֵבֶל אל חיקה, שָׁרָה …`); new only
+  `אחזה כינורה בידה` and `שָׁרָה דוֹד האדיר` (no *l*). The numerical climax `שבעה ברקים, / שמונה *אוצרות*? רעם` kept;
+  *y[ry]* = `[יוֹרֶה]`, which holds both readings (the early rain, CUC; "he shoots", the verb).
+- **1.92 key words:** *ʿn* (4) `עין` (a spring; the same Hebrew word as the eye of 1.96), *thmt* `תהום` [cognate],
+  *glṯ* `*סָעֲרָה*` (DULAT's verb "jump", but the noun *glṯ* "storm" in 1.101:7 `סַעַר`), *aylt* `אַיָּלָה`, *ṯr* `שׁוֹר`,
+  *ẓl* `צֵל` (one Hebrew for the lemma; the note gives DULAT's "reflection, glint"), *ḥmd* `חָמַד` [cognate]
+  (tagged only with Prov 6:25 and Exod 20:13 – a woman's beauty / a neighbour's wife; Gen 3:6 a note only),
+  *rmy* `רָמָה` "threw" (not `הֵרִים`), *rbd* `לִרְבֹּד` [cognate, Prov 7:16].
+- **1.169:** the gate line 9 as §9 fixes it (`מכשפים, *מזיקים* – יְגָרֵשׁ חוֹרָן;`); line 10 departs from §9's test
+  string: *ġlm* = `עלם` (§4.2; DULAT has only "boy"), *dʿtm* = `דעות` (*dʿt* (I) "knowledge"; `ידעוני` not used: the
+  word is not *ydʿny*); *il yštk ʿrm* = `אֵל ישיתך עָרוֹם?` (DULAT *ʿrm* "naked"; CUC's "city" in the note);
+  *bn adm* `בֶּן אָדָם` [cognate]; *gḫṭ* `תסלק` (`גרש` is *grš*'s); *ʿlg* `תגמגם` (the cognate `עִלֵּג` only as a noun:
+  in the note).
+- **1.124:** *mṯpẓ* = *mṯpṭ* `משפט` (as 1.2 III:18), with *šʾl* `שאל`: Num 27:21's own pair; *nad* `נאד`, *mr* `מור`,
+  *trḥ* `*פך*`, *bnt* `*אשל*?` (`ערער` is *ʿrʿr*'s), *ḫl* `חיל`, *mḥy* `מחה`, *mlakk* `מַלְאָכְךָ`.
+- **1.65:** *nṣbt* = `*חיבת*` (DULAT "predilection", in a list of El's favours) – **not** `מַצֵּבָה`, although the gate
+  would license it through *nṣb*: the stele reading stays in the note; *ḥnn* `חֲנִינַת`; *dṯn* `דשן` [cognate]; *nit*
+  `*כילף*` (`גרזן` is *mšḫṭ*'s), *ṣmd* `קרדום`, *knt* `*יציבות*`, *ġdyn* `*מזון*` (`מחיה` is *mġd*'s).
+- **1.179:** *ḥnt il* = `חַנּוֹת אֵל` (Ps 77:10's very words; see Proposals for 1.17 I:16), *arbʿtm* `ארבעתיים` (2 Sam
+  12:6), *qṣḥ* `קצח`, *ʿpʿp* `עפעפיים`, *dʿt* (II) "sweat" `זיעה`, *prṯt* `*רז*` (`סוד` is *sd*'s), *pslt* (II) `פסל`
+  (not 1.5 VI:18's *pslt* `*מחלפות*`), *ḫlpn* `חליפה`, *mrbd* `מרבד`, *ʿrb* (33) `נכנס` (CUC's noun "entry" in the
+  note), *ank mlkt* `אנוכי, המלכה`; the colophon (40) copies 1.17 VI:56 / 1.6 VI:54–55 (`[סופר: אִלִימִלְכּוּ] הַשּׁוּבָּנִי,
+  תלמיד אַתְנוּ־פּוּרְלִנִּי`, the brackets this tablet's).
+- **1.93:** *ndy* `תְּנַדֶּה` (1.4 VI:32), *rgm* `מילה` even as the cow's "voice" (one Hebrew for the lemma; she
+  speaks in the first person), *tʿlgt* `*גמגום*` (the noun of *ʿlg*), *i* `אִי`.
+
+### Open decisions for the user
+
+- 1.169:13 *ʿrm*: "naked" (`עָרוֹם?`, chosen) or "city" (CUC).
+- 1.65:7 *nṣbt*: "predilection" (`*חיבת*`, chosen) or "stele" (`מַצֶּבֶת`).
+- 1.92:4–5: *ʿn* a spring (chosen) or the verb "she looked"; *glṯ* "storm, surge" or "jump".
+- 1.124:16 *mr*: "myrrh" (chosen, as 5, 7) or "bitterness" (`מַר`).
+- 1.101:4 *iṣr* "storehouses?" (the usual reading; DULAT "?"); 1.101:5 *ṭly* "dew" (chosen) or Tallay.
+- 1.96:5–6 *tpnn*: "distort" (DULAT, chosen) or "turn back".
+
+### Progress log
+
+- Drafted in the order 1.92, 1.101, 1.133, 1.96, 1.169, 1.124, 1.65, 1.93, 1.179; each saved at once, `fill`, `verify KEY`
+  and the quote check run after each.
+- **(a) fidelity:** brackets checked against CUC line by line (1.101:8 `[י]שאל` → `ישאל`: only the prefix is
+  restored; 1.93:3 `מיל[ה]` → `מילה`; 1.92:31 a missing space after `[…]`); speech marks closed (1.92:35, 1.124:10,
+  1.179:36).
+- **(b) consistency:** `lexmap` over the whole corpus for every lemma of these tablets: 1.101:8 *kṯ* moved from `כד`
+  (*kd*'s and *kt*'s) to `*בקבוק*?`; 1.92:25 `בגד־ירוק` → `*ירוקה*` (`בֶּגֶד` is *npṣ*'s; the `גד` gate also caught it,
+  below); shared lines checked against 1.5 I, 1.3 II–III, 1.17 VI:56.
+- **(c) Hebrew:** the generated translation read whole; `*יִרְאָה*` vocalized (1.92:31: unvocalized "he will see");
+  `בַּבִּצָּה` (not "egg"), `עֶבֶד` (noun), `שָׁם` (not `שֵׁם`) vocalized.
+- **Quotes:** nine citations rewritten from `` `…`, Book `` or `(Book `…`)` to `` `…` (Book) `` so the checker sees them;
+  two quotations first written from memory were wrong (Ezek 27:6, Gen 4:22) and were corrected after printing.
+  `check_bible_quotes.py` over all my files: 0 problems. `verify <9 keys> --strict`: 0 problems; `selftest`: 61 lines,
+  0 failures.
+
+### The text on its own terms
+
+- **A goddess who hunts and then feeds the gods** (1.92:2–17): the huntress, the steppe, the spring, the spear – and
+  the game served to Yarikh and Kothar; the same household of gods as El's banquet (1.114).
+- **Desire without judgement** (1.92:29–37): Baal "desires" Athtart as a god desires a goddess; the scribe (or KTU³)
+  can describe it in the words of Mot's hunger – appetite is appetite, for food, for love, for life.
+- **The storm god as a king on a mountain** (1.101:1–7): seated "like a mountain", like the flood-tide; his weapons
+  are seven lightnings and eight storehouses of thunder, his crown horns, his head in the storm, dew between his eyes.
+- **Death as a throat** (1.133): the same speech copied twice in Ugarit, the second time in short lines – a school text
+  or a liturgical excerpt; a well-known poem lived in more than one shape.
+- **The eye as a creature** (1.96:1–6): it walks about, sees a brother's beauty, devours without knife or cup – envy
+  pictured as cannibal hunger; the town's professions (gatekeeper, potter, tax collector) are its suspected owners.
+- **Sending evil back** (1.96:9–13): the chain returns the eye step by step to the wizard and the witch who sent it.
+- **Leaving like smoke through the window** (1.169:3–4): every evil is sent to its own place – smoke to the sky,
+  snake between the pillars, ibex to the mountain, lion to the lair.
+- **The sick young man spoken to** (1.169:11–17): "do not fall, do not stammer, let your tongue not stray": the
+  symptoms of bewitchment, addressed directly; "the god shall set you back as a man".
+- **The dead ancestor as a physician** (1.124): a god consults Ditanu, the dead founder of the dynasty, for a sick
+  child; the cure is myrrh in two temples, and the illness wiped off and given to a fish and a dog.
+- **El's qualities as presences** (1.65): grace, favour, peace beside lance, axe, mace, fat and burnt offering – the
+  god's attributes and tools invoked one by one.
+- **The stars as gods' stars** (1.179:8–12): every god has a star; the healing charm speaks to them by night.
+- **A scribe's pride and secrecy** (1.179:40–42): Ilimilku signs a charm too; "there is none who teaches him".
+
+### Key parallels
+
+- 1.124:3 *šʾl … mṯpṭ* ↔ Num 27:21 `וְשָׁאַל לוֹ בְּמִשְׁפַּט הָאוּרִים` [cognate]: the same pair of words for consulting
+  a higher authority (here a dead ancestor).
+- 1.179:39 *ḥnt il* ↔ Ps 77:10 `הֲשָׁכַח חַנּוֹת אֵל` [cognate]: the same two words.
+- 1.169:9–10 *kšpm*, *ḥbrm* ↔ Exod 22:17, Deut 18:10–11 [cognate]: the Torah's banned sorcerer and charmer, here the
+  enemies the charm expels.
+- 1.96:2–4 the eye against the brother, eating his flesh ↔ Deut 28:54–55, Deut 15:9, Prov 23:6 [equivalent].
+- 1.133:2–3 ↔ Hab 2:5, Isa 5:14 [cognate]: the wide "appetite" of death.
+- 1.101:1–4 ↔ Ps 29:10 (enthroned at the flood), Ps 18:14–15, Jer 10:13 (lightnings and storehouses), Mic 5:4 (seven
+  … eight).
+- 1.169:3 ↔ Hos 13:3 `וּכְעָשָׁן מֵאֲרֻבָּה` [cognate *urbt*]; 1.169:15 *bn adm* ↔ Ezek 2:1, Ps 8:5 [cognate].
+- 1.65:6, 8 grace and peace of El ↔ Exod 34:6, Num 6:25–26 [equivalent].
+- 1.92:29 *ḥmd* ↔ Prov 6:25, Exod 20:13 [cognate]; 1.92:35 *rbd* ↔ Prov 7:16 [cognate].
+- 1.179:15 *arbʿtm* ↔ 2 Sam 12:6 `אַרְבַּעְתָּיִם` [cognate].
+
+### Lines shared with other tablets
+
+- 1.133:1–11 ↔ 1.5 I:12–22 (each line marked `[מקבילה: 1.5 I:…]`; identical Hebrew in 3, 5, 8, 11).
+- 1.101:15–19 ↔ 1.3 II:31–33, III:4–7 (marked; differences: `אחזה כינורה בידה`, no *l* before *dd*).
+- 1.92:12 ↔ 1.16 I:47 (`רומחה … אחזה`); 1.92:15 ↔ 1.14 IV:6 (`השור, אביה, אֵל`); 1.92:36–37 restored after 1.5 I:14–15
+  (`אוֹ תַּאֲוַת`); 1.92:39–40 ↔ 1.4 V:59–60.
+- 1.179:40 ↔ 1.17 VI:56 and 1.6 VI:54–55 (the same Hebrew; brackets per tablet); 1.179:28 = 37 (`ותיקן אשר בתוכו`).
+- 1.169:9 = renderings §9's gate line.
+
+### Proposals for the shared renderings
+
+1. **New one-lemma renderings** (for the rituals, divination and letters translators): *ṣwdt* `הַצַּיֶּדֶת`; *ḥmd*
+   `חָמַד`; *glṯ* `סַעַר` (vb `*סָעַר*`); *ġpy* `*הבחין*`; *šbr* `מקל`; *rmy* `רָמָה` "throw"; *rbd* `רָבַד`, *mrbd* `מרבד`;
+   *hwy* `*השתוקק*`; *rgbt* `*יִרְאָה*`; *brq* `ברק`, *rʿt* `רעם`, *tliyt* `ניצחון`; *knr* `כינור`, *rimt* `נבל`; *ysmsm*
+   `יפהפה`; *šir* `שְׁאֵר`; *l bl* "without" `בלי`; *pnn* `*עיוות*`; *bṯy* / *bṯt* `מביש` / `מבישה`; *mḫr* (II) `מוכס`,
+   *mḫr* (I) `מחיר`; *pḫr* (II) `פחר`; *ydy* (I) `ידה` (`מְיַדֶּה`); *dbb* (II) `*מזיק*`; *gḫṭ* `סילק`; *qṭr* `קיטור`;
+   *yʿl* `יעל`; *sk* (II) `סֹךְ`; *ẓm* `צום`; *miyt* `בִּצָּה`; *kšp* `מכשף`; *ḥbr* (II) `חובר`; *dʿt* (I) `דעת` (pl.
+   `דעות`), *dʿt* (II) `זיעה`; *mk* `מך`; *ʿlg* `גמגם`, *tʿlgt* `גמגום`; *ʿrm* `עָרוֹם`; *anšt* `אנושה`; *bn* (tD/L)
+   `התבונן`; *ṯb* L `שׁוֹבֵב`; *adn ilm rbm* `אֲדוֹן הָאֵלִים הָרַבִּים`; *mṯpṭ* (oracle) `משפט`; *yld* `ילד`; *nad* `נאד`;
+   *mr* (I) `מור`; *trḥ* `*פך*`; *ḫl* `חיל`; *mḥy* `מחה`; *ḥnn* `חֲנִינָה`; *nṣbt* `*חיבה*`; *dṯn* `דשן`; *nit*
+   `*כילף*`; *knt* `*יציבות*`; *ġdyn* `*מזון*`; *ndy* `נדה`; *i* `אִי`; *kbkb* `כוכב`; *qṣḥ* `קצח`; *ʿpʿp* `עפעף`; *ḥmm*
+   `חום`; *arbʿtm* `ארבעתיים`; *prṯt* `*רז*`; *nḫl* `נחל`; *tl* `תל`; *pslt* (II) `פסל`; *ḫlpn* `חליפה`; *hpk* `הפך`;
+   *ḥdr* `חדר`; *ank* `אנוכי`; *mlkt* `מלכה` (confirms §13.3); *ilht* `הָאֵלוֹת`; *qdm* D `קידם`; *yrtḥṣ* `יתרחץ` (as
+   §13.2's purification formula).
+2. **The colophon string** for any later Ilimilku colophon: `סופר: אִלִימִלְכּוּ הַשּׁוּבָּנִי, תלמיד אַתְנוּ־פּוּרְלִנִּי`
+   (1.6 VI:54–55, 1.17 VI:56, 1.179:40).
+3. **Collision – *ʿmd* / *alt*:** *ʿmd* (1.169:3) takes its cognate `עמוד`; *alt* "support" (1.2 III:17, 1.6 VI:27)
+   has `עמודי` and should move (e.g. `*כַּנֵּי*`, `*אדני*`) – the cognate keeps the word (guidelines §5.2).
+4. **Collision – *ḥnt*:** 1.17 I:16 renders *ḥnt* `בחנינתו`; this run gives *ḥnt il* `חַנּוֹת אֵל` (Ps 77:10's own form)
+   and *ḥnn* (1.65:6) `חֲנִינַת`. Proposed: 1.17 I:16 → `בחַנּוֹתוֹ`, so each lemma keeps its own cognate.
+5. **Gate quirk (not blocking now):** the `גד` gate reads `בגד` "garment" as ב־גד (1.92:25 draft); `בֶּגֶד` is
+   licensed only through *npṣ*. A later translator who needs `בגד` for *npṣ*-free lines (e.g. a ritual's garments)
+   will meet it: exempt the whole word `בגד` / `בגדי` / `בגדיו` from the `גד` gate.
+6. **renderings §9's 1.169:10 test string** (`חוברים, ונער? יודעים – לך`) no longer matches the drafted line
+   (`חוברים, ועלם?, דעות – לך!`): *ġlm* is `עלם` by §4.2, and `יודעים` would read *dʿt* as a participle; the gate test
+   itself still passes.
+
+### Lessons for the guidelines
+
+- **CUC's machine parse of the short charms defaults to the wrong homonym in exactly the words that carry the
+  meaning** (*tṯb* as the Hurrian god Teššub, *ʿṯtrt* always TN (II), *dtn* split into *d* "of", *bty* "house", *bl*
+  "beer", *nn* a personal name): read every DN/TN and every functor parse against the line's sense before translating.
+- **Quotations from memory still slip in under time pressure** (two of ≈ 90 here): the print-first rule must be
+  followed even for a "well-known" verse in a note.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
@@ -862,3 +1067,130 @@ Generated by `../build_parallels_index.py` from the **הקבלה** bullets of th
 | 8 | tan . l šbm | את *תַּאן*? למחסום | `הֲיָם-אָנִי אִם-תַּנִּין כִּי-תָשִׂים עָלַי מִשְׁמָר` (איוב ז:יב) | equivalent | תנין שמושמים עליו משמר – **בתנאי התיקון** *tnn* |
 | 8 | tan . l šbm | את *תַּאן*? למחסום | `הֲתָשִׂים אַגְמֹן בְּאַפּוֹ; וּבְחוֹחַ תִּקֹּב לֶחֱיוֹ` (איוב מ:כו) | equivalent | כבילת הבריה הימית בפיה (`תָשִׂים` כמו *tšt*, 9) – **בתנאי התיקון**. |
 | 9 | tšt . trks | תשית, תרכוס | `תִּמְשֹׁךְ לִוְיָתָן בְּחַכָּה; וּבְחֶבֶל תַּשְׁקִיעַ לְשֹׁנוֹ` (איוב מ:כה) | equivalent | הבריה שלשונה נכבלת בחבל: לשונות (5) וכבילה (8–9) – **הקבלה של מוטיב**, לא של מלים. |
+
+### Parallels index (KTU 1.92)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 2 | ʿṯtrt ṣw⸢d⸣[t] | עַתְּתַרְת הַצַּיֶּדֶת | `וְצֵא הַשָּׂדֶה` (בראשית כז:ג) | cognate | יצחק שולח את עשו לצוד ציד בשדה, אותו שורש *ṣd* / `צוד` |
+| 2 | ʿṯtrt ṣw⸢d⸣[t] | עַתְּתַרְת הַצַּיֶּדֶת | `גִבֹּר צַיִד` (בראשית י:ט) | cognate | נמרוד, "גיבור ציד". אצלנו הציידת היא אלה. |
+| 3 | tlk b mdb⸢r⸣ | הלכה במדבר; | `וַיֵּשֶׁב בַּמִּדְבָּר וַיְהִי רֹבֶה קַשָּׁת` (בראשית כא:כ) | cognate | ישמעאל הצייד יושב במדבר; המדבר הוא מקום הציד בשני הסיפורים. |
+| 5 | w tglṯ thmt . ʿl | ו*סָעֲרָה* התהום; על | `וְחֹשֶׁךְ עַל פְּנֵי תְהוֹם` (בראשית א:ב) | cognate | *thmt* הוא `תְּהוֹם`, כאן תהום של מים במדבר (המעיין של 4), לא תהום קוסמית. |
+| 17 | k⸢ṯ⸣r ḥrš . ḫssm | כּוֹתַר, החָרָשׁ, חַסִּיס; | `כָּל חֹרֵשׁ נְחֹשֶׁת וּבַרְזֶל` (בראשית ד:כב) | cognate | *ḥrš* "חרש, אומן" הוא `חֹרֵשׁ` של תובל קין; כאן תוארו של אל המלאכה. |
+| 23 | […]⸢k⸣t b nġr krm | […]…ת, בנוצר הכרם; | `אֲנִי יְהוָה נֹצְרָהּ` (ישעיהו כז:ג) | cognate | `נֹצֵר` הכרם, אותו שורש ואותו מושא |
+| 23 | […]⸢k⸣t b nġr krm | […]…ת, בנוצר הכרם; | `כֶּרֶם חֶמֶר עַנּוּ לָהּ` (ישעיהו כז:ב) | cognate | "כרם חמר" שה' נוצר אותו. הצירוף *nġr krm* הוא מונח (DULAT: "שומרי הכרם"), ואצל ישעיהו הוא נעשה משל. |
+| 25 | […]⸢h⸣ . ⸢mḥtrt⸣ . ⸢pṯtm⸣ | […]…, *ירוקה* מפשתים; | `צֶמֶר וּפִשְׁתִּים` (משלי לא:יג) | cognate | *pṯtm* הוא `פִּשְׁתִּים`, בגדי הפשתן של האשה. |
+| 26 | […]⸢ʿlh⸣ . ušpġt tišr | […] עליה – *אוּשְׁפְּגַת*, תְּאַשּׁוּר?; | `שֵׁן בַּת אֲשֻׁרִים` (יחזקאל כז:ו) | cognate |  |
+| 26 | […]⸢ʿlh⸣ . ušpġt tišr | […] עליה – *אוּשְׁפְּגַת*, תְּאַשּׁוּר?; | `בְּרוֹשׁ תִּדְהָר וּתְאַשּׁוּר יַחְדָּו` (ישעיהו מא:יט) | cognate | *tišr* הוא `תְּאַשּׁוּר` / `אֲשֻׁרִים`, עץ יקר כחומר לקישוט. |
+| 29 | [b]⸢t⸣lt bʿl yḥmdnh . yrty | הבתולה – בעל חמד אותה; … | `אַל-תַּחְמֹד יָפְיָהּ בִּלְבָבֶךָ` (משלי ו:כה) | cognate | *ḥmd* הוא `חָמַד`, ובשני המקומות חמידת יופייה של אשה |
+| 29 | [b]⸢t⸣lt bʿl yḥmdnh . yrty | הבתולה – בעל חמד אותה; … | `לֹא תַחְמֹד אֵשֶׁת רֵעֶךָ` (שמות כ:יג) | cognate | אותו פועל, ומושאו אשה. |
+| 32 | [h]⸢b⸣ mn[x] . w yrmy ⸢q⸣rnh | […]… מ…, וְרָמָה את קרנו; | `קַרְנַיִם מִיָּדוֹ לוֹ` (חבקוק ג:ד) | cognate | `קֶרֶן` כקרן אור הנזרקת מיד האל; DULAT נותן ל־*qrn* גם "ברק". |
+| 32 | [h]⸢b⸣ mn[x] . w yrmy ⸢q⸣rnh | […]… מ…, וְרָמָה את קרנו; | `סוּס וְרֹכְבוֹ רָמָה בַיָּם` (שמות טו:א) | cognate | *rmy* הוא `רָמָה` "זרק". |
+| 35 | [ġr xxxxx a]⸢l t⸣tn l rbd | [הר …] אל תתן לִרְבּוֹד!" | `מַרְבַדִּים רָבַדְתִּי עַרְשִׂי` (משלי ז:טז) | cognate | *rbd* הוא `רָבַד`, הצעת המשכב לאהבה, כאן ושם. |
+| 36 | [p npš npš] bʿl thwyn | [ונפש, נפש] בעל *תשתוקק*, | `הַוַּת נַפְשׁוֹ` (מיכה ז:ג) | cognate | *hwy* "לרצות" הוא השורש של `הַוָּה`, התאווה, ובאותו צירוף עם "נפש". |
+| 37 | [hm brlt rk]b ʿrpt | [אוֹ תַּאֲוַת רוכב] העננים. | `הַשָּׂם-עָבִים רְכוּבוֹ` (תהלים קד:ג) | equivalent | *rkb ʿrpt* `רוֹכֵב הָעֲנָנִים` (`../renderings.md` §6.6), התואר של בעל; המקרא נותן אותו לה'. |
+
+### Parallels index (KTU 1.101)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1 | bʿl . yṯb . k ṯbt . ġr . hd . {k} | בַּעַל יושב כְּשֶׁבֶת הר; הַדַּד | `יְהוָה לַמַּבּוּל יָשָׁב; וַיֵּשֶׁב יְהוָה מֶלֶךְ לְעוֹלָם` (תהלים כט:י) | equivalent | האל יושב על כסאו, והישיבה מושווית לגאות המים (2, *k mdb*) |
+| 1 | bʿl . yṯb . k ṯbt . ġr . hd . {k} | בַּעַל יושב כְּשֶׁבֶת הר; הַדַּד | `הַר-צִיּוֹן יַרְכְּתֵי צָפוֹן` (תהלים מח:ג) | cognate | הר צפון (2). |
+| 3 | ġr . tliyt . šbʿt . brqm {. ṯ} | הר הניצחון: שבעה ברקים, | `וּבְרָקִים רָב וַיְהֻמֵּם` (תהלים יח:טו) | cognate | *brqm* הוא `בְּרָקִים`, כלי הנשק של האל הסוער |
+| 3 | ġr . tliyt . šbʿt . brqm {. ṯ} | הר הניצחון: שבעה ברקים, | `הַתְשַׁלַּח בְּרָקִים וְיֵלֵכוּ` (איוב לח:לה) | cognate |  |
+| 4 | ṯmnt . iṣr rʿt . ʿṣ brq . y[ry] | שמונה *אוצרות*? רעם; עץ ברק – [יוֹרֶה]. | `וַהֲקֵמֹנוּ עָלָיו שִׁבְעָה רֹעִים וּשְׁמֹנָה נְסִיכֵי אָדָם` (מיכה ה:ד) | equivalent | אותה תבנית מספרים, שבעה // שמונה |
+| 4 | ṯmnt . iṣr rʿt . ʿṣ brq . y[ry] | שמונה *אוצרות*? רעם; עץ ברק – [יוֹרֶה]. | `בְּרָקִים לַמָּטָר עָשָׂה וַיּוֹצֵא רוּחַ מֵאֹצְרֹתָיו` (ירמיהו י:יג) | cognate | ברקים ו"אוצרות" של האל הסוער, אם *iṣr* הוא `אוֹצָר` |
+| 4 | ṯmnt . iṣr rʿt . ʿṣ brq . y[ry] | שמונה *אוצרות*? רעם; עץ ברק – [יוֹרֶה]. | `וַיַּרְעֵם בַּשָּׁמַיִם יְהוָה` (תהלים יח:יד) | cognate | *rʿt* הוא `רַעַם`, אותו שורש. |
+| 5 | rišh . tply . ṭly . bn . ʿn⸢h⸣ | ראשו *מופלא*; טל – בין עיניו, | `שֶׁרֹּאשִׁי נִמְלָא טָל` (שיר השירים ה:ב) | cognate | ראשו של הדוד מלא טל; גם כאן טל על ראשו ובין עיניו של בעל, אל הגשם והטל. |
+| 7 | ⸢d⸣t . ʿlh . rišh . b glṯ . b š⸢mm⸣ | אשר עליו; ראשו בַּסַּעַר, בשמים. | `הַשָּׂם-עָבִים רְכוּבוֹ הַמְהַלֵּךְ עַל-כַּנְפֵי-רוּחַ` (תהלים קד:ג) | equivalent | האל בשמים, בתוך הסערה. |
+| 9 | [xxx] ⸢tm⸣kyn . ddm . lb⸢h⸣ [. xxx]⸢x⸣ | […] … דוֹדִים; ליבו […]… | `כִּי טוֹבִים דֹּדֶיךָ מִיָּיִן` (שיר השירים א:ב) | cognate | *dd* "אהבה" הוא `דּוֹדִים`. |
+| 15 | [x]⸢x⸣ [.] ⸢y⸣ṣq šmn . šlm . b ⸢ṣʿ⸣ [. trḥṣ] | […]…, הוּצַק שמן שָׁלוֹם בקערה; [רחצה] | `דִּשַּׁנְתָּ בַשֶּׁמֶן רֹאשִׁי` (תהלים כג:ה) | cognate | *šmn* `שֶׁמֶן` של כבוד ושלום |
+| 15 | [x]⸢x⸣ [.] ⸢y⸣ṣq šmn . šlm . b ⸢ṣʿ⸣ [. trḥṣ] | […]…, הוּצַק שמן שָׁלוֹם בקערה; [רחצה] | `כַּשֶּׁמֶן הַטּוֹב עַל-הָרֹאשׁ` (תהלים קלג:ב) | equivalent |  |
+| 17 | limm . tiḫd . knrh . b yd⸢h⸣ [. tšt] | הלאומים. אחזה כינורה בידה, [שָׁתָה] | `הוֹדוּ לַיהוָה בְּכִנּוֹר` (תהלים לג:ב) | cognate | *knr* הוא `כִּנּוֹר`, כלי השבח |
+| 17 | limm . tiḫd . knrh . b yd⸢h⸣ [. tšt] | הלאומים. אחזה כינורה בידה, [שָׁתָה] | `עוּרָה הַנֵּבֶל וְכִנּוֹר` (תהלים נז:ט) | cognate | הכינור והנבל יחד, כמו כאן (17–18). |
+
+### Parallels index (KTU 1.133)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 3 | npš . lbim | נפש לְבִיא | `אֲשֶׁר הִרְחִיב כִּשְׁאוֹל נַפְשׁוֹ וְהוּא כַמָּוֶת וְלֹא יִשְׂבָּע` (חבקוק ב:ה) | cognate | ה"נפש" הרחבה שאינה שבעה, והמוות עצמו (`כַמָּוֶת`) כמשל |
+| 3 | npš . lbim | נפש לְבִיא | `לָכֵן הִרְחִיבָה שְּׁאוֹל נַפְשָׁהּ וּפָעֲרָה פִיהָ לִבְלִי חֹק` (ישעיהו ה:יד) | cognate | הנפש־הגרון של השאול. |
+| 4 | thw . w npš | תֹּהוּ, ונפש | `וּבְתֹהוּ יְלֵל יְשִׁמֹן` (דברים לב:י) | cognate | *thw* הוא `תֹּהוּ`, המדבר השומם, מקומו של הלביא. |
+| 8 | ʿn . kḏd . aylt | עין – כעדר אַיָּלוֹת; | `כְּאַיָּל תַּעֲרֹג עַל-אֲפִיקֵי-מָיִם כֵּן נַפְשִׁי תַעֲרֹג אֵלֶיךָ אֱלֹהִים` (תהלים מב:ב) | equivalent | הצמא של האיילה למים כמשל לכיסופי ה"נפש"; כאן הוא משל לתאוות המוות. |
+
+### Parallels index (KTU 1.96)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1 | ʿnn . hlkt . w šnwt | העין – הולכת ו*נעתקת*, | `אַל-תִּלְחַם אֶת-לֶחֶם רַע עָיִן` (משלי כג:ו) | equivalent | "רע העין", מי שעינו רעה וקנאית. |
+| 2 | tp . aḫh . k nʿm . aḫh . {xxx} | *מראה* אחיה – כי נעים אחיה, | `וְרָעָה עֵינְךָ בְּאָחִיךָ הָאֶבְיוֹן` (דברים טו:ט) | equivalent | העין הרעה פונה דווקא אל האח |
+| 2 | tp . aḫh . k nʿm . aḫh . {xxx} | *מראה* אחיה – כי נעים אחיה, | `תֵּרַע עֵינוֹ בְאָחִיו` (דברים כח:נד) | equivalent | עין רעה באח, ומיד אחר כך אכילת בשר (כח:נה; ראו 3). |
+| 3 | k ysmsm . tspi . širh | כי יְפֵהפֶה – טרפה את שארו, | `וַאֲשֶׁר אָכְלוּ שְׁאֵר עַמִּי` (מיכה ג:ג) | cognate | *šir* הוא `שְׁאֵר`, הבשר הנאכל |
+| 3 | k ysmsm . tspi . širh | כי יְפֵהפֶה – טרפה את שארו, | `מִבְּשַׂר בָּנָיו אֲשֶׁר יֹאכֵל` (דברים כח:נה) | equivalent | אכילת בשר הקרובים, אחרי שהעין "רעה באחיו". |
+| 6 | bty . ʿn bṯt . tpnn | המביש, עין המבישה – *תעוות*. | `נִרְדָּם בַּקָּצִיר בֵּן מֵבִישׁ` (משלי י:ה) | cognate | *bṯy* מן השורש *bṯ* "בוש", כמו `מֵבִישׁ`, "העושה מעשה של בושה". |
+
+### Parallels index (KTU 1.169)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1 | ydy . dbbm . d ġzr{m .} . tgḫṭk . r⸢g⸣[m] | מְיַדֶּה *מזיקים* של הגיבור: "תסלק אותך מילת | `מִפַּחַד לָיְלָה מֵחֵץ יָעוּף יוֹמָם; מִדֶּבֶר בָּאֹפֶל יַהֲלֹךְ מִקֶּטֶב יָשׁוּד צָהֳרָיִם` (תהלים צא:ה–ו) | equivalent | המזיקים הלא נראים שמפניהם מגינים הלחש והמזמור. |
+| 3 | k . qṭr . urbtm . k bṯn . ʿmdm | כקיטור מֵאֲרוּבָּה, כפתן מן העמודים, | `וּכְעָשָׁן מֵאֲרֻבָּה` (הושע יג:ג) | cognate | אותה תמונה: מה שנעלם כעשן היוצא מן הארובה; *urbt* הוא `אֲרֻבָּה` ו־*qṭr* הוא `קִיטוֹר` (המלה של הושע היא `עָשָׁן`). |
+| 4 | k yʿlm . ẓrh . k lbim . skh | כַּיְּעֵלִים אל גֵּוּוֹ, כלביאים אל סוּכּוֹ! | `יֶאֱרֹב בַּמִּסְתָּר כְּאַרְיֵה בְסֻכֹּה` (תהלים י:ט) | cognate | *sk* הוא `סֹךְ`, המאורה של האריה, אותו צירוף. |
+| 5 | ḫṭ . nqh . u qrb . ḫṭ . tḫṭa . l gbk | השרביט *מוכן*, או קרוב השרביט: *תחטא* לגבך; | `קֹלֵעַ בָּאֶבֶן אֶל הַשַּׂעֲרָה וְלֹא יַחֲטִא` (שופטים כ:טז) | cognate | *ḫṭʾ* הוא `חטא` במובנו הראשון, "להחטיא את המטרה". |
+| 7 | ẓm . tšt . b ḫlṣ . bl . ṣml . b mrmt | צום תָּשִׁית, ב*לחץ*?, בלי …, ב*מרום*; | `וַיָּצָם דָּוִד צוֹם` (שמואל ב יב:טז) | cognate | *ẓm* הוא `צוֹם`, הצום על חולה (ילדו של דוד). |
+| 9 | kšpm . dbbm . ygrš . ḥrn | מכשפים, *מזיקים* – יְגָרֵשׁ חוֹרָן; | `מְכַשֵּׁפָה לֹא תְחַיֶּה` (שמות כב:יז) | cognate | *kšp* הוא `מְכַשֵּׁף`, אותו שם עצם |
+| 9 | kšpm . dbbm . ygrš . ḥrn | מכשפים, *מזיקים* – יְגָרֵשׁ חוֹרָן; | `קֹסֵם קְסָמִים מְעוֹנֵן וּמְנַחֵשׁ וּמְכַשֵּׁף` (דברים יח:י) | cognate | המכשף ברשימת הנאסרים, וכאן ברשימת המגורשים (9–10). |
+| 10 | ḥbrm . w ġlm . dʿtm . lk | חוברים, ועלם?, דעות – לך! | `וְחֹבֵר חָבֶר; וְשֹׁאֵל אוֹב וְיִדְּעֹנִי` (דברים יח:יא) | cognate | *ḥbr* הוא `חֹבֵר`, אחד מן הנאסרים, אחרי המכשף של דברים יח:י – בסדר זה גם כאן (9–10). |
+| 11 | lẓtm . al . tmk . al . tʿlg | ב*חומרה*: אַל תָּמוּךְ, אל תגמגם; | `וּלְשׁוֹן עִלְּגִים תְּמַהֵר לְדַבֵּר צָחוֹת` (ישעיהו לב:ד) | cognate | *ʿlg* "לגמגם" הוא השורש של `עִלֵּג`. |
+| 13 | il . yštk . ʿrm . il . yštk | אֵל ישיתך עָרוֹם?, אֵל ישיתך | `פֶּן אַפְשִׁיטֶנָּה עֲרֻמָּה וְהִצַּגְתִּיהָ כְּיוֹם הִוָּלְדָהּ` (הושע ב:ה) | equivalent | האל מעמיד את המאשימה עירומה |
+| 13 | il . yštk . ʿrm . il . yštk | אֵל ישיתך עָרוֹם?, אֵל ישיתך | `עָרֹם יָצָתִי מִבֶּטֶן אִמִּי` (איוב א:כא) | cognate | *ʿrm* הוא `עָרֹם`. |
+| 15 | l bn . adm . b anšt . npẓl | לבן אָדָם – באנושה *הוכרע*; | `בֶּן אָדָם עֲמֹד עַל רַגְלֶיךָ` (יחזקאל ב:א) | cognate | *bn adm* הוא `בֶּן אָדָם`, האדם היחיד מול האל |
+| 15 | l bn . adm . b anšt . npẓl | לבן אָדָם – באנושה *הוכרע*; | `אָנוּשׁ חִצִּי בְלִי פָשַׁע` (איוב לד:ו) | cognate | *anšt* מן השורש של `אָנוּשׁ`, מכה שאין לה מרפא. |
+
+### Parallels index (KTU 1.124)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 2 | ilm . rbm . ʿm dtn | הָאֵלִים הָרַבִּים אל דִּתָּן, | `כִּי יְהוָה אֱלֹהֵיכֶם הוּא אֱלֹהֵי הָאֱלֹהִים וַאֲדֹנֵי הָאֲדֹנִים` (דברים י:יז) | cognate | "אדון" מעל האלים (בעברית `אֲדֹנֵי הָאֲדֹנִים`; כאן *adn ilm rbm*). |
+| 3 | w yšal . m⸢ṯ⸣pẓ . y⸢l⸣d | ושאל משפט הילד. | `וְשָׁאַל לוֹ בְּמִשְׁפַּט הָאוּרִים לִפְנֵי יְהוָה` (במדבר כז:כא) | cognate | אותו צירוף, *šʾl* + *mṯpṭ*, `שָׁאַל … מִשְׁפָּט`: פנייה לסמכות עליונה כדי לקבל הכרעה |
+| 3 | w yšal . m⸢ṯ⸣pẓ . y⸢l⸣d | ושאל משפט הילד. | `לְכוּ דִרְשׁוּ בְּבַעַל זְבוּב אֱלֹהֵי עֶקְרוֹן אִם אֶחְיֶה מֵחֳלִי זֶה` (מלכים ב א:ב) | equivalent | שאלה של אל על מחלה. |
+| 5 | tʿny . ⸢nad⸣ . ⸢mr⸣ . ⸢q⸣ḥ | "תענה: נאד מור קח, | `שִׂימָה דִמְעָתִי בְנֹאדֶךָ` (תהלים נו:ט) | cognate | *nad* הוא `נֹאד` |
+| 5 | tʿny . ⸢nad⸣ . ⸢mr⸣ . ⸢q⸣ḥ | "תענה: נאד מור קח, | `מֹר-וַאֲהָלוֹת קְצִיעוֹת` (תהלים מה:ט) | cognate | *mr* הוא `מֹר` |
+| 5 | tʿny . ⸢nad⸣ . ⸢mr⸣ . ⸢q⸣ḥ | "תענה: נאד מור קח, | `קְחוּ דְּבֶלֶת תְּאֵנִים` (מלכים ב כ:ז) | equivalent | מרשם של ריפוי בציווי "קחו", מפי איש האל. |
+| 6 | w št . ⸢b⸣ [b]⸢t⸣ . ⸢ḥrn⸣ . ⸢tr⸣ḥ | ושית בבית חוֹרָן; *פך* | `וַיִּקַּח שְׁמוּאֵל אֶת פַּךְ הַשֶּׁמֶן` (שמואל א י:א) | equivalent | פך קטן לשמן או לבושם. |
+| 10 | hy . ⸢ḫ⸣lh . w ym⸢ġ⸣ | היא – חִילָהּ." והגיע | `חִיל אָחַז יֹשְׁבֵי פְּלָשֶׁת` (שמות טו:יד) | cognate | *ḫl* הוא `חִיל`, הפלצות והכאב (בעיקר של יולדת). |
+| 14 | dtn . btn . mḥ⸢y⸣ | דִּתָּן: "*פנים* מְחֵה | `כַּאֲשֶׁר יִמְחֶה אֶת הַצַּלַּחַת מָחָה` (מלכים ב כא:יג) | cognate | *mḥy* הוא `מָחָה` במובנו הפשוט, "ניגב". |
+| 15 | l dg . ⸢w⸣ l kl⸢b⸣ | לדג ולכלב, | `וְשִׁלַּח אֶת הַצִּפֹּר הַחַיָּה עַל פְּנֵי הַשָּׂדֶה` (ויקרא יד:ז) | equivalent | הטומאה מועברת אל בעל חיים ומשולחת איתו. |
+
+### Parallels index (KTU 1.179)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 4 | […]⸢x⸣ṯrt . hm škb . ʿl . t⸢hm⸣ | […]…תרת; אם שכב על תהום, | `בִּרְכֹת שָׁמַיִם מֵעָל בִּרְכֹת תְּהוֹם רֹבֶצֶת תָּחַת` (בראשית מט:כה) | cognate | *thm* הוא `תְּהוֹם`, ועל "תהום" שוכבים (`רֹבֶצֶת`); בשורה 9 גם השמים והתהום יחד. |
+| 5 | […]šk . qṣḥm . ʿpʿpk | […]…ך, קצח – עפעפיך; | `כִּי בַמַּטֶּה יֵחָבֶט קֶצַח וְכַמֹּן בַּשָּׁבֶט` (ישעיהו כח:כז) | cognate | *qṣḥ* הוא `קֶצַח` |
+| 5 | […]šk . qṣḥm . ʿpʿpk | […]…ך, קצח – עפעפיך; | `עֵינָיו יֶחֱזוּ עַפְעַפָּיו יִבְחֲנוּ בְּנֵי אָדָם` (תהלים יא:ד) | cognate | *ʿpʿp* הוא `עַפְעַף`. |
+| 8 | […]⸢k⸣bkb . kbkbm . al . kbkb | […]כוכב, כוכבים; אַל, כוכב, | `מִמַּעַל לְכוֹכְבֵי אֵל אָרִים כִּסְאִי` (ישעיהו יד:יג) | equivalent | הכוכבים כאלים, "כוכבי אֵל", כמו "כוכב בעל", "כוכב כותר" כאן (10–11) |
+| 8 | […]⸢k⸣bkb . kbkbm . al . kbkb | […]כוכב, כוכבים; אַל, כוכב, | `הַכּוֹכָבִים מִמְּסִלּוֹתָם נִלְחֲמוּ עִם סִיסְרָא` (שופטים ה:כ) | equivalent | הכוכבים פועלים כצבא שמים. |
+| 9 | […]dm . kbkb . šmm w thm | […] דם?, כוכב שמים ותהום; | `בִּרְכֹת שָׁמַיִם מֵעָל בִּרְכֹת תְּהוֹם רֹבֶצֶת תָּחַת` (בראשית מט:כה) | equivalent | הצמד שמים // תהום (DULAT קורא כאן *šmm* ו־*thm* כשמות אלים: "השמים" ו"התהום"). |
+| 14 | […]rṯy . dʿt . my . k qdš | […]… רפשי, זיעה; מי כקודש? | `מִי כָּמֹכָה נֶאְדָּר בַּקֹּדֶשׁ` (שמות טו:יא) | equivalent | שאלת השבח "מי כ־", עם הקודש |
+| 14 | […]rṯy . dʿt . my . k qdš | […]… רפשי, זיעה; מי כקודש? | `בְּזֵעַת אַפֶּיךָ תֹּאכַל לֶחֶם` (בראשית ג:יט) | cognate | *dʿt* הוא `זֵעָה` (הערה בלבד: ההקשר אחר, אבל הלחם והזיעה סמוכים כאן, 13–14). |
+| 15 | […]⸢x⸣m . ʿbd . ṭl . arbʿtm | […]…ם, עֶבֶד טל, ארבעתיים; | `וְאֶת הַכִּבְשָׂה יְשַׁלֵּם אַרְבַּעְתָּיִם` (שמואל ב יב:ו) | cognate | *arbʿtm* הוא `אַרְבַּעְתַּיִם`, "פי ארבעה", באותה צורה זוגית. |
+| 31 | […]⸢r⸣ḥq . abn . l abn . w pslt . l pslt | […] רחק – אבן מאבן, ופסל מפסל; | `מִטֶּרֶם שׂוּם אֶבֶן אֶל אֶבֶן בְּהֵיכַל יְהוָה` (חגי ב:טו) | equivalent | "אבן אל אבן" של בניין המקדש; כאן, להפך, ההרחקה של אבן מאבן – פירוק. |
+| 33 | […]ʿrb . ḥrn . bth . ytn . gh . w . yṣḥ . m⸢x⸣ b bt | […] נכנס חוֹרָן לביתו; נתן קולו וצווח: "…, בבית | `וַיִּתֵּן אֶת קֹלוֹ בִּבְכִי` (בראשית מה:ב) | equivalent | "נתן קולו" כפתיחה לקריאה. |
+| 34 | [xxx]⸢x⸣ ḥdr . tʿny . ank mlkt . mntn . mrbdh ytn | […]… חדר." ענתה: "אנוכי, המלכה – מנתנו, מרבדו ייתן, | `מַרְבַדִּים רָבַדְתִּי עַרְשִׂי` (משלי ז:טז) | cognate | *mrbd* הוא `מַרְבַד`, כיסוי המשכב. |
+| 35 | [xxx]nh . ⸢w⸣ ḫlm aṯt . iṯt [.] ⸢k⸣ yṯnyn . bn . ʿnm | […]…, וחילי אישה יש, כי ישנה בין העיניים; | `חִיל כַּיּוֹלֵדָה` (ירמיהו ו:כד) | cognate | *ḫl* "חיל" הוא כאב היולדת, כאן "חילי אישה". |
+| 36 | [xxx]⸢x⸣r . hpkm . ahp⸢k⸣ . lbš w ahpkn . ḫlpn | […]…: הפוך אהפוך לבוש, ואהפכנו (ל)חליפה." | `לְכֻלָּם נָתַן לָאִישׁ חֲלִפוֹת שְׂמָלֹת` (בראשית מה:כב) | cognate | *ḫlpn* מן השורש של `חֲלִיפָה`, בגד להחלפה. |
+| 38 | [xxx]n . nrt . il . špš . l ymt . špš | […]…, נר אֵל, שַׁפְּשׁ, לימות שַׁפְּשׁ; | `יִירָאוּךָ עִם שָׁמֶשׁ וְלִפְנֵי יָרֵחַ דּוֹר דּוֹרִים` (תהלים עב:ה) | equivalent | "ימות השמש": זמן שאין לו סוף (גם 1.108:26 `ימות שַׁפְּשׁ ויָרִחַ`). |
+| 39 | [xxx] ḥnt . il . hn . ksmḥṯ . l mlkt mntn | […] חַנּוֹת אֵל; הנה …, למלכה – מנתנו. | `הֲשָׁכַח חַנּוֹת אֵל אִם-קָפַץ בְּאַף רַחֲמָיו סֶלָה` (תהלים עז:י) | cognate | *ḥnt il* הוא `חַנּוֹת אֵל`, אותו צירוף בדיוק, ואותו "אֵל". |
+
+### Parallels index (KTU 1.65)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 2 | dr b⸢n⸣ il | דור בני אֵל, | `הָבוּ לַיהוָה בְּנֵי אֵלִים` (תהלים כט:א) | cognate | "בני אלים" כמשפחת האל. |
+| 3 | mpḫrt bn il | קהל בני אֵל, | `אֱלֹהִים נִצָּב בַּעֲדַת-אֵל` (תהלים פב:א) | equivalent | אספת האלים סביב אֵל. |
+| 6 | ḥnn il | חֲנִינַת אֵל, | `אֵל רַחוּם וְחַנּוּן` (שמות לד:ו) | cognate | האל הנקרא בשם תכונתו, `חַנּוּן`, מאותו שורש |
+| 6 | ḥnn il | חֲנִינַת אֵל, | `יָאֵר יְהוָה פָּנָיו אֵלֶיךָ וִיחֻנֶּךָּ` (במדבר ו:כה) | equivalent | החן והשלום (8) של האל, באותו סדר. |
+| 8 | šlm il | שְׁלוֹם אֵל, | `יִשָּׂא יְהוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם` (במדבר ו:כו) | equivalent | השלום כמתנת האל, אחרי החן (6). |
+| 13 | b nit il | ב*כילף* אֵל, | `בְּכַשִּׁיל וְכֵילַפּוֹת יַהֲלֹמוּן` (תהלים עד:ו) | equivalent | כלי ההכאה של הגרזן. |
+| 15 | b dṯn il | בדשן אֵל, | `וְעוֹלָתְךָ יְדַשְּׁנֶה סֶלָה` (תהלים כ:ד) | cognate | *dṯn* הוא `דֶּשֶׁן`, השומן של הקורבן; ובאותו פסוק (`עוֹלָתְךָ`) – הקורבן הנשרף, כמו *šrp* ב־16. |
+| 19 | [b ṣ]⸢d⸣ [i]⸢l⸣ | [בציד אֵל]. | `וְצֵא הַשָּׂדֶה` (בראשית כז:ג) | cognate | יציאה לציד; *ṣd* הוא `צַיִד`. |
+
+### Parallels index (KTU 1.93)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1 | arḫ . td . rgm . b ġr | פרה תְּנַדֶּה מילה בהר; | `הָלְכוּ הָלֹךְ וְגָעוֹ וְלֹא סָרוּ יָמִין וּשְׂמֹאול` (שמואל א ו:יב) | equivalent | הפרות הגועות בדרכן |
+| 1 | arḫ . td . rgm . b ġr | פרה תְּנַדֶּה מילה בהר; | `גַּם בַּהֲמוֹת שָׂדֶה תַּעֲרוֹג אֵלֶיךָ` (יואל א:כ) | equivalent | קול הבהמה כפנייה אל האל. |
+| 5 | šmʿ ly . ypš . ⸢i⸣ | שמע לי! …; אִי! | `אִי לָךְ אֶרֶץ שֶׁמַּלְכֵּךְ נָעַר` (קהלת י:טז) | cognate | *i* הוא `אִי` (מלת קינה). |

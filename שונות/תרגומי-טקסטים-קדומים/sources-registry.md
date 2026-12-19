@@ -198,6 +198,7 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 | `TLHdig/CTH-321/` | The Illuyanka myth, KBo 3.7 etc., from TLHdig 0.3 (Zenodo 10.5281/zenodo.20328284, **CC BY 4.0**); the 74 MB zip is git-ignored (recipe in `fetch-recipes.tsv`), the CTH 321 files committed. The Hittite run (run 6) uses the same zip. |
 | `VedaWeb/rv_1.032--zurich.tsv` | Rigveda 1.32, the Zurich text and morphology layer (**CC BY 4.0**), extracted by `dossier_tools.py rvtsv` from VedaWeb's `rv_book_01.tei` (ignored: `VedaWeb/*.tei`). |
 | `VedaWeb/rv_2.001…043--zurich.tsv` | The whole of Rigveda Book 2, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert` from `rv_book_02.tei` (Round 8 run 3; 1,694 pādas – the converter now reads pādas `a`–`j`). |
+| `VedaWeb/rv_3.001…062--zurich.tsv` | The whole of Rigveda Book 3, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert RV3` from `rv_book_03.tei` (Round 9 run 1; 2,357 pādas = the TEI's `_zur_` lines). |
 | `VedaWeb/rv_7.001…104--zurich.tsv` | The whole of Rigveda Book 7, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert` from `rv_book_07.tei` (Round 7 run 1). |
 | `Bugge-1867--Saemundar-Edda/hymis.html` | *Hýmiskviða* from Bugge 1867 (PD), `etext.old.no`. |
 | `Wikisource-zh--Kojiki/kojiki-jokan.html` | *Kojiki* Book 1 from zh.wikisource (PD text; page CC BY-SA). The Wikimedia API answered 429 to scripts once; the saved page serves. |
@@ -209,6 +210,7 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 | `AED-TEI/` | **BASE TEXT.** AED-TEI (Schweitzer 2019: the TLA's January 2018 snapshot as TEI; **CC BY-SA 4.0, committed**), fetched per text from `raw.githubusercontent.com/simondschweitzer/aed-tei/master/files/<ID>.xml` (+ `_st`, `_wt`): Amenemope (pBM EA 10474 + five older witnesses), Merikare (three witnesses), the Heavenly Cow (Seti I, Tutankhamun, Ramesses VI), PT 571, 486, 527, 600, pWestcar, the Bremner-Rhind Apophis books. The table of folders and TLA IDs is in its README. `zenodo.org` was unreachable on 2026-10-23 (raw GitHub sufficed); `dictionary.xml` is not on GitHub (use the TLA lemma ids and the `_wt` glosses). **Never scrape the live TLA** (decoy page for crawlers). |
 | `AED-TEI/` (Round 5 run 6, 2026-10-31) | **BASE TEXT** of the tales and BD 125, the same way (raw GitHub, per text, `<ID>.xml` + `_st` + `_wt`): the Two Brothers (pD'Orbiney), Sinuhe (R, B, the Ashmolean ostracon), the Shipwrecked Sailor (pPetersburg 1115), BD 125 (pNu, pJuja, pMaiherperi); pWestcar (already here) in full. IDs from `concordance_name_text_id.csv` (repo root). CC BY-SA 4.0, committed. |
 | `AED-TEI/` (Round 6 run 2, 2026-11-06) | **BASE TEXT** of the Book of the Dead of Nu whole and BD 175, the same way (raw GitHub, per text, `<ID>.xml` + `_st` + `_wt`; the IDs from the repository's `concordance_name_text_id.csv`, titles `pLondon BM EA 10477 (pNu)//Tb NNN`): `BD--pNu-BM-EA-10477/` (the other 135 texts of pNu, 1,778 lines) and `BD-175--pCha-Turin-8438/` (65). **The plan said "on disk": only BD 125 was.** The papyrus's order is not in AED (each chapter is its own text): taken from the Bonn Totenbuch-Projekt's object record (`totenbuch.awk.nrw.de/objekt/tm134299`, "Inhalt"; an object page is plain HTML though the site's lists load by JavaScript, and its IDs run alphabetically by collection; the British Museum's collection pages refuse scripts, 403), matched to AED in `egypt_tools.py` `NU_ORDER`. |
+| `AED-TEI/` (Round 9 run 4, 2026-11-16) | **BASE TEXT** of the Instructions, the same way (raw GitHub, `<ID>.xml` + `_st` + `_wt`; IDs from `concordance_name_text_id.csv`): pPrisse (Kagemni, Ptahhotep P) with Ptahhotep L1, L2, C; pSallier II (Amenemhat, Khety, the Nile hymn) with pMillingen, pChester Beatty V, pAnastasi VII; Any (pBoulaq 4, pDeM 1 and ten more witnesses); Neferti (pPetersburg 1116B); Khakheperreseneb (BM EA 5645, oCairo JE 50249) – 26 texts, table in the README. Khety's 18 other witnesses, Neferti's ostraca and the Nile hymn's ostraca are in AED, not downloaded. CC BY-SA 4.0, committed. |
 | `AED-TEI/PT--Unas/`, `PT--Unas-parallels/` (Round 8 run 1, 2026-11-13) | **BASE TEXT** of the Pyramid Texts of Unas (`חכמה-ובריאה-במצרים/10-…`), the same way (raw GitHub, per text, `<ID>.xml` + `_st` + `_wt`): 145 Unas records (the TLA's `bbawpyramidentexte`, dated Unas; PT 219 has no date but Unas's columns) and 73 records of later pyramids (Teti, Pepi I, Merenre, Pepi II, Queen Neith) for the spells the TLA did not record from Unas's walls. Chosen and cut at Allen 2013's line boundaries by `10-…/make_composite.py` into `10-…/composite-UN.tsv` (renderings §13.1). To survey all 1,378 PT records: their ids from `concordance_name_text_id.csv` (prefix `bbawpyramidentexte:`). CC BY-SA 4.0, committed. |
 | `Allen-2013--New-Concordance-of-the-Pyramid-Texts/` | J. P. Allen, *A New Concordance of the Pyramid Texts* I (Brown 2013; free PDF from `isac-idb-static.uchicago.edu`, ©): the occurrences (wall codes, Sethe's columns) and the line-by-line transcription of every spell. **Git-ignored** (its own `.gitignore`; recipe + manifest item); `egypt_tools.py allen-convert` parses it into a local JSON. Used for the Unas line division and numbering, the wall order, the check of every line (`data UN…`), and 58 lines AED lacks (siglum A; never reproduced in the files). |
 | `El-Hawary-2010--Wortschoepfung--OBO-243/` | **BASE TEXT** of the Memphite Theology (not in AED): El Hawary 2010 (OBO 243, ZORA open access, ©). The PDF, its text layer, his German and notes are git-ignored (recipes); **`memphite-transliteration.tsv` (committed) is our transcription of his transliteration from the page images** (the text layer garbles ḥ ḫ ẖ ḏ ṯ ꜣ ꜥ), 88 rows, by an agent, checked against the text layer. |
@@ -244,19 +246,26 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 - **Not used (©, records only):** Hoffner 1997 (*The Laws of the Hittites*), Süel 1985, Taggar-Cohen 2006, Miller 2013 (WAW 31), Mouton 2016, Christiansen 2006 (StBoT 48), Bawanypeck 2005; Neufeld 1951 (English and Hebrew, not reached); Singer 2009 (`החתים ותרבותם`, Hebrew).
 
 ### 4.4w Vedic and Avestan: the Rigveda, the Brāhmaṇas, the Mahābhārata, the Kaṭha Upaniṣad, the Vīdēvdād (`הוודה-והאווסטה/`; Round 5 run 1, 2026-10-30)
-- **VedaWeb** (`sources/VedaWeb/`): the Rigveda TEI, books 1, 2, 7, 10 (git-ignored; book 2 added in Round 8 run 3); per hymn the **Zurich text and
+- **VedaWeb** (`sources/VedaWeb/`): the Rigveda TEI, books 1, 2, 3, 7, 10 (git-ignored; book 2 added in Round 8 run 3, book 3 in Round 9 run 1); per hymn the **Zurich text and
   morphology** (CC BY 4.0) as committed TSVs (`rv_<B>.<HHH>--zurich.tsv`), and the translation layers (Griffith,
   Grassmann – PD; Geldner, Elizarenkova – ©) as local TSVs. Made by `הוודה-והאווסטה/vedic_tools.py convert`.
 - **TITUS** mirror `titus.fkidg1.uni-frankfurt.de` (`sources/TITUS/`): Weber's accented ŚB (1.2, 1.8) and Aufrecht's AB
   (7.13–18 = pages ab236–241); **no republication** → git-ignored; the only accessible e-text of the AB (GRETIL has none).
 - **GRETIL** (`sources/GRETIL/`): MBh 3 (BORI; "reference only", ignored), ŚB 1 (unaccented; ignored), the Kaṭha TEI
   (CC BY-NC-SA, committed with its TSV `katha_1-6.tsv`, the whole text; it does have KU 2.15 – the old converter dropped it: Round 7 run 3).
+- **DCS** (`sources/DCS/`, 2026-12-19, Round 9 run 3): Hellwig's Digital Corpus of Sanskrit on GitHub
+  (`OliverHellwig/sanskrit`, `dcs/data/conllu`; **CC BY 4.0**): the analysed text with lemma and morphology per word of
+  the AB 7–8, the Kena (= JUB 4.18–21), the Kauṣītaki (= Śāṅkhāyana Āraṇyaka 3–6), the Taittirīya, Aitareya and Muṇḍaka
+  Upaniṣads – committed TSVs, raw CoNLL-U git-ignored. **The open way around TITUS** for Vedic prose: DCS holds most of
+  the Brāhmaṇas, Āraṇyakas and Upaniṣads (list: `git ls-tree` of the repo). It omits passages now and then – compare with
+  a translation (`sources/DCS/README.md`). GRETIL (2026-12-19) also has the Īśā, Praśna, Māṇḍūkya and Śvetāśvatara TEIs
+  (committed), but not the Kena, Muṇḍaka, Kauṣītaki or AB.
 - **CAB** (`sources/CAB/`): the Avestan linguistic corpus (Vd 2 complete, Geldner's numbering; licence "CC" without a
   version → ignored) and the online dictionary API (`dictionary-data.xql`, op `word|search|glossary|lemma-words`: per-form
   analyses with Bartholomae's lemmas).
 - **Dictionaries** (`sources/Sanskrit-lexicon--csl-orig/`): Monier-Williams and Grassmann from csl-orig on GitHub raw (the
   Cologne site answers 403); ignored, per word.
-- **Rank 3** (`sources/Jamison--Rigveda-commentary/`, ©, ignored): Jamison's online commentary (2026-09 version), PDFs + **Book II** (`II-9-25-26.pdf` / `.txt`) added in Round 8 run 3.
+- **Rank 3** (`sources/Jamison--Rigveda-commentary/`, ©, ignored): Jamison's online commentary (2026-09 version), PDFs + **Book II** (`II-9-25-26.pdf` / `.txt`) added in Round 8 run 3. **Book III** (`III-9-25-26.pdf` / `.txt`) fetched in Round 9 run 1 (2026-11-15); **since December 2026 the site answers scripted requests with a CrowdSec bot challenge** (a fresh VM cannot restore the PDFs: not worked around – the later parts of Book 3 were checked with `tr` and the dictionaries only).
   Book 7 is complete since Round 7 run 1: `VII.1–55-9-25-26.pdf` / `.txt` added (2026-11-09; recipe + manifest items).
   text; (`sources/Archive-org--PD-translations/`, ignored): Eggeling SBE 12, Keith HOS 25, Darmesteter SBE 4, Hume 1921,
   Ganguli vols. 2–3, Bartholomae 1904 (OCR text).
@@ -319,6 +328,7 @@ bibliography ids resolve at `/api/bibliography/<id>` (RN262 = Westenholz 1997, R
 
 
 ### 4.4z The Old Babylonian school canon: the Decad and the Tetrad (`קנון-בית-הטבלה/`; Round 8 run 2, 2026-11-13)
+- **`ETCSL/2.4.2.02--Shulgi-B/`, `2.4.2.03--Shulgi-C/`, `2.4.2.04--Shulgi-D/`, `2.4.2.05--Shulgi-E/`, `2.4.2.24--Shulgi-X/`, `2.4.1.1--Death-of-Ur-Namma/`** (2026-11-15, Round 9 run 2; CC BY-NC-SA, committed): c- and t-XML from the local OTA 2518 zip, converted with `tools/etcsl2md.py`; base texts (rank 1) of `אגדות-מלכים/` projects 12–13 (the Death of Ur-Namma has two versions: Nibru, and Susa in segments A–D). With **`ORACC/epsd2-literary--Q000396…Q000399`, `--Q000416--Shulgi-X`, `--Q000386--Death-of-Ur-Namma`, `--Q000371--Sumerian-King-List`, `--Q000372--Rulers-of-Lagash`** (CC0, committed; `tools/cdl2md.py … --morph` from the local `epsd2-literary.zip`): lemma + morph, aligned by content. The King List and the Rulers of Lagaš (`ETCSL/2.1.1…`, `2.1.2…`) were already here.
 - **`ETCSL/<no>--<slug>/`** for twelve compositions – 2.4.2.01 Šulgi A, 2.5.5.1 Lipit-Eštar A, 4.07.2 Inana B, 4.05.1 Enlil A, 4.80.2 the Keš temple hymn, 1.1.4 Enki's Journey to Nibru, 1.3.2 Inana and Ebiḫ, 4.28.1 Nungal A, 2.5.5.2 Lipit-Eštar B, 2.5.3.2 Iddin-Dagan B, 2.5.8.1 Enlil-bāni A, 4.16.1 Nisaba A (CC BY-NC-SA, committed): c- and t-XML from the local OTA 2518 zip (`ETCSL/_bulk/etcsl.zip`), converted with `tools/etcsl2md.py`; base texts (rank 1), 1,520 entries. Enlil-bāni A has range labels (`1-3`, `101-2`, `103-5`, `136-138`); Nisaba A has a second version (the Lagaš stone tablet, labelled `L.`).
 - **`ORACC/epsd2-literary--Q000{395,481,623,619,751,335,339,736,482,448,499,733}--<slug>/`** (CC0, committed): ePSD2 lemma + morph of the twelve, from the local `ORACC/_bulk/epsd2-literary.zip` (`cdl2md.py --morph`; the ORACC server is unreachable from the cloud); aligned with ETCSL by content.
 ### Round 8 run 4 (2026-11-14): Anzû, the Akkade legends, the OB royal epics, Idrimi
@@ -329,6 +339,15 @@ bibliography ids resolve at `/api/bibliography/<id>` (RN262 = Westenholz 1997, R
 - **CDLI** P270858 (EA 359, *šar tamḫāri*) and P500443 (Idrimi), ATF from `https://cdli.earth/artifacts/<id>/json`
   (CC0, committed: `sources/CDLI/P…--…/`). No lemmas, no English. **ORACC** `aemw/alalakh/idrimi` (Idrimi with English)
   was unreachable from the cloud this week: Idrimi waits for that check.
+
+### 4.4ab Imperial Aramaic: Ahiqar and the Elephantine archives (`ארמית-מיב/`; Round 9 run 6, 2026-12-19)
+| Folder | What |
+|---|---|
+| `Cowley-1923--Aramaic-Papyri/` | **BASE TEXT**: Cowley 1923 (PD, archive.org `aramaicpapyrioff00ahikuoft`), our transcription from the page images – Ahiqar (pp. 212–220) and Cowley nos. 5, 6, 8, 9, 13, 14, 15, 20, 25, 28, 21, 27, 30–33, 37, 38, 56; committed. The page map and start leaves are in its README. |
+| `DEAPS/` | DEAPS (deaps.osu.edu, Moore 2026): the record pages of Ahiqar (12283) and TAD B2.1–11, A4.1–10; **no licence – consulted, git-ignored** (recipes + manifest). Parsed by `tools/deaps2md.py`; Moore's English is rank 3. |
+| `_records-only--Elephantine/` | Kraeling 1953 (the Brooklyn papyri, TAD B3: lending-only), Porten–Yardeni TAD and Lindenberger 1983 (©), TAD A4.6 (DEAPS only). |
+
+Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_objects?search[text_string]=…`; CAL (`cal.huc.edu`) answered. Sachau 1911 (`aramischepapyr02sachuoft`, plates) was not needed.
 
 ## 9. Paid sources
 

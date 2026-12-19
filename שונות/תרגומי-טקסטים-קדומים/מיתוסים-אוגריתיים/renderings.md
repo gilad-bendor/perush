@@ -459,6 +459,16 @@ Notes on the fixed lines (the translators keep them in their apparatus):
 | 1.17 I:17 | err | `[דָּ]נִאֵל, מְתֵי רָפָא, נֶאֱנַח, הַגִּבּוֹר` |
 | 1.17 V:8 | ok | `דִּין אַלְמָנָה, שׁוֹפֵט מִשְׁפַּט יָתוֹם.` |
 | 1.17 V:9 | err | `בְּשָׂאתוֹ אֶת עֵינָיו – וַיַּרְא קֶשֶׁת` |
+| 1.169 9 | ok | `מכשפים, *מזיקים* – יְגָרֵשׁ חוֹרָן;` |
+| 1.169 9 | err | `קוסמים, *מזיקים* – יְגָרֵשׁ חוֹרָן;` |
+| 1.169 10 | ok | `חוברים, ונער? יודעים – לך` |
+| 1.86 1 | ok | `סֵ[פֶ]ר החלומות: אלף שנה, ו` |
+| 1.85 1 | err | `ספר החלום של הסוסים` |
+| 2.13 5 | ok | `לְרַגְלֵי אִמִּי` |
+| 2.13 5 | err | `אֶל רַגְלֵי אִמִּי` |
+| 2.13 6 | ok | `נָפַלְתִּי. לְאִמִּי` |
+| 2.13 6 | err | `הִשְׁתַּחֲוֵיתִי לְאִמִּי` |
+| 1.39 4 | err | `רֶשֶׁף – דַּקָּה. עוֹלָה ושְׁלָמִים: שתי דַּקּוֹת;` |
 
 ## 10. Changes and proposals merged (by run and translator)
 
@@ -715,3 +725,177 @@ the Baal Cycle: *yp* `יֹפִי` / *ysmt* `יופי` (1.5–1.6).
   Rephaim and rituals 35; ≈ 85% brackets, the rest meaning, person, tense, omissions); each marked `(תיקון סוקר: …)`. **1.18
   IV:32 *trḫp ʿnt* = `רִחֲפָה ענת`** (past: the main narrative verb; the participle `מְרַחֶפֶת` would have reproduced Gen
   1:2's form through a tense the tablet does not give); the circumstantial *nšrm trḫpn* `נשרים מרחפים` stays.
+
+## 13. The Ugaritic corpus completed (Round 9 run 5, coordinator, 2026-12-18; before the first line)
+
+Four new groups, all from CUC v0.2.8 (KTU³; EUPT edits only Kirta so far – checked on its API, 2026-12-18): **nine more
+myths, hymns and charms** in `2-מיתוסים-ולחשים/` (KTU 1.92, 1.101, 1.133, 1.96, 1.169, 1.124, 1.179, 1.65, 1.93 – with
+the eight already there, every mythic and magical tablet CUC holds); **twenty more rituals** in `7-טקסים/` (1.41 + 1.87,
+1.43, 1.46, 1.104–1.106, 1.109, 1.111, 1.112, 1.115, 1.130, 1.132, 1.162, 1.164, 1.168, 1.173, 1.175, 1.90, 1.91); **the
+divination and horse-medicine texts**, the new project `8-ניחוש-ורפואת-סוסים/` (1.86, 1.103, 1.127, 1.163, 1.140, 1.78;
+1.85 with its copies 1.71, 1.72); **51 letters**, the new project `9-מכתבים/` (KTU 2.x: every letter of six lines or more
+whose lines are at most 20% lost – measured by script on CUC, 2026-12-18 – plus 2.73 at 22%). Everything in §1–§12 binds.
+The rows below are **drafts by the coordinator** (guidelines §5.2): the first translator of each group may revise a row
+with a reason in its Proposals; after the merge it is fixed.
+
+### 13.1 Names (vocalized at the first occurrence in each file; ★ = always)
+
+| Ugaritic | Hebrew | Notes |
+|---|---|---|
+| *ʿṯtrt ṣwdt* (1.92) | `עַתְּתַרְת הַצַּיֶּדֶת` | *ṣwd* "hunt" [cognate] `צָד` (Gen 27:3 `וְצוּדָה לִּי צָיִד`); the translator checks the form |
+| *dtn* (1.124) | `דִּתָּן` | Kirta's ancestor (§12.7); "the lord of the great gods" *adn ilm rbm* `אֲדוֹן הָאֵלִים הָרַבִּים` |
+| *ḥrn* | `חוֹרָן` ★ | §1.1 |
+| the gods of the ritual lists | by §1 (the corpus's forms where they exist: `בַּעַל צָפוֹן`, `אֵל`, `אֲתִירַת`, `דָּגָן` ★, `יָרִחַ` ★, `רֶשֶׁף` ★, `עַתְּתַרְת`, `שַׁפְּשׁ`, `עֲנָת`, `אִלִיב` = *ilib* `אֵל־אָבִי(ו)` §12.2) | a new god: transcribed, vocalized at its first occurrence, listed in the Proposals; *ilhm* `אִלָהוּם`, *ilh* `אִלָהוּ` (§12.9) |
+| months (*riš yn*, *ḫyr*, *gn*, *ibʿlt* …) | `יֶרַח` + the name transcribed (`יֶרַח רֵאשׁ־הַיַּיִן` by sense where the name is a phrase) | the translator of 1.41 fixes them |
+| the letters' persons and places | transcribed; biblical forms where the Bible names the place (`צוֹר`, `צִידוֹן`, `מִצְרַיִם`, `כַּפְתּוֹר`, `חַתִּי` …) | *mlk ḫt* `מֶלֶךְ חַתִּי`; *ugrt* `אוּגָרִית`; *alṯy* `אַלַתִּי` (§12.9) |
+
+### 13.2 Key terms (one Hebrew per lemma)
+
+| Ugaritic | Hebrew | Tag / note |
+|---|---|---|
+| *mdbr* | `מִדְבָּר` | [cognate] (Ugaritic's own word; the Hittite corpora's reservation is theirs) |
+| *brq* | `בָּרָק` | [cognate] (Ps 18:15, 144:6) |
+| *kšp* | `מְכַשֵּׁף` | [cognate] Exod 22:17, Deut 18:10; gated (§13.5) |
+| *ḥbr* (II) | `חוֹבֵר` | [cognate] Deut 18:11 `וְחֹבֵר חָבֶר` ("charmer"); gated |
+| *ʿn* (I) "eye" | `עַיִן` | the evil eye of 1.96 (the "eye" that goes about): one word through the charm |
+| *hm* (omens) | `אִם` | as in §10 (*hm* "if"); the Akkadian omens' *šumma* `אִם` (the folder's law/omen rule) |
+| *k* + prefix verb in the birth omens (*k tld*) | `כִּי תֵּלֵד` | *k* III = `כִּי`; [equivalent] Lev 12:2 `אִשָּׁה כִּי תַזְרִיעַ וְיָלְדָה` (casuistic `כִּי`) – a note |
+| *ḥwt* (II) "land, country" | `מְדִינָה` | (`אֶרֶץ` is *arṣ*'s; *hwt* "word" `אִמְרָה`) |
+| *ib* "enemy" | `אוֹיֵב` | [cognate] |
+| *rġbn* "famine" | `רָעָב` | [cognate] |
+| *bhmt* | `בְּהֵמָה` | [cognate] Gen 1:24–25 |
+| *ḫlq* | `נִסְפָּה` | §10 (1.5); "will perish" `תִּסָּפֶה` |
+| *bqr* (1.78 *tbqrn*) | `בִּקֵּר` | [cognate] (Lev 13:36; Ezek 34:11): "the livers were examined" |
+| *śśw* | `סוּס` | [cognate] |
+| *dk* (1.85 *ydk*) | `דָּךְ` / `יָדוּךְ` | [cognate] Num 11:8 `וְדָכוּ בַּמְּדֹכָה` |
+| *aḥdh* | `יַחְדָּו` | [cognate] |
+| *yṣq b aph* | `יִצֹּק בְּאַפּוֹ` | *yṣq* [cognate] `יָצַק`; *ap* "nose" `אַף` |
+| *dblt*, *ṣmqm*, *qmḥ* | `דְּבֵלָה`, `צִמּוּקִים`, `קֶמַח` | [cognate] (1 Sam 25:18 has all three: a note) |
+| *spr* | `סֵפֶר` | [cognate]: "document, letter" (1.86 *spr ḥlmm* `סֵפֶר הַחֲלוֹמוֹת`; 1.85 *spr nʿm śśwm* `סֵפֶר` + by sense) |
+| *ḥlm* (I) | `חֲלוֹם` | [cognate]; gated |
+| ritual words | §12.9 binds: *dbḥ* `זֶבַח`, *šrp* `שְׂרֵפָה` [equivalent `עֹלָה`], *šlmm* `שְׁלָמִים`, *ṯʿ* `הגשה`, *gdlt* `גְּדֵלָה`, *dqt* `דַּקָּה`, *alp* `בָּקָר`, *š* `שֶׂה`, *npš* `נֶפֶשׁ`, *kbd* `כָּבֵד`, *mtntm* `מָתְנַיִם`, *brr* `בָּר`, *ḥl* `חוֹל`, *ʿrb špš* `בֹּא שַׁפְּשׁ`, *rḥṣ* `רָחַץ` | the king's purification day: *yrtḥṣ mlk brr* `יִתְרַחֵץ הַמֶּלֶךְ, בָּר` (the translator of 1.41 fixes the formula; 1.87 copies it) |
+
+### 13.3 The letter formulas (drafts; the first letters translator fixes them after reading five letters, then they bind every letter)
+
+| Ugaritic | Hebrew | Notes |
+|---|---|---|
+| *l X rgm* (address) | `אֶל X אֱמֹר:` | the same formula as the Akkadian letters' `אֶל X אֱמֹר:` (the everyday-voices corpus: one Hebrew for one formula across languages, guidelines §5.2; *rgm* = `אָמַר`, §4.2) |
+| *tḥm X* | `דְּבַר X:` | §6.4 (*tḥm* = `דְּבַר`) |
+| *l pʿn X (šbʿd w šbʿd) (mrḥqtm) qlt* | `לְרַגְלֵי X (שֶׁבַע פְּעָמִים וְשֶׁבַע פְּעָמִים) (מֵרָחוֹק) נָפַלְתִּי` | *ql* = `נָפַל` (§6.3); *mrḥqtm* [cognate] `מֵרָחוֹק`; [equivalent] Gen 33:3 `וַיִּשְׁתַּחוּ אַרְצָה שֶׁבַע פְּעָמִים` (and the Amarna letters' "seven and seven times") |
+| *yšlm lk* | `יְהִי לְךָ שָׁלוֹם` | the verb *šlm* G jussive by the cognate noun (Hebrew `יִשְׁלַם` reads "will be paid"); [equivalent] 1 Sam 25:6 |
+| *ilm tġrk tšlmk* | `הָאֵלִים יִנְצְרוּךָ, יַשְׁלִימוּךָ` | *nġr* = `נָצַר` (1.6 IV:23–24 `אֵל יִנְצְרֵךְ`); *šlm* D `הִשְׁלִים` "keep whole" |
+| *hlny ʿmny kll šlm* | `הִנֵּה, עִמָּדִי הַכֹּל שָׁלוֹם` | *hlny* "here, behold" (DULAT); `הִנֵּה` is *hn*'s too: an accepted split, or the translator proposes another; *kll* `הַכֹּל` |
+| *ṯmny ʿm X mnm šlm* | `שָׁם, עִם X – כָּל שָׁלוֹם` | *ṯmn(y)* [cognate] `שָׁם`; *mnm* "whatever" |
+| *rgm ṯṯb l ʿbdk* | `מִלָּה הָשֵׁב לְעַבְדְּךָ` | *rgm* (n.) `מִלָּה` (§4.2); *ṯwb* [cognate] `שׁוּב` |
+| *adt*, *adn*, *bʿly* | `אֲדוֹנָה` (`אֲדוֹנָתִי`), `אָדוֹן` (`אֲדוֹנִי`), `בַּעֲלִי` | *adt* is the feminine of the cognate; `גְּבֶרֶת` stays *mṯt*'s, `גְּבִירָה` *rbt*'s |
+| *mlkt*, *um*, *aḫ*, *bn*, *ʿbd* | `מַלְכָּה`, `אֵם`, `אָח`, `בֵּן`, `עֶבֶד` | [cognate] |
+| *lʾk* | `שִׁגֵּר` | §10 (*mlak* keeps `מַלְאָךְ`, *mlakt* "message, embassy" by sense) |
+| *any* | `אֳנִיָּה` | [cognate] |
+| *ht* | `עַתָּה` | §10 |
+
+The script checks the formulas marked in `gates` with `[keys 2.…]` (`דבר`, `לרגלי`, `נפלתי`, `שבע פעמים`, `מרחוק`,
+`ינצרו`); a departure needs `[סטייה מן הנוסחה: <reason>]`.
+
+### 13.4 The Bible to keep in view
+- **Charms and myths:** Exod 22:17, Deut 18:10–11 (1.169's sorcerers, exorcists, the "words" driven out; 1.96's eye);
+  Gen 21:20, 27:3, Gen 10:9 (the hunter: Athtart); Ps 18, 29, 104:3–4 (Baal on Ṣapan, the lightnings, 1.101); Isa
+  5:14, Hab 2:5, Prov 30:15–16 (Mot's appetite, 1.133: "my appetite is the appetite of lions"); Ps 91:5–6 (the terrors).
+- **Divination:** Gen 37, 40–41 (dreams), Deut 13:2–6 and 18:10–14 (the diviners the Torah bans), Ezek 21:26 (the
+  liver), Isa 47:13 (the moon-watchers), Joel 3:4 (the sun darkened).
+- **Rituals:** Lev 1–7, 16, 23 (the calendar), Num 28–29 (the monthly and festival offerings), Exod 23:14–17, Lev 23:39–43
+  (the vintage festival: 1.41 / 1.87 ↔ Sukkot), Num 19 (purity), Ps 29.
+- **Letters:** Gen 33:3, 1 Sam 25:5–6, 2 Kgs 5:5–7, 2 Kgs 20:12, Ezra 4–7 (letter formulas), Lachish and Arad (named in
+  a note only), Isa 23 and Ezek 26–27 (Tyre and the ships).
+- **Never force one**: many lines have none (guidelines §1). A shared letter formula is an [equivalent] of genre, said
+  so in words.
+
+### 13.5 Gates added (`ugarit_tools.py`, tested in §9)
+The root כשף only for *kšp*; `קֶסֶם` only for *qsm*; `חוֹבֵר` only for *ḥbr*; `יִדְּעֹנִי` only for a *ydʿ* word; `אוֹב`,
+`מְעוֹנֵן`, `נִיחוֹחַ` never; `חַטָּאת` only for *ḫṭʾ*, `אָשָׁם` only for *aṯm*, `קָרְבָּן` only for *qrb* (and 1.6's *gmn*),
+`עֹלָה` (noun) never (the verb עלה licensed by *ʿly*); `חֲלוֹם` only for *ḥlm*. The letter formulas of §13.3 (scoped to
+the keys 2.x).
+
+### 13.6 Merged after translator 1 (KTU 1.92, 1.101, 1.133, 1.96, 1.169, 1.124, 1.65, 1.93, 1.179), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`2-מיתוסים-ולחשים/project.md`, "KTU 1.92 … 1.179"). New one-lemma renderings, binding for the
+run's later translators: *mḫr* (II) `מוכס` / *mḫr* (I) `מחיר`; *pḫr* (II) `פחר`; *bṯy* / *bṯt* `מביש` / `מבישה`; *kšp*
+`מכשף`; *ḥbr* (II) `חובר`; *dbb* (II) `*מזיק*`; *ydy* `ידה`; *ʿrm* `עָרוֹם`; *mṯpṭ* (oracle) `משפט`; *nad* `נאד`; *mr* `מור`;
+*trḥ* `*פך*`; *ḫl* `חיל`; *mḥy* `מחה`; *dṯn* `דשן`; *šrp* `שרפה`; *qdm* D `קידם`; *rḥṣ* tD `התרחץ`; *kbkb* `כוכב`; *brq*
+`ברק`; *rʿt* `רעם`; *knr* `כינור`; *mrbd* `מרבד`; *ḫlpn* `חליפה`; *ank* `אנוכי`; *mlkt* `מלכה`; *nḫl* `נחל`; *tl* `תל`;
+*spr* `ספר`; *ʿmd* `עמוד` [cognate]; *ḥnn* `חֲנִינָה`, *ḥnt* `חַנּוֹת` (Ps 77:10); *ṯwb* `שוב` (CUC's "Teššub" rejected).
+1.133 copies 1.5 I:12–22; 1.101:15–19 copy 1.3 II–III. **Ilimilku's colophon string:** `סופר: אִלִימִלְכּוּ הַשּׁוּבָּנִי,
+תלמיד אַתְנוּ־פּוּרְלִנִּי`. **Collisions settled by the coordinator:** *alt* (II) "support" moved from `עמודי` to `אַדְנֵי`
+(1.2 III:17, 1.6 VI:27; Job 38:6 `אֲדָנֶיהָ`), so *ʿmd* keeps its cognate; 1.17 I:16 *ḥnt* `בחנינתו` → `בחַנּוֹתוֹ`. Tool:
+the `גד` gate no longer reads `בגד` as ב־גד. (§9's test string for 1.169:10 is a gate test, not the drafted line.)
+
+### 13.7 Merged after translator 2 (project 8: KTU 1.85, 1.71, 1.72, 1.103, 1.140, 1.163, 1.78, 1.86, 1.127), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`8-ניחוש-ורפואת-סוסים/project.md`). **The recipe formula** (1.85, copied into 1.71, 1.72):
+*k X śśw* = `כי X סוס`, *ydk aḥdh w yṣq b aph* = `יוּדַךְ יחדו וְיוּצַק באפו.` (both passive: DULAT's *dkk* "be pounded";
+§13.2's active draft withdrawn). **The omen strings** (fixed at first occurrence): protasis `ואין X בו` (1.103), `כי תלד
+אישה` (1.140), *hm* `אם`; apodoses `המדינה תיספה`, `רעב יִכּוֹן במדינה`, `המלך יאחז את מדינת אויבו`, `האויב יספה את
+בהמת המדינה`, `המלך לא יפיק משפחה`, `האויב ישדד את המדינה`, `האלים ייטשו את המדינה`, `מדינת האויב תיספה`. *bnš* =
+`אֱנוֹשׁ` (always vocalized), pl. `בני אֱנוֹשׁ` – binding for the letters ("a man, personnel"); *at* (II) `אות`; *ḥdṯ* (II)
+"new moon" `חֹדֶשׁ`; *ḫyr* `חִיָּר`; *št* (II) `*שֵׁת*` (transcribed). About 70 more one-lemma renderings in the project's
+Proposals. **Collisions left as noted splits** (minor; for the lead): *ḥwt* `מדינה` here / *mdnt* `מדינות` (1.3 II:16,
+the cognate in the sense "town"); *ḥmr* `חמור` here / *pḥl* `חמור` (1.4 IV:5, 9). The translator drafted vocalized and
+stripped by script (a ★ breach, recorded; every line re-read).
+
+### 13.8 Merged after translator 3, rituals part A (KTU 1.41, 1.87, 1.43, 1.46, 1.104, 1.105, 1.106, 1.109), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`7-טקסים/project.md`). **The king's formulas** (copied from 1.119): `יתרחץ המלך, בָּר`; `בא
+שַׁפְּשׁ – וחוֹל המלך` (split over two lines: `בא שַׁפְּשׁ` / `– וחוֹל המלך`). **The calendar:** *b ym ḥdṯ* `ביום החֹדֶשׁ`
+(Ezek 46:1), *b ym mlat* `ביום המְּלֵאָה`, dates as 1.119 (`בשלושה־עשר` …), composite numbers literal (`שתיים לעשרים`),
+bare days as ordinals (`בחמישי`), *ʿlm* (II) `למחרת` / *ym ʿlm* `יום המחרת`, *ṣbu špš* `*שקיעת* שַׁפְּשׁ`, *kmm* `כמו
+כן`, *rgm yṯṯb* `מלה ישיב` / *ṯṯb rgm* `הָשֵׁב מלה` (= the letters' `מִלָּה הָשֵׁב`), the months `ביֶרַח רֵאשׁ־הַיַּיִן`,
+`חִיָּר`; *šm* `שֵׂיִים`, *qyl* `ייפלו`; *ilib* without suffix `אֵל־אָב`. Names and ≈ 70 one-lemma renderings (*mṯbt*
+`מושבות`, *azmr* `זמורה`, *uṯkl* `אשכול`, *gg* `גג`, *ḫmn* `חַמָּן`, *slm* `סֻלָּם`, *mʿlt* `מעלות`, *šlḥmt* `סעודה`, *mzn*
+`מאזניים` …): the project's Decisions. **Collisions settled by the coordinator:** *ʿšrt* (I) = `משתה` everywhere (DULAT
+"banquet", Kirta's precedent): 1.119's `*מעשר*` and 1.46:11, 1.109:5 move to `משתה`, with Gen 28:22's `מַעֲשֵׂר` kept as a
+note (applied by the translator in part B); *gṯr* a divine name `גַּתָּר` in the lists / the adjective `הגיבור` (1.108) –
+a split by sense, noted; *qyl* G `נפל` / Št (1.17 II:25) `סר` by sense. Tool note: `lexmap` reads every `("…")` of a
+פירוק as a rendering – glosses in parentheses must use other quotes.
+
+### 13.9 Merged after translator 3, rituals part B (KTU 1.111, 1.112, 1.115, 1.130, 1.132, 1.162, 1.164, 1.168, 1.173, 1.175, 1.90, 1.91), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`7-טקסים/project.md`, part B). The coordinator's decisions of §13.8 applied (*ʿšrt* `משתה` in
+1.46, 1.109, 1.119; 1.119:32's verb *nʿšr* → `נזמין`, as the corpus's *ʿšr* `הזמין`). Part A's formulas copied
+everywhere; *ʿšt ʿšrh* `עַשְׁתֵּי־עשר` [cognate] (Num 7:72). **The Hurrian lines** (1.111, 1.132): not translated word for
+word – the divine names identified, Hurrian *-d(a)* `ל־`, *in* `אֵל`, *in atnd* `לאֵל־אָב` (the Hurrian twin of *ilib*),
+unknown words transcribed in italics; names `תֶּשֻּׁב` ★, `קוּשֻׁח`, `שִׁמִגִּי`, `אַלַּנִי`, `חֻדֶן־חֻדֶלֻּר`, `חֶבַּת` (the
+Hittite-Hurrian corpus's form). New one-lemma renderings: *ḥll* / *ḥlt* (II) `חילול`, *rbd ʿrš* `רבד ערש` (Prov 7:16
+[cognate]), *tr* `תּוֹר`, *šqy* `משקה`, *ḥẓ* `חֵץ`, *ršpm* `הָרְשָׁפִים`, *šin* `*סְאוֹנִים*`, *qr* `קיר`, *mrrt* `מְרֹרָה`,
+*ḥmṣ* `חומץ`, *mlḥt* `מלח`, *phy* `ראה`, *nṣl* `ניצל`, *ndd* `נדד`, *ḥrk* `חרך`, *mṣb* `*מַצָּב*`, *tgmr* `*סך*`;
+*alit* `אדירה`. **Decided by the coordinator:** *kbd* (II) "exact total" (the accounting word) = `בסך הכול` (1.91:36; the
+letters and lists follow), apart from *kbd* (I) "liver" `כָּבֵד` and the verb *kbd* D `כִּבֵּד`.
+
+### 13.10 Merged after translator 4, letters part A (25 letters, KTU 2.5–2.64), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`9-מכתבים/project.md`). **The letter formulas, fixed (binding for every letter):**
+*l X rgm* `אל X אמור:` (plene, byte-identical with the Akkadian letters of `קולות-היום-יום/`); *tḥm X* `דְּבַר X:`; *l pʿn
+X … qlt* `לרגלי X … נפלתי` (dual *qlny* `נפלנו`); *šbʿd w šbʿ(i)d* `שבע פעמים ושבע פעמים`, *ṯnid šbʿd* `פעמיים שבע פעמים`;
+*mrḥqtm* `מרחוק`; *yšlm lk* `יהי לך שלום!`, *l X yšlm* `לX יהי שלום!`; *ilm tġrk tšlmk* `האֵלִים ינצרוך, ישלימוך!`;
+*hlny / hnny ʿmny kll šlm* `פֹּה, עמדי, הכול שלום` (revised: *hlny* / *hnny* "here", the pair of *ṯmny* `שם`; `הִנֵּה`
+stays *hn*'s); *ṯmny / ṯmt ʿm X mnm šlm* `שם, עם X, כל שלום –` (revised: *mnm* "whatever", not a question); *rgm ṯṯb*
+`מלה הָשֵׁב`; *adt* `אדונתי`, *adn* `אדוני`, *bʿly* `בַּעֲלִי`; *špš* as the Hittite king's title `הַשַּׁפְּשׁ` (with the
+article, a note on dUTU-ši; the goddess `שַׁפְּשׁ`). **One-lemma renderings:** *ḫbṯ* `חָפְשִׁי` (DULAT "emancipated"; with
+1.4 V's *ḫpṯt*), *uḏr* `רץ`, *sglt* `סְגוּלָּה` [cognate, Exod 19:5], *skn* (I) "prefect" `סוֹכֵן` [cognate, Isa 22:15] /
+*skn* "stela" `מצבה`, *šml* `סוחר`, *mkr* `מוכר`, *šil* `שואל`, *bnny* `מתווך`, *mit* `מאה`, *dḥṣ* `דאג`, *yḥl*
+`התייאש`, *mhk* `מאומה`, *mnm* `כל`, *kll* `הכול`, *iky* `איך`, *uk* `אַךְ`, *lḥ* (II) `לוח`, *dn* (II) `כלי`, *kkr* `ככר`,
+*ṯlṯ* (V) `נחושת` (the 2026-10-30 harmonization: copper), *mn* (III) `מָנֶה`, *ʿšrid* `עשר פעמים`, *gšm* `גשם`, *škḥ* N
+`נמצא`, *ʿry* `ערום`, *šll* `שלל`, *byt* `לן`, *amṣ* `אמיץ`, *ul* `כוח`, *idn* `רשות`, *dbr* (I) `דברים` (a noted split
+from the formula's *tḥm* `דְּבַר`). Names in the project's Proposals (names with qubbuts written plene, so that the gates
+read them whole: `נוּחַשֶּׁה`). Print stubs added for projects 8 and 9.
+
+### 13.11 Merged after translator 4, letters part B (26 letters, KTU 2.68–2.112), Round 9 run 5, 2026-12-18
+
+All Proposals accepted (`9-מכתבים/project.md`, part B). Formula variants: `ינצרוכם, ישלימוכם`; `ישלימוך, ינצרוך` (where
+the tablet reverses them); `ושלום לX!`; *hnn* `כאן`; *hln hn* `הֵן, הנה`. One-lemma renderings (full list in the
+project): *amt* `אמה`, *mšmʿt* `משמעת` (1 Sam 22:14), *khn* `כוהן`, *nkr* `נכרי`, *ʿprm* `*עפירים*` (the ʿApiru;
+`עברים` never, the old link a note), *mlk rb* `המלך הרב` (Ps 48:3; `גָּדוֹל` stays gated), *kḥd* `כיחד`, *šnʾ* `שנא`,
+*plṭ* N `נפלט`, *nzq* `ניזוק`, *bšl* `בישל`, *šdd* `שדד` (2.98:26, fixed by the reviewer: `שודד` is *ġz*'s, 1.16 VI), *ṯql* `שקל`, *ʿr* (I) `עיר` / (II) `עַיִר`, *mṣqt* `מצוקה`,
+*ḫṭʾ* `חטא`, *dnt* `צרה`, *mlḥmt* `מלחמה`, *ṯlṯid* `שלוש פעמים`. Kept splits, noted at their lines: *pit* `פאה` / `גבול`
+(2.75:7), *alp* `בקר` / `שוורים` (2.91:3), *knt* `יציבות` / `עת` (2.98:10). **Collision settled by the coordinator:**
+*lḥm* (II) "fight" (2.82) keeps its cognate `נִלְחַם`; *mḫṣ* Gt (the Baal Cycle, 1.3 II:6, 23, 29, III:46) moved from
+`נלחמה` / `נלחמתי` to `נאבקה` / `נאבקתי`.
+- 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`) – recorded, no line changed: *mḫṣ* Gt `נאבק` stays (the Vedic corpus's `נאבק` renders non-Semitic words: principle (1) of 2026-10-30, no cognate at stake); the letter address `אל X אמור:` is one formula with the Sumerian / Akkadian letters of `../קולות-היום-יום/` – any change applies to both corpora; *sglt* `סְגוּלָּה` = Akk. *sikiltu* (LH 1633′ `וסגולה`): one word, consistent (the plene / defective vocalization follows each file); *ʿprm* `*עפירים*` binds the Amarna letters when they are translated.

@@ -10,7 +10,7 @@ Words used only in this text (the shared terms are in `../renderings.md`). Table
 | *-a-ta* (line end) | `אחרי ש־` | | kept at the end of each clause | 2, 3, 6 |
 | *ki ud-ba* | `אז, ביום ההוא` | | *ki* rendered `אז` | 4 |
 | *sig-ta igi-nim-še₃* | `מן השפלה ועד הרמה` | [equivalent] 1 Kgs 5:1 | renderings §9.2 *sig* / *nim*; = F7 | 5 |
-| *nam-en nam-lugal* | `אדנות ומלוכה` | [equivalent] Dan 2:21; 4:29 | *en* = `אדון` | 6, 67 |
+| *nam-en nam-lugal* | `אדנות ומלכות` | [equivalent] Dan 2:21; 4:29 | *en* = `אדון` | 6, 67 |
 | *ama₅* | `חדר־הנשים` | | renderings §4 | 8, 11, 61 |
 | *du₃-du₃* (ḫamṭu) | `בנה ובנה` | | reduplication; of a pole *du₃* = `נטע` (`הנטוע היטב`, 74) | 8, 74 |
 | *gu-za* | `כיסא` (plene) | [cognate] *kussû* | | 9, 68 |

@@ -15,3 +15,14 @@
 - **Line numbering:** MBh: śloka + half (`17e`; a bare number = the speaker line "X uvāca"), the BORI numbering.
   Kaṭha: vallī.verse + half (`1.1a`); the TEI's `KaU_1.1` = vallī 1, verse 1 (adhyāya 1 = vallīs 1–3).
 - **Usefulness:** high (the critical MBh text; a clean Kaṭha).
+
+- **2026-12-19 (Round 9 run 3):** the TEIs (CC BY-NC-SA 4.0, committed) of the **Īśā** (Kāṇva, with Śaṅkara's
+  commentary: the root verses are bold), **Aitareya**, **Taittirīya** (with Śaṅkara's bhāṣya), **Praśna** (the root text
+  bold inside the commentary – the input bolded commentary in 2.9: `vedic_tools.py` `PRASNA_FIX`), **Māṇḍūkya** ("-alt":
+  the Upaniṣad's twelve sections between Gauḍapāda's Kārikā; and "-comm") and **Śvetāśvatara** (clean `<lg>`s with pāda
+  segments), from https://gretil.sub.uni-goettingen.de/gretil/corpustei/<file>.xml. `convert_gretil_up` makes
+  `gretil_isa.tsv` (verse + half), `gretil_prasna.tsv` (praśna.section + sentence), `gretil_mandukya.tsv` (section +
+  sentence), `gretil_svetasvatara.tsv` (adhyāya.verse + half) – committed. The Aitareya and Taittirīya TEIs were not
+  used (DCS has them with morphology). GRETIL has **no** Kena, Muṇḍaka, Kauṣītaki or Aitareya Brāhmaṇa ("restricted
+  download from TITUS"). The Praśna has copying slips (1.7 *dacā-*, 1.10 *ayam*, 2.1 *ata*, 4.4, 4.5, 5.5, 6.4) – noted at
+  their lines and translated as corrected.

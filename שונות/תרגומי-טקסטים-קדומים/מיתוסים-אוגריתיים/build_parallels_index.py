@@ -25,6 +25,10 @@ UNITS = [('1.1', '1-מחזור-בעל'), ('1.2', '1-מחזור-בעל'), ('1.3',
 UNITS += [('1.17', '4-אקהת'), ('1.18', '4-אקהת'), ('1.19', '4-אקהת'), ('1.14', '5-כרתא'), ('1.15', '5-כרתא'),
           ('1.16', '5-כרתא'), ('1.20', '6-הרפאים'), ('1.21', '6-הרפאים'), ('1.22', '6-הרפאים'), ('1.161', '6-הרפאים'),
           ('1.40', '7-טקסים'), ('1.119', '7-טקסים'), ('1.39', '7-טקסים')]
+# Round 9 run 5 (2026-12-18): the Ugaritic corpus completed (the keys and projects of ugarit_tools.UNITS)
+sys.path.insert(0, A)
+import ugarit_tools  # noqa: E402
+UNITS += [(k, p) for k, (p, _) in ugarit_tools.UNITS.items() if k in ugarit_tools.NEW_R9]
 # The fifth-day dossier (2026-10-30, the Round 4 finalization): its excerpts, in the dossier's own order; label = the name
 # used in the tables (the KTU tablets are labelled "KTU <n>").
 DOSSIER = [('MK', 'Merikare'), ('WC', 'pWestcar'), ('AP', 'pBremner-Rhind (Apophis)'), ('TH', 'Hesiod, Theogony'),

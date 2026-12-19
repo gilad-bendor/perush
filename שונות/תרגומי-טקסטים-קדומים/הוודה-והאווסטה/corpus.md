@@ -19,7 +19,7 @@ for three thousand years), the Brāhmaṇas' ritual thinking, and Zoroastrian Ir
 | 3 | `3-המבול/` | SB1.8.1 | Śatapatha Brāhmaṇa 1.8.1.1–10: Manu and the fish | 20 | Gen 6–9 |
 |  |  | MBH3.185 | Mahābhārata 3.185: the fish, the ship, "all the seeds" | 116 | Gen 6–9 (7:3) |
 |  |  | VD2 | Vīdēvdād 2: Yima, the three enlargements of the earth, the winter, the enclosure | 43 | Gen 6:14–7:3, 8:22; 10 |
-| 4 | `4-העקדה/` | AB7 | Aitareya Brāhmaṇa 7.13–18: Śunaḥśepa | 250 | Gen 22; Ex 13:13; Judg 11 |
+| 4 | `4-העקדה/` | (AB7) | Aitareya Brāhmaṇa 7.13–18: Śunaḥśepa (lives in project 11 since Round 9 run 3 and is embedded here) | 250 | Gen 22; Ex 13:13; Judg 11 |
 |  |  | SB1.2.3 | Śatapatha Brāhmaṇa 1.2.3.6–9: the sacrificial essence passes from man to the animals and the grain | 8 | Gen 22:13; Ex 13:13, 34:20 |
 |  |  | (KU1) | Kaṭha Upaniṣad, adhyāya 1 (vallīs 1–3): Naciketas given to Death (lives in project 8 since Round 7 run 3 and is embedded here) | 146 | Gen 22 (a father gives his son) |
 | 5 | `5-יאמה-והמתים/` | RV10.10 | 10.10 Yamī and Yama | 56 | Gen 4–5 (Cain's wife), 19:30–38; Lev 18:9 |
@@ -27,12 +27,15 @@ for three thousand years), the Brāhmaṇas' ritual thinking, and Zoroastrian Ir
 | 6 | `6-המהמר-והצפרדעים/` | RV10.34, (RV7.103) | the gambler; the frogs (7.103 lives in project 7 since Round 7 and is embedded here) | 96 | (the soul); Ex 7:26–8:11 (the frogs) |
 | 7 | `7-ריגוודה-ספר-ז/` | RV7.1 … RV7.104 | **the Rigveda, Book 7, whole** – the Vasiṣṭha family book (Round 7 run 1) | 3,190 | Varuṇa 7.86–89 (Ps 32, 51; Job 4:19); 7.18 (Judg 5:21); 7.104 (Ps 109, 58) |
 | 9 | `9-ריגוודה-ספר-ב/` | RV2.1 … RV2.43 | **the Rigveda, Book 2, whole** – the Gṛtsamada family book (Round 8 run 3) | 1,694 | 2.12 "where is he?" (Ps 42, 14); Varuṇa 2.28 (Ps 130 [divergence]); Rudra 2.33 (Deut 32:39) |
+| 10 | `10-ריגוודה-ספר-ג/` | RV3.1 … RV3.62 | **the Rigveda, Book 3, whole** – the Viśvāmitra (Kuśika) family book: the fire churned (3.23, 3.29), Viśvāmitra and the rivers (3.33), "the one great lordship of the gods" (3.55), the Gāyatrī (3.62.10) (Round 9 run 1) | 2,357 | 3.55 (Deut 6:4 [divergence]); 3.33 (Josh 3:16 [divergence]); 3.29.14 (Ps 121:4) |
 | 8 | `8-קטהה-אופנישד/` | KU1, KU2 | **the Kaṭha Upaniṣad, whole** (Round 7 run 3): adhyāya 1 (vallīs 1–3, moved from project 4) and adhyāya 2 (vallīs 4–6) | 146 + 111 | Gen 22 (KU 1); Eccl 12:7, Ps 139 (the self) – in progress |
+| 11 | `11-איתרייה-ברהמנה-טקס-המלכות/` | AB7.1-12, AB7, AB7.19-34, AB8 | **the Aitareya Brāhmaṇa, pañcikās 7–8, whole** – the royal consecration: the sacrificer's duties and expiations, Śunaḥśepa (7.13–18, moved from project 4), the king's drink, the great anointing of Indra and of the king, the purohita (Round 9 run 3; base DCS) | 263 + 250 + 218 + 227 | the anointing (1 Sam 10:1 `וַיִּצֹק`, 10:24); the king's oath (2 Kgs 11:17); Judg 9:10–11 |
+| 12–20 | `12-איתרייה-אופנישד/` … `20-שווטאשווטרה-אופנישד/` | AIU, TU1–3, KSU1–4, KENA, ISA, MUU, PRU, MAU, SVU | **the principal Upaniṣads, each whole** (Round 9 run 3): Aitareya (141), Taittirīya (508), Kauṣītaki (613), Kena (83), Īśā (36), Muṇḍaka (143), Praśna (251), Māṇḍūkya (16), Śvetāśvatara (226); bases DCS and GRETIL | 2,017 | AIU 1 (Gen 1:1–2, 2:7, 2:19–20 [divergence]); TU 1.11 (Ex 20, Lev 19:3); TU 2.6 (Gen 1:28 [divergence]); ISA 1 (Ex 20); SVU 3.2 (Deut 6:4) |
 
 ## Bases and tools
 - `vedic_tools.py` (this folder): `convert` builds the line data from the raw sources; `data`, `tr`, `fill`, `mw`, `gra`,
   `ave`, `avelemma`, `lemma`, `lexmap`, `verify`, `build`, `grep`, `gates`, `selftest` (its docstring; `../tools.md`).
-- Bases: VedaWeb (the Zurich text + morphology, CC BY 4.0) for the Rigveda; TITUS (Weber's ŚB, Aufrecht's AB; local
+- Bases: VedaWeb (the Zurich text + morphology, CC BY 4.0) for the Rigveda; DCS (Hellwig's Digital Corpus of Sanskrit, CC BY 4.0: analysed text + morphology) for AB 7–8 and five Upaniṣads, GRETIL TEI for four (Round 9 run 3); TITUS (Weber's ŚB, Aufrecht's AB; local
   only); GRETIL (MBh, the BORI text; the Kaṭha TEI, CC BY-NC-SA); CAB (Vd 2). Dictionaries: Monier-Williams and
   Grassmann (csl-orig, local), CAB's Avestan dictionary with Bartholomae's lemmas (online, per word).
   Rank 3: VedaWeb's translation layers (Griffith, Grassmann, Geldner, Elizarenkova), Jamison's online commentary, and the

@@ -32,6 +32,8 @@ it, after checking Göttingen's EUPT edition.
 | `5-כרתא/` | **The Kirta epic**, KTU 1.14–1.16 (the king without heirs, the campaign for Ḥurriya, the vow, the illness, Yaṣṣib) | **EUPT 2025** (Göttingen, CC BY-SA; rank 1 for readings, `../sources/EUPT/`) on CUC's line skeleton | 703 (1.14 300, 1.15 136, 1.16 267) | **first draft, 2026-10-31** (Round 5 run 3; reviewed) |
 | `6-הרפאים/` | **The Rephaim texts** KTU 1.20–1.22 and the royal funerary liturgy KTU 1.161 | CUC v0.2.8 | 131 (1.20 23, 1.21 14, 1.22 60, 1.161 34) | **first draft, 2026-10-31** (Round 5 run 3; reviewed) |
 | `7-טקסים/` | **Rituals**: KTU 1.40 (atonement / purification of the city), 1.119 (a month's sacrifices and the prayer for a besieged city), 1.39 (a sacrifice list) | CUC v0.2.8 | 101 (1.40 43, 1.119 36, 1.39 22) | **first draft, 2026-10-31** (Round 5 run 3; reviewed) |
+| `8-ניחוש-ורפואת-סוסים/` | **Divination and horse medicine**: KTU 1.85 (+ its copies 1.71, 1.72), 1.103, 1.140, 1.163, 1.78, 1.86, 1.127 | CUC v0.2.8 | 264 | **first draft, 2026-12-18** (Round 9 run 5; reviewed) |
+| `9-מכתבים/` | **The letters**: 51 of KTU 2 (≥ 6 lines, ≤ 20% heavily lost; list in its `project.md`) | CUC v0.2.8 | 1,030 | **first draft, 2026-12-18/19** (Round 9 run 5; reviewed) |
 
 ## How the parts relate
 
@@ -58,3 +60,12 @@ show the cult the myths presuppose. **Left for later:** the rest of 1.39–1.148
 1.43, 1.46 …), the letters, the other Rephaim-related texts (1.113 the king list); EUPT's editions of Aqhat and the
 Rephaim when they appear (re-check the readings then).
 
+
+## Round 9 run 5 (2026-12-18/19): the corpus completed
+
+Project 2 + nine myths, hymns and charms (KTU 1.92, 1.101, 1.133, 1.96, 1.169, 1.124, 1.65, 1.93, 1.179; 202 lines: every
+mythic and magical tablet CUC holds); project 7 + twenty rituals (1.41 + 1.87, 1.43, 1.46, 1.104–1.106, 1.109, 1.111,
+1.112, 1.115, 1.130, 1.132, 1.162, 1.164, 1.168, 1.173, 1.175, 1.90, 1.91; 573); new project 8 (divination and horse
+medicine, 264); new project 9 (51 letters, 1,030). Renderings §13; report `../reports/round-9/run-5.md`. **Left:**
+the other 54 KTU 2 tablets (short or broken), the administrative texts (KTU 4), 1.10–1.13 and 1.145 (not in CUC); EUPT's
+editions of the epics when they appear.

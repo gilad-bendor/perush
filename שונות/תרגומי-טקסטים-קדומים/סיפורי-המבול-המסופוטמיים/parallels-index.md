@@ -542,7 +542,7 @@ The commentary asks of each word in Genesis: *why exactly this word?* These are 
 | Genesis | Text and line | Original | Our Hebrew | Tag | Comment |
 |---|---|---|---|---|---|
 | 10:10 `רֵאשִׁית מַמְלַכְתּוֹ בָּבֶל וְאֶרֶךְ` (י:י); 10:8 | Sum. B 6–7 (88–89) (partly restored) | `nam-lugal-la an-ta ed₃-de₃-a-ba` | [כאשר …] … המלכות ירד מן השמים | [divergence] / [absent] | Kingship comes down from heaven before the flood; in Genesis there are no antediluvian kings, and kingship begins with Nimrod. |
-| 10:8–10 | SKL 1, 41; Dyn. Chron. BM 35572 14′–17′ | `nam-lugal an-ta ed₃`; *šarrūta ištu šamê ušēridū* | המלוכה ירדה מן השמים | [absent] | No kingship sent from heaven in Genesis. |
+| 10:8–10 | SKL 1, 41; Dyn. Chron. BM 35572 14′–17′ | `nam-lugal an-ta ed₃`; *šarrūta ištu šamê ušēridū* | המלכות ירדה מן השמים | [absent] | No kingship sent from heaven in Genesis. |
 | 10:10 | Uruk List o 8 | the era after the rulership; Uruk's first postdiluvian sage | | [divergence] | Uruk / Erech among the first cities after the flood in both. |
 | 10:10; 11:2, 4, 9 | Berossus B6.2; B7.6.1; B7.7.5 | Babylon the first city; the return to Babylon | בבל | [equivalent] / [divergence] | LXX: = Βαβυλών. In Genesis Babel after the flood is rebellion; here, sacred restoration. |
 | 10:10–11; 11:1–9 | Berossus B7.7.5 | πόλεις … κτίζοντας … ἐπικτίσαι τὴν Βαβυλῶνα | ייסדו ערים … ושבו ובנו את בבל | [divergence] | In Eusebius it is followed by the tower (A7.7.5, Ab3.14). |

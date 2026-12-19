@@ -329,7 +329,7 @@ Lemmas: ePSD2 citation forms (ORACC Q000778) or ETCSL forms. "Lines" lists the c
 | Inana; Utu; Dumuzid; Ĝeštinana; Gibil | אִינַנָּה; אוּתוּ; דּוּמוּזִי; גֶּשְׁתִּין־אַנָּה; גִּיבִּיל | | Utu always vocalized (§1). Dumuzid as Adapa's Dumuzi. | 52; 54–55; 67; 71–72; 68 |
 | Šara | שַׁרָא | | **Always vocalized**: unvocalized `שרה` would read as Sarah; the final א keeps it apart. | 64 |
 | Nergal | נֵרְגַל | [cognate] (name) ↔ `וְאַנְשֵׁי כוּת עָשׂוּ אֶת נֵרְגַל` (מלכים ב יז:ל) | The biblical form is the same transcription. | 76 |
-| Gilgameš; Ninsumun | גִּלְגָּמֶשׁ; נִינְסוּמוּן | | Guidelines §6.5. | 77–78 |
+| Gilgameš; Ninsumun | גִּלְגָּמֶשׁ; נִינְסוּן | | Guidelines §6.5. | 77–78 |
 | Ekur; Nibru; Tummal; Abzu; Eridug; Keš; Eana; Zabalam; Eḫamun | הָאֵכּוּר; נִיפּוּר; תּוּמַּל; הָאַפְּסוּ; אֶרִידוּ; כֵּשׁ; אֵאַנָּה; זַבָּלָם; אֵחַמוּן | | Keš **always vocalized** (unvocalized `קש`/`כש`). "בית הנשים **אשר** בתומל", never `שבתומל` (contains the string `שבת`). | 35, 37–39, 43, 45, 47, 49–50, 52, 57–58 |
 
 **Terms**

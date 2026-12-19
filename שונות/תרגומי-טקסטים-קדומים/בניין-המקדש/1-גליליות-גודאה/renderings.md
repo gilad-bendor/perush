@@ -117,7 +117,7 @@ Words and formulas used in this text only (the shared ones are in `../renderings
 | *itid*; *ud-sakar*; *ezen an-na*; *šu gal … du₇-du₇* | `הירח`; `המולד`; `חג אַן`; `ביד גדולה … מושלמים` | equivalent ↔ ישעיהו סו:כג | | A.x.17–18 |
 | *muš-ḫuš*; *ki sumur*; *uš … ku* | `מוּשְׁחוּשׁ`; `מקום זועף`; `רעל … יניח` | | | A.x.20–23 |
 | *a₂ aĝ₂*; *dalla* | `ציווה` (`אני מצווה`); `בהיר` | | B&F `בבהירות`. | A.x.24–25 |
-| *e₂ saĝ-kal kur-kur-ra*; *e₂ nam-lugal* | `הבית הראשון של הארצות`; `בית מלוכתי` | divergence ↔ שמואל ב ז:יג | | A.xi.1, 4 |
+| *e₂ saĝ-kal kur-kur-ra*; *e₂ nam-lugal* | `הבית הראשון של הארצות`; `בית מלכותי` | divergence ↔ שמואל ב ז:יג | | A.xi.1, 4 |
 | *ud šu zid … tum₃-da* | `ביום שיד נאמנה אליי תביא –` | | As A.ii.13 `יד נאמנה`. | A.xi.6, 19 |
 | *tum₉ duru₅*; *{tum₉}mir*; *nitaḫ a₂ dirig* | `רוח לחה`; `רוח הצפון`; `הגבר שכנפו עולה על כל` | equivalent ↔ דברים כח:יב; יחזקאל לז:ט | | A.xi.7, 20–23 |
 | *ḫe₂-ĝal₂ … du / ĝen* | `שפע יבוא לך!`; `שפע – עִמּוֹ יבוא!` | equivalent ↔ מלאכי ג:י; חגי ב:יח–יט | | A.xi.8, 11 |
@@ -391,7 +391,7 @@ Words and formulas used in this text only (the shared ones are in `../renderings
 | *šu kug a … šum₂* | `ביד טהורה – מים … לתת` | equivalent ↔ תהלים כד:ד; שמות ל:יט | | B.vi.25 |
 | *kaš*; *dug*; *e₂-lunga₃ e₂ a₂ sikil*; *u₂-lu₅-ši*; *kun-ka₃-an za* | `שֵׁכָר`; `כד`; `בית־הַשֵּׁכָר, בית הזרוע הזכה`; `שֵׁכַר־הַכֻּסֶּמֶת`; `קול בעבוע השמיע` | cognate (*šikaru*) ↔ במדבר כח:ז; equivalent ↔ שמות ט:לב | | B.vi.26 – vii.3 |
 | *en šu₄-luḫ dadag-ga*; *dumu-saĝ* | `אדון הטָּהֳרָה הבהירה`; `הבכור` | equivalent ↔ במדבר ג:יב | | B.vii.9 |
-| *šita₂ saĝ 7*; *e₂-en-kar₂*; *eme ĝiri₂*; *mi-tum*; *ĝiš-a-ma-ru*; *mar₆-ra-tum*; *ĝiš-ḫur me₃* | `המַפֵּץ בעל שבעת הראשים`; `בית־האַנְקַר`; `לשון הפגיון`; `מִיטוּם`; `עץ־המבול`; `מַרַּתוּם`; `צורת הקרב` | equivalent ↔ ירמיהו נא:כ | The god's weapons. | B.vii.12–15, 24 |
+| *šita₂ saĝ 7*; *e₂-en-kar₂*; *eme ĝiri₂*; *mi-tum*; *ĝiš-a-ma-ru*; *mar₆-ra-tum*; *ĝiš-ḫur me₃* | `המַפֵּץ בעל שבעת הראשים`; `בית־האַנְקַר`; `לשון הפגיון`; `מִתּוּם`; `עץ־המבול`; `מַרַּתוּם`; `צורת הקרב` | equivalent ↔ ירמיהו נא:כ | The god's weapons. | B.vii.12–15, 24 |
 | *kur gu₂-erim₂-ĝal₂*; *a-gin₇ ĝar* | `ההר העוין`; `כמים לשׂוּם` | | *a-gin₇* "like water", not "how". | B.vii.17–18 |
 | *šagina*; *gu₂-tuku*; *šagina 2-kam* | `מצביא`; `אדיר`; `המצביא השני` | equivalent ↔ יהושע ה:יד; שמואל ב ח:טז | | B.vii.20, viii.7 |
 | *{mušen}sur₂-du₃*; *ĝiš-gaz* | `נֵץ`; `עֱלִי` | equivalent ↔ איוב לט:כו; משלי כז:כב | | B.vii.21, viii.3 |

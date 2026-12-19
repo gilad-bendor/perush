@@ -376,8 +376,8 @@
 
 ### A52
 `{urud}šukur in-sig₁₀ su mu-ni-ib-te-te`
-> את הרומח הניח – בבשר נעץ ונעץ.
-- **פירוק:** `{urud}šukur` "רומח (נחושת)"; `in-sig₁₀` – sig₁₀ "להניח, להכות" {V.n:~}; `su mu-ni-ib-te-te` – su "בשר" + te "לנעוץ" (מוכפל).
+> את החנית הניח – בבשר נעץ ונעץ.
+- **פירוק:** `{urud}šukur` "חנית (נחושת)"; `in-sig₁₀` – sig₁₀ "להניח, להכות" {V.n:~}; `su mu-ni-ib-te-te` – su "בשר" + te "לנעוץ" (מוכפל).
 - **תרגומים:** ETCSL: "The lance struck. It went into the flesh." – כמונו.
 
 ### A53
