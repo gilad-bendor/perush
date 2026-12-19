@@ -508,5 +508,39 @@ part-2 scratch generator was reused (compact draft + Zurich TSV → פירוק),
 - **Zurich's person and number need a look on short imperatives and perfects:** *pr̥cha* (4.18.6c) is tagged plural,
   *suṣuma* (4.16.1c) singular – both said in the פירוק.
 
+### Review (reviewer 3)
+Independent fidelity review of RV 4.16–4.20 (305 pādas), each `>` line against the Zurich text and morphology (`data`)
+and its פירוק, by script both ways (every פירוק Hebrew found in its line; every line word covered by the פירוק or by
+`( )`) and by reading; `lexmap` both ways (part 3's lemmas against Books 7, 2, 3; √*gr̥̄* 1 / 2 folded, as recorded); the
+four F16 copies and their פירוק diffed; a word-bounded scan of notes, intros and תרגומים bullets for §7.4 / reserved
+words and "Jamison" (hits: `צלע` in two glosses and a note – fixed; Jamison only in the "not consulted" header); every
+rank-3 wording checked by script against `tr` / `gra`. 4.18 read word by word: every speaker heading and quotation mark
+matches the person and number of the source (1st sg. 2a–d, 3b, 7c "my son", 8–9 *mámat*; 2nd sg. 6c, 9d, 11d, 12; 1st sg.
+without a name in 13), no speaker word in the lines. **6 `>` lines changed** (one in part 2), 9 more פירוק segments, 5
+notes, 1 intro; `build RV4.10`, `build RV4.16-20`, `verify RV4.1-20 --strict` (no problems, 0 repeated-line
+differences), `check_bible_quotes.py` (0). Jamison not consulted.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| 4.10.1d (part 2) | `בְּשַׁי` | `בתרומות` | *óha* collided with *dátra* `שי` (Book 3, kept); *óha* "Darbringung, Gabe" (Grassmann), instr. pl.: `תרומה` is free in the Vedic and Avestan corpus (`grep --all`: only Gilgameš's "תרומות־לחם"); `הגשה` is near *dāśváṃs* `מגיש`; the note says it is the general sense, not the Bible's sanctuary term |
+| 4.16.10a | `בוא הביתה` | `בוא אל המשכן` | *ásta* is `משכן` in Books 7, 3 (7.1.2a, 7.37.4b, 3.53.6a) |
+| 4.16.15c | `עמלים` | `טורחים` | √*śam* (*śaśamāná*) is `טרח` in Books 2, 3 (2.12.14b, 2.20.3c, 3.18.4b); `עמל` is the noun *śámī* |
+| 4.17.17b | `מביט־עלינו` | `מביט` | "עלינו" is not in *abhikhyātár*, and was outside `( )`; `משגיח` is *adhyakṣá*'s |
+| 4.18.9a | `(פגע) בך` | `לך` | *te* belongs to the jaws of 9b (Geldner "dir beide Kinnbacken"): a dative of possession, not an added verb |
+| 4.18.11b | `עוזבים` | `נוטשים` | √*hā* is `נטש` in Books 7, 2 (7.5.3b, 7.18.15d, 2.24.7d); intro aligned |
+| 4.16.2a, 10a, 12c | פירוק *áva* `("מטה")`, *ā́* `("הנה")`, *prá* `("קדימה")` | `("–")` | the words are not in the lines (`פרוק`, `בוא`, `כתוש` carry them) |
+| 4.16.21c; 4.17.21b, 4.19.11b–c, 4.20.11b–c | F16 פירוק in three wordings | one wording (4.16's) | the copies' פירוק must be identical too |
+| 4.16.1c note | Griffith, Geldner, Grassmann: "we have pressed" | each as `tr` prints it | not a `tr` wording |
+| 4.18.2b gloss, note; 4.19.4d gloss | *pārśvá* "צד, צלע"; *kakúbh* "פאה, צלע" | "צד (של הגוף)"; "פאה, מדרון" | `צלע` reserved; *pārśvá* is `צד` |
+| 4.18.13a note | "בשר הכלב טמא" | Manu's frame (dog's meat forbidden, Vāmadeva excused by hunger); the hymn's own "lowest want" | a biblical purity category the line does not have |
+| 4.18.13d note | "הישועה" | "ההצלה" | biblical idiom |
+
+**Rulings for the coordinator:**
+- §11.47 and §11.48: *óha* `תרומה` (4.10.1d), *dátra* `שי` only.
+- Part 1 (not changed here): 4.2.9c `בעמלו`, 4.2.13c `לעמל` render √*śam* (*śaśamāná*) – `טרח` in Books 2, 3 and now 4.16.15c; align them.
+- *párvan* `פרק` (4.19.9d, "joints") beside 7.103.5c `חלק`; left by sense (Grassmann "Gelenk, Abschnitt").
+- Kept as recorded: 4.18.13a `את מעי הכלב` (definite, as Geldner "des Hundes"; Griffith "a dog's"); 4.18.6c *pr̥cha* singular
+  (the form is 2sg; Zurich's PL is an error); 4.19.9c ā́ √*dā* mid. `בקבלו` (reviewer 2's split, "receive / grasp").
+
 ## Parallels index
 (generated at the end of the run)

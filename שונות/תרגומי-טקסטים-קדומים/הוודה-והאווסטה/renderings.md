@@ -984,11 +984,11 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 ### 11.47 RV 4.5–4.15 (Book 4, translator 2 = part 2; merged 2026-12-19)
 - *padá* `עקבה` through 4.5 (4.5.8d = 3.5.5a, *rupáḥ*/*ripáḥ* `התלולית (?)`); *āśás* `תקווה`; *niṇík* `בלחישה`; *ā́sant* `אַיִן` (as *ásat*).
 - 4.12: Book 7's Varuṇa words (`אשמה`, `עוון`, √*śrath* `התיר`, √*muc* `שחרר`). 4.15.8c *dade* read 1st person `קיבלתי` (against Zurich's 3sg; Geldner, Renou, Griffith).
-- Collisions replaced at drafting: `הילוך`, `עורר`, `דורון` (for words other lemmas held). About a dozen splits against Books 7, 2, 3 explained at their lines – for the consistency pass.
+- Collisions replaced at drafting: `הילוך`, `עורר`, `דורון` (*óha* later `תרומה`, §11.48) (for words other lemmas held). About a dozen splits against Books 7, 2, 3 explained at their lines – for the consistency pass.
 - The Soma name row no longer matches *sómaka* (` som(?!a |ak)`); Somaka `סוֹמַקָה` (§3.1 RV 4).
 
 ### 11.48 RV 4.16–4.20 (Book 4, translator 3 = part 3; merged 2026-12-19)
 - **F16–F16d fixed** (§8, §5.9): every copy (4.17.21, 4.19.11–4.24.11, 4.56.4d) follows character for character. *pīpeḥ* a causative wish `הַגְאֵה נא`.
 - 4.18: speakers marked by `##` headings and quotation marks, no speaker words in the lines; Aditi named only in the notes; body words literal (`מן הצד` – `צלע` reserved –, `מעי הכלב`, `שתי הלסתות`). Vr̥tra as Books 7, 2, 3 (pl. `מחסומים`); *áhi* `נחש` (gated). *javás* `מרוצה`.
-- **Collision:** *dátra* `שי` (Book 3) and *óha* `שַׁי` (reviewer 2, 4.10.1d): *dátra* keeps `שי`; *óha* moves (reviewer 3 rules it).
+- **Collision:** *dátra* `שי` (Book 3) and *óha* `שַׁי` (reviewer 2, 4.10.1d): *dátra* keeps `שי`; *óha* `תרומה` (reviewer 3; the general sense, not the sanctuary term). √*śam* `טרח` (Books 2, 3; 4.2.9c, 13c and 4.16.15c aligned).
 
