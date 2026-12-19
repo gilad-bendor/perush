@@ -1,0 +1,253 @@
+# Praśna Upaniṣad, GRETIL TEI with Śaṅkara's commentary (CC BY-NC-SA 4.0): the bold root text of each section (PRASNA_FIX in vedic_tools.py corrects the sections where the input bolded commentary). label = praśna.section + sentence.
+# Made by הוודה-והאווסטה/vedic_tools.py convert.
+1.1a	sukeśā ca bhāradvājaḥ śaibyaś ca satyakāmaḥ sauryāyaṇī ca gārgyaḥ kausalyaś cāśvalāyano bhārgavo vaidarbhiḥ kabandhī kātyāyanas te haite brahmaparā brahmaniṣṭhā paraṃ brahmānveṣamāṇā eṣa ha vai tatsarvaṃ vakṣyatīti te ha samitpāṇayo bhagavantaṃ pippalādam upasannāḥ
+1.2a	tān ha sa ṛṣir uvāca
+1.2b	bhūya eva tapasā brahmacaryeṇa śraddhayā saṃvatsaraṃ saṃvatsyatha
+1.2c	yathākāmaṃ praśnān pṛcchata
+1.2d	yadi vijñāsyāmaḥ sarvaṃ ha vo vakṣyāma iti
+1.3a	atha kabandhī kātyāyana upetya papraccha
+1.3b	bhagavan kuto ha vā imāḥ prajāḥ prajāyanta iti
+1.4a	tasmai sa hovāca
+1.4b	prajākāmo vai prajāpatiḥ
+1.4c	sa tapo 'tapyata
+1.4d	sa tapas taptvā sa mithunam utpādayate rayiṃ ca prāṇaṃ ceti
+1.4e	etau me bahudhāḥ prajāḥ kariṣyata iti
+1.5a	ādityo ha vai prāṇo rayir eva candramāḥ
+1.5b	rayir vā etat sarvaṃ yanmūrtaṃ cāmūrtaṃ ca
+1.5c	tasmān mūrtir eva rayiḥ
+1.6a	athāditya udayan yatprācīṃ diśaṃ praviśati tena prācyān prāṇān raśmiṣu saṃnidhatte
+1.6b	yad dakṣiṇaṃ yat pratīcīṃ yad udīcīṃ yad adho yad ūrdhvaṃ yad antarā diśo yat sarvaṃ prakāśayati tena sarvān prāṇān raśmiṣu saṃnidhatte
+1.7a	sa eṣa vaiśvānaro viśvarūpaḥ prāṇo 'gnirudayate
+1.7b	tad etad dacābhyuktam
+1.8a	viśvarūpaṃ hariṇaṃ jātavedasaṃ parāyaṇaṃ jyotir ekaṃ tapantam
+1.8b	sahasraraśmiḥ śatadhā vartamānaḥ prāṇaḥ prajānām udayaty eṣa sūryaḥ
+1.9a	saṃvatsaro vai prajāpatiḥ
+1.9b	tasyāyane dakṣiṇaṃ cottaraṃ ca
+1.9c	tad ye ha vai tadiṣṭāpūrte kṛtim ity upāsate te cāndramasam eva lokam abhijayante
+1.9d	ta eva punar āvartante
+1.9e	tasmād eta ṛṣayaḥ prajākāmā dakṣiṇaṃ pratipadyante
+1.9f	eṣa ha vai rayir yaḥ pitṛyāṇaḥ
+1.10a	athottareṇa tapasā brahmacaryeṇa śraddhayā vidyayātmānam anviṣyādityam abhijayante
+1.10b	etad vai prāṇānām āyatanam etad amṛtam ayam etat parāyaṇam
+1.10c	etasmān na punarāvartanta iti
+1.10d	eṣa nirodhaḥ
+1.10e	tad eṣa ślokaḥ
+1.11a	pañcapādaṃ pitaraṃ dvādaśakṛtiṃ diva āhuḥ pare ardhe purīṣiṇam
+1.11b	atheme anya u pare vicakṣaṇaṃ saptacakre ṣaḍara āhurarpitamiti
+1.12a	māso vai prajāpatiḥ
+1.12b	tasya kṛṣṇapakṣa eva rayiḥ śuklaḥ prāṇaḥ
+1.12c	tasmād eta ṛṣayaḥ śukla iṣṭaṃ kurvantītara itarasmin
+1.13a	ahorātro vai prajāpatiḥ
+1.13b	tasyāhareva prāṇo rātrireva rayiḥ
+1.13c	prāṇaṃ vā ete praskandanti ye divā ratyā saṃyujyante
+1.13d	brahmacaryameva tadyadrātrau ratyā saṃyujyante
+1.14a	annaṃ vai prajāpatis tato ha vai tadretaḥ
+1.14b	tasmād imāḥ prajāḥ prajāyanta iti
+1.15a	tad ye ha vai tatprajāpativrataṃ caranti
+1.15b	te mithunam utpādayante
+1.15c	teṣāmevaiṣa brahmalokaḥ
+1.15d	yeṣāṃ tapo brahmacaryaṃ
+1.15e	yeṣu satyaṃ pratiṣṭhitam
+1.16a	teṣām asau virajo brahmaloko na yeṣu jihvam anṛtaṃ na māyā ceti
+2.1a	ata hainaṃ bhārgavo vaidarbhiḥ papraccha
+2.1b	bhagavan katyeva devāḥ prajāṃ vidhārayante
+2.1c	katara etat prakāśayante
+2.1d	kaḥ punar eṣāṃ variṣṭha iti
+2.2a	tasmai sa hovāca
+2.2b	ākāśo ha vā eṣa devo vāyur agnir āpaḥ pṛthivī vāṅmanaścakṣu śrotraṃ ca
+2.2c	te prakāśyābhivadanti
+2.2d	vayam etad bāṇam avaṣṭabhya vidhārayāmaḥ
+2.3a	tān variṣṭaḥ prāṇa uvāca
+2.3b	mā mohamāpadyatha, aham evaitat pañcadhātmānaṃ pravibhajyaitad bāṇamavaṣṭabhya vidhārayāmīti
+2.3c	te 'śraddadhānā babhūvuḥ
+2.4a	so 'bhimānādūrdhvamutkramata iva
+2.4b	tasminn utkrāmaty athetare sarva evotkrāmante
+2.4c	tasmiṃś ca pratiṣṭhamāne sarva eva prātiṣṭhante
+2.4d	tad yathā makṣikā madhukararājānam utkrāmantaṃ sarvā evotkrāmante
+2.4e	tasmiṃś ca pratiṣṭhamāne sarvā eva prātiṣṭhante
+2.4f	evaṃ vāṅmanaścakṣuḥśrotraṃ ca
+2.4g	te prītāḥ prāṇaṃ stunvanti
+2.5a	eṣo 'gnis tapaty eṣa sūrya eṣa parjanyo maghavān eṣa vāyuḥ
+2.5b	eṣa pṛthivī rayir devaḥ sadasac cāmṛtaṃ ca yat
+2.6a	arā iva rathanābhau prāṇe sarvaṃ pratiṣṭhitam
+2.6b	ṛco yajūṃṣi sāmāni yajñaḥ kṣatraṃ brahma ca
+2.7a	prajāpatiś carasi garbhe tvam eva pratijāyase
+2.7b	tubhyaṃ prāṇa prajās tv imā baliṃ haranti yaḥ prāṇaiḥ pratiṣṭhasi
+2.8a	devānām asi vahnitamaḥ pitṝṇāṃ prathamā svadhā
+2.8b	ṛṣīṇāṃ caritaṃ satyam atharvāṅgirasām asi
+2.9a	indras tvaṃ prāṇa tejasā rudro 'si parirakṣitā
+2.9b	tvam antarikṣe carasi sūryas tvaṃ jyotiṣāṃ patiḥ
+2.10a	yadā tvam abhivarṣasy athemāḥ prāṇa te prajāḥ
+2.10b	ānandarūpās tiṣṭhanti kāmāyānnaṃ bhaviṣyatīti
+2.11a	vrātyas tvaṃ prāṇaikaṛṣirattā viśvasya satpatiḥ
+2.11b	vayam ādyasya dātāraḥ pitā tvaṃ mātariśva naḥ
+2.12a	yā te tanūrvāci pratiṣṭhitā yā śrotraṃ yā ca cakṣuṣi
+2.12b	yā ca manasi saṃtatā śivāṃ tāṃ kuru motkramīḥ
+2.13a	prāṇasyedaṃ vaśe sarvaṃ tridive yat pratiṣṭhitam
+2.13b	māteva putrān rakṣasva śrīś ca prajñāṃ ca vidhehi na iti
+3.1a	atha hainaṃ kausalyaś cāśvalāyanaḥ papraccha
+3.1b	bhagavan kuta eṣa prāṇo jāyate
+3.1c	katham āyāty asmin śarīre
+3.1d	ātmānaṃ vā pravibhajya kathaṃ prātiṣṭhate
+3.1e	kenotkramate
+3.1f	kathaṃ bāhyam abhidhatte
+3.1g	katham adhyātmam iti
+3.2a	tasmai sa hovāca
+3.2b	atipraśnān pṛcchasi
+3.2c	brahmiṣṭho 'sīti
+3.2d	tasmāt te 'haṃ bravīmi
+3.3a	ātmana eṣa prāṇo jāyate
+3.3b	yathaiṣā puruṣe chāyaitasminn etadātatam
+3.3c	manokṛtenāyāty asmiñ śarīre
+3.4a	yathā samrāḍ evādhikṛtān viniyuṅkte
+3.4b	etān grāmān etān grāmān adhitiṣṭhasveti
+3.4c	evam evaiṣa prāṇa itarān prāṇān pṛthak pṛthag eva saṃnidhatte
+3.5a	pāyūpasthe 'pānam
+3.5b	cakṣuḥśrotre mukhanāsikābhyāṃ prāṇaḥ svayaṃ pratiṣṭhate
+3.5c	madhye tu samānaḥ
+3.5d	eṣa hy etad dhutam annaṃ samaṃ nayati
+3.5e	tasmād etāḥ saptārciṣo bhavanti
+3.6a	hṛdi hy eṣa ātmā
+3.6b	atraitad ekaśataṃ nāḍīnām
+3.6c	tāsāṃ śataṃ śatam ekaikasyāḥ
+3.6d	dvāsaptatir dvāsaptatiḥ pratiśākhānāḍīsahasrāṇi bhavanti
+3.6e	āsu vyānaścarati
+3.7a	athaikayordhva udānaḥ puṇyena puṇyaṃ lokaṃ nayati
+3.7b	pāpena pāpam
+3.7c	ubhābhyām eva manuṣyalokam
+3.8a	ādityo ha vai bāhyaḥ prāṇa udayati
+3.8b	eṣa hy enaṃ cākṣuṣaṃ prāṇam anugṛhṇānaḥ
+3.8c	pṛthivyāṃ yā devatā saiṣā puruṣasyāpānam avaṣṭabhya
+3.8d	antarā yadākāśaḥ sa samānaḥ
+3.8e	vāyur vyānaḥ
+3.9a	tejo ha vā udānaḥ
+3.9b	tasmād upaśāntatejāḥ
+3.9c	punarbhavam indriyair manasi saṃpadyamānaiḥ
+3.10a	yaccittas tenaiṣa prāṇam āyāti
+3.10b	prāṇas tejasā yuktaḥ sahātmanā yathā saṃkalpitaṃ lokaṃ nayati
+3.11a	ya evaṃ vidvān prāṇaṃ veda
+3.11b	na hāsya prajā hīyate 'mṛto bhavati
+3.11c	tad eṣa ślokaḥ
+3.12a	utpattim āyātiṃ sthānaṃ vibhutvaṃ caiva pañcadhā
+3.12b	adhyātmaṃ caiva prāṇasya vijñāyāmṛtam aśnute vijñāyāmṛtam aśnuta iti
+4.1a	atha hainaṃ sauryāyaṇī gārgyaḥ papraccha
+4.1b	bhagavann etasmin puruṣe kāni svapanti
+4.1c	kāny asmiñ jāgrati
+4.1d	katara eṣa devaḥ svapnān paśyati
+4.1e	kasyaitat sukhaṃ bhavati
+4.1f	kasmin nu sarve saṃpratiṣṭhitā bhavantīti
+4.2a	tasmai sa hovāca
+4.2b	yathā gārgya marīcayo'rkasyās taṃ gacchataḥ sarvā etasmiṃs tejomaṇḍala ekībhavanti
+4.2c	tāḥ punaḥ punar udayataḥ pracaranti
+4.2d	evaṃ ha vai tat sarvaṃ pare deve manasy ekībhavati
+4.2e	tena tarhy eṣa puruṣo na śṛṇoti
+4.2f	na paśyati
+4.2g	na jighrati
+4.2h	na rasayate
+4.2i	na spṛśate
+4.2j	nābhivadate
+4.2k	nādatte
+4.2l	nānandayate
+4.2m	na visṛjate
+4.2n	neyāyate
+4.2o	svapatīty ācakṣate
+4.3a	prāṇāgnaya evaitasmin pure jāgrati
+4.3b	gārhapatyo ha vā eṣo 'pānaḥ
+4.3c	vyāno 'nvāhāryapacanaḥ
+4.3d	yad gārhapatyāt praṇīyate praṇayanāt
+4.3e	āhavanīyaḥ prāṇaḥ
+4.4a	yad ucchvāsaniḥśvāsāvetāvāhutī samaṃ nayatīti sa samānaḥ
+4.4b	mano ha vāvana yajamānaḥ
+4.4c	iṣṭaphalam evodānaḥ
+4.4d	sa enaṃ yajamānam aharaharbrahma gamayati
+4.5a	atraiṣa devaḥ svapne mahimānam anubhavati
+4.5b	yad dṛṣṭaṃ iṣṭam anupaśyati
+4.5c	śrutaṃ śrutam evārtham anuśṛṇoti
+4.5d	deśadigantaraiś ca pratyanubhūtaṃ punaḥ punaḥ pratyanubhavati
+4.5e	dṛṣṭaṃ cādṛṣṭaṃ ca śrutaṃ cāśrutaṃ cānubhūtaṃ cānanubhūtaṃ ca saccāsacca sarvaṃ paśyati
+4.5f	sarvaḥ paśyati
+4.6a	sa yadā tejasābhibhūto bhavati
+4.6b	atraiṣa devaḥ svapnānna paśyati
+4.6c	atha tadaitasmiñ śarīra etat sukhaṃ bhavati
+4.7a	sa yathā somya vayāṃsi vāsovṛkṣaṃ saṃpratiṣṭhante
+4.7b	evaṃ ha vai tat sarvaṃ para ātmani saṃpratiṣṭhate
+4.8a	pṛthivī ca pṛthivīmātrā ca
+4.8b	āpaś cāpomātrā ca
+4.8c	tejaś ca tejomātrā ca
+4.8d	vāyuś ca vāyumātrā ca
+4.8e	ākāśaś cākāśamātrā ca
+4.8f	cakṣuś ca draṣṭavyaṃ ca
+4.8g	śrotraṃ ca śrotavyaṃ ca
+4.8h	ghrāṇaṃ ca ghrātavyaṃ ca
+4.8i	rasaś ca rasayitavyaṃ ca
+4.8j	tvak ca sparśayitavyaṃ ca
+4.8k	vāk ca vaktavyaṃ ca
+4.8l	hastau cādātavyaṃ ca
+4.8m	upasthaś cānandayitavyaṃ ca
+4.8n	pāyuś ca visarjayitavyaṃ ca
+4.8o	pādau ca gantavyaṃ ca
+4.8p	manaś ca mantavyaṃ ca
+4.8q	buddhiś ca boddhavyaṃ ca
+4.8r	ahaṅkāraś cāhaṅkartavyaṃ ca
+4.8s	cittaṃ ca cetayitavyaṃ ca
+4.8t	tejaś ca vidyotayitavyaṃ ca
+4.8u	prāṇaś ca vidhārayitavyaṃ ca
+4.9a	eṣa hi draṣṭā spraṣṭā śrotā ghrātā rasayitā mantā boddhā kartā vijñānātmā puruṣaḥ
+4.9b	sa pare 'kṣara ātmani saṃpratiṣṭhate
+4.10a	param evākṣaraṃ pratipadyate
+4.10b	sa yo ha vai tadacchāyam aśarīram alohitaṃ śubhram akṣaraṃ vedayate yas tu somya
+4.10c	sa sarvaḥ sarvo bhavati
+4.10d	tad eṣa ślokaḥ
+4.11a	vijñānātmā saha devaiś ca sarvaiḥ prāṇā bhūtāni saṃpratiṣṭhanti yatra
+4.11b	tad akṣaraṃ vedayate yas tu somya sa sarvajñaḥ sarvam evāviveśeti
+5.1a	atha hainaṃ śaibyaḥ satyakāmaḥ papraccha
+5.1b	sa yo ha vai tad bhagavan manuṣyeṣu prāyaṇāntam oṃkāram abhidhyāyīta
+5.1c	katamaṃ vāva sa tena lokaṃ jayatīti
+5.2a	tasmai sa hovāca
+5.2b	etad vai satyakāma paraṃ cāparaṃ ca brahma yad oṃkāraḥ
+5.2c	tasmād vidvān etenaivāyatanenaikataram anveti
+5.3a	sa yady ekamātram abhidhyāyīta
+5.3b	sa tenaiva saṃveditas tūrṇam eva jagatyām abhisampadyate
+5.3c	tam ṛco manuṣyalokam upanayante
+5.3d	sa tatra tapasā brahmacaryeṇa śraddhayā sampanno mahimānam anubhavati
+5.4a	atha yadi dvimātreṇa manasi saṃpadyate
+5.4b	so 'ntarīkṣaṃ yajurbhir unnīyate somalokam
+5.4c	sa somaloke vibhūtim anubhūya punar āvartate
+5.5a	yaḥ punar etaṃ trimātreṇomity etenaivākṣareṇa paraṃ puruṣam abhidhyāyīta
+5.5b	sa tejasi sūrye saṃpannaḥ
+5.5c	yathā pādodaras tvacā vinirmucyate
+5.5d	evaṃ ha vai sa pāpmanā vinirmuktaḥ sa sāmabhir unnīyate brahmalokam
+5.5e	sa etasmāj jīvadhanāt parāparaṃ puriśayaṃ puruṣam īkṣate tad etau ślokau bhavataḥ
+5.6a	tisro mātrā mṛtyumatyaḥ prayuktā anyonyasaktā anaviprayuktāḥ
+5.6b	kriyāsu bāhyābhyantaramadhyamāsu samyakprayuktāsu na kampate jñaḥ
+5.7a	ṛgbhir etaṃ yajurbhir antarikṣaṃ sāmabhir yat tat kavayo vedayante
+5.7b	tam oṃkāreṇaivāyatanenānveti vidvān yat tac chāntam ajaram amṛtam abhayaṃ paraṃ ceti
+6.1a	atha hainaṃ sukeśā bhāradvājaḥ papraccha
+6.1b	bhagavan hiraṇyanābhaḥ kausalyo rājaputro māmupetyaitaṃ praśnamapṛcchata
+6.1c	ṣoḍaśakalaṃ bhāradvāja puruṣaṃ vettha
+6.1d	tam ahaṃ kumāram abruvaṃ nāham imaṃ veda
+6.1e	yady aham imam avediṣaṃ kathaṃ te nāvakṣyam iti
+6.1f	samūlo vā eṣa pariśuṣyati yo 'nṛtam abhivadati
+6.1g	tasmān nārhāmy anṛtaṃ vaktuṃ
+6.1h	sa tūṣṇīṃ ratham āruhya pravavrāja
+6.1i	taṃ tvā pṛcchāmi kāsau puruṣa iti
+6.2a	tasmai sa hovāca
+6.2b	ihaivāntaḥ śarīre somya sa puruṣo yasminn etāḥ ṣoḍaśa kalāḥ prabhavantīti
+6.3a	sa īkṣāṃ cakre
+6.3b	kasminn aham utkrānta utkrānto bhaviṣyāmi kasmin vā pratiṣṭhite pratiṣṭhāsyāmīti
+6.4a	sa prāṇamasṛjata
+6.4b	prāṇāc chadvāṃ khaṃ vāyur jyotir āpaḥ pṛthivīndriyaṃ mano 'nnam annād vīryaṃ tapo mantrāḥ karma lokā lokeṣu nāma ca
+6.5a	sa yathemā nadyaḥ syandamānāḥ samudrāyaṇāḥ samudraṃ prāpyāstaṃ gacchanti
+6.5b	bhidyete tāsāṃ nāmarūpe
+6.5c	samudra ity evaṃ procyate
+6.5d	evam evāsya paridraṣṭur imāḥ ṣoḍaśa kalāḥ puruṣāyaṇāḥ puruṣaṃ prāpyāstaṃ gacchanti
+6.5e	bhidyete cāsāṃ nāmarūpe
+6.5f	puruṣa ity evaṃ procyate
+6.5g	sa eṣo 'kalo 'mṛto bhavati tadeṣa ślokaḥ
+6.6a	arā iva rathanābhau kalā yasmin pratiṣṭhitāḥ
+6.6b	taṃ vedyaṃ puruṣaṃ veda yathā mā vo mṛtyuḥ parivyathā iti
+6.7a	tān hovāca
+6.7b	etāvad evāham etat paraṃ brahma veda
+6.7c	nātaḥ param astīti
+6.8a	te tam arcayantas tvaṃ hi naḥ pitā yo 'smākam avidyāyāḥ paraṃ pāraṃ tārayasīti namaḥ
+6.8b	paramaṛṣibhyo namaḥ paramaṛṣibhyaḥ
