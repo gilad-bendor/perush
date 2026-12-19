@@ -861,7 +861,7 @@ the dead; "they see a lifetime as an hour", Ps 90:4; a man's deeds heaped beside
 3. **Verbs and nouns:** wn `פתח`, wpi̯ `פילח` (SS 67/81 wpi̯ rʾ `פתח`: a kept split by sense), wbꜣ `פער`; wḏꜥ(-mdw) `שפט`;
    znj `עבר`; ḏꜣi̯ `הסיע`; ḫnḏ `כרע`; qꜥḥ `שכם`; ṯpḥ.t `מחילה`; ḫnj `נעל`; ḥkꜣ `קסם` / `קסמים`; wrḏ `יגע`, nni̯ `נלאה`; pzḥ
    `נשך` (verb only); ḫfꜥ `לפת`, ꜣmm `אחז`, nḏri̯ `לכד`; mki̯ `הַנּוֹצֵר`; ḥqꜣ (verb) `משל`; jsr `אֵשֶׁל`; wnb `ציץ`; sḫpr
-   `חולל`; ḏbꜥ "seal" `הטביע`, ḏbꜥ.w "reproach" `תוכחה`; qfdn.w `בבון` (= AM's jꜥnꜥ: two baboon words, one Hebrew – kept).
+   `חולל` ("stir up, cause"; creation `הִוָּה` since the 2026-12-19 harmonization, §14.6); ḏbꜥ "seal" `הטביע`, ḏbꜥ.w "reproach" `תוכחה`; qfdn.w `בבון` (= AM's jꜥnꜥ: two baboon words, one Hebrew – kept).
 4. **Gates fixed (the coordinator):** the שיטה gate no longer reads the verb `משיט(ים)` / `השיט`; the חם gate no longer
    reads `לוחם(ים)`; the "better than" formula no longer fires on ꜣḫ.kw r ("more akh than"); the `אלה` trap no longer
    fires on ẖr-nṯr. **Rule (the coordinator):** where a base line has `ḏd-mdw jn mꜣꜥ-ḫrw` without `[…]`, the Hebrew has no
@@ -1353,4 +1353,7 @@ the repeated-line check ignores a lacuna `[…]` (NU5 132.1 / 132-2.1). Tests in
 recorded in the entries): nḥm `הציל` / `נטל`; wṯs `הרים` (lift) / `פיאר` (extol) / `הכריז` (wṯs jb "disclose") / `הלשין`
 (wṯs.t); hꜣd `פלש` / AN 17.6 `הפריז`; zni̯ `חרג` / AN 16.14 `חולפת`; ky-ḏd `נוסח אחר` (a variant) / AN 17.5 `במלים אחרות`;
 dwꜣ.t "abyss" (tla854583, another lemma) `מעמקים` / the Duat `הַדּוּאַת`; nḏnḏ ḥnꜥ "take counsel with" `התייעץ` (PH 5,8) /
-nḏnḏ X "ask" `שאל`; ꜣd / ḏnd `זעם` (a synonym pair, as mꜣj / rw `אריה`); sḫpr by sense (open sub-split for the lead).
+nḏnḏ X "ask" `שאל`; ꜣd / ḏnd `זעם` (a synonym pair, as mꜣj / rw `אריה`). **sḫpr (the lead's ruling, 2026-12-19):** "bring into being" (creation)
+`הִוָּה` – MT 52b, 58 (the earliest) and the majority (SI B262, NH 11,10, 12,4, 12,6, 13,4, PH 16,7), the causative of ḫpr
+`נִהְיָה`: NU4 79.2 `אשר הִוָּה את הזרע`, NU6 78.16 `אשר הִוָּה הוא` (from `חולל`); `חולל` (BD, MR E24) / `הקים` (AH, KP) stay
+for "stir up, cause", `גידל` for "raise (a child)" (TB 3,10, PH 7,7).
