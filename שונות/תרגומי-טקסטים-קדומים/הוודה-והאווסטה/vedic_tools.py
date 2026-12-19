@@ -195,7 +195,7 @@ UNITS["AB7"] = (P11,) + UNITS["AB7"][1:]
 UNITS.update({
     "AB7.1-12": (P11, "איתרייה ברהמנה ז 1–12: הזבח של המלך", "tsv", ("DCS/dcs_ab_7.tsv", 1, 12)),
     "AB7.19-34": (P11, "איתרייה ברהמנה ז 19–34: המלך והמשקה", "tsv", ("DCS/dcs_ab_7.tsv", 19, 34)),
-    "AB8": (P11, "איתרייה ברהמנה ח: המשיחה הגדולה, הכוהן של המלך", "tsv", ("DCS/dcs_ab_8.tsv", None, None)),
+    "AB8": (P11, "איתרייה ברהמנה ח: היציקה הגדולה, המועמד־בראש של המלך", "tsv", ("DCS/dcs_ab_8.tsv", None, None)),
     "AIU": (_UPP[0], "איתרייה אופנישד", "tsv", ("DCS/dcs_aitareya_up.tsv", None, None)),
     "TU1": (_UPP[1], "טַיְתִּירִיָּה אופנישד, פרק א: פרק ההוראה", "tsv", ("DCS/dcs_taittiriya.tsv", 1, 1)),
     "TU2": (_UPP[1], "טַיְתִּירִיָּה אופנישד, פרק ב: פרק הנוסח והעונג", "tsv", ("DCS/dcs_taittiriya.tsv", 2, 2)),
@@ -1203,7 +1203,7 @@ def cmd_tr(key, a=None, b=None):
 
 def cmd_fill(path):
     path = os.path.abspath(path)
-    m = re.search(r"annotated-([A-Z0-9.]+)\.rtl\.md$", path)
+    m = re.search(r"annotated-([A-Z0-9.-]+)\.rtl\.md$", path)
     if not m or m.group(1) not in UNITS:
         sys.exit("not an annotated-<KEY>.rtl.md file")
     key = m.group(1)
