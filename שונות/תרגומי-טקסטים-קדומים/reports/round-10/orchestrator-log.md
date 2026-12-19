@@ -19,3 +19,4 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 - 2026-12-19 08:41 UTC: check-in – run 1 alive (RV 4.1–4.4 drafted, reviewed and committed; translator 2 on 4.5–4.15); gate GO range=A.
 - 2026-12-19 09:42 UTC: check-in – run 1 at 942 / 2,247 pādas pushed (4.1–4.20; reviewer 3 on 4.16–4.20); quota allowed.
 - 2026-12-19 10:43 UTC: check-in – run 1 at RV 4.1–4.29 done, 4.30–4.32 drafting; it pauses itself at range A's end (11:19 UTC). Next: range B, Sun 20 Dec 22:00 UTC – resume run 1, launch runs 2 and 3.
+- 2026-12-19 11:04 UTC: run 1 RUN PAUSED at range A's end – RV 4.1–4.33 drafted (1,474 / 2,247 pādas), 4.1–4.32 reviewed, verify 0 problems; branch at d44c7fa9. (Its message says 'Mon 21 Dec 22:00 UTC'; range B is Sun 20 Dec 22:00 UTC – the parent's wake-up is set for that.)
