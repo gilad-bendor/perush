@@ -1066,3 +1066,6 @@ For the coordinator's introduction to the whole epic (`translation--intro.rtl.md
     as [divergence]); Exod 19:4 and Deut 32:11 (the carrying eagle); Gen 28:12–17 (the dream of heaven's gate);
     Gen 37 and 40–41 (dreams, doubled dreams, interpretation; the pit); Gen 30 and 1 Sam 1 (the plea for a child, the
     "name"); Ezek 17 (eagle, poplar, oath, net, garden beds); 1 Kgs 10:19–20 (the lion throne).
+
+## The edition changed (noted 2026-12-19, the Round 9 finalization)
+eBL changed the Etana chapters since our copy of 2026-10-24 (`sources_sync.py` reports them CHANGED); `kings_tools.py verify ET --strict` now fails on OBM.13, where the base has `<ana> nišīša` (an editorial addition) against our `ana nišīša`. Not re-based: a later session compares the new reading editions with the translation and revises line by line.
