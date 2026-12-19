@@ -365,5 +365,148 @@ person `קיבלתי` – all five `tr` translators take it so, and 7a–c are 1
   (*paraśú*, *svádhiti*, *kuliśa*), `נשים` / `הנשים` (*yóṣan*, *gnā́*, *nā́rī*), `בעל־העוז` (four *sahas-* stems),
   `ראה` (√*dr̥ś*, Book 3's √*spaś*); *uttāná* `פשוק` (4.13.5b, with Books 2, 3) where the translators say "upside down".
 
+## RV4.16–4.20 (part 3: the first Indra hymns – Kutsa and Śuṣṇa, Indra's birth, the waters released; translator 3, Round 10 run 1)
+
+### Scope
+RV 4.16–4.20, 305 pādas: 4.16 (84; Indra invited to the pressing, Kutsa and Śuṣṇa 9–13, Vāmadeva named 18a, the first
+F16 at 21), 4.17 (81; stanza 15 is a single pāda in the Zurich text; "how much does Indra care for his mother?" 12),
+4.18 (52; the dialogue of Indra's birth), 4.19 (44; the serpent and the released waters, the three small miracles of 9),
+4.20 (44; the invitation, the gambler, the young man). Five annotated files, five intros, built (`build RV4.16-20`);
+`verify RV4.16-20 --strict`: no problems, 0 repeated-line differences; `check_bible_quotes.py` on all my files: 0.
+
+### Sources consulted
+The Zurich text and morphology (`data`); `freq`/`lexmap` over every lemma of the range (a script printing each lemma's
+Hebrew in Books 7, 2, 3 and parts 1–2), the inverse map (Hebrew → lemmas) and a split check (my Hebrew against the other
+books' for the same lemma), both rerun after each hymn; `grep --all` for every new word; Grassmann (`gra`) for *r̥jrá*,
+*muhuká*, *gádhya*, *jívri*; after each hymn `tr` (Griffith, Grassmann, Geldner, Elizarenkova; no Renou layer for these
+hymns), quoted only as `tr` prints them. **Jamison not consulted** (not reachable); no wording attributed to him. The
+part-2 scratch generator was reused (compact draft + Zurich TSV → פירוק), with a meaning cache that the draft overrides.
+
+### Decisions
+- **F16, the Vāmadeva Indra closing stanza (4.16.21; copied character for character at 4.17.21, 4.19.11, 4.20.11):**
+  `עתה משובח, אינדרה, עתה מהולל,` / `רענון למהלל, כנהרות, הַגְאֵה נא;` / `נעשה לך, בעל־הצהבהבים, נוסח חדש;` / `בהגות
+  נהיה נא רוכבי־מרכבה, זוכי־תמיד.` – pāda a is the §5.9 draft; *íṣ* `רענון` (Book 7); *pīpeḥ* is a perfect injunctive
+  with causative sense ("make swell") – `הַגְאֵה` as 3.15.6a (√*pī* causative), with `נא` because the injunctive is a wish
+  here (Geldner "mögest du … anschwellen lassen", Elizarenkova "Пусть сделаешь"); *ákāri* aorist passive `נעשה`; *rathī́*
+  pl. `רוכבי־מרכבה`, *sadāsā́* pl. `זוכי־תמיד` (7.39.6c). The name is unvocalized in every copy (vocalized earlier in each
+  hymn). 4.16.6d copies 4.1.15d; 4.16.5b copies 3.54.15b; 4.19.2c copies 3.32.11a (with its F2 escape: 2nd person); 4.19.8b
+  copies 4.18.7d (first copy here; 4.18.7d's punctuation was settled before the copy).
+- **4.18, the birth dialogue:** the speakers are marked by `## ` headings (as Book 3's 3.33: "האם", "אִינְדְּרָה, ברחם",
+  "המספר", "שאלה אל אִינְדְּרָה", and for 13 the line's own words) and by quotation marks around each speech (1, 2, 3b,
+  6–9, 11b, 11d) – no speaker word added in the lines. The mother is unnamed in the hymn: Aditi only in the header note.
+  Body words literal: *pārśvá* `מן הצד` (`צֵלָע` is reserved), *āntrá* `מעי`, *śván* `הכלב`, *hánu* `שתי הלסתות`, *gr̥ṣṭí*
+  `המבכירה` (the cow that has calved once; `עגלה` is the dossier's *vatsá*), *árīḷha* `שלא לוקק`, *vidhávā* `אלמנה`,
+  *pādagŕ̥hya* `בתופסך ברגל`. 13 is "I" without a name: the note gives both readings (Indra – Geldner; the poet –
+  the Indian tradition, Manu 10.106). 3b *ná ná ánu gāni* kept as a double negative `לא לא־אלך אחרי (?)`. 1c *janiṣīṣṭa*
+  precative `ייוולד נא`; 8c *mamr̥ḍyuḥ* perfect optative `ירחמו נא`; 6c *pr̥cha* rendered 2sg (Zurich: pl.).
+- **Kutsa (4.16.9–13):** the line keeps Geldner's speech reading open (no quotation marks: the speaker is unclear);
+  *sárūpa* `שווי־צורה`, the woman *r̥tacít* `מבחינת־הסדר`, *kutsyéna* `בשל קוּטְסָה` (the name row needs `קוטסה`),
+  *sū́raś cakrám* `גלגל האור` (*svàr* `האור`, §5.5), *todá* `מַלְמָד` (an ox-goad; `דרבן` is √*cud*'s).
+- **Vr̥tra and the serpent:** the name `וְרִטְרָה` where the hymn tells the myth (4.16.7a, 4.17.1c, 3c, 8c, 4.18.7d,
+  11c, 4.19.8b); *vr̥trā́* pl. `מחסומים` with `[היתר שם]` (4.17.19a); *vr̥trahátya* `הריגת־וְרִטְרָה`; *áhi* `נחש`
+  (gate-licensed: 4.17.1d, 7d, 4.19.2c, 3d, 9c); the pun *vr̥trám vavrivā́ṃsam* `את וְרִטְרָה, שחסם` (√*vr̥* 1 `חסם`, §11.45).
+- **New recurring words (grepped, no collision):** *áva √sā* "unharness" `פרוק`; *jívri* `זקן`; *muhuká* `הבזק`
+  (`רגע` is *muhūrta*'s, `התפרץ` √*r̥ghāy*'s); *r̥jrá* `ערמוני` (`אדמדם` is *aruṣá*'s); *śaśamāná* √*śam* `עמל`
+  (= *śámī*); *vŕ̥t* `פלוגה`; *śāká* `תומך`; *sambhará* `מקבץ`; *samóha* `גוש`; *rāśí* `ערימה`; *vibhañjanú* `מנתץ`;
+  √*iṣ* 1 "send" `מניף` (`הטיל` is √*as*'s); √*ven* `ערג`; √*kruś* `צווח`; √*kṣī* `השחית`; *ā́dartar* `המבקיע`; *vartár*
+  `חוסם`; *apavartár* `הפותח`; *abhinetár* `המנהיג אל`; *śvaghnín* `מנצח־בקוביות` (`מהמר` is *kitavá*'s); *sŕ̥ṇya* `קוצר`;
+  *sīrā́* `תעלה`; *vamrī́* `נמלה`; *nabhanū́* `מעיין`; *ukhachíd* `*שובר־הסיר*` (`קדרה` is *carú*'s); *āsā́t* `מקרבה`;
+  *saṃgá* `מפגש`; *turváṇi* `העובר על` (√*tr̥̄*); *aparván* `במקום שאין בו פרק`; *párvan* `פרק`; *bhū́man* `אזור`
+  (Book 7; `אדמה` is gated for *bhū́mi*).
+- **Aligned with the earlier books after the split check:** *javás* `מרוצה` (4.17.3d), *caná* `אף לא` (4.18.8a–9a),
+  *aryá* voc. `אָרְיָה` (4.16.17c, as 7.86.7c; Grassmann "treugesinnter" in the note), *úd √sthā* `קם` (7.16.3a, 2.15.7b),
+  *sutaraṇá* `קלים לעבור` (= *sutára* 7.97.8d), *dátra* `שי` (Book 3).
+- **Splits kept by sense (said at the line):** *áma* `אימה` (7.34.19b `הסתערויות` collides with *sámr̥ti*; part 1 *ámavant*
+  `בעל־האימה`); *amuyā́* `באופן ההוא`; *pūrvyám* adverb `קודם לכן`; *úttara* comparative `הגבוה יותר`; *carátha* `לנדוד`
+  (√*car* `נדד`); *ádhi √i* `התחשב ב־`; *ní √r̥* `צנח` (√*r̥* `נע`); *ánu √man* `הסכים ל־`; √*gr̥̄* 2 "swallow" `בלע`
+  (`lexmap` folds it with √*gr̥̄* 1 `הילל`); *ví √rī* "sever" `ביתר` (4.19.3d; Geldner "zertrennt") against √*rī* `הזרים`.
+- **Mood:** the 3rd-person imperative without `נא` (4.16.1a–b, 4.20.2a); optatives, the precative and the 1st-person
+  subjunctive with `נא` (4.16.16a, 18d, 19d; 4.17.9d; 4.18.1c, 8c; 4.20.3d, 10d); injunctives by context (narrative past;
+  a wish in 4.16.9a, 9c, 10b, 18a–b; a prohibitive after *mā́*: 4.18.1d, 4.20.10a).
+
+### Open decisions for the user
+- 4.18.13 – who cooked the dog's entrails: Indra (Geldner) or the poet (the tradition)? The line says only "I".
+- 4.16.10c *své yónau* – "in your own womb (seat)" (the two heroes) or "in her own lap" (Geldner)? Kept `ברחם שלכם`.
+- 4.17.14c – Zurich √*hr̥̄* "be angry" (`הזועף`, kept) or √*hvr̥* "lead astray" (Geldner, Grassmann)? The line is in italics.
+- 4.18.8–9 *mámat* – "for my sake" (Geldner, kept) or "now" (Grassmann)?
+- 4.19.5a *dadruḥ* – √*drā* "ran" (Zurich, Grassmann; kept) or "opened" (Geldner)?
+
+### Progress log
+- Drafted hymn by hymn (4.16 → 4.20), each file written, `fill`-ed and `verify`-ed when drafted. For 4.16 `tr` was read
+  after the first draft (fixes: 3, 4a–b, 8b, 9, 11, 12); for 4.17–4.20 my reading of the transliteration was made
+  first, but `tr` was read before the draft was written to disk (an honest deviation from "after drafting"; the readings
+  taken from it are attributed at the lines: 4.17.4a, 12a; 4.18.3b, 4a, 8–9; 4.19.3d, 5a; 4.20.3c).
+- **Pass (a) fidelity:** a script listed every line with an optative, imperative, subjunctive or precative against its
+  `נא`: all as the rules require; token counts checked for every פירוק.
+- **Pass (b) consistency:** the inverse map after each hymn (*muhuká* moved off `התפרצות`, then `רגע`; *r̥jrá* off
+  `אדמדם`; *aryá* off `נאמן`; *samóha* off `ערימה` / `צבירה`; √*ven*, *gr̥ṣṭí*, *ukhachíd*, *sīrā́* off taken words); the
+  split check (above); the four F16 copies diffed by `verify` (identical); the §7.4 / reserved-word scan of notes and
+  intros (word-bounded; one gloss `לשאול` "to ask" replaced).
+- **Pass (c) Hebrew:** the five generated `translation-RV4.<n>.rtl.md` read through; 4.18.7d punctuation, 4.16.17b.
+- `verify RV4.16-20 --strict`: no problems; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- **The god invited as a traveller** (4.16.1–2, 4.20.1–2): unharness "as at the end of the road", the evening halt
+  (*abhipitvá*) – the sacrifice as the inn where the god spends the night.
+- **Light found by song** (4.16.3–4, 6, 8): the seven singers, the rock split "with words", Saramā on the cows' track;
+  the Aṅgiras myth again as the model of every sacrifice.
+- **Two heroes alike in form** (4.16.10–12): Indra and Kutsa ride one chariot; "the woman who discerns the truth" must
+  tell them apart; Indra tears off the sun's wheel – the sun stopped in battle.
+- **A birth against nature** (4.18.1–5): the foetus refuses "the ancient path by which all the gods were born" and
+  comes out "from the side"; a thousand months in the womb; the mother hides him "as a disgrace"; he rises by himself,
+  dressed, and fills both worlds.
+- **Indra and his parents** (4.17.12, 4.18.12): "how much does Indra care for his mother, for the father who begot
+  him?" – and the answer of 4.18: he made his mother a widow, seizing his father by the foot. The god of force owes
+  nothing to his begetters.
+- **The god abandoned** (4.18.11, 4.19.2): "those gods abandon you, my son"; "the gods let themselves down like old
+  men" – Indra alone kills Vr̥tra, with Viṣṇu striding wide.
+- **The bottom of need** (4.18.13): "in distress I cooked a dog's entrails; I found no one among the gods to have
+  mercy"; then the falcon brought the honey (soma). Impurity and want end with the drink.
+- **The waters as women and cows** (4.17.3d, 4.19.5–8): the waters "whose bull is slain"; the unmarried girls made
+  fertile, the barren cows milked; the rivers made easy to cross for Turvīti and Vayya.
+- **Small miracles** (4.19.9): the son of an unmarried girl, gnawed by ants, brought from his hiding-place; the blind
+  man who sees when he grasps the snake; the "pot-breaker" whose joints come together.
+- **Poetry as contest and craft** (4.16.20, 4.20.3, 5): the hymn built "as the Bhr̥gus a chariot"; the sacrifice as a
+  gamble won "like a winning dicer"; the poet calls the god "like a young man thinking of a girl".
+
+### Key parallels
+- 4.18.2b birth "from the side" – [divergence] Gen 2:21 `וַיִּקַּח אַחַת מִצַּלְעֹתָיו` (the woman from the man's side) and
+  Gen 38:29 `מַה פָּרַצְתָּ עָלֶיךָ פָּרֶץ` (a child breaking out out of turn): the irregular birth of the extraordinary.
+- 4.18.13a the dog's entrails cooked in want – [equivalent] 2 Kgs 6:25 `עַד הֱיוֹת רֹאשׁ חֲמוֹר בִּשְׁמֹנִים כֶּסֶף`.
+- 4.18.13b no merciful one among the gods – [equivalent] Isa 63:5 `וְאַבִּיט וְאֵין עֹזֵר`.
+- 4.16.13d the forts worn out "as old age a cloak" – [equivalent] Ps 102:27, Isa 50:9 `כַּבֶּגֶד יִבְלוּ`.
+- 4.19.7d the barren cows milked – [equivalent] Ps 113:9 `מוֹשִׁיבִי עֲקֶרֶת הַבַּיִת`.
+
+### Proposals for the shared renderings
+- **§8, F16 (fixed here; add to §8):**
+
+| F | Source (folded regex) | Hebrew (regex on the unvocalized line) | Lines |
+|---|---|---|---|
+| F16 | `nu stuta indra nu grnanah` | `עתה משובח אינדרה עתה מהולל` | RV 4.16.21a, 17.21a, 19.11a, 20.11a, 21.11a, 22.11a, 23.11a, 24.11a (the Vāmadeva Indra closing stanza, pāda a) |
+| F16b | `isam jaritre nadyo na pipeh` | `רענון למהלל כנהרות הגאה נא` | pāda b |
+| F16c | `akari te harivo brahma navyam` | `נעשה לך בעל־הצהבהבים נוסח חדש` | pāda c |
+| F16d | `dhiya syama rathyah sadasah` | `בהגות נהיה נא רוכבי־מרכבה זוכי־תמיד` | pāda d; also RV 4.56.4d |
+
+- **§5.9 F16 row:** replace "(b–d: translator 3)" by the four lines above; the row's √*pī* note: the perfect injunctive
+  *pīpeḥ* as a causative wish, `הַגְאֵה נא` (3.15.6a `הַגְאֵה`).
+- **New recurring words** (list in Decisions): *áva √sā* `פרוק`, *muhuká* `הבזק`, *r̥jrá* `ערמוני`, *vŕ̥t* `פלוגה`,
+  *śāká* `תומך`, *sīrā́* `תעלה`, *śvaghnín* `מנצח־בקוביות`, √*ven* `ערג`, √*kruś* `צווח`, √*kṣī* `השחית`, the agent
+  nouns of √*vr̥* / √*dr̥* / √*nī* (`חוסם`, `הפותח`, `המבקיע`, `המנהיג אל`).
+- **Names (files only, no row needed):** Uśanā `אוּשַׁנָא` (4.16.2c), Ṛjiśvan `רִגִ'ישְׁוַן` and *vaidathiná*
+  `בן־וִידַתְהִין` (4.16.13b), Mṛgaya `מְרִגַיָה` (4.16.13a), Kuyava `קוּיַוָה` and Pipru `פִּיפְּרוּ` (as Books 7, 2),
+  Saramā `סַרַמָא` (Book 3), Etaśa `אֵטַשָׁה` (Book 7), Kuṣavā `כֻּשַׁוָא` (4.18.8b), Turvīti `טוּרְוִיטִי` and Vayya
+  `וַיְּיָה` (as 2.13.12b), Vyaṃsa as *vyàṃsa* `פרוש־הכתפיים` (the dossier's word, 4.18.9a).
+- **For the coordinator / harmonization:** *dátra* `שי` (Book 3) now meets *óha* `שַׁי` (reviewer 2's 4.10.1d) – one
+  Hebrew for two lemmas; *jániman* `לידה` (4.17.2a, a birth) beside Book 7's `דורות`; *girí* / *párvata* both `הר`
+  (§5.2, noted); *māyā́vant* `בעל־התחבולות` = *māyín*'s (two stems, one sense); *jarimán* `זקנה` = *jarás* / *jaraṇā́*;
+  *hánu* `לסת` beside part 2's *tigmájambha* `חד־הלסתות`.
+
+### Lessons for the guidelines
+- **Run the split check (my Hebrew vs the other books' for the same lemma) as well as the inverse map:** the inverse map
+  finds a new word that is already another lemma's; only the split check found *javás* (`מרוצה` elsewhere) and *caná*
+  (`אף … לא`), where I had used a fresh word for an already-fixed lemma.
+- **Zurich's person and number need a look on short imperatives and perfects:** *pr̥cha* (4.18.6c) is tagged plural,
+  *suṣuma* (4.16.1c) singular – both said in the פירוק.
+
 ## Parallels index
 (generated at the end of the run)

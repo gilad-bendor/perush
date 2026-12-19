@@ -427,7 +427,7 @@ Hebrew per lemma across the four books. Pre-set here (drafts: the translator nam
 its Proposals; later translators follow the merged table):
 | Source | Hebrew | Why / note |
 |---|---|---|
-| *nū́ ṣṭutá indra nū́ gr̥ṇānáḥ / íṣaṃ jaritré nadyò ná pīpeḥ / ákāri te harivo bráhma návyaṃ / dhiyā́ syāma rathyàḥ sadāsā́ḥ* | draft: `עתה משובח, אינדרה, עתה מהולל,` / (b: translator 3) / (c: translator 3) / (d: translator 3) | the Vāmadeva Indra closing stanza (8×: 4.16.21, 17.21, 19.11, 20.11, 21.11, 22.11, 23.11, 24.11; d also 4.56.4d) – **F16, fixed by translator 3 at 4.16.21 and added to §8 at the merge**: √*stu* `שיבח` (*stutá* `משובח`, Book 7), √*gr̥̄* `הילל` (`מהולל`), *nú* `עתה`, *íṣ* (check `lexmap '^is$'` – the noun, not √*iṣ*), √*pī* `גאה` ("swell", Books 7 and 3; the perfect injunctive *pīpeḥ* "make swell" – causative sense), *bráhman* n. `נוסח` (Book 7), *návya* `חדש`, *hárivant* `בעל־הצהבהבים`, *rathī́* `רוכב־המרכבה`, *sadāsā́* `זוכה־תמיד` (RV 7.39.6c) |
+| *nū́ ṣṭutá indra nū́ gr̥ṇānáḥ / íṣaṃ jaritré nadyò ná pīpeḥ / ákāri te harivo bráhma návyaṃ / dhiyā́ syāma rathyàḥ sadāsā́ḥ* | `עתה משובח, אינדרה, עתה מהולל,` / `רענון למהלל, כנהרות, הַגְאֵה נא;` / `נעשה לך, בעל־הצהבהבים, נוסח חדש;` / `בהגות נהיה נא רוכבי־מרכבה, זוכי־תמיד.` (fixed by translator 3, 4.16.21) | the Vāmadeva Indra closing stanza (8×: 4.16.21, 17.21, 19.11, 20.11, 21.11, 22.11, 23.11, 24.11; d also 4.56.4d) – **F16, fixed by translator 3 at 4.16.21 and added to §8 at the merge**: √*stu* `שיבח` (*stutá* `משובח`, Book 7), √*gr̥̄* `הילל` (`מהולל`), *nú* `עתה`, *íṣ* (check `lexmap '^is$'` – the noun, not √*iṣ*), √*pī* `גאה` ("swell", Books 7 and 3; the perfect injunctive *pīpeḥ* "make swell" – causative sense), *bráhman* n. `נוסח` (Book 7), *návya* `חדש`, *hárivant* `בעל־הצהבהבים`, *rathī́* `רוכב־המרכבה`, *sadāsā́* `זוכה־תמיד` (RV 7.39.6c) |
 | *vā́yav ā́ candréṇa ráthena / yāhí sutásya pītáye* | draft: `רוח (וָאיוּ), בוא במרכבה הבהירה` / `לשתיית הנסחט` | the Vāyu refrain (4.48.1–4cd) – **F17, fixed by translator 6**: *vāyú* `רוח` (with the name in parentheses at the first occurrence, as Book 7), *candrá* `בהיר`, √*yā* toward the sacrifice `בוא` (the 2026-12-19 rule), *sutá* (√*su* "press") – `lexmap '^su$'`, *pīti* `שתייה` |
 | *śyená* | `נֵץ` | the corpus's word (RV 1.32.14d, Books 7, 2, 3): the bird that brought the soma (4.26–27) is a falcon, not an eagle; `נשר` never for it |
 | *kṣétra*, *kṣétrasya páti* | `שָׂדֶה`, `אֲדוֹן הַשָּׂדֶה` | 4.57 (the lord of the field, a god); *sī́tā* "furrow" – a goddess here (4.57.6–7): `תֶּלֶם` (translator 7 checks `gra`), *lā́ṅgala* "plough" `מחרשה`, *śúnāsīrau* (two deities of the plough; `gra`); *śunám* "with luck" `למזל` (Book 3's *śuná* `מזל` – the same word); `אדמה` is *bhū́mi*'s (gated) |
@@ -494,6 +494,10 @@ where the fire-offering is near.
 | F14b | `sasvattamam havamanaya sadha` | `תמיד־ביותר לקורא \(לך\) הבא להצלחה` | pāda b |
 | F14c | `syan nah sunus tanayo vijava` | `יהי לנו בן תולדה מגופנו` | pāda c |
 | F14d | `agne sa te sumatir bhutv asme` | `אגני יהי רצונך הטוב הזה עמנו` | pāda d |
+| F16 | `nu stuta indra nu grnanah` | `עתה משובח אינדרה עתה מהולל` | RV 4.16.21a, 17.21a, 19.11a, 20.11a, 21.11a, 22.11a, 23.11a, 24.11a (the Vāmadeva Indra closing stanza, pāda a) |
+| F16b | `isam jaritre nadyo na pipeh` | `רענון למהלל כנהרות הגאה נא` | pāda b |
+| F16c | `akari te harivo brahma navyam` | `נעשה לך בעל־הצהבהבים נוסח חדש` | pāda c |
+| F16d | `dhiya syama rathyah sadasah` | `בהגות נהיה נא רוכבי־מרכבה זוכי־תמיד` | pāda d; also RV 4.56.4d |
 
 
 ## 9. Repeated lines and the dossier
@@ -982,4 +986,9 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - 4.12: Book 7's Varuṇa words (`אשמה`, `עוון`, √*śrath* `התיר`, √*muc* `שחרר`). 4.15.8c *dade* read 1st person `קיבלתי` (against Zurich's 3sg; Geldner, Renou, Griffith).
 - Collisions replaced at drafting: `הילוך`, `עורר`, `דורון` (for words other lemmas held). About a dozen splits against Books 7, 2, 3 explained at their lines – for the consistency pass.
 - The Soma name row no longer matches *sómaka* (` som(?!a |ak)`); Somaka `סוֹמַקָה` (§3.1 RV 4).
+
+### 11.48 RV 4.16–4.20 (Book 4, translator 3 = part 3; merged 2026-12-19)
+- **F16–F16d fixed** (§8, §5.9): every copy (4.17.21, 4.19.11–4.24.11, 4.56.4d) follows character for character. *pīpeḥ* a causative wish `הַגְאֵה נא`.
+- 4.18: speakers marked by `##` headings and quotation marks, no speaker words in the lines; Aditi named only in the notes; body words literal (`מן הצד` – `צלע` reserved –, `מעי הכלב`, `שתי הלסתות`). Vr̥tra as Books 7, 2, 3 (pl. `מחסומים`); *áhi* `נחש` (gated). *javás* `מרוצה`.
+- **Collision:** *dátra* `שי` (Book 3) and *óha* `שַׁי` (reviewer 2, 4.10.1d): *dátra* keeps `שי`; *óha* moves (reviewer 3 rules it).
 
