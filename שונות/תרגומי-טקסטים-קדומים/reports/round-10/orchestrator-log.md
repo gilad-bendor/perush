@@ -17,3 +17,4 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 
 - 2026-12-19 07:45 UTC: the round started; gate GO range=A agents=1; run 1 launched.
 - 2026-12-19 08:41 UTC: check-in – run 1 alive (RV 4.1–4.4 drafted, reviewed and committed; translator 2 on 4.5–4.15); gate GO range=A.
+- 2026-12-19 09:42 UTC: check-in – run 1 at 942 / 2,247 pādas pushed (4.1–4.20; reviewer 3 on 4.16–4.20); quota allowed.
