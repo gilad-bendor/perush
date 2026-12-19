@@ -905,3 +905,8 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - Kept splits, for the reviewer: *varcas* `הדר` (*tejas* `זוהר`), *payas* `חלב`, *indriya* `עוצמה`; *yaśas* `כבוד` (AB7 18.12b `תהילה` – align at review).
 - **Base gaps (DCS against Keith):** AB7 11.1a (a sentence), 10.3c duplicates 10.3b; AB8 11.1–3 (verse joins garbled, 11.2a broken off), 19.2a *vairājyam*.
 - Tool fix (translator B): `fill` accepts keys with a hyphen.
+
+### 11.42 Review R1: SVU, MAU, PRU, MUU (Round 9 run 3; merged 2026-12-19; tables in each project's `review--<KEY>.md`)
+- 53 lines fixed (SVU 20, MAU 2, PRU 15, MUU 16): echo words (*dīkṣā* `חניכה`; *dhāman* `תחום` – `משכן` reserved by sense; *divya* `שמימי`, never `אלוהי`); tense / mood / number; one Hebrew per lemma (*jagat* `העולם הנע`, √*manth* `חבץ`, √*tṝ* `עבר`, *prabhava* / *apyaya* `מוצא` / `כיליון` (the Kaṭha), *bhageśa* `שליט`, singular *devatā* `האֵל`, "winning a world" `זכה`).
+- **The coordinator's rulings:** *kratu* by sense (`רצון` in SVU 4.9a, `טקס` in a list of rites, MUU 2.1.9a – a recorded split); the verb api-√*i* "go into" `נכנס` / the noun *apyaya* "dissolution" `כיליון` (by sense); *raśmi* `קרן` (ray) / `מיתר` (rein, string) by sense; the PRU emendations stay marked in their notes (§6.8 has no sign for them).
+- Tool fix: the קדש gate now catches `הקדשה`, `הקדשות`, `מוקדש`, `התקדש`.

@@ -62,9 +62,9 @@
 
 ### 6a
 `eṣa sarveśvara eṣa sarvajña eṣo 'ntaryāmyeṣa yoniḥ sarvasya prabhavāpyayau hi bhūtānām`
-> זה שליט הכול, זה יודע הכול, זה המנהיג־מבפנים; זה הרחם של הכול – שהרי (הוא) מקורם ושובם של היצורים.
-- **פירוק:** `eṣa sarveśvaraḥ` ("זה שליט הכול"); `eṣa sarvajñaḥ` ("זה יודע הכול"); `eṣaḥ antaryāmī` – antar-yāmin- ("זה המנהיג־מבפנים"); `eṣa yoniḥ sarvasya` ("זה הרחם של הכול"); `prabhavāpyayau` – prabhava-apyaya- ("מקורם ושובם"); `hi` ("שהרי"); `bhūtānām` ("של היצורים").
-- **הערות:** *īśvara* `שליט`, *yoni* `רחם` (שְׁוֵתָאשְׁוַתַרָה); *prabhavāpyayau* כבקַטְהָה 6.11b.
+> זה שליט הכול, זה יודע הכול, זה המנהיג־מבפנים; זה הרחם של הכול – שהרי (הוא) מוצאם וכיליונם של היצורים.
+- **פירוק:** `eṣa sarveśvaraḥ` ("זה שליט הכול"); `eṣa sarvajñaḥ` ("זה יודע הכול"); `eṣaḥ antaryāmī` – antar-yāmin- ("זה המנהיג־מבפנים"); `eṣa yoniḥ sarvasya` ("זה הרחם של הכול"); `prabhavāpyayau` – prabhava-apyaya- ("מוצאם וכיליונם"); `hi` ("שהרי"); `bhūtānām` ("של היצורים").
+- **הערות:** *īśvara* `שליט`, *yoni* `רחם` (שְׁוֵתָאשְׁוַתַרָה); *prabhavāpyayau* כבקַטְהָה 6.11b (`מוצא וכיליון`).
 
 ### 7a
 `nāntaḥ prajñaṃ na bahiḥ prajñaṃ nobhayataḥ prajñaṃ na prajñānaghanaṃ na prajñaṃ nāprajñam`
