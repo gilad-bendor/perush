@@ -143,6 +143,15 @@ are drafts (§5.2): the first translator of each text may revise a row with a re
 | צומ | צוֹם | [cognate] |
 | ארמלה | אַלְמָנָה | [cognate] |
 
+**Independent review of the deeds and letters (2026-12-19) – rows aligned with Ahiqar (the documents follow Ahiqar unless the
+sense differs):** `החוי` / `חוינא` (H of *ḥwy* "show") = `חִוָּה` in all three projects (letters C30 16, C31 15: `אשר חִוָּנוּ
+בוידרנג`; `הֶרְאָה` would merge with *ḥzy* `ראה` of the next line); *ḥdy* = `שָׂמַח` (C30 3, C31 3, C37 12, as AH 106); *ḥmr* "wine"
+= `יַיִן` (C30 21, C31 20, as AH 92–93; Deut 32:14 `חֶמֶר` stays in the apparatus); *mndʿm* = `דָּבָר` (pl. `מנדעמתא` `הַדְּבָרִים`;
+was `מְאוּמָה` in five letter lines); *lnpšhwm* = `לְנַפְשָׁם` (C27 18 = C30 13). **Recorded splits (by sense):** *ʾrḥ* `דֶּרֶךְ`
+(Ahiqar, "way") / `אֹרַח` in the deeds' boundary term `ארח מלכא` `אֹרַח הַמֶּלֶךְ` (C25 6; `דֶּרֶךְ הַמֶּלֶךְ` would be Num 20:17
+verbatim: the apparatus's [divergence]); *lhn* `אֶלָּא` ("but, except"; also C9 6, C37 5) / `מִלְּבַד` ("besides", C15 32–33);
+*šbq* `עָזַב` ("leave", AH, C27 1) / `הֵנִיחַ` ("let", C27 13, C30 23, C31 23); *klʾ* `כָּלָא` as set.
+
 ## 6. Reserved words, gates and traps (`RESERVED`, `TRAPS` in `aramaic_tools.py`)
 - **Gated** (a Hebrew word only where its Aramaic source is in the line): `מִנְחָה` *mnḥh*, `לְבוֹנָה` *lbwnh*, `עוֹלָה`
   *ʿlwh*, `מִזְבֵּחַ` *mdbḥ*, `זֶבַח` *dbḥ*, `מִקְדָּשׁ` *ʾgwr*, `הֵיכָל` *hykl*, `כֹּהֵן` *khn*, `כֹּמֶר` *kmr*, `פֶּסַח`

@@ -75,3 +75,34 @@ note); `סגנ` = `סְגָן`; `כדב` = `כוזב`; `צדק` "win a suit" = `
 the modern reading followed (notes); C15 29 Cowley's `מנ` before `לא דינ` untranslated; C13 11 `אמ` read as `אפמ`;
 C20 6 Cowley `ורשינ` against DEAPS `נכסנ`; date differences noted (C6 1 day 7/17; C8 1 day 1/21; C13 1 day 3/2; C15 year
 lost: Cowley c. 441, Moore 449).
+
+## Independent review (2026-12-19)
+
+Three passes over the ten deeds (232 entries: fidelity, consistency, Hebrew), plus the apparatus and the intros. **58 `>` lines
+changed**: brackets 26, wording (fidelity / consistency) 14, vocalization 14, brackets + vocalization 4. `build` and
+`verify --strict` 0 problems (AH too), `check_bible_quotes.py` 0. No TSV slip found (no `fill` needed).
+
+**Main fixes:**
+- *Brackets* (the corpus rule: a restored ending or one letter → no bracket; a restored stem → the whole word, a prefix
+  letter may stay outside): ≈ 30 brackets inside words removed or widened (C13 8 `ול[מי שאה]בת` → `ול[מי שאהבת]`, C13 12
+  `[מי ש]יוציא` → `אשר יוציא` (Cowley restores only `ז`), C15 27 `[אש]תי … [י]אבד`, C20 4–20, C9 1 the date, C28 2 …);
+  over-bracketing of a single restored letter removed (C9 18 `[בן]`, C15 3 `[באתי]`, C15 8 `[שווה]`, C15 25 `[לה]`, C20 10 `ל[א]`).
+- *Fidelity:* C8 9–10 a doubled relative (`למי אשר / שאהבת`) → `אהבת`, and the 2nd fem. `תתניהו` (as C13 8); C13 6
+  `אלכי` "those" `אלה` → `ההם` (as C14 6); C14 9 `וגרכי` `או` → `ו`; C15 3 a translated verb in `( )` (`(שתתן)` →
+  `(שֶׁ)תִּתֵּן`); C28 12–13 the name `תבא` had moved to line 13 with `(אמה)` added in 12 – restored to its line; C28 13
+  `לא עד נפלג` (imperfect) `פלגנו` → `נפלג`; C28 14 `כל` added without `( )` → `ו(כל) גבר`.
+- *Consistency:* the deed formulas diffed by script (41 phrase pairs over the ten deeds: all agree); C8 6–7 the
+  boundaries' `לה` `לו` → `ממנו` (as C6, C13, C25); C9 5 `כענ` `ועתה` → `כעת` (the `כענ` / `כעת` split); C9 6 `להנ` `אבל`
+  → `אלא`. Lemma → Hebrew map from the פירוק bullets of all three projects (`rev-docs/lexmap.py` in the scratchpad).
+- *Hebrew:* half-vocalized words with a bare prefix (`ביֵב`, `ביָהוּ`, `למִבְטַחְיָה`, `ופִלַּגְנוּ`, `ולִילוּ` …) vocalized
+  whole; C15 27 the trap `מוהרה` → `מָהֳרָהּ`; C8 19 imperatives `בְּנִי וּתְנִי` (unvocalized "my sons"); `לְפַחוֹנְס`.
+- C5's annotated title `על חומה` → `על קיר` (the build's title already had it).
+
+**Decisions:** `ארח מלכא` keeps `אֹרַח הַמֶּלֶךְ` – a recorded split from Ahiqar's `ארח` `דֶּרֶךְ` (`דֶּרֶךְ הַמֶּלֶךְ` would be Num
+20:17 verbatim; the [divergence] stays in the apparatus); `להנ` `אלא`, but `מלבד` for "besides" (C15 32–33) – a split by
+sense (renderings §5, the review's paragraph). The four `{TAD}` lines (C15 6, 7, 31; C13 4) are justified (each
+reverses the law or reads an impossible letter).
+
+**Open:** C15 16 Cowley's supralinear `תקם ח{8} שנן משאן {1}` is given as `(…)` (not translated; elsewhere supralinears
+are translated in `( )`); C13 17 `בְּכַ(פֵּ)י` and C13 12 `ספ(ר)` use `( )` for a scribal omission (§6.8 has `⟨ ⟩`); C8 2
+`ל*נשן*` untranslated (Moore "lady"); C6 1 the day `[יום 3+]4 (= 7)` (Moore 17); C9 2 `[יהודי אשר] בְּאָב` (Cowley's `אב`).

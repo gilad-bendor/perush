@@ -45,3 +45,37 @@ difference is a note in C31 (about 25), the substantive ones: the bribe stated o
   closes each at the line's end (the Ahiqar convention). Almost every "Passover" word of C21 is in Cowley's brackets.
 - Departures noted per line: C37 7 (Cowley `בזז`, Moore `ב 2`), C38 12 (Cowley `בר צחא`, Moore `בר נתנ`), C27 5
   (`גורנא` / `יודנא`), 24 (`[ומדבח]א` / `[אגור]א`), C30 28 (Cowley's stroke read as the numeral 1, `{1} לפ`).
+
+## Independent review (2026-12-19)
+
+Three passes over the nine letters (152 entries: fidelity, consistency, Hebrew), plus the apparatus and the intros. **73 `>`
+lines changed**: brackets 38, wording (fidelity / consistency) 21, vocalization 9, brackets + vocalization 5. `build` and
+`verify --strict` 0 problems (AH too), `check_bible_quotes.py` 0. No TSV slip found.
+
+**Main fixes:**
+- *Brackets:* ≈ 60 brackets inside words (C31 23 lines, C27 17, C33 8: `אֲדוֹנַ[י … וּ]לְרַחֲמִים`, `נָ[פַיִ]ן`, `[מַ]חֲ[סִינִ]ים`,
+  `בת[וך ה]בירה` …) removed or widened by the corpus rule; C21 9 `בין [הימים האלה]` → `בין הימים [האלה]` (`יומי` is visible).
+- *Fidelity:* C31 20 `ועד ז[נ]ה` has no "day": `[היום ה]זה` → `(היום) הזה`, and `ה[הי]א` unbracketed (`זכ` is visible); C27 23
+  Cowley's restored `[לם אל]` had been dropped silently → `[אָכֵן, אַל] יָגֵנּוּ(?)`, with a note (Moore: no negation); C30 10
+  translated Moore's `קימנ` ("standing") over Cowley's `קימו` → tagged `{TAD}`; C38 12 `אשר ב[חיל]` (an added `ב`, a visible
+  stem bracketed) → `של החיל`.
+- *Consistency:* the letter formulas diffed by script (35 phrase pairs: all agree); C31 = C30 diffed word by word (the Hebrew
+  differs only where the Aramaic does); one Hebrew per lemma with Ahiqar: `חוי` H `הֶרְאָה` → `חִוָּה` (C30 16, C31 15),
+  `חדי` `חָדֶה` → `שָׂמֵחַ` (C30 3, C31 3, C37 12), `חמר` `חֶמֶר` → `יין` (C30 21, C31 20), `מנדעמ` `מאומה` → `דבר` (C21 7, C27 2, 12,
+  C30 14, C31 13); C30 13 `ולנפשהומ` `ולעצמם` → `ולנפשם` (= C27 18); C37 5 `להנ` `אבל` → `אלא`; C37 15 the month `פָּאפִי`
+  (renderings §3); C38 5 `אלוהי` → `אֱלֹהֵי` (the gate's form).
+- *Hebrew:* bare prefixes before vocalized words (`ליָהוּ`, `לסְוֵן`, `והִזָּהֲרוּ`, `שחִלְּצוּנִי`, `וחֹרֵי` …) vocalized whole.
+- *Apparatus and intros* (biblical idiom the papyri lack): C30's intro "speaks of the temple's `חורבן` in the very words of the
+  Bible's `חורבן ירושלים`" and "`קורבנות`" → "the description reminds a Hebrew reader of the burning of Jerusalem (2 Kgs 25) –
+  in its own Aramaic words", "מנחה, לבונה ועולה"; the same claim in the note at C30 12; C21's intro `טהרה` → "זכים היו";
+  C33 `בית אלוהיה` → `מקדש יהו` (intro and note); C38 64 "the Passover with its lamb sacrifice" marked as the scholars'
+  conjecture (no letter mentions a lamb).
+
+**Decisions:** **the open split `חוה` is closed: one Hebrew per stem, `חִוָּה`** – Ahiqar already uses it for the same sense
+"show" (208 `[אַל תחווה] לערבי את הים`), Hebrew `חִוָּה` has it (Job 15:17), and `הֶרְאָה` collided with `חזי` = `ראה` in the next
+line (`וראינו בהם`); Ps 118:7 stays an [equivalent] in the apparatus. Splits recorded in renderings §5: `שבק` `עזב` / "let"
+`הניח` (C27 13, C30 23, C31 23); `להנ` `אלא` / `מלבד`.
+
+**Open:** C56 is Cowley's 4-line fragment (TAD A4.4's joins not in the base); C37 3 / 12 `פתיפרס(ן)` and many Persian words
+untranslated in italics; the `כענ` = `כעת` / `כעת` = `עתה` split (Ahiqar's) reads oddly in C30 4 vs C31 3 (same sentence,
+different Aramaic word) – kept, as the base differs.
