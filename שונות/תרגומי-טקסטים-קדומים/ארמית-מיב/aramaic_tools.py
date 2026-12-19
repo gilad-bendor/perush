@@ -105,7 +105,7 @@ RESERVED = [
     (W(r"פסח|הפסח"), r"פסח", "פֶּסַח only for psḥ"),
     (W(r"מצות|מצה"), r"פטיר", "מַצּוֹת only for pṭyr"),
     (W(r"חמץ|חמוץ"), r"חמיר|חמע", "חָמֵץ only for ḥmyr"),
-    (W(r"צדקה|צדק|צדיק"), r"צדק", "the root צדק only for ṣdq"),
+    (W(r"צדקה|צדק|צדיק"), r"צדי?ק", "the root צדק only for ṣdq"),
     (W(r"עולם|עולמים|לעולם|העולם"), r"עלמ", "עוֹלָם only for ʿlm"),
     (W(r"שנא|שנאתי|שנאה|שונא|שנאת|ישנא|תשנא"), r"שנא", "שׂנא only for śnʾ (the divorce formula; Deut 24:3)"),
     (W(r"מוהר|מהרה"), r"מהר", "מֹהַר only for mhr"),
@@ -128,7 +128,8 @@ TRAPS = [
     (W(r"יהו"), "יָהוּ (the god YHW) – always vocalized"),
     (W(r"נדן|נדין"), "נָדִן (Ahiqar's nephew) reads 'sheath' – vocalize"),
     (W(r"כרש|כרשים"), "כַּרְשׁ (the weight) reads 'Cyrus' – vocalize"),
-    (W(r"אל"), "אֵל (a god) / אֶל (to): vocalize the god"),
+    # no ש prefix: `שאל` "asked" is a common verb, not ש + אל
+    (re.compile(PFX.replace("(?:ש|כש)?", "(?:כש)?") + "(?:אל)" + END), "אֵל (a god) / אֶל (to): vocalize the god"),
     (W(r"מהר"), "מֹהַר (bride-price) reads 'quickly' – vocalize"),
     (W(r"ענני"), "עֲנָנִי (a name) reads 'my cloud' – vocalize"),
     (W(r"חנום|חנוב"), "חְנוּם (Khnum) – vocalize"),

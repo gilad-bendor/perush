@@ -12,7 +12,7 @@
   uncertain letter; `{N}` a numeral sign. The page images are not kept.
 - **Document start pages (leaf, printed page):** no. 5 (47, p. 11), 6 (52), 8 (58), 9 (62), 13 (74), 14 (78), 15 (81),
   20 (94), 21 (97), 25 (120), 27 (134), 28 (140), 30 (145), 31 (156), 32 (159), 33 (161), 37 (169), 38 (172), 56 (198);
-  Ahiqar text pp. 212–220 (leaf 248 = p. 212), Cowley's translation and notes follow.
+  Ahiqar text pp. 212–220 (p. 212 = leaf index n247), Cowley's translation and notes follow.
 - **Usefulness:** the only open edition of all these texts; old (Sachau's and Ungnad's readings, Cowley's restorations),
   so every line is compared with DEAPS (Moore 2026, the TAD readings revised; `../DEAPS/`, consulted, git-ignored) by
   `ארמית-מיב/aramaic_tools.py data`.
