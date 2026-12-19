@@ -861,3 +861,10 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   for the harmonization).
 - 3.55.2a *juhuranta* read with Grassmann / Geldner / Renou as √*hvr̥* `התעה` (Zurich: √*hr̥̄*). Left for the
   harmonization: *védas* `ידע` / `רכוש`; *sajātyà*, *pratīcī́na*, *padá* `עקבות` / `מדרך`.
+
+### 11.36 The Aitareya, Kena and Īśā Upaniṣads (Round 9 run 3, translator U = part 1; merged 2026-12-19)
+- **Fixed for every later part:** *upa-√ās* `סגד (ל־X כ־Y)` (KU2 5.3b precedent; gerundive `יש לסגוד לו`; the Kena refrain `לא זה שסוגדים לו כ"זה"`); *ātmán* `נפש` (feminine: the creating self of AIU takes feminine verbs); *bráhman* `נֹסַח`, *brahmā* `בְּרַהְמָא`; the faculties `מחשבה` / `דיבור` / `ראייה` / `שמיעה`; *prāṇa* `נשימה`, *apāna* `הנשימה־הנכנסת`; √*sṛj* `שילח`; *agre* `בַּתְּחִלָּה`; F15 `מי שיודע כך` (with a pronoun inside where the source has one).
+- **AIU:** √*īkṣ* `הרהר` (AB 7.16); abhi-√*tap* `ליהט` (never a רחף verb); √*mūrch* caus. `גיבש`, *mūrti* `גוש`; nir-√*bhid* `נבקע`; *devatā* `אֵלִים`; *āyatana* `מעון`; *pratiṣṭhā* / prati-√*sthā* `בסיס` / `התבסס`; *prajñāna* / *prajñā* `בינה` (`תבונה` is *manīṣā*'s); *vidṛti* `הקרע`; *āditya* `שמש` (a recorded split with *sūrya*); names Idandra `אִידַנְדְּרָה`, Vāmadeva `וָאמַדֵּוָה`.
+- **Kena:** the speaking gods by name (`אַגְנִי`, `וָאיוּ`, `אִינְדְּרָה`, Maghavan `בעל־השפע`); *yakṣa* `מראה־פלא` (RV 7.61); Umā Haimavatī `אוּמָא הַיְמָוַטִי`; *vināśa* `כיליון`; *upaniṣad* `אוּפַּנִישַׁד`.
+- **Īśā:** *īś* `השליט` (never `ה'` / `אֱלֹהִים`; `אדון` is *páti*'s); √*gṛdh* `חמד` ([equivalent] Ex 20); *sambhūti* / *sambhava* `הוויה`; *svayambhū* `הקיים־מעצמו`; *kavi* `משורר`; *anila* `הנושב`.
+- Aligned to the corpus: √*miṣ* `מעפעף`, *mati* `רעיון`, *dhṛti* `עמידה`, √*ej* `רוטט`, vi-√*vic* `הבדיל`, *śāśvata* `תמידי`.

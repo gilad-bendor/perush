@@ -18,4 +18,72 @@ Line data: `python3 -I -B ../vedic_tools.py data <KEY>`; the units and line coun
 
 ## Progress log
 
+## ISA 1a–18b (Round 9 run 3, translator U, part 1)
+
+### Scope
+The whole Īśā Upaniṣad (Kāṇva; = Vājasaneyi Saṃhitā 40), 18 verses = 36 half-verse lines: `annotated-ISA.rtl.md`, `translation--intro-ISA.rtl.md`, `translation--head.rtl.md`; built `translation-ISA.rtl.md` + `translation.rtl.md`. Labels = Hume's verse numbers.
+
+### Sources consulted
+- Base: GRETIL (`../../sources/GRETIL/gretil_isa.tsv`), no morphology: every word parsed with MW (`mw`: *vāsya*, *īś*, *anej-*, *upa-√ās* …).
+- Rank 3 (after drafting): Hume 1921 (OCR lines ≈ 22225–22460), from the OCR only.
+- Precedents: the Kaṭha (KU1 1.3b, KU2 4.1a), the Kena and the Aitareya (this run), RV Books 2, 3, 7 (`lexmap`).
+
+### Decisions
+- *īś* (the Lord) `השליט` (the root of √*īś* `שולט`, RV); not `ה'`, `אֱלֹהִים` or `אדון` (*páti*'s; KU2's *īśāna* `אדון` is another word). *vāsya* `יש לעטוף` (MW "to be covered or enveloped, ĪśUp."); the alternative "to be dwelt in" in the note.
+- √*gṛdh* `חמד` – the natural Hebrew, a real hidden echo, tagged [equivalent] Ex 20:13 `לֹא תַחְמֹד`.
+- *vidyā* / *avidyā* `ידיעה` / `אי־הידיעה` (KU); *sambhūti* / *sambhava* `הוויה`, *asambhūti* / *asambhava* `אי־הוויה` (`התהווה` is *sám √vṛt*'s; `הִוָּוּת` was rejected because its plene form reads `הַוּוֹת` "ruin"); *vināśa* `כיליון`.
+- *kavi* `משורר` (renderings §5.1), *manīṣin* `בעל־התבונה` (RV), *paribhū* `הסובב`, *svayambhū* `הקיים־מעצמו` (KU2 4.1a), vi-√*dhā* `חילק`.
+- *asurya* `של האַסוּרָה` (*ásura* §5.1; Hume's variant *a-sūrya* "sunless" in the note); 3a copies KU1 1.3b's structure (`…, באמת, העולמות ההם`).
+- √*ej* `רוטט` (RV), *pūṣan* `פּוּשָׁן`, *yama* (16a) `יָמָה` – the name, as §3.1 requires (Hume "Controller", noted), *prājāpatya* `בן פְּרַגָ'אפַּתִי`, *raśmi* `מיתר` (RV: the sun's cords).
+- *hiraṇmaya pātra* `כלי של זהב`; *mukha* "face" `פנים` (AIU's "mouth" `פה`: split by sense); *apihita* `נסתר`; *satyadharma* `מי שמשפטו אמת` (*dharma* `משפט`, KU).
+- *anila* `הנושב` (`רוח` is reserved for *vāta / vāyu*); *bhasmānta* `שסופה אפר`; *kratu* `רצון`, √*smṛ* `זכר`, *om* `אוֹם`.
+- 18a–b (= RV 1.189.1): *vayuna* `מנהג`, *supatha* `שביל טוב`, *enas* `עוון`, *namas* `קידה`, √*vidh* `נכבד`, √*yu* `הסיר` (RV precedents).
+
+### Base problems (GRETIL against Hume 1921)
+- No gap and no commentary in the base (all 18 verses, as Hume).
+- Typing slips in the GRETIL root text (translated by the intended reading, noted): 8b *yāthātathyator 'thān* (= *yāthātathyato 'rthān*), 9b *ya uvidyāyāṃ* (= *ya u vidyāyāṃ*), 10a *vidyayān yad* (= *vidyayā 'nyad*).
+
+### Open decisions for the user
+- 4b *apaḥ*: "the waters" or "actions" (Hume) – the unaccented text allows both; `המים (?)`.
+- 16a *yama*: the name Yama (the tool's rule) or "controller" (Hume).
+- 10a: the instrumental (`בידיעה … באי־הידיעה`) translated as such, against Hume's "other than".
+
+### Progress log
+- Drafted 36/36 in five sections; `fill`, `verify ISA` (gate: `(אדם)` → `(איש)`; trap: `אֶל`); a placeholder parallel and a guessed Kaṭha wording found in pass (a) and removed.
+- Pass (b): `lexmap` alignment: √*ej* `זע` → `רוטט`, *manīṣin* → `בעל־התבונה`, *śāśvata* → `התמידיות`, √*yu* → `הסר`; 13b = 10b identical; 12a–b, 14b follow 9a–b, 11b.
+- Pass (c): `הִוָּוּת` → `הוויה` (plene reading).
+- `check_bible_quotes.py`: 0; `verify ISA --strict`: 0 problems.
+
+### The text on its own terms
+- Enjoyment through renunciation, and no coveting (1a–b): the ethics follows from the world being "wrapped in the Ruler".
+- Action allowed, a hundred years of it, if the deed does not "stick" (2a–b).
+- The paradoxical One: unmoving and faster than mind, far and near, inside and outside (4a–5b).
+- Seeing all beings in the self and the self in all beings: no delusion, no grief (6a–7b).
+- Two symmetrical darknesses, of ignorance and of (partial) knowledge, and their union that crosses death (9a–14b).
+- A dying man's prayer to the sun: the golden lid on truth's face; "that person yonder – I am he"; breath to the wind, body to ashes; "Purpose, remember the deed" (15a–17b).
+- The text ends with a Rigveda verse to Agni (18a–b = RV 1.189.1), the cremation fire.
+
+### Key parallels
+- [equivalent] 1a – Jer 23:24 `הֲלוֹא אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ אֲנִי מָלֵא`.
+- [equivalent] 1b – Ex 20:13 `לֹא תַחְמֹד` (√*gṛdh*: a real hidden echo, kept and tagged).
+- [equivalent] 5a – Jer 23:23 `הַאֱלֹהֵי מִקָּרֹב אָנִי … וְלֹא אֱלֹהֵי מֵרָחֹק`; [equivalent] 5b – Ps 139:7.
+- [divergence] 15a – Ex 33:20, the hidden face: here the dying man asks that it be uncovered.
+- [equivalent] 17a – Gen 3:19 and Eccl 12:7: the body to dust / ashes, the breath to the wind / God.
+
+### Proposals for the shared renderings
+| Source | Hebrew | Note |
+|---|---|---|
+| *īś*, *īśa* (the Lord) | `השליט` | never `ה'` / `אֱלֹהִים`; √*īś* `שולט` |
+| √*gṛdh* | `חמד` | [equivalent] Ex 20:13 |
+| *sambhūti*, *sambhava* / *a-* | `הוויה` / `אי־הוויה` | |
+| *vināśa* | `כיליון` | |
+| *svayambhū* | `הקיים־מעצמו` | KU2 |
+| *kavi* | `משורר` | §5.1 |
+| *anila* | `הנושב` | `רוח` reserved |
+| √*ej* / *anejat* | `רוטט` / `אינו רוטט` | RV |
+| *ātmahan* | `ההורגים את נפשם` | |
+
+### Lessons for the guidelines
+- A GRETIL root text extracted from bold type keeps typing slips of sandhi (*uvidyāyāṃ*): parse each word against MW, and note every slip in the entry rather than "correcting" the base.
+
 ## Parallels index
