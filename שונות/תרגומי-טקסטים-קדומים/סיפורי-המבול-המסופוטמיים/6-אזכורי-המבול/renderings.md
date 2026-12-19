@@ -8,7 +8,7 @@ Words used in this project and not (yet) in the shared `../renderings.md`. The s
 |---|---|---|---|---|
 | a-ma-ru ba-ur₃ ★ | הַמַּבּוּל שָׁטַף | `גָּבַר`, `בָּא` | ur₃ "sweep, level". No Genesis verb, so no false echo. | SKL 39 |
 | eĝer a-ma-ru ba-ur₃-ra-ta ★ | אַחֲרֵי שֶׁשָּׁטַף הַמַּבּוּל | `אַחַר הַמַּבּוּל` (would hide the verb) | [equivalent] `אַחַר הַמַּבּוּל` | SKL 40; Lagaš 1; Death F 30, 123 (without eĝer) |
-| nam-lugal an-ta ed₃ | הַמְּלוּכָה יָרְדָה מִן הַשָּׁמַיִם | | [absent] in Genesis | SKL 1, 41; Lagaš 10 (e₃ "יצאה") |
+| nam-lugal an-ta ed₃ | הַמַּלְכוּת יָרְדָה מִן הַשָּׁמַיִם | | [absent] in Genesis | SKL 1, 41; Lagaš 10 (e₃ "יצאה") |
 | mu N i₃-ak / in-aka | עָשָׂה N שָׁנָה | `מָלַךְ` | The formula; the verb is "do". | SKL; Lagaš; Dynastic Chronicle |
 | mu-bi N ib₂-ak | עָשׂוּ שְׁנוֹתֵיהֶם: N (one king: עָשָׂה שְׁנוֹתָיו: N) | | | SKL 7, 17, 23… |
 | lugal-am₃ | הָיָה מֶלֶךְ | `מָלַךְ` | Copula, not a verb "to reign". | SKL 27, 33, 44 |

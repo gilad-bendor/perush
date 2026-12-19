@@ -84,7 +84,7 @@ Words used only in this text (the shared terms are in `../renderings.md`). Table
 | *lu₂ zid* | `איש נאמן` | | not "righteous" | 121 |
 | *gi-sig kiri₆* | `גדר קנים של גן` | [equivalent] Lam 2:6; Ps 62:4 | | 122 |
 | *dub₂* "knock over" | `נדחה` | | | 122 |
-| *nam-lugal* | `מלוכה` | | | 123 |
+| *nam-lugal* | `מלכות` | | | 123 |
 | *lul-e-eš* / *zid-de₃-eš* | `בשקר` / `באמת` | [divergence] Jer 1:10; 31:27 | | 125 |
 | *ḫa-la ba-bi-a* | `חלק מנתו` | [equivalent] Isa 17:14; Ps 16:5 | | 126 |
 | *za-lam-ĝar e₂ ki-buru₁₄ bur₁₂-ra* | `אוהל, בית בשדה הקציר העקור` | [equivalent] Isa 1:8; Isa 38:12 | | 127–128 |
@@ -178,7 +178,7 @@ Words used only in this text (the shared terms are in `../renderings.md`). Table
 | *de₆*, *ir*, *laḫ₄* | `נשא` | [equivalent] 2 Kgs 20:17; Jer 20:5; Amos 4:2 | one Hebrew verb | 216, 228, 270, 276, 277, 283 |
 | *i₃-udu* | `חֵלֶב` (vocalized) | [equivalent] Ps 22:15 | | 217 |
 | *ud* "sun" | `שֶׁמֶשׁ` (vocalized) | | third sense of *ud* | 217 |
-| *ḫa-zi-in*; *ĝiš-gid₂-da*; *mitum* | `גרזן`; `חנית`; `מֵפִיץ` | [equivalent] Ps 74:5 | *šita₂* = `מפץ` (creation) | 218, 220, 222, 242 |
+| *ḫa-zi-in*; *ĝiš-gid₂-da*; *mitum* | `גרזן`; `רומח`; `מִתּוּם` | [equivalent] Ps 74:5 | *šita₂* = `מפץ` (creation) | 218, 220, 222, 242 |
 | *im-til-la-gin₇* | `שכלה` | | | 218, 222 |
 | *saĝ tug₂ … dul* | `את ראשו בבגד לא כיסו` | [equivalent] Ps 79:3 | | 218 |
 | *maš-da₃ ĝiš-bur₂-ra dab₅-ba-gin₇* | `כצבי שנתפס בפח` | [equivalent] Isa 51:20 | | 219 |

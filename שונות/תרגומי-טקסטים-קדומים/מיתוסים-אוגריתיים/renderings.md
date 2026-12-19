@@ -898,3 +898,4 @@ project): *amt* `אמה`, *mšmʿt* `משמעת` (1 Sam 22:14), *khn* `כוהן`
 (2.75:7), *alp* `בקר` / `שוורים` (2.91:3), *knt* `יציבות` / `עת` (2.98:10). **Collision settled by the coordinator:**
 *lḥm* (II) "fight" (2.82) keeps its cognate `נִלְחַם`; *mḫṣ* Gt (the Baal Cycle, 1.3 II:6, 23, 29, III:46) moved from
 `נלחמה` / `נלחמתי` to `נאבקה` / `נאבקתי`.
+- 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`) – recorded, no line changed: *mḫṣ* Gt `נאבק` stays (the Vedic corpus's `נאבק` renders non-Semitic words: principle (1) of 2026-10-30, no cognate at stake); the letter address `אל X אמור:` is one formula with the Sumerian / Akkadian letters of `../קולות-היום-יום/` – any change applies to both corpora; *sglt* `סְגוּלָּה` = Akk. *sikiltu* (LH 1633′ `וסגולה`): one word, consistent (the plene / defective vocalization follows each file); *ʿprm* `*עפירים*` binds the Amarna letters when they are translated.
