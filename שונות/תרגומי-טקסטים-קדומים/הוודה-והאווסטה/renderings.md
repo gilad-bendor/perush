@@ -973,7 +973,7 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 ### 11.46 RV 4.1–4.4 (Book 4, translator 1 = part 1; merged 2026-12-19)
 - 4.1.2–3 *ā́ vavr̥tsva* middle "turn (yourself) to your brother Varuṇa"; 4.1.4b *áva yāsisīṣṭhāḥ* `התחנן נא (והורד אותו) מטה` (√*yā* 2 `התחנן`), 5c `זבח (והורד) … מטה`.
 - *kathā́* `איך` (with `מה` where the source has *kím*) through the litany 4.3.5–8; √*gr̥h* `התלונן`; *ā́gas* `אשמה` (Book 7); *r̥téna* `בסדר` (4.3.9–12).
-- √*yam* "restrain" `ריסן` (*yantár* `מרסן`); √*kr̥p* `השתוקק` (`התחנן` is √*yā* 2's); √*nu* `הריע`; *dúrya* `מגורים`; *nīḷá* `מרבץ`; *prásiti* "net" `רשת`.
+- √*yam* "restrain" `ריסן` (*yantár* `מרסן`); √*kr̥p* `התגעגע` (`השתוקק` is √*kā*'s, `התחנן` √*yā* 2's; reviewer 1); √*nu* `צעק` (Books 7, 2, 3; reviewer 1); *dúrya* `מגורים` (Book 7.1.11c `בתים`: for the consistency pass); *nīḷá* `מרבץ`; *prásiti* "net" `רשת`.
 - 4.1.15d is the first copy of 4.16.6d (copy it). §5.9's *aditi* aligned to §3.1 `אַדִיטִי`.
 - Older splits noted for the harmonization (not changed): `עליז` (*raṇvá*, *ghŕ̥ṣvi*, *súmakha*), `קילוס` (*śáṃsa*, *śastí*).
 

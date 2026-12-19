@@ -175,5 +175,36 @@ drafting each hymn `tr` (Griffith, Grassmann, Geldner, Elizarenkova, Renou), quo
 - **Read the rank-3 translations for voice before fixing a refrain-like pattern:** 4.1.2–3's middle *vavr̥tsva* reads
   "turn yourself to Varuṇa" in three of five translations; my first draft followed the older "bring Varuṇa".
 
+### Review (reviewer 1)
+Independent fidelity review of RV 4.1–4.4 (290 pādas), each `>` line against the Zurich text and morphology (`data`),
+with the פירוק; `lexmap` over the part against Books 7, 2, 3; `grep --all` for the six new Hebrew words; a script scan of
+notes, intros and תרגומים bullets for §7.4 / reserved strings and "Jamison" (clean); every quoted rank-3 wording checked
+against `tr` / `gra`. **8 `>` lines changed**, 8 פירוק segments, 3 quotations, 4 intros / head; `build RV4.1-4`,
+`verify RV4.1-4 --strict` (no problems, 0 repeated-line differences), `check_bible_quotes.py` (0).
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| 4.1.16c, 4.3.11b | `הריעו` | `צעקו` | √*nu* "shout" is `צעק` in Books 7, 2, 3 (7.31.4b, 7.32.22a, 7.42.1c, 7.87.2a, 2.34.10c, 3.51.1b): a split, not a new word; `הריעו` is also 3.51.9b's √*mad* |
+| 4.1.14d, 4.2.18c | `השתוקקו` | `התגעגעו` | `השתוקק` is √*kā*'s in Books 7, 2, 3 (7.27.1c, 2.31.7c, 3.3.3d, 3.3.10a, 3.5.2c, 3.9.2a, 3.62.5c): two lemmas in one Hebrew; `התגעגע` is free in the Vedic corpus |
+| 4.3.1d | `עשו (אותו) הנה` | `עשו (אותו הנה)` | the preverb *ā́* is already `הנה` in 1a (tmesis): no second unbracketed `הנה` |
+| 4.3.2d | `טוב־האחור` | `*טוב־האחור*` | *svapāka* hapax, "uncertain" in the note: italics (§6.8) |
+| 4.4.4a | `כנגד (הם)` | `כנגד (האויב)` | Hebrew; as 3a |
+| 4.4.9a | `יטפל` | `יטפל נא` | *caret* optative: the optative keeps `נא` (§11.45), as 4.1.19a, 4.3.12d, 15d |
+| 4.1.8a; 4.2.9d; 4.2.18a, c; 4.4.3c, 5a, 5c, 13d | פירוק | – | the Hebrew in `("…")` matched to the line (*abhí*, *pári*, *áva*, *áha* `–`; *ná* glossed "לא"; *mártānām* `אל בני התמותה`; *yūthā́* `בעדרי`; *yáḥ* `מי`; *ádhi* + abl. `הרחק`) |
+| all four files | `"…; …"` in 39 glosses | `"…, …"` | a `; ` inside a gloss split the פירוק segment, so `lexmap` lost those lemmas (√*kr̥p* among them) |
+| 4.1.3 (Griffith), 4.1.4 (Griffith), 4.3.11a (Geldner) | wordings not in `tr` | the `tr` wordings ("swift as a wheel, like two car-steeds in rapid course"; "put far away from us the God's displeasure"; "gesprengt") | quote only from `tr` |
+| intros 4.2, 4.3, 4.4; head | 4.2 "פתחו" (16d is subjunctive `יפתחו`); 4.3 title "איך תדבר אל וַרוּנָה?" and "כסוס מרוץ" (not in the lines); 4.4 "בחצים"; head `הסומה` | the lines' own words; `הסוֹמָה` | the intros say nothing the lines do not; §7.3 trap |
+| 4.2.18c note | "במלך מת" | "במלך בן תמותה" | Purūravas is mortal, not dead |
+
+**Rulings for the coordinator:**
+- renderings §11.46 and §5.9 proposals: √*nu* `צעק` (not `הריע`), √*kr̥p* `התגעגע` (not `השתוקק`); 3.51.9b √*mad* `הריעו`
+  stays an outlier of Book 3 (√*mad* `התבסם`).
+- *dúrya* f. pl. `מגורים`: no collision in Books 7, 2, 3, but 7.1.11c renders the same noun `בבתים` (and `מגורים` is the
+  Gāthās' *hušiti*); keep `מגורים` (`בית` is *dáma*, *duroṇá*, *gr̥há*, *pastyā̀*) or align 7.1.11c.
+- *prásiti* `רשת` (no Rigveda collision; SVU's *jāla* is also `רשת`, the same sense); *nīḷá* `מרבץ`, √*yam* `ריסן`
+  (= 3.38.3c, 7.66.10c `ריסנו`): no collisions.
+- Left by sense, as recorded: √*ghuṣ* `האזין` (4.4.8a; 3.33.8b `ישמיעו`), ví √*yu* 2 `ייפרד` (4.2.9c; elsewhere `הסיר`),
+  pári √*vr̥* 1 `תקיף` (4.2.9d; cf. `מוקפים`), 4.4.11a `(בדיבורי) הגדול` (Geldner's reading, kept).
+
 ## Parallels index
 (generated at the end of the run)
