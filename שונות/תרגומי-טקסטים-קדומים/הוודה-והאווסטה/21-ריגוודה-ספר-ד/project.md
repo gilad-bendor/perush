@@ -325,5 +325,45 @@ reused, with a guard that turns `; ` inside a gloss into `, `.
 - **Grammatical person in the perfect middle** (*dade*, 4.15.8c; *viveda*, 4.5.9d): Zurich's 3sg can be 1sg; read the
   context and the rank-3 translations before following it.
 
+### Review (reviewer 2)
+Independent fidelity review of RV 4.5–4.15 (347 pādas), each `>` line against the Zurich text and morphology (`data`) and
+the פירוק; `lexmap` both ways (lemma → Hebrew against Books 7, 2, 3; Hebrew → lemmas over the Rigveda files); a scan of
+notes, intros and תרגומים bullets for the §7.4 / reserved words (word-bounded; clean – the only hits were `האחרון`,
+`מחלק`, `לשאול` "to ask"); every rank-3 wording checked by script against `tr` / `gra`; 4.13.5 = 4.14.5 diffed (identical).
+**7 `>` lines changed**, 2 more פירוק segments, 4 quotations, notes in 4.5 / 4.6 / 4.10 / 4.12, two intros and two
+headers; `build RV4.5-15`, `verify RV4.5-15 --strict` (no problems, 0 repeated-line differences), `check_bible_quotes.py` (0).
+Jamison not consulted.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| 4.5.6a | `*הקטן*` | `כמה (קטן אני)!` | *kíyant* is `כמה` (2.30.1d): a split; the "small" is the interpretation (Geldner, Renou "who am I"), now in `( )` |
+| 4.5.7d | `*הנחפז*` | `*המתרוצץ*` | *jábāru* collided with *bhúrṇi* `הנחפז` (7.86.7b, 3.3.5d); `הממהר` is *raghuyánt* (9d) |
+| 4.6.3a | `*לוהטת*` | `*מלובנת*` | *sujūrṇí* collided with √*tap* `לוהט`; Grassmann "sehr erhitzt" |
+| 4.6.6b | `המשתנה` | `השונה` | *víṣuṇa* is `השונה` in 7.21.5c, 3.54.8d; Grassmann's own sense is "in seinen Erscheinungen wechselnd" – no different sense here; the note's Geldner "unstet" is not in `tr` |
+| 4.9.6a | `רדוף` | `אתה רודף` | *véṣi* is indicative (as 5a `אתה רודף`), not an imperative |
+| 4.10.1d | `נצליח נא … בדורונות` | `נגשים נא … בְּשַׁי` | √*r̥dh* is `הגשים` in Books 7, 2, 3 (2.28.5b the same form *r̥dhyā́ma*); *óha* `דורון` collided with *deṣṇá* (Book 7) |
+| 4.12.4a | `אם אף (דבר) אשר לך` | `כי אף (דבר) אשר לך` | `אם` is not in the source and *hí* was unrendered; header and intro paraphrase ("אם") aligned |
+| 4.7.9d, 4.11.6d | *cit* `("אף")` | `("–")` | the line has no `אף` |
+| 4.5.5d note | Renou "le séjour profond" | Grassmann "jene tiefe Stätte" | Renou has "ce mot mystérieux" (as the תרגומים bullet says) |
+| 4.6.8c, 4.11.2b notes | "Pfeil (?)", "להבה"; Renou "(tel) un chenal …" | "dem Zahn des Pfeils (?)", "den Flammenzahn"; "un chenal, grâce au tremblement-poétique" | quote only as `tr` prints |
+| 4.5 notes 1b, 1d (footnote), 3b, 6d, 10c, 11b, 14d | "the light that 1d props", "the sun's light", "who impregnates the world", flat identifications | the line's own words; "perhaps", "probably" | the riddle: no claim the lines do not make |
+| intro 4.5; 4.12 | "they begot the deep track" (no `?`), "the small one", "carries the song he received", Agni "thought them"; 4.12 "יגבר", "ישגשג" | the lines' wording, with `(?)`; `יתעלה`, `משגשג` | the intros say nothing the lines do not |
+
+**Splits kept** (the source's sense differs, said at the line): *bhārá* `משא` (≠ *bhára*); *anirá* `חסר־לשד` (≠ *ánirā*);
+*vásman* 1 `כסות` (≠ "nest"); *mitró ná* `כמו רֵעַ`; √*vāj* "spur on" `מזרז`; *prá* √*tr̥̄* `העביר קדימה` / `יוארכו`;
+*ā́* √*dā* mid. `קיבלתי` and √*dhā* mid. + *gárbha* `מקבלת` (receive, conceive); *ví* √*pr̥c* `הפריד` (≠ *sám* √*pr̥c*
+`מזג`); *ví* √*vac* `הסבר`; *cétana* n. `ההבחנה` (Books 2, 3 `המודע` are the adjective). **4.15.8c *dade***: kept as 1st
+person `קיבלתי` – all five `tr` translators take it so, and 7a–c are 1st person; the perfect middle 1sg = 3sg.
+
+**Rulings for the coordinator:**
+- *sádam* `לעולם` under *mā́* (4.12.5c): kept as recorded (the negated "always" = "never"), but `לעולם` is also *nú* in
+  7.32.5b, 7.56.15d; alternatively `בכל עת` everywhere.
+- *triviṣṭí* `שלוש פעמים` (4.6.4d, 4.15.2a) shares its Hebrew with *trís* (Book 7, 17×). Grassmann gives the same sense
+  ("dreimal"); `הקפה` is *páriṣṭi* (7.19.7a), `סיבוב` the KSU's *āvŕ̥t*, `סבבים` *trivártu* (7.101.2d) – left as is; the
+  translator's §5.9 proposal should note the synonym or choose another word.
+- Pre-existing collisions met here, not changed: `התר` (√*śrath*, √*muc*, √*sā*), `השחורה` (*ásita*, *kr̥ṣṇá*), `גרזן`
+  (*paraśú*, *svádhiti*, *kuliśa*), `נשים` / `הנשים` (*yóṣan*, *gnā́*, *nā́rī*), `בעל־העוז` (four *sahas-* stems),
+  `ראה` (√*dr̥ś*, Book 3's √*spaś*); *uttāná* `פשוק` (4.13.5b, with Books 2, 3) where the translators say "upside down".
+
 ## Parallels index
 (generated at the end of the run)
