@@ -18,4 +18,25 @@ Line data: `python3 -I -B ../vedic_tools.py data <KEY>`; the units and line coun
 
 ## Progress log
 
+## MAU 1a–12b (Round 9 run 3, translator U, part 4)
+
+### Scope
+The whole Māṇḍūkya Upaniṣad (without Gauḍapāda's Kārikā), 16 lines: `annotated-MAU.rtl.md`, intro, head; built `translation-MAU.rtl.md` + `translation.rtl.md`.
+
+### Decisions
+- *om* `אוֹם`, *oṃkāra* `צליל־האוֹם` (as SVU *praṇava*); *akṣara* `הברה` (the pun "imperishable" in the note).
+- *pāda* `רבע` (RV 10.90.3–4; *catuṣpāt* `בעלת ארבעה רבעים`, "four-footed" in the note); *mātrā* `יסוד` (KSU3 *bhūtamātrā*).
+- The states: *vaiśvānara* transcribed `וַאישְׁוָנָרָה` (§3.1); *taijasa* `בן־הזוהר` and *prājña* `בן־הבינה` translated (transparent derivatives of *tejas* `זוהר`, *prajñā* `בינה`); *caturtha* `הרביעי`; *antaḥprajña / bahiḥprajña* `יודע־פנימה / יודע־החוצה`; *prajñānaghana* `גוש־בינה`; *prapañca* `ריבוי`; *advaita* `שאין שני לו`; *śiva* `המיטיב`, *śānta* `השקט` (as SVU).
+- The sound etymologies of 9–11 translated as words (`השגה`, `התעלות`, `מדידה`, `כניסה`) with the Sanskrit in the notes.
+- 12b `– מי שיודע כך.` = TU3 3.10.56a (justified against TU3 3.10.11a).
+
+### Base problems
+- None: all twelve sections of Hume are in the base. The base is unsegmented sandhi text (parsed by hand).
+
+### Progress log
+- Drafted, `fill`, `verify --strict` (0 problems; one listed repeat, the TU3 pair), built.
+
+### The text on its own terms
+- Waking, dream and dreamless sleep as three "quarters" of one self, and a fourth beyond them, defined by negation; the syllable om as their sound-map.
+
 ## Parallels index

@@ -881,3 +881,11 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - **Kept as decided by the coordinator:** a repeated Sanskrit line keeps its Hebrew even where the grammar of the context differs (KSU2 2.12.9a = 2.12.6a), with a note; *dhī* and *manas* both `מחשבה` for now (a split to watch); *smara* `כיסופים`.
 - **Base gaps (DCS against Hume):** KSU2 2.3 (the oblation to the eye), 2.9.4a *annādam*; KSU3 3.4.11a (the "all-obtaining" sentence), 3.8.14a *vistāram* for *vijñātāram* (`?`), 3.8.31a *ananta* for *ānanda*; KSU4 4.19.15–16 (Bālāki's silence and the king's question again).
 - Tool fix: the `צלם` / `דמות` gate now catches every suffixed form (`ודמותה` had passed).
+
+### 11.39 The Śvetāśvatara and Māṇḍūkya Upaniṣads (Round 9 run 3, translator U = part 4; merged 2026-12-19)
+- *deva* `הָאֵל` ★; *īśa* / *īśāna* / *īśvara* `השליט`, *maheśvara* `השליט הגדול`; *adhipa* `שר`, *pati* `אדון`, *prabhu* `ריבון`; adhi-√*sthā* `הנהיג`.
+- *śiva* translated `המיטיב` (the RV's word; a name only in later texts – noted), *Hara* `הנוטל`, *Rudra* `רוּדְרָה` (the coordinator keeps it so: one Hebrew per lemma).
+- *māyā* `תחבולה`, *māyin* `בעל־התחבולה` (the RV's sense, not "illusion"); *prakṛti* `הטבע`, *pradhāna* `החומר־הראשון`, *guṇa* `תכונה`, *tattva* `מהות`, *svabhāva* `הטבע־העצמי`; *yoga* `רתימה`, *yoni* `רחם`; *avyaya* `שאינו פוחת` (`הבלתי־כלה` stays *akṣara*'s); *ajā* `עז` (4.5) / `בלתי־נולדת` (1.9a; the pun noted); *bhakti* `דבקות` (`המסירות` is *ārmaiti*'s); *haṃsa* `אווז` (§11.28).
+- Refrains: `כשיודעים את הָאֵל – משתחררים מכל החבלים.` (5×); `המקיף היחיד של הכול` (4×); `יחבר אותנו נא בשכל בהיר.`; verses shared with the Kaṭha and the RV copy their Hebrew (SVU 3.13, 3.20, 4.17, 4.20, 6.12–14; 3.14–15 = RV 10.90.1–2; 4.13b = F1).
+- MAU: *pāda* `רבע` (RV 10.90), *mātrā* `יסוד`, *akṣara* `הברה` (the pun noted), *vaiśvānara* `וַאישְׁוָנָרָה` (the name rule), *taijasa* `בן־הזוהר`, *prājña* `בן־הבינה`, *caturtha* `הרביעי` – a mix kept (the coordinator).
+- For the Muṇḍaka: SVU 4.6 = Muṇḍaka 3.1.1 (copy), 4.7 ~ 3.1.2.
