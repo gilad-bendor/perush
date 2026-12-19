@@ -992,3 +992,9 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - 4.18: speakers marked by `##` headings and quotation marks, no speaker words in the lines; Aditi named only in the notes; body words literal (`מן הצד` – `צלע` reserved –, `מעי הכלב`, `שתי הלסתות`). Vr̥tra as Books 7, 2, 3 (pl. `מחסומים`); *áhi* `נחש` (gated). *javás* `מרוצה`.
 - **Collision:** *dátra* `שי` (Book 3) and *óha* `שַׁי` (reviewer 2, 4.10.1d): *dátra* keeps `שי`; *óha* `תרומה` (reviewer 3; the general sense, not the sanctuary term). √*śam* `טרח` (Books 2, 3; 4.2.9c, 13c and 4.16.15c aligned).
 
+### 11.49 RV 4.21–4.29 (Book 4, translator 4 = part 4; merged 2026-12-19)
+- F16 copied (4.21.11–4.24.11). 4.23: *kathā́* `איך` ×7, *kím* / *kát* `מה`; 4.23.8–10 open every pāda with `הסדר` in its case (as 4.3.9–12).
+- 4.24.9–10, the sale of Indra: *vasná* `מחיר`, √*krī* `קנה`, *ávikrīta* `לא־נמכר`, *bhū́yas* / *kánīyas* `גדול / קטן יותר`, *vasnám* √*car* `נקב`.
+- 4.26.1–3 an unnamed "I" (Indra per Geldner, Grassmann: in the notes); 4.27.1 the falcon speaks, 4.27.2 the one carried (Soma). *śyená* `נץ`; Kr̥śānu; *jyā́* `יתר` (`מיתר` is *raśmí*'s). The tool's title of RV4.27 now "הסומה והנץ".
+- Open for the consistency pass: √*nādh* `המתחנן` (Book 2, 4.16, 4.29.4a) collides with √*yā* 2 `התחנן` – one must move; √*ric* rendered by sense (three Hebrew words).
+

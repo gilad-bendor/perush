@@ -542,5 +542,159 @@ differences), `check_bible_quotes.py` (0). Jamison not consulted.
 - Kept as recorded: 4.18.13a `את מעי הכלב` (definite, as Geldner "des Hundes"; Griffith "a dog's"); 4.18.6c *pr̥cha* singular
   (the form is 2sg; Zurich's PL is an error); 4.19.9c ā́ √*dā* mid. `בקבלו` (reviewer 2's split, "receive / grasp").
 
+## RV4.21–4.29 (part 4: the "how?" and "who?" litanies, Indra for sale, "I was Manu", the soma-falcon; translator 4, Round 10 run 1)
+
+### Scope
+RV 4.21–4.29, 297 pādas: 4.21 (44; the invitation, the obscure Auśija stanzas 6–8, "what is your sitting?" 9), 4.22 (44;
+the Paruṣṇī worn as wool, "the udder of the bull", the released river-sisters), 4.23 (44; the *kathā́* litany 1–6, the
+debt-collector 7, the *r̥tá* stanzas 8–10), 4.24 (44; both sides call him, the bargain 9, "who buys this Indra of mine
+for ten cows?" 10), 4.25 (32; who is the friend of Indra?), 4.26 (28; "I was Manu, I was the sun" 1–3, the falcon 4–7),
+4.27 (21; the falcon's own words, Kr̥śānu's shot, the feather; 5e repeats 5d), 4.28 (20; Indra and Soma), 4.29 (20).
+F16 at 4.21.11, 4.22.11, 4.23.11, 4.24.11, copied character for character (`>` lines and פירוק) from 4.16.21. Nine
+annotated files, nine intros, built (`build RV4.21-29`); `verify RV4.21-29 --strict`: no problems, 0 repeated-line
+differences (also `verify RV4.1-29`: 0); `check_bible_quotes.py` on all my files: 0; `selftest`: 0 failures.
+
+### Sources consulted
+The Zurich text and morphology (`data`, the TSVs); `freq RV4.21-29`; `lexmap` for every lemma of each hymn, `grep`
+(the tool's and a niqqud-stripping grep of every `>` line of the folder) for every new Hebrew word; a scratch split /
+collision script run after each hymn (my Hebrew per lemma against all other RV files, and my Hebrew against the
+lemmas that already hold it). Grassmann (`gra`) and Monier-Williams (`mw`) for the hapaxes (*púrīṣa*, *sthūrá*,
+*dhiṣā́*, *góha*, *duróṣas*, *bhārvará*, *váras*, *gavayá*, *níṣatti*, *vŕ̥ṣandhi*, *paruṣá*, *prásiti*, *vasná*,
+√*krī*, *kánīyas*, *vāṇá*, *dīná*, *tyāgá*, *néma*, √*kratūy*, √*indray*, √*bhr̥jj*, *manāyú*, *īrmā́*, *r̥ñjasāná*,
+*ávivenant*). After drafting each hymn, `tr` (Griffith, Grassmann, Geldner, Elizarenkova; no Renou layer for these
+hymns); every Latin-script wording in notes and intros was checked by script against the `tr` and dictionary output
+(six misquotations of my own fixed before the hand-off). **Jamison not consulted** (not reachable); no wording
+attributed to him. A scratch generator (compact draft + Zurich TSV → פירוק, with the glosses harvested from the drafted
+files and overridden per lemma) wrote the files; every segment's Hebrew was checked by script against its `>` line.
+
+### Decisions
+- **F16** (4.21.11–4.24.11): the four entries copied from 4.16.21a–d (line and פירוק), the note replaced by
+  `[מקבילה: RV4.16 21a–d]`. The name is unvocalized in the copies (vocalized earlier in each hymn), as in 4.16.
+- **4.23, the litany:** *kathā́* `איך` in all seven places, *kím* / *kát* `מה`, *ká-* nominative `מי`, *kásya* `של איזה`
+  (4.23.1a) – the questions stay one litany. The *r̥tá* stanzas 8–10 open every pāda with `הסדר` in its case (`של
+  הסדר`, `בסדר`, `את הסדר`, `לסדר`), as 4.3.9–12. *r̥tā́nām* plural (4c) is `הסדרים` (one Hebrew for the lemma; the note
+  gives Geldner's "meiner rechten (Worte)"). *návedas* `יודע` (from √*vid*; `ער` is *jā́gr̥vi*'s). The debts pushed
+  "far, to the unknown dawns" (7c–d): *r̥ṇá* `חוב`, *r̥ṇayā́* `גובה־החוב` (§5.6), √*bādh* `לחץ`.
+- **4.24.9–10, the bargain** – the commercial words exact and new: *vasná* `מחיר`, √*krī* `קנה`, *ávikrīta* `לא־נמכר`,
+  *bhū́yas* / *kánīyas* `גדול יותר` / `קטן יותר` (as AB 7.16.13b, KSU 3.8.31a), *vasnám √car* `נקב (מחיר)` (√*car*'s
+  commercial sense, said at the line), √*kan* `נתרציתי` (`תתרצה`, 3.28.5a), √*ric* "give up" `מסר` (9c; the same verb
+  as 3b, *tanvàḥ ririkvā́ṃsaḥ* `במסרם את גופם` = 10.10.7c `אמסור את גופי`), *vāṇá* 2 "teat" `פטמה` (`עטין` is
+  *ū́dhar*), *dhenúbhiḥ* instr. of price `בפרות`, *púnar* `שוב` ("back"). No speaker in the lines; the notes give
+  Geldner's (Indra in 9, Vāmadeva in 10).
+- **4.26.1–3 and 4.27.1–2, the speakers** – marked only as the source allows: 4.26.1–3 is an unnamed "I" (Geldner and
+  Grassmann put it in Indra's mouth: notes and intro); 4.27.1 is the falcon, because *śyenáḥ* stands beside the 1sg
+  *adīyam* ("I – a falcon – flew out"); 4.27.2a–b is the one carried (Geldner: Soma), and *āsa* is rendered 1sg
+  `הייתי` (Geldner, Grassmann) against Zurich's 3sg tag. No quotation marks and no speaker words in the lines.
+- **The falcon:** *śyená* `נץ` throughout (8×); *ví* `עוף`, *śakuná* `ציפור` (two lemmas for "bird" kept apart; 10.16.6a
+  had *śakuná* `העוף`), *suparṇá* `יפה־הכנפיים`, *parṇá* `נוצה`, *patatrín* `המעופף`, √*pat* `עף`, √*dī* 2 `דאה`
+  (`דוא` precedent), *r̥jīpín* / *r̥jipyá* `ישר־המעוף` (3.31.17d). Kr̥śānu `קְרִישָׁאנוּ` (§3.1), *ástar* `היורה`, *jyā́*
+  "bowstring" `יתר` (`מיתר` is *raśmí*), √*kṣip* `זרק` (2.30.5a).
+- **4.22.2c:** *páruṣṇīm* is read as the river Paruṣṇī worn "(as) wool" (Geldner, Griffith), although Zurich lemmatizes
+  *paruṣá* "flaky" – the name stands in the line (`הפַּרוּשְׁנִי`), the double sense goes to the note.
+- **4.22.7d:** *dīrghā́m … prásitim* `אחרי הרשת הארוכה` – *prásiti* `רשת` as 4.4.1a (Geldner "nach langer
+  Gefangenschaft"); the other senses in the note.
+- **New recurring words (grepped; no collision left):** *abhíbhūti* `המתגבר` (AB 8 `התגברות`); *sthūrá* `כבד` (`כביר`
+  is *víhāyas*, `מוצק` *dr̥ḷhá*); *dhiṣā́* / √*dhiṣaṇy* `שקיקת־נתינה` / `שוקקי־נתינה` (`חשק` is *kā́ma*); *góha* `מחבוא`;
+  *váras* `רוחב`; *níṣatti* `ישיבה`; *úpamāti* `הקצבה`; *pápuri* `הממלא` (√*pr̥*); *trā́* `מציל` (`מגן` is *várūtha*,
+  `מגונן` √*rakṣ*); *tyāgá* `ויתור`; *néma* `מקצתם` (`אחד` is *éka*); *manāyú* `מתמסר`; *ávivenant* / *ávivenam*
+  `בלא הסתייגות` (MW "not disaffected"); *duṣprāvī́* `עצל` (against *suprāvī́* `חרוץ`); *avahantár* `מכה־מטה`; √*khid*
+  `חטף`; *nagná* `עירום`; *ápaciti* `גמול` (AB 8 *apaciti* "honour" `כבוד` – another sense); *vádhatra* `כלי־הכאה`
+  (`כלי־ההרג` is *vádhar*); *sutīrthá* `מעברות טובים`; *ākāyyà* `מבוקש` (`נחשק` is *spārhá*, `נכסף` *uśénya*);
+  *veśyà* `חווה` (`דירה` is *kṣáya*); *tvákṣas* `חיל` (`מרץ` is *váyas*); *īrmā́* `חיש` (`מיד` is *sadyás*); *turayā́*
+  `*בהול*`; *kratūy-* `מפגינים־רצון`; *indray-* `נוהגים־כאִינְדְּרָה`.
+- **Splits by sense, said at the line:** ā́ √*yam* "draw near" `ימשוך נא` (4.22.8c; √*yam* `הושיט`); √*ric* "exceed"
+  `יעדוף` (4.24.5b, as 7.32.12a) beside "give up" `מסר` and "release" `פינה` (4.28.5d, as 2.15.8c); ā́ √*dā* "take"
+  `לקח` (4.26.6d, 7a); *jániman* pl. `דורות` (4.27.1b, = 7.2.10d) beside sg. `לידה` (4.22.4b, as 4.17.2a); *ní* √*khid*
+  `חטף מטה` (4.28.2a); √*car* `נקב` (with *vasná*) and *úd* √*car* `בעלותה` (4.25.4b).
+- **A gate forced one phrase:** 4.25.4b *sū́ryam uccárantam* – the string `העולה` is blocked absolutely (עֹלָה), even
+  vocalized `העוֹלֶה`; the line has `את השמש בעלותה`.
+- **Mood:** the 3rd-person imperative without `נא` (4.21.1a–b, 3a, 4.26.4a); optatives, the precative and the 1st-person
+  subjunctive with `נא` (4.21.4b, 5d, 10d; 4.22.8c; 4.23.6b; 4.24.5b–c; 4.25.4c; 4.29.5b); subjunctives otherwise as
+  futures; injunctives by context (narrative past; a wish in 4.23.4c, 4.24.2d; 4.22.10c `תגייס`); a script checked
+  every OPT / PREC / IMP / SBJV segment against its `נא`.
+- **Repeated / similar lines:** 4.22.9d = 7.25.3c (copied); 4.22.10d after 3.30.21d; 4.24.3d after 7.82.9d (sg. here, no
+  `ו`: said at the line); 4.24.7d after 7.24.4d (subjunctive, "in him"); 4.27.2c = 4.26.7c with *īrmā́* for *átra*;
+  4.27.5e = 5d with *śū́raḥ*; 4.28.1c F2 `הרג את הנחש`.
+- **Names:** Kakṣīvant `קַקְשִׁיוַנְט` (4.26.1b, new), Auśija `בן אָאוּשִׁיגָ'ה` (4.21.6b, 7c, new; *uśíj* is `החפץ`),
+  Pūru `פּוּרוּ`, Uśanā `אוּשַׁנָא`, Ārjuneya `בן אַרְגֻ'נִי`, Atithigva `אַתִיתִיגְוָה`, Bhujyu `בְּהוּגְ'יוּ`, Āyu
+  `אָיוּ`, *paṇí* `הַפַּנִי`, *púraṃdhi* `פּוּרַמְדְהִי` (Books 7, 2, 3); Vāyu as `הרוח (וָאיוּ)` (4.21.4c). Escapes:
+  `[היתר שם: בְּהָארַטִי – bhárati]` (4.22.4c), `[היתר שם: יָמִי – yamyāḥ]` (4.22.8c), `[היתר שם: וְרִטְרָה – vr̥trā́]`
+  (4.22.9c, 4.24.10c).
+
+### Open decisions for the user
+- 4.24.9–10 – who speaks? The lines have "I" (9b) and "mine" (10a) only; Geldner gives 9 to Indra and 10 to Vāmadeva.
+- 4.26.1–3 – Indra (Geldner, Grassmann) or the poet speaking as Indra? Kept as an unnamed "I".
+- 4.27.2b *āsa* – 1sg (Geldner, Grassmann; kept) or 3sg (Zurich)? 4.27.3b *vā átas* (Zurich, Geldner; kept) or
+  *vā́tāḥ* "the winds" (Grassmann)?
+- 4.22.2c – the river Paruṣṇī (kept, with Geldner and Griffith) or the adjective "flaky (wool)" (Zurich)?
+- 4.21.6–8 – the Auśija stanzas are obscure in every translation; the lines follow the morphology, with the gaps open.
+
+### Progress log
+- Drafted hymn by hymn (4.21 → 4.29); each file written, `fill`-ed and `verify`-ed when drafted, then checked by the
+  split / collision script and fixed (e.g. *pāstyá* off `משק־הבית` = *gáya*; *dhiṣā́* off `חשק`; *sthūrá* off `כביר`;
+  *vŕ̥ṣandhi* off `ברק` = *vidyút*; *jyā́* off `מיתר`; √*taṃs* off `משך`; *veśyà* off `דירה`; √*dad* off `אוחז` =
+  √*rabh*; *néma* off `אחד`; *kánīyas* aligned to `קטן יותר`; √*kram* aligned to `פסע`). `tr` read after each draft;
+  revisions from it said at the lines (4.22.2c, 7b, 7d, 8c–d; 4.23.1a; 4.27.2b).
+- **Pass (a) fidelity:** a script confirmed that every פירוק Hebrew is in its line and checked the moods against `נא`;
+  one gloss fixed (4.27.1b). **Pass (b) consistency:** the split script over all nine hymns (the remaining hits are
+  stemming noise or the recorded splits); the F16 copies by `verify`; a word-bounded scan of lines, notes and intros for
+  the §7.4 and reserved words (two notes fixed in 4.26: a contrast with `נשר` and the word `פשע` removed); `; ` inside
+  glosses (four fixed). **Pass (c) Hebrew:** the nine generated translations read through; the intros reduced to the
+  lines' own words.
+- `verify RV4.21-29 --strict`: no problems; `check_bible_quotes.py`: 0; `selftest`: 0 failures.
+
+### The text on its own terms
+- **The god who does not hurry** (4.21.9): "What is your sitting? … are you not excited, up, to give?" – generosity is
+  an upsurge of joy and soma, and the poet teases the idle god.
+- **The litany of questions** (4.23.1–6, 4.25.1–3): "how?", "who?", "what?" – the poet asks how a mortal reaches the
+  god's feast, his friendship, his brotherhood; the questions themselves are the offering.
+- **Debts sent to unknown dawns** (4.23.7): Indra, "the debt-collector", pushes our debts far away into a future no one
+  knows – the Vedic picture of release.
+- **The Order as a living force** (4.23.8–10): *r̥tá* has powers, a thought that kills crookedness, a call that pierced
+  deaf ears; heaven and earth are two cows milked "for the Order".
+- **War as a sacrifice of bodies** (4.24.3–4): both armies call Indra, "giving up their bodies", for children and
+  offspring; some even "act like Indra" in the clash.
+- **A god for sale** (4.24.9–10): the language of the market – price, more and less, unsold – and the offer: "who buys
+  this Indra of mine for ten cows?", to be returned after the victory.
+- **Friendship requires pressing** (4.25.4–7): the presser lives long and is loved; the rich *paṇí* who presses no soma
+  is robbed and killed naked.
+- **Everyone calls him** (4.25.8): far and near, travelling and resting, settled and fighting.
+- **"I was Manu, I was the sun"** (4.26.1–3): a divine "I" that is many beings and the giver of land to the Ārya and
+  rain to the offerer.
+- **The theft of soma** (4.26.4–4.27.5): the falcon knew the gods' generations "in the womb", escaped a hundred iron
+  forts, flew "without wheels, by its own power", was shot at by Kr̥śānu, lost a feather between heaven and earth,
+  and brought the drink to Manu and to Indra.
+
+### Key parallels
+- 4.24.10 the god for ten cows – [divergence] `וְאָנֹכִי אֶתֶּן לְךָ עֲשֶׂרֶת כֶּסֶף לַיָּמִים` (שופטים יז:י): a priest hired for ten silver.
+- 4.26.4d the falcon's theft – [divergence] `וּדְגַן-שָׁמַיִם נָתַן לָמוֹ` (תהילים עח:כד), and in this folder Anzû's theft of the
+  Tablet of Destinies (`את לוח הגורלות – השיגה ידו`, Anzû I.b+77): there a crime a hero undoes, here a heroic gift.
+- 4.27.1a knowledge in the womb – [divergence] `בַבֶּטֶן יְדַעְתִּיךָ` (ירמיהו א:ה).
+- 4.26.1a the divine "I" – [divergence] `אָנֹכִי יְהוָה עֹשֶׂה כֹּל` (ישעיהו מד:כד).
+- 4.21.9c the idle god roused – [equivalent] `עוּרָה לָמָּה תִישַׁן אֲדֹנָי` (תהילים מד:כד).
+- 4.25.4b long life as reward – [equivalent] `אֹרֶךְ יָמִים אַשְׂבִּיעֵהוּ` (תהילים צא:טז); 4.25.8d – [equivalent]
+  `קָרוֹב יְהוָה לְכָל-קֹרְאָיו` (תהילים קמה:יח).
+
+### Proposals for the shared renderings
+- **§5.9 rows:** *vasná* `מחיר`, √*krī* `קנה`, *ávikrīta* `לא־נמכר` (the commercial words of 4.24.9–10); *jyā́* "bowstring"
+  `יתר`; *śakuná* `ציפור` (and align 10.16.6a `העוף`, which is now *ví*'s); √*dī* 2 "fly" `דאה`.
+- **New words** (Decisions list): *sthūrá* `כבד`, *góha* `מחבוא`, *trā́* `מציל`, *néma* `מקצתם`, *manāyú* `מתמסר`,
+  *duṣprāvī́* `עצל`, *ākāyyà* `מבוקש`, *tvákṣas* `חיל`, *īrmā́* `חיש`, *ávivenant* `בלא הסתייגות`, *vāṇá* 2 `פטמה`.
+- **Names (§3.1 rows or files only):** Kakṣīvant `קַקְשִׁיוַנְט` (` kaksivan`); Auśija `אָאוּשִׁיגָ'ה` (` ausij`; as
+  `בן אָאוּשִׁיגָ'ה`).
+- **For the harmonization:** √*nādh* `המתחנן` (2.12.6b, 2.29.4b, 4.16.9b, here 4.29.4a) now collides with the binding
+  √*yā* 2 `התחנן` (§11.45) – one of them should move (√*nādh* "be in need": `נזקק`?); √*ric* has four Hebrew words in the
+  books (`פינה`, `עדף`, `מסר`, `מפנה`) – I used three by sense; √*tij* `השחיז` and √*śā* `השחיז` (7.3.5c, here 4.24.8d
+  `המושחז`) share a Hebrew; *vŕ̥ṣan* and *vr̥ṣabhá* both `פר` (4.24.5d); *ródhas* "bank" `חומה` (4.22.4a, as 2.15.8c).
+- **Tool:** the `units` title of RV4.27 is "הסומה והנשר" – `נשר` against §5.9; the annotated file and the intro use
+  `הנץ`; the title should read "הסומה והנץ" (not edited: tools are the coordinator's).
+
+### Lessons for the guidelines
+- **Check every quotation by script against the `tr` and dictionary output**, not by eye: six of my own wordings
+  (a lower case, a merged dictionary sense, an added verb) were wrong although read from `tr` minutes before.
+- **A gate that blocks a bare string blocks it vocalized too** (`העולה` → `העוֹלֶה` still fails): rephrase at once.
+- **A precedent's collocation outranks a lemma's majority Hebrew**: *tanvàḥ* + √*ric* is `מסר` in 10.10.7c, so 4.24.3b
+  follows it, and the other senses of √*ric* keep their words.
+
 ## Parallels index
 (generated at the end of the run)
