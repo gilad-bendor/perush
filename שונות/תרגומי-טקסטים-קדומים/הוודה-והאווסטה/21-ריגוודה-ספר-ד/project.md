@@ -206,5 +206,124 @@ against `tr` / `gra`. **8 `>` lines changed**, 8 פירוק segments, 3 quotatio
 - Left by sense, as recorded: √*ghuṣ* `האזין` (4.4.8a; 3.33.8b `ישמיעו`), ví √*yu* 2 `ייפרד` (4.2.9c; elsewhere `הסיר`),
   pári √*vr̥* 1 `תקיף` (4.2.9d; cf. `מוקפים`), 4.4.11a `(בדיבורי) הגדול` (Geldner's reading, kept).
 
+## RV4.5–4.15 (part 2: Vaiśvānara's riddle, the Agni hymns 4.6–4.13, the dawn gods, Sāhadevya's gift; translator 2, Round 10 run 1)
+
+### Scope
+RV 4.5–4.15, 347 pādas in eleven hymns: 4.5 (60; the Vaiśvānara riddle hymn), 4.6 (44), 4.7 (44), 4.8 (24), 4.9 (24),
+4.10 (33; the rare short metre, stanza 5 of five pādas), 4.11 (24), 4.12 (24; the Varuṇa vocabulary and the Gaurī cow),
+4.13 (20), 4.14 (20; 5 = 4.13.5), 4.15 (30; the *dānastuti* of Sāhadevya / Somaka). Eleven annotated files, eleven intros,
+built (`build RV4.5-15`); `verify RV4.5-15 --strict`: no problems, 0 repeated-line differences; `check_bible_quotes.py` on all
+my files: 0 problems.
+
+### Sources consulted
+The Zurich text and morphology (`data`); `freq RV4.5-15` and a script over every lemma of the range against the Hebrew of
+Books 7, 2, 3 and part 1 (`lexmap`), and a second script inverting the map (one Hebrew string used for two lemmas);
+`grep --all` for the new Hebrew words; Grassmann (`gra`) for the hapaxes (*upamít*, *rúp*, *ā́rupita*, *jábāru*, *réku*,
+*maryā́dā*, *anirá*, *phalgvà*, *kr̥dhú*, *patiríp*, *sā́tu*, *atharī́*, *dhvasmán*, *sujūrṇí*, *duvasaná*, *arcí*,
+*haskartár*, *áśrita*, *éman*, *kūcidarthín*, *óha*, *hr̥dispŕ̥ś*, *árūkṣita*, *prāvī́*, *upavaktár*); after each hymn `tr`
+(Griffith, Grassmann, Geldner, Elizarenkova, Renou), quoted only as `tr` prints them. **Jamison not consulted** (not
+reachable); no wording is attributed to him. The scratch generator of part 1 (compact draft + Zurich TSV → פירוק) was
+reused, with a guard that turns `; ` inside a gloss into `, `.
+
+### Decisions
+- **4.5, the riddle:** *padá* `עקבה` throughout the hymn (3c, 5d, 8d, 9c, 10c, 12d), so the key word stays one word:
+  "the hidden track of the cow" (3c), "this deep track" (5d), "the track of the bird" (8d = 3.5.5a, copied word for word:
+  *rupáḥ* here, *ripáḥ* there – one word, `התלולית (?)`), "the track of the Order" (9c), "the highest track of the
+  mother" (10c), "an empty track" (12d). 5d *ajanata* (Zurich 2pl) read as 3pl `הולידו (?)`; the note gives both readings
+  of the "deep track" (Griffith, Grassmann: the place below; Geldner, Renou: the mysterious word). 7d (*ā́rupita*,
+  *jábāru*) and 14b (*pratī́tya*) in italics. *prá* √*vac* `הכריז` (3d; *pravā́cya* `ראוי־להכרזה` 8a); *niṇík* `בלחישה`
+  (`בחשאי` is *sasvár*'s); *āśás* `תקווה` (as *āśā́*, KU 1.8a; `ברכה` stays *āśís*'s); *maryā́dā* `ציון־הגבול`; *ā́sant*
+  `אַיִן` (14d, as 10.129.1a); √*bhas* `לעס`; *upamít* `קורת־תמך` (`עמוד־תמך` is *skámbhana*'s).
+- **Splits by sense, each said at its line:** *víṣuṇa* `המשתנה` (4.6.6b; `השונה` 7.21.5c); *bhārá* "burden" `משא` (4.5.6b;
+  *bhára* `פשיטה`); *anirá* `חסר־לשד` (4.5.14a; *ánirā* `כפן`); *vásman* 1 "garment" `כסות` (4.13.4b; `קן` 2.31.1c);
+  *mitró ná* `כמו רֵעַ` (4.6.7c, with `[היתר שם]`, renderings §3.2); √*vāj* "spur on" `מזרז (אל הפרס)` (4.7.11d; `תאב־פרס`);
+  *sádam* `לעולם` under the prohibitive (4.12.5c; else `בכל עת`); 4.15.8c *dade* read as 1st person `קיבלתי` (Zurich 3rd;
+  Geldner, Renou, Griffith 1st).
+- **New recurring words:** *éman* `הילוך` (`נתיב` is *gātú*'s); *arcí* `שלהבת` (as *arcís*); *atharī́* `*להבה*`;
+  *dhvasmán* `המאפילים`; *haskartár* `מעורר־השמחה` (`המשמח` is *mandrá*'s); *āródhana* `מדרגה` (4.7.8d, 4.8.2b, 4c);
+  *ví* √*sā* `פרום` (4.11.2a; `התיר` is √*śrath*'s, 4.12.4d); √*sā* `קשר` (4.12.6b); *óha* `דורון`; *idā́* `כעת`; √*stan*
+  `רעם`; *vépas* `רטט`; *gaviṣá* `מבקש־פרות`; *paśupā́* `שומר־הבהמות`; *tigmájambha* `חד־הלסתות` (4.5.4a, 4.15.5c);
+  *tigmábhr̥ṣṭi* `חד־החוד`; *triviṣṭí* `שלוש פעמים` (4.6.4d, 4.15.2a); *upavaktár* `המעודד`; *prāvī́* `הקשוב`;
+  *gaurī́* `הפרה־הפראית`; *vā́japati* `אדון־הפרס`; *dīrghā́yus* `ארוך־חיים`; *skambhá* `עמוד־התמך` (one root with
+  *skámbhana*); *ánāyata* / *ánibaddha* `לא מוחזק` / `לא קשור`; *ánavasyant* `שאינם חדלים`; *madhupéya* `שתיית־הדבש`.
+- **Verbs:** √*budh* transitive `עורר` (4.15.7a; `העיר` is √*gr̥*'s, §11.16); *prá* √*tr̥̄* `העביר קדימה` / passive
+  `יוארכו` (4.6.1d, 4.12.6d); *ví* √*pr̥c* `הפריד` (4.13.3a); *ví* √*hr̥* `מתח`; *áva* √*vyā* `פשט`; *úd* √*r̥* `קם`.
+- **The Varuṇa vocabulary of 4.12.4–6** as Book 7: *ā́gas* `אשמה`, *ánāga* `חסר־אשמה`, *énas* `עוון`, *ví* √*śrath* `התיר`,
+  √*muc* `שחרר`, *ácitti* `חוסר־הבחנה`, *áṃhas* `מצוקה`; no §7.4 word in lines, notes or intros (a script scan).
+- **Repeated lines copied:** 4.5.2d (3.1.12d, first word changed), 4.5.8d (= 3.5.5a), 4.6.3b (= 3.19.2c), 4.6.5b
+  (= 7.7.4d), 4.13.2a (= 7.72.4c), 4.14.5 (= 4.13.5, first copy here), 4.14.2a (4.13.2a with *ketú*).
+- **Names:** Apnavāna `אַפְּנַוָאנָה` (4.7.1c, new); the Bhṛgus `בני בְּרִגוּ` (Books 7, 2), *bhŕ̥gavāṇa* `הבְּרִגִּי`;
+  Sṛñjaya `סְרִנְגַ'יָה`, Daivavāta `בן דֵּוַוָאטָה`, Sāhadevya `סָאהַדֵוְיָה`, Somaka `סוֹמַקָה` (§3.1; 4.15.9c with
+  `[היתר שם: סומה …]`, the Soma regex catches *sómakaḥ*); Pr̥śni `פְּרִשְׁנִי` (as part 1); Aṅgiras as Agni's epithet
+  (4.9.7b). Escapes: `[היתר שער: הזרע – sahásraretas]` (4.5.3b), `[היתר שער: הטוב – vásu]` (4.8.2a), `[היתר שער: הוסו]`
+  (4.12.6a).
+
+### Open decisions for the user
+- 4.5.5d: "this deep track" – the place below (Griffith, Grassmann) or the riddle's mysterious word (Geldner, Renou)?
+- 4.5.9d *viveda*: Agni "knows" (Zurich 3sg) or the poet "I found" (Geldner, Renou)?
+- 4.5.11b *āśás* `תקווה` ("trusting in you") vs Grassmann's "at your command".
+- 4.6.8a *saṃvásānāḥ*: Zurich √*vas* 2 "wear" against the translators' "dwelling together" (followed).
+- 4.11.4b *abhiṣṭikŕ̥t* `עושה־החסות` (Grassmann's *abhíṣṭi* "help") vs Geldner / Renou "who makes superiority".
+
+### Progress log
+- Drafted hymn by hymn, each file written, `fill`-ed and `verify`-ed as soon as drafted; `tr` after each hymn, then fixes
+  (4.5: 6a, 9d, 11b notes; 4.6: 6d *dhvasmán*; 4.7: 9c singular "the mother", 11a–b the wind as messenger, 11d; 4.11: 2b, 4b).
+- **Pass (a) fidelity:** 4.7.9a token order in the פירוק (*éma* / *rúśataḥ*); 4.15.5a *ásya* "of this"; 4.8.5a *té*.
+- **Pass (b) consistency:** the two scripts: √*sac* `התלווה` (4.5.9b), *sácā* `בנוכחות` (4.5.10a), *sádam* `בכל עת`
+  (4.7.7d), √*budh* `עורר` (4.15.7a), *ā́rupita* / *jábāru* away from √*ruj* / √*raghuy*, *éman* away from *gātú*, *óha* away
+  from *nissidh*, *prá* √*sah* `גובר` (4.12.1c; `מכריע` is *tarutra*'s); `אַל`, `הָאֵל`, `אֵלֶּה`, `אֶל` vocalized where
+  `verify` asked; the reserved strings removed from two notes and one intro (4.5.5c, 4.12).
+- **Pass (c) Hebrew:** the eleven `translation-RV4.<n>.rtl.md` read through; 4.6.11d `קדים` (a typo `הקדים`), 4.8.5a.
+- `verify RV4.5-15 --strict`: no problems; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- **Knowledge as a track** (4.5.3, 8–10): the poet's insight is "like the hidden track of the cow"; the secret is spoken
+  "in a whisper"; the words of the rivals are "sapless, meagre" and "go to the non-existent" (14). The riddle hymn is a
+  contest of poets with a god as the source of the answer (3d "Agni proclaimed the insight to me").
+- **The violators of the law** (4.5.4–5): those who break "the domains of Varuṇa and Mitra" are like brotherless women
+  and wives who deceive their husbands; Agni will "chew" them. A social picture of disorder.
+- **The fire's daily birth** (4.6.8, 4.7.9): "twice five sisters" (the fingers) beget him; the mother "who was not
+  impregnated receives the embryo", and "as soon as born you are a messenger" – the two wonders of fire.
+- **Agni in every priest's seat** (4.9.3–4): Hotṛ, Potṛ, leader of the wives, master of the house, Brahman – the fire is
+  the whole priesthood.
+- **"From you"** (4.11.3–4): poetic powers, insights, hymns, wealth, the racehorse – every gift flows from the fire.
+- **Guilt as a knot** (4.12.4–6): guilt done "without discernment", "among men"; Agni loosens the debts "in every
+  direction", as the gods once released the wild cow "bound by the foot". Fault is a bond that the god unties.
+- **The sun's riddle** (4.13.5 = 4.14.5): "not held, not bound – how does he not fall?" "By what self-power does he go?
+  Who has seen?" – the answer: he is himself "the prop of heaven".
+- **Darkness folded like a hide** (4.13.4): the sun's rays "set the darkness down like a hide into the waters".
+- **The poet's payment** (4.15.7–10): the young prince woke the poet with two bay horses; "I rose like one called"; the
+  hymn ends in a wish for the patron's long life – the *dānastuti*, the Vedic poet's receipt.
+
+### Key parallels
+- 4.12.4b guilt incurred "without discernment" – [equivalent] Lev 4:13 `יִשְׁגּוּ וְנֶעְלַם דָּבָר מֵעֵינֵי הַקָּהָל` …
+  `וְאָשֵׁמוּ`: liability for unknowing fault, a shared motif of cultures that never met; in the Veda the fault is a knot
+  that Agni unties.
+- 4.13.5 the sun hanging unsupported – [equivalent] Job 26:7 `תֹּלֶה אֶרֶץ עַל-בְּלִימָה`: in Job God hangs the earth;
+  here the question stays open ("who has seen?").
+- 4.14.2c the sun "filled heaven and earth" – [equivalent] Jer 23:24 `אֶת הַשָּׁמַיִם וְאֶת הָאָרֶץ אֲנִי מָלֵא`: God's
+  presence there, the sun's light here.
+
+### Proposals for the shared renderings
+- **§5.9 rows:** *padá* `עקבה` (the riddle hymns, as 3.5.5a, 6c); *triviṣṭí* `שלוש פעמים`; *āródhana* `מדרגה`;
+  *dīrghā́yus* `ארוך־חיים`; *tigmájambha* `חד־הלסתות`.
+- **New recurring words** (list above): *éman* `הילוך`, *arcí* `שלהבת`, *haskartár* `מעורר־השמחה`, *ví* √*sā* `פרום` /
+  √*sā* `קשר`, *idā́* `כעת`, √*stan* `רעם`, *vépas* `רטט`, *óha* `דורון`, *upavaktár* `המעודד`, *prāvī́* `הקשוב`, √*budh*
+  transitive `עורר`.
+- **Names (files only):** Apnavāna `אַפְּנַוָאנָה`, *bhŕ̥gavāṇa* `הבְּרִגִּי`. The §3.1 Soma regex ` som(?!a )` catches
+  *sómaka* (4.15.9c): exclude ` somak` from it, as Somaka has its own row.
+- **For the harmonization:** *jábāru* / √*raghuy* and *ā́rupita* / √*ruj* were near collisions (resolved); *kṣatríya* (n.)
+  `שלטון` beside *kṣatrá* `שלטון` (one word, two stems); *yajatá* / *yájatra* / *yajñíya* all `ראוי לזבח` (pre-existing);
+  *gnā́* and *yóṣan* `נשים` (pre-existing); *pāpá* `רָעִים` vocalized against `רֵעַ` (*mitrá*).
+
+### Lessons for the guidelines
+- **A reserved-word scan of notes must not use bare substrings:** `חרון` matches every `האחרון` – the check needs word
+  boundaries (`\bחרון`), or it buries the two real hits (a remark and an intro sentence naming the reserved words) under false ones.
+- **Check the inverse map too:** `lexmap` warns when one lemma has two Hebrew words, but not when a new Hebrew word is
+  already another lemma's; inverting the map (Hebrew → lemmas) found six collisions in this part (`נתיב`, `העיר`,
+  `מכריע`, `ממהר`, `שבור`, `תשורות`) that the forward check could not see.
+- **Grammatical person in the perfect middle** (*dade*, 4.15.8c; *viveda*, 4.5.9d): Zurich's 3sg can be 1sg; read the
+  context and the rank-3 translations before following it.
+
 ## Parallels index
 (generated at the end of the run)

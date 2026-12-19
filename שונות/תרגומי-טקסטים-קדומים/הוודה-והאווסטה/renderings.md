@@ -73,7 +73,7 @@ rendered).
 | Dānu (1.32.9) | ` danu` | `דָּאנוּ` |  | Vṛtra's mother |
 | Varuṇa | ` varun` | `וַרוּנָה` |  | lord of the truth-order and its fetters (AB: the god who demands the son) |
 | Mitra–Varuṇa (ŚB 1.8.1.7) | ` mitravarun` | `מִיטְרָה וְוַרוּנָה` | ★ |  |
-| Soma | ` som(?!a )` | `סוֹמָה` | ★ | the pressed drink and its god (`סומה` "blind") |
+| Soma | ` som(?!a |ak)` | `סוֹמָה` | ★ | the pressed drink and its god (`סומה` "blind") |
 | Yama | ` yam(?:a\|ah\|am\|asya\|aya\|ena\|e\|o\|au\|ad\|an)\b` | `יָמָה` | ★ | "Twin"; the first mortal, king of the dead (`ימה` "to the sea") |
 | Yamī | ` yami\b\| yamy\b\| yamyah\b\| yamyam\b` | `יָמִי` | ★ | his twin sister (`ימי` "days of") |
 | Vivasvant | ` vivasv` | `וִיוַסְוַנְט` |  | father of Yama and Manu (Av. Vīuuaŋhvant, the cognate) |
@@ -976,4 +976,10 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - √*yam* "restrain" `ריסן` (*yantár* `מרסן`); √*kr̥p* `התגעגע` (`השתוקק` is √*kā*'s, `התחנן` √*yā* 2's; reviewer 1); √*nu* `צעק` (Books 7, 2, 3; reviewer 1); *dúrya* `מגורים` (Book 7.1.11c `בתים`: for the consistency pass); *nīḷá* `מרבץ`; *prásiti* "net" `רשת`.
 - 4.1.15d is the first copy of 4.16.6d (copy it). §5.9's *aditi* aligned to §3.1 `אַדִיטִי`.
 - Older splits noted for the harmonization (not changed): `עליז` (*raṇvá*, *ghŕ̥ṣvi*, *súmakha*), `קילוס` (*śáṃsa*, *śastí*).
+
+### 11.47 RV 4.5–4.15 (Book 4, translator 2 = part 2; merged 2026-12-19)
+- *padá* `עקבה` through 4.5 (4.5.8d = 3.5.5a, *rupáḥ*/*ripáḥ* `התלולית (?)`); *āśás* `תקווה`; *niṇík* `בלחישה`; *ā́sant* `אַיִן` (as *ásat*).
+- 4.12: Book 7's Varuṇa words (`אשמה`, `עוון`, √*śrath* `התיר`, √*muc* `שחרר`). 4.15.8c *dade* read 1st person `קיבלתי` (against Zurich's 3sg; Geldner, Renou, Griffith).
+- Collisions replaced at drafting: `הילוך`, `עורר`, `דורון` (for words other lemmas held). About a dozen splits against Books 7, 2, 3 explained at their lines – for the consistency pass.
+- The Soma name row no longer matches *sómaka* (` som(?!a |ak)`); Somaka `סוֹמַקָה` (§3.1 RV 4).
 
