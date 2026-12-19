@@ -16,6 +16,11 @@
   less 181–183, which Cowley prints as dots, plus his fragments 197*–200*), checked against DEAPS line by line; the
   story drafted, lines 1–78 (cols. i–v), with section headings; `verify AH` 0 problems; intro written. Next: the
   sayings, lines 79–223 (part 2).
+- 2026-12-19 (part 2): the coordinator's rulings applied to 1–78 (`בב` = `פתח`, `תרע` = `שער`); 1–78 swept for
+  defective spellings (`היתה` → `הייתה`, `מלים` → `מילים` …) and `גבר` made `גבר` throughout (see below); the sayings
+  drafted, lines 79–223 and 197*–200* (cols. vi–xiv), with a `##` heading per column and the DEAPS plate/column in a note
+  at each column head; `verify AH` 0 problems, no undrafted line; `check_bible_quotes` 0; intro extended. The whole
+  text is drafted; next: the review passes.
 
 ## Proposals (part 1)
 
@@ -34,10 +39,10 @@
 - `קרבתא` "immediately" (Moore) = `מיד`; `באדינ` = `אז`; narrative `אחר` = `אחר כך`; `כענ` = `כעת` (kept apart from
   `כעת` = `ועתה`); `הנלו` = `הרי`; `הא` = `הנה`; `לקבלזי` = `כפי ש־`; `עלזי` = `על אשר`; `עדזי` = `עד אשר`;
   `על אחרנ` = `לאחר זמן`; `כמנדע` = `כידוע`; `כותא` = `כך`; `אפו` = `אפוא` [cognate].
-- `בב` (the court's "gate", Akk. *bābu*) = `שער`; `תרע` = `פתח` (line 44 only so far) – **a deliberate split against the
-  cognate rule** (`תרע` is the cognate of `שער`): `בב היכלא` is the court formula (×3) and `תרע היכלא` (×1) its
-  variant; the lead may prefer `תרע` = `שער` and `בב` = something else.
-- `היכלא` = `ההיכל` (the palace; gated); `רב` / `רביא` (Nabusumiskun's title) = `רַב` / `הָרַב` (vocalized: "rabbi",
+- `בב` / `תרע` – **ruled by the coordinator (2026-12-19): the cognate rule wins**: `תרע` = `שַׁעַר` [cognate] (Dan 2:49
+  `בִּתְרַע מַלְכָּא`), `בב` (Akk. *bābu*) = `פֶּתַח` in the court formula (`בפתח ההיכל`, lines 9, 17, 23; `בשער ההיכל`
+  line 44). Applied.
+  - `היכלא` = `ההיכל` (the palace; gated); `רב` / `רביא` (Nabusumiskun's title) = `רַב` / `הָרַב` (vocalized: "rabbi",
   "much"); `רבי אבי` = `רַבֵּי אבי` (Jer 39:13); `סגדוהי` (Cowley; Moore `נגרוהי`) = `סוגדיו`; `כנותה` = `כנוותיו`
   (renderings); `עלימ` = `עֶלֶם` [cognate] (vocalized); `סריס` = `סריס` [cognate].
 - verbs: `רבי` D "raise" = `גידל`; `חכמ` D = `החכים`; `קומ` H = `הקים`; `קרב` D = `הקריב`; `ybl` H = `הוביל`; `שיזב` =
@@ -59,7 +64,7 @@
 - The `צדק` gate's licence `צדק` did not match the base's `צדיק` (lines 43, 126, 128): licence now `צדי?ק`.
 - The `אל` trap read `שאל` "asked" as ש + אל (line 77): the trap no longer takes the ש prefix. The trap also forces
   `אַל` (prohibitive) and `אֶל` (preposition) to be vocalized – harmless but heavy in Ahiqar, which has many `אל`
-  prohibitives; the lead may want to keep it.
+  prohibitives; the coordinator ruled to keep it (2026-12-19).
 
 **Departures from Cowley's reading / points to check:**
 - Line 41: Cowley prints `הילל` (I first misread `היליל`); line 61: `סריס` (checked on the zoomed image).
@@ -69,3 +74,47 @@
 - 34: Cowley's restored `אכל` is left untranslated (his own translation ignores it).
 - 65: Cowley prints the whole line without brackets, though Moore has only its first words: check Cowley's image
   and notes in part 2.
+
+## Proposals (part 2)
+
+**Changed in the story (1–78) for consistency with the sayings:** `גבר` / `גברנ` = `גבר` / `גברים` (was `איש` /
+`אנשים`: lines 37, 39, 40, 42, 56, 58, 62, 67, 77), because the sayings keep three words apart: `איש` = `איש`, `גבר` =
+`גבר`, `אנש` / `אנשא` = `אדם` / `האדם`. Line 52 got Prov 24:29 (`כאשר עשה לי כן אעשה לו`) as [divergence].
+
+**Fixed Hebrew for the sayings' recurring words (to merge into `renderings.md`):**
+- the gods: `שמש` = `שַׁמַשׁ` (92, 93, 138, 171; 108 `כַּשֶּׁמֶשׁ` – sun or god, noted); `אל` (god) = `אֵל` (107, 154, 156,
+  161, 173); `אלהנ` = `אֵלִים` (vocalized: "rams/strong"), `אלהיא` = `האֵלִים`, `אלהא` = `האֵל`; `בעל קדשנ` = `בַּעַל
+  הַקְּדוֹשִׁים` (95). The plural `אלהיא` with a singular verb (126 `יסגה`) is noted.
+- the rod: `חטר` = `חֹטֶר` (81; `שבט` never; Prov 13:24 shares the verb `חשך` – [cognate] in the apparatus).
+- people: `לחה` / `לחיה` / `לחיתא` "base, wicked; wickedness" = `נבל` / `נבלה` (124, 130, 134, 138, 139, 163, 164,
+  198, 200; the verb `ילחונ` = `ינבלו`); `רשיע` = `רשע`; `צדיק` = `צדיק`; `כנת` (sg.) = `כְּנָתוֹ` (90, 163; pl. `כנוותיו`);
+  `רחמ` (n.) = `רֵעַ` (vocalized; 141, 176); `רחימ` = `אהוב`; `עתיר` / `עתר` = `עשיר` / `עושר`; `תותב` = `תושב` [cognate].
+- `מחא` / `מחאה` = `הכה` / `מכה`; `שבק` = `עזב`; `נטר` = `נצר` [cognate], `מנטרה` = `משמר`; `יקיר` = `נכבד` / `כבד` (one
+  Hebrew root for honour and weight), `הוקר` (H) = `הוֹקֵר` (98, 176: not `הכביד לב`, Exod 8:11); `חוה` (H) = `חיווה`;
+  `נפק` = `יצא`, H = `הוציא`; `זפ` / `זפתא` = `לווה` / `הלוואה`; `ממלל` = `דיבור`; `מאנ` = `כלי`; `סבל` G "carry" =
+  `סבל` (90), D "sustain" = `כלכל`, `סבול` = `כלכלה` (205); `נשק` "burn" = `נִשַּׂק` [cognate, Ps 78:21] (103, 222);
+  `דלח` = `דלח` [cognate]; `ערד` = `ערוד` [cognate]; `סס` = `סָּס` [cognate]; `סניא` = `סנה` [cognate]; `קשיטא` =
+  `קושט` [cognate]; `בר חרנ` = `בן חורין`; `אגר` "wage" (164) = `שכר` – a different lemma from the deeds' `אגר` "wall".
+- `ענוה` (105) = `עוני` "poverty": a false friend of Hebrew `ענוה` "humility" (add to renderings §6).
+- The `+` divider is kept as `+` in the Hebrew (Cowley's cross; the intro says so).
+
+**Gate:** the `שנא` gate's licence did not match the base spelling `שאני` "my haters" (174, 210): licence now
+`שנא|שאנ` (and the Hebrew forms `שונאי`, `שונאיך` added). `selftest` 0 failures. **Trap:** `מהר` "quickly" (103) and
+`לשאול` "to ask" (110) were caught by the traps; vocalized (`מַהֵר`, `לִשְׁאֹל`).
+
+**Readings and departures (each noted in its entry):**
+- 96: Cowley's `אל ת[ב]ט יתרא עד תחוה [כל מ]לה` stands (checked on the zoomed image); Moore reads "do not curse the
+  day until you see night" – probably better; the lead may tag the line `{TAD}`.
+- 102 / 103: the small `לך` that Cowley prints under 102 is the papyrus's supralinear addition in 103 (Moore `הנ פקיד
+  /לכ\`): left out of the base of 102, rendered `(לך)` in 103.
+- 65: Cowley prints the whole line unbracketed, but DEAPS has only `עלוהי ולבב אסרחא[דנ`: the rest is in effect his
+  restoration (noted; the base is not changed).
+- 120: Cowley's `רבא` makes no sense; translated with Moore's `דבא` "the bear" (`*הדוב*`, noted).
+- 222: the TSV corrected – Cowley marks the `ז` of `זנה` uncertain (`זׄנה`).
+- 103: Cowley's `אלתהנ שק` read with Moore as one verb `אל תהנשק` "let it not burn you".
+
+**Notable parallels found (for corpus.md's key findings):** 98 `מכל משמר נצור פיך` = Prov 4:23 `מִכָּל מִשְׁמָר נְצֹר
+לִבֶּךָ` with "mouth" for "heart"; 82 = Prov 23:13 ("strike him – he will not die"); 81 the verb `חשך` of Prov 13:24
+with `חטר` for `שבט`; 105–106 the soft tongue that breaks bones (Prov 25:15); 188 = Prov 27:7; 207 = Jer 9:22; 139
+`בר בטני` = Prov 31:2; 132 = Job 12:11; 104 / 107 the king's word (Qoh 8:4, Prov 20:2); 165 the bramble fable (Judg 9).
+
