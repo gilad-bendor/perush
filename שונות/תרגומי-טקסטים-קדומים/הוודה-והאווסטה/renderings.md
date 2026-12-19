@@ -435,7 +435,7 @@ its Proposals; later translators follow the merged table):
 | *r̥bhú* (and *vā́ja*, *víbhvan*) | `רִבְּהוּ` (names); *vā́ja* `פרס`, *víbhvan* `ויבהון` (Book 7 RV 7.48) | 4.33–37: the three craftsmen are named by words that also mean "prize" and "far-reaching": where the line plays on both, the name stays in the line and the meaning goes to the note |
 | *camasá* | `כוס` | the one cup made four (4.33–36; RV 10.16, AB) |
 | *dadhikrā́(van)* | `דַּדְהִיקְרָא` | the racehorse (4.38–40; §3.1 RV 7) |
-| *aditi* | `אֲדִיטִי` | 4.18 (Indra's mother speaks; §3.1) |
+| *aditi* | `אַדִיטִי` | 4.18 (Indra's mother speaks; §3.1) |
 | *kathā́* | `אֵיךְ` | the questions of 4.3, 4.18, 4.23 (16×): one Hebrew, so the litany of questions stays a litany |
 
 ## 6. (reserved for the LXX layer – not applicable: no Greek)
@@ -969,3 +969,11 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   2d, 5a, 5c, 8d, 9c, 9d, 10c; 2.4.2c; 2.5.7b; 2.11.15a; 2.20.3b; 2.23.6d; 2.28.1b; 2.33.1a; 2.34.12b, 15d; 2.37.3a,
   4d; 2.40.4d, 6a, 6b, 6c; 2.41.20c, 21b; AB 8.19.1a (×6 in the line). Titles / intros: RV 3.29 (`עצי השפשוף ולידת
   אַגְנִי`, the heading of 1–4), RV 3.23's intro, the Kaṭha's KU2 intro.
+
+### 11.46 RV 4.1–4.4 (Book 4, translator 1 = part 1; merged 2026-12-19)
+- 4.1.2–3 *ā́ vavr̥tsva* middle "turn (yourself) to your brother Varuṇa"; 4.1.4b *áva yāsisīṣṭhāḥ* `התחנן נא (והורד אותו) מטה` (√*yā* 2 `התחנן`), 5c `זבח (והורד) … מטה`.
+- *kathā́* `איך` (with `מה` where the source has *kím*) through the litany 4.3.5–8; √*gr̥h* `התלונן`; *ā́gas* `אשמה` (Book 7); *r̥téna* `בסדר` (4.3.9–12).
+- √*yam* "restrain" `ריסן` (*yantár* `מרסן`); √*kr̥p* `השתוקק` (`התחנן` is √*yā* 2's); √*nu* `הריע`; *dúrya* `מגורים`; *nīḷá* `מרבץ`; *prásiti* "net" `רשת`.
+- 4.1.15d is the first copy of 4.16.6d (copy it). §5.9's *aditi* aligned to §3.1 `אַדִיטִי`.
+- Older splits noted for the harmonization (not changed): `עליז` (*raṇvá*, *ghŕ̥ṣvi*, *súmakha*), `קילוס` (*śáṃsa*, *śastí*).
+
