@@ -25,5 +25,20 @@ well-preserved texts that make one whole").
 Ahiqar first (the Aramaic-speaking world's own classic, copied for 1,500 years), then the Mibtaḥiah deeds in date
 order, then the letters (the temple's destruction in 410 BCE, the petition of 407, the memorandum).
 
-## Key findings
-(Filled at the end of the run.)
+## Key findings (Round 9 run 6; details in the projects' notes and `parallels-index.md`)
+- **Ahiqar's sayings share Proverbs' sentences, not only its themes:** line 98 `מכל משמר נצור פיך` is Prov 4:23
+  word for word with "mouth" for "heart"; the rod sayings (81–82) are Prov 13:24 and 23:13 – with `חטר` where Proverbs has
+  `שבט`; also Prov 27:7 (188), Prov 31:2 `בר בטני` (139), Jer 9:22 (207). The story's Bible-like phrases rest on
+  restorations: Dan 3:19 (32) and "righteous" (43) are Cowley's, "chief cupbearer" (60; Tob 1:22, 2 Kgs 18:17) is Moore's.
+  Nabusumiskun feeds the hidden sage "bread and water" (48, 72) as Obadiah does in 1 Kgs 18:4.
+- **The Mibtaḥiah deeds:** the marriage formula `הי אנתתי ואנה בעלה` is the positive of Hos 2:4; either spouse may stand
+  in the congregation and say "I hate" (Deut 24:3's verb), and the wife leaves with her dowry; C20's deposit clause has
+  Lev 5:23's three terms; `כנותה דיניא` (C6) = Ezra 4:9; the family swears by YHW and by the Egyptian goddess Sati; the
+  judge of their suits is Vidranga, who later let the temple be destroyed.
+- **The letters:** the Passover letter's Passover words are nearly all Cowley's restorations – the papyrus keeps the
+  dates 15–21, purity, "do not drink", "bring into your chambers and seal"; the petition (C30) tells the temple's end in
+  2 Kgs 25's terms and asks for its rebuilding in Ezra 5:15's words; the memorandum (C32) silently drops the burnt
+  offering, and the leaders' offer (C33) renounces sheep, oxen and goats; the two drafts differ (C31 names the bribe).
+- **The ancient mind:** a Judean community that greets with "may the gods seek your welfare", swears by Egyptian gods
+  in court, writes to Jerusalem and Samaria alike, and mourns its temple in sackcloth, fasting, the wives "like
+  widows"; a sage whose wisdom is the guarded mouth, the king's word "like a flame".

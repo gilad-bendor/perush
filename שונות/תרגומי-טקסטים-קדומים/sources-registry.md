@@ -333,6 +333,15 @@ bibliography ids resolve at `/api/bibliography/<id>` (RN262 = Westenholz 1997, R
   (CC0, committed: `sources/CDLI/P…--…/`). No lemmas, no English. **ORACC** `aemw/alalakh/idrimi` (Idrimi with English)
   was unreachable from the cloud this week: Idrimi waits for that check.
 
+### 4.4ab Imperial Aramaic: Ahiqar and the Elephantine archives (`ארמית-מיב/`; Round 9 run 6, 2026-12-19)
+| Folder | What |
+|---|---|
+| `Cowley-1923--Aramaic-Papyri/` | **BASE TEXT**: Cowley 1923 (PD, archive.org `aramaicpapyrioff00ahikuoft`), our transcription from the page images – Ahiqar (pp. 212–220) and Cowley nos. 5, 6, 8, 9, 13, 14, 15, 20, 25, 28, 21, 27, 30–33, 37, 38, 56; committed. The page map and start leaves are in its README. |
+| `DEAPS/` | DEAPS (deaps.osu.edu, Moore 2026): the record pages of Ahiqar (12283) and TAD B2.1–11, A4.1–10; **no licence – consulted, git-ignored** (recipes + manifest). Parsed by `tools/deaps2md.py`; Moore's English is rank 3. |
+| `_records-only--Elephantine/` | Kraeling 1953 (the Brooklyn papyri, TAD B3: lending-only), Porten–Yardeni TAD and Lindenberger 1983 (©), TAD A4.6 (DEAPS only). |
+
+Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_objects?search[text_string]=…`; CAL (`cal.huc.edu`) answered. Sachau 1911 (`aramischepapyr02sachuoft`, plates) was not needed.
+
 ## 9. Paid sources
 
 Buying is the user's decision; ask before assuming. Status as of 2026-10-16, ranked by value for the current work:
