@@ -801,5 +801,38 @@ consulted (not reachable); `gra` / `mw` not run (time).
   time; the Hebrew words stay hand-made. A `skel` command in `vedic_tools.py` would serve every translator.
 - Never quote a rank-3 wording before running `tr`: most of my first-draft German quotations (4.30) were wrong and were replaced.
 
+### Review (reviewer 5a)
+All 191 pādas read against `data` (Zurich), in order 4.30, 4.31, 4.32; `lexmap` run over the part's lemmas. **12 lines
+fixed** (and their פירוק / notes / intro), all for one Hebrew per lemma against Books 7, 2, 3, plus one פירוק:
+
+| label | before | after | why |
+|---|---|---|---|
+| 4.30.2a, 2c | `לגמרי` | `כליל` | *satrā́*: `כליל` ×12 in Books 7/2/3 |
+| 4.30.12b | `על הארץ` | `על התבל` | *kṣám* `תבל` (Books 7, 2, 3; 4.3.6c) |
+| 4.30.16c | `במזמורים` | `באמירות` | *ukthá* `אמירה` throughout |
+| 4.30.23a | `את אשר (הוא) אִינְדְּרִי` | `את כוח האִינְדְּרִי אשר` | *indriyá* noun, as RV 2.16.3a, 4.24.5a; "(הוא)" was a needless addition |
+| 4.31.2b | `המעניק ביותר` | `המנדיב ביותר` | √*maṃh* is `הנדיב` in 7.52.2a, 2.17.7d, 3.52.6b – not a new lemma |
+| 4.31.8c | `אתה מעניק` | `אתה מנדיב` | the same |
+| 4.31.13b | `רבות־הפרות` | `בעלות־פרות` | *gómant* `בעל־פרות` (Book 7) |
+| 4.32.12c | `רב־גיבורים` | `בעל־גיבורים` | *vīrávant* `בעל־גיבורים` ×5 |
+| 4.32.13b | `משותף` | `כללי` | *sā́dhāraṇa* `הכללי` (7.63.1b); intro 4.32 too |
+| 4.32.24a, 24b | `מוכנים`, `האדמומיות` | `ראויים`, `הוורודות` | *áram* `ראוי` (7.66.14d, 7.68.2b); *usrá-* `ורוד` (7.71.4b *usráyāman*) |
+| 4.32.19b (פירוק) | אאוריסט בינוני | אאוריסט פעיל | as Zurich (*adhīmahi* IND.AOR.ACT) |
+
+Checked and kept: the 4.30 refrain (`שבו וגם` 4a/6a, `וגם` 12–18, `וגם אתה, הורג־ורטרה` 7a/22a, `העברת` 3c/7c) is identical
+where the source repeats; persons, tenses and moods (4.30.23b fut. subj. `תעשה`, 4.31.3c subj. `תהיה`, 4.32.6a opt. `נהיה
+נא`, 22c prohibitive `אל תקפח`) are right; nothing added outside `( )`; no biblical idiom in notes or intros.
+
+Rulings left for the coordinator:
+- 4.30.6b √*rī* `הפרדת` (glossed "to cut, separate") vs 4.19.5d `הזרמת` – which √*rī* is meant here (`tr` gave nothing in time).
+- 4.30.11c *sīm* rendered `היא` (it is an accusative particle; the subject is understood) – perhaps `(היא)`.
+- 4.32.7b *gómataḥ* `רב־הפרות` and 6b `בעל־הפרות` – unify with `בעל־פרות`; 4.32.13a *śáśvatām* `של כל אחד ואחד` vs Book 7
+  `לאין ספור`; 4.32.15b *ā́ yachatu* `ימשוך` vs √*yam* `הושיט` (sense with *ā́* arguably different).
+- √*vadh* `קטל` / `הכה` / `יכה` and *uttamá* / *várṣiṣṭha* `הגבוה ביותר`: as the translator flagged.
+- The translator's proposal "√*maṃh* `העניק`" is withdrawn by this review (Books 7/2/3 already have `הנדיב`).
+
+Checks: `build RV4.30-32`; `verify RV4.1-32 --strict` – 0 problems, 0 repeated-line differences; `check_bible_quotes.py` on
+the part's 9 files – 0. Jamison not consulted. Finished 10:57 UTC; no stanza left unreviewed.
+
 ## Parallels index
 (generated at the end of the run)

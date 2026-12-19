@@ -998,7 +998,7 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - 4.26.1–3 an unnamed "I" (Indra per Geldner, Grassmann: in the notes); 4.27.1 the falcon speaks, 4.27.2 the one carried (Soma). *śyená* `נץ`; Kr̥śānu; *jyā́* `יתר` (`מיתר` is *raśmí*'s). The tool's title of RV4.27 now "הסומה והנץ".
 - Open for the consistency pass: √*nādh* `המתחנן` (Book 2, 4.16, 4.29.4a) collides with √*yā* 2 `התחנן` – one must move; √*ric* rendered by sense (three Hebrew words).
 
-### 11.50 RV 4.30–4.32 (Book 4, translator 5 = part 5a; merged 2026-12-19; not yet reviewed)
+### 11.50 RV 4.30–4.32 (Book 4, translator 5 = part 5a; merged 2026-12-19; reviewed by reviewer 5a: 12 lines aligned with Books 7, 2, 3 – √*maṃh* `הנדיב`, *ukthá* `אמירה`, *satrā́* `כליל`, *kṣám* `תבל`)
 - 4.30's "this too" refrain `שבו וגם` / `וגם` wherever the Sanskrit repeats; 7a = 22a `וגם אתה, הורג־ורטרה`; *ā́tiraḥ* `העברת`.
 - √*vadh* `קטל` (Book 7; Book 2 `יכה`, 4.17 `הכה`: for the consistency pass); √*muṣāy* `בזז`; √*śnath* `דקר`; √*piṣ* `מעך`; *úttara* `גבוה` (`עליון` is *paramá*'s); *carṣaṇí* `העמים`. 4.32.16 = 3.52.3 (copied).
 - Names written by hand, for §3.1 at the run's end: Etaśa `אֵטַשָׁה`, Kulitara `קוּלִיטַרָה`, Varcin `וַרְצִ'ין`, Turvaśa `טוּרְוַשָׁה`, Yadu `יַדוּ`, Sarayu `סַרַיוּ`, Arṇa `אַרְנָה`, Citraratha `צִ'יטְרַרַתְהָה`.
