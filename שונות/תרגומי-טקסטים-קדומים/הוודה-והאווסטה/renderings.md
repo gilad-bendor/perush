@@ -59,7 +59,7 @@ In the apparatus, Sanskrit and Avestan words are written in Latin transliteratio
   §7 at every occurrence.
 
 ## 3. Names (binding; checked by script: where the source regex matches the folded line, the Hebrew must be in it)
-Rows marked **(RV 7)**, **(RV 2)** or **(RV 3)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3) and Book 3 (Round 9 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
+Rows marked **(RV 7)**, **(RV 2)**, **(RV 3)** or **(RV 4)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3), Book 3 (Round 9 run 1) and Book 4 (Round 10 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
 s, ṛ = r, ϑ = th, ə = e, spaces around words). A name used as a common noun in another text (Agni = fire, Mitra =
 friend, Vṛtra = obstacle) is written here only for the texts where it is a name (§3.2 says how the common noun is
 rendered).
@@ -158,6 +158,14 @@ rendered).
 | Sasarparī (RV 3) | ` sasarpar` | `סַסַרְפַּרִי` |  | the speech given by Jamadagni's line (3.53.15–16) |
 | Jamadagni (RV 3) | ` jamadagn` | `גַ'מַדַגְנִי` |  | the seer (3.53.15–16, 3.62.18) |
 | the Saudhanvanas (RV 3) | ` saudhanvan` | `בְּנֵי סוּדְהַנְוַן` |  | the Ṛbhus, "sons of Sudhanvan" (3.60) |
+| Vāmadeva (RV 4) | ` vamadev` | `וָאמַדֵוָה` |  | the poet of Book 4 (named once, 4.16.18a; Round 10 run 1) |
+| Gotama (RV 4) | ` gotam` | `גּוֹטַמָה` |  | Vāmadeva's family (pl. *gótamāḥ* "the Gotamas" `בני גּוֹטַמָה`, as the Kuśikas; 4.4.11, 4.32.9, 12) |
+| Trasadasyu (RV 4) | ` trasadasy` | `טְרַסַדַסְיוּ` |  | the Pūru king, "the half-god" (4.38.1, 4.42.8–9) |
+| Purukutsānī (RV 4) | ` purukutsan` | `פּוּרוּקוּטְסָאנִי` |  | Trasadasyu's mother, Purukutsa's wife (4.42.9a) |
+| Kṛśānu (RV 4) | ` krsanu` | `קְרִישָׁאנוּ` |  | the archer who shot at the soma-falcon (4.27.3d) |
+| Sāhadevya (RV 4) | ` sahadev` | `סָאהַדֵוְיָה` |  | the prince of 4.15.7–10 ("son of Sahadeva"), Somaka |
+| Somaka (RV 4) | ` somak` | `סוֹמַקָה` |  | the same prince (4.15.9c); vocalized against `סומה` |
+| Sṛñjaya (RV 4) | ` srnjay` | `סְרִנְגַ'יָה` |  | Daivavāta's people / king (4.15.4a) |
 
 ### 3.2 Common nouns that are names elsewhere
 - *agní* outside the RV (ŚB, AB, KU, MBh): `אֵשׁ` (the fire), and `אַגְנִי` only where the text speaks of the god.
@@ -409,6 +417,26 @@ Proposals; later translators follow the merged table):
 | *ya evaṃ veda* | `מי שיודע כך` | | F15 |
 | *agni* / *vāyu* / *āditya* / *candramas* | the god by name where the text speaks of the god (`אַגְנִי`; Vāyu `וָאיוּ`) – else the thing: `אֵשׁ` / `רוּחַ` / `שֶׁמֶשׁ` / `יָרֵחַ` | | §3.2 |
 | *upa-√ās* | (the first translator fixes one verb: "venerate / contemplate X as Y") | | Kena 1.4–8, TU, KSU, Praśna |
+
+### 5.9 The Rigveda, Book 4 (Round 10 run 1; pre-set by the coordinator before the first line, from `vedic_tools.py freq RV4` and the book's repeated pādas)
+Book 4 is Vāmadeva's (the Gotamas'): 15 hymns to Agni (4.1–15), 17 to Indra (4.16–32, with Indra's birth 4.18 and the
+soma-falcon 4.26–27), the Ṛbhus (4.33–37), Dadhikrā (4.38–40), Indra–Varuṇa (4.41–42), the Aśvins, Vāyu, Bṛhaspati,
+Dawn, Savitṛ, Heaven and Earth, the lord of the field (4.57) and the ghee (4.58). **Books 7, 2 and 3 bind every lemma
+they fixed** (§5.5–§5.7, §11.10–§11.35, the harmonizations §11.22, §11.28, §11.45; `freq` and `lexmap` print them) – one
+Hebrew per lemma across the four books. Pre-set here (drafts: the translator named may revise a row, with a reason, in
+its Proposals; later translators follow the merged table):
+| Source | Hebrew | Why / note |
+|---|---|---|
+| *nū́ ṣṭutá indra nū́ gr̥ṇānáḥ / íṣaṃ jaritré nadyò ná pīpeḥ / ákāri te harivo bráhma návyaṃ / dhiyā́ syāma rathyàḥ sadāsā́ḥ* | draft: `עתה משובח, אינדרה, עתה מהולל,` / (b: translator 3) / (c: translator 3) / (d: translator 3) | the Vāmadeva Indra closing stanza (8×: 4.16.21, 17.21, 19.11, 20.11, 21.11, 22.11, 23.11, 24.11; d also 4.56.4d) – **F16, fixed by translator 3 at 4.16.21 and added to §8 at the merge**: √*stu* `שיבח` (*stutá* `משובח`, Book 7), √*gr̥̄* `הילל` (`מהולל`), *nú* `עתה`, *íṣ* (check `lexmap '^is$'` – the noun, not √*iṣ*), √*pī* `גאה` ("swell", Books 7 and 3; the perfect injunctive *pīpeḥ* "make swell" – causative sense), *bráhman* n. `נוסח` (Book 7), *návya* `חדש`, *hárivant* `בעל־הצהבהבים`, *rathī́* `רוכב־המרכבה`, *sadāsā́* `זוכה־תמיד` (RV 7.39.6c) |
+| *vā́yav ā́ candréṇa ráthena / yāhí sutásya pītáye* | draft: `רוח (וָאיוּ), בוא במרכבה הבהירה` / `לשתיית הנסחט` | the Vāyu refrain (4.48.1–4cd) – **F17, fixed by translator 6**: *vāyú* `רוח` (with the name in parentheses at the first occurrence, as Book 7), *candrá* `בהיר`, √*yā* toward the sacrifice `בוא` (the 2026-12-19 rule), *sutá* (√*su* "press") – `lexmap '^su$'`, *pīti* `שתייה` |
+| *śyená* | `נֵץ` | the corpus's word (RV 1.32.14d, Books 7, 2, 3): the bird that brought the soma (4.26–27) is a falcon, not an eagle; `נשר` never for it |
+| *kṣétra*, *kṣétrasya páti* | `שָׂדֶה`, `אֲדוֹן הַשָּׂדֶה` | 4.57 (the lord of the field, a god); *sī́tā* "furrow" – a goddess here (4.57.6–7): `תֶּלֶם` (translator 7 checks `gra`), *lā́ṅgala* "plough" `מחרשה`, *śúnāsīrau* (two deities of the plough; `gra`); *śunám* "with luck" `למזל` (Book 3's *śuná* `מזל` – the same word); `אדמה` is *bhū́mi*'s (gated) |
+| *ghr̥tá* | `חמאה מזוקקת` | Books 7, 3; 4.58 (the riddle of the ghee: "four horns, three feet, two heads, seven hands") – keep every number and body word; the note explains the ritual reading (the Veda, the sacrifice) as a later tradition (Yāska), not the line |
+| *r̥bhú* (and *vā́ja*, *víbhvan*) | `רִבְּהוּ` (names); *vā́ja* `פרס`, *víbhvan* `ויבהון` (Book 7 RV 7.48) | 4.33–37: the three craftsmen are named by words that also mean "prize" and "far-reaching": where the line plays on both, the name stays in the line and the meaning goes to the note |
+| *camasá* | `כוס` | the one cup made four (4.33–36; RV 10.16, AB) |
+| *dadhikrā́(van)* | `דַּדְהִיקְרָא` | the racehorse (4.38–40; §3.1 RV 7) |
+| *aditi* | `אֲדִיטִי` | 4.18 (Indra's mother speaks; §3.1) |
+| *kathā́* | `אֵיךְ` | the questions of 4.3, 4.18, 4.23 (16×): one Hebrew, so the litany of questions stays a litany |
 
 ## 6. (reserved for the LXX layer – not applicable: no Greek)
 

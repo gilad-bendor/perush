@@ -1,0 +1,19 @@
+# Rigveda 4.47 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_04.tei.
+1a	vā́yo śukró ayāmi te	`vā́yo` – vāyú- (nominal stem; VOC.M.SG) ‖ `śukráḥ` – śukrá- (nominal stem; NOM.M.SG) ‖ `ayāmi` – √yam- (root; SG.3.IND.AOR.PASS) ‖ `te` – tvám (pronoun; DAT.SG)
+1b	mádhvo ágraṃ díviṣṭiṣu	`mádhvaḥ` – mádhu- (nominal stem; GEN.N.SG) ‖ `ágram` – ágra- (nominal stem; NOM.N.SG) ‖ `díviṣṭiṣu` – díviṣṭi- (nominal stem; LOC.F.PL)
+1c	ā́ yāhi sómapītaye	`ā́` – ā́ (invariable; LP) ‖ `yāhi` – √yā- 1 (root; SG.2.IMP.PRS.ACT) ‖ `sómapītaye` – sómapīti- (nominal stem; DAT.F.SG)
+1d	spārhó deva niyútvatā	`spārháḥ` – spārhá- (nominal stem; NOM.M.SG) ‖ `deva` – devá- (nominal stem; VOC.M.SG) ‖ `niyútvatā` – niyútvant- (nominal stem; INS.M.SG)
+2a	índraś ca vāyav eṣāṃ	`índraḥ` – índra- (nominal stem; NOM.M.SG) ‖ `ca` – ca (invariable) ‖ `vāyo` – vāyú- (nominal stem; VOC.M.SG) ‖ `eṣām` – ayám (pronoun; GEN.M.PL)
+2b	sómānām pītím arhathaḥ	`sómānām` – sóma- (nominal stem; GEN.M.PL) ‖ `pītím` – pītí- (nominal stem; ACC.F.SG) ‖ `arhathaḥ` – √arh- (root; DU.2.IND.PRS.ACT)
+2c	yuvā́ṃ hí yántī́ndavo	`yuvā́m` – tvám (pronoun; ACC.DU) ‖ `hí` – hí (invariable) ‖ `yánti` – √i- 1 (root; PL.3.IND.PRS.ACT) ‖ `índavaḥ` – índu- (nominal stem; NOM.M.PL)
+2d	nimnám ā́po ná sadhryàk	`nimnám` – nimná- (nominal stem; ACC.N.SG) ‖ `ā́paḥ` – áp- (nominal stem; NOM.F.PL) ‖ `ná` – ná (invariable) ‖ `sadhryàk` – sadhryàñc- (nominal stem; ACC.N.SG)
+3a	vā́yav índraś ca śuṣmíṇā	`vā́yo` – vāyú- (nominal stem; VOC.M.SG) ‖ `índraḥ` – índra- (nominal stem; NOM.M.SG) ‖ `ca` – ca (invariable) ‖ `śuṣmíṇā` – śuṣmín- (nominal stem; NOM.M.DU)
+3b	saráthaṃ śavasas patī	`sarátham` – sarátha- (nominal stem; ACC.N.SG) ‖ `śavasaḥ` – śávas- (nominal stem; GEN.N.SG) ‖ `patī` – páti- (nominal stem; VOC.M.DU)
+3c	niyútvantā na ūtáye-	`niyútvantā` – niyútvant- (nominal stem; NOM.M.DU) ‖ `naḥ` – ahám (pronoun; PL) ‖ `ūtáye` – ūtí- (nominal stem; DAT.F.SG)
+3d	ā́ yātaṃ sómapītaye	`ā́` – ā́ (invariable; LP) ‖ `yātam` – √yā- 1 (root; DU.2.IMP.PRS.ACT) ‖ `sómapītaye` – sómapīti- (nominal stem; DAT.F.SG)
+4a	yā́ vāṃ sánti puruspŕ̥ho	`yā́ḥ` – yá- (pronoun; NOM.F.PL) ‖ `vām` – tvám (pronoun; GEN.DU) ‖ `sánti` – √as- 1 (root; PL.3.IND.PRS.ACT) ‖ `puruspŕ̥haḥ` – puruspŕ̥h- (nominal stem; NOM.F.PL)
+4b	niyúto dāśúṣe narā	`niyútaḥ` – niyút- (nominal stem; NOM.F.PL) ‖ `dāśúṣe` – dāśváṃs- (nominal stem; DAT.M.SG) ‖ `narā` – nár- (nominal stem; VOC.M.DU)
+4c	asmé tā́ yajñavāhasā-	`asmé` – ahám (pronoun; PL) ‖ `tā́ḥ` – sá- ~ tá- (pronoun; ACC.F.PL) ‖ `yajñavāhasā` – yajñavāhas- (nominal stem; VOC.M.DU)
+4d	-índravāyū ní yachatam	`índravāyū` – indra-vāyú- (nominal stem; VOC.M.DU) ‖ `ní` – ní (invariable; LP) ‖ `yachatam` – √yam- (root; DU.2.IMP.PRS.ACT)
