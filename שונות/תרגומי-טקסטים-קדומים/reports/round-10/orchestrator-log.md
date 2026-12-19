@@ -1,0 +1,18 @@
+# Round 10 – the orchestrator's log
+
+Parent session: `session_01UnH1L49T4oPpvu2fGJe72j` (title `Round10: …`), branch `translation-round-10` (from `origin/main` fc2e2e0f).
+
+| Run | Texts | Child session | Branch | Started | State |
+|---|---|---|---|---|---|
+| 1 (RV4) | the Rigveda, Book 4 whole | | `translation-round-10-run-1` | 2026-12-19 ≈ 07:45 UTC, range A | running |
+| 2 (SU3) | Sumerian myths of the gods (Lugal-e, Angim, Inana and Enki, Enlil and Ninlil, Enlil and Sud) | | | | waiting |
+| 3 (EG3) | the Eloquent Peasant, the Man and his Ba, Ipuwer; the Late Ramesside Letters | | | | waiting |
+| 4 (HI2) | the Hittite prayers | | | | waiting |
+| 5 (AK2) | Old Babylonian hymns and prayers | | | | waiting |
+| 6 (UP2) | the Bṛhadāraṇyaka Upaniṣad whole | – | – | – | **skipped: a LARGE text, waits for the user's approval** (`reports/program-2026-11--for-approval.md` §1) |
+
+Runs 1–5 are approved (none is a LARGE text). Round 8's run 6 (AVS1) and this round's run 6 (UP2) wait for the user.
+Range A (until Sat 19 Dec 11:19 UTC) allows one agent: run 1 first (it completes the Rigveda, the program's order);
+range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed beside runs 2 and 3, then 4 and 5.
+
+- 2026-12-19 07:45 UTC: the round started; gate GO range=A agents=1; run 1 launched.
