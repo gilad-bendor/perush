@@ -4,7 +4,7 @@ Parent session: `session_01UnH1L49T4oPpvu2fGJe72j` (title `Round10: …`), branc
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (RV4) | the Rigveda, Book 4 whole | | `translation-round-10-run-1` | 2026-12-19 ≈ 07:45 UTC, range A | running |
+| 1 (RV4) | the Rigveda, Book 4 whole | `session_01UnH1L3gDxzEGEFRwLSXHWU` | `translation-round-10-run-1` | 2026-12-19 ≈ 07:45 UTC, range A | running |
 | 2 (SU3) | Sumerian myths of the gods (Lugal-e, Angim, Inana and Enki, Enlil and Ninlil, Enlil and Sud) | | | | waiting |
 | 3 (EG3) | the Eloquent Peasant, the Man and his Ba, Ipuwer; the Late Ramesside Letters | | | | waiting |
 | 4 (HI2) | the Hittite prayers | | | | waiting |
