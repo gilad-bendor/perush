@@ -253,6 +253,13 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
   (7.13–18 = pages ab236–241); **no republication** → git-ignored; the only accessible e-text of the AB (GRETIL has none).
 - **GRETIL** (`sources/GRETIL/`): MBh 3 (BORI; "reference only", ignored), ŚB 1 (unaccented; ignored), the Kaṭha TEI
   (CC BY-NC-SA, committed with its TSV `katha_1-6.tsv`, the whole text; it does have KU 2.15 – the old converter dropped it: Round 7 run 3).
+- **DCS** (`sources/DCS/`, 2026-12-19, Round 9 run 3): Hellwig's Digital Corpus of Sanskrit on GitHub
+  (`OliverHellwig/sanskrit`, `dcs/data/conllu`; **CC BY 4.0**): the analysed text with lemma and morphology per word of
+  the AB 7–8, the Kena (= JUB 4.18–21), the Kauṣītaki (= Śāṅkhāyana Āraṇyaka 3–6), the Taittirīya, Aitareya and Muṇḍaka
+  Upaniṣads – committed TSVs, raw CoNLL-U git-ignored. **The open way around TITUS** for Vedic prose: DCS holds most of
+  the Brāhmaṇas, Āraṇyakas and Upaniṣads (list: `git ls-tree` of the repo). It omits passages now and then – compare with
+  a translation (`sources/DCS/README.md`). GRETIL (2026-12-19) also has the Īśā, Praśna, Māṇḍūkya and Śvetāśvatara TEIs
+  (committed), but not the Kena, Muṇḍaka, Kauṣītaki or AB.
 - **CAB** (`sources/CAB/`): the Avestan linguistic corpus (Vd 2 complete, Geldner's numbering; licence "CC" without a
   version → ignored) and the online dictionary API (`dictionary-data.xql`, op `word|search|glossary|lemma-words`: per-form
   analyses with Bartholomae's lemmas).

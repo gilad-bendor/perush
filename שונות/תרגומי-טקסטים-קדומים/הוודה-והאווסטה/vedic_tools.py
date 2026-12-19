@@ -173,6 +173,46 @@ assert len(B3_ADDRESSEES) == 62
 for _h in range(1, 63):
     UNITS[f"RV3.{_h}"] = (P10, f"ריגוודה ג {_heb_num(_h)}: {B3_ADDRESSEES[_h - 1]}", "rv", (3, _h))
 B3_KEYS = [f"RV3.{_h}" for _h in range(1, 63)]
+# Round 9 run 3: the Aitareya Brāhmaṇa 7–8 whole (DCS; 7.13–18 = AB7, moved here from P4, which embeds it) and the
+# principal Upaniṣads (DCS / GRETIL), each its own project beside the Kaṭha (P8). kind "tsv": (path under ../sources,
+# first section from, to) – a base made by `convert` (convert_dcs, convert_gretil_up)
+P11 = "11-איתרייה-ברהמנה-טקס-המלכות"
+UP_PROJECTS = {
+    "12-איתרייה-אופנישד": "איתרייה אופנישד: הנפש שבראשית, האדם־העולם",
+    "13-טיתיריה-אופנישד": "טַיְתִּירִיָּה אופנישד",
+    "14-קאושיתקי-אופנישד": "קָאוּשִׁיתַקִי אופנישד",
+    "15-קנה-אופנישד": "קֵנָה אופנישד: \"על ידי מי?\"",
+    "16-אישאוואסיה-אופנישד": "אִישָׁאוָואסְיָה אופנישד",
+    "17-מונדקה-אופנישד": "מוּנְדַּקָה אופנישד",
+    "18-פרשנה-אופנישד": "פְּרַשְׁנָה אופנישד: שש השאלות",
+    "19-מנדוקיה-אופנישד": "מָאנְדּוּקְיָה אופנישד: הֲבָרַת אוֹם",
+    "20-שווטאשווטרה-אופנישד": "שְׁוֵתָאשְׁוַתַרָה אופנישד",
+}
+PROJECT_TITLES[P11] = "איתרייה ברהמנה, ספרים ז–ח: טקס המלכות"
+PROJECT_TITLES.update(UP_PROJECTS)
+_UPP = list(UP_PROJECTS)
+UNITS["AB7"] = (P11,) + UNITS["AB7"][1:]
+UNITS.update({
+    "AB7.1-12": (P11, "איתרייה ברהמנה ז 1–12: הזבח של המלך", "tsv", ("DCS/dcs_ab_7.tsv", 1, 12)),
+    "AB7.19-34": (P11, "איתרייה ברהמנה ז 19–34: המלך והמשקה", "tsv", ("DCS/dcs_ab_7.tsv", 19, 34)),
+    "AB8": (P11, "איתרייה ברהמנה ח: היציקה הגדולה, המועמד־בראש של המלך", "tsv", ("DCS/dcs_ab_8.tsv", None, None)),
+    "AIU": (_UPP[0], "איתרייה אופנישד", "tsv", ("DCS/dcs_aitareya_up.tsv", None, None)),
+    "TU1": (_UPP[1], "טַיְתִּירִיָּה אופנישד, פרק א: פרק ההוראה", "tsv", ("DCS/dcs_taittiriya.tsv", 1, 1)),
+    "TU2": (_UPP[1], "טַיְתִּירִיָּה אופנישד, פרק ב: פרק הנוסח והעונג", "tsv", ("DCS/dcs_taittiriya.tsv", 2, 2)),
+    "TU3": (_UPP[1], "טַיְתִּירִיָּה אופנישד, פרק ג: פרק בְּהְרִגוּ", "tsv", ("DCS/dcs_taittiriya.tsv", 3, 3)),
+    "KSU1": (_UPP[2], "קָאוּשִׁיתַקִי אופנישד, פרק א: הדרך אל הירח ואל עולם הנוסח", "tsv", ("DCS/dcs_kausitaki.tsv", 1, 1)),
+    "KSU2": (_UPP[2], "קָאוּשִׁיתַקִי אופנישד, פרק ב: הנשימה", "tsv", ("DCS/dcs_kausitaki.tsv", 2, 2)),
+    "KSU3": (_UPP[2], "קָאוּשִׁיתַקִי אופנישד, פרק ג: פְּרַתַרְדַּנָה אצל אינדרה", "tsv", ("DCS/dcs_kausitaki.tsv", 3, 3)),
+    "KSU4": (_UPP[2], "קָאוּשִׁיתַקִי אופנישד, פרק ד: בָּאלָאקִי ואַגָ'אתַשַׁתְרוּ", "tsv", ("DCS/dcs_kausitaki.tsv", 4, 4)),
+    "KENA": (_UPP[3], "קֵנָה אופנישד", "tsv", ("DCS/dcs_kena.tsv", None, None)),
+    "ISA": (_UPP[4], "אִישָׁאוָואסְיָה אופנישד", "tsv", ("GRETIL/gretil_isa.tsv", None, None)),
+    "MUU": (_UPP[5], "מוּנְדַּקָה אופנישד", "tsv", ("DCS/dcs_mundaka.tsv", None, None)),
+    "PRU": (_UPP[6], "פְּרַשְׁנָה אופנישד", "tsv", ("GRETIL/gretil_prasna.tsv", None, None)),
+    "MAU": (_UPP[7], "מָאנְדּוּקְיָה אופנישד", "tsv", ("GRETIL/gretil_mandukya.tsv", None, None)),
+    "SVU": (_UPP[8], "שְׁוֵתָאשְׁוַתַרָה אופנישד", "tsv", ("GRETIL/gretil_svetasvatara.tsv", None, None)),
+})
+PROJECT_EMBEDS[P11] = ["AB7.1-12", "AB7", "AB7.19-34", "AB8"]
+UP_KEYS = ["AIU", "TU1", "TU2", "TU3", "KSU1", "KSU2", "KSU3", "KSU4", "KENA", "ISA", "MUU", "PRU", "MAU", "SVU"]
 BOOK_KEYS = {7: B7_KEYS, 2: B2_KEYS, 3: B3_KEYS}
 # the whole-book projects: their name rows "(RV 7)" / "(RV 2)" / "(RV 3)" and the stricter short licences apply to all
 RV_BOOK_PROJECTS = (P7, P9, P10)
@@ -370,6 +410,132 @@ def convert_vd():
     return len(rows)
 
 
+# ---------------------------------------------------------------- Round 9 run 3: the Upaniṣads and AB 7–8
+# DCS (Hellwig's Digital Corpus of Sanskrit, CC BY 4.0; ../sources/DCS/): the analysed text (sandhi resolved, compounds
+# split) with a lemma and morphology per word. label = the text's own sections + DCS's line within the last section +
+# a letter per DCS sentence ("13.2b" = khaṇḍa 13, DCS line 2, second sentence).
+DCS_DIR = os.path.join(SRC, "DCS", "conllu")
+DCS_TEXTS = {
+    "dcs_ab_7.tsv": ("Aitareyabrāhmaṇa", r"AB, 7, (\d+)$", lambda m: m.group(1), "Aitareya Brāhmaṇa, pañcikā 7 (khaṇḍas 1–34)"),
+    "dcs_ab_8.tsv": ("Aitareyabrāhmaṇa", r"AB, 8, (\d+)$", lambda m: m.group(1), "Aitareya Brāhmaṇa, pañcikā 8 (khaṇḍas 1–28)"),
+    "dcs_kena.tsv": ("Jaiminīya-Upaniṣad-Brāhmaṇa", r"JUB, 4, (1[89]|2[01])$", lambda m: str(int(m.group(1)) - 17),
+                     "Kena (Talavakāra) Upaniṣad = Jaiminīya Upaniṣad Brāhmaṇa 4.18–21 (khaṇḍas 1–4)"),
+    "dcs_kausitaki.tsv": ("Śāṅkhāyanāraṇyaka", r"ŚāṅkhĀ, ([3-6]), (\d+)$", lambda m: f"{int(m.group(1)) - 2}.{m.group(2)}",
+                          "Kauṣītaki Upaniṣad = Śāṅkhāyana Āraṇyaka 3–6 (adhyāyas 1–4)"),
+    "dcs_taittiriya.tsv": ("Taittirīyopaniṣad", r"TU, (\d), (\d+)$", lambda m: f"{m.group(1)}.{m.group(2)}",
+                           "Taittirīya Upaniṣad (vallī.anuvāka)"),
+    "dcs_aitareya_up.tsv": ("Aitareyopaniṣad", r"AU, (\d), (\d+)$", lambda m: f"{m.group(1)}.{m.group(2)}",
+                            "Aitareya Upaniṣad (DCS's chapters: 1.1–3, 2.1–6, 3.1–4)"),
+    "dcs_mundaka.tsv": ("Muṇḍakopaniṣad", r"MuṇḍU, (\d), (\d+)$", lambda m: f"{m.group(1)}.{m.group(2)}",
+                        "Muṇḍaka Upaniṣad (muṇḍaka.khaṇḍa)"),
+}
+LETTERS = "abcdefghijklmnopqrstuvwxyz"
+
+
+def convert_dcs(name):
+    folder, crx, lab, what = DCS_TEXTS[name]
+    chapters = []
+    for f in glob.glob(os.path.join(DCS_DIR, folder, "*.conllu")):
+        t = unicodedata.normalize("NFC", open(f, encoding="utf-8").read()).replace("ﾱ", "ḷ")  # DCS's broken ḷ (kḷp)
+        m = re.search(r"^## chapter: (.*)$", t, re.M)
+        cm = m and re.search(crx, m.group(1).strip())
+        if cm:
+            chapters.append((tuple(int(x) for x in lab(cm).split(".")), lab(cm), t))
+    rows = []
+    for _, pre, t in sorted(chapters):
+        line_ids, cur, nsub = [], None, 0
+        for blk in t.split("\n\n"):
+            mt = re.search(r"^# text = (.*)$", blk, re.M)
+            ms = re.search(r"^# sent_id = (\d+)(?:_(\d+))?\s*$", blk, re.M)
+            if not (mt and ms):
+                continue
+            if ms.group(1) != cur:
+                cur, nsub = ms.group(1), 0
+                line_ids.append(cur)
+            words, blanks = [], []
+            for ln in blk.split("\n"):
+                c = ln.split("\t")
+                if len(c) < 10 or not c[0].isdigit():
+                    continue
+                un = re.search(r"Unsandhied=([^|]*)", c[9])
+                form = un.group(1) if un and un.group(1) != "_" else c[1]
+                if c[1] == "_":
+                    blanks.append(c[2])
+                if form == "_":
+                    form = c[2]
+                words.append(f"`{form}` – {c[2]} ({c[3]}{'; ' + c[5] if c[5] != '_' else ''})")
+            text = mt.group(1).strip().replace("āūm", "oṃ")  # DCS spells the syllable āūm
+            if re.fullmatch(r"(?:oṃ )?śrī gurubhyaḥ namaḥ|hariḥ oṃ", text):  # a modern edition's invocation, not the text
+                continue
+            for b in blanks:  # DCS writes "_" for some particles (vā, hanta, vi …): their lemma is the word
+                text = re.sub(r"(?:(?<=\s)|^)_(?=\s|$)", b, text, count=1)
+            rows.append((f"{pre}.{len(line_ids)}{LETTERS[nsub]}", text, " ‖ ".join(words)))
+            nsub += 1
+    _write_tsv(os.path.join(SRC, "DCS", name), rows,
+               f"{what}, DCS (Hellwig, Digital Corpus of Sanskrit, CC BY 4.0; github.com/OliverHellwig/sanskrit, dcs/data/conllu). "
+               "label = section + DCS line + sentence letter; text = DCS's analysed text (sandhi resolved, compounds split; DCS's '_' "
+               "replaced by the word's lemma); words = `form` – lemma (UPOS; features).")
+    return len(rows)
+
+
+def _gr_clean(s):
+    s = html.unescape(re.sub(r"<[^>]+>", " ", s))
+    s = re.sub(r"\s*(?:\|\||//)\s*(?:IsUp|PrUp|SvetUp)_[\d.]+\s*(?:\|\||//)?\s*", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _gr_split(s):
+    """Split a GRETIL root passage at its daṇḍas (| / // ||) into sentences or half-verses."""
+    return [x.strip() for x in re.split(r"\s*(?:\|\||//|\||/)\s*", s) if x.strip()]
+
+
+def convert_gretil_up():
+    out = {}
+    g = lambda f: unicodedata.normalize("NFC", open(os.path.join(SRC, "GRETIL", f), encoding="utf-8").read())
+    # Śvetāśvatara: one <lg xml:id="SvetUp_A.V"> per verse, one <l> per half
+    t = g("sa_zvetAzvataropaniSad.xml")
+    rows = []
+    for m in re.finditer(r'<lg xml:id="SvetUp_(\d+)\.(\d+)">(.*?)</lg>', t, re.S):
+        for i, l in enumerate(re.findall(r"<l>(.*?)</l>", m.group(3), re.S)):
+            rows.append((f"{m.group(1)}.{m.group(2)}{LETTERS[i]}", re.sub(r"\s*/+\s*$", "", _gr_clean(l)).strip()))
+    out["gretil_svetasvatara.tsv"] = (rows, "Śvetāśvatara Upaniṣad, GRETIL TEI (CC BY-NC-SA 4.0). label = adhyāya.verse + half.")
+    # Īśa (Kāṇva): the bold root verses inside Śaṅkara's commentary, "… | … || IsUp_N ||"
+    t = g("sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml")
+    rows = []
+    for m in re.finditer(r'<hi rend="bold">(.*?)</hi>', t, re.S):
+        n = re.search(r"IsUp_(\d+)", m.group(1))
+        if n:
+            for i, h in enumerate(_gr_split(_gr_clean(m.group(1)))):
+                rows.append((f"{n.group(1)}{LETTERS[i]}", h))
+    out["gretil_isa.tsv"] = (rows, "Īśā Upaniṣad (Kāṇva recension), GRETIL TEI with Śaṅkara's commentary (CC BY-NC-SA 4.0): the root verses. label = verse + half.")
+    # Praśna: the bold root text of each "START PrUp X.Y" section (hi / lg / l rend="bold"); split at the daṇḍas
+    t = g("sa_praznopaniSad-comm.xml")
+    rows = []
+    for m in re.finditer(r"START PrUp (\d+)\.(\d+)(.*?)</div>", t, re.S):
+        root = " ".join("".join(x) for x in re.findall(r'<lg rend="bold">(.*?)</lg>|<hi rend="bold">(.*?)</hi>|<l rend="bold">(.*?)(?:</l>|$)',
+                                                         m.group(3), re.S))
+        root = PRASNA_FIX.get(f"{m.group(1)}.{m.group(2)}", _gr_clean(root))
+        for i, h in enumerate(_gr_split(root)):
+            rows.append((f"{m.group(1)}.{m.group(2)}{LETTERS[i]}", h))
+    out["gretil_prasna.tsv"] = (rows, "Praśna Upaniṣad, GRETIL TEI with Śaṅkara's commentary (CC BY-NC-SA 4.0): the bold root text of each section "
+                                "(PRASNA_FIX in vedic_tools.py corrects the sections where the input bolded commentary). label = praśna.section + sentence.")
+    # Māṇḍūkya: the twelve sections of the Upaniṣad in the "alt" file (Gauḍapāda's Kārikā between them left out)
+    t = g("sa_mANDUkyopaniSad-alt.xml")
+    rows = []
+    for part in re.findall(r"<p>Māṇḍūkya Upaniṣad</p>(.*?)(?=<p>Māṇḍūkya Kārikā</p>|</body>)", t, re.S):
+        for m in re.finditer(r"Verse (\d+)(.*?)(?=Verse \d+|$)", re.sub(r"<[^>]+>", " ", part), re.S):
+            for i, h in enumerate(_gr_split(_gr_clean(m.group(2)).replace("avyapa deśyam", "avyapadeśyam"))):  # a word broken at a line end
+                rows.append((f"{m.group(1)}{LETTERS[i]}", h))
+    out["gretil_mandukya.tsv"] = (rows, "Māṇḍūkya Upaniṣad, GRETIL TEI (\"alt\", CC BY-NC-SA 4.0): the twelve sections, without Gauḍapāda's Kārikā. label = section + sentence.")
+    for name, (rows, head) in out.items():
+        _write_tsv(os.path.join(SRC, "GRETIL", name), rows, head)
+    return {k: len(v[0]) for k, v in out.items()}
+
+
+# sections whose GRETIL input bolded words of Śaṅkara's commentary: the root text, checked against Hume 1921
+PRASNA_FIX = {"2.9": "indras tvaṃ prāṇa tejasā rudro 'si parirakṣitā / tvam antarikṣe carasi sūryas tvaṃ jyotiṣāṃ patiḥ"}
+
+
 def _write_tsv(path, rows, head):
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(f"# {head}\n# Made by הוודה-והאווסטה/vedic_tools.py convert.\n")
@@ -394,6 +560,9 @@ def cmd_convert(only=None):
             n = convert_katha()
         elif kind == "vd":
             n = convert_vd()
+        elif kind == "tsv":
+            n = (convert_dcs(os.path.basename(spec[0])) if spec[0].startswith("DCS/")
+                 else convert_gretil_up()[os.path.basename(spec[0])])
         print(f"{key}: {n} lines")
 
 
@@ -407,6 +576,23 @@ def _read_tsv(path):
         if ln.startswith("#") or not ln.strip():
             continue
         out.append(ln.rstrip("\n").split("\t"))
+    return out
+
+
+def _read_tsv_or_annotated(key, path):
+    """A TITUS base (local only) – or, while TITUS cannot be reached and the page was never saved on this VM, the base
+    lines as the committed annotated file quotes them (they were checked against the TITUS base when it was drafted;
+    Round 9 run 3, TITUS down since 2026-12-14). Check 2 of verify is then trivially true: say so."""
+    if os.path.exists(path):
+        return _read_tsv(path)
+    a = read_annotated(key)
+    if not a:
+        raise FileNotFoundError(2, "missing", path)
+    print(f"(note: {key}: TITUS base {os.path.basename(path)} missing – its lines read from annotated-{key}.rtl.md)", file=sys.stderr)
+    out = []
+    for lab in a[1]:
+        t = a[2].get(lab, "").strip().strip("`")
+        out.append([lab, t, "verse" if re.search(r"\\+$", t) else "prose"])
     return out
 
 
@@ -426,9 +612,13 @@ def rows(key):
     if kind == "rv":
         rs = [{"label": c[0], "text": c[1], "words": _parse_tokens(c[2] if len(c) > 2 else "")} for c in _read_tsv(_rv_tsv_path(*spec))]
     elif kind == "titus_sb":
-        rs = [{"label": c[0], "text": c[1], "words": []} for c in _read_tsv(os.path.join(SRC, "TITUS", f"sb_1.{spec[0]}.{spec[1]}.tsv"))]
+        rs = [{"label": c[0], "text": c[1], "words": []} for c in _read_tsv_or_annotated(key, os.path.join(SRC, "TITUS", f"sb_1.{spec[0]}.{spec[1]}.tsv"))]
     elif kind == "titus_ab":
-        rs = [{"label": c[0], "text": c[1], "kind": c[2], "words": []} for c in _read_tsv(os.path.join(SRC, "TITUS", "ab_7.13-18.tsv"))]
+        rs = [{"label": c[0], "text": c[1], "kind": c[2], "words": []} for c in _read_tsv_or_annotated(key, os.path.join(SRC, "TITUS", "ab_7.13-18.tsv"))]
+    elif kind == "tsv":
+        rs = [{"label": c[0], "text": c[1], "words": _parse_tokens(c[2] if len(c) > 2 else "")}
+              for c in _read_tsv(os.path.join(SRC, spec[0]))
+              if spec[1] is None or spec[1] <= int(c[0].split(".")[0]) <= spec[2]]
     elif kind == "mbh":
         rs = [{"label": c[0], "text": c[1], "words": []} for c in _read_tsv(os.path.join(SRC, "GRETIL", "mbh_3.185.tsv"))]
     elif kind == "katha":
@@ -565,7 +755,7 @@ RESERVED = [
     (W + alt("עדן", "בעדן") + E, None, "עֵדֶן never"),
     (W + alt("צלע", "הצלע", "צלעו", "צלעות", "מצלעותיו") + E, None, "צֵלָע never"),
     (r"עזר כנגד", None, "עֵזֶר כְּנֶגְדּוֹ never"),
-    (W + alt("צלם", "בצלם", "צלמו", "בצלמו", "צלמנו", "דמות", "בדמות", "כדמות", "דמותו", "כדמותנו", "בדמותו") + E, None, "צֶלֶם / דְּמוּת never (rūpá = צוּרָה; Gen 1:26 in the apparatus)"),
+    (W + r"(?:צלמ|צלם|דמות|דמויות)(?:ו|ה|ם|ן|נו|ך|כם|י|יו|יה|יהם)?" + E, None, "צֶלֶם / דְּמוּת never (rūpá = צוּרָה; Gen 1:26 in the apparatus)"),
     (W + alt("עקד", "ויעקד", "עקדה", "העקדה", "עקדו", "עקוד", "נעקד", "לעקוד", "עקידה", "העקידה") + E, None, "the root עקד never (√bandh = כָּפַת; Gen 22:9 in the apparatus)"),
     (W + alt("מאכלת", "המאכלת") + E, None, "מַאֲכֶלֶת never (así = חֶרֶב; Gen 22:6, 10 in the apparatus)"),
     (W + alt("שה", "השה", "שיו") + E, None, "שֶׂה never (Gen 22:7–8)"),
@@ -590,7 +780,7 @@ RESERVED = [
     (W + alt("ברך", "בירך", "ברכה", "ברכת", "מבורך", "יברך", "ברוך", "ברכו", "ברכם", "ברכות") + E, r"asis|asir|svast|vand|bhadr|janu|jnu|jnubhih", "the root ברך only for āśís (and `בֶּרֶךְ` 'knee' for jā́nu) ('blessing, wish') / svastí"),
     (W + alt("ארור", "ארורה", "ארר", "אורר", "מארה") + E, r"sap|abhisap|nirrt", "the root ארר only for √śap"),
     (W + alt("שבת", "השבת", "שבתו", "שביתה", "שבתה", "וישבות", "שבות") + E, None, "the root שבת never"),
-    (W + alt("קדוש", "קדושה", "קדושים", "הקדוש", "קודש", "הקודש", "קדש", "קידש", "מקדש", "המקדש") + E, r"medhy|yajniy|pavitr|puny|suc|yasniy|yazat|spent", "the root קדש only for médhya / yajñíya / Av. spəṇta / yazata"),
+    (W + alt("קדוש", "קדושה", "קדושים", "הקדוש", "קודש", "הקודש", "קדש", "קידש", "מקדש", "המקדש", "הקדשה", "הקדשות", "הקדיש", "מוקדש", "מוקדשת", "מוקדשים", "התקדש", "מתקדש") + E, r"medhy|yajniy|pavitr|puny|suc|yasniy|yazat|spent", "the root קדש only for médhya / yajñíya / Av. spəṇta / yazata"),
     (W + alt("מזבח", "המזבח", "מזבחות", "מזבחו") + E, r"vedi|uttaraved|yup", "מִזְבֵּחַ only for védi (the altar-ground) – yū́pa = עַמּוּד־הַזֶּבַח"),
     (r"(?<![א-ת])ו?(?:נח|נוח|ינוח|לנוח)(?![א-ת])", r"(?!)", "נָח never (the string of Noah): √śī = שָׁכַב, √viś = שָׁקַע"),
     (W + alt("חי", "חיה", "חיים", "החיים", "חית", "חיות") + E, r"jiv|jiva|asu|ayu|ayus|visvayu|bhoj|prana|jav|gaya|gay|gai|gaeth|pasu|svap|mrg|bhu|jan|vaj|ji|vita|stao|pasv|vay|tiryag", "חַי / חַיָּה / חַיִּים only for jīvá / ásu / ā́yus / mr̥gá (animal) / Av. gaiia"),
@@ -766,7 +956,7 @@ def check_line(key, lab, heb, body, out, first_seen=None):
             bad += 1
     for rx, hv, hp, star, what in names():
         if not re.search(rx, srcf) or ("(RV)" in what and UNITS[key][2] != "rv") or (re.search(r"\(RV \d+\)", what) and UNITS[key][0] not in RV_BOOK_PROJECTS) \
-                or ("(AB)" in what and UNITS[key][2] != "titus_ab"):
+                or ("(AB)" in what and not key.startswith("AB")):
             continue
         if not _heb_has(plain, hp):
             if f"[היתר שם: " in body:
@@ -1013,7 +1203,7 @@ def cmd_tr(key, a=None, b=None):
 
 def cmd_fill(path):
     path = os.path.abspath(path)
-    m = re.search(r"annotated-([A-Z0-9.]+)\.rtl\.md$", path)
+    m = re.search(r"annotated-([A-Z0-9.-]+)\.rtl\.md$", path)
     if not m or m.group(1) not in UNITS:
         sys.exit("not an annotated-<KEY>.rtl.md file")
     key = m.group(1)

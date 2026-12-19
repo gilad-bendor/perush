@@ -105,6 +105,18 @@ GRETIL/*
 !GRETIL/README.md
 !GRETIL/sa_kathopaniSad.xml
 !GRETIL/katha_1-6.tsv
+# Round 9 run 3: the Upaniṣad TEIs (CC BY-NC-SA 4.0) and their TSVs are committed; DCS (CC BY 4.0): the TSVs are
+# committed, the raw CoNLL-U chapters (a sparse git clone) are not
+!GRETIL/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml
+!GRETIL/sa_aitareyopaniSad-comm.xml
+!GRETIL/sa_mANDUkyopaniSad-alt.xml
+!GRETIL/sa_mANDUkyopaniSad-comm.xml
+!GRETIL/sa_praznopaniSad-comm.xml
+!GRETIL/sa_taittirIyopaniSad-zaMkarabhASya.xml
+!GRETIL/sa_zvetAzvataropaniSad.xml
+!GRETIL/sa_zvetAzvataropaniSad-alt.xml
+!GRETIL/gretil_*.tsv
+DCS/conllu/
 CAB/*
 !CAB/README.md
 Sanskrit-lexicon--csl-orig/*
