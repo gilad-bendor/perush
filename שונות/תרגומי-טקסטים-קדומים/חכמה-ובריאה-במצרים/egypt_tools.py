@@ -76,14 +76,22 @@ P12 = "12-פפירוס-סאלייה-2"
 P13 = "13-מוסר-אני"
 P14 = "14-נבואת-נפרתי"
 P15 = "15-תלונות-חחפרעסנב"
-PROJECTS = (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15)
+# the great discourses and the Late Ramesside Letters (Round 10 run 3, 2026-12-21)
+P16 = "16-הכפרי-צח-הלשון"
+P17 = "17-שיחת-האיש-עם-הבא-שלו"
+P18 = "18-דברי-איפואר"
+P19 = "19-מכתבי-סוף-ימי-רעמסס"
+PROJECTS = (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19)
 INSTR = {"KG", "PH", "AH", "KH", "NH", "AD", "AN", "NF", "KP"}   # Round 9 run 4: the Instructions (renderings §14)
+DISC = {"PE", "BA", "IP"}   # Round 10 run 3: the discourses (renderings §15)
+LETTERS = {"LR1", "LR2", "LR3"}   # Round 10 run 3: the Late Ramesside Letters (renderings §15)
+WISE = INSTR | DISC | LETTERS   # the Instructions' gates (Proverbs', Qohelet's, the prophets' words) since Round 10 run 3
 UNAS = {f"UN{i}" for i in range(1, 10)}
 NU_KEYS = {f"NU{i}" for i in range(1, 11)}
 BOOK = NU_KEYS | {"BD", "CH"}   # the Book of the Dead keys (formulas scoped to them: renderings §12)
 # the gates scoped to the tales (RESERVED entries with a key set); since Round 6 run 2 also the Book of the Dead and
 # Merikare (the Decalogue / Ps 15 / Ps 24 / Deut 26 words concern them as much as BD 125)
-TALES = {"TB", "WE", "BD", "SI", "SS"} | BOOK | {"MR"} | UNAS | INSTR   # INSTR since Round 9 run 4; the gates scoped to the tales (RESERVED entries with a key set); UNAS since Round 8 run 1
+TALES = {"TB", "WE", "BD", "SI", "SS"} | BOOK | {"MR"} | UNAS | INSTR | DISC | LETTERS   # DISC, LETTERS since Round 10 run 3; INSTR since Round 9 run 4; the gates scoped to the tales (RESERVED entries with a key set); UNAS since Round 8 run 1
 
 # The Book of the Dead of Nu (pBM EA 10477), whole (Round 6 run 2, 2026-11-06): the papyrus's 136 AED chapter texts in
 # the papyrus's order (the Bonn Totenbuch-Projekt's object record TM 134299, "Inhalt"; ../sources/AED-TEI/README.md),
@@ -344,12 +352,93 @@ UNITS.update({
 })
 for _k, _t in UN_PARTS.items():
     UNITS[_k] = (P10, _t, "aed-UN", None, None)
+# Round 10 run 3: the discourses and the letters (renderings §15.1)
+PE_FILES = {"R": "Eloquent-Peasant--pRamesseum-A-R/2NTZNJ65V5FZBCZ3BM55HZEQDQ.xml",
+            "B1": "Eloquent-Peasant--pBerlin-P-3023-B1/PVLMEE7Y45FPXBSMF47T6PNPEE.xml",
+            "B2": "Eloquent-Peasant--pBerlin-P-3025-B2/TTH5MM5DPRBI5MM2U5M5YT3RME.xml"}
+LR_DIR = "LRL--Late-Ramesside-Letters"
+# the letters in Černý's order (LRL page; Wente 1967 page), then the letters published later (the Bankes papyri:
+# Demarée 2006; pBM 10411, 10419, 10440, 10190; pLouvre 3169; pTurin 1896): (no., TLA id, papyrus, Černý page, Wente page)
+LR_ORDER = [
+    (1, "XQIBKZICNBHLNKFCY3OQOZ7IXY", "pLeiden I 369", "1", "19"),
+    (2, "BO3UM7W6A5EF5NLC2GVPSZSODY", "pBN 199.5-9+196.V+198.IV", "5", "21"),
+    (3, "VR47O7E6QBFKXHIGUDTB24XO7A", "pTurin 1972", "7", "24"),
+    (4, "KLYLW4LBA5GANHF4YGZN23ZEW4", "pLeiden I 370", "9", "27"),
+    (5, "HT5NT5XWFRC75P3Z2IJZREZ6PQ", "pGriffith (pAshmolean 1945.93)", "12", "32"),
+    (6, "L4H7G4Z5TFA6TIULI5REUZC36A", "pBN 197.IV", "13", "32"),
+    (7, "H257VVDYLFCS5JG5L62R3YOKM4", "pGeneva D 407", "13", "33"),
+    (8, "CTLKU4K3SBGMRPEE5ZSDGNUM5Y", "pGeneva D 407 (receipt)", "13", "33"),
+    (9, "2T4IOR3NSJF77JOUK37I4EZC6E", "pBM 10326", "17", "37"),
+    (10, "ZPYHBZYCQJBTBJDPAR7LKICGV4", "pBN 196.II", "21", "42"),
+    (11, "SKUAN2UWBNAPFPNOQJZNJFBOIM", "pBN 197.II", "22", "43"),
+    (12, "2GLER46REVGX3AMOGOT64MDKHQ", "pBerlin 10494", "23", "44"),
+    (13, "BLMW24HE3ZER5FWQVE3ZQOSAKQ", "pTurin s.n./1", "24", "45"),
+    (14, "TA2CTRHBXBHB3MX3OTRD576J3Y", "pBM 10417", "27", "46"),
+    (15, "PELPOARYUVBJRJ43M5W6LMRPEA", "pPhillipps", "28", "46"),
+    (16, "6JVF4X6D6NBYJHLVXKYA2GLH7M", "pTurin 1971", "31", "49"),
+    (17, "3VB5M3QJMNDAPKUUM3M236Z53I", "pGeneva D 192", "33", "51"),
+    (18, "6VZND2OIUZAIPE7TKXSU62EW44", "pBN 197.III", "34", "52"),
+    (19, "IKFFT3UH7BHPBLA4M4ZDN5SJ4I", "pBN 197.V", "35", "52"),
+    (20, "4TZGLHDHDBF35AQG4V7B3B2JX4", "pBN 196.I", "35", "52"),
+    (21, "P66LILDF5VH47KXWC4C3DYJ3CY", "pBerlin 10487", "36", "53"),
+    (22, "6RHSW5QAONHUJCVLC7WGNVU4DQ", "pTurin 1975", "37", "54"),
+    (23, "ZLGJNRVFVBCVDJKUELMMIIE7NM", "pBM 10300", "37", "55"),
+    (24, "XA7LQXV4RNCHHIUMNYJTVHBTGI", "pTurin 1974+1945", "39", "56"),
+    (25, "U2YBJVTO2JHPVL22ITWCTKYCTA", "pBN 196.IV", "40", "56"),
+    (26, "7JLG7KMGTFD6PJACQLU5J23HLE", "pGeneva D 187", "41", "57"),
+    (27, "GVI4GIKRDBD5FHUTRPSBSKK7NU", "pTurin 1979", "42", "58"),
+    (28, "QCTCDOMISVH2VDMDGMVENMCPA4", "pBM 10433", "43", "59"),
+    (29, "QBCSH4W6YBCIVGNRZOGAZHDPQU", "pBM 10375", "44", "59"),
+    (30, "IKSWRDYLOBEDPFXIZUNNAGTIPE", "pBM 10284", "48", "65"),
+    (31, "IGJLORBF4RDTZKMHGZXWZYNC2Y", "pBM 10100", "50", "65"),
+    (32, "TDEQNJW245DFLENYG43WTTZY44", "pBN 196.III", "51", "67"),
+    (33, "COLXNF4NWVHUHFQ6FLRLDQ5WAI", "pBN 199.I", "53", "68"),
+    (34, "JQD5XCLYJNGZLIW6BPXF7CKQCI", "pBerlin 10488", "53", "69"),
+    (35, "KXC2KXQ2NZC5TEPWU6Q6QODUYQ", "pBerlin 10489", "54", "69"),
+    (36, "B6ZCNVVD5ZCDPOVS4AHHDJWAYU", "pBM 10412", "55", "70"),
+    (37, "3FSGXM3IOZENPCOPVZFDB7ORZM", "pGeneva D 191", "57", "71"),
+    (38, "QYVVNBW7IZDXJPXHASETYBAQFY", "pTurin s.n./2", "60", "74"),
+    (39, "FSACTRURMVDH7KM25MTTSDLHGM", "pTurin 2021 vs.", "61", "75"),
+    (40, "XG7OFUBDV5H5NIMHLNCOFX3WSM", "pTurin 2069", "61", "75"),
+    (41, "7E2MEWCE2VDIBGOWP5T7RTWWPU", "pCairo 58061", "62", "75"),
+    (42, "EPLWMEFTJJAPXMQPDDHES667OI", "pBN 197.VI", "64", "76"),
+    (43, "S6HCT6AVMRE5ZDXYA7QAC2HCCU", "pBournemouth 17/1931 vs.", "65", "77"),
+    (44, "GSZWU6DPNJEVLGHYP2VSJWVGVE", "pBournemouth 17/1931", "65", "77"),
+    (45, "V4M2I6L475EDBF4HINRWTGFGWE", "pBN 198.I", "65", "78"),
+    (46, "6O6VXXIJQFH7VMEZR7Y4ABGVJY", "pBN 198.II", "67", "81"),
+    (47, "ESP34Y3VTNBLROIJ56JQDI7EEU", "pBN 198.III", "68", "79"),
+    (48, "VFRZRO7Z6JFDXPQ5MIXZY2EECA", "pBN 199.III", "70", "82"),
+    (49, "Z2ELMX2YEJCUBMNYPKERZCNZCM", "pBN 199.IV", "71", "83"),
+    (50, "7RJDO7MA6ZBI5MPBT2CTXL4BSQ", "pTurin 2026", "71", "83"),
+    (51, "5YRQVAKUCVCBJDC3UK43DHNZBI", "pBM EA 75017 (Bankes II)", "", ""),
+    (52, "AF6KNMHK4RF5HBT6VFKBLDXVOU", "pBM EA 75025 (Bankes)", "", ""),
+    (53, "3BK3LBCT2JBQHLR7VX2D4TXHVA", "pBM EA 75020 (Bankes)", "", ""),
+    (54, "A6SC75XYXNDTNA4RFMYDLJN5KA", "pBM EA 75021 (Bankes)", "", ""),
+    (55, "FIX5SHZLFZFBLPTDM5PLPBQWJM", "pBM EA 75019+10302 (Bankes)", "", ""),
+    (56, "T2FLXFJCLNGPNE66MEVDBJERGE", "pBM 10411", "", ""),
+    (57, "R2HMDJLSUFHQJFTOBYSXP3UZPA", "pBM 10419", "", ""),
+    (58, "ICIOXTCPNNCHZESUQWULNN2VQU", "pBM 10440", "", ""),
+    (59, "JI4AG5GZIFCJHO5WEBOUIA7QAI", "pBM 10190", "", ""),
+    (60, "2UL2JJDAKRFXPHWPO2MLLXZUKM", "pLouvre 3169", "", ""),
+    (61, "67NHTAMXEJFOVNVQPPO2FLRJ3Q", "pTurin 1896", "", ""),
+]
+LR_PARTS = {"LR1": (1, 15), "LR2": (16, 37), "LR3": (38, 61)}
+UNITS.update({
+    "PE": (P16, "הכפרי צח־הלשון (פפירוס רמסאום A; פפירוסי ברלין 3023, 3025)", "aed-PE", None, None),
+    "BA": (P17, "שיחת האיש עם הבָּא שלו (פפירוס ברלין 3024)", "aed-BA", "Man-and-his-Ba--pBerlin-P-3024/XZIG534KFVGODK6N7G5RP7SSDE.xml", None),
+    "IP": (P18, "דברי אִיפּוּאֶר (פפירוס ליידן I 344, צד קדמי)", "aed-IP", "Ipuwer--pLeiden-I-344-recto/GJA5VMSJDFAOPG6TP6ZYY3KCRI.xml", None),
+    "LR1": (P19, "מכתבי סוף ימי רעמסס, 1–15", "aed-LR", None, LR_PARTS["LR1"]),
+    "LR2": (P19, "מכתבי סוף ימי רעמסס, 16–37", "aed-LR", None, LR_PARTS["LR2"]),
+    "LR3": (P19, "מכתבי סוף ימי רעמסס, 38–61", "aed-LR", None, LR_PARTS["LR3"]),
+})
 PROJECT_TITLES = {P1: "מוסר אמנמופה", P2: "בריאת העולם במצרים: מריכרע, התאולוגיה של מֹף, טקסטי הפירמידות",
                   P3: "ספר הפרה השמימית", P4: "מעשה בשני האחים", P5: "סיפורי פפירוס וסטקר",
                   P6: "ספר המתים של נוּ", P9: "המוסר למריכרע", P7: "סיפור סינוהה", P8: "סיפור המלח הנטרף",
                   P10: "טקסטי הפירמידה של אוּנָאס", P11: "פפירוס פריס: סוף המוסר לקגמני, מוסר פתח־חתפ",
                   P12: "פפירוס סאלייה 2: מוסר אמנמחת, מוסר חתי, ההמנון לנילוס", P13: "מוסר אני",
-                  P14: "נבואת נפרתי", P15: "תלונות חע־חפר־רע־סנב"}
+                  P14: "נבואת נפרתי", P15: "תלונות חע־חפר־רע־סנב",
+                  P16: "הכפרי צח־הלשון", P17: "שיחת האיש עם הבא שלו", P18: "דברי איפואר",
+                  P19: "מכתבי סוף ימי רעמסס"}
 # the variant witnesses a translator consults (printed by `data KEY --wit`)
 WITNESSES = {
     "AM": ["Amenemope--tLouvre-E-17173/J54RCGRIM5CYLB5T27RUS5G7D4.xml", "Amenemope--oKairo-SR-1840/WWBWAINUHFAXBCPM4JT7CR4EZA.xml",
@@ -469,6 +558,55 @@ def rows(key):
                     continue
                 out.append({"label": pref + lab, "text": " ".join(w["surf"] for w in ln["words"]), "words": ln["words"],
                             "sents": ln["sents"], "orig": ln["label"]})
+    elif kind == "aed-PE":
+        # the Eloquent Peasant (Round 10 run 3; renderings §15.1): R 1,1–8,3 (the opening, until B1 1 begins), then B1
+        # 1–326 (Parkinson's numbering: the TLA's "alt" numbers; its Amherst I rows 1–31 parallel R and are left to
+        # the apparatus), then B2 91–142 (B2 1–90 parallel B1 ≈ 236–326: witnesses)
+        for ln in aed2md.parse(os.path.join(AED, PE_FILES["R"])):
+            lab = ln["label"].strip().lstrip("{").split("/")[0]
+            out.append({"label": "R" + lab.replace(",", "."), "text": " ".join(w["surf"] for w in ln["words"]),
+                        "words": ln["words"], "sents": ln["sents"], "orig": "R " + ln["label"]})
+            if lab == "8,3":
+                break
+        for ln in aed2md.parse(os.path.join(AED, PE_FILES["B1"])):
+            m = re.search(r"/alt (?:B1, )?(\d+)$", ln["label"].strip())
+            if not m:
+                continue
+            out.append({"label": "B1." + m.group(1), "text": " ".join(w["surf"] for w in ln["words"]),
+                        "words": ln["words"], "sents": ln["sents"], "orig": "B1 " + ln["label"]})
+        for ln in aed2md.parse(os.path.join(AED, PE_FILES["B2"])):
+            lab = ln["label"].strip()
+            if re.match(r"^\d+$", lab) and int(lab) >= 91:
+                out.append({"label": "B2." + lab, "text": " ".join(w["surf"] for w in ln["words"]),
+                            "words": ln["words"], "sents": ln["sents"], "orig": "B2 " + ln["label"]})
+    elif kind in ("aed-BA", "aed-IP"):
+        seen = set()
+        for ln in aed2md.parse(os.path.join(AED, f)):
+            lab = ln["label"].strip()
+            if lab == "?" and not re.sub(r"[\[\]…_ ]", "", " ".join(w["surf"] for w in ln["words"])):
+                continue
+            lab = (lab.replace("pAmherst 3, Fragm. I", "AmF").replace("pAmherst 3, ", "Am")
+                   .replace("pBerlin P 3024, (x+)", "x+").replace(" ", "").replace("L.", "L"))
+            while lab in seen:   # a label the TLA repeats (an alternative analysis of a line): b, c …
+                lab += "b"
+            seen.add(lab)
+            out.append({"label": lab, "text": " ".join(w["surf"] for w in ln["words"]), "words": ln["words"],
+                        "sents": ln["sents"], "orig": ln["label"]})
+    elif kind == "aed-LR":
+        for no, tid, pap, cp, wp in LR_ORDER:
+            if not (sel[0] <= no <= sel[1]):
+                continue
+            seen = set()
+            for ln in aed2md.parse(os.path.join(AED, LR_DIR, tid + ".xml")):
+                lab = ln["label"].strip()
+                if lab == "?" and not re.sub(r"[\[\]…_ ]", "", " ".join(w["surf"] for w in ln["words"])):
+                    continue
+                lab = lab.replace("rto.", "").replace("vs.address", "vA").replace("vs.", "v").replace("?", "x").replace(" ", "")
+                while lab in seen:
+                    lab += "b"
+                seen.add(lab)
+                out.append({"label": f"{no}.{lab}", "text": " ".join(w["surf"] for w in ln["words"]), "words": ln["words"],
+                            "sents": ln["sents"], "orig": f"LRL {no} ({pap}) {ln['label']}", "letter": no, "tid": tid})
     elif kind == "aed-AD":
         # Any's lost opening (Round 9 run 4): pDeM 1 (Quack's D) from its first line to the line before pBoulaq 4's
         # first preserved words (D x+7.7 = B 13,x+3: renderings §14.1)
@@ -732,14 +870,19 @@ RESERVED = [
     (W + alt("נתר", "הנתר", "בנתר") + E, r"nṯr,j|nṯr\(,j\)|nṯrj|tla90510", "נֶתֶר only for nṯr.j 'natron' [cognate: loanword, Jer 2:22]; the whole corpus since the 2026-11-15 harmonization (bd = בֹּרִית, ḥzmn = נתרון)"),
     (W + alt("סולם", "הסולם", "סולמות", "בסולם", "סולמו") + E, r"mꜣq,t|mꜣq\.t|mꜣqt|tla67390", "סֻלָּם only for mꜣq.t 'ladder' [equivalent Gen 28:12]", UNAS),
     # --- the Instructions (renderings §14; Round 9 run 4): Proverbs', Qohelet's and the prophets' own words ---
-    (W + alt("זר", "זרה", "זרים", "זרות", "הזר", "הזרה", "הזרים", "מזרה") + E, None, "זָר / זָרָה never (Prov 2:16, 5:3, 7:5 `אִשָּׁה זָרָה`): ḏrḏr = `נָכְרִי` (corpus), rwtj = `חוּץ` (§14.3)", INSTR),
-    (W + alt("אויל", "האויל", "אוילים", "אוולת", "סכל", "הסכל", "סכלות") + E, None, "Proverbs' and Qohelet's other fools never: ḫm = `בּוּר`; wḫꜣ = `כְּסִיל` (the corpus's §5.2 licence, AM) (§14.3)", INSTR),
-    (W + alt("חכם", "החכם", "חכמים", "החכמים", "חכמה", "החכמה", "חכמתו", "חכמתך", "חכמי", "חוכמה", "החוכמה", "חוכמתו", "חוכמתך", "התחכם") + E, r"sꜣꜣ|sjꜣ|\bsꜣ\b|tla126220|tla126160|tla126230|šsꜣ", "חָכָם / חָכְמָה only for sꜣꜣ / šsꜣ 'wise, skilled' [equivalent Prov passim] (rḫ = `יָדַע`, rḫ-ḫ.t = `יוֹדֵעַ־דָּבָר`) (§14.3)", INSTR),
-    (W + alt("הבל", "ההבל", "הבלים", "הבלי", "הבלו") + E, None, "הֶבֶל never (Qoh 1:2) (§14.3)", INSTR),
-    (W + alt("חדש", "חדשה", "חדשים", "חדשות", "החדש", "החדשה", "החדשים", "החדשות", "מחודש", "מחודשים", "התחדש", "חידש") + E, r"mꜣw|mꜣ,w|mꜣ\.w|tla66150|tla66940|tla66830|tla66820|tla95000|\bꜣbd", "חָדָשׁ only for mꜣw 'new' (Qoh 1:9–10 `אֵין כָּל חָדָשׁ`: Khakheperreseneb's 'new words') (§14.3)", INSTR),
-    (W + alt("נבא", "ניבא", "נביא", "הנביא", "נביאים", "נבואה", "הנבואה", "נבואת", "התנבא", "יתנבא", "מתנבא", "נבואתו") + E, None, "the root נבא never (no Egyptian prophet: sr 'foretell' = `הִגִּיד מֵרֹאשׁ`, ẖry-ḥb = `הַכֹּהֵן־הַקּוֹרֵא`) (§14.3)", INSTR),
-    (W + alt("משיח", "המשיח", "משיחו", "ישועה", "הישועה", "מושיע", "המושיע", "הושיע", "יושיע", "ישע", "תשועה") + E, None, "משיח and the root ישע never (Neferti's saviour king: nḥm = `הִצִּיל`, ḏꜣ = `חִלֵּץ`) (§14.3)", INSTR),
-    (W + alt("חזון", "החזון", "חזיון", "חזה", "חוזה", "החוזה", "חזו") + E, r"mꜣꜣ|ptr|gmḥ|dgi̯|nwꜣ", "the root חזה only for a seeing verb (mꜣꜣ, ptr, gmḥ, dgi̯) (§14.3)", INSTR),
+    (W + alt("זר", "זרה", "זרים", "זרות", "הזר", "הזרה", "הזרים", "מזרה") + E, None, "זָר / זָרָה never (Prov 2:16, 5:3, 7:5 `אִשָּׁה זָרָה`): ḏrḏr = `נָכְרִי` (corpus), rwtj = `חוּץ` (§14.3)", WISE),
+    (W + alt("אויל", "האויל", "אוילים", "אוולת", "סכל", "הסכל", "סכלות") + E, None, "Proverbs' and Qohelet's other fools never: ḫm = `בּוּר`; wḫꜣ = `כְּסִיל` (the corpus's §5.2 licence, AM) (§14.3)", WISE),
+    (W + alt("חכם", "החכם", "חכמים", "החכמים", "חכמה", "החכמה", "חכמתו", "חכמתך", "חכמי", "חוכמה", "החוכמה", "חוכמתו", "חוכמתך", "התחכם") + E, r"sꜣꜣ|sjꜣ|\bsꜣ\b|tla126220|tla126160|tla126230|šsꜣ", "חָכָם / חָכְמָה only for sꜣꜣ / šsꜣ 'wise, skilled' [equivalent Prov passim] (rḫ = `יָדַע`, rḫ-ḫ.t = `יוֹדֵעַ־דָּבָר`) (§14.3)", WISE),
+    (W + alt("הבל", "ההבל", "הבלים", "הבלי", "הבלו") + E, None, "הֶבֶל never (Qoh 1:2) (§14.3)", WISE),
+    (W + alt("חדש", "חדשה", "חדשים", "חדשות", "החדש", "החדשה", "החדשים", "החדשות", "מחודש", "מחודשים", "התחדש", "חידש") + E, r"mꜣw|mꜣ,w|mꜣ\.w|tla66150|tla66940|tla66830|tla66820|tla95000|\bꜣbd", "חָדָשׁ only for mꜣw 'new' (Qoh 1:9–10 `אֵין כָּל חָדָשׁ`: Khakheperreseneb's 'new words') (§14.3)", WISE),
+    (W + alt("נבא", "ניבא", "נביא", "הנביא", "נביאים", "נבואה", "הנבואה", "נבואת", "התנבא", "יתנבא", "מתנבא", "נבואתו") + E, None, "the root נבא never (no Egyptian prophet: sr 'foretell' = `הִגִּיד מֵרֹאשׁ`, ẖry-ḥb = `הַכֹּהֵן־הַקּוֹרֵא`) (§14.3)", WISE),
+    (W + alt("משיח", "המשיח", "משיחו", "ישועה", "הישועה", "מושיע", "המושיע", "הושיע", "יושיע", "ישע", "תשועה") + E, None, "משיח and the root ישע never (Neferti's saviour king: nḥm = `הִצִּיל`, ḏꜣ = `חִלֵּץ`) (§14.3)", WISE),
+    (W + alt("חזון", "החזון", "חזיון", "חזה", "חוזה", "החוזה", "חזו") + E, r"mꜣꜣ|ptr|gmḥ|dgi̯|nwꜣ", "the root חזה only for a seeing verb (mꜣꜣ, ptr, gmḥ, dgi̯) (§14.3)", WISE),
+    # --- the discourses and the letters (renderings §15.5; Round 10 run 3): Lamentations', Qohelet's and Exodus's own words ---
+    (W + alt("איכה", "ואיכה") + E, None, "אֵיכָה never (Lam 1:1; the laments' reservation): the Egyptian lament words by their own sense (§15.5)", DISC | LETTERS),
+    (r"(?<![א-ת])" + alt("תחת השמש", "תחת השמים") + E, None, "`תַּחַת הַשֶּׁמֶשׁ` never (Qoh 1:3): the Egyptian phrase by its own words (§15.5)", DISC | LETTERS),
+    (W + alt("מכה", "מכות", "המכה", "המכות", "מכת", "מכותיו", "נגף", "הנגף") + E, None, "מַכָּה / נֶגֶף never (the plagues of Ex 7–12, Ipuwer's famous false parallel: §15.5); the Egyptian disaster words by their own sense", DISC | LETTERS),
+    (W + alt("צפרדע", "צפרדעים", "ערוב", "הערוב", "שחין", "השחין") + E, None, "the plague names never in a discourse line (Ex 8–10): §15.5", DISC),
     (W + alt("שרף", "שרפים", "השרף", "השרפים", "שרפי") + E, None, "שָׂרָף never (Num 21:6–8, Isa 6:2, 14:29, 30:6): the serpent words by their own sense", UNAS),
     (W + alt("מלאך", "מלאכים", "המלאך", "המלאכים", "מלאכי", "מלאכיו") + E, None, "מַלְאָךְ never (Gen 28:12; the netherworld corpus's reservation): wpw.tj = שָׁלִיחַ", UNAS),
     (W + alt("נחש", "נחשים", "הנחש", "הנחשים", "נחשי", "נחשה") + E, r"ḥfꜣ|ḥfꜣw|ḥfꜣ,w|ḥfy|ḥfj|ꜥꜣpp|ḏdf|nḥꜣ|nꜣw|ꜥpp|sꜣ-tꜣ|zꜣ-tꜣ|ḏd\b|ḏd,t|ꜥrꜥr", "נָחָשׁ only for a serpent word (ḥfꜣw …) [equivalent Gen 3:1, Ex 7:9–12]", TALES),
@@ -754,7 +897,7 @@ TRAPS = [
     (RW + r"(?:היו)" + RE_, r"tla97860|\bhjw\b", "the serpent Hiu must be vocalized הִיוּ ('were')"),
     (RW + r"(?:אונס)" + RE_, r"wnjs", "Unas is אונאס (plene, with א): `אונס` reads 'rape' (renderings §13.2)"),
     (RW + r"(?:אני)" + RE_, r"J~ni|Jnj\b|Jnjj|J~nj", "the scribe Any must be vocalized אָנִי ('I'); in a line that names him, vocalize the pronoun אֲנִי (§14.2)", INSTR),
-    (RW + r"(?:רע|הרע|רעי|רעך|רעו|רעהו|רעים|רעיו|לרע)" + RE_, r"ḫnms|ḫnmš|ḫnms,w|ḫnms\.w|tla118260|tla41190|tla853897", "the friend ḫnms must be vocalized רֵעַ / רֵעִים ('evil', Re) (§14.3)", INSTR),
+    (RW + r"(?:רע|הרע|רעי|רעך|רעו|רעהו|רעים|רעיו|לרע)" + RE_, r"ḫnms|ḫnmš|ḫnms,w|ḫnms\.w|tla118260|tla41190|tla853897", "the friend ḫnms must be vocalized רֵעַ / רֵעִים ('evil', Re) (§14.3)", WISE),
     (RW + r"(?:רע|הרע)" + RE_, r"\brꜥ\b|rꜥw|\bRꜥ", "Re is רַא (renderings §3): an unvocalized רע where the source has Rꜥ is a trap ('evil')"),
     (RW + r"(?:פתח)" + RE_, r"ptḥ|pth", "Ptah must be vocalized פְּתָח ('open')"),
     (RW + r"(?:גב)" + RE_, r"gb\b|gbb", "Geb must be vocalized גֶּבּ ('back')"),
