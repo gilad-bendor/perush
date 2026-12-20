@@ -241,6 +241,7 @@ SEAL/CH-Prologue-Epilogue--node-7520/base.tsv	adhoc	work		regenerate: python3 -I
 SEAL/Naram-Sin-and-the-Lord-of-Apishal--node-7255/base.tsv	adhoc	work		regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Naram-Sin-and-the-Lord-of-Apishal--node-7255/node-7255.md sources/SEAL/Naram-Sin-and-the-Lord-of-Apishal--node-7255 (Round 8 run 4)
 SEAL/Sargon-the-Lion--node-7525/base.tsv	adhoc	work		regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Sargon-the-Lion--node-7525/node-7525.md sources/SEAL/Sargon-the-Lion--node-7525 (Round 8 run 4)
 VedaWeb/rv_book_03.tei	url	work	https://raw.githubusercontent.com/VedaWebProject/vedaweb-data/main/rigveda/TEI/rv_book_03.tei	VedaWeb TEI (Round 9 run 1); the TSVs are made by הוודה-והאווסטה/vedic_tools.py convert RV3
+VedaWeb/rv_book_04.tei	url	work	https://raw.githubusercontent.com/VedaWebProject/vedaweb-data/main/rigveda/TEI/rv_book_04.tei	VedaWeb TEI (Round 10 run 1); the TSVs are made by הוודה-והאווסטה/vedic_tools.py convert RV4
 Jamison--Rigveda-commentary/III-9-25-26.pdf	url	work	https://rigvedacommentary.alc.ucla.edu/wp-content/uploads/2026/09/III-9-25-26.pdf	Jamison commentary (©, local; Round 9 run 1; since 2026-12 the site answers scripts with a CrowdSec challenge – no manifest item)
 Jamison--Rigveda-commentary/III-9-25-26.txt	pdftotext	work	III-9-25-26.pdf	
 DEAPS/raw/12283.html	url	work	https://deaps.osu.edu/text_objects/12283	DEAPS record (no licence: consult only; Round 9 run 6)
