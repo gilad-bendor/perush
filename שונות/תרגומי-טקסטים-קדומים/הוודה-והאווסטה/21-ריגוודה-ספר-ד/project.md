@@ -24,7 +24,9 @@ text; `python3 -I -B ../vedic_tools.py units`). Round 10 run 1 (2026-12-19 →),
   58 hymns, 589 stanzas (= the plan).
 - Dictionaries: Grassmann (`gra`), Monier-Williams (`mw`). Rank 3 (after drafting): `tr` (Griffith, Grassmann, Geldner,
   Elizarenkova, Renou). **Jamison's commentary is not reachable by script** (rigvedacommentary.alc.ucla.edu answers
-  with a bot challenge since December 2026) and was not consulted: never quote a rank-3 wording from memory.
+  with a bot challenge since December 2026): parts 1–5a were drafted and reviewed without it; **from 2026-12-20 (range B)
+  the Book IV PDF is on disk** (from the user's Google Drive, git-ignored: `../../sources/Jamison--Rigveda-commentary/IV-9-25-26.txt`),
+  used from part 5c on and in the consistency pass. Never quote a rank-3 wording from memory.
 - `vedic_tools.py freq RV4.<a>-<b>`; `lexmap '<folded lemma regex>'`; `grep '<Hebrew>' --all`. Lemmas written with `~`
   by Zurich (*dyú* ~ *div*, *rayí* ~ *rāy*, *gó* ~ *gáv*, *sá* ~ *tá*, *áhar* ~ *áhan*) show "—" in `freq`: their
   Hebrew is fixed (`שמים`, `עושר`, `פרה` / `שור`, `יום`).
@@ -845,7 +847,7 @@ the part's 9 files – 0. Jamison not consulted. Finished 10:57 UTC; no stanza l
 - Decisions: names וָאגַ'ה, וִיבְּהְוַן (as Book 3), רִבְּהוּ; *camasá* `כוס` (§5.9); *r̥bhukṣā́* `שליט־הרבהו` (as before); *apás* adj. `העושים`; *svadhā́* `כוח עצמי`; *takṣ* `חישל`; *póṣa*/*puṣṭí* both `שגשוג` (one root); *mitrá* 10d = "friend/pact" (name gate exempted in the note).
 - 11b *ná r̥té śrāntásya*: read *r̥té* as "without" (Griffith, Geldner, Grassmann), not Zurich's *r̥tá* "rite" (Elizarenkova, Renou); both readings in the note.
 - Open: 4c *bhā́sas* (`זוהר`; others "fodder", "dung"); 7a–b the 12 days with Agohya (`הבלתי־נסתר`); 5d *panayat*; 6d *ven* `ערג`.
-- **Proposals:** new words – *vā́tajūta* `מונע ברוח`, *nareṣṭhā́* `שגבר עומד עליו`, *viśvajū́* `מניע־הכל`, *sukṣétra* `שדה טוב`, *ágohya* `בלתי־נסתר`, *mádhupsaras* `בעל טעם הדבש`, *páriviṣṭi* `שירות`, *veṣáṇa* `עבודה`; for 4.34–37 keep the three names and `כוס` as here.
+- **Proposals:** new words – *vā́tajūta* `מונע ברוח`, *nareṣṭhā́* `שגבר עומד עליו`, *viśvajū́* `ממריץ־הכל` (reviewer 5bc; was `מניע־הכל`), *sukṣétra* `שדה טוב`, *ágohya* `בלתי־נסתר`, *mádhupsaras* `בעל טעם הדבש`, *páriviṣṭi* `שירות`, *veṣáṇa* `עבודה`; for 4.34–37 keep the three names and `כוס` as here.
 
 ## RV4.34–4.36 (part 5c; translator 5c, Round 10 run 1)
 
@@ -942,9 +944,6 @@ was then fixed by hand.
   `בת־ארבעה־ענפים`, *caturdhā́* `לארבעה חלקים`.
 - For the 4.33 review (not my file): 4.33.11a *idā́* is `כאן` there but `כעת` in 4.10.5c–d, 4.34.1c, 4b – *idā́* is "now";
   `כאן` is *ihá*'s.
-- **For the coordinator:** translator 5b's section of `project.md` (the RV4.33 notes) sits **inside the HTML comment** at
-  lines 58–65 (`<!-- The translators insert their sections here, above "## RV4.33 …## Parallels index". -->`) – it does not
-  render; it should be moved out as its own section. I did not touch it.
 
 ### Lessons for the guidelines
 - A skeleton generator (`data` → פירוק with Zurich grammar in Hebrew and the drafted files' commonest gloss / Hebrew)
@@ -953,6 +952,41 @@ was then fixed by hand.
 - Zurich's morphology is sometimes wrong where the form is plain (*atītr̥ṣāma* 1pl, *tákṣatha* present): say so at the
   line rather than following the tag.
 - Lemma fields must be Zurich's exactly (no preverb added), or `lexmap` splits the lemma.
+
+### Review (reviewer 5bc)
+Covers parts 5b and 5c: all 160 pādas of 4.33–4.36 read against `data` (Zurich) and Jamison's notes
+(`../../sources/Jamison--Rigveda-commentary/IV-9-25-26.txt`, quoted only from that file); `lexmap` over every lemma of the
+part, checked both ways against Books 7, 2, 3. **15 lines fixed** (with their פירוק, notes and intros):
+
+| label | before | after | why |
+|---|---|---|---|
+| 4.33.2a; 3a; 4.34.9a; 4.35.5a; 4.36.3c | `(ל/את) שני האבות` | `(ל/את) שני ההורים` | dual *pitárā* is `שני ההורים` in Books 7, 2, 3 (7.53.2a, 3.7.6a …) |
+| 4.33.2d | `נשאו` | `הובילו` | √*vah* `הוביל` (×60 in Books 7, 2, 3) |
+| 4.33.4a | `שמרו על` | `גוננו על` | √*rakṣ* `גונן` (Books 7, 2, 3; 4.3, 4.4) |
+| 4.33.7a–b | `כאשר בהכנסת־האורחים של הבלתי־נסתר` / `(שהו ו)עלזו …` | `כאשר, של הבלתי־נסתר,` / `בהכנסת־האורחים עלזו …` | *ātithyé* is in 7b: each word back in its own pāda; the added `(שהו ו)` dropped |
+| 4.33.7c | `הובילו את הנהרות` | `הנהיגו את הנהרות` | √*nī* `הנהיג` (Books 7, 2, 3) |
+| 4.33.8b | `מניעת־הכל` | `ממריצת־הכל` | *viśvajū́* is √*jū* `המריץ`; `הניע` is √*īr*'s (4.34.2d) |
+| 4.33.10d | `לחבר` | `רֵעוּת` | *mitrá* "alliance" `רֵעוּת` (2.11.14a, 7.18.10b, 10.34.14a); Geldner, Renou, Jamison: a pact |
+| 4.33.11a | `כאן, … נתנו` | `כעת – … – שמו` | *idā́* `כעת` (4.10.5c–d, 4.34.1c, 4b; Books 7/2/3 have no *idā́*); √*dhā* `שם` (as 10d, 11d) |
+| 4.34.4a; 4.35.2b | `היתה` | `הייתה` | plene spelling, as the rest of the corpus |
+
+Also: Jamison added where he decides or differs (4.33.2d, 3b, 4c "dung", 6d, 10a, 11a, 11b); the 4.33 header no longer
+says Jamison was unavailable; the name plays (*r̥bhú* "skilful" with *vā́ja*, *víbhvan*) explained at 4.33.3c and 4.34.1a;
+the 4.33 intro trimmed to the lines (not "the hymn's last line", not "Tvaṣṭar's cup / the old craftsman", not "a
+contest"). The stale note on the hidden 4.33 section (5c's Proposals) deleted.
+Checked and kept: the Ṛbhu vocabulary is one across 4.33–36, 3.60, 7.48 (names, *r̥bhukṣā́*, *camasá*, √*takṣ*,
+*saudhanvaná*, *apás* `העושים`, √*piś* `עיצב`, *amr̥tatvá*); 4.36.4b = 3.60.2b; the 4.34.7–8 litany; 4.33's new compounds
+*vā́tajūta* (`מונע` as *bráhmajūta*), *nareṣṭhā́*, *sukṣétra*, *mádhupsaras*, *páriviṣṭi* `שירות`, *veṣáṇa* `עבודה` (no
+collision: `grep --all`); morphology corrections of 5c (4.34.11a, 4.36.3d) agree with Jamison.
+
+Rulings left for the coordinator:
+- 4.33.10d *kṣemayántaḥ* `מבקשים שלום` vs 3.7.2c `השוכן לבטח` (same denominative; the note calls it a sense split).
+- 4.33.4c *bhā́sas* `זוהר` kept; Jamison (with Sieg, Renou) argues a homonym "dung" – a change of the line is yours.
+- 4.36.7c *vipaścít* `מבין־השראה` vs Book 3 `חכם` (as §11.51 already says).
+- 4.33.10b *suyújā yé áśvā*: the line follows Zurich (*suyújā* nom.); Geldner reads an apposition to *hárī*.
+
+Checks: `build RV4.33-36`; `verify RV4.1-36 --strict` – 0 problems, 0 repeated-line differences;
+`check_bible_quotes.py` on the part's 12 files – 0 problems.
 
 ## Parallels index
 (generated at the end of the run)
