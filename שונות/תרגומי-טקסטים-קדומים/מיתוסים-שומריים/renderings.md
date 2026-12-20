@@ -49,7 +49,7 @@
 | *me* | `הַ־מֶה` ★ | every corpus; IE's lists: §3 |
 | *sukkal* | `וְזִיר` | every corpus |
 | *ma₂*; *ma₂ an-na* | `סְפִינָה`; `סְפִינַת הַשָּׁמַיִם` *(pre-set)* | |
-| *kaš*; *kurun₂*; *geštin* | `שֵׁכָר`; `*שֵׁכָר־מְשֻׁבָּח*` (the translator); `יַיִן` | canon §5.3 (*kaš*) |
+| *kaš*; *kurun₂*; *geštin* | `שֵׁכָר`; `סוֹבֶא` (canon, §5.3); `יַיִן` | canon §5.3 (*kaš*) |
 | *ki-sikil*; *munus*; *dam* | `עַלְמָה`; `אִשָּׁה`; `בַּת־זוּג` / `אִשָּׁה` by sense (canon: *dam* `בן־זוג`) | |
 | *ĝiš₃*; *gal₄-la* | `אֵיבָר` (plene `איבר`); `עֶרְוָה` | the proverbs |
 | *su-ub* | `נָשַׁק` | the proverbs |
@@ -108,3 +108,12 @@ decisions 8–14: *niĝ₂-de₂-a* (the bride-gifts proper) = `מַתְּנוֹ
 under *niĝ₂-mi₂-us₂-sa*, which these texts do not use for the gifts); *ušbar* `חותן` / `חותנת` (the `חתן` gate licensed
 by it); *luḫ* / *tu₅* both `רחץ` and *ab₂-za-za* / *alim* both `תאו` – kept as splits for the reviewer to settle by
 sense; *ensi₂* `מושל` (canon). The gates now accept the city Ereš (`ארש`) and the split *si … sa₂* (`ישר`).
+
+### 5.3 Part 3 – T2, LUG 1–376 (merged 2026-12-21)
+The proposals and the tables of `1-מעשי-נינורתה/project.md` ("Stones and trophies"; "Part 3") are binding: the
+refrains, the eleven trophies (Gudea's Hebrew; Angim follows), the weapons. Coordinator's decisions: *kurun(₂)* =
+`סובא` (the canon's word; row §2 corrected); *esi* = `אֶבֶן־הָהָבְנִים` as in Gudea (one Hebrew per Sumerian word in the
+folder; the identification as diorite goes in the apparatus at its first occurrence – a harmonization question for the
+lead, not a split here); the refrain *ḫe₂-na-nam* in the decrees = `– כך יהי לו!` (a decree, against ETCSL's "truly it
+was so"); *bur₁₂* `עקר`, *ze₂-er* `תלש` (the Lament for Sumer and Urim; Lugalbanda's *bur₁₂* `תלש` is a split for the
+lead). The `מהר` gate now reserves only the plene `מוהר` (unvocalized `מהר` is "quickly" / `מיהר`).
