@@ -1116,5 +1116,139 @@ hand-written list of gloss | Hebrew per word, checked word for word against the 
 - **A refrain's copies must be identical, so a first-occurrence device (a name in parentheses) belongs outside the
   refrain**: put it in the note or at the god's first occurrence in another line.
 
+## RV4.49–4.58 (part 7: Indra and Bṛhaspati, the purohita king, the Dawns, Savitṛ the Impeller, the All-Gods, Heaven and Earth, the lord of the field and the furrow, the ghee and its riddle; translator 7, Round 10 run 1)
+
+### Scope
+RV 4.49–4.58, **316 pādas** in 10 hymns: 4.49 (Indra–Bṛhaspati, 18), 4.50 (Bṛhaspati, 44), 4.51 (the Dawns, 44), 4.52
+(Dawn, 21), 4.53–4.54 (Savitṛ, 28 + 24), 4.55 (All-Gods, 37), 4.56 (Heaven and Earth, 25), 4.57 (the agricultural gods,
+31), 4.58 (the ghee, 44). Ten annotated files, ten intros, built (`build RV4.49-58`). The book is now drafted to its end.
+
+### Sources consulted
+`data` (Zurich), `freq RV4.49-58`, `lexmap` (a full dump, checked by script both ways against Books 7, 2, 3, 4 – translator
+6's scratch scripts reused), `gra` (*phaligá*, *śunāsīra*, *lā́ṅgala*, *sī́tā*), `mw` (*phaliga*, *kīnā́śa*, *varatrā́*),
+`grep --all` for every new Hebrew word; Book 2's Brahmaṇaspati hymn 2.24 (*valá* `וָלָה`, *avatá* `באר`, *úd* √*aj*
+`גירש החוצה`, √*dham* `נפח`) and Book 7's Dawn and Savitṛ hymns (7.38, 7.45, 7.75–7.81; *prasavá* `האצה`). `tr` after
+each reading; **Jamison's commentary** (`../../sources/Jamison--Rigveda-commentary/IV-9-25-26.txt`, lines 6414–7010) read
+after my own reading of each hymn and quoted only from that file. Bible: Gen 1:1, Gen 2:5, Ezek 1:6 printed with
+`check_bible_quotes.py --show`.
+
+### Decisions
+- **Bṛhaspati (4.49–4.50):** the dual dvandva *índrābŕ̥haspátī* `אִינְדְּרָה ובְּרִהַסְפַּתִי` (as *índrāváruṇā* `אינדרה
+  וורונה`); the headless "Vāyav Indraś ca" *índraś ca* (4.49.3b, 4.50.10a) kept bare `ואִינְדְּרָה` with Jamison's note.
+  The Vala vocabulary of 2.24: *valá* `וָלָה`, *úd* √*aj* `גירש החוצה`, √*dham* `נפח`, *avatá* `באר`; *ūrvá* `מכלאה`;
+  √*taṃs* middle with *abhí* `הסתערו (אל)` (a sense split from 4.23.5d `טלטלו`, said at the line); *phaligá* `המיכל (?)`
+  (Grassmann "Behälter"). 4.50.7–9 the king and his **brahmán** (m.) `כוהן־הנוסח` (the corpus's word); *prátijanya* /
+  *sájanya* `המתנגדים` / `בני־עמו` (AB 8.26); *puró dadhire* `בראש שמו` with Jamison's purohita note. Copies: 3d = 7.101.4d,
+  6b = 2.35.12b, 6d = 10.121.10d, 11c = 7.64.5c, 11d = 7.97.9d; 11b follows F14d in the dual (`יחד – יהי רצונכם הטוב הזה
+  עמנו`).
+- **Dawn (4.51–4.52):** *uṣás* `שחר` / pl. `השחרים` with feminine agreement (Book 7); *divó duhitár* `בת / בנות השמים`;
+  √*vas* `הפציע`; *vi-bhā* `הזורחות לרווחה`; ví √*vr̥* `פתח` (4.51.2d, 4.52.6b, 4.54.2c); *raśmí* "rays" kept `מיתרים`
+  (Book 7, 7.77.3c); √*jar* "awake" `ניעורות` (4.51.8d; Zurich's √*gr̥̄* rejected, as 7.68.9a); *citayanta* `מאירות`
+  (Jamison: "make perceived"); *yā́ma* `מסע` with a name licence (Yama); Navagva, Daśagva, Aṅgira transliterated.
+- **Savitṛ (4.53–4.54):** √*sū* "impel" `האיץ` through both hymns (Book 7's `הָאֵץ`, *prasavá* `האצה`, *prasavītár*
+  `מאיץ`); *sávīman* `האצה`; *drāpí* `מעיל` (`גלימה` is *átka*'s); *prajā́pati* as Savitṛ's epithet keeps the §3.1 name
+  `פְּרַגָ'אפַּתִי` (the verifier requires it; the note says it is an epithet here); práti √*muc* middle `לובש` (a sense split
+  from `שחרר`, said at the line). 4.54.3 – the key case: *ácitti* `חוסר־הבחנה`, *ánāgas* `חסר־אשמה`, *suvatāt* `האץ` with
+  Jamison's reading ("impel us to be without offense"); `(משהו)` for the missing object (Jamison: supply *ā́gaḥ*); **no
+  word of the roots of §7.4 in lines, notes or intros** (an intro's "מודים" was removed at pass (c)). *jīvitá* `ימי־חיים`
+  (`חיים` is *ā́yus*'s); *śréṣṭha* `המעולה ביותר` (`הטוב ביותר` is Book 7's *vásiṣṭha*).
+- **All-Gods (4.55):** 1b copies 7.62.4a (`שמים ואדמה, אַדִיטִי – חַלְּצוּ נא אותנו`); *trātár* `מחלץ`, *varūtár* `סוכך`;
+  *vidhātár* … ví √*dhā* `הקובעים … קבעו` (as 4.51.6b); *mitríya* `של הרֵעוּת` (the *mitró mitríyāt* play in the note);
+  *áhi budhnyà* `הנחש של המעמקים` (the gate licenses *áhi*); *iṣṭá* `המבוקשים` (as *iṣṭí* `המבוקש` 4.4.7d; Jamison's √*yaj*
+  in the note); *gharmásvaras* `בעלות־קול־החלב־החם`; *vasavyà* `הטובה` with a gate licence (as 2.13.13b).
+- **Heaven and Earth (4.56):** 4d is F16d character for character; 3c copies 4.42.3b; √*rū* `נהם` (4.56.1d, 4.58.3c
+  intensive `נוהם ונוהם`; √*krand* keeps `שאג`); *ūhyā́the* `הובלתם` with Geldner (√*vah*), Zurich's √*uh* in the פירוק.
+- **The lord of the field (4.57):** §5.9 as pre-set – *kṣétrasya páti* `אדון השדה`, *sī́tā* `תֶּלֶם` (Grassmann: "Furche";
+  a goddess, vocalized), *lā́ṅgala* `מחרשה`, *śunám* `למזל` (12×; Jamison: adverbial acc.), 8d the noun `מזל`,
+  *bhū́mi* `אדמה` (gated, licensed). New: *śúnāsīrau* `שׁוּנָאסִירָה` (transliterated as one dual name; Grassmann: *sīra*
+  the plough personified, *śuna* the prosperity-maker); *phā́la* `להבי־המחרשה`; *kīnā́śa* `האיכרים`; *vāhá*
+  `בהמות־המשיכה` (KU's *vāhá* `הרכבים` is the vehicle); *varatrā́* `רצועות־העור` (`רצועות` is *yóktra*'s); *áṣṭrā*
+  `מלמד` (Vd 2); √*kr̥ṣ* `חרש`; *hitá* (1b) `מוצב` with Jamison's supplied *mitréṇa* `(בעל־ברית)`.
+- **The ghee (4.58):** *ghr̥tá* `חמאה מזוקקת`; *ghr̥tásya dhā́rāḥ* `זרמי החמאה המזוקקת` in 5–10; the riddle 3ab keeps every
+  number and body word (`ארבע קרניים, שלוש רגליים לו, / שני ראשים, שבע ידיים לו`), √*vam* `הקיא` (2d) kept blunt
+  (Jamison); Yāska's ritual reading and Patañjali's grammatical one only in the note, as later tradition. *vená* `העורג`
+  (√*ven* `ערג`); *vetasá* `גומא` (`קנה` is *naḍá*'s); *śūghaná* italic `*המכים־המהירים*` (Jamison's placeholder);
+  *vā́tapramī* `מפרי־הרוח` (√*mī* `הפר`); *sámana* `כנסים` (7.2.5d); *samithá* `חבירה` (Jamison "joining"; `עימות` /
+  `מפגש` are taken – a sense split, said at the line).
+- Mood (§11.45): 3rd-person imperatives without `נא` (`יהיו`, `ישימו`, `יגדיל`, `תושיט`); optatives and the 1st person
+  with `נא` (`יהיה נא`, `נהיה נא`, `ישבח נא`, `ירחיב נא`, `נשיג נא`); the future imperatives *rákṣatāt* (4.50.2d) and
+  *suvatāt* (4.54.3d) noted.
+
+### Open decisions for the user
+- 4.54.3a `(משהו)` – Jamison supplies *ā́gaḥ* ("If we have committed an offense"); `(אשמה)` would say it outright.
+- 4.55.6 – Jamison: "close to impenetrable"; the line follows Zurich and Geldner (watery gods, `המבוקשים`); his reading
+  (watery oblations, √*yaj*) is in the note.
+- 4.57.5 *śúnāsīrau* transliterated as one name `שׁוּנָאסִירָה`; a translated pair ("המזל והמחרשה") is the alternative.
+- 4.53.2a *prajā́pati* as Savitṛ's epithet carries the name `פְּרַגָ'אפַּתִי` because the §3.1 row requires it; a licence
+  and the translation `אדון הצאצאים` would be truer to the line.
+
+### Progress log
+- Drafted and saved one hymn at a time (4.49 → 4.58): reading, spec, generate, `fill`, `verify`, then `tr` and Jamison,
+  fix, intro. The פירוק bullets were generated by translator 6's scratch script from `data` and a hand-written gloss |
+  Hebrew list per pāda (count and order checked by script).
+- Pass (a) fidelity: 4.50.2b (*naḥ* dative "for us", not "on us"; `הסתערו אל` with Geldner); 4.51 words in their own
+  pādas; 4.57.3d an added `ו` dropped; *suvási* (4.54.2b) parsed 2nd sg. against Zurich's PL; 4.57.5c *siñcatam* as an
+  imperative.
+- Pass (b) consistency: the two-way lexmap script found 14 collisions, all replaced: `גלימה` (*átka*), `תופס` / `יתפוס`
+  (√*grabh*; √*i* 2 now `משתלט` / sám `יקבץ`), `הטוב ביותר` (*vásiṣṭha*), `חיים` (*ā́yus*), `בתווך` (*antár*), `בתוך יום`
+  → `מיד` (*sadyás*, Jamison's ring 5b/7d), `מהרהרים` → `הוגים` (7.90.4b), `האֵלִים` → `האלוהי` (*daívya*), `הנחשקים`
+  (*kāmya*), `הרצועות` (*yóktra*), `לראייה` → `לסקירה` (√*cakṣ*, 4.16.4c), `זורמים` (√*sr̥*), `במורד` (*nimná*), `החגיגות`
+  → `הכנסים`, `במפגש` (*saṃgá*); gate and name licences: *yā́ma* (Yama), *bhāgá* (Bhaga), *vasavyà* (`טוב`).
+- Pass (c) Hebrew: the generated translation read through; `אֶל` vocalized where *deva* is near; the 4.54 intro's "מודים"
+  (a confession idiom) replaced by the line's own words.
+- `verify RV4.49-58 --strict`: **0 problems, 0 repeated-line differences**; `check_bible_quotes.py` on the part's 30
+  files: **0 problems**.
+
+### The text on its own terms
+- Bṛhaspati is the word made a god: he props the earth's ends apart "with roaring" (4.50.1), blows away the darkness and
+  breaks Vala "with roaring" (4.50.4–5) – the Aṅgirases' cave-myth told of the formulation; in 4.50.7–9 the god becomes
+  the king's *brahmán*, who "goes first" before the king, and the gods help the king who helps him: the purohita
+  institution read back into the myth (Jamison).
+- 4.51 is an omphalos hymn: "which of them is the ancient one?" (6a) stands in the middle, and the dawns "are not told
+  apart – of like form, unaging" (6d): the sameness of every morning is the wonder (Jamison).
+- Night is the dawns' sister (4.52.1b); dawn opens "the doors of the pen of darkness" (4.51.2c) – the Vala cave again,
+  as light: the cows are the dawn's rays.
+- Savitṛ, "the Impeller", sets the world moving at dawn and lays it to rest at night (4.53.3d); he gives the gods
+  immortality and men "lifetimes one after another" (4.54.2). The one plea in the middle (4.54.3) is to be "impelled" to
+  be without fault for what was done "through thoughtlessness … through weak skills, through excess (of strength),
+  through human nature" – error as weakness and ignorance, the cure his cosmic power to set things back in balance.
+- 4.55 asks "who is your rescuer?" and answers with a catalogue of protectors, ring-wise (Jamison).
+- Heaven and Earth stand "in the beamless place" (4.56.3d): a craftsman "begot" them and set them going together.
+- 4.57 is a ploughing charm: "luck" on every part of the work – oxen, men, plough, straps, goad, ploughshares, ploughmen
+  – and the furrow herself addressed as a goddess who should yield milk "the next year and the next".
+- 4.58: the ghee is a wave of honey from the sea, the "secret name" and "tongue of the gods"; the riddle-bull of four
+  horns, three feet, two heads and seven hands asks the hearer to solve it; the streams flee "like wild animals from the
+  hunter" and come to the fire "smiling, like girls to the festivals".
+
+### Key parallels
+- 4.56.3b – "who begot these Heaven and Earth": `בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ` (בראשית א:א) [shared] – a
+  shared motif of cultures that never met; here √*jan* "begot", an unnamed craftsman, and no `ברא`.
+- 4.57.8a – the ploughing of the *bhū́mi*: `וְאָדָם אַיִן לַעֲבֹד אֶת הָאֲדָמָה` (בראשית ב:ה) [shared] – earth, rain and the one who
+  works it; here the gods plough with the men.
+- 4.58.3 – the bull of numbers: `וְאַרְבָּעָה פָנִים לְאֶחָת וְאַרְבַּע כְּנָפַיִם לְאַחַת לָהֶם` (יחזקאל א:ו) [divergence] – a creature of
+  counted members that is a sign, not an animal; in Ezekiel a vision of glory, here a riddle to be solved.
+
+### Proposals for the shared renderings
+- **§3.1 names ("(RV 4)" or files only):** Śunāsīra `שׁוּנָאסִירָה` (dual, 4.57.5a, 8d); Sītā as the furrow-goddess `תֶּלֶם`
+  (a common noun used as a name – files only); Navagva `נַוַגְוָה`, Daśagva `דַּשַׁגְוָה` (4.51.4c; 10.14.6a has
+  `הַנַּוַגְוָה`); Aṅgira (sg.) under the Aṅgiras row `אַנְגִּירַס`; a licence for Prajāpati as an epithet (4.53.2a).
+- **§5.9:** confirm *sī́tā* `תֶּלֶם`, *lā́ṅgala* `מחרשה`, *śunám* `למזל` (and the noun `מזל` in 4.57.8d), *ghr̥tá*
+  `חמאה מזוקקת`, *kṣétrasya páti* `אדון השדה` – all used as pre-set.
+- **New recurring words:** √*sū* "impel" `האיץ` (confirm across Books 7, 4: *savá*, *sávīman* `האצה`, *prasavītár*
+  `מאיץ`); √*rū* `נהם` (7.101.1d `שואג ושואג` collides with √*krand* `שאג` – for the consistency pass); *brahmán* (m.)
+  `כוהן־הנוסח`; *phā́la* `להבי־המחרשה`; *kīnā́śa* `איכר`; *vāhá* (draught animal) `בהמת־משיכה`; *áṣṭrā* `מלמד`;
+  *drāpí* `מעיל`; *jīvitá* `ימי־חיים`; *śréṣṭha* `המעולה ביותר`; *vetasá* `גומא`; √*vam* `הקיא`; *sámana* `כנס`.
+- **For the consistency pass:** *ūrvá* and *vrajá* both `מכלאה` (Books 7, 3, 4); *yajatá* / *yájatra* / *yajñíya* all
+  `ראוי לזבח`; *aktú* / *kṣapā́* / *kṣáp* all `לילה`; √*naś* and √*aś* both `השיג` (and √*āp*); *yā́ma* `מסע` (4.51.4b)
+  against 7.69's *yā́ma* `נסיעה`; *samāná* `הזהות` (4.51.9a) against 4.5.7a `אותו האחד`.
+
+### Lessons for the guidelines
+- **Reuse the previous translator's scratch generator**: a spec of "gloss | Hebrew" per pāda made ten hymns (316 pādas)
+  safe to save one at a time, and every count or order error stopped the file before it was written.
+- **Run the two-way lexmap check before the hand-off, not after**: 14 collisions in this part were found only by the
+  reverse direction (my Hebrew → other lemmas), several of them words that "sound right" (`גלימה`, `חיים`, `תופס`).
+- **§7.4 creeps into intros through verbs of speaking** ("the poets admit / confess"): describe a plea by quoting its
+  own words.
+
 ## Parallels index
 (generated at the end of the run)

@@ -1016,3 +1016,8 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - 4.42: Book 7's Varuṇa vocabulary; *kṣatríya* `בעל־השלטון`; *ardhadevá* `חצי־אֵל`; speakers only by quotation marks and headings where the source names them. 4.44.7 = 4.43.7.
 - For the consistency pass: *abjā́* / *r̥tajā́* `הנולד מן …` (4.40.5d = KU 5.2b) against Book 7's `ילוד־המים`, `ילידת־הסדר`; 7.19.3c translates Trasadasyu, §3.1 transliterates; *ī́vant* `כאלה` / Book 7 `רב כל־כך`.
 
+### 11.53 RV 4.49–4.58 (Book 4, translator 7 = part 7; merged 2026-12-20)
+- `אִינְדְּרָה ובְּרִהַסְפַּתִי`; the Vala words as 2.24; *brahmán* m. `כוהן־הנוסח`. Dawn `שחר` (pl. `השחרים`, feminine); √*sū* "impel" `האיץ`; 4.54.3 Book 7's `חוסר־הבחנה`, `חסרי־אשמה`. 4.56.4d = F16d.
+- 4.57: `אדון השדה`, `תֶּלֶם`, `מחרשה`, *śunám* `למזל` (12×); *śúnāsīrau* one dual name `שׁוּנָאסִירָה`. 4.58: every number and body word kept; Yāska's and Patañjali's readings only in the note.
+- For the consistency pass: *ūrvá* / *vrajá* `מכלאה`; *yajatá* / *yájatra* `ראוי לזבח`; √*naś* / √*aś* `השיג`; √*rū* / √*krand* `שאג`. 4.53.2a *prajā́pati* is an epithet of Savitṛ (the §3.1 name row is lifted at the line by the reviewer).
+
