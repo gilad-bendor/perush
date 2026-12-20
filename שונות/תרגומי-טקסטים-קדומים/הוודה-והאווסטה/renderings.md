@@ -59,7 +59,7 @@ In the apparatus, Sanskrit and Avestan words are written in Latin transliteratio
   §7 at every occurrence.
 
 ## 3. Names (binding; checked by script: where the source regex matches the folded line, the Hebrew must be in it)
-Rows marked **(RV 7)**, **(RV 2)** or **(RV 3)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3) and Book 3 (Round 9 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
+Rows marked **(RV 7)**, **(RV 2)**, **(RV 3)** or **(RV 4)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3), Book 3 (Round 9 run 1) and Book 4 (Round 10 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
 s, ṛ = r, ϑ = th, ə = e, spaces around words). A name used as a common noun in another text (Agni = fire, Mitra =
 friend, Vṛtra = obstacle) is written here only for the texts where it is a name (§3.2 says how the common noun is
 rendered).
@@ -73,7 +73,7 @@ rendered).
 | Dānu (1.32.9) | ` danu` | `דָּאנוּ` |  | Vṛtra's mother |
 | Varuṇa | ` varun` | `וַרוּנָה` |  | lord of the truth-order and its fetters (AB: the god who demands the son) |
 | Mitra–Varuṇa (ŚB 1.8.1.7) | ` mitravarun` | `מִיטְרָה וְוַרוּנָה` | ★ |  |
-| Soma | ` som(?!a )` | `סוֹמָה` | ★ | the pressed drink and its god (`סומה` "blind") |
+| Soma | ` som(?!a \|ak)` | `סוֹמָה` | ★ | the pressed drink and its god (`סומה` "blind") |
 | Yama | ` yam(?:a\|ah\|am\|asya\|aya\|ena\|e\|o\|au\|ad\|an)\b` | `יָמָה` | ★ | "Twin"; the first mortal, king of the dead (`ימה` "to the sea") |
 | Yamī | ` yami\b\| yamy\b\| yamyah\b\| yamyam\b` | `יָמִי` | ★ | his twin sister (`ימי` "days of") |
 | Vivasvant | ` vivasv` | `וִיוַסְוַנְט` |  | father of Yama and Manu (Av. Vīuuaŋhvant, the cognate) |
@@ -158,6 +158,14 @@ rendered).
 | Sasarparī (RV 3) | ` sasarpar` | `סַסַרְפַּרִי` |  | the speech given by Jamadagni's line (3.53.15–16) |
 | Jamadagni (RV 3) | ` jamadagn` | `גַ'מַדַגְנִי` |  | the seer (3.53.15–16, 3.62.18) |
 | the Saudhanvanas (RV 3) | ` saudhanvan` | `בְּנֵי סוּדְהַנְוַן` |  | the Ṛbhus, "sons of Sudhanvan" (3.60) |
+| Vāmadeva (RV 4) | ` vamadev` | `וָאמַדֵוָה` |  | the poet of Book 4 (named once, 4.16.18a; Round 10 run 1) |
+| Gotama (RV 4) | ` gotam` | `גּוֹטַמָה` |  | Vāmadeva's family (pl. *gótamāḥ* "the Gotamas" `בני גּוֹטַמָה`, as the Kuśikas; 4.4.11, 4.32.9, 12) |
+| Trasadasyu (RV 4) | ` trasadasy` | `טְרַסַדַסְיוּ` |  | the Pūru king, "the half-god" (4.38.1, 4.42.8–9) |
+| Purukutsānī (RV 4) | ` purukutsan` | `פּוּרוּקוּטְסָאנִי` |  | Trasadasyu's mother, Purukutsa's wife (4.42.9a) |
+| Kṛśānu (RV 4) | ` krsanu` | `קְרִישָׁאנוּ` |  | the archer who shot at the soma-falcon (4.27.3d) |
+| Sāhadevya (RV 4) | ` sahadev` | `סָאהַדֵוְיָה` |  | the prince of 4.15.7–10 ("son of Sahadeva"), Somaka |
+| Somaka (RV 4) | ` somak` | `סוֹמַקָה` |  | the same prince (4.15.9c); vocalized against `סומה` |
+| Sṛñjaya (RV 4) | ` srnjay` | `סְרִנְגַ'יָה` |  | Daivavāta's people / king (4.15.4a) |
 
 ### 3.2 Common nouns that are names elsewhere
 - *agní* outside the RV (ŚB, AB, KU, MBh): `אֵשׁ` (the fire), and `אַגְנִי` only where the text speaks of the god.
@@ -410,6 +418,26 @@ Proposals; later translators follow the merged table):
 | *agni* / *vāyu* / *āditya* / *candramas* | the god by name where the text speaks of the god (`אַגְנִי`; Vāyu `וָאיוּ`) – else the thing: `אֵשׁ` / `רוּחַ` / `שֶׁמֶשׁ` / `יָרֵחַ` | | §3.2 |
 | *upa-√ās* | (the first translator fixes one verb: "venerate / contemplate X as Y") | | Kena 1.4–8, TU, KSU, Praśna |
 
+### 5.9 The Rigveda, Book 4 (Round 10 run 1; pre-set by the coordinator before the first line, from `vedic_tools.py freq RV4` and the book's repeated pādas)
+Book 4 is Vāmadeva's (the Gotamas'): 15 hymns to Agni (4.1–15), 17 to Indra (4.16–32, with Indra's birth 4.18 and the
+soma-falcon 4.26–27), the Ṛbhus (4.33–37), Dadhikrā (4.38–40), Indra–Varuṇa (4.41–42), the Aśvins, Vāyu, Bṛhaspati,
+Dawn, Savitṛ, Heaven and Earth, the lord of the field (4.57) and the ghee (4.58). **Books 7, 2 and 3 bind every lemma
+they fixed** (§5.5–§5.7, §11.10–§11.35, the harmonizations §11.22, §11.28, §11.45; `freq` and `lexmap` print them) – one
+Hebrew per lemma across the four books. Pre-set here (drafts: the translator named may revise a row, with a reason, in
+its Proposals; later translators follow the merged table):
+| Source | Hebrew | Why / note |
+|---|---|---|
+| *nū́ ṣṭutá indra nū́ gr̥ṇānáḥ / íṣaṃ jaritré nadyò ná pīpeḥ / ákāri te harivo bráhma návyaṃ / dhiyā́ syāma rathyàḥ sadāsā́ḥ* | `עתה משובח, אינדרה, עתה מהולל,` / `רענון למהלל, כנהרות, הַגְאֵה נא;` / `נעשה לך, בעל־הצהבהבים, נוסח חדש;` / `בהגות נהיה נא רוכבי־מרכבה, זוכי־תמיד.` (fixed by translator 3, 4.16.21) | the Vāmadeva Indra closing stanza (8×: 4.16.21, 17.21, 19.11, 20.11, 21.11, 22.11, 23.11, 24.11; d also 4.56.4d) – **F16, fixed by translator 3 at 4.16.21 and added to §8 at the merge**: √*stu* `שיבח` (*stutá* `משובח`, Book 7), √*gr̥̄* `הילל` (`מהולל`), *nú* `עתה`, *íṣ* (check `lexmap '^is$'` – the noun, not √*iṣ*), √*pī* `גאה` ("swell", Books 7 and 3; the perfect injunctive *pīpeḥ* "make swell" – causative sense), *bráhman* n. `נוסח` (Book 7), *návya* `חדש`, *hárivant* `בעל־הצהבהבים`, *rathī́* `רוכב־המרכבה`, *sadāsā́* `זוכה־תמיד` (RV 7.39.6c) |
+| *vā́yav ā́ candréṇa ráthena / yāhí sutásya pītáye* | `רוּחַ, הנה, במרכבה הבהירה,` / `בוא לשתיית הסחוט!` (fixed by translator 6, 4.48.1; *sutá* `הסחוט`; the name `(וָאיוּ)` at Vāyu's first occurrence 4.46.1b, not in the refrain) | the Vāyu refrain (4.48.1–4cd) – **F17, fixed by translator 6**: *vāyú* `רוח` (with the name in parentheses at the first occurrence, as Book 7), *candrá* `בהיר`, √*yā* toward the sacrifice `בוא` (the 2026-12-19 rule), *sutá* (√*su* "press") – `lexmap '^su$'`, *pīti* `שתייה` |
+| *śyená* | `נֵץ` | the corpus's word (RV 1.32.14d, Books 7, 2, 3): the bird that brought the soma (4.26–27) is a falcon, not an eagle; `נשר` never for it |
+| *kṣétra*, *kṣétrasya páti* | `שָׂדֶה`, `אֲדוֹן הַשָּׂדֶה` | 4.57 (the lord of the field, a god); *sī́tā* "furrow" – a goddess here (4.57.6–7): `תֶּלֶם` (translator 7 checks `gra`), *lā́ṅgala* "plough" `מחרשה`, *śúnāsīrau* (two deities of the plough; `gra`); *śunám* "with luck" `למזל` (Book 3's *śuná* `מזל` – the same word); `אדמה` is *bhū́mi*'s (gated) |
+| *ghr̥tá* | `חמאה מזוקקת` | Books 7, 3; 4.58 (the riddle of the ghee: "four horns, three feet, two heads, seven hands") – keep every number and body word; the note explains the ritual reading (the Veda, the sacrifice) as a later tradition (Yāska), not the line |
+| *r̥bhú* (and *vā́ja*, *víbhvan*) | `רִבְּהוּ` (names); *vā́ja* `פרס`, *víbhvan* `ויבהון` (Book 7 RV 7.48) | 4.33–37: the three craftsmen are named by words that also mean "prize" and "far-reaching": where the line plays on both, the name stays in the line and the meaning goes to the note |
+| *camasá* | `כוס` | the one cup made four (4.33–36; RV 10.16, AB) |
+| *dadhikrā́(van)* | `דַּדְהִיקְרָא` | the racehorse (4.38–40; §3.1 RV 7) |
+| *aditi* | `אַדִיטִי` | 4.18 (Indra's mother speaks; §3.1) |
+| *kathā́* | `אֵיךְ` | the questions of 4.3, 4.18, 4.23 (16×): one Hebrew, so the litany of questions stays a litany |
+
 ## 6. (reserved for the LXX layer – not applicable: no Greek)
 
 ## 7. Reserved and gated words, and traps (checked by `vedic_tools.py verify`; `gates` prints the regexes)
@@ -466,6 +494,12 @@ where the fire-offering is near.
 | F14b | `sasvattamam havamanaya sadha` | `תמיד־ביותר לקורא \(לך\) הבא להצלחה` | pāda b |
 | F14c | `syan nah sunus tanayo vijava` | `יהי לנו בן תולדה מגופנו` | pāda c |
 | F14d | `agne sa te sumatir bhutv asme` | `אגני יהי רצונך הטוב הזה עמנו` | pāda d |
+| F16 | `nu stuta indra nu grnanah` | `עתה משובח אינדרה עתה מהולל` | RV 4.16.21a, 17.21a, 19.11a, 20.11a, 21.11a, 22.11a, 23.11a, 24.11a (the Vāmadeva Indra closing stanza, pāda a) |
+| F16b | `isam jaritre nadyo na pipeh` | `רענון למהלל כנהרות הגאה נא` | pāda b |
+| F16c | `akari te harivo brahma navyam` | `נעשה לך בעל־הצהבהבים נוסח חדש` | pāda c |
+| F16d | `dhiya syama rathyah sadasah` | `בהגות נהיה נא רוכבי־מרכבה זוכי־תמיד` | pāda d; also RV 4.56.4d |
+| F17 | `vayav a candrena rathena` | `רוח הנה במרכבה הבהירה` | RV 4.48.1c, 2c, 3c, 4c (the Vāyu refrain, pāda c; translator 6) |
+| F17b | `yahi sutasya pitaye` | `בוא לשתיית הסחוט` | RV 4.48.1d, 2d, 3d, 4d (pāda d) |
 
 
 ## 9. Repeated lines and the dossier
@@ -941,3 +975,49 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   2d, 5a, 5c, 8d, 9c, 9d, 10c; 2.4.2c; 2.5.7b; 2.11.15a; 2.20.3b; 2.23.6d; 2.28.1b; 2.33.1a; 2.34.12b, 15d; 2.37.3a,
   4d; 2.40.4d, 6a, 6b, 6c; 2.41.20c, 21b; AB 8.19.1a (×6 in the line). Titles / intros: RV 3.29 (`עצי השפשוף ולידת
   אַגְנִי`, the heading of 1–4), RV 3.23's intro, the Kaṭha's KU2 intro.
+
+### 11.46 RV 4.1–4.4 (Book 4, translator 1 = part 1; merged 2026-12-19)
+- 4.1.2–3 *ā́ vavr̥tsva* middle "turn (yourself) to your brother Varuṇa"; 4.1.4b *áva yāsisīṣṭhāḥ* `התחנן נא (והורד אותו) מטה` (√*yā* 2 `התחנן`), 5c `זבח (והורד) … מטה`.
+- *kathā́* `איך` (with `מה` where the source has *kím*) through the litany 4.3.5–8; √*gr̥h* `התלונן`; *ā́gas* `אשמה` (Book 7); *r̥téna* `בסדר` (4.3.9–12).
+- √*yam* "restrain" `ריסן` (*yantár* `מרסן`); √*kr̥p* `התגעגע` (`השתוקק` is √*kā*'s, `התחנן` √*yā* 2's; reviewer 1); √*nu* `צעק` (Books 7, 2, 3; reviewer 1); *dúrya* `מגורים` (Book 7.1.11c `בתים`: for the consistency pass); *nīḷá* `מרבץ`; *prásiti* "net" `רשת`.
+- 4.1.15d is the first copy of 4.16.6d (copy it). §5.9's *aditi* aligned to §3.1 `אַדִיטִי`.
+- Older splits noted for the harmonization (not changed): `עליז` (*raṇvá*, *ghŕ̥ṣvi*, *súmakha*), `קילוס` (*śáṃsa*, *śastí*).
+
+### 11.47 RV 4.5–4.15 (Book 4, translator 2 = part 2; merged 2026-12-19)
+- *padá* `עקבה` through 4.5 (4.5.8d = 3.5.5a, *rupáḥ*/*ripáḥ* `התלולית (?)`); *āśás* `תקווה`; *niṇík* `בלחישה`; *ā́sant* `אַיִן` (as *ásat*).
+- 4.12: Book 7's Varuṇa words (`אשמה`, `עוון`, √*śrath* `התיר`, √*muc* `שחרר`). 4.15.8c *dade* read 1st person `קיבלתי` (against Zurich's 3sg; Geldner, Renou, Griffith).
+- Collisions replaced at drafting: `הילוך`, `עורר`, `דורון` (*óha* later `תרומה`, §11.48) (for words other lemmas held). About a dozen splits against Books 7, 2, 3 explained at their lines – for the consistency pass.
+- The Soma name row no longer matches *sómaka* (` som(?!a |ak)`); Somaka `סוֹמַקָה` (§3.1 RV 4).
+
+### 11.48 RV 4.16–4.20 (Book 4, translator 3 = part 3; merged 2026-12-19)
+- **F16–F16d fixed** (§8, §5.9): every copy (4.17.21, 4.19.11–4.24.11, 4.56.4d) follows character for character. *pīpeḥ* a causative wish `הַגְאֵה נא`.
+- 4.18: speakers marked by `##` headings and quotation marks, no speaker words in the lines; Aditi named only in the notes; body words literal (`מן הצד` – `צלע` reserved –, `מעי הכלב`, `שתי הלסתות`). Vr̥tra as Books 7, 2, 3 (pl. `מחסומים`); *áhi* `נחש` (gated). *javás* `מרוצה`.
+- **Collision:** *dátra* `שי` (Book 3) and *óha* `שַׁי` (reviewer 2, 4.10.1d): *dátra* keeps `שי`; *óha* `תרומה` (reviewer 3; the general sense, not the sanctuary term). √*śam* `טרח` (Books 2, 3; 4.2.9c, 13c and 4.16.15c aligned).
+
+### 11.49 RV 4.21–4.29 (Book 4, translator 4 = part 4; merged 2026-12-19)
+- F16 copied (4.21.11–4.24.11). 4.23: *kathā́* `איך` ×7, *kím* / *kát* `מה`; 4.23.8–10 open every pāda with `הסדר` in its case (as 4.3.9–12).
+- 4.24.9–10, the sale of Indra: *vasná* `מחיר`, √*krī* `קנה`, *ávikrīta* `לא־נמכר`, *bhū́yas* / *kánīyas* `גדול / קטן יותר`, *vasnám* √*car* `נקב`.
+- 4.26.1–3 an unnamed "I" (Indra per Geldner, Grassmann: in the notes); 4.27.1 the falcon speaks, 4.27.2 the one carried (Soma). *śyená* `נץ`; Kr̥śānu; *jyā́* `יתר` (`מיתר` is *raśmí*'s). The tool's title of RV4.27 now "הסומה והנץ".
+- Open for the consistency pass: √*nādh* `המתחנן` (Book 2, 4.16, 4.29.4a) collides with √*yā* 2 `התחנן` – one must move; √*ric* rendered by sense (three Hebrew words).
+
+### 11.50 RV 4.30–4.32 (Book 4, translator 5 = part 5a; merged 2026-12-19; reviewed by reviewer 5a: 12 lines aligned with Books 7, 2, 3 – √*maṃh* `הנדיב`, *ukthá* `אמירה`, *satrā́* `כליל`, *kṣám* `תבל`)
+- 4.30's "this too" refrain `שבו וגם` / `וגם` wherever the Sanskrit repeats; 7a = 22a `וגם אתה, הורג־ורטרה`; *ā́tiraḥ* `העברת`.
+- √*vadh* `קטל` (Book 7; Book 2 `יכה`, 4.17 `הכה`: for the consistency pass); √*muṣāy* `בזז`; √*śnath* `דקר`; √*piṣ* `מעך`; *úttara* `גבוה` (`עליון` is *paramá*'s); *carṣaṇí* `העמים`. 4.32.16 = 3.52.3 (copied).
+- Names written by hand, for §3.1 at the run's end: Etaśa `אֵטַשָׁה`, Kulitara `קוּלִיטַרָה`, Varcin `וַרְצִ'ין`, Turvaśa `טוּרְוַשָׁה`, Yadu `יַדוּ`, Sarayu `סַרַיוּ`, Arṇa `אַרְנָה`, Citraratha `צִ'יטְרַרַתְהָה`.
+
+### 11.51 RV 4.33–4.36 (Book 4, translators 5b and 5c = parts 5b–5c, the Ṛbhu hymns; merged 2026-12-20)
+- Names `רִבְּהוּ`, `וָאגַ'ה` (also pl. *vā́jāḥ* as the name), `וִיבְּהְוַן`; *r̥bhukṣā́* `שליט־הרבהו`; *camasá* `כוס`; the Saudhanvanas `בני סוּדְהַנְוַן`; √*takṣ* `חישל`; *svadhā́* `כוח עצמי`; *víbhū* adj. `המקיף`; *ágohya* `הבלתי־נסתר`; *amr̥tatvá* `אלמוות`. The name plays go to the notes.
+- *caturdhā́* `לארבעה חלקים`; 4.36.4b copies 3.60.2b. *vipaścít* `מבין־השראה` (4.36.7c, beside *dhī́ra* `חכם`; Book 3's *vipaścít* `חכם` – for the consistency pass).
+- Jamison's commentary on Book IV on disk from 2026-12-20 (the user's Drive; git-ignored): used from part 5c on.
+
+### 11.52 RV 4.37–4.48 (Book 4, translator 6 = part 6; merged 2026-12-20)
+- **F17–F17b fixed** (§8; 4.48.1–4cd identical). 4.37 follows §11.51 (*tryudāyá* `*העלייה־המשולשת*`).
+- Dadhikrā 4.38–4.40: √*kṝ* 2 "commemorate" `הזכיר`; 4.40.5 (*haṃsáḥ śuciṣád*) copies the Kaṭha's Hebrew of KU 5.2 word for word. 4.38.7b copies 7.19.2b with the horse in the 3rd person (a listed, justified difference).
+- 4.42: Book 7's Varuṇa vocabulary; *kṣatríya* `בעל־השלטון`; *ardhadevá* `חצי־אֵל`; speakers only by quotation marks and headings where the source names them. 4.44.7 = 4.43.7.
+- For the consistency pass: *abjā́* / *r̥tajā́* `הנולד מן …` (4.40.5d = KU 5.2b) against Book 7's `ילוד־המים`, `ילידת־הסדר`; 7.19.3c translates Trasadasyu, §3.1 transliterates; *ī́vant* `כאלה` / Book 7 `רב כל־כך`.
+
+### 11.53 RV 4.49–4.58 (Book 4, translator 7 = part 7; merged 2026-12-20)
+- `אִינְדְּרָה ובְּרִהַסְפַּתִי`; the Vala words as 2.24; *brahmán* m. `כוהן־הנוסח`. Dawn `שחר` (pl. `השחרים`, feminine); √*sū* "impel" `האיץ`; 4.54.3 Book 7's `חוסר־הבחנה`, `חסרי־אשמה`. 4.56.4d = F16d.
+- 4.57: `אדון השדה`, `תֶּלֶם`, `מחרשה`, *śunám* `למזל` (12×); *śúnāsīrau* one dual name `שׁוּנָאסִירָה`. 4.58: every number and body word kept; Yāska's and Patañjali's readings only in the note.
+- For the consistency pass: *ūrvá* / *vrajá* `מכלאה`; *yajatá* / *yájatra* `ראוי לזבח`; √*naś* / √*aś* `השיג`; √*rū* / √*krand* `שאג`. 4.53.2a *prajā́pati* is an epithet of Savitṛ (the §3.1 name row is lifted at the line by the reviewer).
+

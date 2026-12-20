@@ -84,7 +84,7 @@ hosts (`domains.txt`).
 
 | Run | Content (whole texts) | Corpus / folder | Base text | Size | New language | Completes | May run beside (range B) | Candidates |
 |---|---|---|---|---|---|---|---|---|
-| 1 (RV4) | The Rigveda, Book 4 whole (Vāmadeva's book) | `הוודה-והאווסטה/`, a new project per book | VedaWeb (CC BY 4.0) | 2,247 pādas |  | the Rigveda | 2, 3, 4, 5, 6 | iran-india-03 |
+| 1 (RV4) | The Rigveda, Book 4 whole (Vāmadeva's book) – **done (first draft), 2026-12-21**: `הוודה-והאווסטה/21-ריגוודה-ספר-ד/`, 58 hymns, 2,247 pādas (report `reports/round-10/run-1.md`) | `הוודה-והאווסטה/`, a new project per book | VedaWeb (CC BY 4.0) | 2,247 pādas |  | the Rigveda | 2, 3, 4, 5, 6 | iran-india-03 |
 | 2 (SU3) | Sumerian myths of the gods: Lugal-e and Angim (Ninurta's two epics), Inana and Enki, Enlil and Ninlil, Enlil and Sud | a new corpus of Sumerian myths (the coordinator names it) | ETCSL | 1,859 lines |  |  | 1, 3, 4, 5, 6 | sumer-02, sumer-08, sumer-04 |
 | 3 (EG3) | The great discourses and a real archive: the Eloquent Peasant, the Dialogue of a Man and his Ba, the Admonitions of Ipuwer; the Late Ramesside Letters | `חכמה-ובריאה-במצרים/` | AED-TEI | ≈ 2,000 papyrus lines (≈ 27,000 words) |  |  | 1, 2, 4, 5, 6 | egypt-03, egypt-04, egypt-05, egypt-17 |
 | 4 (HI2) | The Hittite prayers: Muršili II's (the Plague Prayers …), the Middle Hittite prayers to the Sun-deities (Kantuzili, Arnuwanda and Ašmunikal), the later royal prayers (Muwatalli II, Puduḫepa) | a new corpus of Hittite prayers (the coordinator names it) | HPM | 2,639 clauses |  |  | 1, 2, 3, 5, 6 | anatolia-01, anatolia-02, anatolia-03 |

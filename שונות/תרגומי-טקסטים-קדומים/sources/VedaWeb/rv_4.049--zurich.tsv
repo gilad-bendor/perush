@@ -1,0 +1,21 @@
+# Rigveda 4.49 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_04.tei.
+1a	idáṃ vām āsyè havíḥ	`idám` – ayám (pronoun; NOM.N.SG) ‖ `vām` – tvám (pronoun; GEN.DU) ‖ `āsyè` – āsyà- (nominal stem; LOC.N.SG) ‖ `havíḥ` – havís- (nominal stem; NOM.N.SG)
+1b	priyám indrābr̥haspatī	`priyám` – priyá- (nominal stem; NOM.N.SG) ‖ `indrābr̥haspatī` – índrābŕ̥haspáti- (nominal stem; VOC.M.DU)
+1c	ukthám mádaś ca śasyate	`ukthám` – ukthá- (nominal stem; NOM.N.SG) ‖ `mádaḥ` – máda- (nominal stem; NOM.M.SG) ‖ `ca` – ca (invariable) ‖ `śasyate` – √śaṃs- (root; SG.3.IND.PRS.PASS)
+2a	ayáṃ vām pári ṣicyate	`ayám` – ayám (pronoun; NOM.M.SG) ‖ `vām` – tvám (pronoun; DAT.DU) ‖ `pári` – pári (invariable; LP) ‖ `sicyate` – √sic- (root; SG.3.IND.PRS.PASS)
+2b	sóma indrābr̥haspatī	`sómaḥ` – sóma- (nominal stem; NOM.M.SG) ‖ `indrābr̥haspatī` – índrābŕ̥haspáti- (nominal stem; VOC.M.DU)
+2c	cā́rur mádāya pītáye	`cā́ruḥ` – cā́ru- (nominal stem; NOM.M.SG) ‖ `mádāya` – máda- (nominal stem; DAT.M.SG) ‖ `pītáye` – pītí- (nominal stem; DAT.F.SG)
+3a	ā́ na indrābr̥haspatī	`ā́` – ā́ (invariable; LP) ‖ `naḥ` – ahám (pronoun; ACC.PL) ‖ `indrābr̥haspatī` – índrābŕ̥haspáti- (nominal stem; VOC.M.DU)
+3b	gr̥hám índraś ca gachatam	`gr̥hám` – gr̥há- (nominal stem; ACC.M.SG) ‖ `índraḥ` – índra- (nominal stem; NOM.M.SG) ‖ `ca` – ca (invariable) ‖ `gachatam` – √gam- (root; DU.2.IMP.PRS.ACT)
+3c	somapā́ sómapītaye	`somapā́` – somapā́- (nominal stem; NOM.M.DU) ‖ `sómapītaye` – sómapīti- (nominal stem; DAT.F.SG)
+4a	asmé indrābr̥haspatī	`asmé` – ahám (pronoun; DAT.PL) ‖ `indrābr̥haspatī` – índrābŕ̥haspáti- (nominal stem; VOC.M.DU)
+4b	rayíṃ dhattaṃ śatagvínam	`rayím` – rayí- ~ rāy- (nominal stem; ACC.M.SG) ‖ `dhattam` – √dhā- 1 (root; DU.2.IMP.PRS.ACT) ‖ `śatagvínam` – śatagvín- (nominal stem; ACC.M.SG)
+4c	áśvāvantaṃ sahasríṇam	`áśvāvantam` – áśvāvant- (nominal stem; ACC.M.SG) ‖ `sahasríṇam` – sahasrín- (nominal stem; ACC.M.SG)
+5a	índrābŕ̥haspátī vayáṃ	`índrābŕ̥haspátī` – índrābŕ̥haspáti- (nominal stem; ACC.M.DU) ‖ `vayám` – ahám (pronoun; NOM.PL)
+5b	suté gīrbhír havāmahe	`suté` – √su- (root; LOC.M.SG.PTCP-ta) ‖ `gīrbhíḥ` – gír- ~ gīr- (nominal stem; INS.F.PL) ‖ `havāmahe` – √hū- (root; PL.1.IND.PRS.MED)
+5c	asyá sómasya pītáye	`asyá` – ayám (pronoun; GEN.M.SG) ‖ `sómasya` – sóma- (nominal stem; GEN.M.SG) ‖ `pītáye` – pītí- (nominal stem; DAT.F.SG)
+6a	sómam indrābr̥haspatī	`sómam` – sóma- (nominal stem; ACC.M.SG) ‖ `indrābr̥haspatī` – índrābŕ̥haspáti- (nominal stem; VOC.M.DU)
+6b	píbataṃ dāśúṣo gr̥hé	`píbatam` – √pā- 2 (root; DU.2.IMP.PRS.ACT) ‖ `dāśúṣaḥ` – dāśváṃs- (nominal stem; GEN.M.SG) ‖ `gr̥hé` – gr̥há- (nominal stem; LOC.M.SG)
+6c	mādáyethāṃ tádokasā	`mādáyethām` – √mad- (root; DU.2.IMP.PRS.MED.CAUS) ‖ `tádokasā` – tádokas- (nominal stem; NOM.M.DU)
