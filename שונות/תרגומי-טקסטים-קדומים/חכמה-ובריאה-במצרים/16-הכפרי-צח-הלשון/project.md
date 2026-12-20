@@ -157,4 +157,109 @@ None copied. NF's literal *sḏm.t pw jri̯.n=f* pattern and its king's titles (
 - Number words collide with reserved loanwords (`שש` "six" / `שֵׁשׁ` "linen"): a gate on a short word must exempt the
   numerals the base writes as digits.
 
+## PE B1.141–B2.142 (Round 10 run 3, translator 1 resumed, 2026-12-20)
+
+### Scope
+238 base lines: B1.141–B1.326 (the rest of the third petition, Rensi's flogging of the peasant, petitions four to eight)
+and B2.91–B2.142 (the ninth petition, the threat to appeal to Anubis, the longing for death, the reading of the scroll,
+the king's verdict, Nemtinakht's goods given to the peasant, the colophon's first words). B1 is well preserved; B2's
+end is damaged (B2.136–142). The tale is now complete (428 lines).
+
+### Sources consulted
+As for R1.1–B1.140; and the witness B2 1–90 (parallel to B1.236–326), read from `AED-TEI/Eloquent-Peasant--pBerlin-P-3025-B2/`
+through `aed2md`: its better or different readings are given in the הערות (B1.249, 252, 255, 259, 260, 285, 309, 317,
+320, 322; e.g. B1.309 B1 *smꜣm tꜣ* "die?" against B2 *zmꜣ tꜣ* "unite with the earth" – the burial idiom, followed with `?`;
+B1.255 the editor's *srḫ.y* "accuser" from B2 8).
+
+### Decisions
+- **The formulas copied** (§15.6.1): the heading in B1.194 (no *ḏd=f*: `[סטייה מן הנוסחה]` noted), 225–226, 239–240,
+  266, 289–290, B2.91–92, split across lines where the papyrus splits it; the vocative `"רב־הבית, אדוני,`; `בן מרו, רנסי`
+  in every copy (B1.185 *sꜣ*); `אז אמר הכפרי הזה` (B1.187, B2.118); *rḏi̯.jn* "caused" `אז גרם` (as B1.39).
+- **Repeated lines:** B1.204–205 = B1.117–118 (copied: `הרוך חלף מעליך. מה עלוב המדוכא / אשר אתה מכלה`); B1.256 = B1.273
+  `אין יודעים את אשר בלב.`; B2.108 = B1.109 `עשה למי שעושה` and B1.269–270 `ויקראו לאדם / על עניינו של אמת`; B1.293 =
+  B1.202–203 `שיעמוד אדם על עניינו הטוב באמת`; B2.134 = B2.116 (the two guards).
+- **New words** (one Hebrew each, checked with `lexmap`): nwy (tla81240) `גֵּאוּת`; Ḥꜥpj `חַעְפִּי`; sfn (tla133620)
+  `רִחֵם` (MR); snnw (tla550359) `עָמִית` (AN); ḫsf.t (tla120880) `יִסּוּר`; nfry.t (tla83890) `חֶבֶל־הַהֶגֶה`; dbn
+  (tla178610) `דֶּבֶן`; rmn (tla854523) `כָּתֵף`; rḫtj `כּוֹבֵס`; mḥnk `יְדִיד`; ḫnms "friendship" (tla118250) `רֵעוּת`;
+  mẖntj `מַעְבּוֹרְתָן`, hm.t `דְּמֵי־הַמַּעֲבָר`, mẖn.t `מַעְבֹּרֶת` (corpus); ṯnḥr `טֶנְחֶר`; rḫ.yt `הָעָם`; wdpw
+  `מְשָׁרֵת־שֻׁלְחָן`; mnjw `רוֹעֶה`; jbw `מַחְסֶה`; ꜣd.w `הַזּוֹעֵם` (ꜣd `זָעַם`); km (tla164380) `תַּכְלִית`; grg
+  "found, prepare" (tla854571) `כּוֹנֵן` / `הֵכִין` (the pun on grg "lie" noted); jm.j-sꜣ "guard" `זָקִיף`; smj "whip"
+  `שׁוֹט`; šnt "policeman" `שׁוֹטֵר`; (j)m.j-rʾ-w `מְמֻנֶּה־פֶּלֶךְ`; ḥꜥḏꜣ (noun) `בִּזָּה`; ẖ.t "corporation"
+  (tla122080) `דּוֹר` (AN's `דורות`); sḫry `רַב־חוֹבֵל`; smꜣy.t `פְּלֻגָּה`; Ḥrj-š=f `חֶרִישֶׁף`; msdd `שָׂנוּא`; tbwtj
+  `סַנְדָּלִים`; sḏr "sleep" `יָשַׁן` (2026-11-15); mḥw `צַיָּד`; db `סוּס־הַיְּאֹר` (AM); smꜣ "wild bull" `שׁוֹר־הַבָּר`
+  (UN); ḫꜣḫ-rʾ / ḫꜣḫ-jb `נִמְהַר־פֶּה` / `נִמְהַר־לֵב`; js-jb `קַל־לֵב`; dns `כָּבֵד`; wꜣḥ `הִתְמִיד`; dꜣjr `מָשַׁל`;
+  sẖm `הִתְפָּרֵץ`; fn (tla63810) `רָפֶה` (ḥwrw keeps `חָלָשׁ`); th.w `עֲבַרְיָן`; dnj.t `סֶכֶר`; ng.t `פִּרְצָה`; ꜣhw
+  `צַעַר` (mn.t keeps `מַכְאוֹב`); psšw (tla851900) `בּוֹרֵר`; ꜥwnw (tla36190) `נוֹכֵל`; shrr `מַשְׁכִּין שָׁלוֹם`; wsf /
+  wsfw `רַשְׁלָנוּת` / `רַשְׁלָן`; ḥnt (tla851907) `לְהִיטוּת`; ꜥwn-jb "the greedy man" (tla851288) `בַּעַל בֶּצַע־הַלֵּב`;
+  wh.t `כִּשָּׁלוֹן`; ṯs.t "complaint" (tla177030) `תְּלוּנָה` (nḫw.t keeps `קֻבְלָנָה`); šd.w `חֲלָקוֹת`; skw `פְּלֻגָּה`
+  (the collision with smꜣy.t is by sense: both "troop"; for the finalization); ꜥr `קָנֶה`, šfdw `מְגִלָּה`, gstj `קֶסֶת`
+  [cognate]; ḥnkw `כַּפּוֹת`; prw `עֹדֶף`; ẖsi̯ `בָּזוּי`; ẖrj-sꜣ `הָאַחֲרוֹן`; sꜣḥ `נָגַע (בָּאָרֶץ)`; ḏꜥr `דָּרַשׁ` (NF);
+  nmꜥ `צִדֵּד`; wṯs.w "accuser" `תּוֹבֵעַ` (srḫ.y keeps `מַאֲשִׁים`); ḫft.j `יָרִיב`; Jnpw (the god) `אֲנוּבִּיס` (UN; the
+  peasant's name keeps `חוּן־אִנְפּוּ`); ḫsf.w "approach" (tla120900, not ḫsf) `קִרְבָה`; ꜥnḫ "oath" `שְׁבוּעָה`; spr.t
+  (tla132870) `עֲתִירָה`; ꜥr.t `מְגִלָּה`; wpw.t "list" `רְשִׁימָה`; šꜣw `חֲזִיר`; btj `כֻּסֶּמֶת`.
+- **Splits by sense (recorded at the lines):** šdi̯ (tla854561) `חָלַץ` (rescue, ship), `הוֹצִיא` (B1.157), `מָשַׁךְ`
+  (pull the rope, B1.163), `קָרָא` (read, B2.128); twt (tla170480) `דּוֹמֶה` / `הוֹלֵם` / `שָׁלֵם` (B1.261); ḥbs.w "covering"
+  `כְּסוּת` (B1.155; clothes `בֶּגֶד`); ḫt "stick" `מַקֵּל` (B1.258); sp `מַעֲשֶׂה` / `עִנְיָן` ("his cause") / `פַּעַם` /
+  "success" `הַצְלָחָה` (B1.291); ḏꜣi̯ `חָצָה` / `הֶעֱבִיר` / "reach (the milk)" `הַגָּעָה` (B2.119); ẖr.t `מָנָה` (also
+  "content", B2.129); sšmi̯ `הִנְהִיג` (B1.105) / "lead (to separation)" `הוֹלִיךְ` (B1.254).
+- **Gates and formulas:** `טרם` for *n sḏm.t=f* (B1.183, 271) and *n ḫpr.t* (B1.272, the §6.5 formula: `אשר טרם נהיה`);
+  `[סטייה מן הנוסחה: ꜣḫ "מועיל", אין כאן השוואה]` at B1.293; no `שוחד` in B1.192 ("מקבל"), `מחה` avoided (sjn `נמחק`),
+  `נסוג` avoided (ḫti̯ `מסתלק`), smꜣm.w "killer" `הורג` (`רוצח` never).
+
+### Open decisions for the user
+- B1.153–155 (the *snm.yt*-plant, "the covering grows"), B1.212–213, B1.258 (the pole and "the water-case") and B2.97
+  are obscure in the TLA too: translated literally, with `?` where the reading is doubtful.
+- The colophon B2.142: only `בא הוא […]` survives; the rest of the corpus formula is in the note, not restored.
+
+### Progress log
+- Drafted in seven sections, each saved, filled and verified at once (B1.141–193, B1.194–224, B1.225–238, B1.239–265,
+  B1.266–289, B1.290–326, B2.91–114, B2.115–142).
+- Pass (a) fidelity: every line checked against the base; prepositions kept in their own line (B1.150–151, 183–184, 201–202,
+  246–247, 303–304, B2.104–105); B2 1–90 compared with B1.236–326 and its readings noted. Pass (b) consistency: the
+  formula copies, the repeated lines above, every key lemma against `lexmap`; ndb.yt (B1.56, 156) moved from `סערה?`
+  to `משב־פתע?` (ḏꜥ "storm" B1.244 is `סערה`). Pass (c) Hebrew: the generated translation read through; the formula
+  check caught `שטרם` (now `אשר טרם`).
+- The intro now covers the whole tale. `build PE`: 428 lines. `check_bible_quotes.py`: 0 problems (one wrong quotation
+  of Deut 21:19 replaced by Amos 5:15). `verify PE --strict`: 1 problem, a gate bug (below).
+
+### The text on its own terms
+- The official is the Nile flood itself, Hapi (B1.141–144): life for everyone – or a destroying flood.
+- "Doing maat is breath for the nose" (B1.146), and robbing the poor "stops his nose" (B1.232–233).
+- The judge as the balance: tongue the plummet, heart the weight, lips the arms (B1.165–166); Thoth, the balance and the
+  hand-balance do not "show mercy" (B1.148–151).
+- The gallery of bad officials: washerman, ferryman who takes only those who pay, falcon of the common people, butler
+  who enjoys carving, herdsman who does not count, hunter, fisherman (B1.169–178, 205–207, 227–230).
+- Proverbs in the speech: "do not prepare for tomorrow before it comes" (B1.183), "the eater tastes, the questioned
+  answers, the sleeper dreams" (B1.215–217), "one cannot know what is in the heart" (B1.256, 273).
+- Maat outlives its doer: it goes down with him into the necropolis, and his name is not wiped out (B1.306–310).
+- Speech as a broken dam: "my belly is full … I have washed my dirty linen" (B1.276–279).
+- Despair: the appeal to Anubis (B2.114–115) and death longed for "like water by the thirsty, milk by the infant" (B2.119–122).
+- The happy end of a literary work: the petitions are read from a new scroll, the king is delighted, and the case is
+  decided (B2.127–141).
+
+### Key parallels
+- [equivalent] Prov 27:1 `אַל-תִּתְהַלֵּל בְּיוֹם מָחָר` – "do not prepare for tomorrow before it comes" (B1.183, 272).
+- [equivalent] Lam 4:20 `רוּחַ אַפֵּינוּ` – the "breath of the nose" as life (B1.146, 233).
+- [equivalent] Job 3:21 `הַמְחַכִּים לַמָּוֶת וְאֵינֶנּוּ` – death longed for and delayed (B2.121).
+- [equivalent] Prov 10:7 `זֵכֶר צַדִּיק לִבְרָכָה` – the name remembered for the good (B1.310).
+- [equivalent] Hab 1:14–15 – the oppressor as fisherman (B1.230); Isa 25:4 – the protector as "shade" and "refuge" (B1.223).
+- [equivalent] Deut 16:19 (partiality, the gift that blinds) (B1.171, B2.104); Isa 58:7 (feeding the hungry, clothing the naked) (B1.243).
+- [equivalent] Job 18:19 – the wicked without descendants (B2.100); Job 32:18 – the words that fill the belly (B1.276).
+- [cognate] Ezek 9:2 `קֶסֶת` = gstj (B1.305).
+
+### Lines shared with other texts
+None copied from another text. Inside PE: the repeated lines listed under Decisions.
+
+### Proposals for the shared renderings
+1. Enforce the PE heading regex on all nine copies (`אז בא הכפרי הזה` + `לעתור אליו בפעם ה`), allowing the line splits
+   of B1.225/226, B1.239/240, B1.289/290 and B2.91/92, and B1.194 without `אומר הוא`.
+2. spr.t (tla132870) `עֲתִירָה`; ṯs.t (tla177030) `תְּלוּנָה`; wṯs.w (tla51460) `תּוֹבֵעַ`; srḫ.y `מַאֲשִׁים`.
+3. sfn (tla133620) `רִחֵם`; snnw (tla550359) `עָמִית`; nwy (tla81240) `גֵּאוּת`; jbw (tla450607) `מַחְסֶה`.
+4. Jnpw (tla27360, the god) `אֲנוּבִּיס` corpus-wide (§15.2 suggests `אִנְפּוּ` for the god: only in the name חוּן־אִנְפּוּ).
+5. Gate bug (not written around): `עיוור` at B1.188 – the source writes bare `šp` (tla153620); the licence covers `šp.w`
+   only. Add `\bšp\b` or the lemma id.
+
+### Lessons for the guidelines
+- A gate licence keyed to one spelling (`šp.w`) fails on the next copy of the same lemma (`šp`): license by lemma id.
+
 ## Parallels index
