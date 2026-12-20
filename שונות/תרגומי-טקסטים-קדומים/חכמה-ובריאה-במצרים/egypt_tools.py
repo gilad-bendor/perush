@@ -802,7 +802,7 @@ RESERVED = [
     (W + alt("פלס", "הפלס", "פלסים") + E, r"jws|jwsw|jws,w|jwsꜣ", "פֶּלֶס only for jws(w) 'the hand-balance' [equivalent Prov 16:11, Isa 40:12]"),
     (W + alt("מאזנים", "מאזני", "המאזנים", "מאזניו", "מאזניים") + E, r"mḫꜣ|mḫꜣy|mḫꜣ,t|mḫꜣ\(y\)", "מֹאזְנַיִם only for mḫꜣ.t 'the balance' [equivalent Lev 19:36, Prov 16:11, 11:1]"),
     (W + alt("שחד", "השחד", "שוחד") + E, None, "שֹׁחַד never: fqꜣ 'reward' = שָׂכָר (Ex 23:8, Deut 16:19 in the apparatus)"),
-    (W + alt("עור", "עיוור", "עוור", "העור", "העיוור", "העוור", "עורים", "עיוורים", "עוורים") + E, r"kꜣmn|kꜣmꜣn|špw|bꜣk|jnm|dḥr|mskꜣ", "עִוֵּר (and `עוֹר` 'skin': jnm, dḥr) only for kꜣmn 'blind' [equivalent Lev 19:14, Deut 27:18]"),
+    (W + alt("עור", "עיוור", "עוור", "העור", "העיוור", "העוור", "עורים", "עיוורים", "עוורים") + E, r"kꜣmn|kꜣmꜣn|špw|šp\.w|bꜣk|jnm|dḥr|mskꜣ", "עִוֵּר (and `עוֹר` 'skin': jnm, dḥr) only for kꜣmn 'blind' [equivalent Lev 19:14, Deut 27:18]"),
     (W + alt("פסח", "הפסח", "פסחים", "פיסח") + E, r"qbqb", "פִּסֵּחַ only for qbqb 'lame' [equivalent Lev 21:18]"),
     (W + alt("גר", "הגר", "גרים", "לגר", "גרך") + E, None, "גֵּר never (Amenemope's stranger ḏrjḏrj = נָכְרִי; Deut 24:19 in the apparatus)"),
     (W + alt("גואל", "גאל", "גואלו", "גואלם", "הגואל", "גואלי", "גאלם") + E, None, "גֹּאֵל never (the wisdom corpus's reservation; Prov 23:11 in the apparatus)"),
@@ -818,7 +818,7 @@ RESERVED = [
     (W + alt("אחו", "האחו", "באחו") + E, r"ꜣḫ\b|ꜣḫ,w|ꜣḫ-w|ꜣḫw|bꜣẖ|bꜣḫ", "אָחוּ only (the place Bꜣẖ.w `בָּאחוּ` licensed: BD 108, 125) for ꜣḫ(w) 'reed meadow' [cognate: loanword, Gen 41:2]"),
     (W + alt("פרעה", "פרעו", "לפרעה", "הפרעה") + E, r"pr-ꜥꜣ|pr-ꜥꜣ", "פַּרְעֹה only for pr-ꜥꜣ 'the Great House' [cognate]; nsw = מֶלֶךְ, ḥm=f = הוֹד מַלְכוּתוֹ"),
     (W + alt("חרטם", "חרטמים", "החרטם", "החרטמים", "חרטמי") + E, r"ḥr,j-tp|ḥry-tp|ḥr\(,j\)-tp|ḥrj-tp", "חַרְטֹם only for ḥry-tp [cognate: loanword, Gen 41:8, Ex 7:11]"),
-    (W + alt("שש", "השש", "בשש") + E, r"šs\b|šs,w|\bšsr|šsꜣ", "שֵׁשׁ 'linen' only for šs [cognate] (always vocalized: 'six')"),
+    (W + alt("שש", "השש", "בשש") + E, r"šs\b|šs,w|\bšsr|šsꜣ|(?<![\w,.])6(?![\w,.])|\bsjs\b|sjsw", "שֵׁשׁ 'linen' only for šs [cognate] (always vocalized: 'six'); the number six licensed by `6` / sjs (Round 10 run 3)"),
     (W + alt("קסת", "הקסת") + E, r"gstj|gst", "קֶסֶת only for gstj 'the scribe's palette' [cognate: loanword, Ezek 9:2]"),
     (W + alt("טבעת", "הטבעת", "טבעות", "טבעתו") + E, r"ḏbꜥ,t|ḏbꜥ\.t|ḏbꜥt|ḫtm", "טַבַּעַת only for ḏbꜥ.t 'seal' [cognate: loanword, Gen 41:42]; ḏbꜥ 'finger' = אֶצְבַּע"),
     (W + alt("חותם", "החותם", "חתם", "חתום", "חתומה", "נחתם", "חותמו") + E, r"ḫtm|ḫtm,w|ḫtm\.t", "the root חתם only for ḫtm 'seal' [cognate: loanword, Gen 38:18]"),
@@ -826,6 +826,7 @@ RESERVED = [
     (W + alt("קוף", "קופים", "הקוף", "הקופים") + E, r"\bgf\b|gjf|gfn|gwf|gꜣf|gfw|ꜥnꜥn", "קוֹף only for gf [cognate: loanword, 1 Kgs 10:22]; the baboon jꜥnꜥ = בַּבּוּן"),
     (W + alt("כתם", "הכתם", "כתמים") + E, r"ktm|kꜣ~tj~mt", "כֶּתֶם 'fine gold' only for ktm.t [cognate: loanword, Job 28:16, Lam 4:1] (AM 18.12)"),
     (W + alt("שושן", "השושן", "שושנים", "שושנה", "השושנה", "שושנת", "שושני") + E, r"zšn|sšn|zššn|sššn", "שׁוֹשָׁן / שׁוֹשַׁנָּה only for zšn 'lotus' [cognate: loanword, Song 2:1–2, 1 Kgs 7:19] (NU5)"),
+    (W + alt("הין", "ההין", "הינים") + E, r"hnw|hn,w|hjn|tla98500", "הִין only for hnw 'the hin measure' [cognate: Egyptian loanword, Ex 29:40] (Round 10 run 3)"),
     (W + alt("זרת", "הזרת", "בזרת") + E, None, "זֶרֶת never: ḏr.t 'hand' = יָד"),
     # --- other corpora's reservations, carried over for safety ---
     (W + alt("צדק", "צדיק", "צדקה", "הצדיק", "הצדק", "צדקתו", "צדיקים") + E, None, "צֶדֶק / צַדִּיק never: mꜣꜥ.t = אֱמֶת, mꜣꜥ-ḫrw = אֲמִתִּי־קוֹל (renderings §4.1)"),
@@ -877,11 +878,11 @@ RESERVED = [
     (W + alt("חדש", "חדשה", "חדשים", "חדשות", "החדש", "החדשה", "החדשים", "החדשות", "מחודש", "מחודשים", "התחדש", "חידש") + E, r"mꜣw|mꜣ,w|mꜣ\.w|tla66150|tla66940|tla66830|tla66820|tla95000|\bꜣbd", "חָדָשׁ only for mꜣw 'new' (Qoh 1:9–10 `אֵין כָּל חָדָשׁ`: Khakheperreseneb's 'new words') (§14.3)", WISE),
     (W + alt("נבא", "ניבא", "נביא", "הנביא", "נביאים", "נבואה", "הנבואה", "נבואת", "התנבא", "יתנבא", "מתנבא", "נבואתו") + E, None, "the root נבא never (no Egyptian prophet: sr 'foretell' = `הִגִּיד מֵרֹאשׁ`, ẖry-ḥb = `הַכֹּהֵן־הַקּוֹרֵא`) (§14.3)", WISE),
     (W + alt("משיח", "המשיח", "משיחו", "ישועה", "הישועה", "מושיע", "המושיע", "הושיע", "יושיע", "ישע", "תשועה") + E, None, "משיח and the root ישע never (Neferti's saviour king: nḥm = `הִצִּיל`, ḏꜣ = `חִלֵּץ`) (§14.3)", WISE),
-    (W + alt("חזון", "החזון", "חזיון", "חזה", "חוזה", "החוזה", "חזו") + E, r"mꜣꜣ|ptr|gmḥ|dgi̯|nwꜣ", "the root חזה only for a seeing verb (mꜣꜣ, ptr, gmḥ, dgi̯) (§14.3)", WISE),
+    (W + alt("חזון", "החזון", "חזיון", "חזה", "חוזה", "החוזה", "חזו") + E, r"mꜣꜣ|mꜣ\.w|tla66270|ptr|gmḥ|dgi̯|nwꜣ", "the root חזה only for a seeing verb (mꜣꜣ, ptr, gmḥ, dgi̯) (§14.3)", WISE),
     # --- the discourses and the letters (renderings §15.5; Round 10 run 3): Lamentations', Qohelet's and Exodus's own words ---
     (W + alt("איכה", "ואיכה") + E, None, "אֵיכָה never (Lam 1:1; the laments' reservation): the Egyptian lament words by their own sense (§15.5)", DISC | LETTERS),
     (r"(?<![א-ת])" + alt("תחת השמש", "תחת השמים") + E, None, "`תַּחַת הַשֶּׁמֶשׁ` never (Qoh 1:3): the Egyptian phrase by its own words (§15.5)", DISC | LETTERS),
-    (W + alt("מכה", "מכות", "המכה", "המכות", "מכת", "מכותיו", "נגף", "הנגף") + E, None, "מַכָּה / נֶגֶף never (the plagues of Ex 7–12, Ipuwer's famous false parallel: §15.5); the Egyptian disaster words by their own sense", DISC | LETTERS),
+    (W + alt("מכות", "המכות", "מכותיו", "נגף", "הנגף") + E, None, "מַכָּה / נֶגֶף never (the plagues of Ex 7–12, Ipuwer's famous false parallel: §15.5); the Egyptian disaster words by their own sense", DISC | LETTERS),
     (W + alt("צפרדע", "צפרדעים", "ערוב", "הערוב", "שחין", "השחין") + E, None, "the plague names never in a discourse line (Ex 8–10): §15.5", DISC),
     (W + alt("שרף", "שרפים", "השרף", "השרפים", "שרפי") + E, None, "שָׂרָף never (Num 21:6–8, Isa 6:2, 14:29, 30:6): the serpent words by their own sense", UNAS),
     (W + alt("מלאך", "מלאכים", "המלאך", "המלאכים", "מלאכי", "מלאכיו") + E, None, "מַלְאָךְ never (Gen 28:12; the netherworld corpus's reservation): wpw.tj = שָׁלִיחַ", UNAS),
@@ -1353,6 +1354,10 @@ def cmd_tr(key, a=None, b=None):
         fs = tuple(f"{NU_DIR}/{c[2]}.xml" for c in nu_chapters(key))
     elif UNITS[key][2] == "aed-UN":
         fs = tuple(dict.fromkeys(r["tid"] for r in _span(key, a, b) if r["tid"]))
+    elif UNITS[key][2] == "aed-PE":   # the Peasant's composite: R, B1, B2 (Round 10 run 3, the translator's minimal fix)
+        fs = tuple(PE_FILES.values())
+    elif UNITS[key][2] == "aed-LR":   # the letters: one AED record per letter
+        fs = tuple(dict.fromkeys(f"{LR_DIR}/{r['tid']}.xml" for r in _span(key, a, b)))
     else:
         fs = UNITS[key][3] if isinstance(UNITS[key][3], tuple) else (UNITS[key][3],)
     trs = {}

@@ -1410,7 +1410,7 @@ The letters' translators fix every other name at its first occurrence (one Hebre
 
 ### 15.3 Key terms (one Hebrew per lemma; check `lexmap <tla id>` and `grep --all` before fixing any word)
 - **Maat and its opposites** (the Peasant's whole subject): mꜣꜥ.t `אֱמֶת` (§4.1; `צֶדֶק` never, gated); jsf.t `עָוֶל`;
-  grg "lie" `שֶׁקֶר`; mḫꜣ.t "balance" `מֹאזְנַיִם` (gated: §5.2), jws "hand-balance" `פֶּלֶס` (gated), tḫ "plumb-bob" –
+  grg "lie" `כָּזָב` (corrected at the first merge: the corpus's §11.3; `שֶׁקֶר` stays ꜥḏꜣ's); mḫꜣ.t "balance" `מֹאזְנַיִם` (gated: §5.2), jws "hand-balance" `פֶּלֶס` (gated), tḫ "plumb-bob" –
   the first translator fixes it (`מִשְׁקֹלֶת` is Isa 28:17, 2 Kgs 21:13: tag it); ḥmw "steering-oar" `מָשׁוֹט־הַהֶגֶה`?
   (the translator fixes it); ꜥwꜣ "rob" `שָׁדַד` (SI B97); nmḥ `דַּל` (§4.3: `יָתוֹם` never – the Peasant's "father to the
   nmḥ, husband to the widow" (B1 62–63?) is Ps 68:6 `אֲבִי יְתוֹמִים` in the apparatus, not in the line); ḫꜣr.t `אַלְמָנָה`
@@ -1450,3 +1450,4 @@ The letters' translators fix every other name at its first occurrence (one Hebre
   `צֶדֶק`, `מִשְׁפָּט`, `שֹׁחַד`, `נָקִי` (gated everywhere).
 
 ### 15.6 Proposals merged (filled by the coordinator after each translator)
+- **15.6.1 Translator 1, PE R1.1–B1.140, merged 2026-12-20** (`16-הכפרי-צח-הלשון/project.md`, Proposals, with lemma ids). Bind the later texts: ḏd.jn sḫ.tj pn `אז אמר הכפרי הזה`; the petition heading `אז בא הכפרי הזה לעתור אליו בפעם ה־N, אומר הוא:` (sḏm.jn = `אָז`, ꜥḥꜥ.n = `וְאָז`); the vocative `רב־הבית, אדוני`, `גדול הגדולים`; Mr.w zꜣ Rnsj `בן מרו, רנסי`; spr (tla132830) `עָתַר` ("arrive" `הִגִּיעַ`), spr.w `הָעוֹתֵר`, spr.t `עֲתִירָה`; tḫ (tla173100) `מִשְׁקֹלֶת`, ḫꜣy (tla113420) `אֲנָךְ`, wdnw `מִשְׁקָל`, jws.w `פֶּלֶס`, sꜣw `קוֹרָה`; gsꜣ `נָטָה`, nnm `סָטָה`, nwdw `תְּנוּדָה`, mtj `יָשָׁר`, ꜥqꜣ `דִּיֵּק`; ḥmw (tla105300) `מָשׁוֹט־הַהֶגֶה` (PH 12,5), ḥmy `הַגַּאי`, sbn `נִסְחַף`; ꜥwꜣ `שָׁדַד`, ḫnp `חָטַף`, ḥꜥḏꜣ `בָּזַז`; grg `כָּזָב` (§11.3); jy.t `פֻּרְעָנוּת` (a split with PH's `(הרעה) הבאה`, for the finalization); jw `פֶּגַע`; mtn `דֶּרֶךְ`, wꜣ.t `אֹרַח`; ḥn.w `כְּבוּדָה`; šmꜥ `דָּגָן`; ḥqꜣ.t `חֶקָת`; hnw `הִין` [cognate: loanword, Ex 29:40; gated since this merge]. **Tool fixes (the coordinator):** `tr` reads PE (the translator's fix) and the letters; the six `שש` licensed by `6`; the blind word licensed by šp.w, the seeing gate by mꜣ.w / tla66270; `מכה` "strikes" freed (the plague gate keeps `מכות`, `נגף`). Open: ṯꜣi̯ / nḥm both `נטל` (older).
