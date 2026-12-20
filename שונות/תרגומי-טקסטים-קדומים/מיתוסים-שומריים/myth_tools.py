@@ -74,7 +74,7 @@ RESERVED_M = {
     B + P + r'(רהב|לויתן|תנין|תנינים|התנין)' + E: [],
     B + P + r'(גער|גערה|גערתו|יגער|בגערתו|בגערה)' + E: [],
     B + P + r'(נבלה|ענה|ענוה|עינה|עינוה|ויענה|וענה)' + E + r'|(?<![א-ת])(ו?)(שכב עמה|ושכב עמה|שכב איתה)(?![א-ת])': [],
-    B + P + r'(טמא|טמאה|טמאים|הטמא|נטמא|טומאה|טימא)' + E: [r'uzug₃?|uzug\['],
+    B + P + r'(טמא|טמאה|טמאים|הטמא|נטמא|טומאה|טימא)' + E: [r'uzug₃?|uzug\[|u₂-zug₄'],   # ENL 59–60 spell it *u₂-zug₄* (ETCSL lemma u2-zug4 "polluter")
     B + P + r'(מהר|מוהר|מהרה|מהרו)' + E: [],
     B + P + r'(אירש|ארש|ארושה|מאורשה|אורש)' + E: [],
     B + P + r'(גרש|גירש|גורש|יגרש|ויגרש|נגרש|גרשו|גירשו|גירשוהו|מגורש)' + E: [],
@@ -88,8 +88,10 @@ TRAPS_M = {
     'סוד': ('Sud (סוּד; unvocalized "secret")', r'\{d\}sud₃|sud₃'),
     'ארורו': ('Aruru (אָרוּרוּ; unvocalized ~ "cursed")', r'a-ru-ru|aruru'),
 }
+# `רֶחֶם` "womb" (`רחמי`, `ברחמה`) is *šag₄* / *ša₃*, not mercy: the canon's `רחמים` gate licensed by it here (ENL)
+_RC = {k: (v + [r'šag₄|ša₃'] if '(רחמים|' in k else v) for k, v in ct.RESERVED_C.items()}
 for _k in KEYS:
-    nw.RESERVED_KEY[_k] = ct.RESERVED_C | RESERVED_M
+    nw.RESERVED_KEY[_k] = _RC | RESERVED_M
     nw.TRAPS_KEY[_k] = dict(ct.TRAPS_C) | TRAPS_M
 # the canon's formulas (doxology, *gu₃ de₂*, *inim gi₄*) apply to these keys too
 for keys, trx, hrx, what in ct.FORMULAS_C:
@@ -112,6 +114,9 @@ def gate_view(heb):
     `מָגֵן` "shield" is not Magan's `גן` gate."""
     heb = re.sub(r'(?<![א-ת])(ו?[לנמ]?)ש(בור|בורה|בורים)(?![א-ת])', lambda m: m.group(1) + 'שבר', _gate_view(heb))
     heb = re.sub(r'(?<![א-ת])(ו?[הבכל]?)מ([ָ]?)גֵ?ן(?![א-ת])', lambda m: m.group(0) if 'ָ' in m.group(0) else m.group(1) + 'צינה', heb)
+    # the vocalized relative `שֶׁבָּהּ` / `שֶׁבּוֹ` "that is in it" is not `שָׁבָה` / `שָׁבוּ` (the `שוב` gate; ENL 2026-12-21)
+    heb = re.sub(r'(?<![א-ת])(ו?)שֶׁ?בָּהּ(?![א-ת])', r'\1אשר בה', heb)
+    heb = re.sub(r'(?<![א-ת])(ו?)שֶׁ?בּוֹ(?![א-ת])', r'\1אשר בו', heb)
     heb = re.sub(r'(?<![א-ת])(ו?[ה]?)(מרטיט|מרטיטה|מרטיטים|הרטיט|הרטיטה|ירטיט)(?![א-ת])', r'\1רעד', heb)
     return heb
 

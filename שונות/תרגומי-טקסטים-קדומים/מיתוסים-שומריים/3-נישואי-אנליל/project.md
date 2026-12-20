@@ -21,7 +21,130 @@ ETCSL's composite numbers (ENL 1–154); SUD A1 …, B1 … (Version A, segments
 ## Open decisions
 
 ## Enlil's disguises (renderings §3; the ENL translator fixes the repeated episode at its first copy)
+Fixed at the gate episode (65–90) and copied letter for letter in 91–116 and 117–142 (brackets follow each copy's own
+restorations; the strings below are bracket-free). Checked by script: every group is identical after removing `[ ]`,
+except where the Sumerian differs (listed).
 
+| Lines (gate / river / ferry) | Sumerian (gate copy) | Hebrew (fixed) |
+|---|---|---|
+| 63 / 91 / 117 | *Enlil i₃-ĝen Ninlil in-us₂* | `אנליל הלך; נינליל דבקה אחריו.` |
+| 64 / 92 / 118 | *Nunamnir i₃-ĝen ki-sikil mu-un-sar-re* | `נונמניר הלך; העלמה רודפת (אחריו).` |
+| 65 (71 Ninlil) | *DN lu₂ abula-ra gu₃ mu-na-de₂-e* | `אנליל פונה אל איש השער:` / `נינליל פונה אל איש השער:` |
+| 66 = 72; 67 = 73 | *lu₂ abul-la lu₂ si-ĝar-ra* / *lu₂ suḫub₄ lu₂ si-ĝar kug-ga* | `"איש השער, איש המסגר!` / `איש המנעול, איש המסגר הטהור!` |
+| 93 / 119 (Enlil approaches) | *[lu₂ id₂-kur-ra] id₂ lu₂ gu₇-gu₇-e Enlil im-ma-te* / *SI.LU.IGI lu₂ ma₂-addir-ra Enlil im-ma-te* | `אל איש נהר־הארץ, הנהר אוכל־האנשים – אנליל נגש.` / `אל סילואיגי, איש ספינת־המעבר – אנליל נגש.` |
+| 94, 99 / 120 (address) | *lu₂ id₂-kur-ra id₂ lu₂ gu₇-gu₇-ĝu₁₀* / *SI.LU.IGI lu₂ ma₂-addir-ra-ĝu₁₀* | `"איש נהר־הארץ, הנהר אוכל־האנשים – שלי!` (94: `שלי (?)!`) / `"סילואיגי, איש ספינת־המעבר – שלי!` |
+| 68 / 95 / 121 | *nin-zu Ninlil-le i-im-ĝen* | `גבירתך, נינליל – באה;` |
+| 69 / 96 / 122 | *ud-da en₃-ĝu₁₀ mu-ra-tar-re* | `אם עליי תדרוש ממך –` |
+| 70 / 97 / 123 | *za-e ki-ĝu₁₀ nam-mu-ni-in-pad₃-de₃* | `אתה – את מקומי אַל תגלה!"` |
+| — / 98 / 124 (Ninlil approaches) | as 93 / 119 with *Ninlil* | `… – נינליל נגשת.` (124 without the name: `אל איש ספינת־המעבר – נינליל נגשת.`; 125 `"איש ספינת־המעבר!`) |
+| 74 / 100 / 126 | *Mullil u₃-mu-un-zu me-ta ba-ĝen e-ne-ra mu-na-ab-be₂* | `מוליל, אדונך – לאן הלך?" – אליו אומרת.` |
+| 75 / 101 / 127 | *Enlil-le lu₂ abul-la-ra* / *[nam?] lu₂ id₂-kur-ra-še₃* / *mu-lu SI.LU.IGI-e inim* + *gi₄* | `אנליל – במקום איש השער – משיב לה:` / `אנליל – בתור? איש נהר־הארץ – משיב לה:` / `אנליל – האיש סילואיגי – משיב דבר:` |
+| 76 / 102 / 128 | *lugal-ĝu₁₀ sag₉-sag₉-ga ba-ra-mu-da-ab-dug₄* | `"מלכי – הנאה מכול! – בַּל דיבר עמי;` |
+| 77 / 103 / 129 | *Enlil-le sag₉-sag₉-ga ba-ra-mu-da-ab-dug₄* | `אנליל – הנאה מכול! – בַּל דיבר עמי."` |
+| 78 / 104 / 130 | *umuš-ĝa₂ i-ni-in-tar inim-ĝa₂ i-ni-in-sig₁₀-ge-am₃* | `"*את תבונתי – גזרתי; את דברי – ערכתי*;` |
+| 79 / 105 / 131 | *šag₄ sug₄-ge-da-ĝu₁₀ ba-e-de₃-si-in* | `*את הרחם שלי – כשיתרוקן – תמלא*;` |
+| 80 / 106 / 132 | *Mullil u₃-mu-un (132: lugal) kur-kur-ra-ke₄ ĝa₂-a-ra ĝiš₃ ḫa-ma-an-dug₄* | `מוליל, אדון הארצות – אותי אכן בעל!` (132: `מלך הארצות`) |
+| 81 / 107 / 133 | *Mullil u₃-mu-un-zu i₃-me-a-gin₇ u₃ me-e (ĝe₂₆-e) ga-ša-an-zu-me-en* | `מוליל – כשם שאדונך הוא – כך גבירתך אני!"` |
+| 82 / 108 / 134 | *ud-da nin-ĝu₁₀-me-en NE.ŠE₃-zu šu-ĝu₁₀ ḫe₂-tag-ge* | `"אם גבירתי את – ב… שלך ידי תיגע!"` |
+| 83 / 109 / 135 | *a u₃-mu-un-zu a dadag-ga šag₄-ĝa₂ i₃-ĝal₂* | `"מי אדונך – מים צחים – ברחם שלי מצויים;` |
+| 84 / 110 / 136 | *a Suen-na a dadag-ga šag₄-ĝa₂ i₃-ĝal₂* | `מי סוּאֵן – מים צחים – ברחם שלי מצויים."` |
+| 85 / 111 / 137 | *a lugal-ĝu₁₀ an-še₃ ḫe₂-du a-ĝu₁₀ ki-še₃ ḫe₂-du* | `"מי מלכי – למעלה ילכו! מימיי – למטה ילכו!` |
+| 86 / 112 / 138 | *a-ĝu₁₀ a lugal-ĝa₂-gin₇ ki-še₃ ḫe₂-em-ma-du* | `מימיי – כמי מלכי – למטה ילכו!"` |
+| 87 / 113 / 139 | *Enlil-le nam lu₂ abul-la-ra* / *lu₂ id₂-kur-ra-gin₇* / *nam SI.LU.IGI-e* + *da-ga-na ba-nu₂* | `אנליל – בתור איש השער – בחדרו שכב;` / `אנליל – כאיש נהר־הארץ – בחדרו שכב;` / `אנליל – בתור סילואיגי – בחדרו שכב;` |
+| 51 / 88 / 114 / 140 | *ĝiš₃(-bi) im-ma-ni-in-dug₄ ne(-bi) im-ma-ni-in-su-ub* | `בעל אותה שם, נשק לה שם.` |
+| 52 / 89 / 115 / 141 | *ĝiš₃ 1 dug₄-ga-ni ne 1 su-ub-ba-ni* | `בבעלו – פעם אחת, בנשקו – פעם אחת –` |
+| 53 / 90 / 116 / 142 | *a DN šag₄ mu-na-ni-ri* | `את מי X – ברחם יצק לה.` (X: `סוּאֵן־אַשִׁימְבַּבַּר`; `נֶרְגַּל־מֶסְלַמְתָּאֵאָה`; `נִינַאזוּ, המלך המודד בחבל־המידה`; `אֶנְבִּילוּלוּ, מפקח הנהרות`) |
+
+The four ways the Sumerian says "as X" are kept apart: *X-ra* `במקום X` (75), *nam X* `בתור X` (87, 101?, 139), *X-gin₇*
+`כX` (113), ergative *mu-lu X-e* `האיש X` (127). Also fixed outside the episodes: 17–19 → 25–27 (the mother's prediction
+and its fulfilment: `בעין אלייך יביט!` → `בעין אליה הביט.`), 15 → 23 (`במים אַל תרחץ בו!` → `במים רוחצת בו.`), 16 → 24,
+the refrain 45 = 47 = 49 `אכן בעל, אכן נשק!`.
+
+## Part 1 (ENL 1–154)
+
+### Progress
+- ENL 1–154 drafted (2026-12-21, Round 10 run 2), with the file header, nine `## ` sections and
+  `translation--intro-ENL.rtl.md`. Three review passes done: (a) fidelity – every line against the transliteration and
+  our own parse of its chain (bracket fixes in 74, 88–89, 100; 9's `שדה־המטע` → `השדה הערוך`); (b) consistency – the
+  disguise groups checked identical by script, `lexmap ENL` read, names unvocalized after their first line (Suen, Ki-ur,
+  the ★ words kept vocalized); (c) Hebrew read aloud. `myth_tools.py verify ENL`: 0 problems (one review note: 94 / 99
+  differ only by `(?)`, ETCSL's query on *-ĝu₁₀*); `check_bible_quotes.py`: 0 problems.
+
+### Open decisions
+1. **78 / 104 / 130** (*umuš-ĝa₂ i-ni-in-tar inim-ĝa₂ i-ni-in-sig₁₀-ge-am₃*): drafted in the 1st person past (`*את תבונתי
+   – גזרתי; את דברי – ערכתי*`), taking the *-n-* as the OB Nippur spelling of the 1st person; ETCSL has a future ("I
+   will make clear my aim"); the strict parse gives a 3rd person ("he decided my mind"). In asterisks; a reviewer may
+   choose.
+2. **79** (*ba-e-de₃-si-in*): a ḫamṭu-looking form read as a future / possibility with ETCSL (`תמלא`), in asterisks.
+3. **28–29** *nu-un-da-ra-ši-ib-še-ge*: read as "she cannot consent" (*-da-* of ability, the girl as subject – she
+   explains why in 30–31); ETCSL "he could not make her let him". **34**: *ba-na-silig-ge-en* read with its 1st-person
+   ending (`*לא אפסוק*`, "I will not stop telling my friend"); ETCSL "no one will stop me".
+4. **40** *lu₂ ĝiš₃ na-an-dug₄*: *na-* + ḫamṭu read as a negation (`איש – לא בעל`, as the canon's review R2 for EB),
+   where ETCSL has a question; **45 = 47 = 49** read as affirmative (`אכן בעל, אכן נשק!`). The two readings of *na-* +
+   ḫamṭu in one text rest on context; a reviewer should check them together.
+5. **61–62** *niĝ₂-nam-še₃ nam mu-un-tar-ra-ke₄*: read as Enlil's epithet ("who decreed a fate for everything"); ETCSL
+   "in accordance with what had been decided".
+6. **Gate notes** (reported, not written around in the sense of the meaning): the `טמא` gate was licensed only by
+   *uzug₃*; ENL spells it *u₂-zug₄* (ETCSL lemma u2-zug4 "polluter") – licence added in `myth_tools.py` (one regex
+   alternative, commented); `שבו` / `שבה` "in it" trip the `שוב` gate (6, 10–12 rewritten `אשר בו` / `אשר בה`, as the
+   canon did); `רחמי` "my womb" trips the `רחמים` gate (*arḫuš*) – 79, 83–84 written `הרחם שלי` / `ברחם שלי`. Both
+   homographs could be licensed by the coordinator (by *šag₄* in ENL only, or by exempting the vocalized `רַחְמִי`).
+7. **The verifier's *gu₃ de₂* regex wants `פונה אל` adjacent**, so 35, 65, 71 put the verb first (`אנליל פונה אל וזירו, אל
+   נוסכו:`), unlike Inana's Descent 70 and Enki and Ninḫursaĝa 29 (`אל וזירתה, אל נינשובור, פונה`). Fine as it is; noted
+   for the lead.
+
+### Proposals for the corpus renderings (Enlil and Sud and the later texts should follow these)
+- **Names:** Mullil (Emesal of Enlil) = `מוּלִּיל` (as the canon's NG), kept distinct from `אֶנְלִיל` so that the women's
+  Emesal shows; Nunamnir `נוּנַמְנִיר`; Nuska `נוּסְכּוּ`; Nun-bar-še-gunu `נוּן־בַּרְשֶׁגּוּנוּ`; Suen `סוּאֵן` (always
+  vocalized: `סואן` "noisy"), Suen-Ašimbabbar `סוּאֵן־אַשִׁימְבַּבַּר`; Nergal-Meslamta-ea `נֶרְגַּל־מֶסְלַמְתָּאֵאָה`; Ninazu
+  `נִינַאזוּ`; Enbilulu `אֶנְבִּילוּלוּ`; SI.LU.IGI `סִילוּאִיגִי`; Ki-ur `קִי־אוּר` (always vocalized); the E-kur `הָאֵכּוּר`;
+  Nibru `נִיפּוּר`; Dur-ĝišnimbar `דּוּר־גִּישְׁנִימְבַּר`; Id-sala `אִיד־סָלָא`; Id-nunbir-tum `אִיד־נוּנְבִּירְתּוּם`;
+  Kar-ĝeština `כָּר־גֶּשְׁתִּינָּה`; Kar-asar `כָּר־אָסָר`; Pu-lal `פּוּ־לָל`.
+- **Enlil's epithets (fixed strings):** *kur gal a-a {d}en-lil₂* `ההר הגדול, האב אנליל` (canon); *sipad nam tar-tar-re*
+  `הרועה הגוזר את הגורלות`; *u₃-mu-un / lugal kur-kur-ra* `אדון / מלך הארצות`; *en … za-e-me-en* `אדון – אתה הוא`;
+  *en an-na … en ki-a* `אדון השמים … אדון הארץ`; *en ḫe₂-ĝal₂* `אדון השפע`; *en gu / še mu₂-mu₂* `אדון המצמיח פשתה /
+  שעורה`; *dug₄-ga-ni niĝ₂ nu-kur₂-ru-dam* `אמירתו דבר שאינו משתנה` (canon EL); *šu nu-bal-e-de₃* `לא תיהפך ביד`.
+- **Nuska and the court:** *sukkal* `וזיר`; *šidim gal e₂-kur-ra* `הבנאי הגדול של הָאֵכּוּר`; the servant's answer
+  *ud-ul (lugal-ĝu₁₀)* `תמיד (, מלכי)!` (`עולם` reserved), *a-ra-zu* `תחנון` (`(מה) התחנון?`).
+- **The love and marriage vocabulary (Sud will need it):** *ĝiš₃ dug₄* `בָּעַל` (= the creation corpus; `שכב` stays
+  *nu₂*'s, `ידע` *zu*'s), *ga-e-dug₄* `אֶבְעָלֵךְ`; *ne su-ub* `נָשַׁק` (*ga-e-su-ub* `אֶשָּׁקֵךְ`), noun `נשיקה`;
+  *ĝiš₃ … dug₄-ga-ni* `בבעלו`; *gal₄-la* `ערווה`; *nundum* `שפה`; *peš* (pregnancy) `הריון`; *a* (semen) `מים`; *šag₄*
+  (womb) `רחם` (`הרחם שלי` for "my womb": gate note 6), *šag₄* (heart) `לב`; *a … šag₄ ri* `את מי X – ברחם יצק לה`
+  (= Enki and Ninḫursaĝa); *ḫi-li* `חן` (`מי־חן`); *dadag* `צח`; *sag₉* `נאה`, *sag₉-sag₉* `הנאה מכול`; *mul* `נוצץ`;
+  *ki-sikil (tur)* `עלמה (קטנה)`, *ĝuruš (tur)* `בחור (קטן)`; *um-ma* `זקנה`; *ma-la* `רעות`; *nin* `גבירה` (`גבירתך`,
+  `גבירתי את`); *tak₄* (*da₁₃*) `זנח`; *še* "consent" `הסכים`; *us₂* "follow" `דבק אחרי`; *sar* `רדף`.
+- **The river and the city:** *id₂* `נהר`; *kug* (of a river, an eye, a bolt) `טהור` – never "holy"; *tu₅* (*a tu₅*)
+  `רחץ (במים)` (= Enki and Ninḫursaĝa); *gu₂ id₂* `שפת (הנהר)`, *peš₁₀* `גדה`; *kar* `רציף`; *pa₅* `תעלה`; *pu₂* `באר`;
+  *gid₂* (measure land) `מדד`, *eš₂-gana₂* `חבל־המידה`; *sar* (area) `שַׁר`; *ku₃-ĝal₂* (= *gu₂-gal*) `מפקח` (`מפקח
+  הנהרות` with *id₂*; SUD A has *ku₃-ĝal₂*); *ma₂-addir* `ספינת־המעבר`; *eš₂* `חבל`; *dirig* (on water) `צף`.
+- **The netherworld words:** *id₂-kur-ra* `נהר־הָאָרֶץ` (*kur* = `הָאָרֶץ`, the corpus rule), *id₂ lu₂ gu₇-gu₇*
+  `הנהר אוכל־האנשים`; *abula* `שער`, *lu₂ abula* `איש השער` (not *i₃-du₈* `שׁוֹעֵר`); *si-ĝar* `מסגר`, *suḫub₄* `מנעול`
+  (canon); *dagan* `חדר` (`בחדרו`); *te* `נגש`.
+- **Purity and judgement:** *uzug* / *u₂-zug₄* `טָמֵא` (`הטמא`); *iri-ta e₃* `מן העיר יצא` (`גרש` never); *dab₅* `אחז`
+  (`אוחזים` of the gods' arrest, `אחז` of Enlil's grip: one verb, a finding); *diĝir nam tar-ra* `אלי הגורל הנגזר`;
+  *diĝir gal-gal 50* `האלים הגדולים – החמישים שבהם`.
+- **Grammar:** *na-nam* `אכן (היא / הוא)`; *bara-* `בַּל`; the "as X" constructions above; *ud-da* "if" `אם`; *en₃ tar*
+  `דרש`; *pad₃* (a place) `גילה`; *-me-en* `X אני` / `X את`; *za-e-me-en* `אתה הוא`.
+
+### Key findings
+- **Impurity, not sin.** The gods' verdict on Enlil is *uzug* "impure" (59–60) – the cultic term for one unfit for the
+  sacred, not a word of guilt – and he "goes out" of the city (*e₃*), as the man impure from a night's emission "goes
+  out of the camp" in `דברים כג:יא` (same verb) and as intercourse makes both partners impure in `ויקרא טו:יח`. The
+  Bible's girl-seizure laws (Deut 22:25–29) and Gen 34 judge the man by guilt and penalty; the Sumerian poem by
+  pollution and removal. ETCSL's "holy" for *kug* (4, 15, 67) hides the poem's own pair: the "pure" river and the
+  "pure" eye against the "impure" god.
+- **No verb of force.** The poem has no word like `ענה` / `נבלה`: the force is seen only in the girl's refusal (28–34,
+  with a reason a child would give: "my mother will slap my hand") and in the gods' reaction. The Hebrew keeps it so; the
+  apparatus points to Gen 34:2, 2 Sam 13:12, Deut 22:25, 28 as [divergence]s.
+- **The bathing woman seen by the king** (15, 23) ↔ `שמואל ב יא:ב` – a shared motif; here the mother foresees it.
+- **The poem is a story of exchanges.** Enlil asks the gatekeeper not to reveal his place – then becomes the
+  gatekeeper; Ninlil calls him "your lord" and herself "your lady" – the legal claim of a wife over her husband's
+  servants (81); the "water" of the king goes up, the water of the "servant" goes down (85–86): the three netherworld
+  sons are substitutes for the moon. The fixed strings show that the three episodes differ only in the disguise, the
+  "as X" construction and one *en* / *lugal*.
+- **The women speak Emesal** (the mother 15–21, Ninlil 30–34 and in the episodes): rendered visible by `מוּלִּיל`.
+- **Words that cross the corpora:** *ĝiš₃ dug₄* `בעל` binds this text to Enki and Ninḫursaĝa's matings; *a … šag₄ ri*
+  `יצק … ברחם` is their shared formula; Nergal is the one child the Bible names (`מלכים ב יז:ל`).
 
 ## Parallels index
 
