@@ -4,9 +4,9 @@ Parent session: `session_01UnH1L49T4oPpvu2fGJe72j` (title `Round10: …`), branc
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (RV4) | the Rigveda, Book 4 whole | `session_01UnH1L3gDxzEGEFRwLSXHWU` | `translation-round-10-run-1` | 2026-12-19 ≈ 07:45 UTC, range A | running |
-| 2 (SU3) | Sumerian myths of the gods (Lugal-e, Angim, Inana and Enki, Enlil and Ninlil, Enlil and Sud) | | | | waiting |
-| 3 (EG3) | the Eloquent Peasant, the Man and his Ba, Ipuwer; the Late Ramesside Letters | | | | waiting |
+| 1 (RV4) | the Rigveda, Book 4 whole | `session_01UnH1L3gDxzEGEFRwLSXHWU` | `translation-round-10-run-1` | 2026-12-19 ≈ 07:45 UTC, range A | paused 11:04 UTC at 1,474 / 2,247; resumed 2026-12-20 22:01 UTC (range B) |
+| 2 (SU3) | Sumerian myths of the gods (Lugal-e, Angim, Inana and Enki, Enlil and Ninlil, Enlil and Sud) | `session_01UnH1L44NienhDuxK67HaLw` | `translation-round-10-run-2` | 2026-12-20 22:01 UTC, range B | running |
+| 3 (EG3) | the Eloquent Peasant, the Man and his Ba, Ipuwer; the Late Ramesside Letters | `session_01UnH1L4uHobZtoJp2qLGJAy` | `translation-round-10-run-3` | 2026-12-20 22:01 UTC, range B | running |
 | 4 (HI2) | the Hittite prayers | | | | waiting |
 | 5 (AK2) | Old Babylonian hymns and prayers | | | | waiting |
 | 6 (UP2) | the Bṛhadāraṇyaka Upaniṣad whole | | | | waiting (**approved by the user 2026-12-19**) |
@@ -23,3 +23,4 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 - 2026-12-19 11:04 UTC: run 1 RUN PAUSED at range A's end – RV 4.1–4.33 drafted (1,474 / 2,247 pādas), 4.1–4.32 reviewed, verify 0 problems; branch at d44c7fa9. (Its message says 'Mon 21 Dec 22:00 UTC'; range B is Sun 20 Dec 22:00 UTC – the parent's wake-up is set for that.)
 - 2026-12-19 19:26 UTC: the Round 9 orchestrator relayed the user's "I approve" (verified in its transcript, 19:25 UTC) for UP2 and AVS1: run 6 back in the round, AVS1 added as extra run 7. No Google Drive folder named `perush-jamison` yet (checked). Order in range B: run 1 resumed + runs 2, 3; then 4, 5, 6, 7 as slots free.
 - 2026-12-19 19:39 UTC: Jamison's commentary is in the user's Google Drive (folder `perush-jamison`, id 1rB3cS0_IBYVrE0KnuTkpkGSzccJbGFNr, 17 PDFs, all ten books; checked). Passed to run 1 with its RESUME in range B (the range-B wake-up's prompt updated).
+- 2026-12-20 22:01 UTC: range B began. The parent's `rate_limit_info` was missing at the turn's start (gate: WAIT "state unknown"); the last known state was `allowed` and each child runs its own gate first, so the parent went on: run 1 resumed (with Jamison's Drive folder), runs 2 and 3 launched – three agents.
