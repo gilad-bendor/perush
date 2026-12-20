@@ -73,7 +73,7 @@
 `ná nā́nu gāny ánu nū́ gamāni`
 > "לא לא־אלך אחרי (?) – אחרי, עתה, אבוא!"
 - **פירוק:** `ná` – ná "לא", מילית ("לא"); `ná` – ná "לא", מילית ("לא"); `ánu` – ánu "לאורך, אחרי, לצד", מילת כיוון ("אחרי"); `gāni` – √gā- "ללכת, לבוא", סוביונקטיב אאוריסט פעיל 1 יחיד, סוביונקטיב ("אלך"); `ánu` – ánu "לאורך, אחרי, לצד", מילת כיוון ("אחרי"); `nú` – nú "עתה", מילית ("עתה"); `gamāni` – √gam- "לבוא", סוביונקטיב אאוריסט פעיל 1 יחיד, סוביונקטיב ("אבוא").
-- **הערות:** שלילה כפולה (*ná ná ánu gāni*): "לא אהיה מי שלא ילך אחרי(ה)". גלדנר: "Ich will nicht zurückbleiben, ich will doch nachgehen"; גרסמן: "Ich nehm' zurück das Wort, dort will ich gehn nun". הבן שהתעקש לצאת מן הצד מחליט ללכת אחרי אמו.
+- **הערות:** שלילה כפולה (*ná ná ánu gāni*): "לא אהיה מי שלא ילך אחרי(ה)". גלדנר: "Ich will nicht zurückbleiben, ich will doch nachgehen"; גרסמן: "Ich nehm' zurück das Wort, dort will ich gehn nun". הבן שהתעקש לצאת מן הצד מחליט ללכת אחרי אמו. ג'מיסון (עם גלדנר): "a double negative can instead express an emphatic positive"; WG – היסוס של הנולד.
 
 ### 3c
 `tváṣṭur gr̥hé apibat sómam índraḥ`

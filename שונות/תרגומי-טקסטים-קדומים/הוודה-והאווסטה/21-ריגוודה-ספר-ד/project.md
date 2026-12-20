@@ -881,7 +881,7 @@ was then fixed by hand.
 - **The year of Agohya** is not in 4.34–36 (only 4.33.7; Savitṛ appears in 4.34.8c without the story) – nothing to add.
 - **The sajóṣas litany** (4.34.7–8): `מתענג־יחד` / `מתענגים־יחד` seven times, as Books 7, 2, 3.
 - New words: *agrepā́* `שותי־ראשונה`; *gnā́spátnī* `גבירות־הנשים` (after 2.38.10b *gnā́spáti* `אדון־הנשים`);
-  *áṃsatra* `שריונות`; *navasū́* `פרות שהמליטו זה עתה`; *ániḥśasta* `ללא דופי` (Grassmann; Jamison "not banned" in the
+  *áṃsatra* `שריונות`; *navasū́* `פרות שהמליטו זה עתה`; *ániḥśasta* `ללא דופי` (Grassmann; Jamison "nor banned at this sacrifice" in the
   note); *kimmáya* `ממה עשויה`; *indravā́h* `נושאי־אִינְדְּרָה`; *anaśvá* `בלי סוס`; *anabhīśú* `בלי מושכות`; *tricakrá*
   `תלת־גלגלית`; *devyà* `האלוהיות` (`האֵלוּת` is *devatvá*'s, 3.60.2d); *pravā́cana* `הכרזה` (as *pravā́cya*, *supravācaná*;
   the Upaniṣads' "teaching" `הוראה` is another sense); *ávihvarant* `שאינה סוטה`; *dhyā́* `הרהור`; *sanājúr*
@@ -899,7 +899,7 @@ was then fixed by hand.
 
 ### Open decisions for the user
 - 4.34.3d *ábhūta víśve agriyótá vājāḥ*: `הייתם, כולכם, ראשונים – וגם, וָאגַ'ה!` (Geldner, Renou: "the first right");
-  Jamison tentatively a dual "the first two (Ṛbhu and Vibhvan) and you Vāja(s)". The note gives both.
+  Jamison tentatively a dual "first two [=Ṛbhu and Vibhvan] and you Vāja(s)". The note gives both.
 - 4.35.3b *sákhe ví śikṣa*: Zurich desiderative of √*śak* `עזור`; Oldenberg / Jamison √*śas* "cut it apart".
 - 4.36.8a *dhiṣáṇābhyas pári*: kept as the goddess's name in the plural `הדְּהִישַׁנוֹת` (4.34.1c); Grassmann "bowls",
   Geldner "(priestly) works".
@@ -1322,6 +1322,70 @@ Rulings left for the coordinator:
 
 Checks: `build RV4.49-58`; `verify RV4 --strict` – 0 problems, 1 repeated-line difference (4.38.7b, justified);
 `check_bible_quotes.py` on the part's 30 files – 0 problems.
+
+## Consistency pass (Round 10 run 1)
+One Hebrew per lemma across Books 7, 2, 3 and 4 (★), on the model of Book 3's pass. Method: `lexmap`, then a scratch
+script over the פירוק bullets of every `annotated-RV7.*`, `RV2.*`, `RV3.*`, `RV4.*` file (each segment tied to its Zurich
+lemma with the homonym number), the Hebrew reduced to stems (prefixes ו ה ב ל כ מ ש, `את`, inflection folded): every Book-4
+occurrence whose stem is absent from the earlier books' renderings (292 lemmas in a loose pass), or matches only a
+minority of them, was read against its line; most were inflection, particles, preverb senses and Zurich homonyms folded
+together. The reverse pass (one Book-4 Hebrew stem for several lemmas) was read the same way. Before each new word:
+`grep --all`. Jamison (`../../sources/Jamison--Rigveda-commentary/IV-9-25-26.txt`) read for the 35 lines of 4.1–4.32
+that carry italics or `(?)`; every "Jamison:" / "ג'מיסון:" quotation in the book checked by script against the file.
+**19 `>` lines changed, all in Book 4** (none in Books 7, 2, 3), each with its פירוק and notes, and the intros of 4.17,
+4.21, 4.29, 4.31 (ההקשר), 4.32; no changed line is a repeated line (F16, F17 and the `data` copies untouched). `build RV4`;
+`verify RV4 --strict`: 0 problems (the one known repeated-line difference, 4.38.7b); `check_bible_quotes.py`: 0.
+
+| Line | Before | After | Why |
+|---|---|---|---|
+| 4.16.9b, 4.29.4a | `המתחנן` | `הנזקק` | √*nādh* "be in need": `התחנן` is √*yā* 2's (§11.45); `נזקק` is free in the Vedic corpus (`grep --all`: only Akkadian and Egyptian texts) |
+| 4.17.3c | `הכה את וְרִטְרָה` | `קטל את וְרִטְרָה` | √*vadh* `קטל` (7.46.4a; 4.30.8d, 15b, 18c); Vr̥tra is killed – no "strike" sense. 4.41.4b `הנחיתו` (the vajra as object, "hurl down") kept by sense, as its note says |
+| 4.2.14d, 4.21.8d | `טובי־ההגות` | `טובי־העיון` | *sudhī́* collided with *svādhī́* `טובי־ההגות` (7.2.5a, 2.28.2b, 3.8.4d, 4.3.4b); `עיון` is free |
+| 4.30.5a | `המשתוללים` | `המתפרצים` | √*r̥ghāy* `התפרץ` (2.25.3a, 4.17.2c, 4.38.8b; *ŕ̥ghāvan* 4.24.8a); `משתולל` is *rup*'s (4.5.7d) |
+| 4.4.7d | `זה המבוקש!` | `זה החיפוש!` | *iṣṭí* `חיפוש` (Books 7, 2; 4.6.7b); `המבוקש` stays *ākāyyà*'s (4.29.5d). Jamison's "this desire will be" (= "will come true") in the note |
+| 4.30.22c | `הנעת` | `הסעת` | √*cyu* `הסיע` (2.17.3c, 2.24.2c, 2.41.10b; 4.17.5a, 16d, 4.32.18b); `הניע` is √*īr*'s |
+| 4.32.7b | `רב־הפרות` | `בעל־הפרות` | *gómant* `בעל־פרות` (Book 7; 4.32.6b) – reviewer 5a's ruling |
+| 4.32.13a | `של כל אחד ואחד` | `של (רבים) לאין ספור` | *śáśvant* `לאין ספור` (Book 7 ×10, 3.35.5c) |
+| 4.32.23c, 24c | `במסעות` | `בנסיעות` | *yā́ma* `נסיעה` (7.56.6a, 7.69.2d, 3.53.19d; 4.51.4b) |
+| 4.31.9b, 4.32.8a | `יעצרו` | `יחסמו` | √*vr̥* 1 "hold back" `חסם` (§11.45) |
+| 4.33.1a | `אני משלח` | `אני מזעיק` | √*iṣ* 1 `הזעיק` (Book 3's *iṣitá* `מוזעק`); `שילח` is √*sr̥j*'s (4.4.2d, Books 7, 2, 3) |
+| 4.21.8b | `מרווה` | `מקדם` | √*ji* 2 (*jinv*) `קידם` (2.40.3d, 3.3.7c, 4.45.3c, 4.53.7c); Jamison's 1st-sg. reading in the note |
+| 4.50.2c | `המבריקה` | `החלקלקה` | *sr̥prá* `חלקלק` (3.18.5d); `הבריק` is √*dyut*'s |
+| 4.31.12b | `במלואו` | `בשפיעה` | *párīṇas* `שפיעה` (3.24.5b) |
+| 4.33.4c | `את זוהרה,` | `את זוהרה (?),` | *bhā́sas* kept (the coordinator's ruling); the note now quotes Jamison's "I would substitute ‘dung’ here." |
+
+**Jamison spot-check (parts 1–5a).** No line changed by it; his reading or alternative added to the notes of 4.4.1a
+(*prásiti* "‘onslaught’ vel sim."), 4.4.7d, 4.5.5d (*ajanata* 2nd pl., "deep word"), 4.5.14b ("easy to counter"),
+4.6.7a (*sā́tu*), 4.18.3b (the double negative "an emphatic positive"), 4.19.7d, 4.21.5c ("aiming straight at Indra
+with hymns"), 4.21.8b, 4.22.2a (*vŕ̥ṣandhi*), 4.23.6b (*te* = the poet himself). Quotations corrected to the file:
+4.58.7a (*śūghaná* – "swift smiters" is the publ. tr., not in the file: now "this interpr. is simply a place-holder"),
+this file's part 5c section ("nor banned at this sacrifice"; "first two [=Ṛbhu and Vibhvan] and you Vāja(s)"). All
+other quotations are in the file (variants of quotation marks only: 4.36.4b, 4.42.4c).
+
+**Proposals for Books 7, 2 and 3 (not changed):**
+- √*nādh*: 2.12.6b `המתחנן`, 2.29.4b `המתחנן`, 2.33.6b `(אותי) המתחנן` → `הנזקק`, `(אותי) הנזקק`.
+- √*kr̥p*: 7.20.9b `התחנן` → `התגעגע` (§11.46; `התחנן` is √*yā* 2's).
+- *svójas*: 7.20.3c `רב־החוסן` → `טוב־החוסן` (free; *su-* `טוב־`, while `רב־` is *tuvi-*'s – 4.22.8d *tuvyójas* keeps `רב־החוסן`).
+- *nabhanyà*: 7.42.1b `של המתפרץ` collides with √*r̥ghāy* / *ŕ̥ghāvan* `התפרץ` (2.25.3a and Book 4) – another word for Book 7 (e.g. `של הבוקע`); *ŕ̥ghāvant* 3.30.3b `המתפרע` → `המתפרץ`.
+- √*vadh*: 2.42.2a `יכה` → `יקטול` (Book 7, Book 4).
+
+**Splits and collisions kept, with the reason:**
+- *dúrya* f. pl. `מגורים` (4.1.18c, 4.2.12b): `בית` is fixed for *dáma*, *duroṇá*, *gr̥há* (and *pastyā̀*), so 7.1.11c's
+  `בבתים` cannot be followed without a collision; 7.1.11c and 2.38.5a give the adjective *dúrya* `בן־הבית` (another sense).
+- *tuvyójas* `רב־החוסן` (4.22.8d): Book 7's *svójas* is the outlier (proposal above).
+- *ākāyyà* `המבוקש` (4.29.5d): now alone in it (4.4.7d moved). *dátra* `שי` / *óha* `תרומות`: settled (§11.48).
+- Through Books 7, 2, 3 themselves (Book 4 with the majority, recorded): *ūrvá* / *vrajá* `מכלאה`; *yajatá* / *yájatra*
+  `ראוי לזבח`; √*naś* / √*aś* (/ √*āp*) `השיג`; *vipaścít* `מבין־השראה` (4.36.7c) against Book 3's `חכם`, which is also
+  *dhī́ra*'s (4.36.7c has both in one pāda); *abjā́* / *r̥tajā́* `הנולד מן …` (4.40.5d = KU 5.2b, kept as the Kaṭha's).
+- By sense, said at the line: *mūrdhán* `קודקוד` (4.2.6b, a man's head; Books 7, 2, 3 `פסגה`); *prásiti* `רשת` (4.4.1a, c,
+  4.22.7d; Books 7, 2, 3 "onslaught"); *sádam* `לעולם` under *mā́* (4.12.5c; Books 7, 2, 3 `בכל עת`); *samithá* `חבירה`
+  (4.58.11c, "joining of the waters"); *ā́* √*yam* `משך` (4.22.8c, 4.32.15b); √*iṣ* 1 `מניף` (4.17.3a, 4.23.6d, the
+  brandished vajra); *trā́* (noun) `מציל` (4.24.3b, as 2.23.8b); *janyá* `שושבין` (4.38.6c); *vanúṣ* `חומד` (4.44.3c,
+  as 7.82.1c – Book 7 is split itself); *samāná* `זהה` (4.51.9a); √*śrath* `תקפח` (4.32.22c, the prohibitive of gifts);
+  *jániman* `לידה` / `דורות` (Book 3's split); √*sā* "untie" (`פרום`, `פרוק` with the harness) and the preverb senses
+  of √*ric*, √*tr̥̄*, √*vac*, √*pr̥c* (§11.47, §11.49).
+- Older collisions met, not of this book: `רחם` (*yóni* / √*mr̥ḍ*, a homograph); `כבד` (*gurú* / √*vidh* `כיבד`);
+  `עליז` (*raṇvá*, *ghŕ̥ṣvi*, *súmakha*); `זכה` (√*van* / √*san*); `לעולם` (*nú*, 7.32.5b, 4.16.20c, and *sádam* 4.12.5c).
 
 ## Parallels index
 (generated at the end of the run)

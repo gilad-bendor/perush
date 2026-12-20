@@ -159,7 +159,7 @@
 `síndhor iva prādhvané śūghanā́so`
 > כמו (מי) הנהר בדהרה – *המכים־המהירים* –
 - **פירוק:** `síndhoḥ` – síndhu- "נהר", זכר יחסת הקניין ("הנהר"); `iva` – iva "כמו", מילית ("כמו (מי)"); `prādhvané` – prādhvaná- "דהרה, מהלך קדימה", זכר יחסת המקום ("בדהרה"); `śūghanā́saḥ` – śūghaná- "מכה מהיר (?)", זכר רבים נושא ("*המכים־המהירים*").
-- **הערות:** *śūghaná* – מילה יחידאית; ג'מיסון: "swift smiters" רק כ"ממלא מקום" (גלדנר: "Wirbel"; WG: "die schwellenden Massen").
+- **הערות:** *śūghaná* – מילה יחידאית; ג'מיסון: מן *āśú* "swift" ו*ghaná* "smiter", ו"this interpr. is simply a place-holder" (גלדנר: "Wirbel"; WG: "die schwellenden Massen").
 
 ### 7b
 `vā́tapramiyaḥ patayanti yahvā́ḥ`
