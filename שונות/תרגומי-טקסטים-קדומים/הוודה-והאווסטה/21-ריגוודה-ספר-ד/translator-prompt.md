@@ -23,7 +23,7 @@ commit or run git.** Run Python as `python3 -I -B`; keep every command short-run
 3. **Per hymn:** `vedic_tools.py data RV4.<n>` → draft `21-ריגוודה-ספר-ד/annotated-RV4.<n>.rtl.md` (a `# ` title line, then
    `## ` section headings and one `### <label>` entry per pāda, as the Book 7 files) with `` `@` `` source lines → `fill` →
    `verify RV4.<n>` → `tr RV4.<n>` after drafting, for the **תרגומים** bullets (quote rank-3 wordings only from `tr`,
-   never from memory; Jamison is not on disk: never cite him) → fix → `translation--intro-RV4.<n>.rtl.md` → `build RV4.<n>`. **Save each hymn as soon as it is drafted.**
+   never from memory) and Jamison's notes (`grep -n 'IV\.<n>\.' ../sources/Jamison--Rigveda-commentary/IV-9-25-26.txt`; quote only from that file) → fix → `translation--intro-RV4.<n>.rtl.md` → `build RV4.<n>`. **Save each hymn as soon as it is drafted.**
 4. **Repeated lines:** `data` lists the identical and similar lines with the Hebrew already given – copy it exactly,
    change only what the source changes; the formulas character for character: F16 (the Vāmadeva Indra closing stanza, 8×) is fixed by translator 3 at 4.16.21 from the §5.9 draft, F17 (the Vāyu refrain 4.48) by translator 6; every later copy follows them.
 5. **Bible quotations:** print every verse first (`python3 -I ../tools/check_bible_quotes.py --show <book> "<ch> <v>"`),
@@ -58,10 +58,11 @@ lines identical; names vocalized at their first occurrence; the intros say nothi
   text on its own terms, Key parallels, Proposals for the shared renderings, Lessons for the guidelines), inserted above
   `## Parallels index`.
 - `data` and `freq` read every unit of the corpus; if a source is missing (a fresh VM), say so in your message.
-- **Jamison's commentary is not reachable** (rigvedacommentary.alc.ucla.edu answers scripts with a bot challenge, since
-  December 2026; do not try to get around it). The rank-3 check is `tr` (Griffith, Geldner, Grassmann, Elizarenkova,
-  Renou) and the dictionaries (`gra`, `mw`); say "Jamison not consulted" in your section, and never write a wording
-  "after Jamison" from memory. TITUS is unreachable too: `data` / `verify` skip the ŚB / AB / MBh / Vd units in the
+- **From 2026-12-20 (range B): Jamison's commentary on Book IV is on disk** (from the user's Google Drive; git-ignored,
+  never commit it): `../sources/Jamison--Rigveda-commentary/IV-9-25-26.txt` – `grep -n 'IV\.<n>\.' <that file>` gives
+  his notes on hymn <n>. Read it **after** forming your own reading (rank 3–4); quote him only from that file, briefly,
+  with attribution ("Jamison:"), never from memory. Parts 1–5a were drafted and reviewed without it; the consistency
+  pass checks them against it. TITUS is unreachable: `data` / `verify` skip the ŚB / AB / MBh / Vd units in the
   corpus-wide repeated-line search (a note on stderr) – harmless for Book 4.
 - **One Hebrew per lemma across Books 7, 2, 3 and 4**: `freq` first, `lexmap` for every new lemma; a deviation needs the
   source's own different sense, said at the line.
