@@ -4,7 +4,7 @@ Parent session: `session_01UnH1L49T4oPpvu2fGJe72j` (title `Round10: …`), branc
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (RV4) | the Rigveda, Book 4 whole | `session_01UnH1L3gDxzEGEFRwLSXHWU` | `translation-round-10-run-1` | 2026-12-19 ≈ 07:45 UTC, range A | paused 11:04 UTC at 1,474 / 2,247; resumed 2026-12-20 22:01 UTC (range B) |
+| 1 (RV4) | the Rigveda, Book 4 whole | `session_01UnH1L3gDxzEGEFRwLSXHWU` | `translation-round-10-run-1` | 2026-12-19 ≈ 07:45 UTC, range A | paused 11:04 UTC at 1,474 / 2,247; resumed 2026-12-20 22:01 UTC (range B); **done** 2026-12-20 23:54 UTC (58 hymns, 2,247 pādas, project 21; report `run-1.md`, commit 0338d6d8); archived |
 | 2 (SU3) | Sumerian myths of the gods (Lugal-e, Angim, Inana and Enki, Enlil and Ninlil, Enlil and Sud) | `session_01UnH1L44NienhDuxK67HaLw` | `translation-round-10-run-2` | 2026-12-20 22:01 UTC, range B | running |
 | 3 (EG3) | the Eloquent Peasant, the Man and his Ba, Ipuwer; the Late Ramesside Letters | `session_01UnH1L4uHobZtoJp2qLGJAy` | `translation-round-10-run-3` | 2026-12-20 22:01 UTC, range B | running |
 | 4 (HI2) | the Hittite prayers | | | | waiting |
@@ -25,3 +25,4 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 - 2026-12-19 19:39 UTC: Jamison's commentary is in the user's Google Drive (folder `perush-jamison`, id 1rB3cS0_IBYVrE0KnuTkpkGSzccJbGFNr, 17 PDFs, all ten books; checked). Passed to run 1 with its RESUME in range B (the range-B wake-up's prompt updated).
 - 2026-12-20 22:01 UTC: range B began. The parent's `rate_limit_info` was missing at the turn's start (gate: WAIT "state unknown"); the last known state was `allowed` and each child runs its own gate first, so the parent went on: run 1 resumed (with Jamison's Drive folder), runs 2 and 3 launched – three agents.
 - 2026-12-20 23:03 UTC: check-in – gate GO (allowed); run 1 on its last part (translator 7, RV 4.49–4.58); run 2 drafting Lugal-e part 1; run 3 merging its first proposals.
+- 2026-12-20 23:55 UTC: run 1 done; its open readings settled as drafted (alternatives in the notes); no question for the user. Gate: GO range=B agents=3 (weekly `allowed_warning` from ≈ 23:00 UTC – range B goes on). Run 4 (HI2) launched in its slot.
