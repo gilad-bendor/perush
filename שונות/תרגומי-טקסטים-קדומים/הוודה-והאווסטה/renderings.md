@@ -1003,3 +1003,8 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - √*vadh* `קטל` (Book 7; Book 2 `יכה`, 4.17 `הכה`: for the consistency pass); √*muṣāy* `בזז`; √*śnath* `דקר`; √*piṣ* `מעך`; *úttara* `גבוה` (`עליון` is *paramá*'s); *carṣaṇí* `העמים`. 4.32.16 = 3.52.3 (copied).
 - Names written by hand, for §3.1 at the run's end: Etaśa `אֵטַשָׁה`, Kulitara `קוּלִיטַרָה`, Varcin `וַרְצִ'ין`, Turvaśa `טוּרְוַשָׁה`, Yadu `יַדוּ`, Sarayu `סַרַיוּ`, Arṇa `אַרְנָה`, Citraratha `צִ'יטְרַרַתְהָה`.
 
+### 11.51 RV 4.33–4.36 (Book 4, translators 5b and 5c = parts 5b–5c, the Ṛbhu hymns; merged 2026-12-20)
+- Names `רִבְּהוּ`, `וָאגַ'ה` (also pl. *vā́jāḥ* as the name), `וִיבְּהְוַן`; *r̥bhukṣā́* `שליט־הרבהו`; *camasá* `כוס`; the Saudhanvanas `בני סוּדְהַנְוַן`; √*takṣ* `חישל`; *svadhā́* `כוח עצמי`; *víbhū* adj. `המקיף`; *ágohya* `הבלתי־נסתר`; *amr̥tatvá* `אלמוות`. The name plays go to the notes.
+- *caturdhā́* `לארבעה חלקים`; 4.36.4b copies 3.60.2b. *vipaścít* `מבין־השראה` (4.36.7c, beside *dhī́ra* `חכם`; Book 3's *vipaścít* `חכם` – for the consistency pass).
+- Jamison's commentary on Book IV on disk from 2026-12-20 (the user's Drive; git-ignored): used from part 5c on.
+
