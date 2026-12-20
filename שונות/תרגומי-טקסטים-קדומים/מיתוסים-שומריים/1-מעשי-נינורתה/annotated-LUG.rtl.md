@@ -279,10 +279,10 @@
 
 ### 37
 `{na₄}šu-u {na₄}saĝ-kal {na₄}esi {na₄}u₂-si-um {na₄}ka-gen₆-na`
-> אבן־השוּאוּ, אבן־הסגְכַּל, הדיוֹרִיט, אבן־האוּסִיוּם, אבן־הכגֵנָּה,
-- **פירוק:** `{na₄}šu-u` – אבן ה־*šu-u* ("אבן־השוּאוּ"); `{na₄}saĝ-kal` – *saĝ-kal* "ראשונה, מובחרת" ("אבן־הסגְכַּל"); `{na₄}esi` – *esi* "דיוריט" ("הדיוֹרִיט"); `{na₄}u₂-si-um` – *usium* ("אבן־האוּסִיוּם"); `{na₄}ka-gen₆-na` – *kagena* ("אבן־הכגֵנָּה").
+> אבן־השוּאוּ, אבן־הסגְכַּל, אבן־ההָבְנִים, אבן־האוּסִיוּם, אבן־הכגֵנָּה,
+- **פירוק:** `{na₄}šu-u` – אבן ה־*šu-u* ("אבן־השוּאוּ"); `{na₄}saĝ-kal` – *saĝ-kal* "ראשונה, מובחרת" ("אבן־הסגְכַּל"); `{na₄}esi` – *esi* "דיוריט" (בעץ: הָבְנֶה) ("אבן־ההָבְנִים"); `{na₄}u₂-si-um` – *usium* ("אבן־האוּסִיוּם"); `{na₄}ka-gen₆-na` – *kagena* ("אבן־הכגֵנָּה").
 - **תרגומים:** ETCSL: "The *šu*, the *saĝkal*, the *esi* (diorite), the *usium*, the *kagena* (haematite)" – כמונו.
-- **הערות:** **רשימת האבנים הראשונה**: לוחמיו של אַסַג. כל אבן מקבלת עברית אחת בכל השיר (`project.md`, "Stones and trophies"): *esi* – `דִּיּוֹרִיט` (בחוקי אוּר־נַמָּה; בגודאה `אבן־ההבנים`: פיצול, החלטה פתוחה), ושאר השמות – תעתיק, כי זיהוים לא ודאי (*kagena* כנראה המטיט, שממנו עשו משקולות: ראו 505–506). אותן אבנים יעמדו לפני נינורתה לדין (435 ואילך).
+- **הערות:** **רשימת האבנים הראשונה**: לוחמיו של אַסַג. כל אבן מקבלת עברית אחת בכל השיר (`project.md`, "Stones and trophies"): *esi* – `אבן־ההָבְנִים`, כבגודאה (אותה מלה שומרית היא גם עץ ההָבְנֶה; האבן היא כנראה דיוריט או דולריט, האבן השחורה של פסלי גודאה; בחוקי אוּר־נַמָּה `דִּיּוֹרִיט`), ושאר השמות – תעתיק, כי זיהוים לא ודאי (*kagena* כנראה המטיט, שממנו עשו משקולות: ראו 505–506). אותן אבנים יעמדו לפני נינורתה לדין (435 ואילך).
 
 ### 38
 `ur-saĝ {na₄}nu₁₁ gar₃-ra-du-um-bi iri{ki} im-ma-ab-laḫ₄`
@@ -2411,7 +2411,7 @@
 - **תרגומים:** ETCSL: "They duly praised Ninurta's father" – כמונו בתוכן.
 - **הערות:** *me-teš₂ i-i* = `שבח יעלה` (232): המשאלה של אנליל (232) מתקיימת.
 
-## 368–376: אבל נִינְמַח
+## 368–410: אבל נִינְמַח; השם נִין־חוּרְסַגָּה
 
 ### 368
 `ud-bi-a munus-ra arḫuš-a sa₂ nam-ga-mu-ni-ib₂-dug₄`
@@ -2476,1408 +2476,2308 @@
 
 ### 377
 `še-er-ma-al saĝ ma-an-ze₂-eĝ₃ dam mu-un-gub-bu-na-ĝu₁₀`
-> טרם תורגם
+> בעל הסמכות – ראש נתן לי, אשר בן־זוגי העמידו לי?;
+- **פירוק:** `še-er-ma-al` – אֵמֶסַל של nir-ĝal₂ "בעל סמכות" ("בעל הסמכות"); `saĝ ma-an-ze₂-eĝ₃` – saĝ "ראש" + ze₂-eĝ₃ (אֵמֶסַל של šum₂ "נתן"), *-ma-* "לי" ("ראש נתן לי"); `dam` – "בן־זוג" ("בן־זוגי"); `mu-un-gub-bu-na-ĝu₁₀` – gub "העמיד", marû + *-a* + *-ĝu₁₀* ("אשר … העמידו לי?"; ניתוח שלנו).
+- **תרגומים:** ETCSL: "in triumph he hurried by me, he with whom my husband made me pregnant (?)" – בתוכן קרוב; *saĝ šum₂* "נתן ראש" = מיהר (147, 162).
+- **הערות:** נאום נִינְמַח באֵמֶסַל (*še-er-ma-al*, *ze₂-eĝ₃*, *mu-ud-na*, *du₅-mu*, *ga-ša-an*): לשון הנשים והאלות של השומרית.
 
 ### 378
 `mu-ud-da-na in-ši-tu-ud ba-an-us₂ ḫur nu-mu-da-ab-ĝar-ra`
-> טרם תורגם
+> לבן־זוגי ילדתיו; נצמד (אלי), ואף פעם לא שׂם (עמי);
+- **פירוק:** `mu-ud-da-na` – אֵמֶסַל של nitalam "בן־זוג" + דטיב ("לבן־זוגי"); `in-ši-tu-ud` – tud "ילד", *-ši-* ("ילדתיו"); `ba-an-us₂` – us₂ "נצמד" ("נצמד"); `ḫur nu-mu-da-ab-ĝar-ra` – ḫur "אי־פעם" + *nu-* + ĝar ("ואף פעם לא שׂם").
+- **תרגומים:** ETCSL: "I bore him for my husband. He was close ......" – כמונו בתחילה; את סוף השורה ETCSL אינו מתרגם.
 
 ### 379
 `du₅-mu {d}mu-ul-lil₂-la₂ šu mu-un-dag i-bi₂-ni na-ma-an-il₂-la`
-> טרם תורגם
+> בן מוּלִּיל – חלף; את עיניו – אלי לא נשא."
+- **פירוק:** `du₅-mu {d}mu-ul-lil₂-la₂` – אֵמֶסַל של dumu + מוּלִּיל ("בן מוּלִּיל"); `šu mu-un-dag` – šu dag "שוטט, חלף" ("חלף"); `i-bi₂-ni` – אֵמֶסַל של igi + *-ani* ("את עיניו"); `na-ma-an-il₂-la` – *na-* שלילה + *-ma-* "אלי" + il₂ ("אלי לא נשא").
+- **תרגומים:** ETCSL: "but the son of Enlil passed by and did not lift his glance to me" – כמונו.
+- **הערות:** *na-* + ḫamṭu – כאן שלילה (כמו 64). הבן המנצח אינו מביט באמו – ועל כך היא באה אליו.
 
 ### 380
 `šul zid munus zid-de₃ ba-an-dug₄`
-> טרם תורגם
+> "העלם הנאמן!" – האשה הנאמנה אמרה,
+- **פירוק:** `šul zid` – "העלם הנאמן" ("העלם הנאמן"); `munus zid-de₃` – munus "אשה" + zid + ארגטיב ("האשה הנאמנה"); `ba-an-dug₄` – dug₄ ("אמרה").
+- **תרגומים:** ETCSL: "For the good youth -- thus the good lady said" – כמונו.
 
 ### 381
 `e₂-šu-me-ša₄ ki i-bi₂ il₂-la-ni in-ne-a-ĝen-na`
-> טרם תורגם
+> בלכתה אל האֵשׁוּמֵשָׁה, המקום אשר עיניו נשא אליו:
+- **פירוק:** `e₂-šu-me-ša₄` – האֵשׁוּמֵשָׁה, מקדש נינורתה בנִיפּוּר ("אל האֵשׁוּמֵשָׁה"); `ki i-bi₂ il₂-la-ni` – ki "מקום" + igi il₂ "נשא עין, בחר" + *-ani* ("המקום אשר עיניו נשא אליו"); `in-ne-a-ĝen-na` – ĝen + *-a* ("בלכתה").
+- **תרגומים:** ETCSL: "as she went to him in E-šu-me-ša, his chosen place" – כמונו.
+- **הערות:** האֵשׁוּמֵשָׁה = `אֵשׁוּמֵשָׁה` (הקנון).
 
 ### 382
 `gu da-an-ši-in-kud u₃-mu-un er₉-ra-še₃`
-> טרם תורגם
+> "את החוט חתכתי – אל האדון העצום;
+- **פירוק:** `gu` – "חוט" ("את החוט"); `da-an-ši-in-kud` – ku₅ "חתך" ("חתכתי"); `u₃-mu-un er₉-ra-še₃` – אֵמֶסַל של en + er₉ "עצום" + *-še₃* ("אל האדון העצום").
+- **תרגומים:** ETCSL: "I will cut the knot" – ETCSL בעתיד; בשומרית ḫamṭu (ניתוח שלנו).
+- **הערות:** *gu* = `חוט` (118). "חיתוך החוט" – אולי ניתוק הקשר שהשאיר אותה בבית; משמע הביטוי לא ודאי.
 
 ### 383
 `ga-ša-an-ĝen dili-ĝu₁₀-ne ga-an-ši-ĝen en da gi₁₆-sa-še₃`
-> טרם תורגם
+> אני, הגבירה – לבדי – אלכה אליו, אל האדון, אל צד האוצר;
+- **פירוק:** `ga-ša-an-ĝen` – אֵמֶסַל של nin + *-me-en* ("אני, הגבירה"); `dili-ĝu₁₀-ne` – dili "יחיד" + *-ĝu₁₀* ("לבדי"); `ga-an-ši-ĝen` – *ga-* + ĝen ("אלכה אליו"); `en da gi₁₆-sa-še₃` – en + da "צד" + gi₁₆-sa "אוצר" + *-še₃* ("אל האדון, אל צד האוצר").
+- **תרגומים:** ETCSL: "Now I, yes I, shall go to the presumptuous lord, to gaze upon the precious lord" – בתוכן קרוב.
+- **הערות:** *gi₁₆-sa* = `אוצר` (הקנון); *ga-* = בקשה בגוף ראשון.
 
 ### 384
 `a₂-še ĝe₂₆-e u₆ mu-na-ni-[in]-dug₄`
-> טרם תורגם
+> עתה – אני – אתפעל בו;
+- **פירוק:** `a₂-še` ("עתה"); `ĝe₂₆-e` ("אני"); `u₆ mu-na-ni-[in]-dug₄` – u₆ dug₄ "התפעל" ("אתפעל בו"; ניתוח שלנו).
+- **תרגומים:** ETCSL: "to gaze upon the precious lord" – כמונו בתוכן.
 
 ### 385
 `si sa₂ du₅-mu di-kud {d}mu-ul-lil₂-la₂`
-> טרם תורגם
+> ישר – אל הבן, הדיין של מוּלִּיל,
+- **פירוק:** `si sa₂` – "ישר" ("ישר"); `du₅-mu` ("אל הבן"); `di-kud` – "דיין" ("הדיין"); `{d}mu-ul-lil₂-la₂` ("של מוּלִּיל").
+- **תרגומים:** ETCSL: "I will go directly to him, to my son, Enlil's judge" – כמונו.
+- **הערות:** *di-kud* = `דיין` (הקנון).
 
 ### 386
 `ur-saĝ gal aĝ₂ sag₉-ga a-a-na ḫe₂-em-da-ri-am₃`
-> טרם תורגם
+> הגיבור הגדול, אשר הנאה של אביו אכן מוטל עליו!"
+- **פירוק:** `ur-saĝ gal` ("הגיבור הגדול"); `aĝ₂ sag₉-ga` – niĝ₂ "דבר" + sag₉ "נאה" ("הנאה"); `a-a-na` ("של אביו"); `ḫe₂-em-da-ri-am₃` – *ḫe₂-* + ri "הטיל" ("אכן מוטל עליו").
+- **תרגומים:** ETCSL: "the great hero, favoured by his father" – כמונו בתוכן.
 
 ### 387
 `munus-e šir₃ kug-ge-eš i₃-aĝ₂-ĝe₂₆`
-> טרם תורגם
+> האשה – בטהרה – שיר עורכת;
+- **פירוק:** `munus-e` ("האשה"); `šir₃ kug-ge-eš` – šir₃ "שיר" + kug "טהור" + *-eš* ("בטהרה – שיר"); `i₃-aĝ₂-ĝe₂₆` – aĝ₂ "מדד, ערך", marû ("עורכת").
+- **תרגומים:** ETCSL: "The lady performed the song in a holy manner" – ETCSL: "holy"; *kug* = `טהור` (הקנון).
 
 ### 388
 `{d}nin-maḫ-e en {d}nin-urta-ra mu-ni-ib-be₂`
-> טרם תורגם
+> נִינְמַח – אל האדון נינורתה – אומרת אותו.
+- **פירוק:** `{d}nin-maḫ-e` ("נִינְמַח"); `en {d}nin-urta-ra` ("אל האדון נינורתה"); `mu-ni-ib-be₂` – dug₄, marû ("אומרת אותו").
+- **תרגומים:** ETCSL: "Ninmaḫ recited it to Lord Ninurta" – כמונו.
 
 ### 389
 `igi nam-til₃-la-ka-ni mu-un-ši-in-bar gu₃ mu-na-de₂-e`
-> טרם תורגם
+> בעין החיים שלו הביט בה, פונה אליה:
+- **פירוק:** `igi nam-til₃-la-ka-ni` – igi + nam-til₃ "חיים" + גנטיב + *-ani* ("בעין החיים שלו"); `mu-un-ši-in-bar` – igi bar "הביט" ("הביט בה"); `gu₃ mu-na-de₂-e` ("פונה אליה").
+- **תרגומים:** ETCSL: "He looked at her with his life-giving looks and spoke to her" – כמונו.
+- **הערות:** "עין החיים" – מבט של רצון ומתן חיים; היפוכו של "עין המוות" של אלי העולם התחתון (ירידת אִינַנָּה).
 
 ### 390
 `munus kur-še₃ i-im-ĝen-ne-en-na-gin₇`
-> טרם תורגם
+> "אשה, מאחר שהלכת אל ההר,
+- **פירוק:** `munus` ("אשה"); `kur-še₃` ("אל ההר"); `i-im-ĝen-ne-en-na-gin₇` – ĝen + *-en* גוף שני + *-a* + *-gin₇* ("מאחר שהלכת").
+- **תרגומים:** ETCSL: "Lady, since you came to the mountains" – כמונו.
+- **הערות:** *X-a-gin₇* "מאחר ש־" – תבנית הנימוק של גזרות הגורל בשיר כולו (419–422, 438–443 ועוד), `מאחר ש…` (כבקנון, EB 33–35).
 
 ### 391
 `{d}nin-maḫ nam-ĝu₁₀-še₃ ki-bal-a mu-un-kur₉-re-en-na-gin₇`
-> טרם תורגם
+> נִינְמַח, מאחר שלמעני – אל ארץ המרי – נכנסת,
+- **פירוק:** `{d}nin-maḫ` ("נִינְמַח"); `nam-ĝu₁₀-še₃` – nam "עניין, למען" + *-ĝu₁₀* + *-še₃* ("למעני"); `ki-bal-a` ("אל ארץ המרי"); `mu-un-kur₉-re-en-na-gin₇` – kur₉ "נכנס" + *-en* + *-a* + *-gin₇* ("מאחר ש… נכנסת").
+- **תרגומים:** ETCSL: "Ninmaḫ ('Great Lady'), since you entered the rebel lands for my sake" – כמונו.
 
 ### 392
 `me₃ ni₂ ḫuš-ba ri-a-ĝa₂ la-ba-an-sud-de₃-en-na-gin₇`
-> טרם תורגם
+> מאחר שממני – המוטל באימת הקרב הנוראה – לא התרחקת,
+- **פירוק:** `me₃ ni₂ ḫuš-ba` – me₃ + ni₂ ḫuš + *-bi* + לוקטיב ("באימת הקרב הנוראה"); `ri-a-ĝa₂` – ri "הוטל" + *-a* + *-ĝu₁₀* + לוקטיב ("ממני – המוטל"); `la-ba-an-sud-de₃-en-na-gin₇` – *nu-* + sud "התרחק" + *-en* + *-a* + *-gin₇* ("מאחר ש… לא התרחקת").
+- **תרגומים:** ETCSL: "since you did not keep far from me when I was surrounded by the horrors of battle" – כמונו.
 
 ### 393
 `ur-saĝ-me-en gu-ru-um ĝar-ra-ĝa₂`
-> טרם תורגם
+> גיבור אני – הערימה אשר שׂמתי –
+- **פירוק:** `ur-saĝ-me-en` – ur-saĝ + *-me-en* "אני" ("גיבור אני"); `gu-ru-um` – "ערימה" ("הערימה"); `ĝar-ra-ĝa₂` – ĝar + *-a* + *-ĝu₁₀* + לוקטיב ("אשר שׂמתי").
+- **תרגומים:** ETCSL: "let the name of the pile which I, the hero, have piled up" – כמונו.
+- **הערות:** *gu-ru-um* = `ערימה` (349): ערימת האבנים שבנה מצבא אַסַג.
 
 ### 394
 `ḫur-saĝ mu-bi ḫe₂-em za-e nin-bi ḫe₂-em`
-> טרם תורגם
+> 'רכס' – שמה יהי, ואת – גבירתה תהיי!
+- **פירוק:** `ḫur-saĝ` – "רכס" ("'רכס'"); `mu-bi ḫe₂-em` ("שמה יהי"); `za-e` ("ואת"); `nin-bi` – nin "גבירה" + *-bi* ("גבירתה"); `ḫe₂-em` ("תהיי").
+- **תרגומים:** ETCSL: "be 'Mountain' (*ḫursaĝ*) and may you be its lady (*nin*)" – כמונו.
+- **הערות:** **מוצא שמה של נִין־חוּרְסַגָּה**: *nin* "גבירה" + *ḫur-saĝ* "רכס" = "גבירת הרכס". *ḫur-saĝ* = `רכס` (הקנון), ולכן השם המתורגם נשמע בעברית: "רכס" – ו"גבירתו". נינורתה, הבן, נותן לאמו את שמה – היפוך של סדר הדורות. האם האלה נעשית אלת ההרים (`../renderings.md` §1: `נִין־חוּרְסַגָּה`).
 
 ### 395
 `i₃-ne-eš₂ nam tar-ra {d}nin-urta-ka`
-> טרם תורגם
+> עתה, בגורל שגזר נינורתה,
+- **פירוק:** `i₃-ne-eš₂` ("עתה"); `nam tar-ra` – nam tar + *-a* ("בגורל שגזר"); `{d}nin-urta-ka` – נינורתה + גנטיב + לוקטיב ("נינורתה").
+- **תרגומים:** ETCSL: "now that is the destiny decreed by Ninurta" – כמונו בתוכן.
+- **הערות:** **שורת הגזרה הקבועה** (`project.md`): חוזרת אחרי כל גזרה (433, 461, 510, 607).
 
 ### 396
 `ud-da {d}nin-ḫur-saĝ-ĝa₂ di-še₃ ur₅ ḫe₂-en-na-nam-ma-am₃`
-> טרם תורגם
+> ביום – 'נִין־חוּרְסַגָּה' לאמור – כך יהי לו!
+- **פירוק:** `ud-da` – ud + לוקטיב ("ביום"); `{d}nin-ḫur-saĝ-ĝa₂` ("'נִין־חוּרְסַגָּה'"); `di-še₃` – dug₄ + *-še₃* ("לאמור"); `ur₅ ḫe₂-en-na-nam-ma-am₃` ("כך יהי לו").
+- **תרגומים:** ETCSL: "Henceforth people shall speak of Ninḫursaĝa. So be it" – כמונו.
+- **הערות:** הנוסחה `– כך יהי לו!` (181).
 
 ### 397
 `šag₄-tum₂-bi šim ḫa-ra-an-mu₂`
-> טרם תורגם
+> נאותיה – בושם יצמיחו לך!
+- **פירוק:** `šag₄-tum₂-bi` – šag₄-tum₂ "נאות מרעה" + *-bi* ("נאותיה"); `šim` – "בושם" ("בושם"); `ḫa-ra-an-mu₂` – *ḫe₂-* + *-ra-* "לך" + mu₂ "הצמיח" ("יצמיחו לך").
+- **תרגומים:** ETCSL: "Let its meadows produce herbs for you" – כמונו.
+- **הערות:** ברכות ההר (397–405) – תוצרת ההרים שמסופוטמיה קיבלה מהם: בשמים, יין, עצי בנייה, מתכות, ציד.
 
 ### 397A
 `[X]-⸢tum₂⸣-bi ŠIM LA₂ LA? […]`
-> טרם תורגם
+> […] שלה … […]
+- **פירוק:** `[X]-⸢tum₂⸣-bi` ("[…] שלה"); `ŠIM LA₂ LA? […]` ("… […]").
+- **תרגומים:** ETCSL אינו מתרגם.
 
 ### 398
 `gu₂-gu₂-bi lal₃ ĝeštin ḫa-ra-an-mu₂`
-> טרם תורגם
+> מורדותיה – דבש ויין יצמיחו לך!
+- **פירוק:** `gu₂-gu₂-bi` – gu₂ "צוואר, מורד", מוכפל + *-bi* ("מורדותיה"); `lal₃ ĝeštin` – "דבש, יין" ("דבש ויין"); `ḫa-ra-an-mu₂` ("יצמיחו לך").
+- **תרגומים:** ETCSL: "Let its slopes produce honey and wine for you" – כמונו.
+- **הקבלה:** [equivalent] `יִטְּפוּ הֶהָרִים עָסִיס` (יואל ד:יח) – ההרים המוציאים יין ומתיקות בברכה. מוטיב משותף.
 
 ### 399
 `{ĝiš}erin {ĝiš}šu-ur₂-men₂ {ĝiš}za-ba-lum {ĝiš}taškarin du₈-du₈-bi ḫa-ra-an-mu₂`
-> טרם תורגם
+> ארז, ברוש, עַרְעָר, תאשור – על גבעותיה יצמיחו לך!
+- **פירוק:** `{ĝiš}erin` ("ארז"); `{ĝiš}šu-ur₂-men₂` ("ברוש"); `{ĝiš}za-ba-lum` – "ערער" ("עַרְעָר"); `{ĝiš}taškarin` ("תאשור"); `du₈-du₈-bi` – du₈ "גבעה", מוכפל + *-bi* ("על גבעותיה"); `ḫa-ra-an-mu₂` ("יצמיחו לך").
+- **תרגומים:** ETCSL: "Let its hillsides grow cedars, cypress, juniper and box for you" – כמונו.
+- **הקבלה:** [equivalent] `בְּרוֹשׁ תִּדְהָר וּתְאַשּׁוּר יַחְדָּו` (ישעיהו מא:יט) – רשימת עצי היוקרה של ההרים; *taškarin* = `תאשור` (הקנון) ו־*erin* = `אֶרֶז` [cognate]. מוטיב משותף.
+- **הערות:** *šu-ur₂-men* = `ברוש` (הקורפוסים).
 
 ### 400
 `kiri₆-gin₇ niĝ₂-sa-ḫa šu ḫu-mu-ra-ni-ib-tag`
-> טרם תורגם
+> כגן – פרי לך יקשט!
+- **פירוק:** `kiri₆-gin₇` – kiri₆ "גן" + *-gin₇* ("כגן"); `niĝ₂-sa-ḫa` – "פרי" ("פרי"); `šu ḫu-mu-ra-ni-ib-tag` – šu tag "קישט" + *ḫe₂-* + *-ra-* ("לך יקשט").
+- **תרגומים:** ETCSL: "Let it make abundant for you ripe fruits, as a garden" – כמונו בתוכן.
+- **הערות:** *šu tag* "נגע ביד" = קישט (הקנון, *šer-kan₂ dug₄* `קישט`).
 
 ### 401
 `ḫur-saĝ-e ir nam-diĝir-ra ḫu-mu-ra-an-[gu]-ul-gu₂?-e`
-> טרם תורגם
+> הרכס – ריח של אלוהות ירבה לך!
+- **פירוק:** `ḫur-saĝ-e` ("הרכס"); `ir nam-diĝir-ra` – ir "ריח" + nam-diĝir "אלוהות" + גנטיב ("ריח של אלוהות"); `ḫu-mu-ra-an-[gu]-ul-gu₂?-e` – gu-ul "הגדיל" + *ḫe₂-* ("ירבה לך").
+- **תרגומים:** ETCSL: "Let the mountain supply you richly with divine perfumes" – כמונו.
+- **הערות:** *nam-diĝir* = `אלוהות` (הקנון).
 
 ### 402
 `kug-sig₁₇ kug-babbar ḫu-mu-ra-ab-bal-e ḪI.IB.LAL₃ ḫu-mu-ra-ab-ak`
-> טרם תורגם
+> זהב וכסף – יחפור לך; … – יעשה לך!
+- **פירוק:** `kug-sig₁₇ kug-babbar` – "זהב, כסף" ("זהב וכסף"); `ḫu-mu-ra-ab-bal-e` – bal "חפר" ("יחפור לך"); `ḪI.IB.LAL₃` – מלה לא ידועה ("…"); `ḫu-mu-ra-ab-ak` ("יעשה לך").
+- **תרגומים:** ETCSL: "Let it mine gold and silver for you, make ...... for you" – כמונו.
 
 ### 403
 `urud nagga ḫu-mu-ra-ab-zal-le gun₂-bi ḫu-mu-ra-an-ak`
-> טרם תורגם
+> נחושת ובדיל – יזרים לך; את מִסָּהּ – יעשה לך!
+- **פירוק:** `urud nagga` – "נחושת, בדיל" ("נחושת ובדיל"); `ḫu-mu-ra-ab-zal-le` – zal "זרם, חלף" ("יזרים לך"); `gun₂-bi` – gun₂ "מס, משא" + *-bi* ("את מִסָּהּ"); `ḫu-mu-ra-an-ak` ("יעשה לך").
+- **תרגומים:** ETCSL: "Let it smelt copper and tin for you, make its tribute for you" – כמונו בתוכן.
+- **הערות:** *urud* `נחושת`, *nagga* `בדיל` (גודאה).
 
 ### 404
 `kur-[re] maš₂-anše ḫa-ra-ab-lu-e`
-> טרם תורגם
+> ההר – בהמות ירבה לך!
+- **פירוק:** `kur-[re]` ("ההר"); `maš₂-anše` ("בהמות"); `ḫa-ra-ab-lu-e` – lu "רבה" + *ḫe₂-* ("ירבה לך").
+- **תרגומים:** ETCSL: "Let the mountains make wild animals teem for you" – כמונו.
 
 ### 405
 `ḫur-saĝ-e niĝ₂-ur₂-4-e numun ḫa-ra-ni-ib-i-i`
-> טרם תורגם
+> הרכס – את זרע ההולכים על ארבע יוציא לך!
+- **פירוק:** `ḫur-saĝ-e` ("הרכס"); `niĝ₂-ur₂-4-e` – "ההולכים על ארבע" ("ההולכים על ארבע"); `numun` ("את זרע"); `ḫa-ra-ni-ib-i-i` – i "הוציא" + *ḫe₂-* ("יוציא לך").
+- **תרגומים:** ETCSL: "Let the mountain increase the fecundity of quadrupeds for you" – כמונו.
+- **הערות:** *niĝ₂-ur₂-4* = `ההולכים על ארבע` (הקנון).
 
 ### 406
 `za-e nin-me-en i₃-da-sa₂-sa₂-a an-gin₇ ni₂ ḫuš gur₃-ru`
-> טרם תורגם
+> את – גבירה את – המשתווה כאַן, טעונת אימה נוראה,
+- **פירוק:** `za-e nin-me-en` – za-e "את" + nin + *-me-en* ("את – גבירה את"); `i₃-da-sa₂-sa₂-a` – sa₂ "השתווה" + *-a* ("המשתווה"); `an-gin₇` ("כאַן"); `ni₂ ḫuš gur₃-ru` – ni₂ ḫuš + guru₃ "טעון" ("טעונת אימה נוראה").
+- **תרגומים:** ETCSL: "You, O Queen, become equal to An, wearing a terrifying splendour" – כמונו.
+- **הערות:** *X-me-en* בפנייה = `X את` (הקנון, IB). *ni₂ gur₃* = `טעון־אימה` (הקנון).
 
 ### 407
 `diĝir maḫ inim dirig-ge ḫul gig`
-> טרם תורגם
+> האלה הנשגבה, השונאת דבר מופרז,
+- **פירוק:** `diĝir maḫ` ("האלה הנשגבה"); `inim dirig-ge` – inim "דבר" + dirig "עודף" ("דבר מופרז"); `ḫul gig` – "שנא" ("השונאת").
+- **תרגומים:** ETCSL: "Great goddess who detests boasting" – כמונו.
+- **הערות:** *ḫul gig* = `שנא` (הקנון).
 
 ### 408
 `munus zid nin-ḫur-saĝ ki-sikil`
-> טרם תורגם
+> האשה הנאמנה, נִין־חוּרְסַגָּה, העלמה,
+- **פירוק:** `munus zid` ("האשה הנאמנה"); `nin-ḫur-saĝ` ("נִין־חוּרְסַגָּה"); `ki-sikil` – "עלמה" ("העלמה").
+- **תרגומים:** ETCSL: "good lady, maiden Ninḫursaĝa" – כמונו.
+- **הערות:** *ki-sikil* = `עלמה` (`../renderings.md` §2).
 
 ### 409
 `{d}nin-tur₅ a₂ sed-bi dab₅-be₂-še₃`
-> טרם תורגם
+> נִינְתּוּר – לאחוז בעת הקֹר –
+- **פירוק:** `{d}nin-tur₅` – נִינְתּוּר ("נִינְתּוּר"); `a₂ sed-bi` – a₂ "עת" + sed₄ "קר" + *-bi* ("בעת הקֹר"); `dab₅-be₂-še₃` – dab₅ + *-ed* + *-še₃* ("לאחוז").
+- **תרגומים:** ETCSL: "Nintur, ...... approach me" – ETCSL אינו מתרגם את רוב השורה; *a₂ sed₄* = `עת הקֹר` (הקנון).
+- **הערות:** נִינְתּוּר ("גבירת הבקתה", אלת הלידה) – שם נוסף של נִין־חוּרְסַגָּה (`נִינְתּוּר`, הקנון).
 
 ### 410
 `te-e-mu-da nin me maḫ ma-ra-an-šum₂ za-e ḫe₂-em-il₂-e`
-> טרם תורגם
+> קרבי אלי! גבירה, הַ־מֶה נשגבים נתתי לך – את אכן תתנשאי!"
+- **פירוק:** `te-e-mu-da` – te "קרב", ציווי ("קרבי אלי"); `nin` ("גבירה"); `me maḫ` ("הַ־מֶה נשגבים"); `ma-ra-an-šum₂` – šum₂, *-ra-* "לך" ("נתתי לך"); `za-e ḫe₂-em-il₂-e` – za-e + *ḫe₂-* + il₂ "נישא", marû ("את אכן תתנשאי").
+- **תרגומים:** ETCSL: "approach me. Lady, I have given you great powers: may you be exalted" – כמונו.
+
+## 411–434: אבן־האוּ
 
 ### 411
 `en-e kur-ra nam mu-ni-in-tar-re du-ni eš₃ nibru{ki}-a`
-> טרם תורגם
+> האדון – להר גורל גוזר; בלכתו במקדש נִיפּוּר,
+- **פירוק:** `en-e` ("האדון"); `kur-ra` ("להר"); `nam mu-ni-in-tar-re` – nam tar, marû ("גורל גוזר"); `du-ni` – ĝen + *-ani* ("בלכתו"); `eš₃ nibru{ki}-a` – eš₃ "מקדש" + נִיפּוּר + לוקטיב ("במקדש נִיפּוּר").
+- **תרגומים:** ETCSL: "While the lord was fixing the destiny of the mountains, as he walked about in the sanctuary of Nibru" – כמונו.
+- **הערות:** *eš₃* = `מקדש` (הקנון).
 
 ### 412
 `munus zid me-ni me dirig-ga nin nagar šag₄-ga`
-> טרם תורגם
+> האשה הנאמנה, אשר הַ־מֶה שלה עולים על כל הַ־מֶה, הגבירה, נגרת־הרחם,
+- **פירוק:** `munus zid` ("האשה הנאמנה"); `me-ni me dirig-ga` – me + *-ani* + me + dirig "עלה על" ("אשר הַ־מֶה שלה עולים על כל הַ־מֶה"); `nin` ("הגבירה"); `nagar šag₄-ga` – nagar "נגר" + šag₄ "בטן, רחם" + גנטיב ("נגרת־הרחם").
+- **תרגומים:** ETCSL: "the good lady whose powers excel all powers, Lady-creatrix-of-the-womb" – כמונו.
+- **הקבלה:** [equivalent] `תְּסֻכֵּנִי בְּבֶטֶן אִמִּי` (תהלים קלט:יג) – אלוהות המעצבת את הוולד ברחם כאומן. מוטיב משותף.
+- **הערות:** *nagar* = `נגר` (הקנון); `רחם` – לפי *šag₄* (`../renderings.md` §5.1). אלת הלידה כנגרית המעצבת את העובר.
 
 ### 413
 `{d}a-ru-ru nin₉ gal {d}en-lil₂-la₂ gaba-na ba-e-gub`
-> טרם תורגם
+> אָרוּרוּ, אחותו הגדולה של אנליל, לפניו עמדה:
+- **פירוק:** `{d}a-ru-ru` – אָרוּרוּ ("אָרוּרוּ"); `nin₉ gal` – nin₉ "אחות" + gal ("אחותו הגדולה"); `{d}en-lil₂-la₂` ("של אנליל"); `gaba-na ba-e-gub` – gaba "חזה" + *-ani* + לוקטיב + gub ("לפניו עמדה").
+- **תרגומים:** ETCSL: "Aruru, Enlil's elder sister, stood before him" – כמונו.
+- **הערות:** אָרוּרוּ – שם שלישי של אותה אלה (`אָרוּרוּ`, תמיד מנוקד: מלכודת "ארור"). שלושה שמות בשלוש שורות (408–413) – נִין־חוּרְסַגָּה, נִינְתּוּר, אָרוּרוּ: הזדהות האלות בתיאולוגיה של נִיפּוּר.
 
 ### 414
 `ur-saĝ gal ur-saĝ ug₅-ga-za`
-> טרם תורגם
+> "גיבור גדול – הגיבורים ההרוגים שלך –
+- **פירוק:** `ur-saĝ gal` ("גיבור גדול"); `ur-saĝ ug₅-ga-za` – = 128 ("הגיבורים ההרוגים שלך").
+- **תרגומים:** ETCSL: "Great hero" – כמונו.
 
 ### 415
 `u₃-mu-un a-a-ni-gin₇ dug₄-ga-ni nu-kur₂-ru na-aĝ₂ nu-um-mi-tar`
-> טרם תורגם
+> האדון, אשר אמירתו – כשל אביו – אינה משתנה: גורל לא גזרת (להם)!"
+- **פירוק:** `u₃-mu-un` – אֵמֶסַל של en ("האדון"); `a-a-ni-gin₇` ("כשל אביו"); `dug₄-ga-ni nu-kur₂-ru` – = 25 ("אשר אמירתו … אינה משתנה"); `na-aĝ₂ nu-um-mi-tar` – na-aĝ₂ (אֵמֶסַל של nam) + *nu-* + tar ("גורל לא גזרת").
+- **תרגומים:** ETCSL: "you have not fixed the destinies of the warriors that you have slain" – כמונו.
+- **הערות:** אָרוּרוּ מעוררת את המשפט: הגורל של האבנים עוד לא נקבע – מכאן "משפט האבנים" (416–644).
 
 ### 416
 `en-e {na₄}u₂-e gu₃ ba-de₂-e in-di₃ bi₂-ib-kur-ku`
-> טרם תורגם
+> האדון פונה אל אבן־האוּ; את שבילה *קבע*;
+- **פירוק:** `en-e` ("האדון"); `{na₄}u₂-e` – אבן ה־*u₂* ("אל אבן־האוּ"); `gu₃ ba-de₂-e` ("פונה"); `in-di₃` – "שביל, אורח" ("את שבילה"); `bi₂-ib-kur-ku` – פועל לא ברור ("*קבע*").
+- **תרגומים:** ETCSL: "The lord then addressed the *u* stone. He defined (?) its typical behaviour" – כמונו.
+- **הערות:** **האבן הראשונה**. *{na₄}u₂* – "אבן־הצמח"? (ETCSL: "אמרי"?); `אבן־האוּ` בתעתיק (`project.md`, טבלת האבנים). *in-di₃* = `שביל` (הקנון).
 
 ### 417
 `en ib₂-ba kalam-ma inim mu-na-ni-ib-be₂`
-> טרם תורגם
+> האדון – בזעף, בארץ – דבר אומר לה;
+- **פירוק:** `en` ("האדון"); `ib₂-ba` – ib₂ "זעף" + לוקטיב ("בזעף"); `kalam-ma` ("בארץ"); `inim mu-na-ni-ib-be₂` ("דבר אומר לה").
+- **תרגומים:** ETCSL: "The lord spoke to it in anger in the Land" – כמונו.
+- **הערות:** שורת פתיחה קבועה של הקללות (523, 544, 601; `project.md`).
 
 ### 418
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ aš₂ im-mi-ib₂-sar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, מקלל:
+- **פירוק:** `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄` ("נינורתה, בן אנליל"); `aš₂ im-mi-ib₂-sar-re` – aš₂ sar "קילל", marû ("מקלל").
+- **תרגומים:** ETCSL: "Ninurta son of Enlil cursed it" – כמונו.
+- **הערות:** נוסחת הקללה הקבועה (481, 524, 545); נוסחת הברכה – `נינורתה, בן אנליל, גוזר לה גורל:` (437 ואילך).
 
 ### 419
 `{na₄}u₂ kur-ra ma-an-zig₃-ge-en-na-gin₇`
-> טרם תורגם
+> "אבן־האוּ, מאחר שבהר קמת עלי,
+- **פירוק:** `{na₄}u₂` ("אבן־האוּ"); `kur-ra` ("בהר"); `ma-an-zig₃-ge-en-na-gin₇` – zig₃ "קם" + *-ma-* "עלי" + *-en* + *-a* + *-gin₇* ("מאחר ש… קמת עלי").
+- **תרגומים:** ETCSL: "*U* stone (emery), since you rose against me in the mountains" – כמונו; הזיהוי של ETCSL (אמרי) – לא ודאי.
 
 ### 420
 `šu sig₁₀-ge₅-ĝu₁₀-še₃ mu-e-gib-ba-gin₇ (*2 mss. have instead:* mu-e-dab₅-ba-gin₇)`
-> טרם תורגם
+> מאחר שלשלוח בי יד – לרוחב (דרכי) שכבת,
+- **פירוק:** `šu sig₁₀-ge₅-ĝu₁₀-še₃` – šu sig₁₀ "שלח יד, תפס" + *-ĝu₁₀* + *-še₃* ("לשלוח בי יד"); `mu-e-gib-ba-gin₇` – gib "שכב לרוחב, חסם" + *-a* + *-gin₇* ("מאחר ש… לרוחב שכבת"; שני כתבי יד: *mu-e-dab₅-ba-gin₇* "מאחר שאחזת").
+- **תרגומים:** ETCSL: "since you barred the way (2 mss.: seized me) so as to detain me" – כמונו.
 
 ### 421
 `nam ug₅-ge-ĝu₁₀ ba-e-kud-da-gin₇`
-> טרם תורגם
+> מאחר שאררת אותי למוות,
+- **פירוק:** `nam ug₅-ge-ĝu₁₀` – nam + ug₅ "מוות" + *-ĝu₁₀* ("אותי למוות"); `ba-e-kud-da-gin₇` – ku₅ "חתך" + *-a* + *-gin₇* ("מאחר שאררת").
+- **תרגומים:** ETCSL: "since you swore to put me to death" – בתוכן קרוב.
+- **הערות:** *nam … kud* = `ארר` (הקנון, IB): "לחתוך גורל" – לקלל.
 
 ### 422
 `en {d}nin-urta-me-en ki-tuš maḫ-ĝa₂ ba-e-ḫu-luḫ-en-na-gin₇`
-> טרם תורגם
+> מאחר שאותי – האדון נינורתה אני – במושבי הנשגב הבהלת,
+- **פירוק:** `en {d}nin-urta-me-en` – + *-me-en* "אני" ("האדון נינורתה אני"); `ki-tuš maḫ-ĝa₂` – ki-tuš "מושב" + maḫ + *-ĝu₁₀* + לוקטיב ("במושבי הנשגב"); `ba-e-ḫu-luḫ-en-na-gin₇` – ḫu-luḫ "הבהיל" + *-en* + *-a* + *-gin₇* ("מאחר ש… הבהלת").
+- **תרגומים:** ETCSL: "since you frightened me, Lord Ninurta, on my great throne" – כמונו.
 
 ### 423
 `kalag-ga šul e₂-ĝar₈ tuku dirig-ga-me-en alan-zu ḫe₂-em-ta-be₄`
-> טרם תורגם
+> חזק, עלם בעל קיר, העולה על כל אתה – פסלך יפחת!
+- **פירוק:** `kalag-ga` ("חזק"); `šul e₂-ĝar₈ tuku` – šul "עלם" + e₂-ĝar₈ "קיר" + tuku ("עלם בעל קיר"); `dirig-ga-me-en` – dirig + *-a* + *-me-en* ("העולה על כל אתה"); `alan-zu` – alan "פסל, דמות גוף" + *-zu* ("פסלך"); `ḫe₂-em-ta-be₄` – *ḫe₂-* + be₄ "פחת" ("יפחת").
+- **תרגומים:** ETCSL: "you are powerful, a youth of outstanding strength: may your size be diminished" – כמונו בתוכן.
+- **הערות:** *alan* = `פסל` (31). *X-me-en* בפנייה = `X אתה`. *ḫe₂-* + marû = משאלה – כאן קללה.
 
 ### 424
 `piriĝ gal usu-bi-ta nir-ĝal₂-la-am₃ ḫe₂-me-ze-er-ze-re-de₃`
-> טרם תורגם
+> לביא גדול, הבוטח בעוצמתו – יתלוש אותך!
+- **פירוק:** `piriĝ gal` ("לביא גדול"); `usu-bi-ta` ("בעוצמתו"); `nir-ĝal₂-la-am₃` – nir ĝal₂ "בטח" + *-a* + הקופולה ("הבוטח"); `ḫe₂-me-ze-er-ze-re-de₃` – ze₂-er "תלש", מוכפל + *ḫe₂-* ("יתלוש אותך").
+- **תרגומים:** ETCSL: "A mighty lion, confident in its strength, will tear you into pieces" – כמונו.
+- **הערות:** *nir ĝal₂* (פועל) = `בטח` (הקנון); *ze₂-er* = `תלש` (292).
 
 ### 425
 `usu-tuku a-gar₅-re (*1 ms. has instead:* e₂-ĝar₈-še₃) šu ḫe₂-gid₂-de₃`
-> טרם תורגם
+> בעל העוצמה – (כ)עופרת? – יד ימשוך (בך)!
+- **פירוק:** `usu-tuku` – "בעל העוצמה" ("בעל העוצמה"); `a-gar₅-re` – a-gar₅ "עופרת" (לפי ETCSL) ("(כ)עופרת?"; כתב יד אחד: *e₂-ĝar₈-še₃* "אל הקיר"); `šu ḫe₂-gid₂-de₃` – šu gid₂ "משך ביד" + *ḫe₂-* ("יד ימשוך").
+- **תרגומים:** ETCSL: "the strong man will fling you in his hand in combat (1 ms.: for strength)" – ETCSL קורא את *a-gar₅* אחרת; אנו לפי הלמה של ETCSL ומסמנים.
 
 ### 426
 `ĝuruš {na₄}u₂ šeš-zu zid₂-gin₇ ḫe₂-me-dub-bu-ne`
-> טרם תורגם
+> בחור, אבן־האוּ – אחיך יצברו אותך כקמח!
+- **פירוק:** `ĝuruš` – "בחור" ("בחור"); `{na₄}u₂` ("אבן־האוּ"); `šeš-zu` – šeš "אח" + *-zu* ("אחיך"); `zid₂-gin₇` ("כקמח"); `ḫe₂-me-dub-bu-ne` – dub "צבר", marû רבים + *ḫe₂-* ("יצברו אותך").
+- **תרגומים:** ETCSL: "Young *u* stone, your brothers will heap you up like flour" – כמונו.
+- **הערות:** *ĝuruš* = `בחור` (הקנון). כמו אַסַג שנצבר כקמח (296) – האבנים נענשות בגורלו של מנהיגן.
 
 ### 427
 `li-li-a-zu šu ḫa-ba-ab-zig₃-ge-en ad₆-ba zu₂ e₃-ni-ib`
-> טרם תורגם
+> על צאצאיך – יד תרים; בפגריהם – שן הוצא!
+- **פירוק:** `li-li-a-zu` – "צאצאיך?" + *-zu* ("על צאצאיך"); `šu ḫa-ba-ab-zig₃-ge-en` – šu zig₃ "הרים יד" + *ḫe₂-* + *-en* ("יד תרים"); `ad₆-ba` – ad₆ "פגר" + *-bi* + לוקטיב ("בפגריהם"); `zu₂ e₃-ni-ib` – zu₂ "שן" + e₃, ציווי ("שן הוצא").
+- **תרגומים:** ETCSL: "You will lift your hand against your offspring, sink your teeth into their corpses" – כמונו.
+- **הערות:** אבן הליטוש תשחק את בני מינה – תיאור של אבן משחזת.
 
 ### 428
 `ĝuruš-me-en gu₃ de₂-zu ḫe₂-ĝal₂ GAN.SUM-gin₇ ḫe₂-til-e`
-> טרם תורגם
+> בחור אתה – צעקתך אכן תהיה; כ… – תכלה!
+- **פירוק:** `ĝuruš-me-en` ("בחור אתה"); `gu₃ de₂-zu` – gu₃ de₂ (שם) + *-zu* ("צעקתך"); `ḫe₂-ĝal₂` ("אכן תהיה"); `GAN.SUM-gin₇` – מלה לא ידועה + *-gin₇* ("כ…"); `ḫe₂-til-e` – til "כלה" + *ḫe₂-* ("תכלה").
+- **תרגומים:** ETCSL: "You, young man, though you may cry out, will end as ......." – כמונו.
 
 ### 429
 `am gal lu₂ šar₂-re gaz-za-gin₇ niĝ₂-ba-bi ĝar-ra`
-> טרם תורגם
+> כראם גדול שרבבה הרגוהו – למנות תושׂם!
+- **פירוק:** `am gal` ("כראם גדול"); `lu₂ šar₂-re` – lu₂ + šar₂ "רבבה" + ארגטיב ("שרבבה"); `gaz-za-gin₇` – gaz "הרג" + *-a* + *-gin₇* ("הרגוהו"); `niĝ₂-ba-bi ĝar-ra` – niĝ₂-ba "מנה, מתנה" + *-bi* + ĝar ("למנות תושׂם").
+- **תרגומים:** ETCSL: "Like a great wild bull killed by many people, be divided into portions" – כמונו.
 
 ### 430
 `{na₄}u₂ {ĝiš}tukul-ta ur-gir₁₅ me₃-ta`
-> טרם תורגם
+> אבן־האוּ – מן הנשק, (כ)כלב מן הקרב –
+- **פירוק:** `{na₄}u₂` ("אבן־האוּ"); `{ĝiš}tukul-ta` ("מן הנשק"); `ur-gir₁₅` – "כלב" ("(כ)כלב"); `me₃-ta` ("מן הקרב").
+- **תרגומים:** ETCSL: "*U* stone, you will be hounded from the battlefield with clubs, like a dog" – כמונו בתוכן.
 
 ### 431
 `niĝ₂ sipad-tur-re al-sar-re-gin₇`
-> טרם תורגם
+> כדבר שהרועים הקטנים רודפים!
+- **פירוק:** `niĝ₂` ("כדבר"); `sipad-tur-re` – sipad "רועה" + tur ("שהרועים הקטנים"); `al-sar-re-gin₇` – sar "רדף" + *-gin₇* ("רודפים").
+- **תרגומים:** ETCSL: "like a dog chased by shepherd boys" – כמונו.
 
 ### 432
 `en-me-en {na₄}gug me-re-kul-la-za mu-bi ḫe₂-sa₄`
-> טרם תורגם
+> אדון אני: מאחר שבך האודם מנוקר – בשמו תיקרא!
+- **פירוק:** `en-me-en` ("אדון אני"); `{na₄}gug` – "אודם" ("האודם"); `me-re-kul-la-za` – kul "ניקר" + *-a* + *-zu* + לוקטיב ("מאחר שבך … מנוקר"); `mu-bi ḫe₂-sa₄` – mu sa₄ "קרא בשם" ("בשמו תיקרא").
+- **תרגומים:** ETCSL: "Because I am the lord: since cornelian is polished by you, you shall be called by its name" – כמונו בתוכן; *kul* לפי הלמה של ETCSL "ניקר".
+- **הערות:** *gug* = `אודם` (`../renderings.md` §2): האבן האדומה (קרנליאן). אבן־האוּ היא אבן הקידוח של חרש החרוזים – הקללה היא תיאור מלאכתה.
 
 ### 433
 `i₃-ne-eš₂ nam tar-ra {d}nin-urta-ka`
-> טרם תורגם
+> עתה, בגורל שגזר נינורתה,
+- **פירוק:** = 395.
+- **תרגומים:** ETCSL: "And now, according to the destiny fixed by Ninurta" – כמונו.
 
 ### 434
 `ud-da {na₄}u₂ ub-tag {na₄}gug buru₃-da ur₅ ḫe₂-en-na-nam-ma`
-> טרם תורגם
+> ביום – אבן־האוּ נוגעת, האודם נקוב – כך יהי לו!"
+- **פירוק:** `ud-da` ("ביום"); `{na₄}u₂ ub-tag` – + tag "נגע" ("אבן־האוּ נוגעת"); `{na₄}gug buru₃-da` – gug + buru₃ "נקב" ("האודם נקוב"); `ur₅ ḫe₂-en-na-nam-ma` ("כך יהי לו").
+- **תרגומים:** ETCSL: "henceforth when *u* stone touches it, there will be pierced cornelian. Let it be so" – כמונו.
+- **הקבלה:** [absent] סיפור מקור למלאכת קידוח החרוזים – אין במקרא; מוטיב "גזרת טבע" (ראו בראשית ג:יד–יט, קללות הנחש והאדמה) – [divergence]: שם הקללה על חיה ואדם על חטא, כאן על אבן על שעמדה בקרב.
+
+## 435–462: אבן־השוּאוּ ואבן־הגַּסוּרָה; אבן־הסגכל, אבן־הגּוּלְגּוּל ואבן־הסגְגַּר
 
 ### 435
 `ur-saĝ-e {na₄}šu-u {na₄}ga-sur-ra-ke₄ gu₃ im-ma-de₂-e`
-> טרם תורגם
+> הגיבור פונה אל אבן־השואו ואל אבן־הגַּסוּרָה;
+- **פירוק:** `ur-saĝ-e` ("הגיבור"); `{na₄}šu-u` ("אל אבן־השואו"); `{na₄}ga-sur-ra-ke₄` – אבן ה־*gasura* + גנטיב ("ואל אבן־הגַּסוּרָה"); `gu₃ im-ma-de₂-e` ("פונה").
+- **תרגומים:** ETCSL: "The hero addressed the *šu* and *gasura* stones" – כמונו.
+- **הערות:** *{na₄}ga-sur-ra* – אבן לא מזוהה (ETCSL אינו מזהה); `אבן־הגַּסוּרָה` בתעתיק (`project.md`).
 
 ### 436
 `en-e a ri-a bi₂-ib₂-šid-de₃`
-> טרם תורגם
+> האדון – את תולדותיהן מונה;
+- **פירוק:** `en-e` ("האדון"); `a ri-a` – a ri "הוליד" + *-a* ("את תולדותיהן"); `bi₂-ib₂-šid-de₃` – šid "מנה", marû ("מונה").
+- **תרגומים:** ETCSL: "The lord enumerated their characteristics" – בתוכן קרוב; *a ri* "הטיל זרע" = הוליד (10), ומכאן "תולדות".
 
 ### 437
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam am₃-mi-ib₂-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄` ("נינורתה, בן אנליל"); `nam am₃-mi-ib₂-tar-re` – nam tar, marû ("גוזר גורל").
+- **תרגומים:** ETCSL: "Ninurta son of Enlil fixed their destiny" – כמונו.
+- **הערות:** **נוסחת הגזרה הקבועה** (`project.md`): לברכה ולקללה כאחת (*aš₂ sar* `מקלל` רק לקללה, 418).
 
 ### 438
 `{na₄}šu-u {ĝiš}tukul-ĝa₂ saĝ bi₂-dim₂-za-na-gin₇`
-> טרם תורגם
+> "אבן־השואו, מאחר שאל נשקי *ראש הטית*,
+- **פירוק:** `{na₄}šu-u` ("אבן־השואו"); `{ĝiš}tukul-ĝa₂` – tukul + *-ĝu₁₀* + לוקטיב ("אל נשקי"); `saĝ bi₂-dim₂-za-na-gin₇` – saĝ "ראש" + dim₂ "עיצב" + *-en* + *-a* + *-gin₇* ("מאחר ש… *ראש הטית*").
+- **תרגומים:** ETCSL: "*Šu* stones, since you attacked against my weapons" – כמונו בתוכן; *saĝ dim₂* לא ודאי.
 
 ### 439
 `{na₄}ga-sur-ra gud-gin₇ u₃-na ma-an-sug₂-ge-en-za-na-gin₇`
-> טרם תורגם
+> אבן־הגסורה, מאחר שכשוורים – בעוז – מולי עמדתן,
+- **פירוק:** `{na₄}ga-sur-ra` ("אבן־הגסורה"); `gud-gin₇` ("כשוורים"); `u₃-na` – "עוז" ("בעוז"); `ma-an-sug₂-ge-en-za-na-gin₇` – sug₂ "עמדו" + *-ma-* + *-enzen* + *-a* + *-gin₇* ("מאחר ש… מולי עמדתן").
+- **תרגומים:** ETCSL: "*gasura* stones, since you stood fiercely against me like bulls" – כמונו.
+- **הערות:** *u₃-na* = `עוז` (הקנון).
 
 ### 440
 `am-gin₇ a₂ saḫar-ra me-er-re-dim₂-za-na-gin₇`
-> טרם תורגם
+> מאחר שכראמים – זרוע בעפר – לי עשיתן,
+- **פירוק:** `am-gin₇` ("כראמים"); `a₂ saḫar-ra` – a₂ "זרוע, קרן" + saḫar + לוקטיב ("זרוע בעפר"); `me-er-re-dim₂-za-na-gin₇` – dim₂ "עשה, עיצב" + *-enzen* + *-a* + *-gin₇* ("מאחר ש… לי עשיתן").
+- **תרגומים:** ETCSL: "since you tossed (?) your horns in the dust at me like wild bulls" – כמונו בתוכן; *a₂* "זרוע" היא גם הקרן (36).
 
 ### 441
 `giriš-gin₇ šu ḫa-ba-e-en-ze₂-en`
-> טרם תורגם
+> כפרפרים – … תהיינה!
+- **פירוק:** `giriš-gin₇` ("כפרפרים"); `šu ḫa-ba-e-en-ze₂-en` – šu + פועל לא ברור, *ḫe₂-* + *-enzen* ("… תהיינה").
+- **תרגומים:** ETCSL: "you shall be ...... like butterflies" – כמונו.
 
 ### 442
 `ni₂ me-lem₄-ĝu₁₀ ba-e-de₃-en-dul`
-> טרם תורגם
+> אימתי וזוהרי – כיסו אתכן;
+- **פירוק:** `ni₂ me-lem₄-ĝu₁₀` ("אימתי וזוהרי"); `ba-e-de₃-en-dul` – dul "כיסה" ("כיסו אתכן").
+- **תרגומים:** ETCSL: "My terrifying splendour will cover you" – ETCSL בעתיד; בשומרית ḫamṭu.
 
 ### 443
 `a₂ maḫ-ĝa₂ (*1 ms. has instead:* maḫ-ni) la-ba-an-zig₃-ge-en-za-na-gin₇`
-> טרם תורגם
+> מאחר שמזרועי הנשגבה *לא קמתן*,
+- **פירוק:** `a₂ maḫ-ĝa₂` – a₂ + maḫ + *-ĝu₁₀* + לוקטיב ("מזרועי הנשגבה"; כתב יד אחד: *maḫ-ni* "שלו"); `la-ba-an-zig₃-ge-en-za-na-gin₇` – *nu-* + zig₃ + *-enzen* + *-a* + *-gin₇* ("מאחר ש… *לא קמתן*").
+- **תרגומים:** ETCSL: "Since you cannot escape from my great strength" – בתוכן קרוב.
 
 ### 444
 `kug-dim₂-e zi-ni-še₃ ḫe₂-pa-an-pa`
-> טרם תורגם
+> מעצב־הכסף – בנשימתו – ינשוף בכן!
+- **פירוק:** `kug-dim₂-e` – kug-dim₂ "צורף, מעצב־הכסף" + ארגטיב ("מעצב־הכסף"); `zi-ni-še₃` – zi "נשימה" + *-ani* + *-še₃* ("בנשימתו"); `ḫe₂-pa-an-pa` – pa-an "נשף" + *ḫe₂-* ("ינשוף בכן").
+- **תרגומים:** ETCSL: "the goldsmith shall puff and blow on you with his breath" – כמונו.
+- **הערות:** *kug-dim₂* = `מעצב־הכסף` (גודאה). אבני השואו והגסורה – תבניות יציקה של הצורף, שהוא נושף עליהן במפוח.
 
 ### 445
 `umun₂ ki nam-dumu-ni-še₃ ḫa-ba-X-na-aĝ₂`
-> טרם תורגם
+> הבקיאות – אל מקום *חניכיו* – … אתכן!
+- **פירוק:** `umun₂` – "בקיאות" ("הבקיאות"); `ki nam-dumu-ni-še₃` – ki "מקום" + nam-dumu "חניכות, בנוּת" + *-ani* + *-še₃* ("אל מקום *חניכיו*"); `ḫa-ba-X-na-aĝ₂` – *ḫe₂-* + פועל פגום ("… אתכן").
+- **תרגומים:** ETCSL: "You shall be shaped by him to form a matrix for his creations" – בתוכן קרוב; השורה פגומה.
+- **הערות:** *umun₂* = `בקיאות` (הקנון).
 
 ### 446
 `u₂-saĝ diĝir-re-e-ne-ke₄`
-> טרם תורגם
+> את ראשית המזון של האלים –
+- **פירוק:** `u₂-saĝ` – u₂ "מזון, צמח" + saĝ "ראשון" ("ראשית המזון"); `diĝir-re-e-ne-ke₄` ("של האלים").
+- **תרגומים:** ETCSL: "People shall place the first fruits of the gods on you" – כמונו.
 
 ### 447
 `ud? ⸢itid?⸣-da zag-ge ḫe₂-em-de₃-si-si-ne`
-> טרם תורגם
+> ביום? קצה־הירח? – עליכן ימלאו!"
+- **פירוק:** `ud?` ("ביום?"); `⸢itid?⸣-da zag-ge` – itid "ירח" + zag "קצה" ("קצה־הירח?"); `ḫe₂-em-de₃-si-si-ne` – si "מילא", מוכפל + *ḫe₂-* ("עליכן ימלאו").
+- **תרגומים:** ETCSL: "at the time of the new moon" – כמונו בתוכן.
+- **הערות:** *itid* = `ירח` (הקנון). מנחת ראש החודש על כלי אבן – אבני הגסורה כקערות מנחה.
 
 ### 448
 `lugal-ĝu₁₀ {na₄}saĝ-kal-e ba-gub`
-> טרם תורגם
+> מלכי – אל אבן־הסגכל – עמד;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}saĝ-kal-e` ("אל אבן־הסגכל"); `ba-gub` – gub "עמד" ("עמד").
+- **תרגומים:** ETCSL: "My king stood before the *saĝkal* stone" – כמונו.
+- **הערות:** **נוסחת הפתיחה הקבועה** של כל אבן (`project.md`): `מלכי – אל X – עמד;` (המשורר קורא לנינורתה "מלכי"); `הגיבור – אל X – עמד;` כשבמקום *lugal-ĝu₁₀* בא *ur-saĝ-e* (497, 512).
 
 ### 449
 `{na₄}gul-gul [{na₄}saĝ]-ĝar-ra gu₃ ba-an-de₂`
-> טרם תורגם
+> פנה אל אבן־הגוּלְגּוּל ואל [אבן־הסגְגַּר];
+- **פירוק:** `{na₄}gul-gul` ("אל אבן־הגוּלְגּוּל"); `[{na₄}saĝ]-ĝar-ra` – אבן ה־*saĝ-ĝar* (הגזע משוחזר) ("ואל [אבן־הסגְגַּר]"); `gu₃ ba-an-de₂` ("פנה").
+- **תרגומים:** ETCSL: "he addressed the *gulgul* and *saĝĝar* stones" – כמונו.
+- **הערות:** שמות מדברים: *gul-gul* "הורס־הורס", *saĝ-ĝar* "מניח־ראש"; הגזרה משחקת בשמם (456–458). בתעתיק, והמשחק בהערות.
 
 ### 450
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ [nam am₃-mi]-⸢ni⸣-ib-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר [גורל]:
+- **פירוק:** = 437; `[nam am₃-mi]-⸢ni⸣-ib-tar-re` – *nam* משוחזר, הגזע שמור ("גוזר [גורל]").
+- **תרגומים:** ETCSL: "Ninurta son of Enlil fixed their destiny" – כמונו.
 
 ### 451
 `[{na₄}saĝ-kal …] X ma-⸢dal⸣-[le-na-gin₇]`
-> טרם תורגם
+> "[אבן־הסגכל] […] …, מאחר שעפת עלי,
+- **פירוק:** `[{na₄}saĝ-kal …] X` ("[אבן־הסגכל] […] …"); `ma-⸢dal⸣-[le-na-gin₇]` – dal "עף", *-ma-* "עלי" + *-a* + *-gin₇* ("מאחר שעפת עלי").
+- **תרגומים:** ETCSL: "*Saĝkal* stone, since you flew up against me ......" – כמונו.
 
 ### 452
 `{na₄}gul-gul zu₂ keše₂-da ma-an-⸢ĝir₂-ĝir₂⸣-[re-na-gin₇]`
-> טרם תורגם
+> אבן־הגולגול, מאחר שבחגורה עלי הבזקת,
+- **פירוק:** `{na₄}gul-gul` ("אבן־הגולגול"); `zu₂ keše₂-da` – zu₂ keše₂ "חגורה" + קומיטטיב ("בחגורה"); `ma-an-⸢ĝir₂-ĝir₂⸣-[re-na-gin₇]` – ĝir₂ "הבזיק", מוכפל + *-a* + *-gin₇* ("מאחר ש… עלי הבזקת").
+- **תרגומים:** ETCSL: "*gulgul* stone, since you sparked lightning against me ......" – כמונו; *zu₂ keše₂* = `חגורה` (155, 161).
 
 ### 453
 `{na₄}saĝ-ĝar saĝ mu-e-bul-bul-a-[gin₇]`
-> טרם תורגם
+> אבן־הסגגר, מאחר שראש הנעת לי,
+- **פירוק:** `{na₄}saĝ-ĝar` ("אבן־הסגגר"); `saĝ mu-e-bul-bul-a-[gin₇]` – saĝ "ראש" + bul "הניע", מוכפל + *-a* + *-gin₇* ("מאחר שראש הנעת לי").
+- **תרגומים:** ETCSL: "*saĝĝar* stone, since you shook your head at me" – כמונו.
 
 ### 454
 `en-me-en zu₂ ĝa₂-ra mu-e-sud₂-sud₂-da-gin₇`
-> טרם תורגם
+> מאחר שעלי – אדון אני – שן חרקת,
+- **פירוק:** `en-me-en` ("אדון אני"); `zu₂ ĝa₂-ra` – zu₂ "שן" + ĝa₂ "אני" + דטיב ("עלי … שן"); `mu-e-sud₂-sud₂-da-gin₇` – sud₂ "שחק, חרק", מוכפל + *-a* + *-gin₇* ("מאחר ש… חרקת").
+- **תרגומים:** ETCSL: "since you ground your teeth at me, the lord!" – כמונו.
+- **הקבלה:** [equivalent] `חָרֹק עָלַי שִׁנֵּימוֹ` (תהלים לה:טז) – חריקת שיניים של האויב כנגד המתפלל. מוטיב משותף.
 
 ### 455
 `{na₄}saĝ-ĝar {na₄}saĝ-kal-e ḫe₂-sig₁₀-ge`
-> טרם תורגם
+> אבן־הסגגר – אבן־הסגכל *תכה* בך!
+- **פירוק:** `{na₄}saĝ-ĝar` ("אבן־הסגגר"); `{na₄}saĝ-kal-e` – + ארגטיב ("אבן־הסגכל"); `ḫe₂-sig₁₀-ge` – sig₁₀ "שׂם, הכה" + *ḫe₂-* ("*תכה* בך").
+- **תרגומים:** ETCSL: "The *saĝkal* stone will smash you, *saĝĝar* stone" – כמונו.
 
 ### 456
 `šul zid {na₄}gul-gul-e ḫe₂-gul-e`
-> טרם תורגם
+> עלם נאמן – אבן־הגולגול תהרוס אותך!
+- **פירוק:** `šul zid` ("עלם נאמן"); `{na₄}gul-gul-e` ("אבן־הגולגול"); `ḫe₂-gul-e` – *ḫe₂-* + gul "הרס", marû ("תהרוס אותך").
+- **תרגומים:** ETCSL: "young brave, and the *gulgul* stone will destroy (*gul*) you" – כמונו.
+- **הערות:** משחק מלים: *gul-gul* … *gul* – "ההורסת תהרוס" (449).
 
 ### 457
 `saĝ nu-kal-la si-ig ḫa-ma-ra-an-ze₂-eĝ₃`
-> טרם תורגם
+> ראש שאינו יקר – דומם – תינתן!
+- **פירוק:** `saĝ nu-kal-la` – saĝ "ראש" + *nu-* + kal "יקר" + *-a* ("ראש שאינו יקר"); `si-ig` – "דומם, נמוך" ("דומם"); `ḫa-ma-ra-an-ze₂-eĝ₃` – ze₂-eĝ₃ "נתן" + *ḫe₂-* ("תינתן").
+- **תרגומים:** ETCSL: "You will be discarded as contemptible and valueless (*saĝ nukala*)" – כמונו בתוכן.
+- **הערות:** משחק על *saĝ-ĝar*: *saĝ nu-kal* "ראש לא יקר".
 
 ### 458
 `šag₄-ĝar kalam-ma-še₃ ĝar-ba-ni-ib šu iri{ki}-za ḫe₂-eb-si`
-> טרם תורגם
+> לרעב הארץ – הושׂם!; יד עירך – תמלא אותך!
+- **פירוק:** `šag₄-ĝar kalam-ma-še₃` – šag₄-ĝar "רעב" + kalam + *-še₃* ("לרעב הארץ"); `ĝar-ba-ni-ib` – ĝar, ציווי ("הושׂם"); `šu iri{ki}-za` – šu + iri + *-zu* ("יד עירך"); `ḫe₂-eb-si` – si "מילא" ("תמלא אותך").
+- **תרגומים:** ETCSL: "Be a prey to the famine (*šagĝar*) of the Land; you shall be fed by the charity of your city" – כמונו.
+- **הערות:** משחק: *saĝ-ĝar* / *šag₄-ĝar* "רעב" (343: `הרעב`). אבן שאוכלים בה בשעת רעב – אולי אבן ריחיים של עניים.
 
 ### 459
 `saĝ ḫe₂-sal ur-saĝ geme₂-e-ne ḫe₂-me-en`
-> טרם תורגם
+> ראש דל – תהי; גיבור בין האמהות – תהי!
+- **פירוק:** `saĝ ḫe₂-sal` – saĝ + sal "היה דק, דל" + *ḫe₂-* ("ראש דל – תהי"); `ur-saĝ geme₂-e-ne` – ur-saĝ + geme₂ "אָמָה, שפחה" ברבים ("גיבור בין האמהות"); `ḫe₂-me-en` ("תהי").
+- **תרגומים:** ETCSL: "You shall be accounted a common person, a warrior among slave-girls" – כמונו.
+- **הערות:** *geme₂* = `אָמָה` (הקורפוסים); *ḫe₂-me-en* בגזרה = `X תהי` (הקנון, NI).
 
 ### 460
 `ul₄-ab sar-ra-ab ḫu-mu-ra-ab-be₂ mu-bi ḫe₂-sa₄`
-> טרם תורגם
+> 'מַהֵר! רוץ!' – יאמרו לך; בשמו תיקרא!
+- **פירוק:** `ul₄-ab` – ul₄ "מיהר", ציווי ("מַהֵר!"); `sar-ra-ab` – sar "רץ", ציווי ("רוץ!"); `ḫu-mu-ra-ab-be₂` – *ḫe₂-* + dug₄ ("יאמרו לך"); `mu-bi ḫe₂-sa₄` ("בשמו תיקרא").
+- **תרגומים:** ETCSL: "They shall say to you 'Be off with you, hurry!', it shall be your name" – כמונו.
+- **הערות:** *ul₄* = `מיהר` (הקנון; 90, 138).
 
 ### 461
 `i₃-ne-eš₂ nam tar-ra {d}nin-urta-ka`
-> טרם תורגם
+> עתה, בגורל שגזר נינורתה,
+- **פירוק:** = 395.
+- **תרגומים:** ETCSL: "And now, by the destiny fixed by Ninurta" – כמונו.
 
 ### 462
 `ud-da kalam-e kiĝ₂ gig di-še₃ ur₅ ḫe₂-en-na-nam`
-> טרם תורגם
+> ביום – הארץ 'מלאכה מרה' לאמור – כך יהי לו!"
+- **פירוק:** `ud-da` ("ביום"); `kalam-e` ("הארץ"); `kiĝ₂ gig` – kiĝ₂ "מלאכה" + gig "מר, חולה" ("'מלאכה מרה'"); `di-še₃` ("לאמור"); `ur₅ ḫe₂-en-na-nam` ("כך יהי לו").
+- **תרגומים:** ETCSL: "henceforth you shall be called a bad lot in the Land. So be it" – כמונו בתוכן.
+- **הערות:** *kiĝ₂* = `מלאכה` (הקנון).
+
+## 463–486: אבן־ההבנים; אבן־הנָא
 
 ### 463
 `lugal-ĝu₁₀ {na₄}esi-a im-ma-gub`
-> טרם תורגם
+> מלכי – אל אבן־ההבנים – עמד;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}esi-a` ("אל אבן־ההבנים"); `im-ma-gub` ("עמד").
+- **תרגומים:** ETCSL: "My king stood before the *esi* stone" – כמונו.
 
 ### 464
 `šag₄ dab₅-ba ⸢KA?⸣ gen₆-ne₂-eš zu?-ba šir₃-re-eš im-mi-ib-be₂`
-> טרם תורגם
+> בלב אחוז, בפה? נכון, … – בשיר אומר:
+- **פירוק:** `šag₄ dab₅-ba` – šag₄ + dab₅ + *-a* ("בלב אחוז"); `⸢KA?⸣ gen₆-ne₂-eš` – KA "פה" + gen₆ "נכון" + *-eš* ("בפה? נכון"); `zu?-ba` ("…"); `šir₃-re-eš im-mi-ib-be₂` – šir₃ "שיר" + *-eš* + dug₄ ("בשיר אומר").
+- **תרגומים:** ETCSL: "...... he spoke in hymnic language" – כמונו בעיקר.
+- **הערות:** *gen₆* = `נכון` (הקנון). הברכה הראשונה – בשיר.
 
 ### 465
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam am₃-mi-ib₂-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** = 437.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil fixed its destiny" – כמונו.
 
 ### 466
 `{na₄}esi me₃-zu a-ga-ba kur₂-ra`
-> טרם תורגם
+> "אבן־ההבנים, קרבך – מאחוריו שונה;
+- **פירוק:** `{na₄}esi` ("אבן־ההבנים"); `me₃-zu` ("קרבך"); `a-ga-ba` – a-ga "אחור" + *-bi* + לוקטיב ("מאחוריו"); `kur₂-ra` – kur₂ "שונה" + *-a* ("שונה").
+- **תרגומים:** ETCSL: "*Esi* (diorite), your army in battle changed sides separately (?)" – בתוכן קרוב.
+- **הערות:** *esi* = `אבן־ההבנים` (גודאה; *esi* הוא גם שמו של עץ ההָבְנֶה השחור): האבן השחורה והקשה, כנראה דיוריט או דולריט, שממנה פוסלו פסלי גודאה (`project.md`).
 
 ### 467
 `i-bi₂ dugud-gin₇ ma-an-du₃-u₃-nam`
-> טרם תורגם
+> כעשן כבד – לי הוקמת;
+- **פירוק:** `i-bi₂ dugud-gin₇` – i-bi₂ "עשן" + dugud "כבד" + *-gin₇* ("כעשן כבד"); `ma-an-du₃-u₃-nam` – du₃ "הוקם", *-ma-* "לי" ("לי הוקמת").
+- **תרגומים:** ETCSL: "You spread before me like thick smoke" – כמונו בתוכן.
 
 ### 468
 `a₂ nu-mu-e-zig₃ ĝa₂-a-ra saĝ nu-mu-e-šum₂`
-> טרם תורגם
+> זרוע לא הרמת; ראש – עלי – לא נתת;
+- **פירוק:** `a₂ nu-mu-e-zig₃` – = 262 ("זרוע לא הרמת"); `ĝa₂-a-ra` ("עלי"); `saĝ nu-mu-e-šum₂` – saĝ šum₂ "נתן ראש, הסתער" + *nu-* ("ראש … לא נתת").
+- **תרגומים:** ETCSL: "You did not raise your hand. You did not attack me" – כמונו.
 
 ### 469
 `lul-am₃ en dili-ni ur-saĝ-ĝa₂`
-> טרם תורגם
+> 'שקר הוא! האדון – לבדו – גיבור,
+- **פירוק:** `lul-am₃` – lul "שקר" + הקופולה ("שקר הוא"); `en dili-ni` – en + dili + *-ani* ("האדון – לבדו"); `ur-saĝ-ĝa₂` ("גיבור").
+- **תרגומים:** ETCSL: "Since you said, 'It is false. The lord is alone the hero'" – כמונו.
+- **הערות:** *lul* = `שקר` (הקנון). אבן־ההבנים מתכחשת לאַסַג: "שקר הוא" – כלומר, אַסַג אינו הגיבור.
 
 ### 470
 `{d}nin-urta dumu {d}en-lil₂-la₂-ra a-ba mu-da-ab-sa₂-e im-mi-dug₄-ga-gin₇`
-> טרם תורגם
+> נינורתה, בן אנליל – מי ישתווה לו?' – מאחר שאמרת,
+- **פירוק:** `{d}nin-urta dumu {d}en-lil₂-la₂-ra` ("נינורתה, בן אנליל"); `a-ba mu-da-ab-sa₂-e` – a-ba + sa₂ "השתווה", marû ("מי ישתווה לו"); `im-mi-dug₄-ga-gin₇` – dug₄ + *-a* + *-gin₇* ("מאחר שאמרת").
+- **תרגומים:** ETCSL: "Who can vie with Ninurta, the son of Enlil?" – כמונו.
+- **הקבלה:** [equivalent] `מִי כָמֹכָה בָּאֵלִם יְהוָה` (שמות טו:יא) – שאלת האין־כמוך (כמו 310). מוטיב משותף.
 
 ### 471
 `kur igi-nim-ta ḫe₂-mu-e-zi-zi-ne`
-> טרם תורגם
+> מן ההר העליון – יעלו אותך!
+- **פירוק:** `kur igi-nim-ta` – kur + igi-nim "מעלה" + *-ta* ("מן ההר העליון"); `ḫe₂-mu-e-zi-zi-ne` – zig₃ "העלה" + *ḫe₂-* ("יעלו אותך").
+- **תרגומים:** ETCSL: "they shall extract you from the highland countries" – כמונו.
 
 ### 472
 `kur ma₂-gan{ki}-ta ḫe₂-mu-e-ĝa₂-ĝa₂-ne`
-> טרם תורגם
+> מארץ מָגָן – יביאו אותך!
+- **פירוק:** `kur ma₂-gan{ki}-ta` – kur + מָגָן + *-ta* ("מארץ מָגָן"); `ḫe₂-mu-e-ĝa₂-ĝa₂-ne` – ĝar, marû + *ḫe₂-* ("יביאו אותך").
+- **תרגומים:** ETCSL: "They shall bring (?) you from the land of Magan" – כמונו.
+- **הערות:** מָגָן – עומאן של היום, משם הובאה האבן השחורה בספינות (כתובות גודאה: פסל B, "אבן ה־*esi* ממָגָן"). `מָגָן` – מנוקד (כבקורפוס האכדי).
 
 ### 473
 `za-e urud niĝ₂ kalag-ga kuš-gin₇ u₃-mu-e-ḪI`
-> טרם תורגם
+> אתה – לאחר ש… את הנחושת – הדבר החזק – כעור,
+- **פירוק:** `za-e` ("אתה"); `urud niĝ₂ kalag-ga` – = 130 ("את הנחושת – הדבר החזק"); `kuš-gin₇` – kuš "עור" + *-gin₇* ("כעור"); `u₃-mu-e-ḪI` – *u₃-* "לאחר ש" + פועל לא ברור ("לאחר ש…").
+- **תרגומים:** ETCSL: "You shall shape (?) Strong Copper like leather" – בתוכן קרוב.
+- **הערות:** "הנחושת – הדבר החזק" – אחת המפלצות שבשלל (130): עכשיו היא חומר בידי האבן.
 
 ### 474
 `en-me-en a₂ nam-ur-saĝ-ĝa₂-ĝu₁₀ šu gal-bi ḫe₂-ni-du₇`
-> טרם תורגם
+> לי – אדון אני – לזרוע גבורתי – ביד גדולה תושלם!
+- **פירוק:** `en-me-en` ("אדון אני"); `a₂ nam-ur-saĝ-ĝa₂-ĝu₁₀` – a₂ + nam-ur-saĝ "גבורה" + *-ĝu₁₀* ("לזרוע גבורתי"); `šu gal-bi` – šu "יד" + gal + *-bi* ("ביד גדולה"); `ḫe₂-ni-du₇` – du₇ "הושלם, היה ראוי" + *ḫe₂-* ("תושלם").
+- **תרגומים:** ETCSL: "and then you shall be perfectly adapted for my heroic arm, for me, the lord" – כמונו.
+- **הערות:** *šu du₇* = `ביד השלים` (הקנון). ראשי אלות (אבן כבדה ושחורה) – הנשק של המלך והאל.
 
 ### 475
 `lugal ud su₃-ra₂ mu-ni i₃-ĝa₂-ĝa₂-a`
-> טרם תורגם
+> מלך, המשׂים את שמו לימים רחוקים,
+- **פירוק:** `lugal` ("מלך"); `ud su₃-ra₂` ("לימים רחוקים"); `mu-ni` – mu "שם" + *-ani* ("את שמו"); `i₃-ĝa₂-ĝa₂-a` – ĝar, marû + *-a* ("המשׂים").
+- **תרגומים:** ETCSL: "When a king who is establishing his renown for perpetuity" – כמונו.
 
 ### 476
 `alan-bi ud ul-le₂-a-aš u₃-mu-un-dim₂-ma`
-> טרם תורגם
+> לאחר שעיצב את פסלו לימים רחוקים,
+- **פירוק:** `alan-bi` – alan "פסל" + *-bi* ("את פסלו"); `ud ul-le₂-a-aš` – ud ul "ימים רחוקים" + *-eš* ("לימים רחוקים"); `u₃-mu-un-dim₂-ma` – *u₃-* + dim₂ "עיצב" ("לאחר שעיצב").
+- **תרגומים:** ETCSL: "has had its statues sculpted for all time" – כמונו.
+- **הערות:** *alan* = `פסל`; *dim₂* = `עיצב`; *ud ul* = `ימים רחוקים` (הקנון).
 
 ### 477
 `e₂-ninnu e₂ giri₁₇-zal sug₄-ĝa₂`
-> טרם תורגם
+> באֵנִינּוּ, בית החדווה המלאה שלי,
+- **פירוק:** `e₂-ninnu` – אֵנִינּוּ, מקדש נִינְגִּירְסוּ בגירסו ("באֵנִינּוּ"); `e₂ giri₁₇-zal` – e₂ "בית" + giri₁₇-zal "חדווה" ("בית החדווה"); `sug₄-ĝa₂` – sug₄ "מלא" + *-ĝu₁₀* + לוקטיב ("המלאה שלי").
+- **תרגומים:** ETCSL: "in my temple E-ninnu, the house full of grace" – כמונו.
+- **הערות:** **אֵנִינּוּ** (`אֵנִינּוּ`, גודאה; אנזו) – מקדש נִינְגִּירְסוּ, שהוא נינורתה של לַגַשׁ. כאן נינורתה מדבר בקולו של נִינְגִּירְסוּ: השיר מכיר את פסלי גודאה. *giri₁₇-zal* = `חדווה` (הקנון).
 
 ### 478
 `ki-a-naĝ-ba um-mi-gub-be₂ me-te-aš ḫe₂-em-ši-ĝal₂`
-> טרם תורגם
+> לאחר שיעמידך במקום־השתייה שלו – הולם תהי שם!"
+- **פירוק:** `ki-a-naĝ-ba` – ki-a-naĝ "מקום־השתייה (של המתים)" + *-bi* + לוקטיב ("במקום־השתייה שלו"); `um-mi-gub-be₂` – *u₃-* + gub, marû ("לאחר שיעמידך"); `me-te-aš ḫe₂-em-ši-ĝal₂` – me-te "הולם" + *-eš* + ĝal₂ + *ḫe₂-* ("הולם תהי שם").
+- **תרגומים:** ETCSL: "you shall be placed in the place of libations -- and it shall suit you well" – כמונו.
+- **הקבלה:** [absent] פסל המלך במקדש, מקבל נסכים לזכרו – אין לו מקבילה בישראל (השווה `לֹא תַעֲשֶׂה לְךָ פֶסֶל` (שמות כ:ג), שם האיסור הוא על פסל לעבודה).
+- **הערות:** *ki-a-naĝ* = `מקום־השתייה` (גודאה): המקום שבו מוזגים מים למתים, ובו עמדו פסלי המלכים. *me-te* = `הולם` (הקנון). גזרה של כבוד: האבן תהיה פסל של מלך לזיכרון עולם.
 
 ### 479
 `lugal-ĝu₁₀ na₄-e im-ma-gub`
-> טרם תורגם
+> מלכי – אל האבן – עמד;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `na₄-e` ("אל האבן"); `im-ma-gub` ("עמד").
+- **תרגומים:** ETCSL: "My king turned to the *na* stone" – כמונו בתוכן; בשורה רק *na₄* "אבן".
 
 ### 480
 `{na₄}na-ta su im-ta-du₃-du₃-e`
-> טרם תורגם
+> מאבן־הנָא – בשר *מקים*;
+- **פירוק:** `{na₄}na-ta` – אבן ה־*na* + *-ta* ("מאבן־הנָא"); `su` ("בשר"); `im-ta-du₃-du₃-e` – du₃ "הקים", מוכפל, marû ("*מקים*").
+- **תרגומים:** ETCSL: "He ...... the body from the *na* stone" – כמונו.
+- **הערות:** *{na₄}na* – אבן לא מזוהה (אולי אבן משקולת: *na₄* "אבן" היא גם "משקולת"); `אבן־הנָא`.
 
 ### 481
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ aš₂ im-mi-ib-sar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, מקלל:
+- **פירוק:** = 418.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil cursed it" – כמונו.
 
 ### 482
 `na₄ a₂-še ĝe₂₆ bi₂-dug₄-ga-gin₇`
-> טרם תורגם
+> "אבן, מאחר שאמרת: 'עתה – אני!',
+- **פירוק:** `na₄` ("אבן"); `a₂-še ĝe₂₆` – "עתה – אני" ("'עתה – אני!'"); `bi₂-dug₄-ga-gin₇` – dug₄ + *-a* + *-gin₇* ("מאחר שאמרת").
+- **תרגומים:** ETCSL: "Stone, since you said, 'If only it had been me'" – בתוכן קרוב.
 
 ### 483
 `{na₄}na me-ĝa₂ ĝiš ba-e-šub-bu-za-na-gin₇`
-> טרם תורגם
+> אבן־הנא, מאחר שעל הַ־מֶה שלי עץ הטלת,
+- **פירוק:** `{na₄}na` ("אבן־הנא"); `me-ĝa₂` – me + *-ĝu₁₀* + לוקטיב ("על הַ־מֶה שלי"); `ĝiš ba-e-šub-bu-za-na-gin₇` – ĝiš šub "הטיל עץ (פור?), כישף" + *-en* + *-a* + *-gin₇* ("מאחר ש… עץ הטלת").
+- **תרגומים:** ETCSL: "since you bewitched my powers" – ETCSL מפרש; *ĝiš šub* "הטלת עץ" – הטלת חלק או כישוף (הקנון: *ĝiš-šub* `חלק`).
 
 ### 484
 `za-e dim₂-me-de₃ šaḫ-gin₇ nu₂-ba`
-> טרם תורגם
+> אתה – לעיצוב – כחזיר שכב!
+- **פירוק:** `za-e` ("אתה"); `dim₂-me-de₃` – dim₂ "עיצב" + *-ed* ("לעיצוב"); `šaḫ-gin₇` – šaḫ "חזיר" + *-gin₇* ("כחזיר"); `nu₂-ba` – nu₂ "שכב", ציווי ("שכב").
+- **תרגומים:** ETCSL: "lie down there, you, to be worked on like a pig" – כמונו.
+- **הערות:** *nu₂* = `שכב` (הקנון).
 
 ### 485
 `gurud-da kiĝ₂-še₃ na-an-ak-e-en tur-tur-bi til-la`
-> טרם תורגם
+> הֻשְׁלַךְ!; למלאכה אַל תיעשה!; לקטנטנים – כלה!
+- **פירוק:** `gurud-da` – gurud "השליך" + *-a* ("הֻשְׁלַךְ"); `kiĝ₂-še₃` ("למלאכה"); `na-an-ak-e-en` – *na-* + ak, marû + *-en* ("אַל תיעשה"); `tur-tur-bi` – tur "קטן", מוכפל + *-bi* ("לקטנטנים"); `til-la` – til "כלה" + *-a* ("כלה").
+- **תרגומים:** ETCSL: "Be discarded, be used for nothing, end up by being reduced to tiny fragments" – כמונו.
+- **הערות:** *gurud* = `השליך` (הקנון, *šub* / 306).
 
 ### 486
 `zu-a-zu a-da ḫe₂-mu-e-da-gi₄-gi₄`
-> טרם תורגם
+> היודע אותך – למים אותך ישיב!"
+- **פירוק:** `zu-a-zu` – zu "ידע" + *-a* + *-zu* ("היודע אותך"); `a-da` – a "מים" + קומיטטיב ("למים"); `ḫe₂-mu-e-da-gi₄-gi₄` – gi₄ "השיב", מוכפל + *ḫe₂-* ("אותך ישיב").
+- **תרגומים:** ETCSL: "He who knows you shall reduce you to liquid" – כמונו.
+
+## 487–521A: אבן־האֶלֶל, אבן־הכגננה, הבהט
 
 ### 487
 `lugal-ĝu₁₀ {na₄}e-le-el-e im-ma-gub`
-> טרם תורגם
+> מלכי – אל אבן־האֶלֶל – עמד;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}e-le-el-e` – אבן ה־*elel* ("אל אבן־האֶלֶל"); `im-ma-gub` ("עמד").
+- **תרגומים:** ETCSL: "My king turned to the *elel* stone" – כמונו.
+- **הערות:** *{na₄}e-le-el* – אבן לא מזוהה; `אבן־האֶלֶל` בתעתיק.
 
 ### 488
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam im-mi-ni-ib₂-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** = 437.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil fixed its destiny" – כמונו.
 
 ### 489
 `{na₄}e-le-el ĝeštug₂ tuku kur du₁₄ mu₂-a-ba ni₂-ĝu₁₀ ḫe₂-me-ni-ri`
-> טרם תורגם
+> "אבן־האלל, בעלת הבינה – בהר אשר ריב צמח בו – אימתי אכן הטלת;
+- **פירוק:** `{na₄}e-le-el` ("אבן־האלל"); `ĝeštug₂ tuku` – ĝeštug₂ "בינה" + tuku ("בעלת הבינה"); `kur du₁₄ mu₂-a-ba` – kur + du₁₄ "ריב" + mu₂ "צמח" + *-a* + *-bi* + לוקטיב ("בהר אשר ריב צמח בו"); `ni₂-ĝu₁₀` ("אימתי"); `ḫe₂-me-ni-ri` – ri "הטיל" + *ḫe₂-* מאשר ("אכן הטלת").
+- **תרגומים:** ETCSL: "*Elel*, intelligently you caused terror of me to descend on the mountains where discord had broken out" – כמונו.
+- **הערות:** *du₁₄* = `ריב`; *ni₂ ri* = `הטיל אימה` (הקנון). *ḫe₂-* + ḫamṭu = `אכן` + עבר.
 
 ### 490
 `ki-bal-a uĝ₃ teš₂-ba ri-a-ĝa₂ mu-ĝu₁₀ ḫe₂-em-mi-ib-sa₄`
-> טרם תורגם
+> בארץ המרי – בעמי שהוטל יחד – את שמי אכן קראת;
+- **פירוק:** `ki-bal-a` ("בארץ המרי"); `uĝ₃ teš₂-ba ri-a-ĝa₂` – uĝ₃ + teš₂ "יחד" + ri "הוטל" + *-a* + *-ĝu₁₀* + לוקטיב ("בעמי שהוטל יחד"); `mu-ĝu₁₀ ḫe₂-em-mi-ib-sa₄` – mu sa₄ "קרא שם" + *ḫe₂-* ("את שמי אכן קראת").
+- **תרגומים:** ETCSL: "In the rebel lands you proclaimed my name among my people who had banded together" – כמונו.
 
 ### 491
 `silim-ma-zu-ta nam-ba-e-re-be₆ (*1 ms. has instead:* nam-ba-ra-be₄-e)`
-> טרם תורגם
+> מן הבריאות שלך – אַל יפחת!
+- **פירוק:** `silim-ma-zu-ta` – silim "בריא, שלם" + *-a* + *-zu* + *-ta* ("מן הבריאות שלך"); `nam-ba-e-re-be₆` – *na-* + be₄ "פחת" ("אַל יפחת"; כתב יד אחד: *nam-ba-ra-be₄-e*).
+- **תרגומים:** ETCSL: "Nothing of your wholeness shall be diminished (?)" – כמונו.
 
 ### 492
 `gur₄-ra-zu tur-re-bi ḫe₂-gig`
-> טרם תורגם
+> את עוביך להקטין – קשה יהי!
+- **פירוק:** `gur₄-ra-zu` – gur₄ "עבה" + *-a* + *-zu* ("את עוביך"); `tur-re-bi` – tur "הקטין" + *-ed* + *-bi* ("להקטין"); `ḫe₂-gig` – gig "קשה, חולה" + *ḫe₂-* ("קשה יהי").
+- **תרגומים:** ETCSL: "It shall be difficult to reduce your mass to small pieces" – כמונו.
 
 ### 493
 `me-ĝu₁₀ bar-zu-a si ḫa-ra-ni-ib₂-sa₂-e`
-> טרם תורגם
+> הַ־מֶה שלי – על חוצך – יישרו לך!
+- **פירוק:** `me-ĝu₁₀` ("הַ־מֶה שלי"); `bar-zu-a` – bar "חוץ" + *-zu* + לוקטיב ("על חוצך"); `si ḫa-ra-ni-ib₂-sa₂-e` – si sa₂ "יישר" + *ḫe₂-* + *-ra-* ("יישרו לך").
+- **תרגומים:** ETCSL: "My divine ordinances shall be set out in straight lines on your body" – כמונו.
+- **הערות:** הַ־מֶה של נינורתה "מיושרים" על גוף האבן – כתובת: אבן־האלל נועדה לכתובות של אל ומלך (מצבות).
 
 ### 494
 `{ĝiš}tukul sag₃-ge ur-saĝ ug₅-ga-ĝa₂? šu gal-bi ḫe₂-ni-du₇`
-> טרם תורגם
+> בהכאת הנשק – בגיבורי ההרוגים – ביד גדולה תושלם!
+- **פירוק:** `{ĝiš}tukul sag₃-ge` – = 136 ("בהכאת הנשק"); `ur-saĝ ug₅-ga-ĝa₂?` – ur-saĝ + ug₅ + *-a* + *-ĝu₁₀* + לוקטיב ("בגיבורי ההרוגים"); `šu gal-bi ḫe₂-ni-du₇` – = 474 ("ביד גדולה תושלם").
+- **תרגומים:** ETCSL: "You shall be greatly suited to the clash of weapons, when I have heroes to slay" – כמונו בתוכן.
 
 ### 495
 `kisal maḫ-ĝa₂-a ki-gal ḫa-ra-ab-ri`
-> טרם תורגם
+> בחצרי הנשגבה – בסיס יוקם לך!
+- **פירוק:** `kisal maḫ-ĝa₂-a` – kisal "חצר" + maḫ + *-ĝu₁₀* + לוקטיב ("בחצרי הנשגבה"); `ki-gal` – "בסיס" ("בסיס"); `ḫa-ra-ab-ri` – ri "קבע, הקים" + *ḫe₂-* + *-ra-* ("יוקם לך").
+- **תרגומים:** ETCSL: "You shall be set up on a pedestal in my great courtyard" – כמונו.
+- **הערות:** *kisal* `חצר`, *ki-gal* `בסיס` (הקנון).
 
 ### 496
 `kalam-e u₆ dug₃-ge-eš ḫe₂-a-e kur-kur ḫe₂-mi-i-i (*1 ms. has instead:* ḫe₂-a-il₂-e) (*1 other ms. has instead:* ḫe₂-il₂-i)`
-> טרם תורגם
+> הארץ – בהתפעלות טובה תתפעל; הארצות – יעלו (שבח)!"
+- **פירוק:** `kalam-e` ("הארץ"); `u₆ dug₃-ge-eš ḫe₂-a-e` – u₆ e "התפעל" + dug₃ + *-eš* + *ḫe₂-* ("בהתפעלות טובה תתפעל"); `kur-kur` ("הארצות"); `ḫe₂-mi-i-i` – i-i "העלה (שבח)" + *ḫe₂-* ("יעלו (שבח)"; כתבי יד: *ḫe₂-a-il₂-e*, *ḫe₂-il₂-i* "ירוממו").
+- **תרגומים:** ETCSL: "The Land shall praise you in wonder, the foreign lands shall speak your praise (2 mss.: elevate you)" – כמונו.
+- **הערות:** *u₆ dug₃-ge-eš e* = `בהתפעלות טובה התפעל` (הקנון); *i-i* לבדו = `יעלה (שבח)` (הקנון).
 
 ### 497
 `ur-saĝ {na₄}ka-gen₆-na-e ba-gub`
-> טרם תורגם
+> הגיבור – אל אבן־הכגננה – עמד;
+- **פירוק:** `ur-saĝ` ("הגיבור"); `{na₄}ka-gen₆-na-e` ("אל אבן־הכגננה"); `ba-gub` ("עמד").
+- **תרגומים:** ETCSL: "The hero turned to the *kagena* (haematite) stone" – כמונו.
 
 ### 498
 `nam-kalag-ga-bi-še₃ gu₃ ba-an-de₂`
-> טרם תורגם
+> בעבור חוזקה – פנה אליה;
+- **פירוק:** `nam-kalag-ga-bi-še₃` – nam-kalag "חוזק" + *-a* + *-bi* + *-še₃* ("בעבור חוזקה"); `gu₃ ba-an-de₂` ("פנה אליה").
+- **תרגומים:** ETCSL: "he addressed it for its hardness" – כמונו.
 
 ### 499
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam am₃-mi-ib-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** = 437.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil fixed its destiny" – כמונו.
 
 ### 500
 `šul ni₂-tuku ĝiš-nu₁₁ bar-še₃ ĝal₂`
-> טרם תורגם
+> "עלם חרד, אשר האור על חוצו,
+- **פירוק:** `šul ni₂-tuku` – šul + ni₂-tuku "ירא, חרד" ("עלם חרד"); `ĝiš-nu₁₁` ("האור"); `bar-še₃ ĝal₂` – bar + *-še₃* + ĝal₂ ("אשר … על חוצו").
+- **תרגומים:** ETCSL: "Young man worthy of respect, whose surface reflects the light" – בתוכן קרוב; *ni₂-tuku* = `חרד` (הקנון).
+- **הערות:** המטיט מלוטש ומבריק – "אור על חוצו".
 
 ### 501
 `{na₄}ka-gen₆-na ki-bal-a-ta gu₃ mu-e-re-ĝal₂-la`
-> טרם תורגם
+> אבן־הכגננה – מארץ המרי קול היה אליך,
+- **פירוק:** `{na₄}ka-gen₆-na` ("אבן־הכגננה"); `ki-bal-a-ta` ("מארץ המרי"); `gu₃ mu-e-re-ĝal₂-la` – gu₃ "קול" + ĝal₂ + *-a* ("קול היה אליך").
+- **תרגומים:** ETCSL: "*kagena*, when the demands of the rebel lands reached you" – כמונו.
 
 ### 502
 `[…] ⸢šu-ĝu₁₀⸣ sa₂ nu-mu-ri-ib-dug₄`
-> טרם תורגם
+> […] ידי – אליך לא השיגה;
+- **פירוק:** `[…]`; `⸢šu-ĝu₁₀⸣` ("ידי"); `sa₂ nu-mu-ri-ib-dug₄` – sa₂ dug₄ "השיג" + *nu-* + *-ri-* ("אליך לא השיגה").
+- **תרגומים:** ETCSL: "I did not conquer you ......." – כמונו בתוכן.
 
 ### 503
 `da₃-da₃(gloss: da)-[ta la]-ba-an-da-la₂-e`
-> טרם תורגם
+> בין ה…? – לא תליתי אותך;
+- **פירוק:** `da₃-da₃(gloss: da)-[ta` – מלה לא ברורה + *-ta* ("בין ה…?"); `la]-ba-an-da-la₂-e` – *nu-* + la₂ "תלה, מנה", marû ("לא תליתי אותך").
+- **תרגומים:** ETCSL: "I did not notice you among the hostile ones" – בתוכן קרוב.
 
 ### 504
 `kalam-ma ĝiri₃-zu ba-ab-sig₉-ge-en`
-> טרם תורגם
+> בארץ – את רגלך אניח;
+- **פירוק:** `kalam-ma` ("בארץ"); `ĝiri₃-zu` ("את רגלך"); `ba-ab-sig₉-ge-en` – sig₉ "הניח", marû + *-en* ("אניח").
+- **תרגומים:** ETCSL: "I shall make room for you in the Land" – כמונו בתוכן.
 
 ### 505
 `mar-za {d}utu me-zu ḫe₂-a`
-> טרם תורגם
+> טקסי אוּתוּ – הַ־מֶה שלך יהיו!
+- **פירוק:** `mar-za {d}utu` – mar-za "טקסים" + אוּתוּ ("טקסי אוּתוּ"); `me-zu` ("הַ־מֶה שלך"); `ḫe₂-a` ("יהיו").
+- **תרגומים:** ETCSL: "The divine rites of Utu shall become your powers" – כמונו.
+- **הערות:** אוּתוּ, השמש – אל הדין והמישרים: אבן המשקולת המדויקת שייכת לו.
 
 ### 506
 `di-kud-gin₇ kur-[kur-ra] si sa₂-e`
-> טרם תורגם
+> כדיין – את הארצות יַשֵּׁר!
+- **פירוק:** `di-kud-gin₇` – di-kud "דיין" + *-gin₇* ("כדיין"); `kur-[kur-ra]` ("את הארצות"); `si sa₂-e` – si sa₂ "יישר", marû ("יַשֵּׁר").
+- **תרגומים:** ETCSL: "Be constituted as a judge in the foreign lands" – כמונו בתוכן.
+- **הקבלה:** [equivalent] `אֶבֶן שְׁלֵמָה וָצֶדֶק יִהְיֶה לָּךְ` (דברים כה:טו) – אבן המשקל כמופת של יושר ומשפט. מוטיב משותף (המשקולות של המזרח הקדום נעשו מהמטיט); כאן האבן עצמה "דיין".
+- **הערות:** *di-kud* = `דיין`; *si sa₂* = `יישר` (הקנון).
 
 ### 507
 `šu-gal-an-zu pag-du₃ [niĝ₂]-nam-ma-ka`
-> טרם תורגם
+> הקדר – של [כל דבר] – …,
+- **פירוק:** `šu-gal-an-zu` – "בעל המלאכה" (296: `קַדָּר`) ("הקדר"); `pag-du₃` – לא ברור ("…"); `[niĝ₂]-nam-ma-ka` – niĝ₂-nam "כל דבר" + גנטיב (משוחזר) ("של [כל דבר]").
+- **תרגומים:** ETCSL: "The craftsman, expert in everything" – כמונו בתוכן; *šu-gal-an-zu* `קַדָּר` כמו 296.
 
 ### 508
 `nam-kug-sig₁₇-[še₃] ḫe₂-en-na-kal-le-en`
-> טרם תורגם
+> כזהב – יוקיר אותך!
+- **פירוק:** `nam-kug-sig₁₇-[še₃]` – nam-kug-sig₁₇ "זהב, ערך זהב" + *-še₃* ("כזהב"); `ḫe₂-en-na-kal-le-en` – kal "היה יקר" + *ḫe₂-* ("יוקיר אותך").
+- **תרגומים:** ETCSL: "shall value you as if gold" – כמונו.
 
 ### 509
 `šul ba-dab₅-be₂-na u₃ ba-ra-e-ši-ku-un en-na til₃-la-zu-še₃`
-> טרם תורגם
+> עלם אשר אחזתיו – בַּל אישן בגללך, עד חייך!
+- **פירוק:** `šul ba-dab₅-be₂-na` – šul + dab₅ + *-a* ("עלם אשר אחזתיו"); `u₃ ba-ra-e-ši-ku-un` – u₃ ku "ישן" + *bara-* ("בַּל אישן בגללך"); `en-na til₃-la-zu-še₃` – en-na "עד" + til₃ "חי" + *-zu* + *-še₃* ("עד חייך").
+- **תרגומים:** ETCSL: "Young man of whom I have taken possession, because of you I shall not sleep until you come to life" – כמונו.
 
 ### 510
 `i₃-ne-eš₂ nam tar-ra {d}nin-urta-kam`
-> טרם תורגם
+> עתה, בגורל שגזר נינורתה,
+- **פירוק:** = 395.
+- **תרגומים:** ETCSL: "And now, according to the destiny fixed by Ninurta" – כמונו.
 
 ### 511
 `ud-da {na₄}ka-gen₆-na til₃-la ur₅ ḫe₂-en-na-nam-ma`
-> טרם תורגם
+> ביום – אבן־הכגננה חיה – כך יהי לו!"
+- **פירוק:** `ud-da` ("ביום"); `{na₄}ka-gen₆-na til₃-la` – + til₃ "חי" + *-a* ("אבן־הכגננה חיה"); `ur₅ ḫe₂-en-na-nam-ma` ("כך יהי לו").
+- **תרגומים:** ETCSL: "henceforth *kagena* shall live! So shall it be" – כמונו.
 
 ### 512
 `ur-saĝ-e {na₄}ĝiš-nu₁₁-gal-e ba-gub`
-> טרם תורגם
+> הגיבור – אל הבהט – עמד;
+- **פירוק:** `ur-saĝ-e` ("הגיבור"); `{na₄}ĝiš-nu₁₁-gal-e` – ĝiš-nu₁₁-gal "בהט" (מילולית "אור גדול") ("אל הבהט"); `ba-gub` ("עמד").
+- **תרגומים:** ETCSL: "The hero stood before the *ĝišnugal* (alabaster) stone" – כמונו.
+- **הקבלה:** [equivalent] `עַל רִצְפַת בַּהַט וָשֵׁשׁ וְדַר וְסֹחָרֶת` (אסתר א:ו) – הבהט כאבן יוקרה של ארמון; כאן האבן "הראויה להיכל" (515).
+- **הערות:** *ĝiš-nu₁₁-gal* = `בהט` (מות אוּר־נַמָּה); בשורה 514 בקיצור *ĝiš-nu₁₁*.
 
 ### 513
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam am₃-mi-ib-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** = 437.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil fixed its destiny" – כמונו.
 
 ### 514
 `{na₄}ĝiš-nu₁₁ su ud-gin₇ kar₂-kar₂-ka`
-> טרם תורגם
+> "בהט, אשר גופו כאור־יום זורח,
+- **פירוק:** `{na₄}ĝiš-nu₁₁` ("בהט"); `su` – "בשר, גוף" ("גופו"); `ud-gin₇` – ud "אור־יום" + *-gin₇* ("כאור־יום"); `kar₂-kar₂-ka` – kar₂ "זרח", מוכפל ("זורח").
+- **תרגומים:** ETCSL: "*Ĝišnu*, whose body shines like the daylight!" – כמונו.
+- **הערות:** *ud* "אור היום" = `אור־יום`, *kar₂* = `זרח` (הקנון); *su* `בשר` – כאן `גופו`.
 
 ### 515
 `kug luḫ-ḫa šul e₂-gal-e du₇`
-> טרם תורגם
+> כסף רחוץ, עלם הראוי להיכל,
+- **פירוק:** `kug luḫ-ḫa` – kug "כסף" + luḫ "רחץ" + *-a* ("כסף רחוץ"); `šul e₂-gal-e du₇` – šul + e₂-gal "היכל" + du₇ "ראוי" ("עלם הראוי להיכל").
+- **תרגומים:** ETCSL: "Purified silver, youth destined for the palace" – כמונו.
+- **הערות:** *e₂-gal* = `היכל` (הקנון, השער מרשה); *luḫ* = `רחץ`.
 
 ### 516
 `šu dili-zu-a mu-e-ni-zi-zi-i`
-> טרם תורגם
+> מאחר שבידך היחידה – (אלי) הרמת,
+- **פירוק:** `šu dili-zu-a` – šu + dili + *-zu* + לוקטיב ("בידך היחידה"); `mu-e-ni-zi-zi-i` – zig₃ "הרים", marû ("הרמת").
+- **תרגומים:** ETCSL: "since you alone held out your hands to me" – כמונו; `מאחר ש` – לפי ההקשר (בשומרית בלי *-gin₇*).
 
 ### 517
 `saĝ? kur-zu-a ki mu-e-ni-su-ub`
-> טרם תורגם
+> ובהרך – את הארץ נשקת,
+- **פירוק:** `saĝ? kur-zu-a` – saĝ? + kur + *-zu* + לוקטיב ("ובהרך"); `ki mu-e-ni-su-ub` – ki su-ub "נשק את הארץ" ("את הארץ נשקת").
+- **תרגומים:** ETCSL: "and you prostrated yourself before me in your mountains" – כמונו.
+- **הערות:** *ki su-ub* = `נשק את הארץ` (הקנון).
 
 ### 518
 `{ĝiš}tukul nu-mu-ra-sag₃ a₂ la-ba-ri-gur`
-> טרם תורגם
+> בנשק לא הכיתיך, זרוע – עליך לא הפניתי;
+- **פירוק:** `{ĝiš}tukul nu-mu-ra-sag₃` – tukul + *nu-* + sag₃ "הכה" ("בנשק לא הכיתיך"); `a₂ la-ba-ri-gur` – a₂ + *nu-* + gur "פנה" ("זרוע – עליך לא הפניתי").
+- **תרגומים:** ETCSL: "I did not smite you with the club, and I did not turn my strength against you" – כמונו.
 
 ### 519
 `ur-saĝ šeg₁₁ gi₄-ĝu₁₀-u₈ ba-ab-gub-en`
-> טרם תורגם
+> גיבור – בשאגתי – עמדת (לצדי);
+- **פירוק:** `ur-saĝ` ("גיבור"); `šeg₁₁ gi₄-ĝu₁₀-u₈` – šeg₁₁ gi₄ "שאג" + *-ĝu₁₀* + לוקטיב ("בשאגתי"); `ba-ab-gub-en` – gub + *-en* ("עמדת").
+- **תרגומים:** ETCSL: "Hero, you stood firm by me when I yelled out" – כמונו.
 
 ### 520
 `niĝ₂ sag₉-ga mu-zu ḫe₂-pad₃-de₃`
-> טרם תורגם
+> 'דבר נאה' – שמך יוזכר!
+- **פירוק:** `niĝ₂ sag₉-ga` – "דבר נאה" ("'דבר נאה'"); `mu-zu ḫe₂-pad₃-de₃` – mu pad₃ "הזכיר שם" + *ḫe₂-* ("שמך יוזכר").
+- **תרגומים:** ETCSL: "Your name shall be called benevolence" – כמונו.
+- **הערות:** *mu pad₃* = `הזכיר (שם)` (128).
 
 ### 521
 `erim₃ kalam-ma šu-za ḫe₂-em-si kišib-ĝal₂-bi ḫe₂-me-en`
-> טרם תורגם
+> מחסן הארץ – בידך יימלא; נושא חותמו תהי!"
+- **פירוק:** `erim₃ kalam-ma` – erim₃ "מחסן" + kalam ("מחסן הארץ"); `šu-za ḫe₂-em-si` – šu + *-zu* + לוקטיב + si + *ḫe₂-* ("בידך יימלא"); `kišib-ĝal₂-bi ḫe₂-me-en` – kišib-ĝal₂ "נושא החותם" + *-bi* + *ḫe₂-me-en* ("נושא חותמו תהי").
+- **תרגומים:** ETCSL: "The treasury of the Land shall be subject to your hand, you shall be its seal-keeper" – כמונו.
+- **הערות:** *erim₃* = `מחסן` (הקנון, EL); *kišib-ĝal₂* `נושא החותם` (236). חותמות גליל נחצבו מאבנים כאלה – הבהט חותם את המחסנים.
 
 ### 521A
 `[{d}a]-⸢nun-na⸣ […]`
-> טרם תורגם
+> האנונה […]
+- **פירוק:** `[{d}a]-⸢nun-na⸣ […]` ("האנונה […]").
+- **תרגומים:** ETCSL: "(1 ms. adds 1 line:) The Anuna ......" – כמונו.
+
+## 522–553: אבן־האלגמש; האבנים היקרות; החלמיש
 
 ### 522
 `lugal-ĝu₁₀ {na₄}algameš-e ba-gub igi dul₂ ba-an-ak`
-> טרם תורגם
+> מלכי – אל אבן־האַלְגַּמֶשׁ – עמד; עין השפיל;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}algameš-e` – אבן ה־*algameš* ("אל אבן־האַלְגַּמֶשׁ"); `ba-gub` ("עמד"); `igi dul₂ ba-an-ak` – igi "עין" + dul₂ "השפיל" + ak ("עין השפיל").
+- **תרגומים:** ETCSL: "My king turned to the *algameš* stone and frowned" – כמונו בתוכן; *dul₂* = "השפיל" (85).
+- **הערות:** *algameš* (אכדית *algamišu*) – אבן לא מזוהה (סטיאטיט?), שעשו ממנה כלים; `אבן־האַלְגַּמֶשׁ`.
 
 ### 523
 `en ib₂-ba kalam-ma inim mu-na-ni-ib-be₂`
-> טרם תורגם
+> האדון – בזעף, בארץ – דבר אומר לה;
+- **פירוק:** = 417.
+- **תרגומים:** ETCSL: "The lord spoke to it angrily in the Land" – כמונו.
 
 ### 524
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ aš₂ im-mi-ib-sar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, מקלל:
+- **פירוק:** = 418.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil cursed it" – כמונו.
 
 ### 525
 `a-gin₇ du-ĝu₁₀-še₃ en₃ mu-e-ši-tar`
-> טרם תורגם
+> "איך – על הליכתי – דרשת?
+- **פירוק:** `a-gin₇` – "איך" ("איך"); `du-ĝu₁₀-še₃` – ĝen + *-ĝu₁₀* + *-še₃* ("על הליכתי"); `en₃ mu-e-ši-tar` – en₃ tar "דרש" ("דרשת").
+- **תרגומים:** ETCSL: "What provision did you make to assist my progress?" – בתוכן קרוב; *en₃ tar* = `דרש` (48).
 
 ### 526
 `ĝiš-kiĝ₂-ti-ĝu₁₀-še₃ igi ĝen-na`
-> טרם תורגם
+> אל בית־המלאכה שלי – לפנים לך!
+- **פירוק:** `ĝiš-kiĝ₂-ti-ĝu₁₀-še₃` – ĝiš-kiĝ₂-ti "בית מלאכה" + *-ĝu₁₀* + *-še₃* ("אל בית־המלאכה שלי"); `igi ĝen-na` – igi "פנים" + ĝen, ציווי ("לפנים לך").
+- **תרגומים:** ETCSL: "Be the first to go into my forge" – כמונו.
 
 ### 527
 `{na₄}algameš sa₂-dug₄ ud-da gur₃-ru za-dim₂-e-ne (*1 ms. has instead:* ⸢za-gin₃⸣-dim₂-ne) ḫe₂-me-en (gloss: X{ki} u₄-mi ša X)`
-> טרם תורגם
+> אבן־האלגמש, המנחה הקבועה, הנישאת יום־יום, של הסַתָּתים – תהי!"
+- **פירוק:** `{na₄}algameš` ("אבן־האלגמש"); `sa₂-dug₄` – "מנחה קבועה" ("המנחה הקבועה"); `ud-da gur₃-ru` – ud + guru₃ "נשא" ("הנישאת יום־יום"); `za-dim₂-e-ne` – zadim "סַתָּת" ברבים ("של הסַתָּתים"; כתב יד אחד: *za-gin₃-dim₂-ne* "עושי הספיר"); `ḫe₂-me-en` ("תהי").
+- **תרגומים:** ETCSL: "*Algameš*, you shall be the regular sacrifice offered daily by the smiths" – כמונו; הגלוסה האכדית שבשורה פגומה.
+- **הערות:** *zadim* = `סַתָּת` (הקנון, גודאה); *sa₂-dug₄* `המנחות הקבועות` (הקורפוסים). האבן "מוקרבת" יום־יום – שוחקים אותה בבית המלאכה.
 
 ### 528
 `lugal-ĝu₁₀ {na₄}du₈-ši-a ba-gub`
-> טרם תורגם
+> מלכי – אל אבן־הדּוּשִׁיָּה – עמד;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}du₈-ši-a` – אבן ה־*dušia* ("אל אבן־הדּוּשִׁיָּה"); `ba-gub` ("עמד").
+- **תרגומים:** ETCSL: "My king turned to the *dušia* stone" – כמונו.
+- **הערות:** *dušia* – אבן יקרה (קוורץ? בדולח?), זיהוי לא ודאי; `אבן־הדּוּשִׁיָּה`. 528–542 – גזרה אחת לקבוצת אבני החן.
 
 ### 529
 `{na₄}nir {na₄}gug {na₄}za-gin₃-na gu₃ ba-an-de₂-e`
-> טרם תורגם
+> פונה אל אבן־הנִיר, אל האודם, אל הספיר,
+- **פירוק:** `{na₄}nir` – אבן ה־*nir* ("אל אבן־הנִיר"); `{na₄}gug` – "אודם" ("אל האודם"); `{na₄}za-gin₃-na` – "ספיר" ("אל הספיר"); `gu₃ ba-an-de₂-e` ("פונה").
+- **תרגומים:** ETCSL: "He addressed the *nir*, the *gug* (cornelian) and the *zagin* (lapis lazuli)" – כמונו.
+- **הקבלה:** [equivalent] `וְהַטּוּר הַשֵּׁנִי נֹפֶךְ סַפִּיר וְיָהֲלֹם` (שמות כח:יח) – רשימת אבני חן, ובה הספיר (לאזורית); כאן רשימה מסופוטמית של אבני החן ההרריות. מוטיב משותף.
+- **הערות:** *gug* = `אודם`, *za-gin₃* = `ספיר` (`../renderings.md` §2); *nir* = `אבן־הנִיר` (הקורפוסים).
 
 ### 530
 `{na₄}amaš-pa-e₃ {na₄}ša-ba {na₄}ḫu-ri₂-zum {na₄}gug-gazi {na₄}mar-ḫa-li`
-> טרם תורגם
+> אל אבן־האמשפאֵה, אל אבן־השַׁבָּא, אל אבן־החוּרִיזוּם, אל אודם־הגַּזִי, אל אבן־המַרְחַלִי,
+- **פירוק:** `{na₄}amaš-pa-e₃` – "אבן הדיר־היוצא?" ("אל אבן־האמשפאֵה"); `{na₄}ša-ba` ("אל אבן־השַׁבָּא"); `{na₄}ḫu-ri₂-zum` ("אל אבן־החוּרִיזוּם"); `{na₄}gug-gazi` – gug "אודם" + gazi (צמח צבע) ("אל אודם־הגַּזִי"); `{na₄}mar-ḫa-li` ("אל אבן־המַרְחַלִי").
+- **תרגומים:** ETCSL: "the *amaš-pa-e*, the *šaba*, the *ḫurizum*, the *gug-gazi* and the *marḫali*" – כמונו.
+- **הערות:** אבנים לא מזוהות; תעתיק (`project.md`). *gug-gazi* – סוג של אודם, ולכן `אודם־הגַּזִי`.
 
 ### 531
 `{na₄}e-gi-zag-ga {na₄}gi-rin-ḫi-li-ba {na₄}an-zu₂-gul-me {na₄}nir₂-muš-ĝir₂{ki} (*1 ms. has instead:* [… {na₄}]gazi-mu-su₃-ud)`
-> טרם תורגם
+> אל אבן־האֵגִיזַגָּה, אל אבן־הגִּירִינְחִילִיבָּה, אל אבן־האַנְזוּגּוּלְמֵה, אל אבן־הנִירְמוּשְׁגִּיר;
+- **פירוק:** `{na₄}e-gi-zag-ga` ("אל אבן־האֵגִיזַגָּה"); `{na₄}gi-rin-ḫi-li-ba` – "פרח־החן" ("אל אבן־הגִּירִינְחִילִיבָּה"); `{na₄}an-zu₂-gul-me` ("אל אבן־האַנְזוּגּוּלְמֵה"); `{na₄}nir₂-muš-ĝir₂{ki}` ("אל אבן־הנִירְמוּשְׁגִּיר"; כתב יד אחד: *[…] {na₄}gazi-mu-su₃-ud*).
+- **תרגומים:** ETCSL: "the *egi-zaga*, the *girin-ḫiliba*, the *anzugulme* and the *nir-mušĝir* stones" – כמונו.
+- **הערות:** שמות מדברים בחלקם (*gi-rin ḫi-li* "פרח חן"), אך זיהוים לא ידוע – בתעתיק.
 
 ### 532
 `en-e zi (*1 ms. has instead:* KA) {kuš}ummud-e`
-> טרם תורגם
+> האדון – … נאד –
+- **פירוק:** `en-e` ("האדון"); `zi` – סימן לא ברור (כתב יד אחד: KA) ("…"); `{kuš}ummud-e` – ummud "נאד" ("נאד").
+- **תרגומים:** ETCSL: "fixed their destinies for ...... the waterskin" – כמונו.
+- **הערות:** *ummud* = `נאד` (הקנון).
 
 ### 533
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam am₃-mi-ib-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** = 437.
+- **תרגומים:** ETCSL: "Lord Ninurta, son of Enlil, fixed their destinies" – כמונו.
 
 ### 534
 `a-na ba-du-un nitaḫ munus dim₂-ma u₃ za-e-gin₇ (*1 ms. has instead:* za-e? a-⸢gin₇⸣) ki-ĝu₁₀-še₃ (gloss: NITAḪ u₃ MUNUS ša ṭe₄-mi u₃ X)`
-> טרם תורגם
+> "איך באתן אל מקומי – זכר ואשה מעוצבים – וכמותכן!
+- **פירוק:** `a-na ba-du-un` – a-na "מה, איך" + ĝen + *-en* ("איך באתן"); `nitaḫ munus dim₂-ma` – nitaḫ "זכר" + munus "אשה" + dim₂ + *-a* ("זכר ואשה מעוצבים"); `u₃ za-e-gin₇` – "וכמוך" ("וכמותכן"); `ki-ĝu₁₀-še₃` ("אל מקומי").
+- **תרגומים:** ETCSL: "How you came to my side, male and female in form, and in your own way!" – כמונו; הגלוסה האכדית: "זכר ונקבה של דעת".
+- **הקבלה:** [divergence] `זָכָר וּנְקֵבָה בָּרָא אֹתָם` (בראשית א:כז) – צמד "זכר ו…" על יצירה מעוצבת. כאן אבנים "זכר ואשה" (אבני חן היו ממוינות לזכרים ונקבות לפי גוון), ובבראשית – האדם. מוטיב רחוק; העברית שומרת *munus* `אשה` ו־*dim₂* `עיצב`, ולא `נקבה` ו`ברא`.
+- **הערות:** *nitaḫ* = `זכר` (הקנון); *munus* = `אשה` (`../renderings.md` §2).
 
 ### 535
 `nam-tag nu-e-tuku šu-zu e₂-ĝar₈-e ba-da-ab-us₂-e (*1 ms. has instead:* ba-da-[(X)]-ri-en)`
-> טרם תורגם
+> עָווֹן אין לך; ידך – אל הקיר נצמדה;
+- **פירוק:** `nam-tag` – "עָווֹן" ("עָווֹן"); `nu-e-tuku` – *nu-* + tuku ("אין לך"); `šu-zu` ("ידך"); `e₂-ĝar₈-e` ("אל הקיר"); `ba-da-ab-us₂-e` – us₂ "נצמד" ("נצמדה"; כתב יד אחד: *ba-da-[(X)]-ri-en*).
+- **תרגומים:** ETCSL: "You committed no fault, and you supported me with strength" – בתוכן קרוב.
+- **הערות:** *nam-tag* = `עָווֹן` (174; הקנון): האבנים שלא לחמו "אין להן עוון" – משפט של אשמה וזכות.
 
 ### 536
 `ki inim-ma-ka ni₂ mu-e-ni-buluĝ₃-en`
-> טרם תורגם
+> במקום הדבר – אותי גידלת;
+- **פירוק:** `ki inim-ma-ka` – ki + inim "דבר" + גנטיב + לוקטיב ("במקום הדבר"); `ni₂ mu-e-ni-buluĝ₃-en` – ni₂ + buluĝ₃ "גידל" + *-en* ("אותי גידלת").
+- **תרגומים:** ETCSL: "You exalted me in public" – כמונו בתוכן; *buluĝ₃* = `גידל` (29: `מגודל`).
 
 ### 537
 `ad gi₄-gi₄-da ĝe₂₆-e mu-e-ni-buluĝ₃-en`
-> טרם תורגם
+> בנמלכות – אני אגדלך;
+- **פירוק:** `ad gi₄-gi₄-da` – ad gi₄ "נמלך" + קומיטטיב ("בנמלכות"); `ĝe₂₆-e` ("אני"); `mu-e-ni-buluĝ₃-en` ("אגדלך").
+- **תרגומים:** ETCSL: "Now in my deliberation, I shall exalt you" – כמונו.
+- **הערות:** הצמד 536–537: "אותי גידלת – אני אגדלך" – מידה כנגד מידה.
 
 ### 538
 `pu-uḫ₂-ru-um-ma šagina mu-e-ni-ĝar-ra-gin₇`
-> טרם תורגם
+> מאחר שבכינוס – מושל צבא שׂמת (עצמך),
+- **פירוק:** `pu-uḫ₂-ru-um-ma` – puḫrum "כינוס" (מאכדית) + לוקטיב ("בכינוס"); `šagina` – "מושל הצבא" ("מושל צבא"); `mu-e-ni-ĝar-ra-gin₇` – ĝar + *-a* + *-gin₇* ("מאחר ש… שׂמת").
+- **תרגומים:** ETCSL: "Since you made yourself general of the assembly" – כמונו.
+- **הערות:** *šagina* = `מושל הצבא` (הקנון). *puḫrum* – מלת שאילה אכדית (כמו *garadum*, 38): `כינוס`, להבדיל מ־*unken* `אספה`.
 
 ### 539
 `nir lal₃ kurun-na ḫa-ba-pad₃-de₃-en`
-> טרם תורגם
+> אבן־הניר – לדבש ולסובא – תיבחר!
+- **פירוק:** `nir` ("אבן־הניר"); `lal₃ kurun-na` – lal₃ "דבש" + kurun "סובא" + גנטיב ("לדבש ולסובא"); `ḫa-ba-pad₃-de₃-en` – pad₃ "בחר" + *ḫe₂-* + *-en* ("תיבחר").
+- **תרגומים:** ETCSL: "you, *nir*, shall be chosen for syrup and for wine" – כמונו; *kurun* = `סובא` (19).
+- **הערות:** *pad₃* "בחר" = `בחר` (הקנון; השער מרשה). אבן הניר – לכלי משקה יקרים.
 
 ### 540
 `kug-ga zid-de₃-eš mi₂ ḫe₂-[en-ne]-en-ze₂-en`
-> טרם תורגם
+> בכסף – בנאמנות – תטופחו!
+- **פירוק:** `kug-ga` – kug "כסף, מתכת יקרה" + לוקטיב ("בכסף"); `zid-de₃-eš` ("בנאמנות"); `mi₂ ḫe₂-[en-ne]-en-ze₂-en` – mi₂ dug₄ "טיפח" + *ḫe₂-* + *-enzen* ("תטופחו").
+- **תרגומים:** ETCSL: "You shall all be decorated with precious metal" – כמונו בתוכן; *mi₂ zid dug₄* = `טיפוח נאמן` (309).
 
 ### 541
 `u₂-saĝ diĝir-re-e-ne-ke₄`
-> טרם תורגם
+> *ראשית־המזון* של האלים –
+- **פירוק:** = 446.
+- **תרגומים:** ETCSL: "The principal among the gods" – ETCSL קורא כאן "ראש האלים" (ב־446 "first fruits"); השורה זהה ל־446, והעברית מועתקת, בסימון לא ודאי.
 
 ### 542
 `kur-kur-re giri₁₇ ki šu₂-šu₂-zu giri₁₇ šu ḫa-ra-ab-tag-ge`
-> טרם תורגם
+> הארצות – אף אל הארץ לפניך משפילות – יד על אף ישׂימו לך!"
+- **פירוק:** `kur-kur-re` ("הארצות"); `giri₁₇ ki šu₂-šu₂-zu` – giri₁₇ "אף" + ki "ארץ" + šu₂ "כיסה, השפיל" + *-zu* ("אף אל הארץ לפניך משפילות"); `giri₁₇ šu ḫa-ra-ab-tag-ge` – giri₁₇ šu tag "יד על אף" + *ḫe₂-* + *-ra-* ("יד על אף ישׂימו לך").
+- **תרגומים:** ETCSL: "shall cause the foreign lands to prostrate themselves before you, putting their noses to the ground" – כמונו.
+- **הערות:** "יד על אף" – מחוות התפילה (16: *giri₁₇ šu ĝal₂*).
 
 ### 543
 `lugal-ĝu₁₀ {na₄}ĝiri₂-zu₂-gal-la-ke₄ ba-gub igi dul₂ ba-an-ak`
-> טרם תורגם
+> מלכי – אל החַלָּמִישׁ – עמד; עין השפיל;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}ĝiri₂-zu₂-gal-la-ke₄` – ĝiri₂ "סכין" + zu₂ "שן" + gal ("אל החַלָּמִישׁ"); `ba-gub` ("עמד"); `igi dul₂ ba-an-ak` (= 522) ("עין השפיל").
+- **תרגומים:** ETCSL: "My king turned to the *ĝir-zu-ĝal* (flint), and frowned" – כמונו.
+- **הקבלה:** [equivalent] `הַמּוֹצִיא לְךָ מַיִם מִצּוּר הַחַלָּמִישׁ` (דברים ח:טו) – החלמיש, האבן הקשה של המדבר; *ĝiri₂-zu₂-gal* "סכין בעלת שן גדולה" – אבן הצור שמחדדים ממנה להבים. זיהוי ודאי למדי.
+- **הערות:** `חַלָּמִישׁ` – לפי הזיהוי (`project.md`).
 
 ### 544
 `en ib₂-ba kalam-ma inim mu-na-ni-ib-be₂`
-> טרם תורגם
+> האדון – בזעף, בארץ – דבר אומר לה;
+- **פירוק:** = 417.
+- **תרגומים:** ETCSL: "The lord spoke to it angrily in the Land" – כמונו.
 
 ### 545
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ aš₂ im-mi-ib-sar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, מקלל:
+- **פירוק:** = 418.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil cursed it" – כמונו.
 
 ### 546
 `e {na₄}ĝiri₂-zu₂-gal-la lu₂ 2 a-na-bi`
-> טרם תורגם
+> "הוי, חלמיש, איש־שניים – מה זה?
+- **פירוק:** `e` ("הוי"); `{na₄}ĝiri₂-zu₂-gal-la` ("חלמיש"); `lu₂ 2` – "איש של שניים, דו־פרצופי" ("איש־שניים"); `a-na-bi` ("מה זה").
+- **תרגומים:** ETCSL: "Ah, duplicitous *ĝir-zu-ĝal*, what then?" – כמונו.
+- **הערות:** "איש־שניים" – החלמיש שנבקע לשני להבים; וגם הבוגד שעמד בשני הצדדים.
 
 ### 547
 `am kur-zu-a ⸢si?⸣ ḫe₂-me-ni-bur₂ U₃.GAN-⸢še₃⸣ nu₂-a`
-> טרם תורגם
+> ראם – בהרך – קרנך תיבקע!; אל … – שכוב!
+- **פירוק:** `am` ("ראם"); `kur-zu-a` ("בהרך"); `⸢si?⸣ ḫe₂-me-ni-bur₂` – si "קרן" + bur₂ "פרם, בקע" + *ḫe₂-* ("קרנך תיבקע"); `U₃.GAN-⸢še₃⸣` – לא ברור ("אל …"); `nu₂-a` – nu₂ "שכב" ("שכוב").
+- **תרגומים:** ETCSL: "They shall split your horns, wild bull, in your mountains. Lie down before the ......." – כמונו.
 
 ### 548
 `nu-mu-e-sig₁₀-ge saĝ mi-ri-ib-us₂`
-> טרם תורגם
+> לא השתווית (לי); ראש לך נצמד;
+- **פירוק:** `nu-mu-e-sig₁₀-ge` – *nu-* + sig₁₀ "הושווה", marû ("לא השתווית"); `saĝ mi-ri-ib-us₂` – saĝ us₂ "הצמיד ראש" ("ראש לך נצמד").
+- **תרגומים:** ETCSL: "You were not equal to me who supported you" – בתוכן קרוב; *sig₁₀* – כמו 149 ("לא *תשווה*").
 
 ### 549
 `barag-gin₇ mu-un-si-il-le lu₂ ḫe₂-ta-sig-ge`
-> טרם תורגם
+> כשק – אפלח אותך; אנשים – ירסקוך!
+- **פירוק:** `barag-gin₇` – barag "שק" + *-gin₇* ("כשק"); `mu-un-si-il-le` – sil "פילח", marû ("אפלח אותך"); `lu₂ ḫe₂-ta-sig-ge` – lu₂ + sig "כתש, ריסק" + *ḫe₂-* ("אנשים ירסקוך").
+- **תרגומים:** ETCSL: "I shall rip you like a sack, and people will smash you into tiny pieces" – כמונו.
 
 ### 550
 `tibira za-ra ḫa-ra-ĝal₂? umbin ḫe₂-tag-ge`
-> טרם תורגם
+> חרש־המתכת – עליך יהי; בטופר יגע בך!
+- **פירוק:** `tibira` – "חרש־מתכת" ("חרש־המתכת"); `za-ra ḫa-ra-ĝal₂?` – za + דטיב + ĝal₂ + *ḫe₂-* ("עליך יהי"); `umbin ḫe₂-tag-ge` – umbin "טופר, מפסלת" + tag "נגע" + *ḫe₂-* ("בטופר יגע בך").
+- **תרגומים:** ETCSL: "The metalworker shall deal with you, he shall use his chisel on you" – כמונו.
+- **הערות:** *umbin* = `טופר` (58): כאן כלי החרש. החלמיש – אבן המחדד ומכה האש של הנפח.
 
 ### 551
 `šul usu niĝ₂ kur₂ de₆-a-zu`
-> טרם תורגם
+> עלם בעל עוצמה, נושא הדבר הנכרי,
+- **פירוק:** `šul usu` – šul + usu "עוצמה" ("עלם בעל עוצמה"); `niĝ₂ kur₂ de₆-a-zu` – niĝ₂ kur₂ "דבר נכרי" + de₆ "נשא" + *-a* + *-zu* ("נושא הדבר הנכרי").
+- **תרגומים:** ETCSL: "Young man, massive, bearer of hatred" – בתוכן קרוב; *niĝ₂ kur₂* = `דבר נכרי` (הקנון).
 
 ### 552
 `nagar lu₂ kiĝ₂ ga-ab-sam₂-a di-di-⸢da?⸣`
-> טרם תורגם
+> הנגר – האומר 'אקנה (אותו) למלאכה' –
+- **פירוק:** `nagar` – "נגר" ("הנגר"); `lu₂ kiĝ₂ ga-ab-sam₂-a` – lu₂ + kiĝ₂ "מלאכה" + *ga-* + sam₂ "קנה" ("'אקנה (אותו) למלאכה'"); `di-di-⸢da?⸣` – dug₄ ("האומר").
+- **תרגומים:** ETCSL: "the carpenter, saying 'I wish to buy it for my work'" – כמונו.
+- **הערות:** *nagar* = `נגר` (הקנון).
 
 ### 553
 `a dug₄-ga-gin₇ a ḫe₂-ri-ib-gi₄-gi₄ munu₄-e-eš ḫe₂-gaz-gaz`
-> טרם תורגם
+> כהשקיה – מים ישיב עליך; כלתת – ירסק אותך!"
+- **פירוק:** `a dug₄-ga-gin₇` – a dug₄ "השקה" + *-a* + *-gin₇* ("כהשקיה"); `a ḫe₂-ri-ib-gi₄-gi₄` – a + gi₄ "השיב" + *ḫe₂-* ("מים ישיב עליך"); `munu₄-e-eš` – munu₄ "לתת" + *-eš* ("כלתת"); `ḫe₂-gaz-gaz` – gaz "ריסק", מוכפל + *ḫe₂-* ("ירסק אותך").
+- **תרגומים:** ETCSL: "shall wet you with water ...... and shall crush you like malt" – כמונו.
+- **הערות:** *gaz* = `הרג` באנשים (הקנון); כאן, באבן ובלתת, `ריסק` – פיצול לפי ההקשר. *a dug₄* – כמו 310 (`המושקה`).
+
+## 554–608: אבן־האימן ואבן־האליגה; אבן־המשדה, הדובן והאורותום; השגרה; המרחושה; החשתום
 
 ### 554
 `lugal-ĝu₁₀ {na₄}im-an-e ba-gub`
-> טרם תורגם
+> מלכי – אל אבן־האִימַן – עמד;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}im-an-e` – אבן ה־*iman* ("אל אבן־האִימַן"); `ba-gub` ("עמד").
+- **תרגומים:** ETCSL: "My king turned to the *iman* stones" – כמונו.
 
 ### 555
 `{na₄}al-li₂-ga gu₃ [ba-an]-de₂-e`
-> טרם תורגם
+> פונה אל אבן־האַלִּיגָה;
+- **פירוק:** `{na₄}al-li₂-ga` ("אל אבן־האַלִּיגָה"); `gu₃ [ba-an]-de₂-e` ("פונה").
+- **תרגומים:** ETCSL: "he addressed the *alliga* stones" – כמונו.
 
 ### 556
 `{d}nin-urta dumu {d}en-lil₂-[la₂-ke₄] nam im-mi-ib-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** = 437.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil fixed their destiny" – כמונו.
 
 ### 557
 `{na₄}im-ma-an kur-ra šeg₁₁ mu-[X-gi₄-gi₄]`
-> טרם תורגם
+> "אבן־האימן, בהר – [שאגת] עלי;
+- **פירוק:** `{na₄}im-ma-an` ("אבן־האימן"); `kur-ra` ("בהר"); `šeg₁₁ mu-[X-gi₄-gi₄]` – šeg₁₁ gi₄ "שאג" (הפועל משוחזר) ("[שאגת] עלי").
+- **תרגומים:** ETCSL: "*Iman* stones, in the mountains you cried out against me" – כמונו.
 
 ### 558
 `gu₃ ḫuš me₃ gu₃ ḫuš bi₂-ib-[ra-X]`
-> טרם תורגם
+> קול נורא של קרב – קול נורא [הכית];
+- **פירוק:** `gu₃ ḫuš me₃` ("קול נורא של קרב"); `gu₃ ḫuš` ("קול נורא"); `bi₂-ib-[ra-X]` – ra "הכה" (משוחזר) ("[הכית]").
+- **תרגומים:** ETCSL: "You fiercely uttered battle-yells" – כמונו.
+- **הערות:** *gu₃ ra* = `הכה קול` (174).
 
 ### 559
 `izi-gin₇ mu-la₂-en-ze₂-en`
-> טרם תורגם
+> כאש – *אתלה* אתכן;
+- **פירוק:** `izi-gin₇` ("כאש"); `mu-la₂-en-ze₂-en` – la₂ "תלה" + *-enzen* ("*אתלה* אתכן").
+- **תרגומים:** ETCSL: "I shall enflame you like fire" – ETCSL: "אבעיר"; *la₂* לפי הלמה של ETCSL "תלה".
 
 ### 560
 `ud-gin₇ mu-dub-bu-un-ze₂-en`
-> טרם תורגם
+> כסערה – אצבור אתכן;
+- **פירוק:** `ud-gin₇` ("כסערה"); `mu-dub-bu-un-ze₂-en` – dub "צבר" ("אצבור אתכן").
+- **תרגומים:** ETCSL: "Like a storm I shall overturn you" – בתוכן קרוב; *dub* = `צבר` (296).
 
 ### 561
 `{u₂}numun₂-gin₇ mu-sag₃-ge-en-ze₂-en`
-> טרם תורגם
+> כחלפה – אכה אתכן;
+- **פירוק:** `{u₂}numun₂-gin₇` ("כחלפה"); `mu-sag₃-ge-en-ze₂-en` – sag₃ "הכה" ("אכה אתכן").
+- **תרגומים:** ETCSL: "I shall strip you like esparto grass" – בתוכן קרוב.
 
 ### 562
 `{u₂}numun₂-gin₇ mu-[e]-bur₁₂-re-[en]-ze₂-en`
-> טרם תורגם
+> כחלפה – אעקור אתכן;
+- **פירוק:** `{u₂}numun₂-gin₇` ("כחלפה"); `mu-[e]-bur₁₂-re-[en]-ze₂-en` – bur₁₂ "עקר" ("אעקור אתכן").
+- **תרגומים:** ETCSL: "I shall rip you up like esparto grass" – כמונו.
+- **הערות:** *bur₁₂* = `עקר` (292).
 
 ### 563
 `a-ba šu in-ne-ši-in-de₆`
-> טרם תורגם
+> מי יביא אליהן יד?
+- **פירוק:** `a-ba` ("מי"); `šu in-ne-ši-in-de₆` – šu + de₆ "הביא", *-ne-ši-* "אליהן" ("יביא אליהן יד").
+- **תרגומים:** ETCSL: "Who will assist you then?" – כמונו בתוכן; = 628.
 
 ### 564
 `{na₄}im-ma-an gu₃ de₂-zu na-an-kal-am₃ en₃-zu na-an-tar-re`
-> טרם תורגם
+> אבן־האימן – קול צעקתך אַל ייקר!; אחריך – אַל ידרשו!
+- **פירוק:** `{na₄}im-ma-an` ("אבן־האימן"); `gu₃ de₂-zu` – gu₃ de₂ (שם) + *-zu* ("קול צעקתך"); `na-an-kal-am₃` – *na-* + kal "יקר" ("אַל ייקר"); `en₃-zu na-an-tar-re` – en₃ tar "דרש" + *na-* ("אחריך – אַל ידרשו").
+- **תרגומים:** ETCSL: "*Iman* stone: your cries shall not be valued, no attention shall be paid to them" – כמונו.
 
 ### 565
 `{na₄}im-ma-an {na₄}al-li₂-ga e₂-gal-la du-u₃-zu na-an-sa₂`
-> טרם תורגם
+> אבן־האימן, אבן־האליגה – הליכתכן אל ההיכל – אַל תשיג!"
+- **פירוק:** `{na₄}im-ma-an {na₄}al-li₂-ga` ("אבן־האימן, אבן־האליגה"); `e₂-gal-la` – e₂-gal "היכל" + לוקטיב ("אל ההיכל"); `du-u₃-zu` – ĝen + *-zu* ("הליכתכן"); `na-an-sa₂` – *na-* + sa₂ "השיג" ("אַל תשיג").
+- **תרגומים:** ETCSL: "*Iman* stone, *alliga* stone: your path shall not lead to the palace" – כמונו.
+- **הערות:** *e₂-gal* = `היכל` (515): הניגוד לבהט, "הראוי להיכל".
 
 ### 566
 `[lugal]-ĝu₁₀ {na₄}maš-da im-ma-gub`
-> טרם תורגם
+> [מלכי] – אל אבן־המַשְׁדָּה – עמד;
+- **פירוק:** `[lugal]-ĝu₁₀` (משוחזר) ("[מלכי]"); `{na₄}maš-da` – אבן ה־*mašda* ("אל אבן־המַשְׁדָּה"); `im-ma-gub` ("עמד").
+- **תרגומים:** ETCSL: "My king turned to the *mašda* stone" – כמונו.
 
 ### 567
 `{na₄}dub-ba-an {na₄}u₂-ru-tum-e gu₃ ba-an-de₂`
-> טרם תורגם
+> פנה אל אבן־הדּוּבַּן ואל אבן־האוּרוּתוּם;
+- **פירוק:** `{na₄}dub-ba-an` ("אל אבן־הדּוּבַּן"); `{na₄}u₂-ru-tum-e` ("ואל אבן־האוּרוּתוּם"); `gu₃ ba-an-de₂` ("פנה").
+- **תרגומים:** ETCSL: "He addressed the *dubban* and *urutum* stones" – כמונו.
 
 ### 568
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ in-di₃ bi₂-ib-kur-ku`
-> טרם תורגם
+> נינורתה, בן אנליל – את שבילן *קבע*:
+- **פירוק:** `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄` ("נינורתה, בן אנליל"); `in-di₃ bi₂-ib-kur-ku` – = 416 ("את שבילן *קבע*").
+- **תרגומים:** ETCSL: "Ninurta son of Enlil defined (?) their characteristic behaviour" – כמונו.
 
 ### 569
 `{na₄}maš-da {na₄}dub-ba-an ga-an-ze-er bar₇-a`
-> טרם תורגם
+> "אבן־המשדה, אבן־הדובן – כירה בוערת;
+- **פירוק:** `{na₄}maš-da {na₄}dub-ba-an` ("אבן־המשדה, אבן־הדובן"); `ga-an-ze-er bar₇-a` – ganzer "כירה, מחתה" + bar₇ "בער" + *-a* ("כירה בוערת").
+- **תרגומים:** ETCSL: "*Mašda* stone, *dubban* stone, blazing fires" – כמונו.
 
 ### 570
 `{na₄}u₂-ru-tum na-me nu-gub-bu`
-> טרם תורגם
+> אבן־האורותום, אשר דבר לא עומד (בפניה);
+- **פירוק:** `{na₄}u₂-ru-tum` ("אבן־האורותום"); `na-me nu-gub-bu` – na-me "כלשהו" + *nu-* + gub, marû ("אשר דבר לא עומד").
+- **תרגומים:** ETCSL: "*urutum* stone, which nothing resists" – כמונו.
 
 ### 571
 `{na₄}ga-sur-ra zi murgu₂-še₃ šub-bu ḫe₂-em-ta-ab-KA×NE-a`
-> טרם תורגם
+> אבן־הגסורה – … – הוצתה?,
+- **פירוק:** `{na₄}ga-sur-ra` ("אבן־הגסורה"); `zi murgu₂-še₃ šub-bu` – לא ברור ("…"); `ḫe₂-em-ta-ab-KA×NE-a` – סימן "פה + אש" ("הוצתה?").
+- **תרגומים:** ETCSL: "when the *gasura* stone ...... and you were set ablaze" – כמונו.
 
 ### 572
 `ki-bal-a sur₃-gin₇ ma-mu₂-un-ze₂-en`
-> טרם תורגם
+> בארץ המרי – *כתעלה* – עלי צמחתן;
+- **פירוק:** `ki-bal-a` ("בארץ המרי"); `sur₃-gin₇` – sur₃ "תעלה, חריץ" + *-gin₇* ("*כתעלה*"); `ma-mu₂-un-ze₂-en` – mu₂ "צמח, בער?" + *-ma-* + *-enzen* ("עלי צמחתן").
+- **תרגומים:** ETCSL: "you burnt against me in the rebel lands like a brazier" – בתוכן אחר; אנו לפי הלמות (*sur₃* = `תעלה`, 259; *mu₂* = `צמח`), בסימון.
 
 ### 573
 `kur sa-ba mu-e-ši-gub-bu-un-za-na-gin₇`
-> טרם תורגם
+> מאחר שבארץ סַבָּא – מולי עמדתן,
+- **פירוק:** `kur sa-ba` – kur + סַבָּא, שם ארץ ("בארץ סַבָּא"); `mu-e-ši-gub-bu-un-za-na-gin₇` – gub + *-enzen* + *-a* + *-gin₇* ("מאחר ש… מולי עמדתן").
+- **תרגומים:** ETCSL: "Since you all stood against me in the land of Saba" – כמונו.
+- **הערות:** סַבָּא – ארץ הררית לא מזוהה; אין קשר לשבא ולסבא המקראיות, ולכן בכתיב בסמ"ך.
 
 ### 574
 `{na₄}maš-da udu-gin₇ ḫe₂-sur-sur-ne`
-> טרם תורגם
+> אבן־המשדה – כצאן *יקיזו* אותך!
+- **פירוק:** `{na₄}maš-da` ("אבן־המשדה"); `udu-gin₇` ("כצאן"); `ḫe₂-sur-sur-ne` – sur "נטף, הקיז", מוכפל + *ḫe₂-* ("*יקיזו* אותך").
+- **תרגומים:** ETCSL: "*mašda* stone, they shall slaughter you like a sheep" – בתוכן קרוב; *sur* "נטף" (172).
+- **הערות:** משחק: *maš* "גדי, צאן" בשם האבן.
 
 ### 575
 `{na₄}dub-ba-an niĝ₂ ze₂-re-de₃ ḫe₂-bi₂-sag₃-ge-ne`
-> טרם תורגם
+> אבן־הדובן – לתלוש דבר – יכו בך!
+- **פירוק:** `{na₄}dub-ba-an` ("אבן־הדובן"); `niĝ₂ ze₂-re-de₃` – niĝ₂ + ze₂-er "תלש" + *-ed* ("לתלוש דבר"); `ḫe₂-bi₂-sag₃-ge-ne` – sag₃ "הכה" + *ḫe₂-* ("יכו בך").
+- **תרגומים:** ETCSL: "*Dubban* stone, they shall crunch you for pulverising" – בתוכן קרוב.
 
 ### 576
 `{na₄}u₂-ru-tum mi-tum-gin₇ u₃-sar ḫe₂-ak-ne`
-> טרם תורגם
+> אבן־האורותום – כמיטום – ישחיזו אותך!
+- **פירוק:** `{na₄}u₂-ru-tum` ("אבן־האורותום"); `mi-tum-gin₇` ("כמיטום"); `u₃-sar ḫe₂-ak-ne` – u₃-sar "השחזה" + ak + *ḫe₂-* ("ישחיזו אותך").
+- **תרגומים:** ETCSL: "*Urutum* stone, they shall sharpen you for the battle-mace" – כמונו בתוכן.
 
 ### 577
 `zabar ḫu-ut-pa (*1 ms. has instead:* PA.GAG) (*another ms. has instead:* PA.A) diĝir-re-e-ne-ka`
-> טרם תורגם
+> ארד – *חודי־החצים* של האלים –
+- **פירוק:** `zabar` – "ארד" ("ארד"); `ḫu-ut-pa` – ḫutpû (מאכדית), "חוד חץ?" ("*חודי־החצים*"; כתבי יד: PA.GAG, PA.A); `diĝir-re-e-ne-ka` ("של האלים").
+- **תרגומים:** ETCSL: "with bronze, the arrowheads of the gods" – כמונו.
+- **הערות:** *zabar* = `ארד` (הקנון).
 
 ### 578
 `ĝiri₂ ḫuš sa-sa-da giĝ₄-e ḫe₂-bi₂-sag₃-ge-ne (gloss: pat-ru₃ ez-zu-tum i-na za-qa₂-tim li-qa-X X)`
-> טרם תורגם
+> פגיון נורא … – ב… – יכו בך!"
+- **פירוק:** `ĝiri₂ ḫuš` – ĝiri₂ "פגיון" + ḫuš ("פגיון נורא"); `sa-sa-da` – לא ברור ("…"); `giĝ₄-e` – "שקל? גרזן?" ("ב…"); `ḫe₂-bi₂-sag₃-ge-ne` ("יכו בך").
+- **תרגומים:** ETCSL: "they shall smash you with the axe, stinging with fierce swords" – בתוכן קרוב; הגלוסה האכדית: *patrū ezzūtum ina zaqatim* "פגיונות עזים בדקירה".
+- **הערות:** *ĝiri₂* = `פגיון` (הקנון).
 
 ### 579
 `lugal-ĝu₁₀ {na₄}ša-ga-ra im-ma-gub`
-> טרם תורגם
+> מלכי – אל אבן־השַׁגַרָה – עמד;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}ša-ga-ra` ("אל אבן־השַׁגַרָה"); `im-ma-gub` ("עמד").
+- **תרגומים:** ETCSL: "My king turned to the *šagara* stone" – כמונו.
 
 ### 580
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam im-mi-ib-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** = 437.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil fixed its destiny" – כמונו.
 
 ### 581
 `{na₄}ša-ga-ra saĝ edin-na dili-bi du saĝ-du tibir ra`
-> טרם תורגם
+> "אבן־השגרה, המכה באגרוף את ראש ההולך לבדו בערבה,
+- **פירוק:** `{na₄}ša-ga-ra` ("אבן־השגרה"); `saĝ edin-na dili-bi du` – saĝ "ראש" + edin "ערבה" + dili + ĝen ("את ראש ההולך לבדו בערבה"); `saĝ-du tibir ra` – saĝ-du "קודקוד" + tibir "אגרוף" + ra ("המכה באגרוף").
+- **תרגומים:** ETCSL: "*Šagara* stone, who smash (?) your head against anyone travelling alone in the desert" – כמונו בתוכן.
 
 ### 582
 `kur-ra a₂ dab₅-ba-e-ĝa₂ mu-e-ni-zukum?`
-> טרם תורגם
+> בהר – בעת שזרועי אחוזה – רמסת (אותי),
+- **פירוק:** `kur-ra` ("בהר"); `a₂ dab₅-ba-e-ĝa₂` – a₂ + dab₅ "אחוז" + *-a* + *-ĝu₁₀* + לוקטיב ("בעת שזרועי אחוזה"); `mu-e-ni-zukum?` – zukum "רמס" ("רמסת").
+- **תרגומים:** ETCSL: "in the mountains when my arms were occupied you tried to trample on me" – כמונו.
 
 ### 583
 `me₃-ba la-la mu-e-ni-ĝar-ra-gin₇`
-> טרם תורגם
+> מאחר שבקרב – עונג שׂמת,
+- **פירוק:** `me₃-ba` ("בקרב"); `la-la` – "עונג, שובע" ("עונג"); `mu-e-ni-ĝar-ra-gin₇` ("מאחר ש… שׂמת").
+- **תרגומים:** ETCSL: "Since you glutted yourself in the battle" – כמונו בתוכן; *la-la* = `עֹנֶג` (הקנון).
 
 ### 584
 `ad-KID-e gi ḫe₂-em-ta-gu₄-ud-e ki-nu₂-za ḫe₂-bi₂-šub-be₂`
-> טרם תורגם
+> קולע־הקנים – קנים בך יקפיץ; אל משכבך יַשְׁלִיכֵךְ!
+- **פירוק:** `ad-KID-e` – "קולע קנים" ("קולע־הקנים"); `gi ḫe₂-em-ta-gu₄-ud-e` – gi "קנה" + gu₄-ud "קפץ" + *ḫe₂-* ("קנים בך יקפיץ"); `ki-nu₂-za` – ki-nu₂ "משכב" + *-zu* + לוקטיב ("אל משכבך"); `ḫe₂-bi₂-šub-be₂` – šub "השליך" + *ḫe₂-* ("יַשְׁלִיכֵךְ").
+- **תרגומים:** ETCSL: "the reed-worker shall make the reeds jump with you. You shall be thrown onto your couch" – כמונו.
+- **הערות:** *ki-nu₂* = `משכב` (הקנון). אבן השגרה – משקולת או כלי של קולע המחצלות.
 
 ### 585
 `SIG₇-a ama ugu-za ḫe₂-bi₂-tur-tur zig₃-ga-ab-zu nam-me`
-> טרם תורגם
+> ה… של האם אשר ילדתך – יקטן!; 'קום!' – אַל יאמרו לך!
+- **פירוק:** `SIG₇-a` – לא ברור ("ה…"); `ama ugu-za` – ama + ugu "ילד" + *-zu* ("של האם אשר ילדתך"); `ḫe₂-bi₂-tur-tur` – tur "הקטין" + *ḫe₂-* ("יקטן"); `zig₃-ga-ab-zu` – zig₃ ציווי + *-zu* ("'קום!' … לך"); `nam-me` – *na-* + me "היה" ("אַל יאמרו").
+- **תרגומים:** ETCSL: "the appearance (?) of your mother and father who bore you shall be forgotten (?). No one shall say to you, 'Get up'" – כמונו בתוכן.
 
 ### 586
 `a₂-aš₂-zu-a lu₂ na-an-ni-til₃-le`
-> טרם תורגם
+> לחסרונך – איש אַל *יחיה*!
+- **פירוק:** `a₂-aš₂-zu-a` – a₂-aš₂ "תשוקה, חסרון" + *-zu* + לוקטיב ("לחסרונך"); `lu₂ na-an-ni-til₃-le` – lu₂ + *na-* + til₃ "חי", marû ("איש אַל *יחיה*").
+- **תרגומים:** ETCSL: "no one shall have the feeling that he misses you" – בתוכן קרוב; *til₃* לפי הלמה ("חי").
 
 ### 587
 `u₂-gu ba-an-de₂-zu uĝ₃-e nam-me`
-> טרם תורגם
+> אבדנך – בפי העם אַל יהי!
+- **פירוק:** `u₂-gu ba-an-de₂-zu` – u₂-gu de₂ "אבד" + *-zu* ("אבדנך"); `uĝ₃-e` ("בפי העם"); `nam-me` ("אַל יהי").
+- **תרגומים:** ETCSL: "the people shall not complain about your loss" – כמונו בתוכן.
 
 ### 588
 `me da-ri₂-še₃ du₃-a ki ni₂ dub₂-bu {d}nin-ḫur-saĝ-ka-še₃`
-> טרם תורגם
+> אל הַ־מֶה הבנויים לנצח, אל מקום מרגועה של נין־חורסגה,
+- **פירוק:** `me da-ri₂-še₃ du₃-a` – me + da-ri₂ "נצח" + *-še₃* + du₃ "נבנה" + *-a* ("אל הַ־מֶה הבנויים לנצח"); `ki ni₂ dub₂-bu` – = 190 ("אל מקום מרגועה"); `{d}nin-ḫur-saĝ-ka-še₃` ("של נין־חורסגה").
+- **תרגומים:** ETCSL: "In praise of the eternally-created powers in Ninḫursaĝa's resting place" – כמונו.
 
 ### 589
 `ka tar-re-de₃ barag-ba u₃-bi₂-in-gurud-de₃`
-> טרם תורגם
+> לתשבחת – לאחר שהושלכת על דוכנו –
+- **פירוק:** `ka tar-re-de₃` – ka tar "תשבחת" + *-ed* ("לתשבחת"); `barag-ba` – barag "דוכן" + *-bi* + לוקטיב ("על דוכנו"); `u₃-bi₂-in-gurud-de₃` – *u₃-* + gurud "השליך" ("לאחר שהושלכת").
+- **תרגומים:** ETCSL: "you shall be discarded on the dais there" – כמונו.
+- **הערות:** *ka-tar* = `תשבחת` (הקנון).
 
 ### 590
 `{kaš}dida nam udu-še₃ lu₂ ḫa-ra-ab-zil-e`
-> טרם תורגם
+> דִּידָה – כמנת־צאן – איש יתן לך!
+- **פירוק:** `{kaš}dida` – dida "תמצית־שעורה (לבירה)" ("דִּידָה"); `nam udu-še₃` – nam + udu "צאן" + *-še₃* ("כמנת־צאן"); `lu₂ ḫa-ra-ab-zil-e` – lu₂ + zil + *ḫe₂-* ("איש יתן לך").
+- **תרגומים:** ETCSL: "They shall feed you on malt, as they do for sheep" – כמונו.
+- **הערות:** *dida* – תמצית לתת שממנה תוססים שיכר; בתעתיק.
 
 ### 591
 `zid₂ dub-dub-ba-bi ḫe₂-ḫul₂-le-en ki-bur₂-ru-zu ḫe₂-a`
-> טרם תורגם
+> בקמח הצבור שלו – תשמח!; זה פִּשְׁרְךָ יהי!"
+- **פירוק:** `zid₂ dub-dub-ba-bi` – zid₂ "קמח" + dub "צבר", מוכפל + *-a* + *-bi* ("בקמח הצבור שלו"); `ḫe₂-ḫul₂-le-en` – ḫul₂ "שמח" + *ḫe₂-* ("תשמח"); `ki-bur₂-ru-zu` – ki-bur₂ "פשר, פירוש" + *-zu* ("פִּשְׁרְךָ"); `ḫe₂-a` ("יהי").
+- **תרגומים:** ETCSL: "you shall content yourself with a portion of scattered flour. This shall be the explanation for you" – כמונו.
+- **הקבלה:** [equivalent] `זֶה פִּתְרֹנוֹ` (בראשית מ:יב) – נוסחת הפשר של משמעות; כאן "פשרה" של האבן – הסבר טבעה ושימושה. מוטיב רחוק.
+- **הערות:** *bur₂* "חשף, פירש" = `פשר` (הקורפוסים: `פשר` רק ל־*bur₂*). אבן ריחיים קטנה, שחוקה בקמח.
 
 ### 592
 `lugal-ĝu₁₀ {na₄}mar-ḫu-ša ba-gub`
-> טרם תורגם
+> מלכי – אל אבן־המַרְחוּשָׁה – עמד;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}mar-ḫu-ša` ("אל אבן־המַרְחוּשָׁה"); `ba-gub` ("עמד").
+- **תרגומים:** ETCSL: "My king turned to the *marḫuša* stone" – כמונו.
 
 ### 593
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam im-mi-ib-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** = 437.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil pronounced its destiny" – כמונו.
 
 ### 594
 `{na₄}mar-ḫu-ša ki-ĝu₁₀-uš gu mu-⸢un⸣-[X]-ma-te-en ba-dab₅-be₂-en`
-> טרם תורגם
+> "אבן־המרחושה – אל מקומי – חוט …; קרבת אלי, נאחזת;
+- **פירוק:** `{na₄}mar-ḫu-ša` ("אבן־המרחושה"); `ki-ĝu₁₀-uš` ("אל מקומי"); `gu mu-⸢un⸣-[X]-ma-te-en` – gu "חוט" + te "קרב" ("חוט …; קרבת אלי"); `ba-dab₅-be₂-en` – dab₅ "נאחז" + *-en* ("נאחזת").
+- **תרגומים:** ETCSL: "*Marḫuša*, ...... the string in my place, ...... you were taken" – כמונו.
 
 ### 595
 `šer₇-da iri-za-ka im-šub-be₂-en [X] ⸢ĜIRI₃⸣-ni bi₂-[X]-na-ak-[(X)]`
-> טרם תורגם
+> מעֲבֵרַת עירך – נפלת (ממנה); […] רגלו? …;
+- **פירוק:** `šer₇-da iri-za-ka` – šer₇-da "עֲבֵרָה" + iri + *-zu* + גנטיב + לוקטיב ("מעֲבֵרַת עירך"); `im-šub-be₂-en` – šub "נפל" + *-en* ("נפלת"); `[X] ⸢ĜIRI₃⸣-ni bi₂-[X]-na-ak-[(X)]` ("[…] רגלו? …").
+- **תרגומים:** ETCSL: "since you did not participate in the crimes of your city" – בתוכן קרוב.
+- **הערות:** *šer₇-da* = `עֲבֵרָה` (הקנון; `חטא` שמורה).
 
 ### 596
 `{na₄}bur šaĝan ḫe₂-me-en a ḫe₂-em-[da]-an-sim?-e`
-> טרם תורגם
+> קערת־האבן של כד־השַׁגַן תהי; מים יסוננו בך!
+- **פירוק:** `{na₄}bur šaĝan` – bur "קערה" + šaĝan "כד, כלי סינון" ("קערת־האבן של כד־השַׁגַן"); `ḫe₂-me-en` ("תהי"); `a ḫe₂-em-[da]-an-sim?-e` – a + sim "סינן" + *ḫe₂-* ("מים יסוננו בך").
+- **תרגומים:** ETCSL: "you shall be the bowl under the filter-jug, the water shall filter into you" – כמונו.
+- **הערות:** *bur* = `קערה` (גודאה).
 
 ### 597
 `{na₄}mar-ḫu-ša u-gun₃ ḫe₂-[ni-tag]-ge en sag₉-ba ḫe₂-[X] DI`
-> טרם תורגם
+> אבן־המרחושה – בשיבוץ [תיגע]; האדון – ביופייה – …;
+- **פירוק:** `{na₄}mar-ḫu-ša` ("אבן־המרחושה"); `u-gun₃` – "שיבוץ, עבודת שבץ" ("בשיבוץ"); `ḫe₂-[ni-tag]-ge` – tag "נגע" (הגזע משוחזר) ("[תיגע]"); `en sag₉-ba` – en + sag₉ "נאה" + *-bi* + לוקטיב ("האדון – ביופייה"); `ḫe₂-[X] DI` ("…").
+- **תרגומים:** ETCSL: "*Marḫuša*, you shall be used for inlay-work, ......." – כמונו.
 
 ### 598
 `kirid-da kug-ga šu gal ḫe₂-[em]-⸢mi⸣-du₇`
-> טרם תורגם
+> בסיכות הטהורות – ביד גדולה תושלם!
+- **פירוק:** `kirid-da kug-ga` – kirid "סיכה (לשיער)" + kug "טהור" + לוקטיב ("בסיכות הטהורות"); `šu gal ḫe₂-[em]-⸢mi⸣-du₇` – = 474 ("ביד גדולה תושלם").
+- **תרגומים:** ETCSL: "You shall be the perfect ornament for sacred brooches" – כמונו בתוכן.
 
 ### 599
 `{na₄}mar-ḫu-ša e₂ diĝir-re-[e]-⸢ne⸣-ka me-te-aš ḫe₂-em-mi-ĝal₂`
-> טרם תורגם
+> אבן־המרחושה – בבתי האלים – הולמת תהי!"
+- **פירוק:** `{na₄}mar-ḫu-ša` ("אבן־המרחושה"); `e₂ diĝir-re-[e]-⸢ne⸣-ka` – e₂ + diĝir ברבים + גנטיב + לוקטיב ("בבתי האלים"); `me-te-aš ḫe₂-em-mi-ĝal₂` – = 478 ("הולמת תהי").
+- **תרגומים:** ETCSL: "*Marḫuša*, you shall be duly praised in the temples of the gods" – ETCSL: "praised"; *me-te-aš ĝal₂* = `הולם` (478).
 
 ### 600
 `ur-saĝ ḫaš₂-tum-e ba-gub`
-> טרם תורגם
+> הגיבור – אל החַשְׁתּוּם – עמד;
+- **פירוק:** `ur-saĝ` ("הגיבור"); `ḫaš₂-tum-e` – אבן ה־*ḫaštum* (בלי סימן האבן) ("אל החַשְׁתּוּם"); `ba-gub` ("עמד").
+- **תרגומים:** ETCSL: "The hero turned to the *ḫaštum* stone and frowned" – ETCSL מוסיף "frowned", שאינו בשורה (השווה 522, 543).
+- **הערות:** *ḫaštum* (אכדית *ḫaštu* "בור, חפירה") – שם מדבר; ראו 606.
 
 ### 601
 `en ib₂-ba kalam-ma inim ⸢mu⸣-[na-ni-ib-be₂]`
-> טרם תורגם
+> האדון – בזעף, בארץ – דבר [אומר לה];
+- **פירוק:** = 417; `⸢mu⸣-[na-ni-ib-be₂]` – הגזע משוחזר ("[אומר לה]").
+- **תרגומים:** ETCSL: "In the Land the lord addressed it angrily" – כמונו.
 
 ### 602
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam im-mi-ni-[ib-tar-re]`
-> טרם תורגם
+> נינורתה, בן אנליל, [גוזר] גורל:
+- **פירוק:** = 437; `nam im-mi-ni-[ib-tar-re]` – הגזע משוחזר ("[גוזר] גורל").
+- **תרגומים:** ETCSL: "Ninurta son of Enlil pronounced its destiny" – כמונו.
 
 ### 603
 `{na₄}ḫaš₂-tum kur-ra [šeg₁₁ X-gi₄-gi₄]`
-> טרם תורגם
+> "אבן־החשתום, בהר – [שאגת];
+- **פירוק:** `{na₄}ḫaš₂-tum` ("אבן־החשתום"); `kur-ra` ("בהר"); `[šeg₁₁ X-gi₄-gi₄]` – משוחזר ("[שאגת]").
+- **תרגומים:** ETCSL: "*Ḫaštum* stone, you cried out against me in the mountains" – כמונו; ETCSL משחזר כמו 557.
 
 ### 604
 `gu₃ ḫuš me₃-a-še₃ gu₃ ⸢ḫuš⸣ [bi₂]-⸢ib⸣-ra`
-> טרם תורגם
+> קול נורא – לקרב – קול נורא הכית;
+- **פירוק:** `gu₃ ḫuš me₃-a-še₃` – + *-še₃* ("קול נורא – לקרב"); `gu₃ ⸢ḫuš⸣ [bi₂]-⸢ib⸣-ra` ("קול נורא הכית").
+- **תרגומים:** ETCSL: "You yelled fiercely with wild battle-yells" – כמונו; השווה 558.
 
 ### 605
 `šeg₁₁ gi₄-zu lil₂-la₂-am₃ kur-ra mi-ni-ib₂-ge-en`
-> טרם תורגם
+> שאגתך – משב היא; בהר – כוננת אותה;
+- **פירוק:** `šeg₁₁ gi₄-zu` – šeg₁₁ gi₄ + *-zu* ("שאגתך"); `lil₂-la₂-am₃` – lil₂ "משב, רוח־רפאים" + הקופולה ("משב היא"); `kur-ra mi-ni-ib₂-ge-en` – kur + gen "כונן" ("בהר – כוננת אותה").
+- **תרגומים:** ETCSL: "With your yelling, you fixed a *lila* demon in the mountains" – בתוכן קרוב.
+- **הערות:** *lil₂* = `מַשַּׁב` (276).
 
 ### 606
 `ĝuruš-me-en {na₄}ḫaš₂-tum ki tag-ga-za mu-bi ḫe₂-sa₄`
-> טרם תורגם
+> בחור אתה – אבן־החשתום – בנגיעתך בקרקע – בשמה תיקרא!
+- **פירוק:** `ĝuruš-me-en` ("בחור אתה"); `{na₄}ḫaš₂-tum` ("אבן־החשתום"); `ki tag-ga-za` – ki tag "נגע בקרקע, חפר" + *-a* + *-zu* + לוקטיב ("בנגיעתך בקרקע"); `mu-bi ḫe₂-sa₄` ("בשמה תיקרא").
+- **תרגומים:** ETCSL: "Young man, because of your digging, Ditch (*ḫaštum*) shall be your name" – כמונו.
+- **הערות:** *ki tag* = `נגע בקרקע` (הקנון). משחק שמות: האבן "החופרת" תיקרא בשם "בור" (*ḫaštu*); המשחק נשמע באכדית, לשון הדיבור של הסופרים.
 
 ### 607
 `i₃-ne-eš nam tar-ra {d}nin-urta-ka`
-> טרם תורגם
+> עתה, בגורל שגזר נינורתה,
+- **פירוק:** = 395 (`i₃-ne-eš`).
+- **תרגומים:** ETCSL: "And now, according to the destiny of Ninurta" – כמונו.
 
 ### 608
 `ud-da {na₄}ḫaš₂-tum di-še₃ ur₅ ḫe₂-en-na-nam-ma-am₃`
-> טרם תורגם
+> ביום – 'אבן־החשתום' לאמור – כך יהי לו!"
+- **פירוק:** `ud-da` ("ביום"); `{na₄}ḫaš₂-tum di-še₃` ("'אבן־החשתום' לאמור"); `ur₅ ḫe₂-en-na-nam-ma-am₃` ("כך יהי לו").
+- **תרגומים:** ETCSL: "henceforth they shall say *ḫaštum*. So be it" – כמונו.
+
+## 609–644: אבן־הדורול; אבן־השגשג וחברותיה; אבן־הכורגרנום, אבן־הבל והפוך
 
 ### 609
 `lugal-ĝu₁₀ {na₄}dur-ul₃-e im-ma-gub`
-> טרם תורגם
+> מלכי – אל אבן־הדּוּרוּל – עמד;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}dur-ul₃-e` ("אל אבן־הדּוּרוּל"); `im-ma-gub` ("עמד").
+- **תרגומים:** ETCSL: "My king turned to the *durul* stone" – כמונו.
 
 ### 610
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam im-mi-ib-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** = 437.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil fixed its destiny" – כמונו.
 
 ### 611
 `{na₄}dur-ul₃ mu-dur₇ kug šul igi ḫa-az-za lu₂ im-ma-an-gul-lu-ne`
-> טרם תורגם
+> "אבן־הדורול, בגד־אבל טהור, עלם סמוי־העין, אשר אנשים מפסלים בו,
+- **פירוק:** `{na₄}dur-ul₃` ("אבן־הדורול"); `mu-dur₇ kug` – mu-dur₇ "בגד אבל" + kug ("בגד־אבל טהור"); `šul igi ḫa-az-za` – šul + igi "עין" + ḫa-az "סומא" + *-a* ("עלם סמוי־העין"); `lu₂ im-ma-an-gul-lu-ne` – lu₂ + gul "הרס, חצב", marû רבים ("אשר אנשים מפסלים בו"; מילולית "הורסים").
+- **תרגומים:** ETCSL: "*Durul* stone, holy garment of mourning, blinded youth whom people carve" – כמונו.
+- **הערות:** *mu-dur₇* – `בגד־אבל` (ירידת אִינַנָּה, *tug₂-mu-dur₇-ra*): אבן כהה כבגד אבל. *gul* כאן חציבה (מילולית "הרס").
 
 ### 612
 `kur-ra giri₁₇ šu mu-e-ni-ĝal₂-la`
-> טרם תורגם
+> בהר – יד על אף שׂמת לי;
+- **פירוק:** `kur-ra` ("בהר"); `giri₁₇ šu mu-e-ni-ĝal₂-la` – = 16 ("יד על אף שׂמת לי").
+- **תרגומים:** ETCSL: "in the mountains you prostrated yourself before me" – בתוכן קרוב.
 
 ### 613
 `a₂-še ĝe₂₆-e {ĝiš}si-ĝar ḫe₂-kud`
-> טרם תורגם
+> 'עתה – אני – את המסגר אכרות!',
+- **פירוק:** `a₂-še ĝe₂₆-e` ("עתה – אני"); `{ĝiš}si-ĝar` – "מסגר, בריח" ("את המסגר"); `ḫe₂-kud` – ku₅ "חתך" + *ḫe₂-* ("אכרות").
+- **תרגומים:** ETCSL: "'If only it had been me who broke the bars of the gates'" – כמונו בתוכן.
+- **הערות:** *si-ĝar* = `מסגר` (הקנון).
 
 ### 614
 `lugal-ĝu₁₀ en {d}nin-urta-ra igi-ni-še₃ ḫa-ba-gub-bu-nam im-mi-dug₄-ga-gin₇`
-> טרם תורגם
+> 'מלכי, האדון נינורתה – לפניו אעמוד!' – מאחר שאמרת,
+- **פירוק:** `lugal-ĝu₁₀ en {d}nin-urta-ra` ("מלכי, האדון נינורתה"); `igi-ni-še₃` ("לפניו"); `ḫa-ba-gub-bu-nam` – *ḫe₂-* + gub, marû ("אעמוד"); `im-mi-dug₄-ga-gin₇` ("מאחר שאמרת").
+- **תרגומים:** ETCSL: "if only I had stood before him, before my king, Lord Ninurta" – כמונו.
 
 ### 615
 `mu-zu pad₃-de₃-ba ni₂ ḫa-ba-ab-buluĝ₅`
-> טרם תורגם
+> בהזכיר את שמך – מעצמו יגדל!
+- **פירוק:** `mu-zu pad₃-de₃-ba` – mu pad₃ "הזכיר שם" + *-ed* + *-bi* + לוקטיב ("בהזכיר את שמך"); `ni₂ ḫa-ba-ab-buluĝ₅` – ni₂ "עצמו" + buluĝ₅ "גדל" + *ḫe₂-* ("מעצמו יגדל").
+- **תרגומים:** ETCSL: "your name shall be magnified of its own accord wherever it is mentioned" – כמונו.
 
 ### 616
 `[gal]-⸢zu⸣-a kug ga-ab-sam₂ di-de₃`
-> טרם תורגם
+> כרב־הדעת האומר: 'את הכסף אקנה!',
+- **פירוק:** `[gal]-⸢zu⸣-a` – gal-zu "רב־הדעת" + לוקטיב ("כרב־הדעת"); `kug ga-ab-sam₂` – kug "כסף" + *ga-* + sam₂ "קנה" ("'את הכסף אקנה!'"); `di-de₃` ("האומר").
+- **תרגומים:** ETCSL: "As the connoisseur says of precious metal, 'I will buy it'" – כמונו.
 
 ### 617
 `kur-kur-re nar-gin₇ gi-di-da ḫe₂-em-mu-e-sar-re-ne`
-> טרם תורגם
+> הארצות – כזמר בחליל – ירדפוך!"
+- **פירוק:** `kur-kur-re` ("הארצות"); `nar-gin₇` – nar "זמר" + *-gin₇* ("כזמר"); `gi-di-da` – gi-di "חליל" + קומיטטיב ("בחליל"); `ḫe₂-em-mu-e-sar-re-ne` – sar "רדף" + *ḫe₂-* ("ירדפוך").
+- **תרגומים:** ETCSL: "so the foreign nations, like musicians playing the reed-pipe, shall pursue you" – כמונו.
+- **הערות:** *nar* = `זמר` (הקנון).
 
 ### 618
 `lugal-ĝu₁₀ {na₄}šegx(URU×GU)-šegx(URU×GU)-e ba-gub`
-> טרם תורגם
+> מלכי – אל אבן־השֶׁגְשֶׁג – עמד;
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `{na₄}šegx(URU×GU)-šegx(URU×GU)-e` ("אל אבן־השֶׁגְשֶׁג"); `ba-gub` ("עמד").
+- **תרגומים:** ETCSL: "My king turned to the *šegšeg* stone" – כמונו.
 
 ### 619
 `{na₄}en-ge-en {na₄}{d}ezim₂-ma gu₃ im-ma-de₂-e`
-> טרם תורגם
+> פונה אל אבן־האֶנְגֶּן ואל אבן־האֵזִים;
+- **פירוק:** `{na₄}en-ge-en` ("אל אבן־האֶנְגֶּן"); `{na₄}{d}ezim₂-ma` – אבן ה־*ezim₂* ("ואל אבן־האֵזִים"); `gu₃ im-ma-de₂-e` ("פונה").
+- **תרגומים:** ETCSL: "he addressed the *engen* and *ezinum* stones" – כמונו.
 
 ### 620
 `[{na₄}]ug-gun₃ {na₄}ḫe₂-em`
-> טרם תורגם
+> אבן־האוּגְגּוּן, אבן־החֵם,
+- **פירוק:** `[{na₄}]ug-gun₃` – "לביא מנומר?" ("אבן־האוּגְגּוּן"); `{na₄}ḫe₂-em` ("אבן־החֵם").
+- **תרגומים:** ETCSL: "For the *ug-gun*, the *ḫem*" – כמונו.
 
 ### 621
 `{na₄}ma-da-nu-um {na₄}saĝ-gir₁₁-mud`
-> טרם תורגם
+> אבן־המַדָּנוּם, אבן־הסגְגִּירְמוּד,
+- **פירוק:** `{na₄}ma-da-nu-um` ("אבן־המַדָּנוּם"); `{na₄}saĝ-gir₁₁-mud` ("אבן־הסגְגִּירְמוּד").
+- **תרגומים:** ETCSL: "the *madanum*, the *saĝgirmud*" – כמונו.
 
 ### 622
 `[{na₄}X] {na₄}⸢mur?-suḫ₃?⸣-e`
-> טרם תורגם
+> […], אבן־המוּרְסוּח?;
+- **פירוק:** `[{na₄}X]` ("[…]"); `{na₄}⸢mur?-suḫ₃?⸣-e` ("אבן־המוּרְסוּח?").
+- **תרגומים:** ETCSL: "the ...... and the *mursuḫ* stones" – כמונו.
 
 ### 623
 `[{d}nin-urta] ⸢dumu⸣ [{d}en-lil₂]-⸢la₂⸣-ke₄ nam im-mi-ib-tar-re`
-> טרם תורגם
+> [נינורתה], בן [אנליל], גוזר גורל:
+- **פירוק:** = 437; `[{d}nin-urta]`, `[{d}en-lil₂]-⸢la₂⸣-ke₄` – משוחזרים.
+- **תרגומים:** ETCSL: "Ninurta son of Enlil fixed their destiny" – כמונו.
 
 ### 624
 `[…] ⸢tag⸣-tag-ga`
-> טרם תורגם
+> "[…] נוגע ונוגע,
+- **פירוק:** `[…] ⸢tag⸣-tag-ga` – tag "נגע", מוכפל + *-a* ("נוגע ונוגע").
+- **תרגומים:** ETCSL: "(2 lines unclear)".
 
 ### 625
 `X X ⸢šu? nam⸣-[X]-⸢tum₃?⸣ […] ⸢giri₁₇⸣ tag-tag-ga`
-> טרם תורגם
+> … יד? … […] אף נוגע ונוגע,
+- **פירוק:** `X X ⸢šu? nam⸣-[X]-⸢tum₃?⸣ […]` ("… יד? … […]"); `⸢giri₁₇⸣ tag-tag-ga` – giri₁₇ "אף" + tag ("אף נוגע ונוגע").
+- **תרגומים:** ETCSL אינו מתרגם.
 
 ### 626
 `zag us₂ sa us₂ šag₄ uš gu₇ az-gin₇ ĝiri₃ ḫum-mu`
-> טרם תורגם
+> צלע צמודה, גיד צמוד, הלב – דם אוכל, כדוב – רגל כפופה,
+- **פירוק:** `zag us₂` – zag "צד, צלע" + us₂ "צמוד" ("צלע צמודה"); `sa us₂` – sa "גיד" + us₂ ("גיד צמוד"); `šag₄ uš gu₇` – šag₄ + uš₂ "דם" + gu₇ ("הלב – דם אוכל"); `az-gin₇` – az "דוב" + *-gin₇* ("כדוב"); `ĝiri₃ ḫum-mu` – ĝiri₃ + ḫum "כופף" ("רגל כפופה").
+- **תרגומים:** ETCSL: "with ribs drawn in, balancing on the haunches, heart elated, legs bent like a bear" – בתוכן קרוב; *šag₄ uš gu₇* "לב אוכל דם" – ETCSL "heart elated".
 
 ### 627
 `ḫe₂-en-na-GA-za mu-e-ši-du-de₃-en i₃-ne-eš tab-ba di-za`
-> טרם תורגם
+> … – אליך אבוא; עתה – בדברך כשותף –
+- **פירוק:** `ḫe₂-en-na-GA-za` – לא ברור ("…"); `mu-e-ši-du-de₃-en` – ĝen, marû ("אליך אבוא"); `i₃-ne-eš` ("עתה"); `tab-ba di-za` – tab "שותף" + dug₄ + *-zu* ("בדברך כשותף").
+- **תרגומים:** ETCSL: "I shall come to you; now, being an ally" – כמונו.
 
 ### 628
 `gu₂-ne-ne-ta ki ḫa-ba-ab-te-en-ze₂-en a-ba šu in-ne-ši-in-de₆`
-> טרם תורגם
+> מבין צוואריהן – קרבתן; מי יביא אליהן יד?
+- **פירוק:** `gu₂-ne-ne-ta` – gu₂ "צוואר" + *-anene* + *-ta* ("מבין צוואריהן"); `ki ḫa-ba-ab-te-en-ze₂-en` – ki te "קרב" + *ḫe₂-* + *-enzen* ("קרבתן"); `a-ba šu in-ne-ši-in-de₆` – = 563 ("מי יביא אליהן יד").
+- **תרגומים:** ETCSL: "you come forward from all of them; who shall extend the hand to them?" – כמונו.
 
 ### 629
 `{ĝiš}tukul ḫe₂-me-en {ĝiš}ig ḫe₂-en-gub`
-> טרם תורגם
+> נשק תהי! כדלת עמוד!
+- **פירוק:** `{ĝiš}tukul ḫe₂-me-en` ("נשק תהי"); `{ĝiš}ig ḫe₂-en-gub` – ig "דלת" + gub + *ḫe₂-* ("כדלת עמוד").
+- **תרגומים:** ETCSL: "You were the club, you stood as the doorway" – ETCSL בעבר; *ḫe₂-* כאן לפי ההקשר של הגזרה (ניתוח שלנו).
+- **הערות:** *ig* = `דלת` (הקורפוסים).
 
 ### 630
 `kalag-ga gu₂-ni ḫa-ba-ra-sig₉-ge`
-> טרם תורגם
+> החזק – את צווארו יניח לך!
+- **פירוק:** `kalag-ga` ("החזק"); `gu₂-ni` ("את צווארו"); `ḫa-ba-ra-sig₉-ge` – sig₉ "הניח" + *ḫe₂-* + *-ra-* ("יניח לך").
+- **תרגומים:** ETCSL: "(3 lines unclear)" – ETCSL אינו מתרגם.
 
 ### 631
 `lirum-ta dug₃ DU.DU-DU.DU-am₃-da-ab ud zal-le ki ḫe₂-teĝ₃-ĝe₂₆`
-> טרם תורגם
+> מן ההיאבקות – טוב …; בחלוף היום – אל המקום יקרב!
+- **פירוק:** `lirum-ta` – lirum "היאבקות" + *-ta* ("מן ההיאבקות"); `dug₃` ("טוב"); `DU.DU-DU.DU-am₃-da-ab` – לא ברור ("…"); `ud zal-le` ("בחלוף היום"); `ki ḫe₂-teĝ₃-ĝe₂₆` – ki te + *ḫe₂-* ("אל המקום יקרב").
+- **תרגומים:** ETCSL אינו מתרגם.
+- **הערות:** *lirum* = `היאבקות` (הקנון).
 
 ### 632
 `ud šu₂-uš ki-la₂ tuku-e ḫe₂-zi-zi-i`
-> טרם תורגם
+> יום־יום – בעל המשקל יעלה (אותך)!
+- **פירוק:** `ud šu₂-uš` ("יום־יום"); `ki-la₂ tuku-e` – ki-la₂ "משקל" + tuku ("בעל המשקל"); `ḫe₂-zi-zi-i` – zig₃ "העלה", marû + *ḫe₂-* ("יעלה").
+- **תרגומים:** ETCSL אינו מתרגם.
+- **הערות:** אבני משקולת – "בעל המשקל" מרים אותן יום־יום.
 
 ### 633
 `šul da-ri₂ kalam-ma igi ḫe₂-en-de₃-saĝ₅-saĝ₅`
-> טרם תורגם
+> עלם הנצח של הארץ – עין רצון יתן בך!"
+- **פירוק:** `šul da-ri₂ kalam-ma` – šul + da-ri₂ "נצח" + kalam ("עלם הנצח של הארץ"); `igi ḫe₂-en-de₃-saĝ₅-saĝ₅` – igi + saĝ₅ "העדיף, רָצָה" + *ḫe₂-* ("עין רצון יתן בך").
+- **תרגומים:** ETCSL: "In the Land, the champion shall always look (?) with favour on you" – כמונו.
 
 ### 634
 `ur-saĝ {na₄}kur-ga-ra-nu-um-e ba-gub`
-> טרם תורגם
+> הגיבור – אל אבן־הכּוּרְגַּרָנוּם – עמד;
+- **פירוק:** `ur-saĝ` ("הגיבור"); `{na₄}kur-ga-ra-nu-um-e` ("אל אבן־הכּוּרְגַּרָנוּם"); `ba-gub` ("עמד").
+- **תרגומים:** ETCSL: "The hero turned to the *kurgaranum* stone" – כמונו.
 
 ### 635
 `{na₄}bal-e gu₃ ba-de₂-e`
-> טרם תורגם
+> פונה אל אבן־הבַּל;
+- **פירוק:** `{na₄}bal-e` ("אל אבן־הבַּל"); `gu₃ ba-de₂-e` ("פונה").
+- **תרגומים:** ETCSL: "He addressed the *bal* stone" – כמונו.
 
 ### 636
 `en-e šem-bi sig₇-sig₇-ga-bi`
-> טרם תורגם
+> האדון – לפוך, לצבעו המוריק –
+- **פירוק:** `en-e` ("האדון"); `šem-bi` – "פוך, כוחל" ("לפוך"); `sig₇-sig₇-ga-bi` – sig₇ "ירוק, צהוב", מוכפל + *-a* + *-bi* ("לצבעו המוריק").
+- **תרגומים:** ETCSL: "fixed the destiny for the yellow-coloured *šembi* (kohl)" – כמונו.
+- **הקבלה:** [equivalent] `וַתָּשֶׂם בַּפּוּךְ עֵינֶיהָ` (מלכים ב ט:ל) – הפוך, איפור העיניים; כאן אבן שממנה שוחקים אותו. *šem-bi* = `פוך` (הקורפוסים).
+- **הערות:** *sig₇* = `מוריק` (26).
 
 ### 637
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam am₃-mi-ib-tar-re`
-> טרם תורגם
+> נינורתה, בן אנליל, גוזר גורל:
+- **פירוק:** = 437.
+- **תרגומים:** ETCSL: "Lord Ninurta, son of Enlil, fixed the destiny" – כמונו.
 
 ### 638
 `lu₂ ga-ba-ra-ab-e₃ im-mi-dug₄-ga`
-> טרם תורגם
+> "אשר אמר: 'איש אוציא!'
+- **פירוק:** `lu₂` ("איש"); `ga-ba-ra-ab-e₃` – *ga-* + e₃ "הוציא" ("אוציא"); `im-mi-dug₄-ga` – dug₄ + *-a* ("אשר אמר").
+- **תרגומים:** ETCSL: "Since you said, 'I will bring forth the people'" – כמונו בתוכן.
 
 ### 639
 `us₂ zid-ba mu-e-ši-in-dub-bu-na`
-> טרם תורגם
+> בצד הנאמן? – אליך צבר –
+- **פירוק:** `us₂ zid-ba` – us₂ "צד, צמוד" + zid + *-bi* + לוקטיב ("בצד הנאמן?"); `mu-e-ši-in-dub-bu-na` – dub "צבר" + *-a* ("אליך צבר").
+- **תרגומים:** ETCSL: "(1 line unclear)".
 
 ### 640
 `ĝuruš lu₂ ar₂-e mi-ri-gu₇-am₃ saĝ-gin₇ mu-un-ti-en`
-> טרם תורגם
+> הבחור אשר בשבילך קילוס אכל – כראש …,
+- **פירוק:** `ĝuruš` ("הבחור"); `lu₂ ar₂-e mi-ri-gu₇-am₃` – lu₂ + ar₂ "קילוס" + gu₇ "אכל", *-ri-* "בשבילך" ("אשר בשבילך קילוס אכל"); `saĝ-gin₇` ("כראש"); `mu-un-ti-en` – לא ברור ("…").
+- **תרגומים:** ETCSL: "you ...... as if ...... the young man who has obtained (?) glory for you" – כמונו.
+- **הערות:** *ar₂* = `קילוס` (הקנון).
 
 ### 641
 `gašam tur-ra mi₂ ḫu-mu-ne-e`
-> טרם תורגם
+> הבקיא הצעיר – בטיפוח ידבר עליך!
+- **פירוק:** `gašam tur-ra` – gašam "בקיא, אומן" + tur ("הבקיא הצעיר"); `mi₂ ḫu-mu-ne-e` – mi₂ dug₄ "טיפח, שיבח" + *ḫe₂-* ("בטיפוח ידבר עליך").
+- **תרגומים:** ETCSL: "the young artisan shall sing your praise" – כמונו בתוכן.
 
 ### 642
 `[ezen] ⸢gidim?⸣-ma-ke₄ ḫe₂-em-ma-sag₉-ge`
-> טרם תורגם
+> ל[חג] האִטִּים – נאה תהי!
+- **פירוק:** `[ezen]` – "חג" (משוחזר) ("ל[חג]"); `⸢gidim?⸣-ma-ke₄` – gidim "רוח מת, אִט" + גנטיב ("האִטִּים"); `ḫe₂-em-ma-sag₉-ge` – sag₉ "נאה" + *ḫe₂-* ("נאה תהי").
+- **תרגומים:** ETCSL: "You shall be favoured for the festival of spirits of the dead" – כמונו.
+- **הקבלה:** [cognate] `וְדָרְשׁוּ אֶל הָאֱלִילִים וְאֶל הָאִטִּים` (ישעיהו יט:ג) – *gidim* = אכדית *eṭemmu* = `אִטִּים`, רוחות המתים (`אִט`, הקורפוסים). פולחן המתים – בישעיהו של מצרים, כאן חג של כבוד במסופוטמיה.
 
 ### 643
 `[itid-da ud] 9 ĝuruš ud-sakar-ra-ke₄ […] X ḫu-mu-ra-an-ak`
-> טרם תורגם
+> [בירח], [ביום] התשיעי – בחורי מולד הירח – […] … יעשו לך!"
+- **פירוק:** `[itid-da ud] 9` – itid "ירח" + ud "יום" (משוחזרים) + 9 ("[בירח], [ביום] התשיעי"); `ĝuruš ud-sakar-ra-ke₄` – ĝuruš + ud-sakar "מולד הירח" + גנטיב ("בחורי מולד הירח"); `[…] X ḫu-mu-ra-an-ak` – ak + *ḫe₂-* ("[…] … יעשו לך").
+- **תרגומים:** ETCSL: "on the ninth day of the month, at the new moon, the young men shall ...... for you" – כמונו.
 
 ### 644
 `⸢biluda(PA.AN?)(gloss: da)⸣ {d}nin-ḫur-saĝ-ĝa₂-ka-še₃ [X]-⸢an⸣-[gub]`
-> טרם תורגם
+> לטקסי נין־חורסגה – … [העמיד].
+- **פירוק:** `⸢biluda(PA.AN?)⸣` – biluda "טקסים" ("לטקסי"); `{d}nin-ḫur-saĝ-ĝa₂-ka-še₃` ("נין־חורסגה"); `[X]-⸢an⸣-[gub]` – gub (משוחזר) ("… [העמיד]").
+- **תרגומים:** ETCSL: "He assigned ...... them to the cult of Ninḫursaĝa" – כמונו.
+- **הערות:** *biluda* = `טקסים` (הקנון). כאן נגמר משפט האבנים: האבנים האחרונות – לפולחן של נִין־חוּרְסַגָּה.
+
+## 645–680: השיבה בספינה
 
 ### 645
 `ur-saĝ-e kur mu-un-si edin-na di-di-na ⸢UD⸣ […]`
-> טרם תורגם
+> הגיבור – את ההר מילא; בלכתו בערבה – … […]
+- **פירוק:** `ur-saĝ-e` ("הגיבור"); `kur mu-un-si` – kur + si "מילא" ("את ההר מילא"); `edin-na di-di-na` – edin + ĝen / dug₄ + *-a* + *-ani* ("בלכתו בערבה"); `⸢UD⸣ […]` ("… […]").
+- **תרגומים:** ETCSL: "The hero had conquered the mountains. As he moved across the desert, he ......." – כמונו בתוכן.
 
 ### 646
 `uĝ₃-gin₇ PA.A.PA-ba mi-ni-e₃ a₂ maḫ mu-un-[X]-X`
-> טרם תורגם
+> כעם – … – יצא; זרוע נשגבה … […]
+- **פירוק:** `uĝ₃-gin₇` ("כעם"); `PA.A.PA-ba` – לא ברור ("…"); `mi-ni-e₃` – e₃ ("יצא"); `a₂ maḫ mu-un-[X]-X` ("זרוע נשגבה … […]").
+- **תרגומים:** ETCSL: "Through the crowd, he came forth among their acclamations (?), majestically he ......." – בתוכן קרוב.
 
 ### 647
 `{d}nin-urta ḫul₂-ḫul₂-e im-DU {ĝiš}ma₂-gur₈ ki aĝ₂-ĝa₂-ni`
-> טרם תורגם
+> נינורתה – בשמחה – הלך אל ספינת־המַגּוּר האהובה שלו;
+- **פירוק:** `{d}nin-urta` ("נינורתה"); `ḫul₂-ḫul₂-e` ("בשמחה"); `im-DU` – ĝen ("הלך"); `{ĝiš}ma₂-gur₈ ki aĝ₂-ĝa₂-ni` – ma₂-gur₈ "ספינת־המַגּוּר" + ki aĝ₂ "אהב" + *-ani* ("אל ספינת־המַגּוּר האהובה שלו").
+- **תרגומים:** ETCSL: "Ninurta joyfully went to his beloved barge" – כמונו.
+- **הערות:** *ma₂-gur₈* = `ספינת־המַגּוּר` (הקנון, KH).
 
 ### 648
 `en-e {ĝiš}ma₂-kar-nun-ta-e₃-a ĝiri₃-ni nam-mi-in-gub`
-> טרם תורגם
+> האדון – בספינה מכרנונתאאה – את רגלו אכן הציב;
+- **פירוק:** `en-e` ("האדון"); `{ĝiš}ma₂-kar-nun-ta-e₃-a` ("בספינה מכרנונתאאה"); `ĝiri₃-ni nam-mi-in-gub` – ĝiri₃ + *na-* מאשר + gub ("את רגלו אכן הציב").
+- **תרגומים:** ETCSL: "the lord set foot in the boat Ma-kar-nunta-ea" – כמונו.
+- **הערות:** הספינה של 90: היציאה והשיבה באותה ספינה – מסגרת לסיפור.
 
 ### 649
 `a-igi-lu-e-ne šir₃ dug₃-ge-eš im-mi-ib-be₂-ne`
-> טרם תורגם
+> החותרים – שיר טוב אומרים;
+- **פירוק:** `a-igi-lu-e-ne` – "חותרים, מלחים" ברבים ("החותרים"); `šir₃ dug₃-ge-eš` ("שיר טוב"); `im-mi-ib-be₂-ne` – dug₄, marû רבים ("אומרים").
+- **תרגומים:** ETCSL: "The boatmen sang a pleasant song" – כמונו.
+- **הערות:** *a-igi-lu* – `החותרים` (*ma₂-laḫ₄* `מַלָּח` שמור לקרובו).
 
 ### 650
 `en-[ra mi₂] ⸢zid⸣-de₃-eš₂ mu-un-ne-ne`
-> טרם תורגם
+> לאדון – [בטיפוח] נאמן – אומרים;
+- **פירוק:** `en-[ra` ("לאדון"); `mi₂] ⸢zid⸣-de₃-eš₂` – mi₂ (משוחזר) + zid + *-eš* ("[בטיפוח] נאמן"); `mu-un-ne-ne` ("אומרים").
+- **תרגומים:** ETCSL: "for the lord they sang his praise" – כמונו בתוכן; = 309.
 
 ### 651
 `{d}[nin-urta] ⸢dumu⸣ {d}en-lil₂-la₂-ra šudu₃ su₃-ra₂-še₃ mu-na-ab-⸢mu₂?⸣-ne`
-> טרם תורגם
+> ל[נינורתה], בן אנליל – ברכה לימים רחוקים מצמיחים:
+- **פירוק:** `{d}[nin-urta]` ("ל[נינורתה]"); `⸢dumu⸣ {d}en-lil₂-la₂-ra` ("בן אנליל"); `šudu₃` – "ברכה" ("ברכה"); `su₃-ra₂-še₃` ("לימים רחוקים"); `mu-na-ab-⸢mu₂?⸣-ne` – mu₂ "הצמיח" ("מצמיחים").
+- **תרגומים:** ETCSL: "They addressed an eternal greeting to Ninurta son of Enlil" – כמונו בתוכן.
+- **הערות:** *šudu₃* = `ברכה` (`../renderings.md` §2).
 
 ### 652
 `diĝir zag dib-ba ur-saĝ-e-ne`
-> טרם תורגם
+> "האל העובר את גבול הגיבורים,
+- **פירוק:** `diĝir` ("האל"); `zag dib-ba` – zag dib "עבר גבול" + *-a* ("העובר את גבול"); `ur-saĝ-e-ne` ("הגיבורים").
+- **תרגומים:** ETCSL: "God who outstrips the heroes" – כמונו.
+- **הערות:** *zag dib* = `עבר גבול` (הקנון). שיר החותרים (652–671) – מזמור בתוך השיר, ובו תפילה למען המלך (662–668).
 
 ### 653
 `[en] {d}nin-urta lugal diĝir {d}a-nun-ke₄-ne`
-> טרם תורגם
+> [האדון] נינורתה, מלך אלי האנונה,
+- **פירוק:** `[en]` (משוחזר) ("[האדון]"); `{d}nin-urta lugal diĝir {d}a-nun-ke₄-ne` ("נינורתה, מלך אלי האנונה").
+- **תרגומים:** ETCSL: "Lord Ninurta, king of the Anuna gods" – כמונו.
 
 ### 654
 `bar-us₂ zid-[da-na …] sun₄ ⸢ba?⸣-la₂-a`
-> טרם תורגם
+> המלמד – בימינו – …, זקן תלוי,
+- **פירוק:** `bar-us₂` – "מלמד" ("המלמד"); `zid-[da-na …]` – zid "ימין" + *-ani* + לוקטיב ("בימינו – …"); `sun₄ ⸢ba?⸣-la₂-a` – sun₄ "זקן" + la₂ "תלה" + *-a* ("זקן תלוי").
+- **תרגומים:** ETCSL: "holding a cudgel in his right hand, bearded" – כמונו.
+- **הערות:** *bar-us₂* = `מלמד` (252).
 
 ### 655
 `a e₃-a gu₂-erim₂-e mu-ni-šub-bu`
-> טרם תורגם
+> מים יוצאים, הנופלים על העוין,
+- **פירוק:** `a e₃-a` – a + e₃ "יצא" + *-a* ("מים יוצאים"); `gu₂-erim₂-e` ("על העוין"); `mu-ni-šub-bu` – šub "נפל", marû ("הנופלים").
+- **תרגומים:** ETCSL: "you fall as a torrent on all enemies" – כמונו.
 
 ### 656
 `nam-maḫ gal-gal-za a-ba mu-e-da-ab-sa₂-e`
-> טרם תורגם
+> לנשגבותך הגדולה־הגדולה – מי ישתווה?
+- **פירוק:** `nam-maḫ gal-gal-za` – nam-maḫ "נשגבות" + gal מוכפל + *-zu* ("לנשגבותך הגדולה־הגדולה"); `a-ba mu-e-da-ab-sa₂-e` – a-ba + sa₂, marû ("מי ישתווה").
+- **תרגומים:** ETCSL: "who can rival your great works?" – בתוכן קרוב.
 
 ### 657
 `ur-saĝ a-⸢ma⸣-[ru] gaba šu nu-ĝa₂-ĝa₂`
-> טרם תורגם
+> גיבור, מבול, אשר חזה ויד אין משׂים מולו,
+- **פירוק:** `ur-saĝ` ("גיבור"); `a-⸢ma⸣-[ru]` ("מבול"); `gaba šu nu-ĝa₂-ĝa₂` – gaba "חזה" + šu "יד" + *nu-* + ĝar, marû ("אשר חזה ויד אין משׂים מולו").
+- **תרגומים:** ETCSL: "Hero, deluge, without equal" – כמונו בתוכן; *gaba-šu-ĝar* "יריב" (הקנון: `יריב אין לו`).
+- **הערות:** *a-ma-ru* = `מבול` (3).
 
 ### 658
 `{d}en-ki {d}nin-ki-e-[ne] [saĝ nu-un]-da-ĝa₂-ĝa₂-ĝa₂`
-> טרם תורגם
+> אֶנְקִי ונִינְקִי – [ראש] לא ישׂימו מולך,
+- **פירוק:** `{d}en-ki {d}nin-ki-e-[ne]` – אֶנְקִי ונִינְקִי, זוג אבות קדמון ("אֶנְקִי ונִינְקִי"); `[saĝ nu-un]-da-ĝa₂-ĝa₂-ĝa₂` – saĝ (משוחזר) + *nu-* + ĝar, marû ("[ראש] לא ישׂימו מולך").
+- **תרגומים:** ETCSL: "the *Enki* and *Ninki* deities dare not resist (?) you" – כמונו.
+- **הערות:** *en-ki* / *nin-ki* "אדון הארץ / גבירת הארץ" – זוג מאבות אנליל ברשימות האלים הקדמונים (לא אֶנְקִי של אֶרִידוּ); בעברית `אֶנְקִי` כצורת השם, וההבדל בהערה.
 
 ### 659
 `ur-saĝ iri laḫ₄ kur-re gu₂ ĝar-ĝar`
-> טרם תורגם
+> גיבור, השולל ערים, המכניע (את צוואר) ההר,
+- **פירוק:** `ur-saĝ` ("גיבור"); `iri laḫ₄` – iri + laḫ₄ "שלל" ("השולל ערים"); `kur-re gu₂ ĝar-ĝar` – kur + gu₂ ĝar "הכניע", מוכפל ("המכניע (את צוואר) ההר").
+- **תרגומים:** ETCSL: "Hero who pillages the cities, who subjugates the mountains" – כמונו.
+- **הערות:** *laḫ₄* = `שלל` (2, 38). *gu₂ ĝar* – "הכניע" כאן, ו"אסף" ב־356: פיצול לפי ההקשר.
 
 ### 660
 `dumu {d}en-lil₂-la₂ a-ba mu-e-da-an-e₃`
-> טרם תורגם
+> בן אנליל – מי יצא נגדך?
+- **פירוק:** `dumu {d}en-lil₂-la₂` ("בן אנליל"); `a-ba mu-e-da-an-e₃` – a-ba + e₃ "יצא", *-da-* ("מי יצא נגדך").
+- **תרגומים:** ETCSL: "son of Enlil, who will rise up against you?" – כמונו בתוכן.
 
 ### 661
 `{d}nin-urta en dumu {d}en-lil₂-la₂ ur-saĝ a-ba za-a-gin₇`
-> טרם תורגם
+> נינורתה, האדון, בן אנליל – גיבור, מי כמוך?
+- **פירוק:** `{d}nin-urta en dumu {d}en-lil₂-la₂` ("נינורתה, האדון, בן אנליל"); `ur-saĝ a-ba za-a-gin₇` – = 310 ("גיבור, מי כמוך").
+- **תרגומים:** ETCSL: "Ninurta, lord, son of Enlil, hero, who is like you?" – כמונו.
+- **הקבלה:** [equivalent] `מִי כָמֹכָה בָּאֵלִם יְהוָה` (שמות טו:יא) – כמו 310: שירת החותרים חוזרת על שאלת שָׁרוּר אחרי הניצחון.
 
 ### 662
 `lugal-ĝu₁₀ ur-saĝ za-a sa₂-dug₄-zu-še₃ ĝal₂-la`
-> טרם תורגם
+> מלכי – גיבור הנתון לך, למנחותיך הקבועות,
+- **פירוק:** `lugal-ĝu₁₀` ("מלכי"); `ur-saĝ za-a` – ur-saĝ + za + דטיב ("גיבור … לך"); `sa₂-dug₄-zu-še₃` – sa₂-dug₄ "מנחה קבועה" + *-zu* + *-še₃* ("למנחותיך הקבועות"); `ĝal₂-la` ("הנתון").
+- **תרגומים:** ETCSL: "My king: there is a hero who is devoted to you and to your offerings" – כמונו.
+- **הערות:** "הגיבור" הזה הוא המלך האנושי, מקים המקדש – תפילת השיר למען מלך הארץ (השווה 20, 144).
 
 ### 663
 `mu-ni-gin₇ si sa₂ ĝiri₃-zu mu-un-dab₅-be₂`
-> טרם תורגם
+> ישר כשמו, האוחז בדרך רגלך,
+- **פירוק:** `mu-ni-gin₇` – mu + *-ani* + *-gin₇* ("כשמו"); `si sa₂` ("ישר"); `ĝiri₃-zu mu-un-dab₅-be₂` – ĝiri₃ + *-zu* + dab₅, marû ("האוחז בדרך רגלך").
+- **תרגומים:** ETCSL: "he is as just as his reputation, he walks in your ways" – ETCSL: "just"; *si sa₂* = `ישר` (הקנון).
+- **הקבלה:** [equivalent] `וַיֵּלֶךְ בְּכָל דֶּרֶךְ דָּוִד אָבִיו` (מלכים ב כב:ב) – המלך הישר ההולך בדרכי האל; מוטיב משותף של אידאולוגיית המלוכה.
 
 ### 664
 `e₂-za niĝ₂-du₇-e pa ma-ra-ni-in-e₃-a`
-> טרם תורגם
+> אשר בביתך – את הדבר הראוי – לך הופיע,
+- **פירוק:** `e₂-za` ("בביתך"); `niĝ₂-du₇-e` – "הדבר הראוי" ("את הדבר הראוי"); `pa ma-ra-ni-in-e₃-a` – pa e₃ "הופיע" + *-a* ("אשר … לך הופיע").
+- **תרגומים:** ETCSL: "since he has brilliantly accomplished all that is proper for you in your temple" – כמונו; *niĝ₂-du₇ pa e₃* = `את הדבר הראוי – הופיע` (הקנון).
 
 ### 665
 `eš₃-za saḫar-ta ma-ra-ra-an-il₂-la`
-> טרם תורגם
+> אשר את מקדשך – מן העפר – לך הרים,
+- **פירוק:** `eš₃-za` ("את מקדשך"); `saḫar-ta` ("מן העפר"); `ma-ra-ra-an-il₂-la` – il₂ "הרים" + *-a* ("לך הרים").
+- **תרגומים:** ETCSL: "since he has made your shrine rise from the dust for you" – כמונו.
+- **הקבלה:** [equivalent] `מְקִימִי מֵעָפָר דָּל` (תהלים קיג:ז) – ההקמה מן העפר; כאן מקדש שנבנה מחדש מן ההריסות. מוטיב רחוק.
 
 ### 666
 `ezen-zu niĝ₂ ḫa-ba-ab-gu-ul-gu-ul-e`
-> טרם תורגם
+> את חגך – כל דבר יגדיל!
+- **פירוק:** `ezen-zu` ("את חגך"); `niĝ₂` ("כל דבר"); `ḫa-ba-ab-gu-ul-gu-ul-e` – gu-ul "הגדיל" + *ḫe₂-* ("יגדיל").
+- **תרגומים:** ETCSL: "let him do everything magnificently for your festival" – כמונו.
 
 ### 667
 `ĝarza kug-zu šu ḫu-mu-ra-ab-du₇-du₇`
-> טרם תורגם
+> את פולחנך הטהור – ביד ישלים לך!
+- **פירוק:** `ĝarza kug-zu` – ĝarza "פולחן" + kug + *-zu* ("את פולחנך הטהור"); `šu ḫu-mu-ra-ab-du₇-du₇` – šu du₇ "השלים ביד" + *ḫe₂-* ("ביד ישלים לך").
+- **תרגומים:** ETCSL: "Let him accomplish perfectly for you your holy rites" – ETCSL: "holy"; *kug* = `טהור`, *ĝarza* = `פולחן` (הקנון).
 
 ### 668
 `mu nam-til₃-la-na dug₄-ge ba-ab-du₇ kalam-ma ḫa-ra-an-i-i`
-> טרם תורגם
+> לשנות חייו – את האמירה השלים; בארץ – יעלה לך (שבח)!
+- **פירוק:** `mu nam-til₃-la-na` – mu "שנה" + nam-til₃ "חיים" + *-ani* + גנטיב ("לשנות חייו"); `dug₄-ge ba-ab-du₇` – dug₄ "אמירה" + du₇ "השלים" ("את האמירה השלים"); `kalam-ma ḫa-ra-an-i-i` – kalam + i-i + *ḫe₂-* ("בארץ – יעלה לך (שבח)").
+- **תרגומים:** ETCSL: "He has formulated a vow for his life. May he praise you in the Land" – כמונו בתוכן.
 
 ### 669
 `en-ra šag₄ an-na ḫe₂-en-na-ḫuĝ`
-> טרם תורגם
+> לאדון – לב אַן ישקוט!
+- **פירוק:** `en-ra` ("לאדון"); `šag₄ an-na` ("לב אַן"); `ḫe₂-en-na-ḫuĝ` – ḫuĝ "שקט" + *ḫe₂-* ("ישקוט").
+- **תרגומים:** ETCSL: "May An's heart be appeased for the lord" – כמונו.
 
 ### 670
 `ne {d}en-lil₂-la₂ {d}nin-urta-⸢ra?⸣`
-> טרם תורגם
+> לנינורתה, כוחו של אנליל,
+- **פירוק:** `ne {d}en-lil₂-la₂` – ne₃ "כוח" + אנליל + גנטיב ("כוחו של אנליל"); `{d}nin-urta-⸢ra?⸣` ("לנינורתה").
+- **תרגומים:** ETCSL: "for Ninurta, Enlil's strength" – כמונו.
 
 ### 671
 `ki-sikil ama {d}ba-u₂ ud-de₃-eš ḫe₂-en-na-e₃`
-> טרם תורגם
+> העלמה, האם בָּאוּ – כאור־יום – תצא לו!"
+- **פירוק:** `ki-sikil ama {d}ba-u₂` ("העלמה, האם בָּאוּ"); `ud-de₃-eš` – ud "אור יום" + *-eš* ("כאור־יום"); `ḫe₂-en-na-e₃` – e₃ + *ḫe₂-* ("תצא לו").
+- **תרגומים:** ETCSL: "may the maiden, Mother Bau, shine like the daylight" – כמונו.
+- **הערות:** בָּאוּ (20) – האשה והאם, "עלמה" ו"אם" בבת אחת – התואר המקובל של האלות השומריות.
 
 ### 672
 `en-ra ma₂ nesaĝ-a mu-na-ni-ib₂-⸢be₂⸣-[ne]`
-> טרם תורגם
+> לאדון – בספינת־הראשית – אומרים;
+- **פירוק:** `en-ra` ("לאדון"); `ma₂ nesaĝ-a` – ma₂ + nesaĝ "ראשית" + לוקטיב ("בספינת־הראשית"); `mu-na-ni-ib₂-⸢be₂⸣-[ne]` ("אומרים").
+- **תרגומים:** ETCSL: "They sang to the lord in the ceremonial (?) boat" – כמונו בתוכן.
 
 ### 673
 `ma₂ ni₂-bi dirig-ga-e gu₂ im-mar-mar-[(X)]`
-> טרם תורגם
+> הספינה, הצפה מעצמה – ערמות נצברו בה;
+- **פירוק:** `ma₂ ni₂-bi dirig-ga-e` – ma₂ + ni₂-bi "מעצמה" + dirig "צף" + *-a* ("הספינה, הצפה מעצמה"); `gu₂ im-mar-mar-[(X)]` – gu₂ mar "ערם, צבר", מוכפל ("ערמות נצברו בה").
+- **תרגומים:** ETCSL: "The boat, floating of its own accord, was piled up with riches" – כמונו.
 
 ### 674
 `ma₂-kar-nun-ta-e₃-a a₂ kug mu-[un-su₃-ud]`
-> טרם תורגם
+> מכרנונתאאה – זרוע טהורה [הושיטה];
+- **פירוק:** `ma₂-kar-nun-ta-e₃-a` ("מכרנונתאאה"); `a₂ kug` – a₂ + kug ("זרוע טהורה"); `mu-[un-su₃-ud]` – sud "הושיט" (משוחזר) ("[הושיטה]").
+- **תרגומים:** ETCSL: "The boat Ma-kar-nunta-ea proceeded shiningly" – בתוכן קרוב.
 
 ### 675
 `ur-saĝ {ĝiš}tukul sag₃-ge silim-ma-ni-še₃ [(X)]`
-> טרם תורגם
+> לגיבור, מכה הנשק – לשלומו – […]
+- **פירוק:** `ur-saĝ` ("לגיבור"); `{ĝiš}tukul sag₃-ge` ("מכה הנשק"); `silim-ma-ni-še₃` – silim "בריא, שלום" + *-ani* + *-še₃* ("לשלומו"); `[(X)]`.
+- **תרגומים:** ETCSL: "To greet the hero from the smiting of weapons" – כמונו.
 
 ### 676
 `{d}a-nun-na-ke₄-ne X-bi gaba mu-[X]`
-> טרם תורגם
+> האנונה – … – חזה […]
+- **פירוק:** `{d}a-nun-na-ke₄-ne` ("האנונה"); `X-bi` ("…"); `gaba mu-[X]` – gaba "חזה" ("חזה […]").
+- **תרגומים:** ETCSL: "the Anuna ...... came to meet him" – כמונו בתוכן.
 
 ### 677
 `giri₁₇ ki-še₃ ba-ab-te-eš šu gaba ba-ni-[X-eš]`
-> טרם תורגם
+> אף אל הארץ הקריבו; יד על חזה [שׂמו];
+- **פירוק:** `giri₁₇ ki-še₃ ba-ab-te-eš` – giri₁₇ + ki + *-še₃* + te "קירב" ("אף אל הארץ הקריבו"); `šu gaba ba-ni-[X-eš]` – šu + gaba + פועל אבוד ("יד על חזה [שׂמו]").
+- **תרגומים:** ETCSL: "They pressed their noses to the ground, they placed their hands on their chests" – כמונו.
 
 ### 678
 `en-e a-ra-zu-a šudu₃ mu-un-⸢na⸣-[ša₄-aš]`
-> טרם תורגם
+> אל האדון – בתחנון – ברכה [בירכו]:
+- **פירוק:** `en-e` ("אל האדון"); `a-ra-zu-a` ("בתחנון"); `šudu₃ mu-un-⸢na⸣-[ša₄-aš]` – šudu₃ ša₄ "בירך ברכה" (הגזע משוחזר) ("ברכה [בירכו]").
+- **תרגומים:** ETCSL: "They addressed a prayer and a supplication to the lord" – כמונו בתוכן; *šudu₃ ša₄* = `ברכה … בירך` (הקנון).
 
 ### 679
 `[X X]-ge mir-ra ḫu-mu-ni-⸢ib₂⸣-[ḫuĝ-X]`
-> טרם תורגם
+> "[…] הזעם – [ישקוט]!
+- **פירוק:** `[X X]-ge` ("[…]"); `mir-ra` – mir "זעם" ("הזעם"); `ḫu-mu-ni-⸢ib₂⸣-[ḫuĝ-X]` – ḫuĝ "שקט" (משוחזר) ("[ישקוט]").
+- **תרגומים:** ETCSL: "May your anger be appeased ......." – כמונו.
+- **הערות:** *mir* (תואר) = `זעם` (הקנון).
 
 ### 680
 `[{d}nin-urta lugal] {d}utu-u₁₈-lu gu₂ an-še₃ ḫe₂-ni-zig₃`
-> טרם תורגם
+> [נינורתה], [המלך], אותאולו – צוואר אל השמים ירים!"
+- **פירוק:** `[{d}nin-urta lugal]` – משוחזרים ("[נינורתה], [המלך]"); `{d}utu-u₁₈-lu` ("אוּתָאוּלוּ"); `gu₂ an-še₃ ḫe₂-ni-zig₃` – gu₂ "צוואר" + an + *-še₃* + zig₃ + *ḫe₂-* ("צוואר אל השמים ירים").
+- **תרגומים:** ETCSL: "Ninurta, king, Uta-ulu, lift your head to heaven" – כמונו בתוכן.
+- **הערות:** *gu₂ an-še₃ zig₃* = `צוואר (אל השמים) הרים` (הקנון): הרמת הצוואר – גאוות המנצח (השווה `שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם`, 231).
+
+## 681–697: ברכת אנליל
 
 ### 681
 `[a-a-ni {d}en-lil₂-le] nam mu-ni-ib₂-tar-re`
-> טרם תורגם
+> [אביו], [אנליל], גוזר לו גורל:
+- **פירוק:** `[a-a-ni {d}en-lil₂-le]` – משוחזרים ("[אביו], [אנליל]"); `nam mu-ni-ib₂-tar-re` – nam tar, marû ("גוזר לו גורל").
+- **תרגומים:** ETCSL: "His father Enlil blessed him" – בתוכן קרוב; בשומרית "גוזר גורל".
+- **הערות:** אחרי שגזר את גורלות האבנים, הבן מקבל גורל מאביו – סגירת המעגל של 21 (`בגזור נינורתה … גורלות`).
 
 ### 682
 `[… mu] maḫ-zu-še₃ dirig-ga`
-> טרם תורגם
+> "[…] [שמך] הנשגב – העולה על כל,
+- **פירוק:** `[… mu]` – mu "שם" (משוחזר) ("[…] [שמך]"); `maḫ-zu-še₃` – maḫ + *-zu* + *-še₃* ("הנשגב"); `dirig-ga` ("העולה על כל").
+- **תרגומים:** ETCSL: "......, pre-eminent with your great name" – כמונו.
 
 ### 683
 `[X]-ka tuš ki ḫa-ba-ni-in-ĝar`
-> טרם תורגם
+> ב… – מקום־שבת אכן שׂמת;
+- **פירוק:** `[X]-ka` ("ב…"); `tuš ki` – tuš "ישב" + ki ("מקום־שבת"); `ḫa-ba-ni-in-ĝar` – *ḫe₂-* + ĝar, ḫamṭu ("אכן שׂמת").
+- **תרגומים:** ETCSL: "you have established your habitation ......." – כמונו.
 
 ### 684
 `⸢gaba⸣ […] ḫe₂-du₇`
-> טרם תורגם
+> חזה […] – אכן ראוי;
+- **פירוק:** `⸢gaba⸣ […]` ("חזה […]"); `ḫe₂-du₇` – du₇ "ראוי" + *ḫe₂-* ("אכן ראוי").
+- **תרגומים:** ETCSL: "Chest, fittingly ......" – כמונו.
 
 ### 685
 `lugal me₃ ki-bal-a ud ⸢an?-na?⸣ saĝ-e-eš ḫe₂-rig₇`
-> טרם תורגם
+> מלך הקרב – לארץ המרי – את סערת השמים? אכן במתנה העניקותי לך;
+- **פירוק:** `lugal me₃` ("מלך הקרב"); `ki-bal-a` ("לארץ המרי"); `ud ⸢an?-na?⸣` – ud "סערה" + an + גנטיב ("את סערת השמים?"); `saĝ-e-eš ḫe₂-rig₇` – saĝ-e-eš rig₇ "העניק במתנה" + *ḫe₂-* ("אכן במתנה העניקותי לך").
+- **תרגומים:** ETCSL: "king of battle, I presented the storm of heaven to you for use against the rebel lands" – כמונו.
 
 ### 686
 `{ĝiš}tukul mar-uru₅ kur-re izi šum₂-mu`
-> טרם תורגם
+> את הנשק, הסופה, הנותנת אש בהר –
+- **פירוק:** `{ĝiš}tukul` ("את הנשק"); `mar-uru₅` – "סופה" ("הסופה"); `kur-re izi šum₂-mu` – kur + izi + šum₂, marû ("הנותנת אש בהר").
+- **תרגומים:** ETCSL: "I presented to you the club, the deluge which sets the mountains on fire" – כמונו.
+- **הערות:** *mar-uru₅* = `סופה` (114).
 
 ### 687
 `ur-saĝ an ki-ke₄ saĝ-e-eš ḫe₂-rig₇`
-> טרם תורגם
+> גיבור השמים והארץ – במתנה אכן העניקותי לך;
+- **פירוק:** `ur-saĝ an ki-ke₄` – ur-saĝ + "שמים וארץ" + גנטיב ("גיבור השמים והארץ"); `saĝ-e-eš ḫe₂-rig₇` – = 685 ("במתנה אכן העניקותי לך").
+- **תרגומים:** ETCSL: "O hero of heaven and earth I presented to you" – כמונו.
 
 ### 688
 `lugal ud-zu-še₃ kaskal ḫa-ba-sig`
-> טרם תורגם
+> מלך – לפני סערתך – הדרך אכן צרה הייתה;
+- **פירוק:** `lugal` ("מלך"); `ud-zu-še₃` – ud + *-zu* + *-še₃* ("לפני סערתך"); `kaskal` – "דרך" ("הדרך"); `ḫa-ba-sig` – sig "דק, צר" + *ḫe₂-* ("אכן צרה הייתה").
+- **תרגומים:** ETCSL: "King, ahead of your storm the way was narrow" – כמונו.
+- **הערות:** *kaskal* = `דרך` (הקנון).
 
 ### 689
 `{d}nin-urta kur-ra du-zu nir ḫu-mu-ni-ĝal₂`
-> טרם תורגם
+> נינורתה – בלכתך אל ההר – אכן בטחתי;
+- **פירוק:** `{d}nin-urta` ("נינורתה"); `kur-ra du-zu` – kur + ĝen + *-zu* ("בלכתך אל ההר"); `nir ḫu-mu-ni-ĝal₂` – nir ĝal₂ "בטח" + *ḫe₂-* ("אכן בטחתי").
+- **תרגומים:** ETCSL: "But, Ninurta, I had confidence in your march to the mountains" – כמונו.
+- **הערות:** *nir ĝal₂* = `בטח` (424). האב שבכה (187–190) אומר עכשיו שבטח בבנו.
 
 ### 690
 `ur-bar dab₅-be₂-da šu bar-ra-gin₇`
-> טרם תורגם
+> כזאב שנשלח ביד לטרוף,
+- **פירוק:** `ur-bar` – "זאב" ("כזאב"); `dab₅-be₂-da` – dab₅ "אחז, טרף" + *-ed* ("לטרוף"); `šu bar-ra-gin₇` – šu bar "שילח ביד" + *-a* + *-gin₇* ("שנשלח ביד").
+- **תרגומים:** ETCSL: "Like a wolf (?) set free to seize his prey" – כמונו.
+- **הערות:** *ur-bar-ra* = `זאב` (הקורפוסים).
 
 ### 691
 `ud-zu-še₃ ki-bal-a-še₃ dug₃ nim-ta ḫe₂-gub`
-> טרם תורגם
+> בסערתך – אל ארץ המרי – ברך? מלמעלה אכן הצבת;
+- **פירוק:** `ud-zu-še₃` ("בסערתך"); `ki-bal-a-še₃` ("אל ארץ המרי"); `dug₃` – "ברך" (*du₁₀*) ("ברך?"); `nim-ta` – nim "מעלה" + *-ta* ("מלמעלה"); `ḫe₂-gub` – gub + *ḫe₂-* ("אכן הצבת").
+- **תרגומים:** ETCSL: "in your storm you adventured into the rebel lands from above" – בתוכן קרוב.
 
 ### 692
 `ḫur-saĝ ba-e-šum₂-ma ki-bi na-an-gi₄-gi₄`
-> טרם תורגם
+> הרכס אשר מסרת – אל מקומו אַל ישוב!
+- **פירוק:** `ḫur-saĝ` ("הרכס"); `ba-e-šum₂-ma` – šum₂ "נתן, מסר" + *-a* ("אשר מסרת"); `ki-bi` ("אל מקומו"); `na-an-gi₄-gi₄` – *na-* + gi₄, marû ("אַל ישוב").
+- **תרגומים:** ETCSL: "The mountain that you have handed over shall not be restored" – כמונו.
+- **הערות:** *ki-bi gi₄* = `אל מקומו ישוב` (הקנון, IB).
 
 ### 693
 `iri-bi du₆-du₆-da ḫa-ba-ab-šid`
-> טרם תורגם
+> את עריו – כתלים – אכן מנית;
+- **פירוק:** `iri-bi` ("את עריו"); `du₆-du₆-da` – du₆ "תל", מוכפל + קומיטטיב ("כתלים"); `ḫa-ba-ab-šid` – šid "מנה" + *ḫe₂-* ("אכן מנית").
+- **תרגומים:** ETCSL: "You have caused its cities to be counted as ruin-mounds" – כמונו.
 
 ### 694
 `barag-barag gal-gal-bi zi nu-mu-un-ši-pa-an`
-> טרם תורגם
+> בעלי הדוכנים הגדולים שלו – אליך לא ינשמו;
+- **פירוק:** `barag-barag gal-gal-bi` – barag מוכפל "בעלי הדוכנים" + gal מוכפל + *-bi* ("בעלי הדוכנים הגדולים שלו"); `zi nu-mu-un-ši-pa-an` – zi pa-an "נשם" + *nu-* + *-ši-* ("אליך לא ינשמו").
+- **תרגומים:** ETCSL: "Its mighty rulers have lost their breath before you" – כמונו.
+- **הערות:** *barag-barag* (שליטים) = `בעלי הדוכנים` (הקנון).
 
 ### 695
 `šita₂ an-na bal sag₉-ga nu-kur₂-ru`
-> טרם תורגם
+> מפץ השמים, תקופה נאה שאינה משתנה,
+- **פירוק:** `šita₂ an-na` ("מפץ השמים"); `bal sag₉-ga` – bal "תקופת שלטון" + sag₉ "נאה" + *-a* ("תקופה נאה"); `nu-kur₂-ru` ("שאינה משתנה").
+- **תרגומים:** ETCSL: "A celestial mace, a prosperous and unchanging rule" – כמונו.
+- **הערות:** *bala* = `תקופה` (הקנון); *šita₂ an-na* – כמו 123.
 
 ### 696
 `til₃ ud su₃-ra₂ ĝiškim {d}en-lil₂-la₂`
-> טרם תורגם
+> חיי ימים רחוקים, סימן־הרצון של אנליל,
+- **פירוק:** `til₃ ud su₃-ra₂` – = 144 ("חיי ימים רחוקים"); `ĝiškim {d}en-lil₂-la₂` – ĝiškim "סימן, אות" + אנליל ("סימן־הרצון של אנליל").
+- **תרגומים:** ETCSL: "eternal life, the good favour of Enlil" – כמונו בתוכן.
 
 ### 697
 `lugal usu an-na niĝ₂-ba-zu ḫe₂-a`
-> טרם תורגם
+> מלך – עוצמת אַן – מתנתך תהי!"
+- **פירוק:** `lugal` ("מלך"); `usu an-na` ("עוצמת אַן"); `niĝ₂-ba-zu` – niĝ₂-ba "מתנה, מנה" + *-zu* ("מתנתך"); `ḫe₂-a` ("תהי").
+- **תרגומים:** ETCSL: "O king, and the strength of An: these shall be your reward" – כמונו.
+
+## 698–726: נִיסָבָּה; החתימה
 
 ### 698
 `ur-saĝ-e a₂-sag₃ mu-un-ug₅-ga-aš`
-> טרם תורגם
+> מאחר שהגיבור את אסג הרג,
+- **פירוק:** `ur-saĝ-e` ("שהגיבור"); `a₂-sag₃` ("את אסג"); `mu-un-ug₅-ga-aš` – ug₅ "הרג" + *-a* + *-eš* "מאחר ש" ("מאחר ש… הרג").
+- **תרגומים:** ETCSL: "Since the hero had killed the Asag" – כמונו.
+- **הערות:** **החתימה (698–711)**: משפט אחד ארוך, סדרה של *-a-aš* "מאחר ש" – סיכום מעשי הגיבור – ואחריה "הפקדת" הכרי והאסם בידי נִיסָבָּה, אלת השעורה והכתב.
 
 ### 699
 `en-e gu-ru-um-bi mu-un-ak-aš`
-> טרם תורגם
+> מאחר שהאדון את ערימתו עשה,
+- **פירוק:** `en-e` ("שהאדון"); `gu-ru-um-bi` – gu-ru-um "ערימה" + *-bi* ("את ערימתו"); `mu-un-ak-aš` ("מאחר ש… עשה").
+- **תרגומים:** ETCSL: "since the lord had made that pile of stones" – כמונו.
 
 ### 700
 `na₄ ḫa-ba-sa₂ im-mi-in-dug₄-ga-aš`
-> טרם תורגם
+> מאחר שאמר: "אבן – *ייקרא*!",
+- **פירוק:** `na₄` ("אבן"); `ḫa-ba-sa₂` – sa₂ "השווה, נקרא?" + *ḫe₂-* ("*ייקרא*"); `im-mi-in-dug₄-ga-aš` ("מאחר שאמר").
+- **תרגומים:** ETCSL: "since he had given the order 'Let it be called Stone'" – כמונו בתוכן; *sa₂* כאן לא ודאי.
+- **הערות:** חזרה על 327–328.
 
 ### 701
 `ušum? šeg₁₁ gi₄ mu-ni-UD-a-aš`
-> טרם תורגם
+> מאחר שאת הדרקון? השואג …,
+- **פירוק:** `ušum?` ("את הדרקון?"); `šeg₁₁ gi₄` – "השואג" ("השואג"); `mu-ni-UD-a-aš` – פועל לא ברור + *-eš* ("מאחר ש… …").
+- **תרגומים:** ETCSL: "since he had ...... the roaring dragon" – כמונו.
 
 ### 702
 `ur-saĝ-e a-e saĝ an-ta ĝiri₃ im-ma-ĝar-ra-aš`
-> טרם תורגם
+> מאחר שהגיבור – למים – מן הראש, מלמעלה, דרך רגל שׂם,
+- **פירוק:** `ur-saĝ-e` ("שהגיבור"); `a-e` ("למים"); `saĝ an-ta` – saĝ "ראש" + an-ta "מלמעלה" ("מן הראש, מלמעלה"); `ĝiri₃ im-ma-ĝar-ra-aš` – ĝiri₃ "רגל, דרך" + ĝar + *-eš* ("דרך רגל שׂם").
+- **תרגומים:** ETCSL: "since the hero had traced the way of the waters ...... down from above" – כמונו.
 
 ### 703
 `gan₂-ne₂ zid-de₃ šu in-gi₄-a-aš`
-> טרם תורגם
+> מאחר שאל החלקה הנאמנה – ביד השיב,
+- **פירוק:** `gan₂-ne₂ zid-de₃` – gana₂ "חלקה" + zid ("אל החלקה הנאמנה"); `šu in-gi₄-a-aš` – šu gi₄ "השיב ביד" + *-eš* ("מאחר ש… ביד השיב").
+- **תרגומים:** ETCSL: "since he had brought them to the fertile fields" – כמונו בתוכן.
 
 ### 704
 `{ĝiš}apin ḫe₂-ĝal₂ pa bi₂-in-e₃-a-aš`
-> טרם תורגם
+> מאחר שאת מחרשת השפע הופיע,
+- **פירוק:** `{ĝiš}apin ḫe₂-ĝal₂` – apin "מחרשה" + ḫe₂-ĝal₂ "שפע" ("את מחרשת השפע"); `pa bi₂-in-e₃-a-aš` – pa e₃ "הופיע" + *-eš* ("מאחר ש… הופיע").
+- **תרגומים:** ETCSL: "since he had made famous the plough of abundance" – כמונו.
+- **הערות:** *apin* `מחרשה`, *ḫe₂-ĝal₂* `שפע` (הקנון). המחרשה – הסמל של נינורתה, האיכר של אנליל (`הוראות האיכר`).
 
 ### 705
 `en-e ab-sin₂ gub-bu mu-un-ĝar-ra-aš`
-> טרם תורגם
+> מאחר שהאדון תלמים עומדים שׂם,
+- **פירוק:** `en-e` ("שהאדון"); `ab-sin₂ gub-bu` – ab-sin₂ "תלם" + gub, marû ("תלמים עומדים"); `mu-un-ĝar-ra-aš` ("מאחר ש… שׂם").
+- **תרגומים:** ETCSL: "since the lord had established it in regular furrows" – כמונו.
+- **הערות:** היפוך מדויק של 346 (`בתלם לא עמדו`): הגזרה מתקיימת.
 
 ### 706
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ guru₇-du₆ guru₇-maš-a gu₂ bi₂-in-gur-gur-ra-aš`
-> טרם תורגם
+> מאחר שנינורתה, בן אנליל, את תילי־הכרי וערמות־הכרי אגר –
+- **פירוק:** `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄` ("שנינורתה, בן אנליל"); `guru₇-du₆ guru₇-maš-a` – "תילי־הכרי וערמות־הכרי" ("את תילי־הכרי וערמות־הכרי"); `gu₂ bi₂-in-gur-gur-ra-aš` – gu₂ gur "אגר" + *-eš* ("מאחר ש… אגר").
+- **תרגומים:** ETCSL: "since Ninurta son of Enlil had heaped up grain-piles and granaries" – כמונו.
+- **הערות:** *guru₇-du₆ guru₇-maš* = `תילי־הכרי וערמות־הכרי` (הקנון, NI); *gu₂ gur* `אגר` (= 364).
 
 ### 707
 `in-nin me a₂-bi-ta e₃-a dug₄-ge maḫ dib-ba`
-> טרם תורגם
+> לגבירה, אשר הַ־מֶה מכוחם יוצאים, העוברת (כל) באמירה נשגבה,
+- **פירוק:** `in-nin` – "הגבירה" ("לגבירה"); `me a₂-bi-ta e₃-a` – me + a₂ "כוח" + *-bi* + *-ta* + e₃ + *-a* ("אשר הַ־מֶה מכוחם יוצאים"); `dug₄-ge maḫ dib-ba` – dug₄ "אמירה" + maḫ + dib "עבר" + *-a* ("העוברת (כל) באמירה נשגבה").
+- **תרגומים:** ETCSL: "to the lady who possesses the divine powers which exist of themselves, who is eminently worthy of praise" – בתוכן קרוב.
+- **הערות:** *in-nin* = `הגבירה` (הקנון).
 
 ### 708
 `{d}nisaba munus zid gal-an-zu kur-kur-ra dirig-ga`
-> טרם תורגם
+> לנִיסָבָּה, האשה הנאמנה, רבת־הדעת, העולה על כל הארצות,
+- **פירוק:** `{d}nisaba` ("לנִיסָבָּה"); `munus zid` ("האשה הנאמנה"); `gal-an-zu` – "רב־הדעת" ("רבת־הדעת"); `kur-kur-ra dirig-ga` ("העולה על כל הארצות").
+- **תרגומים:** ETCSL: "to Nisaba, good lady, greatly wise, pre-eminent in the lands" – כמונו.
+- **הערות:** נִיסָבָּה (`נִיסָבָּה`) – אלת הדגנים, הכתב והחשבון: היא מנהלת את האסמים שנינורתה מילא. השיר נגמר בברכה ל"אלת הסופרים" – כנראה ברכת בית הטבלה שבו נלמד.
 
 ### 709
 `igi zu₂ keše₂-da nam-en nam-lugal-la im saĝ di ĝal₂-la-bi-im`
-> טרם תורגם
+> החובות הקשורות של האדנות והמלכות – לוח הראש – שלה הם,
+- **פירוק:** `igi zu₂ keše₂-da` – igi + zu₂ keše₂ "קשור" + *-a* ("החובות הקשורות"); `nam-en nam-lugal-la` – nam-en "אדנות" + nam-lugal "מלכות" + גנטיב ("של האדנות והמלכות"); `im saĝ di ĝal₂-la-bi-im` – im "לוח" + saĝ "ראש" + ĝal₂ + *-a* + *-bi* + הקופולה ("לוח הראש – שלה הם").
+- **תרגומים:** ETCSL: "her who possesses the principal tablet with the obligations of *en* and *lugal*" – כמונו בתוכן.
+- **הערות:** *nam-en* = `אדנות` (הקנון).
 
 ### 710
 `ĝeštug₂ maḫ {d}en-ki du₆ kug-ga-ta saĝ-e-eš rig₇-ga`
-> טרם תורגם
+> אשר בינה נשגבה – אֶנְקִי מן התל הטהור – במתנה העניק לה –
+- **פירוק:** `ĝeštug₂ maḫ` ("בינה נשגבה"); `{d}en-ki` ("אֶנְקִי"); `du₆ kug-ga-ta` – du₆ "תל" + kug + *-ta* ("מן התל הטהור"); `saĝ-e-eš rig₇-ga` – = 685 ("במתנה העניק לה").
+- **תרגומים:** ETCSL: "endowed by Enki on the Holy Mound with a great intelligence" – ETCSL: "Holy"; *kug* = `טהור`.
+- **הערות:** "התל הטהור" (*du₆-kug*) – מקום מושבם של האלים הקדמונים, שבו נגזרים הגורלות.
 
 ### 711
 `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ zag-ba nam-mi-in-gub`
-> טרם תורגם
+> נינורתה, בן אנליל – לצדה אכן העמיד.
+- **פירוק:** `{d}nin-urta dumu {d}en-lil₂-la₂-ke₄` ("נינורתה, בן אנליל"); `zag-ba` – zag "צד" + *-bi* + לוקטיב ("לצדה"); `nam-mi-in-gub` – *na-* מאשר + gub ("אכן העמיד").
+- **תרגומים:** ETCSL: "Ninurta son of Enlil entrusted their keeping to the care of the lady" – כמונו בתוכן.
 
 ### 712
 `munus mul-an nun-e abzu-ta gal-le-eš-e sig₇-ga`
-> טרם תורגם
+> האשה, כוכב השמים, אשר הנסיך מן האַפְסוּ יפה אותה בגדולה,
+- **פירוק:** `munus mul-an` – munus + mul-an "כוכב השמים" ("האשה, כוכב השמים"); `nun-e` – nun "נסיך" + ארגטיב ("הנסיך"); `abzu-ta` ("מן האַפְסוּ"); `gal-le-eš-e` ("בגדולה"); `sig₇-ga` – sig₇ "יפה" + *-a* ("יפה אותה").
+- **תרגומים:** ETCSL: "To the lady, the celestial star, made magnificently beautiful by the prince in the *abzu*" – כמונו.
+- **הערות:** *mul-an* = `כוכבי השמים` (הקנון); *sig₇* `יפה` (140). "הנסיך מן האַפְסוּ" – אֶנְקִי.
 
 ### 713
 `in-nin ĜEŠTUG₂.{d}NISABA šag₄-ge uš gu₇`
-> טרם תורגם
+> הגבירה, בינת נִיסָבָּה, אשר הלב – דם אוכל,
+- **פירוק:** `in-nin` ("הגבירה"); `ĜEŠTUG₂.{d}NISABA` – "בינת נִיסָבָּה" ("בינת נִיסָבָּה"); `šag₄-ge uš gu₇` – = 626 ("אשר הלב – דם אוכל").
+- **תרגומים:** ETCSL: "to the lady of knowledge who gladdens hearts" – בתוכן אחר; אנו שומרים את המלים של 626.
 
 ### 714
 `sa₂-ĝar dili dim₂-ma ĝalga sud`
-> טרם תורגם
+> בתושייה יחידה, טעם ושכל רחוק,
+- **פירוק:** `sa₂-ĝar dili` – sa₂-ĝar "תושייה" + dili ("בתושייה יחידה"); `dim₂-ma` – "טעם, שיקול" ("טעם"); `ĝalga sud` – ĝalga "שכל" + sud "רחוק" ("ושכל רחוק").
+- **תרגומים:** ETCSL: "who alone has the gift of governing, endowed with prudence" – בתוכן קרוב.
+- **הערות:** *dim₂-ma* `טעם`, *ĝalga* `שכל` (הקנון).
 
 ### 715
 `[…] a₂-ĝal₂ saĝ gig₂-ga dub ĝal₂ mu a-na-tuku`
-> טרם תורגם
+> […] בעלת הכוח על שחורי הראש, האוחזת בלוח, אשר כל שם לה?,
+- **פירוק:** `[…] a₂-ĝal₂` – a₂-ĝal₂ "בעל כוח" ("[…] בעלת הכוח"); `saĝ gig₂-ga` ("על שחורי הראש"); `dub ĝal₂` – dub "לוח" + ĝal₂ ("האוחזת בלוח"); `mu a-na-tuku` – mu "שם" + a-na + tuku ("אשר כל שם לה?").
+- **תרגומים:** ETCSL: "who rules the black-headed, who possesses the tablet with all the names (?)" – כמונו.
+- **הערות:** *saĝ gig₂* = `שחורי הראש` (הקנון): בני האדם.
 
 ### 716
 `[gu la₂-a-na] mušen dib-be₂-da nu-du₈-u₃-da`
-> טרם תורגם
+> אשר מ[רשתה] התלויה – הציפור העוברת לא תותר,
+- **פירוק:** `[gu la₂-a-na]` – gu "חוט, רשת" + la₂ + *-ani* (משוחזר) ("מ[רשתה] התלויה"); `mušen dib-be₂-da` – mušen + dib "עבר" ("הציפור העוברת"); `nu-du₈-u₃-da` – *nu-* + du₈ "התיר" ("לא תותר").
+- **תרגומים:** ETCSL: "from whose suspended nets the birds which are caught do not escape" – כמונו.
 
 ### 717
 `kiĝ₂ ak-bi-še₃ dirig mu-un-ĝa₂-ĝa₂`
-> טרם תורגם
+> במלאכה – בעשייתה – מופלגת משׂימה,
+- **פירוק:** `kiĝ₂ ak-bi-še₃` – kiĝ₂ "מלאכה" + ak + *-bi* + *-še₃* ("במלאכה – בעשייתה"); `dirig mu-un-ĝa₂-ĝa₂` – dirig "עולה על" + ĝar, marû ("מופלגת משׂימה").
+- **תרגומים:** ETCSL: "whose every work accomplished meets with complete success" – כמונו בתוכן.
 
 ### 718
 `[X]-da u₃-en₃ nu-ša₄ {d}suen-da ud šid-e`
-> טרם תורגם
+> […] שאינו נפרם, המונה ימים עם סוּאֵן,
+- **פירוק:** `[X]-da u₃-en₃ nu-ša₄` – לא ברור + *nu-* ("[…] שאינו נפרם"); `{d}suen-da` ("עם סוּאֵן"); `ud šid-e` – ud + šid "מנה", marû ("המונה ימים").
+- **תרגומים:** ETCSL: "to her ...... which is not unravelled, to her for whom the days are counted according to the phases of the moon" – כמונו.
+- **הערות:** נִיסָבָּה, אלת החשבון, מונה את ימי הלוח עם הירח.
 
 ### 719
 `[bad₃] ⸢zabar⸣ DIB lu₂ nu-ed₃-de₃`
-> טרם תורגם
+> [חומת] ארד … – אשר איש לא יעלה בה,
+- **פירוק:** `[bad₃] ⸢zabar⸣` – bad₃ "חומה" (משוחזר) + zabar "ארד" ("[חומת] ארד"); `DIB` ("…"); `lu₂ nu-ed₃-de₃` – lu₂ + *nu-* + ed₃ "עלה", marû ("אשר איש לא יעלה בה").
+- **תרגומים:** ETCSL: "to her who is unassailable as if a fortress of copper" – כמונו בתוכן.
 
 ### 720
 `[…] DI gašam igi niĝin₂-na`
-> טרם תורגם
+> […] … הבקיאה, אשר עינה סובבת,
+- **פירוק:** `[…] DI` ("[…] …"); `gašam` – "בקיא, אומן" ("הבקיאה"); `igi niĝin₂-na` – igi + niĝin₂ "סבב" + *-a* ("אשר עינה סובבת").
+- **תרגומים:** ETCSL: "who is ......" – כמונו.
+- **הערות:** *gašam* = `בקיא` (641).
 
 ### 721
 `[…] saĝ gig₂-ga en₃ tar-re uĝ₃-e inim si sa₂`
-> טרם תורגם
+> […] הדורשת לשחורי הראש, המיישרת לעם דבר,
+- **פירוק:** `[…] saĝ gig₂-ga` ("[…] לשחורי הראש"); `en₃ tar-re` – en₃ tar "דרש", marû ("הדורשת"); `uĝ₃-e` ("לעם"); `inim si sa₂` – inim + si sa₂ "יישר" ("המיישרת … דבר").
+- **תרגומים:** ETCSL: "who cares for the black-headed, who rules the people justly" – ETCSL: "justly"; *si sa₂* = `יישר` (הקנון), בלי "צדק".
 
 ### 722
 `[X]-i gaba-ri {d}en-lil₂-la₂`
-> טרם תורגם
+> […] שכנגד אנליל,
+- **פירוק:** `[X]-i` ("[…]"); `gaba-ri {d}en-lil₂-la₂` – gaba-ri "שכנגד, מקבילה" + אנליל ("שכנגד אנליל").
+- **תרגומים:** ETCSL: "the replica of Enlil" – כמונו.
+- **הערות:** *gaba-ri* = `שכנגד` (הקנון).
 
 ### 723
 `[munus zid] ⸢mul⸣ an-da šag₄ kuš₂-u₃ {d}nisaba za₃-mi₂`
-> טרם תורגם
+> [האשה הנאמנה], הנוצצת, היגעה את הלב עם אַן – נִיסָבָּה – תְּהִלָּה!
+- **פירוק:** `[munus zid]` – משוחזר ("[האשה הנאמנה]"); `⸢mul⸣` – mul "נצנץ" ("הנוצצת"); `an-da` – אַן + קומיטטיב ("עם אַן"); `šag₄ kuš₂-u₃` – šag₄ kuš₂ "יגע את הלב, נמלך" ("היגעה את הלב"); `{d}nisaba za₃-mi₂` ("נִיסָבָּה – תְּהִלָּה!").
+- **תרגומים:** ETCSL: "to the bright good lady who takes counsel with An -- to Nisaba be praise" – כמונו.
+- **הערות:** *šag₄ kuš₂* = `יִגַּע אֶת הַלֵּב` (הקנון, NI: "נמלך"); *X za₃-mi₂* = `X – תְּהִלָּה!` (נוסחת הקנון).
 
 ### 724
 `[en] gal {d}en-lil₂-la₂ {d}nin-urta dumu maḫ e₂-kur-ra`
-> טרם תורגם
+> [האדון] הגדול של אנליל, נינורתה, הבן הנשגב של האכור,
+- **פירוק:** `[en] gal {d}en-lil₂-la₂` – en (משוחזר) + gal + אנליל + גנטיב ("[האדון] הגדול של אנליל"); `{d}nin-urta` ("נינורתה"); `dumu maḫ e₂-kur-ra` ("הבן הנשגב של האכור").
+- **תרגומים:** ETCSL: "Enlil's mighty lord, Ninurta, great son of the E-kur" – כמונו.
 
 ### 725
 `[nir]-ĝal₂ a-a ugu-na za₃-mi₂-zu dug₃-ga-am₃`
-> טרם תורגם
+> בעל הסמכות של האב אשר הולידו – תהילתך מתוקה!
+- **פירוק:** `[nir]-ĝal₂` – nir-ĝal₂ "בעל סמכות" ("בעל הסמכות"); `a-a ugu-na` – a-a + ugu "הוליד" + *-ani* ("של האב אשר הולידו"); `za₃-mi₂-zu dug₃-ga-am₃` – za₃-mi₂ + *-zu* + dug₃ + הקופולה ("תהילתך מתוקה").
+- **תרגומים:** ETCSL: "heroic one of the father who bore him: it is good to praise you" – כמונו בתוכן; *nir-ĝal₂* = `בעל הסמכות` (1).
+- **הערות:** חתימת הקנון: *za₃-mi₂-zu dug₃-ga-am₃* = `תהילתך מתוקה!` (NI, LA). השיר נפתח ב־*nir-ĝal₂* (1) ונגמר בו.
 
 ### 726
 `[šir₃]-⸢sud?⸣ {d}nin-urta-ka`
-> טרם תורגם
+> [שיר] רחוק? של נינורתה.
+- **פירוק:** `[šir₃]-⸢sud?⸣` – šir₃ "שיר" (משוחזר) + sud "רחוק, ארוך" ("[שיר] רחוק?"); `{d}nin-urta-ka` ("של נינורתה").
+- **תרגומים:** ETCSL: "A *šir-sud* (?) song of Ninurta" – כמונו; את שם הסוגה ETCSL מתעתק.
+- **הערות:** שורת הסוגה (*šir₃-sud*, "שיר ארוך"? או "שיר לרחוק"?) – סימון של הסופרים, לא חלק מן השיר.
+

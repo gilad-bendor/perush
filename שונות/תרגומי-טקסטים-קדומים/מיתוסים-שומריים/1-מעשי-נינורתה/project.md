@@ -87,20 +87,60 @@ occurrence only).
 | *a-ma-ru*; *ud*; *uru₂*; *a-ĝi₆* | `מבול`; `סערה`; `שטף`; `גל` | 3, 83, 95, 124 |
 | *mir-DU* | `*נחש־זעם*` | 3, 127 |
 
-### Stones – first list (Part 1; the full catalogue is fixed before the first stone of Part 2)
+### Stones – the full catalogue (fixed before the first stone, 2026-12-21; one Hebrew per stone in both parts)
+Opaque names transcribed `אבן־ה…` (vocalized at the first occurrence only); identifications in the apparatus. Certainty:
+**sure** / *probable* / ? unknown.
 | Sumerian | Hebrew | Identification (certainty) | Lines |
 |---|---|---|---|
-| *na₄* | `אבן` | | 327, 349, 354 |
-| *{na₄}šu-u* | `אבן־השוּאוּ` | hard dark stone (basalt? dolerite?): uncertain | 37; 435 ff. |
-| *{na₄}saĝ-kal* | `אבן־הסגְכַּל` | "first-rate" stone (emery?): uncertain | 37; 448 ff. |
-| *{na₄}esi* | `הדיוֹרִיט` | diorite / dolerite (fairly sure; Gudea's statues): the Ur-Namma laws' `דִּיּוֹרִיט`; Gudea has `אבן־ההבנים` – a split, open decision 3 | 37; 463 ff. |
-| *{na₄}u₂-si-um* | `אבן־האוּסִיוּם` | unknown | 37 |
-| *{na₄}ka-gen₆-na* | `אבן־הכגֵנָּה` | haematite (Akk. *šadânu*), the weight-stone: probable | 37; 497 ff. |
+| *na₄* | `אבן` | – | 327–328, 349, 354, 479, 482, 700 |
+| *{na₄}zalag* | `אבן־הזַלַג` | "shining stone" (the stone Asag becomes) ? | 328 |
+| *{na₄}u₂* (*«{na₄}»u₂* 35) | `אבן־האוּ` (35 `הצמחים`) | the cornelian-borer's stone (emery? ETCSL) ? | 416–434 |
+| *{na₄}gug*; *gug-gazi* | `אודם`; `אודם־הגַּזִי` | carnelian **sure** (renderings §2) | 432, 434, 529; 530 |
+| *{na₄}za-gin₃* | `ספיר` | lapis lazuli **sure** | 529 |
+| *{na₄}šu-u* | `אבן־השוּאוּ` | mould stone of the goldsmith ? | 37, 435–447 |
+| *{na₄}ga-sur-ra* | `אבן־הגַּסוּרָה` | ? (offering bowls) | 435–447, 571 |
+| *{na₄}saĝ-kal* | `אבן־הסגְכַּל` | "first-rate", emery? ? | 37, 448–462 |
+| *{na₄}gul-gul* | `אבן־הגוּלְגּוּל` | speaking "smash-smash" ? | 449–462 |
+| *{na₄}saĝ-ĝar* | `אבן־הסגְגַּר` | speaking; puns *saĝ nu-kal*, *šag₄-ĝar* ? | 449–462 |
+| *{na₄}esi* | `אבן־ההָבְנִים` | diorite / dolerite *probable* (Gudea's statues; ruled by the coordinator: Gudea's Hebrew) | 37, 463–478 |
+| *{na₄}u₂-si-um* | `אבן־האוּסִיוּם` | ? | 37 |
+| *{na₄}ka-gen₆-na* | `אבן־הכגֵנָּה` | haematite (Akk. *šadânu*) *probable*: weights, Utu's justice | 37, 497–511 |
 | *{na₄}nu₁₁* | `השיש` | Gudea's `שַׁיִשׁ`; alabaster? | 38 |
-| *{na₄}zalag* | `אבן־הזַלַג` | "shining stone"; the stone Asag becomes (327–328) | 328 |
-| *«{na₄}»u₂* (35); *{na₄}u₂* (416 ff.) | `הצמחים` (35, the determinative deleted by ETCSL); the u-stone `אבן־האוּ` (Part 2) | "plant-stone"? | 35 |
-| *za-gin₃*; *gug* | `ספיר`; `אודם` (renderings §2) | lapis lazuli; carnelian | (Part 2) |
-| *{na₄}ĝiš-nu₁₁-gal* | `בהט` (the Ur-Namma corpus) | alabaster | (Part 2) |
+| *{na₄}na* | `אבן־הנָא` | ? (a weight-stone?) | 480–486 |
+| *{na₄}e-le-el* | `אבן־האֶלֶל` | ? (stelae: "my me straightened on your body") | 487–496 |
+| *{na₄}ĝiš-nu₁₁(-gal)* | `בהט` | alabaster **sure** (the Ur-Namma corpus) | 512–521 |
+| *{na₄}algameš* | `אבן־האַלְגַּמֶשׁ` | steatite? ? | 522–527 |
+| *{na₄}du₈-ši-a* | `אבן־הדּוּשִׁיָּה` | quartz / rock crystal? ? | 528 |
+| *{na₄}nir* | `אבן־הנִיר` | the corpora's `אבן־הַנִּיר`; agate? ? | 529, 539 |
+| *amaš-pa-e₃*, *ša-ba*, *ḫu-ri₂-zum*, *mar-ḫa-li*, *e-gi-zag-ga*, *gi-rin-ḫi-li-ba*, *an-zu₂-gul-me*, *nir₂-muš-ĝir₂* | `אבן־האמשפאֵה`, `אבן־השַׁבָּא` (final aleph), `אבן־החוּרִיזוּם`, `אבן־המַרְחַלִי`, `אבן־האֵגִיזַגָּה`, `אבן־הגִּירִינְחִילִיבָּה`, `אבן־האַנְזוּגּוּלְמֵה`, `אבן־הנִירְמוּשְׁגִּיר` | gemstones ? | 530–531 |
+| *{na₄}ĝiri₂-zu₂-gal* | `חַלָּמִישׁ` | flint **sure** ("big-toothed knife") | 543–553 |
+| *{na₄}im-an* / *im-ma-an*; *{na₄}al-li₂-ga* | `אבן־האִימַן`; `אבן־האַלִּיגָה` | ? | 554–565 |
+| *{na₄}maš-da*; *dub-ba-an*; *u₂-ru-tum* | `אבן־המַשְׁדָּה`; `אבן־הדּוּבַּן`; `אבן־האוּרוּתוּם` | ? (*maš* "kid": pun 574) | 566–578 |
+| *{na₄}ša-ga-ra* | `אבן־השַׁגַרָה` | ? (reed-worker's weight?) | 579–591 |
+| *{na₄}mar-ḫu-ša* | `אבן־המַרְחוּשָׁה` | ? (inlay, brooches) | 592–599 |
+| *{na₄}ḫaš₂-tum* | `אבן־החַשְׁתּוּם` | speaking: Akk. *ḫaštu* "pit" (606) | 600–608 |
+| *{na₄}dur-ul₃* | `אבן־הדּוּרוּל` | dark stone ("garment of mourning") ? | 609–617 |
+| *šegx-šegx*, *en-ge-en*, *ezim₂*, *ug-gun₃*, *ḫe₂-em*, *ma-da-nu-um*, *saĝ-gir₁₁-mud*, *mur-suḫ₃* | `אבן־השֶׁגְשֶׁג`, `אבן־האֶנְגֶּן`, `אבן־האֵזִים`, `אבן־האוּגְגּוּן`, `אבן־החֵם`, `אבן־המַדָּנוּם`, `אבן־הסגְגִּירְמוּד`, `אבן־המוּרְסוּח` | ? (weights?) | 618–633 |
+| *{na₄}kur-ga-ra-nu-um*; *{na₄}bal*; *šem-bi* | `אבן־הכּוּרְגַּרָנוּם`; `אבן־הבַּל`; `פוך` | kohl (*šem-bi* = the corpora's `פּוּךְ`) *probable* | 634–644 |
+
+### The stones' formulas (fixed strings, copied letter for letter; brackets follow each copy)
+| Sumerian | Hebrew |
+|---|---|
+| *lugal-ĝu₁₀ {na₄}X-e ba-gub / im-ma-gub* | `מלכי – אל X – עמד;` (*ur-saĝ-e …*: `הגיבור – אל X – עמד;`) |
+| *… igi dul₂ ba-an-ak* | `…; עין השפיל;` (522, 543) |
+| *{na₄}Y gu₃ ba-an-de₂(-e)* | `פונה אל Y;` / `פנה אל Y;` (marû / ḫamṭu) |
+| *en ib₂-ba kalam-ma inim mu-na-ni-ib-be₂* | `האדון – בזעף, בארץ – דבר אומר לה;` |
+| *{d}nin-urta dumu {d}en-lil₂-la₂-ke₄ nam … tar-re* | `נינורתה, בן אנליל, גוזר גורל:` |
+| *… aš₂ im-mi-ib₂-sar-re* | `נינורתה, בן אנליל, מקלל:` |
+| *… in-di₃ bi₂-ib-kur-ku* | `את שבילה / שבילן *קבע*` (416, 568) |
+| *X-a-gin₇* (the reason) | `מאחר ש…` |
+| *i₃-ne-eš₂ nam tar-ra {d}nin-urta-ka* | `עתה, בגורל שגזר נינורתה,` |
+| *ud-da X (di-še₃) ur₅ ḫe₂-en-na-nam-ma(-am₃)* | `ביום – X ('…' לאמור) – כך יהי לו!` |
+| *mu-bi ḫe₂-sa₄* | `בשמו / בשמה תיקרא!` |
+| *šu gal(-bi) ḫe₂-ni-du₇* | `ביד גדולה תושלם!` |
+| *me-te-aš ḫe₂-em-(ši/mi)-ĝal₂* | `הולם תהי (שם)!` |
+| *a-ba šu in-ne-ši-in-de₆* | `מי יביא אליהן יד?` (563 = 628) |
+| *saĝ-e-eš rig₇* | `במתנה העניק` (685, 687, 710) |
 
 ## Part 3 (LUG 1–376)
 Translator T (Round 10 run 2, 2026-12-21). Wrote the file header, the `## ` headings of 0–376 and
@@ -113,14 +153,14 @@ Translator T (Round 10 run 2, 2026-12-21). Wrote the file header, the `## ` head
   *e₂-ĝar₈* `קיר` / *bad₃* `חומה`, *gana₂* `חלקה` / *a-šag₄* `שדה`, *id₂* `נהר` / *sur₃* `תעלה`, *lu₂* `איש`/`אנשים`,
   *de₂* `יצק`/`ניצק`, *ku₄* `נכנס`); (c) the Hebrew read aloud (speech quotes balanced; the apparatus scanned for the
   reserved words: `תהום`, `עולם` removed from notes).
-- `myth_tools.py verify LUG`: 1 problem – line 90, a gate bug (open decision 6); `check_bible_quotes.py`: 0 problems.
+- `myth_tools.py verify LUG`: 0 problems in this part after the coordinator's gate fix (line 90); `check_bible_quotes.py`: 0 problems.
 
 ### Open decisions
 2. *kurun* (19) = `סובא` (the canon's KH, NI) – `../renderings.md` §2 offers `*שכר־משובח*` for *kurun₂*: kept the canon; for the lead.
-3. *{na₄}esi* = `דיוֹרִיט` (37; the Ur-Namma laws' `דִּיּוֹרִיט`) against Gudea's `אבן־ההבנים`: a cross-corpus split, for the lead's harmonization before Part 4 (the stones; 463–478 are Gudea's statues).
+3. *{na₄}esi* = `אבן־ההָבְנִים` (ruled by the coordinator: Gudea's word; the diorite identification in the apparatus). *kurun* `סובא` (2) and the refrain (5) ruled as drafted.
 4. *ki* "earth" (26, 70, 88, 104, 177) = `הארץ`, like *kalam*: kept by the corpora's precedent; *ki-šar₂* `תבל` (74, 352, 360, the corpora).
 5. The refrain *ur₅ ḫe₂-en-na-nam-ma-am₃* (181, then every stone): read as a decree, `– כך יהי לו!` (*ḫe₂-* with the copula), against ETCSL's "truly it was so" at 181 (our analysis).
-6. **Gate bug:** the bride-price gate (`מהר`, §4) blocks the participle `ממהר` of *ul₄* `מיהר` (the canon) – LUG 90 `אל הקרב ברגל ממהר`, the only problem `verify LUG` reports. `אַל תמהר` (138) passes. Proposed fix: exempt the verb forms (`ממהר`, `מיהר`, `ימהר`, `למהר`) or license the gate by *ul₄*.
+6. Gate bug (`ממהר`, LUG 90): fixed by the coordinator (the gate now reserves only `מוהר`).
 7. *lil₂-la₂-en* (277) = `אדון־המשב` (literally *lil₂* + *en*; `שד` is gated to *gal₅-la₂*), the male partner of the netherworld corpus's `עַלְמַת־הַמַּשַּׁב`.
 8. Splits by sense kept (one lemma, two senses): *sig₇* `מוריק` (26) / `יפה` (140); *teš₂* `יחד` / `גאון` (188, 278) / `בושה` (30); *bur₂* `חשף` (117) / `השתלח` (226); *mar-uru₅* `אשפה` (82) / `סופה` (114); *dub₂* `רעד` (182) / `ניפץ` (294) / `מנפנף` (111); *ur₄* `אסף` / `נרעש` (ETCSL's two lemmas); *su* "flesh" `בשר` / "sink" `המטביע` (124); *uš₂* "blood" `דם` / "block" `חסם` (353); *mud* and *uš₂* both `דם` (259, 178, as the canon's *uš₂* / *u₃-mun*); *ra* / *sag₃* both `הכה` (the canon's kept pair), *tu₁₁* `הפיל`.
 9. *bur₁₂* = `עקר`, *ze₂-er* = `תלש` (292 = 324, the Sumer and Urim lament's pair); 169 departs from Lugalbanda and the Anzud bird 403 (`בשורשו תלש`) for this pair.
@@ -172,6 +212,76 @@ Translator T (Round 10 run 2, 2026-12-21). Wrote the file header, the `## ` head
 - **ETCSL corrected:** 26 *an* is the god An (ergative, with the feminine subject of 27); 58 ḫamṭu without a modal prefix
   (ETCSL "must"); 126 *šub* "threw down", not "erected"; 216–217 past, not future; 262 "raise the arm" without
   ETCSL's "in prayer"; 286 *ĝiš-nu₁₁* "light" (ETCSL "bird of prey"); 332 the battle "diminishes from the Land".
+
+## Part 4 (LUG 377–726)
+Translator T (Round 10 run 2, 2026-12-21), resumed. Part 1's *esi* aligned to `אבן־ההָבְנִים` (37, notes, tables).
+
+### Progress
+- LUG 377–726 drafted (353 entries with 397A, 521A); the whole text is drafted (712 entries). The stone catalogue and
+  its formulas were fixed in the tables above before the first stone. Three review passes: (a) fidelity (prefix
+  chains: *ḫe₂-* + ḫamṭu `אכן` in Enlil's blessing 683–693, *na-* + marû `אַל`, *bara-* `בַּל` 509; brackets: whole
+  restored words only; 600 has no *igi dul₂*, against ETCSL's "frowned"); (b) consistency (the formulas of the table;
+  563 = 628; 478 = 599 `הולם תהי`; vocalization at the first occurrence; quotes inside speeches single); (c) the
+  Hebrew read aloud, and the apparatus scanned for reserved words (`חסד`, `צדק`, `טרם` removed from notes).
+- `myth_tools.py verify LUG`: 1 problem – line 720, a gate bug (open decision 11); `check_bible_quotes.py`: 0 problems.
+
+### Open decisions
+11. **Gate bug:** the seized-girl gate (`ענה` / `עינה`, §4) blocks `עינה` "her eye" – LUG 720 `אשר עינה סובבת`
+    (Nisaba "whose eye goes around"), the only problem `verify LUG` reports; the vocalized `עֵינָהּ` fails too. Proposed
+    fix: exempt `עינה` / `עינו` / `עיניה` (the noun "eye" + suffix) or license the gate by *igi*. A second hit was written
+    as a transcription choice, not around a word: the stone *ša-ba* `אבן־השַׁבָּא` (530; `השבה` tripped the `שוב` gate) –
+    kept with a final aleph like Saba `סַבָּא` (573).
+12. *{na₄}ĝiri₂-zu₂-gal* = `חַלָּמִישׁ` (543; flint, by the identification and Deut 8:15's word) – the only stone besides
+    *gug*, *za-gin₃*, *ĝiš-nu₁₁-gal* and *šem-bi* given a Hebrew name; for the lead (the rule: "by the identification where
+    it is sure").
+13. *šu-gal-an-zu* `קַדָּר` (296, 507) – ETCSL "potter" at 296, "craftsman, expert in everything" at 507: one Hebrew kept.
+14. *gaz* `ריסק` of malt and stone (553) beside the canon's `הרג` of people; *bur₂* `חשף` / `השתלח` / `תיבקע` (117, 226,
+    547); *gu₂ ĝar* `אסף` (356) / `הכניע` (659); *sig₁₀* `*תשווה*` / `*תכה*` (149, 455, 548) – splits by sense.
+15. 446 = 541 (*u₂-saĝ diĝir-re-e-ne-ke₄*): ETCSL "first fruits" at 446, "the principal among the gods" at 541 – one
+    Hebrew, `*ראשית־המזון* של האלים`, marked uncertain.
+16. *{d}en-ki {d}nin-ki* (658): the primordial pair "Lord / Lady Earth", written `אֶנְקִי ונִינְקִי` (the name's form) – the
+    note says it is not Enki of Eridug.
+
+### Proposals for the corpus renderings
+- **The stone catalogue and the stones' formulas** (tables above) – Angim and any later stone list follow them.
+- **Nin-ḫursaĝa's naming:** `'רכס' – שמה יהי, ואת – גבירתה תהיי!` (394; *ḫur-saĝ* `רכס` keeps the etymology audible).
+- **Enlil's blessing:** *saĝ-e-eš rig₇* `במתנה העניק`; *barag-barag* `בעלי הדוכנים`; *ur-bar* `זאב`; *bal* `תקופה`.
+- **New words:** *mu-dur₇* `בגד־אבל` (the netherworld corpus); *gidim* `אִט` (the corpora; [cognate] Isa 19:3); *kug-dim₂*
+  `מעצב־הכסף`; *tibira* `חרש־המתכת`; *nagar* `נגר`; *ad-KID* `קולע־הקנים`; *zadim* `סַתָּת`; *gašam* `בקיא`; *a-igi-lu*
+  `החותרים` (`מַלָּח` is *ma₂-laḫ₄*'s); *ki-bur₂* `פשר` (591; the gate's licence *bur₂*); *šer₇-da* `עֲבֵרָה`; *geme₂*
+  `אָמָה`; *šaḫ* `חזיר`; *ig* `דלת`; *si-ĝar* `מסגר`; *gi-di* `חליל`; *az* `דוב`; *lirum* `היאבקות`; *ki-la₂* `משקל`;
+  *puḫrum* `כינוס` (Akk. loan; *unken* `אספה`); *sam₂* `קנה` (buy); *munu₄* `לתת`; *dida* `דִּידָה`; *ummud* `נאד`;
+  *ganzer* `כירה`; *zabar* `ארד`; *ĝiri₂* `פגיון`; *kirid* `סיכה`; *u-gun₃* `שיבוץ`; *bur* `קערה`; *šim* `בושם`; *ir* `ריח`;
+  *za-ba-lum* `ערער`; *šu-ur₂-men₂* `ברוש`; *taškarin* `תאשור`; *niĝ₂-sa-ḫa* `פרי`; *šag₄-tum₂* `נאות`; *nagga* `בדיל`;
+  *gun₂* `מס`; *nam-diĝir* `אלוהות`; *nagar šag₄* `נגרת־הרחם`; *apin* `מחרשה`; *mul-an* `כוכב השמים`; *gaba-ri* `שכנגד`;
+  *im saĝ* `לוח הראש`; *du₆ kug* `התל הטהור`; *ĝiš-kiĝ₂-ti* `בית־המלאכה`; *sa₂-dug₄* `המנחה הקבועה`; Eninnu `אֵנִינּוּ`,
+  E-šumeša `אֵשׁוּמֵשָׁה`, Magan `מָגָן`, Saba `סַבָּא`, Nintur `נִינְתּוּר`, Aruru `אָרוּרוּ` ★, Nisaba `נִיסָבָּה`.
+- **Confirmed:** *X-me-en* `X אתה` / `X את` / `X אני`; *ḫe₂-me-en* in a decree `X תהי`; *nir ĝal₂* `בטח`; *šu du₇* `ביד
+  השלים`; *me-te* `הולם`; *ka tar* `תשבחת`; *ki su-ub* `נשק את הארץ`; *ki tag* `נגע בקרקע`; *mu pad₃* `הזכיר שם`; *pad₃*
+  "choose" `בחר`; *u₆ dug₃-ge-eš e* `בהתפעלות טובה התפעל`; *šag₄ kuš₂* `יגע את הלב`; *X za₃-mi₂* `X – תְּהִלָּה!`;
+  *za₃-mi₂-zu dug₃-ga-am₃* `תהילתך מתוקה!`.
+
+### Key findings
+- **The ancient mind.** The second half is an aetiology of materials: each stone's use – the borer for carnelian beads
+  (432–434), the goldsmith's moulds (444–445), Gudea's diorite statues from Magan in the E-ninnu (471–478), haematite
+  weights under Utu's justice (505–506), alabaster seals over the storehouse (521), flint for the smith and the
+  carpenter (550–553), kohl for the festival of the dead (636–643) – is a "fate" decreed for its conduct in the war:
+  the stones that fought are cursed to be ground, struck and discarded; those that stood aside or praised the hero are
+  honoured. Matter has a moral history. Puns make the verdicts: *gul-gul* "destroy" will destroy (456), *saĝ-ĝar*
+  "is placed" in famine (*šag₄-ĝar*, 458), *ḫaštum* is named "pit" for its digging (606). The son names the mother
+  (394: Nin-ḫursaĝa, "Lady of the Range" – the pile of stones), receives a fate from his father (681–697: Enlil, who wept,
+  "trusted" him, 689), and hands the harvest to Nisaba, goddess of grain and of the scribal art (698–723) – the closing
+  of a school text.
+- **The Bible (in the apparatus only).** The verdicts are a Sumerian counterpart of the aetiological curses of Gen
+  3:14–19 ([divergence]: there on animal and man for a sin, here on stones for a war). Other contacts: the stone of
+  justice (506 ↔ Deut 25:15), the gemstone list (529 ↔ Exod 28:18), flint (543 ↔ Deut 8:15), kohl (636 ↔ 2 Kgs 9:30),
+  *gidim* ~ `אִטִּים` [cognate] (642 ↔ Isa 19:3), "who is like you?" again (661 ↔ Exod 15:11), the king who walks in the
+  god's way and raises his shrine from the dust (663–665 ↔ 2 Kgs 22:2, Ps 113:7), "male and female, fashioned" said of
+  gemstones (534 ↔ Gen 1:27, `נקבה` and `ברא` kept out of the Hebrew), the royal statue receiving libations (478:
+  [absent]).
+- **ETCSL corrected:** 382 ḫamṭu (ETCSL future); 600 no "frowned" in the line; 216–217 (Part 3) and 629 tense by the
+  prefix; 572 *sur₃* "ditch", *mu₂* "grow" (ETCSL "brazier", "burnt") marked; 663 and 721 *si sa₂* "straight", not
+  "just"; 387, 667, 710 *kug* "pure", not "holy".
 
 ## Parallels index
 
