@@ -1279,5 +1279,49 @@ after my own reading of each hymn and quoted only from that file. Bible: Gen 1:1
 - **§7.4 creeps into intros through verbs of speaking** ("the poets admit / confess"): describe a plea by quoting its
   own words.
 
+### Review (reviewer 7)
+All 316 pādas of 4.49–4.58 read against `data` (Zurich) and Jamison's notes
+(`../../sources/Jamison--Rigveda-commentary/IV-9-25-26.txt`, quoted only from that file); a two-way `lexmap` check
+(script) of every lemma of the part against Books 7, 2, 3 and 4.1–48. **13 lines fixed** (with their פירוק and notes),
+2 פירוק fixed, 1 heading and 5 intros corrected:
+
+| label | before | after | why |
+|---|---|---|---|
+| 4.49.2a | `הזה מוּצָק לכם סביב` | `הזה נוצק לכם סביב` | `מוצק` is √*dr̥h*'s ("firm", 4.17.10d); √*sic* passive as 4.1.19d `הנוצק` (intro too) |
+| 4.51.4b | `יהיה נא המסע שלכן` | `תהיה נא הנסיעה שלכן` | *yā́ma* is `נסיעה` in Books 7 and 3 (7.56.6a, 7.69.2d, 3.53.19d); the name escape now names its word |
+| 4.51.5d | `– לנוע, את החי` | `– לנדוד, את החי` | *carátha* `לנדוד` (4.18.10c, 4.36.3d); √*car* `נדד` in this hymn |
+| 4.52.1a; 5a | `מולנו` | `לקראת (עינינו)` | the suffix was added outside `( )`; Book 7's *práti … adarśi* (7.81.1a, 7.78.1a) |
+| 4.52.6a | `את, שמילאת` | `(את) שמילאת` | the pronoun is added |
+| 4.53.2a | `פְּרַגָ'אפַּתִי של ההוויה` | `אדון־הצאצאים של ההוויה` | an epithet of Savitṛ (*prajā́* `צאצאים` as 4c); `[היתר שם: פְּרַגָ'אפַּתִי – *prajā́patiḥ* …]` in its notes |
+| 4.54.2a | `הראויים לזבח` | `לראויי הזבח` | *yajñíya* is `ראוי הזבח` in Books 7 and 3 (7.39.6a); `ראוי לזבח` is *yájatra*'s |
+| 4.54.5c | `כפי, כפי שהם` | `כפי, כפי ש(הם)` | the pronoun is added |
+| 4.55.7d | `יכולים אנו להפר` | `ראויים אנו להפר` | √*arh* `ראוי` (2.14.2d, 4.47.2b) |
+| 4.56.7b | `עוברות, מעבירות` | `עוברים, מעבירים` | Heaven and Earth are masculine in 6a–7a (`מטהרים`, `הגדולים … אתם`) |
+| 4.57.6a | `פני הנה` | `פונה הנה` | *arvā́cī* is an adjective, not an imperative (Books 7, 3 `פונה הנה`) |
+| 4.58.2b | `נחזיק אותו` | `נחזיק (אותו)` | the object (*nā́ma* of 2a) is added |
+| 4.50.2d; 4.51.3a (פירוק) | *yónim*, *bhojā́n* tagged as verbs | `זכר יחסת המושא`, `זכר רבים יחסת המושא` | Zurich ACC |
+| 4.54, heading of 4–6; intro | `התקנה של סַוִיטָר` | `אין להפר`; the line's words | *vratám* is Jamison's supply, not in the line |
+| intros 4.49, 4.53, 4.56, 4.58 | `מוּצָק`; –; `כי הן "מטהרים"`; `באים אל אַגְנִי "כמו עלמות…"` | `נוצק`; 2a quoted; `הם "מטהרים"`; `"כמו אל הכנסים – הנערות" "אל אַגְנִי", "כמו עלמות…"` | the new lines; no causal link the lines lack; Agni is in 8b, not in the 9a simile |
+
+Checked and kept: 4.56.4d = F16d character for character; 4.58.3 keeps every number and body word (four horns, three
+feet, two heads, seven hands, three times bound) and Yāska / Patañjali stay in the note as later tradition; 4.54.3 –
+no root חטא, no `פשע`, `סליחה`, `וידוי` or confession idiom in the lines, notes, heading or intro (`(משהו)`,
+`חוסר־הבחנה`, `חסרי־אשמה` as Book 7); √*rū* `נהם` / √*krand* `שאג` – Books 7, 2, 3 give `שאג` to √*krand* (2.11, 2.42,
+3.26, 7.5, 7.20, 7.36), so this part's √*rū* `נהם` (as 2.11.10a) and √*krand* `שאג` (4.50.5d) stand.
+
+Rulings left for the coordinator:
+- *ūrvá* / *vrajá* `מכלאה` (4.50.2c, 4.51.2c, 4.58.5b): both lemmas carry `מכלאה` in Books 7, 2 and 3 (*ūrvá* 8×, *vrajá*
+  4×) and have no other Hebrew there – no change inside this part removes the collision without a split.
+- *yajatá* / *yájatra* `ראוי לזבח` (4.56.2a, 4c): the same in Books 7, 2, 3 (*yájatra* ≈ 20×, *yajatá* 8×); 4.56.2a
+  copies 7.75.7b's pattern (`ראויה לזבח עם הראויים לזבח`), so it is kept.
+- √*naś* / √*aś* / √*āp* `השיג` (4.51.7d, 4.58.1b, 11d): all three carry `השיג` throughout Books 7, 2, 3; each line here
+  follows its lemma's use there.
+- Older collisions met but not of this part: *gaurá* / *mahiṣá* `תאו` (Books 7, 2); √*sru* "flow" `זרם` (7.49.2a) against
+  √*sr̥* (4.58.6a keeps `קולחים`); *purāṇá* `הקדמונה` (4.51.6a, as KU 2.12a) against 4.18.1a `העתיקה`.
+- 4.52.2c, 3a *sákhā* `חברה` reads like *saṃsád* `חֶבְרָה` (4.1.8d) – a homograph, not a lemma clash; vocalize if wanted.
+
+Checks: `build RV4.49-58`; `verify RV4 --strict` – 0 problems, 1 repeated-line difference (4.38.7b, justified);
+`check_bible_quotes.py` on the part's 30 files – 0 problems.
+
 ## Parallels index
 (generated at the end of the run)
