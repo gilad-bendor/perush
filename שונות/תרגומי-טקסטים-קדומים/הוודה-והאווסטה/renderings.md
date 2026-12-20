@@ -428,7 +428,7 @@ its Proposals; later translators follow the merged table):
 | Source | Hebrew | Why / note |
 |---|---|---|
 | *nū́ ṣṭutá indra nū́ gr̥ṇānáḥ / íṣaṃ jaritré nadyò ná pīpeḥ / ákāri te harivo bráhma návyaṃ / dhiyā́ syāma rathyàḥ sadāsā́ḥ* | `עתה משובח, אינדרה, עתה מהולל,` / `רענון למהלל, כנהרות, הַגְאֵה נא;` / `נעשה לך, בעל־הצהבהבים, נוסח חדש;` / `בהגות נהיה נא רוכבי־מרכבה, זוכי־תמיד.` (fixed by translator 3, 4.16.21) | the Vāmadeva Indra closing stanza (8×: 4.16.21, 17.21, 19.11, 20.11, 21.11, 22.11, 23.11, 24.11; d also 4.56.4d) – **F16, fixed by translator 3 at 4.16.21 and added to §8 at the merge**: √*stu* `שיבח` (*stutá* `משובח`, Book 7), √*gr̥̄* `הילל` (`מהולל`), *nú* `עתה`, *íṣ* (check `lexmap '^is$'` – the noun, not √*iṣ*), √*pī* `גאה` ("swell", Books 7 and 3; the perfect injunctive *pīpeḥ* "make swell" – causative sense), *bráhman* n. `נוסח` (Book 7), *návya* `חדש`, *hárivant* `בעל־הצהבהבים`, *rathī́* `רוכב־המרכבה`, *sadāsā́* `זוכה־תמיד` (RV 7.39.6c) |
-| *vā́yav ā́ candréṇa ráthena / yāhí sutásya pītáye* | draft: `רוח (וָאיוּ), בוא במרכבה הבהירה` / `לשתיית הנסחט` | the Vāyu refrain (4.48.1–4cd) – **F17, fixed by translator 6**: *vāyú* `רוח` (with the name in parentheses at the first occurrence, as Book 7), *candrá* `בהיר`, √*yā* toward the sacrifice `בוא` (the 2026-12-19 rule), *sutá* (√*su* "press") – `lexmap '^su$'`, *pīti* `שתייה` |
+| *vā́yav ā́ candréṇa ráthena / yāhí sutásya pītáye* | `רוּחַ, הנה, במרכבה הבהירה,` / `בוא לשתיית הסחוט!` (fixed by translator 6, 4.48.1; *sutá* `הסחוט`; the name `(וָאיוּ)` at Vāyu's first occurrence 4.46.1b, not in the refrain) | the Vāyu refrain (4.48.1–4cd) – **F17, fixed by translator 6**: *vāyú* `רוח` (with the name in parentheses at the first occurrence, as Book 7), *candrá* `בהיר`, √*yā* toward the sacrifice `בוא` (the 2026-12-19 rule), *sutá* (√*su* "press") – `lexmap '^su$'`, *pīti* `שתייה` |
 | *śyená* | `נֵץ` | the corpus's word (RV 1.32.14d, Books 7, 2, 3): the bird that brought the soma (4.26–27) is a falcon, not an eagle; `נשר` never for it |
 | *kṣétra*, *kṣétrasya páti* | `שָׂדֶה`, `אֲדוֹן הַשָּׂדֶה` | 4.57 (the lord of the field, a god); *sī́tā* "furrow" – a goddess here (4.57.6–7): `תֶּלֶם` (translator 7 checks `gra`), *lā́ṅgala* "plough" `מחרשה`, *śúnāsīrau* (two deities of the plough; `gra`); *śunám* "with luck" `למזל` (Book 3's *śuná* `מזל` – the same word); `אדמה` is *bhū́mi*'s (gated) |
 | *ghr̥tá* | `חמאה מזוקקת` | Books 7, 3; 4.58 (the riddle of the ghee: "four horns, three feet, two heads, seven hands") – keep every number and body word; the note explains the ritual reading (the Veda, the sacrifice) as a later tradition (Yāska), not the line |
@@ -498,6 +498,8 @@ where the fire-offering is near.
 | F16b | `isam jaritre nadyo na pipeh` | `רענון למהלל כנהרות הגאה נא` | pāda b |
 | F16c | `akari te harivo brahma navyam` | `נעשה לך בעל־הצהבהבים נוסח חדש` | pāda c |
 | F16d | `dhiya syama rathyah sadasah` | `בהגות נהיה נא רוכבי־מרכבה זוכי־תמיד` | pāda d; also RV 4.56.4d |
+| F17 | `vayav a candrena rathena` | `רוח הנה במרכבה הבהירה` | RV 4.48.1c, 2c, 3c, 4c (the Vāyu refrain, pāda c; translator 6) |
+| F17b | `yahi sutasya pitaye` | `בוא לשתיית הסחוט` | RV 4.48.1d, 2d, 3d, 4d (pāda d) |
 
 
 ## 9. Repeated lines and the dossier
@@ -1007,4 +1009,10 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - Names `רִבְּהוּ`, `וָאגַ'ה` (also pl. *vā́jāḥ* as the name), `וִיבְּהְוַן`; *r̥bhukṣā́* `שליט־הרבהו`; *camasá* `כוס`; the Saudhanvanas `בני סוּדְהַנְוַן`; √*takṣ* `חישל`; *svadhā́* `כוח עצמי`; *víbhū* adj. `המקיף`; *ágohya* `הבלתי־נסתר`; *amr̥tatvá* `אלמוות`. The name plays go to the notes.
 - *caturdhā́* `לארבעה חלקים`; 4.36.4b copies 3.60.2b. *vipaścít* `מבין־השראה` (4.36.7c, beside *dhī́ra* `חכם`; Book 3's *vipaścít* `חכם` – for the consistency pass).
 - Jamison's commentary on Book IV on disk from 2026-12-20 (the user's Drive; git-ignored): used from part 5c on.
+
+### 11.52 RV 4.37–4.48 (Book 4, translator 6 = part 6; merged 2026-12-20)
+- **F17–F17b fixed** (§8; 4.48.1–4cd identical). 4.37 follows §11.51 (*tryudāyá* `*העלייה־המשולשת*`).
+- Dadhikrā 4.38–4.40: √*kṝ* 2 "commemorate" `הזכיר`; 4.40.5 (*haṃsáḥ śuciṣád*) copies the Kaṭha's Hebrew of KU 5.2 word for word. 4.38.7b copies 7.19.2b with the horse in the 3rd person (a listed, justified difference).
+- 4.42: Book 7's Varuṇa vocabulary; *kṣatríya* `בעל־השלטון`; *ardhadevá* `חצי־אֵל`; speakers only by quotation marks and headings where the source names them. 4.44.7 = 4.43.7.
+- For the consistency pass: *abjā́* / *r̥tajā́* `הנולד מן …` (4.40.5d = KU 5.2b) against Book 7's `ילוד־המים`, `ילידת־הסדר`; 7.19.3c translates Trasadasyu, §3.1 transliterates; *ī́vant* `כאלה` / Book 7 `רב כל־כך`.
 
