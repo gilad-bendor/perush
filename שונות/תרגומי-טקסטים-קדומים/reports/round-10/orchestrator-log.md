@@ -7,7 +7,7 @@ Parent session: `session_01UnH1L49T4oPpvu2fGJe72j` (title `Round10: …`), branc
 | 1 (RV4) | the Rigveda, Book 4 whole | `session_01UnH1L3gDxzEGEFRwLSXHWU` | `translation-round-10-run-1` | 2026-12-19 ≈ 07:45 UTC, range A | paused 11:04 UTC at 1,474 / 2,247; resumed 2026-12-20 22:01 UTC (range B); **done** 2026-12-20 23:54 UTC (58 hymns, 2,247 pādas, project 21; report `run-1.md`, commit 0338d6d8); archived |
 | 2 (SU3) | Sumerian myths of the gods (Lugal-e, Angim, Inana and Enki, Enlil and Ninlil, Enlil and Sud) | `session_01UnH1L44NienhDuxK67HaLw` | `translation-round-10-run-2` | 2026-12-20 22:01 UTC, range B | running |
 | 3 (EG3) | the Eloquent Peasant, the Man and his Ba, Ipuwer; the Late Ramesside Letters | `session_01UnH1L4uHobZtoJp2qLGJAy` | `translation-round-10-run-3` | 2026-12-20 22:01 UTC, range B | running |
-| 4 (HI2) | the Hittite prayers | | | | waiting |
+| 4 (HI2) | the Hittite prayers | `session_01UnH1L4UzokmsiCaDXUhWg5` | `translation-round-10-run-4` | 2026-12-20 23:55 UTC, range B | running |
 | 5 (AK2) | Old Babylonian hymns and prayers | | | | waiting |
 | 6 (UP2) | the Bṛhadāraṇyaka Upaniṣad whole | | | | waiting (**approved by the user 2026-12-19**) |
 | 7 (AVS1, extra) | the Yasna's Young Avestan chapters (Round 8 run 6) | | | | waiting (**approved by the user 2026-12-19**; taken if the ranges allow, else first in Round 11) |
