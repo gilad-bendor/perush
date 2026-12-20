@@ -55,7 +55,7 @@
 | *su-ub* | `נָשַׁק` | the proverbs |
 | *uzug₃* | `טָמֵא` (gated) | Gudea A.xiii.14 |
 | *i₃-du₈*; *ma₂-laḫ₄* | `שׁוֹעֵר`; `מַלָּח` [cognate via Akk. *malāḫu*] | netherworld; the laws (*malāḫu* `מַלָּח`) |
-| *niĝ₂-mi₂-us₂-sa*; *e₂-gi₄-a* | `מַתְּנוֹת־הַכְּלוּלוֹת` *(pre-set)*; `כַּלָּה` | `מֹהַר` never (§4): Gen 34:12 is the apparatus's |
+| *niĝ₂-de₂-a*; *e₂-gi₄-a* | `מַתְּנוֹת־הַכְּלוּלוֹת` (SUD, §5.2); `כַּלָּה` | `מֹהַר` never (§4): Gen 34:12 is the apparatus's |
 | *a-ra-zu*; *sizkur₂*; *šudu₃* | `תַּחֲנוּן`; `תְּפִלָּה`; `בְּרָכָה` | 2026-10-21 harmonization |
 | *diĝir* | `אֵל` (`אֱלֹהִים` never) | every Sumerian corpus |
 | *gu₃ de₂*; *inim gi₄* | `פּוֹנֶה אֶל`; `מֵשִׁיב … דָּבָר` | canon §3 (formulas, checked) |
@@ -94,4 +94,17 @@ and the school canon's Psalm gates (`הלל`, `מזמור`, `צדק`, `חסד`, 
 - traps: Sud `סוּד`, Aruru `אָרוּרוּ` (and the canon's and the netherworld's: Inana, Utu, Urim, An, Sumer, Nanna, *me* …).
 
 ## 5. Translators' proposals (merged by the coordinator, by part; binding for the later texts)
-*(empty until the first merge)*
+### 5.1 Part 1 – T1, ENL (merged 2026-12-21)
+The proposals of `3-נישואי-אנליל/project.md` "Part 1 (ENL 1–154)" are binding as written there (the disguise strings,
+*ĝiš₃ dug₄* `בָּעַל`, *ne su-ub* `נָשַׁק`, Mullil `מוּלִּיל` for the Emesal form of Enlil's name, the Nuska / Nibru /
+epithet strings, the netherworld words). Coordinator: the gates now let the vocalized `שֶׁבָּהּ` / `שֶׁבּוֹ` ("that is
+in it") and `רֶחֶם` "womb" (licensed by *šag₄*) pass – write them plainly, never around the gate; *uzug₃* is licensed in
+the spelling *u₂-zug₄* too.
+
+### 5.2 Part 2 – T1, SUD (merged 2026-12-21)
+The proposals of `3-נישואי-אנליל/project.md` "Part 2 (SUD)" are binding as written there (the gift refrain
+`X – יישר אנליל לאֵרֵשׁ.`, Nisaba's speech and Nuska's report as fixed strings). Coordinator's decisions on T1's open
+decisions 8–14: *niĝ₂-de₂-a* (the bride-gifts proper) = `מַתְּנוֹת־הַכְּלוּלוֹת` (row §2 corrected: it was pre-set
+under *niĝ₂-mi₂-us₂-sa*, which these texts do not use for the gifts); *ušbar* `חותן` / `חותנת` (the `חתן` gate licensed
+by it); *luḫ* / *tu₅* both `רחץ` and *ab₂-za-za* / *alim* both `תאו` – kept as splits for the reviewer to settle by
+sense; *ensi₂* `מושל` (canon). The gates now accept the city Ereš (`ארש`) and the split *si … sa₂* (`ישר`).

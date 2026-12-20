@@ -146,6 +146,96 @@ the refrain 45 = 47 = 49 `אכן בעל, אכן נשק!`.
 - **Words that cross the corpora:** *ĝiš₃ dug₄* `בעל` binds this text to Enki and Ninḫursaĝa's matings; *a … šag₄ ri*
   `יצק … ברחם` is their shared formula; Nergal is the one child the Bible names (`מלכים ב יז:ל`).
 
+## Part 2 (SUD A1–A170, B1, V.1–V.31)
+
+### Progress
+- All 193 entries drafted (2026-12-21), with the file header, nine `## ` sections and `translation--intro-SUD.rtl.md`.
+  Three review passes: (a) fidelity – brackets against the partial-restoration rule (A3, A34, A139 unbracketed; V.9's
+  guessed verb replaced by `[…]`); (b) consistency – Nisaba's speech A61–A73 against Nuska's report A90–A102 checked by
+  script (identical after removing `[ ]`, except A61/A90 `?`, A66/A95 an extra `…`, A70/A99 `עמה` / `ממנו` for *-da-* /
+  *-ta-*), the gift refrain, the V. lines against A, ENL's strings, `lexmap SUD`; names unvocalized after the first line
+  except the ★ ones; (c) Hebrew read aloud. `verify SUD`: 0 problems; `check_bible_quotes.py`: 0.
+- **Gate licences added in `myth_tools.py`** (each one regex alternative, commented; selftest OK; ENL still 0): the `ארש`
+  gate is licensed by *ereš₂{ki}* (the city `אֵרֵשׁ`, always vocalized); the inherited `חתן` gate by *ušbar*
+  (son-in-law, A68 / A97); the canon's `ישר` gate by the split *si ba-ni-(in-)sa₂* and ETCSL's lemma `sa₂[to equal]`
+  (its licence `sa\[equal` never matched ETCSL's lemma line). Written around instead (natural alternatives, reported):
+  A8 `כמו פרה` (`כפרה` trips the `כפרה` gate), A43 `במהירות` (`במהרה` trips `מהר`), A124 `*מחצבים*` (`עפרות` trips
+  `עפר`).
+
+### Open decisions
+8. ***niĝ₂-de₂-a*** (A33, A67, A96, A130) = `מתנות־הכלולות`, as the coordinator directed. It is Akk. *biblu* ("what is
+   brought"), the groom's marriage gifts; *niĝ₂-mi₂-us₂-sa* (*terḫatu*), for which renderings §2 pre-set the same
+   Hebrew, does not occur in SUD. If a later text has both words, one of them must move.
+9. ***ušbar*** = `חתן` (A68, A97: "son-in-law") and `חותנת` (A137: "mother-in-law") – a split by sense with one root,
+   following the canon's `חותן/חותנת`.
+10. ***luḫ*** "wash" (A82) = `רחץ`, the canon's word – but ENL's *tu₅* "bathe" also has `רחץ`: two source words, one
+    Hebrew (inherited from the canon). For the lead.
+11. ***ab₂-za-za*** = `תאו` (the folder's precedent), which the canon also gives to *alim*: for the lead.
+12. **A11, A16, A21, A35, A131, A163, V.8, V.21** – damaged or unclear lines in asterisks; **A59** read as Nuska's
+    imperative ("bring me what you will say"), where ETCSL has Nisaba's words; **A137** *mi₂ mu-un-e* left without a
+    subject (`(אותה) מחבבים`), where ETCSL restores Nuska.
+13. ***ensi₂*** (A168, V.24) kept as the canon's `מושל`; ETCSL reads "farmer" (Akk. *iššakku* is also a tenant farmer).
+14. ENL's gate workarounds (`אשר בו` / `אשר בה`, `הרחם שלי`) were **not** restored after the coordinator's gate fix:
+    the current wording is natural Hebrew. A reviewer may restore `שֶׁבָּהּ` / `רחמי` if wanted.
+
+### Proposals for the corpus renderings
+- **ENL's strings followed:** Enlil, Ninlil, Nunamnir, Nuska `נוּסְכּוּ`, Nun-bar-še-gunu, Ki-ur `קִי־אוּר`, the E-kur
+  `הָאֵכּוּר` (`באכור`); *kur gal Enlil* `ההר הגדול, אנליל`; Nuska's answer *ud-ul a-ra-zu* `תמיד! (מה) התחנון?` (A28 =
+  ENL 36); *a … šag₄ ri* `… ברחם יצק` (A3); *ĝiš₃ dug₄* `בעל` (A149), *ĝiš₃* alone `איבר` (V.8); *ne su-ub* `נשק`;
+  *sag₉-sag₉* `הנאה מכול`; *ku₃-ĝal₂* `מפקח (התעלות)`; *igi bar* `בעין הביט`; *te* `נגש`; *na de₅* `עצה נותנת`.
+- **Names:** Sud `סוּד` ★; Ereš `אֵרֵשׁ` ★ (now licensed in the `ארש` gate); Aruru `אָרוּרוּ` ★; Eš-maḫ `אֵשְׁמַח` ★
+  ("I will rejoice"); E-maḫ `אֵמַח`; Nisaba `נִיסָבָּה`, Nanibgal `נַנִּיבְּגַל`; Ḫaia `חָיָא` ★ ("animal"); Anšar
+  `אַנְשַׁר`; E-zagin `אֵ־זַגִּין`; Ĝa-ĝiš-šua `גַּגִּישׁוּאַה`; Ninmaḫ `נִינְמַח`; Nintur `נִינְתּוּר`; En-batibira
+  `אֶן־בָּטִיבִּירָה`; Iškur `אִישְׁכּוּר`; Ezina `דָּגָן` ★; Ḫarali `חֲרָלִי`; Dilmun `דִּלְמוּן`; *diĝir* (a goddess)
+  `אֵלָה` ★.
+- **Courtship and marriage:** *niĝ₂-de₂-a* `מתנות־הכלולות`; *mu pad₃(-da)* `(המתנות) הנקובות בשם`; *niĝ₂-ba* `מתנה`;
+  *gi₁₆-sa* `אוצר`; *nam-dam* `נישואין`; *dam* `אשה`, *dam tam-ma* `האשה המועדפת`; *nitalam* `אשה`; *tuku* (a wife)
+  `קנה` (canon); *ušbar* `חתן` / `חותנת`; *e-ri-ib* `גיסה` (`יבם` never); *nin₉* `אחות` (A25, A70); *ki aĝ₂*
+  `אהב` / `אהובה`; *gu₂-da la₂* `חיבק`; *e-ne* `שעשוע`; *ḫi-li* (verb) `בחן התענג`; *igi il₂* `נשא עיניים`; *šu kar₂*
+  `העליב` / `עלבון`; *mi₂ dug₄* `חיבב`; *ki-nu₂* `משכב`, *ĝiš-nu₂ gi-rin-na* `מיטת־הפרחים`; *itima* `חדר־המשכב`;
+  *ama₅* `חדר־הנשים`; *kaš de₂* `שֵׁכָר מזג`; *zabar* `(כלי) ארד`.
+- **The message formulas (command → execution):** *ga-e-gi₄* `אשלחך` (*gi₄* "send" = `שלח`); *taḫ* (repeat a message)
+  `הוסף (לו)`; *u₃-na-dug₄* `אמור לו`; *-eše* (quotation particle) `– כך`; *ur₅-gin₇ dug₄* `כך אמור`; *sug₄-ga
+  nam-ši-du-un* `ריקם אַל תלך`; *šu ki-ta* `יד שמאל`; *ud zal* `בילה יום`; *ĝiri₃ gub* `את רגלו הציב`; *ĝiri₃ dab₅*
+  `את הדרך אחז`; *ki za* `ארצה השתחווה`; *ki su-ub* `נשק את הארץ`.
+- **Nisaba's speech (A61–A73 = A90–A102)**, fixed strings: `"היועץ, היאה למלכו, סובב־העין, אשר אינו חדל!` / `מי כמוך –
+  עם ההר הגדול, יום יום – מייגע את הלב?` / `את מלאכת המלך, אשר העבד אחז בה – אני, איזו תחרות אעשה?` / `הדבר אשר אמרת
+  לי – נכון יהי! שקר – אַל יהי!` / `נשגב, עולה על כול – המשיב־יד – מי שנא?` / `… את הכבד והלב שימח; אכן – … אמר.` /
+  `מתנות־הכלולות, (המתנות) הנקובות בשם – בהבאתן – את העלבון משיבים.` / `אמור לו: "חתני תהיה! את אשר בלבך – עשה!" –
+  כך.` / `להר הגדול, לאנליל – אמור לו: "את אשר בלבך – עשה!" – כך.` / `מן הצד ההוא – אחותו תבוא; מן הצד הזה – עמה תלך!`
+  (A99 `ממנו`) / `אָרוּרוּ – גיסתה היא אכן; את הבית – תציג לה!` / `למלכך – בקִי־אוּר הנשגב שלו – כך אמור לו!` /
+  `לאנליל – בחדר־המשכב הטהור, *המוצנע* שלו – הוסף לו!"`.
+- **The gift refrain:** *X si ba-ni-in-sa₂ Enlil ereš₂-še₃* `X – יישר אנליל לאֵרֵשׁ.` (A113, A117, A123, A127); the
+  animal, dairy, fruit and metal words as in the lines (*am* `ראם`, *lulim* `אייל`, *am-si* `פיל`, *taraḫ* `תיש־יעל`,
+  *maš-da₃* `צבי`, *az* `דוב`, *šeg₉* `איל־בר`, *šeg₉-bar* `יחמור`, *su-a* `חתול`, *su-a-ri* `חתול־בר`, *ka₅-a* `שועל`,
+  *ur-šub₅* `אוּרְשׁוּבּ`, *udu kur-ra* `כבש־ההרים`, *ab₂-za-za* `תאו`, *ugu₄-bi* `קוף`, *gud niga* `שור מפוטם`, *immal*
+  `פרת־בר`, *amar* `עגל`, *u₈* `רחל`, *sila₄* `טלה`, *ud₅* `עז`, *maš₂* `גדי`, *ga-ar₃* `גבינה`, *lal₃* `דבש`, *zu₂-lum*
+  `תמרים`, *peš₃* `תאנה`, *nu-ur₂-ma* `רימון`, *allanum* `אלון` [cognate], *ĝeštin* `ענבים`, *gurun* `תנובה`,
+  *kug-sig₁₇* / *kug-babbar* `זהב` / `כסף`, *gu₂-un* `משא`); A121 copies the folder's earlier line verbatim.
+- **Nisaba's domain:** *ezina* `דָּגָן`; *ab-sin₂* `תלם`; *zag-mu* `תחילת השנה` (`ראש השנה` avoided: Ezek 40:1);
+  *nam-dub-sar* `סופרוּת`, *dub* `לוח`, *gi-dub-ba* `חרט`, *ĝiš-dub-dim₂* `לוח־העץ`, *niĝ₂-šid* `חשבון`, *šudum* `מניין`,
+  *gi-nindan* `קנה־המידה`, *bulug* `גבול`, *eg₂* `סוללה`, *ulul₂* `עבודת השדה`; *buru₁₄* `קציר`; *ezen* `חג`; *u₂-a*
+  `מפרנס`; *mu sa₄* `קרא שם`; *dub₃ bad* `פתח ברכיים`; *nu-gig* `נוּגִיג`.
+
+### Key findings
+- **The other version of the same marriage.** In ENL Enlil sees, is refused, takes, and is expelled as "impure"; in
+  SUD he sees (A13 `בעין הביט`, the same words), is refused (A17–A26), and sends a messenger and gifts. The gifts
+  "return the insult" (A67) – the Sumerian idea of amends by giving. The verb of the wedding night is ENL's `בעל` (A149),
+  now with "his wife".
+- **Genesis 24 in a Sumerian key**: the request to the bride's mother, the messenger with jewellery for the bride and the
+  household (`בראשית כד:נג`), the washing and the drink (`כד:לב`), the prostration (`כד:נב`), the woman escorting the
+  bride (`כד:נט`), the blessing of fertility (`כד:ס`), "lifting the eyes" (`כד:סג`). And Gen 34:12's `מֹהַר וּמַתָּן`
+  stands against *niĝ₂-de₂-a* – offered there after the act, here instead of it. Shared customs of the Near East, not a
+  source; the Hebrew keeps `מהר` and `ארש` out.
+- **The Song of Songs' language of love**: "my sister" with beautiful eyes (A25), "open, beloved!" (A140), the
+  flowering bed like a cedar forest (A148, V.7).
+- **ETCSL's English**: "had not yet been given a wife" (A9) and "not yet famous" (A10) add a "not yet" that is not on
+  the tablet – the creation-story opening it suggests (`טרם`) is ETCSL's; "holy" for *kug* again (A3, A157, B1).
+- **Naming as becoming**: "her name shall be Ninlil" (A35) is fulfilled in V.26; "the goddess without a name has a great
+  name" (V.27) – cf. Gen 17:15, 12:2.
+- **The bride becomes the grain**: Nisaba's daughter is made Ezina, "the life of Sumer" (A158), and receives writing,
+  reckoning and surveying (A165–A167) – the gods as the functions of civilisation.
+
 ## Parallels index
 
 (generated by `../build_parallels_index.py` from the annotated **הקבלה** bullets)
