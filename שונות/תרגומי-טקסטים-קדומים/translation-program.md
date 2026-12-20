@@ -278,8 +278,8 @@ hosts (`domains.txt`).
 
 ## The decisions on large texts (for the user's approval)
 
-- **AVS1** (from Round 8): the Yasna's Young Avestan chapters are LARGE by repetition: the lead decided to translate them whole, completing the Yasna.
-- **UP2** (from Round 10): the Bṛhadāraṇyaka (3,109 clauses) is LARGE: the lead decided to translate it whole.
+- **AVS1** (from Round 8): the Yasna's Young Avestan chapters are LARGE by repetition: the lead decided to translate them whole, completing the Yasna. **Approved by the user, 2026-12-19** ("I approve", in the Round 9 session).
+- **UP2** (from Round 10): the Bṛhadāraṇyaka (3,109 clauses) is LARGE: the lead decided to translate it whole. **Approved by the user, 2026-12-19** ("I approve", in the Round 9 session).
 - **UP3** (from Round 11): the Chāndogya (3,235 clauses) is LARGE: the lead decided to translate it whole.
 - **AK8** (from Round 14): Šumma ālu (≈ 120 tablets) and Enūma Anu Enlil are LARGE and only partly edited: the lead chose their self-contained parts on eBL (T. 80–120; EAE 55–57), not the wholes.
 - **NO1** (from Round 14): the mythological poems (5,054 printed half-lines, ≈ 2,530 long lines) are LARGE only by half-lines: the lead decided one run, whole.
