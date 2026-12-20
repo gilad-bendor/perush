@@ -1116,6 +1116,35 @@ hand-written list of gloss | Hebrew per word, checked word for word against the 
 - **A refrain's copies must be identical, so a first-occurrence device (a name in parentheses) belongs outside the
   refrain**: put it in the note or at the god's first occurrence in another line.
 
+### Review (reviewer 6)
+All 341 pādas of 4.37–4.48 read against `data` (Zurich) and Jamison's notes
+(`../../sources/Jamison--Rigveda-commentary/IV-9-25-26.txt`, quoted only from that file); `lexmap` spot-checks of the
+part's lemmas against Books 7, 2, 3 and 4.1–36. **4 lines fixed** (with their פירוק and notes), 1 פירוק fixed, 1 heading and 4 intros corrected:
+
+| label | before | after | why |
+|---|---|---|---|
+| 4.39.1c | `השחרים המפציעים` | `השחרים המפציעות` | *uṣás* is feminine; Book 7 makes `השחרים` feminine (7.76.7b `המפציעה`, 7.78.3b, 7.79.2b) |
+| 4.40.3b | `כנוצות עוף – … אחריהן` | `כנוצת עוף – … אחריה` | *parṇám* is singular (10.18.14b `כנוצת`); Jamison's collective reading is given in the note |
+| 4.41.9b; 9c | `הלכו, אליכם` / `אליכם עמדו` | `הלכו אליהם` / `אליהם עמדו` | stanza 9 has no *vām*: *úpa* points to Indra and Varuṇa of 9a, in the 3rd person (*īm* in 9c); a note added at 9b |
+| 4.38.10b (פירוק) | `("באורו")` | `("באור")` | the פירוק must match the line |
+| 4.42, heading of 5–6 | `"אני אִינְדְּרָה, בעל־השפע"` | `"בעל־השפע, אני, אִינְדְּרָה"` | the line's own words and order (5c) |
+| intros 4.40, 4.43, 4.46, 4.48 | 4.40.3b quoted in the old wording; `הנהר ורַסָה "יוצק(ים)…"`; `לסחיטת הבוקר`; `וסוסיו … באות` | the new 3b; `הנהר "עם רַסָה – יוצק…"`; dropped; `"זו אחר זו – … – נמתחו"`, `שיובילו אותו` | a quotation must be the line's words; the intro says no more than the lines |
+
+Checked and kept: F17 / F17b – 4.48.1c–4c and 1d–4d identical, and their פירוק identical; 4.40.5 = KU 5.2 pāda by pāda
+(the Kaṭha adds `הגדול`), so the Kaṭha file is unchanged; 4.44.7 = 4.43.7; 4.42 – quotation marks only around the
+1st-person speeches (1a–4b, 5a–6d), 4cd (3rd person, *prathayat*) and 7 (2nd person to Indra) outside them;
+4.37.4a `הייתם` (Jamison: "Since you have become/are"); 4.39.4a `(הזכרנו)` (Jamison supplies √*kṝ*); 4.43.4c–d (Jamison's
+construal); 4.45.1c `זוג … שלושה` (Jamison: "the three who form a pair"). No reserved word in the lines, notes or intros.
+
+Rulings left for the coordinator:
+- 4.42.6a *cakaram* `עשיתי`: Zurich has a subjunctive; Jamison allows "I will do all these things" – the line keeps the
+  preterite of the standard translations.
+- 4.41.4d *mimāthām* (impf.) `מדדתם … !` – a past with an exclamation mark; an imperative reading would change the line.
+- 4.38.1a *dātrā́ … pū́rvā* (pl.) `שי קדמון`: `שי` is collective in the corpus (7.56.21a, 3.36.9c); `מתנות קדומות` would split the lemma.
+
+Checks: `build RV4.37-48`; `verify RV4 --strict` – 0 problems, 1 repeated-line difference (4.38.7b, justified);
+`check_bible_quotes.py` on the part's 36 files – 0 problems.
+
 ## RV4.49–4.58 (part 7: Indra and Bṛhaspati, the purohita king, the Dawns, Savitṛ the Impeller, the All-Gods, Heaven and Earth, the lord of the field and the furrow, the ghee and its riddle; translator 7, Round 10 run 1)
 
 ### Scope

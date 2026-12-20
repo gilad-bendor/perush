@@ -230,7 +230,7 @@
 ### 10b
 `sū́rya iva jyótiṣāpás tatāna`
 > כמו השמש באור את המים – פרש (עצמו).
-- **פירוק:** `sū́ryaḥ` – sū́rya- "שמש", זכר נושא ("השמש"); `iva` – iva "כמו", מילית ("כמו"); `jyótiṣā` – jyótis- "אור", נייטרי יחסת הכלי ("באורו"); `apáḥ` – áp- "מים", נקבה רבים יחסת המושא ("את המים"); `tatāna` – √tan- "לפרוש", פרפקט פעיל 3 יחיד ("פרש").
+- **פירוק:** `sū́ryaḥ` – sū́rya- "שמש", זכר נושא ("השמש"); `iva` – iva "כמו", מילית ("כמו"); `jyótiṣā` – jyótis- "אור", נייטרי יחסת הכלי ("באור"); `apáḥ` – áp- "מים", נקבה רבים יחסת המושא ("את המים"); `tatāna` – √tan- "לפרוש", פרפקט פעיל 3 יחיד ("פרש").
 - **הערות:** ג'מיסון: "The first hemistich contains a three-termed simile / frame construction, in which all three terms are realized in both simile and frame."
 
 ### 10c
