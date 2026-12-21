@@ -26,3 +26,4 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 - 2026-12-20 22:01 UTC: range B began. The parent's `rate_limit_info` was missing at the turn's start (gate: WAIT "state unknown"); the last known state was `allowed` and each child runs its own gate first, so the parent went on: run 1 resumed (with Jamison's Drive folder), runs 2 and 3 launched – three agents.
 - 2026-12-20 23:03 UTC: check-in – gate GO (allowed); run 1 on its last part (translator 7, RV 4.49–4.58); run 2 drafting Lugal-e part 1; run 3 merging its first proposals.
 - 2026-12-20 23:55 UTC: run 1 done; its open readings settled as drafted (alternatives in the notes); no question for the user. Gate: GO range=B agents=3 (weekly `allowed_warning` from ≈ 23:00 UTC – range B goes on). Run 4 (HI2) launched in its slot.
+- 2026-12-21 00:05 UTC: check-in – gate GO (weekly allowed_warning, range B); run 2 on Angim, run 3 merging the Ba proposals, run 4 starting.
