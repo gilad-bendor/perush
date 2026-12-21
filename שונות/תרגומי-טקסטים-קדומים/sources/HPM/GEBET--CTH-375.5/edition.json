@@ -1,0 +1,511 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.5",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.5 (TX 2015-08-29, TRde 2015-05-29)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4",
+"title": "§ 4",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+},
+{
+"id": "§ 6'",
+"title": "§ 6'",
+"hl": ""
+},
+{
+"id": "§ 7'",
+"title": "§ 7'",
+"hl": ""
+},
+{
+"id": "§ 8'",
+"title": "§ 8'",
+"hl": ""
+},
+{
+"id": "§ 9'",
+"title": "§ 9'",
+"hl": ""
+},
+{
+"id": "§ 10'",
+"title": "§ 10'",
+"hl": ""
+},
+{
+"id": "§ 11'",
+"title": "§ 11'",
+"hl": ""
+},
+{
+"id": "§ 12'",
+"title": "§ 12'",
+"hl": ""
+},
+{
+"id": "§ 13'",
+"title": "§ 13'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … naḫšar]attan ḫūma[n … ]-en",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 1",
+"[ … na-aḫ-ša-ra]-⸢at-ta-an ḫu?⸣-u-ma-a[n] [ … ]-en ¬¬¬"
+]
+],
+"tr": "[ ... Ehrfu]rcht vollst[ändig ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … ]{ḪI.A} [ … ] NINDA.GUR4.RA{ḪI.A}-uš [ … k]we pešker",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 3",
+"[ … ]-x⸢{ḪI.A}⸣ [ _ ] NINDA.GUR4.RA{ḪI.A}-uš [ … k]u-e pé-eš-ker"
+]
+],
+"tr": "[ ... (und)] Dickbrote [ ... w]elche sie gaben,",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 2",
+"hl": "",
+"master": "nu šumeš=pat [ … ] šekteni",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 4",
+"nu šu-me-eš-pát [ … ]-x še-ek-te-ni ¬¬¬"
+]
+],
+"tr": "wisst IHR1 [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 3",
+"hl": "",
+"master": "[ … {m}arnu]wandaš LUGAL.GAL Ù {f}ašm[unikal … GU4{ḪI.A}]-uš UDU{ḪI.A} warkandu[š … NINDA.GU]R4.RA{ḪI.A} {DUG}išpand[uzi=ya … EGIR-p]a pešgaweni",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 6",
+"[ … {m}ar-nu]-wa-an-da-aš LUGAL.GAL Ù {f}aš-m[u-ni-kal] [ … GU4{ḪI.A}]-⸢uš⸣ UDU{ḪI.A} wa-ar-kán-du-[uš ] [ … NINDA.GU]R4.RA{ḪI.A} {DUG}iš-pa-an-d[u-zi-ya ] [ … EGIR-p]a pé-eš-ga-u-e-ni ¬¬¬"
+]
+],
+"tr": "Wir, [ ... Arnu]wanda, der Großkönig, und Ašm[unikkal, die Großkönigin] geben (jetzt)2 [wied]er fett[e Rind]er, (und) Schafe, [ ... Dickbr]ote [und] Gusso[pfer ...].",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 4",
+"hl": "",
+"master": "[ … kappuw]išgaweni",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 10",
+"[ … kap-pu-u?]-⸢iš-ga-u-e?-ni⸣"
+]
+],
+"tr": "[ ... kümm]ern wir uns (jetzt)3.",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 5'",
+"hl": "",
+"master": "[ … ]{MEŠ}-aš šar[a- … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. III 1'",
+"[ … ] x x [ … ] [ … ]⸢{MEŠ}⸣-aš ša-r[a- … ] ¬¬¬"
+]
+],
+"tr": "[ ... ] hin[auf ... ]",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ … š]uppaēš {LÚ.MEŠ}SANGA [ … ]-išker",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. III 3'",
+"[ … š]u-up-pa-e-eš {LÚ.MEŠ}SANGA x [ … ] [ … ]-x-iš-ker"
+]
+],
+"tr": "[ ... r]eine Priester [ ... ]-ten.",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 6'",
+"hl": "",
+"master": "namma=aš apē-[ … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. III 4'",
+"nam-ma-aš a-pé-⸢e?⸣-[ … ] ¬¬¬"
+]
+],
+"tr": "Ferner jen[- ... ] sie [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … {MUNUS]}.MEŠAMA.DINGIR-LIM wēš iššuwe[ni]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. III 5'",
+"[ … {MUNUS]}.⸢MEŠ⸣AMA.DINGIR-LIM ú-e-eš iš-šu-ú-e-[ni]"
+]
+],
+"tr": "[ ... (für die?) Go]ttesmütter mach[en] WIR.",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … -y]aš wēš [ … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. III 6'",
+"[ … -y]a-aš ú-e-eš x-[ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ] WIR [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 8'",
+"hl": "",
+"master": "[nu=šm]aš=šan KUR.KUR{ḪI.A} niwallan šer ḫalziš-[ ... ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. III 7'",
+"[nu-uš-m]a-⸢aš?⸣-ša-an KUR.KUR{ḪI.A} ni-wa-al-la-an še-er ḫal-zi-iš-[ ... ]"
+]
+],
+"tr": "[Eu]ch nenn[e- ... ] die unschuldigen Länder:",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 8'",
+"hl": "",
+"master": "[{URU}g]aštaman {URU}taggaštan {URU}šērišš[an {URU}t]aštareššan {URU}takkupšan {URU}ka[mmaman {URU}z]alpūwan {URU}neriggan",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. III 8'",
+"[{URU}g]a-aš-ta-ma-an {URU}tag-ga-aš-ta-an {URU}še-e-ri-iš-š[a-an] [{URU}t]a-aš-ta-re-eš-ša-an {URU}tak-ku-up-ša-an {URU}ka-a[m-ma-ma-an] [{URU}z]a-al-pu-u-wa-an {URU}ne-ri-ig-ga-an ¬¬¬"
+]
+],
+"tr": "Gaštama, Taggašta, Šerišš[a, T]aštarešša, Takkupša, Ka[mmama, Z]alpuwa (und) Nerigga.",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 9'",
+"hl": "",
+"master": "[kin]un=pat wēš {m}arnuwanta LUGAL.GAL Ù {f}ašmunikal MUNUS.LUGAL.GAL šumāš DINGIR{MEŠ} [ ... EGI]R-an arwaštat",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. III 11'",
+"[ki-n]u-un-pát ú-e-eš {m}ar-nu-wa-an-ta LUGAL.GAL ⸢Ù⸣ {f}aš-mu-ni-kal MUNUS.LUGAL.GAL šu-ma-a-aš DINGIR⸢{MEŠ}⸣ [ ... ] [EGI]R-an ar-wa-aš-ta-at"
+]
+],
+"tr": "[Je]tzt4 [kü]mmern WIR, Arnuwanda, der Großkönig, und Ašmunikkal, die Großkönigin, uns um EUCH, (ihr) Götter.",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 9'",
+"hl": "",
+"master": "nu=kan šumāš [ ... a]rnušgawe[ni]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. III 13'",
+"nu-kán šu-ma-a-⸢aš⸣ [ ... ] [a]r?-⸢nu?-uš?⸣-ga-u-e1-[ni] ¬¬¬"
+]
+],
+"tr": "Für EUCH [b]ewegen wir (gerade)5 [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 10'",
+"hl": "",
+"master": "LÚ{MEŠ} {URU}gašga [ … ]",
+"words": [],
+"mss": [
+[
+"A1 + 3",
+"Rs. III 2'/15'",
+"LÚ{MEŠ} ⸢{URU}⸣ga-aš-⸢ga⸣ x x x x [ … ]"
+]
+],
+"tr": "Die Leute von Kaška [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 10'",
+"hl": "",
+"master": "šumaš ANA DI[NGIR{MEŠ} ] UL tarr[a- … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 3'",
+"šu-ma-aš A-NA DI[NGIR{MEŠ} … ] Ú-UL tar-r[a- … ] ¬¬¬"
+]
+],
+"tr": "EUCH, den Gö[ttern,] nicht [ ... ]!",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 11'",
+"hl": "",
+"master": "nu wēr kā [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 5'",
+"nu ú-e-er ka-⸢a⸣ [ … ]"
+]
+],
+"tr": "Und später7 [ ... -ten] sie hier [in Ḫattuša ... ].",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 11'",
+"hl": "",
+"master": "{URU}tuḫašu[nan … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 6'",
+"{URU}tu-u-ḫa-šu-[na-an … ]"
+]
+],
+"tr": "[Sie schlugen] (die Stadt) Tuḫašu[na ... ].",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 11'",
+"hl": "",
+"master": "[ … ] {URU}taḫant[ariyan … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 6'",
+"[ … ] {URU}ta-ḫa-an-t[a-ri-ya-an … ]"
+]
+],
+"tr": "[Sie schlugen] (die Stadt) Taḫant[ariya ... ].",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 11'",
+"hl": "",
+"master": "[ … ] kattan w[ēr]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 7'",
+"[ … ] kat-ta-an ⸢ú⸣-[e-er] ¬¬¬"
+]
+],
+"tr": "Sie ka[men] unten [zum Stadttor ... ].",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu wēš DI[NGIR{MEŠ}-aš … ] EGIR-an=pat a[rwašta]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 9'",
+"nu ú-e-eš DI[NGIR{MEŠ}-aš … ] EGIR-an-pát a[r-wa-aš-ta]"
+]
+],
+"tr": "WIR k[ümmern]8 uns [um die Feste] der Gö[tter ... ].",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 12'",
+"hl": "",
+"master": "[ … ] LÚ{MEŠ} {URU}ga[šga … ]",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Rs. III 10'",
+"[ … ] LÚ{MEŠ} {URU}⸢ga⸣-a[š-ga … ]"
+]
+],
+"tr": "[Weil aber] die Leute von Ka[ška das Land Nerik eingenommen haben,]",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 12'",
+"hl": "",
+"master": "[ … ] ANA {d}[IM … ANA DINGIR{MEŠ} {URU}ne]rik [ … SÍSK]UR{ḪI.A} [ … {URU}ḫakmiš]ši [ ... ] uppišgaweni NINDA.GUR4.[RA … G]U4{ḪI.A} UDU{Ḫ[}I.A]",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Rs. III 11'/1'",
+"[ _ _ _ ] ⸢A-NA {d}⸣[IM … A-NA DINGIR{MEŠ} {URU}ne]-⸢ri⸣-ik [SÍSK]UR{ḪI.A} [{} … {URU}ḫa-ak-mi-iš]-ši up-pí-iš-ga-u-e-ni NINDA.⸢GUR4⸣.[RA … G]U4{ḪI.A} UDU{Ḫ[}I.A] ¬¬¬"
+]
+],
+"tr": "schicken [WIR (jetzt)9 aber] dem W[ettergott von Nerik und den andere Göttern von Ne]rik [die Opf]er(gaben) [aus Ḫattuša nach Ḫakmi]š: Dickbro[t, Gussopfer, Ri]nder (und) Schaf[e].",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 13'",
+"hl": "",
+"master": "LÚ{MEŠ} gašga=ma ḫalziw[ani]",
+"words": [],
+"mss": [
+[
+"A2",
+"Rs. III 5'",
+"LÚ{MEŠ} ga-aš-ga-ma ḫal-zi-w[a-ni]"
+]
+],
+"tr": "Die Leute von Kaška, aber ruf[en wir].",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 13'",
+"hl": "",
+"master": "[ … NÍG.B]A{ḪI.A} piwen[i]",
+"words": [],
+"mss": [
+[
+"A2",
+"Rs. III 5'",
+"[ … NÍG.B]A⸢{ḪI.A}⸣ pí-ú-e-n[i]"
+]
+],
+"tr": "Wir gebe[n ihnen Geschen]ke.",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 13'",
+"hl": "",
+"master": "[ … ling]anumani",
+"words": [],
+"mss": [
+[
+"A2",
+"Rs. III 6'",
+"[ _ _ _ li-in-g]a-nu-ma-ni"
+]
+],
+"tr": "[und wir] lassen [sie schw]ören.",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 2:T1": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert. Hier ist das Pronomen zusätzlich durch -pat gekennzeichnet.",
+"§ 3:T2": "Funktionsspektrum von -ške-.",
+"§ 4:T3": "Funktionsspektrum von -ške-.",
+"§ 9':1": "Das ursprünglich hinter diesem Zeichen stehende ni ist radiert worden und offenbar am jetzt abgebrochenen Zeilenende geschrieben.",
+"§ 9':T4": "Verstärkt durch -pat.",
+"§ 9':T5": "Funktionsspektrum von -ške-.",
+"§ 11':T6": "Der Rest des Paragraphen lässt sich nach KUB 17.21 Rs. IV 1ff. (CTH 375.1) ergänzen.",
+"§ 11':T7": "Zur uwa-Periphrase vgl. Rieken E. 2010b.",
+"§ 12':T8": "Verstärkt durch -pat.",
+"§ 12':T9": "Funktionsspektrum von -ške-.",
+"T1": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert. Hier ist das Pronomen zusätzlich durch -pat gekennzeichnet.",
+"T2": "Funktionsspektrum von -ške-.",
+"T3": "Funktionsspektrum von -ške-.",
+"T4": "Verstärkt durch -pat.",
+"T5": "Funktionsspektrum von -ške-.",
+"T6": "Der Rest des Paragraphen lässt sich nach KUB 17.21 Rs. IV 1ff. (CTH 375.1) ergänzen.",
+"T7": "Zur uwa-Periphrase vgl. Rieken E. 2010b.",
+"T8": "Verstärkt durch -pat.",
+"T9": "Funktionsspektrum von -ške-."
+}
+}

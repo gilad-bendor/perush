@@ -493,7 +493,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
 | `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
-| `ḫattuš\|ḫa-at-tu-š\|ḫa-at-〈tu〉-š` | `חַתּוּשָׁה` | | Ḫattuša, the capital (the Hittite name). |
+| `ḫattuš(?!il)\|ḫa-at-tu-š(?!i-l)\|ḫa-at-〈tu〉-š` | `חַתּוּשָׁה` | | Ḫattuša, the capital (the Hittite name); not the king Ḫattušili (`(?!il)`, 2026-12-21: the prayers' row `חַתּוּשִׁילִי`). |
 | `\{uru\}lu(?:w\|y\|ī)` | `לוּוִיָּה` | ★ | Luwiya (unvocalized `לוויה` = funeral). |
 | `arinn` | `אֲרִינָּה` | | |
 | `n[eē]rik` | `נֵרִיק` | | |
@@ -506,7 +506,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `tamalki` | `תַּמַלְקִי` | | |
 | `arzaw\|arzauw\|ar-za-u-wa` | `אַרְזַוָה` | | Arzawa (western Anatolia). |
 | `\{d\}utu-š[iī]\b\|\{d\}utu-š[iī]=` | `שִׁמְשִׁי` | ★ | "My Sun" = His Majesty, the king's title; a note. |
-| `(?<!taknaš )(?<!takna-aš )(?<!ták-na-aš )\{d\}utu(?!-š[iī])` | `אֵל הַשֶּׁמֶשׁ` | | The Sun-god (Ištanu); never `שֶׁמֶשׁ` alone. |
+| `(?<!taknaš )(?<!taknāš )(?<!takna-aš )(?<!ták-na-aš )\{d\}utu(?!-š[iī])` | `אֵל הַשֶּׁמֶשׁ` \| `אֵלַת־הַשֶּׁמֶשׁ` | | The Sun-god (Ištanu); never `שֶׁמֶשׁ` alone. The alternative `אֵלַת־הַשֶּׁמֶשׁ` for a Sun-goddess (Arinna's, in the prayers; 2026-12-21, Round 10 run 4). |
 | `\{d\}(?:im\|10\|u\|iškur)\b` | `אֵל הַסְּעָרָה` | | The Storm-god (Tarḫunna), as the fifth-day dossier. |
 | `\{d\}(?:lamma\|kal)\b` | `אֵל הַמָּגֵן` | | The protective god (Kurunta, Innara). |
 | `labarn\|la-ba-ar-n` | `לַבַּרְנָה` | | Labarna, the royal title (as a name; IN 11.13). |
@@ -557,7 +557,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 |---|---|---|
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תועבה\|תועבות)(?![א-ת])` | `ḫurkel\|ḫurk[ei]l\b\|ḫurkil` | `תועבה` only for *ḫurkel* (`ḫurkil` added by Sub4: AM2 11 *ḫurkilaza*) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כשפים\|מכשף\|מכשפה\|כישוף\|כשף)(?![א-ת])` | `alwanz\|uḫ7` | `כשפים` only for *alwanzatar* |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טהר\|טיהר\|יטהר\|יטהרו\|טהור\|טהורה\|טהורים\|טהרה\|לטהר\|מטהר\|מטהרים\|טוהר)(?![א-ת])` | `parku\|parkun\|parkue\|par-ku` | `טהר` only for *parkui-* / *parkunu-* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טהר\|טיהר\|יטהר\|יטהרו\|טהור\|טהורה\|טהורים\|טהרה\|לטהר\|מטהר\|מטהרים\|טוהר)(?![א-ת])` | `parku\|parkun\|parkue\|par-ku\|parkw` | `טהר` only for *parkui-* / *parkunu-* (*parkwi* added 2026-12-21, the prayers) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טמא\|טמאה\|טומאה\|נטמא\|יטמא\|ייטמא\|טמאים\|יטמאו)(?![א-ת])` | `papr` | `טמא` only for *papr-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:קדוש\|קדושה\|קדושים\|קודש\|קדש\|הקדיש\|קדשים\|קודשים)(?![א-ת])` | `šuppi\|šuppa(?!ti\|la)\|šuppešš\|šuppiy\|šuppay` | `קדש` only for *šuppi-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שלח\|שילח\|ישלח\|ישלחו\|שולח\|שלחו\|שלחה\|משלח\|משלחים\|שלחנו\|אשלח)(?![א-ת])` | `(?<!\w)tarn` | `שִׁלַּח` only for *tarna-* "let go, release" (Lev 14:7, 16:10, 21–22) |

@@ -1,0 +1,1438 @@
+{
+"kind": "GEBET",
+"cth": "CTH 377",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 377 (TX 2017-10-04, TRde 2017-10-04)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4",
+"title": "§ 4",
+"hl": ""
+},
+{
+"id": "§ 5",
+"title": "§ 5",
+"hl": ""
+},
+{
+"id": "§ 6",
+"title": "§ 6",
+"hl": ""
+},
+{
+"id": "§ 7",
+"title": "§ 7",
+"hl": ""
+},
+{
+"id": "§ 8",
+"title": "§ 8",
+"hl": ""
+},
+{
+"id": "§ 9",
+"title": "§ 9",
+"hl": ""
+},
+{
+"id": "§ 10",
+"title": "§ 10",
+"hl": ""
+},
+{
+"id": "§ 11'",
+"title": "§ 11'",
+"hl": ""
+},
+{
+"id": "§ 12'",
+"title": "§ 12'",
+"hl": ""
+},
+{
+"id": "§ 13'",
+"title": "§ 13'",
+"hl": ""
+},
+{
+"id": "§ 14'",
+"title": "§ 14'",
+"hl": ""
+},
+{
+"id": "§ 15'",
+"title": "§ 15'",
+"hl": ""
+},
+{
+"id": "§ 16'",
+"title": "§ 16'",
+"hl": ""
+},
+{
+"id": "§ 17'",
+"title": "§ 17'",
+"hl": ""
+},
+{
+"id": "§ 18'",
+"title": "§ 18'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[kī=m]a=kan ṬUPPI DUB.SAR ANA DINGIR-LIM anda UD-at UD-at memiške[zzi]",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. I 1",
+"[ki-i-m]a-kán Ṭ[UP-PÍ DUB.SAR A-NA DINGIR-LI]M an-⸢da⸣ [UD-at U]D-at me-mi-iš-⸢ke⸣-e[z-zi]"
+],
+[
+"B",
+"Vs. 1",
+"[ki-i-k]án ⸢ṬUP-PÍ DUB⸣.SAR A-NA DINGIR-LIM an-⸢da⸣ UD-⸢at UD-at⸣ me-mi-⸢iš⸣-k[e-ez-zi]"
+]
+],
+"tr": "[Diese] Tafel [ab]er1 spric[ht] der Tafelschreiber Tag für Tag zur Gottheit,",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "[nu DING]IR-LAM walliškezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 2",
+"[nu DINGIR-LAM] ⸢wa⸣-al-li-iš-⸢ke⸣-e[z-zi] ¬¬¬"
+],
+[
+"B",
+"Vs. 2",
+"[nu DING]IR-LAM wa-al-li-iš-⸢ke⸣-ez-zi ¬¬¬"
+]
+],
+"tr": "[und] er rühmt2 [die Gotth]eit.",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 2",
+"hl": "",
+"master": "{d}telipinuš šarkuš nakkiš DINGIR-LIM-iš zik",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. I 3",
+"[{d}te-li-p]í-nu-uš šar-ku-uš n[a-ak-ki-iš] DINGIR-LIM-iš zi-ik"
+],
+[
+"B",
+"Vs. 3",
+"⸢{d}⸣te-li-pí-nu-uš šar-ku-uš na-ak-ki-iš DINGIR-uš ⸢zi⸣-ik"
+]
+],
+"tr": "Telipinu, erhabener (und) gewichtiger Gott, DU3.",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 2",
+"hl": "",
+"master": "uiyat=mu {m}murši-DINGIR-LIM",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. I 4",
+"⸢u-i⸣-ya-at-mu {m}mur-ši-DINGIR-LIM"
+],
+[
+"B",
+"Vs. 4",
+"u-i-ya-at-mu {m}mur-ši-i-li"
+]
+],
+"tr": "Es schickte mich Muršili.",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2",
+"hl": "",
+"master": "LUGAL-uš tuēl ARAD-KA MUNUS.LUGAL-ašš=a tuēl GÉME-iš uyēr",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. I 4",
+"L[UGAL-uš tu]-⸢e⸣-el ARAD-KA MUNUS.LUGAL-aš-ša tu-e-el GÉME-iš [u-i]-⸢e⸣-[e]r"
+],
+[
+"B",
+"Vs. 4",
+"LUGAL-uš tu-e-el ARAD-KA MUNUS.LUGAL-aš-š[a] tu-e-el GÉME-KA u-i-e-er"
+]
+],
+"tr": "Der König, dein Diener, und die Königin, deine Dienerin, schickten (mich):",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 2",
+"hl": "",
+"master": "īt=wa {d}telipinun anzel EN-NI DINGIR-LAM ŠA SAG.DU-NI mugāi",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. I 5",
+"i-it-wa {d}te-li-pí-nu-un an-ze-el EN-NI DINGIR-LAM ŠA SAG.DU-NI mu-ga-⸢a-i⸣ ¬¬¬"
+],
+[
+"B",
+"Vs. 5",
+"i-it-wa {d}te-li-pí-nu-un an-ze-el EN-NI DINGIR-LAM ŠA SAG.DU-NI mu-ga-a-i ¬¬¬"
+]
+],
+"tr": "„Geh (und) rufe den Telipinu, unseren Herrn, unseren persönlichen4 Gott, herbei5!“",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 3",
+"hl": "",
+"master": "nu=z(a)=kan mān nakkiš {d}telipinuš šer nepiši DINGIR{MEŠ}-aš ištarna",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. I 8",
+"nu-za-kán ma-⸢a-an⸣ na-ak-ki-⸢iš⸣ {d}te-li-pí-nu-uš še-er ne-pí-ši DINGIR{MEŠ}-aš iš-tar-na"
+],
+[
+"B",
+"Vs. 7",
+"nu-za-kán ma-a-an na-ak-ki-iš {d}te-li-pí-nu-uš še-er ne-pí-ši DINGIR{MEŠ}-aš iš-tar-na"
+]
+],
+"tr": "Falls du, gewichtiger Telipinu, oben im Himmel unter den Göttern (bist),",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 3",
+"hl": "",
+"master": "mān aruni našma ANA ḪUR.SAG{MEŠ} waḫanna pānz(a)",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. I 9",
+"⸢ma-a-an a⸣-r[u-n]i na-aš-ma A-NA ḪUR.SAG{MEŠ4} wa-ḫa-an-na [p]a-a-an-za"
+],
+[
+"B",
+"Vs. 8",
+"ma-a-an a-ru-ni na-aš-ma A-NA ⸢ḪUR⸣.SAG{MEŠ4} wa-ḫa-an-na pa!-a-an-za"
+]
+],
+"tr": "falls du ins Meer (oder) auf die Berge zum Durchstreifen gegangen (bist)6",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 3",
+"hl": "",
+"master": "našma=z(a) INA KUR {LÚ}KÚR zaḫḫiya pānz(a)",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 10",
+"na-aš-⸢ma⸣1-za I-NA KUR {LÚ}KÚR za!-aḫ-ḫi-ya pa-a-an-za ¬¬¬"
+],
+[
+"B",
+"Vs. 9",
+"⸢na⸣-aš-ma-za I-NA KUR {LÚ}KÚR za-aḫ-ḫi-ya pa-a-an-za ¬¬¬"
+]
+],
+"tr": "oder (falls) du ins Feindesland, zur Schlacht gezogen (bist),",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 4",
+"hl": "",
+"master": "kinuna=tta šanezziš waršulaš {GIŠ}ERIN-anz(a) Ì-anz(a) kallišdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 11",
+"ki-nu-na-at-⸢ta⸣ ša-ne-ez-zi-⸢iš⸣ wa-ar-šu-la-aš {GIŠ}ERIN-an-za ⸢Ì⸣-an-za kal-⸢li-iš⸣-du"
+],
+[
+"B",
+"Vs. 10",
+"ki-nu-na-at-ta ša-ne-ez-⸢zi⸣-iš wa-ar-šu-la-aš {GIŠ}ERIN-an-za Ì-an-za kal-li-iš-du"
+]
+],
+"tr": "jetzt aber7 soll der angenehme Duft, Zeder und Öl8, dich rufen:",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 4",
+"hl": "",
+"master": "n=ašta EGIR-pa {É}karimmi anda e[ḫ]u",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 12",
+"na-aš-ta EGIR-pa {É}ka-ri-im-ni (Rasur) an-⸢da e⸣-[ḫ]u (Rasur)"
+],
+[
+"B",
+"Vs. 11",
+"na-aš-ta EGIR-pa {É}ka-ri-im-ni-it-ti an-da e-[ḫ]u"
+]
+],
+"tr": "K[o]mm wieder herein in den Tempel!",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=tta kāša mukiškemi {NINDA}ḫarši[t {DUG}išpa]nduzit",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 13",
+"nu-ut-ta ka-a-ša mu-ki-iš-ke-mi {NINDA}ḫar-ši-i[t {DUG}iš-pa-a]n-du-zi-it"
+],
+[
+"B",
+"Vs. 12",
+"nu-ut-ta ka-a-ša mu-ki-iš-ke-mi {NINDA}ḫar-ši-it {DUG}iš-pa-an-du-zi-⸢it⸣"
+]
+],
+"tr": "Ich hier rufe dich (gerade)9 mi[t] Dickbrot (und) mit [Guss]opfer herbei.",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=ššan parā kalānkanz(a) ēš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 15",
+"nu-uš-ša-an pa-ra-a ka-⸢la-a-an⸣-[ká]n-za e-eš"
+],
+[
+"B",
+"Vs. 13",
+"nu-uš-ša-an pa-ra-a ka-la-a-an-kán-za e-eš"
+]
+],
+"tr": "Du sollst bes[än]ftigt sein!10",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=tta kwit memiškemi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 15",
+"nu-ut-ta ku-i[t] me-mi-iš-ke-mi"
+],
+[
+"B",
+"Vs. 13",
+"nu-ut-ta ku-it me-mi-iš-ke-mi"
+]
+],
+"tr": "Und wa[s] ich dir (gerade)11 sage,",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=mu DINGIR-LUM ištamanan lagān ḫar(a)k",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 16",
+"nu-mu DINGIR-LUM iš-⸢ta⸣-ma-na-an la-ga-a-an ḫar-ak"
+],
+[
+"B",
+"Vs. 14",
+"nu-mu DINGIR-LUM iš-ta-ma-na-an la-ga-a-an ḫar-ak"
+]
+],
+"tr": "halte mir, Gott, das Ohr geneigt12",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 4",
+"hl": "",
+"master": "n=at išt[am]aški",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 17",
+"na-at iš-t[a-ma]-aš-ki ¬¬¬"
+],
+[
+"B",
+"Vs. 14",
+"na-at i[š-ta-ma-aš-ki] ¬¬¬"
+]
+],
+"tr": "(und) hö[r]e es!",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 5",
+"hl": "",
+"master": "zik=z(a) {d}telipinuš nakkiš DINGIR-LIM-iš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 18",
+"zi-ik-za {d}te-li-pí-nu-uš na-[ak-ki-i]š DINGIR-LIM-⸢iš⸣"
+],
+[
+"B",
+"Vs. 15",
+"zi-ik-za {d}te-li-pí-nu-uš na-ak-ki-iš DINGIR-LIM-iš"
+]
+],
+"tr": "DU, Telipinu, (bist ein) gewichtiger Gott.",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 5",
+"hl": "",
+"master": "nu=tta DINGIR-LIM-YA Ù É{MEŠ} DINGIR{MEŠ} INA KUR {URU}GI[DRU]-ti=pat daššanuwan",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 19",
+"nu-ut-ta DINGIR-LIM-YA Ù É{ME[}Š DINGIR{MEŠ}] ⸢I⸣-NA KUR {URU}GI[DRU-ti-pát] da-aš-ša-nu-wa-an"
+],
+[
+"B",
+"Vs. 15",
+"nu-ut-ta DINGIR-LIM-Y[A] Ù É{MEŠ} DINGIR{MEŠ} I-NA KUR {URU}⸢ḫa⸣-at-ti-pát ta-aš-nu-wa-an"
+]
+],
+"tr": "Für dich, mein Gott, (sind) sogar die Tempel nur im Lande Ḫatti gestärkt.13",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 5",
+"hl": "",
+"master": "namma=ma=ta da[mmē]dani utnē UL kuwapikki ēšzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 20",
+"nam-ma-ma-ta [dam-me]-⸢e⸣-da-ni ut-n[é-e] Ú-UL ku-wa-pí-ik-ki e-e[š-zi]"
+],
+[
+"B",
+"Vs. 16",
+"nam-ma-ma-at-t[a] ⸢ta⸣-[me]-⸢e⸣-da-ni KUR-e Ú-UL ku-wa-pí-ik-ki e-eš-zi"
+]
+],
+"tr": "Ferner aber ist (das) für dich nirgendwo in einem a[nde]ren Land (so).14",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 5",
+"hl": "",
+"master": "[n]u=tta EZEN4{ḪI.A} SÍSKUR INA KUR {URU}GIDRU-ti parkwi šuppi piškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 21",
+"[n]u-ut-ta EZE[N4{ḪI.A}] SÍSKUR I-NA KUR {URU}GIDRU-ti p[ár-k]u-i šu-up-pí pí-iš-kán-zi"
+],
+[
+"B",
+"Vs. 18",
+"[ _ _ _ E]ZEN4{ḪI.A} SÍSKUR{ḪI.A} I-NA KUR {URU}ḫa-at-ti-pát pár-ku-i [šu-up-pí pí-iš-kán]-⸢zi⸣"
+]
+],
+"tr": "Feste (und) Opfer gibt man dir (nur)15 im Lande Ḫatti rein (und) heilig.16",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 5",
+"hl": "",
+"master": "namma=ma=ta dammēdani utnē UL kuw[a]pikki piškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 23",
+"nam-⸢ma⸣-ma-ta dam-me-e-d[a-ni] ut-né-e Ú-UL ku-w[a]-⸢pí-ik-ki pí⸣-i[š-kán-zi] ¬¬¬"
+],
+[
+"B",
+"Vs. 19",
+"⸢nam⸣-ma-ma-at-ta ta-me-e-da-ni [ _ _ Ú-UL ku-wa-pí-i]k-ki pí-iš-kán-zi ¬¬¬"
+]
+],
+"tr": "Ferner aber gibt man dir (das so) nirgendwo in e[i]nem anderen Land.",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 6",
+"hl": "",
+"master": "É{MEŠ} DINGIR{MEŠ}=ta parku IŠT[U KÙ.BA]BBAR GUŠKIN unuwanta INA KUR {URU}ḫatti=p[at … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 25",
+"É{MEŠ} DINGIR{MEŠ}-ta pár-ku IŠ-T[U KÙ.BABBAR GUŠKIN … ] I-NA KUR {URU}ḫa-at-⸢ti⸣-p[át _ _ _ ]"
+],
+[
+"B",
+"Vs. 21",
+"[ … IŠ-TU KÙ.BA]BBAR GUŠKIN ⸢ú-nu-wa-an-ta⸣ I-NA KUR {URU}ḫa-at-[ti-pát _ _ _ ]"
+]
+],
+"tr": "Die Tempel [sind] für dich [nu]r im Lande Ḫatti hoch (und) mi[t Sil]ber und Gold geschmückt.",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 6",
+"hl": "",
+"master": "[ … ] tamēdani K[UR-e U]L kuwapikk[i … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 26",
+"[ … ] ta-me-e-da-ni K[UR-e … ] ==="
+],
+[
+"B",
+"Vs. 22",
+"[ ... ] x x x [ ... Ú-U]L ku-wa-pí-ik-k[i _ _ _ ]"
+]
+],
+"tr": "[Ferner aber ist (das so) für dich n]irgendw[o] in einem anderen L[and].",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 7",
+"hl": "",
+"master": "[GAL]{ḪI.A}=ta BIBRI{ḪI.A} KÙ.BABBAR KÙ.BABBAR.GI4 NA4[{ḪI.A}] INA KUR {URU}ḫatti=pat ēšzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 1",
+"[GAL]{ḪI.A}-ta BI-IB-RI{ḪI.A} KÙ.BABBAR KÙ.BABBAR.GI42 NA4[{ḪI.A}] ⸢I⸣-NA KUR {URU}ḫa-at-ti-pát e-eš-zi ¬¬¬"
+],
+[
+"B",
+"Vs. 23",
+"[ … I-NA KUR {URU}ḫ]a-⸢at-ti-pát e⸣-e[š-zi]"
+]
+],
+"tr": "[Becher] (und) Rhyta aus Silber, Gold (und) Edelstein[en] gibt es für dich nur im Lande Ḫatti.",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 8",
+"hl": "",
+"master": "EZEN4{ḪI.A}-i=tta EZEN4 ITU3 EZEN4{ḪI.A} MU-aš mēanaš gimmantaš ḫamišḫandaš zenandaš auliuš mukišnašš=a EZEN4{MEŠ} INA KUR {URU}ḫatti=pat ēšzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 3",
+"EZEN4{ḪI.A}-it-ta EZEN4 ITU EZEN4{ḪI.A} MU-aš me-e-a-na-aš gi-im-ma-an-ta-aš ḫa-mi-iš-ḫa-an-da-aš zé-na-an-da-aš a-ú-li-uš mu-ki-iš-na-aš-ša EZEN4{MEŠ} I-NA KUR {URU}ḫa-at-ti-pát e-eš-zi4 (Rasur)"
+]
+],
+"tr": "Feste, Monatsfest(e), Jahreszeitenfeste für Winter, Frühling (und) Herbst, Opfertiere und Herbeirufungsfeste gibt es für dich nur im Lande Ḫatti.",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 8",
+"hl": "",
+"master": "namma=ma=tta tamēdani KUR-e UL kuwapikki ēššanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 7",
+"nam-ma-ma-at-ta ta-me-e-da-ni KUR-e!5 Ú-⸢UL⸣ ku-wa-pí-ik-ki e-eš-ša-an-zi ¬¬¬"
+]
+],
+"tr": "Ferner aber führt man (sie) für dich nirgendwo in einem anderen Land durch.",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 9",
+"hl": "",
+"master": "[n]u tuel ŠA {d}telipinu DINGIR{MEŠ}-tar I[NA KUR {URU}ḫatti=pat] n[a]kk[iyaḫḫ]an",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 9",
+"[n]u ⸢tu-el ŠA⸣ {d}te-li-pí6-nu DINGIR{MEŠ}-tar7 ⸢I⸣-[NA KUR {URU}ḫa-at-ti-pát] n[a-a]k-k[i-ya-aḫ-ḫ]a-an"
+]
+],
+"tr": "DEINE, des Telipinu, Göttlichkeit17 (wird) [nur im Lande Ḫatti] v[e]r[eh]rt.",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 9",
+"hl": "",
+"master": "nu=tta=kkan {m}murš[i-DINGIR-LIM … ] Ù DUMU{MEŠ}.LUGAL AR[AD{MEŠ}-KA … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 10",
+"nu-ut-ták-kán {m}mur-š[i-DINGIR-LIM … ] [ … ] ⸢Ù DUMU{MEŠ}.LUGAL⸣ AR[AD{MEŠ}-KA] [ … ]"
+]
+],
+"tr": "Murš[ili, der König, dein Diener, (und) die Königin, deine Dienerin,] und die Prinzen, deine Die[ner, (sind) dir (gegenüber) ehrfürchtig eben im Lande Ḫatti].",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 9",
+"hl": "",
+"master": "[ … ŠA {d}telip]inu ḫ[immuš … SÍ]SK[UR iyawanz]i šarā [tittanuška]nz[i]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 12",
+"[ … ] [ŠA {d}te-li-p]í-nu ḫ[i-im-mu-uš _ _ _ SÍ]SK[UR] [i-ya-u-wa-an-z]i ša-ra-⸢a⸣ [ti-it-ta-nu-uš-ká]n-z[i]"
+]
+],
+"tr": "[Deine, des Telip]inu, G[ötterstatuen ste]llt [man] auf[, um Feste (und) O]pf[er durchzuführ]en.",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 9",
+"hl": "",
+"master": "[ … ḫ]ūman šupp[i … p]iškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 15",
+"[ _ _ _ ḫ]u-u-ma-an šu-up-p[í _ _ _ p]í-⸢iš⸣-kán-zi"
+]
+],
+"tr": "[A]lles [g]ibt man [dir] rei[n (und) heilig].",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 9",
+"hl": "",
+"master": "[namma=šš]an É.DINGIR-LIM-K[A BIBR]I{ḪI.A}-KA [ … ] UNUTE{MEŠ}-KA naḫšaraz(a) tiyanz(a)",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 16",
+"[nam-ma-aš-ša]-an (Rasur) É.DINGIR-LIM-K[A BI-IB-R]I{ḪI.A}-KA [ … ] Ú-NU-TE{MEŠ}-KA na-⸢aḫ-ša-ra-za⸣ ti-ya-an-za"
+]
+],
+"tr": "[Ferner] (wird) dein[em] Tempel, deinen [Rhyth]a, [deinen Bechern] (und) deinen (Opfer)geräten18 Ehrerbietung (entgegen) gebracht.19",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 9",
+"hl": "",
+"master": "[ … E]GIR-pa kappuwan",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 18",
+"[ _ _ _ E]GIR-pa kap-pu-wa-an"
+]
+],
+"tr": "Man kümmert sich [w]ieder [dar]um.",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 9",
+"hl": "",
+"master": "ANA UNUT [ … mani]nkuwan UL kwiški tiyazzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 18",
+"A-NA ⸢Ú-NU⸣-UT [ … ma-ni-i]n-ku-wa-an Ú-UL ku-iš-ki ⸢ti⸣-ya-az-zi ¬¬¬"
+]
+],
+"tr": "Niemand tritt [in die N]ähe der (Opfer)geräte [des Gottes].",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 10",
+"hl": "",
+"master": "[ … {d}tel]ipinuš nakkiš DINGIR-LIM-iš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 20",
+"[ _ _ _ {d}te-l]i-pí-nu-uš na-⸢ak⸣-ki-iš DINGIR-LIM-iš"
+]
+],
+"tr": "[DU, Tel]ipinu, (bist ein) gewichtiger Gott.",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 10",
+"hl": "",
+"master": "[ … ŠUM-a]n ŠUM{ḪI.A}-aš ištarnaš nakkī",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 21",
+"[nu-ut-ták-kán ŠUM-a]n ŠUM{ḪI.A}-aš8 iš-tar-na-aš na-⸢ak-ki⸣-i9"
+]
+],
+"tr": "[Dein20 Nam]e (ist) der gewichtigste unter den Namen.",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 10",
+"hl": "",
+"master": "[ … ] DINGIR{MEŠ}-aš ištarna nakk[ī]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 22",
+"[ … ] ⸢DINGIR{MEŠ}-aš iš-tar-na⸣ na-⸢ak⸣-k[i-i]"
+]
+],
+"tr": "[Deine21 Göttlichkeit aber] (ist) die gewichti[g]ste unter den Göttern.",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 11'",
+"hl": "",
+"master": "[ ... ] DUMU{M[}EŠ LUGAL … ] Ù [ANA KUR {URU}ḫatt]i anda aššuli n[eišḫut]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 1'",
+"[ ... ] ⸢DUMU⸣{M[}EŠ LUGAL … ] [Ù A-NA KUR {URU}ḫa-at-t]i an-da aš-⸢šu-li⸣ n[e-iš-ḫu-ut]"
+],
+[
+"C",
+"1'",
+"⸢Ù⸣ [ … ]"
+]
+],
+"tr": "W[ende dich ... ], den Prinz[en, deinen Dienern] und [dem Land Ḫatt]i zum Wohle zu!22",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 11'",
+"hl": "",
+"master": "[ … ] {d}telipinuš šarkuš DINGIR-[LIM-iš … DUMU{ME]}Š LUGAL TI-an ḫar(a)k",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 3'",
+"[ … {d}te-l]i-pí-nu-uš šar-ku-uš DINGIR-[LIM-iš] [ … DUMU{ME]}Š LUGAL TI-an ḫar-ak"
+],
+[
+"C",
+"1'",
+"[ … ] {d}te-l[i-pí-nu-uš … ] TI-an ḫar-a[k]"
+]
+],
+"tr": "[DU,] Telipinu, erhabener Go[tt], erhalte [König, Königin und die Pri]nzen am Leben!",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 11'",
+"hl": "",
+"master": "nu=šmaš [ … ] EGIR.UD-MI ḫaddulatar MU{KAM.ḪI.A} GÍD.DA [ … ] peški",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 4'",
+"nu-⸢uš-ma-aš⸣ [ … EGI]R.⸢UD⸣-MI ḫa-ad-du-la-tar MU{KAM.ḪI.A} GÍD.DA [ … ] pé-eš-ki"
+],
+[
+"C",
+"3'",
+"[ … ] EGIR.UD-[MI … ]"
+]
+],
+"tr": "Gib ihnen [Wachstum], Zukunft, Gesundheit, lange Jahre (und) [Rüstigkeit]!23",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 11'",
+"hl": "",
+"master": "nu=šmaš=kan ANA ZI-ŠUNU anda [ … ] lalukkiman dušgaradann=a [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 6'",
+"nu-uš-ma-aš-kán A-NA ZI-ŠU-NU an-da [ _ _ _ la-lu-u]k-ki-ma-an du-uš-ga-ra-da-an-na [ _ _ _ ] ¬¬¬"
+],
+[
+"C",
+"4'",
+"[ … ] la-lu-u[k-ki-ma-an … ] ¬¬¬"
+]
+],
+"tr": "[Lege] ihnen in ihre Seele [Milde], Glanz und Freude!",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu=šmaš [DUM]U.NITA{MEŠ} DUMU.MUNUS{MEŠ} ḫaššuš ḫanzašuš peški",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 9'",
+"[nu-uš-ma]-aš [DUM]U.NITA{MEŠ} DUMU.MUNUS{MEŠ} ḫa-aš-šu-uš ḫa-an-za-šu-uš pé-eš-ki"
+],
+[
+"C",
+"6'",
+"nu-uš-ma-[aš … ]"
+]
+],
+"tr": "Gib ihnen [Söh]ne (und) Töchter, Enkel (und) Urenkel!",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§ 12'",
+"hl": "",
+"master": "[nu]=šmaš nūn tummantiyan peški",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 10'",
+"[nu-u]š-⸢ma⸣-aš nu-ú-un tu-um-ma-an-ti-ya-an pé-eš-ki"
+],
+[
+"C",
+"6'",
+"[ … ] tu-um-m[a-an-ti-ya-an … ]"
+]
+],
+"tr": "Gib ihnen Zustimmung24 (und) Gehorsam!25",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu=šmaš ḫalkiyaš {GIŠ}GEŠTIN-aš ŠA GU4 UDU DUMU.LÚ.U19.LU=ya mīyata peški",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 11'",
+"⸢nu-uš⸣-ma-aš ḫal-⸢ki⸣-ya-aš {GIŠ}GEŠTIN-aš ŠA GU4 UDU DUMU.LÚ10.U19.LU-ya mi-i-ya-ta pé-eš-ki"
+],
+[
+"C",
+"7'",
+"[ … ] DUMU.LÚ.⸢U19⸣.[LU-ya … ]"
+]
+],
+"tr": "Gib ihnen Wachstum von Gerste (und) Weinstöcken, von Rind, Schaf und Mensch!",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu=šmaš LÚ-aš tarḫuwilin parā neya[nt]a[n] {d.GIŠ}TUKUL-in peški",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 13'",
+"nu-uš-ma-aš LÚ-aš tar-ḫu-u-i-li-in pa-ra-a ⸢ne-ya⸣-[an-ta]-a[n] {d.GIŠ}TUKUL-in pé-eš-ki"
+],
+[
+"C",
+"8'",
+"[ … ] ⸢pa⸣-ra-a [ … ]"
+]
+],
+"tr": "Gib ihnen die siegreiche, gezüc[kt]e (göttliche26) Waffe des Mannes!",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu=šmaš KUR.KUR {LÚ}KÚR ŠAPAL GÌR{MEŠ}-ŠUNU zikki",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 14'",
+"nu-uš-ma-aš KUR.KUR {LÚ}KÚR ŠA-PAL (Rasur) GÌR{MEŠ}-ŠU-NU zi-ik-⸢ki⸣"
+],
+[
+"C",
+"9'",
+"[ ... ] x x [ ... ]"
+]
+],
+"tr": "Lege ihnen die Feindesländer unter ihre Füße!",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§ 12'",
+"hl": "",
+"master": "n=at in[nara … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 15'",
+"na-at in-[na-ra _ _ _ ] ¬¬¬"
+]
+],
+"tr": "[Vernichte] sie mit (ganzer) Kr[aft]!",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§ 13'",
+"hl": "",
+"master": "IŠTU KUR {URU}ḫatti=ma=kan idalun ta[pašan] ḫinkan kaštan māšann=a a[rḫa … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 16'",
+"IŠ-TU KUR {URU}ḫa-at-ti-ma-kán i-da-lu-un ta-[pa-ša-an] ḫi-in-kán ka-aš-ta-an ma-a-ša-an-na11 a[r-ḫa ... ] ¬¬¬"
+],
+[
+"B",
+"Rs. 1'",
+"IŠ-⸢TU KUR⸣ {URU}ḫa-a[t-ti-ma-kán … ] ḫi-in-kán ka-aš-⸢ta-an⸣ [ … ] ¬¬¬"
+]
+],
+"tr": "Aus dem Lande Ḫatti aber [nimm] das böse Fi[eber], Seuche, Hunger und Heuschrecken f[ort].27",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§ 14'",
+"hl": "",
+"master": "nu KUR.KUR{ḪI.A} {LÚ}KÚR kwe šullanta ḫuršallanta",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 18'",
+"nu KUR.KUR{ḪI.A} {LÚ}KÚR (Rasur) ku-e šu-ul-la-an-ta ḫur-šal-la-an-ta"
+],
+[
+"B",
+"Rs. 3'",
+"nu KUR.KUR{ḪI.A} {LÚ}KÚR ku-e šu-ul-l[a-an-ta … ]"
+]
+],
+"tr": "Welche Feindesländer auch immer im Streit (und) aufrührerisch (sind),28",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§ 14'",
+"hl": "",
+"master": "kwēš=kan tuk ANA {d}telipinu Ù ANA DINGIR{MEŠ} {URU}ḫatti UL naḫḫanteš",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 19'",
+"ku-e-eš-kán tu-uk A-NA {d}te-li-⸢pí⸣-nu Ù A-NA DINGIR{MEŠ} {URU}ḫa-at-ti UL na-aḫ-ḫa-an-te-eš"
+],
+[
+"B",
+"Rs. 4'",
+"ku-e-eš-kán tu-uk A-NA {d}[te-li-pí-nu … ] na-aḫ-ḫa-an-te-eš"
+]
+],
+"tr": "welche DIR, dem Telipinu, und den Göttern von Ḫatti (gegenüber) nicht ehrerbietig (sind),",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§ 14'",
+"hl": "",
+"master": "kwedaš12=ma=z šumenzan É{ḪI.A} DINGIR{MEŠ}-KUNU arḫa warnummanzi ilališkanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 21'",
+"ku-e-da-aš13-ma-az šu-me-en-za-an É{ḪI.A} DINGIR{MEŠ}-KU-NU ar-ḫa wa-ar-nu-um-ma-an-zi i-la-li-iš-kán-zi ¬¬¬"
+],
+[
+"B",
+"Rs. 5'",
+"ku-i-e-eš-ma-a[z … ] i-la-li-iš-⸢kán⸣-zi ¬¬¬"
+]
+],
+"tr": "welche29 aber begehren, EURE Tempel niederzubrennen,",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§ 15'",
+"hl": "",
+"master": "kwēš=ma BIBRI{ḪI.A} GAL{ḪI.A} [ … ] KÙ.BABBAR KÙ.BABBAR.GI414 danna šanḫiškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 1",
+"ku-e-eš-ma BI-I[B-RI{ḪI.A} … ] KÙ.BABBAR.GI4 da-a[n-na … ]"
+],
+[
+"B",
+"Rs. 6'",
+"ku-e-eš-m[a] ⸢BI-IB-RI{ḪI.A} GAL{ḪI.A}⸣ [ … ] KÙ.BABBAR GUŠKIN da-an-na ša-an-⸢ḫi⸣-iš-kán-zi"
+]
+],
+"tr": "welche aber versuchen, Rhyta, Becher, [(Opfer)geräte] aus Silber (und) Gold zu nehmen,",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§ 15'",
+"hl": "",
+"master": "kwēš=(š)[maš=z(a)] A.ŠÀ A.GÀR-KUNU {GIŠ}KIRI6.GEŠTIN {GIŠ}MÚ.SAR {GIŠ}TIR dannattaḫḫuwanzi [šanḫiška]nzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 2",
+"[ … ] A.ŠÀ A.GÀR-KU-NU15 {GIŠ}⸢KIRI6⸣.[GEŠTIN … ] dan-na-at-ta-aḫ-ḫu-wa-an-⸢zi⸣16 [ … ] ¬¬¬"
+],
+[
+"B",
+"Rs. 7'",
+"ku-e-⸢eš⸣-[ma-aš-za … ] {GIŠ}KIRI6 .GEŠTIN {GIŠ}MÚ.SAR {GIŠ}TIR! dan-na-ta-aḫ-ḫu-u-wa-an-z[i ša-an-ḫi-iš-ká]n-⸢zi⸣ ¬¬¬"
+]
+],
+"tr": "welche [versuch]en, [euch euer30] Feld und Garten, Weingarten, Gemüsegarten (und) Wald zu verwüsten,",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§ 16'",
+"hl": "",
+"master": "kwiēš=(š)maš=z(a) {LÚ.MEŠ}APIN.LÁ {LÚ.MEŠ}NU.{GIŠ}KIRI6.GEŠTIN {LÚ.MEŠ}NU.{GIŠ}MÚ.SAR MUNUS.MEŠ {NA4}ARA5 danna šanḫiškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 5",
+"ku-i-e-eš-ma-aš-za {LÚ.MEŠ}APIN.LÁ ⸢{LÚ⸣}.M[EŠNU.{GIŠ}KIRI6.GEŠTIN] (Rasur) {LÚ.MEŠ}NU.{GIŠ}MÚ.SAR (Rasur) MUNUS.MEŠ {N[}A4ARA5 … ]"
+],
+[
+"B",
+"Rs. 9'",
+"ku-i-e-eš-ma-aš-za {LÚ.MEŠ}APIN.LÁ {LÚ.MEŠ}NU.{GIŠ}KIRI6.GEŠTIN {LÚ.MEŠ}NU.{GIŠ}M[Ú.SAR {MUNUS.MEŠ.N]}A4ARA5 da-an-na ša17-an-ḫi-iš-kán-zi"
+]
+],
+"tr": "welche versuchen, sich eure31 Pflüger, Weingärtner, Gemüsegärtner (und) Frauen am Mühlstein zu nehmen,32",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§ 16'",
+"hl": "",
+"master": "nu idalun tapašan [ḫink]an kāštann=a BURU5{ḪI.A}=ya apēdaš ANA KUR.KUR {LÚ}KÚR pāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 7",
+"nu i-da-lu-un ta-pa-ša-an [ … ] BURU5{ḪI.A}-ya (Rasur) a-pé-e-da-aš18 A-NA [KUR.KUR {LÚ}KÚR _ _ _ ] ¬¬¬"
+],
+[
+"B",
+"Rs. 10'",
+"nu i-da-lu-un ta-pa-aš-š[a-an ḫi-in-k]án ka-a-aš-ta-an-na (Rasur) BURU5{ḪI.A}-ya a-pé-e-da-aš A-NA ⸢KUR.KUR⸣ [{L]}Ú⸢KUR pa-a-i⸣ ¬¬¬"
+]
+],
+"tr": "gib das böse Fieber, [Seuc]he und Hunger und Heuschrecken jenen Feindesländern!",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§ 17'",
+"hl": "",
+"master": "ANA LUGAL=ma MUNUS.LUGAL DUMU{MEŠ} LUGAL Ù ANA KUR {URU}ḫatti TI-tar ḫaddulatar innarawatar MU{KAM} GÍD.DA EGIR.UD-MI dušgarattann=a p[išk]i",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 9",
+"⸢A⸣-NA LUGAL-ma MUNUS.LUGAL DUMU{MEŠ} LU[GAL … ] TI-tar ḫa-ad-du-la-tar in-⸢na⸣-[ra-wa-tar … ] EGIR.UD-MI du-uš-ga-ra-at-ta-a[n-na … ]"
+],
+[
+"B",
+"Rs. 12'",
+"A-NA LUGAL-ma MUNUS.LUGAL DUMU{MEŠ} LUGAL Ù A-NA KUR {URU}ḫa-at-ti TI-tar ḫa-at-tu-⸢la-tar⸣ ⸢in-na⸣-ra-wa-tar MU{KAM} GÍD.DA EGIR.UD-MI du-uš-⸢ga⸣-ra-at-ta-an-na p[í-iš-k]i"
+]
+],
+"tr": "Dem König aber, der Königin, den Prinzen und dem Lande Ḫatti g[i]b Leben, Gesundheit, Rüstigkeit, lange Jahre, Zukunft und Freude!",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§ 17'",
+"hl": "",
+"master": "[nu ḫa]lkiyaš {GIŠ}GEŠTIN-aš {GIŠ}šēšannaš GU4{ḪI.A}-aš UDU{ḪI.A}-aš UZ6{ḪI.A}-[aš] ŠAḪ-aš ANŠE.GÌR.NUN.NA{ḪI.A}-aš ANŠE.KUR.RA-aš gimraš ḫuwitnit DUMU.LÚ.U19.LU-ašš=a ŠA EGIR.UD-MI miyātar piški",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 11",
+"[nu ḫal-ki-ya-aš] {GIŠ}GEŠTIN-aš {GIŠ}še!-e-ša-an-na-aš GU4[{ḪI.A}-aš … ] ŠAḪ-aš ANŠE.GÌR.NUN.NA{ḪI.A}-aš (Rasur) ANŠE.KUR.RA-aš g[i-im-ra-aš … ] DUMU.LÚ.U19.LU-aš-ša ŠA EGIR.UD-M[I … ]"
+],
+[
+"B",
+"Rs. 14'",
+"[nu ḫa]l-⸢ki-ya⸣-aš {GIŠ}GEŠTIN-aš {GIŠ}še-e-ša-na-aš GU4{ḪI.A}-aš UDU{ḪI.A}-aš UZ6{ḪI.A}-[aš] [ _ _ ANŠE.GÌR.]⸢NUN.NA{ḪI⸣}.A-aš ANŠE-aš gi-im-ra-aš ḫu-u-it-ni-it [ … Š]A ⸢EGIR.UD⸣-MI mi-ya-a-tar pí-iš-ki"
+]
+],
+"tr": "[Der Ge]rste, den Weinstöcken, dem Obst, den Rindern, Schafen, Zieg[en], Schweinen, Mauleseln, Pferden (zusammen) mit den Tieren des Feldes sowie der Bevölkerung gib das Gedeihen der Zukunft!",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§ 17'",
+"hl": "",
+"master": "nu miēšdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 15",
+"nu mi-e-eš-du"
+],
+[
+"B",
+"Rs. 16'",
+"nu mi-e-eš-ša-d[u]"
+]
+],
+"tr": "Sie sollen wachsen!",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§ 17'",
+"hl": "",
+"master": "ḫēmušš=a u[wandu]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 15",
+"ḫé-⸢e-mu-uš-ša ú?⸣-[wa-an-du?]"
+],
+[
+"B",
+"Rs. 17'",
+"[ … ]"
+]
+],
+"tr": "Auch [soll] der Regen k[ommen]!33",
+"trlang": "DE"
+},
+{
+"n": "59",
+"sec": "§ 17'",
+"hl": "",
+"master": "nu šēššauwaš IM{ḪI.A}-uš iyantar[u]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 16",
+"nu še-e-eš-ša-u-wa-a[š I]M{ḪI.A}-uš19 (Rasur) i-y[a-an-ta-ru]"
+],
+[
+"B",
+"Rs. 17'",
+"[nu ši]-⸢iš⸣-ša-wa-aš ḫu-u-wa-du-uš i-ya-an-ta-r[u]"
+]
+],
+"tr": "Und die Winde des Gedeihens soll[en] (darüber) gehen!",
+"trlang": "DE"
+},
+{
+"n": "60",
+"sec": "§ 17'",
+"hl": "",
+"master": "nu INA KUR {URU}PA-ti māu šešdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 17",
+"nu I-NA20 KUR {URU}GIDRU-⸢ti⸣ (Rasur) ma-a-ú še-e[š]-⸢du⸣"
+],
+[
+"B",
+"Rs. 18'",
+"[nu I-NA KUR {UR]}UKÙ.BABBAR-ti ma-a-ú ši-iš-du"
+]
+],
+"tr": "Im Lande Ḫatti soll es wachsen (und) gedeihen!",
+"trlang": "DE"
+},
+{
+"n": "61",
+"sec": "§ 17'",
+"hl": "",
+"master": "nu pānkuš apāt ēšdu ḫalzāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 18",
+"nu pa-a-an-ku-⸢uš⸣ a-pa-a-at e-eš-du ḫal-za-a-⸢i⸣ ¬¬¬"
+],
+[
+"B",
+"Rs. 18'",
+"nu pa-an-ku-[uš] e-eš-⸢du⸣ ḫal-za-a-i ¬¬¬"
+]
+],
+"tr": "Die Versammlung ruft: „Das soll geschehen!“",
+"trlang": "DE"
+},
+{
+"n": "62",
+"sec": "§ 18'",
+"hl": "",
+"master": "DUB-1-PU QATI",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 19",
+"DUB-1-⸢PU⸣ QA-TI"
+]
+],
+"tr": "Erste Tafel, beendet.",
+"trlang": "DE"
+},
+{
+"n": "63",
+"sec": "§ 18'",
+"hl": "",
+"master": "{LÚ}DUB.SAR=z(a) GIM-an ANA LUGAL šer PANI {d}telipinu UD{KAM}-tili arkuwar ēššai",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 19",
+"{LÚ}21DUB.SAR-za GIM-an A-NA LUGAL še-er PA-NI {d}te-li-pí-nu UD{KAM}-ti-li ar-ku-wa-ar e-eš-ša-i"
+]
+],
+"tr": "Wie der Tafelschreiber für den König vor Telipinu täglich seine34 Falldarlegung macht.",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1:T1": "Die Funktion von -ma 'aber' hier am Textanfang unklar. Exemplar B, das vielfach die besseren und älteren Lesarten zeigt (s. Kassian A.S. - Yakubovich I.S. 2007a, 426), lässt die Partikel aus.",
+"§ 1:T2": "Der zugehörige hethitische Terminus technicus ist walliyatar 'Ruhm'. Zu den hethitischen Gebetstypen vgl. Laroche E. 1964-1965a.",
+"§ 2:T3": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"§ 2:T4": "Wörtlich: „unseres Kopfes“.",
+"§ 2:T5": "Zur Bedeutung von mugae- vgl. Melchert H.C. 2010f. Zu den unterschiedlichen Gebetstypen des Hethitischen vgl. auch Laroche E. 1964-1965a.",
+"§ 3:1": "Die Zeichen -aš-ma- sind über Rasur geschrieben.",
+"§ 3:T6": "Mit Singer I. 2002c, 54. Kassian A.S. - Yakubovich I.S. 2007a, 432 ziehen auch folgende Übersetzungsmöglichkeit für die Textpassage in Betracht: „Whether (you), honorable Telipinu, are gone/going to roam above in heaven among the gods, or in the sea, or in the mountains ...“. Weiter dazu auch Kassian A.S. - Yakubovich I.S. 2007a, 435. Allerdings bezieht sich das 'Durchstreifen' am ehesten auf die Jagd, zudem wird diese Deutung durch die Stellung von mān im ersten er beiden zusammengefassten Kola nicht nahegelegt.",
+"§ 4:T7": "Nach Hoffner H.A – Melchert H.C. 2008a, 395 ist kinuna 'jetzt aber' im Junghethitischen nicht mehr analysierbar.",
+"§ 4:T8": "Freu J. - Mazoyer M. 2008a, 293 übersetzt die Kollokation als Genitivverbindung.",
+"§ 4:T9": "Funktionsspektrum von -ške-.",
+"§ 4:T10": "Das CHD Š, 153b übersetzt: „Be completely satisfied with (the offerings)“.",
+"§ 4:T11": "Funktionsspektrum von -ške-.",
+"§ 4:T12": "Zur Phraseologie von ištamanan lag- vgl. Dardano P. 2014a.",
+"§ 5:T13": "Das CHD P, 222b übersetzt: „Only in the land of Ḫatti are you, my god, and the temples considered important“. Allerdings legt die Setzung des Pronomens =tta nahe, dass DINGIR-LIM-YA 'mein Gott' tatsächlich erwartungsgemäß eine Apposition darstellt. Problematisch bleibt bei dann aber wiederum die Fokussierung É{MEŠ} DINGIR{MEŠ} 'Tempel' durch Ù, die inhaltlich nicht sehr sinnvoll erscheint.",
+"§ 5:T14": "Das CHD P, 222b übersetzt anders mit Bezug auf die Tempel (und nicht, wie hier, auf den vorgenannten Sachverhalt): „In no other land do they exist“.",
+"§ 5:T15": "Vorhanden in Exemplar B.",
+"§ 5:T16": "Die hethitische Wortstellung verlangt eine depiktive Interpretation („in reinem und heiligen Zustand“) im Gegensatz zu einer adverbiellen (CHD P, 165b) oder attributiven Deutung (CHD P, 222b).",
+"§ 7:2": "Kassian A.S. - Yakubovich I.S. 2007a, 426 beurteilen die Zeichenfolge als jüngere Variante zu KÙ.GI. Das HZL verweist auf GUŠKIN 'Gold' (Zeichen 69). Zur Diskussion vgl. weiter Kassian A.S. - Yakubovich I.S. 2007a, 439f.",
+"§ 8:3": "Kassian A.S. - Yakubovich I.S. 2007a, 429 lesen EZEN4{ḪI.A}-i=tta EZEN4.ITU EZEN4{ḪI.A}. Vgl. auch die Diskussion ibid., 440f.",
+"§ 8:4": "Wort über Rasur geschrieben.",
+"§ 8:5": "Im Text steht URU.",
+"§ 9:6": "Zeichen über Rasur geschrieben.",
+"§ 9:7": "Wort über Rasur geschrieben.",
+"§ 9:T17": "Freu J. - Mazoyer M. 2008a, 294 übersetzt das Wort als „statue“.",
+"§ 9:T18": "Ein overter Ausdruck des Dat./Lok. vorhanden.",
+"§ 9:T19": "tiya- heißt wörtlich 'hinstellen'. CHD P, 280b übersetzt: „established“.",
+"§ 10:8": "Wort über Rasur geschrieben.",
+"§ 10:9": "Zeichen über Rasur geschrieben.",
+"§ 10:T20": "Ergänzung nach Lebrun R. 1980e, 182. Possessive Funktion wohl ausgedrückt durch -tta.",
+"§ 10:T21": "Ergänzung nach Lebrun R. 1980e, 182, der allerdings ibid. 186 mit [tes idoles] übersetzt. Possessive Funktion wohl ausgedrückt durch -tta.",
+"§ 11':T22": "Kassian A.S. - Yakubovich I.S. 2007a, 433 ergänzen hier zu: „T[urn] with benevolence toward [the king, your servant, the queen your maid-servant(?)], the prin[ces your servants(?) and the land of Ḫatti.“",
+"§ 11':T23": "Ergänzung nach Singer I. 2002c, 55 und Kassian A.S. - Yakubovich I.S. 2007a, 433.",
+"§ 12':10": "Die Zeichen DUMU.LÚ sind über Rasur geschrieben.",
+"§ 12':T24": "Zu Bedeutung und Etymologie vgl. Rieken 2006.",
+"§ 12':T25": "Anders Kassian A.S. - Yakubovich I.S. 2007a, 433f.: „Give them (power of) hearing(?) and understanding(?)!“",
+"§ 12':T26": "Die Übersetzung basiert auf dem Determinativ {d} in {d.GIŠ}TUKUL.",
+"§ 13':11": "Wort über Rasur geschrieben.",
+"§ 13':T27": "Lebrun R. 1980e, 186 und CHD L-N, 204a ergänzen hier a[rḫa uiya?] und übersetzen „[fais sortir]“ bzw. „[drive] o[ut]“.",
+"§ 14':12": "Manuskript B hat hier die syntaktisch korrekte Form, vgl. auch CHD P, 280 und Kassian A.S. - Yakubovich I.S. 2007a, 426.",
+"§ 14':13": "Kassian A.S. - Yakubovich I.S. 2007a, 427 kommentieren: „The syntactically correct form kuiēš [ ... ] was misinterpreted as kuedaš in Ex. A, perhaps through ungrammatical case attraction in the preceding A-NA DINGIR{MEŠ}“.",
+"§ 14':T28": "Lexikalisch etwas abweichend Singer I. 2002c, 55 („quarreling and at odds“) und Kassian A.S. - Yakubovich I.S. 2007a, 434 („arrogant (and) rebellious(?)“).",
+"§ 14':T29": "Die Übersetzung richtet sich hier nach der syntaktisch korrekten Form kuieš in Manuskript B.",
+"§ 15':14": "Kassian A.S. - Yakubovich I.S. 2007a, 426 beurteilen die Zeichenfolge als jüngere Variante zu KÙ.GI. Das HZL verweist auf GUŠKIN 'Gold' (Zeichen 69). Zur Diskussion vgl. weiter Kassian A.S. - Yakubovich I.S. 2007a, 439f.",
+"§ 15':15": "Vom Beginn der Zeile bis hierher über Rasur geschrieben.",
+"§ 15':16": "Wort über Rasur geschrieben.",
+"§ 15':T30": "Doppelt ausgedrückt durch -šmaš und -KUNU.",
+"§ 16':17": "Zeichen über Rasur geschrieben.",
+"§ 16':18": "Wort über Rasur geschrieben.",
+"§ 16':T31": "Possessive Funktion ausgedrückt durch -šmaš.",
+"§ 16':T32": "CHD Š, 167a schlägt eine Übersetzung mit „they began to seek to take“ vor.",
+"§ 17':19": "Zeichen über Rasur geschrieben.",
+"§ 17':20": "Wort über Rasur geschrieben.",
+"§ 17':T33": "Form im Plural.",
+"§ 18':21": "Zeichen über Rasur geschrieben.",
+"§ 18':T34": "Possessive Funktion ausgedrückt durch -z(a).",
+"T1": "Die Funktion von -ma 'aber' hier am Textanfang unklar. Exemplar B, das vielfach die besseren und älteren Lesarten zeigt (s. Kassian A.S. - Yakubovich I.S. 2007a, 426), lässt die Partikel aus.",
+"T2": "Der zugehörige hethitische Terminus technicus ist walliyatar 'Ruhm'. Zu den hethitischen Gebetstypen vgl. Laroche E. 1964-1965a.",
+"T3": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"T4": "Wörtlich: „unseres Kopfes“.",
+"T5": "Zur Bedeutung von mugae- vgl. Melchert H.C. 2010f. Zu den unterschiedlichen Gebetstypen des Hethitischen vgl. auch Laroche E. 1964-1965a.",
+"T6": "Mit Singer I. 2002c, 54. Kassian A.S. - Yakubovich I.S. 2007a, 432 ziehen auch folgende Übersetzungsmöglichkeit für die Textpassage in Betracht: „Whether (you), honorable Telipinu, are gone/going to roam above in heaven among the gods, or in the sea, or in the mountains ...“. Weiter dazu auch Kassian A.S. - Yakubovich I.S. 2007a, 435. Allerdings bezieht sich das 'Durchstreifen' am ehesten auf die Jagd, zudem wird diese Deutung durch die Stellung von mān im ersten er beiden zusammengefassten Kola nicht nahegelegt.",
+"T7": "Nach Hoffner H.A – Melchert H.C. 2008a, 395 ist kinuna 'jetzt aber' im Junghethitischen nicht mehr analysierbar.",
+"T8": "Freu J. - Mazoyer M. 2008a, 293 übersetzt die Kollokation als Genitivverbindung.",
+"T9": "Funktionsspektrum von -ške-.",
+"T10": "Das CHD Š, 153b übersetzt: „Be completely satisfied with (the offerings)“.",
+"T11": "Funktionsspektrum von -ške-.",
+"T12": "Zur Phraseologie von ištamanan lag- vgl. Dardano P. 2014a.",
+"T13": "Das CHD P, 222b übersetzt: „Only in the land of Ḫatti are you, my god, and the temples considered important“. Allerdings legt die Setzung des Pronomens =tta nahe, dass DINGIR-LIM-YA 'mein Gott' tatsächlich erwartungsgemäß eine Apposition darstellt. Problematisch bleibt bei dann aber wiederum die Fokussierung É{MEŠ} DINGIR{MEŠ} 'Tempel' durch Ù, die inhaltlich nicht sehr sinnvoll erscheint.",
+"T14": "Das CHD P, 222b übersetzt anders mit Bezug auf die Tempel (und nicht, wie hier, auf den vorgenannten Sachverhalt): „In no other land do they exist“.",
+"T15": "Vorhanden in Exemplar B.",
+"T16": "Die hethitische Wortstellung verlangt eine depiktive Interpretation („in reinem und heiligen Zustand“) im Gegensatz zu einer adverbiellen (CHD P, 165b) oder attributiven Deutung (CHD P, 222b).",
+"T17": "Freu J. - Mazoyer M. 2008a, 294 übersetzt das Wort als „statue“.",
+"T18": "Ein overter Ausdruck des Dat./Lok. vorhanden.",
+"T19": "tiya- heißt wörtlich 'hinstellen'. CHD P, 280b übersetzt: „established“.",
+"T20": "Ergänzung nach Lebrun R. 1980e, 182. Possessive Funktion wohl ausgedrückt durch -tta.",
+"T21": "Ergänzung nach Lebrun R. 1980e, 182, der allerdings ibid. 186 mit [tes idoles] übersetzt. Possessive Funktion wohl ausgedrückt durch -tta.",
+"T22": "Kassian A.S. - Yakubovich I.S. 2007a, 433 ergänzen hier zu: „T[urn] with benevolence toward [the king, your servant, the queen your maid-servant(?)], the prin[ces your servants(?) and the land of Ḫatti.“",
+"T23": "Ergänzung nach Singer I. 2002c, 55 und Kassian A.S. - Yakubovich I.S. 2007a, 433.",
+"T24": "Zu Bedeutung und Etymologie vgl. Rieken 2006.",
+"T25": "Anders Kassian A.S. - Yakubovich I.S. 2007a, 433f.: „Give them (power of) hearing(?) and understanding(?)!“",
+"T26": "Die Übersetzung basiert auf dem Determinativ {d} in {d.GIŠ}TUKUL.",
+"T27": "Lebrun R. 1980e, 186 und CHD L-N, 204a ergänzen hier a[rḫa uiya?] und übersetzen „[fais sortir]“ bzw. „[drive] o[ut]“.",
+"T28": "Lexikalisch etwas abweichend Singer I. 2002c, 55 („quarreling and at odds“) und Kassian A.S. - Yakubovich I.S. 2007a, 434 („arrogant (and) rebellious(?)“).",
+"T29": "Die Übersetzung richtet sich hier nach der syntaktisch korrekten Form kuieš in Manuskript B.",
+"T30": "Doppelt ausgedrückt durch -šmaš und -KUNU.",
+"T31": "Possessive Funktion ausgedrückt durch -šmaš.",
+"T32": "CHD Š, 167a schlägt eine Übersetzung mit „they began to seek to take“ vor.",
+"T33": "Form im Plural.",
+"T34": "Possessive Funktion ausgedrückt durch -z(a)."
+}
+}

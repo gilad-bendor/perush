@@ -1,0 +1,1978 @@
+{
+"kind": "GEBET",
+"cth": "CTH 373",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 373 (TX 2017-12-11, TRde 2017-09-13)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+},
+{
+"id": "§ 6'",
+"title": "§ 6'",
+"hl": ""
+},
+{
+"id": "§ 7'",
+"title": "§ 7'",
+"hl": ""
+},
+{
+"id": "§ 8'",
+"title": "§ 8'",
+"hl": ""
+},
+{
+"id": "§ 9'",
+"title": "§ 9'",
+"hl": ""
+},
+{
+"id": "§ 10'",
+"title": "§ 10'",
+"hl": ""
+},
+{
+"id": "§ 11'",
+"title": "§ 11'",
+"hl": ""
+},
+{
+"id": "§ 12'",
+"title": "§ 12'",
+"hl": ""
+},
+{
+"id": "§ 13'",
+"title": "§ 13'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "n[u ... ]1",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1'",
+"n[u ... ] x [ ... ] x [ … ]"
+]
+],
+"tr": "U[nd ... ].",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "kwi[š=še]=ššan DINGIR-uš ḫatuggā-[ … ]-a šāet",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2'",
+"ku-i[š-še-e]š-ša-an DINGIR-⸢uš?⸣ ḫa-⸢tu-ug-ga-a?⸣-[ _ ] x x-⸢a?⸣ ša-a-⸢et⸣"
+]
+],
+"tr": "D[er] Gott, der [ihm] schrecklich [ ... ] zürnte,",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "n[u=z(a)=kan … ] dam[a]tta naiš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2'",
+"n[u-za-kán … ] da-m[a-a]t2-ta na-iš"
+]
+],
+"tr": "(er) hat [seine Augen zur Seite] woan[d]ershin gewendet.1",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu ANA {m}kan(tuzi)li iyauwa UL pāi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3'",
+"nu A-NA {m}kán-li i-ya-u-wa Ú-UL pa-⸢a-i⸣"
+]
+],
+"tr": "Dem Kantuzili2 (über)gibt3 er nicht das Handeln4.",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu=ššan DINGIR-u[š … ] mān=[aš t]aknī",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3'",
+"⸢nu-uš⸣-ša-an DINGIR-u[š … ] ma-a-n[a-aš t]ák-ni-i"
+]
+],
+"tr": "[Sei es], dass [jener] Gott (sich) [im Himmel] (befindet), oder dass er (sich) in der [E]rde (befindet),",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1'",
+"hl": "",
+"master": "zig=a {d}UTU-uš katti=ši paiši",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4'",
+"zi-ga {d}UTU-uš kat-ti-ši pa-i-ši"
+]
+],
+"tr": "DU aber, Sonnengott, gehst zu ihm.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu īt apedani ANA DINGIR-YA tēt",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4'",
+"nu i-it a-pé-da-ni A-NA DINGIR-YA ⸢te-e-et⸣"
+]
+],
+"tr": "Geh (und) sprich zu diesem meinem Gott!",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1'",
+"hl": "",
+"master": "n[u=šši] ŠA {m}kantuzili uttār=šet āppa tarkumiyai",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4'",
+"n[u-uš-ši] ŠA {m}⸢kán⸣-tu-zi-li ut-ta-a-ar-⸢še⸣-et a-ap-pa tar-ku-mi-ya-i¬¬¬"
+]
+],
+"tr": "Übermittle5 [ihm] seine, des Kantuzili, Worte!6",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 2'",
+"hl": "",
+"master": "ammel3 DINGIR-YA kwit=mu=z(a) AMA-YA ḫāšta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6'",
+"am-me-⸢el⸣ DINGIR-YA ku-it-mu-za AMA-YA ḫa-a-aš4-ta"
+]
+],
+"tr": "Mein Gott, was das betrifft, dass meine Mutter mich gebar:",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=mu ammel DINGIR-YA šallanuš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6'",
+"nu-mu am-me-el DINGIR-YA ša-al-la-nu-uš"
+]
+],
+"tr": "du, mein Gott, zogst mich groß.7",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=mu=šša[n … ] išḫiešša=mitt=a zik=pat DINGIR-YA",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6'",
+"nu-mu-uš-ša-[an5 … ] iš-ḫi-⸢eš⸣-ša-mi-it-ta zi-ik-pát DINGIR-YA"
+]
+],
+"tr": "DU8, mein Gott, (bist) [mein Name] und meine (soziale) Bindung9.10",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=mu=kan āššawaš antuḫšaš anda zik=pat [ … ] ḫar(a)pta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 7'",
+"nu-mu-kán a-aš-ša-u-aš an-tu-uḫ-ša-aš an-da zi-ik-pát [ … ] ḫar-ap-ta"
+]
+],
+"tr": "DU[, mein Gott,] hast mich mit guten Menschen verbunden.11",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 2'",
+"hl": "",
+"master": "innarāuwanti=ma=mu pēdi iyauwa zik=pat DINGIR-YA maniyaḫta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 8'",
+"in-na-ra-a-u-wa-⸢an⸣-ti-⸢ma⸣-mu pé-e-di i-⸢ya⸣-u-wa zi-ik-pát DINGIR-YA ma-ni-ya-aḫ-ta"
+]
+],
+"tr": "An einen starken Ort aber hast DU, mein Gott, mein Handeln gelenkt.12",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ] ammel DINGIR-YA {m}kantuzilin tuggaš=taš ištanzanaš=taš ARAD-KA ḫalzaet[ta]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 8'",
+"[ … ] am-me-el DINGIR-YA {m}kán-tu-zi-li-in tu-ug-ga-aš-ta-aš iš-ta-an-za-na-aš-ta-aš ARAD-KA ḫal-za-et-[ta]"
+],
+[
+"B",
+"1'",
+"[ ... ] ⸢ARAD⸣-[KA … ]"
+]
+],
+"tr": "Mein Gott, du ha[st mich], den Kantuzili, zu deinem Diener, (Diener) deines Körpers (und) deiner Seele ernannt.13",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=z(a) DUMU-annaz kwit ŠA DINGIR-YA duddumar natta šākḫi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10'",
+"nu-za DUMU-an-na-⸢az⸣ ku-⸢it⸣ ŠA DINGIR-YA du-ud-du-mar na-at-⸢ta⸣ ša-a-ak-ḫi"
+],
+[
+"B",
+"2'",
+"[ ... na]-at-[ta … ]"
+]
+],
+"tr": "Welche Gnade meines Gottes kenne ich sei[t (meiner) K]indheit nicht?14",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 2'",
+"hl": "",
+"master": "n=at U[L] ganešm[i]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10'",
+"na-at ⸢Ú⸣-[UL] ⸢ga-ne-eš⸣-m[i]¬¬¬"
+],
+[
+"B",
+"2'",
+"[ ... ]"
+]
+],
+"tr": "Erkenn[e] ich sie ni[cht] an?",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 3'",
+"hl": "",
+"master": "kwit=a6 imma miešḫati",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 11'",
+"ku-⸢i⸣-ta im-ma mi-eš-ḫa-ti"
+],
+[
+"B",
+"3'",
+"[ ... mi-eš-ḫ]a-t[i]"
+]
+],
+"tr": "Was aber gar das betrifft, dass ich gedieh:15",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu=z(a)=(š)ta ŠA DINGIR-YA duddumar ḫattata ḫūmanta šakinun",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 12'",
+"nu-za-⸢ta⸣ ŠA DINGIR-YA du-ud-du-mar ḫa-at-ta-ta ḫu-u-ma-an-ta ⸢ša⸣-ki-n[u]-un"
+],
+[
+"B",
+"3'",
+"[ ... ] ¬¬¬"
+]
+],
+"tr": "Ich habe meines Gottes Gnade und Weisheit in allem kund getan.",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu ANA DINGIR-YA UL kuššanka linkun",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 12'",
+"nu ⸢A!?-NA⸣ DINGIR-YA Ú-UL7 ku-uš-ša-an-ka li-in-ku-un"
+],
+[
+"B",
+"4'",
+"[ ... li-i]n-ku-u[n]"
+]
+],
+"tr": "Niemals habe ich bei meinem Gott einen Meineid geleistet.16",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 3'",
+"hl": "",
+"master": "lingainn=a=š[t]a UL kuššanka šarraḫḫat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 12'",
+"li-in-⸢ga⸣-in-na-aš-[t]a Ú-UL ku-uš-ša-an-ka šar-ra-aḫ-ḫa-at"
+],
+[
+"B",
+"4'",
+"[ ... ]"
+]
+],
+"tr": "Einen Eid habe ich auch niemals verletzt.17",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 3'",
+"hl": "",
+"master": "šiuni=mi=ma=mu kwit šuppi adanna natta ara",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 13'",
+"ši-ú-ni-mi-ma-mu ku-it šu-up-pí ⸢a⸣-da-an-na na-at-ta a-ra"
+],
+[
+"B",
+"5'",
+"[ ... n]a-at-[ta _ _ ]"
+]
+],
+"tr": "Was aber von dem meinem Gott Heiligen mir nicht zu essen erlaubt (ist),18",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 3'",
+"hl": "",
+"master": "n=at UL kuššanka edun",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 13'",
+"na-at ⸢Ú-UL⸣ ku-uš-ša-an-ka e-du-un"
+],
+[
+"B",
+"5'",
+"[ ... ]"
+]
+],
+"tr": "das habe ich niemals gegessen.",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu=z(a) tuekka(n)=man natta papraḫḫun",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 14'",
+"nu-za tu-ek-kam-ma-an na-at-ta pa-ap-ra-aḫ-ḫu-⸢un⸣¬¬¬"
+],
+[
+"B",
+"6'",
+"[ ... pa-ap-ra]-aḫ-ḫu-u[n]"
+]
+],
+"tr": "Ich habe mir meinen Körper nicht verunreinigt!19",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 4'",
+"hl": "",
+"master": "GU4-un=a=šta8 ḫāliaz āppa UL kuššanka karšun",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 15'",
+"GU4-⸢un⸣-aš-ta ḫa-a-li-az a-ap-pa Ú-UL ku-uš-ša-an-ka kar-šu-un"
+],
+[
+"B",
+"7'",
+"[ ... na-at-t]a ku-u[š-ša-an-ka _ _ _ ]"
+]
+],
+"tr": "Ein Rind aber20 habe ich nie von seiner Hürde wieder getrennt.21",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 4'",
+"hl": "",
+"master": "UDU-un<n>=a=šta ašaunaz EGIR-pa KI.MIN",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 15'",
+"UDU-un-<na->aš!?9-ta a-ša-ú-na-az EGIR-pa KI.MIN"
+],
+[
+"B",
+"7'",
+"[ ... ]"
+]
+],
+"tr": "Auch ein Schaf von seinem Pferch wieder ditto.",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 4'",
+"hl": "",
+"master": "NINDA-an=z(a) wemiyanun",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 16'",
+"NINDA-an-za ú-e-mi-ya-nu-un"
+],
+[
+"B",
+"8'",
+"[ ... ]"
+]
+],
+"tr": "Brot habe ich für mich gefunden",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 4'",
+"hl": "",
+"master": "n=an=z(a) AḪITI=YA natta kuwapikki edun",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 16'",
+"na-an-za A-ḪI-TI-YA na-at-ta ku-ua-pí-ik-ki e-du-un"
+],
+[
+"B",
+"8'",
+"[ ... ]"
+]
+],
+"tr": "und habe es ich niemals für mich allein gegessen.",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 4'",
+"hl": "",
+"master": "wātar=ma=z wemiya<nun>",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 16'",
+"wa-a-tar-ma-az ú-e-mi-ya<-nu-un>"
+],
+[
+"B",
+"8'",
+"[wa-a-tar-m]a-az NINDA ⸢ú⸣-[e-mi-ya-nu-un]"
+]
+],
+"tr": "Wasser aber22 habe ich für mich gefunden",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 4'",
+"hl": "",
+"master": "n=at AḪITI=YA UL kuwapikki ekun",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 17'",
+"na-at A-ḪI-TI-YA Ú-UL ku-wa-pí-ik-ki e-⸢ku⸣-un"
+],
+[
+"B",
+"8'",
+"[ ... ] ¬¬¬"
+]
+],
+"tr": "und habe ich es niemals für mich allein getrunken.23",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 4'",
+"hl": "",
+"master": "kinun=a=man mān lazziaḫḫat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 17'",
+"ki-nu-na-ma-an ma-a-an la-az-zi-aḫ-ḫa-at"
+],
+[
+"B",
+"9'",
+"[ ... la-az-zi-aḫ-ḫa-a]t"
+]
+],
+"tr": "Wenn ich aber jetzt gesunden würde,",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu tuel šiunaš uddanta natta SIG5-aḫḫat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs.18'",
+"nu tu-el ši-ú-na-aš ud-da-an-ta na-at-ta SIG5-aḫ-ḫa-at"
+],
+[
+"B",
+"9'",
+"nu tu-el [ … ]"
+]
+],
+"tr": "würde ich da nicht durch dein, des Gottes, Wort gesunden?24",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 4'",
+"hl": "",
+"master": "mā(n)=man innaraḫḫat=ma",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 18'",
+"ma-a-am-ma-an in-na-ra-aḫ-ḫa-at-ma"
+]
+],
+"tr": "Wenn ich kräftig würde,",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu tuēl šiunaš uddanta UL innaraḫḫat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. .18'",
+"nu tu-e-el ši-ú-na-aš ud-da-an-ta Ú-UL in-na-ra-aḫ-ḫa-at ¬¬¬"
+],
+[
+"B",
+"10'",
+"[nu t]u-el ši-ú-[na-aš … ]"
+]
+],
+"tr": "würde ich da nicht durch dein, des Gottes, Wort kräftig?25",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 5'",
+"hl": "",
+"master": "ḫwišwatar=m(u)=apa10 anda ḫingani ḫaminkan",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 20'",
+"ḫu-iš-wa-tar-ma-pa an-da ḫi-in-ga-ni ḫa-mi-in-kán"
+],
+[
+"B",
+"11'",
+"[ ... ḫa]-⸢mi-in-kán⸣"
+]
+],
+"tr": "Das Leben (ist) mir verbunden mit dem Tod.",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 5'",
+"hl": "",
+"master": "ḫingan=a=m(u)=apa anda ḫwišwanni=ya ḫaminkan",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 20'",
+"ḫi-in-ga-na-ma-pa an-da ḫu-iš-wa-an-ni-ya ḫa-mi-in-kán"
+],
+[
+"B",
+"11'",
+"⸢ḫi⸣-i[n-ga-na-ma-pa … ]"
+]
+],
+"tr": "Der Tod aber (ist) mir auch mit dem Leben verbunden.26",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 5'",
+"hl": "",
+"master": "dandukišnaš=a DUMU-aš uktūri natta ḫwišwanz(a)",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 21'",
+"da-an-du-ki-iš-na-ša DUMU-aš uk-⸢tu⸣-u-ri na-at-ta ḫu-⸢iš-wa⸣-an-za"
+]
+],
+"tr": "Ein Kind der Sterblichkeit lebt aber nicht ewig.",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 5'",
+"hl": "",
+"master": "ḫwišwannaš UD{ḪI.A}-ŠU kappuwanteš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 21'",
+"ḫu-iš-wa-an-na-aš UD{ḪI.A}-ŠU kap-pu-u-an-te-eš"
+]
+],
+"tr": "Die Tage seines Lebens (sind) gezählt.",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 5'",
+"hl": "",
+"master": "mā(n)=mman dandukišnaš=a DUMU-aš uktūri ḫuw[i]šwanz(a) ēšta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 22'",
+"ma-a-am-ma-an da-an-du-ki-iš-na-ša DUMU-aš uk-tu-u-ri ⸢ḫu-u⸣-[i]š-wa-an-za e-eš-ta"
+]
+],
+"tr": "Wenn aber ein Kind der Sterblichkeit ewig l[e]bte,",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 5'",
+"hl": "",
+"master": "man=ašta mān [a]ntuwaḫḫaš idāluwa inan arta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 22'",
+"ma-na-aš-ta ma-a-an [a]n-tu-wa-aḫ-ḫa-aš i-da-a-lu-wa i-na-an ar-ta"
+]
+],
+"tr": "(selbst) wenn ein Übel27 für den [M]enschen, eine Krankheit, bestünde,",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 5'",
+"hl": "",
+"master": "man=at=ši natta kattawatar",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 23'",
+"ma-na-at-⸢ši⸣ na-at-ta kat-ta-wa-tar ¬¬¬"
+]
+],
+"tr": "(dann wäre) das kein Gegenstand der Anklage für ihn.28",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§ 6'",
+"hl": "",
+"master": "[kinun]=a=mu=z(a) ammel11 DINGIR-YA ŠÀ-ŠU ZI-ŠU ḫūmantet kardit kīnuddu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 24'",
+"[ki-nu-n]a-mu-za am-me-el DINGIR-YA ŠÀ-ŠU ZI-ŠU ḫu-u-ma-an-⸢te-et⸣ kar-di-it ki-i-nu-ud-du"
+]
+],
+"tr": "[Jetzt]29 aber soll mein Gott mir sein Innerstes (und) seine Seele offenbaren mit ganzem Herzen!30",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu=mu wašdul=mit [tēdd]u",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 24'",
+"nu-mu wa-aš-du-ul-mi-it [te-e-ed-d]u"
+]
+],
+"tr": "Er soll mir meine Vergehen31 [benenn]en,",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§ 6'",
+"hl": "",
+"master": "n=e=z=(š)an ganešmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 25'",
+"ne-za-an ga-né-eš-mi"
+]
+],
+"tr": "so dass ich sie erkenne!32",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§ 6'",
+"hl": "",
+"master": "naššu=mu DINGIR-YA zašḫeya mēmau",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 25'",
+"na-aš-šu-mu DINGIR-YA za-aš-ḫé-ya me-e-ma-ú"
+]
+],
+"tr": "Entweder soll mein Gott zu mir im Traum sprechen!33",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu=mu=z(a) DINGIR-YA ŠÀ-ŠU kinuddu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 25'",
+"nu-mu-za DINGIR-YA ŠÀ-ŠU ki-nu-ud-du"
+]
+],
+"tr": "Mein Gott soll mir sein Innerstes offenbaren!",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ … wašd]ul=mit tēddu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 26'",
+"[ _ _ wa-aš-d]u-ul-mi-it te-e-ed-du"
+]
+],
+"tr": "Er soll [mir] meine [Vergeh]en benennen,",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§ 6'",
+"hl": "",
+"master": "n=e=z=(š)an ganešmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 26'",
+"ne-za-an ga-né-eš-mi"
+]
+],
+"tr": "so dass ich sie erkenne!",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§ 6'",
+"hl": "",
+"master": "našma=mu {MUNUS}ENSI mēmau",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 26'",
+"na-aš-ma-mu {MUNUS}ENSI me-e-ma-ú"
+]
+],
+"tr": "Oder es soll eine Seherin zu mir sprechen!",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ … Š]A {d}UTU {LÚ}AZU IŠTU {UZU}NÍG.GIG mēmau",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 27'",
+"[ … Š]A {d}UTU {LÚ}AZU IŠ-TU {UZU}NÍG.GIG me-e-ma-ú"
+]
+],
+"tr": "[Oder] ein Orakelpriester [d]es Sonnengottes soll es [mir] aufgrund der Leber sagen!",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu=mu=z(a) DINGIR-YA ḫūmantet kardit [ … ] kīnuddu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 27'",
+"nu-mu-za DINGIR-YA ḫu-u-ma-an-te-et kar-di-it [ … ] ⸢ki-i-nu-ud-du⸣"
+]
+],
+"tr": "Mein Gott soll mir [sein Innerstes (und) seine Seele] offenbaren mit ganzem Herzen!",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu=mu wašdul=mit teddu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 28'",
+"nu-mu wa-aš-du-ul-mi-it te-ed-du"
+]
+],
+"tr": "Er soll mir meine Vergehen benennen,",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§ 6'",
+"hl": "",
+"master": "n=e=z=(š)an ganešmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 28'",
+"ne-za-an ga-né-eš-mi ¬¬¬"
+]
+],
+"tr": "so dass ich sie erkenne!",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … taš]numarr=a12 āppa zik=pat ammel DINGIR-YA piški",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 29'",
+"[ … ta-aš?]-nu-mar-ra a-ap-pa zi-ik-pát am-me-el DINGIR-YA pí-iš-ki ¬¬¬"
+]
+],
+"tr": "[ … ] und [Stär]kung34 gib [mir] zurück, DU, mein Gott!",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§ 8'",
+"hl": "",
+"master": "[ … {LÚ}SIPAD-ŠUN]U13 zik",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 1",
+"[ … {LÚ}SIPAD-ŠU-N]U zi-ik"
+]
+],
+"tr": "[... ih]r [Hirte bist] DU.35",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§ 8'",
+"hl": "",
+"master": "nu=tta ḫūmantiya ḫalukaš=tiš [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 1",
+"nu-ut-ta ḫu-u-ma-an-ti-ya ḫa-lu-ka-aš-ti-⸢iš⸣ [ … ]"
+]
+],
+"tr": "Deine36 Botschaft (ist) [angenehm] für jeden.",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§ 8'",
+"hl": "",
+"master": "[ … ] šāet",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 2",
+"[ … ] ⸢ša⸣-a-et"
+]
+],
+"tr": "[Mein Gott aber, der auf mich] zornig geworden ist",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§ 8'",
+"hl": "",
+"master": "nu=mu=ššan arḫa paškutta",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 2",
+"nu-⸢mu⸣-uš-ša-an ar-ḫa pa!14-⸢aš-ku-ut⸣-ta15"
+]
+],
+"tr": "und der mich vernachlässigt hat,37",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§ 8'",
+"hl": "",
+"master": "āppa=ya=mu=z(a) [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 2",
+"a-ap-pa-ya-mu-za [ … ]"
+]
+],
+"tr": "[der soll sich] auch wieder um mich [kümmern!]",
+"trlang": "DE"
+},
+{
+"n": "59",
+"sec": "§ 8'",
+"hl": "",
+"master": "[nu=mu ḫ]wišnuddu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 3",
+"[nu-mu ḫ]u-⸢iš⸣-nu-ud-du"
+]
+],
+"tr": "[Er soll mich] am Leben erhalten!",
+"trlang": "DE"
+},
+{
+"n": "60",
+"sec": "§ 8'",
+"hl": "",
+"master": "nu=mu kwiš DINGIR-YA inan paiš",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 3",
+"nu-⸢mu⸣ ku-iš DINGIR-YA i-na-an pa-⸢iš⸣"
+]
+],
+"tr": "Mein Gott, der mir (die) Krankheit gegeben hat,",
+"trlang": "DE"
+},
+{
+"n": "61",
+"sec": "§ 8'",
+"hl": "",
+"master": "nu=mu genzu [ … ]16",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 3",
+"nu-mu ge-en-zu [ ... ]"
+]
+],
+"tr": "[soll] mir gegenüber eine gütige Gesinnung [annehmen]!",
+"trlang": "DE"
+},
+{
+"n": "62",
+"sec": "§ 8'",
+"hl": "",
+"master": "[ … in]ani peran tariaḫḫun mali[k]kun",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 4",
+"[ … i-n]a?17-ni pé-ra-an ta-ri-aḫ-ḫu-un ma-li-i[k]-⸢ku⸣-un"
+]
+],
+"tr": "[ … ] vor [Krank]heit bin ich müde geworden38 (und) leide.",
+"trlang": "DE"
+},
+{
+"n": "63",
+"sec": "§ 8'",
+"hl": "",
+"master": "nu=z(a) namma UL taruḫmi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 4",
+"nu-za nam-ma ⸢Ú⸣-UL ⸢tar⸣-uḫ-mi18"
+]
+],
+"tr": "Ich kann (sie, scil. die Krankheit) nicht mehr (aus eigener Kraft) bezwingen.39",
+"trlang": "DE"
+},
+{
+"n": "64",
+"sec": "§ 8'",
+"hl": "",
+"master": "[ ... -]lu māḫḫan arirrišta",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 5",
+"[ ... -]lu ma-a-aḫ-ḫa-an a-ri-ir-ri-iš-ta"
+]
+],
+"tr": "Wie40 er [ ... ] abgeschabt hat,",
+"trlang": "DE"
+},
+{
+"n": "65",
+"sec": "§ 8'",
+"hl": "",
+"master": "nu=m[u ... ]-ki naitta",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 5",
+"nu-m[u] x [ _ _ _ ]-x-⸢ki⸣ na-it-ta ¬¬¬"
+]
+],
+"tr": "hat er m[ir ... ] gewendet41.",
+"trlang": "DE"
+},
+{
+"n": "66",
+"sec": "§ 9'",
+"hl": "",
+"master": "[ ... ] katta namma ešaru",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 6",
+"[ ... ]-x ⸢kat⸣-ta nam-ma ⸢e⸣-ša-ru"
+]
+],
+"tr": "[ ... 42] soll (sich) wieder legen!",
+"trlang": "DE"
+},
+{
+"n": "67",
+"sec": "§ 9'",
+"hl": "",
+"master": "n=at āp[pa ka]rdi=šši madu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 6",
+"na-at a-ap-[pa ka]r-di-iš-ši ma-du"
+]
+],
+"tr": "Er soll wied[er] verlöschen in seinem [He]rzen!",
+"trlang": "DE"
+},
+{
+"n": "68",
+"sec": "§ 9'",
+"hl": "",
+"master": "[ ... ] inanaz [aw]an arḫa namma titnut",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 7",
+"[ ... ] ⸢i-na-na⸣-az [a-wa]-⸢an⸣ ar-⸢ḫa⸣ nam-ma ti-it-nu-ut"
+]
+],
+"tr": "Entferne [ ... ] wieder aus der Krankheit!43",
+"trlang": "DE"
+},
+{
+"n": "69",
+"sec": "§ 9'",
+"hl": "",
+"master": "[{d}UTU-u]š šuwāru mayanz(a) [ŠA {d}SÎ]N Ù {d}NIN.G[AL ... -Š]UNU zik",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 7",
+"[{d}UTU-u]š šu-wa-a-ru ma-ya-an-za [ŠA {d}EN.Z]U Ù {d}NIN.G[AL ... -Š]UNU zi-ik"
+]
+],
+"tr": "[Sonnengot]t, der ganz erwachsene [Sohn von Sî]n und Ning[al] (bist) DU.",
+"trlang": "DE"
+},
+{
+"n": "70",
+"sec": "§ 9'",
+"hl": "",
+"master": "kāš[a=tt]a {m}kantuziliš ARAD-KA [ ... ] ḫalziḫḫun",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 8",
+"ka-a-š[a-at-t]a? {m}kán-tu-zi-li-iš ARAD-KA [ _ _ _ ]19 ḫal-zi-iḫ-ḫu-un"
+]
+],
+"tr": "Ich hier, Kantuzili, dein Diener, habe d[ich ... ] gerufen:",
+"trlang": "DE"
+},
+{
+"n": "71",
+"sec": "§ 9'",
+"hl": "",
+"master": "nu=mu ḫwišnut",
+"words": [],
+"mss": [],
+"tr": "Halte mich am Leben!",
+"trlang": "DE"
+},
+{
+"n": "72",
+"sec": "§ 9'",
+"hl": "",
+"master": "",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 9",
+"nu-⸢mu ḫu-iš-nu-ut?⸣"
+],
+[
+"--",
+"",
+"[nu=ddu]=z(a)=šta k[āša] mēmiškemi"
+],
+[
+"A",
+"Rs. 9",
+"[nu-ud-du]-za-ta k[a-a-ša?] me-e-mi-iš-ke-mi ¬¬¬"
+]
+],
+"tr": "Ich h[ier] sage [dir] (jetzt)44:",
+"trlang": "DE"
+},
+{
+"n": "73",
+"sec": "§ 10'",
+"hl": "",
+"master": "{d}UTU-i20 išḫā=mi kāša=z {m}kan(tuzil)iš DINGIR-YA daššanuškē[mi]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 10",
+"⸢{d}UTU⸣-i iš-ḫa-a-mi ka-a-ša-az {m}kán-iš DINGIR-YA ⸢da-aš-ša⸣-nu-uš-k[e]-⸢e⸣-[mi?]"
+]
+],
+"tr": "Sonnengott,45 mein Herr, ich hier, Kantuzili, stärk[e] für mich meinen Gott (gerade)46.",
+"trlang": "DE"
+},
+{
+"n": "74",
+"sec": "§ 10'",
+"hl": "",
+"master": "[nu=mu DINGI]R-YA ištamašdu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 10",
+"[nu-mu DINGI]R-YA iš-ta-ma-aš-du"
+]
+],
+"tr": "Mein [Got]t soll [mich] hören!",
+"trlang": "DE"
+},
+{
+"n": "75",
+"sec": "§ 10'",
+"hl": "",
+"master": "uk=z(a) niku {m}kan(tuzil)iš ANA DINGIR-YA kwit iyanun",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 11",
+"⸢ú-uk⸣-za ni-ku21 {m}kán-iš A-NA DINGIR-YA ku-it i-ya-nu-un"
+]
+],
+"tr": "Habe ICH, Kan(tuzil)i, meinem Gott, etwas getan?",
+"trlang": "DE"
+},
+{
+"n": "76",
+"sec": "§ 10'",
+"hl": "",
+"master": "nu kwit [waštaḫḫu]n",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 11",
+"nu ku-⸢it⸣ [wa-aš-ta-aḫ-ḫu-u]n"
+]
+],
+"tr": "Worin [hab]e ich [gefrevelt]?47",
+"trlang": "DE"
+},
+{
+"n": "77",
+"sec": "§ 10'",
+"hl": "",
+"master": "šiyuni=mi zik=mu iyaš",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 12",
+"ši-i-ú-ni-mi ⸢zi-ik⸣-mu i-ya-aš"
+]
+],
+"tr": "Mein Gott, DU hast mich gemacht.",
+"trlang": "DE"
+},
+{
+"n": "78",
+"sec": "§ 10'",
+"hl": "",
+"master": "zik=mu šamnāeš",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 12",
+"zi-⸢ik⸣-mu ša-am-na-a-eš"
+]
+],
+"tr": "DU hast mich erschaffen.",
+"trlang": "DE"
+},
+{
+"n": "79",
+"sec": "§ 10'",
+"hl": "",
+"master": "kinun=a=tta {m}k[an(tuzil)iš kwi]t iyanun",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 12",
+"ki-nu-na-at-ta {m}k[án-iš ku-i]t i-ya-nu-un"
+]
+],
+"tr": "Jetzt aber, [wa]s habe ich, K[an(tuzil)i], dir getan?48",
+"trlang": "DE"
+},
+{
+"n": "80",
+"sec": "§ 10'",
+"hl": "",
+"master": "{LÚ}DAM.GÀR-š=a LÚ-aš {d}UTU-i {GIŠ}ēlzi ḫarzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 12",
+"{LÚ}DAM.GÀR-ša ⸢LÚ-aš⸣ {d}UTU-i {GIŠ}e-el-zi ḫar-zi"
+]
+],
+"tr": "Der Kaufmann, der Mensch, hält (vor) dem Sonnengott die Waage,",
+"trlang": "DE"
+},
+{
+"n": "81",
+"sec": "§ 10'",
+"hl": "",
+"master": "{nu} {GIŠ}ēlzi maršanuzz[i]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 13",
+"nu {GIŠ}e-el-zi mar-ša-nu-uz-z[i]"
+]
+],
+"tr": "und er verfälsch[t] die Waage.49",
+"trlang": "DE"
+},
+{
+"n": "82",
+"sec": "§ 10'",
+"hl": "",
+"master": "[ug=a ANA] DINGIR-YA kwit iyanun",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 13",
+"[ú-ga A-NA] DINGIR-YA ku-it i-ya-nu-un ¬¬¬"
+]
+],
+"tr": "[ICH aber,] was habe ich mein[em] Gott getan?50",
+"trlang": "DE"
+},
+{
+"n": "83",
+"sec": "§ 11'",
+"hl": "",
+"master": "nu=mu É-YA inani peran pittuliyaš É-er kišat",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 14",
+"nu-mu É-YA i-na-ni pé-ra-an pít-tu-li-ya-aš É-er ki-ša-at"
+]
+],
+"tr": "Mein Haus ist für mich durch die Krankheit ein Haus der Angst geworden.",
+"trlang": "DE"
+},
+{
+"n": "84",
+"sec": "§ 11'",
+"hl": "",
+"master": "nu=mu pittuliyai peran ištanzaš=miš tamatta pēdi zappiškezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 14",
+"nu-mu pít-tu-li-ya-i pé-ra-an iš-ta-an-za-aš-mi-iš ta-ma-at-ta pé-e-di za-ap-pí-iš-ke-ez-zi"
+]
+],
+"tr": "Vor Angst driftet mir meine Seele an einen anderen Ort.51",
+"trlang": "DE"
+},
+{
+"n": "85",
+"sec": "§ 11'",
+"hl": "",
+"master": "nu MU-ti mieniyaš armalaš maḫḫan",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 15",
+"nu MU-ti mi-e-ni-ya-aš ar-ma-la-aš ma-aḫ-ḫa-an"
+]
+],
+"tr": "Wie (einer, der) krank (ist) für den Zeitraum des (ganzen) Jahres,",
+"trlang": "DE"
+},
+{
+"n": "86",
+"sec": "§ 11'",
+"hl": "",
+"master": "nu=z(a) ūkk=a QATAMMA kišḫat",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 16",
+"nu-za ú-uk-ka QA-TAM-MA ki-iš-ḫa-at"
+]
+],
+"tr": "ebenso bin auch ICH geworden.",
+"trlang": "DE"
+},
+{
+"n": "87",
+"sec": "§ 11'",
+"hl": "",
+"master": "kinun=a=mu=ššan inan pittuliyašš=a makkēšta",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 16",
+"ki-nu-na-mu-uš-ša-an i-na-an pít-tu-li-ya-aš-ša ma-ak-ke-e-eš-⸢ta⸣"
+]
+],
+"tr": "Jetzt aber sind mir Krankheit und Angst (zu) viel geworden.",
+"trlang": "DE"
+},
+{
+"n": "88",
+"sec": "§ 11'",
+"hl": "",
+"master": "n=at šiyuni=mi tuk mēmiškemi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 17",
+"na-at ši-i-ú-ni-mi tu-uk me-e-mi-iš-ke-mi ¬¬¬"
+]
+],
+"tr": "Mein Gott, ich sage es DIR (jetzt)52.",
+"trlang": "DE"
+},
+{
+"n": "89",
+"sec": "§ 12'",
+"hl": "",
+"master": "išpanti=mu=ššan22 šašti=mi šānezziš tešḫaš natta ēpzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 18",
+"iš-pa-an-ti-mu-uš-ša-an ša-aš-ti-mi ša-a-ne-ez-zi-iš te-eš-ḫa-aš ⸢na⸣-at-ta e-ep-⸢zi⸣"
+]
+],
+"tr": "In der Nacht ergreift mich in meinem Bett kein angenehmer Traum.",
+"trlang": "DE"
+},
+{
+"n": "90",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu=mu=ššan šēr aššul natta išduwari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 19",
+"nu-mu-uš-ša-an še-e-er aš-šu-ul na-at-ta iš-du-wa-ri"
+]
+],
+"tr": "Für mich wird Gutes nicht offenbar.",
+"trlang": "DE"
+},
+{
+"n": "91",
+"sec": "§ 12'",
+"hl": "",
+"master": "kinun=a=m(u)=apa [DINGIR-Y]A innarau[w]ār Ù {d}LAMMA anda tūriya",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 19",
+"ki-nu-na-ma-pa [DINGIR-Y]A in-na-ra-⸢u⸣-[wa]-a-ar Ù {d}LAMMA an-da tu-u-ri-ya"
+]
+],
+"tr": "-- Jetzt aber spanne, [mei]n [Gott], für mich (deine) Kraft und die Schutzgottheit ein!53",
+"trlang": "DE"
+},
+{
+"n": "92",
+"sec": "§ 12'",
+"hl": "",
+"master": "mān=mu=kan annaz=ma karta[z k]ī inan gul(a)šta",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 20",
+"⸢ma⸣-a-an-mu-kán an-na-az-ma kar-ta-a[z k]i-⸢i⸣ i-na-an gul-aš-ta"
+]
+],
+"tr": "-- Ob du mir vom Mutterleib an diese Krankheit (fest)geschrieben54 hast,",
+"trlang": "DE"
+},
+{
+"n": "93",
+"sec": "§ 12'",
+"hl": "",
+"master": "ug=a=at=z(a) āppa {MUNUS}ENSI-ta natta kuššanka punuššun",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 21",
+"ú-ga-at-za a-ap-pa {MUNUS}ENSI-ta na-at-ta ku-uš-ša-an-ka ⸢pu⸣-nu-⸢uš⸣-šu-un"
+]
+],
+"tr": "-- habe ICH aber (denn) niemals eine Seherin im Gegenzug befragt?55",
+"trlang": "DE"
+},
+{
+"n": "94",
+"sec": "§ 13'",
+"hl": "",
+"master": "kinun=a23 šiuni=mi peran tuwaddu ḫalziššaḫḫi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 22",
+"ki-nu-na ši-ú-ni-mi pé-ra-an tu-wa-ad-du ḫal-zi-iš-ša-aḫ-ḫi"
+]
+],
+"tr": "-- Jetzt aber rufe ich vor meinem Gott 'Gnade!' aus.56",
+"trlang": "DE"
+},
+{
+"n": "95",
+"sec": "§ 13'",
+"hl": "",
+"master": "nu=mu DINGIR-YA ištama[š]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 22",
+"nu-mu DINGIR-YA iš-ta-ma-a[š]"
+]
+],
+"tr": "-- Und du, mein Gott, hör[e] mich!",
+"trlang": "DE"
+},
+{
+"n": "96",
+"sec": "§ 13'",
+"hl": "",
+"master": "[nu=m]u LUGAL-an āški DINGIR-YA UL aššanuwandan anduḫšan lē iššatti",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 22",
+"[nu-m]u LUGAL-an a-aš-ki DINGIR-YA ⸢Ú-UL⸣ aš-ša-nu-wa-an-da-an an-du-uḫ-ša-an le-e iš-ša-at-ti"
+]
+],
+"tr": "-- Mein Gott, mache [m]ich am Königstor57 nicht mehr zu einem nicht gut gestellten58 Menschen!",
+"trlang": "DE"
+},
+{
+"n": "97",
+"sec": "§ 13'",
+"hl": "",
+"master": "nu=mu da[nduk]išnaš DUMU-li peran šā[kl]i(n)=man lē GÙB-laḫḫiškeši",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 23",
+"nu-mu da-a[n-du-k]i-iš-na-aš DUMU-li pé-ra-an ša-a-a[k-l]i-ma-an le-⸢e GÙB-la-aḫ⸣-ḫi-iš-ke-ši"
+]
+],
+"tr": "-- Lasse59 mir vor einem Kind der Ste[rblich]keit mein Re[ch]t60 nicht mehr erfolglos sein!",
+"trlang": "DE"
+},
+{
+"n": "98",
+"sec": "§ 13'",
+"hl": "",
+"master": "āššu kwiuš iššaḫ[ḫun]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 24",
+"a-aš-šu ku-i-uš iš-ša-aḫ-[ḫu-un]"
+]
+],
+"tr": "-- Welche ich gut behandel[t habe],",
+"trlang": "DE"
+},
+{
+"n": "99",
+"sec": "§ 13'",
+"hl": "",
+"master": "[nu] ḫwišnuzzi UL kwišk[i]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 24",
+"[nu] ḫu-iš-nu-uz-zi ⸢Ú⸣-UL ku-iš-k[i]"
+]
+],
+"tr": "-- keine[r] (davon) hält (mich) am Leben.",
+"trlang": "DE"
+},
+{
+"n": "100",
+"sec": "§ 13'",
+"hl": "",
+"master": "[nu=m]u DINGIR-YA [ ... ]-zi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 25",
+"[nu-m]u? DINGIR-⸢YA?⸣ [ ... ] x [ ... ]-x-⸢zi?⸣"
+]
+],
+"tr": "-- [ ... ] mir, mein Gott, [ ... ]t.",
+"trlang": "DE"
+},
+{
+"n": "101",
+"sec": "§ 13'",
+"hl": "",
+"master": "annaš=miš=a=mu [ ... NU.GÁ]L",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 25",
+"an-na-aš-mi-ša-mu [ _ _ NU.GÁ]L?"
+]
+],
+"tr": "-- Meine Mutter aber [ist] mir [nicht vorhand]en.",
+"trlang": "DE"
+},
+{
+"n": "102",
+"sec": "§ 13'",
+"hl": "",
+"master": "[zi]k=pat=mu=z[(a) … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 26",
+"[zi-i]k-⸢pát-mu⸣-z[a … ]"
+]
+],
+"tr": "-- [D]U aber [bist] mir [ ... ].61",
+"trlang": "DE"
+},
+{
+"n": "103",
+"sec": "§ 13'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 26",
+"[ ... ]-x"
+]
+],
+"tr": "",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1':1": "Vs. 1'-5': Parallele in KUB 31.127+ Vs. II 7-15 (CTH 372).",
+"§ 1':2": "Die Lücke ist nach Fotokollation etwas weniger breit als in der Autographie dargestellt.",
+"§ 1':T1": "Görke S. 2000a, 105 verweist hierzu auf die fast wörtliche Übereinstimmung zwischen dem hethitischen und babylonischen Text.",
+"§ 1':T2": "Für die (unsichere) Identifikation des Kantuzili mit „Kantuzili, dem Priester“, Sohn Arnuwandas und Ašmunikals, s. jüngst Schwemer D. 2015a, 351 mit weiterführender Literatur.",
+"§ 1':T3": "Von García Trabazo J.V. 2002a, 277 (Lebrun R. 1980e, 115 folgend) als 'communica' interpretiert.",
+"§ 1':T4": "Bei den Verbalsubstantiva mit Schwund von auslautendem -r handelt es sich mit Melchert H.C. 1988c, 226 um Archaismen. Ob sie auch kollektivische Funktion besitzen, ist nicht klar.",
+"§ 1':T5": "Entgegen García Trabazo J.V. 2002a, 277 ist in der Bedeutung 'übermitteln' das Präverb āppa schon enthalten.",
+"§ 1':T6": "Güterbock H.G. 1978b, 228 (basierend auf Güterbock H.G. 1958a, 242b) erläutert hierzu: „Der Sonnengott wird gebeten, dieses (scil. persönliche Gebet) dem persönlichen Gott des Beters zu übermitteln. Während sowohl die Vorstellung vom persönlichen Gott wie auch das Motiv der Fürsprache in Babylonien bekannt ist, wird man dort schwerlich den Fall finden, dass der große Šamaš gebeten wird, den persönlichen Gott aufzusuchen“.",
+"§ 2':3": "Vs. 6'-10': Parallele mit Abweichungen in KUB 31.127+ Vs. II 16-24 (CTH 372).",
+"§ 2':4": "Zeichen über Rasur geschrieben.",
+"§ 2':5": "nu-mu über Rasur geschrieben.",
+"§ 2':T7": "Eichner H. 1975c, 125 legt eine semantische Interpretation von kwit zugrunde: „O mein Gott, nachdem meine Mutter mich geboren hatte, hast du, mein Gott, mich großgezogen“.",
+"§ 2':T8": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens oder die zusätzliche Anfügung von -pat ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"§ 2':T9": "Eichner H. 1975c, 125 und Görke S. 2000a, 43 folgend ist hier išḫiešša(r) als 'Band, Bindung' aufgefasst. Anders Schwemer D. 2015a, 358, der auf akk. riksu 'Bindung' verweist, das auch eine metonymische Bedeutung des 'In-Ordnung-Haltens, In-den-geregelten-Bahnen-Haltens' besitzt.",
+"§ 2':T10": "Görke S. 2000a, 107 verweist auf eine babylonische Entsprechung dieses Kolons.",
+"§ 2':T11": "Zu ḫarp- in der Bedeutung 'associate with' vgl. Melchert H.C. 2010e, 182. Anders Lebrun R. 1980e, 115 und García Trabazo J.V. 2002a, 277.",
+"§ 2':T12": "Eichner H. 1975c, 125 übersetzt weiter „und hast mir das Handeln an machtvoller Stätte verliehen“. Görke S. 2000a, 47 verweist indessen auf die gesellschaftliche Position, aus der heraus der Betende handeln kann.",
+"§ 2':T13": "Görke S. 2000a, 43 fasst das Verb anders auf: „Kantuzili, den Diener deiner Person und deiner Seele, hast du gerufen.“",
+"§ 2':T14": "Der Satz findet unterschiedliche Beurteilungen in der Sekundärliteratur: Singer I. 2002c, 32 und García Trabazo J.V. 2002a, 278f. lesen wie Lebrun R. 1980e, 112 n=at (statt natta) und übersetzen dementsprechend den Satz nicht als rhetorische Frage. Wie hier auch HED K, 43 und Schwemer D. 2015a, 356 (ibid. 358 ausführlicher Kommentar). Görke 2000a, 107 verweist auf eine Parallelstelle in einem babylonischen Šamaš-Hymnus.",
+"§ 3':6": "Vs. 11'-14': Parallele in KUB 31.127+ Vs. II 27-33 (CTH 372) mit einer Abweichung in der letzten Zeile.",
+"§ 3':7": "Zeichen über Rasur geschrieben.",
+"§ 3':T15": "Hier weichen alle Übersetzungen voneinander ab: Eichner H. 1975c, 135 „Und als ich das Erwachsenenalter erreicht hatte“, Lebrun R. 1980e, 115 „de plus, après mon naissance“; Görke S. 2000a, 43 „Je älter ich aber wurde“; CHD L-N, 115a „even when I grew“; Singer I. 2002c, 32 „the more I grew“; Schwemer D. 2015a, 356 „And ever since growing up“ (mit Kommentar ibid. 358).",
+"§ 3':T16": "Güterbock H.G. 1974d, 325f. stellt die hier beginnende Textpassage (Kola 19-29) dem von Lambert W.G. 1974a, 278ff. behandelten akkadischen Gebet gegenüber.",
+"§ 3':T17": "Schwemer D. 2015a, 358 verweist hierfür auf die beiden verschiedenen Arten des mesopotamischen Eides (den assertierenden Eid und das Versprechen).",
+"§ 3':T18": "Eichner H. 1975c, 135 fasst šiuni=mi als Vokativ auf: „Auch habe ich, mein Gott, Reines, das mir zu essen nicht erlaubt ist“.",
+"§ 3':T19": "Görke S. 2000a, 43 stellt hier einen kausalen Konnex zu den beiden vorangegangen Kola her: „habe ich (so) nicht verunreinigt“.",
+"§ 4':8": "Vs. 15'-19': Parallele mit Abweichungen in KUB 31.127+ Vs. II 34-42 (CTH 372).",
+"§ 4':9": "Zeichen über Rasur geschrieben.",
+"§ 4':T20": "Segmentierung -a=šta wegen Topikwechsel, vgl. dazu Rieken E. 2000a.",
+"§ 4':T21": "Lambert W.G. 1974a, 276 verweist auf eine babylonische Vergleichpassage der Kola 24-29.",
+"§ 4':T22": "Die Verallgemeinerung der Fokuspartikel -ma auch auf die Position nach Konsonant weist auf nachalthethitisches Alter des Textes. Die funktionsgleiche nicht-geminierende Partikel -a wird später auf den Gebrauch nach unabhängigen Personalpronomina und kinun=a zurückgedrängt, vgl. Hoffner H.A. – Melchert H.C. 2008a, 395. Dieser mittelhethitische Text zeigt in den meisten Belegen noch topikalisierendes nicht-geminierendes -a nach Konsonant auf, so z.B. ḫingan=a=m(u)=apa in KUB 30.10 Vs. 20', dandukišnaš=a in KUB 30.10 Vs. 21' und annaš=miš=a=mu KUB 30.10 Rs. 25. Dazu vgl. auch Schwemer D. 2015a, 351.",
+"§ 4':T23": "Zur Übersetzung von akk. A-ḪI-TI-YA s. Güterbock H.G. 1974d, 325 Anm. 10.",
+"§ 4':T24": "Hier und im Folgekolon ist formal nicht klar, ob es sich um einen Irrealis der Gegenwart oder der Vergangenheit handelt (vgl. Hoffner H.A. – H.C. 2008a, 422f.). Der Irrealis der Gegenwart ist hier wegen kinun=a gewählt. In anderen Übersetzungen finden sich folgende Lösungen: Eichner H. 1975c, 135 übersetzt „Wenn ich jetzt gesundete, würde ich da nicht auf dein göttliches Geheiß gesundet sein?“. CHD L-N, 51b liest kinuna=ma=an man und übersetzt dementsprechend die Protasis mit „If I were to recover now“, die Apodosis weicht nicht ab: „would I not have recovered of your divine word?“ bzw. Hoffner H.A. – Melchert H.C. 2008a, 245: „Did I not prosper by your word, my god?“ mit Genitiv in Vokativfunktion.",
+"§ 4':T25": "Eichner H. 1975c, 135 übersetzt: „Und wenn ich kraftvoll würde, wäre ich da nicht auf dein göttliches Geheiß kraftvoll geworden?“.",
+"§ 5':10": "Vs. 20'-23': Parallele mit Abweichungen in KUB 31.127+ Vs. II 43-50 (CTH 372).",
+"§ 5':T26": "Metcalf C. 2011a, 7ff. konnte zeigen, dass KUB 30.10 Vs. 20'-23' auf eine sumerische Vorlage zurückgeht.",
+"§ 5':T27": "Form im Plural.",
+"§ 5':T28": "Lebrun R. 1980e, 116, Görke S. 2000a, 43, Hoffner H.A. – Melchert H.C. 2008a, 343, u.a. übersetzen hier eine rhetorische Frage „Wouldn't it be a grievance for him?“, wohingegen andere wie z.B. Schwemer D. 2015a, 356 die Übersetzung „it would not be a grievance for him“ wählen. Metcalf C. 2011a, 7ff., der die sumerische Vorlage von KUB 30.10 Vs. 20'-23' (Kola 34-40) nachweisen konnte, argumentiert zugunsten der zweiten Übersetzungsvariante: „If a man lived for all time, an evil (force?), an unpleasant thing could happen – it would not harm the man“.",
+"§ 6':11": "Vs. 24'-28': Parallele in KUB 31.127+ Vs. II 51-58 (CTH 372).",
+"§ 6':T29": "Metcalf C. 2011a, 9 hat auch für KUB 30.10 Vs 24'-28' (Kola 41-52) nachweisen können, dass es sich um eine Passage mit sumerischer Vorlage handelt. Ausführlich dazu Metcalf C. 2015a.",
+"§ 6':T30": "Hier weichen die Übersetzungen sehr stark voneinander ab. Lebrun R. 1980e, 116 übersetzt „Que mon dieu m'ouvre [maintenant] sincèrement son coeur (et) son âme“, während Singer I. 2002c, 32 und mit ihm Schwemer D. 2015a, 356 die Bezüge anders interpretiert und wie folgt übersetzt: „[Now] may my god open his innermost soul to me with all his heart“.",
+"§ 6':T31": "Die Form wašdul ist hier Plural, da im Folgesatz mit -e darauf Bezug genommen wird. An sich ist die Form numerusneutral.",
+"§ 6':T32": "Eichner H. 1975c, 136 übersetzt ne-za-an ga-ne-eš-mi jeweils mit „damit ich sie erkenne“, vgl. auch Görke S. 2000a, 44 sowie Metcalf C. 2015a, 45-47 für den Zusammenhang von Erkennung und Anerkennung des vermuteten Vergehens.",
+"§ 6':T33": "Auf eine inhaltiche Entsprechung dieser Textstelle, in der die Offenbarung im Traum erbeten wird, zum Šamaš-Hymnus 64 macht Görke S. 2000a, 109 aufmerksam.",
+"§ 7':12": "Ergänzung des Kolons möglich durch die Parallele in KUB 31.127+ Vs. II 59f. (CTH 372).",
+"§ 7':T34": "García Trabazo J.V. 2002a, 283 ergänzt: [el respeto] y [la fue]rza.",
+"§ 8':13": "Rs. 1-5: Parallele mit Abweichungen in KUB 31.127+ Vs. II 60ff. (CTH 372).",
+"§ 8':14": "Zeichen IZ offenbar über Rasur auf der Tafel.",
+"§ 8':15": "Die entsprechende Passage aus CTH 372 (KUB 31.131 + ABoT 1.44a Vs II 7') weicht hier ab und hat arḫa piššiyaet 'hat verstoßen' statt arḫa paškutta 'vergisst'.",
+"§ 8':16": "Schwemer D. 2015a, 354 ergänzt hier nam-ma da-ad-du.",
+"§ 8':17": "Die Lesung folgt Schwemer D. 2015a, 359: [ú-ga(?) i-n]a-ni pé-ra-an 'wegen der Krankheit' (gegen die Lesung DINGIR-LIM-ni von García Trabazo J.V. 2002a, 282 und auch gegen diejenige von Lebun R. 1980c).",
+"§ 8':18": "Schwemer D. 2015a, 354 liest hier tar-aḫ-mi.",
+"§ 8':T35": "Görke S. 2000a, 103 weist auf den babylonischen Einfluss hin, dem diese Anrede des Sonnengottes unterliegt.",
+"§ 8':T36": "Redundantes -tta in possessiver Funktion bleibt unübersetzt. Anders Schwemer D. 2013a, 107.",
+"§ 8':T37": "Eichner H. 1975c, 137 übersetzt: „und der mich verworfen hat“.",
+"§ 8':T38": "García Trabazo J.V. 2002a, 283 interpretiert ganz anders: „He realizado una invocación en presencia del [di]os“.",
+"§ 8':T39": "Ein anderes Verständnis liegt der Übersetzung von Görke S. 2000a, 44 zugrunde: „Trotz Krankheit habe ich mich angestrengt und abgemüht (?), habe aber noch keinen Erfolg.“ peran hat allerdings eher kausale als konzessive Bedeutung.",
+"§ 8':T40": "Stellungsbedingt ist hier die Übersetzung von maḫḫan mit komparativischer Lesart der temporalen vorzuziehen (mit Singer I. 2002c, 32 gegen Schwemer D. 2015a, 356).",
+"§ 8':T41": "Zur Interpretation als 3.Sg. vgl. CHD L-N, 349b und Hoffner H.A. – Melchert H.C. 2008a, 223.",
+"§ 9':19": "Schwemer D. 2015a, 354 ergänzt [ki-nu(?)-u]n?.",
+"§ 9':T42": "Wohl '(der) Zorn (der Gottes)' zu ergänzen.",
+"§ 9':T43": "Obwohl sich die Bitte sicher noch an den persönlichen Gott richtet und deshalb eine Verbalform in der 3. Person zu erwarten wäre, steht das Verb in der 2. Person. Möglicherweise ist dies dadurch zustande gekommen, dass im folgenden Kolon wieder der Sonnengott in der 2. Person angesprochen wird.",
+"§ 9':T44": "Funktionsspektrum von -ške-.",
+"§ 10':20": "Rs. 10-13: Parallele mit Abweichungen in KUB 31.127+ Rs. III 1'-7' (CTH 372).",
+"§ 10':21": "Nach Kollation am Foto eher kein Zeichen ku und kein GIŠ wie in der Autographie. Anders Schwemer D. 2015a, 360.",
+"§ 10':T45": "Dieser Paragraph folgt einer akkadischen Vorlage, s Güterbock H.G. 1974d, 326 und Lambert W.G. 1974a, 323f.",
+"§ 10':T46": "Funktionsspektrum von -ške-.",
+"§ 10':T47": "Das CHD L-N, 432b übersetzt die beiden Zeilen wie folgt: „I haven't done something against you, my god, have I, or sinned I in some way, have I?“. Singer I. 2002c, 35: „My god, what have I ever done to you and how have I sinned?“.",
+"§ 10':T48": "Abweichende Lesung und Interpretation bei García Trabazo J.V. 2002a, 285.",
+"§ 10':T49": "Güterbock H.G. 1974d, 323f. verweist auf eine akkadische Vorlage, s. Lambert W.G. 1974a, 278.",
+"§ 10':T50": "Görke S. 2000a, 105-106 verweist hierzu auf die fast wörtliche Übereinstimmung zwischen dem hethitischen und babylonischen Text.",
+"§ 11':T51": "Güterbock H.G. 1974d, 326 weist darauf hin, dass dieses und das vorangegangene Kolon ein Vorbild in einem sumerischen Gebet haben, vgl. Lambert W.G. 1974a, 301.",
+"§ 11':T52": "Funktionsspektrum von -ške-.",
+"§ 12':22": "Rs. 18-21: Parallele in KUB 31.127+ Rs. III 5'-12' (CTH 372).",
+"§ 12':T53": "Zum möglichen akkadischen Hintergrund dieses Ausdrucks s. Schwemer D. 2015a, 360.",
+"§ 12':T54": "Mit dem Verb gulš- 'schreiben, eingravieren' ist {d}Gulša- 'Schicksalsgöttin' etymologisch verwandt. Die {d}Gulša-Göttinnen 'schreiben' das Schicksal eines Menschen (vgl. Haas V. 1994a, 308).",
+"§ 12':T55": "Schwemer D. 2015a, 360f. zu anderen Übersetzungsversuchen, die an die Deutung als rhetorische Frage oder Assertion sowie an das Verständnis von -ta in {MUNUS}ENSI-ta geknüpft sind. Eine überzeugende Interpretation konnte nicht gefunden werden.",
+"§ 13':23": "Rs. 22-26: Parallele in KUB 31.127+ Rs. III 12'-20' (CTH 372).",
+"§ 13':T56": "Dieser Ausruf erinnert an die šigū-Gebetsbeschwörungen, vgl. Görke S. 2000a, 116.",
+"§ 13':T57": "Beim LUGAL-an aška- 'Königstor' handelt es sich um den Ort, an dem Recht gesprochen wurde.",
+"§ 13':T58": "Diese Übersetzung wurde schon von Eichner H. 1975c, 137 vorgeschlagen. Anders etwa Lebrun R. 1980e, 118 („indésirable“).",
+"§ 13':T59": "Inhibitiv als Teil des Funktionsspektrums von -ške-.",
+"§ 13':T60": "Vgl. CHD Š, 46a. Anders Görke S. 2000a, 45, die das Wort mit „Kulthandlungen“ wiedergibt.",
+"§ 13':T61": "Schwemer D. 2015a, 357 ergänzt nach KUB 30.10 Rs. 25-26: „To me, my god, you are like a [fathe]r [ ... ]. I [ha]ve [no] mother, only [yo]u, [my god, you are] to me [like a mother ...“. Lebrun R. 1980e, 118 verzichtet auf die Vergleichspartikel 'wie'.",
+"T1": "Görke S. 2000a, 105 verweist hierzu auf die fast wörtliche Übereinstimmung zwischen dem hethitischen und babylonischen Text.",
+"T2": "Für die (unsichere) Identifikation des Kantuzili mit „Kantuzili, dem Priester“, Sohn Arnuwandas und Ašmunikals, s. jüngst Schwemer D. 2015a, 351 mit weiterführender Literatur.",
+"T3": "Von García Trabazo J.V. 2002a, 277 (Lebrun R. 1980e, 115 folgend) als 'communica' interpretiert.",
+"T4": "Bei den Verbalsubstantiva mit Schwund von auslautendem -r handelt es sich mit Melchert H.C. 1988c, 226 um Archaismen. Ob sie auch kollektivische Funktion besitzen, ist nicht klar.",
+"T5": "Entgegen García Trabazo J.V. 2002a, 277 ist in der Bedeutung 'übermitteln' das Präverb āppa schon enthalten.",
+"T6": "Güterbock H.G. 1978b, 228 (basierend auf Güterbock H.G. 1958a, 242b) erläutert hierzu: „Der Sonnengott wird gebeten, dieses (scil. persönliche Gebet) dem persönlichen Gott des Beters zu übermitteln. Während sowohl die Vorstellung vom persönlichen Gott wie auch das Motiv der Fürsprache in Babylonien bekannt ist, wird man dort schwerlich den Fall finden, dass der große Šamaš gebeten wird, den persönlichen Gott aufzusuchen“.",
+"T7": "Eichner H. 1975c, 125 legt eine semantische Interpretation von kwit zugrunde: „O mein Gott, nachdem meine Mutter mich geboren hatte, hast du, mein Gott, mich großgezogen“.",
+"T8": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens oder die zusätzliche Anfügung von -pat ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"T9": "Eichner H. 1975c, 125 und Görke S. 2000a, 43 folgend ist hier išḫiešša(r) als 'Band, Bindung' aufgefasst. Anders Schwemer D. 2015a, 358, der auf akk. riksu 'Bindung' verweist, das auch eine metonymische Bedeutung des 'In-Ordnung-Haltens, In-den-geregelten-Bahnen-Haltens' besitzt.",
+"T10": "Görke S. 2000a, 107 verweist auf eine babylonische Entsprechung dieses Kolons.",
+"T11": "Zu ḫarp- in der Bedeutung 'associate with' vgl. Melchert H.C. 2010e, 182. Anders Lebrun R. 1980e, 115 und García Trabazo J.V. 2002a, 277.",
+"T12": "Eichner H. 1975c, 125 übersetzt weiter „und hast mir das Handeln an machtvoller Stätte verliehen“. Görke S. 2000a, 47 verweist indessen auf die gesellschaftliche Position, aus der heraus der Betende handeln kann.",
+"T13": "Görke S. 2000a, 43 fasst das Verb anders auf: „Kantuzili, den Diener deiner Person und deiner Seele, hast du gerufen.“",
+"T14": "Der Satz findet unterschiedliche Beurteilungen in der Sekundärliteratur: Singer I. 2002c, 32 und García Trabazo J.V. 2002a, 278f. lesen wie Lebrun R. 1980e, 112 n=at (statt natta) und übersetzen dementsprechend den Satz nicht als rhetorische Frage. Wie hier auch HED K, 43 und Schwemer D. 2015a, 356 (ibid. 358 ausführlicher Kommentar). Görke 2000a, 107 verweist auf eine Parallelstelle in einem babylonischen Šamaš-Hymnus.",
+"T15": "Hier weichen alle Übersetzungen voneinander ab: Eichner H. 1975c, 135 „Und als ich das Erwachsenenalter erreicht hatte“, Lebrun R. 1980e, 115 „de plus, après mon naissance“; Görke S. 2000a, 43 „Je älter ich aber wurde“; CHD L-N, 115a „even when I grew“; Singer I. 2002c, 32 „the more I grew“; Schwemer D. 2015a, 356 „And ever since growing up“ (mit Kommentar ibid. 358).",
+"T16": "Güterbock H.G. 1974d, 325f. stellt die hier beginnende Textpassage (Kola 19-29) dem von Lambert W.G. 1974a, 278ff. behandelten akkadischen Gebet gegenüber.",
+"T17": "Schwemer D. 2015a, 358 verweist hierfür auf die beiden verschiedenen Arten des mesopotamischen Eides (den assertierenden Eid und das Versprechen).",
+"T18": "Eichner H. 1975c, 135 fasst šiuni=mi als Vokativ auf: „Auch habe ich, mein Gott, Reines, das mir zu essen nicht erlaubt ist“.",
+"T19": "Görke S. 2000a, 43 stellt hier einen kausalen Konnex zu den beiden vorangegangen Kola her: „habe ich (so) nicht verunreinigt“.",
+"T20": "Segmentierung -a=šta wegen Topikwechsel, vgl. dazu Rieken E. 2000a.",
+"T21": "Lambert W.G. 1974a, 276 verweist auf eine babylonische Vergleichpassage der Kola 24-29.",
+"T22": "Die Verallgemeinerung der Fokuspartikel -ma auch auf die Position nach Konsonant weist auf nachalthethitisches Alter des Textes. Die funktionsgleiche nicht-geminierende Partikel -a wird später auf den Gebrauch nach unabhängigen Personalpronomina und kinun=a zurückgedrängt, vgl. Hoffner H.A. – Melchert H.C. 2008a, 395. Dieser mittelhethitische Text zeigt in den meisten Belegen noch topikalisierendes nicht-geminierendes -a nach Konsonant auf, so z.B. ḫingan=a=m(u)=apa in KUB 30.10 Vs. 20', dandukišnaš=a in KUB 30.10 Vs. 21' und annaš=miš=a=mu KUB 30.10 Rs. 25. Dazu vgl. auch Schwemer D. 2015a, 351.",
+"T23": "Zur Übersetzung von akk. A-ḪI-TI-YA s. Güterbock H.G. 1974d, 325 Anm. 10.",
+"T24": "Hier und im Folgekolon ist formal nicht klar, ob es sich um einen Irrealis der Gegenwart oder der Vergangenheit handelt (vgl. Hoffner H.A. – H.C. 2008a, 422f.). Der Irrealis der Gegenwart ist hier wegen kinun=a gewählt. In anderen Übersetzungen finden sich folgende Lösungen: Eichner H. 1975c, 135 übersetzt „Wenn ich jetzt gesundete, würde ich da nicht auf dein göttliches Geheiß gesundet sein?“. CHD L-N, 51b liest kinuna=ma=an man und übersetzt dementsprechend die Protasis mit „If I were to recover now“, die Apodosis weicht nicht ab: „would I not have recovered of your divine word?“ bzw. Hoffner H.A. – Melchert H.C. 2008a, 245: „Did I not prosper by your word, my god?“ mit Genitiv in Vokativfunktion.",
+"T25": "Eichner H. 1975c, 135 übersetzt: „Und wenn ich kraftvoll würde, wäre ich da nicht auf dein göttliches Geheiß kraftvoll geworden?“.",
+"T26": "Metcalf C. 2011a, 7ff. konnte zeigen, dass KUB 30.10 Vs. 20'-23' auf eine sumerische Vorlage zurückgeht.",
+"T27": "Form im Plural.",
+"T28": "Lebrun R. 1980e, 116, Görke S. 2000a, 43, Hoffner H.A. – Melchert H.C. 2008a, 343, u.a. übersetzen hier eine rhetorische Frage „Wouldn't it be a grievance for him?“, wohingegen andere wie z.B. Schwemer D. 2015a, 356 die Übersetzung „it would not be a grievance for him“ wählen. Metcalf C. 2011a, 7ff., der die sumerische Vorlage von KUB 30.10 Vs. 20'-23' (Kola 34-40) nachweisen konnte, argumentiert zugunsten der zweiten Übersetzungsvariante: „If a man lived for all time, an evil (force?), an unpleasant thing could happen – it would not harm the man“.",
+"T29": "Metcalf C. 2011a, 9 hat auch für KUB 30.10 Vs 24'-28' (Kola 41-52) nachweisen können, dass es sich um eine Passage mit sumerischer Vorlage handelt. Ausführlich dazu Metcalf C. 2015a.",
+"T30": "Hier weichen die Übersetzungen sehr stark voneinander ab. Lebrun R. 1980e, 116 übersetzt „Que mon dieu m'ouvre [maintenant] sincèrement son coeur (et) son âme“, während Singer I. 2002c, 32 und mit ihm Schwemer D. 2015a, 356 die Bezüge anders interpretiert und wie folgt übersetzt: „[Now] may my god open his innermost soul to me with all his heart“.",
+"T31": "Die Form wašdul ist hier Plural, da im Folgesatz mit -e darauf Bezug genommen wird. An sich ist die Form numerusneutral.",
+"T32": "Eichner H. 1975c, 136 übersetzt ne-za-an ga-ne-eš-mi jeweils mit „damit ich sie erkenne“, vgl. auch Görke S. 2000a, 44 sowie Metcalf C. 2015a, 45-47 für den Zusammenhang von Erkennung und Anerkennung des vermuteten Vergehens.",
+"T33": "Auf eine inhaltiche Entsprechung dieser Textstelle, in der die Offenbarung im Traum erbeten wird, zum Šamaš-Hymnus 64 macht Görke S. 2000a, 109 aufmerksam.",
+"T34": "García Trabazo J.V. 2002a, 283 ergänzt: [el respeto] y [la fue]rza.",
+"T35": "Görke S. 2000a, 103 weist auf den babylonischen Einfluss hin, dem diese Anrede des Sonnengottes unterliegt.",
+"T36": "Redundantes -tta in possessiver Funktion bleibt unübersetzt. Anders Schwemer D. 2013a, 107.",
+"T37": "Eichner H. 1975c, 137 übersetzt: „und der mich verworfen hat“.",
+"T38": "García Trabazo J.V. 2002a, 283 interpretiert ganz anders: „He realizado una invocación en presencia del [di]os“.",
+"T39": "Ein anderes Verständnis liegt der Übersetzung von Görke S. 2000a, 44 zugrunde: „Trotz Krankheit habe ich mich angestrengt und abgemüht (?), habe aber noch keinen Erfolg.“ peran hat allerdings eher kausale als konzessive Bedeutung.",
+"T40": "Stellungsbedingt ist hier die Übersetzung von maḫḫan mit komparativischer Lesart der temporalen vorzuziehen (mit Singer I. 2002c, 32 gegen Schwemer D. 2015a, 356).",
+"T41": "Zur Interpretation als 3.Sg. vgl. CHD L-N, 349b und Hoffner H.A. – Melchert H.C. 2008a, 223.",
+"T42": "Wohl '(der) Zorn (der Gottes)' zu ergänzen.",
+"T43": "Obwohl sich die Bitte sicher noch an den persönlichen Gott richtet und deshalb eine Verbalform in der 3. Person zu erwarten wäre, steht das Verb in der 2. Person. Möglicherweise ist dies dadurch zustande gekommen, dass im folgenden Kolon wieder der Sonnengott in der 2. Person angesprochen wird.",
+"T44": "Funktionsspektrum von -ške-.",
+"T45": "Dieser Paragraph folgt einer akkadischen Vorlage, s Güterbock H.G. 1974d, 326 und Lambert W.G. 1974a, 323f.",
+"T46": "Funktionsspektrum von -ške-.",
+"T47": "Das CHD L-N, 432b übersetzt die beiden Zeilen wie folgt: „I haven't done something against you, my god, have I, or sinned I in some way, have I?“. Singer I. 2002c, 35: „My god, what have I ever done to you and how have I sinned?“.",
+"T48": "Abweichende Lesung und Interpretation bei García Trabazo J.V. 2002a, 285.",
+"T49": "Güterbock H.G. 1974d, 323f. verweist auf eine akkadische Vorlage, s. Lambert W.G. 1974a, 278.",
+"T50": "Görke S. 2000a, 105-106 verweist hierzu auf die fast wörtliche Übereinstimmung zwischen dem hethitischen und babylonischen Text.",
+"T51": "Güterbock H.G. 1974d, 326 weist darauf hin, dass dieses und das vorangegangene Kolon ein Vorbild in einem sumerischen Gebet haben, vgl. Lambert W.G. 1974a, 301.",
+"T52": "Funktionsspektrum von -ške-.",
+"T53": "Zum möglichen akkadischen Hintergrund dieses Ausdrucks s. Schwemer D. 2015a, 360.",
+"T54": "Mit dem Verb gulš- 'schreiben, eingravieren' ist {d}Gulša- 'Schicksalsgöttin' etymologisch verwandt. Die {d}Gulša-Göttinnen 'schreiben' das Schicksal eines Menschen (vgl. Haas V. 1994a, 308).",
+"T55": "Schwemer D. 2015a, 360f. zu anderen Übersetzungsversuchen, die an die Deutung als rhetorische Frage oder Assertion sowie an das Verständnis von -ta in {MUNUS}ENSI-ta geknüpft sind. Eine überzeugende Interpretation konnte nicht gefunden werden.",
+"T56": "Dieser Ausruf erinnert an die šigū-Gebetsbeschwörungen, vgl. Görke S. 2000a, 116.",
+"T57": "Beim LUGAL-an aška- 'Königstor' handelt es sich um den Ort, an dem Recht gesprochen wurde.",
+"T58": "Diese Übersetzung wurde schon von Eichner H. 1975c, 137 vorgeschlagen. Anders etwa Lebrun R. 1980e, 118 („indésirable“).",
+"T59": "Inhibitiv als Teil des Funktionsspektrums von -ške-.",
+"T60": "Vgl. CHD Š, 46a. Anders Görke S. 2000a, 45, die das Wort mit „Kulthandlungen“ wiedergibt.",
+"T61": "Schwemer D. 2015a, 357 ergänzt nach KUB 30.10 Rs. 25-26: „To me, my god, you are like a [fathe]r [ ... ]. I [ha]ve [no] mother, only [yo]u, [my god, you are] to me [like a mother ...“. Lebrun R. 1980e, 118 verzichtet auf die Vergleichspartikel 'wie'."
+}
+}

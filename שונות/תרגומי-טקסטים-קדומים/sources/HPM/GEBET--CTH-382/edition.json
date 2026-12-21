@@ -1,0 +1,2647 @@
+{
+"kind": "GEBET",
+"cth": "CTH 382",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 382 (TX 2016-01-05, TRde 2017-10-29)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4",
+"title": "§ 4",
+"hl": ""
+},
+{
+"id": "§ 5",
+"title": "§ 5",
+"hl": ""
+},
+{
+"id": "§ 6",
+"title": "§ 6",
+"hl": ""
+},
+{
+"id": "§ 7",
+"title": "§ 7",
+"hl": ""
+},
+{
+"id": "§ 8",
+"title": "§ 8",
+"hl": ""
+},
+{
+"id": "§ 9'",
+"title": "§ 9'",
+"hl": ""
+},
+{
+"id": "§ 10'",
+"title": "§ 10'",
+"hl": ""
+},
+{
+"id": "§ 11'",
+"title": "§ 11'",
+"hl": ""
+},
+{
+"id": "§ 12'",
+"title": "§ 12'",
+"hl": ""
+},
+{
+"id": "§ 13'",
+"title": "§ 13'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "{d}10 EN AN KI LUGAL DINGIR{MEŠ} ḫalziyawen",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1",
+"{d}10 EN ⸢AN⸣ KI LUGAL DINGIR{MEŠ} ⸢ḫal-zi-ya-u-en⸣"
+]
+],
+"tr": "Den Wettergott, den Herrn des Himmel (und) der Erde, den König der Götter, haben wir1 angerufen.",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "nu=šši ḫarātar waštull=a p[e]ran t[arnumeni]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1",
+"nu-⸢uš⸣-ši ḫa-⸢ra⸣-a-tar wa-aš-⸢túl⸣-⸢la?⸣ p[é]-⸢ra⸣-an t[ar-nu-me-ni]"
+]
+],
+"tr": "V[o]r ihm [wollen wir] Anstoß und Frevel bek[ennen].2",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "{d}ḫepat=ma MUNUS.LUGAL ŠAME ḫalziyawen",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2",
+"{d}ḫé-pát-ma MUNUS.LUGAL ŠA-ME-E ḫal-zi-ya-u-en"
+]
+],
+"tr": "Ḫepat aber, die Königin des Himmels, haben wir angerufen.",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1",
+"hl": "",
+"master": "nu ŠA {d}10 TUKU.TUKU-an peran [l]ā[weni ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2",
+"nu ŠA {d}10 TUKU.TUKU-an pé-ra-an [l]a-⸢a⸣-[u-e-ni ... ]"
+]
+],
+"tr": "Vor (ihr) [wollen wir] den Zorn des Wettergottes lö[sen. ... ].3",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1",
+"hl": "",
+"master": "nu ŠA {d}10 TUKU.TUKU-an peran lāweni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3",
+"nu ŠA {d}10 TUKU.TUKU-an pé-ra-an la-a-u-e-ni"
+]
+],
+"tr": "Vor (ihm)4 wollen wir den Zorn des Wettergottes lösen.",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1",
+"hl": "",
+"master": "DINGIR{MEŠ} KUR.KUR{ḪI.A} ḪUR.SAG{MEŠ} ÍD{MEŠ} al[tanni- ... ] {d}ḫuzzi {d}ḫutanni ḫalziyawen",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3",
+"DINGIR{MEŠ} KUR.KUR{ḪI.A} ḪUR.SAG{MEŠ} ÍD{MEŠ} al-[ta-an-ni- ... ] {d}ḫu-uz-zi {d}ḫu-ta-an-ni ḫal-zi-ya-u-en"
+]
+],
+"tr": "Die Götter der Länder, die Berge, die Flüsse, die Qu[ellen (und) Brunnen ... ]5, Ḫuzzi (und) Ḫutanni haben wir angerufen.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1",
+"hl": "",
+"master": "nu ŠA {d}10 TUKU.TUKU-an peran l[āweni ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4",
+"nu ŠA {d}10 TUKU.TUKU-an pé-ra-an l[a-a-u-e-ni ... ]"
+]
+],
+"tr": "Vor (ihnen) [wollen wir] den Zorn des Wettergottes l[ösen. ... ].6",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1",
+"hl": "",
+"master": "nu ŠA {d}10 TUKU.TUKU-an peran lāweni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 5",
+"nu ŠA {d}10 TUKU.TUKU-an pé-ra-an la-a-u-e-ni"
+]
+],
+"tr": "Vor (ihnen)7 wollen wir den Zorn des Wettergottes lösen.",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 1",
+"hl": "",
+"master": "AN KI ḫalziyawen",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 5",
+"AN KI ḫal-zi-ya-u-en"
+]
+],
+"tr": "Himmel (und) Erde haben wir angerufen.",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 1",
+"hl": "",
+"master": "AN apiya k[wit ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 5",
+"AN a-pí-ya k[u-it ... ]"
+]
+],
+"tr": "Der Himmel, d[er] dort [ ... ], [ ... ].8",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 1",
+"hl": "",
+"master": "kinuna apāt=pat AN šer artari",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6",
+"ki-nu-na a-pa-a-at-pát AN še-er ar-ta-ri"
+]
+],
+"tr": "Jetzt aber9 befindet sich eben jener Himmel oben.",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 1",
+"hl": "",
+"master": "KI-aš=ma kwiš apiya kattan [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6",
+"KI-aš-ma ku-iš a-pí-ya kat-ta-an [ ... ]"
+]
+],
+"tr": "Die Erde aber, die dort unten [ ... ], [ ... ].10",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 1",
+"hl": "",
+"master": "AN-aš {d}UTU-uš apiya kwiš ANA AN-E šer artat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 7",
+"AN-aš {d}UTU-uš a-pí-ya ku-iš A-NA AN-E še-er ar-ta-at"
+]
+],
+"tr": "Der Sonnengott des Himmels, der dort oben im Himmel stand,",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 1",
+"hl": "",
+"master": "kinun=aya1 apāš [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 7",
+"ki-nu-na-ya a-pa-a-aš x-[ ... ]"
+]
+],
+"tr": "auch jetzt [ ... ] jener [ ... ].11",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 1",
+"hl": "",
+"master": "n=aš ANA ŠA {d}10 šāuwarri EGIR-pa lānni kutruwanni artar[i]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 8",
+"na-aš A-NA ŠA {d}10 ša-a-u-wa-ar-ri EGIR-pa la-a-an-ni ku-ut-⸢ru⸣-wa-an-ni ar-ta-r[i]"
+]
+],
+"tr": "Er steh[t] in Zeugenschaft für das Lösen des Zorns des Wettergottes.12",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ] ḫalziyawen",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 8",
+"[ ... ] ḫal-zi-ya-u-en"
+]
+],
+"tr": "Wir haben [den Sonnengott?] gerufen.",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 1",
+"hl": "",
+"master": "ŠA {d}10 TUKU.TUKU-an peran lāweni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 9",
+"ŠA {d}10 TUKU.TUKU-an pé-ra-an la-a-u-e-ni"
+]
+],
+"tr": "Vor (ihnen, scil. Erde, Himmel und Sonnengott) wollen wir den Zorn des Wettergottes lösen.",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 1",
+"hl": "",
+"master": "nu DINGIR{MEŠ} ANA DINGIR{MEŠ} [ ... ]2",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 9",
+"nu DINGIR{MEŠ} A-NA DINGIR{MEŠ} [ ... ]"
+]
+],
+"tr": "Die Götter den Göttern [ ... ].13",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 1",
+"hl": "",
+"master": "nu ZI DINGIR-LIM ANA DUMU.LÚ.U19.LU ANA KUR-TI menaḫḫanda takšulāeddu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10",
+"nu ZI DINGIR-LIM A-NA DUMU.LÚ.U19.LU A-NA KUR-TI me-na-aḫ-ḫa-an-da ⸢ták⸣-šu-la-a-ed-du"
+]
+],
+"tr": "Der Sinn des Gottes soll (sich) mit dem Menschen (und) dem Land versöhnen!",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 1",
+"hl": "",
+"master": "nu=kan [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10",
+"nu-kán x-[ ... ]"
+]
+],
+"tr": "Und [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 1",
+"hl": "",
+"master": "kinuna takšulit IGI{ḪI.A}-it anda au",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 11",
+"ki-nu-na ták-šu-li-it IGI{ḪI.A}-it an-da a-ú"
+]
+],
+"tr": "Jetzt aber schau mit versöhnlichen Augen darauf!",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 1",
+"hl": "",
+"master": "{d}UTU-ŠI=(š)maš3 {m}NIR.GÁL EN KUR.KUR{ḪI.A} kāša [ ... ]4 a[rkuwa]r i[yami]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 11",
+"{d}UTU-ŠI-ma-aš {m}NIR.GÁL EN KUR.KUR{ḪI.A} ⸢ka⸣-a-ša [ ... ] a[r-ku-wa?-a]r i-[ya-mi?]"
+]
+],
+"tr": "Ich hier, meine Majestät, Muwatalli, Herr der Länder, [ ... ] m[ache] für sie (scil. für die Länder) eine F[alldarlegun]g.14",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 1",
+"hl": "",
+"master": "n=at {d}10 EN-YA ištamašdu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 12",
+"na-at {d}10 EN-YA iš-ta-ma-aš-du"
+]
+],
+"tr": "Der Wettergott, mein Herr, soll es hören!",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 1",
+"hl": "",
+"master": "nu=z(a) KUR.KUR{ḪI.A}-aš waštul{ḪI.A} maḫḫan EGIR-pa lāmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 12",
+"nu-za KUR.KUR{ḪI.A}-aš wa-aš-túl{ḪI.A} ma-⸢aḫ⸣-ḫa-an ⸢EGIR⸣-pa la-a-mi"
+]
+],
+"tr": "Wie ich die Frevel der Länder wieder löse",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 1",
+"hl": "",
+"master": "[n=at=z](a) k[ī] arkuwar iyam[i]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 12",
+"[na-at-z]a k[i-i] ⸢ar-ku⸣-wa-ar i-ya-m[i]"
+]
+],
+"tr": "[und das] als diesen meinen Fall darleg[e],",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 1",
+"hl": "",
+"master": "n=at {d}10 EN-YA ištamašdu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 13",
+"na-at {d}10 EN-YA iš-ta-ma-aš-du ¬¬¬"
+]
+],
+"tr": "das soll der Wettergott, mein Herr, hören!",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 2",
+"hl": "",
+"master": "mān=kan {d}10 DINGIR-LUM KUR-TI kwiški TUKU.TUKU-nut",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 14",
+"ma-a-an-kán {d}10 DINGIR-LUM KUR-TI ku-iš-ki TUKU.TUKU-nu-ut"
+]
+],
+"tr": "Falls irgendein Gott des Landes den Wettergott erzürnt hat:",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 2",
+"hl": "",
+"master": "kinuna {d}A.NUN.NA.KE4 {d}10-an ANA DINGIR-LIM apēdan[i mena]ḫḫanda takšulāndu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 14",
+"ki-nu-na {d}A.NUN.NA.KE4 {d}10-an A-NA DINGIR-LIM a-pé-e-da-n[i me-na-a]ḫ-ḫa-an-da ták-šu-la-a-an-⸢du⸣"
+]
+],
+"tr": "Jetzt aber sollen die Anunnake15(-Gottheiten) den Wettergott [mi]t jene[m] Gott versöhnen!",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 2",
+"hl": "",
+"master": "nu {d}10 KUR-TAM anda takšulit IGI{ḪI.A}-it namma au",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 15",
+"nu {d}10 KUR-TAM an-da ták-šu-li-it IGI{ḪI.A}-it nam-ma a-ú"
+]
+],
+"tr": "Und (du), Wettergott, schau das Land wieder mit versöhnlichen Augen an!",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 2",
+"hl": "",
+"master": "nu=kan ŠÀ KUR-TI āššu takšul aššu[l miy]atar iyatar :tarāwiy[aš5 ... ]6",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 15",
+"nu-kán ŠÀ KUR-TI a-aš-šu ták-šu-ul aš!-šu-u[l mi-y]a-tar i-ya-tar :ta-ra-a-ú-i-y[a-aš ... ] ¬¬¬"
+]
+],
+"tr": "Im Inneren des Landes [sollen] (materielles) Gut16, Friede, Güt[e, Wac]hstum, Fülle (und) tarawiya- [entstehen].17",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 3",
+"hl": "",
+"master": "mān=ma=kan {d}10 ḪUR.SAG{MEŠ} ÍD{MEŠ} altanni[š P]Ú{ḪI.A} kwitki TUKU.TUKU-nu[er]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 16",
+"ma-a-an-ma-kán {d}10 ḪUR.SAG{MEŠ} ÍD{MEŠ} al-ta-an-ni-i[š P]Ú{ḪI.A} ku-it-ki TUKU.TUKU-nu-[er]"
+]
+],
+"tr": "Falls aber Berge, Flüsse, Brunn[en (oder) Qu]ellen den Wettergott irgendwie erzürnt [haben]:",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 3",
+"hl": "",
+"master": "kinuna DINGIR{MEŠ} {d}A.NUN.[NA.KE4] {d}10 ANA ḪUR.SAG{MEŠ} ÍD{MEŠ} alt[a]nn[iaš PÚ{ḪI.A}] menaḫḫanda takšulāndu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 16",
+"⸢ki-nu⸣-na DINGIR{MEŠ} {d}A.NUN.[NA.KE4] ⸢{d}⸣10 A-NA ḪUR.SAG{MEŠ} ÍD{MEŠ} al-t[a-a]n-n[i-aš PÚ{ḪI.A}] me-na-aḫ-ḫa-an-da ták-šu-la-a-an-du"
+]
+],
+"tr": "Jetzt aber sollen die Anun[nake]-Gottheiten den Wettergott mit den Bergen, Flüssen, Br[u]nn[en (und) Quellen] versöhnen.18",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 3",
+"hl": "",
+"master": "nu=kan {d}10 EN-YA KUR-TAM anda takš[ulit IGI{ḪI]}.A-it namma au",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 17",
+"nu-kán {d}10 EN-YA KUR-TAM an-da ták-š[u-li-it IGI{ḪI]}.⸢A⸣-it nam-ma a-⸢ú⸣"
+]
+],
+"tr": "Und (du), Wettergott, mein Herr, schau das Land wieder [mit] versöhn[lichen Auge]n an!",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 3",
+"hl": "",
+"master": "[nu=kan] ŠÀ KUR-TI KI.MIN kišaru",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 17",
+"[nu-kán]7 ⸢ŠÀ KUR-TI KI⸣.MIN ki-ša-ru x ¬¬¬"
+]
+],
+"tr": "[Und] im Inneren des Landes soll desgleichen entstehen.19",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 4",
+"hl": "",
+"master": "mān DINGIR-LIM KUR-TI=ma kwiški ḪUL-aḫḫanz(a)",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 18",
+"ma-⸢a-an⸣ DINGIR-LIM KUR-TI-ma ku-iš-ki ḪUL-aḫ-ḫa-an-za"
+]
+],
+"tr": "Falls irgendeine Gottheit des Landes aber geschädigt (ist)",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 4",
+"hl": "",
+"master": "nu {d}10-ni arku-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 18",
+"nu {d}10-ni ⸢ar-ku⸣-[ ... ]"
+]
+],
+"tr": "und dem Wettergott den Fal[l dargelegt hat]:",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 4",
+"hl": "",
+"master": "[ ... ] {m}NI[R.GÁL kwi]t? arkuwar ēššaḫḫi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 18",
+"[ ... ] {m}NI[R.GÁL ku-i]t? ar-ku-wa-ar e-eš-ša-aḫ-ḫi"
+]
+],
+"tr": "[ ... worüb]er ich, Mu[wattalli,] die Falldarlegung mache,",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 4",
+"hl": "",
+"master": "NIŠ {d}10 EN-YA ištamašdu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 19",
+"NI-EŠ {d}10 EN-YA iš-ta-ma-aš-du"
+]
+],
+"tr": "der Wettergott, mein Herr, soll den Eid20 hören!21",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 4",
+"hl": "",
+"master": "KUR-e salli ēšta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 19",
+"KUR-e sal-li e-eš-ta"
+]
+],
+"tr": "Das Land war groß gewesen",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 4",
+"hl": "",
+"master": "n=at tep[awešta]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 19",
+"na-at te-p[a-u-eš-ta]"
+]
+],
+"tr": "und es ist klei[n geworden].",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§ 4",
+"hl": "",
+"master": "[ ... ]-at",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 19",
+"[ ... ]-x-x [ _ ]-x-at"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§ 4",
+"hl": "",
+"master": "{d}UTU-ŠI=ma DINGIR{MEŠ} kuwapi ANA KUR {URU}kummanni watarnaḫḫi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 20",
+"{d}UTU-ŠI-ma DINGIR{MEŠ} ku-wa-pí A-NA KUR {URU}kum-ma-an-ni wa-tar-na-aḫ-ḫi"
+]
+],
+"tr": "Wenn ich, meine Majestät, aber die Götter für22 das Land Kummanni benachrichtige,23",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§ 4",
+"hl": "",
+"master": "[ ... ]-iša",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 20",
+"x [ _ ]-x-⸢i-ša⸣"
+]
+],
+"tr": "[ ... ].",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=kan [ ... ] ANA ŠA DINGIR{MEŠ} šaklāi parā UL ari",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 20",
+"nu-kán x-[ ... ] A-NA ŠA DINGIR{MEŠ} ša-ak-la-a-i pa-ra-a Ú-UL a-ri"
+]
+],
+"tr": "Und [was] nicht den Regeln24 der Götter entspricht,",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§ 4",
+"hl": "",
+"master": "ēšzi=ma kwit UN{MEŠ}-tar",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 21",
+"e-eš-zi-ma ku-it UN{MEŠ}-tar"
+]
+],
+"tr": "welche Bevölkerung aber (jetzt da) ist",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§ 4",
+"hl": "",
+"master": "nu atti=mi ḫu[ḫḫi=mi ... ] ēšta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 21",
+"nu at!-ti-mi ⸢ḫu⸣-[uḫ-ḫi-mi ... ]-x e-eš-ta"
+]
+],
+"tr": "und [ … ] unter meinem Vater (und) [meinem] Gro[ßvater] war,",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§ 4",
+"hl": "",
+"master": "n=a[t=kan IŠTU GIŠ.ḪU]R{ḪI.A} :gulzattanazz[i=y]a kwit {d}UTU-ŠI kinu[n] wemiškemi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 21",
+"na-a[t-kán IŠ-TU GIŠ.ḪU]R{ḪI.A} :gul-za-at-ta-na-az-z[i-y]a ⸢ku-it⸣ {d}UTU-ŠI ki-nu-u[n] ú-e-mi-iš-ke-mi"
+]
+],
+"tr": "was25 das betrifft, dass ich, meine Majestät, es jetz[t] auf [Holztaf]eln u[nd] Schreibtafeln26 finde,",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§ 4",
+"hl": "",
+"master": "n=at ēššaḫḫi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 22",
+"na-at e-eš-ša-aḫ-ḫi"
+]
+],
+"tr": "das führe ich aus.",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=kan Š[A DINGIR{ME]}Š [kwit š]aklāyaš par[ā UL a]rnuan ḫarmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 22",
+"nu-kán Š[A DINGIR{ME]}Š [ku-it š]a-⸢ak⸣-la-a-ya-aš pa-r[a-a Ú-UL a]r-nu-an ḫar-mi8"
+]
+],
+"tr": "Und [was] ich [nicht] gemäß den [R]egeln27 [der Gött]er befördert habe,28",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§ 4",
+"hl": "",
+"master": "{d}10=at EN-YA šakti",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 23",
+"{d}⸢10?=at?⸣ EN-YA ša-⸢ak⸣-ti"
+]
+],
+"tr": "das weißt du, Wettergott, mein Herr.",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§ 4",
+"hl": "",
+"master": "kwitt=aya šallin {LÚ}ŠU.GI punuškemi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 23",
+"ku-it-ta-ya šal-li-in {LÚ}ŠU.GI pu-nu-uš-ke-mi"
+]
+],
+"tr": "Auch was ich jeweils den großen greisen Mann29 frage,30",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=kan [1-an š]aklāin EGIR-and[a GIM-an š]ekkanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 23",
+"nu-kán [1-an š]a-⸢ak⸣-la-a-in EGIR-an-d[a GIM-an š]e-ek-kán-zi9"
+]
+],
+"tr": "[wenn] sie dann [(auch nur) eine (weitere)] Regel kennen,",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§ 4",
+"hl": "",
+"master": "n=at memanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 24",
+"na-at me-ma-an-zi"
+]
+],
+"tr": "Und sie sie nennen,",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§ 4",
+"hl": "",
+"master": "n=at ēššaḫḫi=pat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 24",
+"na-at e-eš-ša-aḫ-ḫi-pát"
+]
+],
+"tr": "führe ich sie wirklich aus.",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§ 4",
+"hl": "",
+"master": "kinuna=z(a) kwitman KUR-TAM ašešanuškemi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 24",
+"ki-nu-na-za ku-it-ma-an KUR-TAM a-še-⸢ša-nu-uš⸣-ke-mi"
+]
+],
+"tr": "Während ich jetzt aber das Land besiedele,",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=kan ANA DUMU.LÚ.[U19.LU ... ]-za ḫašatti",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 24",
+"nu-kán A-NA ⸢DUMU.LÚ⸣.[U19.LU _ ]-x-za? ḫa-ša-at-ti"
+]
+],
+"tr": "erzeugst du für das Mensch[en ... ].31",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§ 4",
+"hl": "",
+"master": "A.ŠÀ A.GÀR=ma=kan10 GEŠTIN miyatar neyari",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 25",
+"⸢A.ŠÀ⸣ A.GÀR-ma-kán GEŠTIN mi-ya-tar ne-ya-ri"
+]
+],
+"tr": "Feld, Flur (und) Wein(garten) aber sollen Wachstum hervorbringen,32",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§ 4",
+"hl": "",
+"master": "nu kwitman KUR-TAM annalli EGIR-pa tiyazi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 25",
+"nu ku-it-ma-an KUR-TAM an-na-al-li EGIR-pa ti-ya-zi"
+]
+],
+"tr": "bis33 das Land wieder in den alten Zustand tritt.",
+"trlang": "DE"
+},
+{
+"n": "59",
+"sec": "§ 4",
+"hl": "",
+"master": "DINGIR{MEŠ} KUR-TI-y[a ann]išan maḫḫan ēššer",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 25",
+"DINGIR{MEŠ} KUR-TI-y[a an-n]i-ša-an ma-aḫ-ḫa-an e-eš-šer"
+]
+],
+"tr": "Auch die Götter des Landes, wie sie es [frü]her gemacht haben,",
+"trlang": "DE"
+},
+{
+"n": "60",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=šmaš pēdan QATAMMA EGIR-pa appanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 26",
+"nu-uš-ma-aš pé-e-da-an QA-TAM-MA EGIR-pa ap-pa-an-zi"
+]
+],
+"tr": "ebenso werden sie ihren Platz wieder einnehmen,",
+"trlang": "DE"
+},
+{
+"n": "61",
+"sec": "§ 4",
+"hl": "",
+"master": "kwitman=ma KUR-e ašešanuškemi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 26",
+"ku-it-ma-an-ma KUR-e a-še-ša-nu-⸢uš⸣-ke-mi"
+]
+],
+"tr": "solange ich aber das Land besiedele,",
+"trlang": "DE"
+},
+{
+"n": "62",
+"sec": "§ 4",
+"hl": "",
+"master": "kwitman=at kuršāi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 26",
+"ku-it-ma-na-at kur-ša-a-i"
+]
+],
+"tr": "solange es ...34.",
+"trlang": "DE"
+},
+{
+"n": "63",
+"sec": "§ 4",
+"hl": "",
+"master": "Š[A DINGIR{M]}EŠ=ma išḫiūl EGIR-anda kwit wemiškemi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 26",
+"Š[A DINGIR{M]}EŠ-ma iš-ḫi-ú-ul EGIR-an-da ku-it ú-e-mi-iš-ke-mi"
+]
+],
+"tr": "Was ich aber danach als Vertrag d[er Gött]er finde,",
+"trlang": "DE"
+},
+{
+"n": "64",
+"sec": "§ 4",
+"hl": "",
+"master": "n=at ēššaḫḫi=pat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 27",
+"na-at e-eš-ša-aḫ-ḫi-pát"
+]
+],
+"tr": "das führe ich wirklich aus,",
+"trlang": "DE"
+},
+{
+"n": "65",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=ššan parā nāeškettari",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 27",
+"nu-uš-ša-an pa-ra-a na-a-eš-ket9-ta-ri"
+]
+],
+"tr": "und es entwickelt sich (auch) weiterhin (so).35",
+"trlang": "DE"
+},
+{
+"n": "66",
+"sec": "§ 4",
+"hl": "",
+"master": "nu {d}10 EN-YA ANA DINGIR{MEŠ} [m]emau",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 27",
+"nu {d}10 EN-YA A-NA DINGIR{MEŠ} [m]e-⸢ma⸣-ú"
+]
+],
+"tr": "Der Wettergott, mein Herr, soll zu den Göttern [s]prechen!",
+"trlang": "DE"
+},
+{
+"n": "67",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=kan DINGIR{MEŠ} KUR-TAM anda takšulit IGI{ḪI.A}-it uwandu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 28",
+"nu-kán DINGIR{MEŠ} KUR-TAM an-da ⸢ták⸣-šu-li-it IGI{ḪI.A}-it ú-wa-an-du"
+]
+],
+"tr": "Und die Götter sollen mit versöhnlichen Augen das Land anschauen!",
+"trlang": "DE"
+},
+{
+"n": "68",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=kan ŠÀ-BI KUR-TI āššu :tarāwian takšul aššul miy[atar]r=a iyandu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 28",
+"nu-kán ŠÀ-BI KUR-TI a-aš-šu :ta-ra-a-ui5-an ták-šu-ul aš-šu-ul mi-y[a-tar]-ra i-ya-an-du ¬¬¬"
+]
+],
+"tr": "Im Inneren des Landes sollen sie (materielles) Gut, tarawia-36, Frieden, Güte und Wach[stum] schaffen!",
+"trlang": "DE"
+},
+{
+"n": "69",
+"sec": "§ 5",
+"hl": "",
+"master": "mān=ma=kan {d}10=ma EN-YA ḪUR.SA[G{ME]}Š-uš ÍD{MEŠ}-uš altannuš PÚ{ḪI.A} {PÚ}šayattiš KUR-eaš TUKU.TUKU-nuan ḫarkanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 29",
+"ma-a-an-ma-kán {d}10-ma EN-YA ḪUR.SA[G{ME]}Š-uš ÍD{MEŠ}-uš al-ta-an-nu-uš PÚ{ḪI.A} {PÚ}ša-ya-at-ti-iš KUR-e-aš TUKU.TUKU-nu-an ḫar-kán-zi"
+]
+],
+"tr": "Falls aber die Ber[ge], die Flüsse, Brunnen, Quellen (oder) Springquellen des Landes den Wettergott aber, meinen Herrn, erzürnt haben:",
+"trlang": "DE"
+},
+{
+"n": "70",
+"sec": "§ 5",
+"hl": "",
+"master": "[ki]nuna DINGIR{MEŠ} {d}A.NUN.NA.KE4 {d}10-an ANA ḪUR.SAG{MEŠ} ÍD{MEŠ} altanniaš PÚ{ḪI.A} menaḫḫanda takšulāndu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 29",
+"[ki]-nu-na DINGIR{MEŠ} {d}A.NUN.NA.KE4 ⸢{d}10-an⸣ A-NA ḪUR.SAG{MEŠ} ÍD{MEŠ} al-ta-an-ni-aš PÚ{ḪI.A} me-na-aḫ-ḫa-an-da ták-šu-la-a-an-du"
+]
+],
+"tr": "Jetzt aber sollen die Anunnake-Gottheiten den Wettergott mit den Bergen, Flüssen, Brunnen (und) Quellen versöhnen!",
+"trlang": "DE"
+},
+{
+"n": "71",
+"sec": "§ 5",
+"hl": "",
+"master": "nu=kan {d}10 EN-YA KUR-e anda takšuli[t IGI{Ḫ]}I.A-it namma au",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 30",
+"nu-kán {d}10 EN-YA KUR-e an-da ták-šu-li-i[t IGI{Ḫ]}I.A-it nam-⸢ma⸣ a-ú"
+]
+],
+"tr": "Und (du), Wettergott, mein Herr, schau das Land wieder mi[t] versöhnlichen [Aug]en an!",
+"trlang": "DE"
+},
+{
+"n": "72",
+"sec": "§ 5",
+"hl": "",
+"master": "nu=kan ŠÀ KUR-TI āššu takšul miyatarr=a kišaru",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 31",
+"nu-kán ŠÀ KUR-TI a-aš-šu ták-šu-ul mi-ya-tar-ra ki-ša-ru ¬¬¬"
+]
+],
+"tr": "Im Inneren des Landes sollen (materielles) Gut, Frieden und Wachstum entstehen!",
+"trlang": "DE"
+},
+{
+"n": "73",
+"sec": "§ 6",
+"hl": "",
+"master": "mān=ma ḪUR.SAG=ma kwiški našma šinapši šuppa AŠRU kwitki ḪUL-aḫḫan",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 32",
+"ma-a-an-ma ḪUR.SAG-ma ku-iš-ki na-aš-ma ši-nap-ši šu-up-pa AŠ-RU ku-it-ki ḪUL-aḫ-ḫa-an"
+]
+],
+"tr": "Falls aber irgendein Berg oder ein šinapši-Tempelraum, reine Orte, irgendwie zu Schaden gekommen (sind)",
+"trlang": "DE"
+},
+{
+"n": "74",
+"sec": "§ 6",
+"hl": "",
+"master": "nu ANA {d}10 arkuwaet",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 32",
+"nu A-NA {d}10 ar-ku-wa-⸢et⸣"
+]
+],
+"tr": "und er dem Wettergott den Fall dargelegt hat:",
+"trlang": "DE"
+},
+{
+"n": "75",
+"sec": "§ 6",
+"hl": "",
+"master": "kinuna=at k[āša] EGIR-pa SIG5-aḫmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 32",
+"ki-nu-na-at k[a-a-ša] EGIR-pa SIG5-aḫ-mi"
+]
+],
+"tr": "Jetzt aber mache ich h[ier] es wieder gut.",
+"trlang": "DE"
+},
+{
+"n": "76",
+"sec": "§ 6",
+"hl": "",
+"master": "URU{DIDLI.ḪI.A} ašanduš kwiēš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 33",
+"URU{DIDLI.ḪI.A} a-ša-an-du-uš ku-i-e-eš"
+]
+],
+"tr": "Die Städte, die besiedelt (sind),",
+"trlang": "DE"
+},
+{
+"n": "77",
+"sec": "§ 6",
+"hl": "",
+"master": "kwedaš ANA URU{DIDLI.ḪI.A} šinapši ēšzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 33",
+"ku-e-da-aš A-NA URU{DIDLI.ḪI.A} ši-nap-ši e-eš-zi"
+]
+],
+"tr": "die Städte (darunter), die einen šinapši-Tempelraum haben,",
+"trlang": "DE"
+},
+{
+"n": "78",
+"sec": "§ 6",
+"hl": "",
+"master": "n=at weḫanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 33",
+"na-at ⸢ú⸣-e-ḫa-an-zi"
+]
+],
+"tr": "das untersucht37 man.",
+"trlang": "DE"
+},
+{
+"n": "79",
+"sec": "§ 6",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 33",
+"x-[ ... ]"
+]
+],
+"tr": "[ ... ].",
+"trlang": "DE"
+},
+{
+"n": "80",
+"sec": "§ 6",
+"hl": "",
+"master": "nu EGIR-pa šuppiyaḫḫūwar maḫḫan",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 34",
+"nu EGIR-pa šu-up-pí-ya-aḫ-ḫu-u-wa-ar ma-aḫ-ḫa-an"
+]
+],
+"tr": "Wie das Wiederreinigen (ansteht),",
+"trlang": "DE"
+},
+{
+"n": "81",
+"sec": "§ 6",
+"hl": "",
+"master": "n=at QATAMMA EGIR-pa šuppiyaḫḫanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 34",
+"na-at QA-TAM-MA EGIR-pa šu-up-pí-ya-aḫ-ḫa-an-zi (Rasur)"
+]
+],
+"tr": "so machen sie sie wieder rein.",
+"trlang": "DE"
+},
+{
+"n": "82",
+"sec": "§ 6",
+"hl": "",
+"master": "mānn=a maršanuwan kwitki",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 35",
+"ma-a-an-na mar-ša-nu-wa-an ku-it-ki"
+]
+],
+"tr": "Und wenn irgendetwas entheiligt (worden ist),",
+"trlang": "DE"
+},
+{
+"n": "83",
+"sec": "§ 6",
+"hl": "",
+"master": "n=at šekkanzi maḫḫan",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 35",
+"na-at še-⸢ek⸣-kán-zi ma-aḫ-ḫa-an"
+]
+],
+"tr": "(so) wie sie es kennen,",
+"trlang": "DE"
+},
+{
+"n": "84",
+"sec": "§ 6",
+"hl": "",
+"master": "n=at QATAMMA EGIR-pa šuppiya[ḫḫanzi]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 35",
+"na-at QA-TAM-MA EGIR-pa šu-up-pí-⸢ya⸣-[aḫ-ḫa-an-zi]"
+]
+],
+"tr": "so [machen] sie es wieder [r]ein.",
+"trlang": "DE"
+},
+{
+"n": "85",
+"sec": "§ 6",
+"hl": "",
+"master": "mān dannadduš=ma kwiēš URU{DIDLI.ḪI.A}",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 36",
+"ma-a-an dan-na-ad-du-uš-ma ku-i-e-eš URU{DIDLI.ḪI.A}"
+]
+],
+"tr": "Wenn (es) aber irgendwelche leeren Städte (gibt),",
+"trlang": "DE"
+},
+{
+"n": "86",
+"sec": "§ 6",
+"hl": "",
+"master": "šinapši kwedaš ANA URU{DIDLI.ḪI.A} ēšzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 36",
+"ši-nap-ši ku-e-⸢da⸣-aš A-NA URU{DIDLI.ḪI.A} e-eš-zi"
+]
+],
+"tr": "die Städte (darunter), die einen šinapši-Tempelraum haben,",
+"trlang": "DE"
+},
+{
+"n": "87",
+"sec": "§ 6",
+"hl": "",
+"master": "nu=šmaš=at [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 36",
+"nu-uš-ma-ša-at x-[ ... ]"
+]
+],
+"tr": "denen [wird] man es [ ... ].38",
+"trlang": "DE"
+},
+{
+"n": "88",
+"sec": "§ 6",
+"hl": "",
+"master": "nu apūšš=a QATAMMA ēššuwan tianzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 37",
+"nu a-pu-u-uš-ša QA-TAM-MA e-eš-šu-wa-an ti-an-zi"
+]
+],
+"tr": "Und so39 wird man auch jene gleichermaßen behandeln.",
+"trlang": "DE"
+},
+{
+"n": "89",
+"sec": "§ 6",
+"hl": "",
+"master": "mān 1-EN URU-LUM=ma kwiški našma 1-EN É-TUM kwišk[i ... ] ḪUL-aḫzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 37",
+"ma-a-an 1-EN URU-LUM-ma ku-iš-ki na-aš-ma 1-EN É-TUM ku-iš-k[i ... ] ḪUL-aḫ-zi"
+]
+],
+"tr": "Falls igendeine einzelne Stadt aber oder (falls) irgendein einzelnes Haus [ ... ]40 schädigt,",
+"trlang": "DE"
+},
+{
+"n": "90",
+"sec": "§ 6",
+"hl": "",
+"master": "n=at=kan DINGIR-LUM apēdani ANA 1-EN URU-LIM 1-EN É-TI anda šanḫi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 38",
+"na-at-kán DINGIR-LUM a-pé-e-da-ni A-NA 1-EN URU-LIM 1-EN É-TI an-da ša-an-ḫi"
+]
+],
+"tr": "räche (du), Gott, es an jener einzelnen Stadt (oder an jenem) einzelnen Haus!",
+"trlang": "DE"
+},
+{
+"n": "91",
+"sec": "§ 6",
+"hl": "",
+"master": "nu apat [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 38",
+"nu a-pa-at x-[ ... ]"
+]
+],
+"tr": "Und jenes [ ... ]!",
+"trlang": "DE"
+},
+{
+"n": "92",
+"sec": "§ 6",
+"hl": "",
+"master": "ANA KUR-TI=ma=at=kan lē anda šan(a)ḫti",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 39",
+"A-NA KUR-TI-ma-at-kán le-e an-da ša-an-aḫ-ti"
+]
+],
+"tr": "Am (ganzen) Land aber räche es nicht!",
+"trlang": "DE"
+},
+{
+"n": "93",
+"sec": "§ 6",
+"hl": "",
+"master": "nu=kan {d}10 EN-YA KUR-e anda āššawīt IGI{ḪI.A}-i[t … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 39",
+"nu-kán {d}10 EN-YA KUR-e an-da a-aš-ša-u-i-it IGI{ḪI.A}-i[t … ]¬¬¬"
+]
+],
+"tr": "Und (du), Wettergott, mein Herr, [schau] das Land [wieder] mit gütigen Augen an!",
+"trlang": "DE"
+},
+{
+"n": "94",
+"sec": "§ 7",
+"hl": "",
+"master": "mān {GIŠ}GU.ZA {d}10 {NA4}ZI.KIN kwiški katta laknut",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 40",
+"ma-a-an {GIŠ}GU.ZA {d}10 {NA4}ZI.KIN ku-iš-ki kat-ta la-ak-nu-ut"
+]
+],
+"tr": "Falls irgendjemand einen Thron des Wettergottes (oder) einen Kultstein umgeworfen41 hat",
+"trlang": "DE"
+},
+{
+"n": "95",
+"sec": "§ 7",
+"hl": "",
+"master": "našma=kan šuppa PÚ kwiški šaḫta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 40",
+"na-aš-ma-kán šu-up-pa PÚ ku-iš-ki ša-aḫ-ta"
+]
+],
+"tr": "oder irgendjemand eine reine Quelle verstopft hat,",
+"trlang": "DE"
+},
+{
+"n": "96",
+"sec": "§ 7",
+"hl": "",
+"master": "n[u ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 40",
+"n[u ... ]"
+]
+],
+"tr": "[ ... !]",
+"trlang": "DE"
+},
+{
+"n": "97",
+"sec": "§ 7",
+"hl": "",
+"master": "n=at EGIR-pa SIG5-aḫmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 41",
+"na-⸢at⸣ EGIR-pa SIG5-aḫ-mi"
+]
+],
+"tr": "(Dann) werde ich es wieder gut machen.",
+"trlang": "DE"
+},
+{
+"n": "98",
+"sec": "§ 7",
+"hl": "",
+"master": "UL=ma kwit wemiyami",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 41",
+"Ú-UL-ma ku-it ú-e-mi-ya-mi"
+]
+],
+"tr": "Was ich aber (als Vertrag)42 nicht finde,",
+"trlang": "DE"
+},
+{
+"n": "99",
+"sec": "§ 7",
+"hl": "",
+"master": "UL=at {GIŠ.ḪUR}gulzattanaz wem[iyami]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 41",
+"Ú-UL-at {GIŠ.ḪUR}gul-za-at-ta-na-az ú-⸢e⸣-m[i-ya-mi]"
+]
+],
+"tr": "(d.h.) ich finde es nicht auf den Schreibtafeln,",
+"trlang": "DE"
+},
+{
+"n": "100",
+"sec": "§ 7",
+"hl": "",
+"master": "[apā]t=mu šalliš {LÚ}ŠU.GI memai",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 42",
+"[a-pa-a-a]t-mu šal-li-iš {LÚ}ŠU.GI me-ma-i"
+]
+],
+"tr": "[da]s wird mir der große greise Mann sagen.",
+"trlang": "DE"
+},
+{
+"n": "101",
+"sec": "§ 7",
+"hl": "",
+"master": "nu=mu DINGIR-LIM kūn memian tešḫit parkunut",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 42",
+"nu-mu ⸢DINGIR⸣-LIM ku-u-⸢un⸣ me-mi-an te-eš-ḫi-it pár-ku-nu-ut"
+]
+],
+"tr": "Gott, kläre mir diese Angelegenheit durch einen Traum!",
+"trlang": "DE"
+},
+{
+"n": "102",
+"sec": "§ 7",
+"hl": "",
+"master": "k[āša ... ] EGIR-pa SIG5-aḫḫeškemi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 42",
+"k[a-a-ša] [ ... ]-x EGIR-pa SIG5-aḫ-ḫe-eš-ke-mi"
+]
+],
+"tr": "Ich hi[er] mache (gerade) [ ... ] wieder gut .",
+"trlang": "DE"
+},
+{
+"n": "103",
+"sec": "§ 7",
+"hl": "",
+"master": "nu AWAT DINGIR-LIM ēššaḫḫi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 43",
+"nu A-⸢WA-AT⸣ DINGIR-LIM e-eš-ša-aḫ-ḫi"
+]
+],
+"tr": "Das Wort des Gottes führe ich (gerade) aus.",
+"trlang": "DE"
+},
+{
+"n": "104",
+"sec": "§ 7",
+"hl": "",
+"master": "nu=kan {d}10 EN-YA [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 43",
+"nu-kán {d}10 ⸢EN-YA⸣ [ ... ]"
+]
+],
+"tr": "Und (du), Wettergott, mein Herr, [schau das Land wieder mit gütigen Augen an!]",
+"trlang": "DE"
+},
+{
+"n": "105",
+"sec": "§ 7",
+"hl": "",
+"master": "[ ... ] takšul aššul tar[ā]wi[y]aš miyatarr=a [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 44",
+"[ ... ]-x ták-šu-ul aš-šu-ul ta-⸢ra⸣-[a]-⸢ui5⸣-[y]a-aš mi-ya-tar-ra [ ... ] ¬¬¬"
+]
+],
+"tr": "[Im Inneren des Landes sollen] (materielles) Gut, Frieden, Güte, tar[ā]wi[y]a- und Wachstum [entstehen]!43",
+"trlang": "DE"
+},
+{
+"n": "106",
+"sec": "§ 8",
+"hl": "",
+"master": "[ ... ]-i ḫurtāi ēšḫanī išḫaḫruwi [ ... ]-za",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 45",
+"[ ... ]-x-i ḫur-ta-a-i e-eš-ḫa-ni-⸢i⸣ iš-ḫa-aḫ-ru-ú-i [ ... ]-x-⸢za?⸣"
+]
+],
+"tr": "[ ... ] in Fluch, Bluttat (und) Tränen (ist) ge[- ... -]t.",
+"trlang": "DE"
+},
+{
+"n": "107",
+"sec": "§ 8",
+"hl": "",
+"master": "kinuna kāša kēdani [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 46",
+"ki-nu-na ka-a-ša ke-e-da-ni x-[ ... ]"
+]
+],
+"tr": "Jetzt aber hier in diesem [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "108",
+"sec": "§ 8",
+"hl": "",
+"master": "[ ... {U]}RUḫatti [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 47",
+"[ ... ]-x [ _ _ ]-x x-[ _ {U]}RUḫa-at-⸢ti⸣ [ ... ]"
+]
+],
+"tr": "[ ... (St]adt) Ḫatti [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "109",
+"sec": "§ 8",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 48",
+"[ ... ]-x [ ... ]¬¬¬"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "110",
+"sec": "§ 9'",
+"hl": "",
+"master": "[ ... ]=mu anda [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 1'",
+"[ ... ]-x-⸢mu? an-da⸣ x x x [ ... ]"
+]
+],
+"tr": "[ ... ] in mir [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "111",
+"sec": "§ 9'",
+"hl": "",
+"master": "[ ... ]-wen",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 2'",
+"[ ... ]-⸢u⸣-en"
+]
+],
+"tr": "Wir [ ... -]ten [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "112",
+"sec": "§ 9'",
+"hl": "",
+"master": "nu [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 2'",
+"nu x-[ ... ] ¬¬¬"
+]
+],
+"tr": "Und [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "113",
+"sec": "§ 10'",
+"hl": "",
+"master": "mān DUMU{MEŠ} kurimmuš=ma kwiēš peškanzi [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 3'",
+"⸢ma-a-an DUMU{MEŠ}⸣ ku-ri-im-mu-uš-ma ku-i-e-eš pé-eš-kán-⸢zi⸣ [ ... ]"
+]
+],
+"tr": "Falls irgendwelche (Leute) aber Waisenkinder geben, [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "114",
+"sec": "§ 10'",
+"hl": "",
+"master": "nu ANA {d}LUGAL-ma arkuwaet",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 4'",
+"nu A-NA {d}⸢LUGAL⸣-ma ar-ku-wa-et"
+]
+],
+"tr": "und er dem Šarruma den Fall dargelegt hat,",
+"trlang": "DE"
+},
+{
+"n": "115",
+"sec": "§ 10'",
+"hl": "",
+"master": "{d}LUGAL-maš=ma ANA {d}10 [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 4'",
+"{d}LUGAL-ma-aš-ma A-NA {d}10 x-[ ... ]"
+]
+],
+"tr": "Šarruma aber dem Wettergott [den Fall dargelegt hat]:44",
+"trlang": "DE"
+},
+{
+"n": "116",
+"sec": "§ 10'",
+"hl": "",
+"master": "n=at [EG]IR-pa SIG5-aḫḫanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 5'",
+"na-at [EG]IR-pa SIG5-aḫ-ḫa-an-zi"
+]
+],
+"tr": "Sie werden es [wie]der gut machen.",
+"trlang": "DE"
+},
+{
+"n": "117",
+"sec": "§ 10'",
+"hl": "",
+"master": "katta pānta=ma kwe [ēšzi ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 5'",
+"kat-ta pa-a-an-ta-ma ku-e [e-eš-zi ... ]"
+]
+],
+"tr": "Was aber verloren (ist) [und ... ],",
+"trlang": "DE"
+},
+{
+"n": "118",
+"sec": "§ 10'",
+"hl": "",
+"master": "nu apiya=ya EGIR-pa SIG5-aḫḫanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 6'",
+"nu a-pí-ya-ya EGIR-pa SIG5-aḫ-ḫa-an-zi"
+]
+],
+"tr": "auch dann werden sie (es) wieder gut machen.",
+"trlang": "DE"
+},
+{
+"n": "119",
+"sec": "§ 10'",
+"hl": "",
+"master": "mān=at ŠA {LÚ}MÁŠDA [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 6'",
+"ma-a-na-at ŠA {LÚ}MÁŠDA [ ... ]"
+]
+],
+"tr": "Falls es [das Haus] eines Armen [ ... ],45",
+"trlang": "DE"
+},
+{
+"n": "120",
+"sec": "§ 10'",
+"hl": "",
+"master": "n=at=kan {d}10 EN-YA apēdani ANA É-TI anda šan(a)ḫ",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 7'",
+"na-at-kán {d}10 EN-YA a-pé-e-da-ni A-NA ⸢É⸣-TI an-da ša-an-⸢aḫ⸣"
+]
+],
+"tr": "(dann) räche (du), Wettergott, mein Herr, es an jenem Haus!",
+"trlang": "DE"
+},
+{
+"n": "121",
+"sec": "§ 10'",
+"hl": "",
+"master": "KUR-e=ma=at=kan anda lē [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 8'",
+"KUR-e-ma-at-kán an-da le-e [ ... ] ¬¬¬"
+]
+],
+"tr": "Am (ganzen) Land aber [sollst du] es nicht [rächen]!",
+"trlang": "DE"
+},
+{
+"n": "122",
+"sec": "§ 11'",
+"hl": "",
+"master": "mān=z(a) ḪUL-za=ma MUŠEN-az {LÚ}MUŠEN.DÙ-it <<našma>> ŠA GIDIM kwiški NINDA-an [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 9'",
+"⸢ma-a⸣-an-za!11 ⸢ḪUL⸣-za-ma MUŠEN-⸢az⸣ {LÚ}MUŠEN.DÙ-it <<na-aš-ma>> ŠA GIDIM ku-iš-ki NINDA-an [ ... ]"
+]
+],
+"tr": "Falls aber irgendjemand durch einen bösen Vogel (oder) mit Hilfe eines Vogelschauers das Brot eines Toten [ ... ]:",
+"trlang": "DE"
+},
+{
+"n": "123",
+"sec": "§ 11'",
+"hl": "",
+"master": "kinun=ma kāša apūn MUŠEN yēr",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 10'",
+"⸢ki⸣-nu-⸢un-ma⸣ ka-a-ša a-pu-u-un MUŠEN i-e-er"
+]
+],
+"tr": "Jetzt aber haben sie hier jenen Vogel behandelt.",
+"trlang": "DE"
+},
+{
+"n": "124",
+"sec": "§ 11'",
+"hl": "",
+"master": "n=an arḫa lāer",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 10'",
+"na-an ar-ḫa la-a-er"
+]
+],
+"tr": "Sie haben ihn gelöst.",
+"trlang": "DE"
+},
+{
+"n": "125",
+"sec": "§ 11'",
+"hl": "",
+"master": "kē=ma [ ... ] apūn ŠA GIDIM NINDA-an parkunuer",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 10'",
+"ke-e-⸢ma⸣ [ ... ] ⸢a-pu-u-un ŠA⸣ GIDIM NINDA-an pár-ku-nu-er ¬¬¬"
+]
+],
+"tr": "Diese (hier) aber haben [ ... ] jenes Brot des Toten gereinigt.",
+"trlang": "DE"
+},
+{
+"n": "126",
+"sec": "§ 12'",
+"hl": "",
+"master": "mān ŠA KUR {URU}kummanni āššauwa AWATE{MEŠ} kī pešta",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 12'",
+"ma-⸢a⸣-an ŠA KUR {URU}⸢kum⸣-ma-an-ni a-aš-⸢ša⸣-u-wa A-WA-TE{MEŠ} ki-i pé-eš-ta"
+]
+],
+"tr": "Falls er46 diese guten Worte des Landes Kummanni (weiter/hin)gegeben hat,47",
+"trlang": "DE"
+},
+{
+"n": "127",
+"sec": "§ 12'",
+"hl": "",
+"master": "našma=at=kan an-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 12'",
+"na-aš-ma-at-kán an-[ ... ]"
+]
+],
+"tr": "sei es, dass er sie [ge-...-t hat],",
+"trlang": "DE"
+},
+{
+"n": "128",
+"sec": "§ 12'",
+"hl": "",
+"master": "našma ANA DINGIR-LIM {URU}arūšna ḫalzaiš",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 13'",
+"na-aš-ma ⸢A-NA⸣ DINGIR-LIM {URU}a-ru-u-uš-na ḫal-za-iš"
+]
+],
+"tr": "oder der Gottheit (der Stadt) Arušna zugerufen hat:",
+"trlang": "DE"
+},
+{
+"n": "129",
+"sec": "§ 12'",
+"hl": "",
+"master": "kinun kāša apēdani memini ABI ŠA LU[GAL … ] šanḫ(a)",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 13'",
+"ki-nu-⸢un⸣ ka-a-ša a-pé-e-da-ni me-mi-ni A-BI ŠA LU[GAL ... ] ⸢ša⸣-an-ḫa"
+]
+],
+"tr": "Jetzt hier in jener Angelegenheit des Vaters des Köni[gs] räche [ ... ]!48",
+"trlang": "DE"
+},
+{
+"n": "130",
+"sec": "§ 12'",
+"hl": "",
+"master": "arawannašš=aya SISKUR ŠA DINGIR-LIM {URU}arūšna BAL-anzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 14'",
+"⸢a-ra⸣-wa-an-na-aš-ša-ya SISKUR ŠA DINGIR-LIM {URU}a-ru-u-uš-na BAL-an-zi"
+]
+],
+"tr": "Auch das arawanna-Opfer der Gottheit der Stadt Arušna werden sie libieren",
+"trlang": "DE"
+},
+{
+"n": "131",
+"sec": "§ 12'",
+"hl": "",
+"master": "n=at [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 14'",
+"na-at [ ... ]"
+]
+],
+"tr": "und [sie werden] es [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "132",
+"sec": "§ 12'",
+"hl": "",
+"master": "anzaš=ma=nnaš DUMU.LÚ.U19.LU kwit",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 15'",
+"an-za-aš-⸢ma-an⸣-na-aš DUMU.LÚ.U19.LU ku-it"
+]
+],
+"tr": "Weil wir aber (nur) Menschen (sind):",
+"trlang": "DE"
+},
+{
+"n": "133",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu šekkweni kwe INIM{MEŠ}12",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 15'",
+"nu še-ek-ku-e-ni ku-e INIM{MEŠ}"
+]
+],
+"tr": "Welche Worte wir wissen,",
+"trlang": "DE"
+},
+{
+"n": "134",
+"sec": "§ 12'",
+"hl": "",
+"master": "KAxU-az=na[š wet]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 15'",
+"KAxU-az-na-a[š ú-et]"
+]
+],
+"tr": "[die sind] un[s] aus dem Mund [gekommen].49",
+"trlang": "DE"
+},
+{
+"n": "135",
+"sec": "§ 12'",
+"hl": "",
+"master": "UL kwe šekkweni",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 16'",
+"Ú-⸢UL⸣ ku-e še-ek-ku-e-ni"
+]
+],
+"tr": "Welche (Worte) wir nicht wissen,",
+"trlang": "DE"
+},
+{
+"n": "136",
+"sec": "§ 12'",
+"hl": "",
+"master": "KAxU=naš=kan kwe UL wet",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 16'",
+"KAxU-na-aš-kán ku-e Ú-UL ⸢ú⸣-et"
+]
+],
+"tr": "welche uns nicht aus dem Munde gekommen sind",
+"trlang": "DE"
+},
+{
+"n": "137",
+"sec": "§ 12'",
+"hl": "",
+"master": "n=at ma-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 16'",
+"na-at ma?-[ ... ]"
+]
+],
+"tr": "und welche [ ... ],50",
+"trlang": "DE"
+},
+{
+"n": "138",
+"sec": "§ 12'",
+"hl": "",
+"master": "n=at DINGIR{MEŠ} {d}A.NUN.NA.KE4 GE6-i KI-pi šanḫandu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 17'",
+"na-⸢at⸣ DINGIR{MEŠ} {d}A.NUN.NA.KE4 GE6-i KI-pí ša-an-ḫa-an-du"
+]
+],
+"tr": "die sollen die Anunnake-Gottheiten in der dunklen Erde suchen!51",
+"trlang": "DE"
+},
+{
+"n": "139",
+"sec": "§ 12'",
+"hl": "",
+"master": "n=at kūn UD{KAM}-an [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 17'",
+"na-at ku-u-un UD{KAM}-an [ ... ]"
+]
+],
+"tr": "Es [ ... ] während dieses Tages52 [ ... ],",
+"trlang": "DE"
+},
+{
+"n": "140",
+"sec": "§ 12'",
+"hl": "",
+"master": "n=at lāttaru",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 18 '",
+"⸢na-at⸣ la-a-at-ta-ru"
+]
+],
+"tr": "und es soll gelöst werden!",
+"trlang": "DE"
+},
+{
+"n": "141",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu=kan {d}10 EN-YA KUR {URU}kummanni ašawīt IGI[{ḪI.A}-it] auš-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 18'",
+"nu-kán {d}10 EN-YA KUR {URU}kum-ma-an-ni a-ša-u-i-it IGI[{ḪI.A}-it] a-uš?-x13"
+]
+],
+"tr": "Und der Wettergott, mein Herr, [soll] das Land von Kummanni [wieder] mit gütigen Aug[en] anschauen!53",
+"trlang": "DE"
+},
+{
+"n": "142",
+"sec": "§ 12'",
+"hl": "",
+"master": "{d}10=naš aššuli annaš {UZU}UBUR maḫḫan šunnaziante[š ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 19'",
+"{d}10-na-aš aš-šu-li an-na-aš {UZU}UBUR ma-aḫ-ḫa-an ⸢šu⸣-un-na-zi-an-te-[eš ... ]"
+]
+],
+"tr": "Wie der Wettergott uns zum Guten die Brüste der Mutter gefüllt [ ... , ... ]!",
+"trlang": "DE"
+},
+{
+"n": "143",
+"sec": "§ 12'",
+"hl": "",
+"master": "išpiyanteš=ma=nnaš ANA ME KAṢI maḫḫan",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 20'",
+"⸢iš-pí-ya-an⸣-te-eš-ma-an-na-aš A-NA ME-E KA-ṢÍ-I ma-aḫ-ḫa-an"
+]
+],
+"tr": "Wie wir aber Gesättigte mit kaltem Wasser (sind),54",
+"trlang": "DE"
+},
+{
+"n": "144",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu {d}10 EN-YA a-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 20'",
+"nu {d}10 EN-YA a-[ ... ]"
+]
+],
+"tr": "[ebenso sollst (du)] Wettergott, mein Herr, [ ... ]!",
+"trlang": "DE"
+},
+{
+"n": "145",
+"sec": "§ 12'",
+"hl": "",
+"master": "n=at DUMU.L[Ú].U19.LU išpiyanumar ēšdu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 21'",
+"na-⸢at⸣ DUMU.L[Ú].⸢U19⸣.LU iš-pí-ya-nu-mar e-eš-du"
+]
+],
+"tr": "Und es soll eine Sättigung des Mensch[e]n sein!",
+"trlang": "DE"
+},
+{
+"n": "146",
+"sec": "§ 12'",
+"hl": "",
+"master": "ANA {d}10=ma=at EN-YA wal[liyatar ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 21'",
+"A-NA {d}10-ma-at EN-YA wa-al-[li-ya-tar ... ]"
+]
+],
+"tr": "Für den Wettergott aber, meinen Herrn, soll es [eine Sache der Preisung sein]!",
+"trlang": "DE"
+},
+{
+"n": "147",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu=kan ŠÀ KUR-TI ANA {d}10 NINDA.GUR4.RA pankwēšzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 22'",
+"nu-kán ⸢ŠÀ⸣ KUR-TI A-NA {d}10 NINDA.GUR4.RA pa-an-ku-e-eš-zi"
+]
+],
+"tr": "Im Inneren des Landes wird für den Wettergott das Dickbrot reichlich werden.",
+"trlang": "DE"
+},
+{
+"n": "148",
+"sec": "§ 12'",
+"hl": "",
+"master": "GEŠTIN išpantuzzi-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 22'",
+"GEŠTIN iš-pa-an-tu-uz-zi-[ ... ]"
+]
+],
+"tr": "Wein [und] Gussopfer [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "149",
+"sec": "§ 12'",
+"hl": "",
+"master": "nu {d}10 EN-YA āššawēš UN{MEŠ}-uš [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 23'",
+"nu {d}10 EN-YA a-aš-ša-u-e-eš UN{MEŠ}-uš x-[ ... ] ==="
+]
+],
+"tr": "Und [du,] Wettergott, mein Herr, [wirst] die guten Menschen [ ... ]!",
+"trlang": "DE"
+},
+{
+"n": "150",
+"sec": "§ 13'",
+"hl": "",
+"master": "DUB-1{KAM} ŠA {d}10 arkuwar tiyauwaš",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 24'",
+"DUB-1{KAM} ŠA {d}10 ar-ku-wa-ar ti-ya-u-wa-aš"
+]
+],
+"tr": "Die erste Tafel des Vortrags der Falldarlegung vor dem Wettergott,",
+"trlang": "DE"
+},
+{
+"n": "151",
+"sec": "§ 13'",
+"hl": "",
+"master": "ANA {d}UTU-ŠI=at=kan [ ... p]a[r]ā aniyan",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 24'",
+"A-NA {d}UTU-ŠI-at-kán x-[ ... ] [p]a-[r]a-a a-ni-ya-an"
+]
+],
+"tr": "sie (ist) für die Majestät [ ... vo]llst[än]dig fertiggestellt.",
+"trlang": "DE"
+},
+{
+"n": "152",
+"sec": "§ 13'",
+"hl": "",
+"master": "QATI",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 25'",
+"QA-TI"
+]
+],
+"tr": "Beendet.",
+"trlang": "DE"
+},
+{
+"n": "153",
+"sec": "§ 13'",
+"hl": "",
+"master": "ŠU {m}lūrma {LÚ}AZU TUR GÁB.[ZU.ZU ... ] DUMU {m}aki-{d}10-up",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 26'",
+"ŠU {m}lu?-u-ur-ma {LÚ}AZU TUR ⸢GÁB.⸣[ZU.ZU ... ] DUMU {m}a-ki-{d}10-up"
+]
+],
+"tr": "Hand des Lūrma55, des jungen Opferschauers, Ausge[bildeter des ... ], Sohn des Aki-Tešup.",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1:1": "Nach Hoffner H.A – Melchert H.C. 2008a, 399f. gibt es im Junghethitischen einige Fälle von Konjunktionsdoppelung, also -a und -ya, meist Gemination verursachend wie hier.",
+"§ 1:2": "Houwink ten Cate Ph.H.J. - Josephson F. 1967a, 105 und Lebrun R. 1980e, 295 ergänzen hier [memandu].",
+"§ 1:3": "Zu -maš statt -šmaš vgl. Friedrich J. 1936d, 309 mit Anm. 1.",
+"§ 1:4": "Houwink ten Cate Ph.H.J. - Josephson F. 1967a, 105 und Lebrun R. 1980e, 295 ergänzen hier [ḫalziḫḫun].",
+"§ 1:T1": "Singer I. 2002c, 81 dazu: „To be noted is the usage of the first person plural throughout the text, typical of rituals with Hurrian influence (de Roos 1998). Does it refer to the king and the queen, or rather the king and his people?“",
+"§ 1:T2": "Die Passage ist in CHD P, 297b folgendermaßen übersetzt: „We have invoked the Stormgod, lord of heaven and earth, king of the gods, [we will confes]s offence and sin before him, [and we will dispel the anger of the Stormgod].“",
+"§ 1:T3": "Am Ende der Zeile ist eine Formulierung zu erwarten, die – unter Nennung einer anderen Gottheit – derjenigen in Vs. 2 entspricht. Lebrun R. 1980e, 294 und Singer I. 2002c, 82 ergänzen hier dementsprechend „[We have invoked Šarruma(?)]“.",
+"§ 1:T4": "Bezieht sich auf die Gottheit, die in der Textlücke zuvor ergänzt werden muss.",
+"§ 1:T5": "Singer I. 2002c, 82 übersetzt hier: „[and we dispel the Strom-god's anger]. We have invoked Huzzi and Hutanni“. Ebenso Roos J. de 1983a, 224.",
+"§ 1:T6": "Am Ende der Zeile ist eine Formulierung zu erwarten, die – unter Nennung einer anderen Gottheit – derjenigen in Vs. 2 entspricht.",
+"§ 1:T7": "Bezieht sich auf die Gottheiten, die in der Textlücke zuvor ergänzt werden müssen.",
+"§ 1:T8": "Singer I. 2002c, 82 übersetzt: „The heaven [that was standing above ... ]“, vgl. auch Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 105 und Lebrun R. 1980e, 295.",
+"§ 1:T9": "Nach Hoffner H.A – Melchert H.C. 2008a, 395 ist kinuna im Junghethitischen nicht mehr analysierbar.",
+"§ 1:T10": "Singer I. 2002c, 82 ergänzt und übersetzt hier gemäß Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 105 und Lebrun R. 1980e, 295: „The earth that [was lying] below then, [the same earth is still lying below now]“.",
+"§ 1:T11": "Singer I. 2002c, 82 übersetzt trotz =aya 'auch' die Stelle folgendermaßen: „The Sun-god of Heaven who then stood in the sky above, the same [Sun-god of Heaven is still lying below now]“.",
+"§ 1:T12": "Lorenz J. – Rieken E. 2012a zur Verbindung ANA ŠA.",
+"§ 1:T13": "Singer I. 2002c, 82 hat hier: „[May] the gods [tell(?)] the gods“, vgl. auch Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 105 und Lebrun R. 1980e, 295.",
+"§ 1:T14": "Singer I. 2002c, 82 übersetzt gemäß der Ergänzung von Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 105 und Lebrun R. 1980e, 295: „I, My Majesty, Muwatalli, lord of the lands, [have] just [invoked] them, [and I make this plea].“",
+"§ 2:5": "Zum luwischen Verb tarawi(ya)- 'hand over, deliver' (Melchert H.C. 1993b, 211) gehörig?",
+"§ 2:6": "Houwink ten Cate Ph.H.J. - Josephson F. 1967a, 106 und Lebrun R. 1980e, 295 ergänzen hier noch [kišaru] nach Vs. 17.",
+"§ 2:T15": "Haas V. 1994a, 132 schreibt zu den Annunake-Gottheiten: „In der Regel aber sind die Unterweltsgötter zu einem undifferenzierten Kollektiv mit dem sumerischen Begriff a.nun.na(k) – in etwa 'die, die fürstlicher Abstammung sind' (akkadisch Anunnakkū) – zusammengefasst. Sie treten als Gruppe von sieben und neun Gottheiten auf.“",
+"§ 2:T16": "Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 115 übersetzen āššu- als Adjektiv zu takšul: „good concord“, während Singer I. 2002c, 83 nominal übersetzt: „wealth, peace“ etc.",
+"§ 2:T17": "Übersetzung gemäß der Ergänzung von Houwink ten Cate Ph.H.J. - Josephson F. 1967a, 106 und Lebrun R. 1980e, 295.",
+"§ 3:7": "Ergänzung nach Vs. 15.",
+"§ 3:T18": "Singer I. 2002c, 83 hat „may the Netherworld deities now reconcile the Storm-god with (those) mountains, rivers, wells [or springs]“.",
+"§ 3:T19": "Möglicherweise Rest einer Rasur. KI.MIN 'ebenso' bezieht sich auf die in Vs. 15 explizierte Liste.",
+"§ 4:8": "Ergänzung nach CHD Š, 44b.",
+"§ 4:9": "Ergänzung nach CHD Š, 44b.",
+"§ 4:10": "Das CHD L-N, 237b fügt hier noch <{GIŠ}KIRI6> ein.",
+"§ 4:T20": "CTH 378.1 hat an parallelen Stellen als Objekt jeweils 'meine Angelegenheit'. Singer I. 2002c, 83 emendiert offensichtlich und übersetzt „and may the Storm-god, my lord, listen to it(!)“.",
+"§ 4:T21": "Vgl. KUB 19.1 Vs 5-7.",
+"§ 4:T22": "Gemeint ist hier 'im Interesse von/wegen des Landes Kummanni'.",
+"§ 4:T23": "Anders Singer I. 2002c, 83 („solicit the gods to the Land of Kummanni“) und Roos J. de 1983a, 225 („de goden naar het land Kummanni vroeg te komen“).",
+"§ 4:T24": "Die singularische Form hat hier kollektivische Funktion.",
+"§ 4:T25": "Roos J. de 1983a, 225 ergänzt und übersetzt hier „[zal ik naspeuringen doen]“, vermutet hier also schon den Matrixsatz. Die Lücke lässt eine so umfangreiche Ergänzung jedoch nicht zu.",
+"§ 4:T26": "Hier ist eine neutrale Übersetzung gewählt, in der keine Festlegung auf Material oder Funktion der Tafeln erfolgt.",
+"§ 4:T27": "Die singularische Form hat hier kollektivische Funktion.",
+"§ 4:T28": "Singer I. 2002c, 83 versteht den Sachverhalt präsentisch und modal: „I do not manage to fulfill“.",
+"§ 4:T29": "Der nominale Singular ist in den Folgezeilen mit Plural im Verb wieder aufgegriffen.",
+"§ 4:T30": "Das CHD Š, 44b-45a versteht kuitt=aya im Sinne des verallgemeinernden Pronomens kuitta: „Whatever I shall ask a venerable old man“; Roos J. de 1983a, 225: „Ook wanneer ...“.",
+"§ 4:T31": "Nach Singer I. 2002c, 83 sind die beide Teilsätze syntaktisch gleichgeordnet und dem folgenden Teilsatz untergeordnet: „And now, while I resettle the land and you open up(?) to the population, in the fallow land wine and fertility will result“.",
+"§ 4:T32": "Angelehnt an Neu E. 1968a, 123. CHD L-N, 363a, Singer I. 2002c, 83 und Roos J. de 1983a, 225 fassen demgegenüber A.ŠÀ A.GÀR=ma=kan GEŠTIN als Lokalangabe auf.",
+"§ 4:T33": "Nach Daues A. 2010a fordert die perfektive Verbalform die Lesart 'bis' der Konjunktion kwitman-.",
+"§ 4:T34": "Die Form kuršāi ist unklar. Puhvel 1997a, 214 übersetzt wenig überzeugend „one keeps subdividing it“.",
+"§ 4:T35": "Neu E. 1968a, 125 überträgt die Stelle folgendermaßen: „und es wird damit vorangehen“. CHD L-N, 363b und Singer I. 2002c, 83 übersetzen gleichermaßen „and it shall be henceforth carried out“.",
+"§ 4:T36": "Singer I. 2002c, 83 übersetzt tarawia- mit 'maturation(?)'.",
+"§ 6:T37": "Wörtl.: 'wendet man'. Nach Neu E. 1968a, 195 unterscheiden sich die aktivischen Belege nicht von den medialen.",
+"§ 6:T38": "Roos J. de 1983a, 226 ergänzt und übersetzt „[zoals men] die gewoonlijk in steden [bouwt]“.",
+"§ 6:T39": "Zur konsekutiven Funktion der -škeuwan dai/tiye-Konstruktion im Junghethitischen vgl. Daues A. 2007a.",
+"§ 6:T40": "Roos J. de 1983a, 226 und CHD Š, 167b ergänzen hier „[U, o stormgod, mijn heer,]“ als Objekt.",
+"§ 7:T41": "Wörtl.: 'herab gebeugt'.",
+"§ 7:T42": "Vgl. oben Vs. 26-27.",
+"§ 7:T43": "Vgl. Vs. 16 und Vs. 18.",
+"§ 10':T44": "Vgl. Roos J. de 1983a, 226.",
+"§ 10':T45": "Auch Singer I. 2002c, 84 übersetzt hier: „Even if it is [the house] of a poor man, ...“.",
+"§ 11':11": "Im Text steht a.",
+"§ 12':12": "Auffällige Wortstellung.",
+"§ 12':13": "Das CHD Š, 75a liest hier aššawīt IGI[.ḪI.A-it anda] aušzi, man erwartet wegen der Parallelität zu Vs. 28 und Vs. 30 allerdings einen Imperativ an dieser Stelle.",
+"§ 12':T46": "Bezug unklar. Eventuell der Vater des Königs (s.u.). Roos J. de 1983a, 226 hat 'gij' als Subjekt, das sich als 2. Person Höflichkeitsform auf den Wettergott bezieht.",
+"§ 12':T47": "Vgl. Singer I. 2002c, 84, der wie folgt interpretiert: „If he has given away these good things of the Land of Kummanni“. Etwas anders übersetzt Roos J. de 1983a, 226: „Wanneer gij deze goede opdrachten betreffende het land Kummanni en als die [ ... ]“.",
+"§ 12':T48": "Nach der Lesung von Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 109 und Lebrun R. 1980e, 298 ergänzt Singer I. 2002c, 85 ein weiteres Prädikat und übersetzt: „now behold, in that matter the king's father [is responsible].“ Roos J. de 1983a, 226 hat „[ ... ] voor die gebeurtenis de vader van de koning [en] neemt gij wraak [op hem alleen]“.",
+"§ 12':T49": "Singer I. 2002c, 85 übersetzt: „Since we are only human, the words which we know, [which came] forth from our mouths“. Ähnlich Roos J. de 1983a, 226: „Er zijn, omdat wij stervelingen zijn, zaken die wij kennen en [die] uit inze mond [kwamen]“.",
+"§ 12':T50": "Roos J. de 1983a, 226 ergänzt hier „wa[nner] die [laatste oorzaak zijn van de problemen]“.",
+"§ 12':T51": "Anders CHD Š, 168a („let the Anunnaki gods avenge them (i.e., the words) in the dark netherworld“) und Roos J. de 1983a, 226 („laten (dan) de Anunnaki-goden daarvoor wraak nemen op de donkere aarde“ ), doch geht es hier um die Beseitigung der Unkenntnis der Menschen durch die Annunnake-Gottheiten.",
+"§ 12':T52": "Wegen -at- im selben Satz muss es sich hierbei um einen Akkusativ der zeitlichen Erstreckung handeln.",
+"§ 12':T53": "Auch Singer I. 2002c, 85 ergänzt und übersetzt unter Zugrundelegung einer Imperativform: „May the Storm-god, my lord, [regard] the land of Kummanni with conciliatory eyes“. Anders CHD Š, 75a: „The Stormgod, my lord, looks upon the country of Kummanni with benevolent eyes!“.",
+"§ 12':T54": "Nach Singer I. 2002c, 85: „Just as the Storm-god fills the mother's breast for our benefit, [so let ... ]. And just as we are satisfied with cold water, in this same way [let] the Stormgod, my lord, [give us(?)] water(?)“. Ebenso Roos J. de 1983a, 226.",
+"§ 13':T55": "Zum Namen s. Singer I. 1996a, 162, n. 353.",
+"T1": "Singer I. 2002c, 81 dazu: „To be noted is the usage of the first person plural throughout the text, typical of rituals with Hurrian influence (de Roos 1998). Does it refer to the king and the queen, or rather the king and his people?“",
+"T2": "Die Passage ist in CHD P, 297b folgendermaßen übersetzt: „We have invoked the Stormgod, lord of heaven and earth, king of the gods, [we will confes]s offence and sin before him, [and we will dispel the anger of the Stormgod].“",
+"T3": "Am Ende der Zeile ist eine Formulierung zu erwarten, die – unter Nennung einer anderen Gottheit – derjenigen in Vs. 2 entspricht. Lebrun R. 1980e, 294 und Singer I. 2002c, 82 ergänzen hier dementsprechend „[We have invoked Šarruma(?)]“.",
+"T4": "Bezieht sich auf die Gottheit, die in der Textlücke zuvor ergänzt werden muss.",
+"T5": "Singer I. 2002c, 82 übersetzt hier: „[and we dispel the Strom-god's anger]. We have invoked Huzzi and Hutanni“. Ebenso Roos J. de 1983a, 224.",
+"T6": "Am Ende der Zeile ist eine Formulierung zu erwarten, die – unter Nennung einer anderen Gottheit – derjenigen in Vs. 2 entspricht.",
+"T7": "Bezieht sich auf die Gottheiten, die in der Textlücke zuvor ergänzt werden müssen.",
+"T8": "Singer I. 2002c, 82 übersetzt: „The heaven [that was standing above ... ]“, vgl. auch Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 105 und Lebrun R. 1980e, 295.",
+"T9": "Nach Hoffner H.A – Melchert H.C. 2008a, 395 ist kinuna im Junghethitischen nicht mehr analysierbar.",
+"T10": "Singer I. 2002c, 82 ergänzt und übersetzt hier gemäß Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 105 und Lebrun R. 1980e, 295: „The earth that [was lying] below then, [the same earth is still lying below now]“.",
+"T11": "Singer I. 2002c, 82 übersetzt trotz =aya 'auch' die Stelle folgendermaßen: „The Sun-god of Heaven who then stood in the sky above, the same [Sun-god of Heaven is still lying below now]“.",
+"T12": "Lorenz J. – Rieken E. 2012a zur Verbindung ANA ŠA.",
+"T13": "Singer I. 2002c, 82 hat hier: „[May] the gods [tell(?)] the gods“, vgl. auch Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 105 und Lebrun R. 1980e, 295.",
+"T14": "Singer I. 2002c, 82 übersetzt gemäß der Ergänzung von Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 105 und Lebrun R. 1980e, 295: „I, My Majesty, Muwatalli, lord of the lands, [have] just [invoked] them, [and I make this plea].“",
+"T15": "Haas V. 1994a, 132 schreibt zu den Annunake-Gottheiten: „In der Regel aber sind die Unterweltsgötter zu einem undifferenzierten Kollektiv mit dem sumerischen Begriff a.nun.na(k) – in etwa 'die, die fürstlicher Abstammung sind' (akkadisch Anunnakkū) – zusammengefasst. Sie treten als Gruppe von sieben und neun Gottheiten auf.“",
+"T16": "Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 115 übersetzen āššu- als Adjektiv zu takšul: „good concord“, während Singer I. 2002c, 83 nominal übersetzt: „wealth, peace“ etc.",
+"T17": "Übersetzung gemäß der Ergänzung von Houwink ten Cate Ph.H.J. - Josephson F. 1967a, 106 und Lebrun R. 1980e, 295.",
+"T18": "Singer I. 2002c, 83 hat „may the Netherworld deities now reconcile the Storm-god with (those) mountains, rivers, wells [or springs]“.",
+"T19": "Möglicherweise Rest einer Rasur. KI.MIN 'ebenso' bezieht sich auf die in Vs. 15 explizierte Liste.",
+"T20": "CTH 378.1 hat an parallelen Stellen als Objekt jeweils 'meine Angelegenheit'. Singer I. 2002c, 83 emendiert offensichtlich und übersetzt „and may the Storm-god, my lord, listen to it(!)“.",
+"T21": "Vgl. KUB 19.1 Vs 5-7.",
+"T22": "Gemeint ist hier 'im Interesse von/wegen des Landes Kummanni'.",
+"T23": "Anders Singer I. 2002c, 83 („solicit the gods to the Land of Kummanni“) und Roos J. de 1983a, 225 („de goden naar het land Kummanni vroeg te komen“).",
+"T24": "Die singularische Form hat hier kollektivische Funktion.",
+"T25": "Roos J. de 1983a, 225 ergänzt und übersetzt hier „[zal ik naspeuringen doen]“, vermutet hier also schon den Matrixsatz. Die Lücke lässt eine so umfangreiche Ergänzung jedoch nicht zu.",
+"T26": "Hier ist eine neutrale Übersetzung gewählt, in der keine Festlegung auf Material oder Funktion der Tafeln erfolgt.",
+"T27": "Die singularische Form hat hier kollektivische Funktion.",
+"T28": "Singer I. 2002c, 83 versteht den Sachverhalt präsentisch und modal: „I do not manage to fulfill“.",
+"T29": "Der nominale Singular ist in den Folgezeilen mit Plural im Verb wieder aufgegriffen.",
+"T30": "Das CHD Š, 44b-45a versteht kuitt=aya im Sinne des verallgemeinernden Pronomens kuitta: „Whatever I shall ask a venerable old man“; Roos J. de 1983a, 225: „Ook wanneer ...“.",
+"T31": "Nach Singer I. 2002c, 83 sind die beide Teilsätze syntaktisch gleichgeordnet und dem folgenden Teilsatz untergeordnet: „And now, while I resettle the land and you open up(?) to the population, in the fallow land wine and fertility will result“.",
+"T32": "Angelehnt an Neu E. 1968a, 123. CHD L-N, 363a, Singer I. 2002c, 83 und Roos J. de 1983a, 225 fassen demgegenüber A.ŠÀ A.GÀR=ma=kan GEŠTIN als Lokalangabe auf.",
+"T33": "Nach Daues A. 2010a fordert die perfektive Verbalform die Lesart 'bis' der Konjunktion kwitman-.",
+"T34": "Die Form kuršāi ist unklar. Puhvel 1997a, 214 übersetzt wenig überzeugend „one keeps subdividing it“.",
+"T35": "Neu E. 1968a, 125 überträgt die Stelle folgendermaßen: „und es wird damit vorangehen“. CHD L-N, 363b und Singer I. 2002c, 83 übersetzen gleichermaßen „and it shall be henceforth carried out“.",
+"T36": "Singer I. 2002c, 83 übersetzt tarawia- mit 'maturation(?)'.",
+"T37": "Wörtl.: 'wendet man'. Nach Neu E. 1968a, 195 unterscheiden sich die aktivischen Belege nicht von den medialen.",
+"T38": "Roos J. de 1983a, 226 ergänzt und übersetzt „[zoals men] die gewoonlijk in steden [bouwt]“.",
+"T39": "Zur konsekutiven Funktion der -škeuwan dai/tiye-Konstruktion im Junghethitischen vgl. Daues A. 2007a.",
+"T40": "Roos J. de 1983a, 226 und CHD Š, 167b ergänzen hier „[U, o stormgod, mijn heer,]“ als Objekt.",
+"T41": "Wörtl.: 'herab gebeugt'.",
+"T42": "Vgl. oben Vs. 26-27.",
+"T43": "Vgl. Vs. 16 und Vs. 18.",
+"T44": "Vgl. Roos J. de 1983a, 226.",
+"T45": "Auch Singer I. 2002c, 84 übersetzt hier: „Even if it is [the house] of a poor man, ...“.",
+"T46": "Bezug unklar. Eventuell der Vater des Königs (s.u.). Roos J. de 1983a, 226 hat 'gij' als Subjekt, das sich als 2. Person Höflichkeitsform auf den Wettergott bezieht.",
+"T47": "Vgl. Singer I. 2002c, 84, der wie folgt interpretiert: „If he has given away these good things of the Land of Kummanni“. Etwas anders übersetzt Roos J. de 1983a, 226: „Wanneer gij deze goede opdrachten betreffende het land Kummanni en als die [ ... ]“.",
+"T48": "Nach der Lesung von Houwink ten Cate Ph.H.J. – Josephson F. 1967a, 109 und Lebrun R. 1980e, 298 ergänzt Singer I. 2002c, 85 ein weiteres Prädikat und übersetzt: „now behold, in that matter the king's father [is responsible].“ Roos J. de 1983a, 226 hat „[ ... ] voor die gebeurtenis de vader van de koning [en] neemt gij wraak [op hem alleen]“.",
+"T49": "Singer I. 2002c, 85 übersetzt: „Since we are only human, the words which we know, [which came] forth from our mouths“. Ähnlich Roos J. de 1983a, 226: „Er zijn, omdat wij stervelingen zijn, zaken die wij kennen en [die] uit inze mond [kwamen]“.",
+"T50": "Roos J. de 1983a, 226 ergänzt hier „wa[nner] die [laatste oorzaak zijn van de problemen]“.",
+"T51": "Anders CHD Š, 168a („let the Anunnaki gods avenge them (i.e., the words) in the dark netherworld“) und Roos J. de 1983a, 226 („laten (dan) de Anunnaki-goden daarvoor wraak nemen op de donkere aarde“ ), doch geht es hier um die Beseitigung der Unkenntnis der Menschen durch die Annunnake-Gottheiten.",
+"T52": "Wegen -at- im selben Satz muss es sich hierbei um einen Akkusativ der zeitlichen Erstreckung handeln.",
+"T53": "Auch Singer I. 2002c, 85 ergänzt und übersetzt unter Zugrundelegung einer Imperativform: „May the Storm-god, my lord, [regard] the land of Kummanni with conciliatory eyes“. Anders CHD Š, 75a: „The Stormgod, my lord, looks upon the country of Kummanni with benevolent eyes!“.",
+"T54": "Nach Singer I. 2002c, 85: „Just as the Storm-god fills the mother's breast for our benefit, [so let ... ]. And just as we are satisfied with cold water, in this same way [let] the Stormgod, my lord, [give us(?)] water(?)“. Ebenso Roos J. de 1983a, 226.",
+"T55": "Zum Namen s. Singer I. 1996a, 162, n. 353."
+}
+}

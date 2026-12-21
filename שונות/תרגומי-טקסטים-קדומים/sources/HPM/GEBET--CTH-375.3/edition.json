@@ -1,0 +1,297 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.3",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.3 (TX 2015-08-29, TRde 2015-01-11)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4",
+"title": "§ 4",
+"hl": ""
+},
+{
+"id": "§ 5",
+"title": "§ 5",
+"hl": ""
+},
+{
+"id": "§ 6",
+"title": "§ 6",
+"hl": ""
+},
+{
+"id": "§ 7",
+"title": "§ 7",
+"hl": ""
+},
+{
+"id": "§ 8",
+"title": "§ 8",
+"hl": ""
+},
+{
+"id": "§ 9",
+"title": "§ 9",
+"hl": ""
+},
+{
+"id": "§ 10'",
+"title": "§ 10'",
+"hl": ""
+},
+{
+"id": "§ 11' ",
+"title": "§ 11' ",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[{URU}]iškurūḫaš URU-aš ḫūmanz(a) [{L]}Ú.MEŠtapariyaliešš=a {m}kannunnuš {m}piddumūwašš=a",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 1",
+"[{URU}]⸢iš-ku⸣-ru-u-ḫa-aš URU-aš ḫu-u-ma-an-za [{L]}Ú.MEŠta-pa-ri-ya-li-eš-ša {m}ka-an-nu-un-nu-[u]š {m}pí-id-du-mu-u-wa-aš-ša ¬¬¬"
+]
+],
+"tr": "Iškuruḫa, die ganze Stadt, und die Befehlshaber Kannunnu und Piddumuwa,",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2",
+"hl": "",
+"master": "{URU}tiwaraš URU-aš ḫūmanz(a) {LÚ.MEŠ}tapariyal[iešš=a] {m}pikašduiliš {m}ḫirḫirrišš=a",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 4",
+"{URU}ti-wa-ra-aš URU-aš ḫu-u-ma-an-za {LÚ.MEŠ}ta-pa-ri-ya-l[i-eš-ša] {m}pí-ka-aš-du-i-li-iš {m}ḫi-ir-ḫi-ir-ri-iš-ša ¬¬¬"
+],
+[
+"B",
+"1'",
+"⸢{m}⸣p[í-ka-aš-du-i-li-iš … ] ¬¬¬"
+]
+],
+"tr": "Tiwara, die ganze Stadt, [und] die Befehlsha[ber] Pikašdwili und Ḫirḫirri,",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 3",
+"hl": "",
+"master": "{URU}pišunupaššiš URU-aš ḫūmanz(a) {LÚ.MEŠ}tapariliešš=a {m}piḫataḫiš {m}pēḫataḫilašš=a",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 6",
+"{URU}pi-šu-nu-pa-aš-ši-iš URU-aš ḫu-u-ma-an-za {LÚ.MEŠ}ta-pa-ri-⸢li⸣-eš-ša {m}pi-ḫa-ta-ḫi-iš {m}pé-e-ḫa-ta-ḫi-la-aš-ša ¬¬¬"
+],
+[
+"B",
+"2'",
+"{URU}pi-[šu-nu-pa-aš-ši-iš … ] {LÚ.MEŠ}t[a-pa-ri-li-eš-ša … ] ⸢{m}⸣pí-ḫ[a-ta-ḫi-la-aš-ša] ¬¬¬"
+]
+],
+"tr": "Pišunupašši, die ganze Stadt, und die Befehlshaber Piḫataḫi und Peḫataḫila,",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 4",
+"hl": "",
+"master": "{URU}ziḫarziyaš URU-aš ḫūmanz(a) {LÚ.MEŠ}tapariyaliešš=a {m}pigganušša[š ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 9",
+"⸢{URU}⸣zi-ḫar-zi-ya-aš URU-aš ḫu-u-ma-an-za [{L]}Ú.MEŠta-pa-ri-ya-li-eš-ša {m}pi-ig-ga-nu-uš-ša-[aš? ... ] ¬¬¬"
+],
+[
+"B",
+"5'",
+"{URU}z[i-ḫar-zi-ya-aš … ] {LÚ.MEŠ}t[a-pa-ri-ya-li-eš-ša ... ] ¬¬¬"
+]
+],
+"tr": "Ziḫarziya, die ganze Stadt, und die Befehlshaber Pigganušša [ ... ],",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 5",
+"hl": "",
+"master": "{URU}talmaliyaš URU-aš ḫūmanz(a) {LÚ.MEŠ}tapariyaliyēšš=a {m}pazziziš pišdumu-[ … ] {m}artuḫ-[ … ]",
+"words": [],
+"mss": [
+[
+"A1 + A2",
+"Vs. I 11",
+"{URU}tal-ma-li-ya-aš URU-aš ḫu-u-ma-an-za {LÚ.MEŠ}ta-pa-ri-ya-li-i-e-eš-⸢ša⸣ {m}pa-az-zi-zi-iš pí-iš-du-⸢mu⸣-[ _ ] x x [ … ] ⸢{m}ar-tu-uḫ⸣-x x x [ … ] ¬¬¬"
+],
+[
+"B",
+"7'",
+"{URU}ta[l-ma-li-ya-aš … ] ⸢{LÚ.MEŠ}⸣[ta-pa-ri-ya-li-i-e-eš-ša ... ]"
+]
+],
+"tr": "Talmaliya, die ganze Stadt, und die Befehlshaber Pazzizi Pišdumu-[ ... und] Artuḫ-[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 6",
+"hl": "",
+"master": "[{U]}RUiškalu-[ … ] {m}pitt[u- … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 2'",
+"[{U]}RUiš-ka-lu-x-[ … ] ⸢{m}⸣pí-it-t[u- … ] ¬¬¬"
+]
+],
+"tr": "Iškalu-[ ..., die ganze Stadt, und die Befehlshaber] Pitt[u- ... ]",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 7",
+"hl": "",
+"master": "{URU}taḫani-[ ... ] {LÚ.M[}EŠt]ap[ariyaliešš=a … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 4'",
+"{URU}ta-ḫa-⸢ni⸣-[ … ] {LÚ.M[}EŠt]a-p[a-ri-ya-li-eš-ša ... ] ¬¬¬"
+]
+],
+"tr": "Taḫani-[ ..., die ganze Stadt, und] die [B[ef[ehlshaber ... ]",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 8",
+"hl": "",
+"master": "{URU}kapir[u- … ] {m}pūti[š- … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 6'",
+"{URU}ka-pí-r[u- … ] {m}pu-u-ti-i[š?- … ] ¬¬¬"
+]
+],
+"tr": "Kapir[u- ..., die ganze Stadt, und die Befehlshaber] Puti[š- ... ]",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 9",
+"hl": "",
+"master": "{URU}ziku[r- … {L]}Ú.MEŠtapa[riyaliešš=a … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 8'",
+"{URU}zi-ku-ú[r?- … ] [{L]}Ú.MEŠta-⸢pa⸣-[ri-ya-li-eš-ša …] ¬¬¬"
+]
+],
+"tr": "Ziku[r- ..., die ganze Stadt, und d]ie Befeh[lshaber ... ]",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 10'",
+"hl": "",
+"master": "[ … ] ANA [ … ] {MUNUS}ENS[I … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 1'",
+"x ⸢A?-NA?⸣ x [ … ] {MUNUS}ENS[I … ] ¬¬¬"
+]
+],
+"tr": "[ ... ] dem [ ... ] Seher[in ... ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 11' ",
+"hl": "",
+"master": "DUB 2{KAM}",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 3'",
+"DUB 2{KAM}"
+]
+],
+"tr": "Zweite Tafel -",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 11' ",
+"hl": "",
+"master": "PANI D[INGIR]{MEŠ}-kan GIM-an [ … ] anda memi[š]kanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 3'",
+"PA-NI D[INGIR]⸢{MEŠ}⸣-kán GIM-an [ … ] an-da me-mi-i[š]-kán-zi"
+]
+],
+"tr": "wie man in [ ... ] vor den [Götter]n spri[c]ht -",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 11' ",
+"hl": "",
+"master": "ŠA {d}UTU {URU}arinna QAT[I … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 5'",
+"ŠA {d}UTU {URU}a-ri-in-na1 QA-T[I … ]"
+]
+],
+"tr": "der Sonnengöttin von Arinna (ist) be[endet].",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1:T1": "Singer I. 2002c, 40 stellt die Überlegung an, dass die hier aufgelisteten, nördlich gelegenen Städte mit ihren Befehlshaber vielleicht bei der Zeremonie, in deren Rahmen das Gebet verlesen wurde, anwesend waren.",
+"§ 11' :1": "{URU}a-ri-in-na über Rasur.",
+"T1": "Singer I. 2002c, 40 stellt die Überlegung an, dass die hier aufgelisteten, nördlich gelegenen Städte mit ihren Befehlshaber vielleicht bei der Zeremonie, in deren Rahmen das Gebet verlesen wurde, anwesend waren."
+}
+}

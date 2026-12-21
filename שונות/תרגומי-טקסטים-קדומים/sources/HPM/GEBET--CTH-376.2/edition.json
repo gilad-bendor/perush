@@ -1,0 +1,782 @@
+{
+"kind": "GEBET",
+"cth": "CTH 376.2",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 376.2 (TX 2015-08-29, TRde 2015-01-09)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+},
+{
+"id": "§ 6'",
+"title": "§ 6'",
+"hl": ""
+},
+{
+"id": "§ 7''",
+"title": "§ 7''",
+"hl": ""
+},
+{
+"id": "§ 8''",
+"title": "§ 8''",
+"hl": ""
+},
+{
+"id": "§ 9''",
+"title": "§ 9''",
+"hl": ""
+},
+{
+"id": "§ 10'''",
+"title": "§ 10'''",
+"hl": ""
+},
+{
+"id": "§ 11'''",
+"title": "§ 11'''",
+"hl": ""
+},
+{
+"id": "§ 12'''",
+"title": "§ 12'''",
+"hl": ""
+},
+{
+"id": "§ 13'''",
+"title": "§ 13'''",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … t]arnatten",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 1'",
+"[ … t]ar-na-at-tén"
+]
+],
+"tr": "Ihr habt [ ... z]ugelassen",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu K[UR {URU}KÙ.BABBAR-ti … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 1'",
+"nu K[UR {URU}KÙ.BABBAR-ti] [ … ]"
+]
+],
+"tr": "und [ ... ] L[and ... ]:",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ] {DUG}išpantuz[i=ya … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 2'",
+"[ … ] {DUG}iš-pa-an-tu-z[i-ya … ] ¬¬¬"
+]
+],
+"tr": "[ ... ] Gussopf[er].",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … k]wiēš annešker",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 3'",
+"[ … k]u-i-e-eš an-né-eš-ker"
+]
+],
+"tr": "[W]elche [ ... ] zu säen pflegten,",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2'",
+"hl": "",
+"master": "n=a[t … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 3'",
+"na-a[t _ _ ]"
+]
+],
+"tr": "d[ie ... ].",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 3'",
+"[ … ] [ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … natt]a kwiški",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 4'",
+"[ … na-at-t]a ku-iš-ki"
+]
+],
+"tr": "[ ... ni]emand [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 2'",
+"hl": "",
+"master": "MUNUS{MEŠ} {NA4}AR[A5 … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 4'",
+"MUNUS{MEŠ} {NA4}AR[A5 {…} ] [ … ]"
+]
+],
+"tr": "[Welche] Frauen (mit dem) Mü[hl]stein [ ... ]:",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … Š]A DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} UL [kwiški … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 5'",
+"[ _ _ _ Š]A DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} Ú-UL [ku-iš-ki … ] ¬¬¬"
+]
+],
+"tr": "N[iemand ... (für)] das Dickbrot der Götter.",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 3'",
+"hl": "",
+"master": "[{UDU}auliūš=k]an GU4{ḪI.A} UDU{ḪI.A} ḫāliyaz a[šaunaz … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 6'",
+"[{UDU}a-ú-li-ú-uš-k]án GU4{ḪI.A} UDU{ḪI.A} ḫa-a-li-ya-az a-[ša-u-na-az … ]"
+]
+],
+"tr": "[Von welchen] Hürden (und) G[ehegen ... ], (also) Rinder (und) Schafe, [ ... ],",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … ak]er",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 6'",
+"[ … ] [ … a-k]e-er"
+]
+],
+"tr": "sie [ ... starb]en.",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 3'",
+"hl": "",
+"master": "ḫāli=ya ašāw[ar ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 7'",
+"ḫa-a-li-ya a-ša-a-u-w[a-ar ... ] ¬¬¬"
+]
+],
+"tr": "Auch Hürden (und) Gehe[ge ... ].",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … NINDA.GUR4.R]A{ḪI.A} {DUG}išpantuzzi [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 8'",
+"[ … NINDA.GUR4.R]A{ḪI.A} {DUG}iš-pa-an-tu-uz-zi [ … ]"
+]
+],
+"tr": "[ ... Dickbro]t, Gussopfer [ ... ],",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … DING]IR{MEŠ} apēdani=ya ud[dani … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 9'",
+"[ … DING]IR{MEŠ} a-pé-e-da-ni-ya ud-[da-ni … ] ¬¬¬"
+]
+],
+"tr": "[und ihr, Gött]er, [ werdet uns] auch in jener An[gelegenheit ... ].",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 5'",
+"hl": "",
+"master": "[ … ḫattat]ar=šummit ḫar(a)kt[a]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 10'",
+"[ … ḫa-at-ta-t]ar-šum-mi-it ḫar-ak-t[a]"
+]
+],
+"tr": "[ ... ] ist unsere [Weish]eit verloren gegang[en].",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 5'",
+"hl": "",
+"master": "[ … ] n=[at … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 11'",
+"[ … ] n[a-at … ] ¬¬¬"
+]
+],
+"tr": "[ ... ], d[as ... ].",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 12'",
+"[ ... ]-x x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 7''",
+"hl": "",
+"master": "[ ... šanḫiškanz]i",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 1'",
+"[ ... ša-an-ḫi-iš-kán-z]i"
+]
+],
+"tr": "[ ... zu schädig]en.",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 7''",
+"hl": "",
+"master": "É{MEŠ}.DINGIR{MEŠ}=ma [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 1'",
+"É{MEŠ}.DINGIR{MEŠ}-ma [ … ]"
+]
+],
+"tr": "Die Tempel aber [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 7''",
+"hl": "",
+"master": "[ ... {URU}kal]ašma [ ... {GIŠ}ZAG.GA]R.RA{ḪI.A} pipper",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 2'",
+"[ ... {URU}ka?-l]a-aš-ma [ ... {GIŠ}ZAG.GA]R?.RA{ḪI.A} pi-ip-pé-er"
+]
+],
+"tr": "[ ... in Kal]ašma [ ... ] warfen sie [Opferti]sche um",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 7''",
+"hl": "",
+"master": "É.DINGIR{MEŠ}=ya šarwaer",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 3'",
+"É.DINGIR{MEŠ}-ya ša-ar-wa!-er"
+]
+],
+"tr": "und die Tempel plünderten sie.",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 7''",
+"hl": "",
+"master": "URU{ḪI.A}=m[a] ŠA {d}newašai[l] šanḫeškanzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 3'",
+"URU{ḪI.A}-m[a?] ŠA!? {d}ne-wa-ša-i[l?] ša-an-ḫe-eš-kán-zi1 ¬¬¬"
+]
+],
+"tr": "Die Städte ab[er] des Gottes Newašai[l] suchen sie heim.",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 8''",
+"hl": "",
+"master": "[ ... ḫūm]anda KUR.KUR{MEŠ}-TIM [ ... ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 4'",
+"[ ... ḫu-u-m]a-an-da KUR.KUR{MEŠ}-TIM [ ... ]"
+]
+],
+"tr": "[ ... al]le Länder [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 8''",
+"hl": "",
+"master": "[ ... ]-yanta=ma [ ... ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 5'",
+"[ ... ]-ya-an-ta-ma [ ... ]"
+]
+],
+"tr": "[ ... ] aber [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 8''",
+"hl": "",
+"master": "[ ... ] {LÚ.MEŠ}SIPA.UDU {LÚ} ŠAḪ=ya [ ... ar]kamman piddāer",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 6'",
+"[ ... ]-x {LÚ.MEŠ}SIPA.UDU (Rasur) {LÚ}ŠAḪ-ya [ ... ar]-kam-ma-an píd-da-a-er ¬¬¬"
+]
+],
+"tr": "[ ... ] die Schafhirten und Schweinehirt(en) zahlten [ ... Tr]ibutzahlung.",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 9''",
+"hl": "",
+"master": "[ … a]rkamman arḫa [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 8'",
+"[ … a]r-kam-ma-an ar-⸢ḫa⸣ [ … ]"
+]
+],
+"tr": "[Sie] vernach[lässigten die T]ributzahlung.",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 9''",
+"hl": "",
+"master": "[ … kar]ū KUR {URU}ḫat[ti … UR.MA]Ḫ mān [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 9'",
+"[ … ka-r]u-ú KUR {URU}ḫa-at-[ti] [ … UR.MA]Ḫ ma-a-an [ … ]"
+]
+],
+"tr": "Früher das Land Ḫat[ti ... ] wie [ein Löw]e.6",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 9''",
+"hl": "",
+"master": "[ ... ] ḫarn[inkišket]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 11'",
+"[ ... ] ⸢ḫar⸣-n[i-in-ki-iš-ke-et?]"
+]
+],
+"tr": "[Es ... ] vern[ichtete ... ]",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 10'''",
+"hl": "",
+"master": "[ … DINGIR{MEŠ}]-na[š] U[L … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 1'",
+"[ _ _ DINGIR{MEŠ}]-⸢na⸣-[aš] ⸢Ú⸣-U[L … ]"
+]
+],
+"tr": "[... den Gött]er[n (gegenüber)] ni[cht ... ]:",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 10'''",
+"hl": "",
+"master": "[ … ] idalawaš ḫark[anzi]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 1'",
+"[ … ] [ … ] ⸢i-da⸣-la-u-aš ḫar-k[án-zi]"
+]
+],
+"tr": "[ ... sollen nicht] mit den Bösen zugrun[de gehen]!",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 10'''",
+"hl": "",
+"master": "[ … 1-E]N É-TUM našma 1-E[N … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 2'",
+"[ … ] [ _ _ _ 1-E]N ⸢É⸣-TUM na-aš-ma 1-E[N _ ]"
+]
+],
+"tr": "[ ... ein ein]zelnes Haus oder ein ein[zelner ... ],",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 10'''",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 3'",
+"[ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ]!",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 11'''",
+"hl": "",
+"master": "[KUR {URU}ḫatt]i=ma=kan DINGIR{MEŠ} anda SI[G5-it … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 4'",
+"[KUR {URU}ḫa-at-t]i-ma-kán DINGIR{MEŠ} an-da SI[G5-it … ]"
+]
+],
+"tr": "[Das Land Ḫatt]i aber [schaut], (ihr) Götter, mit gu[ten ... ]!",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 11'''",
+"hl": "",
+"master": "[ … ḫinka]n idalawaš KUR-eaš pešt[en]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 5'",
+"[ … ḫi-in-ká]n i-da-la-u-aš KUR-e-aš pé-eš-t[én] ¬¬¬"
+]
+],
+"tr": "[... Seuch]e [aber] geb[t] den bösen Ländern!",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[INA KUR {URU}K]Ù.BABBAR-ti=ma māu šiešdu",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 6'",
+"[I-NA KUR {URU}K]Ù.BABBAR-ti-ma ma-a-ú ši-eš-du"
+]
+],
+"tr": "[Im Lande Ḫ]atti aber soll (es) wachsen (und) gedeihen!",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ … k]aruwiliatta kiša[ru]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 6'",
+"[ … ] [ _ _ k]a-ru-ú-i-li-at-ta ki-ša-[ru] ¬¬¬"
+]
+],
+"tr": "[ ... soll wie f]rüher werd[en]!",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 13'''",
+"hl": "",
+"master": "[ … ] LUGAL-uš=ma INA {URU}PÚ-na arkuwar iy[at]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 8'",
+"[ … ] LUGAL-uš-ma I-NA {URU}PÚ-na ar-ku-wa-ar i-y[a-at]"
+]
+],
+"tr": "[Als] der König aber in Arinna eine Falldarlegung ma[chte],",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 13'''",
+"hl": "",
+"master": "[ … ] dāš",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 9'",
+"[ … ]-x da-a-aš"
+]
+],
+"tr": "nahm er [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 13'''",
+"hl": "",
+"master": "nu=kan anda SIG5-wi INA U[D- … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 9'",
+"nu-kán an-da SIG5-u-i I-NA U[D- … ]"
+]
+],
+"tr": "und [gab] (es) dabei dem guten Ta[g].",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 13'''",
+"hl": "",
+"master": "[arkuw]ar tiyawar ME-aš",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 10'",
+"[ar-ku-w]a-ar ti-ya-u-wa-ar ME-aš"
+]
+],
+"tr": "Die Vorlegung (seines) Falls nahm er",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§ 13'''",
+"hl": "",
+"master": "n=at AN[A … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 10'",
+"na-⸢at⸣ A-N[A … ]"
+]
+],
+"tr": "und [gab] es dem [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§ 13'''",
+"hl": "",
+"master": "[ … ] NINDA.GUR4.RA ADAMMA=ya ME-aš",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 11'",
+"[ _ _ ] NINDA.GUR4.RA A-DAM-MA-ya ME-aš"
+]
+],
+"tr": "[ ... ,] Dickbrot (und) rotes Blut nahm er",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§ 13'''",
+"hl": "",
+"master": "n=at p[angawi pāiš]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. 11'",
+"na-at p[a-an-ga-u-i _ _ _ ] ¬¬¬"
+]
+],
+"tr": "und [gab] es der M[enge].",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1':T1": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 3'-6' mit Dupl. (CTH 376.1).",
+"§ 2':T2": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 6'-10' mit Dupl. (CTH 376.1).",
+"§ 3':T3": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 11'-13' mit Dupl. (CTH 376.1).",
+"§ 4':T4": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 14'-17' mit Dupl. (CTH 376.1).",
+"§ 5':T5": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 17'-19' mit Dupl. (CTH 376.1).",
+"§ 7'':1": "Die Zeile ist über den Rand auf die Rs. gezogen.",
+"§ 9'':T6": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 44'-46' mit Dupl. (CTH 376.1).",
+"§ 11''':T8": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.4+ Rs. 14f. mit Dupl. (CTH 376.1).",
+"§ 12''':T9": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.4+ Rs. 16f. mit Dupl. (CTH 376.1)",
+"T1": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 3'-6' mit Dupl. (CTH 376.1).",
+"T2": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 6'-10' mit Dupl. (CTH 376.1).",
+"T3": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 11'-13' mit Dupl. (CTH 376.1).",
+"T4": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 14'-17' mit Dupl. (CTH 376.1).",
+"T5": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 17'-19' mit Dupl. (CTH 376.1).",
+"T6": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 44'-46' mit Dupl. (CTH 376.1).",
+"T7": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 55'-59' mit Dupl. (CTH 376.1).",
+"T8": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.4+ Rs. 14f. mit Dupl. (CTH 376.1).",
+"T9": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.4+ Rs. 16f. mit Dupl. (CTH 376.1)"
+}
+}

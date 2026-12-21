@@ -1,0 +1,214 @@
+{
+"kind": "GEBET",
+"cth": "CTH 378.8",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 378.8 (TX 2015-08-29, TRde 2015-01-05)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]-iš [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 1'",
+"[ ... ]-x-⸢iš⸣ [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]-ni=pat [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 2'",
+"[ ... ]-ni-pát x [ ... ]"
+]
+],
+"tr": "[ ... ] eben [jene]m [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]-ekd[u]",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 3'",
+"[ ... ]-x-ek-d[u]"
+]
+],
+"tr": "[ ... ]soll [ ... ]-en!",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ] NINDA.GUR4.RA-in [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 4'",
+"[ ... ] NINDA.GUR4.RA-in [ ... ]"
+]
+],
+"tr": "[ ... ] Dickbrot [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu kinun [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 5'",
+"nu ki-nu-un [ ... ]"
+]
+],
+"tr": "Und jetzt [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... išpandu]zzi=ya [ ... ]-un",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 6'",
+"[ ... iš-pa-an-du-u]z-zi-ya [ ... ]-⸢un⸣"
+]
+],
+"tr": "[ ... ] und [ein Gussop]fer [ ... ]-te ich.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu DINGIR{MEŠ} QATAMMA [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 7'",
+"nu DINGIR{MEŠ} QA-TAM-⸢MA⸣ [ ... ]"
+]
+],
+"tr": "Die Götter [ ... ] ebenso.",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ] ŠÀ KUR.KUR{ḪI.A} namma UL [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 8'",
+"[ ... ] ŠÀ KUR.KUR{ḪI.A} nam-ma Ú-UL [ ... ]"
+]
+],
+"tr": "[ ... ] im Inneren der Länder nicht mehr [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... NINDA.GUR4.R]A-iš išpanduzzi=ya [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 9'",
+"[ ... NINDA.GUR4.R]A-iš iš-pa-an-du-uz-zi-ya [ ... ]"
+]
+],
+"tr": "[Dickbr]ot und Gussopfer [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]-tarr=a=mu=ššan [ ... m]i",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 10'",
+"[ ... ]-x-⸢tar⸣-ra-mu-uš-ša-an [ ... ]-x-[m]i"
+]
+],
+"tr": "Und ich [ ... ]-e mir [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 12'",
+"[ ... ]-x"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]-maš [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"lk. Kol. 13''",
+"[ ... ]-x-ma-aš x-[ ... ]1"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 2':1": "Die Zeichen sind auf dem Kolumnentrenner nach oben geschrieben."
+}
+}

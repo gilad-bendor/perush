@@ -1,0 +1,76 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.9",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.9 (TX 2014-07-05, TRde 2014-01-22)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-ši pi-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ … ] x x [ … ] [ … ]-x-x-ši pí-[ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ]-aš URU-aš ḫū[manz(a) … ]-piš {m}[ … -t]u pitek[i- … ]",
+"words": [],
+"mss": [
+[
+"A",
+"3'",
+"[ … ]-x-aš URU-aš ḫu-u-[ma-an-za ] [ … ]-x-pí1-iš {m}[ … ] [ … -t]u? pí-te-k[i?-x ] ¬¬¬"
+]
+],
+"tr": "[ ... ]-a, die g[anze] Stadt, [ ... ]-pi [ ... -t]u pitek[i- ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … ]-zitaš U[RU-aš … ]",
+"words": [],
+"mss": [
+[
+"A",
+"6'",
+"[ … ]-zi2-ta-aš U[RU?-aš ] [ … ]-x x x [ … ]"
+]
+],
+"tr": "[ ... ]-zita[, die ganze] St[adt ... ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 2':1": "Zeichen über Rasur.",
+"§ 3':2": "Zeichen über Rasur."
+}
+}

@@ -1,0 +1,3689 @@
+{
+"kind": "GEBET",
+"cth": "CTH 376.1",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 376.1 (TX 2017-12-02, TRde 2017-10-04)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5''",
+"title": "§ 5''",
+"hl": ""
+},
+{
+"id": "§ 6''",
+"title": "§ 6''",
+"hl": ""
+},
+{
+"id": "§ 7''",
+"title": "§ 7''",
+"hl": ""
+},
+{
+"id": "§ 8''",
+"title": "§ 8''",
+"hl": ""
+},
+{
+"id": "§ 9''",
+"title": "§ 9''",
+"hl": ""
+},
+{
+"id": "§ 10''",
+"title": "§ 10''",
+"hl": ""
+},
+{
+"id": "§ 11'''",
+"title": "§ 11'''",
+"hl": ""
+},
+{
+"id": "§ 12'''",
+"title": "§ 12'''",
+"hl": ""
+},
+{
+"id": "§ 13''''",
+"title": "§ 13''''",
+"hl": ""
+},
+{
+"id": "§ 14''''",
+"title": "§ 14''''",
+"hl": ""
+},
+{
+"id": "§ 15''''",
+"title": "§ 15''''",
+"hl": ""
+},
+{
+"id": "§ 16''''",
+"title": "§ 16''''",
+"hl": ""
+},
+{
+"id": "§ 17''''",
+"title": "§ 17''''",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"B",
+"Vs. 1",
+"[ ... ]-x"
+]
+],
+"tr": "[ ... ]1",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "uyaet=mu [{m}mu]ršil[iš ... ]",
+"words": [],
+"mss": [
+[
+"B",
+"Vs. 1",
+"u-ya-et-mu [{m}mu]r-ši-l[i-iš ... ]"
+]
+],
+"tr": "Es schickte mich [Mu]ršil[i ... ].",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"B",
+"Vs. 2",
+"[ ... ]-x"
+]
+],
+"tr": "[ ... ]:2",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "īt=wa ammel ANA BE[LTI-YA ... ANA {d}UTU {UR]}Uarinna memi",
+"words": [],
+"mss": [
+[
+"B",
+"Vs. 2",
+"⸢i⸣-it-wa am-me-el A-NA BE?-[EL-TI-YA ... ] [A-NA {d}UTU {UR]}Ua-ri-in-na me-mi"
+]
+],
+"tr": "„Geh (und) sprich zu meiner Her[rin, meiner persönlichen Gottheit3, der Sonnengöttin von] Arinna.",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu=wa {d}UTU {UR[}Uarinna ... ŠA S]AG.DU-YA mugāmi",
+"words": [],
+"mss": [
+[
+"B",
+"Vs. 3",
+"nu-wa {d}UTU {UR[}Ua-ri-in-na ... ] [ ... ŠA S]AG.DU-YA mu-ga-a-mi"
+]
+],
+"tr": "Ich werde (nämlich) die Sonnengöttin von [Arinna, meine Herrin,] meine [pe]rsönliche4 [Gottheit], herbeirufen5.“6",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu=z(a)=ka[n ... nakk]iš {d}UTU {URU}arinna nepiš[i ... ] šer",
+"words": [],
+"mss": [
+[
+"B",
+"Vs. 4",
+"nu-za-ká[n ... ] [na-ak-k]i-iš {d}UTU {URU}a-ri-in-na ne-pí-š[i ... ] [ _ _ _ ] še-er"
+]
+],
+"tr": "[Falls] (du)7, die [gewich]tige Sonnengöttin von Arinna, oben im Himme[l ... ] auf [der Erde] (bist),8",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1'",
+"hl": "",
+"master": "mān=z(a) aruni",
+"words": [],
+"mss": [
+[
+"B",
+"Vs. 6",
+"ma-a-an-za a-ru-ni"
+]
+],
+"tr": "falls (du) im Meer (bist),",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1'",
+"hl": "",
+"master": "mān=z(a) AN[A ḪUR.SAG{MEŠ} … ]-qa waḫḫanna pān[z(a)]",
+"words": [],
+"mss": [
+[
+"B",
+"Vs. 6",
+"⸢ma⸣-a-an-za A-N[A ḪUR.SAG{MEŠ}?] [ ... ]-x-qa ⸢wa-aḫ-ḫa⸣-an-⸢na⸣ p[a]-a-⸢an⸣-[za]"
+]
+],
+"tr": "falls (du) in d[ie Berge ... ] zum Durchstreifen gega[ngen] (bist),9",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 1'",
+"hl": "",
+"master": "[kinun]a=tta {GIŠ}ERIN-anz(a) Ì-[ ... ]-du",
+"words": [],
+"mss": [
+[
+"B",
+"Vs. 8",
+"[ki-nu-na]-⸢at-ta {GIŠ}ERIN⸣-an-za Ì-x-[ ... ] [ ... ]-x [ ... ]-du"
+]
+],
+"tr": "sollen dich [jetz]t aber Zeder, Öl [ ... rufen]!10",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu=tt[a ... ]-ašš=a Š[A ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 1'",
+"[ ... ] x x x"
+],
+[
+"B",
+"Vs. 9",
+"nu-ut-t[a ... ] [ … ]-x-aš-ša Š[A ... ]"
+]
+],
+"tr": "Und di[ch ... ] und der [ ... ] des [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … EGI]R-pa {É}karimm[i … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 2'",
+"[ _ _ _ EGI]R-pa {É}ka-ri-im-m[i] [ … ]"
+],
+[
+"B",
+"Vs. I 11",
+"[ ... EGI]R-⸢pa⸣ {É}k[a-ri-im-mi ... ]"
+]
+],
+"tr": "[Komm zur]ück [hinein in den] Tempe[l]!",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … kāš]a m[ukiškem]i {NINDA}ḫaršit [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 3'",
+"[ … mu-ki-iš-ke-m]i {NINDA}ḫar-ši-it [ … ]"
+],
+[
+"B",
+"Vs. I 12",
+"[ ... ka-a-š]a m[u-ki-iš-ki-mi]"
+]
+],
+"tr": "Ich [hie]r r[ufe dich (jetzt)11] mit Dickbrot [(und) Gussopfern herbei].",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … kal]anganz(a) ēš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 4'",
+"[ … ka-l]a-an-ga-an-za e-eš"
+],
+[
+"B",
+"Vs. I 13",
+"[ ... ] x [ ... ]"
+]
+],
+"tr": "Sei du [damit bes]änftigt!12",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... išt]amaški",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 5'",
+"[ ... iš-t]a-ma-aš-ki ¬¬¬"
+]
+],
+"tr": "[was ich Dir sage, ... hö]re !",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … nakki]š DINGIR-LIM-iš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 6'",
+"[ … na-ak-ki-i]š DINGIR-LIM-iš"
+]
+],
+"tr": "[DU13, Sonnengöttin von Arinna (bist) eine gewicht]ige Gottheit.",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … INA KU]R {URU}KÙ.BABBAR-ti taššanuwan",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 7'",
+"[ … I-NA KU]R {URU}KÙ.BABBAR-ti ta-aš-ša-nu-wa-an"
+]
+],
+"tr": "Gestärkt14 (sind) [für dich, meine (persönliche) Gottheit, auch die Tempel im Land]e Ḫatti.",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ] É.DINGIR-LIM-KA [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 8'",
+"[ … ] É.DINGIR-LIM-KA [ … ]"
+]
+],
+"tr": "[Ferner aber gibt es für dich nirgendwo in einem anderen Land] deinen Tempel.",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 2'",
+"hl": "",
+"master": "[nu]=t[t]a EZEN4{ḪI.A} SÍSKUR{ḪI.A}=ya [ … parkw]i peškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 9'",
+"[nu-u]t-[t]a EZEN4{ḪI.A} SÍSKUR{ḪI.A}-ya [ … pár-ku]-⸢i⸣ pé-eš-kán-zi"
+]
+],
+"tr": "Feste und Opferrituale gibt man d[i]r [im Land Ḫatti rein (und) heili]g.15",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … utn]ē UL kuwapikki peškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 11'",
+"[ … ut-né]-⸢e⸣ Ú-UL ku-wa-pí-ik-ki pé-eš-kán-zi"
+]
+],
+"tr": "[Ferner aber] gibt man [dir (das)] nirgendwo [in einem anderen Lan]d.",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … I]ŠTU KÙ.BABBAR GUŠKIN [ … ] ēšzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 12'",
+"[ … I]Š-TU KÙ.BABBAR GUŠKIN [ … ] e-eš-zi"
+]
+],
+"tr": "[Und deine Tempel] sind [nur im Land Ḫatti hoch (gebaut und) m]it Gold (und) Silber [geschmückt].",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 2'",
+"hl": "",
+"master": "namma=ma=at=ta [ … UL kuwapi]kki ēšzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 13'",
+"nam-ma-ma-at-ta [ … Ú-UL ku-wa-pí]-ik-ki e-eš-zi"
+]
+],
+"tr": "Ferner aber ist das für dich [nirgendw]o [in einem anderen Land] (so).",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … KÙ.BABBAR.G]I41 NA4{ḪI.A} INA KUR {URU}KÙ.BABBAR-ti=pat [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 15'",
+"[ … KÙ.BABBAR.G]I4 NA4{ḪI.A} I-NA KUR {URU}KÙ.BABBAR-ti-pát [ _ _ _ ]"
+]
+],
+"tr": "[Becher (und) Rhytha aus Silber, Gol]d (und) Edelsteinen [gibt es für dich] nur im Land Ḫatti.",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … IT]U{ḪI.A} MU-ti mīyanaš [ … gimmant]aš ḫamešḫandaš auliuš m[ukišnašš=a EZ]EN4{ḪI.A} IN[A KUR {U]}RUKÙ.BABBAR-ti=pat ēššanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 16'",
+"[ … IT]U{ḪI.A} MU-ti mi-i-ya-na-aš [ … gi-im-ma-an-t]a-aš ḫa-me-⸢eš-ḫa-an⸣-da-aš ⸢a-ú-li-uš⸣ m[u-ki-iš-na-aš-ša EZ]EN4{ḪI.A} I-N[A KUR {U]}RU⸢KÙ⸣.BABBAR-ti-pát e-eš-ša-an-zi"
+]
+],
+"tr": "[Feste, (nämlich) Fest(e) des Mon]ats (und Feste) des Jahresverlaufs16, für [Herbst, Wint]er (und) Frühling (also), Schlachtopfer?17 und Herbei[rufungsfes]te führt man nur im [Land] Ḫatti durch.",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 2'",
+"hl": "",
+"master": "namm[a]=ma[=at=ta] tamēdani KUR-e UL kuwapikki ēšš[a]nzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 19'",
+"nam-m[a]-⸢ma⸣-[at-ta] ta-me-e-da-ni ⸢KUR⸣-e Ú-UL ku-wa-pí-ik-ki e-eš-š[a-a]n-zi ¬¬¬"
+]
+],
+"tr": "Fern[er] aber f[ü]hrt man [sie für dich] nirgendwo in einem anderen Land durch.",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu tuel ŠA {d}UTU {URU}arinna DINGIR-LIM-yatar INA KUR {URU}ḫatti=pat nakkiyaḫḫan",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 21'",
+"nu tu-el ŠA {d}UTU {URU}a-ri-in-na DINGIR-LIM-ya-tar I-NA KUR {URU}ḫa-⸢at-ti⸣-pát na-ak-ki-⸢ya⸣-aḫ-ḫa-an"
+]
+],
+"tr": "Deine, der Sonnengöttin von Arinna, Göttlichkeit (wird) nur im Land Ḫatti verehrt.",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu=tta=kkan {m}murši-DINGIR-LIM-iš LUGAL-uš ARAD-KA INA KUR {URU}KÙ.BABBAR-ti=pat naḫḫanz(a)",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 22'",
+"nu-ut-ták-kán {m}mur-ši-DINGIR-LIM-iš (Rasur) LUGAL-uš ARAD-⸢KA⸣ I-NA KUR {URU}KÙ.BABBAR-ti-pát2 ⸢na-aḫ⸣-ḫa-an-za"
+]
+],
+"tr": "Muršili, der König, dein Diener, (ist) dir (gegenüber) ehrerbietig eben im Land Ḫatti.",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu tuel ŠA {d}UTU {URU}arinna ḫimmuš SÍSKUR{ḪI.A} EZEN4{ḪI.A} iyauwanzi šarā tittanuškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 23'",
+"nu tu-el ŠA {d}UTU {URU}a-⸢ri⸣-in-na ḫi-im-mu-uš ⸢SÍSKUR⸣{ḪI.A} ⸢EZEN4⸣{ḪI.A} i-ya-u-wa-an-zi ša-ra-a ti-it-ta-nu-uš-kán-zi"
+]
+],
+"tr": "Deine, der Sonnengöttin von Arinna, Götterbilder stellt man auf, um Feste (und) Opfer durchzuführen.18",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu=tta ḫūman parkwi peškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 25'",
+"nu-ut-ta ḫu-u-ma-an pár-ku-i pé-eš-kán-zi"
+]
+],
+"tr": "Alles gibt man dir rein.",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 3'",
+"hl": "",
+"master": "namma=ššan É.DINGIR-LIM-KA ANA KÙ.BABBAR GUŠKIN naḫšaraz tiyanz(a)",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 26'",
+"nam-ma-aš-ša-an É.DINGIR-LIM-KA A-NA KÙ.BABBAR GUŠKIN na-aḫ-ša-ra-az ti-ya-an-za"
+]
+],
+"tr": "Ferner (wird) deinem Tempel, dem Silber (und) Gold Ehrfurcht (entgegen) gebracht.19",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu maninkuwan UL kwiški tiyazzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 27'",
+"nu ma-ni-in-ku-wa-an ⸢Ú⸣-UL ku-iš-ki ti-ya-az-zi ¬¬¬"
+]
+],
+"tr": "Niemand tritt (zu) nahe.",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 4'",
+"hl": "",
+"master": "zik=z(a) {d}UTU {URU}arinna nakkiš DINGIR-LIM-iš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 29'",
+"⸢zi⸣-ik-za {d}UTU {URU}a-ri-in-na na-ak-ki-iš DINGIR-LIM-iš"
+]
+],
+"tr": "DU, Sonnengöttin von Arinna, (bist) eine gewichtige Gottheit.",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu=tta=kkan ŠUM-an lamnaš ištarna nakkī",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 30'",
+"⸢nu⸣-ut-ták-kán ŠUM-an lam-na-aš iš-tar-⸢na na⸣-ak-ki-i"
+]
+],
+"tr": "Dein20 Name (ist) der gewichtigste unter den Namen.",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 4'",
+"hl": "",
+"master": "DINGIR-LIM-yatar=ma=ta=kkan DINGIR{MEŠ}-aš ištarna nakkī",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 30'",
+"DINGIR-LIM-ya-tar-ma-ták-⸢kán⸣ DINGIR{MEŠ}-aš iš-tar-na na-ak-ki-i"
+]
+],
+"tr": "Deine21 Göttlichkeit aber (ist) die gewichtigste unter den Göttern.",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 4'",
+"hl": "",
+"master": "namma=z(a)=kan DINGIR{MEŠ}-aš ištarna zik=pat {d}UTU {URU}arinna nakkiš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 31'",
+"nam-ma-za-⸢kán⸣ DINGIR{MEŠ}-aš iš-tar-na zi-ik-pát {d}UTU {URU}a-ri-in-na na-ak-ki-iš"
+]
+],
+"tr": "Ferner (bist) DU, Sonnengöttin von Arinna, unter den Göttern die gewichtigste.",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 4'",
+"hl": "",
+"master": "šallešš=a=z zik=pat {d}UTU {URU}arinna",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 32'",
+"⸢šal-le⸣-eš-ša-az zi-ik-pát {d}UTU {URU}a-ri-in-na"
+]
+],
+"tr": "Auch groß (bist) nur DU, Sonnengöttin von Arinna.",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 4'",
+"hl": "",
+"master": "namma=ta=kkan damāiš DINGIR-LUM nakkiš šallišš=a UL ēšzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 33'",
+"nam-ma-ták-kán ⸢da⸣-ma-a-iš ⸢DINGIR⸣-LUM ⸢na-ak⸣-ki-iš šal-li-iš-ša Ú-UL3 e-eš-zi"
+]
+],
+"tr": "Ferner ist (im Vergleich zu) dir keine andere Gottheit gewichtig und groß.",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 4'",
+"hl": "",
+"master": "ḫantandaš=a=z [ḫa]nnešnaš EN-aš zik=pat",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I k34'",
+"ḫa-an-ta-an-da-ša-⸢az⸣ [ḫa-a]n-né-eš-na-aš EN-aš zi-ik-pát"
+]
+],
+"tr": "Der Herr22 des gerechten [Ge]richtsverfahrens aber (bist) DU.",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 4'",
+"hl": "",
+"master": "nepišašš=a [takn]ašš=a LUGAL-weznatar zik=pat dudduškeši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 35'",
+"ne-pí-ša-aš-ša [ták-n]a-⸢aš-ša⸣ LUGAL-u-ez-na-tar zi-ik-pát du-ud-du-uš-ke-ši"
+]
+],
+"tr": "Die Königsherrschaft sowohl über den Himmel als auch über die [Erd]e übst DU gnädig aus.23",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ ... ]=kan ZAG{ḪI.A}-uš zik=pat zikkeši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 37'",
+"[ _ _ ]-x-x-kán ZAG{ḪI.A}-uš zi-ik-pát zi-ik-ke-ši"
+]
+],
+"tr": "[ … ] Grenzen setzt DU.24",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 4'",
+"hl": "",
+"master": "[mug]auwarr=a zik=pat ištamaškeši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 38'",
+"[mu-g]a-⸢u-wa⸣-ar-ra zi-ik-pát ⸢iš⸣-ta-ma-aš-ke-ši"
+]
+],
+"tr": "Und die [Herbeir]ufung hörst DU.",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§ 4'",
+"hl": "",
+"master": "[zi]k=pat=z(a) {d}UTU {URU}arinna gi[n]zuwalaš DINGIR-LUM zi[k]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 39'",
+"[zi-i]k-pát-za {d}UTU {URU}a-ri-in-na gi-i[n]-zu-wa-la-aš DINGIR-LUM zi-i[k]"
+]
+],
+"tr": "[D]U, Sonnengöttin von Arinna, (bist) eine gü[t]ige Gottheit, D[U]25.",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu ginzu zik=pat daškeši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 40'",
+"⸢nu gi⸣-in-zu zi-ik-pát da-aš-ke-⸢ši⸣"
+]
+],
+"tr": "Eine gütige Gesinnung nimmst DU an.",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§ 4'",
+"hl": "",
+"master": "parā ḫandanz(a)š=a=kan antuwaḫḫaš tuk=pat ANA {d}UTU [{UR]}Uarinna ašiyanz(a)",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 40'",
+"pa-ra-a ḫa-an-da-an-za-ša-⸢kán⸣ ⸢an-tu⸣-{uḫ-}wa-aḫ-ḫa-aš tu-uk-pát A-NA {d}UTU [{UR]}Ua-ri-in-na a-ši-ya-an-za"
+]
+],
+"tr": "Der gerecht waltende26 Mensch aber (ist) DIR, der Sonnengöttin von Arinna, lieb.",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§ 4'",
+"hl": "",
+"master": "n=an zik=pat {d}UTU {URU}arinna [ša]rleškeši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 42'",
+"na-an zi-ik-pát {d}UTU {URU}a-ri-in-na [ša]r-le-eš-ke-ši"
+]
+],
+"tr": "DU, Sonnengöttin von Arinna, [e]rhöhst ihn.",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§ 4'",
+"hl": "",
+"master": "nepišašš=a=z(a) taknašš=a ḫūlalēšni zik=pat {d}UTU {URU}arinna lalukk[im]aš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 43'",
+"ne-pí-ša-aš-ša-az ták-na-aš-ša ḫu-u-⸢la⸣-le-e-eš-ni zi-ik-pát {d}UTU {URU}a-ri-in-na la-lu-uk-k[i-m]a-aš"
+]
+],
+"tr": "Im Umlauf von Himmel und Erde27 (bist) DU, Sonnengöttin von Arinna, die Lic[h]t(quelle).",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§ 4'",
+"hl": "",
+"master": "KUR.KUR{ḪI.A}-š=a=z(a)=kan ištarna zik=pat ašš[anuw]anz(a) DINGIR-LIM-iš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 45'",
+"KUR.KUR{ḪI.A}-ša-za-kán iš-tar-na zi-ik-pát aš-š[a-nu-w]a-an4-za ⸢DINGIR-LIM⸣-iš"
+]
+],
+"tr": "In den Ländern aber (bist) DU eine gut gest[ell]te Gottheit.",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu=z(a) KUR-eaš ḫūmandaš attaš annaš zik",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 46'",
+"nu-za KUR-e-aš ḫu-u-ma-an-da-aš at-ta-aš an-na-aš ⸢zi-ik⸣"
+]
+],
+"tr": "Aller Länder Vater (und) Mutter (bist) DU.",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§ 4'",
+"hl": "",
+"master": "ḫannešnaš=a=z parā ḫandanz(a) EN-aš zik",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 47'",
+"ḫa-an-né-eš-na-ša-az pa-ra-a ḫa-an-da-an-za EN-aš zi-ik"
+]
+],
+"tr": "Der gerecht waltende28 Herr des Gerichts aber (bist) DU.",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu=tta ḫannešnaš pedi tarriyašḫaš NU.GÁL",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 48'",
+"⸢nu-ut⸣-ta ḫa-an-né-eš-na-aš pé-di tar-ri-ya-aš-ḫa-aš NU.GÁL"
+]
+],
+"tr": "Eine Ermüdung am Ort des Gerichts gibt es für dich nicht.",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§ 4'",
+"hl": "",
+"master": "karuwiliyaš=a=z(a)=kan DINGIR{MEŠ}-aš ištarna zik=pat aššanuwanz(a)",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 49'",
+"ka-ru-ú-i-li-ya-ša-za-kán DINGIR{MEŠ}-aš iš-tar-na zi-ik-pát aš-ša-nu-wa-an-za"
+]
+],
+"tr": "Unter den uralten Göttern aber (bist) DU die am besten gestellte (Gottheit).",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§ 4'",
+"hl": "",
+"master": "DINGIR{MEŠ}-našš=a=ššan SÍSKUR{ḪI.A} zik=pat {d}UTU {URU}arinna zikkeši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 50'",
+"DINGIR{MEŠ}-na-aš-ša-aš-ša-an SÍSKUR{ḪI.A} zi-ik-pát {d}UTU {URU}a-ri-in-na zi-ik-ke-ši"
+]
+],
+"tr": "Und für die Götter weist DU, Sonnengöttin von Arinna, die Opfer zu.",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§ 4'",
+"hl": "",
+"master": "karuwiliyaš=a=ššan DINGIR{MEŠ}-naš ḪA.LA-ŠUNU zik=pat zikkeši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 51'",
+"ka-ru-ú-i-li-ya-ša-aš-ša-an DINGIR{MEŠ}-na-aš ḪA.LA-ŠU-NU zi-ik-pát zi-ik-ke-ši"
+]
+],
+"tr": "Den uralten Göttern aber weist DU ihren Anteil zu.",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§ 4'",
+"hl": "",
+"master": "ne[p]išašš=a {GIŠ}IG EGIR-pa tuk=pat ḫaškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 53'",
+"⸢ne⸣-[p]í-ša-aš-ša{-aš} {GIŠ}IG EGIR-pa tu-uk-pát ḫa-aš-kán-zi"
+]
+],
+"tr": "Auch die Tür zum Hi[m]mel öffnet29 man DIR.",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§ 4'",
+"hl": "",
+"master": "[nu=ka]n [n]epi[šaš] KÁ-uš zik=pat aššanuwanz(a) [ ... ša]rrišketta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 54'",
+"[nu-ká]n [n]e-⸢pí⸣-[ša-aš] KÁ-uš zi-ik-pát aš-ša-nu-wa-an-za [ ... ša]r-ri-iš-ke-et-ta"
+]
+],
+"tr": "Das Tor [des H]imme[ls du]rchschreitest DU als eine gut gestellte [Gottheit].",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§ 4'",
+"hl": "",
+"master": "nepišašš=a [ ... tu]k=pat ANA {d}UTU {URU}arinna [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 55'",
+"ne-pí-ša-aš-ša [ ... tu-u]k-pát A-NA {d}UTU {URU}a-ri-in-na [ ... ]"
+]
+],
+"tr": "Und [die Götter] des Himmels [beugen sich vor DI]R, der Sonnengöttin von Arinna, [nieder].30",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ ... ] {d}UTU {URU}arinna memieškeši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 57'",
+"[ ... ] x x ⸢{d}UTU⸣ {URU}a-ri-in-na me-mi-eš-ke-ši"
+]
+],
+"tr": "[Was auch immer] du sagst, Sonnengöttin von Arinna,",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ ... {URU}ari]nna aruwišk[anzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 58'",
+"[ ... {URU}a-ri-i]n-⸢na⸣ a-⸢ru-ú-i-iš⸣-k[án-zi]"
+]
+],
+"tr": "[die Götter] vernei[gen sich vor DIR, der Sonnengöttin von Ari]nna.31",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§ 5''",
+"hl": "",
+"master": "[ant]uḫši=ya=z(a)=kan kwedani DINGIR{MEŠ} [ ... ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. II 1",
+"[an-t]u-⸢uḫ⸣-ši-ya-za-⸢kán ku-e⸣-da-ni ⸢DINGIR{MEŠ}⸣ x-[ ... ]"
+]
+],
+"tr": "Auch welchem [Men]schen die Götter [zürnen]",
+"trlang": "DE"
+},
+{
+"n": "59",
+"sec": "§ 5''",
+"hl": "",
+"master": "[n]=an=šan arḫa paškuwanz[i]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. II 2",
+"[n]a-⸢an-ša⸣-an ar-ḫa pa-aš-ku-wa-an-z[i]"
+]
+],
+"tr": "[und] (wen) sie vernachlässige[n],",
+"trlang": "DE"
+},
+{
+"n": "60",
+"sec": "§ 5''",
+"hl": "",
+"master": "[z]ik=pat {d}UTU {URU}arinna ge[nzu? ...]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. II 3",
+"[z]i-ik-pát {d}UTU {URU}a-ri-in-⸢na⸣ g[e?]-e[n?-zu ... ]"
+]
+],
+"tr": "[behandelst D]U, Sonnengöttin von Arinna, gü[tig].",
+"trlang": "DE"
+},
+{
+"n": "61",
+"sec": "§ 5''",
+"hl": "",
+"master": "[k]inuna {m}murši-DINGIR-LIM-in LUGAL-un {d}UTU {URU}ar[inna l]uluwāi",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. II 4",
+"[k]i-nu-na {m}mur-ši-DINGIR-LIM-in LUGAL-⸢un {d}UTU {URU}a⸣-r[i-in-na] [l]u-lu-wa-a-i"
+]
+],
+"tr": "[J]etzt aber [un]terstütze du, Sonnengöttin von Ar[inna], Muršili, den König,",
+"trlang": "DE"
+},
+{
+"n": "62",
+"sec": "§ 5''",
+"hl": "",
+"master": "nu {m}murši-DINGIR-LIM-in LUGAL-[u]n ḫanda[ntan] ARAD-KA {d}UTU {URU}arinna kiššart(a) ḫar(a)[k]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vs. II 5",
+"nu {m}mur-ši-DINGIR-LIM-in ⸢LUGAL⸣-[u]n ⸢ḫa⸣-an-da-a[n-ta-an] ARAD-KA {d}UTU {URU}a-ri-in-na ki-iš-šar-ta ḫar-a[k]"
+]
+],
+"tr": "und halt[e] du, Sonnengöttin von Arinna, Muršili, den Kön[i]g, deinen gere[chten] Diener, an der Hand!",
+"trlang": "DE"
+},
+{
+"n": "63",
+"sec": "§ 5''",
+"hl": "",
+"master": "nu=tta {m}murši-DINGIR-LIM-iš LUGAL-uš uddār kwe memieškezzi",
+"words": [],
+"mss": [
+[
+"A3 + 1",
+"Vs. II 7",
+"⸢nu⸣-ut-ta {m}mur-ši-DINGIR-LIM-iš!5 LUGAL-uš ud-da-a-ar ⸢ku-e me⸣-mi-eš-ke-ez-zi"
+]
+],
+"tr": "Welche Worte Muršili, der König, (gerade)32 zu dir spricht,",
+"trlang": "DE"
+},
+{
+"n": "64",
+"sec": "§ 5''",
+"hl": "",
+"master": "nu {d}UTU {URU}arinna GEŠTU-[an] parā l[ag]ān ḫar(a)k",
+"words": [],
+"mss": [
+[
+"A3 + 1",
+"Vs. II 8/1'",
+"nu ⸢{d}UTU {URU}⸣a-ri-in-na GEŠTU-[an] pa-ra-a l[a-ga]-⸢a⸣-an ḫar-ak"
+]
+],
+"tr": "halte du, Sonnengöttin von Arinna, das Oh[r] hin[ge]neigt33",
+"trlang": "DE"
+},
+{
+"n": "65",
+"sec": "§ 5''",
+"hl": "",
+"master": "n=at ištamaški",
+"words": [],
+"mss": [
+[
+"A3 + 1",
+"Vs. II 9/2'",
+"⸢na⸣-at iš-ta-ma-aš-ki ¬¬¬"
+]
+],
+"tr": "und höre sie!",
+"trlang": "DE"
+},
+{
+"n": "66",
+"sec": "§ 6''",
+"hl": "",
+"master": "kī DINGIR{ME[}Š kwit] i[y]atten",
+"words": [],
+"mss": [
+[
+"A1 + 3",
+"Vs. II 3'/10",
+"⸢ki⸣-i DINGIR{ME[}Š ku-it] ⸢i?⸣-[y]a-at-tén"
+]
+],
+"tr": "Dies, (ihr) Götte[r], (ist), [was] ihr ge[t]an habt:34",
+"trlang": "DE"
+},
+{
+"n": "67",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu ḫinkan tarna[tten]",
+"words": [],
+"mss": [
+[
+"A1 + 3",
+"Vs. II 3'/10",
+"nu ḫi-in-kán tar-na-a[t-tén]"
+]
+],
+"tr": "Ihr habt die Seuche zugelas[sen],",
+"trlang": "DE"
+},
+{
+"n": "68",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu KUR {URU}KÙ.BABBAR-t[i ḫūm]an=pat BA.ÚŠ",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 4'",
+"⸢nu⸣ KUR {URU}⸢KÙ.BABBAR⸣-t[i ḫu-u-m]a-an-pát BA.ÚŠ"
+]
+],
+"tr": "und das [gan]ze35 Land Ḫatt[i] ist gestorben.",
+"trlang": "DE"
+},
+{
+"n": "69",
+"sec": "§ 6''",
+"hl": "",
+"master": "namma ANA D[INGIR{MEŠ}] {NINDA}ḫaršin [{DUG}išp]anduzi=ya UL kwiški iyazi",
+"words": [],
+"mss": [
+[
+"A1 + 3",
+"Vs. II 4'/11",
+"nam-ma A-NA D[INGIR{MEŠ}] ⸢{NINDA}⸣ḫar-ši-in [{DUG}iš-p]a-an-du-zi-ya Ú-UL ku-iš-k[i] - i-ya-zi"
+],
+[
+"C",
+"Vs. II 1'",
+"[ ... ku-i]š-⸢ki⸣"
+]
+],
+"tr": "Niemand macht den G[öttern] mehr Dickbrot und [Gusso]pfer.",
+"trlang": "DE"
+},
+{
+"n": "70",
+"sec": "§ 6''",
+"hl": "",
+"master": "{LÚ.M[}EŠAPIN.L]Á A.ŠÀ A.GÀR{ḪI.A} DINGIR-LIM kwiē[š] annešker",
+"words": [],
+"mss": [
+[
+"A1 + 3",
+"Vs. II 6'/12",
+"{LÚ.M[}EŠAPIN.L]Á A.ŠÀ A.GÀR{ḪI.A} DINGIR-LIM6 ku-⸢i-e⸣-[eš] -an-né-eš-ker"
+]
+],
+"tr": "Welch[e] P[flüg]er auf Feld (und) Flur der Gottheit auszusäen pflegten,",
+"trlang": "DE"
+},
+{
+"n": "71",
+"sec": "§ 6''",
+"hl": "",
+"master": "n=at eker",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 7'",
+"na-a[t] ⸢e⸣-ker"
+],
+[
+"D",
+"Vs. 1'",
+"[ ... na-a]t? a-ker"
+]
+],
+"tr": "die sind gestorben.",
+"trlang": "DE"
+},
+{
+"n": "72",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu namma A.ŠÀ A.G[À]R DINGIR-LIM [ … ] aniyanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 7'",
+"nu nam-ma A.ŠÀ A.G[ÀR … ] a-ni-ya-an-zi"
+],
+[
+"C",
+"Vs. II 2'",
+"[ _ _ _ A.Š]À A.[GÀ]R{MEŠ} DINGIR-LIM [ … ]"
+],
+[
+"D",
+"Vs. 2'",
+"[ … ]"
+]
+],
+"tr": "Und [n]iemand sät auf Feld (und) Fl[u]r der Gottheit mehr aus,",
+"trlang": "DE"
+},
+{
+"n": "73",
+"sec": "§ 6''",
+"hl": "",
+"master": "w[a]r(a)ššanzi UL kwiški",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 8'",
+"w[a-a]r-aš-ša-an-zi Ú-UL ku-i[š-ki]"
+],
+[
+"C",
+"Vs. II 3'",
+"[ … ] ⸢Ú⸣-UL [k]u-it-ki"
+],
+[
+"D",
+"Vs. 2'",
+"[ … ] ku-iš-ki ¬¬¬"
+]
+],
+"tr": "niemand e[r]ntet mehr.36",
+"trlang": "DE"
+},
+{
+"n": "74",
+"sec": "§ 6''",
+"hl": "",
+"master": "MUNUS{MEŠ} {NA4}ARA5 ŠA DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} kwiēš mallešker",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 9'",
+"MUNUS{MEŠ} {NA4}ARA5 ŠA DINGIR{MEŠ} NINDA{.}GUR4{.}RA{ḪI.A} ku-i-e-e[š … ]"
+],
+[
+"C",
+"Vs. II 4'",
+"[ ... NINDA.GUR4.R]A? [k]u-i-e-⸢eš ma⸣-al-le-eš-ke-er"
+],
+[
+"D",
+"Vs. 3'",
+"[ … ma-al]-⸢le-eš-ker⸣"
+],
+[
+"E1",
+"Vs. 1'",
+"[ … ŠA DINGIR]⸢{MEŠ}⸣ [ … ]"
+]
+],
+"tr": "Welche Frauen mit dem Mühlstein (für) das Dickbrot der Götter zu mahlen pflegten,",
+"trlang": "DE"
+},
+{
+"n": "75",
+"sec": "§ 6''",
+"hl": "",
+"master": "n=at eker",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 10'",
+"na-at e-ker"
+],
+[
+"C",
+"Vs. II 5'",
+"[ … ]"
+],
+[
+"D",
+"Vs. 4'",
+"[ … ]"
+],
+[
+"E1",
+"Vs. 1'",
+"[ … ]"
+],
+[
+"F",
+"1'",
+"[ … ] x x [ … ]"
+]
+],
+"tr": "die sind gestorben:",
+"trlang": "DE"
+},
+{
+"n": "76",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu namma NINDA.GUR4.RA UL kwiški mallezi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 10'",
+"nu nam-ma NINDA.GUR4.RA Ú-⸢UL⸣ [ ... ]"
+],
+[
+"C",
+"Vs. II 5'",
+"[ _ _ _ NINDA.GUR4.R]A ⸢Ú⸣-UL ku-⸢iš-ki⸣ ma-al-<le->⸢zi⸣"
+],
+[
+"D",
+"Vs. 4'",
+"[ … Ú-U]L [ ... ]"
+],
+[
+"E1",
+"Vs. 2'",
+"[ _ n]am-ma ⸢NINDA.GUR4.RA⸣ [ ... ] ¬¬¬"
+],
+[
+"F",
+"2'",
+"[ … ] ⸢Ú⸣-UL ⸢ku-iš⸣-[ki _ _ _ ] ¬¬¬"
+]
+],
+"tr": "Niemand mahlt mehr (für) das Dickbrot.",
+"trlang": "DE"
+},
+{
+"n": "77",
+"sec": "§ 6''",
+"hl": "",
+"master": "{UDU}auliūš=kan GU4{ḪI.A} UDU{ḪI.A} ḫāliyaz ašaunaz kwēzz=aš kar(a)šker",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 11'/18",
+"{UDU}a-ú-li-⸢ú⸣-uš-⸢kán⸣ GU4{ḪI.A} UDU{ḪI.A} ḫa-⸢a⸣-l[i-ya-az] a-ša-u-na-az ku-⸢e-ez⸣-za-aš kar-aš-ke-er"
+],
+[
+"C",
+"Vs. II 6'",
+"[ ... ]-x ḫa-a-li-ya-⸢az⸣ [ … kar]-aš-ke-er"
+],
+[
+"E1",
+"Vs. 3'",
+"[{UDU}a-ú-li-ú-u]š-kán GU4{ḪI.A} UDU{ḪI.A} ḫa-[a]-l[i-ya-az … ]"
+],
+[
+"F",
+"3'",
+"[ … ḫ]a-a-⸢li⸣-ya-az a-ša-⸢a-ú⸣-[na-az] [ … ]"
+],
+[
+"N",
+"1'",
+"[ … ] x [ … ]"
+]
+],
+"tr": "Die Schlachtopfertiere, (also) Rinder (und) Schafe, von welchen Hürden (und) Gehegen man sie abzusondern pflegte,37",
+"trlang": "DE"
+},
+{
+"n": "78",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu [{LÚ.MEŠ}SIPA.G]U4 {LÚ.MEŠ}SIPA.UDU eker",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 12'/19",
+"nu [ … ] {LÚ.MEŠ}SIPA.UDU e-ker"
+],
+[
+"C",
+"Vs. II 8'",
+"[ … ] e-ker"
+],
+[
+"E1",
+"Vs. 4'",
+"[ … {LÚ.]}MEŠSIPA.UDU a-ke-er"
+],
+[
+"F",
+"4'",
+"[ _ {LÚ.MEŠ}SIPA.G]U4 {LÚ.MEŠ}SIPA.⸢UDU⸣ a-ke-e[r]"
+],
+[
+"N",
+"2'",
+"[ … ] ⸢a⸣-ker"
+]
+],
+"tr": "(diese) [Rinde]r- und Schafhirten starben.",
+"trlang": "DE"
+},
+{
+"n": "79",
+"sec": "§ 6''",
+"hl": "",
+"master": "ḫāli=ya ašāuwa[r ... =p]at",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 13'/20",
+"⸢ḫa⸣-a-li-ya a-ša-a-u8-wa-x[ ... ]"
+],
+[
+"C",
+"Vs. II 8'",
+"ḫa-a-li-ya [ ... ]"
+],
+[
+"E1",
+"Vs. 4'",
+"ḫa-a-li-y[a ... ] ¬¬¬"
+],
+[
+"F",
+"4'",
+"[ … ] ¬¬¬"
+],
+[
+"N",
+"3'",
+"[ … -p]át ¬¬¬"
+]
+],
+"tr": "Auch Hürde (und) Geheg[e38 ... ].",
+"trlang": "DE"
+},
+{
+"n": "80",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu wezzi ANA DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} {DUG}išpant[uzz]i {UDU}auliušš=a karšandari",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 14'/21",
+"nu ú-ez-zi A-NA DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} {DUG}iš-pa-a[n-tu-uz-zi] {UDU}a-ú-li-uš-ša kar-⸢ša⸣-an-da-ri"
+],
+[
+"C",
+"Vs. II 9'",
+"[ _ ú-ez-z]i A-NA DINGIR{MEŠ} [ … {DUG}iš-pa-an-tu-uz-z]i {UDU}a-ú-li-uš-ša [ ... ]"
+],
+[
+"E1",
+"Vs. 5'",
+"[ … A-N]A DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} {DÚG}!9iš-pa-an-d[u-uz-zi … ] [ … ]"
+],
+[
+"F",
+"5'",
+"[ … {DUG}iš-p]a-⸢an-du-uz-zi⸣ [ … ]"
+],
+[
+"N",
+"4'",
+"[ … {DUG}iš-pa-an-du-u]z-zi"
+]
+],
+"tr": "Später39 werden für die Götter Dickbrot, Guss[opf]er (und) Schlachtopfer unterbleiben.",
+"trlang": "DE"
+},
+{
+"n": "81",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu=nnaš uwatteni DINGIR{MEŠ} apēdani uddānī wašduli ḫarteni",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 15'/22",
+"nu-un-n[a-aš] ú-wa-at-te-ni DINGIR{MEŠ} a-pé-⸢e⸣-da-ni ud-da-a-ni-⸢i⸣ wa-aš-du-li ḫar-te-ni"
+],
+[
+"C",
+"Vs. II 11'",
+"[ ... ú-wa-a]t-te-ni DINGIR{MEŠ} [ ... wa-aš-d]u-⸢li ḫar-te-ni⸣"
+],
+[
+"E1",
+"Vs. 6'",
+"nu-un-na-aš ú-wa-a-at-te-ni DINGIR{ME[}Š … [wa-aš-du]-⸢li⸣ ḫar-te-ni ¬¬¬"
+],
+[
+"F",
+"6'",
+"[nu-un-n]a-aš ú-wa-at-⸢te⸣-n[i] [ ... wa-aš-d]u-⸢li⸣ ḫa[r-te-ni]"
+],
+[
+"G",
+"1'",
+"[ ... ] ⸢ud-da-ni⸣-y[a … ] ¬¬¬"
+],
+[
+"N",
+"5'",
+"[ ... ] ⸢ú⸣-wa-at-te-[ni] [ ... ḫar-t]e-e-ni ¬¬¬"
+]
+],
+"tr": "Uns werdet ihr, Götter, später in jener Angelegenheit für ein Vergehen (fest)halten.40",
+"trlang": "DE"
+},
+{
+"n": "82",
+"sec": "§ 6''",
+"hl": "",
+"master": "n=ašta ANA DUMU.LÚ.U19.LU ḫattatar=šummit ḫar(a)[kt]a",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 17'/24",
+"na-aš-⸢ta⸣ A-NA DUMU.LÚ.U19.⸢LU⸣ [ ... ] ḫa-at-ta-⸢tar⸣-šum-mi-it ḫar-a[k-t]a"
+],
+[
+"C",
+"Vs. II 13'",
+"[ … ] x [ … ]"
+],
+[
+"E1",
+"Vs. 8'",
+"⸢na⸣-[aš-t]a A-NA ⸢DUMU⸣.LÚ.U19.LU ḫa-at-ta-ta-šum-mi-it (Rasur) [ … ]"
+],
+[
+"G",
+"2'",
+"[ _ _ _ A-NA DUMU].⸢LÚ⸣.U19.LU ḫa-at-[ta-tar-šum-mi-it … ]"
+]
+],
+"tr": "(Uns,) den Menschenkindern, ist unsere Weisheit verl[or]en gegangen.",
+"trlang": "DE"
+},
+{
+"n": "83",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu ZAG-an kwit iyaweni",
+"words": [],
+"mss": [
+[
+"A4",
+"Vs. II 25",
+"nu ZAG-an ku-i[t … ]"
+],
+[
+"E1",
+"Vs. 9'",
+"nu ⸢ku⸣-un-na-an ku-it i-ya-<u>-e-ni"
+],
+[
+"G",
+"3'",
+"[ … ku-i]t i-ya-u-⸢e⸣-[ni]"
+]
+],
+"tr": "Was wir richtig machen,",
+"trlang": "DE"
+},
+{
+"n": "84",
+"sec": "§ 6''",
+"hl": "",
+"master": "n=at NU.GÁL",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 19'",
+"na-at NU.GÁL"
+],
+[
+"E1",
+"Vs. 9'",
+"na-at NU.G[ÁL] ¬¬¬"
+],
+[
+"G",
+"3'",
+"[ ... ] ¬¬¬"
+]
+],
+"tr": "das ist nicht vorhanden.41",
+"trlang": "DE"
+},
+{
+"n": "85",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu DINGIR{MEŠ} kwit waštul uškatteni",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 19' /26",
+"nu DINGIR{MEŠ} ku-it wa-aš-túl uš-kat-te-ni"
+],
+[
+"E1",
+"Vs. 10'",
+"nu DINGIR{MEŠ} ku-it wa-aš-du-ul uš-ka-at-te-ni"
+],
+[
+"G",
+"4'",
+"[ … ] uš-kat-⸢te⸣-n[i]"
+]
+],
+"tr": "Welches Vergehen ihr, Götter, im Auge habt:",
+"trlang": "DE"
+},
+{
+"n": "86",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu naššu DINGIR{MEŠ}-niyanz(a) weddu",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 20'/27",
+"nu na-aš-šu DINGIR{MEŠ}-ni-ya-an-za ú-ed-du"
+],
+[
+"E1",
+"Vs. 10'",
+"nu na-⸢aš⸣-šu [ … ]"
+],
+[
+"G",
+"4'",
+"[ ... ] [ ... ]"
+],
+[
+"M",
+"15''",
+"[ ... DINGIR{MEŠ}-ni-ya]-⸢an-za⸣ [ ... ]"
+]
+],
+"tr": "Entweder soll ein Gottesbegeisterter kommen",
+"trlang": "DE"
+},
+{
+"n": "87",
+"sec": "§ 6''",
+"hl": "",
+"master": "n=at memau",
+"words": [],
+"mss": [
+[
+"A4",
+"Vs. II 27",
+"na-at ⸢me-ma⸣-ú"
+],
+[
+"E1",
+"Vs. 11'",
+"na-at me-e-ma-a-ú"
+],
+[
+"G",
+"5'",
+"[ _ _ me-e-m]a-a-⸢ú⸣"
+],
+[
+"M",
+"16''",
+"[ ... ]"
+]
+],
+"tr": "und es benennen,",
+"trlang": "DE"
+},
+{
+"n": "88",
+"sec": "§ 6''",
+"hl": "",
+"master": "našma=at {MUNUS.MEŠ}ŠU.GI {LÚ.MEŠ}AZU {LÚ.MEŠ}MUŠEN.DÙ memiyandu",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 21'/28",
+"na-aš-ma-at {MUNUS.MEŠ}ŠU.GI {LÚ.MEŠ}AZU {LÚ.MEŠ}⸢MUŠEN.DÙ⸣ me-mi-ya-⸢an-du⸣"
+],
+[
+"E1",
+"Vs. 11'",
+"na-aš-ma-at {MUNUS.MEŠ}ŠU.GI {LÚ.MEŠ}AZ[U … ]"
+],
+[
+"G",
+"5'",
+"[ ... ] [ ... ]"
+],
+[
+"M",
+"16''",
+"[ ... {LÚ.M]}EŠAZU [ ... ]"
+]
+],
+"tr": "oder Alte Frauen, Beschwörungspriester (oder) Vogelschauer sollen es benennen,",
+"trlang": "DE"
+},
+{
+"n": "89",
+"sec": "§ 6''",
+"hl": "",
+"master": "našma=at zašḫiyaz DUMU.LÚ.U19.LU aušdu",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 22'/29",
+"na-⸢aš⸣-ma-at za-aš-ḫi-ya-az DUMU.LÚ.U19.LU a-uš-du"
+],
+[
+"E1",
+"Vs. 11'",
+"[ … ] za-aš-ḫé-az DUMU.LÚ.U19.LU ú-wa-an-du ¬¬¬"
+],
+[
+"G",
+"6'",
+"[na-aš-ma-a]t za-[aš-ḫi-ya-az … ] ¬¬¬"
+],
+[
+"M",
+"17''",
+"[ … ] ¬¬¬"
+]
+],
+"tr": "oder ein Menschenkind soll es durch einen Traum sehen!",
+"trlang": "DE"
+},
+{
+"n": "90",
+"sec": "§ 6''",
+"hl": "",
+"master": "n=ašta {URUDU}ZI.KIN.BAR-aš {GIŠ}šarpaz kunkuwēn",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 23'/30",
+"na-aš-ta {URUDU}ZI.KIN.BAR-aš {GIŠ}šar-pa-az ku-un-ku-u-e-en"
+],
+[
+"E1",
+"Vs. 13'",
+"na-aš-ta {URUDU}še-pí-ik-ku-uš-ta-aš {GIŠ}šar-pa-az ku-un-⸢ku⸣-[u-e-en]"
+],
+[
+"H",
+"1'",
+"⸢na-aš-ta {URUDU}⸣[ZI.KIN.BAR-aš … ]"
+],
+[
+"M",
+"18''",
+"[ … ku-u]n-ku-⸢e⸣-ni"
+]
+],
+"tr": "Wir baumelten von der Spitze einer Nadel.42",
+"trlang": "DE"
+},
+{
+"n": "91",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu DINGIR{MEŠ} ANA KUR {URU}KÙ.BABBAR-ti genzu namma tatten",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 24'/31",
+"⸢nu⸣ DINGIR{MEŠ} A-NA KUR {URU}KÙ.BABBAR-ti ge-en-zu nam-ma ta-at-tén"
+],
+[
+"E1",
+"Vs. 14'",
+"nu DINGIR[{M]}EŠ ⸢A⸣-NA10 KUR {URU}ḫa-at-ti ge-en-zu nam-ma d[a-at-tén] ¬¬¬"
+],
+[
+"H",
+"2'",
+"nu DINGIR{MEŠ} A-NA KUR ⸢{URU}⸣ḫa-a[t-ti … ] ¬¬¬"
+]
+],
+"tr": "(Ihr) Götter, nehmt dem Land Ḫatti (gegenüber) wieder eine gütige Gesinnung an!",
+"trlang": "DE"
+},
+{
+"n": "92",
+"sec": "§ 6''",
+"hl": "",
+"master": "kēzz=at ḫingananz(a) tamašta",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 25'/32",
+"⸢ke-e-ez⸣-za-at ḫi-in-ga-na-an-za ta-ma-aš-ta"
+],
+[
+"E1",
+"Vs. 15'",
+"ke-e-[e]z-za-at ḫi-in-ka-na-an-za ta-ma-a-aš-ta"
+],
+[
+"H",
+"3'",
+"ke-e-ez-za-at ÚŠ-a[n-za … ]"
+]
+],
+"tr": "Von der einen Seite bedrängte es die Seuche,",
+"trlang": "DE"
+},
+{
+"n": "93",
+"sec": "§ 6''",
+"hl": "",
+"master": "kēzz(a)=ma=at kururanz(a) tamašta",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 25'/32",
+"⸢ke⸣-e-ez-za-ma-at ⸢ku-ru-ra⸣-an-za ta-ma-aš-ta"
+],
+[
+"E1",
+"Vs. 15'",
+"ke-e-e[z-za-at] ku-u-r[u-r]a-an-za ⸢ta⸣-ma-aš-ta"
+],
+[
+"H",
+"3'",
+"[ … ] ku-ru-ra-an-⸢za⸣ t[a-ma-aš-ta]"
+]
+],
+"tr": "von der anderen Seite aber bedrängte es der Feind.43",
+"trlang": "DE"
+},
+{
+"n": "94",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu kuriwanaš KUR.KUR{MEŠ} kwe araḫzanda",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 26'/33",
+"nu ku-ri-wa-na-aš KUR.KUR{MEŠ} ku-e a-ra-aḫ-za!11-an-da"
+],
+[
+"E1 + 2",
+"Vs. 16'",
+"nu ku-ri-wa-na-aš KUR.KUR-TIM ⸢ku-e⸣ a-ra-aḫ-za-an12-d[a] ¬¬¬"
+],
+[
+"H",
+"4'",
+"[ … ] ¬¬¬"
+]
+],
+"tr": "Autonome44 Länder, die (sich) ringsum (befinden),",
+"trlang": "DE"
+},
+{
+"n": "95",
+"sec": "§ 6''",
+"hl": "",
+"master": "KUR {URU}mittanni KUR {URU}arzauwa",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 27'/34",
+"KUR {URU}mi-it-ta-an-ni KUR {URU}ar-za-u-wa"
+],
+[
+"E1",
+"Vs. 17'",
+"ḫur-la-aš KUR-⸢e⸣ KUR {URU}ki-iz-zu-wa-at-ni KUR {URU}ar-za-u-wa"
+],
+[
+"H",
+"5'",
+"ḫur-la-an K[UR? ... ]"
+],
+[
+"I",
+"Vs. 1'",
+"[ ... KUR {URU}a]r-za-u-w[a]"
+]
+],
+"tr": "das Land Mittanni (und) das Land Arzawa,",
+"trlang": "DE"
+},
+{
+"n": "96",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu ḫūmanz(a) šullēt",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 28'",
+"nu ḫu-u-ma-an-za ⸢šu-ul⸣-le-e-et"
+],
+[
+"E1 + 2",
+"Vs. 17'",
+"nu [ḫ]u-u-ma-an-za šu-ul-l[e-e-et]"
+],
+[
+"H",
+"6'",
+"nu ḫu-u-m[a-an-za … ]"
+]
+],
+"tr": "jeder befand sich im Streit (mit Ḫatti):",
+"trlang": "DE"
+},
+{
+"n": "97",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu=z(a)=kan DINGIR{MEŠ} šarā UL iyanzi",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 28'/35",
+"nu-za-kán DIN[GIR]{MEŠ} ša-ra-a Ú-UL i-ya-an-⸢zi⸣"
+],
+[
+"E1",
+"Vs. 18'",
+"[n]u-za-an DINGIR{MEŠ} ša-ra-a Ú-UL ⸢i⸣-en-zi"
+],
+[
+"H",
+"6'",
+"[ … ] [U]L [ … ]"
+]
+],
+"tr": "Sie feiern (euch) Götter nicht,45",
+"trlang": "DE"
+},
+{
+"n": "98",
+"sec": "§ 6''",
+"hl": "",
+"master": "n=ašta NIEŠ DINGIR{MEŠ} šarreškanzi",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 29'/36",
+"⸢na⸣-aš-ta NI-EŠ DINGIR{MEŠ} šar-re-eš-kán-⸢zi⸣"
+],
+[
+"E1 + 2",
+"Vs. 18'",
+"na-aš-ta NI-IŠ ⸢DINGIR⸣{MEŠ} ⸢šar⸣-ra-an-ta-ti ¬¬¬"
+]
+],
+"tr": "sie übertreten den Göttereid,",
+"trlang": "DE"
+},
+{
+"n": "99",
+"sec": "§ 6''",
+"hl": "",
+"master": "[n]u KUR {URU}ḫatti idālauwanni šanḫiš[k]anzi",
+"words": [],
+"mss": [
+[
+"E1 + 2",
+"Vs. 19'",
+"[n]u KUR {URU}ḫa-at-ti i-da-a-la-u-wa-an-ni ša-an-ḫi-iš-[k]án13-zi"
+]
+],
+"tr": "sie suchen das Land Ḫatti zu schädi[g]en46,",
+"trlang": "DE"
+},
+{
+"n": "100",
+"sec": "§ 6''",
+"hl": "",
+"master": "É{ḪI.A}.DINGIR{MEŠ}=ma lauwarruna šanḫiškanzi",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Vs. II 30'/37",
+"⸢É{ḪI.A}⸣.DINGIR{MEŠ}-ma ⸢la⸣-u-wa-ar-ru-na ša-an-ḫi-iš-⸢kán-zi⸣"
+],
+[
+"E1 + 2",
+"Vs. 19'",
+"É.DINGIR{MEŠ}-ma l[a-u-wa-ar-ru-na] [š]a-an-ḫi-iš-kán-zi"
+]
+],
+"tr": "die Tempel aber suchen sie zu berauben.",
+"trlang": "DE"
+},
+{
+"n": "101",
+"sec": "§ 6''",
+"hl": "",
+"master": "n=at ANA DINGIR{MEŠ} kattawātar namma kišaru",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 31'",
+"⸢na⸣-at A-NA DINGIR{MEŠ} kat-ta-wa-a-tar nam-ma ki-ša-ru"
+],
+[
+"E1 + 2",
+"Vs. 20'",
+"na-at DINGIR{MEŠ}-aš kat-⸢ta⸣-wa-⸢tar⸣ n[am-m]a ki-i-ša-ru ¬¬¬"
+]
+],
+"tr": "Das soll (euch) Göttern ein Gegenstand der Anklage47 werden!",
+"trlang": "DE"
+},
+{
+"n": "102",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu=ššan ḫinkan kurur gaštan idālun tapaššan ANA KUR {URU}mittanni Ù ANA KUR {URU}arzauwa tarnatten",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 32'",
+"nu-uš-ša-an ḫi-⸢in⸣-kán ku-ru-ur ga-aš-ta-an i-da-a-lu-un ta-pa-aš-ša-an A-NA KUR {URU}mi-it-ta-an-ni Ù14 A-NA KUR {URU}ar-za-u-wa tar-na-at-tén"
+],
+[
+"E1 + 2",
+"Vs. 21'",
+"[nu-u]š-ša-an ḫi-in-kán ku-u-ru-ur ka-⸢a⸣-aš-ta-an A-NA ⸢KUR {URU}mi⸣-it-ta-an-ni [A-NA] KUR ⸢{URU}⸣ki-⸢iz-zu-wa-at-ni⸣ Ù A-NA KUR {URU}ar-za-u-wa tar-na-at-te-en ¬¬¬"
+]
+],
+"tr": "Seuche, Feindschaft, Hunger (und) das böse Fieber sollt ihr in das Land Mittanni und das Land Arzawa lassen!",
+"trlang": "DE"
+},
+{
+"n": "103",
+"sec": "§ 6''",
+"hl": "",
+"master": "waršanda šullanda KUR.KUR{ḪI.A}",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 34'",
+"wa-ar-ša-an-da šu-ul-la-an-da KUR.KUR{ḪI.A}"
+],
+[
+"E1 + 2",
+"Vs. 23'",
+"[wa-a]r-ši-ya-⸢an-da⸣ šu-ul-la-an-da KUR.KUR-TIM"
+]
+],
+"tr": "Ausgeruht (und) streitsüchtig (sind diese) Länder,",
+"trlang": "DE"
+},
+{
+"n": "104",
+"sec": "§ 6''",
+"hl": "",
+"master": "ANA KUR {URU}KÙ.BABBAR-ti=ma tariyan KUR-e",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 35'",
+"A-⸢NA⸣ KUR {URU}KÙ.BABBAR-ti-ma ta-ri-ya-an KUR-e"
+],
+[
+"E1 + 2",
+"Vs. 23'",
+"KUR {URU}ḫa-at-ti-ma [t]a-ri-e-a[n] [ _ _ ]"
+]
+],
+"tr": "das Land Ḫatti aber hat ein erschöpftes Land.48",
+"trlang": "DE"
+},
+{
+"n": "105",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu tariyandan lātten",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 36'",
+"nu ta-ri-ya-an-da-an la-a-at-tén"
+],
+[
+"E1",
+"Vs. 24'",
+"[n]u ta!-r[i-ya-a]n-da-an la-a-at-te-en"
+]
+],
+"tr": "(Er)löst den Erschöpften!",
+"trlang": "DE"
+},
+{
+"n": "106",
+"sec": "§ 6''",
+"hl": "",
+"master": "waršiyandan=ma tūriyatten",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 36'",
+"wa-ar-ši-ya-an-da-an-ma tu-u-ri-ya-at-tén ¬¬¬"
+],
+[
+"E1 + 2",
+"Vs. 24'",
+"wa-ar-ši-ya-an-da-a[n-m]a tu-r[i-ya-at-tén] ¬¬¬"
+]
+],
+"tr": "Den Ausgeruhten aber schirrt an!",
+"trlang": "DE"
+},
+{
+"n": "107",
+"sec": "§ 7''",
+"hl": "",
+"master": "[k]ē=ma namma ŠA KUR {URU}ḫatti=pat KUR.KUR{ḪI.A}-TIM KUR {URU}gašga",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 38'",
+"[k]e-e-ma nam-ma ŠA KUR {URU}ḫa-at-ti-pát KUR.KUR{ḪI.A}-TIM KUR {UR[}U]⸢ga⸣-aš-ga"
+],
+[
+"E1",
+"Vs. 25'",
+"[ke-e-m]a nam-[ma ŠA KUR {UR]}Uḫa-at-ti KUR.KUR-TIM KUR {URU}ka-a-aš-ka"
+],
+[
+"I",
+"Rs. 1'",
+"[ … ] ⸢KUR {URU}ka⸣-aš-k[a]"
+]
+],
+"tr": "[Di]ese aber (waren) ferner Länder des Landes Ḫatti49: das Land Kaška",
+"trlang": "DE"
+},
+{
+"n": "108",
+"sec": "§ 7''",
+"hl": "",
+"master": "[n]=at {LÚ.MEŠ}SIPA.ŠAḪ Ù {LÚ.MEŠ}EPIŠ GADA ešer",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 39'",
+"[n]a-at {LÚ.MEŠ}SIPA.ŠAḪ Ù {LÚ.MEŠ}E-PIŠ GADA e{-eš}-šer"
+],
+[
+"E1",
+"Vs. 26'",
+"[ _ _ {L]}Ú.M[EŠSIPA.ŠA]Ḫ e-še-er Ù {LÚ.MEŠ}E-PÍ-IŠ GADA{ḪI.A} e-še-er ¬¬¬"
+],
+[
+"I",
+"Rs. 2'",
+"[ … {LÚ.MEŠ}E-PÍ-I]Š ⸢GADA⸣{ḪI.⸢}A⸣ e-šer ¬¬¬"
+]
+],
+"tr": "– sie waren Schweinehirten und Tuchmacher –",
+"trlang": "DE"
+},
+{
+"n": "109",
+"sec": "§ 7''",
+"hl": "",
+"master": "Ù KUR {URU}arawanna KUR {URU}kalašma KUR {URU}luqqa KUR {URU}petašša",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 40'",
+"⸢Ù⸣ KUR {URU}a-ra-u-wa-an-na KUR {URU}ka-la-aš-ma KUR {URU}lu-uq-qa KUR [{URU}p]é-[t]a-aš-ša"
+],
+[
+"C",
+"Rs. III 1'",
+"[ _ KUR {URU}]⸢a⸣-ra-u-wa-⸢an⸣-na [ … KUR {UR]}Upé-ta-aš-ša"
+],
+[
+"E1",
+"Vs. 27'",
+"[ _ KUR {URU}a]-r[a-u-wa-an-na KUR {UR]}U[k]a-la-a-aš-[m]a! KUR {URU}lu-ug-ga-a KUR {URU}pí-i-t[a-aš-ša]"
+],
+[
+"I",
+"Rs. 3'",
+"[ … KUR {URU}ka-la-a-aš-m]a? ⸢KUR {URU}⸣lu-uq-qa-a [ … ]"
+]
+],
+"tr": "und das Land Arawanna, das Land Kalašma, das Land Lukka (und) das Land Petašša.",
+"trlang": "DE"
+},
+{
+"n": "110",
+"sec": "§ 7''",
+"hl": "",
+"master": "n=ašta kē=ya KUR.KUR{ḪI.A}-TIM ANA {d}UTU {URU}arinna arawēšta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 41'",
+"na-aš-ta ke-e-ya KUR.KUR{ḪI.A}-TIM A-N[A {d}UTU {UR]}U⸢a⸣-ri-in-na a-ra-u-e-eš-ta"
+],
+[
+"C",
+"Rs. III 3'",
+"[ … ] [ … a-ra-u-e-eš-t]a"
+],
+[
+"E1",
+"Vs. 28'",
+"[ … KUR.KUR-TI]M A-NA {d}UTU {URU}a-ri-in-na a-ra-a-u-e-⸢eš⸣-še-e[r] ¬¬¬"
+],
+[
+"I",
+"Rs. 4'",
+"[ … K]UR.KUR-TIM A-NA {d}UTU ⸢{URU}⸣a-ri-in-na [ … ] ¬¬¬"
+]
+],
+"tr": "Und auch diese Länder entledigten50 sich der Sonnengöttin von Arinna.",
+"trlang": "DE"
+},
+{
+"n": "111",
+"sec": "§ 7''",
+"hl": "",
+"master": "nu argamuš arḫa pēššer",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 42'",
+"nu ar-ga-mu-uš ar-⸢ḫa⸣ [pé-e-eš-š]er"
+],
+[
+"C",
+"Rs. III 4'",
+"nu ar-ga-mu-uš [ar-ḫa pé-e-eš-šer]"
+],
+[
+"E115",
+"Rs. 1",
+"[ _ ar-ga-mu-u]š ar-ḫa pé-e-eš-ši-i-e-er"
+],
+[
+"I",
+"Rs. 6'",
+"[ ... pé-e-e]š-ši-e-er"
+],
+[
+"J",
+"1'",
+"[ _ ar-ga-mu-u]š a[r-ḫa … ]"
+]
+],
+"tr": "und lehnten die Tributzahlungen ab.",
+"trlang": "DE"
+},
+{
+"n": "112",
+"sec": "§ 7''",
+"hl": "",
+"master": "nu EGIR-pa KUR {URU}ḫatti GUL-ḫanniyauwan d[ā]er",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 43'",
+"nu EGIR-pa KUR {URU}ḫa-at-ti GUL-ḫa-an-ni-ya-u-wa-an d[a-a-e]r"
+],
+[
+"C",
+"Rs. III 5'",
+"[ _ _ _ KU]R [{U]}RUPA-ti [ … da]-a-⸢er⸣"
+],
+[
+"E1",
+"Rs. 1",
+"nu a-ap-pa KUR {URU}ḫa-a[t-ti] [ … ]-⸢an⸣-zi"
+],
+[
+"I",
+"Rs. 6'",
+"nu E[GIR-pa] [ ... -a]n? ⸢da?-an?-zi⸣"
+],
+[
+"J",
+"2'",
+"[ ... ]-x-ni-l[i ... ]"
+]
+],
+"tr": "Sei[t]her51 haben sie das Land Ḫatti wieder bekämpft.",
+"trlang": "DE"
+},
+{
+"n": "113",
+"sec": "§ 7''",
+"hl": "",
+"master": "karū=ya [KUR {U]}RUKÙ.BABBAR-ti IŠTU {d}UTU {URU}arinna araḫzenaš A[N]A KUR.KUR{ḪI.A}-TIM UR.MAḪ mān šarḫišket",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 44'",
+"ka-ru-⸢ú-ya⸣ [KUR {U]}RUKÙ.BABBAR-ti IŠ-TU {d}UTU {URU}a-ri-in-na a-ra-aḫ-zé-na-⸢aš A⸣-[N]A KUR.KUR{ḪI.A}-TIM UR.MAḪ ma-a-an šar-ḫi-iš-ke-et"
+],
+[
+"C",
+"Rs. III 7'",
+"[ … IŠ-T]U {d}UTU {URU}a-ri-in-na [ … A-NA KUR.KUR{ḪI]}.⸢A⸣-TIM UR.MAḪ [ … ]"
+],
+[
+"E1",
+"Rs. 2",
+"nu ka-ru-ú KUR {URU}ḫa-at-ti {URU}a-ri-in-n[a-aš ... ] [ ... -a]ḫ-ḫa-et a-ra-aḫ-zé-na KUR-e UR.MAḪ ma-a-an a-a[r- ... ] ¬¬¬"
+],
+[
+"J",
+"3'",
+"[ … {UR]}Ua-ri-i[n-na ... ] [a-ra-aḫ-zé-n]a KUR-e [ … ] ¬¬¬"
+]
+],
+"tr": "Auch wütete – auf Geheiß der Sonnengöttin von Arinna – [das Land] Ḫatti früher b[e]i den umliegenden Ländern wie ein Löwe.",
+"trlang": "DE"
+},
+{
+"n": "114",
+"sec": "§ 7''",
+"hl": "",
+"master": "nu parā {URU}ḫalpan {URU}KÁ.DINGIR.RA-an kwiuš ḫarninkišket",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 46'",
+"nu pa-ra-a {URU}ḫal-pa-an ⸢{URU}KÁ.DINGIR.RA⸣-an ku-i-uš ḫar-ni-in-ki-iš-ke-et"
+],
+[
+"C",
+"Rs. III 10'",
+"[ … {URU}K]Á.⸢DINGIR.RA-an⸣ ku-i-uš [ … ]"
+],
+[
+"E1",
+"Rs. 4",
+"[ … {URU}ḫal-pa]-an ku-i-⸢uš⸣ {URU}KÁ.DINGIR.RA ku-i-uš ḫar-ni-in-ki-iš-ke-e[t]"
+],
+[
+"J",
+"5'",
+"[ _ pa-ra]-⸢a⸣ {URU}ḫal-pa-an k[u-i-uš … ] [ḫar-ni-in-k]i-iš-ke-et"
+]
+],
+"tr": "Ḫalpa (und) Babylon, die es (scil. das Land Ḫatti) darüber hinaus vernichtete,",
+"trlang": "DE"
+},
+{
+"n": "115",
+"sec": "§ 7''",
+"hl": "",
+"master": "nu KUR-eaš ḫūmandaš [āšš]u KÙ.BABBAR GUŠKIN DINGIR{MEŠ}=y[a] da-[ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 47'",
+"⸢nu KUR⸣-e-aš ḫu-u-ma-⸢an⸣-da-a[š a-aš-š]u ⸢KÙ⸣.BABBAR GUŠKIN DINGIR{MEŠ}-y[a ... ]"
+],
+[
+"C",
+"Rs. III 11'",
+"[ … ḫu-u-ma-a]n-⸢da-aš⸣ [ ... ]"
+],
+[
+"E1 + 2",
+"Rs. 5",
+"[ … ḫ]u-u-ma-an-da-a-aš a-aš-šu-mi-it KÙ.BABBAR GUŠKIN DINGIR{MEŠ} da-x-[ _ ]-x [ ... ]"
+],
+[
+"J",
+"6'",
+"n[u … ] [a-aš-šu-m]i-it KÙ.BABBAR [ ... ]"
+]
+],
+"tr": "allen Ländern na[hm] es [die (kostbaren) Güte]r, Silber, Gold u[nd] Götter(statuen),",
+"trlang": "DE"
+},
+{
+"n": "116",
+"sec": "§ 7''",
+"hl": "",
+"master": "n=at PANI {d}UTU {URU}arinna [zikk]er",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 48'",
+"na-at PA-NI {d}UTU {URU}a-ri-in-⸢na⸣ [zi-ik-k]e-er ¬¬¬"
+],
+[
+"E1",
+"Rs. 6",
+"[ _ _ PA-NI] ⸢{d}⸣UTU {URU}a-ri-in-⸢na⸣ zi-ik-ki-i-it ¬¬¬"
+],
+[
+"J",
+"7'",
+"[ ... ] x x x x [ ... ]"
+]
+],
+"tr": "und man [legt]e sie vor der Sonnengöttin von Arinna (nieder).",
+"trlang": "DE"
+},
+{
+"n": "117",
+"sec": "§ 8''",
+"hl": "",
+"master": "kinuna araḫzenanteš udneanteš ḫūmanteš KUR {URU}KÙ.BABBAR-ti [w]al[ḫ]annieškeuwan dāer",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 49'",
+"ki-nu-na a-ra-aḫ-zé-na-an-te-⸢eš⸣ [ud-né-an-t]e-eš ḫu-u-ma-an-te-eš KUR {URU}⸢KÙ⸣.BABBAR-ti [wa-al-ḫ]a-⸢an-né⸣-eš-ke-u-wa-an da-a-er"
+],
+[
+"E1 + 2",
+"Rs. 7",
+"[ki]-⸢nu⸣-n[a a-ra-aḫ-z]é-ni-e-eš ud-ne-e-an-te-eš17 [ḫ]u-u-ma-an-te-eš KUR.KUR{MEŠ} KUR {URU}ḫ[a-at-ti] [w]a-al-ḫ[a]-⸢an⸣-ni-u-wa-an da-a-i-er"
+]
+],
+"tr": "Jetzt aber52 haben seither53 alle umliegenden Länder das Land Ḫatti [b]ek[ä]mpft.",
+"trlang": "DE"
+},
+{
+"n": "118",
+"sec": "§ 8''",
+"hl": "",
+"master": "n=at ANA {d}UTU {URU}arinna kattawātar namma kišāru",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 51'",
+"na-at A-NA {d}UTU {URU}a-⸢ri⸣-in-na ⸢kat-ta⸣-wa-a-tar nam-ma ki-ša-a-ru"
+],
+[
+"E1 + 2",
+"Rs. 8",
+"na-at A-NA {d}UTU {URU}a-ri-in-na kat-ta-w[a-a-tar] nam-ma ki-i-ša-ru"
+]
+],
+"tr": "Das soll (dir,) der Sonnengöttin von Arinna, wiederum Gegenstand der Anklage54 werden!",
+"trlang": "DE"
+},
+{
+"n": "119",
+"sec": "§ 8''",
+"hl": "",
+"master": "nu=z(a) DINGIR-LUM tuel ŠUM-KA <lē> tepšanuši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 52'",
+"nu-za DINGIR-LUM tu-el ŠUM-KA le-e te-ep-ša-nu-ši ¬¬¬"
+],
+[
+"E1 + 2",
+"Rs. 9",
+"nu-za tu-el {e} ŠUM-KA <le-e> te-ep-⸢nu-uš⸣-ke-ši ¬¬¬"
+]
+],
+"tr": "Du, Gottheit, sollst deinen Namen nicht erniedrigen!",
+"trlang": "DE"
+},
+{
+"n": "120",
+"sec": "§ 9''",
+"hl": "",
+"master": "nu ANA DINGIR{MEŠ} kwiš karpiš kartimmiyaz",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 54'",
+"nu A-NA DINGIR{MEŠ} ku-iš kar-pí-iš kar-tim-mi-ya-az"
+],
+[
+"E1 + 2",
+"Rs. 10",
+"nu ma-a-an DINGIR{MEŠ}-na-aš kar-di-ti[m]-mi-ya-⸢az⸣"
+]
+],
+"tr": "Wer (auch immer) den Göttern (ein Grund) für Wut (und) Zorn (ist)",
+"trlang": "DE"
+},
+{
+"n": "121",
+"sec": "§ 9''",
+"hl": "",
+"master": "kwiš DINGIR{MEŠ}-naš UL naḫḫanz(a)",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 55'",
+"ku-iš DINGIR{MEŠ}-na-aš Ú-UL na-aḫ-ḫa-an-za"
+],
+[
+"E1 + 2",
+"Rs. 10",
+"⸢ku⸣-[i]š ⸢A⸣-[N]A DINGIR{MEŠ} Ú-UL na-aḫ-ḫ[a-an-za]"
+]
+],
+"tr": "(und) wer (auch immer) den Göttern (gegenüber) nicht ehrerbietig (ist):",
+"trlang": "DE"
+},
+{
+"n": "122",
+"sec": "§ 9''",
+"hl": "",
+"master": "n=ašta lē āššawēš idālauwaš anda ḫarkanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 55'",
+"na-aš-ta l[e-e] a-aš-ša-u-e-eš i-da-a-la-u-wa-aš an-da ⸢ḫar-kán-zi⸣"
+],
+[
+"E1 + 2",
+"Rs. 11",
+"na-pa le-e a-aš-ša-a-u-e-eš ⸢i?⸣-[d]a-[a-la-u-wa-aš an]-⸢da?⸣ ḫar-kán-zi"
+]
+],
+"tr": "Nicht sollen die Guten mit den Bösen zugrunde gehen!55",
+"trlang": "DE"
+},
+{
+"n": "123",
+"sec": "§ 9''",
+"hl": "",
+"master": "n=aš mān 1-EN URU{KI}",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 57'",
+"na-aš ma-a-an 1-EN URU{KI}"
+],
+[
+"E1 + 2",
+"Rs. 11",
+"na-aš ma-a-a[n] 1-EN URU-LUM"
+],
+[
+"K",
+"1'",
+"[ ... ] x x [ … ]"
+]
+],
+"tr": "Wenn es eine einzelne Stadt (ist)",
+"trlang": "DE"
+},
+{
+"n": "124",
+"sec": "§ 9''",
+"hl": "",
+"master": "našma=at 1-[EN … ] našma 1-EN LÚ",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 57'",
+"na-aš-⸢ma⸣-[at … ] na-aš-ma 1-⸢EN LÚ⸣"
+],
+[
+"E1 + 2",
+"Rs. 12",
+"na-aš-ma-at ⸢1⸣-[EN … ] ⸢1⸣-EN LÚ"
+],
+[
+"K",
+"1'",
+"[ … ] ⸢na-aš-ma⸣-aš 1 L[Ú]"
+]
+],
+"tr": "oder (wenn) es ein ein[zelnes Haus] oder ein einzelner Mensch (ist),",
+"trlang": "DE"
+},
+{
+"n": "125",
+"sec": "§ 9''",
+"hl": "",
+"master": "nu DINGIR{MEŠ} apūn=pat 1-an ḫarn[ikten]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 58'",
+"nu DINGIR{MEŠ} a-pu-u-⸢un⸣-[pát] ⸢1⸣-an ⸢ḫar⸣-n[i-ik-tén]"
+],
+[
+"E1 + 2",
+"Rs. 12",
+"nu DINGIR{MEŠ} a-pu-u-un-pát 1-EN ḫa[r-ni-ik-tén] ¬¬¬"
+],
+[
+"K",
+"2'",
+"[ ... ] ¬¬¬"
+]
+],
+"tr": "vern[ichtet], (ihr) Götter, nur jenen einzelnen!",
+"trlang": "DE"
+},
+{
+"n": "126",
+"sec": "§ 9''",
+"hl": "",
+"master": "KUR {URU}KÙ.BABBAR-ti=ma=ašta DINGIR[{MEŠ} … SIG5-i]t IGI{ḪI.A}-it aušten",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 59'",
+"⸢KUR⸣ [{U]}RUKÙ.⸢BABBAR-ti⸣ [ ... ] [ ... ]-x x [ ... ]"
+],
+[
+"E1 + 2",
+"Rs. 14",
+"KUR {URU}ḫa-⸢at⸣-ti-ma-aš-ta DINGIR[{MEŠ} _ _ SIG5-i]t IGI{ḪI.A}-it ⸢a⸣-uš-te-en"
+],
+[
+"K",
+"3'",
+"KUR {URU}ḫa-at-ti-[ma-kán … ] a-uš-tén"
+]
+],
+"tr": "[Auf] das Land Ḫatti aber schaut, (ihr) Gött[er, mit gute]n Augen!",
+"trlang": "DE"
+},
+{
+"n": "127",
+"sec": "§ 9''",
+"hl": "",
+"master": "idālu=ma ḫinkan [ … ] utnē[aš p]eš<t>en",
+"words": [],
+"mss": [
+[
+"E1 + 2",
+"Rs. 15",
+"i-da-a-⸢lu⸣-ma ḫi-in-kán [ … ] ut-n[e]-⸢e⸣-[aš p]í-iš-<te>-en ¬¬¬"
+],
+[
+"K",
+"4'",
+"i-d[a-a-lu-ma … ] A-NA KUR.KUR-TI[M _ _ _ ] ¬¬¬"
+]
+],
+"tr": "Die böse Seuche aber [g]ebt den [bösen] Länd[ern]!",
+"trlang": "DE"
+},
+{
+"n": "128",
+"sec": "§ 10''",
+"hl": "",
+"master": "INA KUR {URU}hatti=ma [ … šešd]u",
+"words": [],
+"mss": [
+[
+"E1 + 2",
+"Rs. 16",
+"I-NA KUR {URU}ḫa-at-ti-ma [ _ _ _ še-eš-d]u"
+],
+[
+"K",
+"5'",
+"I-NA KUR {UR[}Uḫa-at-ti-ma … ]"
+]
+],
+"tr": "Im Land Ḫatti aber soll (es) [wachsen (und) gedeih]en!",
+"trlang": "DE"
+},
+{
+"n": "129",
+"sec": "§ 10''",
+"hl": "",
+"master": "nu KUR {URU}ḫatti EGIR-pa k[aruwiliatta … ]",
+"words": [],
+"mss": [
+[
+"E1",
+"Rs. 17",
+"nu KUR {URU}ḫa-at-ti ⸢a⸣-[ap-pa … ] ¬¬¬"
+],
+[
+"K",
+"5'",
+"[nu KUR {URU}ḫa-at-ti] EGIR-pa k[a-ru-ú-i-li-at-ta … ] ==="
+]
+],
+"tr": "Das Land Ḫatti [soll] wieder w[ie früher werden]!",
+"trlang": "DE"
+},
+{
+"n": "130",
+"sec": "§ 11'''",
+"hl": "",
+"master": "[ … ] ila[liš]kanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 0'",
+"[ …] x [ … ] ⸢i-la⸣-[li-iš]-⸢kán?-zi⸣"
+]
+],
+"tr": "[Welche aber] be[ge]hren, [eure Tempel niederzubrennen,]56",
+"trlang": "DE"
+},
+{
+"n": "131",
+"sec": "§ 11'''",
+"hl": "",
+"master": "[kw]iēš=ma [ … ] BIBR[I{ḪI]}.A [ … ] UNUTE{MEŠ} ŠA [KÙ.BABBAR KÙ.BABBAR.GI4] danna šanḫiškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 1'",
+"[ku]-⸢i-e-eš?-ma⸣ [ ... ] BI-IB-R[I{ḪI]}.⸢A⸣ [ _ _ _ ] Ú-NU-TE⸢{MEŠ}⸣ ŠA [KÙ.BABBAR KÙ.BABBAR.GI4] da-an-na ⸢ša⸣-[a]n-⸢ḫi⸣-iš-kán-zi"
+]
+],
+"tr": "[wel]che aber versuchen, [ ... ] Rhyt[a, Becher,] (Opfer)geräte aus [Silber (und) Gold] zu nehmen,",
+"trlang": "DE"
+},
+{
+"n": "132",
+"sec": "§ 11'''",
+"hl": "",
+"master": "kwiēš=(š)maš=z(a) A.ŠÀ A.GÀR{ḪI.A}-KUNU {GIŠ}KIRI6{MEŠ}.GEŠTIN-[K]UNU [ ... ] {GIŠ}TIR{MEŠ}-KUNU tannattauwanzi šanḫiškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 4'",
+"ku-i-e-eš-ma-aš-za A.⸢ŠÀ⸣ A.GÀR{ḪI.A}-KU-NU {GIŠ}KIRI6{MEŠ}⸢.GEŠTIN⸣-[K]U-NU [ ... ] {GIŠ}TIR{MEŠ}-KU-NU ta-an-na-at-ta-u-wa-an-zi ša-an-ḫi-iš-kán-zi"
+]
+],
+"tr": "welche aber versuchen, euch Feld und eure Flur, [e]ure Weingärten, [(eure) Gemüsegärten]57 (und) eure Wälder zu verwüsten,58",
+"trlang": "DE"
+},
+{
+"n": "133",
+"sec": "§ 11'''",
+"hl": "",
+"master": "kwiēš=(š)maš=z(a) {LÚ.MEŠ}APIN.LÁ {LÚ.MEŠ}NU.{GIŠ}KIRI6 MUNUS{MEŠ} {NA4}ARA5 tanna šanḫiškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 6'",
+"ku-i-e-eš-ma-aš-za {LÚ.MEŠ}APIN.LÁ {LÚ.MEŠ}NU.{GIŠ}KIRI6 {MUNUS.MEŠ.} {NA4}ARA5 ta-an-na ša-an-ḫi-iš-kán-zi"
+]
+],
+"tr": "welche versuchen, sich eure Pflüger, Gärtner (und) Frauen des Mühlsteins zu nehmen,",
+"trlang": "DE"
+},
+{
+"n": "134",
+"sec": "§ 11'''",
+"hl": "",
+"master": "nu idālun tapaššan ḫinkan gaštan {d}UTU {URU}arinna GAŠAN-YA apēdaš ANA KUR.KUR{ḪI.A} {LÚ}KÚR pāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 9'",
+"nu i-da-a-lu-un ta-pa-aš-ša-an ḫi-in-kán ga-aš-ta-an {d}UTU {URU}a-ri-in-na GAŠAN-YA a-pé-e-da-aš A-NA KUR.KUR{ḪI.A} {LÚ}KÚR pa-a-i ¬¬¬"
+],
+[
+"L2",
+"",
+"[ ... p]a-⸢a⸣-⸢i⸣ ¬¬¬"
+]
+],
+"tr": "jenen Feindesländern gib, Sonnengöttin von Arinna, meine Herrin, das böse Fieber, Seuche (und) Hunger!",
+"trlang": "DE"
+},
+{
+"n": "135",
+"sec": "§ 12'''",
+"hl": "",
+"master": "nu=z(a) {d}UTU {URU}ari[nn]a GAŠAN-YA zikila mukeškeḫḫu[t]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 12'",
+"nu-za {d}UTU {UR[}U]⸢a⸣-ri-i[n-n]a ⸢GAŠAN-IA⸣ zi-ki-la mu-ke-eš-ke-eḫ-ḫu-u[t]"
+],
+[
+"L1 + 2",
+"1'/2'",
+"[ _ _ {d}UTU] ⸢{URU}a⸣-[ri-in-na _ _ z]i-ki-[la] [mu-ki-i]š-ke-eḫ-⸢ḫu⸣-[ut]"
+]
+],
+"tr": "Sonnengöttin von Ari[nn]a, meine Herrin, ruf[e] du selbst dich herbei!",
+"trlang": "DE"
+},
+{
+"n": "136",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ ... ]-za memi",
+"words": [],
+"mss": [
+[
+"A2",
+"Rs. III 1'",
+"[ ... ]-x-za me-mi"
+],
+[
+"L2",
+"3'",
+"[ ... ]-x-za me-[mi]"
+]
+],
+"tr": "[ ... ] sprich!",
+"trlang": "DE"
+},
+{
+"n": "137",
+"sec": "§ 12'''",
+"hl": "",
+"master": "wešuriyanz(a)=m[a] E[GIR-pa] ḫandaḫut",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Rs. III 14'/2'",
+"ú-e-šu-ri-ya-an-z[a-ma _ _ ] ḫa-an-da-ḫu-ut"
+],
+[
+"L1 + 2",
+"3'/4'",
+"[ú-e-š]u-ri-ya-an-za-m[a] E[GIR-pa] ḫa-an-d[a-ḫu-ut]"
+]
+],
+"tr": "Als Bedrückte ab[er] bringe dich wi[eder] in Ordnung!59",
+"trlang": "DE"
+},
+{
+"n": "138",
+"sec": "§ 12'''",
+"hl": "",
+"master": "n=ašta ANA {m}muršili LUGAL-i ANA ARAD-K[A] ANA KUR {URU}ḫatti=ya a[n]da aššuli neišḫut",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Rs. III 15'/3'",
+"na-aš-ta A-NA {m}m[ur-ši-li LUGA]L-i A-NA ARAD-K[A] A-NA KUR {URU}ḫa-at-ti-[ya _ _ a]š-šu-li ne-iš-ḫu-ut"
+],
+[
+"L1 + 2",
+"4'/5'",
+"[na-aš-t]a A-NA {m}mur-ši-li LUGAL-[i] A-NA ARAD-K[A] [A-N]A KUR {URU}KÙ.BABBAR-ti-ya a[n]-da aš-šu-l[i] [n]e-eš-ḫu-ut"
+]
+],
+"tr": "Muršili, dem König, dein[em] Diener, und dem Land Ḫatti wende dich z[u]m Wohle [z]u!",
+"trlang": "DE"
+},
+{
+"n": "139",
+"sec": "§ 12'''",
+"hl": "",
+"master": "nu ANA {m}m[uršil]i ARAD-KA TI-tar ḫattulatar i[nna]rauwātar ŠA EGIR.UD-MI ZI-a[š lal]ukkiman [M]U{KAM} GÍD.DA=ya peški",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Rs. III 17'/5'",
+"nu A-N[A {m}mur-ši-li] ARAD-KA TI-tar ḫa-at-tu-l[a-tar in-na]-ra-u-wa-a-tar ⸢ŠA⸣ EGIR.UD-MI [ _ _ la-l]u-uk-ki-ma-an [ _ _ G]ÍD.⸢DA⸣-ya [pé-eš-ki]"
+],
+[
+"L1 + 2 + 3",
+"6'/7'/6'",
+"nu A-NA {m}m[ur-ši-l]i ARAD-K[A] [T]I-tar ḫa-at-tu-la-tar i[n-na-r]a-u-wa-⸢a⸣-[tar] [Š]A EGIR.UD-MI ZI-a[š la-lu-uk]-k[i?-ma-an] [M]U{KAM} GÍD.DA-ya pé-eš-ki"
+]
+],
+"tr": "M[uršil]i, deinem Diener, gib Leben, Gesundheit, R[üst]igkeit, [Glanz der Seele]60 für die Zukunft und lange [Ja]hre!",
+"trlang": "DE"
+},
+{
+"n": "140",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[nu]=šši=kan [ ... ] anda lalukkiman [dušgara]tt[ann=a] zikki",
+"words": [],
+"mss": [
+[
+"A1 + 2 + 5",
+"Rs. III 20'/8'",
+"[nu-u]š-ši-kán [ ... ] x a[n-da la-lu-u]k-ki-ma-an [du-uš-ga-ra-a]t-t[a-an-na] zi-ik-ki"
+],
+[
+"L2 + 3",
+"8'/9'",
+"[ ... ] [a]n-da la-lu-uk-ki-ma-a[n … ] [z]i-ik-ki"
+]
+],
+"tr": "Lege ihm in [seine Seele]61 Glanz [und Freu]d[e]!",
+"trlang": "DE"
+},
+{
+"n": "141",
+"sec": "§ 12'''",
+"hl": "",
+"master": "nu=šši D[UMU-l]atar [ … ] DUMU.MUNUS{MEŠ} ḫaššuš ḫanzaššu[š] peški",
+"words": [],
+"mss": [
+[
+"A1 + 2 + 5",
+"Rs. III 23''/11'/2'",
+"[nu-uš-ši DUMU-l]a-tar [ _ _ _ ] DUMU.MUNUS{MEŠ} [ḫa-aš-šu-u]š ḫa-an-[za-aš-š]u-u[š] pé-eš-ki"
+],
+[
+"L3",
+"11'",
+"nu-uš-ši D[UMU?-la-tar? … ] ḫa-aš-šu-uš ḫa-an-za-aš-š[u-uš _ _ _ ]"
+]
+],
+"tr": "Gib ihm J[uge]nd, [Söhne,] Töchter, Enkel, Urenke[l]!",
+"trlang": "DE"
+},
+{
+"n": "142",
+"sec": "§ 12'''",
+"hl": "",
+"master": "nu=šši nūn tūmantiyan [peš]ki",
+"words": [],
+"mss": [
+[
+"A1 + 2 + 5 + 4",
+"Rs. III 25''/13'/4'/13'",
+"[nu-u]š-ši nu-ú-un [t]u-u-ma-⸢an-ti-ya-an⸣ [pé-eš-k]i"
+],
+[
+"L3",
+"13'",
+"⸢nu-uš⸣-ši nu-u-un tu-[u-ma-an-ti-ya-an] [pé-eš]-⸢ki?⸣"
+]
+],
+"tr": "[Gi]b ihm Zustimmung62 (und) Gehorsam!",
+"trlang": "DE"
+},
+{
+"n": "143",
+"sec": "§ 12'''",
+"hl": "",
+"master": "nu=šši ḫalkiyaš {GIŠ}[GE]ŠTIN-aš [ … ]-aš GU4-aš UDU-aš ANŠE.KUR.RA-aš [DUMU.LÚ.U19.L]U-aš [m]i[y]atar peš[k]i",
+"words": [],
+"mss": [
+[
+"A1 + 5 + 4",
+"Rs. III 26''/5'/14'",
+"nu-uš-ši [ḫa]l-ki-ya-aš {GIŠ}[GE]ŠTIN-aš [ _ _ ]-x-aš GU4-aš UDU-aš ANŠE.KUR.⸢RA⸣-aš [DUMU.LÚ.U19.L]U?-aš [m]i-[y]a-tar pé-eš-[k]i"
+],
+[
+"L3",
+"14'",
+"nu-uš-ši ḫal-ki-[aš … ] [ ... AN]ŠE⸢KUR.RA⸣-a[š ... ]"
+]
+],
+"tr": "Gi[b] ihm [W]a[ch]stum von Getreide, [Wei]nstöcken, [ ... ], von Rind, Schaf, Pferd (und) [Men]sch!",
+"trlang": "DE"
+},
+{
+"n": "144",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ ... ]-tar tarḫuwi[l]ātar [ ... ] parā neyandan [ … ]",
+"words": [],
+"mss": [
+[
+"A1 + 5 + 4",
+"Rs. III 29''/8''/17'",
+"[ ... ]-x-tar tar-ḫu-u-i-[l]a-a-tar [ ... ]-x pa-ra-a ⸢ne⸣-ya-an-da-an [ … ]"
+]
+],
+"tr": "[Gib ihm ... ]-heit, Siegeswil[l]en, [ ... ] (und) eine gezückte [Waffe]!63",
+"trlang": "DE"
+},
+{
+"n": "145",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[nu]=šši KUR.[K]UR{ḪI.A} {LÚ}KÚR [ŠAPAL GÌR{MEŠ}-Š]U zikki",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Rs. III 31''/19'",
+"[nu-u]š-ši KUR.[K]UR{ḪI.A} {LÚ}KÚR [ŠA-PAL GÌR{MEŠ}-Š]U ⸢zi⸣-ik-ki"
+]
+],
+"tr": "Lege ihm die Feindeslä[n]der [unter se]ine [Füße]!",
+"trlang": "DE"
+},
+{
+"n": "146",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ ... -i]š[k]eddu",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Rs. III 33''/21'",
+"[ ... -i]š-[k]e-ed-du"
+]
+],
+"tr": "Er soll [ ... ]-en!",
+"trlang": "DE"
+},
+{
+"n": "147",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ ... ] peran [ ... ]-ru",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Rs. III 34''/ 22'",
+"[ ... ]-x x pé-ra-an [ ... ]-⸢ru⸣"
+]
+],
+"tr": "Er soll vor [ ... ]-en!",
+"trlang": "DE"
+},
+{
+"n": "148",
+"sec": "§ 12'''",
+"hl": "",
+"master": "nu {d}UTU {URU}arinn[a ... KUR {URU}ḫa]tti g[e]nzu [ ... ]",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Rs. III 35''/ 23'",
+"nu ⸢{d}UTU⸣ {URU}a-ri-in-n[a] [ ... KUR {URU}ḫa-a]t-ti g[e]-en-zu [ ... ]"
+]
+],
+"tr": "Sonnengöttin von Arinn[a, nimm dem Land Ḫa]tti (gegenüber) [wieder] eine gütige G[e]sinnung [an]!",
+"trlang": "DE"
+},
+{
+"n": "149",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[n]=at=z(a) EGIR-an [ ... ]",
+"words": [],
+"mss": [
+[
+"A1 + 4",
+"Rs. III 37''/25'",
+"[n]a-at-za EGIR-an x-[ ... ]"
+]
+],
+"tr": "Und es [ ... ] sich wieder [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "150",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ ... ḫ]uwanduš [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 38''",
+"[ ... ḫ]u16-wa-an-du-uš x-[ ... ]"
+]
+],
+"tr": "[ ... die W]inde [sollen kommen!]",
+"trlang": "DE"
+},
+{
+"n": "151",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 39''",
+"x [ ... ]-x"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "152",
+"sec": "§ 12'''",
+"hl": "",
+"master": "nu šeišduwa[š] IM-anteš iyandaru",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 39''",
+"nu še-iš-du-wa-a[š] IM-an-te-eš ⸢i⸣-ya-an-da-ru"
+]
+],
+"tr": "Die Winde des Gedeihens sollen (darüber) gehen!",
+"trlang": "DE"
+},
+{
+"n": "153",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ ... ] šeišdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 40''",
+"x [ ... ] še-iš-du"
+]
+],
+"tr": "[ ... ] es soll gedeihen!",
+"trlang": "DE"
+},
+{
+"n": "154",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[n]u šumāš ANA DINGIR{ME[}Š] NINDA.GUR4.RA-K[UN]U {DUG}išpantuz[i ... ] šar[ā a]r[t]ari",
+"words": [],
+"mss": [
+[
+"A1 + 3",
+"Rs. III 41''",
+"[n]u šu-ma-a-aš17 A-NA DINGIR{ME[}Š] NINDA.GUR4.RA-K[U-N]U {DUG}iš-pa-an-tu-z[i ... ] ⸢ša⸣-r[a-a a]r-[t]a-ri"
+]
+],
+"tr": "[U]nd EUCH, den Götter[n], wird e[ue]r Dickbrot (und) Gussopf[er ... ] zur Verfügung stehen.",
+"trlang": "DE"
+},
+{
+"n": "155",
+"sec": "§ 12'''",
+"hl": "",
+"master": "nu panku[š] apāt ē[šd]u ḫalzai",
+"words": [],
+"mss": [
+[
+"A1 + 3",
+"Rs. III 43''/1'",
+"nu pa-an-ku-u[š] a-pa-a-at ⸢e?⸣-[eš?-d]u? ḫal-za-i ==="
+]
+],
+"tr": "Die Versammlu[ng] ruft: „Das so[ll ge]schehen!“",
+"trlang": "DE"
+},
+{
+"n": "156",
+"sec": "§ 13''''",
+"hl": "",
+"master": "[ … ]-na mugauwanzi [ ... ] tuppiyaš AWATE{MEŠ} apiya aniyanun",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 1'",
+"x [ ... ]-x-⸢na⸣ ⸢mu-u-ga-u-wa-an-zi⸣ x [ ... ]-x tup-pí-ya-aš A-WA-TE{MEŠ} a-⸢pí-ya a-ni-ya⸣-nu-un"
+]
+],
+"tr": "[ ... ] zum Herbeirufen [ ... ] legte ich die Worte der Tafel dort (schriftlich) nieder.64",
+"trlang": "DE"
+},
+{
+"n": "157",
+"sec": "§ 13''''",
+"hl": "",
+"master": "nu {d}UTU {URU}arinna {URU}KÙ.BABBAR-ši INA UD-7{KAM} mukeškenun",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 3'",
+"nu {d}UTU {URU}a-ri-in-na {URU}KÙ.BABBAR-ši I-NA UD-7{KAM} mu-ke-eš-ke-nu-un"
+]
+],
+"tr": "Die Sonnengöttin von Arinna rief ich in Ḫattuša sieben Tage lang herbei.",
+"trlang": "DE"
+},
+{
+"n": "158",
+"sec": "§ 13''''",
+"hl": "",
+"master": "INA {URU}arinna INA UD-7{KAM} mukeškenun",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 5'",
+"I-NA {URU}a-ri-in-na I-NA UD-7{KAM} mu-ke-eš-ke-nu-un"
+]
+],
+"tr": "In Arinna rief ich (sie) sieben Tage lang herbei.",
+"trlang": "DE"
+},
+{
+"n": "159",
+"sec": "§ 13''''",
+"hl": "",
+"master": "n=ašta kī AWATE{MEŠ} anda memiškenun",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 6'",
+"na-aš-ta ki-i A-WA-TE{MEŠ} an-da me-mi-iš-ke-nu-un"
+]
+],
+"tr": "Diese Worte sprach ich dabei.",
+"trlang": "DE"
+},
+{
+"n": "160",
+"sec": "§ 13''''",
+"hl": "",
+"master": "mugauwaš=ma arḫayan ḫanti tuppi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 7'",
+"mu-u-ga-u-wa-aš-ma ar-ḫa-ya-an ḫa-an-ti tup-pí18"
+]
+],
+"tr": "Eine Tafel der Herbeirufung aber (existiert) gesondert.",
+"trlang": "DE"
+},
+{
+"n": "161",
+"sec": "§ 14''''",
+"hl": "",
+"master": "[ ... ark]uwa[r ... ]",
+"words": [],
+"mss": [
+[
+"B",
+"Rs. 1'",
+"[ ... ar-k]u?-⸢wa⸣-a[r ... ] ¬¬¬"
+]
+],
+"tr": "[ ... Fall]darlegun[g ... ]",
+"trlang": "DE"
+},
+{
+"n": "162",
+"sec": "§ 15''''",
+"hl": "",
+"master": "[ ... ] mān ŠÀ KUR {URU}GIDRU-t[i ... akk]iškettari",
+"words": [],
+"mss": [
+[
+"B",
+"Rs. 2'",
+"[ ... ] ma-a-an ŠÀ KUR {URU}GIDRU-t[i] [ ... ak-k]i?-iš-ke-et-ta-ri"
+]
+],
+"tr": "[ ... ] wenn im Inneren des Ḫatt[i]landes [ ... gest]orben wird,",
+"trlang": "DE"
+},
+{
+"n": "163",
+"sec": "§ 15''''",
+"hl": "",
+"master": "[... Ṭ]UPPA [ … ] ḫantī [ … ]",
+"words": [],
+"mss": [
+[
+"B",
+"Rs. 4'",
+"[ ... ]-x [Ṭ]UP-PA x ḫa-an-ti-i [ … ]"
+]
+],
+"tr": "[ ... eine T]afel gesondert [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "164",
+"sec": "§ 15''''",
+"hl": "",
+"master": "[m]ān {d}UTU {URU}arinn[a ... m]ugānzi",
+"words": [],
+"mss": [
+[
+"B",
+"Rs. 5'",
+"[m]a-a-an {d}UTU {URU}a-ri-in-n[a] [ ... m]u-ga-a-an-zi"
+]
+],
+"tr": "[W]enn man die Sonnengöttin von Arinn[a ... her]beiruft,",
+"trlang": "DE"
+},
+{
+"n": "165",
+"sec": "§ 15''''",
+"hl": "",
+"master": "nu=šša[n ... ] anda memiškanzi",
+"words": [],
+"mss": [
+[
+"B",
+"Rs. 7'",
+"nu-uš-ša-a[n ... ] [ ... ] an-da me-mi-iš-kán-zi"
+]
+],
+"tr": "spricht man [ ... ] dazu.",
+"trlang": "DE"
+},
+{
+"n": "166",
+"sec": "§ 16''''",
+"hl": "",
+"master": "[ ... ] mān KUR-e [ ... ]",
+"words": [],
+"mss": [
+[
+"E1",
+"Rs. 18",
+"[ ... ] ma-a-an KUR19-e x-[ ... ]"
+]
+],
+"tr": "[ ... ] wenn im Land [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "167",
+"sec": "§ 16''''",
+"hl": "",
+"master": "[n]u=mu {d}UTU-ŠI [ … -]wa-[ ... ]",
+"words": [],
+"mss": [
+[
+"E1",
+"Rs. 19",
+"[n]u-mu {d}UTU-ŠI x-wa?-[ ... ]"
+]
+],
+"tr": "Mich, die Majestät, [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "168",
+"sec": "§ 16''''",
+"hl": "",
+"master": "[n]u pāun DINGIR{MEŠ} [ ... {UR]}Uarinni {URU}z[ippalan- ... ]",
+"words": [],
+"mss": [
+[
+"E1",
+"Rs. 20",
+"[n]u pa-a-un DINGIR{MEŠ} x [ ... ] [{UR]}Ua-ri-in-ni {URU}z[i-ip-pa-la-an- ... ]"
+]
+],
+"tr": "Ich ging (und) [ ... ] die Götter [ ... ] in Arinna (und) Z[ippalanda ... ].",
+"trlang": "DE"
+},
+{
+"n": "169",
+"sec": "§ 16''''",
+"hl": "",
+"master": "[ … k]ī uddā[r ... ]",
+"words": [],
+"mss": [
+[
+"E1",
+"Rs. 22",
+"[ _ k]i-i ud-da-a-a[r ... ]¬¬¬"
+]
+],
+"tr": "[Di]ese Wort[e ... ].",
+"trlang": "DE"
+},
+{
+"n": "170",
+"sec": "§ 17''''",
+"hl": "",
+"master": "[ ... {m}z]ūw[a- ... ]",
+"words": [],
+"mss": [
+[
+"E1",
+"Rs. 23",
+"[ ... {m}z]u-u-w[a- ... ] [ ... ]-x [ ... ]"
+]
+],
+"tr": "[ ... Z]uw[a- ... ].65",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1':T1": "Ünal A. 1991b, 803 ergänzt eine hymnische Anrede an die Sonnengöttin: „Sonnengöttin von Arinna, ehrwürdige Göttin du“. S. auch die folgende Anmerkung.",
+"§ 1':T2": "Singer I. 2002c, 50 ergänzt und übersetzt: „[O Sun-goddess of Arinna! A mighty and honored goddess are] you! Mursili, [the king, your servant,] sent me[(?)] saying:“. Doch ist die Lücke am Zeilenende von Vs. 1 und Anfang von Vs. 2 so umfangreich, dass wohl mit einem weiteren kurzen Kolon gerechnet werden muss oder mit Lebrun R. 1980e, 166 mit einer Ergänzung: „Il m'a fait venir, Mursili, le roi, ton serviteur, et la reine, ta servante“.",
+"§ 1':T3": "Vgl. ähnlich Ünal A. 1991b, 803.",
+"§ 1':T4": "Wörtlich: 'meiner Person'.",
+"§ 1':T5": "Zur Bedeutung von muga(e)- vgl. Melchert H.C. 2010f. Zu den unterschiedlichen Gebetstypen des Hethitischen vgl. auch Laroche E. 1964-1965a.",
+"§ 1':T6": "Nach Singer I. 2002c, 50 setzt sich hier die wörtliche Rede des Königs fort. In sie ist das Gebet des Königs (in der 1. Ps. Sg.) eingebettet. Im hethitischen Text ist jeweils nur der erste Satz der direkten Rede markiert. Die Verwendung von nu in Kolon 5 zeigt jedoch, dass hier keine neue direkte Rede einsetzt, sondern die begonnene fortgesetzt wird. Es handelt sich also weiterhin um den Auftrag des Königs an den Repräsentanten, der nun eine genauere Erläuterung erhält. In Kolon 6 beginnt das mugauwar des Repräsentanten, das folgerichtig nicht durch eine Partikel der direkten Rede markiert ist.",
+"§ 1':T7": "Die Partikel -z(a) verweist im Nominalsatz auf ein Subjekt in der 2. Prs. Anders Ünal A. 1991b, 803.",
+"§ 1':T8": "Vgl. ab diesem Kolon den weitgehend parallelen Text KUB 24.1 Vs. I 9ff. (CTH 377).",
+"§ 1':T9": "Ünal A. 1991b, 803 ergänzt hier noch einen Matrixsatz, von dem die vorangehenden Irrelevanzkonditionalia abhängig sind.",
+"§ 1':T10": "Singer I. 2002c, 50 ergänzt und übersetzt mit „now let the sweet odor, the cedar and the oil summon you“.",
+"§ 1':T11": "Funktionsspektrum der anzunehmenden -ške-Form.",
+"§ 1':T12": "Das CHD Š, 153b übersetzt die Parallelstelle KUB 24.1 Vs. I 15 aus CTH 377 wie folgt: „Be completely satisfied with (the offerings)“.",
+"§ 2':1": "Ergänzt nach KUB 24.1+ Vs. II 1.",
+"§ 2':T13": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"§ 2':T14": "Singer I. 2002c, 50 interpretiert daššanuwant- (wörtlich 'gestärkt') als 'revered', während CHD P, 222b für die Parallelle KUB 24.1 Vs. I 19 aus CTH 377 'considered important' wählt und Ünal A. 1991b, 804 'fest gefügt' nach Lebrun R. 1980e, 167.",
+"§ 2':T15": "Die Nachstellung der Adjektive im hethitischen Original markiert den depiktiven Gebrauch: „in reinem und heiligem Zustand“. Eine alternativ mögliche adverbielle Übersetzung bevorzugt CHD P, 165b, eine auszuschließende adjektivische dagegen CHD P, 222b.",
+"§ 2':T16": "Vgl. Rieken E. 2001c, 75 zu witti meyani.",
+"§ 2':T17": "'Schlachtopfer' ist eine sehr freie metonymische Übersetzung von auli- (ein röhrenförmiges Organ des Vorderhalses). Singer I. 2002c, 51, der hier „and the festival of the sacrificial rituals“ übersetzt, ergänzt offensichtlich anders.",
+"§ 3':2": "Zeichen über Rasur geschrieben.",
+"§ 3':T18": "Ünal A. 1991b, 804 fast das Verb als 'sich ständig einsetzen für' auf. CHD Š, 227b übersetzt: „They finish worshipping your images, performing/celebrating your rituals and festivals, O Sungoddess of Arinna“. Singer I. 2002c, 51 bietet: „They perform fully substitute rites, rituals, and festivals for you, O Sun-goddess of Arinna“. Ebenso Hoffner H.A. - Melchert H.C. 2008a, 336. Dagegen wird hier ḫimmuš als Konkretum und Objekt von šarā tittanu- konstruiert (vgl. HW², 598a) und davon ausgegangen, dass Feste (und) Opfer vom Infinitiv iyawanzi abhängen.",
+"§ 3':T19": "tiya- wörtlich 'hinstellen'; kein overter Ausdruck des Dat./Lok. vorhanden. CHD P, 280b übersetzt die parallele Stelle KUB 24.1 Vs. II 16-17 aus CTH 377 entsprechend: „[Then] for your temple, your [animal-shaped vess]els, [your cups,] (and) your implements reverance has been established“. Ganz anders Ünal A. 1991b, 804.",
+"§ 4':3": "Zeichen über Rasur geschrieben.",
+"§ 4':4": "Zeichen über Rasur geschrieben.",
+"§ 4':T20": "Possessive Funktion ausgedrückt durch -tta.",
+"§ 4':T21": "Possessive Funktion ausgedrückt durch -tta.",
+"§ 4':T22": "Hier tritt die Anrede des männlichen Sonnengottes des Himmels aus den Sonnengottgebeten (CTH 372-4) zu Tage. Eigentlich erwartet man GAŠAN 'Herrin' wie weiter unten im Text.",
+"§ 4':T23": "Singer I. 2002c, 51 übersetzt abweichend: „You control the kingship of heaven and earth“.",
+"§ 4':T24": "Ünal A. 1991b, 804 ergänzt: „die Grenzen [der Länder]“.",
+"§ 4':T25": "Hier ist das Syntagma vom doppelt gesetzten, explizit ausgedrückten Personalpronomen umrahmt.",
+"§ 4':T26": "parā ḫandant- gehört zu parā ḫandandatar , das im allgemeinen als 'göttliches Walten' verstanden wird. Doch scheint die Bedeutung nicht auf Götter beschränkt zu sein.",
+"§ 4':T27": "Wörtlich: „sowohl des Himmels als auch der Erde“.",
+"§ 4':T28": "parā ḫandant- gehört zu parā ḫandandatar , das im allgemeinen als 'göttliches Walten' verstanden wird. Doch scheint die Bedeutung nicht auf Götter beschränkt zu sein (vgl. Vs. I 40'f.).",
+"§ 4':T29": "Die Verbalhandlung āppa haškanzi '(Türen) zurücköffnen' schließt das vollständige Umlegen der Türflügel mit ein.",
+"§ 4':T30": "Von diesem Kolon bis zum Ende des Paragraphen nach Singer I. 2002c, 51.",
+"§ 4':T31": "Hier endet die lange Passage, die stark CTH 372 (KUB 31.127) Vs. I 1-34 ähnelt.",
+"§ 5'':5": "Der Text hat uš.",
+"§ 5'':T32": "Funktionsspektrum von -ške-.",
+"§ 5'':T33": "Zur Phraseologie des 'Ohr-geneigt-Haltens' vgl. Dardano P. 2014a.",
+"§ 6'':6": "Zeichen über Rasur geschrieben.",
+"§ 6'':7": "Bis auf ein nicht zuordenbares Zeichenfragment in Zeile 6''.",
+"§ 6'':8": "Zeichen über Rasur geschrieben.",
+"§ 6'':9": "Im Text steht pí.",
+"§ 6'':10": "Wort über Rasur geschrieben.",
+"§ 6'':11": "Im Text steht ḫa.",
+"§ 6'':12": "Zeichen über Rasur geschrieben.",
+"§ 6'':13": "Zeichen über Rasur geschrieben.",
+"§ 6'':14": "Zeichen über Rasur geschrieben.",
+"§ 6'':T34": "Singer I. 2002c, 52 übersetzt syntaktisch abweichend: „O gods, what is this that you have done?“. Entsprechend Ünal A. 1991b, 805 und García Trabazo J.V. 2002a, 293.",
+"§ 6'':T35": "Verstärkt durch -pat.",
+"§ 6'':T36": "Singer I. 2002c, 52 übersetzt hier mit „so they do not work or reap the fields of the gods“.",
+"§ 6'':T37": "Singer I. 2002c, 52 übersetzt: „The cowherds and shepherds of the corrals and sheepfolds from which they used to select sacrificial cattle and sheep, ...“. Die Stellung des enklitischen Akkusativobjekts ist ungewöhnlich.",
+"§ 6'':T38": "Der Auslaut des Wortes ist unklar. Die Zeichenfolge lässt sich jedenfalls nicht mit erwartbarem ašauwar vereinbaren.",
+"§ 6'':T39": "Zur uwa-Periphrase vgl. Rieken 2010. Auffällig ist hier die fehlende Kongruenz beider Verben, vgl. van den Hout 2003, 199f.",
+"§ 6'':T40": "Ünal A. 1991b, 805 legt ein ganz anderes Verständnis zugrunde und übersetzt imperativisch. Lebrun R. 1980e, 170 (und ihm folgend García Trabazo J.V. 2002a, 295) weist auf die lateinische parallele Konstruktion (nos) illi rei peccato habetis hin.",
+"§ 6'':T41": "Singer I. 2002c, 52 versteht NU.GÀL anders „and whatever we do right comes to nothing“.",
+"§ 6'':T42": "Vgl. auch KUB 14.8 Rs. 48' (CTH 378.2). Nach der Übersetzung des CHD Š, 288b der genannten Passage: „W[e are] dangling from the point of a needle“. Ünal A. 1991b, 805 interpretiert abweichend: „(so daß) [wir] es mit dem Kratzer der Spange putzen können.“",
+"§ 6'':T43": "Präterital nach Neu E. 1968a, 163. Singer I. 2002c, 52 übersetzt Passage im Präsens.",
+"§ 6'':T44": "Wohl Genitiv. Zur Bedeutung s. auch Lebrun R. 1980e, 175.",
+"§ 6'':T45": "Die genaue Bedeutung von šarā iya- ist unklar. Tischler J. 2008a, 66 gibt auch die Bedeutung 'preisen' an, während Singer I. 2002c, 52 von 'respect' ausgeht.",
+"§ 6'':T46": "Wörtlich: „Sie suchen das Land Ḫatti zu (seinem) Schlechten“.",
+"§ 6'':T47": "Zu Bedeutung und Etymologie von kattawatar vgl. Melchert H.C. 1979a, 268f.",
+"§ 6'':T48": "Singer I. 2002c, 52 übersetzt hier „but Hatti is a weary land“.",
+"§ 7'':15": "Verstärkt durch =pat.",
+"§ 7'':T50": "Wörtlich: 'wurden frei'.",
+"§ 7'':T51": "Zur Funktion der -škeuwan dai/tiye-Konstruktion im Junghethitischen vgl. Daues A. 2007a.",
+"§ 8'':T52": "Nach Hoffner H.A – Melchert H.C. 2008a, 395 ist kinuna im Junghethitischen nicht mehr analysierbar.",
+"§ 8'':T53": "Zur Funktion der -škeuwan dai/tiye-Konstruktion im Junghethitischen vgl. Daues A. 2007a.",
+"§ 8'':T54": "Zu Bedeutung und Etymologie von kattawatar vgl. Melchert H.C. 1979a, 268f.",
+"§ 9'':T55": "Die auffällige Wortstellung folgt dem hethitischen Original.",
+"§ 11''':T56": "Ergänzungen nach KUB 24.1 Rs. III 21' bzw. KUB 24.2 Rs. 5' (CTH 377) möglich.",
+"§ 11''':T57": "Ergänzung möglich nach KUB 24.1 Rs. IV 3 (CTH 377).",
+"§ 11''':T58": "CHD Š, 167a fasst kwieš als Indefinitpronomen auf: „Some of them (i.e., enemies) try to lay waste your field and fallow, your vineyards, (and) your groves“. So auch Ünal A. 1991b, 807.",
+"§ 12''':16": "Lesung ḫ]u- mit Lebrun R. 1980e, 165.",
+"§ 12''':17": "Wort über Rasur geschrieben.",
+"§ 12''':T59": "Singer I. 2002c, 53 übersetzt in der 3. Person: „[ ... let] the oppressed become fit [again]“.",
+"§ 12''':T60": "Singer I. 2002c, 53 übersetzt „... [ ... , brightness of] spirit forever ...“.",
+"§ 12''':T61": "Ergänzt nach KUB 24.1 Rs. III 6'-7' (CTH 377).",
+"§ 12''':T62": "Zu Bedeutung und Etymologie vgl. Rieken E. 2006b.",
+"§ 12''':T63": "Das CHD L-N, 354b übersetzt {GIŠ}TUKUL parā neyant- mit 'battle-ready weapon'.",
+"§ 13'''':18": "Rest der Kolumne unbeschrieben.",
+"§ 13'''':T64": "Singer I. 2002c, 54 zieht nach Ergänzung andere Satzgrenzen: „[ ... ] to invoke [the Sun-goddess of Arinna ... ] I then recorded the words of the tablet“.",
+"§ 16'''':19": "Zeichen über Rasur geschrieben.",
+"§ 17'''':T65": "Singer I. 2002c, 45 ergänzt und übersetzt die beiden letzten Paragraphen wie folgt: „When [people are dying] in this land. His Majesty [entrusted(?)/ dictated(?)] to me the word/matter(?) [ ... ]. I went [and invoked] the gods [in Hattusa(?)], in Arinna, in Zi[ppalanda and in ... (?), and I spoke] these words. [By the hand of(?) Zu-u-w]a ...“.",
+"T1": "Ünal A. 1991b, 803 ergänzt eine hymnische Anrede an die Sonnengöttin: „Sonnengöttin von Arinna, ehrwürdige Göttin du“. S. auch die folgende Anmerkung.",
+"T2": "Singer I. 2002c, 50 ergänzt und übersetzt: „[O Sun-goddess of Arinna! A mighty and honored goddess are] you! Mursili, [the king, your servant,] sent me[(?)] saying:“. Doch ist die Lücke am Zeilenende von Vs. 1 und Anfang von Vs. 2 so umfangreich, dass wohl mit einem weiteren kurzen Kolon gerechnet werden muss oder mit Lebrun R. 1980e, 166 mit einer Ergänzung: „Il m'a fait venir, Mursili, le roi, ton serviteur, et la reine, ta servante“.",
+"T3": "Vgl. ähnlich Ünal A. 1991b, 803.",
+"T4": "Wörtlich: 'meiner Person'.",
+"T5": "Zur Bedeutung von muga(e)- vgl. Melchert H.C. 2010f. Zu den unterschiedlichen Gebetstypen des Hethitischen vgl. auch Laroche E. 1964-1965a.",
+"T6": "Nach Singer I. 2002c, 50 setzt sich hier die wörtliche Rede des Königs fort. In sie ist das Gebet des Königs (in der 1. Ps. Sg.) eingebettet. Im hethitischen Text ist jeweils nur der erste Satz der direkten Rede markiert. Die Verwendung von nu in Kolon 5 zeigt jedoch, dass hier keine neue direkte Rede einsetzt, sondern die begonnene fortgesetzt wird. Es handelt sich also weiterhin um den Auftrag des Königs an den Repräsentanten, der nun eine genauere Erläuterung erhält. In Kolon 6 beginnt das mugauwar des Repräsentanten, das folgerichtig nicht durch eine Partikel der direkten Rede markiert ist.",
+"T7": "Die Partikel -z(a) verweist im Nominalsatz auf ein Subjekt in der 2. Prs. Anders Ünal A. 1991b, 803.",
+"T8": "Vgl. ab diesem Kolon den weitgehend parallelen Text KUB 24.1 Vs. I 9ff. (CTH 377).",
+"T9": "Ünal A. 1991b, 803 ergänzt hier noch einen Matrixsatz, von dem die vorangehenden Irrelevanzkonditionalia abhängig sind.",
+"T10": "Singer I. 2002c, 50 ergänzt und übersetzt mit „now let the sweet odor, the cedar and the oil summon you“.",
+"T11": "Funktionsspektrum der anzunehmenden -ške-Form.",
+"T12": "Das CHD Š, 153b übersetzt die Parallelstelle KUB 24.1 Vs. I 15 aus CTH 377 wie folgt: „Be completely satisfied with (the offerings)“.",
+"T13": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"T14": "Singer I. 2002c, 50 interpretiert daššanuwant- (wörtlich 'gestärkt') als 'revered', während CHD P, 222b für die Parallelle KUB 24.1 Vs. I 19 aus CTH 377 'considered important' wählt und Ünal A. 1991b, 804 'fest gefügt' nach Lebrun R. 1980e, 167.",
+"T15": "Die Nachstellung der Adjektive im hethitischen Original markiert den depiktiven Gebrauch: „in reinem und heiligem Zustand“. Eine alternativ mögliche adverbielle Übersetzung bevorzugt CHD P, 165b, eine auszuschließende adjektivische dagegen CHD P, 222b.",
+"T16": "Vgl. Rieken E. 2001c, 75 zu witti meyani.",
+"T17": "'Schlachtopfer' ist eine sehr freie metonymische Übersetzung von auli- (ein röhrenförmiges Organ des Vorderhalses). Singer I. 2002c, 51, der hier „and the festival of the sacrificial rituals“ übersetzt, ergänzt offensichtlich anders.",
+"T18": "Ünal A. 1991b, 804 fast das Verb als 'sich ständig einsetzen für' auf. CHD Š, 227b übersetzt: „They finish worshipping your images, performing/celebrating your rituals and festivals, O Sungoddess of Arinna“. Singer I. 2002c, 51 bietet: „They perform fully substitute rites, rituals, and festivals for you, O Sun-goddess of Arinna“. Ebenso Hoffner H.A. - Melchert H.C. 2008a, 336. Dagegen wird hier ḫimmuš als Konkretum und Objekt von šarā tittanu- konstruiert (vgl. HW², 598a) und davon ausgegangen, dass Feste (und) Opfer vom Infinitiv iyawanzi abhängen.",
+"T19": "tiya- wörtlich 'hinstellen'; kein overter Ausdruck des Dat./Lok. vorhanden. CHD P, 280b übersetzt die parallele Stelle KUB 24.1 Vs. II 16-17 aus CTH 377 entsprechend: „[Then] for your temple, your [animal-shaped vess]els, [your cups,] (and) your implements reverance has been established“. Ganz anders Ünal A. 1991b, 804.",
+"T20": "Possessive Funktion ausgedrückt durch -tta.",
+"T21": "Possessive Funktion ausgedrückt durch -tta.",
+"T22": "Hier tritt die Anrede des männlichen Sonnengottes des Himmels aus den Sonnengottgebeten (CTH 372-4) zu Tage. Eigentlich erwartet man GAŠAN 'Herrin' wie weiter unten im Text.",
+"T23": "Singer I. 2002c, 51 übersetzt abweichend: „You control the kingship of heaven and earth“.",
+"T24": "Ünal A. 1991b, 804 ergänzt: „die Grenzen [der Länder]“.",
+"T25": "Hier ist das Syntagma vom doppelt gesetzten, explizit ausgedrückten Personalpronomen umrahmt.",
+"T26": "parā ḫandant- gehört zu parā ḫandandatar , das im allgemeinen als 'göttliches Walten' verstanden wird. Doch scheint die Bedeutung nicht auf Götter beschränkt zu sein.",
+"T27": "Wörtlich: „sowohl des Himmels als auch der Erde“.",
+"T28": "parā ḫandant- gehört zu parā ḫandandatar , das im allgemeinen als 'göttliches Walten' verstanden wird. Doch scheint die Bedeutung nicht auf Götter beschränkt zu sein (vgl. Vs. I 40'f.).",
+"T29": "Die Verbalhandlung āppa haškanzi '(Türen) zurücköffnen' schließt das vollständige Umlegen der Türflügel mit ein.",
+"T30": "Von diesem Kolon bis zum Ende des Paragraphen nach Singer I. 2002c, 51.",
+"T31": "Hier endet die lange Passage, die stark CTH 372 (KUB 31.127) Vs. I 1-34 ähnelt.",
+"T32": "Funktionsspektrum von -ške-.",
+"T33": "Zur Phraseologie des 'Ohr-geneigt-Haltens' vgl. Dardano P. 2014a.",
+"T34": "Singer I. 2002c, 52 übersetzt syntaktisch abweichend: „O gods, what is this that you have done?“. Entsprechend Ünal A. 1991b, 805 und García Trabazo J.V. 2002a, 293.",
+"T35": "Verstärkt durch -pat.",
+"T36": "Singer I. 2002c, 52 übersetzt hier mit „so they do not work or reap the fields of the gods“.",
+"T37": "Singer I. 2002c, 52 übersetzt: „The cowherds and shepherds of the corrals and sheepfolds from which they used to select sacrificial cattle and sheep, ...“. Die Stellung des enklitischen Akkusativobjekts ist ungewöhnlich.",
+"T38": "Der Auslaut des Wortes ist unklar. Die Zeichenfolge lässt sich jedenfalls nicht mit erwartbarem ašauwar vereinbaren.",
+"T39": "Zur uwa-Periphrase vgl. Rieken 2010. Auffällig ist hier die fehlende Kongruenz beider Verben, vgl. van den Hout 2003, 199f.",
+"T40": "Ünal A. 1991b, 805 legt ein ganz anderes Verständnis zugrunde und übersetzt imperativisch. Lebrun R. 1980e, 170 (und ihm folgend García Trabazo J.V. 2002a, 295) weist auf die lateinische parallele Konstruktion (nos) illi rei peccato habetis hin.",
+"T41": "Singer I. 2002c, 52 versteht NU.GÀL anders „and whatever we do right comes to nothing“.",
+"T42": "Vgl. auch KUB 14.8 Rs. 48' (CTH 378.2). Nach der Übersetzung des CHD Š, 288b der genannten Passage: „W[e are] dangling from the point of a needle“. Ünal A. 1991b, 805 interpretiert abweichend: „(so daß) [wir] es mit dem Kratzer der Spange putzen können.“",
+"T43": "Präterital nach Neu E. 1968a, 163. Singer I. 2002c, 52 übersetzt Passage im Präsens.",
+"T44": "Wohl Genitiv. Zur Bedeutung s. auch Lebrun R. 1980e, 175.",
+"T45": "Die genaue Bedeutung von šarā iya- ist unklar. Tischler J. 2008a, 66 gibt auch die Bedeutung 'preisen' an, während Singer I. 2002c, 52 von 'respect' ausgeht.",
+"T46": "Wörtlich: „Sie suchen das Land Ḫatti zu (seinem) Schlechten“.",
+"T47": "Zu Bedeutung und Etymologie von kattawatar vgl. Melchert H.C. 1979a, 268f.",
+"T48": "Singer I. 2002c, 52 übersetzt hier „but Hatti is a weary land“.",
+"T49": "Verstärkt durch =pat.",
+"T50": "Wörtlich: 'wurden frei'.",
+"T51": "Zur Funktion der -škeuwan dai/tiye-Konstruktion im Junghethitischen vgl. Daues A. 2007a.",
+"T52": "Nach Hoffner H.A – Melchert H.C. 2008a, 395 ist kinuna im Junghethitischen nicht mehr analysierbar.",
+"T53": "Zur Funktion der -škeuwan dai/tiye-Konstruktion im Junghethitischen vgl. Daues A. 2007a.",
+"T54": "Zu Bedeutung und Etymologie von kattawatar vgl. Melchert H.C. 1979a, 268f.",
+"T55": "Die auffällige Wortstellung folgt dem hethitischen Original.",
+"T56": "Ergänzungen nach KUB 24.1 Rs. III 21' bzw. KUB 24.2 Rs. 5' (CTH 377) möglich.",
+"T57": "Ergänzung möglich nach KUB 24.1 Rs. IV 3 (CTH 377).",
+"T58": "CHD Š, 167a fasst kwieš als Indefinitpronomen auf: „Some of them (i.e., enemies) try to lay waste your field and fallow, your vineyards, (and) your groves“. So auch Ünal A. 1991b, 807.",
+"T59": "Singer I. 2002c, 53 übersetzt in der 3. Person: „[ ... let] the oppressed become fit [again]“.",
+"T60": "Singer I. 2002c, 53 übersetzt „... [ ... , brightness of] spirit forever ...“.",
+"T61": "Ergänzt nach KUB 24.1 Rs. III 6'-7' (CTH 377).",
+"T62": "Zu Bedeutung und Etymologie vgl. Rieken E. 2006b.",
+"T63": "Das CHD L-N, 354b übersetzt {GIŠ}TUKUL parā neyant- mit 'battle-ready weapon'.",
+"T64": "Singer I. 2002c, 54 zieht nach Ergänzung andere Satzgrenzen: „[ ... ] to invoke [the Sun-goddess of Arinna ... ] I then recorded the words of the tablet“.",
+"T65": "Singer I. 2002c, 45 ergänzt und übersetzt die beiden letzten Paragraphen wie folgt: „When [people are dying] in this land. His Majesty [entrusted(?)/ dictated(?)] to me the word/matter(?) [ ... ]. I went [and invoked] the gods [in Hattusa(?)], in Arinna, in Zi[ppalanda and in ... (?), and I spoke] these words. [By the hand of(?) Zu-u-w]a ...“."
+}
+}

@@ -83,6 +83,10 @@ P_SR = os.path.join(MYTH, "3-שירת-השחרור")
 P_TALE = os.path.join(MYTH, "4-זלפה-אפו-ואלקונירשה")
 P_TE = os.path.join(MYTH, "5-טליפינו-והאלים-הנעלמים")  # renamed 2026-11-14 (Round 8 run 5: the vanishing-god myths beside Telipinu)
 P_GI = os.path.join(MYTH, "6-גילגמש-החתי")  # Round 8 run 5: the Hittite Gilgameš (CTH 341.III)
+PRAY = "תפילות-חתיות"  # Round 10 run 4 (2026-12-21): the Hittite prayers (HPM "Hymnen und Gebete", CTH 371–387)
+P_SUN = os.path.join(PRAY, "1-התפילות-לאלי-השמש")
+P_MUR = os.path.join(PRAY, "2-תפילות-מורשילי-השני")
+P_LATE = os.path.join(PRAY, "3-תפילות-המלוכה-המאוחרות")
 
 
 def _hpm_myth(cth, parts=None):
@@ -91,6 +95,11 @@ def _hpm_myth(cth, parts=None):
     if not parts:
         return f"HPM/MYTH--CTH-{cth}"
     return [(p, f"HPM/MYTH--CTH-{cth}.{p}") for p in parts]
+def _hpm_gebet(cth, parts=None):
+    """The base of a prayer KEY: one HPM "Hymnen und Gebete" edition, or several (as `_hpm_myth`)."""
+    if not parts:
+        return f"HPM/GEBET--CTH-{cth}"
+    return [(p, f"HPM/GEBET--CTH-{cth}.{p}") for p in parts]
 # key: (project dir, title, kind, base, TLHdig CTH folder for glosses)
 UNITS = {
     "HL1": (P_HL, "החוקים החתיים, הלוח הראשון: \"אם איש\" (CTH 291, נוסח התקן)", "chil", "HPM/CHiL--CTH-291.2", ""),
@@ -123,18 +132,41 @@ UNITS = {
            _hpm_myth("343", ["1", "2", "3.1", "3.2", "4", "5", "6"]), "CTH-343"),
     "SI": (P_KUM, "שירת כֶּסֶף (CTH 364)", "myth", _hpm_myth("364", ["1", "2", "3", "4", "5", "6"]), "CTH-364"),
     "GI": (P_GI, "גִּלְגָּמֶשׁ החתי (CTH 341.III)", "myth", _hpm_myth("341.III", [str(i) for i in range(1, 20)]), "CTH-341"),
+    # Round 10 run 4 (2026-12-21): the Hittite prayers, HPM "Hymnen und Gebete" (Rieken et al., CC BY-SA)
+    "ST": (P_SUN, "תפילה לאֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה (CTH 371)", "gebet", _hpm_gebet("371", ["1", "2"]), "CTH-371"),
+    "SH": (P_SUN, "המזמור והתפילה לאֵל הַשֶּׁמֶשׁ (CTH 372)", "gebet", _hpm_gebet("372"), "CTH-372"),
+    "KZ": (P_SUN, "תפילת קַנְטוּזִילִי (CTH 373)", "gebet", _hpm_gebet("373"), "CTH-373"),
+    "KP": (P_SUN, "תפילת מלך לאֵל הַשֶּׁמֶשׁ (CTH 374)", "gebet", _hpm_gebet("374"), "CTH-374"),
+    "AA": (P_SUN, "תפילת אַרְנוּוַנְדָּה ואַשְׁמוּנִיקַל (CTH 375)", "gebet",
+           _hpm_gebet("375", [str(i) for i in range(1, 18)]), "CTH-375"),
+    "AR": (P_MUR, "מורשילי השני לאֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה (CTH 376)", "gebet", _hpm_gebet("376", ["1", "2", "3", "4"]), "CTH-376"),
+    "TL": (P_MUR, "מורשילי השני לתֶּלִיפִּינוּ (CTH 377)", "gebet", _hpm_gebet("377"), "CTH-377"),
+    "PP": (P_MUR, "תפילות המגפה של מורשילי השני (CTH 378)", "gebet",
+           _hpm_gebet("378", [str(i) for i in range(1, 9)]), "CTH-378"),
+    "MP": (P_MUR, "תפילת מורשילי השני (CTH 379)", "gebet", _hpm_gebet("379"), ""),
+    "GA": (P_MUR, "התפילות לגַּשּׁוּלִיַּוִיָּה (CTH 380)", "gebet", _hpm_gebet("380", ["1", "2", "3"]), "CTH-380"),
+    "MW": (P_LATE, "תפילת מוּוַתַּלִּי השני אל אספת האלים (CTH 381)", "gebet", _hpm_gebet("381"), "CTH-381"),
+    "MK": (P_LATE, "תפילת מוּוַתַּלִּי השני לאֵל הַסְּעָרָה של קוּמַנִּי (CTH 382)", "gebet", _hpm_gebet("382"), "CTH-382"),
+    "HP": (P_LATE, "תפילת חַתּוּשִׁילִי השלישי ופּוּדוּחֶפָּה (CTH 383)", "gebet", _hpm_gebet("383", ["1", "2"]), "CTH-383"),
+    "PD": (P_LATE, "תפילת פּוּדוּחֶפָּה (CTH 384)", "gebet", _hpm_gebet("384", ["1", "2", "3"]), "CTH-384"),
+    "UT": (P_LATE, "תפילת מורשילי השלישי (אוּרְחִי־תֶּשּׁוּבּ) (CTH 387.1)", "gebet", _hpm_gebet("387.1"), "CTH-387"),
 }
 PROJECT_ORDER = {P_HL: ["HL1", "HL2", "HLPT"], P_IN: ["IN"], P_RIT: ["AS", "UH", "PU", "AM", "AM2"],
                  P_SER: ["IL", "HE"], P_KUM: ["KU", "UL", "LA", "SI"], P_SR: ["SR"], P_TALE: ["ZA", "AP", "EL"],
-                 P_TE: ["TE", "SG", "LI", "AZ", "MU"], P_GI: ["GI"]}
+                 P_TE: ["TE", "SG", "LI", "AZ", "MU"], P_GI: ["GI"],
+                 P_SUN: ["ST", "SH", "KZ", "KP", "AA"], P_MUR: ["AR", "TL", "PP", "MP", "GA"],
+                 P_LATE: ["MW", "MK", "HP", "PD", "UT"]}
 WITNESSES_HL1 = {"291.1": "HPM/CHiL--CTH-291.1", "291.3": "HPM/CHiL--CTH-291.3", "291.4": "HPM/CHiL--CTH-291.4",
                  "291.5": "HPM/CHiL--CTH-291.5"}
 NIQ = "֑-ֽֿ-ׇ"
 RITUAL_GLOSS_FOLDERS = ["CTH-394", "CTH-410", "CTH-407", "CTH-391", "CTH-757"]
 REND = [os.path.join(ROOT, LAWS, "renderings.md"), os.path.join(ROOT, RIT, "renderings.md"),
-        os.path.join(ROOT, MYTH, "renderings.md")]
+        os.path.join(ROOT, MYTH, "renderings.md"), os.path.join(ROOT, PRAY, "renderings.md")]
 MYTH_KEYS = ("IL", "HE", "KU", "UL", "SR", "ZA", "AP", "EL", "TE", "SG", "LI", "AZ", "MU", "LA", "SI", "GI")  # the myth renderings' H-tables apply to these only;
 # the law and ritual files' H-tables apply to every Hittite text (2026-10-30, Round 5 run 2)
+PRAYER_KEYS = ("ST", "SH", "KZ", "KP", "AA", "AR", "TL", "PP", "MP", "GA", "MW", "MK", "HP", "PD", "UT")
+# the prayers (Round 10 run 4) read all four files: the law and ritual tables, the myth tables (their names, the Gen 1–11
+# reservations, the dark earth) and their own (the Psalms' and Job's vocabulary, renderings §H…)
 DOSSIER_DIR = os.path.join(ROOT, "מיתוסים-אוגריתיים", "3-תיק-היום-החמישי")
 # The fifth-day dossier's excerpts copied from the myth corpus (checked by `verify <KEY>`): KEY → (the dossier's annotated
 # file, span). IL: the dossier's KBo 3.7 i 9–20 (tablet lines, TLHdig) = our clauses 8–17, compared with the Hebrew joined
@@ -259,7 +291,7 @@ def rows(key):
         return _DATA[key]
     proj, title, kind, base, cth = UNITS[key]
     out = []
-    if kind in ("chil", "besrit", "myth"):
+    if kind in ("chil", "besrit", "myth", "gebet"):
         parts = base if isinstance(base, list) else [("", base)]
         idx = form_index(cth) if cth else {}
         for pre, b in parts:
@@ -321,7 +353,7 @@ def _hpm_rows(key, kind, pre, base, idx, done):
             s = {"title": "Colofone"}
         elif kind == "chil" and not sec and key == "HL1":
             hl = "1"  # CHiL has no heading before HL 1
-        if any(o["label"] == lab for o in out) and kind == "myth":
+        if any(o["label"] == lab for o in out) and kind in ("myth", "gebet"):
             lab = lab + "b"  # HPM numbers a clause twice (MU 178 / 178: the second stands for 180): 178b (2026-11-14)
         if pre:
             lab, sec = f"{pre}:{lab}", f"{pre} {sec}"
@@ -423,7 +455,9 @@ _TCACHE = {}
 
 
 def _rend_for(key):
-    return REND if (key is None or key in MYTH_KEYS) else REND[:2]
+    if key is None or key in PRAYER_KEYS:
+        return REND
+    return REND[:3] if key in MYTH_KEYS else REND[:2]
 
 
 def _table(section_prefix, paths=None):
@@ -458,13 +492,17 @@ def _bt(c):
 
 
 def names(key=None):
-    """[(source regex on flat composite, Hebrew vocalized, Hebrew plain, ★)] from renderings §H2."""
+    """[(source regex on flat composite, Hebrew vocalized, Hebrew plain, ★)] from renderings §H2. A Hebrew cell may give
+    alternatives, `` `A` \\| `B` `` (the Sun-deity {D}UTU: `אֵל הַשֶּׁמֶשׁ` or, in a prayer to a Sun-goddess, `אֵלַת הַשֶּׁמֶשׁ`;
+    2026-12-21, Round 10 run 4): then the plain field is a tuple and any alternative satisfies the check."""
     out = []
     for cells in _table("H2.", _rend_for(key)):
         if len(cells) < 3 or cells[0].lower().startswith("source") or not cells[1].strip("` "):
             continue
-        heb = cells[1].strip().strip("`").replace(" ★", "")
-        out.append((_bt(cells[0]), heb, strip_marks(heb), "★" in cells[2] or "★" in cells[1]))
+        alts = [a.strip().strip("`").replace(" ★", "") for a in cells[1].split(" | ")]
+        heb = alts[0]
+        hp = strip_marks(heb) if len(alts) == 1 else tuple(strip_marks(a) for a in alts)
+        out.append((_bt(cells[0]), heb, hp, "★" in cells[2] or "★" in cells[1]))
     return out
 
 
@@ -572,6 +610,8 @@ def check_line(key, lab, heb, body, out, first_seen=None):
     for srx, hv, hp, star in names(key):
         if not any(re.search(srx, f) for f in sfs):
             continue
+        if isinstance(hp, tuple):  # alternatives: the first one the line has (else the first)
+            hp = next((h for h in hp if _heb_has(plain, h)), hp[0])
         if not _heb_has(plain, hp) and "[היתר שם: " not in body:
             out.append(f"NAME {key} {lab}: `{srx}` → {hv} (renderings §H2) is not in the line\n    {heb}")
             bad += 1

@@ -1,0 +1,111 @@
+{
+"kind": "GEBET",
+"cth": "CTH 384.3",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 384.3 (TX 2015-08-28, TRde 2015-08-28)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ ... ] x x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ] ANA {d}[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"2'",
+"[ ... ] A-NA ⸢{d}⸣[ ... ]"
+]
+],
+"tr": "[ ... ] der (Gottheit) [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... arkuwa]r iyanu[n]",
+"words": [],
+"mss": [
+[
+"A",
+"3'",
+"[ ... ar-ku-wa-a]r i-ya-nu-[un]"
+]
+],
+"tr": "[ ... eine Falldarlegun]g machte ic[h].",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... {d}zin]tuḫīš GAŠAN-Y[A ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"3'",
+"[ ... ] [ .... {d}zi-in]-tu-ḫi-i-iš GAŠAN-Y[A ... ]"
+]
+],
+"tr": "[ ... Zin]tuḫi, mei[ne] Herrin [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... u]wāinu[t]",
+"words": [],
+"mss": [
+[
+"A",
+"5'",
+"[ ... u]-wa-a-i-nu-u[t]"
+]
+],
+"tr": "[ ... m]ache [mich] bemitleidenswer[t]!",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... {d}]UTU {URU}PÚ-n[a ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"5'",
+"[ ... ] [ ... {d}]⸢UTU {URU}PÚ⸣-n[a ... ]"
+]
+],
+"tr": "[ ... S]onnengöttin von Arinn[a ... ]",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

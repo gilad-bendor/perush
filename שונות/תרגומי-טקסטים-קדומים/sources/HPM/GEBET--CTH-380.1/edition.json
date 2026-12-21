@@ -1,0 +1,1164 @@
+{
+"kind": "GEBET",
+"cth": "CTH 380.1",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 380.1 (TX 2015-08-29, TRde 2017-10-18)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5''",
+"title": "§ 5''",
+"hl": ""
+},
+{
+"id": "§ 6''",
+"title": "§ 6''",
+"hl": ""
+},
+{
+"id": "§ 7''",
+"title": "§ 7''",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1'",
+"⸢nu⸣ x [ … ]"
+]
+],
+"tr": "Und1 [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "ŠA DINGIR-L[IM … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2'",
+"ŠA DINGIR-L[IM … ]"
+]
+],
+"tr": "Der Gotthei[t (Gen.) ... ].",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "kinuna1=tta [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3'",
+"ki-nu-na-⸢at-ta⸣ [ … ]"
+]
+],
+"tr": "Jetzt aber dir/dich [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "1 {GU4}ÁB.NIGA 1 UDU.“SÍG+MUNUS“ [NIGA … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4'",
+"1 {GU4}ÁB.NIGA 1 UDU.“SÍG+MUNUS“ [NIGA … ]"
+]
+],
+"tr": "Eine fette Kuh, ein [fettes] weibliches Schaf [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1'",
+"hl": "",
+"master": "n=at ANA PANI DINGIR-[LIM … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 5'",
+"na-at A-NA PA-NI DINGIR-[LIM … ]"
+]
+],
+"tr": "Sie [ ... ] vor der Gott[heit ... ].",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1'",
+"hl": "",
+"master": "apūn kartimmiya[ttan … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6'",
+"a-pu-u-un kar-tim-mi-ya-a[t-ta-an … ]"
+]
+],
+"tr": "Jenen Zor[n ... ].",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu ŠA DUMU.MUNUS.GAL kartimmiya[ttan … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 7'",
+"nu ŠA DUMU.MUNUS.GAL kar-tim-mi-ya-a[t-ta-an … ]"
+]
+],
+"tr": "Den Zor[n] auf die 'Große Tochter'2 [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu=z(a) zik DINGIR-LUM apel ŠA [{GU4}ÁB.NIGA ... ] {UZU}Ì ēt",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 8'",
+"nu-za zi-ik DINGIR-LUM a-pé-el ŠA [{GU4}ÁB.NIGA ... ] {UZU}Ì e-et"
+]
+],
+"tr": "Iss DU3, Gottheit, von jener [Kuh (und) jenem Schaf] das Fett!4",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu=z(a) išpāi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 9'",
+"nu-za iš-pa-a-i"
+],
+[
+"B",
+"1'",
+"[ … ] x x [ … ]"
+]
+],
+"tr": "Und iss dich satt!",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 1'",
+"hl": "",
+"master": "ēšḫar=ma [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 9'",
+"e-eš-ḫar-⸢ma?⸣ [ _ _ ]"
+],
+[
+"B",
+"2'",
+"[ ... ]"
+]
+],
+"tr": "Das Blut aber [trinke]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ni]k",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 9'",
+"[ ... ] ¬¬¬"
+],
+[
+"B",
+"2'",
+"[ ... ni-i]k"
+]
+],
+"tr": "[und stille deinen D]urst!",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu mān DINGIR-LIM EN-YA ammel kwitki Š[A DUMU.MUNUS.GAL] ḪUL-lu šanḫeškeši",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10'",
+"nu ma-a-an DINGIR-LIM EN-YA am-me-el ku-it-ki Š[A DUMU.MUNUS.GAL] ḪUL-lu ša-an-ḫe!-eš-ke-ši"
+],
+[
+"B",
+"2'",
+"nu m[a]-⸢a⸣-[an … ] [ … ŠA] ⸢{f}⸣ta-wa-an-n[a-an-na … ]"
+]
+],
+"tr": "Für den Fall, dass du, Gottheit, meine Herrin!,5 irgendetwas Böses gegen MICH, d[ie 'Große Tochter'], (ver)suchst,",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=tta kāšma ammel tarpašš[an] unuwandan uppaḫḫun",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 11'",
+"nu-ut-ta ka-a-aš-ma am-[me-el ta]r-pa-aš-⸢ša⸣-[an] ú-nu-wa-an-da-an up-pa-aḫ-ḫu-un"
+],
+[
+"B",
+"3'",
+"[ … am]-me-el :tar-pa-⸢a⸣-[aš-ša-an … ] [ … ]"
+]
+],
+"tr": "habe ich zu dir dort6 mein Substit[ut] (in) geschmückt(em Zustand) geschickt:",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 2'",
+"hl": "",
+"master": "n=aš=kan ammuk kattan SIG5-anz(a)",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 12'",
+"na-aš-kán am-mu-uk kat-ta-an SIG5-an-za"
+],
+[
+"B",
+"4'",
+"[ … ] ⸢am⸣-mu-uk k[at-ta-an … ]"
+]
+],
+"tr": "Es (ist) besser als ICH.",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 2'",
+"hl": "",
+"master": "parkwiš=aš apāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 13'",
+"pár-ku-i-ša-aš a-pa-a-aš"
+],
+[
+"B",
+"5'",
+"[ … ]"
+]
+],
+"tr": "Es (ist) rein, jenes7!",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 2'",
+"hl": "",
+"master": "mišriwanz(a) apāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 13'",
+"mi-iš-ri-wa-an-za a-pa-a-aš"
+],
+[
+"B",
+"5'",
+"[m]i-iš-ri-⸢wa-an⸣-[za … ]"
+]
+],
+"tr": "Es (ist) glänzend, jenes!",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 2'",
+"hl": "",
+"master": "ḫarkiš=aš apāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 13'",
+"ḫar-ki-ša-aš a-pa-a-aš"
+]
+],
+"tr": "Es (ist) weiß, jenes!",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 2'",
+"hl": "",
+"master": "n=aš=kan ḫūmandaz ašanuwanz(a)",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 14'",
+"⸢na⸣-aš-⸢kán⸣ ḫu-u-ma-an-da-az a-ša-nu-wa-an-za"
+],
+[
+"C",
+"1'",
+"[ _ _ _ ḫ]u-⸢u-ma-an⸣-ta-⸢az a⸣-[ša-nu-wa-an-za]"
+]
+],
+"tr": "In jeder Hinsicht (ist) es (gut) ausgestattet.",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=kan DINGIR-LIM EN-YA apūn menaḫḫanda uški",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 14'",
+"nu-kán DINGIR-LIM EN-YA a-pu-u-un me-na-aḫ-ḫa-an-da uš-ki"
+],
+[
+"C",
+"1'",
+"[ … ] [ … ]"
+]
+],
+"tr": "Gottheit, meine Herrin!,8 sieh jenem entgegen!",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu PANI DINGIR-LIM EN-YA kāš MUNUS-aš weḫattaru",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 15'",
+"nu PA-NI DINGIR-LIM EN-YA ka-a-aš MUNUS-aš ú-e-ḫa-at-ta-⸢ru⸣"
+],
+[
+"C",
+"2'",
+"[ _ P]A-NI DINGIR-⸢LIM⸣ EN-YA ⸢ka⸣-[a-aš … ]"
+]
+],
+"tr": "Vor (dir,) der Gottheit, meiner Herrin!,9 soll sich diese Frau10 drehen!",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 2'",
+"hl": "",
+"master": "ANA DUMU.MUNUS.GAL=ma=kan anda aššuli namma nešḫut",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 16'",
+"A-NA DUMU.MUNUS.GAL-ma-kán an-da aš-šu-li nam-ma ne-eš-ḫu-ut"
+],
+[
+"C",
+"3'",
+"[ … an-d]a aš-šu-li nam-ma n[e-eš-ḫu-ut]"
+]
+],
+"tr": "Der 'Großen Tochter' aber wende dich wieder zum Wohle zu!",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 2'",
+"hl": "",
+"master": "n=an kēz GIG-z(a) TI-nut",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 16'",
+"na-an ke-e-ez2 GIG-za TI-nu-ut"
+],
+[
+"C",
+"3'",
+"[ … ]"
+]
+],
+"tr": "Aus dieser Krankheit lass sie zum Leben erstehen!",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=šši eni GIG awan arḫa namma tittanut",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 17'",
+"nu-uš-ši e-ni GIG a-wa-an ar-ḫa nam-ma ti-it-ta-nu-ut"
+],
+[
+"C",
+"4'",
+"[ … a]r-ḫa nam-ma ti-it-t[a-nu-ut]"
+]
+],
+"tr": "Jene11 Krankheit entferne wieder von ihr!",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 2'",
+"hl": "",
+"master": "n=aš ḫaddulešdu namma",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 18'",
+"na-aš ḫa-ad-du-le-eš-du nam-ma"
+],
+[
+"C",
+"4'",
+"[ … ]"
+]
+],
+"tr": "Gesund werden soll sie wieder!",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu wezzi DUMU.MUNUS.GAL zilatiya tuk DINGIR-LAM walliškezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 18'",
+"nu ú-ez-zi DUMU.MUNUS.GAL zi-la3-ti-ya tu-uk DINGIR-LAM wa-al-li-iš-ke-ez-zi"
+],
+[
+"C",
+"5'",
+"[ … zi-l]a-⸢ti-ya tu-uk DINGIR-LAM⸣ w[a-al-li-iš-ke-ez-zi]"
+]
+],
+"tr": "Und später12, in Zukunft, wird die 'Große Tochter' DICH, die Gottheit, rühmen13",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 2'",
+"hl": "",
+"master": "ŠUM-ann=a tuēl=pat ŠA DINGIR-LAM memiškezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 19'",
+"ŠUM-an-na tu-e-el-pát ŠA DINGIR-LAM me-mi-iš-ke-ez-zi ¬¬¬"
+]
+],
+"tr": "und DEINEN14, der Gottheit, Namen wird sie nennen.",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 3'",
+"hl": "",
+"master": "INA {URU}šamūḫa kuwapi tuk {d}lelwanin {f}kaššuliyawiaš tuēl GÉME-TUM Ù-az aušta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 21'",
+"I-NA {URU}ša-mu-u-ḫa ku-wa-pí tu-uk {d}le-el-wa-ni-in {f}kaš-šu-li-ya-wi5-aš tu-e-el GÉME-TUM Ù-az a-uš-ta"
+]
+],
+"tr": "Als damals15 in Šamuḫa Gaššuliyawia, deine Dienerin, DICH, Lelwani, im Traum sah,",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu tuk ANA DINGIR-LIM apēdaš UD{KAM.ḪI.A}-aš [{f}]kaššulawiaš tuēl GÉME-TUM SÍSKUR UL kwitki pešta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 22'",
+"nu tu-uk A-NA DINGIR-LIM a-pé-e-da-aš UD{KAM.ḪI.A}-aš [{f}]kaš-šu-la-wi5-aš tu-e-el GÉME-TUM SÍSKUR Ú-UL ku-it-ki pé-eš-ta"
+]
+],
+"tr": "gab Gaššuliyawia, deine Dienerin, DIR, der Gottheit, in jenen Tagen kein Opfer.16",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 3'",
+"hl": "",
+"master": "[k]inuna kāša {f}kaššuliyawiaš tuēl GÉME-TUM ištarkiat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 24'",
+"[k]i-nu-na ka-a-ša {f}kaš-šu-li-ya-wi5-aš tu-e-el GÉME-TUM iš-tar-ki-at"
+]
+],
+"tr": "[J]etzt aber ist Gaššuliyawia hier, deine Dienerin, krank geworden",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 3'",
+"hl": "",
+"master": "[n]=an GIG-anz(a) tamaštat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 25'",
+"[n]a-an GIG-an-za ta-ma-aš-ta-at"
+]
+],
+"tr": "[u]nd die Krankheit hat sie bedrängt.",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 3'",
+"hl": "",
+"master": "namma=šši apāt uttar [n]akkiyaḫtat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 25'",
+"nam-ma-aš-ši a-pa-a-at ut-tar [n]a-⸢ak-ki⸣-ya-aḫ-ta-at"
+]
+],
+"tr": "Ferner [f]iel ihr jene Angelegenheit aufs Gewissen.",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu DINGIR{MEŠ}-az ariyaer",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 26'",
+"nu DINGIR{MEŠ}-az a-ri-ya-er"
+]
+],
+"tr": "Man ermittelte (durch ein Orakel) von den Göttern.",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 3'",
+"hl": "",
+"master": "n=at DINGIR{MEŠ}-azz=iya [ḫandae]ttat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 26'",
+"na-at DINGIR{MEŠ}-az-zi-ya [ḫa-an-da-e]t?-⸢ta-at⸣"
+],
+[
+"E",
+"1'",
+"[ … ] x [ _ _ ] x [ _ ] x [ … ] [ … ]-x-ta-at"
+]
+],
+"tr": "Und das wurde auch durch die Götter [festgest]ellt.",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 3'",
+"hl": "",
+"master": "kinuna kāša tuk ANA DINGIR-LIM {f}kaššulawiaš [ … ] ANA [G]IG šer apēl tarpalliuš [ … UD]U.“SÍG+MUNUS“ NIGA=ya IŠTU {TÚG}NÍG.LÁM{MEŠ} waššanduš [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 27'",
+"ki-nu-na ka-a-ša tu-uk A-NA DINGIR-LIM {f}kaš-šu-la-wi5-aš [ … ] ⸢A-NA⸣ [G]IG še-er a-pé-e-el tar-pa-al-li-uš [ … NIG]A-ya IŠ-TU {TÚG}NÍG.LÁM{MEŠ} wa-aš-ša-an-du-uš [ … ]"
+],
+[
+"E",
+"2'",
+"ki-⸢nu-na⸣ [ … ] [ … a-p]é-el tar-pa-⸢al⸣-[li-uš … ] [ … UD]U.“SÍG+MUNUS“ NIGA-[ya … ]"
+]
+],
+"tr": "Jetzt aber [ ... ] Gaššuliyawia hier[, deine Dienerin,] DIR, der Gottheit, wegen der [Kr]ankheit ihre Substitute: [eine fette Kuh] und [ein fett]es [weibliches Schaf], gekleidet mit kostbaren Gewändern.",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … SA]G.DU-i kwiēš ḫandanteš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 30'",
+"[ … SA]G.DU-i ku-i-e-eš ḫa-an-da-an-te-eš"
+],
+[
+"E",
+"4'",
+"[ … ] [ … ]"
+]
+],
+"tr": "Welche für [ ... ihre Pers]on festgelegt (sind),17",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ ... w]arnuwa[nz]i uppešta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 31'",
+"[ ... wa-ar-nu-wa-an-z]i up-pé-eš-ta ¬¬¬"
+],
+[
+"E",
+"5'",
+"[ … w]a-ar-nu-wa-[an-zi … ] ¬¬¬"
+]
+],
+"tr": "schickte sie [ ... zum V]erbrennen.18",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … DINGIR-LU]M {f}kaššulawiaš tuēl GÉME-TUM [ … UDU.“SÍ]G+MUNUS“ U[Z6 … ]-ašta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 32'",
+"[ … {f}kaš-š]u-⸢la-wi5-aš tu-e-el⸣ GÉME-TUM [ … ] [ … ]-aš-ta"
+],
+[
+"E",
+"6'",
+"[ … x DINGIR-LU]M {f}kaš-šu-la-wi5-aš?] [ … UDU.“SÍ]G+MUNUS“ U[Z6 … ]"
+]
+],
+"tr": "[ ... , Gotthei]t, [ ... ]-te Gaššuliyawia, deine Dienerin, [ein weibliches Schaf], eine Z[iege ... ].",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 5''",
+"hl": "",
+"master": "[ … ] UDU.“SÍG+MUNUS“ [ … L]ÀL=ya ambaššiti [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 1'",
+"[ … ]-x x ⸢UDU⸣.“SÍG+MUNUS“ [ … L]ÀL-ya am-ba-aš-ši-ti [ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ] weibliches Schaf [ ... ] und [Ho]nig für das ambašši-Ritual [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 6''",
+"hl": "",
+"master": "[ … ]-aš kēdaš [ … ] katta [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 4'",
+"[ … ] x x [ … ]-aš ke-e-da-aš [ … ]-x kat-ta x-[ … ]"
+]
+],
+"tr": "[ ... ] diesen (Dat./Lok.Pl.) [ ... ] unten/hinab/dabei [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 6''",
+"hl": "",
+"master": "[ … ap]ūn [ … kartimmiya]ddan kāš [{GU4}ÁB.NIG]A UDU.“SÍG+MUNUS“ NIGA [ ... d]andu4",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 5'",
+"[ … a-p]u-u-un [ … kar-tim-mi-ya-a]ad-da-an ka-⸢a-aš⸣ [{GU4}ÁB.NIG]A UDU.“SÍG+MUNUS“ NIGA [ ... d]a-an-du"
+]
+],
+"tr": "[Je]nen [ ... Zor]n sollen diese [fette Ku]h (und) das fette weibliche Schaf [und die Ziege ... ne]hmen!",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu=z(a) zik {d}lel[wa]niš [ ... ŠA {GU4}ÁB.NIGA] Ù ŠA UDU.NIGA UZ6=ya {UZU}Ì ēt",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 7'",
+"nu-za zi-ik {d}⸢le-el⸣-[wa]-ni-iš [ ... ] Ù ŠA UDU.NIGA UZ6-ya {UZU}Ì ⸢e⸣-et"
+],
+[
+"D",
+"1'",
+"[ … ] x x [ … ] [ … Ù ŠA UDU.NIGA UZ6-ya] ⸢{UZU}Ì⸣ e-e[t]"
+]
+],
+"tr": "DU, Lel[wa]ni, iss [ ... von der fetten Ziege] und vom fetten weiblichen Schaf und (von) der Ziege das Fett!",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§ 6''",
+"hl": "",
+"master": "[ … ] apāt eku",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 9'",
+"[ … ] a-pa-a-at e!-ku!5"
+],
+[
+"D",
+"2'",
+"[ … ] [ … ku]-⸢e⸣"
+]
+],
+"tr": "Jenes [Blut19] trinke",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu=z(a) ning(a)",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 9'",
+"nu-za ni-in-ga"
+],
+[
+"D",
+"3'",
+"nu-za ni-i[n-ga]"
+]
+],
+"tr": "und stille deinen Durst!",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§ 6''",
+"hl": "",
+"master": "{UZU}Ì [ … ] ŠA {GU4}ÁB.NIGA kēl ŠA UDU.“SÍG+MUNUS“ UZ6=ya",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 9'",
+"⸢{UZU}⸣Ì [ … ] ŠA {GU4}ÁB.NIGA ke-e-el ŠA UDU.“SÍG+MUNUS“ UZ6-ya"
+],
+[
+"D",
+"3'",
+"[{UZU}Ì] [ … ke]-⸢e⸣-el ŠA UDU.“SÍ[G+MUNUS“ UZ6-ya]"
+]
+],
+"tr": "Das Fett [ ... dieser] fetten Kuh, dieses weiblichen Schafes und der Ziege.",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§ 6''",
+"hl": "",
+"master": "[ … ] kāša tuēl ANA DINGIR-LIM [{f}kaššulaw]iaš tuēl GÉME-TUM kūn MUNUS-an [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 11'",
+"[ … ] ka-a-ša tu-e-el A-NA DINGIR-LIM [{f}kaš-šu-la-w]i5-aš tu-e-el GÉME-TUM ku-u-un MUNUS-an [ … ]"
+],
+[
+"D",
+"5'",
+"[ … tu-e-e]l ⸢A-NA DINGIR⸣-LIM [ … ] [ … ] x [ … ]"
+]
+],
+"tr": "[ ... schickte Gaššuliyaw]iya hier, deine Dienerin, diese Frau zu deiner Götterstatue.",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§ 6''",
+"hl": "",
+"master": "IŠTU {TÚG}NÍG.LÁM{MEŠ} waššiyat",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 13'",
+"⸢IŠ⸣-TU {TÚG}NÍG.LÁM{MEŠ} wa-aš-ši-ya-at"
+]
+],
+"tr": "Mit kostbaren Gewändern kleidete sie20 (sie)",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu=z(a) apēl [tarpal]lin uppešta",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 13'",
+"nu-za a-pé-e-el [tar-pa-al]-li-in up-pé-eš-ta"
+]
+],
+"tr": "und sie schickte für sich als ihr [Subst]itut.",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu mān DINGIR-LIM kwitki kappuwet",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 14'",
+"nu ma-a-an DINGIR-LIM ku-it-ki ⸢kap⸣-pu-u-et"
+]
+],
+"tr": "Wenn du, Gottheit, dich (je) um irgendetwas gekümmert hast,",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§ 6''",
+"hl": "",
+"master": "nu=tta kāš MUNUS-TUM pedi artaru",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 15'",
+"nu-ut-ta ka-a-aš MUNUS-TUM pé-di ar-ta-ru"
+]
+],
+"tr": "(dann) soll dir diese Frau an (ihrer) Stelle stehen!21",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§ 6''",
+"hl": "",
+"master": "DINGIR-LIM=ma=kan EN-YA irman ANA {f}kaššuliyawiya EGIR-an arḫa namma kar(a)š",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 16'",
+"DINGIR-LIM-ma-kán EN-YA ir-ma-an A-NA {f}kaš-šu-li-ya-wi5-ya EGIR-an ar-ḫa nam-ma kar-aš ¬¬¬"
+]
+],
+"tr": "(Du) Gottheit, aber, meine Herrin!,22 beseitige der Gaššuliyawia die Krankheit wieder!",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§ 7''",
+"hl": "",
+"master": "[a]rḫayan=ma=tta tuēl ANA DINGIR-LIM {f}kaššuliyawiaš tuel GÉME-TUM na[mm]a IŠTU {GU4}ÁB.NIGA UDU.NIGA NINDA KAŠ.GEŠTIN=ya aššuli uppešta",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 18'",
+"[a]r-ḫa-ya-an-ma-at-ta ⸢tu⸣-e-el A-NA DINGIR-LIM {f}kaš-šu-li-ya-wi5-aš tu-el GÉME-TUM na[m-m]a6 IŠ-TU {GU4}ÁB.NIGA UDU.NIGA NINDA KAŠ.GEŠTIN-ya aš-šu-li up-pé-eš-ta"
+]
+],
+"tr": "[G]esondert23 aber schickte dir zu deiner Götterstatue Gaššuliyawia, deine Dienerin, mit der fetten Kuh (und) dem fetten Schaf fe[rn]er Brot und Bier zum Wohle.",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§ 7''",
+"hl": "",
+"master": "nu=z(a) DINGIR-LIM kē=ya SISKUR aššuli dā",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 20'",
+"nu-za DINGIR-LIM ke-e-ya SISKUR aš-šu-li da-a"
+]
+],
+"tr": "Nimm auch dieses Opfer für dich zum Wohle an!",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§ 7''",
+"hl": "",
+"master": "DINGIR-LIM=ma=kan ANA {f}kaššuliyawiya anda aššuli namma nāišḫut",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 21'",
+"DINGIR-LIM-ma-kán A-NA {f}kaš-šu-li-ya-wi5-ya an-da aš-šu-li nam-ma na-a-iš-ḫu-ut"
+]
+],
+"tr": "(Du,) Gottheit, aber wende dich der Gaššuliyawia wieder zum Wohle zu!",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§ 7''",
+"hl": "",
+"master": "n=an edez GIG-z(a) TI-nut",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 22'",
+"na-an e-de!-ez7 GIG-za TI-nu-ut8"
+]
+],
+"tr": "Aus jener Krankheit lass sie zum Leben erstehen!",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§ 7''",
+"hl": "",
+"master": "n=at=ši karšatti namma dāi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 23'",
+"na-at-ši ⸢kar⸣-ša-at-ti nam-ma da-a-i"
+]
+],
+"tr": "Beseitige sie (die Krankheit) ihr wieder!24",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§ 7''",
+"hl": "",
+"master": "n=aš ḫattulešdu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 23'",
+"na-aš ḫa-at-tu-⸢le⸣-eš-du"
+]
+],
+"tr": "Sie soll gesund werden!",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§ 7''",
+"hl": "",
+"master": "namma wezzi {f}kaššuliyawiyaš zilatiya tuk DINGIR-LAM walliškezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 24'",
+"nam-ma ⸢ú-ez⸣-zi {f}kaš-šu-li!-ya-wi5-ya-aš zi-⸢la⸣-ti-ya tu-uk DINGIR-LAM wa-al-li-⸢iš⸣-ke-ez-zi"
+]
+],
+"tr": "Dann wird später25, in der Zukunft, Gaššuliyawia DICH, die Gottheit, rühmen",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§ 7''",
+"hl": "",
+"master": "ŠUM-ann=[a] t[uēl=pat] ŠA DINGIR-LIM memiškezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 25'",
+"ŠUM!-an-n[a] t[u-e-el-pát] ŠA DINGIR-LIM me-mi-iš-ke-⸢ez⸣-zi ==="
+]
+],
+"tr": "[und] D[EINEN26], der Gottheit, Namen wird sie nennen.",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1':1": "Nach Hoffner H.A – Melchert H.C. 2008a, 395 ist kinuna im Junghethitischen nicht mehr analysierbar.",
+"§ 1':T1": "Roos J. de 1983a, 221 beurteilt den Text noch als „twee parallelle gebeden, die waarschijnlijk door de moeder von twee dochters tot Lelwani gericht zijn“. Auch Torri G. 1999a, 42 geht davon aus, dass der Text aus zwei Teilen besteht, die als 'due invocazioni' an unterschiedliche Gottheiten gerichtet seien. Im Gegensatz dazu schlagen aufbauend auf einer Strukturanalyse Daues A. - Rieken E. 2014a vor, dass der Text zwei Abschnitte eines Gebets umfasst, die um ein Substitutionsritual herum angeordnet sind.",
+"§ 1':T2": "Die Bedeutung dieses Titels wird kontrovers diskutiert, vgl. Singer I. 2002c, 71 mit weiterführender Literatur. Zuletzt Herbordt S. 2005a, 104.",
+"§ 1':T3": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens oder die zusätzliche Anfügung von -pat ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"§ 1':T4": "Singer I. 2002c, 71 ergänzt weiter „eat the fat of that [fattened cow and fattened ewe]“.",
+"§ 2':2": "Wort über Rasur geschrieben.",
+"§ 2':3": "Zeichen über Rasur geschrieben.",
+"§ 2':T5": "Wörtlich: 'mein Herr'. Dazu ausführlich auch Lebrun R. 1980e, 253.",
+"§ 2':T6": "Zum Adressatenbezug von kašma vgl. Rieken E. 2009c.",
+"§ 2':T7": "Zur dieser Textstelle vgl. Sideltsev A.V. 2014a, 6f. hinsichtlich der Rechtsverschiebung des Demonstrativpronomens.",
+"§ 2':T8": "Wörtlich: 'mein Herr'.",
+"§ 2':T9": "Wörtlich: 'mein Herr'.",
+"§ 2':T10": "Scil. das rituelle Substitut im Sinne von Kümmel H.M. 1967a.",
+"§ 2':T11": "Für distales eni 'jene' mit pejorativer Bedeutung s. Goedegebuure P. 2002-2003a.",
+"§ 2':T12": "Zur uwa-Periphrase vgl. Rieken E. 2010b.",
+"§ 2':T13": "Zum Terminus walliyatar und den unterschiedlichen Gebetstypen des Hethitischen vgl. auch Laroche E. 1964-1965a.",
+"§ 2':T14": "Verstärkt durch -pat.",
+"§ 3':T15": "Zur Funktion von kuwapi mit Präteritum im Asyndeton vgl. Heinhold-Krahmer S. 2010b und Daues A. 2014a.",
+"§ 3':T16": "Hierzu kommen zunächst grundsätzlich zwei Interpretationsmöglichkeiten in Betracht: Singer I. 2002c, 72 übersetzt „Since Gassuliyawiya, your maid, saw you, O Lelwani, in her dream in Samuha, didn't she, your maid, make any sacrifices in those days for you, O god? But now ...“. Heinhold-Krahmer S. 2010b, 116 schlägt hingegen folgende Interpretation vor „Als in Šamuḫa Gaššuliyawiya, deine Dienerin, im Traum dich, Lelwani, sah, da hat dir, o Gottheit, in jenen Tagen Gaššuliyawiya, deine Dienerin keinerlei Opfer dargebracht. Jetzt aber ...“. Hier ist wegen des Hinweises auf das schlechte Gewissen der Betenden in Vs. 25'- 26' die zweite Möglichkeit gewählt.",
+"§ 3':T17": "Nicht zutreffend Tischler J. 1981a, 15 („[ ... ], die auf den Kopf gelegt sind“) und Ünal A. 1991b, 812 („[Schmuckstücke?] sind auf den Kopf gelegt“). Die Übersetzung folgt Singer I. 2002c, 72.",
+"§ 3':T18": "Tischler J. 1981a, 15 ergänzt „[zusätzlich zum Verbrennen] hat sie hergeschickt“. Ünal A. 1991b, 812 übersetzt: „hingeschickt hat sie [dir ihr eigenes Ersatzbild?]“, ebenso Lebrun R. 1980e, 252.",
+"§ 6'':4": "Auf den Fotos sind der Senkrechte und der Waagrechte an der Bruchkante von Rs. 7' nicht vorhanden.",
+"§ 6'':5": "Nach Otten H. 1984a, 300.",
+"§ 6'':T19": "Vgl. Singer I. 2002c, 72.",
+"§ 6'':T20": "Das Subjekt bleibt Gaššuliyawia, da kein Subjektwechsel angezeigt ist.",
+"§ 6'':T21": "Tischler J. 1981a, 17 übersetzt: „Und wenn du, Gottheit, irgendwas bestraft hast, nun soll dir diese Frau an (ihre) Stelle treten.“ Ünal A. 1991b, 813 interpretiert: „Wenn du, o Gott, es dir überhaupt (gut) überlegt hast, (dann) wirst du diese (Ersatz)frau an (ihrer) Stelle aufstellen lassen!“",
+"§ 6'':T22": "Wörtlich: 'mein Herr'.",
+"§ 7'':6": "So gelesen mit CHD L-N, 385b gegen Tischler J. 1981a, 16.",
+"§ 7'':7": "Auf der Tafel steht e-ki-iz.",
+"§ 7'':8": "Dahinter Rasur.",
+"§ 7'':T23": "Das zusätzliche Opfer war nicht vom Orakel gefordert, es handelt sich vielmehr um ein freiwilliges Beiopfer.",
+"§ 7'':T24": "Wörtlich: „Setze sie (die Krankheit) ihr wieder in Trennung!“",
+"§ 7'':T25": "Zur uwa-Periphrase vgl. Rieken E. 2010b.",
+"§ 7'':T26": "Verstärkt durch -pat.",
+"T1": "Roos J. de 1983a, 221 beurteilt den Text noch als „twee parallelle gebeden, die waarschijnlijk door de moeder von twee dochters tot Lelwani gericht zijn“. Auch Torri G. 1999a, 42 geht davon aus, dass der Text aus zwei Teilen besteht, die als 'due invocazioni' an unterschiedliche Gottheiten gerichtet seien. Im Gegensatz dazu schlagen aufbauend auf einer Strukturanalyse Daues A. - Rieken E. 2014a vor, dass der Text zwei Abschnitte eines Gebets umfasst, die um ein Substitutionsritual herum angeordnet sind.",
+"T2": "Die Bedeutung dieses Titels wird kontrovers diskutiert, vgl. Singer I. 2002c, 71 mit weiterführender Literatur. Zuletzt Herbordt S. 2005a, 104.",
+"T3": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens oder die zusätzliche Anfügung von -pat ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"T4": "Singer I. 2002c, 71 ergänzt weiter „eat the fat of that [fattened cow and fattened ewe]“.",
+"T5": "Wörtlich: 'mein Herr'. Dazu ausführlich auch Lebrun R. 1980e, 253.",
+"T6": "Zum Adressatenbezug von kašma vgl. Rieken E. 2009c.",
+"T7": "Zur dieser Textstelle vgl. Sideltsev A.V. 2014a, 6f. hinsichtlich der Rechtsverschiebung des Demonstrativpronomens.",
+"T8": "Wörtlich: 'mein Herr'.",
+"T9": "Wörtlich: 'mein Herr'.",
+"T10": "Scil. das rituelle Substitut im Sinne von Kümmel H.M. 1967a.",
+"T11": "Für distales eni 'jene' mit pejorativer Bedeutung s. Goedegebuure P. 2002-2003a.",
+"T12": "Zur uwa-Periphrase vgl. Rieken E. 2010b.",
+"T13": "Zum Terminus walliyatar und den unterschiedlichen Gebetstypen des Hethitischen vgl. auch Laroche E. 1964-1965a.",
+"T14": "Verstärkt durch -pat.",
+"T15": "Zur Funktion von kuwapi mit Präteritum im Asyndeton vgl. Heinhold-Krahmer S. 2010b und Daues A. 2014a.",
+"T16": "Hierzu kommen zunächst grundsätzlich zwei Interpretationsmöglichkeiten in Betracht: Singer I. 2002c, 72 übersetzt „Since Gassuliyawiya, your maid, saw you, O Lelwani, in her dream in Samuha, didn't she, your maid, make any sacrifices in those days for you, O god? But now ...“. Heinhold-Krahmer S. 2010b, 116 schlägt hingegen folgende Interpretation vor „Als in Šamuḫa Gaššuliyawiya, deine Dienerin, im Traum dich, Lelwani, sah, da hat dir, o Gottheit, in jenen Tagen Gaššuliyawiya, deine Dienerin keinerlei Opfer dargebracht. Jetzt aber ...“. Hier ist wegen des Hinweises auf das schlechte Gewissen der Betenden in Vs. 25'- 26' die zweite Möglichkeit gewählt.",
+"T17": "Nicht zutreffend Tischler J. 1981a, 15 („[ ... ], die auf den Kopf gelegt sind“) und Ünal A. 1991b, 812 („[Schmuckstücke?] sind auf den Kopf gelegt“). Die Übersetzung folgt Singer I. 2002c, 72.",
+"T18": "Tischler J. 1981a, 15 ergänzt „[zusätzlich zum Verbrennen] hat sie hergeschickt“. Ünal A. 1991b, 812 übersetzt: „hingeschickt hat sie [dir ihr eigenes Ersatzbild?]“, ebenso Lebrun R. 1980e, 252.",
+"T19": "Vgl. Singer I. 2002c, 72.",
+"T20": "Das Subjekt bleibt Gaššuliyawia, da kein Subjektwechsel angezeigt ist.",
+"T21": "Tischler J. 1981a, 17 übersetzt: „Und wenn du, Gottheit, irgendwas bestraft hast, nun soll dir diese Frau an (ihre) Stelle treten.“ Ünal A. 1991b, 813 interpretiert: „Wenn du, o Gott, es dir überhaupt (gut) überlegt hast, (dann) wirst du diese (Ersatz)frau an (ihrer) Stelle aufstellen lassen!“",
+"T22": "Wörtlich: 'mein Herr'.",
+"T23": "Das zusätzliche Opfer war nicht vom Orakel gefordert, es handelt sich vielmehr um ein freiwilliges Beiopfer.",
+"T24": "Wörtlich: „Setze sie (die Krankheit) ihr wieder in Trennung!“",
+"T25": "Zur uwa-Periphrase vgl. Rieken E. 2010b.",
+"T26": "Verstärkt durch -pat."
+}
+}

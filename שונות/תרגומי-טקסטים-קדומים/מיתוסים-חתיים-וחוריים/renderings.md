@@ -228,7 +228,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `\{d\}nin\.tu\|ḫannaḫann` | `חַנַּחַנָּה` | | |
 | `ka[m]+a?rušep` | `קַמְרוּשֶׁפָּה` | | |
 | `telipin` | `תֶּלִיפִּינוּ` | | |
-| `(?:taknaš\|takna-aš\|ták-na-aš) \{d\}utu` | `אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה` | | the Sun-goddess of the Earth (Allani); the law row's Sun-god skips her (2026-10-30) |
+| `(?:taknaš\|taknāš\|takna-aš\|ták-na-aš) \{d\}utu` | `אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה` | | the Sun-goddess of the Earth (Allani); the law row's Sun-god skips her (2026-10-30) |
 | `\{d\}30\b` | `אֵל הַיָּרֵחַ` | | the Moon-god |
 | `\{d\}a\.ab\.ba\|\{d\}arun` | `אֵל הַיָּם` | | the Sea |
 | `\{d\}ellel\|\{d\}ellil\|\{d\}en\.líl\|\{d\}elall` | `אֶנְלִיל` | | |
@@ -241,7 +241,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `kiškilušš` | `כִּישְׁכִּילוּשָּׁה` | | |
 | `ziggaratt` | `זִיגָּרָתָּה` | | |
 | `\{m\}appu` | `אַפּוּ` | ★ | Appu |
-| `\{uru\}kumm` | `קוּמֶּה` | ★ | Kumme |
+| `\{uru\}kumm(?!an)` | `קוּמֶּה` | ★ | Kumme (not Kummanni: `(?!an)`, 2026-12-21) |
 | `\{m\}k[ie]ll` | `קֶלָּה` | | Kella (IL) |
 | `taḫpuril` | `תַּחְפּוּרִילִי` | | |
 | `zaliyan\|zalin[uū]` | `זַלִיַנוּ` | | Zaliyanu / Zalinu |
@@ -374,7 +374,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | Unvocalized (regex on the raw line) | Condition (regex on the licence text) | Why |
 |---|---|---|
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:תשמישו)(?![֑-ׇא-ת])` | `.` | Tašmišu `תַּשְׁמִישׁוּ` ("his use") |
-| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:קומה)(?![֑-ׇא-ת])` | `kumm` | Kumme `קוּמֶּה` ("height") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:קומה)(?![֑-ׇא-ת])` | `kumm(?!an)` | Kumme `קוּמֶּה` ("height") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אפו)(?![֑-ׇא-ת])` | `appu` | Appu `אַפּוּ` ("his nose / anger") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אשרתו)(?![֑-ׇא-ת])` | `.` | Ašertu `אַשֶּׁרְתּוּ` |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אנו)(?![֑-ׇא-ת])` | `\{d\}anu\|\{d\}anim` | Anu `אָנוּ` ("we") |
