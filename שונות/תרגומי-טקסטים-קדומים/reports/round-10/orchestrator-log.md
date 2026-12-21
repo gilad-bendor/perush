@@ -5,9 +5,9 @@ Parent session: `session_01UnH1L49T4oPpvu2fGJe72j` (title `Round10: …`), branc
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
 | 1 (RV4) | the Rigveda, Book 4 whole | `session_01UnH1L3gDxzEGEFRwLSXHWU` | `translation-round-10-run-1` | 2026-12-19 ≈ 07:45 UTC, range A | paused 11:04 UTC at 1,474 / 2,247; resumed 2026-12-20 22:01 UTC (range B); **done** 2026-12-20 23:54 UTC (58 hymns, 2,247 pādas, project 21; report `run-1.md`, commit 0338d6d8); archived |
-| 2 (SU3) | Sumerian myths of the gods (Lugal-e, Angim, Inana and Enki, Enlil and Ninlil, Enlil and Sud) | `session_01UnH1L44NienhDuxK67HaLw` | `translation-round-10-run-2` | 2026-12-20 22:01 UTC, range B | running |
-| 3 (EG3) | the Eloquent Peasant, the Man and his Ba, Ipuwer; the Late Ramesside Letters | `session_01UnH1L4uHobZtoJp2qLGJAy` | `translation-round-10-run-3` | 2026-12-20 22:01 UTC, range B | running |
-| 4 (HI2) | the Hittite prayers | `session_01UnH1L4UzokmsiCaDXUhWg5` | `translation-round-10-run-4` | 2026-12-20 23:55 UTC, range B | running |
+| 2 (SU3) | Sumerian myths of the gods (Lugal-e, Angim, Inana and Enki, Enlil and Ninlil, Enlil and Sud) | `session_01UnH1L44NienhDuxK67HaLw` | `translation-round-10-run-2` | 2026-12-20 22:01 UTC, range B | **stopped by the 5-hour limit** ≈ 01:00 UTC 21 Dec (Lugal-e drafted whole, pushed 23:57; Angim in progress) |
+| 3 (EG3) | the Eloquent Peasant, the Man and his Ba, Ipuwer; the Late Ramesside Letters | `session_01UnH1L4uHobZtoJp2qLGJAy` | `translation-round-10-run-3` | 2026-12-20 22:01 UTC, range B | **stopped by the 5-hour limit** ≈ 01:30 UTC 21 Dec (PE, BA, IP drafted whole, pushed 00:20; the letters next) |
+| 4 (HI2) | the Hittite prayers | `session_01UnH1L4UzokmsiCaDXUhWg5` | `translation-round-10-run-4` | 2026-12-20 23:55 UTC, range B | **stopped by the 5-hour limit** ≈ 01:30 UTC 21 Dec (base, tool keys, renderings, brief pushed 00:08) |
 | 5 (AK2) | Old Babylonian hymns and prayers | | | | waiting |
 | 6 (UP2) | the Bṛhadāraṇyaka Upaniṣad whole | | | | waiting (**approved by the user 2026-12-19**) |
 | 7 (AVS1, extra) | the Yasna's Young Avestan chapters (Round 8 run 6) | | | | waiting (**approved by the user 2026-12-19**; taken if the ranges allow, else first in Round 11) |
@@ -27,3 +27,7 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 - 2026-12-20 23:03 UTC: check-in – gate GO (allowed); run 1 on its last part (translator 7, RV 4.49–4.58); run 2 drafting Lugal-e part 1; run 3 merging its first proposals.
 - 2026-12-20 23:55 UTC: run 1 done; its open readings settled as drafted (alternatives in the notes); no question for the user. Gate: GO range=B agents=3 (weekly `allowed_warning` from ≈ 23:00 UTC – range B goes on). Run 4 (HI2) launched in its slot.
 - 2026-12-21 00:05 UTC: check-in – gate GO (weekly allowed_warning, range B); run 2 on Angim, run 3 merging the Ba proposals, run 4 starting.
+
+## Stops
+- **Range B, 21 Dec:** all three runs failed on the 5-hour limit at ≈ 01:00–01:32 UTC (after ≈ 3 hours of three agents, on top of the weekly `allowed_warning`). The parent's 01:05 UTC check-in was delivered only at **17:50 UTC** – after range B had ended – so the ≈ 5½ hours of range B left after the 5-hour reset went unused (the same pattern as Round 9's 16 Nov stop: scheduled wake-ups are not delivered while the account is at a limit, and are delivered late). Nothing pushed was lost; the children's unpushed work since their last push (run 2 after 23:57, run 3 after 00:20, run 4 after 00:08) may be on their VMs.
+- 2026-12-21 17:50 UTC (outside the ranges): the user wrote "You and your sub-sessions hit the 5hours limit. Get set to continue according to schedule." Wake-up scheduled for range A, Fri 25 Dec 13:25 UTC (one agent): resume run 3 (most advanced), then run 2, then run 4, then runs 5, 6, 7 – the rest in range B, Mon 28 Dec 22:00 UTC.
