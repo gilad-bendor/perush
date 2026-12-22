@@ -73,7 +73,7 @@ needs `[היתר שם: …]` in the entry when the Hebrew cannot keep the singul
 | Vīuuaŋhan | ` viuuangh` | `וִיוַנְגְהְוַנְט` |  | Yima's father (Vd 2: `בן וִיוַנְגְהְוַנְט`); = Vedic Vivasvant |
 | Bəṇduua | ` bendu` | `בֶּנְדְוָה` |  | an opponent (Y 49.1–2) |
 | Grəhma | ` grehm` | `גְּרֶהְמָה` |  | an opponent (Y 32.12–14) |
-| Friiāna | ` friian(?!mah)` | `פְרִיָאנָה` |  | the Turanian clan that befriended the teaching (Y 46.12) |
+| Friiāna | ` (?<!vohu )friian(?!mah)` | `פְרִיָאנָה` |  | the Turanian clan that befriended the teaching (Y 46.12) |
 | Tūra | ` tura(?:hiia)?\b` | `טוּרָה` |  | the Turanians (Y 46.12) |
 | Airiiaman (the god) | ` airiiema ` | `אַאִירְיָמָן` |  | the god of the alliance in the prayer Y 54.1 (= Vedic Aryaman); the common noun *airiiaman* is `הַחֲבוּרָה` (§5.4) |
 | Haoma | ` haom(?!anang\|anah)` | `הַאוֹמָה` | ★ | (13) the plant, its juice and its god (= Vedic Soma `סוֹמָה`: the same name); masculine, no article; unvocalized it reads "the nation"; *haomaiia*, *haomauuaitī* "of / with haoma" keep the name |
@@ -306,7 +306,7 @@ The Hebrew regex is matched on the bracket-free, unvocalized, punctuation-free l
 | F38 | `\bratus asatcit haca\b` | `(?:כך )?\S*(?: \S+)? ?מכריע לפי הסדר עצמו` | `"כך (הוא) מכריע לפי הסדר עצמו…"` |
 | F39 | `\bzaota fra me mrute\b` | `אומר לי \S*(?: \S+)? ?המנסך` | `"כשם ש(הוא) אדון נבחר" – אומר לי המנסך.` / with *yō*: `… – אומר לי מי שהוא המנסך.` |
 | F40 | `\bfra asauua viduua mraotu\b` | `יאמר היודע נאמן הסדר` | `"כך (הוא) מכריע לפי הסדר עצמו" – יאמר היודע, נאמן הסדר.` |
-| F41 | `\byenghe hatam\b` | `מן הקיימים` | the Yeŋ́hē hātąm quoted: `"(זה) מן הקיימים, אשר אז, בזבח…"` + `"… להם ולהן זובחים אנו."` where the edition prints it |
+| F41 | `\byenghe hatam\b(?!ca)` | `מן הקיימים` | the Yeŋ́hē hātąm quoted: `"(זה) מן הקיימים, אשר אז, בזבח…"` + `"… להם ולהן זובחים אנו."` where the edition prints it |
 | F42 | `\baiiaranamca asniianamca mahiianamca yairiianamca saredanamca\b` | `של הימים ושל עיתות היום ושל החודשים ושל העונות ושל השנים` | *ratu*s of the days, the hours, the months, the seasons, the years |
 | F43 | `\bhaom\w* asauua duraos` | `נאמן הסדר מרחיק הכיליון` | `הַאוֹמָה נאמן הסדר, מרחיק הכיליון` |
 | F44 | `\bspentahe mainiieus damanam\b` | `ישויות הרוח הנדיבה` | *dāman* `ישות` |
@@ -571,6 +571,21 @@ these stay in the apparatus. **Never:** `אמן`, `הללויה`, the root הל�
   "with milk" `בחלב הפרה`; *hanarə.yaož-* and the rest: `lexmap`.
 - **Names:** `סָאמָה`, `אַירְיָנֶם וַאֵגָ׳ה` (Vd 2), `חְוַנִירַתָה`, `וִידָאתוּ`, `אַרְשְׁתִּי` (by-form of Arštāt), `הוּקַאִירְיָה`, `המָאזַנִיִּים`,
   `אוּפַּאִירִי־סַאֵנָה` and the peaks of Y 10.11, `קַיָדָה`, `קָאיִדְיָה`.
+
+### 13.7 Merged from T3 (Y 12–21, 27, 42, 52, 55, 56, 58, 61, 63, 64, 68; 2026-12-22)
+- **The commentaries' terms (Y 19–21):** *cinasti*, *para.cinasti*, *cīšmaide* `הקצה` (tested on all 17); *t̰kaēša* `פסיקה` ("five
+  rulings"); *baγa* `חלק`; *afsman* `שורה`, *pištra* `מעמד`; *uštatāt* `מלת 'כרצון'`, *šiiaoϑnō.tāt* `במלת 'מעשי'`; *hant- / bauuant- /
+  būšiiant-* `קיים, נהיה, אשר יהיה`; the grades of recitation *mar-* `זכר`, *drəṇj-* `שינן`, *srāuuaiia-* `השמיע`, *yaz-* `זבח`, and
+  their nouns `השמעה, אמירה מן הזיכרון, שירה, זביחה`; *kāraiia-* `הזכיר`; *haṇdāta* `מכלול`.
+- **The profession (Y 12–13):** *ā-stu-* `התחייב בשבח ל־`, *us-stu-* `… לחדול מ־`, *āstūiti*, *āstaoϑβana* `(ה)התחייבות בשבח`;
+  *vī-mrū-* `התנער מ־`, *ā-mrū-* `קבע בדיבורו ל־`; *naēd-* `גינה`; *aγa* `רע`, *auuaŋhu* `לא־טוב`, *anarəta* `חסר הסדר`; *varəna* `בחירה`;
+  *humatəm manō* `מחשבה הנחשבת בטוב` (and so the triad in 12.8).
+- **Words:** *iš-* `שאף אל`; *frā-yaz-* `הקדים וזבח`; *fraēš-* (a prayer) `שלח`; *baoδah* `הכרה` (**ruling:** *paiti.zaṇti* 60.2 moves to
+  `קבלת־פנים`); *harəϑra* `השגחה`, *pāϑra* `שמירה`, *nišaŋharəti* `נטירה`, *aiβiiāxštra* `פיקוח`; *fšūmaṇt* `בעל הצאן`, *fšūša* `מגדל
+  הצאן`; *vacas.tašti* `חישול הדיבור`; *ahurānī* `אשתו של אֲהוּרָה`; *auuaiiā-* `פיוס`; *āzi* `החמדנות`; *pairi-harəz-* `סינן`; *vāta
+  spəṇta* `הרוח (הנושבת) הנדיבה`; *hauruua* `שלם`; *xšaϑra naptar* `נכד המלכות`; the five fires 17.11 `שתועלתה גבוהה`, `הרֵעָה הטובה`,
+  `המשמחת ביותר`, `המחזקת ביותר`, `הנדיבה ביותר`.
+- **Names:** `הוַרֶנִיִּים`, `טַאֵרָה`, `וָאסִי`, `מוּשׁ`, `הקַחְוַרֶדִים`, `הקַיָדִים`, `הקָאיִדְיוֹת`, `הזַנְדִים`. Readings taken from TITUS: 12.7h *kauuā*, 19.6c *marō*.
 
 ## 12. Cross-corpus choices for the lead (Avestan words whose Vedic cognate the cousin corpus has not rendered yet)
 Each pair below gets one Hebrew under the cousin-language rule; this corpus's choice is given, for the lead to align

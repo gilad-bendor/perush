@@ -404,22 +404,22 @@ RESERVED = [
     (W + alt("אור", "האור", "אורות", "האורות", "באור", "לאור", "מאור", "אורו", "אורם") + E, r"raoc|raok|rao|ruc|bami|bama|xvar|huuar|hvar|suc|aoc", "אוֹר only for raōcah / its kin (Gen 1:3–5, Isa 45:7 in the apparatus)"),
     (W + alt("זרע", "הזרע", "זרעו", "זרעים", "זרעה", "זרעם", "לזרע", "מזרע") + E, r"taox|tauxm|ciϑr|cithr|ciθr", "זֶרַע only for taoxman (the cousin corpus) / ciϑra 'seed, lineage'"),
     (W + alt("טוב", "טובה", "טובים", "טובות", "הטוב", "הטובה", "הטובים", "הטובות", "טובו", "טובת", "מיטב", "היטיב", "וטוב", "בטוב", "שטוב", "כטוב", "בטובה") + E,
-     r"vohu|vanh|vaŋh|vahis|vahi|vohv|vahy|vax|vang|\bhu|srir|sraes|srest|vah|hv|xvastr|hauuang|haoz|hauua", "טוֹב only for vohu / vaŋhu / vahiiah / vahišta / hu- (the cousin corpus)"),
+     r"vohu|vanh|vaŋh|vahis|vahi|vohv|vahy|vax|vang|\bhu|srir|sraes|srest|vah|hv|xvastr|hauuang|haoz|hauua|auuang", "טוֹב only for vohu / vaŋhu / vahiiah / vahišta / hu- (the cousin corpus)"),
     (W + alt("ברך", "בירך", "ברכה", "ברכת", "מבורך", "יברך", "ברוך", "ברכו", "ברכם", "ברכות", "ברכתי") + E, r"afri|frinait|frinam", "the root ברך only for āfrī- / āfriti (Young Avestan; no Old Avestan counterpart); `בֶּרֶךְ` 'knee' needs a [היתר שער]"),
     (W + alt("ארור", "ארורה", "ארר", "אורר", "מארה", "ארורים") + E, None, "the root ארר never"),
     (W + alt("אמת", "האמת", "אמתו", "אמיתי", "באמת", "אמיתית") + E, r"haith|haiϑ|hai|arez|erez|ered|arsh|ars", "אֱמֶת only for haiϑiia (Vedic satyá: the cousin corpus) and ərəš 'truly'"),
     (W + alt("שקר", "השקר", "שקרים", "השקרים", "בשקר", "לשקר", "שקרו", "משקר", "המשקר") + E, r"druj|druz|druxs|druxt|drug|draog|drao|dreg|drig|druu", "שֶׁקֶר only for druj / draōga (Vedic druh: the cousin corpus)"),
-    (W + alt("סדר", "הסדר", "בסדר", "לסדר", "סדרו", "מסדר", "וסדר", "שבסדר") + E, r"as|ara|ere|erer", "סֵדֶר only for aša (and its compounds; Vedic r̥tá: the cousin corpus)"),
+    (W + alt("סדר", "הסדר", "בסדר", "לסדר", "סדרו", "מסדר", "וסדר", "שבסדר") + E, r"as|ara|ere|erer|anaret", "סֵדֶר only for aša (and its compounds; Vedic r̥tá: the cousin corpus)"),
     (W + alt("נדיב", "הנדיב", "הנדיבה", "נדיבה", "נדיבים", "הנדיבים", "נדיבות", "הנדיבות") + E, r"spen|span|spe|spain|spani", "נָדִיב only for spəṇta / spə̄ništa (the cousin corpus)"),
     (W + alt("גשר", "הגשר", "בגשר", "לגשר", "גשרו") + E, r"peret|perat|pere", "גֶּשֶׁר only for pərətu"),
     (W + alt("דת", "הדת", "דתו", "דתי", "דתות", "בדת", "כדת", "דתם") + E, r"dat|dad", "דָּת only for dāta 'law' (the Hebrew loanword from Old Persian dāta: [cognate]; daēnā = הַשְׁקָפָה)"),
-    (W + alt("זבח", "זובח", "זובחים", "זבחו", "לזבוח", "זבחנו", "הזבח", "בזבח", "זבחים", "ובזבח", "בזבחים", "זבחי", "נזבח", "זבחה", "זבחך", "זבחיכם") + E, r"yas|yaz|yez|ies|yes|ijy|iiaz|ijii|iiasn", "the root זבח only for yaz- / yasna / yesńiia (Vedic √yaj / yajñá: the cousin corpus)"),
+    (W + alt("זבח", "זובח", "זובחים", "זבחו", "לזבוח", "זבחנו", "הזבח", "בזבח", "זבחים", "ובזבח", "בזבחים", "זבחי", "נזבח", "זבחה", "זבחך", "זבחיכם") + E, r"yas|yaz|yez|ies|yes|ijy|iiaz|ijii|iiasn|iiast", "the root זבח only for yaz- / yasna / yesńiia (Vedic √yaj / yajñá: the cousin corpus)"),
     (W + alt("נפש", "הנפש", "נפשו", "נפשי", "נפשות", "נפשם", "נפשך", "בנפש", "לנפש", "ונפש") + E, r"uruu|urva|urun|uruua|uruuan|uruuq", "נֶפֶשׁ only for uruuan"),
     (W + alt("אש", "האש", "באש", "לאש", "אשך", "ואש", "אשו", "מאש") + E, r"ata|atr|ater|aϑr|athr|athro", "אֵשׁ only for ātar"),
     (W + alt("שכר", "השכר", "שכרו", "שכרם", "שכרך", "בשכר", "לשכר") + E, r"mizd|mizh|mizda|mizdem|mizdai", "שָׂכָר only for mīžda (Vedic mīḍhá)"),
     (W + alt("פרה", "הפרה", "פרות", "הפרות", "לפרה", "בפרה", "הבקר", "בקר", "לבקר") + E, r"gav|geu|gao|gau|go|gam|gai|ga|azi|vastr|pasu|staor", "פָּרָה / בָּקָר only for gav (and the cattle words by sense)"),
     (W + alt("חי", "חיה", "חיים", "החיים", "חית", "חיות", "חייו", "חייה") + E, r"daitik|jiia|jiu|jva|gaiia|gaii|gaya|gaeth|gaet|ji|juu|jy|uštan|ustan|ust|gay|gae|ahu|aibigai", "חַי / חַיִּים only for jīuua / gaiia / uštāna / gaēϑā"),
-    (W + alt("מות", "מותו", "ימות", "מתים") + E, r"mer|mar|mere|mere|merat|mareθ|mareϑ|meres|ameret|amere", "the root מות only for mar- / mərəϑiiu / amərətāt (the 'deathlessness')"),
+    (W + alt("מות", "מותו", "ימות", "מתים") + E, r"mer|mar|mere|mere|merat|mareθ|mareϑ|meres|ameret|amere|irist|irith", "the root מות only for mar- / mərəϑiiu / amərətāt (the 'deathlessness')"),
     (W + alt("עולם", "העולם", "לעולם", "עולמים", "לעולמים", "עולמו") + E, r"(?!)", "עוֹלָם never (ahu = הַקִּיּוּם; yauua = עַד, vīspāi yauuē = לְכָל הָעִדָּן)"),
 ]
 
@@ -909,8 +909,11 @@ def cmd_prefill(key):
         for r in rows(k):
             h = allh.get(k, {}).get(r["label"])
             f = with_count(r["text"])
-            if h and fold(r["text"]) and f not in first:
-                first[f] = (k, r["label"], h)
+            if h and fold(r["text"]):
+                if f not in first:
+                    first[f] = (k, r["label"], h)
+                elif first[f] and nopunct(strip_marks(first[f][2])) != nopunct(strip_marks(h)):
+                    first[f] = None                     # two Hebrew forms (another verb governs it): draft by hand
     p = annotated_path(key)
     out, cur, n = [], None, 0
     lines = open(p, encoding="utf-8").read().split("\n")
