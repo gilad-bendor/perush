@@ -423,6 +423,67 @@ intro no longer state the uncertain 105 (`*דממה*`) as fact (`האלים *נ�
 - *ḫa-lu-ub₂*: ANG 39 `עֵץ־הַחַלּוּבּ` (the tree *ḫa-lu-ub₂-ḫar-ra-an*) vs SUD A119 `חַלּוּבּ` (the produce in a list of
   fruits) – left as is (two lemmas in ETCSL); a harmonizer may want one form.
 
+## Review R2 (LUG)
+Independent reviewer, Round 10 run 2 (2026-12-22). Every `>` line of the 712 entries read against the transliteration
+and ETCSL's lemmas (our own parse of the chains; ETCSL's English only after), then `lexmap LUG ANG`, the repeated lines
+(an identical-source scan: only 446 = 541 differed) and the formulas of the tables, the vocalization, and the header,
+notes and intro for reserved words. `verify LUG`: 0 problems; `check_bible_quotes.py` on the touched files: 0.
+
+### Lines changed
+| Key | Brackets / marks | Tense / mood / reading | Omission | Wording / consistency | Vocalization | Total `>` lines |
+|---|---|---|---|---|---|---|
+| LUG | 8 (155, 241, 305, 342, 596, 642, 651, 716) | 5 (282, 347, 355, 368, 410) | 1 (507) | 3 (236, 446, 685) | 16 | 33 |
+
+Vocalization (first occurrence only): `אבן־האו` 419, 426, 430, 434; `סואן` 166, 718 (first at 143); `מוליל` 379, 385;
+`נינמח` 388, 391; `נין־חורסגה` 408; `ניפור` 411; `האפסו` 712; `ניסבה` 713, 723; `המפץ` 258 (★ names and `בָּאוּ` kept).
+Apparatus (≈ 45 lines, the tool reads `>` lines only): `עולם` (header, intro, 38, 40, 47, 181, 224, 329, 334, 339,
+389, 478), `מזמור` (3, 14, 70, 351, 652, intro), `כבוד` (12, 16, 30, 188, 478, 642), `מקדש` where no *eš₃* licenses it
+(2, 55, 71, 231, 381, 477, intro), `אלוהי(ת)` (5, 9, 19, 143, 337), `שד` for Asag and *lil₂-la₂-en* (27, 269, 277; `שד` is
+gal₅-la₂'s), `ערום` "cunning" (67: Gen 3:1's word; now `פיקח`), `יצורים` / `יצירה` (26, 534); 337's remembered Gen 2:15
+now quoted from the text; the intro's lost lines add 333.
+
+### Notable fixes
+- **642, 651, 716** – brackets inside words: `ל[חג]` → `[לחג]`, `ל[נינורתה]` → `[לנינורתה]`; 716 `מ[רשתה] התלויה` →
+  `[מרשתה התלויה]` (*la₂-a-na* is restored too). **241** `[מוות?]` → `מוות?` (only *nam-* is restored; *ug₅* is seen).
+  **155, 305, 342, 596, 651** – ETCSL's `?` on a sign (*zu₂?*, *diĝir?*, *gid₂?*, *sim?*, *mu₂?*) now marked in the Hebrew.
+- **282** `… שׂם` → `… אכן שׂם`; **368** `גם … הגיעו` → `גם … אכן הגיעו` – *na-* + ḫamṭu, affirmative (R1's rule).
+- **347** `העמיד` → `מעמיד` – *im-gub-be₂* is marû (the next line's `משׂים` is the same aspect).
+- **355** `לא ירדו` → `לא יֵרְדוּ` – *nu-um-ed₃-de₃* marû with "now … forever": a future, which the plene form left as a past.
+- **410** `את אכן תתנשאי!` → `את – תתנשאי!` – *ḫe₂-* + marû is a wish (`אכן` is the brief's *ḫe₂-* + ḫamṭu).
+- **507** `הקדר – של [כל דבר] – …` → `הקדר, המומחה – של [כל דבר] –` – *pag-du₃* (ETCSL lemma "expert") was left untranslated.
+- **446** `את ראשית המזון` → `את *ראשית־המזון*` (= 541; open decision 15). **685** word order = 687 (`במתנה אכן העניקותי לך`).
+- **236** `נושא החותם` → `נושא־החותם` (= ANG 93, Šulgi C).
+
+### Rulings on the open decisions
+1. Asag `אַסַג` (Sumerian form) – kept; the split from GEN's `אֲסַכּוּ` stays for the lead.
+2. *kurun* `סובא` – kept (the canon; coordinator §5.3).
+3. *esi* `אבן־ההָבְנִים` – kept (coordinator §5.3–5.4).
+4. *ki* "earth" `הארץ`, *ki-šar₂* `תבל` – kept.
+5. The refrain `– כך יהי לו!` – kept: *ḫe₂-* + the copula in a decree; every copy (181, 396, 434, 462, 511, 608) identical.
+6. Gate bug `ממהר` (90) – closed (fixed by the coordinator).
+7. *lil₂-la₂-en* `אדון־המשב` – kept (the note's "שד המשב" is now "רוח המשב": `שד` is gated).
+8. Splits by sense – all kept as recorded.
+9. *bur₁₂* `עקר` / *ze₂-er* `תלש` – kept (292 = 324; Lugalbanda's split for the lead).
+10. Uncertain words – kept as marked.
+11. Gate bug `עינה` (720) – closed (the gate is licensed by *igi*; `verify` 0); *ša-ba* `אבן־השַׁבָּא` kept.
+12. *ĝiri₂-zu₂-gal* `חַלָּמִישׁ` – kept: the identification is sure, so renderings §3's rule gives a Hebrew name.
+13. *šu-gal-an-zu* `קַדָּר` – kept in both lines; ETCSL's "expert in everything" at 507 is *pag-du₃*, now `המומחה`.
+14. Splits (*gaz*, *bur₂*, *gu₂ ĝar*, *sig₁₀*) – kept.
+15. 446 = 541 – one Hebrew, `*ראשית־המזון* של האלים`, marked uncertain; 446 aligned (it keeps its object `את`).
+16. *{d}en-ki {d}nin-ki* `אֶנְקִי ונִינְקִי` – kept, with the note that this is the primordial pair, not Enki of Eridug.
+- **R1's *na-* rule applied to LUG:** affirmative (`אכן`) 57, 219, 282, 368, 648, 711; negative where the context
+  requires it: 64 (*na-me* "anyone"), 327 (the renaming decree: "not Asag – Stone"), 379 (the mother's complaint, "passed
+  by"), 565 (a curse); *na-* + marû prohibitive throughout (`אַל`).
+
+### Open points for the coordinator
+- The formula `הולם תהי (שם)!` appears as `הולמת תהי!` at 599 (the stone is addressed in the feminine there, as at 597;
+  478 masculine): the stones' gender varies with the address – left as drafted; a harmonizer may want one gender.
+- 382 *da-an-ši-in-kud* `חתכתי` and 384 *mu-na-ni-[in]-dug₄* `אתפעל` (both with a 3rd-person *-n-*) are the translator's
+  reading of Ninmaḫ's speech – left, uncertain.
+- 709 *im saĝ di*: *di* is not rendered (`לוח הראש`) – left; the phrase is unclear.
+- The notes still use "העולם התחתון" as the name of the netherworld corpus (`../../העולם-התחתון/`); the descriptive uses
+  are now `ארץ המתים`.
+
 ## Parallels index
 
 (generated by `../build_parallels_index.py` from the annotated **הקבלה** bullets)
