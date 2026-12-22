@@ -404,7 +404,7 @@ RESERVED = [
     (W + alt("אור", "האור", "אורות", "האורות", "באור", "לאור", "מאור", "אורו", "אורם") + E, r"raoc|raok|rao|ruc|bami|bama|xvar|huuar|hvar|suc|aoc", "אוֹר only for raōcah / its kin (Gen 1:3–5, Isa 45:7 in the apparatus)"),
     (W + alt("זרע", "הזרע", "זרעו", "זרעים", "זרעה", "זרעם", "לזרע", "מזרע") + E, r"taox|tauxm|ciϑr|cithr|ciθr", "זֶרַע only for taoxman (the cousin corpus) / ciϑra 'seed, lineage'"),
     (W + alt("טוב", "טובה", "טובים", "טובות", "הטוב", "הטובה", "הטובים", "הטובות", "טובו", "טובת", "מיטב", "היטיב", "וטוב", "בטוב", "שטוב", "כטוב", "בטובה") + E,
-     r"vohu|vanh|vaŋh|vahis|vahi|vohv|vahy|vax|vang|\bhu|srir|sraes|srest|vah|hv", "טוֹב only for vohu / vaŋhu / vahiiah / vahišta / hu- (the cousin corpus)"),
+     r"vohu|vanh|vaŋh|vahis|vahi|vohv|vahy|vax|vang|\bhu|srir|sraes|srest|vah|hv|xvastr", "טוֹב only for vohu / vaŋhu / vahiiah / vahišta / hu- (the cousin corpus)"),
     (W + alt("ברך", "בירך", "ברכה", "ברכת", "מבורך", "יברך", "ברוך", "ברכו", "ברכם", "ברכות", "ברכתי") + E, r"afri", "the root ברך only for āfrī- / āfriti (Young Avestan; no Old Avestan counterpart); `בֶּרֶךְ` 'knee' needs a [היתר שער]"),
     (W + alt("ארור", "ארורה", "ארר", "אורר", "מארה", "ארורים") + E, None, "the root ארר never"),
     (W + alt("אמת", "האמת", "אמתו", "אמיתי", "באמת", "אמיתית") + E, r"haith|haiϑ|hai|arez|erez|ered|arsh|ars", "אֱמֶת only for haiϑiia (Vedic satyá: the cousin corpus) and ərəš 'truly'"),
@@ -413,12 +413,12 @@ RESERVED = [
     (W + alt("נדיב", "הנדיב", "הנדיבה", "נדיבה", "נדיבים", "הנדיבים", "נדיבות", "הנדיבות") + E, r"spen|span|spe", "נָדִיב only for spəṇta / spə̄ništa (the cousin corpus)"),
     (W + alt("גשר", "הגשר", "בגשר", "לגשר", "גשרו") + E, r"peret|perat|pere", "גֶּשֶׁר only for pərətu"),
     (W + alt("דת", "הדת", "דתו", "דתי", "דתות", "בדת", "כדת", "דתם") + E, r"dat|dad", "דָּת only for dāta 'law' (the Hebrew loanword from Old Persian dāta: [cognate]; daēnā = הַשְׁקָפָה)"),
-    (W + alt("זבח", "זובח", "זובחים", "זבחו", "לזבוח", "זבחנו", "הזבח", "בזבח", "זבחים", "ובזבח", "בזבחים", "זבחי", "נזבח", "זבחה", "זבחך", "זבחיכם") + E, r"yas|yaz|yez|ies|yes|ijy|iiaz|ijii", "the root זבח only for yaz- / yasna / yesńiia (Vedic √yaj / yajñá: the cousin corpus)"),
+    (W + alt("זבח", "זובח", "זובחים", "זבחו", "לזבוח", "זבחנו", "הזבח", "בזבח", "זבחים", "ובזבח", "בזבחים", "זבחי", "נזבח", "זבחה", "זבחך", "זבחיכם") + E, r"yas|yaz|yez|ies|yes|ijy|iiaz|ijii|iiasn", "the root זבח only for yaz- / yasna / yesńiia (Vedic √yaj / yajñá: the cousin corpus)"),
     (W + alt("נפש", "הנפש", "נפשו", "נפשי", "נפשות", "נפשם", "נפשך", "בנפש", "לנפש", "ונפש") + E, r"uruu|urva|urun|uruua|uruuan|uruuq", "נֶפֶשׁ only for uruuan"),
     (W + alt("אש", "האש", "באש", "לאש", "אשך", "ואש", "אשו", "מאש") + E, r"ata|atr|ater|aϑr|athr|athro", "אֵשׁ only for ātar"),
     (W + alt("שכר", "השכר", "שכרו", "שכרם", "שכרך", "בשכר", "לשכר") + E, r"mizd|mizh|mizda|mizdem|mizdai", "שָׂכָר only for mīžda (Vedic mīḍhá)"),
     (W + alt("פרה", "הפרה", "פרות", "הפרות", "לפרה", "בפרה", "הבקר", "בקר", "לבקר") + E, r"gav|geu|gao|gau|go|gam|gai|ga|azi|vastr|pasu|staor", "פָּרָה / בָּקָר only for gav (and the cattle words by sense)"),
-    (W + alt("חי", "חיה", "חיים", "החיים", "חית", "חיות", "חייו", "חייה") + E, r"daitik|jiia|jiu|jva|gaiia|gaii|gaya|gaeth|gaet|ji|juu|jy|uštan|ustan|ust|gay|gae|ahu", "חַי / חַיִּים only for jīuua / gaiia / uštāna / gaēϑā"),
+    (W + alt("חי", "חיה", "חיים", "החיים", "חית", "חיות", "חייו", "חייה") + E, r"daitik|jiia|jiu|jva|gaiia|gaii|gaya|gaeth|gaet|ji|juu|jy|uštan|ustan|ust|gay|gae|ahu|aibigai", "חַי / חַיִּים only for jīuua / gaiia / uštāna / gaēϑā"),
     (W + alt("מות", "מותו", "ימות", "מתים") + E, r"mer|mar|mere|mere|merat|mareθ|mareϑ|meres|ameret|amere", "the root מות only for mar- / mərəϑiiu / amərətāt (the 'deathlessness')"),
     (W + alt("עולם", "העולם", "לעולם", "עולמים", "לעולמים", "עולמו") + E, r"(?!)", "עוֹלָם never (ahu = הַקִּיּוּם; yauua = עַד, vīspāi yauuē = לְכָל הָעִדָּן)"),
 ]
@@ -440,6 +440,7 @@ TRAPS = [
     (RW + r"(?:רע|רעים|רעי|לרע|כרע|הרע)" + RE_, r"friia|friio|friiai|friiaiia|friiaa|frii", "friia 'friend': רֵעַ always vocalized (unvocalized it reads 'bad', aka's word)"),
     (RW + r"(?:אל|אלים|אלה|אלות|אלי|אלת)" + RE_, r" daeu| daev| dev", "daēuua: אֵל / אֵלִים always vocalized ('to', 'these')"),
     (RW + r"(?:האומה)" + RE_, r"haom", "Haoma: always vocalized הַאוֹמָה ('the nation')"),
+    (RW + r"(?:פרושיות|פרוושיות)" + RE_, r"frauuas", "frauuaṣ̌i: always vocalized פְרַוַשִׁיּוֹת ('Pharisee women')"),
     (RW + r"(?:מיתרה)" + RE_, r"mithr", "Miϑra: always vocalized מִיתְרָה"),
     (RW + r"(?:ויו|רשנו)" + RE_, r"vaii|vaem|rasn", "Vaiiu וָיוּ, Rašnu רַשְׁנוּ: always vocalized"),
     (RW + r"(?:ימה)" + RE_, r"yim", "Yima: always vocalized יִימָה ('to the sea')"),
@@ -802,7 +803,7 @@ def _roman(n):
 
 
 # Darmesteter 1892's chapter headings where the OCR garbles the number
-_DARM = {11: r"HÂ  il,", 17: r"HÂ  J 7", 26: r"HÂ  2\(\)", 54: r"HÂ  54", 62: r"HÂ  02", 65: r"HA  \(\)5", 66: r"HÂ  \(ifi"}
+_DARM = {2: r"HA  2 ?$", 4: r"HÂ  4 ", 11: r"HÂ  il,", 17: r"HÂ  J 7", 26: r"HÂ  2\(\)", 54: r"HÂ  54", 62: r"HÂ  02", 65: r"HA  \(\)5", 66: r"HÂ  \(ifi"}
 
 
 def pd_darmesteter(c, s):
@@ -894,6 +895,11 @@ def cmd_skeleton(key):
     cmd_fill(p)
 
 
+def with_count(t):
+    """The folded line plus its repetition count: "… (3)" and "… (4)" are not the same line."""
+    return fold(t) + "".join(re.findall(r"\([^)]*\)", t))
+
+
 def cmd_prefill(key):
     """Copy the Hebrew of every line whose source is identical to a line already drafted (this key or another) into the
     empty entries of KEY, with a פירוק that points to it. Run it again after each part: the later lines repeat the earlier."""
@@ -902,8 +908,7 @@ def cmd_prefill(key):
     for k in UNITS:
         for r in rows(k):
             h = allh.get(k, {}).get(r["label"])
-            f = fold(r["text"])
-            if h and f and f not in first:
+    XX
                 first[f] = (k, r["label"], h)
     p = annotated_path(key)
     out, cur, n = [], None, 0
@@ -911,7 +916,7 @@ def cmd_prefill(key):
     for i, ln in enumerate(lines):
         m = re.match(r"^### (\S+)\s*$", ln)
         cur = m.group(1) if m else cur
-        hit = first.get(fold((row(key, cur) or {"text": ""})["text"])) if cur else None
+        hit = first.get(with_count((row(key, cur) or {"text": ""})["text"])) if cur else None
         if ln.strip() == ">" and hit and (i + 1 >= len(lines) or not lines[i + 1].startswith("- ")):
             out += [f"> {hit[2]}", f"- **פירוק:** כמו {hit[0]} {hit[1]}, מילה במילה."]
             n += 1

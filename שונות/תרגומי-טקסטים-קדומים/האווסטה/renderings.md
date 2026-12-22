@@ -66,7 +66,7 @@ needs `[היתר שם: …]` in the entry when the Hebrew cannot keep the singul
 | Frašaoštra | ` frasaostr` | `פְרַשָׁאוֹשְׁטְרָה` |  | of the Hvōgva clan |
 | Jāmāspa | ` jamasp` | `גָ׳אמָאסְפָּה` |  | of the Hvōgva clan |
 | Hvōgva | ` hvogv\| huuogv` | `הְווֹגְוָה` |  | the clan of Frašaoštra and Jāmāspa |
-| Maidiiōi.māŋha | ` maidiioi` | `מַיְדְיוֹי־מָאנְגְהָה` |  | Zaraϑuštra's cousin (Y 51.19) |
+| Maidiiōi.māŋha | ` maidiioi ?m` | `מַיְדְיוֹי־מָאנְגְהָה` |  | Zaraϑuštra's cousin (Y 51.19) |
 | Pourucistā | ` pourucist` | `פּוֹרוּצִ׳יסְטָה` |  | Zaraϑuštra's youngest daughter (Y 53.3) |
 | Haēcat̰.aspa | ` haecat ?asp` | `הַאֵצַ׳ת־אַסְפָּה` |  | Zaraϑuštra's clan ancestor; *haēcat̰.aspānā* "of the H. line" |
 | Yima | ` yim(?:a\|o\|ai\|ahe\|e\|asci\|ascit)\b` | `יִימָה` | ★ | (Vd 2's form; = Vedic Yama) Y 32.8 |
@@ -288,11 +288,11 @@ The Hebrew regex is matched on the bracket-free, unvocalized, punctuation-free l
 | F20 | `\bfrauuarane mazdaiiasno zarathustris vidaeuuo ahura tkaeso\b` | `אבחר לי להיות זובח מזדה איש זרתושטרה שכנגד האלים בעל פסיקת אהורה` | the profession: `אבחר לי (להיות) זובח מַזְדָּה, איש זָרָתוּשְׁטְרָה, שכנגד האֵלִים, בעל פסיקת אֲהוּרָה,` |
 | F21 | `\byasnaica vahmaica xsnaothraica frasastaiiaeca\b` | `לזבח ולתהילה לריצוי ולפרסום` | the dedication (≈ 80 times): `לזבח ולתהילה, לריצוי ולפרסום` |
 | F22 | `\basa(?:one\|uuanem) asahe (?:rathbe\|ratum)\b` | `נאמ[ןנ]\S* הסדר \S*מכריע\S* הסדר` | *aṣ̌auuan- aṣ̌ahe ratu-*: `נאמן הסדר, מכריע הסדר` (the hours are feminine: `נאמנת הסדר, מכריעת הסדר`) |
-| F23 | `\bniuuaedaiiemi hankaraiiemi\b` | `אני מגיש ומשלים` | Y 1: `אני מגיש ומשלים (זבח) ל־…` |
-| F24 | `\baiiese yesti\b` | `אני מזמין לזבח` | Y 2, 3, 22, 24 …: `… אני מזמין לזבח` |
+| F23 | `\bniuuaedaiiemi hankaraiiemi\b` | `אני מגיש ומשלים` | Y 1: `אני מגיש ומשלים (את הטקס) ל־…` |
+| F24 | `\baiiese yesti\b` | `אני מזמין לזבח` | Y 2 (accusative): `את X אני מזמין לזבח`; Y 3.5 ff., 22 (dative / genitive): `(אותם) אני מזמין לזבח – ל־X` |
 | F25 | `\baat dis auuaedaiiamahi\b` | `ואז אותם אנו מגישים` | Y 4, 24: `ואז אותם אנו מגישים ל־…` |
-| F26 | `\basaiia dadami\b` | `כסדר אני נותן` | Y 7, 66 (*aṣ̌aiia* "in due order" `כסדר`) |
-| F27 | `\basaunam vanguhis sura spenta frauuasaiio\b` | `פרוושיות הטובות הכבירות הנדיבות של נאמני הסדר` | with its preposition |
+| F26 | `\basaiia dadami\b` | `כסדר אני נותן` | Y 7, 66 (*aṣ̌aiia* "in due order" `כסדר`); before the list of receivers `כסדר אני נותן (אותם) ל־X` |
+| F27 | `\basaunam vanguhis sura spenta frauuasaiio\b` | `פרוו?שיות הטובות הכבירות הנדיבות של נאמני הסדר` | with its preposition |
 | F28 | `\bamesa spenta huxsathra hudangho\b` | `בני האלמוות הנדיבים טובי המלכות טובי הנתינה` |  |
 | F29 | `\bvouru gaoiiao` | `בעלת? המרעים הרחבים` | Miϑra |
 | F30 | `\bhazangr\w gaos\w* baeuuare casm` | `בעלת? אלף האוזניים ורבבת העיניים` | Miϑra |
@@ -455,7 +455,7 @@ control (`data` shows where it reads otherwise). *Table numbering: (13) marks th
 - **What Geldner abbreviates ("…" in the base) is pointed to, not filled in**: the Hebrew has `…` at the same place, and
   the entry's `הערות` says what is recited there, with the labels (`הנוסח השלם: יסנה 1.8–9`).
 - A number in the base, `(3)`, is how often the line is said: `(שלוש פעמים)`; `(rōz)`, `(māh)`: the priest puts in the
-  day's and the month's name: `(של היום הזה)`, `(של החודש הזה)`. The speakers' rubrics (*zōt*, *rāspī*) are not in the
+  day's and the month's name: `(ביום הזה:)`, `(בחודש הזה:)` before the noun. The speakers' rubrics (*zōt*, *rāspī*) are not in the
   base; the intro says who speaks where it matters.
 - **Quotations of the Old Avestan** (Y 5 = 37; 13.4–6; 14–15; 18 = 47 + 51.7; 27; 63–64 = 50.7–11; 68; the prayers in Y 19–21)
   take the Hebrew of projects 1–3 **word for word** (`data` prints it). Their spelling differs a little (`xšaϑra` /
@@ -488,13 +488,13 @@ control (`data` shows where it reads otherwise). *Table numbering: (13) marks th
 | *bərəjiia*, *nmāniia* | `*המוקיר*`, `שבבית` |  |
 | *nmāna*, *vīs*, *zaṇtu*, *dax́iiu* | `בית`, `שבט`, `נפה`, `מחוז` | the four social circles; their *-paiti* `בעל הבית`, `בעל השבט`, `בעל הנפה`, `בעל המחוז` |
 | *aṇtarəmā̊ŋha*, *pərənō.mā̊ŋha*, *vīšaptaϑa* | `המולד`, `הירח המלא`, `השביעי` | new moon, full moon, the quarter |
-| the six seasons | *maiδiiōizarəmaiia* `אמצע האביב`, *maiδiiōišəma* `אמצע הקיץ`, *paitišhahiia* `אסיף התבואה`, *aiiāϑrima* `השיבה הביתה` (*fraouruuaēštrima* `הפנייה לאחור`, *varšniharšta* `שילוח האיילים`), *maiδiiāiriia* `אמצע השנה`, *hamaspaϑmaēdaiia* `*כל המחנה*` |  |
+| the six seasons | *maiδiiōizarəmaiia* `אמצע האביב`, *maiδiiōišəma* `אמצע הקיץ`, *paitišhahiia* `אסיף התבואה`, *aiiāϑrima* `השיבה הביתה` (*fraouruuaēštrima* `הפנייה לאחור`, *varšniharšta* `שילוח זכרי הצאן`; as one phrase `השיבה הביתה, (עת) הפנייה לאחור ושילוח זכרי הצאן`), *maiδiiāiriia* `אמצע השנה`, *hamaspaϑmaēdaiia* `*כל המחנה*` |  |
 
 ### 13.3 Gods, powers, offerings
 | Source | Hebrew | Not | Why |
 |---|---|---|---|
 | *aməṣ̌a spəṇta* | `בני האלמוות הנדיבים` |  | §11.7 |
-| *yazata* | `הראוי לזבח`, pl. `הראויים לזבח` |  | §11.7; *mainiiauua* `הרוחניים`, *gaēϑiia* `שבבעלי החיים` |
+| *yazata* | `הראוי לזבח`, pl. `הראויים לזבח` |  | §11.7; *mainiiauua* `הרוחניים`, *gaēϑiia* `הגשמיים` (T1) |
 | *frauuaṣ̌i* | `פְרַוַשִׁי`, `פְרַוַשִׁיּוֹת` |  | §11.7 (feminine) |
 | *sūra* | `כביר` |  | "strong" beside *uγra* `חזק` (§11.5), *taxma* `אמיץ`, *aiβiϑūra* `גובר`, *ama* `עוצמה` (*hazah* keeps its §11.2 words) |
 | *aṣ̌i vaŋuhi* | `הגמול הטוב` |  | §11.1; a goddess as the Aməṣ̌a Spəṇtas are gods: a noun with the article; *aš́iia* / *aṣ̌iia* (Sraoša) `בעל הגמול`, *aṣ̌iuuaṇt* `רב הגמול` |
@@ -502,7 +502,7 @@ control (`data` shows where it reads otherwise). *Table numbering: (13) marks th
 | *xᵛarənah* | `זוהר` | `כבוד`, `שכינה` | §11.6; *kāuuaiia* `זוהר הקַוִיִּים`, *axᵛarəta* `הזוהר *שאין לאוחזו*` (the sense is disputed) |
 | *xšaēta* | `מאיר` | `זוהר` | "radiant" (the sun *huuarə.xšaēta* `השמש המאירה`, Yima); Vd 2.20 has `הזוהר`: for the lead |
 | *raēuuaṇt* | `עשיר` |  | as Vedic *reváṇt* / *rayí* `עושר` |
-| *ātar ahurahe mazdā̊ puϑra* | `האש, בנה של אֲהוּרָה מַזְדָּה` |  | *puϑra* `בן`; the Hebrew fire is feminine: keep the noun and say `בנו` only of the noun `בן` |
+| *ātar ahurahe mazdā̊ puϑra* | `האש, בנו של אֲהוּרָה מַזְדָּה` |  | *puϑra* `בן`; the Hebrew fire is feminine: adjectives after `בן` agree with it |
 | *āp vaŋuhi* | `המים הטובים` |  | addressed as goddesses: a note |
 | *vāta* | `הרוח` |  | the wind |
 | *zruuan akarana*, *zruuan darəγō.xᵛaδāta*, *ϑβāša xᵛaδāta* | `הזמן שאין לו גבול`, `הזמן הארוך שנעשה מעצמו`, `המרחב שנעשה מעצמו` | `נצח`, `עולם`, `רקיע` | *xᵛaδāta* as Vd 2.40 `שנעשו מעצמם` |
@@ -538,6 +538,20 @@ these stay in the apparatus. **Never:** `אמן`, `הללויה`, the root הל�
 `וידוי` (Y 1.21–22, "if I have offended you": *t̰biš-* `אם הרעתי לך`); `מצווה`, `חוק`; `נביא`, `נבואה`; `ברית`; `תמיד`
 (the perpetual fire, Lev 6:6 – write `בכל עת`); `טמא`; `קטורת`, `מנחה`, `תרומה`; `מועד`, `חג`; `חסיד`; `חמץ`; `נצח`;
 `הלכה`; `תשובה`; `גיהנום` and the rest of §7.1. **Only for its counterpart:** the root ברך (*āfrī-*).
+
+### 13.5 Merged from T1 (Y 0–8; 2026-12-22)
+- **Epithets:** *aiϑiiajah* `הבטוח מסכנה`; *auruuat̰.aspa* `בעל הסוסים הדוהרים`; *huraoδa* `טוב הקומה`; *hutašta* `מחושל היטב`;
+  *xᵛāpara* `המיטיב`; *amauuaṇt* `רב התוקף`; *vərəziiaŋuha* `שכוחה פועל`; *vaŋhuδāh* `נותני הטוב`; *tanu.mąϑra* `שגופו
+  מַנְתְּרָה`; *darši.dru* `בעל האַלָּה הנועזת`; *aṣ̌auuazah* `הנושא את הסדר`; *aṣ̌a.xᵛāϑra* `שרווחת הסדר בו`; *huδāman* `שישויותיו טובות`.
+- **Gods, powers:** *vīrō.vąϑβā γnā̊* `נשים שעדריהן גיבורים`; *yāiriia hušiti* `המגורים הטובים של העונות`; *vanaiṇtī uparatāt*
+  `העליונות המביסה`; *ərəϑi*, *rasąstāt* `*המרץ*`, `*ההתמדה*`; *daiŋ́hupaiti* of the lands `בעל המחוז של המחוזות`.
+- **World, rite:** *upaiianā* `מסורת`; *asah* `מקום`, *maēϑana* `מעון`, *auuō.xᵛarəna* `שקתות`; *sti* `הוויה`; *xšnaoϑra* `בריצוי`,
+  *xšnūmaine* `כדי לרצות את`; *paiti ratūm* `בזמנו של המכריע`; *pairi-dā-* `מסר`; *aršuxδa* `ישר האמירה`; *aibigairiiā* /
+  *paitiriciiā daiϑē* `אני שׂם לי לאימוץ` / `לנטישה` (Y 0.4 = 11.17); the petition 1.21 `אם הרעתי לך – אם במחשבה …`.
+- **Y 8.5–8 (= 52.5–8, 11.12–15):** *vasō* `כרצונך`; *vasō.xšaϑra* `מולך כרצונו`; *gatō hamistō nižbərətō* `הלך לו, מופל, מסולק`;
+  *varata* `כלוא`; *rauuah* / *xᵛāϑra* `מרחב ורווחה`; *ązah* / *dužāϑra* `מצוקה ודוחק`; *āfrīnāmi* + 2 acc. `ב־… אני מברך את …`.
+- `פְרַוַשִׁיּוֹת` always vocalized (a trap); F21 takes ` – ` before it on the same line. The whole phrase list of the
+  litanies (source phrase → Hebrew) is read off the annotated files by `data` / `prefill`.
 
 ## 12. Cross-corpus choices for the lead (Avestan words whose Vedic cognate the cousin corpus has not rendered yet)
 Each pair below gets one Hebrew under the cousin-language rule; this corpus's choice is given, for the lead to align
