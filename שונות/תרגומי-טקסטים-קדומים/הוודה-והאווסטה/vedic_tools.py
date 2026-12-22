@@ -583,6 +583,7 @@ BAU_NOTES = {  # shown by `data`: GRETIL's own editorial marks, taken out of the
     "3.8.8a": "GRETIL notes a variant for *agātram*: *amātram*; DCS lacks the word.",
     "3.9.26q": "GRETIL marks *aṣṭau devā(ḥ)* as an addition (`aṣṭau lokā add. aṣṭau devā aṣṭau puruṣāḥ`).",
     "4.3.7c": "GRETIL marks *mṛtyo rūpāṇi* as an addition (`atikrāmati add. mṛtyo rūpāṇi`).",
+    "4.4.22o": "from here to the end of the section GRETIL's root text is missing; restored from Śaṅkara's lemmas in the same file and from 3.5.1f–h and 4.2.4h–m.",
     "4.5.6f": "slip: *paśavaḥ priyaṃ bhavati* for *priyā bhavanti* (twice).",
     "4.5.7a": "slip: *vedān veda* for *brahma veda* (= 2.4.6a).",
     "6.3.12a": "slip of word division: *uktvova -- acāpi* = *uktvovācāpi* (= 6.3.7a).",
@@ -664,6 +665,53 @@ def _dcs_words(folder, chapter_rx):
     return out
 
 
+# 4.4.22: GRETIL's bold root text breaks off after its clause n; Śaṅkara, in the same file, goes on to explain the rest. The clauses are restored from his
+# lemmas and from their copies in 3.5.1 and 4.2.4 (checked against Hume 1921 and the Kāṇva text); words = the copy's label, or our own analysis
+BAU_ADD = {"4.4.22n": [
+    ("etad dha sma vai tat pūrve vidvāṃsaḥ prajāṃ na kāmayante",
+     "`etad` – etad (PRON; Case=Acc|Gender=Neut|Number=Sing) ‖ `ha` – ha (PART) ‖ `sma` – sma (PART) ‖ `vai` – vai (PART) ‖ `tat` – tad (PRON; Case=Acc|Gender=Neut|Number=Sing) ‖ "
+     "`pūrve` – pūrva (ADJ; Case=Nom|Gender=Masc|Number=Plur) ‖ `vidvāṃsaḥ` – vid (VERB; Case=Nom|Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part) ‖ "
+     "`prajām` – prajā (NOUN; Case=Acc|Gender=Fem|Number=Sing) ‖ `na` – na (PART) ‖ `kāmayante` – kāmay (VERB; Mood=Ind|Number=Plur|Person=3|Tense=Pres)"),
+    ("kiṃ prajayā kariṣyāmo yeṣāṃ no 'yam ātmāyaṃ loka iti",
+     "`kim` – ka (PRON; Case=Acc|Gender=Neut|Number=Sing) ‖ `prajayā` – prajā (NOUN; Case=Ins|Gender=Fem|Number=Sing) ‖ `kariṣyāmaḥ` – kṛ (VERB; Mood=Ind|Number=Plur|Person=1|Tense=Fut) ‖ "
+     "`yeṣām` – yad (PRON; Case=Gen|Gender=Masc|Number=Plur) ‖ `naḥ` – mad (PRON; Case=Gen|Number=Plur) ‖ `ayam` – idam (PRON; Case=Nom|Gender=Masc|Number=Sing) ‖ "
+     "`ātmā` – ātman (NOUN; Case=Nom|Gender=Masc|Number=Sing) ‖ `ayam` – idam (PRON; Case=Nom|Gender=Masc|Number=Sing) ‖ `lokaḥ` – loka (NOUN; Case=Nom|Gender=Masc|Number=Sing) ‖ `iti` – iti (PART)"),
+    ("te ha sma putraiṣaṇāyāś ca vittaiṣaṇāyāś ca lokaiṣaṇāyāś ca vyutthāyātha bhikṣācaryaṃ caranti",
+     "`te` – tad (PRON; Case=Nom|Gender=Masc|Number=Plur) ‖ `ha` – ha (PART) ‖ `sma` – sma (PART) ‖ @3.5.1f:`putra`"),
+    ("yā hy eva putraiṣaṇā sā vittaiṣaṇā yā vittaiṣaṇā sā lokaiṣaṇā", "@3.5.1g:"),
+    ("ubhe hy ete eṣaṇe eva bhavataḥ", "@3.5.1h:"),
+    ("sa eṣa neti nety ātmā", "@4.2.4h:"), ("agṛhyo na hi gṛhyate", "@4.2.4i:"), ("aśīryo na hi śīryate", "@4.2.4j:"),
+    ("asaṅgo na hi sajyate", "@4.2.4k:"), ("asito na vyathate", "@4.2.4l:"), ("na riṣyati", "@4.2.4m:"),
+    ("etam u haivaite na tarata iti",
+     "`etam` – etad (PRON; Case=Acc|Gender=Masc|Number=Sing) ‖ `u` – u (PART) ‖ `ha` – ha (PART) ‖ `eva` – eva (PART) ‖ `ete` – etad (PRON; Case=Nom|Gender=Neut|Number=Dual) ‖ "
+     "`na` – na (PART) ‖ `tarataḥ` – tṛ (VERB; Mood=Ind|Number=Dual|Person=3|Tense=Pres) ‖ `iti` – iti (PART)"),
+    ("ataḥ pāpam akaravam iti",
+     "`atas` – atas (ADV) ‖ `pāpam` – pāpa (NOUN; Case=Acc|Gender=Neut|Number=Sing) ‖ `akaravam` – kṛ (VERB; Mood=Ind|Number=Sing|Person=1|Tense=Impf) ‖ `iti` – iti (PART)"),
+    ("ataḥ kalyāṇam akaravam iti",
+     "`atas` – atas (ADV) ‖ `kalyāṇam` – kalyāṇa (NOUN; Case=Acc|Gender=Neut|Number=Sing) ‖ `akaravam` – kṛ (VERB; Mood=Ind|Number=Sing|Person=1|Tense=Impf) ‖ `iti` – iti (PART)"),
+    ("ubhe u haivaiṣa ete tarati",
+     "`ubhe` – ubh (PRON; Case=Acc|Gender=Neut|Number=Dual) ‖ `u` – u (PART) ‖ `ha` – ha (PART) ‖ `eva` – eva (PART) ‖ `eṣa` – etad (PRON; Case=Nom|Gender=Masc|Number=Sing) ‖ "
+     "`ete` – etad (PRON; Case=Acc|Gender=Neut|Number=Dual) ‖ `tarati` – tṛ (VERB; Mood=Ind|Number=Sing|Person=3|Tense=Pres)"),
+    ("nainaṃ kṛtākṛte tapataḥ",
+     "`na` – na (PART) ‖ `enam` – enad (PRON; Case=Acc|Gender=Masc|Number=Sing) ‖ `kṛtākṛte` – kṛtākṛta (NOUN; Case=Nom|Gender=Neut|Number=Dual) ‖ "
+     "`tapataḥ` – tap (VERB; Mood=Ind|Number=Dual|Person=3|Tense=Pres)"),
+]}
+
+
+def bau_add(rows):
+    """The restored clauses put in after their label; labels go on (o … z, za …)."""
+    words, out = {r[0]: r[2] for r in rows}, []
+    for r in rows:
+        out.append(r)
+        for i, (x, w) in enumerate(BAU_ADD.get(r[0], []), LETTERS.index(r[0][-1]) + 1):
+            m = re.search(r"@([\d.]+[a-z]):(.*)$", w)
+            if m:
+                src = words[m.group(1)]
+                w = w[:m.start()] + src[src.index(m.group(2)):]
+            out.append((r[0][:-1] + (LETTERS[i] if i < 26 else "z" + LETTERS[i - 26]), x, w))
+    return out
+
+
 def convert_bau():
     """gretil_bau.tsv + a report of what each source has and the other lacks (stderr)."""
     secs, loose = bau_sections()
@@ -714,9 +762,10 @@ def convert_bau():
                 report.append(f"GRETIL only {cl[own[i - run]][0]}: …{a[max(0, i - run - 8):i - run]}[{a[i - run:i]}]{a[i:i + 8]}…")
             run = 0
         out += [(lab, x, " ‖ ".join(words.get(ci, []))) for ci, (lab, x) in enumerate(cl)]
+    out = bau_add(out)
     _write_tsv(os.path.join(SRC, "GRETIL", "gretil_bau.tsv"), out,
                "Bṛhadāraṇyaka Upaniṣad (Kāṇva recension), GRETIL TEI (CC BY-NC-SA 4.0): the bold root text inside Śaṅkara's commentary, split at its "
-               "daṇḍas. label = adhyāya.brāhmaṇa.section + clause. words = DCS's analysis (Hellwig, CC BY 4.0), aligned by script: `form` – lemma (UPOS; features).")
+               "daṇḍas (4.4.22o–zd restored: BAU_ADD). label = adhyāya.brāhmaṇa.section + clause. words = DCS's analysis (Hellwig, CC BY 4.0), aligned by script: `form` – lemma (UPOS; features).")
     print("\n".join(report), file=sys.stderr)
     print("loose bold passages left out: " + " ¦ ".join(x[:90] for x in loose), file=sys.stderr)
     return len(out)
