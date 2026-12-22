@@ -119,7 +119,14 @@ the transliterated title + `־וּת` (Inana's Descent's `לַגָּרוּת`, �
 | 15 | *šag₄ kuš₂-u₃* | לייגע את הלב | D22; I92 | canon NI |
 | 15 | *di kud* | לדון דין | D22; I93 | canon; 2026-11-09 harmonization |
 | 15 | *ka-aš bar* | להכריע הכרעה | D22; I94 | canon |
-| (I) | *umuš ki ĝa₂-ĝa₂*, *ḫi-li nam-munus-e-ne*, I96–I106 | Part 7 | I95–I106 | the me Enki had not given – fixed by the Part 7 drafter (proposals: *umuš* `תבונה`, *ḫi-li* `חן`, *nam-munus* `נשיות`) |
+| 16 | *umuš ki ĝa₂-ĝa₂* | לייסד תבונה | I95 | *umuš* `תבונה` (canon); *ki ĝar* `ייסד` (the Bilgameš poems) – the *me* Enki had not given (I95–I106) |
+| 16 | *ḫi-li nam-munus-e-ne* | חן נשיות הנשים | I95 | *ḫi-li* `חן` (canon); *nam-munus* `נשיות` (Ur-Namma; creation corpus) |
+| 16 | *[…] me šu du₇* | […] הַ־מֶה שהושלמו ביד | I96 | *šu du₇* `ביד השלים` (canon; = A16) |
+| 16 | *[…] E tur-tur* / *[…] KU maḫ* | […] … הקטנים־הקטנים / […] … נשגב | I97–I98 | broken |
+| 16 | *tigi kug li-li-is₃ kug ub₃ me-ze₂ {kuš}a₂-la₂* | תִּגִי טהור, לִילִיס טהור, תֹּף־אוּבּ, תוף־המֶזֶה, תוף־האָלָא | I99 | canon (`הַתִּגִי`, `לִילִיס`, `תֹּף־אוּבּ`, `תוף־האָלָא`); *me-ze₂* new |
+| 16 | *[…] kug an-na* | […] הטהור של אַן | I100–I105 | |
+| 16 | *a-na me-a-bi kaš ba-ni-sur-re* | כל אשר ישנו – \*שֵׁכָר נוטף\* | I106 | *sur* "drip" uncertain |
+| – | *X ba-e-de₆* (the unloading) | `X – הבאת.` | I1–I106 | *de₆* `הֵבִיא` (EWO); `⟨הבאת⟩` / `[הבאת]` by copy |
 
 ### Refrains and fixed strings (copy letter for letter; brackets follow each copy)
 - **Enki gives (D):** *kug {d}inana-ra dumu-ĝu₁₀-ur₂ ga-na-ab-šum₂ ba-ra-X* = `לאִינַנָּה הטהורה, לבתי – אתנה לה! בַּל …`;
@@ -240,6 +247,51 @@ the transliterated title + `־וּת` (Inana's Descent's `לַגָּרוּת`, �
 - **ETCSL's English** adds "gate" (C11), "wine" for *kurun₂* (C28), "spoken" for *taḫ* "add" (H12, H15, H18), a
   causative for the monsters' seizing (H28), questions where the Sumerian has none (H24); it reads *amalu* as "cultic
   prostitute" – each noted at its line.
+
+## Part 7 (IE H131–I142)
+
+### Progress
+- IE H131–I142 drafted (272 entries; 2026-12-22): the fourth to seventh stations (H131–H217), the arrival at the Gate
+  of Joy and the feast (H218–H256), Enki's last question (H257–H266), the unloading (I1–I94), the *me* Enki had not
+  given (I95–I108), the naming of the places (I115–I125) and the blessing (I126–I142); nine `## ` sections. The whole
+  text is now drafted.
+- Three review passes: (a) fidelity – the new lines against the transliteration and our parse (*ḫe₂-* + ḫamṭu in I142
+  affirmative, `אכן הוסיף`, against ETCSL's "may"; *-ra* in H178 `ל־`, not ETCSL's "from"); (b) consistency – every
+  station line copied from H1–H34 (brackets per copy), I1–I94 and E1–E36 checked by script item by item against the
+  first lists of D and F (all identical), the identical-source report of `verify` read (H224 `משיבה לה` – to Ninšubur –
+  is the one justified difference); (c) Hebrew read aloud.
+- `myth_tools.py verify IE`: 0 problems, no undrafted entries; `check_bible_quotes.py`: 0 problems.
+
+### Open decisions
+13. **I120, I122, I124** *ki … -a* "the place where": written `המקום שֶׁבּוֹ` (vocalized), which the gates read as
+    `אשר בו` (the 2026-11-15 licence) – the unvocalized `שבו` trips the `שוב` gate (reported, not written around).
+14. **H220, H225, H249** *ud-da*: `היום` in the two speeches, `ביום (ההוא)` in the narrator's line (H249) – one
+    Sumerian word, two Hebrew by context.
+15. **H252** *tul₂* = `בריכה` (`באר` is *pu₂*'s, `בור` reserved); **H255** *dag?* `מדור?`; **I118** (the trader) and
+    **I121** (the second place-name) uncertain, in asterisks; **I129–I130** the speaker (ETCSL: Inana) is not in the
+    remains.
+16. **I142** *ḫe₂-en-taḫ … na-an-ni-ib-gi₄*: read as affirmative (`אכן הוסיף … אכן השיב`) – Eridug loses nothing –
+    where ETCSL has a wish for the first verb.
+17. **H143 / H164** *en-nu-uĝ₃ unug-ga* `משמר אוּרוּךְ` (the canon's *en-nu-uĝ₃* `משמר`), ETCSL "the guardians of Unug".
+
+### Proposals for the corpus renderings
+- The rows of group 16 and the unloading refrain `X – הבאת.` (above). Names: Surungal `סוּרוּנְגַּל` (*{id₂}* not
+  translated), Ganzer `גַּנְזֵר` (= Inana's Descent), the Gate of Joy *abula niĝ₂-ul-la* `שער הצהלה` (*ul* `צהלה`,
+  canon), the White Quay `הרציף הלבן`, the Lapis Quay `רציף הסַפִּיר`. Terms: *šaĝan-la₂* `סוחר`, *giĝ₄* `שקל`, *šika*
+  `חרס`, *urud* `נחושת` (Enmerkar), *tul₂* `בריכה`, *bur* (bowl) `קערה`, *šem₃* `תוף־השֵׁם`, *me-ze₂* `תוף־המֶזֶה`, *ma₂-gur₈*
+  `ספינת־המַגּוּר` (canon), *ezen* `חג`, *zal* `בילה`, *til₃* `חי`, *ab-ba* `זקן`, *bur-šu-um* `קשישה`, *di₄-di₄-la₂*
+  `קטנטנים`.
+
+### Key findings
+- **The *me* reach the city and are distributed:** the old men get "wearying the heart", the old women "taking counsel",
+  the young men "the arm of the weapon", the children "a glad heart" (H231–H234) – the list of D becomes the life of
+  Unug; the king feasts, slaughters and drums (H243–H246) and the lands proclaim Inana's greatness.
+- **She brought more than she got** (I95–I106: womanly charm, the temple drums, "whatever there is"), names the places
+  of the voyage (a mocked cheating trader, the White and the Lapis Quay), and Enki, swearing again "by my arm, by my
+  Abzu", accepts – while the blessing ends by saying that Eridug too "has indeed been restored to its place": the
+  transfer of civilisation is no loss.
+- **The Bible:** only Exod 24:10 (*za-gin₃* `סַפִּיר`, I125) added; `נחושת` for *urud* is the corpus's word, not an echo
+  of Gen 4:22.
 
 ## Parallels index
 

@@ -133,3 +133,6 @@ The *me* table (15 groups, ≈ 95 items) and the refrains of `2-אינאנה-ו�
 licensed by *{d}uraš* (Uraš `אוּרַשׁ`). Splits for the lead: *ten* `צינן` (the Flood Story `מכבה־אש`), *sig₉* `הושיב`
 (Enki and Ninmaḫ `הטיל`). The `ערוה` gate's plene forms are T4's open decision 9 (the proverbs' precedent *gal₄-la*
 `ערוה` stands).
+
+### 5.7 Part 7 – T4, IE H131–I142 (merged 2026-12-22)
+Group 16 of the *me* table (the *me* Enki had not given) and the unloading refrain `X – הבאת.` are binding; *tul₂* `בריכה`; T4's open decisions 13–17 go to the reviewer.
