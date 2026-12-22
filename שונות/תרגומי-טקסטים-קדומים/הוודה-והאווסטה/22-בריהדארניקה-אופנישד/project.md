@@ -31,6 +31,9 @@ some 25 sections twice: GRETIL prints them in verse markup as well.) The three k
 - **DCS** (Hellwig, CC BY 4.0) has the whole text too, with a lemma and morphology per word: `convert_bau` aligns it to GRETIL's clauses by
   characters and fills the words column. The alignment is also the check for missing sentences: **neither source lacks a sentence of the other**. DCS misses
   the second half-verse of 2.2.3 and *bhagoḥ* (2.4.2, 4.5.3), and doubles 1.5.3c and 3.9.28m–n; single letters differ (`BAU_NOTES` in the tool; the notes).
+- **TITUS** (both recensions; its terms forbid republication: read locally, never copied) was compared by script, word by word: 19 of the 2,691 clauses have a word it lacks, nearly all spelling or
+  division. Two places where GRETIL's "Kāṇva" text prints the **Mādhyandina** reading: 4.3.1b (*sam enena vadiṣye* for *sa mene na vadiṣye*) and the lineage 4.6.3 (no Pārāśaryāyaṇa between Ghṛtakauśika and
+  Pārāśarya). TITUS's Kāṇva text lacks 3.9.15.
 - Compared with Hume 1921 section by section by the translators and reviewers.
 
 ## Decisions (the coordinator)
