@@ -7,7 +7,7 @@ lead; only what the user alone can decide is listed here.
 1. **Approved by the user on 2026-12-19** (in the Round 9 session, relayed by its orchestrator and checked in its transcript):
    run 6 (UP2, the Bṛhadāraṇyaka whole) – back in this round; and Round 8's run 6 (AVS1, the Yasna's Young Avestan
    chapters) – taken in this round as an extra run 7 if the ranges allow, otherwise first in Round 11. The Chāndogya
-   (Round 11's UP3) still waits for your approval.
+   (Round 11's UP3): **approved by the user on 2026-12-22**, to be translated whole.
 
 ## Run 1 (the Rigveda, Book 4) – none for you
 Its open readings (4.1.9a, 4.1.11a, 4.3.3d, 4.5 …, 4.57's *śúnāsīrau*) are settled by the lead as drafted, with the
@@ -24,3 +24,7 @@ Its open readings stand as drafted, each marked `?` with the alternatives in the
 1. The Hittite word for prayer, *arkuwar*, is `טענה` ("plea, case") in every line, because the king argues his case before
    the gods as in court; `תפילה` appears only in the corpus's name.
 2. Tegarama takes its biblical form `תֹּגַרְמָה` (Gen 10:3): the identification is probable, not certain; a note says so.
+
+## Run 5 (the Old Babylonian hymns and prayers) – one wish, nothing blocked
+The diviner's long prayer YOS 11 23 (142 lines) rests on our own reading: SEAL has no English for it. If you can reach a copy
+of Ivan Starr, *The Rituals of the Diviner* (1983), in a library for instance, the lines should be compared with it.
