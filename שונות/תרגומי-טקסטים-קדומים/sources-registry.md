@@ -198,6 +198,7 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 | `TLHdig/CTH-321/` | The Illuyanka myth, KBo 3.7 etc., from TLHdig 0.3 (Zenodo 10.5281/zenodo.20328284, **CC BY 4.0**); the 74 MB zip is git-ignored (recipe in `fetch-recipes.tsv`), the CTH 321 files committed. The Hittite run (run 6) uses the same zip. |
 | `VedaWeb/rv_1.032--zurich.tsv` | Rigveda 1.32, the Zurich text and morphology layer (**CC BY 4.0**), extracted by `dossier_tools.py rvtsv` from VedaWeb's `rv_book_01.tei` (ignored: `VedaWeb/*.tei`). |
 | `VedaWeb/rv_2.001…043--zurich.tsv` | The whole of Rigveda Book 2, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert` from `rv_book_02.tei` (Round 8 run 3; 1,694 pādas – the converter now reads pādas `a`–`j`). |
+| `VedaWeb/rv_4.001…058--zurich.tsv` | The whole of Rigveda Book 4, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert RV4` from `rv_book_04.tei` (Round 10 run 1; 2,247 pādas = the TEI's `_zur_` lines). |
 | `VedaWeb/rv_3.001…062--zurich.tsv` | The whole of Rigveda Book 3, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert RV3` from `rv_book_03.tei` (Round 9 run 1; 2,357 pādas = the TEI's `_zur_` lines). |
 | `VedaWeb/rv_7.001…104--zurich.tsv` | The whole of Rigveda Book 7, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert` from `rv_book_07.tei` (Round 7 run 1). |
 | `Bugge-1867--Saemundar-Edda/hymis.html` | *Hýmiskviða* from Bugge 1867 (PD), `etext.old.no`. |
@@ -266,7 +267,7 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
   analyses with Bartholomae's lemmas).
 - **Dictionaries** (`sources/Sanskrit-lexicon--csl-orig/`): Monier-Williams and Grassmann from csl-orig on GitHub raw (the
   Cologne site answers 403); ignored, per word.
-- **Rank 3** (`sources/Jamison--Rigveda-commentary/`, ©, ignored): Jamison's online commentary (2026-09 version), PDFs + **Book II** (`II-9-25-26.pdf` / `.txt`) added in Round 8 run 3. **Book III** (`III-9-25-26.pdf` / `.txt`) fetched in Round 9 run 1 (2026-11-15); **since December 2026 the site answers scripted requests with a CrowdSec bot challenge** (a fresh VM cannot restore the PDFs: not worked around – the later parts of Book 3 were checked with `tr` and the dictionaries only).
+- **Rank 3** (`sources/Jamison--Rigveda-commentary/`, ©, ignored): Jamison's online commentary (2026-09 version), PDFs + **Book II** (`II-9-25-26.pdf` / `.txt`) added in Round 8 run 3. **Book III** (`III-9-25-26.pdf` / `.txt`) fetched in Round 9 run 1 (2026-11-15); **since December 2026 the site answers scripted requests with a CrowdSec bot challenge** (a fresh VM cannot restore the PDFs: not worked around – the later parts of Book 3 were checked with `tr` and the dictionaries only). **Book IV** (`IV-9-25-26.pdf` / `.txt`) came on 2026-12-20 from the user's Google Drive (folder `perush-jamison`, via the Drive connector: `download_file_content`) – the way to restore it on a fresh VM; the other books' PDFs are in the same Drive folder.
   Book 7 is complete since Round 7 run 1: `VII.1–55-9-25-26.pdf` / `.txt` added (2026-11-09; recipe + manifest items).
   text; (`sources/Archive-org--PD-translations/`, ignored): Eggeling SBE 12, Keith HOS 25, Darmesteter SBE 4, Hume 1921,
   Ganguli vols. 2–3, Bartholomae 1904 (OCR text).
@@ -349,6 +350,9 @@ bibliography ids resolve at `/api/bibliography/<id>` (RN262 = Westenholz 1997, R
 | `_records-only--Elephantine/` | Kraeling 1953 (the Brooklyn papyri, TAD B3: lending-only), Porten–Yardeni TAD and Lindenberger 1983 (©), TAD A4.6 (DEAPS only). |
 
 Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_objects?search[text_string]=…`; CAL (`cal.huc.edu`) answered. Sachau 1911 (`aramischepapyr02sachuoft`, plates) was not needed.
+
+### 4.4ac The Sumerian myths of the gods (`מיתוסים-שומריים/`; Round 10 run 2, 2026-12-21)
+- **`ETCSL/1.6.2--Lugal-e/`, `1.6.1--Angim/`, `1.3.1--Inana-and-Enki/`, `1.2.1--Enlil-and-Ninlil/`, `1.2.2--Enlil-and-Sud/`** (2026-12-21; CC BY-NC-SA, committed): c- and t-XML from the local OTA 2518 zip, converted with `tools/etcsl2md.py`; base texts (rank 1) of the three projects (1,859 composite entries). **No ORACC copy**: ORACC fails TLS from the cloud and `epsd2-literary.zip` is not local – the gates are licensed by ETCSL's own TEI lemmas (`myth_tools.py`), and every verbal analysis is ours. Records only (©, not reachable): van Dijk 1983 (Lugal-e), Cooper 1978 (Angim), Seminara 2001, Farber-Flügge 1973 (Inana and Enki), Behrens 1978 (Enlil and Ninlil), Civil 1983 (Sud).
 
 ## 9. Paid sources
 

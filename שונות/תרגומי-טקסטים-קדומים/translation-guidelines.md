@@ -265,15 +265,15 @@ claude-code-remote MCP); a child has the full tool set, its own sub-agents (nest
 its parent and re-title itself (the smoke test of 2026-10-23, `history.md`).
 - **The parent** (the session the user started; title `Round<N>: <what>`):
   1. at its start: `../../claude/quota-related-instructions.ts`, then `branches.py start-round <N>` (resuming:
-     `branches.py checkout translation-round-<N>`);
+     `branches.py checkout translation-round-<N>`), then **the watchdog** (below);
   2. before each child: **the gate** (§5.1). In range A one child at a time; in range B up to `agents` children at
      once - runs in different corpora that share no open renderings - or fewer children with a larger share each;
   3. `branches.py new-child translation-round-<N>-run-<M>`, then `create_session` with `source_url:
      https://github.com/gilad-bendor/perush`, `source_revision: <the child's branch>` (**without them the child has no
-     checkout**), `model`, a title `Round<N>/Run<M>: <texts>`, and the prompt built from
+     checkout**), no `model` (it is inherited: "Model and effort" below), a title `Round<N>/Run<M>: <texts>`, and the prompt built from
      [`reports/child-prompt-template.md`](reports/child-prompt-template.md) (report path, branches, agents share);
-  4. **end the turn with a wake-up scheduled - always**: a safety-net `send_later` about 60 minutes ahead inside a
-     range, at the next range's start outside one. Never wait in a script (a foreground command stops at 10 minutes,
+  4. **end the turn with a wake-up ahead - always**: the watchdog's tasks are that wake-up, inside a range and at the
+     next one's start; a `send_later` is only for an earlier check, never the only wake-up. Never wait in a script (a foreground command stops at 10 minutes,
      a background one at 2 hours, a VM reboot kills both; messages and scheduled wake-ups survive);
   5. on each wake-up (a child's `RUN DONE` / `RUN PAUSED` / `RUN STOPPED` / `BLOCKED:` message, a check-in, or a notice
      that a child's turn failed): `branches.py sync`; `python3 -I tools/child_report.py reports/round-<N>/run-<M>.md`;
@@ -287,30 +287,46 @@ its parent and re-title itself (the smoke test of 2026-10-23, `history.md`).
      message to the user: the results, `questions-for-user.md`, and the next round's session (step 7);
   7. **then it launches the next round** (the user, 2026-11-03: "once that is done – launch a new session for the next
      round, and so on"): only after the squash commit is on `main`, `create_session` with `source_url:
-     https://github.com/gilad-bendor/perush`, `source_revision: main`, `model: claude-opus-5-5`, the title
+     https://github.com/gilad-bendor/perush`, `source_revision: main`, no `model` (inherited), the title
      `Round<N+1>: <what>` and the prompt `ancient-translations: orchestrate Round <N+1>` (the new session reads its
      plan from `main`: `curated-translation-candidates.md` for Rounds 6–7, `translation-program.md` for Rounds 8–27).
-     The new session is a top session: it starts its branch at once (`start-round`), prepares, and waits for the next
-     range with its own `send_later` (§5.1) – the chain never works outside the ranges. It runs only what the user
+     Before launching it, delete this round's watchdog tasks. The new session is a top session: it starts its branch at
+     once (`start-round`), creates its own watchdog, prepares, and waits for the next range (§5.1) – the chain never works outside the ranges. It runs only what the user
      has approved: a run whose plan waits for the user's approval (a very long text, an open question in
      `reports/program-2026-11--for-approval.md`) is skipped and listed in its `questions-for-user.md`, and the round
      goes on with the rest. **The chain stops** (no new session; the message to the user says why) when there is no
      next round in the plans, when no run of the next round is approved, or when the user has said to stop.
+- **The watchdog: repeating wake-ups that survive a limit** (the user, 2026-12-22). A limit stops the whole account, and
+  a one-time wake-up (`send_later`) that fires during it is lost: its turn fails, and it never fires again. So on
+  2026-12-21 every session's safety net was spent at 01:00–01:32 UTC, the limit reset at 03:00, and nothing woke anyone
+  for the range's last four hours. A **repeating** task is not used up by a failed firing: the next one comes an hour later.
+  - The top session (the round's parent; or a session the user started for a single run) creates three tasks at its
+    start, with `create_trigger` (no `persistent_session_id`: they wake this session), all named `Round<N> watchdog`:
+    `CRON_TZ=Asia/Jerusalem 25 15-23 * * 5` and `CRON_TZ=Asia/Jerusalem 25 0-16 * * 6` (range A), and
+    `CRON_TZ=Asia/Jerusalem 25 0-9 * * 1` (range B). They cover the ranges of the whole year; the gate decides at each
+    firing. For work the user allows outside the ranges: one more task, `25 * * * *`, deleted when that work ends.
+  - The prompt says: run the gate; on `WAIT`, end the turn; on `GO`, do step 5 for every child – **resume each one whose
+    turn failed on a limit** (`list_sessions` with `children: true`: `failed`, or idle without a report), up to `agents`,
+    and start the next run if a slot is free; if all work normally, end the turn in one line, with no commit.
+  - Children create no watchdog: the parent's covers them. A child's own `send_later` stays a convenience.
+  - **Delete the tasks** (`list_triggers`, by name; `delete_trigger`) when the round is done, and before the next round's
+    session is launched. A session that takes over a round from another one first deletes the old session's.
 - **Pausing and resuming - the parent holds the slots.** A gate's `WAIT`:
-  - **inside the same range** (a 5-hour reset): the session schedules its own `send_later` at the printed time;
+  - **inside the same range** (a 5-hour reset): the session schedules its own `send_later` a few minutes after the printed time;
   - **into another range**: a child pushes, sends its parent `RUN PAUSED – <title> – resume at <time> – <what is
     next>`, and ends its turn **without** a wake-up of its own - the next range may allow fewer agents (three runs
     paused at the end of range B, but range A allows one). The parent, woken at the range's start, runs the gate and
     resumes up to `agents` children with `send_message` (`RESUME – run the gate, then go on`), the most advanced run
-    first. The top session (the parent; or a session the user started for a single run) schedules its own
-    `send_later` at the next range's start;
-  - a child whose turn failed on a limit is resumed by the parent in the next range like a paused one.
+    first. The top session is woken in the next range by its watchdog;
+  - a child whose turn failed on a limit is resumed by the parent at the watchdog's first `GO` after the reset – in the
+    same range if there is time left in it.
 - **Titles show the place in the hierarchy** (the user, 2026-10-23): `Round4: <what>`, `Round4/Run2: <texts>`,
   `Round4/Run2/Sub1: <task>`; on finishing, `Done` becomes the last path segment (`set_session_title`):
   `Round4/Run3/Done: <texts>`, `Round4/Done: <what>`, `Round4/Run2/Sub1/Done: <task>`.
-- **Model and effort** (the user, 2026-10-23): sessions run **Opus 5.5 at "high" effort** – pass `model: claude-opus-5-5`
-  to `create_session` (the effort is inherited from the environment: "high"). A parent may choose a cheaper model when
-  it judges it good enough – e.g. Sonnet 5.5 for mechanical work (applying a decided table, downloading and converting
+- **Model and effort** (the user, 2026-10-23; revised 2026-12-22): sessions run on **Opus at "high" effort, in the version
+  the user started the round with**: leave `model` out of `create_session` and of a sub-agent, and it is inherited (the
+  effort too, from the environment). Never write a version number into a prompt or these files. A parent may choose a
+  cheaper model when it judges it good enough – `model: sonnet`, the family name, for mechanical work (applying a decided table, downloading and converting
   sources, a survey) – and says so in the child's prompt and its own report. The same for a sub-agent's `model`;
   translation itself (drafting, review passes) stays on Opus.
 - **Any session may launch a sub-session instead of a sub-agent** when the task is heavy enough (a whole text, a whole
@@ -420,6 +436,9 @@ Each rule was learned the hard way on a real run; the run is named in brackets, 
 **The Rigveda, Book 3, whole** [Round 9 run 1]
 - **A translator restarted on another's saved drafts must treat them as its own drafts, and check every citation against a source on disk**: the stopped translator's 11 hymns carried ≈ 95 Jamison attributions on a VM without the commentary (wordings from memory) – all removed. When a rank-3 source becomes unreachable mid-run (a bot challenge, here Jamison's site), say so in the translator prompt at once and keep to `tr` and the dictionaries. **A pre-set rendering is a draft until a dictionary confirms it** (√*manth* "churn" was pre-set `חבט` "beat"; ruled `חבץ` at part 3). **A tool that loads every unit for a corpus-wide search must survive a missing git-ignored base** (a fresh VM where one host is down): skip it with a note, never crash.
 
+**The Rigveda, Book 4, whole** [Round 10 run 1]
+- **A part cut to the range's end is still a part:** with 40 and 20 minutes left in range A the coordinator gave a translator half a part (4.30–4.32) and one hymn (4.33), each with a hard stop time, and committed both before pausing – range B resumed from a clean disk. **Under a weekly warning, draft before reviewing**: the last translator went before the review of the part before it, so a stop would have left the book whole in draft. **A rank-3 source a person can reach is worth asking for**: Jamison's Book IV came through the user's Drive at the parent's request (git-ignored); the later parts used it, and the consistency pass checked the earlier ones' cruxes against it (11 notes, 3 misquotations). **The reviewers' commonest fixes were collisions and splits by lemma** (≈ 60 lines over seven reviews), then words added without `( )` and intros that said more than the lines: a two-way `lexmap` (lemma → Hebrew and Hebrew → lemmas) by script at drafting cut them part by part. **A name regex must exclude the longer names that start with it** (` som(?!a \|ak)`: Soma matched the prince Somaka), and a `|` inside a table cell must be escaped.
+
 **Anzû, the Akkade legends, the OB royal epics, Idrimi** [Round 8 run 4]
 - **Texts from several portals become keys of one corpus tool through one converter to a plain line base** (`seal_base.py` → `base.tsv`: twelve SEAL / CDLI texts, three keys of `kings_tools.py`, set up in ≈ 15 minutes). **Gates inherited from an eBL corpus must be re-tested on a base without lemmas**: their licences name eBL lemmas, which a CDLI ATF never shows (É.GAL, UR.SAG, i7, ARAD, NUMUN): add the logograms and spellings, and anchor every inherited gate at both word ends (`טובל`, `בברכיך`). A translator's report of a gate bug is fixed between parts, never written around.
 
@@ -450,6 +469,8 @@ Each rule was learned the hard way on a real run; the run is named in brackets, 
 
 **The Egyptian discourses and the Late Ramesside Letters** [Round 10 run 3]
 - **Find an archive by its metadata, not by its name**: the survey's "62 letters dated Ramesses XI" were found again by downloading all 438 `bbawbriefe` records and filtering their TEI `<origDate>` (61 with text, one empty), then ordered by Černý's page in the TLA's bibliography – the concordance's titles alone would have missed them. **A composite of overlapping papyri is cut where the next one begins, line by line** (the Peasant: R until B1 1's first words; B1 by Parkinson's numbers, which the TLA keeps as "alt"; B2 only after B1 ends). **Gate false positives come in waves with a new genre**: plain letters tripped `שש` (six), `בריאה` (healthy), `האוני` (Heliopolitan), `שלחתם`, `שנביא`, `הלכתם` – fix each in the tool at the merge, so the next part writes the plain word. **A stopped sub-agent that wrote nothing is restarted, not resumed**: tell its successor to save each letter at once.
+**The Sumerian myths of the gods** [Round 10 run 2]
+- **When ORACC is unreachable, license the gates by ETCSL's own TEI lemmas** (`lemma[label]` per word, aligned to the composite by content – the shape the inherited gates already read), and say "our analysis" for every verbal chain: `myth_tools.py` set up a five-text corpus that way in ≈ 30 minutes. **With one agent at a time, chain the texts by shared vocabulary** (the two Enlil marriages, then Lugal-e, then Angim on Lugal-e's tables, then Inana and Enki) and give each later translator the earlier tables to copy; a reviewer per ≈ 550–700 lines. **A gate's homographs surface only in drafting** (`שֶׁבָּהּ` "in it", `רֶחֶם` "womb", `מְמַהֵר` "hurrying", `עֵינָהּ` "her eye" against the seized-girl gate): license each between parts, and treat every paraphrase "because the gate forbids" as a bug to fix, not a rendering.
 
 **Organizing a run** (see also §5.1)
 - **Texts drafted one after another share words through the first translator's "Proposals"**: give the run a list of the lemmas the texts share (by count per text, from the TEI), let the first translator record every shared word it fixes, and tell each later one to grep the earlier files and follow them unless it proposes otherwise. Copy a formula shared between texts byte for byte, and check it by script. At the end, check every shared key term by script (lemma → Hebrew, across the texts) before merging. [creation 5–7]
@@ -715,6 +736,7 @@ A table: Akkadian lemma (eBL id) | chosen Hebrew | alternatives rejected | reaso
 - **Imperial Aramaic (`ארמית-מיב/renderings.md`, 2026-12-19; Round 9 run 6; the first Aramaic corpus):** a cousin language – the cognate wherever the meaning matches; YHW `יָהוּ` ★ (never the Tetragrammaton; Ahiqar's `יהוה` is the jussive "let there be"); *ʾlh šmyʾ* `אֱלֹהֵי הַשָּׁמַיִם`, plural *ʾlhyʾ* `הָאֵלִים` (`אֱלֹהִים` never); Yeb `יֵב` ★, Syene `סְוֵן` ★, Khnum `חְנוּם` ★; *ʾgwr* `מִקְדָּשׁ` (gated; `הֵיכָל` stays *hykl*'s), *mdbḥ* `מִזְבֵּחַ`, *mnḥh / lbwnh / ʿlwh* their cognates (gated); *ḥṭr* `חֹטֶר` (`שֵׁבֶט` never: Prov 13:24 is the apparatus's; a cross-language split with Akk. *perʾu* `חֹטֶר`, for the lead); *spr* `סוֹפֵר` / `סֵפֶר`; *ʿzqh* `עִזְקָה` ★ (`חוֹתָם` is the Egyptian loan's); *ʿṭh* `עֵצָה`; *šlyṭ* `שַׁלִּיט`; *ʿlm* `עוֹלָם`; *śnʾ* `שָׂנֵא` (the divorce clause, Deut 24:3); *mhr* `מֹהַר` ★; *ʾbgrn* `קְנָס`; *grh* `תָּבַע`, *dyn wdbb* `דִּין וְרִיב`; *tʾrʿ* `שַׁעַר`, *bb* `פֶּתַח`; *šyzb* `חִלֵּץ`; *ḥwh* `חִוָּה`; *rḥm* "love" `אָהַב` (`רִחֵם` a false friend), *ʿbd* "do" `עָשָׂה`, *plḥ* "serve" `עָבַד`, *bʾyš* `רַע` (not `בָּאַשׁ`), *ʿnwh* "poverty" (not "humility"); `בַּר` → `בֶּן` always; the Persian kings by their biblical forms. The deed and letter formulas are fixed strings (renderings §4).
 - **The Upaniṣads and AB 7–8 (`הוודה-והאווסטה/renderings.md` §5.8, §11.36–§11.44, 2026-12-19; Round 9 run 3; projects 11–20 beside the Kaṭha):** *ātmán* `נֶפֶשׁ` (feminine: the creating self takes feminine verbs), *bráhman* `נֹסַח` (the Kaṭha's decision, noted at each text's first occurrence), *brahmā* `בְּרַהְמָא`, *prāṇa* `נשימה`, the faculties `מחשבה` / `דיבור` / `ראייה` / `שמיעה`, *upa-√ās* `סגד ל־X כ־Y`, *ya evaṃ veda* `מי שיודע כך`, *deva* `הָאֵל`, *īśa* `השליט` (never `ה'`), *śiva* `המיטיב`, *māyā* `תחבולה`, *-maya* `העשוי מ־`, *ānanda* `עונג`, *śloka* `בית`, the present of √*bhū* `נעשה`; AB: *abhiṣeka* `יציקה` (the root משח and `מָשִׁיחַ` never: 1 Sam 10:1 `וַיִּצֹק` in the apparatus), *bráhman* / *kṣatra* `הנֹּסַח והשלטון`, *purohita* `המועמד־בראש`, *prāyaścitti* `תיקון` (כפר never).
 - **The Egyptian discourses and the Late Ramesside Letters (`חכמה-ובריאה-במצרים/renderings.md` §15, 2026-12-22; Round 10 run 3):** sḫ.tj `הַכַּפְרִי` (never `אִכָּר`, Sum. *engar*'s loanword, nor `אִישׁ שָׂדֶה`, Gen 25:27); Nn-nswt `חָנֵס` [cognate, Isa 30:4]; (j)m.j-rʾ-pr-wr `רַב־הַבַּיִת`; spr `עָתַר`; tḫ `מִשְׁקֹלֶת`, ḫꜣy `אֲנָךְ` (Amos 7:7 in the apparatus); grg `כָּזָב`; hnw `הִין` [cognate: loanword, gated]; the ba `הַבָּא` ★ (never `נֶפֶשׁ`); bꜥḥ "reek" `הִבְאִישׁ` (Ex 5:21); Ipuwer's refrains fixed; `אֵיכָה`, `תַּחַת הַשֶּׁמֶשׁ`, `מַכּוֹת` / `נֶגֶף` and the plague names never (the Exodus reading of Ipuwer stays in the apparatus as rejected); the letters' formulas (`בחיים, שלום, בריאות, בחסד אמון־רַא, מלך הָאֵלִים.`, the prayer for life and old age, `טובה בריאותך.`), pꜣ ḫr `הַקֶּבֶר` (the institution), Pꜣ-nḥsj `פָּנֶחְסִי` [cognate of `פִּינְחָס`].
+- **The Sumerian myths of the gods (`מיתוסים-שומריים/renderings.md`, 2026-12-21/22; Round 10 run 2):** the school canon's renderings bind it whole; Ninurta `נִינוּרְתָּה`, Asag `אַסַג` (GEN's `אֲסַכּוּ`: a split for the lead), Šar-ur `שָׁרוּר`, Ninmaḫ / Ninḫursaĝa, Isimud `אִיסִימוּד`, Sud `סוּד` ★, Mullil `מוּלִּיל` (Enlil's Emesal name); *idigna* `חִדֶּקֶל` [cognate], *kur* `הָהָר` (netherworld `הָאָרֶץ`), *ḫur-saĝ* `רֶכֶס`, *ma₂ an-na* `סְפִינַת הַשָּׁמַיִם`, *kurun* `סובא`, *esi* `אֶבֶן־הָהָבְנִים` (diorite; Gudea's Hebrew kept), *uzug₃* `טָמֵא` (gated), *niĝ₂-de₂-a* `מַתְּנוֹת־הַכְּלוּלוֹת`, *ĝiš₃ dug₄* `בָּעַל`, the stones' decree `– כך יהי לו!`; Lugal-e's ≈ 50 stones, the 15 judgement formulas and the eleven trophies, and Inana and Enki's ≈ 100 *me* are fixed tables in the projects. Never in a line: `רהב`, `לויתן`, `תנין`, `גער`, `ענה` (Piel), `נבלה`, `גרש`, `מוהר`, `ארש`, `מלאך`, `נביא`; gated: `מבול` (*a-ma-ru*), `חדקל`, `פרת`, `גורל` (*nam*), `שכור` (*kaš*). Splits for the lead: Asag; *bur₁₂* `עקר` / Lugalbanda's `תלש`; *ten* `צינן` / the Flood Story's `מכבה־אש`; *sig₉* `הושיב` / Enki and Ninmaḫ's `הטיל`; the drums *a₂-la₂*, *šem₃* (canon / laments).
 - (Add more as they arise.)
 
 ### 6.8 Uncertainty and damage: notation

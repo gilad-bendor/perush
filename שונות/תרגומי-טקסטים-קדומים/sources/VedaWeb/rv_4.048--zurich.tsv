@@ -1,0 +1,23 @@
+# Rigveda 4.48 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_04.tei.
+1a	vihí hótrā ávītāḥ-	`vihí` – √vī- (root; SG.2.IMP.PRS.ACT) ‖ `hótrāḥ` – hótrā- (nominal stem; ACC.F.PL) ‖ `ávītāḥ` – ávīta- (nominal stem; ACC.F.PL)
+1b	vípo ná rā́yo aryáḥ	`vípaḥ` – víp- (nominal stem; ACC.F.PL) ‖ `ná` – ná (invariable) ‖ `rā́yaḥ` – rayí- ~ rāy- (nominal stem; ACC.M.PL) ‖ `aryáḥ` – arí- (nominal stem; GEN.M.SG)
+1c	vā́yav ā́ candréṇa ráthena	`vā́yo` – vāyú- (nominal stem; VOC.M.SG) ‖ `ā́` – ā́ (invariable; LP) ‖ `candréṇa` – candrá- (nominal stem; INS.M.SG) ‖ `ráthena` – rátha- (nominal stem; INS.M.SG)
+1d	yāhí sutásya pītáye	`yāhí` – √yā- 1 (root; SG.2.IMP.PRS.ACT) ‖ `sutásya` – √su- (root; GEN.M.SG.PTCP-ta) ‖ `pītáye` – pītí- (nominal stem; DAT.F.SG)
+2a	niryuvāṇó áśastīr	`niryuvāṇáḥ` – √yu- 1 (root; NOM.M.SG.PRS.MED.PTCP.LP) ‖ `áśastīḥ` – áśasti- (nominal stem; ACC.F.PL)
+2b	niyútvām̐ índrasārathiḥ	`niyútvān` – niyútvant- (nominal stem; NOM.M.SG) ‖ `índrasārathiḥ` – índrasārathi- (nominal stem; NOM.M.SG)
+2c	vā́yav ā́ candréṇa ráthena	`vā́yo` – vāyú- (nominal stem; VOC.M.SG) ‖ `ā́` – ā́ (invariable; LP) ‖ `candréṇa` – candrá- (nominal stem; INS.M.SG) ‖ `ráthena` – rátha- (nominal stem; INS.M.SG)
+2d	yāhí sutásya pītáye	`yāhí` – √yā- 1 (root; SG.2.IMP.PRS.ACT) ‖ `sutásya` – √su- (root; GEN.M.SG.PTCP-ta) ‖ `pītáye` – pītí- (nominal stem; DAT.F.SG)
+3a	ánu kr̥ṣṇé vásudhitī	`ánu` – ánu (invariable; LP) ‖ `kr̥ṣṇé` – kr̥ṣṇá- (nominal stem; NOM.F.DU) ‖ `vásudhitī` – vásudhiti- (nominal stem; NOM.F.DU)
+3b	yemā́te viśvápeśasā	`yemā́te` – √yam- (root; DU.3.IND.PRF.MED) ‖ `viśvápeśasā` – viśvápeśas- (nominal stem; NOM.F.DU)
+3c	vā́yav ā́ candréṇa ráthena	`vā́yo` – vāyú- (nominal stem; VOC.M.SG) ‖ `ā́` – ā́ (invariable; LP) ‖ `candréṇa` – candrá- (nominal stem; INS.M.SG) ‖ `ráthena` – rátha- (nominal stem; INS.M.SG)
+3d	yāhí sutásya pītáye	`yāhí` – √yā- 1 (root; SG.2.IMP.PRS.ACT) ‖ `sutásya` – √su- (root; GEN.M.SG.PTCP-ta) ‖ `pītáye` – pītí- (nominal stem; DAT.F.SG)
+4a	váhantu tvā manoyújo	`váhantu` – √vah- (root; PL.3.IMP.PRS.ACT) ‖ `tvā` – tvám (pronoun; ACC.SG) ‖ `manoyújaḥ` – manoyúj- (nominal stem; NOM.M.PL)
+4b	yuktā́so navatír náva	`yuktā́saḥ` – √yuj- (root; NOM.M.PL.PTCP-ta) ‖ `navatíḥ` – navatí- (nominal stem; NOM.F.SG) ‖ `náva` – náva- 1 (nominal stem; NOM.PL)
+4c	vā́yav ā́ candréṇa ráthena	`vā́yo` – vāyú- (nominal stem; VOC.M.SG) ‖ `ā́` – ā́ (invariable; LP) ‖ `candréṇa` – candrá- (nominal stem; INS.M.SG) ‖ `ráthena` – rátha- (nominal stem; INS.M.SG)
+4d	yāhí sutásya pītáye	`yāhí` – √yā- 1 (root; SG.2.IMP.PRS.ACT) ‖ `sutásya` – √su- (root; GEN.M.SG.PTCP-ta) ‖ `pītáye` – pītí- (nominal stem; DAT.F.SG)
+5a	vā́yo śatáṃ hárīṇāṃ	`vā́yo` – vāyú- (nominal stem; VOC.M.SG) ‖ `śatám` – śatá- (nominal stem; ACC.N.SG) ‖ `hárīṇām` – hári- (nominal stem; GEN.M.PL)
+5b	yuvásva póṣyāṇām	`yuvásva` – √yu- 1 (root; SG.2.IMP.PRS.MED) ‖ `póṣyāṇām` – póṣya- (nominal stem; GEN.M.PL)
+5c	utá vā te sahasríṇo	`utá` – utá (invariable) ‖ `vā` – vā (invariable) ‖ `te` – tvám (pronoun; SG) ‖ `sahasríṇaḥ` – sahasrín- (nominal stem; NOM.M.PL)
+5d	rátha ā́ yātu pā́jasā	`ráthaḥ` – rátha- (nominal stem; NOM.M.SG) ‖ `ā́` – ā́ (invariable; LP) ‖ `yātu` – √yā- 1 (root; SG.3.IMP.PRS.ACT) ‖ `pā́jasā` – pā́jas- (nominal stem; INS.N.SG)

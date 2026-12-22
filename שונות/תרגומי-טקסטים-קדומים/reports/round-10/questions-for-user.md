@@ -8,3 +8,11 @@ lead; only what the user alone can decide is listed here.
    run 6 (UP2, the Bṛhadāraṇyaka whole) – back in this round; and Round 8's run 6 (AVS1, the Yasna's Young Avestan
    chapters) – taken in this round as an extra run 7 if the ranges allow, otherwise first in Round 11. The Chāndogya
    (Round 11's UP3) still waits for your approval.
+
+## Run 1 (the Rigveda, Book 4) – none for you
+Its open readings (4.1.9a, 4.1.11a, 4.3.3d, 4.5 …, 4.57's *śúnāsīrau*) are settled by the lead as drafted, with the
+alternatives in the notes. Jamison's Book IV, from your Drive folder, was used for the later parts and the
+consistency pass. Its note on TITUS (the ŚB / AB bases; the Avestan verifier) stands as in Round 9.
+
+## Run 2 (the Sumerian myths of the gods) – none for you
+Its uncertain readings (ENL 78–79, LUG 382 / 384 / 709, IE F23 / I142) stand as drafted, with the alternatives in the notes.

@@ -9,3 +9,4 @@
 - **Usefulness:** high: the best current discussion of the hard words, stanza by stanza (grep `X.129` etc.).
 - **Access (2026-12-18):** the site now answers scripted requests (curl) with a CrowdSec bot challenge; it is not
   worked around. A person can save the PDFs from a browser into this folder.
+- **Book IV (2026-12-20, Round 10 run 1):** `IV-9-25-26.pdf` / `.txt`, from the user's Google Drive (folder `perush-jamison`, file id 1ijWzQkTYhYcoOACROo52ptLGK9otU5go), downloaded through the Drive connector – the way to restore the PDFs while the site refuses scripts.
