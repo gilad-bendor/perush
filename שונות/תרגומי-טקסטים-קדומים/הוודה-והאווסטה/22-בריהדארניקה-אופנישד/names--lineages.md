@@ -51,3 +51,6 @@ each file (always vocalize `אָסוּרִי`, `אָסוּרָאיַנָה`, `ט
 Pautimāṣī פָּאוּטִימָאשִׁי; Kātyāyanī קָאטְיָאיַנִי; Gautamī גָּאוּטַמִי; Bhāradvājī בְּהָארַדְוָאגִ'י; Pārāśarī פָּארָאשַׁרִי; Aupasvastī אָאוּפַּסְוַסְטִי; Kauśikī קָאוּשִׁיקִי; Ālambī אָלַמְבִּי; Vaiyāghrapadī וַיְיָאגְהְרַפַּדִי; Kāṇvī קָאנְוִי; Kāpī קָאפִּי;
 Ātreyī אָטְרֵיִי; Vātsī וָאטְסִי; Vārkāruṇī וָארְקָארוּנִי; Ārtabhāgī אָרְטַבְּהָאגִי; Śauṅgī שָׁאוּנְגִי; Sāṃkṛtī סָאמְקְרִיטִי; Ālambāyanī אָלַמְבָּאיַנִי; Jāyantī גָ'איַנְטִי; Māṇḍūkāyanī מָאנְדוּקָאיַנִי (the mother; Māṇḍūkāyani of 6.5.4 is a man); Māṇḍūkī מָאנְדוּקִי;
 Śāṇḍilī שָׁאנְדִילִי; Rāthītarī רָאתִיטַרִי; Bhālukī בְּהָאלוּקִי; the two Krauñcikī-sons שני בני קְרָאוּנְצִ'יקִי; Vaidabhṛtī וַיְדַבְּהְרִיטִי; Kārśakeyī קָארְשַׁקֵיִי; Prācīnayogī פְּרָאצִ'ינַיוֹגִי; Sāñjīvī סָאנְגִ'יוִי; Prāśnī פְּרָאשְׁנִי (Āsurivāsin `היושב אצל אָסוּרִי`).
+
+**6.3.7–12, the six teachers of the mixture** (T1): Uddālaka Āruṇi ★ אוּדָּאלַקָה אָרוּנִי; Vājasaneya Yājñavalkya יָאגְ'נַוַלְקְיָה בן וָאגַ'סַנִי (as in 6.5.3); Madhuka Paiṅgya מַדְהוּקָה פַּיְנְגְיָה (Paiṅgya ★ KSU 2); Cūla Bhāgavitti צ'וּלָה בְּהָאגַוִיטִּי;
+Jānaki Āyaḥsthūṇa גָ'אנַקִי אָיַסְתוּנָה (Jānaki ★ AB 7.34); Satyakāma Jābāla ★ סַטְיַקָאמָה גָ'אבָּאלָה. **6.4.4:** Nāka Maudgalya ★ נָאקָה מָאוּדְגַּלְיָה (TU1 1.9); Kumārahārita as above.

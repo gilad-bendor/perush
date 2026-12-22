@@ -21,7 +21,7 @@ Twelve keys, one project (`22-בריהדארניקה-אופנישד/`; its `proj
 | BAU4.5-6 | 143 | 8720–9076 |
 | BAU5 | 229 | 9076–9538 |
 | BAU6.1-2 | 195 | 9538–9897 |
-| BAU6.3-5 | 259 | 9897–10700 (Hume leaves parts of 6.4 in Latin or omits them: you translate everything) |
+| BAU6.3-5 | 259 | 9897–10700 (Hume's 1921 text of 6.4 is complete) |
 
 ## 2. The base line and its analysis
 - `python3 -I -B vedic_tools.py data <KEY> [FROM [TO]] 2>/dev/null` (labels: `2.4.5a`; a bare `2.4.5` works too) shows each clause as GRETIL
