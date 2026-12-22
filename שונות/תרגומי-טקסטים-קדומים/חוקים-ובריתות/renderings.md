@@ -568,7 +568,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ירא\|יראים\|יראה\|יראות\|ייראו\|תיראו\|יראת)(?![א-ת])` | `naḫḫ\|naḫš\|na-aḫ-ḫ\|na-aḫ-š` | `ירא` only for *naḫḫ-* (= Akk. *palāḫu*); Lev 19:30 (IN F12) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נסך\|נסכים\|ניסך\|ינסך\|נוסך\|נסכו)(?![א-ת])` | `išpant\|išpand\|šipant\|šipand\|iš-pa-an\|ši-pa-an` | `נסך` only for *(i)špant-* "libate" and its vessel |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כהן\|כוהן\|כהנים\|כוהנים\|כהונה)(?![א-ת])` | `sanga\|šankunn` | `כהן` only for *LÚ SANGA* |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:הקריב\|יקריב\|מקריב\|הקריבו\|מקריבים\|קרבן\|קורבן\|קרבנות)(?![א-ת])` | `šipant\|šipand\|siskur\|sískur\|šipanz\|šippan\|\bbal\b` | `הקריב` only for *šipant-* (SISKUR = `טקס`) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:הקריב\|יקריב\|מקריב\|הקריבו\|מקריבים\|קרבן\|קורבן\|קרבנות)(?![א-ת])` | `šipant\|šipand\|siskur\|sískur\|šipanz\|šippan\|šippaz\|\bbal\b` | `הקריב` only for *šipant-* (SISKUR = `טקס`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שחט\|ישחט\|שוחט\|שחטו\|ישחטו\|שוחטים)(?![א-ת])` | `ḫukk\|ḫuek\|ḫuk-\|ḫukant\|ḫuekzi` | `שחט` only for *ḫuek-* "slaughter" |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מגפה\|מגפות)(?![א-ת])` | `úš\|ḫenkan\|ḫink` | `מגפה` only for *ÚŠ* (*ḫenkan*) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:עכבר\|עכברים)(?![א-ת])` | `péš` | `עכבר` only for *PÉŠ* (1 Sam 6:4) |
@@ -581,10 +581,10 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:לפנים)(?![א-ת])` | `karū\|karu\b\|karupat` | `לפנים` only for *karū* (F2) |
 | `(?<![א-ת])(?!ו?למחצה(?![א-ת]))ו?(?:ש\|כש)?[בלהמכ]?(?:מחץ\|ימחץ\|ימחצו\|מחצו\|מוחץ\|מחצה\|ימחצנו)(?![א-ת])` | `walḫ\|walaḫ\|walḫ=\|gul-aḫ\|gulaḫ` | `מחץ` only for *walḫ-* (`למחצה` "half" exempted 2026-11-14, Round 8 run 5) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:פיצה\|יפצה\|יפצו\|פיצוי\|פיצויים\|פצה)(?![א-ת])` | `šarnink\|šarnikz\|šar=nink` | `פיצה` only for *šarnink-* |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:בן חורין\|בת חורין\|בני חורין\|בנות חורין)(?![א-ת])` | `ellu\|elletu\|el-lum\|el-li\|el-le\|araw\|\bfrei\b` | `בן חורין` only for *ELLUM* / *arawanni-* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:בן חורין\|בת חורין\|בני חורין\|בנות חורין)(?![א-ת])` | `ellu\|elletu\|el-lum\|el-li\|el-le\|araw\|arauw\|\bfrei\b` | `בן חורין` only for *ELLUM* / *arawanni-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:חטא\|חוטא\|חוטאת\|יחטא\|חטאו\|חטאת)(?![א-ת])` | `wašt\|wašt=\|ušt[uú]l\|freveln\|sünde\|wašd\|ušd[uú]l\|wa-aš-du` | `חטא` only for *wašta-* / *waštul* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:עברה\|עבירה\|עברות)(?![א-ת])` | `ḫar[aā]t\|ḫaratar` | `עברה` only for *ḫaratar* (*ḫarātar* with ā: 2026-12-22) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שבועה\|שבועות\|נשבע\|ישבע\|יישבע\|נשבעו)(?![א-ת])` | `linga\|linki\|link\|nīš\|mamīt\|\beid\b` | `שבועה` only for *lingai-* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שבועה\|שבועות\|נשבע\|ישבע\|יישבע\|נשבעו)(?![א-ת])` | `ling[aā]\|linki\|link\|nīš\|mamīt\|\beid\b` | `שבועה` only for *lingai-* |
 
 ### H5. Formulas (machine-read; both corpora)
 | F | Composite (regex, flat) | Hebrew (regex on the unvocalized line without punctuation) | Note |

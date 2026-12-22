@@ -15,6 +15,8 @@ TLHdig 0.3 (`../../sources/TLHdig/CTH-<n>/`).
 - SH 1–119 drafted by Round 10 run 4 translator 1 (stopped by the quota); SH 120–211, the SH intro file and the SH notes' prose revision by translator 2 (2026-12-22). `verify SH --strict`: 0 problems.
 - ST whole (1:1–1:90, 2:1–2:11) and its intro file drafted by translator 2 (2026-12-22). `verify ST --strict`: 0 problems.
 - KZ whole (1–103) and its intro file drafted by translator 2 (2026-12-22). `verify KZ --strict`: 0 problems. Not reviewed yet.
+- KP whole (2–114) and its intro file drafted by translator 2 (2026-12-22). `verify KP --strict`: 0 problems.
+- AA whole (1:1–1:92 and the parallel editions 2:1–17:5, 256 entries) and its intro file drafted by translator 2 (2026-12-22). `verify AA --strict`: 0 problems. The four gate escapes of SH removed after the coordinator's gate fixes.
 
 ## Proposals
 
@@ -57,12 +59,12 @@ strings too (taken from its saved lines, kept unchanged except where listed unde
   the Sun-goddess is addressed in the feminine.
 
 **New renderings (lemma → Hebrew, lines):** *aššanuwant-* `מטופח` (SH 16, 27, 156; KZ 96); *mani-* `מוגלה` (SH 189);
-*wenal* `משען` (SH 189); *arnu-* `הוביל` (SH 190, 192); *dalliššant-* `חביב` (SH 195); *peyant-* `משוגר` (SH 200);
+*wenal* `משען` (SH 189); *arnu-* `הביא` (SH 190, 192; AA 1:30 *DINAM arnu-* `דין … הביא`); *dalliššant-* `חביב` (SH 195); *peyant-* `משוגר` (SH 200);
 *waštuli-* `חוטא` (SH 202); *ḫazzik-* "strike" `חבט` (SH 183; `הכה` reserved); *ḫaliḫla-* `כרע` (ST 1:9, see below);
 *gaena-* `מחותן` (ST 1:18); *kušduwai-* `השמיץ`; *šašnu-* `השכיב` (ST 1:43; licensed by the `שכב` gate); *nanna-*
 `הרחיק` (ST 1:25, after AM); *laplipa-* `ריס` (ST 1:21); *appašiwatt-* `הימים הבאים` (ST 1:76); GAL LÚ.MEŠ ŠU.I `ראש
 הגַּלָּבִים` (ST 1:64); names `דָּרָוָה`, `פָּרָיָה`, `חִילַשִּׁי` (ST); *zappiya-* `נטף` (KZ 84); *armala-* `חולה`
-(KZ 85); *lazziya-* / SIG₅-*aḫḫ-* `החלים` (KZ 30–31); *tariya-* `עייף`, *malikk-* `נחלש` (KZ 62); *ḫamank-* `קשור`
+(KZ 85); *lazziya-* / SIG₅-*aḫḫ-* `החלים` (KZ 30–31); *tariya-* `עייף`, *malikk-* `נחלש` (KZ 62); *ḫamank-* `כרוך`
 (KZ 34–35); *AḪITI=YA* `לבדי` (KZ 27, 29); *wemiya-* `מצא`; *papr-* `טימא` (KZ 23); *natta ara* `אינו מותר` (KZ 21);
 *šarra-* (an oath) `חצה` (KZ 20, keeping SH 27's `חצה`); *naššu … našma* `או … או`; *ukturi-* `תמיד`; IṢBAT `אחז`
 (ST 1:8: the Akkadogram's Hebrew).
@@ -111,3 +113,48 @@ kin); ST 1:20, 23 – 2 Kgs 19:16, Dan 9:18; ST 1:32 – Job 33:23 (the interces
 KZ 9 – Ps 22:10; KZ 22–23 – Ezek 4:14; KZ 27 – Job 31:17 (bread not eaten alone); KZ 31 – Ps 107:20; KZ 34–37 –
 Ps 90:10, Job 7:16, 14:5; KZ 41 – Job 11:5; KZ 44 – Job 33:15–16; KZ 75 – Mic 6:3; KZ 78 – Job 10:8 (`עִצְּבוּנִי
 וַיַּעֲשׂוּנִי`: the same two verbs, *iya-* and *šamnai-*); KZ 84 – Ps 119:28.
+
+### Round 10 run 4, translator 2, part 2: KP + AA
+**KP** copies SH (and KZ where KZ is closer) byte for byte wherever the Hittite is the same; each difference is noted
+under **נוסחים** (e.g. KP 17 `שערי` for the plural KÁ-*uš*, KP 25 `אתה דן` for the active, KP 32 `אתה סועד` for the
+present). "בן־האדם" of SH is "המלך" in KP. New in KP: *wannumiya-* `גלמוד` (KP 21); *išḫiya-* `קשור` (KP 83: "a man
+bound in sin"; KZ's *ḫamank-* moved from `קשור` to `כרוך` to free it – KZ 34–35 and its intro changed); *kattan arḫa*
+`כליל` (KP 83, 107, 110); *laknu-* `מיטלטל` (KP 81); *ḫuittiya-* `משך` (KP 85); *dudduwarant-* `*שבור*`, *pitteyawar*
+`ריצה` (KP 86); *karuwiliyatta* `כבימי קדם` (KP 69, 87); {d}*Annari* "Vigour" `הכוח` (KP 69); *ḫatant-* "dry land"
+`חוף` (KP 90; `יבשה` avoided); *tepnu-* `השפיל` (KP 97, AA 1:75); GIŠ.ÉRIN = {GIŠ}*elzi* `מאזניים`; Arzawa `אַרְזַוָה`.
+**Changed:** *arnu-* is now `הביא` everywhere (SH 190, 192 moved from `הוביל`; AA 1:30 *DINAM arnu-* `כדין … מביאים`,
+AA 1:80, 5:14); *peḫute-* `הוביל` (AA 16:7).
+
+**AA fixed strings** (the parallel editions copy them): `לכם, הָאֵלִים, רק חַתּוּשָׁה – ארץ טהורה באמת.` (1:3 = 13:4);
+the offering triad `טהורות, גדולות ונעימות`; `כמונו … אף אחד לא דאג` (1:7, 1:9); the day–month–year formula `של יום,
+של חודש, של מהלך השנה` (1:15, 1:48); the priest list `הכהנים, אמות האל, הכהנים הקדושים, המשוחים, המשוררים
+והַשָּׁרִים` (1:32, 42, 51); `גלגלי־שמש וסהרונים של כסף, זהב, אָרָד ונחושת, בגדים דקים, (בגדי) אַדוּפְּלִי, מעיל של
+(גלימת) קוּשִׁישִׁי` (1:34, 52); `חָצוּ לעצמם` (*arḫa šarra-*); the Nerik offering `לחמים עבים, כלי־נסך, שוורים וצאן`
+with *uppa-* `הוליך` (`שלח` is *tarna-*'s); the city list `X – העיר כולה, וגם המפקדים A ו־B` (*URU-aš ḫūmanza
+{LÚ.MEŠ}tapariyallieš=a*), *QADU {LÚ.MEŠ}tapariyalit* `עם המפקדים`; the colophons `לוח ראשון: / כיצד אֶל הָאֵלִים […] /
+של אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה – לא [נשלם].` (375.2) and `… – נשלם.` (375.3).
+**New renderings in AA:** É.DINGIR{MEŠ} `בתי האלים`; ALAM `פסל` (with HE 25:11; M4's `תֹּאַר` was for the "form" of
+Gilgameš – a split by sense for the lead); BIBRU `ביברו` (IN); SAG.GÉME.ARAD `אֲמָהוֹת ועבדים` (IN); *šaḫḫan* / *luzzi*
+`שַׁחַן` / `לוּצִּי` (transliterated as in HL1); *dammešḫa-* `עשק`; *newaḫḫ-* `חידש`; *wezzapant-* `ישן`; *argaman-*
+`מס`; *ḫazziwi-* `עבודת־פולחן`; *šittari-* `גלגל־שמש`, *armanni-* `סהרון`; *auli-* `בהמת־אַוּלִי`; GU₄.MAḪ ŠE `פר פטום`;
+*pippa-* `הרס` (TE); *ḫulla-* (statues, a seal) `ריסק`; *šaruwai-* `בזז`; *išḫamatalla-* `שָׁר` (vocalized; `זמר`
+reserved, NAR is `משורר`); APIN.LÁ `חורש`; *tapariyalli-* `מפקד`; *niwalla-* `זכאי` (5:11; `נקי` reserved); *zaḫḫ-*
+`נאבק` (AM); *ḫanzan ḫar-* `השגיח`; *weriya-* (by name) `הזעיק` (EL); *kung-* `בדק`; SIG₅-*aḫḫ-* `תיקן`; *ḫandai-* (by
+oracle) `ברר` (4:20: `ערך` does not carry it – a split by sense); *wakkariya-* `חסר`; {NA4}KIŠIB `חותמת`; *naḫšaratt-*
+`יראה` (IN; the god's terrors of SH 55 stay `אימות`, and SH 120's "Ehrerbietung" is still `האימה` – the lead may
+move SH 120 / KZ 53 to `יראה`). Names: the eighteen northern lands of 1:36 and the Kaška towns and men of 375.3–4
+transliterated once each (Zalpuwa written `זַלְפָּה`, as the myth name row requires).
+**P2 rows checked in KP/AA:** *naḫḫant-* `יראים` (F12, AA 1:61); *linganu-* `השביע`, *link-* `נשבע`, *lingai-*
+`שבועה` (AA 1:67–76); *šarra-* of oaths `חצה` (AA 1:74, as KZ 20); *DINAM* = DI `דין`; *parkui-* `טהור`; *ḫandān*
+`באמת`; GÉME `אָמָה`.
+**Gate / formula / name bugs (escaped):** (1) F40 (*arkuwar*) fires on *parkwi* (the string *arkw*: AA 1:3, 1:4, 11:1,
+11:4, 13:2) – anchor it at a word start; (2) the `שבועה` licence misses *lingāuš* (long ā, AA 1:74); (3) the `בן חורין`
+licence misses *arauwa-* (AA 4:13); (4) the name row `\{m\}pazz` (פַּזַּנִיקַרִּי) fires on *Pazzizi* (AA 3:5); (5) the
+`מחה` reservation reads a broken town name *…-maḫa* (AA 4:35); (6) the `הקריב` licence misses *šippaz(a)keuwan* (KP 33,
+as SH 45). **Note:** the `פקד` reservation lets `מפקדים` pass (correct: *tapariyalli-* "commander"), but the root is
+the Psalms' – the lead may prefer `ראשים`.
+**Cruxes:** KP 85 *arušaz* (`*השוליים*`); KP 86 *dudduwarant-*; AA 1:62 / 5:13 *arwašta(t)* (`*טורחים*`, after HPM);
+AA 1:80 *tarauwa-*; AA 4:13.
+**Parallels for the index:** KP 21 – Ps 68:6; KP 54 – Job 10:8; KP 58 – Prov 11:1; KP 62 – Ps 119:28; KP 80 – Ps 27:10;
+KP 85 – Ps 18:17; KP 88 – 2 Sam 14:14; KP 90 – Job 9:26; AA 1:3 – Deut 4:7 (the chosen land and its gods, reversed);
+AA 1:30 – Ps 35:1 (the case brought before the god); AA 1:38 – Ps 74:7, Lam 1:10 (the sanctuary destroyed by the enemy).

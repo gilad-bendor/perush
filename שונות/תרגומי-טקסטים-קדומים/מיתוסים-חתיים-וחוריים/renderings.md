@@ -269,7 +269,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `\{m\}purr` | `פּוּרָּה` | ★ | Purra, the captive (SR; unvocalized "fruitful") |
 | `\{uru\}epl` | `אֶבְּלָה` | ★ | Ebla (SR; unvocalized "her mourning"; the gentilic *eplumena-* `בני אֶבְּלָה`) |
 | `\{uru\}iki(?:n)?kal` | `אִיקִינְקַלִּישׁ` | | Ikinkališ (SR 19.1.1, 19.2.1, 19.15.3, 19.17.1) |
-| `\{m\}pazz` | `פַּזַּנִיקַרִּי` | | Pazzanikarri, Zazalla's father (SR 15.13.3) |
+| `\{m\}pazzan` | `פַּזַּנִיקַרִּי` | | Pazzanikarri, Zazalla's father (SR 15.13.3) |
 | `\{uru\}lul+uw` | `לוּלּוּוָה` | | Lulluwa (SR 10.1.1, 10.3.3) |
 | `zalpuw` | `זַלְפָּה` | ★ | Zalpuwa, the Old Hittite form of Zalpa (ZA 1.4; translator 4: the law row `zalpa` misses it) |
 | `\{uru\}kan[ie]š` | `קָנֵשׁ` | | Kaneš = Neša (ZA 1.1, 2.7; translator 4) |

@@ -188,7 +188,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 ## H5. Formulas (machine-read; the prayer texts only)
 | F | Composite (regex, flat) | Hebrew (regex on the unvocalized line without punctuation) | Note |
 |---|---|---|---|
-| F40 | `arkuw\|arkw\|ar-ku-w` | `(?<![א-ת])[ובלהמש]?(?:טו?ענ\|טען)` | *arkuwar* / *arkuwai-* = `טענה` / `טען` |
+| F40 | `(?<!p)arkuw\|(?<!p)arkw\|(?<!pa)ar-ku-w` | `(?<![א-ת])[ובלהמש]?(?:טו?ענ\|טען)` | *arkuwar* / *arkuwai-* = `טענה` / `טען` |
 | F41 | `duwadd\|duwad\b` | `(?<![א-ת])ו?אנא(?![א-ת])` | *duwaddu* = `אָנָּא!` |
 | F42 | `genz\|ge-en-z` | `(?<![א-ת])[ובלהמש]?(?:רחמ\|ריחמ\|רחום\|ירחם\|תרחם\|מרחם)` | *genzu-* = `רחמים` / `רחום` / `ריחם` |
 | F44 | `wašt[uú]l\|wašdul\|wa-aš-túl\|wa-aš-du-ul` | `(?<![א-ת])[ובלהמש]?(?:חטא\|חוטא)` | *waštul* = `חטא` |
