@@ -1,0 +1,118 @@
+# Renderings – the Akkadian hymns and prayers (`הימנונות-ותפילות-אכדיים/`)
+
+Fixed 2026-12-22 by the Round 10 run 5 coordinator, **before the first line**, after reading all the bases. Rows marked
+*(draft)* are "look for", never "translate as" (guidelines §5.2 ★): the translator reads the transliteration first and may
+revise a row at its first occurrence, with the reason in Proposals; after the merge (§6) the row binds every text.
+
+## 0. What binds, in what order
+1. This file. 2. **The wisdom corpus** (`../ספרות-החכמה-והצדיק-הסובל/renderings.md` §2, §3, §5, §10): the closest genre –
+personal religion, the sufferer, sin, prayer, one Hebrew word per anger lemma. 3. **The legends of kings §13** (OB epic
+from SEAL: the same grammar, the same gates) and the netherworld corpus §1–§5 (Ištar). 4. The love lyrics
+(`../קולות-היום-יום/renderings.md`: *dādu*, *ruʾāmu*, *kuzbu*, *inbu*), Gilgameš, Enūma eliš, the flood corpus, the law
+corpus. 5. Guidelines §6.7 (the harmonizations) wins over all where it names a word.
+`hymn_tools.py prec '<lemma>' …` shows what each finished Akkadian corpus wrote for a lemma; every `data` file opens with
+that list for its range. **Follow the precedent unless its sense does not fit; then say so.**
+
+## 1. Names (vocalized at the first occurrence in each file; ★ = at every occurrence)
+| Source | Hebrew | Note |
+|---|---|---|
+| Ištar (*Iš₈-tár*, INANNA) | אִשְׁתַּר (plain `אשתר`) | never `עַשְׁתֹּרֶת` |
+| **Agušaya** | אָגוּשַׁיָּה | Ištar's name as "the whirling one": from *gâšu* (§2) |
+| **Ṣāltum** (the creature of Ea) | **מְרִיבָה** ★ – a speaking name, no article | *ṣāltu* "quarrel, strife" is an ordinary noun of the language (ISL i19 uses it so) and the poem is built on its meaning: Ea makes Strife to strive with Ištar. By the rule of the speaking names (guidelines §5.2, Hesiod): translated; feminine, as in Akkadian. The transcription `צַלְתּוּם` in the note at the first occurrence. The common noun *ṣāltu* = `רִיב` (Ludlul). [equivalent] ↔ the place-name Meribah, Exod 17:7, Num 20:13 (in the note only) |
+| Irnina; Inninna (*in-nin-na*); Anuna (*a-nu-na*, a name of Ištar); Nanaya; Kuribba | אִירְנִינָה; אִינִינָּה; אֲנוּנָה; נַנָּיָה; כּוּרִיבָּה | Anuna is not the Anunnakkū (`הָאֲנוּנָּכִּי`): a note |
+| Ea; "Ea *niššīku*" | אֵאָה; `נִנְשִׁיכּוּ` | Anzû's Hebrew for the epithet; never `נָסִיךְ` (a false friend, guidelines §6.7). SEAL's "prince" is a guess |
+| Anu; Antum; Enlil; Sîn; Ningal; Adad; Ninurta; Nergal; Girra; Šamaš | אָנוּ ★; אַנְתּוּ; אֶנְלִיל; סִין ★; נִינְגַּל; אֲדַד; נִינוּרְתָּה; נֵרְגַּל; גִּירָּה ★; שַׁמַשׁ ★ (the sun: שֶׁמֶשׁ ★) | |
+| Marduk (AMAR.UTU); Dumuzi; Ninšubur; Bunene; Nisaba; Išḫara; Geštinanna; Usmû; Ištaran; Diĝirmaḫ; Sugallītum | מַרְדּוּךְ; דּוּמוּזִי ★; נִינְשׁוּבּוּר; בּוּנֶנֶה; נִיסַבָּה; אִישְׁחָרָה; גֶּשְׁטִינַנָּה; אוּסְמוּ; אִישְׁתַּרָן; דִּינְגִּירְמַח; סוּגַלִּיתוּ | |
+| Mama / Mami; Ninkarrak; Ninisina; Keš; Emaḫ; Egal-Keš; Irisaĝrig | מָמָה / מָמִי ★; נִינְכַּרַּכּ; נִינְאִיסִינָה; כֵּשׁ ★; אֵמַח; אֵגַל־כֵּשׁ; אִירִיסַגְרִיג | |
+| **Papulegara** | פַּפּוּלֶגַרָּה | |
+| Hammurabi; Ammī-ditāna | חַמּוּרַפִּי; עַמִּי־דִּיתָנָה | the law corpus; the love lyrics |
+| the Igigi; the Anunnakkū; Apsû; Eturkalamma; Tintir; Ezuzal | הָאִיגִיגִי; הָאֲנוּנָּכִּי; הָאַפְּסוּ; אֵתוּר־כַּלַמָּה; טִינְטִיר (= Babylon, a note); אֵזוּזַל | |
+| the Tigris; the Euphrates; Gutium; Subartu | חִדֶּקֶל; פְּרָת [cognate names]; גּוּתִיּוּם; סוּבַּרְתּוּ | |
+
+## 2. Key terms (pre-set; ★ = vocalized always)
+| Akkadian | Hebrew | Tag / reason |
+|---|---|---|
+| *tanittu* / *tanattu* "praise"; *nâdu* "praise" | **תְּהִלָּה** (gated); **הִלֵּל**? no – `שִׁבַּח` | *hll* only for its cognate *alālu* (ISL i6 *atlalī* `הִתְהַלְּלִי`, *šūlulu* `הָרִיעַ` by sense). *nâdu* D/Gt = `שִׁבַּח` |
+| *dalālu*; *dalīlu* | פֵּאֵר; תִּפְאֶרֶת | harmonized 2026-10-23 |
+| *zamāru* "sing, song"; ŠÌR | זִמֵּר, זֶמֶר [cognate ↔ Ps passim] (gated) | `מִזְמוֹר`, `סֶלָה` never. *šēru* / *šīru* "song" = `שִׁיר` [cognate] |
+| *pārum* (a kind of hymn) | פָּארוּ (transcribed; a note) | |
+| *narbû* / *narbiʾum* "greatness" | גְּדֻלָּה | |
+| *dunnu*; *danānu*; *dannu*; *gašru*; *dašnu* | עָצְמָה; עֹז; חָזָק; כַּבִּיר; אַדִּיר | one Hebrew each: AGA piles them up |
+| *qurdu*; *qardu*, *qurādu*, *qarrādu* | גְּבוּרָה; גִּבּוֹר (f. `גִּבּוֹרָה`) (gated) | |
+| *eṭlu*; *eṭlūtu*; *zikrūtu* | עֶלֶם; עַלְמוּת; גַּבְרוּת | Ištar's manliness: keep the two words apart |
+| *qablu*; *tāḫāzu*; *tamḫāru*; *tuqumtu*; *anantu*; *ṣāltu* | קְרָב; מַעֲרָכָה; עִמּוּת; תִּגְרָה; מָדוֹן; רִיב | Anzû, Gilgameš: one Hebrew per battle lemma |
+| *puluḫtu*; *melemmū*; *rašubbatu*; *namurratu*; *birbirrū* | אֵימָה; זֹהַר; מוֹרָא; נוֹרָאוֹת; בָּרָק נוֹצֵץ (draft) | |
+| *šūpû* (adj.); *šūturu*; *šūtuqu*; *šurbû*; *ṣīru* | מוֹפִיעַ בֶּהָדָר? by sense (draft); יָתֵר; נַעֲלָה עַל; מְרוֹמָם; נִשְׂגָּב | |
+| *bukru*, *bukratu* | צֶאֱצָא, צֶאֱצָאִית | Enūma eliš, Anzû. **Not** `בְּכוֹר` (SEAL's "first-born" is not in the word) |
+| *telītu* (Ištar's epithet); *itpēšu* | הַמְיֻמֶּנֶת; נָבוֹן | |
+| *gâšu* "whirl, dance"; *gūštû* (the festival of whirling) | חוֹלֵל / הִתְחוֹלֵל; מָחוֹל | one root, as in Akkadian (Agušaya ~ *gūštû*); *mēlulu* = `שִׂחֵק`, *raqādu* = `רָקַד` [cognate] |
+| *isinnu*; *eššēšu*; *parṣu*; *sakkû* | חַג; חַג־הַחֹדֶשׁ; פֻּלְחָן; תַּקָּנָה | |
+| *alaktu*; *alkakātu* "ways, behaviour"; *epšētu*; *šipru* | הֲלִיכָה, הֲלִיכוֹת; מַעֲשִׂים; מְלָאכָה (gated) | |
+| *serretu* "lead-rope" (of mankind) | אַפְסָר (draft) | |
+| *libbu*; *kabattu*; *kabtatu* | לֵב; כָּבֵד ★ (organ kept) | Ludlul; ↔ Lam 2:11 |
+| *nâḫu*; *pašāḫu*; *napšuru*; *salāmu* | נָח; נִרְגַּע; נִתְפַּיֵּס; הִשְׁלִים | *linūḫ libbaka* `יָנוּחַ לִבְּךָ` |
+| the anger words: *uggatu*, *uggu*, *agāgu*; *uzzu*, *ezēzu*, *šēzuzu*; *libbātu*; *kamālu*; *šabāsu*; *aggu*; *šalbabu* | קֶצֶף, קָצַף; זַעַם, זָעַם, זוֹעֵם; עֶבְרָה; רָגַז; כָּעַס; קוֹצֵף; שַׁלְהֶבֶת־זַעַם (draft) | Ludlul's table: one Hebrew per lemma |
+| *arnu*, *annu*; *ḫīṭu*, *ḫiṭītu*, *ḫaṭû*, *šêṭu*; *gillatu*; *šērtu*; *ennettu*; *anzillu*, *ikkibu*; *egû* | עָווֹן; חֵטְא, חָטָא; פֶּשַׁע; אַשְׁמָה; עֹנֶשׁ; תּוֹעֵבָה; שָׁגָה | all gated: the reader must see which word stands where |
+| *paṭāru*; *pašāru*; *ezēbu*; *eṭēru*; *šūzubu*; *gamālu*; *bulluṭu* | פָּטַר; הִתִּיר / נִתְפַּיֵּס; עָזַב; חִלֵּץ; הִצִּיל; חָמַל; הֶחֱיָה | |
+| *rēmu*, *rēmēnû*, *tayyāru*; *enēnu* "be gracious"; *dumqu*, *damiqtu* | רַחֲמִים, רַחוּם, שָׁב בְּרַחֲמִים? by sense; חָנַן [cognate]; חֶסֶד (gated) | ↔ Exod 34:6 |
+| *ikribu*; *karābu*; *teslītu*; *supû*; *unnīnu*; *tēmīqu*; *takribtu*; *šutēmuqu* | תְּפִלָּה; הִתְפַּלֵּל (to a god) / בֵּרֵךְ; תַּחֲנוּן; תְּחִנָּה; שַׁוְעָה; עֲתִירָה; תְּחִנַּת־בְּרָכָה? (draft) | Ludlul, harmonized 2026-10-21; *takribtu* / *inḫu* / *šigû* (kinds of penitential song): a note on the genre |
+| *aḫulap*; *adi mati* | רַב! ★; עַד מָתַי [cognate *mati* ~ `מתי`] ↔ Ps 6:4 (gated) | |
+| *inḫu*, *tānēḫu*, *anāḫu*; *dullu*; *murṣu*, *marāṣu*; *diʾu*; *diliptu*; *nissatu*; *pušqu*; *šapšāqu*; *dimtu*; *lallaru*; *qubbû*, *nubû*; *gerrānu*; *bikītu* | אֲנָחָה, נֶאֱנַח; עָמָל; חֳלִי, חָלָה; כְּאֵב־רֹאשׁ; נְדוּדֵי שֵׁנָה; יָגוֹן; מְצוּקָה; מֵצַר; דִּמְעָה; מְקוֹנֵן; קִינָה; תַּאֲנִיָּה; בְּכִי(ת) | |
+| *šēdu*, *lamassu*; *ilu* "my god" *ilī*; *ištaru* | רוּחַ־מָגֵן, אֵלַת־מָגֵן; אֵלִי ★; אֵלָה ★ | |
+| *šarru*; *bēlu*, *bēlī*; *bēltu*, *bēltī*; *šarratu*; *ardu*; *etellu* | מֶלֶךְ; אָדוֹן, אֲדוֹנִי; גְּבִירָה, גְּבִירְתִּי; מַלְכָּה; עֶבֶד; נָגִיד | `בַּעַל` never for *bēlu* of a god |
+| *kibrāt erbettim*; *dadmū*; *nišū*; *tenēšētu*; *awīlu*; *ṣalmāt qaqqadi* | אַרְבַּע הַקְּצָווֹת; הַיִּשּׁוּבִים; הָאֲנָשִׁים; בְּנֵי הָאֱנוֹשׁוּת? (`זֶרַע הָאֱנוֹשׁוּת` CL) by sense; אָדָם; שְׁחוֹרֵי הָרֹאשׁ | `אֱנוֹשׁ` alone reserved (Job, Ps 8) |
+| *inbu*; *kuzbu*; *ruʾāmu*; *mēqû*; *mēleṣu*; *dādu*; *lalû*; *ṣīḫtu* | תְּנוּבָה; עֲגָבִים; אַהֲבָה [cognate-sense]; כַּחַל־עֵינַיִם? (draft); עֲלִיצוּת; דּוֹדִים; עֹנֶג; צְחוֹק | `פְּרִי` never |
+| *bāštu*; *simtu*; *šarāḫu*; *zaʾānu* | הָדָר; הָרָאוּי / צִבְיוֹן by sense; הִתְפָּאֵר; עִטֵּר | |
+| *parakku*; *gegunnû*; *šubtu*; *ayyakku*; *bītu*; *bābu*; *šigaru*, *sikkūru*; *askuppatu*; *sippu*; *gagû*; *gipāru* | דּוּכָן; גֶּגוּנָּה; מוֹשָׁב (`מִשְׁכָּן` gated); מִקְדָּשׁ (gated); בַּיִת; שַׁעַר; בְּרִיחַ; מִפְתָּן; מְזוּזָה; גָּגוּ (note); גִּיפָּר (note) | |
+| *ellu*; *ebbu*; *elēlu*; *mesû*; *kapāru* "wipe" | טָהוֹר; צַח; טָהַר; רָחַץ; כִּפֵּר ★ (DA 6: *akpur pîya* `כִּפַּרְתִּי אֶת פִּי`) | [cognate], the physical sense of `כִּפֶּר` ↔ Isa 6:7 – a finding, in the note |
+| *simmiltu* | מַדְרֵגוֹת | the netherworld corpus; `סֻלָּם` never (Gen 28:12 in the note: DB 9!) |
+| *ṭiṭṭu*; *binûtu*; *banû*; *patāqu*; *eperu* | טִיט (gated); יְצִיר? no – `מַעֲשֵׂה (יָדֶיךָ)`; בָּנָה; עִצֵּב; עָפָר (gated) | the roots ברא, יצר never |
+| *barû*, *bārû*, *bīru*; *têrtu* | בָּחַן, הַבּוֹחֵן, בְּחִינָה; הוֹרָאָה | wisdom corpus; ↔ Ps 7:10, 17:3 |
+| *dīnu*, *diānu*, *dayyānu*; *kittu*; *mīšaru*; *kīnu*; *išaru*, *ešēru* | דִּין, דָּן, דַּיָּן; אֱמֶת; מֵישָׁרִים; נֶאֱמָן; יָשָׁר, יִשֵּׁר | `מִשְׁפָּט`, `צֶדֶק` never |
+
+**The parts of the liver and the lamb (DB; drafts, the translator fixes the table before the first line):** *naplaštu* /
+*manzāzu* `הַמַּבָּט` / `הַמַּעֲמָד`; *padānu* `הַשְּׁבִיל`, *ḫarrānu* `הָאֹרַח`; *bāb ekallim* `שַׁעַר הַהֵיכָל`; *abullu*
+`הַשַּׁעַר הַגָּדוֹל`; *danānu* `הָעֹז`; *šulmu* `הַשָּׁלוֹם`; *martu* `הַמָּרָה` [cognate]; *ubānu* `הָאֶצְבַּע`; *ṣibtu*
+`הַתּוֹסֶפֶת`; *nīru* `הַמּוֹטָה`; *kakku* `הַנֶּשֶׁק`; *šēpu* `הָרֶגֶל`; *šīlu* `נֶקֶב`; *ḫašû* `הָרֵאָה`; *naṣraptu* `כּוּר
+הַצֶּבַע`; *tākaltu* `הַכָּרִיס`; *libbu* `הַלֵּב`; *kaskasu* `חֹד־הֶחָזֶה`; *tīrānu* `הַפִּתּוּלִים`. The names are speaking names of ominous
+places: translated literally, with the anatomical part in the note.
+
+## 3. Formulas (the first copy fixes them; then checked by `FORMULAS_H`)
+| Source | Hebrew (draft) | Where |
+|---|---|---|
+| *ki-ru-gú N-kam-ma* | `קִירוּגוּ רִאשׁוֹן.` / `שֵׁנִי.` … (the laments' Hebrew; a note: the section rubric) | AGA, AGB |
+| *giš-gi₄-gál-bi* | `הַגִּישְׁגִּיגַל שֶׁלּוֹ.` (the laments; "its antiphon") | AGA, AGB, ISA, ISL |
+| *kūm-ma Ištar* (the refrain) | `– שֶׁלָּךְ הוּא, אשתר.` | ISL i16–i58 |
+| *X pâšu īpušam-ma … izzakkar / isaqqar* | `X פתח את פיו, …` / `אל Y דיבר:` (Anzû's strings) | AGA vi14'–16', AGB v5–6 |
+| the couplets where *bēlum* returns as *Marduk* (1–2 = 3–4 …) | identical Hebrew but for the name | MD passim |
+| *linūḫ libbuk / itapšaḫ kabtatuk* | `ינוח לבך,` / `תהי רגועה … כְּבֵדְךָ` (the translator fixes) | MD |
+| *Šamaš bēl dīnim Adad bēl ikribī u bīrim* | `שַׁמַשׁ, אדון הדין; אֲדַד, אדון התפילות והבחינה:` | DA, DB |
+| *ina ikrib akarrabu ina têrti eppušu kittam šuknam* | `בתפילה אשר אני מתפלל, בהוראה אשר אני עושה – אמת שִׂים לי!` | DA, DB |
+| *našiku(m)* / *našiakkunūšim* | `נושא אני לך` / `נושא אני לכם` | DA, DB |
+| *imittam liwir šumēlam litruk* and its reverse (77–) | one pair, reversed word for word | DB 22– / 77– |
+| *lū + stative* | `יהי …` / `יהיו …` | DB, AGA v |
+| *elēnum … šaplānum šuršūšu erṣetam lū tamḫū* | the three copies identical | PG vi25'–30' |
+
+## 4. Reserved and gated (RESERVED_H in `hymn_tools.py`; with the Akkadian gates of `../אגדות-מלכים/` §13.4)
+- **Never in a `>` line** (Psalms, Job, Lamentations, Leviticus, the Song; the apparatus discusses them): `מזמור`, `סלה`;
+  the root צדק; the root ישע; the root גאל; the root סלח; `משיח`; `תורה`, `מוסר`; `תם` / `תמים`; `שטן`; `הבל`; `שאול`;
+  `אנוש`; `יהוה`, `צבאות`, `אלהים`; `כבוד`; `עולם`, `טרם`; `קרבן`, `חטאת`, `אשם`, `ניחוח`, `תנופה`, `תרומה`; the root קדש
+  (but `מקדש` gated); `נביא`; the root ברא; `תהום`; `רקיע`; `תבה`; `אוהל`; `שושנה`, `לבנון`, `תפוח`, `רעיתי`, `פרי`.
+- **Gated** to the real counterpart: `תהילה` (*tanittu*), `הלל` (*alālu*), `זמר` (*zamāru*), `שיר` (*šēru*), `תפילה`
+  (*ikribu* …), `תחינה` / `תחנון` (*supû*, *teslītu*), `ישר` (*išaru*, *ešēru*, *mīšaru*), `רחם` (*rēmu*), `חנן`
+  (*enēnu*), `חסד` (*dumqu*), `חטא` / `פשע` / `עוון` / `אשמה` / `עונש`, `פקד` (*paqādu*), `פדה`, `סבל` (*zabālu*), `כפר`
+  (*kapāru*), `קטורת` (*qutrinnu*), `עד מתי` (*adi mati*), `דוד` (*dādu*), `אהב` (*râmu*), `קינה` (*qubbû*, *nubû* …),
+  `ריב` (*ṣāltu*), `מקדש`, `משכן`, `יונה` (*summu*), `דמות`, and all of §13.4 there (`טוב`, `שוב`, `קרא`, `ברך`, `גבור`,
+  `גורל`, `מבול`, `לוח`, `נחש`, `מלאכה` …).
+- A gate that blocks a right rendering is a **tool bug**: write the right Hebrew, report the line; never write around it.
+- **Traps:** `אֵלִי` "my god" ("to me"), `אֵלָה` "goddess" ("these"), `אָנוּ`, `סִין`, `שַׁמַשׁ` / `שֶׁמֶשׁ`, `מָמִי`, `רֵעַ`, `אֲנוּנָה`.
+
+## 5. Grammar of the texts (on top of guidelines §6.3 and the legends of kings §13.2)
+The OB hymns are in the "hymno-epic" dialect: terminative *-iš* and locative *-um* with suffixes (*qātišša* "in her
+hand", *libbuk* "your heart / in your heart"), apocopated suffixes, *šāt* "she of", statives as epithets, Š of *šuprus*
+type, chiastic couplets repeating a line with the name filled in ("sing the goddess … / sing Ištar …"): keep the
+repetition and the delay of the name. Stative → adjective or participle, never a past. Precative → jussive (`ינוח`,
+`תשמח`); cohortative *lu-* → `אֲ…ה נא` / `אזמרה`; vetitive *ē / ayy-* → `אל` + future.
+
+## 6. Merged from the parts
+(The coordinator adds one record per part.)
