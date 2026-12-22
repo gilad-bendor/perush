@@ -1,0 +1,250 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.12",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.12 (TX 2014-08-27, TRde 2015-05-29)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+},
+{
+"id": "§ 6'",
+"title": "§ 6'",
+"hl": ""
+},
+{
+"id": "§ 7'",
+"title": "§ 7'",
+"hl": ""
+},
+{
+"id": "§ 8'",
+"title": "§ 8'",
+"hl": ""
+},
+{
+"id": "§ 9'",
+"title": "§ 9'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-ḫašš=a argaman",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 1'",
+"[ … ]-x [ ... ] [ … ] [ … ]-x-ḫa-aš-ša ⸢ar-ga-ma-an⸣ ¬¬¬"
+]
+],
+"tr": "[ ... ] und [ ... ]-ḫa (eine) Tributzahlung",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ]-ni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 4'",
+"[ … ]-x [ … ]-x-ni"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 2'",
+"hl": "",
+"master": "šumeš=at [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 5'",
+"šu-me-ša-at [ … ] ¬¬¬"
+]
+],
+"tr": "IHR1 es [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … {URU}]qašga ḫūman [ … ]-ittiniyaš [ … ]-anz(a)",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 7'",
+"[ … {URU}]qa-aš-ga ḫu-u-ma-an [ … ]-x-it-ti-ni-ya-aš [ … ]-x-an-za ¬¬¬"
+]
+],
+"tr": "[ ... Stadt] Kaška ganz [ ... ]-ittiniya [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … ]-ašš=a URU-aš ḫūmanz(a) [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 10'",
+"[ … ]-x-aš-ša URU-aš ḫu-u-ma-an-za [ … ] ==="
+]
+],
+"tr": "[ ... ] und [ ... ]-a, die ganze Stadt, [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 5'",
+"hl": "",
+"master": "[ …-i]dduwaš URU-aš",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 1",
+"[ … ]-x [ ... -i]d-du-wa-aš URU-aš ¬¬¬"
+]
+],
+"tr": "[ ... -i]dduwa, die Stadt.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ … ]-ya ḫūman [ … ]-ni",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 3",
+"[ … ]-ya ḫu-u-ma-an [ … ]-x-ni?"
+]
+],
+"tr": "[ ... ] ganz [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ … -y]aš argamanaš=a [ … a]rḫa šarrer",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 5",
+"[ … -y]a-aš ar-ga-ma-na-ša [ … a]r-ḫa šar-re-er ¬¬¬"
+]
+],
+"tr": "[. ... ] Tributzahlung (Gen.) aber teilten sie (unter sich) auf.",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … DING]IR{MEŠ} linkišker",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 7",
+"[ … DING]IR{MEŠ} li-in-ki-iš-ke-er"
+]
+],
+"tr": "[ ... Gött]er schwor man.",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 8",
+"[ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 8'",
+"hl": "",
+"master": "[ … ] EGIR-pa [ … -š]anzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 9",
+"[ … ]-x EGIR-pa [ … -š]a?-an-zi ¬¬¬"
+]
+],
+"tr": "[ ... ] wieder [ ... ]-en sie.",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 9'",
+"hl": "",
+"master": "[ … ] nu an-[ … ] DINGIR{MEŠ}",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 11",
+"[ … ]-x nu ⸢an?⸣-[ _ ]-x ⸢DINGIR?{MEŠ}?⸣"
+]
+],
+"tr": "Und [ ... ] Götter.",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 2':T1": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"T1": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert."
+}
+}

@@ -1,0 +1,95 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.8",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.8 (TX 2015-08-29, TRde 2015-08-29)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … QADU {LÚ.MEŠ}t]apariyalit",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ … QA-DU {LÚ.MEŠ}t]a-⸢pa-ri-ya-li-it⸣"
+]
+],
+"tr": "[ ... zusammen mit B]efehlshabern.",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … QADU {LÚ.MEŠ}]tapariyali[t]",
+"words": [],
+"mss": [
+[
+"A",
+"2'",
+"[ … QA-DU {LÚ.MEŠ}]ta-pa-ri-ya-li-i[t]"
+]
+],
+"tr": "[ ... zusammen mit] Befehlshaber[n].",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … QADU {LÚ.M]}EŠtapariyali[t]",
+"words": [],
+"mss": [
+[
+"A",
+"3'",
+"[ … QA-DU {LÚ.M]}EŠta-pa-ri-ya-li-i[t]"
+]
+],
+"tr": "[ ... zusammen mit] Befehlshaber[n].",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … QADU {LÚ.M]}EŠtapariyali[t]",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"[ … QA-DU {LÚ.M]}EŠta-pa-ri-ya-li-[it]"
+]
+],
+"tr": "[ ... zusammen mit] Befehlshaber[n].",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … QADU {LÚ.M]}EŠtapariyal[it]",
+"words": [],
+"mss": [
+[
+"A",
+"5'",
+"[ … QA-DU {LÚ.M]}EŠta-pa-ri-ya-l[i-it] ¬¬¬"
+]
+],
+"tr": "[ ... zusammen mit] Befehlshabe[rn].",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

@@ -1,0 +1,175 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.13",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.13 (TX 2015-01-13, TRde 2015-05-29)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+},
+{
+"id": "§ 6'",
+"title": "§ 6'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu kāša šumāš ANA DIN[GIR{MEŠ} ... ] KUR-yaš iwar namma [ … ] NU.GÁL kuwapik[ki]",
+"words": [],
+"mss": [
+[
+"A1",
+"1'",
+"⸢nu ka-a-ša šu-ma-a-aš A-NA⸣ DIN[GIR{MEŠ} ... ] KUR-ya-aš i-wa-ar nam-ma x-[ … ] NU.GÁL ku-wa-pí-ik-[ki] ¬¬¬"
+]
+],
+"tr": "Für EUCH1, die Göt[ter,] gibt es nirgend[wo] mehr [ ... ] wie das Land hier.",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2'",
+"hl": "",
+"master": "SÍSKUR{ḪI.A}=a=šmaš šalli park[wi … ] tamēdani KUR-e {URU}ḫat[ti… ] UL kuwapikki peš[gaweni]",
+"words": [],
+"mss": [
+[
+"A1",
+"4'",
+"SÍSKUR{ḪI.A}-aš-ma-aš šal-li pár-k[u-i …] ta-me-e-da-ni KUR-e {URU}ḫa-at-[ti … ] Ú-UL ku-wa-pí-ik-ki pé-eš-[ga-u-e-ni] ¬¬¬"
+]
+],
+"tr": "Opfer aber geb[en wir] euch groß (und) rei[n] [ ... ] nirgendwo in einem anderen Land (wie in) Ḫat[ti].2",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 3'",
+"hl": "",
+"master": "iššazziy=aš=ma=kan a-[ … iw]ar UL kuwapikk[i ... k]iššuwanta tamēda-[ … ]-eda-[ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"7'",
+"⸢iš⸣-ša-az-zi-ya-aš-ma-kán ⸢a⸣-[ … ] [i-w]a?-ar Ú-UL ku-wa-pí-ik-k[i … ] [ki]-iš-šu-wa-an-ta ta-me-e-da-x-[ … ] [ _ ]-x-e-da-[ ... ] ¬¬¬"
+]
+],
+"tr": "Er/sie führt sie (die Opfer) aber nirgendw[o in einem ander[en ... v]on der selben Art [ ... w]ie [wir?] durch.",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 4'",
+"hl": "",
+"master": "[nu] šumāš DINGIR{MEŠ}-aš {URU}ḫa[ttušaš=pat … KU]R-e",
+"words": [],
+"mss": [
+[
+"A1",
+"11'",
+"[nu] šu-ma-a-aš DINGIR{MEŠ}-aš {URU}ḫa-a[t-tu-ša-aš-pát … ] [KU]R-e"
+]
+],
+"tr": "[Und] für EUCH, die Götter, (ist) nur das (Land) von Ḫa[ttuša ein wahrhaft reines La]nd.3",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 4'",
+"hl": "",
+"master": "SÍSKUR{ḪI.A}=a=šmaš [ … {U]}RUḫattušaš=pat [ … ]",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"12'/1'",
+"SÍSKUR{ḪI.A}-aš-ma-aš [ … ] [{U]}RUḫa-at-tu-ša-aš-pát [ … ]"
+]
+],
+"tr": "Opfer aber [geben] wir euch nur [im Lande von] Ḫattuša [rein, groß (und) angenehm].",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 4'",
+"hl": "",
+"master": "[nu]=ššan šum[ā]š DINGIR{ME[}Š-aš … {URU}ḫattušaš]=pat KUR [ … ]",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"14'/3'",
+"[nu-u]š-ša-an šu-m[a-a-a]š DINGIR{ME[}Š-aš … ] [ _ _ ] x [ _ ] x [{URU}ḫa-at-tu-ša-aš]-⸢pát KUR?⸣ [ … ] ¬¬¬"
+]
+],
+"tr": "[Und] EU[C]H, den Götter[n, … ] nur [im Lande Ḫattuša... ].",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 5'",
+"hl": "",
+"master": "[ … ]-eš DINGIR [ … šum]enzan [ … ]-iš [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"5'",
+"[ … ]-x-eš DINGIR [ … ] [ … šu-me]-en-za-an [ … ] [ … ]-x-iš x [ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ] Götter [ ... EU]ER [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"8'",
+"[ … ] x x [ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1':T1": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"§ 2':T2": "Parallel KBo 51.16+ Vs. I 2'f.",
+"§ 4':T3": "Parallel KUB 17.21+ Vs. I 1'-3'.",
+"T1": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"T2": "Parallel KBo 51.16+ Vs. I 2'f.",
+"T3": "Parallel KUB 17.21+ Vs. I 1'-3'."
+}
+}

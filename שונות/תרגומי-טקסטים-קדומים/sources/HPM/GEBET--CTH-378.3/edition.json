@@ -1,0 +1,686 @@
+{
+"kind": "GEBET",
+"cth": "CTH 378.3",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 378.3 (TX 2015-03-11, TRde 2017-10-18)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[{d}U]TU {URU}arinna BELTI-YA Ù DINGIR{MEŠ} EN{MEŠ}-YA",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1",
+"[{d}U]TU {URU}a-ri-in-na BE-EL-TI-YA ⸢Ù DINGIR{MEŠ}⸣ EN{MEŠ}-YA"
+]
+],
+"tr": "[Sonn]engöttin von Arinna, meine Herrin, und (ihr anderen) Götter, meine Herren,",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "kī kwit D[Ù-atten]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1",
+"ki-i ku-it D[Ù-at-tén]"
+]
+],
+"tr": "dies ist es, was ihr get[an habt:]1",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "nu=kan INA ŠÀ KUR {URU}ḫatti ḫinkan tarnatten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2",
+"nu-kán I-NA ŠÀ KUR {URU}ḫa-at-ti ḫi-in-kán ⸢tar-na⸣-at-tén"
+]
+],
+"tr": "Ihr ließt die Seuche ins Innere des Landes Ḫatti",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1",
+"hl": "",
+"master": "nu KUR {URU}ḫatt[i ḫinganaz] arumma tamaštat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2",
+"nu KUR {URU}ḫa-at-t[i ḫi-in-ga-na-az] a-ru-um-ma ta-ma-aš-ta-at"
+]
+],
+"tr": "und das Land Ḫatt[i] wurde [von der Seuche] heftig bedrückt.",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1",
+"hl": "",
+"master": "nu PAN ABI-YA PAN AḪI-YA=y[a akkiškettat]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3",
+"nu PA-AN A-BI-IA PA-AN A-ḪI-YA-y[a ak-ki-iš-ke-et-ta-at]"
+]
+],
+"tr": "Unter meinem Vater u[nd] meinem Bruder [wurde gestorben].",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1",
+"hl": "",
+"master": "ammuk kinun ANA DINGIR{MEŠ} {LÚ}SANGA kišḫat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4",
+"am-mu-uk ki-nu-un A-NA DINGIR{MEŠ} {LÚ}SANGA ki-iš-ḫa-at"
+]
+],
+"tr": "ICH2 bin jetzt Priester für die Götter geworden.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ] akkiškettari",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4",
+"x-[ ... ] ak-ki-iš-ke-et-ta-ri"
+]
+],
+"tr": "[ ... ] wird gestorben.",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1",
+"hl": "",
+"master": "nu kāš MU-20{KAM}",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 5",
+"nu ka-a-aš MU-20{KAM}"
+]
+],
+"tr": "Dies (ist) das 20. Jahr,3",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 1",
+"hl": "",
+"master": "me[kki ... ] akkiškettari",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 5",
+"me-e[k-ki ... ] ak-ki-iš-ke-et-ta-ri"
+]
+],
+"tr": "dass in gro[ßer Zahl ... ] gestorben wird.4",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 1",
+"hl": "",
+"master": "nu KUR {URU}ḫatti ḫing[anaz ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6",
+"nu KUR {URU}ḫa-at-ti ḫi-in-g[a-na-az ... ] ¬¬¬"
+]
+],
+"tr": "Das Land Ḫatti [ ... von der] Seu[che ... ].5",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 2",
+"hl": "",
+"master": "nu KUR {URU}ḫatti ḫinganaz mekki tam[aštat]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 7",
+"nu KUR {URU}ḫa-at-ti ḫi-in-ga-na-az me-ek-ki ta-m[a-aš-ta-at]"
+]
+],
+"tr": "Das Land Ḫatti [wurde] von der Seuche sehr bedrü[ckt].",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ] DUMU-an iyazzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 7",
+"[ ... ] ⸢DUMU⸣-an i-ya-az-zi"
+]
+],
+"tr": "[ ... ] einen Sohn zeugt,",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 2",
+"hl": "",
+"master": "ḫinganaš=ma=an=ši=kan [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 8",
+"ḫi-in-ga-na-aš-ma-an-ši-kán x-[ ... ]"
+]
+],
+"tr": "aber als [ ... ] der Seuche (Gen.) [ ... ] ihn ihm.",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ] {LÚ}KAL-antešzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 8",
+"[ ... ] {LÚ}KAL-an-te-eš-zi"
+]
+],
+"tr": "[Wenn] er [ ... ] zum Mann wird,",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 2",
+"hl": "",
+"master": "UL=ma=aš {LÚ}miyaḫ-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 9",
+"Ú-UL-ma-aš {LÚ}mi-ya-⸢aḫ⸣-[ ... ]"
+]
+],
+"tr": "[wird] er aber [ ... ] nicht ein alter M[ann].",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ] kwedanikki āšzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 9",
+"[ ... ] ku-e-da-ni-ik-ki a-aš-zi"
+]
+],
+"tr": "[ ... ] verbleibt irgendeinem,",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 2",
+"hl": "",
+"master": "n=aš ḫi[n- ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10",
+"na-aš ḫi-i[n- ... ]"
+]
+],
+"tr": "die S[euche ... ] sie.",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ] UL karuwiliyatt[a]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10",
+"[ ... ] Ú-UL ka-ru-ú-i-li-ya-at-t[a]"
+]
+],
+"tr": "[ ... ] nicht in den alten Zustand.",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ] maḫḫan miyaḫunteš [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 11",
+"[ ... ] ma-aḫ-ḫa-an mi-ya-ḫu-un-te-eš x-[ ... ]"
+]
+],
+"tr": "Wenn [ ... ] alt [ ... ],",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 2",
+"hl": "",
+"master": "UL=ma wantešzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 13",
+"Ú-UL-ma wa-an-te-eš-zi"
+]
+],
+"tr": "wird ihm aber nicht warm.6",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 13",
+"x-[ ... ] ¬¬¬"
+]
+],
+"tr": "[ ... ].",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 3",
+"hl": "",
+"master": "nu mān [ ... ] per[an ... ] i[š- ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 14",
+"nu ma-⸢a-an⸣ x x x [ ... ] pé-r[a-an ... ] i[š?- ... ]"
+]
+],
+"tr": "Wenn [ ... ] vo[r ... ].",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 4'",
+"hl": "",
+"master": "ḫan-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 1",
+"⸢ḫa-an?⸣-x-[ ... ] ¬¬¬"
+]
+],
+"tr": "[ ... ].",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu kāša ammuk {m}murš[ili ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 2'",
+"nu ka-a-ša am-mu-uk {m}⸢mur⸣-š[i-li ... ]"
+]
+],
+"tr": "[ ... ] ICH hier, Murš[ili, ... ].",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu=mu=ššan DINGIR{MEŠ} EN{MEŠ}-YA [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 3'",
+"nu-mu-uš-ša-an DINGIR{MEŠ} EN{MEŠ}-YA [ ... ]"
+]
+],
+"tr": "(Ihr) Götter, meine Herren, mir/mich [ ... ]!",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu=mu=kan ŠÀ-az laḫlaḫḫiman [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 4'",
+"nu-mu-kán ŠÀ-az la-aḫ-la-aḫ-ḫi-ma-⸢an⸣ [ … ]"
+]
+],
+"tr": "[Schickt]7 die Qual [fort] aus meinem8 Herzen!",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu=kan ḫinkan IŠTU KUR {URU}ḫatti [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 5'",
+"nu-kán ḫi-in-kán IŠ-TU KUR {URU}ḫa-at-ti [ … ]"
+]
+],
+"tr": "[Schickt] die Seuche aus dem Lande Ḫatti [fort]!",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 5'",
+"hl": "",
+"master": "ŠÀ KUR {URU}ḫat[ti ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 6'",
+"ŠÀ KUR ⸢{URU}ḫa-at⸣-[ti ... ]"
+]
+],
+"tr": "Im Inneren des Landes Ḫat[ti ... ].",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 5'",
+"hl": "",
+"master": "mān=ma=kan DINGIR{MEŠ}=ma BELU{MEŠ} ḫinkan IŠT[U ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 7'",
+"ma-a-an-ma-kán DINGIR{MEŠ}-ma BE-LU{MEŠ} ḫi-in-kán IŠ-T[U ... ]"
+]
+],
+"tr": "Falls aber (ihr) Götter, die Herren, die Seuche au[s dem Land nicht schickt?],",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 5'",
+"hl": "",
+"master": "ḫaršiyalliyaš=kan išpantuzziya-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 8'",
+"ḫar-ši-ya-al-li-ya-aš-kán1 iš-pa-an-tu-uz-zi-ya-a[l- ... ]"
+]
+],
+"tr": "die [wenigen] Brotopferer und Weinschen[ke, die noch übrig geblieben sind],",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu mān apūšš=a arḫa akkanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 9'",
+"nu ma-a-an a-pu-u-uš-ša ar-ḫa ak-kán-zi"
+]
+],
+"tr": "falls auch jene wegsterben,",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu ANA DINGIR{MEŠ} BE[LU{MEŠ} ... ] išpantuzzi kar(a)štari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 9'",
+"nu A-NA DINGIR{MEŠ} BE-[LU{MEŠ} ... ] iš-pa-an-tu-uz-zi kar-aš-ta-ri"
+]
+],
+"tr": "(dann) hören [Brot- und] Gussopfer für die Götter, die He[rren,] auf.",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu=mu uwatteni DIN[GIR ... ] waštul ḫartēni",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 10'",
+"nu-mu ú-wa-at-te-ni DIN[GIR ... ] wa-aš-túl ḫar-te-e-ni"
+]
+],
+"tr": "Später10 werdet (ihr) Gö[tter, meine Herren, … ] mir den Frevel vorhalten:",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 5'",
+"hl": "",
+"master": "kuwat=wa=nnaš NINDA.GUR4.RA-in išpantu[zzi ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 11'",
+"ku-wa-⸢at⸣-wa-an-na-aš NINDA.GUR4.RA-in iš-pa-an-t[u]-u[z-zi- ... ]"
+]
+],
+"tr": "„Warum [gebt ihr] uns Brot- (und) Gu[ssopfer nicht11]?“",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 5'",
+"hl": "",
+"master": "[k]inuna2 DINGIR{MEŠ} EN{MEŠ}-YA ANA KUR {URU}ḫatti genzu namma da[tten]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 12'",
+"[k]i-nu-na DINGIR{MEŠ} EN{MEŠ}-YA A-NA KUR {URU}ḫa-at-ti ge-en-zu nam-ma da-a[t-tén]"
+]
+],
+"tr": "[J]etzt aber, (ihr) Götter, meine Herren, ne[hmt] dem Lande Ḫatti (gegenüber) wieder eine gütige Gesinnung an:",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 5'",
+"hl": "",
+"master": "ḫinkan arḫa namma uiyatten",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 13'",
+"⸢ḫi⸣-in-kán ar-ḫa nam-ma u-i-ya-at-tén"
+]
+],
+"tr": "Die Seuche schickt wieder fort!",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu=kan ŠÀ KUR {URU}ḫatti [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 13'",
+"nu-kán ŠÀ KUR {URU}ḫa-at-ti [ ... ]"
+]
+],
+"tr": "Im Inneren des Landes Ḫatti [ ... ]!12",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 5'",
+"hl": "",
+"master": "n=at šešdu māu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 14'",
+"na-at še-eš-du ma-a-ú"
+]
+],
+"tr": "Es soll gedeihen und wachsen!",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 5'",
+"hl": "",
+"master": "n=at karuwiliyatta par[a- ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 14'",
+"na-at ka-ru-ú-i-li-ya-at-ta pa-r[a- ... ] ==="
+]
+],
+"tr": "Es soll [wieder] in den alten Zustand [ ... ]!",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1:T1": "Andere fassen den Satz als Frage auf, so etwa Beckman G.M. 1997e, 159: „What is this that you have done?“.",
+"§ 1:T2": "Zum Ausdruck des verstärkt gebrauchten, explizit ausgedrückten Personalpronomens sind hier Großbuchstaben gewählt. Hutter M. 2012a, 669 betont die autobiographische Involviertheit von Muršili, dem König, als Individuum und als Vertreter und Repräsentant des Staates.",
+"§ 1:T3": "Diese Textpassage begegnet auch in KUB 14.10 Vs. I 5-12 (CTH 378.2).",
+"§ 1:T4": "Mit Beckman G.M. 1997e, 157. Ähnlich Lebrun R. 1980e, 218. Zu nachgestellten kwit-Sätzen vgl. auch Hoffner H.A. – Melchert H.C. 2008a, 426. Singer I. 2002c, 56 fasst dieses und das vorangehende Kolon in einem Satz zusammen: „For twenty years now people have been dying [in great numbers] in Hatti.",
+"§ 1:T5": "Singer I. 2002c, 56 ergänzt hier: „Hatti [has been very badly damaged] by the plague“.",
+"§ 2:T6": "Wörtlich: „Nicht aber wird er warm“.",
+"§ 5':1": "Hier und beim folgenden Wort fehlt das Determinativ {LÚ.MEŠ}.",
+"§ 5':2": "Nach Hoffner H.A – Melchert H.C. 2008a, 395 ist kinuna im Junghethitischen nicht mehr analysierbar.",
+"§ 5':T7": "Vgl. KUB 14.14+ Rs .38'. (CTH 378.1).",
+"§ 5':T8": "Possessive Funktion ausgedrückt durch -mu.",
+"§ 5':T9": "Ähnlich KUB 14.14+ Rs. 35'f. (CTH 378.1).",
+"§ 5':T10": "Vgl. Rieken E. 2010b zum Ausdruck des zeitlichen Abstands zum Referenzzeitpunkt mittels der phraseologischen Konstruktion mit uwa-.",
+"§ 5':T11": "Die Ergänzung folgt hier inhaltlich Singer I. 2002c , 57 und fußt auf der Angabe der wörtlichen Rede, die den Göttern in den Mund gelegt wird.",
+"§ 5':T12": "Beckman G.M. 1997e, 159: „[Let the plague abate] in Ḫatti!“",
+"T1": "Andere fassen den Satz als Frage auf, so etwa Beckman G.M. 1997e, 159: „What is this that you have done?“.",
+"T2": "Zum Ausdruck des verstärkt gebrauchten, explizit ausgedrückten Personalpronomens sind hier Großbuchstaben gewählt. Hutter M. 2012a, 669 betont die autobiographische Involviertheit von Muršili, dem König, als Individuum und als Vertreter und Repräsentant des Staates.",
+"T3": "Diese Textpassage begegnet auch in KUB 14.10 Vs. I 5-12 (CTH 378.2).",
+"T4": "Mit Beckman G.M. 1997e, 157. Ähnlich Lebrun R. 1980e, 218. Zu nachgestellten kwit-Sätzen vgl. auch Hoffner H.A. – Melchert H.C. 2008a, 426. Singer I. 2002c, 56 fasst dieses und das vorangehende Kolon in einem Satz zusammen: „For twenty years now people have been dying [in great numbers] in Hatti.",
+"T5": "Singer I. 2002c, 56 ergänzt hier: „Hatti [has been very badly damaged] by the plague“.",
+"T6": "Wörtlich: „Nicht aber wird er warm“.",
+"T7": "Vgl. KUB 14.14+ Rs .38'. (CTH 378.1).",
+"T8": "Possessive Funktion ausgedrückt durch -mu.",
+"T9": "Ähnlich KUB 14.14+ Rs. 35'f. (CTH 378.1).",
+"T10": "Vgl. Rieken E. 2010b zum Ausdruck des zeitlichen Abstands zum Referenzzeitpunkt mittels der phraseologischen Konstruktion mit uwa-.",
+"T11": "Die Ergänzung folgt hier inhaltlich Singer I. 2002c , 57 und fußt auf der Angabe der wörtlichen Rede, die den Göttern in den Mund gelegt wird.",
+"T12": "Beckman G.M. 1997e, 159: „[Let the plague abate] in Ḫatti!“"
+}
+}

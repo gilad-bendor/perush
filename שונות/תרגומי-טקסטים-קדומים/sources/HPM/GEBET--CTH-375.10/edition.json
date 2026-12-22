@@ -1,0 +1,54 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.10",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.10 (TX 2014-07-05, TRde 2013-02-19)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … UR]U-[aš] ḫ[ūmanz(a) {LÚ.MEŠ}tapariyal]ēšš=a … ] {m}pimaškurušš=a",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ … UR]U-[aš] ⸢ḫu⸣-[u-ma-an-za] [{LÚ.MEŠ}ta-pa-ri-ya-l]e-e-eš-ša … ] [ … ]-x {m}pi-ma-aš-ku-ru1-uš-⸢ša⸣ ¬¬¬"
+]
+],
+"tr": "[ ... , die] g[anze St]a[dt,] und [die Befehlshab]er [ ... ] und Pimaškuru.",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ] URU-aš ḫūmanz(a) [{LÚ.MEŠ}tapariyal]ēš[š]=a [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"[ … ] ⸢URU⸣-aš ḫu-u-ma-an-za [{LÚ.MEŠ}ta-pa-ri-ya-le-e]-⸢eš⸣-[š]a x x x"
+]
+],
+"tr": "[ ... ], die ganze Stadt, und [die Befehlsha]be[r ... ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1':1": "Zeichen über Rasur."
+}
+}

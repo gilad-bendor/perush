@@ -1,0 +1,1585 @@
+{
+"kind": "GEBET",
+"cth": "CTH 371.1",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 371.1 (TX 2016-11-24, TRde 2016-11-24)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+},
+{
+"id": "§ 6'",
+"title": "§ 6'",
+"hl": ""
+},
+{
+"id": "§ 7'",
+"title": "§ 7'",
+"hl": ""
+},
+{
+"id": "§ 8'",
+"title": "§ 8'",
+"hl": ""
+},
+{
+"id": "§ 9'",
+"title": "§ 9'",
+"hl": ""
+},
+{
+"id": "§ 10'",
+"title": "§ 10'",
+"hl": ""
+},
+{
+"id": "§ 11'",
+"title": "§ 11'",
+"hl": ""
+},
+{
+"id": "§ 12'",
+"title": "§ 12'",
+"hl": ""
+},
+{
+"id": "§ 13'",
+"title": "§ 13'",
+"hl": ""
+},
+{
+"id": "§ 14'",
+"title": "§ 14'",
+"hl": ""
+},
+{
+"id": "§ 15'",
+"title": "§ 15'",
+"hl": ""
+},
+{
+"id": "§ 16'",
+"title": "§ 16'",
+"hl": ""
+},
+{
+"id": "§ 17'",
+"title": "§ 17'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "n=ašt[a ... takn]āš {d}UTU-i DINGIR{MEŠ}-ašš=a šipant[i]",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 1' /1'",
+"⸢na⸣-aš-t[a ... ták-na]-⸢a⸣-aš {d}UTU-i ⸢DINGIR{MEŠ}⸣-aš-⸢ša1 ši-pa⸣-an-t[i]"
+]
+],
+"tr": "Und [der König] libier[t] vor der Sonnengöttin der [Erd]e und den (anderen) Göttern",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu kē [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 2'",
+"nu ke-⸢e⸣ [ ... ] ¬¬¬"
+]
+],
+"tr": "und [spricht] dies[e Worte:]1",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 2'",
+"hl": "",
+"master": "duwa[ddu taknāš] {d}UTU-i",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 3'/2'",
+"du-wa-a[d-du ták-na-a-aš] {d}UTU-⸢i⸣"
+]
+],
+"tr": "Gna[de], Sonnengöttin [der Erde]!",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 2'",
+"hl": "",
+"master": "kāša SAG.DU-za LUGAL-uš mukiškezz[i]",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 3'/2'",
+"⸢ka-a-ša SAG⸣.DU-za LUGAL-uš mu-⸢ki⸣-iš-ke-ez-z[i]"
+]
+],
+"tr": "Der König hier ruf[t] dich (gerade)2 persönlich an3.",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=z(a) [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 4'",
+"⸢nu⸣-za x-[ … ]"
+]
+],
+"tr": "Er [ ...-t] für sich.",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ]x2-i šer=šit dārāi",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 4'/3'",
+"[ … ]-x-i še-er-ši-it da-⸢a⸣-ra-a-i"
+]
+],
+"tr": "[ ... ], strenge dich für ihn an.4",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 2'",
+"hl": "",
+"master": "DINGIR-LAM=du=z(a) yēt",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 3'",
+"DINGIR-LAM-du-za i-e-et"
+]
+],
+"tr": "Er hat dich zu (seinem persönlichen) Gott gemacht.",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ] nē-[ … ] IṢBAT",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 4'/3'",
+"x-[ … ] ⸢né⸣-e-x-[ … ]-x IṢ-BAT"
+]
+],
+"tr": "Er hat [ ... ] ergriffen.",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 2'",
+"hl": "",
+"master": "taknā=aš ḫaliḫlištari",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 5'/4'",
+"ták-na-a-aš ḫa-li-iḫ-li-iš-ta-ri ¬¬¬"
+]
+],
+"tr": "Er kniet sich (jetzt) nieder auf die Erde.",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 3'",
+"hl": "",
+"master": "takku=a[n attaš]=šiš kušduwāet",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 6'",
+"ták-⸢ku-wa⸣-[an at-ta-aš]-ši-iš ku-uš-du-wa-⸢a⸣-et"
+]
+],
+"tr": "Wenn sein [Vater] ih[n] verleumdet hat,",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 3'",
+"hl": "",
+"master": "zig=an lē ištamašši",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 6'/5'",
+"zi-ga-⸢an le⸣-[e] iš-ta-ma-aš-ši"
+]
+],
+"tr": "dann höre DU5 ihn nicht!",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 3'",
+"hl": "",
+"master": "ta[kku=an] ann[aš=šiš kušd]uwāet",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 6'/5'",
+"tá[k-ku-wa-an] an-n[a-aš-ši-iš ku-uš-d]u-wa-a-et"
+]
+],
+"tr": "We[nn seine] Mutt[er ihn verl]eumdet hat,",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 3'",
+"hl": "",
+"master": "zig=an lē ištamaš[š]i",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 7'/6'",
+"zi-ga-an le-e iš-ta-⸢ma-aš⸣-[š]i"
+]
+],
+"tr": "dann hör[e] DU sie nicht!",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 3'",
+"hl": "",
+"master": "takku=an [ŠEŠ-ŠU] kušduwāet",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 7'/6'",
+"ták-ku-wa-an [ŠEŠ-ŠU] ku-⸢uš-du-wa-a-et⸣"
+]
+],
+"tr": "Wenn [sein Bruder] ihn verleumdet hat,",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 3'",
+"hl": "",
+"master": "zig=an lē ištamašši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 8'",
+"⸢zi⸣-ga-an ⸢le⸣-e ⸢iš⸣-ta-ma-aš-ši"
+]
+],
+"tr": "dann höre DU ihn nicht!",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 3'",
+"hl": "",
+"master": "takku=an NIN-SU kušd[uwāet]",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 8' /7'",
+"ták-ku-an NIN-SÚ ku-uš-d[u-wa-a-et]"
+]
+],
+"tr": "Wenn seine Schwester ihn verle[umdet hat],",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 3'",
+"hl": "",
+"master": "zig=an lē ištamašši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 9'",
+"⸢zi⸣-ga-an le-e iš-ta-ma-aš-ši"
+]
+],
+"tr": "dann höre DU sie nicht!",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 3'",
+"hl": "",
+"master": "takku=an {LÚ}gainaš=šiš {LÚ}araš=ši[š] kušduwāet",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 9'/8'",
+"ták-ku-an {LÚ}ga-i-na-aš-ši-iš {LÚ}a-ra-aš-ši-i[š] ⸢ku-uš⸣-du-wa-a-et"
+]
+],
+"tr": "Wenn sein angeheirateter Verwandter (oder) sei[n] Freund ihn verleumdet hat,",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 3'",
+"hl": "",
+"master": "zig=an lē ištamašši",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 10'",
+"zi-ga-an le-e iš-ta-ma-aš-ši ¬¬¬"
+]
+],
+"tr": "dann höre DU ihn nicht!",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 4'",
+"hl": "",
+"master": "āššū IGI{ḪI.A}-KA lāk",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 11'",
+"a-aš-šu-u IGI{ḪI.A}-KA la-a-ak"
+]
+],
+"tr": "Neige deine gütigen Augen!",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 4'",
+"hl": "",
+"master": "LIM laplippuš kar(a)p",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 11'",
+"LI-IM ⸢la⸣-ap-li-ip-pu-uš kar-ap"
+]
+],
+"tr": "Hebe (deine) tausend Wimpern",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 4'",
+"hl": "",
+"master": "n=a[- … L]UGAL-un anda āššu šakuwaya",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 11'/9'",
+"na-[ … ] [L]UGAL-un an-da a-aš-šu ša-ku-wa-ya"
+]
+],
+"tr": "und [ ... ] blicke den [K]önig gütig an!",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 4'",
+"hl": "",
+"master": "GEŠTU{ḪI.A}-KA lāk",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 12'",
+"⸢GEŠTU{ḪI⸣}.A-KA la-a-ak"
+]
+],
+"tr": "Neige deine Ohren6",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu āššu uttar [i]štamaš",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. 12'/10'",
+"nu a-aš-šu ut-⸢tar⸣ [i]š-⸢ta⸣-ma-aš"
+]
+],
+"tr": "und [h]öre (sein) gutes Wort!",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu=ššan ANA MU{KAM}-[ … ] parā nanni",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 13'",
+"nu-uš-ša-an A-NA MU⸢{KAM}⸣-x-x pa-ra-a na3-⸢an?⸣4-ni"
+]
+],
+"tr": "Eile weiter zum Jahr [ ... ]7",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 4'",
+"hl": "",
+"master": "n=an=kan i[dālawaz] ⸢dā ⸣",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 13'",
+"na-an-kán i-[da-a-la-wa-az?] ⸢da-a⸣"
+]
+],
+"tr": "und nimm ihn weg vom B[ösen]!",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 4'",
+"hl": "",
+"master": "[n]=an āššawi pēdi tittanut",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 14'",
+"[n]a-an a-aš-ša-u-i pé-e-di ti-⸢it-ta⸣-nu-ut"
+]
+],
+"tr": "Stelle ihn an einen guten Ort!",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu utniyanti miy[a- … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 14'",
+"nu ut-ni-ya-an-ti mi-y[a- … ]"
+]
+],
+"tr": "In der Bevölkerung [ ... ] Gedei[hen]!8",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu māu šišdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 15'",
+"nu ma-a-⸢ú⸣ ši-iš-du"
+]
+],
+"tr": "Es wachse (und) gedeihe!",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu ANA DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} GEŠTIN išpanduzz[i] aršiyattaru",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 15'",
+"nu A-NA DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} GEŠTIN iš-pa-an-du-uz-z[i] ⸢ar⸣-ši-⸢ya⸣-at-ta-ru ¬¬¬"
+]
+],
+"tr": "Den Göttern soll reichlich Brot (und) Wein gedeihen!9",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 5'",
+"hl": "",
+"master": "duwaddu taknāš {d}UTU-aš {d}LAMMA-ŠU",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 17'",
+"⸢du⸣-wa-ad-du ták-⸢na⸣-a-aš {d}UTU-aš {d}LAMMA-ŠU"
+]
+],
+"tr": "Gnade, Schutzgottheit der Sonnengöttin der Erde!10",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 5'",
+"hl": "",
+"master": "DI-ma tuel ēštu",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 17'",
+"⸢DI-ma tu⸣-el e-eš-tu"
+]
+],
+"tr": "Das Recht11 aber soll deine (Sache) sein!",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu zi[k] azzikkī akkuškī",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 17'",
+"nu zi-i[k] az-zi-ik-ki-i ak-ku-uš-ki-i"
+]
+],
+"tr": "D[U] iss (jetzt)12 (und) trinke!",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu taknāš {d}UTU-i peran LUGAL-un āšš[u] memiški",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 18'",
+"nu ták-na-a-aš {d}UTU-i pé-ra-an LUGAL-un a-aš-š[u] me-mi-iš-ki"
+]
+],
+"tr": "Vor der Sonnengöttin der Erde sprich (dabei)13 gu[t] vom König!",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 5'",
+"hl": "",
+"master": "n=ašta ŠUMMI LUGAL taknāš {d}UTU-i peran āššu tar(a)ški",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 19'",
+"na-aš-ta ⸢ŠUM⸣-MI LUGAL ták-na-a-aš {d}UTU-i pé-ra-an a-aš-šu tar-aš-ki"
+]
+],
+"tr": "Vom Namen des Königs sprich (dabei) gut vor der Sonnengöttin der Erde!14",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 5'",
+"hl": "",
+"master": "[ … ] ABU-ŠU AMA-ŠU ŠEŠ-ŠU NIN-SU {LÚ}gainaš=šiš {LÚ}araš=šiš kušduwāezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 19'",
+"[ … ] A-BU-ŠU AMA-ŠU ŠEŠ-⸢ŠU⸣ NIN-SÚ {LÚ}ga-i-na-aš-ši-iš {LÚ}a-ra-aš-ši-iš ku-⸢uš⸣-du-wa-a-ez-zi"
+]
+],
+"tr": "[Wenn] sein Vater, seine Mutter, sein Bruder, seine Schwester, sein angeheirateter Verwandter (oder) sein Freund [ihn] verleumdet,",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 5'",
+"hl": "",
+"master": "z[i]g=an lē tarnatti",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 21'",
+"z[i]-⸢ga⸣-an le-e tar-na-at-ti ¬¬¬"
+]
+],
+"tr": "lass D[U] ihn nicht!",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 6'",
+"hl": "",
+"master": "duwaddu taknāš {d}UTU-waš {LÚ}SUKKAL-ŠU",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 22'",
+"du-wa-ad-du ták-na-a-aš {d}UTU-⸢wa⸣-aš {LÚ}SUKKAL-ŠU"
+]
+],
+"tr": "Gnade, Wesir der Sonnengöttin der Erde!",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 6'",
+"hl": "",
+"master": "DI-ma tuel ēštu",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 22'",
+"⸢DI⸣-ma ⸢tu⸣-el e-eš-tu"
+]
+],
+"tr": "Das Recht aber soll deine (Sache) sein!",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu [ … ] azzikkī akkuškī",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 22'",
+"nu [ … ] az-zi-ik-ki-i ak-ku-uš-⸢ki-i⸣"
+]
+],
+"tr": "[DU] iss (jetzt) (und) trinke!",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§ 6'",
+"hl": "",
+"master": "parā=ma QATAMMA memai",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 23'",
+"pa-ra-a-ma QA-TAM-MA me-ma-i ¬¬¬"
+]
+],
+"tr": "Weiter aber spricht er desgleichen.",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§ 7'",
+"hl": "",
+"master": "duwaddu taknāš {d}UTU-waš [AR]AD{MEŠ}-ŠU",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 24'",
+"⸢du⸣-wa-ad-du ták-na-a-aš {d}UTU-wa-aš [AR]AD{MEŠ}-ŠU"
+]
+],
+"tr": "Gnade, (ihr) Diener der Sonnengöttin der Erde,",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§ 7'",
+"hl": "",
+"master": "šašnušgatteni(y)=a[n] [t]ašnuškettani(y)=an kwiēš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 24'",
+"ša-aš-nu-uš-ga-at-te-ni-ya-a[n] [t]a5-aš-nu-uš-ke-⸢et⸣-ta-ni-ya-an ku-⸢i⸣-e-eš"
+]
+],
+"tr": "die ihr si[e] (abends) zu Bette [g]eleitet und (morgens) stärkt!15",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§ 7'",
+"hl": "",
+"master": "DI-ma šumenzan ēš[tu]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 25'",
+"DI-ma ⸢šu⸣-me-en-za-an e-⸢eš⸣-[tu]"
+]
+],
+"tr": "Das Recht aber [so]ll eure (Sache) sein!",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … ] ēzzašten ekutten",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 26'",
+"[ _ ] ⸢e⸣-ez-za-aš-te-⸢en⸣ e-ku-ut-te-en"
+]
+],
+"tr": "[ ... ] esst (jetzt) (und) trinkt!16",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§ 7'",
+"hl": "",
+"master": "parā=ma QATAMMA memai",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 26'",
+"pa-ra-a-ma QA-TAM-MA me-ma-⸢i⸣ ¬¬¬"
+]
+],
+"tr": "Weiter aber spricht er desgleichen.",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§ 8'",
+"hl": "",
+"master": "[duw]addu {d}dārawa",
+"words": [],
+"mss": [
+[
+"A1",
+"u. R. 27'",
+"[du-wa]-ad-du {d}da-a-ra-wa"
+]
+],
+"tr": "[Gna]de, Darawa!",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§ 8'",
+"hl": "",
+"master": "DI-ma tuel ēštu",
+"words": [],
+"mss": [
+[
+"A1",
+"u. R. 27'",
+"⸢DI⸣-ma ⸢tu⸣-el e-eš-tu"
+]
+],
+"tr": "Das Recht aber soll deine (Sache) sein!",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§ 8'",
+"hl": "",
+"master": "nu [ … azzi]kkī akkuškī",
+"words": [],
+"mss": [
+[
+"A1",
+"u. R. 27'",
+"nu x-[ … ] [az-zi-i]k-ki-i ak-⸢ku⸣-uš-ki-i"
+]
+],
+"tr": "[DU is]s (jetzt) (und) trinke!",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§ 8'",
+"hl": "",
+"master": "nu taknāš {d}UTU-i pera[n … āššu m]emiš[ki ]",
+"words": [],
+"mss": [
+[
+"A1",
+"u. R. 28'",
+"nu ták-na-a-aš {d}UTU-i pé-ra-[an … ] [a-aš-šu m]e-mi-iš-⸢ki⸣"
+]
+],
+"tr": "Vo[r] der Sonnengöttin der Erde [s]prich (dabei)[gut vom König] !",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§ 8'",
+"hl": "",
+"master": "n=ašta ŠUMMI LUGAL taknāš {d}UTU-i [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"u. R. 29'",
+"⸢na⸣-aš-ta ⸢ŠUM⸣-MI LUGAL ták-na-a-aš {d}UTU-i [ … ] [ _ _ _ ]-x"
+]
+],
+"tr": "Vom Namen des Königs [sprich (dabei) gut vor der Sonnengöttin der Erde]!",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§ 8'",
+"hl": "",
+"master": "takku=an ABU-Š[U A]MA-ŠU ŠEŠ-ŠU NIN-SU {LÚ}[gainaš=šiš {LÚ}araš=ši]š kušduwā[et ]",
+"words": [],
+"mss": [
+[
+"A1",
+"u. R. 30'",
+"⸢ták-ku⸣-an A-BU-Š[U A]MA-⸢ŠU ŠEŠ⸣-ŠU NIN-⸢SÚ⸣ {LÚ}[ga-i-na-aš-ši-iš] [{LÚ}a-ra-aš-ši-i]š ku-uš-du-wa-a-⸢et⸣"
+]
+],
+"tr": "Wenn sei[n] Vater, seine [Mu]tter, sein Bruder, seine Schwester, [sein angeheirateter Verwandter (oder) sein Freund] ihn verleumdet [hat],17",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§ 8'",
+"hl": "",
+"master": "zig=an lē tarn[atti ]",
+"words": [],
+"mss": [
+[
+"A1",
+"u. R. 31'",
+"⸢zi⸣-ga-an le-e ⸢tar⸣-n[a-at-ti] ¬¬¬"
+]
+],
+"tr": "la[ss] DU ihn nicht!",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§ 9'",
+"hl": "",
+"master": "[duwadd]u {d}parāya",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 32'",
+"[du-wa-ad-d]u {d}pa-ra-a-ya"
+]
+],
+"tr": "[Gnad]e, Parāya!",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§ 9'",
+"hl": "",
+"master": "DI-ma tuel ēštu",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 32'",
+"DI-ma tu-el e-eš-tu"
+]
+],
+"tr": "Das Recht aber soll deine (Sache) sein!",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§ 9'",
+"hl": "",
+"master": "nu zi[k … akku]škī",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 32'",
+"nu zi-[ik … ] [ak-ku-u]š-⸢ki⸣-i"
+]
+],
+"tr": "D[U iss (jetzt) (und) trin]ke!",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§ 9'",
+"hl": "",
+"master": "nu taknāš {d}UTU-i peran LUGAL-un āšš[u memiški]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 33'",
+"nu ták-na-a-aš {d}UTU-i pé-ra-an LUGAL-un a-aš-š[u me-mi-iš-ki]"
+]
+],
+"tr": "Vor der Sonnengöttin der Erde [sprich] (dabei) gu[t] vom König !",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§ 9'",
+"hl": "",
+"master": "n=[ašt]a ŠUMMI LUGAL taknāš {d}UTU-i peran āššu tar(a)ški",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 34'",
+"n[a-aš-t]a ŠUM-MI LUGAL ták-na-a-aš {d}UTU-i pé-ra-an a-aš-šu tar-aš-ki"
+]
+],
+"tr": "Vom Namen des Königs sprich (dabei) gut vor der Sonnengöttin der Erde.",
+"trlang": "DE"
+},
+{
+"n": "59",
+"sec": "§ 9'",
+"hl": "",
+"master": "[ … ] A-BU-ŠU AMA-ŠU ŠEŠ-ŠU NIN-SU {LÚ}gainaš=šiš {LÚ}araš=š[iš] kušduwāet",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 34'",
+"[ … ] A-BU-⸢ŠU⸣ AMA-ŠU ŠEŠ-ŠU NIN-SÚ {LÚ}ga-i-na-aš-ši-iš {LÚ}a-ra-aš-š[i-iš] ku-uš-du-wa-a-et"
+]
+],
+"tr": "[Wenn] sein Vater, seine [Mu]tter, sein Bruder, seine Schwester, sein angeheirateter Verwandter (oder) s[ein] Freund [ihn] verleumdet hat,18",
+"trlang": "DE"
+},
+{
+"n": "60",
+"sec": "§ 9'",
+"hl": "",
+"master": "zig=an ⸢lē⸣ tarnatti",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 36'",
+"zi-ga-an ⸢le-e⸣ tar-na-at-ti ¬¬¬"
+]
+],
+"tr": "lass DU ihn nicht!",
+"trlang": "DE"
+},
+{
+"n": "61",
+"sec": "§ 10'",
+"hl": "",
+"master": "duwadu {d}GAL {LÚ.MEŠ}[ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 37'",
+"du-wa-du {d}⸢GAL⸣ {LÚ.MEŠ}x x"
+]
+],
+"tr": "Gnade, Ober[eunuch]!",
+"trlang": "DE"
+},
+{
+"n": "62",
+"sec": "§ 10'",
+"hl": "",
+"master": "[ … t]uel ēštu",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 37'",
+"[ _ _ t]u-⸢el⸣ e-eš-tu"
+]
+],
+"tr": "[Das Recht aber soll d]eine (Sache) sein!",
+"trlang": "DE"
+},
+{
+"n": "63",
+"sec": "§ 10'",
+"hl": "",
+"master": "KI.MIN",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 37'",
+"KI.MIN ¬¬¬"
+]
+],
+"tr": "Desgleichen.",
+"trlang": "DE"
+},
+{
+"n": "64",
+"sec": "§ 11'",
+"hl": "",
+"master": "duwadu {d}GAL {LÚ.MEŠ}ŠU.I",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 38'",
+"du-wa-du {d}⸢GAL⸣ {LÚ.MEŠ}ŠU.⸢I ⸣"
+]
+],
+"tr": "Gnade, Oberbarbier!",
+"trlang": "DE"
+},
+{
+"n": "65",
+"sec": "§ 11'",
+"hl": "",
+"master": "DI-ma [ … ] ēštu",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 38'",
+"⸢DI⸣-ma [ _ _ ] e-eš-tu"
+]
+],
+"tr": "Das Recht aber soll [deine (Sache)] sein!",
+"trlang": "DE"
+},
+{
+"n": "66",
+"sec": "§ 11'",
+"hl": "",
+"master": "KI.MIN",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 38'",
+"KI.MIN ¬¬¬"
+]
+],
+"tr": "Desgleichen.",
+"trlang": "DE"
+},
+{
+"n": "67",
+"sec": "§ 12'",
+"hl": "",
+"master": "duwa[dd]u {d}ḫilaššiš",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 39'",
+"du-wa-a[d-d]u {d}ḫi-la-aš-ši-iš"
+]
+],
+"tr": "Gna[d]e, Ḫilašši19!",
+"trlang": "DE"
+},
+{
+"n": "68",
+"sec": "§ 12'",
+"hl": "",
+"master": "DI-ma tuel ēštu",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 39'",
+"DI-ma ⸢tu-el⸣ e-eš-tu"
+]
+],
+"tr": "Das Recht aber soll deine (Sache) sein!",
+"trlang": "DE"
+},
+{
+"n": "69",
+"sec": "§ 12'",
+"hl": "",
+"master": "KI.MIN",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 39'",
+"⸢KI⸣.MIN ¬¬¬"
+]
+],
+"tr": "Desgleichen.",
+"trlang": "DE"
+},
+{
+"n": "70",
+"sec": "§ 13'",
+"hl": "",
+"master": "nu mān uwatteni",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 40'",
+"nu ma-a-[a]n ú-wa-at-te-ni"
+]
+],
+"tr": "Wenn ihr (scil. aus der Unterwelt) kommt,",
+"trlang": "DE"
+},
+{
+"n": "71",
+"sec": "§ 13'",
+"hl": "",
+"master": "n=ašta āššu šarā udatten",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 40'",
+"na-aš-⸢ta⸣ a-aš-⸢šu⸣ ša-⸢ra⸣-a ú-da-at-te-en"
+]
+],
+"tr": "bringt Gutes herauf!",
+"trlang": "DE"
+},
+{
+"n": "72",
+"sec": "§ 13'",
+"hl": "",
+"master": "māu šišdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 41'",
+"⸢ma⸣-a-ú ši-iš-du"
+]
+],
+"tr": "Es wachse (und) gedeihe!",
+"trlang": "DE"
+},
+{
+"n": "73",
+"sec": "§ 13'",
+"hl": "",
+"master": "nu EGIR.UD-MI [DING]IR{MEŠ}-nan uddār irḫān ēšt[u ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 41'",
+"nu EGIR.UD-MI [DING]IR{MEŠ}-na-an ud-⸢da⸣-a-ar ir-ḫa-a-an e-eš-t[u]"
+]
+],
+"tr": "In Zukunft sollen die Worte der [Göt]ter der Reihe nach durchgeführt (= gesprochen) sein!",
+"trlang": "DE"
+},
+{
+"n": "74",
+"sec": "§ 13'",
+"hl": "",
+"master": "maḫḫan taknāš {d}UTU-un irḫāet",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 42'",
+"m[a]-aḫ-ḫa-an ták-na-a-aš {d}UTU-un ir-ḫa-a-et"
+]
+],
+"tr": "Wie er (scil. der König) die Sonnengöttin der Erde durchgeführt (= gefeiert) hat,",
+"trlang": "DE"
+},
+{
+"n": "75",
+"sec": "§ 13'",
+"hl": "",
+"master": "katta=ma šumāš irḫāet",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 42'",
+"kat-ta-⸢ma⸣ šu-ma-a-aš ir-ḫa-a-et"
+]
+],
+"tr": "(und) er weiter euch durchführt (= gefeiert) hat,",
+"trlang": "DE"
+},
+{
+"n": "76",
+"sec": "§ 13'",
+"hl": "",
+"master": "[... LUGAL]-un appašiwatta [ir]ḫatten",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 42'",
+"[ … ] [LUGAL]-un ap-pa ši-wa-at-ta [ir]-ḫa-at-te-en"
+]
+],
+"tr": "[ ... ] führt (= behandelt) in Zukunft den [König] durch!",
+"trlang": "DE"
+},
+{
+"n": "77",
+"sec": "§ 13'",
+"hl": "",
+"master": "nu=ššan ANA UD{KAM.ḪI.A} [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 43'",
+"nu-uš-ša-[a]n ⸢A-NA UD{KAM⸣}.ḪI.A [ … ] ¬¬¬"
+]
+],
+"tr": "Und an den Tagen [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "78",
+"sec": "§ 14'",
+"hl": "",
+"master": "n=an=kan idālauwaz dātten",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 44'",
+"na-an-kán i-da-a-la-u-wa-az da-a-at-⸢te⸣-en"
+]
+],
+"tr": "Nehmt ihn (scil. den König) aus dem Bösen!",
+"trlang": "DE"
+},
+{
+"n": "79",
+"sec": "§ 14'",
+"hl": "",
+"master": "n[a- … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 44'",
+"n[a- … ]"
+]
+],
+"tr": "Und [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "80",
+"sec": "§ 14'",
+"hl": "",
+"master": "mān uwatteni=ma",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 45'",
+"ma-a-an ú-wa-at-te-ni-ma"
+]
+],
+"tr": "Wenn ihr aber (scil. aus der Unterwelt) kommt,20",
+"trlang": "DE"
+},
+{
+"n": "81",
+"sec": "§ 14'",
+"hl": "",
+"master": "nu=šmaš pera[n ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 45'",
+"nu-uš-ma-aš pé-ra-a[n ... ]"
+]
+],
+"tr": "[ ... ] vo[r] euch21 [ ... ]!",
+"trlang": "DE"
+},
+{
+"n": "82",
+"sec": "§ 14'",
+"hl": "",
+"master": "[ ... ] ašandu",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 46'",
+"[ ... ] ⸢a⸣-ša-an-du"
+]
+],
+"tr": "[ ... ] sollen sie sein!",
+"trlang": "DE"
+},
+{
+"n": "83",
+"sec": "§ 14'",
+"hl": "",
+"master": "nu taknāš {d}UTU-waš pera[n … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 46'",
+"nu ták-na-a-aš {d}UTU-wa-⸢aš pé-ra⸣-[an … ]"
+]
+],
+"tr": "Vo[r] der Sonnengöttin der Erde [ ... ]!",
+"trlang": "DE"
+},
+{
+"n": "84",
+"sec": "§ 14'",
+"hl": "",
+"master": "nu LUGAL-waš ŠUM-ŠU āššu [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 47'",
+"nu LUGAL-wa-aš ŠUM-ŠU a-aš-šu x-[ … ] ¬¬¬"
+]
+],
+"tr": "Vom Namen des König [sprich/sprecht ... ]22 gut!",
+"trlang": "DE"
+},
+{
+"n": "85",
+"sec": "§ 15'",
+"hl": "",
+"master": "kušduwata [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 48'",
+"ku-uš-du-wa-ta x-[ … ]"
+]
+],
+"tr": "Verleumdung [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "86",
+"sec": "§ 15'",
+"hl": "",
+"master": "n=aš lē e-[ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 49'",
+"na-aš le-e e-[ … ]"
+]
+],
+"tr": "Er soll nicht [ ... ]!",
+"trlang": "DE"
+},
+{
+"n": "87",
+"sec": "§ 15'",
+"hl": "",
+"master": "kwēl id[a- … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 50'",
+"ku-e-el i-d[a- … ] ¬¬¬"
+]
+],
+"tr": "Wessen bös[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "88",
+"sec": "§ 16'",
+"hl": "",
+"master": "uddā[r … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 51'",
+"ud-da-⸢a⸣-[ar … ]"
+]
+],
+"tr": "Wort[e ... ]",
+"trlang": "DE"
+},
+{
+"n": "89",
+"sec": "§ 16'",
+"hl": "",
+"master": "iš-[ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 52'",
+"iš-[ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "90",
+"sec": "§ 17'",
+"hl": "",
+"master": "",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 53'",
+"x-[ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1':1": "Der zweite kopierte Senkrechte in der Autographie rührt offenbar von einem gespaltenen Griffel her. Auch die Senkrechten der drei DINGIR/an-Zeichen und des Zeichens UTU in dieser Zeile erscheinen nach Fotokollation doppelt.",
+"§ 1':T1": "Nach Singer I. 2002c, 22.",
+"§ 2':2": "Die Aufteilung der Passage in zwei Syntagmen folgt einem Vorschlag von H.C. Melchert (Mail vom 13.01.2012). Er schlägt außerdem die Lesung {d}UT]U-i nach der Lücke vor. Dies lässt sich allerdings anhand der Zeichenspuren am Foto nicht wahrscheinlich machen.",
+"§ 2':T2": "Funktionsspektrum von -ške-.",
+"§ 2':T3": "Zu Bedeutung von mūgā(e)- als 'anrufen' im Sinne von 'zur Aktion drängen' vgl. Melchert H.C. 2010f, 213. Bei dem Gebet handelt es sich also um ein mugawar, vgl. auch Güterbock H.G. 1978b, 128.",
+"§ 2':T4": "H. Craig Melchert (Mail vom 13.01.2012) schlägt eine Ergänzung und Übersetzung „[Sonnengöttin der Erde], strenge dich für ihn an“ vor.",
+"§ 3':T5": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"§ 4':3": "Lesung nach Kollation am Foto.",
+"§ 4':4": "Nach Fotokollation scheint die Lesung möglich.",
+"§ 4':T6": "Man beachte lexikalische Verschränkung in Vs. 11'-12' āššū IGI{ḪI.A}=KA lāk [... L]UGAL-un anda āššu šakuwaya ⸢GEŠTU{ḪI⸣.A} lāk.",
+"§ 4':T7": "Gut lesbar ist nu=ššan ANA MU{KAM}-[ ... ] parā x-x-ni. Die Ergänzung nanni folgt Friedrich J. 1957a, 223. Er übersetzt ibid. 221: „Und schiebe(?) für seine Jahre (das Ende?) hinaus(?) und [ni]mm ihn [aus dem] B[ösen]“. Anders Ünal A. 1991a, 794 („[Ei]le zu deinem Ergebenen (und) [erlö]se ihn [von dem] B[ösen]“) und Singer I. 2002c, 22 („[ ... ] forth to your servant, free him [from evil]“). Zu einer Lesung ANA ARAD=KA, die die beiden letztgenannten Übersetzungen offenbar voraussetzen, passen die Spuren allerdings nicht.",
+"§ 4':T8": "Ünal A. 1991a übersetzt „[Lass] auf dem Lande Gede[ihen herrschen]“, obwohl mit Neu E. 1989a die -ant-Bildung utniyant- (zu utne- 'Land') als 'Bevölkerung' zu interpretieren ist. Ähnlich Singer I. 2002c, 22.",
+"§ 4':T9": "Zur Bedeutung s. Neu E. 1968a, 16 s.v. aršai-/aršiya- 'pflanzen, hegen'; med. 'sich gut nähren, sich pflegen; gedeihen'.",
+"§ 5':T10": "Als Vermittler des Gebets wird hier und in der Folge der Hof- und Beamtenstab des sumerischen Unterweltspalastes angerufen (vgl. Haas V. 1994a, 133).",
+"§ 5':T11": "Nach HW² H, 153b s.v. ḫanneššar, wo die Textstelle mit „Das Recht aber soll dein sein“ wiedergegeben wird. Friedrich J. 1957a, 223 zieht statt DI-ma auch eine Lesung als SILIM-ma 'das Wohlergehen aber' in Betracht. Singer I. 2002c, 23 und 27 Anm. 2 legt eine emendierte Lesung ki-ma zugrunde und übersetzt: „May this be yours“.",
+"§ 5':T12": "Funktionsspektrum von -ške-, ebenso in den folgenden Paragraphen.",
+"§ 5':T13": "Funktionsspektrum von -ške-, ebenso im folgenden Kolon sowie in den folgenden Paragraphen.",
+"§ 5':T14": "Dieser und der vorangegangene Satz weisen eine chiastische Wortfolge auf.",
+"§ 7':5": "Lesung nach Singer I. 2002c, 27.",
+"§ 7':T15": "Die asyndetischen Verben šašnušgatteni und tašnuškettani korrelieren miteinander sowohl durch Assonanz als auch durch den Kontrast des poetischen Bildes.",
+"§ 7':T16": "Hier im Gegensatz zu Vs. 17'-18' und Vs 22'-23' ohne Suffix -ške-.",
+"§ 8':T17": "Übersetzung ergänzt nach Vs.18'-21'.",
+"§ 9':T18": "Übersetzung ergänzt nach Vs.18'-21'.",
+"§ 12':T19": "dḪilašši ist der Genius des Torhofes der Unterwelt (Haas V. 1994a, 133).",
+"§ 14':T20": "Vgl. Rs 40'.",
+"§ 14':T21": "-šmaš kann sowohl Dat./Lok. des Personalpronomens der 2. als auch der 3. Person Plural sein. Singer I. 2002c, 23 übersetzt „before them“ ohne zu spezifizieren, auf wen oder was sich -šmaš beziehen könnte.",
+"§ 14':T22": "Vgl. die Parallelstellen im selben Text, z.B. Vs. 19'.",
+"T1": "Nach Singer I. 2002c, 22.",
+"T2": "Funktionsspektrum von -ške-.",
+"T3": "Zu Bedeutung von mūgā(e)- als 'anrufen' im Sinne von 'zur Aktion drängen' vgl. Melchert H.C. 2010f, 213. Bei dem Gebet handelt es sich also um ein mugawar, vgl. auch Güterbock H.G. 1978b, 128.",
+"T4": "H. Craig Melchert (Mail vom 13.01.2012) schlägt eine Ergänzung und Übersetzung „[Sonnengöttin der Erde], strenge dich für ihn an“ vor.",
+"T5": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"T6": "Man beachte lexikalische Verschränkung in Vs. 11'-12' āššū IGI{ḪI.A}=KA lāk [... L]UGAL-un anda āššu šakuwaya ⸢GEŠTU{ḪI⸣.A} lāk.",
+"T7": "Gut lesbar ist nu=ššan ANA MU{KAM}-[ ... ] parā x-x-ni. Die Ergänzung nanni folgt Friedrich J. 1957a, 223. Er übersetzt ibid. 221: „Und schiebe(?) für seine Jahre (das Ende?) hinaus(?) und [ni]mm ihn [aus dem] B[ösen]“. Anders Ünal A. 1991a, 794 („[Ei]le zu deinem Ergebenen (und) [erlö]se ihn [von dem] B[ösen]“) und Singer I. 2002c, 22 („[ ... ] forth to your servant, free him [from evil]“). Zu einer Lesung ANA ARAD=KA, die die beiden letztgenannten Übersetzungen offenbar voraussetzen, passen die Spuren allerdings nicht.",
+"T8": "Ünal A. 1991a übersetzt „[Lass] auf dem Lande Gede[ihen herrschen]“, obwohl mit Neu E. 1989a die -ant-Bildung utniyant- (zu utne- 'Land') als 'Bevölkerung' zu interpretieren ist. Ähnlich Singer I. 2002c, 22.",
+"T9": "Zur Bedeutung s. Neu E. 1968a, 16 s.v. aršai-/aršiya- 'pflanzen, hegen'; med. 'sich gut nähren, sich pflegen; gedeihen'.",
+"T10": "Als Vermittler des Gebets wird hier und in der Folge der Hof- und Beamtenstab des sumerischen Unterweltspalastes angerufen (vgl. Haas V. 1994a, 133).",
+"T11": "Nach HW² H, 153b s.v. ḫanneššar, wo die Textstelle mit „Das Recht aber soll dein sein“ wiedergegeben wird. Friedrich J. 1957a, 223 zieht statt DI-ma auch eine Lesung als SILIM-ma 'das Wohlergehen aber' in Betracht. Singer I. 2002c, 23 und 27 Anm. 2 legt eine emendierte Lesung ki-ma zugrunde und übersetzt: „May this be yours“.",
+"T12": "Funktionsspektrum von -ške-, ebenso in den folgenden Paragraphen.",
+"T13": "Funktionsspektrum von -ške-, ebenso im folgenden Kolon sowie in den folgenden Paragraphen.",
+"T14": "Dieser und der vorangegangene Satz weisen eine chiastische Wortfolge auf.",
+"T15": "Die asyndetischen Verben šašnušgatteni und tašnuškettani korrelieren miteinander sowohl durch Assonanz als auch durch den Kontrast des poetischen Bildes.",
+"T16": "Hier im Gegensatz zu Vs. 17'-18' und Vs 22'-23' ohne Suffix -ške-.",
+"T17": "Übersetzung ergänzt nach Vs.18'-21'.",
+"T18": "Übersetzung ergänzt nach Vs.18'-21'.",
+"T19": "dḪilašši ist der Genius des Torhofes der Unterwelt (Haas V. 1994a, 133).",
+"T20": "Vgl. Rs 40'.",
+"T21": "-šmaš kann sowohl Dat./Lok. des Personalpronomens der 2. als auch der 3. Person Plural sein. Singer I. 2002c, 23 übersetzt „before them“ ohne zu spezifizieren, auf wen oder was sich -šmaš beziehen könnte.",
+"T22": "Vgl. die Parallelstellen im selben Text, z.B. Vs. 19'."
+}
+}

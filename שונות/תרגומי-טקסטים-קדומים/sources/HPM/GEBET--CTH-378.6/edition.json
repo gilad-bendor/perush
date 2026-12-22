@@ -1,0 +1,201 @@
+{
+"kind": "GEBET",
+"cth": "CTH 378.6",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 378.6 (TX 2015-01-05, TRde 2015-01-05)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3''",
+"title": "§ 3''",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1'",
+"[ ... ] x ¬¬¬"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]-īškemi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2'",
+"[ ...]-⸢i⸣-iš-⸢ke⸣-mi"
+]
+],
+"tr": "Ich [ ... ]-e [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3'",
+"[ ... ]-x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]-mu=kan [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 5'",
+"[ ... ]-x-x-x-mu-kán [ ... ]"
+]
+],
+"tr": "mir/mich [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... {UR]}Uḫatti [ ... ] uiyatten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6'",
+"[ ... {UR]}Uḫa-at-ti [ ... ]-x u-i-ya-at-te-en"
+]
+],
+"tr": "[ ... aus] Ḫatti [ ... ] schickt!",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]=ma=kan DINGIR{MEŠ}-ŠU [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 8'",
+"[ ... ]-x-ma-kán DINGIR{MEŠ}-ŠU [ ... ]"
+]
+],
+"tr": "[ ... ] aber seine Götter [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... =m]a ARAD DINGIR-LIM [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 9'",
+"[ ... -m]a ARAD DINGIR-LIM [ ... ]"
+]
+],
+"tr": "[ ... ab]er der/den Diener der Gottheit [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]{MEŠ} [{} {...} {}]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10'",
+"[ ... ]⸢{MEŠ}⸣ [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 11'",
+"[ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]-kiya-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 12'",
+"[ ... ]-⸢ki-ya⸣-[ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 3''",
+"hl": "",
+"master": "[ ... ] DINGIR{MEŠ} [{} {...} {}]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 1'",
+"[ ... ] ⸢DINGIR?⸣{MEŠ} [{} {...} {}]"
+]
+],
+"tr": "[ ... ] Götter.",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

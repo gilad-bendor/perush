@@ -1,0 +1,661 @@
+{
+"kind": "GEBET",
+"cth": "CTH 376.4",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 376.4 (TX 2014-08-28, TRde 2015-01-06)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3''",
+"title": "§ 3''",
+"hl": ""
+},
+{
+"id": "§ 4'''",
+"title": "§ 4'''",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... p]arā [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 1'",
+"[ ... ] x x [ ... ] [ ... p]a-ra-a ⸢kal⸣-[la-an-ga-an-za]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... nu]=mu {d}UTU {URU}ar[inna ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 3'",
+"[nu]-mu {d}UTU {URU}⸢a⸣-r[i-in-na ... ]"
+]
+],
+"tr": "[ ... Und] mir, Sonnengöttin von Ar[inna, ... ].",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ] kwit memi[škemi]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 4'",
+"[ … ] ku-it me-mi-i[š-ke-mi]"
+]
+],
+"tr": "Was [ich dir (jetzt)1] sag[e],",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ištam]āški",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 5'",
+"[ _ _ iš-ta-ma]-⸢a⸣-aš-ki ¬¬¬"
+]
+],
+"tr": "[hör]e [es]!",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ] nakkiš DINGIR-LIM-i[š]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 6'",
+"[ … ] na-ak-ki-iš DINGIR-LIM-i[š]"
+]
+],
+"tr": "[DU2, Sonnengöttin von Arinna] (bist) eine gewichtige Gotthei[t].",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ANA DINGIR-LIM]-YA INA KUR {URU}ḫatti=pa[t … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 7'",
+"[ … A-NA DINGIR-LIM]-YA ⸢I⸣-NA KUR {URU}ḫa-at-ti-pá[t] [ … ]"
+]
+],
+"tr": "[Gestärkt (sind)] die Tempel [für dich,] meine [Gottheit,] nu[r] im Lande Ḫatti.3",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 2'",
+"hl": "",
+"master": "[namma=ma=t]a damēdani KUR-e É.DI[NGIR-KA … ēšz]i",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 8'",
+"[nam-ma-ma-t]a da-me-e-da-ni KUR-e É.DI[NGIR-KA] [ … e-eš-z]i"
+]
+],
+"tr": "[Ferner aber gibt es für d]ich [nirgendwo] in einem anderen Land einen Te[mpel von dir].",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=tta EZEN4{ḪI.A} SÍSKUR{ḪI.A}=y[a … šupp]i parkwi peškanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 9'",
+"nu-ut-ta ⸢EZEN4{ḪI⸣}.A SÍSKUR{ḪI.A}-y[a] [ … šu-up-p]í pár-ku-i pé-eš-kán-zi"
+]
+],
+"tr": "Feste un[d] Opfer pflegt man dir [nur im Lande Ḫatti rei]n (und) heilig zu geben.4",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … dammēd]ani KUR-e UL kuwapikki [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 11'",
+"[ … dam-me-e-d]a-ni KUR-e Ú-UL ku-wa-pí-ik-ki [ … ]"
+]
+],
+"tr": "[Ferner aber gibt man dir] nirgendwo [in einem ande]ren Land.5",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 2'",
+"hl": "",
+"master": "[É{MEŠ}.DINGIR{ME]}Š=ya=tta pargūwa IŠTU KÙ.BABBAR [GUŠKIN … INA] KUR {URU}ḫatti=pat ēšzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 12'",
+"[É{MEŠ}.DINGIR{ME]}Š-ya-at-ta pár-gu-u-wa IŠ-TU KÙ.BABBAR [ GUŠKIN … I-NA] KUR {URU}ḫa-at-ti-pát e-eš-zi"
+]
+],
+"tr": "Und deine6 [Tempe]l sind nur [im] Lande Ḫatti hoch (und) mit Gold [(und) Silber geschmückt].7",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … tamē]dani KUR-e UL kuwapikki [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 14'",
+"[ … ta-me-e]-⸢da⸣-ni KUR-⸢e Ú-UL⸣ ku-wa-pí-ik-ki [ _ _ _ ]"
+]
+],
+"tr": "[Ferner aber ist das für dich] nirgendwo in einem [ande]ren Land (so).",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 2'",
+"hl": "",
+"master": "[{DUG}GAL{ḪI.A}=t]a BIBRI{ḪI.A} KÙ.BABBAR GUŠKIN NA4{ḪI.A} [INA KUR {URU}ḫatti=pa]t ēšzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 15'",
+"[{DUG}GAL{ḪI.A}-t]a BI-IB-RI{ḪI.A} KÙ.BABBAR ⸢GUŠKIN⸣ NA4{ḪI.A} [I-NA KUR {URU}ḫa-at-ti-pá]t? e-eš-zi"
+]
+],
+"tr": "[Becher] (und) Rhytha aus Silber, Gold (und) Edelsteinen gibt es für [di]ch [nu]r [im Lande Ḫatti].",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 2'",
+"hl": "",
+"master": "EZEN4{ḪI.A}=ya=tta [ … m]īyanaš zēnandaš [ … ḫami]šḫandaš auliu[š m]ukiššanaš [ … INA KUR {URU}ḫat]ti=pat ēšš[anzi]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 16'",
+"EZEN4{ḪI.A}-ya-at-ta [ … m]i-i-ya-na-aš zé-e-na-an-⸢da-aš⸣ [ … ḫa-mi-i]š-ḫa-an-da-aš a-ú-⸢li⸣-u[š m]u-⸢ki⸣-iš-ša-na-aš [ _ _ I-NA KUR {URU}ḫa-at]-ti-pát e-eš-š[a-an-zi]"
+]
+],
+"tr": "Und Feste, [(d.h.) Fest(e) des Monats (und Feste) des Jahresverlaufs]8, für Herbst, [Winter (und) Fr]ühling (also), Opfertier[e9 (und) A]nrufungs[feste] füh[rt man] für dich nur [im Lande Ḫat]ti durch.10",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … UL kuwap]ikki ē[ššanzi]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 19'",
+"[ … ] [ … Ú-UL ku-wa-p]í-⸢ik-ki e⸣-[eš-ša-an-zi]"
+]
+],
+"tr": "[Ferner aber] f[ührt man sie] [für dich nirgen]dwo [in einem anderen Land] durch.11",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 3''",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 1'",
+"x-[ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 3''",
+"hl": "",
+"master": "Š[A ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 2'",
+"Š[A] x [ ... ]"
+]
+],
+"tr": "De[s ... ]",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 3''",
+"hl": "",
+"master": "nu=šši [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 3'",
+"nu-uš-ši [ ... ]"
+]
+],
+"tr": "Und ihm [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 3''",
+"hl": "",
+"master": "{d}UTU {UR[}Uarinna ... ] kinu-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 4'",
+"{d}UTU {UR[}Ua-ri-in-na ... ] ki-nu-x-[ ... ]"
+]
+],
+"tr": "Sonnengöttin von [Arinna ... ] jet[zt ... ]",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 3''",
+"hl": "",
+"master": "ar[u- ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 6'",
+"a-r[u- ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 1'",
+"[ ... ] x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... ]-a peran [ ... ]-ŠU [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 2'",
+"[ ... ]-⸢a⸣ pé-ra-⸢an⸣ [ _ _ ]-x-ŠU [ ... ]"
+]
+],
+"tr": "[ ... ] vor [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... ]-auš āššun namm[a ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 3'",
+"[ ... ]-x-a-uš a-aš-šu-un nam-m[a ... ]"
+]
+],
+"tr": "[ ... ] das gute [ ... ] wiede[r ... ]",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... PA]NI {d}UTU {URU}arinna āšš[u- ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 4'",
+"[ ... PA]-NI {d}UTU {URU}a-ri-in-na a-aš-š[u- ... ]"
+]
+],
+"tr": "[ ... v]or der Sonnengöttin von Arinna gu[t- ... ]",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... ] āššawi namma memini [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 5'",
+"[ ... ] ⸢a⸣-aš-ša-u-i nam-ma me-mi-ni [ ... ]"
+]
+],
+"tr": "[ ... ] dem guten Wort wieder [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... ] anda aššuli namma n[eyaḫḫut]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 6'",
+"[ ... ]-x an-da aš-šu-li nam-ma n[e-ya-aḫ-ḫu-ut]"
+]
+],
+"tr": "W[ende dich ... ] wieder dem Guten zu!",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... ḫ]uīšnut",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 7'",
+"[ ... ḫ]u-i-iš-nu-ut"
+]
+],
+"tr": "Halte [ ... am L]eben!",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 4'''",
+"hl": "",
+"master": "nu=kan MUNUS.LUGAL kw-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 7'",
+"nu-kán MUNUS.LUGAL ku-x-[ ... ]"
+]
+],
+"tr": "Und die Königin [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... AN]A {MUNUS}gaššuliyawi an-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 8'",
+"[ ... A-N]A {MUNUS}gaš-šu-li-ya-wi5 an-x-[ ... ]"
+]
+],
+"tr": "Der Gaššuliyawia [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ...-k]it",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 9'",
+"[ ...-k]i-⸢it⸣"
+]
+],
+"tr": "[ ... ]te er/sie.",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 4'''",
+"hl": "",
+"master": "nu=z(a) DINGIR-LUM ŠA MUNUS.LUGAL [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 9'",
+"nu-za DINGIR-LUM ŠA MUNUS.⸢LUGAL⸣ [ ... ]"
+]
+],
+"tr": "Und die Gottheit [ ... ] der Königin (Gen.) [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ANA {MUNUS}gaššul]iyawi menaḫḫanda u[ški]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 10'",
+"[A-NA {MUNUS}gaš-šu-l]i-ya-ui5 me-na-aḫ-ḫa-an-da u[š-ki]"
+]
+],
+"tr": "[Der Gaššul]iyawia s[ieh] entgegen!",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... ]-anz(a)",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 11'",
+"[ ... ]-x-an-za"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 4'''",
+"hl": "",
+"master": "nu DINGIR-LUM ŠA MUNUS.LU[GAL ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 11'",
+"nu DINGIR-LUM ŠA MUNUS.LU[GAL ... ]"
+]
+],
+"tr": "Und die Gottheit [ ... ] der Köni[gin (Gen.) ... ]",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... ]-ān iya",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 12'",
+"[ ... ]-⸢a⸣-an i-ya"
+]
+],
+"tr": "Mache [ ... ]!",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 4'''",
+"hl": "",
+"master": "nu=šši=kan [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 12'",
+"⸢nu-uš⸣-ši-⸢kán⸣ [ ... ]"
+]
+],
+"tr": "Und ihm [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... na]mma neya[ḫḫut]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 13'",
+"[ ... na]m-ma ne-ya-a[ḫ-ḫu-ut]"
+]
+],
+"tr": "Wen[de dich wi]eder [ ... ] zu!",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... {Ḫ]}I.A NÍ.TE=š[i ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 14'",
+"[ ... {Ḫ]}I.A NÍ.TE-š[i ... ]"
+]
+],
+"tr": "[ ... ] ihr[em] Körper [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 4'''",
+"hl": "",
+"master": "[ ... ḫuī]šnu[t ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 15'",
+"[ ... ḫu-i-i]š-nu-u[t ]"
+]
+],
+"tr": "Halt[e ... am L]eben!",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1':T1": "Funktionsspektrum von -ške-.",
+"§ 2':T2": "Zum Ausdruck des emphatisch gebrauchten, explizit ausgedrückten Personalpronomens sind hier Großbuchstaben gewählt.",
+"§ 2':T3": "Das CHD P, 222b übersetzt die Parallelstelle KUB 24.1 Vs. I 19 aus CTH 377 wie folgt: „Only in the land of Ḫatti are you, my god, and the temples considered important“.",
+"§ 2':T4": "Die verschränkte Wortstellung entspricht dem hethitischen Original. Das CHD P, 165b übersetzt die Parallelstelle KUB 24.1 Vs. I 21-23 aus CTH 377 wie folgt: „And in the land of Ḫatti alone they give festivals and sacrifices to you in a pure and holy manner“ bzw. in CHD P, 222b „Only in Ḫatti do they give you pure, consecrated festivals and rituals“.",
+"§ 2':T5": "Hier fährt das CHD P, 222b wie folgt mit der Übersetzung der Parallelstelle KUB 24.1 Vs. I 23-24 aus CTH 377 fort: „Furthermore, in no other land anywhere do they donate to you“.",
+"§ 2':T6": "Possessiver Bezug ausgedrückt durch -tta.",
+"§ 2':T7": "Das CHD P, 161a übersetzt die Parallelstelle KUB 24.1 Vs. I 25-26 aus CTH 377 wie folgt: „Only in the land of Ḫatti are your temples high/lofty, adorned with silver and gold“.",
+"§ 2':T8": "Vgl. Rieken E. 2001c, 75 zu MU-ti mieniyaš.",
+"§ 2':T9": "Hier steht ein jh. Akk.Pl.",
+"§ 2':T10": "Singer I. 2002c, 51 übersetzt die parallele Passage KUB 24.3 Vs. 16'-18' aus CTH 376.1 wie folgt: „Only in Hatti they celebrate festivals for you – the festival of the month], festivals throughout the course of the year, [autumn, winter] and spring, and the festival of the sacrificial rituals“.",
+"§ 2':T11": "Hier endet die Parallele von KUB 36.81 (CTH 376.4) mit KUB 24.3 (CTH 376.1).",
+"T1": "Funktionsspektrum von -ške-.",
+"T2": "Zum Ausdruck des emphatisch gebrauchten, explizit ausgedrückten Personalpronomens sind hier Großbuchstaben gewählt.",
+"T3": "Das CHD P, 222b übersetzt die Parallelstelle KUB 24.1 Vs. I 19 aus CTH 377 wie folgt: „Only in the land of Ḫatti are you, my god, and the temples considered important“.",
+"T4": "Die verschränkte Wortstellung entspricht dem hethitischen Original. Das CHD P, 165b übersetzt die Parallelstelle KUB 24.1 Vs. I 21-23 aus CTH 377 wie folgt: „And in the land of Ḫatti alone they give festivals and sacrifices to you in a pure and holy manner“ bzw. in CHD P, 222b „Only in Ḫatti do they give you pure, consecrated festivals and rituals“.",
+"T5": "Hier fährt das CHD P, 222b wie folgt mit der Übersetzung der Parallelstelle KUB 24.1 Vs. I 23-24 aus CTH 377 fort: „Furthermore, in no other land anywhere do they donate to you“.",
+"T6": "Possessiver Bezug ausgedrückt durch -tta.",
+"T7": "Das CHD P, 161a übersetzt die Parallelstelle KUB 24.1 Vs. I 25-26 aus CTH 377 wie folgt: „Only in the land of Ḫatti are your temples high/lofty, adorned with silver and gold“.",
+"T8": "Vgl. Rieken E. 2001c, 75 zu MU-ti mieniyaš.",
+"T9": "Hier steht ein jh. Akk.Pl.",
+"T10": "Singer I. 2002c, 51 übersetzt die parallele Passage KUB 24.3 Vs. 16'-18' aus CTH 376.1 wie folgt: „Only in Hatti they celebrate festivals for you – the festival of the month], festivals throughout the course of the year, [autumn, winter] and spring, and the festival of the sacrificial rituals“.",
+"T11": "Hier endet die Parallele von KUB 36.81 (CTH 376.4) mit KUB 24.3 (CTH 376.1)."
+}
+}

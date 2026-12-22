@@ -1,0 +1,63 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.15",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.15 (TX 2015-01-13, TRde 2015-01-13)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … š]umenzan DINGIR{MEŠ} ARAD{MEŠ}-KUNU G[ÉME{MEŠ}-KUNU … ]-ten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1",
+"[ … š]u-me-en-za-an DINGIR{MEŠ} (Rasur) ARAD{MEŠ}-KU-NU G[ÉME{MEŠ}-KU-NU] [ … ]-tén"
+]
+],
+"tr": "[ ... eur]er, der Götter, Diener (und) D[ienerinnen ... ]-t!",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "nu=ššan tuk ANA [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2",
+"nu-uš-ša-an tu-uk A-NA [ … ]"
+]
+],
+"tr": "Und DIR, dem/der [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] {NINDA}ḫaršiya-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3",
+"[ … ]-x-x-x ⸢{NINDA}ḫar-ši-ya⸣-[ … ]"
+]
+],
+"tr": "[ ... ] Dickbro[t ... ]",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

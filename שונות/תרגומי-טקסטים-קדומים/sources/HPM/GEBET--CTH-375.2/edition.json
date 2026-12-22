@@ -1,0 +1,255 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.2",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.2 (TX 2015-03-07, TRde 2015-05-28)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] {d}[U]TU-ŠI {m}arnuanda LUGAL.GAL Ù [ … ]",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. I 1/1",
+"[ _ _ ] ⸢{d}⸣[U]TU-ŠI! {m}ar-nu-an-⸢da⸣ LUGAL.⸢GAL Ù⸣ [ … ]"
+]
+],
+"tr": "[Folgendermaßen (sprechen)] die [Ma]jestät, Arnuwanda, der Großkönig, und [Ašmunikkal, die Großkönigin]:",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "[kāš]a tuk ANA {d}UTU {URU}arinna [ … ]-wen",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. I 2/2",
+"[ka-a-š]a tu-uk A-NA {d}UTU {URU}a-ri-in-na [ … ] [ … ]-x-ú-en"
+],
+[
+"B",
+"1'",
+"[ … ] ⸢A-NA {d}⸣[UTU … -ú-e]n"
+]
+],
+"tr": "DIR1, der Sonnengöttin von Arinna, haben wir [hie]r ge-[ ... ]-t.",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "nu=tta kwit {m}arnuanta [ … {f}ašmun]ikkal MUNUS.LUGAL.GAL memiška[n]zi",
+"words": [],
+"mss": [
+[
+"A1 + 2",
+"Vs. I 3/3",
+"nu-ut-⸢ta⸣ ku-it {m}ar-nu-an-ta! [ … ] [MUNUS].LUGAL.GAL me-mi-iš-ká[n]-⸢zi⸣"
+],
+[
+"B",
+"2'",
+"nu-ut-ta ku-[it … ] [{f}aš-mu-n]i-ik-kal MUNUS.L[UGAL.GAL … ]"
+]
+],
+"tr": "Weil Arnuwanda[, der Großkönig, (und) Ašmun]ikkal, die Großkönigin, zu dir sprec[h]en,",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ]-na-an la-a-[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 4",
+"x x x [ … ] ¬¬¬"
+],
+[
+"B",
+"4'",
+"[ … ]-x-na-an la-a-[ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ].",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2",
+"hl": "",
+"master": "kāša šumāš DIN[GIR{MEŠ} … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 5",
+"ka-a-ša šu-ma-a-aš DIN[GIR{MEŠ} … ]"
+],
+[
+"B",
+"5'",
+"[ _ _ _ šu-m]a-a-aš DINGIR{MEŠ}-a[š … ]"
+]
+],
+"tr": "EUCH, den Göt[tern ... ] hier [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … =pa]t ḫandān šan[e- … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 6",
+"ḫa-an-da-a-an ša-n[e- … ]"
+],
+[
+"B",
+"6'",
+"[ … -pá]t ḫa-an-da-a-a[n … ]"
+]
+],
+"tr": "Nu[r ... ] wahrhaft ange[nehm ... ]",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … ] šalli šanezzi taššu [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 7",
+"ša-ne-ez-zi ta-aš-šu [ … ]"
+],
+[
+"B",
+"7'",
+"[ … ] ⸢šal-li⸣ š[a-ne-ez-zi … ]"
+]
+],
+"tr": "[ ... ] groß, angenehm, stark [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 2",
+"hl": "",
+"master": "iššan-[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 8",
+"iš-ša-an-x-[ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 3",
+"hl": "",
+"master": "nu {d}UTU {d}IM {d}LAMMA {d}[ … ] ḪUR.SAG{MEŠ} ÍD{MEŠ} TÚL{M[}EŠ … ] INA KUR {URU}ḫat[ti … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 9",
+"nu {d}UTU {d}IM {d}LAMMA ⸢{d}⸣[ … ] ḪUR.⸢SAG⸣{MEŠ} ÍD{MEŠ} TÚL{M[}EŠ … ] ⸢I-NA⸣ KUR {URU}ḫa-⸢at⸣-[ti … ] [ … ] x [ … ]"
+]
+],
+"tr": "Und Sonnengöttin, Wettergott, Schutzgottheit, [ ... ], Berge, Flüsse, Quell[en ... ] im Lande Ḫatti [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 4'",
+"hl": "",
+"master": "DUB 1{KAM}",
+"words": [],
+"mss": [
+[
+"A2",
+"Rs. 1'",
+"⸢DUB⸣ 1{KAM}"
+]
+],
+"tr": "Erste Tafel -",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 4'",
+"hl": "",
+"master": "DINGIR{MEŠ}-aš=kan maḫḫan [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Rs. 1'",
+"DINGIR{MEŠ}-aš-kán ma-aḫ-ḫa-an [ … ]"
+]
+],
+"tr": "wie [man] zu den Göttern [spricht] -",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 4'",
+"hl": "",
+"master": "ŠA {d}UTU {URU}arinna U[L … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Rs. 2'",
+"ŠA {d}UTU! {URU}a-ri-in-na! ⸢Ú⸣-[UL _ _ ]"
+]
+],
+"tr": "der Sonnengöttin von Arinna (ist) nicht beendet.",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1:T1": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"T1": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert."
+}
+}

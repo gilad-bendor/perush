@@ -1,0 +1,111 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.14",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.14 (TX 2015-08-29, TRde 2015-08-29)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-liuš argamana [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ … ]-x-li-uš ar-ga-ma-na x [ … ]"
+]
+],
+"tr": "[ … ie ... (Akk.)] als Tributzahlungen.",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-šan kwedani EGIR-p[a ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"2'",
+"[ … ]-x-ša-an ku-e-da-ni EGIR-p[a … ]"
+]
+],
+"tr": "[ ... ] welchem wiede[r ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-ti kuwapi paimi",
+"words": [],
+"mss": [
+[
+"A",
+"3'",
+"[ … ]-x-ti ku-wa-pí pa-i-mi"
+]
+],
+"tr": "[ ... ] wohin ich gehe,",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-nuanzi",
+"words": [],
+"mss": [
+[
+"A",
+"3'",
+"[ … ] [ … ]-x-nu-an-zi"
+]
+],
+"tr": "[ ... ]-en sie [ … ]",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu we-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"nu ú-e-[ … ]"
+]
+],
+"tr": "Und [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … {UR]}Utūḫašuna [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"5'",
+"[ … {UR]}Utu-u-ḫa-šu-na [ … ]"
+]
+],
+"tr": "[ ... (Sta]dt) Tuḫašuna [ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

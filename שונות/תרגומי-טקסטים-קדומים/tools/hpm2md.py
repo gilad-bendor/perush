@@ -10,11 +10,13 @@ Two kinds are read:
              page (German or English).
   - MYTH   : the "Mythen der Hethiter" editions (Rieken et al., txhet_myth; 2026-10-30, Round 5 run 2): the same page
              format as BESRIT (ED = "E. Rieken et al.", LG = DE).
+  - GEBET  : the "Hymnen und Gebete" editions (Rieken et al., txhet_gebet; 2026-12-21, Round 10 run 4): the same format.
 
 Usage (run with python3 -I):
   hpm2md.py fetch CHIL "CTH 291.1" OUTDIR            # raw HTML into OUTDIR/raw/
   hpm2md.py fetch BESRIT "CTH 394" OUTDIR [ED] [LG]   # ED = the editor string of the HPM index, LG = DE/EN/FR
   hpm2md.py fetch MYTH "CTH 348.I.1" OUTDIR "E. Rieken et al." DE
+  hpm2md.py fetch GEBET "CTH 378.1" OUTDIR "E. Rieken et al." DE
   hpm2md.py parse OUTDIR                              # OUTDIR/edition.json + reading-edition.md + translation-rank3.md
 
 edition.json: {"kind", "cth", "citation", "sections": [{"id","title","hl"}], "clauses": [{"n","sec","master",
@@ -66,7 +68,7 @@ def fetch(kind, cth, out, ed="", lg="DE"):
         get(f"{BASE}txhet_chil/intro.php?xst={urllib.parse.quote(cth.rsplit('.', 1)[0])}&lang=EN&praep=1",
             os.path.join(raw, "intro.html"))
     else:
-        proj = {"BESRIT": "txhet_besrit", "MYTH": "txhet_myth"}[kind]
+        proj = {"BESRIT": "txhet_besrit", "MYTH": "txhet_myth", "GEBET": "txhet_gebet"}[kind]
         e = urllib.parse.quote(ed)
         x = urllib.parse.quote(cth)
         intro = get(f"{BASE}{proj}/intro.php?xst={x}&prgr=&lg={lg}&ed={e}", os.path.join(raw, "intro.html"))

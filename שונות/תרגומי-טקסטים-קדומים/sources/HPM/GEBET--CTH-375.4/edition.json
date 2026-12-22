@@ -1,0 +1,738 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.4",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.4 (TX 2015-08-29, TRde 2015-05-29)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2''",
+"title": "§ 2''",
+"hl": ""
+},
+{
+"id": "§ 3''''",
+"title": "§ 3''''",
+"hl": ""
+},
+{
+"id": "§ 4''''",
+"title": "§ 4''''",
+"hl": ""
+},
+{
+"id": "§ 5''''",
+"title": "§ 5''''",
+"hl": ""
+},
+{
+"id": "§ 6''''",
+"title": "§ 6''''",
+"hl": ""
+},
+{
+"id": "§ 7''''",
+"title": "§ 7''''",
+"hl": ""
+},
+{
+"id": "§ 8''''",
+"title": "§ 8''''",
+"hl": ""
+},
+{
+"id": "§ 9''''",
+"title": "§ 9''''",
+"hl": ""
+},
+{
+"id": "§ 10''''",
+"title": "§ 10''''",
+"hl": ""
+},
+{
+"id": "§ 11''''",
+"title": "§ 11''''",
+"hl": ""
+},
+{
+"id": "§ 12'''''",
+"title": "§ 12'''''",
+"hl": ""
+},
+{
+"id": "§ 13'''''",
+"title": "§ 13'''''",
+"hl": ""
+},
+{
+"id": "§ 14'''''",
+"title": "§ 14'''''",
+"hl": ""
+},
+{
+"id": "§ 15''''''",
+"title": "§ 15''''''",
+"hl": ""
+},
+{
+"id": "§ 16''''''",
+"title": "§ 16''''''",
+"hl": ""
+},
+{
+"id": "§ 17''''''",
+"title": "§ 17''''''",
+"hl": ""
+},
+{
+"id": "§ 18''''''",
+"title": "§ 18''''''",
+"hl": ""
+},
+{
+"id": "§ 19'''''''",
+"title": "§ 19'''''''",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ …]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I x+1",
+"[ … ]-x"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-aš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 4''",
+"[ … ]-x-aš"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 5''",
+"[ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 2''",
+"hl": "",
+"master": "[ … -z]i",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 6''",
+"[ … -z]i?"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2''",
+"hl": "",
+"master": "[ … -z]i",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 10'''",
+"[ … -z]i"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 2''",
+"hl": "",
+"master": "[ … ]-ya",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 12'''",
+"[ … ]-x-ya"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 3''''",
+"hl": "",
+"master": "[n]amma šumenzan kwe [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 1",
+"[n]am-ma šu-me-en-za-an ku-e x-[ … ]"
+]
+],
+"tr": "[F]erner, welche eure [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 3''''",
+"hl": "",
+"master": "nu=z(a) wēš LUGAL MUNUS.LUGAL EGI[R]-an [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 2",
+"nu-za ú-e-eš LUGAL MUNUS.LUGAL EGI[R]-⸢an⸣ x-[ … ] ¬¬¬"
+]
+],
+"tr": "WIR1, der König (und) die Königin, kü[mmern uns ... ].",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 4''''",
+"hl": "",
+"master": "nu=šmaš=kan ANA É{ḪI.A}-KUNU naḫšarra-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 3",
+"nu!-uš-ma-aš-kán A-NA É{ḪI.A}-KU-NU na-aḫ-šar-⸢ra⸣-[ … ]"
+]
+],
+"tr": "Euren2 Tempeln [ ... ] Ehrfur[cht ... ]",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 4''''",
+"hl": "",
+"master": "nam[m]a=šmaš URU{DIDLI.ḪI.A}-KUNU ḫūmant[a … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 4",
+"nam-[m]a-aš-ma-aš URU{DIDLI.ḪI.A}-KU-NU ḫu-u-ma-an-t[a … ] ¬¬¬"
+]
+],
+"tr": "Fer[n]er all[e] eure3 Häuser [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 5''''",
+"hl": "",
+"master": "antuḫšet GU4-it UDU-it ḫalkit I[ŠTU … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 5",
+"an-⸢tu⸣-uḫ-še-et GU4-it UDU-it ḫal-ki-it I[Š-TU … ]"
+]
+],
+"tr": "Mit Menschen, Rindern, Schafen, Getreide [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 5''''",
+"hl": "",
+"master": "namma=aš=kan šāḫḫanit luzzit [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 6",
+"⸢nam⸣-ma-aš-kán ša-a-aḫ-⸢ḫa⸣-ni-it lu-uz-zi-it x-[ … ]"
+]
+],
+"tr": "Sie (Akk.) [ ... ] ferner mit šaḫḫan und luzzi [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 5''''",
+"hl": "",
+"master": "n=at EGIR-an šumāš=pat ANA DINGIR{MEŠ} arauwa-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 7",
+"na-at EGIR-an šu-ma-a-aš-pát A-NA DINGIR{MEŠ} a-ra-u-wa-[ … ] ¬¬¬"
+]
+],
+"tr": "Und es [ ... ] EUCH, den Göttern, wieder frei-[ ... ].",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 6''''",
+"hl": "",
+"master": "kwit=a=šmaš=šan waqqāriya",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 8",
+"ku-i-ta-aš-ma-aš-ša-an wa-aq-qa-a-ri-ya"
+]
+],
+"tr": "Woran euch aber Mangel besteht,",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 6''''",
+"hl": "",
+"master": "n=a[t … ] wēš EGIR-anda {m}arnuanda LUGAL.GAL {MUNUS}a[šmunikal] kungaškeuwani",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 8",
+"na-a[t … ] ú-e-eš EGIR-an-da {m}ar-nu-an-da LUGAL.GAL {MUNUS}a[š-mu-ni-kal] ku-un-ga-aš-ke-u-wa-ni"
+]
+],
+"tr": "da[s ... ] wollen WIR, Arnuwanda, der Großkönig, (und) A[šmunikkal(, die Großkönigin)], hinterher ausloten,",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 6''''",
+"hl": "",
+"master": "n=at SIG5-aḫḫeškeuw[ani]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 10",
+"na-at SIG5-aḫ-ḫe-eš-ke-u-w[a-ni] ¬¬¬"
+]
+],
+"tr": "und w[ir] wollen es (wieder) gut machen!",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 7''''",
+"hl": "",
+"master": "nu=šmaš=kan ḫūmandaz maḫḫan [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 11",
+"nu-uš-ma-aš-kán ḫu-u-ma-an-da-az ma-aḫ-ḫa-an [ … ]"
+]
+],
+"tr": "Wie euch in jeder Hinsicht [ ... ],",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 7''''",
+"hl": "",
+"master": "nu apātt=a DINGIR{MEŠ}-eš=pat šekteni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 12",
+"nu a-pa-a-at-ta DINGIR{MEŠ}-eš-pát še-ek-te-ni ¬¬¬"
+]
+],
+"tr": "auch jenes wisst gerade ihr Götter!",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 8''''",
+"hl": "",
+"master": "kwedani=ma=ššan DINGIR-LIM kwit uttar [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 13",
+"ku-e-da-ni-ma-aš-ša-an DINGIR-LIM ⸢ku-it⸣ ut-tar [ … ]"
+]
+],
+"tr": "Welcher Gottheit aber welche Angelegenheit [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 8''''",
+"hl": "",
+"master": "našma kwēz imma kwēz udd[anaz … ] UL ḫandāuni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 14",
+"na-aš-ma ku-e-ez im-ma ku-e-ez ud-d[a-na-az … ] Ú-UL ḫa-an-da-a-u-ni ¬¬¬"
+]
+],
+"tr": "oder von welcher Angel[egenheit] auch immer wir nicht [ ... ] (mittels Orakelanfrage) feststellen,",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 9''''",
+"hl": "",
+"master": "nu=nnaš apāš DINGIR-LIM apā-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 16",
+"nu-un-na-aš a-pa-a-aš DINGIR-LIM a-pa-⸢a⸣-[ … ]"
+]
+],
+"tr": "Die[s sagt] uns jene Gottheit.",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 9''''",
+"hl": "",
+"master": "IŠTU {LÚ}ENSI Ù IŠTU [ … ] tiyauni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 17",
+"IŠ-TU {LÚ}ENSI1 Ù IŠ-TU [ … ] ti-ya-u-ni"
+]
+],
+"tr": "Wir legen es durch eine Seherin und durch [ ... ] fest,",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 9''''",
+"hl": "",
+"master": "n=at SIG-aḫḫuni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 18",
+"na-at SIG-aḫ-ḫu-ni ¬¬¬"
+]
+],
+"tr": "und machen es (wieder) gut.",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 10''''",
+"hl": "",
+"master": "nu=ššan kāša wē[š … ] Ù {f}ašmunikal MUNUS.LUGAL.GAL [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 19",
+"nu-uš-ša-an ka-a-ša ú-e-e[š … ] Ù {f}aš-mu-ni-kal MUNUS.LUGAL.GAL [ … ]"
+]
+],
+"tr": "WI[R] hier, [Arnuwanda, der Großkönig,] und Ašmunikkal, die Großkönigin, [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 10''''",
+"hl": "",
+"master": "nu=šmaš=kan ḫūmanda[z … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 21",
+"nu-uš-ma-aš-kán ḫu-u-ma-an-da-[az … ] ¬¬¬"
+]
+],
+"tr": "und euch in der Hin[sicht ... ]",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 11''''",
+"hl": "",
+"master": "šumešš=a=ššan DINGIR{MEŠ} [ ... ] Ù {f}ašmunikal MUNUS.LUGAL.GAL [ … ]-duḫepa {m}pa-[ … ] katt[a … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 22",
+"šu-me-eš-ša-aš-ša-an DINGIR{MEŠ} x-[ ... ] ⸢Ù⸣ {f}aš-mu-ni-kal MUNUS.LUGAL.GAL x-[ … ] [ _ _ ] x x x-⸢du⸣-ḫé-pa {m}pa-x-[ … ] [ … ]-x ⸢kat⸣-t[a … ] ¬¬¬"
+]
+],
+"tr": "Auch IHR, Götter, [ ... Arnuwanda, der Großkönig,] und Ašmunikkal, die Großkönigin, [ ... ]-duḫepa, Pa-[ ... ] nied[er ... ].",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 12'''''",
+"hl": "",
+"master": "nu-[ … ] lin-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 1'",
+"nu-x [ … ] ⸢li?-in?⸣-x-[ … ]"
+],
+[
+"B",
+"Rs. IV 1'",
+"[ … ]-⸢ḫa?⸣-x-[ ... ]2"
+]
+],
+"tr": "Und [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 12'''''",
+"hl": "",
+"master": "n=a[t]-[ … ] EGIR-pa ape[l … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 2'",
+"na-a[t]-x [ _ _ ] EGIR-pa a-p[é]-e[l? … ]"
+],
+[
+"B",
+"Rs. IV 2'",
+"[ … ]x-i GÉŠ[PU? … ]3"
+]
+],
+"tr": "Und da[s ... ] wieder sei[n ... ]",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 12'''''",
+"hl": "",
+"master": "nu=z(a) GÉŠPU-an ḫaštay=a K[UR … ] walḫanniškanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 3'",
+"nu-za ⸢GÉŠPU⸣-an ḫa-aš-ta-ya K[UR? … ] wa-al-ḫa-an-ni-iš-kán-zi"
+],
+[
+"B",
+"Rs. IV 3'",
+"[ _ _ ]-x KUR {URU}ḫa-a[t-ti … ]4"
+]
+],
+"tr": "Kraft und Widerstandskraft des L[andes ... ] schlagen sie.",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 12'''''",
+"hl": "",
+"master": "n=at šaruwē[r]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 4'",
+"n[a-at … ] ¬¬¬"
+],
+[
+"B",
+"Rs. IV 4'",
+"[n]a-at ša-ru-u-⸢e⸣-[er] ¬¬¬"
+]
+],
+"tr": "Und sie plünderten es.",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 13'''''",
+"hl": "",
+"master": "{URU}taggaštaš URU-aš ḫūma[nz(a) ... ] {m}ḫataēptaš {m}zipili-[ … ] {m}piššuri[š]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 5'",
+"{URU}tag-ga-aš-ta-aš URU-aš ḫu-u-ma-a[n-za … ] ⸢{m}⸣ḫa-ta-e-ep-ta-aš {m}zi-pí-li-[ ... ] ¬¬¬"
+],
+[
+"B",
+"Rs. IV 5'",
+"{URU}tag-ga-aš-ta U[RU-aš … ] {m}ḫa-ta-ep-ta-a[š … ] {m}pí-iš-šu-ri-i[š ] ¬¬¬"
+]
+],
+"tr": "Taggašta, die ga[nze] Stadt, [und die Befehlshaber] Ḫataepta, Zipili-[ ... ] (und) Piššuri.",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 14'''''",
+"hl": "",
+"master": "{URU}kammamaš URU-aš ḫūmanz[(a) … ] {m}šunāiliš piggappelu-[ … ] {m}tep-[ … -a]š pikuduštenaḫ {m}temitti [ … ] {m}paziziš pitūntūna-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 7'",
+"{URU}ka-am-ma-ma-aš URU-aš ḫu-u-ma-an-z[a … ] ⸢{m}⸣šu-na-a-i-li-iš pí-ig-ga-ap-pé-lu-[ … ] pí-ku-du-uš-te-na-aḫ {m}te-mi-it-ti [ … ] ⸢{m}⸣pa-zi-zi-iš pí-tu-u-un-tu-u-na-x-[ … ] ¬¬¬"
+],
+[
+"B",
+"Rs. IV 8'",
+"{URU}ka-a-am-ma-m[a UR]U-aš ⸢ḫu-u⸣-[ma-an-za … ] {m}šu-na-i-⸢li⸣-i[š pí-i]g-ga-pé-e-l[u … ] {m}te-ep-x-[ _ _ _-a]š pí-ku-du-uš-t[e-na-aḫ … ] [ _ ] x x [ … p]í-in-tu-u[n-tu-na … ] ¬¬¬"
+]
+],
+"tr": "Kammama, die ganz[e] Stadt [und die Befehlshaber ... ] Šunaili Piggappelu-[ ... ], Tep-[ ... ] Pikuduštenaḫ, Temitti, [ ... ], Pazizi Pituntuna-[ ... ].",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 15''''''",
+"hl": "",
+"master": "[{URU}zalpu]wa U[RU-aš ḫūm]anz(a) {LÚ.ME[}Štapariyalliešš=a … -i]š {m}[ … ]",
+"words": [],
+"mss": [
+[
+"B",
+"Rs. IV 12'",
+"[{URU}za-al-pu]-wa U[RU-aš ḫu-u-m]a-an-za {LÚ.ME[}Šta-pa-ri-ya-al-li-eš-ša ] [ … -i]š {m}x-x-x [ … ] ¬¬¬"
+]
+],
+"tr": "[Zalpu]wa, die [gan]ze St[adt], [und die Befehlshaber ... ]-i (und) [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 16''''''",
+"hl": "",
+"master": "[{URU} … ḫ]atiššaš URU-aš ḫ[ūmanz(a) … ] {m}tiyaruk-[ … ]",
+"words": [],
+"mss": [
+[
+"B",
+"Rs. IV 14'",
+"[{URU} _ _ _ -ḫ]a-ti-iš-ša-aš URU-aš ḫ[u-u-ma-an-za] [ … ]-x {m}ti-ya-ru-uk-x-[ … ] ¬¬¬"
+]
+],
+"tr": "[ … -ḫ]atišša, die g[anze] Stadt, [und die Befehlshaber ... (und) ... ] Tiyaruk-[ ... ].",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 17''''''",
+"hl": "",
+"master": "[{URU} ... ]-maḫaš URU-aš ḫūma[nz(a) ... ]-ili[š … ]",
+"words": [],
+"mss": [
+[
+"B",
+"Rs. IV 16'",
+"[{URU} {...} ]-ma-ḫa-aš ⸢URU⸣-aš ḫu-u-ma-a[n-za … ] [ {...} ]-x-x-i-li-i[š …] ¬¬¬"
+]
+],
+"tr": "[ … ]maḫa, die ga[nze] Stadt, [und der Befehlshaber ... (und) … ]-ili.",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 18''''''",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"B",
+"Rs. IV 18'",
+"[ … ] x [ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 19'''''''",
+"hl": "",
+"master": "[ … -z]i",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 1'",
+"[ … -z]i"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 3'''':T1": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"§ 4'''':T2": "Doppelt ausgedrückt durch -šmaš und -KUNU.",
+"§ 4'''':T3": "Doppelt ausgedrückt durch -šmaš und -KUNU.",
+"§ 9'''':1": "Sonst nur mit Determinativ MUNUS belegt.",
+"§ 12''''':2": "Genaue Zuordnung unsicher.",
+"§ 12''''':3": "Genaue Zuordnung unsicher.",
+"§ 12''''':4": "Genaue Zuordnung unsicher.",
+"T1": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"T2": "Doppelt ausgedrückt durch -šmaš und -KUNU.",
+"T3": "Doppelt ausgedrückt durch -šmaš und -KUNU."
+}
+}

@@ -1,0 +1,100 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.17",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.17 (TX 2014-07-05, TRde 2015-01-13)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … I]ŠTU [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ … I]Š-⸢TU⸣ [ … ]"
+]
+],
+"tr": "[ ... m]it/[d]urch [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … šume]nzan ŠA DINGIR{MEŠ} [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"2'",
+"[ … šu-me-e]n-⸢za⸣-an ŠA DINGIR{MEŠ} x [ … ]"
+]
+],
+"tr": "[ ... eu]er, der Götter, [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-liš URU-aš ḫ[ūmanz(a) … ]",
+"words": [],
+"mss": [
+[
+"A",
+"3'",
+"[ … ]-x-li-iš URU-aš ḫ[u-u-ma-an-za … ]"
+]
+],
+"tr": "[ ... ]-li, die g[anze] Stadt [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ] ḫūman [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"[ … ] ḫu-u-ma-an (Rasur) [ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ] ganz [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"5'",
+"[ … ] x x [ _ _ ] x x x x [ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

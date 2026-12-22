@@ -1,0 +1,191 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.6",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.6 (TX 2015-01-12, TRde 2015-05-29)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-piš QADU [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ ... ]-x-pí-iš ⸢QA-DU⸣ [ … ]"
+]
+],
+"tr": "[ ... ]-pi zusammen [mit Befehlshabern].",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-azziaš QAD[U … ]",
+"words": [],
+"mss": [
+[
+"A",
+"2'",
+"[ ... ]-x-az-zi-aš QA-D[U … ]"
+]
+],
+"tr": "[ ... ]-azzya zusamme[n mit Befehlshabern].",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … -p]awunaš QAD[U … ]",
+"words": [],
+"mss": [
+[
+"A",
+"3'",
+"[ … -p]a-ú-un-aš QA-D[U … ]"
+]
+],
+"tr": "[ ... -p]auna zusamme[n mit Befehlshabern].",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]-x-azpaš QA-D[U … ]",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"[ ... ]-x-az-pa-aš QA-D[U … ]"
+]
+],
+"tr": "[ ... ]-azpa zusamme[n mit Befehlshabern].",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … -a]n-[ … ]-dunaš QAD[U {LÚ.]}MEŠta[pariyalit]",
+"words": [],
+"mss": [
+[
+"A",
+"5'",
+"[ … -a]n-x-du-na-aš QA-D[U {LÚ.]}⸢MEŠta⸣-[pa-ri-ya-li-it]"
+]
+],
+"tr": "[ ... ]-duna zusamme[n mit] Be[fehlshabern].",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … -t]iyaš QADU {LÚ.MEŠ}t[a]par[iyalit]",
+"words": [],
+"mss": [
+[
+"A",
+"6'",
+"[ … -t]i?-ya-aš QA-⸢DU⸣ {LÚ.MEŠ}t[a]-⸢pa⸣-r[i-ya-li-it]"
+]
+],
+"tr": "[ ... -t]iya zusammen mit B[e]fehl[shabern].",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-šuwaš QADU {LÚ.MEŠ}tapar[iyalit]",
+"words": [],
+"mss": [
+[
+"A",
+"7'",
+"[ … ]-x-⸢šu?⸣-wa-aš QA-⸢DU⸣ {LÚ.MEŠ}⸢ta⸣-pa-r[i-ya-li-it]"
+]
+],
+"tr": "[ ... ]-šuwa zusammen mit Befehl[shabern].",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-naš QADU {LÚ.MEŠ}tapariy[alit]",
+"words": [],
+"mss": [
+[
+"A",
+"8'",
+"[ … ]-x-na-aš ⸢QA-DU⸣ {LÚ.MEŠ}ta-pa-ri-y[a-li-it]"
+]
+],
+"tr": "[ ... ]-na zusammen mit Befehlsh[abern].",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]-aš Q[AD]U {LÚ.MEŠ}tapariy[alit]",
+"words": [],
+"mss": [
+[
+"A",
+"9'",
+"[ … ]-x-aš Q[A-D]U {LÚ.MEŠ}ta-pa-ri-y[a-li-it]"
+]
+],
+"tr": "[ ... ]-a zu[samme]n mit Befehlsh[abern].",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … QAD]U {LÚ.MEŠ}tapariya[lit]",
+"words": [],
+"mss": [
+[
+"A",
+"10'",
+"[ … QA-D]U {LÚ.MEŠ}⸢ta-pa-ri-ya⸣-[li-it]"
+]
+],
+"tr": "[ ... zusammen m]it Befehlsha[bern].",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ] {LÚ.MEŠ}[tapariyalit]",
+"words": [],
+"mss": [
+[
+"A",
+"11'",
+"[ … ] ⸢{LÚ.MEŠ}⸣[ta-pa-ri-ya-li-it]"
+]
+],
+"tr": "[ ... ] B[efehlshabern].",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

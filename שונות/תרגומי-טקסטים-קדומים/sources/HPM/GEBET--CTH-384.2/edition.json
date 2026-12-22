@@ -1,0 +1,356 @@
+{
+"kind": "GEBET",
+"cth": "CTH 384.2",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 384.2 (TX 2014-09-12, TRde 2015-02-06)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1'",
+"[ ... ] x x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ] UR[U ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2'",
+"[ ... ] UR[U ... ]"
+]
+],
+"tr": "[ ... ] Sta[dt ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ]-za[n ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3'",
+"[ ... ]-x-za-a[n ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... l]ē tarn[atti ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4'",
+"[ ... l]e?-e tar-n[a-at-ti?]"
+]
+],
+"tr": "[ ... la]ss ni[cht ... ]!",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ]-ziy[a ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 5'",
+"[ ... ]-x-zi-y[a ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ]-i",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6'",
+"[ ... ]-x-i"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1",
+"hl": "",
+"master": "KUR.KUR{MEŠ}=ši [ ... ]-du",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6'",
+"KUR.KUR{MEŠ}-ši [ ... ] [ ... ]-x-du"
+]
+],
+"tr": "Länder sollen ihm [ ... ]-en!",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1",
+"hl": "",
+"master": "ANA KUR-TI [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 7'",
+"A-NA KUR-TI x [ ... ] [ ... ]"
+]
+],
+"tr": "Dem Land [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 1",
+"hl": "",
+"master": "AMILUTTI=ya=ka[n ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 8'",
+"⸢A⸣-MI-LU-UT-TI-ya-ká[n ... ] [ ... ]"
+]
+],
+"tr": "Auch des Menschen [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 1",
+"hl": "",
+"master": "[{GI]}ŠGU.ZA LUGAL-UTTI=ši [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 9'",
+"[{GI]}ŠGU.ZA LUGAL-UT-TI-ši [ ... ]"
+]
+],
+"tr": "[… Th]ron der Königsherrschaft [ ... ] ihm [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ]-[d]u",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10'",
+"[ ... ]-x-[d]u"
+]
+],
+"tr": "[ ... ] soll(en) [ ... ]-en!",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 1",
+"hl": "",
+"master": "{GIŠ}TUKUL{ḪI.A}=ši=kan [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10'",
+"{GIŠ}TUKUL{ḪI.A}-ši-kán [ ... ]"
+]
+],
+"tr": "[ ... ] Waffen ihm [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... {URU}š]amuḫa ar[ḫa ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 11'",
+"[ ... {URU}š]a-mu-ḫa ⸢ar⸣-[ḫa ... ]"
+]
+],
+"tr": "[ ... Š]amuḫa fo[rt ... ]",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 12'",
+"[ ... ] x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 1'",
+"[ ... ] x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... EG]IR-a[n ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 2'",
+"[ ... EG]IR-a[n ... ]"
+]
+],
+"tr": "[ ... hi]nte[n ... ]",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 3'",
+"[ ... ]-x x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ] dā-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 4'",
+"[ ... ]-x da-⸢a⸣-[ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... a]rḫa [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 5'",
+"[ ... a]r-ḫa x-[ ... ]"
+]
+],
+"tr": "[ ... f]ort [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... -U]TTIM [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 6'",
+"[ ... -U]T-TIM [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 7'",
+"[ ... ] x x x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {}
+}
