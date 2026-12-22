@@ -595,6 +595,19 @@ these stay in the apparatus. **Never:** `אמן`, `הללויה`, the root הל�
   *aipi-kərəṇt-* `גזר`; *yānī-* `(מתת) חן`; *haδaoxta* `הַדַאוֹחְתָה`. **The five parts of man (26.4):** `קיום, השקפה, הכרה, נפש, פְרַוַשִׁי`.
 - The hymns are named by the first words of project 1's Hebrew, the five Gāthās by their transliterated names (FR).
 
+### 13.9 The three independent reviews and the coordinator's rulings (R1 Y 0–11, R2 Y 12–27, R3 Y 42–72 + FR; 2026-12-22)
+- **164 of 3,054 `>` lines changed (5 %)**, ≈ 210 parses, ≈ 170 notes. The kinds: a compound split or a word attached to the
+  wrong head; mood (optative as imperative, a promise as an unreal condition); one lemma in two Hebrew words; script-made
+  pointers to a homograph; facts from outside the files.
+- **New or corrected words:** *frā-vīs-* `היה מוכן ל־`; *aiβiδāiti* `מלה`; *drag-* `החזיק`; *apąm* `מעתה`; *auuaϑāt̰* `וכך`; *fra-vac-*,
+  *fra-mrū-* `הכריז`; *aŋhuiiu* `*הזוכה בקיום*`; *vīspəm.mąϑra* `שכל המַנְתְּרָה בו`; *paiti* vocative `בעל ה־`; *aiβiiāxštar* `מפקח`,
+  *niš-har-* `נטר`; *xšaϑriia* `בעל המלכות`; *varədaϑa* `גידול`; *paiti.zaṇta* `שמקבלים את פניו`; *bāzuš.aojah* `שעוז בזרועו`; *vanaitī*
+  `הבסה`; *huuāuuaiiah* `*מפייס למען עצמו*`; *raoxšna* `מואר` (`מאיר` is *xšaēta*'s); *ātara-* `*פוגע*` (12.4g, 60.4b).
+- **Rulings:** *aiβiiāma* `רב העוצמה` (*ama* `עוצמה`); adjectives after `האש, בנו של …` are masculine; *sāuuaŋhaēm vīsīmca paiti
+  ratūm* `בזמנו של המכריע, המביא תועלת וזה שבשבט`. **Splits kept:** *ϑβarəs-* `חצב` / `חתך` (meat, 11.7a); *vacas.tašti* `בתים`
+  (stanzas, 57.8) / `חישול הדיבור` (58.8); *ā-mrū-* `קבע בדיבורו` (13) / `קורא בדיבור` (68.21); *aojišta* `החזק ביותר` beside *aojah* `עוז`;
+  Y 57.10h quotes Y 34.8b, whose `החזק` stands. In the notes Bartholomae is `ברתולומה`.
+
 ## 12. Cross-corpus choices for the lead (Avestan words whose Vedic cognate the cousin corpus has not rendered yet)
 Each pair below gets one Hebrew under the cousin-language rule; this corpus's choice is given, for the lead to align
 with Round 7 run 1 (the Rigveda, Book 7) at the finalization:

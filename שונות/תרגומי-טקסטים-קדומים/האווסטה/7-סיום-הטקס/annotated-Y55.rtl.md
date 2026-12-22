@@ -6,7 +6,7 @@
 `vīspā̊ gaēϑā̊sca tanuuasca azdəbīšca uštānąsca kəhrpasca təuuīṣ̌īšca baoδasca uruuānəmca frauuaṣ̌īmca`
 > את כל בעלי החיים והגופים והעצמות והחיוּת והצורות והאיתנות וההכרה והנפש והפְרַוַשִׁי
 - **פירוק:** `vīspā̊` – vīspa- "כל", acc. pl. f. ("את כל"); `gaēϑā̊sca` – gaēϑā- "בעלי חיים", acc. pl. + -ca ("בעלי החיים"); `tanuuasca` – tanū- "גוף", acc. pl. + -ca ("והגופים"); `azdəbīšca` – ast- "עצם", instr. pl. (במקום acc.) + -ca ("והעצמות"); `uštānąsca` – uštāna- "חיות", acc. pl. + -ca ("והחיוּת"); `kəhrpasca` – kəhrp- "צורה", acc. pl. + -ca ("והצורות"); `təuuīṣ̌īšca` – təuuīšī- "איתנות", acc. pl. + -ca ("והאיתנות"); `baoδasca` – baoδah- "הכרה, תפיסה", acc. sg. + -ca ("וההכרה"); `uruuānəmca` – uruuan- "נפש", acc. sg. + -ca ("והנפש"); `frauuaṣ̌īmca` – frauuaṣ̌i- "פרוושי", acc. sg. + -ca ("והפְרַוַשִׁי").
-- **הערות:** **ממה עשוי אדם**: הרשימה המלאה ביותר באווסטה, מן החוץ פנימה: רכוש חי, גוף, עצמות, חיות, צורה, איתנות, הכרה, נפש, פרוושי. *baoδah* היא כוח התפיסה (אותו שורש כמו *בּוּדְהַה*, "המתעורר"), והיא נפרדת מן הגוף במוות (55.2f).
+- **הערות:** **ממה עשוי אדם**: רשימה מלאה, מן החוץ פנימה (השוו את חמשת החלקים שב־26.4): רכוש חי, גוף, עצמות, חיות, צורה, איתנות, הכרה, נפש, פרוושי. *baoδah* היא כוח התפיסה (אותו שורש כמו *בּוּדְהַה*, "המתעורר"), והיא נפרדת מן הגוף במוות (55.2f).
 
 ### 55.1b
 `pairica dadəmahī`
@@ -108,9 +108,9 @@
 
 ### 55.4a
 `vīspəm aṣ̌auuanəm aiia ratufrita huuāuuaiiaŋhəm jasəṇtəm paiti.barāhi humatāišca hūxtāišca huuarštāišca`
-> את כל נאמן הסדר, הבא *כדי לסייע לעצמו* בריצוי הזה של המכריעים, תביא נא (אליהם) במחשבות טובות ובדיבורים טובים ובמעשים טובים.
-- **פירוק:** `vīspəm` – vīspa-, acc. sg. ("את כל"); `aṣ̌auuanəm` – aṣ̌auuan-, acc. sg. ("נאמן הסדר"); `aiia` – a- "זה", instr. sg. f. ("הזה"); `ratufrita` – ratu.friti- "ריצוי המכריעים", instr. sg. ("בריצוי … של המכריעים"); `huuāuuaiiaŋhəm` – huuāuuaiiah- "המסייע לעצמו"?, acc. sg. ("*כדי לסייע לעצמו*"); `jasəṇtəm` – gam- "לבוא", part. pres. acc. sg. ("הבא"); `paiti.barāhi` – paiti-bar- "להביא אל", pres. subj. 2sg. ("תביא נא"); `humatāišca` – humata- "מחשבה טובה", instr. pl. + -ca ("במחשבות טובות"); `hūxtāišca` – hūxta- "דיבור טוב", instr. pl. + -ca ("ובדיבורים טובים"); `huuarštāišca` – huuaršta- "מעשה טוב", instr. pl. + -ca ("ובמעשים טובים").
-- **הערות:** אל מי הפנייה ("תביא") לא נאמר: אולי אל כל שבח ושבח, או אל אהורה מזדה.
+> את כל נאמן הסדר, הבא, *מפייס למען עצמו*, בריצוי הזה של המכריעים, תביא נא (אליך) במחשבות טובות ובדיבורים טובים ובמעשים טובים.
+- **פירוק:** `vīspəm` – vīspa-, acc. sg. ("את כל"); `aṣ̌auuanəm` – aṣ̌auuan-, acc. sg. ("נאמן הסדר"); `aiia` – a- "זה", instr. sg. f. ("הזה"); `ratufrita` – ratu.friti- "ריצוי המכריעים", instr. sg. ("בריצוי … של המכריעים"); `huuāuuaiiaŋhəm` – huuāuuaiiah- "המפייס למען עצמו"? (xᵛa- + auuaiiā- "פיוס", 68.1), acc. sg. ("*מפייס למען עצמו*"); `jasəṇtəm` – gam- "לבוא", part. pres. acc. sg. ("הבא"); `paiti.barāhi` – paiti-bar- "להביא אל", pres. subj. 2sg. ("תביא נא"); `humatāišca` – humata- "מחשבה טובה", instr. pl. + -ca ("במחשבות טובות"); `hūxtāišca` – hūxta- "דיבור טוב", instr. pl. + -ca ("ובדיבורים טובים"); `huuarštāišca` – huuaršta- "מעשה טוב", instr. pl. + -ca ("ובמעשים טובים").
+- **הערות:** רייכלט: "may'st thou receive every faithful man who comes begging pardon with this prayer"; וכן ברתולומה, "Abbitte für sich leistend". אל מי הפנייה ("תביא") לא נאמר: אולי אל כל שבח ושבח, או אל אהורה מזדה.
 
 ### 55.5a
 `aṣ̌əmca vohuca manō yazamaide`

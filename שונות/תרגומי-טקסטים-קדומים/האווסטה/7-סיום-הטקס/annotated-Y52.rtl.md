@@ -16,8 +16,8 @@
 
 ### 52.1c
 `aṣ̌īm rāsaiṇtīm darəγō.vārəϑmanəm miṣ̌ācim huuō.aiβiṣ̌ācim miṣ̌ācim āfrasā̊ŋhaitīm`
-> (ואת) הגמול המעניק, הארוך בהגנתו, *הנלווה בכל עת*, *הנלווה מעצמו*, *הנלווה בכל עת*, *המרבה עצה*,
-- **פירוק:** `aṣ̌īm` – aṣ̌i- "גמול", acc. sg. f. ("הגמול"); `rāsaiṇtīm` – rāh- / rā- "להעניק", part. pres. acc. sg. f. ("המעניק"); `darəγō.vārəϑmanəm` – darəγō.vārəϑman- "שהגנתו ארוכה" (מן var- "לכסות"), acc. sg. ("הארוך בהגנתו"); `miṣ̌ācim` – miš.āc- "הנלווה בכל עת"? (ברתולומה: "sehr zweifelhaftes Wort"), acc. sg. ("*הנלווה בכל עת*"); `huuō.aiβiṣ̌ācim` – xᵛa- + aiβi.šāc- "הנלווה מעצמו"?, acc. sg. ("*הנלווה מעצמו*"); `āfrasā̊ŋhaitīm` – ā.frasā̊ŋhaitī- (מובן לא ידוע; אולי מן fras- "לשאול, להיוועץ"), acc. sg. ("*המרבה עצה*").
+> (ואת) הגמול המעניק, הארוך בהגנתו, *הנלווה בכל עת*, *הנלווה מעצמו*, *הנלווה בכל עת*, *הממלא משאלות*,
+- **פירוק:** `aṣ̌īm` – aṣ̌i- "גמול", acc. sg. f. ("הגמול"); `rāsaiṇtīm` – rāh- / rā- "להעניק", part. pres. acc. sg. f. ("המעניק"); `darəγō.vārəϑmanəm` – darəγō.vārəϑman- "שהגנתו ארוכה" (מן var- "לכסות"), acc. sg. ("הארוך בהגנתו"); `miṣ̌ācim` – miš.āc- "הנלווה בכל עת"? (ברתולומה: "sehr zweifelhaftes Wort"), acc. sg. ("*הנלווה בכל עת*"); `huuō.aiβiṣ̌ācim` – xᵛa- + aiβi.šāc- "הנלווה מעצמו"?, acc. sg. ("*הנלווה מעצמו*"); `āfrasā̊ŋhaitīm` – ā.frasā̊ŋhaitī- "הממלא משאלה"? (כמו afrasā̊ŋhā̊ 62.6a; רייכלט: "complying with a p.'s wish"), acc. sg. ("*הממלא משאלות*").
 
 ### 52.2a
 `barəṇtīm vīspā̊ baēṣ̌azā̊ apąmca gauuąmca uruuaranąmca tauruuaiieiṇtīm vīspā̊ t̰baēṣ̌ā̊`

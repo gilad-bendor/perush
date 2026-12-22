@@ -67,8 +67,9 @@
 
 ### 58.4c
 `hə̄.ptā gə̄ušcā aṣ̌aŋhācā aṣ̌aonascā aṣ̌āuuairiiā̊scā stōiš haiϑiiō vaŋhudā̊`
-> הוא אב הפרה, דבק בסדר, (אב) נאמן הסדר ונאמנת הסדר שבהוויה, האמיתי, נותן הטוב,
-- **פירוק:** `hə̄.ptā` – ha- "הוא", nom. sg. + pitar- "אב", nom. sg. ("הוא אב"); `gə̄ušcā` – gauu- "פרה", gen. sg. + -cā ("הפרה"); `aṣ̌aŋhācā` – aṣ̌a.hak- "דבק בסדר", nom. sg. + -cā ("דבק בסדר"); `aṣ̌aonascā` – aṣ̌auuan-, gen. sg. + -cā ("נאמן הסדר"); `aṣ̌āuuairiiā̊scā` – aṣ̌āuuairī- "נאמנת הסדר", gen. sg. f. + -cā ("ונאמנת הסדר"); `stōiš` – sti- "הוויה", gen. sg. ("שבהוויה"); `haiϑiiō` – haiϑiia- "אמיתי", nom. sg. ("האמיתי"); `vaŋhudā̊` – vaŋhudāh- "נותן הטוב", nom. sg. ("נותן הטוב").
+> הוא אב הפרה והסדר, אב נאמן הסדר ונאמנת הסדר שבהוויה, האמיתי, נותן הטוב,
+- **פירוק:** `hə̄.ptā` – ha- "הוא", nom. sg. + pitar- "אב", nom. sg. ("הוא אב"); `gə̄ušcā` – gauu- "פרה", gen. sg. + -cā ("הפרה"); `aṣ̌aŋhācā` – aṣ̌a- "סדר", gen. sg. (צורה עתיקה; כל ארבעת השמות תלויים ב"אב" ומחוברים ב־-cā) ("והסדר"); `aṣ̌aonascā` – aṣ̌auuan-, gen. sg. + -cā ("נאמן הסדר"); `aṣ̌āuuairiiā̊scā` – aṣ̌āuuairī- "נאמנת הסדר", gen. sg. f. + -cā ("ונאמנת הסדר"); `stōiš` – sti- "הוויה", gen. sg. ("שבהוויה"); `haiϑiiō` – haiϑiia- "אמיתי", nom. sg. ("האמיתי"); `vaŋhudā̊` – vaŋhudāh- "נותן הטוב", nom. sg. ("נותן הטוב").
+- **תרגומים:** דרמסטטר: "Il est le père des animaux et du Bien et de l’homme de bien et de toute la création vouée au bien", והוא מפרש את *aṣ̌aŋhācā* כ־*aṣ̌ahiiācā*; וכך אנו.
 
 ### 58.4d
 `yeŋ́hē və̄ masānascā vaŋhānascā sraiianascā carəkərəmahī`
@@ -137,8 +138,8 @@
 
 ### 58.6c
 `daϑuṣ̌ō daduṣ̌ō dadūžbīš raocə̄bīš hąm.vaēnōimaidī yāiš ahurahē mazdā̊`
-> שנביט נא יחד באורות *המעמידים* של המעמיד, *שהעמיד*, אלה של אֲהוּרָה מַזְדָּה.
-- **פירוק:** `daϑuṣ̌ō` – daδuuah- "המעמיד", gen. sg. ("של המעמיד"); `daduṣ̌ō` – dā-, perf. part. gen. sg. (צורה כפולה) ("*שהעמיד*"); `dadūžbīš` – dā-, perf. part. instr. pl. ("*המעמידים*"); `raocə̄bīš` – raocah- "אור", instr. pl. ("באורות"); `hąm.vaēnōimaidī` – ham-vaēn- "להביט יחד", pres. opt. mid. 1pl. ("שנביט נא יחד"); `yāiš` – ya- "אשר", instr. pl. ("אלה"); השאר כמו 58.4g.
+> נביט נא יחד באורות *המעמידים* של המעמיד, *שהעמיד*, אלה של אֲהוּרָה מַזְדָּה.
+- **פירוק:** `daϑuṣ̌ō` – daδuuah- "המעמיד", gen. sg. ("של המעמיד"); `daduṣ̌ō` – dā-, perf. part. gen. sg. (צורה כפולה) ("*שהעמיד*"); `dadūžbīš` – dā-, perf. part. instr. pl. ("*המעמידים*"); `raocə̄bīš` – raocah- "אור", instr. pl. ("באורות"); `hąm.vaēnōimaidī` – ham-vaēn- "להביט יחד", pres. opt. mid. 1pl. ("נביט נא יחד"); `yāiš` – ya- "אשר", instr. pl. ("אלה"); השאר כמו 58.4g.
 - **הערות:** שלוש צורות של אותו פועל, *dā-*, בזו אחר זו: *daϑušō daduš̌ō dadūžbīš*. משחק צליל כבד שהעברית יכולה רק לרמוז לו.
 
 ## האש והשמש

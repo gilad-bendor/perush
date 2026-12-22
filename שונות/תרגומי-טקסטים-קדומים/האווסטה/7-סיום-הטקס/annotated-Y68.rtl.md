@@ -56,12 +56,12 @@
 
 ### 68.5a
 `dāiiā̊.mē ahurāne ahurahe vahištəm ahūm aṣ̌aonąm raocaŋhəm vīspō.xᵛāϑrəm`
-> תְּנִי לי, אשתו של אֲהוּרָה, את הקיום הטוב ביותר של נאמני הסדר, המואר, שכולו רווחה;
-- **פירוק:** `dāiiā̊.mē` – 2dā- "לתת", aor. opt. 2sg. + azəm, dat. sg. ("תְּנִי לי"); `vahištəm` – vahišta- "הטוב ביותר", acc. sg. ("הטוב ביותר"); `ahūm` – ahu- "קיום", acc. sg. ("את הקיום"); `aṣ̌aonąm` – aṣ̌auuan- "נאמן הסדר", gen. pl. ("של נאמני הסדר"); `raocaŋhəm` – raocah- "מואר", acc. sg. ("המואר"); `vīspō.xᵛāϑrəm` – vīspō.xᵛāϑra- "שכולו רווחה", acc. sg. ("שכולו רווחה"); השאר כמו 68.1a.
+> תְּנִי נא לי, אשתו של אֲהוּרָה, את הקיום הטוב ביותר של נאמני הסדר, המואר, שכולו רווחה;
+- **פירוק:** `dāiiā̊.mē` – 2dā- "לתת", aor. opt. 2sg. + azəm, dat. sg. ("תְּנִי נא לי"); `vahištəm` – vahišta- "הטוב ביותר", acc. sg. ("הטוב ביותר"); `ahūm` – ahu- "קיום", acc. sg. ("את הקיום"); `aṣ̌aonąm` – aṣ̌auuan- "נאמן הסדר", gen. pl. ("של נאמני הסדר"); `raocaŋhəm` – raocah- "מואר", acc. sg. ("המואר"); `vīspō.xᵛāϑrəm` – vīspō.xᵛāϑra- "שכולו רווחה", acc. sg. ("שכולו רווחה"); השאר כמו 68.1a.
 
 ### 68.5b
 `dāiiā̊.mē ahurāne ahurahe nairiiąm āsnąm frazaṇtīm yā mē frāδaiiāt̰`
-> תְּנִי לי, אשתו של אֲהוּרָה, צאצאים גבריים, מלידה, אשר יקדמו לי
+> תְּנִי נא לי, אשתו של אֲהוּרָה, צאצאים גבריים, מלידה, אשר יקדמו לי
 - **פירוק:** `nairiiąm` – nairiia- "גברי, אמיץ", acc. sg. f. ("גבריים"); `āsnąm` – āsna- "מלידה, טבוע", acc. sg. f. ("מלידה"); `frazaṇtīm` – frazaṇti- "צאצאים", acc. sg. ("צאצאים"); `yā` – ya- "אשר", nom. sg. f. ("אשר"); `mē` – azəm, dat. sg. ("לי"); `frāδaiiāt̰` – frāδaiia- "לקדם", pres. subj. 3sg. ("יקדמו"); השאר כמו 68.5a.
 
 ### 68.5c
@@ -89,7 +89,7 @@
 ### 68.6d
 `yā̊ zəmā armaēštā̊ frātat̰.caratasca xąiiā̊ ϑraotō.stātasca parṣ̌uiiā̊ vairiiā̊sca`
 > אשר על הארץ: העומדים והזורמים קדימה, מי המעיינות והעומדים באפיק, *מי השלג* ומי האגמים.
-- **פירוק:** `yā̊` – ya- "אשר", nom. pl. f. ("אשר"); `zəmā` – zam- "ארץ", instr. sg. ("על הארץ"); `armaēštā̊` – armaē.štā- "עומד במקום", nom. pl. f. ("העומדים"); `frātat̰.caratasca` – frātat̰.carat- "זורם קדימה", nom. pl. + -ca ("והזורמים קדימה"); `xąiiā̊` – xąniia- "של מעיין" (= ודית khanyà-), nom. pl. f. ("מי המעיינות"); `ϑraotō.stātasca` – ϑraotō.stāt- "העומד באפיק, של נחל", nom. pl. + -ca ("והעומדים באפיק"); `parṣ̌uiiā̊` – paršuiia- (מובן לא ודאי: שלג? גשם?), nom. pl. f. ("*מי השלג*"); `vairiiā̊sca` – vairiia- "של אגם, של תעלה" (מן vairi-), nom. pl. f. + -ca ("ומי האגמים").
+- **פירוק:** `yā̊` – ya- "אשר", nom. pl. f. ("אשר"); `zəmā` – zam- "ארץ", instr. sg. ("על הארץ"); `armaēštā̊` – armaē.štā- "עומד במקום", nom. pl. f. ("העומדים"); `frātat̰.caratasca` – frātat̰.carat- "זורם קדימה", nom. pl. + -ca ("והזורמים קדימה"); `xąiiā̊` – xąniia- "של מעיין" (= ודית khanyà-), nom. pl. f. ("מי המעיינות"); `ϑraotō.stātasca` – ϑraotō.stāt- "העומד באפיק, של נחל", nom. pl. + -ca ("והעומדים באפיק"); `parṣ̌uiiā̊` – paršuiia- "של שלג" (ברתולומה: "nivalis"; המסורת: תעלות או גשם), nom. pl. f. ("*מי השלג*"); `vairiiā̊sca` – vairiia- "של אגם, של תעלה" (מן vairi-), nom. pl. f. + -ca ("ומי האגמים").
 - **הערות:** **שישה מיני מים**: רשימה של מי שחי ליד מים בארץ יבשה, ויודע שבאר, נחל, אגם ושלג נמס אינם אותו דבר.
 
 ### 68.7a
@@ -185,8 +185,8 @@
 
 ### 68.12a
 `dāiiata vaŋuhīš āpō māuuaiiaca zaoϑre yazəmnāi ahmākəmca mazdaiiasnanąm frāiiazəmnanąm`
-> תנו, המים הטובים, לי, המנסך הזובח, ולנו, זובחי מַזְדָּה המקדימים וזובחים,
-- **פירוק:** `dāiiata` – 2dā- "לתת", pres. impv. 2pl. ("תנו"); `yazəmnāi` – yaz-, part. mid. dat. sg. ("הזובח"); `ahmākəmca` – azəm, gen. pl. + -ca ("ולנו"); `mazdaiiasnanąm` – mazdaiiasna- "זובח מזדה", gen. pl. ("זובחי מַזְדָּה"); `frāiiazəmnanąm` – frā-yaz- "לזבוח לפנים", part. mid. gen. pl. ("המקדימים וזובחים"); השאר כמו 68.2a, 68.10a.
+> תנו נא, המים הטובים, לי, המנסך הזובח, ולנו, זובחי מַזְדָּה המקדימים וזובחים,
+- **פירוק:** `dāiiata` – 2dā- "לתת", opt. 2pl. ("תנו נא"); `yazəmnāi` – yaz-, part. mid. dat. sg. ("הזובח"); `ahmākəmca` – azəm, gen. pl. + -ca ("ולנו"); `mazdaiiasnanąm` – mazdaiiasna- "זובח מזדה", gen. pl. ("זובחי מַזְדָּה"); `frāiiazəmnanąm` – frā-yaz- "לזבוח לפנים", part. mid. gen. pl. ("המקדימים וזובחים"); השאר כמו 68.2a, 68.10a.
 
 ### 68.12b
 `haṣ̌ąmca hāuuištanąmca aēϑrapaitinąmca aēϑriianąmca narąmca nāirinąmca apərənāiiūkanąmca kairikanąmca vāstriiāuuarəzanąmca`
@@ -196,8 +196,9 @@
 
 ### 68.13a
 `yōi vaŋhaϑra framaniieiṇte vītarə.ązahiieheca paiti vītarə.t̰baēṣ̌ahiieheca pairi haēnaiiā̊sca vōiγnāuiiō`
-> אשר *חושבים טובה* להתגבר על המצוקה ולהתגבר על האיבה, מפני צבא האויב והשיטפון
-- **פירוק:** `yōi` – ya- "אשר", nom. pl. ("אשר"); `vaŋhaϑra` – vaŋhaϑra- (מובן לא ודאי; מן vohu- "טוב"), acc. pl. ("*טובה*"); `framaniieiṇte` – fra-man- "לחשוב, להתכוון", pres. mid. 3pl. ("*חושבים*"); `vītarə.ązahiieheca` – vītarə.ązahiia- "התגברות על המצוקה", gen. sg. + -ca ("להתגבר על המצוקה"); `paiti` – paiti "על, ל־" ("–"); `vītarə.t̰baēṣ̌ahiieheca` – vītarə.t̰baēšahiia- "התגברות על האיבה", gen. sg. + -ca ("ולהתגבר על האיבה"); `pairi` – pairi "מפני" ("מפני"); `haēnaiiā̊sca` – haēnā- "צבא אויב" (= ודית sénā-), gen. / abl. sg. + -ca ("צבא האויב"); `vōiγnāuiiō` – vōiγnā- "שיטפון", abl. pl. ("והשיטפון").
+> אשר *חושבים טובה* – (תנו) להתגבר על המצוקה ולהתגבר על האיבה, מפני צבא האויב והשיטפונות
+- **פירוק:** `yōi` – ya- "אשר", nom. pl. ("אשר"); `vaŋhaϑra` – vaŋhaϑra- (מובן לא ודאי; מן vohu- "טוב"), acc. pl. ("*טובה*"); `framaniieiṇte` – fra-man- "לחשוב, להתכוון", pres. mid. 3pl. ("*חושבים*"); `vītarə.ązahiieheca` – vītarə.ązahiia- "התגברות על המצוקה", gen. sg. + -ca (תלוי ב"תנו" שב־68.12a) ("להתגבר על המצוקה"); `paiti` – paiti "על, ל־" ("–"); `vītarə.t̰baēṣ̌ahiieheca` – vītarə.t̰baēšahiia- "התגברות על האיבה", gen. sg. + -ca ("ולהתגבר על האיבה"); `pairi` – pairi "מפני" ("מפני"); `haēnaiiā̊sca` – haēnā- "צבא אויב" (= ודית sénā-), gen. / abl. sg. + -ca ("צבא האויב"); `vōiγnāuiiō` – vōiγnā- "שיטפון", abl. pl. ("והשיטפונות").
+- **תרגומים:** דרמסטטר: "dont la pensée est dirigée vers le bien; [donnez-nous] de détruire la souffrance", וכך אנו; הוא מביא גם אפשרות אחרת, שהמשך השורה תלוי ב"חושבים".
 
 ### 68.13b
 `auruuaϑaēibiiasca parō t̰biṣ̌iiaṇbiiō razištahe paϑō aēṣ̌əmca vaēδəmca`
@@ -346,8 +347,8 @@
 
 ### 68.21f
 `jaiδiiamnā̊ nō yūžəm dasta xṣ̌aiiamnā̊ raēšca xᵛarənasca`
-> בהתבקשכם תנו לנו אתם, המולכים, עושר וזוהר!
-- **פירוק:** `jaiδiiamnā̊` – jad- "לבקש", part. pres. pass. nom. pl. f. ("בהתבקשכם"); `nō` – azəm, dat. pl. ("לנו"); `yūžəm` – yūžəm "אתם", nom. pl. ("אתם"); `dasta` – 2dā- "לתת", impv. 2pl. ("תנו"); `xṣ̌aiiamnā̊` – xšā- "למלוך, לשלוט", part. mid. nom. pl. f. ("המולכים"); השאר כמו 68.11a.
+> כשמבקשים מכם, תנו לנו אתם, המולכים, עושר וזוהר!
+- **פירוק:** `jaiδiiamnā̊` – jad- "לבקש", part. pres. pass. nom. pl. f. ("כשמבקשים מכם"); `nō` – azəm, dat. pl. ("לנו"); `yūžəm` – yūžəm "אתם", nom. pl. ("אתם"); `dasta` – 2dā- "לתת", impv. 2pl. ("תנו"); `xṣ̌aiiamnā̊` – xšā- "למלוך, לשלוט", part. mid. nom. pl. f. ("המולכים"); השאר כמו 68.11a.
 
 ### 68.21g
 `āpō dasta nō təm yānəm yō yūṣ̌mat̰ parō frauuistō`
@@ -381,7 +382,7 @@
 `nəmō ābiiō dōiϑrābiiō yā̊ ahurahe mazdā̊`
 > קידה לעיניים האלה, של אֲהוּרָה מַזְדָּה;
 - **פירוק:** `ābiiō` – a- "זה", dat. pl. / du. f. ("האלה"); `dōiϑrābiiō` – dōiϑra- "עין", dat. pl. ("לעיניים"); `mazdā̊` – mazdā- (שם), gen. sg. ("מַזְדָּה"); השאר כמו 68.1a, 68.6d, 68.22a.
-- **הערות:** השמש היא "עינו של אהורה מזדה" (1.11); כאן "העיניים", אולי השמש והירח. לפי נוהג המאוחר אומרים את השורה כשהמבט אל האור.
+- **הערות:** השמש היא "עינו של אהורה מזדה" (1.11); כאן "העיניים", אולי השמש והירח. לפי הנוהג המאוחר (ידע כללי) אומרים את השורה כשהמבט אל האור.
 
 ### 68.22f
 `nəmō gə̄uš`
@@ -414,7 +415,7 @@
 `imā raocā̊ barəzištəm barəzimanąm (3)`
 > את האורות האלה – הגבוה ביותר מן הגבוהים. (שלוש פעמים)
 - **פירוק:** כמו YH 36.6b, מילה במילה.
-- **הערות:** שלוש השורות (33.10c, 36.6b, 43.6a) נאמרות מול האור.
+- **הערות:** שלוש השורות (33.10c, 36.6b, 43.6a) הן שלוש שעות: לפי דרמסטטר (בשם אחד מכתבי היד) הראשונה, על הצמיחה, נאמרת עם שחר; השנייה, על האורות, בצהריים; והשלישית, על המפנה, בערב.
 
 ### 68.23c
 `yahmī spəṇtā ϑβā mainiiū uruuaēsē jasō (3)`
