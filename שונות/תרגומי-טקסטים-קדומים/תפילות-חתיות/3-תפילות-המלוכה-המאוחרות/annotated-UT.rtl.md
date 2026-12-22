@@ -138,7 +138,7 @@
 `TI-anz=aš`
 > חי הוא!
 - **פירוק:** `TI-anz=aš` – ḫuišwant- "alive" + =aš "he" ("חי הוא")
-- **הערות:** "לא מת – חי הוא": מי שעליו מדובר עדיין בחיים, ולכן אפשר עוד להתיר את עברתו ולתקן. לפי ההקשר אולי האשם שבו עוסקת הטענה; השם שבור.
+- **הערות:** "לא מת – חי הוא": מי שעליו מדובר עדיין בחיים, ולכן אפשר עוד להתיר את עברתו ולתקן. לפי ההקשר אולי האיש שבו עוסקת הטענה; השם שבור.
 
 ### 27
 `[ ... ]-mi`
@@ -253,13 +253,13 @@
 
 ### 48
 `nu [kū]n ŠA ABI-YA memian kwiē[š parr]an[da] memišker`
-> אלה אשר את [הדבר] הזה של אבי [מעבר] היו אומרים –
-- **פירוק:** `[kū]n ŠA ABI-YA memian` ("את [הדבר] הזה של אבי": the demonstrative restored); `kwiē[š` ("אלה אשר"); `parr]an[da]` – "across, beyond" ("[מעבר]"); `memišker` – iter. pret. 3pl ("היו אומרים")
+> אלה אשר את הדבר [הזה] של אבי [מעבר] היו אומרים –
+- **פירוק:** `[kū]n ŠA ABI-YA memian` ("את הדבר [הזה] של אבי": the demonstrative restored); `kwiē[š` ("אלה אשר"); `parr]an[da]` – "across, beyond" ("[מעבר]"); `memišker` – iter. pret. 3pl ("היו אומרים")
 
 ### 49
 `EGIR-pa=ya=mu a[pāt] EME apūš=pat ēššer`
-> גם בחזרה עליי את [הלשון ההיא] הם עצמם היו עושים,
-- **פירוק:** `EGIR-pa=ya=mu` ("גם בחזרה עליי"); `a[pāt] EME` – "that tongue (= slander)" ("את [הלשון ההיא]"); `apūš=pat` ("הם עצמם"); `ēššer` – iya-, iter. pret. 3pl ("היו עושים")
+> גם בחזרה עליי את הלשון [ההיא] הם עצמם היו עושים,
+- **פירוק:** `EGIR-pa=ya=mu` ("גם בחזרה עליי"); `a[pāt] EME` – "that tongue (= slander)" ("את הלשון [ההיא]": EME preserved, the demonstrative restored); `apūš=pat` ("הם עצמם"); `ēššer` – iya-, iter. pret. 3pl ("היו עושים")
 - **הערות:** "לשון" (EME) – דיבור רע, הוצאת דיבה. אותם אנשים שהעבירו את דבר האב הלכו ודיברו גם נגד הבן.
 
 ### 50
@@ -322,8 +322,8 @@
 
 ### 61
 `uqq=a=at[=z(a) … me]miškenun`
-> וגם אני את זה […] [הייתי אומר]:
-- **פירוק:** `uqq=a=at[=z(a)` – "and I … it" ("וגם אני את זה"); `me]miškenun` – memai-, iter. pret. 1sg ("[הייתי אומר]")
+> וגם אני את זה […] הייתי אומר:
+- **פירוק:** `uqq=a=at[=z(a)` – "and I … it" ("וגם אני את זה"); `me]miškenun` – memai-, iter. pret. 1sg ("הייתי אומר": only the first sign restored, as *memišk[anzi]*, renderings P2)
 
 ### 62
 `ABU-YA=man=wa=kan MUNUS.LUGAL=ya lē ḫannetalwanēš`
@@ -375,8 +375,8 @@
 
 ### 71
 `[a]mmuk=ma=z(a)=k[an Z]I-z(a) UL [kwi]tki da[ḫḫun]`
-> ואילו אני – מן הנפש לא [לקחתי] [דבר].
-- **פירוק:** `[a]mmuk=ma=z(a)=k[an` ("ואילו אני"); `[Z]I-z(a)` ("מן הנפש"); `UL` ("לא"); `[kwi]tki` ("[דבר]"); `da[ḫḫun]` – dā- "take", pret. 1sg ("[לקחתי]")
+> ואילו אני – מן הנפש לא לקחתי [דבר].
+- **פירוק:** `[a]mmuk=ma=z(a)=k[an` ("ואילו אני"); `[Z]I-z(a)` ("מן הנפש"); `UL` ("לא"); `[kwi]tki` ("[דבר]"); `da[ḫḫun]` – dā- "take", pret. 1sg ("לקחתי": the stem *da-* preserved)
 
 ### 72
 `[ ... d]aḫḫun`
@@ -402,8 +402,8 @@
 
 ### 76
 `n[u=mu {d}UTU {UR]}UPÚ-[na GAŠ]AN-YA [ ... ]`
-> [ולי, אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי], […]
-- **פירוק:** `n[u=mu {d}UTU {UR]}UPÚ-[na GAŠ]AN-YA` ("[ולי, אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי]": restored in part throughout)
+> [ולי, אֵלַת־הַשֶּׁמֶשׁ] שֶׁל אֲרִינָּה, גבירתי, […]
+- **פירוק:** `n[u=mu {d}UTU {UR]}UPÚ-[na GAŠ]AN-YA` ("[ולי, אֵלַת־הַשֶּׁמֶשׁ] שֶׁל אֲרִינָּה, גבירתי": the Sun restored; Arinna's PÚ and GAŠAN's -AN-YA preserved)
 
 ### 77
 `[ ... kā]š memiaš ŠA AB[I-YA] TUKU.TUKU-an arāi`

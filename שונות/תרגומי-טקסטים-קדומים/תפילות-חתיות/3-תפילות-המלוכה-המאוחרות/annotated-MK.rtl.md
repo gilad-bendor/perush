@@ -17,7 +17,7 @@
 > ולפניו את העברה וגם את החטא [נְשַׁלֵּחַ],
 - **פירוק:** `nu=šši` – "and to him" ("ולפניו"); `ḫarātar` – ḫaratar "offence" ("את העברה"; gated, law §H4); `waštull=a` – waštul "sin" + -a ("וגם את החטא"; F44); `p[e]ran t[arnumeni]` – peran tarna- "let go before", pres. 1pl ("לפניו … [נְשַׁלֵּחַ]"; the stem restored).
 - **הקבלה:** [equivalent] `וְהִתְוַדָּה עָלָיו אֶת כָּל עֲוֹנֹת בְּנֵי יִשְׂרָאֵל` (ויקרא טז:כא) – ההודאה בטקס השילוח של ויקרא טז; אצל החתים ההודאה עצמה היא "שילוח" העברה לפני האל.
-- **הערות:** *peran tarna-* "לשלח לפני" הוא ההודאה החתית (P2): את העברה ואת החטא "משחררים" לפני האל, כמו שמשחררים בעל חיים בטקס השילוח. התמונה נשמרה, והמשמעות – הודאה – בהערה (כך PP 2:81, 2:121).
+- **הערות:** *peran tarna-* "לשלח לפני" הוא ההודאה החתית (P2): את העברה ואת החטא "משחררים" לפני האל, כמו שמשחררים חיה בטקס השילוח. התמונה נשמרה, והמשמעות – הודאה – בהערה (כך PP 2:81, 2:121).
 
 ### 3
 `{d}ḫepat=ma MUNUS.LUGAL ŠAME ḫalziyawen`
@@ -120,8 +120,8 @@
 
 ### 22
 `{d}UTU-ŠI=(š)maš3 {m}NIR.GÁL EN KUR.KUR{ḪI.A} kāša [ ... ]4 a[rkuwa]r i[yami]`
-> שִׁמְשִׁי, מוּוַתַּלִּי, אדון הארצות – הנה להם […] [טענה עושה],
-- **פירוק:** `{d}UTU-ŠI=(š)maš` – "My Sun, for them" ("שִׁמְשִׁי … להם": the lands; HPM); `{m}NIR.GÁL EN KUR.KUR{ḪI.A}` ("מוּוַתַּלִּי, אדון הארצות"); `kāša` ("הנה"); `a[rkuwa]r i[yami]` ("[טענה עושה]": the stems restored).
+> שִׁמְשִׁי, מוּוַתַּלִּי, אדון הארצות – הנה להם […] [טענה אני עושה],
+- **פירוק:** `{d}UTU-ŠI=(š)maš` – "My Sun, for them" ("שִׁמְשִׁי … להם": the lands; HPM); `{m}NIR.GÁL EN KUR.KUR{ḪI.A}` ("מוּוַתַּלִּי, אדון הארצות"); `kāša` ("הנה"); `a[rkuwa]r i[yami]` ("[טענה אני עושה]", the fixed string: the stems restored).
 
 ### 23
 `n=at {d}10 EN-YA ištamašdu`
@@ -155,7 +155,7 @@
 `kinuna {d}A.NUN.NA.KE4 {d}10-an ANA DINGIR-LIM apēdan[i mena]ḫḫanda takšulāndu`
 > ועתה הָאֲנוּנָּכִּי את אֵל הַסְּעָרָה [כלפי] הָאֵל ההוא ישלימו!
 - **פירוק:** `kinuna` ("ועתה", F3); `{d}A.NUN.NA.KE4` – the Anunnaki ("הָאֲנוּנָּכִּי"; guidelines §6.5); `{d}10-an` ("את אֵל הַסְּעָרָה"); `ANA DINGIR-LIM apēdan[i]` ("הָאֵל ההוא"); `[mena]ḫḫanda` ("[כלפי]"; 19); `takšulāndu` – takšulai- "reconcile", imp. 3pl ("ישלימו"; P2)
-- **הערות:** האֲנוּנָּכִּי – האלים הקדמונים של המסורת המסופוטמית־חוּרִּית, הדנים בָּאֲדָמָה הָאֲפֵלָה – הם המתווכים: הם "משלימים" בין אֵל הַסְּעָרָה לבין האל שהכעיס אותו.
+- **הערות:** האֲנוּנָּכִּי – האלים הקדמונים של המסורת המסופוטמית־חוּרִּית, הדנים בָּאֲדָמָה הָאֲפֵלָה – הם המתווכים: הם "משלימים" בין אֵל הַסְּעָרָה לבין האל שהִזְעִים אותו.
 
 ### 29
 `nu {d}10 KUR-TAM anda takšulit IGI{ḪI.A}-it namma au`
@@ -166,7 +166,7 @@
 `nu=kan ŠÀ KUR-TI āššu takšul aššu[l miy]atar iyatar :tarāwiy[aš5 ... ]6`
 > ובתוך הארץ – רכוש, שלום, טובה, [צמיחה], שפע, טַרַוִיָּה […]
 - **פירוק:** `ŠÀ KUR-TI` ("ובתוך הארץ"); `āššu` – "goods" ("רכוש"; PP); `takšul` ("שלום"); `aššu[l]` ("טובה"; only the ending restored); `[miy]atar` ("[צמיחה]"; AR `צמיחה`); `iyatar` – "abundance" ("שפע"; myth M3); `:tarāwiy[aš` – a Luwian word, unexplained ("טַרַוִיָּה")
-- **הערות:** רשימת הברכות של הטקסים החתיים: רכוש, שלום, טובה, צמיחה ושפע. "טַרַוִיָּה" היא מלה לוּוִית (מסומנת בסימן המלה הזרה) שמשמעה אינו ידוע; היא נשארה בתעתיק.
+- **הערות:** רשימת הברכות של הטקסים החתיים: רכוש, שלום, טובה, צמיחה ושפע. "טַרַוִיָּה" היא מלה לוּוִית (מסומנת בסימן הגלוסה) שמשמעה אינו ידוע; היא נשארה בתעתיק.
 
 ## CTH 382, § 3 – אם ההרים והנהרות הזעימו אותו
 
@@ -182,8 +182,8 @@
 
 ### 33
 `nu=kan {d}10 EN-YA KUR-TAM anda takš[ulit IGI{ḪI]}.A-it namma au`
-> ואֵל הַסְּעָרָה, אדוני – את הארץ פנימה [בעיני שלום] עוד רְאֵה!
-- **פירוק:** `{d}10 EN-YA` ("ואֵל הַסְּעָרָה, אדוני"); `takš[ulit IGI{Ḫ]}I.A-it` ("[בעיני שלום]": the stem of *takšul-* restored); the rest as 29
+> ואֵל הַסְּעָרָה, אדוני – את הארץ פנימה [בעיני] שלום עוד רְאֵה!
+- **פירוק:** `{d}10 EN-YA` ("ואֵל הַסְּעָרָה, אדוני"); `takš[ulit IGI{Ḫ]}I.A-it` ("[בעיני] שלום": *takš-* preserved, IGI restored); the rest as 29
 
 ### 34
 `[nu=kan] ŠÀ KUR-TI KI.MIN kišaru`
@@ -219,8 +219,8 @@
 
 ### 40
 `n=at tep[awešta]`
-> והיא [התמעטה].
-- **פירוק:** `n=at` ("והיא"); `tep[awešta]` – tepawešš- "become little", pret. 3sg ("[התמעטה]"; PP)
+> והיא התמעטה.
+- **פירוק:** `n=at` ("והיא"); `tep[awešta]` – tepawešš- "become little", pret. 3sg ("התמעטה": the stem *tep-* preserved, the suffix and ending restored; PP)
 
 ### 41
 `[ ... ]-at`
@@ -265,8 +265,8 @@
 
 ### 49
 `nu=kan Š[A DINGIR{ME]}Š [kwit š]aklāyaš par[ā UL a]rnuan ḫarmi`
-> [ואת אשר] של מנהג הָאֵלִים הלאה [לא] הגעתי –
-- **פירוק:** `nu=kan` ("ו"); `Š[A DINGIR{ME]}Š` ("של … הָאֵלִים"); `[kwit` ("[ואת אשר]"); `š]aklāyaš` ("מנהג"); `par[ā UL a]rnuan ḫarmi` – arnu- "bring", periphrastic perfect 1sg, negated ("הלאה [לא] הגעתי"; P3)
+> [ואת אשר] של מנהג [הָאֵלִים] הלאה [לא] הגעתי –
+- **פירוק:** `nu=kan` ("ו"); `Š[A DINGIR{ME]}Š` ("של … [הָאֵלִים]": DINGIR restored); `[kwit` ("[ואת אשר]"); `š]aklāyaš` ("מנהג"); `par[ā UL a]rnuan ḫarmi` – arnu- "bring", periphrastic perfect 1sg, negated ("הלאה [לא] הגעתי"; P3)
 
 ### 50
 `{d}10=at EN-YA šakti`
@@ -280,8 +280,8 @@
 
 ### 52
 `nu=kan [1-an š]aklāin EGIR-and[a GIM-an š]ekkanzi`
-> [ומנהג אחד] אחר כך [כפי] שהם יודעים,
-- **פירוק:** `[1-an š]aklāin` ("[ומנהג אחד]"); `EGIR-and[a` ("אחר כך"); `GIM-an` ("[כפי]"); `š]ekkanzi` – šakk-, pres. 3pl ("שהם יודעים")
+> ומנהג [אחד] אחר כך [כפי] שהם יודעים,
+- **פירוק:** `[1-an š]aklāin` ("ומנהג [אחד]": only the first sign of *šaklāi-* restored); `EGIR-and[a` ("אחר כך"); `GIM-an` ("[כפי]"); `š]ekkanzi` – šakk-, pres. 3pl ("שהם יודעים")
 
 ### 53
 `n=at memanzi`
@@ -360,8 +360,8 @@
 
 ### 68
 `nu=kan ŠÀ-BI KUR-TI āššu :tarāwian takšul aššul miy[atar]r=a iyandu`
-> ובתוך הארץ – רכוש, טַרַוִיָּה, שלום, טובה [וגם צמיחה] – יעשו!
-- **פירוק:** `ŠÀ-BI KUR-TI` ("ובתוך הארץ"); `āššu :tarāwian takšul aššul` ("רכוש, טַרַוִיָּה, שלום, טובה"); `miy[atar]r=a` ("[וגם צמיחה]"); `iyandu` – iya-, imp. 3pl ("יעשו")
+> ובתוך הארץ – רכוש, טַרַוִיָּה, שלום, טובה וגם צמיחה – יעשו!
+- **פירוק:** `ŠÀ-BI KUR-TI` ("ובתוך הארץ"); `āššu :tarāwian takšul aššul` ("רכוש, טַרַוִיָּה, שלום, טובה"); `miy[atar]r=a` ("וגם צמיחה": the stem *miy-* preserved); `iyandu` – iya-, imp. 3pl ("יעשו")
 
 ## CTH 382, § 5 – אם הזעימו אותו ההרים, הנהרות והמעיינות
 
@@ -446,8 +446,8 @@
 
 ### 84
 `n=at QATAMMA EGIR-pa šuppiya[ḫḫanzi]`
-> אותם כך בחזרה [יקדשו].
-- **פירוק:** `n=at QATAMMA EGIR-pa šuppiya[ḫḫanzi]` ("אותם כך בחזרה [יקדשו]": the stem restored in part; = 81)
+> אותם כך בחזרה יקדשו.
+- **פירוק:** `n=at QATAMMA EGIR-pa šuppiya[ḫḫanzi]` ("אותם כך בחזרה יקדשו": *šuppiya-* preserved, only the factitive suffix and the ending restored; = 81)
 
 ### 85
 `mān dannadduš=ma kwiēš URU{DIDLI.ḪI.A}`
@@ -526,8 +526,8 @@
 
 ### 99
 `UL=at {GIŠ.ḪUR}gulzattanaz wem[iyami]`
-> (אם) ברשומות לא [אמצא] אותו –
-- **פירוק:** `UL=at` ("לא … אותו"); `{GIŠ.ḪUR}gulzattanaz` ("ברשומות"; 47); `wem[iyami]` ("[אמצא]")
+> (אם) ברשומות לא אמצא אותו –
+- **פירוק:** `UL=at` ("לא … אותו"); `{GIŠ.ḪUR}gulzattanaz` ("ברשומות"; 47); `wem[iyami]` ("אמצא": the stem *wem-* preserved)
 
 ### 100
 `[apā]t=mu šalliš {LÚ}ŠU.GI memai`
@@ -736,7 +736,7 @@
 `n=at DINGIR{MEŠ} {d}A.NUN.NA.KE4 GE6-i KI-pi šanḫandu`
 > ואותם הָאֵלִים, הָאֲנוּנָּכִּי, (בתוך) הָאֲדָמָה הָאֲפֵלָה ידרשו!
 - **פירוק:** `n=at` ("ואותם"); `DINGIR{MEŠ} {d}A.NUN.NA.KE4` ("הָאֵלִים, הָאֲנוּנָּכִּי"); `GE6-i KI-pi` – "in the dark earth" ("(בתוך) הָאֲדָמָה הָאֲפֵלָה", F37); `šanḫandu` – šanḫ-, imp. 3pl ("ידרשו")
-- **הערות:** את מה שהאדם אינו יודע – החטאים שלא עלו על לשונו – ידרשו האֲנוּנָּכִּי, אלי השאול, במעמקי האדמה.
+- **הערות:** את מה שהאדם אינו יודע – החטאים שלא עלו על לשונו – ידרשו האֲנוּנָּכִּי, אלי העולם התחתון, במעמקי האדמה.
 
 ### 139
 `n=at kūn UD{KAM}-an [ ... ]`
@@ -745,8 +745,8 @@
 
 ### 140
 `n=at lāttaru`
-> והוא יותר!
-- **פירוק:** `n=at lāttaru` – lā- mid., imp. 3sg ("והוא יותר")
+> והוא יוּתַּר!
+- **פירוק:** `n=at lāttaru` – lā- mid., imp. 3sg ("והוא יוּתַּר": vocalized, unvocalized it reads "more")
 
 ### 141
 `nu=kan {d}10 EN-YA KUR {URU}kummanni ašawīt IGI[{ḪI.A}-it] auš-[ ... ]`
@@ -760,8 +760,8 @@
 
 ### 143
 `išpiyanteš=ma=nnaš ANA ME KAṢI maḫḫan`
-> וכמו שאנחנו שבעים במים קרים,
-- **פירוק:** `išpiyanteš=ma=nnaš` – išpiya- "be sated", part. pl. ("ו… אנחנו שבעים"; UH `שְׂבֵעִים`); `ANA ME KAṢI` – Akk. "with cold water" ("במים קרים"); `maḫḫan` ("כמו ש")
+> וכמו שאנחנו שְׂבֵעִים במים קרים,
+- **פירוק:** `išpiyanteš=ma=nnaš` – išpiya- "be sated", part. pl. ("ו… אנחנו שְׂבֵעִים", vocalized: "seventy"; UH `שְׂבֵעִים`); `ANA ME KAṢI` – Akk. "with cold water" ("במים קרים"); `maḫḫan` ("כמו ש")
 - **הקבלה:** [equivalent] `מַיִם קָרִים עַל נֶפֶשׁ עֲיֵפָה` (משלי כה:כה) – מים קרים כדימוי של רוויה ורווחה (גם SH 207); מוטיב משותף.
 
 ### 144

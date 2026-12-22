@@ -113,3 +113,45 @@ the sun rises from the sea]; MW 99 – Ps 36:7; MW 108 – Ps 22:10; MW 120 – 
 Ps 148:7–9; MW 151 – Num 6:25; MW 83 – Gen 10:3, Ezek 27:14 (Togarmah, [cognate]); MK 2 – Lev 16:21 (confession as release);
 MK 92 – Num 16:22 (one sins, all are punished); MK 94 – Gen 28:18 (the stele); MK 143 – Prov 25:25; UT 10 – 1 Sam 14:37,
 28:6 (the king asks by oracle); UT 107 – 2 Sam 21:3 (restitution for the former king's wrong).
+
+### Round 10 run 4, independent review, MW + MK + UT
+Every entry read against the composite (and, for MW's `b` clauses and MW 1/161, against ms B / A1), with HPM's German as
+a check. After the review `verify MW|MK|UT --strict` 0 problems; `check_bible_quotes.py` 0 problems on all six files.
+
+**Tool-fix escapes.** Removed the 7 escapes the tool fixes made unnecessary: MW 46 (`[היתר שם: אִשְׁתַּר]`, {d}IŠTAR-*li*),
+MW 142 (*waliyanzi*), MW 131b, 132b, 142b, 148b (empty composites, now licensed from ms B), MK 153 (`[היתר שם: אֵל
+הַסְּעָרָה]`, Aki-Teššub). **Three escapes are still needed** (verify fails without them; left in place for the tool):
+MW 96b `רועה` – ms B writes *wēštara-* syllabically, `ú-e-eš-ta-ra-aš`, which the licence `w[eē]št` does not read;
+MW 133b `יראה` – ms B `a-⸢uš⸣-zi`: the half-brackets inside the word break the *auš-* licence; MK 38 `השבועה` – the
+composite has `NIŠ` (no macron; ms `NI-EŠ`), and the licence reads `nīš|ni-iš|ni-eš` in the composite only (manuscripts
+are read only for an empty composite).
+
+**Lines changed (`>` lines):** MW 20 (brackets 13, fidelity 5, tense/mood 2), MK 10 (brackets 7, consistency 1, Hebrew 2),
+UT 5 (brackets 5); notes and intros: MW 12 lines, MK 4, UT 2 (reserved words), plus the 8 escape lines.
+
+**Notable fixes.**
+- Brackets: a restored stem bracketed on the wrong word – MW 9 (`[של השמים] משתחווה` → `של השמים [משתחווה]`: ŠAMĒ
+  keeps all but one sign, UŠKEN is restored), UT 48 (`את [הדבר] הזה` → `את הדבר [הזה]`), UT 49, UT 76; a restored god
+  left unbracketed – MW 35, 36 (`{d}[10]` → `[אֵל הַסְּעָרָה]`), MW 50 (`taknaš {d}[UTU-uš DINGIR LÚ]{MEŠ}`); a preserved
+  stem bracketed – MK 40, 68, 84, 99, UT 61, 71, MW 157 (*kanišša[nza]*), MW 154b; the `b` clauses brought in line with
+  ms B: MW 94b (`[ולהם]` restored what B does not restore → `[…]`), 112b, 148b (B has the plural `NINDA.GUR4].RA{ḪI.A}`),
+  149b, 151b (*iwar* is in the break, *armuwalašḫaš* preserved), 152b (`{d}UTU-aš iwar šer` all in the break), MW 160
+  (a `[…]` after the end of the clause removed).
+- Fidelity: MW 95 – `[A]N-aš GE6-iš KI-aš` are genitives ("the gods … of heaven, of the dark earth"; ms B writes them
+  out, *nepiaš dankuyaš daganzipaš*), as 95b already had; MW 95b dropped *tūliya* ("אֶל האספה") – restored, and the B
+  quotation in its apparatus completed; MW 168 has no *peran* (`קדימה` removed; = 193); MW 92b `שלהם` (*kuitaš*) as 92;
+  MW 161 PAB `שבור` is the scribe's word, not an addition (no parentheses; PP 4:42).
+- Tense/mood: MW 150, 150b *lē peškemi* `אַל אתן לך תמיד` → `אַל אתן לך` (a prohibitive with an iterative is a plain
+  prohibition, guidelines §5.2).
+- Consistency: MK 22 `[טענה עושה]` → `[טענה אני עושה]` (the fixed string).
+- Hebrew: MK 140 `יותר` → `יוּתַּר` ("more"), MK 143 `שבעים` → `שְׂבֵעִים` ("seventy").
+- Reserved words in notes / intros: `השאול` (MW 37 note, MK 138 note) → `העולם התחתון`; `כשופט` (MW 99) → `כדיין`;
+  `פוקדים` (MW 92) → `מבקרים`; `האלוהי` (MW 11) → `קהל האלים`; `בעל` (MW 28, 89, MK 2) reworded; `הזרים` / `המלה
+  הזרה` (MW 37, 136b, MK 30) → `הנכרים` / `סימן הגלוסה`; `הבכור` (MW 105); `מדבר` (MW 51); `ובמשפט` (MW 151);
+  `שהכעיס` (MK 28, the reserved `כַּעַס`) → `שהִזְעִים`; `האשם` (UT 26); UT intro `השואל באלוהים` → `השואל`; the
+  note's *tuliya-* `אסיפה` (MW 95) → `אספה` (P2).
+
+**Left open for the coordinator.** The three escapes above (tool). MW 89b `המלכוּת` for MUNUS.LUGAL-*UTTI* ("queenship";
+89 has `המלכה`): kept, a reading the lead may align. Borderline partial restorations left as drafted (MW 2 `[mem]iaš`,
+MW 64 `šaḫ[ḫaniya]` `[שַׁחַנִיָּה]`, MK 4 `[l]ā[weni]` `[נַתִּיר …]`, MW 95b `[ne-p]í-aš` `[השמים]`, UT 65 `ē[šta]`).
+The translator's splits (AṢBAT `תפסתי` / ST IṢBAT `אחז`; *peran* by construction; GUNNI) and cruxes stand.
