@@ -8,7 +8,7 @@ asked for by the parent). One agent at a time for the drafting, two reviewers at
 ## Done
 
 Four new projects in `חכמה-ובריאה-במצרים/`, seven keys, **1,854 lines**, every line drafted and reviewed three times by
-its translator, then by an independent fidelity reviewer (**244 `>` lines changed**: PE 11, BA 4, IP 61, LR1 92, LR2 74, LR3 92):
+its translator, then by an independent fidelity reviewer (**326 `>` lines changed**, counted by the parent from the merged diff: PE 11, BA 4, IP 60, LR1 86, LR2 74, LR3 91):
 
 | Project | KEY | Text | Lines |
 |---|---|---|---|

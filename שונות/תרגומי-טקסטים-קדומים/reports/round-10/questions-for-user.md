@@ -16,3 +16,6 @@ consistency pass. Its note on TITUS (the ŚB / AB bases; the Avestan verifier) s
 
 ## Run 2 (the Sumerian myths of the gods) – none for you
 Its uncertain readings (ENL 78–79, LUG 382 / 384 / 709, IE F23 / I142) stand as drafted, with the alternatives in the notes.
+
+## Run 3 (the Egyptian discourses and letters) – none for you
+Its open readings stand as drafted, each marked `?` with the alternatives in the notes, after a second opinion by the reviewers.
