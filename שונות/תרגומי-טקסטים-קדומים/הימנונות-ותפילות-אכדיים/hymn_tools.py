@@ -99,7 +99,7 @@ RESERVED_H.update({
     B + P + r'(חנון|חנן|יחון|חונן|חנינה|יחונן|חונני|חנני|חנינת)' + E: [r'en[eē]nu|e-né-na|e-nin|unn[iī]n|ḫinnu'],
     B + r'ו?[להמכש]?חן' + E: [r'ḫinnu|en[eē]nu|e-né-na|e-nin|kuzb'],
     B + P + r'(חסד|חסדו|חסדי|חסדך|חסדים|חסדייך|חסדיך)' + E: [r'du[mn]q|dam[iī]q|damq|dam[aā]q|du-um-q|du-mu-u?q|du-mu-qa|SIG₅|usātu|gimil|damiqtu'],
-    B + P + r'(חטא|חטאים|חטאו|חטאי|חטאתי|חטאיו|חטאה|חוטא|חטאותיו|חטאותי)' + E: [r'ḫ[aā]ṭû|ḫaṭ[uû]|ḫ[iī]ṭu|ḫiṭ[iī]t|ḫi-ṭ|aḫ-ta-ṭi|iḫ-ti-ṭ|še-eṭ|šēṭu|ḫi-ṭi|ḫīṭ'],
+    B + P + r'(חטא|חטאים|חטאו|חטאי|חטאתי|חטאיו|חטאה|חוטא|חטאותיו|חטאותי)' + E: [r'ḫ[aā]ṭû|ḫaṭ[uû]|ḫ[iī]ṭu|ḫiṭ[iī]t|ḫi-ṭ|aḫ-ta-ṭi|iḫ-ta-ṭ|iḫ-ti-ṭ|še-eṭ|šēṭu|ḫi-ṭi|ḫīṭ'],
     B + P + r'(פשע|פשעים|פשעו|פשעי|פשעיו|פושע)' + E: [r'gill|gi-il-la|gíl-la|gil-la'],
     B + P + r'(עוון|עוונו|עוונות|עוונותיו|עווני|עוונותי|עוונך|עוונותיי)' + E: [r'\barn|annu|ar-n|a-ra-an|a-ar-n|ar-nu|an-nu-u-a|ar-an'],
     B + P + r'(אשמה|אשמת|אשמתו|אשמתי|אשמתך|אשמתה)' + E: [r'šērt|šèr-t|še-er-t'],
@@ -135,11 +135,11 @@ _ADD = {
     '(בור|': [r'būr', r'ḫe-pí|ḫepû|šebēru'], '(מצבה|': [r'narû'], '(גן|': [r'ṣipp|ṣi-ip-p|kir', r'lamass|la-ma-as|šēd|še-e-d|KAL'], '(שבועה|': [r'm[aā]m[iī]t|n[iī]šu|ni-iš'],
     '(משיח|': [r'pašāš|pu-šu-|šaman|il-ta-pa'], '(תועבה|': [r'ikkib|anzill|an-zi-il'], '(נשבע|': [r'ta-?m[aūu]|ta-mi|tamû'],
     '(עוף|': [r'naprušu|n[eê]?p?r[iu]|tē?bi-a|tebû|iṣṣūr'], '(רשת|': [r'šēt|šaškall|ša-aš-ka|šuškall'], '(פח|': [r'gišparr|ḫuḫār'],
-    '(חמר|': [r'iṭṭ|ESIR'], '(אבר|': [r'abru|kapp'], '(גנן|': [],
+    '(חמר|': [r'iṭṭ|ESIR'], '(אבר|': [r'abru|kapp'], '(צריח|': [r'aṣ-rap|ṣar[aā]p|ṣarāḫu'], 'שרף|': [r'za-?.-i|zā?ʾ?u|zaʾ'],  '(גנן|': [],
 }
 for _f, _l in _ADD.items():
     for _k in [k for k in RESERVED_H if _f in k]:
-        if RESERVED_H[_k] or _l:
+        if RESERVED_H[_k] or _l:   # (a "never" row with a licence here becomes a gate: `שרף` "resin", *zāʾu*)
             RESERVED_H[_k] = RESERVED_H[_k] + _l
 for _k in [k for k in RESERVED_H if '(קדוש|' in k]:      # the cognate itself: *qadištu* (wisdom, everyday voices)
     RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš']
@@ -379,11 +379,11 @@ def selftest():
          ('כיפרתי את פי', 'ak-pu-ur pi-ia', True), ('צדיק', 'ki-nu-um', False), ('שבו בו', 'x', True), ('עולם', 'x', False),
          ('אתם שם', 'x', True), ('אהבה', 'ru-à-ma-am', True), ('קינות', 'qú-ba-am', True), ('כמקדש', 'a-a-ka-am', True), ('מלאכתה', 'ši-ip-ru-uš', True),
          ('חטאי', 'ḫi-ṭi', True), ('אשמתך', 'šèr-ta-ka', True), ('עונש', 'en-net-ta', True), ('עד מתי', 'a-⸢di⸣ ma-ti', True), ('גיבורה', 'qá-ra-at-tum', True),
-         ('בחן', 'bi-ri', True), ('שב', 'ta-a-a-ra-at', True), ('ורוח־מגן', 'še-e-du-um', True), ('לריב', 'aš-šu-te-ṣí-i', True), ('הקדשה', 'qá-di-iš-tum', True), ('קדוש', 'el-lam', False), ('בקינה', '_du_{?}-_ma-mi_-⸢_iš_', True), ('שבור', '_ḫe-pí_', True), ('נהרה', 'na-me-er-tum', True), ('יושר', '_eš-ru-tum_', True), ('להשליך', '_šu-ud-du-um_', True), ('התפלל', 'a-ka-ra-bu', True), ('לוח', 'DUB-pí', True), ('נחשו', 'MUŠ', True), ('בסוף', 'x', True), ('משני', 'x', True), ('מבול', 'a-bu-bi', True), ('שלום', 'šu-ul-mu-um', True)]
+         ('בחן', 'bi-ri', True), ('שב', 'ta-a-a-ra-at', True), ('ורוח־מגן', 'še-e-du-um', True), ('לריב', 'aš-šu-te-ṣí-i', True), ('הקדשה', 'qá-di-iš-tum', True), ('קדוש', 'el-lam', False), ('בקינה', '_du_{?}-_ma-mi_-⸢_iš_', True), ('שבור', '_ḫe-pí_', True), ('נהרה', 'na-me-er-tum', True), ('שרף', '_za-’-i_', True), ('שרף', 'x', False), ('מצריח', 'ú-šá-aṣ-rap', True), ('חטא', 'i[ḫ-ta-ṭi]', True), ('יושר', '_eš-ru-tum_', True), ('להשליך', '_šu-ud-du-um_', True), ('התפלל', 'a-ka-ra-bu', True), ('לוח', 'DUB-pí', True), ('נחשו', 'MUŠ', True), ('בסוף', 'x', True), ('משני', 'x', True), ('מבול', 'a-bu-bi', True), ('שלום', 'šu-ul-mu-um', True)]
     bad = 0
     for h, t, ok in S:
         pr = []
-        kt.check_reserved('AG', 'AGA.x', h, t + ' || ' + kt.atf_fold(t) + ' || ' + fold(t), pr)
+        kt.check_reserved('AG', 'AGA.x', h, t + ' || ' + re.sub(r'[_\[\]]', '', t) + ' || ' + kt.atf_fold(t) + ' || ' + fold(t), pr)
         if (not pr) != ok:
             bad += 1
             print('FAIL', h, '|', t, pr)

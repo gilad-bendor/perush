@@ -139,3 +139,8 @@ The "Proposals" of `3-תפילות-הסובל/project.md` § Part B1 are **accep
 *lallaru* `מקונן`; *nūbû* / *qubbû* / *dimmatu* `קינה`; *riābu* `גמל`; *mānaḫtu* `יגיע`; *aḫāzu puzra* `אחז סתר`; suffixed "my god" always
 vocalized (`אֵלוֹ`, `אֵלְךָ`). Decisions: *anzillu* beside *ikkibu* in one line (MG 14) `תועבה` / `איסור`, a split by sense; Ninšubur's gender
 follows each text's grammar (IB feminine, AGB masculine), with a note; *ḫāwiru* has three senses by context (`אִישָׁהּ`, `חתנים`).
+
+### 6.4 Part B2 (MD, MM), 2026-12-22
+The "Proposals" of `3-תפילות-הסובל/project.md` § Part B2 are **accepted as written and bind**. Decisions: the witness tags stay in the
+`>` line (`{הלוח הקדום}` = a line only the Old Babylonian tablet has, MD; `{לוח B}`, MM), as guidelines §6.8 has them for a recension;
+*utukkatu* (the good house-spirit, MM) `רוח`, as Gilgameš's *utukku*: the context separates it from *šāru* "wind".
