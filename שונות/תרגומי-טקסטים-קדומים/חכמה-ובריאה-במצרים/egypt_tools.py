@@ -81,17 +81,24 @@ P16 = "16-הכפרי-צח-הלשון"
 P17 = "17-שיחת-האיש-עם-הבא-שלו"
 P18 = "18-דברי-איפואר"
 P19 = "19-מכתבי-סוף-ימי-רעמסס"
-PROJECTS = (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19)
+# pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht letters, letters to the dead (Round 11 run 3, 2026-12-23)
+P20 = "20-פפירוס-ברמנר-רינד"
+P21 = "21-אסטלת-הניצחון-של-פיי"
+P22 = "22-מכתבי-חקא-נחט"
+P23 = "23-מכתבים-אל-המתים"
+PROJECTS = (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23)
 INSTR = {"KG", "PH", "AH", "KH", "NH", "AD", "AN", "NF", "KP"}   # Round 9 run 4: the Instructions (renderings §14)
 DISC = {"PE", "BA", "IP"}   # Round 10 run 3: the discourses (renderings §15)
 LETTERS = {"LR1", "LR2", "LR3"}   # Round 10 run 3: the Late Ramesside Letters (renderings §15)
-WISE = INSTR | DISC | LETTERS   # the Instructions' gates (Proverbs', Qohelet's, the prophets' words) since Round 10 run 3
+BREM = {"BR1", "BR2", "BR3", "BR4", "BR5", "BR6", "BR7"}   # Round 11 run 3: pBremner-Rhind (renderings §16)
+RUN11 = BREM | {"PI", "HK", "LD"}   # Round 11 run 3: every key of the run
+WISE = RUN11 | INSTR | DISC | LETTERS   # the Instructions' gates (Proverbs', Qohelet's, the prophets' words) since Round 10 run 3
 UNAS = {f"UN{i}" for i in range(1, 10)}
 NU_KEYS = {f"NU{i}" for i in range(1, 11)}
 BOOK = NU_KEYS | {"BD", "CH"}   # the Book of the Dead keys (formulas scoped to them: renderings §12)
 # the gates scoped to the tales (RESERVED entries with a key set); since Round 6 run 2 also the Book of the Dead and
 # Merikare (the Decalogue / Ps 15 / Ps 24 / Deut 26 words concern them as much as BD 125)
-TALES = {"TB", "WE", "BD", "SI", "SS"} | BOOK | {"MR"} | UNAS | INSTR | DISC | LETTERS   # DISC, LETTERS since Round 10 run 3; INSTR since Round 9 run 4; the gates scoped to the tales (RESERVED entries with a key set); UNAS since Round 8 run 1
+TALES = {"TB", "WE", "BD", "SI", "SS"} | RUN11 | BOOK | {"MR"} | UNAS | INSTR | DISC | LETTERS   # DISC, LETTERS since Round 10 run 3; INSTR since Round 9 run 4; the gates scoped to the tales (RESERVED entries with a key set); UNAS since Round 8 run 1
 
 # The Book of the Dead of Nu (pBM EA 10477), whole (Round 6 run 2, 2026-11-06): the papyrus's 136 AED chapter texts in
 # the papyrus's order (the Bonn Totenbuch-Projekt's object record TM 134299, "Inhalt"; ../sources/AED-TEI/README.md),
@@ -431,6 +438,40 @@ UNITS.update({
     "LR2": (P19, "מכתבי סוף ימי רעמסס, 16–37", "aed-LR", None, LR_PARTS["LR2"]),
     "LR3": (P19, "מכתבי סוף ימי רעמסס, 38–61", "aed-LR", None, LR_PARTS["LR3"]),
 })
+# Round 11 run 3 (renderings §16.1): pBremner-Rhind's five AED texts; the long Book of Overthrowing Apophis is cut at the
+# lines where its component books begin (BR4: the ritual 22,1–26,20; BR5: the two tellings of the creation 26,21–29,15;
+# BR6: the secret book, the curses 29,16–32,12)
+BR_APOPHIS = "Bremner-Rhind--4-Overthrowing-Apophis/A2PTGDCYB5E4XK6OORW6V4QHOE.xml"
+# the TLA's slips in the labels of the papyrus's columns
+BR_FIX = {"42,20": "24,20", "26.11": "26,11", "32.40": "32,40", "19,32〉": "19,32a", "〈19,32": "19,32b", "23,25": "32,25",
+          "23,26": "32,26", "23,27": "32,27", "23,28": "32,28", "23,29": "32,29", "23,30": "32,30"}
+PI_DIR = "Piye--Victory-Stela-Cairo-JE-48862"
+# the stela's picture field (the lunette): the captions, then the 159 lines of the text; (label prefix, TLA id)
+PI_ORDER = [("A1", "OW7BEI2AIZHGXL4AH73GWGG7AA"), ("A2", "MXQLWXGM2NGCVMIKO2WFLYCW2E"), ("A3", "UTCJN3XUENDODFJI2OQSYMVDCY"),
+            ("A4", "PLQL2H4NPFDU5C672J2RNMAS3A"), ("A5", "BFEMS722EBGIHHEGJJCHHZK7QM"), ("A6", "VWZYMLNQWBEIVP6FMPH4ROHJDM"),
+            ("A7", "RQYA43F33VFKRKNGW2VEGTABQE"), ("A8", "JLAA4SIMWRAJBOZMBJQPYE27XM"), ("A9", "L2FN4QY42BEEHGTZXK2WK23JMM"),
+            ("A10", "XXFG4OIKHZDO5JRIGKCG6IDFIU"), ("A11", "6UWN42R6QZFVZNHYSHG7RMP6IU"), ("A12", "62FYIOGAKFCKRIICBY2ED2RMQQ"),
+            ("A13", "XKVR5PXBTFDXLEW3NZI4ORR4CY"), ("", "66ATQAWY55BNBFZYHSRGQK5RG4")]
+# the letters: (number, folder, TLA id, papyrus)
+HK_ORDER = [(1, "Heqanakht--letters", "7TJ2A6REXFGQRCQ4BIGHZS7SBQ", "pMMA Hekanakhte I"),
+            (2, "Heqanakht--letters", "BXBN32WCKVGFVNI4AHW335JG3Y", "pMMA Hekanakhte II"),
+            (3, "Heqanakht--letters", "RD55QJYC25AQNJXGO2R57C64VA", "pMMA Hekanakhte III"),
+            (4, "Heqanakht--letters", "3FDL33YHQRFGBFDPHX4PWAUE2M", "pMMA Hekanakhte IV"),
+            (5, "Heqanakht--letters", "NUO3VZSWOJC47JNC4ASNNGR3FY", "pCairo CG 58045 (31061)")]
+LD_ORDER = [(1, "Letters-to-the-Dead", "35YX25CHO5FOFH5WUOQEG6DCHA", "pLeiden I 371"),
+            (2, "Letters-to-the-Dead", "BCENVWDQJRGYTGLDTYHTUA6R4I", "oLouvre 698")]
+UNITS.update({
+    "BR1": (P20, "שירי איסיס ונפתיס (עמודים 1–17)", "aed-BR", "Bremner-Rhind--1-Songs-of-Isis-and-Nephthys/45APBFH7ENHZVHELL64L5XSRBY.xml", None),
+    "BR2": (P20, "הקולופון של הכוהן נסמין", "aed-BR", "Bremner-Rhind--2-Colophon/N37VGOQ35ZENJBCOH5XXVLY5TQ.xml", None),
+    "BR3": (P20, "טקס הוצאת סוכר (עמודים 18–21)", "aed-BR", "Bremner-Rhind--3-Bringing-out-Sokar/5IIW4OYCGJHHLBVVN4RV436BDM.xml", None),
+    "BR4": (P20, "ספר הכרעת אפופיס: הטקס (22,1–26,20)", "aed-BR", BR_APOPHIS, ("22,1", "26,20")),
+    "BR5": (P20, "ספר ידיעת הוויות רא: שני סיפורי הבריאה (26,21–29,15)", "aed-BR", BR_APOPHIS, ("26,21", "29,15")),
+    "BR6": (P20, "ספר הכרעת אפופיס: הספר הנסתר (29,16–32,12)", "aed-BR", BR_APOPHIS, ("29,16", "32,12")),
+    "BR7": (P20, "שמות אפופיס (32,13–33,18)", "aed-BR", "Bremner-Rhind--5-Names-of-Apophis/2Z3OHH5EKZEUTAFMAIWR2PXTGE.xml", None),
+    "PI": (P21, "אסטלת הניצחון של פִּיֵי", "aed-PI", None, None),
+    "HK": (P22, "מכתבי חֶקָא־נַחְט", "aed-HK", HK_ORDER, None),
+    "LD": (P23, "מכתבים אל המתים", "aed-HK", LD_ORDER, None),
+})
 PROJECT_TITLES = {P1: "מוסר אמנמופה", P2: "בריאת העולם במצרים: מריכרע, התאולוגיה של מֹף, טקסטי הפירמידות",
                   P3: "ספר הפרה השמימית", P4: "מעשה בשני האחים", P5: "סיפורי פפירוס וסטקר",
                   P6: "ספר המתים של נוּ", P9: "המוסר למריכרע", P7: "סיפור סינוהה", P8: "סיפור המלח הנטרף",
@@ -438,7 +479,8 @@ PROJECT_TITLES = {P1: "מוסר אמנמופה", P2: "בריאת העולם במ
                   P12: "פפירוס סאלייה 2: מוסר אמנמחת, מוסר חתי, ההמנון לנילוס", P13: "מוסר אני",
                   P14: "נבואת נפרתי", P15: "תלונות חע־חפר־רע־סנב",
                   P16: "הכפרי צח־הלשון", P17: "שיחת האיש עם הבא שלו", P18: "דברי איפואר",
-                  P19: "מכתבי סוף ימי רעמסס"}
+                  P19: "מכתבי סוף ימי רעמסס", P20: "פפירוס ברמנר־רינד", P21: "אסטלת הניצחון של פיי",
+                  P22: "מכתבי חקא־נחט", P23: "מכתבים אל המתים"}
 # the variant witnesses a translator consults (printed by `data KEY --wit`)
 WITNESSES = {
     "AM": ["Amenemope--tLouvre-E-17173/J54RCGRIM5CYLB5T27RUS5G7D4.xml", "Amenemope--oKairo-SR-1840/WWBWAINUHFAXBCPM4JT7CR4EZA.xml",
@@ -607,6 +649,33 @@ def rows(key):
                 seen.add(lab)
                 out.append({"label": f"{no}.{lab}", "text": " ".join(w["surf"] for w in ln["words"]), "words": ln["words"],
                             "sents": ln["sents"], "orig": f"LRL {no} ({pap}) {ln['label']}", "letter": no, "tid": tid})
+    elif kind == "aed-BR":
+        on = sel is None
+        for ln in aed2md.parse(os.path.join(AED, f)):
+            lab = ln["label"].strip()
+            lab = BR_FIX.get(lab, lab).replace(" ", "")
+            if sel and lab == sel[0]:
+                on = True
+            if on:
+                out.append({"label": lab, "text": " ".join(w["surf"] for w in ln["words"]), "words": ln["words"],
+                            "sents": ln["sents"], "orig": ln["label"]})
+            if sel and lab == sel[1]:
+                break
+    elif kind == "aed-PI":
+        for pre, tid in PI_ORDER:
+            for ln in aed2md.parse(os.path.join(AED, PI_DIR, tid + ".xml")):
+                m = re.search(r"(\d+)$", ln["label"].strip())
+                lab = f"{pre}.{m.group(1)}" if pre else m.group(1)
+                if out and out[-1]["label"] == lab:   # the queens' caption and their speech (Grimal C.5, C.15), both line 1
+                    lab += "b"
+                out.append({"label": lab, "text": " ".join(w["surf"] for w in ln["words"]),
+                            "words": ln["words"], "sents": ln["sents"], "orig": ln["label"], "tid": tid})
+    elif kind == "aed-HK":
+        for no, d, tid, pap in f:
+            for ln in aed2md.parse(os.path.join(AED, d, tid + ".xml")):
+                lab = ln["label"].strip().replace("rto", "").replace("vso", "v").replace("vs.", "v").replace(" ", "")
+                out.append({"label": f"{no}.{lab}", "text": " ".join(w["surf"] for w in ln["words"]), "words": ln["words"],
+                            "sents": ln["sents"], "orig": f"{pap} {ln['label']}", "letter": no, "tid": f"{d}/{tid}"})
     elif kind == "aed-AD":
         # Any's lost opening (Round 9 run 4): pDeM 1 (Quack's D) from its first line to the line before pBoulaq 4's
         # first preserved words (D x+7.7 = B 13,x+3: renderings §14.1)
@@ -884,6 +953,10 @@ RESERVED = [
     (r"(?<![א-ת])" + alt("תחת השמש", "תחת השמים") + E, None, "`תַּחַת הַשֶּׁמֶשׁ` never (Qoh 1:3): the Egyptian phrase by its own words (§15.5)", DISC | LETTERS),
     (W + alt("מכות", "המכות", "מכותיו", "נגף", "הנגף") + E, None, "מַכָּה / נֶגֶף never (the plagues of Ex 7–12, Ipuwer's famous false parallel: §15.5); the Egyptian disaster words by their own sense", DISC | LETTERS),
     (W + alt("צפרדע", "צפרדעים", "ערוב", "הערוב", "שחין", "השחין") + E, None, "the plague names never in a discourse line (Ex 8–10): §15.5", DISC),
+    # --- pBremner-Rhind, Piye, the letters (renderings §16.6; Round 11 run 3) ---
+    (W + alt("ארור", "ארורה", "ארורים", "גחון", "גחונך", "גחונו", "בריח", "עקלתון", "רהב") + E, None, "Gen 3:14's curse and the sea-dragon's epithets (Isa 27:1, 51:9) never (§16.6)", BREM),
+    (W + alt("קינה", "קינות", "הקינה", "דודי", "דודך", "דודה", "דוד", "רעיה", "רעייתי", "רעייתך") + E, None, "Lamentations' and the Song of Songs' own words never: ḥw.t (a stanza) = `בַּיִת`, sn = `אָח` (§16.6)", RUN11),
+    (W + alt("ערל", "ערלים", "הערלים", "ערלה") + E, r"ꜥmꜥ", "עָרֵל only for ꜥmꜥ (Piye 150: §16.6)", RUN11),
     (W + alt("שרף", "שרפים", "השרף", "השרפים", "שרפי") + E, None, "שָׂרָף never (Num 21:6–8, Isa 6:2, 14:29, 30:6): the serpent words by their own sense", UNAS),
     (W + alt("מלאך", "מלאכים", "המלאך", "המלאכים", "מלאכי", "מלאכיו") + E, None, "מַלְאָךְ never (Gen 28:12; the netherworld corpus's reservation): wpw.tj = שָׁלִיחַ", UNAS),
     (W + alt("נחש", "נחשים", "הנחש", "הנחשים", "נחשי", "נחשה") + E, r"ḥfꜣ|ḥfꜣw|ḥfꜣ,w|ḥfy|ḥfj|ꜥꜣpp|ḏdf|nḥꜣ|nꜣw|ꜥpp|sꜣ-tꜣ|zꜣ-tꜣ|ḏd\b|ḏd,t|ꜥrꜥr", "נָחָשׁ only for a serpent word (ḥfꜣw …) [equivalent Gen 3:1, Ex 7:9–12]", TALES),
@@ -1081,6 +1154,7 @@ def check_dossier_wc(heb, body):
     return bad
 
 
+DOSSIER_AP = os.path.join(ROOT, "מיתוסים-אוגריתיים", "3-תיק-היום-החמישי", "annotated-AP.rtl.md")
 DOSSIER_MK = os.path.join(ROOT, "מיתוסים-אוגריתיים", "3-תיק-היום-החמישי", "annotated-MK.rtl.md")
 
 
@@ -1176,6 +1250,8 @@ def verify(keys, strict=False):
             bad += check_dossier_wc(heb, body)
         if key == "MK":   # Merikare E 130–136: the fifth-day dossier's excerpt (MK), identical to project 2's
             bad += check_excerpt("MK", heb, gt_lines(DOSSIER_MK), "the dossier's MK", body)
+        if key in ("BR4", "BR7"):   # pBremner-Rhind 26,8–26,20 and 32,43–32,45, 32,50: the fifth-day dossier's excerpt (AP)
+            bad += check_excerpt(key, heb, gt_lines(DOSSIER_AP), "the dossier's AP", body)
         if key == "MR":   # Merikare whole: E 130–138 = project 2's MK (the hymn), identical
             bad += check_excerpt("MR", heb, gt_lines(annotated_path("MK")), "project 2's MK")
         tr = translation_lines(key)
@@ -1365,6 +1441,10 @@ def cmd_tr(key, a=None, b=None):
         fs = tuple(PE_FILES.values())
     elif UNITS[key][2] == "aed-LR":   # the letters: one AED record per letter
         fs = tuple(dict.fromkeys(f"{LR_DIR}/{r['tid']}.xml" for r in _span(key, a, b)))
+    elif UNITS[key][2] == "aed-PI":
+        fs = tuple(dict.fromkeys(f"{PI_DIR}/{r['tid']}.xml" for r in _span(key, a, b)))
+    elif UNITS[key][2] == "aed-HK":
+        fs = tuple(dict.fromkeys(r["tid"] + ".xml" for r in _span(key, a, b)))
     else:
         fs = UNITS[key][3] if isinstance(UNITS[key][3], tuple) else (UNITS[key][3],)
     trs = {}

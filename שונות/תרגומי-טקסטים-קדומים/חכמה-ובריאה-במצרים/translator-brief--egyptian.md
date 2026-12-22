@@ -305,3 +305,30 @@ project's `project.md` and in `renderings.md` §15.6.
   Medjay-policemen in LRL "21"/"34"/"35" (our numbers) – check the transliteration).
 - **The witnesses:** PE – R 8,4 ff. and the pAmherst I fragments (parallel to R), B2 1–90 (parallel to B1's end): give a
   better reading in the הערות; restore only within `[ ]`, "משוחזר על פי <siglum>".
+
+## 14. pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht letters, letters to the dead (Round 11 run 3, 2026-12-23)
+**Read `renderings.md` §15.6.8 (the newest harmonization: it overrides older rows) and §16 before the first line** (the keys BR1–BR7, PI, HK,
+LD; names; the litany table; the creation; the fixed strings; the gates), and the sections of the translators before you in your
+project's `project.md` and in `renderings.md` §16.7.
+- ★ **Brackets, with examples** (the reviewers' commonest fix in every run; decide from the transliteration, word by word):
+  `[wnn] =[t]` "you are" → `[הנך]` (the whole word lost → the whole Hebrew word in brackets); `⸢ẖꜣ⸣ =f` → `גופתו` (damaged but read → nothing);
+  `[ꜣ]ḥ,t` → `שדה` (one sign restored → nothing); `jt⸢r⸣` → `יאור`; `m =[k]` → `הנה` (a suffix restored → nothing); `[s]kꜣ =[s]n` → `יחרשו`;
+  `[j]⸢mn⸣ḥ,y` → no bracket when the stem's body is written, `[…]ח,y` with the stem lost → the whole word; `[tꜣ] [ḥḏ]` → `[האירה] [הארץ]`; a stretch wholly
+  lost → `[…]`. **Never a bracket inside a Hebrew word** (`[ה]בית`, `ב[נו]` are wrong), except a wholly restored one-letter word before a written noun.
+  `⟨ ⟩` and `( )` of the base are never carried over; `{ }` is left out.
+- ★ **Plene and unvocalized from the first line** (`עוצמה`, `בוקר`, `אוכל`, `ניתק`, `ריסק`, `זוהר`): strip no vowels afterwards; vocalize only names at first
+  occurrence, the ★ words, and real ambiguities. The tables of §16 are vocalized for clarity: in a line write their plene form.
+- **BR1, BR3 (the Songs, Sokar)**: short verse lines, one Hebrew line each; the repeated lines copied byte for byte (`data` shows them). Two women, shaven of body
+  hair, sing as Isis and Nephthys to the dead Osiris: longing, reproach, desire, grief. Say it as plainly and as tenderly as the Egyptian; no `אֵיכָה`, no Song of Songs.
+- **BR4–BR7 (Apophis)**: a temple's daily ritual of cursing and burning. The lines are long (30–40 words) and repeat their formulas: in the **פירוק** parse every word at its
+  first occurrence in your file and every form that decides a tense; a formula already parsed may be written once as a whole with a pointer
+  (`` `mꜣꜥ-ḫrw Rꜥw r =k ꜥꜣpp sp 4` – הנוסחה, ראו 22,17 ``) – but check by eye that it *is* the same formula. Use §16.3's verb for each lemma: the text's force is that no two verbs are
+  alike, so never vary for style and never repeat for ease. sḏm.n=j "I have …" is a past (the priest reports the deed as done), sḏm=f in curses a future or a wish, statives (`jw=k ḫr.ṱ`) states.
+- **BR5 (the creation)**: read both tellings before the first line; the second copies the first byte for byte wherever the Egyptian is the same, and each difference is named in the הערות.
+- **PI**: a royal narrative of 727 BCE in Middle Egyptian with a Late scribe's spellings; ꜥḥꜥ.n / wn.jn as §3a; many names (one Hebrew each, listed in your section); 35–49 are badly broken: say what is
+  lost, never guess. Kushite piety: purity, the god Amun as the giver of victory, the starved horses.
+- **HK, LD**: real letters. HK is Middle Egyptian of c. 1950 BCE, terse and idiomatic, with grain and land accounts: keep the numbers exactly; where Allen 2002 or James 1962 are known to differ from the TLA say
+  "the usual reading" without inventing a wording. LD is Late Egyptian (§15's grammar and formulas).
+- `data BR… --wit`: no witnesses in the folder. The famous claims about these texts ("the Egyptian Lamentations", "the Egyptian Trinity", "the siege told as in Kings", "the first concubine story") are to be checked
+  against the transliteration, this brief's included.
+
