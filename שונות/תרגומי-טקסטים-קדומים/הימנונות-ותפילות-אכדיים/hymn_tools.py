@@ -32,6 +32,7 @@ import importlib.util
 import os
 import re
 import sys
+import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
@@ -165,7 +166,8 @@ for _k in KEYS:
 
 
 def fold(t):
-    """`li-nu-uḫ` → `linuḫ`: no hyphens, brackets or markup; doubled and accented vowels merged."""
+    """`li-nu-uḫ` → `linuḫ`: no hyphens, brackets or markup; doubled and accented vowels merged; NFC."""
+    t = unicodedata.normalize('NFC', t)
     t = re.sub(r"[_\[\]⌈⌉⸢⸣{}()<>?!°*⟨⟩'’ʾʼ]", '', t).replace('-', '')
     t = t.translate(str.maketrans('áàéèíìúùâêîûāēīū₂₃₄', 'aaeeiiuuaeiuaeiu   ')).replace(' ₂', '')
     return re.sub(r'\s+', ' ', re.sub(r'([aeiu])\1+', r'\1', t)).strip().lower()
@@ -175,7 +177,7 @@ def licence(key):
     order, res = kt.tsv_all(key)
     out = {}
     for k in order:
-        t, lem = res[k]['T'], res[k]['lem']
+        t, lem = (unicodedata.normalize('NFC', x) for x in (res[k]['T'], res[k]['lem']))   # SEAL mixes `š` and `s` + háček
         names = ' '.join(re.findall(r'= ([^"]+?) ?"', lem))
         out[k] = ' || '.join([re.sub(r'[_{}⌈⌉⸢⸣\[\]]', '', t), kt.atf_fold(t).replace('_', ''), fold(t), names,
                               names.replace('h', 'ḫ')])
@@ -386,6 +388,7 @@ def selftest():
             bad += 1
             print('FAIL', h, '|', t, pr)
     print(f'selftest: {len(S)} lines, {bad} failures')
+    assert fold('_li-ns\u030c_') == 'linš'
     return not bad
 
 
