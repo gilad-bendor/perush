@@ -581,7 +581,7 @@ def convert_gretil_up():
 BAU_NOTES = {  # shown by `data`: GRETIL's own editorial marks, taken out of the line, and its copying slips (corrected by DCS / the parallel)
     "2.1.19e": "GRETIL marks the first *vā* as an addition (`kumāro add. vā`).",
     "3.8.8a": "GRETIL notes a variant for *agātram*: *amātram*; DCS lacks the word.",
-    "3.9.26s": "GRETIL marks *aṣṭau devā(ḥ)* as an addition (`aṣṭau lokā add. aṣṭau devā aṣṭau puruṣāḥ`).",
+    "3.9.26q": "GRETIL marks *aṣṭau devā(ḥ)* as an addition (`aṣṭau lokā add. aṣṭau devā aṣṭau puruṣāḥ`).",
     "4.3.7c": "GRETIL marks *mṛtyo rūpāṇi* as an addition (`atikrāmati add. mṛtyo rūpāṇi`).",
     "4.5.6f": "slip: *paśavaḥ priyaṃ bhavati* for *priyā bhavanti* (twice).",
     "4.5.7a": "slip: *vedān veda* for *brahma veda* (= 2.4.6a).",
