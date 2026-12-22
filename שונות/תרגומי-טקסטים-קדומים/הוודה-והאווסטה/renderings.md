@@ -1107,3 +1107,4 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - **BAU1.1-3 (translator T1; merged 2026-12-22).** The refrains of 1.3 as in its notes. √*arc* / *arka* / *ka* `זימר` / `הזמר` / `נחת`; *X-tva* `זה מה שעושה את X ל־X`; *ati-√i* `עלה על` (the pre-set `עבר על` reads "transgress");
   *ati-√vah / muc / kram* + *mṛtyu* `אֶל מעבר למָוֶת`; *rasa* `מיץ` through the whole text (RV, AB; TU's `טעם` a recorded split); `נפש` also where *ātman* is the body (say so in the note); *devatā* of one power `האֵל`; √*śvi* `תפח`;
   *annādya* `המזון הראוי לאכילה`, *annāda* `אוכל־מזון`; *sāyujya* / *salokatā* `חיבור` / `עולם אחד`; *asat* / *sat* `מן האַיִן אֶל היֵשׁ הוליכני!`; Ayāsya Āṅgirasa `אַיָאסְיָה בן־אַנְגִּירַס`.
+  Review R1 (18 `>` lines): *arka* `הזֶּמֶר` and *adhipati* `שַׂר` always vocalized ("singer", "sang"); *asau* `ההוא`; *eva* rendered where it limits (`בלבד`, `רק`); what shatters on the breath (1.3.7e) are the asuras.
