@@ -1,4 +1,18 @@
+# Parallels index – the Hittite prayers (`תפילות-חתיות/`)
 
+Round 10 run 4 (2026-12-22). Hittite never met Israel: every row is an [equivalent], a [divergence] or an [absent] – a
+shared shape of prayer, not a source – except the names the Bible shares (Egypt `מִצְרַיִם`, Togarmah `תֹּגַרְמָה`).
+**Key findings.** (1) The prayer is a lawsuit: *arkuwar* is "the laying out of a case", the god *ḫandant-* "just" and
+"lord of judgement", the king the defendant who confesses (*peran tarna-* "lets go before") and pays restitution
+(*šarnink-*) – the closest Hebrew frame is Job's `רִיב` and 2 Sam 21, not the Psalms' praise. (2) Muršili's plague
+prayers search out an inherited guilt by oracle, as David's famine does (2 Sam 21:1–14: an oath broken by the father,
+the oracle, the restitution); "the father's sin comes upon the son" meets Exod 20:5, Jer 31:29, Ezek 18:2 and Lam 5:7 –
+but the Hittite word is *āri* "reaches", not "visit". (3) The bargain with the gods (who will bring you bread and
+libation if we all die?) is the Hittite form of Ps 30:10, 88:11–13 and Isa 38:18: the gods need the living. (4) The
+Sun-god of the Babylonian-model hymn is judge, shepherd (SIPA) and "father and mother" of the oppressed (Ps 19, 23:1,
+68:6, 82). (5) Puduḫepa's promises are conditionals with no vow word (*malt-*): Hannah's and Jacob's `נֶדֶר` (1 Sam 1:11;
+Gen 28:20) stay [absent]. (6) No word of forgiveness: the god is asked to be soothed, his anger "loosened" (*lā-*), the
+sin "let go" – the Psalms' `סְלַח`, `חֶסֶד`, `יְשׁוּעָה` are [absent] here, kept out of the lines by the reservations.
 
 ## The table
 
