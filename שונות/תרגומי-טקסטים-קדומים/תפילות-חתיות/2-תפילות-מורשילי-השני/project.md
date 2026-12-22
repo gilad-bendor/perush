@@ -66,3 +66,58 @@ TLHdig 0.3 (`../../sources/TLHdig/CTH-<n>/`).
 
 **Parallels for the index:** PP 1:8 – 2 Sam 21:1 (years of famine/plague); 1:11 – 2 Sam 21:1 (the king asks); 1:14, 2:41 – 2 Sam 21:2, Josh 9:19 (the oath to a foreign people); 1:22 – Gen 10:4 (Alašiya / `אֱלִישָׁה`?, [cognate?]); 1:45 – Gen 9:5, 2 Sam 4:11 (blood required); 1:46, 1:63 – 2 Sam 21:1 (the house of blood; required of the heir); 1:56 – Ps 25:17; 1:93 – 2 Sam 21:3 (the restitution asked of the wronged); 1:100 – Lam 5:7 [divergence]; 1:103 – Exod 23:17 (appearing before the god); 1:110 – Jer 31:28; 1:127, 4:90 – Ps 30:10, Isa 38:18 (the dead give the god nothing) [divergence: bread and libation, not praise]; 2:4 – Gen 3:13 (reversed: man asks the gods); 2:35 – Gen 15:18 (Euphrates); 2:40 – Egypt [cognate]; 2:45 – Ezek 17:19 (the broken oath); 2:47 – Amka = `עֵמֶק` [cognate]; 2:81, 2:121 – Lev 16:21 (confession); 2:119 – Exod 20:4 (`פֹּקֵד עֲוֹן אָבֹת עַל בָּנִים`, numbered 20:4 in our text), Ezek 18:2, Lam 5:7 [divergence]; 2:134 – Ps 84:4 (bird and nest) [divergence]; 2:173 – 1 Sam 28:6 (dream, oracle, prophet); 4:12 – Jer 2:27 (the turned back, reversed); 4:41 – 1 Sam 28:6 (no answer); MP 6 – Marduk `מְרֹדָךְ` [cognate], Ps 82:1 (the assembly as a court); MP 24 – Deut 4:2 (not adding, not taking away); MP 33 – Deut 32:8 (the god sets the borders); GA 1:8 – Lev 3:16, Ps 50:13 [divergence]; GA 1:11 – Lev 17:11–12 [divergence: the goddess drinks the blood]; GA 1:25 – 2 Kgs 20:5 (healed, then to the god's house).
 
+
+### Round 10 run 4, independent review, AR TL PP MP GA
+Every entry read against the composite and HPM's German (976 entries), in the order AR, TL, PP, MP, GA. `verify --strict`
+0 problems and `check_bible_quotes.py` 0 problems on every key's files after the review; `selftest` 0 failures.
+
+**Lines changed (`>` lines) per key and by kind:**
+- **AR – 11:** brackets 8 (1:2 `מוּרְשִׁילִי`, only *mu* restored; 1:4 `אֶל [גבירתי]`, ANA preserved; 1:66 `[מה] זה, אֵלִים,
+  [אשר] עשיתם?`, *kwit* restored whole; 1:139 `ול[מוּרְשִׁילִי]` and `כוח` – the name's stem restored, *innarawatar*'s
+  preserved; 2:11 `[מתו]`; 3:3 `[מה]`; 3:5 `[עושה]`; 4:18 `עתה […]`); fidelity 2 (1:82 `ולבני האדם – חכמתנו אבדה`: "our"
+  makes the logogram plural, HPM "Menschenkindern"; 1:113 `[ארץ] חַתִּי`, KUR restored); mood 1 (2:30 `יאבדו.` without
+  `!`: the prohibitive *lē* of 1:122 is lost, and the bare line read as a wish that the good perish).
+- **TL – 1:** brackets (1 `ואילו את הלוח [הזה]`: only the pronoun restored).
+- **PP – 17:** brackets 13 (1:31 `[היה מוחץ]`: the stem GUL-*aḫḫ* restored, which the draft had left bare on purpose;
+  1:79 `את`; 1:82 `[וטקס הדם]`; 1:88 `וגם מאת [הָאֵל]`; 1:135 `אַל ימותו!` – *ak[kanzi]* keeps its stem, so the fixed
+  string loses its bracket here; 2:1 `אֵל הַסְּעָרָה`; 2:31 `היו מתים והולכים` (*akki[škantat]*); 2:39 `[הלוח השני]`
+  (ŠANU restored whole); 2:64 `התפוסים`; 2:148 `[ואדוניו]` (EN restored); 2:158 `ולָאֵלִים` (only Ù ANA restored, as
+  AA 5:11); 6:5 `חַתִּי`; 7:3 `רע`); fidelity 2 (2:107 *=mu* rendered once, not `לי … לי`; 2:110 `אני עושה אותו באיזה
+  עניין – בשל המגפה –`: a relative clause leading into 2:111, as 1:3, not a question and answer); person 2 (2:175–2:176
+  `והָאֵלִים, אֲדוֹנַי, … יגלו!`: DINGIR.MEŠ is the subject of an imp. 3pl, not `ואתם`).
+- **MP – 4:** brackets 3 (5 `[כל] אֵלוֹת אִשְׁתַּר`; 45 `[בימים] ההם`; 48 `[לאבי]`, `[טענה]`); fidelity 1 (6 `מקום האספה, מקום
+  הדין, המקום אשר בו`: *AŠRU AŠAR DINI* is two places, not three).
+- **GA – 7:** brackets 5 (1:34 `כבשה פטומה`, NIGA preserved; 1:36 `לשרוף`; 1:40 `את [ההוא]`, `[הפרה הפטומה] הזאת`;
+  1:47 `[התחליף]`; 2:4 `ללֶלְוַנִי`); fidelity 2 (1:19, 1:52 `(ואַתְּ)`: no *zik* in either line, unlike 1:8).
+
+Total: 40 lines (brackets 30, fidelity 7, tense / mood / person 3). The פירוק bullets of every changed line follow.
+
+**Notes and intros (reserved words, P0 / §H3 and the law, ritual and myth tables):** AR `אשמה`/`יאשימו`/`האשם` (1:81,
+1:122), `להבדיל` (1:37), `המקדש` (1:30), `גורלות` (1:86), `בעלת מקצוע` (1:88); PP `בעל דין` ×5 → `צד בדין`, `האשמה` ×6
+→ `החטא` / `לתביעה`, `לבעל ולמלך` → `לאיש ולמלך`, `לבעל החוב` → `לנושה`, `השופט` → `הדיין`, `המשפט המפורסם` →
+`השורה המפורסמת`, `בהמת קורבן` (1:11); MP `בן לבעל` (51); GA `בעדה` (2:2); intros: PP `בעל דין`, `לבעל`; MP a claim
+the lines do not make (`וכל אלה בכל עיר`, removed); GA `נתון למזבח` → `שמור לאל`. Kept: GA 1:8 and 1:11 `מזבח` in notes
+that describe the Torah's altar against the goddess eating the fat and drinking the blood; PP 2:19 `נדר` in a note that
+explains the reservation; the grammatical `משפט` ("clause") of the intros' standard sentence, as in all Hittite intros.
+
+**The coordinator's decisions:**
+- *naḫšaratt-* `יראה` (sg.) / `אימות` (pl.): AR 1:29, TL 31 already `יראה`; PP 2:50 *naḫšariya-* `יָרְאוּ`. **Project 1
+  lines changed:** SH 120 `ולי את האימה ואת החוזק…` → `ולי את היראה ואת החוזק בחזרה, אֵלִי, תן!` (its פירוק and
+  תרגומים too), and KZ 53's נוסחים quotation of SH 120. SH 55 and KP 42 (`אימות`, plural) stand. `verify SH KZ --strict`
+  0 problems.
+- *nanna-* `הרחיק`: no line of AR, TL, PP, MP or GA has *nanna-*; nothing to change. (KU 277, another project, still has
+  `העביר` for it.)
+- P3 checked: *upp(a)-* `העביר` (PP 1:22, GA 1:13, 1:36, 1:47, 1:51), *uwate-* `הביא` (PP 2:65, 2:69, 2:154), *arnu-*
+  `הִגִּיעַ` (PP 2:68).
+
+**Left open for the coordinator:**
+- SÍSKUR is `מנחה` in AR, TL (and AA, SH, KP) but `טקס` in PP and GA (as the ritual corpus); GA 1:28 "gave no offering"
+  and 1:52 "take these offerings" read better with `מנחה`. One word wanted, or a split by sense recorded.
+- AR 2:25 *arkamman piddai-* `[מס] הביאו` puts *uwate-*'s `הביא` (P3) on *piddai-*: `העלו מס` or `שילמו מס`?
+- The Proposals' fixed strings now differ in brackets only where the copy differs: AR 1:66 `[מה] זה, אֵלִים, [אשר]
+  עשיתם?` (PP 2:4, 3:2 unbracketed); PP 1:135 `והם – אַל ימותו!`.
+- Gray partial restorations left as drafted (about half the stem preserved): AR 1:14, 4:4 *išt]amaški*; AR 1:54
+  *[n]epi[šaš]*; AR 2:20 *kal]ašma*; AR 2:23 *ḫūm]anda*; PP 1:52 *d[ašše]š[t]a*; PP 2:135 *ḫuw[išnuzi]*; PP 4:14
+  *ḫa[r(a)kta]*; PP 5:4 *LU]GAL*; MP 42 *[ANŠE].KUR.RA*.
+- AR 1:141 *D[UMU-l]atar* `[צאצאים]` (HPM "J[uge]nd"); PP 1:123 *EGIR-an arḫa UL dāi* rendered passive `אינה נלקחת`
+  (HPM "nimmt kein Ende"); MP 45 *akta=pat* (the =*pat* unrendered).

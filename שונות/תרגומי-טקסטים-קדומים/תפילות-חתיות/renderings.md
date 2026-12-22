@@ -231,3 +231,6 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
   *arauwa-*, *šippaz-*, *ḫin(ga)n-*, {LÚ}KUR, *auš-* for `יראה` "he will see"), F40 / F42 / F18 anchored, names
   (KÙ.BABBAR-*ši* Ḫattuša, PA-*ti* Ḫatti, Šanḫatu only with {f}, Pazzanikarri not Pazzizi), exemptions (`שמעתי`,
   `כתבה`, `העבירה`).
+- SISKUR / SÍSKUR: **a split by sense, as the myths' M3**: `מִנְחָה` for the offering given to the gods (AR, TL, project
+  1), `טֶקֶס` for the ritual performed (PP, GA; the ritual corpus). *arkamman piddai-* "pay tribute" = `העלה מס` (AR 2:25;
+  `הביא` is *uwate-*'s).

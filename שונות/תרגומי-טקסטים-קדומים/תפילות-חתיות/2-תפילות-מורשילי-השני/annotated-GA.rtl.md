@@ -110,8 +110,8 @@
 
 ### 1:19
 `nu=kan DINGIR-LIM EN-YA apūn menaḫḫanda uški`
-> ואַתְּ, אֵלָה, אדוניתי, רְאִי אותו מולך!
-- **פירוק:** `DINGIR-LIM EN-YA` ("אֵלָה, אדוניתי"); `apūn` ("אותו"); `menaḫḫanda` – "opposite" ("מולך", PP 2:41); `uški` – auš-, iter. imp. 2sg ("רְאִי").
+> (ואַתְּ), אֵלָה, אדוניתי, רְאִי אותו מולך!
+- **פירוק:** `nu=kan` ("(ואַתְּ)": no *zik* here, unlike 1:8); `DINGIR-LIM EN-YA` ("אֵלָה, אדוניתי"); `apūn` ("אותו"); `menaḫḫanda` – "opposite" ("מולך", PP 2:41); `uški` – auš-, iter. imp. 2sg ("רְאִי").
 
 ### 1:20
 `nu PANI DINGIR-LIM EN-YA kāš MUNUS-aš weḫattaru`
@@ -192,8 +192,8 @@
 
 ### 1:34
 `kinuna kāša tuk ANA DINGIR-LIM {f}kaššulawiaš [ … ] ANA [G]IG šer apēl tarpalliuš [ … UD]U.“SÍG+MUNUS“ NIGA=ya IŠTU {TÚG}NÍG.LÁM{MEŠ} waššanduš [ … ]`
-> ועתה, הנה, לך, לָאֵלָה, גַּשּׁוּלִיַּוִיָּה […] בשל החולי את התחליפים שלה […] וגם כבשה [פטומה], בבגדי־פאר מכוסים, […]
-- **פירוק:** `kinuna kāša` ("ועתה, הנה"); `tuk ANA DINGIR-LIM` ("לך, לָאֵלָה"); `{f}kaššulawiaš` ("גַּשּׁוּלִיַּוִיָּה"); `ANA [G]IG šer` ("בשל החולי"); `apēl tarpalliuš` – tarpalli- "substitute", pl. ("את התחליפים שלה"); `UD]U."SÍG+MUNUS" NIGA=ya` ("וגם כבשה [פטומה]"); `IŠTU {TÚG}NÍG.LÁM{MEŠ}` – "with festive garments" ("בבגדי־פאר"); `waššanduš` – wašš- "clothe", part. pl. ("מכוסים").
+> ועתה, הנה, לך, לָאֵלָה, גַּשּׁוּלִיַּוִיָּה […] בשל החולי את התחליפים שלה […] וגם כבשה פטומה, בבגדי־פאר מכוסים, […]
+- **פירוק:** `kinuna kāša` ("ועתה, הנה"); `tuk ANA DINGIR-LIM` ("לך, לָאֵלָה"); `{f}kaššulawiaš` ("גַּשּׁוּלִיַּוִיָּה"); `ANA [G]IG šer` ("בשל החולי"); `apēl tarpalliuš` – tarpalli- "substitute", pl. ("את התחליפים שלה"); `UD]U."SÍG+MUNUS" NIGA=ya` ("וגם כבשה פטומה": NIGA preserved); `IŠTU {TÚG}NÍG.LÁM{MEŠ}` – "with festive garments" ("בבגדי־פאר"); `waššanduš` – wašš- "clothe", part. pl. ("מכוסים").
 
 ### 1:35
 `[ … SA]G.DU-i kwiēš ḫandanteš`
@@ -203,8 +203,8 @@
 
 ### 1:36
 `[ ... w]arnuwa[nz]i uppešta`
-> […] [לשרוף] העבירה.
-- **פירוק:** `w]arnuwa[nz]i` – warnu- "burn", inf. ("[לשרוף]"); `uppešta` – upp(a)-, pret. 3sg ("העבירה", 1:13) [היתר שער: העבירה – הפועל "הֶעֱבִירָה" (*upp(a)-* "send"), לא ה+עברה (*ḫaratar*): באג בשער].
+> […] לשרוף העבירה.
+- **פירוק:** `w]arnuwa[nz]i` – warnu- "burn", inf. ("לשרוף": the stem preserved but its first sign); `uppešta` – upp(a)-, pret. 3sg ("העבירה", 1:13) [היתר שער: העבירה – הפועל "הֶעֱבִירָה" (*upp(a)-* "send"), לא ה+עברה (*ḫaratar*): באג בשער].
 
 
 ## CTH 380.1, § 4' – (שבר) התחליפים
@@ -232,8 +232,8 @@
 
 ### 1:40
 `[ … ap]ūn [ … kartimmiya]ddan kāš [{GU4}ÁB.NIG]A UDU.“SÍG+MUNUS“ NIGA [ ... d]andu4`
-> […] [את] ההוא […] [הזַעַם] – הפרה [הפטומה] הזאת, הכבשה הפטומה, […] [ייקחו]!
-- **פירוק:** `ap]ūn` ("ההוא"); `kartimmiya]ddan` ("[הזַעַם]"); `kāš [{GU4}ÁB.NIG]A UDU."SÍG+MUNUS" NIGA` ("הפרה [הפטומה] הזאת, הכבשה הפטומה"); `d]andu` – dā-, imp. 3pl ("[ייקחו]"; HPM's footnote digit 4 is not text).
+> […] את [ההוא] […] [הזַעַם] – [הפרה הפטומה] הזאת, הכבשה הפטומה, […] [ייקחו]!
+- **פירוק:** `ap]ūn` ("את [ההוא]": the pronoun's stem restored); `kartimmiya]ddan` ("[הזַעַם]"); `kāš [{GU4}ÁB.NIG]A UDU."SÍG+MUNUS" NIGA` ("[הפרה הפטומה] הזאת, הכבשה הפטומה": ÁB restored whole); `d]andu` – dā-, imp. 3pl ("[ייקחו]"; HPM's footnote digit 4 is not text).
 - **הערות:** הבהמות "ייקחו" את הזַעַם – יישאו אותו על עצמן, במקום המלכה.
 
 ### 1:41
@@ -268,8 +268,8 @@
 
 ### 1:47
 `nu=z(a) apēl [tarpal]lin uppešta`
-> ואת התחליף שלה העבירה.
-- **פירוק:** `apēl [tarpal]lin` ("ואת התחליף שלה", 1:34); `uppešta` ("העבירה") [היתר שער: העבירה – הפועל "הֶעֱבִירָה" (*upp(a)-* "send"), לא ה+עברה (*ḫaratar*): באג בשער].
+> ואת [התחליף] שלה העבירה.
+- **פירוק:** `apēl [tarpal]lin` ("ואת [התחליף] שלה", 1:34: the stem restored); `uppešta` ("העבירה") [היתר שער: העבירה – הפועל "הֶעֱבִירָה" (*upp(a)-* "send"), לא ה+עברה (*ḫaratar*): באג בשער].
 
 ### 1:48
 `nu mān DINGIR-LIM kwitki kappuwet`
@@ -298,8 +298,8 @@
 
 ### 1:52
 `nu=z(a) DINGIR-LIM kē=ya SISKUR aššuli dā`
-> ואַתְּ, אֵלָה, גם את הטקסים האלה בטובה קְחִי!
-- **פירוק:** `nu=z(a) DINGIR-LIM` ("ואַתְּ, אֵלָה"); `kē=ya SISKUR` ("גם את הטקסים האלה"); `aššuli` ("בטובה", F18); `dā` – dā-, imp. 2sg ("קְחִי").
+> (ואַתְּ), אֵלָה, גם את הטקסים האלה בטובה קְחִי!
+- **פירוק:** `nu=z(a) DINGIR-LIM` ("(ואַתְּ), אֵלָה": no *zik*); `kē=ya SISKUR` ("גם את הטקסים האלה"); `aššuli` ("בטובה", F18); `dā` – dā-, imp. 2sg ("קְחִי").
 
 ### 1:53
 `DINGIR-LIM=ma=kan ANA {f}kaššuliyawiya anda aššuli namma nāišḫut`
@@ -344,7 +344,7 @@
 `{f}tawa[nnan- … ]`
 > תַּוַנַּנָּה […]
 - **פירוק:** `{f}tawa[nnan-` ("תַּוַנַּנָּה", P1).
-- **הערות:** התַּוַנַּנָּה – תואר המלכה הראשית בחַתִּי; כאן כנראה בהקשר של טקס דומה בעדה, או בעד המלכה עצמה.
+- **הערות:** התַּוַנַּנָּה – תואר המלכה הראשית בחַתִּי; כאן כנראה בהקשר של טקס דומה למענה, או למען המלכה עצמה.
 
 ### 2:3
 `[ … ] ANA UGU GI[G … ]`
@@ -353,8 +353,8 @@
 
 ### 2:4
 `[ANA {d}l]elwani SISKUR [ … ]`
-> [ללֶ]לְוַנִי טקס […]
-- **פירוק:** `[ANA {d}l]elwani` ("[ללֶ]לְוַנִי"); `SISKUR` ("טקס").
+> ללֶלְוַנִי טקס […]
+- **פירוק:** `[ANA {d}l]elwani` ("ללֶלְוַנִי": only ANA and the name's first sign restored); `SISKUR` ("טקס").
 
 ### 2:5
 `[ … ]`

@@ -10,7 +10,7 @@
 `ANA {d}UTU {URU}arinna GAŠAN-YA GAŠAN KUR.KUR{ḪI.A} [{U]}RUḫatti MUNUS.LUGAL ŠAME Ù ERṢETI GAŠAN LUGAL{MEŠ} MUNUS.LUGAL{MEŠ} ŠA KUR {URU}ḫatti ŠA KUR {URU}ḫatti {GIŠ}zupparu`
 > לאֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי, גבירת ארצות חַתִּי, מלכת השמים והארץ, גבירת המלכים והמלכות של ארץ חַתִּי, לפיד ארץ חַתִּי:
 - **פירוק:** `ANA {d}UTU {URU}arinna` – "to the Sun-goddess of Arinna" ("לאֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה"); `GAŠAN-YA` – GAŠAN "lady" + -YA ("גבירתי"); `GAŠAN KUR.KUR{ḪI.A} {URU}ḫatti` – "lady of the lands of Ḫatti" ("גבירת ארצות חַתִּי"); `MUNUS.LUGAL ŠAME Ù ERṢETI` – Akk. "queen of heaven and earth" ("מלכת השמים והארץ"); `GAŠAN LUGAL{MEŠ} MUNUS.LUGAL{MEŠ} ŠA KUR {URU}ḫatti` – "lady of the kings (and) queens of the land of Ḫatti" ("גבירת המלכים והמלכות של ארץ חַתִּי"); `ŠA KUR {URU}ḫatti {GIŠ}zupparu` – zuppari- "torch" ("לפיד ארץ חַתִּי"; SI `לפידים`).
-- **הערות:** "של ארץ חַתִּי" כתוב פעמיים ברצף: פעם אחת שייך למלכים ולמלכות, ופעם אחת ללפיד. אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה היא ראש הפנתאון החתי ופטרונית בית המלוכה; פּוּדוּחֶפָּה מזהה אותה עם חֶפַּת החורית (PD 1:5). התואר "לפיד" הוא תואר של אור: השמש מאירה לארץ ולמלכיה.
+- **הערות:** "של ארץ חַתִּי" כתוב פעמיים ברצף: פעם אחת שייך למלכים ולמלכות, ופעם אחת ללפיד. אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה היא ראש הפנתאון החתי ופטרונית בית המלוכה; פּוּדוּחֶפָּה מזהה אותה עם חֶבַּת החורית (PD 1:5). התואר "לפיד" הוא תואר של אור: השמש מאירה לארץ ולמלכיה.
 
 ### 1:2
 `LUGAL{MEŠ} MUNUS.LUGAL{MEŠ} ŠA KUR {URU}ḫatti kwiš taparti`

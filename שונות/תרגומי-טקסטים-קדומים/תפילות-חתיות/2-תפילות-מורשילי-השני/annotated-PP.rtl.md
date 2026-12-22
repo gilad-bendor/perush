@@ -72,7 +72,7 @@
 `IŠTU DINGIR-LIM=ya ariyanu[n]`
 > וגם מאת הָאֵל שאלתי באות,
 - **פירוק:** `IŠTU DINGIR-LIM=ya` – "and from the god" ("וגם מאת הָאֵל"); `ariyanu[n]` – ariya- "determine by oracle", pret. 1sg ("שאלתי באות", P2: the phrase fixed here).
-- **הערות:** *ariya-* – לברר דבר בשאלת אות: בכבד של בהמת קורבן, בתנועת צפורים, בהטלת סמלים. התשובה היא "כן" או "לא", ולכן השאלה מנוסחת כהצעה שהאות מאשר או דוחה.
+- **הערות:** *ariya-* – לברר דבר בשאלת אות: בכבד של בהמה שנשחטה, בתנועת צפורים, בהטלת סמלים. התשובה היא "כן" או "לא", ולכן השאלה מנוסחת כהצעה שהאות מאשר או דוחה.
 - **הקבלה:** [equivalent] `וַיְבַקֵּשׁ דָּוִד אֶת פְּנֵי יְהוָה` (שמואל ב כא:א) – גם שם הרעב מביא את המלך לשאול, והתשובה מצביעה על דם ושבועה.
 
 ### 1:12
@@ -186,8 +186,8 @@
 
 ### 1:31
 `[ … GUL-aḫḫi]šket`
-> […] היה מוחץ,
-- **פירוק:** `GUL-aḫḫi]šket` – walḫ- "strike", iter. pret. 3sg ("היה מוחץ"; law §7.1 `מחץ`: the stem restored, the iterative ending preserved – the Hebrew verb is not bracketed).
+> […] [היה מוחץ],
+- **פירוק:** `GUL-aḫḫi]šket` – walḫ- "strike", iter. pret. 3sg ("[היה מוחץ]"; law §7.1 `מחץ`: the stem restored, only the iterative ending preserved – the whole verb bracketed, renderings P2).
 
 ### 1:32
 `n=aš=kan kuwašket`
@@ -451,8 +451,8 @@
 
 ### 1:79
 `[n]u ABI-YA kwi[t {m}d]utḫaliyan [ ... ]`
-> ומשום שאבי [את] תּוּדְחַלִיָּה […]
-- **פירוק:** `[n]u ABI-YA` ("ו… אבי"); `kwi[t` ("משום ש"); `{m}d]utḫaliyan` ("[את] תּוּדְחַלִיָּה").
+> ומשום שאבי את תּוּדְחַלִיָּה […]
+- **פירוק:** `[n]u ABI-YA` ("ו… אבי"); `kwi[t` ("משום ש"); `{m}d]utḫaliyan` ("את תּוּדְחַלִיָּה": only the first sign restored).
 
 ### 1:80
 `nu=z(a) A-BI-Y[A] apaddan EGI[R-pa ... ] išḫanaš SÍS[KUR ... ]`
@@ -468,8 +468,8 @@
 
 ### 1:82
 `[uw]anun=ma=z(a) i[šḫanaš SÍSKUR a]mmuqq=a iyanun`
-> ואילו באתי, ו[טקס הדם] גם אני עשיתי.
-- **פירוק:** `[uw]anun=ma=z(a)` – uwa- "come", pret. 1sg ("ואילו באתי"); `i[šḫanaš SÍSKUR` ("[טקס הדם]"); `a]mmuqq=a` ("גם אני"); `iyanun` – iya-, pret. 1sg ("עשיתי").
+> ואילו באתי, [וטקס הדם] גם אני עשיתי.
+- **פירוק:** `[uw]anun=ma=z(a)` – uwa- "come", pret. 1sg ("ואילו באתי"); `i[šḫanaš SÍSKUR` ("[וטקס הדם]": the conjunction is the Hebrew's); `a]mmuqq=a` ("גם אני"); `iyanun` – iya-, pret. 1sg ("עשיתי").
 - **תרגומים:** HPM: "Später aber" – כמו 1:16, *uwa-* הפותח צירוף; תרגמנו "באתי".
 
 ### 1:83
@@ -503,8 +503,8 @@
 
 ### 1:88
 `IŠTU [DINGIR-LIM=y]a=aš=mu ḫantaettat`
-> [וגם] מאת [הָאֵל] הוא התברר לי,
-- **פירוק:** `IŠTU [DINGIR-LIM=y]a` ("[וגם] מאת [הָאֵל]"); `=aš=mu` ("הוא … לי"); `ḫantaettat` – ḫandai-, pret. 3sg mid. ("התברר", 1:12).
+> וגם מאת [הָאֵל] הוא התברר לי,
+- **פירוק:** `IŠTU [DINGIR-LIM=y]a` ("וגם מאת [הָאֵל]": =ya keeps its last sign); `=aš=mu` ("הוא … לי"); `ḫantaettat` – ḫandai-, pret. 3sg mid. ("התברר", 1:12).
 
 ### 1:89
 `nu[=šši … ] ariyanun`
@@ -765,8 +765,8 @@
 
 ### 1:135
 `n=at lē ak[kanzi]`
-> והם – אַל [ימותו]!
-- **פירוק:** `n=at lē` ("והם – אַל"); `ak[kanzi]` – akk-, pres. 3pl ("[ימותו]").
+> והם – אַל ימותו!
+- **פירוק:** `n=at lē` ("והם – אַל"); `ak[kanzi]` – akk-, pres. 3pl ("ימותו": the stem preserved, only the ending restored).
 
 ### 1:136
 `nu=šma[š NIND]A.GUR4.R[A išpant]uzzi=ya ē[šš]andu`
@@ -843,8 +843,8 @@
 
 ### 2:1
 `[{d}I]M {URU}ḫatti BELI-YA [ … BEL]U{MEŠ}-YA`
-> [אֵל] הַסְּעָרָה של חַתִּי, אדוני, […] [אֲדוֹנַי]!
-- **פירוק:** `[{d}I]M {URU}ḫatti` – "the Storm-god of Ḫatti" ("[אֵל] הַסְּעָרָה של חַתִּי", P1); `BELI-YA` – "my lord" ("אדוני"); `BEL]U{MEŠ}-YA` ("[אֲדוֹנַי]").
+> אֵל הַסְּעָרָה של חַתִּי, אדוני, […] [אֲדוֹנַי]!
+- **פירוק:** `[{d}I]M {URU}ḫatti` – "the Storm-god of Ḫatti" ("אֵל הַסְּעָרָה של חַתִּי", P1; the logogram keeps its last sign); `BELI-YA` – "my lord" ("אדוני"); `BEL]U{MEŠ}-YA` ("[אֲדוֹנַי]").
 - **הערות:** הטענה השנייה מופנית בראש ובראשונה אֶל אֵל הַסְּעָרָה של חַתִּי, האל שבשמו נשבעה השבועה עם מִצְרַיִם (2:41–2:43), ואחריו אֶל כל הָאֵלִים.
 
 ### 2:2
@@ -1009,8 +1009,8 @@
 
 ### 2:31
 `n=at akki[škantat]`
-> והם [היו מתים והולכים].
-- **פירוק:** `n=at` ("והם"); `akki[škantat]` – akk-, iter. pret. 3pl mid. ("[היו מתים והולכים]").
+> והם היו מתים והולכים.
+- **פירוק:** `n=at` ("והם"); `akki[škantat]` – akk-, iter. pret. 3pl mid. ("היו מתים והולכים": the stem preserved, the suffix and ending restored).
 
 ### 2:32
 `[ ... memiya]š namma nakkišta`
@@ -1057,8 +1057,8 @@
 
 ### 2:39
 `[ŠANU ṬUPP]U=ma ŠA {URU}kuruštamma`
-> ואילו הלוח השני – של קוּרוּשְׁתַּמָּה:
-- **פירוק:** `[ŠANU ṬUPP]U=ma` – "but the second tablet" ("ואילו הלוח השני"); `ŠA {URU}kuruštamma` ("של קוּרוּשְׁתַּמָּה").
+> ואילו [הלוח השני] – של קוּרוּשְׁתַּמָּה:
+- **פירוק:** `[ŠANU ṬUPP]U=ma` – "but the second tablet" ("ואילו [הלוח השני]": ŠANU restored whole, ṬUPPU but its last sign); `ŠA {URU}kuruštamma` ("של קוּרוּשְׁתַּמָּה").
 
 ### 2:40
 `LÚ{MEŠ} {URU}kuruštamma maḫḫan {d}10 {URU}ḫatti INA KUR {URU}mizri pē[d]aš`
@@ -1196,8 +1196,8 @@
 
 ### 2:64
 `nu LÚ{MEŠ} appa[ndan] kwin ēpper`
-> ואת האנשים, [התפוסים], אשר תפסו –
-- **פירוק:** `LÚ{MEŠ} appa[ndan]` – "the men, the captured" ("ואת האנשים, [התפוסים]"); `kwin` ("אשר"); `ēpper` ("תפסו").
+> ואת האנשים, התפוסים, אשר תפסו –
+- **פירוק:** `LÚ{MEŠ} appa[ndan]` – "the men, the captured" ("ואת האנשים, התפוסים": the stem preserved); `kwin` ("אשר"); `ēpper` ("תפסו").
 
 ### 2:65
 `n=an maḫḫan INA KUR {URU}ḫatti EGIR-pa uwatēr`
@@ -1439,8 +1439,8 @@
 
 ### 2:107
 `nu=mu {d}10 {URU}ḫa[t]ti EN-YA DINGIR{MEŠ} BELU{MEŠ}-YA SISKUR ŠA {ÍD}mā[l]a EGIR-an tarnatten`
-> לי, אֵל הַסְּעָרָה של חַתִּי, אדוני, אֵלִים, אֲדוֹנַי – את טקס נהר מָלָה הַנִּיחוּ לי!
-- **פירוק:** `nu=mu` ("לי"); `{d}10 {URU}ḫa[t]ti EN-YA DINGIR{MEŠ} BELU{MEŠ}-YA` ("אֵל הַסְּעָרָה של חַתִּי, אדוני, אֵלִים, אֲדוֹנַי"); `SISKUR ŠA {ÍD}mā[l]a` ("את טקס נהר מָלָה"); `EGIR-an tarnatten` – EGIR-an tarna- "let (one) after, permit", imp. 2pl ("הַנִּיחוּ לי": *tarna-* "let" by sense; its "release" sense is `שִׁלַּח`).
+> אֵל הַסְּעָרָה של חַתִּי, אדוני, אֵלִים, אֲדוֹנַי – את טקס נהר מָלָה הַנִּיחוּ לי!
+- **פירוק:** `nu=mu` ("לי", rendered once, after the verb); `{d}10 {URU}ḫa[t]ti EN-YA DINGIR{MEŠ} BELU{MEŠ}-YA` ("אֵל הַסְּעָרָה של חַתִּי, אדוני, אֵלִים, אֲדוֹנַי"); `SISKUR ŠA {ÍD}mā[l]a` ("את טקס נהר מָלָה"); `EGIR-an tarnatten` – EGIR-an tarna- "let (one) after, permit", imp. 2pl ("הַנִּיחוּ לי": *tarna-* "let" by sense; its "release" sense is `שִׁלַּח`).
 
 ### 2:108
 `nu SISKUR ŠA {Í[}Dmāl]a iyallu`
@@ -1454,8 +1454,8 @@
 
 ### 2:110
 `iyami=at=(a)z kwedāni uddanī ḫingani šer`
-> אני עושה אותו – על איזה עניין? בשל המגפה.
-- **פירוק:** `iyami=at=(a)z` – iya-, pres. 1sg + "it" ("אני עושה אותו"); `kwedāni uddanī` – "for which matter" ("על איזה עניין", AR `עניין`); `ḫingani šer` ("בשל המגפה").
+> אני עושה אותו באיזה עניין – בשל המגפה –
+- **פירוק:** `iyami=at=(a)z` – iya-, pres. 1sg + "it" ("אני עושה אותו"); `kwedāni uddanī` – "for which matter" ("באיזה עניין", AR `עניין`: a relative clause leading into 2:111, as 1:3, not a question; HPM "In welcher Angelegenheit ich es … ausführen werde"); `ḫingani šer` ("בשל המגפה").
 
 ### 2:111
 `nu=mu DINGIR{MEŠ} BELU{MEŠ}-YA genzu datten`
@@ -1660,8 +1660,8 @@
 
 ### 2:148
 `[nu EN]-ŠU apūn ARAD-DI EGIR-pa UL kappuwezzi`
-> [ו]אדוניו לעבד ההוא בחזרה אינו דואג.
-- **פירוק:** `[nu EN]-ŠU` ("[ו]אדוניו"); `apūn ARAD-DI` ("לעבד ההוא"); `EGIR-pa UL kappuwezzi` – EGIR-pa kappuwai- "care (again) about", pres. 3sg ("בחזרה אינו דואג", SH `דאג`).
+> [ואדוניו] לעבד ההוא בחזרה אינו דואג.
+- **פירוק:** `[nu EN]-ŠU` ("[ואדוניו]": the noun restored); `apūn ARAD-DI` ("לעבד ההוא"); `EGIR-pa UL kappuwezzi` – EGIR-pa kappuwai- "care (again) about", pres. 3sg ("בחזרה אינו דואג", SH `דאג`).
 - **תרגומים:** HPM: "kümmert sich nicht mehr um jenen Diener (scil. hinsichtlich einer Bestrafung)" – כך גם אנו.
 - **הערות:** "אינו דואג לו בחזרה" – אינו מטפל בו עוד, אינו גובה ממנו חשבון. ההודאה משחררת את העבד מן העונש; זה יסוד הטענה כולה.
 
@@ -1714,8 +1714,8 @@
 
 ### 2:158
 `n[u] ANA {d}IM {URU}ḫatti EN-YA [Ù AN]A DINGIR{MEŠ} BELU{MEŠ}-YA ZI-anz(a) UL=pat waršiyattari`
-> ולאֵל הַסְּעָרָה של חַתִּי, אדוני, [ול]אֵלִים, אֲדוֹנַי, הנפש כלל אינה נרגעת.
-- **פירוק:** `ANA {d}IM {URU}ḫatti EN-YA [Ù AN]A DINGIR{MEŠ} BELU{MEŠ}-YA` ("ולאֵל הַסְּעָרָה של חַתִּי, אדוני, [ול]אֵלִים, אֲדוֹנַי"); `ZI-anz(a)` ("הנפש"); `UL=pat waršiyattari` – waršiya-, pres. 3sg mid. ("כלל אינה נרגעת").
+> ולאֵל הַסְּעָרָה של חַתִּי, אדוני, ולָאֵלִים, אֲדוֹנַי, הנפש כלל אינה נרגעת.
+- **פירוק:** `ANA {d}IM {URU}ḫatti EN-YA [Ù AN]A DINGIR{MEŠ} BELU{MEŠ}-YA` ("ולאֵל הַסְּעָרָה של חַתִּי, אדוני, ולָאֵלִים, אֲדוֹנַי": only Ù ANA restored, which Hebrew writes as prefixes); `ZI-anz(a)` ("הנפש"); `UL=pat waršiyattari` – waršiya-, pres. 3sg mid. ("כלל אינה נרגעת").
 
 ### 2:159
 `našma=kan mān [amm]uk=ma kwitki šarnikziel ḫanti išḫiyattēni`
@@ -1810,13 +1810,13 @@
 
 ### 2:175
 `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA [ ... ]`
-> ואתם, אֵלִים, אֲדוֹנַי, […]
-- **פירוק:** `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA` ("ואתם, אֵלִים, אֲדוֹנַי").
+> והָאֵלִים, אֲדוֹנַי, […]
+- **פירוק:** `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA` ("והָאֵלִים, אֲדוֹנַי": a subject in the 3rd person, as the imp. 3pl of 2:176; HPM "Die Götter … sollen").
 
 ### 2:176
 `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA parā ḫandandatar tikkušnuwandu`
-> ואתם, אֵלִים, אֲדוֹנַי, את היושר החוצה יגלו!
-- **פירוק:** `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA` ("ואתם, אֵלִים, אֲדוֹנַי"); `parā` ("החוצה"); `ḫandandatar` – ḫandandatar "divine justice, providence" ("את היושר", P2 `יֹשֶׁר`); `tikkušnuwandu` – tikkušnu- "show, reveal", imp. 3pl ("יגלו").
+> והָאֵלִים, אֲדוֹנַי, את היושר החוצה יגלו!
+- **פירוק:** `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA` ("והָאֵלִים, אֲדוֹנַי": the 3rd person of *tikkušnuwandu*); `parā` ("החוצה"); `ḫandandatar` – ḫandandatar "divine justice, providence" ("את היושר", P2 `יֹשֶׁר`); `tikkušnuwandu` – tikkušnu- "show, reveal", imp. 3pl ("יגלו").
 - **הערות:** *ḫandandatar* – היושר של האל, הכוח שבו הוא מסדר את העולם ומגלה את האמת; המלך מבקש שיגלו לו את האמת על הסיבה למוות.
 
 ### 2:177
@@ -2797,8 +2797,8 @@
 
 ### 6:5
 `[ ... {UR]}Uḫatti [ ... ] uiyatten`
-> […] [חַתִּי] […] שַׁגְּרוּ!
-- **פירוק:** `{UR]}Uḫatti` ("[חַתִּי]"); `uiyatten` – uiya-, imp. 2pl ("שַׁגְּרוּ", 1:137).
+> […] חַתִּי […] שַׁגְּרוּ!
+- **פירוק:** `{UR]}Uḫatti` ("חַתִּי": only the determinative broken); `uiyatten` – uiya-, imp. 2pl ("שַׁגְּרוּ", 1:137).
 - **נוסחים:** כנראה = 2:127 (`ומארץ חַתִּי את המגפה שַׁגְּרוּ הלאה עוד!`).
 
 ### 6:6
@@ -2844,8 +2844,8 @@
 
 ### 7:3
 `[ ... ] idāl[a- ... ]`
-> […] [רע] […]
-- **פירוק:** `idāl[a-` – idālu- "evil" ("[רע]").
+> […] רע […]
+- **פירוק:** `idāl[a-` – idālu- "evil" ("רע": the stem preserved).
 
 ### 7:4
 `[nu=war]=at wē[r ... ]`
