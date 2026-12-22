@@ -189,7 +189,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 ## H5. Formulas (machine-read; the prayer texts only)
 | F | Composite (regex, flat) | Hebrew (regex on the unvocalized line without punctuation) | Note |
 |---|---|---|---|
-| F40 | `(?<!p)arkuw\|(?<!p)arkw\|(?<!pa)ar-ku-w` | `(?<![א-ת])[ובלהמש]?(?:טו?ענ\|טען)` | *arkuwar* / *arkuwai-* = `טענה` / `טען` |
+| F40 | `(?<!p)arkuw\|(?<!p)arkw\|(?<!pa)ar-ku-w` | `(?<![א-ת])[ובלהמש]?(?:טו?ע[נן])` | *arkuwar* / *arkuwai-* = `טענה` / `טען` |
 | F41 | `duwadd\|duwad\b` | `(?<![א-ת])ו?אנא(?![א-ת])` | *duwaddu* = `אָנָּא!` |
 | F42 | `genz\|ge-en-z\|ginz` | `(?<![א-ת])[ובלהמש]?(?:רחו?[מם]\|ריח[מם]\|ירח[מם]\|תרח[מם]\|מרח[מם])` | *genzu-* = `רחמים` / `רחום` / `ריחם` |
 | F44 | `wašt[uú]l\|wašdul\|wa-aš-túl\|wa-aš-du-ul` | `(?<![א-ת])[ובלהמש]?(?:חטא\|חוטא)` | *waštul* = `חטא` |
@@ -219,3 +219,15 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 | SH 113 | err | `ולי את עווני [ … ]` |
 | PP 2:43 | ok | `ואנשי חַתִּי ואנשי מִצְרַיִם הושבעו בידי אֵל הַסְּעָרָה של חַתִּי:` |
 | PP 2:43 | err | `ואנשי חַתִּי ואנשי מִצְרַיִם נשבעו לפני יהוה:` |
+
+## P3. Decisions after the drafts of projects 1–2 (the coordinator, 2026-12-22)
+- *arnu-* "bring (to), make arrive" = **הִגִּיעַ** (HL1 and GI precedents; PP); *uwate-* "bring (here)" = **הֵבִיא**: KP's
+  "`הביא` everywhere" for *arnu-* (SH 190, 192, KP) is aligned by the reviewer.
+- *upp(a)-* "send (over)" = **הֶעֱבִיר** (PP, GA); AA's `הוליך` is aligned by the reviewer (`הוליך` is HL1's *peḫute-*).
+- *nakki-* and {LÚ.MEŠ}DUGUD (= *nakki-*, the Sumerogram) = **נִכְבָּד** (one word: not a collision).
+- ALAM = **פֶּסֶל** for a god's statue (AA, after HE); the myths' `תֹּאַר` (M4) for a figure, form: a split by sense.
+- *ḫaliḫla-* "bow down" (HE) / *aruwai-* `השתחווה`: ST 1:9's `כורע` stands; HE's two lines are left to the lead.
+- Tool fixes from the drafts: licences (*ḫandān*, *ḫarātar*, *walla-*, *ginzu-*, *ḫantand-*, *lingāuš*, *MAMITI*,
+  *arauwa-*, *šippaz-*, *ḫin(ga)n-*, {LÚ}KUR, *auš-* for `יראה` "he will see"), F40 / F42 / F18 anchored, names
+  (KÙ.BABBAR-*ši* Ḫattuša, PA-*ti* Ḫatti, Šanḫatu only with {f}, Pazzanikarri not Pazzizi), exemptions (`שמעתי`,
+  `כתבה`, `העבירה`).

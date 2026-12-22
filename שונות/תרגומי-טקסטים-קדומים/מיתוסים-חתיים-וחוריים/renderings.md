@@ -316,7 +316,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `\{d\}\]?ullu(?!ku\|ik\|-ku)` | `אוּלּוּ` | | Ullu, the Hurrian name of the flood hero (= Ūta-napišti; GI) |
 | `uršanab` | `אוּרְשַׁנַבִּי` | | Ur-šanabi (GI) |
 | `zidur` | `שִׁידוּרִי` | | Šiduri (GI; the Gilgameš corpus's form) |
-| `šanḫat` | `שַׁמְחַת` | ★ | Šamḫat, spelled Šanḫatu (GI; the Gilgameš corpus's form; unvocalized "joy of") |
+| `\{f\}šanḫat\|šanḫatu` | `שַׁמְחַת` | ★ | Šamḫat, spelled Šanḫatu (GI; the Gilgameš corpus's form; unvocalized "joy of") |
 | `šangaš` | `שַׁנְגַּשׁוּ` | | Šangašu (GI) |
 | `\{m\}ipizz` | `אִיפִּיזִּי` | | (GI) |
 | `\{uru\}itl` | `אִיתְלָה` | | Itla (GI) |
@@ -337,7 +337,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `(?<![א-ת])ו?(?:שבת\|ישבות\|וישבות\|שבתון)(?![א-ת])` | NEVER | Gen 2:2 (`לשבת` "to sit" is allowed: the prefix class here is `ו` only) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:דרור\|יובל\|היובל\|שמיטה\|שמטה)(?![א-ת])` | NEVER | Lev 25:10, Deut 15 (*parā tarnumar* = `שחרור`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:צדיק\|צדיקים\|הצדיק\|צדק\|צדקה)(?![א-ת])` | NEVER | Gen 18:23–25 (Appu's "Right" = `ישר`) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תבה\|תיבה\|תבת\|גמא\|זפת\|יאור\|היאור\|חמר)(?![א-ת])` | NEVER | Exod 2:3 (Zalpa's containers `ארגזים`, fat `שומן`) |
+| `(?<![א-ת])(?!כתבה(?![א-ת]))ו?(?:ש\|כש)?[בלהמכ]?(?:תבה\|תיבה\|תבת\|גמא\|זפת\|יאור\|היאור\|חמר)(?![א-ת])` | NEVER | Exod 2:3 (Zalpa's containers `ארגזים`, fat `שומן`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:קנה שמים\|קונה שמים\|קנה ארץ\|קונה ארץ\|קונה)(?![א-ת])` | NEVER | Gen 14:19, 22 (the name `אֶלְקוּנִירְשָׁא` is transliterated; its meaning is the note's) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:אשרה\|האשרה\|אשרת\|אשרות\|אשרים)(?![א-ת])` | NEVER | Asherah (Ašertu = `אַשֶּׁרְתּוּ`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:בעל\|הבעל\|בעלה\|בעלך\|בעלי\|בעלים\|בעלו)(?![א-ת])` | NEVER | Baal (the Storm-god = `אל הסערה`; a husband = `איש`) |
