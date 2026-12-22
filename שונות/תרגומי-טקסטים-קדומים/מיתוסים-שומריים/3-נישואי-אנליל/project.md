@@ -42,12 +42,12 @@ except where the Sumerian differs (listed).
 | 76 / 102 / 128 | *lugal-ĝu₁₀ sag₉-sag₉-ga ba-ra-mu-da-ab-dug₄* | `"מלכי – הנאה מכול! – בַּל דיבר עמי;` |
 | 77 / 103 / 129 | *Enlil-le sag₉-sag₉-ga ba-ra-mu-da-ab-dug₄* | `אנליל – הנאה מכול! – בַּל דיבר עמי."` |
 | 78 / 104 / 130 | *umuš-ĝa₂ i-ni-in-tar inim-ĝa₂ i-ni-in-sig₁₀-ge-am₃* | `"*את תבונתי – גזרתי; את דברי – ערכתי*;` |
-| 79 / 105 / 131 | *šag₄ sug₄-ge-da-ĝu₁₀ ba-e-de₃-si-in* | `*את הרחם שלי – כשיתרוקן – תמלא*;` |
+| 79 / 105 / 131 | *šag₄ sug₄-ge-da-ĝu₁₀ ba-e-de₃-si-in* | `*את רחמי – כשיתרוקן – תמלא*;` |
 | 80 / 106 / 132 | *Mullil u₃-mu-un (132: lugal) kur-kur-ra-ke₄ ĝa₂-a-ra ĝiš₃ ḫa-ma-an-dug₄* | `מוליל, אדון הארצות – אותי אכן בעל!` (132: `מלך הארצות`) |
 | 81 / 107 / 133 | *Mullil u₃-mu-un-zu i₃-me-a-gin₇ u₃ me-e (ĝe₂₆-e) ga-ša-an-zu-me-en* | `מוליל – כשם שאדונך הוא – כך גבירתך אני!"` |
 | 82 / 108 / 134 | *ud-da nin-ĝu₁₀-me-en NE.ŠE₃-zu šu-ĝu₁₀ ḫe₂-tag-ge* | `"אם גבירתי את – ב… שלך ידי תיגע!"` |
-| 83 / 109 / 135 | *a u₃-mu-un-zu a dadag-ga šag₄-ĝa₂ i₃-ĝal₂* | `"מי אדונך – מים צחים – ברחם שלי מצויים;` |
-| 84 / 110 / 136 | *a Suen-na a dadag-ga šag₄-ĝa₂ i₃-ĝal₂* | `מי סוּאֵן – מים צחים – ברחם שלי מצויים."` |
+| 83 / 109 / 135 | *a u₃-mu-un-zu a dadag-ga šag₄-ĝa₂ i₃-ĝal₂* | `"מי אדונך – מים צחים – ברחמי מצויים;` |
+| 84 / 110 / 136 | *a Suen-na a dadag-ga šag₄-ĝa₂ i₃-ĝal₂* | `מי סוּאֵן – מים צחים – ברחמי מצויים."` |
 | 85 / 111 / 137 | *a lugal-ĝu₁₀ an-še₃ ḫe₂-du a-ĝu₁₀ ki-še₃ ḫe₂-du* | `"מי מלכי – למעלה ילכו! מימיי – למטה ילכו!` |
 | 86 / 112 / 138 | *a-ĝu₁₀ a lugal-ĝa₂-gin₇ ki-še₃ ḫe₂-em-ma-du* | `מימיי – כמי מלכי – למטה ילכו!"` |
 | 87 / 113 / 139 | *Enlil-le nam lu₂ abul-la-ra* / *lu₂ id₂-kur-ra-gin₇* / *nam SI.LU.IGI-e* + *da-ga-na ba-nu₂* | `אנליל – בתור איש השער – בחדרו שכב;` / `אנליל – כאיש נהר־הארץ – בחדרו שכב;` / `אנליל – בתור סילואיגי – בחדרו שכב;` |
@@ -235,6 +235,73 @@ the refrain 45 = 47 = 49 `אכן בעל, אכן נשק!`.
   name" (V.27) – cf. Gen 17:15, 12:2.
 - **The bride becomes the grain**: Nisaba's daughter is made Ezina, "the life of Sumer" (A158), and receives writing,
   reckoning and surveying (A165–A167) – the gods as the functions of civilisation.
+
+## Review R1 (ENL, SUD)
+Independent reviewer, Round 10 run 2 (2026-12-22). Every `>` line read against the transliteration and ETCSL's lemmas
+(our own parse of the chains), then `lexmap ENL SUD ANG`, the repeated lines, the Hebrew, and the notes and intros for
+reserved words. `verify ENL` / `verify SUD`: 0 problems; `check_bible_quotes.py` on the touched files: 0.
+
+### Lines changed
+| Key | Brackets | Tense / mood / person | Omission | Wording / consistency | Total `>` lines |
+|---|---|---|---|---|---|
+| ENL | 2 (74, 100) | – | – | 9 (`רחמי` restored: 79, 83, 84, 105, 109, 110, 131, 135, 136) | 11 |
+| SUD | 9 (A1, A34, A77, A82, A149, A155, V.2, V.5, V.24) | 1 (A138) | – | 2 (A43, V.14) | 12 |
+
+Apparatus: the first section heading was written 4× (ENL) and 10× (SUD) – the copies removed; the ENL disguise table
+above (79/105/131, 83/109/135, 84/110/136) updated to `רחמי`; notes and intros cleaned of biblical idiom the source lacks
+(below).
+
+### Notable fixes
+- **ENL 74 = 100:** `– אליו [אומרת]` → `– [אליו אומרת]` – the stem *e-ne* is restored (only *-ra* survives): §6.8.
+- **ENL 79, 83–84 and copies:** `הרחם שלי` / `ברחם שלי` → `רחמי` / `ברחמי` – the coordinator licensed `רחם` by *šag₄*
+  (renderings §5.1: "never around the gate"); the gate passes it.
+- **SUD A1:** `[…] באמת` → `[… באמת]` – the restored part is the stem *zid* (the translator had it the wrong way round:
+  a restored stem brackets the word, a restored ending does not). The converse in **A34** (`[אני]` → `אני`, only *-me-en*
+  restored), **A77** (`[פנתה אליה]` → `פנתה אליה`: *de₂* survives), **A149** (`[בחנה התענג]`: *ḫi-li* survives, the end is
+  lost, not restored), **A155** (`[העניק]`: *rig₇* survives), **V.2** (`[שפע]`: *ĝal₂* survives; the bullet already said
+  so). **A82** `כ[דבר]` → `[כדבר]` (no bracket inside a word); **V.5** `[את יד]ה` → `[את ידה]`; **V.24** `בידך` →
+  `[בידך]` (*šu* restored).
+- **SUD A138:** `זנחה` → `זונחת` – *mu-un-da₁₃-da₁₃* is marû (narrative participle).
+- **SUD A43:** `במהירות` → `במהרה` – the `מהר` gate now reserves only `מוהר`. **A8** `כמו פרה` and **A124** `*מחצבים*` stay:
+  the gates still block `כפרה` (it reads `כַּפָּרָה` – kept on its own merits) and `עפרות` (`עפר` is *saḫar*'s; `מחצבים`
+  is natural Hebrew for ores).
+- **SUD V.14:** `את מקומה – יש לו` → `מקומה – מצוי` (*ki-ni i₃-ĝal₂*; *ĝal₂* `מצוי` as ENL 83).
+- **Notes and intros:** ENL header / 85 / intro `כופר לירח` (Ex 21:30's ransom) → `תחליפים לירח`; SUD header / intro
+  `בכבוד` (gated) → `בסבר פנים`, `המתנות המכפרות על עלבון` (Gen 32:21's `אֲכַפְּרָה פָנָיו`) → `המשיבות את העלבון` (= A67),
+  `תכשיט` → `אוצר` (= A42, A83); A9 `מחסר ישועה` → `אינו בודד`, `הזוג האלוהי` → `זוג האלים`; V.6 `המשיחה בשמן` →
+  `יציקת השמן על פניה`.
+
+### Rulings on the open decisions
+1. **ENL 78 / 104 / 130** – kept: 1st-person past in asterisks (Ninlil's own declaration leads into 79–81); the 3rd-person
+   reading stays in the bullet.
+2. **ENL 79** – kept (`תמלא`, asterisks).
+3. **ENL 28–29, 34** – kept (*-da-* of ability; *-en* 1st person); both alternatives stay in the bullets.
+4. **ENL 40 against 45–49, with ANG 32–40, 50–51, 65, 69, 109** – both kept. *na-* + ḫamṭu is affirmative by default
+   (`אכן` + past: ENL 45–49, ANG's trophy refrain and 50–51, 65, 69; SUD A45b); negative only where the context demands it:
+   ENL 40 (subject *lu₂* "anyone" in Enlil's speech, answering the girl's 30–31) and SUD A45a (the execution of A43's
+   prohibition). ENL 45's refrain is the narrator's proleptic announcement before 50–51 – said so in its note. *na-* +
+   marû: affirmative in narrative (ENL 13–14, ANG 109), prohibitive in speech (ENL 15–16, 70; ANG 88–89).
+5. **ENL 61–62** – kept (Enlil's epithet).
+6. **Gate notes** – `רחמי` restored (above). `אשר בו` / `אשר בה` (6, 10–12) kept: plain literary Hebrew, and the licensed
+   form would need niqqud (`שֶׁבָּהּ`).
+7. ***gu₃ de₂* order** – kept.
+8. **SUD *niĝ₂-de₂-a*** – kept `מתנות־הכלולות`.
+9. ***ušbar*** `חתן` / `חותנת` – kept (one root, by sense).
+10. ***luḫ* / *tu₅* both `רחץ`** – kept as a **split by sense**, recorded at SUD A82: *luḫ* (Akk. *mesû*) washes a thing
+    or a limb (the hands), *tu₅* (*ramāku*) bathes in water; Hebrew `רחץ` carries both (Gen 43:24; Lev 15:16), both are the
+    canon's, no cognate decides, and no text of this corpus uses both of one action.
+11. ***ab₂-za-za* / *alim* both `תאו`** – kept as a **split by sense**, recorded at SUD A108: *ab₂-za-za* is probably the
+    water buffalo from Meluḫḫa (the Curse of Agade's `תְּאוֹ`), *alim* the mountain bison (canon, Gudea, Šulgi, ANG 35,
+    58); no text has both. If the lead wants them apart folder-wide, `תאו־מים` for *ab₂-za-za* (Agade + SUD A108).
+12. **SUD A11 … V.21, A59, A137** – kept as drafted.
+13. ***ensi₂*** – kept `מושל`.
+14. **ENL's workarounds** – `רחמי` restored; `אשר בו/בה` kept (6 above).
+
+### Open points for the coordinator
+- **Gates:** `כפרה` "like a cow" and `עפרות` "ores" (*ḫa-šum*, SUD A124) are blocked; both are written naturally now
+  (`כמו פרה`, `*מחצבים*`), so no gate change is needed – reported for the record.
+- **Folder harmonization (optional):** *ab₂-za-za* `תאו־מים` (ruling 11).
+- The ENL Proposals bullet "*šag₄* (womb) `רחם` (`הרחם שלי` …)" is superseded by `רחמי` (the table above is updated).
 
 ## Parallels index
 
