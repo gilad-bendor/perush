@@ -6,7 +6,7 @@ filed under each row's first Bible reference. Only the key findings above `## Th
 ## Key findings
 - **No source, shared motifs.** None of the five myths is a source of a biblical passage; the contacts are motifs of a
   shared Near Eastern world, and the translation keeps them in the apparatus (the reserved words of `renderings.md` §4).
-- **The chaos battle (Lugal-e ↔ Ps 74:13–14, 89:10–11, 104:6–9; Job 38:8–11; Isa 27:1).** Ninurta kills the mountain's
+- **The chaos battle (Lugal-e ↔ Ps 74:13–14, 104:9; Job 38:10–11; Isa 27:1).** Ninurta kills the mountain's
   demon and piles its stones into a wall that turns the waters *to* the land (the Tigris flood) – the Bible's limit keeps
   the waters *from* it. The sun and moon fleeing the battle reverse Josh 10:12–13; the monster's birthday counted among
   the days of ruin answers Job 3:3. The stones' fates, cursed or blessed for their conduct, set beside Gen 3:14–19.
