@@ -19,6 +19,7 @@ Three passes done: (a) fidelity (every distinct gloss of the פירוק read as 
 - ***nir-√vid*** (3.5.1i–k) `נפטר מ־` (MW, for the ŚB: "get rid of"), not Hume's "disgusted" nor Śaṅkara's "know to the end". ***bālya*** `ילדות`. ***muni* / *mauna*** `מתבודד` / `התבודדות` (KU2 4.15b); silence in the note.
 - ***ātman*** in 3.2.13a `נפשו` (the trunk, or the space in the heart: note); 3.3.2h, a plain reflexive, `בתוך עצמה`.
 - ***bhū*** in *kva … abhavan* `היכן היו`, *kvāyaṃ tadā … bhavati* `היכן הוא אז`; `(אחרי המָוֶת)` is added once, 3.3.1g.
+- **3.3.1h** is outside the quotation: *iti* closes the question to the gandharva at 3.3.1g, so h already opens the question to Yājñavalkya (review R1).
 - **3.5.1l** is left in Yājñavalkya's mouth (no *iti*); Hume divides it between the two.
 
 ### The refrains
@@ -72,7 +73,7 @@ the Pārikṣitas `בני פָּארִיקְשִׁטָה` (AB 7–8); Uṣasta C
 - The world is a cloth, woven on a cloth (3.6). The questions have an edge, and the head pays for it.
 
 ## Key parallels (shared motifs, no contact)
-Eccl 12:7 (3.2.13a: each part returns to its place); Job 34:11 (3.2.13g: the deed comes back, but there somebody pays); Eccl 6:4 (3.2.12c: the name after death); Eccl 1:8 (3.2.5c: the unsatisfied eye); Exod 33:20 (3.4.2e: "you cannot see"); Ps 131:2 (3.5.1i: the child); Job 26:10 and Hesiod's Okeanos (3.3.2f: the encircling water);
+Eccl 12:7 (3.2.13a: each part returns to its place); Job 34:11 (3.2.13g: the deed comes back, but there somebody pays); Eccl 6:4 (3.2.12c: the stillborn child, who leaves not even a name); Eccl 1:8 (3.2.5c: the unsatisfied eye); Exod 33:20 (3.4.2e: "you cannot see"); Ps 131:2 (3.5.1i: the child); Job 26:10 and Hesiod's Okeanos (3.3.2f: the encircling water);
 Lev 13:48 (3.6.1b: warp and woof, a link through the Hebrew). Inside the corpus: RV 10.16.3 (3.2.13a), KSU 1.2 (3.1.5a), AB 8.21 (3.3.1g), 1.3.24 and 3.9.26 (3.6.1x).
 
 ## For the consistency pass
