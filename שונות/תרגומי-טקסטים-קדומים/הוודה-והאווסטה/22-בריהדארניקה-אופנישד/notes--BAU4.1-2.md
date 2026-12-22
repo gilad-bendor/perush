@@ -8,7 +8,7 @@ Three passes done: (a) fidelity (the פירוק read entry by entry, in place), 
 - ***yat* (4.1.2a) / *yad eva* (4.1.3a–4.1.7a):** `מה ש־` / `כל מה ש־`. ***enad* / *etad* (4.1.4k only):** `לו` / `לזה`.
 - ***mātṛmān pitṛmān ācāryavān*** literal, `מי שיש לו אם, שיש לו אב, שיש לו מורה`; *brūyāt* `יאמר` (Śaṅkara: the well-taught man). Hume's "might say that he had a mother" needs a middle voice, as he says himself: in the entry.
 - ***ekapād*** `בעל רגל אחת`; the four feet (Śaṅkara) in the note.
-- ***-tā*** (*prajñatā*, *priyatā* …) `היותו 'X'`, one form for all six, so that the question repeats the name.
+- ***-tā*** (*prajñatā*, *priyatā* …) `מה עושה אותו ל'X'`, one form for all six, so that the question repeats the name (review R2: the form of *X-tva*, `מה שעושה את X ל־X`, 1.2.1h, 1.3.22b); the abstract is in the note.
 - ***upāsīta*** + *iti* `יסגוד לו (איש) כ'X'` (TU 3.10). ***apyeti*** `נכנס אֶל` (KSU 3; 3.2.13).
 - ***kāmāya*** `למען` (as 2.4.5). ***yājayati*** `זובח בשביל` (AB 7–8).
 - ***prajñāyate*** `מכירים` (KSU 3): the pun with *prajñā* `בינה` is lost; in the note.
@@ -28,7 +28,7 @@ Three passes done: (a) fidelity (the פירוק read entry by entry, in place), 
 | *abravīt tu te tasyāyatanaṃ pratiṣṭhām* / *na me 'bravīt* | `אבל האם אמר לך מה מעונו ומה בסיסו?` / `לא אמר לי.` | 4.1.2e / f |
 | *ekapād vā etat samrāṭ* / *sa vai no brūhi yājñavalkya* | `בעל רגל אחת הוא, מלך עליון.` / `אמור אתה לנו, יָאגְ'נַוַלְקְיָה!` | 4.1.2g / h |
 | *X evāyatanam ākāśaḥ pratiṣṭhā Y ity enad upāsīta* | `X עצמו הוא מעונו, החלל בסיסו; יסגוד לו (איש) כ'Y'.` | 4.1.2i |
-| *kā Y-tā yājñavalkya* / *X eva samrāḍ iti hovāca* | `מהו היותו 'Y', יָאגְ'נַוַלְקְיָה?` / `"X עצמו, מלך עליון," אמר.` | 4.1.2j / k |
+| *kā Y-tā yājñavalkya* / *X eva samrāḍ iti hovāca* | `מה עושה אותו ל'Y', יָאגְ'נַוַלְקְיָה?` / `"X עצמו, מלך עליון," אמר.` | 4.1.2j / k |
 | *X vai samrāṭ paramaṃ brahma* / *nainaṃ X jahāti* | `X, מלך עליון, הוא הנֹּסַח העליון.` / `X אינו עוזב אותו;` | 4.1.2n / o |
 | *sarvāṇy enaṃ bhūtāny abhikṣaranti* / *devo bhūtvā devān apyeti* / *ya evaṃ vidvān etad upāste* | `כל היצורים זורמים אליו;` / `הוא נעשה אֵל, ונכנס אֶל האֵלִים –` / `מי שיודע כך וסוגד לזה.` | 4.1.2p / q / r |
 | *hastyṛṣabhaṃ sahasraṃ dadāmi* | `אלף (פרות), עם פר כפיל, אני נותן,` | 4.1.2s |
@@ -40,12 +40,12 @@ Three passes done: (a) fidelity (the פירוק read entry by entry, in place), 
 Names: Jitvan Śailini `גִ'יטְוַן שַׁיְלִינִי`; Udaṅka Śaulbāyana `אוּדַנְקָה שָׁאוּלְבָּאיַנָה`; Barku Vārṣṇa `בַּרְקוּ וָארְשְׁנָה`; Gardabhīvipīta Bhāradvāja `גַּרְדַבְּהִיוִיפִּיטָה בְּהָארַדְוָאגַ'ה`; Satyakāma Jābāla `סַטְיַקָאמָה גָ'אבָּאלָה` (again 6.3.11–12); the Videhas `בני וִידֵהָה`.
 
 ## Base slips
-- 4.1.1d, 4.1.2m `saṃrāḍ`, `saṃrāṭ` for *samrāḍ*, *samrāṭ*; 4.1.2m `vyākhyānānīṣṭaṃ` run together; 4.1.6k `abhi hāryati` for *abhihāryate* (Śaṅkara): all noted in an entry. Not noted: 4.1.3v `vaidehah`, 4.1.6h `yājñāvalkya`.
+- 4.1.1d, 4.1.2m `saṃrāḍ`, `saṃrāṭ` for *samrāḍ*, *samrāṭ*; 4.1.2m `vyākhyānānīṣṭaṃ` run together; 4.1.6k `abhi hāryati` for *abhihāryate* (Śaṅkara, TITUS Kāṇva): all noted in an entry. Not noted: 4.1.3v `vaidehah`, 4.1.6h `yājñāvalkya`.
 - 4.2.4b `dakṣiṇe` (pronominal plural) against *dakṣiṇāḥ* in DCS and TITUS: same sense, noted.
 - DCS tags in this key: every imperfect and aorist is only "Past"; the פירוק says which (`abravīt`, `amanyata`; `acārīḥ`, `adrākṣīḥ`, `adrākṣam`). *sa* in 4.1.6l is parsed as the prefix *sa-*; it is the pronoun.
 
 ## Open readings
-- 4.1.2d *iti*: Śailini's thought (Hume) or Yājñavalkya's reason (ours). 4.1.3p: one goes into danger to live (Śaṅkara), or fears because one loves life (Hume); the Hebrew leaves both. 4.1.6l *sa ānandaḥ*: "that" or "he", the son (Hume). 4.1.6k: DCS derives the verb from *abhi-√hary* "desire".
+- 4.1.2d *iti*: Śailini's thought (Hume) or Yājñavalkya's reason (ours). 4.1.3p: one goes into danger to live (Śaṅkara), or fears because one loves life (Hume); the Hebrew leaves both. 4.1.6l *sa ānandaḥ*: "that" or "he", the son (Hume). 4.1.6k: DCS derives the verb from *abhi-√hary* "desire", and that is the Mādhyandina reading.
 - 4.1.1c TITUS divides *aṇvantāni iti* (neuter); no change in sense.
 
 ## The text on its own terms
