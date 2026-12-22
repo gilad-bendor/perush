@@ -3,7 +3,7 @@
 The parent first creates the child's branch (`python3 -I tools/branches.py new-child <child branch>`, guidelines §5.1b),
 then fills in the `<…>` fields and passes the text below as the `prompt` of `create_session`, with
 `source_url: https://github.com/gilad-bendor/perush`, `source_revision: <the child's branch>` (without them the child
-has no checkout; Round 4, which began on `main`, uses `main`), `model: claude-opus-5-5` (or a cheaper model when the
+has no checkout; Round 4, which began on `main`, uses `main`), no `model` (it is inherited from the parent; or `sonnet` when the
 parent judges it good enough for a mechanical task, §5.1c; the effort is inherited: "high"), and a `title` that starts
 with the child's place in the hierarchy: `Round<N>/Run<M>: <short name>` for a run, `Round<N>/Run<M>/Sub<K>: <task>`
 for a sub-session of a run. For a sub-session, adapt the first lines (its task instead of the plan row), its branch

@@ -265,15 +265,15 @@ claude-code-remote MCP); a child has the full tool set, its own sub-agents (nest
 its parent and re-title itself (the smoke test of 2026-10-23, `history.md`).
 - **The parent** (the session the user started; title `Round<N>: <what>`):
   1. at its start: `../../claude/quota-related-instructions.ts`, then `branches.py start-round <N>` (resuming:
-     `branches.py checkout translation-round-<N>`);
+     `branches.py checkout translation-round-<N>`), then **the watchdog** (below);
   2. before each child: **the gate** (§5.1). In range A one child at a time; in range B up to `agents` children at
      once - runs in different corpora that share no open renderings - or fewer children with a larger share each;
   3. `branches.py new-child translation-round-<N>-run-<M>`, then `create_session` with `source_url:
      https://github.com/gilad-bendor/perush`, `source_revision: <the child's branch>` (**without them the child has no
-     checkout**), `model`, a title `Round<N>/Run<M>: <texts>`, and the prompt built from
+     checkout**), no `model` (it is inherited: "Model and effort" below), a title `Round<N>/Run<M>: <texts>`, and the prompt built from
      [`reports/child-prompt-template.md`](reports/child-prompt-template.md) (report path, branches, agents share);
-  4. **end the turn with a wake-up scheduled - always**: a safety-net `send_later` about 60 minutes ahead inside a
-     range, at the next range's start outside one. Never wait in a script (a foreground command stops at 10 minutes,
+  4. **end the turn with a wake-up ahead - always**: the watchdog's tasks are that wake-up, inside a range and at the
+     next one's start; a `send_later` is only for an earlier check, never the only wake-up. Never wait in a script (a foreground command stops at 10 minutes,
      a background one at 2 hours, a VM reboot kills both; messages and scheduled wake-ups survive);
   5. on each wake-up (a child's `RUN DONE` / `RUN PAUSED` / `RUN STOPPED` / `BLOCKED:` message, a check-in, or a notice
      that a child's turn failed): `branches.py sync`; `python3 -I tools/child_report.py reports/round-<N>/run-<M>.md`;
@@ -287,30 +287,46 @@ its parent and re-title itself (the smoke test of 2026-10-23, `history.md`).
      message to the user: the results, `questions-for-user.md`, and the next round's session (step 7);
   7. **then it launches the next round** (the user, 2026-11-03: "once that is done – launch a new session for the next
      round, and so on"): only after the squash commit is on `main`, `create_session` with `source_url:
-     https://github.com/gilad-bendor/perush`, `source_revision: main`, `model: claude-opus-5-5`, the title
+     https://github.com/gilad-bendor/perush`, `source_revision: main`, no `model` (inherited), the title
      `Round<N+1>: <what>` and the prompt `ancient-translations: orchestrate Round <N+1>` (the new session reads its
      plan from `main`: `curated-translation-candidates.md` for Rounds 6–7, `translation-program.md` for Rounds 8–27).
-     The new session is a top session: it starts its branch at once (`start-round`), prepares, and waits for the next
-     range with its own `send_later` (§5.1) – the chain never works outside the ranges. It runs only what the user
+     Before launching it, delete this round's watchdog tasks. The new session is a top session: it starts its branch at
+     once (`start-round`), creates its own watchdog, prepares, and waits for the next range (§5.1) – the chain never works outside the ranges. It runs only what the user
      has approved: a run whose plan waits for the user's approval (a very long text, an open question in
      `reports/program-2026-11--for-approval.md`) is skipped and listed in its `questions-for-user.md`, and the round
      goes on with the rest. **The chain stops** (no new session; the message to the user says why) when there is no
      next round in the plans, when no run of the next round is approved, or when the user has said to stop.
+- **The watchdog: repeating wake-ups that survive a limit** (the user, 2026-12-22). A limit stops the whole account, and
+  a one-time wake-up (`send_later`) that fires during it is lost: its turn fails, and it never fires again. So on
+  2026-12-21 every session's safety net was spent at 01:00–01:32 UTC, the limit reset at 03:00, and nothing woke anyone
+  for the range's last four hours. A **repeating** task is not used up by a failed firing: the next one comes an hour later.
+  - The top session (the round's parent; or a session the user started for a single run) creates three tasks at its
+    start, with `create_trigger` (no `persistent_session_id`: they wake this session), all named `Round<N> watchdog`:
+    `CRON_TZ=Asia/Jerusalem 25 15-23 * * 5` and `CRON_TZ=Asia/Jerusalem 25 0-16 * * 6` (range A), and
+    `CRON_TZ=Asia/Jerusalem 25 0-9 * * 1` (range B). They cover the ranges of the whole year; the gate decides at each
+    firing. For work the user allows outside the ranges: one more task, `25 * * * *`, deleted when that work ends.
+  - The prompt says: run the gate; on `WAIT`, end the turn; on `GO`, do step 5 for every child – **resume each one whose
+    turn failed on a limit** (`list_sessions` with `children: true`: `failed`, or idle without a report), up to `agents`,
+    and start the next run if a slot is free; if all work normally, end the turn in one line, with no commit.
+  - Children create no watchdog: the parent's covers them. A child's own `send_later` stays a convenience.
+  - **Delete the tasks** (`list_triggers`, by name; `delete_trigger`) when the round is done, and before the next round's
+    session is launched. A session that takes over a round from another one first deletes the old session's.
 - **Pausing and resuming - the parent holds the slots.** A gate's `WAIT`:
-  - **inside the same range** (a 5-hour reset): the session schedules its own `send_later` at the printed time;
+  - **inside the same range** (a 5-hour reset): the session schedules its own `send_later` a few minutes after the printed time;
   - **into another range**: a child pushes, sends its parent `RUN PAUSED – <title> – resume at <time> – <what is
     next>`, and ends its turn **without** a wake-up of its own - the next range may allow fewer agents (three runs
     paused at the end of range B, but range A allows one). The parent, woken at the range's start, runs the gate and
     resumes up to `agents` children with `send_message` (`RESUME – run the gate, then go on`), the most advanced run
-    first. The top session (the parent; or a session the user started for a single run) schedules its own
-    `send_later` at the next range's start;
-  - a child whose turn failed on a limit is resumed by the parent in the next range like a paused one.
+    first. The top session is woken in the next range by its watchdog;
+  - a child whose turn failed on a limit is resumed by the parent at the watchdog's first `GO` after the reset – in the
+    same range if there is time left in it.
 - **Titles show the place in the hierarchy** (the user, 2026-10-23): `Round4: <what>`, `Round4/Run2: <texts>`,
   `Round4/Run2/Sub1: <task>`; on finishing, `Done` becomes the last path segment (`set_session_title`):
   `Round4/Run3/Done: <texts>`, `Round4/Done: <what>`, `Round4/Run2/Sub1/Done: <task>`.
-- **Model and effort** (the user, 2026-10-23): sessions run **Opus 5.5 at "high" effort** – pass `model: claude-opus-5-5`
-  to `create_session` (the effort is inherited from the environment: "high"). A parent may choose a cheaper model when
-  it judges it good enough – e.g. Sonnet 5.5 for mechanical work (applying a decided table, downloading and converting
+- **Model and effort** (the user, 2026-10-23; revised 2026-12-22): sessions run on **Opus at "high" effort, in the version
+  the user started the round with**: leave `model` out of `create_session` and of a sub-agent, and it is inherited (the
+  effort too, from the environment). Never write a version number into a prompt or these files. A parent may choose a
+  cheaper model when it judges it good enough – `model: sonnet`, the family name, for mechanical work (applying a decided table, downloading and converting
   sources, a survey) – and says so in the child's prompt and its own report. The same for a sub-agent's `model`;
   translation itself (drafting, review passes) stays on Opus.
 - **Any session may launch a sub-session instead of a sub-agent** when the task is heavy enough (a whole text, a whole
