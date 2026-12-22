@@ -59,8 +59,8 @@
 
 ### 13.3c
 `dąhištą aršuuacastəmą aiβiiāmatəmą ašxrāxᵛanutəmą`
-> הנבונים ביותר, ישרי הדיבור ביותר, *רבי הכוח ביותר*, *המעוררים ביותר*;
-- **פירוק:** `dąhištą` – dąhišta- "הנבון ביותר" (superl.; = ודית dáṃsiṣṭha-), acc. pl. ("הנבונים ביותר"); `aršuuacastəmą` – arš.vacastəma- "שדיבורו הישר ביותר" (superl.), acc. pl. ("ישרי הדיבור ביותר"); `aiβiiāmatəmą` – aiβiiāmatəma- "רב הכוח ביותר" (superl. של aiβiiāma-, 26.3b; ברתולומה: "der allerstärkste"), acc. pl. ("*רבי הכוח ביותר*"); `ašxrāxᵛanutəmą` – aš.xrāxᵛanutəma- "המעורר ביותר" (superl.; ברתולומה: "der am allermeisten antreibende, anregende"), acc. pl. ("*המעוררים ביותר*").
+> הנבונים ביותר, ישרי הדיבור ביותר, *רבי העוצמה ביותר*, *המעוררים ביותר*;
+- **פירוק:** `dąhištą` – dąhišta- "הנבון ביותר" (superl.; = ודית dáṃsiṣṭha-), acc. pl. ("הנבונים ביותר"); `aršuuacastəmą` – arš.vacastəma- "שדיבורו הישר ביותר" (superl.), acc. pl. ("ישרי הדיבור ביותר"); `aiβiiāmatəmą` – aiβiiāmatəma- "רב העוצמה ביותר" (superl. של aiβiiāma-, 26.3b; ברתולומה: "der allerstärkste"), acc. pl. ("*רבי העוצמה ביותר*"); `ašxrāxᵛanutəmą` – aš.xrāxᵛanutəma- "המעורר ביותר" (superl.; ברתולומה: "der am allermeisten antreibende, anregende"), acc. pl. ("*המעוררים ביותר*").
 
 ### 13.3d
 `mazištą amą āmruiiē daēnaiiā̊ māzdaiiasnōiš aϑaurunąscā raϑaēštā̊scā vāstriiąscā fṣ̌uiiaṇtō`

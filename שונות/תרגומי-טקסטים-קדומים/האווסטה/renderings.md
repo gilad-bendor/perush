@@ -608,6 +608,15 @@ these stay in the apparatus. **Never:** `אמן`, `הללויה`, the root הל�
   (stanzas, 57.8) / `חישול הדיבור` (58.8); *ā-mrū-* `קבע בדיבורו` (13) / `קורא בדיבור` (68.21); *aojišta* `החזק ביותר` beside *aojah* `עוז`;
   Y 57.10h quotes Y 34.8b, whose `החזק` stands. In the notes Bartholomae is `ברתולומה`.
 
+### 13.10 The consistency pass (C1; 71 lines; 2026-12-22)
+- **Unified:** *səuuišta* `החזק ביותר` (projects 1–3 bind); *vaŋhō* / *aṣ̌ō* + abl. `הטוב יותר מן הטוב` / `הרע יותר מן הרע`; *yaētuštəma* `הזריז
+  מכול`; *jaγmūštəma* `שהגיע יותר מכול`; *sasti* `הוראה`; *ziiāni* `נזק`; *friϑa* `מפויס`; *gam-* `בא`; *nā* indef. `איש`; *pascaēta* `אחר כך`;
+  *aδa* `ואז`.
+- **Mood, one practice:** the optative of a wish has `נא`; the 3rd person imperative has none (*astū* `תהיה`: Y 15 / 56 / 63 / 65 `ההקשבה תהיה
+  כאן` – the rule of 2026-12-19, guidelines §6.7), nor has the subjunctive; *mā* is `אל` alone.
+- **Splits kept:** *pauruuatāt* `בכורה` (57.20) / `החלק הראשון`; *haxš-* `הוליך` / `ליווה`; *gav-* `בהמה` (71.9, with fish and birds) / `פרה`;
+  *jan-* `הרג` / `הכה`; *srauuah* `דברים` / `שֵׁם`; one Hebrew for several lemmas: `חלק` (*baγa, bāga, draonah*), `מתת`, `אשה`, `מזון`.
+
 ## 12. Cross-corpus choices for the lead (Avestan words whose Vedic cognate the cousin corpus has not rendered yet)
 Each pair below gets one Hebrew under the cousin-language rule; this corpus's choice is given, for the lead to align
 with Round 7 run 1 (the Rigveda, Book 7) at the finalization:
@@ -634,3 +643,11 @@ loanword rule gives `דָּת` to *dāta*); *ahura* / *ásura*; *zaotar* / *hót
 - *vīra* / *vīrá* `גִּבּוֹר` – settled by the lead (2026-11-13): the cognate pair keeps the Hebrew (principle 3 of
   2026-10-30), and *taxma* moves to `אַמִּיץ` (Y 43.4a `לאמיץ`). Changed: Y 31.15c `ולגיבורים`, 45.9d `ואת הגיבורים`, the
   note at 45.9d.
+
+**2026-12-22 (Round 10 run 7), for the lead:** (a) inside this corpus: *səuuišta* `הכביר ביותר` (28.5b, 33.11a and the Young Avestan lines)
+since *sūra* is `כביר`; 34.8a *iϑiiejah* `אבדון` → `סכנה`; 44.15e *vananā* `ניצחון` → `הבסה`; 32.14c *dūraoša* transliterated beside `מרחיק
+הכיליון`. (b) Avestan / Vedic pairs that differ: *aojah* `עוז` / *ójas* `חוסן`; *uγra* `חזק`, *auruua* `עז` / *ugrá* `עז`; *sūra* `כביר` / *śū́ra*
+`גיבור`; *ama* `עוצמה` / *áma* `אימה`; *vərəϑrajan* `הורג החוסם` / *vr̥trahán* `הורג־ורטרה`; *zaotar* `מנסך` / *hótar* `כוהן־הקריאה` (kept
+2026-11-13); *xšaϑra* `מלכות` / *kṣatrá* `שלטון`; *mada* `שיכרון` / *máda* `התבסמות`; *vadar* `כלי המלחמה` / *vádhar* `כלי־ההרג`; *t̰baēšah*
+`איבה` / *dvéṣas* `שנאה`; *srauuah* / *śrávas* `תהילה`; *vaiiu* `וָיוּ` / *vāyú* `הרוח`; *xšaēta* `מאיר` / Vd 2.20 `הזוהר`; Haoma / Soma, Miϑra /
+Mitra: each its own name. (c) Run 6's *asu* `חיוּת`: Av. *ahu* stays `קיום` (*uštāna* has `חיות`).

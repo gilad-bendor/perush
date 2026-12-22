@@ -108,8 +108,8 @@
 
 ### 55.4a
 `vīspəm aṣ̌auuanəm aiia ratufrita huuāuuaiiaŋhəm jasəṇtəm paiti.barāhi humatāišca hūxtāišca huuarštāišca`
-> את כל נאמן הסדר, הבא, *מפייס למען עצמו*, בריצוי הזה של המכריעים, תביא נא (אליך) במחשבות טובות ובדיבורים טובים ובמעשים טובים.
-- **פירוק:** `vīspəm` – vīspa-, acc. sg. ("את כל"); `aṣ̌auuanəm` – aṣ̌auuan-, acc. sg. ("נאמן הסדר"); `aiia` – a- "זה", instr. sg. f. ("הזה"); `ratufrita` – ratu.friti- "ריצוי המכריעים", instr. sg. ("בריצוי … של המכריעים"); `huuāuuaiiaŋhəm` – huuāuuaiiah- "המפייס למען עצמו"? (xᵛa- + auuaiiā- "פיוס", 68.1), acc. sg. ("*מפייס למען עצמו*"); `jasəṇtəm` – gam- "לבוא", part. pres. acc. sg. ("הבא"); `paiti.barāhi` – paiti-bar- "להביא אל", pres. subj. 2sg. ("תביא נא"); `humatāišca` – humata- "מחשבה טובה", instr. pl. + -ca ("במחשבות טובות"); `hūxtāišca` – hūxta- "דיבור טוב", instr. pl. + -ca ("ובדיבורים טובים"); `huuarštāišca` – huuaršta- "מעשה טוב", instr. pl. + -ca ("ובמעשים טובים").
+> את כל נאמן הסדר, הבא, *מפייס למען עצמו*, בריצוי הזה של המכריעים, תביא (אליך) במחשבות טובות ובדיבורים טובים ובמעשים טובים.
+- **פירוק:** `vīspəm` – vīspa-, acc. sg. ("את כל"); `aṣ̌auuanəm` – aṣ̌auuan-, acc. sg. ("נאמן הסדר"); `aiia` – a- "זה", instr. sg. f. ("הזה"); `ratufrita` – ratu.friti- "ריצוי המכריעים", instr. sg. ("בריצוי … של המכריעים"); `huuāuuaiiaŋhəm` – huuāuuaiiah- "המפייס למען עצמו"? (xᵛa- + auuaiiā- "פיוס", 68.1), acc. sg. ("*מפייס למען עצמו*"); `jasəṇtəm` – gam- "לבוא", part. pres. acc. sg. ("הבא"); `paiti.barāhi` – paiti-bar- "להביא אל", pres. subj. 2sg. ("תביא"); `humatāišca` – humata- "מחשבה טובה", instr. pl. + -ca ("במחשבות טובות"); `hūxtāišca` – hūxta- "דיבור טוב", instr. pl. + -ca ("ובדיבורים טובים"); `huuarštāišca` – huuaršta- "מעשה טוב", instr. pl. + -ca ("ובמעשים טובים").
 - **הערות:** רייכלט: "may'st thou receive every faithful man who comes begging pardon with this prayer"; וכן ברתולומה, "Abbitte für sich leistend". אל מי הפנייה ("תביא") לא נאמר: אולי אל כל שבח ושבח, או אל אהורה מזדה.
 
 ### 55.5a
