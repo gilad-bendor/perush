@@ -202,7 +202,7 @@
 ### 1:35
 `{m}urḫi-{d}IM-upa[n DUMU-a]n Š[EŠ-ŠU d]atta`
 > את אוּרְחִי־תֶּשּׁוּבּ, [בן] אחיו, לקח,
-- **פירוק:** `{m}urḫi-{d}IM-upa[n]` ("את אוּרְחִי־תֶּשּׁוּבּ") [היתר שם: אֵל הַסְּעָרָה – {d}IM is part of the name Urḫi-Teššub, not the Storm-god]; `[DUMU-a]n Š[EŠ-ŠU]` ("[בן] אחיו"); `[d]atta` – dā- "take", pret. ("לקח").
+- **פירוק:** `{m}urḫi-{d}IM-upa[n]` ("את אוּרְחִי־תֶּשּׁוּבּ"); `[DUMU-a]n Š[EŠ-ŠU]` ("[בן] אחיו"); `[d]atta` – dā- "take", pret. ("לקח").
 - **נוסחים:** HP 1:65 (גוף ראשון): `ואת אוּרְחִי־תֶּשּׁוּבּ, בן אחי, לקחתי,`.
 
 ### 1:36
@@ -554,7 +554,7 @@
 ### 1:102
 `nu=šši=kan PANI {m}urḫi-{d}10-up kwit U[N-naš] andan memier`
 > ומה שעליו לפני אוּרְחִי־תֶּשּׁוּבּ בקרב בני האדם אמרו:
-- **פירוק:** `nu=šši=kan` ("ו… עליו"); `PANI {m}urḫi-{d}10-up` – Akk. *pāni* "before, under" ("לפני אוּרְחִי־תֶּשּׁוּבּ") [היתר שם: אֵל הַסְּעָרָה – {d}10 is part of the name Urḫi-Teššub, not the Storm-god]; `kwit` ("מה ש"); `U[N-naš] andan` ("בקרב בני האדם"); `memier` – memai-, pret. 3pl ("אמרו").
+- **פירוק:** `nu=šši=kan` ("ו… עליו"); `PANI {m}urḫi-{d}10-up` – Akk. *pāni* "before, under" ("לפני אוּרְחִי־תֶּשּׁוּבּ"); `kwit` ("מה ש"); `U[N-naš] andan` ("בקרב בני האדם"); `memier` – memai-, pret. 3pl ("אמרו").
 
 ### 1:103
 `maninkuwantaš=wa [ ... ]`
