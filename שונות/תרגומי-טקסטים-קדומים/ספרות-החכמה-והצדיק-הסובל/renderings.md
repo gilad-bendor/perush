@@ -403,3 +403,5 @@ epithet; *qablu* `קרב` beside *qerbu* (vocalized); *emēdu* by sense (`השי
 `אפרוח` (Etana), *surdû* `נֵץ`, *dayyān kitti* `דיין האמת`, *ṣabābu* `הניף` (not `רחף`). Jiménez's "master of flies"
 (SP 19) is not Baal-zebub: *bēl arni* … *lāʾiṭ zubbī* (a false echo of the English, corrected).
 2026-11-15 harmonization (after Round 8) (`../reports/round-8/harmonization-batch-B.md`): *perʾu* = `חֹטֶר` (Gilgameš I 133, V 94, 170; `צֶאֱצָא` is *bukru*'s): PM 38 `יפריחו את חוטריו`.
+
+**2026-12-22 harmonization (after Round 10):** *nīru* `עול` and *abšānu* `מוטה` as in Enūma eliš, Atra-ḫasīs and everywhere else (the Theodicy had them the other way round): Th 74, 176 (*sarmāʾu* = *nīru* by the ancient commentary), 240; Sum. *ten* of the heart `צינן` (was `שיכך`): SU 274, 275.

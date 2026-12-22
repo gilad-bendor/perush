@@ -202,7 +202,7 @@ Words and formulas used in this text only (the shared ones are in `../renderings
 | *{ĝiš}u₃-šub zid nam tar-ra* | `מַלְבֵּן־הָאֱמֶת שֶׁגּוֹרָלוֹ נִגְזַר` | divergence ↔ שמות א:יד; ה:ז; תהלים פא:ז | After `לְבֵנַת־הָאֱמֶת` and `הַלְּבֵנָה שֶׁגּוֹרָלָהּ נִגְזַר` (run 1). | A.xviii.10 |
 | *saĝ il₂ … ĝen* | `ראש נשוא – הלך` | | `בראש` avoided (ברא). | A.xviii.12 |
 | Lugal-kurdub; Ig-alim; *diĝir-ra-ni*; *šu mu-da-ĝal₂-ĝal₂* | `לוּגַל־קוּרְדוּבּ`; `אִיג־אַלִים`; `אֵלוֹ`; `יד – עִמּוֹ – נתונה` | equivalent ↔ ישעיהו נב:יב; תהלים עג:כג | | A.xviii.13–16 |
-| *a sa-ga … ak*; drums *a-dab₆ si-im a₂-la₂*; *du₁₂* | `מים נאים עשה`; `אַדַבּ`, `סִים`, `אַלָּה`; `ניגן` (`מנגנים`) | equivalent ↔ עזרא ג:י | *si-im* = `סִים` (not `שם`). | A.xviii.17–18 |
+| *a sa-ga … ak*; drums *a-dab₆ si-im a₂-la₂*; *du₁₂* | `מים נאים עשה`; `אַדַבּ`, `תוף־השֶׁם`, `תוף־האָלָה` (until 2026-12-22 `סִים`, `אַלָּה`); `ניגן` (`מנגנים`) | equivalent ↔ עזרא ג:י | *si-im* = `סִים` (not `שם`). | A.xviii.17–18 |
 | *saĝ … du₈* | `סָךְ` | equivalent; divergence ↔ שמות מ:ט; בראשית לא:יג | By sense; `משח` kept free. Open decision 5. | A.xviii.19; xix.7 |
 | *lal₃ i₃-nun i₃-ḫe-nun*; *al … tag* | `דבש, חמאה ושמן־השובע`; `במעדר … נגע` | divergence ↔ ויקרא ב:יא | *i₃-ḫe-nun* as creation project 2 (`שמן השובע`). | A.xviii.20; xxii.5 |
 | *šembulug*; *ŠIM×PI*; *ḫa-šu-ur₂*; *ĝiš ḫi-a*; *aḫ-še₃ ak* | `בּוּלוּג?`; `בושם?`; `חָשׁוּר`; `עצים מעורבים`; `לרוק עשה` | | *aḫ* = `רוק` (run 2). | A.xviii.21–22; xix.6; xxii.3 |
@@ -318,7 +318,7 @@ Words and formulas used in this text only (the shared ones are in `../renderings
 | *ne-saĝ*; *kur ĝeštin biz-biz-ze₂* | `*ראשית*`; `הר המטפטף יין` | equivalent ↔ דברים יח:ד; יואל ד:יח; עמוס ט:יג | | A.xxviii.10–11, 24 |
 | *e₂-lunga₃*; *a-u₃* | `בית־הַשֵּׁכָר`; `גאות המים` | divergence ↔ יחזקאל מז:ה; יואל ד:יח | | A.xxviii.12–13 |
 | *e₂ niĝ₂-gur₁₁ … za kug nagga*; *e₂ gigir* | `בית־הרכוש … אבנים, כסף ובדיל`; `בית־המרכבה` | equivalent ↔ מלכים א ז:נא; divergence ↔ מלכים ב כג:יא | | A.xxviii.14–15 |
-| *a-ga balaĝ*; *kisal … šudu₃ kug si-im a₂-la₂* | `החדר האחורי של הבָּלַג`; `חצרו – ברכה טהורה, סִים ואַלָּה` | equivalent ↔ תהלים ק:ד | | A.xxviii.17–18 |
+| *a-ga balaĝ*; *kisal … šudu₃ kug si-im a₂-la₂* | `החדר האחורי של הבָּלַג`; `חצרו – ברכה טהורה, תוף־שֶׁם ותוף־אָלָה` | equivalent ↔ תהלים ק:ד | | A.xxviii.17–18 |
 | *ḫur-saĝ ul nun-ne₂-eš₂ nu₂*; *kun an-na ur₃-še₃* | `הררים בגיל, השוכבים בנסיכות`; `מדרגות השמים … אל הגג` | equivalent ↔ בראשית כח:יב; divergence ↔ שמות כ:כב | | A.xxviii.19–22 |
 | {ĝiš}*kiri₆ gig₂ edin* | `הגן השחור שבערבה` | equivalent ↔ תהלים צב:יד | *sig₉* of the garden kept `תקע` (`התקוע`). | A.xxviii.23 |
 | *na 7 … dab₆*; *niĝ₂ lugal-bi-da šag₄ kuš₂-kuš₂* | `שבע האבנים … המקיפות`; `דברים שעם מלכם – את הלב – יגעים ויגעים` | equivalent ↔ יהושע כד:כז; משלי ט:א | A.xxii.13's idiom. | A.xxix.1–2 |
@@ -417,7 +417,7 @@ Words and formulas used in this text only (the shared ones are in `../renderings
 | *sipad anše*; *sipad maš₂-lulim*; *maš₂-lulim*; *ud₅*; *ud₅ ga naĝ* | `רועה החמורים`; `רועה האַיָּלוֹת`; `אַיָּלָה`; `עז`; `העז שחָלָב שותים ממנה` | equivalent ↔ דברי הימים א כז:ל; תהלים כט:ט | | B.x.1, 4, 7 |
 | *i₃*; *gara₂*; *ḫi*; *ga*; *muš … tum₂* (*nu-*) | `שמן`; `שמנת`; `ערבב`; `חָלָב`; `לא לחדול` | | *i₃* = ghee (lament §9.3). | B.x.3, 6 |
 | *ama {d}nin-ĝir₂-su-ka* | `אמו של נינגירסו` | absent | The hind as Ninĝirsu's mother (Ninḫursaĝa?): note only. | B.x.5 |
-| *tigi*; *al-ĝar*; *mi-ri₂-tum*; *nar*; *nam-nar*; *balaĝ*; *si-im*, *a₂-la₂* | `תִּגִי`; `אַלְגַּר`; `מִירִיתוּם`; `זַמָּר` (vocalized `הַזַּמָּר`); `הנגינה`; `בָּלַג`; `סִים`, `אַלָּה` | equivalent ↔ דברי הימים א טו:טז; כה:ו; ב ה:יג | *nar* from E&Nḫ 27; *nam-nar* from E&Nm 64. Ušumgal-kalama is "the musician" in x 14 and "the *balaĝ*" in xv 21 (= A.vi.24). | B.x.9–14; xi.1; xv.20–21 |
+| *tigi*; *al-ĝar*; *mi-ri₂-tum*; *nar*; *nam-nar*; *balaĝ*; *si-im*, *a₂-la₂* | `תִּגִי`; `אַלְגַּר`; `מִירִיתוּם`; `זַמָּר` (vocalized `הַזַּמָּר`); `הנגינה`; `בָּלַג`; `תוף־השֶׁם`, `תוף־האָלָה` (until 2026-12-22 `סִים`, `אַלָּה`) | equivalent ↔ דברי הימים א טו:טז; כה:ו; ב ה:יג | *nar* from E&Nḫ 27; *nam-nar* from E&Nm 64. Ušumgal-kalama is "the musician" in x 14 and "the *balaĝ*" in xv 21 (= A.vi.24). | B.x.9–14; xi.1; xv.20–21 |
 | *ĝeštug* (*ur-saĝ ĝeštug-a*) | `לגיבור בעל הבינה` | | *ĝeštug₂* = `בינה` (A1). ETCSL "with an ear for music". | B.x.12 |
 | *ḫuĝ* (transitive) | `הֵנִיחַ` (`לְהָנִיחַ`, vocalized) | cognate via Akk. *nâḫu* ~ נוח; equivalent ↔ שמואל א טז:כג | Intransitive *ḫuĝ* stays `נח` (A1, A3). | B.x.16 |
 | *šag₄ … bar* | `הלב … החוץ` | | "Inside and outside", the whole person. | B.x.16 |
@@ -507,3 +507,5 @@ Words and formulas used in this text only (the shared ones are in `../renderings
 | *za₃-mi₂ eĝer-bi* | `אחרית התהילה שלו.` | equivalent ↔ תהלים עב:כ; איוב לא:מ; ירמיהו נא:סד | The colophon as A.xxx.16, without A's copula (B has no *-im*; open decision B3.7). | B.xxiv.17 |
 
 2026-10-21 harmonization (the lead's cross-corpus decisions; corpus `../renderings.md` §9.8): *šu-ur₂-men* `שׁוּרְמֵן` → `שׁוּרְבִּין` (A.xii.5, A.xv.28–29); *ra-gaba* `רַכָּב` → `צִיר` (B.xii.3); *nam-šub* `לחש` → `קֶסֶם` (A.xxvii.12); lapis `סַפִּיר`, eye paint `פוך`, *šudu₃* `ברכה`, *esir₂* `חֵמָר`, *niĝ₂-gen₆-na* `הנכונה` unchanged. The rows above are fixed.
+
+**2026-12-22 harmonization (after Round 10):** *si-im* `תוף־השֶׁם`, *a₂-la₂* `תוף־האָלָה` as in every Sumerian corpus (was `סִים`, `אַלָּה`; the word `תוף` and the vowels remove the ambiguity with `שם`, `אלה` that the transliterations avoided): A.xviii.18, A.xxviii.18, B.xv.20, B.xix.1.

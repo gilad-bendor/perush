@@ -18,7 +18,7 @@
 |---|---|---|
 | Enlil; Ninlil; Nunamnir | אֶנְלִיל; נִינְלִיל; נוּנַמְנִיר | canon |
 | Ninurta; Ninĝirsu | נִינוּרְתָּה; נִינְגִּירְסוּ | canon; Gudea |
-| Asag (*a₂-sag₃*, the demon of the mountain) | אַסַג | Šulgi E 82 (a Sumerian text); GEN's `אֲסַכּוּ` is the Akkadian form: a split for the lead |
+| Asag (*a₂-sag₃*, the demon of the mountain) | אַסַג | Šulgi E 82 (a Sumerian text); GEN's `אֲסַכּוּ` was the Akkadian form (2026-12-22: GEN has `אַסַג` too) |
 | Šar-ur; Šar-gaz (Ninurta's weapons) | שָׁרוּר; שַׁרְגַּז | Anzû (`שָׁרוּר`) |
 | Ninmaḫ; Ninḫursaĝa; Aruru | נִינְמַח; נִין־חוּרְסַגָּה; אָרוּרוּ ★ | Gudea, Lugalbanda; Aruru a trap (§6.7) |
 | Enki; Eridug; the Abzu; Nudimmud | אֶנְקִי; אֶרִידוּ; הָאַפְסוּ; נוּדִימּוּד | creation corpus, canon |
@@ -106,7 +106,7 @@ The proposals of `3-נישואי-אנליל/project.md` "Part 2 (SUD)" are bindi
 `X – יישר אנליל לאֵרֵשׁ.`, Nisaba's speech and Nuska's report as fixed strings). Coordinator's decisions on T1's open
 decisions 8–14: *niĝ₂-de₂-a* (the bride-gifts proper) = `מַתְּנוֹת־הַכְּלוּלוֹת` (row §2 corrected: it was pre-set
 under *niĝ₂-mi₂-us₂-sa*, which these texts do not use for the gifts); *ušbar* `חותן` / `חותנת` (the `חתן` gate licensed
-by it); *luḫ* / *tu₅* both `רחץ` and *ab₂-za-za* / *alim* both `תאו` – kept as splits for the reviewer to settle by
+by it); *luḫ* / *tu₅* both `רחץ` and *ab₂-za-za* / *alim* both `תאו` (2026-12-22: *ab₂-za-za* `תאו־מים`) – kept as splits for the reviewer to settle by
 sense; *ensi₂* `מושל` (canon). The gates now accept the city Ereš (`ארש`) and the split *si … sa₂* (`ישר`).
 
 ### 5.3 Part 3 – T2, LUG 1–376 (merged 2026-12-21)
@@ -115,7 +115,7 @@ refrains, the eleven trophies (Gudea's Hebrew; Angim follows), the weapons. Coor
 `סובא` (the canon's word; row §2 corrected); *esi* = `אֶבֶן־הָהָבְנִים` as in Gudea (one Hebrew per Sumerian word in the
 folder; the identification as diorite goes in the apparatus at its first occurrence – a harmonization question for the
 lead, not a split here); the refrain *ḫe₂-na-nam* in the decrees = `– כך יהי לו!` (a decree, against ETCSL's "truly it
-was so"); *bur₁₂* `עקר`, *ze₂-er* `תלש` (the Lament for Sumer and Urim; Lugalbanda's *bur₁₂* `תלש` is a split for the
+was so"); *bur₁₂* `עקר`, *ze₂-er* `תלש` (the Lament for Sumer and Urim; Lugalbanda's *bur₁₂* `תלש` (2026-12-22: `עקר`) is a split for the
 lead). The `מהר` gate now reserves only the plene `מוהר` (unvocalized `מהר` is "quickly" / `מיהר`).
 
 ### 5.4 Part 4 – T2, LUG 377–726 (merged 2026-12-21)
@@ -136,3 +136,5 @@ licensed by *{d}uraš* (Uraš `אוּרַשׁ`). Splits for the lead: *ten* `צ�
 
 ### 5.7 Part 7 – T4, IE H131–I142 (merged 2026-12-22)
 Group 16 of the *me* table (the *me* Enki had not given) and the unloading refrain `X – הבאת.` are binding; *tul₂* `בריכה`; T4's open decisions 13–17 go to the reviewer.
+
+**2026-12-22 harmonization (after Round 10):** *ten* of fire `כיבה` (was `צינן`; HA 110, the proverbs, the Sumerian flood story): IE D18, E29, I84 (of the heart `צינן`, C10, C22); *šem₃* `תוף־השֶׁם`, *a₂-la₂* `תוף־האָלָה`: IE H245, I99; *ab₂-za-za* `תאו־מים`: SUD A108. Gates of `myth_tools.py` repaired and the plain words restored: SUD A8 `כְּפָרָה` (licensed by *ab₂*), SUD A124 `*עפרות*` (by *ḫa-šum*); the plene `ערוות־` is now reserved to *gal₄-la*.

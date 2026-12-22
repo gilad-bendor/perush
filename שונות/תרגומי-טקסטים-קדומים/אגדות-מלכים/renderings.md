@@ -194,7 +194,7 @@ Full list: `1-אנמרכר-ואדון-ארטה/project.md` ("Proposals (EA2)"). 
 Full list: `1-אנמרכר-ואדון-ארטה/project.md` ("Proposals (EA3)"). Binding for EA4:
 - ***ur*** in the riddle 457–476 = `כלב` (Mittermayer; ETCSL "champion" recorded); *ur-gir₁₅* is also `כלב`.
 - **Fixed strings:** the sceptre 340–346 (for 382–388, 409–411): `'בשרביטי – שורשו: הַ־מֶה של הנסיכות;` / `ענפיו –
-  על כולבה – לצל עושה;` / `בענפיו המנצנצים – במקדש אאנה –` / `אִינַנָּה הטהורה – מתקררת בהם;` / `את השרביט –
+  על כולבה – לצל עושה;` / `בענפיו המנצנצים – במקדש אאנה –` / `אִינַנָּה הטהורה – מצטננת בהם;` / `את השרביט –
   כשיקטום (ממנו) – בידו יהיה!` / `כמחרוזת אודם, כמחרוזת סַפִּיר – בידו יהיה!` / `אדון ארטה – לפניי – יוביל!' – אמור
   לו!"`; the grain 282 = 330 `על חמורי־המשא – בתלותו,`; the dog riddle 457–461 (for 471–476): `'כלב – לא יהיה
   שחור, כלב – לא יהיה לבן,` … `כלבי – עם כלבו – תחרות יעשה,` / `החזק – ייוודע!' – אמור לו!"`; the question 394–396
@@ -399,7 +399,7 @@ Full list: `3-אגדת-אתנה/project.md` ("Part ET3"). Binding for ET4:
   הבהמה`; the bargain; the counting pattern of the eagle's attempts). *nuballu* = `*מְנִיפוֹת*`; *šērtu* = `עֹנֶשׁ`
   (Atra-ḫasīs); *ērišu* = `חָתָן`, *nudunnû* = `מַתָּן` (↔ בראשית לד:יב); *sanāqu* = `בִּקֵּר`; *šuʾu* = `שֶׂה`;
   *etēqu* Š = `הֶעֱבִיר`; *mā* = `הֵן`; *šaṭāṭu* = `שִׁסַּע`; *sādu* = `מִגְרָשׁ`; *nāʾeru* = `שׁוֹאֵג` (Gilgameš);
-  *unnīnu* `תחנונים`; *zikru* "fame" `זֵכֶר`; *petû* (eyes) `פָּתַח` (`פָּקַח` reserved); `אֶתְּנָה` "I will give"
+  *unnīnu* `תחנונים` (2026-12-22: `שוועה`); *zikru* "fame" `זֵכֶר`; *petû* (eyes) `פָּתַח` (`פָּקַח` reserved); `אֶתְּנָה` "I will give"
   vocalized (the pun on `אֵתָנָה` noted).
 - **Tool:** the eagle gate (`נשר`) is licensed by the transliteration too (OBM b+9 *er[îm* has no eBL lemma).
 - **Left for the end-of-run harmonization:** *šērtu* `עֹנֶשׁ` (Atra-ḫasīs) vs `אַשְׁמָה` (Gilgameš, Ludlul); *ērišu*
@@ -787,7 +787,7 @@ Tool: the `טוב` gate anchored at word ends (it read `טובל`); `ארר` lic
 `8-אפוס-אנזו/project--AN2.md`'s proposals accepted as written: Anu's promise copied to Ninurta (II 24–27, 122–125,
 144–147); the battle chains (Mami's orders II.17–27 = Ea's counsel 115–125 = Šarur's delivery 137–147; the failed shot
 59–69 = 75–85 = 92–102; Ea's second counsel 107–114 = 129–136, done in III.9–12) bind in their strings. Decisions:
-*tāhāzu* `מַעֲרָכָה` (`מלחמה` stays *anuntu*'s); III.b+133 follows eBL's *nebû*; the lemma slips followed by form
+*tāhāzu* `מַעֲרָכָה` (`מלחמה` stays *anuntu*'s) (2026-12-22: *tāhāzu* `מלחמה`, *anuntu* `מדון`, *tamhāru* `מערכה`); III.b+133 follows eBL's *nebû*; the lemma slips followed by form
 (II.1, 36, 61, III.25) recorded in the project. **Split left for the lead:** *šanû* "repeat, change" = `שִׁנָּה`
 (the cognate, here) against §0.3's *nakāru* = `שִׁנָּה` (the Sumerian *kur₂* rule). Tool: the `ברך` gate anchored
 (`בברכיך` "your knees").
@@ -798,7 +798,7 @@ differs ("~ SB …"); OB II.81–82 = OB III.1–2 (the Susa tablets) identical.
 #### 13.7.4 Part AK1 (CH, FL, LI, ST), 2026-11-14
 `9-אגדות-מלכי-אכד/project--AK1.md` accepted: Anzû's speech formulas reused; the conquest list `את X קטלתי,`; the
 challenge `"לְכָה – המלך אשר ישתווה אליי,` / `באשר אנוכי התהלכתי –` / `הוא – יתהלך!"`; `ביום ההוא`; FL copies CH where
-the Akkadian is the same. Decisions: *tamḫāru* `עִמּוּת` (Anzû) – the ST title follows (`מלך העִמּוּת`); *etēqu* Š
+the Akkadian is the same. Decisions: *tamḫāru* `עִמּוּת` (Anzû; 2026-12-22: `מערכה`, `מלך המערכה`) – the ST title follows (`מלך העִמּוּת`); *etēqu* Š
 `נתן לחלוף` (`העביר` is *ebēru* Š); *ēnu* `אֵן` (`אדון` is *bēlu*); **_raqādu_ keeps `רָקַד`** (the cognate rule):
 Anzû's *mēlulu* moves to `שִׂחֵק` (2 Sam 6:21 [equivalent]) – applied by the Anzû reviewer. Tool: gates G1–G4 fixed
 (`ברך` licensed by *birku*; `השדמות`; ATF logograms and spellings for ST / ID; `גיבוריו`).
@@ -1032,3 +1032,5 @@ only; KL 353A Šumer unbracketed (*⸢ki⸣* survives). **Projects 12–14 compl
 - 2026-11-09 harmonization (Round 6 finalization, batch A): *u₅{mušen}* = `שקנאי?` (Enki and the World Order 297, 418; `אווז` stays *kur-gi₄*'s): EA 436 `כאווז?` → `כשקנאי?`, LZ 220 `כאווז` → `כשקנאי?`; *suḫ₁₀* = `נזר` (the creation corpus, LC 2, 410, HB 29): ES 89 `את עטרתי הטהורה – אינו [מביט בה]` → `את נזרי הטהור – אינו [מביט בו]`, ES 178, 191 `עטרה טהורה, בתחכום עשויה` → `נזר טהור, בתחכום עשוי`; EA 274 *saĝ muš₃* `נזר ארטה` → `עטרת ארטה` (frees `נזר` for *suḫ₁₀*; the overlap with Etana's Akk. *meānu* is cross-language, no reservation); Kulaba `כּוּלַבָּה` in every corpus (LC annotated-1's one `כֻּלַּבָּה`). Kept: *galam* `נישא` (LC 329, 330, LZ 325: the sense "lofty", ETCSL "towering / raised high / proudly") beside EA's `בתחכום` (the sense "artful") – a split by sense; `נישא` also renders *il₂* and *uru₁₆* in the Sumerian corpora (a general adjective, not a reservation).
 - 2026-11-15 harmonization (after Round 8) (`../reports/round-8/harmonization-batch-B.md`): *perʾu* = `חֹטֶר` (Gilgameš I 133, V 94, 170; `צֶאֱצָא` stays *bukru*'s): CL SB.25 `אִט חוטריו, אִט חוטרי חוטריו`, ID.94 `את חוטרו תלקט` (§11.6.1's *perʾu* `צֶאֱצָא` superseded); *nakāru* D "remove" = `הֵסִיר` (LH, EST): ID.96 `מי אשר יסיר אותו`; *zību* = `עַיִט` (Gilgameš, EST, Maqlû): GU.17 `כ[ע]יט – (אכול)!` (§13.7.6's `זְאֵב` superseded; `זְאֵב` is *barbaru*'s); *dalālu* = `פֵּאֵר` (Ludlul, Theodicy, Šamaš Hymn, Maqlû): AN III.b+134 `פֵּאַרְתִּיךָ` (`הלל` is *alālu*'s). Kept: *lītu* `תְּשׁוּעָה` (Gilgameš OB; AN II.107, 129, GU.39); *ernittu* `נִצָּחוֹן` (Enūma eliš I 74; LH moved to it); Dagan `דָּגָן` (LH moved to it); AN's `הר אין־גישה` (*âru*) beside `ניגש` (*ṭeḫû*), for the lead. Sum. *kur₂* keeps `שִׁנָּה` (§0.3 revised). In EA (project 1) and the Lugalbanda poems nothing changed.
 - 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`): (1) *nam-lugal* = `מַלְכוּת` in every corpus (the majority: the canon, the Šulgi hymns, the laws, the creation and flood corpora, KL's own `מלכותה לY הובלה`; Akk. *šarrūtu* `מלכות` everywhere, Etana's `מלכות … מן השמים ירדה`): KL 1, 41 `כאשר המלכות ירדה מן השמים,`, 2 `המלכות הייתה בְּאֶרִידוּ.`, 42 `המלכות הייתה בְּכִישׁ.`, 427 `[ערים] שבהן עשו מלכות.`; RL 9 `המלכות, כתר העיר,` (+ the intros and notes; §14's KL formula row); Akk. *ana šarrūtim* AK RA.o16 `למלכות נשאוהו`, RB.28 `נשאו למלכות, ו־`. (2) *unken* = `אֲסֵפָה` (Lugalbanda, Enmerkar, the Bilgameš poems, the canon; = Akk. *puḫrum*, also the loan *puḫrum* in SHB 226 / SHC A57): SHB 223 `האספה אשר שַׂמְתִּי`, SHC A60 `מן האספה`, SHD 394 `של אספתך`, SHX 51 `באספה`, UN 33 `[עֲדִי האספה]`, 34 `[עֲדִי] האספה` (`כינוס` retired). (3) *šukur* = `חֲנִית` (Šulgi B; the Akkadian loan *šukurru* too), *ĝiš-gid₂-da* = `רֹמַח` (the canon, Šulgi, UN): ZL i8 `[הבחור, פותח] החנית`, i10 `פותח החנית`, i28 `שבר את חנית האויב.`, i30 `שובר חנית האויב,`, iii21 `חרבות, חניתות;`; LZ 319, 385 `את רומחי – ביום הזה – תישא;`. (4) *mitum* = `מִתּוּם` (transcribed; *t* → `ת`): LC 20 `את המִתּוּם שָׂם;`, 456 `המִתּוּם […]`. (5) Ninsumun = `נִינְסוּן` in the Sumerian texts too (one name in both languages, as Gilgameš: the Bilgameš poems, GEN, the LU prologue, the Akkadian epic): SHB 7, 112, 184, SHC B94, SHD 41, SHX 47, UN 16, 63, 178, S.A6 (+ notes, intros, §14.1's row). Recorded, unchanged: *perʾu* `חֹטֶר` ('shoot', Isa 11:1) beside Aramaic *ḥṭr* `חֹטֶר` ('rod'): a split by sense, not a loan of the cognate (the batch report, B).
+
+**2026-12-22 harmonization (after Round 10):** one Hebrew per source word across the corpora – *tāḫāzu* `מלחמה` (was `מערכה`): GU.30', GU.47, ZL.ii24, ZL.ii28, AN II.42, II.47, II.87, II.127, OBII.74, OBIII.6, OBIII.a+31, EN.45, EN.50, FL.iv8', RA.r6', RA.r8', RA.r10'; *tamḫāru* `מערכה` (was `עִמּוּת`; Enūma eliš, the Laws of Hammurabi): AN II.34, II.154, III.8, OBII.79, EN.32, FL.ii5, FL.iii13', ST.2, ST.24, ST.29' (`מלך המערכה`, also the text's title); *anuntu* (= *anantu*) `מדון` (was `מלחמה`): AN I.14, I.b+180, I.b+182; *unnīnu* `שוועה` (was `תחנונים`): ET II.73; *asakku* `אַסַּכּוּ`: AN NA.a+15; Sum. *bur₁₂* `עקר` (was `תלש`): LC 295, 310, 322, LZ 403, and *zir* `*תלש*` (was `*עקר*`; = *ze₂-er*): LC 11; *ni₂ te-en* `הצטנן` (was `התקרר`): EA 343, 385.

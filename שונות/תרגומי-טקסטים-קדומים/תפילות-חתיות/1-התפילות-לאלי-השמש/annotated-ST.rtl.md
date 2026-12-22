@@ -56,15 +56,15 @@
 
 ### 1:8
 `[ … ] nē-[ … ] IṢBAT`
-> […] אחז.
-- **פירוק:** `IṢBAT` – Akk. *ṣabātu* "seize", pret. 3sg ("אחז"; the Akkadogram takes the Akkadian word's Hebrew, §6.7 2026-10-30).
+> […] תפס.
+- **פירוק:** `IṢBAT` – Akk. *ṣabātu* "seize", pret. 3sg ("תפס"; the Akkadogram takes the Akkadian word's Hebrew, §6.7 2026-10-30).
 - **תרגומים:** HPM: "Er hat [ ... ] ergriffen."
 
 ### 1:9
 `taknā=aš ḫaliḫlištari`
 > על האדמה הוא כורע.
 - **פירוק:** `taknā=aš` – tekan "earth", d.-l. + =aš "he" ("על האדמה הוא"); `ḫaliḫlištari` – ḫaliḫla- "kneel, prostrate oneself", iter. pres. 3sg mid. ("כורע").
-- **תרגומים:** HPM: "Er kniet sich (jetzt) nieder auf die Erde." – בשירות החורית־חתית (HE) *ḫaliḫla-* תורגם `משתחווה`, אבל `השתחווה` הוא כבר *aruwai-* (SH 12, 31): כאן `כורע` (ראו Proposals).
+- **תרגומים:** HPM: "Er kniet sich (jetzt) nieder auf die Erde." – בשירות החורית־חתית (HE 2:2, 8:36) *ḫaliḫla-* הוא `כרע`; `השתחווה` הוא *aruwai-* (SH 12, 31).
 - **הערות:** המלך כורע על האדמה – והאדמה היא ממלכתה של האלה שהוא פונה אליה.
 
 ## CTH 371.1, § 3′ – "אם אביו השמיץ אותו"

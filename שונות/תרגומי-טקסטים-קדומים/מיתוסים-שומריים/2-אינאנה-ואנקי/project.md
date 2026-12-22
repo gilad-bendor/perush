@@ -123,7 +123,7 @@ the transliterated title + `־וּת` (Inana's Descent's `לַגָּרוּת`, �
 | 16 | *ḫi-li nam-munus-e-ne* | חן נשיות הנשים | I95 | *ḫi-li* `חן` (canon); *nam-munus* `נשיות` (Ur-Namma; creation corpus) |
 | 16 | *[…] me šu du₇* | […] הַ־מֶה שהושלמו ביד | I96 | *šu du₇* `ביד השלים` (canon; = A16) |
 | 16 | *[…] E tur-tur* / *[…] KU maḫ* | […] … הקטנים־הקטנים / […] … נשגב | I97–I98 | broken |
-| 16 | *tigi kug li-li-is₃ kug ub₃ me-ze₂ {kuš}a₂-la₂* | תִּגִי טהור, לִילִיס טהור, תֹּף־אוּבּ, תוף־המֶזֶה, תוף־האָלָא | I99 | canon (`הַתִּגִי`, `לִילִיס`, `תֹּף־אוּבּ`, `תוף־האָלָא`); *me-ze₂* new |
+| 16 | *tigi kug li-li-is₃ kug ub₃ me-ze₂ {kuš}a₂-la₂* | תִּגִי טהור, לִילִיס טהור, תֹּף־אוּבּ, תוף־המֶזֶה, תוף־האָלָה | I99 | canon (`הַתִּגִי`, `לִילִיס`, `תֹּף־אוּבּ`, `תוף־האָלָא`); *me-ze₂* new |
 | 16 | *[…] kug an-na* | […] הטהור של אַן | I100–I105 | |
 | 16 | *a-na me-a-bi kaš ba-ni-sur-re* | כל אשר ישנו – \*שֵׁכָר נוטף\* | I106 | *sur* "drip" uncertain |
 | – | *X ba-e-de₆* (the unloading) | `X – הבאת.` | I1–I106 | *de₆* `הֵבִיא` (EWO); `⟨הבאת⟩` / `[הבאת]` by copy |

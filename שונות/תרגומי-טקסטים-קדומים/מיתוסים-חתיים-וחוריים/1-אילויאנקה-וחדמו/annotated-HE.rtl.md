@@ -743,8 +743,8 @@
 
 ### 2:2
 `[ ... {d}kuma]rbiya ḫaliḫl[a- ... ]`
-> […] לפני קוּמַרְבִּי משתח[ווה …]
-- **פירוק:** `{d}kuma]rbiya` – Kumarbi, d.-l. ("לפני קוּמַרְבִּי"); `ḫaliḫl[a-` – ḫaliḫla- "prostrate oneself" ("משתח[ווה]").
+> […] לפני קוּמַרְבִּי כור[ע …]
+- **פירוק:** `{d}kuma]rbiya` – Kumarbi, d.-l. ("לפני קוּמַרְבִּי"); `ḫaliḫl[a-` – ḫaliḫla- "kneel, prostrate oneself" ("כור[ע]").
 - **תרגומים:** HPM: "[ ... ] werf[- ... ] sich vor [Kuma]rbi nieder." – כך גם אנו (בטיוטה: מלה שבורה).
 
 ### 2:3
@@ -1867,8 +1867,8 @@
 
 ### 8:36
 `{d}IŠTAR-iš ḫaliḫl[ai]`
-> אשתר משתחו[וה]
-- **פירוק:** `{d}IŠTAR-iš` – ("אשתר"); `ḫaliḫl[ai]` – ḫaliḫlai- "prostrate oneself; flatter?", pres. 3sg ("משתחו[וה]").
+> אשתר כור[עת]
+- **פירוק:** `{d}IŠTAR-iš` – ("אשתר"); `ḫaliḫl[ai]` – ḫaliḫlai- "kneel, prostrate oneself; flatter?", pres. 3sg ("כור[עת]").
 
 ### 8:37
 `[ ... ] ANA {MUŠ}ḫedammu`

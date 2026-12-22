@@ -40,7 +40,7 @@ that list for its range. **Follow the precedent unless its sense does not fit; t
 | *dunnu*; *danānu*; *dannu*; *gašru*; *dašnu* | עָצְמָה; עֹז; חָזָק; כַּבִּיר; אַדִּיר | one Hebrew each: AGA piles them up |
 | *qurdu*; *qardu*, *qurādu*, *qarrādu* | גְּבוּרָה; גִּבּוֹר (f. `גִּבּוֹרָה`) (gated) | |
 | *eṭlu*; *eṭlūtu*; *zikrūtu* | עֶלֶם; עַלְמוּת; גַּבְרוּת | Ištar's manliness: keep the two words apart |
-| *qablu*; *tāḫāzu*; *tamḫāru*; *tuqumtu*; *anantu*; *ṣāltu* | קְרָב; מַעֲרָכָה; עִמּוּת; תִּגְרָה; מָדוֹן; רִיב | Anzû, Gilgameš: one Hebrew per battle lemma |
+| *qablu*; *tāḫāzu*; *tamḫāru*; *tuqumtu*; *anantu*; *ṣāltu* | קְרָב; מִלְחָמָה (until 2026-12-22 `מַעֲרָכָה`); מַעֲרָכָה (until 2026-12-22 `עִמּוּת`); תִּגְרָה; מָדוֹן; רִיב | Anzû, Gilgameš: one Hebrew per battle lemma |
 | *puluḫtu*; *melemmū*; *rašubbatu*; *namurratu*; *birbirrū* | אֵימָה; זֹהַר; מוֹרָא; נוֹרָאוֹת; בָּרָק נוֹצֵץ (draft) | |
 | *šūpû* (adj.); *šūturu*; *šūtuqu*; *šurbû*; *ṣīru* | מוֹפִיעַ בֶּהָדָר? by sense (draft); יָתֵר; נַעֲלָה עַל; מְרוֹמָם; נִשְׂגָּב | |
 | *bukru*, *bukratu* | צֶאֱצָא, צֶאֱצָאִית | Enūma eliš, Anzû. **Not** `בְּכוֹר` (SEAL's "first-born" is not in the word) |
@@ -165,3 +165,5 @@ English for DB and Starr 1983 is not reachable: the reading is ours.
 ### 6.9 Review R3 (PG, HM, DA, DB), 2026-12-22
 37 of 398 lines changed (`## Review R3` in the two `project.md` files). It binds: the fixed string `נקב *יועלה*` (asterisk: the verb is a guess); *šiāṣu* `ימעטו` (DB 130);
 DB asks for good signs in its first half (21, 70) and against the client in its second (74–76, 129): "true, not good" holds for DA and must not be said of DB.
+
+**2026-12-22 harmonization (after Round 10):** *tāḫāzu* `מלחמה` (was `מערכה`): ISL.i33, ISL.ii26, HM.i17, DA.62; *tamḫāru* `מערכה` (was `עימות`): AGA.iii7, AGA.iii11 (and the heading and the intro's quotation), PG.v18'. *unnīnu* `שוועה` is now every Akkadian corpus's.

@@ -320,7 +320,7 @@
 - **פירוק:** `[r]apšam irtim`; `muttabbilu`; `sebettam qablī` – *sebettu* "שביעייה" + "קרבות".
 - **תרגומים:** פוסטר: "The broad-chested one, who leads the seven battles," – כמונו.
 - **הקבלה:** —
-- **הערות:** SB I.b+180 "המוליך קרב ומלחמה"; כאן "שבעת הקרבות" (השוו SB II.30 "רתם שבעה קרבות").
+- **הערות:** SB I.b+180 "המוליך קרב ומדון"; כאן "שבעת הקרבות" (השוו SB II.30 "רתם שבעה קרבות").
 
 ### OBII.39
 `ni[ng]irsu | gašram || š[ūp]â[m] | narāmki`
@@ -607,8 +607,8 @@
 
 ### OBII.74
 `qitrud (|) tāhāzim | igdapuš | šadîš | narkabta | ir[taka]b`
-> עז־המערכה התנשא, אל ההר מרכבה [רכ]ב;
-- **פירוק:** `qitrud tāhāzim` – *qitrudu* "עז, לוחם" + "מערכה"; `igdapuš` – *gapāšu* "להתנשא" פרפקט 3; `šadîš` – "אל ההר"; `narkabta` – *narkabtu* "מרכבה"; `ir[taka]b` – *rakābu* פרפקט 3.
+> עז־המלחמה התנשא, אל ההר מרכבה [רכ]ב;
+- **פירוק:** `qitrud tāhāzim` – *qitrudu* "עז, לוחם" + "מלחמה"; `igdapuš` – *gapāšu* "להתנשא" פרפקט 3; `šadîš` – "אל ההר"; `narkabta` – *narkabtu* "מרכבה"; `ir[taka]b` – *rakābu* פרפקט 3.
 - **תרגומים:** פוסטר: "Valiant in battle, he was furious, mounted his chariot toward the mountain" – בערך.
 - **הקבלה:** [cognate] *narkabtu* ~ `מֶרְכָּבָה`; *rakābu* ~ `רָכַב`.
 - **הערות:** SB II.29 "התפתל, רגז – ואל הרו נדד"; הבבלי הקדום מעלה את הגיבור על מרכבה.
@@ -647,7 +647,7 @@
 
 ### OBII.79
 `[tamhāruš | idušš]u || iqūlū | ilū (|) huršānī`
-> [לעימות – לצד]ו – קשבו אלי הרכסים.
+> [למערכה – לצד]ו – קשבו אלי הרכסים.
 - **פירוק:** ~ SB II.34 עם *ilū huršānī* במקום *ziqziqqū*.
 - **תרגומים:** פוסטר: כמו SB II.34.
 - **הקבלה:** —

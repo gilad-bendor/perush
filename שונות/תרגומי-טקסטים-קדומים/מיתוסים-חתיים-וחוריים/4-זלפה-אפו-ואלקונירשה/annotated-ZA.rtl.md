@@ -223,8 +223,8 @@
 
 ### 5.4
 `še a-ker LUGAL-uš {URU}ḫa-at-tu-ša DINGIR{DIDLI}-aš a-ru-wa-an-zi ⸢ú-e⸣-et`
-> והם מתו. המלך אֶל חַתּוּשָׁה – לקוד לָאֵלִים – בא,
-- **פירוק:** `še` – OH ša(=šu) + =e "they" ("והם"); `a-ker` – akk- "die", pret. 3pl ("מתו"); `LUGAL-uš` ("המלך"); `{URU}ḫa-at-tu-ša` ("אֶל חַתּוּשָׁה"); `DINGIR{DIDLI}-aš` – "to the gods", d.-l. pl. ("לָאֵלִים"); `a-ru-wa-an-zi` – aruwai- "bow, pay homage", inf. ("לקוד"); `ú-e-et` – uwa- "come", pret. 3sg ("בא").
+> והם מתו. המלך אֶל חַתּוּשָׁה – להשתחוות לָאֵלִים – בא,
+- **פירוק:** `še` – OH ša(=šu) + =e "they" ("והם"); `a-ker` – akk- "die", pret. 3pl ("מתו"); `LUGAL-uš` ("המלך"); `{URU}ḫa-at-tu-ša` ("אֶל חַתּוּשָׁה"); `DINGIR{DIDLI}-aš` – "to the gods", d.-l. pl. ("לָאֵלִים"); `a-ru-wa-an-zi` – aruwai- "bow, pay homage", inf. ("להשתחוות"); `ú-e-et` – uwa- "come", pret. 3sg ("בא").
 - **הערות:** המלך שב לבירה כדי לעבוד את האלים – החגים הגדולים חייבו את נוכחותו – והמצור נמשך בלעדיו.
 
 ### 5.5

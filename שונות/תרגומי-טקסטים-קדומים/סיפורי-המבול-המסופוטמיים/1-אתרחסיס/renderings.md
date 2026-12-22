@@ -15,7 +15,7 @@ Columns: Akkadian | Hebrew | rejected alternatives | reason / tag | lines.
 | *alkānim i* + cohortative | לְכוּ וְנ… | *alāku* = הלך [cognate]. Not `הָבָה` (an [equivalent] of the Babel cohortative, Gen 11:3–7; note there, don't create it). | I 41, 44, 46, 58, 60 |
 | *mālik ilī qurādu* | יוֹעֵץ הָאֵלִים, הַגִּבּוֹר | *māliku* ↔ Aram. מְלַךְ "counsel" (Dan 4:24) [cognate], noted only. | I 8, 43, 45, 57, 59, 125, 137 |
 | *qablum irūṣa ana bābīka* | הַקְּרָב רָץ עַד שַׁעַרְךָ | *ruāṣu* = רוּץ [cognate]. | I 81, 83, 110, 131, 143 |
-| *mannum-mi ilum bēl qablim / bēl tāḫāzim* | מִי הוּא הָאֵל, בַּעַל הַקְּרָב? / … בַּעַל הַמַּעֲרָכָה? | *qablu* = קְרָב; *tāḫāzu* = מַעֲרָכָה; *tuqumtu* = מִלְחָמָה. | I 128–131, 140–143 |
+| *mannum-mi ilum bēl qablim / bēl tāḫāzim* | מִי הוּא הָאֵל, בַּעַל הַקְּרָב? / … בַּעַל הַמַּעֲרָכָה? | *qablu* = קְרָב; *tāḫāzu* = מַעֲרָכָה; *tuqumtu* = מִלְחָמָה. **2026-12-22: *tāḫāzu* = מִלְחָמָה (`בַּעַל הַמִּלְחָמָה`), *tuqumtu* = תִּגְרָה.** | I 128–131, 140–143 |
 | *dullum kabit, mād šapšāqum* (also *kabit dullanī*, *kabit dullašunu*) | הֶעָמָל כָּבֵד, רַבָּה הַמְּצוּקָה (כָּבֵד עֲמָלֵנוּ / עֲמָלָם, …) | Word order follows the Akkadian. *kabātu* = כבד [cognate]. | I 4, 150, 163, 177 |
 | *šupšikku iddūkniāti* | הַסַּל הֲמִיתָנוּ | | I 149, 162 |
 | *ina warḫim sebūtim u šapattim* / *tēliltam lušaškin rimkam* | בְּרֹאשׁ הַחֹדֶשׁ, בַּשְּׁבִיעִי וּבַכֵּסֶה / טָהֳרָה אָשִׂים, רַחְצָה | *šapattu* = the full-moon day = `כֵּסֶה` (`בַּכֵּסֶה לְיוֹם חַגֵּנוּ`, תהלים פא:ד); the apparatus notes *šapattu* / `שַׁבָּת` (cognacy debated) and the seventh day (ב:ב–ג) [divergence]. | I 202–203 (L&M 206–207), 217–218 (221–222) |
@@ -31,7 +31,7 @@ Columns: Akkadian | Hebrew | rejected alternatives | reason / tag | lines.
 | *ina ḫubūrīšina lā iṣabbatanni šittu* (OB *uzamma šitta*) | מֵהֲמֻלָּתָם לֹא תֹּאחֲזֵנִי שֵׁנָה (OB: … נִמְנְעָה מִמֶּנִּי שֵׁנָה) | *šittu* = שֵׁנָה [cognate]. | I 359 |
 | *qibâ-ma šuruppû libši* | צַוּוּ, וּתְהִי צְמַרְמֹרֶת | *šuruppû* = צְמַרְמֹרֶת ("chills"). | I 360 |
 | *surriš liṣi rigimšina Namtar* | מְהֵרָה יְקַצֵּץ נַמְתָּר אֶת שְׁאוֹנָם | | I 361, 363d |
-| *kīma meḫê lizīqaššināti-ma* / *murṣu diʾu šuruppû asakku* | כְּסוּפָה יְנַשְּׁבוּ בָּהֶם / חֳלִי, דִּיאוּ, צְמַרְמֹרֶת, אָסַכּוּ | *meḫû* = סוּפָה (shared). *diʾu* (a head disease) and *asakku* (a disease-demon) are transcribed; note them. | I 362–363, 363e–f |
+| *kīma meḫê lizīqaššināti-ma* / *murṣu diʾu šuruppû asakku* | כְּסוּפָה יְנַשְּׁבוּ בָּהֶם / חֳלִי, דִּיאוּ, צְמַרְמֹרֶת, אַסַּכּוּ | *meḫû* = סוּפָה (shared). *diʾu* (a head disease) and *asakku* (a disease-demon) are transcribed; note them. | I 362–363, 363e–f |
 | **Elders/heralds passage**: *šībūti … puḫḫir* | הַזְּקֵנִים … כַּנֵּס | | I 374–375, 386, 389–390 |
 | *qibâ-mi lissû nāgirū* / *rigma lišeppû ina mātim* | צַוּוּ, וְיִקְרְאוּ הַכָּרוֹזִים / יָרִימוּ קוֹל בָּאָרֶץ | Here *rigmu* is a proclamation: קוֹל (shared rule), but note the pun with the "noise". | I 376–377, 391–392, 403–404 |
 | *ē taplaḫā ilīkun* / *ē tuṣalliā ištarkun* | אַל תִּירְאוּ אֶת אֵלֵיכֶם / אַל תִּתְפַּלְּלוּ אֶל אֵלַתְכֶם | *ilu* = אֵל, never אֱלֹהִים (shared). | I 378–379, 393–394, 405–406 |
@@ -141,7 +141,7 @@ Tablet II follows every formula in I.1 above (noise passage, elders/heralds pass
 | *karšu* | כֶּרֶס | בֶּטֶן | [cognate] (`מִלָּא כְרֵשׂוֹ`, ירמיהו נא:לד). | A 10 (S), B 8, D 2 |
 | *rēmu* (womb) / *rēmēniš* | רֶחֶם / בְּרַחֲמִים | | [cognate]; the same Akkadian word is "womb" and "compassion", as in Hebrew. | B 3, 6, E 62, 147, 161n |
 | *šerru* | עוֹלָל | תִּינוֹק | | B 6, E 62 |
-| *asakku* | אָסַכּוּ | מַגֵּפָה | As Tablet I: a disease-demon, transcribed. | B 5, 17 |
+| *asakku* | אַסַּכּוּ | מַגֵּפָה | As Tablet I: a disease-demon, transcribed. | B 5, 17 |
 | *umāmtu* | בְּהֵמָה | חַיָּה | | D 4 |
 | *emēru* "swell, be bloated" | צָבָה | | (`וְצָבְתָה בִטְנָהּ`, במדבר ה:כז). | D 4, 6 |
 | *apkallu* | הֶחָכָם | | The antediluvian sage; note. | D 7, E 86(?) |
@@ -295,3 +295,5 @@ Tablet III follows the recurring formulas of I.1 and II.1 (speech formulas; *Atr
 | *Ayyāru* (gu₄-si-sá) | אִיָּר | | [cognate]. | viii 27 |
 
 2026-10-21 harmonization (the lead's cross-corpus decisions): *šiptu* = `קֶסֶם` (I 249, 250a, 251; was `לחש`); *uqnû* = `סַפִּיר` [equivalent] (III vi 3; was `לָזוּרִית`). *sukkallu* / *šukkallu* = `וְזִיר` was already the rendering.
+
+**2026-12-22 harmonization (after Round 10):** *tāḫāzu* `מלחמה` (was `מערכה`): I 62, 108, 129, 141, 145א, II G 89; *tuqumtu* `תגרה` (was `מלחמה`; as every other Akkadian text): I 61, 130, 142, 146, 159–160; *asakku* `אַסַּכּוּ` (was `אָסַכּוּ`): I 363e–f, II B 5. The flood's Gilgameš XI 5 keeps `מלחמה` for *tuqumtu* (a recorded ruling, for the lead).

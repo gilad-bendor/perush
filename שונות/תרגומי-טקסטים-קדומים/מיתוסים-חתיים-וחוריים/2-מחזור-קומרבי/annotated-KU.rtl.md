@@ -1556,8 +1556,8 @@
 
 ### 277
 `{d}EA?[ ... ] šanezzi uttar nānnai[t? ... ]`
-> אאה? […] את הדבר הנעים העביר? […]:
-- **פירוק:** `{d}EA?[` ("אאה?"); `šanezzi` – šanezzi- "fine, pleasant, first-class" ("הנעים"); `uttar` – "word, message" ("את הדבר"); `nānnai[t?` – nanna- "drive, send"?, pret. 3sg ("העביר?").
+> אאה? […] את הדבר הנעים הרחיק? […]:
+- **פירוק:** `{d}EA?[` ("אאה?"); `šanezzi` – šanezzi- "fine, pleasant, first-class" ("הנעים"); `uttar` – "word, message" ("את הדבר"); `nānnai[t?` – nanna- "drive (away), send"?, pret. 3sg ("הרחיק?").
 
 ### 278
 `KI-aš=za 2 DUMU{MEŠ} ḫašt[a]`

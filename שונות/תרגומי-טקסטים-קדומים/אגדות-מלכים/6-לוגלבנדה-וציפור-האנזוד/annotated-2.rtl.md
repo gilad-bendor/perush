@@ -1473,10 +1473,10 @@
 
 ### 403
 `gi sumun ki kug-ga ur₂-ba mi-ni-bur₁₂ šu im-ma-an-ti`
-> את הקנה הישן של המקום הטהור – בשורשו תלש, ביד לקח;
-- **פירוק:** `gi sumun ki kug-ga` כ־396; `ur₂-ba mi-ni-bur₁₂` – "בשורשו" + *bur₁₂* "לתלוש"; `šu im-ma-an-ti` – *šu ti* "לקחת ביד".
+> את הקנה הישן של המקום הטהור – בשורשו עקר, ביד לקח;
+- **פירוק:** `gi sumun ki kug-ga` כ־396; `ur₂-ba mi-ni-bur₁₂` – "בשורשו" + *bur₁₂* "לעקור"; `šu im-ma-an-ti` – *šu ti* "לקחת ביד".
 - **תרגומים:** ETCSL: "he must tear up the old reeds in that holy place roots and all, and collect them in his hands" – ETCSL בציווי; הצורות חַמְטוּ (ניתוח שלנו: חלק מן השרשרת של "כאשר", עבר מושלם בתוך תנאי).
-- **הערות:** *ur₂-ba … bur₁₂* = `בשורשו תלש` (LC 295, 310); *šu ti* = `ביד לקח` (204).
+- **הערות:** *ur₂-ba … bur₁₂* = `בשורשו עקר` (LC 295, 310); *šu ti* = `ביד לקח` (204).
 
 ### 404
 `ĜIŠ.ŠEŠ{ku₆} diĝir suḫur-maš₂{ku₆}-a-ke₄ šag₄-ba u₃-ba-ra-e₃-a`

@@ -404,7 +404,7 @@
 > ואילו אני – מתוך התחשבות באחי […] – את הדבר ההוא עשיתי.
 - **פירוק:** `ammuk=ma` ("ואילו אני"); `ŠA ŠEŠ-YA kariyaš[ḫi]` – kariyašḫa- "consideration, indulgence", d.-l. ("מתוך התחשבות באחי"; the ending restored); `apūn memian iyanun` – memiya(n)- "matter" + iya-, pret. 1sg ("את הדבר ההוא עשיתי").
 - **תרגומים:** HPM: "ICH aber behandelte jene Angelegenheit [entsprechend] der Großzügigke[it] gegenüber meinem Bruder".
-- **הערות:** *kariyašḫa-* (מן *kariya-* "לכסות, לחדול") – הוויתור, ההתחשבות. בשירת אוּלִּיקוּמִּי (UL 2:101) תורגם `חנינה`, אבל `חנינה` שמורה בקורפוס הזה (P0, שורש חנן): כאן `התחשבות` (וכך גם 1:129–1:130).
+- **הערות:** *kariyašḫa-* (מן *kariya-* "לכסות, לחדול") – הוויתור, ההתחשבות. בשירת אוּלִּיקוּמִּי (UL 2:101) ובשורות 1:129–1:130 – אותה עברית: `התחשבות` (`חנינה` שמורה: P0, שורש חנן).
 
 ### 1:70
 `nu DUMU ŠEŠ-Y[A … ]`

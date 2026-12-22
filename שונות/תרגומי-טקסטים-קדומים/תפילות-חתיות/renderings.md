@@ -226,7 +226,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 - *upp(a)-* "send (over)" = **הֶעֱבִיר** (PP, GA); AA's `הוליך` is aligned by the reviewer (`הוליך` is HL1's *peḫute-*).
 - *nakki-* and {LÚ.MEŠ}DUGUD (= *nakki-*, the Sumerogram) = **נִכְבָּד** (one word: not a collision).
 - ALAM = **פֶּסֶל** for a god's statue (AA, after HE); the myths' `תֹּאַר` (M4) for a figure, form: a split by sense.
-- *ḫaliḫla-* "bow down" (HE) / *aruwai-* `השתחווה`: ST 1:9's `כורע` stands; HE's two lines are left to the lead.
+- *ḫaliḫla-* "bow down" (HE) / *aruwai-* `השתחווה`: ST 1:9's `כורע` stands; HE's two lines are left to the lead (2026-12-22: aligned to `כרע`).
 - Tool fixes from the drafts: licences (*ḫandān*, *ḫarātar*, *walla-*, *ginzu-*, *ḫantand-*, *lingāuš*, *MAMITI*,
   *arauwa-*, *šippaz-*, *ḫin(ga)n-*, {LÚ}KUR, *auš-* for `יראה` "he will see"), F40 / F42 / F18 anchored, names
   (KÙ.BABBAR-*ši* Ḫattuša, PA-*ti* Ḫatti, Šanḫatu only with {f}, Pazzanikarri not Pazzizi), exemptions (`שמעתי`,
@@ -234,3 +234,5 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 - SISKUR / SÍSKUR: **a split by sense, as the myths' M3**: `מִנְחָה` for the offering given to the gods (AR, TL, project
   1), `טֶקֶס` for the ritual performed (PP, GA; the ritual corpus). *arkamman piddai-* "pay tribute" = `העלה מס` (AR 2:25;
   `הביא` is *uwate-*'s).
+
+**2026-12-22 harmonization (after Round 10):** *IṢBAT* `תפס` (was `אחז`; as every Hittite text's IṢBAT / AṢBAT): ST 1:8. *ḫaliḫla-* `כרע`, *aruwai-* `השתחווה`, *kariyašḫa-* `התחשבות` are now the Hurro-Hittite myths' too.

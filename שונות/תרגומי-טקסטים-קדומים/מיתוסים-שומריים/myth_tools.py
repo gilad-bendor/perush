@@ -84,13 +84,15 @@ RESERVED_M = {
     B + P + r'(נביא|נביאים|נבואה|ניבא)' + E: [],
     B + P + r'(שכור|שיכור|שכר|השתכר|שיכרון|ישכר)' + E: [r'kaš|kaš\[|kurun|kurun₂|šu-ru-ub|nam-kaš'],
     B + P + r'(עירם|עירום|ערום|ערומה|עירומה|ערמה)' + E: [r'\bbar\b|bar-|bar\[|šu-ga-lam|ni₂-te'],
+    B + P + r'ערוו(ה|ת|תי|תך|תה|תו|תם|תן|תנו)' + E: [r'gal₄-la|gal₄\[|gal₄⸣-la'],   # the plene forms, missing from the corpus-wide list
 }
 TRAPS_M = {
     'סוד': ('Sud (סוּד; unvocalized "secret")', r'\{d\}sud₃|sud₃'),
     'ארורו': ('Aruru (אָרוּרוּ; unvocalized ~ "cursed")', r'a-ru-ru|aruru'),
 }
 # `רֶחֶם` "womb" (`רחמי`, `ברחמה`) is *šag₄* / *ša₃*, not mercy: the canon's `רחמים` gate licensed by it here (ENL)
-_RC = {k: (v + [r'šag₄|ša₃'] if '(רחמים|' in k else v) for k, v in ct.RESERVED_C.items()}
+# `כְּפָרָה` "like a cow" (*ab₂*, SUD A8) is not `כַּפָּרָה`
+_RC = {k: (v + [r'šag₄|ša₃'] if '(רחמים|' in k else v + [r'(^|[\s-])ab₂(-|\s|$)|ab₂\['] if '|כפרה)' in k else v) for k, v in ct.RESERVED_C.items()}
 for _k in KEYS:
     nw.RESERVED_KEY[_k] = _RC | RESERVED_M
     nw.TRAPS_KEY[_k] = dict(ct.TRAPS_C) | TRAPS_M
@@ -106,6 +108,8 @@ for _k in list(nw.RESERVED):
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'kiri₆|kiri6|gana₂']
     if _k == B + P + r'בור' + E or '(בור|' in _k:
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'bur₃']
+    if _k == r'עפר':   # *ḫa-šum* "ore" (`עפרות`, SUD A124)
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'ḫa-šum']
     if '(חתן|חתני' in _k:   # *ušbar* "relative by marriage" = son-in-law `חתן` (SUD A68, A97; the canon's `חותן/חותנת`)
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'ušbar']
 
@@ -276,6 +280,12 @@ def selftest():
         ('גזר את גורלו', 'nam-bi ḫe₂-tar', 0),
         ('גזר את גורלו', 'ḫe₂-tar', 1),
         ('ואת שבורה השליך', 'x', 0),
+        ('כְּפָרָה גבוהה', 'ab₂ maḫ', 0),
+        ('כפרה על הארץ', 'maḫ', 1),
+        ('*עפרות* חרלי', 'ḫa-šum ḫa-ra-li', 0),
+        ('*עפרות* חרלי', 'ḫa-ra-li', 1),
+        ('על ערוותה', 'gal₄-la-ni-še₃', 0),
+        ('על ערוותה', 'x', 1),
     ]
     bad = 0
     for heb, lic, want in cases:

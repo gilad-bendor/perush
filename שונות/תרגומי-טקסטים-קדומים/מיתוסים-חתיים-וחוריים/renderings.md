@@ -203,7 +203,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 - *ambašši-* "burnt offering" (Hurrian) = `שְׂרֵפָה?` (GI 6:46, 6:56): `עֹלָה` (Lev 1) is kept out of the line.
 - *patalḫa-* = `כֶּבֶל־רַגְלַיִם` (SI, HPM "Fußfessel"; KU 207 aligned).
 - **Homonyms, not splits:** *kuwaš(š)-* "kiss" `נשק` (LA 1:47, UL 3.1:131) / *kuwašk-* iterative of *kuen-* "strike" `תקף` (SI 4:5, LI 1:61).
-- **Splits kept by sense:** *šamnai-* `עִצֵּב` "fashion" (GI) / `הִצִּיב` "set up" (HE 23:2, UL 3.1:179, 207); *weya-* `בכה` (SI) / `צעק` (KU 146); *maniyaḫḫ-* `ניהל` "govern" (SI) / `הפקיד` "entrust" (UL); *ninink-* `עורר` animals (LA) / `הניע` objects (UL); *nanna-* `דחק` (SI) / `העביר?` (KU 277, of a word); *ḫink-* `קדו` (LI) / *aruwai-* `השתחווה` (MU); *išḫiya-* `כרך` "bind" (SG) / the Laws' `חייב`; GI keeps the Akkadian epic's Hebrew where the Hittite has its word: GURUŠ `עֶלֶם` (as *eṭlu*; HE, AP `בחור`), DANNA `בֵּרוּ` (as *bēru*; HLPT, HE `פרסאות`), *ara-* `רֵעַ` (the Laws `חבר`); *epp-* `תפס` even in the calque "seized the road" (GI 1:196); *šakuwai-* `צופה`.
+- **Splits kept by sense:** *šamnai-* `עִצֵּב` "fashion" (GI) / `הִצִּיב` "set up" (HE 23:2, UL 3.1:179, 207); *weya-* `בכה` (SI) / `צעק` (KU 146); *maniyaḫḫ-* `ניהל` "govern" (SI) / `הפקיד` "entrust" (UL); *ninink-* `עורר` animals (LA) / `הניע` objects (UL); *nanna-* `דחק` (SI) / `העביר?` (KU 277, of a word; 2026-12-22: `הרחיק?`); *ḫink-* `קדו` (LI) / *aruwai-* `השתחווה` (MU); *išḫiya-* `כרך` "bind" (SG) / the Laws' `חייב`; GI keeps the Akkadian epic's Hebrew where the Hittite has its word: GURUŠ `עֶלֶם` (as *eṭlu*; HE, AP `בחור`), DANNA `בֵּרוּ` (as *bēru*; HLPT, HE `פרסאות`), *ara-* `רֵעַ` (the Laws `חבר`); *epp-* `תפס` even in the calque "seized the road" (GI 1:196); *šakuwai-* `צופה`.
 
 ## H2. Names (machine-read; the myth texts only)
 | Source (regex) | Hebrew | ★ | Note |
@@ -409,3 +409,5 @@ Applied to the dossier on 2026-11-02 (the Round 5 finalization); no revision pen
 | SR 10.1.2 | ok | `[…] אַל טובה, אַל` |
 | HE 25:17 | ok | `"ואת הארץ – הכֹּפֶר מחזיק.` |
 | HE 25:16 | err | `[…] הכופר […]` |
+
+**2026-12-22 harmonization (after Round 10):** *ḫaliḫla-* `כרע` (was `השתחווה`, *aruwai-*'s; the prayers): HE 2:2, 8:36; *aruwai-* `השתחווה` (was `קד`, the middle *ḫink-*'s): SR 15.12.1, ZA 5.4; *nanna-* `הרחיק?` (was `העביר?`; the rituals): KU 277 (SI 2:56, 2:89 keep `דוחק?`: "drive in", with *anda*); *kariyašḫa-* `*התחשבות*` (was `*חנינה*`; the prayers): UL 2:101.
