@@ -131,3 +131,11 @@ The "Proposals" of `## Part A2` in both `project.md` files are **accepted as wri
 `– שלך הוא, אשתר.` is checked by script. *qadištu* = `קְדֵשָׁה` [cognate], the only licence of the root קדש (as in the wisdom
 and everyday-voices corpora). *šerru* `עולל`, *zikaru* `זכר`, *sinništu* `אישה`, *ṣabātu* `תפס` beside *aḫāzu* / *tamāḫu* `אחז`,
 *uzna šakānu* `שׂם אוזן`, *aḫrītiš ūmī* `באחרית הימים`, *nakruṭu* `חס`, *balālu* `בלל`, *šapû* `רעש`, *našû* `נשא`, *puzru* `סתר`.
+
+### 6.3 Part B1 (MG, IB, AN), 2026-12-22
+The "Proposals" of `3-תפילות-הסובל/project.md` § Part B1 are **accepted as written and bind**. The main ones for MD, MM, PG, DA, DB:
+*unnīnu* `שוועה`, *utnēnu* `שיווע`; *rēma rašû* `קנה רחמים`; *tayyāru* `שב (מכעסו)`; *leqû* of a prayer `לקח`; *inḫu*, *tānēḫu*
+`אנחה`; *padānu* `שביל`, *ṭūdu* `נתיב`, *urḫu* `דרך`, *ḫarrānu* `אורח`; *abullu* `שער־העיר`; *kalû* `כלא`; *adirtu* `קדרות`; *uklu* `חושך`;
+*lallaru* `מקונן`; *nūbû* / *qubbû* / *dimmatu* `קינה`; *riābu* `גמל`; *mānaḫtu* `יגיע`; *aḫāzu puzra* `אחז סתר`; suffixed "my god" always
+vocalized (`אֵלוֹ`, `אֵלְךָ`). Decisions: *anzillu* beside *ikkibu* in one line (MG 14) `תועבה` / `איסור`, a split by sense; Ninšubur's gender
+follows each text's grammar (IB feminine, AGB masculine), with a note; *ḫāwiru* has three senses by context (`אִישָׁהּ`, `חתנים`).
