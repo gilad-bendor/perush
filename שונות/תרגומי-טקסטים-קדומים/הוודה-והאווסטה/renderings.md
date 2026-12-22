@@ -489,7 +489,7 @@ its Proposals; later translators follow the merged table):
 #### 5.10.2 The refrains (fix at the first copy; every later copy character for character – `verify` lists every difference)
 | Where | Source | Hebrew (draft) |
 |---|---|---|
-| 1.3.2–7 | *tvaṃ na udgāya* / *tebhyo X udagāyat* / *te 'vidur anena vai na udgātrātyeṣyanti* / *tam abhidrutya pāpmanāvidhyan* | `"שיר לנו את שירת־הרום!"` / `X שר להם את שירת־הרום.` / `הם ידעו: "בכוהן־הזמרה הזה הם יעברו עלינו."` / `רצו אליו ונקבו אותו בחטא.` (the faculties: `דיבור` m.; `נשימה`, `ראייה`, `שמיעה`, `מחשבה` f.) |
+| 1.3.2–7 | *tvaṃ na udgāya* / *tebhyo X udagāyat* / *te 'vidur anena vai na udgātrātyeṣyanti* / *tam abhidrutya pāpmanāvidhyan* | `"שיר לנו את שירת־הרום!"` / `X שר להם את שירת־הרום.` / `הם (האַסוּרוֹת) ידעו: "בכוהן־הזמרה הזה הם יעלו עלינו."` / `רצו אליו ונקבו אותו בחטא.` (the faculties: `דיבור` m.; `נשימה`, `ראייה`, `שמיעה`, `מחשבה` f.) |
 | 2.1.2–13 | the twelve persons | KSU 4's frame: `אמר גָּארְגְּיָה: "האדם ההוא שבX – לו אני סוגד, כנֹּסַח."` / `אמר אַגָ'אטַשַׁטְרוּ: "אל תגרום לי לשוחח עליו!` / `"Y" – כך אני סוגד לו."` / `מי שסוגד לו כך – …` |
 | 2.3.6, 3.9.26, 4.2.4, 4.4.22, 4.5.15 | *sa eṣa neti nety ātmā / agṛhyo na hi gṛhyate / aśīryo na hi śīryate / asaṅgo na (hi) sajyate / asito na vyathate / na riṣyati* | `הנפש הזאת היא "לא כך, לא כך".` / `לא־נאחזת היא, כי אינה נאחזת;` / `לא־מתפוררת היא, כי אינה מתפוררת;` / `לא־נצמדת היא, כי אינה נצמדת;` / `לא־כבולה היא; אינה מתערערת,` / `אינה ניזוקה.` |
 | 2.4 = 4.5 | the two dialogues with Maitreyī | the second copies the first wherever the Sanskrit is the same, and changes exactly what it changes: `לא למען X אהוב X; למען הנפש אהוב X.` / `הנֹּסַח הפקיר את מי שיודע את הנֹּסַח במקום אחר מאשר בנפש.` / `אחרי המוות אין הכרה` |
@@ -1103,3 +1103,7 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - 4.57: `אדון השדה`, `תֶּלֶם`, `מחרשה`, *śunám* `למזל` (12×); *śúnāsīrau* one dual name `שׁוּנָאסִירָה`. 4.58: every number and body word kept; Yāska's and Patañjali's readings only in the note.
 - For the consistency pass: *ūrvá* / *vrajá* `מכלאה`; *yajatá* / *yájatra* `ראוי לזבח`; √*naś* / √*aś* `השיג`; √*rū* / √*krand* `שאג`. 4.53.2a *prajā́pati* is an epithet of Savitṛ (the §3.1 name row is lifted at the line by the reviewer).
 
+### 11.54 The Bṛhadāraṇyaka Upaniṣad, by part (Round 10 run 6; each part's full tables: `22-בריהדארניקה-אופנישד/notes--<KEY>.md`)
+- **BAU1.1-3 (translator T1; merged 2026-12-22).** The refrains of 1.3 as in its notes. √*arc* / *arka* / *ka* `זימר` / `הזמר` / `נחת`; *X-tva* `זה מה שעושה את X ל־X`; *ati-√i* `עלה על` (the pre-set `עבר על` reads "transgress");
+  *ati-√vah / muc / kram* + *mṛtyu* `אֶל מעבר למָוֶת`; *rasa* `מיץ` through the whole text (RV, AB; TU's `טעם` a recorded split); `נפש` also where *ātman* is the body (say so in the note); *devatā* of one power `האֵל`; √*śvi* `תפח`;
+  *annādya* `המזון הראוי לאכילה`, *annāda* `אוכל־מזון`; *sāyujya* / *salokatā* `חיבור` / `עולם אחד`; *asat* / *sat* `מן האַיִן אֶל היֵשׁ הוליכני!`; Ayāsya Āṅgirasa `אַיָאסְיָה בן־אַנְגִּירַס`.

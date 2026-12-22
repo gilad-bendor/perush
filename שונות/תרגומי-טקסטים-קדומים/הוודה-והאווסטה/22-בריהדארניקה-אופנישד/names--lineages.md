@@ -22,7 +22,7 @@ each file (always vocalize `אָסוּרִי`, `אָסוּרָאיַנָה`, `ט
 | Kaiśorya Kāpya | קַיְשׁוֹרְיָה קָאפְּיָה | Kumārahārita / -harita | קוּמָארַהָארִיטָה |
 | Gālava | גָּאלַוָה | Vidarbhīkauṇḍinya | וִידַרְבְּהִיקָאוּנְדִינְיָה |
 | Vatsanapāt Bābhrava | וַטְסַנַפָּאט בָּאבְּהְרַוָה | Panthāḥ (Pathin) Saubhara | פַּנְתָא סָאוּבְּהַרָה |
-| Ayāsya Āṅgirasa ★ | אַיָאסְיָה אַנְגִּירַס | Ābhūti Tvāṣṭra | אָבְּהוּטִי בן תְּוַשְׁטָר |
+| Ayāsya Āṅgirasa ★ | אַיָאסְיָה בן־אַנְגִּירַס | Ābhūti Tvāṣṭra | אָבְּהוּטִי בן תְּוַשְׁטָר |
 | Viśvarūpa Tvāṣṭra | וִישְׁוַרוּפָּה בן תְּוַשְׁטָר | the two Aśvins ★ | שני האַשְׁוִינִים |
 | Dadhyañc Ātharvaṇa | דַּדְהְיַנְץ' בן אַתְהַרְוַן | Atharvan Daiva | אַתְהַרְוַן בן־האֵלִים |
 | Mṛtyu Prādhvaṃsana | מָוֶת בן פְּרַדְהְוַמְסַנָה | Pradhvaṃsana (the "Destroyer") | פְּרַדְהְוַמְסַנָה |
