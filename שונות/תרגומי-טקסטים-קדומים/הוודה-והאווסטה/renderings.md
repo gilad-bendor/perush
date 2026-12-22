@@ -490,9 +490,9 @@ its Proposals; later translators follow the merged table):
 | Where | Source | Hebrew (draft) |
 |---|---|---|
 | 1.3.2–7 | *tvaṃ na udgāya* / *tebhyo X udagāyat* / *te 'vidur anena vai na udgātrātyeṣyanti* / *tam abhidrutya pāpmanāvidhyan* | `"שיר לנו את שירת־הרום!"` / `X שר להם את שירת־הרום.` / `הם (האַסוּרוֹת) ידעו: "בכוהן־הזמרה הזה הם יעלו עלינו."` / `רצו אליו ונקבו אותו בחטא.` (the faculties: `דיבור` m.; `נשימה`, `ראייה`, `שמיעה`, `מחשבה` f.) |
-| 2.1.2–13 | the twelve persons | KSU 4's frame: `אמר גָּארְגְּיָה: "האדם ההוא שבX – לו אני סוגד, כנֹּסַח."` / `אמר אַגָ'אטַשַׁטְרוּ: "אל תגרום לי לשוחח עליו!` / `"Y" – כך אני סוגד לו."` / `מי שסוגד לו כך – …` |
+| 2.1.2–13 | the twelve persons | KSU 4's frame: `אמר גָּארְגְּיָה: "האדם ההוא שבX – לו אני סוגד, כנֹּסַח."` / `אמר אַגָ'אטַשַׁטְרוּ: "אַל תשוחח איתי עליו!` / `"Y" – כך אני סוגד לו."` / `מי שסוגד לו כך – …` |
 | 2.3.6, 3.9.26, 4.2.4, 4.4.22, 4.5.15 | *sa eṣa neti nety ātmā / agṛhyo na hi gṛhyate / aśīryo na hi śīryate / asaṅgo na (hi) sajyate / asito na vyathate / na riṣyati* | `הנפש הזאת היא "לא כך, לא כך".` / `לא־נאחזת היא, כי אינה נאחזת;` / `לא־מתפוררת היא, כי אינה מתפוררת;` / `לא־נצמדת היא, כי אינה נצמדת;` / `לא־כבולה היא; אינה מתערערת,` / `אינה ניזוקה.` |
-| 2.4 = 4.5 | the two dialogues with Maitreyī | the second copies the first wherever the Sanskrit is the same, and changes exactly what it changes: `לא למען X אהוב X; למען הנפש אהוב X.` / `הנֹּסַח הפקיר את מי שיודע את הנֹּסַח במקום אחר מאשר בנפש.` / `אחרי המוות אין הכרה` |
+| 2.4 = 4.5 | the two dialogues with Maitreyī | the second copies the first wherever the Sanskrit is the same, and changes exactly what it changes: `לא למען X אהוב X, אלא למען הנפש אהוב X.` / `הנֹּסַח הפקיר את מי שיודע את הנֹּסַח במקום אחר מאשר בנפש.` / `אחרי המוות אין הכרה` |
 | 2.5.1–14 | *ayaṃ X sarveṣāṃ bhūtānāṃ madhu …* | `X הזה הוא דבש לכל היצורים;` / `לX הזה כל היצורים הם דבש.` / `והאָדָם העשוי מזוהר, העשוי מאלמוות, שבX הזה, והאָדָם … ש(הוא), בעניין הנפש, Y – הוא זה שהוא הנפש הזאת.` / `זה האלמוות, זה הנֹּסַח, זה הכול.` |
 | 3.1–3.9 | *yājñavalkyeti hovāca* / *atha hainaṃ X papraccha* / *tato ha X upararāma* | `"יָאגְ'נַוַלְקְיָה," אמר,` / `ואז שאל אותו X:` / `ואז השתתק X.` |
 | 3.2, 1.2, 3.3 | *apa punarmṛtyuṃ jayati* | `הוא מנצח את המָוֶת החוזר.` |
@@ -1110,3 +1110,6 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   Review R1 (18 `>` lines): *arka* `הזֶּמֶר` and *adhipati* `שַׂר` always vocalized ("singer", "sang"); *asau* `ההוא`; *eva* rendered where it limits (`בלבד`, `רק`); what shatters on the breath (1.3.7e) are the asuras.
 - **BAU1.4-6 (T1; merged 2026-12-22).** *aham asmi* `אני יֶשְׁנִי` (never `אהיה`), *aham brahmāsmi* `אני הנֹּסַח`; *sṛṣṭi* / *visṛṣṭi* / *atisṛṣṭi* `השילוח` / `ההשלחה` / `השילוח־מעבר`; *vy-ā-√kṛ* `פורט`, *avyākṛta* `בלתי־מפורט` (not `הבדיל`);
   *vi-√bhū* `הגיע למלואו`; *kṛtsna* `שלם`; *padanīya* `העקבה`; *pāṅkta* `מחומש` (AB; TU1's `בן חמישה` for the consistency pass); a quoted phrase repeats its verse's Hebrew exactly (1.5.1–3); the 1.6 frame.
+- **BAU2.1-3, BAU2.4-6 (T1; merged 2026-12-22).** `לא כך, לא כך` confirmed (2.3.6d); 2.1's refusal `אַל תשוחח איתי עליו!` (simple verb; KSU 4 has the causative); *mūrta* / *amūrta* `המגובש` / `הלא־מגובש`; *sat* / *tya* `היֵשׁ` / `"ההוא"` (the split of *satya* in the note);
+  *satyasya satyam* `האמת של האמת`; *upaniṣad* `תורת־הסוד`, *ādeśa* `ההוראה`, *anuśāsana* `הלימוד`; *nididhyāsitavya* `יש להגות לעומק`; *dvaita* `שניוּת`; *ekāyana* `מקום־הכינוס האחד`; *vijñānaghana* `גוש הבנה בלבד`; *moha* `מבוכה`; *pur* `עיר` (KU 5.1);
+  the whole of 2.4 is tabled against 4.5 in `notes--BAU2.4-6.md`; the honey frame 2.5.1.
