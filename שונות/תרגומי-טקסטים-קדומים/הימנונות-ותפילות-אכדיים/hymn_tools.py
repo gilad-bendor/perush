@@ -114,7 +114,7 @@ RESERVED_H.update({
     B + P + r'(עירום|ערום|ערומה|עירומה|ערווה|ערוה|עריה)' + E: [r'er[uû]\b|erû|mērênu|eri[šs]|ḫabāṣ'],
     B + P + r'(דמות|דמותה|כדמות|בדמות|דמותו)' + E: [r'tamš[iī]l|muššulu|maš[aā]lu|ma-aš-ša|mašālu|ma-aš-lu'],
     B + P + r'(קינה|קינות|קינת|קונן|מקונן|קוננתי|מקוננת)' + E: [r'qub[bûu]|qú-ba|qu-bé|nub[ûu]|nu-bé|dam[aā]m|da-ma-m|dimm|lallar|la-al-la-r|lal-la-r|ṣer[iḫ]'],
-    B + P + r'(ריב|ריבו|ריבה|מריבה)' + E: [r'ṣ[aāe]lt|ṣa-al-t|ṣe?lû|ṣé-lu|ṣ[eê]lu|teṣ[iī]t|dīn'],
+    B + P + r'(ריב|ריבו|ריבה|מריבה)' + E: [r'ṣ[aāe]lt|ṣa-al-t|ṣe?lû|ṣé-lu|ṣ[eê]lu|teṣ[iī]t|dīn|te-ṣ[iíe]|šutēṣ|teṣi'],
     B + P + r'(מקדש|מקדשו|מקדשה|מקדשך|מקדשים)' + E: [r'ay+ak|a-a-ka|ešert|ešret|aš-ra-ti|sagû|sà-a-gi|iširt|ajjak'],
     B + P + r'(יונה|יונים|כיונה)' + E: [r'summ|sú-um-m|TU\{?mušen'],
     B + P + r'(אהל|אוהל)' + E: [], B + P + r'(משכן|משכנה|משכנו)' + E: [r'maškan|šubt|šu-ba-at|šu-ub-t|šu-bat|ma-aš-ka-n'],
@@ -131,7 +131,7 @@ _ADD = {
     'קרא|קורא': [r'nab[uûi]|na-ab|i-na-ab|ta-ab-b|it-ta-b|zak[aā]r|šas[uû]|qer[uû]|li-iq-ri|iq-ra|ib-bi|šumu'],
     '(ברך|': [r'kar[aā]b|ku-ur-b|ik-?ri-?b|birk|bi-ir-k|ka-ra-b|ak-ta-ra|ik-ta-na-r|lik-tar'], '(שפה|': [r'š[aā]pt|ša-ap|šap'],
     '(לוח|': [r'ṭupp|ṭú-?up|DUB'], '(טיט|': [r'ṭi-ṭ|ṭ[iī][dṭ]'], '(גבול|': [r'miṣr|mi-iṣ-r|itû|pāṭ|kudurr'],
-    '(בור|': [r'būr'], '(מצבה|': [r'narû'], '(גן|': [r'ṣipp|ṣi-ip-p|kir'], '(שבועה|': [r'm[aā]m[iī]t|n[iī]šu|ni-iš'],
+    '(בור|': [r'būr'], '(מצבה|': [r'narû'], '(גן|': [r'ṣipp|ṣi-ip-p|kir', r'lamass|la-ma-as|šēd|še-e-d|KAL'], '(שבועה|': [r'm[aā]m[iī]t|n[iī]šu|ni-iš'],
     '(משיח|': [r'pašāš|pu-šu-|šaman|il-ta-pa'], '(תועבה|': [r'ikkib|anzill|an-zi-il'], '(נשבע|': [r'ta-?m[aūu]|ta-mi|tamû'],
     '(עוף|': [r'naprušu|n[eê]?p?r[iu]|tē?bi-a|tebû|iṣṣūr'], '(רשת|': [r'šēt|šaškall|ša-aš-ka|šuškall'], '(פח|': [r'gišparr|ḫuḫār'],
     '(חמר|': [r'iṭṭ|ESIR'], '(אבר|': [r'abru|kapp'], '(גנן|': [],
@@ -308,8 +308,11 @@ def data(text, a, b, out):
          '# this list says where to look. A lemma marked "–" is new to the folder.', '']
     for (x, g), n in sorted(lems.items(), key=lambda z: norm_lemma(z[0][0])):
         L.append(f'- *{x}* "{g}" ×{n}: {prec_line(x) or "–"}')
-    s = open(out, encoding='utf-8').read()
-    open(out, 'w', encoding='utf-8').write('\n'.join(L) + '\n\n' + s)
+    s, cur, eng = [], '', []
+    for ln in open(out, encoding='utf-8').read().split('\n'):      # SEAL's English last: read it after your own reading
+        cur = ln[3:] if ln.startswith('## ') else cur
+        (eng.append(f'{cur} {ln[len("- **SEAL:** "):]}') if ln.startswith('- **SEAL:**') else s.append(ln))
+    open(out, 'w', encoding='utf-8').write('\n'.join(L + [''] + s + ['# RANK 3: SEAL\'s English (only after your own reading)', ''] + eng) + '\n')
 
 
 def skel(text):
@@ -367,7 +370,7 @@ def selftest():
          ('כיפרתי את פי', 'ak-pu-ur pi-ia', True), ('צדיק', 'ki-nu-um', False), ('שבו בו', 'x', True), ('עולם', 'x', False),
          ('אתם שם', 'x', True), ('אהבה', 'ru-à-ma-am', True), ('קינות', 'qú-ba-am', True), ('כמקדש', 'a-a-ka-am', True), ('מלאכתה', 'ši-ip-ru-uš', True),
          ('חטאי', 'ḫi-ṭi', True), ('אשמתך', 'šèr-ta-ka', True), ('עונש', 'en-net-ta', True), ('עד מתי', 'a-⸢di⸣ ma-ti', True), ('גיבורה', 'qá-ra-at-tum', True),
-         ('בחן', 'bi-ri', True), ('שב', 'ta-a-a-ra-at', True), ('התפלל', 'a-ka-ra-bu', True), ('לוח', 'DUB-pí', True), ('נחשו', 'MUŠ', True), ('בסוף', 'x', True), ('משני', 'x', True), ('מבול', 'a-bu-bi', True), ('שלום', 'šu-ul-mu-um', True)]
+         ('בחן', 'bi-ri', True), ('שב', 'ta-a-a-ra-at', True), ('ורוח־מגן', 'še-e-du-um', True), ('לריב', 'aš-šu-te-ṣí-i', True), ('התפלל', 'a-ka-ra-bu', True), ('לוח', 'DUB-pí', True), ('נחשו', 'MUŠ', True), ('בסוף', 'x', True), ('משני', 'x', True), ('מבול', 'a-bu-bi', True), ('שלום', 'šu-ul-mu-um', True)]
     bad = 0
     for h, t, ok in S:
         pr = []

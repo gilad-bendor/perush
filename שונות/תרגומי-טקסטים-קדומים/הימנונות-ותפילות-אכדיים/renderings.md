@@ -116,3 +116,12 @@ repetition and the delay of the name. Stative → adjective or participle, never
 
 ## 6. Merged from the parts
 (The coordinator adds one record per part.)
+
+### 6.1 Part A1 (ISA, AGA), 2026-12-22
+The proposals of `2-הימנונות-לאשתר/project.md` and `1-שירת-אגושיה/project.md` (part A1, "Proposals": the fixed strings and
+the word lists) are **accepted as written and bind**; read both before drafting. They revise §2: *ṣerretu* `רסן`,
+*birbirrū* `שביבים`, *eṭlūtu* `עלומים`, *zikrūtu* `גבריות`, *šūpû* (adj.) `רב־יפעה`, *šūpîš* `ברוב יפעה`, *binītu* / *binûtu*
+`בניין`, *biniannu* `מבנה`, *nukkuru* `נוכרי` (`שונה` is *šanû*'s), *zikru* / *siqru* `מאמר`, *awātu* `דבר`, *qibītu* `אמירה`,
+*etellu* `נגיד`, *dārû* `נצחי`. Rubrics: `קירוגו שני.` …, `הגישגיגל שלו.` (vocalized at the first occurrence per file).
+Decisions: *ḫāwiru* of a wife's husband `אִישָׁהּ` (Gilgameš's `חתן` is a proposal of marriage): a split by sense; an erased
+line stays `(שורה מחוקה.)`; *nannāru* as a common noun `מְאוֹר` (ISA 31; the moon-god's name is transliterated in Enūma eliš).
