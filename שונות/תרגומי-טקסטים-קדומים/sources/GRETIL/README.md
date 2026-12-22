@@ -26,3 +26,11 @@
   used (DCS has them with morphology). GRETIL has **no** Kena, Muṇḍaka, Kauṣītaki or Aitareya Brāhmaṇa ("restricted
   download from TITUS"). The Praśna has copying slips (1.7 *dacā-*, 1.10 *ayam*, 2.1 *ata*, 4.4, 4.5, 5.5, 6.4) – noted at
   their lines and translated as corrected.
+
+- **2026-12-22 (Round 10 run 6):** the **Bṛhadāraṇyaka Upaniṣad, Kāṇva recension** (TEI
+  `sa_bRhadAraNyakopaniSadkANva-recension-comm.xml`, CC BY-NC-SA 4.0, committed), from
+  https://gretil.sub.uni-goettingen.de/gretil/corpustei/<file>.xml : the bold root text inside Śaṅkara's commentary. `convert_bau`
+  makes `gretil_bau.tsv` (adhyāya.brāhmaṇa.section + a letter per daṇḍa; 2,707 clauses; the words column from DCS, aligned by
+  script). **Its defects:** the end of 4.4.22 is missing from the root text (restored in the table from the commentary's own lemmas
+  and the parallels in 3.5.1 and 4.2.4: `BAU_ADD`); 4.3.1b and 4.6.3b–c print the Mādhyandina reading; many copying slips, noted at their
+  lines (`BAU_NOTES` and the annotated files). The bold text is printed twice for some 25 sections (a count of `<hi>` / `<l>` overstates it).
