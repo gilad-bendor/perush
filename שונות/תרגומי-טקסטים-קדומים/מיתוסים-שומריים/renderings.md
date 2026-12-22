@@ -127,3 +127,9 @@ the stone *šaba* is transcribed `אבן־השַׁבָּא` (as Saba `סַבָּ
 The proposals of `1-מעשי-נינורתה/project.md` "Part 5 (ANG 1–208)" are binding (the trophy, hanging and weapons
 refrains; the chariot parts; the weapons). The translator finished before a 5-hour stop; its open decisions 17–23 go to
 the reviewer.
+
+### 5.6 Part 6 – T4, IE A1–H130 (merged 2026-12-22)
+The *me* table (15 groups, ≈ 95 items) and the refrains of `2-אינאנה-ואנקי/project.md` are binding; the `ארש` gate is
+licensed by *{d}uraš* (Uraš `אוּרַשׁ`). Splits for the lead: *ten* `צינן` (the Flood Story `מכבה־אש`), *sig₉* `הושיב`
+(Enki and Ninmaḫ `הטיל`). The `ערוה` gate's plene forms are T4's open decision 9 (the proverbs' precedent *gal₄-la*
+`ערוה` stands).

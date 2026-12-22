@@ -77,7 +77,7 @@ RESERVED_M = {
     B + P + r'(טמא|טמאה|טמאים|הטמא|נטמא|טומאה|טימא)' + E: [r'uzug₃?|uzug\[|u₂-zug₄'],   # ENL 59–60 spell it *u₂-zug₄* (ETCSL lemma u2-zug4 "polluter")
     # the plene `מוהר` only: unvocalized `מהר` is also "quickly" / `מיהר` (*ul₄*, LUG 90; SUD A43)
     B + P + r'(מוהר|מוהרה|מוהרו|מֹהַר)' + E: [],
-    B + P + r'(אירש|ארש|ארושה|מאורשה|אורש)' + E: [r'ereš₂\{ki\}|ereš₂\['],   # the city Ereš `אֵרֵשׁ` (SUD), never the verb
+    B + P + r'(אירש|ארש|ארושה|מאורשה|אורש)' + E: [r'ereš₂\{ki\}|ereš₂\[', r'\{d\}uraš|uraš\['],   # the city Ereš `אֵרֵשׁ` (SUD), the goddess Uraš `אוּרַשׁ` (IE C30; the canon's name), never the verb
     B + P + r'(גרש|גירש|גורש|יגרש|ויגרש|נגרש|גרשו|גירשו|גירשוהו|מגורש)' + E: [],
     B + P + r'(גורל|גורלו|גורלה|גורלות|גורלם|הגורל|הגורלות|גורלך)' + E: [r'(^|[\s-])nam(-|\s|$)|nam\[|nam-tar|nam tar'],
     B + P + r'(מלאך|מלאכי|מלאכים)' + E: [],
