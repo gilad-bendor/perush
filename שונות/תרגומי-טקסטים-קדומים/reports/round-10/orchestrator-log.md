@@ -10,7 +10,7 @@ Parent session: `session_01UnH1L49T4oPpvu2fGJe72j` (title `Round10: …`), branc
 | 4 (HI2) | the Hittite prayers | `session_01UnH1L4UzokmsiCaDXUhWg5` | `translation-round-10-run-4` | 2026-12-20 23:55 UTC, range B | stopped by the 5-hour limit ≈ 01:30 UTC 21 Dec; resumed 22 Dec 04:27; **done** 2026-12-22 07:19 UTC (15 texts, 2,708 entries, independently reviewed – 135 lines changed; the new corpus `תפילות-חתיות/`; report `run-4.md`, commit 240eaf67); archived |
 | 5 (AK2) | Old Babylonian hymns and prayers | `session_01UnH1L1UA83Gqeej8u3SaVq` | `translation-round-10-run-5` | 2026-12-22 18:18 UTC, outside the ranges (the user's waiver) | **done** 2026-12-22 20:45 UTC (13 texts, 1,649 entries, independently reviewed – 153 lines changed; the new corpus `הימנונות-ותפילות-אכדיים/`; report `run-5.md`, commit fbe79332); archived |
 | 6 (UP2) | the Bṛhadāraṇyaka Upaniṣad whole (approved by the user 2026-12-19) | `session_01UnH1L2RvxgaJmWMPKzv719` | `translation-round-10-run-6` | 2026-12-22 18:18 UTC, outside the ranges (the user's waiver) | **done** 2026-12-22 21:48 UTC (12 keys, 2,707 clauses, independently reviewed + a consistency pass; report `run-6.md`, commit 7693fab2); archived |
-| 7 (AVS1, extra) | the Yasna's Young Avestan chapters (Round 8 run 6; approved by the user 2026-12-19) | `session_01UnH1L4FJo6GdXifdAk2cC9` | `translation-round-10-run-7` | 2026-12-22 19:33 UTC, outside the ranges (the user's waiver) | running (up to 3 agents since run 6 ended) |
+| 7 (AVS1, extra) | the Yasna's Young Avestan chapters (Round 8 run 6; approved by the user 2026-12-19) | `session_01UnH1L4FJo6GdXifdAk2cC9` | `translation-round-10-run-7` | 2026-12-22 19:33 UTC, outside the ranges (the user's waiver) | **done** 2026-12-22 22:22 UTC (3,054 lines, independently reviewed + a consistency pass; the Yasna is whole; report `run-7.md`, commit 54621577); archived |
 
 Runs 1–5 are approved (none is a LARGE text). Round 8's run 6 (AVS1) and this round's run 6 (UP2) wait for the user.
 Range A (until Sat 19 Dec 11:19 UTC) allows one agent: run 1 first (it completes the Rigveda, the program's order);
@@ -46,6 +46,7 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 - 2026-12-22, the user: "**Ignore the weekly limit warning: take it to the end.**" A weekly `allowed_warning` no longer pauses the work (runs 5–7 told); only `rejected` waits for its reset, and overage is never used.
 - 2026-12-22 20:46 UTC: run 5 done; no blocking question. Its slot goes to run 6 (2 agents: a reviewer beside the translator). Its eight splits are for the finalization.
 - 2026-12-22 21:50 UTC: run 6 done; no blocking question. Only run 7 is left. The lead prepares the finalization (the splits of runs 1–6) meanwhile.
+- 2026-12-22 22:25 UTC: run 7 done: **all runs done**; no question for the user. Finalization (`finalization-plan.md`): batch A committed (110 lines), batches B and C running side by side.
 
 ## Handoff – for the session that resumes Round 10
 1. Start on this branch (`branches.py checkout translation-round-10`), create the watchdog (guidelines §5.1c), read this log.
