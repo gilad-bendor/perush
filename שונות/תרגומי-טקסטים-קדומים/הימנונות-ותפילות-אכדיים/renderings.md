@@ -144,3 +144,7 @@ follows each text's grammar (IB feminine, AGB masculine), with a note; *ḫāwir
 The "Proposals" of `3-תפילות-הסובל/project.md` § Part B2 are **accepted as written and bind**. Decisions: the witness tags stay in the
 `>` line (`{הלוח הקדום}` = a line only the Old Babylonian tablet has, MD; `{לוח B}`, MM), as guidelines §6.8 has them for a recension;
 *utukkatu* (the good house-spirit, MM) `רוח`, as Gilgameš's *utukku*: the context separates it from *šāru* "wind".
+
+### 6.5 Part C1 (PG, HM, DA), 2026-12-22
+The "Proposals" of `4-הימנונות-לאל-ולמלך/project.md` and `5-תפילות-הבוחן/project.md` (§ Part C1) are **accepted as written and bind**; the
+diviner's refrains there are the fixed strings of DA and DB. *gagû* = `גָּגוּ` (PG vi21′); AN 80's broken form stays `*במתחם*`, marked.
