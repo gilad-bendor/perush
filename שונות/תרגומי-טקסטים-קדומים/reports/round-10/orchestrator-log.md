@@ -47,4 +47,4 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 2. Runs left: **5 (AK2)**, **6 (UP2, approved 2026-12-19)**, **7 (AVS1, extra, approved; if the ranges allow, else first in Round 11)**. None has a branch or a session yet. Every run includes an **independent review of every text** – say so in the child's prompt (run 3 left it out at first; its review then changed 18% of the lines).
 3. For run 6, Jamison is not needed; for run 7, TITUS (Y 27.13–15) was unreachable, CAB answered.
 4. Then the lead's finalization: the sections "Cross-corpus splits left for the lead" of `run-1.md` … `run-4.md`; from run 2 also three gates of `myth_tools.py` (`כפרה` SUD A8, `עפר` A124, `ערוה`'s plene form); from run 3 two notation questions (`[…]ו`; `[ו]`). On a fresh VM restore Allen's transcription JSON before `egypt_tools.py verify` (else UN7 271.6 and UN8 284.1 are reported).
-5. `finish --into-main`, then Round 11 (its UP3, the Chāndogya, still waits for the user's approval).
+5. `finish --into-main`, then launch Round 11's session (the user confirmed it, 2026-12-22). Its UP3, the Chāndogya whole, is **approved by the user (2026-12-22)**.
