@@ -1272,7 +1272,7 @@
 ### 29.28
 `y[ꜣ] [tw]=n [ꜥr]⸢ꜥr⸣ sḥn.pl nb n pꜣy =n nb tw=n zꜣu̯ n =f bw jri̯ =n bꜥ m sḥn.pl nb`
 > [אכן], מבצעים אנו כל הוראה של אדוננו; שומרים אנו לו; איננו זונחים אף הוראה,
-- **פירוק:** `y[ꣳ]` – ("[אכן]"); `[tw]=n [ꜥr]⸢ꜥr⸣ sḥn.pl nb n pꜣy=n nb` – ("מבצעים אנו כל הוראה של אדוננו"); `tw=n zꜣu̯ n=f` – ("שומרים אנו לו"); `bw jri̯=n bꜥ m sḥn.pl nb` – *bꜥ* "להזניח" ("איננו זונחים אף הוראה").
+- **פירוק:** `y[ꜣ]` – ("[אכן]"); `[tw]=n [ꜥr]⸢ꜥr⸣ sḥn.pl nb n pꜣy=n nb` – ("מבצעים אנו כל הוראה של אדוננו"); `tw=n zꜣu̯ n=f` – ("שומרים אנו לו"); `bw jri̯=n bꜥ m sḥn.pl nb` – *bꜥ* "להזניח" ("איננו זונחים אף הוראה").
 - **תרגומים:** ה־TLA: "Ja wahrlich - wir führen jeden Auftrag für unseren Herrn aus. Wir sind aufmerksam ihm gegenüber" – כמו כאן.
 
 ### 29.29
@@ -2088,8 +2088,8 @@
 
 ### 37.6
 `j:ḏd =k jmi̯ ḥn zẖꜣ(,w) Pꜣ-n-tꜣ-ḥw,t-nḫt mtw =f šzp =w jrm nꜣ ḥn,tw.pl`
-> אשר אמרת: תן שימהר הסופר פֶּן־תָּא־חוּת־נַחְט, ויקבל אותם עם המפקדים,
-- **פירוק:** `j:ḏd=k jmi̯ ḥn zẖꜣ(,w) Pꜣ-n-tꜣ-ḥw,t-nḫt` – "זה של המקדש החזק" ("אשר אמרת: תן שימהר הסופר פֶּן־תָּא־חוּת־נַחְט"); `mtw=f šzp=w jrm nꜣ ḥn,tw.pl` – ("ויקבל אותם עם המפקדים").
+> אשר אמרת: תן שימהר הסופר פֶּנְתָּחוּנַחְט, ויקבל אותם עם המפקדים,
+- **פירוק:** `j:ḏd=k jmi̯ ḥn zẖꜣ(,w) Pꜣ-n-tꜣ-ḥw,t-nḫt` – "זה של המקדש החזק" ("אשר אמרת: תן שימהר הסופר פֶּנְתָּחוּנַחְט"); `mtw=f šzp=w jrm nꜣ ḥn,tw.pl` – ("ויקבל אותם עם המפקדים").
 - **תרגומים:** ה־TLA: "über die du gesagt hast: Laß den Schreiber Pa-en-ta-hut-nacht herbeieilen und er soll sie entgegennehmen gemeinsam mit den Vorgesetzten" – כמו כאן.
 
 ### 37.7
@@ -2227,7 +2227,7 @@
 ### 37.v11
 `r(m)ṯ.pl m šꜣ,jw ḫr hꜣb n =j wꜥb Pꜣ-wnš n Mw,t r-ḏd wḏi̯ pr-ꜥꜣ ꜥnḫ-wḏꜣ-s(nb) ⸢pꜣy⸣ ⸢=k⸣`
 > את האנשים כפי המגיע. והרי שלח אליי הטהור פָּוֶנֶשׁ של מות לאמור: פרעה – חיים, שלום, בריאות – שילח את
-- **פירוק:** `r(m)ṯ.pl m šꣳ,jw` – *šꜣjw* "המגיע, הקצוב" ("את האנשים כפי המגיע"); `ḫr hꜣb n=j wꜥb Pꜣ-wnš n Mw,t` – "הזאב" ("והרי שלח אליי הטהור פָּוֶנֶשׁ של מות"); `r-ḏd wḏi̯ pr-ꜥꜣ ꜥnḫ-wḏꜣ-s(nb) ⸢pꜣy⸣ ⸢=k⸣` – ("לאמור: פרעה – חיים, שלום, בריאות – שילח את").
+- **פירוק:** `r(m)ṯ.pl m šꜣ,jw` – *šꜣjw* "המגיע, הקצוב" ("את האנשים כפי המגיע"); `ḫr hꜣb n=j wꜥb Pꜣ-wnš n Mw,t` – "הזאב" ("והרי שלח אליי הטהור פָּוֶנֶשׁ של מות"); `r-ḏd wḏi̯ pr-ꜥꜣ ꜥnḫ-wḏꜣ-s(nb) ⸢pꜣy⸣ ⸢=k⸣` – ("לאמור: פרעה – חיים, שלום, בריאות – שילח את").
 - **תרגומים:** ה־TLA: "die Leute wie (es) das Urteil ist. Der Wab-Priester Pa-wenesch von der Göttin Mut schrieb mir, daß der Pharao, l.h.g. deinen Vater ausgesandt hat" – כמו כאן.
 
 ### 37.v12

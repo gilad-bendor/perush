@@ -286,7 +286,7 @@ jp.t `אֵיפָה`), the LR1 section above.
   byte for byte against LR1 and 21/34/35; names vocalized at first occurrence and the trap words; bracket and gate check);
   `build LR2`; `verify LR2 --strict`: 346/346, 0 repeated-line differences, **3 problems = gate false positives**:
   25.2 `שלחתם` ("you sent", root שלח) trips the חתם gate; 29.17 `שנביא` ("that we bring", root בוא) trips the נבא gate;
-  29.v4 `הלכתם` ("you went") trips the `כֶּתֶם` gate. Reported, not written around. `check_bible_quotes`: 0 problems
+  29.v4 `הלכתם` ("you went") trips the `כֶּתֶם` gate. Reported, not written around. (2026-12-22: fixed in the tool by the coordinator, §15.6.6; `verify LR2 --strict` now 0 problems.) `check_bible_quotes`: 0 problems
   (annotated, intro, translation-LR2, translation).
 
 ### The text on its own terms
@@ -329,7 +329,7 @@ jp.t `אֵיפָה`), the LR1 section above.
 - Names (first occurrence vocalized): `שֶׁדְסוּחוֹרִי`, `עַגְנִי`, `חֶרֶרֶת`, `טוּטוּ`, `אָחְמֶנוּ`, `סָטֶת`, `טוּיָא`,
   `תָּאמֶגָ׳א`, `נֶס־אָמֶנוֹפֶּה` (N,j-sw-Jmn-jp,t, tla600386), `מוּתֶמוֹפֶּה`, `נֶס־סוֹבֶּךְ`, `אִיוּנוּ` (Armant),
   `פֶּן־אִיוֹף־נֶרִי`, `עַחָא־עָא`, `סְעַנְחְ־סוֹבֶּךְ`, `סֶחָאי־אֶן־אִיתִי` (tla853525), `פֶּן־חַעְפִּי`, `עָא־נֶרִי`, `נֶס־אָמוֹן`,
-  `עַחָאוּ־נֶפֶר`, `חֶנוּת־תָּאוִי` (§15.2), `פֶּן־תָּא־חוּת־נַחְט`, `סָארִי`, `אִיתִי־נֶפֶר`, `פַּסֶנִי`, `נֶס־פָּא־מֶדוּ־שֶׁפֶס`,
+  `עַחָאוּ־נֶפֶר`, `חֶנוּת־תָּאוִי` (§15.2), `פֶּנְתָּחוּנַחְט`, `סָארִי`, `אִיתִי־נֶפֶר`, `פַּסֶנִי`, `נֶס־פָּא־מֶדוּ־שֶׁפֶס`,
   `פָּרַא־חֶר־וֶנֶמֶף`, `פָּוֶנֶשׁ`, `טְמָאם`, `מֶן־מָאַת־רַא־נַחְט`, `מֶרִי־גֶ׳חוּתִי`, `נֶבֶת־וּוּ`; Jmn-ẖnm-nḥḥ
   `אָמוֹן־הַמִּתְאַחֵד־בַּנֶּצַח`; 16–29 names as listed in the file (פִּיעַנְח, נוֹגֶ׳מֶת, פַּיְשׁוּוֶבֶּן, קֶנִי־חְנוּם, חֶקָא־נֶפֶר …).
 
@@ -339,4 +339,139 @@ jp.t `אֵיפָה`), the LR1 section above.
 - Parallel copies of one order (21/34/35) are best drafted together: copy the Hebrew of the identical lines first, then
   mark the differences – the differences are the content.
 
+## LR3 38–61 (Round 10 run 3, translator 4)
+
+### Scope
+Letters 38–61 (370 lines): the rest of Černý's edition (38–50) and the later-published letters (51–61: the Bankes
+papyri, pBM 10411, 10419, 10440, 10190, pLouvre 3169, and the royal order to Panehsy, pTurin 1896), in
+`annotated-LR3.rtl.md`; the intro `translation--intro-LR3.rtl.md` ("# מכתבים 38–61: הבית, המחנה והמלך"); built into
+`translation-LR3.rtl.md` and `translation.rtl.md`. The archive intro (`translation--intro-LR1.rtl.md`) gained one paragraph
+on the three parts. The LR1/LR2 formulas and names (§15.6.5–6) copied byte for byte.
+
+### Sources consulted
+`egypt_tools.py data LR3`, `tr LR3` (the TLA German), renderings §§3–4, §11–§15, the LR1 and LR2 sections above.
+
+### Decisions
+1. **Superior first** as before: 53.1 and 56.1 (Butehamun to his father; 56.1 and 56.v5 `מאת` for the TLA's "von"),
+   footnotes. 39.1 is the only letter where the general names himself: `שר־הצבא (ו)מנהיג קשתי פרעה – חיים, שלום, בריאות –,
+   פִּיעַנְח` (the title wraps the name).
+2. **The prayer formulas** extended without new wording: `לתת לכם`, `תנו שתחיי` (feminine), `בזורחו ובנוחו` (56.3),
+   `אכן, חי אני היום; מחר – בזרועות האל` split over 52.7–52.8; 57.7 *ꜥ* (one arm) `ביד האל`, noted.
+3. **Gods of the west bank** (45, 50, 53, 56): `אמון־המתאחד־בנצח`, `אמון קדוש־המקום`, `אמון של המפגש הטוב`,
+   `אמון כסאות שתי הארצות`, `מֶרֶתְסֶגֶר`, `אָמֶנְחֹתֶפּ`, `נֶפֶרְתָּרִי`; `חוֹרוּס של בָּאכִי` (Kuban); `הנוּבְּתִי` (Seth, 47.2, 57.4);
+   gods without *n* in a list get `(אל)`.
+4. **The royal titulary (61.1–61.3)** translated by meaning, the throne and birth names transliterated
+   (`מֶנְמָאַתְרַא־סֶטֶפֶּנְפְּתָח`, `רַעְמְסֵס־חַעֶמְוָאסֶת־מֶרֶרְאָמוֹן`); Jwnw = `אוֹן` [cognate: loanword, Gen 41:45].
+5. **Gate-driven choices:** `ענית` for *ḫsf* (not `השבת`, the שבת gate); `באחרית עונת־הקציר` (not `סוף`, the סוּף gate);
+   ꜥfd `ארון`/`ארגז`, fꜣy.t `אפריון` (not `תיבה`, the ḏbꜣ.t gate); 60.7 *m-jri̯* at a line end `אַל` + `[סטייה מן הנוסחה…]`
+   (as LR1 2.v6).
+6. **Names harmonized:** Pꜣ-n-tꜣ-ḥw.t-nḫt `פֶּנְתָּחוּנַחְט` (LR1's form; LR2 37.6 corrected from `פן־תא־חות־נחט`).
+
+### Open decisions for the user
+- 46 (the joke letter) and 47 (the detained fishermen) have obscure lines (46.v1–v2, 47.5–47.6, 47.13); rendered
+  literally with `?` and notes. 47.v2 *mtw=tn* kept as written (TLA "wir").
+- 61.11 the stones and pigments: transliterated with a gloss; `אודם` for carnelian only in brackets.
+
+### Progress log
+- 2026-12-22: letters 38–61 drafted letter by letter (38–44, 45–49, 50, 51–55, 56–61), `fill` + `verify LR3` after each;
+  three review passes (formulas against LR1/LR2; names vocalized at first occurrence and the trap words; gates);
+  `build LR3` (and LR1, LR2 rebuilt: 0 problems each); `verify LR3 --strict`: 370/370, **0 problems**;
+  `check_bible_quotes`: 0 problems (annotated LR2/LR3, intros LR1/LR3, translation-LR3, translation).
+- Also fixed in LR2: a wrong character (U+A8F3 for ꜣ) in two apparatus quotes.
+
+### The text on its own terms
+- **Prayer as daily practice:** Butehamun stands "every day in the forecourt" of Medinet Habu praying for his father
+  (53.v1–v2, 56.4); the old scribe, sick in Nubia, prays to the god "who rests in this mountain" (50.3, 58.3).
+- **Honour and insult:** 46 – an older man apologizes and defies at once, with the parable of the wife blind in one eye
+  whom her husband "discovered" after twenty years; 53.8 – the son denies "neglect" of his father.
+- **Power:** the general's luxury requests and the remark that "the great ones of the Meshwesh are over me daily" (55.v9);
+  the vizier and the Meshwesh in the Delta (60); the king's order to Panehsy in year 17, before the war (61).
+
+### Key parallels
+- 41.4 `לֹא תַעֲנֶה בְרֵעֲךָ עֵד שָׁקֶר` Ex 20:12 (the corpus numbering) [equivalent] (*mtr n ꜥḏꜣ* "false testimony").
+- 61.3 `אֹן` Gen 41:45 [cognate: loanword]; 61.6 `שַׂר הַמַּשְׁקִים` Gen 40:2 [equivalent] (*wdpw* of Pharaoh).
+
+### Lines shared with other texts
+- 42.6 ≈ LR2 30.9 (`תן יד … באנייה`); 45.9 ≈ LR2 30.3–4; 56.8 ≈ LR2 30.4–5; 56.9–56.11 answer 50.6–50.8 (the same names);
+  58.8 / 50.13–20 the seventeen spears.
+
+### Proposals for the shared renderings (new in LR3; with lemma ids)
+- dyw (tla177820) `מָנָה`; smj (tla134820) `הִתְלוֹנֵן` / `דִּוֵּחַ`; tkn (tla173680) `פָּגַע`; ḥty (tla112400) `נֶזֶק`; jmw
+  (tla25990) `אֳנִיָּה`; ꜥš ḥꜣ.t (tla40890) `קָרָא בַּחַרְטוֹם`; rs-tp (tla96000) `בְּעֵרָנוּת`; jwꜣ.yt (tla22230) `עוֹזֶרֶת?`; ḥnw
+  "jar" (tla106280) `כַּד`; wꜣḏ (tla43620) `אֶבֶן יְרֻקָּה`; mnḥ (tla70920) `שַׁעֲוָה`; sw-mḏ (tla129720) `עָשׂוֹר`; psḏ.t (tla62500)
+  `תְּשִׁיעִיָּה`; smd.t (tla136030) `פְּקוּדִים`; sḫr.t (tla142830) `צְרוֹר`; nḏnḏ (tla91600) `שָׁאַל לִשְׁלוֹם`; ḥḏn (tla112780)
+  `כָּעַס`; šf (tla154080) `כָּבוֹד`; sḥwr (tla852704) `קְלָלָה`; sbj (tla853499) `הֲלָצָה`; kꜣmn (tla163570) `עִוֵּר`; nmḥw (tla84370)
+  `דַּל` (`יָתוֹם` reserved); qbꜥ (tla160150) `הִתְלוֹצֵץ`; ṯtṯt (tla177530) `רָב`; sktj (tla146540) `סְפִינָה`; wjꜣwjꜣ (tla600207)
+  `קַלּוּת`; ḏdḥ (tla186320) `כָּלָא`; bꜣkw (tla53820) `עֲבוֹדָה`; wtn (tla51170) `פָּרַץ`; wrš (tla48130) `בִּלָּה (אֶת הַיּוֹם)`
+  / `הַתּוֹרָן`; ḥmꜣy (tla105080) `חִלְבָּה?`; spẖr (tla133040) `רָשַׁם`; smḫ (tla135600) `שָׁכַח`; nḥb.t (tla85920) `מִשְׁאָלָה`;
+  wšb (tla50340) `הֵשִׁיב`, ḫsf `עָנָה`; šrdn (tla156880) `שֶׁרְדֶנִי`; wdf (tla51620), jsq (tla31730) `הִתְמַהְמֵהַּ`; ꜥfd.t
+  (tla37490) `אֲרוֹן` / `אַרְגָּז`; mwt (tla69320) `מֵת`; dḥꜣ (tla180380) `קַשׁ`; ḥrr.t (tla109110) `פְּרָחִים`; ṯbw (tla174560)
+  `גָּבִיעַ`; sty (tla147890), ꜥḥꜣ `חֵץ`; znḥ (tla500330) `רְצוּעָה`; pr-pḏ.t (tla854386) `נַרְתִּיק־הַקֶּשֶׁת`; jsp.t `אַשְׁפָּה`; mꜣmꜣ
+  (tla67120) `דּוּם?`; šꜥy (tla152490) `עוּגַת־שַׁעַי`; ḏprtj (tla183720) `כַּד־גֶ׳פֶּרֶת`; sqnn (tla147240) `שֶׁמֶן`; bꜥ `זִלְזוּל`;
+  ḫnti̯ (tla119140) `הִפְלִיג דָּרוֹמָה`; ꜣq (tla290) `אָבַד`; wdpw (tla853409) `מַשְׁקֶה`; fꜣy.t (tla63550) `אַפִּרְיוֹן`; ḥrs.t
+  (tla109190) `חֶרֶסֶת (אֹדֶם)`; ḫnm.t (tla118140) `חֶנֶמֶת`; ḫsbd (tla120720) `כָּחֹל`; wḫꜣ "letter" `אִגֶּרֶת`; nbw.ty (tla81820)
+  `הַנּוּבְּתִי`; Jmn-ẖnm.t-nḥḥ (tla853501) `אָמוֹן־הַמִּתְאַחֵד־בַּנֶּצַח`; Mšwš (tla76410) `מֶשְׁוֶשׁ`; šmw (tla154850)
+  `עוֹנַת־הַקָּצִיר`; ḥm.t "servant" (tla104810) `שִׁפְחָה`; qnqn (tla161450) `הִכָּה`; bnd (tla850454) `קִשּׁוּא?`.
+- Names (first occurrence vocalized): `פַּסֶג`, `בָּאכֶנְחוֹנְסוּ`, `עַנְחֶף`, `חֶדְנַחְט`, `קָאשׁוּתִי`, `תָּא־בָּאכִי`,
+  `וֶסֶרְמָאַתְרַא־מֶרִיאָמוֹן`, `אִיוּפֶנְאָמוֹן`, `חוֹנְסוּמֶס`, `מֶנִינֶפֶר`, `תָּא־כָּמֶנֶת־שֵׁרִית`, `שֶׁדְסוּמוּת`, `תָּא־נֶגֶ׳מֶת`,
+  `תָּא־פֶּסֶס־[…]`, `כֶּסִי`, `אָמוֹן־פָּא־נֶפֶר`, `תָּנֶתְתָּבֶּחֶנֶת`, `פָּחַאגִ׳י`, `פֶּתֶרְפַּינֶב`, `עַנְחְמָאַת`, `פַּיפְּנוּ`,
+  `טָאוּ־אֶן־מֶחִי־אֶם־חַאבּ`, `אִימוֹתִי`, `אָמֶנֶמִיפֶּת־נַחְט`, `חָאפִי`, `בָּאכֶנְמוּת`, `סֶר־[…]`, `פֶּר־חֶבִּית`, `אִינֶס`; Sṯj `סֶטִי`.
+
+### Lessons for the guidelines
+- Gates on Hebrew roots also catch ordinary words (`השבת` "you answered", `סוף` "end"); the remedy here was a synonym.
+- The TLA's `data` output for LR3 has letters whose first line is labelled `.x` (45.x, 49.x) or begins at `.2` (47.2):
+  keep the labels as given.
+
 ## Parallels index
+Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
+
+### Parallels index (LR1)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1.3 | n pꜣ ḫr r-ḏr tw=j ḏd n Ḥr,j-šft nb-Nn-nswt Ḏḥw,tj nb-ḫmn,w nṯr nb [nṯr,t] [nb] | של הקבר כולו. אומר אני אל חֶרִישֶׁף, אדון חָנֵס, (אל) תְּחוּת, אדון חֶמְנוּ, (אל) כל אֵל וכל [אֵלָה] | `כִּי הָיוּ בְצֹעַן שָׂרָיו וּמַלְאָכָיו חָנֵס יַגִּיעוּ` (ישעיהו ל:ד) | cognate | חנס (*Nn-nswt*, הרקלאופוליס) היא העיר הנזכרת בישעיהו, כזיהוי המקובל. |
+| 1.4 | n,tj tw=j zni̯ r =w jmi̯ n =tn [ꜥnḫ-wḏꜣ-s(nb]) ꜥḥꜥ,w qꜣi̯ jꜣw,t ꜥꜣ.t nfr.t jmi̯ n =tn ḥ⸢z(w),t⸣ | אשר עובר אני על פניהם, לתת לכם [חיים, שלום, בריאות], משך ימים ארוך, זקנה גדולה וטובה; לתת לכם חסד | `וְאַתָּה תָּבוֹא אֶל אֲבֹתֶיךָ בְּשָׁלוֹם תִּקָּבֵר בְּשֵׂיבָה טוֹבָה` (בראשית טו:טו) | equivalent | "זקנה טובה" כברכה; במצרית "זקנה גדולה וטובה" היא חלק קבוע מן הברכה במכתב. |
+| 1.6 | dwꜣ,w ḥr ꜥ.wj pꜣ nṯr jnk pꜣ n,tj jb (=j) r ptr =tn r sḏm ꜥ =tn m-[mn,t] yꜣ | מחר – בזרועות האל. אני הוא אשר לבי (נכסף) לראות אתכם, לשמוע את מצבכם יום יום. אכן, | `אַל-תִּתְהַלֵּל בְּיוֹם מָחָר כִּי לֹא-תֵדַע מַה-יֵּלֶד יוֹם` (משלי כז:א) | equivalent | אותה ענווה לפני המחר; [מקבילה: AM 22.7 `שב לך בזרועות האל`] – במוסר אמנמופה "זרועות האל" הן מקום המנוחה של השותק; כאן הן המקום שבו מונח המחר. |
+| 1.9 | nfr bn jnk pꜣy =tn bjn jwnꜣ jḫ ḏd =tn n Jmn-ns,wt-tꜣ,wj Mri̯-s-gr jni̯ wj jw [=j] [ꜥnḫ.k] | הטוב שלכם, אינני הרע שלכם כלל! אמרו נא אל אָמוֹן כִּסְאוֹת שְׁתֵּי הָאֲרָצוֹת ואל מֶרֶתְסֶגֶר: הבא אותי כשאני [חי] | `וְשַׁבְתִּי בְשָׁלוֹם אֶל בֵּית אָבִי` (בראשית כח:כא) | divergence | נדר הנוסע להשיבו בשלום אל ביתו; כאן הבקשה נאמרת בפי בני הבית אל אלי עירם, לא בפי הנוסע. |
+| 1.v6 | jrm =tn mtw =tn swnwn n =f mtw =tn ḏd n =f šdi̯ wj | עמכם, ותחלו את פניו, ותאמרו לו: חלץ אותי! | `וַיְחַל מֹשֶׁה אֶת פְּנֵי יְהוָה אֱלֹהָיו` (שמות לב:יא) | equivalent | "לחלות פנים" של אל: לרכך אותו בתחינה; *swnwn* הוא "ללטף, להחניף", אותה תנועה של ריכוך. |
+| 2.1 | [zẖꜣ(,w]-) [Ḏḥw,tj-ms,w] [-n-pꜣ-ḫr-ꜥꜣ-šps,j] ⸢n⸣ ⸢ḥḥ⸣ ⸢m⸣ ⸢rnp,t.pl⸣ n [pr]-ꜥꜣ n ⸢zẖꜣ(,w)-⸣ Bw-[t]h-Jmn -n-pꜣ-ḫr | [הסופר] [גחותימס] [של הקבר הגדול והנכבד] של אלפי אלפי השנים של [פרעה] אל הסופר בותהאמון של הקבר. | — | cognate | `פַּרְעֹה` – *pr-ꜥꜣ*, "הבית הגדול", כינוי המלך, הוא מקור המלה העברית (מלה שאולה; `../renderings.md` §4.2). |
+| 3.2 | m ꜥnḫ-wḏꜣ-s(nb) ḥz(w,t) Jmn-Rꜥw nswt-nṯr,pl tw=j ḏd n nꜣ nṯr.pl n pꜣ tꜣ jmi̯ n =t[n] [ꜥnḫ-wḏꜣ-s(nb]) [ꜥḥꜥ,w] [qn,w] | בחיים, שלום, בריאות, בחסד אמון־רַא, מלך הָאֵלִים. אומר אני אל אֵלֵי הארץ לתת לכם [חיים, שלום, בריאות], [משך] [ימים] [רב], | `וַאֲמַרְתֶּם כֹּה לֶחָי וְאַתָּה שָׁלוֹם וּבֵיתְךָ שָׁלוֹם וְכֹל אֲשֶׁר לְךָ שָׁלוֹם` (שמואל א כה:ו) | equivalent | ברכת השלום שבראש הדברים אל אדם רחוק; במצרית – "חיים, שלום, בריאות" (*ꜥnḫ wḏꜣ snb*) ובחסד האל. |
+| 3.3 | jꜣw,t ꜥꜣ.t nfr jmi̯ n =tn ḥz(w,t).pl qn,w jmi̯ jwi̯ =j [mtw] =j ⸢mḥ⸣ [qn]j | זקנה גדולה וטובה; לתת לכם חסדים רבים; לתת שאבוא [ו]אמלא [חיקי] | `וַיָּרָץ לִקְרָאתוֹ וַיְחַבֶּק לוֹ וַיְנַשֶּׁק לוֹ` (בראשית כט:יג) | divergence | החיבוק של הבא מן הדרך; במצרית "למלא את החיק" באהוב (SS 133 "תמלא את חיקך בילדיך"). |
+| 3.6 | Ḏbꜣ jw =j pḥ =f r dmj Ꜣbw jw =f ḏd n =j r-ḏd ky zp bn jw =k jy | אדפו, והגעתי אליו אל העיר יֵב, והוא אמר לי לאמור: פעם אחרת – לא תבוא?, | `מִמִּגְדֹּל סְוֵנֵה וְעַד גְּבוּל כּוּשׁ` (יחזקאל כט:י) | cognate | העיר שבגבול הדרום של מצרים: יב (*Ꜣbw*, "פיל", אלפנטינה) עומדת מול סְוֵנֵה (אסואן), וכך נקראת ב"פפירוסי יב" הארמיים של המושבה היהודית שישבה בה מאות שנים אחר כך. |
+| 3.9 | r pḥ Pꜣ-nḥsj r pꜣ n,tj sw j:m =f ḫru̯ =f jḫ ḏd =k n Jmn-ns,wt-tꜣ,wj pꜣy =j nb | להשיג את פָּנֶחְסִי במקום אשר הוא בו – אמר הוא. אמור נא אל אמון כסאות שתי הארצות, אדוני: | `פִּינְחָס בֶּן אֶלְעָזָר בֶּן אַהֲרֹן הַכֹּהֵן` (במדבר כה:ז) | cognate | השם העברי פינחס הוא השם המצרי *Pꜣ-nḥsj*, "הכושי" (כך גם פינחס בן עלי, שמואל א א:ג). |
+| 4.11 | m nꜣ n,tj ḫnr m sḫ,t.pl jw nꜣ n,tj m nꜣ mẖr.ypl smn s.w,t.pl ⸢wnn⸣ pꜣ | מאלה המפוזרים בשדות, כשאלה אשר בממגורות נשארים במקומם. כאשר | `נָשַׁמּוּ אֹצָרוֹת נֶהֶרְסוּ מַמְּגֻרוֹת כִּי הֹבִישׁ דָּגָן` (יואל א:יז) | equivalent | הממגורות של התבואה; במצרית *mẖr*, ממגורת הלבנים העגולה של החצר. |
+| 4.v10 | r šꜣꜥ-m pꜣ tꜣš n Pꜣ-Rꜥw nfr,yt-r tꜣ šd,w n pꜣ tꜣš mtw =k nwi̯ r tꜣj šrj,t n | מגבול פָּרַא עד החלקה של הגבול, ותדאג לבתו הזאת של | `לֹא תַסִּיג גְּבוּל רֵעֲךָ` (דברים יט:יד) | equivalent | *tꜣš* "גבול" של שדה; כאן בלי איסור, רק תיאור של חלקה (`../renderings.md` §5.2: `גְּבוּל` רק ל־*tꜣš*). |
+| 7.6 | pꜣ ⸢(j)m(,j)-rʾ⸣-mšꜥ pꜣy =k nb mtw Jmn jni̯ =k jw =k wḏꜣ.t mtw =j mḥ | שר־הצבא, אדונך; ויביא אותך אמון כשאתה שלם, ואמלא | `וַיִּכְתֹּב דָּוִד סֵפֶר אֶל יוֹאָב` (שמואל ב יא:יד) | equivalent | שר־הצבא כאדונו של הכותב: פיענח, "שר־הצבא", הוא השליט של הדרום, ואליו נשלחים מכתבים ומאתו פקודות (ראו מכתבים 21, 34, 35 ב־LR2). |
+| 7.8 | jkm-ꜥꜣ n,tj hn =k n =f ꜣ,t =k mtw nꜣy =k sn.pl nꜣy =k sḫpr.pl ptr =k | המגן הגדול, אשר השענת עליו את גבך; ויראו אותך אחיך וחניכיך | `מָגִנִּי וְקֶרֶן יִשְׁעִי` (שמואל ב כב:ג) | equivalent | האל כמגן; כאן "המגן הגדול" הוא כינוי של אמון כסאות שתי הארצות. |
+| 7.16 | ḫr m-dj ⸢pꜣ⸣ ḏd j:jri̯ =k n =j tꜣ mdw n tꜣ r(m)ṯ m nʾ,t r-ḏd m-jri̯ ḫꜣꜥ | והרי, (באשר) לדבר אשר אמרת לי בעניין האשה אשר בנֹא, לאמור: אל תטיל | `הֲתֵיטְבִי מִנֹּא אָמוֹן` (נחום ג:ח) | equivalent | *Nʾ.t*, "העיר" (תבי), היא `נֹא` של המקרא, ואמון שלה הוא "נֹא אָמוֹן". |
+| 9.7 | nḏnḏ =k m-dj =f jw =f ḏd n =j tw=k ꜥnḫ.tj tw=k m-šs jw ḥꜣ,tj =j ꜥnḫ jw jr,t.j =j wn jw =j fꜣ.y ḏꜣḏꜣ =j | שאלתי אותו עליך, והוא אמר לי: חי אתה, כשורה אתה. ולבבי חי, עיניי פקוחות, נושא אני את ראשי, | `וַתְּחִי רוּחַ יַעֲקֹב אֲבִיהֶם` (בראשית מה:כז) | equivalent | האב הזקן ששומע שבנו חי, ו"רוחו חיה"; כאן "לבבי חי". |
+| 9.9 | j.n =k pḥ =w r =j r-ḏr wp tꜣj šꜥ,t j:ḏi̯ =k n ꜣꜥꜥ Stẖ,j pꜣ sn n wḥꜥ,w Pꜣ-nfr-m-nb jn | – אמרת. הגיעו אליי כולם, חוץ מן המכתב הזה אשר נתת למתורגמן סֵתִי, אחיו של הצייד פָּנֶפֶר־אֶם־נֶבִּי: הוא | `וְהֵם לֹא יָדְעוּ כִּי שֹׁמֵעַ יוֹסֵף כִּי הַמֵּלִיץ בֵּינֹתָם` (בראשית מב:כג) | equivalent | המתורגמן בין מצרים לזרים; כאן *ꜣꜥꜥ*, "המדבר לשון זרה", מתורגמן במחנה בנוביה. |
+| 9.12 | 5 hnw n ḥ(n)q(.t) m-mn,t m pꜣy =f bꜣk,w ḫr srwi̯ =st pꜣ mr j:wn j:m =j [m-dy] | חמישה הִין של שכר יום יום כתמורתו. והרי סילקה (אותה) המחלה אשר הייתה בי. [אל] [תניחו] | `בְּשֶׁמֶן כָּתִית רֶבַע הַהִין` (שמות כט:מ) | cognate | *hnw* "הין", מלה מצרית שאולה בעברית (`../renderings.md` §15.6.1). |
+| 9.20 | pꜣ rꜥy,t ḫr m-dj nꜣ zẖꜣ(,w).pl j:ḥwi̯ tꜣ p,t r =w m tꜣ ꜥ,t n zẖꜣ(,w) Ḥr(,w)-j-šrj | של שער הבית. והרי, (באשר) לכתבים אשר המטירו עליהם השמיים בחדר של הסופר חוֹרִי־שֵׁרִי, | `וַיהוָה הִמְטִיר עַל סְדֹם וְעַל עֲמֹרָה גָּפְרִית וָאֵשׁ` (בראשית יט:כד) | equivalent | "להמטיר" כפעולה של השמיים; במצרית *ḥwi̯ tꜣ p.t* "השמיים היכו", דרכה של המצרית לומר "ירד גשם" – דבר נדיר בתבי, ולכן ראוי לדיווח. |
+| 9.22 | jw =j sfḫ =w ꜥn jw =k jni̯.t =w r-ẖr,j jw =n wꜣḥ m tꜣ mꜥḥꜥ,t Jmn-nḫt,w pꜣy =j jtj | אתיר אותם שוב; ואתה הורדת אותם, והנחנו (אותם) בבית־הקבורה של אָמוֹנַחְט, אבי. | `וּנְתַתָּם בִּכְלִי חָרֶשׂ לְמַעַן יַעַמְדוּ יָמִים רַבִּים` (ירמיהו לב:יד) | equivalent | גניזה של מסמכים לשמירה לאורך ימים; כאן הכתבים נגנזים בקבר המשפחה. |
+| 9.v3 | r mdwi̯ m-dj r(m)ṯ.pl-nb j:ṯtṯt jrm ky j:jri̯.t Jmn jni̯.t ⟨=j⟩ jw =j wḏꜣ.k | מלדבר עם כל אדם הרב עם אחר. אמון הוא אשר יביא אותי כשאני שלם. | `עֹבֵר מִתְעַבֵּר עַל רִיב לֹּא לוֹ` (משלי כו:יז) | equivalent | ההרחקה מן המעורב בריב של אחרים; כאן עצת אב פוליטית: בתבי של פיענח, דיבור עם המתקוטטים מסוכן. |
+| 9.v7 | mrkb,t.pl n nꜣ r(m)ṯ.pl n,tj m ⸢sḫ,tj⸣ [mj,tt] [mtw] ⸢=k⸣ wḏi̯ mḏꜣ,w H⸢d⸣-[n]ḫt | המרכבות של האנשים אשר בשדה [כמו] [כן], [ו]תשגר את המגאי הֶדְנַחְט, | `וַיֶּאְסֹר יוֹסֵף מֶרְכַּבְתּוֹ` (בראשית מו:כט) | cognate | *mrkbt* היא המלה השמית "מרכבה", ששאלה המצרית בימי הממלכה החדשה, עם המרכבה עצמה; המכתב משתמש בה כמלה מצרית רגילה. |
+| 10.4 | Ꜥnq,t jmi̯ ꜥnḫ =tn jmi̯ snb =tn jmi̯ rnpi̯ =tn rꜥw-nb zp-2 | (ו)עַנְקֶת: תנו שתחיו, תנו שתבריאו, תנו שתתחדשו בכל יום ויום. | `תִּתְחַדֵּשׁ כַּנֶּשֶׁר נְעוּרָיְכִי` (תהלים קג:ה) | equivalent | ההתחדשות כברכה; במצרית *rnpi̯*, מן *rnp.t* "שנה": "להיות צעיר כשנה החדשה". |
+| 14.v4 | jw =j zꜣu̯ =k jw =j jni̯.t =k jw =k ⸢w⸣ḏꜣ.tj jw =k mḥ jr,t.j =k m pꜣ wbꜣ =j | אשמור אותך, אביא אותך כשאתה שלם, ותמלא את עיניך בחצרי – | `יְהוָה יִשְׁמָרְךָ מִכָּל רָע יִשְׁמֹר אֶת נַפְשֶׁךָ` (תהלים קכא:ז) | equivalent | הבטחת השמירה של האל לנוסע; כאן היא ניתנת בתשובת אורקל, בגוף ראשון של האל. |
+| 15.v9 | kꜣmn jw bw jri̯ =f ptr =k ḫr nꜣy =k r(m)ṯ.pl ḏr,w ꜥnḫ-wḏꜣ-s(nb) | עיוורת, כי אינה רואה אותך. והרי אנשיך כולם חיים, שלמים, בריאים; | `וְעֵינֵי יִשְׂרָאֵל כָּבְדוּ מִזֹּקֶן לֹא יוּכַל לִרְאוֹת` (בראשית מח:י) | equivalent | עיני האב שאינן רואות; כאן ההפך: עיני הבן "עיוורות" מגעגועים, כי אינן רואות את האב. |
+| 15.v10 | mn ⟨m⟩-dj =w btꜣ m šrj r ꜥꜣ | אין אצלם פשע, מקטן ועד גדול. | `וְאֶת הָאֲנָשִׁים אֲשֶׁר פֶּתַח הַבַּיִת הִכּוּ בַּסַּנְוֵרִים מִקָּטֹן וְעַד גָּדוֹל` (בראשית יט:יא) | equivalent | "מקטן ועד גדול", הצירוף של הכלל, כמו במצרית *m šrj r ꜥꜣ*. |
+
+### Parallels index (LR2)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 16.13 | sw-mḏ bw jri̯ =j nni̯ m ṯꜣi̯ n =f mw ḫr nfr jw =k ḏi̯.t ḥꜣ,tj =k n =f ḏi̯ =f n =k ḥꜣ,tj =f | העשור; אינני נלאה מליטול לו מים. והרי טוב שתיתן את לבבך אליו, ייתן הוא את לבבו אליך, | `שׁוּבוּ אֵלַי נְאֻם יְהוָה צְבָאוֹת וְאָשׁוּב אֲלֵיכֶם` (זכריה א:ג) | equivalent | הדדיות של אדם ואל: "תן לבבך אליו – ייתן לבבו אליך". |
+| 21.7 | jw =tn ḏi̯.t sw ⟨m⟩ mstj 2 mtw =w ḫꜣꜥ ⟨=w⟩ ⟨m⟩ pꜣ mw m grḥ jw m-dj ꜥm r(m)ṯ nb n pꜣ tꜣ kt md(w),t jr pr-ꜥꜣ ꜥnḫ-wḏꜣ-s(nb) | תשימו אותם בשני סלים, ויטילו אותם אל המים בלילה, ואל תניחו לשום אדם בארץ לדעת. דבר אחר: הנה פרעה – חיים, שלום, בריאות – | `הָבוּ אֶת אוּרִיָּה אֶל מוּל פְּנֵי הַמִּלְחָמָה הַחֲזָקָה וְשַׁבְתֶּם מֵאַחֲרָיו וְנִכָּה וָמֵת` (שמואל ב יא:טו) | equivalent | מכתב של אדון אל מבצעיו, להמית בסתר אדם שאיננו רצוי; שם המלך אל שר־הצבא, כאן שר־הצבא אל הפקידים. מוטיף משותף לממלכות, לא תלות. |
+| 26.5 | ḫr jw mꜣꜥ,t m nꜣy =f mdw,t j.n =k n bw-pw =k sḏm […] sḏd r-ḏd mꜣꜥ =tw ḏd m-wꜥ(ꜥ,w) jr jw pꜣy =k ḥr,j jwi̯ […] | והרי יש אמת בדבריו – אמרת. האם לא שמעת […] את האמרה: אמת היא (דברי) המדבר ביחידות? אם הממונה עליך יבוא […] | `יָפִיחַ אֱמוּנָה יַגִּיד צֶדֶק` (משלי יב:יז) | divergence | אמרה על דובר האמת; במצרית האמרה מעדיפה את מי שמתלונן בשקט, ביחידות, ולא ברבים. |
+| 29.2 | zꜣ-[nswt]-n-Kꜣš ⸢(j)m(,j)-rʾ⸣-ḫꜣs,w[t]-rs,pl (j)m(,j)-rʾ-šnw,t.pl-n-šnw,t.pl-pr-ꜥꜣ-ꜥnḫ-wḏꜣ-s(nb) | בן־[המלך] של כּוּשׁ, הממונה על הארצות הנכריות של הדרום, הממונה על אסמי פרעה – חיים, שלום, בריאות –, | `וּבְנֵי חָם כּוּשׁ וּמִצְרַיִם וּפוּט וּכְנָעַן` (בראשית י:ו) | cognate | *Kꜣš* היא `כּוּשׁ` של המקרא: נוביה שמדרום למצרים. |
+| 29.13 | nꜣ rmṯ-jz,t.pl ḫr jw =j ꜥḥꜥ m-ẖnw =w jw =j ⸢ꜥš⸣ =st n =w jw =w {r}ḏd jri̯.y =n zp-2 | (ואת) אנשי־הצוות; והרי עמדתי בתוכם וקראתי אותו (באוזני)הם, והם אמרו: נעשה, נעשה | `כָּל הַדְּבָרִים אֲשֶׁר דִּבֶּר יְהוָה נַעֲשֶׂה` (שמות כד:ג) | equivalent | הקריאה בקול באוזני הקהל, והקהל עונה פה אחד "נעשה"; כאן הפקודה היא של שר־הצבא, והתשובה – "נעשה, נעשה". |
+| 29.14 | m pꜣ j:ḏd pꜣy =n nb m pꜣy =w ꜥꜣ m pꜣy =w šrj ḫr wnn tw=j nꜥy m Nʾ,t jni̯ nꜣ | כפי שאמר אדוננו – גדולם וקטנם. והרי כאשר הלכתי לנא להביא את | `וְלֹא נֶעְדַּר לָהֶם מִן הַקָּטֹן וְעַד הַגָּדוֹל` (שמואל א ל:יט) | equivalent | "גדול וקטן", הצירוף של הכלל. |
+| 29.v14 | ḫr jri̯ n =k Jmn-Rꜥw nswt-nṯr,pl nfr nb bn jw =k (j)ꜣt m nkt jw =j hꜣb r rḏi̯.t | והרי יעשה לך אמון־רַא, מלך הָאֵלִים, כל טוב, ולא תחסר דבר. שולח אני כדי להודיע | `יְהוָה רֹעִי לֹא אֶחְסָר` (תהלים כג:א) | equivalent | "לא תחסר דבר" כברכה; במצרית *ꜣtj* "לחסור" (LR1 3.11). |
+| 31.7 | jni̯ pꜣ mn n nꜣ ꜥ n mrkbt n,tj m tꜣ s,t | הביאו את שארית המוטות של המרכבה אשר במקום | — | cognate | `מֶרְכָּבָה` – *mrkbt*, מלה שמית במצרית (LR1 9.v7). |
+| 31.12 | nfr,yt nꜣ r(m)ṯ-jz.pl r-ḏr jw m-dj ꜥšg wꜥ | ועד אנשי־הצוות כולם; ואל תניחו לאחד לעשוק | `לֹא תַעֲשֹׁק אֶת רֵעֲךָ` (ויקרא יט:יג) | equivalent | איסור לעשוק את הרע; כאן פקודה של שר־הצבא על חלוקת העבדים, שלא ישתלט אחד על חלקו של חברו. |
+| 37.7 | mtw =w tm jtḥ =w m wꜥ jp,t ꜥꜣ.t j.n =k tꜣy =k šꜥ,t spr.tw r pꜣ n,tj ṯꜣ,tj jm | ולא ימשכו אותם באֵיפָה גדולה – אמרת. מכתבך הגיע אל (המקום) אשר הווזיר שם, | — | — | [cognate: loanword] `אֵיפָה` – *jp.t*, מידת התבואה; `לֹא יִהְיֶה לְךָ בְּבֵיתְךָ אֵיפָה וְאֵיפָה` (דברים כה:יד) – "גדולה וקטנה"; איפה גדולה למדידה היא בדיוק מה שהסופר חושש ממנו. |
+
+### Parallels index (LR3)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 41.4 | pꜣ mtr n ꜥḏꜣ j:ḏd.n =j […] pꜣj r(m)ṯ jw =st m mdw,t n | עדות השקר אשר אמרתי […] האיש הזה, כשהיה זה עניין של | `לֹא תַעֲנֶה בְרֵעֲךָ עֵד שָׁקֶר` (שמות כ:יב) | equivalent | "עדות שקר" כצירוף קבוע; כאן הכותב מודה בעדות שקר ומבקש לסגור את העניין. |
+| 61.3 | Mn-mꜥꜣ,t-Rꜥw-stp-n-Ptḥ ꜥnḫ-wḏꜣ-s(nb) zꜣ-Rꜥw nb-ḫꜥ,w Rꜥw-msi̯-s(w)-ḫꜥi̯-m-Wꜣs,t-mrr-Jmn-nṯr-ḥqꜣ-Jwn,w ꜥnḫ-wḏꜣ-[s(nb]) | מֶנְמָאַתְרַא־סֶטֶפֶּנְפְּתָח – חיים, שלום, בריאות –; בן רַא, אדון הכתרים: רַעְמְסֵס־חַעֶמְוָאסֶת־מֶרֶרְאָמוֹן, האל, שליט אוֹן – חיים, [שלום, בריאות]. | — | — | [cognate: loanword] `אוֹן` – *Jwnw*, עיר השמש: `וַיִּתֶּן לוֹ אֶת אָסְנַת בַּת פּוֹטִי פֶרַע כֹּהֵן אֹן לְאִשָּׁה` (בראשית מא:מה). |
+| 61.6 | pꜣ ꜥꜣ-n-pr wdp,w-n-pr-ꜥꜣ ꜥnḫ-wḏꜣ-s(nb) ḏḏ,w jwt =f m nꜣ sḥn.pl n pr-ꜥꜣ ꜥnḫ-wḏꜣ-s(nb) pꜣy =f nb | גדול־הבית, המשקה של פרעה – חיים, שלום, בריאות –, אשר נשלח, ובא בהוראות פרעה – חיים, שלום, בריאות –, אדונו, | `שַׂר הַמַּשְׁקִים` (בראשית מ:ב) | equivalent | משקה המלך כאיש אמונו; כאן הוא שליח המלך לדרום. |
