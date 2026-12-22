@@ -117,3 +117,13 @@ folder; the identification as diorite goes in the apparatus at its first occurre
 lead, not a split here); the refrain *ḫe₂-na-nam* in the decrees = `– כך יהי לו!` (a decree, against ETCSL's "truly it
 was so"); *bur₁₂* `עקר`, *ze₂-er* `תלש` (the Lament for Sumer and Urim; Lugalbanda's *bur₁₂* `תלש` is a split for the
 lead). The `מהר` gate now reserves only the plene `מוהר` (unvocalized `מהר` is "quickly" / `מיהר`).
+
+### 5.4 Part 4 – T2, LUG 377–726 (merged 2026-12-21)
+The stone table (≈ 50 stones) and the 15 judgement formulas of `1-מעשי-נינורתה/project.md` are binding. Coordinator:
+*esi* `אֶבֶן־הָהָבְנִים` in the whole text; the seized-girl gate is licensed by *igi* (`עֵינָהּ` "her eye", LUG 720);
+the stone *šaba* is transcribed `אבן־השַׁבָּא` (as Saba `סַבָּא`); T2's open decisions 12–16 go to the reviewer.
+
+### 5.5 Part 5 – T3, ANG 1–208 (merged 2026-12-22)
+The proposals of `1-מעשי-נינורתה/project.md` "Part 5 (ANG 1–208)" are binding (the trophy, hanging and weapons
+refrains; the chariot parts; the weapons). The translator finished before a 5-hour stop; its open decisions 17–23 go to
+the reviewer.

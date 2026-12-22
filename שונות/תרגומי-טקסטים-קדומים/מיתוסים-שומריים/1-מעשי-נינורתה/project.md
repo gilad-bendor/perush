@@ -283,6 +283,100 @@ Translator T (Round 10 run 2, 2026-12-21), resumed. Part 1's *esi* aligned to `�
   prefix; 572 *sur₃* "ditch", *mu₂* "grow" (ETCSL "brazier", "burnt") marked; 663 and 721 *si sa₂* "straight", not
   "just"; 387, 667, 710 *kug* "pure", not "holy".
 
+## Part 5 (ANG 1–208)
+Translator T (Round 10 run 2, 2026-12-21). Wrote the file header, the `## ` headings (ten sections) and
+`translation--intro-ANG.rtl.md`; followed the tables above (trophies, weapons, epithets) letter for letter.
+
+### Progress
+- ANG 1–208 drafted (the whole text, 208 entries). Three review passes: (a) fidelity against the transliteration
+  (prefix chains: *na-* + ḫamṭu `אכן` in 32–40, 50–51, 65, 69; *na-* prohibitive `אַל` 88–89; *ḫe₂-*/*ḫa-* + marû wishes
+  152–158, 166–174, 180–182; *u₃-* "after" 128; *-a-aš* "because" 94; *nu-* `לא` 78, 95; brackets: whole restored words
+  only – 28, 124, 184 corrected at this pass); (b) consistency (`lexmap ANG`; the trophy names, `נינורתה, בן אנליל`,
+  `בזרוע גבורת־`, the three refrains; vocalization at the first occurrence only – the later האנונה, האכור, ניפור,
+  אשומשה, המיטום, the trophies of 57–62 unvocalized at this pass); (c) the Hebrew read aloud (36 `ממלוא השמים, מתבל`;
+  speech quotes balanced: Nuska 81–97, Ninlil 110–112, Ninurta 114–174, Ninkarnuna 180–186), and the apparatus scanned
+  for reserved words (`עולם`, `מזמור` removed from notes and header).
+- `myth_tools.py verify ANG`: 0 problems, no undrafted entries; `check_bible_quotes.py`: 0 problems.
+
+### Open decisions
+17. **119** *kur-re ba-ra-ab-[e₃]* read with the strong negative *bara-* (`ההר בַּל יצא (ממנו)?` – the mountain did not
+    escape the battle, as the nets of 137 and 145), against ETCSL's "overflowed in the mountains" (*ba-* + *-ra-*). Our
+    analysis, marked `?`.
+18. **7, 8, 31** *nam a₂ X-še₃* read as *nam … -še₃* "because of" (`בעבור זרועך …`), against ETCSL's abstract *nam-*
+    ("in your massive might"); *a₂ gur-ra* kept as an image, `*כפופה*` (the flexed arm).
+19. **109** *na-mu-un-ne* (marû) affirmative `אכן אומרת` – the context excludes a prohibitive; 88–89 *nam-mi-ib-ḫu-luḫ-[X]*
+    prohibitive `אַל תבהיל` (the marû stem is broken). For the reviewer, with LUG's *na-* decisions.
+20. **Splits by sense** (one lemma, two Hebrews): *gi₄* `השיב` (50, 94, 128, 159) / "send" `שלח` (95, 97); *kišib-la₂*
+    `נושא־החותם` (93) / "grip" `אחיזה` (150); *zid* `נאמן` (194) / "right (hand)" `ימין` (129, 147); *ma₅* "burn" `שורף`
+    (151; the canon's *ma₅* "grind" `כתש`); *meš₃* "hero" `גיבור` (132; LUG's *meš₃* tree `עץ־המֵס`); *šu du₇* `שלם־היד`
+    (15, 81) / of an object `מושלם ביד` (148); *gaba-ĝal₂* a chariot part `מגן־החזה` (62; Šulgi's adjective `התקיף`);
+    *ud* `סערה` / "day(light)" `יום`, `אור־היום` (144, 158; the canon's split).
+21. **105** *me ĝar* read as *niĝ₂-me-ĝar* "silence" (`*דממה*`), where ETCSL has "were amazed".
+22. **208** *šir₃-gid₂-da* translated `שיר ארוך` (the Šulgi hymns' `שירים ארוכים`), not transcribed as a genre name
+    (ETCSL "Šir-gida"); the note names the genre.
+23. **Uncertain words kept marked:** *igi tab-tab* `*כפול־העין*` (66; ETCSL "all-seeing"); *an ba₉-ra₂* `*מרחוק*` (78);
+    *galam* of a range `*מדורג*` (125; the canon's *galam* `מחוכם`); *še-er-du₈-na* transcribed `שֶׁרְדּוּן?` (57); *kiš-gag*
+    `יתד־המוט?` (61); *DUB.GAG* `הדוקרן?` (138); *keše₂* `*קשור*?` (116); *KA sizkur₂ ba-ni* `*את פי* תפילתו` (188);
+    *ši-maḫ-e-en* (5–6) `נשגב אתה` (*ši-* unexplained).
+
+### Proposals for the corpus renderings
+- **Fixed strings (copy letter for letter):** the trophy refrain *X Y-ta nam-ta-an-e₃* = `את X – מן Y – אכן הוציא;`
+  (32–40); the hanging refrain *X Y-a bi₂-in-la₂* = `את X – ב־Y תלה;` (53–63); the weapons refrain *X-ĝu₁₀
+  mu-da-(an-)ĝal₂-la-am₃* = `X שלי – עמי הוא;` (129–151, unchanged when X is plural); *a₂ nam-ur-saĝ-ĝa₂-(ni/zu/ĝu₁₀)* =
+  `(ב)זרוע גבורת(ו/ך/י)`; *ni₂-zu-še₃ ĝeštug₂-zu* = `לנפשך – אוזנך!`; *nam-mi-ib-ḫu-luḫ* = `אַל תבהיל!`; *mu-na-ni-ib-gi₄-gi₄*
+  = `משיב לה/לו:` (= Inana's Descent 91); *šag₄-zu ḫe₂-em-ma-ḫuĝ* = `לבך ישקוט!`; *šag₄-ga … bar-ra … dug₄* = `את אשר בלב –
+  … ; את אשר בחוץ – …`; *inim dug₃ lugal-la su₃-ra₂-še₃* = `דבר טוב על המלך – לרחוק –`; *giri₁₇ šu ĝal₂* `יד על אף שָׂם`
+  (106, 158; the canon); *ki su-ub* / *giri₁₇ ki su-ub ak* `נשק את הארץ` / `באף את הארץ ינשקו` (13, 160); *ur-saĝ šu du₇-a*
+  `גיבור שלם־היד` (= Šulgi B); *ĝiri₃-ni nam-mi-in-gub* `את רגלו אכן הציב` (= LUG 648); *inim-bi ka-ga₁₄-na um-ma-da-ĝal₂-la*
+  `עוד הדבר הזה בפיו נתון` (≈ Dumuzid's Dream 70); *iri ki aĝ₂* `העיר האהובה`.
+- **Trophies (Angim only):** *am* `ראם`, *ab₂* `פרה`, *immal₂* `פרת־בר` (the canon); the chariot parts: *{ĝiš}gag*
+  `יתד`, *a₂ šudul* `זרוע העול`, *saḫar-gi₄* `מגן־העפר`, *saĝ dur₂* `ראש המושב`, *še-er-du₈-na* `שֶׁרְדּוּן?`, *ad-us₂*
+  `קורת־האורך`, *ki-ĝiri₃* `מדרך־הרגל`, *erin₂-saĝ* `ראש־הצמד`, *kiš-gag šag₄* `יתד־המוט? הפנימית`, *gaba-ĝal₂* `מגן־החזה`,
+  *tum* `קורת־הרוחב`; *e₂-su-lum-ma* `תיבת־החבלים`, *{kuš}e₂* `תיבת־העור`.
+- **Weapons (new):** *ud zu₂ 50* `סערה בעלת חמישים שיניים`; *ud-ba-nu-il₂-la* `סערה־שאין־לשאתה`; *aga-silig* `גרזן־האָגָסִילִיג`
+  (the Agade curse); *{sa}al-kad₄* `רשת־האַלְקַד`; *muš-maḫ* `הנחש הנשגב`; *ĝiri₂* `פגיון` (LUG); *kur-ra-šu-ur₃*
+  `שוטף־ההרים` (*ur₃* `שטף`, as the flood); *erim₂-a₂-bi-nu-šub* `האויב־לא־נשמט`; *ĝiškim-til₃* `סמיכתי` (the canon's
+  `סמיכה`); *pan* `קשת`; *a₂ me₃* (a weapon) `זרוע הקרב`.
+- **New words:** *a₂-ĝal₂* `בעל־הזרוע` (= Šulgi B); *dim₂* `עיצב`; *su-lim* `הוד` (Gudea); *zar* `אלומה`; *dar* `בקע`;
+  *ḫa-lu-ub₂* `עֵץ־הַחַלּוּבּ` (Gudea, the Bilgameš poems); *an-šar₂* `מלוא השמים` (Gudea); *usan₃* `שוט`; *kuš₇ … su*
+  `חורבן השקיע` (Enmerkar); *silim-ma dug₄* `"שלום" אמר`; *dum-dam za* `רעם הרעים` (LUG); *gu₂-gal* `ראש` (EWO 70);
+  *kišib-la₂* `נושא־החותם` (Šulgi C); *peš₂* `עכבר`; *a₂-ur₂* `פינה`; *buru₅* `דרור?`; *gi-sig* `גדר־קנים` (Šulgi B); *gu₂
+  guru₅* `גזם`; *ĝišgal* `מעמד` (LUG); *gi-rin* `פרחים` (155; never "holy"); *a gub₂* `מי־רחצה`; *saman* `חבל־רתמה`; *gud₃
+  us₂* `קן הדביק` (Lugalbanda); *lu₂-kar* `נמלט`; *ki-sur-ra* `גבול` (the laws); *ĝiš tuku* `שמע`; *a ri* `זרע`; *kadra*
+  `תשורה`; *su₃* (sprinkle) `זילף`; *nam-ḫe₂* `שגשוג`; *dib-dib* `עבר ועבר`; *sumur* `כעס` (LUG 15); *šir₃-gid₂-da* `שיר ארוך`.
+- **Names:** Angim `אַנְגִּים` (title); Ud-ane `אוּד־אַנֶּה`; Lugal-anbara `לוּגַל־אַנְבַּרָה`; Lugal-kur-dub `לוּגַל־קוּרְדוּבּ`
+  (Gudea); Gira `גִּירָה` (the fire god, *gira₂*); Ninkarnuna `נִין־כַּרְנוּנָּה`; Nin-Nibru `נִין־נִיפּוּר`; E-šumeša
+  `אֵשׁוּמֵשָׁה` (the canon); Ašimbabbar `אַשִׁימְבַּבַּר`; Mullil `מוּלִּיל` (110, Ninlil's Emesal).
+
+### Key findings
+- **The ancient mind.** Angim is the sequel of Lugal-e told as a ritual of homecoming: victory abroad must be tamed before
+  it enters the father's house. The trophies are taken out of every corner of the cosmos – a house, a wall, the Abzu, the
+  dust, the ends of heaven and earth, the mountain's soil and its split rock, a tree (32–40) – and hung part by part on
+  the chariot (53–63): the defeated chaos becomes an inventory. The herald Nuska's warning (88–89, "do not frighten your
+  father in his dwelling") shows the danger of the son's power to the established order; the hero answers by laying the
+  whip and the mace aside before he enters (99–100), and his requests (152–158) are all acts of de-mobilisation:
+  wash the arm, set the chariot on a pedestal, tether the captives. Enlil himself makes the gesture of submission to the
+  son (106), Ninlil speaks in Emesal (110). The divine power is then turned into civic blessing: Nibru first among the
+  cities of the brother gods, the "well of sweet water" of Sumer, a refuge where the other cities' birds nest and their
+  fugitives cool off in the hero's shade (168–174); and the closing frame (175–198) is a prayer brokered by a servant
+  god, asking the god to speak a good word for the human king to his wife in the inner chamber – the cult's chain of
+  intercession, from king to servant to god to goddess.
+- **The Bible (in the apparatus only).** The contacts are motifs of royal-divine poetry, not a source: the warrior god's
+  chariot and his return with captives and spoil (52, 53, 104, 152, 157 ↔ Ps 68:13, 18–19; Hab 3:8), the attendant
+  gods walking before and behind him (66–69 ↔ Hab 3:5, Deber and Rešep), the deluge as his weapon (73 ↔ Ps 29:10),
+  the earth trembling (85 ↔ Ps 18:8), gods and kings prostrate (13, 158, 160 ↔ Ps 29:1, 97:7, 72:9, 11; Isa 45:23), the
+  wild bull's horns (110 ↔ Deut 33:17), the weapons named one by one (129 ↔ Ps 35:2–3; Ugaritic Baal's named clubs), the
+  beloved city raised above the cities and giving water (168–171 ↔ Isa 2:2, Ps 78:68, 46:5), the birds nesting in the
+  god's city and the peoples in his shade (173–174 ↔ Ps 84:4, Ezek 17:23, 31:6). Two divergences for the commentary:
+  the entry into the temple (81, 100 ↔ Ps 24:7–10) – the psalm's gates lift their heads for the "warrior king", while
+  here the gatekeeper stops the warrior and he lays down his arms to enter; and "no other god beside you" (95 ↔ Deut
+  32:39, Isa 45:5) – here a claim that the son is Enlil's only champion, there monotheism; and an absence: the father
+  bowing to the son (106).
+- **ETCSL corrected:** 154–155 "holy water", "holy dais" – neither *a gub₂* ("bathing water") nor *gi-rin* ("flowers")
+  means holy; 155 *gu₂-en* is the assembly hall, not the "throne room"; 159 *gaba nu-gi₄* "who does not turn back the
+  breast" (retreat), not "unopposed"; 73 the king *is* the flood (no *-gin₇*); 119 read with *bara-* (open decision 17);
+  123 no "hiding" and no "like"; 125 no "because"; 170 *zi* "life", not "rise"; 191 *ud ul* "distant days", not "eternal".
+
 ## Parallels index
 
 (generated by `../build_parallels_index.py` from the annotated **הקבלה** bullets)
