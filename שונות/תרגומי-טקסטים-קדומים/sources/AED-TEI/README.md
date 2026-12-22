@@ -54,6 +54,10 @@
 | `Any--tBerlin-8934/`, `Any--pGuimet-16959/`, `Any--pSaqqara-EES-75-S-45/`, `Any--pChester-Beatty-V/`, `Any--oDeM-1063/`, `Any--oDeM-1259/`, `Any--oDeM-1639/`, `Any--oDeM-1658/`, `Any--oDeM-1659/`, `Any--oGardiner-357/` | Any, the other versions (tB, G, S, L, oD1, oD4, oD5, oD6, oD7, oG) | see `concordance_name_text_id.csv` ("Die Lehre des Ani") | 8, 23, 16, 6, 4, 5, 10, 2, 6, 15 | witnesses (AD, AN) |
 | `Neferti--pPetersburg-1116B/` | pPetersburg 1116B verso: Die Prophezeiungen des Neferti | SSUM6V6CCVGJLB2DIIB5DQ4I6U | 72 | project 14 (NF; Round 9 run 4) |
 | `Khakheperreseneb--tBM-EA-5645/`, `Khakheperreseneb--oKairo-JE-50249/` | the Complaints of Khakheperreseneb (the writing board; an ostracon) | ES5N6FKJQFCO5GTR4DVDAAUS6U, UIJINU5ZIRFNRFODPVMJDQZUYM | 20, 4 | project 15 (KP; Round 9 run 4); witness |
+| `Eloquent-Peasant--pRamesseum-A-R/`, `…--pBerlin-P-3023-B1/`, `…--pBerlin-P-3025-B2/` | the Eloquent Peasant, versions R, B1 (+ pAmherst I), B2 (+ pAmherst II) | 2NTZNJ65V5FZBCZ3BM55HZEQDQ, PVLMEE7Y45FPXBSMF47T6PNPEE, TTH5MM5DPRBI5MM2U5M5YT3RME | 195, 358, 148 | project 16 (PE: R 1,1–8,3 + B1 1–326 + B2 91–142; Round 10 run 3) |
+| `Man-and-his-Ba--pBerlin-P-3024/` | pAmherst 3 + pBerlin P 3024: Der Lebensmüde | XZIG534KFVGODK6N7G5RP7SSDE | 165 | project 17 (BA) |
+| `Ipuwer--pLeiden-I-344-recto/` | pLeiden I 344 recto: Admonitions = Ipuwer | GJA5VMSJDFAOPG6TP6ZYY3KCRI | 226 | project 18 (IP) |
+| `LRL--Late-Ramesside-Letters/` | the 61 TLA letter records (`bbawbriefe`, ed. I. Hafemann) dated Ramesses XI, with text | see `egypt_tools.py` `LR_ORDER` and `19-…/project.md` | 1,037 | project 19 (LR1–LR3) |
 - **The order of pNu's chapters** (not in AED: each chapter is its own text): the Bonn Totenbuch-Projekt's object record
   TM 134299 (`https://totenbuch.awk.nrw.de/objekt/tm134299`, field "Inhalt"; retrieved 2026-11-06 with curl – the site's
   lists load by JavaScript, but an object page is plain HTML), matched to AED in `egypt_tools.py` `NU_ORDER`.
