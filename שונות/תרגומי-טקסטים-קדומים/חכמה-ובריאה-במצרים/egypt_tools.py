@@ -977,6 +977,8 @@ def check_line(key, lab, heb, body, fixed, out):
     if re.search(r"ḥmsi̯|ḥms\b|ḥmsj|ḥms\.", license_text(key, lab)):   # `לשבת` "to sit" (ḥmsj), not the root שבת (WE 3,8)
         plain = re.sub(r"(?<![א-ת])ו?לשבת(?![א-ת])", " ", plain)
     plain = re.sub(r"(?<![א-ת])[ובלמהכש]?רא־סטאו(?![א-ת])", " ", plain)
+    # inflected verbs that a gate's prefix class misreads (LR2 25.2, 29.17, 29.v4; Round 10 run 3): שלח, בוא, הלך – not חתם, נבא, כתם
+    plain = re.sub(r"(?<![א-ת])ו?(?:שלחתם|שלחתן|שנביא|הלכתם|הלכתן)(?![א-ת])", " ", plain)
     lt = license_text(key, lab)
     if re.search(r"snb", lt):   # `בריאה` "healthy" (snb), not the root ברא (LR1 14.v9; Round 10 run 3)
         plain = re.sub(r"(?<![א-ת])[ובלמהכש]?בריאה(?![א-ת])", " ", plain)

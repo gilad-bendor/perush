@@ -246,4 +246,97 @@ repeated-line check finds no difference). `שב לך בזרועות האל` (AM 
 - **Letters invert the heading for superiors**: read the content before titling a letter "X to Y"; the TLA's German
   itself reads the heading literally in some letters (7, 14) and by the convention in others (12, 13, 15).
 
+## LR2 16–37 (Round 10 run 3, translator 4)
+
+### Scope
+Letters 16–37 (346 lines, 22 papyri: pTurin 1971 … pGeneva D 191), in `annotated-LR2.rtl.md`; the intro
+`translation--intro-LR2.rtl.md` ("# מכתבים 16–37: שר־הצבא, הבית והפקודה בלילה"); built into `translation-LR2.rtl.md` and
+`translation.rtl.md`. The LR1 formulas and names (renderings §15.6.5) copied byte for byte.
+
+### Sources consulted
+`egypt_tools.py data LR2` (TLA lemmas and glosses), `tr LR2` (the TLA German, read only after drafting), `lexmap`,
+renderings §§3–4, §11–§15 (ẖdb `הֵמִית` §14; qnb.t `מוֹעֶצֶת־הַשּׁוֹפְטִים`, smtr `חֲקִירָה`; ṯꜣtj `וְזִיר`; ẖꜣr `שַׂק`;
+jp.t `אֵיפָה`), the LR1 section above.
+
+### Decisions
+1. **Piankh's letters** (18–22, 24, 28?, 29 reply, 31, 33?, 34, 35): opening `שר־הצבא של פרעה – חיים, שלום, בריאות – אל הסופר
+   טיארוי (של הקבר)` (the LR1 opening with `שר־הצבא של פרעה` for the scribe's title); closing *jḫ rḫ=k sw* `דע נא את זאת.`
+   Piankh's letters have no prayer; 35 (to Nodjmet) has the full greeting and prayer.
+2. **The order on the two Medjay (21, 34, 35):** wherever the Egyptian is identical the Hebrew is identical (21.2 = 34.2,
+   21.3 = 34.3; 35.5–35.v2 the feminine of 34.2–34.6); *ẖdb* `המית` (34.6 `ותמית`, 35.v2 `תגרמי שימיתו`); *ḫꜣꜥ* `הטיל`;
+   *mstj* `סל`; *m grḥ* `בלילה`. The differences are kept and noted (see "On its own terms"). A footnote at 21.7, 34.6, 35.v2.
+3. **Addresses:** superior first as in LR1 (30.1 Butehamun → Shedsuhori; footnote); 35.v4 `… נוג׳מת, מאת הסופר קני־חנום`
+   (TLA "von"; footnote); `הוא (מכתב) אל X` for *jw=st n X* (30.v2).
+4. **Grain arithmetic (37):** numbers in words (`מאה שישים ושניים וחצי`); ẖꜣr `שק`, jp.t `אֵיפָה` (vocalized at first),
+   hnw `הין`; jt `שעורה`, bd.t `כוסמת`; ḥtp-nṯr `קורבן־האל`; Jmn-ẖnm-nḥḥ `אמון־המתאחד־בנצח` (Medinet Habu).
+5. **ḫt "closure" `סגירה`** (37.v3, as 29.v10), never `חותם` (§4.2 gate); mhn `ארגז` (`תיבה` is ḏbꜣ.t's, gate).
+6. **šꜥ.t "knife"** (31.v5, tla152310) = `סכין`, the homograph of šꜥ.t "letter" `מכתב` (tla152350); noted.
+7. **ms-ḫr** `ילד־הקבר` (LR1 `יַלְדֵי־הַקֶּבֶר`); wꜥb `הטהור` (the corpus); jtj-nṯr `אבי־האל`; (j)m(j)-rʾ-pr `ממונה־הבית`; stm
+   `כוהן־הסם`; jdnw `סגן`; ꜥꜣ-n-št `גובה־המס` (TLA "(?)": `?` at the first, 33.3).
+8. **Jwnw in 36.5** is Armant (`אִיוּנוּ`), not Heliopolis; noted.
+
+### Open decisions for the user
+- 37.15–37.17 (the crew's "third measuring", *sꜣwj*) and 30.7/30.10–30.11 (Butehamun's sayings) are obscure; rendered
+  literally with `?` and a note.
+- 37.v4 *mtw=n* "and we will speak": kept as written (TLA emends to "ihr").
+- The three gate false positives below (verify reports them; the Hebrew is the plain verb).
+
+### Progress log
+- 2026-12-22: letters 16–37 drafted letter by letter, `fill` + `verify LR2` after each; three review passes (formulas
+  byte for byte against LR1 and 21/34/35; names vocalized at first occurrence and the trap words; bracket and gate check);
+  `build LR2`; `verify LR2 --strict`: 346/346, 0 repeated-line differences, **3 problems = gate false positives**:
+  25.2 `שלחתם` ("you sent", root שלח) trips the חתם gate; 29.17 `שנביא` ("that we bring", root בוא) trips the נבא gate;
+  29.v4 `הלכתם` ("you went") trips the `כֶּתֶם` gate. Reported, not written around. `check_bible_quotes`: 0 problems
+  (annotated, intro, translation-LR2, translation).
+
+### The text on its own terms
+- **The secret order** (21, 34, 35). To the old scribe Tjary (21) it is conditional and indirect: "if it is found true",
+  two baskets, the water at night, no verb of killing; to the controller Payshuuben (34) it is plain: "and kill (them)
+  (*ẖdb*), and throw them into the water at night", no condition, no baskets, "let no one in this land know"; to Nodjmet
+  (35) – after a warm greeting and prayer – "have them killed, have them thrown into the water at night". Each of the
+  three is told to unite with the other two. There is no court: the inquiry is in Piankh's house; the river leaves no
+  body and no tomb. In the same letter (21.7–21.v1) Piankh asks "Pharaoh – over whom is he still superior?".
+- **The army and the tomb:** Piankh asks for chariot poles (31), for gold and silver (21), orders an ancestor's tomb
+  opened and kept closed till he comes (29); he gives five Nubian servants to the crew "from the commanders to the
+  crewmen" and forbids one to oppress his fellow (31.12).
+- **The households:** women run the estates and the temple grain (Henuttawy 37, Mutemope 36, Hemesheri 32); oracles of
+  Khnum at Elephantine (32) and of Amun of Medinet Habu (37.v3) decide practical matters.
+
+### Key parallels
+- 21.7 / 34.6 2 Sam 11:15 [equivalent] (a letter ordering a man's death in secret).
+- 31.12 `לֹא תַעֲשֹׁק אֶת רֵעֲךָ` Lev 19:13 [equivalent] (*ꜥšg*).
+- 37.7 `אֵיפָה וְאֵיפָה` Deut 25:14 [cognate: loanword] (a measure larger than the standard).
+- 29: Ex 24:3, 1 Sam 30:19, Gen 10:6, Ps 23:1; 16.13 Zech 1:3; 26.5 Prov 12:17.
+
+### Lines shared with other texts
+- 21.2 = 34.2 (= 35.5, feminine); 21.3 = 34.3; 34.5 ≈ 35.v1; 21.7 ≈ 34.6–34.v1 ≈ 35.v2. 31.16–31.v1 ≈ 33.3b ("for a
+  testimony"). The LR1 formulas throughout (greeting, prayer, `כאשר מכתבי יגיע אליך`, `טובה בריאותך`).
+
+### Proposals for the shared renderings (new in LR2; with lemma ids)
+- Formulas: Piankh's opening (Decision 1); *jḫ rḫ=k sw* `דַּע נָא אֶת זֹאת`; *jri̯ mtr.w* (tla77770) `הָיָה לְעֵדוּת`.
+- ẖdb (tla124950) `הֵמִית`; ḫꜣꜥ `הִטִּיל` (37.v6 "abandon" `עָזַב` by sense); mstj (tla76010) `סַל`; ꜥšg (tla41170) `עָשַׁק`;
+  smy (tla134830) `דִּוּוּחַ`; mrkbt (tla73010) `מֶרְכָּבָה`; šꜥ.t "knife" (tla152310) `סַכִּין`; tkꜣ (tla173620) `לַפִּיד`;
+  ḏḥ (tla185230) `עוֹפֶרֶת?`; mḥnk (tla855703) `מְקֹרָב`; bnj.t (tla56000) `מַמְתָּק`; mhn (tla73180) `אַרְגָּז`; ẖꜣr
+  (tla122580) `שַׂק`; jp.t (tla24120) `אֵיפָה`; hnw (tla98700) `הִין`; ṯnf (tla175920) `מָדַד`; ḫꜣy (tla113660) `מוֹדֵד`; jtḥ
+  (tla33410) `מָשַׁךְ`; ḥtp-nṯr (tla111480) `קָרְבַּן־הָאֵל`; bd.t (tla58430) `כֻּסֶּמֶת`; sṯꜣ.t (tla148840) `סְטָאת`; dqr
+  (tla180950) `פְּרִי`; snq (tla138280) `הֵינִיק`; rnj (tla94810) `עֵגֶל`; ḥsq (tla110200) `כָּרַת`; sḥḏ (tla141250) `נִקָּה?`;
+  ḫꜥ.w (tla114680) `כֵּלִים`; kꜣ.wtj (tla853549) `פּוֹעֵל`; qnb.t (tla161350) `מוֹעֶצֶת־הַשּׁוֹפְטִים`; smtr (tla135950)
+  `חֲקִירָה`; šꜣ.jw (tla151300) `כְּפִי הַמַּגִּיעַ`; mss (tla600233) `כֻּתֹּנֶת`; ḥmꜣ.t (tla105070) `מֶלַח`; ḥtr (tla111840)
+  `מַס`; kr (tla165030), bjr (tla56310) `סְפִינָה`; pš (tla62290) `חֵלֶק`; wr.t-ḫnr (tla853624) `גְּדוֹלַת־הַהַרְמוֹן`; jtj-nṯr
+  (tla32860) `אֲבִי־הָאֵל`; wꜥb (tla855694) `הַטָּהוֹר`; stm (tla856043) `כֹּהֵן־הַסֶּם`; zẖꜣ-wdḥw (tla852686)
+  `סוֹפֵר־שֻׁלְחַן־הַמִּנְחָה`; ṯꜣtj (tla856143) `וְזִיר`; ꜥꜣ-n-št (tla35050) `גּוֹבֵה־הַמַּס`; jnb (tla27190) `גָּדַר`; sm.w
+  (tla134140) `עֵשֶׂב`; sꜣi̯ (tla126200) `שָׂבַע`; gr (tla167750) `שָׁתַק`; Km.t (tla164430) `כֵּמֶת`.
+- Names (first occurrence vocalized): `שֶׁדְסוּחוֹרִי`, `עַגְנִי`, `חֶרֶרֶת`, `טוּטוּ`, `אָחְמֶנוּ`, `סָטֶת`, `טוּיָא`,
+  `תָּאמֶגָ׳א`, `נֶס־אָמֶנוֹפֶּה` (N,j-sw-Jmn-jp,t, tla600386), `מוּתֶמוֹפֶּה`, `נֶס־סוֹבֶּךְ`, `אִיוּנוּ` (Armant),
+  `פֶּן־אִיוֹף־נֶרִי`, `עַחָא־עָא`, `סְעַנְחְ־סוֹבֶּךְ`, `סֶחָאי־אֶן־אִיתִי` (tla853525), `פֶּן־חַעְפִּי`, `עָא־נֶרִי`, `נֶס־אָמוֹן`,
+  `עַחָאוּ־נֶפֶר`, `חֶנוּת־תָּאוִי` (§15.2), `פֶּן־תָּא־חוּת־נַחְט`, `סָארִי`, `אִיתִי־נֶפֶר`, `פַּסֶנִי`, `נֶס־פָּא־מֶדוּ־שֶׁפֶס`,
+  `פָּרַא־חֶר־וֶנֶמֶף`, `פָּוֶנֶשׁ`, `טְמָאם`, `מֶן־מָאַת־רַא־נַחְט`, `מֶרִי־גֶ׳חוּתִי`, `נֶבֶת־וּוּ`; Jmn-ẖnm-nḥḥ
+  `אָמוֹן־הַמִּתְאַחֵד־בַּנֶּצַח`; 16–29 names as listed in the file (פִּיעַנְח, נוֹגֶ׳מֶת, פַּיְשׁוּוֶבֶּן, קֶנִי־חְנוּם, חֶקָא־נֶפֶר …).
+
+### Lessons for the guidelines
+- The gates on roots (חתם, נבא, כתם) match inside ordinary inflected verbs (`שלחתם`, `שנביא`, `הלכתם`): a word-boundary
+  or morphology-aware match would remove these false positives.
+- Parallel copies of one order (21/34/35) are best drafted together: copy the Hebrew of the identical lines first, then
+  mark the differences – the differences are the content.
+
 ## Parallels index
