@@ -500,7 +500,7 @@ control (`data` shows where it reads otherwise). *Table numbering: (13) marks th
 | *aṣ̌i vaŋuhi* | `הגמול הטוב` |  | §11.1; a goddess as the Aməṣ̌a Spəṇtas are gods: a noun with the article; *aš́iia* / *aṣ̌iia* (Sraoša) `בעל הגמול`, *aṣ̌iuuaṇt* `רב הגמול` |
 | *cistā razištā* | `הבינה הישרה ביותר` |  | with *cisti* `בינה` |
 | *xᵛarənah* | `זוהר` | `כבוד`, `שכינה` | §11.6; *kāuuaiia* `זוהר הקַוִיִּים`, *axᵛarəta* `הזוהר *שאין לאוחזו*` (the sense is disputed) |
-| *xšaēta* | `מאיר` | `זוהר` | "radiant" (the sun *huuarə.xšaēta* `השמש המאירה`, Yima); Vd 2.20 has `הזוהר`: for the lead |
+| *xšaēta* | `מאיר` | `זוהר` | "radiant" (the sun *huuarə.xšaēta* `השמש המאירה`, Yima); Vd 2.20–21 too since the harmonization of 2026-12-22 (§12) |
 | *raēuuaṇt* | `עשיר` |  | as Vedic *reváṇt* / *rayí* `עושר` |
 | *ātar ahurahe mazdā̊ puϑra* | `האש, בנו של אֲהוּרָה מַזְדָּה` |  | *puϑra* `בן`; the Hebrew fire is feminine: adjectives after `בן` agree with it |
 | *āp vaŋuhi* | `המים הטובים` |  | addressed as goddesses: a note |
@@ -525,7 +525,7 @@ control (`data` shows where it reads otherwise). *Table numbering: (13) marks th
 | *nabānazdišta* | `קרובי המשפחה` |  |  |
 | *gāϑā*, *hāiti*, *staota yesniia* | `גָאתָה` / `הגָאתוֹת`, `פרק`, `השבחים הראויים לזבח` |  |  |
 | *ahuna vairiia*, *aṣ̌a vahišta* (the prayer), *yeŋ́hē hātąm* | `אַהוּנָה וַאִירְיָה`, `הסדר הטוב ביותר`, `יֶנְגְהֵה הָאתָם` |  | as names of prayers |
-| *daēuua*, *yātu*, *pairikā*, *sāstar*, *aṣ̌əmaoγa*, *jahī* | `אֵלִים`, `קוסם`, `פַּאִירִיקָה`, `מושל`, `מבלבל הסדר`, `זונה` | `שד`, `מכשף` | *daēuua* §5.2; *aēšma* `הזעם` (*xruui.dru* `בעל אלת הדם`), *nasu* `הגווייה` |
+| *daēuua*, *yātu*, *pairikā*, *sāstar*, *aṣ̌əmaoγa*, *jahī* | `אֵלִים`, `קוסם`, `פַּאִירִיקָה`, `מושל`, `מבלבל הסדר`, `זונה` | `שד`, `מכשף` | *daēuua* §5.2; *aēšma* `הזעם` (*xruui.dru* `בעל אלת הדם`), *nasu* `הגוויה` |
 | *vīdaēuua*, *mazdaiiasna*, *daēuuaiiasna* | `שכנגד האֵלִים`, `זובח מַזְדָּה`, `זובח האֵלִים` |  |  |
 | *aži* | `נחש` | `תנין` | the cousin corpus |
 | *yaoždā-*, *āhita* | `טיהר`, `מוכתם` | `טמא` | Leviticus's word stays in the apparatus |
@@ -556,13 +556,13 @@ these stay in the apparatus. **Never:** `אמן`, `הללויה`, the root הל�
 ### 13.6 Merged from T2 (Y 9–11, 57, 60, 62, 65; 2026-12-22)
 - **Refrains (fixed):** Y 9.3 ff. `מי האדם ה…, הַאוֹמָה, אשר אותך / סחט למען בעלי החיים בעלי העצמות; / איזה גמול נפל בחלקו, / איזה
   הישג בא אליו?` – `זה הגמול שנפל בחלקו, / זה ההישג שבא אליו:`; 9.30–32 `נגד … / על הגֵּו, למען נאמן הסדר העומד לאבוד, /
-  הַאוֹמָה הצהוב, הַךְ בכלי המלחמה!`; Y 57 `בשל עושרו וזוהרו, / בשל עוצמתו והריגת החוסם, / בשל זבחו לראויים לזבח – / לו אזבח
+  הַאוֹמָה הצהוב, הַךְ בכלי ההרג!`; Y 57 `בשל עושרו וזוהרו, / בשל עוצמתו והריגת החוסם, / בשל זבחו לראויים לזבח – / לו אזבח
   בזבח נשמע,` (abbreviated `בשל עושרו…`); Yeŋ́hē hātąm abbreviated `"(זה) מן הקיימים… להם ולהן זובחים אנו."`; Y 65.17–18 = Y 56.
 - **Splits by sense (accepted):** *kəhrp* `צורה` / `גֵּו` (the body struck at: 9.29–32, 10.3); *vərəϑraγna* noun `הריגת החוסם`;
   *fraša* adv. `קדימה`, *frašō.kərəti* `עשיית־הפאר`; *baγa* `המחלק` (a god, 10.10) / `חלק` (Y 19–21); *īšti* `יכולת` (YAv).
 - **Coordinator's ruling:** *aojah* = **`עוז`** in every line (the Gāthās' word; not `כוח`), so *ašaojah-* `רב העוז`; *zāuuar* `חוזק`,
   *ama* `עוצמה`, *auruua* `עז`.
-- **Words:** *vadar* `כלי המלחמה`, *snaiϑiš* `נשק`, *vōižd-* `הניף`, *t̰baēšah* `איבה`; *mairiia* `נבל`, *gaδa* `שודד`, *tāiiu* `גנב`,
+- **Words:** *vadar* `כלי ההרג` (was `כלי המלחמה`, §12), *snaiϑiš* `נשק`, *vōižd-* `הניף`, *t̰baēšah* `איבה`; *mairiia* `נבל`, *gaδa* `שודד`, *tāiiu* `גנב`,
   *haxi* `חבר`, *masti* `חכמה`, *spānah* `נדיבות`, *frazaiṇti* `צאצאים`; *kamərəδa* `גולגולת`, *zafan* `לוע`, *gauua* `טפרים`, *dauu-*
   `פטפט`, *fra-kərəṇt-* `גזר והוציא`, *ni-gah-* `זלל`; *druuatāt* `חוסן`, *dasuuar* `בריאות`, *hąm.varəiti* `גבורה`, *mahrka* `כליה`,
   *aēuruš* / *auruša* `צחור`; *raod-* `גבה`, *nas-* `אבד`, *xᵛarəiti* `לגימה`; *maēγa* `עב`, *vāra* `גשם`, *aβra* `ענן`, *pauruuatā*
@@ -609,7 +609,7 @@ these stay in the apparatus. **Never:** `אמן`, `הללויה`, the root הל�
   Y 57.10h quotes Y 34.8b, whose `החזק` stands. In the notes Bartholomae is `ברתולומה`.
 
 ### 13.10 The consistency pass (C1; 71 lines; 2026-12-22)
-- **Unified:** *səuuišta* `החזק ביותר` (projects 1–3 bind); *vaŋhō* / *aṣ̌ō* + abl. `הטוב יותר מן הטוב` / `הרע יותר מן הרע`; *yaētuštəma* `הזריז
+- **Unified:** *səuuišta* `החזק ביותר` (projects 1–3 bind) (superseded 2026-12-22, §12); *vaŋhō* / *aṣ̌ō* + abl. `הטוב יותר מן הטוב` / `הרע יותר מן הרע`; *yaētuštəma* `הזריז
   מכול`; *jaγmūštəma* `שהגיע יותר מכול`; *sasti* `הוראה`; *ziiāni* `נזק`; *friϑa* `מפויס`; *gam-* `בא`; *nā* indef. `איש`; *pascaēta* `אחר כך`;
   *aδa* `ואז`.
 - **Mood, one practice:** the optative of a wish has `נא`; the 3rd person imperative has none (*astū* `תהיה`: Y 15 / 56 / 63 / 65 `ההקשבה תהיה
@@ -651,3 +651,9 @@ since *sūra* is `כביר`; 34.8a *iϑiiejah* `אבדון` → `סכנה`; 44.1
 2026-11-13); *xšaϑra* `מלכות` / *kṣatrá* `שלטון`; *mada* `שיכרון` / *máda* `התבסמות`; *vadar* `כלי המלחמה` / *vádhar* `כלי־ההרג`; *t̰baēšah*
 `איבה` / *dvéṣas* `שנאה`; *srauuah* / *śrávas* `תהילה`; *vaiiu* `וָיוּ` / *vāyú* `הרוח`; *xšaēta* `מאיר` / Vd 2.20 `הזוהר`; Haoma / Soma, Miϑra /
 Mitra: each its own name. (c) Run 6's *asu* `חיוּת`: Av. *ahu* stays `קיום` (*uštāna* has `חיות`).
+
+**2026-12-22 harmonization (after Round 10): the list above decided** (`../reports/round-10/harmonization-batch-C.md`). **Changed:**
+*səuuišta* `הכביר ביותר` (superlative of *sūra* `כביר`; `החזק ביותר` is *aojišta*'s): Y 9.10c, 15.3a, 15.3c, 16.1b, 27.8a, 28.5b, 33.11a, 55.3g, 56.1a, 56.1c;
+*iϑiiejah* `סכנה`: 34.8a; *dūraoša* `מרחיק הכיליון`: 32.14c; *vadar* `כלי ההרג` as Vedic *vádhar* (one sense, 7 lines; the Vedic word is in RV 1.32.9b, tied to the
+dossier): 9.30d, 9.30h, 9.31d, 9.31j, 9.32f, 9.32h, 32.10c; *xšaēta* `המאיר`: Vd 2.20, 2.21; *nasu* spelled `הגוויה`. **Kept:** 44.15e *vananā* `ניצחון` (in
+Hebrew "to give someone a `הבסה`" is to defeat him, the opposite of the line). **Pairs kept, each corpus its own system:** the rest of (b), and (c).

@@ -4,7 +4,7 @@ Compared with Hume 1921 section by section, after drafting from the Sanskrit (ex
 Three passes done: (a) fidelity (every distinct gloss of the פירוק read as lemma + sense + form), (b) consistency (`verify --strict` 0; one repeated-line difference, 3.9.12e / 15e, justified below), (c) Hebrew. `check_bible_quotes.py` 0. Hume's quotations were compared with the OCR by script.
 
 ## Decisions
-- **3.7.3a, the frame (21×):** *antara* + ablative `פנימי מ־` (Śaṅkara, and the name *antar-yāmin*), not Hume's "other than". *eṣa ta ātmā* `זו הנפש שלך`, as 3.4.1c (same Sanskrit), against the draft `הוא נפשך`. *śarīra* `גווייה`.
+- **3.7.3a, the frame (21×):** *antara* + ablative `פנימי מ־` (Śaṅkara, and the name *antar-yāmin*), not Hume's "other than". *eṣa ta ātmā* `זו הנפש שלך`, as 3.4.1c (same Sanskrit), against the draft `הוא נפשך`. *śarīra* `גוויה`.
 - ***sūtra*** `החוט`; ***antaryāmin*** `המרסן־מבפנים` (√*yam* of the reins), masculine beside `הנפש`, as in the source.
 - ***akṣara*** `הבלתי־כלה`; "syllable" only in the note. The 23 negatives of 3.8.8a: adjectives `לא X`, nouns `בלי X`; *anantaram abāhyam* `אין לו תוך ואין לו חוץ`.
 - **3.8.11a = 3.7.23b**, one Hebrew, though the gender differs (n. / m.).
@@ -20,7 +20,7 @@ Three passes done: (a) fidelity (every distinct gloss of the פירוק read as 
 ### The refrains
 | Sanskrit | Hebrew | First copy |
 |---|---|---|
-| *yaḥ X-e tiṣṭhan X-ād antaro yaṃ X na veda yasya X śarīraṃ ya X-am antaro yamayati eṣa ta ātmāntaryāmy amṛtaḥ* | `מי שעומד בX, פנימי מן X, שX אינו יודע אותו, שX גווייתו, שמרסן את X מבפנים – זו הנפש שלך, המרסן־מבפנים, בן־האלמוות.` | 3.7.3a |
+| *yaḥ X-e tiṣṭhan X-ād antaro yaṃ X na veda yasya X śarīraṃ ya X-am antaro yamayati eṣa ta ātmāntaryāmy amṛtaḥ* | `מי שעומד בX, פנימי מן X, שX אינו יודע אותו, שX גוויתו, שמרסן את X מבפנים – זו הנפש שלך, המרסן־מבפנים, בן־האלמוות.` | 3.7.3a |
 | *adṛṣṭo draṣṭāśrutaḥ śrotāmato mantāvijñāto vijñātā* | `אין רואים אותו, והוא הרואה; אין שומעים אותו, והוא השומע; אין חושבים עליו, והוא החושב; אין מבינים אותו, והוא המבין.` | 3.7.23b, 3.8.11a |
 | *nānyo 'to 'sti draṣṭā* … | `אין רואה אחר ממנו` … | 3.7.23c, 3.8.11b–e |
 | *evam evaitad yājñavalkya* | `כך הוא, יָאגְ'נַוַלְקְיָה.` (4.3.2d) | 3.7.2e |

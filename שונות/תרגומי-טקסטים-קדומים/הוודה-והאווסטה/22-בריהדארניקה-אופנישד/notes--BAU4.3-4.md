@@ -46,7 +46,7 @@ A smaller TITUS-K difference in 4.4.22l–m: it has *brahmacaryeṇa* and joins 
 | *eṣa brahmalokaḥ samrāṭ* | `זה עולם הנֹּסַח, מלך עליון` | 4.3.32b, 33l, 4.4.23j |
 | *yatraitad ūrdhvocchvāsī bhavati* | `כשהוא (הגוסס) מתנשם כלפי מעלה.` | 4.3.35b, 38c |
 | *ekībhavati na X-atīty āhuḥ* | `'הוא נעשה אחד; אינו רואה,' אומרים.` | 4.4.2a–h |
-| *evam evāyam ātmedaṃ śarīraṃ nihatyāvidyāṃ gamayitvā* | `כך ממש הנפש הזאת, אחרי שהפילה את הגווייה הזאת והוליכה (אותה) אֶל אי־הידיעה,` | 4.4.3b, 4b |
+| *evam evāyam ātmedaṃ śarīraṃ nihatyāvidyāṃ gamayitvā* | `כך ממש הנפש הזאת, אחרי שהפילה את הגוויה הזאת והוליכה (אותה) אֶל אי־הידיעה,` | 4.4.3b, 4b |
 | *tad etad ṛcābhyuktam* | `זה נאמר בפסוק:` (MUU 3.2.18) | 4.4.23a |
 | *sa vā eṣa mahān aja ātmā* | `היא, הנפש הגדולה הזאת, הבלתי־נולדת,` | 4.4.22a, 24a, 25a |
 
