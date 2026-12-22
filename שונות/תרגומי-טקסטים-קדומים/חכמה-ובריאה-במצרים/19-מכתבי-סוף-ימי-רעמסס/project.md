@@ -208,7 +208,7 @@ repeated-line check finds no difference). `שב לך בזרועות האל` (AM 
   `חוֹלֶה`, mr (tla71810) `מַחֲלָה`; bṯꜣ/btꜣ (tla58130) `פֶּשַׁע`; th (tla172920) `פָּגַע`; pḥ (tla61370) `הִגִּיעַ` /
   `הִשִּׂיג` (reach / attack: a split by sense; PE's spr is `הִגִּיעַ` too – for the finalization); jt (tla32830)
   `שְׂעוֹרָה`; šnw.t (tla155970) `אָסָם`; mẖr (tla74650) `מַמְּגוּרָה`; ꜥqꜣy (tla41410) `סְפִינַת־מַשָּׂא`; ꜥq "loaf" `כִּכָּר`;
-  njwj (tla80060) `חֲנִית`; ḥmt.j (tla600034) `חָרַשׁ־הַנְּחֹשֶׁת`, ḥmt `נְחֹשֶׁת`; qd.t (tla162490) `קֶדֶת` (AM 17.18
+  njwj (tla80060) `חֲנִית`; ḥmt.j (tla600034) `חָרַשׁ־הַנְּחֹשֶׁת`, ḥmt `נְחֹשֶׁת`; qd.t (tla162490) `קֶדֶת` [2026-12-22 harmonization, renderings §15.6.8: `קֶדֶט`, pl. `קדטים`, as AM and renderings §4.3] (AM 17.18
   `הקדטים`: for the finalization); mrkbt (tla73010) `מֶרְכָּבָה` [cognate]; ꜣtj (tla21140) `חָסֵר` (AN 18.17 `אומלל`:
   for the finalization; `אֻמְלָל` is jꜣd's); ꜣti̯ n (tla335) `טִפֵּל בְּ־`; wḫꜣ (tla49120) `בִּקֵּשׁ`; nḥi̯ (tla86050)
   `בִּקֵּשׁ` too (MR's precedent; for the finalization); mꜥḥꜥ.t (tla68920) `בֵּית־קְבוּרָה`; ftt (tla64190) `טִשְׁטֵשׁ`;
@@ -516,7 +516,7 @@ formulas' `ובני האדם`); an added preposition is a separate word `(מן)`
   (formula); 57.2 `אֵלְךָ` vocalized (`אלך` = "I shall go"); 39.1 the titles asyndetic.
 - **Notes and intro:** 61.5 `נסוג` → `נדחק`; intro `לעולם הקבר` → `לתחום הקבר`.
 - **Second opinions (`?`):** 41 entries; all kept except 56.13 and 57.v1 (above). **For the lead:** 43.1 *mḥ*, 47.13
-  *sṯn?*, 58.7 *ḏi̯? n?* are written but obscure words rendered `[…]?` (as if lost): an italic `*…*?` would be truer; left.
+  *sṯn?*, 58.7 *ḏi̯? n?* are written but obscure words rendered `[…]?` (as if lost) [2026-12-22 harmonization, renderings §15.6.8: now `…?`, with 40.6 and 44.10]: an italic `*…*?` would be truer; left.
 - **Not changed (checked):** 45.16, 47.v3, 50.15 *bw jri̯=k sḏm* kept `לא` + past (the project's rule allows `לא`; the TLA
   reads a past); 50.3 `תן שיחלץ` (one god; LR1 9.4 now `לתת שיביא` for three gods, as 3.3).
 
