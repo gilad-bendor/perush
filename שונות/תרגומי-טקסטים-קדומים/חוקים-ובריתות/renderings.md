@@ -492,7 +492,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
-| `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
+| `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar(?!-ši)` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
 | `ḫattuš(?!il)\|ḫa-at-tu-š(?!i-l)\|ḫa-at-〈tu〉-š` | `חַתּוּשָׁה` | | Ḫattuša, the capital (the Hittite name); not the king Ḫattušili (`(?!il)`, 2026-12-21: the prayers' row `חַתּוּשִׁילִי`). |
 | `\{uru\}lu(?:w\|y\|ī)` | `לוּוִיָּה` | ★ | Luwiya (unvocalized `לוויה` = funeral). |
 | `arinn` | `אֲרִינָּה` | | |
@@ -565,7 +565,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:צפור\|ציפור\|צפורים\|ציפורים\|צפרים)(?![א-ת])` | `mušen` | `צפור` only for *MUŠEN* (never `עוף`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ארז\|ארזים)(?![א-ת])` | `\berin\b\|\beren\b\|giš\.erin` | `ארז` only for *GIŠ.ERIN* (Lev 14:4) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שמר\|ישמור\|ישמרו\|שומר\|שומרים\|שמרו\|משמרת\|משמרות\|משמר\|לשמור\|ושמרו)(?![א-ת])` | `paḫš\|paḫḫaš\|paḫḫš\|pa-aḫ-ḫa-aš\|pa-aḫ-ša\|ḫaliy\|ḫali-\|ḫa-a-li\b\|ḫa-li-ia\|\bḫali\b\|en\.nun\|ḫaliyatall\|ḫāli\|en\.nu\.un` | `שמר` only for *paḫš-* / *ḫaliya-* / *EN.NUN* (Num 18; LH reserves it) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ירא\|יראים\|יראה\|יראות\|ייראו\|תיראו\|יראת)(?![א-ת])` | `naḫḫ\|naḫš\|na-aḫ-ḫ\|na-aḫ-š` | `ירא` only for *naḫḫ-* (= Akk. *palāḫu*); Lev 19:30 (IN F12) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ירא\|יראים\|יראה\|יראות\|ייראו\|תיראו\|יראת)(?![א-ת])` | `naḫḫ\|naḫš\|na-aḫ-ḫ\|na-aḫ-š\|(?<![\w=])auš\|(?<![\w=])a-ú-uš\|(?<![\w=])uš(?:k\|ten\|tin)` | `ירא` only for *naḫḫ-* (= Akk. *palāḫu*); Lev 19:30 (IN F12) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נסך\|נסכים\|ניסך\|ינסך\|נוסך\|נסכו)(?![א-ת])` | `išpant\|išpand\|šipant\|šipand\|iš-pa-an\|ši-pa-an` | `נסך` only for *(i)špant-* "libate" and its vessel |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כהן\|כוהן\|כהנים\|כוהנים\|כהונה)(?![א-ת])` | `sanga\|šankunn` | `כהן` only for *LÚ SANGA* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:הקריב\|יקריב\|מקריב\|הקריבו\|מקריבים\|קרבן\|קורבן\|קרבנות)(?![א-ת])` | `šipant\|šipand\|siskur\|sískur\|šipanz\|šippan\|šippaz\|\bbal\b` | `הקריב` only for *šipant-* (SISKUR = `טקס`) |

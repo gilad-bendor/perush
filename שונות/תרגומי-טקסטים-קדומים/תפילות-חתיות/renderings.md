@@ -111,7 +111,8 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
 | `\{uru(?:\.giš)?\}pú-na` | `אֲרִינָּה` | | Arinna written PÚ-*na* |
-| `\{uru(?:\.giš)?\}gidru` | `חַתִּי` | ★ | Ḫatti written GIDRU-*ti* (HPM "Ḫatti") |
+| `\{uru(?:\.giš)?\}(?:gidru\|pa)-t` | `חַתִּי` | ★ | Ḫatti written GIDRU-*ti* / PA-*ti* (HPM "Ḫatti") |
+| `\{uru\}kù\.babbar-ši` | `חַתּוּשָׁה` | | Ḫattuša written KÙ.BABBAR-*ši* (AR 1:157) |
 | `\{kur\}ḫatti` | `חַתִּי` | ★ | |
 | `murši` | `מוּרְשִׁילִי` | | Muršili ({m}Murši-DINGIR-LIM too) |
 | `šuppiluliu\|šu-up-pí-lu-li-u` | `שׁוּפִּילוּלִיוּמָה` | | |
@@ -180,8 +181,8 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 ## H4. Gated: allowed only where the source word is in the line (machine-read; the prayer texts only)
 | Hebrew (regex) | Licence (regex on the licence text: composite + lemmas + glosses, lower case) | Why |
 |---|---|---|
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רחמים\|רחמיך\|רחמיו\|רחמי\|ריחם\|רחם\|ירחם\|תרחם\|רחום\|רחומה\|רחמנות)(?![א-ת])` | `genz\|ge-en-z\|kenz` | `רחמים` only for *genzu-* |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ישר\|יושר\|ישרים\|ישרה\|מישרים)(?![א-ת])` | `ḫand[aā]n\|ḫa-an-da-an\|ḫand[aā]t\|ḫandandat\|níg\.si\.sá` | `ישר` only for *ḫandant-* / NÍG.SI.SÁ |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רחמים\|רחמיך\|רחמיו\|רחמי\|ריחם\|רחם\|ירחם\|תרחם\|רחום\|רחומה\|רחמנות)(?![א-ת])` | `genz\|ge-en-z\|kenz\|ginz` | `רחמים` only for *genzu-* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ישר\|יושר\|ישרים\|ישרה\|מישרים)(?![א-ת])` | `ḫand[aā]n\|ḫantand\|ḫa-an-da-an\|ḫand[aā]t\|ḫandandat\|níg\.si\.sá` | `ישר` only for *ḫandant-* / NÍG.SI.SÁ |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שבח\|שיבח\|ישבח\|ישבחו\|משבח\|משבחים\|שבחו\|שבחי\|אשבח\|שבחך)(?![א-ת])` | `walli\|wa-al-li\|walla\|wa-al-la` | `שבח` only for *walliya-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רועה\|רועים\|רועי\|רועהו\|רועם)(?![א-ת])` | `sipa` | `רועה` only for SIPA (Ps 23:1) |
 
@@ -190,7 +191,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 |---|---|---|---|
 | F40 | `(?<!p)arkuw\|(?<!p)arkw\|(?<!pa)ar-ku-w` | `(?<![א-ת])[ובלהמש]?(?:טו?ענ\|טען)` | *arkuwar* / *arkuwai-* = `טענה` / `טען` |
 | F41 | `duwadd\|duwad\b` | `(?<![א-ת])ו?אנא(?![א-ת])` | *duwaddu* = `אָנָּא!` |
-| F42 | `genz\|ge-en-z` | `(?<![א-ת])[ובלהמש]?(?:רחמ\|ריחמ\|רחום\|ירחם\|תרחם\|מרחם)` | *genzu-* = `רחמים` / `רחום` / `ריחם` |
+| F42 | `genz\|ge-en-z\|ginz` | `(?<![א-ת])[ובלהמש]?(?:רחמ\|ריחמ\|רחום\|ירחם\|תרחם\|מרחם)` | *genzu-* = `רחמים` / `רחום` / `ריחם` |
 | F44 | `wašt[uú]l\|wašdul\|wa-aš-túl\|wa-aš-du-ul` | `(?<![א-ת])[ובלהמש]?(?:חטא\|חוטא)` | *waštul* = `חטא` |
 
 ## H6. Traps (machine-read; the prayer texts only)
