@@ -20877,6 +20877,426 @@
      "dcb1b197b246cf4f3a6b2232e46c3e95773173c326ebd1a07651e2e01ebebdbc"
     ]
    }
+  },
+  {
+   "id": "SEAL/Agushaya-A--node-7493/node-7493.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7493",
+   "note": "",
+   "files": {
+    "SEAL/Agushaya-A--node-7493/node-7493.html": [
+     339722,
+     "c6b890f438c5c9162d3746fe4124a8d9c2346b13f59fd84b11d4cb9e4bce74da"
+    ],
+    "SEAL/Agushaya-A--node-7493/node-7493.md": [
+     43746,
+     "1d77371f09a2bbf221576f6b9645f838a71c35ecd92bf91975b34e5908b48d94"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Agushaya-A--node-7493/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Agushaya-A--node-7493/node-7493.md sources/SEAL/Agushaya-A--node-7493 (Round 10 run 5)",
+   "files": {
+    "SEAL/Agushaya-A--node-7493/base.tsv": [
+     30779,
+     "9132dfef9c380c3fefbf041628ac05c74ac2225505344cf0251998b945e5cfdb"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Agushaya-B--node-7494/node-7494.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7494",
+   "note": "",
+   "files": {
+    "SEAL/Agushaya-B--node-7494/node-7494.html": [
+     319734,
+     "ca26e27b661f5c329562dc6f20f28c73aabfdd093027d652bf27c13341acbf7b"
+    ],
+    "SEAL/Agushaya-B--node-7494/node-7494.md": [
+     23159,
+     "8aeb63eb465342a4550134c3f9d6817c5953b37f91d28fa9fee79a4755459781"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Agushaya-B--node-7494/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Agushaya-B--node-7494/node-7494.md sources/SEAL/Agushaya-B--node-7494 (Round 10 run 5)",
+   "files": {
+    "SEAL/Agushaya-B--node-7494/base.tsv": [
+     15441,
+     "90b9128cc0bc3fd5e05c650525db96bee287e064908077cc43d4082c16008602"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Louvre--node-7498/node-7498.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7498",
+   "note": "",
+   "files": {
+    "SEAL/Ishtar-Louvre--node-7498/node-7498.html": [
+     672186,
+     "ef0879638a1f4c0d804469de7f888f6207fb19d26740814b6b3f204f58c023e8"
+    ],
+    "SEAL/Ishtar-Louvre--node-7498/node-7498.md": [
+     71491,
+     "9eaf0cc691d085f990ddccd88fec8452f9727f6679bfb0da1178d815321ba49d"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Louvre--node-7498/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Ishtar-Louvre--node-7498/node-7498.md sources/SEAL/Ishtar-Louvre--node-7498 (Round 10 run 5)",
+   "files": {
+    "SEAL/Ishtar-Louvre--node-7498/base.tsv": [
+     62305,
+     "b64f1ebac918366320ba7f9d857b75680a825d2044590244ddfd103fecfe5c1a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Ammi-ditana--node-7495/node-7495.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7495",
+   "note": "",
+   "files": {
+    "SEAL/Ishtar-Ammi-ditana--node-7495/node-7495.html": [
+     233714,
+     "355edaf1ffcde515e8edcc8fbad1ce4bca882b0b59d84c681f370a0ea2c25f7d"
+    ],
+    "SEAL/Ishtar-Ammi-ditana--node-7495/node-7495.md": [
+     18935,
+     "0d27534227efa2fe984cd9989a46c3cc938993ae9660692780fbfc281c59a465"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Ammi-ditana--node-7495/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Ishtar-Ammi-ditana--node-7495/node-7495.md sources/SEAL/Ishtar-Ammi-ditana--node-7495 (Round 10 run 5)",
+   "files": {
+    "SEAL/Ishtar-Ammi-ditana--node-7495/base.tsv": [
+     15597,
+     "38ca4afe43656eed29d374f3c3521a2c3fa0711cdde159095895601ae068c802"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Baghdad--node-1813/node-1813.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1813",
+   "note": "",
+   "files": {
+    "SEAL/Ishtar-Baghdad--node-1813/node-1813.html": [
+     439882,
+     "ab7a17f2bef02179286accb871b54f245acb44ef5547754a9e6ae3396f06b86b"
+    ],
+    "SEAL/Ishtar-Baghdad--node-1813/node-1813.md": [
+     34244,
+     "b9a70a4f375a74c0a9ebbd98f84b4d7b05a3e1a2955cb09ddbe2feb4026e9cdc"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Baghdad--node-1813/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Ishtar-Baghdad--node-1813/node-1813.md sources/SEAL/Ishtar-Baghdad--node-1813 (Round 10 run 5)",
+   "files": {
+    "SEAL/Ishtar-Baghdad--node-1813/base.tsv": [
+     30347,
+     "6c487a3f9acb305cb5a70c3b1c67cb5102da90fd8aea3c4a38acb2fdaea387d0"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Papulegara--node-7511/node-7511.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7511",
+   "note": "",
+   "files": {
+    "SEAL/Papulegara--node-7511/node-7511.html": [
+     374152,
+     "90fbdd7d1d5df0c90ae529135026342d7c517e9d42b4011966f795771ceb36e2"
+    ],
+    "SEAL/Papulegara--node-7511/node-7511.md": [
+     27459,
+     "4e4ccf5efc412bdb568c2382125d4559ba3259310df5e8087d24921bf3ec5c7b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Papulegara--node-7511/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Papulegara--node-7511/node-7511.md sources/SEAL/Papulegara--node-7511 (Round 10 run 5)",
+   "files": {
+    "SEAL/Papulegara--node-7511/base.tsv": [
+     17018,
+     "06afd930814cdecec0afd4705e995b4b93743082b5bebf05dfc0336438cb72ad"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Hammurapi-CT-21-40--node-7521/node-7521.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7521",
+   "note": "",
+   "files": {
+    "SEAL/Hammurapi-CT-21-40--node-7521/node-7521.html": [
+     165022,
+     "f2bbdf480ccfee5403a0c51163b28d3f10ff912c7d1f169ed01f71358506cd9d"
+    ],
+    "SEAL/Hammurapi-CT-21-40--node-7521/node-7521.md": [
+     10715,
+     "ec70843778f708c6769f2ceb986f755a9a54bb09936bdfe4539098eaefdacaea"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Hammurapi-CT-21-40--node-7521/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Hammurapi-CT-21-40--node-7521/node-7521.md sources/SEAL/Hammurapi-CT-21-40--node-7521 (Round 10 run 5)",
+   "files": {
+    "SEAL/Hammurapi-CT-21-40--node-7521/base.tsv": [
+     5285,
+     "1584719e3012cfdd6f007ce62a8b941c55b90885eed79d91eb1d2875e0d9a5a5"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Hammurapi-UET-1-146--node-7523/node-7523.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7523",
+   "note": "",
+   "files": {
+    "SEAL/Hammurapi-UET-1-146--node-7523/node-7523.html": [
+     164254,
+     "ee88fad73c791c1e13e89035ab7193749fc9194271936044b8a4440596f2a484"
+    ],
+    "SEAL/Hammurapi-UET-1-146--node-7523/node-7523.md": [
+     7085,
+     "887c8087036cc5afe4ae8a2db488cb34b4b55c8a71c42b5a5dcc8d1769be9ef2"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Hammurapi-UET-1-146--node-7523/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Hammurapi-UET-1-146--node-7523/node-7523.md sources/SEAL/Hammurapi-UET-1-146--node-7523 (Round 10 run 5)",
+   "files": {
+    "SEAL/Hammurapi-UET-1-146--node-7523/base.tsv": [
+     2974,
+     "7b8446ac537a52c79699e54859a7318e2f5025452f80158beb0836827e9f6d5a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Man-and-his-God--node-1808/node-1808.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1808",
+   "note": "",
+   "files": {
+    "SEAL/Man-and-his-God--node-1808/node-1808.html": [
+     171795,
+     "5f75bac38ebf127072aaf3b3eaf15f2a06eb0d24d92dc4af5eda60c0e1c1e4ef"
+    ],
+    "SEAL/Man-and-his-God--node-1808/node-1808.md": [
+     23741,
+     "01bf4402b85f2f6dddcdd903529cab439d7ab5e5e326b1173601fb5b4e565a28"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Man-and-his-God--node-1808/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Man-and-his-God--node-1808/node-1808.md sources/SEAL/Man-and-his-God--node-1808 (Round 10 run 5)",
+   "files": {
+    "SEAL/Man-and-his-God--node-1808/base.tsv": [
+     20219,
+     "70615e8abfc26d2fb29aeecb2bc56c99b595c28a5034c4fb274fd858ae01d2a5"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Marduk-CT-44-21--node-1814/node-1814.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1814",
+   "note": "",
+   "files": {
+    "SEAL/Marduk-CT-44-21--node-1814/node-1814.html": [
+     535089,
+     "7e5a3a1fd866cc06d05e07e3d1b1187c2a36c6ec6ff0a7519344efd117ea19e0"
+    ],
+    "SEAL/Marduk-CT-44-21--node-1814/node-1814.md": [
+     57758,
+     "d9a850e06613edba28ad005be7a824ba9c2f224927e3cd7768d1ccf41eca2a98"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Marduk-CT-44-21--node-1814/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Marduk-CT-44-21--node-1814/node-1814.md sources/SEAL/Marduk-CT-44-21--node-1814 --lead b (Round 10 run 5)",
+   "files": {
+    "SEAL/Marduk-CT-44-21--node-1814/base.tsv": [
+     41125,
+     "6ba6e11bbb032b9cd7fc870ce909d0331f58b3b34f0f442d5433c5407468e9e6"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Mama--node-1815/node-1815.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1815",
+   "note": "",
+   "files": {
+    "SEAL/Mama--node-1815/node-1815.html": [
+     283593,
+     "a28d10b169eef206431b2f130f21d9f6181ff416436e719e91bf038d8c3aaca6"
+    ],
+    "SEAL/Mama--node-1815/node-1815.md": [
+     23978,
+     "50be96d43e407207987077cab036dd1f020ee266d9ba4383d90b3d17e71ba252"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Mama--node-1815/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Mama--node-1815/node-1815.md sources/SEAL/Mama--node-1815 (Round 10 run 5)",
+   "files": {
+    "SEAL/Mama--node-1815/base.tsv": [
+     17965,
+     "3c9468bbde031e66e236cc41e292115e9ecad1cc5297a733a9be0b49df323dc7"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Anuna-PBS-1-1-2--node-1829/node-1829.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1829",
+   "note": "",
+   "files": {
+    "SEAL/Anuna-PBS-1-1-2--node-1829/node-1829.html": [
+     177434,
+     "eddfc9b83b565c9020878dd69bbf410d2802098e2f1a4ca64c6e9c8c287b398c"
+    ],
+    "SEAL/Anuna-PBS-1-1-2--node-1829/node-1829.md": [
+     38078,
+     "d2154f9bb7755e34cbab0679035b48810f7c4bf9f92e8b256cf5e81cd8de68da"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Anuna-PBS-1-1-2--node-1829/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Anuna-PBS-1-1-2--node-1829/node-1829.md sources/SEAL/Anuna-PBS-1-1-2--node-1829 (Round 10 run 5)",
+   "files": {
+    "SEAL/Anuna-PBS-1-1-2--node-1829/base.tsv": [
+     34153,
+     "86e34bf0573aac28ade5fb6393c8fab034cb938a6107c6c349240676f0d4c4c6"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/YOS-11-22--node-26600/node-26600.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "26600",
+   "note": "",
+   "files": {
+    "SEAL/YOS-11-22--node-26600/node-26600.html": [
+     235801,
+     "1d327789f5f0715f78e8ddcb3b8f1a1edecf999416a2e68c7ad188a32b9533f7"
+    ],
+    "SEAL/YOS-11-22--node-26600/node-26600.md": [
+     23200,
+     "5641d8c2e2642dde5c734cecb314e3c4be43b7475cc805c1cf6e8a9e0f2b3647"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/YOS-11-22--node-26600/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/YOS-11-22--node-26600/node-26600.md sources/SEAL/YOS-11-22--node-26600 (Round 10 run 5)",
+   "files": {
+    "SEAL/YOS-11-22--node-26600/base.tsv": [
+     16951,
+     "6651170547c10f131e8999d8bb0bbb57d21ea7eeb87a197a6209eb0530d09237"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/YOS-11-23--node-26977/node-26977.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "26977",
+   "note": "",
+   "files": {
+    "SEAL/YOS-11-23--node-26977/node-26977.html": [
+     287995,
+     "420373d98c7c1da487a080fe700a19e8afc6772590492c699ebf32d252eec215"
+    ],
+    "SEAL/YOS-11-23--node-26977/node-26977.md": [
+     91090,
+     "957b1230e5ed346f47497cb53699214814dc9476106b703f78d53f1a9babd57b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/YOS-11-23--node-26977/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/YOS-11-23--node-26977/node-26977.md sources/SEAL/YOS-11-23--node-26977 (Round 10 run 5)",
+   "files": {
+    "SEAL/YOS-11-23--node-26977/base.tsv": [
+     87040,
+     "f3acb25790c496eaf81b45d50988e57a3c54e2d1c894ad6acbcfb745ce48a49b"
+    ]
+   }
   }
  ]
 }
