@@ -229,7 +229,7 @@
 `nu UR.GI7-aš ŠAḪ-ašš=a ḫannešša[r] ḫannattari`
 > ודין הכלב והחזיר נדון,
 - **פירוק:** `nu` ("ו"); `UR.GI7-aš` – "dog", gen. ("הכלב"); `ŠAḪ-ašš=a` – "pig", gen. + =a ("והחזיר"); `ḫannešša[r]` – ḫanneššar "case, judgement" ("דין"); `ḫannattari` – ḫanna- "judge", pres. 3sg mid. ("נדון").
-- **הערות:** הכלב והחזיר – החיות הבזויות ביותר בעיני החתים (הן אינן נכנסות לבית האל): גם דינן מגיע לפני אֵל הַשֶּׁמֶשׁ. כל הבריאה עומדת בדין.
+- **הערות:** הכלב והחזיר – החיות הבזויות ביותר בעיני החתים (הן אינן נכנסות לבית האל): גם דינן מגיע לפני אֵל הַשֶּׁמֶשׁ. כל החי עומד בדין.
 
 ### 37
 `šuppalann=a ḫanneššar išš[i]t kwiēš UL memiškanzi`
@@ -481,8 +481,8 @@
 
 ### 79
 `innarawanti=mu=kan ḫaḫarranni išt[arna] iyawar zik=pat DINGIR-YA maniya[ḫta]`
-> את מעשיי אתה עצמך, אֵלִי, אֶל … איתן, [בתוך …], [ניהלת].
-- **פירוק:** `innarawanti=mu=kan` – innarawant- "strong, vigorous", d.-l. + =mu ("אֶל … איתן"; `חזק` / `חוזק` is *tašnu-*'s; KZ 13 `אֶל מקום איתן`); `ḫaḫarranni` – a word of unknown meaning, d.-l. ("…"); `išt[arna]` ("[בתוך …]"); `iyawar` – iya- "do", verbal noun ("את מעשיי"); `zik=pat` ("אתה עצמך"); `DINGIR-YA` ("אֵלִי"); `maniya[ḫta]` – maniyaḫḫ- "direct, govern", pret. 2sg ("[ניהלת]": the stem half restored).
+> את מעשיי אתה עצמך, אֵלִי, אֶל … איתן, [בתוך …], ניהלת.
+- **פירוק:** `innarawanti=mu=kan` – innarawant- "strong, vigorous", d.-l. + =mu ("אֶל … איתן"; `חזק` / `חוזק` is *tašnu-*'s; KZ 13 `אֶל מקום איתן`); `ḫaḫarranni` – a word of unknown meaning, d.-l. ("…"); `išt[arna]` ("[בתוך …]"); `iyawar` – iya- "do", verbal noun ("את מעשיי"); `zik=pat` ("אתה עצמך"); `DINGIR-YA` ("אֵלִי"); `maniya[ḫta]` – maniyaḫḫ- "direct, govern", pret. 2sg ("ניהלת": only the ending restored – no bracket, renderings after P2).
 - **תרגומים:** HPM: "DU, mein Gott, [hast] mein Handeln an einen starken ... zw[ischen ... ] gelen[kt]" – *ḫaḫarranni* לא תורגם שם.
 
 ### 80
@@ -518,8 +518,8 @@
 
 ### 85
 `nu ANA [DINGIR-YA … ] lin[kun]`
-> ואֶל […] נשבעתי.
-- **פירוק:** `nu ANA` ("ואֶל"); `lin[kun]` – link- "swear", pret. 1sg ("נשבעתי"; the stem preserved).
+> ואֶל [אֵלִי] […] נשבעתי.
+- **פירוק:** `nu ANA` ("ואֶל"); `[DINGIR-YA` – restored by HPM ("[אֵלִי]"); `lin[kun]` – link- "swear", pret. 1sg ("נשבעתי"; the stem preserved).
 - **תרגומים:** HPM: "Bei [ ... ge]leistet" (שבועה).
 
 ### 86
@@ -589,8 +589,8 @@
 
 ### 99
 `nu tuēl ŠA DINGIR-LIM u[ddanta … ]`
-> ובדבר שלך, של הָאֵל, […]
-- **פירוק:** `nu` ("ו"); `tuēl ŠA DINGIR-LIM` – "of you, of the god" ("שלך, של הָאֵל"); `u[ddanta` – uttar "word", instr. ("בדבר").
+> ו[בדבר] שלך, של הָאֵל, […]
+- **פירוק:** `nu` ("ו"); `tuēl ŠA DINGIR-LIM` – "of you, of the god" ("שלך, של הָאֵל"); `u[ddanta` – uttar "word", instr. ("[בדבר]": only the first sign preserved).
 
 ### 100
 `TI-tar=m(u)=apa and[a … ] ḫand[a]n`
@@ -708,7 +708,7 @@
 > ולי את האימה ואת החוזק בחזרה, אֵלִי, תן!
 - **פירוק:** `nu=mu` ("ולי"); `naḫšar[att]an` – naḫšaratt- "fear, awe", acc. ("את האימה"; SH 55; the suffix restored); `tašnu[marr=a]` – tašnumar "strengthening" + =a ("ואת החוזק"; the ending restored); `EGIR-pa` – appa "back" ("בחזרה"); `DINGIR-YA` ("אֵלִי"); `pā[i]` – pai- "give", imp. 2sg ("תן").
 - **תרגומים:** HPM: "Mein Gott, gi[b] mir Ehrerb[ietu]ng und Stärk[ung] zurück!" – כלומר האימה שבני האדם חשו כלפיו; העברית שומרת על `אימה` של SH 55 (אותה מלה, שם על האימות הרצות לפני אֵל הַשֶּׁמֶשׁ).
-- **הערות:** החולה מבקש את מעמדו בחזרה: את היראה שעוררה דמותו ואת כוחו – מה שאבד לו "בשער המלך" (SH 156).
+- **הערות:** החולה מבקש את מעמדו בחזרה: את היראה שעוררה הופעתו ואת כוחו – מה שאבד לו "בשער המלך" (SH 156).
 
 ### 121
 `{d}UTU-uš ḫūma[ntan] {LÚ}SIPA-ŠUNU zik`
@@ -791,8 +791,8 @@
 
 ### 135
 `[ … titt]anut`
-> […] הַעֲמֵד!
-- **פירוק:** `titt]anut` – tittanu- "set, place", imp. 2sg ("הַעֲמֵד"; the stem partly restored; SH 188).
+> […] [הַעֲמֵד]!
+- **פירוק:** `titt]anut` – tittanu- "set, place", imp. 2sg ("[הַעֲמֵד]": the stem restored; SH 188).
 - **תרגומים:** HPM: "[Entfe]rne [ ... ]!" – כנראה עם *arḫa* "הלאה" בשבר.
 
 ### 136
@@ -820,8 +820,8 @@
 
 ### 140
 `[DUMU.NAM.LÚ.U19].LU-UTTI AN[A DINGIR-YA ... ] kwit iya[nun]`
-> [בן־האדם] – לאֵלִי […] מה עשיתי?
-- **פירוק:** `[DUMU.NAM.LÚ.U19].LU-UTTI` – "mankind, humanity" ("[בן־האדם]"; the stem restored); `AN[A DINGIR-YA` ("לאֵלִי"; the god restored by HPM); `kwit` – kui- "what" ("מה"); `iya[nun]` – iya- "do", pret. 1sg ("עשיתי").
+> [בן־האדם] – [לאֵלִי] […] מה עשיתי?
+- **פירוק:** `[DUMU.NAM.LÚ.U19].LU-UTTI` – "mankind, humanity" ("[בן־האדם]"; the stem restored); `AN[A DINGIR-YA` ("[לאֵלִי]"; the god restored by HPM); `kwit` – kui- "what" ("מה"); `iya[nun]` – iya- "do", pret. 1sg ("עשיתי").
 - **תרגומים:** HPM: "Was ha[be ich, das Menschenk]ind, [meinem Gott ... ] ge[tan]?"
 - **הקבלה:** [equivalent] `מֶה עָשִׂיתִי לְךָ` (מיכה ו:ג) – שם האל שואל את עמו; כאן האדם שואל מה עשה לאֵלוֹ.
 
@@ -1027,8 +1027,8 @@
 
 ### 172
 `a-[ ... ] UL we[ḫaḫḫa]`
-> […] לא [אסתובב].
-- **פירוק:** `UL` ("לא"); `we[ḫaḫḫa]` – weḫ- "turn, move about", pres. 1sg mid., the stem restored ("[אסתובב]"; HE 1:120).
+> […] לא [מסתובב].
+- **פירוק:** `UL` ("לא"); `we[ḫaḫḫa]` – weḫ- "turn, move about", pres. 1sg mid., the stem restored ("[מסתובב]": the present of the sick man's state, as SH 173–174; HE 1:120).
 
 ### 173
 `nu parā kuwapi ār(a)šmi`
@@ -1076,7 +1076,7 @@
 > ואותך, אֵלִי, אשבח.
 - **פירוק:** `nu` ("ו"); `tuk` – "you" ("אותך"); `DINGIR-YA` ("אֵלִי"); `wallaḫḫi` – walliya- / walla- "praise", pres. 1sg ("אשבח"; P2, gated).
 - **הקבלה:** [equivalent] `שַׁבְּחוּהוּ כָּל הָאֻמִּים` (תהלים קיז:א).
-- **הערות:** ההבטחה החוזרת בטענות החתיות: אם האל ירפא, האדם ישבח אותו. השבח הוא מה שהאדם יכול לתת לאל בתמורה.
+- **הערות:** ההבטחה החוזרת בטענות החתיות: אם האל ירפא, האדם ישבח אותו. השבח הוא מה שהאדם יכול לתת לאל כגמול.
 
 ### 181
 `nu=ddu=z(a)=kan ša-[ … ]`
@@ -1139,8 +1139,8 @@
 
 ### 190
 `[ … ] arnut`
-> […] הָבֵא!
-- **פירוק:** `arnut` – arnu- "bring, carry (off)", imp. 2sg ("הָבֵא"; AA 1:30 `מביאים`).
+> […] הַגַּע!
+- **פירוק:** `arnut` – arnu- "bring (to), make arrive", imp. 2sg ("הַגַּע"; renderings P3: *arnu-* `הִגִּיעַ`, *uwate-* `הֵבִיא`; AA 1:30 `מגיעים`).
 
 ### 191
 `āršati=m[a … ]`
@@ -1150,8 +1150,8 @@
 
 ### 192
 `nu=šma(š)=šta arḫa ḫa-[ … ] arnut`
-> ומהם הלאה […] הָבֵא!
-- **פירוק:** `nu=šma(š)=šta` – nu + =šmaš "them" ("ומהם"); `arḫa` ("הלאה"); `arnut` ("הָבֵא"; SH 190).
+> ומהם הלאה […] הַגַּע!
+- **פירוק:** `nu=šma(š)=šta` – nu + =šmaš "them" ("ומהם"); `arḫa` ("הלאה"); `arnut` ("הַגַּע"; SH 190).
 
 ### 193
 `nu ŠA DIN[GIR … -u]š lā`

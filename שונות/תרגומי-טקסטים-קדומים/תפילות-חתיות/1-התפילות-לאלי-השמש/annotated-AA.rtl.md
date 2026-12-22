@@ -48,8 +48,8 @@
 
 ### 1:8
 `nu=š[maš É.DINGIR]{MEŠ}-KUNU naḫšarattan kiššan UL [kwiški t]iyan ḫarta`
-> ובבתי הָאֵלִים שלכם יראה כך [אף אחד] לא שם.
-- **פירוק:** `nu=š[maš` ("ו… לכם"); `É.DINGIR]{MEŠ}-KUNU` ("בבתי האלים שלכם"; the first signs restored); `naḫšarattan` ("יראה"); `kiššan` ("כך"); `UL [kwiški` ("[אף אחד] לא"); `t]iyan ḫarta` – dai-, periphrastic pluperf. ("שם").
+> ו[לבתי הָאֵלִים] שלכם יראה כך [אף אחד] לא שם.
+- **פירוק:** `nu=š[maš` ("ו… לכם"); `É.DINGIR]{MEŠ}-KUNU` ("[לבתי הָאֵלִים] שלכם": the Sumerogram É.DINGIR restored, only the plural and the suffix preserved); `naḫšarattan` ("יראה"); `kiššan` ("כך"); `UL [kwiški` ("[אף אחד] לא"); `t]iyan ḫarta` – dai-, periphrastic pluperf. ("שם").
 
 ### 1:9
 `nu=z(a) šumenzan Š[A DINGIR{MEŠ}] āššū KÙ.BABBAR GUŠKIN BIBRI{ḪI.A} TÚG{ḪI.A} anzel iwar EGIR-an UL kwiški kappūwan ḫarta`
@@ -137,10 +137,10 @@
 
 ### 1:25
 `[ … a]rdumat`
-> […] עומדים!
-- **פירוק:** `a]rdumat` – ar- mid. "stand", imp. 2pl ("עומדים"; HPM "steht").
+> […] עִמְדוּ!
+- **פירוק:** `a]rdumat` – ar- mid. "stand", imp. 2pl ("עִמְדוּ"; HPM "steht").
 
-## CTH 375.1, § 3′ – הדין שהמלך מביא
+## CTH 375.1, § 3′ – הדין שהמלך מגיש
 
 ### 1:26
 `{LÚ}KÚR-[ … ]=ma māḫḫan KUR {URU}ḫatti [ … ]`
@@ -164,10 +164,10 @@
 
 ### 1:30
 `nu=šmaš=š[a]n DINAM arnuškewani`
-> ולכם – כדין אנו מביאים אותו.
-- **פירוק:** `nu=šmaš=š[a]n` ("ולכם"); `DINAM` – Akk. *dīnam* "case, lawsuit", acc. ("כדין"; P2 DI `דין`); `arnuškewani` – arnu- "bring", iter. pres. 1pl ("אנו מביאים"; SH 190 `הָבֵא`).
+> ולכם – (את הדבר) לדין אנו מַגִּיעִים.
+- **פירוק:** `nu=šmaš=š[a]n` ("ולכם"); `DINAM` – Akk. *dīnam* "case, lawsuit", acc. ("לדין"; P2 DI `דין`); `arnuškewani` – arnu- "bring (to)", iter. pres. 1pl ("אנו מַגִּיעִים"; renderings P3: *arnu-* `הִגִּיעַ`; SH 190 `הַגַּע`). No object pronoun in the Hittite: "(את הדבר)" is added.
 - **תרגומים:** HPM: "und bringen es euch (gerade) als Rechtssache vor."
-- **הקבלה:** [equivalent] `אֶת יְרִיבַי לְחַם אֶת לֹחֲמָי` (תהלים לה:א) – המלך מגיש את עניינו לאלים כתביעה בבית דין; האויב הוא בעל הדין.
+- **הקבלה:** [equivalent] `אֶת יְרִיבַי לְחַם אֶת לֹחֲמָי` (תהלים לה:א) – המלך מגיש את עניינו לאלים כתביעה בבית דין; האויב הוא הנתבע.
 - **הערות:** כאן מתברר טבעה של הטענה: המלך אינו רק מבקש עזרה – הוא מגיש תביעה. מה שקרה בארצות הצפון הוא נזק לרכושם של האלים, והם הנפגעים. המלך הוא העד ונציגם.
 
 ## CTH 375.1, § 4′ – ארצות הצפון שהיו מאכילות את האלים
@@ -195,8 +195,8 @@
 
 ### 1:35
 `auliuš=a=kan GU4.MAḪ{ḪI.A} ŠE UDU{ḪI.A} ŠE MÁŠ.GAL{ḪI.A} ŠE kwēz arḫa nannēr`
-> ומקצתן העבירו בהמות־אַוּלִי: פרים פטומים, צאן פטומה ותישים פטומים –
-- **פירוק:** `auliuš=a` – auli- "sacrificial animal (examined by its *auli*-organ)", acc. pl. + =a ("ו… בהמות־אַוּלִי"); `GU4.MAḪ{ḪI.A} ŠE` – "fattened bulls" ("פרים פטומים"); `UDU{ḪI.A} ŠE` ("צאן פטומה"; law UDU `צאן`); `MÁŠ.GAL{ḪI.A} ŠE` ("ותישים פטומים"; gated); `kwēz` ("מקצתן"); `arḫa nannēr` – nanna- "drive", pret. 3pl ("העבירו"; KU 277).
+> ומקצתן הרחיקו בהמות־אַוּלִי: פרים פטומים, צאן פטומה ותישים פטומים –
+- **פירוק:** `auliuš=a` – auli- "sacrificial animal (examined by its *auli*-organ)", acc. pl. + =a ("ו… בהמות־אַוּלִי"); `GU4.MAḪ{ḪI.A} ŠE` – "fattened bulls" ("פרים פטומים"); `UDU{ḪI.A} ŠE` ("צאן פטומה"; law UDU `צאן`); `MÁŠ.GAL{ḪI.A} ŠE` ("ותישים פטומים"; gated); `kwēz` ("מקצתן"); `arḫa nannēr` – nanna- "drive", pret. 3pl ("הרחיקו"; ST 1:25 and AM `הרחיק`; `העביר` is *upp(a)-*'s, renderings P3).
 
 ### 1:36
 `KUR {URU}neriggaz {UR[}U]ḫuršamaz KUR {URU}kāššamaz KUR {URU}šierišaz KUR {URU}ḫīmuwaz KUR {URU}taggaštaz KUR {URU}kammamaz KUR {URU}zalpūwaz KUR {URU}kapirūḫaz KUR {URU}ḫurnaz KUR {URU}dankušnaz KUR {URU}tapaš[a]waz KUR {URU}taruggaz KUR {URU}ilālūḫaz {URU}ziḫḫanaz KUR {URU}šipidduwaz KUR {URU}wašḫayaz KUR {URU}patalliyaz`
@@ -254,8 +254,8 @@
 
 ### 1:46
 `n=aš=z(a) LÚ{MEŠ} {URU}g[ašga d]āer`
-> ואנשי קַשְׁקָה לקחו אותם לעצמם.
-- **פירוק:** `n=aš=z(a)` ("ו… אותם לעצמם"); `LÚ{MEŠ} {URU}g[ašga` ("אנשי קַשְׁקָה"); `d]āer` ("לקחו"; the first sign restored).
+> ואנשי קַשְׁקָה [לקחו] אותם לעצמם.
+- **פירוק:** `n=aš=z(a)` ("ו… אותם לעצמם"); `LÚ{MEŠ} {URU}g[ašga` ("אנשי קַשְׁקָה"); `d]āer` ("[לקחו]": the stem *dā-* restored).
 
 ### 1:47
 `n=ašta namma šumāš DINGIR{MEŠ}-aš apēdaš ANA KUR.KUR{ḪI.A} lāmann=a UL kwiški weryezzi`
@@ -350,8 +350,8 @@
 
 ### 1:64
 `weš=a AN[A] {d}IM {URU}nerik Ù ANA DINGIR{MEŠ} {URU}nerik SÍS[KUR{ḪI.A} {UR]}Uḫattušaz {URU}ḫakmišši uppi[šgaw]eni NINDA.GUR4.RA{ḪI.A} {DUG}išpantuzzi GU4{ḪI.A} UDU{ḪI.A}`
-> אנחנו – לאֵל הַסְּעָרָה של נֵרִיק ולָאֵלִים של נֵרִיק את המנחות מחַתּוּשָׁה לחַקְמִישָּׁה מוליכים: לחמים עבים, כלי־נסך, שוורים וצאן.
-- **פירוק:** `weš=a` ("אנחנו"); `AN[A] {d}IM {URU}nerik` ("לאֵל הַסְּעָרָה של נֵרִיק"); `Ù ANA DINGIR{MEŠ} {URU}nerik` ("ולָאֵלִים של נֵרִיק"); `SÍS[KUR{ḪI.A}` ("את המנחות"); `{UR]}Uḫattušaz` ("מחַתּוּשָׁה"); `{URU}ḫakmišši` ("לחַקְמִישָּׁה"); `uppi[šgaw]eni` – uppa- "send (over)", iter. pres. 1pl ("מוליכים"; `שלח` is *tarna-*'s); `NINDA.GUR4.RA{ḪI.A} {DUG}išpantuzzi GU4{ḪI.A} UDU{ḪI.A}` ("לחמים עבים, כלי־נסך, שוורים וצאן").
+> אנחנו – לאֵל הַסְּעָרָה של נֵרִיק ולָאֵלִים של נֵרִיק את המנחות מחַתּוּשָׁה לחַקְמִישָּׁה מעבירים: לחמים עבים, כלי־נסך, שוורים וצאן.
+- **פירוק:** `weš=a` ("אנחנו"); `AN[A] {d}IM {URU}nerik` ("לאֵל הַסְּעָרָה של נֵרִיק"); `Ù ANA DINGIR{MEŠ} {URU}nerik` ("ולָאֵלִים של נֵרִיק"); `SÍS[KUR{ḪI.A}` ("את המנחות"); `{UR]}Uḫattušaz` ("מחַתּוּשָׁה"); `{URU}ḫakmišši` ("לחַקְמִישָּׁה"); `uppi[šgaw]eni` – uppa- "send (over)", iter. pres. 1pl ("מעבירים"; renderings P3: *upp(a)-* `הֶעֱבִיר`; `שלח` is *tarna-*'s, `הוליך` *peḫute-*'s); `NINDA.GUR4.RA{ḪI.A} {DUG}išpantuzzi GU4{ḪI.A} UDU{ḪI.A}` ("לחמים עבים, כלי־נסך, שוורים וצאן").
 - **הערות:** מאחר שנֵרִיק עצמה בידי האויב, המלך שולח את מנחות אֵל הַסְּעָרָה של נֵרִיק לחַקְמִישָּׁה, הקרובה אליה – כדי שהאל לא יחסר את לחמו.
 
 ### 1:65
@@ -371,8 +371,8 @@
 
 ### 1:68
 `ANA {d}IM {URU}nerik=wa [kwi]t SÍSKUR uppiweni`
-> "את המנחה אשר לאֵל הַסְּעָרָה של נֵרִיק אנו מוליכים –
-- **פירוק:** `ANA {d}IM {URU}nerik=wa` ("לאֵל הַסְּעָרָה של נֵרִיק"; =wa the quotation); `[kwi]t` ("אשר"); `SÍSKUR` ("את המנחה"); `uppiweni` ("אנו מוליכים").
+> "את המנחה אשר לאֵל הַסְּעָרָה של נֵרִיק אנו מעבירים –
+- **פירוק:** `ANA {d}IM {URU}nerik=wa` ("לאֵל הַסְּעָרָה של נֵרִיק"; =wa the quotation); `[kwi]t` ("אשר"); `SÍSKUR` ("את המנחה"); `uppiweni` ("אנו מעבירים").
 
 ### 1:69
 `nu=wa=z ḫanzan šumeš ḫarten`
@@ -422,7 +422,7 @@
 
 ### 1:78
 `nu ANA {d}I[M] {URU}nerik kwit SÍSKUR NINDA.GUR4.RA{ḪI.A} {DUG}išpantuzzi GU[4]{ḪI.A} UDU{ḪI.A} uppiweni`
-> ואת המנחה אשר לאֵל הַסְּעָרָה של נֵרִיק אנו מוליכים – לחמים עבים, כלי־נסך, שוורים וצאן –
+> ואת המנחה אשר לאֵל הַסְּעָרָה של נֵרִיק אנו מעבירים – לחמים עבים, כלי־נסך, שוורים וצאן –
 - **פירוק:** כמו 1:64, 1:68.
 
 ### 1:79
@@ -432,8 +432,8 @@
 
 ### 1:80
 `n=at ANA {d}IM {URU}nerik tarauwa-[ … ] UL arnuanzi`
-> ואותה לאֵל הַסְּעָרָה של נֵרִיק … […] אינם מביאים.
-- **פירוק:** `n=at` ("ואותה"); `ANA {d}IM {URU}nerik` ("לאֵל הַסְּעָרָה של נֵרִיק"); `tarauwa-[` – unclear ("…"); `UL arnuanzi` – arnu-, pres. 3pl ("אינם מביאים"; AA 1:30).
+> ואותה לאֵל הַסְּעָרָה של נֵרִיק … […] אינם מַגִּיעִים.
+- **פירוק:** `n=at` ("ואותה"); `ANA {d}IM {URU}nerik` ("לאֵל הַסְּעָרָה של נֵרִיק"); `tarauwa-[` – unclear ("…"); `UL arnuanzi` – arnu-, pres. 3pl ("אינם מַגִּיעִים"; AA 1:30).
 
 ## CTH 375.1, § 7′ – (שבר)
 
@@ -509,8 +509,8 @@
 
 ### 2:2
 `[kāš]a tuk ANA {d}UTU {URU}arinna [ … ]-wen`
-> הנה, לך, לאֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, […]נו.
-- **פירוק:** `[kāš]a` ("הנה"; F21; the first sign restored); `tuk ANA {d}UTU {URU}arinna` ("לך, לאֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה"); `]-wen` – a verb, pret. 1pl ("[…]נו").
+> הנה, לך, לאֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, […] (אנחנו).
+- **פירוק:** `[kāš]a` ("הנה"; F21; the first sign restored); `tuk ANA {d}UTU {URU}arinna` ("לך, לאֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה"); `]-wen` – a verb, pret. 1pl ("[…] (אנחנו)": no bracket inside a Hebrew word).
 
 ### 2:3
 `nu=tta kwit {m}arnuanta [ … {f}ašmun]ikkal MUNUS.LUGAL.GAL memiška[n]zi`
@@ -781,8 +781,8 @@
 
 ### 4:28
 `n=a[t]-[ … ] EGIR-pa ape[l … ]`
-> ואותו […] בחזרה של[ו …]
-- **פירוק:** `n=a[t]` ("ואותו"); `EGIR-pa` ("בחזרה"); `ape[l` ("שלו").
+> ואותו […] בחזרה שלו […]
+- **פירוק:** `n=a[t]` ("ואותו"); `EGIR-pa` ("בחזרה"); `ape[l` ("שלו"; only the ending restored).
 
 ## CTH 375.4, § 5⁗ – כוח הארץ
 
@@ -811,13 +811,13 @@
 
 ### 4:33
 `[{URU}zalpu]wa U[RU-aš ḫūm]anz(a) {LÚ.ME[}Štapariyalliešš=a … -i]š {m}[ … ]`
-> [זַלְפָּה] – העיר כולה, וגם המפקדים […]
-- **פירוק:** `[{URU}zalpu]wa` – Zalpuwa, half restored ("[זַלְפָּה]"; AA 1:36); `U[RU-aš ḫūm]anz(a)` ("העיר כולה"); `{LÚ.ME[}Štapariyalliešš=a` ("וגם המפקדים").
+> [זַלְפָּה] – העיר כולה, [וגם המפקדים] […]
+- **פירוק:** `[{URU}zalpu]wa` – Zalpuwa, half restored ("[זַלְפָּה]"; AA 1:36); `U[RU-aš ḫūm]anz(a)` ("העיר כולה"); `{LÚ.ME[}Štapariyalliešš=a` ("[וגם המפקדים]": all after LÚ.ME restored).
 
 ### 4:34
 `[{URU} … ḫ]atiššaš URU-aš ḫ[ūmanz(a) … ] {m}tiyaruk-[ … ]`
-> […]חַתִּישָּׁה – העיר כולה […] תִּיַּרוּק[…],
-- **פירוק:** כמו 3:1: `ḫ]atiššaš` ("[…]חַתִּישָּׁה"); `{m}tiyaruk-[` ("תִּיַּרוּק[…]").
+> […]חַתִּישָּׁה – העיר [כולה] […] תִּיַּרוּק[…],
+- **פירוק:** כמו 3:1: `ḫ]atiššaš` ("[…]חַתִּישָּׁה"); `ḫ[ūmanz(a)` ("[כולה]": only the first sign preserved); `{m}tiyaruk-[` ("תִּיַּרוּק[…]").
 
 ### 4:35
 `[{URU} ... ]-maḫaš URU-aš ḫūma[nz(a) ... ]-ili[š … ]`
@@ -890,9 +890,9 @@
 
 ### 5:11
 `[nu=šm]aš=šan KUR.KUR{ḪI.A} niwallan šer ḫalziš-[ ... ]`
-> [ו]לכם את הארצות ה*זכאיות* […] קוראים –
-- **פירוק:** `[nu=šm]aš=šan` ("[ו]לכם"; the pronoun restored); `KUR.KUR{ḪI.A}` ("את הארצות"); `niwallan` – niwalla- "innocent, guiltless" ("ה*זכאיות*"); `šer` ("על"); `ḫalziš-[` – ḫalzai- "call (out), name", iter. ("קוראים").
-- **תרגומים:** HPM: "[Eu]ch nenn[e- ... ] die unschuldigen Länder:" – *niwalla-* "חף מאשמה"; העברית `זכאיות` (`נקי` שמור, P0).
+> ולכם את הארצות ה*זכאיות* […] קוראים –
+- **פירוק:** `[nu=šm]aš=šan` ("ולכם"; *nu* and the first sign restored, the stem's ending preserved: no bracket inside a word); `KUR.KUR{ḪI.A}` ("את הארצות"); `niwallan` – niwalla- "innocent, guiltless" ("ה*זכאיות*"); `šer` ("על"); `ḫalziš-[` – ḫalzai- "call (out), name", iter. ("קוראים").
+- **תרגומים:** HPM: "[Eu]ch nenn[e- ... ] die unschuldigen Länder:" – *niwalla-* "unschuldig"; העברית `זכאיות` (`נקי` שמור, P0).
 
 ### 5:12
 `[{URU}g]aštaman {URU}taggaštan {URU}šērišš[an {URU}t]aštareššan {URU}takkupšan {URU}ka[mmaman {URU}z]alpūwan {URU}neriggan`
@@ -907,8 +907,8 @@
 
 ### 5:14
 `nu=kan šumāš [ ... a]rnušgawe[ni]`
-> ולכם […] מביאים.
-- **פירוק:** `šumāš` ("לכם"); `a]rnušgawe[ni]` – arnu-, iter. pres. 1pl ("מביאים"; AA 1:30).
+> ולכם […] מַגִּיעִים.
+- **פירוק:** `šumāš` ("לכם"); `a]rnušgawe[ni]` – arnu-, iter. pres. 1pl ("מַגִּיעִים"; AA 1:30).
 
 ### 5:15
 `LÚ{MEŠ} {URU}gašga [ … ]`
@@ -948,8 +948,8 @@
 
 ### 5:21
 `nu wēš DI[NGIR{MEŠ}-aš … ] EGIR-an=pat a[rwašta]`
-> אנחנו – [חגי] הָאֵלִים […] אחר דווקא [*טורחים*].
-- **פירוק:** `nu wēš` ("אנחנו"); `DI[NGIR{MEŠ}-aš` ("הָאֵלִים"); `EGIR-an=pat` ("אחר דווקא"); `a[rwašta]` ("[*טורחים*]").
+> ואנחנו – (של) הָאֵלִים […] אחר דווקא [*טורחים*].
+- **פירוק:** `nu wēš` ("ואנחנו"); `DI[NGIR{MEŠ}-aš` ("(של) הָאֵלִים"; EZEN4 "feasts" of 1:62 is not in this copy's composite, so no `[חגי]`); `EGIR-an=pat` ("אחר דווקא"); `a[rwašta]` ("[*טורחים*]").
 - **נוסחים:** ≈ AA 1:61–62.
 
 ### 5:22
@@ -960,7 +960,7 @@
 
 ### 5:23
 `[ … ] ANA {d}[IM … ANA DINGIR{MEŠ} {URU}ne]rik [ … SÍSK]UR{ḪI.A} [ … {URU}ḫakmiš]ši [ ... ] uppišgaweni NINDA.GUR4.[RA … G]U4{ḪI.A} UDU{Ḫ[}I.A]`
-> […] לאֵל [הַסְּעָרָה …] [ולָאֵלִים של] נֵרִיק […] את [המנחות] […] [לחַקְמִישָּׁה] […] מוליכים: לחמים עבים […] שוורים וצאן.
+> […] לאֵל [הַסְּעָרָה …] [ולָאֵלִים של] נֵרִיק […] את [המנחות] […] [לחַקְמִישָּׁה] […] מעבירים: לחמים עבים […] שוורים וצאן.
 - **פירוק:** כמו AA 1:64; restored parts bracketed.
 - **נוסחים:** ≈ AA 1:64.
 
@@ -977,8 +977,8 @@
 
 ### 5:26
 `[ … ling]anumani`
-> […] [משביעים אותם].
-- **פירוק:** `ling]anumani` – linganu-, the stem restored ("[משביעים אותם]").
+> […] [משביעים].
+- **פירוק:** `ling]anumani` – linganu-, the stem restored ("[משביעים]"; 1:67's *=aš* "them" is not preserved here).
 - **נוסחים:** ≈ AA 1:67.
 
 ## CTH 375.6, § 1 – (שבר) ערים עם מפקדיהן
@@ -1221,8 +1221,8 @@
 
 ### 13:4
 `[nu] šumāš DINGIR{MEŠ}-aš {URU}ḫa[ttušaš=pat … KU]R-e`
-> לכם, הָאֵלִים, [רק] חַתּוּשָׁה – […] [ארץ].
-- **פירוק:** `[nu]` (restored; not translated); `šumāš DINGIR{MEŠ}-aš` ("לכם, הָאֵלִים"); `{URU}ḫa[ttušaš=pat` ("[רק] חַתּוּשָׁה"; -pat restored); `KU]R-e` – restored ("[ארץ]").
+> לכם, הָאֵלִים, [רק חַתּוּשָׁה] – […] ארץ.
+- **פירוק:** `[nu]` (restored; not translated); `šumāš DINGIR{MEŠ}-aš` ("לכם, הָאֵלִים"); `{URU}ḫa[ttušaš=pat` ("[רק חַתּוּשָׁה]": only the first sign of the name preserved); `KU]R-e` – the one sign half restored, the ending preserved ("ארץ").
 - **נוסחים:** = AA 1:3 (`ולכם, הָאֵלִים, רק חַתּוּשָׁה – ארץ טהורה באמת.`).
 
 ### 13:5
@@ -1322,8 +1322,8 @@
 
 ### 16:7
 `[ … ] SIG5-in i[nn]arawan [ … ] SIG5-in pēḫutezi`
-> […] את הטוב, האיתן […] את הטוב מוביל.
-- **פירוק:** `SIG5-in` – "good", acc. ("את הטוב"); `i[nn]arawan` – innarawant-, acc. ("האיתן"; KZ 13); `pēḫutezi` – peḫute- "lead (forth)", pres. 3sg ("מוביל").
+> […] את הטוב, האיתן […] את הטוב מוליך.
+- **פירוק:** `SIG5-in` – "good", acc. ("את הטוב"); `i[nn]arawan` – innarawant-, acc. ("האיתן"; KZ 13); `pēḫutezi` – peḫute- "lead (forth)", pres. 3sg ("מוליך"; HL1, IN, EL, GI *peḫute-* `הוליך`).
 
 ### 16:8
 `[ … ] ŠA {KUR}ḫurri=ya [ … K]UR {URU}[ḫ]atti`

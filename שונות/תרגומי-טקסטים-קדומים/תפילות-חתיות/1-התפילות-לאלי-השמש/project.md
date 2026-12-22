@@ -158,3 +158,40 @@ AA 1:80 *tarauwa-*; AA 4:13.
 **Parallels for the index:** KP 21 – Ps 68:6; KP 54 – Job 10:8; KP 58 – Prov 11:1; KP 62 – Ps 119:28; KP 80 – Ps 27:10;
 KP 85 – Ps 18:17; KP 88 – 2 Sam 14:14; KP 90 – Job 9:26; AA 1:3 – Deut 4:7 (the chosen land and its gods, reversed);
 AA 1:30 – Ps 35:1 (the case brought before the god); AA 1:38 – Ps 74:7, Lam 1:10 (the sanctuary destroyed by the enemy).
+
+### Round 10 run 4, independent review, SH ST KZ KP AA
+Every entry read against the composite and HPM's German (784 entries). `verify --strict` 0 problems and
+`check_bible_quotes.py` 0 problems on every key's files after the review; `selftest` 0 failures.
+
+**Lines changed (`>` lines) per key and by kind:**
+- **SH – 8:** brackets 5 (79 `ניהלת` only the ending restored; 85 the restored DINGIR-YA now `[אֵלִי]`; 99 `ו[בדבר]`;
+  135 `[הַעֲמֵד]`; 140 `[לאֵלִי]`); tense 1 (172 `[מסתובב]`, the present of the sick man's state as 173–174);
+  consistency 2 (190, 192 *arnut* `הָבֵא` → `הַגַּע`, P3). Notes: `כל הבריאה` → `כל החי` (37), `דמותו` → `הופעתו`
+  (120), `בתמורה` → `כגמול` (180); intro `בעל דין` → `צד בדין`.
+- **ST – 3:** gender 1 (1:7 DINGIR-LAM of the goddess `לאֵל` → `לאֵלָה`, with `אותָךְ`); brackets 2 (1:49 `[אכול]`,
+  1:56 `[אכול ושתה]`: the stems restored). Notes: 1:68 `בעל הדין` → `סנגורו`; intro `ובתמורה` → `ובעד זה`.
+- **KZ – 0.**
+- **KP – 3:** fidelity 1 (12: SH 22's *pēdi* is in the lacuna – `ובמקום הדין` → `ושל הדין`); brackets 2 (67 `[שינה]`,
+  76 `[טוב]`: only the first sign preserved). Note: `ברא` → `עשה` (55).
+- **AA – 20:** consistency 9 – P3 *arnu-* `הִגִּיעַ` (1:30, 1:80, 5:14 `מַגִּיעִים`), P3 *upp(a)-* `הֶעֱבִיר` (1:64, 1:68,
+  1:78, 5:23 `מעבירים`), *nanna-* 1:35 `העבירו` → `הרחיקו` (ST 1:25, AM; frees `העביר` for *upp(a)-*), *peḫute-* 16:7
+  `מוביל` → `מוליך` (HL1, IN, EL, GI); fidelity 3 (1:30 the added `אותו` and the misleading `כדין` → `(את הדבר) לדין`;
+  5:21 `[חגי]` restored what the composite lacks → `(של) הָאֵלִים`; 5:26 `אותם` not preserved → `[משביעים]`); mood 1
+  (1:25 *ardumat* imp. `עומדים!` → `עִמְדוּ!`); brackets 7 (1:8 `ו[לבתי הָאֵלִים]`, 1:46 `[לקחו]`, 2:2 `[…]נו` →
+  `[…] (אנחנו)`, 4:28 `של[ו …]` → `שלו […]`, 4:33 `[וגם המפקדים]`, 4:34 `[כולה]`, 5:11 `[ו]לכם` → `ולכם`, 13:4
+  `[רק חַתּוּשָׁה] – […] ארץ`). Notes: 1:30 `בעל הדין` → `הנתבע`; 5:11 `חף מאשמה` → "unschuldig"; § 3′ heading
+  `מביא` → `מגיש`; intro `"מביאים את הדין"` → `מגישים את עניינם "לדין"`, `ראשית,` → `תחילה`.
+
+Total: 34 lines (brackets 16, tense / mood / gender 3, fidelity 4, consistency 11), plus 12 note, heading and intro fixes.
+The `>` lines of the five keys and the notes' prose no longer use a P0 / §H3 word; the grammatical `משפט` ("clause")
+of the intros' standard sentence was left, as in all 27 Hittite intros.
+
+**Left open for the coordinator:**
+- *naḫšaratt-*: `אימה` in SH 55, 120 / KZ 53 / KP 42, `יראה` in AA (1:5, 1:8, 1:14, 4:9, 5:1) – one word wanted.
+- *kunnan-* "copper (ore)" and URUDU are both `נחושת` in AA (1:34, 1:40, 1:52): a collision, HPM has Kupfer for both.
+- KU 277 (another project) has *nanna-* `העביר?`, now P3's *upp(a)-* word: its lead may move it to `הרחיק`.
+- Gray partial restorations left as drafted (a stem half preserved): SH 76 `šal]lanu-`, SH 79 `išt[arna]` `[בתוך …]`,
+  AA 6:7 `tapar[iyalit]` `[המפקדים]` against 6:8 `tapariy[alit]` `המפקדים`; AA 5:19 *Taḫant[ariya]* keeps 1:58's
+  `תַּחַתַרִיָּה` (a spelling variant of the same town). SH 68 `DINGIR<{MEŠ}>` has no `⟨ ⟩` in the Hebrew (only the
+  plural marker is the editors').
+- `מפקדים` (*tapariyalli-*) shares the root פקד reserved in P0 (the gate passes it): translator 2's question stands.
