@@ -270,7 +270,10 @@ files); never two agents on one file. Near a limit, prefer fewer agents: a stop 
 - A WAIT whose time is **inside the same range** (a 5-hour reset): the session schedules its own wake-up.
 - A WAIT into **another** range: a child session (one started by another session) does not wake itself - it tells
   its parent, who decides who resumes, within the next range's agents; the top session schedules its own wake-up at
-  the range's start. A parent always leaves a \`send_later\` behind when it ends its turn.
+  the range's start. A parent always leaves a wake-up behind when it ends its turn.
+- **A one-time wake-up that fires while a limit is on is lost**: its turn fails, and it does not fire again. So the top
+  session of a long process keeps a **repeating** one (\`create_trigger\` with an hourly \`cron_expression\`, inside the
+  ranges), which also resumes the child sessions that failed on the limit; it deletes it when the process ends.
 - Never keep a script running to wait (a foreground command stops at 10 minutes, a background one at 2 hours, and a
   VM can be reclaimed); \`send_later\` survives all of these.`);
 }
