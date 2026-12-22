@@ -976,7 +976,12 @@ def check_line(key, lab, heb, body, fixed, out):
     plain = re.sub(r"(?<![א-ת])[ובלכה]?(?:לברוח|מרוח|מרוחה|משקוף|המשקוף|משקופי|שמחה|שמחת|שמחתי|שמחתו|השמחה|משיט|משיטה|משיטים|המשיטים|להשיט|השיט|לוחם|לוחמים|הלוחמים|הלוחם|ללוחמים|מושבות|המושבות|במושבות|למושבות|כתיבה|הכתיבה|בכתיבה|לכתיבה|כתיבת|לבסוף|ולבסוף|הופרעה|הופרע|נפרעה|נפרע|מעולם|ומעולם)(?![א-ת])", " ", plain)   # + BD 90–91, 111; SI B70 (`שמחה` ≠ ש־מחה)
     if re.search(r"ḥmsi̯|ḥms\b|ḥmsj|ḥms\.", license_text(key, lab)):   # `לשבת` "to sit" (ḥmsj), not the root שבת (WE 3,8)
         plain = re.sub(r"(?<![א-ת])ו?לשבת(?![א-ת])", " ", plain)
-    plain = re.sub(r"(?<![א-ת])[ובלמהכש]?רא־סטאו(?![א-ת])", " ", plain)   # Rosetau (Rʾ-sṯꜣ.w), not the root ברא (NU1 18.34)
+    plain = re.sub(r"(?<![א-ת])[ובלמהכש]?רא־סטאו(?![א-ת])", " ", plain)
+    lt = license_text(key, lab)
+    if re.search(r"snb", lt):   # `בריאה` "healthy" (snb), not the root ברא (LR1 14.v9; Round 10 run 3)
+        plain = re.sub(r"(?<![א-ת])[ובלמהכש]?בריאה(?![א-ת])", " ", plain)
+    if re.search(r"jwnw|jwn,w", lt):   # `האוני` "the Heliopolitan" (Jwnw), not Deut 26:14's `בְאֹנִי` (LR1 15.4)
+        plain = re.sub(r"(?<![א-ת])[ובלמהכש]?אוני(?![א-ת])", " ", plain)   # Rosetau (Rʾ-sṯꜣ.w), not the root ברא (NU1 18.34)
     src = plain_src((row(key, lab) or {}).get("text", ""))
     for ent in RESERVED:
         rx, allow, why = ent[:3]

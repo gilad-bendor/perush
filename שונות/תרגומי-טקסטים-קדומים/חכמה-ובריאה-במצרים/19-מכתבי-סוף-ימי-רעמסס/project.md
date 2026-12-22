@@ -84,4 +84,166 @@ The order and our numbers: `../renderings.md` §15.1 (`LR_ORDER` in `../egypt_to
 - Bible: letters are unguarded voices; contacts are few (the greeting formulas ↔ the Lachish and Arad letters and
   `שָׁלוֹם` greetings, 1 Sam 25:6; the secret order ↔ 2 Sam 11:14–15, the letter of David to Joab) – motifs, said so.
 
+## LR1 1–15 (Round 10 run 3, translator 4 – the first translator of the letters)
+
+### Scope
+Letters 1–15 (321 lines, `1.1`–`15.v11`, all drafted): mostly the letters of the necropolis scribe Dhutmose (Tjaroy)
+written on his way south with the general Piankh (Herakleopolis, Hermopolis, Edfu, Elephantine, Nubia: Kuban, Aniba,
+"Yar"), year 10 of the *wḥm-msw.t*, to his son Butehamun, Shedemdua, Hemesheri, the guardian Kar and the crew; and the
+answers to him (7 Butehamun; 13 the stone-mason Amenemopetnakht; 14–15 the priest of Amenhotep I, Amenhotep, and
+Butehamun); 8 is a receipt for 17 spears; 11–12 are from Tjaroy after his return (12 to the deputy Hori of the house of
+Amun, with the army scribe Pentahunakht, from Medinet Habu). 13 and 2 are fragmentary. Files: `annotated-LR1.rtl.md`,
+`translation--intro-LR1.rtl.md` (the archive's intro), `translation--head.rtl.md` (the project head, for LR2/LR3 too),
+generated `translation-LR1.rtl.md`, `translation.rtl.md`.
+
+### Sources consulted
+The AED-TEI base (`egypt_tools.py data LR1`), the TLA's German (`tr`, read after each letter was drafted; quoted
+briefly in every תרגומים bullet), the corpus's precedents (`lexmap`, `grep`). Wente, *Late Ramesside Letters* (1967)
+and *Letters from Ancient Egypt* (1990) from memory only, by name and never quoted.
+
+### Decisions
+- **The letters' formulas (§15.4), fixed after reading the 15 openings; copy them byte for byte** (each shortening or
+  addition of the Egyptian is shortened / added in the Hebrew, nothing else changes):
+  1. Opening / verso address, `zẖꜣ.w X n pꜣ ḫr ꜥꜣ šps.j n ḥḥ.w m rnp.wt n pr-ꜥꜣ ꜥ.w.s. n zẖꜣ.w Y n pꜣ ḫr`:
+     `הסופר X של הקבר הגדול והנכבד של אלפי אלפי השנים של פרעה – חיים, שלום, בריאות – אל הסופר Y של הקבר`
+     (short: `הסופר X של הקבר אל הסופר Y`; further addressees `(ואל) משוררת אמון Z`). **Superior first:** in a letter
+     to a superior the addressee stands first in the same formula; the Hebrew keeps `אל` (the Egyptian *n*) and a
+     הערת שוליים says who wrote (7, 12, 14); where the TLA reads *n* as "von her" the Hebrew is `מאת` (13.1, 15.1,
+     10.v1, 15.v4). The short verso address `jw=st n X` = `הוא (מכתב) אל X`.
+  2. Greeting `m ꜥnḫ-wḏꜣ-snb m ḥzw.t Jmn-Rꜥ nsw.t-nṯr.w` = `בחיים, שלום, בריאות, בחסד אמון־רַא, מלך הָאֵלִים.`
+  3. The daily prayer `tw=j ḏd n X jmi̯ n=k ꜥ.w.s. ꜥḥꜥw qꜣ jꜣw.t ꜥꜣ.t nfr.t jmi̯ n=k ḥzw.t m-bꜣḥ nṯr.w rmṯ rꜥw-nb zp-2` =
+     `אומר אני אל X לתת לך חיים, שלום, בריאות, משך ימים ארוך, זקנה גדולה וטובה; לתת לך חסד לפני הָאֵלִים ובני האדם
+     בכל יום ויום` (the imperative *jmi̯ n=k* rendered by the infinitive `לתת לך`: a Hebrew imperative "תן לך" would read
+     "give yourself"; *jmi̯* + *sḏm=f* with a 2nd-person verb = `תנו שתחיו / תן שתחיה`); `ꜥḥꜥw qn.w` `משך ימים רב`;
+     `ḥzw.t.pl qn.w ꜥšꜣ` `חסדים רבים ומרובים`; `m-bꜣḥ pꜣ jmj-rʾ mšꜥ pꜣy=k nb` `לפני שר־הצבא, אדונך`; the gods' list
+     with `(אל)` where the Egyptian has no *n*; `jw=f wbn ḥtp` `כשהוא זורח ונח`, `m wbn=f m ḥtp=f` `בזורחו ובנוחו`.
+  4. `ḥnꜥ-ḏd r-n.tj` = `ועוד זאת:` (`ḥnꜥ-ḏd` alone `ועוד:`).
+  5. `tw=j m-šs tw=j snb.kw` = `כשורה אני, בריא אני`; `m-dj ḥꜣ.tj=k m-sꜣ=j` = `אל תניח ללבבך (ללכת) אחריי`.
+  6. `mntk pꜣ n.tj jb=j r ptr=k` = `אתה הוא אשר לבי (נכסף) לראות אותך`; `sḏm ꜥ=k m-mn.t` `לשמוע את מצבך יום יום`.
+  7. `yꜣ tw=j ꜥnḫ.kw m pꜣ-hrw dwꜣw ḥr ꜥ.wj pꜣ nṯr` = `אכן, חי אני היום; מחר – בזרועות האל` (AM 22.7's
+     `בזרועות האל`).
+  8. `wnn tꜣy=j šꜥ.t spr r=k` = `כאשר מכתבי יגיע אליך`; `jw=k ḏd n Jmn jni̯ wj jw=j ꜥnḫ.kw` = `תאמר אל אמון: הבא אותי
+     כשאני חי` (`… כשאני שלם` for *wḏꜣ.kw*); `jḫ ḏd=tn` `אמרו נא`.
+  9. `mtw Jmn jni̯=k jw=k wḏꜣ.tj mtw=j mḥ qnj=j jm=k` = `ויביא אותך אמון כשאתה שלם, ואמלא את חיקי בך` (SS 133).
+  10. `jw=j hꜣb r rḏi̯.t ꜥm=k` = `שולח אני כדי להודיע לך`; `hꜣb n=j ꜥ=k` = `שלח לי (ידיעה על) מצבך`;
+     `m-jri̯ rwi̯=k hꜣb` `אל תסור מלשלוח`; `m-jri̯ nni̯` `אל תילאה` (*m-dj tm nni̯* too).
+  11. Closing `nfr snb=k` = `טובה בריאותך.` (the same for a woman; `nfr snb=k ḥzw.t` `טובה בריאותך, (ו)החסד?`).
+  12. `ky-ḏd n X` = `דבר נוסף אל X:` (`מאת` where *n* is the sender).
+- **Grammar:** the First Present = participle (`אומר אני`, `עוגנים אנו`); `jw=f ḥr sḏm` / *jw=f* + infinitive in the
+  narrative = past; the Third Future = future; the conjunctive continues the mood (`ו` + future; after a prohibition
+  `ואל`); `bw jri̯=f sḏm` `אין הוא …` / `לא`; `bw-pw=f sḏm` `לא` + past; the "second tense" emphasis named in the parse;
+  `jr X` `הנה X`; `ḫr` `והרי`; `ḫr m-dj X` `והרי, (באשר) ל־X`; `yꜣ` `אכן`; `jḫ` (question) `מה`, (wish) `נא`.
+- **Plain prose:** no biblical costume; biblical words only where they are the natural Hebrew (`חלה פנים` for *swnwn*,
+  `ממגורות`, `עלייה`, `מקטן ועד גדול`), each tagged in the הקבלה bullet.
+
+### Open decisions for the user
+- *jtj* "father / forefather" kept `אב` (9.21–9.22: Horisheri and Amennakht are the writer's forefathers; the note says so).
+- *ꜥnḫ r* "alive to" (= concerned about, 9.19, 9.v1, 9.v18) kept literal `חי אני ל(עניין)` with a note: an idiom the
+  reader learns once; the alternative `ער אני ל־` would break *ꜥnḫ* = `חַי`.
+- *btꜣ* "wrong" `פשע` also in `אין פשע נגדה` / `אין אצלם פשע` (14.v9, 15.v10: "nothing amiss"): kept for one Hebrew per lemma.
+
+### Progress log
+- 2026-12-22: all 15 letters drafted (1.1–15.v11), each saved and checked (`fill`, `verify`) at once; Bible verses
+  printed with `--show` before quoting from letter 4 on (letters 1–3's verses were printed and corrected afterwards:
+  1 Sam 25:6, Gen 29:13, Prov 27:1, Num 25:7, Joel 1:17, Ex 29:40 – a lesson, below).
+- Pass (a) fidelity: `(אל)` for every god in a list where the Egyptian has no *n* (1.3, 3.v3, 4.2–4.3, 6.v1, 7.2–7.3);
+  partial restorations normalized (3.1, 3.2, 13.6, 13.v7); the verb of *m-dj tm nni̯* placed in its line (2.10–2.12).
+  Pass (b) consistency: the greeting, prayer, closing and address formulas grepped across the file – identical;
+  `הָאֵלִים`/`אֵלֵי`/`אֵלָה`, `פְּתָח`, `פָּרַא` vocalized everywhere. Pass (c) Hebrew: the generated file read through;
+  register plain.
+- `verify LR1 --strict`: 321/321 entries, 0 repeated-line differences; **2 gate false positives left unfixed** (reported,
+  not written around): 14.v9 `בְּרִיאָה` ("healthy", fem. of *snb*) trips the root-ברא gate; 15.4 `הָאוֹנִי` ("the
+  Heliopolitan", *Jwnw*) trips the Deut 26:14 `בְאֹנִי` gate. 15.12 `לִשְׁאֹל` (to ask) passes only vocalized (the
+  Sheol gate). `check_bible_quotes.py`: 0 problems. `build LR1` done.
+
+### The text on its own terms
+- The letter as a prayer: every letter opens with the writer "saying to" the gods of the place he passes (1.3, 4.2–4.3,
+  5.3 "the gods around me", 9.3 the Horuses of the Nubian forts, 10.3 Khnum and Anukis of Elephantine): gods belong to
+  places, and the traveller greets each place's gods.
+- "Today I am alive; tomorrow is in the god's hands" (1.5–1.6, 7.15, 7.v13, 14.10): the formula of the archive.
+- The family runs an estate from afar in writing: grain received "registered and full" (4.8), donkeys lent, a cargo
+  ship, wood and charcoal, trees thinned, three garments reclaimed, clothes for the servants (4.v6), the grandchildren
+  kept at school (4.v5).
+- The crew makes weapons for the general: 17 spears weighed in deben of copper (8), the copper accounted to the half
+  deben (9.v18–9.v20).
+- The old scribe's rations from Piankh (9.11–9.12) and his illness (1.v3, 4.v19, 9.8); his son's "my eye is blind, not
+  seeing you" (15.v8–15.v9).
+- Documents rained on in Horisheri's house, unrolled and stored in Amennakht's tomb (9.19–9.22): a family archive in a tomb.
+- The oracle of the deified Amenhotep I: the priest "lays" Dhutmose before the god when he appears, and quotes the god's
+  answer in the first person (14.v3–14.v5).
+- Medinet Habu as a fortress: the crew sits inside "the House", fears the Meshwesh, looks first at "this wall" (12.6–12.v6).
+- Mail across the river: messengers arrive on the Thebes side, others carry the letters to the west bank (7.v7–7.v8); a
+  piece of wood folded inside a letter (9.v21); "a letter in your own hand, that I may know you are alive" (15.v8).
+- The superior-first heading: the letters to Dhutmose name him first (7, 12, 14, 15), a social grammar of the address.
+
+### Key parallels
+- [cognate] Panehsy `פָּנֶחְסִי` = `פִּינְחָס` (Num 25:7) – the same name, "the Nubian" (3.9).
+- [cognate] `פַּרְעֹה` (2.1), `הִין` (9.12, Ex 29:40), `מֶרְכָּבָה` (9.v7, a Semitic loan into Egyptian, Gen 46:29),
+  `חָנֵס` (1.3, Isa 30:4), `יֵב`/Syene (3.6, Ezek 29:10).
+- [equivalent] `נֹא אָמוֹן` (Nah 3:8) – *Nʾ.t* "the City" (7.16).
+- [equivalent] the greeting `וְאַתָּה שָׁלוֹם וּבֵיתְךָ שָׁלוֹם` (1 Sam 25:6) – 3.2.
+- [equivalent] `בְּשֵׂיבָה טוֹבָה` (Gen 15:15) – "a great and good old age" (1.4); Prov 27:1 – "tomorrow" (1.6).
+- [equivalent] the general as the writer's lord, David's letter to Joab (2 Sam 11:14) – 7.6 (the secret order of LR2).
+- [equivalent] the god's promise to guard the traveller (Ps 121:7) – the oracle's answer (14.v4).
+- [equivalent] `וַתְּחִי רוּחַ יַעֲקֹב` (Gen 45:27) – "my heart lives" at the news of the son (9.7).
+
+### Lines shared with other texts
+The prayer and greeting lines repeat across the letters (identical where the Egyptian is identical; the `verify`
+repeated-line check finds no difference). `שב לך בזרועות האל` (AM 22.7) gives `בזרועות האל` (1.6); SS 133's
+`תמלא את חיקך` gives the embrace formula.
+
+### Proposals for the shared renderings
+- **The formulas above (Decisions 1–12)**: for `verify` in LR1–LR3.
+- **Words (lemma id → Hebrew):** šꜥ.t (tla152350) `מִכְתָּב`; hꜣb (tla97580) `שָׁלַח`, the noun `שְׁלִיחָה`; ḥzw.t
+  (tla109800) `חֶסֶד`; ꜥ "condition" (tla34360, the lemma of "arm") `מַצָּב` (a split by sense: ꜥ.wj `זְרוֹעוֹת`); m-šs
+  (tla600392) `כַּשּׁוּרָה`; snb (tla136950) `בְּרִיאוּת`, the stative `בָּרִיא`; ḥnꜥ-ḏd (tla852474) `וְעוֹד`; r-n.tj
+  (tla850953) `זֹאת`; ky-ḏd (tla500002) `דָּבָר נוֹסָף`; jmj-rʾ mšꜥ (tla400043) `שַׂר־הַצָּבָא`; nsw.t-nṯr.w (tla550228)
+  `מֶלֶךְ הָאֵלִים`; Jmn-nsw.t-tꜣ.wj (tla853143) `אָמוֹן כִּסְאוֹת שְׁתֵּי הָאֲרָצוֹת`; ḥr.j (tla108310) `הַמְּמֻנֶּה (עָלַי)`,
+  ḥr.j-ḥr.jw `מְמֻנֵּה־הַמְּמֻנִּים`; ꜥꜣ n jz.t (tla35000) `רֹאשׁ־הַצֶּוֶת`; rmṯ-jz.t (tla94590) `אַנְשֵׁי־הַצֶּוֶת`; zꜣw
+  (tla855948) `שׁוֹמֵר`; šmꜥ.yt n Jmn (tla851078) `מְשׁוֹרֶרֶת אָמוֹן`; rmṯ-mšꜥ (tla94610) `אַנְשֵׁי־הַצָּבָא`; zẖꜣ-mšꜥ
+  `סוֹפֵר־הַצָּבָא`; jdnw (tla34120) `סְגָן`; rwḏw (tla93850) `סוֹכֵן` (AM 15.11); ms-ḫr (tla854717) `יַלְדֵי־הַקֶּבֶר`;
+  ẖr.tj-nṯr (tla855947) `חוֹצֵב`; šms.w `מְלַוֶּה`; mḏꜣ.y `מְגַ׳אִי`, ḥr.j-mḏꜣ.y `רֹאשׁ־הַמְּגַ׳אִים`; ꜥḏd (tla42290) `עֶלֶם`,
+  ꜥḏd.t (tla42300) `נַעֲרָה`; qnj (tla161180) `חֵיק` (mḥ qnj `מִלֵּא אֶת הַחֵיק`); nni̯ (tla84820) `נִלְאָה`, nnw (tla84700)
+  `רִפָּיוֹן`; šdi̯ (tla854561) `חִלֵּץ`; swnwn (tla130320) `חִלָּה פָּנִים`; smꜣꜥ (tla134640) `הִתְפַּלֵּל`; mr (tla71790)
+  `חוֹלֶה`, mr (tla71810) `מַחֲלָה`; bṯꜣ/btꜣ (tla58130) `פֶּשַׁע`; th (tla172920) `פָּגַע`; pḥ (tla61370) `הִגִּיעַ` /
+  `הִשִּׂיג` (reach / attack: a split by sense; PE's spr is `הִגִּיעַ` too – for the finalization); jt (tla32830)
+  `שְׂעוֹרָה`; šnw.t (tla155970) `אָסָם`; mẖr (tla74650) `מַמְּגוּרָה`; ꜥqꜣy (tla41410) `סְפִינַת־מַשָּׂא`; ꜥq "loaf" `כִּכָּר`;
+  njwj (tla80060) `חֲנִית`; ḥmt.j (tla600034) `חָרַשׁ־הַנְּחֹשֶׁת`, ḥmt `נְחֹשֶׁת`; qd.t (tla162490) `קֶדֶת` (AM 17.18
+  `הקדטים`: for the finalization); mrkbt (tla73010) `מֶרְכָּבָה` [cognate]; ꜣtj (tla21140) `חָסֵר` (AN 18.17 `אומלל`:
+  for the finalization; `אֻמְלָל` is jꜣd's); ꜣti̯ n (tla335) `טִפֵּל בְּ־`; wḫꜣ (tla49120) `בִּקֵּשׁ`; nḥi̯ (tla86050)
+  `בִּקֵּשׁ` too (MR's precedent; for the finalization); mꜥḥꜥ.t (tla68920) `בֵּית־קְבוּרָה`; ftt (tla64190) `טִשְׁטֵשׁ`;
+  djw `מָנָה`; jpw.t `מְשִׂימָה`, sḥn (tla140790) `הוֹרָאָה`; wbꜣ (tla45020) `חָצֵר`; mšwš (tla76410) `מֶשְׁוֶשׁ`; ḥw.t (of
+  Medinet Habu) `הַבַּיִת`; Nʾ.t `נֹא` (§3.2).
+- **Names (one Hebrew each; vocalized at the first occurrence in each file):** Ḏḥwtj-ms `גְּ׳חוּתִימֶס`, Ṯꜣry/Ṯry/Ṯrj.y/Ṯrr.y
+  `טְיָרוֹי`, Bw-th-Jmn `בּוּתֶהָאָמוֹן`, Šd-m-dwꜣ.t `שֶׁדֶמְדּוּאַת`, Ḥm.t-šrj.t `חֶמֶת־שֵׁרִית`, Pꜣ-ꜥnḫ `פִּיעַנְח`,
+  Pꜣ-nḥsj `פָּנֶחְסִי`, Kr/Kꜣry/Krj `כָּר` / `כָּארִי` / `כָּרִי` (one man, each letter's spelling), Ḥr-Jmn-pnꜥ=f
+  `חֶר־אָמוֹן־פֶּנַעֵף`, Pꜣ-n-tꜣ-ḥw.t-nḫt `פֶּנְתָּחוּנַחְט`, Sbk-nḫt `סוֹבֶּכְנַחְט`, Ḥr-j `חוֹרִי`, Ḥr-j-šrj `חוֹרִי־שֵׁרִי`,
+  Jmn-nḫt `אָמוֹנַחְט`, Jmn-ḥtp (the man and the king) `אָמֶנְחֹתֶפּ`, Nfr.t-jrj `נֶפֶרְתָּרִי`, Ḫns.w-ms `חוֹנְסוּמֶס`,
+  Qnj-Ḫnmw `קֶנִי־חְנוּם`, Jmn-pꜣ-nfr `אָמוֹן־פָּנֶפֶר`, Jmn-qnj `אָמוֹן־קֶנִי`, Jmn-m-jp.t-nḫt `אָמֶנֶמִיפֶּת־נַחְט`,
+  Jmn-jp.t-nḫt `אָמוֹן־אִיפֶּת־נַחְט`, Bꜣk-n-Mw.t `בָּאךְ־אֶן־מוּת`, Qꜣi̯-ḏr.t `קַאיגֶ׳רֶת`, Pꜣ-n-tꜣ-wmt `פֶּנְתָּאוֹמֶת`,
+  Pꜣ-by `פָּבִּי`, Pꜣ-ḫrw `פָּחָרוּ`, Sḏꜥ `סֶגֶ׳עַ`, Šdi̯-sw-Jmn `שֶׁדְסוּאָמוֹן`, Jr.j-Mw.t `אִירִימוּת`, Bꜣk-Jmn `בָּאכְּאָמוֹן`,
+  Jḫ-tꜣj `אִיחְתַּאי`, Pꜣ-n-tꜣ-wn-ḥr `פֶּנְפָּוֶנְחוֹר`, ꜣs.t (a person) `אָסֶת`, Tꜣ-nḏm.t `תָּא־נֶגֶ׳מֶת`, Nn-šrj.t
+  `נֶן־שֵׁרִית`, Ḥnw.t-ꜥꜣ `חֶנוּת־עָא`, Jrj.t-Mw.t `אִירִית־מוּת`, Bꜣk.t-Mw.t `בָּאכֶת־מוּת`, Qrj-nfr `קֶרִי־נֶפֶר`, Tꜣ-spꜣ
+  `תָּא־סֶפָּא`, Pꜣ-ꜥꜣ-ḏꜣḏꜣ `פָּעָא־גָ׳אגָ׳א`, Bꜣk.y `בָּאכִּי`, Tꜣy=w-ḥnw.t `תָּאוּחֶנוּת`, N.j-sw-Jmn `נֶס־אָמוֹן`, N.j-sw-Mnṯw
+  `נֶס־מוֹנְתוּ`, Sr-Mnṯw `סֶר־מוֹנְתוּ`, Ṯꜣw-mḥ.j-m-ḥꜣb `צָ׳אוּמֶחִי־אֶם־חָב`, Ḏḥwtj-ḥtp `גְּ׳חוּתִי־חֹתֶפּ`, Stẖ.j `סֵתִי`,
+  Pꜣ-nfr-m-nb `פָּנֶפֶר־אֶם־נֶבִּי`, Jwi̯-nfr `אִיוּנֶפֶר`, Ksj `כֶּסִי`, Hd-nḫt `הֶדְנַחְט`, Ḫns.w-pꜣ-ṯꜣw `חוֹנְסוּ־פָּצָ׳או`,
+  Pꜣ-n-ns.t-tꜣ.wj `פֶּנְנֶסֶתְתָּאוִי` (15.v1 `פֶּנְנֶסְתִּתָּאוִי`), Nfr-Jmn `נֶפֶרְאָמוֹן`, Ḥr-j-ms `חוֹרִימֶס`, Wn-Jmn
+  `וֶנְאָמוֹן`, Pꜣ-nḫt-n-jp.t `פָּנַחְטֶנִּיפֶּת`, Pꜣ-nb-ꜥq.w `פָּנֶבְּעַקוּ`, Qꜣ-ḏꜣḏꜣ `קָאגָ׳אגָ׳א`, Ḥr=f-r-nʾ.t=f
+  `חֶרֶפְרֶנָתֶף`, Pꜣ-ḥr-n-tꜣ-ḥꜣ.t-nḫt `פָּחֶרֶנְתָּחָאתְנַחְט`, Nfr.tj `נֶפֶרְתִּי`.
+  Gods and places: Ḥr.j-š=f `חֶרִישֶׁף` (PE), Mri̯.t-s-gr `מֶרֶתְסֶגֶר`, Mw.t `מוּת`, Ḫns.w `חוֹנְסוּ`, Rꜥ-Ḥr-ꜣḫ.tj `רַא־חַרְאַחְתִּי`
+  (TB), Pꜣ-Rꜥ `פָּרַא` ★ (always vocalized: `פרא` "wild"), Jmn-ẖnm.t-nḥḥ `אָמוֹן־הַמְּאֻחָד־בַּנֶּצַח`, Jmn ḏsr-s.t `אָמוֹן
+  קְדוֹשׁ־הַמָּקוֹם`, Jmn-Wsr-ḥꜣ.t `אָמוֹן־וֶסֶרְחָאת`, Jmn-ṯḥn-nfr `אָמוֹן־הַפְּגִישָׁה־הַטּוֹבָה`, Jmn Ḏꜣm.t `אָמוֹן שֶׁל
+  גֶ׳מֶה`, Ḫnmw / Ꜥnq.t `חְנוּם` / `עַנְקֶת`, Ḥr n Bꜣk / Ḥr Mjꜥm `חוֹרוּס שֶׁל בָּאכִּי` / `חוֹרוּס שֶׁל מִיעַם`, Jp.t-s.wt
+  `אִיפֶּת־סוּת`, Ḫft-ḥr-nb=s `חֶפְתְּחֶרְנֶבֶּס`, Ḏbꜣ `אֶדְפוּ`, Yꜥr `יָעַר` ★ (always vocalized: "forest"), Wsr-mꜣꜥ.t-Rꜥ
+  mry-Jmn `אוּסֶרְמָאעַתְרַע־מֶרִיאָמוֹן`, šrdn `שֶׁרְדֶּן`.
+- **Gate requests (for the coordinator):** the root-ברא gate should exempt `בריאה` / `בְּרִיאָה` licensed by *snb*
+  (tla136950 / tla851676; the masculine `בריא` already passes); the Deut 26:14 gate should not fire on `האוני` / `הָאוֹנִי`
+  licensed by *Jwnw*; the Sheol gate fires on `לשאול` "to ask" (passes vocalized).
+
+### Lessons for the guidelines
+- **Print the verse even when sure of it**: three of the first nine verses quoted from memory were wrong in wording
+  (1 Sam 25:6, Gen 29:13) or form (Prov 27:1 maqaf); the ★ rule holds for the "famous" verses too.
+- **Letters invert the heading for superiors**: read the content before titling a letter "X to Y"; the TLA's German
+  itself reads the heading literally in some letters (7, 14) and by the convention in others (12, 13, 15).
+
 ## Parallels index
