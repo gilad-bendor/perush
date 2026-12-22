@@ -291,6 +291,19 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
   many stanzas). Bartholomae 1904's OCR is two-column and garbled (ā as ä): usable by grep only. **Not open:** Insler
   1975, Humbach 1991 / Humbach & Faiss 2010, Kellens & Pirart, Narten 1986 (YH), West 2010 – not used.
 
+**The Young Avestan Yasna** (Round 10 run 7, 2026-12-22):
+- **avesta.org** (`sources/Avesta-org/`): Joseph H. Peterson's transcription of Geldner 1886, the whole Yasna, **CC BY 4.0** – the
+  only open-licence e-text of it found; a PDF in an ASCII font encoding, decoded by `האווסטה/ya_convert.py` into the committed
+  `yasna.tsv`. **The base of projects 4–7.** (The site has the Yašts and the Vīdēvdād in the same form: to be checked when
+  they are planned.)
+- **TITUS, the main host** (`https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest<NNN>.htm`, page = chapter + 1,
+  `sources/TITUS/avest/`, local): Geldner's text in sense lines, his abbreviations written out; the control. The two e-texts
+  differ in about 26 readings in 15,000 words.
+- **Darmesteter 1892** (*Le Zend-Avesta* I, archive.org `lezendavestatrad01darm`: the Yasna with the ritual) and **Reichelt 1911**
+  (*Avesta Reader*, `39002003156933.med.yale.edu`: notes and an English glossary): public domain, OCR.
+- **CAB was down** (22 Dec 2026), its dictionary too: the Old Avestan base check did not run on that VM.
+- Wolff 1910 (*Avesta*, German, after Bartholomae; public domain) was not found on archive.org by title.
+
 ### 4.4x Northwest Semitic inscriptions (`מילים-באבן/`; Round 5 run 4, 2026-10-31)
 - **`Compston-1919--Mesha-Stele/`** – Compston 1919 (PD; English Wikisource, proofread): the Mesha stele in square script, `mesha.tsv`, committed. **BASE** of project 1.
 - **`Cooke-1903--North-Semitic-Inscriptions/`** – Cooke 1903 (PD; archive.org `textbookofnorths00cookuoft`; page images `…/page/n<leaf-1>_w1100.jpg`, leaf map `…_page_numbers.json`; the OCR is good for the English only): the Marseille tariff (no. 42) and the Carthage tariff (no. 43), read from the page images, committed. **BASE** of project 4. Also holds Mesha (1), Siloam (2), the Phoenician royal and Old Aramaic texts (PD) for later runs.
