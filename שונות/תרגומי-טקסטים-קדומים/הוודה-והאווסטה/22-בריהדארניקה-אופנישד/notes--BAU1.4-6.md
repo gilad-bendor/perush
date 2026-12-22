@@ -8,21 +8,21 @@ every quotation of 1.5.2–3 checked against the verses of 1.5.1), (c) Hebrew (1
 - ***aham asmi*** (1.4.1c) `אני יֶשְׁנִי` (from `יֵשׁ`, which renders √*as* in *sat*); never `אהיה`, `אני הוא`. *aham brahmāsmi* `אני הנֹּסַח`.
 - ***idam agra āsīt*:** `(כל) זה … בתחילה` in all four beginnings; *eva* `לבדה` / `לבדו`.
 - **√*sṛj*, three nouns:** *sṛṣṭi* `השילוח`, *visṛṣṭi* `ההשלחה` (= RV 10.129), *atisṛṣṭi* `השילוח־מעבר`; *ati-√sṛj* `שילח אֶל מעבר לעצמו` (KSU 1's `שחרר הלאה` is another sense).
-- ***vy-ā-√kṛ*** `פורט` / `התפרט`, *avyākṛta* `בלתי־מפורט`; rejected: the root בדל (Gen 1). ***nāmarūpa*** `שם וצורה`; *asau* as "so-and-so" (1.4.6e, 1.4.7b–c) `פלוני`.
+- ***vy-ā-√kṛ*** `פּוֹרַט` (vocalized: unvocalized it reads "details") / `התפרט`, *avyākṛta* `בלתי־מפורט`; rejected: the root בדל (Gen 1). ***nāmarūpa*** `שם וצורה`; *asau* as "so-and-so" (1.4.6e, 1.4.7b–c) `פלוני`.
 - ***vi-√bhū*** (1.4.11–14) `הגיע למלואו`. ***kṛtsna*** `שלם`. ***śreyas*** `טוב ממנו`. *paramatā* `הגובה` (AB 8).
 - ***svaḥ*** (1.4.3g) read as the dual "we two are" (DCS), against Hume's *sva* "oneself": `כמין חצי־פרוסה אנו, שנינו`.
 - ***upa-√ās*** `סגד`, but the plain "sit by" (`יושב`) in 1.4.11e. ***pra-√i*** `הסתלק` (KSU 2.15). *vi-√i* (fear, 1.4.2c) also `הסתלק`.
 - ***bhuj*** `הזין`: men feed the gods (1.4.10n), the unknown world does not feed him (1.4.15e), the son feeds the father (1.5.17h). *upa-√jīv* `התקיים מן`.
 - ***dhṛ*** middle / perfect "resolve": `קיבל עליו` (1.5.21–23); with an infinitive it was `התחיל` (1.2.5c, 1.2.6f).
 - ***pratīka*** `חזית`, because its gloss (1.5.2zd) must explain an old word by `הפה`; RV `חזות` = "appearance".
-- ***daiva*** `של האֵלִים`. ***lokya*** `בעל־עולם` (beside *alokyatā* `אי־עולם`, 1.3.28p). ***ana*** `הנשיפה` (the bare √*an*).
+- ***daiva*** `של האֵלִים` (but 1.5.17n has *devāḥ*, a noun: `האֵלִים הָאֵלֶּה, הנשימות בנות־האלמוות`). ***lokya*** `בעל־עולם` (beside *alokyatā* `אי־עולם`, 1.3.28p). ***ana*** `הנשיפה` (the bare √*an*).
 - **1.6:** *eṣām* `של אלה`, so that the three copies stay identical whatever the gender of the noun.
 
 ### The refrains
 | Sanskrit | Hebrew | First copy |
 |---|---|---|
 | *X vā idam agra āsīt (ekam eva)* | `הנֹּסַח היה (כל) זה בתחילה, אחד לבדו.` / `הנפש לבדה הייתה (כל) זה בתחילה` | 1.4.1a, 1.4.10a, 1.4.11a |
-| *tāṃ sam evābhavat* | `גם עמה הזדווג;` | 1.4.4d |
+| *tāṃ sam evābhavat* | `ואכן הזדווג עמה;` (review R1: she is the same woman in another shape, not another one) | 1.4.4d |
 | *sa naiva vyabhavat* | `הוא לא הגיע למלואו.` | 1.4.12a |
 | *tac chreyo rūpam atyasṛjata* | `הוא שילח אֶל מעבר לעצמו צורה טובה ממנו, את X` | 1.4.11c |
 | *tasmāt X-āt paraṃ nāsti* | `לכן אין דבר מעל X` | 1.4.11d |
@@ -45,10 +45,11 @@ every quotation of 1.5.2–3 checked against the verses of 1.5.1), (c) Hebrew (1
 
 ## Base slips
 - 1.5.1g `ūṛjam` for *ūrjam*; 1.5.15a `ṣoḍaśakālo` (also DCS) for *ṣoḍaśakalo* (cf. 1.5.14a; Hume "sixteen parts"): translated as corrected, noted.
+- 1.5.6b `mānuṣyāḥ` for *manuṣyāḥ* (so DCS): translated as corrected, noted (review R1).
 - 1.4.7c *vyākriyata asau* is the present (*vyākriyate* before a-), not the past DCS gives. DCS: lacks *punarmṛtyum* (1.5.2r) and *vai* (1.5.16e); doubles 1.5.3c and *tathā eva* (1.4.8b); puts the words of 1.5.23b under 1.5.23c.
 
 ## Open readings
-- 1.4.3g *sva(ḥ)*; 1.4.7d *viśvambhara* (fire, or an insect: KSU4 4.20.8a copied); 1.4.8b *rotsyati* (√*rudh*: "will drive away, lose"); 1.4.7o the syntax of the footprint; 1.5.3f *eṣā hi na* (marked `?`).
+- 1.4.3g *sva(ḥ)*; 1.4.7d *viśvambhara* (fire, or an insect: KSU4 4.20.8a copied); 1.4.8b *rotsyati* (√*rudh* "lose, be deprived of", MW for the ŚB: `יְאַבֵּד`, review R1); 1.4.7o the syntax of the footprint; 1.5.3f *eṣā hi na* (marked `?`).
 
 ## The text on its own terms
 - The first feeling in the world is fear, the second is the lack of joy: alone one is afraid of nothing and glad of nothing (1.4.2–3).
