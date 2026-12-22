@@ -74,7 +74,7 @@ needs `[היתר שם: …]` in the entry when the Hebrew cannot keep the singul
 | Bəṇduua | ` bendu` | `בֶּנְדְוָה` |  | an opponent (Y 49.1–2) |
 | Grəhma | ` grehm` | `גְּרֶהְמָה` |  | an opponent (Y 32.12–14) |
 | Friiāna | ` friian(?!mah)` | `פְרִיָאנָה` |  | the Turanian clan that befriended the teaching (Y 46.12) |
-| Tūra | ` tura(?:hiia\|he)?\b` | `טוּרָה` |  | the Turanians (Y 46.12) |
+| Tūra | ` tura(?:hiia)?\b` | `טוּרָה` |  | the Turanians (Y 46.12) |
 | Airiiaman (the god) | ` airiiema ` | `אַאִירְיָמָן` |  | the god of the alliance in the prayer Y 54.1 (= Vedic Aryaman); the common noun *airiiaman* is `הַחֲבוּרָה` (§5.4) |
 | Haoma | ` haom(?!anang\|anah)` | `הַאוֹמָה` | ★ | (13) the plant, its juice and its god (= Vedic Soma `סוֹמָה`: the same name); masculine, no article; unvocalized it reads "the nation"; *haomaiia*, *haomauuaitī* "of / with haoma" keep the name |
 | Miϑra | ` mithr(?!o zii\|o druj)` | `מִיתְרָה` | ★ | (13) = Vedic Mitra (`מִיטְרָה`); the common noun *miϑra* "contract" stays `הסכם` (§11.4), as in *miϑrō.druj* |
@@ -552,6 +552,25 @@ these stay in the apparatus. **Never:** `אמן`, `הללויה`, the root הל�
   *varata* `כלוא`; *rauuah* / *xᵛāϑra* `מרחב ורווחה`; *ązah* / *dužāϑra* `מצוקה ודוחק`; *āfrīnāmi* + 2 acc. `ב־… אני מברך את …`.
 - `פְרַוַשִׁיּוֹת` always vocalized (a trap); F21 takes ` – ` before it on the same line. The whole phrase list of the
   litanies (source phrase → Hebrew) is read off the annotated files by `data` / `prefill`.
+
+### 13.6 Merged from T2 (Y 9–11, 57, 60, 62, 65; 2026-12-22)
+- **Refrains (fixed):** Y 9.3 ff. `מי האדם ה…, הַאוֹמָה, אשר אותך / סחט למען בעלי החיים בעלי העצמות; / איזה גמול נפל בחלקו, / איזה
+  הישג בא אליו?` – `זה הגמול שנפל בחלקו, / זה ההישג שבא אליו:`; 9.30–32 `נגד … / על הגֵּו, למען נאמן הסדר העומד לאבוד, /
+  הַאוֹמָה הצהוב, הַךְ בכלי המלחמה!`; Y 57 `בשל עושרו וזוהרו, / בשל עוצמתו והריגת החוסם, / בשל זבחו לראויים לזבח – / לו אזבח
+  בזבח נשמע,` (abbreviated `בשל עושרו…`); Yeŋ́hē hātąm abbreviated `"(זה) מן הקיימים… להם ולהן זובחים אנו."`; Y 65.17–18 = Y 56.
+- **Splits by sense (accepted):** *kəhrp* `צורה` / `גֵּו` (the body struck at: 9.29–32, 10.3); *vərəϑraγna* noun `הריגת החוסם`;
+  *fraša* adv. `קדימה`, *frašō.kərəti* `עשיית־הפאר`; *baγa* `המחלק` (a god, 10.10) / `חלק` (Y 19–21); *īšti* `יכולת` (YAv).
+- **Coordinator's ruling:** *aojah* = **`עוז`** in every line (the Gāthās' word; not `כוח`), so *ašaojah-* `רב העוז`; *zāuuar* `חוזק`,
+  *ama* `עוצמה`, *auruua* `עז`.
+- **Words:** *vadar* `כלי המלחמה`, *snaiϑiš* `נשק`, *vōižd-* `הניף`, *t̰baēšah* `איבה`; *mairiia* `נבל`, *gaδa* `שודד`, *tāiiu* `גנב`,
+  *haxi* `חבר`, *masti* `חכמה`, *spānah* `נדיבות`, *frazaiṇti* `צאצאים`; *kamərəδa* `גולגולת`, *zafan* `לוע`, *gauua* `טפרים`, *dauu-*
+  `פטפט`, *fra-kərəṇt-* `גזר והוציא`, *ni-gah-* `זלל`; *druuatāt* `חוסן`, *dasuuar* `בריאות`, *hąm.varəiti* `גבורה`, *mahrka* `כליה`,
+  *aēuruš* / *auruša* `צחור`; *raod-* `גבה`, *nas-* `אבד`, *xᵛarəiti* `לגימה`; *maēγa* `עב`, *vāra* `גשם`, *aβra* `ענן`, *pauruuatā*
+  `רכס`, *zraiiah* `ים`, *vairi* `אגם`, *apaγžāra* `אפיק`, *karšuuar* `אזור`, *aṣ̌ahe xā̊* `מקור הסדר`; *hubərəti* / *uštabərəti* /
+  *vaṇtabərəti* `הבאה טובה` / `הבאת רצון` / `הבאת הוקרה`, *vaṇd-* `הוקיר`, *āzaiṇti* `פירוש`, *naska* `נַסְק`, *haxš-* `ליווה`; *gauua*
+  "with milk" `בחלב הפרה`; *hanarə.yaož-* and the rest: `lexmap`.
+- **Names:** `סָאמָה`, `אַירְיָנֶם וַאֵגָ׳ה` (Vd 2), `חְוַנִירַתָה`, `וִידָאתוּ`, `אַרְשְׁתִּי` (by-form of Arštāt), `הוּקַאִירְיָה`, `המָאזַנִיִּים`,
+  `אוּפַּאִירִי־סַאֵנָה` and the peaks of Y 10.11, `קַיָדָה`, `קָאיִדְיָה`.
 
 ## 12. Cross-corpus choices for the lead (Avestan words whose Vedic cognate the cousin corpus has not rendered yet)
 Each pair below gets one Hebrew under the cousin-language rule; this corpus's choice is given, for the lead to align
