@@ -10,8 +10,8 @@
 
 ### 1
 `[kī=m]a=kan ṬUPPI DUB.SAR ANA DINGIR-LIM anda UD-at UD-at memiške[zzi]`
-> [ואילו את] הלוח [הזה] הסופר אֶל הָאֵל, יום יום, אומר,
-- **פירוק:** `[kī=m]a=kan` – kā- "this" + =ma ("[ואילו את] … [הזה]"); `ṬUPPI` ("הלוח"); `DUB.SAR` – "the scribe" ("הסופר"); `ANA DINGIR-LIM anda` ("אֶל הָאֵל"); `UD-at UD-at` – "day by day" ("יום יום"); `memiške[zzi]` – memai-, iter. pres. 3sg ("אומר").
+> ואילו את הלוח [הזה] הסופר אֶל הָאֵל, יום יום, אומר,
+- **פירוק:** `[kī=m]a=kan` – kā- "this" + =ma ("ואילו את … [הזה]": the pronoun restored, =ma preserved but its first sign); `ṬUPPI` ("הלוח"); `DUB.SAR` – "the scribe" ("הסופר"); `ANA DINGIR-LIM anda` ("אֶל הָאֵל"); `UD-at UD-at` – "day by day" ("יום יום"); `memiške[zzi]` – memai-, iter. pres. 3sg ("אומר").
 - **הערות:** הפתיחה היא הוראה: הסופר קורא את הלוח לפני האל בכל יום. הטענה היא טקסט קבוע, שנאמר שוב ושוב בשם המלך, ולא דברים שהמלך אומר בעצמו.
 
 ### 2

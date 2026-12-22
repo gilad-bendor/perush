@@ -705,9 +705,9 @@
 
 ### 120
 `nu=mu naḫšar[att]an tašnu[marr=a] EGIR-pa DINGIR-YA pā[i]`
-> ולי את האימה ואת החוזק בחזרה, אֵלִי, תן!
-- **פירוק:** `nu=mu` ("ולי"); `naḫšar[att]an` – naḫšaratt- "fear, awe", acc. ("את האימה"; SH 55; the suffix restored); `tašnu[marr=a]` – tašnumar "strengthening" + =a ("ואת החוזק"; the ending restored); `EGIR-pa` – appa "back" ("בחזרה"); `DINGIR-YA` ("אֵלִי"); `pā[i]` – pai- "give", imp. 2sg ("תן").
-- **תרגומים:** HPM: "Mein Gott, gi[b] mir Ehrerb[ietu]ng und Stärk[ung] zurück!" – כלומר האימה שבני האדם חשו כלפיו; העברית שומרת על `אימה` של SH 55 (אותה מלה, שם על האימות הרצות לפני אֵל הַשֶּׁמֶשׁ).
+> ולי את היראה ואת החוזק בחזרה, אֵלִי, תן!
+- **פירוק:** `nu=mu` ("ולי"); `naḫšar[att]an` – naḫšaratt- "fear, awe", acc. ("את היראה"; the singular `יראה` as IN 14.4, AA 1:5; the plural `אימות` SH 55; the suffix restored); `tašnu[marr=a]` – tašnumar "strengthening" + =a ("ואת החוזק"; the ending restored); `EGIR-pa` – appa "back" ("בחזרה"); `DINGIR-YA` ("אֵלִי"); `pā[i]` – pai- "give", imp. 2sg ("תן").
+- **תרגומים:** HPM: "Mein Gott, gi[b] mir Ehrerb[ietu]ng und Stärk[ung] zurück!" – כלומר היראה שבני האדם חשו כלפיו; היחיד `יראה` (כמו IN 14.4, AA 1:5, AR 1:29), הרבים `אימות` (SH 55: האימות הרצות לפני אֵל הַשֶּׁמֶשׁ) – אותה מלה.
 - **הערות:** החולה מבקש את מעמדו בחזרה: את היראה שעוררה הופעתו ואת כוחו – מה שאבד לו "בשער המלך" (SH 156).
 
 ### 121

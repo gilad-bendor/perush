@@ -183,8 +183,8 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 |---|---|---|
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רחמים\|רחמיך\|רחמיו\|רחמי\|ריחם\|רחם\|ירחם\|תרחם\|רחום\|רחומה\|רחמנות)(?![א-ת])` | `genz\|ge-en-z\|kenz\|ginz` | `רחמים` only for *genzu-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ישר\|יושר\|ישרים\|ישרה\|מישרים)(?![א-ת])` | `ḫand[aā]n\|ḫantand\|ḫa-an-da-an\|ḫand[aā]t\|ḫandandat\|níg\.si\.sá` | `ישר` only for *ḫandant-* / NÍG.SI.SÁ |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שבח\|שיבח\|ישבח\|ישבחו\|משבח\|משבחים\|שבחו\|שבחי\|אשבח\|שבחך)(?![א-ת])` | `walli\|wa-al-li\|walla\|wa-al-la` | `שבח` only for *walliya-* |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רועה\|רועים\|רועי\|רועהו\|רועם)(?![א-ת])` | `sipa` | `רועה` only for SIPA (Ps 23:1) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שבח\|שיבח\|ישבח\|ישבחו\|משבח\|משבחים\|שבחו\|שבחי\|אשבח\|שבחך)(?![א-ת])` | `walli\|wa-al-li\|walla\|wa-al-la\|waliy\|wa-li-` | `שבח` only for *walliya-* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רועה\|רועים\|רועי\|רועהו\|רועם)(?![א-ת])` | `sipa\|w[eē]št` | `רועה` only for SIPA (Ps 23:1) |
 
 ## H5. Formulas (machine-read; the prayer texts only)
 | F | Composite (regex, flat) | Hebrew (regex on the unvocalized line without punctuation) | Note |

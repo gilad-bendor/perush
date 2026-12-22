@@ -213,7 +213,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `\{d\}anu\b\|\{d\}anu[šnw]\|\{d\}anim\b` | `אָנוּ` | ★ | Anu |
 | `\{d\}alal` | `אֲלַלוּ` | | |
 | `ta[šs]miš\|da[šs]miš\|\{d\}tašmit` | `תַּשְׁמִישׁוּ` | ★ | |
-| `\{d\}ištar\|\{d\}gašan(?!\.)` | `אִשְׁתַּר` | | |
+| `\{d\}ištar(?!-li)\|\{d\}gašan(?!\.)` | `אִשְׁתַּר` | | |
 | `ḫe[bp]a[td]` | `חֶבַּת` | | (translator 2: was `ḫe[bp]at\|ḫe[bp]add`, which missed *ḫepadun*, UL 3.1:35) |
 | `\{d\}ninatt` | `נִינַתָּה` | | |
 | `\{d\}kul[il]?[td]d?a` | `קוּלִיתָּה` | | |

@@ -381,7 +381,9 @@ def license_text(key, lab):
     lems = " ".join(f"{flat(w[1])} {w[2].lower()}" for w in r["words"])
     if UNITS[key][2] == "comp":  # TLHdig lemmas are written `ḫurk=el-`, `ḫara=ttar`: add them without the `=`
         lems += " | " + lems.replace("=", "") + " | " + fold(flat(r["text"]))
-    return f"{flat(r['text'])} | {lems}"
+    # an empty composite (HPM's `b` clauses, MW 131b …): the manuscripts' lines license the gates (2026-12-22)
+    txt = r["text"] if r["text"].strip() else " ".join(m[2] for m in r["mss"])
+    return f"{flat(txt)} | {lems}"
 
 
 # ---------------------------------------------------------------- annotated files

@@ -16,8 +16,8 @@
 `nu=šši ḫarātar waštull=a p[e]ran t[arnumeni]`
 > ולפניו את העברה וגם את החטא [נְשַׁלֵּחַ],
 - **פירוק:** `nu=šši` – "and to him" ("ולפניו"); `ḫarātar` – ḫaratar "offence" ("את העברה"; gated, law §H4); `waštull=a` – waštul "sin" + -a ("וגם את החטא"; F44); `p[e]ran t[arnumeni]` – peran tarna- "let go before", pres. 1pl ("לפניו … [נְשַׁלֵּחַ]"; the stem restored).
-- **הקבלה:** [equivalent] `וְהִתְוַדָּה עָלָיו אֶת כָּל עֲוֹנֹת בְּנֵי יִשְׂרָאֵל` (ויקרא טז:כא) – הווידוי של יום הכיפורים; אצל החתים המעשה הוא "שילוח" העברה לפני האל, לא אמירה עליו.
-- **הערות:** *peran tarna-* "לשלח לפני" הוא הווידוי החתי (P2): את העברה ואת החטא "משחררים" לפני האל, כמו שמשחררים בעל חיים בטקס השילוח. התמונה נשמרה, והמשמעות – הודאה – בהערה (כך PP 2:81, 2:121).
+- **הקבלה:** [equivalent] `וְהִתְוַדָּה עָלָיו אֶת כָּל עֲוֹנֹת בְּנֵי יִשְׂרָאֵל` (ויקרא טז:כא) – ההודאה בטקס השילוח של ויקרא טז; אצל החתים ההודאה עצמה היא "שילוח" העברה לפני האל.
+- **הערות:** *peran tarna-* "לשלח לפני" הוא ההודאה החתית (P2): את העברה ואת החטא "משחררים" לפני האל, כמו שמשחררים בעל חיים בטקס השילוח. התמונה נשמרה, והמשמעות – הודאה – בהערה (כך PP 2:81, 2:121).
 
 ### 3
 `{d}ḫepat=ma MUNUS.LUGAL ŠAME ḫalziyawen`
@@ -39,7 +39,7 @@
 `DINGIR{MEŠ} KUR.KUR{ḪI.A} ḪUR.SAG{MEŠ} ÍD{MEŠ} al[tanni- ... ] {d}ḫuzzi {d}ḫutanni ḫalziyawen`
 > את אֵלֵי הארצות, ההרים, הנהרות, [המעיינות …], את חוּזִּי, את חוּטַנִּי קראנו,
 - **פירוק:** `DINGIR{MEŠ} KUR.KUR{ḪI.A}` ("את אֵלֵי הארצות"); `ḪUR.SAG{MEŠ} ÍD{MEŠ}` ("ההרים, הנהרות"); `al[tanni-` – altanni- "spring" ("[המעיינות]": the stem restored); `{d}ḫuzzi {d}ḫutanni` – Ḫuzzi, Ḫutanni ("את חוּזִּי, את חוּטַנִּי"); `ḫalziyawen` ("קראנו").
-- **הערות:** חוּזִּי וחוּטַנִּי – אלות חוּרִּיות של הגורל והלידה (כמו אלות הגורל החתיות).
+- **הערות:** חוּזִּי וחוּטַנִּי – אלות חוּרִּיות של הלידה ושל מה שנקצב לאדם.
 
 ### 7
 `nu ŠA {d}10 TUKU.TUKU-an peran l[āweni ... ]`
@@ -155,7 +155,7 @@
 `kinuna {d}A.NUN.NA.KE4 {d}10-an ANA DINGIR-LIM apēdan[i mena]ḫḫanda takšulāndu`
 > ועתה הָאֲנוּנָּכִּי את אֵל הַסְּעָרָה [כלפי] הָאֵל ההוא ישלימו!
 - **פירוק:** `kinuna` ("ועתה", F3); `{d}A.NUN.NA.KE4` – the Anunnaki ("הָאֲנוּנָּכִּי"; guidelines §6.5); `{d}10-an` ("את אֵל הַסְּעָרָה"); `ANA DINGIR-LIM apēdan[i]` ("הָאֵל ההוא"); `[mena]ḫḫanda` ("[כלפי]"; 19); `takšulāndu` – takšulai- "reconcile", imp. 3pl ("ישלימו"; P2)
-- **הערות:** האֲנוּנָּכִּי – האלים הקדמונים של המסורת המסופוטמית־חוּרִּית, שופטי השאול – הם המתווכים: הם "משלימים" בין אֵל הַסְּעָרָה לבין האל שהכעיס אותו.
+- **הערות:** האֲנוּנָּכִּי – האלים הקדמונים של המסורת המסופוטמית־חוּרִּית, הדנים בָּאֲדָמָה הָאֲפֵלָה – הם המתווכים: הם "משלימים" בין אֵל הַסְּעָרָה לבין האל שהכעיס אותו.
 
 ### 29
 `nu {d}10 KUR-TAM anda takšulit IGI{ḪI.A}-it namma au`
@@ -249,13 +249,13 @@
 
 ### 46
 `nu atti=mi ḫu[ḫḫi=mi ... ] ēšta`
-> ולאבי, ל[סבי …] הייתה,
-- **פירוק:** `atti=mi` – "to my father" ("לאבי"); `ḫu[ḫḫi=mi` – "to my grandfather" ("ל[סבי]"); `ēšta` ("הייתה")
+> ולאבי, [לסבי …] הייתה,
+- **פירוק:** `atti=mi` – "to my father" ("לאבי"); `ḫu[ḫḫi=mi` – "to my grandfather" ("[לסבי]"); `ēšta` ("הייתה")
 
 ### 47
 `n=a[t=kan IŠTU GIŠ.ḪU]R{ḪI.A} :gulzattanazz[i=y]a kwit {d}UTU-ŠI kinu[n] wemiškemi`
-> ואו[תו – מלוחות] העץ וגם מן הרשומות – מה ששִׁמְשִׁי עתה מוצא,
-- **פירוק:** `n=a[t=kan` ("ואו[תו]"); `IŠTU GIŠ.ḪU]R{ḪI.A}` – "from the wooden tablets" ("[מלוחות] העץ"); `:gulzattanazz[i=y]a` – gulzattar "record, drawing", abl. + -ya ("וגם מן הרשומות"); `kwit` ("מה ש"); `{d}UTU-ŠI` ("שִׁמְשִׁי"); `kinu[n]` ("עתה"); `wemiškemi` – wemiya- "find", iter. pres. 1sg ("מוצא"; PP `מצא`)
+> [ואותו – מלוחות העץ] וגם מן הרשומות – מה ששִׁמְשִׁי עתה מוצא,
+- **פירוק:** `n=a[t=kan` ("[ואותו]"); `IŠTU GIŠ.ḪU]R{ḪI.A}` – "from the wooden tablets" ("[מלוחות העץ]"); `:gulzattanazz[i=y]a` – gulzattar "record, drawing", abl. + -ya ("וגם מן הרשומות"); `kwit` ("מה ש"); `{d}UTU-ŠI` ("שִׁמְשִׁי"); `kinu[n]` ("עתה"); `wemiškemi` – wemiya- "find", iter. pres. 1sg ("מוצא"; PP `מצא`)
 - **הערות:** מוּוַתַּלִּי חוקר את המנהגים הישנים של קוּמַנִּי ברשומות הארכיון – לוחות עץ שעווה ו"רשומות" (*gulzattar*) – וכל מה שהוא מוצא שם, הוא מבטיח לעשות (48). בדיקת המסמכים היא חלק מן הטענה.
 
 ### 48
@@ -265,8 +265,8 @@
 
 ### 49
 `nu=kan Š[A DINGIR{ME]}Š [kwit š]aklāyaš par[ā UL a]rnuan ḫarmi`
-> ו[את אשר] של מנהג הָאֵלִים הלאה [לא] הגעתי –
-- **פירוק:** `nu=kan` ("ו"); `Š[A DINGIR{ME]}Š` ("של … הָאֵלִים"); `[kwit` ("[את אשר]"); `š]aklāyaš` ("מנהג"); `par[ā UL a]rnuan ḫarmi` – arnu- "bring", periphrastic perfect 1sg, negated ("הלאה [לא] הגעתי"; P3)
+> [ואת אשר] של מנהג הָאֵלִים הלאה [לא] הגעתי –
+- **פירוק:** `nu=kan` ("ו"); `Š[A DINGIR{ME]}Š` ("של … הָאֵלִים"); `[kwit` ("[ואת אשר]"); `š]aklāyaš` ("מנהג"); `par[ā UL a]rnuan ḫarmi` – arnu- "bring", periphrastic perfect 1sg, negated ("הלאה [לא] הגעתי"; P3)
 
 ### 50
 `{d}10=at EN-YA šakti`
@@ -280,8 +280,8 @@
 
 ### 52
 `nu=kan [1-an š]aklāin EGIR-and[a GIM-an š]ekkanzi`
-> ו[מנהג אחד] אחר כך [כפי] שהם יודעים,
-- **פירוק:** `[1-an š]aklāin` ("[מנהג אחד]"); `EGIR-and[a` ("אחר כך"); `GIM-an` ("[כפי]"); `š]ekkanzi` – šakk-, pres. 3pl ("שהם יודעים")
+> [ומנהג אחד] אחר כך [כפי] שהם יודעים,
+- **פירוק:** `[1-an š]aklāin` ("[ומנהג אחד]"); `EGIR-and[a` ("אחר כך"); `GIM-an` ("[כפי]"); `š]ekkanzi` – šakk-, pres. 3pl ("שהם יודעים")
 
 ### 53
 `n=at memanzi`
@@ -300,8 +300,8 @@
 
 ### 56
 `nu=kan ANA DUMU.LÚ.[U19.LU ... ]-za ḫašatti`
-> ולבן־[האדם …] *תוליד*,
-- **פירוק:** `ANA DUMU.LÚ.[U19.LU` ("ולבן־[האדם]"); `ḫašatti` – ḫašš- "beget", pres. 2sg ("*תוליד*")
+> [ולבן־האדם …] *תוליד*,
+- **פירוק:** `ANA DUMU.LÚ.[U19.LU` ("[ולבן־האדם]"); `ḫašatti` – ḫašš- "beget", pres. 2sg ("*תוליד*")
 
 ### 57
 `A.ŠÀ A.GÀR=ma=kan10 GEŠTIN miyatar neyari`
@@ -315,8 +315,8 @@
 
 ### 59
 `DINGIR{MEŠ} KUR-TI-y[a ann]išan maḫḫan ēššer`
-> וגם את אֵלֵי הארץ – כפי ש[בעבר] היו עושים (להם) –
-- **פירוק:** `DINGIR{MEŠ} KUR-TI-y[a` ("וגם את אֵלֵי הארץ"); `ann]išan` – "formerly" ("[בעבר]"; `לפנים` is *karū*'s); `maḫḫan` ("כפי ש"); `ēššer` – iya-, iter. pret. 3pl ("היו עושים")
+> וגם את אֵלֵי הארץ – כפי [שבעבר] היו עושים (להם) –
+- **פירוק:** `DINGIR{MEŠ} KUR-TI-y[a` ("וגם את אֵלֵי הארץ"); `ann]išan` – "formerly" ("[שבעבר]"; `לפנים` is *karū*'s); `maḫḫan` ("כפי ש"); `ēššer` – iya-, iter. pret. 3pl ("היו עושים")
 
 ### 60
 `nu=šmaš pēdan QATAMMA EGIR-pa appanzi`
@@ -431,8 +431,8 @@
 
 ### 81
 `n=at QATAMMA EGIR-pa šuppiyaḫḫanzi`
-> אותן כך בחזרה יקדשו.
-- **פירוק:** `n=at QATAMMA` ("אותן כך"); `EGIR-pa šuppiyaḫḫanzi` – pres. 3pl ("בחזרה יקדשו")
+> אותם כך בחזרה יקדשו.
+- **פירוק:** `n=at QATAMMA` ("אותם כך"); `EGIR-pa šuppiyaḫḫanzi` – pres. 3pl ("בחזרה יקדשו")
 
 ### 82
 `mānn=a maršanuwan kwitki`
@@ -446,8 +446,8 @@
 
 ### 84
 `n=at QATAMMA EGIR-pa šuppiya[ḫḫanzi]`
-> אותו כך בחזרה [יקדשו].
-- **פירוק:** `n=at QATAMMA EGIR-pa šuppiya[ḫḫanzi]` ("אותו כך בחזרה [יקדשו]": the stem restored in part)
+> אותם כך בחזרה [יקדשו].
+- **פירוק:** `n=at QATAMMA EGIR-pa šuppiya[ḫḫanzi]` ("אותם כך בחזרה [יקדשו]": the stem restored in part; = 81)
 
 ### 85
 `mān dannadduš=ma kwiēš URU{DIDLI.ḪI.A}`
@@ -471,7 +471,7 @@
 
 ### 89
 `mān 1-EN URU-LUM=ma kwiški našma 1-EN É-TUM kwišk[i ... ] ḪUL-aḫzi`
-> ואילו אם עיר אחת כלשהי או בית אחד כלש[הו …] מֵרַע,
+> ואילו אם עיר אחת כלשהי או בית אחד כלשהו […] מֵרַע,
 - **פירוק:** `mān 1-EN URU-LUM=ma kwiški` ("ואילו אם עיר אחת כלשהי"); `našma 1-EN É-TUM kwišk[i` ("או בית אחד כלשהו"; only the end restored); `ḪUL-aḫzi` – idalawaḫḫ- "do evil", pres. 3sg ("מֵרַע")
 
 ### 90
@@ -569,8 +569,8 @@
 
 ### 107
 `kinuna kāša kēdani [ ... ]`
-> ועתה הנה ב[…] הזה […]
-- **פירוק:** `kinuna` ("ועתה"); `kāša` ("הנה"); `kēdani` ("הזה")
+> ועתה, הנה, בזה […]
+- **פירוק:** `kinuna` ("ועתה"); `kāša` ("הנה"); `kēdani` – "in this" ("בזה")
 
 ### 108
 `[ ... {U]}RUḫatti [ ... ]`
@@ -624,8 +624,8 @@
 
 ### 117
 `katta pānta=ma kwe [ēšzi ... ]`
-> ואילו מה שמטה הלך […]
-- **פירוק:** `katta pānta=ma kwe` – pai- "go", part. + katta "down": "what has gone down" ("ואילו מה שמטה הלך")
+> ואילו מה שהלך מטה […]
+- **פירוק:** `katta pānta=ma kwe` – pai- "go", part. + katta "down": "what has gone down" ("ואילו מה שהלך מטה")
 
 ### 118
 `nu apiya=ya EGIR-pa SIG5-aḫḫanzi`
@@ -689,13 +689,13 @@
 
 ### 129
 `kinun kāša apēdani memini ABI ŠA LU[GAL … ] šanḫ(a)`
-> עתה, הנה, בעניין ההוא את אבי המל[ך …] דְּרוֹשׁ!
-- **פירוק:** `kinun kāša` ("עתה, הנה"); `apēdani memini` ("בעניין ההוא"); `ABI ŠA LU[GAL` – "the father of the king" ("את אבי המל[ך]"; only the end restored); `šanḫ(a)` – imp. 2sg ("דְּרוֹשׁ")
+> עתה, הנה, בעניין ההוא של אבי [המלך …] דְּרוֹשׁ!
+- **פירוק:** `kinun kāša` ("עתה, הנה"); `apēdani memini` ("בעניין ההוא"); `ABI ŠA LU[GAL` – "of the father of the king" ("של אבי [המלך]": the logogram restored in part; HPM "in jener Angelegenheit des Vaters des Königs"); `šanḫ(a)` – imp. 2sg ("דְּרוֹשׁ")
 
 ### 130
 `arawannašš=aya SISKUR ŠA DINGIR-LIM {URU}arūšna BAL-anzi`
-> וגם את טקס השחרור של אֵל אַרוּשְׁנָה מקריבים.
-- **פירוק:** `arawannašš=aya SISKUR` – arawanni- "free" + SISKUR "ritual" ("וגם את טקס השחרור"; PP SISKUR `טקס`); `ŠA DINGIR-LIM {URU}arūšna` ("של אֵל אַרוּשְׁנָה"); `BAL-anzi` – šipant-, pres. 3pl ("מקריבים")
+> וגם את טקס *השחרור* של אֵל אַרוּשְׁנָה יקריבו,
+- **פירוק:** `arawannašš=aya SISKUR` – arawanni- "free" + SISKUR "ritual" ("וגם את טקס *השחרור*"; PP SISKUR `טקס`; HPM leaves *arawanna-* untranslated); `ŠA DINGIR-LIM {URU}arūšna` ("של אֵל אַרוּשְׁנָה"); `BAL-anzi` – šipant-, pres. 3pl ("יקריבו")
 
 ### 131
 `n=at [ ... ]`
@@ -734,8 +734,8 @@
 
 ### 138
 `n=at DINGIR{MEŠ} {d}A.NUN.NA.KE4 GE6-i KI-pi šanḫandu`
-> ואותם הָאֵלִים, הָאֲנוּנָּכִּי, בָּאֲדָמָה הָאֲפֵלָה ידרשו!
-- **פירוק:** `n=at` ("ואותם"); `DINGIR{MEŠ} {d}A.NUN.NA.KE4` ("הָאֵלִים, הָאֲנוּנָּכִּי"); `GE6-i KI-pi` – "in the dark earth" ("בָּאֲדָמָה הָאֲפֵלָה", F37); `šanḫandu` – šanḫ-, imp. 3pl ("ידרשו")
+> ואותם הָאֵלִים, הָאֲנוּנָּכִּי, (בתוך) הָאֲדָמָה הָאֲפֵלָה ידרשו!
+- **פירוק:** `n=at` ("ואותם"); `DINGIR{MEŠ} {d}A.NUN.NA.KE4` ("הָאֵלִים, הָאֲנוּנָּכִּי"); `GE6-i KI-pi` – "in the dark earth" ("(בתוך) הָאֲדָמָה הָאֲפֵלָה", F37); `šanḫandu` – šanḫ-, imp. 3pl ("ידרשו")
 - **הערות:** את מה שהאדם אינו יודע – החטאים שלא עלו על לשונו – ידרשו האֲנוּנָּכִּי, אלי השאול, במעמקי האדמה.
 
 ### 139
@@ -745,23 +745,23 @@
 
 ### 140
 `n=at lāttaru`
-> ואותם יותרו!
-- **פירוק:** `n=at lāttaru` – lā- mid., imp. 3sg ("ואותם יותרו")
+> והוא יותר!
+- **פירוק:** `n=at lāttaru` – lā- mid., imp. 3sg ("והוא יותר")
 
 ### 141
 `nu=kan {d}10 EN-YA KUR {URU}kummanni ašawīt IGI[{ḪI.A}-it] auš-[ ... ]`
-> ואֵל הַסְּעָרָה, אדוני – את ארץ קוּמַנִּי בעיניים טובות ראה […]
-- **פירוק:** `{d}10 EN-YA` ("ואֵל הַסְּעָרָה, אדוני"); `KUR {URU}kummanni` ("את ארץ קוּמַנִּי"); `ašawīt IGI[{ḪI.A}-it]` ("בעיניים טובות"; 93); `auš-[` – auš- "see" ("ראה")
+> ואֵל הַסְּעָרָה, אדוני, את ארץ קוּמַנִּי בעיניים טובות יראה […]
+- **פירוק:** `{d}10 EN-YA` ("ואֵל הַסְּעָרָה, אדוני"); `KUR {URU}kummanni` ("את ארץ קוּמַנִּי"); `ašawīt IGI[{ḪI.A}-it]` ("בעיניים טובות"; 93); `auš-[` – auš- "see", imp. 3sg ("יראה"; HPM "soll … anschauen")
 
 ### 142
 `{d}10=naš aššuli annaš {UZU}UBUR maḫḫan šunnaziante[š ... ]`
-> אֵל הַסְּעָרָה – אנחנו בטובה, כמו שד האם, מלאים […]
-- **פירוק:** `{d}10=naš` ("אֵל הַסְּעָרָה – אנחנו"); `aššuli` ("בטובה", F18); `annaš {UZU}UBUR maḫḫan` – "like the breast of the mother" ("כמו שד האם"); `šunnaziante[š` – šunna- "fill", part. pl. ("מלאים")
+> כמו שאֵל הַסְּעָרָה לנו בטובה את שדי הָאֵם מילא […]
+- **פירוק:** `{d}10=naš` ("אֵל הַסְּעָרָה לנו"); `aššuli` ("בטובה", F18); `annaš {UZU}UBUR` – "the breast(s) of the mother" ("את שדי הָאֵם"); `maḫḫan` ("כמו ש"); `šunnaziante[š` – šunna- "fill", a form with -z- (HPM "gefüllt") ("מילא"; 117)
 
 ### 143
 `išpiyanteš=ma=nnaš ANA ME KAṢI maḫḫan`
-> ואילו שבעים אנחנו – כמו מים קרים,
-- **פירוק:** `išpiyanteš=ma=nnaš` – išpiya- "be sated", part. pl. ("ואילו שבעים אנחנו"; UH `שְׂבֵעִים`); `ANA ME KAṢI maḫḫan` – Akk. "like cold water" ("כמו מים קרים")
+> וכמו שאנחנו שבעים במים קרים,
+- **פירוק:** `išpiyanteš=ma=nnaš` – išpiya- "be sated", part. pl. ("ו… אנחנו שבעים"; UH `שְׂבֵעִים`); `ANA ME KAṢI` – Akk. "with cold water" ("במים קרים"); `maḫḫan` ("כמו ש")
 - **הקבלה:** [equivalent] `מַיִם קָרִים עַל נֶפֶשׁ עֲיֵפָה` (משלי כה:כה) – מים קרים כדימוי של רוויה ורווחה (גם SH 207); מוטיב משותף.
 
 ### 144
@@ -815,5 +815,5 @@
 ### 153
 `ŠU {m}lūrma {LÚ}AZU TUR GÁB.[ZU.ZU ... ] DUMU {m}aki-{d}10-up`
 > יד לוּרְמָה, הבוחן הצעיר, התלמיד […], בן אַקִי־תֶּשּׁוּבּ.
-- **פירוק:** `ŠU {m}lūrma` – "hand of Lurma" ("יד לוּרְמָה"); `{LÚ}AZU TUR` – "junior diviner" ("הבוחן הצעיר"; SH {LÚ}AZU `הבוחן`); `GÁB.[ZU.ZU` – "pupil" ("התלמיד"); `DUMU {m}aki-{d}10-up` ("בן אַקִי־תֶּשּׁוּבּ")
+- **פירוק:** `ŠU {m}lūrma` – "hand of Lurma" ("יד לוּרְמָה"); `{LÚ}AZU TUR` – "junior diviner" ("הבוחן הצעיר"; SH {LÚ}AZU `הבוחן`); `GÁB.[ZU.ZU` – "pupil" ("התלמיד"); `DUMU {m}aki-{d}10-up` ("בן אַקִי־תֶּשּׁוּבּ") [היתר שם: אֵל הַסְּעָרָה – {d}10 כותב כאן את שם האל תֶּשּׁוּבּ בתוך שם אדם, אַקִי־תֶּשּׁוּבּ]
 - **הערות:** את הלוח כתב לוּרְמָה, בוחן מתלמד – כנראה מבית ספר לניחוש; שם אביו חוּרִּי.

@@ -332,7 +332,7 @@
 `[ … taš]numarr=a12 āppa zik=pat ammel DINGIR-YA piški`
 > […] [ואת החוזק] בחזרה אתה עצמך, אֵלִי, תן!
 - **פירוק:** `taš]numarr=a` – tašnumar "strengthening" + =a, the stem partly restored ("[ואת החוזק]"; 12 is HPM's footnote); `āppa` ("בחזרה"); `zik=pat` ("אתה עצמך"); `ammel DINGIR-YA` ("אֵלִי"); `piški` – pai-, iter. imp. 2sg ("תן").
-- **נוסחים:** ≈ SH 120 (`ולי את האימה ואת החוזק בחזרה, אֵלִי, תן!`).
+- **נוסחים:** ≈ SH 120 (`ולי את היראה ואת החוזק בחזרה, אֵלִי, תן!`).
 
 ## CTH 373, § 8′ – "הרועה שלהם – אתה"
 
