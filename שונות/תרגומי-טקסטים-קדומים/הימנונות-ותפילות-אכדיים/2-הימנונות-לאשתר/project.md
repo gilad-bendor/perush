@@ -66,10 +66,10 @@ Each part below was written by its translator, each review by an independent rev
 ### Parallels index (A2)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
-| ISL i6 | *atlalī* | הִתְהַלְּלִי, אשתר! תהי יתֵרה גדולתך! | תהלים קה:ג | [cognate] | *alālu* ~ הלל |
-| ISL i10 | *aḫrītiš ūmī* | – באחרית הימים *יֵישַׁר* לרגלייך. | ישעיהו ב:ב; בראשית מט:א | [cognate] | the same phrase as אחרית הימים, meaning "in time to come" |
+| ISL i6 | *atlalī* | הִתְהַלְּלִי, אשתר! יַרְבּוּ את גדולתך! | תהלים קה:ג | [cognate] | *alālu* ~ הלל |
+| ISL i10 | *aḫrītiš ūmī* | – באחרית הימים *ישגיחו* על רגלייך. | ישעיהו ב:ב; בראשית מט:א | [cognate] | the same phrase as אחרית הימים, meaning "in time to come" |
 | ISL i13 | *šaniā epšētūki alaktaki rēqet* | שונים מעשייך; רחוקה הליכתך; | ישעיהו נה:ח | [equivalent] | the deity's ways and works beyond grasp |
-| ISL i14 | *lā kī kuʾʾāt ilu yaʾumma* | *יחידה* מלאכתך; אין אל שלו כשלך. | תהלים פו:ח | [equivalent] | no god like you, no works like yours |
+| ISL i14 | *lā kī kuāt(i) ilu yaʾumma* | *יחידה* מלאכתך; אין שום אל כמוך. | תהלים פו:ח | [equivalent] | no god like you, no works like yours |
 | ISL i16 | *kūm-ma Ištar* | לפזר מושב ו*לרמוס* לבנים – שלך הוא, אשתר. | קהלת ג:א | [divergence] | a list of opposites: there each has its time, here each has its owner |
 | ISL i18 | *šunnû ṭēmi* | *מבוכה*, לשנות את הדעת, ולחוס – שלך הוא, אשתר. | תהלים לד:א | [cognate] | "to change the mind" = madness: שנות את טעמו, both words |
 | ISL i21 | *tamḫāṣū … nâḫu* | זעם, *מהלומות*, *להט*, ומנוחה, | איוב ה:יח | [equivalent] | the hand that strikes and heals |
@@ -105,7 +105,7 @@ Each part below was written by its translator, each review by an independent rev
 
 ### Open decisions
 - *mummu* `*המקהלה*` follows SEAL ("orchestra"); Enūma eliš has another sense.
-- i9 *šū* "he" / SEAL "princes"; i14 *mé-du*; i15 *la-a'-šu-tu*; i30 *šu-ut-tu-qú* "split"; i35 *ma-qú*; i42 *tu-GÀR*; i48 *qí-a-lu-um*; i51 *na-an-sú-ka*; ii5, ii7, ii9 (two untranslated objects); ii12; ii15; ii41 (*bikītum rabītum* "great weeping" against SEAL's "O great one"); v33′; v35′–43′: all marked.
+- i9 *šū* (now plural, with SEAL: see Review R1); i14 *mé-du*; i15 *la-a'-šu-tu*; i30 *šu-ut-tu-qú* "split"; i35 *ma-qú*; i42 *tu-GÀR*; i48 *qí-a-lu-um*; i51 *na-an-sú-ka*; ii5, ii7, ii9 (two untranslated objects); ii12; ii15; ii41 (*bikītum rabītum* "great weeping" against SEAL's "O great one"); v33′; v35′–43′: all marked.
 - ii15–16 are translated plainly; the speakers are not certain.
 - {d}EN.KI is read `אֵאָה` (i53, ii44), as SEAL's English does.
 - ISA 25 *pí-a-at*: ISL ii43 and iv8′ have the same form as "utterances" (`אמרי פה`); ISA's `*בעלת הפה*` is kept, with a note.
@@ -115,3 +115,31 @@ Each part below was written by its translator, each review by an independent rev
 **New:** *nāru* `זמר` (vocalized `הזַּמָּר`); *šapû* `רעש`; *mērešu* II `בינה`; *aḫrītiš ūmī* `באחרית הימים`; *epištu* `מעשה`; *sapāḫu* `פיזר`; *nabalkutu* Š `הפך`; *nakruṭu* `חס`; *saḫmaštu* `מהומה`; *aḫḫūtu* `אחווה`; *dipāru* `לפיד`; *belû* D `כיבה`; *balālu* `בלל`; *atāru* Š / D "make much" `הרבה`; *išartu* `הצלחה`; *ṭuḫdu* `שפע`; *qaqqaru* `קרקע`; *išdiḫu* `מסחר משגשג`, *nēmelu* `רווח`; *puzru* `סתר`; *etellūtu* `נגידות`; *šuršudu* `ייצב`; *šagāmu* `שאג`; *qimmatu* `בלורית`, *pērtu* `מחלפות`; *ḫarimtu* `זונה`; *sekretu* `סֶכְּרֻתוּ`; *rēmu* "womb" `רחם`, *šassūru* `בטן`; *dādu* pl. `אהובים` (`דודים` reads "uncles" here); *šerru* `עולל`; *aplu* `יורש`; *nudunnû* `נדוניה`; *sissinnu* `סנסן`; *kallūtu* `כלולות`; *zikaru* `זכר`, *sinništu* `אישה`; *išpatu* `אשפה`; *našû* `נשא`; *ṣabātu* `תפס` (*aḫāzu* `אחז`, *tamāḫu* `אחז`); *patarru* `פגיון`; *assinnu* `אַסִּנּוּ`; *pilakku* `פלך`; *burrumu* `ססגוני`; *kurru* `כור`; *zību* `מנחה`; *ebbu* `צח`; *ašnan* `דגן`; *maṣṣarāt mūši* `אשמורות הלילה`; *akalu* `לחם`; *qadištu* `קְדֵשָׁה` [cognate]; *rapādu* `שוטט`; *sītu* `מעקה`; *ṭaḫdu* `שופע`.
 **Gate bugs (right word kept):** i15 `יושר` (*eš-ru-tum*): licence `eš-ru`; iii13 `להשליך` (*šu-ud-du-um*, *nadû* Š): licence `šu-ud-d`; iv3′ `הקְדֵשָׁה` (*qá-di-iš-tum*): the root is closed to all, but this is the cognate itself (everyday voices has `קְדֵשָׁה`): your decision, else transliterate.
 **SEAL's slips (lemmas):** i18 *nakrūtu* for *nakruṭu*; i20 *bullû* II for *belû* D; i45 *zikru* for *zikaru*; i50a *tebû* for *ṭūbu*; ii6 *kalû* for *kullu*; ii8 *lapātu* for *tilpānu*; iii9 *malku* for *mālaku*; iv14′ *naqītu* against its own "worrying"; ii15 leaves *šūzibī šumšu* untranslated.
+
+## Review R1 (ISA, ISL) (2026-12-22)
+Every line of ISA (60) and ISL (198) was read, Akkadian first, then the lemmas, the Hebrew and SEAL's English. **21 `>` lines changed** (ISA 1, ISL 20): brackets 0; meaning 8; person / number / gender / tense 7; Hebrew 6; omission 0; consistency 0. Bullets only: ISA 19, ISL i2, i15, i35.
+
+**Meaning**
+- ISL i10: `*יֵישַׁר* לרגלייך` → `*ישגיחו* על רגלייך`. *i-ša-ru* cannot be *ešēru* (that is *i-še-ru*); *ašāru* "look after", as SEAL's English.
+- ISL i11: `ילמד בקרבו` → `ילמד בִּפְנים`: *iqqerbi* has no suffix; the Hebrew read "within himself".
+- ISL i14: `אין אל שלו כשלך` → `אין שום אל כמוך`: *ku-at* is *kuāti* "you", not "yours". It brings the line closer to Ps 86:8; the contact is in the Akkadian.
+- ISL i59, i60: `את הזכר`, `את האישה`: both are accusatives; "you hang" lost its subject.
+- ISL ii28: the maidens are the object (*ardātim*) of the lost verb.
+- ISL ii31: `*נאנח באנחה*, קול` → `*נאנח באנחה, בקול*`.
+- ISL v38′: → `*שמעה*: "את שמה *משבח* המעקה";`: *-ma* closes the first clause, *-mi* marks the quotation.
+
+**Person, number, gender, tense**
+- ISA 54: `מאמר` → `מאמרי` (*siqrī*, plural; also in the header and the intro).
+- ISL i6: `תהי יתרה גדולתך` → `יַרְבּוּ את גדולתך` (D, plural subject).
+- ISL i9: singular `מי שלא ראה` → `*האדונים* אשר לא ראו`: the main verb of i10 is plural.
+- ISL ii33: offerings and verb plural. ISL ii45: `נכנסת` → `נכנסה` (*te-te-er-ba* is 3 f.). ISL v23′: feminine. ISL v27′: *ta-dam-qí* is a present.
+
+**Hebrew:** ISL v43′ `הביאות` is not a form → `הֵבֵאת`; ISL ii19 `ענודים` → `עונדים`; vocalized against a misreading: ii11 `לְבוּשָׁהּ`, ii16 `זִקְפָתִי`, iii7 `יֻתַּר` ("more than"), v37′ `עָרְמָה`.
+
+**Conjectures checked and kept, all with asterisks:** ISA 19 *tattaddû* (N perfect, subjunctive: a regular form, but the sign is corrected by SEAL); ISA 25; ISL ii2, ii5, ii12, ii15–16, ii18, ii32, v26′, v31′–35′, v39′–43′, v46′.
+
+**Open points**
+- ISL i9 *šū* as "lords" (*šūʾu*) follows SEAL's English against its own lemma ("he"); the plural verb supports it, no parallel was found.
+- ISL i35 *du-mu-uq awīlī*: noun (kept) or D infinitive "to do good to man".
+- ISL iv11′ `*האנשים*` (*adnātu*) shares its Hebrew with *nišū*.
+- `translation.rtl.md` is generated and was not rebuilt: `verify HI` reports that mismatch and nothing else. Quote checker 0.

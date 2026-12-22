@@ -153,3 +153,7 @@ diviner's refrains there are the fixed strings of DA and DB. *gagû* = `גָּג
 The "Proposals" of `5-תפילות-הבוחן/project.md` § Part C2 are **accepted as written and bind**; the table of the ominous parts in the head of
 `annotated-DB.rtl.md` replaces the drafts at the end of §2 (*nīru* `עול`, as ISA 52; *abullu* `שער־העיר`; *tākaltu* `שק`). SEAL has no
 English for DB and Starr 1983 is not reachable: the reading is ours.
+
+### 6.7 Review R1 (AGA, AGB, ISA, ISL), 2026-12-22
+34 of 675 lines changed (`## Review R1` in the two `project.md` files). It binds: *laʾištu* `עושקת` (as *laʾšūtu*, ISL i15; not *laʾātu* "swallow"); *kuāti* "you"
+(`אין שום אל כמוך`, ISL i14); *siqrū* plural `מאמרים`; *šūpîš* `*ברוב יפעה*` rests on a corrected sign and carries an asterisk.

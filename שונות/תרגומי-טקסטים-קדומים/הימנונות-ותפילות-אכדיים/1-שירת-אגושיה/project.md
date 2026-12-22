@@ -30,7 +30,7 @@ Each part below was written by its translator, each review by an independent rev
 | AGA v38' | *lā umaššalū* | לא יידמה לה; עיקשת. | איוב מא:כה | [cognate] | *mašālu* ~ משל, a creature without equal |
 | AGA v43' | *šīrūša ṣabāʾū* | בשרה – צָבָא, | במדבר לא:ז | [cognate] | *ṣabāʾu* ~ צבא |
 | AGA vi7' | *tuqumtam nēzuḫat* | חגורה היא תגרה; | תהלים קט:יט; תהלים סה:ז | [equivalent] | girded with strife / with might |
-| AGA vi13' | *amāt ipīša uṣṣia isaḫḫaršim* | דבר יוצא מפיה – וסובב אליה. | ישעיהו נה:יא | [divergence] | the word that goes out of the mouth and turns back to its speaker |
+| AGA vi13' | *amāt ipīša uṣṣia isaḫḫaršim* | הדבר היוצא מפיה סובב אליה. | ישעיהו נה:יא | [divergence] | the word that goes out of the mouth and turns back to its speaker |
 | AGA vi18' | *uṣṣirī qibītī* | הסכיתי לאמירתי, | דברים כז:ט | [equivalent] | the call to silence and hearing |
 | AGA vi20' | *ša uʾawwarūki epšī* | את אשר אצווה עלייך – עשי! | ירמיהו א:יז; שמות ז:ב | [equivalent] | the briefing of a messenger by his god |
 | AGA vi27' | *bēlet bēlētim* | גבירת הגבירות, | דברים י:יז | [equivalent] | the superlative "lady of ladies" |
@@ -51,7 +51,7 @@ Each part below was written by its translator, each review by an independent rev
 - **Bible:** *šipruš nukkur* ↔ Isa 28:21; *libbāti malû* ↔ Ezek 16:30; *išnû pānūša* ↔ Dan 3:19.
 
 ### Open decisions
-- vii2′ *su-pí-iš*: read *šūpîš* `ברוב יפעה` ("in splendour"), not SEAL's "to pray": AGB ii13′–14′ = 17′–18′ has *šu-pí-iš dunniša … itnazzaz* of Ištar, the same adverb and verb. The spelling SU for ŠU stays an irregularity.
+- vii2′ *su-pí-iš*: read *šūpîš* `*ברוב יפעה*` ("in splendour"), not SEAL's "to pray": AGB ii13′–14′ = 17′–18′ has *šu-pí-iš dunniša … itnazzaz* of Ištar, the same adverb and verb. The spelling SU for ŠU stays an irregularity.
 - iii9 / 13 *i-ša-tu*: `*אש היא*` ("fire") against SEAL's "she weaves"; iii8 / 12 *a-an-ti* taken as *anantu*.
 - iv12–13: who speaks, and *uṣ-re-e*. iv14 *e-li-im* "more than a bull". v5′ *li-ši*, v11′ *li-iḫ-zu*, v20′ *ka-la°*, vi29′ *a-ru-še-e-ša*, vi37′, vii8′, vii37′–38′: marked with asterisks.
 - vi44′–45′: *ša nupuš libbi* taken with *awātim* ("words of heart's ease do not answer her"), against SEAL's "to ease her heart".
@@ -75,7 +75,7 @@ Each part below was written by its translator, each review by an independent rev
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
 | AGB i6 | *arkassa pursā* | חקור לי את עניינה! | במדבר יג:יח | [equivalent] | the scout sent to learn an enemy's strength |
-| AGB i18 | *iqâl elša* | דמם מולה, … … | איוב ב:יג | [equivalent] | the silence of one who comes and sees |
+| AGB i18 | *iqâl elša* | דומם הוא מולה, … … | איוב ב:יג | [equivalent] | the silence of one who comes and sees |
 | AGB i20 | *šuklulat* | משוכללת היא במעשיה; | יחזקאל כח:יב | [equivalent] | perfection of a made being; *šuklulu* ~ שכלל [cognate] |
 | AGB iv8' | *ištiat bukrat Ningal* | אחת היא צאצאית [נינגל] […] | שיר השירים ו:ט | [equivalent] | "one is she" to her mother: in words only |
 | AGB v14 | *nišū arkiātum* | האנשים הבאים אחר כך. | תהלים מח:יד; תהלים קב:יט | [equivalent] | so that later people may know |
@@ -83,7 +83,7 @@ Each part below was written by its translator, each review by an independent rev
 | AGB v16 | *liššakin gūštû* | יושׂם מחול, | שופטים כא:כא | [equivalent] | the yearly dance in the open (the daughters of Shiloh) |
 | AGB v19 | *limmellū isūqim* | ישחקו ברחוב! | זכריה ח:ה; שמואל ב ו:כא | [equivalent] | playing in the streets |
 | AGB v29 | *lū šutlumšu … balāṭu* | יורעפו לו לנצח חיים!" | תהלים כא:ה | [equivalent] | life for ever wished for the king who heard the song |
-| AGB vi8 | *amtallû qātišša* | לאשר *אמלא* בידה? | שמות כח:מא | [divergence] | "fill the hand": hand over / install as priest |
+| AGB vi8 | *amtallû qātišša* | לאשר *מילאתי* בידה? | שמות כח:מא | [divergence] | "fill the hand": hand over / install as priest |
 | AGB vi19 | *kala nišī ušešmi* | לכל האנשים השמיע; | שמות ט:טז | [equivalent] | a show of strength made to be heard of |
 | AGB vi23 | *īnuḫ … libbaša* | נח, נרגע לבהּ – | יחזקאל ה:יג | [divergence] | anger comes to rest after a dance, not after punishment; *nâḫu* ~ נוח |
 | AGB vi24 | *lābatu Ištar* | הלביאה אשתר. | בראשית מט:ט | [cognate] | *lābatu* ~ לביא |
@@ -105,5 +105,30 @@ Each part below was written by its translator, each review by an independent rev
 
 ### Proposals
 **Fixed strings:** `קירוגו שביעי.`, `קירוגו עשירי.`; `אֵאָה פתח את פיו,` / `אל אָגוּשַׁיָּה, גיבור האלים – דיבר:`; `אותות עוצמתה` (i5, ii26′, vi18′), `אותות גבורתך`; `נח, נרגע לבהּ –` (*īnuḫ ipšaḫ libbaša*); ii12′–14′ as printed.
-**New:** *arkatam parāsu* `חקר עניין`; *šanû* D `שנה`; *itpēšu* `נבון`; *šukkallu* `וזיר`; *pâru* `תר אחר`; *šuklulu* `משוכלל`; *šikittu* `מתכונת`; *lēʾû* `רב יכולת`, *lēʾûtu* `יכולת`; *namurratu* `נוראות`; *tību* `הסתערות`; *gaṣṣu* `אכזר`; *raʾābu* `זעף`; *šamriš* `בסערה`; *šagapūriš* `בגאון`; *kaṣāṣu* `גרס` (ISL i37, of teeth, `חריקה`); *irta turru* `השיב חזה`; *ḫuppu* `חור`; *(ana) surri* `מיד`; *arkû* `הבא אחר כך`; *šattišam* `שנה בשנה`; *gūštû* `מחול`; *barû* Gt `התבונן`; *ṭēmu* `דעת`; *rīmtu* `פרת־בר`; *qāta mullû* `מילא יד`; *laʾātu* `בלע`; *banû* II D `ייפה`; *tarbītu* `רוממות`; *(w)asāmu* Š `עשה הולם`; *lābatu* `לביאה`; *ṭuppu* `לוח`.
+**New:** *arkatam parāsu* `חקר עניין`; *šanû* D `שנה`; *itpēšu* `נבון`; *šukkallu* `וזיר`; *pâru* `תר אחר`; *šuklulu* `משוכלל`; *šikittu* `מתכונת`; *lēʾû* `רב יכולת`, *lēʾûtu* `יכולת`; *namurratu* `נוראות`; *tību* `הסתערות`; *gaṣṣu* `אכזר`; *raʾābu* `זעף`; *šamriš* `בסערה`; *šagapūriš* `בגאון`; *kaṣāṣu* `גרס` (ISL i37, of teeth, `חריקה`); *irta turru* `השיב חזה`; *ḫuppu* `חור`; *(ana) surri* `מיד`; *arkû* `הבא אחר כך`; *šattišam* `שנה בשנה`; *gūštû* `מחול`; *barû* Gt `התבונן`; *ṭēmu* `דעת`; *rīmtu* `פרת־בר`; *qāta mullû* `מילא יד`; *laʾšu*, f. *laʾištu* `עושק` (revised in Review R1; was *laʾātu* `בלע`); *banû* II D `ייפה`; *tarbītu* `רוממות`; *(w)asāmu* Š `עשה הולם`; *lābatu* `לביאה`; *ṭuppu* `לוח`.
 **SEAL's slips:** v2 *ri-ig-[ma-ša]* and v1 *na-ar-bi-[i-ša]* are "her", as it prints with a query.
+
+## Review R1 (AGA, AGB) (2026-12-22)
+Every line of AGA (277) and AGB (140) was read, Akkadian first, then the lemmas, the Hebrew and SEAL's English. **13 `>` lines changed** (AGA 5, AGB 8): additions and gaps 4; meaning 3; tense / mood 3; doubt marked 3; omission 0; consistency 0; Hebrew 0. Bullet only: AGA iii10.
+
+**Additions and gaps**
+- AGA iv6: `גם` dropped and `בהם` put in `( )`: neither is written. AGB v10: `(אותי)`, `(אותה)` likewise; *-ki* of *šūṣukki* is the subject.
+- AGA vii23′, AGB iv8′: `[…]` removed; the base has no gap after the restored word.
+
+**Meaning**
+- AGA vi13′: `דבר יוצא מפיה – וסובב אליה` → `הדבר היוצא מפיה סובב אליה`: *awāt* is a construct before a relative clause.
+- AGB v9: `*מסעירה את* אותי` → `את … אותי`: no known verb gives that sense, and SEAL leaves it blank; only "you" and "me" are certain.
+- AGB vi15: `הבולעת` → `*העושקת*`: *la-ʾi-iš-ta* cannot be *laʾātu* "swallow" (f. *lāʾittu*). It is the regular feminine of *laʾšu*, whose abstract *laʾšūtu* "oppression" stands in ISL i15; SEAL's English ("merciless") agrees, its lemma does not.
+
+**Tense, mood**
+- AGA v11′: `לא תנוח` → `אל תנוח` (*lā* + present, a prohibition, as vi43′).
+- AGB i18: `דמם` → `דומם הוא` (*iqâl*, present). AGB vi8: `*אמלא*` → `*מילאתי*` (*amtalli-*, perfect).
+
+**Doubt marked:** AGA vii2′ `*ברוב יפעה*` (needs SU for ŠU; SEAL's *suppû* "to pray" needs no emendation; the parallel AGB ii13′–14′ still favours *šūpîš*; the intro says "by a conjectural reading"); AGB i27 `*עלם*` (GURUŠ?); AGB vi3 `*נתונה את*`.
+
+**Conjectures checked and kept, with asterisks:** AGA iii8 *a-an-ti*, iii9 *i-ša-tu* ("fire" and SEAL's "weaves" are both possible forms), iv13–14, v5′ (*ešû*, regular), v11′ (*ḫazû*), v20′, vi29′, vi37′, vii8′ (ŠD of *arāru*, like *ušpette* in vi38′; D of *šarāru* is also possible).
+
+**Open points**
+- AGB vi1–10: speaker and addressee remain unclear; vi3 *nadnāti* is passive here, active in SEAL ("you gave").
+- AGA vii34′ *ma-ta-am* is left as `…`; it may be "land".
+- `translation.rtl.md` is generated and was not rebuilt: `verify AG` reports that mismatch and nothing else. Quote checker 0.
