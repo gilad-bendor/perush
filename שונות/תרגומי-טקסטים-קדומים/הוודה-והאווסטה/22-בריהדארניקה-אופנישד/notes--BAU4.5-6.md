@@ -64,3 +64,5 @@ Same Sanskrit, copied: 4.5.2c, 3b, 3c–d, 3e, 4a–b, 5d, 6a–b, 6c–e, 6g–
 ## For the consistency pass
 - Splits: *dharma* `תכונה` in 4.5.14d / `משפט`; *tarhi* `אז` (4.5.1c) / `אם כן` (4.5.5b); *bhāryā* and *jāyā* both `אישה`; *eva* `בלבד`, `לבדו`, `ממש`.
 - *ghana* `גוש` in all three compounds; *prajñāna* `בינה` / *vijñāna* `הבנה` kept apart.
+
+**Coordinator, after the review:** 4.6.3b–c follow the Kāṇva list (Pārāśaryāyaṇa between Ghṛtakauśika and Pārāśarya), as 4.3.1b does where the base prints the other recension.
