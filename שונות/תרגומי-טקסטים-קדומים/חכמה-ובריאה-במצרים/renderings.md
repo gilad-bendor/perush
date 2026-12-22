@@ -1357,3 +1357,102 @@ nḏnḏ X "ask" `שאל`; ꜣd / ḏnd `זעם` (a synonym pair, as mꜣj / rw 
 `הִוָּה` – MT 52b, 58 (the earliest) and the majority (SI B262, NH 11,10, 12,4, 12,6, 13,4, PH 16,7), the causative of ḫpr
 `נִהְיָה`: NU4 79.2 `אשר הִוָּה את הזרע`, NU6 78.16 `אשר הִוָּה הוא` (from `חולל`); `חולל` (BD, MR E24) / `הקים` (AH, KP) stay
 for "stir up, cause", `גידל` for "raise (a child)" (TB 3,10, PH 7,7).
+
+## 15. The great discourses and the Late Ramesside Letters (Round 10 run 3, 2026-12-21; fixed by the coordinator before the first line)
+
+The plan row: `../translation-program.md`, Round 10 run 3 (EG3); the survey entries egypt-03, egypt-04, egypt-05, egypt-17
+(`../curation-surveys/program-2026-11/region--egypt.md`). Four projects, seven KEYs, 1,854 base lines, all from AED-TEI
+(TLA 2018, CC BY-SA 4.0). §3–§14 bind (names, the grammar mapping, the key terms, the gates); this section adds what
+these texts need. A brief says "look for", never "translate as": read the transliteration.
+
+### 15.1 The texts (KEYs) and the labels
+| KEY | Project | Text | Base (AED folder) | Lines | Labels |
+|---|---|---|---|---|---|
+| PE | `16-הכפרי-צח-הלשון/` | the Eloquent Peasant, a composite | R = pRamesseum A (`Eloquent-Peasant--pRamesseum-A-R`) 1,1–8,3; B1 = pBerlin 3023 (`…-B1`) 1–326; B2 = pBerlin 3025 (`…-B2`) 91–142 | 51 + 325 + 52 = 428 | `R1.1`–`R8.3` (R's page.line), `B1.1`–`B1.326` (Parkinson's B1 numbers = the TLA's "alt"; no `B1.221`? – the TLA's), `B2.91`–`B2.142` |
+| BA | `17-שיחת-האיש-עם-הבא-שלו/` | the Dialogue of a Man and his Ba | pBerlin 3024 + the pAmherst 3 fragments of its lost opening (`Man-and-his-Ba--pBerlin-P-3024`) | 164 | `AmF`, `AmJ-K1`…, `AmL1`–`AmL4` (the fragments), `x+1`, then `1`–`155` |
+| IP | `18-דברי-איפואר/` | the Admonitions of Ipuwer | pLeiden I 344 recto (`Ipuwer--pLeiden-I-344-recto`) | 225 | page,line: `1,1`–`17,3` (a label the TLA repeats gets `b`) |
+| LR1 | `19-מכתבי-סוף-ימי-רעמסס/` | the Late Ramesside Letters 1–15 | 61 AED records dated Ramesses XI (`LRL--Late-Ramesside-Letters`) | 321 | `<letter>.<line>`: `1.1`, `1.v1` (verso), `29.vA` (an address) |
+| LR2 | | letters 16–37 | | 346 | |
+| LR3 | | letters 38–61 | | 370 | |
+
+- **The Peasant's composite** (the coordinator's cut, checked line by line): R preserves the opening (the peasant, his
+  wife, the list of the oasis's products) and runs to R 8,3 "… on the road of all people", where B1 1 begins ("… all.
+  Then Nemtinakht said"). The TLA's B1 rows 1–31 are pAmherst I fragments parallel to R 2,1–8,3 (left to the apparatus:
+  `data PE --wit` does not print them; quote them from `../sources/AED-TEI/Eloquent-Peasant--pBerlin-P-3023-B1/`).
+  B1 ends at its 326; B2 1–90 parallel B1 ≈ 236–326 (a witness: give its better readings in the הערות), and B2 91–142
+  carry the ninth petition's end and the conclusion. R 8,4 ff. (another copy of B1's opening) is a witness.
+- **The letters' order and numbers** (`LR_ORDER` in `egypt_tools.py`): Černý's *Late Ramesside Letters* (1939) order, by
+  his page (the TLA's bibliography), numbered 1–50 by us; then the letters published later (the Bankes papyri, pBM 10411,
+  10419, 10440, 10190, pLouvre 3169, the royal order pTurin 1896) as 51–61. Wente's numbers (LRL 1–50 of Wente 1967) are
+  *not* our numbers: the project's concordance gives Černý's and Wente's pages for each. pGeneva D 407's first record
+  is empty in AED (no lines; not an entry). Each letter is a `## ` section: `## מכתב N: X אל Y (papyrus)`.
+
+### 15.2 Names (★ = always vocalized; §3, §11.2–§14.2 hold)
+| Egyptian | Hebrew | Note |
+|---|---|---|
+| sḫ.tj (tla141500) | `הַכַּפְרִי` | "the field-man, the countryman": **not** `אִכָּר` (the loanword of Sum. *engar*, reserved: guidelines §6.7) and not `אִישׁ שָׂדֶה` (Gen 25:27) |
+| Ḫwn-Jnpw | `חוּן־אִנְפּוּ` | the peasant ("Protected of Anubis"); the god Anubis stays `אנוביס` (corpus, UN) |
+| Mr.t | `מֶרֶת` | his wife |
+| Sḫ.t-ḥmꜣ.t | `שְׂדֵה־הַמֶּלַח` | the Wadi Natrun oasis: translated, as sḫ.t-jꜣr.w `שְׂדֵה־הָאַגְמוֹנִים` |
+| Nn-nswt | `חָנֵס` | Herakleopolis = Isa 30:4 `חָנֵס` [cognate] (the usual identification; say so) |
+| Nmtj-nḫt; Jsry | `נֶמְתִי־נַחְט`; `אִסְרִי` | the robber; his father |
+| Mrw; Rnsj | `מֶרוּ`; `רֶנְסִי` | the chief steward Rensi, son of Meru |
+| (j)m.j-rʾ-pr-wr (tla550317) | `רַב־הַבַּיִת` | "overseer of the great house": [equivalent] Gen 43:16 `אֲשֶׁר עַל בֵּיתוֹ`, Isa 22:15 (the apparatus) |
+| Nb-kꜣ.w-Rꜥ | `נֶבּ־כָּאוּ־רַא` | the king (Herakleopolitan) |
+| bꜣ | `הַבָּא` ★ | the ba (the trap `בא` exists); never `נֶפֶשׁ` / `נְשָׁמָה` (the note explains the ba) |
+| Jpw-wr | `אִיפּוּ־וֶר` | the sage of IP (his name survives at 17,x? – check) |
+| Ḏḥwtj-ms (Ṯꜣry) | `גְּ׳חוּתִימֶס` (`טְיָרוֹי`) | the necropolis scribe; Thoth stays `תְּחוּת` (§3) as a god |
+| Bw-th-Jmn | `בּוּתֶהָאָמוֹן` | his son |
+| Pꜣ-ꜥnḫ (the general) | `פִּיעַנְח` | the viceroy of Kush and general; Pꜣ-nḥsj `פָּנֶחְסִי` (Panehsy; Hebrew `פִּינְחָס` is the same name: [cognate] in the note) |
+| Nḏm.t; Ḥnw.t-tꜣ.wj | `נוֹגֶ׳מֶת`; `חֶנוּת־תָּאוִי` | |
+| pꜣ ḫr | `הַקֶּבֶר` | "the Tomb", the institution of the royal necropolis and its crew; a note at first occurrence |
+The letters' translators fix every other name at its first occurrence (one Hebrew, vocalized once per file) and list it.
+
+### 15.3 Key terms (one Hebrew per lemma; check `lexmap <tla id>` and `grep --all` before fixing any word)
+- **Maat and its opposites** (the Peasant's whole subject): mꜣꜥ.t `אֱמֶת` (§4.1; `צֶדֶק` never, gated); jsf.t `עָוֶל`;
+  grg "lie" `כָּזָב` (corrected at the first merge: the corpus's §11.3; `שֶׁקֶר` stays ꜥḏꜣ's); mḫꜣ.t "balance" `מֹאזְנַיִם` (gated: §5.2), jws "hand-balance" `פֶּלֶס` (gated), tḫ "plumb-bob" –
+  the first translator fixes it (`מִשְׁקֹלֶת` is Isa 28:17, 2 Kgs 21:13: tag it); ḥmw "steering-oar" `מָשׁוֹט־הַהֶגֶה`?
+  (the translator fixes it); ꜥwꜣ "rob" `שָׁדַד` (SI B97); nmḥ `דַּל` (§4.3: `יָתוֹם` never – the Peasant's "father to the
+  nmḥ, husband to the widow" (B1 62–63?) is Ps 68:6 `אֲבִי יְתוֹמִים` in the apparatus, not in the line); ḫꜣr.t `אַלְמָנָה`
+  (gated); fqꜣ "reward" `שָׂכָר` (§5.1: `שֹׁחַד` never); spr "petition" (verb and noun, tla132830) – one Hebrew, fixed by
+  the first translator (`עָתַר`? `פָּנָה בִּבְקָשָׁה`?: grep first); the petition number N.nw zp `בַּפַּעַם הַ־N`.
+- **Speech** (the Peasant is about eloquence): md.t `דָּבָר`, ḏd `אָמַר`, mdwi̯ `דִּבֵּר` (§4); nfr md.t "fine of speech";
+  sḏm `שָׁמַע` in every form (§14.5.1).
+- **The Ba and death:** mt / mwt `מָוֶת` / `מֵת`; jmn.t "the West" `הַמַּעֲרָב`; ẖr-nṯr `חֶלְקַת־הָאֵל` (formula, §12.4.4);
+  krs "burial" and jz "tomb" by the corpus's precedents (`lexmap`); jb `לֵב` / ḥꜣ.tj `לֵבָב` (§4: two hearts); ꜥnḫ `חַיִּים`.
+- **Ipuwer's chaos:** the corpus's Neferti words bind where the lemma is the same (`lexmap` against NF and MR); the
+  refrains (jw ms "indeed", m=tn "behold", sḫꜣ "remember", ḥwj "would that") get one Hebrew each, fixed by the
+  translator at the first copy and copied byte for byte. snf "blood" `דָּם` and jtrw `יְאֹר` (the loanword, gated) are
+  the natural words: Ex 7:20 is an [equivalent] in the apparatus, and the note says the "Exodus" reading of Ipuwer is
+  rejected scholarship (the survey's rule: record it only as a rejected reading).
+- **The letters:** the greeting and the prayer formulas (below) fixed once; ꜥnḫ-wḏꜣ-snb `חַיִּים, שָׁלוֹם, בְּרִיאוּת` (§4.1); ḥzw.t
+  `חֶסֶד` (corpus); ptr "see" `רְאֵה` (the letters' imperative: one Hebrew); pꜣ ḫr `הַקֶּבֶר`; rmṯ-ꜥꜣ / the crew's titles by
+  the corpus where it has them; jt "barley", bd.t "emmer" (corpus); ḥr-mḏꜣ.y "Medjay-policeman" `מְגַ׳אִי`; the units
+  (ḫꜣr "sack", dbn) transliterated with a note at first occurrence.
+
+### 15.4 Formulas (drafts: the first translator of each text fixes them after reading five copies, then they are copied byte for byte)
+- PE: ḏd.jn sḫ.tj pn `אָז אָמַר הַכַּפְרִי הַזֶּה` (ḏd.jn = `אָז אָמַר`, §3a); the petition heading jwi̯.jn r=f sḫ.tj pn r spr
+  n=f N.nw zp `וְאָז בָּא הַכַּפְרִי הַזֶּה לַעֲתֹר אֵלָיו בַּפַּעַם הַ־N` (the verb as the translator fixes it).
+- BA: the poems' refrains (mk bꜣḥ / bꜣš rn=j "behold, my name reeks", ḏd=j n mj mjn "to whom shall I speak today", mt m
+  ḥr=j mjn "death is before me today", ntj jm "he who is yonder") – read every copy before fixing them.
+- LR: the opening zẖꜣ.w X n pꜣ ḫr n zẖꜣ.w Y `הסופר X של הקבר אל הסופר Y`? and the greeting m ꜥnḫ-wḏꜣ-snb m ḥzw.t Jmn-Rꜥ
+  nsw nṯr.w `בְּחַיִּים, שָׁלוֹם, בְּרִיאוּת, בְּחַסְדֵּי אָמוֹן־רַא מֶלֶךְ הָאֵלִים`?; the daily prayer tw=j ḏd n X … r ḏi̯.t n=k ꜥnḫ wḏꜣ snb
+  ꜥḥꜥw qꜣ jꜣw.t ꜥꜣ.t nfr.t "to give you life … a long lifetime and a great, good old age"; the closing / the verso address.
+  The first letters' translator fixes them; `verify` will enforce the fixed strings once merged.
+
+### 15.5 Reserved and gated (added; `DISC`, `LETTERS`, `WISE` in `egypt_tools.py`)
+- The Instructions' gates (§14.4) apply to the three discourses and the letters (`WISE`): `זר`, the fools, `חכם` only for
+  sꜣꜣ / šsꜣ, `הבל`, `חדש` only for mꜣw, the root נבא (Ipuwer is often called a "prophecy": it is not one), `משיח` and the
+  root ישע (Ipuwer's ideal ruler), the root חזה only for a seeing verb; the friend trap `רֵעַ` (ḫnms).
+- New: `אֵיכָה` never (DISC, LETTERS); `תַּחַת הַשֶּׁמֶשׁ` never (Qoh 1:3); `מַכָּה` / `מַכּוֹת` / `נֶגֶף` never and the plague names
+  (`צפרדע`, `ערוב`, `שחין`) never in a discourse line (the Exodus reading of Ipuwer stays in the apparatus).
+- The TALES gates (the Decalogue, Gen 39, Ps 15 / 24, Deut 26) apply too: the Peasant's justice words never borrow
+  `צֶדֶק`, `מִשְׁפָּט`, `שֹׁחַד`, `נָקִי` (gated everywhere).
+
+### 15.6 Proposals merged (filled by the coordinator after each translator)
+- **15.6.1 Translator 1, PE R1.1–B1.140, merged 2026-12-20** (`16-הכפרי-צח-הלשון/project.md`, Proposals, with lemma ids). Bind the later texts: ḏd.jn sḫ.tj pn `אז אמר הכפרי הזה`; the petition heading `אז בא הכפרי הזה לעתור אליו בפעם ה־N, אומר הוא:` (sḏm.jn = `אָז`, ꜥḥꜥ.n = `וְאָז`); the vocative `רב־הבית, אדוני`, `גדול הגדולים`; Mr.w zꜣ Rnsj `בן מרו, רנסי`; spr (tla132830) `עָתַר` ("arrive" `הִגִּיעַ`), spr.w `הָעוֹתֵר`, spr.t `עֲתִירָה`; tḫ (tla173100) `מִשְׁקֹלֶת`, ḫꜣy (tla113420) `אֲנָךְ`, wdnw `מִשְׁקָל`, jws.w `פֶּלֶס`, sꜣw `קוֹרָה`; gsꜣ `נָטָה`, nnm `סָטָה`, nwdw `תְּנוּדָה`, mtj `יָשָׁר`, ꜥqꜣ `דִּיֵּק`; ḥmw (tla105300) `מָשׁוֹט־הַהֶגֶה` (PH 12,5), ḥmy `הַגַּאי`, sbn `נִסְחַף`; ꜥwꜣ `שָׁדַד`, ḫnp `חָטַף`, ḥꜥḏꜣ `בָּזַז`; grg `כָּזָב` (§11.3); jy.t `פֻּרְעָנוּת` (a split with PH's `(הרעה) הבאה`, for the finalization); jw `פֶּגַע`; mtn `דֶּרֶךְ`, wꜣ.t `אֹרַח`; ḥn.w `כְּבוּדָה`; šmꜥ `דָּגָן`; ḥqꜣ.t `חֶקָת`; hnw `הִין` [cognate: loanword, Ex 29:40; gated since this merge]. **Tool fixes (the coordinator):** `tr` reads PE (the translator's fix) and the letters; the six `שש` licensed by `6`; the blind word licensed by šp.w, the seeing gate by mꜣ.w / tla66270; `מכה` "strikes" freed (the plague gate keeps `מכות`, `נגף`). Open: ṯꜣi̯ / nḥm both `נטל` (older).
+- **15.6.2 Translator 1, PE B1.141–B2.142, merged 2026-12-20** (PE whole; ≈ 70 new words with lemma ids in `16-…/project.md`): nwy `גאות`, sfn `רחם`, snnw `עמית`, nfry.t `חבל־ההגה`, dbn `דבן`, gstj `קסת` [cognate: loanword], ṯs.t `תלונה`, wṯs.w `תובע`, wsf `רשלנות`, ꜥwnw `נוכל`, fn `רפה`; sjn `נמחק` (`מחה` gated), ḫti̯ `מסתלק`; the god Anubis `אנוביס` (§15.2 corrected). Splits by sense recorded at the lines (šdi̯, twt, sp, ḏꜣi̯). For the finalization: skw / smꜣy.t both `פלוגה`. Tool: the blind gate licensed by bare šp / tla153620.
+- **15.6.3 Translator 2, BA (whole, 164 lines), merged 2026-12-20** (`17-…/project.md`, Proposals with lemma ids): the refrains `הנה, מבאיש שמי בגללך יותר מריח X` (bꜥḥ `הִבְאִישׁ`: Ex 5:21 in the apparatus), `למי אוֹמַר היום?`, `המוות לפניי היום, כמו X`, `אכן, יהיה אשר־שם X`; the ba `הַבָּא` (`בָּא אחר`); n.tj-jm `אשר־שם`, ḥrj-tꜣ `אשר־על־הארץ`; ms `אכן` (ḥm `אך`); ꜥq-jb `מקורב־לב`; mꜣꜥ.tj `אמיתי`; sḏdm `הקניא`; mr.yt `יושבי־הגדה`; nḥꜣ.t-jb `מרירות־לב`; nḫ.wt `קובלנה`; names `חוֹנְסוּ`, `אִסְדֶּס`, `נֶחֶפּוּ`. For the finalization: mꜣjr `מסכנות` (BA, KP) / NU9 `הדך`.
+- **15.6.4 Translator 3, IP (whole, 225 lines), merged 2026-12-21** (`18-…/project.md`): the refrains jw ms `אכן,` (nn ms `אכן, אין`), m=tn `הנה,`, ḥꜣ r=f `הלוואי אפוא`, ḥḏi̯ ḫft.jw n.w ẖnw pf šps `החריבו את אויבי הבירה הנהדרת ההיא`, sḫꜣ `זכרו את`, jw jr=f ḥmw nfr `אך טוב אפוא, (כאשר)`; Neferti's chaos words followed (ḥḏi̯ `חרב`, ḥḏ `חורבן`, shꜣ `מבוכה`, ẖnnw `מהומה`, ḥꜣꜥ.yt `התקוממות`); jꜣd.t `שואה`; sštꜣ `רז`, štꜣw `סוד`; sḥꜣi̯ `נחשף`, kfꜣ `הופשט`; hbnj `הובנים` [cognate: loanword, Ezek 27:15]; wtj `חונט`, qrs `ארון`; the killing verbs šꜥ.t `קטל`, ẖdb `המית`, smꜣm `הרג`, sft `שחט`, rḫs `ביתר`, ḥntꜣ `טבח`; dp.t `אנייה`. Splits by sense for the finalization: ḥwi̯ (`הכה` / `מציף` / `מוטחים` / `כבושות`), wꜣi̯ r, sḫr, šdi̯, mr.t, sḏr. **Tool:** the `n ḫpr.t` formula no longer fires on the suffix `=n`; the `חרבה` gate licensed by ḥḏi̯ "be ruined" too. The translator's report that `מעולם` is blocked was checked: the exemption works (unvocalized), IP 7,1's `מימיו` stays.
+- **15.6.5 Translator 4, LR1 (letters 1–15, 321 lines), merged 2026-12-22** (`19-…/project.md`, Decisions 1–12 and Proposals with ≈ 60 lemma ids; binding for LR2, LR3, byte for byte): the opening / verso address `הסופר X של הקבר הגדול והנכבד של אלפי אלפי השנים של פרעה – חיים, שלום, בריאות – אל הסופר Y של הקבר` (to a superior the addressee first, literal; `jw=st n X` `הוא (מכתב) אל X`); the greeting `בחיים, שלום, בריאות, בחסד אמון־רַא, מלך הָאֵלִים.`; the prayer `אומר אני אל X לתת לך חיים, שלום, בריאות, משך ימים ארוך, זקנה גדולה וטובה; לתת לך חסד לפני הָאֵלִים ובני האדם בכל יום ויום`; `ועוד זאת:`; `כשורה אני, בריא אני`; `אל תניח ללבבך (ללכת) אחריי`; `אכן, חי אני היום; מחר – בזרועות האל` (AM 22.7); `כאשר מכתבי יגיע אליך`; `תאמר אל אמון: הבא אותי כשאני חי`; `ויביא אותך אמון כשאתה שלם, ואמלא את חיקי בך`; `שולח אני כדי להודיע לך`; `שלח לי (ידיעה על) מצבך`; the closing `טובה בריאותך.`; `דבר נוסף אל X:`. šꜥ.t `מכתב`, ꜥ "condition" `מצב`, m-šs `כשורה`, jmj-rʾ mšꜥ `שר־הצבא`, qnj `חיק`, nni̯ `נלאה`, btꜣ `פשע`, njwj `חנית`, mrkbt `מרכבה` [cognate], jdnw `סגן`, rwḏw `סוכן`, ms-ḫr `ילדי־הקבר`; always vocalized `פָּרַא`, `יָעַר`. Splits for the finalization: pḥ `הגיע` / `השיג` (and spr `הגיע`), qd.t `קדת` / AM 17.18, ꜣtj `חסר` / AN 18.17, nḥi̯ / wḫꜣ both `בקש`. **Tool:** `בריאה` "healthy" (snb) and `האוני` "the Heliopolitan" (Jwnw) exempted from the ברא and Deut 26:14 gates.
+- **15.6.6 Translator 4, LR2 (letters 16–37, 346 lines), merged 2026-12-22** (`19-…/project.md`, "LR2 16–37"): Piankh's opening `שר־הצבא של פרעה – חיים, שלום, בריאות – אל הסופר טיארוי (של הקבר)`, his closing `דע נא את זאת.`; the order about the two Medjay (21, 34, 35) identical where the Egyptian is (21.2 = 34.2, 21.3 = 34.3; 35 the feminine of 34); ẖdb `המית` (IP); ẖꜣr `שק`, jp.t `אֵיפָה` [cognate: loanword]; ḫt `סגירה`, mhn `ארגז` (`תיבה` stays ḏbꜣ.t's); šꜥ.t "knife" a homograph of "letter"; Jwnw (Armant) `אִיוּנוּ`; ms-ḫr `ילד־הקבר`. **Tool:** `שלחתם`, `שנביא`, `הלכתם` exempted (inflected verbs of שלח, בוא, הלך, not חתם, נבא, כתם).
