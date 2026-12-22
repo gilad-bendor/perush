@@ -757,8 +757,8 @@
 
 ### 3.2.12a
 `brahma lokeṣu para anta kāle parāmṛtāḥ parimucyanti sarve`
-> בעולמות הנֹּסַח, בעת הקץ האחרון, משוחררים כולם, בני־אלמוות עליונים.
-- **פירוק:** `brahmalokeṣu` ("בעולמות הנֹּסַח"); `parāntakāle` ("בעת הקץ האחרון"); `parāmṛtāḥ` ("בני־אלמוות עליונים"); `parimucyanti sarve` ("משוחררים כולם").
+> בעולמות הנֹּסַח, בשעת הסוף האחרון, משוחררים כולם, בני־אלמוות עליונים.
+- **פירוק:** `brahmalokeṣu` ("בעולמות הנֹּסַח"); `parāntakāle` ("בשעת הסוף האחרון"); `parāmṛtāḥ` ("בני־אלמוות עליונים"); `parimucyanti sarve` ("משוחררים כולם").
 
 ### 3.2.13a
 `gatāḥ kalāḥ pañcadaśa pratiṣṭhāḥ devāḥ ca sarve pratidevatāsu`

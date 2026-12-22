@@ -264,6 +264,10 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
   the Brāhmaṇas, Āraṇyakas and Upaniṣads (list: `git ls-tree` of the repo). It omits passages now and then – compare with
   a translation (`sources/DCS/README.md`). GRETIL (2026-12-19) also has the Īśā, Praśna, Māṇḍūkya and Śvetāśvatara TEIs
   (committed), but not the Kena, Muṇḍaka, Kauṣītaki or AB.
+- **The Bṛhadāraṇyaka Upaniṣad (Kāṇva)** (2026-12-22, Round 10 run 6): GRETIL's TEI (the root text bold inside Śaṅkara's commentary; CC BY-NC-SA, committed)
+  is the base, DCS gives the lemma and morphology of each word (aligned by script: `gretil_bau.tsv`). Both lack the end of 4.4.22 (restored from the commentary). TITUS has **both
+  recensions, accented** (`https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/upanisad/bau/`, read locally for doubtful spots only). **TITUS's main host answers again; the mirror
+  `titus.fkidg1` refuses (2026-12-22)**: the recipes and the manifest now name the main host.
 - **CAB** (`sources/CAB/`): the Avestan linguistic corpus (Vd 2 complete, Geldner's numbering; licence "CC" without a
   version → ignored) and the online dictionary API (`dictionary-data.xql`, op `word|search|glossary|lemma-words`: per-form
   analyses with Bartholomae's lemmas).
@@ -355,6 +359,10 @@ Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_o
 
 ### 4.4ac The Sumerian myths of the gods (`מיתוסים-שומריים/`; Round 10 run 2, 2026-12-21)
 - **`ETCSL/1.6.2--Lugal-e/`, `1.6.1--Angim/`, `1.3.1--Inana-and-Enki/`, `1.2.1--Enlil-and-Ninlil/`, `1.2.2--Enlil-and-Sud/`** (2026-12-21; CC BY-NC-SA, committed): c- and t-XML from the local OTA 2518 zip, converted with `tools/etcsl2md.py`; base texts (rank 1) of the three projects (1,859 composite entries). **No ORACC copy**: ORACC fails TLS from the cloud and `epsd2-literary.zip` is not local – the gates are licensed by ETCSL's own TEI lemmas (`myth_tools.py`), and every verbal analysis is ours. Records only (©, not reachable): van Dijk 1983 (Lugal-e), Cooper 1978 (Angim), Seminara 2001, Farber-Flügge 1973 (Inana and Enki), Behrens 1978 (Enlil and Ninlil), Civil 1983 (Sud).
+
+### 4.4ad The Old Babylonian hymns and prayers (`הימנונות-ותפילות-אכדיים/`; Round 10 run 5, 2026-12-22)
+- **SEAL** (© HUJI, ignored; `sources/SEAL/<Text>--node-<N>/`: html, `seal2md.py` → md, `seal_base.py` → `base.tsv`), **base texts**: 7493 / 7494 Agušaya A / B, 7495 Ammī-ditāna's hymn, 7498 the Louvre hymn, 1808 a man and his god, 1813 "Ištar Baghdad", 1829 Anuna (PBS 1/1 2), 1814 the prayer to Marduk (CT 44 21 with its late copies; `--lead b`), 1815 Mama, 7511 Papulegara, 7521 the hymn of Hammurabi CT 21 40–42 (bilingual), 26600 / 26977 YOS 11 22 / 23 (**23 has no English**). Taken but not translated: 7523 (UET 1 146 // VS 24 41, too damaged).
+- **eBL** lists "Prayer to Marduk 1" (L/3/1) without lines (2026-12-22): check again. Records only: Starr 1983, *The Rituals of the Diviner* (YOS 11 22–23), not reachable – our reading of YOS 11 23 should be compared with it; Oshima 2011 (the Marduk prayers), known here only through SEAL.
 
 ## 9. Paid sources
 
