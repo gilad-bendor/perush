@@ -2,12 +2,13 @@
 
 Session: Round10/Run3 (child of the Round 10 orchestrator). Branch `translation-round-10-run-3`. Worked in range B
 (2026-12-20 22:01 – 2026-12-21 ≈ 01:30 UTC, stopped by the 5-hour limit) and, by the user's one-time instruction relayed by
-the parent, outside the ranges on 2026-12-22 (04:26 – ≈ 07:30 UTC). One agent at a time throughout.
+the parent, outside the ranges on 2026-12-22 (04:26 – 06:09 UTC the drafting; 06:10 – 06:40 UTC the independent review,
+asked for by the parent). One agent at a time for the drafting, two reviewers at once (the parent's share) for the review.
 
 ## Done
 
 Four new projects in `חכמה-ובריאה-במצרים/`, seven keys, **1,854 lines**, every line drafted and reviewed three times by
-its translator (no independent reviewer yet – see Problems):
+its translator, then by an independent fidelity reviewer (**244 `>` lines changed**: PE 11, BA 4, IP 61, LR1 92, LR2 74, LR3 92):
 
 | Project | KEY | Text | Lines |
 |---|---|---|---|
@@ -33,6 +34,13 @@ letter records (`sources/AED-TEI/`, CC BY-SA 4.0, committed; README rows added).
 - `egypt_tools.py selftest`: 59 lines, 0 failures.
 - `egypt_tools.py build PE BA IP LR1 LR2 LR3`: all generated files equal the `>` lines; `build_parallels_index.py`: 2,408 rows.
 - `python3 -I tools/check_bible_quotes.py` over every `.md` of projects 16–19 and `parallels-index.md`: **0 problems**.
+- **Independent fidelity review** (two reviewers who did not translate; sections "Independent review (Round 10 run 3,
+  reviewer N)" in each `project.md`; renderings §15.6.7): reviewer 1 – PE 11, BA 4, IP 61 lines (mostly brackets; two lemma
+  slips; `לעשות תשובה` → `להשיב תשובה`; biblical justice words removed from 31 places in notes and intros); reviewer 2 –
+  LR1 92, LR2 74, LR3 92 lines (≈ 120 brackets, ≈ 47 tense and mood – the Third Future after "when my letter reaches you",
+  `j:jri̯ X sḏm` "until", a misreading repeated in four letters – ≈ 65 names unified, 4 omitted / added words); every `?`
+  reading got a second opinion (161 entries; 3 changed). After it: `verify --strict` 0 problems, `selftest` 59 / 0,
+  `check_bible_quotes.py` 0 problems, `parallels-index.md` 2,409 rows.
 - Allen's JSON regenerated on the fresh VM (`allen-convert`, 842 spells) before any verifier; `sources_sync.py fetch` ran.
 
 ## Key findings
@@ -109,10 +117,9 @@ addressed?); the letters 30.7, 30.10–11, 37.15–17, 46.v1–v2, 47.5–6, 47.
   2026-12-22 04:26 UTC outside the ranges by the user's one-time instruction; the part was restarted from scratch
   (nothing was on disk) and finished, with LR2 and LR3 by the same translator resumed. Nothing else lost (every merge
   committed and pushed). Recorded in `history.md`.
-- **No independent fidelity reviewer** ran on these 1,854 lines (the earlier runs' practice): the quota stop and the
-  one-agent share left no time. The translators did their three passes; the verifier and the quote checker pass. An
-  independent review of PE, BA, IP and LR1–LR3 is the first task for the next session on this corpus (or the finalization).
-- The LR1 translator's third pass (Hebrew, read aloud) was a skim, by its own account.
+- The independent review was first left for the finalization; the parent asked for it in this run, and it was done
+  (Verification). The LR1 translator's skimmed third pass was redone by reviewer 2 (the Hebrew of LR1 read as a whole).
+- Gate bug found by the review: the נסג gate missed inflected forms (`ונסוגים`, LR2 29.v13) – fixed.
 - **Layout:** the four new `translation.rtl.md` files have no layout module yet (a layout session's work).
 - Process slips caught by the checker: translators quoted 12 verses from memory before printing them; all corrected.
 
@@ -124,4 +131,7 @@ Inside the Egyptian corpus (recorded in renderings §15.6.x):
 - ḥwi̯ by sense in IP (`הכה` / `מציף` / `מוטחים` / `כבושות`); wꜣi̯ r, sḫr, šdi̯ (`חלץ` / `הוציא` / `משך` / `חפר`), mr.t, sḏr.
 - pḥ `הגיע` / `השיג` and spr "arrive" `הגיע`; qd.t `קדת` (LR) / AM 17.18; ꜣtj `חסר` (LR) / AN 18.17 `אומלל`; nḥi̯ / wḫꜣ both `בקש`.
 - ḥmw `משוט־ההגה` (PE, PH) / AM's `משוט`.
+- mꜣꜣ "see" `ראה` (BA, IP) / `חזה` (PE and most of the corpus); ḥḏi̯ `חרב` (IP, NF) / PE `הזיק` / `הרס`; wšd in PE (`נשאל` / `פנה`).
+- Notation (corpus-wide ruling wanted): a lost stem with a surviving suffix (`[…]ו`, ≈ 10 IP lines); a wholly restored one-letter
+  prefix word (`[ו]`, `[ל]`, LR); obscure written words shown `[…]?` (LR3 43.1, 47.13, 58.7).
 No split with another corpus was opened (the `אִכָּר` reservation of the Sumerian *engar* was respected).
