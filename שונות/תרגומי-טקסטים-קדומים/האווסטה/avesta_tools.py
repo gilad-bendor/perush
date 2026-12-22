@@ -908,7 +908,8 @@ def cmd_prefill(key):
     for k in UNITS:
         for r in rows(k):
             h = allh.get(k, {}).get(r["label"])
-    XX
+            f = with_count(r["text"])
+            if h and fold(r["text"]) and f not in first:
                 first[f] = (k, r["label"], h)
     p = annotated_path(key)
     out, cur, n = [], None, 0

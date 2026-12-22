@@ -512,7 +512,7 @@ control (`data` shows where it reads otherwise). *Table numbering: (13) marks th
 | *mazdaδāta*, *ahuraδāta* | `שהעמיד מַזְדָּה`, `שהעמיד אֲהוּרָה` | `ברא` | *dātar* / *daδuuah* `(ה)מעמיד` |
 | *āfriti dahmā* | `הברכה הטובה, הכשירה` |  | *āfriti*, *āfrī-* = the root ברך (licensed here only); *dahma* `כשיר` "ritually able, instructed" (never `חסיד`) |
 | *dāmōiš upamana* | `דָּאמוֹאִישׁ־אוּפַּמָנָה` |  | a *yazata* of the oath-curse; the name is opaque: transliterated |
-| *haoma* and the rite | *hu-* `סחט`, *hāuuana* `מכתש`, *para.haoma* `מיץ ההַאוֹמָה`, *haomiia āp* `מי ההַאוֹמָה`, *mada* `שיכרון` (Y 9–11), *zāiri* `צהוב`, *ąsu* `גבעול`, *upara* / *aδara* `העליון` / `התחתון` |  | Vedic √*su* `סחט`, *aṃśú* `גבעול` |
+| *haoma* and the rite | *hu-* `סחט`, *hāuuana* `מכתש`, *para.haoma* `מיץ הַאוֹמָה`, *haomiia āp* `מי הַאוֹמָה`, *mada* `שיכרון` (Y 9–11), *zāiri* `צהוב`, *ąsu* `גבעול`, *upara* / *aδara* `העליון` / `התחתון` |  | Vedic √*su* `סחט`, *aṃśú* `גבעול` |
 | *barəsman* | `בַּרֶסְמָן` |  | the bundle of twigs; *frastarəta* `הפרוש`; *aiβiiā̊ŋhana* `חגורה` |
 | *zaoϑra*, *zaotar*, *miiazda*, *draonah*, *xᵛarəϑa* | `נסך`, `מנסך`, `סעודת הזבח`, `חלק`, `מזון` | `מנחה`, `קרבן` | §5.2, §11.2 |
 | *aēsma*, *baoiδi* | `עצים (לאש)`, `בושם` | `קטורת` | Vedic *idhmá* `עצים`; Exodus's incense stays in the apparatus |
