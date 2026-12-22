@@ -3,6 +3,9 @@
 - **What:** the DCS's analysed texts (CoNLL-U: each word with its lemma, part of speech and morphology, sandhi resolved,
   compounds split) of the **Aitareya Brāhmaṇa 7–8**, the **Kena Upaniṣad** (= Jaiminīya Upaniṣad Brāhmaṇa 4.18–21), the
   **Kauṣītaki Upaniṣad** (= Śāṅkhāyana Āraṇyaka 3–6), the **Taittirīya**, **Aitareya** and **Muṇḍaka Upaniṣads**.
+- **Since 2026-12-22 (Round 10 run 6) also the Bṛhadāraṇyaka Upaniṣad** (`conllu/Bṛhadāraṇyakopaniṣad/`, git-ignored): used only for the lemma and
+  morphology of each word, aligned to GRETIL's clauses in `../GRETIL/gretil_bau.tsv`. It lacks the end of 4.4.22, half of 2.2.3b and a few small words, doubles
+  1.5.3c and 3.9.28m–n, and tags every imperfect and aorist "Past".
 - **URL:** https://github.com/OliverHellwig/sanskrit (`dcs/data/conllu/files/<Text>/`; commit 8aeed5a1, 2026-08-24).
 - **Retrieved:** 2026-12-19 (Round 9 run 3: TITUS, the plan's base for the Kena, the Muṇḍaka, the Kauṣītaki and the AB,
   had not answered since 2026-12-14; GRETIL lists those texts as "restricted download from TITUS").

@@ -264,6 +264,10 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
   the Brāhmaṇas, Āraṇyakas and Upaniṣads (list: `git ls-tree` of the repo). It omits passages now and then – compare with
   a translation (`sources/DCS/README.md`). GRETIL (2026-12-19) also has the Īśā, Praśna, Māṇḍūkya and Śvetāśvatara TEIs
   (committed), but not the Kena, Muṇḍaka, Kauṣītaki or AB.
+- **The Bṛhadāraṇyaka Upaniṣad (Kāṇva)** (2026-12-22, Round 10 run 6): GRETIL's TEI (the root text bold inside Śaṅkara's commentary; CC BY-NC-SA, committed)
+  is the base, DCS gives the lemma and morphology of each word (aligned by script: `gretil_bau.tsv`). Both lack the end of 4.4.22 (restored from the commentary). TITUS has **both
+  recensions, accented** (`https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/upanisad/bau/`, read locally for doubtful spots only). **TITUS's main host answers again; the mirror
+  `titus.fkidg1` refuses (2026-12-22)**: the recipes and the manifest now name the main host.
 - **CAB** (`sources/CAB/`): the Avestan linguistic corpus (Vd 2 complete, Geldner's numbering; licence "CC" without a
   version → ignored) and the online dictionary API (`dictionary-data.xql`, op `word|search|glossary|lemma-words`: per-form
   analyses with Bartholomae's lemmas).

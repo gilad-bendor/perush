@@ -680,9 +680,9 @@
 
 ### 1.7.4a
 `etat adhividhāya ṛṣiḥ avocat pāṅktam vai idam sarvam pāṅktena eva pāṅktam spṛṇoti iti`
-> אחרי שסידר זאת כך, אמר החוזה: "בן חמישה, באמת, כל זה; בחמישי מצילים את החמישי."
-- **פירוק:** `etat` ("זאת"); `adhividhāya` – adhi-vi-√dhā "לסדר, לקבוע", בינוני עבר מוחלט ("אחרי שסידר"); `ṛṣiḥ` ("החוזה"); `avocat` – √vac, אאוריסט 3 יחיד ("אמר"); `pāṅktam` – pā́ṅkta- "בן חמישה, מחומש" ("בן חמישה"); `vai` ("באמת"); `idam` ("זה"); `sarvam` ("כל"); `pāṅktena` ("בחמישי"); `eva` ("–"); `pāṅktam` ("את החמישי"); `spṛṇoti` – √spr̥, 3 יחיד סתמי ("מצילים"); `iti` ("–").
-- **תרגומים:** הְיוּם: "Fivefold, verily, is this whole world. With the fivefold, indeed, one wins the fivefold" – *pā́ṅkta* `מחומש` (`../renderings.md` §11.4: אַיְתַרֵיָה בְּרָאהְמַנָה 7.13); כאן "בן חמישה", ו−√*spr̥* `הציל`, כב־1.4.1a (הְיוּם "wins").
+> אחרי שסידר זאת כך, אמר החוזה: "מחומש, באמת, כל זה; במחומש מצילים את המחומש."
+- **פירוק:** `etat` ("זאת"); `adhividhāya` – adhi-vi-√dhā "לסדר, לקבוע", בינוני עבר מוחלט ("אחרי שסידר"); `ṛṣiḥ` ("החוזה"); `avocat` – √vac, אאוריסט 3 יחיד ("אמר"); `pāṅktam` – pā́ṅkta- "מחומש, בן חמישה" ("מחומש"); `vai` ("באמת"); `idam` ("זה"); `sarvam` ("כל"); `pāṅktena` ("במחומש"); `eva` ("–"); `pāṅktam` ("את המחומש"); `spṛṇoti` – √spr̥, 3 יחיד סתמי ("מצילים"); `iti` ("–").
+- **תרגומים:** הְיוּם: "Fivefold, verily, is this whole world. With the fivefold, indeed, one wins the fivefold" – *pā́ṅkta* `מחומש` (`../renderings.md` §11.4: אַיְתַרֵיָה בְּרָאהְמַנָה 7.13); √*spr̥* `הציל`, כב־1.4.1a (הְיוּם "wins").
 
 ## אוֹם (1.8.1–1.8.10) [הְיוּם 1.8]
 
