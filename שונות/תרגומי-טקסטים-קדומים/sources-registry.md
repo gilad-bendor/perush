@@ -356,6 +356,10 @@ Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_o
 ### 4.4ac The Sumerian myths of the gods (`מיתוסים-שומריים/`; Round 10 run 2, 2026-12-21)
 - **`ETCSL/1.6.2--Lugal-e/`, `1.6.1--Angim/`, `1.3.1--Inana-and-Enki/`, `1.2.1--Enlil-and-Ninlil/`, `1.2.2--Enlil-and-Sud/`** (2026-12-21; CC BY-NC-SA, committed): c- and t-XML from the local OTA 2518 zip, converted with `tools/etcsl2md.py`; base texts (rank 1) of the three projects (1,859 composite entries). **No ORACC copy**: ORACC fails TLS from the cloud and `epsd2-literary.zip` is not local – the gates are licensed by ETCSL's own TEI lemmas (`myth_tools.py`), and every verbal analysis is ours. Records only (©, not reachable): van Dijk 1983 (Lugal-e), Cooper 1978 (Angim), Seminara 2001, Farber-Flügge 1973 (Inana and Enki), Behrens 1978 (Enlil and Ninlil), Civil 1983 (Sud).
 
+### 4.4ad The Old Babylonian hymns and prayers (`הימנונות-ותפילות-אכדיים/`; Round 10 run 5, 2026-12-22)
+- **SEAL** (© HUJI, ignored; `sources/SEAL/<Text>--node-<N>/`: html, `seal2md.py` → md, `seal_base.py` → `base.tsv`), **base texts**: 7493 / 7494 Agušaya A / B, 7495 Ammī-ditāna's hymn, 7498 the Louvre hymn, 1808 a man and his god, 1813 "Ištar Baghdad", 1829 Anuna (PBS 1/1 2), 1814 the prayer to Marduk (CT 44 21 with its late copies; `--lead b`), 1815 Mama, 7511 Papulegara, 7521 the hymn of Hammurabi CT 21 40–42 (bilingual), 26600 / 26977 YOS 11 22 / 23 (**23 has no English**). Taken but not translated: 7523 (UET 1 146 // VS 24 41, too damaged).
+- **eBL** lists "Prayer to Marduk 1" (L/3/1) without lines (2026-12-22): check again. Records only: Starr 1983, *The Rituals of the Diviner* (YOS 11 22–23), not reachable – our reading of YOS 11 23 should be compared with it; Oshima 2011 (the Marduk prayers), known here only through SEAL.
+
 ## 9. Paid sources
 
 Buying is the user's decision; ask before assuming. Status as of 2026-10-16, ranked by value for the current work:

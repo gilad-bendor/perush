@@ -28,5 +28,8 @@ elsewhere).
 copies (witness *b*, edited by Oshima 2011). An entry is numbered by *b*; what only the OB tablet has is its own entry
 (`aii7'`…). eBL lists the text (L/3/1, "Prayer to Marduk 1") but has published no lines yet (checked 2026-12-22).
 
+**Status (2026-12-22):** first draft, whole; every text read by an independent reviewer (153 lines changed: the `## Review` sections of
+the `project.md` files). Not reviewed by the user yet. YOS 11 23 awaits a comparison with Starr 1983.
+
 **Order of reading:** 2 (Ammī-ditāna's hymn is the easiest door), 1, 3, 4, 5.
 Tool: `hymn_tools.py` (`verify`, `build`, `data`, `prec`, `lexmap`, `notes`, `selftest`). Renderings: `renderings.md`.
