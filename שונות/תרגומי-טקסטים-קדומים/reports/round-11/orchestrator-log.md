@@ -1,0 +1,27 @@
+# Round 11 – the orchestrator's log
+
+Parent session: `session_01UnH1L534t29fPLFNUWCWjB` (title `Round11: …`), branch `translation-round-11` (from `origin/main` e37c0589).
+Started by the Round 10 session. Plan: `translation-program.md`, "Round 11".
+
+| Run | Texts | Child session | Branch | Started | State |
+|---|---|---|---|---|---|
+| 1 (RV5) | the Rigveda, Book 5 whole | – | `translation-round-11-run-1` | – | first wave |
+| 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | – | `translation-round-11-run-2` | – | first wave |
+| 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | – | `translation-round-11-run-3` | – | first wave |
+| 4 (HI3) | the Hittite rites of kingship and the dead | – | – | – | next free slot |
+| 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | – | – | – | after run 1 (same corpus and tool) |
+| 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | – | – | – | after run 4 |
+
+No run of this round waits for the user's approval.
+
+## The user's instructions in force (checked in the Round 10 transcript, their typed turns of 2026-12-22)
+- 18:15 UTC: "work now, outside the time ranges, until I say otherwise"; 19:30 UTC: the special schedule "should be kept untill I say
+  otherwise - even into Round11 (Claude has double-usage and also a free-reset)".
+- "Ignore the weekly limit warning: take it to the end."
+- 19:25 UTC, on the Chāndogya whole: "Yes: I approve."
+- Read as: `allowed` and any `allowed_warning` go on; `rejected` waits for its reset (the weekly one: tell the user once, with the reset
+  time – their free reset expires on 25 December); `isUsingOverage: true` stops at once. At most three agents over the whole tree.
+
+## Log
+- 2026-12-22 23:00 UTC: the round started; quota `allowed` (five_hour). Bases probed: VedaWeb book 5, the ETCSL zip (whole, 808 files; every
+  text of run 2 in it), GRETIL's Chāndogya, HPM's BESRIT index, Kanripo KR1a0001 (`master/KR1a0001_001.txt`), zh.wikisource all answer.
