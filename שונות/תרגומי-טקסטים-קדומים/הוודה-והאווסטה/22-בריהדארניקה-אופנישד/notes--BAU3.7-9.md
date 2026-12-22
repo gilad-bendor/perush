@@ -10,7 +10,7 @@ Three passes done: (a) fidelity (every distinct gloss of the פירוק read as 
 - **3.8.11a = 3.7.23b**, one Hebrew, though the gender differs (n. / m.).
 - ***vi-√vac*** `ענה על` (3.8.1b, 3.8.5a, 3.9.26s): `השיב` forms hit the שבת gate.
 - **3.9.1–9:** *mahiman* `גדולה`; *adhyardha* `אחד וחצי`, and its pun *adhyārdhnot* `צמח והוסיף`; *tyad* `'ההוא'` (2.3.1e).
-- **3.9.10–17:** clause b opens with the vocative that the base cuts off from a. Clause d (*vadaiva śākalya tasya kā devatā*) is Yājñavalkya's, e is Śākalya's: the base has no change of speaker (so Hume); Śaṅkara splits d. *parāyaṇa* `יעד אחרון`, also 3.9.28n.
+- **3.9.10–17:** clause b opens with the vocative that the base cuts off from a. Clause d (*vadaiva śākalya tasya kā devatā*) is Yājñavalkya's, e is Śākalya's: the base has no change of speaker (so Hume); Śaṅkara splits d. *vadaiva* `רק אמור`; *sa vai veditā syāt* `הוא אכן יהיה יודע` (review R2: the optative; `הוא הוא` is only *sa eṣaḥ*, clause c). *parāyaṇa* `יעד אחרון`, also 3.9.28n.
 - **3.9.20–24:** *kiṃdevata* `מי האֵל שלך`; *prati-√sthā* `מבוסס על`; *hṛdayena … jānāti* impersonal plural `בלב מכירים`.
 - **3.9.26k–p:** the neti-neti set word for word as in `renderings.md` §5.10.2.
 - ***aupaniṣada*** (3.9.26r) `של תורת־הסוד`: at this date *upaniṣad* is the hidden connection a teacher reveals, not a kind of book (as 2.1.20). Hume: "taught in the Upanishads".
@@ -29,7 +29,7 @@ Three passes done: (a) fidelity (every distinct gloss of the פירוק read as 
 | *yad ūrdhvaṃ divo … kasmiṃs tad otaṃ ca protaṃ ca* / *ākāśa (eva) tad …* | `מה שמעל השמים … – על מה הוא ארוג שתי וערב?` / `… על החלל (עצמו) הוא ארוג שתי וערב.` | 3.8.3a / 4a |
 | *etasya vā akṣarasya praśāsane gārgi … vidhṛtau tiṣṭhataḥ* | `במצוותו של הבלתי־כלה הזה, גָּארְגִּי, עומדים … מוחזקים כל אחד לחוד.` | 3.8.9a |
 | *katy eva devā yājñavalkyeti* / *om iti hovāca* / *katame X* | `"כמה הם, באמת, האֵלִים, יָאגְ'נַוַלְקְיָה?"` / `"אוֹם," אמר,` / `מי הם X?` | 3.9.1 |
-| *X eva yasyāyatanaṃ Y loko mano jyotiḥ, yo vai taṃ puruṣaṃ vidyāt sarvasyātmanaḥ parāyaṇaṃ sa vai veditā syāt* | `האָדָם שX מעונו, Y עולמו, המחשבה אורו – מי שיודע אותו, את היעד האחרון של כל נפש, הוא הוא היודע,` | 3.9.10a |
+| *X eva yasyāyatanaṃ Y loko mano jyotiḥ, yo vai taṃ puruṣaṃ vidyāt sarvasyātmanaḥ parāyaṇaṃ sa vai veditā syāt* | `האָדָם שX מעונו, Y עולמו, המחשבה אורו – מי שיודע אותו, את היעד האחרון של כל נפש, הוא אכן יהיה יודע,` | 3.9.10a |
 | *kiṃdevato 'syāṃ X-yāṃ diśy asi* / *kasmin nu X pratiṣṭhitaḥ* / *hṛdaye hy eva X pratiṣṭhitaḥ* | `מי האֵל שלך בכיוון הX הזה?` / `על מה מבוסס X?` / `כי רק על הלב מבוסס X.` | 3.9.20 |
 | *martyaḥ svin mṛtyunā vṛkṇaḥ kasmān mūlāt prarohati* | `בן־תמותה שכרת אותו המָוֶת – מאיזה שורש הוא צומח?` | 3.9.28h, l |
 
@@ -39,18 +39,19 @@ Three passes done: (a) fidelity (every distinct gloss of the פירוק read as 
 Names: Kabandha Ātharvaṇa `קַבַּנְדְהָה בן אַתְהַרְוַן`; Gautama `גָּאוּטַמָה`; Vidagdha Śākalya `וִידַגְדְהָה שָׁאקַלְיָה`; the Kurupañcālas `הקוּרוּ־פַּנְצָ'אלָה`.
 
 ## Base slips (translated as corrected, noted in the entry)
-- Spelling: 3.7.2a, 3.8.5a `hovaca`; 3.7.15b `bhutāni`; 3.7.23b `avijñato`; 3.8.9e `praśasanti`; 3.9.2d `aindraś`; 3.9.7b `antarikṣaś`; 3.9.23e `dikṣā`. Not noted in an entry: 3.9.13e `hovaca`.
+- Spelling: 3.7.2a, 3.8.5a `hovaca`; 3.7.15b `bhutāni`; 3.7.23b `avijñato`; 3.8.9e `praśasanti`; 3.9.2d `aindraś`; 3.9.7b `antarikṣaś`; 3.9.13a `ākaśa`; 3.9.23e `dikṣā`. Not noted in an entry: 3.9.13e `hovaca`.
 - **3.8.9e:** *dadataḥ* is missing; GRETIL's own repetition of the line, Śaṅkara, TITUS (Kāṇva) and Hume have it: `(את הנותנים)`.
 - **3.8.10a:** *aviditvā* is written twice; translated once.
-- **3.9.15e:** `satyam`, copied from 3.9.12e; Śaṅkara quotes *asur iti hovāca*, Hume "Life (*asu*)": translated `החיוּת`, with a gate escape. This is the one repeated-line difference.
-- **3.9.21m:** *jānāti* is missing; TITUS (Kāṇva) and the parallels 3.9.20j, 23k have it: supplied.
+- **3.9.15e:** `satyam`, copied from 3.9.12e; Śaṅkara quotes *asur iti hovāca*, Hume "Life (*asu*)": translated `החיוּת`, with a gate escape. TITUS omits the whole of Kāṇva 3.9.15, so it is no witness here. This is the one repeated-line difference.
+- **3.9.21m:** *jānāti* is missing; TITUS (Kāṇva) and the parallels 3.9.20j, 23k have it: supplied as `(מכירים)`.
 - DCS doubles the clauses 3.9.28m–n; GRETIL is followed.
 - 3.9.26n has no *hi* (4.2.4 has it). 3.9.26q *aṣṭau devāḥ* is marked in GRETIL as one edition's plus. 3.9.13c: GRETIL *prātiśrutkaḥ* kept against TITUS *prātiśrutaḥ*.
 - Hume's plusses, not in the base: "he knows created things" (3.7.1l), "Thus far with reference to the divinities" (after 3.7.14). Noted, not supplied.
 
 ## Open readings
+- 3.9.26k–p: who speaks (the text itself, outside the story: Śaṅkara). 3.9.28d *tasmāt* "therefore" (DCS; ours) or "from him" (Hume).
 - 3.7.3a *antara* (inner than / other than). 3.8.8a *agātram* / *amātram*. 3.9.10d who speaks. 3.9.15a `הלב` (GRETIL, DCS) or "the eye" (Hume). 3.9.24a *dhruvā* (zenith or nadir). 3.9.25a *ahallika* (a hapax; MW guesses). 3.9.26r *tvā* (DCS parses *tu*).
-- 3.9.28j *pretya* "having died" (Śaṅkara; ours) or *apretya* "without having died" (Hume). 3.9.28m one speaker, or an objection and its answer (Śaṅkara).
+- 3.9.28j *pretya* "having died" (Śaṅkara; ours) or *apretya* "without having died" (Hume); the Mādhyandina, where the word before it ends in *-ḥ*, can only be *pretya*. 3.9.28m one speaker, or an objection and its answer (Śaṅkara).
 - **3.9.28n** we read *rātir dātuḥ* (GRETIL, DCS, TITUS Kāṇva) `מתנת הנותן`. The Mādhyandina *rāter dātuḥ*, "of the giver of gifts", is the sense of Śaṅkara and Hume: in the note.
 
 ## The text on its own terms
@@ -60,7 +61,7 @@ Names: Kabandha Ātharvaṇa `קַבַּנְדְהָה בן אַתְהַרְוַ
 - The world hangs on what can only be denied; and what has no mouth gives orders (3.8.8–9).
 - The gods are counted down like a price, from 3306 to one, through "one and a half" (3.9.1).
 - Every direction rests on the heart; asked what the heart rests on, he answers with an insult and with dogs (3.9.25).
-- The threat of 3.6 and 3.7 comes true in three words (3.9.26u), and even the bones are lost.
+- The threat of 3.6 and 3.7 comes true in one short line (3.9.26u), and even the bones are lost.
 - The last question is a riddle nobody answers: a tree has a root to grow from; what is a man's? (3.9.28)
 
 ## Key parallels (shared motifs, no contact)
