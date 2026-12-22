@@ -24,6 +24,7 @@ Usage (python3 -I, from anywhere inside the repo):
                                       resolve, commit, re-run), push this branch, then push one commit – this
                                       branch's tree on top of the parent's tip – to the parent.
   branches.py finish --into-main -m "SUBJECT"
+      (both: --trailer "LINES" = the attribution lines, put at the end of the squash commit's message)
                                       a round (its last step; the user's rule of 2026-11-03): push the round's
                                       branch, then cherry-pick ALL the round's own commits (origin/main..round, no
                                       merges) onto main's tip in a separate worktree, squash them into ONE commit
@@ -222,6 +223,9 @@ def cmd_new_child(child):
     return 0
 
 
+TRAILER = ""  # finish --trailer: the attribution lines that end the squash commit's message
+
+
 def _squash_onto_main(b, subject):
     """One commit on origin/main's tip = the cherry-pick of all of b's own (non-merge) commits; returns its sha."""
     fetch("main")
@@ -255,7 +259,7 @@ def _squash_onto_main(b, subject):
         subjects = [out("log", "-1", "--format=%s", c) for c in commits]
         body = (f"Squash of {b} ({len(commits)} commits, by {how} onto main):\n"
                 + "\n".join(f"- {s}" for s in subjects))
-        subprocess.run(["git", "-C", wt, "commit", "-q", "-F", "-"], input=f"{subject}\n\n{body}\n",
+        subprocess.run(["git", "-C", wt, "commit", "-q", "-F", "-"], input=f"{subject}\n\n{body}\n{TRAILER}",
                        text=True, check=True)
         sha = subprocess.run(["git", "-C", wt, "rev-parse", "HEAD"], capture_output=True, text=True,
                              check=True).stdout.strip()
@@ -291,9 +295,12 @@ def cmd_finish_into_main(b, subject):
 
 
 def cmd_finish(argv):
+    global TRAILER
     subject, into_main = None, "--into-main" in argv
     if "-m" in argv:
         subject = argv[argv.index("-m") + 1]
+    if "--trailer" in argv:
+        TRAILER = "\n" + argv[argv.index("--trailer") + 1].strip() + "\n"
     if not subject:
         sys.exit('usage: branches.py finish -m "SUBJECT" [--into-main]')
     b = current()
@@ -323,7 +330,7 @@ def cmd_finish(argv):
     fork = out("merge-base", base, "HEAD")
     subjects = [s for s in out("log", "--no-merges", "--format=%s", f"{fork}..HEAD").splitlines() if s]
     body = f"Squash of {b} ({len(subjects)} commits):\n" + "\n".join(f"- {s}" for s in reversed(subjects))
-    msg = f"{subject}\n\n{body}\n"
+    msg = f"{subject}\n\n{body}\n{TRAILER}"
     sha = subprocess.run(["git", "commit-tree", "HEAD^{tree}", "-p", base, "-F", "-"], input=msg,
                          capture_output=True, text=True, check=True).stdout.strip()
     r = git("push", "-q", "origin", f"{sha}:refs/heads/{p}", check=False)
