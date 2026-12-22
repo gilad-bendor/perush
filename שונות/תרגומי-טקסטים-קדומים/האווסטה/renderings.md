@@ -587,6 +587,14 @@ these stay in the apparatus. **Never:** `אמן`, `הללויה`, the root הל�
   `המשמחת ביותר`, `המחזקת ביותר`, `הנדיבה ביותר`.
 - **Names:** `הוַרֶנִיִּים`, `טַאֵרָה`, `וָאסִי`, `מוּשׁ`, `הקַחְוַרֶדִים`, `הקַיָדִים`, `הקָאיִדְיוֹת`, `הזַנְדִים`. Readings taken from TITUS: 12.7h *kauuā*, 19.6c *marō*.
 
+### 13.8 Merged from T1, part 2 (Y 22–26, 59, 66, 67, 69–72, FR; 2026-12-22)
+- *xšnūmaine* / *āfrīnāmi* + a list: `את …` for every member; *uzdāta* `הערוך (כסדר)`; *haomauuaṇt, gaomauuaṇt …* `שבו / שבהם …`;
+  *asmana / aiiaŋhaēna hāuuana* `מכתש האבן` / `מכתש המתכת`; *ratufriti jaγmūšī* `ריצוי המכריע, שהגיע`; *marəϑra, varəzi* `הזכירה,
+  הפעולה`; *vī-dāraiia-* `החזיק`; *para.irista* / *para.iristi* `שנפטר` / `אחרי הפטירה` (*irista* `המתים`); *frašō.carətar* `עושי הפאר`;
+  *yōi aṣ̌āi vaonarə* `אשר היו המביסים למען הסדר`; *ādax́iiu / uzdax́iiu* `שבתוך המחוז / שמחוץ למחוז`; *acišta aŋhu* `הקיום הרע ביותר`;
+  *aipi-kərəṇt-* `גזר`; *yānī-* `(מתת) חן`; *haδaoxta* `הַדַאוֹחְתָה`. **The five parts of man (26.4):** `קיום, השקפה, הכרה, נפש, פְרַוַשִׁי`.
+- The hymns are named by the first words of project 1's Hebrew, the five Gāthās by their transliterated names (FR).
+
 ## 12. Cross-corpus choices for the lead (Avestan words whose Vedic cognate the cousin corpus has not rendered yet)
 Each pair below gets one Hebrew under the cousin-language rule; this corpus's choice is given, for the lead to align
 with Round 7 run 1 (the Rigveda, Book 7) at the finalization:

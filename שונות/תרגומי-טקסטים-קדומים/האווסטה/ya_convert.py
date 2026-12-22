@@ -73,7 +73,7 @@ def peterson():
             elif m.group(3):
                 toks.append(("e", "…"))
             elif re.search(r"[A-Za-z&]", m.group(4)):
-                toks.append(("w", decode(m.group(4).strip(",;"))))
+                toks.append(("w", decode(re.sub(r"\d+$", "", m.group(4).strip(",;")))))
         out[c] = toks
     return out
 
