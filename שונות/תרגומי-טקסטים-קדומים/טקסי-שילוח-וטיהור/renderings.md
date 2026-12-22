@@ -200,7 +200,7 @@ wife" in a woman's prayer, 235, 248 *šuppa-*, 257; AM2 17 *arḫa arai-*.
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שלמים\|ניחוח\|ריח ניחוח)(?![א-ת])` | NEVER | the Torah's sacrifice words |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:אשם\|אשמה\|טחורים\|עפלים\|עפליכם)(?![א-ת])` | NEVER | 1 Sam 6:3–5 (the Philistines' "guilt offering" and tumours) |
 | `(?<![א-ת])ארץ גזרה(?![א-ת])` | NEVER | Lev 16:22 (*KUR LÚ.KÚR* = `ארץ האויב`) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:עתי)(?![א-ת])` | NEVER | Lev 16:21 `אִישׁ עִתִּי` |
+| `(?<![א-ת])ו?(?:כש)?[בלהמכ]?(?:עתי)(?![א-ת])` | NEVER | Lev 16:21 `אִישׁ עִתִּי` |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מלאך\|המלאך\|מלאכים)(?![א-ת])` | NEVER | 2 Sam 24:16 (no Hittite counterpart in the rituals) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שנער\|איפה\|האיפה)(?![א-ת])` | NEVER | Zech 5:6–11 (`איפה` "where": write `היכן`) |
 
@@ -208,7 +208,7 @@ wife" in a woman's prayer, 235, 248 *šuppa-*, 257; AM2 17 *arḫa arai-*.
 | F | Composite (regex, flat) | Hebrew (regex on the unvocalized line without punctuation) | Note |
 |---|---|---|---|
 | F17 | `kuiš(?:=wa)?(?:=kan)? dingir-l[iu]m` | `איזה אל` | "whichever god (made this plague)" = `אֵיזֶה אֵל אֲשֶׁר …` (R1a) |
-| F18 | `[aā]ššuli` | `בטובה` | *aššuli nai-* "turn in favour" = `בְּטוֹבָה פָּנָה` (R1a); also *aššuli tarna-* "release in favour" (SR 16.10.4, 19.1.1, 19.15.3). The d.-l. *aššuli* only (the Round 5 finalization, 2026-11-02: the bare `aššul` fired on the noun *aššul* "favour" in the Song of Release's curse, SR 10.1.2 `אַל טובה`) |
+| F18 | `(?<![\w-])[aā]ššuli` | `בטובה` | *aššuli nai-* "turn in favour" = `בְּטוֹבָה פָּנָה` (R1a); also *aššuli tarna-* "release in favour" (SR 16.10.4, 19.1.1, 19.15.3). The d.-l. *aššuli* only (the Round 5 finalization, 2026-11-02: the bare `aššul` fired on the noun *aššul* "favour" in the Song of Release's curse, SR 10.1.2 `אַל טובה`) |
 | F19 | `lukkatta karūwari[wu]ar ḫūd[aā]k` | `כשעולה השחר בהשכמה מיד` | the dawn of the second–fourth days (AS 42, 74, 87) |
 | F21 | `(?<![\w=])kāša(?![\w])` | `הנה` | *kāša* "here, behold" (not *kāš* "this one") |
 

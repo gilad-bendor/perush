@@ -1,0 +1,137 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.7",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.7 (TX 2015-01-12, TRde 2015-01-12)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … {LÚ.]}MEŠtapar[iya- … ]-riš [ … -i]š",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ … {LÚ.]}⸢MEŠta-pa⸣-r[i-ya- … ] [ … ]-x-ri-iš [ … -i]š ¬¬¬"
+]
+],
+"tr": "[ ... ] Befehls[haber ... ]-ri [ ... -i]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ḫūm]anz(a) [ … p]itakāra-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"[ … ḫu-u-m]a-an-za [ … p]í-ta-ka-a-⸢ra⸣-[ … ] ¬¬¬"
+]
+],
+"tr": "[ ... die ga]nze [Stadt ... p]itakara-[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … {LÚ.MEŠ}t]apariyalit",
+"words": [],
+"mss": [
+[
+"A",
+"6'",
+"[ … {LÚ.MEŠ}t]a-pa-ri-ya-li-it"
+]
+],
+"tr": "[ ... mit B]efehlshabern.",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … {LÚ.MEŠ}t]apariyalit",
+"words": [],
+"mss": [
+[
+"A",
+"7'",
+"[ … {LÚ.MEŠ}t]a-pa-ri-ya-li-it"
+]
+],
+"tr": "[ ... mit B]efehlshabern.",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … {LÚ.MEŠ}tap]ariyalit",
+"words": [],
+"mss": [
+[
+"A",
+"8'",
+"[ … {LÚ.MEŠ}ta-p]a-ri-ya-li-it"
+]
+],
+"tr": "[ ... mit Bef]ehlshabern.",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … {LÚ.MEŠ}tap]ariyalit",
+"words": [],
+"mss": [
+[
+"A",
+"9'",
+"[ … {LÚ.MEŠ}ta-p]a-ri-ya-li-it"
+]
+],
+"tr": "[ ... mit Bef]ehlshabern.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … {LÚ.MEŠ}tapa]riyali[t]",
+"words": [],
+"mss": [
+[
+"A",
+"10'",
+"[ … {LÚ.MEŠ}ta-pa]-⸢ri-ya-li⸣-[it]"
+]
+],
+"tr": "[ ... mit Befe]hlshaber[n].",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

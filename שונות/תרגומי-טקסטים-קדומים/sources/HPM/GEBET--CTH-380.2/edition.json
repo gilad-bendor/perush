@@ -1,0 +1,95 @@
+{
+"kind": "GEBET",
+"cth": "CTH 380.2",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 380.2 (TX 2015-08-29, TRde 2015-08-29)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … Q]ATI",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ … Q]A-TI"
+]
+],
+"tr": "[ ... Tafel, be]endet.",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "{f}tawa[nnan- … ]",
+"words": [],
+"mss": [
+[
+"A",
+"",
+"{f}ta-wa-[an-na-an- … ]"
+]
+],
+"tr": "Tawa[nnanna ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ] ANA UGU GI[G … ]",
+"words": [],
+"mss": [
+[
+"A",
+"2'",
+"[ … ] A-NA UGU GI[G … ]"
+]
+],
+"tr": "[ ... ] hinsichtlich der Krank[heit ... ]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ANA {d}l]elwani SISKUR [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"3'",
+"[A-NA {d}l]e-el-wa-ni SISKUR [ … ]"
+]
+],
+"tr": "[Der L]elwani ein Opfer [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"[ … ]-x"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

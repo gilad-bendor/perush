@@ -71,7 +71,7 @@
 | *ina ūmīšu-ma* / *inūmīšu-ma* | `ביום ההוא` | – | as Sum. *ud-ba* | CH.68, FL iii15′ |
 | *ikšud qāssu* | `השיגה ידו` | – | = AN I | FL i12′ |
 | *išme-ma annêm qabâšu* | `שמע את אמירתו זו` | – | proposed for RE:ZL.ii37 | FL ii22 |
-| *šar tamḫāri* | `מֶלֶךְ הָעִמּוּת` | – | open decision 1 | FL ii5, iii13′, ST.24, 29′ |
+| *šar tamḫāri* | `מֶלֶךְ הַמַּעֲרָכָה` (`הָעִמּוּת` until 2026-12-22) | – | open decision 1 | FL ii5, iii13′, ST.24, 29′ |
 | *šar kiššati* | `מֶלֶךְ הַכֹּל` | – | EST `מלך הכל` | ST.18 (LI.3′, 7′ `הַכֹּל`) |
 | *mīgir* DN | `רְצוּי` DN | [equivalent] Deut 33:24 | | FL i15′, ST.11′, 16′ |
 | *ṣīt šamši* / *šalām šamši* | `מוֹצָא הַשֶּׁמֶשׁ` / `תֹּם הַשֶּׁמֶשׁ` | [equivalent] Ps 50:1 | `מבוא` is *nērebu*, `שקיעה` *rabû* | ST.15 |

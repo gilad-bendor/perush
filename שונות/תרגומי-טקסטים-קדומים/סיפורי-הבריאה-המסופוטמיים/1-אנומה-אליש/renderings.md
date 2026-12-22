@@ -157,7 +157,7 @@ Rows added by the tablet translators (lemma | Hebrew | first line | note).
 | *redû* Št | שָׂם פְּעָמָיו (going); הִנְהִיג (driving) | II 8; II 151 | [cognate?] `רדה` (בראשית א:כו, כח): note it, never render it רדה. |
 | *ḫarrānu*; *urḫu*; *mālaku* | נָתִיב; אֹרַח [cognate]; מַהֲלָךְ | II 80; II 86 | `דֶּרֶךְ` stays for *alaktu*. |
 | *šibqū*; *šeʾû* | תַּחְבּוּלוֹת; חָקַר | II 81 | |
-| *unnīnu*; *inimmû* | תַּחֲנוּנִים; מִלָּה | II 84; II 65 | *inimmû* kept apart from *amātu* `דָּבָר`, *zikru* `מַאֲמָר`, *kataduggû* `אִמְרָה`. |
+| *unnīnu*; *inimmû* | שַׁוְעָה (until 2026-12-22 תַּחֲנוּנִים); מִלָּה | II 84; II 65 | *inimmû* kept apart from *amātu* `דָּבָר`, *zikru* `מַאֲמָר`, *kataduggû* `אִמְרָה`. |
 | *âru*; *ṭeḫû*; *maḫāriš*; *māḫiru* | נִגַּשׁ (אֶל); קָרַב; נֶגֶד; הָעוֹמֵד מוּל | II 55; II 133; II 124; II 56 | *maḫāriš* ≠ `לִקְרַאת` (letters of `קרא`, reserved for *nabû*). |
 | *emūqu*; *tēbû*; *adīru*; *tukku* | כּוֹחוֹת; קִימָה; מוֹרָא; תְּרוּעָה | II 87; II 77; II 87; II 89 | *gapšu* stays `עָצוּם`; *puluḫtu* `אֵימָה`. |
 | *meḫṣu* (*maḫāṣu*) | מַחַץ (מָחַץ) | II 74 | [cognate] ↔ `מָחַצְתִּי` (דברים לב:לט); `מָחַץ רָהַב` (איוב כו:יב). |

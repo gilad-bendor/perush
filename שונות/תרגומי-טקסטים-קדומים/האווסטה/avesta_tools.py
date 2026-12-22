@@ -11,6 +11,11 @@
                                                           repeat it, with their Hebrew
     python3 -I -B avesta_tools.py pd KEY STANZA           the public-domain translations of a stanza (Mills 1887;
                                                           Moulton 1913 for the Gāthās) – AFTER drafting, rank 5
+    python3 -I -B avesta_tools.py pd KEY                  a whole Young Avestan chapter: Mills 1887 + Darmesteter 1892
+    python3 -I -B avesta_tools.py rd WORD                 Reichelt's Avesta Reader (1911; notes + glossary, OCR)
+    python3 -I -B avesta_tools.py convert-ya              (re)build the Young Avestan base ../sources/Avesta-org/
+                                                          yasna.tsv (ya_convert.py; needs the PDF's text and TITUS)
+    python3 -I -B avesta_tools.py prefill KEY…            copy the Hebrew of lines identical to drafted ones
     python3 -I -B avesta_tools.py fill FILE…              replace every `@` under a `### <label>` by the exact base line
     python3 -I -B avesta_tools.py ave FORM                the CAB Avestan dictionary: a form's analyses (online)
     python3 -I -B avesta_tools.py avelemma LEMMA          the CAB glossary + Bartholomae's lemma for a lemma (online)
@@ -24,7 +29,8 @@
     python3 -I -B avesta_tools.py selftest                run the checks on the test lines of renderings.md §10
 
 KEYs: Y28 … Y34, Y43 … Y51, Y53 (the Gāthās, one per Yasna chapter; project 1), YH (the Yasna Haptaŋhāiti, Y 35.2–41.6;
-project 2), PR (the four prayers: Y 27.13–15, 54.1; project 3). Labels: Geldner's chapter.stanza + the line letter in
+project 2), PR (the four prayers: Y 27.13–15, 54.1; project 3), Y0 … Y27, Y42, Y52, Y55 … Y72, FR (the Young Avestan
+Yasna, projects 4–7; the committed base ../sources/Avesta-org/yasna.tsv, our letters under Geldner's paragraphs). Labels: Geldner's chapter.stanza + the line letter in
 the base ("28.1a", "35.2c", "27.13b"). Annotated file: <project>/annotated-<KEY>.rtl.md.
 
 Base (../sources/): CAB/old_avestan.tsv (local; the CAB XML's verse lines, the liturgical repetitions and the Middle
@@ -56,6 +62,8 @@ ROOT = os.path.normpath(os.path.join(HERE, ".."))
 SRC = os.path.join(ROOT, "sources")
 NIQ = "֑-ֽֿ-ׇ"
 BASE = os.path.join(SRC, "CAB", "old_avestan.tsv")
+BASE_YA = os.path.join(SRC, "Avesta-org", "yasna.tsv")          # committed (CC BY 4.0)
+VARIANTS_YA = os.path.join(SRC, "Avesta-org", "yasna-variants.tsv")
 
 P1 = "1-הגאתות"
 P2 = "2-יסנה-הפטנגהאיתי"
@@ -72,6 +80,16 @@ for _c in GATHA_LAST:
     UNITS[f"Y{_c}"] = (P1, f"יסנה {_c}", "gatha", (_c,))
 UNITS["YH"] = (P2, "יסנה 35–41: הפולחן בשבעה פרקים", "yh", (35, 41))
 UNITS["PR"] = (P3, "ארבע התפילות: אַהוּנָה וַאִירְיָה, אַשֶׁם ווֹהוּ, יֶנְגְהֵה הָאתָם, אַאִירְיֶמָה אִישְׁיוֹ", "pr", ())
+# The Young Avestan Yasna (Round 10 run 7): one KEY per chapter, base sources/Avesta-org/yasna.tsv (ya_convert.py)
+P4, P5, P6, P7 = "4-פתיחת-הטקס", "5-מזמור-ההאומה", "6-ההצהרה-והפירושים", "7-סיום-הטקס"
+PROJECT_TITLES.update({P4: "היסנה הנאמרת, א: פתיחת הטקס (יסנה 0–8)", P5: "היסנה הנאמרת, ב: מזמור ההַאוֹמָה (יסנה 9–11)",
+                       P6: "היסנה הנאמרת, ג: ההצהרה, ימי החודש והפירושים לתפילות (יסנה 12–27)",
+                       P7: "היסנה הנאמרת, ד: סיום הטקס (יסנה 42, 52, 55–72)"})
+YA_CHAPTERS = {P4: range(0, 9), P5: range(9, 12), P6: range(12, 28), P7: (42, 52, *range(55, 73))}
+for _p, _cs in YA_CHAPTERS.items():
+    for _c in _cs:
+        UNITS[f"Y{_c}"] = (_p, f"יסנה {_c}", "ya", (_c,))
+UNITS["FR"] = (P7, "שורות המסגרת סביב הגאתות (יסנה 28.0 – 54.2)", "ya", ())
 
 
 # ---------------------------------------------------------------- folding (licences, repeated lines)
@@ -180,6 +198,9 @@ def convert_titus_prayers():
 
 
 def cmd_convert():
+    for f in (os.path.join(SRC, "CAB", "cab_corpus.xml"), os.path.join(SRC, "TITUS", "avest028.htm")):
+        if not os.path.exists(f):
+            sys.exit(f"{f} is missing (git-ignored; tools/sources_sync.py fetch): old_avestan.tsv is not rebuilt")
     root = ET.parse(os.path.join(SRC, "CAB", "cab_corpus.xml")).getroot()
     out = convert_titus_prayers()
     seen = set()
@@ -222,12 +243,20 @@ _DATA = {}
 def _all_rows():
     if "_all" not in _DATA:
         rs = []
-        if os.path.exists(BASE):
-            for ln in open(BASE, encoding="utf-8"):
-                if ln.startswith("#") or not ln.strip():
-                    continue
-                c = ln.rstrip("\n").split("\t")
-                rs.append({"key": c[0], "label": c[1], "text": c[2], "src": c[3] if len(c) > 3 else "", "words": []})
+        for f in (BASE, BASE_YA):
+            if os.path.exists(f):
+                for ln in open(f, encoding="utf-8"):
+                    if ln.startswith("#") or not ln.strip():
+                        continue
+                    c = ln.rstrip("\n").split("\t")
+                    rs.append({"key": c[0], "label": c[1], "text": c[2], "src": c[3] if len(c) > 3 else "", "words": []})
+        if not os.path.exists(BASE):
+            # CAB is git-ignored and may be down: the Old Avestan lines then come from the annotated files themselves
+            # (enough for the gates, the repeated lines and `data`; verify says that the base check did not run)
+            for k, u in UNITS.items():
+                a = read_annotated(k) if u[2] != "ya" else None
+                rs += [{"key": k, "label": lab, "text": a[2].get(lab, "").strip("`"), "src": "annotated", "words": []}
+                       for lab in (a[1] if a else [])]
         _DATA["_all"] = rs
     return _DATA["_all"]
 
@@ -352,7 +381,7 @@ RESERVED = [
     (W + alt("מבול", "תבה", "תיבה", "תנין", "לויתן", "רהב") + E, None, "the flood and the sea-monster words never"),
     (W + alt("שאול", "שאולה", "לשאול", "גיהנום", "גהנום", "גיהנם", "עדן", "פרדס") + E, None, "שְׁאוֹל / גֵּיהִנֹּם / עֵדֶן / פַּרְדֵּס never: the drūjō dəmāna = בֵּית הַשֶּׁקֶר, the garō dəmāna = בֵּית הַשֶּׁבַח (in the source's own words)"),
     (W + alt("משיח", "המשיח", "משיחו", "מושיע", "המושיע", "מושיעים", "גואל", "הגואל", "גאולה") + E, None, "מָשִׁיחַ / מוֹשִׁיעַ / גּוֹאֵל never: saōšiiaṇt = הָעָתִיד לְהוֹעִיל (the hope of a saviour is a finding of the apparatus)"),
-    (W + alt("תחיה", "תחיית", "תחית") + E, None, "תְּחִיָּה never (the resurrection of the dead is Young Avestan; Dan 12:2 in the apparatus)"),
+    (W + alt("תחיה", "תחיית", "תחית") + E, r"jiua|juua|juuahi", "תְּחִיָּה never (the resurrection of the dead is Young Avestan; Dan 12:2 in the apparatus)"),
     (W + alt("שטן", "השטן", "שטנו") + E, None, "שָׂטָן never: aŋra mainiiu = הָרוּחַ הַמַּזִּיקָה (the cousin corpus)"),
     (W + alt("מלאך", "המלאך", "מלאכים", "המלאכים", "מלאכי", "מלאכיו") + E, None, "מַלְאָךְ never: dūta = שָׁלִיחַ"),
     (W + alt("קדוש", "קדושה", "קדושים", "הקדוש", "הקדושה", "קודש", "הקודש", "קדש", "קידש", "מקדש", "המקדש", "קדשו", "קדושת") + E, None, "the root קדש never: spəṇta = נָדִיב (the cousin corpus), yesńiia = רָאוּי לַזֶּבַח (Ps 51:13's רוּחַ קָדְשְׁךָ in the apparatus)"),
@@ -375,23 +404,31 @@ RESERVED = [
     (W + alt("אור", "האור", "אורות", "האורות", "באור", "לאור", "מאור", "אורו", "אורם") + E, r"raoc|raok|rao|ruc|bami|bama|xvar|huuar|hvar|suc|aoc", "אוֹר only for raōcah / its kin (Gen 1:3–5, Isa 45:7 in the apparatus)"),
     (W + alt("זרע", "הזרע", "זרעו", "זרעים", "זרעה", "זרעם", "לזרע", "מזרע") + E, r"taox|tauxm|ciϑr|cithr|ciθr", "זֶרַע only for taoxman (the cousin corpus) / ciϑra 'seed, lineage'"),
     (W + alt("טוב", "טובה", "טובים", "טובות", "הטוב", "הטובה", "הטובים", "הטובות", "טובו", "טובת", "מיטב", "היטיב", "וטוב", "בטוב", "שטוב", "כטוב", "בטובה") + E,
-     r"vohu|vanh|vaŋh|vahis|vahi|vohv|vahy|vax|vang|\bhu|srir|sraes|srest|vah|hv", "טוֹב only for vohu / vaŋhu / vahiiah / vahišta / hu- (the cousin corpus)"),
-    (W + alt("ברך", "בירך", "ברכה", "ברכת", "מבורך", "יברך", "ברוך", "ברכו", "ברכם", "ברכות", "ברכתי") + E, r"(?!)", "the root ברך never (no Old Avestan counterpart: āfrī- / āšī- by sense); `בֶּרֶךְ` 'knee' needs a [היתר שער]"),
+     r"vohu|vanh|vaŋh|vahis|vahi|vohv|vahy|vax|vang|\bhu|srir|sraes|srest|vah|hv|xvastr|hauuang|haoz|hauua|auuang", "טוֹב only for vohu / vaŋhu / vahiiah / vahišta / hu- (the cousin corpus)"),
+    (W + alt("ברך", "בירך", "ברכה", "ברכת", "מבורך", "יברך", "ברוך", "ברכו", "ברכם", "ברכות", "ברכתי") + E, r"afri|frinait|frinam", "the root ברך only for āfrī- / āfriti (Young Avestan; no Old Avestan counterpart); `בֶּרֶךְ` 'knee' needs a [היתר שער]"),
     (W + alt("ארור", "ארורה", "ארר", "אורר", "מארה", "ארורים") + E, None, "the root ארר never"),
     (W + alt("אמת", "האמת", "אמתו", "אמיתי", "באמת", "אמיתית") + E, r"haith|haiϑ|hai|arez|erez|ered|arsh|ars", "אֱמֶת only for haiϑiia (Vedic satyá: the cousin corpus) and ərəš 'truly'"),
-    (W + alt("שקר", "השקר", "שקרים", "השקרים", "בשקר", "לשקר", "שקרו", "משקר", "המשקר") + E, r"druj|druz|druxs|drug|draog|drao|dreg|drig|druu", "שֶׁקֶר only for druj / draōga (Vedic druh: the cousin corpus)"),
-    (W + alt("סדר", "הסדר", "בסדר", "לסדר", "סדרו", "מסדר", "וסדר", "שבסדר") + E, r"as|ara|ere|erer", "סֵדֶר only for aša (and its compounds; Vedic r̥tá: the cousin corpus)"),
-    (W + alt("נדיב", "הנדיב", "הנדיבה", "נדיבה", "נדיבים", "הנדיבים", "נדיבות", "הנדיבות") + E, r"spen|span|spe", "נָדִיב only for spəṇta / spə̄ništa (the cousin corpus)"),
+    (W + alt("שקר", "השקר", "שקרים", "השקרים", "בשקר", "לשקר", "שקרו", "משקר", "המשקר") + E, r"druj|druz|druxs|druxt|drug|draog|drao|dreg|drig|druu", "שֶׁקֶר only for druj / draōga (Vedic druh: the cousin corpus)"),
+    (W + alt("סדר", "הסדר", "בסדר", "לסדר", "סדרו", "מסדר", "וסדר", "שבסדר") + E, r"as|ara|ere|erer|anaret", "סֵדֶר only for aša (and its compounds; Vedic r̥tá: the cousin corpus)"),
+    (W + alt("נדיב", "הנדיב", "הנדיבה", "נדיבה", "נדיבים", "הנדיבים", "נדיבות", "הנדיבות") + E, r"spen|span|spe|spain|spani", "נָדִיב only for spəṇta / spə̄ništa (the cousin corpus)"),
     (W + alt("גשר", "הגשר", "בגשר", "לגשר", "גשרו") + E, r"peret|perat|pere", "גֶּשֶׁר only for pərətu"),
     (W + alt("דת", "הדת", "דתו", "דתי", "דתות", "בדת", "כדת", "דתם") + E, r"dat|dad", "דָּת only for dāta 'law' (the Hebrew loanword from Old Persian dāta: [cognate]; daēnā = הַשְׁקָפָה)"),
-    (W + alt("זבח", "זובח", "זובחים", "זבחו", "לזבוח", "זבחנו", "הזבח", "בזבח", "זבחים", "ובזבח", "בזבחים", "זבחי", "נזבח", "זבחה", "זבחך", "זבחיכם") + E, r"yas|yaz|yez|ies|yes|ijy|iiaz|ijii", "the root זבח only for yaz- / yasna / yesńiia (Vedic √yaj / yajñá: the cousin corpus)"),
+    (W + alt("זבח", "זובח", "זובחים", "זבחו", "לזבוח", "זבחנו", "הזבח", "בזבח", "זבחים", "ובזבח", "בזבחים", "זבחי", "נזבח", "זבחה", "זבחך", "זבחיכם") + E, r"yas|yaz|yez|ies|yes|ijy|iiaz|ijii|iiasn|iiast", "the root זבח only for yaz- / yasna / yesńiia (Vedic √yaj / yajñá: the cousin corpus)"),
     (W + alt("נפש", "הנפש", "נפשו", "נפשי", "נפשות", "נפשם", "נפשך", "בנפש", "לנפש", "ונפש") + E, r"uruu|urva|urun|uruua|uruuan|uruuq", "נֶפֶשׁ only for uruuan"),
     (W + alt("אש", "האש", "באש", "לאש", "אשך", "ואש", "אשו", "מאש") + E, r"ata|atr|ater|aϑr|athr|athro", "אֵשׁ only for ātar"),
     (W + alt("שכר", "השכר", "שכרו", "שכרם", "שכרך", "בשכר", "לשכר") + E, r"mizd|mizh|mizda|mizdem|mizdai", "שָׂכָר only for mīžda (Vedic mīḍhá)"),
     (W + alt("פרה", "הפרה", "פרות", "הפרות", "לפרה", "בפרה", "הבקר", "בקר", "לבקר") + E, r"gav|geu|gao|gau|go|gam|gai|ga|azi|vastr|pasu|staor", "פָּרָה / בָּקָר only for gav (and the cattle words by sense)"),
-    (W + alt("חי", "חיה", "חיים", "החיים", "חית", "חיות", "חייו", "חייה") + E, r"daitik|jiia|jiu|jva|gaiia|gaii|gaya|gaeth|gaet|ji|juu|jy|uštan|ustan|ust|gay|gae|ahu", "חַי / חַיִּים only for jīuua / gaiia / uštāna / gaēϑā"),
-    (W + alt("מות", "מותו", "ימות", "מתים") + E, r"mer|mar|mere|mere|merat|mareθ|mareϑ|meres|ameret|amere", "the root מות only for mar- / mərəϑiiu / amərətāt (the 'deathlessness')"),
+    (W + alt("חי", "חיה", "חיים", "החיים", "חית", "חיות", "חייו", "חייה") + E, r"daitik|jiia|jiu|jva|gaiia|gaii|gaya|gaeth|gaet|ji|juu|jy|uštan|ustan|ust|gay|gae|ahu|aibigai", "חַי / חַיִּים only for jīuua / gaiia / uštāna / gaēϑā"),
+    (W + alt("מות", "מותו", "ימות", "מתים") + E, r"mer|mar|mere|mere|merat|mareθ|mareϑ|meres|ameret|amere|irist|irith", "the root מות only for mar- / mərəϑiiu / amərətāt (the 'deathlessness')"),
     (W + alt("עולם", "העולם", "לעולם", "עולמים", "לעולמים", "עולמו") + E, r"(?!)", "עוֹלָם never (ahu = הַקִּיּוּם; yauua = עַד, vīspāi yauuē = לְכָל הָעִדָּן)"),
+]
+
+# the Young Avestan keys only (renderings §13.4): the Bible's and the Siddur's own words of praise, creed, confession, feast
+RESERVED_YA = [
+    (W + alt("אמן", "הללויה", "הללו", "מהלל", "מהללים", "אהלל", "נהלל", "הילל", "תפילה", "תפילות", "תפילת", "מתפלל", "מתפללים", "נתפלל", "אתפלל") + E, None, "אָמֵן, the roots הלל and פלל never: stu- = שִׁבֵּחַ, vahma = תְּהִלָּה"),
+    (W + alt("חטא", "חטאים", "חטאתי", "חטאנו", "חטאת", "עוון", "עוונות", "עוונות", "פשע", "פשעים", "סליחה", "סלח", "סולח", "נסלח", "כפרה", "כיפר", "לכפר", "יכפר", "וידוי", "מתוודה") + E, None, "the Bible's sin and atonement words never (Y 1.21–22: t̰biš- = הֵרַע לְ־)"),
+    (W + alt("מצווה", "מצוות", "חוק", "חוקים", "חוקי", "הלכה", "ברית", "נביא", "נביאים", "נבואה", "חסיד", "חסידים", "תשובה") + E, None, "the covenant, the commandment, the prophet never: dāta = דָּת, t̰kaēša = פְּסִיקָה, miϑra = הֶסְכֵּם"),
+    (W + alt("תמיד", "טמא", "טמאה", "טמאים", "טומאה", "קטורת", "מנחה", "מנחות", "תרומה", "מועד", "מועדים", "מועדי", "חג", "חגים", "נצח", "לנצח") + E, None, "Leviticus's words never: the ever-burning fire = בכל עת, āhita = מוכתם, baoiδi = בושם, zaoϑra = נסך"),
 ]
 
 V = NIQ
@@ -402,6 +439,10 @@ TRAPS = [
     (RW + r"(?:אשך|אשכם)" + RE_, r"ath|atar|atr", "ātar + 'your': אִשְּׁךָ always vocalized (unvocalized 'testicle')"),
     (RW + r"(?:רע|רעים|רעי|לרע|כרע|הרע)" + RE_, r"friia|friio|friiai|friiaiia|friiaa|frii", "friia 'friend': רֵעַ always vocalized (unvocalized it reads 'bad', aka's word)"),
     (RW + r"(?:אל|אלים|אלה|אלות|אלי|אלת)" + RE_, r" daeu| daev| dev", "daēuua: אֵל / אֵלִים always vocalized ('to', 'these')"),
+    (RW + r"(?:האומה)" + RE_, r"haom", "Haoma: always vocalized הַאוֹמָה ('the nation')"),
+    (RW + r"(?:פרושיות|פרוושיות)" + RE_, r"frauuas", "frauuaṣ̌i: always vocalized פְרַוַשִׁיּוֹת ('Pharisee women')"),
+    (RW + r"(?:מיתרה)" + RE_, r"mithr", "Miϑra: always vocalized מִיתְרָה"),
+    (RW + r"(?:ויו|רשנו)" + RE_, r"vaii|vaem|rasn", "Vaiiu וָיוּ, Rašnu רַשְׁנוּ: always vocalized"),
     (RW + r"(?:ימה)" + RE_, r"yim", "Yima: always vocalized יִימָה ('to the sea')"),
     (RW + r"(?:דת)" + RE_, r"dat", "דָּת (dāta): always vocalized ('religion' in modern Hebrew)"),
     (RW + r"(?:עד)" + RE_, r"yauu|yau|yav", "yauua 'duration': עַד vocalized where it could be read as the preposition"),
@@ -425,12 +466,12 @@ def _table(section_prefix):
     return out
 
 
-def names():
+def names(ya=True):
     """[(source regex on the folded text, hebrew_vocalized, hebrew_plain, star, what)] from renderings §3.1:
     | Source name | folded-source regex | Hebrew | ★ | note |."""
     out = []
     for cells in _table("3.1"):
-        if len(cells) < 4 or cells[0].lower().startswith("source"):
+        if len(cells) < 4 or cells[0].lower().startswith("source") or (not ya and cells[4].startswith("(13)")):
             continue
         rx = cells[1].strip("`")
         heb = cells[2].strip("`")
@@ -454,7 +495,7 @@ def terms():
     """renderings §5 tables: | Source | Hebrew | Not | Why | – shown by `data` where the source word occurs.
     The first cell's italic or backticked words are matched (folded, as a word start) on the line."""
     out = []
-    for sec in ("5.",):
+    for sec in ("5.", "13."):
         for cells in _table(sec):
             if len(cells) < 2 or cells[0].lower().startswith("source"):
                 continue
@@ -514,7 +555,8 @@ def check_line(key, lab, heb, body, out, first_seen=None):
     r = row(key, lab) or {"text": "", "words": []}
     src = r["text"]
     srcf = " " + fold(src) + " "
-    for rx, allow, why in RESERVED:
+    ya = UNITS[key][2] == "ya"
+    for rx, allow, why in RESERVED + (RESERVED_YA if ya else []):
         for m in re.finditer(rx, plain):
             if lic(allow, key, lab):
                 break
@@ -523,7 +565,7 @@ def check_line(key, lab, heb, body, out, first_seen=None):
             out.append(f"RESERVED {key} {lab}: «{m.group(0).strip()}» – {why}\n    {heb}\n    src: {src}")
             bad += 1
             break
-    for rx, hv, hp, star, what in names():
+    for rx, hv, hp, star, what in names(ya):
         if not re.search(rx, srcf):
             continue
         if not _heb_has(plain, hp):
@@ -541,7 +583,9 @@ def check_line(key, lab, heb, body, out, first_seen=None):
             out.append(f"UNVOCALIZED {key} {lab}: {why}\n    {heb}")
             bad += 1
     for fid, grx, hrx, _ in formulas():
-        if re.search(grx, srcf) and not re.search(hrx, re.sub(r"[()]", "", nopunct(plain))) and "[סטייה מן הנוסחה" not in body:
+        if int(re.sub(r"\D", "", fid)) >= 20 and not ya:
+            continue
+        if re.search(grx, srcf.strip() if "$" in grx or "^" in grx else srcf) and not re.search(hrx, re.sub(r"[()]", "", nopunct(plain))) and "[סטייה מן הנוסחה" not in body:
             out.append(f"FORMULA {key} {lab}: {fid} `{grx}` → `{hrx}` (renderings §8)\n    {heb}\n    src: {src}")
             bad += 1
     return bad
@@ -576,6 +620,8 @@ def verify(keys, strict=False):
         heb, seq, src, body, probs = a
         ordr = order(key)
         txt = open(annotated_path(key), encoding="utf-8").read()
+        if rows(key) and rows(key)[0]["src"] == "annotated":
+            print(f"{key}: note: the CAB base is not on disk – the source lines are NOT checked against it")
         for p in probs:
             print(f"{key}: {p}")
             bad += 1
@@ -647,8 +693,20 @@ def verify(keys, strict=False):
 
 
 # ---------------------------------------------------------------- data, pd, fill, dictionaries, lexmap, grep
-def _corpus():
-    return [(k2, r["label"], fold(r["text"])) for k2 in UNITS for r in rows(k2)]
+def _corpus(runs=False):
+    out = [(k2, r["label"], fold(r["text"])) for k2 in UNITS for r in rows(k2)]
+    if runs:                    # two or three Old Avestan lines written as one in a Young Avestan quotation
+        for k2 in UNITS:
+            rs = rows(k2) if UNITS[k2][2] != "ya" else []
+            for n in (2, 3):
+                out += [(k2, "+".join(r["label"] for r in rs[i:i + n]), fold(" ".join(r["text"] for r in rs[i:i + n])))
+                        for i in range(len(rs) - n + 1)]
+    return out
+
+
+def _heb_of(allh, k, lab):
+    hs = [allh.get(k, {}).get(x) for x in lab.split("+")]
+    return " ".join(hs) if all(hs) else ""
 
 
 def _similar(key, lab, nk, corpus, allh, thr=0.8):
@@ -664,7 +722,7 @@ def _similar(key, lab, nk, corpus, allh, thr=0.8):
                 continue
         else:
             continue
-        out.append((rr, k2, l2, n2, allh.get(k2, {}).get(l2) or "(not yet drafted)"))
+        out.append((rr, k2, l2, n2, _heb_of(allh, k2, l2) or "(not yet drafted)"))
     out.sort(key=lambda x: -x[0])
     return out
 
@@ -686,11 +744,24 @@ def _span(key, a=None, b=None):
     return rs[i:j + 1]
 
 
+def variants():
+    if "_var" not in _DATA:
+        d = {}
+        if os.path.exists(VARIANTS_YA):
+            for ln in open(VARIANTS_YA, encoding="utf-8"):
+                c = ln.rstrip("\n").split("\t")
+                if len(c) == 3 and c[1] != "–" and c[2] != "–":
+                    d.setdefault(c[0].split("_")[0], []).append(c[1:])
+        _DATA["_var"] = d
+    return _DATA["_var"]
+
+
 def cmd_data(key, a=None, b=None):
-    corpus = _corpus()
+    corpus = _corpus(UNITS[key][2] == "ya")
     allh = all_hebrew()
     nm = names()
-    fs = formulas()
+    ya = UNITS[key][2] == "ya"
+    fs = [f for f in formulas() if ya or int(re.sub(r"\D", "", f[0])) < 20]
     ts = terms()
     sp = _span(key, a, b)
     print(f"# {key} ({UNITS[key][1]}): line data {sp[0]['label']}–{sp[-1]['label']}\n")
@@ -705,24 +776,73 @@ def cmd_data(key, a=None, b=None):
             print("- NAMES (renderings §3): " + "; ".join(f"{w} = {hv}" for w, hv in nn))
         hits = []
         for keys, what, heb in ts:
-            if any(re.search(r"(?<![a-z])" + re.escape(k), srcf) for k in keys if len(k) >= 3):
+            if any(re.search(r"(?<![a-z])" + re.escape(k), srcf) for k in keys if len(k) >= 3) and (ya or "13." not in what):
                 hits.append(f"{what} = {heb}")
         if hits:
-            print("- TERMS (renderings §5): " + "; ".join(hits[:8]))
+            print("- TERMS (renderings §5): " + "; ".join(hits[:10]))
+        for v in variants().get(r["label"].rstrip("abcdefghijklmnopqrstuvwxyz"), []):
+            if any(w in fold(r["text"]).split() for w in fold(v[0]).split()):
+                print(f"- TITUS reads: {v[1]}   (Peterson: {v[0]})")
         for fid, grx, hrx, _ in fs:
             if re.search(grx, srcf):
                 print(f"- FORMULA {fid}: `{hrx}`")
         nk = fold(r["text"])
         if nk and len(nk.split()) >= 3:
-            for rr, k2, l2, n2, h in _similar(key, r["label"], nk, corpus, allh)[:5]:
+            sim = _similar(key, r["label"], nk, corpus, allh)
+            for rr, k2, l2, n2, h in sorted(sim, key=lambda x: (x[4] == "(not yet drafted)", -x[0]))[:4]:
                 print(f"- {'identical' if rr == 1.0 else f'similar {rr:.2f}'}: {k2} {l2} → {h}")
         print()
 
 
-_ROMAN = {28: "XXVIII", 29: "XXIX", 30: "XXX", 31: "XXXI", 32: "XXXII", 33: "XXXIII", 34: "XXXIV", 35: "XXXV",
-          36: "XXXVI", 37: "XXXVII", 38: "XXXVIII", 39: "XXXIX", 40: "XL", 41: "XLI", 43: "XLIII", 44: "XLIV",
-          45: "XLV", 46: "XLVI", 47: "XLVII", 48: "XLVIII", 49: "XLIX", 50: "L", 51: "LI", 53: "LIII", 54: "LIV",
-          27: "XXVII"}
+def _roman(n):
+    out = ""
+    for v, r in ((50, "L"), (40, "XL"), (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
+        while n >= v:
+            out, n = out + r, n - v
+    return out
+
+
+# Darmesteter 1892's chapter headings where the OCR garbles the number
+_DARM = {2: r"HA  2 ?$", 4: r"HÂ  4 ", 11: r"HÂ  il,", 17: r"HÂ  J 7", 26: r"HÂ  2\(\)", 54: r"HÂ  54", 62: r"HÂ  02", 65: r"HA  \(\)5", 66: r"HÂ  \(ifi"}
+
+
+def pd_darmesteter(c, s):
+    p = os.path.join(SRC, "Archive-org--PD-translations", "Darmesteter-1892--Le-Zend-Avesta-I_djvu.txt")
+    if not os.path.exists(p):
+        return print("Darmesteter 1892: not on disk")
+    t = open(p, encoding="utf-8", errors="replace").read()
+    hs = [m.start() for m in re.finditer(rf"(?m)^{_DARM.get(c, rf'H[ÂA]S?  {c}(?![0-9])')}", t)]
+    if not hs:
+        return print(f"Darmesteter 1892: no heading Hâ {c}")
+    end = re.compile(r"(?m)^H[ÂA]S?  ")
+    seg = t[hs[-1] if c != 63 else hs[0]:]
+    m2 = end.search(seg, 5)
+    seg = seg[:m2.start() if m2 else 60000]
+    ms = [m.start() for m in re.finditer(rf"(?m)^\s*{s}(?:\s*\([^)]*\))?\s*\.\s", seg)]
+    print(f"===== Darmesteter 1892, Hâ {c}, § {s} (his footnotes carry numbers too: several hits) =====")
+    for i in ms[:3]:
+        print(re.sub(r"\n{2,}", "\n", seg[i:i + 700]).strip() + "\n  --")
+    if not ms:
+        print(f"(no § {s} found; read the OCR from line {t[:hs[-1]].count(chr(10))} on)")
+
+
+def cmd_pd_chapter(key):
+    """The whole chapter in Mills 1887 and Darmesteter 1892 (OCR; footnotes mixed in), for the Young Avestan keys."""
+    c = UNITS[key][3][0]
+    d = os.path.join(SRC, "Archive-org--PD-translations")
+    t = open(os.path.join(d, "Mills-1887--SBE-31_djvu.txt"), encoding="utf-8", errors="replace").read()
+    hd = [(m.start(), m.group(1)) for m in re.finditer(r"(?m)^\s*YASNA\s+([IVXL]+)[.,*]?.{0,8}$", t)]
+    mine = [i for i, (_, r) in enumerate(hd) if r == _roman(c)]
+    print(f"===== Mills 1887, Yasna {c} =====")
+    if mine:
+        stop = next((hd[i][0] for i in range(mine[-1] + 1, len(hd)) if hd[i][1] != _roman(c)), len(t))
+        print(re.sub(r" {2,}", " ", re.sub(r"\n\s*\n+", "\n", t[max(0, hd[mine[0]][0] - 4000):stop])))
+    t = open(os.path.join(d, "Darmesteter-1892--Le-Zend-Avesta-I_djvu.txt"), encoding="utf-8", errors="replace").read()
+    hs = [m.start() for m in re.finditer(rf"(?m)^{_DARM.get(c, rf'H[ÂA]S?  {c}(?![0-9])')}", t)]
+    print(f"\n===== Darmesteter 1892, Hâ {c} =====")
+    if hs:
+        end = re.compile(r"(?m)^H[ÂA]S?  ").search(t, hs[-1] + 5)
+        print(re.sub(r" {2,}", " ", re.sub(r"\n\s*\n+", "\n", t[hs[-1]:end.start() if end else None])))
 
 
 def cmd_pd(key, stanza):
@@ -730,9 +850,11 @@ def cmd_pd(key, stanza):
     Mills numbers Y 28's stanzas one higher (his 28.1 is the Young Avestan preface): ask for 28.(n+1) there."""
     c, s = stanza.split(".") if "." in stanza else (re.sub(r"\D", "", key) or "35", stanza)
     c, s = int(c), int(s)
-    rom = _ROMAN.get(c, "")
+    rom = _roman(c)
+    if UNITS.get(key, ("", "", ""))[2] == "ya":
+        pd_darmesteter(c, s)
     for fname, label in (("Mills-1887--SBE-31_djvu.txt", "Mills 1887 (SBE 31)"),
-                         ("Moulton-1913--Early-Zoroastrianism_djvu.txt", "Moulton 1913")):
+                         ("Moulton-1913--Early-Zoroastrianism_djvu.txt", "Moulton 1913"))[:1 if UNITS.get(key, ("", "", ""))[2] == "ya" else 2]:
         p = os.path.join(SRC, "Archive-org--PD-translations", fname)
         if not os.path.exists(p):
             print(f"{label}: not on disk")
@@ -740,8 +862,15 @@ def cmd_pd(key, stanza):
         t = open(p, encoding="utf-8", errors="replace").read()
         heads = [m.start() for m in re.finditer(rf"(?:YASNA|Yasna|Ys\.?)\s+(?:{rom}|{c})\b(?![-–])", t)]
         shown = 0
+        if UNITS.get(key, ("", "", ""))[2] == "ya":         # the running heads bound the chapter
+            hd = [(m.start(), m.group(1)) for m in re.finditer(r"(?m)^\s*YASNA\s+([IVXL]+)[.,*]?.{0,8}$", t)]
+            mine = [i for i, (_, r) in enumerate(hd) if r == rom]
+            heads = [max(0, hd[mine[0]][0] - 4000)] if mine else []
+            stop = next((hd[i][0] for i in range(mine[-1] + 1, len(hd)) if hd[i][1] != rom), len(t)) if mine else 0
         for h in heads:
             seg = t[h:h + 60000]
+            if UNITS.get(key, ("", "", ""))[2] == "ya":
+                seg = t[h:stop]
             m = re.search(rf"(?m)^\s*{s}\.\s+\S", seg)
             if not m:
                 continue
@@ -764,6 +893,60 @@ def cmd_skeleton(key):
         out += [f"### {r['label']}", "`@`", "> ", ""]
     open(p, "w", encoding="utf-8").write("\n".join(out))
     cmd_fill(p)
+
+
+def with_count(t):
+    """The folded line plus its repetition count: "… (3)" and "… (4)" are not the same line."""
+    return fold(t) + "".join(re.findall(r"\([^)]*\)", t))
+
+
+def cmd_prefill(key):
+    """Copy the Hebrew of every line whose source is identical to a line already drafted (this key or another) into the
+    empty entries of KEY, with a פירוק that points to it. Run it again after each part: the later lines repeat the earlier."""
+    allh = all_hebrew()
+    first = {}
+    for k in UNITS:
+        for r in rows(k):
+            h = allh.get(k, {}).get(r["label"])
+            f = with_count(r["text"])
+            if h and fold(r["text"]):
+                if f not in first:
+                    first[f] = (k, r["label"], h)
+                elif first[f] and nopunct(strip_marks(first[f][2])) != nopunct(strip_marks(h)):
+                    first[f] = None                     # two Hebrew forms (another verb governs it): draft by hand
+    p = annotated_path(key)
+    out, cur, n = [], None, 0
+    lines = open(p, encoding="utf-8").read().split("\n")
+    for i, ln in enumerate(lines):
+        m = re.match(r"^### (\S+)\s*$", ln)
+        cur = m.group(1) if m else cur
+        hit = first.get(with_count((row(key, cur) or {"text": ""})["text"])) if cur else None
+        if ln.strip() == ">" and hit and (i + 1 >= len(lines) or not lines[i + 1].startswith("- ")):
+            out += [f"> {hit[2]}", f"- **פירוק:** כמו {hit[0]} {hit[1]}, מילה במילה."]
+            n += 1
+        else:
+            out.append(ln)
+    open(p, "w", encoding="utf-8").write("\n".join(out))
+    print(f"{key}: {n} repeated lines filled")
+
+
+
+
+def cmd_rd(word):
+    """Reichelt 1911 (Avesta Reader: OCR): the glossary entries that start with WORD (diacritics are garbled: a plain
+    prefix such as `drao`), and the notes that mention it."""
+    p = os.path.join(SRC, "Archive-org--PD-translations", "Reichelt-1911--Avesta-Reader_djvu.txt")
+    t = open(p, encoding="utf-8", errors="replace").read().split("\n")
+    w = fold(word)
+    n = 0
+    for i, ln in enumerate(t):
+        if fold(ln).startswith(w):
+            print(f"--- line {i}\n" + "\n".join(x for x in t[i:i + 9] if x.strip()))
+            n += 1
+            if n >= 6:
+                break
+    if not n:
+        print(f"no line starts with {w!r}")
 
 
 def cmd_fill(path):
@@ -889,8 +1072,8 @@ def cmd_grep(pat, every=False):
 
 
 def cmd_gates():
-    print("RESERVED (Hebrew regex | licensed by | why):")
-    for rx, allow, why in RESERVED:
+    print("RESERVED (Hebrew regex | licensed by | why; the last four: the Young Avestan keys only):")
+    for rx, allow, why in RESERVED + RESERVED_YA:
         print(f"  {rx}\n      ← {allow or 'NEVER'}  ({why})")
     print("\nTRAPS:")
     for rx, cond, why in TRAPS:
@@ -1002,6 +1185,14 @@ def main():
     cmd, rest = a[0], [x for x in a[1:] if not x.startswith("--")]
     if cmd == "convert":
         return cmd_convert()
+    if cmd == "convert-ya":
+        sys.path.insert(0, HERE)                    # python3 -I leaves the script's folder out
+        import ya_convert
+        return ya_convert.convert()
+    if cmd == "prefill" and rest:
+        return [cmd_prefill(k) for k in rest]
+    if cmd == "rd" and rest:
+        return cmd_rd(rest[0])
     if cmd == "units":
         return cmd_units()
     if cmd == "skeleton" and rest:
@@ -1010,6 +1201,8 @@ def main():
         return
     if cmd == "data" and rest:
         return cmd_data(*rest[:3])
+    if cmd == "pd" and len(rest) == 1 and UNITS[rest[0]][2] == "ya":
+        return cmd_pd_chapter(rest[0])
     if cmd == "pd" and len(rest) >= 2:
         return cmd_pd(rest[0], rest[1])
     if cmd == "fill" and rest:

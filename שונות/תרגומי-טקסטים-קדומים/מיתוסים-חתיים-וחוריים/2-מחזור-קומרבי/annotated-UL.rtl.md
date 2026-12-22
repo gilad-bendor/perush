@@ -1956,8 +1956,8 @@
 
 ### 2:101
 `nu=wa=šši kariyašḫaš NU.G[ÁL]`
-> ואין לו *חנינה*.
-- **פירוק:** `nu=wa=šši` ("ו… לו"); `kariyašḫaš` – kariyašḫa- "mercy?" ("*חנינה*"); `NU.GÁL` – "there is not" ("אין").
+> ואין לו *התחשבות*.
+- **פירוק:** `nu=wa=šši` ("ו… לו"); `kariyašḫaš` – kariyašḫa- "mercy, consideration?" ("*התחשבות*"); `NU.GÁL` – "there is not" ("אין").
 
 ### 2:102
 `arḫa=wa iyanni {d}IŠTAR`

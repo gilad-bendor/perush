@@ -275,3 +275,33 @@ of the translators before you in your project's `project.md` and in `renderings.
 - **The witnesses** (`data KEY --wit`): where pPrisse, pSallier II or pBoulaq 4 is corrupt or lost and a witness has the
   better or fuller text, translate the base and give the witness's reading in the הערות; restore a lost word from a
   witness only within `[ ]`, with "משוחזר על פי <siglum>".
+
+## 13. The great discourses and the Late Ramesside Letters (Round 10 run 3, 2026-12-21)
+**Read `renderings.md` §15 before the first line** (the keys PE, BA, IP, LR1–LR3; the labels; the names; the key terms;
+the draft formulas and the gates), then the corpus's nearest texts: Neferti (`14-נבואת-נפרתי/annotated-NF.rtl.md`: the
+chaos words, Middle Egyptian of the same age), Merikare (`9-מוסר-למריכרע/annotated-MR.rtl.md`: justice and the king),
+Khakheperreseneb (`15-…/annotated-KP.rtl.md`: the dialogue with the heart) – and for the letters the Late Egyptian of
+the Two Brothers (`4-…/annotated-TB.rtl.md`) and Any (`13-…`) – and the sections of the translators before you in your
+project's `project.md` and in `renderings.md` §15.6.
+- **Before fixing any Hebrew word:** `python3 -I -B egypt_tools.py lexmap <tla id>` and `freq KEY` (your range's commonest
+  lemmas with the corpus's Hebrew); follow the precedent unless you record a reason. Every new recurring word goes to
+  your Proposals.
+- **The discourses** (PE, BA, IP) are Middle Egyptian poetry: parallel members, repeated refrains, dense imagery (the
+  balance, the rudder, the plumb-bob, the river, the boat; the ba; the land turned upside down). Fix each refrain's Hebrew
+  at its first copy after reading every copy (`data` shows identical / similar lines) and copy it byte for byte. A
+  papyrus line is the unit, even where a sentence runs across it.
+- **Echo control:** these texts are famous for their "biblical" sound – the Peasant ↔ the prophets' and Job's social
+  justice (Amos, Isa 1, Job 29), the Ba ↔ Job 3, Qohelet, the Psalms of lament, Ipuwer ↔ Lamentations and (wrongly) the
+  plagues of Exodus. Render the Egyptian; the gates of §15.5 catch the worst; tag every contact in the **הקבלה** bullet.
+- **הערות on its own terms:** maat as the order of the world and the duty of the official (the Peasant's petitions are a
+  lesson in what a magistrate owes), eloquence as the gift that keeps him petitioning (the king prolongs his suffering to
+  hear him); the ba and burial, the West, the fear of a death without a tomb or mourners, suicide; Ipuwer's world turned
+  upside down (the poor rich, the rich poor, the servants masters) and his reproach to the creator.
+- **The letters** (LR1–LR3) are Late Egyptian, real papers of real people at Thebes c. 1080–1070 BCE (the necropolis
+  scribe Dhutmose and his son Butehamun, the general Piankh, the women of their families): plain prose, formulaic
+  openings and closings, many names. Fix the formulas (§15.4) at the first letters and copy them; keep every name in one
+  Hebrew form (list them in your section); the **הערות** say who writes to whom, where (Nubia, Elephantine, Thebes), and
+  what the letter shows of daily life (grain, the sick, the soldiers, the gods' oracles, the secret order to kill two
+  Medjay-policemen in LRL "21"/"34"/"35" (our numbers) – check the transliteration).
+- **The witnesses:** PE – R 8,4 ff. and the pAmherst I fragments (parallel to R), B2 1–90 (parallel to B1's end): give a
+  better reading in the הערות; restore only within `[ ]`, "משוחזר על פי <siglum>".

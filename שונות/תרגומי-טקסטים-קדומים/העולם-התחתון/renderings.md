@@ -243,7 +243,7 @@ Projects **3 Nergal and Ereškigal** (Akkadian, eBL `L/1/6`: the Middle Babyloni
 | The fourteen demons (MB a+26–a+29, b+3–b+9) | fixed by the MB translator **once** for both lists (command / execution) | Transparent names translated as names (*rābiṣu* `רוֹבֵץ` [cognate] – Gilgameš XII, wisdom corpus; *bēl ūri* `בַּעַל־הַגַּג`; *miqit* `מַפָּל`…), opaque ones transliterated (*šarabdû*, *bennu*, *lību*); a note on each at its first occurrence. |
 | Gilgameš (Sum. {d}gilgameš₂, read Bilgames); Enkidu; Ninsun | גִּלְגָּמֶשׁ (plain `גילגמש` afterwards); אֶנְקִידוּ; נִינְסוּן | One name in both languages (Gilgameš corpus); the first note gives the Sumerian reading *Bilgames*. |
 | Inana; Utu; Enki (Emesal Amanki); Enlil (Emesal Mullil); Ereškigala (Emesal Gašan-kigala) | ★ אִינַנָּה; ★ אוּתוּ; אֶנְקִי; אֶנְלִיל; ★ אֶרֶשְׁכִּיגַל | §1. Utu stays `אוּתוּ` in the Sumerian, `שַׁמַשׁ` in XII (each language keeps its god's name; noted). Ningal `נִינְגַּל`, Ninazu `נִינַאזוּ`. |
-| *nam-tar*; *a₂-sag₃*; *{d}udug {d}nergal* | ★ נַמְתָּר; אֲסַכּוּ; רוֹבֵץ נֵרְגַל | XII (`נַמְתָּר לא אֲחָזוֹ, אֲסַכּוּ לא אֲחָזוֹ`; *rābiṣ Nergal* `רוֹבֵץ נֵרְגַל`: the Akkadian translator rendered *udug* by *rābiṣu*; noted). |
+| *nam-tar*; *a₂-sag₃*; *{d}udug {d}nergal* | ★ נַמְתָּר; אַסַג (until 2026-12-22 `אֲסַכּוּ`); רוֹבֵץ נֵרְגַל | XII (`נַמְתָּר לא אֲחָזוֹ, אֲסַכּוּ לא אֲחָזוֹ`; *rābiṣ Nergal* `רוֹבֵץ נֵרְגַל`: the Akkadian translator rendered *udug* by *rābiṣu*; noted). |
 | *anzud* (bird); *ki-sikil-lil₂-la₂* | אַנְזוּד; ★ עַלְמַת־הַמַּשַּׁב | *ki-sikil* `עַלְמָה`, *lil₂* `מַשַּׁב` (laments). [equivalent] ↔ `לִּילִית` (ישעיהו לד:יד) – **`לִילִית` reserved** (§12). |
 | *{ĝiš}ḫa-lu-ub₂* | עֵץ־הַחַלּוּבּ | Temple corpus. |
 | Unug, Kulaba, Eridug, Ekur; *buranun*; *ganzer*; Ĝirsu; *mar-tu*; *ki-en-gi ki-uri* | אוּרוּךְ; כּוּלַבָּה; אֶרִידוּ; אֵכּוּר; פְּרָת; גַּנְזֵר; גִּירְסוּ; ★ מַרְטוּ; ★ שׁוּמֶר וְאַכַּד | Corpora. *mar-tu* = the Amorites: transliterated as in Enmerkar / Agade / EWO (`מַרְטוּ`), the note gives `הָאֱמֹרִי`. `שׁוּמֶר` unvocalized = "guard". |
@@ -326,7 +326,7 @@ Projects **3 Nergal and Ereškigal** (Akkadian, eBL `L/1/6`: the Middle Babyloni
 | *inim-bi nu-mu-de₃-gub* / *inim-bi ba-de₃-gub* (90, 135, 229, 237) | `בדבר הזה לא עמד לצדה` / `בדבר הזה עמד לצדה` (`לצדו` for a man; §11.8; XII 63 `דבר לא ענה לו` for 229 is a different Akkadian: noted) |
 | Gilgameš's instructions 184–198 → Enkidu's breach 206–220 | command / execution as XII 13–27 → 33–47 (copy XII where it renders the Sumerian; §11.1) |
 | the appeal to Enlil 222–229 → to Enki 230–237 (and the Me-Turan copy) | fixed at 222–229 (XII 55–63) |
-| the refrain *nam-tar nu-un-dab₅ a₂-sag₃ nu-un-dab₅ kur-re im-ma-an-dab₅* etc. (226–228 = 234–236) | XII 52–54 letter for letter: `נַמְתָּר לא אֲחָזוֹ, אֲסַכּוּ לא אֲחָזוֹ – הארץ אֲחָזַתְהוּ!` … |
+| the refrain *nam-tar nu-un-dab₅ a₂-sag₃ nu-un-dab₅ kur-re im-ma-an-dab₅* etc. (226–228 = 234–236) | XII 52–54, only the demon's name differs (2026-12-22: the Sumerian `אַסַג`): `נַמְתָּר לא אֲחָזוֹ, אַסַג לא אֲחָזוֹ – הארץ אֲחָזַתְהוּ!` … |
 | the interrogation formula | §11.4 |
 
 ### 11.6 Reserved for projects 3–4 (added to §6; checked by `verify`)
@@ -601,3 +601,5 @@ The project's `6-חלומו-של-דומוזיד/renderings.md` (names, ~60 terms
 
 2026-11-09 harmonization (Round 6 finalization, batch A): Kulaba = `כּוּלַבָּה` (the kings and creation corpora's vocalization; was `כֻּלַּבָּה`): IN 347, 348; GEN U60.5, U60.13 (and the renderings rows, `parallels-index.md`); *gur₃* = `טען` (the creation corpus `טעון`, EA 1, LU 363–366), so that `נשא` stays *tum₂* / *de₆*'s (IN 283, DD project.md 1): IN 371 `חמאה אני נושא` → `חמאה אני טוען`, 372 `חלב אני נושא` → `חלב אני טוען`, DD 166, 193, 228 `עשב אני נושא` → `עשב אני טוען` (and DD renderings §2–§3); DD's proposals are now in `netherworld_tools.py`: RESERVED_KEY['DD'] (`מקוה`, `ערב רב`, `פתר` and its forms, `איילות`), TRAPS_KEY['DD'] (`מָנוּ`, `רֵעַ` / `רֵעִי` / `רֵעוֹ` / `רֵעֲךָ`, `שָׂמִים`, `אֵלָה`), and 38 DD FORMULAS (the dream / interpretation images 27–40 = 44–68 = 255–260, the seizure ×3, the prayer ×3 and its granting); `verify DD` strips the source's brackets before the formulas (the later copies are broken).
 2026-11-15 harmonization (after Round 8) (`../reports/round-8/harmonization-batch-B.md`): Erra I 148 *nakāru* D `שיניתי` → `הֵמַרְתִּי` (as Gilgameš and Enūma eliš; `שִׁנָּה` is *šanû*'s): the annotated line, §12.6's fixed line and the flood references' copy.
+
+**2026-12-22 harmonization (after Round 10):** GEN's *a₂-sag₃* is the Sumerian `אַסַג` (Lugal-e, Šulgi, the proverbs), no longer the Akkadian `אֲסַכּוּ`: GEN 226, 234, MT.A14, MT.A23; *šem₃* `תוף־השֶׁם`, vocalized: IN 35, 177, 317.

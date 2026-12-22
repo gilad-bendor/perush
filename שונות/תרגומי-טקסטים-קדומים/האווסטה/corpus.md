@@ -14,6 +14,15 @@
 | `2-יסנה-הפטנגהאיתי/` | YH | **The Yasna Haptaŋhāiti** ("the worship in seven chapters"), Y 35.2–41.6: the oldest Iranian liturgy in rhythmic prose, in the Gāthic dialect, to Ahura Mazdā, the fire, the waters, the earth and the souls | 112 | CAB |
 | `3-ארבע-התפילות/` | PR | **The four holy prayers**: Ahuna Vairya (Y 27.13), Ašəm Vohū (27.14), Yeŋ́hē hātąm (27.15), Airiiə̄mā išiiō (54.1) | 12 | TITUS (Geldner) for 27.13–15; CAB for 54.1 |
 
+| `4-פתיחת-הטקס/` | Y0–Y8 | **The Yasna as recited, 1: the opening** – the lords of time and the gods announced, invited, served; the communion | 661 | avesta.org (Peterson after Geldner, CC BY 4.0), TITUS as control |
+| `5-מזמור-ההאומה/` | Y9–Y11 | **2: the Hōm Yašt** – Haoma's hymn | 527 | the same |
+| `6-ההצהרה-והפירושים/` | Y12–Y27 | **3: the creed, the month, the commentaries on the prayers, the pressing** | 710 | the same |
+| `7-סיום-הטקס/` | Y42, Y52, Y55–Y72, FR | **4: after the Gāthās** – Sraoša, the house, the fire, the waters, the close; the frame lines around the Old Avestan texts | 1,156 | the same |
+
+**With projects 4–7 (Round 10 run 7, 2026-12-22) the whole Yasna, Y 0–72, is translated.** Its order: Y 0–27 (4, 5, 6; the
+prayers 27.13–15 in 3) – Y 28–34 (1) – Y 35–41 (2) – Y 42 (7) – Y 43–51 (1) – Y 52 (7) – Y 53 (1) – Y 54 (3, FR) – Y 55–72 (7).
+What Geldner prints is translated every time it recurs; what he abbreviates is pointed to (`renderings.md` §13.0).
+
 **Reading order:** the Ahuna Vairya and the Ašəm Vohū stand before the Gāthās in the Yasna (Y 27.13–14), the
 Ahunavaitī is named after the Ahuna Vairya, and the Airiiə̄mā išiiō closes the Gāthic part (Y 54). The liturgy's own
 order: Y 27.13–15 – Y 28–34 – Y 35–41 (the YH, between the first and the second Gāthā) – Y 43–51 – Y 53 – Y 54.1.
@@ -38,4 +47,7 @@ in CAB's "corpus without repetitions": they come from TITUS (Geldner's text with
 lines c–e, its a–b being the Young Avestan formula before the prayer).
 
 ## Status
+**Projects 4–7** (Round 10 run 7): three translators, three independent reviewers (164 lines changed), a consistency pass (71).
+**Not yet done:** the check of the Old Avestan lines against CAB on a VM where CAB answers (`convert`, then `verify`).
+
 See each `project.md`. Round 7 run 2: drafted by one translator, part by part (one agent at a time: the run's share).

@@ -20,3 +20,9 @@
 - **2026-11-09 (Round 7 run 2):** `avest028.htm` – the TITUS Avestan corpus, Yasna 27 (Geldner's text, Humbach 1991's
   line division): https://titus.fkidg1.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest028.htm (one page per
   chapter, `avest<NNN>.htm`). The base of the prayers Y 27.13–15 (`../../האווסטה/`). Local only.
+
+- **2026-12-22 (Round 10 run 7):** `avest/avest001.htm` … `avest073.htm` – the whole Yasna (page = chapter + 1), from the
+  **main host**, which answers again: https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest<NNN>.htm (the mirror
+  `titus.fkidg1…` does not). Geldner 1886–96, "preliminary edition", with TITUS's own arrangement in sense and verse lines;
+  small type = what Geldner abbreviates, written out; Y 9 carries a Pahlavi and a Sanskrit version (span classes `cept…`,
+  `iip…`, `iit…`; Avestan is `iija…` / `iiaa…`, rubrics `iipzc12`). The control of `../Avesta-org/yasna.tsv`. Local only.

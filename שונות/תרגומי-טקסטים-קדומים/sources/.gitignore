@@ -101,6 +101,11 @@ VedaWeb/*.tei
 VedaWeb/*--translations.tsv
 TITUS/*
 !TITUS/README.md
+# avesta.org (CC BY 4.0, Round 10 run 7): the tables made from it are committed, the PDF and its text are not
+Avesta-org/*
+!Avesta-org/README.md
+!Avesta-org/yasna.tsv
+!Avesta-org/yasna-variants.tsv
 GRETIL/*
 !GRETIL/README.md
 !GRETIL/sa_kathopaniSad.xml
@@ -115,6 +120,7 @@ GRETIL/*
 !GRETIL/sa_taittirIyopaniSad-zaMkarabhASya.xml
 !GRETIL/sa_zvetAzvataropaniSad.xml
 !GRETIL/sa_zvetAzvataropaniSad-alt.xml
+!GRETIL/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml
 !GRETIL/gretil_*.tsv
 DCS/conllu/
 CAB/*

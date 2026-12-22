@@ -123,8 +123,8 @@
 
 ### 34.8a
 `tāiš. zī. nā̊. š́iiaōϑanāiš. biieṇtē. yaēšū. as. pairī. pourubiiō. iϑiiejō.`
-> כי במעשים אלה מפחידים אותנו, אשר בהם אבדון לרבים,
-- **פירוק:** `tāiš` – instr. pl. ("אלה"); `zī` – ("כי"); `nā̊` – acc. ("אותנו"); `š́iiaōϑanāiš` – instr. pl. ("במעשים"); `biieṇtē` – bī- "להפחיד", pres. mid. 3pl. ("מפחידים"); `yaēšū` – loc. pl. ("אשר בהם"); `as` – ah-, impf. 3sg. ("–"); `pairī` – ("–"); `pourubiiō` – pouru- "רבים", dat. pl. ("לרבים"); `iϑiiejō` – iϑiiejah- "אבדון, סכנה", nom. ("אבדון").
+> כי במעשים אלה מפחידים אותנו, אשר בהם סכנה לרבים,
+- **פירוק:** `tāiš` – instr. pl. ("אלה"); `zī` – ("כי"); `nā̊` – acc. ("אותנו"); `š́iiaōϑanāiš` – instr. pl. ("במעשים"); `biieṇtē` – bī- "להפחיד", pres. mid. 3pl. ("מפחידים"); `yaēšū` – loc. pl. ("אשר בהם"); `as` – ah-, impf. 3sg. ("–"); `pairī` – ("–"); `pourubiiō` – pouru- "רבים", dat. pl. ("לרבים"); `iϑiiejō` – iϑiiejah- "סכנה, אבדון", nom. ("סכנה").
 
 ### 34.8b
 `hiiat̰. as. aōjiiā̊. nāidiiā̊ŋhəm. ϑβahiiā. mazdā. ąstā. uruuātahiiā.`

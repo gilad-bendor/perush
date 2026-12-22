@@ -203,7 +203,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 - *ambašši-* "burnt offering" (Hurrian) = `שְׂרֵפָה?` (GI 6:46, 6:56): `עֹלָה` (Lev 1) is kept out of the line.
 - *patalḫa-* = `כֶּבֶל־רַגְלַיִם` (SI, HPM "Fußfessel"; KU 207 aligned).
 - **Homonyms, not splits:** *kuwaš(š)-* "kiss" `נשק` (LA 1:47, UL 3.1:131) / *kuwašk-* iterative of *kuen-* "strike" `תקף` (SI 4:5, LI 1:61).
-- **Splits kept by sense:** *šamnai-* `עִצֵּב` "fashion" (GI) / `הִצִּיב` "set up" (HE 23:2, UL 3.1:179, 207); *weya-* `בכה` (SI) / `צעק` (KU 146); *maniyaḫḫ-* `ניהל` "govern" (SI) / `הפקיד` "entrust" (UL); *ninink-* `עורר` animals (LA) / `הניע` objects (UL); *nanna-* `דחק` (SI) / `העביר?` (KU 277, of a word); *ḫink-* `קדו` (LI) / *aruwai-* `השתחווה` (MU); *išḫiya-* `כרך` "bind" (SG) / the Laws' `חייב`; GI keeps the Akkadian epic's Hebrew where the Hittite has its word: GURUŠ `עֶלֶם` (as *eṭlu*; HE, AP `בחור`), DANNA `בֵּרוּ` (as *bēru*; HLPT, HE `פרסאות`), *ara-* `רֵעַ` (the Laws `חבר`); *epp-* `תפס` even in the calque "seized the road" (GI 1:196); *šakuwai-* `צופה`.
+- **Splits kept by sense:** *šamnai-* `עִצֵּב` "fashion" (GI) / `הִצִּיב` "set up" (HE 23:2, UL 3.1:179, 207); *weya-* `בכה` (SI) / `צעק` (KU 146); *maniyaḫḫ-* `ניהל` "govern" (SI) / `הפקיד` "entrust" (UL); *ninink-* `עורר` animals (LA) / `הניע` objects (UL); *nanna-* `דחק` (SI) / `העביר?` (KU 277, of a word; 2026-12-22: `הרחיק?`); *ḫink-* `קדו` (LI) / *aruwai-* `השתחווה` (MU); *išḫiya-* `כרך` "bind" (SG) / the Laws' `חייב`; GI keeps the Akkadian epic's Hebrew where the Hittite has its word: GURUŠ `עֶלֶם` (as *eṭlu*; HE, AP `בחור`), DANNA `בֵּרוּ` (as *bēru*; HLPT, HE `פרסאות`), *ara-* `רֵעַ` (the Laws `חבר`); *epp-* `תפס` even in the calque "seized the road" (GI 1:196); *šakuwai-* `צופה`.
 
 ## H2. Names (machine-read; the myth texts only)
 | Source (regex) | Hebrew | ★ | Note |
@@ -213,7 +213,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `\{d\}anu\b\|\{d\}anu[šnw]\|\{d\}anim\b` | `אָנוּ` | ★ | Anu |
 | `\{d\}alal` | `אֲלַלוּ` | | |
 | `ta[šs]miš\|da[šs]miš\|\{d\}tašmit` | `תַּשְׁמִישׁוּ` | ★ | |
-| `\{d\}ištar\|\{d\}gašan(?!\.)` | `אִשְׁתַּר` | | |
+| `\{d\}ištar(?!-li)\|\{d\}gašan(?!\.)` | `אִשְׁתַּר` | | |
 | `ḫe[bp]a[td]` | `חֶבַּת` | | (translator 2: was `ḫe[bp]at\|ḫe[bp]add`, which missed *ḫepadun*, UL 3.1:35) |
 | `\{d\}ninatt` | `נִינַתָּה` | | |
 | `\{d\}kul[il]?[td]d?a` | `קוּלִיתָּה` | | |
@@ -228,7 +228,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `\{d\}nin\.tu\|ḫannaḫann` | `חַנַּחַנָּה` | | |
 | `ka[m]+a?rušep` | `קַמְרוּשֶׁפָּה` | | |
 | `telipin` | `תֶּלִיפִּינוּ` | | |
-| `(?:taknaš\|takna-aš\|ták-na-aš) \{d\}utu` | `אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה` | | the Sun-goddess of the Earth (Allani); the law row's Sun-god skips her (2026-10-30) |
+| `(?:taknaš\|taknāš\|takna-aš\|ták-na-aš) \{d\}utu` | `אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה` | | the Sun-goddess of the Earth (Allani); the law row's Sun-god skips her (2026-10-30) |
 | `\{d\}30\b` | `אֵל הַיָּרֵחַ` | | the Moon-god |
 | `\{d\}a\.ab\.ba\|\{d\}arun` | `אֵל הַיָּם` | | the Sea |
 | `\{d\}ellel\|\{d\}ellil\|\{d\}en\.líl\|\{d\}elall` | `אֶנְלִיל` | | |
@@ -241,7 +241,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `kiškilušš` | `כִּישְׁכִּילוּשָּׁה` | | |
 | `ziggaratt` | `זִיגָּרָתָּה` | | |
 | `\{m\}appu` | `אַפּוּ` | ★ | Appu |
-| `\{uru\}kumm` | `קוּמֶּה` | ★ | Kumme |
+| `\{uru\}kumm(?!an)` | `קוּמֶּה` | ★ | Kumme (not Kummanni: `(?!an)`, 2026-12-21) |
 | `\{m\}k[ie]ll` | `קֶלָּה` | | Kella (IL) |
 | `taḫpuril` | `תַּחְפּוּרִילִי` | | |
 | `zaliyan\|zalin[uū]` | `זַלִיַנוּ` | | Zaliyanu / Zalinu |
@@ -269,7 +269,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `\{m\}purr` | `פּוּרָּה` | ★ | Purra, the captive (SR; unvocalized "fruitful") |
 | `\{uru\}epl` | `אֶבְּלָה` | ★ | Ebla (SR; unvocalized "her mourning"; the gentilic *eplumena-* `בני אֶבְּלָה`) |
 | `\{uru\}iki(?:n)?kal` | `אִיקִינְקַלִּישׁ` | | Ikinkališ (SR 19.1.1, 19.2.1, 19.15.3, 19.17.1) |
-| `\{m\}pazz` | `פַּזַּנִיקַרִּי` | | Pazzanikarri, Zazalla's father (SR 15.13.3) |
+| `\{m\}pazzan` | `פַּזַּנִיקַרִּי` | | Pazzanikarri, Zazalla's father (SR 15.13.3) |
 | `\{uru\}lul+uw` | `לוּלּוּוָה` | | Lulluwa (SR 10.1.1, 10.3.3) |
 | `zalpuw` | `זַלְפָּה` | ★ | Zalpuwa, the Old Hittite form of Zalpa (ZA 1.4; translator 4: the law row `zalpa` misses it) |
 | `\{uru\}kan[ie]š` | `קָנֵשׁ` | | Kaneš = Neša (ZA 1.1, 2.7; translator 4) |
@@ -316,7 +316,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `\{d\}\]?ullu(?!ku\|ik\|-ku)` | `אוּלּוּ` | | Ullu, the Hurrian name of the flood hero (= Ūta-napišti; GI) |
 | `uršanab` | `אוּרְשַׁנַבִּי` | | Ur-šanabi (GI) |
 | `zidur` | `שִׁידוּרִי` | | Šiduri (GI; the Gilgameš corpus's form) |
-| `šanḫat` | `שַׁמְחַת` | ★ | Šamḫat, spelled Šanḫatu (GI; the Gilgameš corpus's form; unvocalized "joy of") |
+| `\{f\}šanḫat\|šanḫatu` | `שַׁמְחַת` | ★ | Šamḫat, spelled Šanḫatu (GI; the Gilgameš corpus's form; unvocalized "joy of") |
 | `šangaš` | `שַׁנְגַּשׁוּ` | | Šangašu (GI) |
 | `\{m\}ipizz` | `אִיפִּיזִּי` | | (GI) |
 | `\{uru\}itl` | `אִיתְלָה` | | Itla (GI) |
@@ -337,7 +337,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `(?<![א-ת])ו?(?:שבת\|ישבות\|וישבות\|שבתון)(?![א-ת])` | NEVER | Gen 2:2 (`לשבת` "to sit" is allowed: the prefix class here is `ו` only) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:דרור\|יובל\|היובל\|שמיטה\|שמטה)(?![א-ת])` | NEVER | Lev 25:10, Deut 15 (*parā tarnumar* = `שחרור`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:צדיק\|צדיקים\|הצדיק\|צדק\|צדקה)(?![א-ת])` | NEVER | Gen 18:23–25 (Appu's "Right" = `ישר`) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תבה\|תיבה\|תבת\|גמא\|זפת\|יאור\|היאור\|חמר)(?![א-ת])` | NEVER | Exod 2:3 (Zalpa's containers `ארגזים`, fat `שומן`) |
+| `(?<![א-ת])(?!כתבה(?![א-ת]))ו?(?:ש\|כש)?[בלהמכ]?(?:תבה\|תיבה\|תבת\|גמא\|זפת\|יאור\|היאור\|חמר)(?![א-ת])` | NEVER | Exod 2:3 (Zalpa's containers `ארגזים`, fat `שומן`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:קנה שמים\|קונה שמים\|קנה ארץ\|קונה ארץ\|קונה)(?![א-ת])` | NEVER | Gen 14:19, 22 (the name `אֶלְקוּנִירְשָׁא` is transliterated; its meaning is the note's) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:אשרה\|האשרה\|אשרת\|אשרות\|אשרים)(?![א-ת])` | NEVER | Asherah (Ašertu = `אַשֶּׁרְתּוּ`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:בעל\|הבעל\|בעלה\|בעלך\|בעלי\|בעלים\|בעלו)(?![א-ת])` | NEVER | Baal (the Storm-god = `אל הסערה`; a husband = `איש`) |
@@ -353,7 +353,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נחש\|נחשים\|ניחש)(?![א-ת])` | `muš\|illuyank\|illiyank\|elliyank\|illiunk\|ḫedamm\|schlange` | `נחש` only for MUŠ / *illuyanka-* (the dossier's comparison word) |
 | `(?<![א-ת])(?!לגבור(?![א-ת]))ו?(?:ש\|כש)?[בלהמכ]?(?:גבור\|גיבור\|גבורים\|גיבורים\|גבורה\|גבורת)(?![א-ת])` | `(?<!ḫ)ur\.sag\|ḫaštal\|qarrad\|qarrād\|held` | `גבור` only for UR.SAG / *ḫaštali-* (Gen 6:4) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ערום\|עירום\|ערומה\|עירומה\|ערומים\|עירומים\|עירמה)(?![א-ת])` | `nekum\|nackt` | `ערום` only for *nekumant-* (Gen 2:25, 3:7) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מגדל\|מגדלו\|מגדלים)(?![א-ת])` | `an\.za\.gàr\|an\.za\.gar` | `מגדל` only for AN.ZA.GÀR "tower" (SR's tower parable ↔ Gen 11:4; Ullikummi is a stone, not a tower). Made a gate 2026-10-30 (translator 3) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מגדל\|מגדלו\|מגדלים)(?![א-ת])` | `an\.za\.gàr\|an\.za\.gar\|šallanu\|šal-la-nu` | `מגדל` only for AN.ZA.GÀR "tower" (SR's tower parable ↔ Gen 11:4; Ullikummi is a stone, not a tower). Made a gate 2026-10-30 (translator 3) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:בריח\|בריחים\|הבריח)(?![א-ת])` | `ḫattal\|riegel` | `בריח` only for *ḫattalu-* "bolt" (the rituals' word; Isa 27:1 `נָחָשׁ בָּרִחַ` stays the apparatus's) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:קנה\|קונה\|קנו\|קניתי\|יקנה)(?![א-ת])` | `wašš\|šám\|kauf\|\bgi\b\|{giš}gi\b` | `קנה` only for "buy" (Gen 14:19: never for Elkunirša) |
 
@@ -374,7 +374,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | Unvocalized (regex on the raw line) | Condition (regex on the licence text) | Why |
 |---|---|---|
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:תשמישו)(?![֑-ׇא-ת])` | `.` | Tašmišu `תַּשְׁמִישׁוּ` ("his use") |
-| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:קומה)(?![֑-ׇא-ת])` | `kumm` | Kumme `קוּמֶּה` ("height") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:קומה)(?![֑-ׇא-ת])` | `kumm(?!an)` | Kumme `קוּמֶּה` ("height") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אפו)(?![֑-ׇא-ת])` | `appu` | Appu `אַפּוּ` ("his nose / anger") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אשרתו)(?![֑-ׇא-ת])` | `.` | Ašertu `אַשֶּׁרְתּוּ` |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אנו)(?![֑-ׇא-ת])` | `\{d\}anu\|\{d\}anim` | Anu `אָנוּ` ("we") |
@@ -409,3 +409,5 @@ Applied to the dossier on 2026-11-02 (the Round 5 finalization); no revision pen
 | SR 10.1.2 | ok | `[…] אַל טובה, אַל` |
 | HE 25:17 | ok | `"ואת הארץ – הכֹּפֶר מחזיק.` |
 | HE 25:16 | err | `[…] הכופר […]` |
+
+**2026-12-22 harmonization (after Round 10):** *ḫaliḫla-* `כרע` (was `השתחווה`, *aruwai-*'s; the prayers): HE 2:2, 8:36; *aruwai-* `השתחווה` (was `קד`, the middle *ḫink-*'s): SR 15.12.1, ZA 5.4; *nanna-* `הרחיק?` (was `העביר?`; the rituals): KU 277 (SI 2:56, 2:89 keep `דוחק?`: "drive in", with *anda*); *kariyašḫa-* `*התחשבות*` (was `*חנינה*`; the prayers): UL 2:101.

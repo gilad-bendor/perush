@@ -1,0 +1,84 @@
+{
+"kind": "GEBET",
+"cth": "CTH 378.5",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 378.5 (TX 2015-01-05, TRde 2015-01-05)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]-yay[a- ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ ... ] x [ ... ] [ ... ]-x-x [ ... ] [ ... ]-x-ya-y[a- ... ] ==="
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... DU]B-1{KAM} QATI",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"[ ... DU]B?-1{KAM} QA-TI"
+]
+],
+"tr": "[ ... ] erste [Taf]el, beendet.",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 2'",
+"hl": "",
+"master": "ŠA {m}murši[li ... DINGIR]{MEŠ}-aš arkūwa[r ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"ŠA {m}mur -ši-[li ...] [ ... DINGIR?]{MEŠ}-aš ar-ku-u-wa-a[r ...]"
+]
+],
+"tr": "Des Murši[li ... den Gött]ern eine Falldarlegu[ng ... ]:",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ ... LU]GAL kuwapi karū [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"6'",
+"[ ... LU]GAL ku-wa-pí ka-ru-⸢ú⸣ [ ... ]"
+]
+],
+"tr": "Als [der Kö]nig damals [ ... ].",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

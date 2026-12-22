@@ -66,3 +66,11 @@ Lands (83), 7525 Sargon the Lion (40: obv. 18 + a two-witness score of 22 compos
 A (41) / B (38), 7255 Narām-Sîn and the Lord of Apišal (71), 1539 Erra and Narām-Sîn (72), 1552 the Zimrī-Lîm Epic (162),
 1551 the Song of Bazi (64), 1597 the Gulkišar epic (95). © HUJI: git-ignored; html/md restored by `sources_sync.py`
 (built-in rule), `base.tsv` by its recipe (regenerate). SEAL's lemmas have slips (the translators listed ≈ 20).
+
+### Added 2026-12-22 (Round 10 run 5: `הימנונות-ותפילות-אכדיים/`)
+Same layout, `<Text>--node-<N>/` with `node-<N>.html`, `node-<N>.md`, `base.tsv` (entries): 7493 Agušaya A (277), 7494
+Agušaya B (140), 7495 Ammī-ditāna's hymn (60), 7498 the Louvre hymn (198), 1808 a man and his god (68), 1813 Ištar Baghdad
+(92), 1829 Anuna, PBS 1/1 2 (156), 1814 Marduk, CT 44 21 and the late copies (205; made with `--lead b`), 1815 Mama (55, two
+witnesses), 7511 Papulegara (123), 7521 Hammurabi, CT 21 40–42 (67, bilingual), 26600 YOS 11 22 (66), 26977 YOS 11 23 (142,
+three witnesses, no English), 7523 Hammurabi, UET 1 146 // VS 24 41 (kept, not translated). © HUJI: git-ignored; html / md by
+`sources_sync.py`, `base.tsv` by its recipe. The lemmas slip in ≈ 80 places (listed in the five `project.md` files).

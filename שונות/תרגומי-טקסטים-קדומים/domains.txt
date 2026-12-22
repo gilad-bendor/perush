@@ -96,3 +96,6 @@ www.famsi.org
 # ETCSL's live site (optional; the OTA zip on llds has the same files).
 etcsl.orinst.ox.ac.uk
 totenbuch.awk.nrw.de
+# Added 2026-12-22 (Round 10 run 7, the Young Avestan Yasna): avesta.org (the base, CC BY 4.0); TITUS's main host (the control).
+www.avesta.org
+titus.uni-frankfurt.de

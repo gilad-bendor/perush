@@ -1,0 +1,1040 @@
+{
+"kind": "GEBET",
+"cth": "CTH 379",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 379 (TX 2015-08-29, TRde 2015-03-18)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+},
+{
+"id": "§ 6'",
+"title": "§ 6'",
+"hl": ""
+},
+{
+"id": "§ 7'",
+"title": "§ 7'",
+"hl": ""
+},
+{
+"id": "§ 8''",
+"title": "§ 8''",
+"hl": ""
+},
+{
+"id": "§ 9''",
+"title": "§ 9''",
+"hl": ""
+},
+{
+"id": "§ 10''",
+"title": "§ 10''",
+"hl": ""
+},
+{
+"id": "§ 11'''",
+"title": "§ 11'''",
+"hl": ""
+},
+{
+"id": "§ 12'''",
+"title": "§ 12'''",
+"hl": ""
+},
+{
+"id": "§ 13'''",
+"title": "§ 13'''",
+"hl": ""
+},
+{
+"id": "§ 14'''",
+"title": "§ 14'''",
+"hl": ""
+},
+{
+"id": "§ 15''''",
+"title": "§ 15''''",
+"hl": ""
+},
+{
+"id": "§ 16''''",
+"title": "§ 16''''",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[…-i]š {d}U[TU … {URU}arin]na {d}mezzulla[š … ] {d}IM {URU}ḫatti [ … {URU}zippa]lanta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 1'",
+"[…-i]š? ⸢{d}⸣U[TU … ] [ … {URU}a-ri-in]-na {d}me-⸢ez-zu-ul-la⸣-[aš] [ … ] ⸢{d}⸣IM {URU}ḫa-at-ti [ _ _ {URU}zi-ip-pa]-la-an-ta ¬¬¬"
+]
+],
+"tr": "[ ... ] Son[nengott des Himmels, Sonnengöttin von Arin]na, Mezzulla[, Zinduḫiya,] Wettergott von Ḫatti, [Wettergott von Zippa]lanta,1",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ] {d}šeriš {d}ḫurriš […]-iš {d}IM{ḪI.A} ḫūmanteš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 5'",
+"[ … ] ⸢{d}⸣še-ri-iš {d}ḫur-ri-iš [ … ]-x-iš {d}IM{ḪI.A} ḫu-u-ma-an-te-eš ¬¬¬"
+]
+],
+"tr": "[ ... ] Šeri, Ḫurri, [ ... ], alle Wettergötter,",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … ]-ēš {d}ḫepat {URU}kummanni [ … ḫūm]anteš {d}ḫalkiš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 7'",
+"[ … ]-e-eš {d}ḫe-pát {URU}kum-ma-an-ni [ … ḫu-u-ma]-an-te-eš {d}ḫal-ki-iš ¬¬¬"
+]
+],
+"tr": "[ ... ], Ḫebat von Kummanni, [al]le [Ḫebat-Gottheiten,] Ḫalki,",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ …-{Ḫ]}I.A ḫūmanteš [ … ] {d}ḫepat LUGAL{ḪI.A} ḫūmanteš",
+"words": [],
+"mss": [
+[
+"A1 + 3",
+"Vs. I 9'",
+"[ …{Ḫ]}I.⸢A⸣ ḫu-u-ma-an-te-eš [ … ]x [ … ] ⸢{d}⸣ḫé-pát LUGAL{ḪI.A} ḫu-u-ma-an-te-eš ¬¬¬"
+]
+],
+"tr": "alle [ ... ], [ ... ], Ḫebat, alle Könige,2",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 5'",
+"hl": "",
+"master": "[{d}LA]MMA {d}[LAMMA {URU}ḫat]ti {d}LAMMA{MEŠ} ḫūmanteš {d}IŠTAR {d}[IŠTAR ŠA] {d}UTU-ŠI {d}IŠTAR {URU}šamūḫa {d}IŠTAR{ḪI.A} ḫ[ūmanteš] {d}telipinuš {d}telipi{ḪI.A} ḫ[ūma]nteš {d}ZABABA {d}ZABABA{ḪI.A} ḫ[ūma]nteš",
+"words": [],
+"mss": [
+[
+"A1 + 3",
+"Vs. I 11'/2'",
+"[{d}LA]MMA ⸢{d}⸣[LAMMA {URU}ḫa-at]-ti {d}LAMMA{MEŠ} ḫu-u-ma-an-te-eš ⸢{d}⸣IŠTAR ⸢{d}⸣[IŠTAR ŠA] ⸢{d}⸣UTU-ŠI {d}IŠTAR {URU}ša-mu-u-ḫa {d}IŠTAR{ḪI.A} ḫ[u-u-ma-an-te-eš] {d}te-li-pí-nu-uš {d}te-li-pí{ḪI.⸢}A⸣ ḫ[u-u-ma-a]n-⸢te⸣-eš {d}za-ba4-ba4 {d}za-ba4-ba4 {ḪI.A} ḫ[u-u-ma-a]n-⸢te⸣-eš¬¬¬"
+]
+],
+"tr": "[Schu]tzgott, [Schutz]gott [von Ḫat]ti, alle Schutzgottheiten, Ištar, [Ištar des Feldes]3 der Majestät, Ištar von Šamuḫa, a[lle] Ištar-Gottheiten, Telipinu, a[ll]e Telipi-Gottheiten, Zababa, a[ll]e Zababa-Gottheiten,",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 6'",
+"hl": "",
+"master": "taknaš {d}UTU-uš {d}lelwaniš {d}pirwaš {d}AMAR.UT[U] {d}iyarriš {d}ḫašammeli[š] {d}gulšuš {d}MAḪ{ḪI.A} DINGIR{MEŠ} LÚ{MEŠ} tuliyaš ḫūmanteš DINGIR{MEŠ} MUNUS{MEŠ} tuli[y]aš ḫūmanteš tuliyaš AŠRU AŠAR DINI DINGIR{MEŠ} kwe[dani] pe[di t]u[l]iya [t]iškanzi",
+"words": [],
+"mss": [
+[
+"A1 + 3",
+"Vs. I 16'/7'",
+"ták-na-aš {d}UTU-uš {d}l[e]-⸢el⸣-wa-ni-⸢iš⸣ {d}pí-ir-wa-aš {d}AMAR.UT[U] {d}i-ya-ar-⸢ri-iš⸣ {d}ḫa-ša-am-me-li-i[š] {d}gul-šu-uš {d}⸢MAḪ{ḪI.A}⸣ DINGIR{MEŠ} LÚ{MEŠ} tu!1-li-ya-aš ḫu-u-ma-an-te-eš DINGIR{MEŠ} MUNUS{MEŠ} tu!2-li-[y]a-aš ḫu-u-ma-an-te-eš tu-li-ya-aš AŠ-RU ⸢A⸣-ŠAR DI-NI DINGIR{MEŠ} ku-e-[da-ni] ⸢pé⸣-[di t]u-[l]i-ya [t]i-iš-kán-zi ¬¬¬"
+]
+],
+"tr": "Sonnengöttin der Erde, Lelwani, Pirwa, Mardu[k], Iyarri, Ḫašammeli, Schicksals- und Muttergöttinnen, alle männlichen Götter der Versammlung, alle weiblichen Göttinnen der Versam[m]lung, Ort der Versammlung, Ort des Gerichts, der O[rt], an wel[chem] die Götter (gerade)4 zur [V]er[sam]mlung (zusammen)[t]reten.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ …] āššu EME-a[n …] and[a …]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 23'",
+"[ … ] ⸢a-aš-šu⸣ EME-a[n] [ … ] an-d[a …] […] x […]"
+]
+],
+"tr": "[ ... ] gut die Zung[e ... ] dri[nnen ... ].",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 1''",
+"[ … ]-x"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … š]ēr [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 2''",
+"[ … š]e-er [ … ]"
+]
+],
+"tr": "[ ... o]ben [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … ]-andani [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 3''",
+"[ … ]-an-da-ni [ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … ]-ya [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 4''",
+"[ … ]-x-⸢ya⸣ [ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … LÚ{M]}EŠ DINGIR{MEŠ} MUNUS{MEŠ} [ …]-atten",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 5''",
+"[ … LÚ{M]}EŠ DINGIR{MEŠ} MUNUS{MEŠ} [ …]-x-at-⸢tén⸣"
+]
+],
+"tr": "[... (ihr) männlich]en [Götter] (und) weiblichen Götter [ ... -]t!",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … ]-atten",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 7''",
+"[ … ]-x-at-tén"
+]
+],
+"tr": "[ ... -]t!",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … ]-ešten",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 8''",
+"[ …]-x-eš-tén"
+]
+],
+"tr": "[ ... -]t!",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … ]-liyan [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 9''",
+"[ …]-x-li-⸢ya-an⸣ [ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 13''",
+"[ … ] x x x"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 7'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 14''",
+"[ … ] x x x"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 8''",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 1'",
+"x-[…]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 8''",
+"hl": "",
+"master": "nu [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 2'",
+"nu x-[ … ]"
+]
+],
+"tr": "Und [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 8''",
+"hl": "",
+"master": "[ … ] ar[a- … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 3'",
+"[ … ] a-r[a- … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 8''",
+"hl": "",
+"master": "[ … ] i-[ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 4'",
+"[ … ] ⸢i⸣-[ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 8''",
+"hl": "",
+"master": "[ … ] u-[ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 5'",
+"[ … ] ⸢ú?⸣-[ … ] x [ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 8''",
+"hl": "",
+"master": "unuwa-[ ... {UR]}Umizri t[uppi … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 6'",
+"u-nu-wa-x-[ _ _ _ {UR]}Umi-iz-⸢ri⸣ t[up-pí? … ] ¬¬¬"
+]
+],
+"tr": "[ ... ] T[afel des Landes] Ägypten.",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 9''",
+"hl": "",
+"master": "ed[ani=ma=k]an ANA ṬUPPI me[miyan] amm[uk a]nda UL kwink[i] teḫḫ[u]n",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 7'",
+"e-d[a-ni-ma-k]án A-NA ṬUP-PÍ me-[mi-ya-an] am-m[u-uk a]n-da Ú-UL ku-in-k[i] te-eḫ-ḫ[u-u]n"
+]
+],
+"tr": "Je[ner] Tafel [aber] fügte IC[H5] nicht irgendei[n] Wo[rt h]inzu.",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 9''",
+"hl": "",
+"master": "arḫa=ya=kan UL [ … ] daḫḫ[u]n",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 9'",
+"ar-ḫa-ya-kán Ú-UL [ … ] da-aḫ-ḫ[u-u]n"
+]
+],
+"tr": "Auch fort nah[m] ich nicht [irgendeines].",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 9''",
+"hl": "",
+"master": "DINGIR{MEŠ} EN{MEŠ}-YA uškette[n]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 10'",
+"DINGIR{MEŠ} EN{MEŠ}-YA3 uš-ket9-te-e[n]"
+]
+],
+"tr": "Götter, meine Herren, schau[t]!",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 9''",
+"hl": "",
+"master": "UL [š]aggaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 11'",
+"Ú-UL [š]a-⸢ag⸣-ga-aḫ-ḫi"
+]
+],
+"tr": "Ich [w]eiß nicht,",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 9''",
+"hl": "",
+"master": "karū[=ma] kwiēš LUGAL{MEŠ} ešer",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 11'",
+"ka-ru-ú-[ma] ku-i-⸢e⸣-[e]š LUGAL{MEŠ} e-šer"
+]
+],
+"tr": "‒ welche Könige früher [aber] (da) waren ‒",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 9''",
+"hl": "",
+"master": "nu=kan mā[n] apiya kwiški anda dai[š]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 12'",
+"nu-kán ma-⸢a⸣-[an] a-pí-⸢ia⸣ ku-iš-ki an-da da-i[š]"
+]
+],
+"tr": "o[b] irgendeiner (von ihnen) dort (ein Wort) hinzugefüg[t]",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 9''",
+"hl": "",
+"master": "našm(a)=[a]n4=[k]an arḫa dāš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 14'",
+"na-aš-ma-[a]n-[k]án ar-ḫa da-a-aš"
+]
+],
+"tr": "oder [e]s weggenommen hat.6",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 9''",
+"hl": "",
+"master": "ammuk=ma UL kwitki šagg[aḫḫi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 15'",
+"am-mu-⸢uk-ma⸣ Ú-UL ku!-it-ki ⸢ša-ag⸣-g[a-aḫ-ḫi]"
+]
+],
+"tr": "Ich aber we[iß] nichts.",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 9''",
+"hl": "",
+"master": "memiyann=a=kan EGIR-anda arḫa UL ištamaššan ḫarmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 16'",
+"me-mi-ya-an-na-kán EGIR-an-da ⸢ar!-ḫa⸣ Ú-UL iš-ta-ma-aš-ša-⸢an⸣ ḫar-mi ¬¬¬"
+]
+],
+"tr": "Auch ein Wort (darüber) habe ich hinterher nicht vernommen.",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 10''",
+"hl": "",
+"master": "nu=nnaš IŠTU {d}IM-ya kwiē[š] ZAG{ḪI.A} tiyanteš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 18'",
+"nu-un-na-aš IŠ-TU {d}IM-ya ku-i-e-e[š] ZAG{ḪI.⸢}A⸣ ti-ya-an-te-eš"
+]
+],
+"tr": "Und welch[e] Grenzen uns auch vom Wettergott gesetzt (sind),",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 10''",
+"hl": "",
+"master": "nu apedašš=a ANA ZAG{ḪI.A} EGIR-an UL tiyanu[n]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 19'",
+"nu a-pé-da-aš-ša A-NA ZAG{ḪI.A} EGIR-an Ú-UL ti-ya-nu-u[n]"
+]
+],
+"tr": "auch hinter jene Grenzen tra[t] ich nicht.",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 10''",
+"hl": "",
+"master": "ABU-YA=pat=mu=kan kwiēš ZAG{ḪI.A} katt[an tal]ešta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 21'",
+"⸢A-BU-YA⸣-pát-mu-kán ku-i-e-eš ZAG{ḪI.A} kat-t[a-an] [ta-l]e-eš-ta"
+]
+],
+"tr": "Welche Grenzen mein Vater7 mir hint[erli]eß,",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 10''",
+"hl": "",
+"master": "nu=z(a) apuš ZAG{ḪI.A} [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 22'",
+"nu-za a-pu-uš ZAG{ḪI.⸢}A⸣ [ … ]"
+]
+],
+"tr": "jene Grenzen [schützte ich].8",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 10''",
+"hl": "",
+"master": "[ … -l]iyanun=ma=šši=kan U[L … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 23'",
+"[ … -l]i-ya-nu-un5-ma-aš-ši-kán ⸢Ú⸣-[UL ... ]"
+]
+],
+"tr": "Ich [ ... ]-te aber ihm ni[cht irgendetwas].9",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 10''",
+"hl": "",
+"master": "nu=šši ZAG KUR-ŠU kwi[nki ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 24'",
+"⸢nu-uš-ši⸣ ZAG KUR-ŠU ku-i[n-ki ... ] ¬¬¬"
+]
+],
+"tr": "Irgendein Gebiet seines Landes [ ... ] ihm [ ... ].10",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 11'''",
+"hl": "",
+"master": "[ ... ] kūn me[miyan ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 25'",
+"[ ... ] ⸢ku-u-un me⸣-[mi-ya-an ... ]"
+]
+],
+"tr": "[ ... ] diese Angel[egenheit ... ].",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ … -t]i",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 1'",
+"[ … -t]i"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ ... n]a[n … -i]n [ ... ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 2'",
+"[ ... ] x [ ... ] x [ ... n]a-a[n … -i]n [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ ... ] apu-[ ... ANŠE].KUR.RA{MEŠ} [ŠA KUR {URU}ḫ]at[ti ... ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 5'",
+"[ ... ]-x a-pu-[ ... ] x [ ... ] [ ... ANŠE].⸢KUR⸣.RA{MEŠ} [ŠA? KUR? {URU}ḫa]-⸢at?⸣-[ti] [ ... ]"
+]
+],
+"tr": "[ ... ] jen[- ... Fuß- und Pferde]truppen [des Landes Ḫ]at[ti].",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[ ... ]-da [ ... ] {m}lupa[k]ki[n {m]}d10-zalmann=a uiya[t]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 7'",
+"[ ... ]-da x [ ... ] [ ... ]⸢{m}⸣lu-pa-a[k]-ki-i[n {m]}d10-za-al-ma-an-na ⸢u-i-ya⸣-[at]"
+]
+],
+"tr": "[ ... ] Lupa[k]ki und Tarḫunta-zalma schickte er (scil. Šuppiluliuma),",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§ 12'''",
+"hl": "",
+"master": "[n=at] eni KUR.KUR[{ME]}Š GUL-[(a)ḫ]ḫer",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 9'",
+"[na-at] ⸢e⸣-ni KUR.KUR[{ME]}Š GUL-[aḫ]-ḫe-er ¬¬¬"
+]
+],
+"tr": "[und sie] schl[ug]en jene Feindesländ[e]r.",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§ 13'''",
+"hl": "",
+"master": "LUGAL KUR {URU}mizri=ma apēdaš [UD{KAM]}ḪI.A-aš akta=pat",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 10'",
+"LUGAL KUR {URU}mi-iz-ri-ma a-pé-⸢e⸣-da-aš [UD{KAM]}ḪI.A-aš ak-ta-pát"
+]
+],
+"tr": "Der König des Landes Ägypten11 aber starb12 in jenen [Tag]en.",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§ 13'''",
+"hl": "",
+"master": "ammuk=ma kwit n[ūwa] TUR-aš ešun",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 11'",
+"am-mu-uk-ma ⸢ku-it nu⸣-[u-ua] ⸢TUR⸣-aš e-šu-un"
+]
+],
+"tr": "Weil ICH aber n[och] ein Kind war,",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§ 13'''",
+"hl": "",
+"master": "nu UL šaggaḫ[ḫu]n",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 12'",
+"nu Ú-UL ša-⸢ag-ga-aḫ⸣-[ḫu-u]n"
+]
+],
+"tr": "wuss[te] ich nicht,",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§ 13'''",
+"hl": "",
+"master": "mān=z(a) LUGAL KUR {URU}mizri ANA [ABU]-YA edaš ANA KUR.KUR{MEŠ} šer a[rkuw]a[r] iyat",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 13'",
+"ma-a-an-za LUGAL KUR {URU}mi-iz-⸢ri⸣ A-NA [A-BU]-YA e-da-aš A-NA KUR.KUR{MEŠ} ⸢še-er⸣ a[r-ku-w]a-[ar] i-ya-at"
+]
+],
+"tr": "ob der König des Landes Ägypten meinem [Vater] wegen jener Länder eine D[arlegu]n[g] seines13 Falls machte",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§ 13'''",
+"hl": "",
+"master": "mān=z(a) UL kwitki [iyat]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 15'",
+"⸢ma⸣-a-an-za Ú-⸢UL⸣ ku-it-⸢ki⸣ [i-ya-at?] ¬¬¬"
+]
+],
+"tr": "(oder) ob er nichts [machte].14",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§ 14'''",
+"hl": "",
+"master": "DAM LUGAL KUR {URU}mizri=ma wann[ummiyaš] kwit",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 16'",
+"DAM LUGAL KUR {URU}mi-iz-ri-ma wa-an-n[u-um-mi-ya-aš] ku-it"
+]
+],
+"tr": "Weil die Ehefrau des Königs von Ägypten aber ver[witwet war],",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§ 14'''",
+"hl": "",
+"master": "nu ANA ABU-YA IŠPUR",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 17'",
+"nu A-NA A-BU-YA IŠ-⸢PUR⸣"
+]
+],
+"tr": "schrieb sie meinem Vater,",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§ 14'''",
+"hl": "",
+"master": "[ ... ] ANA MUNUS{MEŠ} memiyawanz[i ... ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 17'",
+"[ ... ] A-NA ⸢MUNUS{MEŠ}⸣ me-mi-ya-u-⸢wa-an⸣-z[i ... ]"
+]
+],
+"tr": "[ ... ] (den) Frauen zu sage[n ... ].15",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§ 14'''",
+"hl": "",
+"master": "[ ... ] ammuk apēd[a- ... ] UL aušḫaḫat",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 19'",
+"[ ... ] x x am-mu-⸢uk⸣ a-⸢pé⸣-e-d[a- ... ] [ ... ] ⸢Ú⸣-UL a-⸢uš-ḫa-ḫa-at⸣"
+]
+],
+"tr": "ICH wurde in jen[e- ... ] nicht gesehen.16",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§ 14'''",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. II 21'",
+"[ … ] x x x [ _ ] x [ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§ 14'''",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 22'",
+"[ … ] x [ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§ 15''''",
+"hl": "",
+"master": "[ … -i]nnaḫḫi",
+"words": [],
+"mss": [
+[
+"A2",
+"Rs. III 1'",
+"[ _ _ _ -i]n-na-aḫ-ḫi"
+]
+],
+"tr": "Ich [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§ 16''''",
+"hl": "",
+"master": "[ ... ] NU.TIL",
+"words": [],
+"mss": [
+[
+"A3",
+"lk. Rd. 1'",
+"[ ... ]-x [ ... ]-x NU.TIL"
+]
+],
+"tr": "[ ... ] nicht vollständig.",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1':T1": "Nach Sürenhagen D. 1985a, 2ff. verweist vor allem die Eidgötterliste auf das Aufbauschema der Staatsverträge. Er argumentiert, dass es sich bei diesem Text um einen Reinigungseid handele .",
+"§ 4':T2": "Sürenhagen D. 1985a, 7 übersetzt hier „alle 'königlichen' Hepat“.",
+"§ 5':T3": "Nach Singer I. 2002a, 67.",
+"§ 6':1": "Nach Kollation am Foto steht li im Text.",
+"§ 6':2": "Nach Kollation am Foto steht li im Text.",
+"§ 6':T4": "Funktionsspektrum von -ške-.",
+"§ 9'':3": "Zeichen über die Zeile geschrieben.",
+"§ 9'':4": "Bezug auf zuvor nicht genanntes memiyan Akk.Sg.c. 'Wort', vgl. KUB 31.121 Vs. II 7'f.",
+"§ 9'':T5": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, hier und im Folgenden mittels Großschreibung markiert.",
+"§ 9'':T6": "Ebenso CHD Š, 26b.",
+"§ 10'':5": "Lebrun R. 1980e, 241 ergänzt hier [i-la-l]i-ya-nu-un.",
+"§ 10'':T7": "Verstärkt durch die emphatische Partikel -pat.",
+"§ 10'':T8": "Lebrun R. 1980e, 244 ergänzt und übersetzt: „[je les ai respectées]“, was ebenfalls möglich ist.",
+"§ 10'':T9": "Singer I. 2002a, 67 ergänzt und übersetzt: „I did [not] desire from him [anything]“.",
+"§ 10'':T10": "Singer I. 2002a, 67 ergänzt und übersetzt: „Neither [did I take anything] from his borderland“.",
+"§ 13''':T11": "Bei diesem ägyptischen Pharao handelt es sich u.a. nach Sürenhagen D. 1985a, 41 um Amenophis IV. - Echnaton.",
+"§ 13''':T12": "Verstärkt durch die emphatische Partikel -pat.",
+"§ 13''':T13": "Possessive Funktion ausgedrückt durch -z(a).",
+"§ 13''':T14": "Hoffner H.A. - Melchert H.C. 2008a, 427 übersetzen: „I don't know if the King of Egypt has rendered tribute to my father for those lands or if he has rendered nothing“. Das CHD Š, 26a übersetzt hingegen: „I was sti[ll] a child, I di[d] not know if the King of Egypt pr[otest]ed (lit. made a re[ply]) to my father concerning those lands or not“.",
+"§ 14''':T15": "Sürenhagen D. 1985a, 15 übersetzt die Passage wie folgt: „Weil die Gattin des Königs des Landes Ägypten aber Wit[we war], schrieb sie meinem Vater zu Frauen zu sprechen [ ... ]“. Hier wird mit Sürenhagen D. 1985a, 54 der ägyptische Wunsch nach einem Thronfolger zum Ausdruck gebracht.",
+"§ 14''':T16": "Wahrscheinlich im Sinne von: „Ich habe damit nichts zu tun“. Sürenhagen D. 1985a, 15 überträgt hier: „[ ... ] ich ließ mich nicht sehen [ ... ]“.",
+"T1": "Nach Sürenhagen D. 1985a, 2ff. verweist vor allem die Eidgötterliste auf das Aufbauschema der Staatsverträge. Er argumentiert, dass es sich bei diesem Text um einen Reinigungseid handele .",
+"T2": "Sürenhagen D. 1985a, 7 übersetzt hier „alle 'königlichen' Hepat“.",
+"T3": "Nach Singer I. 2002a, 67.",
+"T4": "Funktionsspektrum von -ške-.",
+"T5": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, hier und im Folgenden mittels Großschreibung markiert.",
+"T6": "Ebenso CHD Š, 26b.",
+"T7": "Verstärkt durch die emphatische Partikel -pat.",
+"T8": "Lebrun R. 1980e, 244 ergänzt und übersetzt: „[je les ai respectées]“, was ebenfalls möglich ist.",
+"T9": "Singer I. 2002a, 67 ergänzt und übersetzt: „I did [not] desire from him [anything]“.",
+"T10": "Singer I. 2002a, 67 ergänzt und übersetzt: „Neither [did I take anything] from his borderland“.",
+"T11": "Bei diesem ägyptischen Pharao handelt es sich u.a. nach Sürenhagen D. 1985a, 41 um Amenophis IV. - Echnaton.",
+"T12": "Verstärkt durch die emphatische Partikel -pat.",
+"T13": "Possessive Funktion ausgedrückt durch -z(a).",
+"T14": "Hoffner H.A. - Melchert H.C. 2008a, 427 übersetzen: „I don't know if the King of Egypt has rendered tribute to my father for those lands or if he has rendered nothing“. Das CHD Š, 26a übersetzt hingegen: „I was sti[ll] a child, I di[d] not know if the King of Egypt pr[otest]ed (lit. made a re[ply]) to my father concerning those lands or not“.",
+"T15": "Sürenhagen D. 1985a, 15 übersetzt die Passage wie folgt: „Weil die Gattin des Königs des Landes Ägypten aber Wit[we war], schrieb sie meinem Vater zu Frauen zu sprechen [ ... ]“. Hier wird mit Sürenhagen D. 1985a, 54 der ägyptische Wunsch nach einem Thronfolger zum Ausdruck gebracht.",
+"T16": "Wahrscheinlich im Sinne von: „Ich habe damit nichts zu tun“. Sürenhagen D. 1985a, 15 überträgt hier: „[ ... ] ich ließ mich nicht sehen [ ... ]“."
+}
+}

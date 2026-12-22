@@ -1,0 +1,168 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.16",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.16 (TX 2014-08-27, TRde 2015-01-13)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4",
+"title": "§ 4",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+},
+{
+"id": "§ 6'",
+"title": "§ 6'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ]-pīli[š … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II? 1'",
+"[ … ] x [ … ] [ … ]-x-pí-i-li-i[š … ] ¬¬¬"
+]
+],
+"tr": "[ ... ]-pili [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … ḫūma]nz(a) {LÚ}tapariya[le]š[š]=a [ … -u]rmelaš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II? 3'",
+"[ … ḫu-u-ma-a]n-za {LÚ}ta-pa-ri-ya-[le-e]š-[š]a [ … -u]r-me-la-aš ¬¬¬"
+]
+],
+"tr": "[ ..., die ga]nze [Stadt] und der Befehlshaber [ ... -u]rmela.",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 3",
+"hl": "",
+"master": "[ … UR]U-aš ḫūmanz(a) {LÚ.MEŠ}tapariyalešš=a [ … -ḫ]atalliš [ … {LÚ.ME]}Š[tapar]i[y]alešš=a [ ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II? 5'",
+"[ … UR]U-aš ḫu-u-ma-an-za {LÚ.MEŠ}ta-pa-ri-ya-le-eš-ša [ … ]-x-[ _ -ḫ]a-tal-li-iš ¬¬¬"
+]
+],
+"tr": "[ ..., ] die ganze [Sta]dt und die Befehlshaber [ ... -ḫ]atalli",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 4",
+"hl": "",
+"master": "[ … {LÚ.ME]}Š[tapar]i[y]alešš=a",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II? 7'",
+"[ … {LÚ.ME]}Š[ta-pa-r]i-[y]a-⸢le-eš-ša⸣"
+]
+],
+"tr": "[ ... ] und [die Befeh]l[s]haber",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 5'",
+"hl": "",
+"master": "[ … ]-mālan [ … ] ēpzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III? 1'",
+"[ … ]-x-⸢ma-a-la-an⸣ x-[ … ] [ … ] ⸢e⸣-ep-zi"
+]
+],
+"tr": "[ ... ]-mala (Akk.) [ ... ] nimmt er (ein).",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 5'",
+"hl": "",
+"master": "{KUR}ni-[ … -a]lḫatē-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III? 2'",
+"{KUR}ni-[ _ ]-x x [ … -a]l-ḫa-te-e-x-[ _ ] ¬¬¬"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ … ] SIG5-in i[nn]arawan [ … ] SIG5-in pēḫutezi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III? 4'",
+"[ … ] SIG5-in i[n-n]a-ra-wa-an [ … ] ⸢SIG5⸣-in pé-e-ḫu-⸢te⸣-zi"
+]
+],
+"tr": "[ ... ] führt das gute, k[rä]ftige [ ... und das] gute [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ … ] ŠA {KUR}ḫurri=ya [ … K]UR {URU}[ḫ]atti",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III? 6'",
+"[ … ]-x ⸢ŠA⸣ {KUR}ḫur-ri-⸢ya⸣ [ … K]UR {URU}[ḫ]a-at-⸢ti⸣"
+]
+],
+"tr": "[ ... ] und [ ... ] des Landes Ḫurri [ ... L]and Ḫatti.",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

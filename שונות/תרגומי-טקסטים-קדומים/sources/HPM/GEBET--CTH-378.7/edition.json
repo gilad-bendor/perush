@@ -1,0 +1,210 @@
+{
+"kind": "GEBET",
+"cth": "CTH 378.7",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 378.7 (TX 2015-01-05, TRde 2015-01-05)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ ... ]-x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu iš-[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"2'",
+"nu iš-[ ... ]"
+]
+],
+"tr": "Und [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ] idāl[a- ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"3'",
+"[ ... ] ⸢i⸣-da-a-l[a- ... ]"
+]
+],
+"tr": "[ ... ] bös[e ... ].",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1'",
+"hl": "",
+"master": "[nu=war]=at wē[r ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"[nu-wa-r]a-at ú-⸢e⸣-e[r ... ]"
+]
+],
+"tr": "„Und sie kam[en ... ]1.",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... k]wenner",
+"words": [],
+"mss": [
+[
+"A",
+"5'",
+"[ ... k]u-en-ner"
+]
+],
+"tr": "[ ... sie t]öteten [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1'",
+"hl": "",
+"master": "nu=wa AB[U-YA ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"5'",
+"nu-wa ⸢A⸣-B[U-YA ... ]"
+]
+],
+"tr": "[Mein] Vat[er ... ].",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ] INA KUR {URU}mi[zri ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"6'",
+"[ ... ]-x I-NA KUR {URU}mi-i[z-ri ... ]"
+]
+],
+"tr": "[ ... ] im/ins Land Ägy[ten ... ].",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... K]Ù.BABBAR GUŠKIN {GIŠ}GIGIR {GIŠ}[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"7'",
+"[ ... K]Ù.BABBAR GUŠKIN {GIŠ}GIGIR {GIŠ}x-[ ... ]"
+]
+],
+"tr": "[ ... Si]lber, Gold, Wagen [ ... ]“.",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]-aš kiššan [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"8'",
+"[ ... ]-x-aš ki-iš-ša-an [ ... ]"
+]
+],
+"tr": "[ ... ] folgendermaßen [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... š]umešš=a IŠT[U ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"9'",
+"[ ... š]u-⸢me⸣-eš-ša IŠ-T[U ... ]"
+]
+],
+"tr": "„[ ... ] auch [I]HR von/mi[t ... ].",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]-yaten",
+"words": [],
+"mss": [
+[
+"A",
+"10'",
+"[ ... ]-ya-tén"
+]
+],
+"tr": "[ ... ]-t!“",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"10'",
+"x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1':T1": "Wohl phraselogische Konstruktion mit uwa-.",
+"T1": "Wohl phraselogische Konstruktion mit uwa-."
+}
+}

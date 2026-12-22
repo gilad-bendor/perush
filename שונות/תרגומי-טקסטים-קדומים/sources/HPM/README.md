@@ -20,6 +20,10 @@
     360.1–4 (Appu). Fetch: `python3 -I tools/hpm2md.py fetch MYTH "CTH 348.I.1" sources/HPM/MYTH--CTH-348.I.1 "E. Rieken et
     al." DE`, then `parse`. The index: `https://hethport.net/txhet_myth/textindex.php?g=myth&x=`. Added 2026-11-14 (Round 8 run 5): CTH 323.1–2, 325, 331.1–2, 333, 343.1–6, 364.1–6, 341.III.1–19. Not in HPM: the Tale of
     Zalpa (CTH 3) and the Song of Release (CTH 789): our composites from TLHdig.
+  - `GEBET--CTH-<n>` (added 2026-12-21, Round 10 run 4): **"Hymnen und Gebete"** (E. Rieken et al., `txhet_gebet`, German),
+    the same page format: CTH 371.1–387.1 (47 editions; the list in `../../sources-registry.md`). Fetch: `python3 -I
+    tools/hpm2md.py fetch GEBET "CTH 378.1" sources/HPM/GEBET--CTH-378.1 "E. Rieken et al." DE`, then `parse`. The index:
+    `https://hethport.net/txhet_gebet/textindex.php?g=gebet&x=`.
 - **URL:** `https://hethport.net/txhet_chil/partitur.php?xst=CTH%20291.2&lang=EN&praep=1`;
   `https://hethport.net/txhet_besrit/partitur.php?xst=CTH%20394&prgr=§1&lg=DE&ed=A.%20Chrzanowska` (one page per §) and
   `…/translatio.php?…`.

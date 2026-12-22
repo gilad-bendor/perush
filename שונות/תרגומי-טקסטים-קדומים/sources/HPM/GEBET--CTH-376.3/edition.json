@@ -1,0 +1,142 @@
+{
+"kind": "GEBET",
+"cth": "CTH 376.3",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 376.3 (TX 2015-01-09, TRde 2016-01-18)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... -t]iya [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1",
+"[ ... -t]i-⸢ya⸣ [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ] ANA [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2",
+"[ ... ]-x A-NA [ ... ] ¬¬¬"
+]
+],
+"tr": "[ ... ] dem [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … kwi]t iy[atten]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3",
+"[ … ku-i]t i-y[a-at-tén]"
+]
+],
+"tr": "[ ... wa]s [ihr] ge[tan habt]:",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … ḫ]ūman=pat BA.ÚŠ",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4",
+"[ … ḫ]u-[u]-ma-an-pát ⸢BA.ÚŠ⸣"
+]
+],
+"tr": "[... das g]anze [ ... ] ist gestorben.",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2",
+"hl": "",
+"master": "n[amma=šmaš … yē]zzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4",
+"n[am-ma-aš-ma-aš … ] [ … i-e-e]z-zi ¬¬¬"
+]
+],
+"tr": "[... ma]cht [ ... ].",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 3",
+"hl": "",
+"master": "[ ... k]wiēš [ .... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6",
+"[ ... k]u-i-e-eš [ ... ]"
+]
+],
+"tr": "[ ... w]elche [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 3",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 7",
+"[ ... ] x [ ... ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 2:T1": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 3'-6' mit Dupl. (CTH 376.1).",
+"§ 3:T2": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 6' mit Dupl. (CTH 376.1).",
+"T1": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 3'-6' mit Dupl. (CTH 376.1).",
+"T2": "Für eine mögliche Ergänzung vgl. den Paralleltext KUB 24.3+ Vs. II 6' mit Dupl. (CTH 376.1)."
+}
+}

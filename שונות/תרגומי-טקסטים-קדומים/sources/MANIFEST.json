@@ -18823,7 +18823,7 @@
    "id": "TITUS/sbm002.htm",
    "kind": "url",
    "tier": "work",
-   "source": "https://titus.fkidg1.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/sbm/sbm002.htm",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/sbm/sbm002.htm",
    "note": "TITUS ŚB (local only)",
    "files": {
     "TITUS/sbm002.htm": [
@@ -18836,7 +18836,7 @@
    "id": "TITUS/sbm008.htm",
    "kind": "url",
    "tier": "work",
-   "source": "https://titus.fkidg1.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/sbm/sbm008.htm",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/sbm/sbm008.htm",
    "note": "TITUS ŚB (local only)",
    "files": {
     "TITUS/sbm008.htm": [
@@ -18849,7 +18849,7 @@
    "id": "TITUS/ab236.htm",
    "kind": "url",
    "tier": "work",
-   "source": "https://titus.fkidg1.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab236.htm",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab236.htm",
    "note": "TITUS AB 7.13–18 (local only)",
    "files": {
     "TITUS/ab236.htm": [
@@ -18862,7 +18862,7 @@
    "id": "TITUS/ab237.htm",
    "kind": "url",
    "tier": "work",
-   "source": "https://titus.fkidg1.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab237.htm",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab237.htm",
    "note": "TITUS AB 7.13–18 (local only)",
    "files": {
     "TITUS/ab237.htm": [
@@ -18875,7 +18875,7 @@
    "id": "TITUS/ab238.htm",
    "kind": "url",
    "tier": "work",
-   "source": "https://titus.fkidg1.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab238.htm",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab238.htm",
    "note": "TITUS AB 7.13–18 (local only)",
    "files": {
     "TITUS/ab238.htm": [
@@ -18888,7 +18888,7 @@
    "id": "TITUS/ab239.htm",
    "kind": "url",
    "tier": "work",
-   "source": "https://titus.fkidg1.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab239.htm",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab239.htm",
    "note": "TITUS AB 7.13–18 (local only)",
    "files": {
     "TITUS/ab239.htm": [
@@ -18901,7 +18901,7 @@
    "id": "TITUS/ab240.htm",
    "kind": "url",
    "tier": "work",
-   "source": "https://titus.fkidg1.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab240.htm",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab240.htm",
    "note": "TITUS AB 7.13–18 (local only)",
    "files": {
     "TITUS/ab240.htm": [
@@ -18914,7 +18914,7 @@
    "id": "TITUS/ab241.htm",
    "kind": "url",
    "tier": "work",
-   "source": "https://titus.fkidg1.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab241.htm",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/ab/ab241.htm",
    "note": "TITUS AB 7.13–18 (local only)",
    "files": {
     "TITUS/ab241.htm": [
@@ -19978,7 +19978,7 @@
    "id": "TITUS/avest028.htm",
    "kind": "url",
    "tier": "work",
-   "source": "https://titus.fkidg1.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest028.htm",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest028.htm",
    "note": "TITUS Avesta Y 27 (local only)",
    "files": {
     "TITUS/avest028.htm": [
@@ -20606,6 +20606,19 @@
    }
   },
   {
+   "id": "VedaWeb/rv_book_04.tei",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://raw.githubusercontent.com/VedaWebProject/vedaweb-data/main/rigveda/TEI/rv_book_04.tei",
+   "note": "VedaWeb TEI (Round 10 run 1); the TSVs are made by הוודה-והאווסטה/vedic_tools.py convert RV4",
+   "files": {
+    "VedaWeb/rv_book_04.tei": [
+     13024469,
+     "6904be320f7dfd6fb63f7ec9b094842a1710518c0a61c46fc6affa905ad8f138"
+    ]
+   }
+  },
+  {
    "id": "DEAPS/raw/12283.html",
    "kind": "url",
    "tier": "work",
@@ -20862,6 +20875,1427 @@
     "DEAPS/raw/12566.html": [
      68848,
      "dcb1b197b246cf4f3a6b2232e46c3e95773173c326ebd1a07651e2e01ebebdbc"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Agushaya-A--node-7493/node-7493.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7493",
+   "note": "",
+   "files": {
+    "SEAL/Agushaya-A--node-7493/node-7493.html": [
+     339722,
+     "c6b890f438c5c9162d3746fe4124a8d9c2346b13f59fd84b11d4cb9e4bce74da"
+    ],
+    "SEAL/Agushaya-A--node-7493/node-7493.md": [
+     43746,
+     "1d77371f09a2bbf221576f6b9645f838a71c35ecd92bf91975b34e5908b48d94"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Agushaya-A--node-7493/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Agushaya-A--node-7493/node-7493.md sources/SEAL/Agushaya-A--node-7493 (Round 10 run 5)",
+   "files": {
+    "SEAL/Agushaya-A--node-7493/base.tsv": [
+     30779,
+     "9132dfef9c380c3fefbf041628ac05c74ac2225505344cf0251998b945e5cfdb"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Agushaya-B--node-7494/node-7494.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7494",
+   "note": "",
+   "files": {
+    "SEAL/Agushaya-B--node-7494/node-7494.html": [
+     319734,
+     "ca26e27b661f5c329562dc6f20f28c73aabfdd093027d652bf27c13341acbf7b"
+    ],
+    "SEAL/Agushaya-B--node-7494/node-7494.md": [
+     23159,
+     "8aeb63eb465342a4550134c3f9d6817c5953b37f91d28fa9fee79a4755459781"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Agushaya-B--node-7494/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Agushaya-B--node-7494/node-7494.md sources/SEAL/Agushaya-B--node-7494 (Round 10 run 5)",
+   "files": {
+    "SEAL/Agushaya-B--node-7494/base.tsv": [
+     15441,
+     "90b9128cc0bc3fd5e05c650525db96bee287e064908077cc43d4082c16008602"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Louvre--node-7498/node-7498.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7498",
+   "note": "",
+   "files": {
+    "SEAL/Ishtar-Louvre--node-7498/node-7498.html": [
+     672186,
+     "ef0879638a1f4c0d804469de7f888f6207fb19d26740814b6b3f204f58c023e8"
+    ],
+    "SEAL/Ishtar-Louvre--node-7498/node-7498.md": [
+     71491,
+     "9eaf0cc691d085f990ddccd88fec8452f9727f6679bfb0da1178d815321ba49d"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Louvre--node-7498/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Ishtar-Louvre--node-7498/node-7498.md sources/SEAL/Ishtar-Louvre--node-7498 (Round 10 run 5)",
+   "files": {
+    "SEAL/Ishtar-Louvre--node-7498/base.tsv": [
+     62305,
+     "b64f1ebac918366320ba7f9d857b75680a825d2044590244ddfd103fecfe5c1a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Ammi-ditana--node-7495/node-7495.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7495",
+   "note": "",
+   "files": {
+    "SEAL/Ishtar-Ammi-ditana--node-7495/node-7495.html": [
+     233714,
+     "355edaf1ffcde515e8edcc8fbad1ce4bca882b0b59d84c681f370a0ea2c25f7d"
+    ],
+    "SEAL/Ishtar-Ammi-ditana--node-7495/node-7495.md": [
+     18935,
+     "0d27534227efa2fe984cd9989a46c3cc938993ae9660692780fbfc281c59a465"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Ammi-ditana--node-7495/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Ishtar-Ammi-ditana--node-7495/node-7495.md sources/SEAL/Ishtar-Ammi-ditana--node-7495 (Round 10 run 5)",
+   "files": {
+    "SEAL/Ishtar-Ammi-ditana--node-7495/base.tsv": [
+     15597,
+     "38ca4afe43656eed29d374f3c3521a2c3fa0711cdde159095895601ae068c802"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Baghdad--node-1813/node-1813.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1813",
+   "note": "",
+   "files": {
+    "SEAL/Ishtar-Baghdad--node-1813/node-1813.html": [
+     439882,
+     "ab7a17f2bef02179286accb871b54f245acb44ef5547754a9e6ae3396f06b86b"
+    ],
+    "SEAL/Ishtar-Baghdad--node-1813/node-1813.md": [
+     34244,
+     "b9a70a4f375a74c0a9ebbd98f84b4d7b05a3e1a2955cb09ddbe2feb4026e9cdc"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ishtar-Baghdad--node-1813/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Ishtar-Baghdad--node-1813/node-1813.md sources/SEAL/Ishtar-Baghdad--node-1813 (Round 10 run 5)",
+   "files": {
+    "SEAL/Ishtar-Baghdad--node-1813/base.tsv": [
+     30347,
+     "6c487a3f9acb305cb5a70c3b1c67cb5102da90fd8aea3c4a38acb2fdaea387d0"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Papulegara--node-7511/node-7511.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7511",
+   "note": "",
+   "files": {
+    "SEAL/Papulegara--node-7511/node-7511.html": [
+     374152,
+     "90fbdd7d1d5df0c90ae529135026342d7c517e9d42b4011966f795771ceb36e2"
+    ],
+    "SEAL/Papulegara--node-7511/node-7511.md": [
+     27459,
+     "4e4ccf5efc412bdb568c2382125d4559ba3259310df5e8087d24921bf3ec5c7b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Papulegara--node-7511/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Papulegara--node-7511/node-7511.md sources/SEAL/Papulegara--node-7511 (Round 10 run 5)",
+   "files": {
+    "SEAL/Papulegara--node-7511/base.tsv": [
+     17018,
+     "06afd930814cdecec0afd4705e995b4b93743082b5bebf05dfc0336438cb72ad"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Hammurapi-CT-21-40--node-7521/node-7521.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7521",
+   "note": "",
+   "files": {
+    "SEAL/Hammurapi-CT-21-40--node-7521/node-7521.html": [
+     165022,
+     "f2bbdf480ccfee5403a0c51163b28d3f10ff912c7d1f169ed01f71358506cd9d"
+    ],
+    "SEAL/Hammurapi-CT-21-40--node-7521/node-7521.md": [
+     10715,
+     "ec70843778f708c6769f2ceb986f755a9a54bb09936bdfe4539098eaefdacaea"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Hammurapi-CT-21-40--node-7521/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Hammurapi-CT-21-40--node-7521/node-7521.md sources/SEAL/Hammurapi-CT-21-40--node-7521 (Round 10 run 5)",
+   "files": {
+    "SEAL/Hammurapi-CT-21-40--node-7521/base.tsv": [
+     5285,
+     "1584719e3012cfdd6f007ce62a8b941c55b90885eed79d91eb1d2875e0d9a5a5"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Hammurapi-UET-1-146--node-7523/node-7523.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7523",
+   "note": "",
+   "files": {
+    "SEAL/Hammurapi-UET-1-146--node-7523/node-7523.html": [
+     164254,
+     "ee88fad73c791c1e13e89035ab7193749fc9194271936044b8a4440596f2a484"
+    ],
+    "SEAL/Hammurapi-UET-1-146--node-7523/node-7523.md": [
+     7085,
+     "887c8087036cc5afe4ae8a2db488cb34b4b55c8a71c42b5a5dcc8d1769be9ef2"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Hammurapi-UET-1-146--node-7523/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Hammurapi-UET-1-146--node-7523/node-7523.md sources/SEAL/Hammurapi-UET-1-146--node-7523 (Round 10 run 5)",
+   "files": {
+    "SEAL/Hammurapi-UET-1-146--node-7523/base.tsv": [
+     2974,
+     "7b8446ac537a52c79699e54859a7318e2f5025452f80158beb0836827e9f6d5a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Man-and-his-God--node-1808/node-1808.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1808",
+   "note": "",
+   "files": {
+    "SEAL/Man-and-his-God--node-1808/node-1808.html": [
+     171795,
+     "5f75bac38ebf127072aaf3b3eaf15f2a06eb0d24d92dc4af5eda60c0e1c1e4ef"
+    ],
+    "SEAL/Man-and-his-God--node-1808/node-1808.md": [
+     23741,
+     "01bf4402b85f2f6dddcdd903529cab439d7ab5e5e326b1173601fb5b4e565a28"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Man-and-his-God--node-1808/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Man-and-his-God--node-1808/node-1808.md sources/SEAL/Man-and-his-God--node-1808 (Round 10 run 5)",
+   "files": {
+    "SEAL/Man-and-his-God--node-1808/base.tsv": [
+     20219,
+     "70615e8abfc26d2fb29aeecb2bc56c99b595c28a5034c4fb274fd858ae01d2a5"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Marduk-CT-44-21--node-1814/node-1814.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1814",
+   "note": "",
+   "files": {
+    "SEAL/Marduk-CT-44-21--node-1814/node-1814.html": [
+     535089,
+     "7e5a3a1fd866cc06d05e07e3d1b1187c2a36c6ec6ff0a7519344efd117ea19e0"
+    ],
+    "SEAL/Marduk-CT-44-21--node-1814/node-1814.md": [
+     57758,
+     "d9a850e06613edba28ad005be7a824ba9c2f224927e3cd7768d1ccf41eca2a98"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Marduk-CT-44-21--node-1814/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Marduk-CT-44-21--node-1814/node-1814.md sources/SEAL/Marduk-CT-44-21--node-1814 --lead b (Round 10 run 5)",
+   "files": {
+    "SEAL/Marduk-CT-44-21--node-1814/base.tsv": [
+     41125,
+     "6ba6e11bbb032b9cd7fc870ce909d0331f58b3b34f0f442d5433c5407468e9e6"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Mama--node-1815/node-1815.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1815",
+   "note": "",
+   "files": {
+    "SEAL/Mama--node-1815/node-1815.html": [
+     283593,
+     "a28d10b169eef206431b2f130f21d9f6181ff416436e719e91bf038d8c3aaca6"
+    ],
+    "SEAL/Mama--node-1815/node-1815.md": [
+     23978,
+     "50be96d43e407207987077cab036dd1f020ee266d9ba4383d90b3d17e71ba252"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Mama--node-1815/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Mama--node-1815/node-1815.md sources/SEAL/Mama--node-1815 (Round 10 run 5)",
+   "files": {
+    "SEAL/Mama--node-1815/base.tsv": [
+     17965,
+     "3c9468bbde031e66e236cc41e292115e9ecad1cc5297a733a9be0b49df323dc7"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Anuna-PBS-1-1-2--node-1829/node-1829.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1829",
+   "note": "",
+   "files": {
+    "SEAL/Anuna-PBS-1-1-2--node-1829/node-1829.html": [
+     177434,
+     "eddfc9b83b565c9020878dd69bbf410d2802098e2f1a4ca64c6e9c8c287b398c"
+    ],
+    "SEAL/Anuna-PBS-1-1-2--node-1829/node-1829.md": [
+     38078,
+     "d2154f9bb7755e34cbab0679035b48810f7c4bf9f92e8b256cf5e81cd8de68da"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Anuna-PBS-1-1-2--node-1829/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Anuna-PBS-1-1-2--node-1829/node-1829.md sources/SEAL/Anuna-PBS-1-1-2--node-1829 (Round 10 run 5)",
+   "files": {
+    "SEAL/Anuna-PBS-1-1-2--node-1829/base.tsv": [
+     34153,
+     "86e34bf0573aac28ade5fb6393c8fab034cb938a6107c6c349240676f0d4c4c6"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/YOS-11-22--node-26600/node-26600.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "26600",
+   "note": "",
+   "files": {
+    "SEAL/YOS-11-22--node-26600/node-26600.html": [
+     235801,
+     "1d327789f5f0715f78e8ddcb3b8f1a1edecf999416a2e68c7ad188a32b9533f7"
+    ],
+    "SEAL/YOS-11-22--node-26600/node-26600.md": [
+     23200,
+     "5641d8c2e2642dde5c734cecb314e3c4be43b7475cc805c1cf6e8a9e0f2b3647"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/YOS-11-22--node-26600/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/YOS-11-22--node-26600/node-26600.md sources/SEAL/YOS-11-22--node-26600 (Round 10 run 5)",
+   "files": {
+    "SEAL/YOS-11-22--node-26600/base.tsv": [
+     16951,
+     "6651170547c10f131e8999d8bb0bbb57d21ea7eeb87a197a6209eb0530d09237"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/YOS-11-23--node-26977/node-26977.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "26977",
+   "note": "",
+   "files": {
+    "SEAL/YOS-11-23--node-26977/node-26977.html": [
+     287995,
+     "420373d98c7c1da487a080fe700a19e8afc6772590492c699ebf32d252eec215"
+    ],
+    "SEAL/YOS-11-23--node-26977/node-26977.md": [
+     91090,
+     "957b1230e5ed346f47497cb53699214814dc9476106b703f78d53f1a9babd57b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/YOS-11-23--node-26977/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/YOS-11-23--node-26977/node-26977.md sources/SEAL/YOS-11-23--node-26977 (Round 10 run 5)",
+   "files": {
+    "SEAL/YOS-11-23--node-26977/base.tsv": [
+     87040,
+     "f3acb25790c496eaf81b45d50988e57a3c54e2d1c894ad6acbcfb745ce48a49b"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest001.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest001.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest001.htm": [
+     76064,
+     "4503883fc6dd2b76d024c370d5a471feb49f41d25442da7a485386acab9ea750"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest002.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest002.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest002.htm": [
+     82944,
+     "2ca3441ee73873c08f5f8a8eeae81610df2bd21c8563dccf91370b1bdf422a06"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest003.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest003.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest003.htm": [
+     71979,
+     "bf755dcc1012b42d5611e78aa67d59c1dabefa7429b46df9d630610084c467e9"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest004.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest004.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest004.htm": [
+     81442,
+     "b69faa28415b67e16f2aa7f460ff5f7c561261386bf6e6fd2729b825c237c4d4"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest005.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest005.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest005.htm": [
+     108231,
+     "c21751abb11093bd2f4d4adf7b78e5d3148bdbd79086a5c6d29ead2a6ad9e61b"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest006.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest006.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest006.htm": [
+     14240,
+     "be0180b75cf747120edd74438f65a04b884ae01c55bfc9bd961b6aa3a6273840"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest007.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest007.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest007.htm": [
+     56409,
+     "075112e0c258d441b7c87a1cc60e3d20f74591101751216349be686c5f2e6a4b"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest008.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest008.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest008.htm": [
+     97307,
+     "0ced591997cfb4f9e61473e94d7967342790f7f72bf590a0b71f1ac1373be087"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest009.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest009.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest009.htm": [
+     49535,
+     "b679b5887e72f802f9717a76a3318441c83dad23bbacc728df70b95ebe0b171b"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest010.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest010.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest010.htm": [
+     241264,
+     "5495d7ab775d80bd55b308e820436a22fb22e0938fe8179843918955844c7755"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest011.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest011.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest011.htm": [
+     79390,
+     "0f0c9a23351bd2ac3ed1e4532c27118826abe6be9180070e48c89a46b72648dc"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest012.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest012.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest012.htm": [
+     84316,
+     "15b3374573abc62cf3631f9ef804e28a3b3b193ada9911e738ac1f8a809866fe"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest013.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest013.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest013.htm": [
+     37140,
+     "ebd4a6a220d518dd0d90047e0b1a38abcc6d788983aefeba1f6e1b0bee3ccd33"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest014.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest014.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest014.htm": [
+     46090,
+     "41dc1b29b857e51b1d9e229914861c4103c28e46dd35c6b619a4e9583323381e"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest015.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest015.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest015.htm": [
+     16737,
+     "8fbce191eb2e62c7bad52241e94562e5f3f70c4861c83b2d431dc112cebdf224"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest016.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest016.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest016.htm": [
+     14435,
+     "78902083516393760a93d1f1ecee3716f78b4fe965fa132e1592249bd53203e9"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest017.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest017.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest017.htm": [
+     35486,
+     "69af97b69d826c0388fbde2a487bde58889c008dc3f0dc44ddc1ab1c8dcdb75d"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest018.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest018.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest018.htm": [
+     53088,
+     "3763d6e8be3309514795a67c235ed29f116f39f7f551a131447ee06356c28ada"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest019.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest019.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest019.htm": [
+     51773,
+     "1bd9b40d2212ceb9729898d832157eb5fbc6d231dc14e619643fb1795e879930"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest020.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest020.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest020.htm": [
+     74703,
+     "010e1a3659b149f9a18911476792edcc04b57f2fcdaa27a5aca9dbfad999ac44"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest021.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest021.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest021.htm": [
+     17086,
+     "9d8c5be7d0d6cedd5c36ae3d607a8bdf6d4bf6e31999cef3723c39a5e5e185c4"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest022.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest022.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest022.htm": [
+     14993,
+     "d9f487b6b7b90abf6aacd1a0fdb9cd85f9237312c1ae5734f94524d5480943b1"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest023.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest023.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest023.htm": [
+     107029,
+     "07b8fb0e55198fbcd3910d419fde98c3f0dd90f10b69606b01403e5e922e73e8"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest024.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest024.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest024.htm": [
+     27204,
+     "c5ead1a89a4b2491964b5c2f333118cc2a94b001019a5fcf2e8180ee70478e79"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest025.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest025.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest025.htm": [
+     128404,
+     "637fcf22c6b3b115530fc2d3c2ee2d9745a5c0266228af61feca577c66c8ceaf"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest026.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest026.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest026.htm": [
+     25502,
+     "6bc074e0c77e6ff64f35d2d746d6fcd30b387947fd608d0d46cd3b70fdb21f63"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest027.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest027.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest027.htm": [
+     33913,
+     "590b440f5647bd2cd3108f427aa92f7bd74ab194de7f293e9603b10ef03c3596"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest028.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest028.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest028.htm": [
+     90820,
+     "36049b99da7f1c102a1910eb4414376d45c6027d80c7c4aca05f64e0688b5f45"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest029.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest029.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest029.htm": [
+     51780,
+     "d2428ee60c87432116224394b587d5fe35e00e0ac29c91ea7fc9effaa41ee571"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest030.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest030.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest030.htm": [
+     49323,
+     "50cfe959d3f7a7959df2b1b8d12a6a344dccef46a75da6f7ded206bcc76ac4ba"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest031.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest031.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest031.htm": [
+     46918,
+     "947158274247859b95c39c49223862dae1a48b0cd4c1a9c448a1976aa6a11f96"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest032.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest032.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest032.htm": [
+     74670,
+     "59b7ae3bff59822f907f43e7bfefd7b3ed078bf6407add68ae628ddca5a818e5"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest033.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest033.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest033.htm": [
+     60297,
+     "d0542760f7aac743b4e524f9cd741b0d45b0e53e6b0c87a5ef524775afa2f7e5"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest034.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest034.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest034.htm": [
+     56269,
+     "1287534599e0208ebd6bcc27aab1a5dd966193ab7b785876bf9bce762f3698f2"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest035.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest035.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest035.htm": [
+     65317,
+     "735f320b1f68eeacbaa7f3bc6970aaf8be0813e6eec618c2e1eae7869ea07c1d"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest036.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest036.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest036.htm": [
+     44476,
+     "cb3641d8afe447953bd7ceead0994a28e301ec643234d4f41c20b48b31fa7b8c"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest037.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest037.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest037.htm": [
+     17998,
+     "ad61df5f720d6968ecf0aae1c677423a63b3dbb1bd1ac54de4ece47cb2119219"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest038.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest038.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest038.htm": [
+     14531,
+     "f2e77ee5210b7e2537d066bdef20bddde92b38741d39a85f5194f5964af156ee"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest039.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest039.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest039.htm": [
+     18776,
+     "65256bf94b1dfee55cbe5ac2130511b6ca0e92619f6f1dbbd65f10aebc7b4c7b"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest040.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest040.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest040.htm": [
+     22654,
+     "60b18b587401bc7b349317597b2dcc0d2cf9eae070d1b96ef06e71738f1bfae1"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest041.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest041.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest041.htm": [
+     14862,
+     "b61b8b9c82931d08068c46f0e67ec2ddd6041cd548a8f1d38d8a06cb796d5b5d"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest042.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest042.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest042.htm": [
+     41844,
+     "6cd06e53bab0ce43d7872034478f41e904dae59fbaf203e8b4b876ee6981ca06"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest043.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest043.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest043.htm": [
+     17850,
+     "9f0ce0a67de782d7d914fbbf521bdbbc2864658fdd63ee2dbdfaa50fcf137516"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest044.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest044.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest044.htm": [
+     70001,
+     "737b27772f15c6795e4580e18aab29f14da80e61f6a460cbd859dac6acb92faa"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest045.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest045.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest045.htm": [
+     79171,
+     "411d1c74ac160d5319f788373e3fc0c3481d2a359dac51ad4f34d4591a398789"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest046.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest046.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest046.htm": [
+     48052,
+     "29b6329eae03f002d292c835fae67c38d8f95bbd6869f4b6ac8659873d4ae42b"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest047.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest047.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest047.htm": [
+     75013,
+     "fae225bdd169425a492591e40c5ca42686797308f232b5658819bdf4461b6c04"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest048.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest048.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest048.htm": [
+     29371,
+     "31ae16df1e03e2dc31b4d8140c98ca5a815f9f7b2b99c488d0ec9620c37c2fbf"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest049.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest049.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest049.htm": [
+     43527,
+     "f323412a9e1accbc1eb51d9ca10aa485b59d7839340b653110b2e1c2bb9fd1d1"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest050.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest050.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest050.htm": [
+     41927,
+     "596711999fadb6dc0d4494cd9670dfcc8ec39a173a4d8dbbe1676ab6532a27d5"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest051.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest051.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest051.htm": [
+     40617,
+     "4480c3599ecdba55c3e461871ee0f6065f7a97e81d33663fc1902d66de826205"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest052.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest052.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest052.htm": [
+     66005,
+     "8dda4df195e7b87cceb5ed8450ef9659608b795a3013171cfd8a300d3193aec1"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest053.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest053.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest053.htm": [
+     26557,
+     "80115a08e43443145a023f776cd2d650e6a56ef291efbda2d9a98856f44b70da"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest054.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest054.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest054.htm": [
+     53114,
+     "499e231ec93d9f56e35139a6abeff82e36927412cce76b836bf8420463e69957"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest055.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest055.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest055.htm": [
+     23455,
+     "8ba8ebf07ce23a243a98d96dbdc2ff6b97a98b237145fbe700636cb8225a8a60"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest056.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest056.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest056.htm": [
+     26683,
+     "e2b741ecb38a0287246745908548be41798409cbdf038e506eaace12ce869ded"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest057.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest057.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest057.htm": [
+     34058,
+     "6955df045098957eeb8a67113325cb501b10443cfa1b1f9a2cd3b49069271722"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest058.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest058.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest058.htm": [
+     218981,
+     "6e138af8c552c8ac02fa65d321c4c6ea81f4dadff8a85b5837f5b0cd556d0df2"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest059.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest059.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest059.htm": [
+     29413,
+     "8d70333778eebb9e3a7e14aa3dc4930ea68d6d93677a54777eb121fe551973ab"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest060.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest060.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest060.htm": [
+     127817,
+     "9ff1aa7f1ad79908b78b185a386151d91611d9f5b0a0b2733b9f2f8faafebae8"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest061.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest061.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest061.htm": [
+     55831,
+     "963a6da04051f337a356fa2554a8aa8eeb2c1c7770ee55e00a4969edfaa061cf"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest062.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest062.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest062.htm": [
+     20901,
+     "bcb9315fd5705a8078d86faf44d936509488362bac368e27fefea00c345b7246"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest063.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest063.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest063.htm": [
+     52797,
+     "1811e4cb6484e2afeec03d2fdae39c01a90d25f2c1e825e1f7ec5f602604bfea"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest064.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest064.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest064.htm": [
+     21544,
+     "7c98b55a6a9f1683bb22233509fbf2e863d37cba2546362b6a8eb4a2568ec073"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest065.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest065.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest065.htm": [
+     17674,
+     "6ef2ae3bcf218e91b65be20323f527a2a5b4dd9eda5c748b33b0119d4dc86534"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest066.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest066.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest066.htm": [
+     89484,
+     "8d2afc4fb568386dea801e402856f5ecea2506149ccd23ba30f2c12fc128b189"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest067.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest067.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest067.htm": [
+     69699,
+     "b69325ee10411904fc8fba517b993e21ceb58572b8b8bd87df99ff9630cc345c"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest068.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest068.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest068.htm": [
+     31762,
+     "cafe8db1f05c21c9b6078fd06738f6fe25cd8f31abfffdd2ba8d617d78d9f4f6"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest069.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest069.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest069.htm": [
+     152794,
+     "cc8638a8f40b9df138a6e22cc2f2e8878e937133e03ecdafdf72a730d7349624"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest070.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest070.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest070.htm": [
+     20056,
+     "4eff71fd4357fe7557816f4297cf9ba3d15000fde0e07ad1f2691ff919e4f8c5"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest071.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest071.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest071.htm": [
+     28848,
+     "0e404002254317d88492b26c7ef23bcffe33f37d48b7e5b79a4830caade4f799"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest072.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest072.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest072.htm": [
+     125146,
+     "8f8b082ddf4bf38133b4416d1576d7802f05e8c7e387a84fb49430d6b9300ba4"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest073.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest073.htm",
+   "note": "TITUS Avesta, the Yasna (page = chapter + 1; local only)",
+   "files": {
+    "TITUS/avest/avest073.htm": [
+     79161,
+     "d68d6b3b44cda6ae86e648359319cfb98325320617a623859d7bcb1da966a09a"
+    ]
+   }
+  },
+  {
+   "id": "Avesta-org/yasna_transcription.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.avesta.org/yasna/yasna_transcription.pdf",
+   "note": "Peterson, the Yasna after Geldner 1886 (CC BY 4.0)",
+   "files": {
+    "Avesta-org/yasna_transcription.pdf": [
+     382990,
+     "4e12ce557be5725698688c9febcaf605b4174660ff54cd03d764c60eedee9dc5"
+    ]
+   }
+  },
+  {
+   "id": "Avesta-org/yasna_transcription.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Avesta-org/yasna_transcription.pdf",
+   "note": "pdftotext -layout",
+   "files": {
+    "Avesta-org/yasna_transcription.txt": [
+     190412,
+     "a05ed6ba5f901fcf7d233ac0d59a824fceb0f76338fca2a97c928543f7903506"
+    ]
+   }
+  },
+  {
+   "id": "Archive-org--PD-translations/Darmesteter-1892--Le-Zend-Avesta-I_djvu.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/lezendavestatrad01darm/lezendavestatrad01darm_djvu.txt",
+   "note": "PD OCR text",
+   "files": {
+    "Archive-org--PD-translations/Darmesteter-1892--Le-Zend-Avesta-I_djvu.txt": [
+     1564251,
+     "3db90fb6c181b9e5cc0f12e47262369465da1665a136051e8d8cd6441e1e3659"
+    ]
+   }
+  },
+  {
+   "id": "Archive-org--PD-translations/Reichelt-1911--Avesta-Reader_djvu.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/39002003156933.med.yale.edu/39002003156933.med.yale.edu_djvu.txt",
+   "note": "PD OCR text",
+   "files": {
+    "Archive-org--PD-translations/Reichelt-1911--Avesta-Reader_djvu.txt": [
+     1048795,
+     "43bbf101355c29c7d3214c989195fb7248cbe541b5268a4109a36a3d4ac806a0"
     ]
    }
   }

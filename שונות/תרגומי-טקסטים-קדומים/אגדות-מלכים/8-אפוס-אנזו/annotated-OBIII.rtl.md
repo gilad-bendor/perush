@@ -57,7 +57,7 @@
 
 ### OBIII.6
 `[ša ana tāhāz]īya || tallikam | ṭēmka | i[dna]`
-> [אשר הלכת למערכ]תי? תן את טעמך!"
+> [אשר הלכת למלחמ]תי? תן את טעמך!"
 - **פירוק:** ~ SB II.42 בלי *mannu attā* (בשבר).
 - **תרגומים:** פוסטר: כמו SB II.42.
 - **הקבלה:** —
@@ -260,7 +260,7 @@
 
 ### OBIII.a+31
 `[qitrud (|) tāhā]zim | igdapuš || itūr | ana š[adîšu?]`
-> [עז־המער]כה התנשא – שב אל ה[רו?].
+> [עז־המלח]מה התנשא – שב אל ה[רו?].
 - **פירוק:** `[qitrud tāhā]zim igdapuš`; `itūr` – *târu* עבר 3; `ana š[adîšu?]`.
 - **תרגומים:** פוסטר: "[Valiant in battle], he was furious, he returned to [his] mountain" – בערך.
 - **הקבלה:** —

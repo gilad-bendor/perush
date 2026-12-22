@@ -99,7 +99,7 @@ binds Anzû" (*kamû*), not "who is like" – the apparent Exod 15:11 echo is no
 | *kiṣṣu ištahaṭ namurrassu* | `המעון – פשט את יפעתו.` | | | b+82 (OB II 5) |
 | *ilū māti issanahhurū ana ṭēmi* | `אלי הארץ פונים פעם אחר פעם אל הַטַּעַם.` | | | b+83 (OB II 6) |
 | *[n]arām libbīša umaʾʾaršu izakkaršu* | `את אהוב לבה – מצווה, אליו מדברת:` | | expect it in SB II | c+190 |
-| *idnī ninurta šūpâ narāmki* / *rapša irti muttabbila qabal anunti* | `תני את נִינוּרְתָּה, המופיע, אהובך,` / `רחב החזה, המוליך קרב ומלחמה!` | | `המוליך קרב ומלחמה` also I.14 | b+179–182 |
+| *idnī ninurta šūpâ narāmki* / *rapša irti muttabbila qabal anunti* | `תני את נִינוּרְתָּה, המופיע, אהובך,` / `רחב החזה, המוליך קרב ומדון!` | | `המוליך קרב ומדון` also I.14 | b+179–182 |
 
 **Terms** (Source | Hebrew | Tag | Notes | Lines): *gašru* | `כַּבִּיר` | – | Gilgameš, Maqlû; `גבור` stays *qarrādu*/*qardu* | passim ·
 *dapīnu* | `עָרִיץ` | – | Gilgameš | b+92… · *bukru* | `צֶאֱצָא` | – | EE (open decision 1) | I.2, b+111, b+132 ·

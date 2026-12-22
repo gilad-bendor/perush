@@ -1,0 +1,52 @@
+{
+"kind": "GEBET",
+"cth": "CTH 380.3",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 380.3 (TX 2015-08-29, TRde 2015-08-29)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] GÉME-TUM",
+"words": [],
+"mss": [
+[
+"A",
+"Vs.? lk. Kol. 1",
+"[ … ] ⸢GÉME⸣-TUM ¬¬¬"
+]
+],
+"tr": "[ ... ] Dienerin",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2'",
+"hl": "",
+"master": "pi-[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs.? r. Kol. 1",
+"pí-x x [ … ]"
+]
+],
+"tr": "[ ... ]",
+"trlang": "DE"
+}
+],
+"notes": {}
+}

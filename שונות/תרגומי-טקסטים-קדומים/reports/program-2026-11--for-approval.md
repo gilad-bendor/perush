@@ -26,8 +26,8 @@ last (the Iliad and the Odyssey close the program):
 | **The Sutta Nipāta** | ≈ 4,600 pādas | 2 | 20 | the oldest Pali verse |
 | **The Oresteia** | 3,796 lines | 2 | 21 | a trilogy is one whole |
 | **Plato's first tetralogy** (Euthyphro, Apology, Crito, Phaedo) | 40,910 words | 2 | 21 | the trial and death of Socrates as one whole |
-| **The Yasna's Young Avestan chapters** | ≈ 12,300 words | 1 | 8 | completes the Yasna (Round 7's Gāthās) |
-| **The Bṛhadāraṇyaka** and **the Chāndogya Upaniṣad** | ≈ 3,100 / 3,200 clauses | 1 + 1 | 10–11 | |
+| **The Yasna's Young Avestan chapters** | ≈ 12,300 words | 1 | 8 | completes the Yasna (Round 7's Gāthās). **Approved by the user, 2026-12-19** ("I approve", in the Round 9 session) |
+| **The Bṛhadāraṇyaka** and **the Chāndogya Upaniṣad** | ≈ 3,100 / 3,200 clauses | 1 + 1 | 10–11 | the Bṛhadāraṇyaka: **Approved by the user, 2026-12-19** ("I approve", in the Round 9 session); the Chāndogya: **Approved by the user, 2026-12-22** ("Yes: I approve", in the Round 10 session) |
 | **The Yašts**, all 21 | ≈ 1,007 stanzas | 1 | 20 | |
 | **The Zhuangzi's Inner Chapters** (borderline) | ≈ 3,000 lines | 1 | 15 | |
 | **SAA 10**, the scholars' letters to Esarhaddon and Assurbanipal (needs ORACC) | c. 390 letters (reported) | 2 | 27 (the last: it waits for ORACC) | the court's fears and cures, unguarded (eclipses, the substitute king, the king's grief); split by the scholars' professions |

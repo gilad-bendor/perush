@@ -306,7 +306,7 @@ Words used only in this text (the shared terms are in `../renderings.md`). Table
 | *pad₃* | `בחר` | | of the *en* chosen by the god | 353 |
 | *ḫul₂-la-na*; *dib* | `בשמחתה`; `עבר` | [equivalent] Lam 1:4 | = EWO 210 | 354 |
 | *e₂ ezem-ma*; *ezen dug₃* | `בית החגים`; `הטיב את החג` | [equivalent] 1 Sam 25:8; Esth 9:19; Hos 2:13 | `טוב` licensed by *dug₃* | 355 |
-| *šem₃*; *a₂-la₂*; *tigi*; *du₁₂* | `תֹּף־הַשֶּׁם`; `תֹּף־הָאַלָּה`; `תִּגִי`; `ניגן` | [equivalent] Isa 24:8; Ezek 26:13 | `תֹּף־` disambiguates `השם`, `האלה` | 356, 360 |
+| *šem₃*; *a₂-la₂*; *tigi*; *du₁₂* | `תוף־השֶׁם`; `תוף־האָלָה` (2026-12-22); `תִּגִי`; `ניגן` | [equivalent] Isa 24:8; Ezek 26:13 | `תֹּף־` disambiguates `השם`, `האלה` | 356, 360 |
 | *niĝ₂ šag₄ ḫul₂-le-da* | `הדבר המשמח את הלב` | [equivalent] Ps 104:15 | | 356 |
 | *a tu₅* | `במים רוחצים` | | Kramer "libations" not followed | 357 |
 | *gu-gin₇ mu-dur₇-ra*; *ulutim₂ … kur₂* | `*כחוט של טינופת*`; `תוארם … השתנה` | [equivalent] Lam 4:8 | *kur₂* "change" = `שנה` (not `נכר`) | 358 |

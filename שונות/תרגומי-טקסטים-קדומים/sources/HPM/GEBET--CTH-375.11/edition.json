@@ -1,0 +1,127 @@
+{
+"kind": "GEBET",
+"cth": "CTH 375.11",
+"citation": "E. Rieken et al. (ed.), hethiter.net/: CTH 375.11 (TX 2015-01-13, TRde 2015-05-29)",
+"sections": [
+{
+"id": "§ 1'",
+"title": "§ 1'",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1'",
+"hl": "",
+"master": "[ … {URU}]ḫatti iw[ar … pa]rkwi šane[zzi]",
+"words": [],
+"mss": [
+[
+"A",
+"1'",
+"[ … ]-x x x x [ … ] [ … {URU}]⸢ḫa-at⸣-ti i-w[a-ar? … ] [ … pá]r-ku-i ša-né-e[z-zi] ¬¬¬"
+]
+],
+"tr": "[ ... wie in] Ḫatti [ ... r]ein (und) angen[ehm ... ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2'",
+"hl": "",
+"master": "[iššaz]zi=aš=ma=kan [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"4'",
+"[iš-ša?-a]1z?-zi-⸢ya⸣-aš-ma-kán [ … ]"
+]
+],
+"tr": "[Er/sie führ]t sie (scil. die Opfer) aber [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 2'",
+"hl": "",
+"master": "[karuw]iliyaš=a [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"5'",
+"[ka-ru-ú?]-i-li-ya-ša [ … ]"
+]
+],
+"tr": "[Frü]heren aber [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 2'",
+"hl": "",
+"master": "[SÍSKUR{ḪI]}.A=a=šmaš parkwi [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"6'",
+"[SÍSKUR{ḪI]}.⸢A⸣-aš-ma-aš pár-ku-⸢i⸣ [ … ]"
+]
+],
+"tr": "Eure1 [Opfe]r aber rein (und) [angenehm …].",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ] šumāš [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"7'",
+"[ … ] šu-ma-a-aš [ … ] ¬¬¬"
+]
+],
+"tr": "[ ... ] EUCH2 [ ... ]",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … šu]mā[š … ]",
+"words": [],
+"mss": [
+[
+"A",
+"8'",
+"[ … šu]-ma-a-a[š … ] [ … ] x x [ … ]"
+]
+],
+"tr": "[ ... E]UC[H ... ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 2':1": "Ergänzt nach Bo 3322 7' (CTH 375.13).",
+"§ 2':T1": "Possessive Funktion ausgedrückt durch -šmaš.",
+"§ 2':T2": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert.",
+"T1": "Possessive Funktion ausgedrückt durch -šmaš.",
+"T2": "Der Fokus, der im hethitischen Text durch die Setzung des betonten Personalpronomens ausgedrückt ist, ist hier und im Folgenden mittels Großschreibung markiert."
+}
+}

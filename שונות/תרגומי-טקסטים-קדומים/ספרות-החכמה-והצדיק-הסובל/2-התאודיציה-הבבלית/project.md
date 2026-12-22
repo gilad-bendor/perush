@@ -159,7 +159,7 @@ eBL `reading-edition.md` (N, T, L, notes, every ATF line, incl. all `BabaLBCom1`
 | 71 | *iltapnū ītenšū muštemmiqū* | הדלו, חלשו – המעתירים | `אֲמַרְתֶּם שָׁוְא עֲבֹד אֱלֹהִים; וּמַה בֶּצַע` (מלאכי ג:יד) | [equivalent] | Also `אַךְ-רִיק זִכִּיתִי לְבָבִי` (תהלים עג:יג). |
 | 72 | *il-ligimīya* | באבי | `עֹדֶנּוּ בְאִבּוֹ לֹא יִקָּטֵף` (איוב ח:יב) | [equivalent] | *ligimû* "sprout" = youth; also 128. |
 | 73 | *labān appi* | ליטוף אף | — | [absent] | The Babylonian gesture of prayer. |
-| 74 | *ilka ša lā nēmeli … abšāna* | הלך שאין בו רווח – את העול גררתי | `טוֹב לַגֶּבֶר כִּי יִשָּׂא עֹל בִּנְעוּרָיו` (איכה ג:כז) | [divergence] | **The yoke in youth** (72–74): good in Lamentations, profitless here. |
+| 74 | *ilka ša lā nēmeli … abšāna* | הלך שאין בו רווח – את המוטה גררתי | `טוֹב לַגֶּבֶר כִּי יִשָּׂא עֹל בִּנְעוּרָיו` (איכה ג:כז) | [divergence] | **The yoke in youth** (72–74): good in Lamentations, profitless here. |
 | 74 | *ša lā nēmeli* | שאין בו רווח | `וּמַה-נּוֹעִיל כִּי נִפְגַּע-בּוֹ` (איוב כא:טו) | [equivalent] | Also `מַה יִּתְרוֹן לָאָדָם` (קהלת א:ג). |
 | 75 | *kī mašrê katûta* | במקום עושר – ריש | `רֵאשׁ וָעֹשֶׁר אַל-תִּתֶּן-לִי` (משלי ל:ח) | [equivalent] | The same pair; also `יְהוָה מוֹרִישׁ וּמַעֲשִׁיר` (שמואל א ב:ז). |
 | 76–77 | *ilânni kuṣṣudu … ana attašpil* | עולה עליי הנכה … ואני שפלתי | `הַגֵּר אֲשֶׁר בְּקִרְבְּךָ יַעֲלֶה עָלֶיךָ מַעְלָה מָּעְלָה; וְאַתָּה תֵרֵד מַטָּה מָּטָּה` (דברים כח:מג) | [equivalent] | **The same structure**: "rises above me … I went down". |
@@ -345,9 +345,9 @@ eBL `reading-edition.md` (N, T, L, notes, every ATF line of 144–297 with all `
 | 237 | (same) | | `הִנֵּה הַגֶּבֶר לֹא יָשִׂים אֱלֹהִים מָעוּזּוֹ: וַיִּבְטַח בְּרֹב עָשְׁרוֹ` (תהלים נב:ט) | [equivalent] | The man without God who trusts in wealth. |
 | 238 | *šaggāšu kakkašu ireddīšu* | רוצח – נשקו ירדפנו | `יִבְרַח מִנֵּשֶׁק בַּרְזֶל; תַּחְלְפֵהוּ קֶשֶׁת נְחוּשָׁה` (איוב כ:כד) | [equivalent] | Zophar: the weapon overtakes the wicked. |
 | 239 | *ša lā tubaʾʾû ṭēm ili mīnû kušīrka* | אשר לא תחפש את דעת האל – מה כשרונך? | `וּמַה-נּוֹעִיל כִּי נִפְגַּע-בּוֹ` (איוב כא:טו) | [divergence] | The question reversed: in Job the wicked ask what serving God profits; the friend asks what life without the god's will profits. |
-| 240 | *šādid nīr ili lū baḫi sadir akalšu* | מושך מוטת האל – יהי רזה, סדור לחמו | `טוֹב-מְעַט בְּיִרְאַת יְהוָה מֵאוֹצָר רָב וּמְהוּמָה בוֹ` (משלי טו:טז) | [equivalent] | Little but secure, with piety. |
+| 240 | *šādid nīr ili lū baḫi sadir akalšu* | מושך עול האל – יהי רזה, סדור לחמו | `טוֹב-מְעַט בְּיִרְאַת יְהוָה מֵאוֹצָר רָב וּמְהוּמָה בוֹ` (משלי טו:טז) | [equivalent] | Little but secure, with piety. |
 | 240 | (same) | | `וְלֹא-רָאִיתִי צַדִּיק נֶעֱזָב; וְזַרְעוֹ מְבַקֶּשׁ-לָחֶם` (תהלים לז:כה) | [equivalent] | Also `הַטְרִיפֵנִי לֶחֶם חֻקִּי` (משלי ל:ח). |
-| 240 | *nīr ili* | מוטת האל | `הָבִיאוּ אֶת צַוְּארֵיכֶם בְּעֹל מֶלֶךְ בָּבֶל וְעִבְדוּ אֹתוֹ וְעַמּוֹ וִחְיוּ` (ירמיהו כז:יב) | [equivalent] | Bearing the yoke as the condition of life; the yoke-bar, `הַמּוֹטָה` (ירמיהו כח:י). |
+| 240 | *nīr ili* | עול האל | `הָבִיאוּ אֶת צַוְּארֵיכֶם בְּעֹל מֶלֶךְ בָּבֶל וְעִבְדוּ אֹתוֹ וְעַמּוֹ וִחְיוּ` (ירמיהו כז:יב) | [equivalent] | Bearing the yoke as the condition of life; the yoke-bar, `הַמּוֹטָה` (ירמיהו כח:י). |
 | 240 | (same) | | `וָאֶשְׁבֹּר מֹטֹת עֻלְּכֶם` (ויקרא כו:יג) | [divergence] | God breaks the yoke-bars; here the yoke is the god's own. |
 | 241 | *šāra ṭāba ša ili šiteʾʾē-ma* | את הרוח הטובה של האל – בקש | `רוּחֲךָ טוֹבָה; תַּנְחֵנִי בְּאֶרֶץ מִישׁוֹר` (תהלים קמג:י) | [cognate] | *ṭābu* = `טוב`, *šāru* = `רוח`: "your good spirit / wind". |
 | 242 | *ša šattu tuḫalliqu tarâb ana surri* | את אשר בשנה איבדת – תחליף לרגע | `בְּרֶגַע קָטֹן עֲזַבְתִּיךְ; וּבְרַחֲמִים גְּדֹלִים אֲקַבְּצֵךְ` (ישעיהו נד:ז) | [equivalent] | The moment against the long time. |
