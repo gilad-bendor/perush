@@ -41,13 +41,13 @@ each file (always vocalize `אָסוּרִי`, `אָסוּרָאיַנָה`, `ט
 | Śilpa Kaśyapa | שִׁילְפָּה קַשְׁיַפָּה | Kaśyapa Naidhruvi | קַשְׁיַפָּה נַיְדְהְרוּבִי |
 | Vāc (the goddess Speech) | וָאץ' ("הדיבור") | Ambhiṇī | אַמְבְּהִינִי |
 | Āditya (the Sun) | השמש | Vājasaneya Yājñavalkya | יָאגְ'נַוַלְקְיָה בן וָאגַ'סַנִי |
-| Sāñjīvīputra | בן סָאנְגִ'יוִי | Māṇḍūkāyani | מָאנְדוּקָאיַנִי |
+| Sāñjīvīputra | בֶּן־סָאנְגִ'יוִי | Māṇḍūkāyani | מָאנְדוּקָאיַנִי |
 | Māṇḍavya | מָאנְדַוְיָה | Kautsa | קָאוּטְסָה |
 | Māhitthi | מָאהִיטְּתְהִי | Vāmakakṣāyaṇa | וָאמַקַקְשָׁאיַנָה |
 | Yajñavacas Rājastambāyana | יַגְ'נַוַצַ'ס רָאגַ'סְטַמְבָּאיַנָה | Tura Kāvaṣeya | טוּרָה קָאוַשֵׁיָה |
 | Prajāpati ★ | פְּרַגָ'אפַּתִי | | |
 
-**6.5.1–2, the mothers' names** (X-*īputra* = "the son of the woman of X's line": `בן` + the mother's name in -ִי):
+**6.5.1–2, the mothers' names** (X-*īputra* = "the son of the woman of X's line": `בֶּן־` + the mother's name in -ִי):
 Pautimāṣī פָּאוּטִימָאשִׁי; Kātyāyanī קָאטְיָאיַנִי; Gautamī גָּאוּטַמִי; Bhāradvājī בְּהָארַדְוָאגִ'י; Pārāśarī פָּארָאשַׁרִי; Aupasvastī אָאוּפַּסְוַסְטִי; Kauśikī קָאוּשִׁיקִי; Ālambī אָלַמְבִּי; Vaiyāghrapadī וַיְיָאגְהְרַפַּדִי; Kāṇvī קָאנְוִי; Kāpī קָאפִּי;
 Ātreyī אָטְרֵיִי; Vātsī וָאטְסִי; Vārkāruṇī וָארְקָארוּנִי; Ārtabhāgī אָרְטַבְּהָאגִי; Śauṅgī שָׁאוּנְגִי; Sāṃkṛtī סָאמְקְרִיטִי; Ālambāyanī אָלַמְבָּאיַנִי; Jāyantī גָ'איַנְטִי; Māṇḍūkāyanī מָאנְדוּקָאיַנִי (the mother; Māṇḍūkāyani of 6.5.4 is a man); Māṇḍūkī מָאנְדוּקִי;
 Śāṇḍilī שָׁאנְדִילִי; Rāthītarī רָאתִיטַרִי; Bhālukī בְּהָאלוּקִי; the two Krauñcikī-sons שני בני קְרָאוּנְצִ'יקִי; Vaidabhṛtī וַיְדַבְּהְרִיטִי; Kārśakeyī קָארְשַׁקֵיִי; Prācīnayogī פְּרָאצִ'ינַיוֹגִי; Sāñjīvī סָאנְגִ'יוִי; Prāśnī פְּרָאשְׁנִי (Āsurivāsin `היושב אצל אָסוּרִי`).

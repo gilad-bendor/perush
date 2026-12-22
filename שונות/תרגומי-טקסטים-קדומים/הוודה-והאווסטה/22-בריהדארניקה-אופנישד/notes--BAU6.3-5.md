@@ -6,16 +6,16 @@ Hume's 1921 text of 6.4 is complete: in this edition nothing is left out or put 
 ## Decisions
 - **6.3 the frame** (6.3.2a): Śaṅkara, two oblations and one pouring: *saṃsrava* `השארית` (MW "blended remainder"), *ava-√nī* `שפך`, *mantha* `התערובת`. The titles are those of T2's 6.1 (`הבכיר, המעולה, המיטב, הבסיס, השלמות, המעון, הריבוי`).
   The run is 6.1's own, title then bearer (*vasiṣṭhā – vāc*, *pratiṣṭhā – cakṣus* …); the pourings cut it two by two, so each title shares its pouring with the breath before it. Hume prints it by the run. Said at 6.3.2b.
-- ***viśva* / *sarva*** `לכולם` / `לכול`: two words for "all", two oblations.
+- ***viśva* / *sarva*** `לכל דבר` / `לכול`: two words for "all", two oblations (review R4: both are singular; `לכולם` was a plural).
 - ***X asi*** `X את` (feminine, `התערובת`); at 6.3.5b the Sanskrit turns to "he", and so does the Hebrew (note: *mantha* m., the breath).
-- ***āmaṃsi, āmaṃ hi*** `חושבת את (אָמַמְסִי); חשבי נא (אָמַמְהִי)`, from *ā-√man*, as Hume. DCS leaves the words out; Śaṅkara does not explain them; the Mādhyandina has *āmo 'sy āmaṃ hi te mayi*. The two words were added to the פירוק by hand, with `(?)`.
+- ***āmaṃsi, āmaṃ hi*** `חושבת את (אָמַמְסִי); חשבי (אָמַמְהִי) על גדולתך (?)`, from *ā-√man*, as Hume. DCS leaves the words out; Śaṅkara does not explain them; the Mādhyandina has *āmo 'sy āmaṃ hi te mayi*. The two words were added to the פירוק by hand, with `(?)`.
 - ***saṃvarga*** `החוטף־כליל` (KSU2 2.7), ***vidharaṇa*** `המחזיק לחוד` (4.4.22k), ***āvṛt*** `סדר־הטקס` (AB 7–8), ***grāmya*** `של היישוב` (RV 10.90), ***dhātṛ*** `המעמיד` (RV 10.18), ***sarvam āyur*** `למלוא החיים` (2.1), all by precedent.
 - **Grains** (6.3.13d): *māṣa* `מאש` (black gram), *aṇu* `דוחן`, *priyaṅgu* `זיפן` (*Panicum italicum*), *khalva* `לבלב` (Śaṅkara *niṣpāva, valla*; MW only "a kind of grain or leguminous plant"), *khalakula* `דוליכוס` (MW *kulattha*, *Dolichos uniflorus*).
 - ***upa-√ās* + *adhas*** (6.4.2b–c) `סגד לה למטה`: the verb of all the worshippings of this book; the note gives its double sense.
 - ***adhopahāsa*** `"משחק שלמטה" (בזיווג)`: the text's own word (MW "sexual intercourse"), kept because it takes up *adhas*; *upahāsa* `משחק` (6.4.12k).
-- ***artha*** (6.4.9–11, 21) `אברו` (Śaṅkara *prajananendriya*); ***muṣkau*** of the woman `שתי השפתיים` (MW, Hume). ***sam-√bhū*** `נוצר` in 6.4.9a, copied from KSU2 2.11.
+- ***artha*** (6.4.9–11, 21) `אברו` (Śaṅkara *prajananendriya*); ***muṣkau*** of the woman `שתי השפתיים` (Hume; MW only "pudenda muliebria", dual). ***sam-√bhū*** `נוצר` in 6.4.9a, copied from KSU2 2.11.
 - ***abhi-prāṇ* / *apān*** (6.4.10–11) `ינשום אליה` / `ישאף`: *apāna* is the in-breath in the corpus, and "I take" ends with drawing in. Hume has the opposite directions (quoted).
-- **6.4.7** translated as it stands; the note says in one sentence that the text tells the husband to force his wife. *kāmam* `כחשקו` goes with the second clause (*enām* must stand second); Hume takes it with "grant".
+- **6.4.7** translated as it stands; the notes say in plain words that the text tells the husband of an unwilling wife to buy her consent and, if she still refuses, to beat her and force her. *kāmam* `כחשקו` goes with the second clause (*enām* must stand second); Hume takes it with "grant".
 - **6.4.13b** *ahatavāsas* `לבושה בגד חדש` (Śaṅkara); Hume carries the "not" on ("nor put on fresh clothes").
 - **6.4.17** the learned daughter: Śaṅkara's restriction to household matters is quoted as his, with "the text does not say so".
 - **6.4.20** = AB 8.27.4a's Hebrew with the bride's feminine (`אני זה, את היא`); *ama* + *sā* = *sāman* is said in the note (1.3.22).
@@ -51,7 +51,7 @@ RV 3.62.10 (6.3.6a, e, h) is copied. New here, by the Rigveda's renderings: 1.90
 - DCS corrected: 6.3.6e *uṣasaḥ* (nom. pl.); 6.4.13a *vindet* (√*vid* "find"); 6.4.13c *upahanyāt* against the base's *apahanyāt*; 6.4.18c *vā ārṣabheṇa*; 6.4.21e *ādhattām* (dual); 6.4.23b *evā*; 6.4.23d *avarām*; 6.4.27b *dhātave* (√*dhā* "suck").
 
 ## Open readings
-- 6.3.5a; 6.4.3c–d the division of *carmādhiṣavaṇe samiddho madhyatas tau muṣkau*; 6.4.4d (Hume joins it to 6.4.5a); 6.4.12l *para* "enemy" (Śaṅkara) or "superior" (Hume); 6.4.19d *prapūrvyām*; 6.4.23d what "it" is; 6.4.24b *upasandyām* and who is the subject of *chaitsīt*; 6.4.25b *anantarhitena* "with nothing between" (Śaṅkara) or "not put inside" (Hume).
+- 6.3.5a; 6.4.3c–d the division of *carmādhiṣavaṇe samiddho madhyatas tau muṣkau*; 6.4.4d (Hume joins it to 6.4.5a); 6.4.12l *para* "enemy" (Śaṅkara) or "superior" (Hume); 6.4.19d *prapūrvyām*; 6.4.23d what "it" is; 6.4.24b *upasandyām* and who is the subject of *chaitsīt* (active, `יקטע (דבר)`); 6.4.2d *ātmana eva* "out of himself" or "for himself" (Hume); 6.4.2e *abhyasṛjata* (MW "assail", Śaṅkara "joined", Hume "impregnated"); 6.4.13c *apahanyāt* (rendered by *upahanyāt*); 6.4.15a *piṅgala* of the eyes (Hume); 6.4.25b *anantarhitena* "with nothing between" (Śaṅkara) or "not put inside" (Hume).
 
 ## The text on its own terms
 - A man alone can make a whole Soma sacrifice in a cup: the priests' sounds are addressed to porridge (6.3.4).
@@ -61,12 +61,12 @@ RV 3.62.10 (6.3.6a, e, h) is copied. New here, by the Rigveda's renderings: 1.90
 - Lost seed is lost power, not impurity: one takes it back and rubs it in (6.4.5).
 - The same pair of verbs, "I take" and "I put", serves honour and seed (6.4.7–11).
 - A learned daughter is wished for by the same rite as a learned son (6.4.17).
-- The first word the child hears is "Speech", and his first, secret name is "Veda" (6.4.25–26).
+- The word spoken into the newborn's ear is "Speech", and his first, secret name is "Veda" (6.4.25–26).
 - The praise at the end is for the son who passes his father and grandfather (6.4.28).
 - The last lineage names every teacher by his mother, down to Prāśnī's son (6.5.1–2).
 
 ## Key parallels (shared motifs, no contact)
-Job 14:8–9 (6.3.7a: the stump that sprouts); Lev 15:16 (6.4.5a: seed lost); Lev 15:19 (6.4.13a: the days of the period); Isa 7:15 (6.4.25b: curds and honey for the newborn). Inside the corpus: 1.3.22, 1.4.3, 1.5.17, 4.4.22, 6.1, 6.2.13; AB 8.27; KSU2 2.3, 2.11; SVU 6.22; SB 1.8.1.
+Job 14:8–9 (6.3.7a: the stump that sprouts); Lev 15:16 (6.4.5a: seed lost); Lev 15:19 (6.4.13a: the days of the period); Isa 7:15 (6.4.25b: curds and honey for the newborn). Inside the corpus: 1.3.22, 1.4.3, 1.5.17, 4.4.22, 6.1, 6.2.13; AB 8.27; KU1 1.8 (the losses of 6.4.12); KSU2 2.3, 2.11; SVU 6.22; SB 1.8.1.
 
 ## For the consistency pass
 - Splits: *kaṃsa* `גביע` / `גביע־מתכת` (6.4.13a); *sarpis* `חמאה` / *ghṛta*, *ājya* both `חמאה מזוקקת`; *sam-√bhū* `נוצר` / `הזדווג` / `נעשה`; *vāc* `הדיבור` / `וָאץ'` (6.5.3); *marya* `בחור`; *indriya* `עוצמה` / `חוש`; *upa-√han* `הכה` / `נגע`.
