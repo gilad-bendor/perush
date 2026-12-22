@@ -69,4 +69,4 @@ Ps 33:9 (1.5.18b: speech that comes to be); Gen 27:4 (1.5.17b: the dying father)
 
 ## For the consistency pass
 - Collisions: √*kṣi* `כלה` here and *vi-√naś* `כָלוּ` (1.3.7e); *vi-√i* and *pra-√i* both `הסתלק`; *āvṛta* `מכוסה` (1.2.1b) but *channa* `עטוף`.
-- Splits: *pāṅkta* `מחומש` here (ŚB 1.2.3) / `בן חמישה` TU1 1.7.4; *pratīka* `חזית` here / `חזות` RV; *sādhāraṇa* `משותף` here (AB) / `כללי` RV; *dhī* `הגות` (1.5.2za, 1.5.3c; KSU `מחשבה`).
+- Splits: *pāṅkta* `מחומש` (ŚB 1.2.3; TU1 1.7.4 aligned at the consistency pass); *pratīka* `חזית` here / `חזות` RV; *sādhāraṇa* `משותף` here (AB) / `כללי` RV; *dhī* `הגות` (1.5.2za, 1.5.3c; KSU `מחשבה`).

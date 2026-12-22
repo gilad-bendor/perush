@@ -61,7 +61,7 @@ All eight lines have the same words in the same order as ISA 15a–18b (15, 16, 
 
 ## New words and names
 *vāyura* `שהרוח בו` 5.1.1e | *śikṣ* `למד` 5.2.3i | *bhāḥsatya* `שאמיתתו נהרה` 5.6.1a | *ghoṣa* `קול` 5.9.1d | *ahima* `בלי כפור` 5.10.1l | *vyāhita* `חולה` 5.11.1a | *pūy* `הבאיש`, 5.12.1c | *samyañc* `נפגש` 5.13.3c | *kṣaṇitu* `פציעה` 5.13.4d | *upari* `מעל` 5.14.3h |
-*ojīyas* `חזק יותר` 5.14.4k | *prati-√grah* `קיבל` 5.14.5f | *upasthāna* `העמידה לפני` 5.14.7a | *saṃ-√psā* `בלע` 5.14.8f. Names: Kauravyāyaṇīputra `בן קָאוּרַוְיָאיַנִי`, Prātṛda `פְּרָאטְרִידָה`, Buḍila Āśvatarāśvi `בּוּדִילָה אָשְׁוַטַרָאשְׁוִי`.
+*ojīyas* `חזק יותר` 5.14.4k | *prati-√grah* `קיבל` 5.14.5f | *upasthāna* `העמידה לפני` 5.14.7a | *saṃ-√psā* `בלע` 5.14.8f. Names: Kauravyāyaṇīputra `בֶּן־קָאוּרַוְיָאיַנִי`, Prātṛda `פְּרָאטְרִידָה`, Buḍila Āśvatarāśvi `בּוּדִילָה אָשְׁוַטַרָאשְׁוִי`.
 
 ## Base slips (corrected and noted in the entry)
 - 5.2.3h `damyata`; 5.12.1f `praṇa` (TITUS too); 5.14.2a `yajūṣi`; 5.14.4k `ogīya` = *ojīyaḥ* (TITUS); 5.14.5e `ānubrūyāt`; 5.14.7b `catuṣpadi`. **Not slips:** 5.1.1e *vāyuraṃ kham* (*vāyura* "windy", MW, TITUS); 5.14.8c *cakara*, first person.
@@ -84,5 +84,5 @@ All eight lines have the same words in the same order as ISA 15a–18b (15, 16, 
 Jer 23:24 (5.1.1a: "full"); Mic 6:8 (5.2.3g: three demands); Deut 8:3 (5.12.1a: not by bread alone); Job 42:5 (5.14.4e: hearing and seeing). Inside the corpus: ISA 15–18; 1.3.22, 1.6.1 (*uktha*), 2.3.1 (*satya*), 2.3.3–5, 4.2.2 (sun and eye), 4.1.4 (seeing is truth), 4.4.22 (5.6); KENA 3; KU2 4.1, 4.12–13; TU1 1.5.
 
 ## For the consistency pass
-- Splits: *kha* `פתח` / `חלל` (PRU, MUU: lists of elements); *svar* `סוּוַר` as a cry / `האור`; *hanta* `הַנְטַה` / `הבה`; *gaya* `גַיַה` / `משק־הבית`; *raśmi* `קרן` / `מיתר`; *ghoṣa* and *śabda* both `קול`; *purāṇa* `קדמון` (also KU1, SVU) / `עתיק` (BAU4.3-4) / `מסורת־הקדם` (the literature); *pada* `רגל` / `עקבה`, `מדרך`.
+- Splits: *kha* `פתח` / `חלל` (PRU, MUU: lists of elements); *svar* `סוּוַר` as a cry / `האור`; *hanta* `הַנְטַה` / `הבה`; *gaya* `גַיַה` / `משק־הבית`; *raśmi* `קרן` / `מיתר`; *ghoṣa* and *śabda* both `קול`; *purāṇa* `קדמון` (also KU1, SVU, BAU4.4) / `מסורת־הקדם` (the literature); *pada* `רגל` / `עקבה`, `מדרך`.
 - Gates: `[היתר שם: Savitṛ]` in 5.14.4q, 5a, 5e: *sāvitrī* is the verse, not the god.
