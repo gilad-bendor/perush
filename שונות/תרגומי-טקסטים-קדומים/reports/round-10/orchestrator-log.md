@@ -47,7 +47,7 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 - 2026-12-22 20:46 UTC: run 5 done; no blocking question. Its slot goes to run 6 (2 agents: a reviewer beside the translator). Its eight splits are for the finalization.
 - 2026-12-22 21:50 UTC: run 6 done; no blocking question. Only run 7 is left. The lead prepares the finalization (the splits of runs 1–6) meanwhile.
 - 2026-12-22 22:25 UTC: run 7 done: **all runs done**; no question for the user. Finalization (`finalization-plan.md`): batch A committed (110 lines), batches B and C running side by side.
-- 2026-12-22 23:15 UTC: the finalization is done (batches A, B, C; 63 verifier runs; `final.md`). **Round 10 is complete**: squash into `main`, then Round 11's session.
+- 2026-12-22 22:45 UTC: the finalization is done (batches A, B, C; 63 verifier runs; `final.md`). **Round 10 is complete**: squash into `main`, then Round 11's session.
 
 ## Handoff
 Nothing is left in this round. The next work is Round 11, in its own session.
