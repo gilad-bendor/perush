@@ -1,0 +1,12 @@
+# Rigveda 5.72 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	ā́ mitré váruṇe vayáṃ	`ā́` – ā́ (invariable; LP) ‖ `mitré` – mitrá- (nominal stem; LOC.M.SG) ‖ `váruṇe` – váruṇa- (nominal stem; LOC.M.SG) ‖ `vayám` – ahám (pronoun; NOM.PL)
+1b	gīrbhír juhumo atrivát	`gīrbhíḥ` – gír- ~ gīr- (nominal stem; INS.F.PL) ‖ `juhumaḥ` – √hu- (root; PL.1.IND.PRS.ACT) ‖ `atrivát` – atrivát (invariable)
+1c	ní barhíṣi sadataṃ sómapītaye	`ní` – ní (invariable; LP) ‖ `barhíṣi` – barhís- (nominal stem; LOC.N.SG) ‖ `sadatam` – √sad- (root; DU.2.IMP.AOR.ACT) ‖ `sómapītaye` – sómapīti- (nominal stem; DAT.F.SG)
+2a	vraténa stho dhruvákṣemā	`vraténa` – vratá- (nominal stem; INS.N.SG) ‖ `sthaḥ` – √as- 1 (root; DU.2.IND.PRS.ACT) ‖ `dhruvákṣemā` – dhruvákṣema- (nominal stem; NOM.M.DU)
+2b	dhármaṇā yātayájjanā	`dhármaṇā` – dhárman- (nominal stem; INS.N.SG) ‖ `yātayájjanā` – yātayájjana- (nominal stem; NOM.M.DU)
+2c	ní barhíṣi sadataṃ sómapītaye	`ní` – ní (invariable; LP) ‖ `barhíṣi` – barhís- (nominal stem; LOC.N.SG) ‖ `sadatam` – √sad- (root; DU.2.IMP.AOR.ACT) ‖ `sómapītaye` – sómapīti- (nominal stem; DAT.F.SG)
+3a	mitráś ca no váruṇaś ca	`mitráḥ` – mitrá- (nominal stem; NOM.M.SG) ‖ `ca` – ca (invariable) ‖ `naḥ` – ahám (pronoun; GEN.PL) ‖ `váruṇaḥ` – váruṇa- (nominal stem; NOM.M.SG) ‖ `ca` – ca (invariable)
+3b	juṣétāṃ yajñám iṣṭáye	`juṣétām` – √juṣ- (root; DU.3.IMP.AOR.MED) ‖ `yajñám` – yajñá- (nominal stem; ACC.M.SG) ‖ `iṣṭáye` – iṣṭí- (nominal stem; DAT.F.SG)
+3c	ní barhíṣi sadatāṃ sómapītaye	`ní` – ní (invariable; LP) ‖ `barhíṣi` – barhís- (nominal stem; LOC.N.SG) ‖ `sadatām` – √sad- (root; DU.3.IMP.AOR.ACT) ‖ `sómapītaye` – sómapīti- (nominal stem; DAT.F.SG)

@@ -1,0 +1,23 @@
+# Rigveda 5.67 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	báḷ itthā́ deva niṣkr̥tám	`báṭ` – báṭ (invariable) ‖ `itthā́` – itthā́ (invariable) ‖ `devā =` – devá- (nominal stem; VOC.M.DU) ‖ `niṣkr̥tám` – niṣkr̥tá- (nominal stem; ACC.N.SG)
+1b	ā́dityā yajatám br̥hát	`ā́dityā` – ādityá- (nominal stem; VOC.M.DU) ‖ `yajatám` – yajatá- (nominal stem; ACC.N.SG) ‖ `br̥hát` – br̥hánt- (nominal stem; ACC.N.SG)
+1c	váruṇa mítrā́ryaman	`váruṇa` – váruṇa- (nominal stem; VOC.M.SG) ‖ `mítra` – mitrá- (nominal stem; VOC.M.SG) ‖ `áryaman` – áryaman- (nominal stem; VOC.M.SG)
+1d	várṣiṣṭhaṃ kṣatrám āśāthe	`várṣiṣṭham` – várṣiṣṭha- (nominal stem; ACC.N.SG.SUP) ‖ `kṣatrám` – kṣatrá- (nominal stem; ACC.N.SG) ‖ `āśāthe` – √aś- (root; DU.2.IND.PRF.MED)
+2a	ā́ yád yóniṃ hiraṇyáyaṃ	`ā́` – ā́ (invariable; LP) ‖ `yát` – yá- (pronoun; ACC.N.SG) ‖ `yónim` – yóni- (nominal stem; ACC.M.SG) ‖ `hiraṇyáyam` – hiraṇyáya- (nominal stem; ACC.M.SG)
+2b	váruṇa mítra sádathaḥ	`váruṇa` – váruṇa- (nominal stem; VOC.M.SG) ‖ `mítra` – mitrá- (nominal stem; VOC.M.SG) ‖ `sádathaḥ` – √sad- (root; DU.2.AOR.ACT)
+2c	dhartā́rā carṣaṇīnā́m	`dhartā́rā` – dhartár- (nominal stem; NOM.M.DU) ‖ `carṣaṇīnā́m` – carṣaṇí- (nominal stem; GEN.F.PL)
+2d	yantáṃ sumnáṃ riśādasā	`yantám` – √yam- (root; DU.2.IMP.AOR.ACT) ‖ `sumnám` – sumná- (nominal stem; ACC.N.SG) ‖ `riśādasā` – riśā́das- (nominal stem; VOC.M.DU)
+3a	víśve hí viśvávedaso	`víśve` – víśva- (nominal stem; NOM.M.PL) ‖ `hí` – hí (invariable) ‖ `viśvávedasaḥ` – viśvávedas- (nominal stem; NOM.M.PL)
+3b	váruṇo mitró aryamā́	`váruṇaḥ` – váruṇa- (nominal stem; NOM.M.SG) ‖ `mitráḥ` – mitrá- (nominal stem; NOM.M.SG) ‖ `aryamā́` – áryaman- (nominal stem; NOM.M.SG)
+3c	vratā́ padéva saścire	`vratā́` – vratá- (nominal stem; ACC.N.PL) ‖ `padā́` – padá- (nominal stem; ACC.N.PL) ‖ `iva` – iva (invariable) ‖ `saścire` – √sac- (root; PL.3.IND.PRF.MED)
+3d	pā́nti mártyaṃ riṣáḥ	`pā́nti` – √pā- 1 (root; PL.3.IND.PRS.ACT) ‖ `mártyam` – mártya- (nominal stem; ACC.M.SG) ‖ `riṣáḥ` – ríṣ- (nominal stem; ABL.F.SG)
+4a	té hí satyā́ r̥taspŕ̥śaḥ-	`té` – sá- ~ tá- (pronoun; NOM.M.PL) ‖ `hí` – hí (invariable) ‖ `satyā́ḥ` – satyá- (nominal stem; NOM.M.PL) ‖ `r̥taspŕ̥śaḥ` – r̥taspŕ̥ś- (nominal stem; NOM.M.PL)
+4b	r̥tā́vāno jáne-jane	`r̥tā́vānaḥ` – ŕ̥tāvan- (nominal stem; NOM.M.PL) ‖ `jáne-jane` – jána- (nominal stem; LOC.M.SG)
+4c	sunīthā́saḥ sudā́navo	`sunīthā́saḥ` – sunīthá- (nominal stem; NOM.M.PL) ‖ `sudā́navaḥ` – sudā́nu- (nominal stem; NOM.M.PL)
+4d	-aṃhóś cid urucákrayaḥ	`aṃhóḥ` – aṃhú- (nominal stem; ABL.SG) ‖ `cit` – cid (invariable) ‖ `urucákrayaḥ` – urucákri- (nominal stem; NOM.M.PL)
+5a	kó nú vām mitrā́stuto	`káḥ` – ká- (pronoun; NOM.M.SG) ‖ `nú` – nú (invariable) ‖ `vām` – tvám (pronoun; GEN.DU) ‖ `mitra` – mitrá- (nominal stem; VOC.M.SG) ‖ `ástutaḥ` – ástuta- (nominal stem; NOM.M.SG)
+5b	váruṇo vā tanū́nām	`váruṇaḥ` – váruṇa- (nominal stem; NOM.M.SG) ‖ `vā` – vā (invariable) ‖ `tanū́nām` – tanū́- (nominal stem; GEN.F.PL)
+5c	tát sú vām éṣate matír	`tát` – sá- ~ tá- (pronoun; ACC.N.SG) ‖ `sú` – sú (invariable) ‖ `vām` – tvám (pronoun; ACC.DU) ‖ `ā́` – ā́ (invariable; LP) ‖ `īṣate` – √īṣ- (root; SG.3.IND.PRS.MED.DES) ‖ `matíḥ` – matí- (nominal stem; NOM.F.SG)
+5d	átribhya éṣate matíḥ	`átribhyaḥ` – átri- (nominal stem; ABL.M.PL) ‖ `ā́` – ā́ (invariable; LP) ‖ `īṣate` – √īṣ- (root; SG.3.IND.PRS.MED.DES) ‖ `matíḥ` – matí- (nominal stem; NOM.F.SG)

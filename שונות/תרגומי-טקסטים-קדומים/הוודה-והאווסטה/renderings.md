@@ -60,7 +60,7 @@ In the apparatus, Sanskrit and Avestan words are written in Latin transliteratio
   §7 at every occurrence.
 
 ## 3. Names (binding; checked by script: where the source regex matches the folded line, the Hebrew must be in it)
-Rows marked **(BAU)** apply to the Bṛhadāraṇyaka Upaniṣad only. Rows marked **(RV 7)**, **(RV 2)**, **(RV 3)** or **(RV 4)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3), Book 3 (Round 9 run 1) and Book 4 (Round 10 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
+Rows marked **(BAU)** apply to the Bṛhadāraṇyaka Upaniṣad only. Rows marked **(RV 7)**, **(RV 2)**, **(RV 3)**, **(RV 4)** or **(RV 5)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3), Book 3 (Round 9 run 1) Book 4 (Round 10 run 1) and Book 5 (Round 11 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
 s, ṛ = r, ϑ = th, ə = e, spaces around words). A name used as a common noun in another text (Agni = fire, Mitra =
 friend, Vṛtra = obstacle) is written here only for the texts where it is a name (§3.2 says how the common noun is
 rendered).
@@ -71,7 +71,7 @@ rendered).
 | Indra | ` indr(?!iy)` | `אִינְדְּרָה` |  | the storm and warrior god; Av. Indra a demon (Vd 10.9) |
 | Vṛtra (RV 1.32) | ` vrtr` | `וְרִטְרָה` |  | "the Obstruction" (√*vr̥* "cover, block"); the dossier's form |
 | Tvaṣṭṛ | ` tvast` | `תְּוַשְׁטָר` |  | the divine craftsman (the dossier's form) |
-| Dānu (1.32.9) | ` danu` | `דָּאנוּ` |  | Vṛtra's mother |
+| Dānu (1.32.9) | ` danu(?!c\|m)` | `דָּאנוּ` |  | Vṛtra's mother |
 | Varuṇa | ` varun` | `וַרוּנָה` |  | lord of the truth-order and its fetters (AB: the god who demands the son) |
 | Mitra–Varuṇa (ŚB 1.8.1.7) | ` mitravarun` | `מִיטְרָה וְוַרוּנָה` | ★ |  |
 | Soma | ` som(?!a \|ak)` | `סוֹמָה` | ★ | the pressed drink and its god (`סומה` "blind") |
@@ -167,6 +167,18 @@ rendered).
 | Sāhadevya (RV 4) | ` sahadev` | `סָאהַדֵוְיָה` |  | the prince of 4.15.7–10 ("son of Sahadeva"), Somaka |
 | Somaka (RV 4) | ` somak` | `סוֹמַקָה` |  | the same prince (4.15.9c); vocalized against `סומה` |
 | Sṛñjaya (RV 4) | ` srnjay` | `סְרִנְגַ'יָה` |  | Daivavāta's people / king (4.15.4a) |
+| Atri (RV 5) | ` atr(?:i\|ih\|ir\|im\|er\|eh\|e\|aye\|ayah\|ayas\|ayo\|inam\|ibhyah\|ivat)\b` | `אַטְרִי` |  | the seer of Book 5 and his family (pl. *átrayaḥ* "the Atris" `בני אַטְרִי`, as the Gotamas; *atrivát* `כמו אַטְרִי`; Round 11 run 1); Book 7's form. The noun *atrín* "devourer" takes `[היתר שם: …]` |
+| Svarbhānu (RV 5) | ` svarbhan` | `סְוַרְבְּהָאנוּ` |  | the *ā́sura* who struck the sun with darkness (5.40.5–9) |
+| Śyāvāśva (RV 5) | ` syavasv` | `שְׁיָאוָואשְׁוָה` |  | "Dark-horse", the poet of the Marut cycle (5.52.1, 5.61.5, 5.81.5) |
+| Saptavadhri (RV 5) | ` saptavadhr` | `סַפְּטַוַדְהְרִי` |  | the man caught in the tree (5.78.5–6) |
+| Satyaśravas (RV 5) | ` satyasravas(?:i\|y)` | `סַטְיַשְׁרַוַס` |  | Satyaśravas Vāyya (`בן וַיְיָה`), the patron of 5.79 |
+| Tryaruṇa (RV 5) | ` tryarun` | `טְרְיַרוּנָה` |  | the patron of 5.27 (Traivṛṣṇa `בן טְרִיוְרִשַׁן`) |
+| Aśvamedha (RV 5) | ` asvamedh` | `אַשְׁוַמֵדְהָה` |  | a patron's name in 5.27.4–6, not the horse sacrifice |
+| the Ruśamas (RV 5) | ` rusam` | `רוּשַׁמָה` |  | the people whose king gave four thousand cows (5.30.12–15) |
+| Ṛṇaṃcaya (RV 5) | ` rnamcay` | `רִנַנְצַ'יָה` |  | their king (5.30.12, 14) |
+| Rathavīti (RV 5) | ` rathavit` | `רַתְהַוִיטִי` |  | the patron in the hills (5.61.18–19) |
+| Purumīḷha (RV 5) | ` purumil` | `פּוּרוּמִילְהָה` |  | 5.61.9 |
+| Uśanā (RV 5) | ` usana\b` | `אוּשַׁנָא` |  | Kāvya Uśanas, Kutsa's and Indra's ally (5.29.9, 5.31.8); Book 4's form |
 | Yājñavalkya (BAU) | ` yajnavalky` | `יָאגְ'נַוַלְקְיָה` |  | the sage of BAU 2–4 (Round 10 run 6) |
 | Maitreyī (BAU) | ` maitrey` | `מַיְטְרֵיִי` |  | his wife, "who spoke of brahman" (2.4, 4.5) |
 | Kātyāyanī (BAU) | ` katyayan(?!iputr)` | `קָאטְיָאיַנִי` |  | his other wife |
@@ -519,6 +531,37 @@ its Proposals; later translators follow the merged table):
 Never in a line, a note or an intro as if the text said it: `צלע`, `עזר כנגדו`, the root דבק, `לא טוב`, `אהיה (אשר אהיה)`, `בראשית`, the root ברא, `בצלם`, `דמות`, `תולדות`, `שמע …`, `אין עוד`. **1.4.1–4** (the self alone, afraid, joyless, splits into
 husband and wife "like a half") is the text's great neighbour of Gen 2:18–24 and 5:2: the Hebrew must stay the Sanskrit's (`לבדה`, `חצי`, `מילאה`), and the apparatus compares. *aham asmi* (1.4.1c) never with `אהיה`.
 The famous paraphrases are to be checked, not followed: "From the unreal lead me to the real" (*asat* / *sat* are `אַיִן` / `יֵשׁ` here), "thou art that" (not in this text), "the whole is full" (*pūrṇa* `מלא`), "the bridge" of 4.4.22 (*setu*: RV `סכר`, Kaṭha – look).
+
+### 5.11 The Rigveda, Book 5 (Round 11 run 1; pre-set by the coordinator before the first line, from `vedic_tools.py freq RV5` and the book's repeated pādas)
+Book 5 is the hymnal of the Atris: 28 hymns to Agni (5.1–28, the Āprī 5.5), 12 to Indra (5.29–40, with the darkened sun
+5.40.5–9), 11 to the All-Gods (5.41–51), the great Marut cycle of Śyāvāśva (5.52–61), 11 to Mitra and Varuṇa (5.62–72),
+the Aśvins (5.73–78, with Saptavadhri and the birth charm), Dawn (5.79–80), Savitṛ (5.81–82), Parjanya (5.83), the Earth
+(5.84), Varuṇa (5.85), Indra–Agni (5.86), Viṣṇu and the Maruts (5.87). **Books 7, 2, 3 and 4 bind every lemma they
+fixed** (§5.5–§5.7, §5.9, §11.10–§11.35, §11.46–§11.53, and the harmonizations §11.22, §11.28, §11.45, **§11.55**; `freq` and
+`lexmap` print them) – one Hebrew per lemma across the five books. The rows are drafts: the translator who meets the
+first copy fixes the string (read the Sanskrit and the morphology first), and every later copy follows it.
+| Source | Hebrew (draft) | Why / note |
+|---|---|---|
+| *íṣaṃ stotŕ̥bhya ā́ bhara* | `רענון למשבחים הבא!` | 5.6.1–10e (10×): *íṣ* `רענון`, *stotár* `משבח`, ā́ √*bhr̥* `הבא` (Book 7) – translator 1 |
+| *utaídhi pr̥tsú no vr̥dhé* | `והיֵה לנו במאבקים לגדילה!` | 5.9.7e, 5.10.7e, 5.16.5e, 5.17.5e: *edhi* √*as* imperative, *pŕ̥t* `מאבק` (Books 2, 3), √*vr̥dh* `גדל` – translator 2 |
+| *vŕ̥ṣann indra vŕ̥ṣabhir vr̥trahantama* | `הפר, אינדרה, עם הפרים, הורג־ורטרה ביותר!` | 5.40.1–3c: *vŕ̥ṣan* `פר` (Books 7, 2, 3, 4) through the whole bull litany 5.40.1–4; *vr̥trahán* `הורג־וְרִטְרָה` + `ביותר` (7.94.11a) – translator 5 |
+| 5.40.5–9, the sun struck with darkness | – | √*vyadh* `נקב` ("pierce": Book 2; check `lexmap '^vyadh$'`), *támas* `חושך`, *māyā́* `תחבולה`, *gūḷhá* `חבוי`, *turī́ya bráhman* `הנוסח הרביעי`, *ápavrata* `נוגד־התקנה` (*vratá* `תקנה`), ápa √*guh*; the word "eclipse" (`ליקוי`) belongs to the commentators: never in a line or a heading as if the text said it – translator 5 |
+| the Aśvin closing stanza *sám aśvínor ávasā nū́tanena / mayobhúvā supráṇītī gamema / ā́ no rayíṃ vahatam ótá vīrā́n / ā́ víśvāny amr̥tā saúbhagāni* | `עם עזרתם החדשה של האשווינים, / מביאת־ההנאה, הטובה־בהנהגתה, ניפגש נא; / עושר הובילו אלינו, וגם גיבורים, / וגם את כל המזלות הטובים, בני־האלמוות!` | 5.42.18 = 43.17 = 76.5 = 77.5: *ávas* `עזרה`, *nū́tana* `חדש`, *mayobhū́* `מביא־ההנאה`, *supráṇīti* `טוב־ההנהגה`, *vīrá* `גיבור`, *saúbhaga* `מזל טוב`, *amŕ̥ta* `בן־אלמוות` (check the case of each: *mayobhúvā supráṇītī* – instrumental with *ávasā*, or a dual?) – translator 5 fixes it at 5.42.18 |
+| *haṃsā́v iva patatam ā́ sutā́m̐ úpa* | `כשני אווזים עופו הנה, אל הסחוטים!` | 5.78.1–3c: *haṃsá* `אווז` (§11.28), √*pat* `עף`, *sutá* `סחוט` – translator 9/10 |
+| *ā́ yāhy agne atrivát / suté raṇa* | `בוא, אגני, כמו אטרי; / עלוז בסחוט!` | 5.51.8–10cd: *atrivát* "as for / with Atri" (check `gra`), √*ran* `עלז` (Books 7, 3) – translator 6 |
+| *śúbhaṃ yātā́m ánu ráthā avr̥tsata* | `אחרי הנוסעים אל הנוי התגלגלו המרכבות.` | 5.55.1–9d: *śúbh* `נוי` (Book 7's Marut word), *yātā́m* gen. pl. participle of √*yā* (by chariot: `נסע`, §11.45), √*vr̥t* – translator 7 |
+| *háye náro máruto mr̥ḷátā nas / túvīmaghāso ámr̥tā ŕ̥tajñāḥ / sátyaśrutaḥ kávayo yúvāno / bŕ̥hadgirayo br̥hád ukṣámāṇāḥ* | (translator 8) | 5.57.8 = 5.58.8: √*mr̥ḍ* `רחם`, *maghá* `שפע`, *r̥tá* `סדר`, *satyá* `אמת`, *kaví* `משורר`, *yúvan* `צעיר`, *br̥hánt* `רם`, √*ukṣ* `הזה` / √*vakṣ* (which root? Zurich and `gra`) |
+| *mā́dhvī máma śrutaṃ hávam* | `בעלי־הדבש, שמעו את קריאתי!` | 5.75.1–9e: *mā́dhvī* `בעל־הדבש` (Book 7), *háva* `קריאה` – translator 9 |
+| *sújāte áśvasūnr̥te* | `טובת־הלידה, נדיבת־הסוסים!` | 5.79.1–10e: *sujātá* `טוב־הלידה`, *sūnŕ̥tā* `נדיבות` (Book 7) – translator 10 |
+| *satyáśravasi vāyyé* | `אצל סַטְיַשְׁרַוַס בן וַיְיָה,` | 5.79.1–3d: a patron's name (Jamison), not "whose fame is true" (say the meaning in the note) – translator 10 |
+| *evayā́marut* | `הַמַּרוּטִים נחפזים־בדרכם!` | 5.87.1–9b: an exclamation with no syntax of its own (Jamison), built on *evayā́ marútaḥ* (5.41.16b); translator 10 decides between the translated cry and `אֵוַיָאמַרוּט` with a note, and keeps one string in all nine |
+| the Marut cycle (5.52–61, 5.87) | Book 7.56–59's words | *r̥ṣṭí* `כידון`, *khādí* `צמיד`, *rukmá* `עדי־זהב`, *añjí* `קישוט`, *śúbh* `נוי`, *márya* `בחור`, *gaṇá* `להקה`, *śárdha(s)* `גדוד`, *dhū́ti* `מנערים`, *pŕ̥śni* `פְּרִשְׁנִי`, √*stan* `רעם`, *vidyút* `ברק`; new and recurring: *śíprā* (on the head, 5.54.11: a helmet?), *vā́śī*, *pŕ̥ṣatī* (their dappled mares), *párijri*, *syandrá*, *parvatacyút* – translator 7 fixes them, translator 8 follows |
+| *samrā́j* | `מלך עליון` | Varuṇa (5.63, 5.85; Books 7, 2) |
+| 5.85, the hymn to Varuṇa | Book 7's Varuṇa words | *ā́gas* `אשמה`, √*śrath* `התיר` (4d, 7d, and *śithirá* 8c: one root three times – keep it visible), *vratá* `תקנה`, *māyā́* `תחבולה`, *mā́na* the measuring instrument (5c–d √*mā* `מדד`: Isa 40:12, Job 38:5 only in the apparatus), *kitavá* `המהמר` (RV 10.34), *aryamyà* / *mitryà* the guilt toward a companion or an ally (`gra`). **No confession and no forgiveness** (§7.4): the survey's "a confession" is the plan's word, not the hymn's |
+| 5.78.5–9, the tree and the birth | – | ví √*hā* middle "gape, open" (`נפער`, BAU 5.10), *yóni* `רחם`, *sū́ṣyantī* "about to give birth", *vánaspáti* `אדון־היער`, *jarā́yu* `שליה`, *gárbha* `עובר`, √*ej* (AB / ISA `רטט`; BAU 6.4.23 translated 5.78.7–8 first – copy it where the words agree), *jīvá* `חי` (gated) – translator 9/10 |
+| 5.83, Parjanya | 7.101–102's words | *rétas* `זרע` (gated), *óṣadhi* `צמח`, *kóśa* `חבית`, √*stan* `רעם`, *duṣkŕ̥t* `עושה־הרע`; the bull, the whip and the wet-nurse of the plants are the storm: leave them as images – translator 10 |
+| *kumārá*, *yuvatí*, *máhiṣī* (5.2.1–2) | `נער`, `צעירה`, `המלכה־הראשית` (?) | the riddle of the hidden boy: keep it a riddle; who the mothers are goes to the note (*péṣī*: `gra`, Jamison). 5.2.7 has the name Śunaḥśepa in tmesis (*śúnaś cic chépaṃ*): `שׁוּנַהְשֵׁפָּה` by hand, as AB 7 – translator 1 |
+| 5.44, the enigma hymn | – | even the editors give it up in places: a plain, literal Hebrew with `(?)` and italics; never smooth it – translator 6 |
 
 ## 6. (reserved for the LXX layer – not applicable: no Greek)
 
