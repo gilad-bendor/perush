@@ -67,3 +67,43 @@ Each part below was written by its translator, each review by an independent rev
 **New or revised:** *ṣerretu* `רסן` (revises the draft `אפסר`: Gilgameš VI, the same goddess); *birbirrū* `שביבים` (revises `ברק נוצץ`: the Šamaš prayer, Anzû, the Akkade legends); *eṭlūtu* `עלומים` (revises `עלמות`, which reads "maidens"); *zikrūtu* `גבריות` (the draft `גברות` reads "ladies"); *nakāru* D stative `נוכרי` [cognate; Isa 28:21], keeping `שונה` for the cognate *šanû* (vi24′ has both); *gâšu* `מחולל` (sc. סביב); *warû* `הוליך`; *isqu* `חלק`, *wadû* D `ייעד` / `נועד`; *kapāru* II `נגדע`; *ariktu* `רומח`; *dapānu*, *dapniš* `הסתער`; *šegû* `השתולל`; *ḫabāṣu* `צהל`; *dašnu* `אדיר`; *puluḫḫû*, *puluḫtu*, *palḫat* `אימה`; *ḫasāsu* `הגה`; *kaṣāru* (of battle) `קשר`; *narāṭu* Š `הרטיט`; *šerṭu* `סחבות`; *naṣīru* `צווחה`; *galātu* `נבהל`; *libbāti malû* `נמלא עברה על`; *šerʾānu* `גיד`; *akṣu* `נועז`; *nakālu*, *naklu* `מחוכם`; *dešû* `שפע`; *binītu* `בניין` (revises `מעשה`: the root of *banû* `בנה`), *biniannu* `מבנה`; *naṭû* `ראוי`, "possible" `אפשרי`; *(w)uṣṣuru* `הסכית`; *rūšu* `טינופת` (Inana's Descent); *naqāru* `ניקר` [cognate]; *šiknu* `צורה`; *mašālu* D `דימה` / `נידמה`; *šapṣu* `עיקש`; *ṣabāʾu* `צבא` [cognate]; *mār mīli* `בן גאות`; *ekdiš* `בפראות`; *akāšu* `פנה לו`; *tāʾu* `חדר`; *pašāru* (alakta) `פשר` [cognate]; *nupuš libbi* `נופש־לב`; *šalṭiš* `בשליטה`; *šiāmu* `גזר`; *magrītu* `דברי נאצה`; *qullulu* `ביזוי`; *taršītu* `גידופים`; *redû* D `צירף`; *karšu* `מעיים`; *igû* f. `נסיכה`; *ḫalāqu* "slip away" `נעלם`.
 **Gate bug:** AGA.v33′ `לריב עם אשתר` (*aš-šu-te-ṣí-i*): the `ריב` gate should also be licensed by *šutēṣû* (`te-ṣí`). Right word kept.
 **SEAL's slips (lemmas):** v11′ *aḫāzu* against its own "gasp"; v26′ *epēšu* for *epû* "bake"; vi17′ the noun *qūlu* for the imperative of *qâlu*; vi18′ *eṣēru*; vi20′ *warû* for *wâru*; vii13′ *nadû* for *nadānu*; vii16′ *edēšu* for *wadû* D; "first-born" for *bukratu*; "prince" for *niššīku*. Its base file also drops the upper-edge note *ú-ta-ar* MUŠ (recorded in the head of the annotated file).
+
+## Part A2 (2026-12-22): AGB – Agušaya B
+**Progress.** All 140 entries (translator A, part 2), three passes of my own: (a) fidelity, every form parsed by hand; SEAL's English was read after a first reading of the whole transliteration; (b) consistency: AGA's Hebrew copied where the Akkadian is the same (rubrics, speech formula, *šūpîš*, *dunnu*, *iqâl*, *ittu*), ii12′–14′ = 16′–18′, `lexmap ISA AGA AGB ISL` settled; (c) Hebrew. `verify AG` 0 problems; quote checker 0; `notes AG`: my own prose reworded in AGA, AGB and the intro. The intro now covers the whole poem.
+
+### Parallels index (A2)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| AGB i6 | *arkassa pursā* | חקור לי את עניינה! | במדבר יג:יח | [equivalent] | the scout sent to learn an enemy's strength |
+| AGB i18 | *iqâl elša* | דמם מולה, … … | איוב ב:יג | [equivalent] | the silence of one who comes and sees |
+| AGB i20 | *šuklulat* | משוכללת היא במעשיה; | יחזקאל כח:יב | [equivalent] | perfection of a made being; *šuklulu* ~ שכלל [cognate] |
+| AGB iv8' | *ištiat bukrat Ningal* | אחת היא צאצאית [נינגל] […] | שיר השירים ו:ט | [equivalent] | "one is she" to her mother: in words only |
+| AGB v14 | *nišū arkiātum* | האנשים הבאים אחר כך. | תהלים מח:יד; תהלים קב:יט | [equivalent] | so that later people may know |
+| AGB v15 | *libši šattišša* | יהי (הדבר) שנה בשנה: | שופטים כא:יט; שמות יב:יד | [equivalent] | a yearly feast founded at the end of the story that explains it |
+| AGB v16 | *liššakin gūštû* | יושׂם מחול, | שופטים כא:כא | [equivalent] | the yearly dance in the open (the daughters of Shiloh) |
+| AGB v19 | *limmellū isūqim* | ישחקו ברחוב! | זכריה ח:ה; שמואל ב ו:כא | [equivalent] | playing in the streets |
+| AGB v29 | *lū šutlumšu … balāṭu* | יורעפו לו לנצח חיים!" | תהלים כא:ה | [equivalent] | life for ever wished for the king who heard the song |
+| AGB vi8 | *amtallû qātišša* | לאשר *אמלא* בידה? | שמות כח:מא | [divergence] | "fill the hand": hand over / install as priest |
+| AGB vi19 | *kala nišī ušešmi* | לכל האנשים השמיע; | שמות ט:טז | [equivalent] | a show of strength made to be heard of |
+| AGB vi23 | *īnuḫ … libbaša* | נח, נרגע לבהּ – | יחזקאל ה:יג | [divergence] | anger comes to rest after a dance, not after punishment; *nâḫu* ~ נוח |
+| AGB vi24 | *lābatu Ištar* | הלביאה אשתר. | בראשית מט:ט | [cognate] | *lābatu* ~ לביא |
+
+### Key findings
+- **The end of the story is a feast.** *gūštû* "whirling dance" (v16) is the goddess's own name, *Agušaya*, turned into a yearly custom: the wildness is not abolished, it gets a day and a street. ↔ the yearly dance at Shiloh (Judg 21:19–21) [equivalent].
+- **The mirror works.** Ištar, whose clamour frightened Ea, now complains of clamour (*rigmu*, v2–3); at the feast the clamour is the people's play (v20).
+- **Both sides learn:** *ṭēmini lilmadā* (v13) / *ṭēmšin limdî* (v22), the same noun and verb in both directions.
+- **The scout** (i1–29): command and execution in the same nouns (*ittu*, *šiknu*); he falls silent (*iqâl*).
+- **The song names its first audience:** Ḫammurapi "heard from me this song" (v23–28): Ea is the author.
+- `מְרִיבָה` is written with the divine determinative here, not in tablet A.
+- *šūpîš* of Ištar (ii13′, 17′) supports the reading of AGA vii2′.
+
+### Open decisions
+- v6 *qarrad ilī*: Ea (SEAL) or Agušaya; the Hebrew keeps the word order and both readings.
+- v9–10, vi1–10: damaged and marked; speaker and addressee in vi1–10 are not clear.
+- vi4 *ú-da-at*: `*מיועדת היא*` (*wadû* D, as AGA iii17, vii16′) against SEAL's "affliction".
+- i17 *iš-ni-šu*, i25 *šu-ul-ma-at*, i26 *ša-li-a-at*, ii23′ *ú-ti-à-at* (left `…`).
+
+### Proposals
+**Fixed strings:** `קירוגו שביעי.`, `קירוגו עשירי.`; `אֵאָה פתח את פיו,` / `אל אָגוּשַׁיָּה, גיבור האלים – דיבר:`; `אותות עוצמתה` (i5, ii26′, vi18′), `אותות גבורתך`; `נח, נרגע לבהּ –` (*īnuḫ ipšaḫ libbaša*); ii12′–14′ as printed.
+**New:** *arkatam parāsu* `חקר עניין`; *šanû* D `שנה`; *itpēšu* `נבון`; *šukkallu* `וזיר`; *pâru* `תר אחר`; *šuklulu* `משוכלל`; *šikittu* `מתכונת`; *lēʾû* `רב יכולת`, *lēʾûtu* `יכולת`; *namurratu* `נוראות`; *tību* `הסתערות`; *gaṣṣu* `אכזר`; *raʾābu* `זעף`; *šamriš* `בסערה`; *šagapūriš* `בגאון`; *kaṣāṣu* `גרס` (ISL i37, of teeth, `חריקה`); *irta turru* `השיב חזה`; *ḫuppu* `חור`; *(ana) surri* `מיד`; *arkû* `הבא אחר כך`; *šattišam* `שנה בשנה`; *gūštû* `מחול`; *barû* Gt `התבונן`; *ṭēmu* `דעת`; *rīmtu* `פרת־בר`; *qāta mullû* `מילא יד`; *laʾātu* `בלע`; *banû* II D `ייפה`; *tarbītu* `רוממות`; *(w)asāmu* Š `עשה הולם`; *lābatu* `לביאה`; *ṭuppu* `לוח`.
+**SEAL's slips:** v2 *ri-ig-[ma-ša]* and v1 *na-ar-bi-[i-ša]* are "her", as it prints with a query.

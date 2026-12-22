@@ -125,3 +125,9 @@ the word lists) are **accepted as written and bind**; read both before drafting.
 *etellu* `נגיד`, *dārû* `נצחי`. Rubrics: `קירוגו שני.` …, `הגישגיגל שלו.` (vocalized at the first occurrence per file).
 Decisions: *ḫāwiru* of a wife's husband `אִישָׁהּ` (Gilgameš's `חתן` is a proposal of marriage): a split by sense; an erased
 line stays `(שורה מחוקה.)`; *nannāru* as a common noun `מְאוֹר` (ISA 31; the moon-god's name is transliterated in Enūma eliš).
+
+### 6.2 Part A2 (AGB, ISL), 2026-12-22
+The "Proposals" of `## Part A2` in both `project.md` files are **accepted as written and bind**. The refrain
+`– שלך הוא, אשתר.` is checked by script. *qadištu* = `קְדֵשָׁה` [cognate], the only licence of the root קדש (as in the wisdom
+and everyday-voices corpora). *šerru* `עולל`, *zikaru* `זכר`, *sinništu* `אישה`, *ṣabātu* `תפס` beside *aḫāzu* / *tamāḫu* `אחז`,
+*uzna šakānu* `שׂם אוזן`, *aḫrītiš ūmī* `באחרית הימים`, *nakruṭu* `חס`, *balālu* `בלל`, *šapû* `רעש`, *našû* `נשא`, *puzru* `סתר`.

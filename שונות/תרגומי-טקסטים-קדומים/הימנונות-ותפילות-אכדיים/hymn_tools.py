@@ -92,7 +92,7 @@ RESERVED_H.update({
     B + P + r'(שיר|שירי|שירים|שירה|שירת)' + E: [r'š[iīeē]ru|ŠÌR|ŠIR₃|šèr'],
     B + P + r'(תפילה|תפילת|תפילתו|תפילתי|תפילתך|תפילות|התפלל|יתפלל|אתפלל|מתפלל|מתפללים|התפללי|תפילתי)' + E: [r'ikrib|ik-ri-b|karābu|a-ka-ra-b|ak-ru-bu|suppû|su-pi|utn[eē]nn?|ut[eē]nn|ú-te-ne|unn[iī]n|takrib|tak-ri-b'],
     B + P + r'(תחינה|תחינת|תחינתו|תחינותיו|תחנון|תחנונו|תחנוני|תחנונים|תחנוניו|תחנוניי|התחנן|מתחנן|אתחנן)' + E: [r'tesl[iī]t|te-es-li|tés-li|tes-<li|te-<es|sull[uû]|unn[iī]n|un-ni|supp?û|su-pi|supê|t[eē]m[iī]q|te-mi-q|ut[eē]nn?|karābu'],
-    B + P + r'(ישר|ישרה|ישרים|מישרים|מישור|יושר|יישר|יישרה|הישר|ישרו|ליישר|יישרת|יישרי)' + E: [r'i[šs]ar|eš[eē]ru|šūšur|m[iī]šar|mi-ša-r|šu-še|šu-šu-r|šutēšur|te-eš-še|liš-te-ši|iš-ra-at|še-er'],
+    B + P + r'(ישר|ישרה|ישרים|מישרים|מישור|יושר|יישר|יישרה|הישר|ישרו|ליישר|יישרת|יישרי)' + E: [r'i[šs]ar|eš[eē]ru|šūšur|m[iī]šar|mi-ša-r|šu-še|šu-šu-r|šutēšur|te-eš-še|liš-te-ši|eš-ru|iš-ra-at|še-er'],
     B + P + r'(משפט|משפטו|משפטים|שפט|שופט|ישפוט|שפטה|נשפט)' + E: [r'šipṭu|šapāṭu'],
     B + P + r'(רחם|רחמים|רחום|רחמיו|ירחם|ריחם|ריחמה|מרחם|רחמי|רחמך|רחמייך|רחמנו|רחמיך|רחמה|תרחם|רחומה)' + E: [r'r[eēiī]mu|r[eê]mu|re-m|re-e-m|ri-m|r[eē]m[eē]nû|rēmūtu|taj?yā?r|ta-a-a-ra'],
     B + P + r'(חנון|חנן|יחון|חונן|חנינה|יחונן|חונני|חנני|חנינת)' + E: [r'en[eē]nu|e-né-na|e-nin|unn[iī]n|ḫinnu'],
@@ -126,7 +126,7 @@ _ADD = {
     '(גבור|': [r'qarr?[aā]d|qard|qar-d|qá-ra-a?[dt]|qú-ra-d|qur[aā]du|qurd|qú-?ur-?d|UR\.SAG|eṭl|eṭ-l|qar-du'],
     '(כבד|': [r'kabat|ka-ba-at|kab-ta|ka-ab-t|kab[aā]tu|kabit|ka-bi-i'], 'היכל': [r'ekall|É\.GAL|e-?ka-?l'],
     '(צלם|': [r'ṣal[am]|ALAN|tamšīl'], '(נהר|': [r'n[aā]r[ui]|na-ri|id₂|íd|Idiglat|IDIGNA|BURANUN'], 'עבד|עבוד': [r'ÌR|ar?-?di|ard|wardu|IR₃'],
-    'ארור|ארר': [r'ar[aā]ru|arrat|erret|izz[ie]r'], '(נוצה|': [r'kappu|nāṣ'], 'כבוד': [], '(השליך|': [r'nadû|na-d|id-d|ta-ad-d|it-ta-d|na-du'],
+    'ארור|ארר': [r'ar[aā]ru|arrat|erret|izz[ie]r'], '(נוצה|': [r'kappu|nāṣ'], 'כבוד': [], '(השליך|': [r'nadû|na-d|id-d|ta-ad-d|it-ta-d|na-du|šu-ud-d'],
     '(נחש|': [r'ṣ[eē]r|MUŠ|šibb|bašm|mušḫuš'], '(לבנה|': [r'libn|li-ib-na|libitt'], '(מלאכה|': [r'šipr|ši-ip-r|ši-p|ši-pí|šip-r'],
     'קרא|קורא': [r'nab[uûi]|na-ab|i-na-ab|ta-ab-b|it-ta-b|zak[aā]r|šas[uû]|qer[uû]|li-iq-ri|iq-ra|ib-bi|šumu'],
     '(ברך|': [r'kar[aā]b|ku-ur-b|ik-?ri-?b|birk|bi-ir-k|ka-ra-b|ak-ta-ra|ik-ta-na-r|lik-tar'], '(שפה|': [r'š[aā]pt|ša-ap|šap'],
@@ -140,6 +140,8 @@ for _f, _l in _ADD.items():
     for _k in [k for k in RESERVED_H if _f in k]:
         if RESERVED_H[_k] or _l:
             RESERVED_H[_k] = RESERVED_H[_k] + _l
+for _k in [k for k in RESERVED_H if '(קדוש|' in k]:      # the cognate itself: *qadištu* (wisdom, everyday voices)
+    RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš']
 for _k in KEYS:
     kt.RESERVED[_k] = RESERVED_H
 
@@ -152,7 +154,12 @@ kt.TRAPS.update({
     'אנונה': ('Anuna (אֲנוּנָה)', r'(?!x)x'), 'רע': ('*ibru* "friend" (רֵעַ; unvocalized "evil")', r'\bib-r|ibru'),
     'אדד': ('Adad', r'(?!x)x'), 'אמי': ('"my mother"', r'(?!x)x'),
 })
-FORMULAS_H = []   # (keys or '*', regex on the folded transliteration, required Hebrew regex, what): renderings.md §3
+FORMULAS_H = [
+    ('ISL', r'\bkuma ištar', r'שלך הוא, אשתר', 'the refrain *kūm-ma Ištar*'),
+    ('AGA AGB', r'^kirugu', r'קירוגו', 'the rubric *ki-ru-gú*'),
+    ('AGA AGB ISA', r'^gišgigalbi', r'גישגיגל שלו', 'the rubric *giš-gi₄-gál-bi*'),
+    ('DA DB', r'šamaš bel dinim adad bel ikribi', r'אדון הדין; אדד, אדון התפילות', 'the diviner\'s address'),
+]  #   # (keys or '*', regex on the folded transliteration, required Hebrew regex, what): renderings.md §3
 for _k in KEYS:
     kt.FORMULAS[_k] = []
 
@@ -370,7 +377,7 @@ def selftest():
          ('כיפרתי את פי', 'ak-pu-ur pi-ia', True), ('צדיק', 'ki-nu-um', False), ('שבו בו', 'x', True), ('עולם', 'x', False),
          ('אתם שם', 'x', True), ('אהבה', 'ru-à-ma-am', True), ('קינות', 'qú-ba-am', True), ('כמקדש', 'a-a-ka-am', True), ('מלאכתה', 'ši-ip-ru-uš', True),
          ('חטאי', 'ḫi-ṭi', True), ('אשמתך', 'šèr-ta-ka', True), ('עונש', 'en-net-ta', True), ('עד מתי', 'a-⸢di⸣ ma-ti', True), ('גיבורה', 'qá-ra-at-tum', True),
-         ('בחן', 'bi-ri', True), ('שב', 'ta-a-a-ra-at', True), ('ורוח־מגן', 'še-e-du-um', True), ('לריב', 'aš-šu-te-ṣí-i', True), ('התפלל', 'a-ka-ra-bu', True), ('לוח', 'DUB-pí', True), ('נחשו', 'MUŠ', True), ('בסוף', 'x', True), ('משני', 'x', True), ('מבול', 'a-bu-bi', True), ('שלום', 'šu-ul-mu-um', True)]
+         ('בחן', 'bi-ri', True), ('שב', 'ta-a-a-ra-at', True), ('ורוח־מגן', 'še-e-du-um', True), ('לריב', 'aš-šu-te-ṣí-i', True), ('הקדשה', 'qá-di-iš-tum', True), ('קדוש', 'el-lam', False), ('יושר', '_eš-ru-tum_', True), ('להשליך', '_šu-ud-du-um_', True), ('התפלל', 'a-ka-ra-bu', True), ('לוח', 'DUB-pí', True), ('נחשו', 'MUŠ', True), ('בסוף', 'x', True), ('משני', 'x', True), ('מבול', 'a-bu-bi', True), ('שלום', 'šu-ul-mu-um', True)]
     bad = 0
     for h, t, ok in S:
         pr = []
