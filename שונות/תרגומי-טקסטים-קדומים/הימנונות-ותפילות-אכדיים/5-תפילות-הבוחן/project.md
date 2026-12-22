@@ -21,7 +21,7 @@ Each part below was written by its translator, each review by an independent rev
 | DA 19 | *mê Idiglat u Purattim* | שַׁמַשׁ, נושא אני לך מֵי חִדֶּקֶל וּפְרָת | בראשית ב:יד | [cognate] | the two river names |
 | DA 21 | *mutessi* | אליך הובאו; רחץ, שַׁמַשׁ הגיבור! | בראשית יח:ד | [equivalent] | water, then food, then the matter itself: hospitality to divine guests |
 | DA 24 | *našpar kitti* | האמת לפני שַׁמַשׁ הדיין! | תהלים מג:ג | [equivalent] | truth sent out from the god of light |
-| DA 26 | *mê sasqîm* | את מי *הסולת* הטהורים! שַׁמַשׁ, אדון הדין; | ויקרא ב:א | [equivalent] | fine flour |
+| DA 26 | *mê sasqîm* | את מי הסולת הטהורים! שַׁמַשׁ, אדון הדין; | ויקרא ב:א | [equivalent] | fine flour |
 | DA 28 | *paššūr uqnîm* | היושב על כיסאות הזהב, האוכל משולחן הספיר, | שמות כד:י; שמות כד:יא | [divergence] | sapphire, deity and meal together; there men eat before God, here God eats before a man |
 | DA 29 | *turradam takkal tuššab* | תרד אליי, תאכל, תשב | תהלים קמד:ה; שמות יט:יא | [divergence] | the deity comes down: to shake mountains there, to a meal here |
 | DA 30 | *tadân dīnam* | על הכיסא, תדון דין. | דניאל ז:י | [equivalent] | the court sits, then judges |
@@ -39,7 +39,7 @@ Each part below was written by its translator, each review by an independent rev
 - **Two rows of sweet cakes, seven and seven** (42–43) ↔ Lev 24:6.
 
 ### Open decisions
-- 4, 6, 8 *šābiʾum* (a word for the cedar; left `…`); 8 *al-ta-ba-ak-ku* (`*צברתי*`, or *labāku* "steep"); 15 (gap); 25 *lu-ú-qú-ut* `*לְקוֹט*`; 26 *sasqû* `*סולת*`; 43 *pirkī šinâ*.
+- 4, 6, 8 *šābiʾum* (a word for the cedar; left `…`); 8 *al-ta-ba-ak-ku* (`*צברתי*`, or *labāku* "steep"); 15 (gap); 25 *lu-ú-qú-ut* `*לְקוֹט*`; 43 *pirkī šinâ*.
 - 23–24 *našpar kitti* is taken as "messenger of the truth", not "true messenger".
 
 ### Proposals
@@ -73,32 +73,32 @@ Each part below was written by its translator, each review by an independent rev
 | DB 24 | *napšāt immerim* | השלום בגרון הכבש – מימין יאיר, משמאל יכהה; | תהלים סט:ב | [cognate] | *napištu* ~ נפש in its bodily sense, the throat |
 | DB 31 | *ruqqi ḫašîm* | רקת הריאה – מימין תהיה שלמה, ומשמאל תיבקע; | שופטים ד:כא | [cognate] | *ruqqu* ~ רקה: the thin place |
 | DB 39 | *libbum* | הלב – מימין יאיר, משמאל יכהה; ראש הלב – מימין יאיר, [משמאל יכהה]; | תהלים ז:י | [divergence] | there God is the examiner of the human heart; here a man examines a lamb's heart to learn the god's mind |
-| DB 41 | *naplaštum kittum* | לשלומו: מבט נאמן יהי מושׂם, מעמד האל הנאמן יהי [מושׂם]; | תהלים לב:ח | [equivalent] | the deity's eye on the asker's road |
+| DB 41 | *naplaštum kittum* | לשלומו: מבט נאמן יהי מושׂם, מעמד נאמן של האל יהי [מושׂם]; | תהלים לב:ח | [equivalent] | the deity's eye on the asker's road |
 | DB 43 | *ḫarrānum išartum … šubtam nēḫtam* | השביל יהי מיושר, האורח הישר יהי מושׂם, מושב מנוחה; | תהלים כז:יא; ישעיהו לב:יח | [cognate] | *išaru* ~ מישור, *nēḫtu* ~ מנוחות |
 | DB 68 | *karšum … kalītum* | הכרס, פי הכרס, *ההמסס*, *בית הכוסות*, …, הקרביים, …, הפיתולים, [*החלחולת*]; | שמות כט:כב | [divergence] | the parts named one by one: to be burnt there, to be read here; *karšu*, *kalītu* ~ כרש, כליה [cognate] |
 | DB 69 | *kalītum* | *בית החזה*, *המושב*, *מושב המושב*, *הגיד*, הקרב, הכליה, כליית [הברך]; | ירמיהו יא:כ | [equivalent] | heart and kidneys examined |
 | DB 75 | *dīn kittim* | דין אמת בגוו של הטלה הזה | זכריה ז:ט | [equivalent] | a verdict of truth |
 | DB 79 | *šipik eperi ina qaqqad nišīšu* | צֶבֶר עפר בראש אנשיו יהי צבור; | יהושע ז:ו | [equivalent] | dust on the head, after a "no" from the deity; *eperu* ~ עפר [cognate] |
-| DB 99 | *pîam lā kīnam* | לאי־שלומו: המבט יהי כפוף, המבט יידק, *יתהפך*, … […], פה לא נאמן יחזיק לי; | משלי י:לא | [equivalent] | the untrue mouth |
-| DB 100 | *padānu lū pašiṭ* | במבט נקב יועלה; השביל יהי מחוק, האורח הישר יהי סתום; | ירמיהו לא:כ | [equivalent] | the road seen or lost |
+| DB 99 | *pîam lā kīnam* | לאי־שלומו: המבט יהי כפוף, המבט יידק, יתהפך, … […], פה לא נאמן יחזיק לי; | משלי י:לא | [equivalent] | the untrue mouth |
+| DB 100 | *padānu lū pašiṭ* | במבט נקב *יועלה*; השביל יהי מחוק, האורח הישר יהי סתום; | ירמיהו לא:כ | [equivalent] | the road seen or lost |
 | DB 136 | *kursinnam … ša imittim* | שַׁמַשׁ, אדון הדין; אדד, אדון התפילות והבחינה: נושא אני לכם …, קרסול […] אשר לימין. | ויקרא ז:לב | [equivalent] | the right leg of the offering set apart |
 | DB 140 | *ikrib itabbulim* | בימין הטלה הזה אמת, ובשמאל הטלה הזה אמת שִׂימו לי! תפילת *ההולכה וההבאה*. | שמות כט:כד | [equivalent] | the flesh carried to and fro before the deity (the sense is a guess) |
 | DB 141 | *irbān akulā šitiā-ma* | שַׁמַשׁ, אדון הדין; אדד, אדון התפילות והבחינה: היכנסו, אכלו, ושתו, | שיר השירים ה:א | [cognate] | *akālu*, *šatû* ~ אכלו, שתו, a host's imperatives |
 | DB 141 | *irbān akulā šitiā-ma* | שַׁמַשׁ, אדון הדין; אדד, אדון התפילות והבחינה: היכנסו, אכלו, ושתו, | שמות כד:יא | [divergence] | there men eat before God |
 
 ### Key findings
-- **Truth on both sides.** The refrain of DB is "in the right of this lamb truth, and in the left of this lamb truth" (12, 20, 137, 140, 142). He does not ask that his own side win.
+- **Truth on both sides.** The refrain of DB is "in the right of this lamb truth, and in the left of this lamb truth" (12, 20, 137, 140, 142). The first half does ask for the good signs ("for the welfare of so-and-so", 21; 70); the refrain asks only that both sides be true.
 - **The climax is a prayer against the client:** "make the left bright for me, make the right dark for me" (129), word for word the reverse of 70. In 70 the lamb is one "over which I pray", in 129 one "over which I prayed".
 - **Line 9 is sunrise, and the god goes *up*** (*tēliam*): he opens the bolts from inside and climbs the stairs of blue stone. With Ps 78:23 it shares three cognates.
 - **The liver is a country:** palace gate, city gate, path, weapons, "the land of the finger", a throne-base. In 104 the metaphor is read out: "siege and hunger".
-- **One line leaves the lamb:** "a heap of dust on the head of his people" (79) has no partner in the good half.
+- **A line that leaves the lamb:** "a heap of dust on the head of his people" (79) has no partner in the good half.
 - **The lamb is a letter:** "I sent the instruction down into the lamb's heart" (28, 84); vertebrae are "seals", the liver "the tablet of the gods" (16).
 - **"The ground of peace"** (108, *qaqqar šulmi*) is a place on the liver: a second meaning for MD 160.
 - **The form is a form:** "so-and-so son of so-and-so" leaves the blank for the client.
 
 ### Open decisions
-- 2 *tīqam*; 3 *ṣuppam*, *ṣuppuram*; 10 *ullûm-ma*; 15 who is "the god, lord of the oracle"; 17 *šu-lu-u[m d]i?-nim* read *šūlûm dīnim*; 33 (the good and bad sides look exchanged); 40, 98 *šutqu kutum libbi*; 47 *šu-ta-aš-n[u]*; 58 *limītu* where 120 suggests "right"; 68–69 the innards (*sarkat*, *šuḫu* left `…`; *šuptu*); 73, 131 *liprus*; 93, 125 *kīmītu*; 97 *saliḫ*, *ma-gi-im* taken as *mangu* (with *luʾtu*, as Ludlul II 77–78); 104 *išgarurtu*; 105 *ziḫḫu*; 116 *ri-iš-tum*; 126 *arbūtu*; 130 *li-ši-ṣú*; 136 *is-ra-am*; 138 *tu-ra-a-aṣ*; 139 *ku-um-mu*-UZ (*kamāsu*, against SEAL's emendation) and *pa-ri-ku-nu-ši*; 140 *itabbulum*; 142 *ḫa-ru-um*.
-- The recurring *ši-lum lu-ši-li* is taken as *lū šēli* (*elû* Š): `נקב יועלה`.
+- 2 *tīqam*; 3 *ṣuppam*, *ṣuppuram*; 10 *ullûm-ma*; 15 who is "the god, lord of the oracle"; 17 *šu-lu-u[m d]i?-nim* read *šulum dīnim*; 33 (the good and bad sides look exchanged); 40, 98 *šutqu kutum libbi*; 47 *šu-ta-aš-n[u]*; 58 *limītu* where 120 suggests "right"; 68–69 the innards (*sarkat*, *šuḫu* left `…`; *šuptu*); 73, 131 *liprus*; 93, 125 *kīmītu*; 97 *saliḫ*, *ma-gi-im* taken as *mangu* (with *luʾtu*, as Ludlul II 77–78); 104 *išgarurtu*; 105 *ziḫḫu*; 116 *ri-iš-tum* (left `…`); 126 *arbūtu*; 130 *li-ši-ṣú* (*šiāṣu* `*ימעטו*`, against SEAL's *aṣû*); 136 *is-ra-am*; 138 *tu-ra-a-aṣ*; 139 *ku-um-mu*-UZ (*kamāsu*, against SEAL's emendation) and *pa-ri-ku-nu-ši*; 140 *itabbulum*; 142 *ḫa-ru-um*.
+- The recurring *ši-lum lu-ši-li* is taken as *lū šēli* (*elû* Š): `נקב *יועלה*`, a guess and now marked (the normal stative is *šūlu*).
 
 ### Proposals
 **Fixed strings:** `מימין יאיר, משמאל יכהה` / `משמאל יאיר, מימין יכהה`; `תגיע` / `תיסוג`; `ילך` / `ייסוג`; `יהיה שלם` / `ייבקע`, `ייחטף`, `ייתלש`; `שלם` / `בקוע`, `חטוף`; `נכונים` / `נסוחים`; `משוחרר` / `כפות`; `כפוף` / `שרוע לאחור`; `פתוחים` / `דחוקים`; `נקב יועלה`; `פלוני בן פלוני`; `בימין הטלה הזה אמת, ובשמאל הטלה הזה אמת שִׂימו לי!`; `לשלומו` / `לאי־שלומו`.
@@ -106,3 +106,36 @@ Each part below was written by its translator, each review by an independent rev
 **New:** *tarāku* of colour `כהה` / `הכהה` (IB 36 "beat" `הלם`: by sense); *paṭāru* of flesh `נבקע` (elsewhere `פטר`: by sense); *nasāḫu* of wool `מרט` (elsewhere `נסח`: by sense); *(w)uššuru* stative `משוחרר` (elsewhere `שילח`); *šuʾātu* `כבשה`; *zaʾû* `שרף`; *puḫādu* `טלה`, *immeru* `כבש`; *ebēbu* Št `היטהר`; *šibirru* `מקל־רועים`; *šassukkatu* `רשמת`; *nāgiratu* `כרוזת`; *ṭupšarratu* `סופרת`; *liptu* `מגע` (MG 45 `נגע`: by sense); *amūtu* `כְּבַד־אות`; *ekēmu* `חטף`; *naḫāsu* `נסוג`; *naparqudu* `השתרע לאחור`; *kursinnu* `קרסול`; *maṣḫatu* `קמח־מַצְחַתּוּ`.
 **Gate bugs (right word kept):** DB 63 `גורלו` (*ši-im ti-ša*, a space inside the restored word): licence `ši-im ?-?t`; DB 97 `כְּבַד־אות` (*a-mu-ut*, *amūtu* "liver"): licence `amūt|a-mu-ut`.
 **SEAL's slips (lemmas), besides those listed in C1:** 2 *šâti* "that" for *šuʾāti* "ewe"; 3 *šiptu* "spell" for *šīpātu* "wool"; 4 *rēḫu* for *rēʾûm*; 5 *qīru* "pitch" for *qerû*; 23 *nēšu* "lion", 78 *nišū* "people", both for *nīšu* "raising"; 31 *rūqu* "far" for *ruqqu*; 57 *mâdu* for *imdu*; 63 *nikimtu* for *nēkemtu*; 70 *târu* for *tarāku*; 89 *patāqu* for *epēqu*; 109 *zūqutu* "small dish" for *zaqātu*; 126 *rakāsu* for *tarāku*; 139 *bēru* "selected" for *bīru*.
+
+## Review R3 (DA, DB, the intro), 2026-12-22
+Independent reviewer; all 208 lines read against the transliteration and SEAL's lemmas (for DA also its English). **26 `>` lines changed** (DA 3, DB 23), with their bullets:
+
+| Kind | Lines | Which |
+|---|---|---|
+| doubt not shown (asterisk) | 10 | DB 10, 56, 58, 67, 98, 100, 106, 108, 120, 135 |
+| brackets and lacuna marks | 9 | DA 15, 34; DB 32, 39, 54, 55, 95, 119, 124 |
+| meaning | 3 | DB 17, 116, 130 |
+| Hebrew (ambiguous) | 2 | DB 40, 41 |
+| consistency | 2 | DA 26, DB 99 |
+| tense / person, omission, words added | 0 | |
+
+**Notable fixes**
+- DB 130 `*ייצאו*` → `*ימעטו*`: *li-ši-ṣú* = *lišīṣū*, from *šiāṣu* "be too few" (`מעט` in the flood and wisdom corpora). It pairs with "be small" and reverses "be in excess" (71); "go out" would be *līṣû*.
+- DB 17 `להעלות את *הדין*` → `*לשלום הדין*`: after *ana* and before a genitive *šūlûm* (nominative, with mimation) is impossible; *šulum* is the construct of *šulmu*, as in 21 and in SEAL's lemma.
+- DB 116 `*הראשונה*` → `…`: "first" (f.) is *rēštītum*, not *ri-iš-tum*. The lost sign is `[…]`.
+- **Fixed string changed:** `נקב יועלה` → `נקב *יועלה*` (7 lines, 119 included). *lu-ši-li* as *lū šēli* is a guess: the normal stative is *šūlu*. Note at 56.
+- DB 39, 55, 95, 124: `יאיר`, `יכהה`, `ילך` are bracketed where only *li-* survives. DB 54, 32: gap marks that the base does not have.
+- DB 41 `מעמד האל הנאמן` → `מעמד נאמן של האל`: *kīnum* belongs to the station, not to the god. DB 40: `את` before the object.
+- DB 99 `יתהפך` without an asterisk, as 106. DA 26 `הסולת` without one, as DB 134.
+
+**The mirror.** Compared by eye and by script: every clause of 77–131 that differs from its partner in 22–73 differs in the Akkadian. DB 79 has no partner (22 = 77, 23 = 78, 24 = 80): confirmed.
+
+**The two conclusions of the intro.**
+- *"True, not good"*: carried by DA (eight times, and no word about a good answer) and by DB 12, 20, 137, 140, 142. It was too strong for DB as a whole: the first half does ask for the good signs ("for the welfare of so-and-so", 21; 70). Intro, header, notes and key finding now say so.
+- *"129 prays against the client"*: carried, as the reverse of 70, on the condition stated in 74–76 ("if not so", "a true verdict", "for his un-welfare"). The note said that the *client* asks this; it is the diviner.
+
+**Notes that said more than the lines:** DB 4 (untouched by any hand: only the shepherd did not pluck), 5 (the wool "burnt"), 47 (a wall), 56, 68, 79 (not the only line that leaves the lamb: see 104), 93, 99, 108, 125, 132, 140 and the header (the "waved flesh": no flesh is named), 142. Intro: the lamb "never shorn", the question put "before the animal".
+
+**Open.** DB 2 *tīqam*; 3; 33 (only its first half is on the tablet; "of the right" is SEAL's restoration); 40, 98 *šutqu kutum libbi*; 47; 52; 58; 68–69, 127–128 (*sarkat* and *šuḫu* left `…`; *šuptu* `*המושב*` rests on *šubtu* "seat"); 73, 131–132; 93, 125 *kīmītu*; 97; 105; 126 (*x [t]u-ru*, perhaps "turned back"); 136 *is-ra-am*; 138 (no regular form of *tarāṣu*; note added); 139; 140; 142 *ḫa-ru-um*. Starr 1983 should be compared when it can be reached.
+
+**Checks.** Quote checker 0. `verify DV`: only that `translation.rtl.md` is older than the annotated files; it needs the coordinator's `build DV`.

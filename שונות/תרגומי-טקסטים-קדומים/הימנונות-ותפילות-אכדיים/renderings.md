@@ -161,3 +161,7 @@ English for DB and Starr 1983 is not reachable: the reading is ours.
 ### 6.8 Review R2 (MG, IB, AN, MD, MM), 2026-12-22
 82 of 576 lines changed (`## Review R2` in `3-תפילות-הסובל/project.md`), 34 of them only brackets or lacuna marks. It binds: *qubbû* `קונן` (AN 83; *qabû* has no D stem);
 *luʾtu* `רפיון` (as the wisdom corpus and Gilgameš); *ayyišam* `לאי־שם`; *kīma* + noun `כמו`; *uppu* / *ḫuppu* (MD 54, 56) stays `…`.
+
+### 6.9 Review R3 (PG, HM, DA, DB), 2026-12-22
+37 of 398 lines changed (`## Review R3` in the two `project.md` files). It binds: the fixed string `נקב *יועלה*` (asterisk: the verb is a guess); *šiāṣu* `ימעטו` (DB 130);
+DB asks for good signs in its first half (21, 70) and against the client in its second (74–76, 129): "true, not good" holds for DA and must not be said of DB.

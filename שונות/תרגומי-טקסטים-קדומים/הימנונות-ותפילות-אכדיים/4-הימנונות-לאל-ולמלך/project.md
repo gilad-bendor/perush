@@ -20,7 +20,7 @@ Each part below was written by its translator, each review by an independent rev
 | PG iv9' | *nēšam dannam* | את האריה החזק … […], | הושע ה:יד | [equivalent] | the lion: a simile there, an identity here |
 | PG iv12' | *murammû … širʾān nakirī* | אדון *הרמים*, [המרפה] | איוב יב:כא | [equivalent] | the strong made slack (the verb is restored) |
 | PG iv14' | *isakkilu* | אשר בכזב מסגל לו […] | שמות יט:ה | [cognate] | *sakālu* / *sikiltu* ~ סגולה: private property, gathered here by fraud |
-| PG iv17' | *ušatbakšu imtam* | מביא לשפוך עליו חֵמָה … […]. | תהלים עט:ו | [cognate] | *imtu* ~ חמה, with *tabāku* = שפך: "pour wrath" while it is still venom |
+| PG iv17' | *ušatbakšu imtam* | מביא לשפוך עליו חֵמָה […]. | תהלים עט:ו | [cognate] | *imtu* ~ חמה, with *tabāku* = שפך: "pour wrath" while it is still venom |
 | PG v8' | *ašamšūtum* | סופת־אבק *מסתחררת*, […] | נחום א:ג | [equivalent] | the storm-god's dust |
 | PG v11' | *šinnāti … ruʾāt mūtim* | נחש־זעם (של) שיניים, *נוטף* רוק מוות, | דברים לב:כד | [equivalent] | tooth and venom; here the god himself is the serpent |
 | PG v14' | *weldim* | ולדות; נשימת השנה, השופך | בראשית יא:ל | [cognate] | *wildu* ~ ולד |
@@ -32,7 +32,7 @@ Each part below was written by its translator, each review by an independent rev
 | PG v28' | *šaškallūššu* | אל שבכתו; | איוב יח:ח | [equivalent] | the wicked in the net |
 | PG v29' | *nēšum … alaktim* | אריה אכזר, *המצור* על ההליכה. | משלי כו:יג | [equivalent] | the lion on the road |
 | PG vi11' | *lišānam egram* | […] את הלשון העקומה. | משלי י:לא | [equivalent] | the crooked tongue; *lišānu* ~ לשון [cognate] |
-| PG vi14' | *idiā kussīʾa* | […] ו*הבה ניוועץ*: הניחו את כיסאי! | דניאל ז:ט | [equivalent] | a throne "thrown" = set down, before a court sits |
+| PG vi14' | *idiā kussīʾa* | […] והבה ניוועץ: הניחו כיסא! | דניאל ז:ט | [equivalent] | a throne "thrown" = set down, before a court sits |
 | PG vi16' | *lišib šarrum* | ישב המלך אשר מטוהרים *מנהגיו*, | מלכים א א:יג | [cognate] | *ašābu* ~ ישב, *kussû* ~ כסא |
 | PG vi17' | *bīt ilī ṣâḫam lamdu* | אשר בחג־החודש, בבית האל, לצחוק למד. | שמואל ב ו:כא | [equivalent] | a king who can laugh before his god |
 | PG vi18' | *lišdud miṣrī* | ימשוך גבולות! *מסילות* יעשה! | שמות לד:כד | [equivalent] | widening the border |
@@ -59,7 +59,7 @@ Each part below was written by its translator, each review by an independent rev
 ### Key findings
 - **PG vi25'–30', the house with a head.** *bītum lū naši rēšu* is `שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם` in both words (*našû* ~ נשא, *rēšu* ~ ראש), said to a sacred building in a hymn to a warrior god, as in Ps 24. The wish is spoken three times: "the house", "Keš the house", then "above … the sky". What Gen 11 fears is here a blessing.
 - **PG v8'–29' names the god without "like".** Dust storm, throw-stick, dragon, arrow, saw, sickle, axe, fallen iron, marsh fire, net, lion: a chain of nouns with no main verb until "let me repeat his praise" (v23'). Between the weapons stand three lines of rain, young and the year's breath (v13'–15'): the storm that kills is the one that makes things grow.
-- **PG: the war ends in furniture.** After the lion, "set down my throne" (vi14'); the king draws borders, sets pegs, builds. The ideal king has pure rites and *has learned to laugh* in the temple (vi16'–17').
+- **PG: the war ends in furniture.** After the lion, "set down a throne" (vi14'); the king draws borders, sets pegs, builds. The ideal king has pure rites and *has learned to laugh* in the temple (vi16'–17').
 - **PG ii1–4: kingship is a vote.** One god favours and names, and "all of them" favour and name.
 - **PG as a book.** The tablet opens and closes with its own table of contents (1 + 2 = 3), and each song is closed by its first words: AL.TI + incipit + genre. The incipit in vi32' is exactly iv5', so the third song's beginning is certain.
 - **PG iv17':** "pour venom on him": *imtu* ~ `חֵמָה` with "pour", the phrase of Ps 79:6 while it is still a liquid.
@@ -77,3 +77,29 @@ Each part below was written by its translator, each review by an independent rev
 **New:** *ašarēdu* `ראשון במעלה` (Laws, Gilgameš), *ašarēdūtu* `ראשונות במעלה`; *ḫiššāʾu* `מהודר`; *tarāru* D `הרעיד`; *talīmu* `אח חביב`; *rakāsu* `קשר`; *imḫullu* `רוח רעה`; *edēqu* `עטה`; *ṣâlu* `מריב`; *šagāšu* `הרג`; *gērû* `צורר`; *magāru* of a king "favour" `רצה ב־` (root of *migru* `רצוי`; AGB vi7 "consent" `הסכים`: by sense); *saḫāḫu* `הזדעזע`; *malikūtu* `שלטון`; *nīru* `עול`; *qatû* Št `הביא אל תכליתה`; *sâdu* `היכה`; *nêru* `קטל`; *nēšu* `אריה`; *eṣēlu* `שיתק`; *muštarriḫu* `מתפאר`; *sakālu* `סיגל`; *sartu* `כזב`; *nekelmû* `הזעיף פנים`; *tabāku* `שפך`; *mušḫuššu* `נחש־זעם`; *ruʾtu* `רוק`; *šiltāḫu* `חץ`; *wildu* `ולד`; *ḫurbāšu* `כפור` when it is weather (elsewhere `צמרמורת`: by sense); *šaššāru* `משור`; *patru* `סכין`; *eṣēdu* `קצר`; *šamāṭu* `תלש`; *parzillu* `ברזל`; *giṣṣu* `קוץ`; *rītu* `מרעה`; *egru* `עקום`; *miliktu* `עצה`; *šuškallu* `שבכה`; *nadru* `אכזר`; *eššēšu* `חג־החודש`; *ṣiāḫu* `צחק`; *miṣru* `גבול`; *sikkatu* `יתד`; *šuršu* `שורש`; *elēnu* `ממעל`, *šaplānu* `למטה` (IB 56); *ziqqu* `פסגה?`; *bāʾeru* `צייד`. HM: *etellūtu* `נגידות`; *quʾʾû* `חיכה`; *rābiṣu* `רובץ`; *utlellû* `התרומם`; *rapšu* of people `מרובה` (*apātu* is `הרבים`); *šutēmuqu* `העתיר`; *appa labānu* `ליטף את האף`; *tanattu* `תהילה`; *dalīlu* `תפארת`; *sapānu* `שיטח`; *šuppû* `השתיק`; *muqtablu* `לוחם`; *ṣalmu* `צלם`; *wašṭu* `קשה`.
 **Splits kept:** *gagû* `גָּגוּ` (§2's row; AN's doubtful *ga-ga-am* has `מתחם`); *nakru* and *ayyābu* both `אויב` (already so in ISL and IB); *mû* "rites" `מנהג`; *nadû* "set down" `הניח`.
 **SEAL's slips (lemmas):** PG i3 *Panigara* for the name; i6 *marāru* for *tarāru*; i7 *danāniš* for *dašnī*; i13 *lītu* II "cow" for "victory"; iii3 *palāku* for *palāḫu*; vi12' *târu* for *warû*. HM i3 *nadû*, i8, i13, i18 *dekû*, all for *nadānu* (*iddin-kum*; the Sumerian has *šúm*); ii11 *šemû* for *šutēmuqu*; ii15 *ṣertu* "udder" for *ṣīru*; iv7 *šakānu* for *šagāšu*; iv10 *wabālu* for *belû* D; iv11 *wapû* for *šuppû*. Its English "trust" for *quʾʾû* "wait" loses the point of the poem.
+
+## Review R3 (PG, HM, the intro), 2026-12-22
+Independent reviewer; all 190 lines read against the transliteration, then SEAL's lemmas and English. **11 `>` lines changed** (PG 10, HM 1), with their bullets:
+
+| Kind | Lines | Which |
+|---|---|---|
+| brackets and lacuna marks | 8 | PG iv8', iv11', iv17', v4', v5', v6', v7', v10' |
+| meaning | 1 | PG vi14' |
+| doubt not shown (asterisk) | 1 | PG vi13' |
+| words added outside `( )` | 1 | HM ii1 |
+| tense / person, omission, consistency, Hebrew | 0 | |
+
+**Notable fixes**
+- PG vi14' `ו*הבה ניוועץ*: הניחו את כיסאי!` → `והבה ניוועץ: הניחו כיסא!`: *ku-us-si₂₀-a* is an uncontracted accusative (as *ga-gi-a-am*, *na-ar-bi-a-am*), here without *-m*; "my" would be *-ia*, and the king of vi16' would sit on someone else's chair. SEAL also has "a throne". *i nimlik* is certain: asterisks removed. Intro, index and key finding corrected too.
+- PG v10' `*נוקב הוא*` → `[נוקב הוא]`: only the prefix *i-* is on the tablet.
+- PG iv11', iv17', v4', v6', v7': the `…` before `[…]` removed; the base has no unread sign there. iv8', v5': the gap taken out of the brackets of the restored word.
+- PG vi13': the "wicked lords" now carry an asterisk; *bé-li* may be "my lord".
+- HM ii1: the second and third `על` are not in the restored Akkadian.
+
+**Checked and kept.** HM *iddikkum* = *iddin-kum* "gave you": the Sumerian has *šúm*, and SEAL's own English agrees; only its lemmas differ. HM *tuqaʾʾa* "for whom do you wait?": SEAL's lemma is "to await", only its English "trust" differs; the Sumerian *gub* "stand" fits waiting.
+
+**Notes and intro.** Intro: "there is no 'like' there" is now said of the god only (v25' has *giṣṣiš*); "kingship is not inheritance or conquest" → "is not presented as". The heading of PG ii follows the line (`רצית`). HM iv10: the tag in the entry is [divergence], as in the index.
+
+**Open.** PG i11, v8', v17', v22' (*i-ra-sú* could be a present, "smashes"), v29', vi12' (*ina bītišu* "in" or "from"); PG iv15' subject.
+
+**Checks.** Quote checker 0. `verify RH`: only that `translation.rtl.md` is older than the annotated files; it needs the coordinator's `build RH`.
