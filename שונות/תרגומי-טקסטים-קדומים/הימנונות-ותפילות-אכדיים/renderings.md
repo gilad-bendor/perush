@@ -157,3 +157,7 @@ English for DB and Starr 1983 is not reachable: the reading is ours.
 ### 6.7 Review R1 (AGA, AGB, ISA, ISL), 2026-12-22
 34 of 675 lines changed (`## Review R1` in the two `project.md` files). It binds: *laʾištu* `עושקת` (as *laʾšūtu*, ISL i15; not *laʾātu* "swallow"); *kuāti* "you"
 (`אין שום אל כמוך`, ISL i14); *siqrū* plural `מאמרים`; *šūpîš* `*ברוב יפעה*` rests on a corrected sign and carries an asterisk.
+
+### 6.8 Review R2 (MG, IB, AN, MD, MM), 2026-12-22
+82 of 576 lines changed (`## Review R2` in `3-תפילות-הסובל/project.md`), 34 of them only brackets or lacuna marks. It binds: *qubbû* `קונן` (AN 83; *qabû* has no D stem);
+*luʾtu* `רפיון` (as the wisdom corpus and Gilgameš); *ayyišam* `לאי־שם`; *kīma* + noun `כמו`; *uppu* / *ḫuppu* (MD 54, 56) stays `…`.

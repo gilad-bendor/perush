@@ -14,15 +14,15 @@ Each part below was written by its translator, each review by an independent rev
 | MG 6 | *kīma būrim … inaggag* | כְּעַיִר ⟨של⟩ חמורים שהופרד (מאמו) נוהק הוא; | איוב ו:ה; תהלים מב:ב | [equivalent] | the sufferer's cry as a hungry or orphaned animal's |
 | MG 12 | *amtalkam ina kabattīya* | "אדוני, נמלכתי בִּכְבֵדִי; | נחמיה ה:ז | [cognate] | *malāku* ~ וימלך: counsel with an inner organ |
 | MG 13 | *šēṭ īpušu lā īdi* | … […] … בלב; את החטא אשר עשיתי אינני יודע. | איוב יג:כג; תהלים יט:יג | [equivalent] | the unknown sin; no claim of innocence |
-| MG 15 | *karṣī … lā akil* | 'אח אינו *מביט* באחיו; את קרצי הרֵעַ רֵעוֹ לא *יאכל*!' | דניאל ג:ח | [cognate] | *karṣī akālu* ~ ואכלו קרציהון: the whole idiom |
-| MG 26 | *lā amši* | […] … כל החסד אשר עשית עמי, כל אשר … […] … – לא שכחתי. | תהלים קג:ב | [equivalent] | favours not forgotten |
+| MG 15 | *karṣī … lā akil* | 'אח אינו *מביט* באחיו; את קרצי הרֵעַ רֵעוֹ אינו *אוכל*.' | דניאל ג:ח | [cognate] | *karṣī akālu* ~ ואכלו קרציהון: the whole idiom |
+| MG 26 | *lā amši* | … […] … כל החסד אשר עשית עמי, כל אשר … […] … – לא שכחתי. | תהלים קג:ב | [equivalent] | favours not forgotten |
 | MG 27 | *dumqi … lumna … tušanmer* | *לפני* חסד הראית רוע; אדוני, מתי האַרְתָּ …? | איוב ל:כו | [equivalent] | good / evil, light / dark, in the same order |
 | MG 29 | *tumarriram … dadaršu* | פה *מלא* המררת לי מאוד; … […] … היה ללענתו. | איכה ג:טו | [cognate] | *marāru* ~ מרר; *daddaru* = לענה [equivalent] (Ludlul II 88) |
-| MG 30 | *tadluḫ māmī* | […] … … דלחת את המים; *התרתי* … […] … מאז קטן אני. | יחזקאל לב:ב | [cognate] | *dalāḫu* + *mû* ~ ותדלח מים |
+| MG 30 | *tadluḫ māmī* | […] … … דלחת את המים; *ההתרה שלי* … […] … מאז קטן אני. | יחזקאל לב:ב | [cognate] | *dalāḫu* + *mû* ~ ותדלח מים |
 | MG 32 | *tušummida šēpīya* | […] … … אל קרקעו הסמכת את רגליי. | תהלים מ:ג | [equivalent] | the god sets the feet on firm ground |
 | MG 43 | *ušēliyaššu* | […] העלהו *מן* קרקעו. | תהלים קיג:ז | [equivalent] | raised from the ground |
 | MG 45 | *lipissu iktum* | […] … לחם, ואת נגעו כיסה. | ויקרא יג:ב | [equivalent] | *liptu* from *lapātu* "touch", as נגע from נגע |
-| MG 48 | *libbuk lā ilimmin* | "*תחלואך* נעול; לבך אל ירע! | שמואל א א:ח | [equivalent] | a "bad" heart is a sad one |
+| MG 48 | *libbuk lā ilimmin* | "*תחלואך נעול*; לבך אל ירע! | שמואל א א:ח | [equivalent] | a "bad" heart is a sad one |
 | MG 49 | *gamrā šanātu … tamlaʾūni* | גמורות השנים, הימים אשר מלאת עמל. | ישעיהו מ:ב; איוב ז:ג | [cognate] | *malû* ~ מלאה צבאה: comfort begins with a term fulfilled |
 | MG 53 | *biltašu kabitta tašši* | גמרת, ואת משאו הכבד נשאת. | תהלים לח:ה | [equivalent] | the heavy burden; *našû* ~ נשא [cognate] |
 | MG 55 | *šakin-ku rēmum* | ישר לך הנתיב, ומוּשָׂמִים לך רחמים. | ישעיהו מז:ו | [cognate] | *rēma šakānu* ~ שמת להם רחמים, both words, there said to Babylon |
@@ -80,13 +80,13 @@ Each part below was written by its translator, each review by an independent rev
 | AN 60 | *išemme … ileqqe* | ישמע את תחנונו [ויקח]? | תהלים ו:י | [cognate] | *leqû* ~ יקח, of a prayer, after "hear" (*leqû* is restored) |
 | AN 65 | *irmum* | נכנע, ונהם אל פני אשמתו; | תהלים לח:ט | [equivalent] | groaning over sin |
 | AN 67 | *ištum qadmi* | מונה הוא כל אשר מקדם [נאנח עליהם]; | תהלים עז:ו | [cognate] | *qadmu* ~ קדם: reckoning from of old |
-| AN 68 | *ša ḫassū u imšû* | אשר זכר ואשר שכח … […] | תהלים יט:יג | [equivalent] | sins remembered and forgotten |
+| AN 68 | *ša ḫassū u imšû* | אשר זוכר הוא ואשר שכח … […] | תהלים יט:יג | [equivalent] | sins remembered and forgotten |
 | AN 69 | *iḫtīṭam alkātašu* | סקר את הליכותיו, ובוכה הוא [אלייך]; | איכה ג:מ | [equivalent] | searching one's ways |
 | AN 71 | *ugallil-mi* | "פשעתי פשע […]! | תהלים נא:ו | [equivalent] | first-person confession, quoted by the intercessor |
 | AN 93 | *ul ēzibam kittam* | לא שגשגתי; לא עזבתי את האמת; | משלי ג:ג; איוב לא:ה | [equivalent] | the list of "I did not"; *ezēbu* ~ עזב [cognate] |
 | AN 97 | *dīnī ul arši* | את דיני לא קניתי; *אסמי* … […] | איוב כז:ב | [equivalent] | no verdict given |
 | AN 103 | *īteši milik* | נדלחה דעתי, נבוכה עצת […]; | ישעיהו יט:ג | [equivalent] | counsel confounded |
-| AN 106 | *zīmīya uttakkirū* | עשו נוכרי את זיוי, … […] | דניאל ה:ו | [cognate] | *zīmu* ~ זיוהי, a loan into Aramaic: the changed face |
+| AN 106 | *zīmīya uttakkirū* | את זיוי עשו נוכרי, … […] | דניאל ה:ו | [cognate] | *zīmu* ~ זיוהי, a loan into Aramaic: the changed face |
 | AN 109 | *wardu šū bēliššu* | 'עבד זה אל אדונו הביא את חטאו; | תהלים קכג:ב | [equivalent] | servant before lord |
 | AN 110 | *likrûnim napšātuš* | מבלעדייך תקצר נפשו.' | במדבר כא:ד | [cognate] | *karû* + *napištu* ~ ותקצר נפש |
 | AN 111 | *lippašra Ištar aggatum linūḫa* | תתפייס אשתר הקוצפת, תנוח; | יונה ג:ט | [equivalent] | anger turned back |
@@ -124,7 +124,7 @@ Each part below was written by its translator, each review by an independent rev
 ## Part B2 (2026-12-22): MD, MM and the intro
 **Progress.** **MD** 205 entries and **MM** 55 (translator B, part 2), three passes of my own: (a) fidelity: every form parsed by hand and the פירוק bullets re-read against the transliteration; the English was read after my own reading of the whole transliteration (in MD it is Oshima's, of a fuller text with other line numbers; nothing was imported from it); (b) consistency: the MD couplets are identical but for the name, `lexmap` over the whole corpus settled; (c) Hebrew and brackets. `verify SF`: 576 of 576 entries, three gate bugs (below), nothing else; quote checker 0; `notes SF`: my own prose reworded, what is left is names. The intro (`translation--intro.rtl.md`) covers all five texts.
 
-**MD, the two witnesses.** The entries follow the late copies (b). The Old Babylonian tablet (a) confirms: the "father" of 10 and 12, "lift the face" (13, 15), the flood in the belly (17, 19, against Oshima's "good"), the verb "destroy" (66), "a living one" (68) and "dead dust" (69). It differs in 9 and 11 (*kiʾāša(m)* "to help", where b has *kâša*, readable as "you"), in 18 and 20 (*bāblāta*, second person), in 67 (another beginning) and in ii7'–18', a list of what is "with" Marduk.
+**MD, the two witnesses.** The entries follow the late copies (b). The Old Babylonian tablet (a) confirms: the "father" of 10 and 12, "lift the face" (13, 15), the flood in the belly (17, 19: only the end of the word, *-i-lu*, against Oshima's "good"), the verb "destroy" (66), "a living one" (68) and "dead dust" (69). It differs in 9 and 11 (*kiʾāša(m)* "to help", where b has *kâša*, readable as "you"), in 18 and 20 (*bāblāta*, second person), in 67 (another beginning) and in ii7'–18', a list of what is "with" Marduk.
 
 ### Parallels index (B2)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
@@ -132,14 +132,14 @@ Each part below was written by its translator, each review by an independent rev
 | MD 5 | *šibbu gapaš [abūbi]* | אשר מראך – הנחש שִׁבּוּ, שצף [המבול]; | ישעיהו נד:ח | [equivalent] | anger as a flood, and mercy at once after it (5 → 10) |
 | MD 6 | *ali māḫirka* | דו־קרב של גִּירָּה, אַיֵּה מתחרך? | שמות טו:יא | [equivalent] | who is your equal? |
 | MD 10 | *kī abi rēmūk* | […] כאב רחמיך. | תהלים קג:יג | [cognate] | *abu* + *rēmu* ~ כרחם אב: both words; the Old Babylonian tablet has it too |
-| MD 13 | *pāna babāla* | יודע אתה, בפי האשמה, לשאת [פנים], | בראשית יט:כא; איוב מב:ט | [cognate] | *pānu* ~ פנים; "lift the face" = forgive, the same idiom |
+| MD 13 | *pāna babāla* | יודע אתה, בפי [האשמה], לשאת פנים, | בראשית יט:כא; איוב מב:ט | [cognate] | *pānu* ~ פנים; "lift the face" = forgive, the same idiom |
 | MD 14 | *ina šapšāqī* | לפטור עונש בַּמֵּצַר. | תהלים קיח:ה | [equivalent] | release in the straits (also 138) |
 | MD 25 | *lēqû teslīti* | לוקח תחנון, מקבל שוועה, | תהלים ו:י | [cognate] | *leqû* ~ יקח, of a prayer |
 | MD 26 | *nāṣir napšāti* | נוצר נפשות, אל מתון. | משלי כד:יב | [cognate] | *naṣāru* + *napištu* |
 | MD 29 | *šēmû takribi* | שומע תפילה, מעניק חיים, | תהלים סה:ג | [equivalent] | "hearer of prayer", the same participle title |
 | MD 30 | *napšuru bašû ittīšu* | אשר להתפייס מהר – יש עמו. | תהלים קל:ד | [equivalent] | forgiveness is something "with" the god: the same sentence |
 | MD 38 | *mannum-ma ina ilī* | מי באלים [יסב לאחור את חזך]? | שמות טו:יא; איוב כג:יג | [equivalent] | who among the gods can turn him back |
-| MD 54 | *ṭīṭiš-ma īteme* | לטיט נהיה; […] *צינורו*. | איוב י:ט | [equivalent] | back to clay; *ṭīdu* ~ טיט [cognate] |
+| MD 54 | *ṭīṭiš-ma īteme* | לטיט נהיה; […] …. | איוב י:ט | [equivalent] | back to clay; *ṭīdu* ~ טיט [cognate] |
 | MD 58 | *līzīqa šārka* | תנשב רוחך, וחיש התפייס לו; | תהלים קד:ל | [equivalent] | the god's breath revives |
 | MD 60 | *rumme maksîšu* | הרפה את כבליו, ינפוש מיד! | תהלים קטז:טז; שמות לא:יז | [equivalent] | bonds loosed; *napāšu* ~ וינפש [cognate] |
 | MD 63 | *uggukka ayy-iššagiš* | בקצפך אל ייהרג; חמול על נפשו! | תהלים לח:ב | [equivalent] | not in your anger |
@@ -156,7 +156,7 @@ Each part below was written by its translator, each review by an independent rev
 | MD 131 | *dimta … ušaznin* | *נאחז הוא (באש)*; דמעה, כערפל, הוא ממטיר; | איוב טז:כ | [equivalent] | the eye drips toward the god |
 | MD 136 | *lubla pîšu* | אביא נא את פיו של אשר לא ידע: | שמות ד:טז | [equivalent] | the mediator as a mouth |
 | MD 137 | *maʾdū annūʾa aḫtaṭi* | "רבים עוונותיי; חטאתי בכול. | תהלים כה:יא; שמואל ב יב:יג | [cognate] | *ḫaṭû* ~ חטאתי; "my guilt is great" |
-| MD 141 | *nizirta naši* | קללה נשוא הוא, אשמה חבוש *הוא* … […]. | תהלים קט:יח | [equivalent] | the curse as a garment |
+| MD 141 | *nizirta naši* | קללה נשוא הוא, אשמה חבוש הוא … […]. | תהלים קט:יח | [equivalent] | the curse as a garment |
 | MD 144 | *īdi lā īdi* | מתיר הוא לך: את אשר ידע, את אשר לא ידע. | תהלים לב:ה; תהלים יט:יג | [equivalent] | confession of known and unknown sins |
 | MD 151 | *aḫuz qāssu* | אחוז את ידו, פטור את עוונו! | תהלים עג:כג | [cognate] | *aḫāzu* ~ אחזת ביד |
 | MD 154 | *ina nāriṭi eṭraššu* | הקם (מעליו) את האשמה (אשר הטלת); מן (הקרקע) *הרוטטת* חלצהו! | תהלים סט:ג; תהלים סט:טו | [equivalent] | drawn out of the morass |
@@ -168,27 +168,27 @@ Each part below was written by its translator, each review by an independent rev
 | MD 175 | *ulli rēšīšu* | הָרֵם את ראשו, קרא … […] | תהלים ג:ד | [equivalent] | raising the head |
 | MD 181 | *āmiršu ina sūqi* | רואהו ברחוב [ישבח] את אלוהותך: | תהלים מ:ד | [equivalent] | those who see him will revere |
 | MD 184 | *Marduk-ma mīta bulluṭa ileʾʾi* | "מרדוך הוא – את המת להחיות יכול!" יזכירו. | דברים לב:לט; שמואל א ב:ו | [equivalent] | "he and no other revives the dead", said of a healed man; *mītu* ~ מת [cognate] |
-| MD 187 | *ukallimūšu nūra* | יפאר את אשר במיתתו … […] הראהו אור; | איוב לג:ל | [equivalent] | shown the light out of death |
+| MD 187 | *ukallimūšu nūra* | יפאר את אשר במיתתו […] הראהו אור; | איוב לג:ל | [equivalent] | shown the light out of death |
 | MD 203 | *azāru* | […] הצג ביפעה עזרה; | תהלים מו:ב | [cognate] | *azāru* ~ עזרה, a rare word in Akkadian |
 | MM 5 | *tarbaṣa suppuḫam supūram mašiʾam* | את המרבץ המפוזר, את הדיר השכוח! | ירמיהו נ:ו | [cognate] | *tarbaṣu* ~ רבצם: the scattered flock, the forgotten fold |
 | MM 12 | *kīma summi ittaṣi apānum* | כיונה יצאה דרך החלון, | תהלים נה:ז; ישעיהו ס:ח | [equivalent] | flight like a dove, from a wicked man (14; Ps 55:4) |
 | MM 13 | *amursānim … nigiṣṣānum* | כיונת־בר יצאה דרך הסדק; | ירמיהו מח:כח; שיר השירים ב:יד | [equivalent] | the rock dove in the cleft |
-| MM 15 | *īzib bītam* | עזבה את הבית, יצאה אל אשר יצאה. | ירמיהו יב:ז | [cognate] | *ezēbu* + *bītu* ~ עזבתי את ביתי: a deity leaves his house |
-| MM 15 | *ittaṣi ayyišam* | עזבה את הבית, יצאה אל אשר יצאה. | יחזקאל י:יח | [divergence] | there the deity leaves because of guilt, here she flees |
+| MM 15 | *īzib bītam* | עזבה את הבית, יצאה לאי־שם. | ירמיהו יב:ז | [cognate] | *ezēbu* + *bītu* ~ עזבתי את ביתי: a deity leaves his house |
+| MM 15 | *ittaṣi ayyišam* | עזבה את הבית, יצאה לאי־שם. | יחזקאל י:יח | [divergence] | there the deity leaves because of guilt, here she flees |
 | MM 17 | *ina puzur kisîm … itteʾal* | בסתר הקיר *התומך* בלילה שכבה: | ירמיהו יד:ח | [equivalent] | the deity as a wayfarer looking for a night's shelter |
 | MM 25 | *ūšib ibki* | נכנסה אל ביתה, ישבה, בכתה; | איכה א:א; איכה א:ב | [cognate] | *ašābu* ~ ישבה, *bakû* ~ בכו תבכה: there the city, here its goddess |
 | MM 26 | *uštānīḫ* | יצאה אל החצר, נאנחה: | איכה א:ח | [cognate] | *anāḫu* ~ נאנחה |
-| MM 35 | *issuḫū simāt bītim* | באֵשׁוּ־אִימְגוּר נסחו את צביון הבית; | תהלים עד:ו | [equivalent] | the ornaments of the temple torn out |
+| MM 35 | *issuḫū simāt bītim* | אֵשׁוּ־אִימְגוּר – נסחו את צביון הבית; | תהלים עד:ו | [equivalent] | the ornaments of the temple torn out |
 | MM 36 | *uparriʾū pitnīki* | את אַדְגִּיגִי, את מיתרייך, גדעו; | תהלים קלז:ב; ישעיהו כד:ח | [equivalent] | the silenced instruments (36–37) |
 | MM 38 | *ippuḫam išātam* | *לפתע* הפיח אש עליו. | תהלים עד:ז | [equivalent] | the temple set on fire; *išātu* ~ אש [cognate] |
-| MM 41 | *simmu dāri* | פצע נצחי אשר שׂם בלב. | ירמיהו טו:יח; ירמיהו ח:יח | [equivalent] | a wound that does not end |
+| MM 41 | *simmu dāri* | פצע נצחי אשר שׂם *בלבי*. | ירמיהו טו:יח; ירמיהו ח:יח | [equivalent] | a wound that does not end |
 | MM 42 | *itti bākîʾa abakkīkum* | עם בוכיי אני בוכה לך, | ירמיהו ח:כג | [cognate] | *bakû* ~ ואבכה: a deity who weeps with the weepers (the speaker is a guess) |
 | MM 43 | *itti dāmimātim* | עם המקוננות אני מקוננת לך; | ירמיהו ט:טז | [equivalent] | the wailing women |
 | MM 44 | *ul amšīka* | לא שכחתיך; לבך אל ירע! | ישעיהו מט:טו; איכה ה:כ | [equivalent] | "I have not forgotten you", of a deity to her house |
 | MM 46 | *bikītam u gerrānam* | ואני – גמרתי לך בכי ותַאֲנִיָּה. | איכה ב:ה | [equivalent] | the pair of words for lament |
 
 ### Key findings
-- **MD 69: the argument of Ps 30:10 is Old Babylonian.** "Dead dust – what can it add to the god?" stands (its first words) on the tablet of the eighteenth or seventeenth century, with the cognate words *epru* and *mītum*. The reasoning is that of an owner: *nēmelu* "profit" (67), as `בֶּצַע`.
+- **MD 69: the argument of Ps 30:10 is probably already Old Babylonian.** Of "Dead dust – what can it add to the god?" only the first two words, the cognates *epru* and *mītum*, stand on the tablet of the eighteenth or seventeenth century; the question itself is in the late copies. The reasoning is that of an owner: *nēmelu* "profit" (67), as `בֶּצַע`.
 - **MD 109–110: the difference between people is not their sins but whether their god walks with them.** The one who has a god has his sins chased away. Marduk is then asked to be that god himself ("you, his god", 111).
 - **MD: the speaker is a mediator.** "Let me bring the mouth of one who does not know" (136); the confession (137–140) is quoted.
 - **MD: opposites answer each other:** the flood of anger (5) and the flood in the belly (17); the quaking ground (154) and "the ground of peace" (160); chains (155) and ransom (159).
@@ -207,3 +207,45 @@ Each part below was written by its translator, each review by an independent rev
 **New or revised:** *šēzuzu* `זועם`; *gapāšu* `שצף`; *šašmu* `דו־קרב`; *māḫiru* `מתחרה`; *kiʾāšu* `סעד` (Ludlul I 10), *azāru* `עזרה`; *nasḫuru* `פנייה`; *pāna babālu* `נשא פנים`; *šapšāqu* `מצר`; *šērtu* `אשמה`, and when the god laid it on the man `האשמה (אשר הטלת)` ("your guilt" would accuse Marduk); *mīlu* `גאות`; *tašīmtu* `תושייה`; *muštālu* `מתון`, *šitūlu* `שיקול דעת`; *takribtu* `תפילה`; *minsu* `מדוע`, *yammin* `איזהו`; *irta nêʾu* `הסב לאחור את החזה`; *maksû* `כבלים`, *illurtu* `אזיקים`; *zamar* `חיש`, *surriš* `מיד`; *abātu* `הרס`; *binûtu* `בניין`; *nēmelu* `רווח`; *epru* `עפר`; *masku* `מגונה`; *kuššudu* `מגורש`; *atwû* `שיחה`; *anūnu* `פחד`, *ḫattu* `חתית`, *pirittu* `בהלה`, *apuḫḫu* `מורך`; *nizmatu* `משאלה`; *nangulu* `גוחל`; *ṣarāpu* Š `הצריח`; *tēnīnu* `יללה`; *etēqu* `חלף`; *kasû* `כפת`; *šiṭru* `כתב`; *tēmīqu* `עתירה`; *karāšu* `אסון`; *nāriṭu* `רוטטת` (from *narāṭu*); *pidû* `פדיון`; *kadrû* `תשורה`; *nuḫšu* `שפע` (as in the Louvre hymn; not `עתרת`), *ḫiṣbu* `יבול`; *ramāku* Š `הטביל`; *zaʾû* `שרף`; *šalbabu* `רוגש` (revises the draft `שלהבת־זעם`: no fire in the root); *aḫrâtaš* `לאחרית הימים`; *nakruṭu* `לחוס`. MM: *suppuḫu* `מפוזר`; *parakku*, *perekku* `דוכן`; *tarbaṣu* `מרבץ`, *supūru* `דיר`; *summu* `יונה`, *amursānu* `יונת־בר`; *širiktu* `מתנה`; *appāru* `בִּצָּה`; *kisallu* `חצר`; *makkūru* `רכוש`; *simtu* `צביון`; *nasāḫu* `נסח`; *parāʾu* `גדע`; *pitnu* `מיתרים`; *simmu* `פצע`; *gerrānu* `תאנייה`; *wuššuru* `שילח`; *taqqītu* `נסך`; *zittu* `חלק`.
 **Gate bugs (right word kept):** MD 104 `חטא` (*i[ḫ-ta-ṭi]*, *ḫaṭû*): licence `ḫ-ta-ṭi`; MD 133 `מצריח` (*ušaṣrap*, Ludlul I 108) is read as `צריח` "tower"; MD 165 `שרף` (*za-ʾ-i*, resin) is read as the seraph: licence `za.*ʾ-i|zaʾû`.
 **SEAL's slips (lemmas):** MD 29 / 31 one word with two lemmas (*ikribu*, *taqrību*); aii7' *ištu* for *ištī-ka*; 129 *ḫadû* "rejoice"; 142 *urru* "day" for *ūrûšu* "they led him"; 147 *kalû* for *kullu*; 171 *pānu* for *īnā* "eyes". MM 12 *pānu* for *apānu* "window"; 13 *nesû* for *aṣû*; 21–23 B *parakku*, 2–5 *pirikku* for the same word; 37 *inūma* for *enû*; 49 *kannu* for *kankannu*.
+
+## Review R2 (MG, IB, AN, MD, MM, the intro), 2026-12-22
+Independent reviewer; all 576 lines read against the transliteration, then SEAL's lemmas and English. **82 `>` lines changed** (MG 11, IB 11, AN 16, MD 36, MM 8), with their bullets and their rows in the parallels index:
+
+| Kind | Lines | Which |
+|---|---|---|
+| brackets and lacuna marks | 34 | MG 14, 21, 26; IB 37, 46, 50, 74, 91; AN 35, 36, 38, 113; MD 11, 13, 21, 55, 107, 120–122, 155, 167–170, 177, 185, 187–190; MM 1, 3, 30 |
+| meaning | 15 | MG 20, 28, 30; AN 83, 133, 139, 155; MD 47, 54, 56, 132; MM 15, 40, 41, 48 |
+| doubt not shown (asterisk added or moved) | 12 | MG 25, 48; IB 21, 52; MD 34, 36, 78, 103, 141, aii7′, aii9′, aii11′ |
+| tense, person, gender, number, case | 10 | MG 15, 18, 46; IB 15, 81; AN 53, 63, 68, 89; MD 52 |
+| words added outside `( )` | 6 | IB 64, 88; AN 48, 146; MD 59; MM 35 |
+| Hebrew | 5 | AN 106, 107; MD 33, 35, 149 |
+| omission | 0 | |
+
+**Notable fixes**
+- MG 14 `אני […] איסור` → `אני, איסור`: there is no gap in *a-na-k[u i]k-ki-ba-am*.
+- MG 15 `לא *יאכל*!` → `אינו *אוכל*.`: *lā ākil* is a participle like *dāgil*; the command was SEAL's "should".
+- MG 18 `את לבו הנבחר` → `לבו הנבחר`: *nasqum* is nominative.
+- MG 28 `*נצמדו*` → `…`: *wa-ta-ti-ma* fits no verb "attach"; it was SEAL's guess.
+- MG 30 `*התרתי*` → `*ההתרה שלי*`: a noun (*pišrī*); the old word read as "I loosed".
+- MG 46 `עמד` → `עומד`: *izzassum* is present.
+- IB 15 `הוזיר, אֵל אבי` → `הווזירה, אֵל אבי`: the masculine made the vizier and the family god one figure, against line 9.
+- IB 64 `הולכות אליי` → `הולכות`; IB 88 one *mannum*, not two; IB 81 `החלון` → `החלונות` (*apātim*).
+- AN 53 `נטולה` → `נטול` (*tabil*); AN 68 `זכר` → `זוכר הוא` (stative *ḫassu*); AN 89 *uwassi* is preterite.
+- AN 83 `*אומר*` → `*מקונן*`: *uqabba* is *qubbû* "lament"; *qabû* has no D stem (SEAL's lemma is wrong, its English right).
+- MD 13 the brackets were on the wrong word: *šērti* is restored, *pānī* stands on the Old Babylonian tablet. MD 21 *[bānî]* is wholly restored.
+- MD 47 `סתום, מזוהם` → `*סתימה, רפיון*`: *-um* and *-tum* are not statives; *luʾtu* is `רפיון` in the wisdom corpus and Gilgameš.
+- MD 52 `אחוזות רגליו` → `אוחזים את רגליו`: *iḫḫazū* is active; the subject is lost.
+- MD 54, 56 `*צינורו*` → `….`: *uppu* "tube" makes no sense and Oshima's *ḫuppu* "pit" needs another sign; both are in the note.
+- MD 132 `*את אשר לא*` removed: *la a rim x* are unread signs.
+- MM 1 the brackets were reversed (*š[a-a-ti bi-tam]*); MM 3 *Emaḫ* is restored on both tablets.
+- MM 15 `יצאה אל אשר יצאה` → `יצאה לאי־שם`: *ayyišam* is one adverb.
+- MM 40–41 `הלב`, `בלב` → `לבי`, `*בלבי*`: a singular without a suffix would be *libbam* in 40; SEAL's "hearts" (plural) is in the note.
+- MM 48 `כבעת הנסך` → `*כמו נסך*`: *kīma* before a noun is "like".
+
+**Notes, headings and intro.** The intro now says what each text names: MG an unknown sin and no surviving word of anger; IB anger and "my penalty", but no named sin; AN and MD both; MM none of them. Also corrected there: Job 33:23 was given as Job's own wish (it is Elihu's speech; now 16:21); the street scene of MD is a request, not an event; MM sits "in her house", not "in a ruin"; the strange quay is "probably" death. MD 69: only "dead dust" stands on the Old Babylonian tablet, not the question (note, footnote, key finding). MD 17: the tablet has only *-i-lu*. MM 5: witness B has "dais" for "fold". MM header: the "golden mirror" removed (no gold in the text).
+
+**Witnesses of MD.** Every `b: … ‖ a: …` entry translates b, and every `{הלוח הקדום}` line is on a alone: the tags are right. In 9 the Hebrew takes a's *kiʾāša(m)* for b's *kâša*; the note says so.
+
+**Open.** MG 13 *i-pu-šu* looks third person ("he did") inside a first-person speech; IB 17, 69; IB 21–23 (no word for "if" is written); AN 76 (whose words); AN 97 *sissiru* "granary", but "children" in 21; MD 78 *ašar appi* "place of the nose" or "lowering the nose"; MD 82 *kabtuš*; MD 125; MM 39 *ūlu*; all the speakers of MM.
+
+**Checks.** Quote checker 0. `verify SF`: one report only, that `translation.rtl.md` is older than the annotated files; it needs the coordinator's `build SF`.
