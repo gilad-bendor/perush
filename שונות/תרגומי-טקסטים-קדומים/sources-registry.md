@@ -350,6 +350,9 @@ bibliography ids resolve at `/api/bibliography/<id>` (RN262 = Westenholz 1997, R
 
 Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_objects?search[text_string]=…`; CAL (`cal.huc.edu`) answered. Sachau 1911 (`aramischepapyr02sachuoft`, plates) was not needed.
 
+### 4.4ac The Sumerian myths of the gods (`מיתוסים-שומריים/`; Round 10 run 2, 2026-12-21)
+- **`ETCSL/1.6.2--Lugal-e/`, `1.6.1--Angim/`, `1.3.1--Inana-and-Enki/`, `1.2.1--Enlil-and-Ninlil/`, `1.2.2--Enlil-and-Sud/`** (2026-12-21; CC BY-NC-SA, committed): c- and t-XML from the local OTA 2518 zip, converted with `tools/etcsl2md.py`; base texts (rank 1) of the three projects (1,859 composite entries). **No ORACC copy**: ORACC fails TLS from the cloud and `epsd2-literary.zip` is not local – the gates are licensed by ETCSL's own TEI lemmas (`myth_tools.py`), and every verbal analysis is ours. Records only (©, not reachable): van Dijk 1983 (Lugal-e), Cooper 1978 (Angim), Seminara 2001, Farber-Flügge 1973 (Inana and Enki), Behrens 1978 (Enlil and Ninlil), Civil 1983 (Sud).
+
 ## 9. Paid sources
 
 Buying is the user's decision; ask before assuming. Status as of 2026-10-16, ranked by value for the current work:
