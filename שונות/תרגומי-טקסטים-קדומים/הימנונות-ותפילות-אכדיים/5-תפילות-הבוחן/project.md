@@ -52,3 +52,57 @@ Each part below was written by its translator, each review by an independent rev
 - `אספת האלים`; `האלים הגדולים`; `סִין, מלך הכתר`; `נרגל, אדון הנשק`; `תקרא את האלים הגדולים`
 **New:** *ṣanāpu* `קשר`; *itqu* `קווצה`; *pērtu* `מחלפות` (ISL); *sūnu* `חיק`; *mesû* `רחץ`; *kapāru* `כִּפֵּר`; *ṭeḫû* `ניגש`; *qutrinnu* `קטורת`; *qerû* `קרא` [cognate]; *šurmēnu* `שורבין`; *našparu* `שליח`; *liqtu*, *laqātu* `לקט`; *sasqû* `סולת`; *paššūru* `שולחן`; *uqnû* `ספיר`; *biltu* `משא`; *gipāru* `גִּיפָּר`; *mutqu* `ממתקים`; *parku* `לרוחב`; *ḫiṣbu* `יבול` (MD 161); *nuwwuru* `נוגה`; *nâlu* Š `השכיב`; *tāḫāzu* `מערכה`; *kakku* `נשק`.
 **SEAL's slips (lemmas):** 25 *Puqudu* (a tribe) for *laqātu*; 26 *sanqu* for *sasqû*; 8 *šab*; the sun-god is lemmatized *šamšu* and *Šamaš* by turns. In DB 1–20: 8 *tebû* for *ebēbu* Št "be purified", 13 *erbe* "four" for *erēbu* "enter!" and *bēru* III for *bīru*, 14 *saḫāru* for Išḫara, 4 *etēqu* for *itqu*, 12 and 19 *umāmu* "beast" for *ūmam* "today", 16 *takaltu* "trust" for the organ or pouch *tākaltu*.
+
+## Part C2 (2026-12-22): DB – YOS 11 23, the intro, and the fidelity pass
+**Progress.** All 142 entries (translator C, part 2) and `translation--intro.rtl.md` for DA and DB. SEAL has no English for DB and Starr 1983 is not at hand: **the reading is ours**, and the head of the file says so. The table of the ominous parts stands in the head. The Hebrew and the פירוק are of witness A; the variants of B and C are in the notes.
+**The full fidelity pass over PG, HM, DA and DB** (Akkadian line first, then the Hebrew, every line). Found and fixed: DB 104 (the note said both gates are shut: one is "rolled", one shut), PG v9' (two unread signs, not one: **project 4's built `translation.rtl.md` must be rebuilt**, `verify RH` reports it until then). While DB was being drafted: DB 22 and 70 (SEAL's lemmas), DB 26 and 82 (gender in the פירוק). Checked in part 1's forms before its hand-off: PG ii3 (preterite), HM iv4 (*ūmī*, no enclitic), DA 9 (no suffix).
+**Mirror check by script:** 51 comparisons between the two halves, right and left exchanged. 16 are identical word for word; every other difference is in the Akkadian (a stative for a precative in 87–88, a longer or broken line, another sign).
+**Checks:** `verify RH`: only that rebuild; `verify DV` two gate bugs (below), nothing else; quote checker 0; `lexmap` over the whole corpus settled; `notes DV`: only names and glosses.
+
+### Parallels index (C2)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| DB 2 | *šâm mārī šâti* | נושא אני לכם שֶׂה, בן כבשה, טהור, *מבהיק*, טלה ססגוני, | שמות יב:ה | [cognate] | *šuʾu* ~ שה: the lamb described before it is taken |
+| DB 5 | *ina zaʾim qerî ilī* | שׂם אני לך (אותה) בשרף הקורא לאלים הגדולים. השרף והארז יקראו לכם! | שמות לד:טו | [cognate] | *qerû* ~ קרא "invite to a meal" |
+| DB 9 | *sikkūrī dalāt šamê* | שַׁמַשׁ, פתחת לי את בריחי דלתות השמים; עלית אליי במדרגות הספיר הטהור. | תהלים עח:כג | [cognate] | *petû*, *daltu*, *šamû* ~ פתח, דלת, שמים: three shared words, the doors of heaven opened |
+| DB 9 | *simmilat uqnîm* | שַׁמַשׁ, פתחת לי את בריחי דלתות השמים; עלית אליי במדרגות הספיר הטהור. | בראשית כח:יב; בראשית כח:יז | [divergence] | a stair and a gate between earth and heaven; there messengers go up and down and the man sleeps, here the god himself comes up and the man waits |
+| DB 11 | *dīn umāmim … dīn tenēšētim* | דנת את דין האלים הגדולים, דנת את דין החיות, דנת את דין בני האדם. | תהלים לו:ז | [equivalent] | judgment over man and beast |
+| DB 18 | *lišbū-ma dayyānū* | ישבו הדיינים, האלים הגדולים, היושבים על כיסאות הזהב, האוכלים משולחן הספיר, לפניך; | תהלים פב:א; דניאל ז:י | [equivalent] | the gods sit as a court |
+| DB 19 | *ina kittim u mīšarim lidīnū* | באמת ובמישרים ידונו דין! היום את דין פלוני בן פלוני דונו, | תהלים ט:ט | [cognate] | *diānu* + *mīšaru* ~ ידין … במישרים |
+| DB 22 | *imittam liwir* | ראש הכבש – מימין יאיר, משמאל יכהה; | תהלים טז:ח | [equivalent] | the right as the side of good |
+| DB 24 | *napšāt immerim* | השלום בגרון הכבש – מימין יאיר, משמאל יכהה; | תהלים סט:ב | [cognate] | *napištu* ~ נפש in its bodily sense, the throat |
+| DB 31 | *ruqqi ḫašîm* | רקת הריאה – מימין תהיה שלמה, ומשמאל תיבקע; | שופטים ד:כא | [cognate] | *ruqqu* ~ רקה: the thin place |
+| DB 39 | *libbum* | הלב – מימין יאיר, משמאל יכהה; ראש הלב – מימין יאיר, [משמאל יכהה]; | תהלים ז:י | [divergence] | there God is the examiner of the human heart; here a man examines a lamb's heart to learn the god's mind |
+| DB 41 | *naplaštum kittum* | לשלומו: מבט נאמן יהי מושׂם, מעמד האל הנאמן יהי [מושׂם]; | תהלים לב:ח | [equivalent] | the deity's eye on the asker's road |
+| DB 43 | *ḫarrānum išartum … šubtam nēḫtam* | השביל יהי מיושר, האורח הישר יהי מושׂם, מושב מנוחה; | תהלים כז:יא; ישעיהו לב:יח | [cognate] | *išaru* ~ מישור, *nēḫtu* ~ מנוחות |
+| DB 68 | *karšum … kalītum* | הכרס, פי הכרס, *ההמסס*, *בית הכוסות*, …, הקרביים, …, הפיתולים, [*החלחולת*]; | שמות כט:כב | [divergence] | the parts named one by one: to be burnt there, to be read here; *karšu*, *kalītu* ~ כרש, כליה [cognate] |
+| DB 69 | *kalītum* | *בית החזה*, *המושב*, *מושב המושב*, *הגיד*, הקרב, הכליה, כליית [הברך]; | ירמיהו יא:כ | [equivalent] | heart and kidneys examined |
+| DB 75 | *dīn kittim* | דין אמת בגוו של הטלה הזה | זכריה ז:ט | [equivalent] | a verdict of truth |
+| DB 79 | *šipik eperi ina qaqqad nišīšu* | צֶבֶר עפר בראש אנשיו יהי צבור; | יהושע ז:ו | [equivalent] | dust on the head, after a "no" from the deity; *eperu* ~ עפר [cognate] |
+| DB 99 | *pîam lā kīnam* | לאי־שלומו: המבט יהי כפוף, המבט יידק, *יתהפך*, … […], פה לא נאמן יחזיק לי; | משלי י:לא | [equivalent] | the untrue mouth |
+| DB 100 | *padānu lū pašiṭ* | במבט נקב יועלה; השביל יהי מחוק, האורח הישר יהי סתום; | ירמיהו לא:כ | [equivalent] | the road seen or lost |
+| DB 136 | *kursinnam … ša imittim* | שַׁמַשׁ, אדון הדין; אדד, אדון התפילות והבחינה: נושא אני לכם …, קרסול […] אשר לימין. | ויקרא ז:לב | [equivalent] | the right leg of the offering set apart |
+| DB 140 | *ikrib itabbulim* | בימין הטלה הזה אמת, ובשמאל הטלה הזה אמת שִׂימו לי! תפילת *ההולכה וההבאה*. | שמות כט:כד | [equivalent] | the flesh carried to and fro before the deity (the sense is a guess) |
+| DB 141 | *irbān akulā šitiā-ma* | שַׁמַשׁ, אדון הדין; אדד, אדון התפילות והבחינה: היכנסו, אכלו, ושתו, | שיר השירים ה:א | [cognate] | *akālu*, *šatû* ~ אכלו, שתו, a host's imperatives |
+| DB 141 | *irbān akulā šitiā-ma* | שַׁמַשׁ, אדון הדין; אדד, אדון התפילות והבחינה: היכנסו, אכלו, ושתו, | שמות כד:יא | [divergence] | there men eat before God |
+
+### Key findings
+- **Truth on both sides.** The refrain of DB is "in the right of this lamb truth, and in the left of this lamb truth" (12, 20, 137, 140, 142). He does not ask that his own side win.
+- **The climax is a prayer against the client:** "make the left bright for me, make the right dark for me" (129), word for word the reverse of 70. In 70 the lamb is one "over which I pray", in 129 one "over which I prayed".
+- **Line 9 is sunrise, and the god goes *up*** (*tēliam*): he opens the bolts from inside and climbs the stairs of blue stone. With Ps 78:23 it shares three cognates.
+- **The liver is a country:** palace gate, city gate, path, weapons, "the land of the finger", a throne-base. In 104 the metaphor is read out: "siege and hunger".
+- **One line leaves the lamb:** "a heap of dust on the head of his people" (79) has no partner in the good half.
+- **The lamb is a letter:** "I sent the instruction down into the lamb's heart" (28, 84); vertebrae are "seals", the liver "the tablet of the gods" (16).
+- **"The ground of peace"** (108, *qaqqar šulmi*) is a place on the liver: a second meaning for MD 160.
+- **The form is a form:** "so-and-so son of so-and-so" leaves the blank for the client.
+
+### Open decisions
+- 2 *tīqam*; 3 *ṣuppam*, *ṣuppuram*; 10 *ullûm-ma*; 15 who is "the god, lord of the oracle"; 17 *šu-lu-u[m d]i?-nim* read *šūlûm dīnim*; 33 (the good and bad sides look exchanged); 40, 98 *šutqu kutum libbi*; 47 *šu-ta-aš-n[u]*; 58 *limītu* where 120 suggests "right"; 68–69 the innards (*sarkat*, *šuḫu* left `…`; *šuptu*); 73, 131 *liprus*; 93, 125 *kīmītu*; 97 *saliḫ*, *ma-gi-im* taken as *mangu* (with *luʾtu*, as Ludlul II 77–78); 104 *išgarurtu*; 105 *ziḫḫu*; 116 *ri-iš-tum*; 126 *arbūtu*; 130 *li-ši-ṣú*; 136 *is-ra-am*; 138 *tu-ra-a-aṣ*; 139 *ku-um-mu*-UZ (*kamāsu*, against SEAL's emendation) and *pa-ri-ku-nu-ši*; 140 *itabbulum*; 142 *ḫa-ru-um*.
+- The recurring *ši-lum lu-ši-li* is taken as *lū šēli* (*elû* Š): `נקב יועלה`.
+
+### Proposals
+**Fixed strings:** `מימין יאיר, משמאל יכהה` / `משמאל יאיר, מימין יכהה`; `תגיע` / `תיסוג`; `ילך` / `ייסוג`; `יהיה שלם` / `ייבקע`, `ייחטף`, `ייתלש`; `שלם` / `בקוע`, `חטוף`; `נכונים` / `נסוחים`; `משוחרר` / `כפות`; `כפוף` / `שרוע לאחור`; `פתוחים` / `דחוקים`; `נקב יועלה`; `פלוני בן פלוני`; `בימין הטלה הזה אמת, ובשמאל הטלה הזה אמת שִׂימו לי!`; `לשלומו` / `לאי־שלומו`.
+**The parts, against the drafts of `renderings.md` §2:** *nīru* `עול` (ISA, PG) for `מוטה`; *abullu* `שער־העיר` for `השער הגדול`; *tākaltu* `שק` (ISL ii34) for `כריס`, because `כרס` is *karšu*'s cognate; *manzāzu* `מעמד`; the rest as drafted. New: *maṣrāḫu* `כן`; *nīdi kussî* `מצע הכיסא`; *kubšu* `מצנפת`; *ruqqu* `רקה` [cognate]; *dannatu* `מבצר`, *maṣṣartu* `משמר`; *magšaru* `כביר`; *rīṣu* `עוזר` / `עזרה`; *kunukku* `חותם`; *piṭru* `בקיע`; *birītu* `רווח`; *tallu* `קורה`; *riqītu* `המסס?`, *kukkudru* `בית הכוסות?`, *surummu* `חלחולת?`; *šuginû* `זבח־הקבע`.
+**New:** *tarāku* of colour `כהה` / `הכהה` (IB 36 "beat" `הלם`: by sense); *paṭāru* of flesh `נבקע` (elsewhere `פטר`: by sense); *nasāḫu* of wool `מרט` (elsewhere `נסח`: by sense); *(w)uššuru* stative `משוחרר` (elsewhere `שילח`); *šuʾātu* `כבשה`; *zaʾû* `שרף`; *puḫādu* `טלה`, *immeru* `כבש`; *ebēbu* Št `היטהר`; *šibirru* `מקל־רועים`; *šassukkatu* `רשמת`; *nāgiratu* `כרוזת`; *ṭupšarratu* `סופרת`; *liptu* `מגע` (MG 45 `נגע`: by sense); *amūtu* `כְּבַד־אות`; *ekēmu* `חטף`; *naḫāsu* `נסוג`; *naparqudu* `השתרע לאחור`; *kursinnu* `קרסול`; *maṣḫatu* `קמח־מַצְחַתּוּ`.
+**Gate bugs (right word kept):** DB 63 `גורלו` (*ši-im ti-ša*, a space inside the restored word): licence `ši-im ?-?t`; DB 97 `כְּבַד־אות` (*a-mu-ut*, *amūtu* "liver"): licence `amūt|a-mu-ut`.
+**SEAL's slips (lemmas), besides those listed in C1:** 2 *šâti* "that" for *šuʾāti* "ewe"; 3 *šiptu* "spell" for *šīpātu* "wool"; 4 *rēḫu* for *rēʾûm*; 5 *qīru* "pitch" for *qerû*; 23 *nēšu* "lion", 78 *nišū* "people", both for *nīšu* "raising"; 31 *rūqu* "far" for *ruqqu*; 57 *mâdu* for *imdu*; 63 *nikimtu* for *nēkemtu*; 70 *târu* for *tarāku*; 89 *patāqu* for *epēqu*; 109 *zūqutu* "small dish" for *zaqātu*; 126 *rakāsu* for *tarāku*; 139 *bēru* "selected" for *bīru*.

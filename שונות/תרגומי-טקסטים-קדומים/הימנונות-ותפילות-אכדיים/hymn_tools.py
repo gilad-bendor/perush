@@ -123,9 +123,9 @@ RESERVED_H.update({
 # licences of the inherited gates on SEAL's spellings (h / ḫ, contracted forms)
 _ADD = {
     '(טוב|': [r'ṭi[aâ]bu|ṭâbu|ṭa-?b|ṭū?b|ṭi-ib|ṭu-ub|ṭi-a|SIG₅|ṭā?b'], '(מבול|': [r'a-bu-b|a-ba-bi'], '(זרע|': [r'z[eē]r'],
-    '(גורל|': [r'šīmt|ši-ma|ši-im-t|isq|sí-q|NAM'], 'שוב' + E: [r'tâ?ru|tu[aā]ru|tur|ú-ta-ar|ú-te|te-e-er|i-ta-a|ta-a-ar|naḫs|nah[aā]su'],
+    '(גורל|': [r'šīmt|ši-ma|ši-im-?\s?_?ti-ša|ši-im ti|ši-im-t|isq|sí-q|NAM'], 'שוב' + E: [r'tâ?ru|tu[aā]ru|tur|ú-ta-ar|ú-te|te-e-er|i-ta-a|ta-a-ar|naḫs|nah[aā]su'],
     '(גבור|': [r'qarr?[aā]d|qard|qar-d|qá-ra-a?[dt]|qú-ra-d|qur[aā]du|qurd|qú-?ur-?d|UR\.SAG|eṭl|eṭ-l|qar-du'],
-    '(כבד|': [r'kabat|ka-ba-at|kab-ta|ka-ab-t|kab[aā]tu|kabit|ka-bi-i'], 'היכל': [r'ekall|É\.GAL|e-?ka-?l'],
+    '(כבד|': [r'a-mu-ut|amūt|kabat|ka-ba-at|kab-ta|ka-ab-t|kab[aā]tu|kabit|ka-bi-i'], 'היכל': [r'ekall|É\.GAL|e-?ka-?l'],
     '(צלם|': [r'ṣal[am]|ALAN|tamšīl'], '(נהר|': [r'nawirt|na-me-e?r|na-wi|n[aā]r[ui]|na-ri|id₂|íd|Idiglat|IDIGNA|BURANUN'], 'עבד|עבוד': [r'ÌR|ar?-?di|ard|wardu|IR₃'],
     'ארור|ארר': [r'ar[aā]ru|arrat|erret|izz[ie]r'], '(נוצה|': [r'kappu|nāṣ'], 'כבוד': [], '(השליך|': [r'nadû|na-d|id-d|ta-ad-d|it-ta-d|na-du|šu-ud-d'],
     '(נחש|': [r'ṣ[eē]r|MUŠ|šibb|bašm|mušḫuš'], '(לבנה|': [r'libn|li-ib-na|libitt'], '(מלאכה|': [r'šipr|ši-ip-r|ši-p|ši-pí|šip-r'],
@@ -379,7 +379,7 @@ def selftest():
          ('כיפרתי את פי', 'ak-pu-ur pi-ia', True), ('צדיק', 'ki-nu-um', False), ('שבו בו', 'x', True), ('עולם', 'x', False),
          ('אתם שם', 'x', True), ('אהבה', 'ru-à-ma-am', True), ('קינות', 'qú-ba-am', True), ('כמקדש', 'a-a-ka-am', True), ('מלאכתה', 'ši-ip-ru-uš', True),
          ('חטאי', 'ḫi-ṭi', True), ('אשמתך', 'šèr-ta-ka', True), ('עונש', 'en-net-ta', True), ('עד מתי', 'a-⸢di⸣ ma-ti', True), ('גיבורה', 'qá-ra-at-tum', True),
-         ('בחן', 'bi-ri', True), ('שב', 'ta-a-a-ra-at', True), ('ורוח־מגן', 'še-e-du-um', True), ('לריב', 'aš-šu-te-ṣí-i', True), ('הקדשה', 'qá-di-iš-tum', True), ('קדוש', 'el-lam', False), ('בקינה', '_du_{?}-_ma-mi_-⸢_iš_', True), ('שבור', '_ḫe-pí_', True), ('נהרה', 'na-me-er-tum', True), ('שרף', '_za-’-i_', True), ('שרף', 'x', False), ('מצריח', 'ú-šá-aṣ-rap', True), ('חטא', 'i[ḫ-ta-ṭi]', True), ('יושר', '_eš-ru-tum_', True), ('להשליך', '_šu-ud-du-um_', True), ('התפלל', 'a-ka-ra-bu', True), ('לוח', 'DUB-pí', True), ('נחשו', 'MUŠ', True), ('בסוף', 'x', True), ('משני', 'x', True), ('מבול', 'a-bu-bi', True), ('שלום', 'šu-ul-mu-um', True)]
+         ('בחן', 'bi-ri', True), ('שב', 'ta-a-a-ra-at', True), ('ורוח־מגן', 'še-e-du-um', True), ('לריב', 'aš-šu-te-ṣí-i', True), ('הקדשה', 'qá-di-iš-tum', True), ('קדוש', 'el-lam', False), ('בקינה', '_du_{?}-_ma-mi_-⸢_iš_', True), ('שבור', '_ḫe-pí_', True), ('נהרה', 'na-me-er-tum', True), ('שרף', '_za-’-i_', True), ('שרף', 'x', False), ('מצריח', 'ú-šá-aṣ-rap', True), ('כבד', 'a-mu-ut', True), ('גורלו', '[_ši-im_ _ti-ša_!', True), ('חטא', 'i[ḫ-ta-ṭi]', True), ('יושר', '_eš-ru-tum_', True), ('להשליך', '_šu-ud-du-um_', True), ('התפלל', 'a-ka-ra-bu', True), ('לוח', 'DUB-pí', True), ('נחשו', 'MUŠ', True), ('בסוף', 'x', True), ('משני', 'x', True), ('מבול', 'a-bu-bi', True), ('שלום', 'šu-ul-mu-um', True)]
     bad = 0
     for h, t, ok in S:
         pr = []

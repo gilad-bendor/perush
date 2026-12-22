@@ -148,3 +148,8 @@ The "Proposals" of `3-תפילות-הסובל/project.md` § Part B2 are **accep
 ### 6.5 Part C1 (PG, HM, DA), 2026-12-22
 The "Proposals" of `4-הימנונות-לאל-ולמלך/project.md` and `5-תפילות-הבוחן/project.md` (§ Part C1) are **accepted as written and bind**; the
 diviner's refrains there are the fixed strings of DA and DB. *gagû* = `גָּגוּ` (PG vi21′); AN 80's broken form stays `*במתחם*`, marked.
+
+### 6.6 Part C2 (DB), 2026-12-22
+The "Proposals" of `5-תפילות-הבוחן/project.md` § Part C2 are **accepted as written and bind**; the table of the ominous parts in the head of
+`annotated-DB.rtl.md` replaces the drafts at the end of §2 (*nīru* `עול`, as ISA 52; *abullu* `שער־העיר`; *tākaltu* `שק`). SEAL has no
+English for DB and Starr 1983 is not reachable: the reading is ours.
