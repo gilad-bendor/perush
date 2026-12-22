@@ -1,0 +1,3058 @@
+# The Young Avestan Yasna: key, label (Geldner's chapter.paragraph + our line letter), the base line, source.
+# Text: Joseph H. Peterson's transcription of Geldner 1886, avesta.org, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),
+# decoded from its font encoding and divided into lines by האווסטה/ya_convert.py. '…' = Geldner abbreviates;
+# (3) = said three times; (rōz) (māh) = the priest names the day / the month.
+Y0	0.1a	aṣ̌əm vohū … (1 + 3)	Pet
+Y0	0.1b	frauuarāne mazdaiiasnō zaraϑuštriš vīdaēuuō ahura.t̰kaēṣ̌ō	Pet
+Y0	0.1c	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y0	0.1d	sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y0	0.2a	āϑrō ahurahe mazdā̊ puϑrahe tauua ātarš puϑra ahurahe mazdā̊	Pet
+Y0	0.2b	xṣ̌naoϑra yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y0	0.3a	yaϑā ahū vairiiō zaotā frā.mē mrūtē	Pet
+Y0	0.3b	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y0	0.3c	aṣ̌əm vohū … (3)	Pet
+Y0	0.3d	yaϑā ahū vairiiō … (2)	Pet
+Y0	0.4a	frastuiiē humatōibiiascā hūxtōibiiascā huuarštōibiiascā mąϑβōibiiascā vaxəδβōibiiascā varštuuōibiiascā	Pet
+Y0	0.4b	aibigairiiā daiϑē vīspā humatācā hūxtācā huuarštācā	Pet
+Y0	0.4c	paitiriciiā daiϑē vīspā dušmatācā dužūxtācā dužuuarštācā	Pet
+Y0	0.5a	fərā və̄ rāhī aməṣ̌ā spəṇtā yasnəmcā vahməmcā fərā manaŋhā	Pet
+Y0	0.5b	fərā vacaŋhā fərā š́iiaoϑanā fərā aŋhuiiā fərā tanuuascīt̰ xᵛax́iiā̊ uštanəm	Pet
+Y0	0.6a	staomī aṣ̌əm	Pet
+Y0	0.6b	aṣ̌əm vohū vahištəm astī	Pet
+Y0	0.6c	uštā astī uštā ahmāi	Pet
+Y0	0.6d	hiiat̰ aṣ̌āi vahištāi aṣ̌əm (3)	Pet
+Y0	0.7a	frauuarāne mazdaiiasnō zaraϑuštriš vīdaēuuō ahura.t̰kaēṣ̌ō	Pet
+Y0	0.7b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y0	0.7c	sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y0	0.7d	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y0	0.8a	ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō aməṣ̌anąm spəṇtanąm miϑrahe vouru.gaoiiaotōiš rāmanasca xᵛāstrahe	Pet
+Y0	0.9a	huuarəxṣ̌aētahe aməṣ̌ahe raēuuahe auruuat̰.aspahe vaiiaoš uparō.kairiiehe taraδātō aniiāiš dāmąn	Pet
+Y0	0.9b	aētat̰ tē vaiiō yat̰ tē asti spəṇtō.mainiiaom razištaiiā̊ cistaiiā̊ mazdaδātaiiā̊	Pet
+Y0	0.9c	aṣ̌aoniiā̊ daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y0	0.10a	mąϑrahe spəṇtahe aṣ̌aonō vərəziiaŋuhahe dātahe vīdaēuuahe dātahe zaraϑuštrōiš darəγaiiā̊ upaiianaiiā̊	Pet
+Y0	0.10b	daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš zarazdātōiš mąϑrahe spəṇtahe	Pet
+Y0	0.10c	uṣ̌i.darəϑrəm daēnaiiā̊ māzdaiiasnōiš	Pet
+Y0	0.10d	vaēδīm mąϑrahe spəṇtahe āsnahe xraϑβō mazdaδātahe gaoṣ̌ō.srūtahe xraϑβō mazdaδātahe	Pet
+Y0	0.11a	āϑrō ahurahe mazdā̊ puϑrahe	Pet
+Y0	0.11b	tauua ātarš puϑra ahurahe mazdā̊ mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y0	0.11c	garōiš uṣ̌i.darənahe mazdaδātahe aṣ̌axᵛāϑrahe	Pet
+Y0	0.12a	vīspaēṣ̌ąm yazatanąm aṣ̌aonąm mainiiauuanąm gaēϑiianąm aṣ̌āunąm frauuaṣ̌inąm uγranąm aiβiϑūranąm	Pet
+Y0	0.12b	paoiriiō.t̰kaēṣ̌anąm frauuaṣ̌inąm nabānazdištanąm frauuaṣ̌inąm xṣ̌naoϑra yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y0	0.13a	yaϑā ahū vairiiō zaotā frā.mē mrūtē	Pet
+Y0	0.13b	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y0	0.13c	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y0	0.13d	aṣ̌əm vohū … (3)	Pet
+Y0	0.14a	xṣ̌naoϑra ahurahe mazdā̊ tarōidīte aŋrahe mainiiə̄uš haiϑiiāuuarštąm hiiat̰ vasnā fəraṣ̌ōtəməm	Pet
+Y0	0.14b	aṣ̌əm vohū … (3)	Pet
+Y0	0.15a	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā	Pet
+Y0	0.15b	vaŋhə̄uš dazdā manaŋhō š́iiaoϑananąm aŋhə̄uš mazdāi	Pet
+Y0	0.15c	xṣ̌aϑrəmcā ahurāi ā yim drigubiiō dadat̰ vāstārəm (4)	Pet
+Y1	1.1a	niuuaēδaiiemi haṇkāraiiemi daϑuṣ̌ō ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō	Pet
+Y1	1.1b	mazištaheca vahištaheca sraēštaheca xraoždištaheca xraϑβištaheca hukərəptəmaheca aṣ̌āt̰ apanōtəmaheca huδāmanō vouru.rafnaŋhō	Pet
+Y1	1.1c	yō nō daδa yō tataṣ̌a yō tuϑruiiē yō mainiiuš spəṇtōtəmō	Pet
+Y1	1.2a	niuuaēδaiiemi haṇkāraiiemi vaŋhauue manaŋhe aṣ̌āi vahištāi xṣ̌aϑrāi vairiiāi spəṇtaiiāi ārmatə̄e	Pet
+Y1	1.2b	hauruuat̰biia amərətat̰biia gə̄uš taṣ̌ne gə̄uš urune āϑre ahurahe mazdā̊	Pet
+Y1	1.2c	yaētuštəmāi aməṣ̌anąm spəṇtanąm	Pet
+Y1	1.3a	niuuaēδaiiemi haṇkāraiiemi asniiaēibiiō aṣ̌ahe ratubiiō	Pet
+Y1	1.3b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.3c	niuuaēδaiiemi haṇkāraiiemi sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.3d	niuuaēδaiiemi haṇkāraiiemi miϑrahe vouru.gaoiiaotōiš hazaŋrō.gaoṣ̌ahe baēuuarə.caṣ̌manō aoxtō.nāmanō yazatahe rāmanō xᵛāstrahe	Pet
+Y1	1.4a	niuuaēδaiiemi haṇkāraiiemi rapiϑβināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.4b	niuuaēδaiiemi haṇkāraiiemi frādat̰.fṣ̌auue zaṇtumāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.4c	niuuaēδaiiemi haṇkāraiiemi aṣ̌ahe vahištahe āϑrasca ahurahe mazdā̊	Pet
+Y1	1.5a	niuuaēδaiiemi haṇkāraiiemi uzaiieirināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.5b	niuuaēδaiiemi haṇkāraiiemi frādat̰.vīrāi dāx́iiumāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.5c	niuuaēδaiiemi haṇkāraiiemi bərəzatō ahurahe nafəδrō apąm apasca mazdaδātaiiā̊	Pet
+Y1	1.6a	niuuaēδaiiemi haṇkāraiiemi aiβisrūϑrimāi aibigaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.6b	niuuaēδaiiemi haṇkāraiiemi frādat̰.vīspąm.hujiiātə̄e zaraϑuštrōtəmāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.6c	niuuaēδaiiemi haṇkāraiiemi aṣ̌āunąm frauuaṣ̌inąm γənąnąmca vīrō.vąϑβanąm yāiriiaiiā̊sca huṣ̌itōiš	Pet
+Y1	1.6d	amaheca hutāštahe huraoδahe vərəϑraγnaheca ahuraδātahe vanaiṇtiiā̊sca uparatātō	Pet
+Y1	1.7a	niuuaēδaiiemi haṇkāraiiemi uṣ̌ahināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.7b	niuuaēδaiiemi haṇkāraiiemi bərəjiiāi nmāniiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.7c	niuuaēδaiiemi haṇkāraiiemi sraoṣ̌ahe aš́iiehe aṣ̌iuuatō vərəϑrājanō frādat̰.gaēϑahe raṣ̌naoš razištahe	Pet
+Y1	1.7d	arštātasca frādat̰.gaēϑaiiā̊ varədat̰.gaēϑaiiā̊	Pet
+Y1	1.8a	niuuaēδaiiemi haṇkāraiiemi māhiiaēibiiō aṣ̌ahe ratubiiō aṇtarəmā̊ŋhāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.8b	niuuaēδaiiemi haṇkāraiiemi pərənō.mā̊ŋhāi vīṣ̌aptaϑāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.9a	niuuaēδaiiemi haṇkāraiiemi yāiriiaēibiiō aṣ̌ahe ratubiiō maiδiiōizarəmaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.9b	niuuaēδaiiemi haṇkāraiiemi maiδiiōiṣ̌əmāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.9c	niuuaēδaiiemi haṇkāraiiemi paitišhahiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.9d	niuuaēδaiiemi haṇkāraiiemi aiiāϑrimāi fraouruuaēštrimāi varṣ̌niharštāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.9e	niuuaēδaiiemi haṇkāraiiemi maiδiiāiriiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.9f	niuuaēδaiiemi haṇkāraiiemi hamaspaϑmaēdaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y1	1.9g	niuuaēδaiiemi haṇkāraiiemi sarəδaēibiiō aṣ̌ahe ratubiiō	Pet
+Y1	1.10a	niuuaēδaiiemi haṇkāraiiemi vīspaēibiiō aēibiiō ratubiiō yōi həṇti aṣ̌ahe ratauuō	Pet
+Y1	1.10b	ϑraiiasca ϑrisąsca nazdišta pairišhāuuanaiiō yōi həṇti aṣ̌ahe yat̰ vahištahe	Pet
+Y1	1.10c	mazdō.frasāsta zaraϑuštrō.fraoxta	Pet
+Y1	1.11a	niuuaēδaiiemi haṇkāraiiemi ahuraēibiia miϑraēibiia bərəzaṇbiia aiϑiiajaŋhaēibiia aṣ̌auuanaēibiia stārąmca spəṇtō.mainiiauuanąm dāmanąm	Pet
+Y1	1.11b	tištriieheca stārō raēuuatō xᵛarənaŋuhatō mā̊ŋhaheca gaociϑrahe	Pet
+Y1	1.11c	huuarəca xṣ̌aētahe auruuat̰.aspahe dōiϑrahe ahurahe mazdā̊ miϑrahe dāx́iiunąm daiŋ́hupatōiš	Pet
+Y1	1.11d	niuuaēδaiiemi haṇkāraiiemi (rōz) ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō	Pet
+Y1	1.11e	niuuaēδaiiemi haṇkāraiiemi (māh) aṣ̌āunąm frauuaṣ̌inąm	Pet
+Y1	1.12a	niuuaēδaiiemi haṇkāraiiemi tauua āϑrō ahurahe mazdā̊ puϑra mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y1	1.12b	niuuaēδaiiemi haṇkāraiiemi aiβiiō vaŋuhibiiō vīspanąmca apąm mazdaδātanąm vīspanąmca uruuaranąm mazdaδātanąm	Pet
+Y1	1.13a	niuuaēδaiiemi haṇkāraiiemi mąϑrahe spəṇtahe aṣ̌aonō vərəziiaŋuhahe dātahe vīdaēuuahe dātahe zaraϑuštrōiš	Pet
+Y1	1.13b	darəγaiiā̊ upaiianaiiā̊ daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y1	1.14a	niuuaēδaiiemi haṇkāraiiemi garōiš uṣ̌idarənahe mazdaδātahe aṣ̌axᵛāϑrahe	Pet
+Y1	1.14b	vīspaēṣ̌ąmca gairinąm aṣ̌axᵛāϑranąm pouru.xᵛāϑranąm mazdaδātanąm kāuuaiieheca xᵛarənaŋhō mazdaδātahe	Pet
+Y1	1.14c	axᵛarətaheca xᵛarənaŋhō mazdaδātahe	Pet
+Y1	1.14d	niuuaēδaiiemi haṇkāraiiemi aṣ̌ōiš vaŋhuiiā̊ cistōiš vaŋhuiiā̊ ərəϑə̄ vaŋhuiiā̊ rasąstātō vaŋhuiiā̊	Pet
+Y1	1.14e	xᵛarənaŋhō sauuaŋhō mazdaδātahe	Pet
+Y1	1.15a	niuuaēδaiiemi haṇkāraiiemi dahmaiiā̊ vaŋhuiiā̊ āfritōiš dahmaheca narš aṣ̌aonō	Pet
+Y1	1.15b	uγraheca taxmahe dāmōiš upamanahe yazatahe	Pet
+Y1	1.16a	niuuaēδaiiemi haṇkāraiiemi ā̊ŋhąm asaŋhąmca ṣ̌ōiϑranąmca gaoiiaoitinąmca maēϑananąmca auuō.xᵛarənanąmca	Pet
+Y1	1.16b	apąmca zəmąmca uruuaranąmca aiŋ́hā̊sca zəmō auuaiŋ́heca aṣ̌nō vātaheca aṣ̌aonō	Pet
+Y1	1.16c	strąm mā̊ŋhō hūrō anaγranąm raocaŋhąm xᵛaδātanąm vīspanąmca spəṇtahe mainiiə̄uš dāmanąm	Pet
+Y1	1.16d	aṣ̌aonąm aṣ̌aoninąmca aṣ̌ahe raϑβąm	Pet
+Y1	1.17a	niuuaēδaiiemi haṇkāraiiemi raϑβō bərəzatō yō aṣ̌ahe	Pet
+Y1	1.17b	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yōi həṇti aṣ̌ahe ratauuō	Pet
+Y1	1.17c	hāuuanōiš raϑβō	Pet
+Y1	1.18a	niuuaēδaiiemi haṇkāraiiemi aṣ̌āunąm frauuaṣ̌inąm uγranąm aiβiϑūranąm paoiriiō.t̰kaēṣ̌anąm frauuaṣ̌inąm nabānazdištanąm frauuaṣ̌inąm	Pet
+Y1	1.18b	hauuahe urunō frauuaṣ̌ə̄e	Pet
+Y1	1.19a	niuuaēδaiiemi haṇkāraiiemi vīspaēibiiō aṣ̌ahe ratubiiō	Pet
+Y1	1.19b	niuuaēδaiiemi haṇkāraiiemi vīspaēibiiō vaŋhuδābiiō yazataēibiiō mainiiaoibiiascā gaēϑiiaēibiiascā	Pet
+Y1	1.19c	yōi həṇti yasniiāca vahmiiāca aṣ̌āt̰ haca yat̰ vahištāt̰	Pet
+Y1	1.20a	hauuane aṣ̌āum aṣ̌ahe ratuuō	Pet
+Y1	1.20b	sauuaŋhe aṣ̌āum aṣ̌ahe ratuuō	Pet
+Y1	1.20c	rapiϑβina aṣ̌āum aṣ̌ahe ratuuō	Pet
+Y1	1.20d	uzaiieirina aṣ̌āum aṣ̌ahe ratuuō	Pet
+Y1	1.20e	aiβisrūϑrima aibigaiia aṣ̌āum aṣ̌ahe ratuuō	Pet
+Y1	1.20f	uṣ̌ahina aṣ̌āum aṣ̌ahe ratuuō	Pet
+Y1	1.21a	yezi ϑβā diduuaēṣ̌a yezi manaŋha yezi vacaŋha yezi š́iiaoϑna	Pet
+Y1	1.21b	yezi zaoṣ̌a yezi azaoṣ̌a	Pet
+Y1	1.21c	ā.tē aiŋ́he	Pet
+Y1	1.21d	fraca stuiiē	Pet
+Y1	1.21e	nī.tē vaēδaiiemi yezi tē aiŋ́he auuā.urūraoδa yat̰ yasnaheca vahmaheca	Pet
+Y1	1.22a	ratauuō vīspe mazišta aṣ̌āum aṣ̌ahe ratauuō yezi vō diduuaēṣ̌a	Pet
+Y1	1.22b	yezi manaŋha yezi vacaŋha yezi š́iiaoϑna yezi zaoṣ̌a yezi azaoṣ̌a	Pet
+Y1	1.22c	ā.vō aiŋ́he	Pet
+Y1	1.22d	fraca stuiiē	Pet
+Y1	1.22e	nī.vō vaēδaiiemi yezi vō aiŋ́he auuā.urūraoδa yat̰ yasnaheca vahmaheca	Pet
+Y1	1.23a	frauuarāne mazdaiiasnō zaraϑuštriš vīdaēuuō ahura.t̰kaēṣ̌ō	Pet
+Y1	1.23b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y1	1.23c	sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y1	1.23d	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y2	2.1a	zaoϑra āiiese yešti	Pet
+Y2	2.1b	barəsma āiiese yešti	Pet
+Y2	2.1c	barəsma āiiese yešti	Pet
+Y2	2.1d	zaoϑra āiiese yešti	Pet
+Y2	2.1e	zaoϑra haδa.barəsma āiiese yešti	Pet
+Y2	2.1f	barəsma haδa.zaoϑra āiiese yešti	Pet
+Y2	2.1g	ahmiia zaoϑre imat̰ barəsma āiiese yešti	Pet
+Y2	2.1h	ana barəsmana imąm zaoϑrąm āiiese yešti	Pet
+Y2	2.1i	haδa.zaoϑrəm imat̰ barəsma āiiese yešti	Pet
+Y2	2.1j	imat̰ barəsma haδa.zaoϑrəm haδa.aiβiiā̊ŋhanəm aṣ̌aiia frastarətəm āiiese yešti	Pet
+Y2	2.2a	ahmiia zaoϑre barəsmanaēca ahurəm mazdąm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.2b	aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō āiiese yešti	Pet
+Y2	2.3a	ahmiia zaoϑre barəsmanaēca asniia aṣ̌auuana aṣ̌ahe ratauuō āiiese yešti	Pet
+Y2	2.3b	hāuuanīm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.3c	sāuuaŋhaēm vīsīmca aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.3d	ahmiia zaoϑre barəsmanaēca miϑrəm vouru.gaoiiaoitīm hazaŋra.gaoṣ̌əm baēuuarə.caṣ̌manəm	Pet
+Y2	2.3e	aoxtō.nāmanəm yazatəm āiiese yešti rāma xᵛāstrəm āiiese yešti	Pet
+Y2	2.4a	ahmiia zaoϑre barəsmanaēca rapiϑβinəm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.4b	frādat̰.fṣ̌āum zaṇtuməmca aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.4c	ahmiia zaoϑre barəsmanaēca aṣ̌əm vahištəm	Pet
+Y2	2.4d	ātrəmca ahurahe mazdā̊ puϑrəm āiiese yešti	Pet
+Y2	2.5a	ahmiia zaoϑre barəsmanaēca uzaiieirinəm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.5b	frādat̰.vīrəm dāx́iiuməmca aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.5c	ahmiia zaoϑre barəsmanaēca bərəzaṇtəm ahurəm xṣ̌aϑrīm xṣ̌aētəm	Pet
+Y2	2.5d	apąm napātəm auruuat̰.aspəm āiiese yešti apəmca mazdaδātąm aṣ̌aonīm āiiese yešti	Pet
+Y2	2.6a	ahmiia zaoϑre barəsmanaēca aiβisrūϑriməm aibigāim aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.6b	frādat̰.vīspąm.hujiiāitīm zaraϑuštrōtəməmca aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.6c	ahmiia zaoϑre barəsmanaēca aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō āiiese yešti	Pet
+Y2	2.6d	γnā̊sca vīrō.vąϑβā̊ āiiese yešti yāiriiąmca huṣ̌itīm āiiese yešti	Pet
+Y2	2.6e	aməmca hutaštəm huraoδəm āiiese yešti vərəϑraγnəmca ahuraδātəm āiiese yešti	Pet
+Y2	2.6f	vanaiṇtīmca uparatātəm āiiese yešti	Pet
+Y2	2.7a	ahmiia zaoϑre barəsmanaēca uṣ̌ahinəm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.7b	bərəjīm nmānīmca aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.7c	ahmiia zaoϑre barəsmanaēca sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm frādat̰.gaēϑəm	Pet
+Y2	2.7d	aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti raṣ̌nūm razištəm āiiese yešti	Pet
+Y2	2.7e	arštātəmca frādat̰.gaēϑąm varədat̰.gaēϑąm āiiese yešti	Pet
+Y2	2.8a	ahmiia zaoϑre barəsmanaēca māhiia aṣ̌auuana aṣ̌ahe ratauuō āiiese yešti	Pet
+Y2	2.8b	aṇtarəmā̊ŋhəm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.8c	pərənō.mā̊ŋhəm vīṣ̌aptaϑəm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.9a	ahmiia zaoϑre barəsmanaēca yāiriia aṣ̌auuana aṣ̌ahe ratauuō āiiese yešti	Pet
+Y2	2.9b	maiδiiōizarəmaēm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.9c	ahmiia zaoϑre barəsmanaēca maiδiiōiṣ̌əməm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.9d	ahmiia zaoϑre barəsmanaēca paitišhahīm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.9e	ahmiia zaoϑre barəsmanaēca	Pet
+Y2	2.9f	aiiāϑriməm fraouruuaēštriməm varṣ̌niharštəm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.9g	ahmiia zaoϑre barəsmanaēca maiδiiāirīm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.9h	ahmiia zaoϑre barəsmanaēca hamaspaϑmaēdaēm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.9i	ahmiia zaoϑre barəsmanaēca sarəδa aṣ̌auuana aṣ̌ahe ratauuō āiiese yešti	Pet
+Y2	2.10a	ahmiia zaoϑre barəsmanaēca vīspe aṣ̌ahe ratauuō āiiese yešti	Pet
+Y2	2.10b	yōi həṇti aṣ̌ahe ratauuō ϑraiiasca ϑrisąsca nazdišta pairišhāuuanaiiō	Pet
+Y2	2.10c	yōi həṇti aṣ̌ahe yat̰ vahištahe mazdō.frasāsta zaraϑuštrō.fraoxta	Pet
+Y2	2.11a	ahmiia zaoϑre barəsmanaēca ahura miϑra bərəzaṇta aiϑiiajaŋha aṣ̌auuana āiiese yešti	Pet
+Y2	2.11b	strə̄ušca mā̊ŋhəmca huuarəca uruuarāhu paiti barəsmaniiāhu	Pet
+Y2	2.11c	miϑrəm vīspanąm dax́iiunąm daiŋ́hupaitīm āiiese yešti	Pet
+Y2	2.11d	ahmiia zaoϑre barəsmanaēca (rōz) ahurəm mazdąm raēuuaṇtəm xᵛarənaŋuhaṇtəm āiiese yešti	Pet
+Y2	2.11e	ahmiia zaoϑre barəsmanaēca (māh) aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō āiiese yešti	Pet
+Y2	2.12a	ahmiia zaoϑre barəsmanaēca	Pet
+Y2	2.12b	ϑβąm ātrəm ahurahe mazdā̊ puϑrəm aṣ̌auuanəm aṣ̌ahe ratūm āiiese yešti	Pet
+Y2	2.12c	mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y2	2.12d	ahmiia zaoϑre barəsmanaēca āpō vaŋuhīš vahištā̊ mazdaδātā̊ aṣ̌aonīš āiiese yešti	Pet
+Y2	2.12e	vīspā̊ āpō mazdaδātā̊ aṣ̌aonīš āiiese yešti	Pet
+Y2	2.12f	vīspā̊ uruuarā̊ mazdaδātā̊ aṣ̌aonīš āiiese yešti	Pet
+Y2	2.13a	ahmiia zaoϑre barəsmanaēca mąϑrəm spəṇtəm ašxᵛarənaŋhəm āiiese yešti	Pet
+Y2	2.13b	dātəm vīdōiiūm āiiese yešti dātəm zaraϑuštri āiiese yešti	Pet
+Y2	2.13c	darəγąm upaiianąm āiiese yešti daēnąm vaŋuhīm māzdaiiasnīm āiiese yešti	Pet
+Y2	2.14a	ahmiia zaoϑre barəsmanaēca gairīm uṣ̌idarənəm mazdaδātəm aṣ̌axᵛāϑrəm yazatəm āiiese yešti	Pet
+Y2	2.14b	vīspā̊ garaiiō aṣ̌axᵛāϑrā̊ pouru.xᵛāϑrā̊ mazdaδāta aṣ̌auuana aṣ̌ahe ratauuō āiiese yešti	Pet
+Y2	2.14c	uγrəm kauuaēm xᵛarənō mazdaδātəm āiiese yešti	Pet
+Y2	2.14d	uγrəm axᵛarətəm xᵛarənō mazdaδātəm āiiese yešti	Pet
+Y2	2.14e	ahmiia zaoϑre barəsmanaēca aṣ̌īm vaŋuhīm āiiese yešti	Pet
+Y2	2.14f	xṣ̌ōiϑnīm bərəzaitīm amauuaitīm huraoδąm xᵛāparąm xᵛarənō mazdaδātəm āiiese yešti	Pet
+Y2	2.14g	sauuō mazdaδātəm āiiese yešti	Pet
+Y2	2.15a	ahmiia zaoϑre barəsmanaēca dahmąm vaŋuhīm āfritīm āiiese yešti	Pet
+Y2	2.15b	dahməmca narəm aṣ̌auuanəm āiiese yešti	Pet
+Y2	2.15c	uγrəm taxməm dāmōiš upamanəm yazatəm āiiese yešti	Pet
+Y2	2.16a	ahmiia zaoϑre barəsmanaēca imā̊ apasca zəmasca uruuarā̊sca āiiese yešti	Pet
+Y2	2.16b	imā̊ asā̊sca ṣ̌ōiϑrā̊sca gaoiiaoitīšca maēϑaniiā̊sca auuō.xᵛarənā̊sca āiiese yešti	Pet
+Y2	2.16c	iməmca ṣ̌ōiϑrahe paitīm āiiese yešti yim ahurəm mazdąm	Pet
+Y2	2.17a	ahmiia zaoϑre barəsmanaēca ratauuō vīspe mazišta āiiese yešti	Pet
+Y2	2.17b	aiiara asniia māhiia yāiriia sarəδa	Pet
+Y2	2.17c	ahmiia zaoϑre barəsmanaēca aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō āiiese yešti	Pet
+Y2	2.18a	ahmiia zaoϑre barəsmanaēca vīspe aṣ̌auuanō yazata āiiese yešti	Pet
+Y2	2.18b	vīspe aṣ̌ahe ratauuō āiiese yešti hāuuanīm paiti ratūm	Pet
+Y2	2.18c	sāuuaŋhaēm vīsīmca paiti ratūm ratauuō vīspe mazišta paiti ratūm	Pet
+Y3	3.1a	barəsmana paiti.bərəta haδa.zaoϑra hāuuanōiš raϑβō xᵛarəϑəm miiazdəm āiiese yešti	Pet
+Y3	3.1b	hauruuata amərətāta gāuš hudā̊	Pet
+Y3	3.1c	xṣ̌nūmaine ahurahe mazdā̊ aməṣ̌anąm spəṇtanąm	Pet
+Y3	3.1d	xṣ̌nūmaine sraoṣ̌ahe aš́iiehe aṣ̌iuuatō vərəϑrājanō frādat̰.gaēϑahe	Pet
+Y3	3.2a	haoməmca para.haoməmca āiiese yešti	Pet
+Y3	3.2b	xṣ̌nūmaine zaraϑuštrahe spitāmahe aṣ̌aonō frauuaṣ̌ə̄e	Pet
+Y3	3.2c	aēsmą āiiese yešti baoiδi	Pet
+Y3	3.2d	xṣ̌nūmaine tauua āϑrō ahurahe mazdā̊ puϑra	Pet
+Y3	3.3a	haomą āiiese yešti	Pet
+Y3	3.3b	xṣ̌nūmaine aiβiiō vaŋuhibiiō apąm vaŋuhīnąm mazdaδātanąm	Pet
+Y3	3.3c	āpəm haomiiąm āiiese yešti	Pet
+Y3	3.3d	gąm jīuuiiąm āiiese yešti	Pet
+Y3	3.3e	uruuarąm haδānaēpatąm aṣ̌aiia uzdātąm āiiese yešti	Pet
+Y3	3.3f	xṣ̌nūmaine apąm mazdaδātanąm	Pet
+Y3	3.4a	imat̰ barəsma haδa.zaoϑrəm haδa.aiβiiā̊ŋhanəm aṣ̌aiia frastarətəm āiiese yešti	Pet
+Y3	3.4b	xṣ̌nūmaine aməṣ̌anąm spəṇtanąm	Pet
+Y3	3.4c	vāca humata hūxta huuaršta āiiese yešti	Pet
+Y3	3.4d	gāϑanąmca sraoϑrəm āiiese yešti	Pet
+Y3	3.4e	huuarštā̊ mąϑrā̊ āiiese yešti	Pet
+Y3	3.4f	imąm aŋhuiiąmca aṣ̌aiiąmca raϑβąmca ratufritīmca āiiese yešti	Pet
+Y3	3.4g	xṣ̌nūmaine yazatanąm aṣ̌aonąm mainiiauuanąm gaēϑiianąm	Pet
+Y3	3.4h	xṣ̌nūmaine hauuaheca urunō	Pet
+Y3	3.5a	āiiese yešti asniiaēibiiō aṣ̌ahe ratubiiō	Pet
+Y3	3.5b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.5c	āiiese yešti sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.5d	āiiese yešti miϑrahe vouru.gaoiiaotōiš hazaŋrō.gaoṣ̌ahe baēuuarə.caṣ̌manō aoxtō.nāmanō yazatahe rāmanō xᵛāstrahe	Pet
+Y3	3.6a	āiiese yešti rapiϑβināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.6b	āiiese yešti frādat̰.fṣ̌auue zaṇtumāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.6c	āiiese yešti aṣ̌ahe vahištahe āϑrasca ahurahe mazdā̊	Pet
+Y3	3.7a	āiiese yešti uzaiieirināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.7b	āiiese yešti frādat̰.vīrāi dāx́iiumāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.7c	āiiese yešti bərəzatō ahurahe nafəδrō apąm apasca mazdaδātaiiā̊	Pet
+Y3	3.8a	āiiese yešti aiβisrūϑrimāi aibigaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.8b	āiiese yešti frādat̰.vīspąm.hujiiātə̄e zaraϑuštrōtəmāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.8c	āiiese yešti aṣ̌āunąm frauuaṣ̌inąm γənąnąmca vīrō.vąϑβanąm yāiriiaiiā̊sca huṣ̌itōiš	Pet
+Y3	3.8d	amaheca hutāštahe huraoδahe vərəϑraγnaheca ahuraδātahe vanaiṇtiiā̊sca uparatātō	Pet
+Y3	3.9a	āiiese yešti uṣ̌ahināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.9b	āiiese yešti bərəjiiāi nmāniiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.9c	āiiese yešti sraoṣ̌ahe aš́iiehe aṣ̌iuuatō vərəϑrājanō frādat̰.gaēϑahe raṣ̌naoš razištahe	Pet
+Y3	3.9d	arštātasca frādat̰.gaēϑaiiā̊ varədat̰.gaēϑaiiā̊	Pet
+Y3	3.10a	āiiese yešti māhiiaēibiiō aṣ̌ahe ratubiiō aṇtarəmā̊ŋhāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.10b	āiiese yešti pərənō.mā̊ŋhāi vīṣ̌aptaϑāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.11a	āiiese yešti yāiriiaēibiiō aṣ̌ahe ratubiiō maiδiiōizarəmaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.11b	āiiese yešti maiδiiōiṣ̌əmāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.11c	āiiese yešti paitišhahiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.11d	āiiese yešti aiiāϑrimāi fraouruuaēštrimāi varṣ̌niharštāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.11e	āiiese yešti maiδiiāiriiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.11f	āiiese yešti hamaspaϑmaēdaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y3	3.11g	āiiese yešti sarəδaēibiiō aṣ̌ahe ratubiiō	Pet
+Y3	3.12a	āiiese yešti vīspaēibiiō aēibiiō ratubiiō	Pet
+Y3	3.12b	yōi həṇti aṣ̌ahe ratauuō ϑraiiasca ϑrisąsca nazdišta pairišhāuuanaiiō	Pet
+Y3	3.12c	yōi həṇti aṣ̌ahe yat̰ vahištahe mazdō.frasāsta zaraϑuštrō.fraoxta	Pet
+Y3	3.13a	āiiese yešti ahuraēibiia miϑraēibiia bərəzaṇbiia aiϑiiajaŋhaēibiia aṣ̌auuanaēibiia stārąmca spəṇtō.mainiiauuanąm dāmanąm	Pet
+Y3	3.13b	tištriieheca stārō raēuuatō xᵛarənaŋuhatō mā̊ŋhaheca gaociϑrahe	Pet
+Y3	3.13c	huuarəca xṣ̌aētahe auruuat̰.aspahe dōiϑrahe ahurahe mazdā̊ miϑrahe dax́iiunąm daiŋ́hupatōiš	Pet
+Y3	3.13d	āiiese yešti (rōz) ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō	Pet
+Y3	3.13e	āiiese yešti (māh) aṣ̌āunąm frauuaṣ̌inąm	Pet
+Y3	3.14a	āiiese yešti tauua āϑrō ahurahe mazdā̊ puϑra mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y3	3.14b	āiiese yešti aiβiiō vaŋuhibiiō vīspanąmca apąm mazdaδātanąm vīspanąmca uruuaranąm mazdaδātanąm	Pet
+Y3	3.15a	āiiese yešti mąϑrahe spəṇtahe aṣ̌aonō vərəziiaŋuhahe dātahe vīdaēuuahe dātahe zaraϑuštrōiš	Pet
+Y3	3.15b	darəγaiiā̊ upaiianaiiā̊ daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y3	3.16a	āiiese yešti garōiš uṣ̌idarənahe mazdaδātahe aṣ̌axᵛāϑrahe	Pet
+Y3	3.16b	vīspaēṣ̌ąmca gairinąm aṣ̌axᵛāϑranąm pouru.xᵛāϑranąm mazdaδātanąm kāuuaiieheca xᵛarənaŋhō mazdaδātahe	Pet
+Y3	3.16c	axᵛarətaheca xᵛarənaŋhō mazdaδātahe	Pet
+Y3	3.16d	āiiese yešti aṣ̌ōiš vaŋhuiiā̊ cistōiš vaŋhuiiā̊ ərəϑə̄ vaŋhuiiā̊ rasąstātō vaŋhuiiā̊	Pet
+Y3	3.16e	xᵛarənaŋhō sauuaŋhō mazdaδātahe	Pet
+Y3	3.17a	āiiese yešti dahmaiiā̊ vaŋhuiiā̊ āfritōiš dahmaheca narš aṣ̌aonō	Pet
+Y3	3.17b	uγraheca taxmahe dāmōiš upamanahe yazatahe	Pet
+Y3	3.18a	āiiese yešti ā̊ŋhąm asaŋhąmca ṣ̌ōiϑranąmca gaoiiaoitinąmca maēϑananąmca auuō.xᵛarənanąmca	Pet
+Y3	3.18b	apąmca zəmąmca uruuaranąmca aiŋ́hā̊sca zəmō auuaiŋ́heca aṣ̌nō vātaheca aṣ̌aonō	Pet
+Y3	3.18c	strąm mā̊ŋhō hūrō anaγranąm raocaŋhąm xᵛaδātanąm vīspanąmca spəṇtahe mainiiə̄uš dāmanąm	Pet
+Y3	3.18d	aṣ̌aonąm aṣ̌aoninąmca aṣ̌ahe raϑβąm	Pet
+Y3	3.19a	āiiese yešti raϑβō bərəzatō yō aṣ̌ahe	Pet
+Y3	3.19b	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yōi həṇti aṣ̌ahe ratauuō	Pet
+Y3	3.19c	hāuuanōiš raϑβō	Pet
+Y3	3.20a	xᵛarəϑəm miiazdəm āiiese yešti hauruuata amərətāta gāuš hudā̊	Pet
+Y3	3.20b	xṣ̌nūmaine sraoṣ̌ahe aš́iiehe taxmahe tanumąϑrahe darṣ̌i.draoš āhūiriiehe aoxtō.nāmanō yazatahe	Pet
+Y3	3.21a	haoməmca para.haoməmca āiiese yešti	Pet
+Y3	3.21b	xṣ̌nūmaine zaraϑuštrahe spitāmahe aṣ̌aonō frauuaṣ̌ə̄e aoxtō.nāmanō yazatahe	Pet
+Y3	3.21c	aēsmą āiiese yešti baoiδi	Pet
+Y3	3.21d	xṣ̌nūmaine tauua āϑrō ahurahe mazdā̊ puϑra aoxtō.nāmanō yazatahe (2)	Pet
+Y3	3.22a	āiiese yešti aṣ̌āunąm frauuaṣ̌inąm uγranąm aiβiϑūranąm paoiriiō.t̰kaēṣ̌anąm frauuaṣ̌inąm nabānazdištanąm frauuaṣ̌inąm	Pet
+Y3	3.23a	āiiese yešti vīspaēibiiō aṣ̌ahe ratubiiō	Pet
+Y3	3.23b	āiiese yešti vīspaēibiiō vaŋhuδābiiō yazataēibiiō mainiiaoibiiascā gaēϑiiaēibiiascā	Pet
+Y3	3.23c	yōi həṇti yasniiāca vahmiiāca aṣ̌āt̰ haca yat̰ vahištāt̰	Pet
+Y3	3.24a	frauuarāne mazdaiiasnō zaraϑuštriš vīdaēuuō ahura.t̰kaēṣ̌ō	Pet
+Y3	3.24b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y3	3.24c	sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y3	3.24d	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y3	3.25a	yaϑā ahū vairiiō zaotā frā.mē mrūtē	Pet
+Y3	3.25b	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y3	3.25c	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y4	4.1a	ima humatāca hūxtāca huuarštāca imą haomąsca miiazdąsca zaoϑrā̊sca	Pet
+Y4	4.1b	barəsmaca aṣ̌aiia frastarətəm gąmca huδā̊ŋhəm hauruuata amərətāta gąmca huδā̊ŋhəm	Pet
+Y4	4.1c	haoməmca para.haoməmca aēsmąsca baoiδīmca imąm aŋhuiiąmca aṣ̌aiiąmca raϑβąmca ratufritīmca	Pet
+Y4	4.1d	gāϑanąmca sraoϑrəm huuarštā̊ mąϑrā̊ pairica dadəmahī āca vaēδaiiamahī	Pet
+Y4	4.2a	āat̰ dīš āuuaēδaiiamahī ahurāica mazdāi sraoṣ̌āica aš́iiāi aməṣ̌aēibiiasca spəṇtaēibiiō	Pet
+Y4	4.2b	aṣ̌āunąmca frauuaṣ̌ibiiō aṣ̌āunąmca uruuōibiiō āϑraēca ahurahe mazdā̊ raϑβaēca bərəzaite	Pet
+Y4	4.2c	vīspaiiā̊ sącat̰ca aṣ̌aonō stōiš yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.3a	āat̰ dīš āuuaēδaiiamahī ima humatāca hūxtāca huuarštāca	Pet
+Y4	4.3b	imą haomąsca miiazdąsca zaoϑrā̊sca barəsmaca aṣ̌aiia frastarətəm gąmca huδā̊ŋhəm	Pet
+Y4	4.3c	hauruuata amərətāta gąmca huδā̊ŋhəm haoməmca para.haoməmca aēsmąsca baoiδīmca	Pet
+Y4	4.3d	imąm aŋhuiiąmca aṣ̌aiiąmca raϑβąmca ratufritīmca gāϑanąmca sraoϑrəm huuarštā̊ mąϑrā̊	Pet
+Y4	4.3e	pairica dadəmahī āca vaēδaiiamahī	Pet
+Y4	4.4a	āat̰ dīš āuuaēδaiiamahī	Pet
+Y4	4.4b	aməṣ̌aēibiiō spəṇtaēibiiō huxṣ̌aϑraēibiiō huδābiiō yauuaējibiiō yauuaēsubiiō	Pet
+Y4	4.4c	yōi vaŋhə̄uš ā manaŋhō š́iieiṇti yā̊sca uiti	Pet
+Y4	4.5a	āat̰ dīš āuuaēδaiiamahī frāiiehīš ahe nmānahe fradaϑāi	Pet
+Y4	4.5b	ahe nmānahe pasuuąmca narąmca zātanąmca ząhiiamnanąmca aṣ̌aonąm yeŋ́he aēm həṇti	Pet
+Y4	4.6a	āat̰ dīš āuuaēδaiiamahī aṣ̌āunąm vaŋuhibiiō frauuaṣ̌ibiiō	Pet
+Y4	4.6b	yā̊ uγrā̊sca aiβiϑūrā̊sca aṣ̌aonąm auuaŋhe	Pet
+Y4	4.7a	āat̰ dīš āuuaēδaiiamahī daϑuṣ̌ō ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō mainiiə̄uš mainiiaoiiehe	Pet
+Y4	4.7b	aməṣ̌anąm spəṇtanąm yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.8a	āat̰ dīš āuuaēδaiiamahī asniiaēibiiō aṣ̌ahe ratubiiō	Pet
+Y4	4.8b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.8c	āat̰ dīš āuuaēδaiiamahī	Pet
+Y4	4.8d	sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.8e	āat̰ dīš āuuaēδaiiamahī miϑrahe vouru.gaoiiaotōiš hazaŋrō.gaoṣ̌ahe baēuuarə.caṣ̌manō aoxtō.nāmanō yazatahe	Pet
+Y4	4.8f	rāmanō xᵛāstrahe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.9a	āat̰ dīš āuuaēδaiiamahī rapiϑβināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.9b	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.9c	āat̰ dīš āuuaēδaiiamahī frādat̰.fṣ̌auue zaṇtumāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.9d	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.9e	āat̰ dīš āuuaēδaiiamahī aṣ̌ahe vahištahe āϑrasca ahurahe mazdā̊	Pet
+Y4	4.9f	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.10a	āat̰ dīš āuuaēδaiiamahī uzaiieirināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.10b	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.10c	āat̰ dīš āuuaēδaiiamahī frādat̰.vīrāi dāx́iiumāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.10d	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.10e	āat̰ dīš āuuaēδaiiamahī bərəzatō ahurahe nafəδrō apąm apasca mazdaδātaiiā̊	Pet
+Y4	4.10f	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.11a	āat̰ dīš āuuaēδaiiamahī aiβisrūϑrimāi aibigaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.11b	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.11c	āat̰ dīš āuuaēδaiiamahī frādat̰.vīspąm.hujiiātə̄e zaraϑuštrōtəmāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.11d	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.11e	āat̰ dīš āuuaēδaiiamahī aṣ̌āunąm frauuaṣ̌inąm γənąnąmca vīrō.vąϑβanąm yāiriiaiiā̊sca huṣ̌itōiš	Pet
+Y4	4.11f	amaheca hutāštahe huraoδahe vərəϑraγnaheca ahuraδātahe vanaiṇtiiā̊sca uparatātō	Pet
+Y4	4.11g	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.12a	āat̰ dīš āuuaēδaiiamahī uṣ̌ahināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.12b	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.12c	āat̰ dīš āuuaēδaiiamahī bərəjiiāi nmāniiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.12d	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.12e	āat̰ dīš āuuaēδaiiamahī sraoṣ̌ahe aš́iiehe aṣ̌iuuatō vərəϑrājanō frādat̰.gaēϑahe raṣ̌naoš razištahe	Pet
+Y4	4.12f	arštātasca frādat̰.gaēϑaiiā̊ varədat̰.gaēϑaiiā̊ yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.13a	āat̰ dīš āuuaēδaiiamahī māhiiaēibiiō aṣ̌ahe ratubiiō aṇtarəmā̊ŋhāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.13b	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.13c	āat̰ dīš āuuaēδaiiamahī pərənō.mā̊ŋhāi vīṣ̌aptaϑāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.13d	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.14a	āat̰ dīš āuuaēδaiiamahī yāiriiaēibiiō aṣ̌ahe ratubiiō maiδiiōizarəmaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.14b	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.14c	āat̰ dīš āuuaēδaiiamahī maiδiiōiṣ̌əmāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.14d	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.14e	āat̰ dīš āuuaēδaiiamahī paitišhahiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.14f	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.14g	āat̰ dīš āuuaēδaiiamahī aiiāϑrimāi fraouruuaēštrimāi varṣ̌niharštāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.14h	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.14i	āat̰ dīš āuuaēδaiiamahī maiδiiāiriiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.14j	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.14k	āat̰ dīš āuuaēδaiiamahī hamaspaϑmaēdaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y4	4.14l	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.14m	āat̰ dīš āuuaēδaiiamahī sarəδaēibiiō aṣ̌ahe ratubiiō yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.15a	āat̰ dīš āuuaēδaiiamahī vīspaēibiiō aēibiiō ratubiiō	Pet
+Y4	4.15b	yōi həṇti aṣ̌ahe ratauuō ϑraiiasca ϑrisąsca nazdišta pairišhāuuanaiiō	Pet
+Y4	4.15c	yōi həṇti aṣ̌ahe yat̰ vahištahe mazdō.frasāsta zaraϑuštrō.fraoxta	Pet
+Y4	4.15d	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.16a	āat̰ dīš āuuaēδaiiamahī ahuraēibiia miϑraēibiia bərəzaṇbiia aiϑiiajaŋhaēibiia aṣ̌auuanaēibiia	Pet
+Y4	4.16b	stārąmca spəṇtō.mainiiauuanąm dāmanąm tištriieheca stārō raēuuatō xᵛarənaŋuhatō mā̊ŋhaheca gaociϑrahe	Pet
+Y4	4.16c	huuarəca xṣ̌aētahe auruuat̰.aspahe dōiϑrahe ahurahe mazdā̊ miϑrahe dāx́iiunąm daiŋ́hupatōiš	Pet
+Y4	4.16d	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.16e	āat̰ dīš āuuaēδaiiamahī (rōz) ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō	Pet
+Y4	4.16f	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.16g	āat̰ dīš āuuaēδaiiamahī (māh) aṣ̌āunąm frauuaṣ̌inąm yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.17a	āat̰ dīš āuuaēδaiiamahī	Pet
+Y4	4.17b	tauua āϑrō ahurahe mazdā̊ puϑra mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y4	4.17c	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.17d	āat̰ dīš āuuaēδaiiamahī aiβiiō vaŋuhibiiō vīspanąmca apąm mazdaδātanąm	Pet
+Y4	4.17e	vīspanąmca uruuaranąm mazdaδātanąm yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.18a	āat̰ dīš āuuaēδaiiamahī mąϑrahe spəṇtahe aṣ̌aonō vərəziiaŋuhahe dātahe vīdaēuuahe	Pet
+Y4	4.18b	dātahe zaraϑuštrōiš darəγaiiā̊ upaiianaiiā̊ daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y4	4.18c	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.19a	āat̰ dīš āuuaēδaiiamahī garōiš uṣ̌idarənahe mazdaδātahe aṣ̌axᵛāϑrahe	Pet
+Y4	4.19b	vīspaēṣ̌ąmca gairinąm aṣ̌axᵛāϑranąm pouru.xᵛāϑranąm mazdaδātanąm kāuuaiieheca xᵛarənaŋhō mazdaδātahe	Pet
+Y4	4.19c	axᵛarətaheca xᵛarənaŋhō mazdaδātahe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.19d	āat̰ dīš āuuaēδaiiamahī aṣ̌ōiš vaŋhuiiā̊ cistōiš vaŋhuiiā̊ ərəϑə̄ vaŋhuiiā̊	Pet
+Y4	4.19e	rasąstātō vaŋhuiiā̊ xᵛarənaŋhō sauuaŋhō mazdaδātahe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.20a	āat̰ dīš āuuaēδaiiamahī dahmaiiā̊ vaŋhuiiā̊ āfritōiš dahmaheca narš aṣ̌aonō	Pet
+Y4	4.20b	uγraheca taxmahe dāmōiš upamanahe yazatahe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.21a	āat̰ dīš āuuaēδaiiamahī ā̊ŋhąm asaŋhąmca ṣ̌ōiϑranąmca gaoiiaoitinąmca maēϑananąmca auuō.xᵛarənanąmca	Pet
+Y4	4.21b	apąmca zəmąmca uruuaranąmca aiŋ́hā̊sca zəmō auuaiŋ́heca aṣ̌nō vātaheca aṣ̌aonō	Pet
+Y4	4.21c	strąm mā̊ŋhō hūrō anaγranąm raocaŋhąm xᵛaδātanąm vīspanąmca spəṇtahe mainiiə̄uš dāmanąm	Pet
+Y4	4.21d	aṣ̌aonąm aṣ̌aoninąmca aṣ̌ahe raϑβąm yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.22a	āat̰ dīš āuuaēδaiiamahī raϑβō bərəzatō yō aṣ̌ahe	Pet
+Y4	4.22b	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yōi həṇti aṣ̌ahe ratauuō	Pet
+Y4	4.22c	hāuuanōiš raϑβō yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.23a	āat̰ dīš āuuaēδaiiamahī sraoṣ̌ahe aš́iiehe taxmahe tanumąϑrahe darṣ̌i.draoš āhūiriiehe	Pet
+Y4	4.23b	xṣ̌naoϑra yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.23c	āat̰ dīš āuuaēδaiiamahī zaraϑuštrahe spitāmahe aṣ̌aonō frauuaṣ̌ə̄e	Pet
+Y4	4.23d	xṣ̌naoϑra yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.23e	āat̰ dīš āuuaēδaiiamahī tauua ātarš puϑra ahurahe mazdā̊	Pet
+Y4	4.23f	xṣ̌naoϑra yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.24a	āat̰ dīš āuuaēδaiiamahī aṣ̌āunąm frauuaṣ̌inąm uγranąm aiβiϑūranąm paoiriiō.t̰kaēṣ̌anąm frauuaṣ̌inąm	Pet
+Y4	4.24b	nabānazdištanąm frauuaṣ̌inąm yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.25a	āat̰ dīš āuuaēδaiiamahī vīspaēibiiō aṣ̌ahe ratubiiō yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y4	4.25b	āat̰ dīš āuuaēδaiiamahī vīspaēibiiō vaŋhuδābiiō yazataēibiiō mainiiaoibiiascā gaēϑiiaēibiiascā	Pet
+Y4	4.25c	yōi həṇti yasniiāca vahmiiāca aṣ̌āt̰ haca yat̰ vahištāt̰	Pet
+Y4	4.25d	aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō yazamaide	Pet
+Y4	4.26a	yeŋ́hē hātąm āat̰ yesnē paitī vaŋhō	Pet
+Y4	4.26b	mazdā̊ ahurō vaēϑā aṣ̌āt̰ hacā yā̊ŋhąmcā	Pet
+Y4	4.26c	tąscā tā̊scā yazamaide	Pet
+Y5	5.1a	iϑā āt̰ yazamaidē ahurəm mazdąm yə̄ gąmcā aṣ̌əmcā dāt̰	Pet
+Y5	5.1b	apascā dāt̰ uruuarā̊scā vaŋuhīš raocā̊scā dāt̰ būmīmcā vīspācā vohū	Pet
+Y5	5.1c	ahiiā xṣ̌aϑrācā mazə̄nācā hauuapaṇghāišcā	Pet
+Y5	5.2a	tə̄m at̰ yasniianąm pauruuatātā yazamaidē	Pet
+Y5	5.2b	yōi gə̄uš hacā š́iieiṇtī	Pet
+Y5	5.3a	tə̄m at̰ āhūiriiā nāmə̄nī mazdā.varā spəṇtōtə̄mā yazamaidē	Pet
+Y5	5.3b	tə̄m ahmākāiš azdibīšcā uštānāišcā yazamaidē	Pet
+Y5	5.3c	tə̄m aṣ̌āunąm frauuaṣ̌īš narąmcā nāirinąmcā yazamaidē	Pet
+Y5	5.4a	aṣ̌əm at̰ vahištəm yazamaidē	Pet
+Y5	5.4b	hiiat̰ sraēštəm hiiat̰ spəṇtəm aməṣ̌əm hiiat̰ raocaṇghuuat̰ hiiat̰ vīspā vohū	Pet
+Y5	5.5a	vohucā manō yazamaidē	Pet
+Y5	5.5b	vohucā xṣ̌aϑrəm vaŋuhīmcā daēnąm vaŋuhīmcā fsəratūm vaŋuhīmcā ārmaitīm	Pet
+Y5	5.6a	yeŋ́hē hātąm āat̰ yesnē paitī vaŋhō	Pet
+Y5	5.6b	mazdā̊ ahurō vaēϑā aṣ̌āt̰ hacā yā̊ŋhąmcā	Pet
+Y5	5.6c	tąscā tā̊scā yazamaide	Pet
+Y6	6.1a	daδuuā̊ŋhəm ahurəm mazdąm yazamaide	Pet
+Y6	6.1b	aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō yazamaide	Pet
+Y6	6.2a	asniia aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y6	6.2b	hāuuanīm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.2c	sāuuaŋhaēm vīsīmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.2d	miϑrəm vouru.gaoiiaoitīm hazaŋra.gaoṣ̌əm baēuuarə.caṣ̌manəm aoxtō.nāmanəm yazatəm yazamaide	Pet
+Y6	6.2e	rāma xᵛāstrəm yazamaide	Pet
+Y6	6.3a	rapiϑβinəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.3b	frādat̰.fṣ̌āum zaṇtuməmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.3c	aṣ̌əm vahištəm ātrəmca ahurahe mazdā̊ puϑrəm yazamaide	Pet
+Y6	6.4a	uzaiieirinəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.4b	frādat̰.vīrəm dāx́iiuməmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.4c	bərəzaṇtəm ahurəm xṣ̌aϑrīm xṣ̌aētəm apąm napātəm auruuat̰.aspəm yazamaide	Pet
+Y6	6.4d	apəmca mazdaδātąm aṣ̌aonīm yazamaide	Pet
+Y6	6.5a	aiβisrūϑriməm aibigāim aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.5b	frādat̰.vīspąm.hujiiāitīm zaraϑuštrōtəməmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.5c	aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y6	6.5d	γnā̊sca vīrō.vąϑβā̊ yazamaide	Pet
+Y6	6.5e	yāiriiąmca huṣ̌itīm yazamaide	Pet
+Y6	6.5f	aməmca hutaštəm huraoδəm yazamaide	Pet
+Y6	6.5g	vərəϑraγnəmca ahuraδātəm yazamaide	Pet
+Y6	6.5h	vanaiṇtīmca uparatātəm yazamaide	Pet
+Y6	6.6a	uṣ̌ahinəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.6b	bərəjīm nmānīmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.6c	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm frādat̰.gaēϑəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.6d	raṣ̌nūm razištəm yazamaide	Pet
+Y6	6.6e	arštātəmca frādat̰.gaēϑąm varədat̰.gaēϑąm yazamaide	Pet
+Y6	6.7a	māhiia aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y6	6.7b	aṇtarəmā̊ŋhəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.7c	pərənō.mā̊ŋhəm vīṣ̌aptaϑəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.8a	yāiriia aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y6	6.8b	maiδiiōizarəmaēm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.8c	maiδiiōiṣ̌əməm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.8d	paitišhahīm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.8e	aiiāϑriməm fraouruuaēštriməm varṣ̌niharštəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.8f	maiδiiāirīm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.8g	hamaspaϑmaēdaēm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.8h	sarəδa aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y6	6.9a	vīspe aṣ̌ahe ratauuō yazamaide	Pet
+Y6	6.9b	yōi həṇti aṣ̌ahe ratauuō ϑraiiasca ϑrisąsca nazdišta pairišhāuuanaiiō	Pet
+Y6	6.9c	yōi həṇti aṣ̌ahe yat̰ vahištahe mazdō.frasāsta zaraϑuštrō.fraoxta	Pet
+Y6	6.10a	ahura miϑra bərəzaṇta aiϑiiajaŋha aṣ̌auuana yazamaide	Pet
+Y6	6.10b	strə̄ušca mā̊ŋhəmca huuarəca uruuarāhu paiti barəsmaniiāhu	Pet
+Y6	6.10c	miϑrəm vīspanąm dax́iiunąm daiŋ́hupaitīm yazamaide	Pet
+Y6	6.10d	(rōz) ahurəm mazdąm raēuuaṇtəm xᵛarənaŋuhaṇtəm yazamaide	Pet
+Y6	6.10e	(māh) aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y6	6.11a	ϑβąm ātrəm ahurahe mazdā̊ puϑrəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.11b	mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y6	6.11c	āpō vaŋuhīš vahištā̊ mazdaδātā̊ aṣ̌aonīš yazamaide	Pet
+Y6	6.11d	vīspā̊ āpō mazdaδātā̊ aṣ̌aonīš yazamaide	Pet
+Y6	6.11e	vīspā̊ uruuarā̊ mazdaδātā̊ aṣ̌aonīš yazamaide	Pet
+Y6	6.12a	mąϑrəm spəṇtəm ašxᵛarənaŋhəm yazamaide	Pet
+Y6	6.12b	dātəm vīdōiiūm yazamaide	Pet
+Y6	6.12c	dātəm zaraϑuštri yazamaide	Pet
+Y6	6.12d	darəγąm upaiianąm yazamaide	Pet
+Y6	6.12e	daēnąm vaŋuhīm māzdaiiasnīm yazamaide	Pet
+Y6	6.13a	gairīm uṣ̌idarənəm mazdaδātəm aṣ̌axᵛāϑrəm yazatəm yazamaide	Pet
+Y6	6.13b	vīspā̊ garaiiō aṣ̌axᵛāϑrā̊ pouru.xᵛāϑrā̊ mazdaδāta aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y6	6.13c	uγrəm kauuaēm xᵛarənō mazdaδātəm yazamaide	Pet
+Y6	6.13d	uγrəm axᵛarətəm xᵛarənō mazdaδātəm yazamaide	Pet
+Y6	6.13e	aṣ̌īm vaŋuhīm yazamaide	Pet
+Y6	6.13f	xṣ̌ōiϑnīm bərəzaitīm amauuaitīm huraoδąm xᵛāparąm xᵛarənō mazdaδātəm yazamaide	Pet
+Y6	6.13g	sauuō mazdaδātəm yazamaide	Pet
+Y6	6.14a	dahmąm vaŋuhīm āfritīm yazamaide	Pet
+Y6	6.14b	dahməmca narəm aṣ̌auuanəm yazamaide	Pet
+Y6	6.14c	uγrəm taxməm dāmōiš upamanəm yazatəm yazamaide	Pet
+Y6	6.15a	imā̊ apasca zəmasca uruuarā̊sca yazamaide	Pet
+Y6	6.15b	imā̊ asā̊sca ṣ̌ōiϑrā̊sca gaoiiaoitīšca maēϑaniiā̊sca auuō.xᵛarənā̊sca yazamaide	Pet
+Y6	6.15c	iməmca ṣ̌ōiϑrahe paitīm yazamaide	Pet
+Y6	6.15d	yim ahurəm mazdąm	Pet
+Y6	6.16a	ratauuō vīspe mazišta yazamaide	Pet
+Y6	6.16b	aiiara asniia māhiia yāiriia sarəδa	Pet
+Y6	6.17a	hauruuata amərətāta yazamaide	Pet
+Y6	6.17b	gāuš hudā̊ yazamaide	Pet
+Y6	6.17c	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm frādat̰.gaēϑəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.18a	haoməmca para.haoməmca yazamaide	Pet
+Y6	6.18b	zaraϑuštrahe spitāmahe iδa aṣ̌aonō aṣ̌īmca frauuaṣ̌īmca yazamaide	Pet
+Y6	6.18c	aēsmąsca baoiδīmca yazamaide	Pet
+Y6	6.18d	ϑβąm ātrəm ahurahe mazdā̊ puϑrəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y6	6.19a	aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y6	6.20a	vīspe aṣ̌auuanō yazata yazamaide	Pet
+Y6	6.20b	vīspe aṣ̌ahe ratauuō yazamaide	Pet
+Y6	6.20c	hāuuanīm paiti ratūm sāuuaŋhaēm vīsīmca paiti ratūm	Pet
+Y6	6.20d	ratauuō vīspe mazišta paiti ratūm	Pet
+Y6	6.21a	yeŋ́hē hātąm …	Pet
+Y6	6.21b	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y6	6.21c	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y7	7.1a	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y7	7.1b	aṣ̌aiia daδąmi xᵛarəϑəm miiazdəm hauruuata amərətāta gāuš hudā̊	Pet
+Y7	7.1c	xṣ̌nūmaine ahurahe mazdā̊ aməṣ̌anąm spəṇtanąm	Pet
+Y7	7.1d	xṣ̌nūmaine sraoṣ̌ahe aš́iiehe aṣ̌iuuatō vərəϑrājanō frādat̰.gaēϑahe	Pet
+Y7	7.2a	aṣ̌aiia daδąmi haoməmca para.haoməmca	Pet
+Y7	7.2b	xṣ̌nūmaine zaraϑuštrahe spitāmahe aṣ̌aonō frauuaṣ̌ə̄e	Pet
+Y7	7.2c	aṣ̌aiia daδąmi aēsmą baoiδi	Pet
+Y7	7.2d	xṣ̌nūmaine tauua āϑrō ahurahe mazdā̊ puϑra	Pet
+Y7	7.3a	aṣ̌aiia daδąmi haomi	Pet
+Y7	7.3b	xṣ̌nūmaine aiβiiō vaŋuhibiiō apąm vaŋuhīnąm mazdaδātanąm	Pet
+Y7	7.3c	aṣ̌aiia daδąmi āpəm haomiiąm	Pet
+Y7	7.3d	aṣ̌aiia daδąmi gąm jīuuiiąm	Pet
+Y7	7.3e	aṣ̌aiia daδąmi uruuarąm haδānaēpatąm aṣ̌aiia uzdātąm	Pet
+Y7	7.3f	xṣ̌nūmaine apąm mazdaδātanąm	Pet
+Y7	7.4a	aṣ̌aiia daδąmi imat̰ barəsma haδa.zaoϑrəm haδa.aiβiiā̊ŋhanəm aṣ̌aiia frastarətəm	Pet
+Y7	7.4b	xṣ̌nūmaine aməṣ̌anąm spəṇtanąm	Pet
+Y7	7.4c	aṣ̌aiia daδąmi vāca humata hūxta huuaršta	Pet
+Y7	7.4d	aṣ̌aiia daδąmi gāϑanąmca sraoϑrəm	Pet
+Y7	7.4e	aṣ̌aiia daδąmi huuarštā̊ mąϑrā̊	Pet
+Y7	7.4f	aṣ̌aiia daδąmi imąm aŋhuiiąmca aṣ̌aiiąmca raϑβąmca ratufritīmca	Pet
+Y7	7.4g	xṣ̌nūmaine yazatanąm aṣ̌aonąm mainiiauuanąm gaēϑiianąm	Pet
+Y7	7.4h	xṣ̌nūmaine hauuaheca urunō	Pet
+Y7	7.5a	aṣ̌aiia daδąmi asniiaēibiiō aṣ̌ahe ratubiiō	Pet
+Y7	7.5b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.5c	aṣ̌aiia daδąmi sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.5d	aṣ̌aiia daδąmi miϑrahe vouru.gaoiiaotōiš hazaŋrō.gaoṣ̌ahe baēuuarə.caṣ̌manō aoxtō.nāmanō yazatahe rāmanō xᵛāstrahe	Pet
+Y7	7.6a	aṣ̌aiia daδąmi rapiϑβināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.6b	aṣ̌aiia daδąmi frādat̰.fṣ̌auue zaṇtumāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.6c	aṣ̌aiia daδąmi aṣ̌ahe vahištahe āϑrasca ahurahe mazdā̊	Pet
+Y7	7.7a	aṣ̌aiia daδąmi uzaiieirināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.7b	aṣ̌aiia daδąmi frādat̰.vīrāi dāx́iiumāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.7c	aṣ̌aiia daδąmi bərəzatō ahurahe nafəδrō apąm apasca mazdaδātaiiā̊	Pet
+Y7	7.8a	aṣ̌aiia daδąmi aiβisrūϑrimāi aibigaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.8b	aṣ̌aiia daδąmi frādat̰.vīspąm.hujiiātə̄e zaraϑuštrōtəmāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.8c	aṣ̌aiia daδąmi aṣ̌āunąm frauuaṣ̌inąm γənąnąmca vīrō.vąϑβanąm yāiriiaiiā̊sca huṣ̌itōiš	Pet
+Y7	7.8d	amaheca hutāštahe huraoδahe vərəϑraγnaheca ahuraδātahe vanaiṇtiiā̊sca uparatātō	Pet
+Y7	7.9a	aṣ̌aiia daδąmi uṣ̌ahināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.9b	aṣ̌aiia daδąmi bərəjiiāi nmāniiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.9c	aṣ̌aiia daδąmi sraoṣ̌ahe aš́iiehe aṣ̌iuuatō vərəϑrājanō frādat̰.gaēϑahe raṣ̌naoš razištahe	Pet
+Y7	7.9d	arštātasca frādat̰.gaēϑaiiā̊ varədat̰.gaēϑaiiā̊	Pet
+Y7	7.10a	aṣ̌aiia daδąmi māhiiaēibiiō aṣ̌ahe ratubiiō aṇtarəmā̊ŋhāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.10b	aṣ̌aiia daδąmi pərənō.mā̊ŋhāi vīṣ̌aptaϑāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.11a	aṣ̌aiia daδąmi yāiriiaēibiiō aṣ̌ahe ratubiiō maiδiiōizarəmaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.11b	aṣ̌aiia daδąmi maiδiiōiṣ̌əmāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.11c	aṣ̌aiia daδąmi paitišhahiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.11d	aṣ̌aiia daδąmi aiiāϑrimāi fraouruuaēštrimāi varṣ̌niharštāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.11e	aṣ̌aiia daδąmi maiδiiāiriiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.11f	aṣ̌aiia daδąmi hamaspaϑmaēdaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y7	7.11g	aṣ̌aiia daδąmi sarəδaēibiiō aṣ̌ahe ratubiiō	Pet
+Y7	7.12a	aṣ̌aiia daδąmi vīspaēibiiō aēibiiō ratubiiō	Pet
+Y7	7.12b	yōi həṇti aṣ̌ahe ratauuō ϑraiiasca ϑrisąsca nazdišta pairišhāuuanaiiō	Pet
+Y7	7.12c	yōi həṇti aṣ̌ahe yat̰ vahištahe mazdō.frasāsta zaraϑuštrō.fraoxta	Pet
+Y7	7.13a	aṣ̌aiia daδąmi ahuraēibiia miϑraēibiia bərəzaṇbiia aiϑiiajaŋhaēibiia aṣ̌auuanaēibiia stārąmca spəṇtō.mainiiauuanąm dāmanąm	Pet
+Y7	7.13b	tištriieheca stārō raēuuatō xᵛarənaŋuhatō mā̊ŋhaheca gaociϑrahe	Pet
+Y7	7.13c	huuarəca xṣ̌aētahe auruuat̰.aspahe dōiϑrahe ahurahe mazdā̊ miϑrahe dax́iiunąm daiŋ́hupatōiš	Pet
+Y7	7.13d	aṣ̌aiia daδąmi (rōz) ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō	Pet
+Y7	7.13e	aṣ̌aiia daδąmi (māh) aṣ̌āunąm frauuaṣ̌inąm	Pet
+Y7	7.14a	aṣ̌aiia daδąmi tauua āϑrō ahurahe mazdā̊ puϑra mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y7	7.14b	aṣ̌aiia daδąmi aiβiiō vaŋuhibiiō vīspanąmca apąm mazdaδātanąm vīspanąmca uruuaranąm mazdaδātanąm	Pet
+Y7	7.15a	aṣ̌aiia daδąmi mąϑrahe spəṇtahe aṣ̌aonō vərəziiaŋuhahe dātahe vīdaēuuahe dātahe zaraϑuštrōiš	Pet
+Y7	7.15b	darəγaiiā̊ upaiianaiiā̊ daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y7	7.16a	aṣ̌aiia daδąmi garōiš uṣ̌idarənahe mazdaδātahe aṣ̌axᵛāϑrahe	Pet
+Y7	7.16b	vīspaēṣ̌ąmca gairinąm aṣ̌axᵛāϑranąm pouru.xᵛāϑranąm mazdaδātanąm kāuuaiieheca xᵛarənaŋhō mazdaδātahe	Pet
+Y7	7.16c	axᵛarətaheca xᵛarənaŋhō mazdaδātahe	Pet
+Y7	7.16d	aṣ̌aiia daδąmi aṣ̌ōiš vaŋhuiiā̊ cistōiš vaŋhuiiā̊ ərəϑə̄ vaŋhuiiā̊ rasąstātō vaŋhuiiā̊	Pet
+Y7	7.16e	xᵛarənaŋhō sauuaŋhō mazdaδātahe	Pet
+Y7	7.17a	aṣ̌aiia daδąmi dahmaiiā̊ vaŋhuiiā̊ āfritōiš dahmaheca narš aṣ̌aonō	Pet
+Y7	7.17b	uγraheca taxmahe dāmōiš upamanahe yazatahe	Pet
+Y7	7.18a	aṣ̌aiia daδąmi ā̊ŋhąm asaŋhąmca ṣ̌ōiϑranąmca gaoiiaoitinąmca maēϑananąmca auuō.xᵛarənanąmca	Pet
+Y7	7.18b	apąmca zəmąmca uruuaranąmca aiŋ́hā̊sca zəmō auuaiŋ́heca aṣ̌nō vātaheca aṣ̌aonō	Pet
+Y7	7.18c	strąm mā̊ŋhō hūrō anaγranąm raocaŋhąm xᵛaδātanąm vīspanąmca spəṇtahe mainiiə̄uš dāmanąm	Pet
+Y7	7.18d	aṣ̌aonąm aṣ̌aoninąmca aṣ̌ahe raϑβąm	Pet
+Y7	7.19a	aṣ̌aiia daδąmi raϑβō bərəzatō yō aṣ̌ahe	Pet
+Y7	7.19b	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yōi həṇti aṣ̌ahe ratauuō	Pet
+Y7	7.19c	hāuuanōiš raϑβō	Pet
+Y7	7.20a	aṣ̌aiia daδąmi xᵛarəϑəm miiazdəm hauruuata amərətāta gāuš hudā̊	Pet
+Y7	7.20b	xṣ̌nūmaine sraoṣ̌ahe aš́iiehe taxmahe tanumąϑrahe darṣ̌i.draoš āhūiriiehe aoxtō.nāmanō yazatahe	Pet
+Y7	7.21a	aṣ̌aiia daδąmi haoməmca para.haoməmca	Pet
+Y7	7.21b	xṣ̌nūmaine zaraϑuštrahe spitāmahe aṣ̌aonō frauuaṣ̌ə̄e aoxtō.nāmanō yazatahe	Pet
+Y7	7.21c	aṣ̌aiia daδąmi aēsma baoiδi	Pet
+Y7	7.21d	xṣ̌nūmaine tauua āϑrō ahurahe mazdā̊ puϑra aoxtō.nāmanō yazatahe (2)	Pet
+Y7	7.20c	aṣ̌aiia daδąmi	Pet
+Y7	7.22a	aṣ̌āunąm frauuaṣ̌inąm uγranąm aiβiϑūranąm paoiriiō.t̰kaēṣ̌anąm frauuaṣ̌inąm nabānazdištanąm frauuaṣ̌inąm	Pet
+Y7	7.23a	aṣ̌aiia daδąmi vīspaēibiiō aṣ̌ahe ratubiiō	Pet
+Y7	7.23b	aṣ̌aiia daδąmi vīspaēibiiō vaŋhuδābiiō yazataēibiiō mainiiaoibiiascā gaēϑiiaēibiiascā	Pet
+Y7	7.23c	yōi həṇti yasniiāca vahmiiāca aṣ̌āt̰ haca yat̰ vahištāt̰	Pet
+Y7	7.24a	aṣ̌aiia.nō paitī jamiiāt̰ yehiiā sauuā iṣ̌ā̊ṇtī rādaŋhō	Pet
+Y7	7.24b	ϑβōi staotarascā mąϑranascā ahura.mazdā	Pet
+Y7	7.24c	aogəmadaēcā usmahicā vīsāmadaēcā	Pet
+Y7	7.24d	hiiat̰ mīždəm mauuaēϑəm fradadāϑā daēnābiiō mazdā ahurā (2)	Pet
+Y7	7.25a	ahiiā huuō nə̄ dāidī ahmāicā ahuiiē manax́iiāica	Pet
+Y7	7.25b	tat̰ ahiiā yā tat̰ upā jamiiāmā	Pet
+Y7	7.25c	tauuācā sarəm aṣ̌ax́iiācā vīspāi yauuē	Pet
+Y7	7.25d	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā … (2)	Pet
+Y7	7.26a	ahunəm vairīm yazamaide	Pet
+Y7	7.26b	aršuxδəm vācim yazamaide	Pet
+Y7	7.26c	dahmąm vaŋuhīm āfritīm yazamaide	Pet
+Y7	7.26d	uγrəm taxməm dāmōiš upamanəm yazatəm yazamaide	Pet
+Y7	7.26e	hauruuata amərətāta yazamaide	Pet
+Y7	7.26f	gāuš hudā̊ yazamaide	Pet
+Y7	7.26g	haoməmca para.haoməmca yazamaide	Pet
+Y7	7.26h	aēsmąsca baoiδīmca yazamaide	Pet
+Y7	7.26i	frasasti dahmaiiā̊ vaŋhuiiā̊ āfritōiš	Pet
+Y7	7.27a	yeŋ́hē hātąm āat̰ yesnē paitī vaŋhō	Pet
+Y7	7.27b	mazdā̊ ahurō vaēϑā aṣ̌āt̰ hacā yā̊ŋhąmcā	Pet
+Y7	7.27c	tąscā tā̊scā yazamaide	Pet
+Y7	7.28a	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y7	7.28b	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y8	8.1a	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y8	8.1b	aṣ̌aiia daδąmi xᵛarəϑəm miiazdəm hauruuata amərətāta gāuš hudā̊ haoməmca para.haoməmca	Pet
+Y8	8.1c	aēsmąsca baoiδīmca frasasti ahurahe mazdā̊ ahunahe vairiiehe aršuxδahe vāxš	Pet
+Y8	8.1d	dahmaiiā̊ vaŋhuiiā̊ āfritōiš uγrāi dāmōiš upamanāi haomaheca mąϑraheca aṣ̌aonaēca zaraϑuštrahe	Pet
+Y8	8.1e	aṣ̌aiia.nō paiti jamiiāt̰	Pet
+Y8	8.2a	xᵛarata narō aētəm miiazdəm yōi dim haŋhāna aṣ̌āca frə̄rətica	Pet
+Y8	8.3a	aməṣ̌a spəṇta daēne māzdaiiasne vaŋhauuasca vaŋuhīšca zaoϑrā̊sca	Pet
+Y8	8.3b	yō aēṣ̌uua mazdaiiasnaēṣ̌uua mazdaiiasnō aojanō aṣ̌ahe rāϑma jīštaiiamnō	Pet
+Y8	8.3c	yāϑβa gaēϑā̊ aṣ̌ahe mərəγəṇte	Pet
+Y8	8.3d	auui tū dim disiiata yā̊ apasca uruuarā̊sca zaoϑrā̊sca	Pet
+Y8	8.4a	yasca aētaēṣ̌ąm mazdaiiasnanąm pərənāiiunąm aiβi.zūzuiianąm imą vacō nōit̰ vīsaiti framrūite	Pet
+Y8	8.4b	aētąm ā yātumanahe jasaiti	Pet
+Y8	8.4c	aṣ̌əm vohū vahištəm astī … (3 + 4)	Pet
+Y8	8.4d	yaϑā ahū vairiiō … (2)	Pet
+Y8	8.5a	vasasca tū ahura.mazda uštāca xṣ̌aēṣ̌a hauuanąm dāmanąm vasō āpō	Pet
+Y8	8.5b	vasō uruuarā̊ vasō vīspa vohū aṣ̌aciϑra	Pet
+Y8	8.5c	xṣ̌aiiamnəm aṣ̌auuanəm dāiiata axṣ̌aiiamnəm druuaṇtəm	Pet
+Y8	8.6a	vasō.xṣ̌aϑrō hiiāt̰ aṣ̌auua	Pet
+Y8	8.6b	auuasō.xṣ̌aϑrō hiiāt̰ druuā̊ gatō hamistō nižbərətō haca spəṇtahe mainiiə̄uš dāmabiiō	Pet
+Y8	8.6c	varatō auuasō.xṣ̌aϑrō	Pet
+Y8	8.7a	haxṣ̌aiia azəmcit̰ yō zaraϑuštrō fratəmą nmānanąmca vīsąmca zaṇtunąmca dax́iiunąmca	Pet
+Y8	8.7b	aiŋ́hā̊ daēnaiiā̊ anumataiiaēca anuxtaiiaēca anuuarštaiiaēca yā āhūiriš zaraϑuštriš	Pet
+Y8	8.8a	rauuasca xᵛāϑrəmca āfrīnāmi vīspaiiā̊ aṣ̌aonō stōiš	Pet
+Y8	8.8b	ązasca dužāϑrəmca āfrīnāmi vīspaiiā̊ druuatō stōiš	Pet
+Y8	8.9a	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y8	8.9b	haomahe aṣ̌auuazaŋhō xṣ̌naoϑra yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y8	8.9c	yaϑā ahū vairiiō zaotā frā.mē mrūtē	Pet
+Y8	8.9d	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y8	8.9e	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y9	9.1a	hāuuanīm ā ratūm ā	Pet
+Y9	9.1b	haomō upāit̰ zaraϑuštrəm	Pet
+Y9	9.1c	ātrəm pairi.yaoždaϑəṇtəm	Pet
+Y9	9.1d	gāϑā̊sca srāuuaiiaṇtəm	Pet
+Y9	9.1e	ā.dim pərəsat̰ zaraϑuštrō	Pet
+Y9	9.1f	kō narə ahī	Pet
+Y9	9.1g	yim azəm vīspahe aŋhə̄uš	Pet
+Y9	9.1h	astuuatō sraēštəm dādarəsa	Pet
+Y9	9.1i	xᵛahe gaiiehe xᵛanuuatō aməṣ̌ahe	Pet
+Y9	9.2a	āat̰ mē aēm paitiiaoxta	Pet
+Y9	9.2b	haomō aṣ̌auua dūraoṣ̌ō	Pet
+Y9	9.2c	azəm ahmi zaraϑuštra	Pet
+Y9	9.2d	haomō aṣ̌auua dūraoṣ̌ō	Pet
+Y9	9.2e	ā.mąm yāsaŋuha spitama	Pet
+Y9	9.2f	frā.mąm hunuuaŋuha xᵛarətə̄e	Pet
+Y9	9.2g	aoi mąm staomaine stūiδi	Pet
+Y9	9.2h	yaϑa mā aparacit̰ saoš́iiaṇtō stauuąn	Pet
+Y9	9.3a	āat̰ aoxta zaraϑuštrō	Pet
+Y9	9.3b	nəmō haomāi	Pet
+Y9	9.3c	kasə.ϑβąm paoiriiō haoma maš́iiō	Pet
+Y9	9.3d	astuuaiϑiiāi hunūta gaēϑiiāi	Pet
+Y9	9.3e	kā ahmāi aṣ̌iš ərənāuui	Pet
+Y9	9.3f	cit̰ ahmāi jasat̰ āiiaptəm	Pet
+Y9	9.4a	āat̰ mē aēm paitiiaoxta	Pet
+Y9	9.4b	haomō aṣ̌auua dūraoṣ̌ō	Pet
+Y9	9.4c	vīuuaŋhā̊ mąm paoiriiō maš́iiō	Pet
+Y9	9.4d	astuuaiϑiiāi hunūta gaēϑiiāi	Pet
+Y9	9.4e	hā ahmāi aṣ̌iš ərənāuui	Pet
+Y9	9.4f	tat̰ ahmāi jasat̰ āiiaptəm	Pet
+Y9	9.4g	yat̰ hē puϑrō us.zaiiata	Pet
+Y9	9.4h	yō yimō xṣ̌aētō huuąϑβō	Pet
+Y9	9.4i	xᵛarənaŋuhastəmō zātanąm	Pet
+Y9	9.4j	huuarə.darəsō maš́iiānąm	Pet
+Y9	9.4k	yat̰ kərənaot̰ aiŋ́he xṣ̌aϑrāδa	Pet
+Y9	9.4l	amarṣ̌əṇta pasu vīra	Pet
+Y9	9.4m	aŋhaoṣ̌əmne āpa uruuaire	Pet
+Y9	9.4n	xᵛairiiąn xᵛarəϑəm ajaiiamnəm	Pet
+Y9	9.5a	yimahe xṣ̌aϑre auruuahe	Pet
+Y9	9.5b	nōit̰ aotəm ā̊ŋha nōit̰ garəməm	Pet
+Y9	9.5c	nōit̰ zauruua ā̊ŋha nōit̰ mərəϑiiuš	Pet
+Y9	9.5d	nōit̰ araskō daēuuō.dātō	Pet
+Y9	9.5e	paṇca.dasa fracarōiϑe	Pet
+Y9	9.5f	pita puϑrasca raoδaēṣ̌uua katarascit̰	Pet
+Y9	9.5g	yauuata xṣ̌aiiōit̰ huuąϑβō	Pet
+Y9	9.5h	yimō vīuuaŋuhatō puϑrō	Pet
+Y9	9.6a	kasə.ϑβąm bitiiō haoma maš́iiō	Pet
+Y9	9.6b	astuuaiϑiiāi hunūta gaēϑiiāi	Pet
+Y9	9.6c	kā ahmāi aṣ̌iš ərənāuui	Pet
+Y9	9.6d	cit̰ ahmāi jasat̰ āiiaptəm	Pet
+Y9	9.7a	āat̰ mē aēm paitiiaoxta	Pet
+Y9	9.7b	haomō aṣ̌auua dūraoṣ̌ō	Pet
+Y9	9.7c	āϑβiiō mąm bitiiō maš́iiō	Pet
+Y9	9.7d	astuuaiϑiiāi hunūta gaēϑiiāi	Pet
+Y9	9.7e	hā ahmāi aṣ̌iš ərənāuui	Pet
+Y9	9.7f	tat̰ ahmāi jasat̰ āiiaptəm	Pet
+Y9	9.7g	yat̰ hē puϑrō us.zaiiata	Pet
+Y9	9.7h	vīsō sūraiiā̊ ϑraētaonō	Pet
+Y9	9.8a	yō janat̰ ažīm dahākəm	Pet
+Y9	9.8b	ϑrizafanəm ϑrikamərəδəm	Pet
+Y9	9.8c	xṣ̌uuaš.aṣ̌īm hazaŋrā.yaoxštīm	Pet
+Y9	9.8d	ašaojaŋhəm daēuuīm drujəm	Pet
+Y9	9.8e	aγəm gaēϑāuuiiō druuaṇtəm	Pet
+Y9	9.8f	yąm ašaojastəmąm drujəm	Pet
+Y9	9.8g	fraca kərəṇtat̰ aŋrō mainiiuš	Pet
+Y9	9.8h	aoi yąm astuuaitīm gaēϑąm	Pet
+Y9	9.8i	mahrkāi aṣ̌ahe gaēϑanąm	Pet
+Y9	9.9a	kasə.ϑβąm ϑritiiō haoma maš́iiō	Pet
+Y9	9.9b	astuuaiϑiiāi hunūta gaēϑiiāi	Pet
+Y9	9.9c	kā ahmāi aṣ̌iš ərənāuui	Pet
+Y9	9.9d	cit̰ ahmāi jasat̰ āiiaptəm	Pet
+Y9	9.10a	āat̰ mē aēm paitiiaoxta	Pet
+Y9	9.10b	haomō aṣ̌auua dūraoṣ̌ō	Pet
+Y9	9.10c	ϑritō sāmanąm səuuištō	Pet
+Y9	9.10d	ϑritiiō mąm maš́iiō	Pet
+Y9	9.10e	astuuaiϑiiāi hunūta gaēϑiiāi	Pet
+Y9	9.10f	hā ahmāi aṣ̌iš ərənāuui	Pet
+Y9	9.10g	tat̰ ahmāi jasat̰ āiiaptəm	Pet
+Y9	9.10h	yat̰ hē puϑra us.zaiiōiϑe	Pet
+Y9	9.10i	uruuāxṣ̌aiiō kərəsāspasca	Pet
+Y9	9.10j	t̰kaēṣ̌ō aniiō dātō.rāzō	Pet
+Y9	9.10k	āat̰ aniiō uparō.kairiiō	Pet
+Y9	9.10l	yauua gaēsuš gaδauuarō	Pet
+Y9	9.11a	yō janat̰ ažīm sruuarəm	Pet
+Y9	9.11b	yim aspō.garəm nərə.garəm	Pet
+Y9	9.11c	yim vīṣ̌auuaṇtəm zairitəm	Pet
+Y9	9.11d	yim upairi vīš araoδat̰	Pet
+Y9	9.11e	ārštiiō.barəza zairitəm	Pet
+Y9	9.11f	yim upairi kərəsāspō	Pet
+Y9	9.11g	aiiaŋha pitūm pacata	Pet
+Y9	9.11h	ā rapiϑβinəm zruuānəm	Pet
+Y9	9.11i	tafsat̰ca hō mairiiō xᵛīsat̰ca	Pet
+Y9	9.11j	frąš aiiaŋhō frasparat̰	Pet
+Y9	9.11k	yaeš́iiaṇtīm āpəm parā̊ŋhāt̰	Pet
+Y9	9.11l	parąš tarštō apatacat̰	Pet
+Y9	9.11m	naire.manā̊ kərəsāspō	Pet
+Y9	9.12a	kasə.ϑβąm tūiriiō haoma maš́iiō	Pet
+Y9	9.12b	astuuaiϑiiāi hunūta gaēϑiiāi	Pet
+Y9	9.12c	kā ahmāi aṣ̌iš ərənāuui	Pet
+Y9	9.12d	cit̰ ahmāi jasat̰ āiiaptəm	Pet
+Y9	9.13a	āat̰ mē aēm paitiiaoxta	Pet
+Y9	9.13b	haomō aṣ̌auua dūraoṣ̌ō	Pet
+Y9	9.13c	pouruṣ̌aspō mąm tūiriiō maš́iiō	Pet
+Y9	9.13d	astuuaiϑiiāi hunūta gaēϑiiāi	Pet
+Y9	9.13e	hā ahmāi aṣ̌iš ərənāuui	Pet
+Y9	9.13f	tat̰ ahmāi jasat̰ āiiaptəm	Pet
+Y9	9.13g	yat̰ hē tūm us.zaiiaŋha	Pet
+Y9	9.13h	tūm ərəzuuō zaraϑuštra	Pet
+Y9	9.13i	nmānahe pouruṣ̌aspahe	Pet
+Y9	9.13j	vīdaēuuō ahura.t̰kaēṣ̌ō	Pet
+Y9	9.14a	srūtō airiiene vaējahe	Pet
+Y9	9.14b	tūm paoiriiō zaraϑuštra	Pet
+Y9	9.14c	ahunəm vairīm frasrāuuaiiō vībərəϑβaṇtəm āxtūirīm	Pet
+Y9	9.14d	aparəm xraoždiiehiia frasrūiti	Pet
+Y9	9.15a	tūm zəmargūrō ākərənauuō vīspe daēuua zaraϑuštra	Pet
+Y9	9.15b	yōi para ahmāt̰ vīrō.raoδa apataiiən paiti āiia.zəmā	Pet
+Y9	9.15c	yō aojištō yō taṇcištō	Pet
+Y9	9.15d	yō ϑβaxṣ̌ištō yō āsištō	Pet
+Y9	9.15e	yō as vərəϑrająstəmō	Pet
+Y9	9.15f	abauuat̰ mainiuuā̊ dāmąn	Pet
+Y9	9.16a	āat̰ aoxta zaraϑuštrō	Pet
+Y9	9.16b	nəmō haomāi	Pet
+Y9	9.16c	vaŋhuš haomō	Pet
+Y9	9.16d	huδātō haomō	Pet
+Y9	9.16e	aršdātō vaŋhuš dātō baēṣ̌aziiō	Pet
+Y9	9.16f	hukərəfš huuarəš vərəϑrajā̊	Pet
+Y9	9.16g	zairi.gaonō nąmiiąsuš	Pet
+Y9	9.16h	yaϑa xᵛarəṇte vahištō	Pet
+Y9	9.16i	urunaēca pāϑmainiiōtəmō	Pet
+Y9	9.17a	nī.tē zāire maδəm mruiiē	Pet
+Y9	9.17b	nī aməm nī vərəϑraγnəm	Pet
+Y9	9.17c	nī dasuuarə nī baēṣ̌azəm	Pet
+Y9	9.17d	nī fradaϑəm nī varədaϑəm	Pet
+Y9	9.17e	nī aojō vīspō.tanūm	Pet
+Y9	9.17f	nī mastīm vīspō.paēsaŋhəm	Pet
+Y9	9.17g	nī tat̰ yaϑa gaēϑāhuua	Pet
+Y9	9.17h	vasō.xṣ̌aϑrō fracarāne	Pet
+Y9	9.17i	t̰baēṣ̌ō tauruuā̊ drujəm vanō	Pet
+Y9	9.18a	nī tat̰ yaϑa tauruuaiieni	Pet
+Y9	9.18b	vīspanąm t̰biṣ̌uuatąm t̰baēṣ̌ā̊	Pet
+Y9	9.18c	daēuuanąm maš́iiānąmca	Pet
+Y9	9.18d	yāϑβąm pairikanąmca	Pet
+Y9	9.18e	sāϑrąm kaoiiąm karafnąmca	Pet
+Y9	9.18f	mairiianąmca bizaṇgranąm	Pet
+Y9	9.18g	aṣ̌əmaoγanąmca bizaṇgranąm	Pet
+Y9	9.18h	vəhrkanąmca caϑβarə.zaṇgranąm	Pet
+Y9	9.18i	haēniiā̊sca pərəϑu.ainikaiiā̊	Pet
+Y9	9.18j	dauuąiϑiiā̊ patąiϑiiā̊	Pet
+Y9	9.19a	iməm ϑβąm paoirīm yānəm	Pet
+Y9	9.19b	haoma jaiδiiemi dūraoṣ̌a	Pet
+Y9	9.19c	vahištəm ahūm aṣ̌aonąm	Pet
+Y9	9.19d	raocaŋhəm vīspō.xᵛāϑrəm	Pet
+Y9	9.19e	iməm ϑβąm bitīm yānəm	Pet
+Y9	9.19f	haoma jaiδiiemi dūraoṣ̌a	Pet
+Y9	9.19g	druuatātəm aiŋ́hā̊sə.tanuuō	Pet
+Y9	9.19h	iməm ϑβąm ϑritīm yānəm	Pet
+Y9	9.19i	haoma jaiδiiemi dūraoṣ̌a	Pet
+Y9	9.19j	darəγō.jītīm uštānahe	Pet
+Y9	9.20a	iməm ϑβąm tūirīm yānəm	Pet
+Y9	9.20b	haoma jaiδiiemi dūraoṣ̌a	Pet
+Y9	9.20c	yaϑa aēṣ̌ō amauuā̊ ϑrąfəδō	Pet
+Y9	9.20d	fraxštāne zəmā paiti	Pet
+Y9	9.20e	t̰baēṣ̌ō tauruuā̊ drujəm vanō	Pet
+Y9	9.20f	iməm ϑβąm puxδəm yānəm	Pet
+Y9	9.20g	haoma jaiδiiemi dūraoṣ̌a	Pet
+Y9	9.20h	yaϑa vərəϑrajā̊ vanat̰.pəṣ̌anō	Pet
+Y9	9.20i	fraxštāne zəmā paiti	Pet
+Y9	9.20j	t̰baēṣ̌ō tauruuā̊ drujəm vanō	Pet
+Y9	9.21a	iməm ϑβąm xštūm yānəm	Pet
+Y9	9.21b	haoma jaiδiiemi dūraoṣ̌a	Pet
+Y9	9.21c	pauruua tāiiūm pauruua gaδəm	Pet
+Y9	9.21d	pauruua vəhrkəm būiδiiōimaiδe	Pet
+Y9	9.21e	mā.ciš pauruuō būiδiiaēta nō	Pet
+Y9	9.21f	vīspe pauruua būiδiiōimaiδe	Pet
+Y9	9.22a	haomō aēibiš yōi auruuaṇtō	Pet
+Y9	9.22b	hita taxṣ̌əṇti arənāum	Pet
+Y9	9.22c	zāuuarə aojā̊sca baxṣ̌aiti	Pet
+Y9	9.22d	haomō āzīzanāitibiš	Pet
+Y9	9.22e	daδāiti xṣ̌aētō.puϑrīm	Pet
+Y9	9.22f	uta aṣ̌auua.frazaiṇtīm	Pet
+Y9	9.22g	haomō taēcit̰ yōi kataiiō	Pet
+Y9	9.22h	naskō.frasā̊ŋhō ā̊ŋhəṇte	Pet
+Y9	9.22i	spānō mastīmca baxṣ̌aiti	Pet
+Y9	9.23a	haomō tā̊scit̰ yā̊ kainīnō	Pet
+Y9	9.23b	ā̊ŋhaire darəγəm aγruuō	Pet
+Y9	9.23c	haiϑīm rāδəmca baxṣ̌aiti	Pet
+Y9	9.23d	moṣ̌u jaiδiiamnō huxratuš	Pet
+Y9	9.24a	haomō təmcit̰ yim kərəsānīm	Pet
+Y9	9.24b	apa.xṣ̌aϑrəm niṣ̌āδaiiat̰	Pet
+Y9	9.24c	yō raosta xṣ̌aϑrō.kāmiia	Pet
+Y9	9.24d	yō dauuata	Pet
+Y9	9.24e	nōit̰ mē apąm āϑrauua aiβištiš	Pet
+Y9	9.24f	vərəiδiiē daiŋ́hauua carāt̰	Pet
+Y9	9.24g	hō vīspe vərəiδinąm vanāt̰	Pet
+Y9	9.24h	nī vīspe vərəiδinąm janāt̰	Pet
+Y9	9.25a	ušta.tē yō xᵛā aojaŋha	Pet
+Y9	9.25b	vasō.xṣ̌aϑrō ahi haoma	Pet
+Y9	9.25c	ušta.tē apiuuatahe	Pet
+Y9	9.25d	pouruuacąm ərəžuxδanąm	Pet
+Y9	9.25e	ušta.tē nōit̰ pairi.frāsa	Pet
+Y9	9.25f	ərəžuxδəm pərəsahe vācim	Pet
+Y9	9.26a	frā.tē mazdā̊ barat̰ pauruuanīm	Pet
+Y9	9.26b	aiβiiā̊ŋhanəm stəhrpaēsaŋhəm mainiiutāštəm	Pet
+Y9	9.26c	vaŋuhīm daēnąm māzdaiiasnīm	Pet
+Y9	9.26d	āat̰ aiŋ́he ahi aiβiiāstō	Pet
+Y9	9.26e	barṣ̌nuš paiti gairinąm drājaŋhe	Pet
+Y9	9.26f	aiβiδāitīšca grauuasca mąϑrahe	Pet
+Y9	9.27a	haoma nmānō.paite vīspaite	Pet
+Y9	9.27b	zaṇtupaite daiŋ́hupaite	Pet
+Y9	9.27c	spanaŋha vaēδiiā paite	Pet
+Y9	9.27d	amāica ϑβā vərəϑraγnāica	Pet
+Y9	9.27e	māuuōiia upa.mruiiē tanuiiē	Pet
+Y9	9.27f	ϑrimāica yat̰ pouru.baoxṣ̌nahe	Pet
+Y9	9.28a	vī.nō t̰biṣ̌uuatąm t̰baēṣ̌ə̄bīš	Pet
+Y9	9.28b	vī manō bara graməṇtąm	Pet
+Y9	9.28c	yō cišca ahmi nmāne	Pet
+Y9	9.28d	yō aiŋ́he vīsi	Pet
+Y9	9.28e	yō ahmi zaṇtuuō	Pet
+Y9	9.28f	yō aiŋ́he daiŋ́huuō	Pet
+Y9	9.28g	aēnaŋhā̊ asti maš́iiō	Pet
+Y9	9.28h	gəuruuaiia.hē pāδauue zāuuarə	Pet
+Y9	9.28i	pairi.ṣ̌ē uṣ̌i vərənūiδi	Pet
+Y9	9.28j	skəṇdəm ṣ̌ē manō kərənūiδi	Pet
+Y9	9.29a	mā zbaraϑaēibiia fratuiiā̊	Pet
+Y9	9.29b	mā gauuaēibiia aiβi.tūtuiiā̊	Pet
+Y9	9.29c	mā ząm vaēnōit̰ aṣ̌ibiia	Pet
+Y9	9.29d	mā gąm vaēnōit̰ aṣ̌ibiia	Pet
+Y9	9.29e	yō aēnaŋhaiti nō manō	Pet
+Y9	9.29f	yō aēnaŋhaiti nō kəhrpəm	Pet
+Y9	9.30a	paiti ažōiš zairitahe	Pet
+Y9	9.30b	simahe vīṣ̌ō.vaēpahe	Pet
+Y9	9.30c	kəhrpəm nāṣ̌əmnāi aṣ̌aone	Pet
+Y9	9.30d	haoma zāire vadarə jaiδi	Pet
+Y9	9.30e	paiti gaδahe vīuuarəzdauuatō	Pet
+Y9	9.30f	xruuīš́iiatō zazarānō	Pet
+Y9	9.30g	kəhrpəm nāṣ̌əmnāi aṣ̌aone	Pet
+Y9	9.30h	haoma zāire vadarə jaiδi	Pet
+Y9	9.31a	paiti maš́iiehe druuatō sāstarš	Pet
+Y9	9.31b	aiβi.vōiždaiiaṇtahe kamərəδəm	Pet
+Y9	9.31c	kəhrpəm nāṣ̌əmnāi aṣ̌aone	Pet
+Y9	9.31d	haoma zāire vadarə jaiδi	Pet
+Y9	9.31e	paiti aṣ̌əmaoγahe anaṣ̌aonō	Pet
+Y9	9.31f	ahūm.mərəṇcō aiŋ́hā̊ daēnaiiā̊	Pet
+Y9	9.31g	mąs vaca daϑānahe	Pet
+Y9	9.31h	nōit̰ š́iiaoϑnāiš apaiiaṇtahe	Pet
+Y9	9.31i	kəhrpəm nāṣ̌əmnāi aṣ̌aone	Pet
+Y9	9.31j	haoma zāire vadarə jaiδi	Pet
+Y9	9.32a	paiti jahikaiiāi yātumaitiiāi	Pet
+Y9	9.32b	maoδanō.kairiiāi upaštā.bairiiāi	Pet
+Y9	9.32c	yeŋ́he frafrauuaiti manō	Pet
+Y9	9.32d	yaϑa aβrəm vātō.ṣ̌ūtəm	Pet
+Y9	9.32e	kəhrpəm nāṣ̌əmnāi aṣ̌aone	Pet
+Y9	9.32f	haoma zāire vadarə jaiδi	Pet
+Y9	9.32g	yat̰ hē kəhrpəm nāṣ̌əmnāi aṣ̌aone	Pet
+Y9	9.32h	haoma zāire vadarə jaiδi	Pet
+Y10	10.1a	viš apąm iδa patəṇtu	Pet
+Y10	10.1b	vī daēuuā̊ŋhō vī daēuuaiiō	Pet
+Y10	10.1c	vaŋhuš sraoṣ̌ō mitaiiatu	Pet
+Y10	10.1d	aṣ̌iš vaŋuhi iδa miϑnatu	Pet
+Y10	10.1e	aṣ̌iš vaŋuhi rāmiiat̰ iδa	Pet
+Y10	10.1f	upa imat̰ nmānəm yat̰ āhūiri	Pet
+Y10	10.1g	yat̰ haomahe aṣ̌auuazaŋhō	Pet
+Y10	10.2a	fratarəmcit̰ tē hauuanəm	Pet
+Y10	10.2b	vaca upa.staomi huxratuuō	Pet
+Y10	10.2c	yō ąsuš haṇgəuruuaiieiti	Pet
+Y10	10.2d	uparəmcit̰ tē hauuanəm	Pet
+Y10	10.2e	vaca upa.staomi huxratuuō	Pet
+Y10	10.2f	yahmi niγne narš aojaŋha	Pet
+Y10	10.3a	staomi maēγəmca vārəmca	Pet
+Y10	10.3b	yā.tē kəhrpəm vaxṣ̌aiiatō	Pet
+Y10	10.3c	barṣ̌nuš paiti gairinąm	Pet
+Y10	10.3d	staomi garaiiō bərəzaṇtō	Pet
+Y10	10.3e	yaϑra haoma urūruδuṣ̌a	Pet
+Y10	10.4a	staomi ząm pərəϑβīm paϑanąm	Pet
+Y10	10.4b	vərəziiaŋhuuąm xᵛāparąm	Pet
+Y10	10.4c	barəϑrīm tē haoma aṣ̌āum	Pet
+Y10	10.4d	staomi zəmō yaϑa raoδahe	Pet
+Y10	10.4e	hubaoiδiš auruuō carānəm	Pet
+Y10	10.4f	uta mazdā̊ huruϑma	Pet
+Y10	10.4g	haoma raose gara paiti	Pet
+Y10	10.4h	uta frāδaēṣ̌a viṣ̌paϑa	Pet
+Y10	10.4i	haiϑīmca aṣ̌ahe xā̊ ahi	Pet
+Y10	10.5a	varəδaiiaŋuha mana vaca	Pet
+Y10	10.5b	vīspə̄sca paiti varṣ̌ajīš	Pet
+Y10	10.5c	vīspə̄sca paiti frasparəγə̄	Pet
+Y10	10.5d	vīspə̄sca paiti frauuāxṣ̌ə̄ (2)	Pet
+Y10	10.6a	haomō uxṣ̌iieiti stauuanō	Pet
+Y10	10.6b	aϑa nā yō dim staoiti	Pet
+Y10	10.6c	vərəϑrająstarō bauuaiti	Pet
+Y10	10.6d	nitəmacit̰ haoma hūitiš	Pet
+Y10	10.6e	nitəmacit̰ haoma stūitiš	Pet
+Y10	10.6f	nitəmacit̰ haoma xᵛarəitiš	Pet
+Y10	10.6g	hazaŋraγniiāi asti daēuuanąm	Pet
+Y10	10.7a	nasiieiti haϑra frākərəsta	Pet
+Y10	10.7b	ahmat̰ haca nmānāt̰ āhitiš	Pet
+Y10	10.7c	yaϑra bāδa upāzaiti	Pet
+Y10	10.7d	yaϑra bāδa upastaoiti	Pet
+Y10	10.7e	haomahe baēṣ̌aziiehe	Pet
+Y10	10.7f	ciϑrəm dasuuarə baēṣ̌azəm	Pet
+Y10	10.7g	ahe vīse uta maēϑanəm	Pet
+Y10	10.8a	vīspe zī aniiē maiδiiā̊ŋhō	Pet
+Y10	10.8b	aēṣ̌ma haciṇte xruuīm.druuō	Pet
+Y10	10.8c	āat̰ hō yō haomahe maδō	Pet
+Y10	10.8d	aṣ̌a hacaite uruuāsmana	Pet
+Y10	10.8e	rəṇjaiti haomahe maδō	Pet
+Y10	10.8f	yō yaϑa puϑrəm taurunəm	Pet
+Y10	10.8g	haoməm vaṇdaēta maš́iiō	Pet
+Y10	10.8h	frā ābiiō tanubiiō	Pet
+Y10	10.8i	haomō vīsāite baēṣ̌azāi	Pet
+Y10	10.9a	haoma dazdi.mē baēṣ̌azanąm	Pet
+Y10	10.9b	yābiiō ahi baēṣ̌azaδā̊	Pet
+Y10	10.9c	haoma dazdi.mē vārəϑraγninąm	Pet
+Y10	10.9d	yābiiō ahi vərəϑra.tauruuā̊	Pet
+Y10	10.9e	frā.tē vīsāi uruuaϑō staota	Pet
+Y10	10.9f	uruuaϑəm staotārəm vaŋhaŋhəm	Pet
+Y10	10.9g	daδō aoxta ahurō mazdā̊	Pet
+Y10	10.9h	yaϑa aṣ̌əm yat̰ vahištəm	Pet
+Y10	10.10a	auruuaṇtəm ϑβā dāmiδātəm	Pet
+Y10	10.10b	baγō tataṣ̌at̰ huuāpā̊	Pet
+Y10	10.10c	auruuaṇtəm ϑβā dāmiδātəm	Pet
+Y10	10.10d	baγō nidaϑat̰ huuāpā̊	Pet
+Y10	10.10e	haraiϑiiō paiti barəzaiiā̊	Pet
+Y10	10.11a	āat̰ ϑβā aϑra spəṇta fradaxšta	Pet
+Y10	10.11b	mərəγa vīžuuaṇca vībarən	Pet
+Y10	10.11c	auui iš́ata upāiri.saēna	Pet
+Y10	10.11d	auui staēra starō.sāra	Pet
+Y10	10.11e	auui kusrāδa kusrō.patāδa	Pet
+Y10	10.11f	auui paβrāna viṣ̌paϑa	Pet
+Y10	10.11g	auui spita.gaona gairi	Pet
+Y10	10.12a	āat̰ āhuua pauruuatāhuua	Pet
+Y10	10.12b	pouru.sarəδō vīraoδahe	Pet
+Y10	10.12c	haomō gaoma zairi.gaonō	Pet
+Y10	10.12d	ā.tē baēṣ̌aza irīraϑarə	Pet
+Y10	10.12e	vaŋhə̄uš manaŋhō maiiābiiō	Pet
+Y10	10.12f	āat̰ mē ahe dušsaŋhahe	Pet
+Y10	10.12g	parāca vaēpaiia manō	Pet
+Y10	10.12h	āat̰ ahe manō manō	Pet
+Y10	10.12i	yō mē dušsaŋhō hištaite	Pet
+Y10	10.13a	nəmō haomāi yat̰ kərənaoiti	Pet
+Y10	10.13b	driγaoš hauuat̰.masō manō	Pet
+Y10	10.13c	yaϑa raēuuastəmahecit̰	Pet
+Y10	10.13d	nəmō haomāi yat̰ kərənaoiti	Pet
+Y10	10.13e	driγaoš hauuat̰.masō manō	Pet
+Y10	10.13f	yat̰ usnąm aēiti vaēδiia	Pet
+Y10	10.13g	pourunarəm tūm kərənūṣ̌i	Pet
+Y10	10.13h	spainiiaŋhəm cistiuuastarəm	Pet
+Y10	10.13i	yasə.tē bāδa haoma zāire	Pet
+Y10	10.13j	gauua iristahe baxṣ̌aite	Pet
+Y10	10.14a	mā.mē yaϑa gāuš drafṣ̌ō	Pet
+Y10	10.14b	āsitō vārəma caire	Pet
+Y10	10.14c	fraṣ̌a fraiiaṇtu tē maδō	Pet
+Y10	10.14d	vərəziiaŋuhā̊ŋhō jasəṇtu	Pet
+Y10	10.14e	pairi.tē haoma aṣ̌āum	Pet
+Y10	10.14f	aṣ̌auuāzō daδąmi imąm tanūm	Pet
+Y10	10.14g	yā mē vaēnaite huraoδa	Pet
+Y10	10.15a	auuaŋhərəzāmi janiiaoš ūnąm	Pet
+Y10	10.15b	mairiiaiiā̊ əuuītō.xarəδaiiā̊	Pet
+Y10	10.15c	yā mainiieiṇti dauuaiieiṇti	Pet
+Y10	10.15d	āϑrauuanəmca haoməmca	Pet
+Y10	10.15e	hā yā dapta apanasiieiti	Pet
+Y10	10.15f	yā tat̰ yat̰ haomahe draonō	Pet
+Y10	10.15g	nigā̊ŋhəṇti nišhaδaiti	Pet
+Y10	10.15h	nōit̰ tąm āϑrauuō.puϑrīm	Pet
+Y10	10.15i	naēδa dasti hupuϑrīm	Pet
+Y10	10.16a	paṇcanąm ahmi	Pet
+Y10	10.16b	paṇcanąm nōit̰ ahmi	Pet
+Y10	10.16c	humatahe ahmi	Pet
+Y10	10.16d	dušmatahe nōit̰ ahmi	Pet
+Y10	10.16e	hūxtahe ahmi	Pet
+Y10	10.16f	dužūxtahe nōit̰ ahmi	Pet
+Y10	10.16g	huuarštahe ahmi	Pet
+Y10	10.16h	dužuuarštahe nōit̰ ahmi	Pet
+Y10	10.16i	sraoṣ̌ahe ahmi	Pet
+Y10	10.16j	asruštōiš nōit̰ ahmi	Pet
+Y10	10.16k	aṣ̌aonō ahmi	Pet
+Y10	10.16l	druuatō nōit̰ ahmi	Pet
+Y10	10.16m	at̰cit̰ ahmāt̰ yaϑa apəməm	Pet
+Y10	10.16n	maniuuā̊ aŋhat̰ niuuāitiš	Pet
+Y10	10.17a	āat̰ aoxta zaraϑuštrō	Pet
+Y10	10.17b	nəmō haomāi mazdaδātāi	Pet
+Y10	10.17c	vaŋhuš haomō mazdaδātō	Pet
+Y10	10.17d	nəmō haomāi	Pet
+Y10	10.17e	vīspe haoma upastaomi	Pet
+Y10	10.17f	yat̰cit̰ barṣ̌nuṣ̌uua gairinąm	Pet
+Y10	10.17g	yat̰cit̰ jąfnuṣ̌uua raonąm	Pet
+Y10	10.17h	yaēcit̰ ązahu dərətā̊ŋhō	Pet
+Y10	10.17i	jaininąm upadarəzāhu	Pet
+Y10	10.17j	ərəzataēna haca tašta	Pet
+Y10	10.17k	zaranaēnəm aoi taxṣ̌e	Pet
+Y10	10.17l	mā.tē nīre zəmi paiti	Pet
+Y10	10.17m	iϑa raēuuaṇtō arəjahe	Pet
+Y10	10.18a	imā̊sə.tē haoma gāϑā̊	Pet
+Y10	10.18b	imā̊ həṇti staomāiiō	Pet
+Y10	10.18c	imā̊ həṇti cīcaṣ̌ānā̊	Pet
+Y10	10.18d	ime həṇti aršuxδa vācō	Pet
+Y10	10.18e	dāsmainiš vārəϑraγniš	Pet
+Y10	10.18f	paiti.biṣ̌iš baēṣ̌aziia	Pet
+Y10	10.19a	imā̊sə tūmcit̰ māuuōiia	Pet
+Y10	10.19b	fraṣ̌a fraiiaṇtu tē maδō	Pet
+Y10	10.19c	raoxṣ̌na fraiiaṇtu tē maδō	Pet
+Y10	10.19d	rəṇjiiō vazaiti maδō	Pet
+Y10	10.19e	vārəϑraγniš həṇtəm āstaoite	Pet
+Y10	10.19f	haϑra ana gāϑβiia vaca	Pet
+Y10	10.20a	gauue nəmō gauue nəmō	Pet
+Y10	10.20b	gauue uxδəm gauue vərəϑrəm	Pet
+Y10	10.20c	gauue xᵛarəϑəm gauue vastrəm	Pet
+Y10	10.20d	gauuē vərəziiātąm	Pet
+Y10	10.20e	tąm nə̄ xᵛarəϑāi fṣ̌uiiō	Pet
+Y10	10.21a	haoməm zāirīm bərəzaṇtəm yazamaide	Pet
+Y10	10.21b	haoməm frāṣ̌mīm frādat̰.gaēϑəm yazamaide	Pet
+Y10	10.21c	haoməm dūraoṣ̌əm yazamaide	Pet
+Y10	10.21d	vīspe haoma yazamaide	Pet
+Y10	10.21e	zaraϑuštrahe spitāmahe iδa aṣ̌aonō aṣ̌īmca frauuaṣ̌īmca yazamaide	Pet
+Y10	10.21f	yeŋ́hē hātąm āat̰ yesnē paitī …	Pet
+Y11	11.1a	ϑrāiiō haiϑīm aṣ̌auuanō	Pet
+Y11	11.1b	āfriuuacaŋhō zauuaiṇti	Pet
+Y11	11.1c	gāušca aspasca haomasca	Pet
+Y11	11.1d	gāuš zaotārəm zauuaiti	Pet
+Y11	11.1e	uta buiiā̊ afrazaiṇtiš	Pet
+Y11	11.1f	uta də̄uš.srauuā̊ hacimnō	Pet
+Y11	11.1g	yō mąm xᵛāstąm nōit̰ baxṣ̌ahe	Pet
+Y11	11.1h	āat̰ mąm tūm fṣ̌aonaiiehe	Pet
+Y11	11.1i	nāiriiā̊ vā puϑrahe vā	Pet
+Y11	11.1j	haoiiā̊ vā marṣ̌uiiā̊	Pet
+Y11	11.2a	aspō bāṣ̌ārəm zauuaiti	Pet
+Y11	11.2b	mā buiiā̊ auruuatąm yūxta	Pet
+Y11	11.2c	mā auruuatąm aiβiṣ̌asta	Pet
+Y11	11.2d	mā auruuatąm niϑaxta	Pet
+Y11	11.2e	yō mąm zāuuarə nōit̰ jaiδiiehi	Pet
+Y11	11.2f	pourumaiti haṇjamaine	Pet
+Y11	11.2g	pouru.naraiiā̊ karṣ̌uiiā̊	Pet
+Y11	11.3a	haomō xᵛāṣ̌ārəm zauuaiti	Pet
+Y11	11.3b	uta buiiā̊ afrazaiṇtiš	Pet
+Y11	11.3c	uta də̄uš.srauuā̊ hacimnō	Pet
+Y11	11.3d	yō mąm aiβišhutəm dāraiiehi	Pet
+Y11	11.3e	yaϑa tāiiūm pəṣ̌ō.sārəm	Pet
+Y11	11.3f	nauua ahmi pəṣ̌ō.sārō	Pet
+Y11	11.3g	azəm yō haomō aṣ̌auua dūraoṣ̌ō	Pet
+Y11	11.4a	us.mē pita haomāi draonō	Pet
+Y11	11.4b	frə̄rənaot̰ ahurō mazdā̊	Pet
+Y11	11.4c	aṣ̌auua haŋuharəne	Pet
+Y11	11.4d	mat̰.hizuuō hōiiūmca dōiϑrəm	Pet
+Y11	11.5a	yō mąm tat̰ draonō zināt̰ vā	Pet
+Y11	11.5b	trəfiiāt̰ vā	Pet
+Y11	11.5c	apa vā yāsāiti	Pet
+Y11	11.5d	yat̰ mē daϑat̰ ahurō mazdā̊	Pet
+Y11	11.5e	aṣ̌auua haŋuharəne	Pet
+Y11	11.5f	mat̰.hizuuō hōiiūmca dōiϑrəm	Pet
+Y11	11.6a	nōit̰ ahmi nmāne zānāite	Pet
+Y11	11.6b	āϑrauua naēδa raϑaēštā̊	Pet
+Y11	11.6c	naēδa vāstriiō fṣ̌uiiąs	Pet
+Y11	11.6d	āat̰ ahmi nmāne zaiiā̊ṇte	Pet
+Y11	11.6e	dahakāca mūrakāca	Pet
+Y11	11.6f	pouru.sarəδa varṣ̌nāca	Pet
+Y11	11.7a	ϑβāṣ̌əm ā gə̄uš frāϑβərəsō	Pet
+Y11	11.7b	taṇcištāi haomāi draonō	Pet
+Y11	11.7c	mā.ϑβā haomō baṇdaiiāt̰	Pet
+Y11	11.7d	yaϑa mairīm baṇdaiiat̰	Pet
+Y11	11.7e	yim tūirīm fraŋrasiiānəm	Pet
+Y11	11.7f	maδəme ϑriṣ̌uue aiŋ́hā̊ zəmō	Pet
+Y11	11.7g	pairišxᵛaxtəm aiiaŋhahe	Pet
+Y11	11.8a	āat̰ aoxta zaraϑuštrō	Pet
+Y11	11.8b	nəmō haomāi mazdaδātāi	Pet
+Y11	11.8c	vaŋhuš haomō mazdaδātō	Pet
+Y11	11.8d	nəmō haomāi	Pet
+Y11	11.9a	yō nō aēuuō	Pet
+Y11	11.9b	at̰ tē uiiē ϑrāiiōidiiāi	Pet
+Y11	11.9c	tūrahe maṇdāidiiāi xṣ̌uuīdəm	Pet
+Y11	11.9d	haptāždiiāi nauua dasme	Pet
+Y11	11.9e	yōi və̄ yaēϑma	Pet
+Y11	11.10a	pairi.tē haoma aṣ̌āum	Pet
+Y11	11.10b	aṣ̌auuāzō daδąmi imąm tanūm	Pet
+Y11	11.10c	yā mē vaēnaite huraoδa	Pet
+Y11	11.10d	ϑβaxṣ̌āi haomāi maδāi	Pet
+Y11	11.10e	hauuaŋuhāi aṣ̌auuastāi	Pet
+Y11	11.10f	pairi.mē tūmcit̰ daiiā̊	Pet
+Y11	11.10g	haoma aṣ̌auua dūraoṣ̌a	Pet
+Y11	11.10h	vahištəm ahūm aṣ̌aonąm	Pet
+Y11	11.10i	raocaŋhəm vīspō.xᵛāϑrəm	Pet
+Y11	11.11a	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y11	11.11b	aṣ̌əm vohū … (2 + 2 + 2)	Pet
+Y11	11.11c	aṣ̌əm vohū vahištəm astī … (4)	Pet
+Y11	11.12a	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā … (2)	Pet
+Y11	11.12b	vasasca tū ahura.mazda uštāca xṣ̌aēṣ̌a hauuanąm dāmanąm	Pet
+Y11	11.12c	vasō āpō	Pet
+Y11	11.12d	vasō uruuarā̊	Pet
+Y11	11.12e	vasō vīspa vohū aṣ̌aciϑra	Pet
+Y11	11.12f	xṣ̌aiiamnəm aṣ̌auuanəm dāiiata	Pet
+Y11	11.12g	axṣ̌aiiamnəm druuaṇtəm	Pet
+Y11	11.13a	vasō.xṣ̌aϑrō hiiāt̰ aṣ̌auua	Pet
+Y11	11.13b	auuasō.xṣ̌aϑrō hiiāt̰ druuā̊	Pet
+Y11	11.13c	gatō hamistō nižbərətō	Pet
+Y11	11.13d	haca spəṇtahe mainiiə̄uš dāmabiiō	Pet
+Y11	11.13e	varatō auuasō.xṣ̌aϑrō	Pet
+Y11	11.14a	haxṣ̌aiia azəmcit̰ yō zaraϑuštrō fratəmą	Pet
+Y11	11.14b	nmānanąmca vīsąmca zaṇtunąmca dax́iiunąmca	Pet
+Y11	11.14c	aiŋ́hā̊ daēnaiiā̊ anumataiiaēca anuxtaiiaēca anuuarštaiiaēca	Pet
+Y11	11.14d	yā āhūiriš zaraϑuštriš	Pet
+Y11	11.15a	rauuasca xᵛāϑrəmca āfrīnāmi vīspaiiā̊ aṣ̌aonō stōiš	Pet
+Y11	11.15b	ązasca dužāϑrəmca āfrīnāmi vīspaiiā̊ druuatō stōiš	Pet
+Y11	11.16a	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y11	11.16b	frauuarāne mazdaiiasnō zaraϑuštriš vīdaēuuō ahura.t̰kaēṣ̌ō	Pet
+Y11	11.16c	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y11	11.16d	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y11	11.16e	sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y11	11.16f	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y11	11.16g	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca	Pet
+Y11	11.16h	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y11	11.16i	yaϑā ahū vairiiō	Pet
+Y11	11.16j	zaotā frā.mē mrūtē	Pet
+Y11	11.16k	yaϑā ahū vairiiō	Pet
+Y11	11.16l	yō zaotā frā.mē mrūtē	Pet
+Y11	11.16m	aϑā ratuš aṣ̌āt̰cīt̰ haca	Pet
+Y11	11.16n	frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y11	11.17a	frastuiiē humatōibiiascā hūxtōibiiascā huuarštōibiiascā	Pet
+Y11	11.17b	mąϑβōibiiascā vaxəδβōibiiascā varštuuōibiiascā	Pet
+Y11	11.17c	aibigairiiā daiϑē vīspā humatācā hūxtācā huuarštācā	Pet
+Y11	11.17d	paitiriciiā daiϑē vīspā dušmatācā dužūxtācā dužuuarštācā	Pet
+Y11	11.18a	fərā və̄ rāhī aməṣ̌ā spəṇtā yasnəmcā vahməmcā	Pet
+Y11	11.18b	fərā manaŋhā	Pet
+Y11	11.18c	fərā vacaŋhā	Pet
+Y11	11.18d	fərā š́iiaoϑanā	Pet
+Y11	11.18e	fərā aŋhuiiā	Pet
+Y11	11.18f	fərā tanuuascīt̰ xᵛax́iiā̊ uštanəm	Pet
+Y11	11.19a	staomī aṣ̌əm	Pet
+Y11	11.19b	aṣ̌əm vohū vahištəm astī	Pet
+Y11	11.19c	uštā astī uštā ahmāi	Pet
+Y11	11.19d	hiiat̰ aṣ̌āi vahištāi aṣ̌əm (3)	Pet
+Y12	12.1a	nāismī daēuuō	Pet
+Y12	12.1b	frauuarānē mazdaiiasnō zaraϑuštriš vīdaēuuō ahura.t̰kaēṣ̌ō	Pet
+Y12	12.1c	staotā aməṣ̌anąm spəṇtanąm	Pet
+Y12	12.1d	yaštā aməṣ̌anąm spəṇtanąm	Pet
+Y12	12.1e	ahurāi mazdāi vaŋhauuē vohumaitē vīspā vohū cinahmī	Pet
+Y12	12.1f	aṣ̌āunē raēuuaitē xᵛarənaŋuhaitē	Pet
+Y12	12.1g	yā.zī cīcā vahištā	Pet
+Y12	12.1h	yeŋ́hē gāuš	Pet
+Y12	12.1i	yeŋ́hē aṣ̌əm	Pet
+Y12	12.1j	yeŋ́hē raocā̊	Pet
+Y12	12.1k	yeŋ́hē raocə̄bīš rōiϑβən xᵛāϑrā	Pet
+Y12	12.2a	spəṇtąm ārmaitīm vaŋuhīm vərənē	Pet
+Y12	12.2b	hā.mōi astū	Pet
+Y12	12.2c	us gə̄uš stuiiē tāiiāat̰cā hazaŋhat̰cā	Pet
+Y12	12.2d	us mazdaiiasnanąm vīsąm ziiānaiiaēcā vīuuāpat̰cā	Pet
+Y12	12.3a	fərā maniiaēibiiō rā̊ŋhē vasə̄.yāitīm vasə̄.ṣ̌əitīm	Pet
+Y12	12.3b	yāiš upairī āiia.zəmā gaobīš š́iieṇtī	Pet
+Y12	12.3c	nəmaŋhā aṣ̌āi uzdātā̊ paitī auuat̰ stuiiē	Pet
+Y12	12.3d	nōit̰ ahmāt̰ āziiā̊nīm	Pet
+Y12	12.3e	nōit̰ vīuuāpəm xštā	Pet
+Y12	12.3f	māzdaiiasnīš aoi vīsō	Pet
+Y12	12.3g	nōit̰ astō	Pet
+Y12	12.3h	nōit̰ uštānahē cinmānī	Pet
+Y12	12.4a	vī daēuuāiš aγāiš auuaŋhūš anarətāiš akō.dābīš sarəm mruiiē	Pet
+Y12	12.4b	hātąm draojištāiš	Pet
+Y12	12.4c	hātąm paoṣ̌ištāiš	Pet
+Y12	12.4d	hātąm auuaŋhutəmāiš	Pet
+Y12	12.4e	vī daēuuāiš vī daēuuauuat̰bīš	Pet
+Y12	12.4f	vī yātuš vī yātumat̰bīš	Pet
+Y12	12.4g	vī kahiiācīt̰ hātąm ātarāiš	Pet
+Y12	12.4h	vī manə̄bīš vī vacə̄bīš	Pet
+Y12	12.4i	vī š́iiaoϑanāiš vī ciϑrāiš	Pet
+Y12	12.4j	vī zī anā sarəm mruiiē	Pet
+Y12	12.4k	yaϑanā drəguuātā rąxṣ̌aiiaṇtā	Pet
+Y12	12.5a	aϑā aϑā cōit̰ ahurō mazdā̊ zaraϑuštrəm aδaxṣ̌aiiaētā	Pet
+Y12	12.5b	vīspaēṣ̌ū fəraṣ̌naēṣ̌ū	Pet
+Y12	12.5c	vīspaēṣ̌ū haṇjamanaēṣ̌ū	Pet
+Y12	12.5d	yāiš apərəsaētəm mazdā̊scā zaraϑuštrascā	Pet
+Y12	12.6a	aϑā aϑā cōit̰ zaraϑuštrō daēuuāiš sarəm viiāmruuītā	Pet
+Y12	12.6b	vīspaēṣ̌ū fəraṣ̌naēṣ̌ū	Pet
+Y12	12.6c	vīspaēṣ̌ū haṇjamanaēṣ̌ū	Pet
+Y12	12.6d	yāiš apərəsaētəm mazdā̊scā zaraϑuštrascā	Pet
+Y12	12.6e	aϑā azə̄mcīt̰ yō mazdaiiasnō zaraϑuštriš	Pet
+Y12	12.6f	daēuuāiš sarəm vīmruiiē	Pet
+Y12	12.6g	yaϑā anāiš viiāmruuītā	Pet
+Y12	12.6h	yə̄ aṣ̌auuā zaraϑuštrō	Pet
+Y12	12.7a	yā.varanā āpō	Pet
+Y12	12.7b	yā.varanā uruuarā̊	Pet
+Y12	12.7c	yā.varanā gāuš hudā̊	Pet
+Y12	12.7d	yāuuaranō ahurō mazdā̊	Pet
+Y12	12.7e	yə̄ gąm dadā	Pet
+Y12	12.7f	yə̄ narəm aṣ̌auuanəm	Pet
+Y12	12.7g	yāuuaranō as zaraϑuštrō	Pet
+Y12	12.7h	yāuuaranō dauuā vīštāspō	Pet
+Y12	12.7i	yāuuaranā fəraṣ̌aoštrā jāmāspā	Pet
+Y12	12.7j	yāuuaranō kascīt̰ saoš́iiaṇtąm haiϑiiāuuarəząm aṣ̌āunąm	Pet
+Y12	12.7k	tā varənācā t̰kaēṣ̌ācā mazdaiiasnō ahmī	Pet
+Y12	12.8a	mazdaiiasnō zaraϑuštriš frauuarānē āstūtascā frauuarətascā	Pet
+Y12	12.8b	āstuiiē humatəm manō	Pet
+Y12	12.8c	āstuiiē hūxtəm vacō	Pet
+Y12	12.8d	āstuiiē huuarštəm š́iiaoϑanəm	Pet
+Y12	12.9a	āstuiiē daēnąm māzdaiiasnīm	Pet
+Y12	12.9b	fraspāiiaoxəδrąm niδāsnaiϑiṣ̌əm	Pet
+Y12	12.9c	xᵛaētuuadaϑąm aṣ̌aonīm	Pet
+Y12	12.9d	yā hāitinąmcā būš́iieiṇtinąmcā mazištācā vahištācā sraēštācā	Pet
+Y12	12.9e	yā āhūiriš zaraϑuštriš	Pet
+Y12	12.9f	ahurāi mazdāi vīspā vohū cinahmī	Pet
+Y12	12.9g	aēṣ̌ā astī daēnaiiā̊ māzdaiiasnōiš āstūitiš	Pet
+Y13	13.1a	ahurəm mazdąm āmruiiē nmānahē nmānō.patōiš ratūm ā vīsō vīspatōiš ratūm	Pet
+Y13	13.1b	ā zaṇtə̄uš zaṇtupatōiš ratūm ā daiŋ́hə̄uš daiŋ́hupatōiš ratūm	Pet
+Y13	13.1c	ā γə̄nąnąm ratūm āmruiiē daēnąm māzdaiiesnīm aṣ̌īm vaŋuhīm parə̄ṇdīm	Pet
+Y13	13.1d	yąmcā bipaitištanąm aṣ̌aonīm imąmcā ząm yā.nā̊ baraitī	Pet
+Y13	13.2a	friiehē vāzištahē astōiš ratūm āmruiiē ātrə̄m ahurahe mazdā̊	Pet
+Y13	13.2b	aṣ̌əϑβōzgatəmą gauuāstriiāuuarštəmą narąm aṣ̌āunąm	Pet
+Y13	13.2c	vāstriiehē fṣ̌uiiaṇtō ratūm āmruiiē hastəmą aṣ̌ahe amą	Pet
+Y13	13.2d	raϑaēštā̊ ratūm āmruiiē	Pet
+Y13	13.3a	mazištāiš vaēdiiāiš daēnaiiā̊ mazdaiiasnōiš aϑaurunō ratūm āmruiiē	Pet
+Y13	13.3b	caṣ̌ānąscā aēṣ̌ąmcīt̰ ratūš āmruiiē ratūš āstāiiā aməṣ̌ąscā spəṇtą saoš́iiaṇtascā	Pet
+Y13	13.3c	dąhištą aršuuacastəmą aiβiiāmatəmą ašxrāxᵛanutəmą	Pet
+Y13	13.3d	mazištą amą āmruiiē daēnaiiā̊ māzdaiiasnōiš aϑaurunąscā raϑaēštā̊scā vāstriiąscā fṣ̌uiiaṇtō	Pet
+Y13	13.4a	pairī və̄ aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō daδąmi tanuuascīt̰ xᵛax́iiā̊ uštanəm	Pet
+Y13	13.4b	pairī vīspā̊ hujītaiiō	Pet
+Y13	13.4c	iϑā mainiiū mamanāitē iϑā vaocātarə̄ iϑā vāuuərəzātarə̄	Pet
+Y13	13.5a	āat̰ yaϑā tū.ī ahura.mazdā	Pet
+Y13	13.5b	mə̄ṇghācā vaocascā dā̊scā varəšcā	Pet
+Y13	13.5c	yā vohū aϑā tōi dadəmahī aϑā cīṣ̌mahī	Pet
+Y13	13.5d	aϑā ϑβā āiš yazamaide	Pet
+Y13	13.5e	aϑā nəmax́iiāmahī aϑā iṣ̌ūidiiāmahī ϑβā mazdā ahurā (2)	Pet
+Y13	13.6a	vaŋhə̄uš xᵛaētə̄uš xᵛaētātā vaŋhə̄uš aṣ̌ahiiā ϑβā pairijasāmaidē vaŋhuiiā̊ fsəratuuō	Pet
+Y13	13.6b	vaŋhuiiā̊ ārmatōiš	Pet
+Y13	13.7a	gə̄ušcā hudā̊ŋhō gaiiex́iiācā maraϑnō aṣ̌aonō frauuaṣ̌īm yazamaide	Pet
+Y13	13.7b	zaraϑuštrahe spitāmahe iδa aṣ̌aonō aṣ̌īmca frauuaṣ̌īmca yazamaide	Pet
+Y13	13.7c	yeŋ́hē hātąm āat̰ yesnē paiti …	Pet
+Y13	13.7d	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā … (4)	Pet
+Y13	13.7e	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y13	13.8a	ahunəm vairīm yazamaide	Pet
+Y13	13.8b	aṣ̌əm vahištəm sraēštəm aməṣ̌əm spəṇtəm yazamaide	Pet
+Y13	13.8c	fraorəitīm hāitīm yazamaide	Pet
+Y13	13.8d	fraorəitīmcā āstaoϑβanəmcā daēnaiiā̊ mazdaiiasnōiš yazamaide	Pet
+Y13	13.8e	yeŋ́hē hātąm āat̰ yesnē paitī …	Pet
+Y14	14.1a	vīsāi və̄ aməṣ̌ā spəṇtā staotā zaotā zbātā yaštā framarətā aibijarətā	Pet
+Y14	14.1b	yūṣ̌mākəm yasnāica vahmāica yat̰ aməṣ̌anąm spəṇtanąm ahmākəm hauuaŋuhāica aṣ̌auuastāica	Pet
+Y14	14.1c	yat̰ saoš́iiaṇtąm aṣ̌aonąm	Pet
+Y14	14.2a	pairī və̄ aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō daδąmi tanuuascīt̰ xᵛax́iiā̊ uštanəm	Pet
+Y14	14.2b	pairī vīspā̊ hujītaiiō	Pet
+Y14	14.3a	ahmiia zaoϑre barəsmanaēca vīspe aṣ̌auuanō yazata āiiese yešti	Pet
+Y14	14.3b	vīspe aṣ̌ahe ratauuō āiiese yešti hāuuanīm paiti ratūm	Pet
+Y14	14.3c	sāuuaŋhaēm vīsīmca paiti ratūm ratauuō vīspe mazišta paiti ratūm	Pet
+Y14	14.4a	frauuarāne mazdaiiasnō zaraϑuštriš vīdaēuuō ahura.t̰kaēṣ̌ō	Pet
+Y14	14.4b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y14	14.4c	sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y14	14.4d	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y14	14.5a	yaϑā ahū vairiiō zaotā frā.mē mrūtē	Pet
+Y14	14.5b	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y14	14.5c	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y15	15.1a	sastica vaṇtāca rafnaŋhāca aməṣ̌ə̄ spəṇtə̄ vaŋhūš srīrāiš nāmąn āzbaiia	Pet
+Y15	15.1b	frāiieze bərəja vaŋhə̄uš aṣ̌ahe bərəja daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y15	15.2a	yeŋ́hē mē aṣ̌āt̰ hacā vahištəm yesnē paitī vaēdā mazdā̊ ahurō	Pet
+Y15	15.2b	yōi ā̊ŋharəcā həṇticā tą yazāi xᵛāiš nāmə̄nīš pairicā jasāi vaṇtā	Pet
+Y15	15.2c	vohū xṣ̌aϑrəm vairīm bāgəm aibībairištəm	Pet
+Y15	15.3a	səraoṣ̌ō iδā astū ahurahe mazdā̊ yasnāi səuuīštahe aṣ̌aonō	Pet
+Y15	15.3b	yə̄.nā̊ ištō hiiat̰ paouruuīm tat̰ ustəməmcīt̰	Pet
+Y15	15.3c	auuaϑāt̰ iδā səraoṣ̌ō astū ahurahe mazdā̊ yasnāi səuuīštahe aṣ̌aonō	Pet
+Y15	15.3d	yə̄.nā̊ ištō	Pet
+Y15	15.4a	yaϑā ahū vairiiō ātərəuuaxṣ̌ō frā.mē mrūtē	Pet
+Y15	15.4b	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y16	16.1a	ahurəm mazdąm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y16	16.1b	huδā̊ŋhəm mazištəm yazatəm yim səuuištəm frādat̰.gaēϑəm dātārəm vohunąm dāmanąm	Pet
+Y16	16.1c	ābiiō rātābiiō zaoϑrābiiō aršuxδaēibiiasca vāγžibiiō vīspəmca aṣ̌auuanəm mainiiaom yazatəm yazamaide	Pet
+Y16	16.2a	zaraϑuštrəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y16	16.2b	ābiiō rātābiiō zaoϑrābiiō aršuxδaēibiiasca vāγžibiiō vīspəmca aṣ̌auuanəm gaēϑīm yazatəm yazamaide	Pet
+Y16	16.2c	zaraϑuštrahe aṣ̌aonō frauuaṣ̌īm yazamaide	Pet
+Y16	16.2d	zaraϑuštrahe srauuā̊ yazamaide	Pet
+Y16	16.2e	zaraϑuštrahe daēnąm yazamaide	Pet
+Y16	16.2f	zaraϑuštrahe varənəmca t̰kaēṣ̌əmca yazamaide	Pet
+Y16	16.3a	aŋhuiiaoš aṣ̌acinaŋhō pauruuā̊ dātā̊ dāmąn aṣ̌aonīš	Pet
+Y16	16.3b	daϑuṣ̌ō ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō yazamaide	Pet
+Y16	16.3c	vohu manō yazamaide	Pet
+Y16	16.3d	aṣ̌əm vahištəm yazamaide	Pet
+Y16	16.3e	xṣ̌aϑrəm vairīm yazamaide	Pet
+Y16	16.3f	spəṇtąm vaŋuhīm ārmaitīm yazamaide	Pet
+Y16	16.3g	hauruuatātəm yazamaide	Pet
+Y16	16.3h	amərətatātəm yazamaide	Pet
+Y16	16.4a	daδuuā̊ŋhəm ahurəm mazdąm yazamaide	Pet
+Y16	16.4b	ātrəm ahurahe mazdā̊ puϑrəm yazamaide	Pet
+Y16	16.4c	āpō vaŋuhīš mazdaδātā̊ aṣ̌aonīš yazamaide	Pet
+Y16	16.4d	huuarəxṣ̌aētəm auruuat̰.aspəm yazamaide	Pet
+Y16	16.4e	mā̊ŋhəm gaociϑrəm yazamaide	Pet
+Y16	16.4f	tištrīm stārəm raēuuaṇtəm xᵛarənaŋuhaṇtəm yazamaide	Pet
+Y16	16.4g	gə̄uš huδā̊ŋhō uruuānəm yazamaide	Pet
+Y16	16.5a	daδuuā̊ŋhəm ahurəm mazdąm yazamaide	Pet
+Y16	16.5b	miϑrəm vouru.gaoiiaoitīm yazamaide	Pet
+Y16	16.5c	sraoṣ̌əm aṣ̌īm yazamaide	Pet
+Y16	16.5d	raṣ̌nūm razištəm yazamaide	Pet
+Y16	16.5e	aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y16	16.5f	vərəϑraγnəm ahuraδātəm yazamaide	Pet
+Y16	16.5g	rāma xᵛāstrəm yazamaide	Pet
+Y16	16.5h	vātəm spəṇtəm huδā̊ŋhəm yazamaide	Pet
+Y16	16.6a	daδuuā̊ŋhəm ahurəm mazdąm yazamaide	Pet
+Y16	16.6b	daēnąm vaŋuhīm māzdaiiasnīm yazamaide	Pet
+Y16	16.6c	aṣ̌īm vaŋuhīm yazamaide	Pet
+Y16	16.6d	arštātəm yazamaide	Pet
+Y16	16.6e	asmanəm yazamaide	Pet
+Y16	16.6f	ząm huδā̊ŋhəm yazamaide	Pet
+Y16	16.6g	mąϑrəm spəṇtəm yazamaide	Pet
+Y16	16.6h	anaγra raocā̊ xᵛaδātā̊ yazamaide	Pet
+Y16	16.7a	xᵛanuuaitīš aṣ̌ahe vərəzō yazamaide	Pet
+Y16	16.7b	yāhu iristanąm uruuąnō ṣ̌āiieṇti yā̊ aṣ̌āunąm frauuaṣ̌aiiō	Pet
+Y16	16.7c	vahištəm ahūm aṣ̌aonąm yazamaide	Pet
+Y16	16.7d	raocaŋhəm vīspō.xᵛāϑrəm	Pet
+Y16	16.8a	xṣ̌uuīδa āzūiti yazamaide tacat̰.āpa uxṣ̌iiat̰.uruuara āzōiš daēuuō.dātahe hamōistri auuaiŋ́hā̊ mūš	Pet
+Y16	16.8b	auuaiŋ́hā̊ pairikaiiāi paitištātaiiaēca paitiscaptaiiaēca paititarətaiiaēca paitiiaogət̰.t̰baēṣ̌ahiiāica aṣ̌əmaoγaheca anaṣ̌aonō sāstraheca pouru.mahrkahe	Pet
+Y16	16.9a	yazamaide vīspā̊ āpō	Pet
+Y16	16.9b	yazamaide vīspā̊ uruuarā̊	Pet
+Y16	16.9c	yazamaide vīspā̊ vaŋhauuō	Pet
+Y16	16.9d	yazamaide vīspā̊ vaŋuhīš	Pet
+Y16	16.9e	yazamaide vīspā̊ mainiiauuaca yazata gaēϑiiāica yōi vaŋhuδā̊ŋhō aṣ̌auuanō	Pet
+Y16	16.10a	yazamaide ϑβąm maēϑanəm yąm ārmaitīm spəṇtąm	Pet
+Y16	16.10b	yazamaide ϑβąm maēϑanahe paiti aṣ̌āum ahura mazda druuafṣ̌aoš druuō.vīrahe druua.aṣ̌aciϑrahe	Pet
+Y16	16.10c	yahmi zī kācit̰ tanunąm drājištəm hāme maēϑaine miϑnāt̰ at̰ hama	Pet
+Y16	16.10d	at̰ zaiiene	Pet
+Y17	17.1a	ahurəm mazdąm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.1b	aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō yazamaide	Pet
+Y17	17.2a	asniia aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y17	17.2b	hāuuanīm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.2c	sāuuaŋhaēm vīsīmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.2d	miϑrəm vouru.gaoiiaoitīm hazaŋra.gaoṣ̌əm baēuuarə.caṣ̌manəm aoxtō.nāmanəm yazatəm yazamaide	Pet
+Y17	17.2e	rāma xᵛāstrəm yazamaide	Pet
+Y17	17.3a	rapiϑβinəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.3b	frādat̰.fṣ̌āum zaṇtuməmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.3c	aṣ̌əm vahištəm ātrəmca ahurahe mazdā̊ puϑrəm yazamaide	Pet
+Y17	17.4a	uzaiieirinəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.4b	frādat̰.vīrəm dāx́iiuməmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.4c	bərəzaṇtəm ahurəm xṣ̌aϑrīm xṣ̌aētəm apąm napātəm auruuat̰.aspəm yazamaide	Pet
+Y17	17.4d	apəmca mazdaδātąm aṣ̌aonīm yazamaide	Pet
+Y17	17.5a	aiβisrūϑriməm aibigāim aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.5b	frādat̰.vīspąm.hujiiāitīm zaraϑuštrōtəməmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.5c	aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y17	17.5d	γnā̊sca vīrō.vąϑβā̊ yazamaide	Pet
+Y17	17.5e	yāiriiąmca huṣ̌itīm yazamaide	Pet
+Y17	17.5f	aməmca hutaštəm huraoδəm yazamaide	Pet
+Y17	17.5g	vərəϑraγnəmca ahuraδātəm yazamaide	Pet
+Y17	17.5h	vanaiṇtīmca uparatātəm yazamaide	Pet
+Y17	17.6a	uṣ̌ahinəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.6b	bərəjīm nmānīmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.6c	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm frādat̰.gaēϑəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.6d	raṣ̌nūm razištəm yazamaide	Pet
+Y17	17.6e	arštātəmca frādat̰.gaēϑąm varədat̰.gaēϑąm yazamaide	Pet
+Y17	17.7a	māhiia aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y17	17.7b	aṇtarəmā̊ŋhəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.7c	pərənō.mā̊ŋhəm vīṣ̌aptaϑəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.8a	yāiriia aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y17	17.8b	maiδiiōizarəmaēm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.8c	maiδiiōiṣ̌əməm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.8d	paitišhahīm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.8e	aiiāϑriməm fraouruuaēštriməm varṣ̌niharštəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.8f	maiδiiāirīm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.8g	hamaspaϑmaēdaēm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.8h	sarəδa aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y17	17.9a	vīspe aṣ̌ahe ratauuō yazamaide	Pet
+Y17	17.9b	yōi həṇti aṣ̌ahe ratauuō ϑraiiasca ϑrisąsca nazdišta pairišhāuuanaiiō	Pet
+Y17	17.9c	yōi həṇti aṣ̌ahe yat̰ vahištahe mazdō.frasāsta zaraϑuštrō.fraoxta	Pet
+Y17	17.10a	ahura miϑra bərəzaṇta aiϑiiajaŋha aṣ̌auuana yazamaide	Pet
+Y17	17.10b	strə̄ušca mā̊ŋhəmca huuarəca uruuarāhu paiti barəsmaniiāhu	Pet
+Y17	17.10c	miϑrəm vīspanąm dax́iiunąm daiŋ́hupaitīm yazamaide	Pet
+Y17	17.10d	(rōz) ahurəm mazdąm raēuuaṇtəm xᵛarənaŋuhaṇtəm yazamaide	Pet
+Y17	17.10e	(māh) aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y17	17.11a	ϑβąm ātrəm ahurahe mazdā̊ puϑrəm yazamaide	Pet
+Y17	17.11b	ātrəm bərəzisauuaŋhəm yazamaide	Pet
+Y17	17.11c	ātrəm vohu.friiānəm yazamaide	Pet
+Y17	17.11d	ātrəm uruuāzištəm yazamaide	Pet
+Y17	17.11e	ātrəm vāzištəm yazamaide	Pet
+Y17	17.11f	ātrəm spə̄ništəm yazamaide	Pet
+Y17	17.11g	xṣ̌aϑrəm nafəδrəm nairiiō.saŋhəm yazatəm yazamaide	Pet
+Y17	17.11h	ātrəm vīspanąm nmānanąm nmānō.paitīm mazdaδātəm	Pet
+Y17	17.11i	ahurahe mazdā̊ puϑrəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y17	17.11j	mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y17	17.12a	āpō vaŋuhīš vahištā̊ mazdaδātā̊ aṣ̌aonīš yazamaide	Pet
+Y17	17.12b	vīspā̊ āpō mazdaδātā̊ aṣ̌aonīš yazamaide	Pet
+Y17	17.12c	vīspā̊ uruuarā̊ mazdaδātā̊ aṣ̌aonīš yazamaide	Pet
+Y17	17.13a	mąϑrəm spəṇtəm ašxᵛarənaŋhəm yazamaide	Pet
+Y17	17.13b	dātəm vīdōiiūm yazamaide	Pet
+Y17	17.13c	dātəm zaraϑuštri yazamaide	Pet
+Y17	17.13d	darəγąm upaiianąm yazamaide	Pet
+Y17	17.13e	daēnąm vaŋuhīm māzdaiiasnīm yazamaide	Pet
+Y17	17.14a	gairīm uṣ̌idarənəm mazdaδātəm aṣ̌axᵛāϑrəm yazatəm yazamaide	Pet
+Y17	17.14b	vīspā̊ garaiiō aṣ̌axᵛāϑrā̊ pouru.xᵛāϑrā̊ mazdaδāta aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y17	17.14c	uγrəm kauuaēm xᵛarənō mazdaδātəm yazamaide	Pet
+Y17	17.14d	uγrəm axᵛarətəm xᵛarənō mazdaδātəm yazamaide	Pet
+Y17	17.14e	aṣ̌īm vaŋuhīm yazamaide	Pet
+Y17	17.14f	xṣ̌ōiϑnīm bərəzaitīm amauuaitīm huraoδąm xᵛāparąm xᵛarənō mazdaδātəm yazamaide	Pet
+Y17	17.14g	sauuō mazdaδātəm yazamaide	Pet
+Y17	17.15a	dahmąm vaŋuhīm āfritīm yazamaide	Pet
+Y17	17.15b	dahməmca narəm aṣ̌auuanəm yazamaide	Pet
+Y17	17.15c	uγrəm taxməm dāmōiš upamanəm yazatəm yazamaide	Pet
+Y17	17.16a	imā̊ apasca zəmasca uruuarā̊sca yazamaide	Pet
+Y17	17.16b	imā̊ asā̊sca ṣ̌ōiϑrā̊sca gaoiiaoitīšca maēϑaniiā̊sca auuō.xᵛarənā̊sca yazamaide	Pet
+Y17	17.16c	iməmca ṣ̌ōiϑrahe paitīm yazamaide	Pet
+Y17	17.16d	yim ahurəm mazdąm	Pet
+Y17	17.17a	ratauuō vīspe mazišta yazamaide	Pet
+Y17	17.17b	aiiara asniia māhiia yāiriia sarəδa	Pet
+Y17	17.18a	aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō staomi zbaiiemi ufiiemi	Pet
+Y17	17.18b	yazamaide nmāniiā̊ vīsiiā̊ zaṇtumā̊ dāx́iiumā̊ zaraϑuštrōtəmā̊	Pet
+Y17	17.19a	vīspe aṣ̌auuanō yazata yazamaide	Pet
+Y17	17.19b	vīspe aṣ̌ahe ratauuō yazamaide	Pet
+Y17	17.19c	hāuuanīm paiti ratūm sāuuaŋhaēm vīsīmca paiti ratūm	Pet
+Y17	17.19d	ratauuō vīspe mazišta paiti ratūm	Pet
+Y17	17.19e	yeŋ́hē hātąm āat̰ yesnē paitī …	Pet
+Y18	18.1a	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y18	18.1b	dāidī mōi yə̄ gąm taṣ̌ō apascā uruuarā̊scā	Pet
+Y18	18.1c	amərətātā hauruuātā spə̄ništā mainiiū mazdā təuuīṣ̌ī utaiiūitī manaŋhā vohū sə̄ŋhē	Pet
+Y18	18.2a	spəṇtā mainiiū vahištācā manaŋhā	Pet
+Y18	18.2b	hacā aṣ̌āt̰ š́iiaoϑanācā vacaŋhācā	Pet
+Y18	18.2c	ahmāi dąn hauruuātā amərətātā	Pet
+Y18	18.2d	mazdā̊ xṣ̌aϑrā ārmaitī ahurō (2)	Pet
+Y18	18.3a	ahiiā maniiə̄uš spə̄ništahiiā vahištəm	Pet
+Y18	18.3b	hizuuā uxδāiš vaŋhə̄uš ə̄əānū manaŋhō	Pet
+Y18	18.3c	ārmatōiš zastōibiiā š́iiaoϑanā vərəziiat̰	Pet
+Y18	18.3d	ōiiā cistī huuō ptā aṣ̌ahiiā mazdā̊	Pet
+Y18	18.4a	ahiiā maniiə̄uš tuuə̄m ahī tā spəṇtō	Pet
+Y18	18.4b	yə̄ ahmāi gąm rāniiō.skərətīm hə̄m.taṣ̌at̰	Pet
+Y18	18.4c	at̰ hōi vāstrāi rāmā.dā̊ ārmaitīm	Pet
+Y18	18.4d	hiiat̰ hə̄m vohū mazdā hə̄mə.fraštā manaŋhā	Pet
+Y18	18.5a	ahmāt̰ maniiə̄uš rārəš́iieiṇtī drəguuaṇtō	Pet
+Y18	18.5b	mazdā spəṇtāt̰ nōit̰ aϑā aṣ̌āunō	Pet
+Y18	18.5c	kasə̄ušcīt̰ nā aṣ̌āunē kāϑē aŋhat̰	Pet
+Y18	18.5d	isuuācīt̰ hąs paraoš akō drəguuāitē	Pet
+Y18	18.6a	tācā spəṇtā mainiiū mazdā ahurā	Pet
+Y18	18.6b	aṣ̌āunē cōiš yā.zī cīcā vahištā	Pet
+Y18	18.6c	hanarə ϑβahmāt̰ zaoṣ̌āt̰ drəguuā̊ baxṣ̌aitī	Pet
+Y18	18.6d	ahiiā š́iiaoϑanāiš akāt̰ āš́iiąs manaŋhō	Pet
+Y18	18.7a	tā dā̊ spəṇtā mainiiū mazdā ahurā	Pet
+Y18	18.7b	āϑrā vaŋhāu vīdāitīm rānōibiiā	Pet
+Y18	18.7c	ārmatōiš dəbązaŋhā aṣ̌ax́iiācā	Pet
+Y18	18.7d	hā.zī pourūš iṣ̌əṇtō vāurāitē	Pet
+Y18	18.8a	spəṇtā mainiiū vahištācā manaŋhā	Pet
+Y18	18.8b	hacā aṣ̌āt̰ š́iiaoϑanācā vacaŋhācā	Pet
+Y18	18.8c	ahmāi dąn hauruuātā amərətātā	Pet
+Y18	18.8d	mazdā̊ xṣ̌aϑrā ārmaitī ahurō (2)	Pet
+Y18	18.8e	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y18	18.8f	spəṇtā.mainiiūm hāitīm yazamaide	Pet
+Y18	18.8g	yeŋ́hē hātąm āat̰ yesnē paitī …	Pet
+Y18	18.9a	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā … (4)	Pet
+Y18	18.9b	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y18	18.9c	ahunəm vairīm yazamaide	Pet
+Y18	18.9d	aṣ̌əm vahištəm sraēštəm aməṣ̌əm spəṇtəm yazamaide	Pet
+Y18	18.9e	yeŋ́hē hātąm āat̰ yesnē paitī …	Pet
+Y19	19.1a	pərəsat̰ zaraϑuštrō ahurəm mazdąm	Pet
+Y19	19.1b	ahura.mazda mainiiō spə̄ništa dātarə gaēϑanąm astuuaitinąm aṣ̌āum	Pet
+Y19	19.1c	cit̰ auuat̰ vacō ās ahura.mazda yat̰ mē frāuuaocō	Pet
+Y19	19.2a	para asməm para āpəm para ząm para gąm para uruuarąm	Pet
+Y19	19.2b	para ātrəm ahurahe mazdā̊ puϑrəm para narəm aṣ̌auuanəm	Pet
+Y19	19.2c	para daēuuāišca xrafstrāiš maš́iiāišca para vīspəm ahūm astuuaṇtəm	Pet
+Y19	19.2d	para vīspa vohu mazdaδāta aṣ̌aciϑra	Pet
+Y19	19.3a	āat̰ mraot̰ ahurō mazdā̊	Pet
+Y19	19.3b	baγa aēṣ̌a ās ahunahe vairiiehe spitama zaraϑuštra yat̰ tē frāuuaocəm	Pet
+Y19	19.4a	para asməm para āpəm para ząm para gąm para uruuarąm	Pet
+Y19	19.4b	para ātrəm ahurahe mazdā̊ puϑrəm para narəm aṣ̌auuanəm	Pet
+Y19	19.4c	para daēuuāišca xrafstrāiš maš́iiāišca para vīspəm ahūm astuuaṇtəm	Pet
+Y19	19.4d	para vīspa vohu mazdaδāta aṣ̌aciϑra	Pet
+Y19	19.5a	hā.mē baγa ahunahe vairiiehe spitama zaraϑuštra anapiiūxδa anapiṣ̌ūta srāuuaiiamna	Pet
+Y19	19.5b	satəm paiti aniiaēṣ̌ąm raϑβąm gāϑanąm anapiiūxδanąm anapiṣ̌ūtanąm srāuuaiiamnanąm	Pet
+Y19	19.5c	āat̰ aipiiūxδa aipiṣ̌ūta srāuuaiiamna dasa paiti aniiē ratauuō	Pet
+Y19	19.6a	yasca mē aētahmi aŋhuuō yat̰ astuuaiṇti spitama zaraϑuštra	Pet
+Y19	19.6b	baγąm ahunahe vairiiehe marāt̰	Pet
+Y19	19.6c	frā.vā manō drəṇjaiiāt̰	Pet
+Y19	19.6d	frā.vā drəṇjaiiō srāuuaiiāt̰	Pet
+Y19	19.6e	frā.vā srāuuaiiō yazāite ϑrīšcit̰ tarō pərətūmcit̰ hē uruuānəm	Pet
+Y19	19.6f	vahištəm ahūm frapāraiieni azəm yō ahurō mazdā̊ ā vahištāt̰ aŋhaot̰	Pet
+Y19	19.6g	ā vahištāt̰ aṣ̌āt̰ ā vahištaēibiiō raocə̄biiō	Pet
+Y19	19.7a	yasca mē aētahmi aŋhuuō yat̰ astuuaiṇti spitama zaraϑuštra	Pet
+Y19	19.7b	baγąm ahunahe vairiiehe drəṇjaiiō aparaoδaiiete yat̰ vā naēməm	Pet
+Y19	19.7c	yat̰ vā ϑriṣ̌um yat̰ vā caϑruṣ̌um yat̰ vā paŋtaŋhum	Pet
+Y19	19.7d	pairi.dim tanauua azəm yō ahurō mazdā̊ uruuānəm haca vahištāt̰ aŋhaot̰	Pet
+Y19	19.7e	auuauuaitiia bązasca fraϑasca pairi.tanuiia yaϑa īm zā̊	Pet
+Y19	19.7f	astica īm zā̊ auuaiti bązō yauuaiti fraϑascit̰	Pet
+Y19	19.8a	fraca aētat̰ vacō vaoce yat̰ ahumat̰ yat̰ ratumat̰	Pet
+Y19	19.8b	para auuaiŋ́he aṣ̌nō dā̊ŋhōit̰ para āpō para zəmō para uruuaraiiā̊	Pet
+Y19	19.8c	para gə̄uš caϑβarə.paitištānaiiā̊ dā̊ŋhōit̰ para narš aṣ̌aonō bipaitištānahe ząϑāt̰	Pet
+Y19	19.8d	para auuaiŋ́he hū ϑβarštō kəhrpiia ape aməṣ̌anąm spəṇtanąm dāhīm	Pet
+Y19	19.9a	frā.mē spaniiā̊ maniuuā̊ vauuaca vīspąm aṣ̌aonō stīm	Pet
+Y19	19.9b	haitīmca bauuaiṇtīmca būš́iieiṇtīmca š́iiaoϑnō.tāitiia	Pet
+Y19	19.9c	š́iiaoϑənanąm aŋhə̄uš mazdāi	Pet
+Y19	19.10a	aētat̰ca aēṣ̌ąm uxδanąm uxδōtəməm yāiš yauua fraca vaoce fraca mruiiē	Pet
+Y19	19.10b	fraca vaxṣ̌iiete	Pet
+Y19	19.10c	asti zī ana auuauuat̰ uxδata	Pet
+Y19	19.10d	yaϑa yat̰ dit̰ vīspō aŋhuš astuuā̊ āsaxṣ̌at̰	Pet
+Y19	19.10e	saxṣ̌ąs dadrānō nī pairi iriϑiiąstātat̰ haraite	Pet
+Y19	19.11a	aētat̰ca nō vacō frāuuaoce saxṣ̌aēmca hiṣ̌māirīmca yaϑna kahmāicit̰ hātąm	Pet
+Y19	19.11b	aṣ̌āt̰ haca yat̰ vahištāt̰	Pet
+Y19	19.12a	yaϑa frā.iδa āmraot̰ yat̰ dim ahūmca ratūmca ādadat̰	Pet
+Y19	19.12b	iϑa dim para.cinasti yim ahurəm mazdąm manas.paoiriiaēibiiō dāmabiiō	Pet
+Y19	19.12c	yaϑa īm vīspanąm mazištəm cinasti	Pet
+Y19	19.12d	aϑa ahmāi dāmąn cinasti	Pet
+Y19	19.13a	yaϑa mazdā̊ hujītīš vaŋhə̄uš iδa ϑritīm t̰kaēṣ̌əm ādrəṇjaiieiti	Pet
+Y19	19.13b	dazda manaŋhō para īm iδa manaŋhe cinasti yaϑa fradaxštārəm manaŋhe	Pet
+Y19	19.13c	manaŋhō aētauuaitiia īm kāraiieiti š́iiaoϑənanąm iδa ahūm kāraiieiti	Pet
+Y19	19.14a	yat̰ dim dāmabiiō cinasti mazda iϑa təm yat̰ ahmāi dāmąn	Pet
+Y19	19.14b	xṣ̌aϑrəm ahurāi cinasti	Pet
+Y19	19.14c	tat̰ mazda tauua xṣ̌aϑrəm	Pet
+Y19	19.14d	drigubiiō vāstārəm cinasti yaϑa uruuaϑəm spitamāi	Pet
+Y19	19.14e	paṇca t̰kaēṣ̌a vīspəm vacō frauuākəm haurum vacō ahurahe mazdā̊	Pet
+Y19	19.15a	vahištō ahurō mazdā̊ ahunəm vairīm frāmraot̰	Pet
+Y19	19.15b	vahištō hāmō kāraiiat̰	Pet
+Y19	19.15c	hiϑβat̰ akō abauuat̰	Pet
+Y19	19.15d	aṇtarəca druuaṇtəm āmrūta aiia aṇtarə.uxti	Pet
+Y19	19.15e	nōit̰ nā manā̊ nōit̰ saŋha nōit̰ xratauuō naēδa varəna	Pet
+Y19	19.15f	nōit̰ uxδa naēδa š́iiaoϑna nōit̰ daēnā̊ nōit̰ uruuąnō haciṇte	Pet
+Y19	19.16a	aētat̰ca vacō mazdaoxtəm ϑri.afsməm caϑru.pištrəm paṇca.ratu rāiti haṇkərəϑəm	Pet
+Y19	19.16b	kāiš hē afsmąn humatəm hūxtəm huuarštəm	Pet
+Y19	19.17a	kāiš pištrāiš āϑrauua raϑaēštā̊ vāstriiō fṣ̌uiiąs hūitiš	Pet
+Y19	19.17b	vīspaiia irina hacimna naire aṣ̌aone aršmanaŋha aršuuacaŋha aršš́iiaoϑna	Pet
+Y19	19.17c	ratuš mərəta daēnō.sāca	Pet
+Y19	19.17d	yeŋ́he š́iiaoϑnāiš gaēϑā̊ aṣ̌a frādəṇte	Pet
+Y19	19.18a	kaiia ratauuō nmāniiō vīsiiō zaṇtumō dāx́iiumō zaraϑuštrō puxδō	Pet
+Y19	19.18b	ā̊ŋhąm dax́iiunąm yā̊ aniiā̊ rajōit̰ zaraϑuštrōit̰	Pet
+Y19	19.18c	caϑru.ratuš raγa zaraϑuštriš	Pet
+Y19	19.18d	kaiia aiŋ́hā̊ ratauuō nmāniiasca vīsiiasca zaṇtumasca zaraϑuštrō tūiriiō	Pet
+Y19	19.19a	kat̰ humatəm aṣ̌auuanəm manaspaoiriiō	Pet
+Y19	19.19b	kat̰ hūxtəm mąϑrō spəṇtō	Pet
+Y19	19.19c	kat̰ huuarštəm staotāiš aṣ̌a.paoiriiāišca dāmə̄bīš	Pet
+Y19	19.20a	mazdā̊ frāmraot̰	Pet
+Y19	19.20b	cīm frāmraot̰ aṣ̌auuanəm mainiiaomca gaēϑīmca	Pet
+Y19	19.20c	cuuąs frāmraot̰ frauuākəm vahištō xṣ̌aiiamnō cuuaṇtəm aṣ̌auuanəm vahištəmca auuasō.xṣ̌aϑrəmca	Pet
+Y19	19.21a	baγąm ahunahe vairiiehe yazamaide	Pet
+Y19	19.21b	ahunahe vairiiehe yazamaide	Pet
+Y19	19.21c	frasraoϑrəmca framarəϑrəmca fragāϑrəmca frāiiaštīmca	Pet
+Y19	19.21d	yeŋ́hē hātąm āat̰ yesnē paitī …	Pet
+Y20	20.1a	frāmraot̰ ahurō mazdā̊ aṣ̌əm vohū vahištəm astī	Pet
+Y20	20.1b	para ahmāi vohū vahištəm cinasti yaϑa xᵛaētauue xᵛaētātəm	Pet
+Y20	20.1c	vohu vahištəm asti aϑa t̰kaēṣ̌əm kāraiieiti	Pet
+Y20	20.2a	uštā astī uštā ahmāi uštatāitiia vīspəm aṣ̌auuanəm vīspāi aṣ̌aone para.cinasti	Pet
+Y20	20.2b	yaϑa nā stāitiia vīspəm aṣ̌auuanəm vīspāi aṣ̌aone para.cinasti	Pet
+Y20	20.3a	yat̰ aṣ̌āi vahištāi aṣ̌əm para.cinasti vīspəm mąϑrəm vīspəm mąϑrāi	Pet
+Y20	20.3b	yaϑa aṣ̌āi xṣ̌aϑrəm cinasti	Pet
+Y20	20.3c	yaϑaca zbaiieṇte aṣ̌aone aṣ̌əm cinasti	Pet
+Y20	20.3d	yaϑaca xṣ̌māuuōiia aṣ̌əm cinasti yat̰ saoš́iiaṇtaēbiiō	Pet
+Y20	20.3e	ϑrāiiō t̰kaēṣ̌a vīspəm vacō frauuākəm haurum vacō ahurahe mazdā̊	Pet
+Y20	20.4a	mazdā̊ frāmraot̰	Pet
+Y20	20.4b	cīm frāmraot̰ aṣ̌auuanəm mainiiaomca gaēϑīmca	Pet
+Y20	20.4c	cuuąs frāmraot̰ frauuākəm vahištō xṣ̌aiiamnō cuuaṇtəm aṣ̌auuanəm vahištəmca auuasō.xṣ̌aϑrəmca	Pet
+Y20	20.5a	baγąm aṣ̌ahe vahištahe yazamaide	Pet
+Y20	20.5b	aṣ̌ahe vahištahe yazamaide	Pet
+Y20	20.5c	frasraoϑrəmca framarəϑrəmca fragāϑrəmca frāiiaštīmca	Pet
+Y20	20.5d	yeŋ́hē hātąm āat̰ yesnē paitī …	Pet
+Y21	21.1a	yesnīm vacō aṣ̌aonō zaraϑuštrahe	Pet
+Y21	21.1b	yeŋ́hē hātąm āat̰ yesnē paitī	Pet
+Y21	21.1c	yeŋ́he iδa mazdā̊ yasnəm cinasti yaϑa dāta ahurahe	Pet
+Y21	21.1d	hātąm yasnəm cinasti	Pet
+Y21	21.2a	yaϑa haδbīš jījiṣ̌ąm yā̊ŋhąm	Pet
+Y21	21.2b	iδa aṣ̌aoninąm ārmaiti.paoiriianąm yasnəm para.cinasti	Pet
+Y21	21.2c	yaϑa vahməm aməṣ̌aēibiiō	Pet
+Y21	21.2d	ϑrāiiō t̰kaēṣ̌a vīspəm vacō yesnīm	Pet
+Y21	21.2e	cīm aoi yasnō aməṣ̌ə̄ spəṇtə̄ paiti yasnahe	Pet
+Y21	21.3a	āat̰ mraot̰ mazdā̊	Pet
+Y21	21.3b	ušta ahmāi yahmāi ušta kahmāicit̰	Pet
+Y21	21.3c	vasa.xṣ̌aiiąs mazdā̊ dāiiāt̰ ahurō	Pet
+Y21	21.4a	cīm aētaiia paiti.vaca paitiiāmraot̰	Pet
+Y21	21.4b	uštatātəm paitiiāmraot̰	Pet
+Y21	21.4c	uštatāitiiaca vīspəm aṣ̌auuanəm həṇtəmca bauuaṇtəmca būš́iiaṇtəmca vahištəm vahištō paitiiāmraot̰	Pet
+Y21	21.4d	vahištō mazdā̊ paitiiāmraot̰ vahištəm aṣ̌auuanəm vahištāi aṣ̌aone	Pet
+Y21	21.5a	baγąm yeŋ́hē.hātąm hufrāiiaštąm aṣ̌aonīm yazamaide	Pet
+Y21	21.5b	yeŋ́hē hātąm āat̰ yesnē paiti …	Pet
+Y22	22.1a	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y22	22.1b	barəsmana paiti.bərəta haδa.zaoϑra daϑuṣ̌ō ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō aməṣ̌anąm spəṇtanąm	Pet
+Y22	22.1c	iməm haoməm aṣ̌aiia uzdātəm āiiese yešti	Pet
+Y22	22.1d	imąmcā gąm jīuuiiąm aṣ̌aiia uzdātąm āiiese yešti	Pet
+Y22	22.1e	imąmcā uruuarąm haδānaēpatąm aṣ̌aiia uzdātąm āiiese yešti	Pet
+Y22	22.2a	aiβiiō vaŋuhibiiō imā̊ zaoϑrā̊ haomauuaitīš gaomauuaitīš haδānaēpatauuaitīš	Pet
+Y22	22.2b	aṣ̌aiia uzdātā̊ āiiese yešti	Pet
+Y22	22.2c	aiβiiō vaŋuhibiiō apəmca haomiiąm āiiese yešti asmanaca hāuuana āiiese yešti	Pet
+Y22	22.2d	aiiaŋhaēnaca hāuuana āiiese yešti	Pet
+Y22	22.3a	imąmcā uruuarąm barəsmanīm jaγmūṣ̌īmca ratufritīm marəϑrəmca varəzīmca daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y22	22.3b	gāϑanąmca sraoϑrəm jaγmūṣ̌īmca aṣ̌aonō aṣ̌ahe raϑβō ratufritīm	Pet
+Y22	22.3c	imą aēsmąsca baoiδīmca āiiese yešti	Pet
+Y22	22.3d	tauua āϑrō ahurahe mazdā̊ puϑra	Pet
+Y22	22.3e	vīspaca vohu mazdaδāta aṣ̌aciϑra āiiese yešti	Pet
+Y22	22.4a	xṣ̌nūmaine ahurahe mazdā̊ aməṣ̌anąm spəṇtanąm sraoṣ̌ahe aš́iiehe	Pet
+Y22	22.4b	āϑrō ahurahe mazdā̊ raϑβō bərəzatō yō aṣ̌ahe	Pet
+Y22	22.5a	āiiese yešti asniiaēibiiō aṣ̌ahe ratubiiō	Pet
+Y22	22.5b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.5c	āiiese yešti sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.5d	āiiese yešti miϑrahe vouru.gaoiiaotōiš hazaŋrō.gaoṣ̌ahe baēuuarə.caṣ̌manō aoxtō.nāmanō yazatahe rāmanō xᵛāstrahe	Pet
+Y22	22.6a	āiiese yešti rapiϑβināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.6b	āiiese yešti frādat̰.fṣ̌auue zaṇtumāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.6c	āiiese yešti aṣ̌ahe vahištahe āϑrasca ahurahe mazdā̊	Pet
+Y22	22.7a	āiiese yešti uzaiieirināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.7b	āiiese yešti frādat̰.vīrāi dāx́iiumāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.7c	āiiese yešti bərəzatō ahurahe nafəδrō apąm apasca mazdaδātaiiā̊	Pet
+Y22	22.8a	āiiese yešti aiβisrūϑrimāi aibigaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.8b	āiiese yešti frādat̰.vīspąm.hujiiātə̄e zaraϑuštrōtəmāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.8c	āiiese yešti aṣ̌āunąm frauuaṣ̌inąm γənąnąmca vīrō.vąϑβanąm yāiriiaiiā̊sca huṣ̌itōiš	Pet
+Y22	22.8d	amaheca hutāštahe huraoδahe vərəϑraγnaheca ahuraδātahe vanaiṇtiiā̊sca uparatātō	Pet
+Y22	22.9a	āiiese yešti uṣ̌ahināi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.9b	āiiese yešti bərəjiiāi nmāniiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.9c	āiiese yešti sraoṣ̌ahe aš́iiehe aṣ̌iuuatō vərəϑrājanō frādat̰.gaēϑahe raṣ̌naoš razištahe	Pet
+Y22	22.9d	arštātasca frādat̰.gaēϑaiiā̊ varədat̰.gaēϑaiiā̊	Pet
+Y22	22.10a	āiiese yešti māhiiaēibiiō aṣ̌ahe ratubiiō aṇtarəmā̊ŋhāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.10b	āiiese yešti pərənō.mā̊ŋhāi vīṣ̌aptaϑāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.11a	āiiese yešti yāiriiaēibiiō aṣ̌ahe ratubiiō maiδiiōizarəmaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.11b	āiiese yešti maiδiiōiṣ̌əmāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.11c	āiiese yešti paitišhahiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.11d	āiiese yešti aiiāϑrimāi fraouruuaēštrimāi varṣ̌niharštāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.11e	āiiese yešti maiδiiāiriiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.11f	āiiese yešti hamaspaϑmaēdaiiāi aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y22	22.11g	āiiese yešti sarəδaēibiiō aṣ̌ahe ratubiiō	Pet
+Y22	22.12a	āiiese yešti vīspaēibiiō aēibiiō ratubiiō yōi həṇti aṣ̌ahe ratauuō	Pet
+Y22	22.12b	ϑraiiasca ϑrisąsca nazdišta pairišhāuuanaiiō	Pet
+Y22	22.12c	yōi həṇti aṣ̌ahe yat̰ vahištahe mazdō.frasāsta zaraϑuštrō.fraoxta	Pet
+Y22	22.13a	āiiese yešti ahuraēibiia miϑraēibiia bərəzaṇbiia aiϑiiajaŋhaēibiia aṣ̌auuanaēibiia stārąmca spəṇtō.mainiiauuanąm dāmanąm	Pet
+Y22	22.13b	tištriieheca stārō raēuuatō xᵛarənaŋuhatō mā̊ŋhaheca gaociϑrahe	Pet
+Y22	22.13c	huuarəca xṣ̌aētahe auruuat̰.aspahe dōiϑrahe ahurahe mazdā̊ miϑrahe dax́iiunąm daiŋ́hupatōiš	Pet
+Y22	22.13d	āiiese yešti (rōz) ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō	Pet
+Y22	22.13e	āiiese yešti (māh) aṣ̌āunąm frauuaṣ̌inąm	Pet
+Y22	22.14a	āiiese yešti tauua āϑrō ahurahe mazdā̊ puϑra mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y22	22.14b	āiiese yešti aiβiiō vaŋuhibiiō vīspanąmca apąm mazdaδātanąm vīspanąmca uruuaranąm mazdaδātanąm	Pet
+Y22	22.15a	āiiese yešti mąϑrahe spəṇtahe aṣ̌aonō vərəziiaŋuhahe dātahe vīdaēuuahe dātahe zaraϑuštrōiš	Pet
+Y22	22.15b	darəγaiiā̊ upaiianaiiā̊ daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y22	22.16a	āiiese yešti garōiš uṣ̌i.darənahe mazdaδātahe aṣ̌axᵛāϑrahe	Pet
+Y22	22.16b	vīspaēṣ̌ąmca gairinąm aṣ̌axᵛāϑranąm pouru.xᵛāϑranąm mazdaδātanąm kāuuaiieheca xᵛarənaŋhō mazdaδātahe	Pet
+Y22	22.16c	axᵛarətaheca xᵛarənaŋhō mazdaδātahe	Pet
+Y22	22.16d	āiiese yešti aṣ̌ōiš vaŋhuiiā̊ cistōiš vaŋhuiiā̊ ərəϑə̄ vaŋhuiiā̊ rasąstātō vaŋhuiiā̊	Pet
+Y22	22.16e	xᵛarənaŋhō sauuaŋhō mazdaδātahe	Pet
+Y22	22.17a	āiiese yešti dahmaiiā̊ vaŋhuiiā̊ āfritōiš dahmaheca narš aṣ̌aonō	Pet
+Y22	22.17b	uγraheca taxmahe dāmōiš upamanahe yazatahe	Pet
+Y22	22.18a	āiiese yešti ā̊ŋhąm asaŋhąmca ṣ̌ōiϑranąmca gaoiiaoitinąmca maēϑananąmca auuō.xᵛarənanąmca	Pet
+Y22	22.18b	apąmca zəmąmca uruuaranąmca aiŋ́hā̊sca zəmō auuaiŋ́heca aṣ̌nō vātaheca aṣ̌aonō	Pet
+Y22	22.18c	strąm mā̊ŋhō hūrō anaγranąm raocaŋhąm xᵛaδātanąm vīspanąmca spəṇtahe mainiiə̄uš dāmanąm	Pet
+Y22	22.18d	aṣ̌aonąm aṣ̌aoninąmca aṣ̌ahe raϑβąm	Pet
+Y22	22.19a	āiiese yešti raϑβō bərəzatō yō aṣ̌ahe	Pet
+Y22	22.19b	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yōi həṇti aṣ̌ahe ratauuō	Pet
+Y22	22.19c	hāuuanōiš raϑβō	Pet
+Y22	22.20a	iməm haoməm aṣ̌aiia uzdātəm āiiese yešti	Pet
+Y22	22.20b	imąmcā gąm jīuuiiąm aṣ̌aiia uzdātąm āiiese yešti	Pet
+Y22	22.20c	imąmcā uruuarąm haδānaēpatąm aṣ̌aiia uzdātąm āiiese yešti	Pet
+Y22	22.21a	aiβiiō vaŋuhibiiō imā̊ zaoϑrā̊ haomauuaitīš gaomauuaitīš haδānaēpatauuaitīš	Pet
+Y22	22.21b	aṣ̌aiia uzdātā̊ āiiese yešti	Pet
+Y22	22.21c	aiβiiō vaŋuhibiiō apəmca haomiiąm āiiese yešti	Pet
+Y22	22.21d	asmanaca hāuuana āiiese yešti	Pet
+Y22	22.21e	aiiaŋhaēnaca hāuuana āiiese yešti	Pet
+Y22	22.22a	imąmcā uruuarąm barəsmanīm jaγmūṣ̌īmca ratufritīm marəϑrəmca varəzīmca daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y22	22.22b	gāϑanąmca sraoϑrəm jaγmūṣ̌īmca aṣ̌aonō aṣ̌ahe raϑβō ratufritīm	Pet
+Y22	22.22c	imą aēsmąsca baoiδīmca āiiese yešti	Pet
+Y22	22.22d	tauua āϑrō ahurahe mazdā̊ puϑra	Pet
+Y22	22.22e	vīspaca vohu mazdaδāta aṣ̌aciϑra āiiese yešti	Pet
+Y22	22.23a	xṣ̌nūmaine ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō aməṣ̌anąm spəṇtanąm miϑrahe vouru.gaoiiaotōiš	Pet
+Y22	22.23b	rāmanasca xᵛāstrahe	Pet
+Y22	22.24a	huuarəxṣ̌aētahe aməṣ̌ahe raēuuahe auruuat̰.aspahe vaiiaoš uparō.kairiiehe taraδātō aniiāiš dāmąn	Pet
+Y22	22.24b	aētat̰ tē vaiiō yat̰ tē asti spəṇtō.mainiiaom	Pet
+Y22	22.24c	razištaiiā̊ cistaiiā̊ mazdaδātaiiā̊ aṣ̌aoniiā̊ daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y22	22.25a	mąϑrahe spəṇtahe aṣ̌aonō vərəziiaŋuhahe dātahe vīdaēuuahe dātahe zaraϑuštrōiš darəγaiiā̊ upaiianaiiā̊	Pet
+Y22	22.25b	daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš zarazdātōiš mąϑrahe spəṇtahe uṣ̌i.darəϑrəm daēnaiiā̊ māzdaiiasnōiš	Pet
+Y22	22.25c	vaēδīm mąϑrahe spəṇtahe āsnahe xraϑβō mazdaδātahe gaoṣ̌ō.srūtahe xraϑβō mazdaδātahe	Pet
+Y22	22.26a	āϑrō ahurahe mazdā̊ puϑra	Pet
+Y22	22.26b	tauua ātarš puϑra ahurahe mazdā̊ mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y22	22.26c	garōiš uṣ̌i.darənahe mazdaδātahe aṣ̌axᵛāϑrahe	Pet
+Y22	22.27a	vīspaēṣ̌ąm yazatanąm aṣ̌aonąm mainiiauuanąm gaēϑiianąm aṣ̌āunąm frauuaṣ̌inąm uγranąm aiβiϑūranąm	Pet
+Y22	22.27b	paoiriiō.t̰kaēṣ̌anąm frauuaṣ̌inąm nabānazdištanąm frauuaṣ̌inąm aoxtō.nāmanō yazatahe (2) …	Pet
+Y23	23.1a	āiiese yešti auuaŋhā̊ frauuaṣ̌aiiō yā̊ paoiriia ā̊ŋharə	Pet
+Y23	23.1b	nmānanąmca vīsąmca zaṇtunąmca dax́iiunąmca yā̊ asmanəm vīδāraiiən yā̊ āpəm vīδāraiiən	Pet
+Y23	23.1c	yā̊ ząm vīδāraiiən yā̊ gąm vīδāraiiən yā̊ barəϑriṣ̌uua puϑre vīδāraiiən	Pet
+Y23	23.1d	paiti.vərəte apara.iriϑəṇtō	Pet
+Y23	23.2a	āiiese yešti āfrauuaṣ̌i ahurahe mazdā̊ aməṣ̌anąm spəṇtanąm	Pet
+Y23	23.2b	mat̰ vīspābiiō aṣ̌aonibiiō frauuaṣ̌ibiiō yā̊ mainiiauuanąm yazatanąm	Pet
+Y23	23.2c	āiiese yešti āfrauuaṣ̌i gaiiehe marəϑnō zaraϑuštrahe spitāmahe kauuōiš vīštāspahe	Pet
+Y23	23.2d	isat̰.vāstrahe zaraϑuštrōiš mat̰ vīspābiiō aṣ̌aonibiiō frauuaṣ̌ibiiō yā̊ paoiriianąm t̰kaēṣ̌anąm	Pet
+Y23	23.3a	āiiese yešti vīspaiia aṣ̌auuane frauuaṣ̌e	Pet
+Y23	23.3b	ke asti kuuacit̰ aŋ́hā̊ zəmō para.iristi	Pet
+Y23	23.3c	dahma nāirike apərənāiiūke kainike vāstriiāuuarəzi upaṣ̌aēti haca ahmāt̰ nmānāt̰ iziieiṇti	Pet
+Y23	23.3d	yā̊ paitiṣ̌marəṇti yā̊ aiβināsəṇti vaŋhūš yasnąsca vahmąsca	Pet
+Y23	23.4a	āiiese yešti aṣ̌āunąm frauuaṣ̌inąm uγranąm aiβiϑūranąm paoiriiō.t̰kaēṣ̌anąm frauuaṣ̌inąm nabānazdištanąm frauuaṣ̌inąm	Pet
+Y23	23.4b	hauuahe urunō frauuaṣ̌ə̄e	Pet
+Y23	23.4c	āiiese yešti vīspaēibiiō aṣ̌ahe ratubiiō	Pet
+Y23	23.4d	āiiese yešti vīspaēibiiō vaŋhuδābiiō yazataēibiiō mainiiaoibiiascā gaēϑiiaēibiiascā yōi həṇti	Pet
+Y23	23.4e	yasniiāca vahmiiāca aṣ̌āt̰ haca yat̰ vahištāt̰	Pet
+Y23	23.5a	frauuarāne …	Pet
+Y23	23.5b	hāuuanə̄e …	Pet
+Y23	23.5c	sāuuaŋhə̄e …	Pet
+Y23	23.5d	raϑβąm … frasastaiiaēca	Pet
+Y23	23.5e	yaϑā ahū vairiiō zaotā frā.mē mrūtē	Pet
+Y23	23.5f	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y23	23.5g	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y24	24.1a	ahurāi mazdāi haomą āuuaēδaiiamahī imą haomąsca miiazdąsca zaoϑrā̊sca	Pet
+Y24	24.1b	barəsmaca aṣ̌aiia frastarətəm gąmca huδā̊ŋhəm imąmcā gąm jīuuiiąm aṣ̌aiia uzdātąm	Pet
+Y24	24.1c	imąmcā uruuarąm haδānaēpatąm aṣ̌aiia uzdātąm	Pet
+Y24	24.2a	aiβiiō vaŋuhibiiō imā̊ zaoϑrā̊ haomauuaitīš gaomauuaitīš haδānaēpatauuaitīš aṣ̌aiia uzdātā̊	Pet
+Y24	24.2b	aiβiiō vaŋuhibiiō apəmca haomiiąm asmanaca hāuuana aiiaŋhaēnaca hāuuana	Pet
+Y24	24.3a	imąmcā uruuarąm barəsmanīm jaγmūṣ̌īmca ratufritīm marəϑrəmca varəzīmca daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y24	24.3b	gāϑanąmca sraoϑrəm jaγmūṣ̌īmca aṣ̌aonō aṣ̌ahe raϑβō ratufritīm imą aēsmąsca baoiδīmca	Pet
+Y24	24.3c	tauua āϑrō ahurahe mazdā̊ puϑra vīspaca vohu mazdaδāta aṣ̌aciϑra	Pet
+Y24	24.3d	pairica dadəmahī	Pet
+Y24	24.3e	āca vaēδaiiamahī	Pet
+Y24	24.3f	āat̰ dīš āuuaēδaiiamahī	Pet
+Y24	24.4a	ahurāica mazdāi sraoṣ̌āica aṣ̌iiāi aməṣ̌aēibiiasca spəṇtaēibiiō aṣ̌āunąmca frauuaṣ̌ibiiō aṣ̌āunąmca uruuōibiiō	Pet
+Y24	24.4b	āϑraēca ahurahe mazdā̊ raϑβaēca bərəzaite vīspaiiā̊ sącat̰ca aṣ̌aonō stōiš	Pet
+Y24	24.4c	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y24	24.5a	āat̰ dīš āuuaēδaiiamahī zaraϑuštrahe spitāmahe aṣ̌aonō frauuaṣ̌ə̄e	Pet
+Y24	24.5b	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y24	24.5c	aŋhuiiaoš aṣ̌acinaŋhō mat̰ vīspābiiō aṣ̌aonibiiō frauuaṣ̌ibiiō yā̊ irīriϑuṣ̌ąm aṣ̌aonąm	Pet
+Y24	24.5d	yā̊sca juuaṇtąm aṣ̌aonąm yā̊sca narąm azātanąm fraṣ̌ō.carəϑrąm saoš́iiaṇtąm	Pet
+Y24	24.6a	imą haomąsca miiazdąsca zaoϑrā̊sca barəsmaca aṣ̌aiia frastarətəm gąmca huδā̊ŋhəm	Pet
+Y24	24.6b	imąmcā gąm jīuuiiąm aṣ̌aiia uzdātąm imąmcā uruuarąm haδānaēpatąm aṣ̌aiia uzdātąm	Pet
+Y24	24.7a	aiβiiō vaŋuhibiiō imā̊ zaoϑrā̊ haomauuaitīš gaomauuaitīš haδānaēpatauuaitīš aṣ̌aiia uzdātā̊	Pet
+Y24	24.7b	aiβiiō vaŋuhibiiō apəmca haomiiąm asmanaca hāuuana aiiaŋhaēnaca hāuuana	Pet
+Y24	24.8a	imąmcā uruuarąm barəsmanīm jaγmūṣ̌īmca ratufritīm marəϑrəmca varəzīmca daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y24	24.8b	gāϑanąmca sraoϑrəm jaγmūṣ̌īmca aṣ̌aonō aṣ̌ahe raϑβō ratufritīm imą aēsmąsca baoiδīmca	Pet
+Y24	24.8c	tauua āϑrō ahurahe mazdā̊ puϑra vīspaca vohu mazdaδāta aṣ̌aciϑra	Pet
+Y24	24.8d	pairica dadəmahī	Pet
+Y24	24.8e	āca vaēδaiiamahī	Pet
+Y24	24.8f	āat̰ dīš āuuaēδaiiamahī	Pet
+Y24	24.9a	aməṣ̌aēibiiō spəṇtaēibiiō huxṣ̌aϑraēibiiō huδā̊biiō yauuaējibiiō yauuaēsubiiō yōi vaŋhə̄uš ā.manaŋhō š́iieiṇti	Pet
+Y24	24.9b	yā̊sca uiti	Pet
+Y24	24.10a	āat̰ dīš āuuaēδaiiamahī frāiiehīš ahe nmānahe fradaϑāi	Pet
+Y24	24.10b	ahe nmānahe pasuuąmca narąmca zātanąmca ząhiiamnanąmca aṣ̌aonąm yeŋ́he aēm həṇti	Pet
+Y24	24.11a	āat̰ dīš āuuaēδaiiamahī aṣ̌āunąm vaŋuhibiiō frauuaṣ̌ibiiō	Pet
+Y24	24.11b	yā̊ uγrā̊sca aiβiϑūrā̊sca aṣ̌aonąm auuaŋhe	Pet
+Y24	24.12a	āat̰ dīš āuuaēδaiiamahī daϑuṣ̌ō ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō mainiiə̄uš mainiiaoiiehe	Pet
+Y24	24.12b	aməṣ̌anąm spəṇtanąm yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y24	24.13a	āat̰ dīš āuuaēδaiiamahī asniiaēibiiō aṣ̌ahe ratubiiō	Pet
+Y24	24.13b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y24	24.13c	āat̰ dīš āuuaēδaiiamahī	Pet
+Y24	24.13d	sāuuaŋhə̄e vīsiiāica …	Pet
+Y24	24.27a	hāuuanōiš raϑβō yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y24	24.28a	āat̰ dīš āuuaēδaiiamahī ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō aməṣ̌anąm spəṇtanąm3 …	Pet
+Y24	24.32a	nabānazdištanąm frauuaṣ̌inąm xṣ̌naoϑra yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y24	24.33a	āat̰ dīš āuuaēδaiiamahī aṣ̌āunąm frauuaṣ̌inąm uγranąm aiβiϑūranąm paoiriiō.t̰kaēṣ̌anąm frauuaṣ̌inąm	Pet
+Y24	24.33b	nabānazdištanąm frauuaṣ̌inąm hauuahe urunō frauuaṣ̌ə̄e yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y24	24.34a	āat̰ dīš āuuaēδaiiamahī vīspaēibiiō aṣ̌ahe ratubiiō yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y24	24.34b	āat̰ dīš āuuaēδaiiamahī vīspaēibiiō vaŋhuδābiiō yazataēibiiō mainiiaoibiiascā gaēϑiiaēibiiascā yōi həṇti	Pet
+Y24	24.34c	yasniiāca vahmiiāca aṣ̌āt̰ haca yat̰ vahištāt̰	Pet
+Y25	25.1a	aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō yazamaide	Pet
+Y25	25.1b	iməm haoməm aṣ̌aiia uzdātəm yazamaide	Pet
+Y25	25.1c	imąmcā gąm jīuuiiąm aṣ̌aiia uzdātąm yazamaide	Pet
+Y25	25.1d	imąmcā uruuarąm haδānaēpatąm aṣ̌aiia uzdātąm yazamaide	Pet
+Y25	25.2a	aiβiiō vaŋuhibiiō imā̊ zaoϑrā̊ haomauuaitīš gaomauuaitīš haδānaēpatauuaitīš aṣ̌aiia uzdātā̊ yazamaide	Pet
+Y25	25.2b	aiβiiō vaŋuhibiiō apəmca haomiiąm yazamaide	Pet
+Y25	25.2c	asmanaca hāuuana yazamaide	Pet
+Y25	25.2d	aiiaŋhaēnaca hāuuana yazamaide	Pet
+Y25	25.3a	imąmcā uruuarąm barəsmanīm jaγmūṣ̌īmca ratufritīm marəϑrəmca varəzīmca daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y25	25.3b	gāϑanąmca sraoϑrəm jaγmūṣ̌īmca aṣ̌aonō aṣ̌ahe raϑβō ratufritīm	Pet
+Y25	25.3c	imą aēsmąsca baoiδīmca yazamaide	Pet
+Y25	25.3d	tauua āϑrō ahurahe mazdā̊ puϑra vīspaca vohu mazdaδāta aṣ̌aciϑra yazamaide	Pet
+Y25	25.4a	ahurəm mazdąm raēuuaṇtəm xᵛarənaŋuhaṇtəm yazamaide	Pet
+Y25	25.4b	aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō yazamaide	Pet
+Y25	25.4c	miϑrəm vouru.gaoiiaoitīm yazamaide	Pet
+Y25	25.4d	rāma xᵛāstrəm yazamaide	Pet
+Y25	25.4e	huuarəxṣ̌aētəm aməṣ̌əm raēm auruuat̰.aspəm yazamaide	Pet
+Y25	25.5a	vaēm aṣ̌auuanəm yazamaide	Pet
+Y25	25.5b	vaēm uparō.kairīm yazamaide taraδātəm aniiāiš dāmąn	Pet
+Y25	25.5c	aētat̰ tē vaiiō yazamaide	Pet
+Y25	25.5d	yat̰ tē asti spəṇtō.mainiiaom	Pet
+Y25	25.5e	razištąm cistąm mazdaδātąm aṣ̌aonīm yazamaide	Pet
+Y25	25.5f	daēnąm vaŋuhīm māzdaiiasnīm yazamaide	Pet
+Y25	25.6a	mąϑrəm spəṇtəm ašxᵛarənaŋhəm yazamaide	Pet
+Y25	25.6b	dātəm vīdōiiūm yazamaide	Pet
+Y25	25.6c	dātəm zaraϑuštri yazamaide	Pet
+Y25	25.6d	darəγąm upaiianąm yazamaide	Pet
+Y25	25.6e	daēnąm vaŋuhīm māzdaiiasnīm yazamaide	Pet
+Y25	25.6f	zarazdāitīm mąϑrəm spəṇtəm yazamaide	Pet
+Y25	25.6g	uṣ̌i.darəϑrəm daēnąm māzdaiiasnīm yazamaide	Pet
+Y25	25.6h	vaēδīm mąϑrəm spəṇtəm yazamaide	Pet
+Y25	25.6i	āsnəm xratūm mazdaδātəm yazamaide	Pet
+Y25	25.6j	gaoṣ̌ō.srūtəm xratūm mazdaδātəm yazamaide	Pet
+Y25	25.7a	ātrəm ahurahe mazdā̊ puϑrəm yazamaide	Pet
+Y25	25.7b	ϑβąm ātrəm ahurahe mazdā̊ puϑrəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y25	25.7c	vīspe ātarō yazamaide	Pet
+Y25	25.7d	gairīm uṣ̌i.darənəm mazdaδātəm aṣ̌axᵛāϑrəm yazatəm yazamaide	Pet
+Y25	25.8a	vīspəmca aṣ̌auuanəm mainiiaom yazatəm yazamaide	Pet
+Y25	25.8b	vīspəmca aṣ̌auuanəm gaēϑīm yazatəm yazamaide	Pet
+Y26	26.1a	aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō staomi zbaiiemi ufiiemi	Pet
+Y26	26.1b	yazamaide nmāniiā̊ vīsiiā̊ zaṇtumā̊ dāx́iiumā̊ zaraϑuštōtəmā̊	Pet
+Y26	26.2a	vīspanąmca ā̊ŋhąm paoiriianąm frauuaṣ̌inąm iδa yazamaide	Pet
+Y26	26.2b	frauuaṣ̌īm auuąm yąm ahurahe mazdā̊ mazištąmca vahištąmca sraēštąmca xraoždištąmca xraϑβištąmca	Pet
+Y26	26.2c	hukərəptəmąmca aṣ̌āt̰ apanōtəmąmca	Pet
+Y26	26.3a	aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.3b	yā̊ aməṣ̌anąm spəṇtanąm xṣ̌aētanąm vərəzi.dōiϑranąm bərəzatąm aiβiiāmanąm taxmanąm āhūiriianąm	Pet
+Y26	26.3c	yōi aiϑiiajaŋhō aṣ̌auuanō	Pet
+Y26	26.4a	paoiriianąm t̰kaēṣ̌anąm paoiriianąm sāsnō.gūṣ̌ąm iδa aṣ̌aonąm aṣ̌aoninąmca	Pet
+Y26	26.4b	ahūmca daēnąmca baoδasca uruuānəmca frauuaṣ̌īmca yazamaide	Pet
+Y26	26.4c	yōi aṣ̌āi vaonarə	Pet
+Y26	26.4d	gə̄uš huδā̊ŋhō uruuānəm yazamaide	Pet
+Y26	26.5a	yōi aṣ̌āi vaonarə gaiiehe marəϑnō aṣ̌aonō frauuaṣ̌īm yazamaide	Pet
+Y26	26.5b	zaraϑuštrahe spitāmahe iδa aṣ̌aonō aṣ̌īmca frauuaṣ̌īmca yazamaide	Pet
+Y26	26.5c	kauuōiš vīštāspahe aṣ̌aonō frauuaṣ̌īm yazamaide	Pet
+Y26	26.5d	isat̰.vāstrahe zaraϑuštrōiš aṣ̌aonō frauuaṣ̌īm yazamaide	Pet
+Y26	26.6a	nabānazdištanąm iδa aṣ̌aonąm aṣ̌aoninąmca	Pet
+Y26	26.6b	ahūmca daēnąmca baoδasca uruuānəmca frauuaṣ̌īmca yazamaide	Pet
+Y26	26.6c	yōi aṣ̌āi vaonarə mat̰ vīspābiiō aṣ̌aonibiiō frauuaṣ̌ibiiō yā̊ irīriϑuṣ̌ąm aṣ̌aonąm	Pet
+Y26	26.6d	yā̊sca juuaṇtąm aṣ̌aonąm yā̊sca narąm azātanąm fraṣ̌ō.carəϑrąm saoš́iiaṇtąm	Pet
+Y26	26.7a	iδa iristanąm uruuąnō yazamaide	Pet
+Y26	26.7b	yā̊ aṣ̌aonąm frauuaṣ̌aiiō	Pet
+Y26	26.7c	vīspanąm ahmiia nmāne nabānazdištanąm para.iristanąm aēϑrapaitinąm aēϑriianąm narąm nāirinąm iδa	Pet
+Y26	26.7d	aṣ̌aonąm aṣ̌aoninąm frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.8a	vīspanąm aēϑrapaitinąm aṣ̌aonąm frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.8b	vīspanąm aēϑriianąm aṣ̌aonąm frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.8c	vīspanąm narąm aṣ̌aonąm frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.8d	vīspanąm nāirinąm aṣ̌aoninąm frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.9a	vīspanąm apərənāiiūkanąm dahmō.kərətanąm aṣ̌aonąm frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.9b	ādax́iiunąmca aṣ̌aonąm frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.9c	uzdāx́iiunąmca aṣ̌aonąm frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.10a	narąmca aṣ̌aonąm frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.10b	nāirinąmca aṣ̌aoninąm frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.10c	vīspā̊ aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y26	26.10d	yā̊ haca gaiiāt̰ marəϑnat̰ ā.saoš́iiaṇtāt̰ vərəϑraγnat̰	Pet
+Y26	26.11a	vīspā̊ frauuaṣ̌aiiō aṣ̌āunąm yazamaide	Pet
+Y26	26.11b	iristanąm uruuąnō yazamaide	Pet
+Y26	26.11c	yā̊ aṣ̌aonąm frauuaṣ̌aiiō	Pet
+Y26	26.11d	yeŋ́hē hātąm āat̰ yesnē paitī …	Pet
+Y26	26.11e	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y26	26.11f	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y27	27.1a	aētat̰ dim vīspanąm mazištəm dazdiiāi ahūmca ratūmca yim ahurəm mazdąm	Pet
+Y27	27.1b	snaϑāi aŋrahe mainiiə̄uš druuatō snaϑāi aēṣ̌mahe xruuīm.draoš snaϑāi māzainiianąm daēuuanąm	Pet
+Y27	27.1c	snaϑāi vīspanąm daēuuanąm varəniianąmca druuatąm	Pet
+Y27	27.2a	fradaϑāi ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō fradaϑāi aməṣ̌anąm spəṇtanąm	Pet
+Y27	27.2b	fradaϑāi tištriiehe stārō raēuuatō xᵛarənaŋuhatō fradaϑāi narš aṣ̌aonō	Pet
+Y27	27.2c	fradaϑāi vīspanąm spəṇtahe mainiiə̄uš dāmanąm aṣ̌aonąm	Pet
+Y27	27.3a	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā … (4)	Pet
+Y27	27.4a	mazdā at̰ mōi vahištā srauuā̊scā š́iiaoϑanācā vaocā	Pet
+Y27	27.4b	tā.tū vohū manaŋhā aṣ̌ācā iṣ̌udəm stūtō	Pet
+Y27	27.4c	xṣ̌mākā xṣ̌aϑrā ahurā fəraṣ̌ə̄m vasnā haiϑiiə̄m dā̊ ahūm (4)	Pet
+Y27	27.5a	ā airiiə̄mā iš́iiō rafəδrāi jaṇtū nərəbiiascā nāiribiiascā zaraϑuštrahē	Pet
+Y27	27.5b	vaŋhə̄uš rafəδrāi manaŋhō	Pet
+Y27	27.5c	yā daēnā vairīm hanāt̰ mīždəm aṣ̌ahiiā yāsā aṣ̌īm	Pet
+Y27	27.5d	yąm iš́iiąm ahurō masatā mazdā̊ (4)	Pet
+Y27	27.5e	aṣ̌əm vohū … (3)	Pet
+Y27	27.6a	haoma pairi.harəš́iieṇte mazda.xṣ̌aϑra aṣ̌a.ratauuō	Pet
+Y27	27.6b	vaŋhuš sraoṣ̌ō yō aṣ̌ahe hacaite mązaraiia hə̄ca iδa yōiϑβā astu	Pet
+Y27	27.7a	humaiia upaŋhā̊ cīṣ̌maide ahunahe vairiiehe aṣ̌aiia frasrūtahe hāuuanaiiā̊sca aṣ̌aiia fraṣ̌ūtaiiā̊	Pet
+Y27	27.7b	aršuxδanąmcā vacąm	Pet
+Y27	27.7c	aϑā.zī.nə̄ humāiiōtarā aŋhən	Pet
+Y27	27.7d	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā … (4)	Pet
+Y27	27.8a	yə̄ səuuištō ahurō mazdā̊scā ārmaitišcā	Pet
+Y27	27.8b	aṣ̌əmcā frādat̰.gaēϑəm manascā vohū xṣ̌aϑrəmcā	Pet
+Y27	27.8c	sraotā.mōi mərəždātā.mōi ādāi kahiiāicīt̰ paitī (3)	Pet
+Y27	27.9a	us.mōi uzārəṣ̌uuā ahurā ārmaitī təuuīṣ̌īm dasuuā	Pet
+Y27	27.9b	spə̄ništā mainiiū mazdā vaŋhuiiā zauuō ādā	Pet
+Y27	27.9c	aṣ̌ā hazō ə̄mauuat̰ vohū manaŋhā fəsəratūm	Pet
+Y27	27.10a	rafəδrāi vourucaṣ̌ānē dōiṣ̌ī.mōi yā.və̄ abifrā	Pet
+Y27	27.10b	tā xṣ̌aϑrahiiā ahurā yā vaŋhə̄uš aṣ̌iš manaŋhō	Pet
+Y27	27.10c	frō spəṇtā ārmaitē aṣ̌ā daēnā̊ fradaxṣ̌aiiā	Pet
+Y27	27.11a	at̰ rātąm zaraϑuštrō tanuuascīt̰ xᵛax́iiā̊ uštanəm	Pet
+Y27	27.11b	dadāitī pauruuatātəm manaŋhascā vaŋhə̄uš mazdāi	Pet
+Y27	27.11c	š́iiaoϑanahiiā aṣ̌āi yācā uxδax́iiācā səraoṣ̌əm xṣ̌aϑrəmcā	Pet
+Y27	27.11d	aṣ̌əm vohū … (3)	Pet
+Y27	27.12a	frauuarāne mazdaiiasnō zaraϑuštriš vīdaēuuō ahura.t̰kaēṣ̌ō	Pet
+Y27	27.12b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y27	27.12c	sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y27	27.12d	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y27	27.15a	ahunəm vairīm yazamaide	Pet
+Y27	27.15b	aṣ̌əm vahištəm sraēštəm aməṣ̌əm spəṇtəm yazamaide	Pet
+Y42	42.1a	yazamaidē və̄ aməṣ̌ā spəṇtā yasnahē haptaŋhātōiš haṇdātā	Pet
+Y42	42.1b	apąmcā xā̊ yazamaidē	Pet
+Y42	42.1c	apąmcā pərətūš yazamaidē	Pet
+Y42	42.1d	paϑąmcā vīcaranā̊ yazamaidē	Pet
+Y42	42.1e	paϑąmcā haṇjamanā̊ yazamaidē	Pet
+Y42	42.2a	gairīšcā afštacinō yazamaidē	Pet
+Y42	42.2b	vairīšcā aβəždānā̊ŋhō yazamaidē	Pet
+Y42	42.2c	aspənācā yəuuīnō yazamaidē	Pet
+Y42	42.2d	pāiiūšcā ϑβōrəštārā yazamaidē	Pet
+Y42	42.2e	mazdąmcā zaraϑuštrəmcā yazamaidē	Pet
+Y42	42.3a	ząmcā asmanəmcā yazamaidē	Pet
+Y42	42.3b	vātəmcā darṣ̌īm mazdadātəm yazamaidē	Pet
+Y42	42.3c	taērəmcā haraiϑiiā̊ bərəzō yazamaidē	Pet
+Y42	42.3d	būmīmcā vīspācā vohū yazamaidē	Pet
+Y42	42.4a	manō vohū urunascā aṣ̌āunąm yazamaidē	Pet
+Y42	42.4b	vāsīmcā yąm paṇcā.saduuarąm yazamaidē	Pet
+Y42	42.4c	xarəmcā yim aṣ̌auuanəm yazamaidē	Pet
+Y42	42.4d	yō hištaitē maidim zraiiaŋhō vourukaṣ̌ahē	Pet
+Y42	42.4e	zaraiiō vourukaṣ̌əm yazamaidē	Pet
+Y42	42.5a	haoməmcā zāirīm bərəzaṇtəm yazamaidē	Pet
+Y42	42.5b	haoməm frāṣ̌mīm frādat̰.gaēϑəm yazamaidē	Pet
+Y42	42.5c	haoməm dūraoṣ̌əm yazamaidē	Pet
+Y42	42.6a	apąmcā fəraxṣ̌aostrəm yazamaidē	Pet
+Y42	42.6b	vaiiąmcā fərafraoϑrəm yazamaidē	Pet
+Y42	42.6c	aϑaurunąmcā paitī.ająϑrəm yazamaidē	Pet
+Y42	42.6d	yōi iieiią dūrāt̰ aṣ̌ō.īṣ̌ō dax́iiunąm	Pet
+Y42	42.6e	vīspąscā aməṣ̌ą spəṇtą yazamaidē	Pet
+Y42	42.6f	yeŋ́hē hātąm … tā̊scā yazamaide …	Pet
+Y52	52.1a	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā (2)	Pet
+Y52	52.1b	vaŋhuca vaŋhā̊sca āfrīnāmi vīspaiiā̊ aṣ̌aonō stōiš haiϑiiāica bauuąiϑiiāica būš́iiąiϑiiāica	Pet
+Y52	52.1c	aṣ̌īm rāsaiṇtīm darəγō.vārəϑmanəm miṣ̌ācim huuō.aiβiṣ̌ācim miṣ̌ācim āfrasā̊ŋhaitīm	Pet
+Y52	52.2a	barəṇtīm vīspā̊ baēṣ̌azā̊ apąmca gauuąmca uruuaranąmca tauruuaiieiṇtīm vīspā̊ t̰baēṣ̌ā̊	Pet
+Y52	52.2b	daēuuanąm maš́iiānąmca arəš́iiaṇtąm ahmāica nmānāi ahmāica nmānahe nmānō.patə̄e	Pet
+Y52	52.3a	vaŋuhīšca aδā̊ vaŋuhīšca aṣ̌aiiō hupauruuā̊ vahehīš aparā̊ rāsaiṇtīš darəγō.vārəϑmanō	Pet
+Y52	52.3b	yaϑa.nō mazištā̊sca vahištā̊sca sraēštā̊sca aṣ̌aiiō ərənauuaṇte	Pet
+Y52	52.4a	aməṣ̌anąm spəṇtanąm yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y52	52.4b	fradaϑāi ahe nmānahe fradaϑāi vīspaiiā̊ aṣ̌aonō stōiš	Pet
+Y52	52.4c	hamistə̄e vīspaiiā̊ druuatō stōiš	Pet
+Y52	52.4d	stauuas aṣ̌ā yə̄ hudā̊ yōi həṇtī	Pet
+Y52	52.5a	vasasca.tū ahura.mazda uštāca xṣ̌aēṣ̌a hauuanąm dāmanąm vasō āpō	Pet
+Y52	52.5b	vasō uruuarā̊ vasō vīspa vohu aṣ̌aciϑra	Pet
+Y52	52.5c	xṣ̌aiiamnəm aṣ̌auuanəm dāiiata axṣ̌aiiamnəm druuaṇtəm	Pet
+Y52	52.6a	vasō.xṣ̌aϑrō hiiāt̰ aṣ̌auua	Pet
+Y52	52.6b	auuasō.xṣ̌aϑrō hiiāt̰ druuā̊ gatō hamistō nižbərətō haca spəṇtahe mainiiə̄uš dāmabiiō	Pet
+Y52	52.6c	varatō auuasō.xṣ̌aϑrō	Pet
+Y52	52.7a	haxṣ̌aiia azəmcit̰ yō zaraϑuštrō fratəmą nmānanąmca vīsąmca zaṇtunąmca dax́iiunąmca	Pet
+Y52	52.7b	aiŋ́hā̊ daēnaiiā̊ anumataiiaēca anuxtaiiaēca anuuarštaiiaēca yā āhūiriš zaraϑuštriš	Pet
+Y52	52.8a	rauuasca xᵛāϑrəmca āfrīnāmi vīspaiiā̊ aṣ̌aonō stōiš	Pet
+Y52	52.8b	ązasca dužāϑrəmca āfrīnāmi vīspaiiā̊ druuatō stōiš …	Pet
+Y55	55.1a	vīspā̊ gaēϑā̊sca tanuuasca azdəbīšca uštānąsca kəhrpasca təuuīṣ̌īšca baoδasca uruuānəmca frauuaṣ̌īmca	Pet
+Y55	55.1b	pairica dadəmahī	Pet
+Y55	55.1c	āca vaēδaiiamahī	Pet
+Y55	55.1d	āat̰ dīš āuuaēδaiiamahī gāϑābiiō spəṇtābiiō ratuxṣ̌aϑrābiiō aṣ̌aonibiiō	Pet
+Y55	55.2a	yā̊.nō həṇti gāϑā̊ harəϑrauuaitīšca pāϑrauuaitīšca mainiiuš.xᵛarəϑā̊sca	Pet
+Y55	55.2b	yā̊.nō həṇti urune uuaēm xᵛarəϑəmca vastrəmca	Pet
+Y55	55.2c	tā̊.nō həṇti gāϑā̊ harəϑrauuaitīšca pāϑrauuaitīšca mainiiuš.xᵛarəϑā̊sca	Pet
+Y55	55.2d	tā̊.nō həṇti urune uuaēm xᵛarəϑəmca vastrəmca	Pet
+Y55	55.2e	tā̊.nō buiiąn humiždā̊ aš.miždā̊ aṣ̌ō.miždā̊ parō.asnāi aŋuhe	Pet
+Y55	55.2f	pasca astasca baoδaŋhasca vīuruuīštīm	Pet
+Y55	55.3a	tā.nō ama tā vərəϑraγna	Pet
+Y55	55.3b	tā dasuuara tā baēṣ̌aza	Pet
+Y55	55.3c	tā fradaϑa tā varədaϑa	Pet
+Y55	55.3d	tā hauuaŋha tā aiβiiāuuaŋha	Pet
+Y55	55.3e	tā huδā̊ŋha tā aṣ̌auuasta	Pet
+Y55	55.3f	tā frārāiti tā vīdīṣ̌e uzjamiiąn yā staota yesniia	Pet
+Y55	55.3g	yaϑa.hīš fradaϑat̰ mazdā̊ yə̄ səuuištō vərəϑrajā̊ frādat̰.gaēϑō	Pet
+Y55	55.3h	pāϑrāi aṣ̌ahe gaēϑanąm harəϑrāi aṣ̌ahe gaēϑanąm suiiamnanąmca saoš́iiaṇtąmca	Pet
+Y55	55.3i	vīspaiiā̊sca aṣ̌aonō stōiš	Pet
+Y55	55.4a	vīspəm aṣ̌auuanəm aiia ratufrita huuāuuaiiaŋhəm jasəṇtəm paiti.barāhi humatāišca hūxtāišca huuarštāišca	Pet
+Y55	55.5a	aṣ̌əmca vohuca manō yazamaide	Pet
+Y55	55.5b	gāϑā̊ spəṇtā̊ ratuxṣ̌aϑrā̊ aṣ̌aonīš yazamaide	Pet
+Y55	55.6a	staota yesniia yazamaide	Pet
+Y55	55.6b	yā dātā aŋhə̄uš paouruiiehiiā marəmna vərəzimna saxṣ̌əmna sācaiiamna dadrāna paitiṣ̌āna	Pet
+Y55	55.6c	paitiṣ̌marəmna framarəmna frāiiazəmna fraṣ̌əm vasna ahūm daϑāna	Pet
+Y55	55.7a	baγąm staotanąm yesniianąm yazamaide	Pet
+Y55	55.7b	staotanąm yesniianąm yazamaide	Pet
+Y55	55.7c	frasraoϑrəmca framarəϑrəmca fragāϑrəmca frāiiaštīmca	Pet
+Y55	55.7d	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y56	56.1a	səraoṣ̌ō iδā astū ahurahē mazdā̊ yasnāi səuuīštahē aṣ̌aonō	Pet
+Y56	56.1b	yə̄.nā̊ ištō hiiat̰ paouruuīm tat̰ ustəməmcīt̰	Pet
+Y56	56.1c	auuaϑāt̰ iδā səraoṣ̌ō astū ahurahē mazdā̊ yasnāi səuuīštahē aṣ̌aonō	Pet
+Y56	56.1d	yə̄.nā̊ ištō	Pet
+Y56	56.2a	səraoṣ̌ō iδā astū apąm vaŋuhīnąm yasnāi aṣ̌āunąmca frauuaṣ̌ibiiō	Pet
+Y56	56.2b	yā̊.nō ištā̊ uruuōibiiō hiiat̰ paouruuīm tat̰ ustəməmcīt̰	Pet
+Y56	56.2c	auuaϑāt̰ iδā səraoṣ̌ō astū apąm vaŋuhīnąm yasnāi aṣ̌āunąmca frauuaṣ̌ibiiō	Pet
+Y56	56.2d	yā̊.nō ištā̊ uruuōibiiō	Pet
+Y56	56.3a	səraoṣ̌ō iδā astū apąm vaŋuhīnąm yasnāi vaŋhuš vaŋuhīnąm aməṣ̌anąmcā spəṇtanąm	Pet
+Y56	56.3b	huxṣ̌aϑranąm huδā̊ŋhąm vohunąmcā vaŋhuiiā̊scā aṣ̌ōiš yasnāi	Pet
+Y56	56.3c	yā.nə̄ āraēcā ərənauuataēcā aṣ̌aŋhāxš	Pet
+Y56	56.3d	səraoṣ̌ascā iδā astū apąm vaŋuhīnąm yasnāi vaŋhuš aṣ̌iuuā̊ hiiat̰ paouruuīm	Pet
+Y56	56.3e	tat̰ ustəməmcīt̰	Pet
+Y56	56.4a	auuaϑāt̰ iδā səraoṣ̌ō astū apąm vaŋuhīnąm yasnāi vaŋhuš vaŋuhīnąm	Pet
+Y56	56.4b	aməṣ̌anąmcā spəṇtanąm huxṣ̌aϑranąm huδā̊ŋhąm vohunąmcā vaŋhuiiā̊scā aṣ̌ōiš yasnāi	Pet
+Y56	56.4c	yā.nə̄ āraēcā ərənauuataēcā aṣ̌aŋhāxš	Pet
+Y56	56.4d	səraoṣ̌ascā iδā astū apąm vaŋuhīnąm yasnāi vaŋhuš aṣ̌iuuā̊	Pet
+Y56	56.5a	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā … (4)	Pet
+Y56	56.5b	aṣ̌əm vohū vahištəm astī … (3)	Pet
+Y56	56.5c	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm frādat̰.gaēϑəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y56	56.5d	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y57	57.1a	aṣ̌əm vohū … (3)	Pet
+Y57	57.1b	sraoṣ̌ahe aṣ̌iiehe taxmahe tanumąϑrahe darṣ̌i.draoš āhūiriiehe	Pet
+Y57	57.1c	xṣ̌naoϑra yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y57	57.1d	yaϑā ahū vairiiō	Pet
+Y57	57.1e	zaotā frā.mē mrūtē	Pet
+Y57	57.1f	yaϑā ahū vairiiō	Pet
+Y57	57.1g	yō zaotā frā.mē mrūtē	Pet
+Y57	57.1h	aϑā ratuš aṣ̌āt̰cīt̰ haca	Pet
+Y57	57.1i	frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y57	57.2a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm frādat̰.gaēϑəm	Pet
+Y57	57.2b	aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y57	57.2c	yō paoiriiō mazdā̊ dāmąn frastərətāt̰ paiti barəsmən	Pet
+Y57	57.2d	yazata ahurəm mazdąm	Pet
+Y57	57.2e	yazata aməṣ̌ə̄ spəṇtə̄	Pet
+Y57	57.2f	yazata pāiiū ϑβōrəštāra	Pet
+Y57	57.2g	yā vīspa ϑβərəsatō dāmąn	Pet
+Y57	57.3a	ahe raiia xᵛarənaŋhaca	Pet
+Y57	57.3b	aiŋ́he ama vərəϑraγnaca	Pet
+Y57	57.3c	ahe yasna yazatanąm	Pet
+Y57	57.3d	təm yazāi surunuuata yasna	Pet
+Y57	57.3e	sraoṣ̌əm aṣ̌īm zaoϑrābiiō	Pet
+Y57	57.3f	aṣ̌īmca vaŋuhīm bərəzaitīm	Pet
+Y57	57.3g	nairīmca saŋhəm huraoδəm	Pet
+Y57	57.3h	āca.nō jamiiāt̰ auuaŋhe	Pet
+Y57	57.3i	vərəϑrajā̊ sraoṣ̌ō aṣ̌iiō	Pet
+Y57	57.4a	sraoṣ̌əm aṣ̌īm yazamaide	Pet
+Y57	57.4b	ratūm bərəzaṇtəm yazamaide	Pet
+Y57	57.4c	yim ahurəm mazdąm	Pet
+Y57	57.4d	yō aṣ̌ahe apanōtəmō	Pet
+Y57	57.4e	yō aṣ̌ahe jaγmūštəmō	Pet
+Y57	57.4f	vīspa srauuā̊ zaraϑuštri yazamaide	Pet
+Y57	57.4g	vīspaca huuaršta š́iiaoϑna yazamaide	Pet
+Y57	57.4h	varštaca varəš́iiamnaca	Pet
+Y57	57.4i	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y57	57.5a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm frādat̰.gaēϑəm … yazamaide	Pet
+Y57	57.6a	yō paoiriiō barəsma frastərənata	Pet
+Y57	57.6b	ϑriiaxštīšca paṇca.yaxštīšca	Pet
+Y57	57.6c	hapta.yaxštīšca nauua.yaxštīšca	Pet
+Y57	57.6d	āxṣ̌nūšca maiδiiōi.paitištānąsca	Pet
+Y57	57.6e	aməṣ̌anąm spəṇtanąm	Pet
+Y57	57.6f	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y57	57.6g	ahe raiia …	Pet
+Y57	57.6h	tā̊scā yazamaide	Pet
+Y57	57.7a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm … yazamaide	Pet
+Y57	57.8a	yō paoiriiō gāϑā̊ frasrāuuaiiat̰	Pet
+Y57	57.8b	yā̊ paṇca spitāmahe aṣ̌aonō zaraϑuštrahe	Pet
+Y57	57.8c	afsmaniuuąn vacastaštiuuat̰	Pet
+Y57	57.8d	mat̰.āzaiṇtīš mat̰.paiti.frasā̊	Pet
+Y57	57.8e	aməṣ̌anąm spəṇtanąm	Pet
+Y57	57.8f	yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y57	57.8g	ahe raiia …	Pet
+Y57	57.8h	tā̊scā yazamaide	Pet
+Y57	57.9a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm frādat̰.gaēϑəm … yazamaide	Pet
+Y57	57.10a	yō driγaošca drīuuiiā̊sca	Pet
+Y57	57.10b	amauuat̰ nmānəm hąm.tāšti	Pet
+Y57	57.10c	pasca hū frāṣ̌mō.dāitīm	Pet
+Y57	57.10d	yō aēṣ̌məm stərəϑβata snaiϑiṣ̌a	Pet
+Y57	57.10e	vīxrūmaṇtəm xᵛarəm jaiṇti	Pet
+Y57	57.10f	at̰ca hē bāδa kamərəδəm	Pet
+Y57	57.10g	jaγnuuā̊ paiti xᵛaŋhaiieiti	Pet
+Y57	57.10h	yaϑa aojā̊ nāidiiā̊ŋhəm	Pet
+Y57	57.10i	ahe raiia …	Pet
+Y57	57.10j	tā̊scā yazamaide	Pet
+Y57	57.11a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm … yazamaide	Pet
+Y57	57.11b	taxməm āsūm aojaŋhuuaṇtəm	Pet
+Y57	57.11c	darṣ̌itəm sūrəm bərəzaiδīm	Pet
+Y57	57.12a	yō vīspaēibiiō haca arəzaēibiiō	Pet
+Y57	57.12b	vauuanuuā̊ paiti.jasaiti	Pet
+Y57	57.12c	viiaxma aməṣ̌anąm spəṇtanąm	Pet
+Y57	57.12d	ahe raiia …	Pet
+Y57	57.12e	tā̊scā yazamaide	Pet
+Y57	57.13a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm … yazamaide	Pet
+Y57	57.13b	yūnąm aojištəm	Pet
+Y57	57.13c	yūnąm taṇcištəm	Pet
+Y57	57.13d	yūnąm ϑβaxṣ̌ištəm	Pet
+Y57	57.13e	yūnąm āsištəm	Pet
+Y57	57.13f	yūnąm parō.katarštəməm	Pet
+Y57	57.13g	paitiṣ̌ata mazdaiiasna	Pet
+Y57	57.13h	sraoṣ̌ahe aṣ̌iiehe yasnəm	Pet
+Y57	57.14a	dūrāt̰ haca ahmāt̰ nmānāt̰	Pet
+Y57	57.14b	dūrāt̰ haca aiŋ́hāt̰ vīsat̰	Pet
+Y57	57.14c	dūrāt̰ haca ahmāt̰ zaṇtaot̰	Pet
+Y57	57.14d	dūrāt̰ haca aiŋ́hāt̰ daiŋ́haot̰	Pet
+Y57	57.14e	aγā̊ iϑiiejā̊ vōiγnā̊ yeiṇti	Pet
+Y57	57.14f	yeŋ́he nmānaiia sraoṣ̌ō aṣ̌iiō vərəϑrajā̊ ϑrąfəδō asti paiti.zaṇtō	Pet
+Y57	57.14g	nāca aṣ̌auua frāiiō.humatō frāiiō.hūxtō frāiiō.huuarštō	Pet
+Y57	57.14h	ahe raiia …	Pet
+Y57	57.14i	tā̊scā yazamaide	Pet
+Y57	57.15a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm … yazamaide	Pet
+Y57	57.15b	yō vananō kaiiaδahe	Pet
+Y57	57.15c	yō vananō kāiδiiehe	Pet
+Y57	57.15d	yō jaṇta daēuuaiiā̊ drujō	Pet
+Y57	57.15e	aš.aojaŋhō ahūm.mərəṇcō	Pet
+Y57	57.15f	yō harəta aiβiiāxštaca	Pet
+Y57	57.15g	vīspaiiā̊ frauuōiš gaēϑaiiā̊	Pet
+Y57	57.16a	yō anauuaŋhabdəmnō zaēnaŋha	Pet
+Y57	57.16b	nipāiti mazdā̊ dāmąn	Pet
+Y57	57.16c	yō anauuaŋhabdəmnō zaēnaŋha	Pet
+Y57	57.16d	nišhauruuaiti mazdā̊ dāmąn	Pet
+Y57	57.16e	yō vīspəm ahūm astuuaṇtəm	Pet
+Y57	57.16f	ərəδβa snaiϑiṣ̌a nipāiti	Pet
+Y57	57.16g	pasca hū frāṣ̌mō.dāitīm	Pet
+Y57	57.17a	yō nōit̰ pascaēta hušxᵛafa	Pet
+Y57	57.17b	yat̰ mainiiū dāmąn daiδītəm	Pet
+Y57	57.17c	yasca spəṇtō mainiiuš	Pet
+Y57	57.17d	yasca aŋrō	Pet
+Y57	57.17e	hiṣ̌ārō aṣ̌ahe gaēϑā̊	Pet
+Y57	57.17f	yō vīspāiš aiiąnca xṣ̌afnasca yūiδiieiti	Pet
+Y57	57.17g	māzaniiaēibiiō haδa daēuuaēibiiō	Pet
+Y57	57.18a	hō nōit̰ tarštō frānāmāite	Pet
+Y57	57.18b	ϑβaēṣ̌āt̰ parō daēuuaēibiiō	Pet
+Y57	57.18c	frā ahmāt̰ parō vīspe daēuua	Pet
+Y57	57.18d	anusō taršta nəmaṇte	Pet
+Y57	57.18e	taršta təmaŋhō duuarəṇti	Pet
+Y57	57.18f	ahe raiia …	Pet
+Y57	57.18g	tā̊scā yazamaide	Pet
+Y57	57.19a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm … yazamaide	Pet
+Y57	57.19b	yim yazata haomō frāṣ̌miš	Pet
+Y57	57.19c	baēṣ̌aziiō srīrō	Pet
+Y57	57.19d	xṣ̌aϑriiō zairi.dōiϑrō	Pet
+Y57	57.19e	barəzište paiti barəzahi	Pet
+Y57	57.19f	haraiϑiiō paiti barəzaiiā̊	Pet
+Y57	57.20a	huuacā̊ pāpō.vacā̊	Pet
+Y57	57.20b	pairi.gā̊ vacā̊ paiϑimnō	Pet
+Y57	57.20c	vīspō.paēsīm mastīm	Pet
+Y57	57.20d	yąm pouru.āzaiṇtīm	Pet
+Y57	57.20e	mąϑraheca pauruuatātəm	Pet
+Y57	57.20f	ahe raiia …	Pet
+Y57	57.20g	tā̊scā yazamaide	Pet
+Y57	57.21a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm … yazamaide	Pet
+Y57	57.21b	yeŋ́he nmānəm vārəϑraγni	Pet
+Y57	57.21c	hazaŋrō.stūnəm vīδātəm	Pet
+Y57	57.21d	barəzište paiti barəzahi	Pet
+Y57	57.21e	haraiϑiiō paiti barəzaiiā̊	Pet
+Y57	57.21f	xᵛāraoxṣ̌nəm aṇtara.naēmāt̰	Pet
+Y57	57.21g	stəhrpaēsəm ništara.naēmāt̰	Pet
+Y57	57.22a	yeŋ́he ahunō vairiiō	Pet
+Y57	57.22b	snaiϑiš vīsata vərəϑrajā̊	Pet
+Y57	57.22c	yasnasca haptaŋhāitiš	Pet
+Y57	57.22d	fṣ̌ūṣ̌asca mąϑrō yō vārəϑraγniš	Pet
+Y57	57.22e	vīspā̊sca yasnō.kərətaiiō	Pet
+Y57	57.22f	ahe raiia …	Pet
+Y57	57.22g	tā̊scā yazamaide	Pet
+Y57	57.23a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm … yazamaide	Pet
+Y57	57.23b	yeŋ́he amaca vərəϑraγnaca	Pet
+Y57	57.23c	haoząϑβaca vaēδiiāca	Pet
+Y57	57.23d	auuāin aməṣ̌ā̊ spəṇta	Pet
+Y57	57.23e	aoi haptō.karṣ̌uuairīm ząm	Pet
+Y57	57.23f	yō daēnō.disō daēnaiiāi	Pet
+Y57	57.24a	vasō.xṣ̌aϑrō fracarāiti	Pet
+Y57	57.24b	aoi yąm astuuaitīm gaēϑąm	Pet
+Y57	57.24c	aiia daēnaiia fraorəṇta	Pet
+Y57	57.24d	ahurō mazdā̊ aṣ̌auua	Pet
+Y57	57.24e	frā vohu manō	Pet
+Y57	57.24f	frā aṣ̌əm vahištəm	Pet
+Y57	57.24g	frā xṣ̌aϑrəm vairīm	Pet
+Y57	57.24h	frā spəṇta ārmaitiš	Pet
+Y57	57.24i	frā hauruuatās	Pet
+Y57	57.24j	frā amərətatās	Pet
+Y57	57.24k	frā āhūiriš fraṣ̌nō	Pet
+Y57	57.24l	frā āhūiriš t̰kaēṣ̌ō	Pet
+Y57	57.25a	frā aδa uuaēibiia ahubiia	Pet
+Y57	57.25b	uuaēibiia nō ahubiia nipaiiā̊	Pet
+Y57	57.25c	āi sraoṣ̌a aṣ̌iia huraoδa	Pet
+Y57	57.25d	aheca aŋhə̄uš yō astuuatō	Pet
+Y57	57.25e	yasca asti manahiiō	Pet
+Y57	57.25f	pairi druuatat̰ mahrkāt̰	Pet
+Y57	57.25g	pairi druuatat̰ aēṣ̌māt̰	Pet
+Y57	57.25h	pairi druuat̰biiō haēnaēibiiō	Pet
+Y57	57.25i	yā̊ us xrūrəm drafṣ̌əm gərəβnąn	Pet
+Y57	57.25j	aēṣ̌mahe parō draomə̄biiō	Pet
+Y57	57.25k	yā̊ aēṣ̌mō duždā̊ drāuuaiiāt̰	Pet
+Y57	57.25l	mat̰ vīδātaot̰ daēuuō.dātāt̰	Pet
+Y57	57.26a	aδa.nō.tūm sraoṣ̌a aṣ̌iia	Pet
+Y57	57.26b	huraoδa zāuuarə daiiā̊	Pet
+Y57	57.26c	hitaēibiiō druuatātəm tanubiiō	Pet
+Y57	57.26d	pouru.spaxštīm t̰biṣ̌iiaṇtąm	Pet
+Y57	57.26e	paiti.jaitīm dušmainiiunąm	Pet
+Y57	57.26f	haϑrā.niuuāitīm hamərəϑanąm	Pet
+Y57	57.26g	auruuaϑanąm t̰biṣ̌iiaṇtąm	Pet
+Y57	57.26h	ahe raiia …	Pet
+Y57	57.26i	tā̊scā yazamaide	Pet
+Y57	57.27a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm … yazamaide	Pet
+Y57	57.27b	yim caϑβārō auruuaṇtō	Pet
+Y57	57.27c	auruṣ̌a raoxṣ̌na frādərəsra	Pet
+Y57	57.27d	spəṇta vīδuuā̊ŋhō asaiia	Pet
+Y57	57.27e	mainiuuasaŋhō vazəṇti	Pet
+Y57	57.27f	sruuaēna aēṣ̌ąm safā̊ŋhō	Pet
+Y57	57.27g	zaraniia paiti.ϑβarštā̊ŋhō	Pet
+Y57	57.28a	āsiiaŋha aspaēibiia	Pet
+Y57	57.28b	āsiiaŋha vātaēibiia	Pet
+Y57	57.28c	āsiiaŋha vāraēibiia	Pet
+Y57	57.28d	āsiiaŋha maēγaēibiia	Pet
+Y57	57.28e	āsiiaŋha vaiiaēibiia	Pet
+Y57	57.28f	patarətaēibiia āsiiaŋha	Pet
+Y57	57.28g	huuastaiiā̊ aiŋ́himanaiiā̊	Pet
+Y57	57.29a	yōi vīspə̄ tē apaiieiṇti	Pet
+Y57	57.29b	yą auue paskāt̰ viieiṇti	Pet
+Y57	57.29c	nōit̰ auue paskāt̰ āfəṇte	Pet
+Y57	57.29d	yōi uuaēibiia snaiϑīžbiia	Pet
+Y57	57.29e	frāiiataiieiṇti vazəmna	Pet
+Y57	57.29f	yim vohūm sraoṣ̌əm aṣ̌īm	Pet
+Y57	57.29g	yat̰cit̰ uṣ̌astaire hiṇduuō āgəuruuaiieite	Pet
+Y57	57.29h	yat̰cit̰ daoṣ̌ataire niγne	Pet
+Y57	57.29i	ahe raiia …	Pet
+Y57	57.29j	tā̊scā yazamaide	Pet
+Y57	57.30a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm … yazamaide	Pet
+Y57	57.30b	yō bərəzō bərəziiāstō	Pet
+Y57	57.30c	mazdā̊ dāmąn nišaŋhasti	Pet
+Y57	57.31a	yō āϑritīm hamahe	Pet
+Y57	57.31b	aiiąn hamaiiā̊ vā xṣ̌apō	Pet
+Y57	57.31c	imat̰ karṣ̌uuarə auuazāite	Pet
+Y57	57.31d	yat̰ xᵛaniraϑəm bāmīm	Pet
+Y57	57.31e	snaiϑiš zastaiia dražimnō	Pet
+Y57	57.31f	brōiϑrō.taēžəm huuā.vaēγəm	Pet
+Y57	57.31g	kamərəδe paiti daēuuanąm	Pet
+Y57	57.32a	snaϑāi aŋrahe maniiə̄uš druuatō	Pet
+Y57	57.32b	snaϑāi aēṣ̌mahe xruuīm.draoš	Pet
+Y57	57.32c	snaϑāi māzainiianąm daēuuanąm	Pet
+Y57	57.32d	snaϑāi vīspanąm daēuuanąm	Pet
+Y57	57.32e	ahe raiia …	Pet
+Y57	57.32f	tā̊scā yazamaide	Pet
+Y57	57.33a	sraoṣ̌əm aṣ̌īm huraoδəm vərəϑrājanəm … yazamaide	Pet
+Y57	57.33b	iδat̰ca ainiδat̰ca iδat̰ca	Pet
+Y57	57.33c	vīspąmca aipi imąm ząm	Pet
+Y57	57.33d	vīspā̊ sraoṣ̌ahe aṣ̌iiehe	Pet
+Y57	57.33e	taxmahe tanumąϑrahe	Pet
+Y57	57.33f	taxmahe hąm.varəitiuuatō	Pet
+Y57	57.33g	bāzuš.aojaŋhō raϑaēštā̊	Pet
+Y57	57.33h	kamərəδō.janō daēuuanąm	Pet
+Y57	57.33i	vanatō vanaitīš vanaitiuuatō aṣ̌aonō	Pet
+Y57	57.33j	vanatō vanaitīš vanaiṇtīmca uparatātəm yazamaide	Pet
+Y57	57.33k	yąmca sraoṣ̌ahe aṣ̌iiehe	Pet
+Y57	57.33l	yąmca arštōiš yazatahe	Pet
+Y57	57.34a	vīspa nmāna sraoṣ̌ō.pāta yazamaide	Pet
+Y57	57.34b	yeŋ́hāδa sraoṣ̌ō aṣ̌iiō	Pet
+Y57	57.34c	friiō friϑō paiti.zaṇtō	Pet
+Y57	57.34d	nāca aṣ̌auua	Pet
+Y57	57.34e	frāiiō.humatō frāiiō.hūxtō frāiiō.huuarštō	Pet
+Y57	57.34f	ahe raiia xᵛarənaŋhaca …	Pet
+Y57	57.34g	varštaca varəš́iiamnaca	Pet
+Y57	57.34h	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y57	57.34i	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā … (2)	Pet
+Y58	58.1a	tat̰ sōiδiš tat̰ vərəϑrəm dadəmaidē hiiat̰ nəmə̄ huciϑrəm aṣ̌iš.hāgət̰ ārmaitiš.hāgət̰	Pet
+Y58	58.1b	yeŋ́hē nəmaŋhō ciϑrəm humatəmcā hūxtəmcā huuarštəmcā	Pet
+Y58	58.2a	tat̰ nə̄ nəmə̄ nipātū pairī daēuuāat̰cā t̰baēṣ̌aŋhat̰ maš́iiāat̰cā	Pet
+Y58	58.2b	ahmāi nəmaŋhē āuuaēdaiiamaidē gaēϑā̊scā tanuuascā nipātaiiaēcā nišaŋharətaiiaēcā harəϑrāicā aiβiiāxštrāicā	Pet
+Y58	58.3a	nəmahī š́iiāmā ahuramazdā	Pet
+Y58	58.3b	nəmahī usə̄mahī	Pet
+Y58	58.3c	nəmaŋhē vīsāmaidē	Pet
+Y58	58.3d	nəmaŋhē āuuaēdaiiamaidē gaēϑā̊scā tanuuascā nipātaiiaēcā nišaŋharətaiiaēcā harəϑrāicā aiβiiāxštrāicā	Pet
+Y58	58.3e	nəmaŋhō ā yaϑā nəmə̄ xṣ̌māuuatō	Pet
+Y58	58.4a	fṣ̌ūmā̊ astī aṣ̌auuā vərəϑrajā vahištō	Pet
+Y58	58.4b	fṣ̌ūṣ̌ə̄ carəkərəmahī	Pet
+Y58	58.4c	hə̄.ptā gə̄ušcā aṣ̌aŋhācā aṣ̌aonascā aṣ̌āuuairiiā̊scā stōiš haiϑiiō vaŋhudā̊	Pet
+Y58	58.4d	yeŋ́hē və̄ masānascā vaŋhānascā sraiianascā carəkərəmahī	Pet
+Y58	58.4e	hə̄cā.nā fṣ̌ūmā̊ nišaŋharatū	Pet
+Y58	58.4f	hə̄ aiβiiāxṣ̌aiiatū hadā aṣ̌ācā vāstrācā frārāticā vīdīṣ̌aiiācā ainiticā	Pet
+Y58	58.4g	āϑrācā ahurahē mazdā̊	Pet
+Y58	58.5a	yaϑā.nə̄ dātā aməṣ̌ā spəṇtā	Pet
+Y58	58.5b	aϑā.nā̊ ϑrāzdūm	Pet
+Y58	58.5c	ϑrāzdūm nə̄ vaŋhauuō	Pet
+Y58	58.5d	ϑrāzdūm nə̄ vaŋuhīš	Pet
+Y58	58.5e	ϑrāzdūm nə̄ aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō	Pet
+Y58	58.5f	naēcīm tə̄m aniiə̄m yūṣ̌mat̰ vaēdā aṣ̌ā aϑā.nā̊ ϑrāzdūm	Pet
+Y58	58.6a	pairī manā̊ pairī vacā̊ pairī š́iiaoϑanā pairī pasūš pairī vīrə̄ṇg	Pet
+Y58	58.6b	spəṇtāi maniiauuē dadəmahī hauruuafṣ̌auuō druuō.gaēϑā druuafṣ̌auuō druuō.vīrā druuā hauruuā aṣ̌iuuaṇtō	Pet
+Y58	58.6c	daϑuṣ̌ō daduṣ̌ō dadūžbīš raocə̄bīš hąm.vaēnōimaidī yāiš ahurahē mazdā̊	Pet
+Y58	58.7a	nəmasə.tōi ātarə̄ ahurahē mazdā̊	Pet
+Y58	58.7b	mazištāi yā̊ŋhąm paitī.jamiiā̊ mazə̄ auuax́iiāi mazə̄ rafənōx́iiāi dāidī hauruuātā̊ amərətātā̊	Pet
+Y58	58.8a	hauruuąm haṇdāitīm staotanąm yesniianąm yazamaide	Pet
+Y58	58.8b	apanōtəmaiiā paitī vacastaštā	Pet
+Y58	58.8c	sraēštąm at̰ tōi kəhrpə̄m kəhrpąm āuuaēdaiiamahī mazdā ahurā imā raocā̊	Pet
+Y58	58.8d	barəzištəm barəzimanąm auuat̰ yāt̰ huuarə̄ auuācī	Pet
+Y58	58.9a	staota yesniia yazamaide	Pet
+Y58	58.9b	yā dātā aŋhə̄uš paouruiiehiiā	Pet
+Y59	59.1a	ahurəm mazdąm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y59	59.1b	aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō yazamaide	Pet
+Y59	59.2a	asniia aṣ̌auuana aṣ̌ahe ratauuō yazamaide	Pet
+Y59	59.2b	hāuuanīm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y59	59.2c	sāuuaŋhaēm vīsīmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y59	59.2d	miϑrəm vouru.gaoiiaoitīm hazaŋra.gaoṣ̌əm baēuuarə.caṣ̌manəm aoxtō.nāmanəm yazatəm yazamaide	Pet
+Y59	59.2e	rāma xᵛāstrəm yazamaide	Pet
+Y59	59.3a	rapiϑβinəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y59	59.3b	frādat̰.fṣ̌āum zaṇtuməmca aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y59	59.3c	aṣ̌əm vahištəm	Pet
+Y59	59.3d	ātrəmca ahurahe mazdā̊ puϑrəm yazamaide	Pet
+Y59	59.4a	uzaiieirinəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y59	59.4b	frādat̰.vīrəm dāx́iiuməmca …	Pet
+Y59	59.10a	miϑrəm vīspanąm dax́iiunąm daiŋ́hupaitīm yazamaide	Pet
+Y59	59.10b	(rōz) ahurəm mazdąm raēuuaṇtəm xᵛarənaŋuhaṇtəm yazamaide	Pet
+Y59	59.10c	(māh) aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y59	59.11a	ϑβąm ātrəm ahurahe mazdā̊ puϑrəm yazamaide	Pet
+Y59	59.11b	ātrəm bərəzisauuaŋhəm yazamaide	Pet
+Y59	59.11c	ātrəm vohu.friiānəm yazamaide	Pet
+Y59	59.11d	ātrəm uruuāzištəm yazamaide	Pet
+Y59	59.11e	ātrəm vāzištəm yazamaide	Pet
+Y59	59.11f	ātrəm spə̄ništəm yazamaide	Pet
+Y59	59.11g	xṣ̌aϑrəm nafəδrəm nairiiō.saŋhəm yazatəm yazamaide	Pet
+Y59	59.11h	ātrəm vīspanąm nmānanąm nmānō.paitīm mazdaδātəm	Pet
+Y59	59.11i	ahurahe mazdā̊ puϑrəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y59	59.11j	mat̰ vīspaēibiiō ātərəbiiō	Pet
+Y59	59.12a	āpō vaŋuhīš vahištā̊ mazdaδātā̊ aṣ̌aonīš yazamaide …	Pet
+Y59	59.17a	ratauuō vīspe mazišta yazamaide	Pet
+Y59	59.17b	aiiara asniia māhiia yāiriia sarəδa	Pet
+Y59	59.18a	aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō staomi zbaiiemi ufiiemi	Pet
+Y59	59.18b	yazamaide nmāniiā̊ vīsiiā̊ zaṇtumā̊ dāx́iiumā̊ …	Pet
+Y59	59.20a	yōi aiϑiiajaŋhō aṣ̌auuanō	Pet
+Y59	59.21a	paoiriianąm t̰kaēṣ̌anąm …	Pet
+Y59	59.23a	mat̰ vīspābiiō aṣ̌aonibiiō frauuaṣ̌ibiiō yā̊ irīriϑuṣ̌ąm aṣ̌aonąm	Pet
+Y59	59.23b	yā̊sca juuaṇtąm aṣ̌aonąm yā̊sca narąm azātanąm fraṣ̌ō.carəϑrąm saoš́iiaṇtąm	Pet
+Y59	59.24a	iδa iristanąm uruuąnō	Pet
+Y59	59.26a	yazamaide …	Pet
+Y59	59.26b	uzdāx́iiunąmca aṣ̌aonąm frauuaṣ̌aiiō yazamaide	Pet
+Y59	59.27a	narąmca aṣ̌aonąm frauuaṣ̌aiiō yazamaide	Pet
+Y59	59.27b	nāirinąmca aṣ̌aoninąm frauuaṣ̌aiiō yazamaide	Pet
+Y59	59.27c	vīspā̊ aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y59	59.27d	yā̊ haca gaiiāt̰ marəϑnat̰ ā.saoš́iiaṇtāt̰ vərəϑraγnat̰	Pet
+Y59	59.28a	vərəϑraγnəm ahuraδātəm yazamaide	Pet
+Y59	59.28b	saoš́iiaṇtəm vərəϑrājanəm yazamaide	Pet
+Y59	59.28c	imat̰ barəsma haδa.zaoϑrəm haδa.aiβiiā̊ŋhanəm aṣ̌aiia frastarətəm yazamaide	Pet
+Y59	59.28d	haom uruuānəm yazamaide	Pet
+Y59	59.28e	hauuąm frauuaṣ̌īm yazamaide	Pet
+Y59	59.29a	vīspe aṣ̌auuanō yazata yazamaide	Pet
+Y59	59.29b	vīspe aṣ̌ahe ratauuō yazamaide	Pet
+Y59	59.29c	hāuuanīm paiti ratūm sāuuaŋhaēm vīsīmca paiti ratūm	Pet
+Y59	59.29d	ratauuō vīspe mazišta paiti ratūm	Pet
+Y59	59.29e	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y59	59.30a	vaŋhu.tū.tē vaŋhaot̰ vaŋhō buiiāt̰ huuāuuōiia yat̰ zaoϑre	Pet
+Y59	59.30b	hanaēṣ̌a tū.tūm tat̰ mīždəm yat̰ zaota hanaiiamnō ā̊ŋha	Pet
+Y59	59.30c	frāiiō.humatō frāiiō.hūxtō fraiiō.huuarštō	Pet
+Y59	59.31a	jamiiāt̰ vō vaŋhaot̰ vaŋhō	Pet
+Y59	59.31b	mā.vō jamiiāt̰ akāt̰ aṣ̌ō	Pet
+Y59	59.31c	mā.mē jamiiāt̰ akāt̰ aṣ̌ō	Pet
+Y59	59.32a	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā … (10)	Pet
+Y59	59.32b	aṣ̌əm vohū vahištəm astī … (10)	Pet
+Y59	59.33a	ahunəm vairīm yazamaide	Pet
+Y59	59.33b	aṣ̌əm vahištəm sraēštəm aməṣ̌əm spəṇtəm yazamaide	Pet
+Y59	59.33c	fṣ̌ūṣ̌ō mąϑrəm haδaoxtəm yazamaide	Pet
+Y59	59.33d	hauruuąm haṇdāitīm staotanąm yesniianąm yazamaide	Pet
+Y59	59.33e	staota yesniia yazamaide	Pet
+Y59	59.33f	yā dātā aŋhə̄uš paouruiiehiiā	Pet
+Y59	59.33g	yeŋ́hē hātąm …	Pet
+Y59	59.33h	yaϑā ahū vairiiō … (2)	Pet
+Y59	59.34a	yaϑā ahū vairiiō zaotā frā.mē mrūtē	Pet
+Y59	59.34b	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y59	59.34c	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y60	60.1a	at̰ huuō vaŋhə̄uš vahiiō nā aibī.jamiiāt̰	Pet
+Y60	60.1b	yə̄ nā̊ ərəzūš sauuaŋhō paϑō sīṣ̌ōit̰ ahiiā aŋhə̄uš astuuatō manaŋhascā	Pet
+Y60	60.1c	haiϑiiə̄ṇg āstīš yə̄ṇg ā.ṣ̌aētī ahurō arədrō ϑβāuuąs huzə̄ṇtušə spəṇtō mazdā	Pet
+Y60	60.2a	tā̊ ahmi nmāne jamiiārəš yā̊ aṣ̌aonąm xṣ̌nūtasca aṣ̌aiiasca viiādaibišca paiti.zaṇtaiiasca	Pet
+Y60	60.2b	us.nū aiŋ́hāi vīse jamiiāt̰ aṣ̌əmca xṣ̌aϑrəmca sauuasca xᵛarənasca	Pet
+Y60	60.2c	xᵛāϑrəmca darəγō.fratəmaϑβəmca aiŋ́hā̊ daēnaiiā̊ yat̰ āhurōiš zaraϑuštrōiš	Pet
+Y60	60.3a	asista.nū aiŋ́hat̰ haca vīsat̰ gāuš buiiāt̰ asistəm aṣ̌əm	Pet
+Y60	60.3b	asistəm narš aṣ̌aonō aojō asistō āhūiriš t̰kaēṣ̌ō	Pet
+Y60	60.4a	jamiiąn iϑra aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō aṣ̌ōiš baēṣ̌aza hacimnā̊	Pet
+Y60	60.4b	zəm.fraϑaŋha dānu.drājaŋha huuarə.barəzaŋha ištə̄e vaŋhaŋhąm paitištātə̄e ātaranąm fraṣ̌a.vaxṣ̌iiāi raiiąmca xᵛarənaŋhąmca	Pet
+Y60	60.5a	vainīt̰ ahmi nmāne sraoṣ̌ō asruštīm āxštiš anāxštīm rāitiš arāitīm	Pet
+Y60	60.5b	ārmaitiš tarōmaitīm aršuxδō vāxš miϑaoxtəm vācim aṣ̌a.drujəm	Pet
+Y60	60.6a	yaϑa ahmiia aməṣ̌ā̊ spəṇta sraoṣ̌āδa aṣ̌iiāδa paitiṣ̌ąn vaŋhūš yasnąsca vahmąsca	Pet
+Y60	60.6b	vohū yasnəmca vahməmca hubərətīmca uštabərətīmca vaṇtabərətīmca ā.darəγāt̰ xᵛā.bairiiāt̰	Pet
+Y60	60.7a	mā yauue imat̰ nmānəm xᵛāϑrauuat̰ xᵛarənō frazahīt̰ mā xᵛāϑrauuaiti īštiš	Pet
+Y60	60.7b	mā xᵛāϑrauuaiti āsna frazaiṇtiš xᵛāϑrō.disiiehe paiti aṣ̌ōišca vaŋhuiiā̊ darəγəm haxma	Pet
+Y60	60.8a	vasasca.tū ahura.mazda uštāca xṣ̌aēṣ̌a hauuanąm dāmanąm …	Pet
+Y60	60.10a	yā āhūiriš zaraϑuštriš	Pet
+Y60	60.11a	yaϑa.nō ā̊ŋhąm š́iiātō manā̊ vahištō uruuąnō xᵛāϑrauuaitīš tanuuō həṇti	Pet
+Y60	60.11b	vahištō aŋhuš ākā̊scōit̰ āhūire mazda jasəṇtąm	Pet
+Y60	60.12a	aṣ̌a vahišta	Pet
+Y60	60.12b	aṣ̌a sraēšta darəsāma ϑβā pairi ϑβā jamiiama haməm ϑβā haxma	Pet
+Y60	60.12c	aṣ̌əm vohū … (3)	Pet
+Y60	60.13a	yaϑā ahū vairiiō … (4)	Pet
+Y60	60.13b	aṣ̌əm vohū … (3)	Pet
+Y60	60.13c	ahunəm vairīm yazamaide	Pet
+Y60	60.13d	aṣ̌əm vahištəm sraēštəm aməṣ̌əm spəṇtəm yazamaide	Pet
+Y60	60.13e	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y61	61.1a	ahunəmca vairīm fraēš́iiāmahī aṇtarəca ząm aṇtarəca asmanəm	Pet
+Y61	61.1b	aṣ̌əmca vahištəm fraēš́iiāmahī aṇtarəca ząm aṇtarəca asmanəm	Pet
+Y61	61.1c	yeŋ́hē.hātąmca hufrāiiaštąm fraēš́iiāmahī aṇtarəca ząm aṇtarəca asmanəm	Pet
+Y61	61.1d	dahmaheca narš aṣ̌aonō dahmąmca vaŋuhīm āfritīm fraēš́iiāmahī	Pet
+Y61	61.1e	aṇtarəca ząm aṇtarəca asmanəm	Pet
+Y61	61.2a	hamistaiiaēca nižbərətaiiaēca aṇgrahe maniiə̄uš mat̰.dāmanō duždāmanō pouru.mahrkahe	Pet
+Y61	61.2b	hamistaiiaēca nižbərətaiiaēca kaxᵛarəδanąmca kaxᵛarəiδinąmca	Pet
+Y61	61.2c	hamistaiiaēca nižbərətaiiaēca kaxᵛarəδaheca kaxᵛarəiδiiā̊sca	Pet
+Y61	61.3a	hamistaiiaēca nižbərətaiiaēca kaiiaδanąmca kaiieiδinąmca	Pet
+Y61	61.3b	hamistaiiaēca nižbərətaiiaēca kaiiaδaheca kāiδiiā̊sca	Pet
+Y61	61.3c	hamistaiiaēca nižbərətaiiaēca tāiiunąmca hazasnąmca	Pet
+Y61	61.3d	hamistaiiaēca nižbərətaiiaēca zaṇdąmca yātumatąmca	Pet
+Y61	61.3e	hamistaiiaēca nižbərətaiiaēca miϑrō.ziiąmca miϑrō.drujəmca	Pet
+Y61	61.4a	hamistaiiaēca nižbərətaiiaēca aṣ̌auuaγnąmca aṣ̌auua.t̰baēṣ̌ąmca	Pet
+Y61	61.4b	hamistaiiaēca nižbərətaiiaēca aṣ̌əmaoγaheca anaṣ̌aonō sāstraheca pouru.mahrkahe	Pet
+Y61	61.4c	hamistaiiaēca nižbərətaiiaēca kahe kahiiācīt̰ druuatąm araϑβiiō.manaŋhąm araϑβiiō.vacaŋhąm araϑβiiō.š́iiaoϑənanąm spitama zaraϑuštra	Pet
+Y61	61.5a	kaϑa drujəm nīš ahmat̰ ā nīš.nāṣ̌āma nīš.nāṣ̌āma saoš́iiaṇtō drujəm	Pet
+Y61	61.5b	kaϑa nīš.nāṣ̌āma yaϑa hīm janāma xṣ̌aiiamnō axṣ̌aiiamanąm	Pet
+Y61	61.5c	vīspāiš haca karṣ̌uuąn yāiš hapta hamistə̄e nižbərətə̄e vīspaiiā̊ druuatō stōiš	Pet
+Y61	61.5d	stauuas aṣ̌ā yə̄ hudā̊ yōi həṇtī	Pet
+Y62	62.1a	yaϑā ahū vairiiō aϑā ratuš aṣ̌āt̰cīt̰ hacā … (2)	Pet
+Y62	62.1b	yasnəmca vahməmca hubərətīmca ušta.bərətīmca vaṇta.bərətīmca	Pet
+Y62	62.1c	āfrīnāmi tauua ātarš puϑra ahurahe mazdā̊	Pet
+Y62	62.1d	yesniiō ahi	Pet
+Y62	62.1e	vahmiiō yesniiō buiiā̊ vahmiiō nmānāhu maš́iiākanąm	Pet
+Y62	62.1f	ušta buiiāt̰ ahmāi naire yasə.ϑβā bāδa frāiiazāite aēsmō.zastō barəsmō.zastō	Pet
+Y62	62.1g	gao.zastō hāuuanō.zastō	Pet
+Y62	62.2a	dāitiiō.aēsmi.buiiā̊	Pet
+Y62	62.2b	dāitiiō.baoiδi.buiiā̊	Pet
+Y62	62.2c	dāitiiō.piϑβi.buiiā̊	Pet
+Y62	62.2d	dāitiiō.upasaiieni.buiiā̊	Pet
+Y62	62.2e	pərənāiiuš.harəϑri.buiiā̊	Pet
+Y62	62.2f	dahmāiiuš.harəϑri.buiiā̊ ātarš puϑra ahurahe mazdā̊	Pet
+Y62	62.3a	saoci.buiie ahmiia nmāne mat̰.saoci.buiie ahmiia nmāne raocahi.buiie ahmiia nmāne	Pet
+Y62	62.3b	vaxṣ̌aϑi.buiie ahmiia nmāne darəγəmcit̰ aipi zruuānəm upa sūrąm fraṣ̌ō.kərətīm	Pet
+Y62	62.3c	haδa sūraiiā̊ vaŋhuiiā̊ fraṣ̌ō.kərətōit̰	Pet
+Y62	62.4a	dāiiā̊ mē ātarš puϑra ahurahe mazdā̊	Pet
+Y62	62.4b	āsu xᵛāϑrəm āsu ϑrāitīm āsu jītīm	Pet
+Y62	62.4c	pouru xᵛāϑrəm pouru ϑrāitīm pouru jītīm mastīm spānō xṣ̌uuiβrəm hizuuąm	Pet
+Y62	62.4d	urune uṣ̌i xratūm pascaēta masitəm mazā̊ṇtəm apairi.āϑrəm	Pet
+Y62	62.5a	nairiiąm pascaēta hąm.varəitīm ərəδβō.zəṇgąm axᵛafniiąm āsitō.gātūm jaγāurūm tuϑruṣ̌ąm āsnąm frazaṇtīm	Pet
+Y62	62.5b	karṣ̌ō.rāząm viiāxanąm hąm.raoδąm huuāpąm ązō.būjim huuīrąm	Pet
+Y62	62.5c	yā.mē frāδaiiāt̰ nmānəmca vīsəmca zaṇtūmca dax́iiūmca daiŋ́husastīmca	Pet
+Y62	62.6a	dāiiā̊ mē ātarš puϑra ahurahe mazdā̊ yā mē aŋhat̰ afrasā̊ŋhā̊	Pet
+Y62	62.6b	nūrəmca yauuaēca.tāite vahištəm ahūm aṣ̌aonąm raocaŋhəm vīspō.xᵛāϑrəm zazə.buiie vaŋhāuca mižde	Pet
+Y62	62.6c	vaŋhāuca srauuahi urunaēca darəγe hauuaŋhe	Pet
+Y62	62.7a	vīspaēibiiō sastīm baraiti ātarš mazdā̊ ahurahe yaēibiiō aēm hąm.pacāite	Pet
+Y62	62.7b	xṣ̌āfnīmca sūirīmca	Pet
+Y62	62.7c	vīspaēibiiō haca iziieite hubərətīm uštā.bərətīmca vaṇtā.bərətīmca spitama	Pet
+Y62	62.8a	vīspanąm para.carəṇtąm ātarš zasta ādiδaiia	Pet
+Y62	62.8b	cīm haxa haṣ̌ē baraitī fracarəϑβā̊ armaēṣ̌āiδe	Pet
+Y62	62.9a	āat̰ yezi.ṣ̌ē aēm baraiti aēsməm vā aṣ̌aiia bərətəm	Pet
+Y62	62.9b	barəsma vā aṣ̌aiia frastarətəm uruuarąm vā haδānaēpatąm	Pet
+Y62	62.9c	ā.hē pascaēta frīnaiti ātarš mazdā̊ ahurahe xṣ̌nūtō at̰bištō haγδaŋhum	Pet
+Y62	62.10a	upa.ϑβā haxṣ̌ōit̰ gə̄uš vąϑβa upa vīranąm pourutās	Pet
+Y62	62.10b	upa.ϑβā vərəzuuat̰ca manō vərəzuuatica haxṣ̌ōit̰ aŋuha	Pet
+Y62	62.10c	uruuāxṣ̌aŋha gaiia jiγaēṣ̌a tā̊ xṣ̌apanō yā̊ juuāhī	Pet
+Y62	62.10d	imat̰ āϑrō āfriuuanəm yō ahmāi aēsməm baraiti hikūš raocas.pairīštą	Pet
+Y62	62.10e	aṣ̌ahe bərəja yaoždātą	Pet
+Y62	62.11a	aṣ̌əm vohū … (3)	Pet
+Y62	62.11b	aiβi.gərəδmahi apąm vaŋuhīnąm frāitīmca paititīmca aibijarətīmca	Pet
+Y62	62.11c	āiiese yešti	Pet
+Y62	62.12a	frauuarāne mazdaiiasnō zaraϑuštriš vīdaēuuō ahura.t̰kaēṣ̌ō	Pet
+Y62	62.12b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y62	62.12c	sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y62	62.12d	raϑβąm aiiaranąmca asniianąmca māhiianąmca yāiriianąmca sarəδanąmca yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y62	62.13a	yaϑā ahū vairiiō zaotā frā.mē mrūtē	Pet
+Y62	62.13b	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y62	62.13c	aϑā ratuš … mraotū	Pet
+Y63	63.1a	yeŋ́hē mē aṣ̌āt̰ hacā vahištəm yesnē paitī vaēdā mazdā̊ ahurō	Pet
+Y63	63.1b	yōi ā̊ŋharəcā həṇticā tą yazāi xᵛāiš nāmə̄nīš pairicā jasāi vaṇtā	Pet
+Y63	63.1c	vohū xṣ̌aϑrəm vairīm bāgəm aibī.bairištəm	Pet
+Y63	63.2a	səraoṣ̌ō iδā astū apąm vaŋuhīnąm yasnāi aṣ̌āunąmca frauuaṣ̌ibiiō	Pet
+Y63	63.2b	yā̊.nō ištā̊ uruuōibiiō hiiat̰ paouruuīm tat̰ ustəməmcīt̰	Pet
+Y63	63.2c	auuaϑāt̰ iδā səraoṣ̌ō astū apąm vaŋuhīnąm yasnāi aṣ̌āunąmca frauuaṣ̌ibiiō	Pet
+Y63	63.2d	yā̊.nō ištā̊ uruuōibiiō	Pet
+Y63	63.3a	ahurəm mazdąm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y63	63.3b	aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō yazamaide	Pet
+Y63	63.3c	apō at̰ yazamaide	Pet
+Y63	63.3d	aṣ̌āunąm urunascā frauuaṣ̌īšcā yazamaide	Pet
+Y63	63.3e	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y63	63.3f	yaϑā ahū vairiiō … (4)	Pet
+Y64	64.1a	aŋhə̄uš darəϑrāi frō aṣ̌ahiiā frārəṇtē	Pet
+Y64	64.2a	yə̄ mąϑrā vācəm mazdā baraitī	Pet
+Y64	64.2b	uruuaϑō aṣ̌ā nəmaŋhā zaraϑuštrō	Pet
+Y64	64.2c	dātā xratə̄uš hizuuō raiϑīm stōi	Pet
+Y64	64.2d	mahiiā rāzə̄ṇg vohū sāhīt̰ manaŋhā	Pet
+Y64	64.3a	at̰ və̄ yaojā zəuuīštiiə̄ṇg auruuatō	Pet
+Y64	64.3b	jaiiāiš pərəϑūš vahmahiiā yūṣ̌mākahiiā	Pet
+Y64	64.3c	mazdā aṣ̌ā ugrə̄ṇg vohū manaŋhā	Pet
+Y64	64.3d	yāiš azāϑā mahmāi x́iiātā auuaŋhē	Pet
+Y64	64.4a	mat̰ vā̊ padāiš yā frasrūtā īžaiiā̊	Pet
+Y64	64.4b	pairijasāi mazdā ustānazastō	Pet
+Y64	64.4c	at̰ vā̊ aṣ̌ā arədrax́iiācā nəmaŋhā	Pet
+Y64	64.4d	at̰ vā̊ vaŋhə̄uš manaŋhō hunarətātā	Pet
+Y64	64.5a	tāiš vā̊ yasnāiš paitī stauuas aiienī	Pet
+Y64	64.5b	mazdā aṣ̌ā vaŋhə̄uš š́iiaoϑanāiš manaŋhō	Pet
+Y64	64.5c	yadā aṣ̌ōiš max́iiā̊ vasə̄ xṣ̌aiiā	Pet
+Y64	64.5d	at̰ hudānāuš iṣ̌aiiąs gərəzdā x́iiə̄m	Pet
+Y64	64.6a	at̰ yā varəṣ̌ā yācā pairī āiš š́iiaoϑanā	Pet
+Y64	64.6b	yācā vohū caṣ̌mąm arəjat̰ manaŋhā	Pet
+Y64	64.6c	raocā̊ xᵛə̄ṇg asnąm uxṣ̌ā aēuruš	Pet
+Y64	64.6d	xṣ̌mākāi aṣ̌ā vahmāi mazdā ahurā	Pet
+Y64	64.7a	at̰ və̄ staotā aojāi mazdā aŋhācā	Pet
+Y64	64.7b	yauuat̰ aṣ̌ā tauuācā isāicā	Pet
+Y64	64.7c	dātā aŋhə̄uš arədat̰ vohū manaŋhā	Pet
+Y64	64.7d	haiϑiiāuuarəštąm hiiat̰ vasnā fəraṣ̌ōtəməm	Pet
+Y65	65.1a	yazāi āpəm arəduuīm sūrąm anāhitąm	Pet
+Y65	65.1b	pərəϑū.frākąm baēṣ̌aziiąm	Pet
+Y65	65.1c	vīdaēuuąm ahurō.t̰kaēṣ̌ąm	Pet
+Y65	65.1d	yesniiąm aŋuhe astuuaite	Pet
+Y65	65.1e	vahmiiąm aŋuhe astuuaite	Pet
+Y65	65.1f	āδū.frāδanąm aṣ̌aonīm	Pet
+Y65	65.1g	vąϑβō.frāδanąm aṣ̌aonīm	Pet
+Y65	65.1h	gaēϑō.frāδanąm aṣ̌aonīm	Pet
+Y65	65.1i	ṣ̌aētō.frāδanąm aṣ̌aonīm	Pet
+Y65	65.1j	daiŋ́hu.frāδanąm aṣ̌aonīm	Pet
+Y65	65.2a	yā vīspanąm arṣ̌nąm xṣ̌udrā̊ yaoždaδāiti	Pet
+Y65	65.2b	yā vīspanąm hāiriṣ̌inąm ząϑāi garəβą yaoždaδāiti	Pet
+Y65	65.2c	yā vīspā̊ hāiriṣ̌īš huzāmitō daδāiti	Pet
+Y65	65.2d	yā vīspanąm hāiriṣ̌inąm dāitīm raϑβīm paēma auua.baraiti	Pet
+Y65	65.3a	masitąm dūrāt̰ frasrūtąm	Pet
+Y65	65.3b	yā asti auuauuaiti masō	Pet
+Y65	65.3c	yaϑa vīspā̊ imā̊ āpō	Pet
+Y65	65.3d	yā̊ zəmā paiti frataciṇti	Pet
+Y65	65.3e	yā amauuaiti fratacaiti	Pet
+Y65	65.3f	hukairiiāt̰ haca barəzaŋhat̰	Pet
+Y65	65.3g	aoi zraiiō vouru.kaṣ̌əm	Pet
+Y65	65.4a	yaozəṇti vīspe karanō	Pet
+Y65	65.4b	zraiiā vouru.kaṣ̌aiia	Pet
+Y65	65.4c	ā vīspō maiδiiō yaozaiti	Pet
+Y65	65.4d	yat̰ hīš aoi fratacaiti	Pet
+Y65	65.4e	yat̰ hīš aoi fražgaraiti	Pet
+Y65	65.4f	arəduuī sūra anāhita	Pet
+Y65	65.4g	yeŋ́he hazaŋrəm vairiianąm	Pet
+Y65	65.4h	hazaŋrəm apaγžāranąm	Pet
+Y65	65.4i	kascit̰ca aēṣ̌ąm vairiianąm	Pet
+Y65	65.4j	kascit̰ca aēṣ̌ąm apaγžāranąm	Pet
+Y65	65.4k	caϑβarə.satəm aiiarə.baranąm	Pet
+Y65	65.4l	huuaspāi naire barəmnāi	Pet
+Y65	65.5a	aiŋ́hā̊sca mē aēuuaŋhā̊ āpō	Pet
+Y65	65.5b	apaγžārō vījasāiti	Pet
+Y65	65.5c	vīspāiš aoi karṣ̌uuąn yāiš hapta	Pet
+Y65	65.5d	aiŋ́hā̊sca mē aēuuaŋhā̊ āpō	Pet
+Y65	65.5e	hamaϑa auua.baraiti	Pet
+Y65	65.5f	hąminəmca zaiianəmca	Pet
+Y65	65.5g	hā.mē āpō yaoždaδāiti	Pet
+Y65	65.5h	hā arṣ̌nąm xṣ̌udrā̊	Pet
+Y65	65.5i	hā xṣ̌aϑrinąm garəβą	Pet
+Y65	65.5j	hā xṣ̌aϑrinąm paēma	Pet
+Y65	65.6a	ā hātąmca aŋhuṣ̌ąmca	Pet
+Y65	65.6b	zātanąmca azātanąmca	Pet
+Y65	65.6c	aṣ̌aonąm iδa jasəṇtu frauuaṣ̌aiiō	Pet
+Y65	65.6d	yōi hīš baβrarə paitiiāpəm	Pet
+Y65	65.6e	nazdištaiiāt̰ apat̰ haca	Pet
+Y65	65.7a	mā.nō āpō dušmanaŋhe	Pet
+Y65	65.7b	mā.nō āpō dužuuacaŋhe	Pet
+Y65	65.7c	mā.nō āpō duš.š́iiaoϑanāi	Pet
+Y65	65.7d	mā duždaēnāi mā haṣ̌i.t̰biṣ̌e	Pet
+Y65	65.7e	mā moγu.t̰biṣ̌e mā varəzānō.t̰biṣ̌e mā nāfiiō.t̰biṣ̌e	Pet
+Y65	65.7f	māδa.nō ahmi frāδāiti	Pet
+Y65	65.7g	āpō vaŋuhīš vahištā̊ mazdaδātā̊ aṣ̌aonīš	Pet
+Y65	65.7h	yō.nō airīricinąm	Pet
+Y65	65.7i	irīrixṣ̌āite gaēϑanąm	Pet
+Y65	65.7j	māδa.nō ahmi frāδāiti	Pet
+Y65	65.7k	āpō vaŋuhīš vahištā̊ mazdaδātā̊ aṣ̌aonīš	Pet
+Y65	65.7l	yō nō airīricinąm	Pet
+Y65	65.7m	irīrixṣ̌āite tanunąm	Pet
+Y65	65.8a	yō tāiiuš yō hazaŋha	Pet
+Y65	65.8b	yō gaδō yō aṣ̌auuaja	Pet
+Y65	65.8c	yō yātumā̊ yō nasuspā̊	Pet
+Y65	65.8d	yō spərəzuuā̊ yō arāitiuuā̊	Pet
+Y65	65.8e	yō aṣ̌əmaoγō anaṣ̌auua	Pet
+Y65	65.8f	yō maš́iiō druuā̊ sāsta	Pet
+Y65	65.8g	təm aoi t̰baēṣ̌ā̊ paitiiaṇtu	Pet
+Y65	65.8h	iϑiiejā̊ īṣ̌a yō ī daδa	Pet
+Y65	65.8i	iϑiiejā̊ yaṇtu yō dī daδa	Pet
+Y65	65.9a	āpō gātauua rāmōiδβəm	Pet
+Y65	65.9b	yauuata zaota yazāite	Pet
+Y65	65.9c	kaϑa zaota xsāta vaca	Pet
+Y65	65.9d	āpō vaŋuhīš yazāite	Pet
+Y65	65.9e	kuϑra bauuāt̰ hitō.hizuuā̊	Pet
+Y65	65.9f	yezi anarəϑe yazāite	Pet
+Y65	65.9g	kuϑra vācō aoi.būta	Pet
+Y65	65.9h	yą hē caxse aēϑra.paitiš	Pet
+Y65	65.9i	kuϑra tā̊ friiō bauuąn	Pet
+Y65	65.9j	kuϑra tā̊ iṣ̌udō bauuąn	Pet
+Y65	65.9k	kuϑra tā̊ rātaiiō bauuąn	Pet
+Y65	65.9l	yą ahurō mazdā̊ zaraϑuštrāi	Pet
+Y65	65.9m	frāuuauuaca frā zaraϑuštrō	Pet
+Y65	65.9n	gaēϑābiiō astuuaitibiiō	Pet
+Y65	65.10a	auua.jastīm pauruuąm	Pet
+Y65	65.10b	āpō.jaiδiiōiš zaraϑuštra	Pet
+Y65	65.10c	pascaēta aiβiiō zaoϑrā̊ frabarōiš	Pet
+Y65	65.10d	yaoždātā̊ dahmō.pairīštā̊	Pet
+Y65	65.10e	imą vacō framrū	Pet
+Y65	65.11a	āpō yānəm vō yāsāmi	Pet
+Y65	65.11b	mazā̊ṇtəm təm mē dāiiata	Pet
+Y65	65.11c	yeŋ́he dāiti paiti vaŋhō	Pet
+Y65	65.11d	nisrīta anaiβi.druxti	Pet
+Y65	65.11e	āpō īštīm vō jaiδiiāmi	Pet
+Y65	65.11f	pouru.sarəδąm amauuaitīm	Pet
+Y65	65.11g	frazaṇtīmca xᵛāparąm	Pet
+Y65	65.11h	yeŋ́hā̊ pourūšca bərəjaiiąn	Pet
+Y65	65.11i	naēcišca aiŋ́hā̊ yāsāiti ziiānāi	Pet
+Y65	65.11j	nōit̰ snaϑāi	Pet
+Y65	65.11k	nōit̰ mahrkāi	Pet
+Y65	65.11l	nōit̰ aēnaŋhe	Pet
+Y65	65.11m	nōit̰ apaiiatə̄e	Pet
+Y65	65.12a	imat̰ vō āpō jaiδiiemi	Pet
+Y65	65.12b	imat̰ zəmō	Pet
+Y65	65.12c	imat̰ uruuarā̊	Pet
+Y65	65.12d	imat̰ aməṣ̌ā̊ spəṇta	Pet
+Y65	65.12e	huxṣ̌aϑra huδā̊ŋhō	Pet
+Y65	65.12f	vaŋhauuasca vaŋuhīšca	Pet
+Y65	65.12g	vohunąm dātārō	Pet
+Y65	65.12h	imat̰ aṣ̌āunąm vaŋuhīš frauuaṣ̌aiiō uγrā̊ aiβiϑūrā̊	Pet
+Y65	65.12i	imat̰ miϑra vouru.gaoiiaoite	Pet
+Y65	65.12j	imat̰ sraoṣ̌a aṣ̌iia huraoδa	Pet
+Y65	65.12k	imat̰ raṣ̌nuuō razišta	Pet
+Y65	65.12l	imat̰ ātarə ahurahe mazdā̊ puϑra	Pet
+Y65	65.12m	imat̰ bərəza ahura xṣ̌aϑriia apąm napō auruuat̰.aspa	Pet
+Y65	65.12n	imat̰ vīspe yazatā̊ŋhō	Pet
+Y65	65.12o	yōi vaŋhazdā̊ aṣ̌auuanō	Pet
+Y65	65.13a	imat̰ mē āpō dāiiata	Pet
+Y65	65.13b	imat̰ zəmō …	Pet
+Y65	65.13c	aṣ̌auuanō (2)	Pet
+Y65	65.14a	yat̰ca ahmāt̰ asti maziiō	Pet
+Y65	65.14b	yat̰ca ahmāt̰ asti vaŋhō	Pet
+Y65	65.14c	yat̰ca ahmāt̰ asti sraiiō	Pet
+Y65	65.14d	yat̰ca ahmāt̰ asti parō.arəjastarəm	Pet
+Y65	65.14e	tat̰ nō dāiiata yūžəm yazata	Pet
+Y65	65.14f	aṣ̌auuanō xṣ̌aiiamna isāna	Pet
+Y65	65.14g	moṣ̌uca āsuiiāca	Pet
+Y65	65.14h	haϑra ana gāϑβiia vaca haiϑiiāuuarəštąm	Pet
+Y65	65.14i	hiiat̰ vasnā fəraṣ̌ōtəməm	Pet
+Y65	65.15a	dāidī.mōi yə̄ gąm taṣ̌ō apascā uruuarā̊scā	Pet
+Y65	65.15b	amərətātā hauruuātā spə̄ništā mainiiū mazdā	Pet
+Y65	65.15c	təuuīṣ̌ī utaiiūitī manaŋhā vohū sə̄ṇghē	Pet
+Y65	65.16a	yeŋ́hē mē aṣ̌āt̰ hacā	Pet
+Y65	65.16b	vahištəm yesnē paitī	Pet
+Y65	65.16c	vaēdā mazdā̊ ahurō	Pet
+Y65	65.16d	yōi ā̊ŋharəcā həṇticā	Pet
+Y65	65.16e	tą yazāi xᵛāiš nāmə̄nīš	Pet
+Y65	65.16f	pairicā jasāi vaṇtā	Pet
+Y65	65.16g	vohū xṣ̌aϑrəm vairīm	Pet
+Y65	65.16h	bāgəm aibī.bairištəm	Pet
+Y65	65.17a	səraoṣ̌ō iδā astū	Pet
+Y65	65.17b	apąm vaŋuhīnąm yasnāi vaŋhuš vaŋuhīnąm	Pet
+Y65	65.17c	aməṣ̌anąmcā spəṇtanąm	Pet
+Y65	65.17d	huxṣ̌aϑranąm huδā̊ŋhąm vohunąmcā	Pet
+Y65	65.17e	vaŋhuiiā̊scā aṣ̌ōiš yasnāi	Pet
+Y65	65.17f	yā.nə̄ āraēcā ərənauuataēcā aṣ̌aŋhāxš	Pet
+Y65	65.17g	səraoṣ̌ascā iδā astū	Pet
+Y65	65.17h	apąm vaŋuhīnąm yasnāi vaŋhuš aṣ̌iuuā̊	Pet
+Y65	65.17i	hiiat̰ paouruuīm	Pet
+Y65	65.17j	tat̰ ustəməmcīt̰	Pet
+Y65	65.18a	auuaϑāt̰ iδā səraoṣ̌ō astū	Pet
+Y65	65.18b	apąm vaŋuhīnąm yasnāi vaŋhuš vaŋuhīnąm	Pet
+Y65	65.18c	aməṣ̌anąmcā spəṇtanąm	Pet
+Y65	65.18d	huxṣ̌aϑranąm huδā̊ŋhąm vohunąmcā	Pet
+Y65	65.18e	vaŋhuiiā̊scā aṣ̌ōiš yasnāi	Pet
+Y65	65.18f	yā.nə̄ āraēcā ərənauuataēcā aṣ̌aŋhāxš	Pet
+Y65	65.18g	səraoṣ̌ascā iδā astū	Pet
+Y65	65.18h	apąm vaŋuhīnąm yasnāi vaŋhuš aṣ̌iuuā̊	Pet
+Y65	65.19a	yaϑā ahū vairiiō	Pet
+Y65	65.19b	yō zaotā frā.mē mrūtē	Pet
+Y65	65.19c	aϑā ratuš … mraotū	Pet
+Y66	66.1a	aṣ̌əm vohū … (3)	Pet
+Y66	66.1b	aṣ̌aiia daδąmi imąm zaoϑrąm haomauuaitīm gaomauuaitīm haδānaēpatauuaitīm aṣ̌aiia uzdātąm	Pet
+Y66	66.1c	tauua ahurāne ahurahe xṣ̌nūmaine ahurahe mazdā̊ aməṣ̌anąm spəṇtanąm sraoṣ̌ahe aṣ̌iiehe	Pet
+Y66	66.1d	āϑrō ahurahe mazdā̊ raϑβō bərəzatō yō aṣ̌ahe	Pet
+Y66	66.2a	aṣ̌aiia daδąmi asniiaēibiiō aṣ̌ahe ratubiiō	Pet
+Y66	66.2b	hāuuanə̄e aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y66	66.2c	aṣ̌aiia daδąmi sāuuaŋhə̄e vīsiiāica aṣ̌aone aṣ̌ahe raϑβe	Pet
+Y66	66.2d	aṣ̌aiia daδąmi miϑrahe vouru.gaoiiaotōiš hazaŋrō.gaoṣ̌ahe baēuuarə.caṣ̌manō aoxtō.nāmanō yazatahe rāmanō xᵛāstrahe	Pet
+Y66	66.3a	aṣ̌aiia …	Pet
+Y66	66.16a	yōi həṇti aṣ̌ahe ratauuō	Pet
+Y66	66.16b	hāuuanōiš raϑβō	Pet
+Y66	66.17a	aṣ̌aiia daδąmi imąm zaoϑrąm … uzdātąm	Pet
+Y66	66.17b	tauua ahurāne ahurahe	Pet
+Y66	66.17c	xṣ̌nūmaine ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō aməṣ̌anąm spəṇtanąm miϑrahe vouru.gaoiiaotōiš	Pet
+Y66	66.17d	rāmanasca xᵛāstrahe	Pet
+Y66	66.18a	huuarəxṣ̌aētahe … aṣ̌axᵛāϑrahe	Pet
+Y66	66.19a	vīspaēṣ̌ąm …	Pet
+Y66	66.19b	nabānazdištanąm frauuaṣ̌inąm aoxtō.nāmanō yazatahe	Pet
+Y67	67.1a	aṣ̌aiia daδąmi auuaŋhā̊ frauuaṣ̌aiiō yā̊ paoiriia ā̊ŋharə …	Pet
+Y67	67.1b	yā̊ barəϑriṣ̌uua puϑre vīδāraiiən	Pet
+Y67	67.1c	paiti.vərəte apara.iriϑəṇtō	Pet
+Y67	67.2a	aṣ̌aiia daδąmi āfrauuaṣ̌i ahurahe mazdā̊ aməṣ̌anąm spəṇtanąm	Pet
+Y67	67.2b	mat̰ vīspābiiō aṣ̌aonibiiō frauuaṣ̌ibiiō yā̊ mainiiauuanąm yazatanąm	Pet
+Y67	67.2c	aṣ̌aiia daδąmi āfrauuaṣ̌i gaiiehe marəϑnō zaraϑuštrahe spitāmahe kauuōiš vīštāspahe	Pet
+Y67	67.2d	isat̰.vāstrahe zaraϑuštrahe mat̰ vīspābiiō aṣ̌aonibiiō frauuaṣ̌ibiiō yā̊ paoiriianąm t̰kaēṣ̌anąm	Pet
+Y67	67.3a	aṣ̌aiia daδąmi vīspaiia aṣ̌auuane frauuaṣ̌e ke asti	Pet
+Y67	67.3b	kuuacit̰ aŋ́hā̊ zəmō para.iristi	Pet
+Y67	67.3c	dahma nāirike apərənāiiūke kainike vāstriiāuuarəzi upaṣ̌aēti haca ahmāt̰ nmānāt̰ iziieiṇti	Pet
+Y67	67.3d	yā̊ paitiṣ̌marəṇti yā̊ aiβināsəṇti vaŋhūš yasnąsca vahmąsca	Pet
+Y67	67.4a	aṣ̌aiia daδąmi aṣ̌āunąm frauuaṣ̌inąm …	Pet
+Y67	67.4b	urunō frauuaṣ̌ə̄e	Pet
+Y67	67.4c	aṣ̌aiia daδąmi vīspaēibiiō aṣ̌ahe ratubiiō	Pet
+Y67	67.4d	aṣ̌aiia daδąmi vīspaēibiiō vaŋhuδābiiō … yōi həṇti	Pet
+Y67	67.4e	yesniiāca vahmiiāca aṣ̌āt̰ haca yat̰ vahištāt̰	Pet
+Y67	67.5a	aṣ̌aiia.nō paitī.jamiiāt̰	Pet
+Y67	67.6a	apō at̰ yazamaidē	Pet
+Y67	67.6b	maēkaiṇtīšcā hə̄buuaiṇtīšcā frauuazaŋhō ahurānīš ahurahiiā hauuapaŋhā̊ hupərəϑβā̊scā vā̊ huuōγžaϑā̊scā hūšnāϑrā̊scā	Pet
+Y67	67.6c	ubōibiiā ahubiiā cagəmā	Pet
+Y67	67.7a	ūitī yā və̄ vaŋuhīš ahurō mazdā̊ nāmą dadāt̰	Pet
+Y67	67.7b	vaŋhudā̊ hiiat̰ vā̊ dadāt̰	Pet
+Y67	67.7c	tāiš vā̊ yazamaidē	Pet
+Y67	67.7d	tāiš friiąnmahī	Pet
+Y67	67.7e	tāiš nəmax́iiāmahī	Pet
+Y67	67.7f	tāiš iṣ̌ūidiiāmahī	Pet
+Y67	67.8a	apascā vā̊ azīšcā vā̊ mātərąšcā vā̊ agəniiā̊ drigudāiiaŋhō vīspō.paitīš auuaocāmā	Pet
+Y67	67.8b	vahištā̊ sraēštā̊	Pet
+Y67	67.8c	auuā və̄ vaŋuhīš rātōiš darəgō.bāzāuš nāṣ̌ū paitī.viiādā̊ paitī.sə̄ṇdā̊ mātarō jītaiiō	Pet
+Y67	67.8d	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y68	68.1a	aētat̰ tē ahurāne ahurahe aiŋ́he auuaiiąm dąnmahi yat̰ ϑβā diduuīṣ̌ma	Pet
+Y68	68.1b	aēṣ̌a zaoϑra paiti.jamiiāt̰ tauua ahurāne ahurahe haomauuaiti gaomauuaiti haδānaēpatauuaiti	Pet
+Y68	68.2a	xṣ̌uuīδaēca āzūtaiiaēca māuuaiiaca zaoϑre paiti.jamiiā̊ dasuuarə baēṣ̌azāica fradaiϑe varədaϑāica	Pet
+Y68	68.2b	hauuaŋhe aṣ̌auuastāica haosrauuaŋhe huruniiāica vərəϑraγne frādat̰.gaēϑāica	Pet
+Y68	68.3a	yazamaide ϑβā ahurāne ahurahe vaŋhə̄uš manaŋhō zaoϑrābiiō	Pet
+Y68	68.3b	yazamaide ϑβā ahurāne ahurahe vaŋhə̄uš uxδahe zaoϑrābiiō	Pet
+Y68	68.3c	yazamaide ϑβā ahurāne ahurahe vaŋhə̄uš š́iiaoϑnahe zaoϑrābiiō	Pet
+Y68	68.4a	sūkāi manaŋhe sūkāi vacaŋhe sūkāi š́iiaoϑnahe hauuaŋhāi urune fradaϑāi gaēϑanąm	Pet
+Y68	68.4b	hauuaŋhāi aṣ̌auuastanąm	Pet
+Y68	68.5a	dāiiā̊.mē ahurāne ahurahe vahištəm ahūm aṣ̌aonąm raocaŋhəm vīspō.xᵛāϑrəm	Pet
+Y68	68.5b	dāiiā̊.mē ahurāne ahurahe nairiiąm āsnąm frazaṇtīm yā mē frāδaiiāt̰	Pet
+Y68	68.5c	nmānəmca vīsəmca zaṇtūmca dax́iiūmca daiŋ́husastīmca	Pet
+Y68	68.6a	ϑβąm ahurānīm yazamaide	Pet
+Y68	68.6b	zraiiō vouru.kaṣ̌əm yazamaide	Pet
+Y68	68.6c	vīspā̊sca āpō yazamaide	Pet
+Y68	68.6d	yā̊ zəmā armaēštā̊ frātat̰.caratasca xąiiā̊ ϑraotō.stātasca parṣ̌uiiā̊ vairiiā̊sca	Pet
+Y68	68.7a	ana yasnāat̰ca vahmāat̰ca yaϑa ā̊ŋhąm asti dāitiiōtəmō yasnasca vahmasca	Pet
+Y68	68.7b	aṣ̌āt̰ haca yat̰ vahištāt̰	Pet
+Y68	68.7c	āpō vaŋuhīš vahištā̊ mazdaδātā̊ aṣ̌aonīš yazamaide	Pet
+Y68	68.7d	apąm vaŋuhīnąm yazamaide	Pet
+Y68	68.8a	xṣ̌uuīδa āzūiti yazamaide	Pet
+Y68	68.8b	tacat̰.āpa uxṣ̌iiat̰.uruuara āzōiš daēuuō.dātahe hamōistri auuaiŋ́hā̊ mūš auuaiŋ́hā̊ pairikaiiāi	Pet
+Y68	68.8c	paitištātaiiaēca paitiscaptaiiaēca paititarətaiiaēca paitiiaogət̰.t̰baēṣ̌ahiiāica aṣ̌əmaoγaheca anaṣ̌aonō sāstraheca pouru.mahrkahe paitištātə̄e	Pet
+Y68	68.8d	daēuuaheca t̰baēṣ̌aŋhō maš́iieheca	Pet
+Y68	68.9a	surunuiiā̊.nō yasnəm ahurāne ahurahe	Pet
+Y68	68.9b	xṣ̌nuiiā̊.nō yasnəm ahurāne ahurahe	Pet
+Y68	68.9c	upa.nō yasnəm āhīṣ̌a	Pet
+Y68	68.9d	āca.nō jamiiā̊ auuaŋhe aš.yeštica huiieštica hufrabərətica zaoϑranąm	Pet
+Y68	68.10a	yō vō āpō vaŋuhīš yazāite ahurānīš ahurahe vahištābiiō zaoϑrābiiō	Pet
+Y68	68.10b	sraēštābiiō zaoϑrābiiō dahmō.pairi.aŋharštābiiō zaoϑrābiiō	Pet
+Y68	68.11a	ahmāi raēšca xᵛarənasca ahmāi tanuuō druuatātəm ahmāi tanuuō vazduuarə	Pet
+Y68	68.11b	ahmāi tanuuō vərəϑrəm ahmāi īštīm pouruš.xᵛāϑrąm ahmāi āsnąmcit̰ frazaṇtīm	Pet
+Y68	68.11c	ahmāi darəγąm darəγō.jītīm ahmāi vahištəm ahūm aṣ̌aonąm raocaŋhəm vīspō.xᵛāϑrəm	Pet
+Y68	68.12a	dāiiata vaŋuhīš āpō māuuaiiaca zaoϑre yazəmnāi ahmākəmca mazdaiiasnanąm frāiiazəmnanąm	Pet
+Y68	68.12b	haṣ̌ąmca hāuuištanąmca aēϑrapaitinąmca aēϑriianąmca narąmca nāirinąmca apərənāiiūkanąmca kairikanąmca vāstriiāuuarəzanąmca	Pet
+Y68	68.13a	yōi vaŋhaϑra framaniieiṇte vītarə.ązahiieheca paiti vītarə.t̰baēṣ̌ahiieheca pairi haēnaiiā̊sca vōiγnāuiiō	Pet
+Y68	68.13b	auruuaϑaēibiiasca parō t̰biṣ̌iiaṇbiiō razištahe paϑō aēṣ̌əmca vaēδəmca	Pet
+Y68	68.13c	yō asti razištō ā aṣ̌āt̰ vahištəmca ahūm aṣ̌aonąm raocaŋhəm vīspō.xᵛāϑrəm	Pet
+Y68	68.13d	yaϑā ahū vairiiō … (2)	Pet
+Y68	68.14a	huṣ̌iti rāmō.ṣ̌iti darəγō.ṣ̌iti ite vīse āfrīnāmi yahmat̰ haca imā̊ zaoϑrā̊	Pet
+Y68	68.14b	huṣ̌iti rāmō.ṣ̌iti darəγō.ṣ̌iti vīspaiiāi vīse māzdaiiasne āfrīnāmi	Pet
+Y68	68.14c	hubərəti ušta.bərəti vaṇta.bərəti ātarš āfrīnāmi	Pet
+Y68	68.14d	huiiešti tauua ahurāne āfrīnāmi	Pet
+Y68	68.15a	rāma xᵛāstrəm aiŋ́hā̊ daiŋ́hə̄uš āfrīnāmi	Pet
+Y68	68.15b	dasuuarə baēṣ̌aza āfrīnāmi yūṣ̌mākəm dahmanąm narąm aṣ̌aonąm	Pet
+Y68	68.15c	vīspe āfrīnāmi kə asti vohu aṣ̌auua aṇtarə ząm asmanəmca	Pet
+Y68	68.15d	hazaŋrəm baēṣ̌azanąm baēuuarə baēṣ̌azanąm	Pet
+Y68	68.16a	vasasca.tū ahura mazda uštāca xṣ̌aēṣ̌a hauuanąm dāmanąm …	Pet
+Y68	68.18a	yā āhūiriš zaraϑuštriš	Pet
+Y68	68.19a	rauuasca xᵛāϑrəmca …	Pet
+Y68	68.19b	druuatō stōiš	Pet
+Y68	68.19c	aϑa jamiiāt̰ yaϑa āfrīnāmi	Pet
+Y68	68.20a	humatanąm hūxtanąm huuarštanąm	Pet
+Y68	68.20b	iiadacā aniiadacā	Pet
+Y68	68.20c	vərəziiamnanąmcā vāuuərəzananąmcā	Pet
+Y68	68.20d	mahī aibī.jarətārō naēnaēstārō	Pet
+Y68	68.20e	yaϑanā vohunąm mahī (2)	Pet
+Y68	68.21a	vaŋuhīm iδāt̰ ādąm vaŋuhīm aṣ̌īm āca nica mrūmaide	Pet
+Y68	68.21b	īžā̊ yaoštaiiō	Pet
+Y68	68.21c	apō at̰ yazamaide	Pet
+Y68	68.21d	ūitī yā və̄ vaŋuhīš	Pet
+Y68	68.21e	apascā vā̊ (3)	Pet
+Y68	68.21f	jaiδiiamnā̊ nō yūžəm dasta xṣ̌aiiamnā̊ raēšca xᵛarənasca	Pet
+Y68	68.21g	āpō dasta nō təm yānəm yō yūṣ̌mat̰ parō frauuistō	Pet
+Y68	68.22a	nəmō ahurāi mazdāi	Pet
+Y68	68.22b	nəmō aməṣ̌aēibiiō spəṇtaēibiiō	Pet
+Y68	68.22c	nəmō miϑrāi vouru.gaoiiaoitə̄e	Pet
+Y68	68.22d	nəmō huuarəxṣ̌aētāi auruuat̰.aspāi	Pet
+Y68	68.22e	nəmō ābiiō dōiϑrābiiō yā̊ ahurahe mazdā̊	Pet
+Y68	68.22f	nəmō gə̄uš	Pet
+Y68	68.22g	nəmō gaiiehe	Pet
+Y68	68.22h	nəmō zaraϑuštrahe spitāmahe aṣ̌aonō frauuaṣ̌ə̄e	Pet
+Y68	68.22i	nəməm vīspaiiā̊ aṣ̌aonō stōiš haiϑiiāica bauuąiϑiiāica būš́iiąiϑiiāica	Pet
+Y68	68.23a	vohū uxṣ̌iiā manaŋhā xṣ̌aϑrā aṣ̌ācā uštā tanūm (3)	Pet
+Y68	68.23b	imā raocā̊ barəzištəm barəzimanąm (3)	Pet
+Y68	68.23c	yahmī spəṇtā ϑβā mainiiū uruuaēsē jasō (3)	Pet
+Y68	68.23d	aṣ̌əm vohū vahištəm astī	Pet
+Y68	68.23e	uštā astī uštā ahmāi	Pet
+Y68	68.23f	hiiat̰ aṣ̌āi vahištāi aṣ̌əm (3)	Pet
+Y68	68.23g	frauuarāne …	Pet
+Y68	68.23h	hāuuanə̄e …	Pet
+Y68	68.23i	sāuuaŋhə̄e …	Pet
+Y68	68.23j	raϑβąm … frasastaiiaēca	Pet
+Y68	68.23k	yaϑā ahū vairiiō zaotā frā.mē mrūtē	Pet
+Y68	68.23l	yaϑā ahū vairiiō yō zaotā frā.mē mrūtē	Pet
+Y68	68.23m	aϑā ratuš aṣ̌āt̰cīt̰ haca frā aṣ̌auua vīδuuā̊ mraotū	Pet
+Y68	68.24a	nəmō və̄ gāϑā̊ aṣ̌aonīš	Pet
+Y68	68.24b	spəṇtā mainiiū …	Pet
+Y68	68.24c	ārmaitī ahurō (2)	Pet
+Y68	68.24d	ahiiā maniiə̄uš spə̄ništahiiā vahištəm	Pet
+Y68	68.24e	hizuuā …	Pet
+Y68	68.24f	iṣ̌əṇtō vāurāitē	Pet
+Y68	68.24g	spəṇtā mainiiū … (2)	Pet
+Y68	68.24h	aṣ̌əm vohū … (3)	Pet
+Y68	68.24i	spəṇtā.mainiiūm hāitīm paitiiāpąm yazamaide	Pet
+Y68	68.24j	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y69	69.1a	yeŋ́hē mē aṣ̌āt̰ hacā vahištəm yesnē paitī vaēdā mazdā̊ ahurō	Pet
+Y69	69.1b	yōi ā̊ŋharəcā həṇticā	Pet
+Y69	69.1c	tą yazāi xᵛāiš nāmə̄nīš pairicā jasāi vaṇtā	Pet
+Y69	69.1d	vohu manō vahištəm	Pet
+Y69	69.2a	yeŋ́hē mē … vaṇtā	Pet
+Y69	69.2b	aṣ̌əm vohū vahištəm astī (2)	Pet
+Y69	69.2c	yeŋ́hē mē …	Pet
+Y69	69.3a	vaṇtā vohū xṣ̌aϑrəm vairīm bāgəm aibī.bairištəm (3)	Pet
+Y70	70.1a	tą yazāi	Pet
+Y70	70.1b	təm pairi.jasāi vaṇtā yą aməṣ̌ə̄ spəṇtə̄ huxṣ̌aϑrə̄ huδā̊ŋhō aēṣ̌a aibi.gərəṇte	Pet
+Y70	70.1c	təm baγəm	Pet
+Y70	70.1d	təm ratūm yazamaide	Pet
+Y70	70.1e	yim ahurəm mazdąm daδuuā̊ŋhəm rapaṇtəm tarṣ̌uuā̊ŋhəm vīspa vohu	Pet
+Y70	70.1f	təm ratūm yazamaide	Pet
+Y70	70.1g	yim zaraϑuštrəm spitāməm	Pet
+Y70	70.2a	tā.nō dāta	Pet
+Y70	70.2b	tā ərəzuuāna frauuaocāma fraca vaocāma yā ahurahe mazdā̊	Pet
+Y70	70.2c	yā vaŋhə̄uš manaŋhō yā aṣ̌ahe vahištahe yā xṣ̌aϑrahe vairiiehe	Pet
+Y70	70.2d	yā spəṇtaiiā̊ ārmatōiš yā hauruuatā̊ amərətātā̊	Pet
+Y70	70.2e	yā gə̄uš taṣ̌ne gə̄uš urune yā āϑre ahurahe mazdā̊	Pet
+Y70	70.3a	yā sraoṣ̌ahe aṣ̌iiehe yā raṣ̌naoš razištahe yā miϑrahe vouru.gaoiiaotōiš	Pet
+Y70	70.3b	yā vātahe aṣ̌aonō yā daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš	Pet
+Y70	70.3c	yā dahmaiiā̊ vaŋhuiiā̊ āfritōiš yā dahmaiiā̊ vaŋhuiiā̊ anādruxtōiš	Pet
+Y70	70.3d	yā dahmaiiā̊ vaŋhuiiā̊ anauuauruxtōiš	Pet
+Y70	70.4a	yaϑa īža vācim nāṣ̌īma	Pet
+Y70	70.4b	yaϑa vā saoš́iiaṇtō dax́iiunąm suiiamna vācim barəṇtū	Pet
+Y70	70.4c	buiiama saoš́iiaṇtō	Pet
+Y70	70.4d	buiiama vərəϑrājanō	Pet
+Y70	70.4e	buiiama ahurahe mazdā̊ friia vāzišta astaiiō yōi narō aṣ̌auuanō	Pet
+Y70	70.4f	humatāiš mainimna hūxtāiš mruuatō huuarštāiš vərəziiaṇtō	Pet
+Y70	70.5a	yaϑā.nə̄ ā vohū jimat̰ manaŋhā	Pet
+Y70	70.5b	ā vohū uruuāṣ̌at̰ āgəmat̰ tā	Pet
+Y70	70.5c	kā.mə̄ uruuā vohū uruuāṣ̌at̰ āgəmat̰ tā	Pet
+Y70	70.6a	apąm vaŋuhīnąm yazamaide	Pet
+Y70	70.6b	frāitīmca paititīmca aibijarətīmca	Pet
+Y70	70.6c	bərəzaṇtəm ahurəm xṣ̌aϑrīm xṣ̌aētəm apąm napātəm auruuat̰.aspəm yazamaide	Pet
+Y70	70.6d	vīspaiiā̊ aṣ̌aonō stōiš yasnāica vahmāica xṣ̌naoϑrāica frasastaiiaēca	Pet
+Y70	70.6e	sraoṣ̌ō astu	Pet
+Y70	70.7a	sraoṣ̌əm aṣ̌īm yazamaide	Pet
+Y70	70.7b	ratūm bərəzaṇtəm yazamaide	Pet
+Y70	70.7c	yim ahurəm mazdąm yō aṣ̌ahe apanōtəmō yō aṣ̌ahe jaγmūštəmō	Pet
+Y70	70.7d	vīspa srauuā̊ zaraϑuštri yazamaide	Pet
+Y70	70.7e	vīspaca huuaršta š́iiaoϑna yazamaide	Pet
+Y70	70.7f	varštaca varəš́iiamnaca	Pet
+Y70	70.7g	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y71	71.1a	pərəsat̰ fraṣ̌aoštrō aṣ̌auua aṣ̌auuanəm zaraϑuštrəm	Pet
+Y71	71.1b	paiti.mrūiδi pauruuatarə zaraϑuštra kat̰ asti raϑβąm framərətiš kat̰ gāϑanąm haṇkərətiš	Pet
+Y71	71.2a	āat̰ aoxta zaraϑuštrō	Pet
+Y71	71.2b	ahurəm mazdąm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y71	71.2c	zaraϑuštrəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y71	71.2d	zaraϑuštrahe aṣ̌aonō frauuaṣ̌īm yazamaide	Pet
+Y71	71.2e	aməṣ̌ə̄ spəṇtə̄ aṣ̌aonąm yazamaide	Pet
+Y71	71.3a	aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y71	71.3b	astuuatō manahiiāca apanōtəməm raϑβąm yazamaide	Pet
+Y71	71.3c	yaētuštəməm yazatanąm haŋhanuštəməm aṣ̌ahe raϑβąm aiβinasąstəməm	Pet
+Y71	71.3d	jaγmūštəmąm aṣ̌aonō aṣ̌ahe raϑβō ratufritīm yazamaide	Pet
+Y71	71.4a	ahurəm mazdąm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y71	71.4b	vīspəmca kərəfš ahurahe mazdā̊ yazamaide	Pet
+Y71	71.4c	vīspə̄sca aməṣ̌ə̄ spəṇtə̄ yazamaide	Pet
+Y71	71.4d	vīspaēca aṣ̌ahe ratauuō yazamaide	Pet
+Y71	71.4e	vīspąmca daēnąm māzdaiiasnīm yazamaide	Pet
+Y71	71.4f	vīspəmca afsmanəm yazamaide	Pet
+Y71	71.5a	vīspəmca mąϑrəm spəṇtəm yazamaide	Pet
+Y71	71.5b	vīspəmca dātəm vīdōiiūm yazamaide	Pet
+Y71	71.5c	vīspąmca darəγąm upaiianąm yazamaide	Pet
+Y71	71.5d	vīspaēca aṣ̌auuanō mainiiauuaca yazata gaēϑiiāca yazamaide	Pet
+Y71	71.5e	vīspā̊sca aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō yazamaide	Pet
+Y71	71.6a	vīspāca dāma mazdaδāta aṣ̌aonīš yazamaide	Pet
+Y71	71.6b	yā aṣ̌auua.dāta aṣ̌auua.fraϑβaršta aṣ̌auua.t̰kaēṣ̌a aṣ̌auua.frāiiašta aṣ̌aoni aṣ̌auuabiiō yahmiiāca aṣ̌auuabiiō	Pet
+Y71	71.6c	vīspaēca paṇca gāϑā̊ aṣ̌aonīš yazamaide	Pet
+Y71	71.6d	vīspəmca yasnəm frāitīmca paititīmca aibijarətīmca yazamaide	Pet
+Y71	71.7a	vīspāca staota yesniia yazamaide	Pet
+Y71	71.7b	vīspaēca vācō mazdō.fraoxta yazamaide	Pet
+Y71	71.7c	yōi həṇti dušmatəm jaγništa yōi həṇti dužūxtəm jaγništa	Pet
+Y71	71.7d	yōi həṇti dužuuarštəm jaγništa yōi həṇti aiβi.karəta dušmatahe	Pet
+Y71	71.7e	yōi həṇti aiβi.karəta dužūxtahe yōi həṇti aiβi.karəta dužuuarštahe	Pet
+Y71	71.8a	yōi aipi.kərəṇtəṇti vīspəm dušmatəm yōi aipi.kərəṇtəṇti vīspəm dužūxtəm	Pet
+Y71	71.8b	yōi aipi.kərəṇtəṇti vīspəm dužuuarštəm mąnaiiən ahe yaϑa ātarš huš́əm aēsməm	Pet
+Y71	71.8c	yaoždātəm hupairīštəm aipi.kərəṇtaiti hāuuaiieiti dažaiti vīspanąmca aētaēṣ̌ąm vacąm	Pet
+Y71	71.8d	aojasca vərəϑrəmca xᵛarənasca zauuarəca yazamaide	Pet
+Y71	71.9a	vīspā̊ āpō xā̊ paiti ϑraotō.stātasca yazamaide	Pet
+Y71	71.9b	vīspā̊ uruuarā̊ uruϑmīšca paiti varṣ̌ajīšca yazamaide	Pet
+Y71	71.9c	vīspąmca ząm yazamaide	Pet
+Y71	71.9d	vīspəmca asmanəm yazamaide	Pet
+Y71	71.9e	vīspə̄sca strə̄ušca mā̊ŋhəmca huuarəca yazamaide	Pet
+Y71	71.9f	vīspa anaγra raocā̊ yazamaide	Pet
+Y71	71.9g	vīspąmca gąm upāpąmca upasmąmca fraptərəjātąmca rauuascarātąmca caŋraŋhācasca yazamaide	Pet
+Y71	71.10a	vīspe tē ahurō mazdā̊ huuapō vaŋuhīš dāmąn aṣ̌aonīš yazamaide	Pet
+Y71	71.10b	yāiš dadāϑa pouruca vohuca yōi tē həṇti yasniiāca vahmiiāca	Pet
+Y71	71.10c	aṣ̌āt̰ haca yat̰ vahištāt̰	Pet
+Y71	71.10d	vīspā̊sca garaiiō aṣ̌axᵛāϑrā̊ yazamaide	Pet
+Y71	71.10e	vīspā̊sca varaiiō mazdaδātā̊ yazamaide	Pet
+Y71	71.10f	vīspaēca ātarō yazamaide	Pet
+Y71	71.10g	vīspaēca vācō aršuxδa yazamaide	Pet
+Y71	71.11a	vīspaēca aēte aṣ̌iš.hāgət̰ ārmaitiš.hāgət̰ yazamadaēca nipātaiiaēca nišaŋharətaiiaēca harəϑrāica aiβiiāxštrāica	Pet
+Y71	71.11b	hauuaŋhum mē buiiata	Pet
+Y71	71.11c	gāϑābiiō spəṇtābiiō ratuxṣ̌aϑrābiiō aṣ̌aonibiiō zbaiiemi yazamadaēca nipātaiiaēca nišaŋharətaiiaēca harəϑrāica aiβiiāxštrāica	Pet
+Y71	71.11d	hauuaŋhum mē buiiata	Pet
+Y71	71.11e	māuuōiia hauuāi urune zbaiiemi yazamadaēca nipātaiiaēca nišaŋharətaiiaēca harəϑrāica aiβiiāxštrāica	Pet
+Y71	71.12a	hauruuatātəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y71	71.12b	amərətatātəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y71	71.12c	āhūirīm fraṣ̌nəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y71	71.12d	āhūirīm t̰kaēṣ̌əm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y71	71.12e	yasnəm sūrəm haptaŋhāitīm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y71	71.13a	huuō aṣ̌auua zaraϑuštrō uruuaϑəm ϑrātārəm isōit̰	Pet
+Y71	71.13b	aṣ̌auuanəm tē aṣ̌aonat̰ āfiieiδiiāi mraomi	Pet
+Y71	71.13c	uruuaϑəm uruuaϑāt̰ tat̰ zī vaŋhō	Pet
+Y71	71.13d	huuō zī druuā̊ yə̄ druuāite vahištō	Pet
+Y71	71.13e	huuō aṣ̌auua yahmāi aṣ̌auua friiō	Pet
+Y71	71.14a	aēte.zī vācō vahišta ahurō mazdā̊ frāmraot̰ zaraϑuštrāi	Pet
+Y71	71.14b	aēte.zī zaraϑuštra ustəme uruuaēse gaiiehe framrūiδi	Pet
+Y71	71.15a	yeiδi.zī zaraϑuštra aēte vācō ustəme uruuaēse gaiiehe framrauuāi	Pet
+Y71	71.15b	pairi.tē tanauua azəm yō ahurō mazdā̊	Pet
+Y71	71.15c	uruuānəm haca acištāt̰ aŋhaot̰ auuauuaitiia bązasca fraϑasca pairi.tanuiia	Pet
+Y71	71.15d	yaϑa īm zā̊	Pet
+Y71	71.15e	astica īm zā̊ auuaiti bązō yauuaiti fraϑascit̰	Pet
+Y71	71.16a	yaϑa vaṣ̌i aṣ̌āum	Pet
+Y71	71.16b	iδa aŋhō aṣ̌auua frapāraiiā̊ŋhe	Pet
+Y71	71.16c	uruuānəm tarō cinuuatō pərətūm vahištahe aŋhə̄uš aṣ̌auua jasō	Pet
+Y71	71.16d	uštauuaitīm gāϑąm srāuuaiiō uštatātəm nimraomnō	Pet
+Y71	71.16e	uštā ahmāi …	Pet
+Y71	71.16f	gaēm manaŋhō	Pet
+Y71	71.17a	varəzəmca haomanaŋhəmca yazamaide	Pet
+Y71	71.17b	haomanaŋhəmca varəzəmca yazamaide	Pet
+Y71	71.17c	paitištātə̄e təmaŋhąm paitištātə̄e xṣ̌aiiasca amaiiauuaiiā̊sca (3)	Pet
+Y71	71.17d	dasuuarəca baēṣ̌azəmca yazamaide	Pet
+Y71	71.17e	fradaϑəmca varədaϑəmca yazamaide	Pet
+Y71	71.17f	paitištātə̄e axtinąmca astarəmanąmca	Pet
+Y71	71.18a	vāca haṇkərəϑa yazamaide	Pet
+Y71	71.18b	gāϑanąm auuāurusta yazamaide	Pet
+Y71	71.18c	gāϑā̊ spəṇtā̊ ratuxṣ̌aϑrā̊ aṣ̌aonīš yazamaide	Pet
+Y71	71.18d	staota yesniia yazamaide	Pet
+Y71	71.18e	yā dātā aŋhə̄uš paouruiiehiiā	Pet
+Y71	71.18f	hauruuąm haṇdāitīm staotanąm yesniianąm yazamaide	Pet
+Y71	71.18g	haom uruuānəm yazamaide	Pet
+Y71	71.18h	hauuąm frauuaṣ̌īm yazamaide	Pet
+Y71	71.19a	dahmąm vaŋuhīm āfritīm yazamaide	Pet
+Y71	71.19b	dahməmca narəm aṣ̌auuanəm yazamaide	Pet
+Y71	71.19c	uγrəm taxməm dāmōiš upamanəm yazatəm yazamaide	Pet
+Y71	71.20a	imā̊ apasca zəmasca uruuarā̊sca yazamaide	Pet
+Y71	71.20b	imā̊ asā̊sca ṣ̌ōiϑrā̊sca gaoiiaoitīšca maēϑaniiā̊sca auuō.xᵛarənā̊sca yazamaide	Pet
+Y71	71.20c	iməmca ṣ̌ōiϑrahe paitīm yazamaide	Pet
+Y71	71.20d	yim ahurəm mazdąm	Pet
+Y71	71.21a	ratauuō vīspe mazišta yazamaide	Pet
+Y71	71.21b	aiiara asniia māhiia yāiriia sarəδa	Pet
+Y71	71.22a	aṣ̌āunąm vaŋuhīš sūrā̊ spəṇtā̊ frauuaṣ̌aiiō staomi zbaiiemi ufiiemi yazamaide	Pet
+Y71	71.22b	nmāniiā̊ vīsiiā̊ zaṇtumā̊ dāx́iiumā̊ zaraϑuštrōtəmā̊	Pet
+Y71	71.23a	ātrəm ahurahe mazdā̊ puϑrəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y71	71.23b	haδa.zaoϑrəm haδa.aiβiiā̊ŋhanəm	Pet
+Y71	71.23c	imat̰ barəsma aṣ̌aiia frastarətəm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+Y71	71.23d	apąm naptārəm yazamaide	Pet
+Y71	71.23e	nairīm saŋhəm yazamaide	Pet
+Y71	71.23f	taxməm dāmōiš upamanəm yazatəm yazamaide	Pet
+Y71	71.23g	iristanąm uruuąnō yazamaide	Pet
+Y71	71.23h	yā̊ aṣ̌aonąm frauuaṣ̌aiiō	Pet
+Y71	71.24a	ratūm bərəzaṇtəm yazamaide	Pet
+Y71	71.24b	yim ahurəm mazdąm yō aṣ̌ahe apanōtəmō yō aṣ̌ahe jaγmūštəmō	Pet
+Y71	71.24c	vīspa srauuā̊ zaraϑuštri yazamaide	Pet
+Y71	71.24d	vīspaca huuaršta š́iiaoϑna yazamaide	Pet
+Y71	71.24e	varštaca varəš́iiamnaca	Pet
+Y71	71.24f	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y71	71.24g	yaϑā ahū vairiiō … (2)	Pet
+Y71	71.25a	gauue aδāiš tāiš š́iiaoϑanāiš yāiš vahištāiš fraēš́iiāmahī	Pet
+Y71	71.25b	at̰ ax́iiāi aṣ̌ā mazdā̊ uruuarā̊ vaxṣ̌at̰	Pet
+Y71	71.26a	vasasca.tū ahura mazda …	Pet
+Y71	71.28a	yā āhūiriš zaraϑuštriš	Pet
+Y71	71.29a	yaϑa.nō ā̊ŋhąm š́iiātō manā̊ vahištō uruuąnō xᵛāϑrauuaitīš tanuuō həṇti	Pet
+Y71	71.29b	vahištō aŋhuš ākā̊scōit̰ āhūire mazda jasəṇtąm	Pet
+Y71	71.30a	aṣ̌a vahišta	Pet
+Y71	71.30b	aṣ̌a sraēšta darəsāma ϑβā pairi ϑβā jamiiama haməm ϑβā haxma	Pet
+Y71	71.30c	aṣ̌əm vohū … (3)	Pet
+Y71	71.31a	yaϑā ahū vairiiō … (4)	Pet
+Y71	71.31b	aṣ̌əm vohū … (3)	Pet
+Y71	71.31c	ahunəm vairīm yazamaide	Pet
+Y71	71.31d	aṣ̌əm vahištəm sraēštəm aməṣ̌əm spəṇtəm yazamaide	Pet
+Y71	71.31e	yeŋ́hē hātąm … tā̊scā yazamaide	Pet
+Y72	72.1a	ahunəmca vairīm fraēš́iiāmahī aṇtarəca ząm aṇtarəca asmanəm	Pet
+Y72	72.1b	aṣ̌əmca vahištəm fraēš́iiāmahī aṇtarəca ząm aṇtarəca asmanəm	Pet
+Y72	72.1c	yeŋ́hē.hātąmca hufrāiiaštąm fraēš́iiāmahī aṇtarəca ząm aṇtarəca asmanəm	Pet
+Y72	72.1d	dahmaheca narš aṣ̌aonō dahmąmca vaŋuhīm āfritīm fraēš́iiāmahī aṇtarəca ząm	Pet
+Y72	72.1e	aṇtarəca asmanəm	Pet
+Y72	72.2a	hamistaiiaēca nižbərətaiiaēca aṇgrahe maniiə̄uš mat̰.dāmanō duždāmanō pouru.mahrkahe	Pet
+Y72	72.2b	hamistaiiaēca nižbərətaiiaēca kaxᵛarəδanąmca kaxᵛarəiδinąmca	Pet
+Y72	72.2c	hamistaiiaēca nižbərətaiiaēca kaxᵛarəδaheca kaxᵛarəiδiiā̊sca	Pet
+Y72	72.3a	hamistaiiaēca nižbərətaiiaēca kaiiaδanąmca kaiieiδinąmca	Pet
+Y72	72.3b	hamistaiiaēca nižbərətaiiaēca kaiiaδaheca kāiδiiā̊sca	Pet
+Y72	72.3c	hamistaiiaēca nižbərətaiiaēca tāiiunąmca hazasnąmca	Pet
+Y72	72.3d	hamistaiiaēca nižbərətaiiaēca zaṇdąmca yātumatąmca	Pet
+Y72	72.3e	hamistaiiaēca nižbərətaiiaēca miϑrō.ziiąmca miϑrō.drujəmca	Pet
+Y72	72.4a	hamistaiiaēca nižbərətaiiaēca aṣ̌auuaγnąmca aṣ̌auua.t̰baēṣ̌ąmca	Pet
+Y72	72.4b	hamistaiiaēca nižbərətaiiaēca aṣ̌əmaoγaheca anaṣ̌aonō sāstraheca pouru.mahrkahe	Pet
+Y72	72.4c	hamistaiiaēca nižbərətaiiaēca kahe kahiiācīt̰ druuatąm araϑβiiō.manaŋhąm araϑβiiō.vacaŋhąm araϑβiiō.š́iiaoϑənanąm spitama zaraϑuštra	Pet
+Y72	72.5a	kaϑa drujəm nīš ahmat̰ ā nīš.nāṣ̌āma	Pet
+Y72	72.5b	nīš.nāṣ̌āma saoš́iiaṇtō drujəm	Pet
+Y72	72.5c	kaϑa nīš.nāṣ̌āma yaϑa hīm janāma xṣ̌aiiamnō axṣ̌aiiamanąm	Pet
+Y72	72.5d	vīspāiš haca karṣ̌uuąn yāiš hapta hamistə̄e nižbərətə̄e vīspaiiā̊ druuatō stōiš	Pet
+Y72	72.5e	stauuas aṣ̌ā yə̄ hudā̊ yōi həṇtī …	Pet
+Y72	72.5f	yaϑā ahū vairiiō aṣ̌āt̰cīt̰ hacā … (2) …	Pet
+Y72	72.6a	yasnəmca vahməmca aojasca zauuarəca āfrīnāmi	Pet
+Y72	72.6b	ahurahe mazdā̊ raēuuatō xᵛarənaŋuhatō aməṣ̌anąm spəṇtanąm miϑrahe vouru.gaoiiaotōiš rāmanasca xᵛāstrahe	Pet
+Y72	72.7a	huuarəxṣ̌aētahe aməṣ̌ahe …	Pet
+Y72	72.7b	vīspaēṣ̌ąm yazatanąm …	Pet
+Y72	72.7c	nabānazdištanąm frauuaṣ̌inąm	Pet
+Y72	72.8a	yasnəmca vahməmca aojasca zauuarəca āfrīnāmi	Pet
+Y72	72.8b	tauua ātarš puϑra ahurahe mazdā̊	Pet
+Y72	72.8c	aṣ̌əm vohū … (3)	Pet
+Y72	72.8d	yaϑā ahū vairiiō … (2)	Pet
+Y72	72.8e	yasnəmca … āfrīnāmi	Pet
+Y72	72.8f	ahurahe mazdā̊ …	Pet
+Y72	72.8g	nabānazdištanąm frauuaṣ̌inąm	Pet
+Y72	72.8h	yasnəmca … āfrīnāmi	Pet
+Y72	72.8i	tauua ātarš puϑra ahurahe mazdā̊	Pet
+Y72	72.8j	aṣ̌əm vohū …	Pet
+Y72	72.9a	ahmāi raēšca … vīspō.xᵛāϑrəm	Pet
+Y72	72.9b	aṣ̌əm vohū …	Pet
+Y72	72.9c	hazaŋrəm baēṣ̌azanąm baēuuarə baēṣ̌azanąm (3)	Pet
+Y72	72.9d	aṣ̌əm vohū … jasa.mē	Pet
+Y72	72.9e	auuaŋhe mazda (3) amahe hutāštahe huraoδahe vərəϑraγnahe ahuraδātahe	Pet
+Y72	72.9f	vanaiṇtiiā̊sca uparatātō	Pet
+Y72	72.10a	rāmanasca xᵛāstrahe vaiiaoš uparō.kairiiehe taraδātō aniiāiš dāmąn	Pet
+Y72	72.10b	aētat̰ tē vaiiō yat̰ tē asti spəṇtō.mainiiaom ϑβāṣ̌ahe xᵛaδātahe	Pet
+Y72	72.10c	zruuānahe akaranahe zruuānahe darəγō.xᵛaδātahe	Pet
+Y72	72.10d	aṣ̌əm vohū …	Pet
+Y72	72.11a	aēuuō paṇtā̊ yō aṣ̌ahe	Pet
+Y72	72.11b	vīspe aniiaēṣ̌ąm apaṇtąm aŋrahe mainiiə̄uš nasištąm daēnąm daēuuaiiasnanąm parājītīm maš́iiānąm frākərəitīm …	Pet
+FR	28.0a	yānīm manō yānīm vacō	Pet
+FR	28.0b	yānīm š́iiaoϑnəm aṣ̌aonō zaraϑuštrahe	Pet
+FR	28.0c	fərā aməṣ̌ā spəṇtā gāϑā̊ gə̄uruuāin	Pet
+FR	28.0d	nəmō və̄ gāϑā̊ aṣ̌aonīš	Pet
+FR	28.12e	ahiiāsąm hāitīm yazamaide	Pet
+FR	29.12e	xṣ̌māuuiia.gə̄uš.uruuąm hāitīm yazamaide	Pet
+FR	30.12e	at̰.tāuuaxṣ̌iiąm hāitīm yazamaide	Pet
+FR	31.23e	tā.və̄.uruuātąm hāitīm yazamaide	Pet
+FR	32.17e	xᵛaētumaiϑiiə̄m hāitīm yazamaide	Pet
+FR	33.15e	yaϑāišiϑąm hāitīm yazamaide	Pet
+FR	34.16e	yā.š́iiaoϑanąm hāitīm yazamaide	Pet
+FR	34.16f	ahunauuaitīm gāϑąm aṣ̌aonīm aṣ̌ahe ratūm yazamaide	Pet
+FR	34.16g	ahunauuaitiiā̊ gāϑaiiā̊ haṇdātā yazamaide	Pet
+FR	35.1a	ahurəm mazdąm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+FR	35.1b	aməṣ̌ā spəṇtā huxṣ̌aϑrā huδā̊ŋhō yazamaide	Pet
+FR	35.1c	vīspąm aṣ̌aonō stīm yazamaide	Pet
+FR	35.1d	mainiiəuuīmcā gaēϑiiąmcā bərəjā vaŋhə̄uš aṣ̌ahe bərəjā daēnaiiā̊ vaŋhuiiā̊ māzdaiiasnōiš (2)	Pet
+FR	41.8a	yasnəm sūrəm haptaŋhāitīm aṣ̌auuanəm aṣ̌ahe ratūm yazamaide	Pet
+FR	43.0a	nəmō və̄ gāϑā̊ aṣ̌aonīš	Pet
+FR	43.17d	uštāuuaitīm hāitīm yazamaide	Pet
+FR	44.21d	tat̰.ϑβā.pərəsąm hāitīm yazamaide	Pet
+FR	45.12d	at̰.frauuaxṣ̌iiąm hāitīm yazamaide	Pet
+FR	46.20d	kamnamaēząm hāitīm yazamaide	Pet
+FR	46.20e	uštauuaitīm gāϑąm aṣ̌aonīm aṣ̌ahe ratūm yazamaide	Pet
+FR	46.20f	uštauuaitiiā̊ gāϑaiiā̊ haṇdātā yazamaide	Pet
+FR	47.0a	nəmō və̄ gāϑā̊ aṣ̌aonīš	Pet
+FR	47.7d	spəṇtā.mainiiūm hāitīm yazamaide	Pet
+FR	48.13d	yeziδąm hāitīm yazamaide	Pet
+FR	49.13d	at̰.māiiauuąm hāitīm yazamaide	Pet
+FR	50.12d	kat̰.mōi.uruuąm hāitīm yazamaide	Pet
+FR	50.12e	spəṇtā.mainiiūm gāϑąm aṣ̌aonīm aṣ̌ahe ratūm yazamaide	Pet
+FR	50.12f	spəṇtā.mainiiə̄uš gāϑaiiā̊ haṇdātā yazamaide	Pet
+FR	51.0a	nəmō və̄ gāϑā̊ aṣ̌aonīš	Pet
+FR	51.23d	vohuxṣ̌aϑrąm hāitīm yazamaide	Pet
+FR	51.23e	vohuxṣ̌aϑrąm gāϑąm aṣ̌aonīm aṣ̌ahe ratūm yazamaide	Pet
+FR	51.23f	vohuxṣ̌aϑraiiā̊ gāϑaiiā̊ haṇdātā yazamaide	Pet
+FR	53.0a	nəmō və̄ gāϑā̊ aṣ̌aonīš	Pet
+FR	53.10d	vahištōištīm hāitīm yazamaide	Pet
+FR	53.10e	vahištōištīm gāϑąm aṣ̌aonīm aṣ̌ahe ratūm yazamaide	Pet
+FR	53.10f	vahištōištōiš gāϑaiiā̊ haṇdātā yazamaide	Pet
+FR	54.2a	airiiamanəm iṣ̌īm yazamaide	Pet
+FR	54.2b	amauuaṇtəm vərəϑrājanəm vit̰baēṣ̌aŋhəm mazištəm aṣ̌ahe srauuaŋhąm	Pet
+FR	54.2c	gāϑā̊ spəṇtā̊ ratuxṣ̌aϑrā̊ aṣ̌aonīš yazamaide	Pet
+FR	54.2d	staota yesniia yazamaide	Pet
+FR	54.2e	yā dātā aŋhə̄uš paouruiiehiiā	Pet
