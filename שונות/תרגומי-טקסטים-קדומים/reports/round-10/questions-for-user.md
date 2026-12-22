@@ -19,3 +19,8 @@ Its uncertain readings (ENL 78–79, LUG 382 / 384 / 709, IE F23 / I142) stand a
 
 ## Run 3 (the Egyptian discourses and letters) – none for you
 Its open readings stand as drafted, each marked `?` with the alternatives in the notes, after a second opinion by the reviewers.
+
+## Run 4 (the Hittite prayers) – two choices, settled by the lead (overrule if you wish)
+1. The Hittite word for prayer, *arkuwar*, is `טענה` ("plea, case") in every line, because the king argues his case before
+   the gods as in court; `תפילה` appears only in the corpus's name.
+2. Tegarama takes its biblical form `תֹּגַרְמָה` (Gen 10:3): the identification is probable, not certain; a note says so.
