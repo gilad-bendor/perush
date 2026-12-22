@@ -13,8 +13,8 @@ Three passes done: (a) fidelity (the פירוק read entry by entry, in place), 
 - **6.1.12b** repeats 6.1.9b–11b letter for letter, but its subject `הזרע` is masculine in Hebrew (`ששהה … שב ואמר`): the one repeated-line difference, noted in the entry.
 - ***ana*** `הנשימה` (1.5.3g `הנשיפה` in the list of the breaths): the pun *ana – anna – ananna* in the note.
 - ***ā-√cam*** `גמע` (not `לגם`, which is *√bhakṣ*).
-- **6.2.4a, 6.2.8a *tathā … yathā*:** a wish that rests on a truth ("so … as surely as"): 4a as a colon, 8a–b `כשם ש־`. Śaṅkara reads 8a differently (note).
-- **6.2.7c *tīrthena*** `במעבר הנכון`: the image of the ford kept.
+- **6.2.4a, 6.2.8a *tathā … yathā*:** a wish that rests on a truth ("so … as surely as"): 4a as a colon, 8a–b `כך אַל תפגע בנו … כשם (שאמת הוא) ש־` (review R3). Śaṅkara reads 8a differently (note).
+- **6.2.7c *tīrthena*** `במעבר (הנכון)`: the image of the ford kept.
 - ***eva* in *tasya X eva samit*** is the copula `היא/הוא` (`השמש היא הזרד שלה`). `שלה` is the fire's in the first four and may be the woman's in the fifth (*tasyāḥ*, 6.2.13b; note).
 - ***abhisaṃbhavanti*** `באים אֶל` (MW "reach, enter"); KSU2 2.14 has `נעשו אחד עם` for the union with the breath.
 - **6.2.16h *bhakṣayanti*** `לוגמים` (the corpus's word, AB 7), for the Soma and for the dead alike; "swell! wane!" `'התמלא! התמעט!'` (*āpyāyasva* as AB7 7.33.6a, KSU2 2.8).
@@ -34,13 +34,13 @@ Three passes done: (a) fidelity (the פירוק read entry by entry, in place), 
 | *vettho yathā …* / *neti haivovāca* | `"והאם ידוע לך כיצד …?"` / `"לא," אמר.` (*eva* not shown) | 6.2.2 |
 | *X vai agnir gautama* | `X הוא (היא) אש, גָּאוּטַמָה;` | 6.2.9a–13a |
 | *tasya Y eva samit* / *… dhūmaḥ, arciḥ, aṅgārāḥ, viṣphuliṅgāḥ* | `Y היא הזרד שלה;` / `– העשן; – השלהבת; – הגחלים; – הניצוצות.` | 6.2.9b–f to 13; 14b–g |
-| *tasminn etasminn agnau devā Z juhvati* / *tasyā āhutyai W saṃbhavati* | `באש הזאת נוסכים האֵלִים את Z;` / `מן הנסך הזה נהיה W.` | 6.2.9g–h to 14h–i |
+| *tasminn etasminn agnau devā Z juhvati* / *tasyā āhutyai W saṃbhavati* | `באש הזאת נוסכים האֵלִים את Z;` / `מן הנסך הזה נעשה W.` (review R3: the present) | 6.2.9g–h to 14h–i |
 | *te X abhisaṃbhavanti* / *X-ād Y-m* | `הם באים אֶל X;` / `מן X – אֶל Y;` | 6.2.15–16 |
 | *te X prāpyānnaṃ bhavanti* | `כשהגיעו אֶל X, הם נעשים מזון.` | 6.2.16g, m |
 
 ## New words and names
 6.1: *bubhūṣ* `ביקש להיות` 1d | *sama*, *durga* `מישור`, `המקום הקשה־למעבר` 3 | *ahaṃśreyas* `מי מהן הטובה ביותר` 7a (KSU2 2.14.2) | *pra-√vas* `שהה בדרך` 8b | *kala*, *mugdha*, *klība* `אילם`, `פתי`, `סריס` 8c, 11c, 12c | *suhaya* `סוס משובח`, *paḍvīśaśaṅku* `יתדות כבליו`, *saṃ-√vṛh* `עקר יחד` 13a | *bali* `מס` 13d | *kṛmi*, *kīṭa*, *pataṃga* `רימה`, `תולעת`, `פרפר` 14g | *anagna* `לא־עירומה` 14k.
-6.2: *pariṣad* `אספה` 1a | *bhoḥ* `אדוני` 1d | *vipratipad* `נפרד לדרכים שונות` 2a | *yatitha* `איזה … במניין` 2g | *devayāna*, *pitṛyāṇa* `דרך־האֵלִים`, `דרך־האבות` 2i (KSU1 1.3, PRU 1.9) | *pratipad* `העלייה אֶל`, `עלה על` 2i–j | *vasati* `לינה` 3a | *rājanyabandhu* `הקרוב של הרָאגַ'נְיָה` 3f | *pratīka* `פתיחה` 3i | *arghya* `קבלת־אורח` 4g | *pravāra*, *paridhāna* `כיסויים`, `לבוש` 7a | *abhyavadānya* `קמצן` 7b | *tīrtha* `מעבר` 7c | *upāyanakīrti* `הזכרת הבוא` 7f | *arcis*, *aṅgāra*, *viṣphuliṅga* `שלהבת`, `גחלים`, `ניצוצות` 9 | *hrāduni* `אבני הברד` 10f | *abhinanda* `תענוג` 13f (*ānanda* is `עונג`) | *bhāsvaravarṇa* `שצבעו בוהק` 14i | *āpūryamāṇa-*, *apakṣīyamāṇapakṣa* `חצי החודש המתמלא`, `המתמעט` 15c, 16c | *vaidyuta* `(מקום) הברק` 15g | *mānasa puruṣa* `אָדָם של מחשבה` 15h | *anupari-√vṛt* `סבב שוב ושוב` 16o | *dandaśūka* `מה שנושך` 16p.
+6.2: *pariṣad* `אספה` 1a | *bhoḥ* `אדוני` 1d | *vipratipad* `נפרד לדרכים שונות` 2a | *yatitha* `איזה … במניין` 2g | *devayāna*, *pitṛyāṇa* `דרך־האֵלִים`, `דרך־האבות` 2i (KSU1 1.3, PRU 1.9) | *pratipad* `העלייה אֶל`, `עלה על` 2i–j | *vasati* `לינה` 3a | *rājanyabandhu* `קרוב של הרָאגַ'נְיָה` 3f | *pratīka* `פתיחה` 3i | *arghya* `קבלת־אורח` 4g | *pravāra*, *paridhāna* `כיסויים`, `לבוש` 7a | *abhyavadānya* `קמצן` 7b | *tīrtha* `מעבר` 7c | *upāyanakīrti* `הזכרת הבוא` 7f | *arcis*, *aṅgāra*, *viṣphuliṅga* `שלהבת`, `גחלים`, `ניצוצות` 9 | *hrāduni* `אבני הברד` 10f | *abhinanda* `תענוג` 13f (*ānanda* is `עונג`) | *bhāsvaravarṇa* `שצבעו בוהק` 14i | *āpūryamāṇa-*, *apakṣīyamāṇapakṣa* `חצי החודש המתמלא`, `המתמעט` 15c, 16c | *vaidyuta* `(מקום) הברק` 15g | *mānasa puruṣa* `אָדָם של מחשבה` 15h | *anupari-√vṛt* `סבב שוב ושוב` 16o | *dandaśūka* `מה שנושך` 16p.
 Names: Śvetaketu Āruṇeya `שְׁוֵטַקֵטוּ אָרוּנֵיָה`; Pravāhaṇa Jaivali `פְּרַוָואהַנָה גַ'יְוַלִי`; the Pañcālas `הפַּנְצָ'אלָה`; Sindhu `סִינְדְּהוּ` 6.1.13a.
 
 ## Base slips
@@ -50,7 +50,7 @@ Not slips but sandhi: 6.1.14g `kiñcā śvabhya` (*kiñca ā*); 6.2.3d `avoca it
 DCS: *aśakata* is an aorist, not a perfect; *tābhyām* 6.2.2l is feminine.
 
 ## Open readings
-6.2.2k: three owners of paths, or two paths on which mortals go (Śaṅkara, Hume) | 6.2.8a Śaṅkara "do not hold it against us" | 6.2.10f hail or thunder | 6.2.11c fire (Kāṇva) or wind (Mādhyandina) | 6.2.15a *śraddhāṃ satyam*: two objects (ours), "in faith the truth" (Śaṅkara), "truly" (Hume) | 6.2.15h *vaidyutān* (Kāṇva) or *vaidyutāt* | 6.2.15i *parāvataḥ* distance or long years.
+6.2.2k: three owners of paths, or two paths on which mortals go (Śaṅkara, Hume) | 6.2.8a Śaṅkara "do not hold it against us" | 6.2.10f hail or thunder | 6.2.11c fire (Kāṇva) or wind (Mādhyandina) | 6.2.15a *śraddhāṃ satyam*: "faith as truth" (ours since review R3: *upa-√ās* with two accusatives, as 1.4.8c, 1.4.15g), two objects, "in faith the truth" (Śaṅkara), "truly" (Hume) | 6.2.15h *vaidyutān* (Kāṇva) or *vaidyutāt* | 6.2.15i *parāvataḥ* distance or long years.
 
 ## The text on its own terms
 - The judge does not judge; he gives a test (6.1.7c).
@@ -58,7 +58,7 @@ DCS: *aśakata* is an aorist, not a perfect; *tābhyām* 6.2.2l is feminine.
 - Breath does not even leave; it only begins to (6.1.13a).
 - Ritual sipping is explained as clothing (6.1.14j–k).
 - A boy who said "yes, I was taught" says "no" five times and runs home (6.2.1–3); the father only says that he does not know either (6.2.4).
-- An old brahmin says the student's formula to a king (6.2.7d).
+- A brahmin who is a teacher himself says the student's formula to a king (6.2.7d).
 - Birth is a chain of sacrifices from the sky to the womb; the sixth fire is only a fire (6.2.9–14).
 - The two roads are made of light and of dark: flame, day, waxing moon; smoke, night, waning moon (6.2.15–16).
 - The dead come back as rain and food; no one judges them on the way (6.2.16).

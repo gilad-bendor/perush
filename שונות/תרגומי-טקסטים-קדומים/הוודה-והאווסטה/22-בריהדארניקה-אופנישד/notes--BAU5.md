@@ -13,7 +13,7 @@ Drafted from the Sanskrit; then compared with Hume 1921, section by section: no 
 | 5.5.1 | *sa-ti-yam* | *t* is heard in *anṛta* and *mṛtyu* (Śaṅkara) |
 | 5.5.3–4 | *bhūr* (1), *bhu-vaḥ* (2), *su-var* (2); *ahar* / *aham* | head, arms, feet; √*han* "strike", √*hā* "leave" |
 | 5.7 | *vidyut* | *vidāna, vidyati* (*vi-√do* "cut") |
-| 5.12 | *vi* + *ram* | √*viś* "enter", √*ram* "be glad"; together *vi-ram* "cease" |
+| 5.12 | *vi* + *ram* | √*viś* "enter", √*ram* "be glad"; together *vi-ram* "cease": Hume's note, not the text's |
 | 5.13 | *uktha, yajus, sāman, kṣatra* | *ut-thā-*, √*yuj*, *samyañc*, √*kṣan* + √*trā* |
 | 5.14.1–3 | 2 + 4 + 2, 2 + 3 + 3, 2 + 3 + 3 syllables | the three eight-syllable lines of the Gāyatrī |
 | 5.14.4 | *gāyatrī* | *gaya* + √*trā* |
@@ -31,7 +31,8 @@ Drafted from the Sanskrit; then compared with Hume 1921, section by section: no 
 - ***gaya*** transcribed `"גַיַה" (בני־הבית)`, because the name is made of it (RV `משק־הבית`).
 - ***sāvitrī*** `הסָאוִיטְרִי`, ***anuṣṭubh*** `אָנוּשְׁטוּבְּה`, ***hanta*** as a ritual cry `הַנְטַה` (elsewhere `הבה`).
 - ***śuddha*** `נקי` (RV 10.18.2) in 5.5.2d and 5.14.8f; *pūta* `מטוהר`. ***stana*** `שד` also for the cow (one lemma). ***lambara*** transcribed: MW knows only "a kind of drum".
-- **5.10.1:** `שם נפער לו (מעבר)` without a subject, because the same words serve the wind, the sun and the moon.
+- **5.10.1** (review R3): the subject *sa* is the wind, the sun, the moon itself (Śaṅkara: "makes a hole in itself"; Hume "It opens out"): `שם היא נפערת לו` (wind, sun, f.), `שם הוא נפער לו` (moon, m.).
+- ***śraiṣṭhya*** `מעלה` (review R3; AB 7–8, KSU2 2.6; *śreṣṭha* `המעולה`); *paramatā* `הגובה` (1.4.11h). ***pra-√āp*** `השיג`.
 - **5.13:** the frame of 1.3.22e, `הוא זוכה בחיבור עם X, בעולם אחד איתו`; *a-tra* `שאינו זקוק למחלץ` (√*trā* `חילץ`).
 - **5.14.6e** *kena cana* `בשום דבר` (Śaṅkara: by any gift; Hume "by any one"). **5.14.8d–f** given to the king (Śaṅkara).
 
@@ -46,14 +47,14 @@ Drafted from the Sanskrit; then compared with Hume 1921, section by section: no 
 | *svāś cānye ca ya evaṃ veda* | `בני־ביתו והאחרים – מי שיודע כך.` | 5.3.1f |
 | *ekaṃ śira ekam etad akṣaram* … | `אחד הראש, ואחת ההברה הזאת;` … | 5.5.3b–f |
 | *hanti pāpmānaṃ jahāti ca ya evaṃ veda* | `הוא מכה את החטא ועוזב אותו – מי שיודע כך.` | 5.5.3h |
-| *tasmai sa tatra vijihīte (yathā X kham) / tena sa ūrdhva ākramate* | `שם נפער לו (מעבר), (כמו הפתח שבX)` / `דרכו הוא פוסע למעלה.` | 5.10.1b–c |
+| *tasmai sa tatra vijihīte (yathā X kham) / tena sa ūrdhva ākramate* | `שם היא נפערת לו, (כמו הפתח שבX)` (moon: `הוא נפער`) / `דרכו הוא פוסע למעלה.` | 5.10.1b–c |
 | *etad vai paramaṃ tapo …* / *paramaṃ haiva lokaṃ jayati ya evaṃ veda* | `זה, אכן, הלהט העליון: ש…` / `אכן, בעולם העליון הוא זוכה – מי שיודע כך.` | 5.11.1a–b |
 | *X brahmety eka āhuḥ / tan na tathā* | `"X הוא הנֹּסַח," אומרים אחדים.` / `אין זה כך:` | 5.12.1a–b |
 | *ekadhābhūyaṃ bhūtvā paramatāṃ gacchati* | `נעשה אחד ומגיע אֶל הגובה` | 5.12.1g, k |
 | *X-sya sāyujyaṃ salokatāṃ jayati ya evaṃ veda* | `הוא זוכה בחיבור עם X, בעולם אחד איתה – מי שיודע כך.` | 5.13.1e |
 | *aṣṭākṣaraṃ ha vā ekaṃ gāyatryai padam / etad u haivāsyā etat* | `בת שמונה הברות היא רגל אחת של הגָּאיַטְרִי;` / `וזו עצמה היא (הרגל) הזאת שלה.` | 5.14.1b–c |
 | *sa yāvad … tāvad dha jayati yo 'syā etad evaṃ padaṃ veda* | `כשיעור … – כן שיעור מה שהוא זוכה בו, מי שיודע כך את הרגל הזאת שלה.` | 5.14.1d |
-| *athāsyā etad eva turīyaṃ darśataṃ padaṃ parorajā ya eṣa tapati* | `ועתה, הרגל הרביעית שלה, הנראית, שמעבר למרחב, היא זה שלוהט (השמש).` | 5.14.3e |
+| *athāsyā etad eva turīyaṃ darśataṃ padaṃ parorajā ya eṣa tapati* | `ועתה, זו עצמה הרגל הרביעית שלה, הנראית, שמעבר למרחב: זה שלוהט (השמש).` | 5.14.3e |
 
 ## 5.15 and the Īśā
 All eight lines have the same words in the same order as ISA 15a–18b (15, 16, 17, 18), so the Hebrew is copied whole by script. The only differences are of joining: 5.15.1g *rāye 'smān* (ISA *rāye asmān*), 5.15.1h *namauktiṃ* (ISA *nama uktiṃ*). No verse is moved.
