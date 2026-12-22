@@ -29,7 +29,8 @@ KEYs (see UNITS): RV1.32, RV10.129, … (Rigveda hymns; labels = stanza + pāda:
 Brāhmaṇa; labels = kaṇḍikā + TITUS sentence: "1a", "1b"), MBH3.185 (labels = the BORI śloka + half: "1" (a speaker
 line), "1a", "1c", "17e"), VD2 (Vīdēvdād 2; labels = the CAB stanza: "1"…"43"), AB7 (Aitareya Brāhmaṇa 7.13–18;
 labels = khaṇḍa.sentence + line letter: "13.1a"), KU1, KU2 (Kaṭha Upaniṣad, adhyāya 1 = vallīs 1–3, adhyāya 2 = vallīs 4–6; labels "1.1a" = vallī 1, verse 1,
-first half). Annotated file: <project>/annotated-<KEY>.rtl.md.
+first half), BAU1.1-3 … BAU6.3-5 (the Bṛhadāraṇyaka Upaniṣad, Kāṇva: twelve parts, "BAU" = all; labels "2.4.5a" = adhyāya 2,
+brāhmaṇa 4, section 5, first clause). Annotated file: <project>/annotated-<KEY>.rtl.md.
 
 Bases (../sources/; the converter and its normalizations are described in ../sources/*/README.md):
   VedaWeb/rv_<B>.<HHH>--zurich.tsv   (committed; the Zurich text and morphology, CC BY 4.0), from rv_book_NN.tei
@@ -227,6 +228,27 @@ UNITS.update({
 })
 PROJECT_EMBEDS[P11] = ["AB7.1-12", "AB7", "AB7.19-34", "AB8"]
 UP_KEYS = ["AIU", "TU1", "TU2", "TU3", "KSU1", "KSU2", "KSU3", "KSU4", "KENA", "ISA", "MUU", "PRU", "MAU", "SVU"]
+# Round 10 run 6: the Bṛhadāraṇyaka Upaniṣad (Kāṇva) whole, one key per part (adhyāya + brāhmaṇas); the "from"/"to" of the
+# spec are (adhyāya, brāhmaṇa) pairs
+P22 = "22-בריהדארניקה-אופנישד"
+PROJECT_TITLES[P22] = "בְּרִיהַדָארַנְיַקָה אופנישד"
+BAU_PARTS = {
+    "BAU1.1-3": ("א 1–3: סוס הזבח, המוות הרעב, השיר הגבוה", (1, 1), (1, 3)),
+    "BAU1.4-6": ("א 4–6: הנפש לבדה, שבעת המזונות, השם והצורה והמעשה", (1, 4), (1, 6)),
+    "BAU2.1-3": ("ב 1–3: הברהמין אצל המלך, הנשימה, שתי הצורות", (2, 1), (2, 3)),
+    "BAU2.4-6": ("ב 4–6: מַיְטְרֵיִי, הדבש, שושלת המורים", (2, 4), (2, 6)),
+    "BAU3.1-6": ("ג 1–6: הוויכוח בחצר המלך גַ'נַקָה, חלק ראשון", (3, 1), (3, 6)),
+    "BAU3.7-9": ("ג 7–9: הוויכוח בחצר המלך גַ'נַקָה, חלק שני", (3, 7), (3, 9)),
+    "BAU4.1-2": ("ד 1–2: יָאגְ'נַוַלְקְיָה וגַ'נַקָה", (4, 1), (4, 2)),
+    "BAU4.3-4": ("ד 3–4: החלום, השינה, המוות", (4, 3), (4, 4)),
+    "BAU4.5-6": ("ד 5–6: מַיְטְרֵיִי בשנית, שושלת המורים", (4, 5), (4, 6)),
+    "BAU5": ("ה: ההשלמות", (5, 1), (5, 15)),
+    "BAU6.1-2": ("ו 1–2: מריבת הנשימות, חמש האישים", (6, 1), (6, 2)),
+    "BAU6.3-5": ("ו 3–5: התערובת, ההולדה, שושלת המורים", (6, 3), (6, 5)),
+}
+for _k, (_t, _a, _b) in BAU_PARTS.items():
+    UNITS[_k] = (P22, "בְּרִיהַדָארַנְיַקָה אופנישד " + _t, "tsv", ("GRETIL/gretil_bau.tsv", _a, _b))
+BAU_KEYS = list(BAU_PARTS)
 BOOK_KEYS = {7: B7_KEYS, 2: B2_KEYS, 3: B3_KEYS, 4: B4_KEYS}
 # the whole-book projects: their name rows "(RV 7)" / "(RV 2)" / "(RV 3)" and the stricter short licences apply to all
 RV_BOOK_PROJECTS = (P7, P9, P10, P21)
@@ -236,6 +258,9 @@ def expand_keys(ks):
     """'RV7' (or 'B7') = all of Book 7; 'RV7.1-17' = a range of its hymns; the same for Book 2 ('RV2', 'RV2.1-10')."""
     out = []
     for k in ks:
+        if k == "BAU":  # the Bṛhadāraṇyaka whole
+            out += BAU_KEYS
+            continue
         m = re.fullmatch(r"(?:RV|B)([2347])(?:\.(\d+)-(\d+))?", k)
         if m:
             bk = int(m.group(1))
@@ -549,6 +574,154 @@ def convert_gretil_up():
     return {k: len(v[0]) for k, v in out.items()}
 
 
+# ---------------------------------------------------------------- Round 10 run 6: the Bṛhadāraṇyaka Upaniṣad (Kāṇva)
+# The base is GRETIL's root text (the bold passages inside Śaṅkara's commentary, checked by its editors against Limaye–
+# Vadekar 1958 and TITUS), one row per clause (its daṇḍas): the transmitted text, with sandhi. DCS's analysis (a lemma
+# and morphology per word) is aligned to it by characters, brāhmaṇa by brāhmaṇa, and fills the words column.
+BAU_NOTES = {  # shown by `data`: GRETIL's own editorial marks, taken out of the line, and its copying slips (corrected by DCS / the parallel)
+    "2.1.19e": "GRETIL marks the first *vā* as an addition (`kumāro add. vā`).",
+    "3.8.8a": "GRETIL notes a variant for *agātram*: *amātram*; DCS lacks the word.",
+    "3.9.26s": "GRETIL marks *aṣṭau devā(ḥ)* as an addition (`aṣṭau lokā add. aṣṭau devā aṣṭau puruṣāḥ`).",
+    "4.3.7c": "GRETIL marks *mṛtyo rūpāṇi* as an addition (`atikrāmati add. mṛtyo rūpāṇi`).",
+    "4.5.6f": "slip: *paśavaḥ priyaṃ bhavati* for *priyā bhavanti* (twice).",
+    "4.5.7a": "slip: *vedān veda* for *brahma veda* (= 2.4.6a).",
+    "6.3.12a": "slip of word division: *uktvova -- acāpi* = *uktvovācāpi* (= 6.3.7a).",
+}
+BAU_TEI = "sa_bRhadAraNyakopaniSadkANva-recension-comm.xml"
+
+
+def bau_sections():
+    """{(adhyāya, brāhmaṇa, section): root text} from GRETIL's TEI."""
+    t = unicodedata.normalize("NFC", open(os.path.join(SRC, "GRETIL", BAU_TEI), encoding="utf-8").read())
+    out, loose = {}, []
+    for m in re.finditer(r'<(hi|l)\b[^>]*rend="bold"[^>]*>(.*?)</\1>', t[t.find("<body"):], re.S):
+        x = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
+        n = re.search(r"\|+\s*BrhUp_(\d+),(\d+)\.(\d+)(?::\d+)?\s*\|\|\s*$", x)
+        if not n:
+            loose.append(x)
+            continue
+        key = tuple(int(v) for v in n.groups())
+        x = x[:n.start()].strip(" |")
+        if key == (5, 13, 4):  # its first clauses stand in a bold passage of their own, without a number
+            x = "kṣatram | prāṇo vai kṣatram | prāṇo hi vai kṣatram | " + x
+        if key == (3, 9, 28) and x.startswith("tiṣṭhamānasya"):  # the last half-verse, printed after the seventh
+            x = x.removesuffix("iti").strip() + " iti"
+        out[key] = (out[key] + " || " + x) if key in out else x  # 3.9.28: eight numbered verses
+    return out, loose
+
+
+def _bau_align(a, b):
+    """Global alignment of two strings; for each index of b the aligned index of a (or -1)."""
+    import numpy as np
+    A, B = np.frombuffer(a.encode("ascii"), dtype=np.uint8), np.frombuffer(b.encode("ascii"), dtype=np.uint8)
+    n, m, gap = len(A), len(B), 1
+    ramp = np.arange(m + 1, dtype=np.int32) * gap
+    H = -ramp.copy()
+    way = np.zeros((n + 1, m + 1), dtype=np.int8)  # 0 diagonal, 1 up (skip a), 2 left (skip b)
+    way[0, 1:] = 2
+    for i in range(1, n + 1):
+        up = H - gap
+        diag = np.full(m + 1, -10 ** 8, dtype=np.int32)
+        diag[1:] = H[:-1] + np.where(B == A[i - 1], 2, -2)
+        best = np.maximum(up, diag)
+        w = np.where(diag >= up, 0, 1).astype(np.int8)
+        run = np.maximum.accumulate(best + ramp) - ramp
+        w[run > best] = 2
+        way[i], H = w, run
+    out, i, j = [-1] * m, n, m
+    while i > 0 or j > 0:
+        w = way[i, j] if i else 2
+        if j == 0:
+            w = 1
+        if w == 0:
+            i, j = i - 1, j - 1
+            if a[i] == b[j]:
+                out[j] = i
+        elif w == 1:
+            i -= 1
+        else:
+            j -= 1
+    return out
+
+
+def _dcs_words(folder, chapter_rx):
+    """{chapter key: [(form, "`form` – lemma (UPOS; features)")]} of a DCS text."""
+    out = {}
+    for f in glob.glob(os.path.join(DCS_DIR, folder, "*.conllu")):
+        t = unicodedata.normalize("NFC", open(f, encoding="utf-8").read()).replace("ﾱ", "ḷ")
+        cm = re.search(chapter_rx, t, re.M)
+        if not cm:
+            continue
+        ws = out.setdefault(tuple(int(x) for x in cm.groups()), [])
+        for ln in t.split("\n"):
+            c = ln.split("\t")
+            if len(c) < 10 or not c[0].isdigit():
+                continue
+            un = re.search(r"Unsandhied=([^|]*)", c[9])
+            form = un.group(1) if un and un.group(1) != "_" else c[1]
+            form = (c[2] if form == "_" else form).replace("āūm", "oṃ")
+            ws.append((form, f"`{form}` – {c[2]} ({c[3]}{'; ' + c[5] if c[5] != '_' else ''})"))
+    return out
+
+
+def convert_bau():
+    """gretil_bau.tsv + a report of what each source has and the other lacks (stderr)."""
+    secs, loose = bau_sections()
+    dcs = _dcs_words("Bṛhadāraṇyakopaniṣad", r"^## chapter: BĀU, (\d+), (\d+)\s*$")
+    if not dcs:  # the raw conllu/ is git-ignored: keep the committed TSV
+        print("(note: gretil_bau.tsv: no DCS CoNLL-U – the committed TSV kept)", file=sys.stderr)
+        return len(_read_tsv(os.path.join(SRC, "GRETIL", "gretil_bau.tsv")))
+    out, report = [], []
+    for ch in sorted({k[:2] for k in secs}):
+        cl = []
+        for k in sorted(k for k in secs if k[:2] == ch):
+            x = secs[k].replace(" (VAR for agātram: amātram)", "")  # 3.8.8 – BAU_NOTES
+            x = x.replace(" add. ", " ")  # GRETIL's mark of words one of its two editions adds (2.1.19, 3.9.26, 4.3.7) – BAU_NOTES
+            for i, x in enumerate(_gr_split(x)):
+                cl.append((f"{k[0]}.{k[1]}.{k[2]}{LETTERS[i] if i < 26 else 'z' + LETTERS[i - 26]}", x))
+        a, own = "", []
+        for ci, (_, x) in enumerate(cl):
+            z = fold(x).replace(" ", "")
+            a += z
+            own += [ci] * len(z)
+        b, wown = "", []
+        for wi, (form, _) in enumerate(dcs.get(ch, [])):
+            z = fold(form).replace(" ", "")
+            b += z
+            wown += [wi] * len(z)
+        al = _bau_align(a, b)
+        hits, wlen, covered = {}, {}, set()
+        for j, i in enumerate(al):
+            wlen[wown[j]] = wlen.get(wown[j], 0) + 1
+            if i >= 0:
+                hits.setdefault(wown[j], []).append(own[i])
+                covered.add(i)
+        words, last, lost = {}, 0, []
+        for wi, (form, desc) in enumerate(dcs.get(ch, [])):
+            h = hits.get(wi, [])
+            if h and len(h) * 2 >= wlen.get(wi, 1):
+                last = max(set(h), key=h.count)
+            elif wlen.get(wi, 0) > 2:
+                lost.append(form)
+                report.append(f"DCS only  {ch[0]}.{ch[1]} near {cl[last][0]}: {form}")
+            words.setdefault(last, []).append(desc)
+        run = 0
+        for i in range(len(a) + 1):
+            if i < len(a) and i not in covered:
+                run += 1
+                continue
+            if run >= 6:
+                report.append(f"GRETIL only {cl[own[i - run]][0]}: …{a[max(0, i - run - 8):i - run]}[{a[i - run:i]}]{a[i:i + 8]}…")
+            run = 0
+        out += [(lab, x, " ‖ ".join(words.get(ci, []))) for ci, (lab, x) in enumerate(cl)]
+    _write_tsv(os.path.join(SRC, "GRETIL", "gretil_bau.tsv"), out,
+               "Bṛhadāraṇyaka Upaniṣad (Kāṇva recension), GRETIL TEI (CC BY-NC-SA 4.0): the bold root text inside Śaṅkara's commentary, split at its "
+               "daṇḍas. label = adhyāya.brāhmaṇa.section + clause. words = DCS's analysis (Hellwig, CC BY 4.0), aligned by script: `form` – lemma (UPOS; features).")
+    print("\n".join(report), file=sys.stderr)
+    print("loose bold passages left out: " + " ¦ ".join(x[:90] for x in loose), file=sys.stderr)
+    return len(out)
+
+
 # sections whose GRETIL input bolded words of Śaṅkara's commentary: the root text, checked against Hume 1921
 PRASNA_FIX = {"2.9": "indras tvaṃ prāṇa tejasā rudro 'si parirakṣitā / tvam antarikṣe carasi sūryas tvaṃ jyotiṣāṃ patiḥ"}
 
@@ -577,6 +750,8 @@ def cmd_convert(only=None):
             n = convert_katha()
         elif kind == "vd":
             n = convert_vd()
+        elif kind == "tsv" and proj == P22:
+            n = convert_bau() if key == BAU_KEYS[0] else len(rows(key))
         elif kind == "tsv":
             n = (convert_dcs(os.path.basename(spec[0])) if spec[0].startswith("DCS/")
                  else convert_gretil_up()[os.path.basename(spec[0])])
@@ -622,6 +797,12 @@ def _parse_tokens(s):
     return out
 
 
+def _lab2(lab):
+    """The first two numbers of a label: "2.4.5a" → (2, 4)."""
+    a, b = lab.split(".")[:2]
+    return int(a), int(b)
+
+
 def rows(key):
     if key in _DATA:
         return _DATA[key]
@@ -635,7 +816,7 @@ def rows(key):
     elif kind == "tsv":
         rs = [{"label": c[0], "text": c[1], "words": _parse_tokens(c[2] if len(c) > 2 else "")}
               for c in _read_tsv(os.path.join(SRC, spec[0]))
-              if spec[1] is None or spec[1] <= int(c[0].split(".")[0]) <= spec[2]]
+              if spec[1] is None or spec[1] <= (_lab2(c[0]) if isinstance(spec[1], tuple) else int(c[0].split(".")[0])) <= spec[2]]
     elif kind == "mbh":
         rs = [{"label": c[0], "text": c[1], "words": []} for c in _read_tsv(os.path.join(SRC, "GRETIL", "mbh_3.185.tsv"))]
     elif kind == "katha":
@@ -973,7 +1154,9 @@ def check_line(key, lab, heb, body, out, first_seen=None):
             bad += 1
     for rx, hv, hp, star, what in names():
         if not re.search(rx, srcf) or ("(RV)" in what and UNITS[key][2] != "rv") or (re.search(r"\(RV \d+\)", what) and UNITS[key][0] not in RV_BOOK_PROJECTS) \
-                or ("(AB)" in what and not key.startswith("AB")):
+                or ("(AB)" in what and not key.startswith("AB")) \
+                or ("(BAU)" in what and UNITS[key][0] != P22) \
+                or (UNITS[key][0] == P22 and what == "Vasiṣṭha" and lab.startswith("6.")):  # 6.1, 6.3: vasiṣṭha "most excellent", no name
             continue
         if not _heb_has(plain, hp):
             if f"[היתר שם: " in body:
@@ -1133,7 +1316,8 @@ def _similar(key, lab, nk, corpus, allh, thr=0.8):
         if n2 == nk:
             rr = 1.0
         elif len(nk.split()) >= 4 and abs(len(n2) - len(nk)) < 0.4 * len(nk):
-            rr = difflib.SequenceMatcher(None, nk, n2).ratio()
+            sm = difflib.SequenceMatcher(None, n2, nk)
+            rr = sm.ratio() if sm.real_quick_ratio() >= thr and sm.quick_ratio() >= thr else 0
             if rr < thr:
                 continue
         else:
@@ -1154,7 +1338,7 @@ def _span(key, a=None, b=None):
     def _ix(x, last=False):
         if x in labs:
             return labs.index(x)
-        cand = [n for n, l in enumerate(labs) if re.match(rf"{re.escape(x)}[a-g]$", l)]  # a bare stanza number
+        cand = [n for n, l in enumerate(labs) if re.match(rf"{re.escape(x)}[a-z]{{1,2}}$", l)]  # a bare stanza number
         if not cand:
             sys.exit(f"no label {x} in {key}")
         return cand[-1] if last else cand[0]
@@ -1181,6 +1365,8 @@ def cmd_data(key, a=None, b=None):
             print(f"- `{w['form']}` – {w['lemma']} ({w['gram']}{'; ' + w['feats'] if w['feats'] else ''})")
         srcf = " " + fold(r["text"]) + " "
         nn = [(what, hv) for rx, hv, hp, st, what in nm if re.search(rx, srcf)]
+        if UNITS[key][0] == P22 and r["label"] in BAU_NOTES:
+            print("- BASE NOTE: " + BAU_NOTES[r["label"]])
         if nn:
             print("- NAMES (renderings §3): " + "; ".join(f"{w} = {hv}" for w, hv in nn))
         for fid, grx, hrx, _ in fs:
@@ -1519,7 +1705,7 @@ def build(keys=None):
     # each project's translation.rtl.md: its head + its texts, in the UNITS order
     for proj in PROJECT_TITLES:
         ks = [k for k in (PROJECT_EMBEDS.get(proj) or [k for k in UNITS if UNITS[k][0] == proj]) if os.path.exists(translation_path(k))]
-        if not ks:
+        if not ks or (keys and not set(keys) & set(ks)):  # `build KEY` touches only the projects that hold KEY (Round 10 run 6)
             continue
         pdir = os.path.join(HERE, proj)
         hp = os.path.join(pdir, "translation--head.rtl.md")
@@ -1533,7 +1719,7 @@ def build(keys=None):
         text = GENERATED.format(src=f"translation--head.rtl.md and {src}") + head + "\n\n" + "\n\n---\n\n".join(parts) + "\n"
         open(os.path.join(pdir, "translation.rtl.md"), "w", encoding="utf-8").write(text)
         print(f"{proj}/translation.rtl.md: {len(ks)} text(s)")
-    return verify([k for k in present_keys() if _base_ok(k)])
+    return verify([k for k in present_keys() if (not keys or k in keys) and _base_ok(k)])
 
 
 def _base_ok(k):

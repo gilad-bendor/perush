@@ -17,6 +17,7 @@ file; the reserved words and traps (§5, §7) are in the tool (`vedic_tools.py g
 | AB7.1-12, AB7.19-34, AB8 | Aitareya Brāhmaṇa 7.1–12, 7.19–34, 8.1–28 (Round 9 run 3; with AB7 = the whole of pañcikās 7–8) | DCS (Hellwig's Digital Corpus of Sanskrit, CC BY 4.0; committed TSVs, `../sources/DCS/`): the analysed text with a lemma and morphology per word | khaṇḍa + DCS line + sentence (`13.2b`); one DCS sentence = one Hebrew line |
 | AIU, TU1–3, KSU1–4, KENA, MUU | the Aitareya, Taittirīya, Kauṣītaki (= Śāṅkhāyana Āraṇyaka 3–6), Kena (= Jaiminīya Upaniṣad Brāhmaṇa 4.18–21) and Muṇḍaka Upaniṣads (Round 9 run 3) | DCS, as above | section(s) + DCS line + sentence (`1.2.3a`: TU vallī 1, anuvāka 2, DCS line 3, first sentence); a verse is usually one or two DCS lines |
 | ISA, PRU, MAU, SVU | the Īśā (Kāṇva), Praśna, Māṇḍūkya and Śvetāśvatara Upaniṣads (Round 9 run 3) | GRETIL TEI (CC BY-NC-SA 4.0; committed TSVs): the root text (Īśā, Praśna: the bold text inside Śaṅkara's commentary) | ISA, SVU: the half-verse (`1a`; `1.1a`); PRU, MAU: section + sentence at the daṇḍas (`1.2b`; `7a`) |
+| BAU1.1-3 … BAU6.3-5 | the Bṛhadāraṇyaka Upaniṣad, Kāṇva recension, whole, in twelve parts (Round 10 run 6) | GRETIL TEI (CC BY-NC-SA 4.0; the bold root text inside Śaṅkara's commentary, checked by its editors against Limaye–Vadekar 1958 and TITUS; committed TSV), **with DCS's lemma and morphology per word aligned to it by script** | adhyāya.brāhmaṇa.section + clause at the daṇḍas (`2.4.5a`; after `z` come `za`, `zb` …) |
 
 - The **TITUS texts are written without word division** where Weber and Aufrecht print Devanāgarī-style sandhi
   (`avanégyamudakamā́jahruryáthedám`): the `פירוק` divides the words. The edition's abbreviation dots (`...`, ŚB 1.2.3.6)
@@ -59,7 +60,7 @@ In the apparatus, Sanskrit and Avestan words are written in Latin transliteratio
   §7 at every occurrence.
 
 ## 3. Names (binding; checked by script: where the source regex matches the folded line, the Hebrew must be in it)
-Rows marked **(RV 7)**, **(RV 2)**, **(RV 3)** or **(RV 4)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3), Book 3 (Round 9 run 1) and Book 4 (Round 10 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
+Rows marked **(BAU)** apply to the Bṛhadāraṇyaka Upaniṣad only. Rows marked **(RV 7)**, **(RV 2)**, **(RV 3)** or **(RV 4)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3), Book 3 (Round 9 run 1) and Book 4 (Round 10 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
 s, ṛ = r, ϑ = th, ə = e, spaces around words). A name used as a common noun in another text (Agni = fire, Mitra =
 friend, Vṛtra = obstacle) is written here only for the texts where it is a name (§3.2 says how the common noun is
 rendered).
@@ -109,7 +110,7 @@ rendered).
 | Ahura Mazdā | ` ahur\w* mazd` | `אֲהוּרָה מַזְדָּה` |  | (Vd) "the Wise Lord" |
 | Zaraθuštra | ` zarathustr` | `זָרָתוּשְׁטְרָה` |  | (Vd) |
 | Yima | ` yim(?:a\|o\|ai\|ahe\|em\|om\|e)\b` | `יִימָה` | ★ | (Vd) = Vedic Yama (a cognate pair: the note) |
-| Virāj | ` viraj(?!o )` | `וִירָאג'` |  | (10.90.5) the female principle born from the Man |
+| Virāj | ` viraj(?!o \|ah )` | `וִירָאג'` |  | (10.90.5) the female principle born from the Man |
 | the Sādhyas | ` sadhy` | `הַסָּאדְהְיָה` |  | (10.90) a class of ancient gods |
 | Mārtāṇḍa | ` martand` | `מָארְטָאנְדָּה` |  | (10.72.8–9) "from the dead egg" |
 | Ārmaiti | ` a?ra?mait` | `אָרְמַאִיטִי` |  | (Vd 2.10) the earth's goddess, "Right-mindedness" |
@@ -166,6 +167,19 @@ rendered).
 | Sāhadevya (RV 4) | ` sahadev` | `סָאהַדֵוְיָה` |  | the prince of 4.15.7–10 ("son of Sahadeva"), Somaka |
 | Somaka (RV 4) | ` somak` | `סוֹמַקָה` |  | the same prince (4.15.9c); vocalized against `סומה` |
 | Sṛñjaya (RV 4) | ` srnjay` | `סְרִנְגַ'יָה` |  | Daivavāta's people / king (4.15.4a) |
+| Yājñavalkya (BAU) | ` yajnavalky` | `יָאגְ'נַוַלְקְיָה` |  | the sage of BAU 2–4 (Round 10 run 6) |
+| Maitreyī (BAU) | ` maitrey` | `מַיְטְרֵיִי` |  | his wife, "who spoke of brahman" (2.4, 4.5) |
+| Kātyāyanī (BAU) | ` katyayan(?!iputr)` | `קָאטְיָאיַנִי` |  | his other wife |
+| Janaka (BAU) | ` janak(?:o\|a\|ah\|as\|am\|asya)\b` | `גַ'נַקָה` |  | the king of Videha (KSU 4 precedent; not Jānaki, 6.3.10–11) |
+| Videha (BAU) | ` vaideh\| videh` | `וִידֵהָה` |  | KSU 4 precedent; *janako vaidehaḥ* `גַ'נַקָה מלך וִידֵהָה` (as KSU 4's *kāśya* `מלך קָאשִׁי`) |
+| Ajātaśatru (BAU) | `ajatasatr` | `אַגָ'אטַשַׁטְרוּ` |  | king of Kāśi (KSU 4) |
+| Gārgya (BAU) | ` gargya(?:h\|s)?\b\| gargyo\b` | `גָּארְגְּיָה` |  | the proud Bālāki (KSU 4 precedent); the lineages |
+| Gārgī (BAU) | ` gargi` | `גָּארְגִּי` |  | Gārgī Vācaknavī, the woman who questions twice (3.6, 3.8) |
+| Uddālaka (BAU) | ` uddalak(?!ayan)` | `אוּדָּאלַקָה` |  | Uddālaka Āruṇi `אָרוּנִי` (KSU 1) |
+| Śākalya (BAU) | ` sakaly` | `שָׁאקַלְיָה` |  | Vidagdha Śākalya, whose head bursts (3.9) |
+| Dadhyañc (BAU) | ` dadhyann?\b\| dadhic` | `דַּדְהְיַנְץ'` |  | the seer with the horse's head (2.5); Ātharvaṇa `בן אַתְהַרְוַן` |
+| Śvetaketu (BAU) | ` svetaket` | `שְׁוֵטַקֵטוּ` |  | (KSU 1) |
+| Pravāhaṇa (BAU) | ` pravahan` | `פְּרַוָואהַנָה` |  | Pravāhaṇa Jaivali, the king who teaches the five fires (6.2) |
 
 ### 3.2 Common nouns that are names elsewhere
 - *agní* outside the RV (ŚB, AB, KU, MBh): `אֵשׁ` (the fire), and `אַגְנִי` only where the text speaks of the god.
@@ -437,6 +451,74 @@ its Proposals; later translators follow the merged table):
 | *dadhikrā́(van)* | `דַּדְהִיקְרָא` | the racehorse (4.38–40; §3.1 RV 7) |
 | *aditi* | `אַדִיטִי` | 4.18 (Indra's mother speaks; §3.1) |
 | *kathā́* | `אֵיךְ` | the questions of 4.3, 4.18, 4.23 (16×): one Hebrew, so the litany of questions stays a litany |
+
+### 5.10 The Bṛhadāraṇyaka Upaniṣad (Round 10 run 6; pre-set by the coordinator before the first line, after reading the whole root text; drafts – a translator may overrule a row with a reason, in its Proposals)
+**§5.8 and §11.36–§11.45 bind it whole** (`lexmap`, `grep` print the Hebrew in use). What this text adds:
+
+#### 5.10.1 Key terms
+| Source | Hebrew | Not | Why |
+|---|---|---|---|
+| *ātmán* | `נֶפֶשׁ` (feminine; first-occurrence note "the self") | `עצמי` | §5.8. **In the story 1.4.1–1.4.8** the self is "like a man" (*puruṣavidha* `כמין־אָדָם`), fears, desires and splits into husband and wife: after 1.4.1a its verbs follow `אָדָם` (masculine); note it |
+| *bráhman* / *kṣatra* / *viś* / *śūdra* | `הנֹּסַח` / `השלטון` / `וִישׁ` (the people) / `שׁוּדְרָה` | | AB 7–8; *ahaṃ brahmāsmi* `אני הנֹּסַח` |
+| *neti neti* | `לא כך, לא כך` | `לא זה` | *na iti*: "not – thus" (the translator reads 2.3.6e–f before accepting it) |
+| *vijñāna*, *vi-√jñā*, *vijñātṛ* / *prajñā*, *prājña ātman* / *saṃjñā* / *jñāna*, √*jñā* | `הבנה`, `הבין`, `המבין` / `בינה`, `נפש־הבינה` / `הכרה` / `ידיעה`, `הכיר` | `תודעה`, `דעת` | Kaṭha, TU, AIU 3.2, KSU 3 |
+| √*dṛś*, √*śru*, √*man*, *ni-√dhyai* | `ראה`, `שמע`, `חשב`, (translator of 2.4 fixes; √*dhyai* `הגה` KSU) | | the four gerundives of 2.4.5k: one frame `יש ל…` |
+| *antaryāmin*, *antaro yamayati* | `המרסן־מבפנים`, `מרסן מבפנים` | `השליט` | √*yam* = RV `ריסן` (*yantár* `מרסן`); 3.7, 27× |
+| *sarvāntara*, *antara*, *bāhya* | `שבתוך הכול`, `פנימי`, `חיצוני` | | 3.4–3.5 |
+| *akṣara* | `הבלתי־כלה` (3.8, "the imperishable") / `הברה` (5.2–5.5, 5.14) | | KU / MAU, by sense |
+| *otaṃ ca protaṃ ca* | `ארוג שתי וערב` | | "woven, and woven across" (*ota* `ארוג`, MUU 2.2.10); Lev 13:48 in the apparatus |
+| *ākāśa* / *antarikṣa* / *vyoman* | `חלל` / `חלל האוויר` / `מרום` | `רקיע` | §5.8 |
+| *bhūta* | `יצור` (pl. `היצורים`); *mahad bhūtam* `היצור הגדול` | the root ברא | KSU |
+| *pratiṣṭhā*, *pratiṣṭhita* / *āyatana* / *parāyaṇa* / *ekāyana* | `בסיס`, `מבוסס` / `מעון` / `יעד אחרון` / (translator of 2.4 fixes) | | AIU, TU |
+| *puṇya* / *pāpa* / *pāpman* / *sādhu* | `כשר` / `רע` / `חטא` / `טוב` | | §11.43–§11.44 |
+| *kāma* / *kratu* / *eṣaṇā* | `חשק` / `רצון` / `כמיהה` | `תשוקה` (Gen 3:16, reserved) | 3.5, 4.4.5, 4.4.22 |
+| *kāmāya* + genitive (2.4.5, 4.1.3, 4.4.12) | `למען` | `לאהבת` | MW "for the sake of"; the note gives the pun with *kāma* |
+| *are* (to Maitreyī) | not translated (`"–"`; a note at 2.4.1) | | an address particle with *vai* |
+| *svapna* / *suṣupta* / *svapnānta*, *buddhānta* / *samprasāda* | `חלום` (sleep-with-dream `שינה` by sense) / `ישן שינה עמוקה` / `קצה החלום`, `קצה הערוּת` / `השלווה` | | KU 4.4; MAU 5 |
+| √*sañj*, *asaṅga* | `נצמד`, `לא־נצמדת` | the root דבק (Gen 2:24) | the *neti neti* set, 4.3.15 |
+| *udgītha* / *ud-√gā* / *udgātṛ* / *sāman* | `שירת־הרום` / `שר (את שירת־הרום)` / `כוהן־הזמרה` / `נעימה` | `שירת־הפתיחה` | the high chant, not the opening (*prastāva*); KSU1 1.5.23a changed with it; 1.3.23 puns *ud* "up" (*uttabdha*) + *gīthā* |
+| *adhyātmam* / *adhidaivatam* / *adhibhūtam* | `בעניין הנפש` / `בעניין האֵלִים` / `בעניין היצורים` | | TU 1.3, 1.7; KENA 4 |
+| *mṛtyu* / *punarmṛtyu*, *apa-√ji* | `מָוֶת` (in 1.2 a person) / `המָוֶת החוזר`, `ניצח (והרחיק)` | | re-death: the oldest layer of the rebirth idea (note) |
+| *aśvamedha* / *arka* / *aśanāyā* | `זבח־הסוס` / (translator 1; the pun √*arc* – *arka* – *ka*) / `הרעב` | | 1.1–1.2 |
+| *upaniṣad* | `אוּפַּנִישַׁד`; as a common noun ("secret meaning, name", 2.1.20, 5.5) `תורת־הסוד` | | KENA; KSU |
+| *upastha* / *yoni* / *retas* | `אבר־המין` / `רחם` / `זרע` | `ערווה` (reserved) | KSU 3; 6.4 is a rite of begetting: sober, literal Hebrew, nothing left out and nothing made coarser |
+| *samrāj* / *bhagavat* (address) | `מלך עליון` / `נכבד` | | AB 8; TU |
+| *om* as assent (3.9.1, 5.2) | `אוֹם` | `כן` (= *tathā*) | AB 7.18 |
+| *vaṃśa* (2.6, 4.6, 6.5) | `שושלת`; the entries `X מ־Y;` | `תולדות` | the lineage of teachers; the third is by mothers' names (`בֶּן־` + the mother's name) |
+
+#### 5.10.2 The refrains (fix at the first copy; every later copy character for character – `verify` lists every difference)
+| Where | Source | Hebrew (draft) |
+|---|---|---|
+| 1.3.2–7 | *tvaṃ na udgāya* / *tebhyo X udagāyat* / *te 'vidur anena vai na udgātrātyeṣyanti* / *tam abhidrutya pāpmanāvidhyan* | `"שיר לנו את שירת־הרום!"` / `X שר להם את שירת־הרום.` / `הם ידעו: "בכוהן־הזמרה הזה הם יעברו עלינו."` / `רצו אליו ונקבו אותו בחטא.` (the faculties: `דיבור` m.; `נשימה`, `ראייה`, `שמיעה`, `מחשבה` f.) |
+| 2.1.2–13 | the twelve persons | KSU 4's frame: `אמר גָּארְגְּיָה: "האדם ההוא שבX – לו אני סוגד, כנֹּסַח."` / `אמר אַגָ'אטַשַׁטְרוּ: "אל תגרום לי לשוחח עליו!` / `"Y" – כך אני סוגד לו."` / `מי שסוגד לו כך – …` |
+| 2.3.6, 3.9.26, 4.2.4, 4.4.22, 4.5.15 | *sa eṣa neti nety ātmā / agṛhyo na hi gṛhyate / aśīryo na hi śīryate / asaṅgo na (hi) sajyate / asito na vyathate / na riṣyati* | `הנפש הזאת היא "לא כך, לא כך".` / `לא־נאחזת היא, כי אינה נאחזת;` / `לא־מתפוררת היא, כי אינה מתפוררת;` / `לא־נצמדת היא, כי אינה נצמדת;` / `לא־כבולה היא; אינה מתערערת,` / `אינה ניזוקה.` |
+| 2.4 = 4.5 | the two dialogues with Maitreyī | the second copies the first wherever the Sanskrit is the same, and changes exactly what it changes: `לא למען X אהוב X; למען הנפש אהוב X.` / `הנֹּסַח הפקיר את מי שיודע את הנֹּסַח במקום אחר מאשר בנפש.` / `אחרי המוות אין הכרה` |
+| 2.5.1–14 | *ayaṃ X sarveṣāṃ bhūtānāṃ madhu …* | `X הזה הוא דבש לכל היצורים;` / `לX הזה כל היצורים הם דבש.` / `והאָדָם העשוי מזוהר, העשוי מאלמוות, שבX הזה, והאָדָם … ש(הוא), בעניין הנפש, Y – הוא זה שהוא הנפש הזאת.` / `זה האלמוות, זה הנֹּסַח, זה הכול.` |
+| 3.1–3.9 | *yājñavalkyeti hovāca* / *atha hainaṃ X papraccha* / *tato ha X upararāma* | `"יָאגְ'נַוַלְקְיָה," אמר,` / `ואז שאל אותו X:` / `ואז השתתק X.` |
+| 3.2, 1.2, 3.3 | *apa punarmṛtyuṃ jayati* | `הוא מנצח את המָוֶת החוזר.` |
+| 3.4–3.7 | *eṣa ta ātmā sarvāntaraḥ* / *ato 'nyad ārtam* | `זו הנפש שלך, שבתוך הכול.` / `מה שאחר ממנה – דווי.` |
+| 3.6 | *kasmin nu khalu X otāś ca protāś ca* | `"ועל מה, אם כן, X ארוגים שתי וערב?"` / `"על Y, גָּארְגִּי."` |
+| 3.7.3–23 | *yaḥ X tiṣṭhan …* | `מי שעומד בX, פנימי מן X, שX אינו יודע אותו, שX גווייתו, שמרסן את X מבפנים – הוא נפשך, המרסן־מבפנים, בן־האלמוות.` |
+| 3.8.9 | *etasya vā akṣarasya praśāsane gārgi* | `במצוותו של הבלתי־כלה הזה, גָּארְגִּי,` |
+| 3.9.1; 3.9.10–17; 3.9.20–24 | the count of the gods; the eight persons; the directions | `"כמה הם, באמת, האֵלִים, יָאגְ'נַוַלְקְיָה?"` … `"אוֹם," אמר,`; `… על מה מבוסס X?` (one frame each) |
+| 4.1.2–7 | the six partial teachings | one frame of ≈ 20 clauses, fixed at 4.1.2 (`אלף (פרות), עם פר כפיל, אני נותן`) |
+| 4.3.14–16, 33; 3.7.2 … 4.3.6 | *so 'haṃ bhagavate sahasraṃ dadāmi* / *ata ūrdhvaṃ vimokṣāyaiva brūhi* / *evam evaitad yājñavalkya* | `אני נותן לנכבד אלף (פרות).` / `מכאן ואילך – לשם השחרור בלבד אמור לי!` / `כך הוא, יָאגְ'נַוַלְקְיָה.` |
+| 4.3.15–17, 34; 4.3.23–30; 4.4.2 | *sa vā eṣa … ratvā caritvā …*; *yad vai tan na paśyati*; *ekībhavati na paśyatīty āhuḥ* | one frame each, fixed at the first copy |
+| 4.3.33 | the ladder of bliss | TU2 2.8's Hebrew (`מאה עונגים של X – הם עונג אחד של Y`), changed only where the text differs |
+| 4.4.16–25 | *sa vā eṣa mahān aja ātmā* | `היא, הנפש הגדולה הזאת, הבלתי־נולדת` |
+| 5.13; 5.14; 6.1; 6.3; 6.4.14–18 | the litanies | one frame each, fixed at the first copy |
+
+#### 5.10.3 Passages the corpus already has (copy the Hebrew; `data` shows it)
+5.15.1a–h = ISA 15a–18b; 4.4.7a–b = KU2 6.14; 4.4.10 = ISA 9; 4.4.11a ~ ISA 3a; 4.4.14b ~ SVU 3.10b; 4.4.15b = KU2 4.5b; 4.4.19 = KU2 4.11a + 4.10b;
+1.5.23a ~ KU2 4.9a; 1.4.10h = RV 4.26.1a; 6.3.6a, e, h = RV 3.62.10 (the Gāyatrī, split by the honey verses); 4.2.2c ~ AIU 1.3.43, AB 7.30.4d; 4.3.33 ~ TU2 2.8;
+2.1 ~ KSU 4; 6.1 ~ KSU 2.14 / 3.3 (the quarrel of the breaths); 6.2 ~ KSU 1 (the path of the dead); 1.5.17 ~ KSU 2.15 (the father's handing over);
+6.4.20 ~ AB 8.27.4a (the wedding formula); 6.5 / 2.6 / 4.6 one name table. RV verses not translated here yet (RV 1.116.12, 1.117.22, 6.47.18 in 2.5; 10.88.15 in 6.2.2;
+1.90.6–8 in 6.3.6; 10.85.22, 10.184, 5.78.7–8, 1.164.49 in 6.4) are translated here by the Rigveda's renderings, the RV reference in the note.
+
+#### 5.10.4 Echo control for this text
+Never in a line, a note or an intro as if the text said it: `צלע`, `עזר כנגדו`, the root דבק, `לא טוב`, `אהיה (אשר אהיה)`, `בראשית`, the root ברא, `בצלם`, `דמות`, `תולדות`, `שמע …`, `אין עוד`. **1.4.1–4** (the self alone, afraid, joyless, splits into
+husband and wife "like a half") is the text's great neighbour of Gen 2:18–24 and 5:2: the Hebrew must stay the Sanskrit's (`לבדה`, `חצי`, `מילאה`), and the apparatus compares. *aham asmi* (1.4.1c) never with `אהיה`.
+The famous paraphrases are to be checked, not followed: "From the unreal lead me to the real" (*asat* / *sat* are `אַיִן` / `יֵשׁ` here), "thou art that" (not in this text), "the whole is full" (*pūrṇa* `מלא`), "the bridge" of 4.4.22 (*setu*: RV `סכר`, Kaṭha – look).
 
 ## 6. (reserved for the LXX layer – not applicable: no Greek)
 
