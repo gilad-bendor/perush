@@ -692,7 +692,7 @@ memory only, never quoted. Every Bible verse printed with `check_bible_quotes.py
 | sḏr "the sleeper" | `השוכב` | 92.2 | the שכב gate licensed by sḏr |
 | nfr.w "beauty" | `יופי` | 92.3 | `טוב` stays the adjective nfr (72.11) |
 | ꜥwg "roast" / nwḫ "boil, scorch" | `נצלה` / `נכווה` | 63A.1, 63A.3 | |
-| mjḥ.w "oar" | `משוט` | 63A.2 | = AM's ḥmw (steering oar): two lemmas, one Hebrew, never in one text (for the lead) |
+| mjḥ.w "oar" | `משוט` | 63A.2 | = AM's ḥmw (steering oar): two lemmas, one Hebrew, never in one text (for the lead) [2026-12-22 harmonization, renderings §15.6.8: solved: ḥmw = `מָשׁוֹט־הַהֶגֶה`] |
 | nḥm "prevent" | `עצר` | 63A.5 | a third sense beside `נטל` / `הציל`; `מנע` is šnꜥ |
 | bd "natron" / snṯr "incense" / swꜥb "purify" / ntnt "sweat" | `נתר` / `קטורת` / `טיהר` / `זיעה` | 105.3 | HC 75 `קטורת`; wꜥb `טהור` |
 | ꜥb.w "sin" | `עבֵרה` → `טומאה` (2026-11-15) | 105.4 | BD 125's ꜥbw "purity" `זוך` is another lemma; jw "wrong" `עבירות` (NU1) – shared root, recorded; the 2026-11-15 harmonization gave tla36300 the Pyramid Texts' `טומאה` (UN4 222.25, 222.32), freeing `עבירה` for jw |
@@ -928,7 +928,7 @@ memory only, never quoted. Every Bible verse printed with `check_bible_quotes.py
 | j.ḫm.w-wrḏ | `בלתי־היגעים` | 98.5 | wrḏ `יגע` (NU2); as j.ḫm.w-sk `בלתי־כלה` (§10.8.4) |
 | gm wš (the ancient copyist's lacuna mark) | `"נמצא־פגום"` | 98.8 | literal; the TLA prints "Lücke" |
 | jmw / sqdj | `כלי־שיט` / `שט` (`אשוט`) | 98.8 / 98.10 | §10.5.2 (AM); MK E133; `הפליג` is ḫdi̯'s (NU3) |
-| wsr.w "oars" / ḥmw "steering oar" / ḥꜣ.tt / mḏꜣb.t | `משוטי־החתירה` / `משוט` / `החבל הקדמי` / `מצקת` | 122-1.3–4 | AM ḥp.t `משוט־חתירה` and wsr.w now share a Hebrew (never in one text: for the lead); AM ḥmw `משוט`; SS 4 `החבל הקדמי` |
+| wsr.w "oars" / ḥmw "steering oar" / ḥꜣ.tt / mḏꜣb.t | `משוטי־החתירה` / `משוט` / `החבל הקדמי` / `מצקת` | 122-1.3–4 | AM ḥp.t `משוט־חתירה` and wsr.w now share a Hebrew (never in one text: for the lead); AM ḥmw `משוט` [2026-12-22 harmonization, renderings §15.6.8: now `משוט־ההגה`, 122-1.3 too]; SS 4 `החבל הקדמי` |
 | šns, ds, pzn, wr n jwf | `לחם־שֶׁנֶס`, `כד`, `ככר־פֶּסֶן`, `נתח גדול של בשר` | 122-1.5 | BD 125, 113–114, copied |
 | mhn "milk jug" | `צנצנת` | 122-1.4 | |
 | bjk / smn | `בז` / `אווז` | passim | SI; WE 8,18 |
@@ -1139,7 +1139,7 @@ witness in the folder; Faulkner, Allen, Quirke, Lapp: from memory only, never qu
 | pr.t-r-ḫrw | `מנחת־הקריאה` | 148.16 | new |
 | ꜣḫ.w (tla253) | `גבורות` | 148.3, 148.7, 148.16, 64L.40 | NU4 85.5 |
 | mk.t | `הגנה` | 148.18, 64L.42 | new; the verb mki̯ stays NU2's `נצר` (64L.10) – `נְצִירָה` is an Akkadian corpora's cognate noun |
-| ḥmw / mꜥwḥ.w | `משוט` / `משוט` | 148.8–9, 64L.3 / 63B.1 | mꜥwḥ = NU3 63A's mjḥ.w (the sister spell); shares AM's ḥmw (§12.6.3.5) |
+| ḥmw / mꜥwḥ.w | `משוט` / `משוט` | 148.8–9, 64L.3 / 63B.1 | mꜥwḥ = NU3 63A's mjḥ.w (the sister spell); shares AM's ḥmw (§12.6.3.5) [2026-12-22 harmonization, renderings §15.6.8: ḥmw = `משוט־ההגה`, the names of 148.8–9 `משוט־הגה־טוב`] |
 | nh.t; nhi̯ | `שִׁקְמָה`; `סוכך` | 52.4, 109.4, 64L.33–34 | SI; the pun noted |
 | sḫ.t-jꜣr.w; jt; bd.t; ẖms; mꜣw.t; mḥ | `שְׂדֵה־הָאַגְמוֹנִים`; `שעורה`; `כוסמת`; `שיבולת`; `קנה`; `אמה` | 109.6–8 | §12.6.1.4; the natural words (Gen 41:5 [equivalent] in the apparatus) |
 | jnb "wall" | `חומה` (licensed) | 109.7, 64L.31 | znb.t `סוללה`, wmt.t `מצודה` |
@@ -1708,7 +1708,7 @@ B57/B230 use `עורף` in idioms of sꜣ "back": noted); psḏ "back" `גַּב
 | ṯz "sandbank" | `שרטון` | 99B.2, 4; 7.1 | another lemma from ṯz "tie" `קשר` (50; 99B); the pun noted |
 | ꜥqꜣ (a ship's rope) / ꜥqꜣ "exact" | `חבל־העֶקָא` / `המדויק` | 99B.3, 6 / 99B.25 | the pun noted; NU4 122-1.3 `נכון־בדיוק` |
 | ḫrp.w "mallet" / mnj.t "mooring post" | `מקבת` / `יתד־העגינה` | 99B.10–11 | SS 3 `המקבת`, NU6 67.3 `יתד־העגינה`; Judg 4:21 in the apparatus |
-| wsr.w / ḥmw / mḏꜣb.t / ḥꜣ.tt | `משוטי־החתירה` / `המשוט` / `המצקת` / `החבל הקדמי` | 99B | NU4 122-1.3–4 |
+| wsr.w / ḥmw / mḏꜣb.t / ḥꜣ.tt | `משוטי־החתירה` / `המשוט` / `המצקת` / `החבל הקדמי` | 99B | NU4 122-1.3–4 [2026-12-22 harmonization, renderings §15.6.8: ḥmw = `משוט־ההגה`] |
 | ḫt-ṯꜣw / ḥpt.w / bḏꜣ / tꜣy.t / wḏ.wyt / smꜣ.t / wgꜣ.yw / nf.w / dp.t | `התורן` / `בסיס־התורן` / `ראש־התורן` / `המפרש` / `כַּן־ההגה` / `קורת־האורך` / `הצלעות` / `הספן` / `הספינה` | 99B | new ship words |
 | jtrw | `יְאֹר` [cognate: loanword] | 99B.29 | §4.2 |
 | ꜣw.t-ꜥ "gift" | `מתנה` | 99B.36–37 | SI B175 `מתנות` (TB 11,5's `תשורה` is another word) |
@@ -1891,7 +1891,7 @@ article (`המבוא האחד־עשר` … `הארבעה־עשר`).
 | sqd.wt | `שיט` / `השטים` | 102.3, 102.9 | NU7 136A.21; the TLA's "Fahrt" / "Mannschaft" |
 | jḫm.w-wrḏ / jḫm.w-sk | `בלתי־היגעים` / `בלתי־הכלים` | 102.3 / 137A.29 | NU6 78.37 / NU8 44.3 |
 | ꜣḫ jqr | `האָח המצוין` | 101, 155.4 | NU5 148.8 (`מעולה` is mnḫ: 137A.25) |
-| mꜣr | `הַדַּךְ` | 126.4 | `דל`/`עני`/`אומלל` taken (§4.3), `מסכן` an Akkadian loan, `אביון` Ugaritic's, `נדכא` NU6's ꜣh |
+| mꜣr | `הַדַּךְ` [2026-12-22 harmonization, renderings §15.6.8: `המדוכא`] | 126.4 | `דל`/`עני`/`אומלל` taken (§4.3), `מסכן` an Akkadian loan, `אביון` Ugaritic's, `נדכא` NU6's ꜣh |
 | ḫmꜥ "grasp" | `קמץ` | 126.8, 12 | `אחז`, `לפת`, `תפס` taken |
 | fire words | ḫ.t `אש`, sḏ.t `שלהבת`, hh `להט`, bs `שביב`, pꜥw `יקוד`, rkḥ `הצית`/`הצתה`, ḏꜣf `שרף` (`השרוף`), wbd `שורפת` | 145, 144 | the root בער is gated (§11.4): rkḥ's first draft `בערה` failed it |
 | jrw "form" | `מראה` | 144.1, 137A.27, 33 | `צורה` is ḫpr.w (NU1), `דמות` twt |
@@ -2000,7 +2000,7 @@ reads `אלה` as "goddess"). No `[היתר שער]` was needed.
 | tp.j-rnp.t | `ראשית־השנה` | 155.4 | Deut 11:12 |
 | šs-nsw | `שֵׁשׁ־המלך` | 101.9 | §4.2 |
 | ꜣḫ jqr | `האָח המצוין` | 101, 155 | NU5 148.8; mnḫ `מעולה` |
-| mꜣr | `הַדַּךְ` | 126.4 | see Decisions |
+| mꜣr | `הַדַּךְ` [2026-12-22 harmonization, renderings §15.6.8: `המדוכא`] | 126.4 | see Decisions |
 | jrw "form" | `מראה` | 144.1, 137A | ḫpr.w `צורה`, twt `דמות` |
 | the fire words | bs `שביב`, pꜥw `יקוד`, rkḥ `הצית` / `הצתה` | 145.19, 145.32 | the בער gate |
 | ḥtp.w / ḥtp.t | `קורבנות` (plene) | 126.5, 144.33, 144.39 | NU7's spelling; `שולחן־הקרבנות` stays as the fixed compound (BD, NU8) |
@@ -2728,7 +2728,7 @@ Generated by `../build_parallels_index.py` from the **הקבלה** bullets of th
 |---|---|---|---|---|---|
 | 126.2 | j jꜥnꜥ.w fdw jpw ḥms.w m ḥꜣ,t wjꜣ n | הוֹ ארבעת הבבונים הָאֵלֶּה, היושבים בחזית הצִי של | `נְהַר דִּי נוּר נָגֵד וְנָפֵק מִן קֳדָמוֹהִי` (דניאל ז:י) | divergence | בחזון דניאל יוצא נהר של אש מלפני היושב בדין, ואלפי אלפים משמשים אותו; כאן ארבעה בבונים בחזית ספינת השמש, שופטים ומלהטים אש מפיהם (126.4). מוטיב משותף של אש ודין לפני האל העליון, לא מקור (ראו גם 126.4). |
 | 126.3 | Rꜥ,w sꜥr.w mꜣꜥ,t n nb-r-ḏr wpp.w | רַא, המעלים את האמת אל אדון הכל, הפוסקים | `חֶסֶד וֶאֱמֶת יְקַדְּמוּ פָנֶיךָ` (תהלים פט:טו) | equivalent | בתהלים האמת "מקדמת" את פני המלך האלוהי; כאן הבבונים "מעלים" את האמת אל אדון הכל. העלאת *מַאַת* היא פעולה פולחנית קבועה: המלך מגיש לאל צלמית קטנה של האלה מַאַת, וכך מקיים את הסדר. מוטיב משותף של האמת כמנחה לפני כס האל, לא מקור. |
-| 126.4 | mꜣr ḥnꜥ wsr sḥtp.w nṯr.w m hh n | בין הַדַּךְ לבין החסין; המניחים את דעת הָאֵלִים בלהט | `וּלְשׁוֹנוֹ כְּאֵשׁ אֹכָלֶת` (ישעיהו ל:כז); `אֵשׁ לְפָנָיו תֵּלֵךְ` (תהלים צז:ג) | divergence | אצל ישעיהו האש היוצאת מפי האל היא אש של זעם; כאן "להט פיהם" של הבבונים **מניח את דעת** הָאֵלִים – אש שהיא מנחה ומרגוע. ראו גם . |
+| 126.4 | mꜣr ḥnꜥ wsr sḥtp.w nṯr.w m hh n | בין המדוכא לבין החסין; המניחים את דעת הָאֵלִים בלהט | `וּלְשׁוֹנוֹ כְּאֵשׁ אֹכָלֶת` (ישעיהו ל:כז); `אֵשׁ לְפָנָיו תֵּלֵךְ` (תהלים צז:ג) | divergence | אצל ישעיהו האש היוצאת מפי האל היא אש של זעם; כאן "להט פיהם" של הבבונים **מניח את דעת** הָאֵלִים – אש שהיא מנחה ומרגוע. ראו גם . |
 | 126.7 | mꜣꜥ,t jb jw.t grg bw.t =sn jzf.t | מן האמת; אשר לבם – אין בו כזב, ותועבתם היא העוול. | `כִּי-אֱמֶת יֶהְגֶּה חִכִּי; וְתוֹעֲבַת שְׂפָתַי רֶשַׁע` (משלי ח:ז) | equivalent | אותו זוג, האמת מול התועבה, והתועבה היא העוול; כמו ב־NU8 153B.14. |
 | 145.1 | ḥꜣ,t-ꜥ,w-m rʾ.pl n ꜥq ḥr sbḫ,t.pl štꜣ.yt n.t pr,w Wsjr m sḫ,t-jꜣr,w | ראשית הלחשים להיכנס דרך המבואות הנסתרים של בית אוֹסִירִיס בשְׂדֵה־הָאַגְמוֹנִים. | `פִּתְחוּ-לִי שַׁעֲרֵי-צֶדֶק; אָבֹא-בָם אוֹדֶה יָהּ` (תהלים קיח:יט) | divergence | גם במזמור הבא מבקש להיכנס בשערים אל בית האל; שם השער הוא "שער הצדק" ונכנסים בו הצדיקים (`זֶה-הַשַּׁעַר לַיהוָה; צַדִּיקִים יָבֹאוּ בוֹ`, תהלים קיח:כ), וכאן נכנס מי שיודע את **שם** המבוא ואת שם שוערו. מוטיב משותף של ליטורגיית שער, לא מקור. |
 | 145.3 | n.t Wsjr jri̯ n =j wꜣ,t jw =j rḫ.kw ṯn rḫ.kw rn =ṯ rḫ.kw | של אוֹסִירִיס: עֲשֵׂה לי אורח! יודע אני אותך, יודע אני את שמך, יודע אני | `הֲנִגְלוּ לְךָ שַׁעֲרֵי-מָוֶת; וְשַׁעֲרֵי צַלְמָוֶת תִּרְאֶה` (איוב לח:יז) | divergence | האל שואל את איוב אם ראה את שערי המוות, והתשובה היא שלא; המת המצרי אומר על כל מבוא "יודע אני אותך, יודע אני את שמך". הידיעה שאיוב נשלל ממנה היא כאן הכרטיס לעבור. |

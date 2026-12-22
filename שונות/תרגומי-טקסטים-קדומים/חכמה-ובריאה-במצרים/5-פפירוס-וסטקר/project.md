@@ -44,7 +44,7 @@ The AED-TEI base through `egypt_tools.py data`; the TLA's German (`tr WE`) after
 - **The royal decree** (§11.5.3), fixed at 1,12–1,17 and copied at 4,12–4,17 (only the names and brackets change):
   `אז אמר הוד מלכות מלך־הדרום־והצפון ח׳וּפוּ | אמיתי־הקול: תן שיתנו | תקרובת: לחם אלף, שֵׁכָר – כדים מאה, שור אחד, |
   קטורת – כדורים שניים, למלך־הדרום־והצפון X אמיתי־הקול; וכן לגרום שיתנו | עוגה אחת, שֵׁכָר – קנקן אחד, בשר – נתח גדול,
-  קטורת – כדור אחד | לכוהן־הקורא החרטום Y, ראיתי את מעשהו | של דעת. אז עשו כמצוות הוד מלכותו, כולן.` The line breaks
+  קטורת – כדור אחד | לכוהן־הקורא החרטום Y, ראיתי את מעשהו [2026-12-22 harmonization, renderings §15.6.8: `חזיתי את מעשהו`] | של דעת. אז עשו כמצוות הוד מלכותו, כולן.` The line breaks
   of the Egyptian differ between the two copies (1,13–1,17 vs 4,13–4,17); the words are the same. jmi̯ + sḏm=f = `תן ש…`
   (the dossier's 3,24 `[תן] [לך]`); mꜣꜥ "offering" = `תקרובת` (Ugaritic Kirta uses it for *nzl*; a different corpus,
   noted; `קורבן` is MT's ḥtp.t, `מנחה` TB's ꜥbt); sntr `קטורת`; ḥnq.t `שֵׁכָר` (AM); sp n rḫ "his deed of knowledge"
@@ -139,7 +139,7 @@ and the introduction of Djedi (6,23–7,8), Hordjedef's journey to Djedi (7,9–
 - **Words:** s.t-qb.t `מקום־רענון`, qbb `התרענן`; dbn `סבב`; ꜥ.t `חדר`; pr-nswt `בית־המלכות` (`בית־המלך` is stp-sꜣ);
   pr-ꜥꜣ `פַּרְעֹה` by §4.2 (5,2 "the lake of the Great House": the palace sense in a note); ḥwj-ꜣ `הלוואי`; bꜣw `סירה`;
   ꜥḥꜥ.w (ship) `אניות`; nfr.t (maiden) `נערה`; ẖnj / ẖn.t `חתר` / `חתירה`; m-ḫd m-ḫnt `במורד ובמעלה`; zš `סבך`;
-  ḫfꜣꜣ.t `גדה`; wsr `מָשׁוֹט` (collision: AM's `משוט` is ḥmw – flagged); nḫꜣw `תליון־הדג`, mfkꜣ.t `טורקיז`; gr `שתק`;
+  ḫfꜣꜣ.t `גדה`; wsr `מָשׁוֹט` (collision: AM's `משוט` is ḥmw – flagged) [2026-12-22 harmonization, renderings §15.6.8: solved: ḥmw = `מָשׁוֹט־הַהֶגֶה`, wsr keeps `משוט`]; nḫꜣw `תליון־הדג`, mfkꜣ.t `טורקיז`; gr `שתק`;
   štjw `משוט־הקצב`, štj.t `ראש־החותרות`, rmn "row" `שורה` / rmn "half" `חצי` (two TLA lemmas); sn.tj `כמוהו`, ḏbꜣ(w)
   `תמורה`/`המיר`; ḥnw.t `בעלת`; fqꜣ (verb) `גמל`; zẖꜣw-mḏꜣ.t `סופר־המגילה`; mꜣꜥ.t / grg `אמת` / `כזב`; Ḏd-Snfrw
   `גֶ׳דֶד־סְנֶפְרוּ`; mꜣj `אריה`; jp.t `החדרים הנעולים`; ꜣḫ.t (the pyramid) `אופק`; Thoth `תְּחוּת`; qnjw `כיסא־משא`;
@@ -147,7 +147,7 @@ and the introduction of Djedi (6,23–7,8), Hordjedef's journey to Djedi (7,9–
 - **nfr** by sense: `טוב` (5,14 "the heart was good"; bw-nb-nfr, hrw nfr) / `יפה` (5,5–5,6, 5,10: landscape and bodies).
 
 ### Open decisions for the user
-- wsr "oar" `מָשׁוֹט` collides with AM's `משוט` (ḥmw): keep (never in one line) or `משוט־חתירה`? ꜥḥꜥ.w `אניות` vs
+- wsr "oar" `מָשׁוֹט` collides with AM's `משוט` (ḥmw): keep (never in one line) [2026-12-22 harmonization, renderings §15.6.8: solved: ḥmw = `מָשׁוֹט־הַהֶגֶה`] or `משוט־חתירה`? ꜥḥꜥ.w `אניות` vs
   the reserved ship words (§10.10.3). 7,10 ḫnt(j)-ẖty.t: month name (TLA) or "upstream"?
 
 ### Progress log
