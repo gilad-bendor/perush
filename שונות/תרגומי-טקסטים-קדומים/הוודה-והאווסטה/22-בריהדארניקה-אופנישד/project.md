@@ -32,7 +32,7 @@ some 25 sections twice: GRETIL prints them in verse markup as well.) The three k
   characters and fills the words column. The alignment is also the check for missing sentences: **neither source lacks a sentence of the other** – but both lack the end of 4.4.22 (below). DCS misses
   the second half-verse of 2.2.3 and *bhagoḥ* (2.4.2, 4.5.3), and doubles 1.5.3c and 3.9.28m–n; single letters differ (`BAU_NOTES` in the tool; the notes).
 - **The end of 4.4.22 (o–zd, 16 clauses) is missing in GRETIL's root text and in DCS** (found by the translator against TITUS and Hume). It is restored in the base (`BAU_ADD` in the tool) from the lemmas of
-  Śaṅkara's commentary in the same GRETIL file and from the same sentences in 3.5.1f–h and 4.2.4h–m. A comparison of the Kāṇva text with the base in the other direction showed no other gap.
+  Śaṅkara's commentary in the same GRETIL file and from the same sentences in 3.5.1f–h and 4.2.4h–m. A comparison of the Kāṇva text with the base in the other direction showed no other gap. (TITUS lacks 4.4.22z in both recensions; Śaṅkara and Hume have it.)
 - **TITUS** (both recensions; its terms forbid republication: read locally, never copied) was compared by script, word by word: 19 of its clauses have a word it lacks, nearly all spelling or
   division. Two places where GRETIL's "Kāṇva" text prints the **Mādhyandina** reading: 4.3.1b (*sam enena vadiṣye* for *sa mene na vadiṣye*) and the lineage 4.6.3 (no Pārāśaryāyaṇa between Ghṛtakauśika and
   Pārāśarya). TITUS's Kāṇva text lacks 3.9.15. In both places the translation follows the Kāṇva reading, with a note.

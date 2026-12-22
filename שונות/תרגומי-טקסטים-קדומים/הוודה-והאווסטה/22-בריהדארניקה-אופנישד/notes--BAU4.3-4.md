@@ -4,7 +4,7 @@ Drafted from the Sanskrit with Śaṅkara's commentary (GRETIL) and the Kāṇva
 Three passes done: (a) fidelity (the פירוק read entry by entry, in place), (b) consistency (`verify --strict` 0 problems, 0 repeated-line differences), (c) Hebrew; the double quotation marks balance (script). `check_bible_quotes.py` 0; the Hume quotations match the OCR (script).
 
 ## The end of 4.4.22 (o–zd, 16 clauses) is restored
-GRETIL's root text and DCS stop after 4.4.22n (*… pravrajanti*). The coordinator restored o–zd in the base (see `project.md`) from Śaṅkara's lemmas in the same GRETIL file and from 3.5.1f–h and 4.2.4h–m; TITUS (Kāṇva) and Hume have the passage too. The note is at 4.4.22o; the lines carry no sign.
+GRETIL's root text and DCS stop after 4.4.22n (*… pravrajanti*). The coordinator restored o–zd in the base (see `project.md`) from Śaṅkara's lemmas in the same GRETIL file and from 3.5.1f–h and 4.2.4h–m; TITUS (Kāṇva) and Hume have the passage too, except that TITUS lacks z (*etam u haivaite na tarata iti*), which rests on Śaṅkara and Hume. The note is at 4.4.22o; the lines carry no sign.
 - r–y repeat 3.5.1g–h and 4.2.4h–m letter for letter; q is 3.5.1f without its opening and in the past (*sma*).
 - **o** `לכן, ביודעם את זה, לא חשקו הקדמונים בצאצאים:` on the model of KSU 2.5 (*tad dha smaitat pūrve vidvāṃsaḥ*).
 - **p** is the ancients' saying; **za**, **zb** are what a man says to himself, so single quotation marks inside the teacher's speech, one pair each.
@@ -44,9 +44,10 @@ A smaller TITUS-K difference in 4.4.22l–m: it has *brahmacaryeṇa* and joins 
 | *atha ye śataṃ X ānandāḥ sa eka Y ānandaḥ* | `ומאה עונגים של X – הם עונג אחד של Y` (*loke*: `בעולם`) | 4.3.33b–i (TU2 2.8) |
 | *yaś ca śrotriyo 'vṛjino 'kāmahataḥ* | `וגם של בקי־הוֵדָה, שאינו עקום, שלא הוכה בחשק.` | 4.3.33f, h, j |
 | *eṣa brahmalokaḥ samrāṭ* | `זה עולם הנֹּסַח, מלך עליון` | 4.3.32b, 33l, 4.4.23j |
-| *yatraitad ūrdhvocchvāsī bhavati* | `כשהוא מתנשם כלפי מעלה.` | 4.3.35b, 38c |
+| *yatraitad ūrdhvocchvāsī bhavati* | `כשהוא (הגוסס) מתנשם כלפי מעלה.` | 4.3.35b, 38c |
 | *ekībhavati na X-atīty āhuḥ* | `'הוא נעשה אחד; אינו רואה,' אומרים.` | 4.4.2a–h |
 | *evam evāyam ātmedaṃ śarīraṃ nihatyāvidyāṃ gamayitvā* | `כך ממש הנפש הזאת, אחרי שהפילה את הגווייה הזאת והוליכה (אותה) אֶל אי־הידיעה,` | 4.4.3b, 4b |
+| *tad etad ṛcābhyuktam* | `זה נאמר בפסוק:` (MUU 3.2.18) | 4.4.23a |
 | *sa vā eṣa mahān aja ātmā* | `היא, הנפש הגדולה הזאת, הבלתי־נולדת,` | 4.4.22a, 24a, 25a |
 
 **Copies of verses in other texts:** 4.4.7a–b = KU2 6.14; 4.4.10 = ISA 9; 4.4.11a ~ ISA 3a; 4.4.14b ~ SVU 3.10; 4.4.15b = KU2 4.5; 4.4.19 = KU2 4.11a + 4.10b. The Hebrew follows them.
@@ -62,7 +63,7 @@ Not slips but sandhi with the next word: 4.3.23b `'vināśitvān` (*-tvāt* befo
 DCS tags every imperfect and aorist "Past", and some compounds as separate words; corrected by hand.
 
 ## Open readings
-4.3.7c *mṛtyo rūpāṇi* is marked in GRETIL as an addition | 4.3.13b *jakṣat* "laughing" or "eating" | 4.3.14d who speaks: others (ours, Śaṅkara), or part of the argument | 4.3.20c *vicchāyayati* "chases" (Śaṅkara) or "tears" (Hume) | 4.3.23a *yat … tat* "when … there" or "that he does not see" | 4.4.6a–b where the sentence ends | 4.4.9b *brahmaṇā* "by brahman" or "by a brahmin" | 4.4.14a *avedi* | 4.4.17a "five fives" or "the five called five-peoples" | 4.4.17b the order of the predicates | 4.4.20a *apramaya*. All but 4.3.14d, 4.3.23a and 4.4.6 are in the notes of the entries.
+4.3.7c *mṛtyo rūpāṇi* is marked in GRETIL as an addition | 4.3.13b *jakṣat* "laughing" or "eating" | 4.3.14d who speaks: others (ours, Śaṅkara), or part of the argument | 4.3.20c *vicchāyayati* "chases" (Śaṅkara) or "tears" (Hume) | 4.3.21a *aticchandas*: `חשק` also for *chanda* | 4.3.23a *yat … tat* "when … there" or "that he does not see" | 4.4.6a–b where the sentence ends | 4.4.9b *brahmaṇā* "by brahman" or "by a brahmin" | 4.4.14a *avedi* | 4.4.17a "five fives" or "the five called five-peoples" | 4.4.17b the order of the predicates | 4.4.20a *apramaya*. All but 4.3.14d, 4.3.23a and 4.4.6 are in the notes of the entries.
 
 ## The text on its own terms
 - The teacher comes not to talk, and one old promise makes him talk for two sections (4.3.1).
