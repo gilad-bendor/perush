@@ -47,10 +47,7 @@ range B (Sun 20 Dec 22:00 – Mon 21 Dec 07:00 UTC) allows three: run 1 resumed 
 - 2026-12-22 20:46 UTC: run 5 done; no blocking question. Its slot goes to run 6 (2 agents: a reviewer beside the translator). Its eight splits are for the finalization.
 - 2026-12-22 21:50 UTC: run 6 done; no blocking question. Only run 7 is left. The lead prepares the finalization (the splits of runs 1–6) meanwhile.
 - 2026-12-22 22:25 UTC: run 7 done: **all runs done**; no question for the user. Finalization (`finalization-plan.md`): batch A committed (110 lines), batches B and C running side by side.
+- 2026-12-22 23:15 UTC: the finalization is done (batches A, B, C; 63 verifier runs; `final.md`). **Round 10 is complete**: squash into `main`, then Round 11's session.
 
-## Handoff – for the session that resumes Round 10
-1. Start on this branch (`branches.py checkout translation-round-10`), create the watchdog (guidelines §5.1c), read this log.
-2. Runs left: **5 (AK2)**, **6 (UP2, approved 2026-12-19)**, **7 (AVS1, extra, approved; if the ranges allow, else first in Round 11)**. None has a branch or a session yet. Every run includes an **independent review of every text** – say so in the child's prompt (run 3 left it out at first; its review then changed 18% of the lines).
-3. For run 6, Jamison is not needed; for run 7, TITUS (Y 27.13–15) was unreachable, CAB answered.
-4. Then the lead's finalization: the sections "Cross-corpus splits left for the lead" of `run-1.md` … `run-4.md`; from run 2 also three gates of `myth_tools.py` (`כפרה` SUD A8, `עפר` A124, `ערוה`'s plene form); from run 3 two notation questions (`[…]ו`; `[ו]`). On a fresh VM restore Allen's transcription JSON before `egypt_tools.py verify` (else UN7 271.6 and UN8 284.1 are reported).
-5. `finish --into-main`, then launch Round 11's session (the user confirmed it, 2026-12-22), **with the user's waivers in its prompt** (the time ranges; the weekly warning). Its UP3, the Chāndogya whole, is **approved by the user (2026-12-22)**.
+## Handoff
+Nothing is left in this round. The next work is Round 11, in its own session.

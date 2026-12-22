@@ -33,3 +33,7 @@ of Ivan Starr, *The Rituals of the Diviner* (1983), in a library for instance, t
 1. *ātman* is `נפש` and *brahman* `נֹסַח`, as in the other Upaniṣads; here they carry the most famous sentences
    (`אני הנֹּסַח`, `הנפש הזאת היא 'לא כך, לא כך'`).
 2. The begetting rite (6.4) is translated literally, including the order to the husband to force his wife (6.4.7), with a plain note.
+
+## The finalization – one choice you may overrule
+The Egyptian verb "see" (mꜣꜣ) is now `חזה` in every text, also in plain stories like Sinuhe, because `ראה` stands for another Egyptian verb (ptr).
+If you prefer `ראה` in the stories, say so.
