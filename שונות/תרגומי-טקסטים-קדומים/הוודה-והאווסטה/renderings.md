@@ -1113,3 +1113,4 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - **BAU2.1-3, BAU2.4-6 (T1; merged 2026-12-22).** `לא כך, לא כך` confirmed (2.3.6d); 2.1's refusal `אַל תשוחח איתי עליו!` (simple verb; KSU 4 has the causative); *mūrta* / *amūrta* `המגובש` / `הלא־מגובש`; *sat* / *tya* `היֵשׁ` / `"ההוא"` (the split of *satya* in the note);
   *satyasya satyam* `האמת של האמת`; *upaniṣad* `תורת־הסוד`, *ādeśa* `ההוראה`, *anuśāsana* `הלימוד`; *nididhyāsitavya* `יש להגות לעומק`; *dvaita* `שניוּת`; *ekāyana* `מקום־הכינוס האחד`; *vijñānaghana* `גוש הבנה בלבד`; *moha* `מבוכה`; *pur* `עיר` (KU 5.1);
   the whole of 2.4 is tabled against 4.5 in `notes--BAU2.4-6.md`; the honey frame 2.5.1.
+  Review R1 (11 `>` lines): *anantaram abāhyam* `אין לו תוך ואין לו חוץ`; *na mene* one Hebrew (2.1.16b = 3.9.26t); *cakṣus* `העין` for the solid organ; *tvāṣṭraṃ madhu* the honey "of Tvaṣṭṛ"; 2.4.12b, d as in the notes' table for 4.5.

@@ -12,7 +12,7 @@ against the verse 2.2.3a–b; 2.1 against KSU4), (c) Hebrew. `check_bible_quotes
 - ***mūrta* / *amūrta*** `המגובש` / `הלא־מגובש` (√*mūrch* "congeal"), not `חסר־צורה` (*amūrta* in MUU, PRU): here both are *rūpa* `צורה` of brahman, so "formless" would contradict 2.3.1a.
 - ***sat* / *tya*** `היֵשׁ` / `"ההוא"`: the two syllables of *satya* `אמת`; explained at 2.3.1e and in the intro (TU 2.6 has the same split).
 - ***yat*** in 2.3.1d, 2.3.3d, 2.3.5c and ***yataḥ*** in 2.3.3f, 2.3.5e are the participle of √*i* "go" (`ההולך`), not the pronoun / conjunction DCS gives.
-- ***śiśu*** `תינוק` (RV), the note explains the tethered calf. ***akṣiti*** `אי־כיליון` (1.5). ***cakṣus*** `הראייה` also in 2.3.4f; *akṣi* `עין`.
+- ***śiśu*** `תינוק` (RV), the note explains the tethered calf. ***akṣiti*** `אי־כיליון` (1.5). ***cakṣus*** in 2.3.4f is the organ: `העין` (review R1: the solid and standing; it answers to the sun of 2.3.2e), elsewhere the faculty `הראייה`; *akṣi* `עין`.
 
 ### The refrains
 | Sanskrit | Hebrew | First copy |

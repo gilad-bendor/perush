@@ -8,7 +8,7 @@ Compared with Hume 1921 section by section: no sentence is missing, except one l
 - ***ni-√dhyai*** (desiderative) `הגה לעומק` (√*dhyai* `הגה`, KSU 2). The four gerundives: `את הנפש יש לראות, עליה יש לשמוע, עליה יש לחשוב, בה יש להגות לעומק`.
 - ***ekāyana*** `מקום־הכינוס האחד` (Hume "uniting-point"), not a `יעד` like *parāyaṇa*: the hands are not the goal of the acts.
 - ***vi-ā-√khyā*** `ביאר` (*vyākhyāna* `ביאור`), ***vi-ā-√cakṣ*** `פירש`. ***moha***, √*muh* `מבוכה`, `הביא במבוכה` (ISA 7b).
-- ***saṃjñā*** `הכרה`; ***pretya*** `אחרי הַמָּוֶת` (literally "having gone forth", in the note; √*pra-i* is `הסתלק` elsewhere). ***dvaita*** `שניוּת`, *dvaitam iva* `כמין שניוּת`.
+- ***saṃjñā*** `הכרה`; ***pretya*** `אחרי המָוֶת` (literally "having gone forth", in the note; √*pra-i* is `הסתלק` elsewhere). ***dvaita*** `שניוּת`, *dvaitam iva* `כמין שניוּת`.
 - ***ghana*** `גוש` (PRU 5.5 `גוש־החיים`); *khilya* also `גוש`: 4.5.13a *saindhavaghana* can be the same `גוש מלח`. *apāra* `שאין לו גדה שכנגד`.
 - ***niḥśvasita*** `נשיפה` (never the root of the reserved word for the breath of life). *vīṇā* `כלי־המיתרים`, *śaṅkha* `קונכייה`. *are* untranslated (note at 2.4.1a). *anta* (2.4.1b) `הסדר אחרון`.
 - ***rasa*** `טעם` in 2.4.11d (the object of the tongue; KU2, TU2), noted; `מיץ` elsewhere. ***cakṣus*** `הראייה`.
@@ -17,8 +17,9 @@ Compared with Hume 1921 section by section: no sentence is missing, except one l
   *dharma* / *dhārma* `המשפט` / `שמירת המשפט`; *satya* / *sātya* `האמת` / `אמירת האמת`; *śabda* / *svara* `קול` / `צליל`.
 - **2.5.18, *pur*** `עיר`, as in KU2 5.1 and PRU 5.5 (*puriśaya* `השוכן בעיר`), not RV `מבצר`: the text's own gloss is the pun *puruṣa* – *puri-śaya*. DCS's *puras* "in front" is not the sense (Śaṅkara: *purāṇi, śarīrāṇi*).
 - **2.5.18e–f:** nothing is uncovered *by him* (so Śaṅkara), against Hume's "nothing by which he is not covered".
+- ***anantaram abāhyam*** (2.5.19e; again 3.8.8, 4.5.13) `אין לו תוך ואין לו חוץ` (review R1; `פנים` reads "face").
 - ***anuśāsana*** (2.5.19g) `הלימוד` (TU1 1.11.31a), because `הוראה` is *ādeśa* (2.3.6d).
-- **RV verses** (1.116.12, 1.117.22, 6.47.18) by the Rigveda's words: *dasra* `עושה־הפלאות`, *sani* `זכייה`, *ṛtāy* `נוהג בסדר`, *māyā* `תחבולה`, *hari* `צהבהב`, *tvāṣṭra* `בן תְּוַשְׁטָר`; new: *daṃsas* `מעשה־פלא` (*purudaṃsa* `רבת־נפלאות`).
+- **RV verses** (1.116.12, 1.117.22, 6.47.18) by the Rigveda's words: *dasra* `עושה־הפלאות`, *sani* `זכייה`, *ṛtāy* `נוהג בסדר`, *māyā* `תחבולה`, *hari* `צהבהב`, *tvāṣṭra* (of the honey) `של תְּוַשְׁטָר`; new: *daṃsas* `מעשה־פלא` (*purudaṃsa* `רבת־נפלאות`).
 - **2.6:** names by `names--lineages.md`; vocalized at the first occurrence, bare later. Names that would misread, and the `בן …` parts, are vocalized everywhere.
 
 ## Every line of 2.4, for 4.5
@@ -37,7 +38,7 @@ Compared with Hume 1921 section by section: no sentence is missing, except one l
 | 2.4.4a | ~ 4.5.5a | *sa hovāca yājñavalkyaḥ -- priyā batāre naḥ satī priyaṃ bhāṣase* | `אמר יָאגְ'נַוַלְקְיָה: "הוי, אהובה את לנו, ודבר אהוב את אומרת!` |
 | 2.4.4b | – | *ehy āssva* | `בואי, שבי;` |
 | 2.4.4c | – | *vyākhyāsyāmi te* | `אבאר לך.` |
-| 2.4.4d | = 4.5.5d | *vyācakṣāṇasya tu me nididhyāsasveti* | `ובעוד אני מפרש – הגי בדבריי לעומק."` |
+| 2.4.4d | = 4.5.5d | *vyācakṣāṇasya tu me nididhyāsasveti* | `אבל בעוד אני מפרש – הגי (בדבריי) לעומק."` |
 | 2.4.5a | ~ 4.5.6b | *sa hovāca -- na vā are patyuḥ kāmāya patiḥ priyo bhavaty ātmanas tu kāmāya patiḥ priyo bhavati* | `אמר: "לא למען הבעל אהוב הבעל, אלא למען הנפש אהוב הבעל.` |
 | 2.4.5b | = 4.5.6c | *na vā are jāyāyai kāmāya jāyā priyā bhavaty ātmanas tu kāmāya jāyā priyā bhavati* | `לא למען האישה אהובה האישה, אלא למען הנפש אהובה האישה.` |
 | 2.4.5c | = 4.5.6d | *na vā are putrāṇāṃ kāmāya putrāḥ priyā bhavanty ātmanas tu kāmāya putrāḥ priyā bhavanti* | `לא למען הבנים אהובים הבנים, אלא למען הנפש אהובים הבנים.` |
@@ -77,12 +78,12 @@ Compared with Hume 1921 section by section: no sentence is missing, except one l
 | 2.4.11l | = 4.5.12l | *evaṃ sarveṣām adhvanāṃ pādāv ekāyanam* | `כך שתי הרגליים הן מקום־הכינוס האחד של כל הדרכים,` |
 | 2.4.11m | = 4.5.12m | *evaṃ sarveṣāṃ vedānāṃ vāg ekāyanam* | `כך הדיבור הוא מקום־הכינוס האחד של כל הוֵדוֹת.` |
 | 2.4.12a | – | *sa yathā saindhavakhilya udake prāsta udakam evānuvilīyeta na hāsyodgrahaṇāyeva syāt* | `כמו שגוש מלח שהושלך אל המים יימס אל תוך המים עצמם, ולא יהיה ממנו, כביכול, מה להוציא;` |
-| 2.4.12b | – | *yato-yatas tv ādadīta lavaṇam* | `אבל מאיפה שייקחו (ממנו) – מלח;` |
+| 2.4.12b | – | *yato-yatas tv ādadīta lavaṇam* | `אבל מכל מקום שייקחו ממנו – מלח;` |
 | 2.4.12c | – | *evaṃ vā ara idaṃ mahad bhūtam anantam apāraṃ vijñānaghana eva* | `כך היצור הגדול הזה, האין־סופי, שאין לו גדה שכנגד, הוא גוש הבנה בלבד.` |
-| 2.4.12d | ~ 4.5.13c | *etebhyo bhūtebhyaḥ samutthāya tāny evānuvinaśyati* | `מן היצורים האלה הוא קם, ואיתם עצמם הוא כלה;` |
-| 2.4.12e | = 4.5.13d | *na pretya saṃjñāstīty are bravīmi* | `אחרי הַמָּוֶת אין הכרה – כך אני אומר."` |
+| 2.4.12d | ~ 4.5.13c | *etebhyo bhūtebhyaḥ samutthāya tāny evānuvinaśyati* | `מן היצורים האלה הוא קם, ואל תוכם עצמם הוא כלה;` |
+| 2.4.12e | = 4.5.13d | *na pretya saṃjñāstīty are bravīmi* | `אחרי המָוֶת אין הכרה – כך אני אומר."` |
 | 2.4.12f | = 4.5.13e | *iti hovāca yājñavalkyaḥ* | `כך אמר יָאגְ'נַוַלְקְיָה.` |
-| 2.4.13a | – | *sā hovāca maitreyī -- atraiva mā bhagavān amūmuhan na pretya saṃjñāstīti* | `אמרה מַיְטְרֵיִי: "כאן ממש הביא אותי הנכבד במבוכה: 'אחרי הַמָּוֶת אין הכרה'!"` |
+| 2.4.13a | – | *sā hovāca maitreyī -- atraiva mā bhagavān amūmuhan na pretya saṃjñāstīti* | `אמרה מַיְטְרֵיִי: "כאן ממש הביא אותי הנכבד במבוכה: 'אחרי המָוֶת אין הכרה'!"` |
 | 2.4.13b | = 4.5.14c | *sa hovāca -- na vā are 'haṃ mohaṃ bravīmi* | `אמר: "לא דבר מבוכה אני אומר;` |
 | 2.4.13c | – | *alaṃ vā ara idaṃ vijñānāya* | `די בזה כדי להבין.` |
 | 2.4.14a | – | *yatra hi dvaitam iva bhavati tad itara itaraṃ jighrati tad itara itaraṃ paśyati tad itara  …* | `כי במקום שיש כמין שניוּת – שם אחד מריח את האחר, שם אחד רואה את האחר, שם אחד שומע את האחר, שם אחד פונה אל האחר, שם אחד חושב על האחר, שם אחד מבין את האחר;` |
@@ -118,7 +119,7 @@ Suggestions for the lines only 4.5 has (drafts, so that both copies fit): 4.5.6f
 - DCS: lacks *bhagoḥ* (2.4.2a); *cāra* for *ca arāḥ* (2.5.15b); *puras* for *puraḥ* "cities" (2.5.18b–c); *manu itaiḥ* for *manvīta* (2.4.14b); *ghane* for *ghanaḥ* (2.4.12c).
 
 ## Open readings
-- 2.4.12d *bhūta*: "beings" kept (`היצורים`), the elements of the body in the note. 2.4.7b *āghāta* "the beater" or "the beating". 2.4.1b *antam*. 2.5.17c *tvāṣṭram*.
+- 2.4.12d *bhūta*: "beings" kept (`היצורים`), the elements of the body in the note. 2.4.7b *āghāta* "the beater" or "the beating". 2.4.1b *antam*. 2.5.17c *tvāṣṭram*: the adjective "of Tvaṣṭṛ" (MW, for this verse), not the patronymic (review R1).
 
 ## The text on its own terms
 - A man leaves home and divides his goods; the wife asks what they are worth against death, and gives up her share for what he knows (2.4.1–3).
@@ -135,6 +136,6 @@ Suggestions for the lines only 4.5 has (drafts, so that both copies fit): 4.5.6f
 Prov 11:4 (2.4.2d: wealth does not avail); Ps 33:6 (2.4.10a: breath and mouth); Eccl 1:7 (2.4.11a: all rivers to the sea); Eccl 9:5 (2.4.12e: the dead know nothing). Mishnah Avot 1:1 (2.6.1a: a chain of tradition). Inside the corpus: 4.5, 4.6; KSU3 3.8.27, MUU 2.2.6, PRU 2.6 (the spokes); KU2 5.9 (2.5.19b); PRU 5.5 (2.5.18d); AIU 1.2.4 (2.5.2c).
 
 ## For the consistency pass
-- Splits: *pur* `עיר` here, KU2, PRU / `מבצר` RV; *rasa* `טעם` / `מיץ`; *anuśāsana* `הלימוד` here, TU / `הוראה` AB 7; *samarpita* `קבוע` here / `נתון` KSU3; *anubhū* `חווה` here / `הולך אחרי` 1.3.18j; *pretya* `אחרי הַמָּוֶת` / *pra-√i* `הסתלק`.
+- Splits: *pur* `עיר` here, KU2, PRU / `מבצר` RV; *rasa* `טעם` / `מיץ`; *anuśāsana* `הלימוד` here, TU / `הוראה` AB 7; *samarpita* `קבוע` here / `נתון` KSU3; *anubhū* `חווה` here / `הולך אחרי` 1.3.18j; *pretya* `אחרי המָוֶת` / *pra-√i* `הסתלק`.
 - Collisions: *khilya* and *ghana* both `גוש`; *vi-√naś* and √*kṣi* both `כלה`; *śabda* `קול` and *svara* `קול` elsewhere (here `צליל`).
 - Gate: 2.5.2c *raitasa* is not in the licence of `זרע` (only *retas*): `[היתר שער: שבזרע]` used.
