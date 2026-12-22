@@ -28,3 +28,8 @@ Its open readings stand as drafted, each marked `?` with the alternatives in the
 ## Run 5 (the Old Babylonian hymns and prayers) – one wish, nothing blocked
 The diviner's long prayer YOS 11 23 (142 lines) rests on our own reading: SEAL has no English for it. If you can reach a copy
 of Ivan Starr, *The Rituals of the Diviner* (1983), in a library for instance, the lines should be compared with it.
+
+## Run 6 (the Bṛhadāraṇyaka) – two choices you may overrule, nothing blocked
+1. *ātman* is `נפש` and *brahman* `נֹסַח`, as in the other Upaniṣads; here they carry the most famous sentences
+   (`אני הנֹּסַח`, `הנפש הזאת היא 'לא כך, לא כך'`).
+2. The begetting rite (6.4) is translated literally, including the order to the husband to force his wife (6.4.7), with a plain note.
