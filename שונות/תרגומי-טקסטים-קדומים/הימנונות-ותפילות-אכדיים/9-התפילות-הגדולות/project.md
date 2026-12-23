@@ -129,7 +129,7 @@ GPN: eBL `L/3/5` (ed. G. Rozzi, tr. B. R. Foster); GPI: eBL `L/3/9` (ed. and tr.
 | GPI 229 | *[...]-ši kitrabāši šâši* | […] … ברכו אותה, אותה! | – | [cognate] | the word: *karābu* ~ ברך (disputed) |
 | GPI 231 | *[...] šumu šadûššin zakru* | […] … השֵׁם, בהריהן נזכר. | ישעיהו יב:ד | [cognate] | *šumu* ~ שם, *zakāru* ~ זכר |
 | GPI 232 | *[...] ēdiš ṣīrat* | […] לבדה נשגבה, | ישעיהו ב:יא | [equivalent] | exalted alone |
-| GPI 236 | *[...] ... pe[d]â kâša azāra* | […] … לִפְדּוֹת, לסעוד, לעזור, | – | [cognate] | the word: *azāru* ~ עזר |
+| GPI 236 | *[...] ... pe[d]â kâša azāra* | […] … לִפְדּוֹת, לסעוד, לעזור, | – | [cognate] | the words: *padû* ~ פדה, *azāru* ~ עזר |
 | GPI 239 | *[pir]ʾa u zēra qātuš muhrāni* | חוטר וזרע מִיָּדָהּ קבלו! | שמואל א א:יא | [cognate] | *zēru* ~ זרע, asked and received; *perʾu* ~ פרח |
 | GPI 240 | *[( ... )] ē taklāši? kadrê zībīkin* | […] אל תכלאו? ממנה תשורות, מנחותיכן! | תהלים מ:יב | [cognate] | *kalû* ~ כלא: there God does not withhold, here the worshippers must not |
 | GPI 244 | *[qud]dišā? šaptīša mussâ idīša* | קַדְּשׁוּ? את שפתיה, רחצו את זרועותיה, | ישעיהו ו:ז | [equivalent] | lips made clean; *qadāšu* ~ קדש |

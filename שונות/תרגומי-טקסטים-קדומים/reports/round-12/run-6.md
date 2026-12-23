@@ -66,3 +66,6 @@ None.
 - *sūqu* `שוק` (Maqlû, here) / `רחוב` (Gilgameš, wisdom): `רחוב` is *sulû*'s here.
 - *kapāru* `קינח` / `כיפר`; *anzanuzû* transcribed / Ludlul `התהום`; *šuruppû* `צינה`.
 - *ṣabātu* `אחז`, but `תפס` in a text that also has *aḫāzu* (the rule of 2026-10-21).
+
+## Corrected after the report (the finalization, batch A, 2026-12-23)
+"Whom shall I send" stands in twelve texts, not eight; the "release" list in GA1 and GA3 only (GA2's end is lost); in AN1 and BB4 the threshold is a comparison, not a place; that a god threw the spell and the speaker took it stands in three texts, and "the spell is not mine" in 14 of the 92. The index and the translation's head have the corrected claims.

@@ -58,7 +58,7 @@ RESERVED = [
     (W + r"(?:שטן|השטן)" + E, None, "no satan in the Akkadian"),
     (W + r"(?:עולם|לעולם|עולמים)" + E, None, "dārû / ṣâtu = נֶצַח / עַד, never עוֹלָם"),
     (W + r"טרם" + E, None, "טֶרֶם only for a real 'not yet' construction"),
-    (W + r"(?:רקיע|עדן|תבה|תיבה|כרובים?)" + E, None, "Genesis words with no Akkadian counterpart here"),
+    (W + r"(?:רקיע|עדן|תבה|(?<!כ)תיבה|כרובים?)" + E, None, "Genesis words with no Akkadian counterpart here"),  # כתיבה "writing" (šukāmu) is not כ+תיבה
     (W + r"(?:שאול|שאולה)" + E, None, "the netherworld (erṣetu) = אֶרֶץ; arallû etc. transliterated; never שְׁאוֹל"),
     (W + r"(?:הבל|הבלים)" + E, None, "הֶבֶל (Qohelet) is not used; šāru 'wind' = רוּחַ, zaqīqu = מַשַּׁב"),
     (W + r"(?:גואלי?|גאל|גאלני)" + E, None, "no Akkadian go'el (Job 19:25): gamālu 'spare' = חָמַל, eṭēru 'save' = הִצִּיל"),

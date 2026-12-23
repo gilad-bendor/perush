@@ -25,7 +25,7 @@ the Standard Babylonian texts, Round 12 run 5, 2026-12-23). The key findings of 
   3:29; *aḫrītiš ūmī* ↔ `בְּאַחֲרִית הַיָּמִים`; *rēma šakānu* ↔ Isa 47:6; *bītum lū naši rēšu* ↔ Ps 24:7; *imtu* poured ↔ Ps 79:6.
 - **The same thought:** life asked, given, long (ISA 45–48 ↔ Ps 21:5, but a goddess asks for the king); the hungry and the thirsty (MG 63 ↔ Prov 25:21);
   womb and mercy in one word (AN 47 ↔ Isa 49:15); the right hand held (AN 112 ↔ Ps 73:23); "dead dust – what can it add to the god?" (MD 69 ↔ Ps 30:10;
-  on the Old Babylonian tablet only "dead dust" survives, the question is in the late copies); *kapāru* "wipe" on the lips (DA 6 ↔ Isa 6:7).
+  on the Old Babylonian tablet only "dead dust" survives, the question is in the late copies); *kapāru* "wipe", of the mouth (DA 6 ↔ Isa 6:7).
 - **The same scene, reversed:** a god "builds" a woman over against someone (AGA v27' ↔ Gen 2:22; not a helper but a rival); the house whose head is in the
   sky is a blessing (PG vi25' ↔ Gen 11:4); the god climbs the stairs himself (DB 9 ↔ Gen 28:12); a goddess leaves her temple with no guilt named (MM ↔ Ezek 10).
 
@@ -33,20 +33,20 @@ the Standard Babylonian texts, Round 12 run 5, 2026-12-23). The key findings of 
 
 **The ancient mind first**
 1. **A prayer is a form with a blank for the name.** "I, so-and-so, son of so-and-so, whose god is so-and-so": the same prayer serves a king afraid of an eclipse (Šamaš-šumu-ukīn, Assurbanipal,
-   Sargon II), a private man, Banītu-tēreš, and Aplūtu, who found red ants in his house (SB1, SA1a, SE1a, SS1). Fear has fixed words; only the sign changes.
+   Sargon II), a private man, Banītu-tēreš, and Aplūtu, who found red ants in his house (SB1, SD1, SA1a; SE1a, SS1). Fear has fixed words; only the sign changes.
 2. **One verb for dream, sin and anger** (SN1 5–16): *pašāru* interprets a dream, looses a sin and softens a god. What troubles a man is a knot.
 3. **The great goddess is sent to one's own god** (SB1, SG1a): the personal god is near, small and offended; the great goddess is asked to carry the message, and to order him back.
 4. **The look straightens** (SI2 40–41): whoever sees Ištar's face, not being straight, becomes straight. Uprightness is the result of the meeting, not its condition.
-5. **One word stops the suffering, and only she may say it:** *aḫulap* `רַב!`, ten times in SI2, and again at the end of the Great Prayer to Ištar.
-6. **Neglect is a sin in a man and a mercy in a god** (GPN 92, 97; GPI 79, 168): the same verbs are confessed and begged for.
+5. **One word stops the suffering, and it must come from her mouth:** *aḫulap* `רַב!`, ten times in SI2, and the last word of the Great Prayer to Ištar (GPI 247). Nabû is asked for it too (GPN 156).
+6. **Neglect is a sin in a man and a mercy in a god** (GPN 92, 97; GPI 79, 168): one verb, *mêšu* "overlook", is confessed by the man and begged of the god.
 7. **Three ways of setting many gods beside one** (names, ESM; limbs, NM; a name after a gap, SYI). In none do the other gods vanish, and no line says that all are one.
 8. **A god who helps without being asked** (NS): the runner, the warrior and the scholar without bread are raised, and not one of them prays; the only requests, for a city and for the speaker, stand in the last lines.
 9. **A goddess in the first person** (BG): the healer says "I am a physician", with a stylus, a measuring reed and a table of multiplication.
-10. **A city praised for what its people do not do** (EB 135–145): they do not shame a stranger; they help the orphan and free a prisoner. The citizens do what their god does.
+10. **A city praised for how its people treat the weak** (EB 135–145): they do not shame a stranger; they help the orphan and free a prisoner.
 
 **Where the texts meet the Bible**
 - **The same words** [cognate]: SS1 33 ↔ Ps 96:11 (heaven rejoices, earth exults: two subjects, two verbs, one order); SA1a 18 ↔ Ps 29:8 (the fields writhe at the god's voice); SI10 25–26 ↔ Exod 34:6 (merciful and
-  gracious); SI13 y+5, BG 61 ↔ Ps 89:35 (what leaves the mouth is not changed); SI13 21 ↔ Prov 16:7; GPI 81 ↔ Mic 7:19 (treading on sins is pardon); BG 108 ↔ Prov 3:6; EB 132, 158 ↔ Lev 25:10 (*andurāru*, the word `דרור`).
+  gracious); SI13 y+5, BG 61 ↔ Ps 89:35 (what leaves the mouth is not changed); SI13 21 ↔ Prov 16:7; GPI 81 ↔ Mic 7:19 (treading on sins is pardon); BG 108 ↔ Prov 3:6; EB 132 ↔ Lev 25:10 (*andurāru*, the word `דרור`).
 - **The same thought or scene:** BG 79, 183 ↔ Exod 15:26 (the healer); BG 133–134 ↔ Isa 66:1 (heaven a crown and earth a sandal; there throne and footstool); SI1 17–20 ↔ Prov 3:16 (gifts at the right and the left hand);
   SS6 ↔ Deut 21:6 (hands washed over a figure); SI2 27–50 ↔ 2 Sam 24:16; SYG A+136, QN C+52 ff. ↔ Jer 7:18 (the queen of heaven).
 - **Reversed** [divergence]: ESM 63 ↔ Deut 12:5 (his names set in every cult city; there, in one place); SYG A+81 ↔ Gen 11:9 (Babylon, "entrance of the gods"); SI2 41 ↔ Ps 11:7; NS 3–10 ↔ Eccl 9:11 (there chance decides, here the
@@ -637,7 +637,7 @@ the Standard Babylonian texts, Round 12 run 5, 2026-12-23). The key findings of 
 | תהלים לב:ב |  MD 109 | *ša īšû ilšu* | אשר יש לו אֵלוֹ – מגורשים חטאיו; | תהלים לב:ב | [equivalent] | the man whose sins are not counted |
 | תהלים לב:ה |  GPI 77 | *ēgi ahṭi ešēṭ ugalli[l]* | שגיתי, חטאתי, התרשלתי, פשעתי; | תהלים לב:ה | [equivalent] | confession, sin named beside sin; *ḫaṭû* ~ חטא |
 | תהלים לב:ח |  DB 41 | *naplaštum kittum* | לשלומו: מבט נאמן יהי מושׂם, מעמד נאמן של האל יהי [מושׂם]; | תהלים לב:ח | [equivalent] | the deity's eye on the asker's road |
-| תהלים לג:יח |  MD 171 | *damqāti īnāka* | עיניך הנאות תהיינה עליו; | תהלים לג:יח | [equivalent] | the kind eye |
+| תהלים לג:יח |  MD 171 | *damqāti īnāka* | עיני חסדך יהיו עליו; | תהלים לג:יח | [equivalent] | the kind eye |
 | תהלים לג:יח |  SI2 53 | *damqātu īnāki libšâ elīya* | עיני חסדך יהיו עליי; | תהלים לג:יח | [equivalent] | the deity's eyes with favour upon the worshipper |
 | תהלים לד:א |  ISL i18 | *šunnû ṭēmi* | *מבוכה*, לשנות את הדעת, ולחוס – שלך הוא, אשתר. | תהלים לד:א | [cognate] | "to change the mind" = madness: שנות את טעמו, both words |
 | תהלים לד:ו |  SI1 30 | *ešteʾi namrīrīki limmirū zīmūya* | את נגהותייך ביקשתי: יאיר זיווי; | תהלים לד:ו | [equivalent] | who looks at the god's light has a shining face |
@@ -968,13 +968,13 @@ the Standard Babylonian texts, Round 12 run 5, 2026-12-23). The key findings of 
 | איוב מא:כה |  AGA v38' | *lā umaššalū* | לא יידמה לה; עיקשת. | איוב מא:כה | [cognate] | *mašālu* ~ משל, a creature without equal |
 | איוב מב:י |  GPN 208 | *[halq]ātu? eqlētu litūrā annummiš* | השדות [האבודים?] ישובו הנה; | איוב מב:י | [equivalent] | property restored after the mercy; *târu* ~ שוב |
 | איוב מב:י |  NS 52 | *manīt () mīšari  iddekkâššum-ma  ša īṣa  uhalliqu  irâbšu  māda?* | רוח־קלה של מישרים מתעוררת לו; אשר מעט איבד – גומל הוא לו הרבה?. | איוב מב:י | [equivalent] | the loss repaid with more |
-| שיר השירים א:י |  ISA 11 | *irīmū … rēšušša* | מפוארת; חרוזים מונחים על ראשה; | שיר השירים א:י | [equivalent] | beads as ornament; in Akkadian also a love charm |
+| שיר השירים א:י |  ISA 11 | *irīmū … rēšušša* | הדורה; חרוזים מונחים על ראשה; | שיר השירים א:י | [equivalent] | beads as ornament; in Akkadian also a love charm |
 | שיר השירים ב:ב |  BG 121 | *šūsumāku ina damqāti* | הולמת־מאוד אני בין הנאות; | שיר השירים ב:ב | [equivalent] | beautiful "among" the others: there the lover says it, here she herself |
 | שיר השירים ג:ח |  SYG A+65 | *itti ninurta qarrād ilī šūhuzat anunta* | עם נִינוּרְתָּה, גיבור האלים, מלומדת היא מדון. | שיר השירים ג:ח | [equivalent] | war as something learned; the word *aḫāzu* ~ אחז |
 | שיר השירים ה:א |  DB 141 | *irbān akulā šitiā-ma* | שַׁמַשׁ, אדון הדין; אדד, אדון התפילות והבחינה: היכנסו, אכלו, ושתו, | שיר השירים ה:א | [cognate] | *akālu*, *šatû* ~ אכלו, שתו, a host's imperatives |
 | שיר השירים ה:א |  QN E+11 | *liptiqū  kurunna  š[i]tâ  šitâ-ma* | יגמעו סובא מובחר! שתו, שתו! | שיר השירים ה:א | [cognate] | "drink, drink!": the call at a feast; the word: *šatû* ~ שתה |
 | שיר השירים ה:ב |  BG 165 | *ina šadāhīya kuzbu inalluš* | בפסיעתי עגבים יורדים כמו טל; | שיר השירים ה:ב | [equivalent] | dew in a song of love: there on the lover's head, here from the step of the goddess |
-| שיר השירים ה:יא |  NM 9 | *bēlu pānūka šamaš qimmatka z[appu?]* | פניך, אדון – שַׁמַשׁ; בלוריתך – [כימה?]; | שיר השירים ה:יא | [divergence] | a body described limb by limb, there as gold and ivory, here as gods |
+| שיר השירים ה:יא |  NM 9 | *bēlu pānūka šamaš qimmatka z[appu?]* | פניך, אדון – שַׁמַשׁ; תלתליך – [כימה?]; | שיר השירים ה:יא | [divergence] | a body described limb by limb, there as gold and ivory, here as gods |
 | שיר השירים ו:ט |  AGB iv8' | *ištiat bukrat Ningal* | אחת היא צאצאית [נינגל] […] | שיר השירים ו:ט | [equivalent] | "one is she" to her mother: in words only |
 | שיר השירים ז:ט |  ISL i44 | *sissinni kallūtim* | סנסני כלולות ואושר החדר – שלך הוא, אשתר. | שיר השירים ז:ט | [cognate] | *sissinnu* ~ סנסנים (a hapax in the Bible), in a bridal setting; *kallūtu* ~ כלה |
 | רות ד:א |  SI5 4' | *anāku annanna [mār annanna ša] ilīšu [annanna ištaršu annannī]tu* | אני, פלוני [בן פלוני], שֶׁאֵלוֹ [פלוני, שֶׁאֵלָתוֹ פלונית], | רות ד:א | [equivalent] | "so-and-so" |
@@ -1145,7 +1145,7 @@ the Standard Babylonian texts, Round 12 run 5, 2026-12-23). The key findings of 
 | — |  BG 21 | *têrēt ešarra ... ana qātīya umanni* | את הוראות אֵשַׁרָּה … מָנָה אל ידיי, | – | [cognate] | the word: *manû* ~ מנה |
 | — |  BG 29 | *rēdû rīmu šaqû rēšu* | הנוהג, רְאֵם, גבוה ראש, | – | [cognate] | the words: *rīmu* ~ ראם, *rēšu* ~ ראש |
 | — |  BG 30 | *ṣābit ellu ... pāṣid abnī muallid ašnan* | האוחז טהור …, המבקע אבנים, המוליד דגן, | – | [cognate] | the words: *abnu* ~ אבן, *alādu* ~ ילד |
-| — |  BG 37 | *ruʾūmat kakkabī idāt erēši* | אהובת הכוכבים, סימני החריש, | – | [cognate] | the word: *erēšu* ~ חרש |
+| — |  BG 37 | *ruʾūmat kakkabī idāt erēši* | אהובת הכוכבים, אותות החריש, | – | [cognate] | the word: *erēšu* ~ חרש |
 | — |  BG 38 | *šāpikat imrî ana alpī* | העורמת מספוא לשוורים, | – | [cognate] | the word: *šapāku* ~ שפך |
 | — |  BG 39 | *nādinat damiqti ana ikkari* | הנותנת חסד לאיכר, | – | [cognate] | the word: *ikkaru* ~ איכר |
 | — |  BG 40 | *bēlet quppi zēri epinni harbi kakki u rēdî* | גבירת תיבת הזרע, המחרשה, מחרשת־הַנִּיר, *המטה* והנוהג, | – | [cognate] | the word: *zēru* ~ זרע |
@@ -1176,7 +1176,7 @@ the Standard Babylonian texts, Round 12 run 5, 2026-12-23). The key findings of 
 | — |  GPI 177 | *ai uzabbil napištašu ir[tuššu?]* | אל תִּשְׁתַּהֶה נפשו בחזהו?! | – | [cognate] | the word: *napištu* ~ נפש |
 | — |  GPI 179 | *iparrasma arkatuš ina[mmir? ittīšu?]* | יחתוך הוא את אחורי (דברו), יאיר? [הָאוֹת שלו?]. | – | [cognate] | the word: *ittu* ~ אות |
 | — |  GPI 229 | *[...]-ši kitrabāši šâši* | […] … ברכו אותה, אותה! | – | [cognate] | the word: *karābu* ~ ברך (disputed) |
-| — |  GPI 236 | *[...] ... pe[d]â kâša azāra* | […] … לחוס, לסעוד, לעזור, | – | [cognate] | the word: *azāru* ~ עזר |
+| — |  GPI 236 | *[...] ... pe[d]â kâša azāra* | […] … לִפְדּוֹת, לסעוד, לעזור, | – | [cognate] | the words: *padû* ~ פדה, *azāru* ~ עזר |
 | — |  GPN 30 | *[... ša qin]na tamhu* | […, אשר] את הקן אוחז. | – | [cognate] | the word: *qinnu* ~ קן, nest and household |
 | — |  GPN 37 | *[bēlu?] rēštû nūh ana surri* | [האדון?] הראשון, נוּחַ מיד; | – | [cognate] | the word: *nâḫu* ~ נוח, of a god's anger |
 | — |  GPN 91 | *teleʾû bēlu ennētī paṭāra?* | מיומן (אתה), האדון, לפטור? את עונשי; | – | [cognate] | the word: *paṭāru* ~ פטר, of sin and punishment |

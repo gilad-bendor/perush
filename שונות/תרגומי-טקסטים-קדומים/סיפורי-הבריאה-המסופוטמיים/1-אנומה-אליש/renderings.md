@@ -339,3 +339,5 @@ Rows added by the tablet translators (lemma | Hebrew | first line | note).
 - 2026-10-23 harmonization (`../../harmonization--2026-10-23.md` rows 4, 20): *ḫaṭṭu* = `שַׁרְבִיט` (IV 29 `שבט` → `שרביט`); Kakka = `כַּכָּא` (every `גַּגָּא` / `גגא` of Tablet III – 2, 3, 11, 67, the headings, the notes and the introductions; the note at III 2 rewritten).
 - 2026-10-21 harmonization (cross-corpus decisions): *karû* = `כְּרִי` (VII 78 `שופך ערמות` → `שופך כְּרִים`); *šiptu* = `קֶסֶם` / *tû* = `לַחַשׁ` confirmed (II open decision 6 settled); *sukkallu* = `וְזִיר`, *kabattu* = `כָּבֵד` unchanged.
 - 2026-10-16 (after Tablet I): I 156 = II 42 = III 46 = III 104 changed from `…על כולם, האנונכי!` to `…על כולם, על האנונכי!` (the Akkadian is an apposition, not a vocative; the Tablet I translator's proposal). Bible quotations in §1–§2 corrected to the repo's text.
+
+**2026-12-23 harmonization (after Round 12):** *šamāru* Gt `העריץ` (was `סלסל`): VII 55; *šerʾu* `תלם` (was `מענה`, which reads "answer"): VII 73; *absinnu* `מענית` (was `תלם`), as the hymn ESM 60: VII 62a (`reports/round-12/harmonization-batch-A.md`).

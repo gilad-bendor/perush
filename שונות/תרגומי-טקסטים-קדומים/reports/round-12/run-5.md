@@ -97,3 +97,6 @@ None.
 | *mêsu* | `מעך` (ESM, NM, SYI) | Nergal and Ereškigal `דרס` |
 
 **One Hebrew for two Akkadian words, left as they are:** *apkallu* / *eršu* `חכם`; *kibsu* / *padānu* `שביל`; *lītu* / *ernittu* `ניצחון`; *alīlu* / *allallu* `אדיר`; *qiāšu* / *šarāku* `העניק`; *iššiakku* / *šakkanakku* `מושל`; *manzāzu* / *paṭīru* `מעמד`; *andullu* / *tabīnu* `סוכה`; *gērû* / *zāmânû* `יריב`; *riksu* / *kiṣru* `קשר`; *parāru* / *šaḫāḫu* `התפורר`; *padû* / *nakruṭu* `חס` (side by side at GPI 236–237); *ašarēdu* / *rēštû* `ראשון`.
+
+## Corrected after the report (the finalization, batch A, 2026-12-23)
+*andurāru* stands in EB 132 only (158 has *šubarrû*); *aḫulap* is asked of Nabû too (GPN 156), so not only of the goddess; *mêsu* `דרס` was in Erra I 177, not in Nergal and Ereškigal. The indexes have the corrected claims.

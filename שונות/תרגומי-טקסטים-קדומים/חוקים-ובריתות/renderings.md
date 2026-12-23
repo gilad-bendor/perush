@@ -685,3 +685,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
 - Hitt. *karāp-* "devour" `זלל` (was `יטרוף`; `טרף` stays reserved for Exod 22:12 in the apparatus; the prayers, Ḫedammu, Telipinu): HL1 430, 496.
 - Hitt. GAL of an office `ראש` (was `שַׂר`; the prayers, the myths, the kings' texts): HLPT col1.
+
+**2026-12-23 harmonization (after Round 12):** *uzzatu* `זעם` (was `עברה`, *libbātu*'s word), singular in Hebrew: LH epilogue 3546′–3547′ `בזעמה / הגדול` (`reports/round-12/harmonization-batch-A.md`).

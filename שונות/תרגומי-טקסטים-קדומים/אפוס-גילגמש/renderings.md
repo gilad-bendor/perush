@@ -530,3 +530,5 @@ The Part 5–6 tables bind any later copy. **The excerpt:** 25 MT.F lines revise
 - 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`): *nam-lugal* = `מַלְכוּת` (every corpus): DB E14 `את גורלך אל המלכות נשא`; *šukur* = `חֲנִית` (the Šulgi hymns): HB 72 `זוהר […] – כחנית – *נעץ*;` (+ notes). Ninsun `נִינְסוּן` is now the Sumerian texts' form too (the kings corpus, Gudea, the canon, the Hoe, LSU). Recorded: *perʾu* `חֹטֶר` (I 133, V 94, 170) beside Aramaic *ḥṭr* `חֹטֶר` – a split by sense ('shoot' / 'rod'), kept.
 
 **2026-12-22 harmonization (after Round 10):** *asakku* `אַסַּכּוּ` (III 90, V 162; was `אֲסַכּוּ`): XII 52; *unnīnu* `שוועה` (was `תחנונים`): V 180 (*utnennu* keeps `תחינה`, VII 81).
+
+**2026-12-23 harmonization (after Round 12):** *šarḫu* `הדור` (was `מפואר`; `פאר` is *dalālu*'s): I 51, II 41, 164, VI 20, 173, 175; *šarāḫu* Št "boast" stays `התפאר` (I 219, VI 130). Kept: *ernittu* `משאלה` (OB III; the 2026-11-15 ruling), *šamāru* of animals `שורר` (V 20, 24), *šuruppû* the weather `קרה`, *šērtu* `אשמה`, *sūqu* `רחוב` (`reports/round-12/harmonization-batch-A.md`).

@@ -327,7 +327,7 @@ DS10.14 *wašāru* "sink"; DS14.9 *ḫamāṭu* II for III; AN5.8 *pāru* "hymn"
 8. Playing with the dangerous creature (SC3.7 ↔ Job 40:29; Isa 11:8); the snake's crawling as a god's gift, not a curse (SN2.7 ↔ Gen 3:14) [divergence]; the Ulāya (SN2.2 ↔ Dan 8:2).
 
 ### Part 3 (GA, WM, FH)
-1. **The cure is an exact repetition:** a beautiful plant, brought by the sun himself, seizes every heart, the sun's first of all; the healing is the same list said again with "release" (GA1–GA3). The sick man is the last name in a list of sun, moon, earth, ox, fish and tortoise.
+1. **The cure is an exact repetition:** a beautiful plant, brought by the sun himself, seizes every heart, the sun's first of all; the healing is the same list said again with "release" (GA1, GA3; the end of GA2 is lost). The sick man is the last name in a list of sun, moon, earth, ox, fish and tortoise.
 2. **Belly and brewing vat share their images:** the shut belly is covered like a mash-tub (GA4.4); beside it stand incantations whose object is a vat – "in your heart" a bung is set, it is thrown away and there is wind (GA8), or Ea's messenger breaks it and the alewife weeps (GA11). That the vat stands for the belly is our reading: neither text says it.
 3. **A heart that walks off:** "Heart, where are you going?" – "to kill the girl"; it must return to its place (GA5).
 4. **A pedigree for a worm:** Anu – sky – earth – stench – mud – fly – worm (WM4), and she is "daughter of Gula", the goddess who kills her. DS12 has the same chain with plants.

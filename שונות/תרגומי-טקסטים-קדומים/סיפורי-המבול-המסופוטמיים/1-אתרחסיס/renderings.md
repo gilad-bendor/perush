@@ -297,3 +297,5 @@ Tablet III follows the recurring formulas of I.1 and II.1 (speech formulas; *Atr
 2026-10-21 harmonization (the lead's cross-corpus decisions): *šiptu* = `קֶסֶם` (I 249, 250a, 251; was `לחש`); *uqnû* = `סַפִּיר` [equivalent] (III vi 3; was `לָזוּרִית`). *sukkallu* / *šukkallu* = `וְזִיר` was already the rendering.
 
 **2026-12-22 harmonization (after Round 10):** *tāḫāzu* `מלחמה` (was `מערכה`): I 62, 108, 129, 141, 145א, II G 89; *tuqumtu* `תגרה` (was `מלחמה`; as every other Akkadian text): I 61, 130, 142, 146, 159–160; *asakku* `אַסַּכּוּ` (was `אָסַכּוּ`): I 363e–f, II B 5. The flood's Gilgameš XI 5 keeps `מלחמה` for *tuqumtu* (a recorded ruling, for the lead).
+
+**2026-12-23 harmonization (after Round 12):** *šuruppû* `צינה` (was `צמרמורת`, which is *ḫurbāšu*'s): I 360, 363, 363ג, 363ו (`reports/round-12/harmonization-batch-A.md`).

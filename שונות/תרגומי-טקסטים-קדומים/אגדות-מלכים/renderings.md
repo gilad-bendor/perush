@@ -1045,3 +1045,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 - *suḫ* of branches `נסח` (was `קטף`, *ur₄*'s and Akk. *qatāpu*'s; the same clause in Bilgameš, Enkidu and the Netherworld): LC 295, 310, 322.
 - Ĝeštin-ana `גֶּשְׁתִּין־אַנָּה` (was `גֶּשְׁתִּינַנָּה`): UN S.C55.
 - Confirmed: *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62). SHB 9, 350, SHD 170, SHE 15, 46, 242, SHX 151 stand; LZ 97–98 keep `כשלם … משבח`.
+
+**2026-12-23 harmonization (after Round 12):** Akkadian only: *šarāḫu* D `הידר`, *šurruḫu* `הדור` (was `פיאר`, `מפואר`): CH.8, AN I.b+184 (Št "boast" `התפאר` stays, CH.29, 30); *šitammuru* `העריץ` (was `שש`): GU.27′; *ḫegallu* `שִׁפְעָה` (was `שגשוג`), beside *nuḫšu* `שפע`: ZL.iv10; *šalbābu* `*מחוכם*`: AP.v10 (`reports/round-12/harmonization-batch-A.md`).

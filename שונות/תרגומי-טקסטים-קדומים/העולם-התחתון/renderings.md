@@ -619,3 +619,5 @@ Fixed strings: each `project.md`. What Inana's Descent and Dumuzid's Dream alrea
 2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
 - *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62): GEN 152 (was `את עצמו משבח`).
 - Confirmed: *suḫ* of branches `נסח`, now Lugalbanda's too; Ĝeštin-ana `גֶּשְׁתִּין־אַנָּה`, now in every Sumerian text (the note at Inana's Descent too).
+
+**2026-12-23 harmonization (after Round 12):** *mêsu* `מעך` (was `דרס`), as the hymns: Erra I 177 (`reports/round-12/harmonization-batch-A.md`).
