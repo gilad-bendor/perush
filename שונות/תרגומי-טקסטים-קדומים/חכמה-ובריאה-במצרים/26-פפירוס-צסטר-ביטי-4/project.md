@@ -12,7 +12,7 @@ Labels, names, key terms, fixed strings, gates: `../renderings.md` §17.
 
 ## CB1
 
-The recto, 6,1–11,15, 81 lines, drafted 2026-12-23 (one translator, three readings of their own; no independent review yet). The words of the sun were fixed together with AT1 and AT2 (project 27). The German was opened four times: after 6,1–8,6, 8,7–9,9, 9,10–11,7 and 11,8–11,15 were each on disk.
+The recto, 6,1–11,15, 81 lines, drafted 2026-12-23 (one translator, three readings of their own), then reviewed independently ("Review: CB1"). The words of the sun were fixed together with AT1 and AT2 (project 27). The German was opened four times: after 6,1–8,6, 8,7–9,9, 9,10–11,7 and 11,8–11,15 were each on disk.
 
 ### Decisions
 1. **`tjw` is the pronoun "you", not "yes".** §17.3's draft was `הֵן` for a *tjw* litany. The base has lemma 174900 (*ṯw*) after an adjective in *.wj*: `hru̯.wj tjw` "how content you are". So `מה שָׁלֵו אתה`, `מה חם אתה`, `מה טוב אתה`, `מה נאה אתה`, `מה תקיף אתה`, `מה קדוש אתה`; `הֵן` does not occur.
@@ -29,7 +29,7 @@ The recto, 6,1–11,15, 81 lines, drafted 2026-12-23 (one translator, three read
 12. psḏ is `זהר`, sḥḏ `האיר`, wbn `זרח`, ḫꜥi̯ `הופיע`, ḥtp `נח` (never `שקע`).
 
 ### Fixed strings
-- `מה X אתה` (above); `מה יפה זריחתך` (11,8), `מה יפה זריחתך, רַא אדוני` (11,10, 11,12), `מה יפה זריחתך, רַא` (11,13, 11,15); `הוֹ הרועה היודע לרעות` (10,12–10,13, 11,6); `אהוב הוא` (8,7, 8,9, 9,1); `על צד־המערב`; `אין בטן ריקה מ־` (6,6, 7,13); `כמי שאינם` / `כמי שאיננו` (6,1, 11,5); `תזרח – והם חיים` (wbn=k ꜥnḫ=sn: 11,8 = AT1 G10); `בא הוא, בטוב, לכָּא של` (7,1, NH 14,11).
+- `מה X אתה` (above); `מה יפה זריחתך` (11,8), `מה יפה זריחתך, רַא אדוני` (11,10, 11,12), `מה יפה זריחתך, רַא` (11,13, 11,15); `הוֹ הרועה היודע לרעות` (10,12–10,13, 11,6); `אהוב הוא` (8,7, 8,9, 9,1); `על צד־המערב`; `אין בטן ריקה מ־` (6,6, 7,13); `אלה שאינם` / `הוא מי שאיננו` (6,1, 11,5: *m* of identity); `תזרח – והם חיים` (wbn=k ꜥnḫ=sn: 11,8 = AT1 G10); `בא הוא, בטוב, לכָּא של` (7,1, NH 14,11).
 
 ### Proposals
 - mnj.w `רועה`, mnj `רעה`, mẖr `פרנסה`, ẖr.t `צורך`; ḏꜥr `דרש`; mnmn.t `מקנה`, ꜥw.t `צאן`, jḥ.w `בקר`, pꜣy.t-ḫnn.t `העף והנוחת`; ṯhb `דילג`, jbꜣ `רקד`; rnp.yt `צמחים רעננים`; jꜣd.t `שדות־מרעה`.
@@ -42,7 +42,7 @@ The recto, 6,1–11,15, 81 lines, drafted 2026-12-23 (one translator, three read
 - Sunlight is written as a medical prescription: a remedy for every eye, "truly proven", working at once, eye-paint, driving off cloud (9,2–9,3).
 - The night is questioned, not described: have you come from guiding the netherworld, did you lie down, conceived by Nut (9,3–9,5)?
 - 11,8 `wbn=k ꜥnḫ=sn` "you rise, they live" is letter for letter a sentence of the Great Hymn to the Aten (G10; G6 and G12 vary it), here said to Amun-Re.
-- The singer is a draughtsman with his arms on the harp; the price of the song is named: a good burial (7,2–7,4).
+- The singer is a draughtsman with his arms on the harp; the reward he asks for the song is named: a good burial (7,2–7,4).
 - Bible, all shared motifs: the shepherd, the pasture and the water with a single speaker (11,12 / Ps 23:1–2; there no sun and no breath, here no dark valley and no table); the god who "seeks the hearts" (8,8 / 1 Chr 28:9); the open ear (8,5 / Ps 34:16); judgement at dawn (11,5 / Ps 101:8, Zeph 3:5); creation by the mouth (7,5–7,6 / Ps 33:6, 9: there the heavens, here people, animals and the gods); the question "have you come?" (9,3 / Job 38:16, where the god asks the man).
 
 ### Open points
@@ -115,5 +115,29 @@ Notable changes:
 Open: v1,4 the end; v3,2 *n-jb-n* ("in the heart of him who utters" is at least as good); v5,4–v5,5 *st* "them" or "this"; v5,6 the cat; v6,11 who "I" and "all of them" are.
 
 `../renderings.md` §17 rows to change: §17.6.3 add zꜣ-mrr=f `בן־אהוב`, bw-mꜣꜥ `דבר־האמת` (v5,3, v6,8).
+
+## Review: CB1
+
+An independent reviewer (2026-12-23), who did not draft the text. **Pass 0 was blind for all 81 lines** (6,1–11,15): read from `CB1--source.txt` alone, before the Hebrew, this file and the German were opened. `>` lines changed: **25 of 81**, each counted once, in the first pass that touched it: fidelity 17, consistency 0 (one more line, 9,5, changed there too), Hebrew 8.
+
+Notable changes:
+- 8,7: `כיָרֵחַ בילדותו` → `הַיָּרֵחַ כילד`: jꜥḥ stands in apposition ("beloved is he, the moon"), as in 8,9 and 9,1; there is no "like".
+- 6,1, 11,5: `כמי שאינם`, `כמי שאיננו` → `אלה שאינם`, `הוא מי שאיננו`: *m* of identity.
+- 7,1: `כחַרְאַחְתִּי` → `כבן־האופק`: the base has ꜣḫ.tj without Horus.
+- 6,10: `לחזות בה` → `בחזותם בה`: the cause of the bowing, not its purpose.
+- 8,9–8,10: `חזיתו | – לפניו? יראת־כבוד?` → `והחזית | – לפניו? ביראת־כבוד?`: no suffix, a stative.
+- 9,4–9,5: `מעובר? בידי? נוּת … בהתחדשות?` → `בעיבורה? של? נוּת … בהיותך צעיר?`.
+- 9,5: `מלא ביופייך` → `נושא את יופייך` (ẖr).
+- 9,9: `האמת, היחיד, אָמוֹן` → `אמת היחיד, אָמוֹן, ל־[…]`: mꜣꜥ.t in the construct; a lost *r* …
+- 9,10: `שלווה לך` → `שָׁלֵו לך`; `מה טוב, כאשר` → `טוב, כאשר` (nfr without *.wj*).
+- 10,13: `מוּנְחֶה לכל בטן?` → `מַנְחֶה? לכל בטן?` (with the TLA; the base marks the word as doubtful).
+- 11,5–11,6: `פרנסה | לאמיתיים, אל ארץ` → `את פרנסת | האמיתיים אל ארץ`: a genitive over the line end.
+- 11,9: `לבוש אחר` ("another garment") → `נלבש אחר`.
+- 11,15: `*לכו*? לי, הארצות, בתיכם!` → `אכן? לי הארצות, בתיכם?`: the base has the particle *js*, not an imperative.
+- Words that read as another word: 7,1 `[הַחוֹצֶה]` ("outward"), 9,6 `נַעֲשֶׂה` ("was done"), 11,14 `יֶשְׁנָהּ` ("old", "asleep"), 7,9 `לפרנסתם של החיים` ("livelihood of life"), 8,2 `השרויים במחלה` ("carriers of a disease"), 11,3 `(ארץ) אִיגֶרֶת` ("a letter").
+- Apparatus: Exod 15:11 at 11,1 dropped (no real contact); notes on Re's daughter, on the god who "does not die in the evening", on the bargain of the song, and on the edge of the known world cut back to the line.
+
+Open points: 7,13–8,1 the widows' question stays a question, as the base has *jn jw* (the TLA adds a negation); 7,10 `מתבוננות בך` may be "see by means of you"; 9,13 `היודע לשוב` (rḫ ꜥnn) may be "able to turn to" someone; 6,13–7,1, 8,10–8,11, 11,7 and 11,10–11,11 remain guesses.
+`renderings.md` §17: 17.6.4 could add `אלה שאינם` / `מי שאיננו` for tm-wnn; no row contradicts the lines.
 
 ## Parallels index
