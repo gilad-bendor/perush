@@ -15,7 +15,7 @@ Drafted khaṇḍa by khaṇḍa, then compared with Hume 1921 (one sentence of 
 - **2.10.3b *akṣaram atiśiṣyate tryakṣaram*** after the commentary: the word *a-kṣa-ra* itself has three syllables. Hume keeps two sentences ("one syllable left over. Having three syllables").
 - ***prota*** `ארוג ב־` (BAU 3.6). ***vrata*** `תקנה` (§5.12). ***mahāmanas*** `גדול־לב`.
 - **The melodies** are transcribed; *vāmadevya* `נעימת וָאמַדֵוָה` (a known name). *śakvaryaḥ*, *revatyaḥ* (f. pl.) are the verses, `פסוקי השַׁקְוַרִי`, `פסוקי הרֵוַטִי`; the melodies sung on them are AB 8.12's `השָׁאקְוַרָה`, `הרַיְוַטָה`.
-- **2.13** as it stands. *jñapayate* `מרצה` (the commentary "pleases"; Hume "makes request"). 2.13.2h: one plain sentence says what the rule says, one gives the commentary's narrowing.
+- **2.13** as it stands. *jñapayate* `מבקש (ממנה)` (review R1: MW, Hume "makes request"; the commentary "pleases"). 2.13.2h: one plain sentence says what the rule says, one gives the commentary's narrowing.
 - **2.12.1e–f *upa-/sam-√śam*** `שוקטת` / `שוקטת כליל`.
 - ***virājati*** `מולך במרחב` (AB's *vairājya* `מלכות־המרחב`).
 - **2.22 the three classes of sounds:** *svara* `קולות (התנועות)`, *ūṣman* `נשיפות (השורקים)`, *sparśa* `מגעים (הסותמים)`: the literal sense in the line, the grammarian's in brackets at the first copy, a footnote. *ātmānaḥ* `נפשותיו` (AIU / BAU), the commentary "limbs of the body".
