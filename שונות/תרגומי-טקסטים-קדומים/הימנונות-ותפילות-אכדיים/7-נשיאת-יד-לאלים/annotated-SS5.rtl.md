@@ -80,8 +80,8 @@
 
 ### SS5.11
 `[l]ubluṭ lušlim-ma`
-> אחיה, אשלם,
-- **פירוק:** `[l]ubluṭ lušlim-ma` – *balāṭu* G פרקטיב 1 + *šalāmu* G פרקטיב 1 + *-ma* ("אחיה אשלם")
+> אחיה, אֶשְׁלַם,
+- **פירוק:** `[l]ubluṭ lušlim-ma` – *balāṭu* G פרקטיב 1 + *šalāmu* G פרקטיב 1 + *-ma* ("אחיה אֶשְׁלַם")
 
 ### SS5.12
 `šalmiš ina mahar ilū[t]īka rabīti luttallak ina ṣērīya`

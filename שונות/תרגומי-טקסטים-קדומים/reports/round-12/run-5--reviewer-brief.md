@@ -25,3 +25,4 @@ Fix what you find in place, the `>` line and its bullets together. Where you are
 
 ## The commonest slips so far
 (run 2's and Round 10's lists: translator brief §6)
+- (R1, project 6; 42 of 501 lines changed) 1. The feminine pronoun `את` "you" beside the object marker `את`: write `אַתְּ` (20 lines). 2. Plene Hebrew that reads as another word: `אשלם` "I shall pay" → `אֶשְׁלַם`, `המספר` "the number" → `הַמְּסַפֵּר`, `ויהי` → `יהי`, `הנעים` "the pleasant". 3. Person: *ukabbis* "I trod", *lū tuklī* "may he be my trust". 4. A vowel lengthened before *-ma* read as a suffix (*nissatī-ma* `יגון`, not `יגוני`). 5. Tense (*irašši* `יקנה`). 6. A diluted sense (*muštamḫiṣat* "makes them strike each other", *tūšaru* "battlefield"). 7. A `ו` from *-ma* carried into the next line. 8. Notes that claim more than the line.

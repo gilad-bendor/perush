@@ -229,7 +229,7 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 | *šamû liḫdûki apsû lirīški* (SS1: *erṣetu lirīška*) | `השמים ישמחו בך, האפסו יגיל בך` (`הארץ תגיל בך`) – *ḫadû* `שמח`, *riāšu* / *rīštu* `גיל`, as all corpora; so Ps 96:11 stands beside it by itself: a finding, in the note |
 | *ilū ša kiššati likrubūki; ilū rabûtu libbaki liṭibbū* | `אֵלֵי הכול יברכוך, האלים הגדולים – את לבך ייטיבו` |
 | *kittu lizziz ina imittīya mīšaru lizziz ina šumēlīya* | `האמת תעמוד לימיני, המישרים יעמדו לשמאלי` |
-| *lubluṭ lušlim-ma* | `אחיה, אשלם,` |
+| *lubluṭ lušlim-ma* | `אחיה, אֶשְׁלַם,` (unvocalized: "I shall pay") |
 | *kišpū ruḫû rusû upšāšû (lemnūtu)* | `כשפים, ריר, כבל, מזימות (רעות)` (Maqlû) |
 | the rite: *ana maḫar X ašar šēpu parsat ūra tašabbiṭ mê ellūti tasallaḫ* | `לפני X, במקום שהרגל גזורה ממנו, את הגג תטאטא, מים טהורים תזה,` |
 | *nignak burāši tašakkan; miḫḫa tanaqqī; šipta annīta šalāšīšu tamannū-ma tuškên* | `מקטרת ברוש תשים; מִיחוּ תנסך; את הקסם הזה שלוש פעמים תמנה, ותשתחווה` (*miḫḫu*, a beer, transcribed) |
@@ -253,3 +253,6 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 **GP (GPN, GPI), 2026-12-23.** The "Decisions" and "Proposals" of `9-התפילות-הגדולות/project.md` are **accepted as written and bind**.
 **TH-A (ESM, NM, SYI, NS), 2026-12-23.** The "Decisions" and "Proposals" of `10-ההימנונות-התאולוגיים/project.md` § TH-A are **accepted as written and bind**.
 **TH-B (QN) and EL (EB), 2026-12-23.** The "Decisions" and "Proposals" of `10-…/project.md` § TH-B and `11-רוממות-בבל/project.md` § EL are **accepted as written and bind**. The drafting is complete: 2,374 entries.
+
+### 7.5 The independent reviews
+**R1 (project 6), 2026-12-23.** 42 of 501 lines changed (`## Review 1` there). It binds: the pronoun `אַתְּ` "you" vocalized wherever `את` could be the object marker; `אֶשְׁלַם`; `הַמְּסַפֵּר`; *nammaššû* `הַנָּע שב־`; *uʾʾurtu* `צו`; *tūšaru* `שדה־הקרב`; *damqāti īnāki* `עיני חסדך` (SI2 53; MD 171 keeps `עיניך הנאות`: a split).

@@ -118,8 +118,8 @@
 
 ### SS2.17
 `lub[luṭ luš]lim-ma`
-> אחיה, אשלם,
-- **פירוק:** `lub[luṭ luš]lim-ma` – *balāṭu* G פרקטיב 1 + *šalāmu* G פרקטיב 1 + *-ma* ("אחיה אשלם")
+> אחיה, אֶשְׁלַם,
+- **פירוק:** `lub[luṭ luš]lim-ma` – *balāṭu* G פרקטיב 1 + *šalāmu* G פרקטיב 1 + *-ma* ("אחיה אֶשְׁלַם")
 
 ### SS2.18
 `ina pī[ya narbīka lu]šāpi dalī[līka] ludlul`

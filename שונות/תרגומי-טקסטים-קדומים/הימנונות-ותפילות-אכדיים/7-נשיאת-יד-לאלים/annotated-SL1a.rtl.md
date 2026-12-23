@@ -190,8 +190,8 @@
 
 ### SL1a.27
 `u anāku aradka lubluṭ lušlim-ma`
-> ואני, עבדך, אחיה, אשלם,
-- **פירוק:** `u anāku` – *anāku* ("ואני"); `aradka` – *ardu* + כינוי 2 ("עבדך"); `lubluṭ` – *balāṭu* G פרקטיב 1 ("אחיה"); `lušlim-ma` – *šalāmu* G פרקטיב 1 + *-ma* ("אשלם")
+> ואני, עבדך, אחיה, אֶשְׁלַם,
+- **פירוק:** `u anāku` – *anāku* ("ואני"); `aradka` – *ardu* + כינוי 2 ("עבדך"); `lubluṭ` – *balāṭu* G פרקטיב 1 ("אחיה"); `lušlim-ma` – *šalāmu* G פרקטיב 1 + *-ma* ("אֶשְׁלַם")
 
 ### SL1a.28
 `narbīka lušāpi dalīlīka ludlul`
