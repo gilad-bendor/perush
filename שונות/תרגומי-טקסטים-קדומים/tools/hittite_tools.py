@@ -676,10 +676,11 @@ def _find_word(heb, hp):
     heb = re.sub(r"\{[^{}:]*: ?([^{}]*)\}", r"\1", heb)
     parts = [x for x in re.split(r"[\s־]+", strip_marks(hp)) if x]
     ws = [w for w in re.split(r"[\s־,.;:!?–—()]+", heb) if w]
+    same = lambda p, q: re.fullmatch("".join(re.escape(c) + "[יו]?" for c in q), p)  # the matres that _heb_has allows
     ps = [strip_marks(w.replace("[", "").replace("]", "")) for w in ws]
     for i, p in enumerate(ps):
         for k in range(0, 4):
-            if re.fullmatch(r"[ובלמהכש]{0,3}", p[:k]) and p[k:] == parts[0] and ps[i + 1:i + len(parts)] == parts[1:]:
+            if re.fullmatch(r"[ובלמהכש]{0,3}", p[:k]) and same(p[k:], parts[0]) and ps[i + 1:i + len(parts)] == parts[1:]:
                 return ws[i]
     return ""
 

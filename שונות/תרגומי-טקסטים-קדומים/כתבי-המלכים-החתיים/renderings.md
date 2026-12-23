@@ -150,6 +150,11 @@ IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Ak
 *appezziyan* `לאחר מכן` / `ולבסוף`; *maniyaḫḫ-* `הפקיד`, iterative `ניהל`.
 **Trap:** `עירום` "naked", never `ערום` ("cunning").
 
+## G4. Merged from translator 1 (TP; 2026-12-23; accepted by the coordinator; the refrain's and the other tables: `3-…/project.md`, Proposals)
+**Words for AH and part II:** *waggariya-* `מרד`, act. `המריד`; *išduwa-* `נודע`; *munnai-* `הסתיר`; *weḫ-* `הסתובב`; *mārša-* / *maršatar* `רמאי` / `מרמה`; *pangariya-* `התפשט`; *makkešš-* `רב`, *maknu-* `הרבה`; *ḫantezzi-* `ראשון`, EGIR-*izzi-* `אחרון`; *ḫatkišnu-* `לחץ`; *karši* `בגלוי`;
+*ilaliya-* `חמד`; *ezzan* GIŠ-*ru* `מוץ (או) עץ`; *āra* `מותר`; GISKIM `אות`; *šarra-* `חילק`, *šarran* `חלק`; É {NA₄}KIŠIB `בית החותם`; EGIR-*anda šanḫ-* `דרש אחר`; *arḫa* + verb of ending `עד תום`; *kitpantalaz* `מן הרגע הזה`; *duddumili* `בשקט`; {LÚ}ŠÀ.TAM `גזבר`; the ordered `ראש שומרי־המלך`, `ראש היין`, `ממונה האלף`, `איש השרביט`.
+*tarranu-* (TP 3, 6, 8) `*החליש*` against the Akkadian's "enlarged": a crux, footnoted. **Trap:** `גָּבַר` with *tarḫ-* ("man").
+
 ## H2. Names (machine-read; the king texts only)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
@@ -446,6 +451,7 @@ IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Ak
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:יישב\|מיישב)(?![֑-ׇא-ת])` | `ašeš\|ašaš\|a-še-š\|a-ša-š` | *ašeš-* `יְיַשֵּׁב` ("will sit") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:גברתי)(?![֑-ׇא-ת])` | `tarḫ\|taruḫ\|tar-uḫ\|taraḫ` | *tarḫ-* `גָּבַרְתִּי` ("my lady") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:ערום\|ערומה\|ערומים)(?![֑-ׇא-ת])` | `nekum\|né-ku-m` | "naked" `עירום` ("cunning") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:גבר)(?![֑-ׇא-ת])` | `tarḫ\|taruḫ\|tar-uḫ\|taraḫ` | *tarḫ-* `גָּבַר` ("man") |
 
 ## H9. Selftest
 | Line | Expect | Hebrew |
