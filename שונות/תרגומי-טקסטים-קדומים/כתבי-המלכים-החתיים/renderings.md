@@ -166,6 +166,8 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 **Words:** *ḫuwappa-* `אכזר`; *lulu* `סעד`; *lamniya-* `ייעד`; *palaḫša-* `כסות`; *kattan arḫa zinna-* (persons) `כילה עד תום`; *arḫa tarna-*, EGIR-*an tarna-* `הרפה מ־`; *arḫa dāliya-* `הניח ל־`; *daḫušiya-* `הבליג`; *ešertu* `פילגש`; *karp-* `הרים`; *penna-* `נסע` / `הסיע`; *parš-* `ברח`, *piddai-* `נס`, *išparz-* `נמלט`; *uppeššar* `תשורה`; *ilan-* `מדרגה`;
 {LÚ}ṬEMU `שליח`; ḪALṢU `מחוז`; *arkammanalli-* `מעלה־מס`; ŠU.AN `*ציון ניצחון*`; *kattan dai-* (a town) `*חנה*`; *wit* before a clause `קרה ש־`.
 
+**Superseded by reviewer 4 (2026-12-23):** *kēzza=ma* of a reason `ומשום זאת`, *apēzza* `משום כך`; *parā pai-* / *parā* ADDIN `מסר`; -*pat* "the same" `באותם`; -*ma* is `ואילו` only at a real turn, else `ו־`; verdicts with `בדין` last (`עשה אותי עליון על X בדין`); PĀNĪ of a time `בימי`; *man … man* unreal `(הוא) עמד ל…`.
+
 ## H2. Names (machine-read; the king texts only)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
@@ -479,5 +481,5 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | AH 2 | err | `את צדקתה של אִשְׁתַּר אספר.` |
 | AH 105 | ok | `ואִשְׁתַּר, גבירתי, רצה לפניי,` |
 | AH 105 | err | `ואִשְׁתַּר, גבירתי, הייתה עמי,` |
-| AH 21 | ok | `ואילו כאשר אבי, מוּרְשִׁילִי, נעשה אֵל,` |
-| AH 21 | err | `ואילו כאשר אבי, מוּרְשִׁילִי, שכב עם אבותיו,` |
+| AH 21 | ok | `וכאשר אבי, מוּרְשִׁילִי, נעשה אֵל,` |
+| AH 21 | err | `וכאשר אבי, מוּרְשִׁילִי, שכב עם אבותיו,` |

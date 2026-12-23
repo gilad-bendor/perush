@@ -58,3 +58,15 @@ Set up 2026-12-23. (The coordinator records each part and review here.)
 **Cruxes:** 34 *arpašatta*; 35 the wheel; 38 question or statement; 52 *UL ēšta*; 98 *kattan dāiš*; 107, 133 ŠU.AN; 127 `pé-en-nu-[…]`: we read *pennu[men]* "we drove in" (1 pl. pret.; it gives the clause a verb), HPM *pennu[maš]*; 218; 231; 276 *marḫata* (CHD: meaning unknown); 285 *paraššin*; 292 *innara dariyanteš*; 305–306 *mān … man*; 358 EGIR-*an*; 369 *karnan marnan*.
 
 **Where we disagree with the German** (each in **תרגומים**): 38 (statement); 127 (a second title of the leader); 264 ("um ihn dir feind zu machen": the one who becomes hostile is the writer); 285 ("an erster Stelle"; CHD "worship me as"); 305–306 (unreal condition); 348 ("zog es ein"; we: relinquished). 69 and 345–346 (second person) were corrected after reading it.
+
+### Reviewer 4, AH (2026-12-23)
+
+Blind reading of all 377 clauses written from `data AH --blind` before our Hebrew was opened; the German after both. **110 of 377 `>` lines changed.** `verify AH --strict`: only "translation != annotated" (the coordinator builds); Bible quotations 0 mismatches.
+
+- **Pass 1, fidelity (29 lines):** 4, 6, 12, 17, 47, 56, 94, 113, 119, 165, 171, 207, 211, 217, 218, 230, 231, 233, 237, 303, 305, 306, 319, 327, 328, 332, 338, 339, 361. A pronoun lost or put in `( )` though written (94, 165, 207, 233, 327, 361); a word not in the
+  Hittite (6, 12, 56, 119, 171); brackets (211, 217, 230, 231, 237, 319, 332, 338); 303 `BÀD` "fortified" stands in A, B and M, only HPM's base line omits it; 305–306 *mān … man*: both unreal (CHD s.v. *man*), so `עמד לקשור … (ו)עמד לנסוע`, not "when he plotted".
+- **Pass 2, consistency (6):** 7 / 74 (*kuitman nūwa* against *kuitman*), 21 = 214, 328, 355 (*parā* ADDIN `מסר`, as *parā piḫḫun* 349–353).
+- **Pass 3, Hebrew (75 + 5 + 1 in three readings):** verb-final lines turned; `ואילו` kept in 17 lines where the subject or the side really turns (23, 92, 100, 121, 123, 147, 151, 185, 208, 223, 241, 246, 257, 293, 297, 314, 347), elsewhere `ו־`; `בדין עליון` / `בדין תחתון` (200, 268) read as "in a high / low court".
+- **Notes:** about 45 trimmed (a moral, a motive, "proof", what a reader will feel); `האלה` of the goddess vocalized in the prose; the note on 306 had credited CHD with "when".
+- **For the renderings:** *kēzza=ma* of a reason (218) `ומשום זאת`, *apēzza* `משום כך`; *parā* ADDIN `מסר`; -*pat* on "good words" (328) `באותם`; the string of 21 / 214 is now `וכאשר … נעשה אֵל` (the selftest line AH 21 still has `ואילו`).
+- **Left open:** 29 (main clause, as HPM, or still "because"); 38 question or statement; 69 (whose eyes); 98; 127; 162 (*kattan* "along" or "down"); 218 `*חוקי*`; 231; 241 (which deity: `הָאֵל` because 242 names the Storm-god; HPM "der Göttin"); 276; 285; 292; 327; 358 (EGIR-*an*); 370 (NUMUN object, as HPM, or subject).
