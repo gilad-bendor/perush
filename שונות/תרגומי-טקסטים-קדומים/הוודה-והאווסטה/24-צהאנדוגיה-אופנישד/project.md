@@ -4,7 +4,7 @@ Part of the Vedic and Avestan corpus (`../corpus.md`); renderings `../renderings
 Round 11 run 5 (plan: `../../translation-program.md`, "Round 11", run 5 = UP3; report `../../reports/round-11/run-5.md`). A LARGE text: the user approved translating it whole on 2026-12-22.
 
 ## Scope
-The whole Upaniṣad: 8 prapāṭhakas, 154 khaṇḍas, 628 sections, **2,529 clauses** (≈ 14,200 written words). (The survey's 3,235 counted the chapter colophons and the commentary's bold lines too.)
+The whole Upaniṣad: 8 prapāṭhakas, 154 khaṇḍas, 628 sections, **2,529 clauses** (≈ 14,200 written words). (The survey's 3,235 apparently counted the bold colophons and commentary lines too.)
 
 | KEY | Clauses | Content |
 |---|---|---|
