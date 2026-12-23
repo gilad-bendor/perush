@@ -41,3 +41,5 @@ No run of this round waits for the user's approval.
 - 2026-12-23 07:25, 08:25 UTC: check-ins – runs 4, 5, 6 working.
 - 2026-12-23 08:51 UTC: run 6 done; no question for the user, no split to change. Run 5 raised to 2 agents. A 5-hour `allowed_warning` (reset 10:20 UTC): the harmonization batches start after the reset. `check_bible_quotes.py` now reads a book name with a maqaf (tested; the whole folder: 0 problems). The finalization planned: `finalization-plan.md`.
 - 2026-12-23 09:07 UTC: run 4 done; no question for the user. Only run 5 is left (CHU1–7 of its keys drafted, CHU1–2 reviewed; two agents). Harmonization batch A (Egyptian) starts beside it.
+- 2026-12-23 ≈ 09:15 UTC: **the third 5-hour stop** (run 5 and batch A); reset 10:20 UTC. Batch A had decided and applied its twelve rows; the lead verified it from the disk, wrote its missing entry (Egyptian renderings §16.7.15) and committed it (cdb8ee3c, 32 `>` lines).
+- 2026-12-23 10:22 UTC: run 5 resumed (CHU1–7 drafted, CHU1–2 reviewed); batch B (Sumerian, Akkadian, Hittite) launched: three agents. Next 5-hour reset 15:20 UTC.
