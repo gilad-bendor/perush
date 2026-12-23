@@ -524,3 +524,101 @@ harmonization; settled 2026-10-23: `פֵּאֵר` / `תִּפְאֶרֶת` every
 - **2026-11-15 harmonization (after Round 8)** (`../reports/round-8/harmonization-batch-B.md`): *nakāru* Dt "be changed" = `הוּמַר` (Enūma eliš II 161 `לא יוּמַר`; `שִׁנָּה` is *šanû*'s): I 120 `אשר לא תשונה` → `אשר לא תוּמַר`.
 
 **2026-12-22 harmonization (after Round 10):** *unnīnu* `שוועה` (was `תחנונים`): VIII A+40; *tuqumtu* `תגרה` (was `מלחמה`, which is *tāḫāzu*'s): VI 41, VIII 22, 24.
+
+## 12. The pre-canonical incantations (Round 12 run 6, 2026-12-23; `2-הקסמים-הקדומים/`)
+
+Old Akkadian, Old Assyrian and Old Babylonian incantations, 92 texts from SEAL, seven to thirteen centuries older than our copies of
+Maqlû. §1–§11 bind them; the love incantations (`../קולות-היום-יום/renderings.md` §3.1, §9) and the Old Babylonian hymns
+(`../הימנונות-ותפילות-אכדיים/renderings.md` §1–§2, §6) bind where this file is silent; guidelines §6.7 wins over all. Fixed by the
+coordinator **before the first line**. A row marked *(draft)* is "look for", never "translate as": the translator reads the
+transliteration first, may revise it at its first occurrence with a reason, and after the merge (§12.5) it binds.
+In a `>` line everything is **plene and unvocalized**, but for first-occurrence names, the ★ words and words that read as another word.
+
+### 12.1 Names (★ = vocalized at every occurrence)
+| Source | Hebrew | Note |
+|---|---|---|
+| Asalluḫi / Asarluḫi; Enki; Ea; Marduk; Enlil; Anu ★; Antu; Sîn ★; Šamaš ★ (the sun `שֶׁמֶשׁ` ★) | אֲסַלּוּחִי; אֶנְקִי; אֵאָה; מַרְדּוּךְ; אֶנְלִיל; אָנוּ; אַנְתּוּ; סִין; שַׁמַשׁ | one form for the two spellings |
+| Ningirim(a) (Nigirim, Nin-girima, dNin-níg-erím-me) | נִינְגִּירִימָה | the lady of incantations; Maqlû's form |
+| Ninkilil (OA *Ni-ki-li-il₅*), Ninkilim | נִינְכִּילִיל; נִינְכִּילִים | the same god or goddess, "lord of incantations" in Assyria: the text's own form, a note |
+| Gula ★; Damu ★; Ninkarrak; Bēlet-ilī | גּוּלָה; דָּמוּ ("his blood"); נִינְכַּרַּכּ; בֵּלֶת־אִילִי | the healers and the midwife |
+| Šakkan / Sumuqan ★; Adad; Nisaba; Nergal; Erra ★; Ištar; Dumuzi; Nanše; Annunītu; Ningirsu; Gilgameš; Enkidu | שַׁכַּן; אֲדַד; נִיסַבָּה; נֵרְגַּל; אֶרָּה; אִשְׁתַּר; דּוּמוּזִי; נַנְשֶׁה; אֲנוּנִיתוּ; נִינְגִּירְסוּ; גִּלְגָּמֶשׁ; אֶנְקִידוּ | |
+| Laḫmu; Dūru; the River; the Mountain (*Ḫursānu*) as gods | לַחְמוּ ★; דּוּרוּ; הַנָּהָר; חוּרְסָנוּ | |
+| Lamaštu; lilû, lilītu, (w)ardat-lilî; aḫḫāzu; rābiṣu; utukku; asakku; *eṭemmu* ★; the *kusarikkum* | לַמַשְׁתּוּ; לִילוּ, לִילִיתוּ, עַלְמַת־לִילוּ; אַחָּזוּ; רוֹבֵץ; אוּטוּכּוּ; אַסַּכּוּ; אִט; כּוּסָרִיכּוּ | `לילית` never (Isa 34:14 in the apparatus) |
+| Eridu; the Apsû; the Tigris; the Ulāya ★; the Araḫtu; Magan ★; Tilmun; Elam | אֶרִידוּ; הָאַפְּסוּ; חִדֶּקֶל; אוּלַי; אֲרַחְתּוּ; מָגָן; דִּלְמוּן; עֵילָם | the Ulāya = `אוּבַל אוּלָי` (דניאל ח:ב) [cognate name]; unvocalized "perhaps" |
+
+### 12.2 Words
+| Akkadian | Hebrew | Reason |
+|---|---|---|
+| *šiptu*; TU₆, *tû*; ÉN | קסם; לחש; קסם | §3, §6 |
+| *nadû šipta*; *liqû / maḫāru* of a spell | השליך קסם; לקח / קיבל | the god "throws" the spell, the speaker "takes" it |
+| *(w)ašāpu* "enchant" | אִשֵּׁף ★ | [cognate] of `אַשָּׁף` (Dan 1:20): a verb Hebrew lacks, kept visible; one footnote per theme |
+| *reḫû* (seed, sleep, a spell) | עִבֵּר ★ (`מְעַבֵּר אני את עצמי`) | §2.1; *nīlu* "semen" `זרע` [equivalent], beside *zēru* `זרע` [cognate]: name the lemma in the note |
+| *libbu* | לב | [cognate]. **Always `לב`**, also where the English has "belly, stomach": Akkadian has one word for the heart and the inside of the body. A footnote at the head of the theme. *karšu* `כרס` [cognate]; ŠÀ.GIG *(draft)* `לב חולה` |
+| *šāru*; *emēru* "bloat"; *šuburru*; *qinnatu* | רוח; תפח; עכוז; אחוריים | wind is wind, in the sky and in the gut |
+| *šammu* (*ša libbi*) | עשב (של הלב) | §6.7, Gilgameš, Etana |
+| *īnu*; *īnum lemuttum*; igi-ḫul | עין; עין רעה; עין רעה | feminine; [equivalent] ↔ Prov 23:6 `רַע עָיִן`. The later Hebrew `עין הרע` in the note |
+| *nišku*, *našāku*; *ziqtu*, *zaqātu*; *mīrānu* | נשיכה, נשך [cognate]; עקיצה, עקץ; גור | |
+| *zuqiqīpu*; *qarnu*; *zibbatu*; *imtu* | עקרב; קרן [cognate]; זנב [cognate]; חמה (`חמת־`) [cognate] | *aqrabu* is the Akkadian cognate of `עקרב`; this is another word |
+| *ṣēru*, MUŠ; *bašmu*; other snake names | נחש; פתן [cognate]; transcribed, the sense in the note | |
+| *ṣerru* "door pivot" ★ | צִיר | [cognate] ↔ Prov 26:14 |
+| *tūltu*; *zubbu* | תולעת; זבוב | [cognate]s |
+| *arḫu*, *littu*, *būrtu*; *alādu*; *erû* "be pregnant" | פרה; ילד [cognate]; הרה [cognate] | |
+| *šassūru*, *rēmu* "womb"; *mû ša naʾāki*; *mû ša reḫûti* | רחם; מי הבעילה *(draft)*; מי העיבור *(draft)* | *niāku* `בא על` (law) |
+| *eṣemtu*; *šīru*; *šerʾānu*; *lillidu* | עצם; בשר; גיד; צאצא | [cognate] ↔ Job 10:11 `וּבַעֲצָמוֹת וְגִידִים תְּסֹכְכֵנִי`: in the note |
+| *tiāmtu*; *ayabba* | ים; האיבה? *(draft: one word apart from ים)* | [cognate] of `תהום` in the note |
+| *šigaru*; *sikkūru*; *daltu*; *sippu*; *askuppu* | סוגר [cognate]; בריח; דלת [cognate]; מזוזה; מפתן | |
+| *ṣeḫru*; *laʾû*; *šerru*; *ṣuḫāru*; *tārītu*; *mušēniqtu* | קטן; פעוט; עולל; נער; אומנת; מינקת [cognate] | the four small-child words stay apart |
+| *eṭlu*; *(w)ardatu*; *mēlultu*, *mēlulu* | עלם; עלמה; משחק, שיחק | the pair of the "seizing" lists |
+| *sūqu*; *sulû* / *šulû*; *urḫu*; *padānu*; *ḫarrānu* | שוק (pl. שווקים) [cognate]; רחוב; דרך; שביל; אורח | Maqlû for *sūqu* |
+| *tarbaṣu*; *supūru*; *rubṣu*; *narbāṣu*; *rabāṣu* | מרבץ; דיר; רֵבֶץ; מקום רביצה; רבץ | [cognate]s: one root, as in Akkadian |
+| *alpu*; *immeru*; *puḫādu*, *kalūmu*; *enzu*; *šaḫû*; *imēru*; *būlu*; *ṣēnu* | שור; כבש; טלה, שה? *(draft)*; עז [cognate]; חזיר; חמור [cognate]; בהמה; צאן [cognate] | |
+| *rīmu*; *nēšu*, *labbu*, *labbatu*; *barbaru*, *barbartu* | ראם [cognate]; אריה; לביא, לביאה [cognate]; זאב, זאבה | |
+| *ṣabātu*; *aḫāzu* | אחז; אחז, or תפס for *ṣabātu* in a text that has both | §6.7: the disease, the eye, the plant "seize" |
+| *(w)uššuru*; *paṭāru*; *pašāru* | שילח; פטר [cognate]; התיר | the "release" of the belly texts is *wuššuru* |
+| *balāṭu*, *libluṭ*; *mâtu*, *limūt* | חיה, יחיה; מת, ימות | ↔ Exod 22:17 as in Maqlû |
+| *tamû* D; *māmītu*; *nīšu* | השביע; שבועה; נפש | §3 |
+| *uzzu(m)*; *agāgu* | זעם; קצף | one Hebrew per anger lemma |
+| *išātu*; *ḫamāṭu* D / Dt *(uḫtammiṭ)*; *balû* D | אש [cognate]; להט (`הלהיט`); כיבה | "fever" is `אש`: the note says so |
+| *miqtu*; *šuruppû*; *simmu (matqu)*; *ekketu*; *di'u*; *sāmānu*, *ašû*, *sikkatu* and the other opaque names | נפילה; צמרמורת *(draft)*; פצע (מתוק); גרדת *(draft)*; כאב־ראש; transcribed | a transparent name is translated, an opaque one transcribed, the same in all the lists. **The first copy of the list (DS1) fixes one table** in `project.md` |
+| *kikiṭṭû*, *nēpešu*; *teppeš* … | טקס; תעשה … | §10.9; instructions: the Hebrew future 2nd person |
+| *marṣu*; *marāṣu*; *awīlu*, *awīlūtu* | חולה; חלה; אדם, אנושות | `אנוש` never |
+| *annanna mār annanna, ša ilšu annanna, ištaršu annannītum* | פלוני בן פלוני, שֶׁאֵלוֹ פלוני וְאֵלָתוֹ פלונית | §3 |
+
+### 12.3 Formulas (★ = checked by `FORMULAS` in `incant_tools.py`, every copy counted by `formulas`)
+| Akkadian | Hebrew |
+|---|---|
+| *šiptum ul yattum/yâtum* ★ (OA *lā iattum*; *ula iatum*), *šipat DN* | `הקסם אינו שלי: קסם DN` (LOVE's string); on two lines the break stays: `הקסם אינו שלי:` / `קסם DN,` |
+| *DN iddī(-ma) anāku elqe / amḫur* | `DN השליך(ה), ואני לקחתי / קיבלתי` |
+| *šiptam addīkum / liddīkum / luddīkum* | `קסם השלכתי עליך` / `ישליך עליך … קסם` / `אשליך נא עליך קסם` |
+| TU₆ ÉN É.NU.RU, *tu-en-ni-in-nu-ri* ★ (its own line) | `לחש, קסם, אֵנוּרוּ.` – ÉN É.NU.RU alone: `קסם, אנורו.`; vocalized once per file. É.NU.RU is a Sumerian name of uncertain sense: a note, no translation |
+| KA.INIM.MA … ★ | `נוסח ל…`: *munus ù-tu-da-kam* `נוסח לאישה היולדת.`; *lú-tur ír-šeš₄-a-kam* `נוסח לתינוק הבוכה.`; *ur-gi₇-ra(-kam)* `נוסח לכלב.`; *ur-gi₇ ti-la(-kam)* `נוסח להחיות מן הכלב.`; *gír-tab* `נוסח לעקרב.`; *dab₅-bé-da-kam* `נוסח ללכידת עקרב.`; *igi-ḫul-a-kam* `נוסח לעין רעה.`; *šà-gig-ga* `נוסח ללב חולה.` |
+| *mannam lušpur u luwaʾʾer (ana)* ★ | `את מי אשלח ואצווה (אל)` – word by word ↔ `אֶת מִי אֶשְׁלַח וּמִי יֵלֶךְ לָנוּ` (ישעיהו ו:ח) [equivalent]: in the apparatus, once per theme |
+| *mārāt Anim sebe u sebe* ★; OA *mārāt / amâtim ša Šassūrātim sebettu* | `בנות אָנוּ, שבע ושבע`; their gold jars and lapis pots, "let them draw for me pure water of the sea, let them sprinkle, let them put out": one string for every copy |
+| *utammīka / utammīki DN* ★ | `השבעתיך ב־DN` (fem. `השבעתיךְ`); OA *tamuʾāti DN* ★ `מושבעת את ב־DN` |
+| *ina pīšu naši nīlšu, ašar iššuku mārašu īzib* | `בפיו נושא הוא את זרעו: מקום אשר נשך – את בנו עזב.` *(draft; the first copy fixes it, each variant verb shown)* |
+| *lillik … libluṭ, … limūt*; *kalbum limūt-ma awīlum libluṭ* | `הכלב ימות, והאדם יחיה` |
+| *šumma zikar … šumma sinnišat …* (birth) | `אם זכר הוא – … אם נקבה היא – …` |
+| *kīma dādīm šūṣi ramānka* | `כילד אהוב הוצא את עצמך!` *(draft)* |
+| *šammam ša libbi(m) Šamaš ušēbiram; libbi X iṣṣabat … uššer libbi X* | the seizing list and the releasing list: the same nouns in the same words |
+| the "Marduk–Ea" dialogue: *mīnam lā tīdē, mīnam luṣṣibkum; ša anāku īdû atta tīde* | `מה אינך יודע? מה אוסיף לך? אשר אני יודע – אתה יודע, ואשר אתה יודע – אני יודע` |
+| *ezzet, šamrat, ilat, namurrat, barbarat, mārat Anim* (Lamaštu) | `זועמת היא, …`: one Hebrew adjective per stative, the same in LM4 and LM5 |
+| lines in no known language, Sumerian written by ear | transcribed in Hebrew letters inside « », `«…»`; a Sumerian line that is understood is translated with `{שומרית: …}` |
+
+### 12.4 Reserved for the apparatus (never in a `>` line; checked)
+Besides §8 and the hymns' §4: `גולם`, `רוקם`, `תחתיות` (Ps 139:15–16), `משבר` (2 Kgs 19:3); `צרעת`, `שחין`, `אבעבועות`, `קטב`, `רשף`, `שחפת`, `קדחת`, `מגפה`,
+`נגף` (Exod 9, Lev 13, Deut 28, Ps 91); `נחש הנחושת`, `נחש שרף` (Num 21); `לילית`; `שעיר`, `עזאזל`; `עולם`, `שאול`, `אלוהים`. The comparisons belong
+in **הקבלה**. **Traps:** `דָּמוּ`, `גּוּלָה`, `שַׁכַּן`, `אוּלַי`, `צִיר`, `אֶרָּה`, `אִט`, `אַלּוּ`, `אֵלִי`, `אָנוּ`, `סִין`, `שַׁמַשׁ` / `שֶׁמֶשׁ`, `חָלָב` / `חֵלֶב`, `מְעַבֵּר`.
+
+### 12.5 Merged from the parts
+(The coordinator adds one record per part.)
+- **Part 1 (BR, BB, LM), 2026-12-23.** The "Proposals" of `2-הקסמים-הקדומים/project.md` (Part 1: fixed strings, words, names) are **accepted as written and bind**. They revise §12.2–§12.3: *ayabba* `אַיַּבָּה` ★; *kīma dādim* `כאהוב`;
+  *sarāqu* of tears `זילף`; *kapāru* "wipe" `קינח`; the double stem of a Gtn shown by doubling. Decided: ***ašar* + clause = `מקום אשר`**, so the dog formula is `מקום אשר נשך – את בנו עזב`; *anzanuzû* transcribed (`תהום` only in the apparatus); names
+  vocalized at their first occurrence **in each text**.
+- **Part 2 (EE, DG, SC, SN), 2026-12-23.** The "Proposals" of `project.md` (Part 2) are **accepted as written and bind**. Decided: *šuppatu* "rushes" `אגמון` (`סוף`, `גומא` are Exod 2's: the apparatus); *ṣabātu* = `תפס` in a text that also has *aḫāzu* (BB1.19–20 changed).
+- **Part 3 (GA, WM, FH), 2026-12-23.** The "Proposals" of `project.md` (Part 3) are **accepted as written and bind**; the seizing / releasing table of GA1–GA3 is there. The plant list, the "Marduk–Ea" dialogue and the chain of *walādu* are fixed strings.
+- **Part 4 (DS, AN), 2026-12-23** (a second translator). The "Proposals" of `project.md` (Part 4), with the table of the diseases, are **accepted as written and bind**. Decided: *šuruppû* `צינה` (as Maqlû V); *inūma ilū awīlum* keeps Atra-ḫasīs's `כש` (AN9), elsewhere `כאשר`.
+- **Review R1 (BR, BB, LM, EE), 2026-12-23.** It binds: *mašqû* `מקום ההשקיה` (EE1.10; was `משקה`). Decided by the coordinator, splits by sense: *kapāru* D "wipe (a newborn)" `קינח`, beside the hymns' `כיפר` for the mouth (Isa 6:7); *šagīmu* of a house `הומה`, of a lion `שואג`; the theme is `העין הרעה`, as the lines.
+- **Review R2 (DG, SC, SN, WM, FH), 2026-12-23.** It binds, over Part 3's words: *kīma* + infinitive `כמו ב־`; *awātu* pl. "lawsuit" `דברים`; *mutūtu* `גבריות`; *šuppu* transcribed. The coordinator: *dalāpu* G `ער` (FH1.6–7; `נודדת שנתו` would write Gen 31:40 into the line); *qibiā(-ma)* always `אִמְרוּ`, vocalized.
+- **Review R3 (GA, DS), 2026-12-23.** It binds, over Part 4's decision on DS2.28: the god of *utammīka DN* is always the accusative "by", so `השבעתיך בשַׁמַשׁ הגיבור`; *talīmu* `אח` (Gilgameš, wisdom), *māšu* `תאום`; *lêmu* `בלע`; *mār ilī* of the wind `בן אלים`.
+- **Review R4 (AN; the whole), 2026-12-23.** It binds: `סִיכַּתּוּ`, `אַשּׁוּ`, `מֶרְחוּ`, `נִיטוּ`, `שַׁשַּׁטוּ`, `שַׁוִינוּ`, `שַׁגְבָּנוּ` ★ (always vocalized); *akī lā* + perfect `איך לא` (over Part 4's `שלא`); *kannu* II `רצועה` (I `כַּן`); *keppû* `חבל־קפיצה` (Gilgameš); *urṣu* `מדוכה`; *appatu* `מושכות`; *šērtu* `אשמה`;
+  *dakāšu* `דחק`. Splits by sense, recorded: *redû* `רדף` / `מלווה` / `נהג`; *nagāšu* `הלך אל`, Gtn `הולך והולך`; *ṣītu* `מוצא` / `*חום־השמש*`. A page's **vocabulary by line** in SEAL (`node-<N>.md`, "Catalogue") glosses words that have no line lemma: look there before calling a word opaque.

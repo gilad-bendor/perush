@@ -44,6 +44,8 @@ kol	קולות-היום-יום/kol_tools.py verify LOVE PROV LET ELE --strict
 prophecy	נבואה-ומלכות/prophecy_tools.py verify --strict
 maqlu*	כשפים-ולחשים/maqlu_tools.py verify --strict
 canon	קנון-בית-הטבלה/canon_tools.py verify all
+incant	כשפים-ולחשים/incant_tools.py verify all --strict
+incant-self	כשפים-ולחשים/incant_tools.py selftest
 hymn	הימנונות-ותפילות-אכדיים/hymn_tools.py verify all --strict
 hymn-self	הימנונות-ותפילות-אכדיים/hymn_tools.py selftest
 myth	מיתוסים-שומריים/myth_tools.py verify all --strict
