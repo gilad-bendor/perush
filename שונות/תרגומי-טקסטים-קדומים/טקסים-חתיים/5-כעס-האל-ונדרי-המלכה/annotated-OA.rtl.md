@@ -1601,8 +1601,8 @@
 
 ### 290
 `ni ši KASKAL GÙB-za RA-IṢ`
-> נִי, שִׁי, הדרך משמאל מחוצה,
-- **פירוק:** `ni` – ni(pašuri)- (an oracle term) ("נִי"); `ši` – ši(ntaḫi)- (an oracle term) ("שִׁי"); `KASKAL` – KASKAL "road, path" (an oracle term) ("הדרך"); `GÙB-za` – GÙB "left", abl. ("משמאל"); `RA-IṢ` – RA-IṢ (Akk. maḫiṣ) "struck" ("מחוצה").
+> נִי, שִׁי, הדרך משמאל מְחוּצָה,
+- **פירוק:** `ni` – ni(pašuri)- (an oracle term) ("נִי"); `ši` – ši(ntaḫi)- (an oracle term) ("שִׁי"); `KASKAL` – KASKAL "road, path" (an oracle term) ("הדרך"); `GÙB-za` – GÙB "left", abl. ("משמאל"); `RA-IṢ` – RA-IṢ (Akk. maḫiṣ) "struck" ("מְחוּצָה").
 
 ### 291
 `zi GAR-ri`
@@ -1742,8 +1742,8 @@
 
 ### 317
 `{f}pattiyaš=wa=kan katta GUL-anza`
-> "פַּתִּיָּה מחוצה מטה."
-- **פירוק:** `{f}pattiyaš=wa=kan` – {f}Pattiya- (a woman) + -wa (quot.) ("פַּתִּיָּה"); `katta` – katta "down" ("מטה"); `GUL-anza` – GUL (walḫ-) + katta "strike down", part. nom. ("מחוצה").
+> "פַּתִּיָּה מְחוּצָה מטה."
+- **פירוק:** `{f}pattiyaš=wa=kan` – {f}Pattiya- (a woman) + -wa (quot.) ("פַּתִּיָּה"); `katta` – katta "down" ("מטה"); `GUL-anza` – GUL (walḫ-) + katta "strike down", part. nom. ("מְחוּצָה").
 
 ### 318
 `nu …[… …] kuedani INA pedi kat[ta GUL-uwar(?) ar]i`

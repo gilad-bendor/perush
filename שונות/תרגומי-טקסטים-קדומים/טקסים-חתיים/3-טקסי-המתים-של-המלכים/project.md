@@ -92,3 +92,22 @@ as preserved when any of it is.
 **Parallels (for the index):** D1 2, 3, 8, 14, 15, 32, 49, 67, 69, 72, 73, 77, 137, 172; D8 42, 45, 51, 60, 62, 65, 73, 75, 79, 100, 158; D10 13, 39; D12 102, 124, 128, 163, 178, 232, 234, 247; BT 5, 7;
 JS 1:17, 1:40, 1:45, 2:5. The strongest: D1 67 / 69 ↔ Jer 16:7 (bread broken and a cup drunk for the dead); D10 13 ↔ 1 Kgs 19:21, 2 Sam 24:22 (the oxen's gear burned); D8 73 ↔ Isa 30:23 (`כַּר נִרְחָב`);
 D12 232 ↔ Qoh 9:6 (the anger of the dead); BT 7 ↔ Exod 13:19, 2 Sam 21:13; JS 2:5 ↔ Job 7:10. Not used in the lines' apparatus: 1 Sam 28 and Amos 6:9 (no necromancy and no burning of a body is in these lines).
+
+### Reviewer 1, BT, JS
+Written 2026-12-23. All 157 entries read whole against the transliteration, the manuscripts and rank 3 (Görke, Fuscagni, with the HPM introductions and footnotes on disk), for fidelity, brackets (also by script), consistency (lemma ↔ Hebrew by script) and Hebrew. The clean files are not rebuilt.
+
+**BT: 4 `>` lines changed.** 1 *anda ēpp-* `*פותחים*` → `*מצרפים*` ("take in": HPM "bezieht man ein"; "begin" has no support); 5 *šarā dā-* `*מסלקים*` → `*לוקחים מעלה*` (literal, as RC 249; the clearing-away stays in the note);
+8 `וכל עוד (נמשכים) ימי ההפצרה,` (a broken sentence); 22 `[מקריב]`. Notes: 2 and the introduction (the first ritual too is probably for a dead person: HPM; the tablet does not say), 5, 12 (Allani and the Sun-goddess of the Earth are listed side by side, not identified), 15 (a fear no line states), 20.
+
+**JS: 9 `>` lines changed.**
+- *Misreadings:* 1:27, 1:34 `מָחוּץ`, 1:32 `מְחוּצָה` vocalized (unvocalized: "outside").
+- *Grammar:* 1:115 `והם מפוזרים אל כלי־טִיפִּי אחד.` (*=at* is the subject); 3:15 *šēliyaš* pl. `הערמות`.
+- *Brackets:* 1:52 `אני [הולך]?`, 2:13 `[משרפרף]`, 2:15 `[טוב]`, 3:23 `[הרעה]`.
+- *Notes and claims:* 1:1 ("the soul is awake"), 1:8 ("lost in sleep"), 1:30, 1:40 ("the most famous lines"), 1:47, 1:51, 1:54, 2:9 (sisters, not brothers), 2:17 (figurines are not said to be made of *šaluina-*) corrected or softened; the heading of 2 § 2 no longer says "mud and muddy water"; the introduction names Polvani's view (birth, not death).
+
+**Cruxes.** Confirmed: BT 7 ("the bones … were brought"), 14–15; JS 1:5 left as `…?`; 1:8–13 "it" left open; 1:18 `השפע שלי` (all scholars before the edition); 1:26, 1:28 starred; 1:33–36; 1:43 `דרך נעלמת`; 1:47 `*הצידה*`; the quotation mark closed at 1:40, where -*wa* stops (HPM: the speech
+goes on; said in the note). JS 2: no line says "the dead" or that they "know": only *UL kanešš-* "do not recognize"; the notes say so, and Qoh 9:5 stands as a [divergence]. What is eaten and drunk stays transliterated (`שָׁלוּאִינָה`, `מִירְמִירּוּ`), glossed in the notes.
+
+**For other texts.** OA (project 5) has `מחוצה` unvocalized twice (`נִי, שִׁי, הדרך משמאל מחוצה,`; `"פַּתִּיָּה מחוצה מטה."`): it reads "outside"; vocalize `מְחוּצָה`. A trap row for `מחוץ` / `מחוצה` with *walḫ-* would catch it (a table gap). SISKUR in BT 9 is `מנחה` (an offering given), as in OA and QV:
+K5's "rites `טקס`" needs the words "by sense".
+**Index.** BT 5 ↔ Gen 50:10 is now conditional (whether the first ritual is for a dead person is not said).

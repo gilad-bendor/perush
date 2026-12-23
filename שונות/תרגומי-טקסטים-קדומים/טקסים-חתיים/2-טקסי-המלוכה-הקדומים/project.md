@@ -103,3 +103,29 @@ CHD (the free volumes L–N, P, Š) was consulted per word.
 **Parallels (for the index):** RC 25, 30, 39, 44, 76, 96, 112, 125, 145, 146, 148, 159, 181, 235, 236, 265, 268, 280, 11; PB 1, 7, 21, 31, 34, 78, 81, 120, 131, 137,
 155, 163, 179, 209, 214, 220. The strongest: RC 148 and 268 ↔ Lev 14:4–7; RC 265 ↔ Zech 5:8 (the lead lid); PB 137 ↔ Dan 2:32–33; PB 209 ↔ 2 Kgs 19:30;
 PB 155 ↔ Prov 27:22; PB 120 ↔ Ps 103:5.
+
+### Reviewer 1, RC, PB
+Written 2026-12-23. All 492 entries read whole against the transliteration, the manuscripts and rank 3 (Montuori, Görke, with the HPM introductions and footnotes on disk), for fidelity, brackets (also by script), consistency (lemma ↔ Hebrew by script) and Hebrew.
+The clean files are not rebuilt (no `build` in the brief): until then `verify` reports only "translation != annotated" for the changed lines.
+
+**RC: 17 `>` lines changed.**
+- *Brackets (stem restored; or a bracket inside a word):* 9 `[פנימה]` (and an invented `[…]` removed); 10, 15; 119 `[ושלוש] … [בהן]`; 120, 197 `[החוצה]`; 168 `[חנית]`; 188 `ואחד, [זוּוָלוּוַל],`; 231 `[ואם]`.
+- *Grammar:* **145** *uktūri* is neuter and cannot go with *ḫaršin* (common): the adverb, `לכם, לנצח, הם [מכינים] חלה וגם נסך.` (so HPM); **239** *gāpinan … 1-an* belong together: "one thread on each (branch)", `ואני תולה על כל (ענף) חוט אחד.`
+- *Nothing added:* 14 `(אותן)` (the tongues) → `(דבר מה)`: the line does not say what is hung; 177 `ואת` → `את`.
+- *Hebrew:* 49, 129 `נכנסים עוד` ("still entering") → `עוד פעם`; 255, 256 `לרגל` ("on the occasion of") → `לרגלי`.
+- *Notes:* 54, 55, 79, 235, 269 softened or corrected; the two introductions (the tongues are not said to hang on the fingers; the evil is buried, the birds are released).
+
+**PB: 9 `>` lines changed.**
+- **37** the crux reversed: `ואֵל הַסְּעָרָה, אבי, *שָׂם אליכם* רעה.` (*=šmaš* "to you"; HPM, and CHD P and Beckman in its footnote; and §§13–14 then ask the trees to give up the evil in their heart).
+- **131** *kardi=šši=ya* is dative-locative and the verb singular: `ותתכנס נפש המלך גם אל לבו!` (so HPM and Rieken).
+- 8 bracket (the second *ḫāniš* is restored too); 38 the dropped -*ma*; 71 `מי היושבים (שם)?` (agreement); 74 `יושבות (שם) כורעות` (*ḫālianteš ašanzi* is one act, and "sit" answers 71); 134 word order;
+  148 EGIR-*pa* `חזרו ודאגו`, 167 *namma* `ועוד:` (both had `שוב`, against `בחזרה` / `עוד` elsewhere).
+- *Notes:* 27, 221 (claims not in the lines), 48, 122, 170 (HPM's view of the speakers added), 102 (GAL also "cup"); parallels: Ps 21:5 moved from 21 to 25, 163 now Prov 9:1–2; the introduction lost its statement on CHD and §34 (no source on disk).
+
+**Cruxes, RC.** Confirmed: the speaker's masculine as a grammatical default (the text names no title; HPM's Old Woman is a guess, said in the note at 16); 22 "to"; 25 "one figurine"; 27, 48, 78, 119, 142 (with `?`), 143, 224 (one cup),
+237, 240, 262, 267, 269; 59, 184, 251 "sit". 1st, 2nd and 3rd persons checked at every verb: no other error. *ta*, *šu* rendered or, in an apodosis, left to the comma: consistent. **249 / 250**: HPM's clause 250 is empty, its two manuscript lines hang on
+249 in `edition.json`; the sentence is rightly translated at the end of 249, and the note and the introduction say so.
+**Cruxes, PB.** Changed: 37, 74 (order), 131. Confirmed: 40, 50, 51, 54, 55, 61, 65, 70, 79, 102, 111, 126, 132, 142, 143, 147, 180, 187, 203, 205, 210 (starred, `?` or in the note). Quotation marks confirmed; the speakers of 48–65 and 122–131 stay unnamed.
+
+**Tables and other texts.** *ḫaḫḫal-*: RC `זרד`, SG 1:16 `שיח` (accept as a split by sense, or harmonize). *karap-*: JS `בולע`, the Laws `יטרוף`. *ark-*: PB 36 `טיפס`, ZA 2.4 `עולה`. The fixed string of RC 145 (*uktūri* with a bread) and of PB 131 changed: see above.
+**Open.** The CHD references in the notes (PB 147, 180, 210; RC 240) could not be checked: no CHD volume is on disk.

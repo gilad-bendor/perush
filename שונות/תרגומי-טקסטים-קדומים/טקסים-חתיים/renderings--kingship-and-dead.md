@@ -125,7 +125,7 @@ Akk. *šāʾiltu*), the prayers' `מגידה` is a split for the lead; *karuili-
 
 ## K5. Merged from translator 4 (OA, QV; 2026-12-23; accepted; the formula tables: `5-…/project.md`, Proposals)
 **Rulings:** NU.SIG₅-*du* `יהיו לא טובים` (the wish is *for* the bad sign; not K1's `לא יהיו טובים`); *ta* `תָּה`; *ēpta* IGI-*wa*: the subject is Ammattalla; *zankilatar* `קנס` / *šarnikzel* `פיצוי`; *ariya-* `שאל באות`, SI×SÁ `נקבע באות`,
-ER / *wek-* `ביקש`; *karū* without *kinuna* "already" `כבר`; TUDITTUM `כבנה` (AZ, PD `סיכה`: a split for the lead); SISKUR `מנחה` in OA, QV (offerings), `טקס` in the prescribed rites.
+ER / *wek-* `ביקש`; *karū* without *kinuna* "already" `כבר`; TUDITTUM `כבנה` (AZ, PD `סיכה`: a split for the lead); SISKUR by sense: `מנחה` an offering (OA, QV, BT 9), `טקס` a prescribed rite.
 **Words:** *malai-* `אישר`; *dāliya-* `הותיר`; *punušš-* `שאל`; *watarnaḫḫ-* `ציווה`; *katta walḫ-* `מחץ מטה`; DUMU.MUNUS.GAL `הנסיכה הגדולה`; TAPPÛ `חבר`; UNŪTU `חפצים`; *išparza-*, *parš-* `נמלט`; ÉSAG `אסם`; *maškan* `תשורה`; *zaḫḫ-* `נאבק`; KARTAPPU `נוהג הסוסים`,
 KUŠ₇ `רַכָּב`; *mān* in a dream `כאילו`; KI.LÁ.BI ZI-*za daḫḫi* `את משקלו מן הנפש אקח`.
 
@@ -239,6 +239,7 @@ KUŠ₇ `רַכָּב`; *mān* in a dream `כאילו`; KI.LÁ.BI ZI-*za daḫ�
 | `(?<![֑-ׇא-ת])[ובלמכש]?(?:האח)(?![֑-ׇא-ת])` | `gunni\|ḫa[aš]š[iaā]` | the hearth `הָאָח` ("the brother") |
 | `(?<![֑-ׇא-ת])[ובלמכש]?(?:שם\|שמים)(?![֑-ׇא-ת])` | `\bd[aā]i\b\|tianzi\|tiyanzi\|\btēḫḫi\|da-a-i\b\|ti-an-zi` | *dai-* "put" `שָׂם` / `שָׂמִים` ("there", "heaven") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:כס)(?![֑-ׇא-ת])` | `dag\|ḫalmaš` | the Throne `הַכֵּס` |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:מחוץ\|מחוצה)(?![֑-ׇא-ת])` | `walḫ\|walaḫ\|\bgul-\|ra-iṣ` | *walḫ-* `מָחוּץ` / `מְחוּצָה` ("outside") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אט)(?![֑-ׇא-ת])` | `gidim` | the ghost `אִט` ("slowly") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אנא)(?![֑-ׇא-ת])` | `tuwattu` | `אָנָּא` |
 
