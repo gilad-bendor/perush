@@ -436,6 +436,24 @@ parallels table.
 | BR5 27,4 | ok | `יצרתי את כל הזוחלים` |
 | PI 150 | ok | `הם עֲרֵלִים` |
 | PI 149 | err | `הם עֲרֵלִים` |
+| LO3 C1,1 | ok | `אחות אחת, אין שנייה לה, יפה מכל אדם` |
+| LO3 C1,1 | err | `אחת היא רעייתי` |
+| LO3 C2,1 | err | `כלה לבי` |
+| LO1 5,6 | ok | `קול הסנונית מדבר, אומר: האירה הארץ` |
+| LO1 5,6 | err | `קול התור נשמע בארצנו` |
+| LO1 4,6 | ok | `משוח במור הטוב` |
+| LO1 4,7 | err | `ריח המור` |
+| LO3 G2,1 | ok | `מהר, כצבי הקופץ במדבר` |
+| HR1 A6,3 | ok | `הזמר בַּנֵּבֶל` |
+| HR1 A6,3 | err | `הזמר בנבל` |
+| HR1 B2 | err | `הבל הבלים, תחת השמש` |
+| AT1 G7 | ok | `כמה רבים הם הדברים שאתה עושה; נסתרים הם מן הפנים, הוֹ האל` |
+| AT1 G7 | err | `מה רבו מעשיך` |
+| AT1 G8 | ok | `היחיד, אין אחר חוץ ממנו` |
+| AT1 G8 | err | `היחיד, אין עוד מלבדו` |
+| AT1 G4 | err | `כל כפיר יוצא ממעונתו` |
+| CB1 9,10 | err | `מה שלו אתה, אמן` |
+| CB2 v2,6 | err | `הסופרים אשר ניבאו את הבאות` |
 
 ## 10. Changes and proposals merged (by run and translator)
 
@@ -1627,3 +1645,69 @@ epithets never: the root ארר (`אָרוּר`), `גָּחוֹן`, `בָּרִ�
   ḥm-nṯr `כוהן` (NU2 1.13); nḫn `תינוק` (IP 16,1; PI 55, 86; BR1 13,1; BR3 20,33), sfy `פעוט` (BR3 18,14); sḫm-jb `נועז־לב` (IP 11,13); ḫnti̯ "sail south" `הפליג דרומה`
   (SI B94, B271; NU3 72.11; NU9 145.12, 137A.38; PI 3, 154; KH 3,9, 9,3; LR2 29.21; `העפיל` no longer); Km.t `כֵּמֶת`, always vocalized (SI B165, B178, B188; PE R1.7).
   **Kept by sense:** sꜣw `ניפץ` (transitive) / `נשבר`, `שבור`; ḫꜣꜥ nnw n `הטיל רפיון ב־`; nn.wt `רפיון` (another lemma); mḏꜣ.t `מגילה` / `ספר`; Letopolis `חֶם` / `סֶחֶם`, by the written form.
+
+## 17. The love songs, the harpers' songs, papyrus Chester Beatty IV, the Aten hymns (Round 12 run 4, 2026-12-23; fixed by the coordinator before the first line)
+
+The plan row: `../translation-program.md`, Round 12 run 4 (EG5); the survey entries egypt-11, egypt-12, egypt-14, egypt-13. Four projects, nine KEYs, 739 base lines
+(≈ 12,400 words with the suffixes), all from AED-TEI (TLA 2018, CC BY-SA 4.0). §3–§16 bind, **§15.6.8 and §16.7.15 (the last two harmonizations) above all**. The tables are
+drafts, to be checked at the first occurrence (a translator may revise a row with a reason, in its Proposals); a brief says "look for", never "translate as".
+
+### 17.1 The texts (KEYs), the labels, and what was left out
+| KEY | Project | Text (TLA) | Lines | Labels |
+|---|---|---|---|---|
+| LO1 | `24-שירי-האהבה/` | pHarris 500 (pBM EA 10060) recto: songs 1–19, three collections | 76 | the papyrus's page,line `1,1`–`8,3` (`4,1b`: the second collection's title, on the line where the first ends) |
+| LO2 | | the Cairo vase (oCairo CG 25218 + oDeM 1266), songs 20–21 (the old numbers 20–27); pTurin Cat. 1966, songs 28–30 (the speaking trees) | 29 + 30 | `K1`–`K28` (`K18b`: group B begins); `T1,1`–`T2,15` |
+| LO3 | | pChester Beatty I: verso C (songs 31–37), verso G (38–40), recto 16,9–17,13 (41–47, "Nakhtsobek's"); four ostraca | 71 + 31 | `C1,1`…, `G1,1`…, `N16,9`…; `OB` (oBorchardt 1; `v` verso), `OG` (oGardiner 304), `OL` (oLeipzig 6), `ON` (oNash 12) |
+| HR1 | `25-שירי-הנוגנים-בנבל/` | the Antef song (pHarris 500, 6,2–7,3); Neferhotep's three songs (TT 50); Paser (TT 106); Inherkhau (TT 359) | 115 | the literature's text letter + the line: `A6,2`, `B1`, `G1`, `J1`, `C1`, `D1` |
+| HR2 | | the other tomb songs: Nefersekheru (`S`), Thotemhab TT 194 (`F`), Tjanefer TT 158 (`H`), Panniut TT 331 (`I`), Piay TT 263 (`K`), Amenemhet TT 163 (`L`) | 89 | `S1` … |
+| CB1 | `26-פפירוס-צסטר-ביטי-4/` | pChester Beatty IV (pBM EA 10684) recto: the hymns to Amun-Re, columns 6–11 | 81 | `6,1`–`11,15` |
+| CB2 | | verso 1,1–7,2: the scribe's teaching, with the praise of the ancient writers (`v2,5`–`v3,11`) | 84 | `v1,1`–`v7,2` (a line shared by two sections: `b`) |
+| AT1 | `27-הימנוני-האטון/` | the Great Hymn (tomb of Ay, `G`); the Short Hymn (tomb of Apy, `S`) | 23 | columns `G1`–`G13`, `S1`–`S10` |
+| AT2 | | the hymns and prayers of the other walls: Ahmes `H`; Parennefer `P`; Meryra `M`, `N`, `O`; Ay `A` (east wall), `D` (doorjamb), `E` (ceiling); Ramose `R`; Apy `Y` | 110 | columns |
+
+**The rule of the selection, measured by script** (a word counts as lost when at least half of it is restored, and a gap as one lost word): a text, or a column of a papyrus, is taken with at least
+30 readable words (100 on the Amarna walls, where titles and royal names fill the short ones), at most 17 % of its words lost, and at most 10 open gaps in 100 words. **Left out, with the share lost:**
+the love songs pHarris 500 19A–B (31.6 %), the loose scraps of pTurin 1966, oDeM 1078 (23 %), 1079 (36 %), oGardiner 339 (22 %), 1635, 1636, 1646–1653, 1716, 1733, oCairo 25761 (26 %), oGardiner 186, oMichaelides 55, 86, oPrague 3827, oTurin 57367, pDeM 43, pAnastasi II verso (14 words);
+the harpers Djehutimes TT 32 (26 %: the most substantial loss), Tjanefer song 1 (44 %), TT 355, two private pieces, Raia, Samut and Sul (too short); pChester Beatty IV recto columns 1–5 (22–47 %) and 12 (22 %: only the inner half of each line is left), the verso list 7,3–10,15 (35 %);
+the Amarna hymns of Huya (27 %), Meryra's second prayer (26 %), TA tomb Bouriant (31 %). **Another genre, though numbered among the love songs:** oDeM 1038 (a hymn, 19 %), oDeM 1040 (a model letter), oHermitage 1125 (a hymn to a king), Louvre C 100 (the praise of a princess, 22 %).
+**Not in AED:** the hymns of Tutu, May and Suty at Amarna. **Other copies of a text taken** (`data KEY --wit`, for the apparatus): the Antef song in Paatenemheb's tomb; text F in TT 364 and TT 23; text H in TT 373, 178, 159; the Short Hymn in Meryra's tomb and four times in Mahu's.
+
+### 17.2 Names (★ = always vocalized; §3, §11.2–§16.2 hold)
+- **The songs:** Mḥy `מֶחִי` ★ (a man the girls admire: a prince? a god? unknown); Nbw.t "the Golden One" `הזהובה` (Hathor: BR3); Nb.t-p.t `גבירת־השמים`? – Jer 7:18, 44:17 `מְלֶכֶת הַשָּׁמַיִם` is only the apparatus's; Nfr-tm `נֶפֶרְתֵּם`; Jꜣd.t `יָאדֶת`; the Memphite Ptah `פְּתָח` ★, Sḫm.t `סֶחְמֶת`; Pꜣ-Rꜥ `פָּרַא` ★ (LR);
+  Ḫꜣrw `חָארוּ` (Syria: AN), Kš `כּוּשׁ`, Pwn.t `פּוּנְט`, Jsy `אִיסִי` ★ (Cyprus?); Nḫt-Sbk `נַחְט־סוֹבֶּךְ`; Sb.t `סֹפְּדֶת`-star only if the TLA has Spd.t (C1,1 `Sbꜣ,t` "the star").
+- **The harpers:** Antef (Jni̯-tw=f) `אִנְתֶּף`; Imhotep `אִימְחוֹתֶפּ`; Hardjedef `חוֹרְגֶ׳דֶף` (§11.2); Neferhotep `נֶפֶר־חֹתֶפּ`; Paser `פָּסֶר`; Inherkhau `אִנְחֶרְחַעוּי`; Nefersekheru `נֶפֶר־סֶחֶרוּ`; Thotemhab `גְּ׳חוּתִימְחֶבּ`; Tjanefer `צָ׳אנֶפֶר`; Panniut `פָּנִיוּת`; Piay `פִּיאַי`; Amenemhet `אֲמֶנֶמְחַת`; Mꜣnw `מָאנוּ`; Wnn-nfr `וֶנֶּפֶר`.
+- **The writers (CB2 v3,5–v3,7, v6,9–v7,2):** Hardjedef, Imhotep, Neferti `נֶפֶרְתִּי`, Khety `חֶתִי`, Ptahemdjehuti `פְּתָח־אֶם־גְּ׳חוּתִי`, Khakheperreseneb `חַע־חֶפֶּר־רַא־סֶנֶבּ`, Ptahhotep `פְּתָח־חֹתֶפּ` ★, Kaires `כָּאִירֶס`; king Sehetepibre `סְחֶתֶפּ־אִיבּ־רַא`. Mersekhmet, the painter of CB1 7,2 `מֶרְסֶחְמֶת`.
+- **Amarna:** the Aten `אָטוֹן` ★, never `אתון` ("she-ass"), with the article where the Egyptian has pꜣ (`הָאָטוֹן החי`); Akhenaten Ꜣḫ-n-Jtn `אַחֶנְאָטוֹן` (first occurrence: the usual Hebrew form is אחנתון); Nefertiti: Nfr-nfr.w-Jtn Nfr.t-jy.tj `נֶפֶר־נֶפֶרוּ־אָטוֹן נֶפֶרְטִיטִי`; the throne name `נֶפֶר־חֶפֶּרוּ־רַא וַע־אֶן־רַא`, and Wꜥ-n-Rꜥ alone `וַע־אֶן־רַא`
+  (first occurrence: "the only one of Re"); Akhetaten `אַחֶת־אָטוֹן` ("the Horizon of the Aten", Tell el-Amarna); Pr-Jtn `בית־אָטוֹן`; the Benben house `בית־הַבֶּנְבֶּן`; Ay `אָיִי` ★ ("islands of", "woe"); Tiy his wife `תִּיי` ★; Apy `אִפִּי` ★; Ahmes `אָחְמֶס`; Parennefer `פָּרֶנְנֶפֶר`; Meryra `מֶרִירַא`; Ramose `רַעְמֶס`? (LR3 has Ramesses `רַעְמְסֵס`: the translator fixes); Nebmaatra `נֶבּ־מָאעַת־רַא`.
+
+### 17.3 Key terms
+- **Love:** sn / sn.t `אָח` / `אָחוֹת` ("brother", "sister": the lovers' names for each other, not kinship: a note at the first occurrence, and the same words for real siblings); mrw.t `אַהֲבָה`, mri̯ `אָהַב`, mry / mry.t (a noun, "the beloved") `אָהוּב` / `אֲהוּבָה`, mr.y.w "the lovers" by sense; nfr of persons and limbs `יָפֶה` / `יוֹפִי`, of the rest `טוֹב` (the recorded split); sn "kiss" `נָשַׁק` (the homograph
+  of sn "brother": the songs play on it), ḥpt `חיבק`, qnj `חֵיק` / `חיבק`, ẖnm "smell; join" by lemma; mḥr `חָלָה` / `חולה`, ḫꜣy.t `מַחֲלָה`; ḫnms.t `רֵעָה`? (vocalized); nb.t / ḥnw.t "mistress" `אדונה` / `גברת`; tꜣ-n.t-… by sense.
+- **The garden, the river, the birds:** rrm.t "mandrake (fruit)" `דּוּדָאִים` (Song 7:14, Gen 30:14 [equivalent]); zšn / sšn `שׁוֹשָׁן` [cognate: loanword]; nḥm.t / nḥb.t "lotus bud" `ניצן` (UN6 nḫb) ; prḫ `פֶּרַח` [cognate? the TLA says: a Semitic loanword]; nh.t `שִׁקְמָה` (NU5); ꜥ.t-n.t-ḫt "the room of trees" `חדר־העצים`? (T; `פַּרְדֵּס` and `גַּן נָעוּל` are the Song's); kꜣm "gardener"
+  `גנן`; šꜣ "meadow, marsh" `ביצה` / `אחו` only ꜣḫ's; mn.t "swallow" `סנונית` (NU4; `קוֹל הַתּוֹר` only in the apparatus); gb "goose" by the corpus; pḫꜣ "bird-trap" `מלכודת`; msḥ `תִּמְסָח`; gꜣḥs "gazelle" `צְבִי`; ssm.t `סוס`; ṯꜣ / wnš "jackal, wolf" `תַּן` (AM); mẖn.t `מעבורת`; ꜥntjw `מוֹר` (BR1), snṯr `קטורת`, qmj "gum, resin" by the corpus, bꜣq `שמן־מורינגה`? (SI `עצי־השמן`).
+- **ḥs / ḥsj "sing", ḥs.t "song", ḥs.w "singer":** `שִׁיר` (`שָׁר`, `זַמָּר`: LR1; the title ḥꜣ.t-ꜥ m ḥs.wt n.t sḫmḫ-jb `ראשית שירי שעשוע הלב`, one string in its copies; sḫmḫ-jb "entertainment"); ḏd.n pꜣ ḥs `אמר הזמר`; **bn.t "harp" `נֵבֶל` ★** (always vocalized: "scoundrel"; the older lines had `כינור`, which in Modern Hebrew is the violin: §17.7), the Leiden sage's ḏꜣḏꜣ.t `כינור`.
+- **Death and the good day:** jri̯ hrw nfr `עֲשֵׂה יום טוב` (hrw nfr `יום טוב`: TB, WE); **šms jb `הלך אחר הלב` (`לֵךְ אחר לבך`: PH, MR; Qoh 11:9, Num 15:39 in the apparatus)**; ẖ.t "generation" `דור` (AN `דורות`); ḏꜣm "the young men" `נוער` (MR) / "generation" by sense; mnj "moor = die" `עגן` / `עגינה` (SI, TB), hrw n mnj `יום העגינה`; ẖr.t-nṯr `חלקת־האל`; mr / mꜥḥꜥ.t / js / ḥr.t the tomb words by the corpus's Hebrew, one each;
+  zbi̯ "pass away" by the corpus (UN `הלך`, NU `גווע`: the first translator settles it by sense); wrḏ-jb `עייף־הלב`; sḏm.n=j `שמעתי`; nn-wn `אין`; ꜥn "again" `שוב`; sꜥḥ `אציל` / "mummy" by the corpus; jy ꜥn `שב`.
+- **The writers (CB2):** rḫ.w-(jḫ.t) `יודעי־דבר` (PH); zẖꜣ.w "writings" `כתבים`, zẖꜣ.w "scribe" `סוֹפֵר`; šfd `ספר`, sbꜣ.yt `מוּסָר`; rn `שם`; sr "foretell" `הגיד מראש` (NF: never the root נבא); ḥm-kꜣ `משרת־הכָּא`; pr.w / ḥw.wt / mr.w the monuments one Hebrew each; ẖr.j-ḥꜣb.t `כוהן־קורא`; msḏr, jwꜥ `יורש`; wḏ "stela" `אסטלה` / `אבן־גבול` (AM) by sense; sšsꜣ "skilled" `בקי` (AM).
+- **Amun and the Aten:** jtn `אָטוֹן` (as a name and as "the disk": NU, UN); wbn `זרח`, ḫꜥi̯ `הופיע`, psḏ `זהר`, ḥtp "set" `נח` (corpus; `שקע` is a paraphrase), sḥḏ `האיר`, stw.t `קרני־אור`, mꜣw.t `אלומות`, šw "light" `אור` in the Aten's name (AM 13.3) / `שמש`; nfr.w "beauty, perfection" of the sun `יופי`; ꜣḫ.t `אופק`; qmꜣ `יצר` (`ברא` never), jri̯ `עשה`, msi̯ `ילד`, sḫpr `הִוָּה` (creation), sꜥnḫ `החיה`; ḥꜥpj "the flood" `חַעְפִּי`, jtrw `יאור`;
+  wꜥ / wꜥ.tj `אחד` / `יחיד`, wꜥi̯.tj `לבדך`; **nn ky ḥr-ḫw=f `אין אחר חוץ ממנו`** (`אֵין עוֹד`, `מִלְבַדּוֹ`, `זוּלָתִי` are Deut 4:35's and Isa 45:5's: never in a line); ḥr-nb `כולם` / `כל פנים` as the corpus; tjw "yes" `הֵן` (CB1's refrain; `אָמֵן` never); mnj.w "herdsman" `רועה`; jꜣ.w n=k `הלל לך` (AM, UN); rḏi̯.t jꜣ.w `נתינת הלל`; tr.w "seasons" `מועדים`? / `עונות` (KH, HK).
+
+### 17.4 Formulas (fixed; the first copy fixes the rest, then byte for byte)
+- **The royal protocol of the Amarna walls** (never varied; commas as here): the Aten's later name (Rꜥw-Ḥr,w-ꜣḫ,tj-ḥꜥi̯-m-ꜣḫ,t M-rn≡f-m-šw-n,tj-m-Jtn) `רַא־חַרְאַחְתִּי, העולז באופק, בשמו "האור אשר באָטוֹן",`; the other one (Rꜥw-ḥqꜣ-ꜣḫ,tj-ḥꜥi̯-m-ꜣḫ,t M-rn≡f-m-Rꜥw-jtj-jy-m-Jtn) `רַא, שליט האופק, העולז באופק, בשמו "רַא האב, הבא כאָטוֹן",`
+  (which of the two is earlier: say it only from Davies or the line); ḏi̯ ꜥnḫ ḏ,t nḥḥ `נתון חיים לעד ולנצח`; nsw-bjt `מלך־הדרום־והצפון`; ꜥnḫ-m-Mꜣꜥ,t `החי על האמת` (NU8 96.9); nb-tꜣ.du `אדון שתי הארצות`; zꜣ-Rꜥw `בן־רַא`; nb-ḫꜥ.pl `אדון הכתרים` (LR3 61.3); ꜥꜣ-m-ꜥḥꜥ,w≡f `הגדול בימי חייו`; ḥm,t-nzw-wr,t `אשת־המלך הגדולה`; mri̯.t =f `אהובתו`; nb,t-tꜣ.du `גבירת שתי הארצות`; ꜥnḫ.t `החיה`; wḥm-ꜥnḫ `השב־לחיות`;
+  nṯr-nfr `האל הטוב`; ḥz,y-n-nṯr-nfr `משובח האל הטוב`; ṯꜣ,y-ḫw-ḥr-wnm,j-nzw `נושא־המניפה לימין המלך`; jt(j)-nṯr `אבי־האל`; zẖꜣ,w-nzw-mꜣꜥ-mri̯≡f `סופר־המלך האמיתי, אהובו`; n kꜣ n X `לכָּא של X`; mꜣꜥ-ḫrw `אמיתי־הקול`; ḥꜣb-sd `חג־סֶד`.
+- grḥ (the scribe's stop between songs, TLA "Pause"): `הפסקה.` – a rubric, not a part of the song: one note, then always the same word; ḥw.t mḥ-N.t `הבית ה־N` (§6.1; LO3 C: the stanzas are "houses"); ḥꜣ~n~rʾ n=j `הלוואי ואהיה…` / `הלוואי` (corpus); the refrain nfr.wj wbn=k Rꜥ `מה יפה זריחתך, רַא` (CB1 11,8–12) and the hru̯.wj tjw litany (CB1 9,9–10,13): fix them at the first copy.
+- The harpers' opening `ḏd.n pꜣ ḥs(.w) m bn.t n.tj m tꜣ mꜥḥꜥ.t n Wsjr X mꜣꜥ-ḫrw` `אמר הזמר בַּנֵּבֶל, אשר בקבר של אוֹסִירִיס X אמיתי־הקול`.
+
+### 17.5 Reserved and gated (added; `LOVE`, `HARP`, `ATEN`, `RUN12` in `egypt_tools.py`)
+The gates of the tales (§11.4) and of the Instructions (§14.4) apply to every key of the run. New:
+- **The Song of Songs' own words, never in a line:** `דּוֹד` in every form, `רַעְיָה`, `אֲחוֹתִי כַלָּה`, `תּוֹר`, `כֶּרֶם`, `סְמָדַר`, `נֵרְדְּ`, `קִנָּמוֹן`, `כַּרְכֹּם`, `נֹפֶת`, `חוֹלַת אַהֲבָה`, `הִשְׁבַּעְתִּי`, `מְלֶכֶת הַשָּׁמַיִם`. **Only for their Egyptian counterpart:** `דּוּדָאִים` rrm.t, `שׁוֹשָׁן` zšn, `צְבִי` gꜣḥs, `מוֹר` ꜥntjw, `גַּן` / `גַּנָּן` kꜣm (and a garden word), `יוֹנָה` mnw.t, `תַּפּוּחַ` dpḥ, `לְבָנוֹן` rmnn, `שִׁיר` ḥs / šmꜥ. `כלה` ("bride" / "ended", tm) always vocalized in a love song.
+- **Psalm 104's and the one God's words, never in an Aten or Amun line:** `מָה רַבּוּ`, `מַעֲשֶׂיךָ`, `כְּפִיר`, `לִוְיָתָן`, `בָּרְכִי`, `הַלְלוּיָהּ`, `אָמֵן`, `אֵין עוֹד`, `מִלְבַד־`, `מִבַּלְעֲדֵי`, `זוּלַת־`, `קָדוֹשׁ` (only ḏsr); the English "manifold", "sole God", "beside whom there is none" are the literature's.
+- **Qohelet's, never in a harper's or a writer's line:** `הֶבֶל`, `תַּחַת הַשֶּׁמֶשׁ`, `עָמָל`, `יִתְרוֹן`, `רְעוּת רוּחַ`, `אֵיכָה`. **Traps:** `נבל` (bn.t), `שר` (ḥs "sings" / sr "official"), `אתון`.
+- **Look for** (motifs; nothing is a source unless the line and a named scholar say so): the "one, without her second" (C1,1) ↔ Song 6:9; the descriptions of the body ↔ Song 4, 5, 7; "his left arm / my head" ↔ Song 2:6; the door and the bolt ↔ Song 5:2–6; the lover at the sick-bed ↔ 2 Sam 13; the crocodile and the river ↔ Song 8:7; the speaking trees ↔ Judg 9; the harpers ↔ Qoh 3:12–13, 5:17, 9:7–9, 11:9, Job 7:9, Isa 22:13; the writers ↔ Qoh 1:11, 2:16, 12:12, Job 19:23, Prov 10:7;
+  the shepherd ↔ Ps 23, 80:2, 121; the Great Hymn ↔ Ps 104 **verse by verse, with what is absent on each side** (the lions 104:20–22, the ships 104:26, "how many" 104:24, the breath 104:29–30; the chick in the egg, the peoples' tongues and the two floods have no verse there), Gen 11, Deut 4:35, Isa 45:5–7.
+
+### 17.6 Proposals merged (filled by the coordinator after each translator)
+
+### 17.7 bn.t "harp"
+bn.t (the harp) = `נֵבֶל` ★ in the whole corpus from this run on: the harpers' songs are known in Hebrew by it, and `כינור` is the violin to a Modern Hebrew ear. The three older lines had `כינור` for bn.t, and one of them `נֶבֶל` for ḏꜣḏꜣ.t: exchanged (NH 14,2, IP 7,13, PI 134). Ps 33:2, 57:9 pair the two words; no contact.
