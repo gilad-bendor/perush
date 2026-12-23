@@ -1088,5 +1088,64 @@ All 310 pādas compared with the Sanskrit and the Zurich morphology; by script: 
 
 **For the coordinator:** (1) formulas for §8: the four strings above. (2) 5.81.1 is a copy of SVU 2.4, and so it has two words that are not the Rigveda's: *br̥hatáḥ* `הגדול` (the lemma is `רם`) and *vayunāvíd* `יודע הדרכים` (*vayúna* is `מנהג`). If they are aligned, both files must change together.
 
+## Consistency pass (Round 11 run 1)
+One Hebrew per lemma across Books 7, 2, 3, 4 and 5 (★), on the model of Book 4's pass. **Compared, by scratch scripts that import `vedic_tools` once:** every word of
+the five books (12,348 pādas; the Zurich lemma with its homonym number tied to its word note – all of Book 5's words, all but 29 of the older books'), its Hebrew reduced to stems:
+(1) lemma → Hebrew by part and by book (357 lemmas in a loose pass, then every Book-5 rendering shared by less than a third of the older occurrences), (2) Hebrew → lemmas (the words new
+in Book 5 against all, and against each other across the three translators), (3) spelling, hyphens and vocalized names, (4) every pāda of Book 5 against every pāda of the five books that shares
+its words. The candidates were read by eye with the Sanskrit; most were inflection, preverbs or recorded splits. Then the built `translation.rtl.md` was read once from beginning to end.
+The three translators agree closely: the drift was in vocalization, a few particles and verbs, and the gender of the sun. **81 `>` lines changed in Book 5** (9 in wording, 21 in spelling, 51 only
+vocalized), **56 in the older books** (Book 7: 23, Book 2: 9, Book 3: 5, Book 4: 19), each with its פירוק and the notes that quote it. `verify RV5 --strict` and `verify RV7 RV2 RV3 RV4`: 0 problems
+(the listed repeated-line differences are the known ones); `check_bible_quotes.py` on every changed file: 0. Where this section differs from the sections above, it replaces them.
+
+**The ruling on *kīrí* / *kīrín*: `דל`; only 5.52.12b `מזמר`.** Geldner ("der Arme", "mit dem bloßen Herzen"), Monier-Williams' supplement ("humble, poor", with 5.52.12 as the one exception) and
+Jamison ("the contexts, esp. the fact that it is regularly followed by cid ‘even’ and often refers to a person receiving divine aid despite his condition, favor the latter", on 5.52.12) against Grassmann's
+"Sänger" (and EWA). At 5.52.12b she grants that "weak, poor" "fits our context less well": the Maruts are rich and chant in the pāda before. The alternative stands in one note at each line; the full note is at 7.21.8a.
+
+| Line | Before | After | Why |
+|---|---|---|---|
+| 7.21.8a | `אף הדל (?)` | `אף הדל` | *kīrí* |
+| 7.97.10c = 7.98.7c | `אף למזמר` | `אף לדל` | *kīrí*; 7.97's intro too |
+| 7.100.4c | `יציבים הם מזמריו, האנשים` | `יציבים הם אנשיו הדלים` | *kīráyo jánāsaḥ* |
+| 2.12.6b | `הנזקק, המזמר` | `הנזקק, הדל` | *kīrí* |
+| 5.4.10a; 5.40.8b | `בלב מזמר`; `בקידה מזמרת` | `בלב דל`; `בקידה דלה` | *kīríṇā*: Geldner "bloß" in both |
+| 5.77.4d | `יגבר נא … על` | `יעבור נא … על` | *tuturyāt* is `יעבור נא` in 5.15.3c; `גבר` is √*sah*'s |
+| 5.79.5a | `כי גם כאשר` | `כי אף כאשר` | *cid* `אף` (4.12.4a the same *yác cid dhí te*); `גם` is *utá*'s and *ca*'s |
+| 5.87.2b | `קדימה, בידיעה, מדברים` | `בידיעה מכריזים` | *prá* √*brū* `הכריז` (5.29.13d, 5.42.6b, 2.42.1a, 3.54.10a, 4.42.7b); `דיבר` is √*vad*'s |
+| 5.40.6c, 7a, 9c; 5.27.6d | `החבויה`, `הזאת`, `אותה`; `שאינה מזדקנת` | `החבוי`, `הזה`, `אותו`; `שאינו מזדקן` | the sun is masculine (*sū́rya*) as in 5.45, 5.63 (§11.64); title, headings, notes and intro of 5.40, the head too |
+| 7.31.8b | `המתלווה` | `הנוסעת־יחד` | *sayā́van* (5.35.7c) |
+| 7.98.4c | `נגד הגדודים (החוסמים)` | `נגד הפלוגות` | *vŕ̥taḥ*, plural |
+| 7.58.6a; 4.32.10a | `נאמר`; `נאמר לך – קדימה – את הגבורות` | `הוכרז`; `נכריז את הגבורות שלך` | *prá* √*vac* |
+| 2.12.8c; 2.23.3b | `שעלו על מרכבה`; `אתה עולה על` | `העומדים על מרכבה`; `אתה עומד על` | *ā́* √*sthā* + *rátham*, the construction of 3.44.1d; 2.23's intro too. 3.61.6b (*ródasī … asthāt*) is another construction: kept |
+| 4.3.13d | `אל נא ניזון מכשרון` | `אַל נשלם על כשרון` | *mā́ … bhujema*, as 5.70.4b, 7.52.2c, 7.88.6c (Grassmann, "büssen", all four) |
+| 4.33.10d; 4.19.7a; 4.41.4b | `כמבקשים שלום`; `מעיינות`; `עזים` | `כמבקשי־מנוחה`; `מבועים`; `(אתם) העזים` | √*kṣemay*; *nabhanū́*; the vocative |
+| 40 lines of Books 7, 2, 3, 4 | `עצמה` in every form | `עוצמה`, plene | *śávas*, *śavasín*, *śavasāná*, *abhíṣṭiśavas*; never the pronoun |
+
+**Mechanical, Book 5.** *Imperatives that read as a past or as another word, vocalized:* `הָבֵא` (18 lines: "the next one"; the refrain F18 in all ten copies), `הַעֲבֵר`, `הָאֵר`, `הַבְרַח`, `נִסְכוּ`, `מַלְּאוּ`,
+`הַעֲנֵק`, `עֲשֵׂה` (5.18.5d, 28.3c), `זְבַח`, `הַעֲמִידוּ` (5.22.2b = 26.7c), `הוֹשֵׁט`, `הַחֲזִיקוּ`, `פָּאֲרוּ`, `בַּחֲרוּ`, `זְכֵה`, `סַחֲטוּ, בַּשְּׁלוּ`, `הָסֵר`. *Traps:* the prohibitive `אַל` (7 lines of parts 4–6; parts 7–10 had it), `לַחָסוּת`
+(5.17.5c; 2.34.14c), `שַׁחַר` (5.1.1b, 3.8a, 45.1b). *Names:* `וְוַרוּנָה` (3 lines; `וַורוּנָה` was wrong), `הַוַּסוּ`. *Spelling:* `הכל` (the usual form of the older books), `בן התמותה` without a maqaf, `מאיתנו`,
+`יום יום`, `נאמן הסדר`, `נשק־הקטל`, `שאינן־נכשלות` (*asrídh*; `שאינו נכשל` is *ámr̥dhra*'s).
+
+**Names, intros, head.** The names written by hand agree inside Book 5 and with Books 7, 2, 3, 4, vowels included; no other name changed. Titles are in one style. Intros: gods' words and names vocalized
+throughout (`הָאֵל`, `הָאֵלִים`, `האַנְגִּירַס`, `הרַקְשָׁסִים`); 5.4 (a promise told as a fact), 5.30 (`אל המשכן`), 5.51 ("in every line": it is 17 times), 5.56 (the lines say "with the Maruts", not that she travels), the head
+(the sun is "pierced", not "struck").
+
+**Splits kept:** √*tur* `עבר על` / *prá* √*tūrv* `גבר קדימה` (5.65.4c); *smát* `וגם` with a person beside it / `יחד` with *daṃsánā* (5.87.8d); √*mā* 2 `געה` of cows / `המה` of heaven (5.59.8a); √*aj* `נהג` / `גירש`; √*ji* `ניצח` / `זכה ב־`;
+*pū́rva*, *padá*, √*sthā*, √*i*, √*dhā* and √*muc* by preverb; and those of §11.57–§11.66.
+**Collisions kept:** *ákūpāra* `שאין לו גבול (?)` / *vícarṣaṇi* `שאין לו גבול` (both "boundless"; a hapax with its mark); `דל` *kīrí* / *phalgvà* (4.5.14a, of speech), beside `דלות` *ámati*; √*ūh* / √*tuj* `דחק`; *cákṣaṇa* / *amáti* `מראה`; one-root
+pairs (*śubhrí* / *śubhrá*, *devátāt* / *devátāti*); the older ones (√*van* / √*san* `זכה`).
+**Near-repeated pādas:** the pairs with less shared Hebrew than shared Sanskrit (176) read: the difference is in the source, but for the first two proposals below.
+
+**Proposals for the older books (not in this pass's list, so not changed):**
+- 3.14.5a, 3.32.2b, 3.35.1d *rarimā́* `העננו` → `הענקנו` (5.43.3d): a slip, not a Hebrew word in this sense.
+- 4.53.2b *práti muñcate kavíḥ* `לובש` → `עוטה` (5.81.2a the same words; 2.17.2d, 7.59.8c, 5.55.6b); `לבש` is √*vas* 2's.
+- *bráhmaṇas páti* `אדון הנוסח` in 7.41.1c, 7.44.1c, 7.97.3b, 9a → `בְּרַהְמַנַסְפַּתִי` (§3.1, §5.6; 5.46.3c).
+- 2.28.9b *mā́ … bhojam* `אֶזּוֹן`: Grassmann has it under "büssen" too ("pay for"), with the four lines above.
+- The prohibitive *mā́* is a bare `אל` in 53 lines of Books 7, 2, 3, 4 → `אַל`. The sun is feminine in 2.24.9d, 4.25.4b, 7.104.24d.
+- For `renderings.md`: *kīrí* (§11.57), *śávas* `עוצמה` (§5.5 has `עָצְמָה`), F18 written `הָבֵא`, *prá* √*brū* / √*vac* `הכריז`.
+
+**Not checked:** fidelity line by line (the ten reviews did it); the rank-3 translations and Jamison beyond *kīrí* and the lines changed; the notes of the annotated files, except where they quote a changed line;
+Books 7, 2, 3, 4 beyond the listed items; the parallels index (generated later).
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)
