@@ -58,6 +58,7 @@ Part 5 (reviewer 1): a verb supplied although the line before governs both objec
 Part 6 (reviewer 2, a fresh reader: 39 lines): a vocative after a noun is heard as its epithet; a genitive or particle (*te*, *ná*, *yád*, *ápi*) attached to the wrong word; objects without `את`; bare words with a second reading (`בעז` "in a goat", `לגדול`, `התקפים`); a heading that cuts across a tercet; an intro that tells a wish as a fact.
 Part 7 (reviewer 2): a title that says more than the lines; a lost case or small word (*hí*); a second Hebrew where `lexmap` has one (*purūtáma*); a fixed word that says something else in its new line; a note that gives Jamison a view the commentary does not hold.
 Part 8 (reviewer 2): a phrase or lemma already in `lexmap` rendered anew; an epithet or a relative clause landing on the wrong noun; a supplied word where the text has its own.
+Part 9 (reviewer 2): imperatives without niqqud heard as a past; a vocative or a nominative next to the wrong noun; a judgement of tone told as a fact.
 
 ### For the consistency pass (the coordinator's list)
 - `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
@@ -66,6 +67,7 @@ Part 8 (reviewer 2): a phrase or lemma already in `lexmap` rendered anew; an epi
 - *dāmán* `נתינה` / "giver" (6.44.2b); *ardhá* `לחצי` (6.44.18d, 2.30.5d) / `צד` (4.32.1b, 6.27.5d); `תְּקָפִים` vocalized in 3.3.5c, 3.26.4a, 3.31.13d, 4.19.4b. **Parts 1–5 (reviewer 1 alone) get a second reading by a fresh agent, above all for the slips of part 6's list.**
 - *prámati* `דאגה` (7.29.4d, 2.29.2a, 4.16.18c), heard as "worry"; *dādhāra* `החזיק` (6.44.24d, 6.47.4d) past, or present as in 3.59.1b.
 - 2.40.5c `עזרו` without niqqud (6.52.16a has `עִזְרוּ`); 2.41.6b *dā́nunas pátī* `אדוני המתן` against `נטף` in Books 5 and 6.
+- 3.42.6c, 6.53.9c `את חסד… אנו מתחננים` (hard Hebrew: both or neither); `ניזוק` / `אינזק` (10.18.13b) / `ינזק` (7.20.6a); `הַמַּלְמַד` vocalized in 4.57.4d?
 
 <!-- The translators insert their sections here, above "## Parallels index". -->
 
@@ -977,9 +979,10 @@ Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griff
 ### Decisions
 | Where | Hebrew | Why / rejected |
 |---|---|---|
-| **6.53.5–7c** (refrain) | `ואז הַכְנֵעַ אותו לנו!` | first copy; *īm* "him" = the Paṇi (`הַפַּנִי` is a singular form in Hebrew); Griffith adds "our will" |
+| **6.53.5–7c** (refrain) | `ואז הַכְנֵעַ אותו לנו!` | first copy, confirmed (review); *īm* "him" = the Paṇi (`הַפַּנִי` is a singular form in Hebrew); Griffith adds "our will" |
 | 6.53.5a *paṇīnā́m* | `סביב פַּלַּח לַפַּנִי` | the genitive as a possessive dative, since the hearts come in 5b; `לַפַּנִי` always vocalized (bare: "before"); `מסביב ל־` would read "around the Paṇi" |
 | **6.53.7a = 8d** *kikirā́ kr̥ṇu* | `שְׂרוֹט, עֲשֵׂה לקרעים` | MW, Grassmann ("Fetzen"); Jamison: a play of sounds, perhaps with no lexical meaning |
+| 6.53.6b *priyám* | `את מה שאהוב` | a neuter (review) |
 | 6.53.6a √*tud* | `נַקֵּר` | as 10.16.6a; `דקר` is √*śnath*'s, `נקב` √*vyadh*'s |
 | 6.53.8ab | `במדרבן־הנוסח, … במרצע אשר אתה נושא` | the relative drawn into the case of 8c *táyā* `בו` |
 | 6.53.9a *góopaśa* | `*שגדילו (עור) פרה (?)*` | Grassmann, MW; Geldner: a horn tip |
@@ -991,14 +994,16 @@ Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griff
 | 6.55.4c, 5a | `"מאהב אחותו"`, `אל המבקש את אמו (לאישה)` | plain words; one sentence in the note |
 | 6.55.6b | both hapaxes in italics | Jamison would emend to *tejana-śríyam*: not followed |
 | 6.56.1c *ná téna … ādíśe* | `אין האֵל (נתון) להצבעה בידי ההוא` | left as open as the line |
+| 6.56.2b *sátpatiḥ* | `עם חבר, שותף־הרתימה – אדון־הקיימים` | a nominative, of Indra (review) |
 | 6.56.2a, 3c *rathī́tama* | no name supplied | Geldner, Renou: Indra; Jamison: Pūṣan |
 | 6.57.6a *úd* √*yu* | `*אנו מושכים מעלה (?)*` | read in opposite directions: "pull tight" (Grassmann), "slacken" (Geldner, Jamison) |
 | **6.58.1ab** | `בוהק האחד שלך, ראוי לזבח האחר שלך – / שני הימים …` | the two are day and night (so Jamison); the others supply two "forms" of Pūṣan |
 | 6.58.3d, 4d *kā́mena kr̥tá* | `העשוי בחשק` | as 6.49.8b |
 | 6.59.1c | `הרוגים אבותיכם, שהָאֵלִים אויביהם` | bahuvrīhi by its accent; who they are stays open |
-| 6.59.4cd | `את המדבר … אף לא תלעסו` | √*bhas* as a verb (Oldenberg, Renou, Jamison); Geldner: a noun |
+| 6.59.4cd | `*דשני־הנסך (?)* – את המדבר … אף לא תלעסו` | √*bhas* as a verb (Oldenberg, Renou, Jamison); Geldner: a noun |
 | **6.59.6** | the riddle keeps `זאת`; 6cd masculine | the participles are masculine; no Dawn, Agni or Sun in the line |
 | 6.60.6ab | `את מחסומי הָאָרְיָה … את (אלה) של הדָּאסָה` | as 7.83.1c, 6.22.10c |
+| 6.60.2d *yuvase* | `אתה מְחַבֵּר לך` | as 6.47.14d (review) |
 | 6.60.11c | `(יעשה לו)` | an accusative without a verb; as 7.97.8d (all) |
 | **6.61.1a** *r̥ṇacyút* | `*מזיז־החובות (?)*` | the parts, literally (√*cyu* `הזיז`, 2.12.9d); both readings in the note |
 | 6.61.1c *ācakhā́da* | `נגסה את מזונו של כל פַּנִי ופַּנִי` | double accusative (cf. 1.93.4, Jamison); Grassmann: ate him and his goods |
@@ -1037,9 +1042,40 @@ poisoned water from a god, Jer 8:14 (6.61.3d). Divergences: the awl and the ear,
 - **6.56–6.58:** *karambhā́d* `אוכל דייסת־השעורה`; *mantumant* `רב־העצה`; *úpāvasu* `שהטוב קרוב אליו`; *rít* `זורם`; *vā́japastya* `שהפרס בביתו`; *árpita* `קבוע`; *dūtī́* `שליחות`; *úd* √*vr̥j* int. `הניף מעלה שוב ושוב`; *Sūryā* `סוּרְיָא` (by hand).
 - **6.59–6.60:** *deváśatru* `שהָאֵלִים אויביו`; *ihéhamātar* `שאימותיו כאן וכאן`; *okivás* `מורגל`; *ádana* `אכילה`; *joṣavāká* `דברי־עונג (?)`; *pajrahoṣín* `דשן־הנסך (?)`; *párā* √*vr̥j* `הרחיק הלאה`; *viśvā́yupoṣas* `ששגשוגו לכל אורך החיים`; *ukthávāhas* `נישא־האמירות`; *sáhastama* `בעל־העוז ביותר`; √*irajy* `משל`; *vighanín* `ההורג לכל עבר`; *vā́javant* `בעל־פרסים`; √*svaj* `חיבק`.
 - **6.61:** *r̥ṇacyút* `מזיז־החובות (?)`; √*khād* `נגס`; *avasá* `מזון`; *bisakhā́* `חופר שורשי־לוטוס`; *pārāvataghnī́* `הורגת־המרחק (?)`; *áhruta* `בלתי־נעקם`; *saptásvasar* `ששבע אחיות לה`; *sújuṣṭa* `שהתענגו עליו היטב`; *stómya* `ראוי־לשבח`; *upastútya* `ראוי לשבח־הקריאה`; *apástama* `רב־העשייה ביותר`; *vibhván* `להקיף (?)`; *veśyà* `שכנות (?)` (4.26.3c `חווה`).
-- **Recorded splits:** *evá* `ממש` (6.54.1c, 2c); *parástāt* (6.54.10a); *jātá* n. pl. `הילודים` (6.61.12b); √*yu* 1 `משך` (6.57.6a, 6.60.2d); *padá* `מדרך` (6.59.6d); √*brū* with *úpa* `פנה אל` (6.61.5b, as 2.30.11b). **Collisions:** *áṣṭrā* and *todá* `מלמד`; *avasá* and *ánna* `מזון`; *rít* and √*sr̥* `זורם`; *kévaṭa* and *vavrá* `בור`; *paśupā́* and *paśurákṣi* `שומר־הבהמות`.
+- **Recorded splits:** *evá* `ממש` (6.54.1c, 2c); *parástāt* (6.54.10a); *jātá* n. pl. `הילודים` (6.61.12b); √*yu* 1 `משך` (6.57.6a); *padá* `מדרך` (6.59.6d); √*brū* with *úpa* `פנה אל` (6.61.5b, as 2.30.11b). **Collisions:** *áṣṭrā* and *todá* `מלמד`; *avasá* and *ánna* `מזון`; *rít* and √*sr̥* `זורם`; *kévaṭa* and *vavrá* `בור`; *paśupā́* and *paśurákṣi* `שומר־הבהמות`.
 
 ### Lessons for the guidelines
 - None new. (`מסביב ל־` + a possessive dative says "around": found only in the reading aloud.)
+
+### Review (reviewer 2)
+**Order.** Reading 0 was kept for all nine hymns: `blind-RV6.53-61.tsv` (270 lines) was written from the Zurich files, `gra` and `mw` alone, before the points, our files, this section, `tr` or Jamison were opened.
+**13 `>` lines changed:** 2 for fidelity, 2 for consistency, 9 for the Hebrew.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| **1. Fidelity** | | | |
+| 6.53.6b | `את האהוב` | `את מה שאהוב` | *priyám* is a neuter: a thing, not "the beloved" |
+| 6.56.2b | `שותף־הרתימה, אדון־הקיימים` | `שותף־הרתימה – אדון־הקיימים` | *sátpatiḥ* is a nominative, of Indra (2c), not of the friend |
+| **2. Consistency** | | | |
+| 6.54.4c | `טוֹב` | `טוּב` | the noun *vásu*; *vindate vásu* as 7.32.21a, 2.13.11b |
+| 6.60.2d | `אתה מושך אליך` | `אתה מְחַבֵּר לך` | the near copy 6.47.14d (*apó gā́ … yuvase*) |
+| **3. Hebrew** | | | |
+| 6.54.1a | `הנהג` | `הַנְהֵג` | bare: "the driver" |
+| 6.54.7a | `אַל תאבד` | `אַל תֹּאבַד` | after "Pūṣan, go" heard as "do not lose any" |
+| 6.59.4b, 4c | `את המדבר *דברי־עונג (?)*, *דשני־הנסך (?)*` | `*דשני־הנסך (?)* – את המדבר *דברי־עונג (?)*` | the vocative was heard as an epithet of the speaker, and cut the object from its verb |
+| 6.60.10a | `אליו התפלל, אשר` | `אליו הִתְפַּלֵּל! – אשר` | heard as "he prayed to him" (the niqqud alone cannot tell) |
+| 6.60.13c | `נותני הרענונים, העושר` | `נותני הרענונים, (נותני) העושר` | the second genitive dangled |
+| 6.59.9c, 6.60.7c, 15c | `הושיטו`, `שתו`, `רדפו` | `הוֹשִׁיטוּ`, `שְׁתוּ`, `רִדְפוּ` | imperatives that read as a past |
+
+**The refrain 6.53.5c, 6c, 7c** `ואז הַכְנֵעַ אותו לנו!` **is confirmed as it stands**: √*randh* causative `הכניע` with the dative as in the older books (7.19.2d, 2.11.19d, 2.19.6a), *īm* `אותו` = the Paṇi, no "our will" added; the three copies are identical. *īm* does not show the number (Geldner: "them"); the collective `הַפַּנִי` covers both. 7a = 8d confirmed.
+**Notes and intros:** 6.53.1a said of the Pūṣan hymns, without a source, that their language is simple: now Jamison's remark on their popular register. Dropped: "without softening" (6.53.5a), "the hymn is softer from here" (6.53.9b), "the hearer knows who is who" (6.57.2a). 6.56.1b guessed at mockery or affection: now Grassmann and Jamison by name. The intro of 6.60 said that the two gods are "always" called together: now "here".
+No other background about Pūṣan stands without a source. Headings unchanged.
+**The points weighed.** 6.53.5a `לַפַּנִי`, 6.53.9a, 6.55.6b, 6.56.1c, 6.57.6a: kept, with their marks. 6.56.3: no name in the line, right. 6.58.1ab: the line says only "the one … the other" and "the two days", and decides nothing more. 6.58.4: the gods give **him** to Sūryā, confirmed (*yám* acc., *sūryā́yai* dat.).
+6.59.4d: a verb, confirmed. 6.59.6: no name in the line, and the masculine in 6cd is right. 6.60.11c: the supplied verb is the one all supply. 6.61.1a, 1c, 2c, 3cd, 13c: kept. 6.61.14b: `בלשד` stays with the second prohibition (Geldner, Renou); Jamison's argument (*mā́* opens its clause) is good, and the reading is in the note.
+**All twelve comparisons of copies** hold (by script); 6.61.9a differs from 5.25.9c only by `היא`.
+
+**The commonest slips:** imperatives without niqqud that are heard as a past or as a noun; a vocative or a nominative beside the wrong noun in a short pāda; background or a judgement of tone told in a note as a fact. For a first part, the consistency with 6.1–6.52 is very good.
+**Left to the coordinator:** 6.53.9c `את חסדו … אנו מתחננים` follows 3.42.6c (*sumnám īmahe*), but `התחנן` with `את` is hard Hebrew; if it is changed, both together (`לחסד`). `תיזוק` / `ניזוק` stand beside `אינזק` (10.18.13b) and `ינזק` (7.20.6a).
+`build` done; `verify RV6.53-61 --strict`: problems 0 (one repeated-line difference, 6.61.9a, justified); `check_bible_quotes.py`: 0.
 
 ## Parallels index

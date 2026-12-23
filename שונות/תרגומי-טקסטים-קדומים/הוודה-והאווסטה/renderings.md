@@ -770,7 +770,7 @@ lemma across the six books. The rows are **drafts**: the translator who meets th
 | *áchā no mitramaho deva devā́n … tā́ tarema távā́vasā tarema* | F32–F32e | 6.2.11 = 6.14.6 (the last pāda also 6.15.15e): fixed by translator 1, pādas a, d, e corrected by reviewer 1 (√*tr̥̄* takes `את`) |
 | *ayáṃ sá sóma indra te sutáḥ píba* | F33 | 6.43.1–4c – translator 2 (`סוֹמָה` always vocalized) |
 | *sómaḥ sutáḥ sá indra te / ásti svadhāpate mádaḥ* | F34, F34b | 6.44.1–3cd: *svadhā́* `כוח עצמי` (Books 7, 4) – translator 2 |
-| *áthem asmábhyaṃ randhaya* | – | 6.53.5–7c: √*radh* `lexmap '^radh'` – translator 3 |
+| *áthem asmábhyaṃ randhaya* | F35 | 6.53.5–7c: √*radh* `lexmap '^radh'` – translator 3 |
 | the weapons of 6.75 | *várman* `שריון`; *dhánus* / *dhánvan* `קשת` (one bow, two stems; *dhánvan* "waste land" is `מדבר`); *jyā́* `יֶתֶר` (vocalized: "remainder"); *ā́rtnī* the bow's two tips; *iṣudhí* `אַשְׁפָּה` (always vocalized: "rubbish"); *íṣu* `חץ`; *bā́ṇa* another word than *íṣu*; *hastaghná* `מגן־היד`; *áśvājani* `שוט־סוסים` (5.62.7d) | the hymn blesses each weapon in turn: **the riddles of stanzas 3–5 stay riddles in the line** (the bowstring whispers like a woman, the quiver is the father of many) – the solution only where the Sanskrit names it; the Bible's `אשפה` with sons (Ps 127:5) and `מגן` only in the apparatus – translator 3 |
 | 6.28, the cows | *gā́vaḥ* `הפרות`; *goṣṭhá*, *khilyá*, *saṃskr̥tatrá*, *taskará* `השודד`, *stená* `הגנב`, *gópati* `אדון־הפרות`, *hetí* `קליע`, √*pr̥c* `מזג` (the pre-set `ערבב` was wrong: `lexmap`), *goṣṭhá* `מרבץ־הפרות` | "the cows are Bhaga, the cows are Indra": keep the bare identification; no `ברכה` for *bhadrá* (`טוב`) – translator 2 |
 | Pūṣan 6.53–58 | *ā́ghr̥ṇi* `הלוהט`; *ajā́śva* "whose horses are goats"; *ā́rā* the awl; *karambhā́d* (`דייסת־שעורה`, 3.52); *paśupā́* `שומר־הבהמות`; *pathás pati* "lord of the road"; √*rikh* + *kikirā́* | the god of roads who finds lost cattle; the violence of 6.53 (tear open the Paṇis' hearts with an awl) stands as it is – translator 3 |
@@ -863,6 +863,8 @@ where the fire-offering is near. The prohibitive *mā́* `אַל` (since 2026-12
 | F33 | `ayam sa soma indra te sutah piba` | `זה הסומה ההוא אינדרה סחוט לך שתה` | RV 6.43.1c–4c (written `… לך: שְׁתֵה!`; translator 2, reviewer 2) |
 | F34 | `somah sutah sa indra te` | `הסומה הסחוט ההוא אינדרה לך` | RV 6.44.1c–3c (*te* goes with *mádaḥ*; reviewer 2) |
 | F34b | `asti svadhapate madah` | `הוא ההתבסמות אדון־הכוח־העצמי` | RV 6.44.1d–3d |
+| F35 | `athem asmabhyam randhaya` | `ואז הכנע אותו לנו` | RV 6.53.5c–7c (written `ואז הַכְנֵעַ אותו לנו!`; translator 3, reviewer 2) |
+| F35b | `a rikha kikira krnu` | `שרוט עשה לקרעים` | RV 6.53.7a, 8d (written `שְׂרוֹט, עֲשֵׂה לקרעים`) |
 
 
 ## 9. Repeated lines and the dossier
@@ -1671,3 +1673,13 @@ Changed: KU2 4.15a, ISA 8a, SVU 2.15b, MUU 3.1.13a, 15a, 16a, 3.2.11a (*viśuddh
 - **6.52:** *atiyājá* `זבח־היתר (?)`; *yaṣṭár* `זובח`; *abhiśastipā́* `שומר מן ההשמצה`; *tváṣṭr̥mant* `עם תְּוַשְׁטָר`; *vayunaśás* `לפי המנהגים`; *iṣí* `רענון`; *agnī-parjanya* `אַגְנִי ופַּרְגַ'נְיָה`.
 - **Recorded split:** *ā́* √*van* desid. `מבקש לזכות` / `מבקש לגבור` (6.51.8a, 8d). **Collisions:** *túc* and *prajā́* `צאצאים`; *hiná* and *hí* `כי`; *sakhitvaná* `רֵעוּת` beside *mitrá* `רֵעַ`.
 - Review: reviewer 2; 19 `>` lines. First copy: 6.48.16c → 6.59.8b `האיבות הָרָעוֹת של הָאָרִי!`. *ā́deva* `*דבקי־הָאֵלִים (?)*` (6.49.15e, as 7.92.4b); *dā́nu* `נטף (?)` (6.50.13b).
+
+### 11.79 RV 6.53–6.61 (Book 6, translator 3 = part 9; merged 2026-12-23)
+- **The refrain 6.53.5–7c:** `athem asmabhyam randhaya` → `ואז הכנע אותו לנו` (a formula row for §8).
+- **New words, 6.53:** *práyatadakṣiṇa* `שהושיט את שכר־הכוהנים`; *áditsant* `שאינו רוצה לתת`; √*mrad* `ריכך`; *ā́rā* `מרצע` (as SVU 5.8); √*tud* `ניקר` (as 10.16.6a); √*rikh* `שרט`; *kikirā́* `קרעים`; *brahmacódana* `מדרבן־הנוסח`; *góopaśa* `שגדילו (עור) פרה (?)`; *paśusā́dhana* `מביא־הבהמות־להצלחה`; *goṣáṇi* `זוכה־פרות`; *aśvasā́* `זוכה־סוסים`; *vājasā́* `זוכה־פרסים`.
+- **6.54–6.55:** *mā́kīm* `אַל … אף אחת`; *kévaṭa* `בור`; *ánaṣṭavedas* `שרכושו אינו אובד`; *kádā caná* `אף פעם`; *ajā́śva* `שסוסיו תישים`; *didhiṣú* `המבקש (לאישה)`; *niśr̥mbhá* `בטוח־הצעד (?)`; *janaśrī́* `תפארת־האנשים (?)`.
+- **6.56–6.58:** *karambhā́d* `אוכל דייסת־השעורה`; *mantumant* `רב־העצה`; *úpāvasu* `שהטוב קרוב אליו`; *rít* `זורם`; *vā́japastya* `שהפרס בביתו`; *árpita* `קבוע`; *dūtī́* `שליחות`; *úd* √*vr̥j* int. `הניף מעלה שוב ושוב`; *Sūryā* `סוּרְיָא` (by hand).
+- **6.59–6.60:** *deváśatru* `שהָאֵלִים אויביו`; *ihéhamātar* `שאימותיו כאן וכאן`; *okivás* `מורגל`; *ádana* `אכילה`; *joṣavāká* `דברי־עונג (?)`; *pajrahoṣín* `דשן־הנסך (?)`; *párā* √*vr̥j* `הרחיק הלאה`; *viśvā́yupoṣas* `ששגשוגו לכל אורך החיים`; *ukthávāhas* `נישא־האמירות`; *sáhastama* `בעל־העוז ביותר`; √*irajy* `משל`; *vighanín* `ההורג לכל עבר`; *vā́javant* `בעל־פרסים`; √*svaj* `חיבק`.
+- **6.61:** *r̥ṇacyút* `מזיז־החובות (?)`; √*khād* `נגס`; *avasá* `מזון`; *bisakhā́* `חופר שורשי־לוטוס`; *pārāvataghnī́* `הורגת־המרחק (?)`; *áhruta* `בלתי־נעקם`; *saptásvasar* `ששבע אחיות לה`; *sújuṣṭa* `שהתענגו עליו היטב`; *stómya* `ראוי־לשבח`; *upastútya* `ראוי לשבח־הקריאה`; *apástama* `רב־העשייה ביותר`; *vibhván* `להקיף (?)`; *veśyà* `שכנות (?)` (4.26.3c `חווה`).
+- **Recorded splits:** *evá* `ממש` (6.54.1c, 2c); *parástāt* (6.54.10a); *jātá* n. pl. `הילודים` (6.61.12b); √*yu* 1 `משך` (6.57.6a); *padá* `מדרך` (6.59.6d); √*brū* with *úpa* `פנה אל` (6.61.5b, as 2.30.11b). **Collisions:** *áṣṭrā* and *todá* `מלמד`; *avasá* and *ánna* `מזון`; *rít* and √*sr̥* `זורם`; *kévaṭa* and *vavrá* `בור`; *paśupā́* and *paśurákṣi* `שומר־הבהמות`.
+- Review: reviewer 2; 13 `>` lines. F35, F35b fixed (§8). 6.53.6b *priyám* neuter `את מה שאהוב`; 6.60.2d `מְחַבֵּר לך`, as 6.47.14d.
