@@ -445,6 +445,12 @@ parallels table.
 | LO1 1,2 | ok | `אם תבקש למשש אותי` |
 | LO1 3,12 | ok | `כשפניי אל גן הדִידִית` |
 | LO1 5,12 | ok | `בשל אחרת, (שהוא) מוזר?` |
+| LO2 K3 | ok | `כמו חֵלֶב בדבש` |
+| LO2 T1,9 | ok | `במקום שמור` |
+| LO2 T1,11 | ok | `שקמת התאנים נתנה את פיה` |
+| LO2 T1,13 | ok | `שישימו אותי בגן־העצים שלה` |
+| LO2 T2,4 | ok | `עצה כצבע הנֶשְׁמֶת` |
+| LO3 C1,4 | ok | `מבהיקת חזה` |
 | LO1 4,7 | err | `ריח המור` |
 | LO3 G2,1 | ok | `מהר, כצבי הקופץ במדבר` |
 | HR1 A6,3 | ok | `הזמר בַּנֵּבֶל` |
@@ -1716,6 +1722,9 @@ Each text's full list, with reasons: `## <KEY>` in its `project.md`. Binding for
    the reader hears who speaks to whom. **Fixed:** `ראשית שירי שעשוע הלב`; grḥ `הפסקה.`, grḥ jri̯.w `הפסקה. נַעֲשָׂה.`; ḥꜣ~n~rʾ n=j `הלוואי ו־` + future; the plant's name + jm=f `X בו:`; tw=j m ḫdi̯ `מפליג אני צפונה`.
    **The body:** mnḏ `שד` (`שָׁדַיי`), msd.t / mn.t `ירך`, gꜣb.t `זרוע`, qꜣb.t `חזה`, qnj `חיק`, dhn.t `מצח`, mꜣꜥ `רקה`, šnj `שיער`, nbd `קלע` / `קליעה`, ẖ.t `בטן`, ḫnm "breath, scent" `ניחוח` (stj `ריח`). **Birds and the trap:** gb `אווז־בר`, mn.t `סנונית`, bjk `בז`, ꜣpd `עוף`, gry `ציפורים`, pḫꜣ `מלכודת`, wꜥw.yt `פיתיון`, šnw `רשת`, ṯb.w `כלוב`, grg `הציב`, sfḫ `התיר`, wnš `תן`.
    **Plants:** rrm.t `דודאים`, zšn `שושן`, nḥm.t `ניצן`, ḥrr.t `פרח` (prḫ `פריחה`), jsj `קנים`, šwꜣb `פרסאה`, qmy.t `שרף`, smw `עשב`, ḫꜣ.w `צמח`, šꜣ `צמחים`, mrw `ברוש`, mꜣḥ `זר` (a wreath: licensed). **House:** ḥnk.yt `חדר־מיטה`, sbꜣ / ꜥꜣ `דלת`, ꜥꜣ.wj `כנפי־הדלת`, jr.j-ꜥꜣ `שוער`, bḫn `טירה`; swtwt `התהלך`, sḏꜣ-ḥr `עונג`, šdḥ `שֶׁדֶח`, nḥ.t `משאלה`, mẖn.t `מעבורת`, wꜣ.t `אֹרַח`.
+2. **LO2, LO3 (2026-12-23).** ḫtm "seal-ring" `חותם` [cognate: loanword, Song 8:6]; ꜥ.t-n.t-ḫt `גן־העצים`; bꜣq `שמן־בָּאק`; nb.t (N16,10, LO1 5,3) `סוכה`; ḥḏ-ẖ.t / ꜥḏ "fat" `חֵלֶב`; ḥnw.t of the goddess and of the sister `גבירה`; Nbw.t `הזהובה`, Nb.t-p.t `גבירת־השמים`; wḏ (the goddess) `ציווה … ל־`; jri̯ hrw m nfr `בילה את היום בטוב`;
+   sfy `נער` of a young man whom women desire (by sense; `פעוט` stays for the child); rrw.t "lair" `מאורה`; ḫnms `רֵעַ`; sn "kiss" `נשק`; nh.t `שקמה`, kꜣ.w `פירות־שקמה`; ṯr.t `ערבה`; mss `כותונת`; pꜣq.t `מלמל`; sšr-nsw `שֵׁשׁ־המלך`; gmḥ `התבונן`, dwꜣ `הילל`, sqꜣi̯ `רומם`, ḥꜥi̯ `עלז`, wrr `גדל`, tfi̯ `קפץ`, jfd `נמלט`, zwꜣ `חלף`, sšwꜣ `הוקיר`, smj `הגיד`,
+   ẖꜥm `ניגש` / tkn `קרב`; ršrš / wnf / ršw `שמח`, ꜥḏꜥḏ `רינן`, ṯḥḥ.wt `גילה`, ḫntš `חדה`, nhm `הריע`; qbb "calm" `רגוע`; wḏꜥ `שפט`; ḏr.t `דיה`; qꜣr `בריח`, ṯr `מנעול`; pnꜥ.t `מפתן`.
 
 ### 17.7 bn.t "harp"
 bn.t (the harp) = `נֵבֶל` ★ in the whole corpus from this run on: the harpers' songs are known in Hebrew by it, and `כינור` is the violin to a Modern Hebrew ear. The three older lines had `כינור` for bn.t, and one of them `נֶבֶל` for ḏꜣḏꜣ.t: exchanged (NH 14,2, IP 7,13, PI 134). Ps 33:2, 57:9 pair the two words; no contact.
