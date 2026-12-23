@@ -1,0 +1,21 @@
+# Rigveda 5.14 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	agníṃ stómena bodhaya	`agním` – agní- (nominal stem; ACC.M.SG) ‖ `stómena` – stóma- (nominal stem; INS.M.SG) ‖ `bodhaya` – √budh- (root; SG.2.IMP.PRS.ACT.CAUS)
+1b	samidhānó ámartyam	`samidhānáḥ` – √idh- 1 (root; NOM.M.SG.AOR.MED.PTCP.LP) ‖ `ámartyam` – ámartya- (nominal stem; ACC.M.SG)
+1c	havyā́ devéṣu no dadhat	`havyā́` – havyá- (nominal stem; ACC.N.PL) ‖ `devéṣu` – devá- (nominal stem; LOC.M.PL) ‖ `naḥ` – ahám (pronoun; GEN.PL) ‖ `dadhat` – √dhā- 1 (root; SG.3.SBJV.PRS.ACT)
+2a	tám adhvaréṣv īḷate	`tám` – sá- ~ tá- (pronoun; ACC.M.SG) ‖ `adhvaréṣu` – adhvará- (nominal stem; LOC.M.PL) ‖ `īḷate` – √īḍ- ~ īḷ- (root; PL.3.IND.PRS.MED)
+2b	devám mártā ámartyam	`devám` – devá- (nominal stem; ACC.M.SG) ‖ `mártāḥ` – márta- (nominal stem; NOM.M.PL) ‖ `ámartyam` – ámartya- (nominal stem; ACC.M.SG)
+2c	yájiṣṭham mā́nuṣe jáne	`yájiṣṭham` – yájiṣṭha- (nominal stem; ACC.M.SG.SUP) ‖ `mā́nuṣe` – mā́nuṣa- (nominal stem; LOC.M.SG) ‖ `jáne` – jána- (nominal stem; LOC.M.SG)
+3a	táṃ hí śáśvanta ī́ḷate	`tám` – sá- ~ tá- (pronoun; ACC.M.SG) ‖ `hí` – hí (invariable) ‖ `śáśvantaḥ` – śáśvant- (nominal stem; NOM.M.PL) ‖ `ī́ḷate` – √īḍ- ~ īḷ- (root; PL.3.IND.PRS.MED)
+3b	srucā́ deváṃ ghr̥taścútā	`srucā́` – srúc- (nominal stem; INS.F.SG) ‖ `devám` – devá- (nominal stem; ACC.M.SG) ‖ `ghr̥taścútā` – ghr̥taścút- (nominal stem; INS.F.SG)
+3c	agníṃ havyā́ya vóḷhave	`agním` – agní- (nominal stem; ACC.M.SG) ‖ `havyā́ya` – havyá- (nominal stem; DAT.N.SG) ‖ `vóḷhave` – √vah- (root; DAT.SG.INF)
+4a	agnír jātó arocata	`agníḥ` – agní- (nominal stem; NOM.M.SG) ‖ `jātáḥ` – √janⁱ- (root; NOM.M.SG.PTCP-ta) ‖ `arocata` – √ruc- (root; SG.3.IND.IPRF.MED)
+4b	ghnán dásyūñ jyótiṣā támaḥ	`ghnán` – √han- (root; NOM.M.SG.PRS.ACT.PTCP) ‖ `dásyūn` – dásyu- (nominal stem; ACC.M.PL) ‖ `jyótiṣā` – jyótis- (nominal stem; INS.N.SG) ‖ `támaḥ` – támas- (nominal stem; ACC.N.SG)
+4c	ávindad gā́ apáḥ svàḥ	`ávindat` – √vid- 1 (root; SG.3.IND.IPRF.ACT) ‖ `gā́ḥ` – gáv- ~ gó- (nominal stem; ACC.F.PL) ‖ `apáḥ` – áp- (nominal stem; ACC.F.PL) ‖ `svàr` – svàr- (nominal stem; ACC.N.SG)
+5a	agním īḷényaṃ kavíṃ	`agním` – agní- (nominal stem; ACC.M.SG) ‖ `īḷényam` – īḷénya- (nominal stem; ACC.M.SG.GDV) ‖ `kavím` – kaví- (nominal stem; ACC.M.SG)
+5b	ghr̥tápr̥ṣṭhaṃ saparyata	`ghr̥tápr̥ṣṭham` – ghr̥tápr̥ṣṭha- (nominal stem; ACC.M.SG) ‖ `saparyata` – √sapary- (root; PL.2.IMP.PRS.ACT.DEN)
+5c	vétu me śr̥ṇávad dhávam	`vétu` – √vī- (root; SG.3.IMP.PRS.ACT) ‖ `me` – ahám (pronoun; GEN.SG) ‖ `śr̥ṇávat` – √śru- 1 (root; SG.3.SBJV.PRS.ACT) ‖ `hávam` – háva- (nominal stem; ACC.M.SG)
+6a	agníṃ ghr̥téna vāvr̥dhuḥ-	`agním` – agní- (nominal stem; ACC.M.SG) ‖ `ghr̥téna` – ghr̥tá- (nominal stem; INS.N.SG) ‖ `vāvr̥dhuḥ` – √vr̥dh- (root; DU.3.IND.PRF.ACT)
+6b	stómebhir viśvácarṣaṇim	`stómebhiḥ` – stóma- (nominal stem; INS.M.PL) ‖ `viśvácarṣaṇim` – viśvácarṣaṇi- (nominal stem; ACC.M.SG)
+6c	svādhī́bhir vacasyúbhiḥ	`svādhī́bhiḥ` – svādhī́- (nominal stem; INS.F.PL) ‖ `vacasyúbhiḥ` – vacasyú- (nominal stem; INS.F.PL)

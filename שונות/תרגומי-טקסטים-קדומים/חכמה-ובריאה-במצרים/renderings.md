@@ -426,6 +426,16 @@ parallels table.
 | NF 1 | err | `הַנָּבִיא` |
 | NF 1 | err | `הַמּוֹשִׁיעַ` |
 | KP R1 | err | `הֲבֵל הֲבָלִים` |
+| BR1 1,12 | ok | `הוֹ אִיחִי היפה, בוא אל ביתך!` |
+| BR1 3,14 | ok | `אני אחותך אִיסִיס, אהבת לבך.` |
+| BR1 3,14 | err | `אני רעייתך אִיסִיס` |
+| BR4 22,2 | err | `ארור אתה, אַפּוֹפִּיס` |
+| BR4 22,2 | err | `טעם נא, אַפּוֹפִּיס! לא זאת לך, רע` |
+| BR5 26,22 | ok | `לא נהיו השמים, לא נהייתה הארץ, לא נוצרו הקרקע והזוחלים במקום הזה` |
+| BR5 26,22 | err | `טרם נבראו השמים והארץ` |
+| BR5 27,4 | ok | `יצרתי את כל הזוחלים` |
+| PI 150 | ok | `הם עֲרֵלִים` |
+| PI 149 | err | `הם עֲרֵלִים` |
 
 ## 10. Changes and proposals merged (by run and translator)
 
@@ -1463,3 +1473,152 @@ The letters' translators fix every other name at its first occurrence (one Hebre
   - ḥḏi̯ (tla112660): "harm" `הזיק`, "lay waste, destroy" `חרב` / `החריב` (NF, IP, PE); the noun ḥḏ / ḥt "harm" (tla112400) `נזק` (AN, LR; AM `היזק`, the same root), "ruin" `חורבן` (KP, IP).
   - jy.t "the coming (evil)" (tla21340) = `פורענות` (AH 2,6 keeps `הבאה`, the pun jwi̯ … jy.t); mꜣjr the person `מדוכא`, the state `מסכנות` (NU6 78.36 `העלוב`, the enemy's epithet, kept); smꜣy.t "band" `חבורה` (robbers `כנופיה`; `פלוגה` is skw's); wšd "address" `פנה אל`, "greet" `ברך`; šdi̯ "rescue" `חילץ`; sḫr "fell" `הפיל`; mr.t "serfs" (tla72040) `נתינים` (`צמית` is ḏ.t's; weavers `אורגים`); qd.t `קֶדֶט`, pl. `קדטים`.
   - **Notation:** a lost stem with a surviving suffix stays `[…]ו`, `[…]ם`; a wholly restored one-letter prefix word stays `[ו]`, `[ל]`, `[ב]` (both the older corpora's majority practice); a word that is *written* but not understood is `…?`, never `[…]?` (brackets are for what is lost).
+
+## 16. pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht letters, letters to the dead (Round 11 run 3, 2026-12-23; fixed by the coordinator before the first line)
+
+The plan row: `../translation-program.md`, Round 11 run 3 (EG4); the survey entries egypt-16, egypt-20, egypt-18
+(`../curation-surveys/program-2026-11/region--egypt.md`). Four projects, ten KEYs, 1,315 base lines (≈ 19,700 words), all
+from AED-TEI (TLA 2018, CC BY-SA 4.0). §3–§15 bind, **§15.6.8 (the 2026-12-22 harmonization) above all**; this section adds
+what these texts need. The tables below are drafts to be checked at the first occurrence (a translator may revise a row
+with a reason, in its Proposals); a brief says "look for", never "translate as".
+
+### 16.1 The texts (KEYs) and the labels
+| KEY | Project | Text | Lines | Labels |
+|---|---|---|---|---|
+| BR1 | `20-פפירוס-ברמנר-רינד/` | the Songs of Isis and Nephthys, cols. 1–17 | 455 | `1,1`–`17,12` (`x+1,5`: the TLA's own) |
+| BR2 | | the colophon of the priest Nesmin (year 12 of Alexander IV, 305 BCE), with the curse on whoever moves the book | 41 | `1`–`39` (`6-7` …) |
+| BR3 | | the ritual of Bringing out Sokar, cols. 18–21 | 101 | `18,1`–`21,6` (after `19,25`: `19,32a`, `19,32b`, `19,26` …: the TLA places line 19,32 there; no `20,1`, `20,2` in the TLA – say so) |
+| BR4 | | the Book of Overthrowing Apophis: the ritual, the first books | 115 | `22,1`–`26,20` |
+| BR5 | | the Book of Knowing the Creations of Re, told twice | 72 | `26,21`–`29,15` (the 2nd telling begins at `28,20`) |
+| BR6 | | the secret book of Overthrowing Apophis; the last two books | 77 | `29,16`–`32,12` |
+| BR7 | | the Names of Apophis; the figures to burn; the closing hymn | 60 | `32,13`–`33,18` |
+| PI | `21-אסטלת-הניצחון-של-פיי/` | the Victory Stela of Piye (Cairo JE 48862): the captions of the picture (`A1.1`–`A13.2`), then the text | 178 | `1`–`159` |
+| HK | `22-מכתבי-חקא-נחט/` | the Heqanakht letters I–IV (1–4) and, as an appendix, the letter of the scribe Nakht (5: pCairo CG 58045, not of the archive) | 135 | `<letter>.<line>`, `1.v3` (verso) |
+| LD | `23-מכתבים-אל-המתים/` | letters to the dead: a widower to his wife (1: pLeiden I 371), the scribe Butehamun to his wife's coffin (2: oLouvre 698) | 81 | `1.5`, `2.v3` |
+
+- **A papyrus line is the unit** (guidelines §6.1), also in BR4–BR6, where a line holds 30–40 words: one Hebrew line, its
+  sentences parted by punctuation.
+- **The dossier's lines** (`../מיתוסים-אוגריתיים/3-תיק-היום-החמישי/annotated-AP.rtl.md`: BR4 26,8–26,20; BR7 32,43–32,45,
+  32,50): start from the dossier's Hebrew and apparatus and **revise them by §16.3**; mark each entry whose `>` line changed
+  `[סטייה מן התיק: <reason>]`. The coordinator then copies the revised lines into the dossier and the marks go; `verify BR4` /
+  `verify BR7` check that the two copies are identical.
+
+### 16.2 Names (★ = always vocalized; §3, §11.2–§15.2 hold)
+- **Bremner-Rhind:** Tefnut `תֶּפְנוּת`, Shu `שׁוּ` ★, Khepri `חֶפְּרִי`, Nb-r-ḏr `אֲדוֹן הַכֹּל`; **J (tla21980) = Thoth: `תְּחוּת`** (25,22 calls him lord of
+  Hermopolis; the dossier's `אִי` goes); Ihy `אִיחִי`; Tenen `טֶנֶן`; Sokar `סוֹכַּר` ★; Tebeh, a name of Seth, `תֶּבֶּהּ`; Nbḏ (Seth, "the Evil One")
+  `נֶבֶּג׳`; Baba `בָּבִּי`; the two kites ḏr.tj `שתי הדַּיּוֹת` (UN5); the two women ḥnk.tj `שתי בעלות־הצמה` (HC, WE); Onnophris `וֶנֶּפֶר`; Wps.t
+  `וֶפְּסֶת`, Nsr.t `נֶסֶרֶת`, Wꜣḏ.t `וָאגֶ׳ת`, Sothis `סוֹפְּדֶת` (the dossier's `סוֹתִיס` goes), Mḥn.t `מֶחֶנְתּוֹ`; Nesmin `נֵסְמִין`; Alexander `אֲלֶכְּסַנְדְּרוֹס`. Apophis's epithets:
+  ḏw-qd `רַע־הָאֹפִי`, nḥꜣ-ḥr `אֲיֹם־הַפָּנִים` (BD 25), hmhm.tj `הַשּׁוֹאֵג`; ms.w-bdš.t `בני־הָעֲיֵפָה` (NU1).
+- **Piye:** `פִּיֵי`; Tefnakht `טֶפְנַחְט`; Nimlot (Nmrṯ) `נִימְלוֹת` – **not** Nimrod (Gen 10:8): a note; Osorkon `אוֹסוֹרְכּוֹן`; Iuput `אִיוּפּוּט`;
+  Sheshonq `שֵׁשׁוֹנְק` (the name of the Bible's `שִׁישַׁק`, 1 Kgs 14:25, borne by another man: a note); Peftjauawybast `פֶּפְטְיָאוּעָאוּיבַּסְט`;
+  Padiese `פֶּטֶ־אִיסִיס`; Purem `פּוּרֶם`; Mꜥ (the Libyan Ma) `הַמָּא`; the rest by §2.2. Places: Hermopolis `חֶמְנוּ`, its city Wnw `וֶנוּ`; Herakleopolis `חָנֵס`
+  [cognate Isa 30:4]; Memphis `מֹף` ★; On `אוֹן` ★ [cognate]; Pr-Bꜣst.t (Bubastis) `פִּי־בֶסֶת` [cognate Ezek 30:17]; Thebes Wꜣs.t `וָאסֶת`; Karnak Jp.t-s.wt
+  `אִיפֶּת־סוּת`; Itj-tawi `אִתְ־תָּאוִי` (SI B247); Busiris `גֶ׳דוּ`; Tꜣ-mḥw / Tꜣ-šmꜥw `אֶרֶץ־הַצָּפוֹן` / `אֶרֶץ־הַדָּרוֹם`.
+- **The letters:** Heqanakht `חֶקָא־נַחְט`; Merisu `מֶרִיסוּ`; Heti's son Nakht `נַחְט בן חֶתִי`; Sihathor `סִיחַתְחוֹר`; Sinebniut `סִינֶבְּנִיוּת`; Anpu `אִנְפּוּ`; Snefru
+  `סְנֶפְרוּ`; Ipi `אִיפִּי`; Hetepet `חֶתֶפֶּת`; Nofret `נֶפֶרֶת`; Iutenhab `אִיוּתֶנְחָאבּ`; Herunefer `חֶרוּנֶפֶר`; Herishef `חֶרִישֶׁף` (PE, LR); Montu `מוֹנְתוּ`; Khentkhety `חֶנְתְחֶתִי`;
+  Nebesyt `נֶבֶּסִית`; Perhaa `פֶּר־הָאָא`; Ankhiry `עַנְחִירִי`; Akhtay `אִיחְתַּאי` (LR1 3.v2); Butehamun `בּוּתֶהָאָמוֹן` (§15.2).
+
+### 16.3 The litany of the Apophis book (one Hebrew per lemma, BR4–BR7; the book's force is the piling up of verbs)
+| Egyptian (TLA) | Hebrew | Note |
+|---|---|---|
+| ḫr (119610) / sḫr (142780) | `נָפַל` / `הִפִּיל` | one root in both languages; **sḫr is `הפיל`** (§15.6.8): the dossier's `הכריע` / `הכרעת` go: *Book of* sḫr ꜥꜣpp = `סֵפֶר הַפָּלַת אַפּוֹפִּיס` |
+| ḥmi̯ / sḥmi̯; ḥꜣ=k | `סָר` (imp. `סוּר!`) / `הֵסִיר`; `אָחוֹרָה!` | NU1, NU2 |
+| ḫti̯ / sḫtḫt | `הִסְתַּלֵּק` / `סִלֵּק` | the roots סוג / נסג never |
+| ḫsf; dr | `הָדַף`; `הִרְחִיק` | corpus |
+| tm / dm (854578) | `כָּלָה` | the dossier |
+| sḥtm; ḥtm; ski̯ | `הִשְׁמִיד`; `הִכְחִיד`; `אָבַד` / `אִבֵּד` | |
+| bḥn; šꜥd (noun šꜥyd); ḥsq; snj; jw (21960) | `גָּדַע`; `חָתַךְ` (`חִתּוּךְ`); `כָּרַת`; `הִתִּיז`; `נִתֵּק` | the dossier's `ביתור`, `כורתים` (snj), `חותכים` (jw) go |
+| mds; wsḥ; sjꜣt | `עָרַץ`; `גָּזַם`; `קִצֵּץ` | |
+| njk; sswn; wšꜥ; qq; wnm | `עָנַשׁ`; `רִסֵּק`; `לָעַס`; `כִּרְסֵם`; `אָכַל` | |
+| snwḫt; wbd; ntb; ꜣm; rkḥ; ss | `שָׂרַף`; `חָרַךְ`; `צָרַב`; `לָהַט`; `הִצִּית`; `כִּלָּה בָּאֵשׁ` | the root בער never |
+| ḫ.t; sḏ.t; nsr.t; hh; nbj.t; wꜣwꜣ; tkꜣ.w | `אֵשׁ`; `שַׁלְהֶבֶת`; `לֶהָבָה`; `לַהַט`; `דְּלֵקָה`; `גַּחֶלֶת`; `אֲבוּקָה` | hh is `להט` in the corpus: the dossier's `להט` for nsr.t goes |
+| ꜣḫ.t (the Eye that glows); wnm.yt | `הַזּוֹהֶרֶת`; `הָאוֹכֶלֶת` | names of the Eye of Horus / of Re |
+| ꜣ.t (the moment of attack); ꜣd, dndn; nšnj; ḫꜥr | `הִסְתַּעֲרוּת`; `זַעַם`; `רֹגֶז`; `קָצַף` | the dossier's `ברגעה` goes; ḫꜥr as BA 110; Piye's "raged like a panther" too |
+| qꜣjs; snḥ; ntt; sjp n; wḏ n | `כָּפַת`; `אָסַר`; `כָּבַל`; `מָסַר לְ־`; `צִוָּה` | |
+| snb / sbn (131760) | `זָחַל` | UN5 `נְפוֹל! זְחַל!`; the dossier's `החלק` goes |
+| sjn; pgꜣs ḥr; šp (153620) / šp (153630) | `מָחַץ` (with the foot); `יָרַק עַל`; `סוּמָא` / `אָבַד` | `מחה` never |
+| bnbn / tꜣtꜣ | `הִזְדַּקֵּר` / `הִזְדַּוֵּג` | plainly |
+| nm.t; ḫb.t; ds; mꜥbꜣ; mtꜣ | `בֵּית־הַמִּטְבָּחַיִם` (NU1); `גַּרְדֹּם`; `סַכִּין`; `רֹמַח`; `שִׁפּוּד` / `שִׁפֵּד` | the dossier's `ספסל־הטבח` goes |
+| ḫft-n-Rꜥ; sbj; ḫr.y; ẖꜣk.w-jb | `אוֹיֵב־רַא`; `מוֹרֵד`; `הַנּוֹפֵל`; `נְלוֹזֵי־הַלֵּב` (NF) | |
+| bꜣ / ẖꜣ.t / ꜣḫ / šw.t / ḥkꜣ.w / ꜣḫ.w / rn | `בָּא` ★ / `גּוּפָה` / `אָח` / `צֵל` / `קְסָמִים` / `גְּבוּרוֹת` / `שֵׁם` | the dossier's `פגר` goes |
+
+Fixed strings: `ḫr ḥr ḥr=k` `נפול על פניך`; `mꜣꜥ-ḫrw X r Y sp 4` `אמיתי קול X נגד Y – ארבע פעמים!` (`Pr-ꜥꜣ ꜥnḫ-wḏꜣ-snb` `פרעה, חיים, שלום, בריאות,`); `ḏd-mdw(.pl)` `דברים לאמר:`;
+`sp 2` / `sp 4` `– פעמיים` / `– ארבע פעמים` (they are text, so no `( )`; every BR key); `nn ḫpr=k nn ḫpr X=k` (31,4–31,9, 27 times) `לא תהיה, לא יהיה X שלך` / the suffix;
+`m mwt m ꜥnḫ` `במתים ובחיים`; `rmṯ nb pꜥ.t nb rḫ.yt nb ḥnmm.t nb ḥmw.t-rʾ` `כל אדם, כל האצולה, כל העם, כל החֶנְמֶמֶת, וכן הלאה`; `m s.t=sn nb m bw nb n.tj-jw=sn jm` `בכל מקומותיהם, בכל מקום אשר הם שם`;
+`ḥr šww n mꜣw` `על גיליון חדש`; `m ry wꜣḏ` `בדיו ירוק`; `m rd=k jꜣb.j` `ברגלך השמאלית`; `m-ẖr.t-hrw n.t rꜥ-nb` `במשך כל יום ויום`; `ḥtp=f m ꜥnḫ.t` `כשהוא נח בארץ־החיים` (the west); the
+feasts `ראש־החודש`, `חג־השישי`, `חג־החמישה־עשר`, psḏn.tjw `יום־המולד` (NU5).
+
+### 16.4 The creation, told twice (BR5 26,21–27,6 and 28,20–29,7): one Hebrew wherever the Egyptian is the same
+**Superseded 2026-12-23 by the clause table in `20-…/project.md` ("BR5: the creation, telling 1 / telling 2"): the strings below are the drafts it started from (telling 1 = 26,21–27,6; telling 2 = 28,20–29,6).**
+ḫpr / ḫpr.w / Ḫpr.j is the passage's one pun: `נִהְיָה` / `הֲוָיוֹת` / `חֶפְּרִי` (ḫpr.w is `צורה` in the Book of the Dead: a split by sense). Draft strings, for the first
+telling's translator to confirm: `jnk pw ḫpr m Ḫpr.j` `אני הוא, שנהיה כחֶפְּרִי`; `ḫpr.n=j ḫpr ḫpr(.w)` `כשנהייתי – נהיו ההוויות`; `ꜥšꜣ ḫpr.w m pri̯ m rʾ=j` `רבות ההוויות היוצאות מפי`;
+`nn ḫpr p.t nn ḫpr tꜣ nn qmꜣ sꜣtꜣ ḏdf.t m bw pwy` `לא נהיו השמים, לא נהייתה הארץ, לא נוצרו הקרקע והזוחלים במקום הזה`; `ṯꜣs.n=j jm=sn m Nw.w m nnw` `קשרתי מהם בנוּן, מתוך רפיון`; `nn gmi̯.n=j bw
+ꜥḥꜥ.n=j jm` `לא מצאתי מקום לעמוד בו`; `snti̯.n=j m jb=j / m ḥr=j` `ייסדתי בלבי` / `בפניי`; `wꜥ.kw` `לבדי`; `nn jšš.n=j m Šw nn tf.n=j m Tfn.t` `לא עטשתי את שׁוּ, לא ירקתי את תֶּפְנוּת` (PT600); `nn ḫpr ky jri̯.n=f
+ḥnꜥ=j` `לא נהיה אחר שעשה עמי`; the hand and the mouth plainly, as the text has them; `ḫpr.n=j m nṯr wꜥ nṯr 3 pw r=j` `נהייתי מאל אחד – שלושה אלים הם לי`; `ḥꜥꜥ jr=f Šw Tfn.t m Nw.w wnn=sn jm=f`
+`עלזו שׁוּ ותֶּפְנוּת בנוּן אשר היו בו` (ḥꜥj is `עלז`: §16.7.3); `rmi̯.n=j ḥr=sn, ḫpr rmṯ pw m rm.wt pri̯ m jr.t=j` `בכיתי עליהם: כך נהיו בני האדם – מן הדמעות אשר יצאו מעיני` (the pun rmṯ / rm.t: a note, as MK E130). **Look for:** Gen 1:2, 2:5
+("not yet"), 2:7, 1:20–21; Ps 33:6 (creation by the mouth), Prov 8:22–31, Isa 44:24 `לְבַדִּי`: motifs, tagged, never in a line. The "one god … three gods" is no
+Trinity: say so in one sentence.
+
+### 16.5 Fixed strings of the other texts (drafts)
+- **The Songs:** `j jḥy-nfr mj r pr=k` `הוֹ אִיחִי היפה, בוא אל ביתך!`; `ḥwn-nfr` `העלם היפה`; `jwi̯=k m ḥtp nb=n, mꜣꜣ=n tw` `תבוא בנחת, אדוננו, ונחזה אותך!`; `mj m ḥtp` `בוא בנחת` (HC: ḥtp is
+  `נחת`; `שלום` is wḏꜣ's); `jwi̯=k r pr=k nn snḏ=k` `תבוא אל ביתך, לא תירא!`; `mj mꜣꜣ=j tw` `בוא, ואחזה אותך!`; `smꜣ=k jm=n mj ṯꜣy` `תתחבר עמנו כגבר!`; `rnp nn-js r tr=f` `הצעיר, לא בעתו`;
+  `sꜣ=k Ḥr r nḏ ḥr=k` `בנך חוֹרוּס ישמור עליך!`; `pr.t ꜥꜣ.t m-m nṯr.w` `אבל גדול בין הָאֵלִים!`; nb-mrw.t `אדון־האהבה`, nb-nḏmnḏm `אדון־העונג`; sn / sn.t `אח` / `אחות`.
+(Piye: the frames of table (b) in `21-…/project.md` replace the drafts below where they differ: `שם הוא את עצמו על בטנו`, `ערמת־פגרים גדולה`, `כענן־גשם של מים`, `האירה הארץ, בבוקר השכם`.)
+- **Piye:** `rdi̯.n=f sw ḥr ẖ.t=f` `השליך את עצמו על בטנו`; `ḥḏ.n rf tꜣ dwꜣ.w` `האירה הארץ, עם שחר,`; `wḏꜣ pw jri̯.n ḥm=f` `נסע הוד מלכותו`; `ḫdi̯ pw` `הפליג הוד מלכותו צפונה`; the oath `ꜥnḫ=j mri̯ wj Rꜥ
+  ḥsi̯ wj jtj=j Jmn` `חי אני, אוהב אותי רַא, משבח אותי אבי אָמוֹן`; `mj gp n mw` `כענן של מים` (MR E72); `ḫꜥr … mj ꜣby` `קצף … כנמר`; `sjp pr-ḥḏ=f r pr-ḥḏ šnw.t=f r ḥtp-nṯr` `נמסר בית־כספו לבית־הכסף,
+  ואסמו לקורבן־האל`; `jwꜣ.w wnḏ.w ꜣpd.w` `שוורים, בקר קצר־קרניים, עופות`; `sqr-ꜥnḫ` `שבויים`; `jri̯ ẖꜣy.t ꜥꜣ.t jm=sn` `עשו בהם הרג רב`; the princes who may not enter (150: ꜥmꜥm, TLA "Unreiner"; the usual reading
+  "uncircumcised", ꜥmꜥ): the translator decides between `עֲרֵלִים` and `טְמֵאִים` from the lemma and says why; `עָרֵל` is licensed only there.
+- **The letters:** `ꜥḥꜣ ṯw zp-2` `היזהר מאוד!`; `zꜣu̯` `הישמר`; `m=k` `הנה`; `m ꜥm jb=k ḥr=s` `אל תתרשל בזה`; ꜥq.w `מנות`; jt-mḥ `שעורת־הצפון`; bd.t `כוסמת`; qdb `חכירה`; ẖꜣr `שק`; ḥqꜣ.t `חֶקָת`; sṯꜣ.t
+  `סְטָאת`; ḥbs.wt `פילגש`; ḥm-kꜣ `משרת־הכָּא` (SI B305); bꜣk-jm `העבד הזה` (SI); a fraction of land (`2/4`) as written, with a note (units of ten arouras).
+- **Letters to the dead:** `ꜣḫ-jqr` `האָח המצוין` (NU9 – "excellent spirit", said of a woman: a note); `jri̯=j jḫ r=t` `מה עשיתי נגדך?`; `ḫr ptr` `הרי ראי`; `wy bw rwḏ Jḫ-tꜣj` one string in its six copies; the
+  opening and closing words of the Late Ramesside Letters where the Egyptian is the same (§15.6.5).
+
+### 16.6 Reserved and gated (added)
+The gates of §15.5 (`WISE`) and of the tales (`TALES`) apply to every key of the run. New (`RUN11` in `egypt_tools.py`): Genesis 3's curse on the serpent and the sea-dragon's
+epithets never: the root ארר (`אָרוּר`), `גָּחוֹן`, `בָּרִחַ`, `עֲקַלָּתוֹן`, `רַהַב`; `קִינָה` never, `דּוֹד` / `רַעְיָה` never (the Song of Songs' words: the Songs' goddesses say sn `אח`);
+`עָרֵל` only for ꜥmꜥ. **Look for:** the Songs ↔ Song 3:1–4, 5:2–8 (the search for the beloved), Ezek 8:14 (the women weeping for Tammuz), Lam 1; Apophis ↔ Isa
+27:1, 51:9, Ps 74:13–14, 104:26, Gen 3:14–15, Deut 25:19 and Ps 109:13 (the name blotted out), Jer 51:63–64 (the written curse sunk in the Euphrates); Piye ↔ 2 Kgs
+18–19 / Isa 36–37, 10:5–15 (the siege, the king as the god's tool), Judg 7:2 (victory is the god's), Josh 5:9, Lev 11:9–12; Heqanakht ↔ Gen 41–43, 47:13–19
+(famine and rations), Gen 16, 21 (the household and the concubine), Qoh 9:4; the letters to the dead ↔ Deut 26:14, 1 Sam 28, Isa 8:19. All motifs: Egypt on its own terms first.
+
+### 16.7 Proposals merged (filled by the coordinator after each translator)
+- **16.7.1 Translator 1, BR1 1,1–1,28, merged 2026-12-23** (`20-פפירוס-ברמנר-רינד/annotated-BR1.rtl.md`): `nn snḏ=k` `לא תירא` (nn + sḏm=f, a negated future); rnp `צעיר` (`רענן` is wꜣḏ's); smꜣ (tla134180) `התחבר`, ẖnm (tla123420)
+  `התאחד`; nw `מועד` beside tr `עת`; tni̯ `נישא`; s.t-ꜥ `נֶגַע`; mj-n.tj nn ḫpr=f `כאילו לא נהיה`; tš `נעלם`; wr-mrw.t `גדול־האהבה`; wpi̯-ẖ.t `פֶּטֶר־בטן`; ḫsr (of an evil) `גירש`; `אֵבֶל` always vocalized ("but"); a promise with r + infinitive ends in a full stop.
+  **Ruling (the coordinator):** `sp-2` the intensifier (tla70011: `ḏr-ꜥ sp-2`, `qꜣi̯ sp-2`) = the Hebrew word itself twice (`מכבר, מכבר`); `sp 2` / `sp 4` the direction to repeat (tla854543) = `– פעמיים` / `– ארבע פעמים`.
+- **16.7.2 Translator 1, BR1 2,1–9,12, merged 2026-12-23** (the full list with lemma ids: `20-…/project.md`, "Proposals"). Binding for the later parts: ḫy `עולל`, ḥwn `עלם`, sḏ.tj `נער`, nww `ילד`, msṯ `יליד`, jty `ריבון`, bj.tj `מלך־הצפון`,
+  ḥqꜣ-ḏ.t `שליט־העד`, nb-nḥḥ `אדון־הנצח`, dšr.w `האדומים` (Seth's band), njk `בן־העונש`, Tebeh `תֶּבֶּהּ` ★; pẖr `סבב`, ḫsf `הדף`, wdi̯ + sḏm=f `גרם ש־`, jnq `כרך`, ms `הוביל`, ḫpi̯ `חלף`, ḥtm (tw) `השלים (את עצמו)`, jꜥb `קיבץ`, sꜣq `אסף`, nbj `יצק`,
+  mki̯ `נצר`, wšb ḥr `ענה בעד`, sḥꜣp `החביא`, jmn `הסתיר`, bꜥḥ `הציף`; nn.t `שחקים`, sꜣṯ.w `קרקע`, šn `חוג`, ḫb.t `גרדום`, ꜥḏ `שחיטה`, rḏw `הפרשה`, ḫm `דביר`; the mourning words pr.t `אֵבֶל` ★, bjf `התייפח`, nḫi̯ `ספד`, mꜣṯ `הגה` / `הגיג`,
+  mḥi̯ `דאג`, wꜥ.w `בדידות`, smꜣ.wt `עלטה`, jhꜣy `הוֹי`, hy n=k `הידד לך`.
+  **Rulings:** jwḥ (tla23000) `השקה` (KH, NF; so `הציף` is bꜥḥ's alone); `גדול־האהבה` for wr- and ꜥꜣ-mrw.t both (synonyms, a note), ꜥšꜣ-mrw.t `רב־האהבה`; `הרחיק` for dr and sḥri̯ both (the corpus's older practice); ḫpr.w `צורה` in the Songs, `הוויה` in BR5.
+- **16.7.3 Translator 1, BR1 9,13–17,12, merged 2026-12-23** (the full list with lemma ids: `20-…/project.md`, "Proposals", the second half). Binding for BR3–BR7: sšp `אור` / `האיר`, mꜣw.t `אלומה`, jꜣḫ.w `אורה`, ḥḏḏ.wt `נוגה`, snk.w `אפלה`, psḏ `זהר`
+  (the Eye's name ꜣḫ.t stays `הזוהרת`), wbn `זרח`, ꜥpi̯ `דאה`, sp-tpj `הפעם הראשונה`; jꜣkb `התאבל`, ḥꜣb `אבל על`; **ḥꜥj `עלז`** (NU, UN), hnw `צהל`, hn `צהלה`, ḫntš `חדה` / `חדווה`, ṯḥḥw.t `שמחה`; ꜣbi̯ (tla73) `חפץ`, the call hꜣy `הֵי`, jhꜣy `הוֹי`, dwꜣ `הילל`;
+  the body: qs `עצם`, jnm `עור`, ṯz.t `חוליה`, sꜥḥ `גוף חנוט`, ṯꜣz `קשר`; mfkꜣ.t `טורקיז`, ḫsbḏ `ספיר`, bjꜣ `מתכת`, ꜥntjw `מור`, kꜣp `מוגמר`; sḏb `תקלה`, jri̯-ḏw `עושה־הרע`, hꜣy `הַנּוֹעֵר`, nkn `חבלה`, smꜣ.yt-Nbḏ `חבורת נבג׳`; mꜣꜣ-sḏm `החוזה־השומע`,
+  rs-wḏꜣ `המקיץ שלם`, tꜣ-nṯr `ארץ־האל`, ṯsi̯ tw `הרם את עצמך`, Wp-wꜣ.wt `וֶפְּוָאוּת`, Jsdn `אִסְדֶּן`, Ꜣh.t `אִיהֶת`, šnty.t `שֶׁנְתָּאִית`.
+  **Rulings:** §16.4's `צהלו` for ḥꜥj goes; `האיר` for sšp, sḥḏ and ḥꜣi̯ (one act, a note where two meet); `השלים` for ḥtm "complete" and swḏꜣ (15,7); `הוליד` for bnn and wtṯ (older precedent); smsw `בכור` of Osiris (WE 9,7, NU4 85.9; the `בכיר` of §13 is the Pyramid Texts').
+- **16.7.4 Translator 2, BR2 and BR3, merged 2026-12-23** (the full lists with lemma ids: `20-…/project.md`, BR2 and BR3, "Proposals"). Binding for BR4–BR7 and PI: ḥm-nṯr `כוהן` (never `נביא`), ḥm-nṯr-tp.j `הכוהן הראשון`, wꜥb `הכוהן־הטהור`, jt-nṯr `אבי־האל`, ḥꜣ.tj-ꜥ `הנגיד` (PI: look, a Libyan prince may need `רוזן`),
+  sꜣ "phyle" `משמרת`, jtn.w `סגן`, jḥy.t `נגנת־המנענע`; šfd / šft `מגילה`, qbḥ `מי־צינה`, stj.t `קרני־האור`, ꜥbꜣ `אבן־הקורבן`, mnmn (trans.) `טלטל`, rwj `הסיר`, nn ski̯ `בלי אובדן`, jꜥb of a corpse `קיבץ`; Sokar `סוֹכַּר` ★, štꜣ.yt `מקום־הסתר`, ḥnw `הַחֶנוּ`, the bark wjꜣ `צִי`, mskt.t `מֶסְקְטֶת`,
+  wrd-jb `עייף־הלב`, pꜣw.tj `קדמון`, nb-snḏ `אדון־היראה`, stni̯ `מוכתר`; Hathor `גבירת־הקרניים`, `הזהובה`, ḥn.wt `גברת`; sḫm m `שלט ב־`, ḥꜣbi `חגג`, snj tꜣ `נשק את הארץ`, sꜣ-tꜣ `חסות־הארץ`, stp-sꜣ `פרישת־חסות`, šdi̯ "recite" `קרא`, mnj.t `יתד־עגינה`, ḫḫ `צוואר`, `m rn=s pwy n X` `בשמה זה, "X"` (pfy `ההוא`).
+  A place name that is an ordinary word is translated where the ritual plays on it (`ראש־הבקר`, `הטורקיז`, `החומה`, `האגם האדום`). **For the finalization:** sfj `תינוק` / nḫn `פעוט` (BR1), `תינוק` (AN, IP); Bastet `בָּאסְטֶת` (NU1, BR3) / `בַּסְטֶת` (NF 9); ḥm-nṯr `משרת־האל` (NU2 1.13).
+- **16.7.5 Translator 3, BR4, merged 2026-12-23. The litany's table is now the one in `20-…/project.md` ("BR4–BR7: the litany's table")**: 111 lemma ids, checked against the base by script; it replaces §16.3 wherever they differ. Changed against §16.3: šp "perish" (153630) `נספה` (`אבד` is ski̯'s);
+  dndn `זעף` (`זעם` is ꜣd's); ꜣm(m) `כווה`, `כווייה` (`להט` is hh's); wsḥ 49780 "burn" `שדף` / 49010 "slaughter" `גזם`. New: ḫnfy `הוקיד` / `יקוד`, hwt `פיחם`, wps `קלה`, nsr (verb) `לִהֵב`, psi̯ `בישל`, sti̯ `ירה`, qnqn `חבט`, mḏd `פגע ב־`, sꜣw `ניפץ`, sd `שבר`, ḫnj `נעל`, sjꜣd `שיתק`, rdḥ `הבעית`,
+  wnwn `התקדם נגד`; mḏꜣ.t `ספר` (in this book and its title), sb-n-sḏ.t `שילוח־לשלהבת`, jm.j-krjw=f `אשר־במקדשו`, krjw `מקדש`, sḏb `תקלה`. For the other texts: js.t `צוות`, mꜣꜥ `הפליג`, ꜥḥꜥ (40380) `צהריים`, sšm (144990) `נוהל`, šn (155940) `חבל`, šnꜥ `עבים`, twr `מזוקק`.
+  **For the finalization:** dndn is `זעם` in NU9 145.58; sꜣw `שבר` in AM, AN; mḏꜣ.t `מגילה` in HC, UN, LR (by sense: kept).
+- **16.7.6 Translator 3, BR5, merged 2026-12-23** (the clause table and the Proposals: `20-…/project.md`). ḫpr / ḫpr.w / Ḫpr.j `נִהְיָה` / `הֲוָויָה`, `הֲוָויוֹת` (always vocalized) / `חֶפְּרִי`; bw pwy `במקום הזה`; `קשרתי אותם מתוך נוּן, ברפיון`; `לא מצאתי מקום אשר אעמוד בו`; m nṯr wꜥ `כְּאֵל אחד`; jr.w `העשויים`; ꜣḫ.n=j m jb=j `הייתי לאָח בלבי`;
+  pꜣw `קדם`, pꜣw.t `קדמות`, pꜣw.tj `קדמון`; `אדון הכל, אומר הוא`; the acts of begetting plainly (`אוֹנֵן`, `הזדווג`, `טיפת־זרע`). The litany's table gained its "Added in BR5" block (binding for BR6–BR7).
+- **16.7.7 Translator 3, BR6 and BR7, merged 2026-12-23: pBremner-Rhind drafted whole.** The litany's table is settled (324 lines counted by script, no verb missing). The 29 names of Apophis: one rule (a sense given by the TLA is translated, a doubtful one starred, an opaque name transcribed) and a numbered table in `20-…/project.md`, "BR7: the names of Apophis"; `אפופיס הנופל, X.`
+  Hymn: ršw `שמחה`, ꜣw.t-jb `שמחת־לב`, nḏm `נעם`, jhꜣy `רינה`. For PI: the rage words keep the table (ḫꜥr `קצף`, ꜣ.t `הסתערות`); mḥ.w (tla73860) `רוח הצפון`; ḥm.t=s `הוד מלכותה`.
+- **16.7.8 Translator 4, PI A1.1–84, merged 2026-12-23** (tables (a) people, titles, places and (b) formulas: `21-…/project.md`; they bind both halves). nswt `מלך` for Piye and the four others alike; ḥꜣ.tj-ꜥ `הנגיד` (the Libyan princes too: §16.7.4's doubt is settled), jr.j-pꜥ.t `הנסיך`, wr `גדול`, wr-n-Mꜥ `גדול־המא`, ḥqꜣ-ḥw.t `שליט־אחוזה`;
+  nꜥi̯ `שט` / ḫdi̯ `הפליג צפונה` / wḏꜣ `נסע`; ḫꜣy.t `ערמת־פגרים` (SS); gwꜣ `צר על`, whn `הרס`, ṯrry `סוללה`, sbtj `ביצורים`, jnb `חומה`, sꜣ `קיר`, qn `תקיף`, nhdh `בהלה`; places: a name built on a god's or a king's name `בית־…`, an opaque one `פֶּר־…`.
+  **Rulings:** wꜣ.t `אורח` in PI 52 and 82 (AM, KH `דרך החיים` kept: the proverb's own phrase); wn / sš both `פתח`, nḫ.w / nḫt both `חזק`: synonyms, accepted. `sp 2` inside speech = the words twice (as §16.7.1).
+- **16.7.9 Translator 4, PI 85–159, merged 2026-12-23: the stela whole** (the tables and the Proposals: `21-…/project.md`). ꜥmꜥm (150) `טמאים` (the text sets them against Nimlot, who is wꜥb `טהור`; `ערלים` in the note); sꜣṯ `קרקע`, ṯsm `מעקה`, ḥsmn `נתרון`, pr-dwꜣ.t `בית־הבוקר`, šꜥy-qꜣi̯ `החול־הגבוה`, ꜥnḫ nṯr `שבועת אל`, ẖr-ḏbꜥ `תחת־אצבע`,
+  jws.w `פלס`, qd.t `קדט`, `בלי ידיעתו / ידיעתך`; Letopolis (written Sḫm) `סֶחֶם` / BD `חֶם`. Licences added: tla33370 (`יאור`), sdb (`בגד`), sšr-nswt (`שֵׁשׁ־המלך`), `נביא` "we will bring" (jni̯ =n), the place Ḥry-pꜣ-dmj.
+- **16.7.10 Translator 5, HK and LD, merged 2026-12-23** (the tables of people, places, measures: `22-…/project.md`; the frames of LD: `23-…/project.md`). ḥm-kꜣ `משרת־הכָּא`; `ꜥḥꜣ ṯw zp-2` `היזהר, היזהר!` (not §16.5's `מאוד`), `m ꜥm jb=k` `אל תסיח את לבך מ־`; ḥbs.wt `פילגש`, ꜥq.w `מנות`, qdb `חכירה`, šnꜥ.t `ערך`, jp `מנה על`, jkn `תחח`, šm.w `עונת־הקציר`; bꜣk.t "maid" `אָמָה`, with a suffix always vocalized (`אֲמָתָהּ`), `אֲמַת־הבית`;
+  letter frames `מצבך כְּחַי, אלפי אלפים פעמים!` (vocalized: "my strength"), `יעשה למענך X`, `ינעים X את לבך בחיים`, `יהי כבודך טוב לפני הכָּא של X`. LD: `מה עשיתי נגדך?`, `הרי ראי`, `ישפטו אותך עמי`, `כמנהג X`, `אוי, לא איתנה אִיחְתַּאי`; ꜥfd `ארון` (the loanword `תֵּבָה` is ḏbꜣ.t's). Splits by sense: mrḥ.t `שמן` / `משחה`; š `אגן` / `אגם`; spꜣ.t `אחוזה` / `מחוז`; šdi̯ `גבה` in accounts.
+- **16.7.11 Reviewer 1 (BR1–BR3; 19 of 597 lines changed), merged 2026-12-23. Amends §16.7.2–§16.7.3:** ḫsf "punish" (the editor's supplement in 2,19 = 6,21) `ייסר` (`הדף` stays "ward off"); sṯꜣ.w `התקפה` (AH 2,3); sḫnti̯ `קידם`; nḏ (tla90910) `קיבל` / "greet" `ברך את פני`; dndn `זעף` in the Songs too; ḫsf.w "approach" `התקרבות`; a promise in sḏm=f is a future (`תהיה מוגן`), the stative `מוגן אתה`.
+- **16.7.12 Reviewer 2 (BR4–BR7; 58 of 324 lines changed), merged 2026-12-23. Amends §16.7.5–§16.7.7** (the rows marked (R2) in the two tables of `20-…/project.md`): nnw (tla84700) `לאות` in both places (`מתוך נוּן, מתוך הלֵּאוּת`; not `ברפיון`); ꜣḫ.n=j m jb=j `גברתי בלבי` (the verb tla200; not "I was an akh"); `כשנהייתי – (כך) נהייתה ההֲוָויָה`; ḥn.tj `זמן אין־תכלית`; sḫnti̯ m-ḥr `קוּדַּם … לפניי`;
+  jmi̯=k a prohibition, `אל` + future; ḫft Rꜥw + sḏm=f `כאשר רַא …`; sḫm r `שלט על` / sḫm m `שלט ב־`; ḥkꜣ (verb, an enemy) `הטיל קסם ב־`; dp.t `אונייה`; nqm `דאב` (the root עצב is reserved: the gate now sees `תתעצב`). The fifth-day dossier's AP carries the whole's 17 lines since this merge.
+  **For the finalization:** nn.wt `רפיון` in NU5 64L.36, if it is the same word.
+- **16.7.13 Reviewer 3 (PI; 66 of 178 lines changed, 16 of them only in vowels or punctuation), merged 2026-12-23. Amends §16.7.8–§16.7.9** (rows marked (R3) in the tables of `21-…/project.md`): `wn.jn … ḥr sḏm` `ואז היו …`; the narrative infinitive a past; tp n `אשר בראש`; `mj ꜥšꜣ=sn` `ככל ריבוין`; nḫt (87620) `חוזק`; wꜣ.t `אֹרַח`, pl. `אֳרָחוֹת` (unvocalized "guest", "women guests");
+  always vocalized in PI: `כֵּמֶת`, `וֶנוּ`, `הַמָּא`, `אִתְ־תָּאוִי`. 150 `טמאים` stays on the base's lemma; the contrast with wꜥb proves nothing either way (the note says so). **Ruling:** nm.t `בית־המטבחיים` in PI too. **For the finalization:** nm.t `ספסל־הטבח` in AM 15.3; `כמת` vocalized or not across the corpus.
+- **16.7.14 Reviewer 4 (HK 43 of 135, LD 35 of 81 lines changed), merged 2026-12-23. Amends §16.7.10:** ḫr=k sḏm=k `עליך ל…`; `הֵנָּה` "hither" vocalized; sḫm jb `נועז־לב` (MR E109); in LD a written article or possessive before a lost noun is `ה־[…]` (project 19's practice), a restored one `[…]`; the coffin masculine, the woman feminine.
+  **For the finalization:** sḫm-jb `שולט־הלב` in IP 11,13; ḫnti̯ `העפיל דרומה` (SI, PI) / `הפליג דרומה` (LR, HK).

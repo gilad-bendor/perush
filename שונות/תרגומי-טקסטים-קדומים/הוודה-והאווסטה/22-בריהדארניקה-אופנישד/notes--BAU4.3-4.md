@@ -43,7 +43,7 @@ A smaller TITUS-K difference in 4.4.22l–m: it has *brahmacaryeṇa* and joins 
 | *na tu tad dvitīyam asti tato 'nyad vibhaktaṃ yat X-et* | `אבל אין שם שני, אחר ממנו, נפרד, שהוא יוכל לראות.` | 4.3.23c–30c |
 | *atha ye śataṃ X ānandāḥ sa eka Y ānandaḥ* | `ומאה עונגים של X – הם עונג אחד של Y` (*loke*: `בעולם`) | 4.3.33b–i (TU2 2.8) |
 | *yaś ca śrotriyo 'vṛjino 'kāmahataḥ* | `וגם של בקי־הוֵדָה, שאינו עקום, שלא הוכה בחשק.` | 4.3.33f, h, j |
-| *eṣa brahmalokaḥ samrāṭ* | `זה עולם הנֹּסַח, מלך עליון` | 4.3.32b, 33l, 4.4.23j |
+| *eṣa brahmalokaḥ samrāṭ* | `זה עולם בְּרַהְמַן, מלך עליון` | 4.3.32b, 33l, 4.4.23j |
 | *yatraitad ūrdhvocchvāsī bhavati* | `כשהוא (הגוסס) מתנשם כלפי מעלה.` | 4.3.35b, 38c |
 | *ekībhavati na X-atīty āhuḥ* | `'הוא נעשה אחד; אינו רואה,' אומרים.` | 4.4.2a–h |
 | *evam evāyam ātmedaṃ śarīraṃ nihatyāvidyāṃ gamayitvā* | `כך ממש הנפש הזאת, אחרי שהפילה את הגוויה הזאת והוליכה (אותה) אֶל אי־הידיעה,` | 4.4.3b, 4b |

@@ -7,10 +7,10 @@ Three passes done: (a) fidelity (every distinct gloss of the פירוק read as 
 - ***ati-*, the thread of 3.1–3.6:** `אֶל מעבר` everywhere: *ati-√muc* `השתחרר אֶל מעבר` (1.3.12b), *mukti* / *atimukti* / *atimokṣa* `השחרור` / `השחרור־מעבר` / `שחרורי־המעבר` (as `השילוח־מעבר`, 1.4.6), *ati-√ned* `גלש אֶל מעבר`, *ati-√prach* `שאל אֶל מעבר`.
   Only *atigraha* is `אוחז־על` (as `מלכות־העל`): "over-grasper", the stronger one; `אוחז־מעבר` says nothing in Hebrew.
 - ***ati-√i*** (3.5.1e) `עבר אֶל מעבר ל־`: hunger, grief and death are passed, not outdone. A split from `עלה על` (1.3.1c, a rival).
-- ***brahmiṣṭha*** `הגדול בנֹּסַח`: short, keeps *brahman*. *anūcānatama* `הבקי ביותר בוֵדָה` (*anūcāna* `בקי־הוֵדָה`).
+- ***brahmiṣṭha*** `הגדול בִּבְרַהְמַן`: short, keeps *brahman*. *anūcānatama* `הבקי ביותר בוֵדָה` (*anūcāna* `בקי־הוֵדָה`).
 - ***ud-√aj*** `נהג החוצה` (3.1.2; again 3.7.1o *udajase*): a split from RV `גירש החוצה` (Vala's cave), which in prose reads "expel". ***dhṛ*** + infinitive `התחיל` (as 1.2.5c).
 - ***X-ena āptam* / *abhipannam*:** turned active: `את כל זה השיג X, על כל זה גָּבַר X`, so that *āpta* – *āpti* `השיג` – `להשגת` shows. *yad idam …* opening a question: `הרי …` (3.1.3–6, 3.2.10, 3.6.1b).
-- ***ṛtvij*** beside a priest's title: `בכוהן, הוא כוהן־הקריאה,`. The four priests by the corpus (`כוהן־הקריאה`, `כוהן־המעשה`, `כוהן־הזמרה`, `כוהן־הנֹּסַח`).
+- ***ṛtvij*** beside a priest's title: `בכוהן, הוא כוהן־הקריאה,`. The four priests by the corpus (`כוהן־הקריאה`, `כוהן־המעשה`, `כוהן־הזמרה`, `כוהן־בְּרַהְמַן`).
 - ***sampad*** `התאמה` (ŚB 1.2.3 7b): likeness by number. *puronuvākyā* / *yājyā* `פסוק־ההזמנה` / `פסוק־הנסך` (AB 7), *śasyā* `פסוק־הדקלום` (*śastra* `דקלום`). *dakṣiṇataḥ* `מדרום` ("right" in the note).
 - ***cakṣus*** `הראייה` (the faculty) in 3.1.4, 3.2.5, 3.2.13. ***dṛṣṭi*, *śruti*, *mati*, *vijñāti*** (3.4.2) `הראייה`, `השמיעה`, `המחשבה`, `ההבנה`: the same nouns as the faculties, so that the root repeats in each line.
 - ***prāṇiti* / *apāniti* / *vyaniti* / *udaniti*** `נושם החוצה` / `פנימה` / `לכל עבר` / `מעלה` (1.5.23e), against Hume's "in" / "out".
@@ -38,7 +38,7 @@ Three passes done: (a) fidelity (every distinct gloss of the פירוק read as 
 | *cakṣuṣā hi rūpāṇi paśyati* | `כי בראייה רואים צורות.` (= 3.9.20g) | 3.2.5c |
 | *apa punarmṛtyuṃ jayati (ya evaṃ veda)* | `הוא מנצח את המָוֶת החוזר (– מי שיודע כך)` | 1.2.7o, 3.3.2j |
 | *tam apṛcchāma ko 'sīti* | `שאלנו אותו: 'מי אתה?'` (= 3.7.1d) | 3.3.1d |
-| *yat (eva) sākṣād aparokṣād brahma ya ātmā sarvāntaras taṃ me vyācakṣva* | `את הנֹּסַח (עצמו) שלנגד העין, לא מעבר לעין, את הנפש שבתוך הכול – אותה פרש לי!` | 3.4.1b, 3.4.2b |
+| *yat (eva) sākṣād aparokṣād brahma ya ātmā sarvāntaras taṃ me vyācakṣva* | `את בְּרַהְמַן (עצמו) שלנגד העין, לא מעבר לעין, את הנפש שבתוך הכול – אותה פרש לי!` | 3.4.1b, 3.4.2b |
 | *eṣa ta ātmā sarvāntaraḥ* / *sa ta ātmā sarvāntaraḥ* | `זו הנפש שלך, שבתוך הכול.` / `הוא הנפש שלך, שבתוך הכול;` | 3.4.1c / d |
 | *katamo yājñavalkya sarvāntaraḥ* | `"איזו היא, יָאגְ'נַוַלְקְיָה, שבתוך הכול?"` | 3.4.2d |
 | *ato 'nyad ārtam* | `מה שאחר ממנה – דווי.` (= 3.7.23e) | 3.4.2j |

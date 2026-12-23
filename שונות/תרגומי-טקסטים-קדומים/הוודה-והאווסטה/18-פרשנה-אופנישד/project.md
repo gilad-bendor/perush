@@ -33,7 +33,7 @@ The whole Praśna Upaniṣad, 251 lines: `annotated-PRU.rtl.md`, intro, head; bu
 - *rayi* `עושר` (RV precedent, one Hebrew, "matter" in the note) and *prāṇa* `נשימה`; the hymn 2.5–2.13 addresses the breath in the 2nd person feminine.
 - The five breaths with TU's words (*apāna* `הנשימה־הנכנסת` against Hume's "out-breath", noted); *mātrā* `יסוד` (MAU); *kalā* `חלק` (SVU); *oṃkāra* `צליל־האוֹם`.
 - *puṇya* `כשר` (`טוב` is gated, the root ברך is *āśis*'s); **KSU2 2.3.2a changed from `מבורך` to `כשר`** to match (it had passed the gate only because *jānu* in the same line licenses ברך).
-- Others: *svadhā* (the fathers) `סְוַדְהָא`; *vahni* `מוביל`; *raśmi* `מיתר` (RV, ISA); *grāma* `יישוב`; *iṣṭāpūrta* `הזבחים ומעשי הנדיבות`; *pitṛyāṇa* `דרך־האבות`; *brahmacarya* `הליכה־בנֹּסַח`; *śraddhā* `אמונה`; *pādodara* `הזוחל` (`נחש` is *ahi*'s).
+- Others: *svadhā* (the fathers) `סְוַדְהָא`; *vahni* `מוביל`; *raśmi* `מיתר` (RV, ISA); *grāma* `יישוב`; *iṣṭāpūrta* `הזבחים ומעשי הנדיבות`; *pitṛyāṇa* `דרך־האבות`; *brahmacarya* `הליכה־בִּבְרַהְמַן`; *śraddhā* `אמונה`; *pādodara* `הזוחל` (`נחש` is *ahi*'s).
 
 ### Base problems (GRETIL against Hume 1921)
 - No commentary words found inside the root text.

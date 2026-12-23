@@ -1,0 +1,15 @@
+# Rigveda 5.84 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	báḷ itthā́ párvatānāṃ	`báṭ` – báṭ (invariable) ‖ `itthā́` – itthā́ (invariable) ‖ `párvatānām` – párvata- (nominal stem; GEN.M.PL)
+1b	khidrám bibharṣi pr̥thivi	`khidrám` – khidrá- (nominal stem; ACC.N.SG) ‖ `bibharṣi` – √bhr̥- (root; SG.2.IND.PRS.ACT) ‖ `pr̥thivi` – pr̥thivī́- (nominal stem; VOC.F.SG)
+1c	prá yā́ bhū́mim pravatvati	`prá` – prá (invariable; LP) ‖ `yā́` – yá- (pronoun; NOM.F.SG) ‖ `bhū́mim` – bhū́mi- (nominal stem; ACC.F.SG) ‖ `pravatvati` – pravátvant- (nominal stem; VOC.F.SG)
+1d	mahnā́ jinóṣi mahini	`mahnā́` – mahimán- (nominal stem; INS.M.SG) ‖ `jinóṣi` – √ji- 2 ~ jinv- (root; SG.2.IND.PRS.ACT) ‖ `mahini` – mahín- (nominal stem; VOC.F.SG)
+2a	stómāsas tvā vicāriṇi	`stómāsaḥ` – stóma- (nominal stem; NOM.M.PL) ‖ `tvā` – tvám (pronoun; ACC.SG) ‖ `vicāriṇi` – vicārin- (nominal stem; VOC.F.SG)
+2b	práti ṣṭobhanty aktúbhiḥ	`práti` – práti (invariable; LP) ‖ `stobhanti` – √stubh- (root; PL.3.IND.PRS.ACT) ‖ `aktúbhiḥ` – aktú- (nominal stem; INS.M.PL)
+2c	prá yā́ vā́jaṃ ná héṣantam	`prá` – prá (invariable; LP) ‖ `yā́` – yá- (pronoun; NOM.F.SG) ‖ `vā́jam` – vā́ja- (nominal stem; ACC.M.SG) ‖ `ná` – ná (invariable) ‖ `héṣantam` – √heṣ- (root; ACC.M.SG.PRS.ACT.PTCP)
+2d	perúm ásyasy arjuni	`perúm` – perú- (nominal stem; ACC.M.SG) ‖ `ásyasi` – √as- 2 (root; SG.2.IND.PRS.ACT) ‖ `arjuni` – árjuna- (nominal stem; VOC.F.SG)
+3a	dr̥ḷhā́ cid yā́ vánaspátīn	`dr̥ḷhā́` – √dr̥h- (root; NOM.F.SG.PTCP-ta) ‖ `cit` – cid (invariable) ‖ `yā́` – yá- (pronoun; NOM.F.SG) ‖ `vánaspátīn` – vánaspáti- (nominal stem; ACC.M.PL)
+3b	kṣmayā́ dárdharṣy ójasā	`kṣmayā́` – kṣám- (nominal stem; INS.F.SG) ‖ `dárdharṣi` – √dhr̥- (root; SG.2.IND.PRS.ACT.INT) ‖ `ójasā` – ójas- (nominal stem; INS.N.SG)
+3c	yát te abhrásya vidyúto	`yát` – yá- (pronoun; ACC.N.SG) ‖ `te` – tvám (pronoun; GEN.SG) ‖ `abhrásya` – abhrá- (nominal stem; GEN.N.SG) ‖ `vidyútaḥ` – vidyút- (nominal stem; NOM.F.PL)
+3d	divó várṣanti vr̥ṣṭáyaḥ	`diváḥ` – dyú- ~ div- (nominal stem; GEN.M.SG) ‖ `várṣanti` – √vr̥ṣ- (root; PL.3.IND.PRS.ACT) ‖ `vr̥ṣṭáyaḥ` – vr̥ṣṭí- (nominal stem; NOM.F.PL)

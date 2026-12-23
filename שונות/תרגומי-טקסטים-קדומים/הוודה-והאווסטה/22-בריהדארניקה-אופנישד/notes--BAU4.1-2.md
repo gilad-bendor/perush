@@ -22,14 +22,14 @@ Three passes done: (a) fidelity (the פירוק read entry by entry, in place), 
 | Sanskrit | Hebrew | First copy |
 |---|---|---|
 | *yad eva te kaścid abravīt tac chṛṇavāma* | `כל מה שאמר לך מישהו – את זה נשמע נא.` | 4.1.3a (4.1.2a without `כל`) |
-| *abravīn me N X vai brahmeti* | `אמר לי N: 'X הוא הנֹּסַח.'` | 4.1.2b |
+| *abravīn me N X vai brahmeti* | `אמר לי N: 'X הוא בְּרַהְמַן.'` | 4.1.2b |
 | *yathā mātṛmān pitṛmān ācāryavān brūyāt tathā tad N abravīt* | `כמו שיאמר מי שיש לו אם, שיש לו אב, שיש לו מורה – כך אמר זאת N:` | 4.1.2c |
 | *a-X-ato hi kiṃ syāt* | `כי מה יהיה למי שאינו X?` | 4.1.2d |
 | *abravīt tu te tasyāyatanaṃ pratiṣṭhām* / *na me 'bravīt* | `אבל האם אמר לך מה מעונו ומה בסיסו?` / `לא אמר לי.` | 4.1.2e / f |
 | *ekapād vā etat samrāṭ* / *sa vai no brūhi yājñavalkya* | `בעל רגל אחת הוא, מלך עליון.` / `אמור אתה לנו, יָאגְ'נַוַלְקְיָה!` | 4.1.2g / h |
 | *X evāyatanam ākāśaḥ pratiṣṭhā Y ity enad upāsīta* | `X עצמו הוא מעונו, החלל בסיסו; יסגוד לו (איש) כ'Y'.` | 4.1.2i |
 | *kā Y-tā yājñavalkya* / *X eva samrāḍ iti hovāca* | `מה עושה אותו ל'Y', יָאגְ'נַוַלְקְיָה?` / `"X עצמו, מלך עליון," אמר.` | 4.1.2j / k |
-| *X vai samrāṭ paramaṃ brahma* / *nainaṃ X jahāti* | `X, מלך עליון, הוא הנֹּסַח העליון.` / `X אינו עוזב אותו;` | 4.1.2n / o |
+| *X vai samrāṭ paramaṃ brahma* / *nainaṃ X jahāti* | `X, מלך עליון, הוא בְּרַהְמַן העליון.` / `X אינו עוזב אותו;` | 4.1.2n / o |
 | *sarvāṇy enaṃ bhūtāny abhikṣaranti* / *devo bhūtvā devān apyeti* / *ya evaṃ vidvān etad upāste* | `כל היצורים זורמים אליו;` / `הוא נעשה אֵל, ונכנס אֶל האֵלִים –` / `מי שיודע כך וסוגד לזה.` | 4.1.2p / q / r |
 | *hastyṛṣabhaṃ sahasraṃ dadāmi* | `אלף (פרות), עם פר כפיל, אני נותן,` | 4.1.2s |
 | *pitā me 'manyata nānanuśiṣya hareta* | `אבי חשב: 'בלי ללמד – אין לקחת.'` | 4.1.2t |

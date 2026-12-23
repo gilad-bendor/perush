@@ -396,7 +396,8 @@ YH 35.2 = 41.7 (the latter is outside the scope).
 
 ### 11.5 Y 47–50 (T1, part 4; merged 2026-11-09)
 - **Revisions of earlier lines:** *guš-* `האזין` (29.8a, 31.18a, 31.19a); CAB's run-together *yə̄gūšahuuā* /
-  *yaϑāgūšahuuā* read as *gūšahuuā tū* "listen, you!" (the clear 49.7b): 29.7c, 44.2c, 49.6c `הַאֲזֵן (אתה)!`;
+  *yaϑāgūšahuuā* (29.7c, 39.4a, 44.2c, 49.6c, 53.5b, 53.6a): since 2026-12-23 read as Geldner's *ī*, a particle left untranslated;
+  `הַאֲזֵן אתה` only at 49.7b (`../reports/round-10/run-7--avestan-control-check.md`);
   44.6c *dəbązaitī* `מבססת?` (*dəbązah* `ביסוס`).
 - **Key lines:** Y 47.1 the Aməṣ̌a Spəṇtas all in the instrumental (`ב־`); 48.1b *ąsaš́utā* `…`; 48.9b copies 32.16b;
   50.8b `אבוא, מַזְדָּה, בידיים פרושות,` (28.1a, 28.2a).

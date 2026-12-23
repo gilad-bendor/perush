@@ -1,0 +1,15 @@
+# Rigveda 5.70 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	purūrúṇā cid dhy ásti-	`purūrúṇā` – purūrú- (nominal stem; INS.N.SG) ‖ `cit` – cid (invariable) ‖ `hí` – hí (invariable) ‖ `ásti` – √as- 1 (root; SG.3.IND.PRS.ACT)
+1b	ávo nūnáṃ vāṃ varuṇa	`ávaḥ` – ávas- (nominal stem; NOM.N.SG) ‖ `nūnám` – nūnám (invariable) ‖ `vām` – tvám (pronoun; GEN.DU) ‖ `varuṇa` – váruṇa- (nominal stem; VOC.M.SG)
+1c	mítra váṃsi vāṃ sumatím	`mítra` – mitrá- (nominal stem; VOC.M.SG) ‖ `váṃsi` – √vanⁱ- (root; SG.1.INJ.AOR.MED) ‖ `vām` – tvám (pronoun; GEN.DU) ‖ `sumatím` – sumatí- (nominal stem; ACC.F.SG)
+2a	tā́ vāṃ samyág adruhvāṇā-	`tā́` – sá- ~ tá- (pronoun; ACC.M.DU) ‖ `vām` – tvám (pronoun; DU) ‖ `samyák` – samyáñc- (nominal stem; ACC.N.SG) ‖ `adruhvāṇā` – adruhvan- (nominal stem; VOC.M.DU)
+2b	-íṣam aśyāma dhā́yase	`íṣam` – íṣ- (nominal stem; ACC.F.SG) ‖ `aśyāma` – √aś- (root; PL.1.OPT.AOR.ACT) ‖ `dhā́yase` – dhā́yas- (nominal stem; DAT.N.SG)
+2c	vayáṃ té rudrā syāma	`vayám` – ahám (pronoun; NOM.PL) ‖ `té` – sá- ~ tá- (pronoun; NOM.M.PL) ‖ `rudrā` – rudrá- (nominal stem; VOC.M.DU) ‖ `syāma` – √as- 1 (root; PL.1.OPT.PRS.ACT)
+3a	pātáṃ no rudrā pāyúbhir	`pātám` – √pā- 1 (root; DU.2.IMP.PRS.ACT) ‖ `naḥ` – ahám (pronoun; ACC.PL) ‖ `rudrā` – rudrá- (nominal stem; VOC.M.DU) ‖ `pāyúbhiḥ` – pāyú- (nominal stem; INS.M.PL)
+3b	utá trāyethāṃ sutrātrā́	`utá` – utá (invariable) ‖ `trāyethām` – √trā- (root; DU.2.IMP.PRS.MED) ‖ `sutrātrā́` – sutrātrá- (nominal stem; NOM.M.DU)
+3c	turyā́ma dásyūn tanū́bhiḥ	`turyā́ma` – √tr̥̄- (root; PL.1.OPT.PRS.ACT) ‖ `dásyūn` – dásyu- (nominal stem; ACC.M.PL) ‖ `tanū́bhiḥ` – tanū́- (nominal stem; INS.F.PL)
+4a	mā́ kásyādbhutakratū	`mā́` – mā́ (invariable) ‖ `kásya` – ká- (pronoun; GEN.M.SG) ‖ `adbhutakratū` – ádbhutakratu- (nominal stem; VOC.M.DU)
+4b	yakṣám bhujemā tanū́bhiḥ	`yakṣám` – yakṣá- (nominal stem; ACC.M.SG) ‖ `bhujema +` – √bhuj- 2 (root; PL.1.OPT.AOR.ACT) ‖ `tanū́bhiḥ` – tanū́- (nominal stem; INS.F.PL)
+4c	mā́ śéṣasā mā́ tánasā	`mā́` – mā́ (invariable) ‖ `śéṣasā` – śéṣas- (nominal stem; INS.N.SG) ‖ `mā́` – mā́ (invariable) ‖ `tánasā` – tánas- (nominal stem; INS.N.SG)

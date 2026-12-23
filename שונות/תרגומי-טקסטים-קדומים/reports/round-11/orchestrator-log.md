@@ -5,12 +5,12 @@ Started by the Round 10 session. Plan: `translation-program.md`, "Round 11".
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (RV5) | the Rigveda, Book 5 whole | `session_01UnH1L238WrPoHqXTwaBZYB` | `translation-round-11-run-1` | 2026-12-22 22:51 UTC | running, 1 agent |
+| 1 (RV5) | the Rigveda, Book 5 whole | `session_01UnH1L238WrPoHqXTwaBZYB` | `translation-round-11-run-1` | 2026-12-22 22:51 UTC | **done** 2026-12-23 06:30 UTC (87 hymns, 2,860 pādas, every part independently reviewed + a consistency pass; report `run-1.md`, commit 4bc6dd65); archived |
 | 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | `session_01UnH1L3ZMDmJt8MwAvQHpto` | `translation-round-11-run-2` | 2026-12-22 22:51 UTC | **done** 2026-12-23 03:29 UTC (25 texts, 2,134 lines, every text independently reviewed – 198 lines changed; the new corpus `הימנוני-אינאנה-ושיריה/`; report `run-2.md`, commit 88e9a3d1); archived |
-| 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | `session_01UnH1L4UTpSSJKNnrcXmjCa` | `translation-round-11-run-3` | 2026-12-22 22:51 UTC | running, 1 agent |
-| 4 (HI3) | the Hittite rites of kingship and the dead | – | – | – | next free slot |
-| 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | – | – | – | after run 1 (same corpus and tool) |
-| 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | – | – | – | after run 4 |
+| 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | `session_01UnH1L4UTpSSJKNnrcXmjCa` | `translation-round-11-run-3` | 2026-12-22 22:51 UTC | **done** 2026-12-23 06:59 UTC (four projects, 1,315 lines, every text independently reviewed – 221 lines changed; report `run-3.md`, commit 3aa9bfb1); archived |
+| 4 (HI3) | the Hittite rites of kingship and the dead | `session_01UnH1L5NJFuygMJGsWVFWaT` | `translation-round-11-run-4` | 2026-12-23 03:30 UTC | running, 1 agent |
+| 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | `session_01UnH1L27qXirNgUgpSmozHC` | `translation-round-11-run-5` | 2026-12-23 07:00 UTC | running, 1 agent |
+| 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | `session_01UnH1L5uZhcyirmgc3pVsoc` | `translation-round-11-run-6` | 2026-12-23 06:31 UTC | **done** 2026-12-23 08:51 UTC (the Zhouyi whole, 1,340 clauses; twelve bronzes, 468; every line independently reviewed, the bronzes twice; the new corpus `סין-של-תקופת-הברונזה/`; report `run-6.md`, commit e5e742c9); archived |
 
 No run of this round waits for the user's approval.
 
@@ -30,3 +30,13 @@ No run of this round waits for the user's approval.
 - 2026-12-23 00:26 UTC: the watchdog's first firing after the reset found the three failed turns; quota `allowed` (next 5-hour reset 05:20 UTC); runs 1, 2, 3 resumed.
 - 2026-12-23 01:25, 02:25, 03:25 UTC: check-ins – all three runs working; from 03:15 a 5-hour `allowed_warning` (reset 05:20 UTC).
 - 2026-12-23 03:30 UTC: run 2 done; no question for the user. For the finalization: its ten bullets of splits; `check_bible_quotes.py` silently skips a book name written with a maqaf (`שמואל־ב`) – fix it once the parallel runs are done and re-check the folder. Run 4 (HI3) takes its slot.
+- 2026-12-23 ≈ 03:31 UTC: **the second 5-hour stop** (three agents used the window from 00:20 in ≈ 3 h 10 min). Runs 1, 3 and 4 failed on it; the 04:25 watchdog could not run. Reset 05:20; the 05:25 firing resumed all three (next 5-hour reset 10:20 UTC). Pushed before the stop: run 1 through RV 5.64 (reviewed), run 3 through Piye; run 4 had only begun.
+- 2026-12-23 05:44 UTC: the Round 10 session (`session_01UnH1L4NYNhsDFT8cR79pXS`) relays a decision of the user: in the Upaniṣads *bráhman* becomes the name `בְּרַהְמַן` (*ahaṃ brahmāsmi* `אני בְּרַהְמַן`), no longer `נֹסַח`; the Rigveda and the other older texts keep `נֹסַח`. It changes `הוודה-והאווסטה/` projects 8, 12–20, 22 on `main` itself; nobody here edits them meanwhile, and run 5 waits for its next message (commit + rules). Run 1 is not affected. The watchdog's prompt updated.
+- 2026-12-23 05:55 UTC: the user's *bráhman* decision (their typed turns of 05:39 and 05:43 UTC in the Round 10 session, checked) is on `main`, ea5bf020; merged here (`history.md`: both additions kept). Rules: `הוודה-והאווסטה/renderings.md` §11.56. The hold on run 5 ends; it still waits for run 1. Run 1 also numbered a section 11.56: told to renumber its own (11.57 on). No independent reader went over the change on `main`: for the finalization.
+- 2026-12-23 06:25 UTC: check-in – runs 1, 3, 4 working. `main` moved: Round 10.2 (another session) compared Vd 2 and the Old Avestan Yasna with avesta.org and TITUS and corrected nine lines; taken in at the next `new-child`.
+- 2026-12-23 06:30 UTC: run 1 done. Its six questions are readings, settled by the lead as drafted (the alternatives are in the notes): `questions-for-user.md`. Its seven splits are for the finalization. Run 6 (ZH4) takes the slot; run 5 (UP3) gets the next one.
+- 2026-12-23 06:31 UTC: `main` (82b25fc6) merged by hand (`history.md`, `tools.md`: both additions kept); run 6 launched.
+- 2026-12-23 06:59 UTC: run 3 done; no question that blocks; its twelve splits are for the finalization. Run 5 (UP3, the Chāndogya) takes the slot.
+- 2026-12-23 07:00 UTC: run 5 launched: all six runs are launched.
+- 2026-12-23 07:25, 08:25 UTC: check-ins – runs 4, 5, 6 working.
+- 2026-12-23 08:51 UTC: run 6 done; no question for the user, no split to change. Run 5 raised to 2 agents. A 5-hour `allowed_warning` (reset 10:20 UTC): the harmonization batches start after the reset. `check_bible_quotes.py` now reads a book name with a maqaf (tested; the whole folder: 0 problems). The finalization planned: `finalization-plan.md`.
