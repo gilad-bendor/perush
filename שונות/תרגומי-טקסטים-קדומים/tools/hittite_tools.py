@@ -75,6 +75,7 @@ import json
 import os
 import re
 import sys
+re._MAXCACHE = 50000  # the tables hold more than 512 patterns: the default cache recompiled them at every line (12× slower)
 import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))

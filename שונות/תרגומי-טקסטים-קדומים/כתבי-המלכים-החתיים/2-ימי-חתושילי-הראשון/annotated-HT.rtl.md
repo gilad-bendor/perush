@@ -797,7 +797,7 @@
 ### 19.10
 `[la-ba-a]r-na-an DUMU-ša-an {URU}ša-na-ḫu-it-ti iš-ku-na-aḫ-ḫi-iš`
 > את לַבַּרְנָה, בנו, בשַׁנַחוּוִיתָּה *סימן*.
-- **פירוק:** `[la-ba-a]r-na-an` – labarna- (title or name), acc. (mostly restored) ("את לברנה"); `DUMU-ša-an` – DUMU "son" + -šan "his", acc. ("בנו"); `{URU}ša-na-ḫu-it-ti` – Šanaḫuitta (place), d.-l. ("בשנחוויתה"); `iš-ku-na-aḫ-ḫi-iš` – iškunaḫḫ- "designate", pret. 3sg ("ייעד").
+- **פירוק:** `[la-ba-a]r-na-an` – labarna- (title or name), acc. (mostly restored) ("את לברנה"); `DUMU-ša-an` – DUMU "son" + -šan "his", acc. ("בנו"); `{URU}ša-na-ḫu-it-ti` – Šanaḫuitta (place), d.-l. ("בשנחוויתה"); `iš-ku-na-aḫ-ḫi-iš` – iškunaḫḫ- "designate", pret. 3sg ("סימן").
 
 ### 19.11
 `[EGIR-an-da-m]a-kán ARAD{MEŠ}-ŠU {LÚ.MEŠ}⸢GAL⸣.GAL ud-da-a-ar-še-et ḫu-ur-tal-li-e-er`
