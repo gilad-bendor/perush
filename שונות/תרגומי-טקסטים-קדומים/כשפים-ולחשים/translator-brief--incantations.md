@@ -56,11 +56,13 @@ The file's header (replace the bare title): `# … – תרגום מוער`, the
 
 ## 5. For the reviewer
 You did not draft these texts. Read §0–§3.
-- **Pass 0, blind:** from `KEY--source.txt` **with the related lines' Hebrew ignored**, before you open any annotated file, `project.md` or the English, write your own reading of every line to `<DATA>/KEY--blind.txt`: `label | literal rendering | who acts, on whom; tense, mood, person; doubts`. Save text by text. Then open our Hebrew and compare line
+- **Pass 0, blind:** from `<DATA>/KEY--for-blind.txt` (lines and lemmas only, no Hebrew; do not open `KEY--source.txt` yet, nor `src`), before you open any annotated file, `project.md` or the English, write your own reading of every line to `<DATA>/KEY--blind.txt`: `label | literal rendering | who acts, on whom; tense, mood, person; doubts`. Save text by text. Then open our Hebrew and compare line
   by line: each difference is our mistake, yours, or an open point. **Say in the report whether the order was kept, and for which lines.**
 - **Pass 1, fidelity** (every word, brackets, person, stem, tense; the English last), **pass 2, consistency** (`lexmap` over all the keys, `src`, `formulas`, the tables of §12; one lemma with two Hebrews, one Hebrew for two lemmas), **pass 3, the Hebrew and the apparatus** (first `heb KEY` alone; then headings,
   notes, intros: claims the lines do not carry, facts from memory, reserved words, wrong tags, SEAL misquoted). Three separate readings.
 - Fix in place, the `>` line and its bullets together, by exact-string edits. In `project.md` under `## Review`: whether pass 0 was blind; the number of `>` lines changed **per pass**; at most fifteen notable changes (`label: before → after`, why); open points. `verify KEY` 0; quotes 0. Reply in under 300 words with **the list of the commonest slips**.
 
 ## 6. The commonest slips so far
-(From earlier runs: a second Hebrew for one lemma; the last word of a line dropped; active read as passive; the wrong noun bracketed; guesses without an asterisk; plene words that read as another word; notes that say more than the line.)
+- **Known in advance:** the translators report that some hard lines were changed to follow SEAL's English without saying so (WM2.12, WM3.9–14, WM5.1–3, WM6.19–21, FH2.29–31, FH3.2–7, FH5.16'–17'); check that the line rests on the Akkadian, mark a guess, and credit SEAL in **תרגומים**. Some glosses
+  (*talīmu*, *lêmu* …) come from memory: name them as our reading unless a finished corpus (`prec`) or SEAL's lemma carries them.
+- (From earlier runs: a second Hebrew for one lemma; the last word of a line dropped; active read as passive; the wrong noun bracketed; guesses without an asterisk; plene words that read as another word; notes that say more than the line.)
