@@ -140,3 +140,9 @@ oath, the verbs, the toilette, dairy and food, the fixed strings. Coordinator's 
 taking a wife, not a purchase; `נישא` in Enki and Ninḫursaĝa is a split for the lead); *suḫ* of the hair `נזר`; *šen* "kettle"
 `קלחת`; *me-a-am* `*ידידי*` stays marked; T1's open decisions 1–8 go to the reviewer. Gates: *bappir* licenses `לחם־השכר`; a line of up
 to six words made of names is no longer "fully vocalized".
+
+### 5.2 Part 2 – T1: DIT, DIW, DIY, DIZ, BAL, DIO, DIF, DIJ (merged 2026-12-23)
+The proposals of `3-שירי-דומוזי-ואינאנה/project.md` "Part 2" are binding as written there (the frame of the jewels, the plant names,
+`ראוי־הצמרת שלי`, `נתחבק!`, `המחבצה קול תשמיע!`, `כעץ־מֵס – בחצר`, the lament words of DIJ). Coordinator: decisions 9–14 go to the
+reviewer; DIJ's reading (how the lament for Dumuzid began) stays in the notes, marked as ours; *na-gada* / *nāqidu*: `נוקד` is
+[cognate] through the Akkadian, the direction of the loan left open. The `ישר` gate is licensed by the split *si … sa₂*.
