@@ -191,7 +191,7 @@
 
 ### 10a
 `prá vo mahé mahivŕ̥dhe bharadhvam`
-> הָבִיאוּ (קדימה) לגדול שלכם, הגדל־לגדולה,
+> הָבִיאוּ (קדימה) לַגָּדוֹל שלכם, הגדל־לגדולה,
 - **פירוק:** `prá` – prá "קדימה" ("(קדימה)"); `vaḥ` – tvám, רבים יחסת הקניין ("שלכם"); `mahé` – máh- "גדול", יחסת הנתינה ("לגדול"); `mahivŕ̥dhe` – mahivŕ̥dh- "הגדל לגדולה" (*mahí* + √*vr̥dh*), יחסת הנתינה ("הגדל־לגדולה"); `bharadhvam` – √bhr̥ "לשאת, להביא", ציווי בינוני 2 רבים ("הביאו").
 - **תרגומים:** גלדנר: "Traget dem Großen, Großgewachsenen vor, schicket dem Fürsorglichen euer gutes Gedicht voraus! Komm du, der ländererfüllende (Indra), zu den vielen Clanen!"; ג'מיסון: משחק צלילים וצורות – ה־*prá* החוזרים, *mahé mahi-* (כמו ז 30.1cd), והסיום הכיאסטי *prá carā carṣaṇiprā́ḥ*, שבו ‎-prā́ḥ‎ (√*prā* "למלא") אינו קשור ל־*prá*.
 - **הערות:** √*vr̥dh* `גדל`, ומכאן *mahivŕ̥dh* `הגדל־לגדולה` (חדש).

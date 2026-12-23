@@ -20632,6 +20632,19 @@
    }
   },
   {
+   "id": "VedaWeb/rv_book_06.tei",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://raw.githubusercontent.com/VedaWebProject/vedaweb-data/main/rigveda/TEI/rv_book_06.tei",
+   "note": "VedaWeb TEI (Round 12 run 1); the TSVs are made by הוודה-והאווסטה/vedic_tools.py convert RV6",
+   "files": {
+    "VedaWeb/rv_book_06.tei": [
+     16764669,
+     "03e16cb1b8f7e06fac982b7902a860590620fb275bc71b05278d89220aaf91d9"
+    ]
+   }
+  },
+  {
    "id": "DEAPS/raw/12283.html",
    "kind": "url",
    "tier": "work",

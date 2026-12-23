@@ -5,12 +5,12 @@ Started by the Round 11 session. Plan: `translation-program.md`, "Round 12".
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (RV6) | the Rigveda, Book 6 whole | `session_01UnH1L1CHQMKzAb74ckVB4i` | `translation-round-12-run-1` | 2026-12-23 11:28 UTC | working |
+| 1 (RV6) | the Rigveda, Book 6 whole | `session_01UnH1L1CHQMKzAb74ckVB4i` | `translation-round-12-run-1` | 2026-12-23 11:28 UTC | **done** 2026-12-23 17:04 UTC (75 hymns, 2,919 pādas, every part independently reviewed from a blind reading – 184 lines changed, then a second reading of 6.1–6.34 and a consistency pass over Books 2–7; report `run-1.md`, commit f4808063); archived |
 | 2 (SU5) | the laments for Nibru and Eridug, the Dumuzid cycle completed, Lu-diĝira's elegies, A Man and his God, proverb collections 4, 5, 8, 13 | `session_01UnH1L3Bhy6w8Cgn6Van931` | `translation-round-12-run-2` | 2026-12-23 11:28 UTC | **done** 2026-12-23 13:53 UTC (11 texts, 1,471 entries, every text independently reviewed – 270 lines changed, 936 lines read blind; report `run-2.md`, commit 498754be); archived |
 | 3 (HI4) | the Hittite kings speak (I): Anitta, Ḫattušili I's Testament and Annals, the Palace Chronicle, Telipinu, the Apology of Ḫattušili III | `session_01UnH1L35X9rGw6Vb2QLQP8W` | `translation-round-12-run-3` | 2026-12-23 11:28 UTC | **done** 2026-12-23 15:52 UTC (6 texts, 1,129 entries, every text independently reviewed with a blind first reading – 303 lines changed; the new corpus `כתבי-המלכים-החתיים/`; report `run-3.md`, commit 4fc91144); archived |
-| 4 (EG5) | the love songs, the Harpers' Songs, papyrus Chester Beatty IV, the Aten hymns | – | `translation-round-12-run-4` | – | waits for a slot |
+| 4 (EG5) | the love songs, the Harpers' Songs, papyrus Chester Beatty IV, the Aten hymns | `session_01UnH1L4KeVY1hVaMzTtazG7` | `translation-round-12-run-4` | 2026-12-23 17:07 UTC | working |
 | 5 (AK3) | Standard Babylonian hymns and prayers | `session_01UnH1L1Qizh86Vs6g5KoRbx` | `translation-round-12-run-5` | 2026-12-23 13:54 UTC | working |
-| 6 (AK4) | the pre-canonical incantations | – | `translation-round-12-run-6` | – | waits for a slot |
+| 6 (AK4) | the pre-canonical incantations | `session_01UnH1L5VX6cFLMqgnu3oKPC` | `translation-round-12-run-6` | 2026-12-23 15:53 UTC | working |
 
 No run of this round waits for the user's approval.
 
@@ -30,3 +30,6 @@ No run of this round waits for the user's approval.
 - 2026-12-23 ≈ 14:21 UTC: **the first 5-hour stop** (runs 1, 3, 5; reset 15:20 UTC); the 14:25 watchdog could not run. The 15:25 firing found the three failed turns and resumed all three. Pushed before the stop: run 1 through part 7 (reviewed), run 3 with the Testament and the Palace Chronicle reviewed; run 5 nothing yet (its set-up is on its disk).
 - 2026-12-23 15:52 UTC: run 3 done and accepted (the Hittite and Egyptian verifiers and selftests pass here: its two Egyptian "hits" were its machine's missing table); no question for the user; its five splits are for the finalization. Run 6 (AK4) takes the slot.
 - **A trap for the orchestrator:** `git fetch --depth 1` of the runs' branches (15:25 UTC) cut this clone's history at a run's branch point: the operator's report then said "53 behind main", and there was no merge base for the final squash. Repaired with `git fetch --deepen=80 origin main translation-round-12`. Fetch the runs' branches without `--depth`.
+- 2026-12-23 16:25 UTC: check-in – runs 1, 5, 6 working.
+- 2026-12-23 17:04 UTC: run 1 done and accepted (the Vedic verifier, selftest and quotes pass here). Its questions 1–4 are readings, settled by the lead as drafted (the alternatives are in the notes); question 5 (*taráṇi*) is in `questions-for-user.md`. For the finalization: **535 lines of the six Rigveda books were vocalized largely by script and not read in context** (396 imperatives; the 147 distinct forms were checked): an independent reader of the changed `>` lines; masculine Dawns in the older books; the Elizarenkova headers of Book 5 (5.1, 5.31, 5.37–51). Run 4 (EG5), the last, takes the slot.
+- 2026-12-23 17:07 UTC: run 4 launched: all six runs are launched.

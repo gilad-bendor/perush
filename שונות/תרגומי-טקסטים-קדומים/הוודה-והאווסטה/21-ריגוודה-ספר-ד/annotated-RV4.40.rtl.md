@@ -81,7 +81,7 @@
 
 ### 3d
 `dadhikrā́vṇaḥ sahórjā́ táritrataḥ`
-> של דַּדְהִיקְרָא, עם השובע, העובר ועובר.
+> של דַּדְהִיקְרָא, עם השובע, הָעוֹבֵר ועובר.
 - **פירוק:** `dadhikrā́vṇaḥ` – dadhikrā́van- "דדהיקרא", זכר יחסת הקניין ("של דַּדְהִיקְרָא"); `sahá` – sahá "עם", מילית ("עם"); `ūrjā́` – ū́rj- "שובע", נקבה יחסת הכלי ("השובע"); `táritrataḥ` – √tr̥̄- "אינטנסיב: לעבור", אינטנסיב, בינוני הווה פעיל, זכר יחסת הקניין ("העובר ועובר").
 - **הערות:** ג'מיסון: בבתים 3–4 מצטברים פעלי אינטנסיב – "appropriate to the ever-increasing speed and the intense repetitive movements of the horse racing to the finish line".
 
