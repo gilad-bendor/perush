@@ -1410,4 +1410,5 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   Base slips: 3.11.2a *nimumloca*, 3.11.6b (doubled), 3.12.9c *pūrṇām*. The lineage 3.11.4 (= 8.15.1): `בְּרַהְמָא`, then `בְּרַהְמַן`.
 - **CHU4 (T1; merged 2026-12-23).** 4.15.5 the first copy of the road of light; 4.15.1 `האָדָם הזה הנראה בעין – זו הנפש," אמר;` / `"זה האלמוות, אין־הפחד; זה בְּרַהְמַן."`; the quarters `'בעל־בהירות'` … (notes); *sayugvan* `בעל־העגלה`, *kṛta* `ההטלה השלמה`, *gotra* `בית־אב`, *vāmanī* `מוביל־הטוב`, *mānava* / *amānava* `בן־אנוש` / `שאינו בן־אנוש`; *upasad* `ימי־ההתקרבות` (as BAU 6.3.1a; 3.17.2a changed);
   *antavelā* `שעת הסוף` (3.17.6c). Its notes end with a list of what CHU1–4 fixed for CHU5–8.
+- **CHU5 (T1; merged 2026-12-23).** BAU 6.1–6.3 copied; the table of differences in its notes. *saṃpāta* `הנותר`; *ātman vaiśvānara* `הנפש וַאישְׁוָנָרָה`, its six names in single quotes, repeated in 5.18.2; *cakṣus* `העין` where it is a limb (5.13, 5.18). 5.10.5a: *yathetam* missing in GRETIL.
 
