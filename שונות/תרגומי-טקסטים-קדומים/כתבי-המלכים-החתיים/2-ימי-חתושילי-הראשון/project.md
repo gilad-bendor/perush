@@ -61,11 +61,12 @@ sentence); 14.2 "stag of gold" stands outside any sentence; 17.5 KIN; 19.7 the p
 | 4.5 | "these lands I destroyed" | "on my return I destroyed the land of Uršu" | One land, on the way back |
 | 5.3 | the enemy of Ḫurri | the enemy of Ḫanigalbat | The name of the same enemy |
 | 5.7–5.9 | (broken) … "ran before me" | "put him in his lap, took his hand, began to go before him" | Supplies the lap and the hand; goes, does not run |
-| 6.5 | "[cress] I sowed" | "on its ground it was not *itārraššu*; I left(?) it" | No sowing of cress |
-| 7.4 | "I soothed [my mind]" | "his heart he made wide(?)" | The image |
+| 6.5 | "[cress] I sowed" | "on its ground *ul itārraššu*" (CHD *šuniya-*: "one never sowed it again"); *at-ta-šar-šu* "I left(?) it" | No sowing of cress |
+| 6.6–6.8 | 7 gods (the ox, Katiti, the mountain) to the Sun-goddess, the rest to Mezzulla | Nikatiti, the mountain and all its gods to Mezzulla | Which house received them |
+| 7.4 | "I soothed [my mind]" | ŠÀ-*ba-šu utappiš* "he let his heart breathe" (*napāšu* D; the idiom *libbašu linappiš* of LH's epilogue) | The image |
 | 7.5, 14.9 | the Sun "stepped into" the lands | the Sun "stood" (*ittaziz*) | The verb |
 | 7.5 | "the manly deed which …" | "whatever I brought" | "Manly deed" is only Hittite |
-| 8.1–8.2 | "I defeated […] Appaya, […] Takšannaya" | the chariots of Abbaya he poured out(?); the strangers(?), cattle and sheep of Takšannaya he took | Supplies the lost objects |
+| 8.1–8.2 | "I defeated […] Appaya, […] Takšannaya" | the chariots of Abbaya he *i-tá-ba-ak* (uncertain: *abāku* "led away", or "overturned, poured out"); the strangers(?) (*ubra-šu*, uncertain), cattle and sheep of Takšannaya he took | Supplies the lost objects |
 | 8.5–8.7 | Parmanna was head of those kings and levelled the roads before them | "Parmanna, head of their men, kept …" | The roads are only Hittite |
 | 9.3 | "in the matter, the Sun-god of Heaven […]" | "for the next year the Sun took his hand" | Supplies the verb |
 | 10.6 | "I defeated him" | "on Mount Adalur I defeated them" | The place of the battle |
@@ -76,6 +77,7 @@ sentence); 14.2 "stag of gold" stands outside any sentence; 17.5 KIN; 19.7 the p
 | 11.6–11.8 | the rear wall and the door, silver and gold | the walls behind the *māḫāzu*, gold; the door, gold | |
 | 12.1–12.2 | one inlaid table of gold, three of silver (listed twice) | one inlaid and two of gold, three of silver; the throne of gold | Numbers |
 | 13.2 | three *ḫurpalû* of lapis lazuli | two | Number |
+| 14.1 | "in one year I overcame" | "in one year" *it-ta-ki-šu* (uncertain, perhaps "cut it down") | The verb |
 | 14.2 | Tawannaga is a man; his spear is thrown away | Taunaga is a city; no spear | Who lost his head |
 | 16.6–16.7 | two pairs of wagons loaded with silver | two wagons of gold, two *mayaltu* of silver | The metal is the cargo or the wagon |
 | 17.1, 17.3 | a silver stag; the prow plated with gold | no stag; the prow of silver; "from Ḫaḫḫa I brought (it), to the Sun-goddess I made (it) go up" | The Akkadian has the verb that the Hittite list lacks |
@@ -83,10 +85,15 @@ sentence); 14.2 "stag of gold" stands outside any sentence; 17.5 KIN; 19.7 the p
 | 17.8 | "to the Sun-goddess I released them" | "in her house he settled them; under heaven I established their release (AMA.AR.GI)" | The Akkadian has the legal term and "under heaven" |
 | 17.11 | the wall below and above | the outer wall and the outer gate | |
 | 19.1 | the river Mala | the Euphrates (Puratta) | One river, two names (10.7 has Purana) |
-| 19.5–19.8 | Sargon defeated the troops of Ḫaḫḫa, did nothing to it, did not burn it | he overthrew(?) the troops, did nothing to the city, threw no fire, showed the Storm-god no smoke | Supplies the negations and the smoke |
+| 19.5–19.8 | Sargon defeated the troops of Ḫaḫḫa, did nothing to it, did not burn it | he led away or overthrew (*[i-tá]-ba-ak*, uncertain, as 8.1) the troops, did nothing to the city, threw no fire, showed the Storm-god no smoke | Supplies the negations and the smoke |
 | 20.1–20.4 | Ḫaššuwa and Ḫaḫḫa destroyed; the smoke […] of Heaven | the kings of Ḫašši and Ḫaḫḫa; "threw fire; showed the smoke to the Sun of Heaven and the Storm-god" | Supplies the two gods |
 | 20.5 | the kings of Ḫaššuwa and of Ḫaḫḫa harnessed | only the king of Ḫaḫḫa | One king or two |
 | 21 | colophon "tablet […] of the manliness of Ḫattušili" | none | |
+
+### Reviewer 1, HA
+Written 2026-12-23. The blind reading was kept (all 21 §§ read from `data` and written down before the annotated file was opened). Changed `>` lines: fidelity 3 (9.2 `ואותם?`; 13.1 `זהב?`, `[אחד]`; 17.1 `מרכבת` without `( )`: {GIŠ}GIGIR is written); consistency 1 (20.3 `אש הטלתי`, as 6.11 and
+19.7); Hebrew 5 (5.3, 10.6, 16.2, 17.9 verb moved up; 10.11 no `ו־` in the apodosis). Notes: judgements and unsupported background cut (1.3, 1.5, 5.7, 10.9, 10.11, 13.4, 14.9, 17.7, 17.8, 18.1); 7.5 and 14.9 no longer say that the Sun comes when the war is over (Zippašna falls only in 15.5).
+The Akkadian glosses are checked against the forms: sure *utappiš*, *attanaklamūšu*; uncertain *i-tá-ba-ak*, *ubra-šu*, *itabbula*, *at-ta-šar-šu*, *it-ta-ki-šu*. **Left open:** 5.7 *ḫališta*; 6.6 whether the ox, Katiti and the mountain are the "seven gods"; 8.3; 9.2–3 *na-aš-z[a*; 17.5 KIN.
 
 ### Translator 1, HT and PC
 Written 2026-12-23 after drafting both keys (158 + 121 entries). `verify HT --strict`, `verify PC --strict`: 0 problems; `check_bible_quotes.py`: 0. CHD (the free volumes) was consulted one headword at a time, and is named where used.

@@ -41,3 +41,8 @@ tablet; 11.7–8 the king of Ḫattuša "made […]" (after CHD s.v. *šu-*); **
 the base, with a footnote; 16.3 whether 120 counts the bears or the whole list; 18.1–2, 18.5 who goes and who burns; 19.2 *ḫenkumuš*.
 
 **Expected and not found.** No "throne" word in § 19 that is GU.ZA (it is {GIŠ}ŠÚ.A, a seat); no salt; no word for "cursed"; no "hand" in "handed it over" (11.10).
+
+### Reviewer 1, AT
+Written 2026-12-23. The blind reading was kept (all 19 §§). Changed `>` lines: fidelity 2 (11.7 the gap belongs at the end of this line; 11.8 `עשה?`); consistency 2 (5.2, 6.4 `(העיר)`); Hebrew 6 (2.1, 13.2, 13.3, 14.1, 19.4 verb moved up; 10.1 `עוד, בפעם השנייה`). The heading of § 15 was missing and is restored.
+Notes: 9.1 (the verb is lost, so no "public copy" as a fact), 11.8, 15.2, 17.1 (new: literally "in the course of its year"), 19.3. **Left open:** 1.4 *al-š[a-*; 3.2 {D}UTU-*az*; 6.6–6.7 blessing or curse; 11.9–10 who hands Ḫattuša over (CHD, *š(u)-*, reads "their deity Ḫalmašuit gave it up"; the footnote has it);
+13.3, 18.5 *ḫuittiyati* "drew" or "withdrew" (CHD).
