@@ -32,7 +32,7 @@ a table: line, Hittite, Akkadian, what it changes.
   `<project>/annotated-<KEY>.rtl.md`, **and save after every section** (a quota stop loses only what is not on disk). The file starts
   with `# <title> – תרגום מבואר` and one Hebrew paragraph (base, unit, signs); then the sections. Give each `## ` heading a short Hebrew title after the §.
 - `python3 -I -B tools/hittite_tools.py data KEY FROM TO` before each section (one call for a whole section). `lemma '<regex>'` before you fix a new
-  word: how the other Hittite texts rendered it. `lexmap KEY` on your finished file: one Hebrew per lemma, both ways.
+  word: how the other Hittite texts rendered it. `lexmap '<regex of a lemma>'` on your finished file: one Hebrew per lemma (it takes a lemma, not a KEY).
 - Write `` `@` `` for the base line and run `fill`. `verify KEY` after each section.
 - **The entry**: `### label`, `` `@` ``, `> ` the Hebrew, then bullets **פירוק** (every content word: `` `form` – lemma "gloss", morphology
   ("Hebrew") ``) and, only where there is something to say, **נוסחים**, **תרגומים**, **הקבלה**, **הערות**, **הערת שוליים** (a footnote of the clean
@@ -82,3 +82,18 @@ lines), pre-set rows you changed and why, gate or name bugs, cruxes, the version
 key (a `# ` title, then a short Hebrew introduction: what the text is, its date and tablets, the base, what is missing, how to read the brackets
 and the tag; no paragraph opens with bold). Then report in a few lines. **Do not run git; do not edit the renderings, the tool or another key's
 files.**
+
+## 5. For the independent reviewers (one per text or pair of texts; never its translator)
+**Three separate readings of the whole text, one after the other, each with its own count of changed `>` lines and its own list:**
+1. **Fidelity, blind.** Section by section: open only `data KEY FROM TO` (never the annotated file), parse every form, and **write your own plain reading of each line to a scratch
+   file on disk**; when the section is written, open our Hebrew and compare. If you could not keep it blind somewhere, say where. Then decide each difference by the transliteration, the other copies, the Akkadian version, a dictionary headword.
+   Look for: who acts and to whom; voice, tense and mood; a lost negation or question; a word left out or added without `( )`; a bracket on the wrong word, or inside a word; the tag `{אכדית: …}` (is it really only in the Akkadian? is the gloss
+   right?); a guess without `*…*` or `?`; a פירוק gloss beside the neighbouring word.
+2. **Consistency.** One Hebrew per lemma and per formula (`lexmap '<regex>'`, `lemma '<regex>'`), across all the texts of this corpus and against the renderings; the names; repeated lines byte for byte; `verify` lists "repeated lines".
+3. **Hebrew, alone.** Print only the `>` lines and read them without the source: does it read as dignified Hebrew; is there a plene word that reads as another word; defective spelling; verb pushed to the end for no reason; `ואילו` where the Hittite -*ma* only
+   links (use `ו־`); a name between commas heard as an address.
+**Notes, intros, footnotes, headings:** cut what the line does not say (judgements, background from general knowledge, a scholar's view without a source on disk); reserved words in their own prose (`חסד`, `לעולם`, `תורה`, `בעל`, `יורש`, `ברית`, `משיח`, `צדק` …) unless a verse is quoted; each
+[tag]: is the parallel really in the line, is the tag right; the footnotes (at most a dozen) are what a reader must know.
+**The first translators' own list of slips:** glosses beside the wrong word in broken lines; glosses that rest only on the data's German; notes that interpret; brackets of half-preserved words; reserved words in notes; verb-final Hebrew; `ואילו` for every -*ma*; `הָאֵלָה` "the goddess" beside `האלה` "these".
+Apply your corrections yourself (exact edits; keep the פירוק in step with the line), never rewrite what is only a matter of taste, and leave a crux open that the source leaves open. Then `verify KEY --strict`, `check_bible_quotes.py`. Report per pass: the count and the list of changed lines (label: old → new, reason in a few words), the
+commonest slips (for the next reviewer), and what you doubted but left. Append the same, short, to `project.md` as `### Reviewer <n>, <KEYS>` under `## Proposals`.

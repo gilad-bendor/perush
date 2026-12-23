@@ -155,6 +155,13 @@ IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Ak
 *ilaliya-* `חמד`; *ezzan* GIŠ-*ru* `מוץ (או) עץ`; *āra* `מותר`; GISKIM `אות`; *šarra-* `חילק`, *šarran* `חלק`; É {NA₄}KIŠIB `בית החותם`; EGIR-*anda šanḫ-* `דרש אחר`; *arḫa* + verb of ending `עד תום`; *kitpantalaz* `מן הרגע הזה`; *duddumili* `בשקט`; {LÚ}ŠÀ.TAM `גזבר`; the ordered `ראש שומרי־המלך`, `ראש היין`, `ממונה האלף`, `איש השרביט`.
 *tarranu-* (TP 3, 6, 8) `*החליש*` against the Akkadian's "enlarged": a crux, footnoted. **Trap:** `גָּבַר` with *tarḫ-* ("man").
 
+## G5. Merged from translator 2 (AH; 2026-12-23; accepted by the coordinator; the full tables: `4-…/project.md`, Proposals)
+**Fixed strings (part II: the same royal house writes with the same words):** {D}IŠTAR GAŠAN-YA `אִשְׁתַּר, גבירתי,`; ŠU-*za* IṢBAT / *ḫarta* `תפסה / החזיקה בידי`; *kaniššan ḫarta* `הכירה בי`, *kaniššuwar* `ההכרה של …`; *parā ḫandandatar* `ההנהגה הישרה`, *parā ḫandantešš-* `נעשה מנהיג ישר`; *piran ḫuwai-* `רץ לפני`,
+*piran ḫuyant-* `רץ בראש`; ŠU-*i dai-* `שָׂם בידי`; KARAŠ ANŠE.KUR.RA.MEŠ `המחנה והסוסים`; *dannatta* … EGIR-*pa ašešanu-* `השוממות … יישב בחזרה`; ŠEŠ-YA *nakkiyanni ḫandaš* `למען כובדו של אחי` (= HP 1:64); *kururiyaḫḫ-* `נעשה אויב`; *katterraḫḫ-* / *šarāzziyaḫḫ-* `עשה תחתון ל־` / `עשה עליון על`; *šulliya-* `פתח עמי במחלוקת`; IŠTU NÍ.TE-YA `בעצמי`;
+EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד`.
+**Words:** *ḫuwappa-* `אכזר`; *lulu* `סעד`; *lamniya-* `ייעד`; *palaḫša-* `כסות`; *kattan arḫa zinna-* (persons) `כילה עד תום`; *arḫa tarna-*, EGIR-*an tarna-* `הרפה מ־`; *arḫa dāliya-* `הניח ל־`; *daḫušiya-* `הבליג`; *ešertu* `פילגש`; *karp-* `הרים`; *penna-* `נסע` / `הסיע`; *parš-* `ברח`, *piddai-* `נס`, *išparz-* `נמלט`; *uppeššar* `תשורה`; *ilan-* `מדרגה`;
+{LÚ}ṬEMU `שליח`; ḪALṢU `מחוז`; *arkammanalli-* `מעלה־מס`; ŠU.AN `*ציון ניצחון*`; *kattan dai-* (a town) `*חנה*`; *wit* before a clause `קרה ש־`.
+
 ## H2. Names (machine-read; the king texts only)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
@@ -395,7 +402,7 @@ IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Ak
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:גולה\|גלות\|הגלה\|הגליתי\|הגלו\|הוגלו\|גלו)(?![א-ת])` | NEVER | 2 Kgs 17 (NAM.RA = `שבויים`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כבשתי\|כבשו\|כבשנו\|כובש\|כיבוש\|לכבוש\|נכבש\|נכבשה\|יכבוש\|כבושה\|כבושות)(?![א-ת])` | NEVER | Gen 1:28, 2 Sam 8:11 (*tarḫ-* = `גבר על`); `כבש` alone is the sheep |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כפיר\|כפירים\|לביא\|לביאה\|גור אריה)(?![א-ת])` | NEVER | Gen 49:9; only `אריה` for UR.MAḪ |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ספר\|ספרים)(?![א-ת])` | NEVER | Deut 17:18; 1 Kgs 14:19 (a tablet = `לוח`) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהכ]?(?:ספר\|ספרים)(?![א-ת])` | NEVER | Deut 17:18; 1 Kgs 14:19 (a tablet = `לוח`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שר\|שרים\|שרי)(?![א-ת])` | NEVER | 2 Sam 19:14 (GAL `ראש`, UGULA `ממונה`, EN `אדון`) |
 | `(?<![א-ת])(?:שכב\|וישכב\|שכבו) עם אבותי` | NEVER | 1 Kgs 2:10 (*DINGIR-LIM-iš kiš-* = `נעשה אל`) |
 | `(?<![א-ת])(?:נאסף\|ויאסף) אל (?:עמיו\|אבותיו)\|דרך כל הארץ` | NEVER | Gen 49:33; 1 Kgs 2:2 |

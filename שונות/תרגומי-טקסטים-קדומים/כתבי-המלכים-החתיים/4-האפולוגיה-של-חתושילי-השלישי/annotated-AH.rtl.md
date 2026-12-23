@@ -734,7 +734,7 @@
 `ERÍN{MEŠ}-TI=ma=kan kappuwauwar ŪL ēšta`
 > ואילו לאנשי הצבא לא היה מספר.
 - **פירוק:** `ERÍN{MEŠ}-TI=ma=kan` – ÉRIN "troops", pl. + -ma ("ואילו לאנשי הצבא"); `kappuwauwar` – kappuwawar "counting, number" ("מספר"); `ŪL` – UL "not" (Akkadogram) ("לא"); `ēšta` – eš- "be", pret. 3sg ("היה").
-- **הערות:** "אין מספר": כמו שנאמר בחתי על אויבים רבים מאוד. [היתר שער: מספר]
+- **הערות:** "אין מספר": כמו שנאמר בחתי על אויבים רבים מאוד.
 
 ### 121
 `ammuk=ma ŠEŠ-YA {m}NIR.GÁL uiyat`
