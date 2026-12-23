@@ -670,5 +670,85 @@ name against that author's stanza in `tr`, Jamison's file or `gra`, every cross-
 **For the coordinator:** (1) √*kṣemay* has three Hebrews: `השוכן לבטח` 3.7.2c, `מבקשים שלום` 4.33.10d, `מבקשי־מנוחה` 5.47.4a; since *kṣéma* is `מנוחה` and `שלום` is *svastí*'s, align 4.33.10d → `כמבקשי־מנוחה`.
 (2) `בעצמה` for *śávasā* in Books 7, 2, 3 and 4 (about 20 lines) has the same trap as 5.46.6c: `בעוצמה` everywhere.
 
+## RV5.52–5.56 (part 7: the Marut cycle of Śyāvāśva, first half; the laughing lightnings 5.52, who knows their birth 5.53, the slopes and the armour 5.54, the refrain 5.55, the struck Earth 5.56; translator 3, Round 11 run 1)
+
+### Scope
+RV 5.52–5.56, 263 pādas (71 + 56 + 60 + 40 + 36), all drafted, three passes, built. 5.52–5.61 were read in Sanskrit before the first line.
+
+### Sources consulted
+Zurich text and morphology, Grassmann's dictionary. **All 263 lines were formed from the Sanskrit and saved before `tr` (Griffith, Geldner, Grassmann, Renou; Elizarenkova for 5.52 only) and Jamison's commentary V.52–V.56 were opened;**
+about 45 were then revised. The comparison changed the sense in: 5.52.10d, 12a, 15b; 5.53.8b–c, 10b, 14c, 16a; 5.54.1c, 2b, 5b, 12a; 5.56.3a, 4c, 6a. All quotations with an author's name were checked by script
+against that author's stanza in `tr`, Jamison's file or `gra`.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| **5.55.1–9d** (refrain) | `אחרי הנוסעים אל הנוי התגלגלו המרכבות.` | the §5.11 draft confirmed: *yātā́m* gen. pl. with *ánu*; the string is fixed |
+| copies | 5.54.13b = 2.24.15b; 5.53.11b = 3.26.6a; 5.55.10d = 4.50.6d; 5.52.4c `לאורך עידני האנוש` as 2.2.2c; 5.52.6e ends as 5.25.8d | character for character |
+| 5.52.1cd | `אשר – שאין בה שקר … – / בתהילה מתבסמים` | *adroghám* belongs to *śrávas* (Jamison); an adverb in Geldner, Renou |
+| 5.52.5c–d | `קדימה את הזבח … זַמֵּר` | the "sacrifice" is the object of "sing" in the source |
+| 5.52.6d | `כמו צוחקות (?)` | √*has* (Jamison, Geldner, Renou, Griffith); Grassmann: plashing water |
+| 5.52.10ab | `שדרכם הנה, שדרכם לכל עבר, / שדרכם בפנים, שדרכם לאורך –` | four compounds of *páthi* with *ā́, ví, antár, ánu*: "way" stays in all four |
+| 5.52.10d | `על הזבח הם מצהירים, *בהשתרעות (?)*` | *ohate* is a plural (Jamison after Narten), so *viṣṭāré* loc., **against Zurich's** nom. sg. + 3rd sg. |
+| 5.52.11 | the men, the teams "declare" | whether these are names they give themselves (Jamison) or subjects who honour the sacrifice (Geldner, Renou) is left open |
+| 5.52.12a *kubhanyú* | `*מבקשי מים (?)*` | a hapax; Griffith, Jamison; Geldner leaves dots |
+| 5.52.15b *vakṣáṇā* | `כמו אֶל *הבטן (?)*` | read as acc. pl. (Geldner, Renou, Jamison) against Zurich's nom. sg. |
+| 5.52.17a | `שבעה לי, שבעה` | the text has "seven, seven"; "seven times seven" is the translators' |
+| 5.53.2c *sudā́se* | `טוב־נתינה` | an adjective, not King Sudās (name licence) |
+| 5.53.4c *dhánvasu* | `על הקשתות` | bows (Zurich, Geldner, Renou), not deserts as 6d |
+| 5.53.6b | `את חבית השמים` | *kóśa* `חבית` (Books 7–4) |
+| 5.53.8c | `אַל תעמדו רחוק! – (בואו) מן המרחק.` | the ablative kept, by Jamison's second analysis |
+| 5.53.9 | `רַסָה, אַנִיטַבְּהָא, קוּבְּהָא, קְרוּמוּ, סִינְדְהוּ, סַרַיוּ` | *síndhu* is a name only here; √*ram* `השהה`, as 7.32.1b |
+| 5.53.10b *návyasīnām* | `של החדשות יותר (?)` | feminine; nothing supplied ("Maruts" Geldner, "hymns" Jamison: note). **5.58.1b repeats it** |
+| 5.54.4 | `לכל עבר` six times | *ví* with an accusative of extent (`בלילות`, `במישורים`) |
+| 5.54.5b | `על יוֹגַ'נָה ארוכה פרשה (עצמה)` | greatness is the subject (Jamison); Geldner: the road |
+| 5.54.5d | `ההר שאינו נותן סוסים` | an unknown story: not explained in the line or the intro |
+| **5.54.9** | `מורדות לה / נהיים להם / להם / להם` | the first word is one word in all four pādas; *pravát* is `מורד` in Books 7, 2, 3, 4 |
+| **5.54.11d** *śíprāḥ* | `שָׂפוֹת על ראשיכם` | plural, on the heads: a visor or helmet (Grassmann, Griffith, Renou). `שפה` keeps the lemma (Indra's `שפתיים`) and is also a rim; always vocalized |
+| 5.54.12a | `שבערתה לא נתפסת בידי הָאָרִי` | the genitive as agent (Thieme, Geldner, Renou, Jamison) |
+| 5.54.13d | `עִלְזוּ … (בעושר) בעל־האלף` | √*ran*, the Maruts are the subject |
+| 5.55.2b | `אתם מולכים` | ví √*rāj*; "shine" in Griffith, Grassmann |
+| **5.56.3ab** | `כמו (אישה) בעלת־גומל, הארץ, מוכה הלאה, / מתבסמת, הולכת היא מאיתנו` | *mīḷhúṣmatī* "who has a generous man": the ring with *mīḷhuṣī́* `הגומלת` 9d stays visible; not "full" |
+| 5.56.4c | `את ההר הסלעי` | *párvatam girím*: *párvata* as an adjective (Geldner), else "the mountain, the mountain" |
+| 5.56.5b *sámukṣita* | `שפרחו־יחד` | √*vakṣ* with 5.55.3a (Geldner, Jamison), **against Zurich's √*ukṣ*** |
+| 5.56.6a *áruṣī* | `את האדמדמות` | plural (sandhi before *r*), **against Zurich's dual** |
+
+### Open decisions for the user
+- 5.54.11d: `שָׂפוֹת` with a footnote, or plainly `קסדות`.
+
+### The text on its own terms
+- The Maruts are at once the audience and the choir: the poet sings *with* them before he sings *to* them (5.52.1, 5).
+- Their storm is a parade. They drive "to beauty", and jewellery, weapons and lightning are one list (5.53.4, 5.54.11, 5.55).
+- Lightning runs after them laughing (5.52.6). Rain is a cask in the sky that has to be moved (5.53.6, 5.54.8).
+- Nobody knows their birth; asked about their kin, they name their mother, the dappled cow, and their father (5.52.16, 5.53.1).
+- A god can be held up on the way: the rivers are asked not to keep them (5.53.9).
+- The same force that moves mountains strips a tree as a caterpillar does (5.54.5–6).
+- The whole world slopes toward them (5.54.9).
+- The poet asks them for mercy and in the same breath not to kill (5.55.9).
+
+### Key parallels
+Shared motifs of cultures that never met: the skins of heaven, Job 38:37 (5.53.6b); rain on the desert, Job 38:26 (5.53.6d); a wind that breaks rocks, 1 Kgs 19:11 (5.52.9d); the mover of mountains, Job 9:5 (5.54.1b, 5.56.4c);
+the storm that strips the woods, Ps 29:9 (5.54.6b); a hundred years, Isa 65:20 (5.54.15d); water called up from the sea, Amos 5:8 (5.55.5a); the bear, Lam 3:10 (5.56.3c).
+Divergences: the drunken earth, Isa 24:20 (5.56.3b); lightnings, Ps 77:19 (5.52.6d); hailstones, Josh 10:11 (5.54.3c); the levelled road, Isa 40:4 (5.54.9a); the armour, 1 Sam 17:5 (5.54.11a);
+the star that falls, Isa 14:12 (5.54.13c); sea and river that flee, Ps 114:3 (5.55.7a); "do you know the time of birth", Job 39:1 (5.53.1a).
+
+### Proposals for the shared renderings
+- **Formula for §8:** `subham yatam anu ratha avrtsata` = `אחרי הנוסעים אל הנוי התגלגלו המרכבות` (5.55.1–9d).
+- **The cycle's words, for 5.57–5.61 and 5.87:** *śíprā* pl. on the head `שָׂפוֹת`; *vā́śī* `גרזן` (as 7.97.7b); *pŕ̥ṣatī* `המנומרות`; *kilāsī́* `בעלות־הכתמים`; *éta* / *énī* `ססגוני`; *párijri* `הרץ־סביב`; *syandrá* `שועט`; *parvatacyút* `מסיע־ההרים`;
+  *vrā́ta* `חבורה`; *yā́man* `מסע`, *yā́ma* `נסיעה`; *svábhānu* `בעל זיו משלו`; *tveṣá* `סוער`, *tvíṣ* `התלקחות`, *vā́tatviṣ* `שהתלקחותו רוח`; *áma* `הסתערות`, *stanáyadama* `שהסתערותו רועמת`; *śíkvas* `מסוגל`; *purīṣín* `בעל־הלחות`; *udanyú* `שוחר־המים`;
+  √*svar* `הדהד`; *kabandhín* `בעל־החביות`; *mahitvaná* `גודל`; *rodasī́* `רוֹדַסִי` (the goddess, final accent; *ródasī* stays `שתי המחצות`).
+- **Names (by hand):** Kubhā, Krumu, Anitabhā, Sindhu as above; Tiṣya `טִישְׁיָה`; Sarayu as §11.50.
+- **New words:** *dhr̥ṣadvín* `מעיז`; *ásāmiśavas* `שעוצמתו אינה חצויה`; *satyáśavas* `שעוצמתו אמת`; *r̥ṣṭívidyut* `שברקיו כידונים`; *chandastúbh* `מפזם במשקל`; *gharmastúbh* `מפזם כמו החלב החם`; *yā́maśruta* `מפורסם־במסעו`; *bandhveṣá* `בקשת הקרבה`;
+  *sudevá* `טוב־הָאֵלִים`; *pr̥ṣṭhayájvan* `זובח־על־הגב`; *dyumnáśravas* `שתהילתו הדר`; *vidyúnmahas* `שרוממותו ברק`; *áśmadidyu* `שרומחו צור`; *hrādunīvŕ̥t* `מגלגל־הברד`; *údojas* `מתרומם־החוסן`; *ágr̥bhītaśocis* `שבערתו לא נתפסת`; *arṇasá* `גועש`;
+  *kapanā́* `זחל`; *grāmajít* `מנצח־מחנות`; *sábharas* `נושא־משא־יחד`; *svàrṇar* `גבר־האור`; *agníbhrājas* `שהבזקו אַגְנִי`; *píppala* `פרי`; *sā́mavipra* `נלהב־בנעימה`; *śruṣṭimánt* `בעל־משמעת`; *sadyáūti* `שסיועו מיידי`; *ābhūṣéṇya* `ראוי להתייצב לפניו`;
+  *didr̥kṣéṇya* `שחפצים לראותו`; *bhīmásaṃdr̥ś* `נורא־המראה`; *bhīmayú* `מטיל־מורא`; *ŕ̥kṣa* `דוב`; *durdhúr* `שרע לו המוט`; *ratheśúbh* `שנויו במרכבה`; *panasyú* `שוחר־הערצה`.
+- **Recorded splits (by sense):** √*ram* `הרגיע` (5.52.13d) / `השהה` (5.53.9b); √*śrath* middle `התרופף` (5.54.10c) / `התיר`; *síndhu* the name / `נהר`; *párvata* `הסלעי` (5.56.4c) / `הר`; *níd* pl. `גינויים` / `גנאי`; *áma* `הסתערות` / `אימה`.
+  **Collisions:** *áṃhas* and *aṃhatí* `מצוקה`; *gáv* m. and *ukṣán* `שור`; *vr̥jána* and *vrā́ta* `חבורה`; *aktú* and *śárvarī* `לילה`; *vā́śī*, *paraśú*, *svádhiti* `גרזן`.
+
+### Progress log
+- Drafted 5.52 → 5.56, own lines first; the word notes were generated by script from the Zurich tags, with every departure from a tag stated at the word. Pass (a): cases that read as addresses (5.52.8b, 5.54.1a, d).
+  Pass (b), by script both ways: the splits and collisions above. Pass (c): `כָּלוֹת` against "brides", `אֵם` against "if", `נָשִׂים` "let us set" against "women".
+- `verify RV5.52-56 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)
