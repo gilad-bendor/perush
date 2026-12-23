@@ -10,5 +10,96 @@ Round 11 run 4 (2026-12-23). Read `../corpus.md`, `../renderings--kingship-and-d
 
 ## Progress
 Set up 2026-12-23. (The coordinator records each part and review here.)
+- 2026-12-23: RC, PB drafted by translator 1 (492 entries), merged (K2), built; review pending.
 
 ## Proposals
+
+### Translator 1, RC, PB
+Written 2026-12-23 after drafting both keys whole (RC 268, PB 224 entries). `verify RC --strict`, `verify PB --strict`,
+`check_bible_quotes.py` on the four files: 0 problems. No gate or name escape was needed. Rank 3 was read after each batch of sections was drafted;
+CHD (the free volumes L–N, P, Š) was consulted per word.
+
+**Fixed strings (byte for byte).**
+| Hittite | Hebrew | Lines |
+|---|---|---|
+| *adueni akueni* | `אנו אוכלים, אנו שותים` | RC 85, 166, 219 |
+| *ta* DUMU.MEŠ-*an parna paimi* | `אני הולך אל בית הבנים.` | RC 92, 170, 230 |
+| *mān* LUGAL-*uš* MUNUS.LUGAL-*aš=a tezzi / taranzi* | `אם המלך והמלכה אומרים,` | RC 169, 229 |
+| *mān* / *takku natta=ma taranzi – nu natta paimi* | `ואם אינם אומרים,` – `איני הולך.` | RC 171–172, 231–232 |
+| *mān lukkatta=ma* | `ואילו כשעולה השחר,` (as SG 1:162); RC 128 in one sentence with the king: `כשעולה השחר,` | RC 222, 248 |
+| *aīn wāīn pittuliuš=a* | `כאב, אוי ומצוקות`; with a possessive `כאב, אוי ואת מצוקותיכם / מצוקותיהם` | RC 235, 258, 271, 279, 281 |
+| {MUŠEN}*ḫāranan=ašta parā pētanzi* | `את הנשר נושאים החוצה;` | RC 120, 137 |
+| {D}UTU-*uš* {D}IM-*aš mān uktūreš* … QATAMMA *uktūreš ašantu* | `כמו שאֵל הַשֶּׁמֶשׁ (ו)אֵל הַסְּעָרָה נצחיים – כך המלך והמלכה נצחיים יהיו!` | RC 146–147, 154–155 |
+| *n(u)=ašta parā paiwani*; *t(a)=uš tarmaemi* | `ואנו יוצאים החוצה.`; `ואותם אני תוקע ביתדות` | RC 47, 71; 157, 276 |
+| *nu kī uddār memiyanzi*; *nu kiššan memiyanzi* | `את הדברים האלה אומרים:`; `ואומרים כך:` | PB 3, 169, 178; 204, 218 (D12 114 is the same line) |
+| EGIR-*pa tezzi* | `משיב ואומר` | PB 45, 72, 75, 77 |
+| GUNNI(*=ma*) *tezzi – apāt=wa=mu* (*=kan*) *āššu* | `(ו)הָאָח אומרת:` – `'זה טוֹב לי!'` | PB 189–190, 193–194, 199–200 |
+| *lē karapši / karapteni* | `אַל תרים / תרימו` | PB 102, 105, 107 |
+| the breads 20 NINDA.ZU₉ 50 NINDA.ÉRIN.MEŠ=*ya* | `עשרים לחמי־שן וחמישים לחמי־צבא` | PB 158, 160, 176 |
+
+**New renderings the next texts will meet.**
+| Hittite | Hebrew | Lines | Note |
+|---|---|---|---|
+| DUMU.É.GAL, pl. DUMU.MEŠ.É.GAL | `נער ההיכל`, `נערי ההיכל` | RC throughout | `בן` kept for DUMU.MEŠ `הבנים` (RC 83, 92 …) |
+| *wilan-*; *ḫalina-*; *šaluina-* | `טיט`; `חרסית`; `שָׁלוּאִינָה` | RC 98, 156; 54, 100, 263; 240 | three clay words, three Hebrews (GIR₄ stays `חרס`) |
+| *šīna-* | `פסלון` | RC 17, 23, 240, 257 | see "rows changed" |
+| *allappaḫḫ-* + acc. | `ירק על` | RC 25, 67, 114 | the target is the Hittite object |
+| *waḫnu-* + *šer* | `סובב … מעל` (pres. `מסובב`) | RC 112–136 | never `הניף` (Exod 29:24): the comparison is in the note |
+| *ḫariya-* "bury"; *tarmai-*; *padda-* | `קבר`; `תקע ביתדות`; `חפר` | RC 76, 156, 159; 157; 75 | |
+| *parā ēpp-* "hold out" | `הושיט` | RC 23–24, 38–39 | |
+| *išpant-* "libate" of wine and beer | `מנסך` | RC 164–165, 217, 228 | uses R1's open option; `הקריב` stays for *šipant-* of animals (PB 163, 223). SG 1:169 has `מקריב` for a liquid |
+| *išpantuzzi*; {NINDA}*ḫarši-* | `נסך`; `חלה` | RC 145, 247; 101, 163, 216 | the prayers' precedents |
+| *kitkar=šmet* | `למראשותיהם (של …)` | RC 125, 244; **D1 8** *kitkar=šši* | [equivalent] Gen 28:11, 1 Sam 26:7 |
+| É.ŠÀ; *ḫilammar* | `החדר הפנימי`; `בית־השער` | RC 124, 132; 126, 202 | |
+| *irman-*, *erman-*; GIG | `חולי`; `מחלה` | RC 35, 159; PB 91; 94, 97–98, 117–118 | |
+| *ḫatuga-* adj. / noun | `נורא` / `אימה` | RC 83 / 159, 173, 213 | DG's list needs `אימה` for *kurkurima-*: a collision to settle there |
+| *kattawatar*; *weritema-*; *šāwar* | `קובלנה`; `בהלה`; `טינה` | PB 96, 114; 92, 116; 113 | |
+| *takšul-*; ZI; *tarup(p)-* | `שלום`; `נפש`; `כינס` | PB 132; 131; 128, 131, 145 | |
+| *maniyaḫḫ-* "entrust" | `הפקיד (ביד)` | PB 21, 25, 43, 47, 49, 134 | |
+| *ḫaniš(š)-* "plaster" | `טח` | PB 7–10, 168–175 | [equivalent] Lev 14:42 |
+| *malk(iya)-* "spin"; {GIŠ}*ḫulali-*; {GIŠ}*ḫuša-* | `טווה`; `כישור`; `*פלך*` | PB 78–80 | SR 15.9.1 has *malk-* `שוזרים`, which is *taruppai-*'s word: propose `טווים` there |
+| *ku(t)tri-* | `סוף` | PB 26, 81, 150 | CHD "limit(?)", HPM "Kürze" |
+| ALAM of the king | `תואר` | PB 137 | as GI |
+| *mayantatar*, *mayantaḫḫ-*; *miyaḫuwantatar* | `עלומים`, `עשה עֶלֶם`; `זִקנה` | PB 120, 149; 119 | = GURUŠ `עלם` (GI) |
+| *šarā* … *šanḫ-* / AN.BAR-*it šanḫ-*; *šaḫuwan* | `טאטא`; `*קלוי*` | PB 63, 181; 187 | |
+| *paršana-* / UG.TUR; *ḫartagga-* | `נמר`; `דוב` | PB 35, 126; 36 | |
+| DUG (wine, *marnuwan*); *marnuwan* | `כד`; `מַרְנוּוַנְט` | PB 158, 176, 222; RC 102 | |
+| {LÚ.MEŠ}KISAL.LUḪ; {LÚ}NAGAR; {LÚ}Ú.ḪÚB; {LÚ}A.ZU | `שוטפי החצר`; `נגר`; `חירש`; `רופא` | PB 168; 157; RC 249; 220 | |
+| {NINDA}*wageššar*; NINDA.ZU₉; {GIŠ}*eya-* | `לחם־וַגֶּשַּׁר`; `לחם־שן`; `עץ־אֵיָה` | PB 158; 211 | |
+| transliterated | `חוּרְטִיַּלָּה`, `טַרְלִיפָּה`, `לחם־שַׁרּוּוָה`, `המִשְׁתִּילִיָּה`, `זוּוָלוּוַל`, `מוּרִיַּלָה`, `קוּנְקוּמַתִּי`, `ציפורי־פַּרְטוּנִי`, `כלי־קֶנוּפִּי`, `שִׁישַׁי`, `השָּׁאשָׁה`, `פַּחּוּוַרְשֶׁשׁ`, `וַקְשׁוּר`, `שָׁאדוּ` | | |
+
+**Pre-set rows (K1) changed or confirmed.**
+- *šīna-* `צלמית` → **`פסלון`**: the Laws already have it (HL2 111.1), and it keeps the root of `צלם` (reserved in the myths) out of the line.
+- *uktūri-*: `נצחי` confirmed (RC 145–147, PB 213, 216); PB 124 *uktūriyaš īt* is the noun: `מקומות השריפה` (HL1 247; CHD, HPM).
+- *aīn wāīn pittuliuš*: fixed as above. `אוי` as a noun ↔ Prov 23:29.
+- *āppa … lē*: RC 160 `ואַל יעלה זה בחזרה!`, RC 214 `ואַל יִסֹּב [זה] בחזרה!`.
+- {GIŠ}DAG `הַכֵּס`: addressed in the **masculine**, by the Hebrew noun; the note at PB 11 says it is a deity (HPM "Throngöttin").
+- ERÍN.MEŠ `צבא`, *teššummi-* `ספל`, *lāla-* `לשון`, *tuwattu* `אָנָּא`, eagle `נשר`: confirmed.
+
+**Names and traps to add.** H2: {D}*Ḫantitaššu-* `חַנְטִיתַּשּׁוּ` (RC 79); {ḪUR.SAG}*Šidduweni* `שִׁידּוּוֶנִי` (PB 106); {m}*Pikku* `פִּיקּוּ`, {m}*Anuwanza*
+`אֲנוּוַנְזָה` (PB 224). H6: GUNNI / *ḫašša-* `הָאָח` (unvocalized "the brother"; PB 191 has the brothers beside it).
+
+**Base and tool.**
+- **RC 250 is missing from our base**: HPM's composite of the clause is empty, and the converter hung its two manuscript lines (*tu-uš-ta šarā
+  tumēni*, "and we take them up") on RC 249. I translated the sentence at the end of 249, with a note. Other keys may have the same gap: a manuscript line
+  that repeats the previous siglum with a new line number under one label.
+- RC 233 prints È for É ("house"): translated by É, as HPM's own translation.
+
+**Splits by sense.** *walḫ-* `*הקיש*` of spears struck together (RC 119, 135) beside `מחץ`; *arš(iya)-* `*טיפח*` of tending (PB 219–220) beside the Laws'
+`נטע`; *šuḫḫa-* `קֵרָה` "roof" (PB 2, restored) beside `פיזר`.
+
+**Cruxes for the reviewer.**
+- **RC, the speaker.** The lines never name the "I" or its gender. The Hebrew masculine is a default, said in the note at RC 16 and in the intro. HPM's introduction
+  thinks of an Old Woman ({MUNUS}ŠU.GI). If the coordinator prefers another solution, it touches every 1st-person participle.
+- RC 22 (run "to" or "around"); 27 *ašaškizzi* with a wing; 25 the "1" (one figurine, or HPM's "once"); 48 *ḫantezumni*; 142 [*te?*]*riyala-*, and whether
+  *=šmiš* is "your" or HPM's "their"; 184, 251 *ašanzi* "sit" or "are"; 224 one cup of *tarlipa* or three things; 237 *kattan*; 240 *araummi*; 262 *mark-*;
+  267 *tuttumili*; 269 *waritanzi*.
+- PB 37 (evil kept from the trees; HPM the opposite); 40 *ulanun*; 48–65 who speaks to the trees; 51 *ḫuinuzzi*; 54 *ušš-*; 55 *ḫazziyaššar*; 65 the verb; 70;
+  74 *kūšeš*; 79 *ḫūšuš*; 102 *karp-* (HPM "vertreiben"); 111 *ḫulteškizzi*; 126 *šišai-*; 132; 143 *šaptamenzu*; 147 *palkuiyanta*; 180 *ḫuraīr*; 203 *walla-*;
+  205 *arlipa*; 210 *katta=ma* read as "up" with a duplicate (CHD Š).
+- PB quotation marks: §§1–2 one speech; §§3–8 (12–30) the king to the Throne; 31–32 narrative; 33–44 the king to the trees, with his words to the Throne nested;
+  46–47 the Throne; 48–65 to the trees, speaker unnamed; 80–81 the eagle; 145–152 narrative. The Hittite marks only some of these with *-wa*.
+
+**Parallels (for the index):** RC 25, 30, 39, 44, 76, 96, 112, 125, 145, 146, 148, 159, 181, 235, 236, 265, 268, 280, 11; PB 1, 7, 21, 31, 34, 78, 81, 120, 131, 137,
+155, 163, 179, 209, 214, 220. The strongest: RC 148 and 268 ↔ Lev 14:4–7; RC 265 ↔ Zech 5:8 (the lead lid); PB 137 ↔ Dan 2:32–33; PB 209 ↔ 2 Kgs 19:30;
+PB 155 ↔ Prov 27:22; PB 120 ↔ Ps 103:5.

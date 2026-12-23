@@ -98,11 +98,25 @@ stem preserved → **no bracket** (`ḫuk[zi]` = `שוחט`; `[E]GIR-pa` = `בח
 (`[ḫūšt]iškanzi`: the stem is gone → `[לוחשים]`; `[memian=m]a ḫuštiškanzi` → `[ואת הדבר] לוחשים`); **never a bracket inside a Hebrew
 word** (`לו[חשים]` is wrong). An empty lacuna is `[…]`. A lost verb with a surviving object: `את X […]`. Words added for sense: `( )`.
 
+## K2. Merged from translator 1 (RC, PB; 2026-12-23; accepted by the coordinator; the full tables: `2-…/project.md`, Proposals)
+**These override K1 where they differ.** DUMU.É.GAL `נער ההיכל` (pl. `נערי ההיכל`; DUMU.MEŠ `הבנים`); *šīna-* **`פסלון`** (HL2 111.1; not `צלמית`);
+*wilan-* `טיט`, *ḫalina-* `חרסית`, GIR₄ `חרס`; *šipant-* of animals `הקריב`, *išpant-* / *šipant-* / BAL of liquids **`ניסך`** (`מנסך`); *waḫnu-* + *šer*
+`סובב … מעל` (never `הניף`); *parā ēpp-* `הושיט`; *ḫariya-* `קבר`; *padda-* `חפר`; *kitkar=* `למראשות־` (D1 8); É.ŠÀ `החדר הפנימי`; *ḫilammar* `בית־השער`
+(DG, NG, D8, D12); *irman-* `חולי`, GIG `מחלה`; *ḫatuga-* noun `אימה`; *šuppiyaḫḫ-* `קידש`; *maniyaḫḫ-* `הפקיד`; *ḫaniš-* `טח`; *malk-* `טווה`; *tarup(p)-*
+`כינס`; *mayantatar* `עלומים`; *šanḫ-* "sweep" `טאטא`; DUG `כד`; *marnuwan* `מַרְנוּוַנְט`; {NINDA}*ḫarši-* `חלה`; NINDA.ZU₉ `לחם־שן`; {LÚ}A.ZU `רופא`; *mān lukkatta*
+`כשעולה השחר`; *adueni akueni* `אנו אוכלים, אנו שותים`; EGIR-*pa tezzi* `משיב ואומר`; *uktūri-* `נצחי` (adj.) / `מקום השריפה` (noun: D12 234 is the adjective).
+**Coordinator's rulings:** *kurkurima-* (DG) = **`פחד`** (`אימה` is *ḫatuga-*'s; TE 14 has the verb `פחד`; HP 1:111 `חשש` stays, by sense). RC's speaker keeps the Hebrew
+masculine as a grammatical default, said in the note at RC 16 and the intro. `נער` is not reserved here. For the lead: SR 15.9.1 *malk-* `שוזרים` → `טווים`.
+
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
 | `ḫantašep` | `חַנְטַשֶׁפָּ` \| `חַנְטַשֶׁפָּה` \| `חַנְטַשֶׁפּוֹת` | | the Ḫantašepa deities (RC) |
 | `k[aā]tap[ai]` | `קָתַפָּה` | | Katapa |
+| `ḫantitašš\|ḫantidašš` | `חַנְטִיתַּשּׁוּ` | | RC 79 |
+| `šidd?uwen\|šidduen` | `שִׁידּוּוֶנִי` | | PB 106 |
+| `\{m\}pikku` | `פִּיקּוּ` | | PB 224 |
+| `anuwan` | `אֲנוּוַנְזָה` | | PB 224; NG colophon |
 | `išduštay` | `אִישְׁדּוּשְׁטַיָּה` | | |
 | `papay` | `פַּפַּיָּה` | | |
 | `telibin` | `תֶּלִיפִּינוּ` | | (PB 141, with *b*) |
@@ -178,6 +192,7 @@ word** (`לו[חשים]` is wrong). An empty lacuna is `[…]`. A lost verb with
 | Unvocalized (regex on the raw line) | Condition (regex on the licence text) | Why |
 |---|---|---|
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אלה\|האלה)(?![֑-ׇא-ת])` | `dingir ge6\|dingir ge₆\|dingir-l[iaue]m` | the goddess `הָאֵלָה` ("these": write `הללו`) |
+| `(?<![֑-ׇא-ת])[ובלמכש]?(?:האח)(?![֑-ׇא-ת])` | `gunni\|ḫa[aš]š[iaā]` | the hearth `הָאָח` ("the brother") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:כס)(?![֑-ׇא-ת])` | `dag\|ḫalmaš` | the Throne `הַכֵּס` |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אט)(?![֑-ׇא-ת])` | `gidim` | the ghost `אִט` ("slowly") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אנא)(?![֑-ׇא-ת])` | `tuwattu` | `אָנָּא` |
