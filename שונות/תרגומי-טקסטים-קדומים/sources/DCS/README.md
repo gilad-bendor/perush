@@ -6,6 +6,8 @@
 - **Since 2026-12-22 (Round 10 run 6) also the Bṛhadāraṇyaka Upaniṣad** (`conllu/Bṛhadāraṇyakopaniṣad/`, git-ignored): used only for the lemma and
   morphology of each word, aligned to GRETIL's clauses in `../GRETIL/gretil_bau.tsv`. It lacks the end of 4.4.22, half of 2.2.3b and a few small words, doubles
   1.5.3c and 3.9.28m–n, and tags every imperfect and aorist "Past".
+- **Since 2026-12-23 (Round 11 run 5) also the Chāndogya Upaniṣad** (`conllu/Chāndogyopaniṣad/`, git-ignored), used in the same way for `../GRETIL/gretil_chu.tsv`. It lacks
+  3.15.5, 4.7.1, 4.7.2 and 6.2.4 and any analysis of 2.13, 2.14 and 7.16, and cuts a few words wrongly (*apīta*, *vāva*).
 - **URL:** https://github.com/OliverHellwig/sanskrit (`dcs/data/conllu/files/<Text>/`; commit 8aeed5a1, 2026-08-24).
 - **Retrieved:** 2026-12-19 (Round 9 run 3: TITUS, the plan's base for the Kena, the Muṇḍaka, the Kauṣītaki and the AB,
   had not answered since 2026-12-14; GRETIL lists those texts as "restricted download from TITUS").
