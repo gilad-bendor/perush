@@ -18,3 +18,7 @@ A photograph or a hieroglyphic edition of line 150 of the Victory Stela of Piye 
 ## Run 6 (the Zhouyi and the bronzes) – none
 
 ## Run 4 (the Hittite rites) – none
+
+## Run 5 (the Chāndogya Upaniṣad) – one choice you may overrule, nothing blocked
+The famous sentence *tat tvam asi* is `זה מה שאתה` ("that is what you are"), not the familiar `אתה הוא`: *tat* is neuter, and what it points to is
+disputed. A footnote says so. It stands nine times in chapter 6, so a change is one word in nine lines.
