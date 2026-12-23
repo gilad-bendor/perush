@@ -18,6 +18,7 @@ To change the text, edit those files and run: python3 -I -B tools/hittite_tools.
 
 ## CTH 374, § 1′ – (שבר)
 
+**1** [… השתחוויתי].  
 **2** ו[…]  
 
 ## CTH 374, § 2′ – מקור האור

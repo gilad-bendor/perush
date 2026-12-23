@@ -8,6 +8,8 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 ## § 1'
 
+**1** `[ ... aruwan]un1`
+  - G Vs. I 1': `[ ... ]2 [ _ _ a-ru-wa-n]u-⸢un⸣`
 **2** `nu[=tta … ]`
   - G Vs. I 1': `⸢nu⸣-[ut-ta … ] ¬¬¬`
 
@@ -27,6 +29,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **6** `{d}UTU-uš <ḫa-an-da-an-za>6 DINGIR-uš zik`
   - F Vs. 3': `{d}UTU-uš DINGIR-uš zi-ik ¬¬¬`
   - G Vs. I 8': `[ ... ] ¬¬¬`
+  - ? : `Vorderseite in Exemplar G bricht ab.`
 
 ## § 4'
 
@@ -48,6 +51,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **13** `karuw[i]l[iyašš=a=kan … i]štarna [ … šarku]š`
   - F Vs. 8': `ka-⸢ru-ú⸣-[i]-l[i-ya-aš-ša-kán]`
   - C4 Vs. I 1': `[ … i]š-⸢tar⸣-na [ ... šar-ku-u]š ¬¬¬`
+  - ? : `Vorderseite in Exemplar F bricht ab.`
 
 ## § 6'
 
@@ -98,10 +102,12 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **22** `[ … ] {d}UTU14 kurimmaš dammešḫantašš=a antuḫšaš k[attawa]tar zik {d}UTU-uš šarninkiškeši`
   - A2 + 3 Vs. 6'/5': `[ _ {d}]UTU ku-ri-im-ma-aš dam-me-eš-ḫa-an-ta-aš-ša an-t[u-uḫ-ša-aš … ] [zi-i]k {d}UTU-uš šar-ni-in-ki-iš-ke-ši`
   - B 11': `[ _ _ _ ku-ri-im-p]a-aš dam-mi-i[š-ḫa-an-ta-aš-ša] [ … kat-ta-wa]-⸢tar zi⸣-ik-p[át {d}UTU-uš]`
+  - ? : `Text in Exemplar B bricht ab.`
   - C4 + 2 Vs. I 15': `[nu] {d}UTU-uš ku-ri-i[m-ma-aš da]m-mi-iš-ḫa-an-ta-aš-ša [a]n-[t]u-uḫ-ša-aš k[at-ta-wa-a-tar z]i-ik-pát {d}UTU-uš ⸢šar⸣-⸢ni-ik-ki⸣-i[š-ke]-ši ¬¬¬`
 **23** `mān=ašt[a15 ... karūwar]iwar [ … ] {d}UTU-uš nēpišaz šarā ūp[zi]`
   - A2 + 3 Vs. 7'/6': `ma-a-na-aš-t[a ... ] [ … ]-x {d}UTU-uš ne-e-pí-ša-az ša-ra-a u-up-[zi]`
   - C4 Vs. I 18': `[ … ka-ru-ú-wa-r]i-⸢wa-ar⸣`
+  - ? : `Vorderseite I in Exemplar C bricht ab.`
 **24** `[ … šara]zziyaš KU[R]-yaš katterašš=a KUR.KUR-aš [ … ] {d}UTU-waš lalukkimaš tiya[ri]`
   - A2 + 3 + 1 Vs. 8'/7': `[ … ] [ša-ra-a]z-zi-ya-aš KU[R]-ya-aš kat-te-ra-aš-ša KUR.KUR-aš [ _ _ _ ] ⸢{d}UTU⸣-wa-aš la-lu-⸢uk⸣-ki-ma-aš ti-ya-[ri] ¬¬¬`
 
@@ -140,6 +146,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **33** `nu {d}UTU-i [UZ]U NINDA-an [KAŠ š]ip[paz(a)keuwan … ]`
   - A3 + 1 Vs. 16'/9': `nu {d}UTU-i [UZ]U? NINDA-an [KAŠ ši]-⸢ip⸣-[pa-za-ke-u-wa-an … ]`
   - H Vs. I 25'': `[ … ] x [ … ]`
+  - ? : `Text in Exemplar H bricht ab.`
 **34** `[n]u=mu=z(a) ḫandā[ntan ARAD-K]A LUGAL-un [ki]ššart[a ēpš]i`
   - A3 + 1 Vs. 17'/10': `[n]u-⸢mu⸣-za ḫa-an-da-a-a[n-ta-an ARAD-K]A LUGAL-un [ … e-ep-š]i! ¬¬¬`
   - I 1': `[ki-i]š-šar-t[a ... ]¬¬¬`
@@ -149,6 +156,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **35** `[n]u22 mieyawu[š … {d}UT]U-uš tūr[iyan … ]`
   - A3 Vs. 19': `[ … {d}UT]U-⸢uš⸣ tu-u-r[i?-ya-an ... ] ¬¬¬`
   - I 2': `[n]u mi-e-ya-u-u[š ... ]`
+  - ? : `Vorderseite in Exemplar A bricht ab.`
 
 ## § 17'
 
@@ -168,12 +176,14 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **40** `nu=mu ištam[aš- … ]`
   - E 4': `nu-mu iš-ta-m[a-aš- … ]`
   - I 5': `nu-mu i[š-ta-ma-aš- … ]`
+  - ? : `Text in Exemplar I bricht ab. 26`
 
 ## § 19'
 
 **41** `[ … ḫa]lḫaldum[arri … ]27`
   - C1 Vs. II 1': `[ … ] x [ … ]`
   - E 5': `[ … ḫa]l-⸢ḫal-du⸣-m[ar-ri ... ]`
+  - ? : `Text in Exemplar E bricht ab.`
 
 ## § 20''
 
@@ -278,6 +288,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **62** `ZI-YA=ma tamatta pēdi z[a]ppiške[z]zi`
   - A1 Rs. 11': `⸢ZI-YA-ma⸣ ta-ma-⸢at⸣-ta pé-e-di z[a-ap-pí-iš-ke-ez]-zi ¬¬¬`
   - C4 + 3 Vs. II 23'/24': `ZI-YA x-[ ... ] [ … za-a]p-pí-iš-ke-e[z-zi] ¬¬¬`
+  - ? : `Vorderseite II in Exemplar C bricht ab.`
 
 ## § 29''
 
@@ -328,6 +339,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **78** `zig=a=mu=z(a) DINGIR-YA attaš iwar zik`
   - A1 Rs. 24': `[z]i-ga-mu-za DINGIR-YA at-ta-a[š … ] ¬¬¬`
   - C4 Rs. III 3': `zi-ga-⸢mu⸣-za DINGIR-Y[A at-ta-a]š i-wa-ar zi-ik ¬¬¬`
+  - ? : `Text in Exemplar A bricht ab.`
 
 ## § 34''
 
@@ -382,6 +394,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **93** `nu=mu DINGIR-YA [kiša]rta ēp`
   - C4 + 1 Rs. III 25': `[ … ki-ša]r-⸢ta⸣ e-⸢ep⸣`
   - F Rs. 7': `nu-mu DINGIR-YA QA-TI-YA e-ep`
+  - ? : `Rückseite III in Exemplar C bricht ab.`
 **94** `nu=mm(u)=ašta [ ... p]erān luluwawanzi kappuwi`
   - F Rs. 7': `nu-um-ma-aš-ta [ ... p]é-ra-a-an lu-lu-wa-u-an-zi kap-pu-u-i`
 **95** `nu=mu [ ... ]`
@@ -397,6 +410,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - F Rs. 11': `[ … ] ⸢me-na⸣-aḫ-ḫa-a[n]-da a-x-[ … ]`
 **99** `[ … ]-ul[i … ]`
   - F Rs. 12': `[ … ] x x [ _ _ ]-ú-l[i … ] ¬¬¬`
+  - ? : `Text in Exemplar F bricht ab.`
 
 ## § 40'''
 
@@ -435,8 +449,12 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - C4 Rs. IV 13': `[ … m]a-a-aḫ-ḫa-an [ … ]`
 **112** `[ … IGI-and]a [ … ann]aš=maš [ … kiš]anda`
   - C4 Rs. IV 14': `[ … IGI-an?-d]a [ … an?-n]a-⸢aš⸣-ma-aš [ _ _ _ ki?-š]a-[a]n-da ===`
+  - ? : `Text in Exemplar C bricht ab.`
 
 ## § 44''''
 
 **113** `[ … ]`
+  - G Rs. IV 1': `[ … ] x x [ … ]`
 **114** `[ … men]aḫḫand[a … ]`
+  - G Rs. IV 2': `[ … me-n]a-aḫ-ḫa-an-d[a … ]`
+  - ? : `Text in Exemplar G bricht ab.`

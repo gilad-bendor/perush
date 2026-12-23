@@ -11,12 +11,14 @@ Two kinds are read:
   - MYTH   : the "Mythen der Hethiter" editions (Rieken et al., txhet_myth; 2026-10-30, Round 5 run 2): the same page
              format as BESRIT (ED = "E. Rieken et al.", LG = DE).
   - GEBET  : the "Hymnen und Gebete" editions (Rieken et al., txhet_gebet; 2026-12-21, Round 10 run 4): the same format.
+  - HDIVT  : the divination editions (txhet_hdivt; 2026-12-23, Round 11 run 4): one partitur page, CHIL's format.
 
 Usage (run with python3 -I):
   hpm2md.py fetch CHIL "CTH 291.1" OUTDIR            # raw HTML into OUTDIR/raw/
   hpm2md.py fetch BESRIT "CTH 394" OUTDIR [ED] [LG]   # ED = the editor string of the HPM index, LG = DE/EN/FR
   hpm2md.py fetch MYTH "CTH 348.I.1" OUTDIR "E. Rieken et al." DE
   hpm2md.py fetch GEBET "CTH 378.1" OUTDIR "E. Rieken et al." DE
+  hpm2md.py fetch HDIVT "CTH 566" OUTDIR
   hpm2md.py parse OUTDIR                              # OUTDIR/edition.json + reading-edition.md + translation-rank3.md
 
 edition.json: {"kind", "cth", "citation", "sections": [{"id","title","hl"}], "clauses": [{"n","sec","master",
@@ -67,6 +69,10 @@ def fetch(kind, cth, out, ed="", lg="DE"):
         get(f"{BASE}txhet_chil/partitur.php?xst={x}&lang=EN&praep=1", os.path.join(raw, "partitur.html"))
         get(f"{BASE}txhet_chil/intro.php?xst={urllib.parse.quote(cth.rsplit('.', 1)[0])}&lang=EN&praep=1",
             os.path.join(raw, "intro.html"))
+    elif kind == "HDIVT":
+        x = urllib.parse.quote(cth)
+        for page in ("partitur", "intro"):
+            get(f"{BASE}txhet_hdivt/{page}.php?xst={x}&lang=DE", os.path.join(raw, page + ".html"))
     else:
         proj = {"BESRIT": "txhet_besrit", "MYTH": "txhet_myth", "GEBET": "txhet_gebet"}[kind]
         e = urllib.parse.quote(ed)
@@ -105,7 +111,7 @@ def clean_frag(s, kind):
     return s
 
 
-def parse_chil(out):
+def parse_chil(out, kind="CHIL"):
     t = open(os.path.join(out, "raw", "partitur.html"), encoding="utf-8").read()
     cit = re.search(r"Citatio:</span>(.*?)</", t, re.S)
     body = t[t.find("<!-- Inhalt-Zelle -->"):]
@@ -155,7 +161,7 @@ def parse_chil(out):
     notes = {}
     for f in re.finditer(r"<div class='fnz'>.*?<span class='FnSym(T?)'>(\d+)</span>.*?<div class='fnbod'>(.*?)</div>\s*</div>", t, re.S):
         notes[("T" if f.group(1) else "") + f.group(2)] = clean_frag(f.group(3), "CHIL")
-    return {"kind": "CHIL", "citation": clean_frag(cit.group(1), "") if cit else "", "sections": sections,
+    return {"kind": kind, "citation": clean_frag(cit.group(1), "") if cit else "", "sections": sections,
             "clauses": clauses, "notes": notes}
 
 
@@ -175,15 +181,17 @@ def parse_besrit(out):
         body = t[t.find("<!-- Textteil-Zelle -->"):]
         for row in re.findall(r"<tr>(.*?)</tr>", body, re.S):
             kn = re.search(r'<div\s+class="AOKolonNr">\s*([^<]*?)\s*</div>', row)
-            ex = re.search(r'<div\s+class="AOExemplar">(.*?)</div>', row, re.S)
-            tl = re.search(r'<div\s+(?:id=\'master\'\s+)?class="AOTextline-Hit">(.*?)</div>', row, re.S)
+            # HPM leaves the siglum's class empty in some rows and calls the text cell "STD" in others (378.3 [28], 374 [1])
+            ex = re.search(r'<div\s+class="(?:AOExemplar)?">(.*?)</div>', row, re.S)
+            tl = re.search(r'<div\s+(?:id=\'master\'\s+)?class="(?:AOTextline-Hit|STD)">(.*?)</div>', row, re.S)
             if not ex or not tl:
                 continue
-            sig = clean_frag(ex.group(1), "B")
+            new = kn and kn.group(1).strip() and not (clauses and clauses[-1]["n"] == kn.group(1).strip()
+                                                      and clauses[-1]["sec"] == prg)
+            sig = clean_frag(ex.group(1), "B") or ("--" if new else "?")  # no siglum: the composite is the clause's first row
             lab = re.search(r'<span class="AO-LineNrExpl">(.*?)</span>', tl.group(1), re.S)
             text = clean_frag(tl.group(1), "B")
-            if kn and kn.group(1).strip() and not (clauses and clauses[-1]["n"] == kn.group(1).strip()
-                                                   and clauses[-1]["sec"] == prg):
+            if new:
                 clauses.append({"n": kn.group(1).strip(), "sec": prg, "hl": "", "master": text if sig == "--" else "",
                                 "words": [], "mss": [], "tr": "", "trlang": meta.get("lg", "")})
                 if sig != "--":
@@ -208,7 +216,7 @@ def parse_besrit(out):
 
 def parse(out):
     meta = json.load(open(os.path.join(out, "fetch-meta.json")))
-    d = parse_chil(out) if meta["kind"] == "CHIL" else parse_besrit(out)
+    d = parse_chil(out, meta["kind"]) if meta["kind"] in ("CHIL", "HDIVT") else parse_besrit(out)
     d["cth"] = meta["cth"]
     json.dump(d, open(os.path.join(out, "edition.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     secname = {s["id"]: s for s in d["sections"]}

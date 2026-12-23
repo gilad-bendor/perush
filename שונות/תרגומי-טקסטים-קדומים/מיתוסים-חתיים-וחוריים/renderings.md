@@ -4,7 +4,7 @@ Fixed 2026-10-30 by the Round 5 run 2 coordinator, **before the first line**. Bi
 IL, HE, KU, UL, SR, ZA, AP, EL, TE of `tools/hittite_tools.py`), on top of:
 - `translation-guidelines.md` (§5.2 the ★ rules; §6.7, especially "The Hittite texts" and the cross-language principles of
   the 2026-10-30 harmonization);
-- the Hittite tables of `../חוקים-ובריתות/renderings.md` §7 and **§H2–§H9** and of `../טקסי-שילוח-וטיהור/renderings.md`
+- the Hittite tables of `../חוקים-ובריתות/renderings.md` §7 and **§H2–§H9** and of `../טקסים-חתיים/renderings.md`
   §R1–§R5 and §H2–§H9: **they apply to every Hittite line, these myths included** (the tool reads them);
 - the translator brief `../חוקים-ובריתות/translator-brief--hittite.md` and this corpus's addendum
   `translator-brief--myths.md`;
@@ -311,7 +311,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `nin\.urta` | `נִינוּרְתָּה` | | Ninurta (LA; the Akkadian corpora's form) |
 | `ḫupešn` | `חוּפֶּשְׁנָה` | | Ḫupešna (SI) |
 | `giš\.gim\.maš\|giš\.gim\.\|gilgam` | `גִּלְגָּמֶשׁ` | | Gilgameš (GI; the Gilgameš corpus's form) |
-| `\{d\}en\.ki\.dù\|enkit\|enkid` | `אֶנְקִידוּ` | | Enkidu (GI) |
+| `\{d\}en\.ki\.dù\|(?<!p)enkit\|enkid` | `אֶנְקִידוּ` | | Enkidu (GI) |
 | `ḫuwaw` | `חוּוָוָה` | ★ | Ḫuwawa (GI; unvocalized "Eve"; the Gilgameš corpus's form) |
 | `\{d\}\]?ullu(?!ku\|ik\|-ku)` | `אוּלּוּ` | | Ullu, the Hurrian name of the flood hero (= Ūta-napišti; GI) |
 | `uršanab` | `אוּרְשַׁנַבִּי` | | Ur-šanabi (GI) |
@@ -329,7 +329,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ברא\|בורא\|יברא\|נברא\|נבראו\|בריאה\|בריאת\|בראשית)(?![א-ת])` | NEVER | Gen 1:1 |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שאול\|שאולה)(?![א-ת])` | NEVER | Sheol (*dankui- tekan* = `האדמה האפלה`); `לשאול` "to ask" is never written (guidelines §6.7) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תהום\|תהומות\|תהו\|בהו)(?![א-ת])` | NEVER | Gen 1:2 |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רקיע\|הבדיל\|יבדיל\|מבדיל\|הבדילו\|הובדלו\|הבדלה\|נבדל\|נבדלו\|ויבדל)(?![א-ת])` | NEVER | Gen 1:6–7 (*kuer-* = `חתך`) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רקיע\|הבדיל\|יבדיל\|מבדיל\|הבדילו\|הובדלו\|הבדלה\|נבדל\|נבדלו\|ויבדל)(?![א-ת])` | `\ban\.na\b\|nagga` | Gen 1:6–7 (*kuer-* = `חתך`); only `הבדיל` "the tin" AN.NA (the rites, DG) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מבול\|המבול)(?![א-ת])` | NEVER | Gen 6–9 (no flood in these texts) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נפלים\|נפילים)(?![א-ת])` | NEVER | Gen 6:4 |
 | `(?<![א-ת])ו?(?:כש)?[בלהמכ]?(?:מחה\|ימחה\|אמחה\|נמחה\|נמחו\|למחות\|וימח)(?![א-ת])` | NEVER | Gen 6:7, 7:23 (*ḫarnink-* = `השמיד`); the bare `ש` prefix dropped by translator 3 (SR 15.6.4: it read `שמחה` "rejoices" as ש־מחה, as the law `גר` row read `שגר`) |
@@ -385,6 +385,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:זעם)(?![֑-ׇא-ת])` | `.` | `זַעַם` (noun) / `זָעַם` (verb): vocalize where both could be read |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אבלה)(?![֑-ׇא-ת])` | `.` | Ebla `אֶבְּלָה` ("her mourning"; SR, translator 3) |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:פורה)(?![֑-ׇא-ת])` | `.` | Purra `פּוּרָּה` ("fruitful"; SR, translator 3) |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:ישן\|ישנה\|ישנים)(?![֑-ׇא-ת])` | `šup+[aā]` | *šupp-* "sleep" `יָשֵׁן` ("old") |
 
 ## H8. The fifth-day dossier's Illuyanka excerpt: revisions pending for the lead (machine-read)
 Applied to the dossier on 2026-11-02 (the Round 5 finalization); no revision pending.
@@ -396,6 +397,8 @@ Applied to the dossier on 2026-11-02 (the Round 5 finalization); no revision pen
 | Line | Expect | Hebrew |
 |---|---|---|
 | HE 1:12 | err | `ירד אל השאול` |
+| HE 4:15 | ok | `והוא כשור וכחמור יָשֵׁן […]` |
+| HE 4:15 | err | `והוא כשור וכחמור ישן […]` |
 | HE 1:12 | ok | `וצעד [ … ] ירד אל האדמה האפלה.` |
 | HE 1:12 | err | `וצעד [ … ] ירד אל הארץ.` |
 | HE 1:33 | ok | `החל לומר אל נפשו:` |
@@ -411,3 +414,9 @@ Applied to the dossier on 2026-11-02 (the Round 5 finalization); no revision pen
 | HE 25:16 | err | `[…] הכופר […]` |
 
 **2026-12-22 harmonization (after Round 10):** *ḫaliḫla-* `כרע` (was `השתחווה`, *aruwai-*'s; the prayers): HE 2:2, 8:36; *aruwai-* `השתחווה` (was `קד`, the middle *ḫink-*'s): SR 15.12.1, ZA 5.4; *nanna-* `הרחיק?` (was `העביר?`; the rituals): KU 277 (SI 2:56, 2:89 keep `דוחק?`: "drive in", with *anda*); *kariyašḫa-* `*התחשבות*` (was `*חנינה*`; the prayers): UL 2:101.
+
+## H10. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- *šuppariya-* "asleep" is vocalized, `יָשֵׁן` (plain `ישן` read "an old donkey"; the Journey of the Soul 1:1–1:2): HE 4:15 – in step with the fifth-day dossier's HD 4:15.
+- A trap row for unvocalized `ישן` with *šupp-* (H6) and two selftest lines (H9).
+- *malk-* "spin" `טווה` (was `שזר`, *taruppai-*'s; the palace-building ritual): SR 15.9.1; *šipant-* of liquids `ניסך` (was `הקריב`; the rituals): SG 1:169; *wellu-* / Ú.SAL `כַּר` (TE 28; was `אחו`, an Egyptian loanword, and `מרעה`): SI 2:82, 2:83, IL 58. Confirmed: TUDITTUM `סיכה`, *galgalturi-* `מצלתיים`.

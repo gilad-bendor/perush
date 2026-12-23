@@ -1,0 +1,12 @@
+# Rigveda 5.71 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	ā́ no gantaṃ riśādasā	`ā́` – ā́ (invariable; LP) ‖ `naḥ` – ahám (pronoun; ACC.PL) ‖ `gantam` – √gam- (root; DU.2.IMP.AOR.ACT) ‖ `riśādasā` – riśā́das- (nominal stem; VOC.M.DU)
+1b	váruṇa mítra barháṇā	`váruṇa` – váruṇa- (nominal stem; VOC.M.SG) ‖ `mítra` – mitrá- (nominal stem; VOC.M.SG) ‖ `barháṇā` – barháṇā- (nominal stem; INS.F.SG)
+1c	úpemáṃ cā́rum adhvarám	`úpa` – úpa (invariable; LP) ‖ `imám` – ayám (pronoun; ACC.M.SG) ‖ `cā́rum` – cā́ru- (nominal stem; ACC.M.SG) ‖ `adhvarám` – adhvará- (nominal stem; ACC.M.SG)
+2a	víśvasya hí pracetasā	`víśvasya` – víśva- (nominal stem; GEN.N.SG) ‖ `hí` – hí (invariable) ‖ `pracetasā` – prácetas- (nominal stem; VOC.M.DU)
+2b	váruṇa mítra rā́jathaḥ	`váruṇa` – váruṇa- (nominal stem; VOC.M.SG) ‖ `mítra` – mitrá- (nominal stem; VOC.M.SG) ‖ `rā́jathaḥ` – √rāj- (root; DU.2.IND.PRS.ACT)
+2c	īśānā́ pipyataṃ dhíyaḥ	`īśānā́` – √īś- (root; NOM.M.DU.PRF.MED.PTCP) ‖ `pipyatam` – √pī- 1 (root; DU.2.IMP.PRF.ACT) ‖ `dhíyaḥ` – dhī́- (nominal stem; ACC.F.PL)
+3a	úpa naḥ sutám ā́ gataṃ	`úpa` – úpa (invariable; LP) ‖ `naḥ` – ahám (pronoun; PL) ‖ `sutám` – √su- (root; ACC.M.SG.PTCP-ta) ‖ `ā́` – ā́ (invariable; LP) ‖ `gatam` – √gam- (root; DU.2.IMP.AOR.ACT)
+3b	váruṇa mítra dāśúṣaḥ	`váruṇa` – váruṇa- (nominal stem; VOC.M.SG) ‖ `mítra` – mitrá- (nominal stem; VOC.M.SG) ‖ `dāśúṣaḥ` – dāśváṃs- (nominal stem; GEN.M.SG)
+3c	asyá sómasya pītáye	`asyá` – ayám (pronoun; GEN.M.SG) ‖ `sómasya` – sóma- (nominal stem; GEN.M.SG) ‖ `pītáye` – pītí- (nominal stem; DAT.F.SG)

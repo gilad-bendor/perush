@@ -315,7 +315,7 @@ Words and formulas used in this text only (the shared ones are in `../renderings
 | *e₂ gud*; *i₃ … ga … kur₉* | `בית־הבקר`; `שמן נכנס, חָלָב נכנס` | equivalent ↔ דברים לב:יד | | A.xxviii.3–4 |
 | *udun-maḫ*; *gug₂*; *si*; *ĝiri₂-PA-na*; *gu₇* | `הכבשן הנשגב`; `עוגה`; `*קרן*`; `*סכין*`; `אוכלת` | equivalent ↔ בראשית יח:ו; דברים לב:מב | | A.xxviii.5–8 |
 | *e₂ ki šukur₂*; *uz-ga eš₃ ĝa₂-ĝa₂* | `בית מקום־המנות`; `באוּזְגָּה מקדש שָׂם` | | = A.xx.14's phrase. | A.xxviii.9 |
-| *ne-saĝ*; *kur ĝeštin biz-biz-ze₂* | `*ראשית*`; `הר המטפטף יין` | equivalent ↔ דברים יח:ד; יואל ד:יח; עמוס ט:יג | | A.xxviii.10–11, 24 |
+| *ne-saĝ*; *kur ĝeštin biz-biz-ze₂* | `*ביכורים*` [2026-12-23, corpus §10; was `*ראשית*`]; `הר המטפטף יין` | equivalent ↔ דברים יח:ד; יואל ד:יח; עמוס ט:יג | | A.xxviii.10–11, 24 |
 | *e₂-lunga₃*; *a-u₃* | `בית־הַשֵּׁכָר`; `גאות המים` | divergence ↔ יחזקאל מז:ה; יואל ד:יח | | A.xxviii.12–13 |
 | *e₂ niĝ₂-gur₁₁ … za kug nagga*; *e₂ gigir* | `בית־הרכוש … אבנים, כסף ובדיל`; `בית־המרכבה` | equivalent ↔ מלכים א ז:נא; divergence ↔ מלכים ב כג:יא | | A.xxviii.14–15 |
 | *a-ga balaĝ*; *kisal … šudu₃ kug si-im a₂-la₂* | `החדר האחורי של הבָּלַג`; `חצרו – ברכה טהורה, תוף־שֶׁם ותוף־אָלָה` | equivalent ↔ תהלים ק:ד | | A.xxviii.17–18 |
@@ -465,7 +465,7 @@ Words and formulas used in this text only (the shared ones are in `../renderings
 |---|---|---|---|---|
 | *bar kug* (of the bed); *u₂ za-gin₃ … barag₂* | `המכסה? הטהור`; `עשב ספיר פרוש` | equivalent ↔ שיר השירים א:טז | *bar* "outside, surface" read as the bed's cover (ETCSL "quilt (?)"); the grass formula = B.ix.8. | B.xvii.1 |
 | *ama {d}ba-u₂ … -da*; *ki-nu₂ … dug₃* (with *-b-*) | `האם בָּאוּ – עם …`; `את המשכב – עִמּוֹ – מטיבה` | absent | Verbal *dug₃* = `הטיב` (LU 355); intransitive Agade 271 `המשכב … לא היה לו טוב`. | B.xvii.2–3 |
-| *zabar*; *teš₂ … gu₇*; *ne-saĝ*; *šeĝ₆*; *buniĝ*; *maḫ / banda₃* | `ארד` (`(כלי) הארד`); `יחד אוכלים`; `*ראשית*`; `בישל` (`מבשלים ומבשלים`); `שוקת`; `נשגבות וקטנות` | equivalent ↔ שמות כג:יט; מלכים א ז:מ | *zabar* as the lament corpus; *ne-saĝ* as A.xxviii.10. | B.xvii.4–8 |
+| *zabar*; *teš₂ … gu₇*; *ne-saĝ*; *šeĝ₆*; *buniĝ*; *maḫ / banda₃* | `ארד` (`(כלי) הארד`); `יחד אוכלים`; `*ביכורים*` [2026-12-23, corpus §10]; `בישל` (`מבשלים ומבשלים`); `שוקת`; `נשגבות וקטנות` | equivalent ↔ שמות כג:יט; מלכים א ז:מ | *zabar* as the lament corpus; *ne-saĝ* as A.xxviii.10. | B.xvii.4–8 |
 | *eš₂-da … gub*; *idigna buranuna-bi-da*; *ḫe₂-ĝal₂ tum₂-tum₂* | `האֶשְׁדָּה … העומדת לצדן`; `החִדֶּקֶל והפְּרָת`; `שפע מובילים ומובילים` | equivalent ↔ בראשית ב:יד; תהלים מו:ה | | B.xvii.9–11 |
 | *e₂-i₃-gara₂*; *i₃ gara₂ … kur₉* | `בית השמן והשמנת`; `שמן ושמנת – נכנסו` | equivalent ↔ דברים לב:יד | Intransitive (no agent marker), against ETCSL "He brought". | B.xvii.15 |
 | *ur₅ du₈*; *šu-šu luḫ* | `את החוב – התיר`; `את הידיים – שטף` | equivalent ↔ דברים טו:ב; ויקרא כה:י (`דרור` reserved); תהלים כו:ו | *ur₅* = `חוב` (LU 309–310). | B.xvii.17 |

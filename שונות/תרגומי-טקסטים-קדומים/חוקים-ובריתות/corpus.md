@@ -73,7 +73,7 @@ The user delegated the open decisions of projects 1–7 to the coordinator ("use
 ## The Hittite projects (8–9; Round 4 run 6, 2026-10-24)
 - **Language and tools.** The folder's first non-Semitic texts. Their binding tables are `renderings.md` §7 (law and
   Instructions terms) and §H2–§H9 (names, reserved and gated words, formulas, traps, selftest; read by
-  `../tools/hittite_tools.py`, which also serves the ritual corpus `../טקסי-שילוח-וטיהור/`); the translator brief is
+  `../tools/hittite_tools.py`, which also serves the ritual corpus `../טקסים-חתיים/`); the translator brief is
   `translator-brief--hittite.md`. The cuneiform law rules (§5–§6) hold: *takku* = `אִם`, the class terms visible, the
   Torah's emphatic or technical words reserved (`יוּמַת`, `הִכָּה`, the root יבם, `חָפְשִׁי`, `כֹּפֶר`, Lev 18's `עֶרְוָה`).
 - **Bases.** CHiL (the Corpus of Hittite Laws, Torri – Warbinek – Carnevale, HPM, CC BY-SA 4.0) for the first tablet and

@@ -30,7 +30,7 @@ Brāhmaṇa; labels = kaṇḍikā + TITUS sentence: "1a", "1b"), MBH3.185 (labe
 line), "1a", "1c", "17e"), VD2 (Vīdēvdād 2; labels = the CAB stanza: "1"…"43"), AB7 (Aitareya Brāhmaṇa 7.13–18;
 labels = khaṇḍa.sentence + line letter: "13.1a"), KU1, KU2 (Kaṭha Upaniṣad, adhyāya 1 = vallīs 1–3, adhyāya 2 = vallīs 4–6; labels "1.1a" = vallī 1, verse 1,
 first half), BAU1.1-3 … BAU6.3-5 (the Bṛhadāraṇyaka Upaniṣad, Kāṇva: twelve parts, "BAU" = all; labels "2.4.5a" = adhyāya 2,
-brāhmaṇa 4, section 5, first clause). Annotated file: <project>/annotated-<KEY>.rtl.md.
+brāhmaṇa 4, section 5, first clause), CHU1 … CHU8 (the Chāndogya Upaniṣad, one key per prapāṭhaka, "CHU" = all; labels "6.8.7a"). Annotated file: <project>/annotated-<KEY>.rtl.md.
 
 Bases (../sources/; the converter and its normalizations are described in ../sources/*/README.md):
   VedaWeb/rv_<B>.<HHH>--zurich.tsv   (committed; the Zurich text and morphology, CC BY 4.0), from rv_book_NN.tei
@@ -84,13 +84,15 @@ P8 = "8-קטהה-אופנישד"
 P9 = "9-ריגוודה-ספר-ב"
 P10 = "10-ריגוודה-ספר-ג"
 P21 = "21-ריגוודה-ספר-ד"
+P23 = "23-ריגוודה-ספר-ה"
 PROJECT_TITLES = {P1: "מזמורי הראשית של הריגוודה", P2: "אינדרה והנחש (ריגוודה א 32)", P3: "המבול ההודו־איראני",
                   P4: "העקדה: שונהשפה, הקרבן המחליף, נצ'יקטס", P5: "יאמה והמתים", P6: "המהמר והצפרדעים",
                   P7: "הריגוודה, ספר ז: ספר בית וסישטהה",
                   P8: "קטהה אופנישד: נצ'יקטס אצל המוות",
                   P9: "הריגוודה, ספר ב: ספר בית גְּרִטְסַמַדָה",
                   P10: "הריגוודה, ספר ג: ספר בית וִישְׁוָמִיטְרָה",
-                  P21: "הריגוודה, ספר ד: ספר וָאמַדֵוָה"}
+                  P21: "הריגוודה, ספר ד: ספר וָאמַדֵוָה",
+                  P23: "הריגוודה, ספר ה: ספר בית אַטְרִי"}
 # a project whose clean translation also embeds a text that lives in another project (Round 7 run 1: RV 7.103, the
 # frogs, moved into the whole Book 7; project 6 keeps its title and embeds it)
 PROJECT_EMBEDS = {P6: ["RV10.34", "RV7.103"],
@@ -188,6 +190,21 @@ assert len(B4_ADDRESSEES) == 58
 for _h in range(1, 59):
     UNITS[f"RV4.{_h}"] = (P21, f"ריגוודה ד {_heb_num(_h)}: {B4_ADDRESSEES[_h - 1]}", "rv", (4, _h))
 B4_KEYS = [f"RV4.{_h}" for _h in range(1, 59)]
+# Rigveda Book 5 whole (Round 11 run 1): the addressees of VedaWeb's TEI (the Anukramaṇī), as fallback headings
+B5_ADDRESSEES = (
+    "אל אגני|אל אגני|אל אגני|אל אגני|שיר האפרי|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|"
+    "אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|"
+    "אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אינדרה|אל אינדרה|"
+    "אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה, השמש ואַטְרִי|"
+    "אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|"
+    "אל כל האלים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|"
+    "המרוטים ושְׁיָאוָואשְׁוָה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|"
+    "אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל האשווינים|אל האשווינים|אל האשווינים|אל האשווינים|אל האשווינים|אל האשווינים|אל השחר|אל השחר|"
+    "אל סויטר|אל סויטר|אל פרג'ניה|אל הארץ|אל ורונה|אל אינדרה ואגני|אל המרוטים").split("|")
+assert len(B5_ADDRESSEES) == 87
+for _h in range(1, 88):
+    UNITS[f"RV5.{_h}"] = (P23, f"ריגוודה ה {_heb_num(_h)}: {B5_ADDRESSEES[_h - 1]}", "rv", (5, _h))
+B5_KEYS = [f"RV5.{_h}" for _h in range(1, 88)]
 # Round 9 run 3: the Aitareya Brāhmaṇa 7–8 whole (DCS; 7.13–18 = AB7, moved here from P4, which embeds it) and the
 # principal Upaniṣads (DCS / GRETIL), each its own project beside the Kaṭha (P8). kind "tsv": (path under ../sources,
 # first section from, to) – a base made by `convert` (convert_dcs, convert_gretil_up)
@@ -249,9 +266,17 @@ BAU_PARTS = {
 for _k, (_t, _a, _b) in BAU_PARTS.items():
     UNITS[_k] = (P22, "בְּרִיהַדָארַנְיַקָה אופנישד " + _t, "tsv", ("GRETIL/gretil_bau.tsv", _a, _b))
 BAU_KEYS = list(BAU_PARTS)
-BOOK_KEYS = {7: B7_KEYS, 2: B2_KEYS, 3: B3_KEYS, 4: B4_KEYS}
+# Round 11 run 5: the Chāndogya Upaniṣad whole, one key per prapāṭhaka
+P24 = "24-צהאנדוגיה-אופנישד"
+PROJECT_TITLES[P24] = "צְ'הָאנְדּוֹגְיָה אופנישד"
+CHU_PARTS = ["א: ההברה, השיר, הנשימה", "ב: הנעימה שבכול", "ג: השמש היא דבש", "ד: סַטְיַקָאמָה והאֵשים", "ה: הנשימות, חמש האישים, הנפש שבכול",
+             "ו: אוּדָּאלַקָה ובנו", "ז: מן השם אל השפע", "ח: העיר הקטנה, אִינְדְּרָה אצל פְּרַגָ'אפַּתִי"]
+CHU_KEYS = [f"CHU{_i}" for _i in range(1, 9)]
+for _i, _t in enumerate(CHU_PARTS, 1):
+    UNITS[f"CHU{_i}"] = (P24, "צְ'הָאנְדּוֹגְיָה אופנישד " + _t, "tsv", ("GRETIL/gretil_chu.tsv", _i, _i))
+BOOK_KEYS = {7: B7_KEYS, 2: B2_KEYS, 3: B3_KEYS, 4: B4_KEYS, 5: B5_KEYS}
 # the whole-book projects: their name rows "(RV 7)" / "(RV 2)" / "(RV 3)" and the stricter short licences apply to all
-RV_BOOK_PROJECTS = (P7, P9, P10, P21)
+RV_BOOK_PROJECTS = (P7, P9, P10, P21, P23)
 
 
 def expand_keys(ks):
@@ -261,7 +286,10 @@ def expand_keys(ks):
         if k == "BAU":  # the Bṛhadāraṇyaka whole
             out += BAU_KEYS
             continue
-        m = re.fullmatch(r"(?:RV|B)([2347])(?:\.(\d+)-(\d+))?", k)
+        if k == "CHU":  # the Chāndogya whole
+            out += CHU_KEYS
+            continue
+        m = re.fullmatch(r"(?:RV|B)([23457])(?:\.(\d+)-(\d+))?", k)
         if m:
             bk = int(m.group(1))
             a, b = (int(m.group(2)), int(m.group(3))) if m.group(2) else (1, len(BOOK_KEYS[bk]))
@@ -589,23 +617,47 @@ BAU_NOTES = {  # shown by `data`: GRETIL's own editorial marks, taken out of the
     "6.3.12a": "slip of word division: *uktvova -- acāpi* = *uktvovācāpi* (= 6.3.7a).",
 }
 BAU_TEI = "sa_bRhadAraNyakopaniSadkANva-recension-comm.xml"
+CHU_TEI = "sa_chAndogyopaniSad-comm.xml"
+# Round 11 run 5: the sections of the Chāndogya that GRETIL's root text leaves without a number (they stand in the same file only as
+# unnumbered bold lines in the commentary's run-on spelling). Word division and daṇḍas as in the neighbouring sections; checked against TITUS and Hume.
+CHU_ADD = {
+    (3, 15, 5): "atha yad avocaṃ bhūḥ prapadya iti pṛthivīṃ prapadye 'ntarikṣaṃ prapadye divaṃ prapadya ity eva tad avocam",
+    (4, 7, 1): "haṃsas te pādaṃ vakteti | sa ha śvo bhūte gā abhiprasthāpayāṃ cakāra | tā yatrābhisāyaṃ babhūvus tatrāgnim upasamādhāya gā uparudhya "
+               "samidham ādhāya paścād agneḥ prāṅ upopaviveśa",
+    (4, 7, 2): "taṃ haṃsa upanipatyābhyuvāda satyakāma 3 iti | bhagava iti ha pratiśuśrāva",
+    (6, 2, 4): "tā āpa aikṣanta | bahvyaḥ syāma prajāyemahīti | tā annam asṛjanta | tasmād yatra kva ca varṣati tad eva bhūyiṣṭham annaṃ bhavati | "
+               "adbhya eva tad adhy annādyaṃ jāyate",
+    (8, 3, 5): "tāni ha vā etāni trīṇy akṣarāṇi satīyam iti | tad yat sat tad amṛtam | atha yat ti tan martyam | atha yad yaṃ tenobhe yacchati | "
+               "yad anenobhe yacchati tasmād yam | ahar ahar vā evaṃvit svargaṃ lokam eti",
+}
+CHU_NOTES = {  # label prefix (a section or a clause) → the note `data` shows
+    "3.15.5": "GRETIL's root text has no numbered 3.15.5, nor has DCS: restored from the unnumbered bold line in the same file (its slip `avīcam` = avocam). No DCS analysis.",
+    "4.7.1": "GRETIL's root text has no numbered 4.7.1–2, nor has DCS: restored from the unnumbered bold lines in the same file. No DCS analysis (= 4.6.1, 4.8.1).",
+    "4.7.2": "restored, as 4.7.1 (= 4.8.2 with the goose for the diver-bird).",
+    "6.2.4": "GRETIL's root text has no numbered 6.2.4, nor has DCS: restored from the unnumbered bold lines in the same file. No DCS analysis.",
+    "8.3.5": "GRETIL's root text has no numbered 8.3.5: restored from the unnumbered bold lines in the same file; DCS has it.",
+    "2.13": "DCS has no analysis of 2.13: parse it yourself.",
+    "2.14": "DCS has no analysis of 2.14: parse it yourself.",
+    "7.16": "DCS has no analysis of 7.16: parse it yourself.",
+    "7.2.1b": "GRETIL cuts the clause at a misplaced daṇḍa (`cādharmaṃ | ca satyaṃ`): joined here.",
+}
 
 
-def bau_sections():
-    """{(adhyāya, brāhmaṇa, section): root text} from GRETIL's TEI."""
-    t = unicodedata.normalize("NFC", open(os.path.join(SRC, "GRETIL", BAU_TEI), encoding="utf-8").read())
+def bold_sections(tei, ref):
+    """({(adhyāya, chapter, section): root text}, the loose bold lines) from a GRETIL TEI whose root text is the bold of the commentary."""
+    t = unicodedata.normalize("NFC", open(os.path.join(SRC, "GRETIL", tei), encoding="utf-8").read())
     out, loose = {}, []
     for m in re.finditer(r'<(hi|l)\b[^>]*rend="bold"[^>]*>(.*?)</\1>', t[t.find("<body"):], re.S):
         x = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
-        n = re.search(r"\|+\s*BrhUp_(\d+),(\d+)\.(\d+)(?::\d+)?\s*\|\|\s*$", x)
+        n = re.search(rf"\|+\s*{ref}_(\d+),(\d+)\.(\d+)(?::\d+)?\s*\|\|\s*$", x)
         if not n:
             loose.append(x)
             continue
         key = tuple(int(v) for v in n.groups())
         x = x[:n.start()].strip(" |")
-        if key == (5, 13, 4):  # its first clauses stand in a bold passage of their own, without a number
+        if ref == "BrhUp" and key == (5, 13, 4):  # its first clauses stand in a bold passage of their own, without a number
             x = "kṣatram | prāṇo vai kṣatram | prāṇo hi vai kṣatram | " + x
-        if key == (3, 9, 28) and x.startswith("tiṣṭhamānasya"):  # the last half-verse, printed after the seventh
+        if ref == "BrhUp" and key == (3, 9, 28) and x.startswith("tiṣṭhamānasya"):  # the last half-verse, printed after the seventh
             x = x.removesuffix("iti").strip() + " iti"
         out[key] = (out[key] + " || " + x) if key in out else x  # 3.9.28: eight numbered verses
     return out, loose
@@ -714,11 +766,29 @@ def bau_add(rows):
 
 def convert_bau():
     """gretil_bau.tsv + a report of what each source has and the other lacks (stderr)."""
-    secs, loose = bau_sections()
-    dcs = _dcs_words("Bṛhadāraṇyakopaniṣad", r"^## chapter: BĀU, (\d+), (\d+)\s*$")
+    return _convert_bold("gretil_bau.tsv", BAU_TEI, "BrhUp", "Bṛhadāraṇyakopaniṣad", "BĀU",
+               "Bṛhadāraṇyaka Upaniṣad (Kāṇva recension), GRETIL TEI (CC BY-NC-SA 4.0): the bold root text inside Śaṅkara's commentary, split at its "
+               "daṇḍas (4.4.22o–zd restored: BAU_ADD). label = adhyāya.brāhmaṇa.section + clause. words = DCS's analysis (Hellwig, CC BY 4.0), aligned by script: `form` – lemma (UPOS; features).")
+
+
+def convert_chu():
+    """gretil_chu.tsv, in the same way (Round 11 run 5)."""
+    return _convert_bold("gretil_chu.tsv", CHU_TEI, "ChUp", "Chāndogyopaniṣad", "ChU",
+               "Chāndogya Upaniṣad, GRETIL TEI (CC BY-NC-SA 4.0): the bold root text inside the commentary ascribed to Śaṅkara, split at its "
+               "daṇḍas (3.15.5, 4.7.1–2, 6.2.4, 8.3.5 restored: CHU_ADD). label = prapāṭhaka.khaṇḍa.section + clause. words = DCS's analysis (Hellwig, CC BY 4.0), aligned by script: `form` – lemma (UPOS; features).")
+
+
+def _convert_bold(name, tei, ref, dcs_folder, dcs_ref, head):
+    path = os.path.join(SRC, "GRETIL", name)
+    dcs = _dcs_words(dcs_folder, rf"^## chapter: {dcs_ref}, (\d+), (\d+)\s*$")
     if not dcs:  # the raw conllu/ is git-ignored: keep the committed TSV
-        print("(note: gretil_bau.tsv: no DCS CoNLL-U – the committed TSV kept)", file=sys.stderr)
-        return len(_read_tsv(os.path.join(SRC, "GRETIL", "gretil_bau.tsv")))
+        print(f"(note: {name}: no DCS CoNLL-U – the committed TSV kept)", file=sys.stderr)
+        return len(_read_tsv(path))
+    secs, loose = bold_sections(tei, ref)
+    if ref == "ChUp":
+        assert not set(CHU_ADD) & set(secs)
+        secs.update(CHU_ADD)
+        secs[7, 2, 1] = secs[7, 2, 1].replace("cādharmaṃ | ca satyaṃ", "cādharmaṃ ca satyaṃ")
     out, report = [], []
     for ch in sorted({k[:2] for k in secs}):
         cl = []
@@ -762,10 +832,9 @@ def convert_bau():
                 report.append(f"GRETIL only {cl[own[i - run]][0]}: …{a[max(0, i - run - 8):i - run]}[{a[i - run:i]}]{a[i:i + 8]}…")
             run = 0
         out += [(lab, x, " ‖ ".join(words.get(ci, []))) for ci, (lab, x) in enumerate(cl)]
-    out = bau_add(out)
-    _write_tsv(os.path.join(SRC, "GRETIL", "gretil_bau.tsv"), out,
-               "Bṛhadāraṇyaka Upaniṣad (Kāṇva recension), GRETIL TEI (CC BY-NC-SA 4.0): the bold root text inside Śaṅkara's commentary, split at its "
-               "daṇḍas (4.4.22o–zd restored: BAU_ADD). label = adhyāya.brāhmaṇa.section + clause. words = DCS's analysis (Hellwig, CC BY 4.0), aligned by script: `form` – lemma (UPOS; features).")
+    if ref == "BrhUp":
+        out = bau_add(out)
+    _write_tsv(path, out, head)
     print("\n".join(report), file=sys.stderr)
     print("loose bold passages left out: " + " ¦ ".join(x[:90] for x in loose), file=sys.stderr)
     return len(out)
@@ -801,6 +870,8 @@ def cmd_convert(only=None):
             n = convert_vd()
         elif kind == "tsv" and proj == P22:
             n = convert_bau() if key == BAU_KEYS[0] else len(rows(key))
+        elif kind == "tsv" and proj == P24:
+            n = convert_chu() if key == CHU_KEYS[0] else len(rows(key))
         elif kind == "tsv":
             n = (convert_dcs(os.path.basename(spec[0])) if spec[0].startswith("DCS/")
                  else convert_gretil_up()[os.path.basename(spec[0])])
@@ -1011,7 +1082,7 @@ RESERVED = [
     (W + alt("נשמה", "נשמת", "נשמתו", "נשמות", "הנשמה") + E, None, "נְשָׁמָה never: prāṇá = נְשִׁימָה, √an = נָשַׁם, ātmán = נֶפֶשׁ (Gen 2:7 in the apparatus)"),
     (W + alt("ערוה", "ערוות", "ערותה", "ערותו") + E, None, "עֶרְוָה never (Lev 18 in the apparatus)"),
     (W + alt("מאור", "מאורות", "המאורות", "המאור", "מאורים") + E, None, "מָאוֹר never (sū́rya = שֶׁמֶשׁ, candrámas = יָרֵחַ)"),
-    (W + alt("כפר", "כפרה", "כופר", "יכפר", "הכפורים", "כפורים") + E, r"(?:iva| na |nna ).*(?:gav| go| ga| dhen|vrs|vats|usr)|(?:gav| go| ga| dhen|vrs|vats|usr).*(?:iva| na )", "the root כפר never – except the simile כְּ־ + פַּר / פָּרָה 'like a bull / cow' where the source has iva / ná with a cattle word (write it vocalized)"),
+    (W + alt("כפר", "כפרה", "כופר", "יכפר", "הכפורים", "כפורים") + E, r" gram| maha\w*gram|(?:iva| na |nna ).*(?:gav| go| ga| dhen|vrs|vats|usr)|(?:gav| go| ga| dhen|vrs|vats|usr).*(?:iva| na )", "the root כפר never – except `כְּפָר` 'village' for grāma, and the simile כְּ־ + פַּר / פָּרָה 'like a bull / cow' where the source has iva / ná with a cattle word (write it vocalized)"),
     # --- only for the source's own counterpart (renderings §5.2) ---
     (W + alt("נחש", "הנחש", "נחשים", "הנחשים", "נחשי", "נחשה") + E, r" ahi| ahe| azh| azi| sarp| ahin", "נָחָשׁ only for áhi / Av. aži / sarpá"),
     (W + alt("חושך", "חשך", "החושך", "החשך", "חשכה", "חשיכה", "בחושך", "בחשך", "מחושך") + E, r"tama|tamis|tamas|(?<![a-z])tamo|andha|temah|tqma|tqm", "חֹשֶׁךְ only for támas / andhá (Av. təmah)"),
@@ -1205,6 +1276,9 @@ def check_line(key, lab, heb, body, out, first_seen=None):
         if not re.search(rx, srcf) or ("(RV)" in what and UNITS[key][2] != "rv") or (re.search(r"\(RV \d+\)", what) and UNITS[key][0] not in RV_BOOK_PROJECTS) \
                 or ("(AB)" in what and not key.startswith("AB")) \
                 or ("(BAU)" in what and UNITS[key][0] != P22) \
+                or ("(CHU)" in what and UNITS[key][0] != P24) \
+                or ("(BAU, CHU)" in what and UNITS[key][0] not in (P22, P24)) \
+                or (UNITS[key][0] == P24 and what == "Vasiṣṭha") \
                 or (UNITS[key][0] == P22 and what == "Vasiṣṭha" and lab.startswith("6.")):  # 6.1, 6.3: vasiṣṭha "most excellent", no name
             continue
         if not _heb_has(plain, hp):
@@ -1221,6 +1295,11 @@ def check_line(key, lab, heb, body, out, first_seen=None):
         if re.search(rx, heb) and lic(cond, key, lab):
             out.append(f"UNVOCALIZED {key} {lab}: {why}\n    {heb}")
             bad += 1
+    # the prohibitive mā́ (accented: not the enclitic mā "me"): אַל always vocalized (renderings §7.3)
+    if re.search(r"(?<!\S)(?:mā́|mó|mā́kiḥ|mā́kis|mā́kiṣ|mā́kīm)(?!\S)", src) and re.search(RW + "אל" + RE_, heb) \
+            and not re.search("אַל|לבל", heb):
+        out.append(f"UNVOCALIZED {key} {lab}: the prohibitive mā́: always vocalized אַל ('to')\n    {heb}")
+        bad += 1
     for fid, grx, hrx, _ in formulas():
         if re.search(grx, srcf) and not re.search(nopunct(hrx), nopunct(plain)) and "[סטייה מן הנוסחה" not in body:
             out.append(f"FORMULA {key} {lab}: {fid} `{grx}` → `{hrx}` (renderings §8)\n    {heb}\n    src: {src}")
@@ -1416,6 +1495,10 @@ def cmd_data(key, a=None, b=None):
         nn = [(what, hv) for rx, hv, hp, st, what in nm if re.search(rx, srcf)]
         if UNITS[key][0] == P22 and r["label"] in BAU_NOTES:
             print("- BASE NOTE: " + BAU_NOTES[r["label"]])
+        if UNITS[key][0] == P24:
+            for pre, note in CHU_NOTES.items():
+                if re.match(rf"{re.escape(pre)}(?!\d)", r["label"]):
+                    print("- BASE NOTE: " + note)
         if nn:
             print("- NAMES (renderings §3): " + "; ".join(f"{w} = {hv}" for w, hv in nn))
         for fid, grx, hrx, _ in fs:

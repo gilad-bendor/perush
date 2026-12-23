@@ -389,3 +389,8 @@ Drafted one translator at a time in that order, each following the earlier ones'
 - 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`): Ninsumun = `נִינְסוּן` (one name in both languages, as Gilgameš): the Song of the Hoe 78 `בן נינסון – במשוט ראשון הוא;` (+ the names list, project 2's row; `translation-4-Hoe.rtl.md` aligned, `translation.rtl.md` rebuilt). Confirmed: *nam-lugal* `מַלְכוּת` (now every corpus).
 
 **2026-12-22 harmonization (after Round 10):** *unnīnu* `שוועה` (was `תחנונים`, which is *teslītu*'s root): EE II 84, 102, 108; Sum. *{na₄}esi* `אבן־הָבְנִים` (was `אבן־אֵסִי`; Gudea, Lugal-e): Enki and Ninḫursaĝa 49I; *šem₃* `תוף־השֶׁם` (was `תוף`): Enki and the World Order 447.
+
+## 11. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- Sum. *ni₂ te-en* `צינן את עצמו` (was `הצטנן`, "caught a cold"; `נרגע`, which is *ni₂ dub₂*'s; `הרגיע`): Enki and the World Order 167, Hoe and Plough 133, Bird and Fish 147; *ud te-en* `צינת היום` (Gudea, Lugalbanda): the Farmer's Instructions 108.
+- Sum. *maš₂-anše* `בהמות` (was `חיות`, *u₂-ma-am* / *umāmu*'s; Gudea, Summer and Winter): Enki and the World Order 132, 249, 352; *dam* `בעל` (was `בן הזוג`): 363; `מִצֵּאת` "from the rising of" vocalized (plain `מצאת` reads "you found"): Grain and Sheep 187, Enki and the World Order 193.

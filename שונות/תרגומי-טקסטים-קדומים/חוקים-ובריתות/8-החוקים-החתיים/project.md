@@ -736,7 +736,7 @@ headings (§ I–XLI, with CHiL's combined § XXVII–XXVIII, + the colophon), e
 no repeated-line differences; `check_bible_quotes.py`: 0; `selftest`: 0 failures; `verify HL1 --strict`: still 0.
 CHiL's Italian inserted after drafting (every entry), with the disagreements marked **מחלוקת** (18, 151, 165).
 
-**Tool false positive (for the coordinator; I may not edit the tables).** `../טקסי-שילוח-וטיהור/renderings.md` §H2 row
+**Tool false positive (for the coordinator; I may not edit the tables).** `../טקסים-חתיים/renderings.md` §H2 row
 `ḫapall` → `חַפַּלָּה` (the place Ḫapalla) is unanchored and fires on the verb *ḫapallašai-* "injure (the head)" (HLPT 42).
 Suggested regex: `ḫapall(?!aš)` (or the determinative: `\{(?:uru|kur)\}ḫapall`). After the fix `verify HLPT` = 0.
 
@@ -874,7 +874,7 @@ each §; no CHD entries were fetched – the tool's `chd` only points to the web
 | *ēpari* / *appattari* (mp. of *ēpp-*) | `יתפוס` | 111.1 | HL1 *ēpp-* `תפס` |
 | *ḫalki-* (112.1 *ḫalkin*) | `תבואה(?)` (HL1) | 112.1 | crux: KBo 6.10+ *ḪALQIM* "lost" – see cruxes |
 | *dai-* + supine "begin" | `התחיל` (`יתחיל(?)`) | 112.3 | distinct from *dā-* `לקח` |
-| *karšant-* "cut" | `חתוך` (`את החתוכה`) | 113.1 | participle of HL1's *karš-* `חתך` |
+| *karšant-* "cut" | `כרות` (`את הכרותה`; 2026-12-23, `../renderings.md` §8) | 113.1 | participle of HL1's *karš-* `חתך` |
 | *tuḫšanna-* (verbal noun of *tuḫš-*) | `לנתק` | 113.3 | HL1's *tuḫš-* of vineyards `לנתק` |
 | MUŠEN of a pond; *luli-* gen. | `ציפור־בריכה` | 119.1 | gated `ציפור` licensed |
 | APIN "plough" | `מחרשה` | 121.1 | as LH, EST, Ištar's Descent |

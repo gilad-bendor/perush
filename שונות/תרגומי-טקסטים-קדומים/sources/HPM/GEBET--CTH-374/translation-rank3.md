@@ -6,6 +6,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 1'
 
+**1** [Hier (vor) dir] habe ich[, der König, mich verneig]t
 **2** und [zu dir spreche ich:]
 
 ## § 2'

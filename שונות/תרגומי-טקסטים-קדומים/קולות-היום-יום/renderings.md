@@ -122,3 +122,7 @@ The project's `2-משלים-שומריים/renderings.md` (21 rows added) binds.
 - 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`): *šukur* = `חֲנִית` (the Šulgi hymns; `רֹמַח` is *ĝiš-gid₂-da*'s, the canon): proverbs c2 A181 `בשכונה – חנית נועץ (בו) ונועץ!"`, A194 `הכלב יורד, החנית יורדת – ושם מונח?.`, c3 A52 `את החנית הניח – בבשר נעץ ונעץ.` (+ notes). Recorded: the letter address `אל X אמור:` is one formula with the Ugaritic letters' (`../מיתוסים-אוגריתיים/renderings.md` §13) – change them together.
 
 **2026-12-22 harmonization (after Round 10):** Sum. *bur₁₂* `עקר` (was `תלש`, *ze₂-er*'s): proverbs c2 A150, c3 A101, A208; *ab₂-za-za* `תאו־מים` (was `תאו`, *alim*'s): letters, Letter 4; Akk. *unnīnu* `שוועה` (was `תחנונים`): love song 15 o.i.8. Sum. *šag₄-ne-ša₄* keeps `תחנונים`.
+
+## 10. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- *nitalam* `בת־זוג` (was `אשה`; = *mu-ud-na* B81, C5, C13): proverbs c1 A75. Kept: *dam tuku* `לקח אשה` (in D13 `נשא` would repeat *il₂*).

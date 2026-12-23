@@ -374,8 +374,8 @@
 
 ### 58
 `{d}IM-aš Ú.[SA]L-LI x[ ... ] apāš`
-> מ[רע]ה של אֵל הַסְּעָרָה […] – הוא
-- **פירוק:** `{d}IM-aš` – the Storm-god, gen. (HPM; or nom.) ("של אֵל הַסְּעָרָה"); `Ú.[SA]L-LI` – Ú.SAL (Akk. *ušallu*) "meadow, riverside pasture" ("מ[רע]ה"); `apāš` – apa- "he" ("הוא").
+> [כַּר] של אֵל הַסְּעָרָה […] – הוא
+- **פירוק:** `{d}IM-aš` – the Storm-god, gen. (HPM; or nom.) ("של אֵל הַסְּעָרָה"); `Ú.[SA]L-LI` – Ú.SAL (Akk. *ušallu*) "meadow, riverside pasture" ("[כַּר]"); `apāš` – apa- "he" ("הוא").
 
 ### 59
 `n=an nak-[ ... ]`

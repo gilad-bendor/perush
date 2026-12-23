@@ -45,6 +45,7 @@ Licence: CC BY-SA 4.0.
 **25** (Ihr) Götter, meine Herren, mir/mich [ ... ]!
 **26** [Schickt]7 die Qual [fort] aus meinem8 Herzen!
 **27** [Schickt] die Seuche aus dem Lande Ḫatti [fort]!
+**28** Ins Innere der Feindesländer [schickt die Seuche]!9
 **29** Im Inneren des Landes Ḫat[ti ... ].
 **30** Falls aber (ihr) Götter, die Herren, die Seuche au[s dem Land nicht schickt?],
 **31** die [wenigen] Brotopferer und Weinschen[ke, die noch übrig geblieben sind],

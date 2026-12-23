@@ -182,18 +182,18 @@ Coordinator: T1's open decisions 1–5 of project 1 stand as drafted (the *nir-�
 - New terms: *nitaḫ* `זכר`; *na-gada* `נוקד` [cognate]; *nir-ĝal₂* (noun) `בעל הסמכות`; *ka du₈* `פעור־פה`;
   *anše-ĝir₂-nun-na* `פרד`, *anše-kur-ra* `סוס`, *dur₃* `עַיִר`; *nam-kalag* `חוזק`; *šu du₇* `ביד השלים`; *inim
   gen₆-na* `הדבר הנכון`; *niĝ₂-erim₂* `עוולה` (Lugalbanda), *ḫul gig* `שנא`; *danna* `בֵּרוּ`; *sig* / *igi-nim* `המטה` /
-  `המעלה`; *a₂ sed₄* `עת הקֹר`, *ni₂ te-en* `הצטנן`; *ka-tar* `תשבחת` (four praise words: `תהילה` / `שבח` / `קילוס` /
+  `המעלה`; *a₂ sed₄* `עת הקֹר`, *ni₂ te-en* `הצטנן` [2026-12-23: now `צינן את עצמו`, §6]; *ka-tar* `תשבחת` (four praise words: `תהילה` / `שבח` / `קילוס` /
   `תשבחת`); *dub₃* `ברך`, *dub₃-tuku* `בעל־ברכיים`; *usu* `עוצמה`; *kab₂ di* `ניסה`; *ne₃* `כוח`; *nam-šul* `עלומים`;
   *tum₁₂* `יונה`; *ma-da* `מדינה`; *u₈* `רחל`; *ḫub₂* `דהירה`, *im₂* `שעטה`, *kaš₄* `ריצה`, *ul₄* `מיהר`; *gaz*
   (animals) `שחט`; *šeg₁₁ gi₄* `שאג`; *ĝiš tag* `הגיש`; *sur₂-du₃* `בז`; *a-la* `עליצות`; *mar-uru₅* `רוח המערב`, *mir*
   / *u₁₈-lu* `רוח הצפון` / `רוח הדרום`; *ša₄* `נהה`; *nim ĝir₂-ĝir₂* `ברק מבריק`; *tuku₄* `הרעיד`; *im* (rain) `גשם`;
   *gu₂ (-da) la₂* `חיבק`; *ni₂ te* `פחד` (`ירא` = *palāḫu*), *su zig₃* `סמר בשר`; *bara-* `בַּל`; *gu₅-li* `רֵעַ`;
-  *kaš* `שֵׁכָר`; *nitalam* `אשה` / `איש`; *silim-eš₂ dug₄* `אמר 'בריא'`; *šag₄ guru₇* `מלוא כרי הלב` (Lugalbanda);
+  *kaš* `שֵׁכָר`; *nitalam* `אשה` / `איש` [2026-12-23: now `בת־זוג` / `בן־זוג`, *dam* `בעל` / `אשה`, §6]; *silim-eš₂ dug₄* `אמר 'בריא'` [a greeting: `שלום`, §6]; *šag₄ guru₇* `מלוא כרי הלב` (Lugalbanda);
   *zi DN* (oath) `חֵי DN`; *ĝidru dab₅* `אחז שרביט`; *babbar* `לבן`; *gul* `הרס`; *numun zid* `זרע נאמן`; *lirum*
   `היאבקות`; *zag dib* `עבר גבול`; *sun₄* `זקן`; *ulutim₂* `דמות`; *šu-si* `אצבע`; *saĝ-kal* `ראשון`; *nam-lu₂-ulu₃*
   `האנושות`; *dadag* `צח`; *ki-gub* `מקום עמידה`; *ur₅* `כבד`; *ni₂ ri* `הטיל אימה` (*ri* "set up" `קבע`); *ĝeštug₂
   ba₉-ra₂* `פתח בינה`; *a-ra₂* `דרך` (method); *buru₁₄* `קציר`; *engar* `אִכָּר`, *guru₇* `כְּרִי`; *ambar* `אגם`;
-  *ni₂-tuku* `חרד`; *kadra* `תשורה`; *sun₅* `ענווה`; *giri₁₇ šu ĝal₂* `יד על אף שָׂם`; *ḫuĝ* `ריצה`; *nesaĝ* `ראשית`;
+  *ni₂-tuku* `חרד`; *kadra* `תשורה`; *sun₅* `ענווה`; *giri₁₇ šu ĝal₂* `יד על אף שָׂם`; *ḫuĝ* `ריצה`; *nesaĝ* `ראשית` [2026-12-23: now `ביכורים`, §6];
   *zi-šag₄-ĝal₂* `חיוּת`; *al di* `ביקש`; *zu₂ keše₂* `חגורה`; *ĝiri₂-ur₃* `פגיון`; *kuš gur₂₁* `צִנָּה` (`מגן` avoided:
   Magan / the `גן` gate); *ugnim* `מחנה`; *ummud* `נאד`; *sed* `צונן`; *šag₄ dugud* `כבד־לב`; *dim₂-ma* `טעם`; *da-ri₂*
   `לנצח`; *ḫa-lam* `אבד`; *šub* `השליך` / `נפל`; *a-na* `מה`; *in-nin₉* `הגבירה`. Names: Šulgi `שׁוּלְגִּי`, Ninsumun
@@ -329,10 +329,16 @@ Coordinator: 25 – the workarounds stand (EB 174 `תוף` for *ub*; NG 113–11
 ### 5.10 Review R3 and the corpus-wide consistency pass (merged 2026-11-13)
 - *ḫur-saĝ* = `רכס` (singular) / `הררים` (plural; collective) – never `הר`, which is *kur*'s (12 lines aligned).
 - *ḫar-ra-an* = `אורח`; *kaskal* = `דרך` (`מסע` of a campaign, EB 74: a split by sense); `דרך` is shared by *a-ra₂*, *in-di₃*, *ĝiri₃* where the sense is the same "way" (accepted, listed for the lead).
-- *muš₃* = `מראה` everywhere (NG 29 aligned).
+- *muš₃* = `מראה` everywhere (NG 29 aligned) [2026-12-23: of a temple's ground `מתחם`: NG 29, NI 39, §6].
 - EB 15, 40, 99: *ḫur-saĝ-ĝa₂* is a locative after the stem's ĝ, not "my" (ORACC's misparse).
 - The splits by sense the reviewer kept are listed in `1-העשירייה/project.md` § Review R3 and accepted by the coordinator.
 - 2026-11-15 harmonization (after Round 8) (`../reports/round-8/harmonization-batch-B.md`): *maškim* = `נְצִיב` confirmed in every corpus (Gudea B ix 23, LI 499′ moved); *nam-en* = `אַדְנוּת` (IB 4, 107 `כהונת־האֵן` → `לאדנות` / `של האדנות`; the note keeps the en-priestess); *la-la* = `עֹנֶג`, its Akkadian equivalent *lalû*'s (IB 88 `שעונגו בַּל שָׁב`, 147 `עונג – הרחיק והרחיק`, 148 `עונג טעונה`, SA 73 `מלא העונג`; `עתרת` is *nuḫšu*'s); *in-di₃* = `שְׁבִיל` (EB 51, 110 `את שביליי`; `דרך` is *kaskal*'s). Run 2's gate workarounds restored, the gates licensed in `canon_tools.py`: EB 174 `תֹּף־אוּבּ` (`אוב` licensed by *ub*), NG 113–114 `את מבחרו` (`מבחר` is not מ + `בחר`), EB 46, 105 `שֶׁבּוֹ` (the vocalized homograph passes the `שוב` gate), KH 46 `עשרה בּוּר … חמישה בּוּר` (`בור` licensed by *bur₃*); KH 112 `הכוהן־לָל` kept (the cross-corpus form of priest titles, `כּוֹהֵן־` + the title). Kept: *u₃-sumun₂* / *immal₂* both `פרת־הבר`; *sa-par₃* `מכמורת`; *kaskal* `דרך` beside *a-ra₂* and the *ĝiri₃* idioms; Dagan `דָּגָן`.
 - 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`): Ninsumun = `נִינְסוּן` (one name in both languages, as the Gilgameš corpus): SA 7 `בן ילוד נינסון אני;` (+ notes, the names row). Confirmed: *nam-lugal* `מַלְכוּת` (now every corpus), *ĝiš-gid₂-da* `רֹמַח` (now also LU 220, LZ 319, 385), *šukur* `חֲנִית`, *unken* `אֲסֵפָה`. Recorded, kept by sense: *ra* / *sag₃* `הכה`, *tud* / *ugu* `ילד`, *tillug* / *am-si* `פיל`, *uš₂* / *u₃-mun* `דם`, *ki-ur₃* / *šubtum* `מאורה` (the batch report, B).
 
 **2026-12-22 harmonization (after Round 10):** *a₂-la₂* `תוף־האָלָה` (was `תוף־האָלָא`): EJ 94, KH 118.
+
+## 6. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- *ni₂ te-en* `צינן את עצמו` (was `הצטנן`, which also reads "caught a cold"; the laments and Gudea had it): EL 76, SA 33; *te-en* of the heart: IB 39 `נשגב הוא מִלְּצַנְּנוֹ` (was `צינונו נשגב הוא`), IB 41 `זעף שאינו מצטנן` (was `הזועפת שאינה מצטננת`). `הצטנן` stays only for a heart, anger or food that cools.
+- *nitalam* `בן־זוג` / `בת־זוג` (was `איש` / `אשה`; the Inana songs, Enmerkar, the Death of Ur-Namma, the proverbs): EL 156, IB 111, LA 37, 99, NG 85, SA 82; and so *dam* `בעל` (was `בן־זוג`): IB 55, 142, EN 34, LB 16.
+- *nesaĝ* `ביכורים` (was `ראשית`, which alone reads "first of all"): EB 61, LA 62, EN 90, 115, NI 22; *maš₂-anše* `בהמות` (was `חיות`): EL 130; *muš₃* of a temple's ground `מתחם` (was `מראה`; the Temple Hymns): NG 29, NI 39 (KH 13, 14, 26 keep `*מראה*`; EL 138 is a face); *silim*, a greeting, `שלום` (was `בריא`): EB 65, 166, IB 151.

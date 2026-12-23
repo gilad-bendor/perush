@@ -335,8 +335,8 @@
 
 ### 2.3b
 `mā mohamāpadyatha, aham evaitat pañcadhātmānaṃ pravibhajyaitad bāṇamavaṣṭabhya vidhārayāmīti`
-> 'אל תיפלו לבלבול! אני, משחילקתי את עצמי לחמישה, תומכת בגזע הזה ומחזיקה אותו.'
-- **פירוק:** `mā moham āpadyatha` ("אל תיפלו לבלבול"); `aham eva` ("אני"); `etat` ("–"); `pañcadhā` ("לחמישה"); `ātmānam` ("את עצמי"); `pravibhajya` ("משחילקתי"); `etat bāṇam avaṣṭabhya vidhārayāmi` ("תומכת בגזע הזה ומחזיקה אותו"); `iti` ("–").
+> 'אַל תיפלו לבלבול! אני, משחילקתי את עצמי לחמישה, תומכת בגזע הזה ומחזיקה אותו.'
+- **פירוק:** `mā moham āpadyatha` ("אַל תיפלו לבלבול"); `aham eva` ("אני"); `etat` ("–"); `pañcadhā` ("לחמישה"); `ātmānam` ("את עצמי"); `pravibhajya` ("משחילקתי"); `etat bāṇam avaṣṭabhya vidhārayāmi` ("תומכת בגזע הזה ומחזיקה אותו"); `iti` ("–").
 
 ### 2.3c
 `te 'śraddadhānā babhūvuḥ`

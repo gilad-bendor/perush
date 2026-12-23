@@ -124,6 +124,6 @@ The project's own terms (guidelines §6.6); the corpus `../renderings.md` (§0�
 | *nir* | זרה | [equivalent] ↔ רות ג:ב; ישעיהו ל:כד | Vocalized `נִזְרְתָה`. Check: `נזרתה` | 103, 107 |
 | *lu₂ ĝeštug₂*; *DU* | איש בינה; המוליכים? | | §5.2 *ĝeštug₂* `בינה`. Check: `איש בינה`, `המוליכים?` | 105, 106 |
 | *ĝidru* | שרביט | [equivalent] ↔ רות ג:טו | Gudea, Inana's Descent. Check: `השרביט` | 107 |
-| *a₂ ud te-en*; *ĝi₆* | לעת שהיום מצטנן; לילה | [equivalent] ↔ בראשית ג:ח; ח:כב | Proverbs *te-en* `הצטנן` (`קר` gated for *sed₄*). Check: `לעת שהיום מצטנן, בלילה` | 108 |
+| *a₂ ud te-en*; *ĝi₆* | לעת צינת היום [2026-12-23, corpus §11]; לילה | [equivalent] ↔ בראשית ג:ח; ח:כב | Proverbs *te-en* `הצטנן` (`קר` gated for *sed₄*). Check: `לעת צינת היום, בלילה` | 108 |
 | *ud MAŠ*; *bur₂* | חצי היום; שחרר | | Inana's Descent *bur₂* `תשוחרר` (temple corpus `פשר`: split by sense). Check: `כבחצי היום`, `שחרר` | 109 |
 | *engar*; *zid* (of a person) | אִכָּר; נֶאֱמָן | [cognate] ↔ דברי הימים ב כו:י; [divergence] ↔ בראשית ד:ב; ט:כ | §9.3. Check: `אכרו הנאמן` | 111 |

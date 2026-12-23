@@ -237,7 +237,7 @@ the refrain 463 = 470 = 479; 428 = 436), renderings §0–§12 (§12.4 reserved 
   ETCSL's "altar" (387–389) is *barag* `דוכן`: rendering it `מִזְבֵּחַ` would create a Noah echo (Gen 8:20) the Sumerian
   does not have. *{im}šu-rin* `תַּנּוּר` [cognate] (via *tinūru*).
 - **The words.** *sim* "to smell, sniff" = `רחרח` (never `הריח`, reserved for *ir*); *barag* `דוכן`; *na-izi* `קְטֹרֶת`;
-  *ne-saĝ* `ראשית`; *ĝišbun* `משתה`; *i₃-udu* `חֵלֶב`; the night beings' torches *izi-ĝar* `לפיד` (Nahum 2:5 tagged).
+  *ne-saĝ* `ביכורים`; *ĝišbun* `משתה`; *i₃-udu* `חֵלֶב`; the night beings' torches *izi-ĝar* `לפיד` (Nahum 2:5 tagged).
 
 #### Open decisions (LC2)
 1. **Two gate licences needed** (strict verify): 381 *ur₅* "liver" = `הכָּבֵד` and 443 *sun₄* "beard" = `הזָּקָן` are
@@ -276,11 +276,11 @@ same.
   יקום / קם; לאוּתוּ היוצא – כשישׂימנו / שָׂמוֹ`; `… – את ראשיהם, כשעורה, כשיערום / ערם;`; `את דמם – אל החלל – כשישפוך / שפך;`;
   `ריח(ם) – בערבה – כשהוא הולך,`; `נחש ההר הזריז – רחרוח אכן יעשה / עשה אליו`. (*ḫe₂-* `אכן`, *u₃-* `כש־`; *lipiš*
   `רוגז`; *si-dug₄* `חלל`.)
-- **The banquet**: 376 `משתה שָׂם; ראשית שפך:`; 385 `… – את הטוב שבו אכלו.`; *barag* `דוכן`, *na-izi* `קְטֹרֶת`, *ur₅*
+- **The banquet**: 376 `משתה שָׂם; ביכורים שפך:`; 385 `… – את הטוב שבו אכלו.`; *barag* `דוכן`, *na-izi* `קְטֹרֶת`, *ur₅*
   `כָּבֵד` (open 1).
 - **The night beings' refrain**: 463 = 470 = 479 `האנשים אשר בלב אִינַנָּה נאים הם – בקרב עמדו;`; 464 / 471 `לפידי הקרב –
   ארבעה־עשר / שבעה הם; אין שווים להם;`; 428 = 436 `אשר הָאֲנוּנָּה, האלים הגדולים, אינם יודעים –`.
-- **New words:** *u₂ nam-til₃* `עשב החיים`, *a nam-til₃* `מי החיים`; *ĝišbun* `משתה`; *ne-saĝ* `ראשית`; *i₃-udu* `חֵלֶב`;
+- **New words:** *u₂ nam-til₃* `עשב החיים`, *a nam-til₃* `מי החיים`; *ĝišbun* `משתה`; *ne-saĝ* `ביכורים`; *i₃-udu* `חֵלֶב`;
   *sun₄* `זָקָן`; *šita₃* `אַלָּה`; *sa-par₃* `מכמורת`; *pisaĝ* `ארגז`; *barag₂* `הציע`; *gu₂* (edge) `קצה` (not `שפה`);
   *ĝiš-gan* `מנעול` (`בריח` trips the *ir* gate); *{im}šu-rin* `תַּנּוּר`.
 - **Tool:** FORMULAS_CY rows for the provisions copy (279–281), the drinks (377–378), the command/execution pairs and

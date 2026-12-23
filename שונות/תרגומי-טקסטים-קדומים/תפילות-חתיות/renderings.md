@@ -4,7 +4,7 @@ Fixed 2026-12-21 by the Round 10 run 4 coordinator, **before the first line**. B
 ST, SH, KZ, KP, AA, AR, TL, PP, MP, GA, MW, MK, HP, PD, UT of `tools/hittite_tools.py`; `PRAYER_KEYS`), on top of:
 - `translation-guidelines.md` (§5.2 the ★ rules; §6.7, especially "The Hittite texts", the Hurro-Hittite myths and the
   cross-language principles of the 2026-10-30 harmonization);
-- the Hittite tables of `../חוקים-ובריתות/renderings.md` §7 and §H2–§H9, of `../טקסי-שילוח-וטיהור/renderings.md` §R1–§R5
+- the Hittite tables of `../חוקים-ובריתות/renderings.md` §7 and §H2–§H9, of `../טקסים-חתיים/renderings.md` §R1–§R5
   and §H2–§H9, **and of `../מיתוסים-חתיים-וחוריים/renderings.md` M1–M4 and §H2–§H9**: the tool reads all four files for
   the prayer keys (the myth tables bring their names, the Gen 1–11 reservations, *dankui- tekan* `הָאֲדָמָה הָאֲפֵלָה`, ZI
   `נֶפֶשׁ`, *walliya-* `שִׁבַּח`, *mugai-* `הִפְצִיר`);
@@ -236,3 +236,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
   `הביא` is *uwate-*'s).
 
 **2026-12-22 harmonization (after Round 10):** *IṢBAT* `תפס` (was `אחז`; as every Hittite text's IṢBAT / AṢBAT): ST 1:8. *ḫaliḫla-* `כרע`, *aruwai-* `השתחווה`, *kariyašḫa-* `התחשבות` are now the Hurro-Hittite myths' too.
+
+## P4. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- *wellu-* vocalized, `הַכַּר` (plain `הכר` reads "recognize!"): SH 194. Confirmed: {MUNUS}ENSI `מגידה` and TUDITTUM `סיכה`, now the rites' too; *šarā dā-* of a goddess who raises a queen keeps `לקחה למעלה` (HP 1:5, PD 1:9).

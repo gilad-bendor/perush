@@ -58,6 +58,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **22** `nu mān [ ... ] per[an ... ] i[š- ... ]`
   - A Vs. 14: `nu ma-⸢a-an⸣ x x x [ ... ] pé-r[a-an ... ] i[š?- ... ]`
+  - ? : `Vorderseite bricht ab.`
 
 ## § 4'
 
@@ -74,6 +75,8 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. 4': `nu-mu-kán ŠÀ-az la-aḫ-la-aḫ-ḫi-ma-⸢an⸣ [ … ]`
 **27** `nu=kan ḫinkan IŠTU KUR {URU}ḫatti [ … ]`
   - A Rs. 5': `nu-kán ḫi-in-kán IŠ-TU KUR {URU}ḫa-at-ti [ … ]`
+**28** `[ … ] ANA KUR.KUR{MEŠ} {LÚ}KÚR uiyatten`
+  - ? Rs. 5': `[ … ] A-NA KUR.KUR{MEŠ} {LÚ}KÚR u-i-ya-at-tén`
 **29** `ŠÀ KUR {URU}ḫat[ti ... ]`
   - A Rs. 6': `ŠÀ KUR ⸢{URU}ḫa-at⸣-[ti ... ]`
 **30** `mān=ma=kan DINGIR{MEŠ}=ma BELU{MEŠ} ḫinkan IŠT[U ... ]`

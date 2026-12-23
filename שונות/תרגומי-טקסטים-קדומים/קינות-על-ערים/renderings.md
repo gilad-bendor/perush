@@ -140,3 +140,7 @@ The project's `3-הקינה-על-שומר-ואור/renderings.md` binds its own 
 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`): *nam-lugal* = `מַלְכוּת` (was `מְלוּכָה`; the majority, and Akk. *šarrūtu*'s Hebrew): LU 123 `בית מלכותי`; CA 6 `אדנות ומלכות`, 67 `כתר המלכות`, 68 `כיסא המלכות`, 83 `שהמלכות של אכד`; LSU 17, 19, 28, 53, 99, 366, 368, 369, 452, 514 (`מושב המלכות`, `מלכות הארץ`, `תקופת מלכות`, `מלכותה`, `מלכותך` …) – 15 lines (+ notes, intros, the rows of this file, LU, CA, LSU). *mitum* = `מִתּוּם` (transcribed, as Gudea, Lugalbanda, the Šulgi hymns; `מֵפִיץ` sat too close to *šita₂* `מַפֵּץ`): LU 222 `שכלה במִתּוּם`, LSU 139 `במִתּוּם הכה`, 256 `את המִתּוּם על מתניו`. *ĝiš-gid₂-da* = `רֹמַח` (the canon; `חֲנִית` is *šukur*'s): LU 220 `האיש שהרומח מחץ אותו`. Ninsumun = `נִינְסוּן`: LSU 219A.
 
 **2026-12-22 harmonization (after Round 10):** *šem₃* / *šem₅* `תוף־השֶׁם`, *a₂-la₂* `תוף־האָלָה` (Round 9's rule; was `תֹּף־הַשֶּׁם`, `תֹּף־הָאַלָּה`): LU 356, LSU 436; *ab₂-za-za* `תאו־מים` (was `תאו`): CA 21.
+
+## 11. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- *maš₂-anše* `בהמות` (was `חיות`, *u₂-ma-am*'s in LSU 21; the Curse of Agade 159): LSU 47, 131, 421; *nitalam* `בת־זוג` (was `רעיה`): LSU 125; `מִצֵּאת` vocalized: CA 195. Confirmed: *nesaĝ* `ביכורים`, *ni₂ te-en* `צינן את עצמו` (now every corpus).

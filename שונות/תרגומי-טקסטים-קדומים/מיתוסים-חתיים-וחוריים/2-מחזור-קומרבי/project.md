@@ -260,7 +260,7 @@ should settle *kuwašk-* across LI, LA, SI**; *tawal*, *walḫi* transcribed `ת
 *attaišši* (Hurrian) `אב`; *ḫuinu-* `הריץ` (as TE 16, PU 48); *ḫarnamniya-* `הסעיר`; *waḫanna* `להסתובב` (the root of *weḫ-*);
 BÚN `רעם`; LAM.GAL `*בטנה*` (HPM "Pistazie"); ***patalḫa-* `כבל־רגליים`** (HPM "Fußfessel"; KU 207 has `סוליה?`, UL `כף רגל`
 of the body part – **for the lead: KU 207 → `כבל־רגליים?`**); *nanna-* `דחק` (KU 277 `העביר?` – one verb wanted); *karš-*
-`כרת`; MÚ.SAR `גן`; Ú.SAL `אחו`; *teriya-* `*התריס*` (HPM "trotzen"); *ḫazzikk-* `חבט` (HPM "einprügeln"; `מכה` reserved);
+`כרת`; MÚ.SAR `גן`; Ú.SAL `אחו` [2026-12-23: `כַּר`, `../renderings.md` H10]; *teriya-* `*התריס*` (HPM "trotzen"); *ḫazzikk-* `חבט` (HPM "einprügeln"; `מכה` reserved);
 *weya-* "weep" `בכה` (SI 4:8–9; KU 146 `צעק` of Kumarbi in pain: a split by sense); *nakkiyatar* `כובד` (KU 79); *mari-*
 `רומח`; *kaniniya-* `התכופף`; *lalukkima-* **`מקורות האור`** (not `מאורות`: Gen 1:16 stays in the apparatus);
 *maniyaḫḫ-* "govern" `ניהל` (UL `הפקיד` "entrust": a split by sense); *zuppari-* `לפיד`; *aššiyatar* `אהבה`; *kuwaya-*

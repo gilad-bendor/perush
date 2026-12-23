@@ -219,8 +219,8 @@
 
 ### 4:15
 `n=aš GU4-aš ANŠE-ašš=a iwar šupparianza [ ... ]`
-> והוא כשור וכחמור ישן […]
-- **פירוק:** `n=aš` – nu + =aš "he" ("והוא"); `GU4-aš ANŠE-ašš=a iwar` – "like an ox and a donkey" ("כשור וכחמור"); `šupparianza` – šuppariya- "sleep", ptcp. ("ישן").
+> והוא כשור וכחמור יָשֵׁן […]
+- **פירוק:** `n=aš` – nu + =aš "he" ("והוא"); `GU4-aš ANŠE-ašš=a iwar` – "like an ox and a donkey" ("כשור וכחמור"); `šupparianza` – šuppariya- "sleep", ptcp. ("יָשֵׁן": vocalized, or it reads "an old donkey"; 2026-12-23).
 
 ### 4:16
 `[ ... UL?4] kwitki kanišzi`

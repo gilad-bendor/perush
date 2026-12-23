@@ -32,7 +32,7 @@ every quotation of 1.5.2–3 checked against the verses of 1.5.1), (c) Hebrew (1
 | *X enaṃ tad bhūtvāvati* | `X, כשנעשה זה, עוזר לו.` | 1.5.8d |
 | *tad yāvaty eva X tāvatī Y tāvān Z* | `כשיעור X – כן שיעור Y, כן שיעור Z.` | 1.5.11c |
 | *saṃcaraṃś cāsaṃcaraṃś ca na vyathate 'tho na riṣyati* | `שבין שהיא נעה ובין שאינה נעה – אינה מתערערת, ואינה ניזוקה` | 1.5.20b |
-| *etad eṣām uktham / sāma / brahma* | `זו האמירה של אלה` / `זו הנעימה של אלה` / `זה בְּרַהְמַן של אלה` | 1.6.1b, d, f |
+| *etad eṣām uktham / sāma / brahma* | `זו האמירה של אלה` / `זו הנעימה של אלה` / `זהו בְּרַהְמַן של אלה` | 1.6.1b, d, f |
 | *ato hi sarvāṇi X uttiṣṭhanti / etad dhi sarvaiḥ … samam / sarvāṇi … bibharti* | `כי מזה קמים כל X;` / `כי זה שווה לכל X;` / `כי זה נושא את כל X.` | 1.6.1c, e, g |
 
 ## New words and names
