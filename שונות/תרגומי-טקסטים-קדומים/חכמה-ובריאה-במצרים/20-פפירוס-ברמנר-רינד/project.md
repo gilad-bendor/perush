@@ -718,6 +718,48 @@ The names' table; ṯz.t (860994) `פסלון־הקללה`; mtn (77560) `ריש�
 ### Gate reports
 See BR6.
 
+## Independent review (Round 11 run 3, reviewer 1): BR1, BR2, BR3
+
+All 597 lines read against the base (`data`, the morphology, `tr`); every change and every second opinion is a `- **סקירה:**` bullet of its
+entry. `verify --strict` 0 problems and 0 repeated-line differences in the three keys; `check_bible_quotes.py` 0 problems. **Lines changed: BR1 19 of 455, BR2 0 of 41, BR3 0 of 101.**
+Where this section differs from "BR1 … Decisions" above (3,1; ḫsf; 11,9; 13,1), this section holds.
+
+### BR1: the lines changed
+| Kind | Line | Old → new | Reason |
+|---|---|---|---|
+| sense | 2,19 = 6,21 | `סֵת נהדף` → `סֵת יוּסַּר` (`בשל כל הרע אשר עשה.`) | the verb is the editor's own supplement, in the sense "punished"; with *m* + the misdeed ḫsf is `ייסר` in PE, PH, MR (§14.6). 4,5, 4,9, 5,3, 5,20 stay `הדף`; 4,7 too, beside 4,5 |
+| sense | 3,1 | `*נגררה גרירה*` → `*הובאה ההתקפה*` | sṯꜣ.w (148870) is `התקפה` in AH 2,3, sṯꜣ `הובא` in NF 4, 11; the old line said nothing to a reader. The pun is in the note |
+| voice | 11,9 | `היה ראש למקדשנו!` → `קַדֵּם את מקדשנו!` | sḫnti̯ is a causative with an object, as 16,3 and PH 8,5 |
+| tense | 4,15 | `מכה הוא` → `היכה הוא` | one narrative with 4,13–4,14; its parallel 5,6 is a sḏm.n=f |
+| mood | 6,2, 14,28 | `מוגן אתה` → `תהיה מוגן` | sḏm=f, a promise; the stative is 13,12 |
+| one lemma, one Hebrew | 11,12 | `זעמך` → `זעפך` | dndn is `זעף` in BR5 29,4 (§16.7.5); `זעם` is ꜣd's |
+| | 13,1 | `לברך` → `לקבל` | nḏ (90910), as 12,20 |
+| | 10,19 | `בקרבתך` → `בהתקרבך` | ḫsf.w "approach", as NU9 144.35; the old word reads "beside you" |
+| doubt marked | 3,16, 7,19, 10,17, 13,25, 15,20 | the same words, now starred | the clean text gave them as certain |
+| vocalized | 3,17, 8,1, 12,18, 16,11 | `תִּיגַּע`, `עוּף`, `שְׁאַף`, `פְּתַח` | read as "grow weary", "poultry", "he aspired", "he opened" |
+
+### The refrains and the speakers
+Checked in every copy: `תבוא` is always jwi̯=k (sḏm=f, a wish; written jw=k in 2,18, and rightly read so), `בוא` always the imperative mj; `לא תירא` always nn sḏm=f; `ישמור` where *r* is written or supplied, `שומר` in 2,13, where it is not; `ונחזה` / `ואחזה` follow the
+number of the suffix. Genders and persons (one sister, two, the priest, the townspeople) agree with the base throughout.
+
+### Second opinions on the doubtful readings
+- **3,16 mḥi̯**: everywhere else "care" takes a preposition (ḥr, n); here it has a direct object, as "flood" does. The syntax favours "I flood this land (with tears)"; the base's lemma is "care", so the line stands, starred, with the other reading in a new footnote. **7,11**: *n* supports "care".
+- **7,19**: "a woman before them, though he is a male" (the hidden child) is as possible as the TLA's "against this man". **7,23**: ꜥꜣ is masculine and fits the written mꜣṯ, not the emended pr.t: probably a variant ("great brooding"), not a slip; the emendation is followed.
+- **8,11, 9,21 jꜣr.t**, **15,13–15,14 bt**: starred rightly. **10,17**: also "Imi-sehti – his heir is against you", without the unwritten "and". **11,10**: tm is the verb "cease" here, not "lest"; `(פן)` is rightly in brackets.
+- **13,4 ḏr**: the TLA gives it a lemma of its own ("so that"); elsewhere in the Songs ḏr is "because", which also gives good sense. **13,25**: wr is the title "the Great One"; "the Great One is against you" is as good as "greater than you". **15,20**: a word attested once. **17,7**: "bore a male" / "acted the man" cannot be decided; the Hebrew keeps both.
+- **BR2 28**: the apposition is right. **BR2 35**: jꜥb "gather" is right. **BR3 18,25, 19,16**: starred rightly. **19,30**: the emendation is likely (19,28 already explains Wadjet; HC 24). **20,17**: `חגוג` is right. **21,3**: a wish (beside the promise of 21,2; the past of 21,4 is written with *n*).
+
+### Notes and intros
+- A sentence at the head of each annotated file says that the notes on myth, cult and custom rest on common knowledge. Claims that said more than the lines were softened or cut: BR1 1,2, 1,6, 2,10, 2,12, 5,19, 5,20, 5,26, 6,15, 7,7, 7,8, 9,28, 13,25, 15,5, 16,17; BR2 8, 14-15, 24, 34, 39; BR3 18,1, 18,21 (and its footnote), 20,16, 20,33; one clause in each intro.
+- Descriptions in the Bible's reserved words: `רעיה` (3,14, 7,2, 7,7, 15,5), `צודק` (6,15, 7,5), `נכרת` of the name (the intro of BR2) replaced. 15,20 `ואין בלעדיו` had no parallel recorded: ישעיהו מה:כא, [divergence].
+- Emendations followed silently are now told: BR1 2,21, 6,20, 7,14, 8,8, 8,9, 9,2, 9,4, 9,22, 10,9, 12,7, 13,10, 13,27, 14,8, 16,13; BR2 28, 29–32, 39; BR3 18,13, 18,24, 20,24, 21,2, 21,3.
+- "כמו כאן" said of a TLA past that we render as a present: corrected at BR1 11,7, 17,6 (other slips of this kind may remain).
+
+### Left for the lead
+- Not changed, because the word also stands in BR4–BR7: the noun `עליצה` for ḥꜥꜥ (BR1 16,28; BR4 22,3, 22,8, 26,19) beside the verb `עלז`. nnw (84700) is `לאות` in BR1 11,9, `רפיון` in BR5 26,23.
+- §16.7.2–16.7.3 to amend: ḫsf `הדף`, but "punish" `ייסר` (2,19, 6,21); sṯꜣ.w `התקפה`; sḫnti̯ `קידם`; nḏ (90910) `קיבל`; dndn `זעף`; ḫsf.w `התקרבות`.
+- The parallels index was not rebuilt (one new row, BR1 15,20; the Hebrew of 12,18 changed by its niqqud).
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
