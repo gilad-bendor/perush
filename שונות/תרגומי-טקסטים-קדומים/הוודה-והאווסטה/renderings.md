@@ -178,6 +178,10 @@ rendered).
 | Ṛṇaṃcaya (RV 5) | ` rnamcay` | `רִנַנְצַ'יָה` |  | their king (5.30.12, 14) |
 | Rathavīti (RV 5) | ` rathavit` | `רַתְהַוִיטִי` |  | the patron in the hills (5.61.18–19) |
 | Purumīḷha (RV 5) | ` purumil` | `פּוּרוּמִילְהָה` |  | 5.61.9 |
+| Dvita (RV 5) | ` dvitaya\b` | `דְוִיטָה` |  | the seer or patron of 5.18.2a; the adverb *dvitā́* is another word |
+| Śvaitreya (RV 5) | ` svaitrey` | `שְׁוַיטְרֵיָה` |  | 5.19.3a: a man (Geldner, Renou) or the fire (Jamison) |
+| Br̥haduktha (RV 5) | ` brhadukth(?:o\|ah)\b` | `בְּרִהַדוּקְתְּהָה` |  | 5.19.3c; the form of AB 8.23.13a |
+| Viśvasāman (RV 5) | ` visvasaman` | `וִישְׁוַסָאמַן` |  | 5.22.1a |
 | Uśanā (RV 5) | ` usana\b` | `אוּשַׁנָא` |  | Kāvya Uśanas, Kutsa's and Indra's ally (5.29.9, 5.31.8); Book 4's form |
 | Yājñavalkya (BAU) | ` yajnavalky` | `יָאגְ'נַוַלְקְיָה` |  | the sage of BAU 2–4 (Round 10 run 6) |
 | Maitreyī (BAU) | ` maitrey` | `מַיְטְרֵיִי` |  | his wife, "who spoke of brahman" (2.4, 4.5) |
@@ -1213,3 +1217,10 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - New: *svéda* `זיעה`; √*dā* 2 "mow" `קצר`; *svájenya* `המולד־משלו (?)`; *svā́dana* `המטעים`; *ástatāti* `מקום־משכן`; *híriśmaśru* `זהוב־הזקן`; *suṣū́* `קלת־הלידה`; *ápr̥ṇant* `שאינו ממלא`; *br̥hátketu* `רם־המשואה`; *ratnadhā́tama* `מעמיד־האוצרות ביותר`; *suyáj* `טוב־הזובח`; *ghr̥taśrī́* `שתפארתו חמאה מזוקקת`; *dharṇasí* `המחזיק־מעמד`; *tvíṣi* `התלקחות`; *urujráyas* `רחב־השטח`; *codayánmati* `מדרבן־רעיון`; *dágdhar* `שורף`; *dhūmín* `עשן`; √*tur* `עבר על`; *áśvarādhas* `שמתתו סוסים`; *vibhvāsáha* `הגובר על הגדולים (?)`; *ásammr̥ṣṭa* `לא־ממורק`; *sādhuyā́* `כראוי`; √*dhūrv* `הרע`; √*r̥jūy* `נהג ביושר`; *ghr̥táprasatta* `היושב בחמאה מזוקקת`; *aṃhoyú* `מרחיק־המצוקה`; *saṃvát* `חבל־ארץ`; *dógha* `חליבה`; *vr̥ddháśocis* `שבערתו גדלה`; *tuviṣván* `רב־השאון`; *citráśocis* `מבהיק־הבערה`; √*dham* `נפח`, *dhmā́tar* `נַפָּח`.
 - Recorded collisions: *tuviṣván* / *tuviṣvaṇás* `רב־השאון`; √*tur* / √*tr̥̄* `עבר`; √*rī* / √*sr̥* `זרם`. AB 7.6.3c, a quotation of RV 5.8.3a, now has its Hebrew.
 - Review (reviewer 2; 5 `>` lines): *cittá* by sense `הבנה` (5.7.9d) / `כוונות` (7.59.8b); *pári* √*bhū* `הקיף` (*paribhū́* `סובב`); *bódhati tmánā* `מתעורר מעצמו` (2.25.2b); a locative singular is written so that it does not read as an address (`ברב־השאון`).
+
+### 11.58 RV 5.18–5.28 (Book 5, translator 1 = part 3; merged 2026-12-23)
+- 5.19 stays a riddle (no solution in the lines); the Anukramaṇī's poets made of the hymns' words (Vavri, Sasa, Viśvavārā, Vasūyu) stay words in the line. Aśvamedha is a donor, never the sacrifice. *máhiṣī* `המלכה־הָרָאשִׁית` (5.25.7c).
+- First copies: 5.20.3a = 5.26.4c; 5.22.2a–d = 5.26.7a, 7c, 8a, 8b. 5.23.1c drops the `(מושל)` of 4.7.4b (the verb stands in the next line; listed by `verify`).
+- New: *mr̥ktávāhas* `שרכבו נפגע`; *dīrghā́yuśocis* `שבערתו ארוכת־חיים`; *aśvadāvan* `נותן־הסוסים`; *niṣkágrīva* `שענק בצווארו`; *vā́jajaṭhara* `שהפרס בבטנו`; *anyávrata* `בעל־תקנה־אחרת`; *abhímāti* `התנכלות`; *súsaṃśita* `מושחז־היטב`; *śravā́yya* `הראוי־להישמע`; √*pan* caus. `עורר התפעלות`; *mandrátama* `המשמח ביותר`; *devávyacastama* `המרווח לאלים ביותר`; *cikitvínmanas* `שמחשבתו מבחינה`; *dámpati* `בעל־הבית`; *prāsáh* `התגברות`; *varūthyà* `בעל־מגן`; *vásuśravas* `שתהילתו טובה`; *śociṣṭha* `הבוער ביותר`; *r̥ṣú* `להבה (?)`; *tuvíbrahman* `רב־נוסח`; *atū́rta* `שלא עברו עליו`; *śrāvayátpati* `המשמיע את (שם) אדונו`; *rocís* `זוהר`; *sahasrajít* `הזוכה באלף`; *hotravā́h* `מוביל־הנסכים`; *ánasvant* `שעגלה עמו`; *paruṣá* `מנומר`; *tryā̀śir* `משולש־העירוב`; *śatadā́van* `נותן־המאה`; *jāspatyá* `אדנות־המשפחה`; *viśvávāra* `בעל כל המבחר`.
+- Splits: √*naś* 1 `הַגַּע` (5.24.2b) / `השיג`. Open: 5.19.1a, 5.19.5 (hapaxes); 5.27.3 "the ninth" and Trasadasyu.
+- Review (reviewer 3; 14 `>` lines): *śatā́* pl. `מאות`; √*kā* `השתוקק`; 5.25.1c the son is the subject; *me … sūráye* `הנדבן שלי` (5.27.4). The renderings of the hapaxes of 5.19.5 are those of the review table in `23-ריגוודה-ספר-ה/project.md`.
