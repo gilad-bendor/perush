@@ -22298,6 +22298,45 @@
      "43bbf101355c29c7d3214c989195fb7248cbe541b5268a4109a36a3d4ac806a0"
     ]
    }
+  },
+  {
+   "id": "Avesta-org/vendidad_transcription.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.avesta.org/vendidad/vd_tr.pdf",
+   "note": "Peterson, the Vendidad after Geldner 1896 (CC BY 4.0); control of Vd 2",
+   "files": {
+    "Avesta-org/vendidad_transcription.pdf": [
+     317000,
+     "3c5ba81041353fd3e871cce982c56024b114bd88a57c30e3c0eb648dc836944d"
+    ]
+   }
+  },
+  {
+   "id": "Avesta-org/vendidad_transcription.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Avesta-org/vendidad_transcription.pdf",
+   "note": "pdftotext -layout",
+   "files": {
+    "Avesta-org/vendidad_transcription.txt": [
+     168954,
+     "a99fee1e09c01aac8e8d29ea983a0e9f971520e5241da6037fd31f1a8763765c"
+    ]
+   }
+  },
+  {
+   "id": "TITUS/avest/avest096.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest096.htm",
+   "note": "TITUS Avesta, Videvdad 2 (local only)",
+   "files": {
+    "TITUS/avest/avest096.htm": [
+     151532,
+     "50409297acbfa02560fca236283aba0dd762f27ad8bae76170e6c63f0277512d"
+    ]
+   }
   }
  ]
 }
