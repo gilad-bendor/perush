@@ -34,3 +34,9 @@
   script). **Its defects:** the end of 4.4.22 is missing from the root text (restored in the table from the commentary's own lemmas
   and the parallels in 3.5.1 and 4.2.4: `BAU_ADD`); 4.3.1b and 4.6.3b–c print the Mādhyandina reading; many copying slips, noted at their
   lines (`BAU_NOTES` and the annotated files). The bold text is printed twice for some 25 sections (a count of `<hi>` / `<l>` overstates it).
+
+- **2026-12-23 (Round 11 run 5):** the **Chāndogya Upaniṣad** (TEI `sa_chAndogyopaniSad-comm.xml`, CC BY-NC-SA 4.0, committed), the same corpus and
+  address: the bold root text inside the commentary ascribed to Śaṅkara. `convert_chu` makes `gretil_chu.tsv` (prapāṭhaka.khaṇḍa.section + a letter per
+  daṇḍa; 2,529 clauses; the words column from DCS). **Its defects:** 3.15.5, 4.7.1, 4.7.2, 6.2.4 and 8.3.5 stand without a number, in the commentary's
+  run-on spelling (restored in the table: `CHU_ADD`); a misplaced daṇḍa at 7.2.1b (repaired); a few words missing (5.10.5a *yathetam*, 7.8.2a *brahmety*,
+  8.4.1b *na duṣkṛtam*) and many copying slips, noted at their lines (`CHU_NOTES`, the annotated files, `notes--CHU<n>.md`).
