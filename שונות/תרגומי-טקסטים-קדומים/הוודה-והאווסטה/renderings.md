@@ -865,6 +865,8 @@ where the fire-offering is near. The prohibitive *mā́* `אַל` (since 2026-12
 | F34b | `asti svadhapate madah` | `הוא ההתבסמות אדון־הכוח־העצמי` | RV 6.44.1d–3d |
 | F35 | `athem asmabhyam randhaya` | `ואז הכנע אותו לנו` | RV 6.53.5c–7c (written `ואז הַכְנֵעַ אותו לנו!`; translator 3, reviewer 2) |
 | F35b | `a rikha kikira krnu` | `שרוט עשה לקרעים` | RV 6.53.7a, 8d (written `שְׂרוֹט, עֲשֵׂה לקרעים`) |
+| F36 | `raksa makir no aghasamsa isata` | `גונן אל ישלוט בנו אף מקלס־רע` | RV 6.71.3d = 6.75.10d (written `גוֹנֵן; אַל …!`; translator 3, reviewer 2) |
+| F37 | `aditih sarma yachatu` | `אדיטי תושיט מחסה` | RV 6.75.12d = 17d |
 
 
 ## 9. Repeated lines and the dossier
@@ -1693,3 +1695,13 @@ Changed: KU2 4.15a, ISA 8a, SVU 2.15b, MUU 3.1.13a, 15a, 16a, 3.2.11a (*viśuddh
 - **6.68:** *dāśvàdhvara* `מגיש־הטקס`; √*bhañj* `שבר`; *sutrātrá* of wealth `שמחלציו טובים`; *máhivrata* `גדול־התקנה`.
 - **Recorded splits:** √*yam* `ריסן` with *sám* (6.67.1c; as *yatáraśmi*), `הורם` with *úd* (6.68.1a); *juhū́* of Agni `לשון` (6.66.10b, as 7.3.4d); √*sphr̥̄* `קפץ` (6.67.11c); *nákis* with a 2nd person `לעולם אינכם` (6.67.10d); *gó* m. of Dawn's team `השוורים` (6.64.3b). **Collisions:** *juhū́* and *jihvā́* `לשון`; *tarutár* and *tárutra* `מכריע`; *havás* and *háva* `קריאה`; *dártar* and √*bhid* `בקע`; *arcátri* and √*r̥c* `זימר`.
 - Review: reviewer 2; 14 `>` lines. *anená* `צְבָיִים (?)` ("without deer"; "without guilt" would be *anenā́ḥ*); √*dhā* middle "receive"; vocalized: `הַקְּרָבִיִּים` (bare: "entrails"), `עושר שָׂמִים` (bare: "wealth of heaven").
+
+### 11.81 RV 6.69–6.75 (Book 6, translator 3 = part 11; merged 2026-12-23)
+- **A formula row for §8:** `raksa makir no aghasamsa isata` → `גונן; אל ישלוט בנו אף מקלס־רע` (6.71.3d, 6.75.10d); `aditih sarma yachatu` → `אדיטי תושיט מחסה` (6.75.12d, 17d).
+- **6.69–6.70:** *madapati* `אדון־ההתבסמות`; *panayā́yya* `ראוי להתפעלות`; *agrādvan* `האוכל־ראשון`; *katará* `אחד מן השניים`; *aktú* "ointment" `משחה`; *madhudúgha* `חולב־דבש`; *bhū́ridhāra* `רב־זרמים`; *krámaṇa* `פסיעה`; *sávrata* `שתקנתו אחת`; *ghr̥tapŕ̥c* `ממוזג בחמאה מזוקקת`; *ghr̥tāvŕ̥dh* `הגדל בחמאה מזוקקת`; *hotr̥vū́rya* `בחירת כוהן־הקריאה`; √*mikṣ* `ערבב`; *mádhuvrata* `שתקנתו דבש`; *viśváśambhū* `מביא־האושר לכול`.
+- **6.71–6.72:** *sávana* 2 `האצה`; √*pruṣ* `התיז`; *híraṇyajihva* `בעל לשון־הזהב`; *pratidoṣám* `לעת ערב`; *áyohanu* `שלסתו מתכת`; *róhas* `מרום`; *pariṣṭhā́* `המקיף`; *ánapinaddha* `שאינו קשור`; *jágatī* `נעה`.
+- **6.73–6.74:** *adribhíd* `מבקיע־הסלע`; *dvibárhajman* `שמסלולו כפול (?)`; *prāgharmasád* `היושב־קדימה אצל החלב החם (?)`; *parācaís* `הלאה`; √*gopāy* `היה רועה`; √*sumanasy* `בהיותו טוב־לב`.
+- **6.75, the weapons:** *várman* `שריון`; *dhánus* / *dhánvan* `קשת`; *jyā́* `יֶתֶר`; *ā́rtnī* `קצה־הקשת`; *iṣudhí* `אַשְׁפָּה`; *íṣu* `חץ`; *bāṇá* `חץ־קנה`; *śaravyā̀* `יְרִיָּה`; *aśvā́janī* `שוט־סוסים`; *hastaghná* `מגן־היד`; *rathavā́hana* `נושא־המרכבה`.
+- **6.75, the rest:** *jīmū́ta* `ענן־סערה`; *ánāviddha* `שלא ננקב`; *apakāmá* `היפך־חשק`; √*śiñj* `זמזם (?)`; *ciścā́* `צִ'ישְׁצָ'א`; *sáṅkā* `תגרה`; √*kam* `חשק`; *suṣārathí* `עגלון טוב`; √*panāy* `התפעל`; *vŕ̥ṣapāṇi* `שפרסותיו פרים`; *prápada* `קצה הרגל`; *svāduṣaṃsád* `היושב־יחד־אצל־המתוק`; *citrásena* `שצבאו מבהיק`; *íṣubala* `שכוחו חיצים`; *satóvīra* `גיבור כאחד`; *vrātasāhá* `גובר־על־חבורות`; *ŕ̥jīti* `הולך־הישר`; *ā́lākta* `משוח ברעל`; *rúruśīrṣan* `שראשו ראש־צְבִי`; *parjányaretas* `שֶׁזַּרְעוֹ פַּרְגַ'נְיָה`; *bráhmasaṃśita* `מחודד־בנוסח`; √*śiṣ* `השאיר`; √*chad* `כיסה`; *níṣṭya* `נוכרי`.
+- **Recorded splits:** √*ji* `זכה ב־` with cows, race and regions (6.75.2, 6.73.3a) / `ניצח` (6.69.8, 6.75.1c, 5d, 18d); *pāṇí* `כף` / `פרסה` of a horse (6.75.7a); √*vr̥* 1 with *abhí* `כיסה` (6.70.4a); *sā́nu* `גב` of a horse (6.75.13a, as 1.32.7b). **Collisions:** *sávana* 2, *sávīman* and *prasavá* `האצה`; *raśmí* `מיתר` beside *jyā́* `יֶתֶר` in one hymn; *áhi* in 6.75.14a is a plain snake, in a simile.
+- Review: reviewer 2; 5 `>` lines. F36, F37 (§8). *raśmí* `המיתרים` "the reins" stays beside `יֶתֶר` in 6.75; √*prath* `הפיץ`; vocalized: `לִחְיוֹת`, `שֶׁזַּרְעָהּ`.

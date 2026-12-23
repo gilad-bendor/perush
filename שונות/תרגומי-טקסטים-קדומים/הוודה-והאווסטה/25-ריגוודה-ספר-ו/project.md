@@ -60,6 +60,7 @@ Part 7 (reviewer 2): a title that says more than the lines; a lost case or small
 Part 8 (reviewer 2): a phrase or lemma already in `lexmap` rendered anew; an epithet or a relative clause landing on the wrong noun; a supplied word where the text has its own.
 Part 9 (reviewer 2): imperatives without niqqud heard as a past; a vocative or a nominative next to the wrong noun; a judgement of tone told as a fact.
 Part 10 (reviewer 2): a bare spelling that is another word; a vocative or an adverb landing on the wrong noun; √*dhā* middle rendered "put". The word note of *ná* "like" says `כמו`, not `לא` (≈ 100 notes corrected by script).
+Part 11 (reviewer 2): a bare word heard as another; a relative without its person; a heading that names the thing before the line does.
 
 ### For the consistency pass (the coordinator's list)
 - `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
@@ -1201,6 +1202,7 @@ Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griff
 ### Decisions
 | Where | Hebrew | Why / rejected |
 |---|---|---|
+| 6.69.1b *pāré* | `בחוף הרחוק` | a locative (review), as 2.11.8c |
 | 6.69.2b, 6d *kaláśa somadhā́na* | `כדים מכילי־סוֹמָה`, `הכד מכיל־הסוֹמָה` | the gods themselves are the jars; no "like" supplied |
 | 6.69.3c *aktúbhiḥ* | `במשחות` | the figure with √*añj* (all); "through the nights" in the note |
 | **6.69.8** | `לא נוצח אף אחד מן השניים שבהם … אלף – בשלושה (חלקים)` | the line only; the later shares (2/3, 1/3) in one sentence of the note, from Jamison |
@@ -1222,6 +1224,7 @@ Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griff
 | 6.75.8a | `"מנחה" הוא שמו` | the word as it stands; Geldner: the oblation cart |
 | 6.75.9b *kr̥chreśrít* | `*הניצבים בסכנה (?)*` | MW, Grassmann; Geldner: a refuge in need |
 | 6.75.16b *śaravyā̀* | `יְרִיָּה` | a feminine is needed for the address; `שֶׁלַח` is *śáru*'s |
+| 6.75.15c *parjányaretas* | `לזו שֶׁזַּרְעָהּ פַּרְגַ'נְיָה – זאת` | bahuvrīhi: "whose seed is Parjanya's"; vocalized always (review) |
 | **6.75.17b** *viśikhá* | `*פרועי־שיער (?)*` | Geldner, Jamison; "without hair" (Grassmann, MW) and "unshorn" (Griffith) in the note |
 | 6.75.19d | `הנוסח הוא שריוני הפנימי` | *ántara* "inner" (Geldner) |
 
@@ -1249,10 +1252,41 @@ Shared motifs of cultures that never met: the hills drip sweet wine, Joel 4:18 (
 - **6.71–6.72:** *sávana* 2 `האצה`; √*pruṣ* `התיז`; *híraṇyajihva* `בעל לשון־הזהב`; *pratidoṣám* `לעת ערב`; *áyohanu* `שלסתו מתכת`; *róhas* `מרום`; *pariṣṭhā́* `המקיף`; *ánapinaddha* `שאינו קשור`; *jágatī* `נעה`.
 - **6.73–6.74:** *adribhíd* `מבקיע־הסלע`; *dvibárhajman* `שמסלולו כפול (?)`; *prāgharmasád* `היושב־קדימה אצל החלב החם (?)`; *parācaís* `הלאה`; √*gopāy* `היה רועה`; √*sumanasy* `בהיותו טוב־לב`.
 - **6.75, the weapons:** *várman* `שריון`; *dhánus* / *dhánvan* `קשת`; *jyā́* `יֶתֶר`; *ā́rtnī* `קצה־הקשת`; *iṣudhí* `אַשְׁפָּה`; *íṣu* `חץ`; *bāṇá* `חץ־קנה`; *śaravyā̀* `יְרִיָּה`; *aśvā́janī* `שוט־סוסים`; *hastaghná* `מגן־היד`; *rathavā́hana* `נושא־המרכבה`.
-- **6.75, the rest:** *jīmū́ta* `ענן־סערה`; *ánāviddha* `שלא ננקב`; *apakāmá* `היפך־חשק`; √*śiñj* `זמזם (?)`; *ciścā́* `צִ'ישְׁצָ'א`; *sáṅkā* `תגרה`; √*kam* `חשק`; *suṣārathí* `עגלון טוב`; √*panāy* `התפעל`; *vŕ̥ṣapāṇi* `שפרסותיו פרים`; *prápada* `קצה הרגל`; *svāduṣaṃsád* `היושב־יחד־אצל־המתוק`; *citrásena* `שצבאו מבהיק`; *íṣubala* `שכוחו חיצים`; *satóvīra* `גיבור כאחד`; *vrātasāhá* `גובר־על־חבורות`; *ŕ̥jīti* `הולך־הישר`; *ā́lākta* `משוח ברעל`; *rúruśīrṣan* `שראשו ראש־צְבִי`; *parjányaretas* `שזרעו פַּרְגַ'נְיָה`; *bráhmasaṃśita* `מחודד־בנוסח`; √*śiṣ* `השאיר`; √*chad* `כיסה`; *níṣṭya* `נוכרי`.
+- **6.75, the rest:** *jīmū́ta* `ענן־סערה`; *ánāviddha* `שלא ננקב`; *apakāmá* `היפך־חשק`; √*śiñj* `זמזם (?)`; *ciścā́* `צִ'ישְׁצָ'א`; *sáṅkā* `תגרה`; √*kam* `חשק`; *suṣārathí* `עגלון טוב`; √*panāy* `התפעל`; *vŕ̥ṣapāṇi* `שפרסותיו פרים`; *prápada* `קצה הרגל`; *svāduṣaṃsád* `היושב־יחד־אצל־המתוק`; *citrásena* `שצבאו מבהיק`; *íṣubala* `שכוחו חיצים`; *satóvīra* `גיבור כאחד`; *vrātasāhá* `גובר־על־חבורות`; *ŕ̥jīti* `הולך־הישר`; *ā́lākta* `משוח ברעל`; *rúruśīrṣan* `שראשו ראש־צְבִי`; *parjányaretas* `שֶׁזַּרְעוֹ פַּרְגַ'נְיָה`; *bráhmasaṃśita* `מחודד־בנוסח`; √*śiṣ* `השאיר`; √*chad* `כיסה`; *níṣṭya* `נוכרי`.
 - **Recorded splits:** √*ji* `זכה ב־` with cows, race and regions (6.75.2, 6.73.3a) / `ניצח` (6.69.8, 6.75.1c, 5d, 18d); *pāṇí* `כף` / `פרסה` of a horse (6.75.7a); √*vr̥* 1 with *abhí* `כיסה` (6.70.4a); *sā́nu* `גב` of a horse (6.75.13a, as 1.32.7b). **Collisions:** *sávana* 2, *sávīman* and *prasavá* `האצה`; *raśmí* `מיתר` beside *jyā́* `יֶתֶר` in one hymn; *áhi* in 6.75.14a is a plain snake, in a simile.
 
 ### Lessons for the guidelines
 - None new.
+
+### Review (reviewer 2)
+**Order.** Reading 0 was kept for all seven hymns: `blind-RV6.69-75.tsv` (205 lines) was written from the Zurich files and `gra` alone, before the points, our files, this section, `tr` or Jamison were opened; it was saved in three steps (6.69–70, 71–74, 75).
+**5 `>` lines changed:** 1 for fidelity, 4 for the Hebrew, none for consistency.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| **1. Fidelity** | | | |
+| 6.69.1b | `אל החוף הרחוק` | `בחוף הרחוק` | *pāré* is a locative (Geldner: "am Schluß"), as 2.11.8c; "to the far shore" is the accusative *pārám* (7.73.1a, 2.33.3c) |
+| **3. Hebrew** | | | |
+| 6.69.5d | `לחיות` | `לִחְיוֹת` | bare: "to the beasts" |
+| 6.70.3a | `אשר לכם` | `מי אשר לכם` | "which is yours"; the man comes only in 3b |
+| 6.75.7a | `פרסותיהם פרים` | `שפרסותיהם פרים` | a clause of its own: "their hooves are bulls" |
+| 6.75.15c | `זאת לזו שזרעה פַּרְגַ'נְיָה,` | `לזו שֶׁזַּרְעָהּ פַּרְגַ'נְיָה – זאת,` | bare: "who sowed Parjanya"; and `זאת` belongs to `קידה` (15d) |
+
+**Headings, intros, notes:** the heading of 6.75.13–14 named the whip and the hand-guard before the lines do, and so did the intro for the hand-guard: now `על הגב, סביב הזרוע` and `מי שסובב את הזרוע`. The intro of 6.69 said that the double name "opens" almost every stanza: it stands in every stanza but the last. 6.71.2d (note): "night and morning" is now `כנראה`.
+**The points weighed.**
+- √*prath* `הפיץ` (6.69.5d, 6.72.2d): **stays**. It is the word for the transitive verb in the older books, with the earth itself as object (2.15.2c, 4.42.4d, 7.86.1d); `פרש` is √*tan*'s.
+- 6.69.8: the lines say no more than the Sanskrit; the shares of the later texts are in the note only.
+- 6.70.2c–3d: clear who is addressed; `שתי המחצות` opens the address in 2c and stands again in 3a. The three compounds of *ghr̥tá* and the three of *mádhu* are all visible.
+- 6.71.6c, 6.73.1c: the text as handed down, the emendations in the notes: right. 6.74.3cd: an untying, with no word of confession or pardon.
+- **6.75, the riddles 3–5 and 11:** nothing is solved before the Sanskrit solves it (3d, 4d, 5c, 11d); what the lines leave open (the arrow in 3d and 4b, the arrows as sons and daughters in 5a) is only in the notes.
+- **6.75.6d `המיתרים`: stays.** *raśmí* has this word in all 21 older lines, among them the reins of a chariot (5.33.3d, 6.29.2c), and 6c names the reins (*abhī́śu* `המושכות`) just before, with a colon; `המושכות` twice would hide the second word. The note tells the reader.
+- 6.75.7d, 8a, 9b, 16b, 17b, 19: kept with their marks and notes. 19d `הפנימי`: *ántara* is elsewhere "near"; "inner" is Geldner's and fits an armour.
+
+**Formulas for §8, confirmed letter for letter:** 6.71.3d = 6.75.10d `גוֹנֵן; אַל ישלוט בנו אף מקלס־רע!`; 6.75.12d = 17d `אַדִיטִי תושיט מחסה`. 6.74.2d = 6.1.12d holds.
+**The book's head** (`translation--head.rtl.md`): read against the book. The 75 hymns and 765 stanzas (counted by script), the grouping by gods with 28 and 47–48 set apart, and the closing hymn are right; **nothing changed**. One inexact word is common to the heads of all our books (2–7): *pāda* as `רבע־בית`, though many stanzas have three pādas, and some five.
+
+**The commonest slips:** a bare word that is heard as another (`לחיות`, `שזרעה`); a relative without its person; a heading that gives a thing its name before the line does. The translator's third part is the cleanest of the three.
+**Left to the coordinator:** `רבע־בית` in the heads of Books 2–7 (perhaps `שורת־שיר, לרוב רבע בית`).
+`build` done; `verify RV6.69-75 --strict`: no problems; `check_bible_quotes.py`: 0.
 
 ## Parallels index
