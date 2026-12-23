@@ -30,7 +30,7 @@
 `lu₂-zuḫ-a lu₂ lu-ub₂{sar} ba-ab-dab₅-be₂-eš`
 > גנבים – אנשים אשר לפת תפסו;
 - **פירוק:** `lu₂-zuḫ-a` "thief" ("גנבים"); `lu₂` "person" ("אנשים"); `lu-ub₂{sar}` "turnip" ("לפת"); `ba-ab-dab₅-be₂-eš` – dab₅ "to seize", *-b-* מושא שאינו אדם, רבים ("אשר תפסו").
-- **תרגומים:** ETCSL: "They are thieves, these men who took the turnips. Why do you not …… them?" (4–5).
+- **תרגומים:** ETCSL: "They are thieves, these men who took the turnips. Why do you not …… them?" (4–5). אפשר גם: "גנב – אנשי הלפת תפסוהו" (*-b-* כסימן של קבוצה עושה).
 
 ### 5
 `a-na-aš-⸢am₃⸣ […] ⸢lul?⸣ nu-ub-[X (X)]`
@@ -48,7 +48,7 @@
 `lu₂ [ḫub₂] sar-re ni₂ igi piriĝ-tur-[ra]-ka`
 > האיש הדוהר – אימה מפני גור לביאים.
 - **פירוק:** `lu₂ [ḫub₂] sar-re` – lu₂ "person" + ḫub₂ sar "to run" ("הדוהר"); `ni₂ igi` ("אימה של פני"); `piriĝ-tur-[ra]-ka` "lion cub" ("גור לביאים").
-- **הערות:** *ḫub₂ sar* "לדהור" הוא הפועל שהקיטע אינו יכול לו ב־13.22. מי שכבר ברח פעם – בורח גם מן הקטן.
+- **הערות:** *ḫub₂ sar* "לדהור" הוא הפועל שהקיטע אינו יכול לו ב־13.22.
 
 <!-- proverb 13.6 -->
 ### 8
@@ -111,8 +111,8 @@
 
 ### 17
 `ma₂-saĝ-ĝa₂-⸢ta⸣ e-ra-ab-šum₂-mu`
-> "מה שמראש הספינה נתתי לך –
-- **פירוק:** `ma₂-saĝ-ĝa₂-⸢ta⸣` "boat's prow" + *-ta* ("מראש הספינה"); `e-ra-ab-šum₂-mu` – šum₂ "to give", *-ra-* "לך" ("מה שנתתי לך").
+> "מראש הספינה אני נותן לך –
+- **פירוק:** `ma₂-saĝ-ĝa₂-⸢ta⸣` "boat's prow" + *-ta* ("מראש הספינה"); `e-ra-ab-šum₂-mu` – šum₂ "to give", *-ra-* "לך" , מרו ("אני נותן לך").
 
 ### 18
 `ma₂-eĝer-ra-ta X ga-⸢e-ra⸣-ab-šum₂-mu`
@@ -124,7 +124,7 @@
 > מה הוא – הידעת?" – כך אמר.
 - **פירוק:** `a-na-am₃` "what" + *-am₃* ("מה הוא"); `e-zu-e-še` – zu "to know", *-e-* גוף 2 ("הידעת").
 - **תרגומים:** ETCSL: "What I gave you at the boat's bow -- let me now give it to you from the boat's stern. Do you know what it is?"
-- **הערות:** חידה של ספנים, ופתרונה אינו נמסר.
+- **הערות:** ב־17 וב־18 הפועל הוא מרו, ואין "מה ש־"; ETCSL מחבר אותם למשפט אחד. טעם הדברים אבד.
 
 <!-- proverb 13.12 -->
 ### 20
@@ -218,7 +218,7 @@
 
 ### 34
 `ki gu-za lu₂ i₃-nu₂ ĝiri₃-pax(PAD)-ra₂-ni na-ab-⸢sag₉⸣`
-> "במקום הכיסא (ש)אדם שוכב – עצמותיו אכן נאות."
+> "במקום הכיסא, שאדם שוכב (בו) – עצמותיו אכן נאות."
 - **פירוק:** `ki` "place" ("במקום"); `gu-za` "chair" ("הכיסא"); `lu₂ i₃-nu₂` – nu₂ "to lie down" ("אדם שוכב"); `ĝiri₃-pax(PAD)-ra₂-ni` "bone" ("עצמותיו"); `na-ab-⸢sag₉⸣` – sag₉ "to be good", *na-* מאשרת ("אכן נאות").
 - **תרגומים:** ETCSL: "Where a man reclines in a chair, it is really comfortable!"
 
@@ -237,12 +237,12 @@
 > כאשר נראה אותך דוהר!" – כך אמרה.
 - **פירוק:** `ḫub₂ sar-re-zu` – ḫub₂ sar "to run" + "שלך" ("אותך דוהר"); `igi u₃-bi₂-in-du₈-un-de₃-en-e-še` – igi du₈ "to see" + *u₃-*, 1 רבים ("כאשר נראה").
 - **תרגומים:** ETCSL: "What is he afraid of? When did we last see you run away anywhere?"
-- **הערות:** הבן מהלל את הכיסא כאילו בחר בו, והאם אינה מרחמת.
+- **הערות:** הבן משבח את הישיבה בכיסא, והאם משיבה לו בריצה שאינו יכול לרוץ.
 
 <!-- proverb 13.23 -->
 ### 38
 `kud-ku₅-ra₂ lu₂-kaš₄-e igi u₃-bi₂-in-du₈`
-> הקיטע – אחרי שאת הרץ ראה:
+> הקיטע – אחרי שראה את הרץ:
 - **פירוק:** `kud-ku₅-ra₂` ("הקיטע"); `lu₂-kaš₄-e` "runner" ("הרץ"); `igi u₃-bi₂-in-du₈` – igi du₈ + *u₃-* ("אחרי שראה").
 
 ### 39
@@ -269,7 +269,7 @@
 > "כל עוד קיטעותך (עליך) – לא תוכל לעשות (זאת)!" – כך אמר.
 - **פירוק:** `en-na` "as long as" ("כל עוד"); `nam-kud-ku₅-ra₂-⸢zu⸣` "lameness" ("קיטעותך"); `nu-ub-da-ak-e-[še]` – ak "to do" + *nu-*, *-da-* של יכולת, מרו ("לא תוכל לעשות").
 - **תרגומים:** ETCSL: "Insofar (?) as you were lame, you wouldn't be able to do that!"
-- **הערות:** האקיתו הוא חג ראש השנה. קיטע שרץ בחג – או שאיננו קיטע.
+- **הערות:** האקיתו: "New Year festival (?)" ב־ETCSL. קיטע שרץ בחג – או שאיננו קיטע.
 
 <!-- proverb 13.26 -->
 ### 43
@@ -304,8 +304,8 @@
 
 ### 48
 `lu₂ u₃-bi₂-in-us₂ kaskal MAŠ-a-ka ud-ne-ne ba-ni-[X X]`
-> אדם – אחרי שהלך אחריהם – בחצי הדרך יומם? […]
-- **פירוק:** `lu₂` ("אדם"); `u₃-bi₂-in-us₂` – us₂ "to follow" + *u₃-* ("אחרי שהלך אחריהם"); `kaskal MAŠ-a-ka` – kaskal "way" + 1/2 ("בחצי הדרך"); `ud-ne-ne` "day" ("יומם").
+> אדם – אחרי שהלך אחריהם – בחצי הדרך ימיהם […]
+- **פירוק:** `lu₂` ("אדם"); `u₃-bi₂-in-us₂` – us₂ "to follow" + *u₃-* ("אחרי שהלך אחריהם"); `kaskal MAŠ-a-ka` – kaskal "way" + 1/2 ("בחצי הדרך"); `ud-ne-ne` "day" + *-ene-ne* "שלהם" ("ימיהם").
 
 ### 49
 `[X (X)] lu₂ šu gid₂-i-ni an-na-ab-be₂ ki mu-e-re-ĝen-na MU X […]`
@@ -338,8 +338,8 @@
 <!-- proverb 13.33 -->
 ### 57
 `[X]-⸢a? na₄ UR₂ AB TE-TE mu-e-ne-mur₁₀⸣ […]`
-> […] …? אבן … … *לבש* לכם […]
-- **פירוק:** `⸢na₄⸣` "stone" ("אבן"); `⸢UR₂ AB TE-TE⸣` – לא נקראו; `⸢mu-e-ne-mur₁₀⸣` – mur₁₀ "to dress" ("לבש").
+> […] …? אבן … … *הלביש* אתכם […]
+- **פירוק:** `⸢na₄⸣` "stone" ("אבן"); `⸢UR₂ AB TE-TE⸣` – לא נקראו; `⸢mu-e-ne-mur₁₀⸣` – mur₁₀ "to dress", *-e-ne-* גוף 2 רבים ("הלביש אתכם").
 
 <!-- proverb 13.34 -->
 ### 58
@@ -356,20 +356,20 @@
 <!-- proverb 13.36 -->
 ### 60
 `[X] X-e iri{ki} ĝa₂-ĝa₂ u₃ ĝe₂₆-e ḫe₂-em lu₂ ⸢na-me⸣ ḫe₂-em-[e-še]`
-> "[…] … עיר מייסד – יהא זה אני, יהא זה אדם כלשהו!" – כך אמר.
+> "[…] … עיר מייסד – יהא זה אני, יהא זה אדם כלשהו!" – [כך אמר].
 - **פירוק:** `iri{ki} ĝa₂-ĝa₂` – iri "town" + ĝar "to place" ("עיר מייסד"); `u₃`; `ĝe₂₆-e ḫe₂-em` – me "to be" + *ḫe₂-* ("יהא זה אני"); `lu₂ ⸢na-me⸣ ḫe₂-em-[e-še]` ("יהא זה אדם כלשהו").
 
 <!-- proverb 13.37 -->
 ### 61
 `[X X] X bar-me-en a-ba mu-da-gu₇-en ⸢ḪAR-ra⸣-me-en a-ba ma-ni-ib?-sag₉?-sag₉?-e?-[še]`
-> "[…] … *משוחרר* אני – מי עמי יאכל? … אני – מי לי ייטיב?" – כך אמר.
-- **פירוק:** `bar-me-en` – bar "to set aside" + *-me-en* ("משוחרר אני"); `a-ba` "who" ("מי"); `mu-da-gu₇-en` – gu₇, *-da-* "עמי" ("עמי יאכל"); `⸢ḪAR-ra⸣-me-en` – לא נקרא; `ma-ni-ib?-sag₉?-sag₉?-e?-[še]` – sag₉ "to be good", "לי" ("לי ייטיב").
+> "[…] … *משוחרר* אני – עם מי אוכל? … אני – מי לי ייטיב?" – כך אמר.
+- **פירוק:** `bar-me-en` – bar "to set aside" + *-me-en* ("משוחרר אני"); `a-ba` "who" ("מי"); `mu-da-gu₇-en` – gu₇, *-da-* "עם", *-en* 1 יחיד ("עם אוכל"); `⸢ḪAR-ra⸣-me-en` – לא נקרא; `ma-ni-ib?-sag₉?-sag₉?-e?-[še]` – sag₉ "to be good", "לי" ("לי ייטיב").
 
 <!-- proverb 13.38 -->
 ### 62
 `[{gi}kid]-⸢ma₂?⸣-šu₂-a-gin₇ du₆-da en₃ ab-tar-tar-re-en`
-> כמחצלת כיסוי־הספינה – בתל שואל ושואל אתה.
-- **פירוק:** `[{gi}kid]-⸢ma₂?⸣-šu₂-a-gin₇` "type of mat" ("כמחצלת כיסוי הספינה"); `du₆-da` "(ruin) mound" ("בתל"); `en₃ ab-tar-tar-re-en` – en₃ tar "to ask", מוכפל, *-en* ("שואל ושואל אתה").
+> כמחצלת כיסוי־הספינה – בתל אתה שואל ושואל.
+- **פירוק:** `[{gi}kid]-⸢ma₂?⸣-šu₂-a-gin₇` "type of mat" ("כמחצלת כיסוי הספינה"); `du₆-da` "(ruin) mound" ("בתל"); `en₃ ab-tar-tar-re-en` – en₃ tar "to ask", מוכפל, *-en* ("אתה שואל ושואל").
 - **תרגומים:** ETCSL: "Just as if you were concerning yourself with a reed mat on a hillside."
 
 <!-- proverb 13.39 -->
@@ -399,20 +399,20 @@
 
 ### 67
 `ud ⸢dam-ba nitaḫ⸣ ib₂-tu-ud-da dumu dag-gi₄-[a]-⸢še₃⸣ u₃-bi₂-dug₄`
-> כאשר אל בני הרובע – כי אשתו זכר ילדה – אמר:
-- **פירוק:** `ud` "day; when" ("כאשר"); `⸢dam-ba nitaḫ⸣` ("אשתו זכר"); `ib₂-tu-ud-da` ("ילדה"); `dumu dag-gi₄-[a]-⸢še₃⸣` ("אל בני הרובע"); `u₃-bi₂-dug₄` – dug₄ + *u₃-* ("כאשר אמר").
+> כאשר אשתו זכר ילדה – אחרי שאמר (זאת) אל בני הרובע:
+- **פירוק:** `ud` "day; when" ("כאשר"); `⸢dam-ba nitaḫ⸣` ("אשתו זכר"); `ib₂-tu-ud-da` ("ילדה"); `dumu dag-gi₄-[a]-⸢še₃⸣` ("אל בני הרובע"); `u₃-bi₂-dug₄` – dug₄ + *u₃-* ("אחרי שאמר").
 
 ### 68
 `mu kug?-zu nu-ḫul-ḫul X X NE E e-ra-dug₄-e-še`
 > "שמך *הטהור* לא הורע; … … …" – אמר לך! – כך אמר.
 - **פירוק:** `mu` "name" ("שמך"); `kug?-zu` – kug "shining" + "שלך" ("הטהור"); `nu-ḫul-ḫul` – ḫul "to be bad" + *nu-*, מוכפל ("לא הורע"); `e-ra-dug₄-e-še` – dug₄, *-ra-* "לך" ("אמר לך").
 - **תרגומים:** ETCSL: "he said to you: Your holy name has not been harmed; …….".
-- **הערות:** החוזה מכריז בגאווה על מה שכבר קרה, ורק בפעם השנייה גם על מה שראו כולם.
+- **הערות:** החוזה יוצא ומכריז על לידה שכבר היתה; סוף המשל שבור, ומי אמר למי את הדברים על ה"שם" – אינו ברור.
 
 <!-- proverb 13.42 -->
 ### 69
 `lu₂-gub-ba kan₄ {d}inana-ka u₃-bi₂-in-gub`
-> הלוגובה – אחרי שבשער אִינַנָּה עמד –
+> הלוגובה – אחרי שעמד בשער אִינַנָּה –
 - **פירוק:** `lu₂-gub-ba` ("הלוגובה"); `kan₄ {d}inana-ka` – kan₄ "gate" + Inana ("בשער איננה"); `u₃-bi₂-in-gub` – gub "to stand" + *u₃-* ("אחרי שעמד").
 
 ### 70
@@ -430,7 +430,7 @@
 <!-- proverb 13.43 -->
 ### 72
 `lu₂-gub-ba-me-en u₃ KID?-zu en₃ ⸢bi₂⸣-tar-re-en`
-> לוגובה אתה – ואני את ה…ך שואל.
+> לוגובה אתה – ואני שואל את ה…ך.
 - **פירוק:** `lu₂-gub-ba-me-en` – + *-me-en* ("לוגובה אתה"); `u₃` ("ו"); `KID?-zu` – לא נקרא; `en₃ ⸢bi₂⸣-tar-re-en` – en₃ tar "to ask", מרו, *-en* 1 יחיד ("אני שואל").
 - **תרגומים:** ETCSL: "You are an ecstatic, so I am questioning your …….".
 
@@ -461,7 +461,7 @@
 > '[…] אינו, חגורת־מתניים (הוא)!' – אמור!" – כך אמר.
 - **פירוק:** `in-nu` – me "to be" + *nu-* ("אינו"); `{tug₂}niĝ₂-dara₂` ("חגורת מתניים"); `dug₄-ga-ab-e-še` – dug₄, ציווי ("אמור").
 - **תרגומים:** ETCSL: "Will you take an oath? Say: It's not ……; it's a loincloth!"
-- **הערות:** בגד שאבד, או נגנב, ובעליו מנסה לזהותו לפני מי שמצא: שבועה על חגורה.
+- **הערות:** אולי מחלוקת על זיהויו של בגד שאבד; הדוברים אינם נזכרים.
 
 <!-- proverb 13.45 -->
 ### 78
@@ -498,7 +498,7 @@
 <!-- proverb 13.48 -->
 ### 83
 `⸢dumu {lu₂}⸣nu-{ĝiš}kiri₆-ke₄-ne u₃-mu-un-sar-re-eš`
-> ילדים – אחרי שהגננים גירשו –
+> ילדים – אחרי שהגננים גירשו (אותם) –
 - **פירוק:** `⸢dumu⸣` "child" ("ילדים"); `⸢{lu₂}⸣nu-{ĝiš}kiri₆-ke₄-ne` "gardener", ארגטיב רבים ("הגננים"); `u₃-mu-un-sar-re-eš` – sar "to run; to chase" + *u₃-*, רבים ("אחרי שגירשו").
 
 ### 84
@@ -514,8 +514,8 @@
 
 ### 86
 `ni₂-ta en-⸢na⸣ ĝe₂₆-e im-ši-ed₃-de₃`
-> מאימה: "כאשר אני אליך יורד –
-- **פירוק:** `ni₂-ta` "fear" + *-ta* ("מאימה"); `en-⸢na⸣` "as long as" ("כאשר"); `ĝe₂₆-e` ("אני"); `im-ši-ed₃-de₃` – ed₃ "to go down or up", *-ši-* "אל", מרו ("יורד").
+> מאימה: "עד אשר אני אליך יורד –
+- **פירוק:** `ni₂-ta` "fear" + *-ta* ("מאימה"); `en-⸢na⸣` "as long as, until" ("עד אשר"); `ĝe₂₆-e` ("אני"); `im-ši-ed₃-de₃` – ed₃ "to go down or up", *-ši-* "אל", מרו ("יורד").
 
 ### 87
 `lu₂ igi-za-ke₄-ne u₃ ĝe₂₆-e ga-mu-e-ši-ed₃-de₃`
@@ -577,8 +577,8 @@
 <!-- proverb 13.54 -->
 ### 96
 `[lu₂]-IM im-gig ⸢al⸣-DU ma-da ḫa-lam-e-de₃ ⸢an-na⸣-[ab-be₂]`
-> הפושע, כשחולה הוא … – "הארץ עומדת לאבוד!" – [אומר].
-- **פירוק:** `[lu₂]-IM` "criminal" ("הפושע"); `im-gig` – gig "to be ill" ("חולה הוא"); `⸢al⸣-DU` – לא נקרא; `ma-da` "land" ("הארץ"); `ḫa-lam-e-de₃` – ḫa-lam "to be lost" + *-ed-e* ("עומדת לאבוד"); `⸢an-na⸣-[ab-be₂]` ("אומר").
+> הפושע, כשחולה הוא … – "הארץ עומדת להיאבד!" – [אומר].
+- **פירוק:** `[lu₂]-IM` "criminal" ("הפושע"); `im-gig` – gig "to be ill" ("חולה הוא"); `⸢al⸣-DU` – לא נקרא; `ma-da` "land" ("הארץ"); `ḫa-lam-e-de₃` – ḫa-lam "to be lost" + *-ed-e* ("עומדת להיאבד"); `⸢an-na⸣-[ab-be₂]` ("אומר").
 - **תרגומים:** ETCSL: "When the dishonest man is ill (?), he says: The whole country will be destroyed!" – כמונו.
 
 <!-- proverb 13.55 -->
@@ -604,5 +604,5 @@
 `niĝ₂-gig [{d}nin]-⸢urta⸣-am₃`
 > תועבת נִינוּרְתָּה הוא.
 - **פירוק:** `niĝ₂-gig` "abomination" ("תועבת"); `[{d}nin]-⸢urta⸣-am₃` – Ninurta + *-am₃* ("נינורתה הוא").
-- **הערות:** הנוסחה של 3.118 ו־3.171 (`תועבת סוּאֵן הוא`, `תועבת אִינַנָּה הוא`). כאן מה שמתועב הוא מעשה כלפי אדם בלי בית וקרובים.
-- **הערת שוליים:** פגיעה בזר היא "תועבה" של אל, כמו עדות שקר (משל 3.118): לא רק עניין של טומאה ונימוס.
+- **הערות:** הנוסחה של 3.118 ו־3.171 (`תועבת סוּאֵן הוא`, `תועבת אִינַנָּה הוא`).
+- **הערת שוליים:** פגיעה בזר היא "תועבה" של אל, כמו עדות שקר (משל 3.118).

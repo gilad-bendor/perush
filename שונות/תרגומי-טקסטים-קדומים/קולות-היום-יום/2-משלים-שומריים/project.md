@@ -149,16 +149,16 @@ Repeated strings, fixed at the first copy:
 | Sumerian | Hebrew | Where |
 |---|---|---|
 | *X … u₃-(mu-ni-in-)…* (the opening of a fable) | `X – אחרי ש…:` | 5.38, 5.39, 5.55, 5.57, 5.58, 5.x5, 5.x10, 8.b14, 8.b20, 8.b35 |
-| *ka₅-a ugu-bi-še₃ u₃-um-ĝen* | `השועל – אחרי שאל מעליו / מעליהם הלך:` | 5.58, 5.x5 |
+| *ka₅-a ugu-bi-še₃ u₃-um-ĝen* | `השועל – אחרי שהלך אל מעליו / מעליהם:` | 5.58, 5.x5 |
 | *-e-še* | `– כך אמר.` (`אמרה`, `אמרו`) | throughout |
-| *DU ĝe₂₆-e a-na ga-* | `"*עתה* – אני – מה א…?` | 5.x7, 5.x10, 8.e2 |
+| *DU ĝe₂₆-e a-na ga-* | `"*עתה*, אני – מה א…?` | 5.x7, 5.x10, 8.e2 |
 | *ĝeštug₂-ga-ni in-gub-ma* | `את אוזנו הציב:` | 8.b24, 8.b33 |
 
 1. **The dogs:** *ur-gir₁₅* and *ur* both `כלב` (the project's row; the פירוק names the word); *ur mu₂-da* `כלב *שוטה*`, starred: "rabid" is ETCSL's, the word *mu₂* is "to grow"; *ur-tur* `גור`; *nig* `כלבה`; *ur-bar-ra* `זאב`; *ur-maḫ* `אריה`, *piriĝ* `לביא`.
 2. *anše* `חמור`, *anše-kur* `סוס`; *gud* `שור`, *am* `ראם`, *ab₂* `פרה`, *amar* `עגל`; *udu ḫi-a* `צאן`; *maš₂* `גדי` (8.b25 `ולד`), *maš₂ gal* `תיש`.
 3. *dim₂* `עיצב` in both versions of 5.1; the Akkadian glosses (*zu-u₂*, *ze₂-a-ku*) seem to read "defecate", and ETCSL's English of the second version follows them. The `>` line keeps the Sumerian; a footnote gives the gloss.
 4. The unread DU that opens a speech (5.x7, 5.x10, 5.102, 8.e2) = `*עתה*`, after ETCSL's "Now".
-5. *bid₃* `פי־הטבעת`, *gu-du* `עכוז` (as 1.120), *dur₂* `אחוריים` / `מושב`. *bid₃-da* in 1.115 and 2.100 is `צואה`: a split for the lead.
+5. *bid₃* `פי־הטבעת`, *gu-du* `עכוז` (as 1.120), *dur₂* `אחוריים` / `מושב`. *bid₃-da* in 1.115 and 2.100 was `צואה`; the reviewer aligned both.
 6. *galam* (13.13–13.21) `נוכל` (the binding row; ETCSL "crafty"); *lu₂-IM* `פושע`, *lu₂ gen₆-na* `איש נכון`: the pair stands in 4.58 and 13.52.
 7. *kud-ku₅-ra₂* `קיטע` (from *kud* "cut"), apart from *ad₄* `חיגר` and *ba-za* `נכה` (2.119).
 8. *lu₂-gub-ba* transliterated `לוּגוּבָּה` with a footnote; not `נביא`.
@@ -169,7 +169,7 @@ Repeated strings, fixed at the first copy:
 13. 5.28, 5.121–5.122 (*gud šabra-gin₇*, *nig lu₂-gin₇*, *nig dub-sar-ra-gin₇*) as genitives, "like the ox of …".
 14. *en-na-me-še₃* is `עד אימתי` in questions, `כל עוד` in 8.b29; *en-na-bi-še₃-am₃* `עד כה` (3.135 has `כל עוד`).
 15. *šu bar* and *šu ba* `שחרר`, *bur₂* `התיר` (5.55), "spread" `פרשׂ` (13.6).
-16. 8.e2–8.e3 *uš-bar* `חותן` (ETCSL "relative"); that it is the wedge is our guess, said in a footnote.
+16. 8.e2–8.e3 *uš-bar* `חותן` (ETCSL "relative"); that it is the wedge is our guess, said in a footnote; *uš-bar* is also "weaver" (note at 8.e3).
 
 ### Proposals
 - *umun₂ … ak* `בקיאות עשה`; *igi-te-en* "measure" `מידה`; *šurum* `פֶּרֶשׁ`, always vocalized; *ḫub₂ sar* `דהר` / *lu₂-kaš₄* `רץ`; *saĝ en₃ tar* `דרש ב־`.
@@ -185,3 +185,39 @@ Repeated strings, fixed at the first copy:
 - **The sty mended after the sow is lost** (8.b2); **the cripple** who orders his feet to walk (13.24).
 - **A joke whose point is lost** (5.77): a dog enters a tavern, sees nothing, "I shall open this one".
 - **The Bible.** Wronging a foreigner is a *niĝ₂-gig* of Ninurta (13.57) ↔ Exod 22:20; the punishment carried (4.5) ↔ Gen 4:13; the slave woman's son and his leftovers (4.43) ↔ Gen 21:10 [divergence]; the incantation after the snake (4.49) ↔ Qoh 10:11; many words (4.62) ↔ Prov 10:19; the burglar's breach (13.8) ↔ Exod 22:1.
+
+## Review (P4, P5, P8, P13; Round 12 run 2)
+Reviewer R3, 2026-12-23. **Pass 0 was blind and the order was kept** for P5 C1–D89 (all), P8 A1–B70 and P13 1–50: the reading was written from the sources alone (`P5--blind.txt`, `P8--blind.txt`, `P13--blind.txt`) before any annotated file, `project.md`, `renderings.md` or ETCSL's English of these texts was opened. P5 A1–B23 and D92–D95, P8 C1–E18, P13 51–101 and P4 were read in the Sumerian first, but no reading of them was written down. **P5 D96–D161 had no blind reading**: the source was read beside our Hebrew, after ETCSL's English.
+
+**`>` lines changed, per pass:** 0: 29; 1: 14; 2: 10; 3: 52 (105 changes on 104 lines: P5 54, P8 24, P13 14, P4 11, and one line each in collections 1 and 2; P5 D85 was changed twice).
+
+**Where the Hebrew followed ETCSL against or beyond the Sumerian** (pass 0, all 29): P5 C2, C3, C4, C6, C7, C8, D11, D17, D19, D21, D35, D36, D59, D61, D67, D70, D79, D82, D85; P13 17, 61, 86; P8 B18, B27, B39, B69, B70, E6; P4 B15. In a few of them (C3, C7, D17, D61) the fault was an unclear or loose rendering more than an echo.
+
+**Notable changes**
+- 5.79 (D79) `אינו נותן לי לשבת` → `אינו יושב`: *dur₂-ru-un* is the stem *durun* (as D11, 8.b2), not "me".
+- 5.81 (D82) `"הנח!"` → `להניח`: only "take!" is an imperative.
+- 5.83 (D85) `האוהב אותו` → `האהוב עליו`: *lu₂ ki aĝ₂-bi* "the man, its beloved".
+- 5.46 (C8) `במקום צאן – אות אין לך בו` → `על אודות הצאן – אות אין לך עמו`: *bar udu ḫi-a-ka* is the string of D11.
+- 5.55 (D11) `בקיאות עשית?` → `בקיאות עשית!`: no "but" and no question.
+- 5.x2 (D36) `אחרי שאליו קרב` → `אחרי שהוא קרב`: *a-ne* is the subject's form.
+- 5.x10 (D59) `כשאצא` → `אצא מכאן`: no "when".
+- 5.58, 5.x5 (D18, D42) `אחרי שאל מעליו הלך` → `אחרי שהלך אל מעליו` (it read as "after he asked"); so also `אחרי שאל הגן יצא` (D95).
+- 5.4, 5.78 (A8, D77) `הנאה שלך / שלי` → `הנאתך`, `הנאתי`, the word of 2.123.
+- 8.b36 (B69) `ביסוד (מאורת) השועל` → `בחיק השועל` (as `בחיק הפיל`, B26); B70 `לפני הנמייה` → `על הנמייה`, `אמר` → `נאמר`.
+- 8.b13 (B18) `"הרחב (מעלינו)!"` → `"הרחב!"`; 8.b29 (B54) `לֵךְ` → `בוא` (*ĝa₂-nu*).
+- 8.e2 (E6) `לבי` → `הלב`: whose heart is not written.
+- 8.e7 (E15) `משארותינו` → `השוקת שלנו` (the binding word for *buniĝ*).
+- 13.11 (17) `מה שמראש הספינה נתתי לך` → `מראש הספינה אני נותן לך` (*marû*, no relative); 13.37 (61) `מי עמי יאכל` → `עם מי אוכל` (*-en*).
+- *bid₃* = `פי־הטבעת` in 1.115 (B92) and 2.100 (A165) too: the word fits both (ETCSL "wipes his bottom" in 2.100), and `צואה` is *še₁₀*'s.
+
+*-e-še* was checked by script: every written one has its `– כך אמר`, except where it stands only in a variant copy (5.2); a wholly restored one is now bracketed (5.x7, 13.36). In the older collections four lines have *-e-še* without `– כך אמר`: collection 1 D6 and D105, collection 2 A113 and A117 (`(אמר)`); not ours to change, left for the coordinator.
+
+**The translator's open points**
+- **5.x10 (D62–D63):** the blind reading reached the same result: Utu speaks ("you" in D62, "my true name" in D63). Still our reading, against ETCSL, and the note says so.
+- **8.e2–8.e3 *uš-bar*:** open. `חותן` follows the lemma; "weaver" is written with the same signs. The wedge is a guess, and the notes now say so.
+- ***ur mu₂-da*:** "rabid" rests on ETCSL alone; the star stays. ***SIG₇-a*:** unread; `ה…` stays everywhere.
+- **5.77:** *ne-en ĝal₂ taka₄-en* is "this I open"; the point of the joke is not recoverable from the lines.
+
+**Open after the review:** 5.43 (*a₂* "wage" or "arm"); 13.4 (who seizes whom); 8.b8 (who follows whom); 8.b33 ("I throw" or "I fall"); 5.28, 5.121 (genitive or plain comparison); 5.61.
+
+**To do by the coordinator:** `build`: the clean translation still has the old lines, so `verify` reports a mismatch until then.

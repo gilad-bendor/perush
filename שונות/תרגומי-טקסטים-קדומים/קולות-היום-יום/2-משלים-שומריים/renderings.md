@@ -65,7 +65,7 @@ The decisions behind the rows: `project.md`, "Part P4, P5, P8, P13". ★ = alway
 | *am-si*; *al-ti-ri₂-gu₇*; *anše-kur*; *su-a*; *az*; *kir₄*; *lu-lim*; *megida₂*; *dim₃-šaḫ₂* | `פיל`; `אַלְתִּירִיגוּ`; `סוס`; `חתול`; `דוב`; `צבוע`; `אייל`; `חזירה`; `דִּימְשַׁח` | the last an unidentified animal, transliterated | 5.1; 5.37; 8.b2–8.b18 |
 | *ur-bar-ra*; *ur-tur*; *nig*; *ur mu₂-da* | `זאב`; `גור`; `כלבה`; `כלב *שוטה*` | *ur*, *ur-gir₁₅* both `כלב` | 5.x2–5.125 |
 | *ĝiri₃-pax-ra₂*; *šurum*; *kaš₃* | `עצם`; `פֶּרֶשׁ` ★; `שתן` | | 5.51, 5.75, 5.84; 5.26; 5.52 |
-| *bid₃*; *gu-du*; *šir*; *ĝiš₃* | `פי־הטבעת`; `עכוז`; `אשך`; `איבר` | the plain words | 4.60–4.62, 5.84; 8.b21; 5.44 |
+| *bid₃*; *gu-du*; *šir*; *ĝiš₃* | `פי־הטבעת`; `עכוז`; `אשך`; `איבר` | the plain words; *bid₃* so in 1.115 and 2.100 too (`צואה` is *še₁₀*) | 4.60–4.62, 5.84; 8.b21; 5.44 |
 | *umun₂*; *igi-te-en*; *šabra*; *zu-a* | `בקיאות`; `מידה`; `שַׁבְּרָה`; `מַכָּר` ★ | | 5.55; 5.1; 5.28; 5.60 |
 | *šu bar*, *šu ba*; *bur₂*; *šu te* | `שחרר`; `התיר`; `לקח` | *šu te* "receive" `קיבל` (5.62) | 5.55; 5.x5; 8.b35 |
 | *zu₂ kud*; *gu₃ ra*; *dum-dam za*; *ḫul gig* | `נשך`; `צווח`; `רטן בטרוניה`; `שנא` | | 4.17, 5.120; 5.57, 8.a2; 5.93; 5.92 |
@@ -76,3 +76,5 @@ The decisions behind the rows: `project.md`, "Part P4, P5, P8, P13". ★ = alway
 | *lu₂-zuḫ-a*; *lu₂-IM*; *lu₂ gen₆-na*; *galam*; *kud-ku₅-ra₂*; *lu₂-gub-ba* | `גנב`; `פושע`; `איש נכון`; `נוכל`; `קיטע`; `לוּגוּבָּה` | | 13.3–13.54; 4.58 |
 | *buru₃* (a wall); *ḫub₂ sar*; *e₂ ur₅-ra*; *gir₅*; *a₂-ki-te* | `חתר`; `דהר`; `בית החוב`; `זר`; `אָקִיתוּ` | | 13.8, 13.10; 13.5, 13.22; 13.49–13.51; 13.57; 13.25 |
 | *niĝ₂-dara₂* | `חגורת־מתניים` | as 3.24 | 13.44 |
+| *nam-sag₉-ga*; *kiši₁₆*, *kiši₁₇*; *buniĝ* (for wine) | `הנאה`; `שיח־החוח`; `שוקת` | *buniĝ* of dough: `משארת` (1.116) | 2.123, 5.4, 5.78; 4.45, 8.b29; 8.e7 |
+| *bar udu ḫi-a-ka* | `על אודות הצאן` | one string, two proverbs | 5.46, 5.55 |
