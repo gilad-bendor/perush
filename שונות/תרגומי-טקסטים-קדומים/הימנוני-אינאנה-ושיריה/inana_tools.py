@@ -118,6 +118,10 @@ for _k in list(nw.RESERVED):
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'kislaḫ']
     if _k == r'קטרת|קטורת':   # *na-izi* (Lugalbanda; IDA 147, 196)
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'na-izi']
+    if '(בוכה|' in _k:   # `מבוכה` (*ga-ba-ra-ḫum*, INC 22) is not מ + `בוכה`
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'ga-ba-ra-ḫum']
+    if '(לקח|' in _k:   # *šu … te / tiĝ₄ / teĝ₃* = *šu … ti* (INC 171)
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'šu (tiĝ₄|teĝ₃|te)']
 
 # *(u₃-)sumun₂* "wild cow" = `פרת־הבר` (IDA 20) is not the Euphrates;
 # *bappir* "beer-bread" = `לחם־השכר` (DIB 8) is not drunkenness

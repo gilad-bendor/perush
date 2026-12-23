@@ -157,3 +157,11 @@ The proposals of `2-אידין-דגן-א/project.md` "Part 1" are binding as wri
 the offerings, the palace). Coordinator: decisions 1–8 go to the reviewer (8 = a note of DID1 11 to correct); *šag₄ … kuš₂* keeps
 the canon's `את הלב מייגע` in all three places, with the explanation "take counsel, be intimate" in the notes; *ama₅*
 `חדרי־הנשים`. Gates: *u₃-sumun₂* / *immal₂* license `פרת־הבר`, *na-izi* `קטורת`; the `שמים` trap no longer fires beside *an*.
+
+### 5.5 Part 5 – T3: INC (merged 2026-12-23)
+The proposals of `1-אנחדואנה/project.md` "Part 1" are binding as written there, for the Temple Hymns too (the litany rule, the five
+words for roads, power, night and day, the cult persons). Coordinator's decisions: ***mar-uru₅* "storm" = `סופה`, "quiver" `אשפה`** (Gudea,
+Dumuzid's Dream, Lugal-e; the Death of Ur-Namma has *a-ma-ru mar-uru₅* `המבול, הסופה`: `מבול` stays *a-ma-ru*'s – the gate was right, INC
+19 and 29 corrected); *šer₇-da* `עונש` where it is suffered on the body (INC 80, 250), `עבירה` for the deed: a split by sense; *uzug* as a
+place `*מקום־האיסור*`, *uz-ga* `אוּזְגָּה` (the laments), the adjective `טמא`; *muš₃* `מתחם` of a dwelling (INC 106, TH). Decisions 1–2, 4, 7–13 go
+to the reviewer. Gates: *ga-ba-ra-ḫum* licenses `מבוכה`, *šu te* `לקח`.
