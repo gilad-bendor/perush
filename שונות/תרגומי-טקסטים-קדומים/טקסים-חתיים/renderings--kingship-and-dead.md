@@ -108,6 +108,14 @@ word** (`לו[חשים]` is wrong). An empty lacuna is `[…]`. A lost verb with
 **Coordinator's rulings:** *kurkurima-* (DG) = **`פחד`** (`אימה` is *ḫatuga-*'s; TE 14 has the verb `פחד`; HP 1:111 `חשש` stays, by sense). RC's speaker keeps the Hebrew
 masculine as a grammatical default, said in the note at RC 16 and the intro. `נער` is not reserved here. For the lead: SR 15.9.1 *malk-* `שוזרים` → `טווים`.
 
+## K3. Merged from translator 2 (D1, D8, D10, D12, BT, JS; 2026-12-23; accepted; the formula table: `3-…/project.md`, Proposals)
+**Words for DG, NG, OA, QV:** *wešk-* `ייליל`; *paršiya-* of bread `פרס`; {LÚ}SAGI.A `הַמַּשְׁקֶה`; {LÚ}ALAM.ZU₉ `השחקנים`; GIŠ {D}INANNA(.GAL) `נבל (גדול)`; {GIŠ}AL `מכוש`,
+{GIŠ}MAR `מעדר`; PÚ `מעיין`; {GIŠ}ŠEN `צינור`; {NA₄}*paššila-* `חלוק־אבן`; {GIŠ}INBI `תנובה`; NINDA.GÚG `עוגה`; ŠĀTI `סאה`; {GIŠ}ÉRIN ZI.BA.NA `מאזניים`; *šeli-* `ערמה`;
+*panku-* `קהל` (*pangawaš* EME `לשון הקהל`: DG's translator checks it against `לשון הרבים`); *lila-* `פייס`, *mugai-* `הפציר`; *laḫuwa-* `שפך`, *lelḫundai-* `יצק`; *zinna-* `סיים`; *šummanza-*
+`חבל`; *kurakki-* `עמוד`; MUŠEN ḪURRI `ציפור־חורים`; ALAM the statue of a person or god `פסל`, a drawn figure `תואר`; {D}*Āra* `אָרָה` ★ (not K1's `אָרַה`); GUNNI `הָאָח`; *arḫa duwarna-*
+`שבר כליל`; *arḫa warnu-* `שרף כליל`; *kattan ēpp-* `החזיק תחתיו`; X *ekuzi* `את X הוא שותה`. **`שָׂם` / `שָׂמִים` "put" is always vocalized** ("there", "heaven").
+**Corrections of K1 and the brief:** the editor's word for *šalliš waštaiš* is "calamity"; no threshing-floor is burned (the plough, the hoe and spade, the vine).
+
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
@@ -193,6 +201,7 @@ masculine as a grammatical default, said in the note at RC 16 and the intro. `נ
 |---|---|---|
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אלה\|האלה)(?![֑-ׇא-ת])` | `dingir ge6\|dingir ge₆\|dingir-l[iaue]m` | the goddess `הָאֵלָה` ("these": write `הללו`) |
 | `(?<![֑-ׇא-ת])[ובלמכש]?(?:האח)(?![֑-ׇא-ת])` | `gunni\|ḫa[aš]š[iaā]` | the hearth `הָאָח` ("the brother") |
+| `(?<![֑-ׇא-ת])[ובלמכש]?(?:שם\|שמים)(?![֑-ׇא-ת])` | `\bd[aā]i\b\|tianzi\|tiyanzi\|\btēḫḫi\|da-a-i\b\|ti-an-zi` | *dai-* "put" `שָׂם` / `שָׂמִים` ("there", "heaven") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:כס)(?![֑-ׇא-ת])` | `dag\|ḫalmaš` | the Throne `הַכֵּס` |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אט)(?![֑-ׇא-ת])` | `gidim` | the ghost `אִט` ("slowly") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אנא)(?![֑-ׇא-ת])` | `tuwattu` | `אָנָּא` |
