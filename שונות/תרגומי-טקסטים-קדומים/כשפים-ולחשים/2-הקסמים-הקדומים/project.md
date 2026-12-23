@@ -44,6 +44,7 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 ## Progress
 - 2026-12-23: sources, selection, tool, renderings §12, brief, skeletons.
 - 2026-12-23: Part 1 (BR, BB, LM) drafted: 19 texts, 402 lines.
+- 2026-12-23: Part 2 (EE, DG, SC, SN) drafted: 24 texts, 368 lines.
 
 ## Decisions
 
@@ -58,6 +59,18 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 - *redû* = `רדף` (LM2.7, Gtn) / `מלוות` (LM6.2): a split by sense. A Gtn is shown by doubling (`מונה ומונה`, `רודפת ורודפת`).
 - Names are vocalized at their first occurrence **in each text**, not only in the file: the texts are short and read one by one.
 - `{שומרית: …}` marks what stands only in Sumerian (BR8). Wholly restored Sumerian lines are translated inside `[ ]`; a line lost in both languages is `[…]`.
+
+### Part 2 (EE, DG, SC, SN), 2026-12-23
+- **Order:** the Hebrew of each key was saved before its English was opened. SC3, SC4 and SN3 have no English: guesses carry an asterisk, and the notes say "ours".
+- **EE1's list is verb-final:** five members, each closed by *tāḫuz* `אחזה`; the first *tāḫuz* (EE1.8) stands before the list (SEAL: superfluous). EE1 has both verbs, so *ṣabātu* is `תפס` there (EE1.24).
+- **BB1.19–20 corrected (Part 1):** BB1 also has *aḫāzu* (14), so *ṣabātu* is `תפס`: `"יתפוס אותו / אשר תפס צבייה,` (was `יאחז`, `אחז`).
+- **The dog formula** (renderings §12.3, fixed at DG1.4–5): `בפיו נושא הוא את זרעו; / מקום אשר נשך – את בנו עזב.` Variants shown: `גור בנה` (DG1.5), `בשיניו` (DG4.4), `בכל מקום אשר נשך – את בנו / הוא עוזב` (DG4.5–6, *ēma*, present).
+- *nīlu* `זרע`: SEAL's glossary and English have "semen"; its line lemma has "wetness".
+- *kikiṭṭaša* = `הטקס שלו`: "its" is the spell's (feminine in Akkadian, masculine in Hebrew).
+- *sūqu* `שוק` (EE2.18: the maid sweeps the eye out `אל השוק`), *sulû* `רחוב`, *kīdu* `החוץ`.
+- *šuppatu* "rushes" = `אגמון` (`סוף`, `גומא` kept out of the line: Exod 2). *esittu* `עֱלִי` and `פִּיּוֹתָיו` are vocalized (unvocalized "upon me"; "fairies").
+- SC1.7–10: the scorpion is constant while the (unnamed, plural) waters come: SEAL's division, supported by the plural verbs; `(המים)` is marked as an addition.
+- *târu* D *ana* "turn into" = `הפך ל־` (SC2.20), elsewhere `השיב`: a split by sense.
 
 ## Proposals
 
@@ -95,6 +108,37 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 **SEAL's slips:** lemmas: BR5.6 *apu* for *appu*; BR5.13 *arḫu* for *Araḫtu*; BR5.16 *šapāru* for *šappāru*; BR2.15 *arītu* (its own glossary: *aruḫtu* "quick"); BB1.24 *šinnatu* for *šittu*; LM1.7–8, 14 *ṣēru* for *ṣerru*; LM1.14 *pūtu* for *petû*; LM1.18
 *damqu* for *daqqu*; LM4.5 *sassu* for *sassatu*; LM5.12 *šaqû* "be high" for "give to drink"; glossaries: *šerru* "child" as *ṣerrum* "snake" (BR2, BR4, LM6). English: BB3.9 "beer" for *karānu* "wine"; LM6.15–16 left out; BR1–3 "substance" for *eṣemtu* "bone", "homunculus" for *lillidu*.
 
+### Part 2 (EE, DG, SC, SN)
+**Fixed strings (byte for byte):**
+| Source | Hebrew |
+|---|---|
+| *kinūnam puḫḫuram usappiḫ* (EE1–3) | `את הכירה הכנוסה הפיצה` (EE3.10' *puzzuram* `*הנסתרת*`) |
+| *bītam šagīmam tīlišam iškun* | `את הבית ההומה לתל שׂמה` |
+| *alpam … ištebir nīršu* | `שברה את עולו` |
+| *išaqqiam mê pišrim* | `היא משקה מי *השפיר*` (= LM4, LM5) |
+| *il(i) bītim* | `אֵל הבית` |
+| *X ina pīšu naši nīlšu; ašar iššuku mārašu īzib* | `בפיו נושא הוא את זרעו; מקום אשר נשך – את בנו עזב.` |
+| *kalbum limūt-ma awīlum libluṭ-ma*; *awīlum libluṭ* (no *-ma*) | `הכלב ימות, והאדם יחיה!`; `האדם יחיה!` |
+| *ana muḫḫi / muḫḫi / ina muḫḫi X* | `על פני X` |
+| *teleqqē-ma … tapaššaš-ma, inêš*; *baliṭ* | `תיקח … תמשח, והוא יחלים.`; `חי הוא` |
+| *šiptam tanaddī-ma* | `קסם תשליך` |
+| *tari zibbassu*; *uqaʾʾa eṭlam ša ilšu lā ittīšu* | `מורם זנבו`; `מקווה הוא לעלם אשר אֵלוֹ אינו איתו` |
+| *zuqiqīpum izqut* | `עקרב עקץ` |
+| *šipat īnim / kalbim / zuqiqīpim* | `קסם של העין / הכלב / העקרב` |
+| *ina šubtim irabbiṣ ṣerrum, ina šuppātim irabbiṣ bašmum* | `במשכן רובץ הנחש, באגמון רובץ הפתן` |
+
+**Words:** *bīru* בחינה; *abku* הפוך; *urû* אורווה; *mašqû* משקה; *supû* תחינה; *ṣuḫru* טף; *naʾīlu* נחל; *ṣerretu* רסן; *buginnu* שוקת; *marāru* D המריר; *lāsimu* רץ; *pasāsu* מחק; *ešertu* מקדש; *amtu* אָמָה; *šuškallu* שבכה; *saḫāpu* חיפה;
+*ḫuḫāru* מצודה, *saḫāšu* צד; *ṣāltu* ריב; *qû* קב; *šipassu* חותמת; *lētu* לחי; *ṭikmēnu* אפר; *ṭabtu* מלח; *ḫullu* `*קולר*`; *tarāṣu* מתח; *šuparruru* פרשׂ; *atḫû* אחים; *magāru* Gt הסכים; *kusītu* גלימה; *ṭarādu* הבריח; *bēlu* "owner" בעל.
+*lānu* גזרה; *paglu* עבה; *kabbartu* `*קרסול*`; *irtu* חזה; *lasāmu* ריצה; *ḫamāṭu* II זריז; *gašru* עז; *šeḫṭu* זינוק; *šinnu* שן; *zâbu* זב; *nagbu* מעמקים; *bubūtu* רעב; *mīrānu* גור; *ṣibittu* מאסר; *nêšu* החלים; *ḫimētu* חמאה; *pūru* קערה;
+*qadūtu* משקע; *sīḫu* לענה; *kupsu* גפת; *ḫašālu* כתש; *napû* ניפה; *rabāku* הרתיח; *ruqqu* קלחת; *ṣamādu* חבש; *asurrû* תחתית הקיר (Maqlû `ביב`: by sense); *aštammu* בית מרזח; *sêru* מרח; *naṭû* היכה.
+*reḫû* `עיבר`; *kirbānu* "clod" רגב; *kibru* גדה; *kirû* גן; *kayyānu* קבוע; *namāšu* זז; *ṭīdu* טיט; *edēdu* חד; *urīṣu* תיש; *šagāmu* שאג; *tarû* הרים; *ḫallu* ירך; *awû* שח, *dabābu* דיבר; *kasû* `*חרדל*`; *quʾʾû* קיווה; *nalbanu* `מַלְבֵּן`; *kiškirru* קרש;
+*šapru* `השלוח`, *mār šipri* and *našparu* שליח; *maḫṣu* מחוץ; *līšu* בצק; *šaḫātu* בית־שחי; *annanna* פלוני; *malāku* Gt נמלך; *mākaltu* קערה; *simmu* פצע; *baltu* שיח דוקרני; *bāṣu* חול; *šatāḫu* מוארך; *sumkīnu* רקב; *qištu* יער; *bukānu* בוכנה; *pašālu* זחל;
+*ebīḫu* חבל; *ekēpu* נצמד; *letû* בקע; *matnu* מיתר; *allānu* אלון; *buṭumtu* `בָּטְנָה`; *darāsu* דרס; *kamû* לכד.
+**Names:** `אֲנָתוּ` (*A-na-tám*; SEAL "Anat"), `לַחְמוּ`, `דּוּרוּ`, `שָׁלָה` (*Ša-la*), `כּוּדִימְשׁוּ`, `פָּרַחְשׁוּ`, `סִיפִּירוּ`, `הדִלְמוּנִי`, `בּוּלּוּחוּ`, `אֶנְסִיגַלְאַבְּזוּ`, `לוּגַל־מָרַד`, `כּוּסוּ`, `אִינְדַּגְרָה`, `מֶרְסוּ`, `צוּפָּן`; the snakes `פַּרְכּוּלָּה`, `פַּרַכּוּלָּה`, `שַׁמַּנוּ`, `שׁוּבָּדוּ`.
+**Gate bugs (3 lines):** DG3.13 `tu.en.ni.nu.ri` and SC3.29 `te-ni-in-nu-ri`: the `קסם` gate needs both spellings as licences. SC6.ii3 `השלוח`: the `לוח` gate reads `הש` as prefixes: exempt the word.
+**SEAL's slips (lemma against form or its own English):** EE1.17 *yâti* for *attī*; EE2.3 *ṣertu* for *ṣerretu*; EE4.7 *kappu* "palm" in the glossary, "wing" at the line; DG3.6 *ezēbu* for *zâbu*; SC3.3 *tārītu* for *tarû*; SN3.7, 18 *ṣerru* "socket" for "snake"; SC2.18 "pinched" for *epēšu*.
+**Open:** EE1.2–4; EE1.24 (whom?); EE4.1–4; DG6.2–4 (plant or dog addressed); SC3.8–10, 22–28; SC4.1–3, 10; SC9.14–15; SN3.1–6, 10–13, 19–20.
+
 ## Key findings
 
 ### Part 1 (BR, BB, LM)
@@ -108,6 +152,16 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 7. **The Bible (shared motifs):** bone, flesh, sinews (Job 10:11; Eccl 11:5) and the bone seen in secret (Ps 139:15); a path in the sea (Isa 43:16); infants who saw no light (Job 3:16); sea, womb, doors and bolt together (Job 38:8, 10).
 8. "Look … if a son … if a daughter" at the birth (BR8.36–37 ↔ Exod 1:16); "whom shall I send" (Isa 6:8); months of pregnancy counted (LM2.5 ↔ Job 39:2); `נפץ` of small children, the same verb (LM4.14 ↔ Ps 137:9).
 9. The daughter of Anu smashed from heaven to the ground for her thought and counsel (LM3.8–15 ↔ Isa 14:12); `שליה` = *šalītu* (BB4.15 ↔ Deut 28:57).
+
+### Part 2 (EE, DG, SC, SN)
+1. **The evil eye has no human owner in three of four spells:** she walks, sees and breaks by herself; only EE4.20 sends her "back to her owner". She is dressed like Lamaštu: the same victims at the same places, the same *mê pišrim*.
+2. **The house is its hearth and its noise:** the eye scatters the gathered brazier and makes "the noisy house" a mound; when the chapel is struck, "the god of the house went out" (EE3.13'). The maid sweeps her out with the dust (EE2.16–18).
+3. **The dog's bite is a begetting:** his spittle is semen, the wound bears a puppy; so the cure is a ban on birth ("let the bite not build puppies", DG5.7) with *banû*, the verb of the bone in the womb (BR1.2).
+4. **The maker confronts what he made:** "in my heart I built you, of the clay of my hands I made you: who turned you into a plant of death?" (SC2.16–20): no answer is given.
+5. **Gods are stung too** (Sîn's little finger, SC4; a god's hand, SC5), and a cure can travel: the messenger drinks for the absent patient (SC6.20–26).
+6. **"His god is not with him"** is what the lurking scorpion waits for (SC4.13–14; SC9.15–16), as Lamaštu does (LM3.18).
+7. **The Bible:** `נחש אשר אין לו קסם` (SN1.13) ↔ Jer 8:17 `אֲשֶׁר אֵין לָהֶם לָחַשׁ`, the same phrase; `שׂם לתל` (EE1.7–8 ↔ Josh 8:28) [cognate]; `קיווה` of a lurker (SC4.13 ↔ Ps 119:95) [cognate]; the lifted eyes (EE4.9 ↔ Gen 13:14) [cognate].
+8. Playing with the dangerous creature (SC3.7 ↔ Job 40:29; Isa 11:8); the snake's crawling as a god's gift, not a curse (SN2.7 ↔ Gen 3:14) [divergence]; the Ulāya (SN2.2 ↔ Dan 8:2).
 
 ## Review
 

@@ -614,3 +614,4 @@ in **הקבלה**. **Traps:** `דָּמוּ`, `גּוּלָה`, `שַׁכַּן`
 - **Part 1 (BR, BB, LM), 2026-12-23.** The "Proposals" of `2-הקסמים-הקדומים/project.md` (Part 1: fixed strings, words, names) are **accepted as written and bind**. They revise §12.2–§12.3: *ayabba* `אַיַּבָּה` ★; *kīma dādim* `כאהוב`;
   *sarāqu* of tears `זילף`; *kapāru* "wipe" `קינח`; the double stem of a Gtn shown by doubling. Decided: ***ašar* + clause = `מקום אשר`**, so the dog formula is `מקום אשר נשך – את בנו עזב`; *anzanuzû* transcribed (`תהום` only in the apparatus); names
   vocalized at their first occurrence **in each text**.
+- **Part 2 (EE, DG, SC, SN), 2026-12-23.** The "Proposals" of `project.md` (Part 2) are **accepted as written and bind**. Decided: *šuppatu* "rushes" `אגמון` (`סוף`, `גומא` are Exod 2's: the apparatus); *ṣabātu* = `תפס` in a text that also has *aḫāzu* (BB1.19–20 changed).
