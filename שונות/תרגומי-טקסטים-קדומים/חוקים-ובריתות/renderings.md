@@ -246,7 +246,7 @@ Each Sumerian legal formula takes the Hebrew of its standard Akkadian equivalent
 
 ## 7. The Hittite texts: the Laws (project 8) and the Instructions for Temple Personnel (project 9) (fixed 2026-10-24 by the Round 4 run 6 coordinator, before drafting)
 **Binding for every Hittite text of the folder** (`tools/hittite_tools.py` keys HL1, HL2, HLPT, IN) and, for the tables
-§H2–§H9, for the Hittite rituals too (`../טקסי-שילוח-וטיהור/`): the tool reads the H-tables of both corpus files. The
+§H2–§H9, for the Hittite rituals too (`../טקסים-חתיים/`): the tool reads the H-tables of both corpus files. The
 translator brief is `translator-brief--hittite.md` (grammar mapping, ★ rules). **The cuneiform law collections' binding
 rules (§5–§6) hold for the Hittite Laws:** one particle for one particle (*takku* = `אִם`), the class terms visible, the
 small words where the laws differ from the Torah kept as the Hittite has them. Hittite is not Semitic: its contacts with
@@ -506,7 +506,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `tamalki` | `תַּמַלְקִי` | | |
 | `arzaw\|arzauw\|ar-za-u-wa` | `אַרְזַוָה` | | Arzawa (western Anatolia). |
 | `\{d\}utu-š[iī]\b\|\{d\}utu-š[iī]=` | `שִׁמְשִׁי` | ★ | "My Sun" = His Majesty, the king's title; a note. |
-| `(?<!taknaš )(?<!taknāš )(?<!takna-aš )(?<!ták-na-aš )\{d\}utu(?!-š[iī])` | `אֵל הַשֶּׁמֶשׁ` \| `אֵלַת־הַשֶּׁמֶשׁ` | | The Sun-god (Ištanu); never `שֶׁמֶשׁ` alone. The alternative `אֵלַת־הַשֶּׁמֶשׁ` for a Sun-goddess (Arinna's, in the prayers; 2026-12-21, Round 10 run 4). |
+| `(?<!taknaš )(?<!taknāš )(?<!takna-aš )(?<!ták-na-aš )\{d\}utu(?!-?š[iī])` | `אֵל הַשֶּׁמֶשׁ` \| `אֵלַת־הַשֶּׁמֶשׁ` | | The Sun-god (Ištanu); never `שֶׁמֶשׁ` alone. The alternative `אֵלַת־הַשֶּׁמֶשׁ` for a Sun-goddess (Arinna's, in the prayers; 2026-12-21, Round 10 run 4). |
 | `(?<!-)\{d\}(?:im\|10\|u\|iškur)\b` | `אֵל הַסְּעָרָה` | | The Storm-god (Tarḫunna), as the fifth-day dossier. |
 | `\{d\}(?:lamma\|kal)\b` | `אֵל הַמָּגֵן` | | The protective god (Kurunta, Innara). |
 | `labarn\|la-ba-ar-n` | `לַבַּרְנָה` | | Labarna, the royal title (as a name; IN 11.13). |
@@ -545,7 +545,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:יקרב\|תקרב\|תקרבו\|לקרב\|קרבו\|יקרבו)(?![א-ת])` | NEVER | Lev 18:6, 14, 19; 20:16 (the Torah's verb of the sexual approach); HL 187–200a *tiya-* "step up to (the king)": not this verb |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:בכור\|בכורים\|ביכורים\|בכורה\|הבכורים\|ראשית)(?![א-ת])` | NEVER | Exod 23:19, Lev 23:10–14 (IN *ḫuelpi* = `הַטָּרִי`; IN, 2026-10-26) |
 | `(?<![א-ת])ו?(?:כש)?[בלהמכ]?(?:תושב\|תושבים\|גר\|גרים\|הגר)(?![א-ת])` | NEVER | Lev 22:10, 18 (*UBĀRU* = `אורח`, *araḫzena-* = `חיצוני`); the bare `ש` prefix dropped 2026-10-30 (Round 5 run 2): it read `שגר` "sent" as ש־גר |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נדר\|נדרים\|נדרו\|ידור\|נדרת)(?![א-ת])` | NEVER | Deut 23:22–24 (no Hittite vow word in IN) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נדר\|נדרים\|נדרו\|ידור\|נדרת\|נדרה\|נדרתי)(?![א-ת])` | `ik-ru\|ikrub\|mald\|malt\|ma-al-[dt]` | Deut 23:22–24 (no Hittite vow word in IN); licensed 2026-12-23 (Round 11 run 4) by the real vow words, Akk. *IKRUB* and *mald-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מזבח\|מזבחות)(?![א-ת])` | NEVER | no altar in IN (GUNNI = `אח`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מעשר\|מעשרות\|תרומה\|תרומות)(?![א-ת])` | NEVER | Num 18:21–28, Mal 3:8 |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:יקבע\|קבעתם\|קבענוך\|הקבע)(?![א-ת])` | NEVER | Mal 3:8 |
@@ -557,19 +557,19 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 |---|---|---|
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תועבה\|תועבות)(?![א-ת])` | `ḫurkel\|ḫurk[ei]l\b\|ḫurkil` | `תועבה` only for *ḫurkel* (`ḫurkil` added by Sub4: AM2 11 *ḫurkilaza*) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כשפים\|מכשף\|מכשפה\|כישוף\|כשף)(?![א-ת])` | `alwanz\|uḫ7` | `כשפים` only for *alwanzatar* |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טהר\|טיהר\|יטהר\|יטהרו\|טהור\|טהורה\|טהורים\|טהרה\|לטהר\|מטהר\|מטהרים\|טוהר)(?![א-ת])` | `parku\|parkun\|parkue\|par-ku\|parkw` | `טהר` only for *parkui-* / *parkunu-* (*parkwi* added 2026-12-21, the prayers) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טהר\|טיהר\|יטהר\|יטהרו\|טהור\|טהורה\|טהורים\|טהרה\|לטהר\|מטהר\|מטהרים\|טוהר)(?![א-ת])` | `parku\|parkun\|parkue\|par-ku\|parkw\|pár-ku\|še-?ḫ[ei]-?[il]?l?` | `טהר` only for *parkui-* / *parkunu-* (*parkwi* added 2026-12-21, the prayers) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טמא\|טמאה\|טומאה\|נטמא\|יטמא\|ייטמא\|טמאים\|יטמאו)(?![א-ת])` | `papr` | `טמא` only for *papr-* |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:קדוש\|קדושה\|קדושים\|קודש\|קדש\|הקדיש\|קדשים\|קודשים)(?![א-ת])` | `šuppi\|šuppa(?!ti\|la)\|šuppešš\|šuppiy\|šuppay` | `קדש` only for *šuppi-* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:קדוש\|קדושה\|קדושים\|קודש\|קדש\|הקדיש\|קדשים\|קודשים)(?![א-ת])` | `šuppi\|šuppa(?!ti\|la)\|šuppeš\|šuppiy\|šuppay` | `קדש` only for *šuppi-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שלח\|שילח\|ישלח\|ישלחו\|שולח\|שלחו\|שלחה\|משלח\|משלחים\|שלחנו\|אשלח)(?![א-ת])` | `(?<!\w)tarn` | `שִׁלַּח` only for *tarna-* "let go, release" (Lev 14:7, 16:10, 21–22) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נשא\|ישא\|יישא\|תישא\|נושא\|נושאת\|נשאו\|ישאו\|יישאו\|נשאה\|אשא)(?![א-ת])` | `hinschaff\|wegschaff\|forttrag\|\bpedai\b\|\bpēdai\b\|pedanzi\|pēdanzi\|pedaḫḫi\|pedaš\b\|\bp[eē]d[aā]u\b` | `נשא` only for *peda-* "carry (off)" (Lev 16:22) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נשא\|ישא\|יישא\|תישא\|נושא\|נושאת\|נשאו\|ישאו\|יישאו\|נשאה\|אשא)(?![א-ת])` | `hinschaff\|wegschaff\|forttrag\|\bpedai\b\|\bpēdai\b\|pedanzi\|pēdanzi\|pedaḫḫi\|pedaš\b\|\bp[eē]d[aā]u\b\|\bped[aā]tt\|\bp[eē]t(?:a\|ā\|um)\|\bpitaḫ\|\bpid[aā]i\b` | `נשא` only for *peda-* "carry (off)" (Lev 16:22) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:צפור\|ציפור\|צפורים\|ציפורים\|צפרים)(?![א-ת])` | `mušen` | `צפור` only for *MUŠEN* (never `עוף`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ארז\|ארזים)(?![א-ת])` | `\berin\b\|\beren\b\|giš\.erin` | `ארז` only for *GIŠ.ERIN* (Lev 14:4) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שמר\|ישמור\|ישמרו\|שומר\|שומרים\|שמרו\|משמרת\|משמרות\|משמר\|לשמור\|ושמרו)(?![א-ת])` | `paḫš\|paḫḫaš\|paḫḫš\|pa-aḫ-ḫa-aš\|pa-aḫ-ša\|ḫaliy\|ḫali-\|ḫa-a-li\b\|ḫa-li-ia\|\bḫali\b\|en\.nun\|ḫaliyatall\|ḫāli\|en\.nu\.un` | `שמר` only for *paḫš-* / *ḫaliya-* / *EN.NUN* (Num 18; LH reserves it) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ירא\|יראים\|יראה\|יראות\|ייראו\|תיראו\|יראת)(?![א-ת])` | `naḫḫ\|naḫš\|na-aḫ-ḫ\|na-aḫ-š\|(?<![\w=])auš\|(?<![\w=])a-ú-uš\|(?<![\w=])a-uš-\|(?<![\w=])uš(?:k\|ten\|tin)` | `ירא` only for *naḫḫ-* (= Akk. *palāḫu*); Lev 19:30 (IN F12) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נסך\|נסכים\|ניסך\|ינסך\|נוסך\|נסכו)(?![א-ת])` | `išpant\|išpand\|šipant\|šipand\|iš-pa-an\|ši-pa-an` | `נסך` only for *(i)špant-* "libate" and its vessel |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נסך\|נסכים\|ניסך\|ינסך\|נוסך\|נסכו)(?![א-ת])` | `išpant\|išpand\|šipant\|šipand\|iš-pa-an\|ši-pa-an\|ši-ip-pa-an\|šippan\|šipanz\|\bbal\b` | `נסך` only for *(i)špant-* "libate" and its vessel |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כהן\|כוהן\|כהנים\|כוהנים\|כהונה)(?![א-ת])` | `sanga\|šankunn` | `כהן` only for *LÚ SANGA* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:הקריב\|יקריב\|מקריב\|הקריבו\|מקריבים\|קרבן\|קורבן\|קרבנות)(?![א-ת])` | `šipant\|šipand\|siskur\|sískur\|šipanz\|šippan\|šippaz\|\bbal\b` | `הקריב` only for *šipant-* (SISKUR = `טקס`) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שחט\|ישחט\|שוחט\|שחטו\|ישחטו\|שוחטים)(?![א-ת])` | `ḫukk\|ḫuek\|ḫuk-\|ḫukant\|ḫuekzi` | `שחט` only for *ḫuek-* "slaughter" |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שחט\|ישחט\|שוחט\|שחטו\|ישחטו\|שוחטים)(?![א-ת])` | `ḫukk\|ḫuek\|ḫuk-\|ḫukan[tz]\|ḫuekzi` | `שחט` only for *ḫuek-* "slaughter" |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מגפה\|מגפות)(?![א-ת])` | `úš\|ḫenkan\|ḫink\|ḫin` | `מגפה` only for *ÚŠ* (*ḫenkan*) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:עכבר\|עכברים)(?![א-ת])` | `péš` | `עכבר` only for *PÉŠ* (1 Sam 6:4) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תיש\|תישים)(?![א-ת])` | `máš\.gal\|máš\.šir` | `תיש` only for *MÁŠ.GAL* (and AM 232 *MÁŠ.ŠIR*, Sub4) |
@@ -579,18 +579,18 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:זקנים\|זקני\|זקן)(?![א-ת])` | `šu\.gi\|greis\|mekkešš` | `זקנים` only for *LÚ.MEŠ ŠU.GI* (Deut 21:3) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שכב\|ישכב\|ישכבו\|שוכב\|שוכבים\|שוכבת\|שוכבות\|שכבה\|תשכב\|שכבו\|לשכב)(?![א-ת])` | `\bšeš-(?!š)\|\bšeš(?:k\|zi\|ten\|ta\b\|un\b)\|\bše-eš-(?!š)\|šašt\|(?<![\w=])šaš\b\|šašzi\|šešzi\|šeški\|šiš=?k\|šešk\|(?<!ù ")(?<!šeš ")(?<!šeš-šu ")schlafen\|šēš` | `שכב` only for *šeš-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:לפנים)(?![א-ת])` | `karū\|karu\b\|karupat` | `לפנים` only for *karū* (F2) |
-| `(?<![א-ת])(?!ו?למחצה(?![א-ת]))ו?(?:ש\|כש)?[בלהמכ]?(?:מחץ\|ימחץ\|ימחצו\|מחצו\|מוחץ\|מחצה\|ימחצנו)(?![א-ת])` | `walḫ\|walaḫ\|walḫ=\|gul-aḫ\|gulaḫ` | `מחץ` only for *walḫ-* (`למחצה` "half" exempted 2026-11-14, Round 8 run 5) |
+| `(?<![א-ת])(?!ו?למחצה(?![א-ת]))ו?(?:ש\|כש)?[בלהמכ]?(?:מחץ\|ימחץ\|ימחצו\|מחצו\|מוחץ\|מחצה\|ימחצנו)(?![א-ת])` | `walḫ\|walaḫ\|walḫ=\|gul-aḫ\|gulaḫ\|\bgul-(?:u\|an)` | `מחץ` only for *walḫ-* (`למחצה` "half" exempted 2026-11-14, Round 8 run 5) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:פיצה\|יפצה\|יפצו\|פיצוי\|פיצויים\|פצה)(?![א-ת])` | `šarnink\|šarnikz\|šar=nink` | `פיצה` only for *šarnink-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:בן חורין\|בת חורין\|בני חורין\|בנות חורין)(?![א-ת])` | `ellu\|elletu\|el-lum\|el-li\|el-le\|araw\|arauw\|\bfrei\b` | `בן חורין` only for *ELLUM* / *arawanni-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:חטא\|חוטא\|חוטאת\|יחטא\|חטאו\|חטאת)(?![א-ת])` | `wašt\|wašt=\|ušt[uú]l\|freveln\|sünde\|wašd\|ušd[uú]l\|wa-aš-du` | `חטא` only for *wašta-* / *waštul* |
 | `(?<![א-ת])(?!ו?העבירה(?![א-ת]))ו?(?:ש\|כש)?[בלהמכ]?(?:עברה\|עבירה\|עברות)(?![א-ת])` | `ḫar[aā]t\|ḫaratar` | `עברה` only for *ḫaratar* (*ḫarātar* with ā: 2026-12-22) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שבועה\|שבועות\|נשבע\|ישבע\|יישבע\|נשבעו)(?![א-ת])` | `ling[aā]\|linki\|link\|nīš\|\bniš\b\|ni-iš\|ni-eš\|mam[iī]t\|\beid\b` | `שבועה` only for *lingai-* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שבועה\|שבועות\|נשבע\|ישבע\|יישבע\|נשבעו)(?![א-ת])` | `ling[aā]\|linki\|link\|nīš\|\bniš\b\|ni-iš\|ni-eš\|mam[iī]t\|\beid\b\|nam\.érin\|ḫaš+i[gk]` | `שבועה` only for *lingai-* |
 
 ### H5. Formulas (machine-read; both corpora)
 | F | Composite (regex, flat) | Hebrew (regex on the unvocalized line without punctuation) | Note |
 |---|---|---|---|
 | F1 | `^(?:\[?\s*)?takku` | `(?:^\| )ו?אם(?: \|$)` | *takku* = `אִם` (a clause opening with *takku*) |
-| F2 | `\bkarū\b\|\bkaru(?:pat)?\b` | `לפנים` | the former tariff |
+| F2 | `\bkarū\b\|\bkaru(?:pat)?\b` | `לפנים` | the former tariff; elsewhere *karū* is also "already" `כבר` [keys: HL1 HL2 HLPT IN] |
 | F3 | `\bkinun=a\b\|\bkinuna\b` | `ועתה` | "but now" |
 | F4 | `parna=šš[eē]=a šuw\|parnašš?[eēi][iy]?a šuw` | `ואל ביתו יביט` | "and he looks to his house" |
 | F5 | `^n=aš aki$\|^naš aki$` | `וימות` | "and he dies" (the case's second clause) |
@@ -675,3 +675,8 @@ The F1, F2, F4, F5, F7, F9 alternatives and F11 were added for that 2026-10-25 (
 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`) – recorded: LH 1633′ *sikiltu* `סגולה` is the Ugaritic letters' *sglt* `סְגוּלָּה` (2.39:7, 12) – one word, consistent; nothing changed in this corpus.
 
 **2026-12-22 harmonization (after Round 10):** Sum. *{na₄}esi* `אבן־הָבְנִים` (was `דִּיּוֹרִיט`; Gudea, Lugal-e): the Laws of Ur-Namma 9; Akk. *asakku* `אַסַּכּוּ` (was `אָסַכּוּ`): the Laws of Hammurabi 3606'.
+
+## 8. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- Sum. *nesaĝ* `ביכורים` (was `ראשית`; `בכור`, Deut 21:17, is another word): the Laws of Ur-Namma 155. Confirmed: *dam tuku* `נשא אשה` (now the hymns and myths too).
+- Hitt. *karš-* of a tree or a vine `כרת` (was `חתך`; the rites, the Hittite Gilgameš, Silver): HL2 104.1, 113.1; of a field or an animal it stays `חתך`.

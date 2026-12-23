@@ -7,7 +7,7 @@ Hittite text** (keys HL1, HL2, HLPT, IN, AS, UH, PU, AM, AM2 of `tools/hittite_t
 ## 0. Read first
 1. `translation-guidelines.md` (all of it; §1 both purposes, §5.2 the ★ rules, §6, §7.2 the entry format);
 2. `חוקים-ובריתות/renderings.md` **§5–§7 and §H2–§H9** (the law terms, the Hittite tables); for the rituals also
-   `טקסי-שילוח-וטיהור/renderings.md` (§R1, §H2);
+   `טקסים-חתיים/renderings.md` (§R1, §H2);
 3. your project's `project.md` (scope, base, labels, open decisions, the Proposals section you will fill);
 4. this brief.
 The existing corpora's renderings are binding for shared names, formulas and terms (search before fixing a word, ★ below).

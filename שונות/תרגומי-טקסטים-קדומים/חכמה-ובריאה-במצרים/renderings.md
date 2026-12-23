@@ -970,7 +970,7 @@ the dead; "they see a lifetime as an hour", Ps 90:4; a man's deeds heaped beside
 5. **Gate fixed:** the "better X than Y" formula (§6.3) is Amenemope's saying: no longer checked in the Book of the Dead
    keys (it misfired on ꜣḫ "akh" + r "to" ten times in NU1–NU9; the `[סטייה מן הנוסחה]` notes written stay).
 6. **For the lead / the review:** 102.4 / NU4 124.4 / NU7 189.3 – one formula line (`nn ḫmi̯ jm=f`) with three renderings
-   (`לא אזון ממנה` / `לא אֵהָרֵס בה` / `אין מישוש בה`); splits by sense ḫsr, sṯꜣ, dnj; dndn `זעם` / NU5's `השוחט`.
+   (`לא אזון ממנה` / `לא אֵהָרֵס בה` / `אין מישוש בה`); splits by sense ḫsr, sṯꜣ, dnj; dndn `זעם` [2026-12-23: `זעף`, §16.7.15] / NU5's `השוחט` (another lemma).
 #### 12.6.10 NU10 (BD 136A2, 136B, 149, 150) and CH (BD 175), translator 10, merged 2026-11-07 (project.md, "NU10 … and CH")
 1. **BD 149's mound frame** (×14, and BD 150's captions): `התל ה־N – ירוק.`; `האל אשר בו: X`; `הוֹ התל הזה של X`; jꜣ.t `תל`
    (BD 77's jꜣ.t `מוט` / MT's `נֵס` are other senses); qnj.t (the paint) `צהוב` / HC's `זרניך` (the substance): by sense.
@@ -1292,7 +1292,7 @@ this section adds what the Instructions need. A brief says "look for", never "tr
 | Ḫnsw-ḥtp | `חוֹנְסוּ־חֹתֶפּ` | Any's son |
 | Nfr.tj | `נֶפֶרְתִּי` | |
 | Jmnj | `אָמֵנִי` | Neferti's coming king (= Amenemhat I) |
-| Bꜣst.t | `בַּסְטֶת` | |
+| Bꜣst.t | `בָּאסְטֶת` | [2026-12-23, §16.7.15: NU1's spelling; was `בַּסְטֶת`] |
 | Ḫꜥ-ḫpr-Rꜥ-snb | `חַע־חֶפֶּר־רַא־סֶנֶבּ` | `רַא` per §3 (an unvocalized `רע` would trip the Re trap); Snj `סֶנִי` (his other name) |
 | Jwnw | `אוֹן` ★ | §3 |
 | ꜥꜣm.w; Sṯ.tjw | `הָעַאמוּ` (§11.2); `הַסֶּטִיּוּ` | the Asiatics (NF) |
@@ -1598,11 +1598,11 @@ epithets never: the root ארר (`אָרוּר`), `גָּחוֹן`, `בָּרִ�
 - **16.7.4 Translator 2, BR2 and BR3, merged 2026-12-23** (the full lists with lemma ids: `20-…/project.md`, BR2 and BR3, "Proposals"). Binding for BR4–BR7 and PI: ḥm-nṯr `כוהן` (never `נביא`), ḥm-nṯr-tp.j `הכוהן הראשון`, wꜥb `הכוהן־הטהור`, jt-nṯr `אבי־האל`, ḥꜣ.tj-ꜥ `הנגיד` (PI: look, a Libyan prince may need `רוזן`),
   sꜣ "phyle" `משמרת`, jtn.w `סגן`, jḥy.t `נגנת־המנענע`; šfd / šft `מגילה`, qbḥ `מי־צינה`, stj.t `קרני־האור`, ꜥbꜣ `אבן־הקורבן`, mnmn (trans.) `טלטל`, rwj `הסיר`, nn ski̯ `בלי אובדן`, jꜥb of a corpse `קיבץ`; Sokar `סוֹכַּר` ★, štꜣ.yt `מקום־הסתר`, ḥnw `הַחֶנוּ`, the bark wjꜣ `צִי`, mskt.t `מֶסְקְטֶת`,
   wrd-jb `עייף־הלב`, pꜣw.tj `קדמון`, nb-snḏ `אדון־היראה`, stni̯ `מוכתר`; Hathor `גבירת־הקרניים`, `הזהובה`, ḥn.wt `גברת`; sḫm m `שלט ב־`, ḥꜣbi `חגג`, snj tꜣ `נשק את הארץ`, sꜣ-tꜣ `חסות־הארץ`, stp-sꜣ `פרישת־חסות`, šdi̯ "recite" `קרא`, mnj.t `יתד־עגינה`, ḫḫ `צוואר`, `m rn=s pwy n X` `בשמה זה, "X"` (pfy `ההוא`).
-  A place name that is an ordinary word is translated where the ritual plays on it (`ראש־הבקר`, `הטורקיז`, `החומה`, `האגם האדום`). **For the finalization:** sfj `תינוק` / nḫn `פעוט` (BR1), `תינוק` (AN, IP); Bastet `בָּאסְטֶת` (NU1, BR3) / `בַּסְטֶת` (NF 9); ḥm-nṯr `משרת־האל` (NU2 1.13).
+  A place name that is an ordinary word is translated where the ritual plays on it (`ראש־הבקר`, `הטורקיז`, `החומה`, `האגם האדום`). **For the finalization** [settled 2026-12-23, §16.7.15]**:** sfj `תינוק` / nḫn `פעוט` (BR1), `תינוק` (AN, IP); Bastet `בָּאסְטֶת` (NU1, BR3) / `בַּסְטֶת` (NF 9); ḥm-nṯr `משרת־האל` (NU2 1.13).
 - **16.7.5 Translator 3, BR4, merged 2026-12-23. The litany's table is now the one in `20-…/project.md` ("BR4–BR7: the litany's table")**: 111 lemma ids, checked against the base by script; it replaces §16.3 wherever they differ. Changed against §16.3: šp "perish" (153630) `נספה` (`אבד` is ski̯'s);
   dndn `זעף` (`זעם` is ꜣd's); ꜣm(m) `כווה`, `כווייה` (`להט` is hh's); wsḥ 49780 "burn" `שדף` / 49010 "slaughter" `גזם`. New: ḫnfy `הוקיד` / `יקוד`, hwt `פיחם`, wps `קלה`, nsr (verb) `לִהֵב`, psi̯ `בישל`, sti̯ `ירה`, qnqn `חבט`, mḏd `פגע ב־`, sꜣw `ניפץ`, sd `שבר`, ḫnj `נעל`, sjꜣd `שיתק`, rdḥ `הבעית`,
   wnwn `התקדם נגד`; mḏꜣ.t `ספר` (in this book and its title), sb-n-sḏ.t `שילוח־לשלהבת`, jm.j-krjw=f `אשר־במקדשו`, krjw `מקדש`, sḏb `תקלה`. For the other texts: js.t `צוות`, mꜣꜥ `הפליג`, ꜥḥꜥ (40380) `צהריים`, sšm (144990) `נוהל`, šn (155940) `חבל`, šnꜥ `עבים`, twr `מזוקק`.
-  **For the finalization:** dndn is `זעם` in NU9 145.58; sꜣw `שבר` in AM, AN; mḏꜣ.t `מגילה` in HC, UN, LR (by sense: kept).
+  **For the finalization** [settled 2026-12-23, §16.7.15]**:** dndn is `זעם` in NU9 145.58; sꜣw `שבר` in AM, AN; mḏꜣ.t `מגילה` in HC, UN, LR (by sense: kept).
 - **16.7.6 Translator 3, BR5, merged 2026-12-23** (the clause table and the Proposals: `20-…/project.md`). ḫpr / ḫpr.w / Ḫpr.j `נִהְיָה` / `הֲוָויָה`, `הֲוָויוֹת` (always vocalized) / `חֶפְּרִי`; bw pwy `במקום הזה`; `קשרתי אותם מתוך נוּן, ברפיון`; `לא מצאתי מקום אשר אעמוד בו`; m nṯr wꜥ `כְּאֵל אחד`; jr.w `העשויים`; ꜣḫ.n=j m jb=j `הייתי לאָח בלבי`;
   pꜣw `קדם`, pꜣw.t `קדמות`, pꜣw.tj `קדמון`; `אדון הכל, אומר הוא`; the acts of begetting plainly (`אוֹנֵן`, `הזדווג`, `טיפת־זרע`). The litany's table gained its "Added in BR5" block (binding for BR6–BR7).
 - **16.7.7 Translator 3, BR6 and BR7, merged 2026-12-23: pBremner-Rhind drafted whole.** The litany's table is settled (324 lines counted by script, no verb missing). The 29 names of Apophis: one rule (a sense given by the TLA is translated, a doubtful one starred, an opaque name transcribed) and a numbered table in `20-…/project.md`, "BR7: the names of Apophis"; `אפופיס הנופל, X.`
@@ -1617,8 +1617,13 @@ epithets never: the root ארר (`אָרוּר`), `גָּחוֹן`, `בָּרִ�
 - **16.7.11 Reviewer 1 (BR1–BR3; 19 of 597 lines changed), merged 2026-12-23. Amends §16.7.2–§16.7.3:** ḫsf "punish" (the editor's supplement in 2,19 = 6,21) `ייסר` (`הדף` stays "ward off"); sṯꜣ.w `התקפה` (AH 2,3); sḫnti̯ `קידם`; nḏ (tla90910) `קיבל` / "greet" `ברך את פני`; dndn `זעף` in the Songs too; ḫsf.w "approach" `התקרבות`; a promise in sḏm=f is a future (`תהיה מוגן`), the stative `מוגן אתה`.
 - **16.7.12 Reviewer 2 (BR4–BR7; 58 of 324 lines changed), merged 2026-12-23. Amends §16.7.5–§16.7.7** (the rows marked (R2) in the two tables of `20-…/project.md`): nnw (tla84700) `לאות` in both places (`מתוך נוּן, מתוך הלֵּאוּת`; not `ברפיון`); ꜣḫ.n=j m jb=j `גברתי בלבי` (the verb tla200; not "I was an akh"); `כשנהייתי – (כך) נהייתה ההֲוָויָה`; ḥn.tj `זמן אין־תכלית`; sḫnti̯ m-ḥr `קוּדַּם … לפניי`;
   jmi̯=k a prohibition, `אל` + future; ḫft Rꜥw + sḏm=f `כאשר רַא …`; sḫm r `שלט על` / sḫm m `שלט ב־`; ḥkꜣ (verb, an enemy) `הטיל קסם ב־`; dp.t `אונייה`; nqm `דאב` (the root עצב is reserved: the gate now sees `תתעצב`). The fifth-day dossier's AP carries the whole's 17 lines since this merge.
-  **For the finalization:** nn.wt `רפיון` in NU5 64L.36, if it is the same word.
+  **For the finalization** [settled 2026-12-23, §16.7.15]**:** nn.wt `רפיון` in NU5 64L.36, if it is the same word.
 - **16.7.13 Reviewer 3 (PI; 66 of 178 lines changed, 16 of them only in vowels or punctuation), merged 2026-12-23. Amends §16.7.8–§16.7.9** (rows marked (R3) in the tables of `21-…/project.md`): `wn.jn … ḥr sḏm` `ואז היו …`; the narrative infinitive a past; tp n `אשר בראש`; `mj ꜥšꜣ=sn` `ככל ריבוין`; nḫt (87620) `חוזק`; wꜣ.t `אֹרַח`, pl. `אֳרָחוֹת` (unvocalized "guest", "women guests");
-  always vocalized in PI: `כֵּמֶת`, `וֶנוּ`, `הַמָּא`, `אִתְ־תָּאוִי`. 150 `טמאים` stays on the base's lemma; the contrast with wꜥb proves nothing either way (the note says so). **Ruling:** nm.t `בית־המטבחיים` in PI too. **For the finalization:** nm.t `ספסל־הטבח` in AM 15.3; `כמת` vocalized or not across the corpus.
+  always vocalized in PI: `כֵּמֶת`, `וֶנוּ`, `הַמָּא`, `אִתְ־תָּאוִי`. 150 `טמאים` stays on the base's lemma; the contrast with wꜥb proves nothing either way (the note says so). **Ruling:** nm.t `בית־המטבחיים` in PI too. **For the finalization** [settled 2026-12-23, §16.7.15]**:** nm.t `ספסל־הטבח` in AM 15.3; `כמת` vocalized or not across the corpus.
 - **16.7.14 Reviewer 4 (HK 43 of 135, LD 35 of 81 lines changed), merged 2026-12-23. Amends §16.7.10:** ḫr=k sḏm=k `עליך ל…`; `הֵנָּה` "hither" vocalized; sḫm jb `נועז־לב` (MR E109); in LD a written article or possessive before a lost noun is `ה־[…]` (project 19's practice), a restored one `[…]`; the coffin masculine, the woman feminine.
-  **For the finalization:** sḫm-jb `שולט־הלב` in IP 11,13; ḫnti̯ `העפיל דרומה` (SI, PI) / `הפליג דרומה` (LR, HK).
+  **For the finalization** [settled 2026-12-23, §16.7.15]**:** sḫm-jb `שולט־הלב` in IP 11,13; ḫnti̯ `העפיל דרומה` (SI, PI) / `הפליג דרומה` (LR, HK).
+- **16.7.15 2026-12-23 harmonization (after Round 11): one Hebrew per lemma, 32 `>` lines** (`../reports/round-11/harmonization-batch-A.md`: the lines, the counts, the reasons). Binding for the later texts:
+  dndn "rage" `זעף` / `זועף` (NU9 145.58, NF 64); nm.t `בית־המטבחיים` (AM 15.3, 21.20; UN4 223.4); nnw "weariness" `לֵאוּת` (BA 45) and nn.w "the weary" `הנלאים` (IP 7,7; NU2 93.2); Bastet `בָּאסְטֶת` (NF 9, 17);
+  ḥm-nṯr `כוהן` (NU2 1.13); nḫn `תינוק` (IP 16,1; PI 55, 86; BR1 13,1; BR3 20,33), sfy `פעוט` (BR3 18,14); sḫm-jb `נועז־לב` (IP 11,13); ḫnti̯ "sail south" `הפליג דרומה`
+  (SI B94, B271; NU3 72.11; NU9 145.12, 137A.38; PI 3, 154; KH 3,9, 9,3; LR2 29.21; `העפיל` no longer); Km.t `כֵּמֶת`, always vocalized (SI B165, B178, B188; PE R1.7).
+  **Kept by sense:** sꜣw `ניפץ` (transitive) / `נשבר`, `שבור`; ḫꜣꜥ nnw n `הטיל רפיון ב־`; nn.wt `רפיון` (another lemma); mḏꜣ.t `מגילה` / `ספר`; Letopolis `חֶם` / `סֶחֶם`, by the written form.

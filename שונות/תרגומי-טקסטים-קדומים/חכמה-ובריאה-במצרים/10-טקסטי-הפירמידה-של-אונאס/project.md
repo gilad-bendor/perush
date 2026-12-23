@@ -269,7 +269,7 @@ and sets with the sun into Atum's arms, and is called to stand up, sit down and 
   "opening of the mouth", 219.50), wn `פתוח` (NU3: a split with wpj in one Hebrew root; see Open decisions), šnj
   `הקיף` / `מוקף`, ẖnw-ꜥ.w `חיבוק`, snkwj `אפל` (snkw `אפלה`, UN3), bꜣ.tj (stative) `בעל־בָּא` (NU3, NU4), sḫm.tj
   `שליט`, jmj-rd `מעכב`, qbb `הצטנן` (UN3), jwr `הוֹרָה` (UN3), Jmn.tt `המערב`, ḥqꜣ-ꜥnḏ `חֶקָא־עַנְג׳`.
-- **PT 223–224**: ḫꜣ m tʾ `אלף לחם`, ꜣšr.t `צלי`, šbtjw `שתי צלעות`, pr nm.t `בית־ספסל־הטבח` (AM `ספסל־הטבח`),
+- **PT 223–224**: ḫꜣ m tʾ `אלף לחם`, ꜣšr.t `צלי`, šbtjw `שתי צלעות`, pr nm.t `בית־המטבחיים` [2026-12-23, as nm.t in every text; was `בית־ספסל־הטבח`],
   tʾ-jtḥ `לחם־אִתֶח`, wsḫ.t `אולם` (BD), ḥtp-nṯr `קורבן־האל` (WE), ḥw.t-sr `בית־השר` (NU), mz `קרב` (PT600), ḥrj
   `התרחק` (PT600), jz `קבר` (AM), mḏr `נטה`, jp "assign" `מנה` (UN3's jp "examine hearts" `פקד`: a sense split), nḫḫ
   `*יאריך*`, ꜥꜣ "helper" `עוזר`; nḏ "protect" `הגן` (PT486 / PT600 have `שמר`, but zꜣw "beware" `הישמר` (AM) stands in the

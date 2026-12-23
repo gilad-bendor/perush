@@ -707,7 +707,7 @@ memory only, never quoted. Every Bible verse printed with `check_bible_quotes.py
 | ḫni̯ "alight" / rwj "depart" | `נחת` / `הסתלק` | 72.7 | hꜣi̯ `ירד` (NU1) |
 | ẖnm "unite with" / zmꜣ "join, gather" | `התאחד עם` / `התחבר`, `חיבר` | 72.12 / 14.4, 72.9 | SI R7 / SI B114, B121 (first draft `אחבור`, `איחדו` changed in pass (b)) |
 | mn "remain" | `קבוע` | 72.11 | SI B138 (first draft `קיים` changed) |
-| ḫdi̯ / ḫnti̯ | `הפליג צפונה` / `העפיל דרומה` | 72.11 | SI B271 |
+| ḫdi̯ / ḫnti̯ | `הפליג צפונה` / `הפליג דרומה` [2026-12-23; was `העפיל`] | 72.11 | SI B271 |
 | qrs.w "coffin" | `ארון־קבורה` | 72.12 | §11.3 qrs.w `קבורה` + `ארון` (wt) as the head of a compound: noted |
 | dbn "encircle" | `הקיף` (`המוקף`) | 71.10, 108.14, 119.4 | first draft `הסובב` (pẖr's, AM 17.10) changed |
 | pẖr / pnꜥ | `סובב` / `הפנה` | 90.3, 47.2 / 108.6 | AM's msnḥ is `הפך` |
@@ -1900,7 +1900,7 @@ article (`המבוא האחד־עשר` … `הארבעה־עשר`).
 | Other names | `האִמְחֶת`, `מֶנְקֶת`, `סוֹפְּדֶת` (Sirius), `וֶנוּת`, `נֶבֶּגֶ׳` (NU7), `צְ׳חֶנוּ` (SI), `עץ־אִימָא`, `עַנְחִימִי`, `דג־האַבְּגֶ׳וּ`, `הוֶסֶרֶת`, `שמן־סֶפֶט`, `לחם־סְטִי`, `עוגות־חֶנֶף`, `לחם־חֶבֶּנֶנֶת`, `כדי־שֶׁפֶּנֶת`, `העֲרוּ` | | transliterated |
 
 **Splits by sense (recorded, for the lead):** ḫsr `גירש` (126.12; NU1, NU4) / `פינה` (the way, 100.3); sṯꜣ `גרר` (100.3; NU6) /
-`פשט` (arms, 145.53) / `הובא` (137A.26; NU7 `מובל`); dnj `סכר` (water, BD 125) / `עצר` (a person, 100.8–9); dndn `זעם` (145.58,
+`פשט` (arms, 145.53) / `הובא` (137A.26; NU7 `מובל`); dnj `סכר` (water, BD 125) / `עצר` (a person, 100.8–9); dndn `זעם` [2026-12-23: `זעף`] (145.58,
 TLA "zornig") / NU5 83.6 `השוחט`; zꜣ `חסות` / `שמירת גופו` (156.4, stylistic).
 
 **Gate / formula passes (recorded in the entries):** the "better X than Y" formula fired on the noun ꜣḫ "akh" + r "to"
@@ -2004,7 +2004,7 @@ reads `אלה` as "goddess"). No `[היתר שער]` was needed.
 | jrw "form" | `מראה` | 144.1, 137A | ḫpr.w `צורה`, twt `דמות` |
 | the fire words | bs `שביב`, pꜥw `יקוד`, rkḥ `הצית` / `הצתה` | 145.19, 145.32 | the בער gate |
 | ḥtp.w / ḥtp.t | `קורבנות` (plene) | 126.5, 144.33, 144.39 | NU7's spelling; `שולחן־הקרבנות` stays as the fixed compound (BD, NU8) |
-| **For the lead** | sbḫ.t `שער` (MT 63, NU6 141.56) vs `מבוא`; ḫmy / ḫmi̯ in the food formula (NU4 124.4 `לא אֵהָרֵס בה`, NU7 189.3 `אין מישוש בה`, NU9 102.4 `לא אזון ממנה`); dndn `זעם` (145.58) vs NU5 83.6 `השוחט`; ḫsr / sṯꜣ / dnj splits by sense | | |
+| **For the lead** | sbḫ.t `שער` (MT 63, NU6 141.56) vs `מבוא`; ḫmy / ḫmi̯ in the food formula (NU4 124.4 `לא אֵהָרֵס בה`, NU7 189.3 `אין מישוש בה`, NU9 102.4 `לא אזון ממנה`); dndn `זעם` [2026-12-23: `זעף`] (145.58) vs NU5 83.6 `השוחט`; ḫsr / sṯꜣ / dnj splits by sense | | |
 
 ### Lessons for the guidelines
 - **A litany whose units break at different points needs the frame fixed as a string of segments**, not as lines: the
@@ -2308,7 +2308,7 @@ In all, 108 `>` lines in 12 files (NU1 3, NU2 18, NU3 12, NU4 7, NU5 16, NU6 6, 
 - *jꜣ.w* (noun) / *dwꜣ* (verb): both the root הלל (`הלל` / `הִלֵּל`) – two lemmas, a noun and a verb of one field, never in one line; the alternatives are taken (`שבח` *ḥzi̯*, `רומם` *sqꜣi̯*, `פאר` *ꜣḫ*). Kept for the lead.
 - *sk* (NU7 130.28, a hapax) / *zjn* (NU8 99B.40, NU9 144.48, CH 8, 10): both `ניגב` – *sk* occurs once, and `מחה` is reserved; kept for the lead.
 - *jꜥn.w*: `הידד` (a cry of praise; NU3 14.2, NU4 12.1, NU7 130.11, NU9 102.6) / NU4 82.11 `צער!` (the TLA in that line: "Kummer") – by sense.
-- *dndn*: two TLA lemmas – tla180080 "abschlachten" (NU5 83.6 `השוחט`) and tla180050 "zornig sein" (NU9 145.58 `גבירת־הזעם`).
+- *dndn*: two TLA lemmas – tla180080 "abschlachten" (NU5 83.6 `השוחט`) and tla180050 "zornig sein" (NU9 145.58 `גבירת־הזעף` [2026-12-23; was `זעם`]).
 - *twr* NU5 84.3 `והכבוד`: the TLA's sense there is "pietätvoll behandeln, respektieren", not "pure".
 - *ski̯*: `אבד` "perish" / `כילה` "destroy" / `בלה` "spend (time)" (NU1 17.80, NU6 152.9, 152.10) – the TLA's three senses.
 - *ꜥḥꜥ*: `עמד` / NU3 68.15 `קם אני` (rising from sitting, after `יושב`).

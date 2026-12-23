@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """hittite_tools.py – the tool of the Hittite texts (Round 4 run 6), shared by two corpus folders:
-`חוקים-ובריתות/` (the Laws, projects 8; the Instructions for Temple Personnel, project 9) and `טקסי-שילוח-וטיהור/`
+`חוקים-ובריתות/` (the Laws, projects 8; the Instructions for Temple Personnel, project 9) and `טקסים-חתיים/`
 (the elimination rituals, project 1). Run with python3 -I -B from any folder.
 
   hittite_tools.py units                      the texts (KEYs), their folder, base and line counts
@@ -33,10 +33,12 @@ KEYs and bases:
   HLPT the Laws, the late parallel text KBo 6.4 (CHiL CTH 291.PT; § I–XLI)
   HL2  the Laws, second tablet (CTH 292, HL 101–200): our composite, `8-…/composite-HL2.tsv` (labels "<§>.<n>")
   IN   the Instructions for Temple Personnel (CTH 264): our composite, `9-…/composite-IN.tsv` (labels "<§>.<n>")
+  RC PB (kingship), D1 D8 D10 D12 BT JS (the dead), DG NG (the deep gods, the new temple), OA QV (oracle and vows):
+       `טקסים-חתיים/` projects 2–5 (Round 11 run 4); OMIT = the sections left out as too damaged
   AS   Ašḫella (HPM CTH 394)  UH Uḫḫamuwa (CTH 410)  PU Puliša (CTH 407)  AM Ambazzi (CTH 391.1)  AM2 (CTH 391.2)
 Annotated file: <project>/annotated-<KEY>.rtl.md. The machine-read tables (names H2, reserved H3, gated H4, formulas H5,
 traps H6, selftest H9) are read from BOTH corpus renderings files (`חוקים-ובריתות/renderings.md` §H…,
-`טקסי-שילוח-וטיהור/renderings.md` §H…) and apply to every Hittite text.
+`טקסים-חתיים/renderings.md` §H…) and apply to every Hittite text.
 
 verify checks, per file:
   1. every entry `### <label>` has exactly one `> ` line; entries follow the base's line list (a placeholder
@@ -72,7 +74,7 @@ import tlh2md  # noqa: E402
 
 SRC = os.path.join(ROOT, "sources")
 LAWS = "חוקים-ובריתות"
-RIT = "טקסי-שילוח-וטיהור"
+RIT = "טקסים-חתיים"
 P_HL = os.path.join(LAWS, "8-החוקים-החתיים")
 P_IN = os.path.join(LAWS, "9-הוראות-לאנשי-בית-האל")
 P_RIT = os.path.join(RIT, "1-טקסי-השילוח-החתיים")
@@ -87,6 +89,10 @@ PRAY = "תפילות-חתיות"  # Round 10 run 4 (2026-12-21): the Hittite pra
 P_SUN = os.path.join(PRAY, "1-התפילות-לאלי-השמש")
 P_MUR = os.path.join(PRAY, "2-תפילות-מורשילי-השני")
 P_LATE = os.path.join(PRAY, "3-תפילות-המלוכה-המאוחרות")
+P_KING = os.path.join(RIT, "2-טקסי-המלוכה-הקדומים")  # Round 11 run 4 (2026-12-23): rites of kingship and the dead
+P_DEAD = os.path.join(RIT, "3-טקסי-המתים-של-המלכים")
+P_DEEP = os.path.join(RIT, "4-האלים-הקדמונים-ואלת-הלילה")
+P_VOW = os.path.join(RIT, "5-כעס-האל-ונדרי-המלכה")
 
 
 def _hpm_myth(cth, parts=None):
@@ -150,23 +156,53 @@ UNITS = {
     "HP": (P_LATE, "תפילת חַתּוּשִׁילִי השלישי ופּוּדוּחֶפָּה (CTH 383)", "gebet", _hpm_gebet("383", ["1", "2"]), "CTH-383"),
     "PD": (P_LATE, "תפילת פּוּדוּחֶפָּה (CTH 384)", "gebet", _hpm_gebet("384", ["1", "2", "3"]), "CTH-384"),
     "UT": (P_LATE, "תפילת מורשילי השלישי (אוּרְחִי־תֶּשּׁוּבּ) (CTH 387.1)", "gebet", _hpm_gebet("387.1"), "CTH-387"),
+    # Round 11 run 4 (2026-12-23): the rites of kingship and the dead (HPM where it has an edition, else our composites)
+    "RC": (P_KING, "ארבעת הטקסים לזוג המלכותי (CTH 416)", "besrit", "HPM/BESRIT--CTH-416", "CTH-416"),
+    "PB": (P_KING, "טקס בניית ההיכל (CTH 414.1)", "besrit", "HPM/BESRIT--CTH-414.1", "CTH-414"),
+    "D1": (P_DEAD, "טקס המתים המלכותי, הימים 1–2 (CTH 450.1.1.1)", "besrit", "HPM/BESRIT--CTH-450.1.1.1", "CTH-450"),
+    "D8": (P_DEAD, "טקס המתים המלכותי, הימים 8–9 (CTH 450.1.1.2)", "besrit", "HPM/BESRIT--CTH-450.1.1.2", "CTH-450"),
+    "D10": (P_DEAD, "טקס המתים המלכותי, הימים 10–11 (CTH 450.1.1.3)", "besrit", "HPM/BESRIT--CTH-450.1.1.3", "CTH-450"),
+    "D12": (P_DEAD, "טקס המתים המלכותי, הימים 12–13 (CTH 450.1.1.4)", "besrit", "HPM/BESRIT--CTH-450.1.1.4", "CTH-450"),
+    "BT": (P_DEAD, "העברת העצמות (CTH 451)", "besrit", "HPM/BESRIT--CTH-451", "CTH-451"),
+    "JS": (P_DEAD, "מסע הנפש (CTH 457.7)", "besrit",
+           [(p, f"HPM/BESRIT--CTH-457.7.{p}") for p in ("1", "2", "3")], "CTH-457"),
+    "DG": (P_DEEP, "הטקס לאלים הקדמונים (CTH 446)", "comp", "composite-DG.tsv", "CTH-446"),
+    "NG": (P_DEEP, "בית חדש לאֵלַת הַלַּיְלָה (CTH 481)", "comp", "composite-NG.tsv", "CTH-481"),
+    "OA": (P_VOW, "חקירת האותות על האל של אַרוּשְׁנָה (CTH 566)", "hdivt", "HPM/HDIVT--CTH-566", ""),
+    "QV": (P_VOW, "חלומות ונדרים של הזוג המלכותי (CTH 584)", "comp", "composite-QV.tsv", "CTH-584"),
+}
+# Sections of an HPM edition left out by a measured rule (Round 11 run 4; the user's rule on damaged texts, guidelines §1):
+# fewer than a quarter of the section's clauses keep two whole words (or are whole). {KEY: section ids, with the part prefix}
+OMIT = {
+    "RC": ["§1", "§2", "§6", "§38", "§47"],
+    "D1": ["§ 7", "§ 8'", "§ 9'", "§ 32'''", "§ 33''''", "§ 35''''", "§ 36*"],
+    "D8": ["§ 1", "§ 2", "§ 3", "§ 4'", "§ 21'''", "§ 22'''", "§ 23''''", "§ 24''''", "§ 25''''", "§ 27''''",
+           "§ 29''''", "§ 30''''", "§ 36*", "§ 37**", "§ 38**"],
+    "D10": ["§ 6''", "§ 9'''"],
+    "D12": ["§ 18", "§ 28"],
+    "JS": ["1 § 4'", "1 § 6''", "2 § 1", "2 § 3", "2 § 4'"],
 }
 PROJECT_ORDER = {P_HL: ["HL1", "HL2", "HLPT"], P_IN: ["IN"], P_RIT: ["AS", "UH", "PU", "AM", "AM2"],
                  P_SER: ["IL", "HE"], P_KUM: ["KU", "UL", "LA", "SI"], P_SR: ["SR"], P_TALE: ["ZA", "AP", "EL"],
                  P_TE: ["TE", "SG", "LI", "AZ", "MU"], P_GI: ["GI"],
                  P_SUN: ["ST", "SH", "KZ", "KP", "AA"], P_MUR: ["AR", "TL", "PP", "MP", "GA"],
-                 P_LATE: ["MW", "MK", "HP", "PD", "UT"]}
+                 P_LATE: ["MW", "MK", "HP", "PD", "UT"],
+                 P_KING: ["RC", "PB"], P_DEAD: ["D1", "D8", "D10", "D12", "BT", "JS"], P_DEEP: ["DG", "NG"],
+                 P_VOW: ["OA", "QV"]}
 WITNESSES_HL1 = {"291.1": "HPM/CHiL--CTH-291.1", "291.3": "HPM/CHiL--CTH-291.3", "291.4": "HPM/CHiL--CTH-291.4",
                  "291.5": "HPM/CHiL--CTH-291.5"}
 NIQ = "֑-ֽֿ-ׇ"
 RITUAL_GLOSS_FOLDERS = ["CTH-394", "CTH-410", "CTH-407", "CTH-391", "CTH-757"]
 REND = [os.path.join(ROOT, LAWS, "renderings.md"), os.path.join(ROOT, RIT, "renderings.md"),
-        os.path.join(ROOT, MYTH, "renderings.md"), os.path.join(ROOT, PRAY, "renderings.md")]
+        os.path.join(ROOT, MYTH, "renderings.md"), os.path.join(ROOT, PRAY, "renderings.md"),
+        os.path.join(ROOT, RIT, "renderings--kingship-and-dead.md")]
 MYTH_KEYS = ("IL", "HE", "KU", "UL", "SR", "ZA", "AP", "EL", "TE", "SG", "LI", "AZ", "MU", "LA", "SI", "GI")  # the myth renderings' H-tables apply to these only;
 # the law and ritual files' H-tables apply to every Hittite text (2026-10-30, Round 5 run 2)
 PRAYER_KEYS = ("ST", "SH", "KZ", "KP", "AA", "AR", "TL", "PP", "MP", "GA", "MW", "MK", "HP", "PD", "UT")
 # the prayers (Round 10 run 4) read all four files: the law and ritual tables, the myth tables (their names, the Gen 1–11
 # reservations, the dark earth) and their own (the Psalms' and Job's vocabulary, renderings §H…)
+RITE_KEYS = tuple(k for p in (P_KING, P_DEAD, P_DEEP, P_VOW) for k in PROJECT_ORDER[p])
+# the rites of kingship and the dead (Round 11 run 4) read the law, ritual and myth tables and their own (the fifth file)
 DOSSIER_DIR = os.path.join(ROOT, "מיתוסים-אוגריתיים", "3-תיק-היום-החמישי")
 # The fifth-day dossier's excerpts copied from the myth corpus (checked by `verify <KEY>`): KEY → (the dossier's annotated
 # file, span). IL: the dossier's KBo 3.7 i 9–20 (tablet lines, TLHdig) = our clauses 8–17, compared with the Hebrew joined
@@ -291,7 +327,7 @@ def rows(key):
         return _DATA[key]
     proj, title, kind, base, cth = UNITS[key]
     out = []
-    if kind in ("chil", "besrit", "myth", "gebet"):
+    if kind in ("chil", "besrit", "myth", "gebet", "hdivt"):
         parts = base if isinstance(base, list) else [("", base)]
         idx = form_index(cth) if cth else {}
         for pre, b in parts:
@@ -327,6 +363,8 @@ def _hpm_rows(key, kind, pre, base, idx, done):
     d = json.load(open(os.path.join(SRC, base, "edition.json"), encoding="utf-8"))
     secs = {s["id"]: s for s in d["sections"]}
     for c in d["clauses"]:
+        if (f"{pre} {c['sec']}" if pre else c["sec"]) in OMIT.get(key, ()):
+            continue
         words = []
         if c["words"]:
             words = [(w[0], w[2] if len(w) > 2 else "", w[1]) for w in c["words"] if w[0] not in ("…", "[…]", "[…", "…]")]
@@ -353,7 +391,7 @@ def _hpm_rows(key, kind, pre, base, idx, done):
             s = {"title": "Colofone"}
         elif kind == "chil" and not sec and key == "HL1":
             hl = "1"  # CHiL has no heading before HL 1
-        if any(o["label"] == lab for o in out) and kind in ("myth", "gebet"):
+        if any(o["label"] == lab for o in out) and kind in ("myth", "gebet", "besrit"):
             lab = lab + "b"  # HPM numbers a clause twice (MU 178 / 178: the second stands for 180): 178b (2026-11-14)
         if pre:
             lab, sec = f"{pre}:{lab}", f"{pre} {sec}"
@@ -457,8 +495,12 @@ _TCACHE = {}
 
 
 def _rend_for(key):
-    if key is None or key in PRAYER_KEYS:
+    if key is None:
         return REND
+    if key in RITE_KEYS:
+        return REND[:3] + REND[4:]  # not the prayers' tables
+    if key in PRAYER_KEYS:
+        return REND[:4]
     return REND[:3] if key in MYTH_KEYS else REND[:2]
 
 

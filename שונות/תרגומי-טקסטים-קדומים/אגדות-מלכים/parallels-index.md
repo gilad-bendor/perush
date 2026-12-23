@@ -123,7 +123,7 @@
 | בראשית ג:ה | ET OBM.c+9 | pite | פְּתַח | `וְנִפְקְחוּ עֵינֵיכֶם; וִהְיִיתֶם כֵּאלֹהִים` (בראשית ג:ה); `וַיִּפְקַח אֱלֹהִים אֶת עֵינֶיהָ` (בראשית כא:יט) | divergence | *petû* = `פָּתַח` [cognate]; `פָּקַח` stays reserved. A man asks an eagle (MA d+3: the sun-god) to open his eyes. |
 | בראשית ג:ה | LZ 216 | sag₉-ga ḫul šag₄-ga ĝal₂-la ur₅ ḫe₂-na-nam-ma | הנאה – רע שבלב יש בו – כך אכן הוא | `וִהְיִיתֶם כֵּאלֹהִים יֹדְעֵי טוֹב וָרָע` (בראשית ג:ה) | absent | ETCSL's "fair … foul" is *sag₉* "beautiful" and *ḫul*: no "good and evil" (`טוב` only *dug₃*). |
 | בראשית ג:ו | ET II.44 | akkal inba | ואוכל תנובה | `וַתִּקַּח מִפִּרְיוֹ וַתֹּאכַל` (בראשית ג:ו) | divergence | Our proposal: a creature that wants a god's life and eats from the tree; *inbu* = `תְּנוּבָה`, never `פְּרִי` (Gilgameš). |
-| בראשית ג:ח | EA 98 | ud te-en-e | כשיקרב צינון היום | `מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם` (בראשית ג:ח) | equivalent | "The cool of the day" = evening (our proposal). |
+| בראשית ג:ח | EA 98 | ud te-en-e | כשתקרב צינת היום | `מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם` (בראשית ג:ח) | equivalent | "The cool of the day" = evening (our proposal). |
 | בראשית ג:ח | LC 145 | a₂ ud te-en-na-ra | לעת צינת היום | `מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם` (בראשית ג:ח) | equivalent | The cool of the evening. |
 | בראשית ג:יד | LC 166 | še-gin₇ saḫar sis-a nam-ba-da-gu₇-e | כשעורה – עפר מר – אַל אוכל | `וְעָפָר תֹּאכַל כָּל יְמֵי חַיֶּיךָ` (בראשית ג:יד) | equivalent | Dust as food: curse / the food of the dead. |
 | בראשית ג:יט | AN III.8 | *zuʾt tamhāri* | בזיעת המערכה | `בְּזֵעַת אַפֶּיךָ תֹּאכַל לֶחֶם` (בראשית ג:יט) | [cognate] | *zūtu* ~ זֵעָה. |

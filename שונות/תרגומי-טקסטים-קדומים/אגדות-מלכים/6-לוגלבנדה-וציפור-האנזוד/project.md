@@ -125,7 +125,7 @@ Strings exactly as used; **LZ2** should copy them where the Sumerian recurs (Anz
   לך`); *šu bal* `הפך`; *bal* + *-ta-* `הסיג`; *šag₄-ge guru₇* `מלוא כרי הלב` (D14).
 - **Words:** *ĝa₂-la dag* `חדל`; *nir ĝal₂* `*בטח*`; *na de₅* `עצה נתן`; *inim sig₁₀* `דבר נתן` / *inim šag₄-ga sig₁₀*
   `לתת דבר אל הלב`; *nam-me-te* `כיאות`; *gu₂-da la₂* `בצוואר תלה`; *ĝišbun* `משתה`; *gakkul* `גיגית־התסיסה`; *lamsare*
-  `קדרת־הבישול`; *sagi* `משקה`; *buniĝ* `שוקת`; *ne-saĝ* `ראשית` (*ĝeštin ne-saĝ* `יין־הראשית`); *kaš naĝ ul te*
+  `קדרת־הבישול`; *sagi* `משקה`; *buniĝ* `שוקת`; *ne-saĝ* `ביכורים` (*ĝeštin ne-saĝ* `יין־הביכורים`); *kaš naĝ ul te*
   `שֵׁכָר ששתה, אל הגיל שקרב`; *ul* `גיל`, *ul ak* `גיל עשה`; *ĝiš-ḫu-ri₂-in* `עץ־הנשר`; *u₁₈-ru* `נישא`; *a-ru* `אָרוּ`;
   *ĝissu* `צל`; *{ĝiš}i-ri₉-na* `שורשים`; *buru₅-az* `ציפור־הבּוּרוּאַז`; *gud₃ us₂* `קן הדביק` (GEN); *gud₃* `קן`,
   *amar* `גוזל`, *amar-gud₃* `גוזל־הקן`; *nunuz* `ביצה`; *pa mul-mul* `ענפיו המנצנצים`; *a₂ ud zal-le-da* `לעת שהיום

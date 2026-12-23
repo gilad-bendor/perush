@@ -31,7 +31,7 @@
 
 ## Key findings
 - **ETCSL translates only SHC A1–A17 and B1–B16.** The rest of Šulgi C is read here for the first time against the morphology alone; 182 entries say "ETCSL – לא מתורגם", and the readings are cautious (`?`, `*…*`).
-- **SHC refrain** (A18–A20 and 7 more times): `גיבור אני; את שמי – בנאמנות – יזכירו ויזכירו! / רועה אני; בברכה – ככוכבי השמים – ינמרו וינמרו! / את התהילה הגדולה, הראויה לי להיאמר – בשיר יאמרו!` – fixed letter for letter. Chapter openers *in-ga-me-na-ta* = `מאחר שאף אני הוא,` (A97, A115, B75); the language formula `"בריא!" – אכן אמרו לי; בלשון X דבר אכן השבתי להם.` (A123, A126 – Martu, Elam).
+- **SHC refrain** (A18–A20 and 7 more times): `גיבור אני; את שמי – בנאמנות – יזכירו ויזכירו! / רועה אני; בברכה – ככוכבי השמים – ינמרו וינמרו! / את התהילה הגדולה, הראויה לי להיאמר – בשיר יאמרו!` – fixed letter for letter. Chapter openers *in-ga-me-na-ta* = `מאחר שאף אני הוא,` (A97, A115, B75); the language formula `"שלום!" – אכן אמרו לי; בלשון X דבר אכן השבתי להם.` (A123, A126 – Martu, Elam).
 - **SHD vow and fulfilment**: 211–234 (first person, *ga-*) = 331–348 (third person, past) – the same Hebrew words in the same order, only person and tense changed; 378–380 repeat 234/349/350 as infinitives. The gods' walk refrain `עם שולגי, הרועה הנאמן של שׁוּמֶר – ברגל הלך.` ×6 (294–318).
 - **SHD 312** *ud-ba abzu-ta ba-ra-ta-e₃*: *bara-* is a negation – Enki does **not** come out of the Abzu; he only raises one eye (313) and the mountain is destroyed. ETCSL ("emerges") misses the point.
 - **SHD 346** names Gutium – the only explicit identification of the campaign's enemy in the surviving text.

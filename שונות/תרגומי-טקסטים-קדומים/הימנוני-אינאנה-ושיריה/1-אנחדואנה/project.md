@@ -150,7 +150,7 @@ Hymns 28 and 32 prove nothing: their whole count lines are restored. Hymn 42's 1
 33. 329, 432 *galam e₃*: `*בתחכום* הוציא / יצא` in both; ETCSL "clear as day" and "towering".
 34. 373: ETCSL's "As in Keš" and "your priests" are not in the line.
 35. 374, 430 *du₈*: `*משטח*`.
-36. 459 *ni₂ te-en-te-en*: `מצטננת` (as 429), against ETCSL's "terrifying".
+36. 459 *ni₂ te-en-te-en*: `מצננת את עצמה` (as 429; the wording of 2026-12-23, `../renderings.md` §6), against ETCSL's "terrifying".
 37. 488 *uru₂*: `*שיטפון*` with ETCSL; "city" is possible (255, 437).
 38. 510 *du₇-du₇*: `*הנוגחת ונוגחת*` (the signs of 508); ETCSL's lemma is "to circle".
 39. 495, 505, 506 *ḪI.ZA{ki}*: `העיר …?`; an alternative is `[עיר ששמה לא נקרא]` (`renderings.md` §1).
@@ -216,7 +216,7 @@ corrected, and the parallel with Prov 9:1, built on "opening", removed. The intr
 **Proposals**
 - `renderings.md`: *kur₂ dug₄* `עוינות / דבר עוין לדבר` (TH 322 has `דבר נכרי`); *inim … sag₉* `דבר … הנעים` (= Enlil and Sud A60); *nam-nin* always `גבירוּת`; *ba-e-* in an address = "you".
 - `inana_tools.py`: traps for `בשבילך` (*in-di₃*), `גבירות` (*nam-nin*), `אלה` (the goddess). No false alarm.
-- **For the TH reviewer:** 429, 459 `מצטננת` (see IDA 103); 322 `נכרי`.
+- **For the TH reviewer:** 429, 459 `מצטננת` (see IDA 103; [2026-12-23: now `מצנן את עצמו`, `../renderings.md` §6]); 322 `נכרי`.
 - **Systematic, for the next reviewer:** Hebrew that is right by the dictionary and reads as something else in today's language (`להעדיף`, `שפל`, `הפוך`, `נכריות`, `בשבילך`), and notes that name a "rite" or a purpose.
 
 ## Review R4 (TH)

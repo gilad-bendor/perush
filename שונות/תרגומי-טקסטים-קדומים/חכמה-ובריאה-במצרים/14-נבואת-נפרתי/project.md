@@ -36,7 +36,7 @@ The file header and the intro say so.
 ### Decisions
 - Title in the clean text and the file: `דברי נפרתי`; the root נבא kept out (sr = `הִגִּיד מֵרֹאשׁ`, NF 26); the intro
   says plainly that the "prophecy" was written after the event to legitimate Amenemhat I.
-- Names: `סְנֶפְרוּ`, `נֶפֶרְתִּי`, `בַּסְטֶת`, `אָמֵנִי`, `הָעַאמוּ`, `הַסֶּטִיּוּ`, Ḥqꜣ-ꜥnḏ `חֶקָא־עַנְגֶ׳` (the Heliopolitan nome),
+- Names: `סְנֶפְרוּ`, `נֶפֶרְתִּי`, `בָּאסְטֶת` [2026-12-23; was `בַּסְטֶת`], `אָמֵנִי`, `הָעַאמוּ`, `הַסֶּטִיּוּ`, Ḥqꜣ-ꜥnḏ `חֶקָא־עַנְגֶ׳` (the Heliopolitan nome),
   Tꜣ-sty `תָּא־סֶטִי` (SI), Ḫn-nḫn `חֶן־נֶחֶן`, Tjmḥw `הַתְּמֶחוּ` (SI R12), jꜥrꜥ.t `אוּרֵאוּס` (AM), Jtn `אָטוֹן`.
 - Corpus terms: ẖry-ḥb `הַכּוֹהֵן־הַקּוֹרֵא` (WE's spelling); ḫtmw `נושא־החותם` (licensed, ḫtm); gstj `קֶסֶת` [cognate];
   jtrw `יְאֹר` [cognate] (26, 35); jp.t `אֵיפָה` [cognate] (51); pr-ꜥꜣ `פַּרְעֹה` (2, the palace); nḏs `איש פשוט`; sꜣꜣ

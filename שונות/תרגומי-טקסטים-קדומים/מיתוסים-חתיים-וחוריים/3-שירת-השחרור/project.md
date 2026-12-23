@@ -85,7 +85,7 @@ transcribed; *utniyašḫa-* `מושל־ארץ`; *šallanna-* `גרר`; LÚ NAGA
 *šiššiyala-* `נושה` (Akk. MAL *ummiānu* "creditor" also has `נושה`: a cross-language [equivalent], acceptable by the 2026-10-30
 principles); *dammišḫai-* `עשק`, *dammišḫa-* `עושק`; *wewakk-* `תבע`; *kištuwant-* `רעב`; ZÍZ `כוסמת` (HL2); *kušiši-*
 transcribed (`גלימת־קוּשִׁישִׁי`); *wašš-* `הלביש`; *ḫurtant-* `*מקולל*`; *kupi-* transcribed; *išḫueššar* `ערמה`; *pallanti-*
-`מצוקה`; *ḫuišnu-* `החיה`; *dušk-* `שמח` (KU); *malkiya-* `שזר`; *šuil* `חוט`; ARAD / GÉME `עבד` / `אָמָה`; ŠAPĀRU `שִׁגֵּר`;
+`מצוקה`; *ḫuišnu-* `החיה`; *dušk-* `שמח` (KU); *malkiya-* `שזר` [2026-12-23: `טווה`, `../renderings.md` H10]; *šuil* `חוט`; ARAD / GÉME `עבד` / `אָמָה`; ŠAPĀRU `שִׁגֵּר`;
 *wešk-* (*wai-*) `יילל` (IL); *aruwai-* `קד` (`השתחווה` is *ḫaliḫla-*'s); *peḫute-* `הוליך`; *memiškatalla-* `נואם`;
 *tuliya-* `אספה`; *ḫaliyatar* `כריעה`; MUL `כוכב`; SI `קרן` (UL *kalmara-* also `קרן`: a split to watch); ḫašša- "grandson"
 `נכד`; *kuššan* `שָׂכָר` (HL1); NA₄.ARA₅ `רחיים` (HE); *ḫan-* `שאב` (UL); *wiwiški-* `צעק` (KU); *aššuli* `בטובה` (F18);

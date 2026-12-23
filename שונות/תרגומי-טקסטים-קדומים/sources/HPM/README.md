@@ -13,6 +13,9 @@
   - `BESRIT--CTH-394` (Ašḫella, A. Chrzanowska, TX 13.07.2016, German), `BESRIT--CTH-410` (Uḫḫamuwa, S. Görke, German),
     `BESRIT--CTH-407` (Puliša, B.-J. Collins, English), `BESRIT--CTH-391.1` and `BESRIT--CTH-391.2` (Ambazzi and its second
     version, B. Christiansen, German): the project "Beschwörungsrituale der Hethiter" (txhet_besrit).
+  - Added 2026-12-23 (Round 11 run 4): `BESRIT--CTH-414.1` (S. Görke, German), `416` (C. Montuori, Italian), `450.1.1.1`–`450.1.1.4` (M. Kapełuś,
+    English), `451` (S. Görke, German), `457.7.1`–`457.7.3` (F. Fuscagni, German); `HDIVT--CTH-566` (B. Christiansen, English), the oracle-text corpus
+    HDivT (`tools/hpm2md.py fetch HDIVT …`). No HPM edition (2026-12-23) of CTH 446, 481, 584: composites ours, from TLHdig.
   - The Instructions for Temple Personnel (CTH 264) have **no HPM edition** (2026-10-24): composite ours, from TLHdig.
   - `MYTH--CTH-<n>` (added 2026-10-30, Round 5 run 2): **"Mythen der Hethiter"** (E. Rieken et al., Marburg, 2009–;
     `txhet_myth`, German), the same page format as BESRIT: CTH 321 (Illuyanka), 324.1–9 (Telipinu), 342.1.1–2.5

@@ -8,6 +8,13 @@
 
 ## CTH 374, § 1′ – (שבר)
 
+### 1
+`[ ... aruwan]un1`
+> [… השתחוויתי].
+- **פירוק:** `aruwan]un` – aruwai- "bow", pret. 1sg, the stem restored ("[השתחוויתי]"; 1 is HPM's footnote).
+- **תרגומים:** HPM: "[Hier (vor) dir] habe ich[, der König, mich verneig]t".
+- **נוסחים:** המשפט השלם עומד בהמשך התפילה (`ולך, הנה, (אני,) המלך, השתחוויתי,`), ומשם ההשלמה; ≈ SH 12.
+
 ### 2
 `nu[=tta … ]`
 > ו[…]

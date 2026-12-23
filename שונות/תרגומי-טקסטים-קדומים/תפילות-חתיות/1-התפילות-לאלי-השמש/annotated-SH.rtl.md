@@ -1161,8 +1161,8 @@
 
 ### 194
 `inani=pat andan ḫalluwai wielwili lē`
-> בחולי עצמו, בתוך הכר העמוק – אַל (אהיה)!
-- **פירוק:** `inani=pat` – inan, d.-l. + -pat ("בחולי עצמו"); `andan` – "inside" ("בתוך"); `ḫalluwai` – ḫalluwa- "deep", d.-l. ("העמוק"; HE 8:14); `wielwili` – wellu- "meadow", d.-l. ("הכר"; TE 28); `lē` – "not!" ("אַל").
+> בחולי עצמו, בתוך הַכַּר העמוק – אַל (אהיה)!
+- **פירוק:** `inani=pat` – inan, d.-l. + -pat ("בחולי עצמו"); `andan` – "inside" ("בתוך"); `ḫalluwai` – ḫalluwa- "deep", d.-l. ("העמוק"; HE 8:14); `wielwili` – wellu- "meadow", d.-l. ("הַכַּר"; TE 28); `lē` – "not!" ("אַל").
 - **תרגומים:** HPM: "In Krankheit sei nicht in der tiefen Wiese (verschwunden)!" – הפועל חסר; HPM משלים בגוף שני, והעברית בגוף ראשון בסוגריים (האדם מבקש שלא יגיע אל הכר).
 - **הערות:** "הכר העמוק" הוא אחו העולם התחתון: בתפיסה החתית הנפש המתה רועה בכר ובאחו (כך גם בטקסי המוות המלכותיים). החולה מבקש שלא ירד לשם.
 

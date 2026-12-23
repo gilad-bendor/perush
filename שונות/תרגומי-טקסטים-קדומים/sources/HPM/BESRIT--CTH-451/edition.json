@@ -1,0 +1,497 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 451",
+"citation": "S. Görke (ed.), hethiter.net/: CTH 451 (TX 08.06.2015, TRde 08.06.2015)",
+"sections": [
+{
+"id": "§1",
+"title": "§1",
+"hl": ""
+},
+{
+"id": "§2",
+"title": "§2",
+"hl": ""
+},
+{
+"id": "§3",
+"title": "§3",
+"hl": ""
+},
+{
+"id": "§4",
+"title": "§4",
+"hl": ""
+},
+{
+"id": "§5",
+"title": "§5",
+"hl": ""
+},
+{
+"id": "§6",
+"title": "§6",
+"hl": ""
+},
+{
+"id": "§7",
+"title": "§7",
+"hl": ""
+},
+{
+"id": "§8",
+"title": "§8",
+"hl": ""
+},
+{
+"id": "§9",
+"title": "§9",
+"hl": ""
+},
+{
+"id": "§10",
+"title": "§10",
+"hl": ""
+},
+{
+"id": "§11",
+"title": "§11",
+"hl": ""
+},
+{
+"id": "§12 ",
+"title": "§12 ",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§1",
+"hl": "",
+"master": "lilauwarr=a anda appanz[i]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 1'",
+"⸢li-la-u-wa-ar-ra⸣ ⸢an-da⸣ ⸢ap-pa-an⸣-z[i]1 ¬¬¬"
+]
+],
+"tr": "Und das Besänftigung(sritual) bezieht man ein.1",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§2",
+"hl": "",
+"master": "INA U4.5.KAM=ma mugāuwar=pat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 2'",
+"I-NA U4.5.KAM-ma mu-ga-a-u-wa-ar-pát2 ¬¬¬"
+]
+],
+"tr": "Am 5. Tag genau ein Anstachelungsritual.2",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§3",
+"hl": "",
+"master": "INA U4.6.KAM=ma mugāuar=pat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 3'",
+"I-NA U4.6.KAM-ma mu-ga-a-u-ar-pát ¬¬¬"
+]
+],
+"tr": "Am 6. Tag genau ein Anstachelungsritual.",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§4",
+"hl": "",
+"master": "INA U4.7.KAM=ma mugānzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 4'",
+"I-NA U4.7.KAM-ma mu-ga-a-an-zi"
+]
+],
+"tr": "Am 7. Tage aber stachelt man (die Gottheit) an",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§4",
+"hl": "",
+"master": "mugāuarr=a šarā danz[i]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 5'",
+"⸢mu⸣-ga-a-u-ar-ra ša-ra-a da-an-z[i] ¬¬¬"
+]
+],
+"tr": "und nimm[t] (die für) das Anstachelungsritual (notwendigen Materialien) hoch.3",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§5",
+"hl": "",
+"master": "ta āppāi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 6'",
+"ta a-ap-pa-a-i ==="
+]
+],
+"tr": "Es ist fertig.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§6",
+"hl": "",
+"master": "ḫaštai=ma tūwaza kuit KUR-az udan",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 7'",
+"ḫa-aš-ta-i-ma tu-u-wa-za ku-it KUR-az ú-da-an3"
+]
+],
+"tr": "Den Knochen aber, die von weitem aus dem Land hergebracht sind,",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§6",
+"hl": "",
+"master": "nu kuitman U4.KAM{ḪI.A} mukišnaš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 8'",
+"nu ku-it-ma-an U4.KAM{ḪI.A} mu-kiš-na-aš"
+]
+],
+"tr": "gibt man, solange die Tage des Anstachelungsrituals sind,",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§6",
+"hl": "",
+"master": "nu=šši U4.KAM-tili SISKUR kišan peškanz[i]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 9'",
+"nu-uš-ši (Rasur) U4.KAM-ti-li SISKUR kiš-an pé-eš-kán-z[i]4 ¬¬¬"
+]
+],
+"tr": "das tägliche Opfer folgendermaßen:4",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§7",
+"hl": "",
+"master": "IGI-zi=an U4.KAM-ti kuwapi :lilanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 10'",
+"IGI-zi-ia-an U4.KAM-ti ku-wa-pi :li-la-an-zi"
+]
+],
+"tr": "Sobald man ihn am ersten Tag besänftigt,",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§7",
+"hl": "",
+"master": "nu=kan 1 UDU ANA {D}UTU DINGIR{MEŠ} ŠAMÊ=ia [šip]anti?",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 11'",
+"nu-kán 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-ME-E-ia [ši-p]a?-an-ti"
+]
+],
+"tr": "[opf]ert er 1 Schaf dem Sonnengott und den Göttern des Himmels.",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§7",
+"hl": "",
+"master": "1 UDU=ma ANA {D}allani taknaš {D}UTU-i [taknašš]=a DINGIR{MEŠ} BAL-ti",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 12'",
+"1 UDU-ma A-NA {D}al-la-ni ták-na-aš {D}⸢UTU-i⸣ [ták-na-aš-š]a DINGIR{MEŠ} BAL-ti"
+]
+],
+"tr": "1 Schaf aber opfert er der Allani, der Sonnengöttin der Erde, und den Göttern [der Erde].5",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§7",
+"hl": "",
+"master": "[1 UDU=m]a=kan ANA {D}āra BAL-ti",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. 14'",
+"[1 UDU-m]a-kán A-NA {D}a-a-ra BAL-ti (Tafelende)"
+]
+],
+"tr": "[1 Schaf ab]er opfert er Ara.6",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§8",
+"hl": "",
+"master": "[kuit=w]a=šši kuit ēššūeni",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 1",
+"[ku-it-w]a-⸢aš⸣-ši ku-it e-eš-šu-u-e-ni"
+]
+],
+"tr": "„[Was] auch immer wir ihm bewirken,",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§8",
+"hl": "",
+"master": "[nu=war=a]t=ši āra ēšdu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 2",
+"[nu-wa-ra-a]t-ši a-a-ra e-eš-du"
+]
+],
+"tr": "[e]s soll ihm rechtens sein!“7",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§8",
+"hl": "",
+"master": "[x x x x]=kan 8 UDU akkantaš ZI-ni BAL-t[i]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 3",
+"[x x x x]-kán 8 UDU ak-kán-ta-aš ZI-ni BAL-t[i]5 ¬¬¬"
+]
+],
+"tr": "[ … ] 8 Schafe opfer[t er] der Seele des Toten.",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§9",
+"hl": "",
+"master": "lukkatti=ma 1 UDU ANA {D}UTU DINGIR{MEŠ} ŠAMÊ=ia BAL-ti",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 4",
+"lu-uk-kat-ti-ma 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-ME-E-ia BAL-ti6"
+]
+],
+"tr": "Am nächsten Morgen aber opfert er 1 Schaf dem Sonnengott und den Göttern des Himmels.",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§9",
+"hl": "",
+"master": "1 UDU=ma=kan taknaš {D}UTU-i {D}allāni taknašš=a DINGIR{MEŠ}-aš BAL-ti",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 5",
+"1 UDU-ma-kán ták-na-aš {D}UTU-i {D}al-la-a-ni ták-na-aš-ša DINGIR{MEŠ}-aš BAL-ti"
+]
+],
+"tr": "1 Schaf aber opfert er der Sonnengöttin der Erde, Allani, und den Göttern der Erde.",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§9",
+"hl": "",
+"master": "1 UDU=ma=kan ANA {D}āra BAL-ti",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 7",
+"1 UDU-ma-kán A-NA {D}a-a-ra BAL-ti"
+]
+],
+"tr": "1 Schaf aber opfert er Ara.",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§9",
+"hl": "",
+"master": "1 GU4 āšgaš=ma=kan 8 UDU=ia akkantaš ZI-ni BAL-ti",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 8",
+"1 GU4 a-aš-ga-aš-ma-kán 8 UDU-ia ak-kán-ta-aš ZI-ni BAL-ti7"
+]
+],
+"tr": "1 Rind des Tores1 und 8 Schafe opfert er der Seele des Toten.",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§10",
+"hl": "",
+"master": "INA U4.3.KAM=ma 1 UDU ANA {D}UTU DINGIR{MEŠ} ŠAMÊ=ia 1 UDU=ma=kan taknaš {D}UTU-i {D}allāni taknašš=a DINGIR{MEŠ}-aš BAL-ti",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 9",
+"I-NA U4.3.KAM-ma 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-ME-E-ia8 1 UDU-ma-kán ták-na-aš {D}UTU-i {D}al-la-a-ni ták-na-aš-ša DINGIR{MEŠ}-aš BAL-ti"
+]
+],
+"tr": "Am 3. Tage aber opfert er 1 Schaf dem Sonnengott und den Göttern des Himmels, 1 Schaf aber der Sonnengöttin der Erde, Allani, und den Göttern der Erde.",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§10",
+"hl": "",
+"master": "1 UDU=ma=kan ANA {D}āra B[AL-ti]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 11",
+"1 UDU-ma-kán A-NA {D}a-a-ra B[AL-ti]9"
+]
+],
+"tr": "1 Schaf aber op[fert er] Ara.",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§10",
+"hl": "",
+"master": "1 GU4 NIGA=ma=kan 8 UDU=ia akkantaš ZI-ni BAL[-ti]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 12",
+"1 GU4 NIGA-ma-kán 8 UDU-ia ak-kán-ta-aš ZI-ni BAL[-ti]10 ¬¬¬"
+]
+],
+"tr": "1 fettes Rind aber und 8 Schafe opfe[rt er] der Seele des Toten.",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§11",
+"hl": "",
+"master": "INA U4.4.KAM=ma=kan 1 UDU ANA {D}UTU DINGIR{MEŠ} ŠAMÊ[=ia ] 1 UDU ANA {D}allāni taknaš {D}UTU-i taknašš=a [DINGIR{MEŠ}-aš] 1 UDU ANA {D}āra 1 GU4 āšgaš 8 UDU ŠÀ x[ … ] akkantaš ZI-ni [BAL-ti]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 13",
+"I-NA U4.4.KAM-ma-kán 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-ME-⸢E⸣[-ia ] 1 UDU A-NA {D}al-la-a-ni ták-na-aš {D}UTU-i ták-na-aš-ša [DINGIR{MEŠ}-aš]11 1 UDU A-NA {D}a-a-ra 1 GU4 a-aš-ga-aš 8 UDU ŠÀ x[ … ] ak-kán-ta-aš ZI-ni [BAL-ti] ¬¬¬"
+]
+],
+"tr": "Am 4. Tage aber [opfert er] 1 Schaf dem Sonnengott [und] den Göttern des Himmels, 1 Schaf der Allani, der Sonnengöttin der Erde, und [den Göttern] der Erde, 1 Schaf für Ara, 1 Rind des Tores, 8 Schafe … der Seele des Toten.",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§12 ",
+"hl": "",
+"master": "INA U4.5.KAM=ma 1 UDU ANA {D}UTU DINGIR{MEŠ} ŠAM[Ê=ia ] 1 UDU ANA {D}allāni takna[š … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. 17",
+"I-NA U4.5.KAM-ma 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-M[E-E-ia ] 1 UDU A-NA {D}al-⸢la-a⸣-ni ⸢ták-na⸣[-aš … ] (Text bricht ab.)"
+]
+],
+"tr": "Am 5. Tag aber [ … ] 1 Schaf dem Sonnengott [und] den Göttern des Himm[els], 1 Schaf der Allani, [der Sonnengöttin der] Erde …",
+"trlang": "DE"
+}
+],
+"notes": {
+"§1:1": "Lesung nach Otten H. 1958b, 98, mit Verweis auf KUB 39.12 10.",
+"§1:T1": "Vgl. CHD L-N 58.",
+"§2:2": "mu- über Rasur.",
+"§2:T2": "Siehe zu dieser Bedeutung zuletzt Melchert H.C. 2010f.",
+"§4:T3": "Siehe hierzu Melchert H.C. 2010f, 209.",
+"§6:3": "-da-an ist auf Rand geschrieben.",
+"§6:4": "-kán-zi ist auf Rand geschrieben.",
+"§6:T4": "Nach Otten H. 1958b, 99; so auch Haas V. 1994a, 218; anders CHD L-N 58: „In case the bones must be brought from a distant land, during the days of mukeššar they give sacrifices for him daily as follows.“ und HW2 Ḫ 427: „Was aber die Gebeine (betrifft), (die) aus fernem Land hergebracht (worden sind), - solange die Tage des Klagerituals (dauern), gibt man ihm (dem Toten) Tag für Tag folgendes als Opfer“.",
+"§7:T5": "Zur Frage des Verhältnisses der Sonnengöttin der Erde und Allani siehe Lorenz U. 2008a, bes. 504f.",
+"§7:T6": "Siehe zu dieser Gottheit Otten H. 1958b, 99 Anm. 2 („vielleicht deifizierter Begriff ara- „Wohl, Recht, Angemessenes“), Cohen Y. 2002a, 41-44 („positive abstact quality, namely, āra“). Von Laroche E. 1946-1947a, 45, als hurritische Gottheit gelistet.",
+"§8:5": "Auf Rand geschrieben.",
+"§8:T7": "Vgl. Cohen Y. 2002a, 36, 43: „Let whatever we will perform for him, be considered acceptable to him!“",
+"§9:6": "Auf Rand geschrieben.",
+"§9:7": "Auf Rand geschrieben.",
+"§9:T1": "So auch Kloekhorst A. 2014a, 631.",
+"§10:8": "Zeichen ist auf Rand geschrieben.",
+"§10:9": "Auf Rand geschrieben.",
+"§10:10": "Auf Rand geschrieben.",
+"§11:11": "Auf Rand geschrieben.",
+"T1": "So auch Kloekhorst A. 2014a, 631.",
+"T2": "Siehe zu dieser Bedeutung zuletzt Melchert H.C. 2010f.",
+"T3": "Siehe hierzu Melchert H.C. 2010f, 209.",
+"T4": "Nach Otten H. 1958b, 99; so auch Haas V. 1994a, 218; anders CHD L-N 58: „In case the bones must be brought from a distant land, during the days of mukeššar they give sacrifices for him daily as follows.“ und HW2 Ḫ 427: „Was aber die Gebeine (betrifft), (die) aus fernem Land hergebracht (worden sind), - solange die Tage des Klagerituals (dauern), gibt man ihm (dem Toten) Tag für Tag folgendes als Opfer“.",
+"T5": "Zur Frage des Verhältnisses der Sonnengöttin der Erde und Allani siehe Lorenz U. 2008a, bes. 504f.",
+"T6": "Siehe zu dieser Gottheit Otten H. 1958b, 99 Anm. 2 („vielleicht deifizierter Begriff ara- „Wohl, Recht, Angemessenes“), Cohen Y. 2002a, 41-44 („positive abstact quality, namely, āra“). Von Laroche E. 1946-1947a, 45, als hurritische Gottheit gelistet.",
+"T7": "Vgl. Cohen Y. 2002a, 36, 43: „Let whatever we will perform for him, be considered acceptable to him!“"
+}
+}
