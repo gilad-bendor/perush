@@ -492,7 +492,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
-| `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar(?!-ši)` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
+| `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar(?!-ši\|-a[nš])` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
 | `ḫattuš(?!il)\|ḫa-at-tu-š(?!i-l)\|ḫa-at-〈tu〉-š` | `חַתּוּשָׁה` | | Ḫattuša, the capital (the Hittite name); not the king Ḫattušili (`(?!il)`, 2026-12-21: the prayers' row `חַתּוּשִׁילִי`). |
 | `\{uru\}lu(?:w\|y\|ī)` | `לוּוִיָּה` | ★ | Luwiya (unvocalized `לוויה` = funeral). |
 | `arinn` | `אֲרִינָּה` | | |

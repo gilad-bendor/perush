@@ -43,6 +43,8 @@ KEYs and bases:
   IN   the Instructions for Temple Personnel (CTH 264): our composite, `9-…/composite-IN.tsv` (labels "<§>.<n>")
   RC PB (kingship), D1 D8 D10 D12 BT JS (the dead), DG NG (the deep gods, the new temple), OA QV (oracle and vows):
        `טקסים-חתיים/` projects 2–5 (Round 11 run 4); OMIT = the sections left out as too damaged
+  AT (Anitta), HA HT PC (Ḫattušili I), TP (Telipinu), AH (Ḫattušili III): `כתבי-המלכים-החתיים/` (Round 12 run 3), KINGS_KEYS; they read the
+       law, ritual, myth and prayer tables and `כתבי-המלכים-החתיים/renderings.md`; NAME_ALIAS = names written with logograms
   AS   Ašḫella (HPM CTH 394)  UH Uḫḫamuwa (CTH 410)  PU Puliša (CTH 407)  AM Ambazzi (CTH 391.1)  AM2 (CTH 391.2)
 Annotated file: <project>/annotated-<KEY>.rtl.md. The machine-read tables (names H2, reserved H3, gated H4, formulas H5,
 traps H6, selftest H9) are read from BOTH corpus renderings files (`חוקים-ובריתות/renderings.md` §H…,
@@ -184,7 +186,7 @@ UNITS = {
     "OA": (P_VOW, "חקירת האותות על האל של אַרוּשְׁנָה (CTH 566)", "hdivt", "HPM/HDIVT--CTH-566", ""),
     "QV": (P_VOW, "חלומות ונדרים של הזוג המלכותי (CTH 584)", "comp", "composite-QV.tsv", "CTH-584"),
     # Round 12 run 3 (2026-12-23): the Hittite kings speak – our composites, and HPM's score of the Apology
-    "AT": (P_ANI, "דברי אָנִיתָּה, מלך קוּשָּׁר (CTH 1)", "comp", "composite-AT.tsv", "CTH-1"),
+    "AT": (P_ANI, "דברי אַנִיתָּה, מלך קוּשָּׁרָה (CTH 1)", "comp", "composite-AT.tsv", "CTH-1"),
     "HT": (P_HAT, "הצוואה של חַתּוּשִׁילִי הראשון (CTH 6)", "comp", "composite-HT.tsv", "CTH-6"),
     "HA": (P_HAT, "מעשי חַתּוּשִׁילִי הראשון (CTH 4)", "comp", "composite-HA.tsv", "CTH-4"),
     "PC": (P_HAT, "סיפורי ההיכל (CTH 8)", "comp", "composite-PC.tsv", "CTH-8"),
@@ -215,7 +217,7 @@ NIQ = "֑-ֽֿ-ׇ"
 RITUAL_GLOSS_FOLDERS = ["CTH-394", "CTH-410", "CTH-407", "CTH-391", "CTH-757"]
 REND = [os.path.join(ROOT, LAWS, "renderings.md"), os.path.join(ROOT, RIT, "renderings.md"),
         os.path.join(ROOT, MYTH, "renderings.md"), os.path.join(ROOT, PRAY, "renderings.md"),
-        os.path.join(ROOT, RIT, "renderings--kingship-and-dead.md")]
+        os.path.join(ROOT, RIT, "renderings--kingship-and-dead.md"), os.path.join(ROOT, KINGS, "renderings.md")]
 MYTH_KEYS = ("IL", "HE", "KU", "UL", "SR", "ZA", "AP", "EL", "TE", "SG", "LI", "AZ", "MU", "LA", "SI", "GI")  # the myth renderings' H-tables apply to these only;
 # the law and ritual files' H-tables apply to every Hittite text (2026-10-30, Round 5 run 2)
 PRAYER_KEYS = ("ST", "SH", "KZ", "KP", "AA", "AR", "TL", "PP", "MP", "GA", "MW", "MK", "HP", "PD", "UT")
@@ -223,6 +225,14 @@ PRAYER_KEYS = ("ST", "SH", "KZ", "KP", "AA", "AR", "TL", "PP", "MP", "GA", "MW",
 # reservations, the dark earth) and their own (the Psalms' and Job's vocabulary, renderings §H…)
 RITE_KEYS = tuple(k for p in (P_KING, P_DEAD, P_DEEP, P_VOW) for k in PROJECT_ORDER[p])
 # the rites of kingship and the dead (Round 11 run 4) read the law, ritual and myth tables and their own (the fifth file)
+KINGS_KEYS = tuple(k for p in (P_ANI, P_HAT, P_TEL, P_APO) for k in PROJECT_ORDER[p])
+# the historical texts (Round 12 run 3) read the first four files and their own (the sixth); part II adds its projects here
+NAME_ALIAS = [  # names written with logograms, whose parts would fire the gods' and cities' rows (KINGS_KEYS only)
+    (r"\{m\} ?(?:\{d\} ?(?:sîn|xxx|30)|arma)-\{d\} ?(?:[iị]škur|u)\b", "{m}armatarḫunta"),
+    (r"\{uru\} ?\{d\} ?u-", "{uru}tarḫuntašša-"), (r"\{m\}urḫi-\{d\} ?u\b", "{m}urḫiteššup"),
+    (r"\{m\} ?\{d\} ?lamma", "{m}kurunta"), (r"\{f\} ?dingir(?:\{meš\})?-ir", "{f}maššanauzzi"),
+    (r"\{m\}šip+a-lú", "{m}šippaziti"), (r"\{m\.d\}(?:10|u)-mi-im-ma", "{m}tarḫumimma"),
+    (r"\{d\}utu-me-et", "{d}utu-ši")]  # PC 4.4 "my Sun", the title
 DOSSIER_DIR = os.path.join(ROOT, "מיתוסים-אוגריתיים", "3-תיק-היום-החמישי")
 # The fifth-day dossier's excerpts copied from the myth corpus (checked by `verify <KEY>`): KEY → (the dossier's annotated
 # file, span). IL: the dossier's KBo 3.7 i 9–20 (tablet lines, TLHdig) = our clauses 8–17, compared with the Hebrew joined
@@ -265,9 +275,15 @@ def fold(s):
     return " ".join(out)
 
 
+def alias(f):
+    for rx, name in NAME_ALIAS:
+        f = re.sub(rx, name, f)
+    return f
+
+
 def src_forms(key, text):
     """The forms of a base line the names / formulas regexes are tried on: the flat line, and for a composite also folded."""
-    f = flat(text)
+    f = alias(flat(text)) if key in KINGS_KEYS else flat(text)
     return [f, fold(f)] if UNITS[key][2] == "comp" else [f]
 
 
@@ -389,6 +405,9 @@ def _hpm_rows(key, kind, pre, base, idx, done):
     for c in d["clauses"]:
         if (f"{pre} {c['sec']}" if pre else c["sec"]) in OMIT.get(key, ()):
             continue
+        if kind == "hist" and not c["master"].strip() and out:
+            out[-1]["mss"] = out[-1]["mss"] + c["mss"]  # HPM misnumbered one copy's line of CTH 81 [27] as [7]
+            continue
         words = []
         if c["words"]:
             words = [(w[0], w[2] if len(w) > 2 else "", w[1]) for w in c["words"] if w[0] not in ("…", "[…]", "[…", "…]")]
@@ -445,7 +464,8 @@ def license_text(key, lab):
         lems += " | " + lems.replace("=", "") + " | " + fold(flat(r["text"]))
     # an empty composite (HPM's `b` clauses, MW 131b …): the manuscripts' lines license the gates (2026-12-22)
     txt = r["text"] if r["text"].strip() else " ".join(m[2] for m in r["mss"])
-    return f"{flat(txt)} | {lems}"
+    txt = alias(flat(txt)) if key in KINGS_KEYS else flat(txt)
+    return f"{txt} | {lems}"
 
 
 # ---------------------------------------------------------------- annotated files
@@ -522,7 +542,9 @@ def _rend_for(key):
     if key is None:
         return REND
     if key in RITE_KEYS:
-        return REND[:3] + REND[4:]  # not the prayers' tables
+        return REND[:3] + REND[4:5]  # not the prayers' tables
+    if key in KINGS_KEYS:
+        return REND[:4] + REND[5:]
     if key in PRAYER_KEYS:
         return REND[:4]
     return REND[:3] if key in MYTH_KEYS else REND[:2]

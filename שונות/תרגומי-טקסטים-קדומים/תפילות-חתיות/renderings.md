@@ -117,7 +117,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 | `murši` | `מוּרְשִׁילִי` | | Muršili ({m}Murši-DINGIR-LIM too) |
 | `šuppiluliu\|šu-up-pí-lu-li-u` | `שׁוּפִּילוּלִיוּמָה` | | |
 | `[dt]utḫaliy\|[dt]u-ut-ḫa-li` | `תּוּדְחַלִיָּה` | | |
-| `arnu(?:w)?an[dt]` | `אַרְנוּוַנְדָּה` | | |
+| `(?<!m)arnu(?:w)?an[dt]` | `אַרְנוּוַנְדָּה` | | |
 | `ašmunikal` | `אַשְׁמוּנִיקַל` | | |
 | `kan\(?tuzi\)?l\|kantuzil` | `קַנְטוּזִילִי` | | (KZ 4 writes `kan(tuzi)li`) |
 | `muwatall\|\{m\}nir\.gál` | `מוּוַתַּלִּי` | | |
@@ -133,7 +133,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 | `kummann` | `קוּמַנִּי` | | |
 | `\{uru\}ḫal(?:ab\|pa\|-pa)` | `חַלַבּ` | | Aleppo |
 | `šam[uū]ḫ` | `שָׁמוּחָה` | | |
-| `šarišš` | `שַׁרִישָּׁה` | | |
+| `(?<!š)šarišš` | `שַׁרִישָּׁה` | | |
 | `\{uru\}ḫurm` | `חוּרְמָה` | | |
 | `ḫ[uū]pišn` | `חוּפִּישְׁנָה` | | |
 | `zip+(?:a)?l+a?nd\|ziplant` | `זִיפַּלַנְדָּה` | | (the law row reads only *Zippalanta*) |
