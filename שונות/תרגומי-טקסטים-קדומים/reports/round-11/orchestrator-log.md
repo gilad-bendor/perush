@@ -26,3 +26,5 @@ No run of this round waits for the user's approval.
 - 2026-12-22 22:48 UTC: the round started; quota `allowed` (five_hour). Bases probed: VedaWeb book 5, the ETCSL zip (whole, 808 files; every
   text of run 2 in it), GRETIL's Chāndogya, HPM's BESRIT index, Kanripo KR1a0001 (`master/KR1a0001_001.txt`), zh.wikisource all answer.
 - 2026-12-22 22:51 UTC: the hourly watchdog created (`25 * * * *`, `trig_012Wrjf2q2rxavDNgDAL6koE`); runs 1, 2, 3 launched, one agent each.
+- 2026-12-22 ≈ 23:15 UTC: **the 5-hour limit stopped all three runs** (24 minutes in: Round 10 had used most of that window; the weekly limit stood at 43%). Pushed by then: the set-ups of runs 2 and 3; nothing of run 1. Reset 00:20 UTC.
+- 2026-12-23 00:26 UTC: the watchdog's first firing after the reset found the three failed turns; quota `allowed` (next 5-hour reset 05:20 UTC); runs 1, 2, 3 resumed.
