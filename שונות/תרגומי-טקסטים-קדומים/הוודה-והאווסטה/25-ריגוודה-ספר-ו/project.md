@@ -57,6 +57,7 @@ Part 4 (reviewer 1): an accusative without `את`; a word of the text put inside
 Part 5 (reviewer 1): a verb supplied although the line before governs both objects; a vocative heard as another man's epithet; plene words with a second reading (`אמות` "mothers" / "forearms", `חפץ`, `גוויות`); an intro that states the commentators' view as the line's; a header that names a translation nobody compared.
 Part 6 (reviewer 2, a fresh reader: 39 lines): a vocative after a noun is heard as its epithet; a genitive or particle (*te*, *ná*, *yád*, *ápi*) attached to the wrong word; objects without `את`; bare words with a second reading (`בעז` "in a goat", `לגדול`, `התקפים`); a heading that cuts across a tercet; an intro that tells a wish as a fact.
 Part 7 (reviewer 2): a title that says more than the lines; a lost case or small word (*hí*); a second Hebrew where `lexmap` has one (*purūtáma*); a fixed word that says something else in its new line; a note that gives Jamison a view the commentary does not hold.
+Part 8 (reviewer 2): a phrase or lemma already in `lexmap` rendered anew; an epithet or a relative clause landing on the wrong noun; a supplied word where the text has its own.
 
 ### For the consistency pass (the coordinator's list)
 - `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
@@ -64,6 +65,7 @@ Part 7 (reviewer 2): a title that says more than the lines; a lost case or small
 - `אמותיו` "his mothers" (3.1.7d, 7.3.9c) is heard as "his forearms": vocalize or `אימותיו`.
 - *dāmán* `נתינה` / "giver" (6.44.2b); *ardhá* `לחצי` (6.44.18d, 2.30.5d) / `צד` (4.32.1b, 6.27.5d); `תְּקָפִים` vocalized in 3.3.5c, 3.26.4a, 3.31.13d, 4.19.4b. **Parts 1–5 (reviewer 1 alone) get a second reading by a fresh agent, above all for the slips of part 6's list.**
 - *prámati* `דאגה` (7.29.4d, 2.29.2a, 4.16.18c), heard as "worry"; *dādhāra* `החזיק` (6.44.24d, 6.47.4d) past, or present as in 3.59.1b.
+- 2.40.5c `עזרו` without niqqud (6.52.16a has `עִזְרוּ`); 2.41.6b *dā́nunas pátī* `אדוני המתן` against `נטף` in Books 5 and 6.
 
 <!-- The translators insert their sections here, above "## Parallels index". -->
 
@@ -868,20 +870,22 @@ Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griff
 | **6.48.16c** | `האיבות הָרָעוֹת של הָאָרִי!` | first copy: **6.59.8b copies it** |
 | 6.48.17 | 17cd between `*…(?)*` | no agreement on the stanza; no verb in 17c |
 | 6.48.18a | the god is likened to the skin | the genitive (Jamison); Geldner: the friendship |
-| 6.48.20ab | `הטובה, של הטוב, / תהיה (לנו) ההנהגה` | word order and cases both hard |
+| 6.48.20ab | `טובה, של הטוב, / תהיה ההנהגה, נדיבה` | two predicates (review); Geldner: attributive |
 | 6.48.21a | `אשר` | left open; Jamison: Indra |
 | **6.48.22** | `פעם אחת נולדו השמים, …` | every *sakŕ̥t* `פעם אחת`; √*jan* `נולד`, never "made" or "created" (Griffith) |
 | 6.49.1d = 6.51.10c | `טובי־השלטון – וַרוּנָה, מִיטְרָה, אַגְנִי.` | first copy |
 | 6.49.2d *yájadhyai* | `לזבוח` | who worships whom is open (Geldner: I; Jamison: Agni) |
 | 6.49.6cd, 8ab | `*העומד של הנע (?)*`; `*עשוי בחשק, הוא השיג את הזמר (?)*` | addressees change; who reaches whom is open |
 | 6.49.7a *pā́vīravī* | `*בת־הברק (?)*` | Griffith; Geldner: "daughter of Pavīru" |
-| 6.49.12cd | `הוא יַגִּיעַ אל גופו … את המלהיבות` | causative *pispr̥śati* (Jamison) |
-| 6.49.15e *ā́devīḥ* | `*המסורים לָאֵלִים (?)*` | Zurich's own lemma, Griffith; Geldner, Renou: "godless" |
-| 6.50.3cd | the objects of `עֲשׂוּ` stand in 3ab | Jamison; Geldner, Renou supply a verb there |
+| 6.49.12cd | `הוא יַגִּיעַ (אותן) אל גופו … – את המלהיבות` | causative *pispr̥śati* (Jamison), as 6.15.18d |
+| 6.49.15e *ā́devīḥ* | `*דבקי־הָאֵלִים (?)*` | Zurich's own lemma, as 7.92.4b (review); Griffith; Geldner, Renou: "godless" |
+| 6.50.3cd | the objects of `תעשו` stand in 3ab | Jamison; Geldner, Renou supply a verb there |
 | 6.50.5b *abhyardhayájvan* | `*שזובחים לו לחוד (?)*` | Renou; Jamison the opposite: with half the sacrifice |
 | 6.50.5d *právikte* | `*הנסערת (?)*` | √*vij* (Grassmann, Jamison); "chosen" (Geldner, Renou) |
 | 6.50.10c | `שחררתם` | past (Zurich); Oldenberg, Jamison: a request |
-| 6.50.13b | `*הממלא מתנות (?)*` | Geldner; Griffith: "dew" |
+| 6.50.13b | `*הממלא נטף (?)*` | *dā́nu* as 5.31.6d, 5.68.5b (review), Griffith: "dew"; Geldner: gifts |
+| 6.51.4c *divó nr̥̄́n* | `המולכים, גברי השמים` | the fixed phrase (review), Geldner; Jamison: "rule over heaven" |
+| 6.52.17b *mahā́ námasā* | `במזמור, בקידה גדולה` | as 7.12.1a (review); Geldner: "great song" |
 | 6.51.4b *suvasaná* | `*הלבוש הטוב (?)*` | Grassmann, Renou; "good dwelling" (Geldner, Jamison) |
 | **6.51.7ab** | `אַל נשלם על עוון כלפיכם שעשה אחר,` | √*bhuj*, *énas* as 7.52.2; 7b = 7.52.2d |
 | **6.51.8** | `הקידה` six times, twice the subject | *námas* itself, no "power of" added; 8d `לגבור` splits *ā́ vivāse* (8a `לזכות`) |
@@ -918,13 +922,47 @@ the fathers' sour grapes, Jer 31:28 in the numbering of our Bible text (6.51.7a)
 
 ### Proposals for the shared renderings
 - **New words, 6.48:** *hiná* `כי`; *túc* `צאצאים`; *áprayutvan* `שאינו מתרשל (?)`; *ánapasphura* `שאינה בועטת`; *viśvádohas* `חולבת־הכל`; *sr̥prábhojas* `שמזונו חלקלק (?)`; *apikarṇá* `באוזן`; *dadhanvánt* `מלא־החלב־החמוץ`; *súpūrṇa* `המלא היטב`; *vr̥trahá* `הורג־וְרִטְרָה`; *Kākambīra* `קָאקַמְבִּירָה` (by hand).
-- **6.49:** *suvratá* `טוב־התקנות`; √*sumnay* `שוחר־חסד`; *ádr̥ptakratu* `שרצונו מפוכח`; *br̥hádrayi* `רם־העושר`; *rathaprā́* `ממלא־המרכבה`; *virúkmant* `מנצנץ`; *parjányāvā́ta* `פַּרְגַ'נְיָה ורוּחַ`; *pā́vīravī* `בת־הברק (?)`; *citrā́yus* `שחייה מבהיקים`; *vīrápatnī* `אשת הגיבור`; *durādhárṣa* `שקשה לתקוף`; *páripati* `האדון־מסביב`; *prathamabháj* `שחלקו ראשון`; *ŕ̥bhva* `מיומן`; *paśurákṣi* `שומר־הבהמות`; *ā́deva* `המסור לָאֵלִים (?)`.
-- **6.50:** *abhikṣadā́* `הנותן בלי שיבקשו (?)`; *dvijánman* `כפול־לידה`; *árbha* `קטן`; *bādhá* `לחץ`; *abhyardhayájvan* `שזובחים לו לחוד (?)`; *dátravant* `רב־מתן`; *pápri* `ממלא`.
+- **6.49:** *suvratá* `טוב־התקנות`; √*sumnay* `שוחר־חסד`; *ádr̥ptakratu* `שרצונו מפוכח`; *br̥hádrayi* `רם־העושר`; *rathaprā́* `ממלא־המרכבה`; *virúkmant* `מנצנץ`; *parjányāvā́ta* `פַּרְגַ'נְיָה ורוּחַ`; *pā́vīravī* `בת־הברק (?)`; *citrā́yus* `שחייה מבהיקים`; *vīrápatnī* `אשת הגיבור`; *durādhárṣa* `שקשה לתקוף`; *páripati* `האדון־מסביב`; *prathamabháj* `שחלקו ראשון`; *ŕ̥bhva* `מיומן`; *paśurákṣi* `שומר־הבהמות`; *ā́deva* `דבק־הָאֵלִים (?)`, as 7.92.4b.
+- **6.50:** *abhikṣadā́* `הנותן בלי שיבקשו (?)`; *dvijánman* `כפול־לידה`; *árbha* `קטן`; *bādhá* `לחץ`; *abhyardhayájvan* `שזובחים לו לחוד (?)`; *dátravant* `רב־מתן`; *pápri* `ממלא`; *dā́nu* 2 `נטף (?)`.
 - **6.51:** *gopá* `רועה`; *ádabdhadhīti* `שהגותו לא הונתה`; *suvasaná* `לבוש טוב (?)`; *vr̥kī́* `זאבה`; √*ci* 2 `העניש`; *pastyasád* `יושב־הבית`; *vakmarā́jasatya* `מלך־הנאום באמת (?)`; *sadmán* `מושב`; *bhā́radvāja* `בן בְּהַרַדְוָאגַ'ה`; *daviṣṭhá* `הרחוק ביותר`; *sakhitvaná* `רֵעוּת`; *svastigā́* `ההולך אל השלום`.
 - **6.52:** *atiyājá* `זבח־היתר (?)`; *yaṣṭár* `זובח`; *abhiśastipā́* `שומר מן ההשמצה`; *tváṣṭr̥mant* `עם תְּוַשְׁטָר`; *vayunaśás* `לפי המנהגים`; *iṣí* `רענון`; *agnī-parjanya* `אַגְנִי ופַּרְגַ'נְיָה`.
 - **Recorded split:** *ā́* √*van* desid. `מבקש לזכות` / `מבקש לגבור` (6.51.8a, 8d). **Collisions:** *túc* and *prajā́* `צאצאים`; *hiná* and *hí* `כי`; *sakhitvaná* `רֵעוּת` beside *mitrá* `רֵעַ`.
 
 ### Lessons for the guidelines
 - None new.
+
+### Review (reviewer 2)
+**Order.** Reading 0 was kept for all five hymns: `blind-RV6.48-52.tsv` (336 lines) was written from the Zurich files, `gra` and `mw` alone, before the translator's points, our files, this section, `tr` or Jamison were opened.
+**19 `>` lines changed:** 5 for fidelity, 6 for consistency, 8 for the Hebrew.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| **1. Fidelity** | | | |
+| 6.48.20a, 20b | `הטובה, של הטוב, / תהיה (לנו) ההנהגה, הנדיבה` | `טובה, של הטוב, / תהיה ההנהגה, נדיבה` | read as predicates the two feminines need no supplied "us"; Geldner's attributive reading in the note |
+| 6.50.3c | `עֲשׂוּ` | `תעשו` | *karathaḥ* is a subjunctive (Zurich) |
+| 6.51.12d | `מוקיר` | `הוקיר` | perfect *vavanda*, as 3.54.4d, 5.25.9b |
+| 6.52.9b | `אשר (הם בני) האלמוות` | `אשר (הם) של האלמוות` | the genitive alone; "sons" is already in 9a |
+| **2. Consistency** | | | |
+| 6.49.14a, 14b | `את זה … ישים לעונג` | `בזה … ישים עונג` | *cánas* √*dhā* as 6.10.6a (also 2.35.1b, 6.4.2b, 7.38.3c) |
+| 6.49.15e | `*המסורים לָאֵלִים (?)*` | `*דבקי־הָאֵלִים (?)*` | *ā́deva* as 7.92.4b; "godless" stays in the note |
+| 6.50.13b | `*הממלא מתנות (?)*` | `*הממלא נטף (?)*` | *dā́nu* is `נטף` in 5.31.6d, 5.59.8b, 5.68.5b; "gifts" (Geldner) in the note |
+| 6.51.4c | `המולכים על השמים, הגברים` | `המולכים, גברי השמים` | *divó nr̥̄́n* is one phrase (5.54.10b, 6.2.11c; Geldner); Jamison: "rule over heaven", in the note |
+| 6.52.17b | `במזמור גדול, בקידה` | `במזמור, בקידה גדולה` | *mahā́ námasā* as 7.12.1a; Geldner's "great song" in the note |
+| **3. Hebrew** | | | |
+| 6.48.16b | `באוזנך, הלוהט:` | `הלוהט, אקלס נא עתה באוזנך:` | heard as "your glowing ear" |
+| 6.49.12c, 12d | `הוא יַגִּיעַ אל גופו`; a comma | `הוא יַגִּיעַ (אותן) אל גופו`; a dash | heard as "he will arrive"; the verb is causative, as 6.15.18d |
+| 6.50.11b | `הֱיוּ נותנים, רב־הגברים` | `הֱיוּ נותנים – את רב־הגברים` | the epithets of the wealth were cut from it |
+| 6.52.8a, 8b | `(במנה) …, / בתקרובת, מתייצב –` | `(בזו) … – / בתקרובת – מתייצב,` | the noun is in 8b; no second one is needed |
+| 6.52.9a | `ישמעו מקרוב הבנים את השירים שלנו, / אשר` | `ישמעו מקרוב את השירים שלנו – הבנים / אשר` | "who" was attached to the songs |
+| 6.52.16a | `עזרו` | `עִזְרוּ` | heard as a past |
+
+**Intros:** 6.50 no longer calls the words to the waters "the warmest"; 6.52 told as a fact that somebody sacrificed an over-sacrifice, and spoke of anger: now it quotes the three rivals of 1d–2b. Headings unchanged.
+**First copies.** **6.48.16c is confirmed** as `האיבות הָרָעוֹת של הָאָרִי!`: 6.59.8b copies it word for word; the predicative reading ("evil are …", Geldner, Jamison) stays in the note. 6.49.1d = 6.51.10c confirmed. All twelve comparisons with older lines hold (by script).
+**The points weighed.** 6.48.22: every *sakŕ̥t* is `פעם אחת`, the verb is birth, and nothing of a creation stands in line, note or intro. 6.51.7: `עוון כלפיכם שעשה אחר`, with none of the words of sin and pardon anywhere in the part. 6.51.8: *námas* itself is the subject; the split `לזכות` / `לגבור` of *ā́ vivāse* is accepted, since its note says it is an attempt.
+Kept as marked: 6.48.2a, 5b, 14c, 17; 6.49.6cd, 7a, 8b; 6.50.5b, 5d; 6.51.4b, 10d, 14b; 6.52.1d, 5d, 15ab, 16c.
+
+**The commonest slips:** a fixed phrase or lemma that `lexmap` has, rendered anew (*ā́deva*, *cánas* √*dhā*, *divó nr̥̄́n*, *mahā́ námasā*); an epithet or a relative clause that lands on the wrong noun when the Hebrew keeps the Sanskrit order (6.48.16b, 6.50.11b, 6.52.9ab); a supplied word where the text has its own (6.52.8a, 9b); an intro that tells a wish or an accusation as an event.
+**Left to the coordinator:** the near copy 2.40.5c `עזרו להגות שלי` has no niqqud (6.52.16a now has it); 2.41.6b *dā́nunas pátī* `אדוני המתן` stands alone against `נטף` in Book 5 and here.
+`build` done; `verify RV6.48-52 --strict`: no problems; `check_bible_quotes.py`: 0.
 
 ## Parallels index
