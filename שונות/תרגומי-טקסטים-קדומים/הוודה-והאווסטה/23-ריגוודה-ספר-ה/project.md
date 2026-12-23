@@ -154,7 +154,7 @@ quotation against `tr` / Jamison's file (Grassmann's glosses against `gra`), and
 - **Checked and kept:** the negations of 5.2.1c, 4b; 5.2.4d; 5.3.7, 12; 5.4.1, 6, 10; every phrase 5.5 shares with 7.2, 2.3, 3.4; F18.
 
 **For the coordinator:** (1) *kīrí* is `הדל (?)` in 7.21.8a but `מזמר` in 7.97.10c, 7.98.7c, 7.100.4c, 2.12.6b: settle it together with *kīrín* 5.4.10a. (2) *prá* √*vac*
-is `נאמר` in 7.58.6a and 4.32.10a against `הכריז` elsewhere. (3) §11.56 still records the *prá* √*as* collision; add *ásta* `משכן`, *sám* √*i* 2 `קיבץ יחד`.
+is `נאמר` in 7.58.6a and 4.32.10a against `הכריז` elsewhere. (3) §11.57 still records the *prá* √*as* collision; add *ásta* `משכן`, *sám* √*i* 2 `קיבץ יחד`.
 
 ## RV5.7–5.17 (part 2: Agni; the reaper 5.7, the smelter 5.9, the order 5.12, the support 5.15; the refrain F19; translator 1, Round 11 run 1)
 
@@ -986,7 +986,7 @@ translator's name against that translator's stanza, every cross-reference to a t
 - **Intros:** 5.65 (title and text: Mitra "will win", a subjunctive, not "wins"), 5.73 (Atri "will perceive" and "will roll", subjunctives), 5.75.
 - **Checked and kept:** 5.65.4–6; 5.66.1–6; 5.67; 5.68.4–5; 5.69.1–2; 5.70.2–3; 5.73.1–10; 5.74.1–10 (the *paurá* pun is only in the note; 4c–d is left truncated); 5.75.2, 4, 7c; 5.76.1–3; 5.77.1–3 (the negations of 2b are two: "not in the evening", "unwelcome"). No §7.4 words.
 
-**For the coordinator:** (1) formulas for §8: 5.75.1–9e, 5.75.7ab (new wording), 5.66.3a, 5.72.1c = 2c. (2) `כישרון` stands also in 5.38.4a, 4b and 5.43.5b → `כשרון`; and in renderings §11.63 (*dhr̥tádakṣa*).
+**For the coordinator:** (1) formulas for §8: 5.75.1–9e, 5.75.7ab (new wording), 5.66.3a, 5.72.1c = 2c. (2) `כישרון` stands also in 5.38.4a, 4b and 5.43.5b → `כשרון`; and in renderings §11.64 (*dhr̥tádakṣa*).
 (3) 4.3.13d `אל נא ניזון מכשרון של חבר` has the same *mā́ … bhujema*: align → "pay for".
 
 ## RV5.78–5.87 (part 10: the last Aśvin hymn, the man in the tree and the birth charm 5.78; Dawn 5.79–80; Savitṛ 5.81–82; Parjanya 5.83; the Earth 5.84; Varuṇa 5.85; Indra–Agni 5.86; Viṣṇu and the Maruts, the cry 5.87; translator 3, Round 11 run 1)
