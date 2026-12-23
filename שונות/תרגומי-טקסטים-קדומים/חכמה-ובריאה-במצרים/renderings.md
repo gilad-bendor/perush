@@ -431,7 +431,7 @@ parallels table.
 | BR1 3,14 | err | `אני רעייתך אִיסִיס` |
 | BR4 22,2 | err | `ארור אתה, אַפּוֹפִּיס` |
 | BR4 22,2 | err | `טעם נא, אַפּוֹפִּיס! לא זאת לך, רע` |
-| BR5 26,22 | ok | `לא נהיו השמים, לא נהייתה הארץ, לא נוצרו הקרקע והזוחלים במקום ההוא` |
+| BR5 26,22 | ok | `לא נהיו השמים, לא נהייתה הארץ, לא נוצרו הקרקע והזוחלים במקום הזה` |
 | BR5 26,22 | err | `טרם נבראו השמים והארץ` |
 | BR5 27,4 | ok | `יצרתי את כל הזוחלים` |
 | PI 150 | ok | `הם עֲרֵלִים` |
@@ -1549,9 +1549,10 @@ Fixed strings: `ḫr ḥr ḥr=k` `נפול על פניך`; `mꜣꜥ-ḫrw X r Y
 feasts `ראש־החודש`, `חג־השישי`, `חג־החמישה־עשר`, psḏn.tjw `יום־המולד` (NU5).
 
 ### 16.4 The creation, told twice (BR5 26,21–27,6 and 28,20–29,7): one Hebrew wherever the Egyptian is the same
+**Superseded 2026-12-23 by the clause table in `20-…/project.md` ("BR5: the creation, telling 1 / telling 2"): the strings below are the drafts it started from (telling 1 = 26,21–27,6; telling 2 = 28,20–29,6).**
 ḫpr / ḫpr.w / Ḫpr.j is the passage's one pun: `נִהְיָה` / `הֲוָיוֹת` / `חֶפְּרִי` (ḫpr.w is `צורה` in the Book of the Dead: a split by sense). Draft strings, for the first
 telling's translator to confirm: `jnk pw ḫpr m Ḫpr.j` `אני הוא, שנהיה כחֶפְּרִי`; `ḫpr.n=j ḫpr ḫpr(.w)` `כשנהייתי – נהיו ההוויות`; `ꜥšꜣ ḫpr.w m pri̯ m rʾ=j` `רבות ההוויות היוצאות מפי`;
-`nn ḫpr p.t nn ḫpr tꜣ nn qmꜣ sꜣtꜣ ḏdf.t m bw pwy` `לא נהיו השמים, לא נהייתה הארץ, לא נוצרו הקרקע והזוחלים במקום ההוא`; `ṯꜣs.n=j jm=sn m Nw.w m nnw` `קשרתי מהם בנוּן, מתוך רפיון`; `nn gmi̯.n=j bw
+`nn ḫpr p.t nn ḫpr tꜣ nn qmꜣ sꜣtꜣ ḏdf.t m bw pwy` `לא נהיו השמים, לא נהייתה הארץ, לא נוצרו הקרקע והזוחלים במקום הזה`; `ṯꜣs.n=j jm=sn m Nw.w m nnw` `קשרתי מהם בנוּן, מתוך רפיון`; `nn gmi̯.n=j bw
 ꜥḥꜥ.n=j jm` `לא מצאתי מקום לעמוד בו`; `snti̯.n=j m jb=j / m ḥr=j` `ייסדתי בלבי` / `בפניי`; `wꜥ.kw` `לבדי`; `nn jšš.n=j m Šw nn tf.n=j m Tfn.t` `לא עטשתי את שׁוּ, לא ירקתי את תֶּפְנוּת` (PT600); `nn ḫpr ky jri̯.n=f
 ḥnꜥ=j` `לא נהיה אחר שעשה עמי`; the hand and the mouth plainly, as the text has them; `ḫpr.n=j m nṯr wꜥ nṯr 3 pw r=j` `נהייתי מאל אחד – שלושה אלים הם לי`; `ḥꜥꜥ jr=f Šw Tfn.t m Nw.w wnn=sn jm=f`
 `עלזו שׁוּ ותֶּפְנוּת בנוּן אשר היו בו` (ḥꜥj is `עלז`: §16.7.3); `rmi̯.n=j ḥr=sn, ḫpr rmṯ pw m rm.wt pri̯ m jr.t=j` `בכיתי עליהם: כך נהיו בני האדם – מן הדמעות אשר יצאו מעיני` (the pun rmṯ / rm.t: a note, as MK E130). **Look for:** Gen 1:2, 2:5
@@ -1601,3 +1602,5 @@ epithets never: the root ארר (`אָרוּר`), `גָּחוֹן`, `בָּרִ�
   dndn `זעף` (`זעם` is ꜣd's); ꜣm(m) `כווה`, `כווייה` (`להט` is hh's); wsḥ 49780 "burn" `שדף` / 49010 "slaughter" `גזם`. New: ḫnfy `הוקיד` / `יקוד`, hwt `פיחם`, wps `קלה`, nsr (verb) `לִהֵב`, psi̯ `בישל`, sti̯ `ירה`, qnqn `חבט`, mḏd `פגע ב־`, sꜣw `ניפץ`, sd `שבר`, ḫnj `נעל`, sjꜣd `שיתק`, rdḥ `הבעית`,
   wnwn `התקדם נגד`; mḏꜣ.t `ספר` (in this book and its title), sb-n-sḏ.t `שילוח־לשלהבת`, jm.j-krjw=f `אשר־במקדשו`, krjw `מקדש`, sḏb `תקלה`. For the other texts: js.t `צוות`, mꜣꜥ `הפליג`, ꜥḥꜥ (40380) `צהריים`, sšm (144990) `נוהל`, šn (155940) `חבל`, šnꜥ `עבים`, twr `מזוקק`.
   **For the finalization:** dndn is `זעם` in NU9 145.58; sꜣw `שבר` in AM, AN; mḏꜣ.t `מגילה` in HC, UN, LR (by sense: kept).
+- **16.7.6 Translator 3, BR5, merged 2026-12-23** (the clause table and the Proposals: `20-…/project.md`). ḫpr / ḫpr.w / Ḫpr.j `נִהְיָה` / `הֲוָויָה`, `הֲוָויוֹת` (always vocalized) / `חֶפְּרִי`; bw pwy `במקום הזה`; `קשרתי אותם מתוך נוּן, ברפיון`; `לא מצאתי מקום אשר אעמוד בו`; m nṯr wꜥ `כְּאֵל אחד`; jr.w `העשויים`; ꜣḫ.n=j m jb=j `הייתי לאָח בלבי`;
+  pꜣw `קדם`, pꜣw.t `קדמות`, pꜣw.tj `קדמון`; `אדון הכל, אומר הוא`; the acts of begetting plainly (`אוֹנֵן`, `הזדווג`, `טיפת־זרע`). The litany's table gained its "Added in BR5" block (binding for BR6–BR7).

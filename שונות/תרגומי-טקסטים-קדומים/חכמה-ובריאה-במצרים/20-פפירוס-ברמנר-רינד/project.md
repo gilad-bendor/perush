@@ -381,8 +381,10 @@ against §16.3 (reason given); **N** = new. A noun and a verb of one Egyptian ro
 | jm.j-krjw=f (860765) | `אשר־במקדשו` (krjw is `מקדש` in the corpus, BR1): the dossier's `היכלו` goes |
 | ḥꜥꜥ (102120); ꜣw.t-jb (42) | `עליצה` (NU, BR1); `שמחת־לב` (NU1): the dossier's `צהלה`, `שמחה` go |
 
-**Only in BR5–BR7** (drafts: check at the first occurrence): ssf (144000) `הפך לאפר`; ḏꜣf (182120) `צלה`; pꜥ (59660) `זיק`; tꜣ.w (168950) `רתיחה`; ꜥḫm `כיבה`; sḥm (140710) `מעך`; sꜥm `גמע`; smꜣ `הרג`; ḫbꜣ (115490) `ניתץ`; ḫtm `חתם`;
-štb (158290) `סתם`; ḫnp `חטף`; šꜥd "slaughter" (152300) `טבח`; ds "flint" (180610) `צור`.
+**Added in BR5** (each checked at its first line, binding for BR6–BR7): tꜣ.w (168950) `רתיחה` (29,12); ꜥḫm (40630) `כבה` / `כיבה` (28,2, 29,15); smꜣ (134370) `הרג` (27,25; smꜣ 134180 is `חיבר`); ḫbꜣ (115490) `ניתץ` (27,11); ḫtm (121710) `חתם` (27,11);
+qꜥ (159200) `הקיא`; šdi̯ (854561) `חילץ`; ḥngg (107350) `לוע`; sjn (128320) of a name or a writing `מחק`, of the enemy `מחץ`; hnw (98760) `תומכים`; rwy (93420) `שער־קברו`; mꜥḥꜥ (68920) `בית־קבורה`; tkn m (173680) `נגע ב־ (לרעה)`;
+jm.jw-sꜣ.w (860789) `אשר־במשמרות`; mk.t (76890) `מעמד`; Wnm-wꜣḏ (860791) `אוכל־הנא`; ṯꜣs.t (500155) `צרור`; mnḥ `שעווה`; sꜣtꜣ (127650) `קרקע`.
+**Only in BR6–BR7** (drafts: check at the first occurrence): ssf (144000) `הפך לאפר` (31,19); ḏꜣf (182120) `צלה` (31,15); pꜥ (59660) `זיק` (30,23); sḥm (140710) `מעך` (29,22); sꜥm `גמע`; štb (158290) `סתם` (31,17); ḫnp `חטף`; šꜥd "slaughter" (152300) `טבח` (30,4); ds "flint" (180610) `צור` (30,18).
 
 ## BR4 22,1–26,20 (the Book of Overthrowing Apophis: the ritual)
 
@@ -463,6 +465,117 @@ srḫ.y (139680) `מלשין`; mj-n.tj-r ḥꜣ.t (854116) `כאמור לפני 
 ### Lessons for the guidelines
 - In a litany, count lemmas by script, base against Hebrew, not only strings: it finds the one place where a verb slipped.
 - A Hebrew suffix can turn a fixed noun into another word (`צילך` → `מצילך` "saves you", `מוסר` "removed" / "instruction"): test a table's words with their suffixes and prepositions before fixing them.
+
+## BR5: the creation, telling 1 / telling 2 (translator 3; fixed before the first line)
+**Limits.** Telling 1: 26,21 (after the title) – 27,6 ("to fell that evil enemy"); telling 2: 28,20 (after the same title) – 29,6 ("for the felling of Apophis"). Inside telling 2 the scribe wrote one passage twice: 28,26 `ḫpr.n=j m nṯr wꜥ` – 29,1
+`{n}sn m-ḫt ḥn.tj` is copied again as 29,1 `ḫpr.n=j m nṯr wꜥ` – 29,2, with the preceding "sneezed / spat". The same Egyptian has the same Hebrew byte for byte; a line break may fall inside it.
+**ḫpr** (858535) `נהיה` in every form, the infinitive `היהיות` (CH 57); **ḫpr.w** (116300) `הֲוָויָה`, construct `הֲוָויַת`, plural `הֲוָויוֹת`, always vocalized, in plene spelling (it must strip to `הוויה`, not to the substitute of the Name): plural where the scribe wrote plural strokes; **Ḫpr.j** `חֶפְּרִי`.
+
+| Clause | Telling 1 | Telling 2 | Hebrew |
+|---|---|---|---|
+| Who speaks | 26,21 ḏd=f m-ḫt ḫpr=f | 28,20 ḏd=f | `אדון הכל, אומר הוא אחרי שנהיה:` / `אדון הכל, אומר הוא:` |
+| I and Khepri | 26,21 jnk pw ḫpr m Ḫpr.j | 28,20 ḫpr.kw m ḫpr.w n Ḫpr.j ḫpr m sp-tp.j (again 28,20–28,21, 28,23) | `אני הוא אשר נהיה כחפרי` / `נהייתי בהֲוָויַת חפרי, אשר נהיה בפעם הראשונה` |
+| Being | 26,21–26,22 ḫpr.n=j ḫpr ḫpr | 28,20 ḫpr=j ḫpr ḫpr.w; 28,21 ḫpr=j ḫpr ḫpr.w pw | `נהייתי – נהייתה ההֲוָויָה` / `נהיה אני – נהיית ההֲוָויָה`; `נהיה אני – זו היהיות ההֲוָויָה` |
+| All being after me | 26,22 ḫpr ḫpr nb m-ḫt ḫpr=j | 28,23 nn ḫpr ḫpr.w nb m tꜣ pn | `נהייתה כל הֲוָויָה אחרי שנהייתי` / `לא נהייתה כל הֲוָויָה בארץ הזאת` |
+| The many out of the mouth | 26,22 ꜥšꜣ.t ḫpr.w m pri̯ m rʾ=j | 28,23 ḫpr ꜥšꜣ ḫpr.w m-tp-ꜥ | `רבות ההֲוָויוֹת בצאתן מפי` / `נהיה ריבוי הֲוָויוֹת מלפנים` |
+| No sky, no earth | 26,22 nn ḫpr p.t nn ḫpr tꜣ nn qmꜣ sꜣtꜣ ḏdf.t m bw pwy | – | `לא נהיו השמים, לא נהייתה הארץ, לא נוצרו הקרקע והזוחלים במקום הזה` |
+| Older than the oldest | – | 28,21 pꜣu̯.n=j r pꜣ.tjw jri̯.n=j … | `קדמתי לקדמונים אשר עשיתי` … |
+| Knotted out of Nun | 26,22–26,23 ṯꜣs.n=j jm=sn m nw.w m nnw | 28,24 the same | `קשרתי אותם מתוך נוּן, ברפיון` |
+| No place to stand | 26,23 nn gmi̯.n=j bw ꜥḥꜥ.n=j jm | 28,24 the same | `לא מצאתי מקום אשר אעמוד בו` |
+| In my heart | 26,23 ꜣḫ.n=j m jb=j | 28,24 the same | `הייתי לאָח בלבי` |
+| With my face | 26,23 snti̯.n=j m ḥr=j | 28,24–28,25 the same | `ייסדתי בפניי` |
+| All, alone | 26,23 jri̯.n=j jr.w nb wꜥi̯.kw | 28,23, 28,25 the same | `עשיתי את כל העשויים לבדי` |
+| Not yet Shu, Tefnut | 26,23 nn jšš.n=j m Šw nn tf.n=j m Tfn.t | 28,22 nn msi̯=sn + the same | `לא עטשתי את שׁוּ, לא ירקתי את תפנות` (28,22 before it: `לא נולדו הם`) |
+| No other | 26,23–26,24 nn ḫpr ky jri̯.n=f ḥnꜥ=j | 28,23–28,24 the same + m bw pwy | `לא נהיה אחר אשר עשה עמי` (+ `במקום הזה`) |
+| With my heart | 26,24 snti̯.n=j m jb=j ḏs=j | 28,25 snti̯.n=j m jb=j | `ייסדתי בלבי שלי עצמי` / `ייסדתי בלבי` |
+| Beings of beings | 26,24 ḫpr ꜥšꜣ ḫpr.w n.w ḫpr.w m ḫpr.w n.w ms.w m ḫpr.w n.w ms.w=sn | 28,25 the first half; ḫpr.jn ms.w=sn m ḫpr.w n.w ms.w=sn; 29,5–29,6 the second half | `נהיה ריבוי הֲוָויוֹת של הֲוָויוֹת, כהֲוָויוֹת הילדים, כהֲוָויוֹת ילדיהם`; `ואז נהיו ילדיהם כהֲוָויוֹת ילדיהם` |
+| The fist | 26,24 jnk pw hꜣj m ḫfꜥ=j | 28,27, 29,2 m-ḫt hꜣj.n=j m ḫfꜥ=j | `אני הוא אשר אוֹנֵן באגרופי` / `אחרי שאוֹנַנְתִּי באגרופי` |
+| The hand | 26,24–27,1 dꜣdꜣ.n=j m ḏr.t=j | 28,27, 29,2 jji̯ n=j jb=j m ḏr.t=j (28,22 ṯꜣs.n=j ḏr.t=j) | `הזדווגתי עם ידי` / `בא אליי לבי בידי` (`קשרתי את ידי`) |
+| The seed, the mouth | 27,1 ḫr n=j ꜥꜣꜥ m rʾ=j ḏs=j | 28,27, 29,2 ꜥꜣꜥ ḫr m rʾ=j | `נפלה לי טיפת־זרע מפי שלי עצמי` / `טיפת־זרע נפלה מפי` |
+| Sneezed, spat | 27,1 jšš.n=j m Šw tfn.n=j m Tfn.t | 28,26, 28,27–29,1, 29,2 the same | `עטשתי את שׁוּ, ירקתי את תפנות` |
+| Nun, the Eye behind them | 27,1 jn jtj=j Nw.w ꜣtj sn jr.t=j m-sꜣ=sn ḏr ḥn.tj + wꜣw=sn r=j | 29,2–29,3 the same without wꜣw=sn | `אבי נוּן הוא אשר גידל אותם; עיני אחריהם מאז תכלית־הזמן` (+ `ברחקם ממני`) |
+| One and three | 27,1–27,2 m-ḫt ḫpr=j m nṯr wꜥ nṯr 3 pw r=j | 28,26, 29,1 ḫpr.n=j m nṯr wꜥ nṯr 3 pw r=j | `אחרי שנהייתי כְּאֵל אחד, שלושה אֵלִים הם לי` / `נהייתי כְּאֵל אחד; שלושה אֵלִים הם לי` |
+| In this land | 27,2 ḫpr.n=j m tꜣ pn | 28,26, 29,1 ḫpr nṯr.wj m tꜣ pn | `נהייתי בארץ הזאת` / `נהיו שני הָאֵלִים בארץ הזאת` |
+| Joy in Nun | 27,2 ḥꜥꜥ jr=f Šw Tfn.t m nw.w wn=sn jm=f | 28,26, 29,1 … wnn=sn jm=f | `עלזו אפוא שׁוּ ותפנות בנוּן, אשר היו בו` / `… אשר הם בו` |
+| Who brings whom | 27,2 jni̯=sn n=j jr.t=j m-ḫt=sn | 28,26–28,27, 29,1 jn jr.t=j jni̯ n=j sn m-ḫt ḥn.tj wꜣw=sn r=j | `הביאו הם לי את עיני אחריהם` / `עיני היא אשר הביאה לי אותם אחרי תכלית־הזמן, ברחקם ממני` |
+| My limbs | 27,2 m-ḫt jr=f smꜣ.n=j ꜥ.t=j | 28,27, 29,2 smꜣ.n=j m ꜥ.t=j pri̯=sn jm=j ḏs=j | `אחרי שחיברתי אפוא את איבריי` / `התחברתי עם איבריי; יצאו הם ממני עצמי` |
+| Tears and mankind | 27,2–27,3 rmi̯.n=j ḥr=sn ḫpr rmṯ pw m rm.wt pri̯ m jr.t=j | 29,3 (serpents out of the tears) kꜣ rmi̯.n jr.t=j ḫpr rmṯ pw | `בכיתי עליהם: כך נהיו בני האדם, מן הדמעות אשר יצאו מעיני` / `אז בכתה עיני: כך נהיו בני האדם` |
+| The Eye's anger | 27,3 ḫꜥr=s r=j m-ḫt jji̯=s gmi̯=s jri̯.n=j k.t m s.t=s | 29,4 ḫꜥr.n=s r=j m-ḫt jji̯=s gmi̯=s k.t rd.tj m s.t=s | `קצפה היא עליי אחרי בואה, במצאה כי עשיתי אחרת במקומה` / `… במצאה אחרת אשר צמחה במקומה` |
+| The replacement | 27,3 ḏbꜣ.w=s m ꜣḫ.t jri̯.n=j | 29,4 ḏbꜣ.n=j sw m ꜣḫ.t | `תמורתה היא הזוהרת אשר עשיתי` / `המרתי אותה בזוהרת` |
+| Her place on my face | 27,3 sḫnti̯ jr=f s.t=s m-ḥr=j | 29,5 the same | `קוּדַּם אפוא מקומה על פניי` |
+| She rules | 27,3–27,4 m-ḫt jr=f ḥqꜣ=s tꜣ pn r-ḏr=f | 29,5 ḥqꜣ.n=s tꜣ ḏr=f | `אחרי שמשלה אפוא בארץ הזאת כולה` / `משלה היא בארץ כולה` |
+| The rage to its roots | 27,4 ḫr.n ꜣd=s r wꜣb.w=s | 29,4 ḫr.n dndn=s jw wꜣb.w=f | `נפל זעמה אל שורשיה` / `נפל זעפה אל שורשיו` |
+| Taken and replaced | 27,4 ḏbꜣ.n=j jṯi̯=s jm=s spri̯.n=j m wꜣb.w=s | 29,4 spri̯.n=j st m wꜣb.w=s ḏbꜣ.n=j jm=s nꜥꜥ.n=j jm=s | `*המרתי את אשר לקחה, בזו אשר הוצאתי משורשיה*` / `הוצאתי אותה משורשיה; המרתי בה, שיככתי בה` |
+| Serpents | 27,4 qmꜣ.n=j ḏdf.t nb.t ḫpr nb.t jm=sn | 29,3 qmꜣ.n=j? ḥfj.w pri̯=sn m rm.wt n jr.t=j | `יצרתי את כל הזוחלים, כל אשר נהיה מהם` / `יצרתי? את הנחשים: יצאו הם מן הדמעות של עיני` |
+| The gods | 27,4–27,5 msi̯.jn Šw Tfn.t Gb Nw.t … ms=sn ꜥšꜣ.t=sn | 29,5–29,6 msi̯ Šw … msi̯.jn=sn qmꜣ=sn ḫpr.w ꜥšꜣ.w | `ואז ילדו שׁוּ ותפנות את גֶּבּ ואת נוּת` … `ילדו הם את המונם` / `נולדו שׁוּ, תפנות, גֶּבּ, נוּת` … `ואז ילדו הם; יוצרים הם הֲוָויוֹת רבות` |
+| My name is Magic | 27,5 kꜣ=j pw ḥkꜣ.w | 28,22 rn=j pw ḥkꜣ.w | `הכָּא שלי הוא הקסם` / `שמי הוא הקסם` |
+| What it is for | 27,5–27,6 wḏ=w n=sn r ḥtm ḫft.w=j … r sḫr ḫft pfj ḏw | 29,6 šni̯=sn ḥr rn=j sḫr=sn ḫft.w=sn qmꜣ=sn ḥkꜣ.w n sḫr ꜥꜣpp | `מצווים אותם להכחיד את אויביי בגבורות אמרותיהם` … / `משביעים הם בשמי, מפילים הם את אויביהם, יוצרים הם קסמים להפלת אפופיס` |
+
+**Changed against §16.4** (reasons): `m pri̯` an infinitive, `בצאתן` (not "that come out"); `bw pwy` `הזה` (pwy is `זה` in this papyrus, 16.7.4); ṯꜣs `קשר … מתוך נוּן, ברפיון` (the first m is "out of", the second a state); `ꜥḥꜥ.n=j` a relative form, `אשר אעמוד בו`; `ḫpr m nṯr wꜥ`
+`כְּאֵל אחד` ("as", with the lemma's use; "from one god" would need the count to run on); jr.w "what is made" `העשויים`, the figure of jri̯ kept (`מראה` elsewhere); `ההֲוָויָה` in the singular where no plural is written; `קשרתי מהם` → `אותם` with the TLA (the partitive is in the note).
+
+## BR5 26,21–29,15 (the Book of Knowing the Beings of Re, told twice)
+
+### Scope
+72 labels. The title (26,21); telling 1 (26,21–27,6); the enemy sent back to nothing (27,7–27,19); gods, stars and mankind against him (27,20–28,3); "they shall not be there", the enemies of Pharaoh (28,4–28,9); the decree and the sun's voyage (28,10–28,15);
+what is written and what is burnt (28,16–28,19); the same title and telling 2 (28,20–29,6); the enemy in the earth's keeping, and the directions (29,7–29,15; the last sentence runs into BR6 29,16). Files: `annotated-BR5.rtl.md`, `translation--intro-BR5.rtl.md`, the built `translation-BR5.rtl.md`.
+
+### Sources consulted
+The base (AED-TEI) with its lemmas and glosses; the TLA's German; the corpus: PT527, PT600, PT571, MT, MK E130–138, NU BD17 and BD85. No commentary is in the folder and none is cited. "Some have read *with Maat* for *with my face*" (note 26,23) is from general knowledge.
+
+### Decisions
+The clauses of the two tellings: the table above. Beyond it:
+- **ḫpr stays one verb** although Hebrew would vary it; the notes call the event "ההתהוות / ההיהיות". **nn ḫpr** of the future (29,11) is `לא יהיו`, the same letters as nn wn: the difference is in the פירוק.
+- **28,26–29,2 written twice**: kept; the two copies have the same Hebrew.
+- **27,5 kꜣ=j**: `הכָּא שלי`, as written; the TLA reads the late word *kꜣ* "name", which telling 2 supports (rn=j, 28,22).
+- **26,24, 28,27, 29,2 hꜣi̯** `אוֹנֵן`, plain and not coarse; the note parts it from Onan. **jji̯ n=j jb=j** `בא אליי לבי`, literal.
+- **29,3** the serpents out of the tears stand on the TLA's emendation (the scribe wrote "roots" twice): `יצרתי?` and a note.
+- **29,4 sw, =f**: masculine in the Egyptian; "her" for the Eye in the Hebrew, "its" for the rage, with the TLA.
+- **28,6 dbdb** `מותקף`, by the table (the TLA: pierced). **28,10 ḥwn-wr.t** `העלמה־הגדולה`: "lioness" is only the TLA's gloss. **29,14 ds** `סכין`: "flint" is only the TLA's gloss.
+- **28,17–28,18 sḫ.tjw / sḫ.wt** `המכים`, `(הנשים) המַכּוֹת`. **29,15 ḥsb.w** `*במשחת מלכיט*`, starred as in the TLA.
+- **29,7 ꜣkr** `אכר` (UN7). **29,8 "the tears of my eye"** = mankind (27,25, with the TLA).
+
+### Open decisions for the user
+None. Uncertain and marked: 27,4 (what the Eye "took"), 27,7, 29,3, 29,15.
+
+### Progress log
+- 2026-12-23: the table of the two tellings first; then six saves, `fill` and `verify` after each.
+- (a) a script matched every base word to the פירוק and every gloss to its line; another matched every German quotation to the TLA's text. (b) a script looked up every string of the table in both tellings: all found, on the right side; the two copies of 28,26–29,2 are identical. Changed: 28,6 `מנוקב` to `מותקף`.
+  (c) the built file read as one text. Changed: 28,18.
+- `build BR5`; `check_bible_quotes.py`: 0 problems; `verify BR5 --strict`: 1 problem, a gate false positive (below).
+
+### The text on its own terms
+- **Why tell it to a serpent?** Both tellings end in Apophis inside their last sentence: the god's children are sent to fell him (27,6), or make the spells that do (29,6). The story gives the speech its power, "my name is Magic": what brought things into being by the mouth can send one back.
+- **The curses are the story reversed.** He begot in his fist (26,24), the enemy shall not copulate (29,13); he knotted things out of Nun (26,22), the enemy's seed is not knotted (27,13); he had room (28,22), the enemy's name has none (29,11); the god's name is older than the oldest (28,21), the enemy's is wiped out (27,18).
+- **Telling 1** wants the beginning: no sky, no earth, no crawling things; the seed, the births by couples; the children bring back the Eye; "I made another"; it ends in a mission.
+- **Telling 2** wants priority and power: four times "I was before"; the ba as partner; "my name is Magic"; the Eye brings back the children; the other eye "grew" by itself, and the god soothes the first; the births are a list; it ends in the making of spells.
+- **Mankind is a by-product, and then an army**: people come from tears (27,2–27,3, 29,3), and the tears are called up against the enemy (27,25, 29,8).
+- **Not from nothing**: Nun is there, slack, and the god has a father in it (27,1). The first act is thought, "in my heart".
+- **28,7–28,9 the good life by its negatives**: grave, house, pool, trees, water, bread, lamp, children.
+- **28,14** a quiet voyage in the middle of the fire; **28,19** "the light flees to the mountain"; **28,18** "of whom your heart is afraid": the priest's own fears go into the bundle.
+
+### Key parallels
+Shared motifs only.
+- 26,22 being out of the mouth ↔ Ps 33:6; the negative description ↔ Gen 2:5 [divergence]. 26,23 "all … alone" ↔ Isa 44:24; the waters ↔ Gen 1:2 [divergence]. 26,24 [absent]. 27,3 mankind from tears ↔ Gen 2:7 [divergence].
+- 28,8 no bread, no lamp ↔ Jer 25:10. 28,21 before all ↔ Prov 8:22; ↔ Isa 43:10 [divergence]. 29,7 the serpent without legs ↔ Gen 3:14 [divergence].
+- 27,2 "one god … three gods" is a family's count; one sentence in the note says it is not a Trinity.
+
+### Lines shared with other texts
+26,23, 27,1, 28,22, 28,26 "sneezed, spat" ~ PT600; 26,24 the fist ~ PT527; 28,20 ~ NU4 85.4 `נהייתי מעצמי עם הנוּן, בשמי זה של חפרי`; 27,6, 29,10 "from my body" ~ MK E131; 29,6 ~ MK E135 `קסמים לנשק`; 28,16 ~ 23,6; 28,19 ~ 23,7, 23,15.
+
+### Proposals for the shared renderings
+The table's added words above. Also: ḫpr.w (116300) `הֲוָויָה` in this book; jr.w `העשויים`; ꜥꜣꜥ (35170) `טיפת־זרע`; hꜣi̯ (97400) `אוֹנֵן`; ḫfꜥ (116640) `אגרוף`; ḥn.tj (106120) `תכלית־הזמן`; snṯ (138620) `ייסד`; ḏbꜣ `המיר`, ḏbꜣ.w (183350) `תמורה`; wꜣb (42770) `שורש`; nꜥꜥ (80460) `שיכך`; sḫnti̯ (142720) `קידם`;
+pꜣu̯ (58790) `קדם`, pꜣ.wtj (59140) `קדמון`, pꜣ.wt (58830) `קדמות`; sp-tp.j (132610) `הפעם הראשונה`; nb-r-ḏr (82220) `אדון הכל`; rwd (93780) `איתן`; mtr (77760) `עד`; ḫꜣw.t (113720) `מזבח`; pꜥ.t (59610) `האצולה`; rḫ.yt (95820) `העם`; ḥmw.t-rʾ (105450) `וכן הלאה`; rḫ.w-jḫ.t (860802, 860803) `יודעי־הדבר`;
+mn (69660) `חלה`; my.t (69240) `מי־רגליים`; ꜥmꜥ.t (37730) `בתולה`; ḥsb.w (860804) `*משחת מלכיט*`.
+**Names:** Ḫpr.j `חֶפְּרִי`, Sꜣḥ `סָאח`, Msḫ.tjw `מֶסְחֶתְיוּ`, Wsr.t `וֹסֶרֶת`, Pḫꜣ.t `פֶּחָאת`, Wꜣḏ.yt `וָאגֶ׳ת`, Ḥnbw `חֶנְבּוּ`, Pḏ.tjw-Šw `קשתי־שׁוּ`, ḥnmm.t `החֶנְמֶמֶת`, nb.t-Jšrw `גבירת־אִישֶׁרוּ`.
+**For the finalization:** §16.4's strings and the gate's own test line for 26,22 (`במקום ההוא`) are superseded by the table (`במקום הזה`). The BR4 intro uses `סיפור הבריאה`, which the BR5 rule bars in notes.
+
+### Gate reports
+- 28,17: `כתבת` "you have written" trips the `תֵּבָה` gate, read as `כ` + `תבת`: license sẖꜣ. The Hebrew is kept.
+
+### Lessons for the guidelines
+- Two tellings of one story: fix a clause table first and look its strings up by script at the end; what still differs is then the text's own difference, and the notes can rest on it.
+- Check quotations of the reference translation by script too, not only the Bible's.
 
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
