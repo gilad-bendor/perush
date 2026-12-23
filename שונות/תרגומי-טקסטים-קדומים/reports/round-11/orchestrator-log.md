@@ -5,11 +5,11 @@ Started by the Round 10 session. Plan: `translation-program.md`, "Round 11".
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (RV5) | the Rigveda, Book 5 whole | – | `translation-round-11-run-1` | – | first wave |
-| 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | – | `translation-round-11-run-2` | – | first wave |
-| 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | – | `translation-round-11-run-3` | – | first wave |
-| 4 (HI3) | the Hittite rites of kingship and the dead | – | – | – | next free slot |
-| 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | – | – | – | after run 1 (same corpus and tool) |
+| 1 (RV5) | the Rigveda, Book 5 whole | `session_01UnH1L238WrPoHqXTwaBZYB` | `translation-round-11-run-1` | 2026-12-22 22:51 UTC | running, 1 agent |
+| 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | `session_01UnH1L3ZMDmJt8MwAvQHpto` | `translation-round-11-run-2` | 2026-12-22 22:51 UTC | **done** 2026-12-23 03:29 UTC (25 texts, 2,134 lines, every text independently reviewed – 198 lines changed; the new corpus `הימנוני-אינאנה-ושיריה/`; report `run-2.md`, commit 88e9a3d1); archived |
+| 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | `session_01UnH1L4UTpSSJKNnrcXmjCa` | `translation-round-11-run-3` | 2026-12-22 22:51 UTC | running, 1 agent |
+| 4 (HI3) | the Hittite rites of kingship and the dead | `session_01UnH1L5NJFuygMJGsWVFWaT` | `translation-round-11-run-4` | 2026-12-23 03:30 UTC | running, 1 agent |
+| 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | – | – | – | after run 1 is merged (the *bráhman* rules are in: renderings §11.56) |
 | 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | – | – | – | after run 4 |
 
 No run of this round waits for the user's approval.
@@ -23,5 +23,13 @@ No run of this round waits for the user's approval.
   time – their free reset expires on 25 December); `isUsingOverage: true` stops at once. At most three agents over the whole tree.
 
 ## Log
-- 2026-12-22 23:00 UTC: the round started; quota `allowed` (five_hour). Bases probed: VedaWeb book 5, the ETCSL zip (whole, 808 files; every
+- 2026-12-22 22:48 UTC: the round started; quota `allowed` (five_hour). Bases probed: VedaWeb book 5, the ETCSL zip (whole, 808 files; every
   text of run 2 in it), GRETIL's Chāndogya, HPM's BESRIT index, Kanripo KR1a0001 (`master/KR1a0001_001.txt`), zh.wikisource all answer.
+- 2026-12-22 22:51 UTC: the hourly watchdog created (`25 * * * *`, `trig_012Wrjf2q2rxavDNgDAL6koE`); runs 1, 2, 3 launched, one agent each.
+- 2026-12-22 ≈ 23:15 UTC: **the 5-hour limit stopped all three runs** (24 minutes in: Round 10 had used most of that window; the weekly limit stood at 43%). Pushed by then: the set-ups of runs 2 and 3; nothing of run 1. Reset 00:20 UTC.
+- 2026-12-23 00:26 UTC: the watchdog's first firing after the reset found the three failed turns; quota `allowed` (next 5-hour reset 05:20 UTC); runs 1, 2, 3 resumed.
+- 2026-12-23 01:25, 02:25, 03:25 UTC: check-ins – all three runs working; from 03:15 a 5-hour `allowed_warning` (reset 05:20 UTC).
+- 2026-12-23 03:30 UTC: run 2 done; no question for the user. For the finalization: its ten bullets of splits; `check_bible_quotes.py` silently skips a book name written with a maqaf (`שמואל־ב`) – fix it once the parallel runs are done and re-check the folder. Run 4 (HI3) takes its slot.
+- 2026-12-23 ≈ 03:31 UTC: **the second 5-hour stop** (three agents used the window from 00:20 in ≈ 3 h 10 min). Runs 1, 3 and 4 failed on it; the 04:25 watchdog could not run. Reset 05:20; the 05:25 firing resumed all three (next 5-hour reset 10:20 UTC). Pushed before the stop: run 1 through RV 5.64 (reviewed), run 3 through Piye; run 4 had only begun.
+- 2026-12-23 05:44 UTC: the Round 10 session (`session_01UnH1L4NYNhsDFT8cR79pXS`) relays a decision of the user: in the Upaniṣads *bráhman* becomes the name `בְּרַהְמַן` (*ahaṃ brahmāsmi* `אני בְּרַהְמַן`), no longer `נֹסַח`; the Rigveda and the other older texts keep `נֹסַח`. It changes `הוודה-והאווסטה/` projects 8, 12–20, 22 on `main` itself; nobody here edits them meanwhile, and run 5 waits for its next message (commit + rules). Run 1 is not affected. The watchdog's prompt updated.
+- 2026-12-23 05:55 UTC: the user's *bráhman* decision (their typed turns of 05:39 and 05:43 UTC in the Round 10 session, checked) is on `main`, ea5bf020; merged here (`history.md`: both additions kept). Rules: `הוודה-והאווסטה/renderings.md` §11.56. The hold on run 5 ends; it still waits for run 1. Run 1 also numbered a section 11.56: told to renumber its own (11.57 on). No independent reader went over the change on `main`: for the finalization.

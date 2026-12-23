@@ -31,7 +31,7 @@ Same Sanskrit, copied: 4.5.2c, 3b, 3c–d, 3e, 4a–b, 5d, 6a–b, 6c–e, 6g–
 - ***bhavatī*, *bhavati*** (4.5.5a, c) `גבירתי`: the respectful pronoun, and its vocative (Śaṅkara *he bhavati*; Hume "lady"); DCS has the verb *bhavati* in 4.5.5c.
 - ***priyam avṛdhat*** `הגדילה את מה שאהוב (בה)`: *priyam* stays "what is dear", as in 2.4.4a.
 - ***pra-√vraj*** `יצא לנדודים`. T2's 4.4.22 has the same (`היוצאים לנדודים`).
-- ***brahmavādinī*** `מי שמדברת על הנֹּסַח`; ***strīprajñā*** `בעלת בינת־נשים` (*prajñā* `בינה`); ***vṛtta*** `הליכות`.
+- ***brahmavādinī*** `מי שמדברת על בְּרַהְמַן`; ***strīprajñā*** `בעלת בינת־נשים` (*prajñā* `בינה`); ***vṛtta*** `הליכות`.
 - ***kṛtsna*** `שלם` (1.4–1.5); ***prajñānaghana*** `גוש בינה` (MAU 5), ***rasaghana*** `גוש טעם`; *vijñānaghana* stays `גוש הבנה`.
 - ***mohānta*** `קצה המבוכה` (as *svapnānta* `קצה החלום`). ***avināśin*** `אינה כלה` (4.3.23). ***anucchittidharman*** `תכונתה – שאינה נקטעת`: *dharma* here is a quality, not `המשפט`.
 - ***etāvat*** `זה שיעורו` (1.2–1.5). ***vijahāra*** `הלך לו`, literal: the verb says only that he went.

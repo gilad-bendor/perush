@@ -45,7 +45,7 @@ Read `translator-brief--vedic.md` first: it binds you whole. This file adds what
   difference.
 
 ## 3. Renderings
-Renderings §5.8 pre-sets the key terms (*ātman* `נֶפֶשׁ`, *bráhman* `נֹסַח`, *prāṇa* `נְשִׁימָה`, the faculties, *om*
+Renderings §5.8 pre-sets the key terms (*ātman* `נֶפֶשׁ`, *bráhman* `בְּרַהְמַן`, *prāṇa* `נְשִׁימָה`, the faculties, *om*
 `אוֹם` …) and F5 / F15 (`אמר`; *ya evaṃ veda* `מי שיודע כך`). They follow the Kaṭha (project 8), whose Hebrew binds
 these texts wherever the Sanskrit is the same (`lexmap`, `grep`). **The first translator of this run fixes the open rows**
 (*upa-√ās*) and records them in Proposals; every later part follows them.

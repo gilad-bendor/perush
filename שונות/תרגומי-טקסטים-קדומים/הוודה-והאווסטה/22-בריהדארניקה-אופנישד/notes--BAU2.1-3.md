@@ -4,7 +4,7 @@ Compared with Hume 1921 section by section: no sentence is missing in either. Th
 against the verse 2.2.3a–b; 2.1 against KSU4), (c) Hebrew. `check_bible_quotes.py` 0 on the annotated, intro and built files. Every gloss of the פירוק was read as lemma + sense + form (homographs).
 
 ## Decisions
-- **2.1 and KSU 4:** the frame is KSU 4's, with three changes the Sanskrit makes. (1) *brahma* is added to every offer: `כנֹּסַח`. (2) *saṃvadiṣṭhāḥ* is the simple verb, not KSU's causative: `אַל תשוחח איתי עליו!` (this overrules
+- **2.1 and KSU 4:** the frame is KSU 4's, with three changes the Sanskrit makes. (1) *brahma* is added to every offer: `כִּבְרַהְמַן`. (2) *saṃvadiṣṭhāḥ* is the simple verb, not KSU's causative: `אַל תשוחח איתי עליו!` (this overrules
   §5.10.2's draft `אל תגרום לי לשוחח עליו!`, which is KSU's verb). (3) *asau* `ההוא` (sun, moon, lightning) / *ayam* `הזה` (all the rest), by ruling 2.
 - ***ātmani*** (2.1.13a, 2.3.4b, 2.3.5a) is the living body (KSU 4.16 has *śarīre*): `בנפש` kept, the note says "body". ***ātmanvin*** `בעל־נפש`.
 - ***etāvat*** (2.1.14) `זה הכול` (KSU4 4.19.2a). ***pratiloma*** `הפוך – נגד־השיער`: the image kept.
@@ -17,7 +17,7 @@ against the verse 2.2.3a–b; 2.1 against KSU4), (c) Hebrew. `check_bible_quotes
 ### The refrains
 | Sanskrit | Hebrew | First copy |
 |---|---|---|
-| *sa hovāca gārgyaḥ – ya evāsau X puruṣa etam evāhaṃ brahmopāsa iti* | `אמר גָּארְגְּיָה: "האָדָם ההוא שבX – לו אני סוגד, כנֹּסַח."` (*ayam*: `הזה`) | 2.1.2a, 2.1.5a |
+| *sa hovāca gārgyaḥ – ya evāsau X puruṣa etam evāhaṃ brahmopāsa iti* | `אמר גָּארְגְּיָה: "האָדָם ההוא שבX – לו אני סוגד, כִּבְרַהְמַן."` (*ayam*: `הזה`) | 2.1.2a, 2.1.5a |
 | *sa hovācājātaśatruḥ – mā maitasmin saṃvadiṣṭhāḥ* | `אמר אַגָ'אטַשַׁטְרוּ: "אַל תשוחח איתי עליו!` | 2.1.2b |
 | *X iti vā aham etam upāsa iti* | `"X" – כך אני סוגד לו."` | 2.1.2c |
 | *sa ya etam evam upāste X bhavati* | `מי שסוגד לו כך – נעשה X` | 2.1.2d |
@@ -28,7 +28,7 @@ against the verse 2.2.3a–b; 2.1 against KSU4), (c) Hebrew. `check_bible_quotes
 | *arvāgbilaś camasa ūrdhvabudhnaḥ* | `כוס שפתחה למטה ותחתיתה למעלה` | 2.2.3a, c, d |
 | *tasmin yaśo nihitaṃ viśvarūpam* | `בה מונח הכבוד בעל כל הצורות` | 2.2.3a, e, f |
 | *tasyāsata ṛṣayaḥ sapta tīre* | `על שפתה יושבים שבעה חוזים` | 2.2.3b, h |
-| *vāg aṣṭamī brahmaṇā saṃvidānā* | `הדיבור – השמיני, בהסכמה עם הנֹּסַח` | 2.2.3b, k |
+| *vāg aṣṭamī brahmaṇā saṃvidānā* | `הדיבור – השמיני, בהסכמה עם בְּרַהְמַן` | 2.2.3b, k |
 | *prāṇān etad āha* | `על הנשימות הוא אומר זאת.` | 2.2.3g, j |
 | *etan martyam / etat sthitam / etat sat* | `זה בן־התמותה,` / `זה העומד,` / `זה היֵשׁ.` | 2.3.2b–d, 2.3.4c–e |
 | *etad amṛtam / etad yat / etat tyat* | `זה בן־האלמוות,` / `זה ההולך,` / `זה "ההוא".` | 2.3.3c–e, 2.3.5b–d |

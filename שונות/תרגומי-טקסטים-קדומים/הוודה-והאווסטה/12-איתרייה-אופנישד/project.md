@@ -54,7 +54,7 @@ The whole Aitareya Upaniṣad (= Aitareya Āraṇyaka 2.4–2.6), 141 DCS lines:
 
 ### Open decisions for the user
 - The feminine Hebrew of the creating self (`היא הרהרה`) – forced by `נֶפֶשׁ`; the alternative is a masculine construction (`הנפש – הוא הרהר`), ungrammatical in Hebrew.
-- 1.3.39a *brahma tatamam*: `הנֹּסַח המתפשט ביותר (?)` follows the commentator (*vyāpta-tama*); Hume "veriest", MW "just that".
+- 1.3.39a *brahma tatamam*: `בְּרַהְמַן המתפשט ביותר (?)` follows the commentator (*vyāpta-tama*); Hume "veriest", MW "just that".
 - 1.3.6a–1.3.27a: the one who tries to seize the food is not named; the Hebrew uses masculine verbs (the man, as Śaṅkara), against the feminine self.
 
 ### Progress log
@@ -91,7 +91,7 @@ The whole Aitareya Upaniṣad (= Aitareya Āraṇyaka 2.4–2.6), 141 DCS lines:
 |---|---|---|
 | upa-√*ās* | `סגד (ל־X כ־Y)`; gerundive `יש לסגוד לו` | the open row of §5.8; KU2 precedent |
 | *ātmán* | `נֶפֶשׁ` (feminine agreement; the reflexive `עצמו` by sense) | confirmed |
-| *bráhman* (n.) / *Brahmā* | `נֹסַח` / `בְּרַהְמָא` | confirmed |
+| *bráhman* (n.) / *Brahmā* | `בְּרַהְמַן` / `בְּרַהְמָא` | confirmed |
 | the faculties | *mánas* `מחשבה`, *vā́c* `דיבור`, *cákṣus* `ראייה` (pl. "eyes" `העיניים`), *śrótra* `שמיעה`, *prāṇá* `נשימה`, *apāna* `הנשימה־הנכנסת`; organs `פה`, `נחיריים`, `עיניים`, `אוזניים`, `עור`, `לב`, `טבור`, `אבר־הזכר` | confirmed / new |
 | √*sṛj*, vi-√*sṛj* | `שִׁלַּח` (`אשלחה`, `משולח`) | confirmed for the creation of the worlds |
 | √*īkṣ* (*sa aikṣata*) | `הרהר` | AB precedent; `הביט` only for looking |

@@ -49,7 +49,7 @@ Drafted from the Sanskrit; then compared with Hume 1921, section by section: no 
 | *hanti pāpmānaṃ jahāti ca ya evaṃ veda* | `הוא מכה את החטא ועוזב אותו – מי שיודע כך.` | 5.5.3h |
 | *tasmai sa tatra vijihīte (yathā X kham) / tena sa ūrdhva ākramate* | `שם היא נפערת לו, (כמו הפתח שבX)` (moon: `הוא נפער`) / `דרכו הוא פוסע למעלה.` | 5.10.1b–c |
 | *etad vai paramaṃ tapo …* / *paramaṃ haiva lokaṃ jayati ya evaṃ veda* | `זה, אכן, הלהט העליון: ש…` / `אכן, בעולם העליון הוא זוכה – מי שיודע כך.` | 5.11.1a–b |
-| *X brahmety eka āhuḥ / tan na tathā* | `"X הוא הנֹּסַח," אומרים אחדים.` / `אין זה כך:` | 5.12.1a–b |
+| *X brahmety eka āhuḥ / tan na tathā* | `"X הוא בְּרַהְמַן," אומרים אחדים.` / `אין זה כך:` | 5.12.1a–b |
 | *ekadhābhūyaṃ bhūtvā paramatāṃ gacchati* | `נעשה אחד ומגיע אֶל הגובה` | 5.12.1g, k |
 | *X-sya sāyujyaṃ salokatāṃ jayati ya evaṃ veda* | `הוא זוכה בחיבור עם X, בעולם אחד איתה – מי שיודע כך.` | 5.13.1e |
 | *aṣṭākṣaraṃ ha vā ekaṃ gāyatryai padam / etad u haivāsyā etat* | `בת שמונה הברות היא רגל אחת של הגָּאיַטְרִי;` / `וזו עצמה היא (הרגל) הזאת שלה.` | 5.14.1b–c |

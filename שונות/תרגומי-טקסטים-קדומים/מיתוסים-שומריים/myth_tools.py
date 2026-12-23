@@ -45,6 +45,7 @@ _wspec = importlib.util.spec_from_file_location('sumerian_workbench', os.path.jo
 wb = importlib.util.module_from_spec(_wspec)
 _wspec.loader.exec_module(wb)
 
+TOOL = 'myth_tools.py'   # named in the generated header; a tool that imports this one sets its own
 P1, P2, P3 = '1-מעשי-נינורתה', '2-אינאנה-ואנקי', '3-נישואי-אנליל'
 TEXTS = {
     'LUG': dict(d=P1, name='Lugal-e', no='1.6.2', slug='Lugal-e'),
@@ -184,7 +185,7 @@ def build(which=None):
         if which and not d.startswith(which):
             continue
         Pd = os.path.join(HERE, d)
-        head = ('<!--\nGENERATED FILE. Do not edit by hand.\nBuilt by ../myth_tools.py build from translation--intro.rtl.md, '
+        head = (f'<!--\nGENERATED FILE. Do not edit by hand.\nBuilt by ../{TOOL} build from translation--intro.rtl.md, '
                 'translation--intro-<KEY>.rtl.md and the annotated `>` lines\n(section headings = the annotated `## ` '
                 'lines; footnotes = the `הערת שוליים` bullets). To change the text, edit the annotated files and rebuild.\n'
                 '-->\n\n')

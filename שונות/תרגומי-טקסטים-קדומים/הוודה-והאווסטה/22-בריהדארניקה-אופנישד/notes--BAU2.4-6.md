@@ -43,7 +43,7 @@ Compared with Hume 1921 section by section: no sentence is missing, except one l
 | 2.4.5b | = 4.5.6c | *na vā are jāyāyai kāmāya jāyā priyā bhavaty ātmanas tu kāmāya jāyā priyā bhavati* | `לא למען האישה אהובה האישה, אלא למען הנפש אהובה האישה.` |
 | 2.4.5c | = 4.5.6d | *na vā are putrāṇāṃ kāmāya putrāḥ priyā bhavanty ātmanas tu kāmāya putrāḥ priyā bhavanti* | `לא למען הבנים אהובים הבנים, אלא למען הנפש אהובים הבנים.` |
 | 2.4.5d | = 4.5.6e | *na vā are vittasya kāmāya vittaṃ priyaṃ bhavaty ātmanas tu kāmāya vittaṃ priyaṃ bhavati* | `לא למען ההון אהוב ההון, אלא למען הנפש אהוב ההון.` |
-| 2.4.5e | = 4.5.6g | *na vā are brahmaṇaḥ kāmāya brahma priyaṃ bhavaty ātmanas tu kāmāya brahma priyaṃ bhavati* | `לא למען הנֹּסַח אהוב הנֹּסַח, אלא למען הנפש אהוב הנֹּסַח.` |
+| 2.4.5e | = 4.5.6g | *na vā are brahmaṇaḥ kāmāya brahma priyaṃ bhavaty ātmanas tu kāmāya brahma priyaṃ bhavati* | `לא למען בְּרַהְמַן אהוב בְּרַהְמַן, אלא למען הנפש אהוב בְּרַהְמַן.` |
 | 2.4.5f | = 4.5.6h | *na vā are kṣatrasya kāmāya kṣatraṃ priyaṃ bhavaty ātmanas tu kāmāya kṣatraṃ priyaṃ bhavati* | `לא למען השלטון אהוב השלטון, אלא למען הנפש אהוב השלטון.` |
 | 2.4.5g | = 4.5.6i | *na vā are lokānāṃ kāmāya lokāḥ priyā bhavanty ātmanas tu kāmāya lokāḥ priyā bhavanti* | `לא למען העולמות אהובים העולמות, אלא למען הנפש אהובים העולמות.` |
 | 2.4.5h | = 4.5.6j | *na vā are devānāṃ kāmāya devāḥ priyā bhavanty ātmanas tu kāmāya devāḥ priyā bhavanti* | `לא למען האֵלִים אהובים האֵלִים, אלא למען הנפש אהובים האֵלִים.` |
@@ -51,13 +51,13 @@ Compared with Hume 1921 section by section: no sentence is missing, except one l
 | 2.4.5j | = 4.5.6m | *na vā are sarvasya kāmāya sarvaṃ priyaṃ bhavaty ātmanas tu kāmāya sarvaṃ priyaṃ bhavati* | `לא למען הכול אהוב הכול, אלא למען הנפש אהוב הכול.` |
 | 2.4.5k | = 4.5.6n | *ātmā vā are draṣṭavyaḥ śrotavyo mantavyo nididhyāsitavyo maitreyi* | `את הנפש יש לראות, עליה יש לשמוע, עליה יש לחשוב, בה יש להגות לעומק, מַיְטְרֵיִי!` |
 | 2.4.5l | – | *ātmano vā are darśanena śravaṇena matyā vijñānenedaṃ sarvaṃ viditam* | `בראיית הנפש, בשמיעה עליה, במחשבה עליה ובהבנתה נודע כל זה.` |
-| 2.4.6a | ~ 4.5.7a | *brahma taṃ parādād yo 'nyatrātmano brahma veda* | `הנֹּסַח הפקיר את מי שיודע את הנֹּסַח במקום אחר מאשר בנפש.` |
+| 2.4.6a | ~ 4.5.7a | *brahma taṃ parādād yo 'nyatrātmano brahma veda* | `בְּרַהְמַן הפקיר את מי שיודע את בְּרַהְמַן במקום אחר מאשר בנפש.` |
 | 2.4.6b | = 4.5.7b | *kṣatraṃ taṃ parādād yo 'nyatrātmanaḥ kṣatraṃ veda* | `השלטון הפקיר את מי שיודע את השלטון במקום אחר מאשר בנפש.` |
 | 2.4.6c | = 4.5.7c | *lokās taṃ parādur yo 'nyatrātmano lokān veda* | `העולמות הפקירו את מי שיודע את העולמות במקום אחר מאשר בנפש.` |
 | 2.4.6d | = 4.5.7d | *devās taṃ parādur yo 'nyatrātmano devān veda* | `האֵלִים הפקירו את מי שיודע את האֵלִים במקום אחר מאשר בנפש.` |
 | 2.4.6e | = 4.5.7f | *bhūtāni taṃ parādur yo 'nyatrātmano bhūtāni veda* | `היצורים הפקירו את מי שיודע את היצורים במקום אחר מאשר בנפש.` |
 | 2.4.6f | = 4.5.7g | *sarvaṃ taṃ parādād yo 'nyatrātmanaḥ sarvaṃ veda* | `הכול הפקיר את מי שיודע את הכול במקום אחר מאשר בנפש.` |
-| 2.4.6g | ~ 4.5.7h | *idaṃ brahmedaṃ kṣatram ime lokā ime devā imāni bhūtānīdaṃ sarvaṃ yad ayam ātmā* | `הנֹּסַח הזה, השלטון הזה, העולמות הָאֵלֶּה, האֵלִים הָאֵלֶּה, היצורים הָאֵלֶּה, כל זה – הם הנפש הזאת.` |
+| 2.4.6g | ~ 4.5.7h | *idaṃ brahmedaṃ kṣatram ime lokā ime devā imāni bhūtānīdaṃ sarvaṃ yad ayam ātmā* | `בְּרַהְמַן הזה, השלטון הזה, העולמות הָאֵלֶּה, האֵלִים הָאֵלֶּה, היצורים הָאֵלֶּה, כל זה – הם הנפש הזאת.` |
 | 2.4.7a | = 4.5.8a | *sa yathā dundubher hanyamānasya na bāhyāñ chabdāñ chaknuyād grahaṇāya* | `כמו שכאשר מכים בתוף לא יוכל איש לאחוז בקולות החיצוניים –` |
 | 2.4.7b | = 4.5.8b | *dundubhes tu grahaṇena dundubhyāghātasya vā śabdo gṛhītaḥ* | `אבל באחיזה בתוף, או במי שמכה בתוף, נאחז הקול.` |
 | 2.4.8a | ~ 4.5.9a | *sa yathā śaṅkhasya dhmāyamānasya na bāhyāñ chabdāñ chaknuyād grahaṇāya śaṅkhasya tu grahaṇ …* | `כמו שכאשר תוקעים בקונכייה לא יוכל איש לאחוז בקולות החיצוניים – אבל באחיזה בקונכייה, או במי שתוקע בקונכייה, נאחז הקול.` |
@@ -100,11 +100,11 @@ Suggestions for the lines only 4.5 has (drafts, so that both copies fit): 4.5.6f
 | *ayaṃ X sarveṣāṃ bhūtānāṃ madhu* | `X הזה הוא דבש לכל היצורים;` | 2.5.1a |
 | *asya X sarvāṇi bhūtāni madhu* | `לX הזה כל היצורים הם דבש.` | 2.5.1b |
 | *yaś cāyam asmin X tejomayo 'mṛtamayaḥ puruṣo yaś cāyam adhyātmaṃ Y … 'yam eva sa yo 'yam ātmā* | `האָדָם הזה שבX הזה, העשוי מזוהר, העשוי מאלמוות, והאָדָם הזה שבY, בעניין הנפש, העשוי מזוהר, העשוי מאלמוות – הוא עצמו מי שהוא הנפש הזאת;` | 2.5.1c |
-| *idam amṛtam idaṃ brahmedaṃ sarvam* | `זה האלמוות, זה הנֹּסַח, זה הכול.` | 2.5.1d |
+| *idam amṛtam idaṃ brahmedaṃ sarvam* | `זה האלמוות, זה בְּרַהְמַן, זה הכול.` | 2.5.1d |
 | *idaṃ vai tan madhu dadhyaṅṅ ātharvaṇo 'śvibhyām uvāca* | `את הדבש הזה אמר דַּדְהְיַנְץ' בן אַתְהַרְוַן לשני האַשְׁוִינִים.` | 2.5.16a |
 | *tad etad ṛṣiḥ paśyann avocat* | `כשראה זאת, אמר החוזה:` | 2.5.16b |
 | *X Y-āt* | `X – מY;` | 2.6.1a |
-| *brahma svayaṃbhu / brahmaṇe namaḥ* | `הנֹּסַח הוא הקיים־מעצמו.` / `קידה לנֹּסַח.` | 2.6.3zk–zl |
+| *brahma svayaṃbhu / brahmaṇe namaḥ* | `בְּרַהְמַן הוא הקיים־מעצמו.` / `קידה לִבְרַהְמַן.` | 2.6.3zk–zl |
 
 ## New words and names
 *upakaraṇavat* `בעל רכוש` 2.4.2c | *āśā* `תקווה` 2.4.2d | *parā-√dā* `הפקיר` 2.4.6a | *dundubhi* `תוף`, *grahaṇa* `אחיזה`, *āghāta* `מי שמכה` 2.4.7 | *itihāsa* `סיפור־המעשה`, *purāṇa* `מסורת־הקדם`, *sūtra* `כלל קצר`, *anuvyākhyāna* `ביאור נוסף` 2.4.10a |

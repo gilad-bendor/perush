@@ -276,7 +276,7 @@ the Bible passages the corpus is compared with (Gen 1–3, 6–9, 22; Lev 18): *
 | *√hu*, *āhuti* | `נָסַךְ`, `נֶסֶךְ` | `עֹלָה` (never) | pouring into the fire (ŚB 1.8.1.7, 9) |
 | *√vidh* | `כִּבֵּד` |  | the refrain of 10.121 (§8) |
 | *paśú* | `בְּהֵמָה` |  | "domestic / sacrificial animal" |
-| *bráhman* (n.) | `נֹסַח` |  | "sacred formulation"; *brāhmaṇá* (a priest) `בְּרַהְמִין`; *brahmán* (m., a priest) `כֹּהֵן־הַנֹּסַח` |
+| *bráhman* (n.) | `נֹסַח` |  | "sacred formulation"; *brāhmaṇá* (a priest) `בְּרַהְמִין`; *brahmán* (m., a priest) `כֹּהֵן־הַנֹּסַח`. **In the Upaniṣads: `בְּרַהְמַן`** (§11.56) |
 | *r̥ṣi* | `חוֹזֶה` |  | "seer"; *saptarṣi* `שִׁבְעַת הַחוֹזִים` |
 | *kaví* | `מְשׁוֹרֵר` |  | "poet-sage" |
 | *hŕ̥d* | `לֵב` |  |  |
@@ -360,7 +360,7 @@ its Proposals; later translators follow the merged table):
 | √*pr̥* caus. (*piprtam*), √*tr̥̄* | `הֶעֱבִיר` | precedent *pāraya-*; "carry across (troubles)" |
 | √*mr̥ḍ* | `רִחֵם` | precedent RV 10.34.14a; F7 |
 | *sumatí* | `רָצוֹן טוֹב` | precedent RV 10.14.6c |
-| *bráhman* (n.) | `נֹסַח` | precedent; *brahmakŕ̥ti* `עשיית הנוסח` |
+| *bráhman* (n.) | `נֹסַח` | precedent (the Rigveda and the Brāhmaṇas only; the Upaniṣads `בְּרַהְמַן`, §11.56); *brahmakŕ̥ti* `עשיית הנוסח` |
 | *dhī́* | `הֲגוּת` | precedent RV 10.10.1d; *dhītí* `הגייה` |
 | *gír* | `שִׁיר` |  |
 | *stóma*, √*stu*, *stotár* | `שֶׁבַח`, `שִׁבֵּחַ`, `מְשַׁבֵּחַ` | one root for the family |
@@ -428,9 +428,9 @@ Proposals; later translators follow the merged table):
 | Source | Hebrew | Not | Why |
 |---|---|---|---|
 | *ātmán* | `נֶפֶשׁ` (the reflexive "himself" by sense: `עצמו`) | `נְשָׁמָה` (never), `עצמי` | the Kaṭha and AB 7.13 precedent; a first-occurrence note per text: "the self" |
-| *bráhman* (n.) | `נֹסַח` (*brahmaloka* `עולם הנוסח`) | `אלוהות`, `האחד` | the Kaṭha's decision ("also in the Upaniṣad", renderings §11.7): one Hebrew from the Rigveda's "formulation" to the Upaniṣads' absolute – the note at its first occurrence in each text says what the word has become |
-| *brahmán* (m., the priest) / *brāhmaṇá* | `כוהן־הנוסח` / `ברהמין` | | AB 7.16 / KU precedents |
-| *Brahmā* (the god, Muṇḍaka 1.1.1, Kauṣītaki 1) | `בְּרַהְמָא` | `נֹסַח` | the masculine personal god |
+| *bráhman* (n.) | **`בְּרַהְמַן`** (always vocalized, no article; *brahmaloka* `עולם בְּרַהְמַן`) – since 2026-12-23, the user's decision, §11.56 | `נֹסַח` (the rendering until then: a modern ear hears "version"), `אלוהות`, `האחד`, `המוחלט` | the name itself; the note at its first occurrence in each text says that it is the Rigveda's `נֹסַח`, and what it has become. AB 7–8 keep `נֹסַח` |
+| *brahmán* (m., the priest) / *brāhmaṇá* | `כוהן־בְּרַהְמַן` (AB 7–8: `כוהן־הנוסח`) / `ברהמין` | | AB 7.16 / KU precedents |
+| *Brahmā* (the god, Muṇḍaka 1.1.1, Kauṣītaki 1) | `בְּרַהְמָא` | `בְּרַהְמַן` | the masculine personal god |
 | *prāṇá* (pl. "the breaths, the vital powers") | `נְשִׁימָה` / `הנשימות` | `רוּחַ`, `נְשָׁמָה` (§7) | §7.2 |
 | *mánas* / *vā́c* / *cákṣus* / *śrótra* (the faculties) | `מחשבה` / `דיבור` / `ראייה` / `שמיעה`; the organ itself `עין` / `אוזן` / `פה` by context | | the faculties as the Upaniṣads count them; one Hebrew each across the texts |
 | *amŕ̥ta* (n.), *amṛtatvá* / *amŕ̥ta* (adj.) | `אלמוות` / `בן־אלמוות` | | precedent |
@@ -475,7 +475,7 @@ its Proposals; later translators follow the merged table):
 | Source | Hebrew | Not | Why |
 |---|---|---|---|
 | *ātmán* | `נֶפֶשׁ` (feminine; first-occurrence note "the self") | `עצמי` | §5.8. **In the story 1.4.1–1.4.8** the self is "like a man" (*puruṣavidha* `כמין־אָדָם`), fears, desires and splits into husband and wife: after 1.4.1a its verbs follow `אָדָם` (masculine); note it |
-| *bráhman* / *kṣatra* / *viś* / *śūdra* | `הנֹּסַח` / `השלטון` / `וִישׁ` (the people) / `שׁוּדְרָה` | | AB 7–8; *ahaṃ brahmāsmi* `אני הנֹּסַח` |
+| *bráhman* / *kṣatra* / *viś* / *śūdra* | `הנֹּסַח` / `השלטון` / `וִישׁ` (the people) / `שׁוּדְרָה` | | AB 7–8; *ahaṃ brahmāsmi* `אני בְּרַהְמַן` (§11.56); in BAU 1.4.11–15 the pair is `בְּרַהְמַן` / `השלטון` |
 | *neti neti* | `לא כך, לא כך` | `לא זה` | *na iti*: "not – thus" (the translator reads 2.3.6e–f before accepting it) |
 | *vijñāna*, *vi-√jñā*, *vijñātṛ* / *prajñā*, *prājña ātman* / *saṃjñā* / *jñāna*, √*jñā* | `הבנה`, `הבין`, `המבין` / `בינה`, `נפש־הבינה` / `הכרה` / `ידיעה`, `הכיר` | `תודעה`, `דעת` | Kaṭha, TU, AIU 3.2, KSU 3 |
 | √*dṛś*, √*śru*, √*man*, *ni-√dhyai* | `ראה`, `שמע`, `חשב`, (translator of 2.4 fixes; √*dhyai* `הגה` KSU) | | the four gerundives of 2.4.5k: one frame `יש ל…` |
@@ -506,10 +506,10 @@ its Proposals; later translators follow the merged table):
 | Where | Source | Hebrew (draft) |
 |---|---|---|
 | 1.3.2–7 | *tvaṃ na udgāya* / *tebhyo X udagāyat* / *te 'vidur anena vai na udgātrātyeṣyanti* / *tam abhidrutya pāpmanāvidhyan* | `"שיר לנו את שירת־הרום!"` / `X שר להם את שירת־הרום.` / `הם (האַסוּרוֹת) ידעו: "בכוהן־הזמרה הזה הם יעלו עלינו."` / `רצו אליו ונקבו אותו בחטא.` (the faculties: `דיבור` m.; `נשימה`, `ראייה`, `שמיעה`, `מחשבה` f.) |
-| 2.1.2–13 | the twelve persons | KSU 4's frame: `אמר גָּארְגְּיָה: "האדם ההוא שבX – לו אני סוגד, כנֹּסַח."` / `אמר אַגָ'אטַשַׁטְרוּ: "אַל תשוחח איתי עליו!` / `'Y' – כך אני סוגד לו."` / `מי שסוגד לו כך – …` |
+| 2.1.2–13 | the twelve persons | KSU 4's frame: `אמר גָּארְגְּיָה: "האדם ההוא שבX – לו אני סוגד, כִּבְרַהְמַן."` / `אמר אַגָ'אטַשַׁטְרוּ: "אַל תשוחח איתי עליו!` / `'Y' – כך אני סוגד לו."` / `מי שסוגד לו כך – …` |
 | 2.3.6, 3.9.26, 4.2.4, 4.4.22, 4.5.15 | *sa eṣa neti nety ātmā / agṛhyo na hi gṛhyate / aśīryo na hi śīryate / asaṅgo na (hi) sajyate / asito na vyathate / na riṣyati* | `הנפש הזאת היא 'לא כך, לא כך'.` / `לא־נאחזת היא, כי אינה נאחזת;` / `לא־מתפוררת היא, כי אינה מתפוררת;` / `לא־נצמדת היא, כי אינה נצמדת;` (3.9.26n without *hi*: `לא־נצמדת היא, אינה נצמדת;`) / `לא־כבולה היא; אינה מתערערת,` / `אינה ניזוקה.` |
-| 2.4 = 4.5 | the two dialogues with Maitreyī | the second copies the first wherever the Sanskrit is the same, and changes exactly what it changes: `לא למען X אהוב X, אלא למען הנפש אהוב X.` / `הנֹּסַח הפקיר את מי שיודע את הנֹּסַח במקום אחר מאשר בנפש.` / `אחרי המוות אין הכרה` |
-| 2.5.1–14 | *ayaṃ X sarveṣāṃ bhūtānāṃ madhu …* | `X הזה הוא דבש לכל היצורים;` / `לX הזה כל היצורים הם דבש.` / `והאָדָם העשוי מזוהר, העשוי מאלמוות, שבX הזה, והאָדָם … ש(הוא), בעניין הנפש, Y – הוא זה שהוא הנפש הזאת.` / `זה האלמוות, זה הנֹּסַח, זה הכול.` |
+| 2.4 = 4.5 | the two dialogues with Maitreyī | the second copies the first wherever the Sanskrit is the same, and changes exactly what it changes: `לא למען X אהוב X, אלא למען הנפש אהוב X.` / `בְּרַהְמַן הפקיר את מי שיודע את בְּרַהְמַן במקום אחר מאשר בנפש.` / `אחרי המוות אין הכרה` |
+| 2.5.1–14 | *ayaṃ X sarveṣāṃ bhūtānāṃ madhu …* | `X הזה הוא דבש לכל היצורים;` / `לX הזה כל היצורים הם דבש.` / `והאָדָם העשוי מזוהר, העשוי מאלמוות, שבX הזה, והאָדָם … ש(הוא), בעניין הנפש, Y – הוא זה שהוא הנפש הזאת.` / `זה האלמוות, זה בְּרַהְמַן, זה הכול.` |
 | 3.1–3.9 | *yājñavalkyeti hovāca* / *atha hainaṃ X papraccha* / *tato ha X upararāma* | `"יָאגְ'נַוַלְקְיָה," אמר,` / `ואז שאל אותו X:` / `ואז השתתק X.` |
 | 3.2, 1.2, 3.3 | *apa punarmṛtyuṃ jayati* | `הוא מנצח את המָוֶת החוזר.` |
 | 3.4–3.7 | *eṣa ta ātmā sarvāntaraḥ* / *ato 'nyad ārtam* | `זו הנפש שלך, שבתוך הכול.` / `מה שאחר ממנה – דווי.` |
@@ -777,7 +777,7 @@ where the fire-offering is near.
 
 ### 11.7 The Kaṭha Upaniṣad, vallīs 2–3 (translator 3, part 2; merged 2026-10-30)
 - *śréyas* / *préyas* `הַטּוֹב` / `הַנָּעִים` (`נעים` split from *priyá* `אהוב`); *buddhí* `שכל`, *indriyá* `חוש`,
-  *vijñāna* `הבנה`, *avyakta* `הבלתי־גלוי`; *bráhman* `נֹסַח` also in the Upaniṣad (*brahmaloka* `עולם הנוסח`);
+  *vijñāna* `הבנה`, *avyakta* `הבלתי־גלוי`; *bráhman* `בְּרַהְמַן` also in the Upaniṣad (*brahmaloka* `עולם בְּרַהְמַן`);
   *akṣára* `הבלתי־כלה` (noted: also "syllable"); *rátha* `מרכבה`, *sā́rathi* `עגלון`, *pragraha* `מושכות`, *háya*
   `סוס`, *gocara* `מרעה`, √*yuj* `רתם`, *yoga* `רתימה`; *saṃsāra* `הסבב`; *padá* `מדרך`; *nitya* `קבוע`, *dhruvá*
   `יציב`, *dhárma* `משפט`; *kṣura* `תער`; *medhā́* `דעת`. The base (GRETIL) lacks KU 2.15 (noted at 2.14b).
@@ -909,7 +909,7 @@ by sense (*daδuuā̊* `העושה`, Vd 2.20–21; *dātō* "I was made"). Chang
 23 lines in 15 hymns aligned. **Binding from now on:** *prámati* `דאגה` (*ádhyakṣa* `המשגיח`); *mithatí* `מצה` (*spŕ̥dh* `תחרות`); *saparyú* `משרת` (√*sap* `שירת`; √*vidh* `כיבד`); *purā́* `לפנים`; *sadhástha* `משכן`; √*kṣi* `שכן`; *áriṣṭa* `שלא ניזוק`; √*prath* tr. `הפיץ`; √*tan* `פרש`; √*han* `הרג`; √*īr* `הניע`; *sumedhás* `טוב־הדעת`; *ā́deva* `דבק־האֵלִים`. Kept: √*sr̥* / √*sru* `זרם` (1.32.12d); √*yā* 2 `התחנן` / `ביקש` (for the lead). Open for part 10: *kīrí* (7.97.10 = 7.98.7), *dakṣā́yya*.
 
 ### 11.21 The Kaṭha Upaniṣad, adhyāya 2 = KU2, vallīs 4–6 (Round 7 run 3, translator 1; merged 2026-11-09)
-- **Kept from KU1 (one Hebrew inside one text):** *ātmán* `נפש`, *bráhman* `נֹסַח` (*brahmaloka* `עולם הנוסח`), *mr̥tyú* `מָוֶת` (a name; *vimr̥tyu* `נטול־מָוֶת`), *dhīra* `חכם`, *amr̥tatva* `אלמוות`, *dhruva* `יציב`, *guhā* `הסתר`, *puruṣa* `אָדָם`, *manas* `מחשבה`, *buddhi* `שכל`, *indriya* `חוש`, *avyakta* `הבלתי־גלוי`, *yoga* `רתימה`, *vidyā* `ידיעה` (also *jñāna*, as KU1), *śarīra* `גוויה`, *agni* `האש`, but `אַגְנִי` where the text speaks of the god (4.8b, a quotation of RV 3.29.2; 6.3a, in a list of gods: §3); 6.7–6.8 = KU1 3.10–3.11 word for word; 4.4b = KU1 2.22b.
+- **Kept from KU1 (one Hebrew inside one text):** *ātmán* `נפש`, *bráhman* `בְּרַהְמַן` (*brahmaloka* `עולם בְּרַהְמַן`), *mr̥tyú* `מָוֶת` (a name; *vimr̥tyu* `נטול־מָוֶת`), *dhīra* `חכם`, *amr̥tatva* `אלמוות`, *dhruva* `יציב`, *guhā* `הסתר`, *puruṣa* `אָדָם`, *manas* `מחשבה`, *buddhi* `שכל`, *indriya* `חוש`, *avyakta* `הבלתי־גלוי`, *yoga* `רתימה`, *vidyā* `ידיעה` (also *jñāna*, as KU1), *śarīra* `גוויה`, *agni* `האש`, but `אַגְנִי` where the text speaks of the god (4.8b, a quotation of RV 3.29.2; 6.3a, in a list of gods: §3); 6.7–6.8 = KU1 3.10–3.11 word for word; 4.4b = KU1 2.22b.
 - **The refrain** *etad vai tat* `זהו, באמת, הדבר ההוא.` (identical in every occurrence).
 - **New:** *svayaṃbhū* `הקיים־מעצמו`; *kha* `פתח`; *parāñc* / *pratyañc* `החוצה` / `פנימה`; *antarātman* `הנפש־שבפנים`; *pāśa* `חבל` (`חבל מָוֶת`); *araṇi* `מקל האש`; *aṅguṣṭhamātra* `בגודל אגודל`; *muni* `המתבודד` (open); *pur* `עיר`, *dvār* `שער`; *haṃsa* `ברבור`; *vyoman* `מרום` (`רקיע` reserved); *apāna* `הנשימה־הנכנסת`; *sukha* `נחת` (`אושר` stays *śám*'s); *śānti* `שקט`; harmonized with KU1 in the revision: *sanātana* `הנצחי`, *duḥkha* `סבל`, *vaśin* `המושל`, *jantu* `היצור`, pra-√*vr̥h* `הפריד`, *pūrvam* `קודם`, √*iṣ* `רצה`, pra-√*arth* `ביקש`; KU1 3.14a *ni-√budh* `למד` (as 1.14a); *aśvattha* `עץ האַשְׁוַתְּהָה` (transcribed: not `תאנה`, Gen 3:7); *sarga* `שנוצרו` (ברא is reserved); *nāḍī* `עורק`; *granthi* `קשר`; *virajas* `נקי מאבק` (the Virāj name regex of §3.1 now excludes *virajo*); the full list in `8-קטהה-אופנישד/annotated-KU2.rtl.md`.
 - **Open for the review:** √*śri* `נשען` (5.8c, 6.1c) / `שוכן` (6.14a); *amr̥ta* adj. `בן־אלמוות` written plene unvocalized (the table has it vocalized); the cruxes 4.6a, 5.1b, 5.2b, 6.4, 6.5b, 6.13a (noted in the file).
@@ -1046,21 +1046,21 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   harmonization: *védas* `ידע` / `רכוש`; *sajātyà*, *pratīcī́na*, *padá* `עקבות` / `מדרך`.
 
 ### 11.36 The Aitareya, Kena and Īśā Upaniṣads (Round 9 run 3, translator U = part 1; merged 2026-12-19)
-- **Fixed for every later part:** *upa-√ās* `סגד (ל־X כ־Y)` (KU2 5.3b precedent; gerundive `יש לסגוד לו`; the Kena refrain `לא זה שסוגדים לו כ"זה"`); *ātmán* `נפש` (feminine: the creating self of AIU takes feminine verbs); *bráhman* `נֹסַח`, *brahmā* `בְּרַהְמָא`; the faculties `מחשבה` / `דיבור` / `ראייה` / `שמיעה`; *prāṇa* `נשימה`, *apāna* `הנשימה־הנכנסת`; √*sṛj* `שילח`; *agre* `בַּתְּחִלָּה`; F15 `מי שיודע כך` (with a pronoun inside where the source has one).
+- **Fixed for every later part:** *upa-√ās* `סגד (ל־X כ־Y)` (KU2 5.3b precedent; gerundive `יש לסגוד לו`; the Kena refrain `לא זה שסוגדים לו כ"זה"`); *ātmán* `נפש` (feminine: the creating self of AIU takes feminine verbs); *bráhman* `בְּרַהְמַן`, *brahmā* `בְּרַהְמָא`; the faculties `מחשבה` / `דיבור` / `ראייה` / `שמיעה`; *prāṇa* `נשימה`, *apāna* `הנשימה־הנכנסת`; √*sṛj* `שילח`; *agre* `בַּתְּחִלָּה`; F15 `מי שיודע כך` (with a pronoun inside where the source has one).
 - **AIU:** √*īkṣ* `הרהר` (AB 7.16); abhi-√*tap* `ליהט` (never a רחף verb); √*mūrch* caus. `גיבש`, *mūrti* `גוש`; nir-√*bhid* `נבקע`; *devatā* `אֵלִים`; *āyatana* `מעון`; *pratiṣṭhā* / prati-√*sthā* `בסיס` / `התבסס`; *prajñāna* / *prajñā* `בינה` (`תבונה` is *manīṣā*'s); *vidṛti* `הקרע`; *āditya* `שמש` (a recorded split with *sūrya*); names Idandra `אִידַנְדְּרָה`, Vāmadeva `וָאמַדֵּוָה`.
 - **Kena:** the speaking gods by name (`אַגְנִי`, `וָאיוּ`, `אִינְדְּרָה`, Maghavan `בעל־השפע`); *yakṣa* `מראה־פלא` (RV 7.61); Umā Haimavatī `אוּמָא הַיְמָוַטִי`; *vināśa* `כיליון`; *upaniṣad* `אוּפַּנִישַׁד`.
 - **Īśā:** *īś* `השליט` (never `ה'` / `אֱלֹהִים`; `אדון` is *páti*'s); √*gṛdh* `חמד` ([equivalent] Ex 20); *sambhūti* / *sambhava* `היווצרות` (part 2: `הוויה` is *bhuvana*'s); *svayambhū* `הקיים־מעצמו`; *kavi* `משורר`; *anila* `הנושב`.
 - Aligned to the corpus: √*miṣ* `מעפעף`, *mati* `רעיון`, *dhṛti* `עמידה`, √*ej* `רוטט`, vi-√*vic* `הבדיל`, *śāśvata* `תמידי`.
 
 ### 11.37 The Taittirīya Upaniṣad (Round 9 run 3, translator U = part 2; merged 2026-12-19)
-- *-maya* `העשוי/ה מ־` (the Kaṭha), *rasa* `טעם`; the sheath refrain fixed (`מזה, מן העשויה מ־X, אחרת היא הנפש הפנימית, העשויה מ־Y` / `בה מלא זה.` / `גם זה – כמין־אָדָם הוא;` – `דְּמוּת` reserved) and the bird-altar parts; *tad apy eṣa śloko bhavati* `על כך יש גם בית זה:` (*śloka* `בית` in the Upaniṣads; RV `שמע` – a split by sense); the measure of bliss `מאה עונגים של X – הם עונג אחד של Y, וגם של בקי־הוֵדָה שלא הוכה בחשק.`; Bhṛgu's refrain `בלהט בקש להבין את הנֹּסַח; / הלהט – הנֹּסַח.`, `הוא התלהט בלהט.`; 2.6 `הוא חשק: "אהיה נא רבים; אוולד נא!"` (`פרו ורבו` avoided); 2.7.1a = RV 10.72.2d (`אַיִן … היֵשׁ`); *anṛta* `אי־הסדר`; 1.11 `דבר אמת! לֵךְ במשפט!`, `היה (איש) שאמו אֵל לו!`; *kuśala* `הראוי`; the vyāhṛtis transcribed (`בְּהוּר`, `בְּהוּוַס`, `סוּוַר`, `מַהַס`), *vyāhṛti* `ביטוי`; *vyāna* / *udāna* / *samāna* `הנשימה־המתפשטת` / `־העליונה` / `־המאזנת`; *brahmacārin* `תלמיד־הנֹּסַח`, *brahmavarcasa* `זוהר־הנֹּסַח`, *svāhā* `סְוָאהָא`, *vrata* `תקנה`; names Bhṛgu `בְּרִיגוּ`, Triśaṅku `טְרִישַׁנְקוּ`, Atharvan `אַתְהַרְוַן` and the teachers of 1.6–1.9; Varuṇa `וַרוּנָה` (a father here). Aligned to the RV: *sāman* `נעימה`, *ṛc* `פסוק`, *yajus* `אמרת־הזבח`, *chandas* `משקל`, *mahas* `רוממות`, *prathamaja* `בכור`, *bhuvana* `הוויה`.
+- *-maya* `העשוי/ה מ־` (the Kaṭha), *rasa* `טעם`; the sheath refrain fixed (`מזה, מן העשויה מ־X, אחרת היא הנפש הפנימית, העשויה מ־Y` / `בה מלא זה.` / `גם זה – כמין־אָדָם הוא;` – `דְּמוּת` reserved) and the bird-altar parts; *tad apy eṣa śloko bhavati* `על כך יש גם בית זה:` (*śloka* `בית` in the Upaniṣads; RV `שמע` – a split by sense); the measure of bliss `מאה עונגים של X – הם עונג אחד של Y, וגם של בקי־הוֵדָה שלא הוכה בחשק.`; Bhṛgu's refrain `בלהט בקש להבין את בְּרַהְמַן; / הלהט – בְּרַהְמַן.`, `הוא התלהט בלהט.`; 2.6 `הוא חשק: "אהיה נא רבים; אוולד נא!"` (`פרו ורבו` avoided); 2.7.1a = RV 10.72.2d (`אַיִן … היֵשׁ`); *anṛta* `אי־הסדר`; 1.11 `דבר אמת! לֵךְ במשפט!`, `היה (איש) שאמו אֵל לו!`; *kuśala* `הראוי`; the vyāhṛtis transcribed (`בְּהוּר`, `בְּהוּוַס`, `סוּוַר`, `מַהַס`), *vyāhṛti* `ביטוי`; *vyāna* / *udāna* / *samāna* `הנשימה־המתפשטת` / `־העליונה` / `־המאזנת`; *brahmacārin* `תלמיד־בְּרַהְמַן`, *brahmavarcasa* `זוהר־בְּרַהְמַן`, *svāhā* `סְוָאהָא`, *vrata* `תקנה`; names Bhṛgu `בְּרִיגוּ`, Triśaṅku `טְרִישַׁנְקוּ`, Atharvan `אַתְהַרְוַן` and the teachers of 1.6–1.9; Varuṇa `וַרוּנָה` (a father here). Aligned to the RV: *sāman* `נעימה`, *ṛc* `פסוק`, *yajus* `אמרת־הזבח`, *chandas* `משקל`, *mahas* `רוממות`, *prathamaja* `בכור`, *bhuvana* `הוויה`.
 - **Revision of part 1:** the Īśā's *sambhūti* / *sambhava* `היווצרות` (applied there).
 - **Base gaps (DCS against Hume):** 1.4.10a lacks *annapāne ca sarvadā*; 2.1.19a lacks *annād retaḥ, retasaḥ*; the peace chant *saha nāv avatu* stands at 2.1 and 3.1 (not in Hume); slips noted in the entries.
 
 ### 11.38 The Kauṣītaki Upaniṣad (Round 9 run 3, translator U = part 3; merged 2026-12-19)
 - Names: Citra Gāṅgyāyani `צִ'יטְרָה גָּאנְגְיָאיַנִי`, Āruṇi `אָרוּנִי`, Śvetaketu `שְׁוֵטַקֵטוּ`, Gautama `גָּאוּטַמָה`, Kauṣītaki `קָאוּשִׁיטַקִי`, Paiṅgya `פַּיְנְגְיָה`, Śuṣkabhṛṅgāra `שׁוּשְׁקַבְּהְרִינְגָּארָה`, Pratardana `פְּרַטַרְדַנָה` (son of Divodāsa `דִּיווֹדָאסָה`), Gārgya Bālāki `גָּארְגְּיָה בָּאלָאקִי`, Ajātaśatru `אַגָ'אטַשַׁטְרוּ`, Janaka `גַ'נַקָה`; Brahmā's world: Āra `אָרָה`, Vijarā `וִיגַ'רָה`, Ilya `אִילְיָה`, Amitaujas `אַמִיטָאוּגַ'ס`; the Yatis, Tvaṣṭṛ's son and the asuras as the RV has them.
 - Terms: *ṛtu* `עונה`, *ārtava* `בן־העונות`; *prajñātman* `נפש־הבינה`; *bhūtamātrā* / *prajñāmātrā* `יסוד־היצורים` / `יסוד־הבינה`; *daiva parimara* `הגסיסה־סביב של האֵלִים`; *niḥśreyasa* `הטוב־העליון`; *yaśas* `כבוד` (TU's `תהילה` is *kīrti*'s); *asu* `חיוּת`.
-- Formulas (copied exactly): the handing-over `"את X־י אשים נא בך," – האב.` / `"את X־ך אני שם בי," – הבן.`; the dying-around `הנֹּסַח הזה מאיר כש־X; / וזה מת כש־לא X;`; Ajātaśatru's refusal `אמר לו אַגָ'אטַשַׁטְרוּ: "אל תגרום לי לשוחח עליו!` (16×).
+- Formulas (copied exactly): the handing-over `"את X־י אשים נא בך," – האב.` / `"את X־ך אני שם בי," – הבן.`; the dying-around `בְּרַהְמַן הזה מאיר כש־X; / וזה מת כש־לא X;`; Ajātaśatru's refusal `אמר לו אַגָ'אטַשַׁטְרוּ: "אל תגרום לי לשוחח עליו!` (16×).
 - **Kept as decided by the coordinator:** a repeated Sanskrit line keeps its Hebrew even where the grammar of the context differs (KSU2 2.12.9a = 2.12.6a), with a note; *dhī* and *manas* both `מחשבה` for now (a split to watch); *smara* `כיסופים`.
 - **Base gaps (DCS against Hume):** KSU2 2.3 (the oblation to the eye), 2.9.4a *annādam*; KSU3 3.4.11a (the "all-obtaining" sentence), 3.8.14a *vistāram* for *vijñātāram* (`?`), 3.8.31a *ananta* for *ānanda*; KSU4 4.19.15–16 (Bālāki's silence and the king's question again).
 - Tool fix: the `צלם` / `דמות` gate now catches every suffixed form (`ודמותה` had passed).
@@ -1175,17 +1175,17 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   *ati-√vah / muc / kram* + *mṛtyu* `אֶל מעבר למָוֶת`; *rasa* `מיץ` through the whole text (RV, AB; TU's `טעם` a recorded split); `נפש` also where *ātman* is the body (say so in the note); *devatā* of one power `האֵל`; √*śvi* `תפח`;
   *annādya* `המזון הראוי לאכילה`, *annāda* `אוכל־מזון`; *sāyujya* / *salokatā* `חיבור` / `עולם אחד`; *asat* / *sat* `מן האַיִן אֶל היֵשׁ הוליכני!`; Ayāsya Āṅgirasa `אַיָאסְיָה בן־אַנְגִּירַס`.
   Review R1 (18 `>` lines): *arka* `הזֶּמֶר` and *adhipati* `שַׂר` always vocalized ("singer", "sang"); *asau* `ההוא`; *eva* rendered where it limits (`בלבד`, `רק`); what shatters on the breath (1.3.7e) are the asuras.
-- **BAU1.4-6 (T1; merged 2026-12-22).** *aham asmi* `אני יֶשְׁנִי` (never `אהיה`), *aham brahmāsmi* `אני הנֹּסַח`; *sṛṣṭi* / *visṛṣṭi* / *atisṛṣṭi* `השילוח` / `ההשלחה` / `השילוח־מעבר`; *vy-ā-√kṛ* `פורט`, *avyākṛta* `בלתי־מפורט` (not `הבדיל`);
+- **BAU1.4-6 (T1; merged 2026-12-22).** *aham asmi* `אני יֶשְׁנִי` (never `אהיה`), *aham brahmāsmi* `אני בְּרַהְמַן`; *sṛṣṭi* / *visṛṣṭi* / *atisṛṣṭi* `השילוח` / `ההשלחה` / `השילוח־מעבר`; *vy-ā-√kṛ* `פורט`, *avyākṛta* `בלתי־מפורט` (not `הבדיל`);
   *vi-√bhū* `הגיע למלואו`; *kṛtsna* `שלם`; *padanīya* `העקבה`; *pāṅkta* `מחומש` (AB; TU1's `בן חמישה` for the consistency pass); a quoted phrase repeats its verse's Hebrew exactly (1.5.1–3); the 1.6 frame.
 - **BAU2.1-3, BAU2.4-6 (T1; merged 2026-12-22).** `לא כך, לא כך` confirmed (2.3.6d); 2.1's refusal `אַל תשוחח איתי עליו!` (simple verb; KSU 4 has the causative); *mūrta* / *amūrta* `המגובש` / `הלא־מגובש`; *sat* / *tya* `היֵשׁ` / `"ההוא"` (the split of *satya* in the note);
   *satyasya satyam* `האמת של האמת`; *upaniṣad* `תורת־הסוד`, *ādeśa* `ההוראה`, *anuśāsana* `הלימוד`; *nididhyāsitavya* `יש להגות לעומק`; *dvaita* `שניוּת`; *ekāyana* `מקום־הכינוס האחד`; *vijñānaghana* `גוש הבנה בלבד`; *moha* `מבוכה`; *pur* `עיר` (KU 5.1);
   the whole of 2.4 is tabled against 4.5 in `notes--BAU2.4-6.md`; the honey frame 2.5.1.
   Review R1 (11 `>` lines): *anantaram abāhyam* `אין לו תוך ואין לו חוץ`; *na mene* one Hebrew (2.1.16b = 3.9.26t); *cakṣus* `העין` for the solid organ; *tvāṣṭraṃ madhu* the honey "of Tvaṣṭṛ"; 2.4.12b, d as in the notes' table for 4.5.
-- **BAU3.1-6 (translator T2; merged 2026-12-22).** *mukti* / *atimukti* `השחרור` / `השחרור־מעבר`; *graha* / *atigraha* `אוחז` / `אוחז־על`; *brahmiṣṭha* `הגדול בנֹּסַח`; *sākṣād aparokṣāt* `שלנגד העין, לא מעבר לעין`; *eṣaṇā* `כמיהה`; *nir-√vid* `נפטר מ־`;
+- **BAU3.1-6 (translator T2; merged 2026-12-22).** *mukti* / *atimukti* `השחרור` / `השחרור־מעבר`; *graha* / *atigraha* `אוחז` / `אוחז־על`; *brahmiṣṭha* `הגדול בִּבְרַהְמַן`; *sākṣād aparokṣāt* `שלנגד העין, לא מעבר לעין`; *eṣaṇā* `כמיהה`; *nir-√vid* `נפטר מ־`;
   *muni* `מתבודד` (KU); *ati-√prach* `שאל אֶל מעבר`; the bursting head (*vi-√pat*) `יינתז` / `ניתז`; *uparararāma* `השתתק`; *otaṃ ca protaṃ ca* `ארוג שתי וערב על`; *ud-√aj* `נהג החוצה`. *dṛṣṭi* / *cakṣus* both `ראייה`, *mati* / *manas* both `מחשבה`: decide at 4.3.23–31.
   Review R1 (5 `>` lines): the bracketed referents of 3.3.2 (`את בני פָּארִיקְשִׁטָה`, `הגַּנְדְהַרְוָה`); 3.3.1h opens the question to Yājñavalkya; *tena* rendered (3.5.1l).
 - **BAU3.7-9 (T2; merged 2026-12-22).** The frame of 3.7: *antara* + ablative `פנימי מן`, *eṣa ta ātmā* `זו הנפש שלך` (as 3.4); *sūtra* `החוט`, *sam-√dṛbh* `שזור יחד`; 3.7.23b = 3.8.11a `אין רואים אותו, והוא הרואה; …`; the negatives of 3.8.8 `לא X` / `בלי X`;
-  *vi-√vac* `ענה על`; *praśāsana* `מצווה`, *vidhṛta* `מוחזק כל אחד לחוד`; *brahmodya* `ויכוח על הנֹּסַח`; *kṛpaṇa* `אומלל`; *nivid* `ההכרזה`; *adhyardha* `אחד וחצי`; *mahiman* `גדולה`; *āyatana* `מעון`, *parāyaṇa* `יעד אחרון`; *kiṃdevata* `מי האֵל שלך`; *dīkṣā* `חניכה`; *aupaniṣada* `של תורת־הסוד`; *vanaspati* `אדון־היער`; *rātir dātuḥ* `מתנת הנותן`.
+  *vi-√vac* `ענה על`; *praśāsana* `מצווה`, *vidhṛta* `מוחזק כל אחד לחוד`; *brahmodya* `ויכוח על בְּרַהְמַן`; *kṛpaṇa* `אומלל`; *nivid* `ההכרזה`; *adhyardha* `אחד וחצי`; *mahiman* `גדולה`; *āyatana* `מעון`, *parāyaṇa* `יעד אחרון`; *kiṃdevata* `מי האֵל שלך`; *dīkṣā* `חניכה`; *aupaniṣada* `של תורת־הסוד`; *vanaspati* `אדון־היער`; *rātir dātuḥ* `מתנת הנותן`.
   Review R2 (29 `>` lines, 16 of them the frame of 3.9.10–17): *sa vai veditā syāt* `הוא אכן יהיה יודע,`, *vada* `רק אמור`; *bahu √man* `חשב לדבר גדול`; *aṣṭau* + a definite noun `שמונת` (3.2.1d, 3.2.9d too).
 - **BAU4.1-2 (T2; merged 2026-12-22).** The frame of 4.1.2–7 as in its notes (`מי שיש לו אם, שיש לו אב, שיש לו מורה`; `בעל רגל אחת הוא`; `X עצמו הוא מעונו, החלל בסיסו; יסגוד לו (איש) כ'Y'`; *-tā* `מה עושה אותו ל'Y'`; `הוא נעשה אֵל, ונכנס אֶל האֵלִים`; `אבי חשב: 'בלי ללמד – אין לקחת.'`); *samrāj* `מלך עליון`; *abhi-√kṣar* `זרם אֶל`;
   *vṛndāraka* `ראש לרבים`; *indha* `אִינְדְהָה`; *saṃstāva* `מקום־השבח המשותף`; *praviviktāhāra* `נזון ממזון מעודן`; *abhaya* `אין־הפחד`. **Decided for the whole text:** *dṛṣṭi* and *cakṣus* both `ראייה`, *mati* and *manas* both `מחשבה` (they never meet in one line; the note says which word it is).
@@ -1218,6 +1218,25 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - *śarīra*: one spelling `גוויה` (`גווייה` in BAU before: 44 lines, 23 of them in 3.7–9). *xšaēta* `המאיר`: VD2.20, 21 (the Avestan corpus's word).
 
 **Kept (recorded):** *setu* by sense: `גשר` one crosses (KU1 3.2a, MUU 2.2.10c, SVU 6.19b) / `סכר` that holds apart (RV 7.65.3a, BAU 4.4.22k); *kha* `פתח` / `חלל` (the element); *abhi-√man* `התנכל` (BAU 1.2.5a, the plan) / `התעלל` (AB7 28.1a, the deed); the pairs that all four Books of the Rigveda share: *ūrvá* / *vrajá*, *yajatá* / *yájatra*, √*naś* / √*aś*, *abjā́* / *r̥tajā́*, *ī́vant*. The Avestan / Vedic pairs: `../האווסטה/renderings.md` §12.
+
+### 11.56 *bráhman* `בְּרַהְמַן` in the Upaniṣads (2026-12-23, the user's decision)
+`נֹסַח` "sounds like 'the edited version'" (the user). In the Upaniṣads (projects 8, 12–20, 22, and every later one) the word is now the name itself; the Rigveda and the Brāhmaṇas (AB 7–8, project 11) keep `נֹסַח`, where it means the powerful formulation. The introductions tell the road from the one to the other (in full: `22-בריהדארניקה-אופנישד/translation--head.rtl.md`; in short: the first introduction of each Upaniṣad).
+- **Form:** always vocalized; no article, masculine: `אני בְּרַהְמַן`, `בְּרַהְמַן הזה`, `בְּרַהְמַן העליון`. Prefixes: `בִּבְרַהְמַן`, `לִבְרַהְמַן`, `כִּבְרַהְמַן`, `וּבְרַהְמַן`, `מִבְּרַהְמַן`, `שֶׁבְּרַהְמַן`.
+- **Never confuse** with *Brahmā* `בְּרַהְמָא` (the god, masculine) and *brāhmaṇa* `בְּרַהְמִין` (the priest).
+
+| Sanskrit | Hebrew in the Upaniṣads | (was) |
+|---|---|---|
+| *ahaṃ brahmāsmi* | `אני בְּרַהְמַן` | `אני הנֹּסַח` |
+| *brahmaloka* | `עולם בְּרַהְמַן` | `עולם הנֹּסַח` |
+| *brahmavid*, *brahmavidyā* | `יודע־בְּרַהְמַן`, `ידיעת־בְּרַהְמַן` | `…־הנֹּסַח` |
+| *brahmacārin*, *brahmacarya* | `תלמיד־בְּרַהְמַן`, `הליכה־בִּבְרַהְמַן` | `תלמיד־הנֹּסַח`, `הליכה־בנֹּסַח` |
+| *brahmavarcasa* | `זוהר־בְּרַהְמַן` | `זוהר־הנֹּסַח` |
+| *brahmán* (m., the overseeing priest) | `כוהן־בְּרַהְמַן` | `כוהן־הנֹּסַח` |
+| *brahmiṣṭha*, *brahmodya*, *brahmagavī* | `הגדול בִּבְרַהְמַן`, `ויכוח על בְּרַהְמַן`, `פרות־בְּרַהְמַן` | |
+| *brahmavādin*, *brahmarṣi*, *brahmaniṣṭha* | `אומרי־בְּרַהְמַן`, `חוזי־בְּרַהְמַן`, `עומד בִּבְרַהְמַן` | |
+| *brahman* / *kṣatra* (BAU 1.4.11–15, 2.4.6, KU1 2.25a, PRU 2.6b) | `בְּרַהְמַן` / `השלטון` | `הנֹּסַח` / `השלטון` |
+- **The exception:** a verse of the older Veda quoted inside an Upaniṣad, where the word is still the poet's: SVU 2.5a (= RV 10.13.1), 2.7a `הנֹּסַח הקדמון`, with a note.
+- Not the same word: `נוסח` for a formula to be spoken (√*mantray*, BAU 6.4.5a, 6a, 28a) stays.
 
 ### 11.57 RV 5.1–5.6 (Book 5, translator 1 = part 1; merged 2026-12-23)
 - **F18 fixed** (§8): `רענון למשבחים הבא!`. First copies: 5.6.7a = 5.10.5a `השלהבות ההן שלך, אַגְנִי,`; 5.2.11b = 5.29.15d `כמו מרכבה, חכם, טוב־מלאכה, חישלתי.`
