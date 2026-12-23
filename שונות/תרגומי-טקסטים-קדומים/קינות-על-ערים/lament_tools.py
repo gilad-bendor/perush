@@ -68,13 +68,13 @@ RESERVED = {
     B + r'ו?ה?ברא' + E + '|בראו|בראתי': [],
     B + r'ו?י?יצר' + E: [],
     r'תהום': [],
-    r'מלאכה|מלאכת': [],
+    r'מלאכה|מלאכת': [r'ĝiš-kiĝ₂-ti'],
     r'אלהים|אלוהים': [],
     r'נטש|נוטש': [r'muš₃'],
     r'עזב|עוזב': [r'taka₄|tag₄|da₁₃|\bšub|-šub'],
-    r'ארר|ארור|אורר': [r'nam\b.*ku₅|nam-ku₅|nam ku₅|na-aĝ₂\b.*kud|nam\b.*kud'],
+    r'ארר|ארור|אורר': [r'nam\b.*ku₅|nam-ku₅|nam ku₅|na-aĝ₂\b.*kud|nam\b.*kud|a-ru-ru'],   # or the goddess Aruru
     r'קלל|קללה|קללת': [r'aš₂?\b.*bal|aš₂?-bal'],
-    B + r'ו?[לב]?ה?(תל|תלים|תלי|תלה)' + E: [r'du₆'],
+    B + r'ו?[לב]?ה?(תל|תלים|תלי|תלה)' + E: [r'du₆', r'(^|[\s-])la₂'],   # or תָּלָה "hung"
     B + r'ו?[לבמהשכ]{0,2}(ה?תנכר|ינכר|נכר|נוכר|ניכר)': [r'kur₂'],
     r'אויב|אויבים|כאויב': [r'erim₂|kur₂'],
     r'טיט': [r'(^|\s)im(-|\s|$)'],
@@ -204,6 +204,7 @@ def norm_tr(s):
 
 def check_reserved(label, heb, tr, problems):
     h = strip(FN.sub('', heb))
+    tr += ' ' + re.sub(r'[\[\]⸢⸣]', '', tr)   # a licence may stand across the edition's brackets
     for pat, allow in RESERVED.items():
         if re.search(pat, h):
             if allow and any(re.search(a, tr) for a in allow):
