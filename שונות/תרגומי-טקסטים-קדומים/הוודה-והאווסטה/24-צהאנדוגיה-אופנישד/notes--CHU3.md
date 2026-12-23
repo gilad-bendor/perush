@@ -37,8 +37,8 @@ Drafted khaṇḍa by khaṇḍa, then compared with Hume 1921 (one sentence of 
 | *tasyābhitaptasya yaśas teja indriyaṃ vīryam annādyaṃ raso 'jāyata* | `ומן המלוהט הזה נולד מיץ: כבוד, זוהר, עוצמה, גבורה, מזון ראוי לאכילה;` | 3.1.3b |
 | *tad vyakṣarat / tad ādityam abhito 'śrayat / tad vā etad yad etad ādityasya X rūpam* | `הוא ניגר;` / `הוא נשען על השמש מסביב;` / `והוא הוא הצורה הX של השמש.` | 3.1.4 |
 | *yad X-am amṛtaṃ tad Y upajīvanty Z-ena mukhena* | `והאלמוות הX – ממנו מתקיימים Y, כשZ הוא פיהם;` | 3.6.1a, 3.7.1a |
-| *na vai devā aśnanti … / etad evāmṛtaṃ dṛṣṭvā tṛpyanti / ta etad eva rūpam abhisaṃviśanti / etasmād rūpād udyanti* | `האֵלִים אינם אוכלים ואינם שותים;` / `הם רואים את האלמוות הזה, ושבעים.` / `הם נכנסים אֶל הצורה הזאת,` / `ומן הצורה הזאת הם עולים.` | 3.6.1b–2b |
-| *sa ya etad evam amṛtaṃ veda …* | `מי שיודע כך את האלמוות הזה נעשה אחד מן Y עצמם, וכשZ הוא פיו הוא רואה את האלמוות הזה, ושבע;` | 3.6.3a |
+| *na vai devā aśnanti … / etad evāmṛtaṃ dṛṣṭvā tṛpyanti / ta etad eva rūpam abhisaṃviśanti / etasmād rūpād udyanti* | `האֵלִים אינם אוכלים ואינם שותים;` / `הם רק רואים את האלמוות הזה, ושבעים.` / `הם נכנסים אֶל הצורה הזאת עצמה,` / `ומן הצורה הזאת הם עולים.` | 3.6.1b–2b |
+| *sa ya etad evam amṛtaṃ veda …* | `מי שיודע כך את האלמוות הזה נעשה אחד מן Y עצמם, וכשZ עצמו הוא פיו הוא רק רואה את האלמוות הזה, ושבע;` | 3.6.3a |
 | *sa yāvad ādityaḥ … paryetā* | `כל עוד השמש תעלה X ותשקע Y, ופי שניים מכן תעלה … ותשקע … – כל אותה עת יתהלך בשרותם ובמלכותם־העצמית של Z.` | 3.7.4a |
 | *yo 'sya X suṣiḥ sa Y / tat Z / sa W / tad etat A B ity upāsīta / … bhavati ya evaṃ veda* | `והפתח הX שלו – הוא Y,` / `הוא Z,` / `הוא W.` / `לזה יסגוד (איש) כ"A וB";` / `… נעשה מי שיודע כך.` | 3.13.1b–f |
 | *sarvakarmā … 'vāky anādaraḥ / eṣa ma ātmāntarhṛdaye* | `לה כל המעשים, … בלי דיבור, בלי דאגה –` / `זו הנפש שלי בתוך הלב` | 3.14.2a, 3a |
@@ -49,7 +49,7 @@ Drafted khaṇḍa by khaṇḍa, then compared with Hume 1921 (one sentence of 
 ## New words and names
 *vi-√kṣar* `ניגר`, √*śri* `נשען` 3.1.4 | *guhya* `סודי`, *ādeśa* `הוראה`, √*kṣubh* `רטט` 3.5 | √*tṛp* `שבע` | *ekala* `יחיד`, *sakṛt* `אחת ולתמיד` 3.11 | *praṇāyya* `ראוי` | *ati-√śī* `חרג` 3.12.2 | *bahirdhā* `מחוץ ל־` | √*dīp* `האיר`, *viśvataḥpṛṣṭha* `על גבי הכול`, *anuttama* `שאין עליון ממנו` 3.13.7 | *uṣṇiman* `חום`, *ninada* `המיה`, *nadathu* `נהמה`, *api-√grah* `סתם`, *cakṣuṣya* `נאה למראה` |
 *abhyātta* `אוחז בכול`, *avākin* `בלי דיבור`, *anādara* `בלי דאגה`, *sarṣapa* `חרדל`, *śyāmāka* `דוחן־בר`, *addhā* `ברור`, *vicikitsā* `ספק` 3.14 | *budhna* `תחתית`, *srakti* `פינה`, *bila* `פתח`, *ariṣṭa* `שאין בו פגע`, *putraroda* `בכי על בן` 3.15 | the quarters *juhū* `כף־הנסך`, *sahamānā* `המתגברת`, *rājñī* `המלכה`, *subhūtā* `השופעת` |
-*anu-sam-√tan* `מתח`, *agada* `בלי חולי` 3.16 | *upasad(a)* `ימי־ההתקרבות`, *ārjava* `יושר`, *ahiṃsā* `אי־פגיעה`, *satyavacana* `דיבור־אמת`, *punarutpādana* `הולדה מחדש`, *maraṇa* `מיתה` 3.17 | *akṣita* `בלתי־כלה`, *acyuta* `בלתי־נופל`, *saṃśita* `מחודד` | *kapāla* `חצי הקליפה`, *ulba* `הקרום הפנימי`, *dhamani* `גיד`, *vāsteya* `שבשלפוחית`, *nīhāra* `ערפל`, *ulūlu* `צהלה`, *upa-ni-√mreḍ* `ענג` 3.19.
+*anu-sam-√tan* `מתח`, *agada* `בלי חולי` 3.16 | *upasad(a)* `ימי־ההתקרבות`, *ārjava* `יושר`, *ahiṃsā* `אי־פגיעה`, *satyavacana* `דיבור־אמת`, *punarutpādana* `הולדה מחדש`, *maraṇa* `מיתה` 3.17 | *akṣita* `בלתי־נגרע`, *acyuta* `בלתי־נופל`, *saṃśita* `מחודד` | *kapāla* `חצי הקליפה`, *ulba* `הקרום הפנימי`, *dhamani* `גיד`, *vāsteya* `שבשלפוחית`, *nīhāra* `ערפל`, *ulūlu* `צהלה`, *upa-ni-√mreḍ* `ענג` 3.19.
 **Names:** Mahidāsa Aitareya `מַהִידָאסָה אַיְטַרֵיָה` 3.16.7; Ghora Āṅgirasa `גְּהוֹרָה בן־אַנְגִּירַס`, Kṛṣṇa `קְרִישְׁנָה`, Devakī `דֵוַקִי` 3.17.6; Brahmā `בְּרַהְמָא` 3.11.4.
 
 ## Base slips
