@@ -274,7 +274,13 @@ def verify(keys, strict=False):
                 if k in tl and tl[k] != ent[k]:
                     print(f"{key} {k}: translation != annotated\n   T: {tl[k]}\n   A: {ent[k]}")
                     bad += 1
+        pending = [k for k in seq if ent[k] == "[טרם תורגם]"]   # a skeleton's placeholder
+        if pending:
+            print(f"{key}: {'' if strict else 'note: '}{len(pending)} line(s) not yet drafted: {pending[0]} … {pending[-1]}")
+            bad += strict
         for k in seq:
+            if k in pending:
+                continue
             plain = strip_marks(ent[k])
             for rx, allowed, why in RESERVED:
                 if re.search(rx, plain):

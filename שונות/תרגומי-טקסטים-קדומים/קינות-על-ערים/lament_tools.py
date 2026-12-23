@@ -4,7 +4,7 @@ Written 2026-10-19, adapted from ../סיפורי-הבריאה-המסופוטמי
 ETCSL segment labels (the Agade Ur III fragments, "## Segment A" … in transliteration.md) become `A1`, `A2` … here.
 
 Usage (from any directory):
-  python3 -I lament_tools.py verify KEY [--strict]   KEY = LU | CA | LSU. Checks (exit 1 on an error):
+  python3 -I lament_tools.py verify KEY [--strict]   KEY = LU | CA | LSU | LNI | LER. Checks (exit 1 on an error):
       1. every entry `### <label>` has exactly one `> ` Hebrew line and one backticked transliteration line, which
          equals ETCSL's line (notes in *…* and variant parentheses ignored); no label is duplicated;
       2. coverage: the labels equal the ETCSL line list, in order (a not-yet-written file is a note; --strict: error,
@@ -37,6 +37,14 @@ PROJECTS = {
     'LSU': dict(dir='3-הקינה-על-שומר-ואור', annotated=['annotated-1.rtl.md', 'annotated-2.rtl.md'],
                 etcsl='ETCSL/2.2.3--Lament-for-Sumer-and-Urim/transliteration.md',
                 oracc='ORACC/epsd2-literary--Q000380--Lament-for-Sumer-and-Urim/Q000380--lemmatised-morph.md'),
+    # Round 12 run 2 (2026-12-23): the Laments for Nibru and Eridug (ETCSL TEI; ORACC unreachable). `skip` = the stretches
+    # left out by the measured rule (tools/sux_companions.py damage); `versions` as in netherworld_tools.
+    'LNI': dict(dir='4-הקינה-על-ניפור', annotated=['annotated-1.rtl.md', 'annotated-2.rtl.md'],
+                etcsl='ETCSL/2.2.4--Lament-for-Nibru/transliteration.md'),
+    'LER': dict(dir='5-הקינה-על-ארידו', annotated=['annotated.rtl.md'],
+                etcsl='ETCSL/2.2.6--Lament-for-Eridug/transliteration.md',
+                versions=[('from Nibru', ''), ('from Urim', 'U.')],
+                skip=['A75-A80', 'C54-C58']),
 }
 EXTRA_GREP = [os.path.join(CRE, x) for x in (
     '2-טקסטי-בריאה-ועדן/annotated-2-Enki-Ninhursag.rtl.md', '2-טקסטי-בריאה-ועדן/annotated-3-Enki-Ninmah.rtl.md',
@@ -157,18 +165,29 @@ def sections(paths):
                 yield 'l', m.group(1)
 
 
-def etcsl_lines(rel):
-    """[(label, transliteration)] from an etcsl2md transliteration.md; segment X line N -> label XN."""
-    out, seg = [], ''
+def etcsl_lines(rel, versions=(), skip=()):
+    """[(label, transliteration)] from an etcsl2md transliteration.md; segment X line N -> label XN; a bold version
+    heading sets the prefix of `versions`; the label ranges of `skip` (`A75-A80`) are left out."""
+    out, seg, pre = [], '', ''
     for ln in open(os.path.join(SRC, rel), encoding='utf-8'):
         ln = ln.rstrip('\n')
+        if re.match(r'^\*\*[^*]+\*\*\s*$', ln):
+            for sub, p in versions:
+                if sub in ln:
+                    pre, seg = p, ''
+            continue
         m = re.match(r'^## Segment (\w+)', ln)
         if m:
             seg = m.group(1)
             continue
         m = re.match(r'^(\d+[A-Za-z]*)\. (.*?)\s*$', ln)
         if m:
-            out.append((seg + m.group(1), m.group(2)))
+            out.append((pre + seg + m.group(1), m.group(2)))
+    labels = [k for k, _ in out]
+    for r in skip:
+        a, b = r.split('-')
+        for k in labels[labels.index(a):labels.index(b) + 1]:
+            out = [x for x in out if x[0] != k]
     return out
 
 
@@ -233,7 +252,7 @@ def verify(key, strict=False):
         for m in [x for x in problems if x.startswith('missing file')]:
             problems.remove(m)
             notes.append(m + ' (not yet drafted)')
-    src = etcsl_lines(P['etcsl'])
+    src = etcsl_lines(P['etcsl'], P.get('versions', ()), P.get('skip', ()))
     srcd = dict(src)
     labels = [k for k, _ in src]
     if order != labels:
@@ -338,7 +357,8 @@ def grep(key, pat):
 
 
 def lines(key, rng):
-    src = etcsl_lines(PROJECTS[key]['etcsl'])
+    P = PROJECTS[key]
+    src = etcsl_lines(P['etcsl'], P.get('versions', ()), P.get('skip', ()))
     a, _, b = rng.partition('-')
     labels = [k for k, _ in src]
     i, j = labels.index(a), labels.index(b or a)

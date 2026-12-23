@@ -27,7 +27,7 @@ Usage (from any directory; always `python3 -I`):
                                               this corpus + every earlier corpus
   kol_tools.py lookup '<regex>'               earlier corpora: the Hebrew of every line whose transliteration matches
                                               (how a word was rendered before: grep by lemma/form, guidelines §5.2 ★)
-PROJECTS: LOVE (1-שירי-אהבה), PROV (2-משלים-שומריים), LET (3-מכתבים).
+PROJECTS: LOVE (1-שירי-אהבה), PROV (2-משלים-שומריים), LET (3-מכתבים), ELE (4-קינותיו-של-לו-דינגירה).
 """
 import glob
 import html
@@ -40,7 +40,7 @@ ROOT = os.path.normpath(os.path.join(HERE, '..'))
 SRC = os.path.join(ROOT, 'sources')
 AKK = os.path.join(SRC, 'ORACC', 'akklove--Akkadian-Love-Literature')
 
-PROJ_DIRS = {'LOVE': '1-שירי-אהבה', 'PROV': '2-משלים-שומריים', 'LET': '3-מכתבים'}
+PROJ_DIRS = {'LOVE': '1-שירי-אהבה', 'PROV': '2-משלים-שומריים', 'LET': '3-מכתבים', 'ELE': '4-קינותיו-של-לו-דינגירה'}
 
 
 def _akk(n, ident, title, files):
@@ -83,6 +83,17 @@ UNITS = {
                title='אוסף המשלים 2 (ETCSL 6.1.02)', files=['annotated-c2.rtl.md'], proverbs=True),  # complete since Round 6 run 4
     'P3': dict(proj='PROV', kind='sux', etcsl='6.1.03--Proverbs-Collection-3', q='Q000797--Proverbs-Collection-3',
                title='אוסף המשלים 3 (ETCSL 6.1.03)', files=['annotated-c3.rtl.md'], proverbs=True),  # complete since Round 6 run 4
+    # Round 12 run 2 (2026-12-23): collections 4, 5, 8, 13, without the proverbs of `drop` (the measured rule,
+    # tools/sux_companions.py damage); no ORACC: the lemmas are ETCSL's
+    'P4': dict(proj='PROV', kind='sux', etcsl='6.1.04--Proverbs-Collection-4', title='אוסף המשלים 4 (ETCSL 6.1.04)',
+               files=['annotated-c4.rtl.md'], proverbs=True, drop='4.13 4.19 4.20 4.41'),
+    'P5': dict(proj='PROV', kind='sux', etcsl='6.1.05--Proverbs-Collection-5', title='אוסף המשלים 5 (ETCSL 6.1.05)',
+               files=['annotated-c5-1.rtl.md', 'annotated-c5-2.rtl.md'], proverbs=True, letters=True,
+               drop='5.16 5.17 5.18 5.25 5.33 5.40 5.53 5.x8 5.x9 5.85 5.105 5.114 5.e1 5.e2'),
+    'P8': dict(proj='PROV', kind='sux', etcsl='6.1.08--Proverbs-Collection-8', title='אוסף המשלים 8 (ETCSL 6.1.08)',
+               files=['annotated-c8.rtl.md'], proverbs=True, drop='8.a3 8.a7 8.b1 8.b26 8.c3 8.c4 8.d1 8.d3 8.d4 8.d5 8.e9'),
+    'P13': dict(proj='PROV', kind='sux', etcsl='6.1.13--Proverbs-Collection-13', title='אוסף המשלים 13 (ETCSL 6.1.13)',
+                files=['annotated-c13.rtl.md'], proverbs=True, letters=True, drop='13.2 13.30 13.31 13.32 13.56 13.58 13.59'),
     # --- project 3: the letters
     'LUD': dict(proj='LET', kind='sux', etcsl='5.5.1--Message-of-Ludigira-to-his-mother', q='Q000775--Message-of-Ludigira-to-his-mother',
                 title='שליחותו של לוּ־דִּינְגִּירָה אל אמו (ETCSL 5.5.1)', files=['annotated-ludigira.rtl.md']),
@@ -102,6 +113,12 @@ UNITS = {
                 title='מכתב אִינִים־אִינַנָּה אל אֶנְלִיל־מַסּוּ (ETCSL 3.3.11)', files=['annotated-letters.rtl.md']),
     'IN2': dict(proj='LET', kind='sux', etcsl='3.3.12--Letter-Inim-Inana-to-Lugal-ibila', q='Q000584--Letter-Inim-Inana-to-Lugal-ibila',
                 title='מכתב אִינִים־אִינַנָּה אל לוּגַל־אִיבִּילָה: אל תזניח את השומרית (ETCSL 3.3.12)', files=['annotated-letters.rtl.md']),
+    # --- project 4: the two elegies of Lu-diĝira (Round 12 run 2), one Pushkin Museum tablet
+    'NAN': dict(proj='ELE', kind='sux', etcsl='5.5.2--Elegy-on-the-death-of-Nannaya',
+                title='על מות נַנָּיָה, אביו של לוּ־דִּינְגִּירָה (ETCSL 5.5.2)', files=['annotated-NAN.rtl.md'],
+                skip='42 43 44 45 46 58 59 60 61 62'),
+    'NAW': dict(proj='ELE', kind='sux', etcsl='5.5.3--Elegy-on-the-death-of-Nawirtum',
+                title='על מות נַוִּירְתּוּם, אשתו של לוּ־דִּינְגִּירָה (ETCSL 5.5.3)', files=['annotated-NAW.rtl.md']),
 }
 
 NIQQUD = re.compile('[֑-ֽֿ-ׇ]')  # keeps the maqaf U+05BE
@@ -268,7 +285,7 @@ def etcsl_md_lines(unit):
         if m:
             seg = m.group(1)
             continue
-        m = re.match(r'^(\d+[A-Za-z]*)\. (.*?)\s*$', ln)
+        m = re.match(r'^(\d+[A-Za-z]*|[A-E])\. (.*?)\s*$' if U.get('letters') else r'^(\d+[A-Za-z]*)\. (.*?)\s*$', ln)
         if m:
             out.append((seg + m.group(1), m.group(2)))
     return out
@@ -295,8 +312,8 @@ def read_sux(unit):
             prov = {k: d.get(k) for k, _ in md}
     # ORACC lemmas + morph
     lem = {}
-    qd = os.path.join(SRC, 'ORACC', 'epsd2-literary--' + U['q'])
-    qf = glob.glob(os.path.join(qd, '*--lemmatised-morph.md'))
+    qd = os.path.join(SRC, 'ORACC', 'epsd2-literary--' + U.get('q', ''))
+    qf = glob.glob(os.path.join(qd, '*--lemmatised-morph.md')) if U.get('q') else []
     if qf:
         cur = None
         byprov = {}
@@ -317,6 +334,16 @@ def read_sux(unit):
                 lem[lab] = byprov.get((prov.get(lab), n), '')
             else:
                 lem[lab] = byprov.get(lab, '')
+    if not U.get('q'):   # ETCSL's own lemmas (`lemma[label]`), line by line in the order of the TEI
+        num = U['etcsl'].split('--')[0]
+        s = open(os.path.join(SRC, 'ETCSL', U['etcsl'], f'c.{num}.xml'), encoding='utf-8', errors='replace').read()
+        s = re.sub(r'<note.*?</note>', '', s, flags=re.S)
+        s = re.sub(r'&([cCgGhH]);', lambda m: m.group(1).replace('g', 'j').replace('G', 'J'), s)
+        asc = str.maketrans('cjhCJH0123456789', 'šĝḫŠĜḪ₀₁₂₃₄₅₆₇₈₉')
+        body = [' '.join(f'{a.translate(asc)}[{b}]' for a, b in re.findall(r'<w [^>]*?lemma="([^"]*)"[^>]*?label="([^"]*)"', x))
+                for x in re.findall(r'<l n="[^"]+"[^>]*>(.*?)</l>', s, re.S)]
+        assert len(body) == len(md), (unit, len(body), len(md))
+        lem = {lab: b for (lab, _), b in zip(md, body)}
     # rank-3 translation
     tr = {}
     num = U['etcsl'].split('--')[0]
@@ -356,6 +383,10 @@ def base_lines(unit):
     if U.get('select'):
         sel = set(U['select'].split())
         lines = [x for x in lines if prov.get(x[0]) in sel]
+    if U.get('drop'):
+        lines = [x for x in lines if prov.get(x[0]) not in U['drop'].split()]
+    if U.get('skip'):
+        lines = [x for x in lines if x[0] not in U['skip'].split()]
     return lines, tr, prov
 
 
