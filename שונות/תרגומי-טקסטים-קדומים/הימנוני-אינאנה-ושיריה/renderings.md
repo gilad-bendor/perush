@@ -132,3 +132,11 @@ and copied letter for letter.
 - Traps (always vocalized): `שׁוּבָּה`, `רֵעַ`, `כַּלָּה`, `אֵלִי` / `אֵלְךָ`, `שָׂמִים` (*ĝar*), `מֵס` (*meš₃*), `בָּאוּ`, `שַׁרָא`, `אֵשְׁמַח`, `דֵּר`, `כּוּתָה`.
 
 ## 5. Translators' proposals (merged by the coordinator, by part; binding for the later texts)
+
+### 5.1 Part 1 – T1: DIA, DIB, DIC, DID, DIE, DIG, DIH, DII, ENK (merged 2026-12-23)
+The proposals of `3-שירי-דומוזי-ואינאנה/project.md` "Part 1" are binding as written there: the flax cycle, the lovers' address, the
+oath, the verbs, the toilette, dairy and food, the fixed strings. Coordinator's decisions: *i₃* = *u₅* `שמן` in every song, *i₃-nun*
+`חמאה` (row §4 superseded); *tuku* of a wife `קנה` (the canon, Enlil and Sud; one footnote per text that it is the word for
+taking a wife, not a purchase; `נישא` in Enki and Ninḫursaĝa is a split for the lead); *suḫ* of the hair `נזר`; *šen* "kettle"
+`קלחת`; *me-a-am* `*ידידי*` stays marked; T1's open decisions 1–8 go to the reviewer. Gates: *bappir* licenses `לחם־השכר`; a line of up
+to six words made of names is no longer "fully vocalized".

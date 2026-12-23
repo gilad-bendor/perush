@@ -67,6 +67,8 @@ def etcsl_lines(rel, versions=None):
 
 
 ct.etcsl_lines = etcsl_lines
+# a rubric of transliterated genre and god names (`בַּלְבַּלֶה של אִינַנָּה הוא.`) is not a vocalized draft
+ct.VOC_EXEMPT = lambda heb: len(re.findall(r'[א-ת]+', nw.strip(heb))) <= 6
 
 _AG = r'ki(-ig|-ga|-ig-ga)?[- ]aĝ₂|ki-ig aĝ₂|aĝ₂\[to (measure|love)'
 RESERVED_I = {
@@ -113,8 +115,10 @@ for _k in list(nw.RESERVED):
     if '(חתן|חתני' in _k:
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'mussa']
 
+# *bappir* "beer-bread" = `לחם־השכר` (DIB 8) is not drunkenness
+_RM = {k: v + [r'bappir'] if '|שיכור|' in k else v for k, v in mt.RESERVED_M.items()}
 for _k in KEYS:
-    nw.RESERVED_KEY[_k] = dict(mt._RC) | mt.RESERVED_M | RESERVED_I
+    nw.RESERVED_KEY[_k] = dict(mt._RC) | _RM | RESERVED_I
     nw.TRAPS_KEY[_k] = dict(ct.TRAPS_C) | mt.TRAPS_M | TRAPS_I
 
 # fixed strings (renderings.md §3): (keys, source regex on the cleaned transliteration, Hebrew regex on the stripped line, what)
