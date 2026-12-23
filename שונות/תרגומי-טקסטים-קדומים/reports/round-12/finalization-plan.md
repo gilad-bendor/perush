@@ -18,7 +18,8 @@ the lead commits each batch by path. The general brief is `reports/round-9/harmo
 - **A reader for the twelve lines undoubled after the reviews** (LNI 110, 118, 153, 165, 214, 221; LER A7, A8; P5 B11, D65; P8 B17; P4 B25).
 - Hittite: *parā ḫandandatar* `ההנהגה הישרה` (PP 2:176 too: the lead's ruling); *uppa-*, *ḫaḫḫal-*, *karāp-*, GAL of an office, *šarā dā-*: align one lemma in one sense, keep a real split by sense.
 
-**Batch A – Akkadian** (`run-6.md`; `run-5.md`, when merged): *qimmatu*, *šērtu*, *bāštu*, *ernittu*, *sūqu* / *sulû*, *kapāru*, *anzanuzû*, and run 5's items; **a reader
+**Batch A – Akkadian** (`run-6.md`; `run-5.md`, when merged): *qimmatu*, *šērtu*, *bāštu*, *ernittu*, *sūqu* / *sulû*, *kapāru*, *anzanuzû*, and run 5's items (the table at the end of its report, and
+the lines aligned after its reviews: 21 in the Round 10 texts of the hymn corpus, SI3 6, SI8 4, SI13 x+11, NM 18, ESM 31, EB 28, GPN 184, and the index's new key findings); **a reader
 for FH1.6, FH1.7, SC9.11, GA1.iii19, DS5.9**, the head of the incantations' translation and the key findings of their index.
 
 **Batch E – Egyptian** (`run-4.md`), when merged.
