@@ -632,7 +632,7 @@ where the fire-offering is near.
 | F18 | `isam stotrbhya a bhara` | `רענון למשבחים הבא` | RV 5.6.1e–10e (the refrain "bring refreshment to the praisers"; Round 11 run 1, translator 1) |
 | F19 | `utaidhi prtsu no vrdhe` | `והיה לנו במאבקים לגדילה` | RV 5.9.7e, 5.10.7e, 5.16.5e, 5.17.5e (written `וֶהֱיֵה …`; translator 1) |
 | F20 | `vrsann indra vrsabhir vrtrahantama` | `פר אינדרה עם הפרים הורג־ורטרה ביותר` | RV 5.40.1c, 2c, 3c (translator 2) |
-| F21 | `sam asvinor avasa nutanena` | `עם עזרתם החדשה של האשווינים` | RV 5.42.18a = 43.17a = 76.5a = 77.5a (the Atris' Aśvin closing stanza; translator 2, reviewer 5) |
+| F21 | `sam asvinor avasa nutanena` | `עם עזרתם החדשה של האשוינים` | RV 5.42.18a = 43.17a = 76.5a = 77.5a (the Atris' Aśvin closing stanza; translator 2, reviewer 5) |
 | F21b | `mayobhuva supraniti gamema` | `עם ההנהגה הטובה מביאת־ההנאה נתאחד נא` | pāda b (both instr. sg. fem.) |
 | F21c | `a no rayim vahatam ota viran` | `הנה הובילו אלינו עושר וגם גיבורים` | pāda c |
 | F21d | `a visvany amrta saubhagani` | `וגם בני־אלמוות את כל המזלות הטובים` | pāda d (*amr̥tā* an unaccented vocative dual) |
