@@ -6,7 +6,7 @@ Started by the Round 11 session. Plan: `translation-program.md`, "Round 12".
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
 | 1 (RV6) | the Rigveda, Book 6 whole | `session_01UnH1L1CHQMKzAb74ckVB4i` | `translation-round-12-run-1` | 2026-12-23 11:28 UTC | working |
-| 2 (SU5) | the laments for Nibru and Eridug, the Dumuzid cycle completed, Lu-diĝira's elegies, A Man and his God, proverb collections 4, 5, 8, 13 | `session_01UnH1L3Bhy6w8Cgn6Van931` | `translation-round-12-run-2` | 2026-12-23 11:28 UTC | working |
+| 2 (SU5) | the laments for Nibru and Eridug, the Dumuzid cycle completed, Lu-diĝira's elegies, A Man and his God, proverb collections 4, 5, 8, 13 | `session_01UnH1L3Bhy6w8Cgn6Van931` | `translation-round-12-run-2` | 2026-12-23 11:28 UTC | **done** 2026-12-23 13:53 UTC (11 texts, 1,471 entries, every text independently reviewed – 270 lines changed, 936 lines read blind; report `run-2.md`, commit 498754be); archived |
 | 3 (HI4) | the Hittite kings speak (I): Anitta, Ḫattušili I's Testament and Annals, the Palace Chronicle, Telipinu, the Apology of Ḫattušili III | `session_01UnH1L35X9rGw6Vb2QLQP8W` | `translation-round-12-run-3` | 2026-12-23 11:28 UTC | working |
 | 4 (EG5) | the love songs, the Harpers' Songs, papyrus Chester Beatty IV, the Aten hymns | – | `translation-round-12-run-4` | – | waits for a slot |
 | 5 (AK3) | Standard Babylonian hymns and prayers | – | `translation-round-12-run-5` | – | waits for a slot |
@@ -25,3 +25,5 @@ No run of this round waits for the user's approval.
   Zenodo's TLHdig, AED-TEI, eBL, SEAL, OAPEN all answer; ORACC, CAB, web.archive.org and zora do not (no run needs them as a base).
 - The hourly watchdog created (`25 * * * *`, "Round12 watchdog", `trig_01P2EAeC6H7xBDAWppUUtknx`).
 - 2026-12-23 11:28 UTC: runs 1, 2, 3 launched, one agent each. Next slots, in order: run 5 (AK3, 2,768 lines), run 6 (AK4, 2,608), run 4 (EG5, ≈ 1,000): the long ones first.
+- 2026-12-23 12:25, 13:25 UTC: check-ins – runs 1, 2, 3 working. The sources restored here; baseline of `verify_all.sh` before any run was merged: 64 of 67 pass, the three known eBL editions fail. From 13:25 the quota shows the weekly `allowed_warning` (reset 28 December 07:00 UTC): goes on, by the user's word.
+- 2026-12-23 13:53 UTC: run 2 done and accepted (its four corpora re-verified here; quotes 0 problems); no question for the user. For the finalization: *suḫ* of branches `נסח` (Lugalbanda in the Mountain Cave 295, 310, 322), *silim-eš₂* where the verb is *dug₄ / e*, Ĝeštin-ana's two spellings; a reader for the twelve lines its coordinator undoubled after the reviews (LNI 110, 118, 153, 165, 214, 221; LER A7, A8; P5 B11, D65; P8 B17; P4 B25). Run 5 (AK3) takes the slot.
