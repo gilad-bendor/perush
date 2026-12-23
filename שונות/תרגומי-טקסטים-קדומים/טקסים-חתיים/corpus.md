@@ -1,8 +1,12 @@
-# Corpus: rituals of sending away and of purification → Hebrew (`טקסים-חתיים/`)
+# Corpus: Hittite rites → Hebrew (`טקסים-חתיים/`)
 
 Read `../translation-guidelines.md` first, then this file, then `renderings.md` here and the Hittite tables of
 `../חוקים-ובריתות/renderings.md` (§7, §H2–§H9), the translator brief `../חוקים-ובריתות/translator-brief--hittite.md`,
 and the project's `project.md`.
+
+**Renamed 2026-12-23** (Round 11 run 4) from `טקסי-שילוח-וטיהור/` ("rites of sending away and purification"): the corpus now holds
+the Hittites' rites of kingship, of the dead, of the deep gods and the oracle too. Projects 2–5 have their own tables
+(`renderings--kingship-and-dead.md`) and brief (`translator-brief--kingship-and-dead.md`).
 
 ## Goal
 The rites that remove evil from a person, a camp, a house or a land by loading it on a carrier and sending it away, or
@@ -16,6 +20,10 @@ Prayers if a later round wants them beside the rites.
 | # | Project folder | Text | Language, date | Relation to the Torah |
 |---|---|---|---|---|
 | 1 | `1-טקסי-השילוח-החתיים/` | The elimination rituals of **Ašḫella** (CTH 394), **Uḫḫamuwa** (CTH 410), **Puliša** (CTH 407), **Ambazzi** (CTH 391.1–2) | Hittite with Luwian words; Arzawa / Kizzuwatna traditions, NS copies (14th–13th c. BCE) | Lev 16:8–10, 20–22 (Azazel); Lev 14:4–7; 1 Sam 6; Zech 5:5–11 |
+| 2 | `2-טקסי-המלוכה-הקדומים/` | The four rituals for the royal couple (RC, CTH 416); the palace-building ritual (PB, CTH 414.1) | Old Hittite, 17th–16th c. BCE | Lev 14, 16; the royal psalms |
+| 3 | `3-טקסי-המתים-של-המלכים/` | The royal funerary ritual *šalliš waštaiš* (D1, D8, D10, D12, CTH 450); the bones (BT, 451); the Journey of the Soul (JS, 457.7) | Hittite, older roots, NS copies | 1 Sam 31; Amos 6; Jer 9, 16; Isa 14 |
+| 4 | `4-האלים-הקדמונים-ואלת-הלילה/` | The primeval gods (DG, CTH 446); the new temple of the Deity of the Night (NG, CTH 481) | Middle Hittite, Kizzuwatna | 1 Sam 28; Lev 14:33–53; Exod 29; Ezek 43 |
+| 5 | `5-כעס-האל-ונדרי-המלכה/` | The oracle inquiry on the deity of Arušna (OA, CTH 566); dreams and vows of the royal couple (QV, CTH 584) | Hittite, 13th c. BCE | 1 Sam 14; 2 Sam 21; Gen 28; 1 Sam 1 |
 
 ## Shared conventions
 - The Hittite language tables (names, gates, formulas, traps) are shared with the law corpus and read by

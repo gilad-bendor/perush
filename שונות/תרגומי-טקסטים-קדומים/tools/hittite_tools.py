@@ -167,7 +167,7 @@ UNITS = {
     "JS": (P_DEAD, "מסע הנפש (CTH 457.7)", "besrit",
            [(p, f"HPM/BESRIT--CTH-457.7.{p}") for p in ("1", "2", "3")], "CTH-457"),
     "DG": (P_DEEP, "הטקס לאלים הקדמונים (CTH 446)", "comp", "composite-DG.tsv", "CTH-446"),
-    "NG": (P_DEEP, "בית חדש לאל הלילה (CTH 481)", "comp", "composite-NG.tsv", "CTH-481"),
+    "NG": (P_DEEP, "בית חדש לאֵלַת הַלַּיְלָה (CTH 481)", "comp", "composite-NG.tsv", "CTH-481"),
     "OA": (P_VOW, "חקירת האותות על האל של אַרוּשְׁנָה (CTH 566)", "hdivt", "HPM/HDIVT--CTH-566", ""),
     "QV": (P_VOW, "חלומות ונדרים של הזוג המלכותי (CTH 584)", "comp", "composite-QV.tsv", "CTH-584"),
 }
@@ -202,7 +202,7 @@ PRAYER_KEYS = ("ST", "SH", "KZ", "KP", "AA", "AR", "TL", "PP", "MP", "GA", "MW",
 # the prayers (Round 10 run 4) read all four files: the law and ritual tables, the myth tables (their names, the Gen 1–11
 # reservations, the dark earth) and their own (the Psalms' and Job's vocabulary, renderings §H…)
 RITE_KEYS = tuple(k for p in (P_KING, P_DEAD, P_DEEP, P_VOW) for k in PROJECT_ORDER[p])
-# the rites of kingship and the dead (Round 11 run 4) read all five files; the fifth applies to these keys only
+# the rites of kingship and the dead (Round 11 run 4) read the law, ritual and myth tables and their own (the fifth file)
 DOSSIER_DIR = os.path.join(ROOT, "מיתוסים-אוגריתיים", "3-תיק-היום-החמישי")
 # The fifth-day dossier's excerpts copied from the myth corpus (checked by `verify <KEY>`): KEY → (the dossier's annotated
 # file, span). IL: the dossier's KBo 3.7 i 9–20 (tablet lines, TLHdig) = our clauses 8–17, compared with the Hebrew joined
@@ -495,8 +495,10 @@ _TCACHE = {}
 
 
 def _rend_for(key):
-    if key is None or key in RITE_KEYS:
+    if key is None:
         return REND
+    if key in RITE_KEYS:
+        return REND[:3] + REND[4:]  # not the prayers' tables
     if key in PRAYER_KEYS:
         return REND[:4]
     return REND[:3] if key in MYTH_KEYS else REND[:2]
