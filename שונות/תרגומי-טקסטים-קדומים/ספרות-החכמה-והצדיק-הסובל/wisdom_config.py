@@ -28,6 +28,7 @@ DIA = "5-דו-שיח-הפסימיות"
 SHU = "6-הוראות-שורופך"
 PMN = "7-העני-מניפור"
 FAB = "8-משלי-המחלוקת"
+MHG = "9-אדם-והאל-שלו"
 ETCSL = os.path.join(ROOT, "sources", "ETCSL")
 
 TEXTS = [
@@ -51,12 +52,16 @@ TEXTS = [
     ("OH", FAB, "Fable-Ox-and-Horse", "9", "-", None, None, "סדרת השור והסוס"),
     ("SP", FAB, "Fable-Spider", "11", "-", None, None, "סדרת העכביש"),
     ("WR", FAB, "Fable-Wren", "13", "-", None, None, "מעשה בגִּדְרוֹן העני והעזוב"),
+    # Round 12, run 2 (2026-12-23): A Man and his God, the Sumerian righteous sufferer
+    ("MH", MHG, "5.2.4--Man-and-his-god", "5.2.4", "-", None, None, "אדם והאל שלו"),
 ]
 CAT = {"SH": "III", "PM": "I"}                 # eBL category (L II = wisdom, L III = hymns and prayers); default "II"
-ETCSL_KEYS = {"SU"}                 # files whose base text is an ETCSL composite (Sumerian)
+ETCSL_KEYS = {"SU", "MH"}                 # files whose base text is an ETCSL composite (Sumerian)
 # Files whose backticked source line must equal the base text exactly (written as `@` and filled by
 # `wisdom_tools.py fill KEY`; ★ rule, guidelines §5.2). The files of runs 1–6 copied eBL's N by hand and are not checked.
-FILLED = {"SH", "CW", "DP", "SU", "PM", "PV", "PO", "OH", "SP", "WR"}
+FILLED = {"SH", "CW", "DP", "SU", "PM", "PV", "PO", "OH", "SP", "WR", "MH"}
+# Stretches of an ETCSL composite left out by the measured rule (tools/sux_companions.py damage)
+SKIP = {"MH": [str(i) for i in (*range(20, 28), *range(82, 98))]}
 # Lines another corpus translated first: (key, labels, path of that annotated file, the `## ` heading that starts its
 # section). The Hebrew must be identical (verify checks it).
 COPIES = [
@@ -101,7 +106,7 @@ def etcsl_lines(key):
             seg = m.group(1)
             continue
         m = re.match(r"^(\d+[A-Za-z]*)\. (.*?)\s*$", l)
-        if m:
+        if m and seg + m.group(1) not in SKIP.get(key, ()):
             lab = seg + m.group(1)
             order.append(lab)
             norm[lab] = etcsl_clean(m.group(2))

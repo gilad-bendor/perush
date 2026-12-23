@@ -17,7 +17,11 @@ import sys
 A = os.path.dirname(os.path.abspath(__file__))
 SOURCES = [("LU", os.path.join(A, "1-הקינה-על-אור", "project.md")),
            ("CA", os.path.join(A, "2-קללת-אכד", "project.md")),
-           ("LSU", os.path.join(A, "3-הקינה-על-שומר-ואור", "project.md"))]
+           ("LSU", os.path.join(A, "3-הקינה-על-שומר-ואור", "project.md")),
+           ("LNI", os.path.join(A, "4-הקינה-על-ניפור", "project.md")),
+           ("LER", os.path.join(A, "5-הקינה-על-ארידו", "project.md"))]
+GENERATED = [("LNI", "4-הקינה-על-ניפור", ["annotated-1.rtl.md", "annotated-2.rtl.md"]),
+             ("LER", "5-הקינה-על-ארידו", ["annotated.rtl.md"])]
 OUT = os.path.join(A, "parallels-index.md")
 G = {'א': 1, 'ב': 2, 'ג': 3, 'ד': 4, 'ה': 5, 'ו': 6, 'ז': 7, 'ח': 8, 'ט': 9, 'י': 10, 'כ': 20, 'ל': 30, 'מ': 40, 'נ': 50,
      'ס': 60, 'ע': 70, 'פ': 80, 'צ': 90, 'ק': 100, 'ר': 200, 'ש': 300, 'ת': 400}
@@ -31,7 +35,7 @@ SECTIONS = [("Lamentations", ['איכה']), ("Psalms", ['תהלים']), ("Jeremi
             ("The other Prophets", ['הושע', 'יואל', 'עמוס', 'עובדיה', 'יונה', 'מיכה', 'נחום', 'חבקוק', 'צפניה', 'חגי',
                                     'זכריה', 'מלאכי']),
             ("The Torah", ['בראשית', 'שמות', 'ויקרא', 'במדבר', 'דברים']), ("Daniel", ['דניאל'])]
-ORDER = ['LU1', 'LU2', 'LU3', 'CA1', 'CA2']
+ORDER = ['LU1', 'LU2', 'LU3', 'CA1', 'CA2', 'LSU1', 'LSU2', 'LNI', 'LER']
 refre = re.compile(r'(%s)[\s\-]+([א-ת]{1,3}):([א-ת]{1,3})' % '|'.join(
     b.replace(' ', '[ \\-]') for b in sorted(BOOKS, key=len, reverse=True)))
 
@@ -59,7 +63,7 @@ def tables(path):
     if not os.path.exists(path):
         return rows
     for l in open(path, encoding='utf-8'):
-        m = re.match(r'^### Parallels index \((\S+)\)\s*$', l)
+        m = re.match(r'^####? Parallels index \((\S+)\)\s*$', l)
         if m:
             cur = m.group(1)
             continue
@@ -72,7 +76,20 @@ def tables(path):
     return rows
 
 
+def generate():
+    """Round 12 run 2: the tables of these texts are generated from the **הקבלה** bullets of their annotated files (the
+    netherworld corpus's functions), so nobody copies them by hand."""
+    import importlib.util
+    sp = importlib.util.spec_from_file_location('nw_index', os.path.join(A, '..', 'העולם-התחתון', 'build_parallels_index.py'))
+    nb = importlib.util.module_from_spec(sp)
+    sp.loader.exec_module(nb)
+    for key, d, files in GENERATED:
+        if os.path.exists(os.path.join(A, d, 'project.md')):
+            nb.write_project(key, os.path.join(A, d), nb.project_rows(key, os.path.join(A, d), files))
+
+
 def main():
+    generate()
     groups = {}
     n = 0
     for proj, path in SOURCES:

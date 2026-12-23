@@ -492,7 +492,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
-| `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar(?!-ši)` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
+| `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar(?!-ši\|-a[nš])` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
 | `ḫattuš(?!il)\|ḫa-at-tu-š(?!i-l)\|ḫa-at-〈tu〉-š` | `חַתּוּשָׁה` | | Ḫattuša, the capital (the Hittite name); not the king Ḫattušili (`(?!il)`, 2026-12-21: the prayers' row `חַתּוּשִׁילִי`). |
 | `\{uru\}lu(?:w\|y\|ī)` | `לוּוִיָּה` | ★ | Luwiya (unvocalized `לוויה` = funeral). |
 | `arinn` | `אֲרִינָּה` | | |
@@ -578,7 +578,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:היכל\|היכלות)(?![א-ת])` | `é\.gal` | `היכל` only for *É.GAL* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:זקנים\|זקני\|זקן)(?![א-ת])` | `šu\.gi\|greis\|mekkešš` | `זקנים` only for *LÚ.MEŠ ŠU.GI* (Deut 21:3) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שכב\|ישכב\|ישכבו\|שוכב\|שוכבים\|שוכבת\|שוכבות\|שכבה\|תשכב\|שכבו\|לשכב)(?![א-ת])` | `\bšeš-(?!š)\|\bšeš(?:k\|zi\|ten\|ta\b\|un\b)\|\bše-eš-(?!š)\|šašt\|(?<![\w=])šaš\b\|šašzi\|šešzi\|šeški\|šiš=?k\|šešk\|(?<!ù ")(?<!šeš ")(?<!šeš-šu ")schlafen\|šēš` | `שכב` only for *šeš-* |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:לפנים)(?![א-ת])` | `karū\|karu\b\|karupat` | `לפנים` only for *karū* (F2) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:לפנים)(?![א-ת])` | `karū\|karu\b\|karupat\|karuwa\b` | `לפנים` only for *karū* (F2) |
 | `(?<![א-ת])(?!ו?למחצה(?![א-ת]))ו?(?:ש\|כש)?[בלהמכ]?(?:מחץ\|ימחץ\|ימחצו\|מחצו\|מוחץ\|מחצה\|ימחצנו)(?![א-ת])` | `walḫ\|walaḫ\|walḫ=\|gul-aḫ\|gulaḫ\|\bgul-(?:u\|an)` | `מחץ` only for *walḫ-* (`למחצה` "half" exempted 2026-11-14, Round 8 run 5) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:פיצה\|יפצה\|יפצו\|פיצוי\|פיצויים\|פצה)(?![א-ת])` | `šarnink\|šarnikz\|šar=nink` | `פיצה` only for *šarnink-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:בן חורין\|בת חורין\|בני חורין\|בנות חורין)(?![א-ת])` | `ellu\|elletu\|el-lum\|el-li\|el-le\|araw\|arauw\|\bfrei\b` | `בן חורין` only for *ELLUM* / *arawanni-* |
@@ -603,7 +603,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | F12 | `naḫḫanteš\|na-aḫ-ḫa-an-te-eš` | `יראים` | *naḫḫanteš ešten* "be fearful" = `הֱיוּ יְרֵאִים` (IN) |
 | F13 | `sag\.du-?aš wa-?aš-?túl\|sag\.duaš waštul` | `חטא[ ־]ראש` | *SAG.DU-aš waštul* "a sin of the head" = `חֵטְא־רֹאשׁ` (IN) |
 | F14 | `sag\.du-?aš (?:úš-?tar\|uštar\|ag-?ga-?tar\|aggatar\|akkatar)` | `מות[ ־]ראש` | *SAG.DU-aš ÚŠ-tar* / *akkatar* "death of the head" = `מוֹת־רֹאשׁ` (IN) |
-| F16 | `paḫ(?:ḫa)?(?:š\|šša)nu(?:w)?ant\|pa-aḫ-(?:ḫa-aš-)?ša-nu` | `נשמרים` | *paḫḫaššanuwanteš ešten* "be on your guard" = `הֱיוּ נִשְׁמָרִים` (IN) |
+| F16 | `paḫ(?:ḫa)?(?:š\|šša)nu(?:w)?ant\|pa-aḫ-(?:ḫa-aš-)?ša-nu` | `נשמרים` | *paḫḫaššanuwanteš ešten* "be on your guard" = `הֱיוּ נִשְׁמָרִים` (IN) [keys: IN] |
 
 Formulas F1–F11 are tried on the flat composite and, for the composite texts (HL2, IN: TLHdig's hyphenated
 transliteration), also on its folded form (`ták-ku` → `takku`, `ḫu-u-ur-ki-il` → `ḫurkil`, `pa-a-i` → `pai`; `hittite_tools.py`

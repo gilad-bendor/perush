@@ -295,7 +295,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `\{d\}en\.zu` | `אֵל הַיָּרֵחַ` | | the Moon-god written EN.ZU (SG) |
 | `za[-.]ba4[-.]ba4` | `זַבַּבָּה` | | Zababa, hyphenated (SG) |
 | `liḫzin` | `לִיחְזִינָה` | | Liḫzina (LI) |
-| `anzil` | `אַנְזִילִי` | | Anzili (AZ) |
+| `anzil(?!iya)` | `אַנְזִילִי` | | Anzili (AZ) |
 | `\{d\}\[?zukk` | `זוּקִּי` | | Zukki (AZ) |
 | `immarn` | `אִימַּרְנִי` | | Immarni (MU; TE 28) |
 | `\{d\}ḫalki` | `חַלְקִי` | | Ḫalki, the grain deity (MU; the common noun *ḫalki-* "grain" = `תבואה`) |

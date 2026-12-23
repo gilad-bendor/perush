@@ -11,6 +11,7 @@ Two kinds are read:
   - MYTH   : the "Mythen der Hethiter" editions (Rieken et al., txhet_myth; 2026-10-30, Round 5 run 2): the same page
              format as BESRIT (ED = "E. Rieken et al.", LG = DE).
   - GEBET  : the "Hymnen und Gebete" editions (Rieken et al., txhet_gebet; 2026-12-21, Round 10 run 4): the same format.
+  - HIST   : the "Historische Texte" editions (Stivala, Miller, txhet_hist; 2026-12-23, Round 12 run 3): the same format.
   - HDIVT  : the divination editions (txhet_hdivt; 2026-12-23, Round 11 run 4): one partitur page, CHIL's format.
 
 Usage (run with python3 -I):
@@ -18,6 +19,7 @@ Usage (run with python3 -I):
   hpm2md.py fetch BESRIT "CTH 394" OUTDIR [ED] [LG]   # ED = the editor string of the HPM index, LG = DE/EN/FR
   hpm2md.py fetch MYTH "CTH 348.I.1" OUTDIR "E. Rieken et al." DE
   hpm2md.py fetch GEBET "CTH 378.1" OUTDIR "E. Rieken et al." DE
+  hpm2md.py fetch HIST "CTH 81" OUTDIR "G. Stivala" DE
   hpm2md.py fetch HDIVT "CTH 566" OUTDIR
   hpm2md.py parse OUTDIR                              # OUTDIR/edition.json + reading-edition.md + translation-rank3.md
 
@@ -74,7 +76,7 @@ def fetch(kind, cth, out, ed="", lg="DE"):
         for page in ("partitur", "intro"):
             get(f"{BASE}txhet_hdivt/{page}.php?xst={x}&lang=DE", os.path.join(raw, page + ".html"))
     else:
-        proj = {"BESRIT": "txhet_besrit", "MYTH": "txhet_myth", "GEBET": "txhet_gebet"}[kind]
+        proj = {"BESRIT": "txhet_besrit", "MYTH": "txhet_myth", "GEBET": "txhet_gebet", "HIST": "txhet_hist"}[kind]
         e = urllib.parse.quote(ed)
         x = urllib.parse.quote(cth)
         intro = get(f"{BASE}{proj}/intro.php?xst={x}&prgr=&lg={lg}&ed={e}", os.path.join(raw, "intro.html"))
@@ -200,10 +202,12 @@ def parse_besrit(out):
                 clauses[-1]["mss"].append([sig, clean_frag(lab.group(1), "B") if lab else "", text])
         for fn in re.finditer(r"<span class='FnSym(T?)'>(\d+)</span>.*?<div class=\"FNO\">(.*?)</div>", t, re.S):
             notes[f"{prg}:{fn.group(1)}{fn.group(2)}"] = clean_frag(fn.group(3), "B")
-    tp = os.path.join(raw, "translatio.html")
-    if os.path.exists(tp):
+    tps = [os.path.join(raw, "translatio.html")]
+    if os.path.exists(tps[0]) and "AOTranslat-" not in open(tps[0], encoding="utf-8").read():
+        tps = [os.path.join(raw, f) for f in files]  # HIST (CTH 81): the translatio page is empty, the score pages carry the translation
+    trs = {}
+    for tp in [x for x in tps if os.path.exists(x)]:
         t = open(tp, encoding="utf-8").read()
-        trs = {}
         for m in re.finditer(r'<span class="AOKolonNr">\s*([^<]*?)\s*</span>.*?<span class="AOTranslat-(\w+)">(.*?)</span>\s*</div>', t, re.S):
             trs[m.group(1).strip()] = (clean_frag(m.group(3), "B"), m.group(2))
         for c in clauses:
