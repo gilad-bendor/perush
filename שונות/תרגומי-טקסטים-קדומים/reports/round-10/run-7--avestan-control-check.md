@@ -1,12 +1,12 @@
 # Round 10.2 – Vidēvdād 2 and the Old Avestan Yasna against avesta.org and TITUS
 
-2026-12-23, branch `translation-round-10-2`, one session, no sub-agents. **No translated line and no base reading was changed**; the proposals below wait for the user.
+2026-12-23, branch `translation-round-10-2`, one session, no sub-agents. **The user approved the changes the same day, and they are applied**: nine `>` lines (items 1–8 and 10 below: before, after, why), with their parse bullets and notes; at 46.6b only a note was added. The source lines still quote CAB.
 
 ## Result
 - Both sites have both texts, so every line of both groups was compared, word by word.
 - **Vidēvdād 2** (43 paragraphs, 1,228 words): one real difference of reading that both e-texts share, at paragraph 13; it changes one Hebrew word. The other shared differences are spelling, or damaged words that our translation had already read correctly.
 - **The Old Avestan Yasna** (1,020 lines, 6,277 words): no line or word is missing. In 22 lines both e-texts have another reading. **In six of them our Hebrew has an interjection, "listen, you!", that neither e-text has.** In one, the other reading fills a gap we left as `…`.
-- **Proposed: eight lines to change, two for the user to decide.**
+- **Nine lines changed; one more (46.6b) kept, with a note.**
 
 **What this check is.** It compares our source lines, which quote CAB, with Geldner's edition as these two sites give it. It is not a check against CAB, which refused the connection again (one try, connection reset). Whether CAB really prints what our lines quote is still open.
 
@@ -41,11 +41,11 @@ Differing words of ours:
 - **Words that only the e-texts have** are liturgical matter that we leave out on purpose or translate under the key `FR`: repeated stanzas, the *Yeŋ́hē hātąm*, the hymn-closing formulas, and the end of the *Aṣ̌əm vohū* at Vd 2.43.
 - **Verse lines of the Gāthās**: TITUS's division equals ours in all 896 lines (at 46.15 it marks a fifth line as lost).
 
-## Proposed changes (waiting for the user)
-### A. Recommended: eight lines
+## The changes
+### A. Eight lines, applied
 **1. Vd 2.13, "they found" → "they find".** Ours *viṇdən* (past), both e-texts *viṇdəṇti* (present), as in the identical paragraphs 9 and 17. Our line then equals 9 and 17 exactly.
-- now: `… ולא מצאו בה מקומות הצאן והבהמה הגסה והאדם."`
-- proposed: `… ולא מוצאים בה מקומות הצאן והבהמה הגסה והאדם."`
+- before: `… ולא מצאו בה מקומות הצאן והבהמה הגסה והאדם."`
+- after: `… ולא מוצאים בה מקומות הצאן והבהמה הגסה והאדם."`
 
 **2–7. Six lines where our base has *gūšahuuā. tū.* ("listen, you!") and both e-texts have only the small particle *ī*.**
 - *gūšahuuā tū* belongs to 49.7b, where all three texts have it. In these six lines it interrupts the sentence, and in the five verse lines it adds three syllables to the verse.
@@ -54,7 +54,7 @@ Differing words of ours:
 - Bartholomae's German (on avesta.org) has no "listen" at 29.7, 53.5 or 53.6.
 - It looks like a replacement error in the electronic text, but that cannot be shown while CAB is down.
 
-| Line | Now | Proposed |
+| Line | Before | After |
 |---|---|---|
 | 29.7c | `מי לך במחשבה הטובה – אשר, הַאֲזֵן אתה!, ייתן לשנינו (טוב) מבני התמותה?` | `מי לך במחשבה הטובה – אשר ייתן לשנינו (טוב) מבני התמותה?` |
 | 39.4a | `כפי שאתה – (הַאֲזֵן!) – אֲהוּרָה מַזְדָּה, חשבת ואמרת, שׂמת ופעלת את אשר טוב,` | `כפי שאתה, אֲהוּרָה מַזְדָּה, חשבת ואמרת, שׂמת ופעלת את אשר טוב,` |
@@ -64,21 +64,21 @@ Differing words of ours:
 | 53.6a | `כך – הַאֲזֵן אתה! – אמת הדבר, גברים, וכך, נשים:` | `כך אמת הדבר, גברים, וכך, נשים:` |
 
 **8. Y 34.7b, a gap filled.** Ours *raēϑənā̊*, which we could not translate (`את ה…`); both e-texts *raēxənā̊*, "inheritances" (Bartholomae: *raēxanah-* "Erbe, Erbteil", citing this verse; Mills: "as inherited treasures").
-- now: `(אשר) את ההוראות, את ה… – גם צרה וגם יגון – עושים *רחבים*?`
-- proposed: `(אשר) את ההוראות, את הירושות – גם צרה וגם יגון – עושים *רחבים*?`
+- before: `(אשר) את ההוראות, את ה… – גם צרה וגם יגון – עושים *רחבים*?`
+- after: `(אשר) את ההוראות, את הירושות – גם צרה וגם יגון – עושים *רחבים*?`
 
-### B. For the user to decide: two lines
+### B. Two lines with a choice
 **9. Y 46.6b.** Ours *haiϑiiā* "truly"; both e-texts *haēϑahiiā*, which Bartholomae takes as "belonging to the band, associate". TITUS marks it as Geldner's own later correction, so both readings have a claim.
-- now: `הוא ילך באמת אל מעונות השקר;`
+- before: `הוא ילך באמת אל מעונות השקר;`
 - possible: `הוא ילך אל מעונות שותפי השקר?;`
-- my suggestion: keep the line, and give the other reading in the note.
+- **kept**; the other reading is in the note.
 
 **10. Y 33.14c.** Ours *aṣ̌ā.yācā*, read as "and of the Order"; both e-texts *aṣ̌āi yācā*, "to the Order, and what is of …".
-- now: `(ושל) המעשה ושל הסדר ושל האמירה – את ההקשבה ואת המלכות.`
+- before: `(ושל) המעשה ושל הסדר ושל האמירה – את ההקשבה ואת המלכות.`
 - possible: `(ושל) המעשה – לסדר – ואשר של האמירה, את ההקשבה ואת המלכות.`
-- my suggestion: change it. Our own 51.2a has the same word and already reads it as "to the Order".
+- **changed** to the possible line. Our own 51.2a has the same word and already reads it as "to the Order".
 
-If changes are approved, the parse bullets and notes of these lines, renderings §11.5 (which fixed `הַאֲזֵן (אתה)!`) and the built files change with them. I suggest leaving CAB's source line as quoted and adding Geldner's reading in the note, so that the base is not changed silently.
+Changed with them: the notes at Y 13.5a, 49.7b and Vd 2.9, renderings §11.5 (which had fixed `הַאֲזֵן (אתה)!`), and the built files. CAB's source lines stay as quoted; each note says which reading is translated.
 
 ## Real differences that do not change the Hebrew
 **Both e-texts against us (13 lines):**
@@ -109,6 +109,7 @@ If changes are approved, the parse bullets and notes of these lines, renderings 
 ## How it was done, and what was not checked
 - `האווסטה/control_check.py` (new; `OA`, `VD2`, `selftest`) prints every difference; the sorting into spelling and readings is mine, by reading the list.
 - Meanings were checked in Bartholomae 1904 (OCR), Mills 1887, and Bartholomae's and Wolff's German on avesta.org. No modern edition of the Gāthās (Humbach, Insler, Kellens and Pirart) was available, and Geldner's page images and variant readings were not consulted.
+- Checks after the changes: `avesta_tools.py verify --strict` (0 problems), `vedic_tools.py verify VD2 --strict` on a stand-in base made of our own source lines, both selftests, `check_bible_quotes.py` (0).
 - To do when CAB answers: `avesta_tools.py convert` and `vedic_tools.py convert`, then both verifiers; look first at the six *gūšahuuā* lines.
 
 ## By the way
