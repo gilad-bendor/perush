@@ -101,6 +101,11 @@ P_KING = os.path.join(RIT, "2-טקסי-המלוכה-הקדומים")  # Round 11
 P_DEAD = os.path.join(RIT, "3-טקסי-המתים-של-המלכים")
 P_DEEP = os.path.join(RIT, "4-האלים-הקדמונים-ואלת-הלילה")
 P_VOW = os.path.join(RIT, "5-כעס-האל-ונדרי-המלכה")
+KINGS = "כתבי-המלכים-החתיים"  # Round 12 run 3 (2026-12-23): the Hittite historical texts
+P_ANI = os.path.join(KINGS, "1-אניתה")
+P_HAT = os.path.join(KINGS, "2-ימי-חתושילי-הראשון")
+P_TEL = os.path.join(KINGS, "3-הצהרת-תליפינו")
+P_APO = os.path.join(KINGS, "4-האפולוגיה-של-חתושילי-השלישי")
 
 
 def _hpm_myth(cth, parts=None):
@@ -178,6 +183,13 @@ UNITS = {
     "NG": (P_DEEP, "בית חדש לאֵלַת הַלַּיְלָה (CTH 481)", "comp", "composite-NG.tsv", "CTH-481"),
     "OA": (P_VOW, "חקירת האותות על האל של אַרוּשְׁנָה (CTH 566)", "hdivt", "HPM/HDIVT--CTH-566", ""),
     "QV": (P_VOW, "חלומות ונדרים של הזוג המלכותי (CTH 584)", "comp", "composite-QV.tsv", "CTH-584"),
+    # Round 12 run 3 (2026-12-23): the Hittite kings speak – our composites, and HPM's score of the Apology
+    "AT": (P_ANI, "דברי אָנִיתָּה, מלך קוּשָּׁר (CTH 1)", "comp", "composite-AT.tsv", "CTH-1"),
+    "HT": (P_HAT, "הצוואה של חַתּוּשִׁילִי הראשון (CTH 6)", "comp", "composite-HT.tsv", "CTH-6"),
+    "HA": (P_HAT, "מעשי חַתּוּשִׁילִי הראשון (CTH 4)", "comp", "composite-HA.tsv", "CTH-4"),
+    "PC": (P_HAT, "סיפורי ההיכל (CTH 8)", "comp", "composite-PC.tsv", "CTH-8"),
+    "TP": (P_TEL, "הצהרת תֶּלִיפִּינוּ (CTH 19)", "comp", "composite-TP.tsv", "CTH-19"),
+    "AH": (P_APO, "האפולוגיה של חַתּוּשִׁילִי השלישי (CTH 81)", "hist", "HPM/HIST--CTH-81", "CTH-81"),
 }
 # Sections of an HPM edition left out by a measured rule (Round 11 run 4; the user's rule on damaged texts, guidelines §1):
 # fewer than a quarter of the section's clauses keep two whole words (or are whole). {KEY: section ids, with the part prefix}
@@ -196,7 +208,7 @@ PROJECT_ORDER = {P_HL: ["HL1", "HL2", "HLPT"], P_IN: ["IN"], P_RIT: ["AS", "UH",
                  P_SUN: ["ST", "SH", "KZ", "KP", "AA"], P_MUR: ["AR", "TL", "PP", "MP", "GA"],
                  P_LATE: ["MW", "MK", "HP", "PD", "UT"],
                  P_KING: ["RC", "PB"], P_DEAD: ["D1", "D8", "D10", "D12", "BT", "JS"], P_DEEP: ["DG", "NG"],
-                 P_VOW: ["OA", "QV"]}
+                 P_VOW: ["OA", "QV"], P_ANI: ["AT"], P_HAT: ["HA", "HT", "PC"], P_TEL: ["TP"], P_APO: ["AH"]}
 WITNESSES_HL1 = {"291.1": "HPM/CHiL--CTH-291.1", "291.3": "HPM/CHiL--CTH-291.3", "291.4": "HPM/CHiL--CTH-291.4",
                  "291.5": "HPM/CHiL--CTH-291.5"}
 NIQ = "֑-ֽֿ-ׇ"
@@ -335,7 +347,7 @@ def rows(key):
         return _DATA[key]
     proj, title, kind, base, cth = UNITS[key]
     out = []
-    if kind in ("chil", "besrit", "myth", "gebet", "hdivt"):
+    if kind in ("chil", "besrit", "myth", "gebet", "hdivt", "hist"):
         parts = base if isinstance(base, list) else [("", base)]
         idx = form_index(cth) if cth else {}
         for pre, b in parts:
@@ -403,7 +415,7 @@ def _hpm_rows(key, kind, pre, base, idx, done):
             s = {"title": "Colofone"}
         elif kind == "chil" and not sec and key == "HL1":
             hl = "1"  # CHiL has no heading before HL 1
-        if any(o["label"] == lab for o in out) and kind in ("myth", "gebet", "besrit"):
+        if any(o["label"] == lab for o in out) and kind in ("myth", "gebet", "besrit", "hist"):
             lab = lab + "b"  # HPM numbers a clause twice (MU 178 / 178: the second stands for 180): 178b (2026-11-14)
         if pre:
             lab, sec = f"{pre}:{lab}", f"{pre} {sec}"
@@ -1144,7 +1156,7 @@ def cmd_selftest():
 
 
 # ---------------------------------------------------------------- composites
-AKK_VERSION = {"HA": ("KBo 10.1",), "TP": ("KBo 71.215+",)}  # whole tablets in Akkadian (HT's stands on the same tablet, lg="Akk")
+NOT_WITNESS = {"HA": ("KBo 50.198",)}  # filed under the same CTH number, another text (Akkadian versions are skipped by lg="Akk")
 
 
 def cmd_comp_init(key, ms, a, b, sec):
@@ -1226,7 +1238,7 @@ def comp_align(key):
         W, wown = [], []
         L = tlh_ms(cth, stem)
         for j, ln in enumerate(L):
-            if ln["lg"] == "Akk" or stem in AKK_VERSION.get(key, ()):
+            if ln["lg"] == "Akk" or stem in NOT_WITNESS.get(key, ()):
                 continue
             for x in signs(ln["text"]):
                 W.append(x)
