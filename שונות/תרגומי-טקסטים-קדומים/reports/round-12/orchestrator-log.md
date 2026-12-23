@@ -9,7 +9,7 @@ Started by the Round 11 session. Plan: `translation-program.md`, "Round 12".
 | 2 (SU5) | the laments for Nibru and Eridug, the Dumuzid cycle completed, Lu-diĝira's elegies, A Man and his God, proverb collections 4, 5, 8, 13 | `session_01UnH1L3Bhy6w8Cgn6Van931` | `translation-round-12-run-2` | 2026-12-23 11:28 UTC | **done** 2026-12-23 13:53 UTC (11 texts, 1,471 entries, every text independently reviewed – 270 lines changed, 936 lines read blind; report `run-2.md`, commit 498754be); archived |
 | 3 (HI4) | the Hittite kings speak (I): Anitta, Ḫattušili I's Testament and Annals, the Palace Chronicle, Telipinu, the Apology of Ḫattušili III | `session_01UnH1L35X9rGw6Vb2QLQP8W` | `translation-round-12-run-3` | 2026-12-23 11:28 UTC | working |
 | 4 (EG5) | the love songs, the Harpers' Songs, papyrus Chester Beatty IV, the Aten hymns | – | `translation-round-12-run-4` | – | waits for a slot |
-| 5 (AK3) | Standard Babylonian hymns and prayers | – | `translation-round-12-run-5` | – | waits for a slot |
+| 5 (AK3) | Standard Babylonian hymns and prayers | `session_01UnH1L1Qizh86Vs6g5KoRbx` | `translation-round-12-run-5` | 2026-12-23 13:54 UTC | working |
 | 6 (AK4) | the pre-canonical incantations | – | `translation-round-12-run-6` | – | waits for a slot |
 
 No run of this round waits for the user's approval.
