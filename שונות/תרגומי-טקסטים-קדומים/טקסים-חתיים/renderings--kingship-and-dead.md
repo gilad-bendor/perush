@@ -116,6 +116,13 @@ masculine as a grammatical default, said in the note at RC 16 and the intro. `נ
 `שבר כליל`; *arḫa warnu-* `שרף כליל`; *kattan ēpp-* `החזיק תחתיו`; X *ekuzi* `את X הוא שותה`. **`שָׂם` / `שָׂמִים` "put" is always vocalized** ("there", "heaven").
 **Corrections of K1 and the brief:** the editor's word for *šalliš waštaiš* is "calamity"; no threshing-floor is burned (the plough, the hoe and spade, the vine).
 
+## K4. Merged from translator 3 (DG, NG; 2026-12-23; accepted; the formula tables: `4-…/project.md`, Proposals)
+**Rulings:** *pangawaš* EME `לשון הקהל` in every rite (`לשון הרבים` would write Jer 20:10 into the line); EN SÍSKUR `אדון הטקס` (EL, AZ; not K1's `בעל הטקס`); {MUNUS}ENSI `השואלת` here (= Sum. *ensi*,
+Akk. *šāʾiltu*), the prayers' `מגידה` is a split for the lead; *karuili-* `קדמון`, of the old house and goddess beside the new `הקודם` / `הקודמת`.
+**Words for OA, QV:** *ḫanneššar* / DI `דין`; *aniyawar*, *aniur* `המעשה`; *arkamma-* `מס`; *uškiškattalla-* `צופה`; *kallišš-* `זימן`; *innarā* `*על דעת עצמי*`; *waršula-* `ריח`; *zaḫḫurai-* `ניפץ`; *karizz-* `שיטפון`; *watku-* `זינק`; *tiya-* `התייצב`; *šarra-*
+`חילק`; *lamniya-* `נקב`; *piyanai-* `גמל`; *šuppešš-* `נעשה קדוש`; {É}ABŪSI `מחסן`; {GIŠ}*tuppa-* `ארגז`; {NA₄}NUNUZ `אבן־חרוז`; AŠ.ME `שמשה`, *šittar-* `גלגל־שמש`; {GIŠ}TÚG `אשכרוע`; ZU₉ AM.SI `שן־פיל`; {GIŠ}*arkammi-* `כינור`; ZI-TUM (an object) `"נפש"`; 1 GÍN KÙ.BABBAR
+`שקל אחד כסף`; *ḫuppar* `קערה`, KUKKUB `קנקן`; GÚ.GAL `חימצה`, GÚ.GAL.GAL `פולים`, GÚ.TUR `עדשים`; *gangati-* `גַּנְגַּתִי`; SUR₁₄.DÙ.A `בז`.
+
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
@@ -124,7 +131,7 @@ masculine as a grammatical default, said in the note at RC 16 and the intro. `נ
 | `ḫantitašš\|ḫantidašš` | `חַנְטִיתַּשּׁוּ` | | RC 79 |
 | `šidd?uwen\|šidduen` | `שִׁידּוּוֶנִי` | | PB 106 |
 | `\{m\}pikku` | `פִּיקּוּ` | | PB 224 |
-| `anuwan` | `אֲנוּוַנְזָה` | | PB 224; NG colophon |
+| `\{m\}a-?nu-?wan` | `אֲנוּוַנְזָה` | | PB 224; NG colophon |
 | `išduštay` | `אִישְׁדּוּשְׁטַיָּה` | | |
 | `papay` | `פַּפַּיָּה` | | |
 | `telibin` | `תֶּלִיפִּינוּ` | | (PB 141, with *b*) |

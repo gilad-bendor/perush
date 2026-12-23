@@ -55,11 +55,11 @@ reading" at a crux. The `note` column of the composites names every restoration.
   is remade of tin and iron; the hearth says "this is good for me". ↔ תהלים כא:ה, סא:ז, עב; שמות כא:ו no; משלי ט:א; דניאל ב:לב–לג (an image
   of metals); תהלים קכז:א.
 - **D1–D12:** the king "becomes a god"; the ox killed at his head, "as you have become, let this one become"; the image on a chariot; the
-  rounds of drinking the gods, the grandparents and "his soul"; the plough and the threshing-floor burned; the meadow given him, which none
+  rounds of drinking the gods, the grandparents and "his soul"; the plough, the hoe and the spade broken and burned; the meadow given him, which none
   may contest; the vine cut; the birds. ↔ שמואל א לא:יב–יג; עמוס ו:ט–י; ירמיהו טז:ה–ז, ט:טז–יט; דברים כו:יד; ישעיהו יד:ט–יא; דברי הימים ב טז:יד.
 - **BT, JS:** the bones brought from far away; "whose soul is great? The mortal's soul is great"; in the netherworld no one knows the other:
   they eat *šalwinu-*, they drink *mirmirru-* (clay? muddy water?: check). ↔ קהלת ט:ה–י; איוב י:כא–כב; תהלים פח:יא–יג.
-- **DG:** a bloodstained house; the diviner digs, calls the gods below, offers birds because the Storm-god took cattle and sheep from them;
+- **DG:** a bloodstained house; the diviner digs, calls the gods below, offers birds, for no ox or sheep is laid out for them since the Storm-god drove them down;
   "as a reed is cut …", "as the wind drives chaff" (↔ תהלים א:ד), the ram and the ewe. ↔ שמואל א כח; ויקרא יד:לג–נג (a stricken house); בראשית ד:י.
 - **NG:** a goddess is divided; she is "pulled" by roads of wool and oil from the city, the river, the sea; the blood at the end. ↔ שמואל ב ו;
   מלכים א ח; שמות כט:יב, לו–לז; יחזקאל מג:יח–כז.
