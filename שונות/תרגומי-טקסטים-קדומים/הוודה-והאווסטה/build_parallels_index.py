@@ -95,8 +95,8 @@ def segments(bullet):
     comment; a tag segment with no quotation of its own (e.g. "[divergence]: …" after the verses) takes the previous
     segment's verses."""
     marks = list(TAG.finditer(bullet))
-    if not marks:
-        return [('—', '', bullet)]
+    if not marks:  # a non-standard tag: keep the verses it quotes
+        return [('—', '; '.join(f'`{q}` ({r})' for q, r in PAIR.findall(bullet)), bullet)]
     out = []
     for i, m in enumerate(marks):
         seg = bullet[m.end(): marks[i + 1].start() if i + 1 < len(marks) else len(bullet)]
@@ -113,7 +113,8 @@ def segments(bullet):
         rest = re.sub(r'\s*;\s*(;\s*)+', '; ', rest)
         rest = re.sub(r'^(ובפסוק [^–]*|ושם)?\s*[–—]\s*', '', rest)
         out.append((m.group(1), bible, rest))
-    return out
+    # a verse named in the segment's own running text, not as "`quotation` (reference)" (after the loop: never inherited)
+    return [(t, b or '; '.join(m.group(0) for m in refre.finditer(re.sub(r'`[^`]*`', '', c))), c) for t, b, c in out]
 
 
 def project_rows(key, d, files):

@@ -113,8 +113,8 @@
 ### 5a
 `ágne yāhí dūtyàm mā́ riṣaṇyo`
 > אַגְנִי, לך בשליחות – אַל תיכשל! –
-- **פירוק:** `ágne` – agní-, קריאה ("אַגְנִי"); `yāhí` – √yā "ללכת, לנסוע", ציווי 2 יחיד ("לך"); `dūtyàm` – dūtyà- "שליחות", נייטרי יחסת המושא ("בשליחות"); `mā́` – mā́ "אל" ("אל"); `riṣaṇyaḥ` – √riṣaṇy "להיכשל, להזיק" (דנומינטיב), אינג'נקטיב 2 יחיד ("תיכשל").
-- **תרגומים:** גריפית': "Go on thy message to the Gods, and fail not, O Agni, with their band who pray and worship"; גלדנר: "von der erbauenden (Sänger)schar (gesandt)"; ג'מיסון מקבלת את "אל תיכשל" ואת השלמת גלדנר "(נשלח) בידי להקת עושי הנוסח".
+- **פירוק:** `ágne` – agní-, קריאה ("אַגְנִי"); `yāhí` – √yā "ללכת, לנסוע", ציווי 2 יחיד ("לך"); `dūtyàm` – dūtyà- "שליחות", נייטרי יחסת המושא ("בשליחות"); `mā́` – mā́ "אל" ("אַל"); `riṣaṇyaḥ` – √riṣaṇy "להיכשל, להזיק" (דנומינטיב), אינג'נקטיב 2 יחיד ("תיכשל").
+- **תרגומים:** גריפית': "Go on thy message to the Gods, and fail not, O Agni, with their band who pray and worship"; גלדנר: "von der erbauenden (Sänger)schar (gesandt)"; ג'מיסון מקבלת את "אַל תיכשל" ואת השלמת גלדנר "(נשלח) בידי להקת עושי הנוסח".
 
 ### 5b
 `devā́m̐ áchā brahmakŕ̥tā gaṇéna`

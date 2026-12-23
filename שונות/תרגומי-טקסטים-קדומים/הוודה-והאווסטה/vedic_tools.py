@@ -1295,6 +1295,11 @@ def check_line(key, lab, heb, body, out, first_seen=None):
         if re.search(rx, heb) and lic(cond, key, lab):
             out.append(f"UNVOCALIZED {key} {lab}: {why}\n    {heb}")
             bad += 1
+    # the prohibitive mā́ (accented: not the enclitic mā "me"): אַל always vocalized (renderings §7.3)
+    if re.search(r"(?<!\S)(?:mā́|mó|mā́kiḥ|mā́kis|mā́kiṣ|mā́kīm)(?!\S)", src) and re.search(RW + "אל" + RE_, heb) \
+            and not re.search("אַל|לבל", heb):
+        out.append(f"UNVOCALIZED {key} {lab}: the prohibitive mā́: always vocalized אַל ('to')\n    {heb}")
+        bad += 1
     for fid, grx, hrx, _ in formulas():
         if re.search(grx, srcf) and not re.search(nopunct(hrx), nopunct(plain)) and "[סטייה מן הנוסחה" not in body:
             out.append(f"FORMULA {key} {lab}: {fid} `{grx}` → `{hrx}` (renderings §8)\n    {heb}\n    src: {src}")
