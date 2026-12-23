@@ -65,8 +65,8 @@
 
 ### 7
 `kug {na₄}za-gin₃-bi ud kar₂-kar₂-a-ka`
-> כספו וספירו – יום זורח וזורח;
-- **פירוק:** `kug {na₄}za-gin₃-bi` – kug + za-gin₃ + *-bi* ("כספו וספירו"); `ud kar₂-kar₂-a-ka` – ud "יום, אור יום" + kar₂ "זרח", מוכפל, *-a-ak-a* ("יום זורח וזורח").
+> כספו וספירו – יום זורח;
+- **פירוק:** `kug {na₄}za-gin₃-bi` – kug + za-gin₃ + *-bi* ("כספו וספירו"); `ud kar₂-kar₂-a-ka` – ud "יום, אור יום" + kar₂ "זרח", גזע ההווה (*marû*), שנכתב כפול, *-a-ak-a* ("יום זורח").
 - **תרגומים:** ETCSL: "Its silver and lapis lazuli were the shining daylight" – כמונו.
 - **הערות:** *kar₂* "לזרוח, להבהיק" – `זרח`.
 

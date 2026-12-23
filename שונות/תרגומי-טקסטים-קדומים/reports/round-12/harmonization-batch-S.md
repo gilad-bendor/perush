@@ -80,3 +80,7 @@ The undoubling itself is right in all twelve: each stem is a *marû* reduplicati
 2. For guidelines §6.7: the *silim* rule; *suḫ* of branches `נסח`; `גֶּשְׁתִּין־אַנָּה`; *šu … gi₄* `גמול השיב`; "like daylight" `כאור־יום`, never `כיום`; *parā ḫandandatar*, *uppa-*, *karāp-*, GAL `ראש`, *ḫaḫḫal-*, *kanešš-* as above.
 3. Not settled: the doubling of *kar₂-kar₂* and *lu₃-lu₃* elsewhere (`זורח וזורח` EJ 7, `תבחן ותבחן` DID1 14, `לבחון ולבחון` IDA 174, `עוכר ועוכר` LNI 108): the same undoubling could apply.
 4. The layout modules' checksums of the rebuilt `translation.rtl.md` files are stale where a project has a module.
+
+### F. The lead's rulings (2026-12-23)
+- All 43 lines read and accepted; the three judgement calls of E 1 stand.
+- E 3 settled: the four doubled verbs are *marû* stems like the twelve, and are undoubled: EJ 7 `יום זורח`, DID1 14 `עין תבחן`, IDA 174 `לבחון`, LNI 108 `דמעות עוכר`. INC 151 keeps its repetition (`לבחון ולבחון`): there the verb is written three times.
