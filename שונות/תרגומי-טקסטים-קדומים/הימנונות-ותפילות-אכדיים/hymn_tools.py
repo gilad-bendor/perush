@@ -243,7 +243,8 @@ for _f, _l in _ADD.items():
 for _k in [k for k in RESERVED_H if '(קדוש|' in k]:      # the cognate itself: *qadištu* (wisdom, everyday voices)
     RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš|qudduš|qašd|qadd?iš']   # and *quddušu* "holy" (SI2 28)
 # gates tested on eBL's normalized spelling (Round 12 run 5): the row (by a fragment of its regex), its further licences
-for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], '(רחם|רחמים': [r'tayy[aā]r|rēm\b|\brē'], '(אוב|אובות': [r'kašš[aā]p'], '(שוחה|': [r'atm[uû]|atw'], '(רשת|': [r'sapār'], '(גבול|': [r'puluk'], '(ברך|': [r'kar[uū]b'], 'שוב' + E: [r'gur-gur']}.items():
+for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], '(רחם|רחמים': [r'tayy[aā]r|rēm\b|\brē'], '(אוב|אובות': [r'kašš[aā]p'], '(שוחה|': [r'atm[uû]|atw'], '(רשת|': [r'sapār'], '(גבול|': [r'puluk'], '(ברך|': [r'kar[uū]b'], '(דמות|דמותה|': [r'ug[aā]r'], 'שנער|': [r'b[aā]bil'],
+               '(מחה|': [r'pas[aā]s|pusus'], '(ארך|': [r'ar[aā]k|urrik'], '(דוד|דודי|': [r'habt'], 'שוב' + E: [r'gur-gur']}.items():
     for _k in [k for k in RESERVED_H if _f in k]:
         RESERVED_H[_k] = RESERVED_H[_k] + _l
 for _k in [k for k in RESERVED_H if '(אוב|אובות' in k]:      # `כאוב` "in pain" is not כ + אוב
@@ -295,7 +296,7 @@ FORMULAS_S = [
     (NEW, r'annik[aiu]n?u? kini ša la innennu', r'ו?בהן הנאמן של(ך|כם), אשר לא יוחלף', '"your sure yes"'),
     (NEW, r'\bleq[ei] unnini?ya', r'קחי? את שוועותיי', '"accept my supplications"'),
     (NEW, r'adi mati belti', r'עד מתי, גבירתי', '"how long, my lady"'),
-    (NEW, r'kiniš naplis[ai]nn?ima', r'בנאמנות הביטי? בי', '"look on me faithfully"'),
+    (NEW, r'kiniš naplis[ai]nn?ima', r'בנאמנות הב(יטי|ט) בי', '"look on me faithfully"'),
     (NEW, r'aššu eṭera gamala u? ?šuzuba tidi', r'כי לחלץ, לחמול ולהציל – את יודעת', '"for you know how to save"'),
     (NEW, r'aššu bulluṭu u? ?šullumu bašu ittiki', r'כי להחיות ולהשלים – עמך', '"for to give life is with you"'),
     (NEW, r'ibšak[ai] uznaya', r'לך אוזניי', '"my ears are yours"'),
