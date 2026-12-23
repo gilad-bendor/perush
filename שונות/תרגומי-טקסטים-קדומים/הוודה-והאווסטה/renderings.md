@@ -272,6 +272,7 @@ rendered).
 | Atithigva (RV 6) | ` atithigv` | `אַתִיתִיגְוָה` |  | Divodāsa's other name (6.18.13b, 6.26.3d, 6.47.22c) |
 | Dadhyañc (RV 6) | ` dadhyann` | `דַּדְהְיַנְץ'` |  | Atharvan's son (6.16.14a); the form of BAU 2.5 |
 | Atharvan (RV 6) | ` atharv` | `אַתְהַרְוַן` |  | 6.15.17a, 6.16.13–14, 6.47.24b |
+| Pāthya (RV 6) | ` pathyo vrsa` | `פָּאתְהְיָה` |  | the bull Pāthya, who kindled Agni (6.16.15a) |
 | Tr̥kṣi (RV 6) | ` trks` | `טְרִקְשִׁי` |  | 6.46.8a |
 | Druhyu (RV 6) | ` druhy(?:av\|u\|avas\|avah\|avo\|um)\b` | `דְּרוּהְיוּ` |  | 6.46.8a, 7.18 |
 | Vadhrimatī (RV 6) | ` vadhrimat` | `וַדְהְרִימַטִי` |  | "she whose husband is a gelding" (6.62.7b) |
@@ -1600,3 +1601,14 @@ Changed: KU2 4.15a, ISA 8a, SVU 2.15b, MUU 3.1.13a, 15a, 16a, 3.2.11a (*viśuddh
 - **Recorded splits:** *vedyā́* `ידיעה (?)` (6.9.1b, 6.13.4b; against 7.21.5b, 3.56.1c); √*tūrv* `עבר את` (as 5.70.3c; against 5.65.4c); *táruṣa* (against the noun `עליונות`, 3.2.3a).
   **Recorded collisions:** *dravitár* and *dā́tar* 2 `קוצר`; *nídā* and *níd* `גנאי`; *bā́dhas* and *sabā́dhas* `בדחיפות`.
 - Review: reviewer 1; 9 `>` lines. *svápāka* stays `טוב־האחור (?)` (4.3.2d, 6.11.4a, 6.12.2a; built like *svánīka*); *vītáhavya* is an epithet, not a name (6.15.2c, 3d, 7.19.3a).
+
+### 11.73 RV 6.16–6.18 (Book 6, translator 1 = part 3; merged 2026-12-23)
+- **Copies:** 6.15.3e, F31, 7.16.9b, 5.26.1c, 5.21.3d, 5.52.4b, 7.15.15a, 4.3.1b, 5.6.5a exactly; 6.16.29b = 36b `יוֹדֵעַ־הַנּוֹלָדִים, שאין לך גבול`.
+- **Names:** Pāthya `פָּאתְהְיָה` (6.16.15a; no row yet).
+- **New words:** *áñjasā* `היישר`; *dasyuhántama* `הורג־הַדַּסְיוּ ביותר`; *pūrtá* `מלוא`; *akṣipát* `נופל־בעין (?)`; *purucétana* `רב־המודעות`; *ávāta* `בלתי־מנוצח`; *ástr̥ta* `בלתי־מופל`; *pratnavát* `כמו לפנים`; √*iṣay* `התרענן`;
+  *surékṇas* `טוב־ירושה`; *sahantya* `הגובר`; *śaryahán* `ההורג־בחץ`; *vasuvíttama* `מוצא־הטוב ביותר`; *r̥ṣabhá* `פר־עדר`; √*tr̥h* `מחץ`; *amitríya* `שאינו בן־רעות`; *śípravant* `בעל־השפתיים`; *vajrabhŕ̥t* `נושא־הוַגְ'רָה`;
+  *víbhūti* `המשתרע`; *prasáh* `הגובר`; *abhyóhasāna* `המצהיר (על עצמו) נגד`; *śayátha* `משכב`; *śatā́śri* `בעל־מאה־הפאות`; *arámaṇas* `שמחשבתו כראוי`; √*r̥d* caus. `הזרים`; *nadanumánt* `המרעים`; *br̥hádreṇu* `שאבקו רם`;
+  √*damāy* `אילף`; *sahiṣṭha* `הגובר ביותר`; *radhratúr* `מעביר־העלובים`; *tokásāti* `זכייה בעולל`; *vitantasā́yya* `ראוי־להתמודדות (?)`; *sámokas* `שותף־לבית`; *sumántunāman* `ששמו קל להרהר בו`; *míthu* `בכזב`; √*muh* `התבלבל`;
+  *pányaṃs* `נערץ יותר`; *purudatra* `רב־המתנות`; √*dhvan* caus. `העלים (?)`; √*dambh* `הונה`; *tuvivā́ja* `עצום־הפרסים`; *pratiṣṭhí* `עומד־מנגד`; *sáhyu* `הגובר`; *áhighna* `הריגת־הנחש`; *ánu* √*hā* `נענה ל־`.
+- **Recorded splits:** *pánthā* `מסלול` in 6.16.3b, beside *ádhvan* `דרך` in 3a; *gárbha* `בטן` in 6.16.35a. **Recorded collisions:** *prasáh*, *sahantya*, *sáhyu* and √*sah* `גובר`; *gárbha* and *jaṭhára* `בטן`; *śatā́śri* and *kakúbh* `פאה`.
+- Review: reviewer 1; 12 `>` lines. 6.18.13b has no supplied verb (the names hang on 13c); `הָעוֹבֵר` "the crosser" vocalized (bare: "the embryo").

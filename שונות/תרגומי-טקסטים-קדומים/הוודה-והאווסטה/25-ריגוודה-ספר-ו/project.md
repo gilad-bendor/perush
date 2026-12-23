@@ -52,6 +52,7 @@ Book 5's reviewers: a name in the nominative between two commas is heard as an a
 Part 1 (reviewer 1): an epithet between two commas heard as an address, and a vocative heard as a verb; bare words that read as another word (`הרעות`, `בכבדו`, `מונעות`); a verb's object
 marker that differs from the older books (√*tr̥̄* `עבר את`).
 Part 2 (reviewer 1): headings, contexts and intros that interpret beyond the lines (6.9: weaving = song is the commentators' reading); a word cut off from its verb; an injunctive between modal verbs rendered as a statement.
+Part 3 (reviewer 1): an adjective or a relative clause cut from its noun attaches to the nearest name; an unmarked object is heard as a subject; a verb supplied although the next line has one; "only here" written without checking `gra`.
 
 ### For the consistency pass (the coordinator's list)
 - `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
@@ -290,7 +291,7 @@ minutes before `tr`, after all 148 lines were written. The rank-3 wordings in th
 | 6.16.13c | `מקודקודו של כל איש־טקס` | *vāghátaḥ* gen. sg.; nom. pl. "the priests … from the head of all" (Geldner, Renou) in the note |
 | 6.16.15a *pāthyó vŕ̥ṣā* | `הפר פָּאתְהְיָה` | a name (Geldner, Renou); Grassmann: an adjective |
 | 6.16.16b | `כך את השירים האחרים` | object of *brávāṇi* (Jamison's correction); not "the hymns of rivals" |
-| 6.16.18ab | `מלואך לא *כנופל בעין (?)* / יהיה` | *akṣipát* "what falls into the eye", a speck; unaccented *nemānām* belongs to the vocative |
+| 6.16.18ab | `מלואך לא *נופל־בעין (?)* / יהיה` | *akṣipát* "what falls into the eye", a speck; unaccented *nemānām* belongs to the vocative |
 | 6.16.31 | `המרושע אשר אותנו … מגיש לנשק הקטל – / ממנו (ו)מן המצוקה` | √*dāś*, the verb of offering, kept; *tásmāt* resumes *yáḥ* (Jamison) |
 | 6.16.35b *akṣáre* | `ב*בלתי־כלה (?)*` | as 3.55.1b; "syllable" (Geldner, Jamison) in the note |
 | 6.16.40a *khādín* | `*צמיד (?)*` | "one with a bangle"; all translators: the bangle |
@@ -300,11 +301,11 @@ minutes before `tr`, after all 148 lines were written. The rank-3 wordings in th
 | 6.17.9a *sā́* | `(ו)היא, (הארץ)` | a second subject beside heaven (Jamison) |
 | 6.17.9d | `למשכב לכל אורך החיים` | *śayáthe* as purpose (Geldner, Jamison); "in his lair" in the note |
 | 6.17.10a *maháḥ* | `לך, הגדול` | genitive with *te*; Grassmann, Zurich: "great Tvaṣṭar" |
-| 6.17.11c *dhāvan* | `*שטפו (?)*` | √*dhāv* 2 "rinse" (Jamison), as 7.32.6d; not "made flow" |
+| 6.17.11c *dhāvan* | `*שטפו (?)* שלושה אגמים` | √*dhāv* 2 "rinse" (Jamison), as 7.32.6d; not "made flow" |
 | **6.18.3cd** | `האם יש עתה, אִינְדְּרָה, הגבורה הזאת שלך? / האם אין היא?` | two questions, the doubt unsoftened; 4a answers |
 | 6.18.8ab | `אינו איש להתבלבל, ואינו (איש) בכזב, / ששמו קל להרהר בו` | *muhé* infinitive, *míthū* adverb |
 | 6.18.9d *abhí prá manda* | `בַּסֵּם קדימה … את התחבולות` | the verb is always positive: Indra's own wiles (Jamison); Geldner: the enemy's |
-| 6.18.13b | `(הכנעת) לו את קוּטְסָה, את אָיוּ, את אַתִיתִיגְוָה` | the verb from 1.53.10 (Geldner); here Indra is against Kutsa |
+| 6.18.13b | `כאשר לו את קוּטְסָה, את אָיוּ, את אַתִיתִיגְוָה` | no verb supplied: the names hang on *ní śiśāḥ* of 13c (review); a verb from 1.53.10 (Geldner) in the note; here Indra is against Kutsa |
 | 6.18.14c *káraḥ* | `תעשה` | subjunctive, future (Jamison); Geldner: past |
 
 **Zurich tags read otherwise:** 6.16.27b *iṣáyantaḥ* (with √*iṣay*), 6.17.7a, 6.17.10a, 6.17.11c (above).
@@ -335,7 +336,7 @@ Nearer in kind: Kothar's two axes for Baal, KTU 1.2 IV (6.17.10).
 ### Proposals for the shared renderings
 - **Copies:** 6.15.3e, F31, 7.16.9b, 5.26.1c, 5.21.3d, 5.52.4b, 7.15.15a, 4.3.1b, 5.6.5a exactly; 6.16.29b = 36b `יוֹדֵעַ־הַנּוֹלָדִים, שאין לך גבול`.
 - **Names:** Pāthya `פָּאתְהְיָה` (6.16.15a; no row yet).
-- **New words:** *áñjasā* `היישר`; *dasyuhántama* `הורג־הַדַּסְיוּ ביותר`; *pūrtá* `מלוא`; *akṣipát* `כנופל בעין (?)`; *purucétana* `רב־המודעות`; *ávāta* `בלתי־מנוצח`; *ástr̥ta* `בלתי־מופל`; *pratnavát* `כמו לפנים`; √*iṣay* `התרענן`;
+- **New words:** *áñjasā* `היישר`; *dasyuhántama* `הורג־הַדַּסְיוּ ביותר`; *pūrtá* `מלוא`; *akṣipát* `נופל־בעין (?)`; *purucétana* `רב־המודעות`; *ávāta* `בלתי־מנוצח`; *ástr̥ta* `בלתי־מופל`; *pratnavát* `כמו לפנים`; √*iṣay* `התרענן`;
   *surékṇas* `טוב־ירושה`; *sahantya* `הגובר`; *śaryahán* `ההורג־בחץ`; *vasuvíttama* `מוצא־הטוב ביותר`; *r̥ṣabhá* `פר־עדר`; √*tr̥h* `מחץ`; *amitríya* `שאינו בן־רעות`; *śípravant* `בעל־השפתיים`; *vajrabhŕ̥t* `נושא־הוַגְ'רָה`;
   *víbhūti* `המשתרע`; *prasáh* `הגובר`; *abhyóhasāna* `המצהיר (על עצמו) נגד`; *śayátha* `משכב`; *śatā́śri* `בעל־מאה־הפאות`; *arámaṇas* `שמחשבתו כראוי`; √*r̥d* caus. `הזרים`; *nadanumánt* `המרעים`; *br̥hádreṇu* `שאבקו רם`;
   √*damāy* `אילף`; *sahiṣṭha* `הגובר ביותר`; *radhratúr* `מעביר־העלובים`; *tokásāti* `זכייה בעולל`; *vitantasā́yya* `ראוי־להתמודדות (?)`; *sámokas* `שותף־לבית`; *sumántunāman* `ששמו קל להרהר בו`; *míthu* `בכזב`; √*muh* `התבלבל`;
@@ -344,5 +345,36 @@ Nearer in kind: Kothar's two axes for Baal, KTU 1.2 IV (6.17.10).
 
 ### Lessons for the guidelines
 - In a tercet the adjective often stands a line before its noun (6.16.2ab, 12, 21): move the noun or a parenthesis up, or the adjective dangles. A nominative adjective beside the vocative `אַגְנִי` is heard as his.
+
+### Review (reviewer 1)
+**Blind order kept for all three hymns:** the 266 readings were written from the Zurich files and `gra` alone, before our files, `data`, `tr`, Jamison or this section were opened (the coordinator held back the points to weigh until then).
+**Lines changed: 12 of 266:** fidelity 3, consistency 2, Hebrew 7.
+
+| Reading | Label | Before | After | Why |
+|---|---|---|---|---|
+| 1 | 6.16.18a | `לא *כנופל בעין (?)*` | `לא *נופל־בעין (?)*` | the "like" was added without `( )` |
+| 1 | 6.18.13b, 13c | `כאשר (הכנעת) לו את קוּטְסָה, … / אלפים רבים, השחזת ארצה` | `כאשר לו את קוּטְסָה, … / אלפים רבים השחזת ארצה` | below |
+| 2 | 6.16.23b | `ישב, כוהן־הקריאה,` | `ישב ככוהן־הקריאה,` | √*sad* + *hótā* as 6.1.2a, 6.16.10c |
+| 2 | 6.16.45a | `רב־הדר` | `ברב־הדר` | *dyumát* is an adverb here, as 5.11.1d, 5.23.4e; it was heard as Agni's epithet |
+| 3 | 6.16.36c | `אַגְנִי, אשר יאיר בשמים!` | `(נוסח) אשר יאיר, אַגְנִי, בשמים!` | what shines is the formulation (*yát*, neuter), not Agni |
+| 3 | 6.17.11c | `שלושה אגמים *שטפו (?)*` | `*שטפו (?)* שלושה אגמים` | the lakes, an object, were heard as a third subject after the two gods |
+| 3 | 6.17.14b | `לעושר, שים, אִינְדְּרָה,` | `לעושר שִׂים, אִינְדְּרָה,` | a verb cut off from its phrase |
+| 3 | 6.18.2c, 2d | `המטלטל את האנושיות, / את האומות; לבדו` | `המטלטל את האומות / האנושיות; לבדו` | the adjective was heard as the noun "humanity" |
+| 3 | 6.18.4b | `של העובר` | `של הָעוֹבֵר` | heard "of the embryo", just after `רב־הלידה` |
+| 3 | 6.18.10d | `*העלים (?)*` | `*הֶעֱלִים (?)*` | heard "the leaves" |
+
+**6.18.13b: the supplied verb is not justified inside the line.** The next line has a verb of the same sense, *ní śiśāḥ* `השחזת ארצה`, used of named men in 7.19.8c too; so read Griffith, Grassmann and Jamison's published translation, and our own 6.18.8bc is built in the same way (names in b, verb in c).
+Against it: the verb of c is unaccented, so it does not strictly belong to the *yád* clause; Geldner's supplement (1.53.10, the same three names with *asmai*) is therefore a real alternative, which Jamison now half favours. It stands in the note.
+**`פָּאתְהְיָה` is confirmed:** *th* `ת` + `ה` as in `אַתְהַרְוַן`, *y* `י`, final *-a* `־ָה`. It needs a §3.1 row (6.16.15a). The adjective "heavenly" (Grassmann) stays in the note.
+**The other points weighed, all confirmed as they stand:**
+- 6.16.8a *yakṣi*, 1st person: with an imperative *táva saṃdŕ̥śam* has no construction (Jamison admits that hers is "ungrammatical"). It can leave the user's open list.
+- 6.16.13c: genitive singular, *víśvasya* beside *vāghátaḥ*. 6.16.18b: `(אתה) הטוב של מקצתם`, literal. 6.16.35b: `בלתי־כלה (?)`. 6.16.40a: `צמיד (?)`, the "one with" in the note. 6.16.40c: `של` is the genitive, not an addition; without it the clans would be heard as those who carry.
+- 6.16.47: the line says "an oblation, by a verse, fashioned by the heart", then "let these be oxen for you". It does not say what "these" are, and our Hebrew does not either.
+- 6.17.1ab: *yám* is the pen (2d and 3d repeat *abhí* √*tr̥d* of the cows and the prizes); `אליה` agrees with `מכלאה` only. 6.17.7a: 2nd person, the ending is *-tha*. 6.17.9a: `(ו)היא, (הארץ)` rests on Jamison alone; the note now gives the other reading (heaven itself, feminine). 6.17.11c: "rinsed", with its mark.
+- 6.18.3cd: a real question, unsoftened. 6.18.5c, 6d: the marks stay. 6.18.8a, 9d: as they stand; `את התחבולות` leaves open whose they are. 6.18.10cd: `(בקליע)` from 10a, not Geldner's "voice".
+**Notes and tags:** 6.18.3a said that √*damāy* occurs only here (also 6.47.16) and compared the Dasyus to an animal (cut); in the parsing of 6.16.16b and 6.17.7a the tag contradicted the Hebrew. The intros and contexts say no more than the lines.
+**Commonest slips, for the next translator:** (1) an adjective or a relative clause left without its noun at a line's start or end attaches itself to the nearest name (6.16.36c, 45a, 6.18.2c); (2) an unmarked object beside nominatives is heard as a subject (6.17.11c); (3) before supplying a verb, see whether the next line has one; (4) "only here" in a note must be checked in `gra`.
+**For the coordinator:** `העובר` "the crosser" is also bare in 6.12.2c and 6.15.5c (part 2; in 6.15 the embryo of 1d is near): vocalize there too, `הָעוֹבֵר`.
+Checks: `build`, `verify RV6.16-18 --strict` no problems (one justified repeated-line difference, 6.16.40c), `check_bible_quotes.py` 0; the rank-3 quotations of the notes matched by script against `tr` and Jamison's file (6.18.10d *verhüllen*: in `gra`).
 
 ## Parallels index
