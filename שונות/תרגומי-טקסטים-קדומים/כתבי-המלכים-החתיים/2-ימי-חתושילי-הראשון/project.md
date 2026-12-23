@@ -87,3 +87,64 @@ sentence); 14.2 "stag of gold" stands outside any sentence; 17.5 KIN; 19.7 the p
 | 20.1–20.4 | Ḫaššuwa and Ḫaḫḫa destroyed; the smoke […] of Heaven | the kings of Ḫašši and Ḫaḫḫa; "threw fire; showed the smoke to the Sun of Heaven and the Storm-god" | Supplies the two gods |
 | 20.5 | the kings of Ḫaššuwa and of Ḫaḫḫa harnessed | only the king of Ḫaḫḫa | One king or two |
 | 21 | colophon "tablet […] of the manliness of Ḫattušili" | none | |
+
+### Translator 1, HT and PC
+Written 2026-12-23 after drafting both keys (158 + 121 entries). `verify HT --strict`, `verify PC --strict`: 0 problems; `check_bible_quotes.py`: 0. CHD (the free volumes) was consulted one headword at a time, and is named where used.
+
+**Fixed strings.**
+| Hittite | Hebrew | Lines |
+|---|---|---|
+| NINDA-*an ēd-* … *wātar eku-* | `לחם תאכלו, ומים תשתו!` (sg. `[לחם] תאכל, ומים תשתה!`) | HT 19.2, 20.3 (18.4) |
+| {URU}*Ḫattušaš šarā artari*, KUR-*e(š)met* … | `חַתּוּשָׁה למעלה תעמוד, וארצכם` + `רגועה` / `תרגיעו` | HT 19.3–4, 20.2–3 |
+| *kušduwāta lē (lē) ḫandān-pat ēšdu* | `השמצה אַל – באמת ממש – תהיה!` | HT 9.4, 10.3 |
+| *lē* | `אַל`, always vocalized, never softened to `לא` | HT, throughout |
+| *uddār-met* | `דְּבָרַי` (vocalized: else "my speaker(s)") | HT 10.4, 19.1, 20.1, 21.2, 21.4, 22.8 |
+| *azzikkiddu … akkuškiddu* | `ויהיה אוכל, ויהיה שותה!` (f. `ותהיה אוכלת, ותהיה שותה`) | HT 6.4 (16.9–10) |
+| *karda-* + *šišša-* | `בלבך` + `הטבע` / `תטביע` | HT 21.4, PC 4.5 |
+| {GIŠ}ŠÚ.A / {GIŠ}BANŠUR / {GIŠ}*zaluwaniš* … *kitta* | `מושב … מונח, שולחן … מונח, צלחת … מונחת` | PC 20–22 |
+| *š=aš* BA.ÚŠ | `ומת` (a bare word, no "and so") | PC 8.5, 11.7, 18.4 |
+
+**New renderings (HT).** *kušduwatar* `השמצה`, *kušduwai-* `השמיץ`; *kattawatar* `קובלנה` (also PC 10.6); *ḫarnamma-* `*תסיסה*`; *edi nai-* `הצידה הטה`; *paškuwai-* `הזניח`; *puggant-* `*שנוא*`; *zinna-* `סיים`; *panku-* (noun) `הקהל`; *pankur* `*להקה*`; *wetna-* `זאב`;
+*šarkaliya-* `התנשא`; *šarra-* (a word) `חצה`; *parkunu-* `טיהר`, *parkuyatar* `טהרה`; *duddumili* `בשקט`; *šallanu-* `גידל`; *ištanzan-* `נפש`; *mayandatar* `עלומים`; ŠU.GI-*tar* `זקנה`; *nink-* `רווה`; *aršiya-* `דאג לעצמו`; *waršiya-* / *waršanu-* `רגוע` / `הרגיע`;
+*ḫurtaliya-* `*בלבל*` (19.6, 19.11); *iškunaḫḫ-* `*ייעד*`; *šazk-* `*דחף*`; *duddu-* `*רחמן*`; *punušk-* `שאל תמיד`; *taggani-* `חזה`; *tameuman-* `של אחרים`; *utniyant-* `תושבי הארץ`; Akk. *wuʾʾuru* `מינה`, *ṭeḫû* `ניגש` (`יקרב` is reserved).
+
+**New renderings (PC).** *kukkureške-* `קיצץ` (HL1 530); *šamenu-* `*העלים*`; *ḫupp-* `*התעלל*`; *paknu-* `*הלשין*`; *laḫḫema-* `שליחות`; *annanu-* `אילף` (HL1 372); *walkeššaraḫḫ-* `בקיאים עשו` (HL2 200b); *ḫaliḫla-* `כרע`; *maršant-* `רמאי`; *tepšawatar* `דלות`; *šarku-* `רם`; *ešša-* of a punishment `"עשו" בו`;
+*piddai-* + object `*מריץ*`; *paršur* `תבשיל`; {LÚ}ŠU.I `גַּלָּב`; {LÚ}*maniyaḫḫatalla-* `מופקד`. Transliterated: NINDA *tunink-*, *šarruwa-*, {DUG}*diššummi-*, *šakka-*, *ḫarḫara-*, *walḫi-*, *kapazila-*, *kakkapa-* (as HL2 119), *ubati-* (as IN 4.6), *iyal*, *ḫapaš-*, *zaḫurti-*, *ariyalli-*.
+Name without a row: the mountain *Taḫaya* `תַּחָיָה` 3.6.
+
+**Splits, on purpose.** *ḫazziya-* `חבט` (HA) but of a target `פגע` (PC 10.4, 16.1); *appezziyan* `לאחר מכן`, but opening a story's end `ולבסוף` (PC 9.1); *maniyaḫḫ-* `הפקיד`, iterative with persons `מנהל` (PC 15.2); *arḫa* `משם` / `הלאה`; GAL "cup" `כוס` / "chief" `ראש`.
+
+**Pre-set rows changed.** None. Escapes: HT 1.6 `[היתר שער: רחמים]`, HT 13.1 `[היתר שם: חוּזִּיָּה]`.
+
+**Tool points.** (1) The gate of `רחמים` is not licensed by Akkadian *rēm-* in the `akk` column (HT 1.6). (2) Traps proposed: `דברי` (*uddār-met*), `ערום` ("naked" is `עירום`; `ערום` reads "cunning", PC 16.3), `אם` "mother" at a clause head.
+
+**Cruxes.** HT 1.5 the Akkadian verb of "not to be seen"; 2.1 *nēmedu*; 5.2–5.3; 7.4 "the word of the camp goes" (*paizzi*); 8.5–8.6 *pankur* and "wolf"; 11.1 *šazk-*; 13.5–13.7 who speaks; 15.2–15.5 the tears, the tongue and the blood; 19.7 MAŠKIM (partly read) and "the first servant"; 19.10 *iškunaḫḫ-*; 22.2–22.7 who asks the old women, and what
+*teperrekki* means. PC 1.4 *šamenu-* "make vanish" or "burn"; 2.3 *šarā šarter*; 6.3 *kapazila-*; 7.1 who lifted whom; 14.3–14.6 the "high barber's seat" and *ubati-*; 15.1 what is called out at night; 16.2 *e-az* and *iyal*; 20.5, 24.3 *ḫapaš-*.
+
+### The Hittite and the Akkadian versions: differences (HT)
+The Akkadian column stands beside §§1–6, in scraps beside §§7, 12–14, and beside §§21–22; §23 is only Akkadian.
+| Line | Hittite | Akkadian | What it changes |
+|---|---|---|---|
+| 1.1 | "to the assembly" (*panku-*) | "to all the troops and to the nobles" | Who is addressed |
+| 1.2–1.4 | [ill]; "the Labarna I named"; "I called him my son" | "I am ill, and behold, the little Labarna: I told you, 'he shall sit!' (I), the king, called him son" | Supplies the illness and the enthronement |
+| 1.5 | "after him I used to run" | "and he – a child not fit to be seen(?)" | The verdict is only Akkadian |
+| 1.6–1.7 | "did not shed tears"; "cold, and not merciful" | "tears he did not pour, mercy he did not do; cold, not merciful" | Mercy is said twice |
+| 2.1 | "I seized him, and him […]" | "to my *nēmedu* I had him brought: 'What?!'" | The scene at the couch, and the cry |
+| 2.2–2.3 | "and what? again his sister's son […]"; "the snake" | "no one will ever raise (one)! The king's word (he did not take), the word of his mother, that snake, he kept taking" | The vow, and "that" |
+| 2.4–2.5 | "words […]"; "their words he heard" | "cold words they kept bringing"; "and (I), the king, heard" | The words are "cold", like the child |
+| 2.6 | – | "to quarrel I will quarrel!" | A sentence only in Akkadian |
+| 3.1–3.2 | "his mother like an ox […]: 'from me, while I live, the calf […]'" | "his mother bellows like an ox: '(the calf) of the strong ox they tore out and removed'" | The verb of the simile |
+| 3.3 | "I, the king, some evil […]" | "did I do him anything? Was it not to priesthood […]?" | The office is only Akkadian |
+| 3.5–3.6 | "on the king's word he had [no] mercy; how will he [hold] mercy for Ḫattuša?" | "the king's word he did not take in goodness; how will he take Ḫatti?" | Mercy ↔ taking |
+| 4.1–4.6 | "he will come … will begin to demand *kattawatar* … blood he will begin to do" | "the word of his mother, his brothers …; he will approach to repay …; because of the king they will die; blood to do" | "Repay" for the blood claim; who will die |
+| 5.2–5.3 | "each one's ox, each one's sheep"; "my enemies … I held" | "… will approach; those outside … I held as in a meadow (*aburriš*)" | The image of safety |
+| 6.4 | "let him eat (again and again)" | *līkul* "let him eat" | Aspect |
+| 6.7 | "let him not come up" | (broken) "stands" | |
+| 13.2 | [they killed(?)] | *ušmīt* "he killed" | Singular; the only clue to the lost verb |
+| 21.7–21.8 | "ask the *panku-*" | "to the whole (*nagbātu*)" | The same pair as 1.1 |
+| 21.9 | "this do!" | "your heart, my son, it (do!)" | "My son" |
+| 22.1 | *labarna* … says | *tabarna* … said | Title and tense |
+| 22.2, 22.7 | "do not forsake me!"; "ask me again and again!" | "do not *teperrekki* me" (twice); "ask me, ask me!" (*šitaʾʾilinni šitaʾʾilinni*) | The Akkadian doubles the cry |
+| 22.6 | "I did not know" | *ul īde* "I / he did not know" | |
+| 22.8–22.9 | "and my words [I will make known to you]; well [wash me]; hold me [at your breast]" (the brackets rest on the Akkadian) | "my words I will show you again and again; wash me well; at your breast hold me, at your breast" | The Akkadian is whole, and says "breast" twice |
+| 22.10 | "from the earth protect me" | "in the earth guard me" | From the grave, or in it |
