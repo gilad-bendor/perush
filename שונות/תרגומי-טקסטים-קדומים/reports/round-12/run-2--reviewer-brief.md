@@ -25,4 +25,4 @@ Fix what you find in place, the `>` line and its bullets together. Where you are
 - Report back in under 300 words, with **the list of the commonest slips** you found (the coordinator gives it to the next translator and reviewer).
 
 ## The commonest slips so far
-(The coordinator adds the first reviewer's list here.)
+- (R1, the two laments; 58 of 506 lines changed) 1. The agent: *-b-* given to a person, or *-n-* missed. 2. Plene Hebrew that reads as another word (`מלכה`, `עמה`, `עמך`, `שינה`, `הרסה`, `דבריה הלבנים`). 3. A *ḫamṭu* rendered as a participle. 4. A second Hebrew for one lemma (*kud*, *sud*, *sag₉*, *dirig*). 5. Unmarked additions ("before him", "days") and a lost locative. 6. Notes that claim more than the line says. 7. A wholly restored word left unbracketed; a bracket for one restored sign.
