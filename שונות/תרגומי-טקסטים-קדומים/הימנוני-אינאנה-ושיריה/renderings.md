@@ -169,3 +169,7 @@ to the reviewer. Gates: *ga-ba-ra-ḫum* licenses `מבוכה`, *šu te* `לקח
 ### 5.6 Part 6 – T3: TH 1–271 (merged 2026-12-23)
 The proposals of `1-אנחדואנה/project.md` "Part 2" are binding as written there (the frames, the lines that come back, the words). Coordinator:
 decisions 14–26 go to the reviewer; Ninšubur is feminine (as in Inana's Descent); *ul* "of old" `קדום` / *ul* `צהלה` a split by sense.
+
+### 5.7 Part 7 – T3: TH 272–545 (merged 2026-12-23)
+The proposals of `1-אנחדואנה/project.md` "Part 3" are binding as written there. Coordinator's decisions: *ubur* = `דד` as in the whole folder
+(332, 390 corrected; `שד` is the demon's gate); 543 `קושרת הלוח – אֶנְחֶדּוּאַנָּה.` (tying, not composing); decisions 27–41 go to the reviewer.

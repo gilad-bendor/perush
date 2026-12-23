@@ -70,6 +70,16 @@ ct.etcsl_lines = etcsl_lines
 # a rubric of transliterated genre and god names (`בַּלְבַּלֶה של אִינַנָּה הוא.`) is not a vocalized draft
 ct.VOC_EXEMPT = lambda heb: len(re.findall(r'[א-ת]+', nw.strip(heb))) <= 6
 
+_gate_view = ct.gate_view
+
+
+def gate_view(heb):
+    """the inherited view, and `מֶסְלַם` (Meslam, TH 462–463) is not מ + `סלם` "ladder"."""
+    return re.sub(r'(?<![א-ת])(ו?[בלה]?)מסלם(?![א-ת])', r'\1מסלאם', _gate_view(heb).replace('מֶסְלַם', 'מסלם'))
+
+
+ct.gate_view = gate_view
+
 _AG = r'ki(-ig|-ga|-ig-ga)?[- ]aĝ₂|ki-ig aĝ₂|aĝ₂\[to (measure|love)'
 RESERVED_I = {
     # the Song of Songs' own words: never, or gated to their Sumerian counterpart (קולות-היום-יום/renderings.md §3.1, §5)
