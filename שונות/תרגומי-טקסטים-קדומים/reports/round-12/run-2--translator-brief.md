@@ -73,6 +73,9 @@ the file exists, extend it): 5–10 lines of Hebrew: what the text is, who speak
 5. Report back in under 300 words: lines done, strongest findings, gate bugs (with the word and the licence it needs), open points.
 
 ## 5. Fixed in this run (merged by the coordinator after each part)
-- **Rubrics:** *ki-ru-gu₂ N-kam-ma-am₃* `קִירוּגוּ ראשון.` …; *ĝiš-gi₄-ĝal₂-bi-im* `הגישגיגל שלו.` (the older laments' strings). Nibru is `נִיפּוּר` (first occurrence), then `ניפור`; Eridug `אֶרִידוּ`; Isin `אִיסִין`; Išme-Dagan `אִישְׁמֵה־דָּגָן` (`דָּגָן` always vocalized).
+- **Rubrics:** *ki-ru-gu₂ N-kam-ma-am₃* `קִירוּגוּ ראשון.` …; *ĝiš-gi₄-ĝal₂-bi-im* `הגישגיגל שלו.` (the older laments' strings). Nibru is `נִיפּוּר` (first occurrence), then `ניפור`; Eridug `אֶרִידוּ`; Isin `אִיסִין`; Išme-Dagan `אִישְׁמֶה־דָּגָן` (`דָּגָן` always vocalized).
 - **Ĝeštin-ana** in the netherworld corpus: `גֶּשְׁתִּין־אַנָּה`. Dumuzid: `דּוּמוּזִי`. The *galla*: Inana's Descent's Hebrew.
 - **Nannaya** `נַנָּיָה` (the father; not the goddess Nanaya, and the note says so); **Nawirtum** `נַוִּירְתּוּם`; Lu-diĝira `לוּ־דִּינְגִּירָה`.
+- **From LNI 1–178 (T1; its `project.md` has the whole table):** *lil₂* `משב`; *a₂-še* `הנה עתה` / *i₃-ne-eš₂* `עתה`; *en(₃)-še₃* `עד מתי`, *en-na-me-še₃* `עד אימתי`, *me-na* `מתי`; *ki-bi gi₄* `למקומו השיב / שב`, *ki-bi-še₃ ĝar* `במקומו שָׂם`; *arḫuš* `רחמים`, *šag₄-ne-ša₄* `תחינה`
+  (laments; `תחנונים` in the letters and proverbs: keep each corpus's own); *u₅-a* / *u₈-a* `"אוּ־אָה"`; *balaĝ di* `אומר הַבָּלַג`; *ib₂-si* `די!`, *muš₃-am₃* `רַב!`; *ur₅* `כבד` (*ur₅ sag₉* `כבד נאה`, *ur₅ uš₂* `כבד מת`); *šag₄ sag₃* `לב נכה`; *šu ḫul dug₄* `יד רעה שלח ב־`; *suḫ₃* `נבוך / בלבל`; line-final *-a-am₃* = the plain past.
+- **Coordinator:** *niĝ₂-gig (nu-)ak* in the main dialect = `תועבה (לא) עשה` (every corpus's *niĝ₂-gig*); the Emesal *aĝ₂-gig* of the laments = `מרירות`: a split by sense, recorded. *ze₂-ba* licenses `טוב`.
