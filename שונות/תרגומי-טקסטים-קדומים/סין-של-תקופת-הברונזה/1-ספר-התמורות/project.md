@@ -50,3 +50,46 @@
 - Hexagram 1 is one image raised line by line, and 3, 5, 8, 10, 13 likewise move one word through places. The verdict often goes against the picture: a bitten man and a spared one tread on the same tail (10); humility is good for raiding (15.5).
 - 14.3 uses 亨 as a verb, "to present an offering", and Zhu Xi says that the graphs of "succeed", "offer" and "cook" were one: the ground of `מנחה`.
 - Parallels: three, all [equivalent], shared motifs: 1.0b (Ezek 21:26), 4.0d (Hos 4:12), 5.6b (Gen 18:2).
+
+## Part Z3–Z5 (hexagrams 17–40; drafted 2026-12-23)
+
+### Proposals (later places are named where the word must also fit)
+**Verbs:** 係 / 繫 `קושר` (17, 25.3, 29.6, 33.3; 44.1) · 維 "tie" `כובל` (17.6, 40.5), but `רק` where it is 惟 (29.0, 35.6) · 拘 `עוצר` · 獲 `לוכד` (17.4, 30.6, 36.4, 40.2, 40.6; 52.0, 57.4) · 噬 `נושך` · 滅 `נבלע` (21.1, 21.2, 21.6, 28.6) · 何 = 荷 `עומס` (21.6, 26.6) · 承 `נושא` (32.3) · 剝 `מקלף` (23; 58.5) · 遂 "proceed" `קדימה, מקדם` (34.6, 37.2; 51.4) · 進退 `קדימה ואחורה` (20.3; 57.1), 退 `אחורה` (34.6) · 行 `צעידה, צועד` (25.6, 29.0, 36.1; 41.3, 43.3, 51.3, 52.0), but 行人 `עובר הדרך`, 中行 `אמצע הדרך` · 羸 `מסתבך` (34.3, 34.4, 34.6; 48.0) · 畜 `החזקה` (30.0, 33.3) · 執 `תופס` · 過 `עובר` (28.6; 62) · 解 `מתיר` · 假 `בא אל` (37.5; 45.0, 55.0, 59.0) · 祗 / 衹 "reach" `הגעה, מגיע אל` (24.1, 29.5: one word for both, after Zhu Xi's 抵) · 振 `מטלטל` · 幹 `מתקן`, 裕 `מרפה, ברפיון` (18.4, 35.1) · 笑 `צוחק`, 嘻嘻 `מצחקק`.
+**Adjectives:** 敦 `איתן` (19.6, 24.5; 52.6) · 嘉 `משובח, שבח` (17.5, 30.6, 33.5) · 好 `יפה` (33.4; 61.2; not `טובה`, which is 吉) · 休 `רגוע, שוכך` (24.2 beside 12.5) · 宜 `ראוי` (19.5; 55.0, 62.0) · 壯 `עוצמה` (34, 36.2; 43.1, 43.3, 44.0, 59.1) · 甘 `מתוק` (19.3; 60.5) · 正 `נכון` · 夙 `מוקדם` · 碩 `גדול`, like 大.
+**People and things:** 小子 `הבן הקטן` (17.2–3; 53.1, and the bronzes) · 士夫 / 夫子 `בעל` · 臣 `עבד`, 妾 `שפחה` (33.3, 39.2; 41.6, 50.1, 62.2) · 鬼 `רוח־מת` · 王母 `סבתו` · 官 `משרה` · 功 `מפעל` (17.1; GZ 4 戎功) · 獄 `משפט` · 校 `סד` · 趾 `כף הרגל` (21.1, 22.1, 34.1; 43.1, 50.1, 52.1), 拇 `בוהן הרגל`, 腓 `שוק`, 股 `ירך`, 輔 `מלתעה` (31.6; 52.5) · 膚 `עור`, the same Hebrew as 革 (hide of an animal) · 頤 `לסתות` · 藩 `גדר`, 閑 `בריח` (37.1), but "practise" in 26.3 · 輹 `תומך הציר` · 矢 `חץ`, 弧 `קשת` · 塗 `טיט`, 泥 `בוץ` · 險 `תלול` · 疾 `מחלה` · 晦 `עלטה` · 憂 `חרד` (19.3; 55.0), against 恤 `דואג`; 戚 `עצוב`, 愁 `קודר`, 嗟 `נאנח` (30.3, 30.5; 45.3, 60.3) · 之 between two nouns of gain and loss (25.3): `ל… – …`.
+**Clauses that come back:** 用拯馬壯 `מחלצים בזה, הסוס בעוצמתו` (36.2, 59.1) · 至于十年 `עד עשר שנים`, 至于八月 `כשמגיע החודש השמיני` · 棟橈, 顛頤, 入于坎窞, 羝羊觸藩, 睽孤, 往蹇 as drafted.
+
+### The coordinator's questions
+- **臨 (19) stands** in the bronzes' sense. 19.5 知臨，大君之宜 ("the looking-down that knows, fit for the great lord") is a gaze from above; 甘, 至, 敦 are kinds of it. 咸 before a verb is "all, wholly" in the bronzes, so 19.1–2 `השקפה מלמעלה, על הכול`; Yu Fan reads it as the 咸 "touch" of 31, and the note says so.
+- **羞:** 32.3 is `בושה`: it follows a virtue that does not last, and 貞吝 comes after it. The note names 12.3, where 承 also stands beside it.
+- **明夷 (36): keep `האור הפצוע`, as the name of a creature.** 36.2 says 夷 "wounded" outright, and 36.6 is plain light and dark. But 36.1 (flies, droops its wing) and 36.4 (its belly entered, its heart caught) need a living thing; the Hebrew bears it, and the note says "a bird". A bird's name would lose 36.2 and 36.6.
+- **離 (30): `הלהט` stands.** 日昃之離 can only be the light of a setting sun; 黃離 goes with it, and 30.4 burns. "Oriole" or "net" would fit 30.2 alone. 62.6 飛鳥離之 (and 12.4) are the other word, "be caught, cling".
+- **遯 (33) is the weak name:** tail, ox-hide, binding and fat (33.1–3, 33.6) all suit a piglet (豚); "withdrawal" is easy only in 33.4–5. `הנסיגה` is kept; the note lays the case out.
+- **无妄 (25): the lines carry `הלא־צפוי`** (25.3, 25.5), and Zhu Xi quotes the old spelling 无望 "without expectation".
+
+### Open readings
+| Label | Chosen | The alternative |
+|---|---|---|
+| 17.4d | "in light" | "to make clear by it" |
+| 23.1b, 23.2b | 蔑貞 "slighting the divination" | "no divination"; "destroys the firm"; a dream-divination |
+| 24.6f, 23.1–4 | 以 "as far as" (Zhu Xi at 24.6) | "with, by means of" |
+| 25.2 | reaps without ploughing | neither plough nor reap |
+| 26.1b | 已 "stop" (Wang Bi, Zhu Xi) | 己 "oneself" (the base) |
+| 26.3c | 日 "daily" (Li Dingzuo, Zhu Xi) | 曰 "says" (the base) |
+| 26.6a | shoulder the crossroads of heaven | "what a crossroads of heaven!" |
+| 27.2b | leave the course for the jaws of the mound | many; the line is dark |
+| 29.3b, 29.4d | "deep"; "a bond from the window" | 枕 "resting"; a frugal gift; food for a prisoner |
+| 34.3b | a net | "does not (use it)" |
+| 34.5a | 易 "the border" (埸, in Zhu Xi) | "easily"; a place Yi. 56.6 must follow |
+| 35.0a–b | breeds the granted horses; three audiences | many horses granted; three matings |
+| 36.3c | no divination about illness | "do not divine in haste" |
+| 40.5a | the noble is bound, and is untied | "only: there is release" |
+
+### Findings
+- Punishment is seen from the body: feet in the stocks, then the neck in the cangue (21), the tied man among thorns (29.6), the branded and noseless driver (38.3).
+- The same sign has two verdicts by rank or sex: 20.1, 23.6, 33.4, 34.3; 32.5 (lasting is good for a wife, ill for a husband).
+- What is lost returns of itself, and what is not sought is found (24.0, 25.2–3, 38.1): the book often advises against chasing.
+- 38 is a journey of frights that turn harmless: the pig, the cart of ghosts, the robbers who are suitors (as in 3.2, 22.4).
+- 35.0 names the lord of Kang, whom a bronze of the early Western Zhou also names (BIRD 4059); the commentators had read "a lord who gives peace".
+- No parallel to the Bible was entered: none is a real meeting.
+- **Gates:** two lines in `exceptions.tsv`: 36.3a (狩 is a hunt, but `ציד` is licensed only by 田; DY 39 will hit it too) and 38.3c (天 "branded forehead").

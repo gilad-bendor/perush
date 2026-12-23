@@ -160,7 +160,7 @@ TERMS = [
     ("龍", "龍", r"דרקו[ןנ]", "ZB"),
     ("永", "永", r"לעד|עדי־עד|לימים רבים|לאורך ימים", "ZB"),
     ("休", "休", P + r"(?:חן|חינו|חינם|חינך)" + E, "B"),
-    ("田", "田", P + r"(?:שדה|שדות|שדותיו|ציד|לצוד)" + E, "ZB"),
+    ("田", "[田狩]", P + r"(?:שדה|שדות|שדותיו|ציד|לצוד)" + E, "ZB"),
 ]
 # a Hebrew word of a Bible comparison: never in a line (the apparatus discusses it), or only for its counterpart
 NEVER = [
