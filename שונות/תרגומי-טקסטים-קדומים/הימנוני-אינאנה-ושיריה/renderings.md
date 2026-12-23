@@ -151,3 +151,9 @@ reviewer; DIJ's reading (how the lament for Dumuzid began) stays in the notes, m
 The proposals of `3-שירי-דומוזי-ואינאנה/project.md` "Part 3" are binding as written there (the wedding summons, `פתחי את הבית,
 גבירתי`, the vulva song's nouns, the E-namtila refrain, `ללכת אדע!`, and for Iddin-Dagan A the royal blessing: `X … תני לו!`, `X עמו
 יהיה!`, `ראש מורם – הלך`, `ימים (שם) יאריך`). Coordinator: decisions 15–22 go to the reviewer. Gate: *kislaḫ* licenses `בּוּר`.
+
+### 5.4 Part 4 – T2: IDA (merged 2026-12-23)
+The proposals of `2-אידין-דגן-א/project.md` "Part 1" are binding as written there (the refrains of the evening star, the procession,
+the offerings, the palace). Coordinator: decisions 1–8 go to the reviewer (8 = a note of DID1 11 to correct); *šag₄ … kuš₂* keeps
+the canon's `את הלב מייגע` in all three places, with the explanation "take counsel, be intimate" in the notes; *ama₅*
+`חדרי־הנשים`. Gates: *u₃-sumun₂* / *immal₂* license `פרת־הבר`, *na-izi* `קטורת`; the `שמים` trap no longer fires beside *an*.
