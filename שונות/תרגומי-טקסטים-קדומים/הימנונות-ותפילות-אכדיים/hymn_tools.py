@@ -243,13 +243,14 @@ for _f, _l in _ADD.items():
 for _k in [k for k in RESERVED_H if '(קדוש|' in k]:      # the cognate itself: *qadištu* (wisdom, everyday voices)
     RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš|qudduš|qašd|qadd?iš']   # and *quddušu* "holy" (SI2 28)
 # gates tested on eBL's normalized spelling (Round 12 run 5): the row (by a fragment of its regex), its further licences
-for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], '(רחם|רחמים': [r'tayy[aā]r|rēm\b|\brē|t[iī]rān'], '(אוב|אובות': [r'kašš[aā]p'], '(שוחה|': [r'atm[uû]|atw'], '(רשת|': [r'sapār'], '(גבול|': [r'puluk'], '(ברך|': [r'kar[uū]b'], '(דמות|דמותה|': [r'ug[aā]r'], 'שנער|': [r'b[aā]bil'], 'אהב|אוהב': [r'ru.?ūm'], '(לוח|': [r'lēʾu'], '(בור|': [r'kišubb'], 'עבד|עבוד': [r'\babd[uū]'], '(תפילה|': [r'atn[uū]'],
-               '(תחינה|': [r'tesp[iī]t'], '(שואלת|': [r'ens[uû]'], '(גן|': [r'kid[iī]n'],
+for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], '(רחם|רחמים': [r'tayy[aā]r|rēm\b|\brē|t[iī]rān'], '(אוב|אובות': [r'kašš[aā]p'], '(שוחה|': [r'atm[uû]|atw'], '(רשת|': [r'sapār|pasu[nt]t|alluhapp'], '(גבול|': [r'puluk'], '(ברך|': [r'kar[uū]b'], '(דמות|דמותה|': [r'ug[aā]r'], 'שנער|': [r'b[aā]bil'], 'אהב|אוהב': [r'ru.?ūm'], '(לוח|': [r'lēʾu'], '(בור|': [r'kišubb'], 'עבד|עבוד': [r'\babd[uū]'], '(תפילה|': [r'atn[uū]'],
+               '(תחינה|': [r'tesp[iī]t'], '(שואלת|': [r'ens[uû]'], '(קורבן|': [r'satt?ukk'], '(פקד|': [r'p[aā]qid'], '(גבור|': [r'ursa[gĝ]|ur-sa[gĝ]'], 'גומא|': [r'urb[aā]t'],
+               '(נוצה|': [r'gapp'], '(גן|': [r'kid[iī]n|tukš'],
                '(מחה|': [r'pas[aā]s|pusus'], '(ארך|': [r'ar[aā]k|urrik'], '(דוד|דודי|': [r'habt'], 'שוב' + E: [r'gur-gur']}.items():
     for _k in [k for k in RESERVED_H if _f in k]:
         RESERVED_H[_k] = RESERVED_H[_k] + _l
-for _k in [k for k in RESERVED_H if '(שושנה|' in k]:        # *ḫinzūru* is the apple tree itself (GPN 176)
-    RESERVED_H[_k] = [r'hinz[uū]r']
+for _k in [k for k in RESERVED_H if '(שושנה|' in k]:        # *ḫinzūru* is the apple tree itself (GPN 176); `תפוח` "swollen" (SYI 11)
+    RESERVED_H[_k] = [r'hinz[uū]r|ṣem[eēr]']
 for _k in [k for k in RESERVED_H if '(אוב|אובות' in k]:      # `כאוב` "in pain" is not כ + אוב
     RESERVED_H[B + r'(?!ו?ה?כאוב)' + _k[len(B):]] = RESERVED_H.pop(_k)
 for _k in KEYS:
