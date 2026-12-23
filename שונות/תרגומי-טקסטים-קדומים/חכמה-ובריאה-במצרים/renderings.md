@@ -457,6 +457,7 @@ parallels table.
 | HR1 A6,3 | err | `הזמר בנבל` |
 | HR1 B2 | err | `הבל הבלים, תחת השמש` |
 | HR1 B4 | ok | `אָתוּם נח בְּמָאנוּ` |
+| CB1 8,11 | ok | `אשר בשואה – על חותמו` |
 | CB2 v6,1 | ok | `ניתנת לו פת במאזניים` |
 | CB2 v6,2 | ok | `רצועת־עור, מוט־משא וסל` |
 | AT1 G7 | ok | `כמה רבים הם הדברים שאתה עושה; נסתרים הם מן הפנים, הוֹ האל` |
@@ -1702,7 +1703,7 @@ the Amarna hymns of Huya (27 %), Meryra's second prayer (26 %), TA tomb Bouriant
   zbi̯ "pass away" by the corpus (UN `הלך`, NU `גווע`: the first translator settles it by sense); wrḏ-jb `עייף־הלב`; sḏm.n=j `שמעתי`; nn-wn `אין`; ꜥn "again" `שוב`; sꜥḥ `אציל` / "mummy" by the corpus; jy ꜥn `שב`.
 - **The writers (CB2):** rḫ.w-(jḫ.t) `יודעי־דבר` (PH); zẖꜣ.w "writings" `כתבים`, zẖꜣ.w "scribe" `סוֹפֵר`; šfd `ספר`, sbꜣ.yt `מוּסָר`; rn `שם`; sr "foretell" `הגיד מראש` (NF: never the root נבא); ḥm-kꜣ `משרת־הכָּא`; pr.w / ḥw.wt / mr.w the monuments one Hebrew each; ẖr.j-ḥꜣb.t `כוהן־קורא`; msḏr, jwꜥ `יורש`; wḏ "stela" `אסטלה` / `אבן־גבול` (AM) by sense; sšsꜣ "skilled" `בקי` (AM).
 - **Amun and the Aten:** jtn `אָטוֹן` (as a name and as "the disk": NU, UN); wbn `זרח`, ḫꜥi̯ `הופיע`, psḏ `זהר`, ḥtp "set" `נח` (corpus; `שקע` is a paraphrase), sḥḏ `האיר`, stw.t `קרני־אור`, mꜣw.t `אלומות`, šw "light" `אור` in the Aten's name (AM 13.3) / `שמש`; nfr.w "beauty, perfection" of the sun `יופי`; ꜣḫ.t `אופק`; qmꜣ `יצר` (`ברא` never), jri̯ `עשה`, msi̯ `ילד`, sḫpr `הִוָּה` (creation), sꜥnḫ `החיה`; ḥꜥpj "the flood" `חַעְפִּי`, jtrw `יאור`;
-  wꜥ / wꜥ.tj `אחד` / `יחיד`, wꜥi̯.tj `לבדך`; **nn ky ḥr-ḫw=f `אין אחר חוץ ממנו`** (`אֵין עוֹד`, `מִלְבַדּוֹ`, `זוּלָתִי` are Deut 4:35's and Isa 45:5's: never in a line); ḥr-nb `כולם` / `כל פנים` as the corpus; tjw "yes" `הֵן` (CB1's refrain; `אָמֵן` never); mnj.w "herdsman" `רועה`; jꜣ.w n=k `הלל לך` (AM, UN); rḏi̯.t jꜣ.w `נתינת הלל`; tr.w "seasons" `מועדים`? / `עונות` (KH, HK).
+  wꜥ / wꜥ.tj `אחד` / `יחיד`, wꜥi̯.tj `לבדך`; **nṯr wꜥ.tj nn ky ḥr-ḫw=f `האל היחיד, אין אחר חוץ ממנו`** (`אֵין עוֹד`, `מִלְבַדּוֹ`, `זוּלָתִי` are Deut 4:35's and Isa 45:5's: never in a line); ḥr-nb `כולם` / `כל פנים` as the corpus; CB1's refrain tjw is the pronoun "you" (tla174900): `מה שָׁלֵו אתה`, never `הֵן` or `אָמֵן`; mnj.w "herdsman" `רועה`; jꜣ.w n=k `הלל לך` (AM, UN); rḏi̯.t jꜣ.w `נתינת הלל`; tr.w "seasons" `מועדים`? / `עונות` (KH, HK).
 
 ### 17.4 Formulas (fixed; the first copy fixes the rest, then byte for byte)
 - **The royal protocol of the Amarna walls** (never varied; commas as here): the Aten's later name (Rꜥw-Ḥr,w-ꜣḫ,tj-ḥꜥi̯-m-ꜣḫ,t M-rn≡f-m-šw-n,tj-m-Jtn) `רַא־חַרְאַחְתִּי, העולז באופק, בשמו "האור אשר באָטוֹן",`; the other one (Rꜥw-ḥqꜣ-ꜣḫ,tj-ḥꜥi̯-m-ꜣḫ,t M-rn≡f-m-Rꜥw-jtj-jy-m-Jtn) `רַא, שליט האופק, העולז באופק, בשמו "רַא האב, הבא כאָטוֹן",`
@@ -1732,6 +1733,9 @@ Each text's full list, with reasons: `## <KEY>` in its `project.md`. Binding for
    sr j:jy.t `הגיד מראש את הבאות`, dm / ḏm (a name) `הגה`, ṯꜣs `מימרה` / sḏd.w `אמרה` / ḫnw `ניב`, Ḏd.w `ג׳דו`. ꜣḫ, pl. always `אָחִים` ("brothers"), sꜥḥ `אציל` / `גוף חנוט`, ꜥḥꜥ.w `משך־ימים`, mnj `עגן` / `עגינה`, šꜣ.w `גורל` / the god `שַׁאי`.
    **Fixed:** `עֲשֵׂה יום טוב`; `לֵךְ אחר לבך`; `דורות עוברים`, `ונוער בא אל מקומם`, `מאז ימי האל`; `עד בוא היום ההוא, שעוגנים בו`; `אין הולך אשר בא שוב`; `תן שפע על`; `אל ייעף לבך`; `שמן־קֶמְיוּ, שמן־הראשית`; `תקיץ בשלום`; `יקראו לך`; `יזכרו אותך`; `עם בוקר`; `הֱיֵה סופר`; `הכתב הוא הנותן שייזכר(ו)`; `הישמר לך מ־`.
    **People and things:** jwꜥ `יורש`, ḥm-kꜣ `משרת־הכָּא`, sm `כוהן־הסֶם`, wꜥw `חייל`, ꜥr `עט`, sbꜣ.yt pl. `מוּסָרִים`, ḥmt `נחושת`, jwtn `קרקע`, tri̯ / swꜣš `הוקיר`, mki̯ `נצר`, ẖnẖn `ניגש`, bjꜣ "firmament" `כיפת־השמים`, ẖ.t "generation" `דור`, ḏꜣm `נוער`.
+4. **CB1, AT1, AT2 (2026-12-23).** wbn `זרח`, ḫꜥi̯ `הופיע`, psḏ `זהר`, sḥḏ `האיר`, tḥn `נצץ`, twk `הבריק`, wbḫ `הבהיק`, ḥtp `נח` (never `שקע`), hrw / hru̯ `שָׁלֵו`; ꜥn `נאה`, nfr(.w) of the god `יפה` / `יופי`, nfr.wj tjw `מה טוב אתה`; stw.t `קרני־אור`, `קרני־אוֹרְךָ` (always vocalized), mꜣw.t `אלומות`; wꜥ.tj `יחיד`; ḥr-ḫw `חוץ מ־` / wpw-ḥr `פרט ל־`;
+   ḥr-nb `כולם`, bw-nb `כל אדם`, tmm `האנושות`; ꜥw.t `צאן`, mnmn.t `מקנה`, jḥ.w `בקר`; mnj.w `רועה`; ṯꜣ (in the egg) `אפרוח`; mnꜥ.t `מינקת`; tr `עונה`; kꜣ `מזון` / ḏfꜣ `מחיה`; sn.w `חלות`; smr `רֵעַ`; jmꜣḫ `הכבוד`; zmꜣ-tꜣ `חבירה־לארץ`; ḏsr of the god `קדוש`.
+   **Fixed:** `מה יפה זריחתך, רַא (אדוני)`; `תזרח – והם חיים` (AT1 G10 = CB1 11,8); `חיים הם, בזורחך להם`; `עשית את השמים רחוקים, לזרוח בהם, לחזות בכל אשר אתה עושה, כשאתה לבדך` (G11 = S9); `בהלל לכָּא שלך`; `תן שאשבע מראות אותך בלי הפסק`; `ברוך הבא`; the officials' titles (AT2, `27-…/project.md`).
 
 ### 17.7 bn.t "harp"
 bn.t (the harp) = `נֵבֶל` ★ in the whole corpus from this run on: the harpers' songs are known in Hebrew by it, and `כינור` is the violin to a Modern Hebrew ear. The three older lines had `כינור` for bn.t, and one of them `נֶבֶל` for ḏꜣḏꜣ.t: exchanged (NH 14,2, IP 7,13, PI 134). Ps 33:2, 57:9 pair the two words; no contact.

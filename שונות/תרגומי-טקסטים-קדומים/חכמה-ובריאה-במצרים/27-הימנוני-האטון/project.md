@@ -53,4 +53,40 @@ The Great Hymn (`G1`–`G13`) and the Short Hymn (`S1`–`S10`), 23 columns, dra
 - Gate notes: S9 the "better X than Y" formula fires on the verb ꜣḫ (tla200), as in CB2 v1,12: passed by the entry's mark; exempt it when tla600475 is absent. S1 `מֵאֵת` "from" had to be vocalized because of the Maat trap.
 - G12 the first sentence ("no eye exists …") rests on Bouriant's copy and is hardly understood; G13 a gap after "you make grow".
 
+## AT2
+
+The other Amarna hymns and prayers, 110 columns, drafted 2026-12-23 (one translator, three readings of their own; no independent review yet). The German was opened four times: after H–P, M–O, A1–A30 and D–Y were each on disk; Davies 1908 on the hymn of Ay (his pp. 28–29) had been read before A was drafted, with his pages on the Great Hymn.
+
+### Decisions
+1. šrj `ילד` (the god's "young one") beside zꜣ `בן`; ms.y `יליד` (A10).
+2. swḏ `הוריש` (A3; SI, CB2), of a father's years to his son; `מוסר אתה` would read as "instruction".
+3. hrr.t jb / kꜣ `הנעים ל־` (H5, M5), hrw of the god at rest `שלו` (AT1 S7–S8, D1): one lemma, by sense.
+4. kꜣ `מזון` / ḏfꜣ `מחיה` (N2, S7, R6): the corpus has `מזון` for both; here they stand side by side.
+5. jꜥi̯ jb `רחץ את הלב`, literal (M4, A8), with a note: the idiom for contentment.
+6. H12–H16 the two birds transcribed (`עוף־הַנַּחְנֶת`, `עוף־הַסְּנֶפְרוּ`): the TLA says only "a bird"; the line shows a white one and a black one.
+7. A16 `jri̯ šꜣ,y nfr n ḥz.y=f` a participle, "who makes a good fate for his favourite", because of *=f*; the TLA has an imperative and "the one *you* praise". `n ꜥnḫ zp-2` `מוסר־החיים, החיים` (§16.7.1's ruling).
+8. A10 `wsr m kꜣ=f` taken of the land; the TLA takes it of the king.
+9. wr-mꜣ.w `גדול־החוזים`, wbꜣ `מוזג`, ḥꜣb-sd pl. `חגי־סֶד`; -W- (a written word the edition does not read) `…?`.
+10. Changed after the German: H10 "as your heart wishes", P1 "and for the king's ka", P2 "on whose day of thriving men are strong", A21 the jubilees are the queen's too, A29, R5–R6 "useful to him who bore | him".
+
+### Fixed strings
+- The protocol of §17.4 in every copy; `נושא־המניפה לימין המלך`, `הממונה על כל סוסי הוד מלכותו`, `סופר־המלך האמיתי, אהובו`, `אבי־האל`, `משובח האל הטוב`, `נושא־חותם מלך־הצפון`, `אהוב־אדונו`, `גדול־החוזים של הָאָטוֹן בבית־אָטוֹן באַחֶת־אָטוֹן`, `ממונה־הבית`; `תן שאשבע מראות אותך בלי הפסק` (A9, D4); `אשר יצא מקרני־אוֹרְךָ` (A3, EO); `כשם שהוא ילד אותך` (A10, A26); `ברוך הבא`; `מֵאֵת היחיד`.
+
+### Proposals
+- sn tꜣ `נשיקת הארץ`; sn.w `חלות`, zp.yt `שארית`; ssꜣ `שבע`, qnj `חיבק`, ḫrp `הנהיג` / `הגיש`; sꜥꜣ `הגדיל`, sḫnti̯ `קידם`, šb `התערב`; smr `רֵעַ`, šms.w `מלווה`; jmꜣḫ `הכבוד`; zmꜣ-tꜣ `חבירה־לארץ`; ḥꜣ n=j `הלוואי לי`; rn nfr `שם טוב`; ḏꜣ.t `חופן`, rḫt jp.t `מניין`, ḏrḏ `עלה`, šnf.t `קשקשת`, šꜥy `חול`; nmꜥ `ישן`; ẖkr.t-nzw `עדי־המלך`; mḥ-jb `איש־אמון`; jnp `נסיך צעיר`.
+
+### Key findings
+- EW, on a ceiling: "he is in our faces, and we do not know his body": the Great Hymn's "far, and in the faces" (G3) said as a riddle.
+- Two words for eternity, one for each end of the day: "you rise, to give him *nḥḥ*; you set, you give him *ḏ.t*" (A4).
+- Never, in four pictures (H12–H15): until the white bird is black, the black bird white, the mountains get up and walk, and the flood sails upstream.
+- The officials' life is the king: he "built", "made" and "brought me into being" (N3), he is my breath, my north wind, my million Niles (A14). They ask for old age, a burial, leftovers from the god's table (A26–A27), and that their names be said (A30).
+- What each asks: Ahmes, to serve until the king grants a burial; Parennefer, old age in the king's favour; Meryra, that his eye need never look for the king, and a tomb; Ay, bread, a tomb, the king's voice; Tiy, a lasting ka; Ramose, a burial; Apy, a good name and offering loaves.
+- A18–A19 the sea measured by the handful and the mountains weighed in the balance, in the order of `מִי מָדַד בְּשָׁעֳלוֹ מַיִם … וְשָׁקַל … וּגְבָעוֹת בְּמֹאזְנָיִם` (Isa 40:12): there only God can do it, here it is a figure for numberless jubilees. A shared motif, and the closest contact in this text.
+- Other shared motifs: the king in the god's likeness, each morning (A4 / Gen 1:27, everyone, once); enemies under the king's sandals (M6 / Ps 110:1); the king's light is life (N4 / Prov 16:15).
+
+### Open points
+- `verify`: no gate had to be passed in AT2.
+- Unread or broken: D3–D5, EM, EO, R4–R10, Y3–Y4; EW the verb before "his son" (the TLA guesses "revealed"); A29.
+- The spelling `רַעְמֶס` (Ramose) stands beside `רַעְמְסֵס` (LR3).
+
 ## Parallels index
