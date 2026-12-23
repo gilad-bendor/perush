@@ -368,3 +368,4 @@ SEAL/Incantations--pre-canonical/base/BR1/base.tsv	adhoc	work		regenerate: pytho
 # Round 12.5 (the Great Prayers to Nabû and Ištar)
 Rozzi-2024--Akkadian-Great-Hymns/Rozzi-2024.pdf	url	work	https://edizionicafoscari.unive.it/media/pdf/books/978-88-6969-753-1/978-88-6969-753-1_pYbqMf6.pdf	CC BY 4.0; curl gets no answer from the cloud (2026-12-23): fetch it with WebFetch (the web-fetch agent) and copy the saved file here
 Rozzi-2024--Akkadian-Great-Hymns/Rozzi-2024--layout.txt	pdftotext	work	Rozzi-2024--Akkadian-Great-Hymns/Rozzi-2024.pdf	pdftotext -layout
+Burchardt-1909--Altkanaanaeische-Fremdworte/burchardt-1909.pdf	url	work	https://archive.org/download/diealtkanaanis0102burcuoft/diealtkanaanis0102burcuoft.pdf	PD; the dictionary of Canaanite loanwords in Egyptian (Round 13 run 5)

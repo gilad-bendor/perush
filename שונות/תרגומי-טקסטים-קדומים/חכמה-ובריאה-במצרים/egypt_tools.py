@@ -91,7 +91,13 @@ P24 = "24-שירי-האהבה"
 P25 = "25-שירי-הנוגנים-בנבל"
 P26 = "26-פפירוס-צסטר-ביטי-4"
 P27 = "27-הימנוני-האטון"
-PROJECTS = (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27)
+# the Late Egyptian tales, Wenamun, Kadesh, the letter of Hori (Round 13 run 5, 2026-12-23)
+P28 = "28-מריבת-חורוס-וסת"
+P29 = "29-סיפורי-הממלכה-החדשה"
+P30 = "30-מסע-ון-אמון"
+P31 = "31-קרב-קדש"
+P32 = "32-מכתבו-של-חורי"
+PROJECTS = (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31, P32)
 INSTR = {"KG", "PH", "AH", "KH", "NH", "AD", "AN", "NF", "KP"}   # Round 9 run 4: the Instructions (renderings §14)
 DISC = {"PE", "BA", "IP"}   # Round 10 run 3: the discourses (renderings §15)
 LETTERS = {"LR1", "LR2", "LR3"}   # Round 10 run 3: the Late Ramesside Letters (renderings §15)
@@ -101,13 +107,17 @@ LOVE = {"LO1", "LO2", "LO3"}   # Round 12 run 4: the love songs (renderings §17
 HARP = {"HR1", "HR2"}   # … the harpers' songs
 ATEN = {"AT1", "AT2"}   # … the Aten hymns
 RUN12 = LOVE | HARP | ATEN | {"CB1", "CB2"}   # Round 12 run 4: every key of the run
-WISE = RUN12 | RUN11 | INSTR | DISC | LETTERS   # the Instructions' gates (Proverbs', Qohelet's, the prophets' words) since Round 10 run 3
+LATE_TALES = {"HS1", "HS2", "DP", "TF", "JP"}   # Round 13 run 5: Horus and Seth, the other tales (renderings §18)
+KADESH = {"KD1", "KD2", "KB"}   # … the Poem and the Bulletin of Kadesh
+HORI = {"HO1", "HO2"}   # … the letter of Hori (pAnastasi I)
+RUN13 = LATE_TALES | KADESH | HORI | {"WN1", "WN2"}   # Round 13 run 5: every key of the run
+WISE = RUN13 | RUN12 | RUN11 | INSTR | DISC | LETTERS   # the Instructions' gates (Proverbs', Qohelet's, the prophets' words) since Round 10 run 3
 UNAS = {f"UN{i}" for i in range(1, 10)}
 NU_KEYS = {f"NU{i}" for i in range(1, 11)}
 BOOK = NU_KEYS | {"BD", "CH"}   # the Book of the Dead keys (formulas scoped to them: renderings §12)
 # the gates scoped to the tales (RESERVED entries with a key set); since Round 6 run 2 also the Book of the Dead and
 # Merikare (the Decalogue / Ps 15 / Ps 24 / Deut 26 words concern them as much as BD 125)
-TALES = {"TB", "WE", "BD", "SI", "SS"} | RUN12 | RUN11 | BOOK | {"MR"} | UNAS | INSTR | DISC | LETTERS   # DISC, LETTERS since Round 10 run 3; INSTR since Round 9 run 4; the gates scoped to the tales (RESERVED entries with a key set); UNAS since Round 8 run 1
+TALES = {"TB", "WE", "BD", "SI", "SS"} | RUN13 | RUN12 | RUN11 | BOOK | {"MR"} | UNAS | INSTR | DISC | LETTERS   # DISC, LETTERS since Round 10 run 3; INSTR since Round 9 run 4; the gates scoped to the tales (RESERVED entries with a key set); UNAS since Round 8 run 1
 
 # The Book of the Dead of Nu (pBM EA 10477), whole (Round 6 run 2, 2026-11-06): the papyrus's 136 AED chapter texts in
 # the papyrus's order (the Bonn Totenbuch-Projekt's object record TM 134299, "Inhalt"; ../sources/AED-TEI/README.md),
@@ -552,6 +562,36 @@ UNITS.update({
     "AT1": (P27, "ההמנון הגדול לאָטוֹן; ההמנון הקצר", "aed-MX", None, None),
     "AT2": (P27, "הימנוני קברי אל־עמארנה ותפילותיהם", "aed-MX", None, None),
 })
+MX.update({   # Round 13 run 5 (renderings §18.1)
+    "HS1": [("", "Horus-and-Seth--pChester-Beatty-I", "W25WDE27ZVAFXBDULVGJH7CHUQ", "pChester Beatty I rto", r"^([1-7],|8,1$)")],
+    "HS2": [("", "Horus-and-Seth--pChester-Beatty-I", "W25WDE27ZVAFXBDULVGJH7CHUQ", "pChester Beatty I rto", r"^(8,([2-9]|1\d)$|9,|1\d,)")],
+    "DP": [("", "Doomed-Prince--pHarris-500", "MTBRL3MIIJDKXAOF2336WRLMZA", "pHarris 500 vso 4–8", None)],
+    "TF": [("", "Truth-and-Falsehood--pChester-Beatty-II", "5UEPUHOXE5CCRF5VQGC4V7SQWQ", "pChester Beatty II", r"^(1,[89]|[2-9],|10,|11,[1-4])")],
+    "JP": [("", "Taking-of-Joppa--pHarris-500", "SSS2W6HDXFA23OBG2ER6DYGGCY", "pHarris 500 vso 1–3", None)],
+    "WN1": [("", "Wenamun--pMoskau-120", "HSPTIJABEREHFI6HCEUABYSFGE", "pMoskau 120", r"^1,")],
+    "WN2": [("", "Wenamun--pMoskau-120", "HSPTIJABEREHFI6HCEUABYSFGE", "pMoskau 120", r"^2,")],
+    "KD1": [("O", "Kadesh", "ZGA6QTAVA5FJTPJEJFFDNROTFY", "Luxor L2", r"^([1-9]|10)$"),
+            ("", "Kadesh", "KAMEJLADXBCYBBJS7452FPF4BM", "pRaifé – pSallier III", r"^(Rf|S [1-5],)")],
+    "KD2": [("", "Kadesh", "KAMEJLADXBCYBBJS7452FPF4BM", "pRaifé – pSallier III", r"^S ([6-9]|1\d),"),
+            ("", "Kadesh", "6TVRZUM4J5DGXF22RUHAXEJFYA", "pSallier III, colophon", r"^S")],
+    "KB": [("", "Kadesh", "M6LKX7RT3NHBLNMKBKRJOOTZTI", "Abu Simbel (I)", None)],
+    "HO1": [("", "Hori--pAnastasi-I", "YSMXWV2H3NBALAHHT6CK3FNKGE", "pAnastasi I", r"^([1-9]|1[0-6])\.")],
+    "HO2": [("", "Hori--pAnastasi-I", "YSMXWV2H3NBALAHHT6CK3FNKGE", "pAnastasi I", r"^(1[7-9]|2\d)\.")],
+})
+UNITS.update({
+    "HS1": (P28, "מריבת חוֹרוּס וסֵת, חלק א", "aed-MX", None, None),
+    "HS2": (P28, "מריבת חוֹרוּס וסֵת, חלק ב", "aed-MX", None, None),
+    "DP": (P29, "הנסיך וגורלותיו", "aed-MX", None, None),
+    "TF": (P29, "אמת וכזב", "aed-MX", None, None),
+    "JP": (P29, "כיבוש יפו", "aed-MX", None, None),
+    "WN1": (P30, "מסע ון־אָמוֹן, חלק א", "aed-MX", None, None),
+    "WN2": (P30, "מסע ון־אָמוֹן, חלק ב", "aed-MX", None, None),
+    "KD1": (P31, "שירת קרב קָדֵשׁ, חלק א", "aed-MX", None, None),
+    "KD2": (P31, "שירת קרב קָדֵשׁ, חלק ב", "aed-MX", None, None),
+    "KB": (P31, "הדיווח על קרב קָדֵשׁ", "aed-MX", None, None),
+    "HO1": (P32, "מכתבו של חורי, חלק א", "aed-MX", None, None),
+    "HO2": (P32, "מכתבו של חורי, חלק ב", "aed-MX", None, None),
+})
 PROJECT_TITLES = {P1: "מוסר אמנמופה", P2: "בריאת העולם במצרים: מריכרע, התאולוגיה של מֹף, טקסטי הפירמידות",
                   P3: "ספר הפרה השמימית", P4: "מעשה בשני האחים", P5: "סיפורי פפירוס וסטקר",
                   P6: "ספר המתים של נוּ", P9: "המוסר למריכרע", P7: "סיפור סינוהה", P8: "סיפור המלח הנטרף",
@@ -562,7 +602,9 @@ PROJECT_TITLES = {P1: "מוסר אמנמופה", P2: "בריאת העולם במ
                   P19: "מכתבי סוף ימי רעמסס", P20: "פפירוס ברמנר־רינד", P21: "אסטלת הניצחון של פיי",
                   P22: "מכתבי חקא־נחט", P23: "מכתבים אל המתים",
                   P24: "שירי האהבה של מצרים", P25: "שירי הנוגנים בנבל", P26: "פפירוס צ׳סטר ביטי 4",
-                  P27: "הימנוני האטון"}
+                  P27: "הימנוני האטון",
+                  P28: "מריבת חורוס וסת", P29: "סיפורים מן הממלכה החדשה", P30: "מסע ון־אמון",
+                  P31: "קרב קדש", P32: "מכתבו של חורי"}
 # the variant witnesses a translator consults (printed by `data KEY --wit`)
 WITNESSES = {
     "AM": ["Amenemope--tLouvre-E-17173/J54RCGRIM5CYLB5T27RUS5G7D4.xml", "Amenemope--oKairo-SR-1840/WWBWAINUHFAXBCPM4JT7CR4EZA.xml",
@@ -590,6 +632,12 @@ WITNESSES = {
     "HR1": ["Harpers-Songs/OZGXYRCUPBBHHB2EBELUU5FTEM.xml"],
     "HR2": ["Harpers-Songs/ISUS5NE27VBDVMPHTRD4MWXB6E.xml", "Harpers-Songs/DK2E3OFE7RB3ZCBBNYTFSP3VQE.xml", "Harpers-Songs/SGAKROLJYZEERAM7HO3ZZWRF3E.xml", "Harpers-Songs/6VQGJW7VPBEZDCRR2ZTRDJ6M5E.xml", "Harpers-Songs/ZBJJXNTU5FAGNCE3PGFJTB2VDE.xml"],
     "AT1": ["Amarna-hymns/SVWMJDCVWRCZDN2GDN6BDE6GWU.xml", "Amarna-hymns/NISRGA5VJFDDJFPIFX7F2OA4TY.xml", "Amarna-hymns/JDBPXAA6FJCLPISS6IBYWXRM2Q.xml", "Amarna-hymns/C6P4LHWKSNF6LBCPZHBPCPOYGQ.xml", "Amarna-hymns/Q7QGPPO4YVFU3DLASSVCGONIS4.xml"],
+    # Round 13 run 5: the other copies of the Poem (Luxor L1, L2, Karnak K1, pChester Beatty III), of the Bulletin (Luxor L2, L1, the Ramesseum), the ostraca of Hori's letter
+    "KD1": ["Kadesh/YY7S4XAC3RH2RHCKRU4NI5HYB4.xml", "Kadesh/ZGA6QTAVA5FJTPJEJFFDNROTFY.xml", "Kadesh/YHSQGU4ZORF5LP2FZ7YEGJ57QY.xml"],
+    "KD2": ["Kadesh/YY7S4XAC3RH2RHCKRU4NI5HYB4.xml", "Kadesh/ZGA6QTAVA5FJTPJEJFFDNROTFY.xml", "Kadesh/YHSQGU4ZORF5LP2FZ7YEGJ57QY.xml", "Kadesh/KHSOIEZJJFFWJMTR26DED232WI.xml"],
+    "KB": ["Kadesh/WNMD5N6ZUZFNXM5DE3U4GKCQTI.xml", "Kadesh/DXUUI4UYHNH6RP3IVNCORXQDX4.xml", "Kadesh/5VUXT4ZXMVBEVFOCPY5QZJNTUE.xml"],
+    "HO1": ["Hori--ostraca/CLCWURAJERAY3P3Z3PQUNGAWXM.xml", "Hori--ostraca/HBTRJQ2HVJBTVAVL5AOGJ24TN4.xml", "Hori--ostraca/653UP5DDTJGVJMCR2QASKZSAKU.xml", "Hori--ostraca/6YF7FKHWQVAWDM2MK4CFQ6RRZY.xml", "Hori--ostraca/3YIIVF42EBBVFGCM5HTEHV6VEM.xml", "Hori--ostraca/RRJEEGQHYFGFNP2BDLV427K7QE.xml", "Hori--ostraca/D5IMHKBHF5GNLPCODNJHVMXTSA.xml", "Hori--ostraca/QTVLCAGP5BFILMLEUYGTAJ65BM.xml", "Hori--ostraca/LJMBTXYVQRHZVATCVMX5RQFJ6U.xml", "Hori--ostraca/RWVF5G4NN5D7JGO24BNB42SMS4.xml", "Hori--ostraca/UZU4RLZY2ZAZ5JYTXRA3T2A26Y.xml", "Hori--ostraca/7Y7MQ6L7MBDHPAFNR35KL6AY2U.xml", "Hori--ostraca/FM5WV6DQ7VB3TFLNSSTQQW773U.xml", "Hori--ostraca/ARMZIR33SFGMPOVVVU6N7NFJVM.xml", "Hori--ostraca/IFKREV7DRBGLBKBS6JSY2BMQZQ.xml", "Hori--ostraca/Y2J6M44YXRALJCHQWIR3Z4DWYA.xml", "Hori--ostraca/6JGEHWKCWJCTLDI4NO3RBZP2YM.xml", "Hori--ostraca/SWTYQ2QX7ZGOBEPIESW33ZCSD4.xml", "Hori--ostraca/3RJM6OZKWFCTJL2WELLM4FS54U.xml", "Hori--ostraca/44KZ6RX3AVEFPM3DQX3ZLQMSUY.xml"],
+    "HO2": ["Hori--ostraca/RYNSFK3HNJGPJI4CCLMFFSFTZI.xml", "Hori--ostraca/YTY4CCVXTVAEVMBORYHOCGEW3Q.xml", "Hori--ostraca/B4BFWNCRLNE6RHH5AS6UPSONUM.xml", "Hori--ostraca/EA72KWZJJJGI5J6JNZAXGHS7PQ.xml"],
     "KP": ["Khakheperreseneb--oKairo-JE-50249/UIJINU5ZIRFNRFODPVMJDQZUYM.xml"],
 }
 # pWestcar 2,21–4,7: the fifth-day dossier's excerpt (WC). Its `>` lines are the dossier's, kept identical by verify
@@ -779,6 +827,8 @@ def rows(key):
                     lab = "2"
                 if pre in ("C", "G") and re.match(pre + r" \d", lab):
                     lab = lab[2:]
+                if key in RUN13:   # "1,23 = 3,1" (Wenamun) -> 1,23; "Rf. 1", "S 1,1" (Kadesh) -> R1, S1,1
+                    lab = re.sub(r"^Rf\. ", "R", lab.split(" = ")[0])
                 lab = {"Westkolumne": "W", "Mittelkolumne": "M", "Ostkolumne": "O"}.get(lab, lab)
                 lab = (pre + lab).replace(" ", "")
                 while lab in seen:
@@ -1082,6 +1132,15 @@ RESERVED = [
     (W + alt("קדוש", "הקדוש", "קדושה", "הקדושה", "קדושים", "הקדושים") + E, r"ḏsr|\bnṯr,j|\bntr,j|\bntrj|nṯrj", "קָדוֹשׁ only for ḏsr 'holy' (and nṯr.j 'divine' where the translator chose it) (§17.5)", RUN12),
     (W + alt("עמל", "עמלו", "עמלי", "עמלם", "יתרון") + E, None, "Qohelet's עָמָל / יִתְרוֹן never (Qoh 1:3) (§17.5)", HARP | {"CB2"}),
     (W + alt("איכה", "ואיכה") + E + r"|(?<![א-ת])(?:תחת השמש|תחת השמים|רעות רוח)" + E, None, "אֵיכָה, `תַּחַת הַשֶּׁמֶשׁ`, `רְעוּת רוּחַ` never (§17.5)", RUN12),
+    # --- the Late Egyptian tales, Wenamun, Kadesh, Hori (renderings §18.4; Round 13 run 5) ---
+    (W + alt("מרכבה", "המרכבה", "מרכבות", "המרכבות", "מרכבת", "מרכבתך", "מרכבתו", "מרכבתי", "מרכבותיו", "מרכבותיהם") + E, r"mꜥ~jrʾ~kꜣ|m~r~k~b|wr~?\]?~?jrʾ~y,t", "מֶרְכָּבָה only for mrkbt (and wrry.t) 'chariot' [cognate: a Semitic loanword in Egyptian]; ḥtr = `צֶמֶד`, the chariotry = `חֵיל־הָרֶכֶב`", RUN13),
+    (W + alt("שריון", "השריון", "שריונו", "שריוני", "שריונים", "שריונות", "שריונך") + E, r"ṯ~r~y|ṯꜣ~r~y|ṯ~\[?r", "שִׁרְיוֹן only for ṯryn 'coat of mail' [cognate: loanword, 1 Sam 17:5]", RUN13),
+    (W + alt("מועד", "המועד", "מועדו", "מועדים") + E, r"mw~ꜥdw", "מוֹעֵד only for mwꜥdw 'assembly' (2,71) [cognate: loanword, Num 16:2]", {"WN1", "WN2"}),
+    (W + alt("ים", "הים") + E, r"y~mꜥ|yw~mꜥ|\bym\b", "יָם only for y~mꜥ [cognate: loanword]; wꜣḏ-wr = `הַיָּרֹק־הַגָּדוֹל`", RUN13),
+    (W + alt("מהיר", "המהיר", "מהירים", "המהירים", "מהירי") + E, r"mꜥ~hꜣ~j", "מָהִיר only for mꜥhꜣjr 'the Maher' [cognate?]; quick (ꜣs, ḥnw) = `מְמַהֵר`, `זָרִיז`", RUN13),
+    (W + alt("קמח", "הקמח") + E, r"kꜣ~mꜥ~ḥ", "קֶמַח only for kꜣmꜥḥw [cognate: loanword]", RUN13),
+    (r"(?<![א-ת])(?:איש מלחמה|סוס ורוכבו|סוסו ורוכבו|רמה בים|אלי אלי|למה עזבתני|סוסי פרעה|מרכבות פרעה|מרכבת פרעה)" + E, None, "Exod 14–15's and Ps 22's own phrases never (§18.4)", RUN13),
+    (W + alt("מלאך", "מלאכים", "המלאך", "המלאכים", "מלאכי", "מלאכיו") + E, None, "מַלְאָךְ never: jpw.tj = `שָׁלִיחַ` (§18.4)", RUN13),
     (W + alt("שרף", "שרפים", "השרף", "השרפים", "שרפי") + E, None, "שָׂרָף never (Num 21:6–8, Isa 6:2, 14:29, 30:6): the serpent words by their own sense", UNAS),
     (W + alt("מלאך", "מלאכים", "המלאך", "המלאכים", "מלאכי", "מלאכיו") + E, None, "מַלְאָךְ never (Gen 28:12; the netherworld corpus's reservation): wpw.tj = שָׁלִיחַ", UNAS),
     (W + alt("נחש", "נחשים", "הנחש", "הנחשים", "נחשי", "נחשה") + E, r"ḥfꜣ|ḥfꜣw|ḥfꜣ,w|ḥfy|ḥfj|ꜥꜣpp|ḏdf|nḥꜣ|nꜣw|ꜥpp|sꜣ-tꜣ|zꜣ-tꜣ|ḏd\b|ḏd,t|ꜥrꜥr|tla104390", "נָחָשׁ only for a serpent word (ḥfꜣw …) [equivalent Gen 3:1, Ex 7:9–12]", TALES),
@@ -1095,6 +1154,8 @@ RE_ = rf"(?![{V}א-ת])"
 TRAPS = [
     (RW + r"(?:נבל)" + RE_, r"\bbn,t\b|bn,\(t\)|tla54650", "the harp bn.t must be vocalized נֵבֶל ('scoundrel', 'withered': §17.7)"),
     (RW + r"(?:שר)" + RE_, r"\bḥs\b|\bḥsi̯|\bḥsj|tla109390|tla109430", "'sings' (ḥs) / 'official' (sr): vocalize שָׁר / שַׂר (§17.3)", RUN12),
+    (RW + r"(?:חתי)" + RE_, r"ḫt\b|ḫt\]|ḫtꜣ", "Hatti must be vocalized חַתִּי (§18.2)", RUN13),
+    (RW + r"(?:מהיר|קדש|גבל|חורי|צר)" + RE_, r"mꜥ~hꜣ~j|qdš|kpw~nꜣ|kꜣ\)?pw~|ḥr,j-ḏi|\bḫr\b|ḫr,w|ḫr\.pl", "always vocalized in this run: מָהִיר, קָדֵשׁ, גְּבַל, חוֹרִי, צַר (§18.2–§18.3)", RUN13),
     (RW + r"(?:אתון)" + RE_, r"jtn", "the Aten is אָטוֹן: `אתון` reads 'she-ass' (§3.1, §17.2)"),
     (RW + r"(?:כלה|הכלה)" + RE_, None, "in a love song `כלה` must be vocalized ('bride' / 'ended': §17.5)", LOVE),
     (RW + r"(?:היו)" + RE_, r"tla97860|\bhjw\b", "the serpent Hiu must be vocalized הִיוּ ('were')"),
@@ -1420,13 +1481,18 @@ def verify(keys, strict=False):
 # ---------------------------------------------------------------- data, tr, fill, lex, lemma, grep
 def _similar(key, lab, nk, corpus, allh, fixed, thr=0.75):
     out = []
+    sm = difflib.SequenceMatcher(None)
+    sm.set_seq2(nk)   # seq2 is the cached one: set it once
     for k2, l2, n2 in corpus:
         if (k2, l2) == (key, lab) or not n2:
             continue
         if n2 == nk:
             r = 1.0
         elif len(nk.split()) >= 3 and abs(len(n2) - len(nk)) < 0.5 * len(nk):
-            r = difflib.SequenceMatcher(None, nk, n2).ratio()
+            sm.set_seq1(n2)
+            if sm.real_quick_ratio() < thr or sm.quick_ratio() < thr:   # upper bounds: the slow ratio() only for real candidates
+                continue
+            r = sm.ratio()
             if r < thr:
                 continue
         else:

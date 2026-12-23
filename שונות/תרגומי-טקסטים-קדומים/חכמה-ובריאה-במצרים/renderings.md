@@ -467,6 +467,18 @@ parallels table.
 | AT1 G4 | err | `כל כפיר יוצא ממעונתו` |
 | CB1 9,10 | err | `מה שלו אתה, אמן` |
 | CB2 v2,6 | err | `הסופרים אשר ניבאו את הבאות` |
+| WN2 2,71 | ok | `קרא אל מועדו, ועמד בתוכם` |
+| WN2 2,70 | err | `אומר לך אותו מחר במועד` |
+| WN1 1,8 | ok | `הים הגדול של חָארוּ` |
+| HO1 1.1 | err | `מהיר ללמוד` |
+| HO2 18.4 | ok | `סופר מָהִיר אני` |
+| HO2 18.4 | err | `סופר מהיר אני` |
+| KD1 S1,6 | ok | `את שריונו; כמו בַּעַל היה בשעתו` |
+| KD1 S5,9 | err | `אריה, איש מלחמה הוא` |
+| KD1 S1,1 | err | `מושל חתי` |
+| KD1 S1,1 | ok | `חַתִּי` |
+| HO2 19.8 | ok | `מרכבתך מונחת על כתפך` |
+| HS2 12,3 | err | `משפט חוֹרוּס` |
 
 ## 10. Changes and proposals merged (by run and translator)
 
@@ -1739,3 +1751,49 @@ Each text's full list, with reasons: `## <KEY>` in its `project.md`. Binding for
 
 ### 17.7 bn.t "harp"
 bn.t (the harp) = `נֵבֶל` ★ in the whole corpus from this run on: the harpers' songs are known in Hebrew by it, and `כינור` is the violin to a Modern Hebrew ear. The three older lines had `כינור` for bn.t, and one of them `נֶבֶל` for ḏꜣḏꜣ.t: exchanged (NH 14,2, IP 7,13, PI 134). Ps 33:2, 57:9 pair the two words; no contact.
+
+## 18. The Late Egyptian tales, the Report of Wenamun, the Battle of Kadesh, the letter of Hori (Round 13 run 5, 2026-12-23; fixed by the coordinator before the first line)
+
+The plan row: `../translation-program.md`, Round 13 run 5 (EG6); the survey entries egypt-09, -10, -21, -15, -19. Five projects, twelve KEYs, 934 base lines (≈ 19,600 words with the suffixes), all from AED-TEI (TLA 2018, CC BY-SA 4.0).
+§3–§17 bind, **the harmonizations §15.6.8 and §16.7.15 above all**, and the Two Brothers (§11.6–§11.7), Westcar, and the Late Ramesside Letters (§15.6.5–§15.6.7) for the language. The tables are drafts, to be checked at the first occurrence (a translator may revise a row with a reason, in its Proposals); "look for" is never "translate as".
+
+### 18.1 The texts (KEYs), the labels, and what was left out
+| KEY | Project | Text (TLA) | Lines | Labels |
+|---|---|---|---|---|
+| HS1 HS2 | `28-מריבת-חורוס-וסת/` | the Contendings of Horus and Seth, pChester Beatty I recto | 94 + 105 | page,line `1,1`–`8,1`; `8,2`–`16,8` (`1,3b`: the TLA's own division) |
+| DP | `29-סיפורי-הממלכה-החדשה/` | the Doomed Prince, pHarris 500 (pBM EA 10060) verso 4–8 | 72 | `4,1`–`8,14` (the end is lost) |
+| TF | | Truth and Falsehood, pChester Beatty II (pBM EA 10682) | 71 | `1,8`–`11,4` (the beginning is lost) |
+| JP | | the Taking of Joppa, pHarris 500 verso 1–3 | 41 | `1,1`–`3,14` (the beginning is lost) |
+| WN1 WN2 | `30-מסע-ון-אמון/` | the Report of Wenamun, pMoscow 120 | 60 + 84 | `1,1`–`1,59`; `2,1`–`2,83` (the end is lost; `1,1-1,2`, `2,20-2,21`: words that the scribe or the TLA sets between two lines) |
+| KD1 KD2 | `31-קרב-קדש/` | the Poem of the battle of Kadesh: the opening `O1`–`O10` from Luxor (the TLA's L2), then the papyrus, pRaifé `R1`–`R11`, pSallier III `S1,1`–`S11,7`, and its colophon `S11,9`, `S11,11` | 73 + 58 | KD1 to `S5,11`, KD2 from `S6,1` |
+| KB | | the Bulletin of the battle, Abu Simbel (the TLA's I) | 45 | columns `1`–`45` |
+| HO1 HO2 | `32-מכתבו-של-חורי/` | the letter of Hori ("the Satirical Letter"), pAnastasi I (pBM EA 10247) | 130 + 101 | page.line `1.1`–`16.8`; `17.1`–`28.8` |
+
+**Measured by script** (a word is lost when at least half of it is restored; a gap counts as one lost word): Horus and Seth 0.8 %, Wenamun 3.2 %, the Doomed Prince 11.5 %, Joppa 9.9 %, Truth and Falsehood 14.8 %, the Poem's papyrus 2.8 %, Luxor L2 9.6 %, the Bulletin at Abu Simbel 1.7 %, Hori 5.5 %.
+**Left out:** Truth and Falsehood 1,5–1,7, 11,5–11,6 and the four scraps `x`, `y` (each line with at most four readable words, the rest gaps). pLansing is not in the plan. The Poem's other walls and pChester Beatty III, the Bulletin's other copies and 24 ostraca of Hori are witnesses (`data KEY --wit`).
+**The Poem's policy:** the papyrus is the text; its lost beginning is Luxor's (tagged in the headings, not in every line); a gap that another copy fills may be filled in the Hebrew inside `{לוקסור 1: …}`, `{כרנך: …}`; a variant that changes the sense is given in the הערות with its siglum (L1, L2, K1, ChB); the papyrus's own slips (`⟨ ⟩`, `{ }`) follow the TLA.
+
+### 18.2 Names (★ = always vocalized)
+- **Horus and Seth:** Pꜣ-Rꜥ-Ḥr,w-ꜣḫ,tj `פָּרַא־חַרְאַחְתִּי` ★; Nb-r-ḏr `אדון הכל`; sr-wr-jm,j-Jwn,w `השר הגדול אשר באוֹן`; psd,t `התשיעייה`, psd,t-ꜥꜣ,t `התשיעייה הגדולה`; zꜣ-Nw,t `בן נוּת`; Ḥr,w-zꜣ-ꜣs,t `חוֹרוּס בן איסיס`; Jni̯-ḥr,t (Onuris) `אוֹנוּרִיס`; Bꜣ-nb-Ḏd,t `בָּא־נֶבּ־גֶ׳דֶת` (the Ram of Mendes); N,t `נִית`, mw,t-nṯr `אֵם האל`; Bꜣ~bꜣ `בָּבִּי` (BR); Nmt,j `נֶמְתִי` (PE); nb(,t)-nhꜣ(,t)-rs,j(t) `גבירת השקמה הדרומית`; Ptḥ-Tꜣ-tnn `פְּתָח־תָּא־טֶנֶן`; Sꜣ,y (Sais) `סַאיִס`; Wnn-nfr `וֶנֶּפֶר`; Tꜣ-mrj `תָּא־מֶרִי`.
+- **The tales:** Nꜣ~hꜣ~rn~nꜣ `נַהֲרִין` (`אֲרַם נַהֲרַיִם`, Gen 24:10: the note); Ḫꜣ~rw `חָארוּ`; the brothers Mꜣꜥ,t(j) and Grg(,j) are speaking names, two **men**: `אֱמֶת` and `כָּזָב`, masculine verbs, no article (a note at the first occurrence: Hebrew `אמת` is feminine, the Egyptian name is a man's); Ḏḥw,ty the general `גְּ׳חוּתִי`; Mn-ḫpr-Rꜥ (Thutmose III) `מֶנְחֶפֶּרַא`; Y~pw `יָפוֹ` ★ [cognate, Josh 19:46]; ꜥ~pw~jrʾ `עַפִּירוּ` ★ (never `עברי`: gated; the debate in a note).
+- **Wenamun:** `וֶן־אָמוֹן`; Smendes (Nsj-sw-Bꜣ-nb-Ḏd,t) `סְמֶנְדֶּס` (the Greek form; the Egyptian in a note); Tj-n.t-Jmn `טֶנֶת־אָמוֹן`; Herihor `חֶרִיחוֹר`; Bꜣ~dj~rʾ `בֶּדֶר`; Mꜥ~n~gꜣ~bw~tj `מֶנְגֶבֶּת`; Ṯꜣ~kꜣ~rw-Bꜥ~rʾ `צֶ׳כֶּרְבַּעַל` (the usual reading, Zakar-Baal, with `זכר` and `בעל`, in a note); the Ṯꜣ~kꜣ~rʾ `הַצֶּ׳כֶּר`; Wꜣ~rʾ~kꜣ~tj~rʾ `וַרַכְּתִיר`; P(ꜣ)-n-Jmn `פֶּנְאָמוֹן`; Tj-n.t-nʾ,t `טֶנֶת־נֹא`; Ḥꜣ~tj~bꜣ `חַתִּבָּה`; Ḫꜥi̯-m-Wꜣs,t `חָאֶמְוָאסֶת`; Wsr-ḥꜣ,t-Jmn (Amun's bark) `וֹסֶרְחָת־אָמוֹן`; Jmn-tꜣ-mj,t `אָמוֹן של הדרך`.
+- **Places, by the Bible's form where it is the same place** (guidelines §6.4.6; each checked in the line): Kpw~nꜣ (Byblos) `גְּבַל` ★ (IP; SI B29 aligned); Ḏꜥn,t (Tanis) `צֹעַן` ★; Dj~rʾ `דּוֹר` ★; Ḏꜣ~rʾ (Tyre) `צוֹר` ★; Ḏddnnꜣ, Ḏj~dw~nꜣ (Sidon) `צִידוֹן`; Rʾ~bꜣ~rʾ~nꜣ (Lebanon) `הַלְּבָנוֹן`; J~rʾ~sꜣ `אֲלַשִׁיָה` (the Hittite corpus); Qdš on the Orontes `קָדֵשׁ` ★ (not the Bible's Kadesh: a note);
+  Ḏꜣ~jrʾ~p[w]~tj `צָרְפַת`; Sꜣ~kꜣ~mꜣ `שְׁכֶם`; Ḥw~ḏꜣ~rw `חָצוֹר`; Ḥꜣ~mꜣ~tj `חֲמָת`; Mꜥk~tj `מְגִדּוֹ`; Y~jrʾ~dw~nꜣ `יַרְדֵּן`; Rʾ~ḥw~bw `רְחוֹב`; Bꜣ~y~tj-Šꜣ~jꜣ~[jr]ʾ `בֵּית־שְׁאָן`; Qꜣ~ḏꜣ~tj `עַזָּה`; Rʾ~pḥ `רָפִיחַ`; Pꜣ-Kꜣ~nꜥ~nꜣ `כְּנַעַן`; J~sꜣ~rw (23.6) `אָשֵׁר`; the rest of Hori's towns: the translator, from the note in Gardiner 1911 and Burchardt 1909; an unknown one transcribed with `?` in the note.
+- **Kadesh:** Rꜥw-msi̯-sw-mri̯.y-Jmn `רַעְמְסֵס מֶרִי־אָמוֹן`; Wsr-Mꜣꜥ,t-Rꜥw-stp.n-Rꜥw `וֹסֶר־מָאעַת־רַא סֶטֶפּ־אֶן־רַא`; Ḫt `חַתִּי` ★ (the Hittite corpora; `חתי` reads "my hook"; the Bible's `חִתִּים` in a note); N~h~r~n `נַהֲרִין`; J~r~ṯw `אַרְזַוָה`; Rw~kꜣ `לוּקָּה`; K~r~k~m~š `כַּרְכְּמִישׁ` [cognate, Isa 10:9]; J~k~r~ṯ `אוּגָרִית`; N~gs `נוּחַשֶּׁה`; Ḫ~r~b (Aleppo) `חָלַבּ` ★; J~m~r (Amurru) `אַמּוּרּוּ`; J~r~n~ṯ `אוֹרוֹנְטֶס`; Mn-nꜣ `מֶנָּא` ★; Mnṯ,w `מוֹנְתוּ`; Bꜥr `בַּעַל` [cognate]; Swtḫ `סֵת`; Š~r~d~n `הַשֶּׁרְדֶּן`; Šꜣ~s,w `הַשָּׁאסוּ`; Ṯꜣ~rw `צָ׳ארוּ`;
+  Pr-Rꜥw-msi̯-sw `פֶּר־רַעְמְסֵס` [cognate, Exod 1:11]; the king's horses Nḫt,w-m-Wꜣs,t `ניצחון־בְּוָאסֶת`, Mw,t-hr,tj `מוּת־נחה`; Pn-tꜣ-Wr,t `פֶּנְתָאוֶר`.
+- **Hori:** `חוֹרִי` ★ ("Hurrian", "my hole"), Jmn-m-Jp,t `אֲמֶנֶמוֹפֶּה`; Mꜥ~pw `מָאפּוּ` ★; ꜥꜣm `הָעַאמוּ` (§11.2); mꜥ~jrʾ~y~nꜣ `מַרְיַנּוּ` (the Ugaritic corpus); Nꜥ~ꜥꜣ~rw~nꜣ (17.4, 27.1): `נַעֲרִין`, [cognate] `נְעָרִים`, in a note.
+
+### 18.3 Key terms
+- **The lawsuit (Horus and Seth):** qnb,t `מועצת־השופטים` / `המועצה` (§10; `בית דין`, `משפט` never); sḫn "go to law" `התדיין` (LD 1); wḏꜥ `שפט` (LO, BD); wpi̯ "part, decide between" one verb of its own, fixed at its first copy (`הכריע בין`?); mꜣꜥ "be right" / ꜥḏꜣ "be wrong": `האמת עם X` / `השקר עם Y`? (Hebrew "right" is the reserved `צדק`: Exod 9:27, Deut 25:1 only in the apparatus) – fixed at 1,5 and 4,6 after reading 13,1 and 15,10; jꜣw,t "office" `משרה`, its homograph jꜣw,t "herd" `עדר` (the pun of 6,8–7,12 is the plot: it must be heard or explained); wḫꜣ `איגרת`, šꜥ,t `מכתב` (LR); r-ḏd / m-ḏd `לאמור`; hꜣb `שלח`; ḥqꜣ `שליט`; jri̯ ꜥnḫ n nṯr `נשבע שבועת אל` (PI);
+  ꜥš sgꜣb ꜥꜣ "gave a great cry" one string in its sixteen copies (`צעק צעקה גדולה`? Gen 27:34, Esth 4:1 then tagged); r ḏww ꜥꜣ wr one string; Ptah's, Osiris's and Neith's epithets one string each; wn.jn / ꜥḥꜥ.n + ḏd `ואז אמר` (TB: `ואז` + past).
+- **Bodies and sex (HS2 11,2–12,12; TF 4,4–4,5; HS1 4,2):** kꜣ,t "vulva", ḥnw "phallus", mtw,t "seed" `זרע`, mn,tj "thighs" `ירכיים`: the plain Hebrew noun, no euphemism the Egyptian does not have and no vulgarity it does not have; what is done and who does it exactly as the verb says.
+- **The tales:** šꜣ,y "fate" `גורל`, pl. `גורלות`; msḥ `תמסח`, ḥfꜣ,w `נחש`, jw `כלב` / ṯsm,w `כלב־ציד`; wr of a foreign land or town `מושל` (a split by sense: the Egyptian and Libyan great stay `גדול`; ḥqꜣ `שליט`, nsw `מלך`), wr,t (WN) `מושלת`; ẖrd `ילד`, šrj `בן` / `קטן`, ꜥḏd `עלם`, sḏm,w "servant" `משרת`; the frame formulas of the Two Brothers (`ואחרי כן`, `ימים רבים אחרי זה`); jwi̯≡s-pw nfr `בא הוא (אל קצו) בטוב`: grep SI B311, TB 19,7–20,1.
+- **Ships and wood (Wenamun):** bꜣ~jrʾ, mnš, jmw, wjꜣ (`צִי`, §12), ꜥḥꜥ,w `אונייה`: one Hebrew each, fixed at the first copy; ꜥš `ארז` (§11.2), ḫt `עץ`; ḥm-nṯr-tp,j-n-Jmn `הכוהן הראשון של אָמוֹן`; sḥn,w `שליחות`; jwpw,tj `שליח` (`מלאך` never); y~mꜥ `ים`, wꜣḏ-wr `הירוק־הגדול`; mw~ꜥdw (2,71) `מועד` [cognate: loanword; gated]; ḫbꜣ~rʾ (1,59, 2,1) – look for `חבר` in Burchardt before the note; ḫꜣwt(j) (1,38–1,40), the state of the youth whom the god seized: never the root נבא (1 Sam 10:10, 19:24 in the apparatus); ꜥḏdjw-ꜥꜣ literally.
+- **War (Kadesh, Joppa, Hori):** pꜣ wr ẖs ḫr n Ḫt / pꜣ ḫr n Ḫt: wr `מושל`, ẖsj `עלוב`, ḫr "the fallen, the foe" `צַר` ★: one string, fixed at R4 (he is never called king: say so where the line shows it); mšꜥ `צבא`; tꜣ-n.t-ḥtr, n,ṯ-ḥtr.pl "chariotry" `חיל־הרכב`; ḥtr `צמד`, ꜥ-n-ḥtr `צמד־סוסים`; snn,j `לוחם־רכב`; kṯn, kꜣ~ṯꜣ~nꜣ "charioteer" `רַכָּב` ★; qrꜥ,w `נושא־המגן`; wꜥ,w `חייל`; mnfy,t `חיל־רגלים`; sr.w `שרים`; mꜥ~jrʾ~kꜣ~bw~tj `מרכבה` [cognate; gated]; ṯ~r~yn `שריון` [cognate; gated]; ḫꜥ,w `כלי־נשק`; nḫt,w `ניצחון`; ḫpš "arm" one word (SI `כתף`; look at the king's formulas before fixing); gꜣbgꜣb "heap of corpses" one word; bdš "grow weak" one word; ḥꜣ~p,wt "spies" `מרגלים`; the king's word to Amun: `אבי אָמוֹן`.
+- **The scribe (Hori):** mꜥ~hꜣ~jrʾ `מָהִיר` ★ [cognate? Ps 45:2, Ezra 7:6 `סוֹפֵר מָהִיר`: check 18.4 `zẖꜣ,w mꜥ~hꜣ~jrʾ`; the etymology is debated: Gardiner 1911, note 7 to 18]; ꜣs "quick" `ממהר` / `זריז`, never `מהיר`; jr,j `עמית` (LR) / ḫnms `רֵעַ` ★; sšsꜣ `בקי`; jqr `מעולה` / `מצוין` by the corpus; nḏ-ḫr,t "greet"; my `נא`; the sums of 13–17 to the last digit.
+
+### 18.4 Reserved and gated (added; `RUN13`, `LATE_TALES`, `KADESH`, `HORI` in `egypt_tools.py`)
+The gates of the tales (§11.4) and of the Instructions (§14.4) apply to every key of the run. New: **loanwords only for their Egyptian spelling:** `מרכבה`, `שריון`, `מועד` (WN), `ים`, `מהיר`, `קמח`. **Never in a line of Kadesh:** the words of Exodus 14–15 and Psalm 22 as phrases: `איש מלחמה`, `סוס ורוכבו`, `רמה בים`, `אלי אלי`, `למה עזבתני`; **never in the run:** `מלאך`, the root נבא, `סוסי פרעה`, `מרכבות פרעה`.
+**Look for** (motifs, unless the line and a dictionary say more): Horus and Seth ↔ Gen 27 (the younger, the deceived judge), 38, 1 Kgs 3; the Doomed Prince ↔ Judg 11, Song 2:9, the decreed death; Truth and Falsehood ↔ Gen 39:20, 1 Kgs 3:26, 2 Sam 12; Joppa ↔ Josh 2, 6, Judg 7; Wenamun ↔ 1 Kgs 5:15–25 (cedars from Lebanon), Jonah 1:3, 1 Sam 10, 19 (the seized youth), 2 Kgs 5 ("Amun made every land"); the Poem ↔ Exod 14–15, Ps 18, 20, 22, 44, Judg 7:2 (whose arm wins); Hori ↔ the towns of Joshua and Judges, Ps 45:2.
+
+### 18.5 Proposals merged (filled by the coordinator after each translator)
