@@ -188,3 +188,8 @@ No verifier gate objected, and no tool was changed.
 - **6.65.3d `שֵׂמְנָה`** is correct but rare; `תָּשֵׂמְנָה` would be easier and is a future.
 - **2.29.2a `אתם, אֵלִים, דאגה (לנו)`** can still be heard as "a worry to us"; 7.29.4d now has the article, as 6.45. A better word for *prámati* would help every book.
 - **3.38.2a, 4.18.6c *pr̥cha*:** Zurich tags it as a plural, the form is a singular, and the Hebrew has the singular. The פירוק still repeats Zurich's tag.
+
+
+### 8. The lead's rulings (2026-12-23)
+- **The bare imperatives are pointed**: 73 lines (`הֱיֵה`, `עֲשֵׂה`, `שְׁתֵה`, `נִסְכוּ` …), only where the פירוק tags the word as a second-person imperative; each line read by the lead; renderings §11.83.
+- 6.70.2d `צְקוּ`, 3.33.13b, 6.65.3d `שֵׂמְנָה` and 2.29.2a stand. The *pr̥cha* tags (3.38.2a, 4.18.6c) stay as Zurich has them.
