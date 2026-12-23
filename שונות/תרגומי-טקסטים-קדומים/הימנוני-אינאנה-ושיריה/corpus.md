@@ -5,7 +5,7 @@ man, darkens noon, gives and takes the crown (Inana C, a hymn that names Enhedua
 those of every great god are addressed one by one as living beings (the Temple Hymns, whose colophon names Enheduana as
 the one who "tied the tablet together"). As the evening star she comes out over the land, the people pass before her, and
 at the New Year the king lies with her (Iddin-Dagan A). And she is a girl with a lover, a mother and a door to be opened:
-the songs of Dumuzid and Inana, the oldest love songs we have – flax and lettuce, butter and milk, the bed, the oath of
+the songs of Dumuzid and Inana, among the oldest love songs we have – flax and lettuce, butter and milk, the bed, the oath of
 women, the shepherd and the farmer. Round 11 run 2 (2026-12-22), plan row SU4 (`translation-program.md`), candidates
 sumer-03, sumer-10, sumer-05 (`curation-surveys/program-2026-11/region--sumer.md`).
 
@@ -40,6 +40,10 @@ fewer than a quarter are undamaged:
 | Dumuzid–Inana P, segment D | 13 | 3 of 13 | | ETCSL: "unplaceable; possibly part of another composition" |
 
 The near misses kept: P (64% readable), C1 (63%), F (64%), R (70%) – long songs with whole passages between their gaps.
+
+## Status
+First draft complete (Round 11 run 2, 2026-12-22/23): three translators' chains, then four independent reviews (R1–R4: 195 of 2,134 `>` lines changed; the sections "Review R…" of the
+`project.md` files), not yet reviewed by the user. `inana_tools.py verify all --strict` and the quote checker: 0 problems. Report: `../reports/round-11/run-2.md`.
 
 ## Base, tools
 - **Base (rank 1):** ETCSL composites (`../sources/ETCSL/<no>--…/`, from the OTA 2518 zip; CC BY-NC-SA 3.0).
