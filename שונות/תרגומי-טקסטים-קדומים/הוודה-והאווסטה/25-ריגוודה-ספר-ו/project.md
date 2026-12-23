@@ -54,10 +54,12 @@ marker that differs from the older books (√*tr̥̄* `עבר את`).
 Part 2 (reviewer 1): headings, contexts and intros that interpret beyond the lines (6.9: weaving = song is the commentators' reading); a word cut off from its verb; an injunctive between modal verbs rendered as a statement.
 Part 3 (reviewer 1): an adjective or a relative clause cut from its noun attaches to the nearest name; an unmarked object is heard as a subject; a verb supplied although the next line has one; "only here" written without checking `gra`.
 Part 4 (reviewer 1): an accusative without `את`; a word of the text put inside `( )` (*te* is in the text); a second Hebrew for a recurring word; images in the notes that the lines do not have.
+Part 5 (reviewer 1): a verb supplied although the line before governs both objects; a vocative heard as another man's epithet; plene words with a second reading (`אמות` "mothers" / "forearms", `חפץ`, `גוויות`); an intro that states the commentators' view as the line's; a header that names a translation nobody compared.
 
 ### For the consistency pass (the coordinator's list)
 - `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
 - `בגדלך` 4.3.6a ("in your size"?); √*tr̥̄* with `על` in 1.32.6c, 3.24.1c, 3.34.1a, 7.4.5b: `את` where the sense is "cross".
+- `אמותיו` "his mothers" (3.1.7d, 7.3.9c) is heard as "his forearms": vocalize or `אימותיו`.
 
 <!-- The translators insert their sections here, above "## Parallels index". -->
 
@@ -509,8 +511,8 @@ Zurich text and morphology; Grassmann and MW for the new words; then `tr` (in ou
 | 6.25.4d *krándasī* | `שתי הזעקות` | as 2.12.8a (10.121.6a has `שתי המערכות`): they *speak* here |
 | 6.25.4c, 4d, 6c; 6.31.1c, the locatives of the stake | `על עולל, על פרות …` | what the battle is about (Geldner "um") |
 | 6.25.6c *mahó* | `דירה גדולה, רבת־גברים` | not congruent; Geldner. "Mightily" in the note |
-| 6.25.7c *aryáḥ* | `לפני הָאָרִי` | abl. with *puráḥ* (Jamison, who calls it fragile); Geldner: nom. pl., the patrons |
-| 6.26.5b *dárṣi* | `כאשר … תבקיע` | a -*si* form in a *yád* clause; purpose (Jamison) in the note |
+| 6.25.7c *aryáḥ* | `*האָרִיִּים (?)*` | nom. pl., the patrons (Geldner), as 7.92.4b (review); Jamison: abl. with *puráḥ*, which she calls problematic |
+| 6.26.5b *dárṣi* | `כדי שמאות … תבקיע` | a -*si* form, an old subjunctive, in a *yád* clause: purpose (Hoffmann, Jamison; review); Geldner: temporal |
 | 6.26.6c *rajím* | object of `הרגת` of 6d | Geldner; "handing Raji over" (Griffith, Grassmann) in the note |
 | 6.26.7cd *tváyā … náhuṣā* | `איתך … עם נַהוּשׁ משולש־המגן` | accompaniment (Jamison), against Geldner's "praised by you" |
 | **6.27.1–2** | `מה` ×5, `יֵשׁ` ×5, each in the same place | *sát* as 6.24.5b, 10.129; Geldner's "das Wahre" and Grassmann's "Heil" in the note. *ráṇā(ḥ)* nom. pl. (padapāṭha, Geldner); Jamison: instr. |
@@ -528,7 +530,7 @@ Zurich text and morphology; Grassmann and MW for the new words; then `tr` (in ou
 | 6.29.5b | `הוא … בגודלו` | 3rd person after "your might", as the source |
 | 6.30.1d | `רק חציו – כנגד שתי המחצות, שתיהן.` | *ardhá* against *ródasī* |
 | 6.30.5a | no verb supplied | two verbs (Jamison) or one with two accusatives (Geldner): in the note |
-| 6.31.3c *dáśa* | `*(את) העשרה (?)*` | the numeral (Grassmann's translation, Oldenberg, Jamison); Zurich, Geldner: √*daṃś* "goad!" |
+| 6.31.3c *dáśa* | `*(ב)עשרה (?)*` | the numeral (Grassmann's translation, Oldenberg, Jamison); Zurich, Geldner: √*daṃś* "goad!" |
 | 6.31.3d *áviver ápāṃsi* | `פעלת את המפעלים` | Zurich, Jamison; Geldner *rápāṃsi* |
 | 6.32.2c *vāvaśāná* | `חפץ` | √*vaś* (Zurich, Geldner); Jamison hears "bellowing" too |
 | 6.32.4a *nīvyā̀bhiḥ* | `ב*צרורות (?)*` | "tied in the loincloth" (Geldner); Jamison now √*vī* |
@@ -577,5 +579,35 @@ thunder that breaks an army, 1 Sam 7:10 (6.27.4c); heaven too small for the god,
 ### Lessons for the guidelines
 - `מטה` before a noun or after `אתה` is heard as "below" or "tilts": vocalize `מַטָּה`, or put the noun first.
 - Read the commentary file one hymn at a time: a stretch cut by line numbers runs on into the next hymn and spoils its first reading.
+
+### Review (reviewer 1)
+**Blind order kept for all ten hymns:** the 257 readings were written from the Zurich files and `gra` alone, before our files, `data`, `tr`, Jamison or this section were opened. The coordinator's message had already named the points to weigh.
+**Lines changed: 11 of 257:** fidelity 5, consistency 2, Hebrew 4. None in 6.28, 6.30, 6.33, 6.34.
+
+| Reading | Label | Before | After | Why |
+|---|---|---|---|---|
+| 1 | 6.25.7c | `אשר לפני הָאָרִי,` | `אשר – *האָרִיִּים (?)* –` | below |
+| 1 | 6.26.5b | `כאשר מאות, אלפים, … תבקיע` | `כדי שמאות, אלפים, … תבקיע` | "you made … when you will split" does not hold together; the form is an old subjunctive: purpose |
+| 1 | 6.27.7d | `בהשתדלו (למסור) את בני וְרִצִ'יוַנְט לבן דֵּוַוָאטָה` | `את בני וְרִצִ'יוַנְט, בהשתדלו למען בן דֵּוַוָאטָה` | no verb is missing: 7c governs both accusatives; √*śak* desid. + dative as 5b |
+| 1 | 6.31.3c | `*(את) העשרה (?)*` | `*(ב)עשרה (?)*` | the article was added outside `( )`, and `את` did not hang on `הילחם`, which has `ב` in 3ab |
+| 1 | 6.31.4d | `הסוחט, הקנוי־בנסחט,` | `הסוחט, (אתה) הקנוי־בנסחט,` | a vocative of Indra, heard as an epithet of Divodāsa |
+| 2 | 6.31.5a, 6.32.4a | `(אתה) ההוא,` | `אתה,` | *sá* with a 2nd person is `אתה` everywhere (6.17.2d, 6.22.11a, 6.33.4a) |
+| 3 | 6.25.4a | `יזכה, בגוויותיהם,` | `בגוויותיהם, יזכה,` | heard "wins their corpses" |
+| 3 | 6.29.6d | `ויהרוג מַטָּה מחסומים רבים` | `ומחסומים רבים יהרוג מַטָּה` | heard "below many obstacles", the part's own lesson |
+| 3 | 6.32.2a | `שתי אמות המשוררים` | `שתי אמהות המשוררים` | heard "forearms" (6.19.3a); `אמהות` as 6.17.7d. Also note and intro |
+| 3 | 6.32.2c | `חפץ` | `חָפֵץ` | heard "object" |
+
+**6.31, 6.33, 6.34.1–4, independently:** the blind reading agrees with the lines, apart from 6.31.3c and 4d above; it left *dáśa* and 6.34.4a open. What rests on Jamison there and not on the text is in the notes, with her name.
+**6.25.7c:** every other noun and adjective of the two lines, apart from the address, is a nominative plural, and the construction *puráḥ* + ablative is, in Jamison's own words, "problematic". 7.92.4b already has the plural for the poets' own men. The mark stays, and the note says that this is not `הָאָרְיָה`.
+**6.27.1–2: the responsion is exact:** five `מה` and five `יֵשׁ`, in the same places, the rest of the two stanzas word for word the same. `יֵשׁ` is right in each: it is `אַיִן` / `יֵשׁ` of 6.24.5b and 10.129, and one word must serve all five. In 2a it can be heard as "there is", which the Sanskrit does not exclude; with the article it would be heard as a question.
+**6.27, the rest, confirmed:** 1c (a nominative plural); 6a "a hundred and thirty" (the compound; "thirty hundred" has no support in the dictionaries); 7ab open; the names.
+**6.28: the lines bless nothing and symbolize nothing,** and all 32 stay. 2d, 4a, 4b with their marks; 5a bare; 5c = F11. **√*pr̥c* `מזג` is right:** by `lexmap` it is `מזג` in nearly all its forms in Books 2–7 and 10 (with some preverbs `הפריד`, `התערב`), and `ערבב` only in *madhupŕ̥c* 2.10.6d (and for other roots).
+In the notes and intro the mating of 8 was told as a fact, and the intro had the bull's seed "mixed into them"; now the lines are quoted, and the mating stands as Geldner's and Jamison's reading.
+**The other points, confirmed:** 6.25.6c `גדולה` (Geldner; the form does not agree, and the note says so); 6.26.7cd (two parallel instrumentals, both "with"); 6.29.4ab; 6.33.2c with its mark; 6.33.3c (*átka* is a cloak everywhere); 6.34.4ab with the marks. **The six Zurich tags read otherwise are all justified.**
+**First copies, confirmed:** 6.29.5c = 6.37.5d; 6.26.2c = 6.46.1c but for the last word.
+**Consistency with 6.1–6.24 and the older books, by script, both ways:** the splits left are of sense or of number and are recorded above. *mahína* `הכביר` beside *mā́hina* `העצום` (2.19.3a) are two lemmas.
+**Commonest slips, for the next translator:** (1) a verb supplied in `( )` although the line before governs both objects (6.27.7d); (2) a vocative beside another man's epithets needs `(אתה)` (6.31.4d); (3) plene words with a second reading (`אמות`, `חפץ`, `גוויות`); (4) an intro that says what the commentators say, not what the line says (6.28.8).
+**For the coordinator:** `אמותיו` "his mothers" has the same ambiguity in 3.1.7d and 7.3.9c.
+Checks: `build`, `verify RV6.25-34 --strict` no problems, `check_bible_quotes.py` 0; the rank-3 quotations of the notes matched by script against `tr` and Jamison's files.
 
 ## Parallels index
