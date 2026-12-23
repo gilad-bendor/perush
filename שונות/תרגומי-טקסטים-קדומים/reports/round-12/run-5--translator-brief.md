@@ -47,7 +47,7 @@ The head of each file: `# <Hebrew title>`, `<!-- כותרת־נוסח: <Hebrew t
 `## <from>–<to>: <Hebrew heading>` before each section (praise · self-presentation · the plea · the vow · the rite). `translation--intro.rtl.md` of the project (it opens with `# <title of the project>`): one paragraph per text or group, one on the genre, one on the parallels, one on the base, and the marks; no claim the lines do not carry.
 
 ## 5. Fixed in this run (merged by the coordinator after each part)
-★ Read first: `renderings.md` §7.4, and in each finished part's `project.md` its **Decisions** and **Proposals**: they are accepted and bind you (words, epithets, the rite). So far: `6-נשיאת-יד-לאשתר/project.md` § UI-A and § UI-B; `7-נשיאת-יד-לאלים/project.md` § UG-A and § UG-B; `8-ההימנונות-לגולה/project.md` whole (its tables of strength, splendour and war, and of the names). Before fixing any word: `prec '<lemma>'` shows this run's texts too (`הימנון`).
+★ Read first: `renderings.md` §7.4, and in each finished part's `project.md` its **Decisions** and **Proposals**: they are accepted and bind you (words, epithets, the rite). So far: `6-נשיאת-יד-לאשתר/project.md` § UI-A and § UI-B; `7-נשיאת-יד-לאלים/project.md` § UG-A and § UG-B; `8-ההימנונות-לגולה/project.md` whole (its tables of strength, splendour and war, and of the names); `9-התפילות-הגדולות/project.md`. Before fixing any word: `prec '<lemma>'` shows this run's texts too (`הימנון`).
 
 ## 6. The commonest slips so far (check your own part for each)
 - (from run 2, Sumerian) 1. the agent; 2. plene Hebrew that reads as another word; 3. tense; 4. a second Hebrew for one lemma; 5. unmarked additions; 6. notes that claim more than the line; 7. a wholly restored word left unbracketed.
