@@ -762,8 +762,8 @@ Maruts, the pairs of gods (6.67–74), and the blessing of the weapons (6.75). *
 lemma across the six books. The rows are **drafts**: the translator who meets the first copy reads the Sanskrit, its accents and cases, fixes the string, and every later copy follows it.
 | Source | Hebrew (draft) | Why / note |
 |---|---|---|
-| *mádema śatáhimāḥ suvī́rāḥ* | `נתבסם נא, בני מאה חורפים, רבי־גיבורים.` | the family refrain (6×: 6.4.8d, 10.7b, 12.6d, 13.6d, 17.15b, 24.10d): √*mad* `התבסם`; *śatáhimā* `בת־מאה־חורפים` (2.1.11c); *suvī́ra* `רב־גיבורים` – translator 1 |
-| *áchā no mitramaho deva devā́n … tā́ tarema távā́vasā tarema* | – | 6.2.11 = 6.14.6 (the last pāda also 6.15.15e): five pādas; √*tr̥̄* three times – keep one verb; *mitrámahas* by `lexmap` – translator 1 |
+| *mádema śatáhimāḥ suvī́rāḥ* | F31: `נתבסם נא, בני־מאה־חורפים, רבי־גיבורים.` | the family refrain (6×: 6.4.8d, 10.7b, 12.6d, 13.6d, 17.15b, 24.10d): fixed by translator 1, confirmed by reviewer 1; *śatáhimāḥ* an adjective, as 2.1.11c `בת־מאה־חורפים` |
+| *áchā no mitramaho deva devā́n … tā́ tarema távā́vasā tarema* | F32–F32e | 6.2.11 = 6.14.6 (the last pāda also 6.15.15e): fixed by translator 1, pādas a, d, e corrected by reviewer 1 (√*tr̥̄* takes `את`) |
 | *ayáṃ sá sóma indra te sutáḥ píba* | `הנה הסומה הזה, אִינְדְּרָה, סחוט לך: שתה!` | 6.43.1–4c – translator 2 (`סוֹמָה` always vocalized) |
 | *sómaḥ sutáḥ sá indra te / ásti svadhāpate mádaḥ* | – | 6.44.1–3cd: *svadhā́* `כוח עצמי` (Books 7, 4) – translator 2 |
 | *áthem asmábhyaṃ randhaya* | – | 6.53.5–7c: √*radh* `lexmap '^radh'` – translator 3 |
@@ -850,6 +850,12 @@ where the fire-offering is near. The prohibitive *mā́* `אַל` (since 2026-12
 | F22 | ` a yahy agne atrivat` | `בוא אגני כמו אטרי` | RV 5.51.8c, 9c, 10c (translator 2) |
 | F22b | ` sute rana` | `עלוז בסחוט` | RV 5.51.8d, 9d, 10d |
 | F23 | `subham yatam anu ratha avrtsata` | `אחרי הנוסעים אל הנוי התגלגלו המרכבות` | RV 5.55.1d–9d (translator 3) |
+| F31 | `madema satahimah suvirah` | `נתבסם נא בני־מאה־חורפים רבי־גיבורים` | RV 6.4.8d, 10.7b, 12.6d, 13.6d, 17.15b, 24.10d (the Bharadvājas' refrain; Round 12 run 1, translator 1, reviewer 1) |
+| F32 | `acha no mitramaho deva devan` | `אל האלים למעננו גדול־הרעות אל` | RV 6.2.11a = 6.14.6a (written `אֶל הָאֵלִים, למעננו, גדול־הָרֵעוּת, אֵל,`) |
+| F32b | `agne vocah sumatim rodasyoh` | `אגני אמור את הרצון הטוב של שתי המחצות` | RV 6.2.11b = 6.14.6b |
+| F32c | `vihi svastim suksitim divo nrn` | `רדוף אחר שלום אחר דירה טובה אחר גברי השמים` | RV 6.2.11c = 6.14.6c |
+| F32d | `dviso amhamsi durita tarema` | `את השונאים את המצוקות את המכשולים נעבור נא` | RV 6.2.11d = 6.14.6d |
+| F32e | `ta tarema tavavasa tarema` | `אותם נעבור נא בעזרתך נעבור נא` | RV 6.2.11e = 6.14.6e = 6.15.15e |
 
 
 ## 9. Repeated lines and the dossier
@@ -1570,3 +1576,16 @@ Additions to §11.56 (binding for every Upaniṣad):
 **One Hebrew per root for "clean, pure":** *śuddha*, *viśuddha*, *śuddhi* **`נקי`** (the Rigveda's 10.18.2d *śuddhā́ḥ pūtā́ḥ* `נקיים, מטוהרים`; BAU 5.14.8f, CHU 5.10.10b `נקי, מטוהר`: beside *pūta* `טהור` would say one word twice) / *śuci* **`טהור`** (KU1 3.7a, 3.8a, SVU 2.10a, CHU 8.15.1b; "bright" stays `בהיר`, KU2 5.2a, `צח` in the Rigveda) / √*pū*, *pūta* **`טהר`, `מטוהר`** / *pavitra* `מסננת` (SVU 6.21b).
 Changed: KU2 4.15a, ISA 8a, SVU 2.15b, MUU 3.1.13a, 15a, 16a, 3.2.11a (*viśuddhasattva* `בהירותו נקייה`), CHU 8.15.1b (`במקום טהור`, as SVU 2.10a). Kept: *śuddhapakṣa* `החצי המואר` (KSU2 2.3.2a, a term of the calendar), *ūrdhvapavitra* `טהור מלמעלה` (TU1 1.10.1a, a crux).
 - **The lead, after both passes (2026-12-23):** the prohibitive *mā* is `אַל`, vocalized, in the Upaniṣads too (27 lines: TU1 1.11.4a, 5a; TU2 2.1.4a; TU3 3.1.4a; KSU2 2.10.3a, 2.11.13a; KSU4 4.3.2a–4.18.2a; ISA 1b; PRU 2.3b; SVU 3.6b, 4.22a, 4.22b), as in every Rigveda book (§11.69).
+
+### 11.71 RV 6.1–6.8 (Book 6, translator 1 = part 1; merged 2026-12-23)
+- **F31, F32–F32e fixed** (§8). First copy: 6.1.12d = 6.74.2d `לנו תהילות־טוב טובות יהיו.` *manótar* `נותן־הדעת`; √*tr̥̄* "cross" takes `את` (7.59.2b, 7.32.15d, 7.65.3d).
+- **New words:** *cétya* `ראוי־להבחנה` (a predicate, no article); *saparyéṇya* `ראוי־לשירות`; *jñubā́dh* `דוחק־ברכיים`; *prétīṣaṇi* `חותר־קדימה`; *āréagha* `שהרע רחוק ממנו`; *vasútā* `טוּב`; *sauśravasá* `תהילת־טוב`;
+  *kṣaítavant* `של בעלי־יישובים`; *rajastúr* `עובר־המרחב`; *níśiti* `השחזה`; *vayā́vant* `עתיר־ענפים`; *śatā́yus* `בן מאה שנות־חיים`; *dyút* `הברקה`; *jū́rya* `זקן`; *trayayā́yya* `ראוי־לחילוץ`;
+  *dróṇa* `עריבת־עץ`; *kŕ̥tvya* `רב־מעש`; √*r̥dh* `הגשים`, *samŕ̥dh* `הגשמה`, *r̥dhádvāra* `מגשים־המבחר`; *ájuṣṭi* `אי־התענגות`; *prádr̥pti* `יוהרה`; *dr̥śatí* `מראית`; *héṣasvant* `חמוש (?)`;
+  *vanejā́* `נולד־ביער`; *yamasāná* `מתרסן`; *vi* √*jeh* `שרבב`; *draví*, √*dru* caus. `מתיך`; *dhā́rā* 2 `להב`; *dhrájas*, *dhrajati* `סחיפה`; *druṣádvan* `יושב־בעץ`; *raghupátmajaṃhas* `קל־כנפיים־במעוף`;
+  *rukṣá* `נוצץ`; *rabhasāná* `פראי`; *cakṣáṇi* `סוקר`; *vadmán* `דובר`; *admasádvan* `יושב־סעודה`; *ájman* `מסלול`; *ūrjasani* `זוכה־השובע`; *nítikti* `בחדות`; *vāraṇá* `מתנגד`; *rā́ṣṭrī* `בעל־ממלכה`;
+  *ādíś* `זמם (?)`; *hrút* `עיקול (?)`; *arkaśoká* `התלקחות־הזמר`; *ádroghavāc* `שאין שקר בדיבורו`; *tápasvant* `רב־להט`; *rayivánt* `בעל־עושר`; *vr̥ścádvana* `כורת־יערות`; *kr̥ṣṇáyāma* `ששחורה נסיעתו`;
+  √*bharv* `זלל`; *tuvimrakṣá* `עצום־הכתישה`; *śuciṣmant* `רב־הצחות`; √*vap* 1 `גילח`; *goṣuyúdh* `נלחם־על־פרות`; *kṣātí* `יקידה`; *citrakṣatra* `מבהיק־השלטון`; *āhāvá* `שוקת`; *visrúh* `נצר (?)`; *antarvā́vat* `פנימה (?)`.
+- **Recorded splits:** √*dhā* middle `קיבל` "receive" (6.1.4c, 9d, 6.8.3d; as 4.7.9c); *téjas* `זוהר` also where it is an edge (6.3.5b, 6.8.5d; as 3.2.10b); √*i* 2 `הניע` / with *ví* `הרחיק` (4.10.7c).
+  **Recorded collisions:** √*nad* and √*stan* `הרעים` / `רעם`; *rukṣá* / √*ruc* `נוצץ`; *cakṣáṇi* / *vicakṣaṇá* `סוקר`; *ájman* / *vartaní* `מסלול`.
+- Review (reviewer 1; 26 `>` lines): *mitrámahas* `גדול־הָרֵעוּת`, always vocalized (bare: "the evils"); the other changes in the table of `25-ריגוודה-ספר-ו/project.md`.

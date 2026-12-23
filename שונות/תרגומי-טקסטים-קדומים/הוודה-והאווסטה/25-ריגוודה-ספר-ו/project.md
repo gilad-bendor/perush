@@ -49,6 +49,12 @@ The whole of Book 6 (the *maṇḍala* of the Bharadvājas): **75 hymns, 765 sta
 Book 5's reviewers: a name in the nominative between two commas is heard as an address (`…, אִינְדְּרָה, …`: set it beside its verb); an imperative or jussive that reads as a past or as another word needs niqqud
 (`הָבֵא`, `יֵדַע`, `יֵשֵׁב`); a request told as a fact in an intro; a second Hebrew for a lemma, or one Hebrew for two; a word added without `( )`; a dative "for me" made a possessive.
 
+Part 1 (reviewer 1): an epithet between two commas heard as an address, and a vocative heard as a verb; bare words that read as another word (`הרעות`, `בכבדו`, `מונעות`); a verb's object
+marker that differs from the older books (√*tr̥̄* `עבר את`).
+
+### For the consistency pass (the coordinator's list)
+- `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
+
 <!-- The translators insert their sections here, above "## Parallels index". -->
 
 ## RV6.1–6.8 (part 1: Agni – the first minder of the thought 6.1, the refrain of the crossing 6.2, the axe and the smelter 6.3, the family refrain 6.4, the forest fire 6.6; Vaiśvānara 6.7–6.8; translator 1, Round 12 run 1)
@@ -63,7 +69,7 @@ Zurich text and morphology (VedaWeb); Grassmann and MW per new word. The lines a
 ### Decisions
 | Where | Hebrew | Why / rejected |
 |---|---|---|
-| **6.2.11 (= 6.14.6; e = 6.15.15e)** | see Proposals: **fixed strings** | three unaccented *tarema* = three main clauses, optative: `נעבור נא` three times; 11c √*vī* takes things and gods alike (Jamison), against the double accusative of Geldner and Renou |
+| **6.2.11 (= 6.14.6; e = 6.15.15e)** | see Proposals: **fixed strings** | three unaccented *tarema* = three main clauses, optative: `נעבור נא` three times, with `את` (7.59.2b, 7.32.15d, 7.65.3d; reviewer 1); 11c √*vī* takes things and gods alike (Jamison), against the double accusative of Geldner and Renou |
 | **6.4.8d, the family refrain** | `נתבסם נא, בני־מאה־חורפים, רבי־גיבורים.` | **the §5.13 draft revised only in its hyphens**: *śatáhimāḥ* is a bahuvrīhi, nom. pl. masc., as 2.1.11c *śatáhimā* `בת־מאה־חורפים`; not the accusative of time *śatáṃ hímāḥ* `מאה חורפים` (2.33.2b, 5.54.15d) |
 | 6.1.12d (= 6.74.2d) | `לנו תהילות־טוב טובות יהיו.` | *sauśravasá* (*su-* + *śrávas*) beside *bhadrá*: "good" twice in the source; 3rd-person imperative, no `נא` |
 | 6.1.1a *manótar* | `נותן־הדעת הראשון` | as 2.9.4d; not "inventor" |
@@ -72,7 +78,7 @@ Zurich text and morphology (VedaWeb); Grassmann and MW per new word. The lines a
 | 6.1.4b *āpan* | past `השיגו` | Geldner, Renou, Grassmann; Zurich and Jamison: perfect subjunctive |
 | 6.2.3d *juhvé* | `נָסַךְ` (√*hu*, with Zurich, Geldner, Renou) | Jamison and Sāyaṇa: √*hvā* "has called" – strong; in the note |
 | 6.2.7c *jū́rya* | `זקן` | √*jr̥̄*; Jamison's √*jvar* "to be enflamed" in the note |
-| 6.2.9cd *dhā́mā*, *śíkvasaḥ* | `תחומיך … כורתים, (אתה) המסוגל` | gen. with *te* (Geldner, Renou); Zurich and Jamison: nom. pl. |
+| 6.2.9cd *dhā́mā*, *śíkvasaḥ* | `תחומיך … כורתים, (תחומיך) של המסוגל` | gen. with *te* (Geldner, Renou); Zurich and Jamison: nom. pl. |
 | 6.3.1d *tyájasā … áṃhaḥ* | `מן המצוקה (הבאה) בעזיבה` | *áṃhaḥ* is an accusative where an ablative is expected; Geldner's "-sünde" is not in the word |
 | 6.3.3c | `*כמו כוחותיו של חמוש (?)*` | opaque; *héṣasvataḥ* read as genitive (Lüders, Jamison) |
 | 6.3.6a *práti vasta usrā́ḥ* | `לובש את הוורודות` | the transmitted accent (finite verb; Renou, Zurich); the emended formula *vásta usrā́ḥ* "at daybreak" in the note |
@@ -97,7 +103,7 @@ Zurich text and morphology (VedaWeb); Grassmann and MW per new word. The lines a
 
 ### The text on its own terms
 - The fire is the first to *mind* the poem, before the poet (6.1.1); it is father and mother without a "like" (6.1.5); men too get "names fit for the sacrifice" from it (6.1.4).
-- Distress is a narrow place; one crosses enemies "like a narrow place" (6.2.4), and the hymn ends by crossing three times (6.2.11).
+- Distress is a narrow place; one crosses enemies "like the narrow place" (6.2.4), and the hymn ends by crossing three times (6.2.11).
 - The rescuer is himself "to be rescued, like a son" (6.2.7, against 6.1.5c). A house, not a man, lives a hundred years (6.2.5).
 - 6.3 looks at a fire for six stanzas: a bitted horse, an axe's tongue, a smelter, an archer, a bird, a hoarse singer. By day terrible, by night a lodging.
 - One root in four words: `הַלְהֵט, הלוהט ביותר, בלהט, רב־להט` (6.5.4d); 6.4.8 asks for paths "without a wolf".
@@ -113,12 +119,12 @@ light and darkness, Gen 1:4 (divergence: here the light does something *to* the 
 
 ### Proposals for the shared renderings
 - **Formulas (fixed; §8, F31 on):** `madema satahimah suvirah` → `נתבסם נא בני־מאה־חורפים רבי־גיבורים` (6.4.8d, 10.7b, 12.6d, 13.6d, 17.15b, 24.10d);
-  6.2.11 = 6.14.6: `acha no mitramaho deva devan` → `אל האלים למעננו גדול־הרעות אל` (written `אֶל הָאֵלִים, למעננו, גדול־הרעות, אֵל,`); `agne vocah sumatim rodasyoh` → `אגני אמור את הרצון הטוב של שתי המחצות`;
-  `vihi svastim suksitim divo nrn` → `רדוף אחר שלום אחר דירה טובה אחר גברי השמים`; `dviso amhamsi durita tarema` → `על השונאים על המצוקות על המכשולים נעבור נא`;
-  `ta tarema tavavasa tarema` → `עליהם נעבור נא בעזרתך נעבור נא` (also 6.15.15e).
+  6.2.11 = 6.14.6: `acha no mitramaho deva devan` → `אל האלים למעננו גדול־הרעות אל` (written `אֶל הָאֵלִים, למעננו, גדול־הָרֵעוּת, אֵל,`); `agne vocah sumatim rodasyoh` → `אגני אמור את הרצון הטוב של שתי המחצות`;
+  `vihi svastim suksitim divo nrn` → `רדוף אחר שלום אחר דירה טובה אחר גברי השמים`; `dviso amhamsi durita tarema` → `את השונאים את המצוקות את המכשולים נעבור נא` (reviewer 1);
+  `ta tarema tavavasa tarema` → `אותם נעבור נא בעזרתך נעבור נא` (also 6.15.15e).
 - **§5.13, revised row:** the refrain's `בני מאה חורפים` → `בני־מאה־חורפים`.
 - **First copies:** 6.1.12d → 6.74.2d. **Near-copies:** 6.1.11a / 6.4.6b `פרשת את שתי המחצות לרווחה בנהרה`; *sūno sahasaḥ* `בן העוז`.
-- **New words:** *cétya* `ראוי־להבחנה`; *saparyéṇya* `ראוי־לשירות`; *jñubā́dh* `דוחק־ברכיים`; *prétīṣaṇi* `חותר־קדימה`; *āréagha* `שהרע רחוק ממנו`; *vasútā* `טוּב`; *sauśravasá* `תהילת־טוב`;
+- **New words:** *cétya* `ראוי־להבחנה` (a predicate, no article); *saparyéṇya* `ראוי־לשירות`; *jñubā́dh* `דוחק־ברכיים`; *prétīṣaṇi* `חותר־קדימה`; *āréagha* `שהרע רחוק ממנו`; *vasútā* `טוּב`; *sauśravasá* `תהילת־טוב`;
   *kṣaítavant* `של בעלי־יישובים`; *rajastúr* `עובר־המרחב`; *níśiti* `השחזה`; *vayā́vant* `עתיר־ענפים`; *śatā́yus* `בן מאה שנות־חיים`; *dyút* `הברקה`; *jū́rya* `זקן`; *trayayā́yya* `ראוי־לחילוץ`;
   *dróṇa* `עריבת־עץ`; *kŕ̥tvya* `רב־מעש`; √*r̥dh* `הגשים`, *samŕ̥dh* `הגשמה`, *r̥dhádvāra* `מגשים־המבחר`; *ájuṣṭi* `אי־התענגות`; *prádr̥pti* `יוהרה`; *dr̥śatí* `מראית`; *héṣasvant* `חמוש (?)`;
   *vanejā́* `נולד־ביער`; *yamasāná* `מתרסן`; *vi* √*jeh* `שרבב`; *draví*, √*dru* caus. `מתיך`; *dhā́rā* 2 `להב`; *dhrájas*, *dhrajati* `סחיפה`; *druṣádvan* `יושב־בעץ`; *raghupátmajaṃhas* `קל־כנפיים־במעוף`;
@@ -130,5 +136,43 @@ light and darkness, Gen 1:4 (divergence: here the light does something *to* the 
 
 ### Lessons for the guidelines
 - A "si-imperative" and a jussive injunctive read as a past in unvocalized Hebrew (`זבח`, `שמע`, `עשה`, `לחץ`): vocalize them while drafting.
+
+### Review (reviewer 1)
+**Blind order kept for all eight hymns:** the 273 readings were written from the Zurich text and `gra` alone before any annotated, translation, intro or project file, `data`, `tr` or Jamison was opened.
+**Lines changed: 26 of 273** (each counted once, under its main reading): fidelity 4, consistency 7, Hebrew 15. Reading 0 itself changed no file.
+
+| Reading | Label | Before | After | Why |
+|---|---|---|---|---|
+| 1 | 6.1.5c | `(אתה) החש, הראוי־להבחנה, היית` | `(אתה) החש, ראוי־להבחנה היית` | *cétyaḥ* is a predicate nominative; only *taraṇe* is a vocative |
+| 1 | 6.2.9d | `(אתה) המסוגל` | `(תחומיך) של המסוגל` | read as a genitive with *te*, but written as an address |
+| 1 | 6.3.1a | `אַגְנִי, הוא ישכון` | `אַגְנִי, ההוא ישכון` | *sá … yám* is the mortal; `הוא` was heard as Agni |
+| 1 | 6.6.7b | `מעמיד־המרץ` | `את מעמיד־המרץ` | an accusative (of the wealth), heard as an address |
+| 2 | 6.1.8a | `את משורר השבטים לאין ספור, אדון־השבט` | `של השבטים לאין ספור, אל המשורר, אדון־השבט` | the phrase of 3.2.10a, 5.4.3a |
+| 2 | 6.2.1d | `כמו שגשוג מביא לשגשוג` | `כמו את השגשוג, משגשג` | √*puṣ* transitive as 3.45.3b, 5.6.6b, 5.26.6b, 7.32.16b; the old line read "as prosperity leads to prosperity" |
+| 2 | 6.2.5c | `הוא מביא לשגשוג` | `הוא משגשג` | the same |
+| 2 | 6.2.4d | `על השונאים, כמו על מצוקה` | `את השונאים, כמו את המצוקה` | √*tr̥̄* + *dvíṣ* as 7.59.2b |
+| 2 | 6.2.11d | `על … על … על … נעבור נא` | `את … את … את … נעבור נא` | √*tr̥̄* + *duritá* as 7.32.15d, 7.65.3d; `עבר על` is also "transgress" |
+| 2 | 6.2.11e | `עליהם נעבור נא` | `אותם נעבור נא` | the same |
+| 2 | 6.4.4c | `אתה ההוא לנו` | `אתה לנו` | *sá tvám* = `אתה` (3.16.3a, 3.19.5c, 5.33.2a) |
+| 3 | 6.1.8b, 8c, 8d | `את …` | `אל …` | the chain hangs on 7b `מתחננים אל`; `את` dangled |
+| 3 | 6.1.9c | `יודע את הנסך מסביב` | `יודע מסביב את הנסך` | the adverb belongs to the verb |
+| 3 | 6.2.6d | `ביופי, מטהר, נוצץ` | `ביופי, (אתה) המטהר, נוצץ` | the vocative was heard as a verb |
+| 3 | 6.2.11a, 6.3.6b | `גדול־הרעות` | `גדול־הָרֵעוּת` | bare, it reads "great of evils" |
+| 3 | 6.5.4b | `מי שקרוב, גדול־הרעות, יחמוס` | `מי שקרוב יחמוס, גדול־הָרֵעוּת` | the same, and the address was heard as the attacker's epithet |
+| 3 | 6.3.2c | `כך אף לא אותו אי־ההתענגות` | `כך אותו – אף לא אי־ההתענגות` | heard "not even him" |
+| 3 | 6.3.3d | `היכן שהוא עליז` | `היכן־שהוא – עליז` | "somewhere", heard "wherever he is merry" |
+| 3 | 6.3.4a | `אף חד ההילוך` | `אף ההילוך חד` | heard `אף אחד` |
+| 3 | 6.3.7a | `בכבדו` | `בְּכַבְּדוֹ` | "in his liver" |
+| 3 | 6.5.1a | `קורא לכם לבן העוז` | `קורא, למענכם, לבן העוז` | *vaḥ* "for you", heard "I call you" |
+| 3 | 6.6.3a | `מונעות־הרוח` | `מוּנָעות־הרוח` | "preventing" |
+| 3 | 6.8.1b | `את המועצות, של …` | `את המועצות של …` | the comma left the genitive dangling |
+
+Notes and intros: 6.3.1a "a man who fears the gods" (a biblical idiom) → the mortal of 1b, 1d; the footnote of 6.4.8d lost the soma and the sons that the line does not name; the intro of 6.4 counted the refrain once too often; the title and intro of 6.2 follow 11d; the intro of 6.8 `גוננה`.
+**The two strings:** 6.4.8d **confirmed** as it stands. 6.2.11 (= 6.14.6): a (now with `הָרֵעוּת`), b and c confirmed, **d and e corrected** – copy the forms in the Proposals above (e also at 6.15.15e).
+**The cases to weigh:** 6.1.12d (= 6.74.2d) confirmed. 6.2.3d √*hu* `נָסַךְ` confirmed: the middle *juhuté* "pours" stands in the same cycle (6.10.6b), and 2.9.3d pours into the fire *sámiddhe*; √*hvā* stays in the note. 6.3.3c, 6.4.5cd, 6.8.3 confirmed, with their question marks.
+The five forms read otherwise than Zurich (6.1.2c, 6.2.9c, 6.2.11a, 6.3.3c, 6.8.4a) are right or defensible; so is the past *āpan* 6.1.4b.
+**Commonest slips, for the next translator:** (1) an epithet between commas is heard as an address, and a vocative as a predicate: the article, `את` or `(אתה)` must show the case; (2) bare plene words that read as another word (`הרעות`, `בכבדו`, `מונעות`); (3) the object marker of a verb split against the older books although the lemma itself agrees – look at the nearest line with the same verb *and* object; (4) an accusative chain far from its verb needs that verb's own preposition.
+**For the coordinator:** `גדול־הרעות` is still bare in 2.1.5b, 4.4.15d, 7.5.6b (4.4.15d stands in a list of evils); transitive √*puṣ* is `הביא לשגשוג` in 3.55.19b against `שגשג` in four lines; `מונעי־הרוח` is bare in 4.33.1c.
+Checks after the changes: `build`, `verify RV6.1-8 --strict` no problems, `check_bible_quotes.py` 0; every rank-3 quotation of the notes matched by script against `tr`, Jamison's file or `gra`.
 
 ## Parallels index
