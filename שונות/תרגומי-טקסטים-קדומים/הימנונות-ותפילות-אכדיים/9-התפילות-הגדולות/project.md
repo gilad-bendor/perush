@@ -24,13 +24,13 @@ GPN: eBL `L/3/5` (ed. G. Rozzi, tr. B. R. Foster); GPI: eBL `L/3/9` (ed. and tr.
 | GPN 29 | *[bēlu? ... edē]dka rību* | [האדון?, …] – הסתערותך – רעידת הארץ; | תהלים יח:ח | [equivalent] | the earth shakes at the god's anger |
 | GPN 30 | *[... ša qin]na tamhu* | […, אשר] את הקן אוחז. | – | [cognate] | the word: *qinnu* ~ קן, nest and household |
 | GPN 37 | *[bēlu?] rēštû nūh ana surri* | [האדון?] הראשון, נוּחַ מיד; | – | [cognate] | the word: *nâḫu* ~ נוח, of a god's anger |
-| GPN 38 | *[bū]nūka? lipšahā riši tīrānī* | תווי פניך? יירגעו, קנה שיבת־רחמים. | מיכה ז:יט | [cognate] | *târu* ~ שוב: mercy as a turning back |
+| GPN 38 | *[bū]nūka? lipšahā riši tīrānī* | תווי פניך? יירגעו, קְנֵה שיבת־רחמים. | מיכה ז:יט | [cognate] | *târu* ~ שוב: mercy as a turning back |
 | GPN 42 | *rapša uznī āšiš () šukāmi* | רחב האוזן, מלקט אומנות הכתיבה. | מלכים א ה:ט | [equivalent] | of Solomon the heart is wide, here the ear |
 | GPN 49 | *ina gipiš () edê nadī-ma agû elīš itta[kkip]* | בשצף הנחשול הוא מושלך, והגל עליו מנגח; | יונה ב:ד | [equivalent] | the man thrown into the deep, the waves over him |
 | GPN 50 | *kibru rūqšu nesîš nābal[u]* | החוף רחוק ממנו, מרוחקת ממנו היבשה. | תהלים סט:ג | [equivalent] | no foothold, the shore far off; *rūqu* ~ רחוק |
 | GPN 52 | *ittatīl ina nāriṭṭi kali ina rušumti* | נשכב הוא ב(קרקע) *הרוטטת*, כלוא ברפש. | תהלים סט:טו | [equivalent] | held in the mire; a shared motif |
 | GPN 53 | *ahuz qāssu lā immês aradk[a]* | אחוז את ידו, שלא יימעך עבדך; | תהלים עג:כג | [cognate] | *aḫāzu* ~ אחז: the god takes the man's hand |
-| GPN 54 | *šutbi šērtuš šūlīš ina nariṭṭ[i]* | הקם (מעליו) את אשמתו, העלהו מן (הקרקע) *הרוטטת*. | תהלים מ:ג | [equivalent] | the same movement, up out of the mire |
+| GPN 54 | *šutbi šērtuš šūlīš ina nariṭṭ[i]* | הָקֵם (מעליו) את אשמתו, העלהו מן (הקרקע) *הרוטטת*. | תהלים מ:ג | [equivalent] | the same movement, up out of the mire |
 | GPN 57 | *[k]īma lê ša ina naplāqi palqu irammum ši[gmiš]* | כמו פר אשר בסכין־הטֶּבַח נטבח, נוהם הוא בשאגה; | ישעיהו נג:ז | [divergence] | the slaughtered animal as a figure of the sufferer: there silent, here roaring |
 | GPN 58 | *[in]a pī () lēʾî dabri nadī-ma uganna[n? ...]* | בפי רב־יכולת, תוקפן, הוא מושלך, ו*סוגר עליו*? […]. | תהלים סט:טז | [equivalent] | the mouth that closes over the drowning man |
 | GPN 78 | *kī taltalti luttaggiš ina k[amâti]* | כאבקת התמר אנדוד בחוץ. | תהלים א:ד | [equivalent] | chaff in the wind is the wicked, there; pollen in the wind is the sufferer, here |
@@ -58,14 +58,14 @@ GPN: eBL `L/3/5` (ed. G. Rozzi, tr. B. R. Foster); GPI: eBL `L/3/9` (ed. and tr.
 | GPN 155 | *maṣi bēlī ... [...]* | די, אדוני, … […]! | שמואל ב כד:טז | [equivalent] | "enough!" said to a god, and by God |
 | GPN 157 | *tušāma zāmânû [...]* | כאילו יריב […], | איוב יט:יא | [equivalent] | the god treats the man as an enemy |
 | GPN 173 | *puṭur qunnabrašu hipi illu[rtaš?]* | פטור את שלשלאותיו, שבור את אזיקו?; | תהלים קמו:ז | [equivalent] | the god frees the bound; *paṭāru* ~ פטר |
-| GPN 174 | *ana danān () iriyāti bašim dūr[u]* | לעוז הקור – מתוכנת חומה; | ישעיהו כה:ד | [equivalent] | a wall against storm and a shade against heat, in one breath |
+| GPN 174 | *ana danān () iriyāti bašim dūr[u]* | לעוז הקור – מְתֻכֶּנֶת חומה; | ישעיהו כה:ד | [equivalent] | a wall against storm and a shade against heat, in one breath |
 | GPN 176 | *šēru () rēṣūtīya šuršurrū () hinzūri* | בוקר עזרתי, *רימון*, תפוח, | תהלים ל:ו | [equivalent] | help comes with the morning |
 | GPN 177 | *meṣheru šīd[ītu?] mārtu mār[u?]* | צעיר, צעירה?, בת, בן?. | – | [cognate] | the word: *ṣeḫēru* ~ צעיר |
 | GPN 178 | *ahrâtaš pisnuqiš lallāriš udašš[ap]* | לאחרית הימים את האומלל כדבש ימתיק. | שמות טו:כה | [equivalent] | the bitter made sweet by the god |
 | GPN 178 | *ahrâtaš pisnuqiš lallāriš udašš[ap]* | לאחרית הימים את האומלל כדבש ימתיק. | שמות טו:כג | [equivalent] | bitter water, before it is sweetened |
 | GPN 179 | *alamittu uhenša daddariš mā[r]* | דֶּקֶל־הַבָּר – תמריו הבוסר מרים כלענה; | שמות טו:כג | [cognate] | *marru* ~ מר |
-| GPN 180 | *arka tadmīqša damiq perʾu nu[haš?]* | אחר כך תמרי־הַנּוֹי שלו נאים, החוטר *שופע*. | איוב יד:ז | [equivalent] | hope for what grows; *perʾu* ~ פרח |
-| GPN 182 | *ikūš ina rabêšū-ma bilta u[tār?]* | *מתאחרת* היא בגדלה, ומשא (תבואה) [תשיב?]. | קהלת ג:ב | [equivalent] | each stage has its time |
+| GPN 180 | *arka tadmīqša damiq perʾu nu[haš?]* | אחר כך תמרי־הַנּוֹי שלו נאים, החוטר שופע?. | איוב יד:ז | [equivalent] | hope for what grows; *perʾu* ~ פרח |
+| GPN 182 | *ikūš ina rabêšū-ma bilta u[tār?]* | *מתאחרת* היא בְּגָדְלָהּ, ומשא (תבואה) [תשיב?]. | קהלת ג:ב | [equivalent] | each stage has its time |
 | GPN 183 | *mūṣu ša libbi () urullātīšu ikkib () ilī kalāma ana nišī ... [...]* | ההפרשה שבתוך ערלתו – תועבת כל האלים, לאנשים … […]. | ויקרא טו:ב | [equivalent] | the same discharge: unclean there, an abomination to the gods here |
 | GPN 184 | *ašar eklet namrat šēzuzu tayy[ār]* | במקום החשכה – בהיר; הזועם – שב (מכעסו). | עמוס ה:ח | [equivalent] | darkness turned to morning |
 | GPN 185 | *māru ašru sanqu ahammu zārûšu ikar[rab]* | בן עניו, מרוסן – במיוחד מולידו מברך (אותו); | משלי י:א | [equivalent] | the good son and his father |
@@ -107,7 +107,7 @@ GPN: eBL `L/3/5` (ed. G. Rozzi, tr. B. R. Foster); GPI: eBL `L/3/9` (ed. and tr.
 | GPI 164 | *isīq ikri ittatbakā idā[šu]* | צרה, קצרה (נשימתו), נשפכו זרועותיו. | תהלים כב:טו | [equivalent] | the body poured out like water |
 | GPI 171 | *kibsuš dunninī išdūš k[innī]* | את שבילו חזקי, את יסודו כונני! | תהלים מ:ג | [cognate] | *kânu* ~ כון, of the feet and the path |
 | GPI 172 | *sīq enšu liptaṭṭirā mi[nātīšu?]* | צר לחלש; ייפטרו מידותיו?! | תהלים ד:ב | [equivalent] | the narrow place and the release; *paṭāru* ~ פטר |
-| GPI 173 | *pāiš karāši pidīšu ai [innadi?]* | לפי האסון – חוסי עליו – אל [יושלך?]! | תהלים סט:טז | [equivalent] | the pit's mouth |
+| GPI 173 | *pāiš karāši pidīšu ai [innadi?]* | בפי האסון – חוסי עליו – אַל [יושלך?]! | תהלים סט:טז | [equivalent] | the pit's mouth |
 | GPI 177 | *ai uzabbil napištašu ir[tuššu?]* | אל תִּשְׁתַּהֶה נפשו בחזהו?! | – | [cognate] | the word: *napištu* ~ נפש |
 | GPI 178 | *ai ibāʾ ša lā kâti u[ruhšu]* | אל יצעד בלעדייך בדרכו! | שמות לג:טו | [equivalent] | not to go without the deity |
 | GPI 179 | *iparrasma arkatuš ina[mmir? ittīšu?]* | יחתוך הוא את אחורי (דברו), יאיר? [הָאוֹת שלו?]. | – | [cognate] | the word: *ittu* ~ אות |
@@ -142,7 +142,7 @@ GPN: eBL `L/3/5` (ed. G. Rozzi, tr. B. R. Foster); GPI: eBL `L/3/9` (ed. and tr.
 - **The beast roars** (GPN 57): the slaughtered bull is a figure of the sufferer as in Isa 53:7, with the opposite point; there he is silent.
 - **What is a sin in a man is mercy in a god** (GPN 92, 97; GPI 79, 168): *egû*, *mekû*, *mêšu*, "neglect, disregard". The man confesses it, and asks the god to do it with his guilt.
 - **The wisdom of the unripe** (GPN 174–186): wall and cold, breeze and heat, bitter early dates and fine late ones, blighted barley and its yield. *lallāriš* "like honey" is also heard "like a mourner" (Ludlul II 42): the ear waits for weeping and gets honey.
-- **The son and the servant** (GPN 185–187): the modest son is *sanqu*, "disciplined"; the next line says of the god *tasanniq*, "you discipline your servant". He asks not for an end of it but for "an opening to breathe" (Lam 3:56 `לְרַוְחָתִי`). The curse on the immodest son lasts "until he changes"; Deut 21:18–21 has no such end.
+- **The son and the servant** (GPN 185–187): the modest son is *sanqu*, "disciplined"; the next line says of the god *tasanniq*, "you discipline your servant". There he asks not for an end of it but for "an opening to breathe" (Lam 3:56 `לְרַוְחָתִי`); the lifting of the punishment comes in 191. The curse on the immodest son lasts "until he changes"; Deut 21:18–21 has no such end.
 - **Treading on sins is pardon** (GPI 81): *kabāsu*, the cognate of `יִכְבֹּשׁ עֲוֹנֹתֵינוּ` (Mic 7:19), with the same object.
 - **Mourned while alive** (GPI 155–158, 167): his kin gather the mourners, he scratches himself like one of them, and he has "forgotten himself", as the goddess forgot him (91).
 - **A private prayer turns into a call to all** (GPI 226–245), and ends with the one word only the goddess can say, *aḫulap*.
@@ -168,3 +168,30 @@ GPN: eBL `L/3/5` (ed. G. Rozzi, tr. B. R. Foster); GPI: eBL `L/3/9` (ed. and tr.
 **The field and the son:** *alamittu* `דֶּקֶל־בר`; *uḫinnu* `תמר בוסר`; *tadmīqu* `תמרי־נוי`; *ligimû* `אֵב`; *kišubbû* `קרקע־בור`; *zakû* `זך`; *isqūqu* transcribed; *isqu* `חלק`; *ašru* `עניו`, *sanqu* `מרוסן`, *sanāqu* `ריסן`; *zārû* `מוליד`; *nappašu* `פֶּתַח לְהִנָּפֵשׁ`.
 **Prayer:** *atnu* `תפילה`; *utnēnu* `התפללות` (Ludlul); *damāṣu* `השתטחות`; *balāṣu* `נעיצת־מבט`; *tespītu* `תחינה`; *zību* `מנחה`; *ensû* `השואל`; *qadmu* `הקדום` (Theodicy).
 **Open:** GPN 33, 35 *ḫuḫum*; 41 *ešeštu*; 77 *nakmu*; 79 *amû*; 92 *tīgi*; 115 *ušabraršu*; 123; 128 *bitrê*; 181 *immarḫa*; 183, its lost end; 219 *iṣratu*. GPI 79 *šipāru*; 80 *mêki*; 90 *rubbu*; 112 *gabrû*; 114; 156 *ḫašāšu*; 176 *neʾellû*; 180 *turturru*; 183 *daʾāmu*; 213; 241; 245 *rēšiš killā*.
+
+## Review 3 (2026-12-23, independent reviewer; all 286 lines)
+**Pass 0, blind:** GPN (153) and GPI (133) whole, one short line each, written from the Akkadian, the lemmas and Rozzi's transliteration, and saved before any Hebrew, note, `project.md`, English or commentary was opened. `renderings.md` §7 had been read first, as the brief asks. Rozzi's commentary was read after the first comparison.
+**`>` lines changed: 34 of 286** – pass 1 (fidelity) 14, pass 2 (consistency) 2, pass 3 (the Hebrew) 18. The index rows follow the new lines. `translation.rtl.md` is not rebuilt: until `build GP`, `verify GP` reports the mismatch.
+
+**Notable changes**
+- GPI 13, 14, 101: `את` "you" → `אַתְּ`; 13 read "giving the people of Ea".
+- GPN 175: `לכל הארץ, (בימי) החום, מבהירה` → `לכל הארץ את ימי החום מבהירה`: the heat is the object (Rozzi on GPI 110: "brighten the summer heat").
+- GPI 75: `אוזניי – סתימה מקיפה (אותן)` → `אוזניי בסתימה מוקפות`: the stative is of the ears.
+- GPI 82, 90: a "my" and a "her" that the Akkadian lacks removed (*mekīti*, *rubbu*).
+- GPI 88: `הנוצרת אותו [הפקידיהו?]` → `הנוצרת – אותו [הפקידי]`: *šâšu* stands after the caesura, as the object of "entrust".
+- GPI 112: `מחכה` → `חיכה` (preterite). GPI 114: `חטאו? יימחה?` → `את החטא? ימחה?` (accusative and G, with eBL).
+- GPI 212: `עם עצמי` → `אני עצמי`: there is no "with".
+- GPN 191 `[יקנה]`, GPI 175 `[יאכל?]`, GPI 185 `[אמרתי?]`: only the prefix is preserved. GPI 76, 88, GPN 180: `?` as eBL has it.
+- GPN 114: `כבדה מעליו` → `כָּבְדָה ממעל לו` ("from upon him" is the opposite). GPI 173: `לפי האסון` → `בפי האסון` ("according to"), as MD 153.
+- GPN 89: `העריץ` → `הֶעֱרִיץ` (it read "the tyrant"). GPN 38, 40, 205, 207: `קנה` → `קְנֵה`, as project 7. GPN 54, 56: `הָקֵם`.
+- GPN 174 `מְתֻכֶּנֶת` ("programmed"), 188, 190 `לֶחְיְךָ`, 105 `אֵל רע`, 182 `בְּגָדְלָהּ`, 210 `דְּבִירוֹ`, GPI 174 `יְכַלֶּה`: pointed.
+- GPN 18, 20: *kamāru* `עורם` → `צובר`, as 34, 36 and the other corpora.
+- Notes: GPN 187 (and the intro, the key finding) said he does not ask for the end of the punishment; line 191 asks for it. GPN 17, 151, 157, 188, 191, GPI 162 cut to what the line carries; the head of GPI: almost half of the 247 lines are lost, not a third; GPI 20 AGA iv3, not iv5; the quotations at GPI 19, 177 made exact.
+
+**Open points**
+- *padû* and *nakruṭu* are both `חס`, side by side at GPI 236–237: both are fixed elsewhere, left.
+- GPN 205, 207 *nakruṭa*: an imperative `חוס` here, a noun after "acquire" for Rozzi. GPN 92 *tīgi*, 115, 123, 128, 164, GPI 80, 121, 180 stay as marked.
+- GPI 156, GPN 185: the subject follows Rozzi against the case endings; the other view is in the notes.
+
+**For the coordinator, elsewhere**
+- `קנה` "acquire!": MD 150, 206. `הקם`: MD 154. `לחייך` "your cheek": SI3 6, NM 18. `אל ואנושות`: SI13 x+11. `את לוקחת`: ISL ii26.

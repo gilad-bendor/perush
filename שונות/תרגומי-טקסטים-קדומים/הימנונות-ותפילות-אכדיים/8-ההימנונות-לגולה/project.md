@@ -119,7 +119,7 @@ BG: Bullussa-rabi's hymn, eBL `L/3/7` (ed. Zs. J. Földi, tr. B. R. Foster), who
 | BG 190 | *[an]a epēš pîšu qūlā ana nīš qātīšu izizzā* | למעשה פיו האזינו, לנשיאת ידו עמדו! | תהלים קמא:ב | [equivalent] | the lifting of the hand is the prayer |
 | BG 192 | *tišbā(šum)-ma šutēšerā dīnšu* | שְׁבוּ לו וְיַשְּׁרוּ את דינו! | – | [cognate] | the words: *dīnu* ~ דין, *ešēru* ~ ישר |
 | BG 193 | *[da]lhūssu tuqqinā nummerā eṭûssu* | את דליחותו תַּקְּנוּ, האירו את עלטתו! | תהלים יח:כט | [equivalent] | the god who lights up a man's darkness |
-| BG 194 | *lišhuṭ karra linnediq ṣubātiš* | יפשוט את בגד האבל, יעטה לבוש! | תהלים ל:יב | [equivalent] | the mourning garment taken off, another put on |
+| BG 194 | *lišhuṭ karra linnediq ṣubātiš* | יפשוט את מעטה האבל, יעטה לבוש! | תהלים ל:יב | [equivalent] | the mourning garment taken off, another put on |
 | BG 195 | *lizqup ša iqdudu kišāssu* | יזקוף את צווארו אשר קָד; | תהלים קמו:ח | [cognate] | *zaqāpu* ~ זקף: the bowed made upright; *qadādu* ~ קדד |
 | BG 196 | *ina amāt ilūtīkunu rabûti ša lā uttakkaru balāssu līrik* | בדבר אֵלוּתכם הגדולה, אשר לא יומר, יֶאֶרְכוּ חייו! | דברים ה:טו | [cognate] | *arāku* ~ ארך, of a man's days |
 | BG 198 | *ana gašri šūpî hāmiri narāmīki abbūssu ṣabtī* | אל הכביר, רב־היפעה, אִישֵׁךְ אהובך – אחזי באבהותו! | – | [cognate] | the word: *abbūtu* ~ אב: the wife speaks for the man before her husband |
@@ -132,7 +132,7 @@ BG: Bullussa-rabi's hymn, eBL `L/3/7` (ed. Zs. J. Földi, tr. B. R. Foster), who
 | SYG 26 | *namma naphar pirišti ilī mušēniqat an[šar]* | נַמָּה, כלל סוד האלים, המיניקה את אַנְשַׁר; | – | [cognate] | the word: *enēqu* Š ~ היניק |
 | SYG 29 | *ninsun bēlet mušpalī ša ina šamê manzāssa šalṭ[u]* | נִינְסוּן, גבירת הַשְּׁפֵלוֹת, אשר בשמים מעמדה שולט; | – | [cognate] | the word: *mušpalu* ~ שפלה |
 | SYG 34 | *memê bānīt parṣī memesigga šāpikat erṣeti šamāmī* | מֵמֶה, בונת הפולחנים; מֵמֶסִיגָּה, העורמת את הארץ והשמים; | ישעיהו לז:לג | [cognate] | *šapāku* ~ שפך, of heaping up earth: so the earth is made |
-| SYG A+17 | *ina qutrinni lipî šīr immeri uṣurāt iṣṣurī [ ... ]* | בקטורת, בשומן, בבשר הכבש, בצורות הציפורים […], | יחזקאל כא:כו | [equivalent] | a list of the ways of asking the gods, in the hand of the king of Babylon: there seen from outside, here from inside |
+| SYG A+17 | *ina qutrinni lipî šīr immeri uṣurāt iṣṣurī [ ... ]* | בקטורת, בחֵלֶב, בבשר הכבש, בצורות הציפורים […], | יחזקאל כא:כו | [equivalent] | a list of the ways of asking the gods, in the hand of the king of Babylon: there seen from outside, here from inside |
 | SYG A+19 | *ašar salīmēša ṭūdu u padānu šutē[šurū]* | מקום השלמתה – נתיב ושביל מיושרים. | תהלים כז:יא | [cognate] | *ešēru* ~ ישר, of a path |
 | SYG A+20 | *ušpatti uznīšina arkassina i[parras]* | פתחה את אוזניהם, את עניינם היא חוקרת; | ישעיהו נ:ה | [cognate] | *uzna petû* ~ פתח אוזן: the god opens a man's ear to understanding |
 | SYG A+21 | *inūšu libbiša īteliṣ? ... [ ... ]* | אז לבה עלץ? … […], | שמואל א ב:א | [cognate] | *libbu īteliṣ* ~ עלץ לבי |
@@ -153,7 +153,7 @@ BG: Bullussa-rabi's hymn, eBL `L/3/7` (ed. Zs. J. Földi, tr. B. R. Foster), who
 | SYG A+96 | *[mu]šparirrat šēt zāʾirī āšibat [ ... ]* | הפורשת רשת לשונאים, היושבת […]. | יחזקאל יב:יג | [equivalent] | the god's net spread over the enemy |
 | SYG A+104 | *bēltu nādinat zēri mušaqqât rēš[u]* | הגבירה הנותנת זרע, המגביהה ראש, | תהלים ג:ד | [equivalent] | the god who lifts the head; the words *zēru* ~ זרע, *rēšu* ~ ראש |
 | SYG A+113 | *ṭāb ṣillaša ina egissubidugga muṭibbat samsam ...* | טוב צִלָּהּ באֵגִיסוּבִּידוּגָּה, המיטיבה *סַמְסַם* …; | תהלים לו:ח | [cognate] | *ṣillu* ~ צל: the good shade of a god |
-| SYG A+117 | *ina egainunšaršar mālilat šizbi u himēti šumuh rēʾûti* | באֵגַאִינוּנְשַׁרְשַׁר – השבעה בחָלָב ובחמאה, שופע הרועות; | ישעיהו ז:כב | [cognate] | *ḫimētu* ~ חמאה: milk and butter as plenty |
+| SYG A+117 | *ina egainunšaršar mālilat šizbi u himēti šumuh rēʾûti* | באֵגַאִינוּנְשַׁרְשַׁר – הַשְּׂבֵעָה בחָלָב ובחמאה, שִׁפְעַת הָרוֹעוּת; | ישעיהו ז:כב | [cognate] | *ḫimētu* ~ חמאה: milk and butter as plenty |
 | SYG A+120 | *ṭāb ṣulūlša ina ezibatila qāʾišat napišti balāṭi* | טוב צִלָּהּ באֵזִיבַּטִילָה, המעניקה נפש חיים; | בראשית ב:ז | [cognate] | *napišti balāṭi* ~ נפש חיה, given by the god: there once, to the first man; here to whoever is healed |
 | SYG A+131 | *ninpanigingarra bēlet naphar ṣīt šamši āšibat ... [ ... ]* | נִינְפָּנִיגִינְגַרָּה, גבירת כלל מוצא הַשֶּׁמֶשׁ, היושבת … […]; | תהלים יט:ז | [cognate] | *ṣīt šamši* ~ מוצא, of the sun |
 | SYG A+136 | *ina dadmuš šar[rat] šamāmē šubat šuluhhī ... [ ... ]* | בדַּדְמוּשׁ – מלכת השמים, מושב טקסי־הטהרה … […]; | ירמיהו ז:יח | [equivalent] | *šarrat šamāmē* "queen of heaven", word for word: there the unnamed goddess of the women of Jerusalem |
@@ -164,7 +164,7 @@ BG: Bullussa-rabi's hymn, eBL `L/3/7` (ed. Zs. J. Földi, tr. B. R. Foster), who
 | SYG C+9 | *ina balīša ul ippetâ ... [ ... ]* | בלעדיה לא ייפתח … […] | בראשית מא:מד | [equivalent] | "without her nothing opens" |
 
 ### Key findings
-1. **SYG reads every name as a statement.** What the goddess does is already in her name, or in the name of her temple: "Zarpānītu, who as her name builds seed" (21), "in the House of Life she gives life" (A+87), "pleasant is her shade in the House whose shade is pleasant" (A+113; the meanings are eBL's).
+1. **SYG reads name after name as a statement.** What the goddess does is often already in her name, or in the name of her temple: "Zarpānītu, who as her name builds seed" (21), "in the House of Life she gives life" (A+87), "pleasant is her shade in the House whose shade is pleasant" (A+113; the meanings are eBL's).
 2. **Babylon, "entrance of the gods"** (SYG A+81): the same name-explaining as Gen 11:9, with the opposite result. [divergence] So also Zarpānītu beside Eve, "mother of all that lives" (Gen 3:20).
 3. **A god who says "I am a physician"** (BG 79, 183) beside `כִּי אֲנִי יְהוָה רֹפְאֶךָ` (Exod 15:26); the bandage and the softening (84–85) are the reverse of Isa 1:6.
 4. **"The going-out of my mouth is not changed"** (BG 61) = `וּמוֹצָא שְׂפָתַי לֹא אֲשַׁנֶּה` (Ps 89:35), the same root, in the god's first person.
@@ -175,7 +175,7 @@ BG: Bullussa-rabi's hymn, eBL `L/3/7` (ed. Zs. J. Földi, tr. B. R. Foster), who
 9. **Mercy and punishment in one list** (SYG A+32) as in Exod 34:6–7; guilt and illness are one knot, untied by one verb (A+25, A+29; Ps 103:3).
 
 ### Decisions
-- **The refrain** *anākū-ma*: `– אני!`, after the name and its epithet, in all ten copies. `אני היא` / `אני הוא` was rejected: it would import Isa 43:10. BG 102 has the word without closing the stanza (eBL's note: one scribe ruled a line there by mistake).
+- **The refrain** *anākū-ma*: `– אני!`, after the name or an epithet (BG 102, 182 have no name), in all ten copies. `אני היא` / `אני הוא` was rejected: it would import Isa 43:10. BG 102 has the word without closing the stanza (eBL's note: one scribe ruled a line there by mistake).
 - *šarrat-nippuri*, *šarrat-dēr*, *bēlet bābili* are plain Akkadian titles and are translated (`מלכת ניפור`); Ungal-Nibru is transcribed.
 - BG 18: Enlil chooses her (as the edition's restored *e[nl]il*, and 147); eBL's English has Ninurta. BG 167 *uktanna* 1st person. BG 5 *kakkabī* "my star" (eBL: "starry heaven"). BG 110 a stative-like epithet, `גיבור אהובי`, as 9.
 - *nabnītu* `הבנוי`, *binûtu* + a god or a temple `בנוית` (the root of *banû* `בנה`; `בניין` reads "a building"); of grain `יבול`.
@@ -191,3 +191,27 @@ BG: Bullussa-rabi's hymn, eBL `L/3/7` (ed. Zs. J. Földi, tr. B. R. Foster), who
 **The field and the measure:** *alāla* `הידד`; *šerʾu* `תלם`; *arbu* `שומם`; *epinnu* `מחרשה`; *ḫarbu* `מחרשת־הניר`; *karû* `כרי`; *ašlu* `חבל`; *ginindanakku* `מוט־מידה`; *qan ṭuppi* `קנה־לוח`; *nikkassu* `חשבון`; *arû* `כפולות`; *santakku* `יתד` (of writing); *kudurru* `אבן־גבול`; *kullizu* `נוהג השוורים`.
 **The goddess:** *talīmtu* `האחות החביבה`; *abarakkatu* `סוכנת`; *hīrtu* `האישה הבחירה`; *kallūtu* `היות כלה`; *itûtu* `בחיר`; *ḫiāru* `בחר`, *nasāqu* `בירר`; *nibûtu* `קרואה`; *tālittu* `המלטה`; *riḫûtu* `ולד`; *būnu*, *bunnannû* `תווי פנים`, `תואר פנים`; *igigallūtu* `בינה`; *ḫimmatu* `אסופה`; *kigallu* `כן`; *anūtu* `אָנוּת`, *enlilūtu* `אנלילות`; *māḫāzu* `מחוז`; *kiṣṣu* `מעון`; *ṭuḫdu* `גודש`; *ḫiṣbu* `יבול`; *igisû* `תשורה`; *simtu* `הראוי ל־`; *šītān u šīlān* `במזרח ובמערב`; *adnātu* `שוכני תבל`; *nērebu* `מבוא`.
 **Open:** BG 8 *šuʾu*; 15 *bišīt uzni*; 70 *gapšu*; 90 *litiktu*; 118 *ruṣṣunu*; 151 *zākip* (*sakāpu* or *zaqāpu*); 159–164; 170 *šutaṣbu*. SYG 14 *atê*; A+11; A+22 *šutābulā*; A+97–A+98; A+107 *arattê*; A+113 *samsam*; A+116 *nākidat*; B+11 *namtar*.
+
+## Review 3 (2026-12-23, independent reviewer; all 379 lines)
+**Pass 0, blind:** BG 1–120, one short line each, written from the Akkadian and the lemmas alone and saved before any Hebrew, note, `project.md` or English of projects 8 and 9 was opened. `renderings.md` §7 had been read first, as the brief asks. BG 121–200 and SYG were not read blind.
+**`>` lines changed: 13 of 379** – pass 1 (fidelity) 5, pass 2 (consistency) 3, pass 3 (the Hebrew) 5. The index rows follow the new lines. `translation.rtl.md` is not rebuilt: until `build GU`, `verify GU` reports the mismatch.
+
+**Notable changes**
+- BG 131: `נגהותיו מרוממים (על) כלל הארצות` → `נגהותיו מרעידות את כלל הארצות`: eBL's lemma (*raʾābu*) and English, and the object without a preposition; the reading *šurbû* "exalted" is in the note.
+- BG 70: `*העצום* ⟨של⟩` → `העצום? ⟨של?⟩`; BG 159: `*חמודה*` → `חמודה?`: the doubt is eBL's, about the reading.
+- BG 162: `זריי` → `זֵרַיי` ("my wreaths", not "my strangers").
+- BG 194: *karru* `בגד האבל` → `מעטה האבל`, as GPI 169 and Adapa.
+- SYG 33: *uzzātu* `חֵמָה` → `זעם` (the word of *uzzu*; `חמה` is *imtu*'s, SYI 11).
+- SYG A+17: *lipû* `בשומן` → `בחֵלֶב`, as Maqlû and NM 47.
+- SYG A+108: `קרניו` → `קרניה`: the horns are hers, the copy writes *-šu* for her as in A+74.
+- SYG A+117: `השבעה … שופע הרועות` → `הַשְּׂבֵעָה … שִׁפְעַת הָרוֹעוּת`: it read "the seven" and "the shepherdesses".
+- SYG B+15: `המטופחת, בָּאוּ, של כלל שוכני תבל` → `מטופחת כלל שוכני תבל, בָּאוּ`: the split phrase could not be parsed.
+- SYG 27, 30: `אל` → `אֵל` (R2's list). SYG A+97: a `?` that eBL does not have removed.
+- Notes: BG 5 now gives eBL's other reading ("in starry heaven"); BG 184 (the script as a secret only she knows), SYG 1 and the head ("almost every line"), SYG A+32 (the count) softened or corrected.
+
+**Open points**
+- BG 5 *kakkabī* "my star" or "of the stars"; BG 151 *zākip*; BG 184 *santakkī* "the wedges" or "my wedges" (eBL); the rest as in the translator's list.
+- `ראשון` stands for *ašarēdu* and *rēštû*; *puggulu* / *gapšu*, *ṣillu* / *ṣulūlu* share a word: recorded, left.
+
+**For the coordinator, elsewhere**
+- *uzzatu* `חֵמָה` also in the laws of Hammurapi (the epilogue; `prec 'uzzatu'`).
