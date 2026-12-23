@@ -60,6 +60,7 @@ import difflib
 import glob
 import html
 import json
+import functools
 import os
 import re
 import sys
@@ -1161,6 +1162,7 @@ TRAPS = [
 
 
 # ---------------------------------------------------------------- renderings tables
+@functools.cache  # read once per run: verify asks for it at every line
 def _table(section_prefix):
     p = os.path.join(HERE, "renderings.md")
     out = []
