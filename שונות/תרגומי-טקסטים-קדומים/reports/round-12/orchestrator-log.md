@@ -5,9 +5,9 @@ Started by the Round 11 session. Plan: `translation-program.md`, "Round 12".
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (RV6) | the Rigveda, Book 6 whole | – | `translation-round-12-run-1` | – | launching |
-| 2 (SU5) | the laments for Nibru and Eridug, the Dumuzid cycle completed, Lu-diĝira's elegies, A Man and his God, proverb collections 4, 5, 8, 13 | – | `translation-round-12-run-2` | – | launching |
-| 3 (HI4) | the Hittite kings speak (I): Anitta, Ḫattušili I's Testament and Annals, the Palace Chronicle, Telipinu, the Apology of Ḫattušili III | – | `translation-round-12-run-3` | – | launching |
+| 1 (RV6) | the Rigveda, Book 6 whole | `session_01UnH1L1CHQMKzAb74ckVB4i` | `translation-round-12-run-1` | 2026-12-23 11:28 UTC | working |
+| 2 (SU5) | the laments for Nibru and Eridug, the Dumuzid cycle completed, Lu-diĝira's elegies, A Man and his God, proverb collections 4, 5, 8, 13 | `session_01UnH1L3Bhy6w8Cgn6Van931` | `translation-round-12-run-2` | 2026-12-23 11:28 UTC | working |
+| 3 (HI4) | the Hittite kings speak (I): Anitta, Ḫattušili I's Testament and Annals, the Palace Chronicle, Telipinu, the Apology of Ḫattušili III | `session_01UnH1L35X9rGw6Vb2QLQP8W` | `translation-round-12-run-3` | 2026-12-23 11:28 UTC | working |
 | 4 (EG5) | the love songs, the Harpers' Songs, papyrus Chester Beatty IV, the Aten hymns | – | `translation-round-12-run-4` | – | waits for a slot |
 | 5 (AK3) | Standard Babylonian hymns and prayers | – | `translation-round-12-run-5` | – | waits for a slot |
 | 6 (AK4) | the pre-canonical incantations | – | `translation-round-12-run-6` | – | waits for a slot |
@@ -23,4 +23,5 @@ No run of this round waits for the user's approval.
 ## Log
 - 2026-12-23 11:25 UTC: the round started; quota `allowed` (five_hour, reset 15:20 UTC). Bases probed: VedaWeb's TEI of Book 6, ETCSL's live pages,
   Zenodo's TLHdig, AED-TEI, eBL, SEAL, OAPEN all answer; ORACC, CAB, web.archive.org and zora do not (no run needs them as a base).
-- The hourly watchdog created (`25 * * * *`, "Round12 watchdog").
+- The hourly watchdog created (`25 * * * *`, "Round12 watchdog", `trig_01P2EAeC6H7xBDAWppUUtknx`).
+- 2026-12-23 11:28 UTC: runs 1, 2, 3 launched, one agent each. Next slots, in order: run 5 (AK3, 2,768 lines), run 6 (AK4, 2,608), run 4 (EG5, ≈ 1,000): the long ones first.
