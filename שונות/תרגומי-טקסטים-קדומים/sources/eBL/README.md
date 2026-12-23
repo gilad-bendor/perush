@@ -127,3 +127,53 @@ Fetched 2026-10-21 (re-generated 2026-10-23) with `tools/ebl_fetch.py Mag 1 1 "S
 | `Anzu-SB-I/`, `-SB-II/`, `-SB-III/` | Standard Babylonian I–III | 201 / 154 / 155 | |
 | `Anzu-NA/` | Neo-Assyrian, Sultantepe (Ḫuzirina) | 67 | cited by eBL as NA "-" |
 © eBL, git-ignored; restored by `sources_sync.py` (built-in rule). No empty N lines (checked).
+
+### Added 2026-12-23 (Round 12 run 5: the hymns-and-prayers corpus, projects 6–11, `הימנונות-ותפילות-אכדיים/`)
+All "Standard Babylonian"; © eBL, git-ignored; restored by `sources_sync.py` (built-in rule). The code is the text's key in `hymn_tools.py`; `base.tsv` in each folder is made by that tool.
+
+| Folder | eBL text and chapter | Code |
+|---|---|---|
+| `Shuila-Ishtar-1/` | `Mag/2/13`, chapter `1` | SI1 |
+| `Shuila-Ishtar-2/` | `Mag/2/13`, chapter `2` | SI2 |
+| `Shuila-Ishtar-3/` | `Mag/2/13`, chapter `3` | SI3 |
+| `Shuila-Ishtar-4/` | `Mag/2/13`, chapter `4` | SI4 |
+| `Shuila-Ishtar-5/` | `Mag/2/13`, chapter `5` | SI5 |
+| `Shuila-Ishtar-8/` | `Mag/2/13`, chapter `8` | SI8 |
+| `Shuila-Ishtar-10/` | `Mag/2/13`, chapter `10` | SI10 |
+| `Shuila-Ishtar-11/` | `Mag/2/13`, chapter `11` | SI11 |
+| `Shuila-Ishtar-12/` | `Mag/2/13`, chapter `12` | SI12 |
+| `Shuila-Ishtar-13/` | `Mag/2/13`, chapter `13` | SI13 |
+| `Shuila-Ishtar-23/` | `Mag/2/13`, chapter `23` | SI23 |
+| `Shuila-Ishtar-31/` | `Mag/2/13`, chapter `31` | SI31 |
+| `Shuila-Adad-1a/` | `Mag/2/1`, chapter `1a` | SA1a |
+| `Shuila-Adad-1b/` | `Mag/2/1`, chapter `1b` | SA1b |
+| `Shuila-Adad-2/` | `Mag/2/1`, chapter `2` | SA2 |
+| `Shuila-Adad-4/` | `Mag/2/1`, chapter `4` | SA4 |
+| `Shuila-Anu-1/` | `Mag/2/2`, chapter `1` | SN1 |
+| `Shuila-Belet-ili-1/` | `Mag/2/3`, chapter `1` | SB1 |
+| `Shuila-Belet-ili-2/` | `Mag/2/3`, chapter `2` | SB2 |
+| `Shuila-Damkina-1/` | `Mag/2/4`, chapter `1` | SD1 |
+| `Shuila-Ea-1a/` | `Mag/2/6`, chapter `1a` | SE1a |
+| `Shuila-Ea-2/` | `Mag/2/6`, chapter `2` | SE2 |
+| `Shuila-Enlil-1a/` | `Mag/2/7`, chapter `1a` | SL1a |
+| `Shuila-Enlil-1b/` | `Mag/2/7`, chapter `1b` | SL1b |
+| `Shuila-Gula-1a/` | `Mag/2/11`, chapter `1a` | SG1a |
+| `Shuila-Gula-1b/` | `Mag/2/11`, chapter `1b` | SG1b |
+| `Shuila-Shamash-1/` | `Mag/2/31`, chapter `1` | SS1 |
+| `Shuila-Shamash-2/` | `Mag/2/31`, chapter `2` | SS2 |
+| `Shuila-Shamash-3/` | `Mag/2/31`, chapter `3` | SS3 |
+| `Shuila-Shamash-5/` | `Mag/2/31`, chapter `5` | SS5 |
+| `Shuila-Shamash-6/` | `Mag/2/31`, chapter `6` | SS6 |
+| `Shuila-Kakkabu-1/` | `Šui/1/14`, chapter `1` | SK1 |
+| `Shuila-Kakkabu-5/` | `Šui/1/14`, chapter `5` | SK5 |
+| `Shuila-Dilbat-1/` | `Mag/2/5`, chapter `1` | – (not translated: 41 % readable) |
+| `Bullussa-rabi-Gula-SB/` | `L/3/7`, chapter `-` | BG |
+| `Syncretistic-Gula-SB/` | `L/3/12`, chapter `-` | SYG |
+| `Great-Prayer-Nabu-SB/` | `L/3/5`, chapter `-` | GPN |
+| `Great-Prayer-Ishtar-SB/` | `L/3/9`, chapter `-` | GPI |
+| `Ninurta-as-Savior-SB/` | `L/3/10`, chapter `-` | NS |
+| `Macranthropic-Ninurta-SB/` | `L/3/13`, chapter `-` | NM |
+| `Syncretistic-Ishtar-SB/` | `L/3/8`, chapter `-` | SYI |
+| `Eris-summi-Marduk-SB/` | `L/3/11`, chapter `-` | ESM |
+| `Queen-of-Nippur-SB/` | `L/3/6`, chapter `-` | QN |
+| `Elevation-of-Babylon-SB/` | `L/1/3`, chapter `-` | EB |

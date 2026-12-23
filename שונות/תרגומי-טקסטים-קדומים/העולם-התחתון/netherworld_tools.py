@@ -7,7 +7,7 @@ Written 2026-10-21 (round 2, run 5), adapted from ../קינות-על-ערים/la
 wisdom_tools.py (Akkadian eBL texts). Add a project as a PROJECTS entry.
 
 Usage (from any directory):
-  python3 -I netherworld_tools.py verify KEY [--strict]   KEY = IS | IN | NE | GEN | ER | DD. Checks (exit 1 on an error):
+  python3 -I netherworld_tools.py verify KEY [--strict]   KEY = IS | IN | NE | GEN | ER | DD | DGA | IBL. Checks (exit 1 on an error):
       1. every entry `### <label>` has exactly one `> ` Hebrew line and one backticked source line, which equals the
          base text's line (IS: the eBL normalization, metrical bars ignored; IN: ETCSL's transliteration, notes in
          *…* and variant parentheses ignored); no label is duplicated;
@@ -65,6 +65,14 @@ PROJECTS = {
     'DD': dict(dir='6-חלומו-של-דומוזיד', annotated=['annotated-1.rtl.md', 'annotated-2.rtl.md'], kind='etcsl',
                etcsl='ETCSL/1.4.3--Dumuzids-Dream/transliteration.md',
                oracc='ORACC/epsd2-literary--Q000347--Dumuzids-Dream/Q000347--lemmatised-morph.md', align='content'),
+    # Round 12 run 2 (2026-12-23). DGA: Dumuzid and Ĝeštin-ana, ETCSL 1.4.1.1; IBL: Inana and Bilulu, ETCSL 1.4.4.
+    # ORACC is unreachable: the gates are licensed by ETCSL's own TEI lemmas (`cxml`). `skip`: tools/sux_companions.py damage.
+    'DGA': dict(dir='7-דומוזי-וגשתין-אנה', annotated=['annotated.rtl.md'], kind='etcsl',
+                etcsl='ETCSL/1.4.1.1--Dumuzid-and-Geshtin-ana/transliteration.md',
+                cxml='ETCSL/1.4.1.1--Dumuzid-and-Geshtin-ana/c.1.4.1.1.xml'),
+    'IBL': dict(dir='8-איננה-ובילולו', annotated=['annotated.rtl.md'], kind='etcsl',
+                etcsl='ETCSL/1.4.4--Inana-and-Bilulu/transliteration.md',
+                cxml='ETCSL/1.4.4--Inana-and-Bilulu/c.1.4.4.xml', skip=['8-26']),
 }
 
 NIQQUD = re.compile('[֑-ֽֿ-ׇ]')  # keeps the maqaf U+05BE
@@ -474,12 +482,30 @@ def oracc_lem(rel):
     return out
 
 
+def etcsl_lem(rel):
+    """[[line, lemma line]] of an ETCSL TEI file, in oracc_lem's shape (`lemma[label]`), for texts ORACC cannot give."""
+    import importlib.util
+    sp = importlib.util.spec_from_file_location('sumerian_workbench', os.path.join(ROOT, 'tools', 'sumerian_workbench.py'))
+    wb = importlib.util.module_from_spec(sp)
+    sp.loader.exec_module(wb)
+    return [[' '.join(f for f, _, _, _ in ws if f),
+             ' '.join(f'{wb.sux(lm)}[{lb}]' for _, lm, lb, _ in ws if lm and lm != 'X')]
+            for _, ws in wb.parse_etcsl(os.path.join(SRC, rel))]
+
+
 def source(key):
     """[(label, source line for the annotated backticks, licence string)]"""
     P = PROJECTS[key]
     if P['kind'] == 'ebl':
         return [(lab, n, n + ' ' + lem) for lab, n, lem in ebl_lines(P)]
     src = etcsl_lines(P['etcsl'], P.get('versions'))
+    if P.get('skip'):
+        labels = [k for k, _ in src]
+        out = {k for r in P['skip'] for k in labels[labels.index(r.split('-')[0]):labels.index(r.split('-')[1]) + 1]}
+        src = [x for x in src if x[0] not in out]
+    if P.get('cxml'):
+        lem = etcsl_lem(P['cxml'])
+        return [(lab, t, t + ' ' + extra) for (lab, t), extra in zip(src, align_content(src, lem))]
     lem = oracc_lem(P['oracc'])
     if P.get('align') == 'content':
         return [(lab, t, t + ' ' + extra) for (lab, t), extra in zip(src, align_content(src, lem))]
@@ -502,7 +528,7 @@ def align_content(src, lem):
     for lab, t in src:
         k = key(t)
         best, bi = 0.0, None
-        for i in range(max(0, j - 6), min(len(lem), j + 12)):
+        for i in range(max(0, j - 6), min(len(lem), j + 24)):
             r = difflib.SequenceMatcher(None, k, ok[i]).ratio()
             if r > best:
                 best, bi = r, i

@@ -607,3 +607,17 @@ The project's `6-חלומו-של-דומוזיד/renderings.md` (names, ~60 terms
 ## 14. 2026-12-23 harmonization (after Round 11)
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *mu-ud-na* (= *nitalam*) `בן־זוג` (was `בעל`, which stays *dam*'s): Inana's Descent 384.
+
+## 15. Round 12 run 2 (2026-12-23): projects 7 and 8, Dumuzid and Ĝeštin-ana (DGA), Inana and Bilulu (IBL)
+Fixed strings: each `project.md`. What Inana's Descent and Dumuzid's Dream already had is copied wherever the Sumerian agrees (DGA 1, 2, 22, 30, 32, 33, 51, 65, 66). New rules:
+- *ki-ĝar(-ra)* `תמורה` "substitute"; *ni₂-te-na* (DGA 13) `במקום עצמה` (starred: also "in her fear"); *a šeš-ĝu₁₀* `הוֹי אחי`; *ud … si* `ימיו מלאו`; *du₈* (feet) `התיר`, *bur₂* (a person) `שחרר`.
+- *-da- sa₂* `השתווה עם`, one verb at both ends of IBL; *i-lu za-ra* `נהי לך`; *edin-lil₂* `ערבת־המשב`; *ummud* `נאד`; *šu ĝar gi₄* `גמול השיב`; *ki-ulutim₂* `מקום ההולדת`.
+- *udug* and *lamma* as a pair `רוּחַ־הַמָּגֵן`, `אֵלַת־הַמָּגֵן` (as Nergal's canon hymn, NG 87); a *udug* alone stays `רוֹבֵץ` (GEN).
+- *suḫ* of branches `נסח` (GEN 30, 73, 117, 144), beside *bur₁₂* of roots `עקר`: confirmed. Lugalbanda in the Mountain Cave has `קטף` in the same formula; the change is proposed to the lead (`../reports/round-12/run-2.md`).
+
+## 16. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62): GEN 152 (was `את עצמו משבח`).
+- Confirmed: *suḫ* of branches `נסח`, now Lugalbanda's too; Ĝeštin-ana `גֶּשְׁתִּין־אַנָּה`, now in every Sumerian text (the note at Inana's Descent too).
+
+**2026-12-23 harmonization (after Round 12):** *mêsu* `מעך` (was `דרס`), as the hymns: Erra I 177 (`reports/round-12/harmonization-batch-A.md`).

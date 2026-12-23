@@ -35,7 +35,7 @@ ETCSL composite labels, used as entry labels (`### <label>`); checked by `python
 9. **Reserved words avoided:** the potter *baḫar₂* = `קַדָּר` (not `יוֹצֵר`); thorns *deḫi₃* / *ad₅* = `שָׁמִיר` / `שַׁיִת` (not `קוֹץ` / `דַּרְדַּר`); *tir* "forest" = `יַעַר` (`חורשות` tripped the plough gate); "your holy word" = `הַדָּבָר הַטָּהוֹר שֶׁלְּךָ` (`דברך` contains `ברך`); *zag-mu* = `תְּקוּפַת הַשָּׁנָה` (`בראשית` would contain `ברא`); `יָשַׁבְתָּ`, `שֶׁיָּשַׁבְתָּ`, `שֵׁב לְךָ` vocalized (`שבת`, `שב`); *gu₃ de₂* in 140 = `השמעת קול` (not `קריאה`, since `קָרָא` is for naming).
 10. **Animals:** *lulim* = `אַיָּל` and *šeg₉* = `אַיִל־בָּר` (Gudea); *šeg₉-bar* = `יַחְמוּר` (Akk. *ayyalu*, the cognate of `אַיָּל`, noted); *am* = `רְאֵם` [cognate via *rīmu*]; *buru₄* = `עוֹרֵב` [cognate via *āribu*]; *dusu₂* = `עַיִר`, *kunga* = `פֶּרֶד`, *anše* = `חֲמוֹר`; *ze₂-da* = `חזרזיר?` (ORACC; ETCSL "porcupine").
 11. **Store-rooms:** *na-kam-tum* = `בֵּית־הָאוֹצָר`, *ĝa₂-nun* = `בֵּית־הַגְּנָזִים`, *e₂-saĝ* = `אָסָם`, *guru₇* = `כְּרִי`; *gu₂ gur* (of grain piles) = `צָבַר` (idiom; Gen 41:49).
-12. **Boasting idioms** kept apart: *ni₂ bur₂* `פרש את עצמו`, *ni₂ gur₄* `עיבה את עצמו`, *ni₂ gid₂* `משך את עצמו`, *ni₂ buluĝ₅* `התנפחות`, *silim-eš e* `אמר 'שלם'`.
+12. **Boasting idioms** kept apart: *ni₂ bur₂* `פרש את עצמו`, *ni₂ gur₄* `עיבה את עצמו`, *ni₂ gid₂* `משך את עצמו`, *ni₂ buluĝ₅* `התנפחות`, *silim-eš e* `אמר 'בריא!'` (2026-12-23).
 13. **The person of 290–292:** 290 is first person (Winter); 291 is copied from 58 (`השמין`, transitive or intransitive in Hebrew); 292 has no third-person agent (`הופיעה`).
 
 ## Open decisions

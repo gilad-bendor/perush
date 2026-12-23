@@ -145,7 +145,7 @@ script comparing each line with the Hebrew of its **פירוק**; the Hebrew rea
   `דייג`; *ĝiš-gi* / *mu-gi* `סבך־הקנים`; *suḫur{ku₆}* `דג־סוחור`; *niĝ₂-de₂-a* `מתנות־הכלולות` (= Enlil and Sud); *zag* `כתף` (gloss *būdu*); *šu-še₃ … la₂* `אל ידו תלה` (= Inana's Descent
   15); *e₂ ĝal₂-lu nin-ĝu₁₀ e₂ ĝal₂-lu* `פתחי את הבית, גבירתי, פתחי את הבית!` (= the Descent 76); *i-gi₄-in-zu* `כאילו`; *mu-lu-ug* (= *bulug*) `מחט`; *kišib* `חותם`; *šen* `צח`; *zag gu-la* `הצד הגדול`.
 - *na-ma-* + marû `אל … לי!`: `אל תארגי לי!`, `אל תטווי לי!`, `אל … תמתחי לי לשתי!` – the verbs of DIA.
-- *Vulva song (DIP):* *ne-en* `הזה / הזאת`; *kislaḫ* `אדמת־הַבּוּר`; *uz* `ברווז`; *a ma-ra* `מושקה מים`; *du₆ du₈-du₈* `תל פתוח ופתוח`; `X אני – מי חורשהּ?`; *silim-e-eš e* `כשלם – משבח` (canon).
+- *Vulva song (DIP):* *ne-en* `הזה / הזאת`; *kislaḫ* `אדמת־הַבּוּר`; *uz* `ברווז`; *a ma-ra* `מושקה מים`; *du₆ du₈-du₈* `תל פתוח ופתוח`; `X אני – מי חורשהּ?`; *silim-e-eš e* `"בריא!" אמר` (canon; 2026-12-23, was `כשלם – משבח`).
 - *E-namtila (DIP C):* the refrain `X, אני – לך אעמיד; / באֵ־נַמְתִּילָה שלך – לפנייך שם אעמיד`; *ga sig₇-a-ma-ab* `חלב *הצהב* לי!`; *am-si-ḫar-ra-an* `גמל`; *nam-til₃ ud su₃-ra₂* `חיים לימים ארוכים`; *pa-pa-al* `שריג`.
 - *DIR:* the refrain `אל X – חלבי, *חלב־חלבי* – ללכת אדע!`; *kun-sig₃* `רעמה`; *še-zar-maš* `ערימת אלומות`; *mu-un-da-an-di-di-in* `עמו אני הולכת והולכת`; *u₅ / ga gur₃-ru* `טעון־השמן`, `טעון־החלב`; *lu* `הִרְבָּה`;
   *asal₂* `צפצפה`, *in-nu-uš* `עשב־הָאִינּוּשׁ`, *rib-ba* `עשב־הָרִיבּ`; *pa-paḫ* `הַפַּפָּח` (= *papāḫu*); *unud* `רועה־הבקר`.

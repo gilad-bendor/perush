@@ -117,7 +117,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 | `murši` | `מוּרְשִׁילִי` | | Muršili ({m}Murši-DINGIR-LIM too) |
 | `šuppiluliu\|šu-up-pí-lu-li-u` | `שׁוּפִּילוּלִיוּמָה` | | |
 | `[dt]utḫaliy\|[dt]u-ut-ḫa-li` | `תּוּדְחַלִיָּה` | | |
-| `arnu(?:w)?an[dt]` | `אַרְנוּוַנְדָּה` | | |
+| `(?<!m)arnu(?:w)?an[dt]` | `אַרְנוּוַנְדָּה` | | |
 | `ašmunikal` | `אַשְׁמוּנִיקַל` | | |
 | `kan\(?tuzi\)?l\|kantuzil` | `קַנְטוּזִילִי` | | (KZ 4 writes `kan(tuzi)li`) |
 | `muwatall\|\{m\}nir\.gál` | `מוּוַתַּלִּי` | | |
@@ -133,7 +133,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 | `kummann` | `קוּמַנִּי` | | |
 | `\{uru\}ḫal(?:ab\|pa\|-pa)` | `חַלַבּ` | | Aleppo |
 | `šam[uū]ḫ` | `שָׁמוּחָה` | | |
-| `šarišš` | `שַׁרִישָּׁה` | | |
+| `(?<!š)šarišš` | `שַׁרִישָּׁה` | | |
 | `\{uru\}ḫurm` | `חוּרְמָה` | | |
 | `ḫ[uū]pišn` | `חוּפִּישְׁנָה` | | |
 | `zip+(?:a)?l+a?nd\|ziplant` | `זִיפַּלַנְדָּה` | | (the law row reads only *Zippalanta*) |
@@ -181,7 +181,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 ## H4. Gated: allowed only where the source word is in the line (machine-read; the prayer texts only)
 | Hebrew (regex) | Licence (regex on the licence text: composite + lemmas + glosses, lower case) | Why |
 |---|---|---|
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רחמים\|רחמיך\|רחמיו\|רחמי\|ריחם\|רחם\|ירחם\|תרחם\|רחום\|רחומה\|רחמנות)(?![א-ת])` | `genz\|ge-en-z\|kenz\|ginz` | `רחמים` only for *genzu-* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רחמים\|רחמיך\|רחמיו\|רחמי\|ריחם\|רחם\|ירחם\|תרחם\|רחום\|רחומה\|רחמנות)(?![א-ת])` | `genz\|ge-en-z\|kenz\|ginz\|\bre-(?:e-)?m` | `רחמים` only for *genzu-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ישר\|יושר\|ישרים\|ישרה\|מישרים)(?![א-ת])` | `ḫand[aā]n\|ḫantand\|ḫa-an-da-an\|ḫand[aā]t\|ḫandandat\|níg\.si\.sá` | `ישר` only for *ḫandant-* / NÍG.SI.SÁ |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שבח\|שיבח\|ישבח\|ישבחו\|משבח\|משבחים\|שבחו\|שבחי\|אשבח\|שבחך)(?![א-ת])` | `walli\|wa-al-li\|walla\|wa-al-la\|waliy\|wa-li-` | `שבח` only for *walliya-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רועה\|רועים\|רועי\|רועהו\|רועם)(?![א-ת])` | `sipa\|w[eē]št\|ú-e-eš-ta` | `רועה` only for SIPA (Ps 23:1) |
@@ -189,10 +189,11 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 ## H5. Formulas (machine-read; the prayer texts only)
 | F | Composite (regex, flat) | Hebrew (regex on the unvocalized line without punctuation) | Note |
 |---|---|---|---|
-| F40 | `(?<!p)arkuw\|(?<!p)arkw\|(?<!pa)ar-ku-w` | `(?<![א-ת])[ובלהמש]?(?:טו?ע[נן])` | *arkuwar* / *arkuwai-* = `טענה` / `טען` |
+| F40 | `(?<![pt])arkuw\|(?<![pt])arkw\|(?<!pa)(?<!t)ar-ku-w` | `(?<![א-ת])[ובלהמש]?(?:טו?ע[נן])` | *arkuwar* / *arkuwai-* = `טענה` / `טען` |
 | F41 | `duwadd\|duwad\b` | `(?<![א-ת])ו?אנא(?![א-ת])` | *duwaddu* = `אָנָּא!` |
 | F42 | `genz\|ge-en-z\|ginz` | `(?<![א-ת])[ובלהמש]?(?:רחו?[מם]\|ריח[מם]\|ירח[מם]\|תרח[מם]\|מרח[מם])` | *genzu-* = `רחמים` / `רחום` / `ריחם` |
 | F44 | `wašt[uú]l\|wašdul\|wa-aš-túl\|wa-aš-du-ul` | `(?<![א-ת])[ובלהמש]?(?:חטא\|חוטא)` | *waštul* = `חטא` |
+| F71 | `par[aā] ḫand[aā]nd[aā]t` | `ה?הנהג(?:ה\|ת(?:ה\|ך\|י)?) ה?ישרה` | *parā ḫandandatar* = `ההנהגה הישרה` (= F66 of the kings' texts; 2026-12-23) [keys: PP PD] |
 
 ## H6. Traps (machine-read; the prayer texts only)
 | Unvocalized (regex on the raw line) | Condition (regex on the licence text) | Why |
@@ -240,3 +241,9 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
 ## P4. 2026-12-23 harmonization (after Round 11)
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *wellu-* vocalized, `הַכַּר` (plain `הכר` reads "recognize!"): SH 194. Confirmed: {MUNUS}ENSI `מגידה` and TUDITTUM `סיכה`, now the rites' too; *šarā dā-* of a goddess who raises a queen keeps `לקחה למעלה` (HP 1:5, PD 1:9).
+
+## P5. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *parā ḫandandatar* `ההנהגה הישרה` (was `היושר החוצה`, `הלאה – יושר`; the Apology of Ḫattušili): PP 2:176, PD 1:126; formula F71. *ḫandandatar* alone stays `יושר`.
+- *kanešš-* of favour to a person `הכיר ב־` (the Apology): MW 135; its passive `מוכר` MW 157 stands. Of a fact or a sin `הכיר את` (SH, KZ).
+- Confirmed: *uppa-* `העביר`, now the kings' texts' too; *šarā dā-* of a goddess who raises a queen `לקחה למעלה` (HP 1:5, PD 1:9).

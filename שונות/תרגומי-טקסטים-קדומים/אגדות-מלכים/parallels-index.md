@@ -946,7 +946,7 @@
 | תהלים יט:ז | LC 228 | gud babbar an-ur₂-ta e₃-a | השור הלבן, היוצא משורש השמים | `מִקְצֵה הַשָּׁמַיִם מוֹצָאוֹ` (תהלים יט:ז) | equivalent | The sun going out from the edge of the sky. |
 | תהלים כ:ה | LZ 166 | nam tar-ra šag₄-ge guru₇-a-zu ĝe₂₆-e ga-mu-ri-ib-tar | גורל נגזר – כמלוא כרי לבך – אני אגזור לך | `יִתֶּן לְךָ כִלְבָבֶךָ` (תהלים כ:ה); `וְיִתֶּן לְךָ מִשְׁאֲלֹת לִבֶּךָ` (תהלים לז:ד) | equivalent | A gift "according to the heart" (*guru₇* `כרי` [cognate via *karû*]). |
 | תהלים כא:ה | LC 226 | nam-til₃ mu-na-šum₂ | חיים לו נתן | `חַיִּים שָׁאַל מִמְּךָ נָתַתָּה לּוֹ` (תהלים כא:ה) | equivalent | Life given by the god. |
-| תהלים כא:ה | RE ZL.iv10–11 | *balāṭam ḫegallam u danānam itti Dagan Zimrī-Lîm īriš* | `חיים, שגשוג ועוז – / מאת דָּגָן – שאל זמרי־לים.` | `חַיִּים שָׁאַל מִמְּךָ נָתַתָּה לּוֹ` (תהלים כא:ה) | [equivalent] | the victorious king asks life of his god; against Solomon (1 Kgs 3:11) [divergence] |
+| תהלים כא:ה | RE ZL.iv10–11 | *balāṭam ḫegallam u danānam itti Dagan Zimrī-Lîm īriš* | `חיים, שִׁפְעָה ועוז – / מאת דָּגָן – שאל זמרי־לים.` | `חַיִּים שָׁאַל מִמְּךָ נָתַתָּה לּוֹ` (תהלים כא:ה) | [equivalent] | the victorious king asks life of his god; against Solomon (1 Kgs 3:11) [divergence] |
 | תהלים כב:ב | UN 160 | `⸢diĝir⸣ ki-ĝa₂ la-ba-e-gub šag₄-ĝu₁₀ la-ba-ni-ib-sed` | – אל במקומי לא עמד, את לבי לא צינן. | תהלים כב:ב; איוב יג:ג | [equivalent] | האל שאינו עומד לצד העובד הנאמן ("הצדיק הסובל") |
 | תהלים כב:יז | CL SB.134 | *ilammû kalbū* | יסובבו כלבים | `כִּי סְבָבוּנִי כְּלָבִים` (תהלים כב:יז) | [cognate] / [equivalent] | *kalbu* / `כֶּלֶב`. |
 | תהלים כב:כ | AN I.14 | *hayyāša* | החש | `אֱיָלוּתִי לְעֶזְרָתִי חוּשָׁה` (תהלים כב:כ) | [cognate] | *hâšu* ~ חוש (also b+102 *lihīš* `מי יחוש?`). |

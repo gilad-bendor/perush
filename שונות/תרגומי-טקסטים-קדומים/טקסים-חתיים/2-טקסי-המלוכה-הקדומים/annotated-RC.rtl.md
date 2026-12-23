@@ -1392,8 +1392,8 @@
 
 ### 253
 `ug=a ḫāḫḫal ḫarmi`
-> ואני מחזיק *זרד*,
-- **פירוק:** `ug=a` – uk "I" + =a ("ואני"); `ḫāḫḫal` – ḫaḫḫal- "shrub, brushwood" ("זרד"); `ḫarmi` – ḫark- "hold" ("מחזיק").
+> ואני מחזיק *ענף־שיח*,
+- **פירוק:** `ug=a` – uk "I" + =a ("ואני"); `ḫāḫḫal` – ḫaḫḫal- "shrub, brushwood" ("ענף־שיח": the word is "bush", `שיח` in TP 17.5, SG 1:16; here a cut twig, used as a tool); `ḫarmi` – ḫark- "hold" ("מחזיק").
 - **תרגומים:** HPM: "arbusto spinoso" – שיח קוצני.
 
 ### 254
@@ -1427,8 +1427,8 @@
 
 ### 259
 `ta ḫāḫḫallit gāpinan dāḫḫe kalulupi=šmi ḫulalian kitta`
-> ובזרד אני לוקח את החוט, הכרוך (ו)מונח על אצבעותיהם;
-- **פירוק:** `ḫāḫḫallit` – ḫaḫḫal- "shrub", instr. ("בזרד"); `gāpinan` – gapina- "thread", acc. ("את החוט"); `dāḫḫe` – dā- "take", pres. 1sg ("אני לוקח"); `kalulupi=šmi` – kalulupa- "finger", d.-l. + =šmi "their" ("על אצבעותיהם"); `ḫulalian` – ḫulaliya- "wrap", ptcp. neut. ("הכרוך"); `kitta` – ki- "lie" ("מונח").
+> ובענף־השיח אני לוקח את החוט, הכרוך (ו)מונח על אצבעותיהם;
+- **פירוק:** `ḫāḫḫallit` – ḫaḫḫal- "shrub", instr. ("בענף־השיח"); `gāpinan` – gapina- "thread", acc. ("את החוט"); `dāḫḫe` – dā- "take", pres. 1sg ("אני לוקח"); `kalulupi=šmi` – kalulupa- "finger", d.-l. + =šmi "their" ("על אצבעותיהם"); `ḫulalian` – ḫulaliya- "wrap", ptcp. neut. ("הכרוך"); `kitta` – ki- "lie" ("מונח").
 
 ### 260
 `anda ḫalkiyaš=a ZÍZ{ḪI.A}-aš=a ḫaršār=a`
@@ -1445,8 +1445,8 @@
 
 ### 262
 `gāpinan kalulupi(t)=šmet ḫaḫḫallit mārkaḫḫi`
-> את החוט אני מפריד בזרד מאצבעותיהם.
-- **פירוק:** `gāpinan` – gapina- "thread", acc. ("את החוט"); `kalulupi(t)=šmet` – kalulupa- "finger", instr./abl. + =šmet "their" ("מאצבעותיהם"); `ḫaḫḫallit` – ḫaḫḫal-, instr. ("בזרד"); `mārkaḫḫi` – mark- "disentangle, divide", pres. 1sg ("אני מפריד").
+> את החוט אני מפריד בענף־השיח מאצבעותיהם.
+- **פירוק:** `gāpinan` – gapina- "thread", acc. ("את החוט"); `kalulupi(t)=šmet` – kalulupa- "finger", instr./abl. + =šmet "their" ("מאצבעותיהם"); `ḫaḫḫallit` – ḫaḫḫal-, instr. ("בענף־השיח"); `mārkaḫḫi` – mark- "disentangle, divide", pres. 1sg ("אני מפריד").
 
 ### 263
 `ḫalīnaš zēri ḫarmi`

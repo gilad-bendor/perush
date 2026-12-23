@@ -29,7 +29,7 @@ Columns: Akkadian | Hebrew | rejected alternatives | reason / tag | lines.
 | *ul illik-ma 600+600 šanātum* | לֹא חָלְפוּ שֵׁשׁ מֵאוֹת וְשֵׁשׁ מֵאוֹת שָׁנָה | Keep the number's form; note "= 1,200". *alāku* "go (by)" = חָלַף here. | I 416 (= II i 1) |
 | *iktabta rigim awīlūti* | כָּבֵד (עָלַי) שְׁאוֹן הָאֱנוֹשׁוּת | | Shared §3a: `(עָלַי)` in parentheses, it is not in the Akkadian. | I 358; II A 7, E 69 |
 | *ina ḫubūrīšina lā iṣabbatanni šittu* (OB *uzamma šitta*) | מֵהֲמֻלָּתָם לֹא תֹּאחֲזֵנִי שֵׁנָה (OB: … נִמְנְעָה מִמֶּנִּי שֵׁנָה) | *šittu* = שֵׁנָה [cognate]. | I 359 |
-| *qibâ-ma šuruppû libši* | צַוּוּ, וּתְהִי צְמַרְמֹרֶת | *šuruppû* = צְמַרְמֹרֶת ("chills"). | I 360 |
+| *qibâ-ma šuruppû libši* | צַוּוּ, וּתְהִי צִינָה | *šuruppû* = צִינָה ("chills"; until 2026-12-23 צְמַרְמֹרֶת). | I 360 |
 | *surriš liṣi rigimšina Namtar* | מְהֵרָה יְקַצֵּץ נַמְתָּר אֶת שְׁאוֹנָם | | I 361, 363d |
 | *kīma meḫê lizīqaššināti-ma* / *murṣu diʾu šuruppû asakku* | כְּסוּפָה יְנַשְּׁבוּ בָּהֶם / חֳלִי, דִּיאוּ, צְמַרְמֹרֶת, אַסַּכּוּ | *meḫû* = סוּפָה (shared). *diʾu* (a head disease) and *asakku* (a disease-demon) are transcribed; note them. | I 362–363, 363e–f |
 | **Elders/heralds passage**: *šībūti … puḫḫir* | הַזְּקֵנִים … כַּנֵּס | | I 374–375, 386, 389–390 |
@@ -297,3 +297,5 @@ Tablet III follows the recurring formulas of I.1 and II.1 (speech formulas; *Atr
 2026-10-21 harmonization (the lead's cross-corpus decisions): *šiptu* = `קֶסֶם` (I 249, 250a, 251; was `לחש`); *uqnû* = `סַפִּיר` [equivalent] (III vi 3; was `לָזוּרִית`). *sukkallu* / *šukkallu* = `וְזִיר` was already the rendering.
 
 **2026-12-22 harmonization (after Round 10):** *tāḫāzu* `מלחמה` (was `מערכה`): I 62, 108, 129, 141, 145א, II G 89; *tuqumtu* `תגרה` (was `מלחמה`; as every other Akkadian text): I 61, 130, 142, 146, 159–160; *asakku* `אַסַּכּוּ` (was `אָסַכּוּ`): I 363e–f, II B 5. The flood's Gilgameš XI 5 keeps `מלחמה` for *tuqumtu* (a recorded ruling, for the lead).
+
+**2026-12-23 harmonization (after Round 12):** *šuruppû* `צינה` (was `צמרמורת`, which is *ḫurbāšu*'s): I 360, 363, 363ג, 363ו (`reports/round-12/harmonization-batch-A.md`).

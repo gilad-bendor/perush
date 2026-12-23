@@ -332,3 +332,6 @@ project's `project.md` and in `renderings.md` §16.7.
 - `data BR… --wit`: no witnesses in the folder. The famous claims about these texts ("the Egyptian Lamentations", "the Egyptian Trinity", "the siege told as in Kings", "the first concubine story") are to be checked
   against the transliteration, this brief's included.
 
+## 15. The love songs, the harpers' songs, papyrus Chester Beatty IV, the Aten hymns (Round 12 run 4, 2026-12-23)
+Keys LO1–LO3, HR1, HR2, CB1, CB2, AT1, AT2: **`renderings.md` §17**, and the run's own brief, `../reports/round-12/run-4--translator-brief.md` (it replaces §1 and §7 above for these keys: the TLA's German stands in a separate file,
+opened only after the section is on disk; its §5 says what to look for in each text).

@@ -263,3 +263,6 @@ wife" in a woman's prayer, 235, 248 *šuppa-*, 257; AM2 17 *arḫa arai-*.
 ## R6. 2026-12-23 harmonization (after Round 11)
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *šarā dā-* "pick up" `הרים` (was `ולמעלה – לא לוקח`): AS 62.
+
+## R7. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): no line of the elimination rituals changed; projects 2–5: `renderings--kingship-and-dead.md` K7.

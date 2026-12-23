@@ -394,3 +394,7 @@ Drafted one translator at a time in that order, each following the earlier ones'
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - Sum. *ni₂ te-en* `צינן את עצמו` (was `הצטנן`, "caught a cold"; `נרגע`, which is *ni₂ dub₂*'s; `הרגיע`): Enki and the World Order 167, Hoe and Plough 133, Bird and Fish 147; *ud te-en* `צינת היום` (Gudea, Lugalbanda): the Farmer's Instructions 108.
 - Sum. *maš₂-anše* `בהמות` (was `חיות`, *u₂-ma-am* / *umāmu*'s; Gudea, Summer and Winter): Enki and the World Order 132, 249, 352; *dam* `בעל` (was `בן הזוג`): 363; `מִצֵּאת` "from the rising of" vocalized (plain `מצאת` reads "you found"): Grain and Sheep 187, Enki and the World Order 193.
+
+## 12. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62): Enki and the World Order 61, 87 (were `שלום כאמת אומר`; 39 is a greeting and keeps `שלום`), Summer and Winter 113 (was `'שלם'`).

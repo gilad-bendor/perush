@@ -60,6 +60,7 @@ import difflib
 import glob
 import html
 import json
+import functools
 import os
 import re
 import sys
@@ -85,6 +86,7 @@ P9 = "9-ריגוודה-ספר-ב"
 P10 = "10-ריגוודה-ספר-ג"
 P21 = "21-ריגוודה-ספר-ד"
 P23 = "23-ריגוודה-ספר-ה"
+P25 = "25-ריגוודה-ספר-ו"
 PROJECT_TITLES = {P1: "מזמורי הראשית של הריגוודה", P2: "אינדרה והנחש (ריגוודה א 32)", P3: "המבול ההודו־איראני",
                   P4: "העקדה: שונהשפה, הקרבן המחליף, נצ'יקטס", P5: "יאמה והמתים", P6: "המהמר והצפרדעים",
                   P7: "הריגוודה, ספר ז: ספר בית וסישטהה",
@@ -92,7 +94,8 @@ PROJECT_TITLES = {P1: "מזמורי הראשית של הריגוודה", P2: "א
                   P9: "הריגוודה, ספר ב: ספר בית גְּרִטְסַמַדָה",
                   P10: "הריגוודה, ספר ג: ספר בית וִישְׁוָמִיטְרָה",
                   P21: "הריגוודה, ספר ד: ספר וָאמַדֵוָה",
-                  P23: "הריגוודה, ספר ה: ספר בית אַטְרִי"}
+                  P23: "הריגוודה, ספר ה: ספר בית אַטְרִי",
+                  P25: "הריגוודה, ספר ו: ספר בית בְּהָרַדְוָאגָ'ה"}
 # a project whose clean translation also embeds a text that lives in another project (Round 7 run 1: RV 7.103, the
 # frogs, moved into the whole Book 7; project 6 keeps its title and embeds it)
 PROJECT_EMBEDS = {P6: ["RV10.34", "RV7.103"],
@@ -205,6 +208,20 @@ assert len(B5_ADDRESSEES) == 87
 for _h in range(1, 88):
     UNITS[f"RV5.{_h}"] = (P23, f"ריגוודה ה {_heb_num(_h)}: {B5_ADDRESSEES[_h - 1]}", "rv", (5, _h))
 B5_KEYS = [f"RV5.{_h}" for _h in range(1, 88)]
+# Rigveda Book 6 whole (Round 12 run 1): the addressees of VedaWeb's TEI (the Anukramaṇī), as fallback headings
+B6_ADDRESSEES = (
+    "אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני ואישוונרה|אל אגני ואישוונרה|אל אגני ואישוונרה|אל אגני|"
+    "אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|"
+    "אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|הפרות ואינדרה|אל אינדרה|אל אינדרה|"
+    "אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|"
+    "אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל סומה, אינדרה ואלים אחרים|לאלים שונים|אל כל האלים|אל כל האלים|"
+    "אל כל האלים|אל כל האלים|אל פושן|אל פושן|אל פושן|אל פושן|אל פושן|אל פושן|אל אינדרה ואגני|אל אינדרה ואגני|"
+    "אל סרסוותי|אל האשווינים|אל האשווינים|אל השחר|אל השחר|אל המרוטים|אל מיטרה ווָרונה|אל אינדרה וורונה|אל אינדרה ווישנו|אל שמים וארץ|"
+    "אל סויטר|אל אינדרה וסומה|אל ברהספתי|אל סומה ורודרה|ברכת כלי המלחמה").split("|")
+assert len(B6_ADDRESSEES) == 75
+for _h in range(1, 76):
+    UNITS[f"RV6.{_h}"] = (P25, f"ריגוודה ו {_heb_num(_h)}: {B6_ADDRESSEES[_h - 1]}", "rv", (6, _h))
+B6_KEYS = [f"RV6.{_h}" for _h in range(1, 76)]
 # Round 9 run 3: the Aitareya Brāhmaṇa 7–8 whole (DCS; 7.13–18 = AB7, moved here from P4, which embeds it) and the
 # principal Upaniṣads (DCS / GRETIL), each its own project beside the Kaṭha (P8). kind "tsv": (path under ../sources,
 # first section from, to) – a base made by `convert` (convert_dcs, convert_gretil_up)
@@ -274,9 +291,9 @@ CHU_PARTS = ["א: ההברה, השיר, הנשימה", "ב: הנעימה שבכ�
 CHU_KEYS = [f"CHU{_i}" for _i in range(1, 9)]
 for _i, _t in enumerate(CHU_PARTS, 1):
     UNITS[f"CHU{_i}"] = (P24, "צְ'הָאנְדּוֹגְיָה אופנישד " + _t, "tsv", ("GRETIL/gretil_chu.tsv", _i, _i))
-BOOK_KEYS = {7: B7_KEYS, 2: B2_KEYS, 3: B3_KEYS, 4: B4_KEYS, 5: B5_KEYS}
+BOOK_KEYS = {7: B7_KEYS, 2: B2_KEYS, 3: B3_KEYS, 4: B4_KEYS, 5: B5_KEYS, 6: B6_KEYS}
 # the whole-book projects: their name rows "(RV 7)" / "(RV 2)" / "(RV 3)" and the stricter short licences apply to all
-RV_BOOK_PROJECTS = (P7, P9, P10, P21, P23)
+RV_BOOK_PROJECTS = (P7, P9, P10, P21, P23, P25)
 
 
 def expand_keys(ks):
@@ -289,7 +306,7 @@ def expand_keys(ks):
         if k == "CHU":  # the Chāndogya whole
             out += CHU_KEYS
             continue
-        m = re.fullmatch(r"(?:RV|B)([23457])(?:\.(\d+)-(\d+))?", k)
+        m = re.fullmatch(r"(?:RV|B)([2-7])(?:\.(\d+)-(\d+))?", k)
         if m:
             bk = int(m.group(1))
             a, b = (int(m.group(2)), int(m.group(3))) if m.group(2) else (1, len(BOOK_KEYS[bk]))
@@ -1145,6 +1162,7 @@ TRAPS = [
 
 
 # ---------------------------------------------------------------- renderings tables
+@functools.cache  # read once per run: verify asks for it at every line
 def _table(section_prefix):
     p = os.path.join(HERE, "renderings.md")
     out = []

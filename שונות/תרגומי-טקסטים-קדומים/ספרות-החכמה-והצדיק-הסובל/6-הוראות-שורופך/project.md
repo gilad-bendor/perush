@@ -125,7 +125,7 @@ Words (first occurrence; all checked against the drafted lines at the end, ★):
 | *šid*; *kišib*; *lal₃*; *u₂-lal₃*; *bur₁₂* | `מנה`; `חותם`; `דבש`; `עשב־דבש`; `עקר` | 103–105 | |
 | *{kuš}lu-ub₂*; *sug₄* | `שק־עור`; `ריק` | 106–107, 119–121 | temple corpus (`שקי־עור`); `כיס` reserved for *kīsu*. |
 | *gal-gal di* | `המדבר גדולות` | 107 | ↔ Ps 12:4. |
-| *silim dug₄* | `"שלום!" (אמר)` | 108 | `שלם` licensed by *silim*. |
+| *silim dug₄* | `האומר "בריא!"` (2026-12-23; was `"שלום!"`) | 108 | `שלם` licensed by *silim*. |
 | *kuš* | `עור` | 109 | |
 | *lil₂*; *na-ĝa₂-aḫ* | `כסיל`; `שוטה` | 111–112; 142 | §11.5 (`נבער` = *ḫu-ru-um*, not in 1–142). |
 | *u₂-gu de₂*; *de₂* | `איבד`; `שפך` | 111–112; 116 | |

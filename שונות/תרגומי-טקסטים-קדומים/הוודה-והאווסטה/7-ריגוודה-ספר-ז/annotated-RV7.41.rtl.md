@@ -142,8 +142,8 @@
 
 ### 6a
 `sám adhvarā́yoṣáso namanta`
-> יחד אל הטקס מתכופפים השחרים,
-- **פירוק:** `sám` – sám, תחילית ("יחד"); `adhvarā́ya` – adhvará- "טקס", יחסת הנתינה ("אל הטקס"); `uṣásaḥ` – uṣás- "שחר", נקבה רבים נושא ("השחרים"); `namanta` – √nam "התכופף", הווה בינוני 3 רבים ("מתכופפים").
+> יחד אל הטקס מתכופפות השחרים,
+- **פירוק:** `sám` – sám, תחילית ("יחד"); `adhvarā́ya` – adhvará- "טקס", יחסת הנתינה ("אל הטקס"); `uṣásaḥ` – uṣás- "שחר", נקבה רבים נושא ("השחרים"); `namanta` – √nam "התכופף", הווה בינוני 3 רבים ("מתכופפות").
 - **תרגומים:** גריפית': "To this our worship may all Dawns incline them, and come to the pure place like Dadhikrâvan. As strong steeds draw a chariot may they bring us hitherward Bhaga who discovers treasure."; גלדנר: "wie Dadhikrāvan der reinen (Opfer)stätte"; ג'מיסון: בתים 6–7 אולי טבעת עם בית 1, הבוקר; בית 6 מכניס את השחרים ומעביר לבית 7, שמקומו הטבעי הוא מזמור השחר ז 80.
 - **הערות:** √*nam* `התכופף` (ז 31.9c); *uṣás* `שחר` (renderings §3.2) – השחרים ברבים, שחר אחר שחר, הן אלות. *adhvará* `טקס`.
 

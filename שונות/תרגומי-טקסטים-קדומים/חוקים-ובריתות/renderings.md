@@ -339,7 +339,7 @@ and additions, binding for the translator unless it proposes otherwise with a re
 *armawant-* `הרה` ([equivalent] Exod 21:22); *šarḫuwanda* `את הבטן`; IGI `עין`; *ḫuša-*, *tarušḫa-* transliterated; PARĪSU `פָּרִיס`, ŠE `שעורים`; MUL `כוכב`; *penna-* `הסיע` (pair of *unna-* `נהג`); UZU Ì `שומן`, KUŠ `עור`; *ḫila-* `חצר`; *kappuwai-* `ספר`; *šeli-* `ערמה`; UR.GI₇ `כלב`, *LÚ UR.GI₇* `איש־הכלבים`; ŠAḪ `חזיר` (no other Hebrew; Lev 11:7 [absent] in the notes); Ì.ŠAḪ `שומן־חזיר`; NIM.LÀL `דבורים`, *kammara-* `ענן` (the swarm as a cloud), É.NIM.LÀL `כוורת`; BUBUTANU, *tapeššar* transliterated (cruxes); *išḫai-* `חייב` (the verb of *išḫiul* `חובה`); *kukkurš-* `קצץ`; *šer* `בעדו`; ÉSAG `אסם`, *ḫalki-* `תבואה`; *šunna-* `מילא`; *lukk-* `הצית`; *wete-* `בנה` (so *takš-* is now `התקין`, 315); *ar-* "arrive" `הגיע` (166; `בא` = *uwa-*); *nakkuš-* `נזק`; *taišzi-* `*מתבן*`; *etri(ya)-* `האכיל`; *ḫamešḫant-* `אביב`; IN.NU.DA `תבן`; the colophons: DUB `לוח`, QATI `תַּם` (vocalized by the coordinator), ŠU `יד`, PĀNI `לפני`, IŠṬUR `כתב`. Tags corrected: 204 *ILKU* ~ Aram. `הֲלָךְ` = [cognate loan]. Open: both colophons call this tablet "Tablet 2" (`2!`).
 
 ### 7.7 Merged from Sub1, HLPT (206 clauses; 2026-10-25; accepted by the coordinator unless said)
-HLPT follows HL1's Hebrew wherever the Hittite is the same. New: *DANNA* (Akk. *bēru*) `פרסה` (as the Akkadian love songs); *dammeli-* (land) `לא מעובד` (**coordinator**: the translator's `בְּתוּלִי` uses the reserved `בתולה`; [divergence] Deut 21:4 `אֲשֶׁר לֹא יֵעָבֵד`, PT § IV); *ḫapallašai-* `פגע (בראש)` (the ritual corpus's name row `ḫapall` for Ḫapalla anchored `ḫapall(?!aš)`); *karmalaššai-* `נָכֶה`; *kutruwai-* `העיד עדים`; *arawaḫḫ-* `פטר` (the verb of *arawa-* `פטור`); *punušš-* `שאל`; *ASĪRU* `אסיר` ([cognate via the Akkadogram]: *asīru* < *esēru* = `אסר`; checked); *3-ŠU* `פי שלושה`, *1-ŠU* `פעם אחת`; the minas `שתי מנים`, `שלושים מנה`; GAL (colophon) `שַׂר` (`שַׂר הסופרים`; `ראש` stays SAG.DU's).
+HLPT follows HL1's Hebrew wherever the Hittite is the same. New: *DANNA* (Akk. *bēru*) `פרסה` (as the Akkadian love songs); *dammeli-* (land) `לא מעובד` (**coordinator**: the translator's `בְּתוּלִי` uses the reserved `בתולה`; [divergence] Deut 21:4 `אֲשֶׁר לֹא יֵעָבֵד`, PT § IV); *ḫapallašai-* `פגע (בראש)` (the ritual corpus's name row `ḫapall` for Ḫapalla anchored `ḫapall(?!aš)`); *karmalaššai-* `נָכֶה`; *kutruwai-* `העיד עדים`; *arawaḫḫ-* `פטר` (the verb of *arawa-* `פטור`); *punušš-* `שאל`; *ASĪRU* `אסיר` ([cognate via the Akkadogram]: *asīru* < *esēru* = `אסר`; checked); *3-ŠU* `פי שלושה`, *1-ŠU* `פעם אחת`; the minas `שתי מנים`, `שלושים מנה`; GAL (colophon) `ראש` (`ראש הסופרים`; 2026-12-23, was `שַׂר`).
 
 **Review rulings (Sub1, after the consistency pass, 2026-10-25):** HL1 166 *ar- anda* `יגיעו זה אל זה` (`יחד` stays *takšan*'s); *arḫa-* keeps `גבול` (the Hittite boundary word is the real counterpart; HL2's boundary law HL 168–169 ↔ Deut 19:14 must check its own word); *karap-* keeps `טרף` (Ur-Namma's project-level reservation of `טרף` yields to the real counterpart, Exod 22:12). **Review rulings (Sub1, after the fidelity pass, 2026-10-25):** brackets – a Hebrew word is bracketed when the Hittite word's stem is restored (`[takk]u` → `[אם]`; a word with only its ending restored stays unbracketed, or is bracketed inside the word); words that the composite lacks and the Old Hittite version supplies get the recension tag `{נוסח קדום: …}` (guidelines §6.8 pattern; HL1 269); an edition's `?` is kept.
 
@@ -492,7 +492,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
-| `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar(?!-ši)` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
+| `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar(?!-ši\|-a[nš])` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
 | `ḫattuš(?!il)\|ḫa-at-tu-š(?!i-l)\|ḫa-at-〈tu〉-š` | `חַתּוּשָׁה` | | Ḫattuša, the capital (the Hittite name); not the king Ḫattušili (`(?!il)`, 2026-12-21: the prayers' row `חַתּוּשִׁילִי`). |
 | `\{uru\}lu(?:w\|y\|ī)` | `לוּוִיָּה` | ★ | Luwiya (unvocalized `לוויה` = funeral). |
 | `arinn` | `אֲרִינָּה` | | |
@@ -578,7 +578,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:היכל\|היכלות)(?![א-ת])` | `é\.gal` | `היכל` only for *É.GAL* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:זקנים\|זקני\|זקן)(?![א-ת])` | `šu\.gi\|greis\|mekkešš` | `זקנים` only for *LÚ.MEŠ ŠU.GI* (Deut 21:3) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שכב\|ישכב\|ישכבו\|שוכב\|שוכבים\|שוכבת\|שוכבות\|שכבה\|תשכב\|שכבו\|לשכב)(?![א-ת])` | `\bšeš-(?!š)\|\bšeš(?:k\|zi\|ten\|ta\b\|un\b)\|\bše-eš-(?!š)\|šašt\|(?<![\w=])šaš\b\|šašzi\|šešzi\|šeški\|šiš=?k\|šešk\|(?<!ù ")(?<!šeš ")(?<!šeš-šu ")schlafen\|šēš` | `שכב` only for *šeš-* |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:לפנים)(?![א-ת])` | `karū\|karu\b\|karupat` | `לפנים` only for *karū* (F2) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:לפנים)(?![א-ת])` | `karū\|karu\b\|karupat\|karuwa\b` | `לפנים` only for *karū* (F2) |
 | `(?<![א-ת])(?!ו?למחצה(?![א-ת]))ו?(?:ש\|כש)?[בלהמכ]?(?:מחץ\|ימחץ\|ימחצו\|מחצו\|מוחץ\|מחצה\|ימחצנו)(?![א-ת])` | `walḫ\|walaḫ\|walḫ=\|gul-aḫ\|gulaḫ\|\bgul-(?:u\|an)` | `מחץ` only for *walḫ-* (`למחצה` "half" exempted 2026-11-14, Round 8 run 5) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:פיצה\|יפצה\|יפצו\|פיצוי\|פיצויים\|פצה)(?![א-ת])` | `šarnink\|šarnikz\|šar=nink` | `פיצה` only for *šarnink-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:בן חורין\|בת חורין\|בני חורין\|בנות חורין)(?![א-ת])` | `ellu\|elletu\|el-lum\|el-li\|el-le\|araw\|arauw\|\bfrei\b` | `בן חורין` only for *ELLUM* / *arawanni-* |
@@ -603,7 +603,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | F12 | `naḫḫanteš\|na-aḫ-ḫa-an-te-eš` | `יראים` | *naḫḫanteš ešten* "be fearful" = `הֱיוּ יְרֵאִים` (IN) |
 | F13 | `sag\.du-?aš wa-?aš-?túl\|sag\.duaš waštul` | `חטא[ ־]ראש` | *SAG.DU-aš waštul* "a sin of the head" = `חֵטְא־רֹאשׁ` (IN) |
 | F14 | `sag\.du-?aš (?:úš-?tar\|uštar\|ag-?ga-?tar\|aggatar\|akkatar)` | `מות[ ־]ראש` | *SAG.DU-aš ÚŠ-tar* / *akkatar* "death of the head" = `מוֹת־רֹאשׁ` (IN) |
-| F16 | `paḫ(?:ḫa)?(?:š\|šša)nu(?:w)?ant\|pa-aḫ-(?:ḫa-aš-)?ša-nu` | `נשמרים` | *paḫḫaššanuwanteš ešten* "be on your guard" = `הֱיוּ נִשְׁמָרִים` (IN) |
+| F16 | `paḫ(?:ḫa)?(?:š\|šša)nu(?:w)?ant\|pa-aḫ-(?:ḫa-aš-)?ša-nu` | `נשמרים` | *paḫḫaššanuwanteš ešten* "be on your guard" = `הֱיוּ נִשְׁמָרִים` (IN) [keys: IN] |
 
 Formulas F1–F11 are tried on the flat composite and, for the composite texts (HL2, IN: TLHdig's hyphenated
 transliteration), also on its folded form (`ták-ku` → `takku`, `ḫu-u-ur-ki-il` → `ḫurkil`, `pa-a-i` → `pai`; `hittite_tools.py`
@@ -680,3 +680,10 @@ The F1, F2, F4, F5, F7, F9 alternatives and F11 were added for that 2026-10-25 (
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - Sum. *nesaĝ* `ביכורים` (was `ראשית`; `בכור`, Deut 21:17, is another word): the Laws of Ur-Namma 155. Confirmed: *dam tuku* `נשא אשה` (now the hymns and myths too).
 - Hitt. *karš-* of a tree or a vine `כרת` (was `חתך`; the rites, the Hittite Gilgameš, Silver): HL2 104.1, 113.1; of a field or an animal it stays `חתך`.
+
+## 9. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- Hitt. *karāp-* "devour" `זלל` (was `יטרוף`; `טרף` stays reserved for Exod 22:12 in the apparatus; the prayers, Ḫedammu, Telipinu): HL1 430, 496.
+- Hitt. GAL of an office `ראש` (was `שַׂר`; the prayers, the myths, the kings' texts): HLPT col1.
+
+**2026-12-23 harmonization (after Round 12):** *uzzatu* `זעם` (was `עברה`, *libbātu*'s word), singular in Hebrew: LH epilogue 3546′–3547′ `בזעמה / הגדול` (`reports/round-12/harmonization-batch-A.md`).

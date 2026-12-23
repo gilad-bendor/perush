@@ -458,8 +458,8 @@
 
 ### 1:117
 `n=at garāpi`
-> ואותם בולע.
-- **פירוק:** `n=at` – "and them" ("ואותם"); `garāpi` – karap- "devour", pres. 3sg ("בולע").
+> ואותם זולל.
+- **פירוק:** `n=at` – "and them" ("ואותם"); `garāpi` – karap- "devour", pres. 3sg ("זולל").
 
 ### 1:118
 `1 {TÚG}kureššar … [ ... ] INA {GIŠ}BANŠUR kitta`
