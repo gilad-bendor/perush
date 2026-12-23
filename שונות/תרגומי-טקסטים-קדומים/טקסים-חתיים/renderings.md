@@ -259,3 +259,7 @@ wife" in a woman's prayer, 235, 248 *šuppa-*, 257; AM2 17 *arḫa arai-*.
 | AM 86 | ok | `ואותה העכבר הקטן הזה אל ההרים הגבוהים, אל העמקים העמוקים, אל הדרכים הארוכות יישא!"` |
 | AM 95 | err | `ואת העז לאֲלַוַּיְמִי מקריבה:` |
 | AM2 11 | ok | `וכך יטוהר גם גוף המלך מן האיסור, מן התועבה, מן הטומאה, מן ה… של האנשים הרעים!` |
+
+## R6. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- *šarā dā-* "pick up" `הרים` (was `ולמעלה – לא לוקח`): AS 62.

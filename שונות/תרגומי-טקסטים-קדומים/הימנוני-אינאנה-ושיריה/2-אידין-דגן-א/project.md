@@ -88,7 +88,7 @@ Checked and left: no cult prostitution and no castration are claimed; whose bloo
 **Open points**
 - 4 *sug₄*: the folder has it as "be full" and "be empty"; `*מילאה*` stays starred. 6 (198): who enters whose Egal-maḫ; *-a-ni* and *-da-* decide nothing. 7 (72): no second occurrence. 2 could still be ETCSL's "servants".
 - 143: what she "sets" is not said. 177 *-da-* is left untranslated (noted). 219 (= the variants of 149, 162) *šir₃-ra … ĝal₂* stays starred.
-- 103 `מצטננת` also reads "catches a cold" in today's Hebrew; it is the folder's word for *ni₂ te-en* (TH 429, 459; Enlil in the E-kur 76), so it was not changed here alone. One decision for the four places: perhaps `מצננת את עצמה`.
+- 103 `מצטננת` also reads "catches a cold" in today's Hebrew; it is the folder's word for *ni₂ te-en* (TH 429, 459; Enlil in the E-kur 76), so it was not changed here alone. One decision for the four places: perhaps `מצננת את עצמה`. [2026-12-23: decided so, `../renderings.md` §6.]
 - **DID1 15**, its note quotes IDA 190 as `טיפוח נאמן מעלה`: now `יעלה`.
 
 **Proposals**

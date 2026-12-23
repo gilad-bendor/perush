@@ -122,7 +122,7 @@ Lemmas: ETCSL's TEI lemmas and ORACC Q000334 (citation form, morph). "Lines" = E
 | *nir-gam-ma*; *šidim* | קמרון; בנאי | | | 346, 347 |
 | *guru₃*; *sun₄*; *za-gin₃*; *la₂*; *keše₂* | הרים; זקן; ספיר; תלה / מתח; קשר | | | 349, 350, 378, 414, 450 |
 | *u₂-šim*; *u₂-numun* | מספוא; עשב האחו | | | 255, 351, 353, 361 |
-| *maš₂-anše*; *šeg₉*, *šeg₉-bar*; *me-te* | חיות; אילי־בר, עזי־בר? (2026-10-23 harmonization, was יעלים); עדי | | | 352, 353, 384 |
+| *maš₂-anše*; *šeg₉*, *šeg₉-bar*; *me-te* | בהמות [2026-12-23, corpus §11]; אילי־בר, עזי־בר? (2026-10-23 harmonization, was יעלים); עדי | | | 352, 353, 384 |
 | *ur-saĝ*; *piriĝ*; *a₂-tuku*; *ḫur-saĝ* | גיבור; לביא; בעל הכוח; הר | | | 354–356, 374, 430 |
 | *tur₃*; *amaš*; *i₃*; *gara₂*; *saĝ … šum₂* | רפת; דיר; שמן; שמנת; נתן מן המובחר | [equivalent] ↔ ד:ד | | 358, 359 |
 | *ki ninda gu₇ diĝir-re-e-ne* | מקום אכילת הלחם של האלים | | As G&S 28. | 360 |
@@ -191,7 +191,7 @@ The ★ rows above were followed (the appointment formula in 239; *ĝar*, *gub*,
 | *X(-e) nam-mi-ib-dib* | אל X עבר | | | 210, 219 |
 | *ki kug ki kal-kal-la-aš me maḫ šu ti-a* | המקום הטהור, המקום היקר ויקר – את הַ־מֶה הנשגבים קיבל | | | 138, 172 |
 | *{d}en-lil₂ lugal kur-kur-ra-ra nibru{ki}-še₃ ḫe₂-na-ab-tum₂* | לאנליל, מלך כל הארצות – אל ניפור – יובילו! | | Decision 27. | 130, 247 |
-| *iri nu-tuku(-ra) e₂ nu-tuku-ra … mar-tu maš₂-anše saĝ-e-eš mu-ni-rig₇* | לאשר אין לו עיר, (לאשר) אין לו בית, … למרטו – חיות העניק במתנה | [equivalent] ↔ ד:כ | | 131–132, 248–249 |
+| *iri nu-tuku(-ra) e₂ nu-tuku-ra … mar-tu maš₂-anše saĝ-e-eš mu-ni-rig₇* | לאשר אין לו עיר, (לאשר) אין לו בית, … למרטו – בהמות העניק במתנה | [equivalent] ↔ ד:כ | | 131–132, 248–249 |
 | *nun gal kalam-ma(-na) e₃-a-ra* | לנסיך הגדול, שיצא אל ארצו / אל הארץ | | | 133, 140, 189 |
 | *ud e₃-ta ud šu-uš* | מצאת היום עד בוא היום | [equivalent] ↔ מלאכי א:יא | G&S 187 with *ud*. | 193 |
 | *X um-ma-te* | כשאגש אל X | | *teĝ₃* = `נגש`. | 90–92 |
@@ -267,14 +267,14 @@ The ★ rows above were followed (the appointment formula in 239; *ĝar*, *gub*,
 | *an-zag* | קצה השמים | [equivalent] ↔ דברים ד:לב | | 127 |
 | *kug-sig₁₇*; *kug-babbar*; *kug*; *urud*; *nagga*; *zabar*; *za-gin₃*; *gug* | זהב; כסף; כסף; נחושת; בדיל; ארד; ספיר; אודם | [equivalent] ↔ ישעיהו ס:יז; במדבר לא:כב; שמות כח:יז | Decision 35. | 114, 129, 228, 231, 232, 246 |
 | *bal-še₃ ak*; *tum₂* | לחליפין עשה; הוביל | | | 129, 130, 247 |
-| *tuku* (*nu-tuku*); *maš₂-anše*; *saĝ-e-eš rig₇* | אשר (אין) לו; חיות; העניק במתנה | | | 131, 132, 248, 249 |
+| *tuku* (*nu-tuku*); *maš₂-anše*; *saĝ-e-eš rig₇* | אשר (אין) לו; בהמות; העניק במתנה | | | 131, 132, 248, 249 |
 | *u₅*; *šar₂*; *niĝ₂-daĝal*; *zag ša₄* | רכב; רבים (מספור) / לרבבות; מרחב; *ראשון* | | *šar₂* tagged. | 135–137, 206 |
 | *kal*; *šu ti* | יקר; קיבל | | | 138, 145, 172, 203 |
 | *dag*; *agrun*; *ki-gub* | מעון; דביר; מקום עמידה | [equivalent] ↔ מלכים א ו:ה | | 146, 147 |
 | *li*; *u₂* | ברוש; צמח | | Decision 32. | 149 |
 | *ki-en-DU*; *kun-saĝ*; *kar* | אפיק־המים?; מדרגות־הכניסה; רציף | | | 150–152 |
 | *a-da-min₃ (e)*; *sag₃* | ויכוח (אומר); מכות … מכים | | | 162, 164 |
-| *ki-šar₂*; *te-en* | תבל; הצטנן | | | 167 |
+| *ki-šar₂*; *ni₂ te-en* | תבל; צינן את עצמו [2026-12-23, corpus §11] | | | 167 |
 | *še-er-ka-an dug₄* | מעוטר | | | 171 |
 | *ur-saĝ*; *saĝ il₂* | גיבור; ראש נושא | [equivalent] ↔ תהלים קי:ז | | 175, 224 |
 | *gam₄-gam{mušen}*; *dar{mušen}*; *{d}ḫa-ia₃{mušen}*; *mu₇* | ציפור־הגמגם; ציפור־הדר; טווס?; המיה | [equivalent] ↔ מלכים א י:כב | Decision 36. | 187, 228–230 |

@@ -128,8 +128,8 @@
 
 ### 4.1
 `2 TU-U-DÌ-IT-TUM AN.BAR KÙ.SI₂₂ GAR.RA 2 GAG AN.BAR 2 ḫal-wa-né-eš KÙ.BABBAR`
-> שתי כְּבֵנוֹת של ברזל, מצופות זהב; שתי יתדות של ברזל; שני ריטונים של כסף;
-- **פירוק:** `TU-U-DÌ-IT-TUM` – TUDITTUM "dress-pin, pectoral" (Akk.) ("כְּבֵנוֹת"); `AN.BAR` – AN.BAR "iron" ("של ברזל"); `KÙ.SI₂₂ GAR.RA` – KÙ.SI₂₂ "gold" + GAR.RA "overlaid" ("מצופות זהב"); `GAG` – GAG "peg" ("יתדות"); `AN.BAR` – AN.BAR "iron" ("של ברזל"); `ḫal-wa-né-eš` – ḫalwani- "rhyton" ("ריטונים"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("של כסף").
+> שתי סיכות של ברזל, מצופות זהב; שתי יתדות של ברזל; שני ריטונים של כסף;
+- **פירוק:** `TU-U-DÌ-IT-TUM` – TUDITTUM "dress-pin, pectoral" (Akk.) ("סיכות"); `AN.BAR` – AN.BAR "iron" ("של ברזל"); `KÙ.SI₂₂ GAR.RA` – KÙ.SI₂₂ "gold" + GAR.RA "overlaid" ("מצופות זהב"); `GAG` – GAG "peg" ("יתדות"); `AN.BAR` – AN.BAR "iron" ("של ברזל"); `ḫal-wa-né-eš` – ḫalwani- "rhyton" ("ריטונים"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("של כסף").
 
 ### 4.2
 `2 GAL KÙ.BABBAR 2 e-et-ma-ri-e-eš KÙ.BABBAR 2 e-et-ma-ri-iš ZABAR`
@@ -283,10 +283,10 @@
 
 ### 8.3
 `1-NU-TIM TU-DÌ-IT-TUM KÙ.BABBAR ki-i ŠA MUNUS-TIM 1 TÚG 1-NU-TIM {TÚG}GÚ.È.A`
-> מערכת אחת של כְּבֵנוֹת כסף – הללו של אשה. בגד אחד; מערכת אחת של מעיל;
-- **פירוק:** `1-NU-TIM` – IŠTĒNŪTIM "one set" (Akk.) ("מערכת אחת"); `TU-DÌ-IT-TUM` – TUDITTUM "dress-pin, pectoral" (Akk.) ("כְּבֵנוֹת"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `ki-i` – kā- "this", n. pl. ("הללו"); `ŠA MUNUS-TIM` – ŠA MUNUS-TIM "of a woman" ("של אשה"); `TÚG` – TÚG "garment" ("בגד"); `1-NU-TIM` – IŠTĒNŪTIM "one set" (Akk.) ("מערכת אחת"); `{TÚG}GÚ.È.A` – {TÚG}GÚ.È.A "tunic, robe" ("מעיל").
+> מערכת אחת של סיכות כסף – הללו של אשה. בגד אחד; מערכת אחת של מעיל;
+- **פירוק:** `1-NU-TIM` – IŠTĒNŪTIM "one set" (Akk.) ("מערכת אחת"); `TU-DÌ-IT-TUM` – TUDITTUM "dress-pin, pectoral" (Akk.) ("סיכות"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `ki-i` – kā- "this", n. pl. ("הללו"); `ŠA MUNUS-TIM` – ŠA MUNUS-TIM "of a woman" ("של אשה"); `TÚG` – TÚG "garment" ("בגד"); `1-NU-TIM` – IŠTĒNŪTIM "one set" (Akk.) ("מערכת אחת"); `{TÚG}GÚ.È.A` – {TÚG}GÚ.È.A "tunic, robe" ("מעיל").
 - **הקבלה:** [divergence] ↔ `לֹא יִהְיֶה כְלִי גֶבֶר עַל אִשָּׁה` (דברים כב:ה) – מה שהתורה אוסרת על אשה הוא כאן תלבושתה של אֵלה.
-- **הערות:** לאֵלה מכינים שתי מערכות: בגדי אשה עם כְּבֵנוֹת, ובגדי איש עם קשת, אשפה, גרזן וסכין. השורות אינן מסבירות מדוע.
+- **הערות:** לאֵלה מכינים שתי מערכות: בגדי אשה עם סיכות, ובגדי איש עם קשת, אשפה, גרזן וסכין. השורות אינן מסבירות מדוע.
 - **הערת שוליים:** לאֵלה אחת – מערכת של בגדי אשה ומערכת של בגדי איש וכלי נשק. דברים כב:ה אוסר את הערבוב הזה בדיוק: "לא יהיה כלי גבר על אשה".
 
 ### 8.4
@@ -398,8 +398,8 @@
 
 ### 9.12
 `ú-e-el-lu-wa-az ne-pí-ša-az ták-na-az`
-> מן הכר, מן השמים, מן הארץ
-- **פירוק:** `ú-e-el-lu-wa-az` – wellu- "meadow", abl. ("מן הכר"); `ne-pí-ša-az` – nepiš- "heaven", abl. ("מן השמים"); `ták-na-az` – tekan "earth", abl. ("מן הארץ").
+> מן הַכַּר, מן השמים, מן הארץ
+- **פירוק:** `ú-e-el-lu-wa-az` – wellu- "meadow", abl. ("מן הַכַּר"); `ne-pí-ša-az` – nepiš- "heaven", abl. ("מן השמים"); `ták-na-az` – tekan "earth", abl. ("מן הארץ").
 - **הערות:** כנראה אין יודעים היכן האֵלה נמצאת, ולכן פותחים לה דרכים מכל מקום שבו אֵלים יכולים להיות.
 
 
@@ -1098,8 +1098,8 @@
 
 ### 24.4
 `a-ru-na-az ḫa-a-ri-ia-az ú-e-el-lu-wa-az uš-ša-ru-un-ta-az`
-> מן הים, מן העמק, מן הכר, מן הָאוּשַּׁרוּנְטָה,
-- **פירוק:** `a-ru-na-az` – aruna- "sea", abl. ("מן הים"); `ḫa-a-ri-ia-az` – ḫariya- "valley", abl. ("מן העמק"); `ú-e-el-lu-wa-az` – wellu- "meadow", abl. ("מן הכר"); `uš-ša-ru-un-ta-az` – uššarunta-, a feature of the land (a spring?), abl. ("מן הָאוּשרונטה").
+> מן הים, מן העמק, מן הַכַּר, מן הָאוּשַּׁרוּנְטָה,
+- **פירוק:** `a-ru-na-az` – aruna- "sea", abl. ("מן הים"); `ḫa-a-ri-ia-az` – ḫariya- "valley", abl. ("מן העמק"); `ú-e-el-lu-wa-az` – wellu- "meadow", abl. ("מן הַכַּר"); `uš-ša-ru-un-ta-az` – uššarunta-, a feature of the land (a spring?), abl. ("מן הָאוּשרונטה").
 
 ### 24.5
 `ne-pí-ša-az ták-na-az IŠ-TU 7 KASKAL{MEŠ} Ù IŠ-TU 7 KA.GÌR-ia`

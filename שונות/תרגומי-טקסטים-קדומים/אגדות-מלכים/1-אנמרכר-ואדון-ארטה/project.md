@@ -142,7 +142,7 @@ All four parts drafted and reviewed (three passes each) on 2026-10-21; `translat
 | 71 | kiĝ₂-gi₄-a inim zu | שליח – יודע דבר | `וַיִּשְׁלַח יַעֲקֹב מַלְאָכִים לְפָנָיו אֶל עֵשָׂו אָחִיו` (בראשית לב:ד) | equivalent | The messenger as envoy; `מַלְאָךְ` reserved. |
 | 75 | šušin{ki}-e kur an-ša₄-an{ki} | שׁוּשַׁן – עד ארץ אַנְשָׁן | `וַאֲנִי הָיִיתִי בְּשׁוּשַׁן הַבִּירָה` (נחמיה א:א) | equivalent | Susa in its biblical form. |
 | 78 | saḫar-ra … gur₄-gur₄-e | בעפר – לפניה יתרפסו | `וְאֹיְבָיו עָפָר יְלַחֵכוּ` (תהלים עב:ט) | equivalent | Submission in the dust; *saḫar* = Akk. *eperu* ~ `עָפָר`. |
-| 98 | ud te-en-e | כשיקרב צינון היום | `מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם` (בראשית ג:ח) | equivalent | "The cool of the day" = evening (our proposal). |
+| 98 | ud te-en-e | כשתקרב צינת היום | `מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם` (בראשית ג:ח) | equivalent | "The cool of the day" = evening (our proposal). |
 | 103 | zi-pa-aĝ₂-ĝa₂ niĝ₂-suḫ₁₀-bi | של גרגרותי – התכשיט אתה | `וַעֲנָקִים לְגַרְגְּרֹתֶךָ` (משלי א:ט) | equivalent | The necklace of the throat. |
 | 106 | … ba-ra-an-pad₃ | … [מן החיל] מצא | `כְּכֹל אֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים כֵּן עָשָׂה` (בראשית ו:כב) | equivalent | Execution in the words of the command (71 → 106). |
 | 115 | iri-bi ir₇-saĝ{mušen}-gin₇ ĝiš-bi-ta na-an-na-ra-ab-dal-en | פן את עירו – כיונת־בר מעצה – אעיף | `פֶּן נָפוּץ עַל פְּנֵי כָל הָאָרֶץ` (בראשית יא:ד); `וַיָּפֶץ יְהוָה אֹתָם מִשָּׁם עַל פְּנֵי כָל הָאָרֶץ` (בראשית יא:ח) | divergence | The scattering of a city's people as a king's threat; the verb is "fly" (*dal*), `פוץ` reserved. |
@@ -300,7 +300,7 @@ All four parts drafted and reviewed (three passes each) on 2026-10-21; `translat
 ### Proposals for the corpus renderings (EA3)
 - *ur* `כלב` (457–475; and 290); *ur-gir₁₅* `כלב` (138): two Sumerian words, one Hebrew – recorded.
 - The sceptre strings 340–346 (for 382–388, 409–411): `'בשרביטי – שורשו: הַ־מֶה של הנסיכות;` / `ענפיו – על כולבה –
-  לצל עושה;` / `בענפיו המנצנצים – במקדש אאנה –` / `אִינַנָּה הטהורה – מצטננת בהם;` / `את השרביט – כשיקטום (ממנו) –
+  לצל עושה;` / `בענפיו המנצנצים – במקדש אאנה –` / `אִינַנָּה הטהורה – מצננת בהם את עצמה;` / `את השרביט – כשיקטום (ממנו) –
   בידו יהיה!` / `כמחרוזת אודם, כמחרוזת סַפִּיר – בידו יהיה!` / `אדון ארטה – לפניי – יוביל!' – אמור לו!"`.
 - *ĝidru* `שרביט`; *gi* `קנה`; *gi su-lim* `קנה־הזוהר`; *im* `טיט`; *dub* `לוח`; *gi-gag* `קולמוס־הקנה`; *munu₄*
   `מַלְת`; *lidga* `מידת־הלִידְגָּה`; *šag₄-ĝar* `רעב`; *šag₄-tam* `שַׁגְתָּם`; *ra₂-gaba* `צִיר` (was `רַכָּב`; harmonization 2026-10-21, always vocalized); *aĝrig*

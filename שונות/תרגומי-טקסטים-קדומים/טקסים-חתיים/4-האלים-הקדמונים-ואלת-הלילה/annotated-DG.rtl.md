@@ -317,9 +317,9 @@
 
 ### 13.1
 `{D}a-du-un-tar-ri-in {LÚ}ḪAL {D}zu-ul-ki-in {MUNUS}ENSI`
-> את אַדוּנְטַרִּי הבוחן, את זוּלְקִי השואלת,
-- **פירוק:** `{D}a-du-un-tar-ri-in` – {D}Aduntarri, acc. ("אדונטרי"); `{LÚ}ḪAL` – {LÚ}ḪAL "diviner" (= {LÚ}AZU) ("הבוחן"); `{D}zu-ul-ki-in` – {D}Zulki, acc. ("זולקי"); `{MUNUS}ENSI` – {MUNUS}ENSI, a woman who inquires of the gods ("השואלת").
-- **הערות:** גם בין האֵלים הקדמונים יש בוחן ושואלת: אנשי המקצוע של הטקס למעלה פונים אל בני מקצועם למטה.
+> את אַדוּנְטַרִּי הבוחן, את זוּלְקִי המגידה,
+- **פירוק:** `{D}a-du-un-tar-ri-in` – {D}Aduntarri, acc. ("אדונטרי"); `{LÚ}ḪAL` – {LÚ}ḪAL "diviner" (= {LÚ}AZU) ("הבוחן"); `{D}zu-ul-ki-in` – {D}Zulki, acc. ("זולקי"); `{MUNUS}ENSI` – {MUNUS}ENSI, a woman who inquires of the gods ("המגידה").
+- **הערות:** גם בין האֵלים הקדמונים יש בוחן ומגידה: אנשי המקצוע של הטקס למעלה פונים אל בני מקצועם למטה.
 
 ### 13.2
 `{D}ir-pí-ti-ga-an ták-na-aš EN-an {D}na-ra-a-an`
@@ -483,8 +483,8 @@
 
 ### 17.3
 `{D}zu-ul-ki-in 〈〈ŠA〉〉 {MUNUS}ENSI {D}ir-pí-ti-ga-an`
-> זוּלְקִי השואלת, אִירְפִּיטִיגָה,
-- **פירוק:** `{D}zu-ul-ki-in` – {D}Zulki, acc. ("זולקי"); `{MUNUS}ENSI` – {MUNUS}ENSI, a woman who inquires of the gods ("השואלת"); `{D}ir-pí-ti-ga-an` – {D}Irpitiga, acc. ("אירפיטיגה").
+> זוּלְקִי המגידה, אִירְפִּיטִיגָה,
+- **פירוק:** `{D}zu-ul-ki-in` – {D}Zulki, acc. ("זולקי"); `{MUNUS}ENSI` – {MUNUS}ENSI, a woman who inquires of the gods ("המגידה"); `{D}ir-pí-ti-ga-an` – {D}Irpitiga, acc. ("אירפיטיגה").
 
 ### 17.4
 `{D}na-ra-a-an {D}na-am-ša-ra-an {D}mi-in-ki-in`

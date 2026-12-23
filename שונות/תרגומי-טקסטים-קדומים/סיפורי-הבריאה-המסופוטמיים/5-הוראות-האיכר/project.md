@@ -56,7 +56,7 @@ Gen 3:17–19 (the toil of the ground — here no curse: farming is a god-given 
 9. ***lillan*** (70) `מְלִילָה`: the sound resemblance *lillan* / `מְלִילָה` is accidental (noted); `שִׁבֹּלֶת` is the neutral alternative.
 10. ***dur₂-dur₂*** (100) `להושיב` (literal "make sit") vs ETCSL "make trample"; ***ud 5-am₃*** (96) "five days" vs ETCSL "a few days"; ***ud šu₂-uš-e*** (88) `בבוא היום` (corpus) vs ETCSL "daily".
 11. **34** *na-du-un*: `לא תלך` (warning) – or prohibitive `אל תלך` (the rule *na-* = `אַל`)?
-12. **One root for two Sumerian words:** *te-en* `הצטנן` (proverbs; here 108) and *sed₄* D `צינן` (S&W); *tu-lu* `רפה` (here, E&Nm) and *ḫu-nu* `רפה` (S&W); *ḫa-za* `החזיק` and *kalag* `חזק` (both here, 20/34 and 21).
+12. **One root for two Sumerian words:** *te-en* `הצטנן` (proverbs; here 108 [2026-12-23: *ud te-en* `צינת היום`, corpus §11]) and *sed₄* D `צינן` (S&W); *tu-lu* `רפה` (here, E&Nm) and *ḫu-nu* `רפה` (S&W); *ḫa-za* `החזיק` and *kalag* `חזק` (both here, 20/34 and 21).
 13. ***ḫa-za*** `החזיק` (Inana's Descent) – or `אָחַז` [cognate, if *ḫa-za* is the loan of *aḫāzu*], which S&W uses for *dab₅*?
 14. ***bulug*** `מַרְצֵעַ` here (a copper tool) vs EWO `יָתֵד` (a peg); and *gag* `יָתֵד` here (= Inana's Descent) – so EWO's *bulug* and this *gag* share `יתד`.
 15. **Uncertain lines** translated with `?` or *italics* and the alternatives in the apparatus: 8, 10–11, 13, 28, 33, 35, 42, 45, 47, 56, 59, 71–72, 79, 83, 91, 97, 101, 106.
@@ -86,7 +86,7 @@ The third text of Round 3 run 1. New terms a later Sumerian (or Akkadian) farmin
 | *mar-gid₂-da*; *mur* | עגלה; מספוא | [equivalent] ↔ ישעיהו כח:כז–כח | 93, 94 | |
 | *sur₁₂*; *ĝiš-ba₉-ra₂*; *ba₉-ra₂* | גורן; מורג; דש / פתח | [equivalent] ↔ ישעיהו מא:טו | 96–101 | §9.3 confirmed (EWO 282 `גֹּרֶן?` now certain in context). |
 | *nir* | זרה (vocalized `נִזְרְתָה`) | [equivalent] ↔ רות ג:ב | 103, 107 | |
-| *te-en* (of the day) | הצטנן | [equivalent] ↔ בראשית ג:ח | 108 | Proverbs; open decision 12. |
+| *ud te-en* | צינת היום [2026-12-23, corpus §11] | [equivalent] ↔ בראשית ג:ח | 108 | Proverbs; open decision 12. |
 | measures: *gur*, *ban₂*, *iku*, *nindan*, *šu-si* | כֹּר (open decision 3, settled); בָּאן; אִיקוּ; נִינְדָּן; אצבע | | 26–29, 46, 50–51, 73 | |
 
 ## Key findings for the commentary
@@ -153,7 +153,7 @@ The third text of Round 3 run 1. New terms a later Sumerian (or Akkadian) farmin
 | 100 | *gud dur₂-dur₂-ru-da-zu-ne* | כשאתה עומד להושיב את השוורים | `לֹא תַחְסֹם שׁוֹר בְּדִישׁוֹ` (דברים כה:ד) | [absent] | Threshing with oxen; no command to let the threshing ox eat (the cart oxen are fed, 94). |
 | 103 | *sizkur₂ še nu-nir-ra dug₄-ga-ab* | את תפילת השעורה שלא נִזְרְתָה – אמור! | `הִנֵּה הוּא זֹרֶה אֶת גֹּרֶן הַשְּׂעֹרִים הַלָּיְלָה` (רות ג:ב) | [equivalent] | Winnowing barley on the threshing floor, with prayer in the evening and at night (108). |
 | 107 | *ud še ba-e-nir-ra ĝidru-še₃ nu₂-a-ab* | ביום שהשעורה נִזְרְתָה – אל השרביט הַשְׁכֵּב! | `וַיָּמָד שֵׁשׁ שְׂעֹרִים` (רות ג:טו) | [equivalent] | Measuring the winnowed barley. |
-| 108 | *sizkur₂ a₂ ud te-en ĝi₆-ba dug₄-ga-ab* | את התפילה – לעת שהיום מצטנן, בלילה – אמור! | `מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם` (בראשית ג:ח) | [equivalent] | "The cooling of the day" = the evening breeze. |
+| 108 | *sizkur₂ a₂ ud te-en ĝi₆-ba dug₄-ga-ab* | את התפילה – לעת צינת היום, בלילה – אמור! | `מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם` (בראשית ג:ח) | [equivalent] | "The cooling of the day" = the evening breeze. |
 | 108 | *ud … ĝi₆-ba* | היום … בלילה | `וְיוֹם וָלַיְלָה לֹא יִשְׁבֹּתוּ` (בראשית ח:כב) | [equivalent] | Day and night in one line. |
 | 110 | *na de₅-ga {d}nin-urta dumu {d}en-lil₂-la₂-ke₄* | העצה שנתן נִינוּרְתָּה, בְּנוֹ שֶׁל אֶנְלִיל | `וְיִסְּרוֹ לַמִּשְׁפָּט אֱלֹהָיו יוֹרֶנּוּ` (ישעיהו כח:כו) | [equivalent] | The farmer's work as a god's instruction; the whole sequence of Isa 28:23–29 (see Key findings). |
 | 110 | (same) | (same) | `גַּם זֹאת מֵעִם יְהוָה צְבָאוֹת יָצָאָה הִפְלִא עֵצָה הִגְדִּיל תּוּשִׁיָּה` (ישעיהו כח:כט) | [equivalent] | The parable's last line = the text's colophon; since the 2026-10-23 harmonization in the same word too (`עצה`). |

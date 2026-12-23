@@ -69,7 +69,7 @@ transliterated `תַּרְנוּ`, `תַּרְנוּזָה`, `תַּרְנוּא
 - NU.SIG₅-*du*: `לא יהיו טובים` → **`יהיו לא טובים`**: the wish is *for* the sign NU.SIG₅, not against SIG₅; `לא יהיו טובים` reads as a forecast.
 - *ta* `טָה` → **`תָּה`** (*t* is `ת` in every Hittite text). ER / *ariya-*: `שאל באות` is *ariya-*'s; the Sumerogram ER(-*ta*, -*war*, -TUM) writes *wek-* / ERIŠTU: `ביקש`, `בקשה`, `שאלת האות`.
 - *ēpta* IGI-*wa*: the subject is **Ammattalla** (nominative), not the god (OA 25, 251, 360): `ושאַמַּתַּלָּה את עיני הָאֵל תפסה`; note and footnote give HPM's two explanations.
-- {D}KAL `אֵל הַמָּגֵן`, {NA₄}*ḫekur* `בית־הצוק`, TUDITTUM `כבנה`, AYARU `פרח`, AŠ.ME `שמשה`, IKRUB `נדר`: confirmed. (AZ and PD have `סיכה` for TUDITTUM: a split for the lead.)
+- {D}KAL `אֵל הַמָּגֵן`, {NA₄}*ḫekur* `בית־הצוק`, TUDITTUM `כבנה` [2026-12-23: now `סיכה`, `../renderings--kingship-and-dead.md` K6], AYARU `פרח`, AŠ.ME `שמשה`, IKRUB `נדר`: confirmed. (AZ and PD have `סיכה` for TUDITTUM: a split for the lead.)
 
 **Gate, name and formula gaps (escaped in the entries; the escapes can go once the rows are fixed).**
 1. **`{d}utu(?!-š[iī])`** (law H2): the fold writes `{d}utuši`, so every QV line with {D}UTU-ŠI asks for `אֵל הַשֶּׁמֶשׁ`. Proposed `\{d\}utu(?!-?š[iī])`. The escape is one uniform string at the end of the פירוק bullet, ` [היתר שם: {D}UTU-ŠI הוא "שִׁמְשִׁי"]`: remove it by script.

@@ -64,13 +64,13 @@
 
 ### A1.10
 `{UZU}GABA-aš-ma-wa-du-za TU-TI-TUM KÙ.SI₂₂ i-ia-mi`
-> ואילו לְחָזֵךְ כְּבֵנַת זהב אעשה,
-- **פירוק:** `{UZU}GABA-aš-ma-wa-du-za` – {UZU}GABA "breast" + =du "to you", d.-l. ("לְחָזֵךְ"); `TU-TI-TUM` – TUDITTUM (Akk.) "(breast-)pin" ("כְּבֵנַת"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `i-ia-mi` – iya- (DÙ) "make, do", pres. 1sg ("אעשה").
+> ואילו לְחָזֵךְ סיכת זהב אעשה,
+- **פירוק:** `{UZU}GABA-aš-ma-wa-du-za` – {UZU}GABA "breast" + =du "to you", d.-l. ("לְחָזֵךְ"); `TU-TI-TUM` – TUDITTUM (Akk.) "(breast-)pin" ("סיכת"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `i-ia-mi` – iya- (DÙ) "make, do", pres. 1sg ("אעשה").
 
 ### A1.11
 `nu-wa-ra-at-za TU-TI-TUM DINGIR-LIM ḫal-zi-iš-ša-an-zi`
-> ואותה 'כְּבֵנַת הָאֵלָה' יקראו."
-- **פירוק:** `TU-TI-TUM` – TUDITTUM (Akk.) "(breast-)pin" ("כְּבֵנַת"); `DINGIR-LIM` – DINGIR "deity", gen. ("הָאֵלָה"); `ḫal-zi-iš-ša-an-zi` – ḫalzišša- (iter.) "call", pres. 3pl ("יקראו").
+> ואותה 'סיכת הָאֵלָה' יקראו."
+- **פירוק:** `TU-TI-TUM` – TUDITTUM (Akk.) "(breast-)pin" ("סיכת"); `DINGIR-LIM` – DINGIR "deity", gen. ("הָאֵלָה"); `ḫal-zi-iš-ša-an-zi` – ḫalzišša- (iter.) "call", pres. 3pl ("יקראו").
 
 ## KUB 15.1+ §2 – חֶבַּת מבקשת תכשיטים בחלום
 

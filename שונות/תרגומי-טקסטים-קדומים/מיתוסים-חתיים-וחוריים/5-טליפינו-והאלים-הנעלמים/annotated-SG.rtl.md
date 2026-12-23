@@ -948,8 +948,8 @@
 
 ### 1:169
 `nu marnuan KAŠ.LÀL GEŠTIN-an ANA {d}UTU šipanti`
-> ומַרְנוּוַנְט, שכר־דבש, יין – לאֵל הַשֶּׁמֶשׁ מקריב.
-- **פירוק:** `nu marnuan KAŠ.LÀL GEŠTIN-an` ("ומַרְנוּוַנְט, שכר־דבש, יין"); `ANA {d}UTU` ("לאֵל הַשֶּׁמֶשׁ"); `šipanti` – šipant- "offer, libate", pres. 3sg ("מקריב", the rituals: AS 69, 91).
+> ומַרְנוּוַנְט, שכר־דבש, יין – לאֵל הַשֶּׁמֶשׁ מנסך.
+- **פירוק:** `nu marnuan KAŠ.LÀL GEŠTIN-an` ("ומַרְנוּוַנְט, שכר־דבש, יין"); `ANA {d}UTU` ("לאֵל הַשֶּׁמֶשׁ"); `šipanti` – šipant- "offer, libate", pres. 3sg ("מנסך": of liquids, the rituals: RC 164; of animals `הקריב`).
 
 ### 1:170
 `1 NINDA.GUR4.RA KU7 ANA {d}telipinu paršiya`

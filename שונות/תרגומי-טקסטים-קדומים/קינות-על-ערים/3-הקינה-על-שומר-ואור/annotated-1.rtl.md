@@ -359,8 +359,8 @@
 
 ### 47
 `edin-na maš₂-anše tur-re-de₃ niĝ₂-zi-ĝal₂ til-le-de₃`
-> בערבה – להקטין את החיות, לכלות את בעלי־החיים,
-- **פירוק:** `edin-na` – edin "ערבה" + גניטיב; `maš₂-anše` – "החיות" (ORACC "animals"); `tur-re-de₃` – tur "להקטין" + תכלית; `niĝ₂-zi-ĝal₂` – "דבר שיש בו חיים"; `til-le-de₃` – til "לכלות" + תכלית.
+> בערבה – להקטין את הבהמות, לכלות את בעלי־החיים,
+- **פירוק:** `edin-na` – edin "ערבה" + גניטיב; `maš₂-anše` – "הבהמות" (ORACC "animals"); `tur-re-de₃` – tur "להקטין" + תכלית; `niĝ₂-zi-ĝal₂` – "דבר שיש בו חיים"; `til-le-de₃` – til "לכלות" + תכלית.
 - **תרגומים:** ETCSL: "to decimate the animals of the open country, to finish off all living things" – כמונו ("all" אינו בשומרית).
 - **הקבלה:** [equivalent] `מֵעוֹף הַשָּׁמַיִם וְעַד בְּהֵמָה נָדְדוּ הָלָכוּ` (ירמיהו ט:ט) – החורבן פוגע גם בחיות.
 - **הערות:** *til* = `כָּלָה` (renderings של הקורפוס §4).
@@ -917,7 +917,7 @@
 
 ### 125
 `nitalam-a-ni {d}nam-ra-at munus sag₉-ga-a er₂ in-še₈-še₈-e`
-> רעייתו נַמְרַת, האישה הנאה – דמעות היא בוכה.
+> בת־זוגו נַמְרַת, האישה הנאה – דמעות היא בוכה.
 - **פירוק:** `nitalam-a-ni` – nitalam "בת זוג" + `-ani` "שלו"; `{d}nam-ra-at` – נמרת; `munus` – "אישה"; `sag₉-ga-a` – sag₉ "נאה" + `-a`; `er₂` – "דמעות"; `in-še₈-še₈-e` – ORACC `{V.n:~;e;še₈-še₈}`: še₈ (marû).
 - **תרגומים:** ETCSL: "His wife Namrat, the beautiful lady, was lamenting bitterly" – "bitterly" אינו כאן (אין *gig*).
 - **הערות:** וריאציה על הנוסחה: `דמעות היא בוכה` בלי `מרות`, כי בשומרית אין *gig*. *sag₉* = `נאה` (הקינה על אור).
@@ -959,8 +959,8 @@
 
 ### 131
 `maš₂-anše niĝ₂-ur₂-4 niĝ₂-zi-ĝal₂ nu-mu-un-bu-e`
-> החיות, בעלי־הארבע, בעלי־החיים – *אינם מייללים*.
-- **פירוק:** `maš₂-anše` – "החיות"; `niĝ₂-ur₂-4` – "בעלי ארבע"; `niĝ₂-zi-ĝal₂` – "בעלי חיים"; `nu-mu-un-bu-e` – ORACC `{nu.mu.n:~;e;bu}`: bu "ליילל" (marû).
+> הבהמות, בעלי־הארבע, בעלי־החיים – *אינם מייללים*.
+- **פירוק:** `maš₂-anše` – "הבהמות"; `niĝ₂-ur₂-4` – "בעלי ארבע"; `niĝ₂-zi-ĝal₂` – "בעלי חיים"; `nu-mu-un-bu-e` – ORACC `{nu.mu.n:~;e;bu}`: bu "ליילל" (marû).
 - **תרגומים:** ETCSL: "The four-legged wild animals did not run about" – ETCSL קורא את הפועל כ"לרוץ"; ORACC "howl". לא ודאי.
 
 ### 132

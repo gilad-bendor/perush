@@ -1699,8 +1699,8 @@
 
 ### 236
 `ka ĝiš-gi-gin₇ izi-ba šum₂-ma te-en-te-en-bi mu-zu`
-> פה שניתן לאש כסבך־קנים – את צינונו ידעתי.
-- **פירוק:** `ka ĝiš-gi-gin₇ izi-ba šum₂-ma` – ka "פה" + ĝiš-gi "סבך־קנים" + -gin₇ + izi + -bi + -a + šum₂ "נתן" + -a ("פה שניתן לאש כסבך־קנים"); `te-en-te-en-bi mu-zu` – te-en "צינן" (כפול) + -bi ("את צינונו ידעתי")
+> פה שניתן לאש כסבך־קנים – לצננו ידעתי.
+- **פירוק:** `ka ĝiš-gi-gin₇ izi-ba šum₂-ma` – ka "פה" + ĝiš-gi "סבך־קנים" + -gin₇ + izi + -bi + -a + šum₂ "נתן" + -a ("פה שניתן לאש כסבך־קנים"); `te-en-te-en-bi mu-zu` – te-en "צינן" (כפול) + -bi ("לצננו ידעתי")
 - **תרגומים:** ETCSL "and I know how to extinguish a mouth set on fire like a reedbed" – מסכים.
 - **הערות:** *ĝiš-gi* `סבך־קנים` (לוגלבנדה). *te-en* `צינן` (הקנון).
 

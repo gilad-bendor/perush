@@ -69,7 +69,7 @@ aruna-*, no determinative); IL `גבר הנחש על אֵל הַסְּעָרָה
 *ḫattešnar* `חור` (28); *ninik-* `רוה` (34; HPM "stillten ihren Durst"); *numan* `אינם רוצים` (35); *išḫimant-* `חבל`,
 *kaleliya-* `קשר` (37); *peruna-* `סלע` (41); *watarnaḫḫ-* `ציווה (על)` (43, 82); *gimra-* `הַבָּר` (44, ritual table);
 *luttai-* `חלון` (45); *au-* `ראה`, but *arḫa au-* "look out" `הביט החוצה` (45–46; preverb rule); *šuwaya-* `הציץ` (49);
-*wai-* `יילל` (52); *tarna-* `שִׁלַּח` (53 `שַׁלְּחִינִי`, Gen 32:27); *ḫunḫuwana-* `גאות` (61; `מבול` reserved); Ú.SAL `מרעה`
+*wai-* `יילל` (52); *tarna-* `שִׁלַּח` (53 `שַׁלְּחִינִי`, Gen 32:27); *ḫunḫuwana-* `גאות` (61; `מבול` reserved); Ú.SAL `מרעה` [2026-12-23: `כַּר`, `../renderings.md` H10]
 (58); *ḫarši-* `כיכר לחם`, LÚ GIŠ.GIDRU `איש־המקל` (HPM "Herold") (66); *wek-* `ביקש` (67, 84–88); *ašiwant-* / MÁŠDA
 `עני` (78; HE 1:109); *ḫašš-* (of the father) `הוליד` (79); *šalleš-* `גדל` (80); DAM-*anni* `לאשה`, *ANA DAM-ŠU* `לאשתו`
 (78, 81); *ešri-* `תואר` (92; TLHdig's "Vlies" is wrong; `דמות`/`צלם` avoided); *karuiliyatt-* `קדמות` (`כקדמותו`, 92);

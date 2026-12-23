@@ -116,11 +116,11 @@
 
 ### 104.1
 `[ták-ku {GI]Š}ḪAŠḪUR.KUR.RA na-aš-ma {GIŠ}ŠENNUR ku-iš-ki kar-aš-[zi]`
-> [אם] מישהו יחתוך תפוח־הרים או עוזרר,
-- **פירוק:** `[ták-ku` – takku "if" ("אם"), F1; `{GI]Š}ḪAŠḪUR.KUR.RA` – ḪAŠḪUR.KUR.RA lit. "apple of the mountains" (TLHdig "Aprikose(nbaum)", apricot?), acc. ("תפוח־הרים"); `na-aš-ma` – našma "or" ("או"); `{GIŠ}ŠENNUR` – ŠENNUR "medlar(?)" (TLHdig "Mispel(?)"), acc. ("עוזרר"); `ku-iš-ki` – kuiški "anyone" ("מישהו"); `kar-aš-[zi]` – karš- "cut (off, down)", pres. 3sg ("יחתוך").
+> [אם] מישהו יכרות תפוח־הרים או עוזרר,
+- **פירוק:** `[ták-ku` – takku "if" ("אם"), F1; `{GI]Š}ḪAŠḪUR.KUR.RA` – ḪAŠḪUR.KUR.RA lit. "apple of the mountains" (TLHdig "Aprikose(nbaum)", apricot?), acc. ("תפוח־הרים"); `na-aš-ma` – našma "or" ("או"); `{GIŠ}ŠENNUR` – ŠENNUR "medlar(?)" (TLHdig "Mispel(?)"), acc. ("עוזרר"); `ku-iš-ki` – kuiški "anyone" ("מישהו"); `kar-aš-[zi]` – karš- "cut (off, down)", pres. 3sg ("יכרות").
 - **נוסחים:** KBo 6.12 (הנוסח המאוחר): `{GIŠ}ḪAŠḪUR.KU]R.RA na-aš-ma {GIŠ}ŠENNUR ku-iš-ki kar-aš-zi` – זהה.
 - **הקבלה:** [divergence] `לֹא תַשְׁחִית אֶת עֵצָהּ לִנְדֹּחַ עָלָיו גַּרְזֶן כִּי מִמֶּנּוּ תֹאכֵל וְאֹתוֹ לֹא תִכְרֹת` (דברים כ:יט) – גם התורה מגינה על עץ הפרי, אבל במלחמה ומטעם עקרוני ("כי ממנו תאכל"); בחוק החתי – זה נזק לרכוש הזולת, ומחירו בכסף.
-- **הערות:** שמות העצים מתורגמים כפשוטם: ḪAŠḪUR הוא התפוח, ו־"תפוח ההרים" (KUR.RA) הוא כנראה המשמש או מין תפוח הרים; ŠENNUR מזוהה בספק עם השסק הגרמני (*Mespilus*) – ובעברית העוזרר, קרובו הים־תיכוני (*Crataegus azarolus*). *karš-* = `חתך` כבלוח הראשון.
+- **הערות:** שמות העצים מתורגמים כפשוטם: ḪAŠḪUR הוא התפוח, ו־"תפוח ההרים" (KUR.RA) הוא כנראה המשמש או מין תפוח הרים; ŠENNUR מזוהה בספק עם השסק הגרמני (*Mespilus*) – ובעברית העוזרר, קרובו הים־תיכוני (*Crataegus azarolus*). *karš-* בעץ ובגפן = `כרת` (כבטקסים ובגילגמש החתי); בשדה ובבהמה `חתך`.
 
 ### 104.2
 `[n GÍN.GÍN KÙ.BABBAR p]a-a-i pár-n[a-aš-š]e-e-a šu-wa-a-ez-zi`
@@ -339,8 +339,8 @@
 
 ### 113.1
 `[ták-ku mi?-an?-da?-a]n? {GIŠ}GEŠTIN-an ku-iš-ki kar-aš-zi kar-š[a-an-da-an]`
-> [אם] מישהו יחתוך גפן [מניבה?] – את החתוכה
-- **פירוק:** `[ták-ku` – takku "if" ("אם"), F1; `mi?-an?-da?-a]n?` – miyant- "fruit-bearing" (restored with doubt) ("מניבה?"); `{GIŠ}GEŠTIN-an` – GEŠTIN "vine", acc. ("גפן"); `ku-iš-ki` – kuiški "anyone" ("מישהו"); `kar-aš-zi` – karš- "cut (down)", pres. 3sg ("יחתוך"); `kar-š[a-an-da-an]` – karšant- (participle) "cut", acc. ("את החתוכה").
+> [אם] מישהו יכרות גפן [מניבה?] – את הכרותה
+- **פירוק:** `[ták-ku` – takku "if" ("אם"), F1; `mi?-an?-da?-a]n?` – miyant- "fruit-bearing" (restored with doubt) ("מניבה?"); `{GIŠ}GEŠTIN-an` – GEŠTIN "vine", acc. ("גפן"); `ku-iš-ki` – kuiški "anyone" ("מישהו"); `kar-aš-zi` – karš- "cut (down)", pres. 3sg ("יכרות"); `kar-š[a-an-da-an]` – karšant- (participle) "cut", acc. ("את הכרותה").
 - **נוסחים:** KBo 6.11: `[ ku]-iš-ki kar-aš-zi kar-aš-ša-an-da-[an`; KBo 6.10+: `[ ku-iš-ki ka]r-aš-zi kar-ša-an-da-an` – זהה. המילה "מניבה" משוחזרת בספק (TLHdig: `mi?-an?-da?-a]n?`).
 
 ### 113.2

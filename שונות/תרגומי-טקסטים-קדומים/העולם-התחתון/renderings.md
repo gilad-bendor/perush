@@ -67,7 +67,7 @@ The Akkadian poem is a shortened retelling of the Sumerian one, and the ancient 
 | the mourning garment | *tug₂-mu-dur₇-ra* (lit. "dirty garment") | *karru* III (82) | Sum. `בֶּגֶד־אֵבֶל`; Akk. `מַעֲטֵה אֵבֶל` | Each language keeps its precedent: Curse of Agade 88 (*tug₂-mu-dur₇-ra … mur₁₀* = `בגד־אבל לבש`) and Adapa (*karra labšāta* = `מעטה אבל לבוש אתה`, creation corpus); Ištar 82 *karra labiš* = `מַעֲטֵה אֵבֶל לָבוּשׁ` as Adapa. The note gives the literal sense of the Sumerian. *mu-dur₇* "dirt" alone (222–223, Enki's fingernail) = `טִנֹּפֶת` (Lament for Ur 358): the wordplay (the saviours are made of the dirt that the mourners wear) is explained in the note. *mur₁₀* = *labāšu* = `לָבַשׁ`. |
 | to lacerate (oneself) | *ḫur* (ORACC hur[scratch]) | *gadādu* D? (81, Gabbay's reading) | `שָׂרַט` (Sum.); `*גָּדוּד*` (Akk., uncertain) | [equivalent] ↔ `וְשֶׂרֶט לָנֶפֶשׁ לֹא תִתְּנוּ בִּבְשַׂרְכֶם` (ויקרא יט:כח); `לֹא תִתְגֹּדְדוּ` (דברים יד:א) – *gadādu* ~ `גדד` [cognate], if Gabbay is right. `שׂרט` is gated by *ḫur*. |
 | to weep; tears; the wailers | *er₂ še₈*; *er₂* | *bakû*; *dimtu*; *bakkāʾū u bakkâtu* (137) | `בָּכָה`; `דִּמְעָה`; `הַבּוֹכִים וְהַבּוֹכוֹת` | [cognate] (*bakû*) ↔ `וְהִנֵּה שָׁם הַנָּשִׁים יֹשְׁבוֹת מְבַכּוֹת אֶת הַתַּמּוּז` (יחזקאל ח:יד). |
-| the husband of her youth | *mu-ud-na* (384) | *ḫāmir ṣeḫrūtīša* (127; eBL lemma *ḫāwiru*) | `בַּעַל` (*mu-ud-na*, *dam*); `חֲתַן נְעוּרֶיהָ` | *ḫāwiru* = `חָתָן` (Gilgameš); *ṣuḫru* = `נְעוּרִים`. [equivalent] ↔ `עַל בַּעַל נְעוּרֶיהָ` (יואל א:ח); `הַעֹזֶבֶת אַלּוּף נְעוּרֶיהָ` (משלי ב:יז). |
+| the husband of her youth | *mu-ud-na* (384) | *ḫāmir ṣeḫrūtīša* (127; eBL lemma *ḫāwiru*) | `בַּעַל` (*dam*), `בֶּן־זוּג` (*mu-ud-na*; 2026-12-23, §14); `חֲתַן נְעוּרֶיהָ` | *ḫāwiru* = `חָתָן` (Gilgameš); *ṣuḫru* = `נְעוּרִים`. [equivalent] ↔ `עַל בַּעַל נְעוּרֶיהָ` (יואל א:ח); `הַעֹזֶבֶת אַלּוּף נְעוּרֶיהָ` (משלי ב:יז). |
 | to wash, to anoint, to clothe (the end of mourning) | *a tu₅*, *i₃ šeš₂* (if they occur) | *ramāku*, *pašāšu*, *labāšu* D (128–129) | `טָבַל`, `סָךְ`, `הִלְבִּישׁ` | Gilgameš. [equivalent] ↔ `וַיִּרְחַץ וַיָּסֶךְ וַיְחַלֵּף שִׂמְלֹתָו` (שמואל ב יב:כ). |
 
 ## 3. Lines copied from the Gilgameš corpus (Akkadian; identical normalization = identical Hebrew)
@@ -603,3 +603,7 @@ The project's `6-חלומו-של-דומוזיד/renderings.md` (names, ~60 terms
 2026-11-15 harmonization (after Round 8) (`../reports/round-8/harmonization-batch-B.md`): Erra I 148 *nakāru* D `שיניתי` → `הֵמַרְתִּי` (as Gilgameš and Enūma eliš; `שִׁנָּה` is *šanû*'s): the annotated line, §12.6's fixed line and the flood references' copy.
 
 **2026-12-22 harmonization (after Round 10):** GEN's *a₂-sag₃* is the Sumerian `אַסַג` (Lugal-e, Šulgi, the proverbs), no longer the Akkadian `אֲסַכּוּ`: GEN 226, 234, MT.A14, MT.A23; *šem₃* `תוף־השֶׁם`, vocalized: IN 35, 177, 317.
+
+## 14. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- *mu-ud-na* (= *nitalam*) `בן־זוג` (was `בעל`, which stays *dam*'s): Inana's Descent 384.

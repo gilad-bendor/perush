@@ -236,3 +236,7 @@ reserved, gated or ★ word past the gate or the vocalization check: a half-brac
   `הביא` is *uwate-*'s).
 
 **2026-12-22 harmonization (after Round 10):** *IṢBAT* `תפס` (was `אחז`; as every Hittite text's IṢBAT / AṢBAT): ST 1:8. *ḫaliḫla-* `כרע`, *aruwai-* `השתחווה`, *kariyašḫa-* `התחשבות` are now the Hurro-Hittite myths' too.
+
+## P4. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- *wellu-* vocalized, `הַכַּר` (plain `הכר` reads "recognize!"): SH 194. Confirmed: {MUNUS}ENSI `מגידה` and TUDITTUM `סיכה`, now the rites' too; *šarā dā-* of a goddess who raises a queen keeps `לקחה למעלה` (HP 1:5, PD 1:9).

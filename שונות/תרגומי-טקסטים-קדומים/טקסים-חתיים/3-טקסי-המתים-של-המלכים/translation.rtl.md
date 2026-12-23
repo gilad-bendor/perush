@@ -1103,7 +1103,7 @@ To change the text, edit those files and run: python3 -I -B tools/hittite_tools.
 ### §4 – היום השביעי
 
 **4** וביום השביעי מפצירים,  
-**5** וגם את ההפצרה *לוקחים מעלה*.  
+**5** וגם את ההפצרה *מרימים*.  
 
 ### §5 – "ונשלם"
 

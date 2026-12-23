@@ -107,7 +107,7 @@ and copied letter for letter.
 | *nu-(u₈-)gig*; *nu-bar*; *in-nin₍₉₎*; *nin* | `נוּגִיג`; `נוּבָּר`; `הגבירה`; `גבירה` | *nu-gig* as Inana's own title, transliterated (`קדשה` reserved) |
 | *saĝ-ur-saĝ*; *kur-ĝar-ra*; *pi-li-pi-li*; *gala*; *šu-gi₄-a*; *lu₂-al-ed₂-de₃* | `סַגּוּרְסַג`; `כּוּרְגַּרָּה`; `פִּילִיפִּילִי`; `גָּלָה` (no article); the translator; `משוגע` (= *maḫḫû*, the laws) | cult performers: ETCSL's "male prostitutes" is not in the text |
 | *me*; *ĝarza₍₂₎*; *šu-luḫ*; *nam tar* | `הַ־מֶה` ★; `פולחן`; `טהרה`; `גזר גורל` | |
-| *muš₃* | TH: `מתחם` (the ground of a temple); elsewhere `מראה` | a split by sense with the canon |
+| *muš₃* | TH: `מתחם` (the ground of a temple); elsewhere `מראה` | a split by sense; so now in the canon too (§6) |
 | *temen*; *barag*; *eš₃*; *e₂*; *u₆-nir*; *suḫ₁₀*; *men*; *aga* | `מסד`; `דוכן`; `מקדש`; `בית`; `זיקורת` (the building; E-unir as a name); `נזר`; `עטרה`; `כתר` | |
 | *nun* | `נסיך` / `נסיכה` | *nam-nun* `נסיכות` |
 | *ki-gal*; *kur*; *ki* (netherworld) | by sense; `הָהָר` / `הארץ` | |
@@ -136,7 +136,7 @@ and copied letter for letter.
 ### 5.1 Part 1 – T1: DIA, DIB, DIC, DID, DIE, DIG, DIH, DII, ENK (merged 2026-12-23)
 The proposals of `3-שירי-דומוזי-ואינאנה/project.md` "Part 1" are binding as written there: the flax cycle, the lovers' address, the
 oath, the verbs, the toilette, dairy and food, the fixed strings. Coordinator's decisions: *i₃* = *u₅* `שמן` in every song, *i₃-nun*
-`חמאה` (row §4 superseded); *tuku* of a wife `קנה` (the canon, Enlil and Sud; one footnote per text that it is the word for
+`חמאה` (row §4 superseded); *tuku* of a wife `קנה` [2026-12-23: now `נשא` / `נישא`, no footnote, §6] (the canon, Enlil and Sud; one footnote per text that it is the word for
 taking a wife, not a purchase; `נישא` in Enki and Ninḫursaĝa is a split for the lead); *suḫ* of the hair `נזר`; *šen* "kettle"
 `קלחת`; *me-a-am* `*ידידי*` stays marked; T1's open decisions 1–8 go to the reviewer. Gates: *bappir* licenses `לחם־השכר`; a line of up
 to six words made of names is no longer "fully vocalized".
@@ -186,12 +186,17 @@ Vocalized against a misreading (the first three are traps now): `מַזֶּה` (
 
 ### 5.10 Review R3 (IDA, INC; merged 2026-12-23)
 43 of 241 and 30 of 233 lines changed; details in `2-אידין-דגן-א/project.md` and `1-אנחדואנה/project.md`, "Review R3". Binding from it:
-*nesaĝ* `ביכורים` (as LSU; the school canon has `ראשית`: a split for the lead); *me-te* `עֲדִי`; *uš₂*, *urin* `דם` (never `שפך־דם`: 1 Kgs 18:28); *ur-saĝ* of Inana `הגיבורה`;
+*nesaĝ* `ביכורים` (as LSU; the school canon has `ראשית`: a split for the lead [2026-12-23: now `ביכורים` everywhere, §6]); *me-te* `עֲדִי`; *uš₂*, *urin* `דם` (never `שפך־דם`: 1 Kgs 18:28); *ur-saĝ* of Inana `הגיבורה`;
 *kur₂ dug₄* `לדבר עוינות` / `דבר עוין`; *nam-nin* `גבירוּת`; *inim … sag₉* `דבר … הנעים`; *ba-e-* in an address is "you"; a genitive (*-la*, *-ka*) is not an apposition.
 Coordinator: *šag₄-zig₃-ga* `נשיאת־הלב` (INC 121), the Hebrew of its Akkadian equation *nīš libbi* in Maqlû; *ni₂ te-en* stays `הצטנן` (harmonization 2026-12-22), though it also reads
-"caught a cold": for the lead.
+"caught a cold": for the lead [2026-12-23: now `צינן את עצמו`, §6].
 
 ### 5.11 Review R4 (TH; merged 2026-12-23)
 47 of 537 lines changed; details in `1-אנחדואנה/project.md` "Review R4". Binding from it: *ĝiš-bur₂* `פח` (a snare) / `*עיטור־דלת*` (a part of a building); *šid* of a spell `נמנה`, never `מנוי`;
 *ri* "to set" `קבע`; *zu₂ keše₂* `קשר` / `קֶשֶׁר`; *ubur* `דד` in the notes too; *u₆-nir-ra il₂-la* `בזיקורת נישא`; *-b-* and *-ni-in-* are not "you".
 Coordinator: the house that is addressed is masculine, but a relative clause on a city's name is feminine (`אֶרִידוּ, אשר … לה` 13; `כּוּתָה … בה` 180; 379–381).
+
+## 6. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- *ni₂ te-en* `צינן את עצמו` (was `הצטנן`, which also reads "caught a cold"; the laments and Gudea had it); the reduplicated marû stem is not doubled in Hebrew: TH 429, 459, IDA 103.
+- *tuku* of a wife `נשא` / `נישא` (was `קנה`; the laws, Enki and Ninḫursaĝa), without a footnote: INC 135, ENK 12, 16, 20, 23, 34; *dam* `בעל` (not `בן־זוג`, *nitalam*'s): TH 233. Confirmed for every corpus: *nitalam* / *mu-ud-na* `בן־זוג` / `בת־זוג`, *nesaĝ* `ביכורים`, *muš₃* `מתחם` (a temple's ground) / `מראה` (a face), *silim* (a greeting) `שלום`. *šen* `קלחת` stays for the vessel of the bath (`דּוּד` cooks; `דוד` in a love song reads "beloved").

@@ -36,7 +36,7 @@ Gen 2:5, 2:15, 3:23 (the work of the ground: the Hoe as the labourer of every se
 10. **One Sumerian verb, one Hebrew verb – with splits by sense, recorded:** *la₂* `מהודק` (1), `תלוי` / `נתלה` (53, 94, 96), `מתח` (168), `שקל?` (174), `הידק` (176–177); *gid₂* `משך` (9, 18, 50), `האריך` (121, 169); *us₂* `סמך` (15, 124), `דבק` (119), `בתהלוכה` (87; S&W `הדביק`); *gig* `מר` (59, 167), `חולה` (132); *kar* `ברח` (5, 89), `נטל` (175); *a₂* `זרוע` (21, 29, 176–177), `כוח` (89), `עת` (133); *sa₂* `השווה` (60, 90), `השיג` (154). Kept constant: *du₃* `בנה` (17 times; also of bricks, 13, 122, and of a tooth, 95), *ĝar* `שָׂם` (vocalized, every line), *ri* `הטיל` (70, 72, 93, 110), *de₅* `לקט`, *dab₅* `אחז`, *šu ti* `קיבל`, *maḫ* `נשגב` (also adverbial `בנשגבות`, 187–188), *ed₃* `עלה`, *e₃* `יצא`, *niĝin* `סובב` / `הקיף`, *si … sa₂* `יישר`, *sig₁₀* `שָׁת`, *dim₂* `עיצב`.
 11. ***šeg₁₂ … du₃*** (13, 122) = `לבנים … בונה`, not `לָבַן לְבֵנִים`: the Sumerian verb is the ordinary *du₃* "build" (Akk. *labānu*, the cognate of `נִלְבְּנָה`, is noted). The Gen 11:3–4 cluster (bricks, build, city, tower) is shown in the apparatus.
 12. ***sig₇*** = `יְרַקְרַק` (adj., 42, 129) / `הוֹרִיק` (verb, 113): a departure from S&W `ירוק` (149, green thorns), by sense – here ripe grain heaps and yellow clay (ETCSL "yellow"); `יְרַקְרַק` covers green-to-yellow (Ps 68:14, gold).
-13. ***ni₂ te-en*** (133) = `נִרְגַּע`, the corpus's verb for Akk. *pašāḫu* (§3), noted ↔ Gen 2:2; ***šu dag*** (172) = `שָׁמַט מִיָּד` (Enmerkar); ***ga-na*** (6) = `הָבָה!`; ***lu₂-ulu₃*** (55) = `אָדָם` ("anyone"), not the corpus's `קַדְמוֹן` (*lullû*), which would import "primeval man".
+13. ***ni₂ te-en*** (133) = `נִרְגַּע` [2026-12-23: now `צינן את עצמו`, corpus §11], the corpus's verb for Akk. *pašāḫu* (§3), noted ↔ Gen 2:2; ***šu dag*** (172) = `שָׁמַט מִיָּד` (Enmerkar); ***ga-na*** (6) = `הָבָה!`; ***lu₂-ulu₃*** (55) = `אָדָם` ("anyone"), not the corpus's `קַדְמוֹן` (*lullû*), which would import "primeval man".
 14. **Seasons in 174–175** as §9.1 (`הַחוֹרֶף`, `הַקַּיִץ`, with the article; `הַחוֹרֶף` vocalized plene, since `חֹרֶף` strips to the defective `חרף`, an error).
 15. **Gated words** (script): `חרש` / `מחרשה` only in lines with *apin* (the Hoe's lines never name the plough's work with the root חרש); `טובח` (25) avoided because it contains `טוב` (→ *gaz* `הורג`, which matches Isa 22:13); `שבולת` written plene; `מזרעה` / `צינור הזריעה` avoided for *ninda₂* (root זרע gated); `גנה` avoided (gate on גן); `נטע` never (142 `מעמיד` with the Gen 2:8 note).
 16. **Uncertain lines** translated with `?` or *italics*, the alternatives in the apparatus: 5, 13 / 122 (*barag*), 37A, 43, 56, 61A, 64, 73, 83, 87, 89, 92, 105, 112, 134–135, 166, 174, 179.
@@ -90,7 +90,7 @@ Hoe and Plough is the second of the three texts of Round 3 run 1. Words it fixed
 | *an-za-gar₃* | צריח | 152, 155 | = Akk. *dimtu* (Etana); `מִגְדָּל` stays for the Bible. |
 | *gir₄*; *esir₂*; *ma₂-laḫ₅*; *ma₂-la₂* | כּוּר; חֵמָר; מלח; ספינת־משא | 139; 139; 139, 141; 109 | S&W, cross-corpus. |
 | *kinkin*; *naĝa₄*; *ĝiš-gan-na*; *šag₄-sur*; *ma-an-sim* | רחיים; הָעֱלִי (always vocalized); עֱלִי־הָעֵץ; כברה; מסננת | 180–182 | FI (milling, sieving). |
-| *ni₂ te-en* | נרגע | 133 | = Akk. *pašāḫu* (§3). |
+| *ni₂ te-en* | צינן את עצמו [2026-12-23, corpus §11] | 133 | = Akk. *pašāḫu* (§3). |
 | *šu … dag* | שמט מיד | 172 | = Enmerkar. |
 | *sig₇* | יְרַקְרַק / הוֹרִיק | 42, 113, 129 | Open decision 8. |
 | *us₂* | סמך / דבק | 15, 119, 124 | Open decision 9. |
@@ -169,7 +169,7 @@ New terms that a later text of any corpus may need: *asal₂* `צַפְצָפָ�
 | 122 | *im … šeg₁₂ … du₃-du₃* | טיט – אני רומס, לבנים – אני בונה | `הָבָה נִלְבְּנָה לְבֵנִים` (בראשית יא:ג) | [equivalent] | The Babel cluster (122–130, 152): bricks, house, wall, city, tower. Key finding. |
 | 127 | *iri … bad₃ gen₆ … du₃* | העיר … חומה מכוננת בניתי | `וַיְהִי בֹּנֶה עִיר` (בראשית ד:יז) | [equivalent] | City and wall built with the hoe; Gen 11:4 too. |
 | 130 | *e₂-gal* | היכל | `הָבָה נִבְנֶה לָּנוּ עִיר וּמִגְדָּל` (בראשית יא:ד) | [cognate] | *e₂-gal* > *ekallu* > `הֵיכָל`; the palace city. |
-| 133 | *a₂ sed₄-bi-še₃ ni₂ … te-en* | לעת הקור – נרגעים | `מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם` (בראשית ג:ח) | [equivalent] | The cool of the day in the house; *sed₄* = `קֹר` (gated, ↔ Gen 8:22); *ni₂ te-en* = *pašāḫu* = `נִרְגַּע` (↔ Gen 2:2). Our proposal. |
+| 133 | *a₂ sed₄-bi-še₃ ni₂ … te-en* | לעת הקור – מצננים את עצמם | `מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם` (בראשית ג:ח) | [equivalent] | The cool of the day in the house; *sed₄* = `קֹר` (gated, ↔ Gen 8:22); *ni₂ te-en* = *pašāḫu* (↔ Gen 2:2). Our proposal. |
 | 137 | *addir* | משכורתו | `הַגִּידָה לִּי מַה מַּשְׂכֻּרְתֶּךָ` (בראשית כט:טו) | [equivalent] | The worker's wage; Deut 24:15. |
 | 138 | *dam dumu-ni a₂ … e₃* | את אשתו ואת ילדיו – בי כלכל | `אָנֹכִי אֲכַלְכֵּל אֶתְכֶם וְאֶת טַפְּכֶם` (בראשית נ:כא) | [equivalent] | The refrain (138, 141, 150). |
 | 139 | *esir₂ … bil* | חֵמָר אני מחמם | `וְהַחֵמָר הָיָה לָהֶם לַחֹמֶר` (בראשית יא:ג) | [equivalent] | *esir₂* = `חֵמָר` (all corpora); the boat's bitumen ≠ the ark's `וְכָפַרְתָּ אֹתָהּ מִבַּיִת וּמִחוּץ בַּכֹּפֶר` (בראשית ו:יד) (*kupru*) [divergence]. |

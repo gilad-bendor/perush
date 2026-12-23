@@ -385,6 +385,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:זעם)(?![֑-ׇא-ת])` | `.` | `זַעַם` (noun) / `זָעַם` (verb): vocalize where both could be read |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אבלה)(?![֑-ׇא-ת])` | `.` | Ebla `אֶבְּלָה` ("her mourning"; SR, translator 3) |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:פורה)(?![֑-ׇא-ת])` | `.` | Purra `פּוּרָּה` ("fruitful"; SR, translator 3) |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:ישן\|ישנה\|ישנים)(?![֑-ׇא-ת])` | `šup+[aā]` | *šupp-* "sleep" `יָשֵׁן` ("old") |
 
 ## H8. The fifth-day dossier's Illuyanka excerpt: revisions pending for the lead (machine-read)
 Applied to the dossier on 2026-11-02 (the Round 5 finalization); no revision pending.
@@ -396,6 +397,8 @@ Applied to the dossier on 2026-11-02 (the Round 5 finalization); no revision pen
 | Line | Expect | Hebrew |
 |---|---|---|
 | HE 1:12 | err | `ירד אל השאול` |
+| HE 4:15 | ok | `והוא כשור וכחמור יָשֵׁן […]` |
+| HE 4:15 | err | `והוא כשור וכחמור ישן […]` |
 | HE 1:12 | ok | `וצעד [ … ] ירד אל האדמה האפלה.` |
 | HE 1:12 | err | `וצעד [ … ] ירד אל הארץ.` |
 | HE 1:33 | ok | `החל לומר אל נפשו:` |
@@ -411,3 +414,9 @@ Applied to the dossier on 2026-11-02 (the Round 5 finalization); no revision pen
 | HE 25:16 | err | `[…] הכופר […]` |
 
 **2026-12-22 harmonization (after Round 10):** *ḫaliḫla-* `כרע` (was `השתחווה`, *aruwai-*'s; the prayers): HE 2:2, 8:36; *aruwai-* `השתחווה` (was `קד`, the middle *ḫink-*'s): SR 15.12.1, ZA 5.4; *nanna-* `הרחיק?` (was `העביר?`; the rituals): KU 277 (SI 2:56, 2:89 keep `דוחק?`: "drive in", with *anda*); *kariyašḫa-* `*התחשבות*` (was `*חנינה*`; the prayers): UL 2:101.
+
+## H10. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- *šuppariya-* "asleep" is vocalized, `יָשֵׁן` (plain `ישן` read "an old donkey"; the Journey of the Soul 1:1–1:2): HE 4:15 – in step with the fifth-day dossier's HD 4:15.
+- A trap row for unvocalized `ישן` with *šupp-* (H6) and two selftest lines (H9).
+- *malk-* "spin" `טווה` (was `שזר`, *taruppai-*'s; the palace-building ritual): SR 15.9.1; *šipant-* of liquids `ניסך` (was `הקריב`; the rituals): SG 1:169; *wellu-* / Ú.SAL `כַּר` (TE 28; was `אחו`, an Egyptian loanword, and `מרעה`): SI 2:82, 2:83, IL 58. Confirmed: TUDITTUM `סיכה`, *galgalturi-* `מצלתיים`.

@@ -675,3 +675,8 @@ The F1, F2, F4, F5, F7, F9 alternatives and F11 were added for that 2026-10-25 (
 2026-12-19 harmonization (after Round 9) (`../reports/round-9/harmonization-batch-B.md`) – recorded: LH 1633′ *sikiltu* `סגולה` is the Ugaritic letters' *sglt* `סְגוּלָּה` (2.39:7, 12) – one word, consistent; nothing changed in this corpus.
 
 **2026-12-22 harmonization (after Round 10):** Sum. *{na₄}esi* `אבן־הָבְנִים` (was `דִּיּוֹרִיט`; Gudea, Lugal-e): the Laws of Ur-Namma 9; Akk. *asakku* `אַסַּכּוּ` (was `אָסַכּוּ`): the Laws of Hammurabi 3606'.
+
+## 8. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- Sum. *nesaĝ* `ביכורים` (was `ראשית`; `בכור`, Deut 21:17, is another word): the Laws of Ur-Namma 155. Confirmed: *dam tuku* `נשא אשה` (now the hymns and myths too).
+- Hitt. *karš-* of a tree or a vine `כרת` (was `חתך`; the rites, the Hittite Gilgameš, Silver): HL2 104.1, 113.1; of a field or an animal it stays `חתך`.

@@ -214,7 +214,7 @@ the transliterated title + `־וּת` (Inana's Descent's `לַגָּרוּת`, �
   `נִשָּׂאֵי אֶרִידוּ` (*u₁₈-ru*), `הַלַּחַמָּה` (always vocalized: `הלחמה` is a Hebrew word); the stations `תֵּל־אוּלְמָה`, `תל
   השדה`; *ḫa-lu-ub₂* `חַלוּבּ`; Surungal (H176) for Part 7: `סוּרוּנְגַּל`.
 - **Terms:** *kaš* `שֵׁכָר` (always vocalized), *kurun₂* `סובא`, *naĝ* `שתה` / causative `השקה`; *ma-la* `חברה`
-  (Dumuzid's Dream), *sig₉* `הושיב` (open decision 12); *nam-gi₄-me-eš₃* `רעוּת`; *niĝ₂-silim* `דברי "בריאה!"` (*silim* `בריא`); *gug₂* `עוגה`, *i₃-nun*
+  (Dumuzid's Dream), *sig₉* `הושיב` (open decision 12); *nam-gi₄-me-eš₃* `רעוּת`; *niĝ₂-silim* `דברי שלום` (2026-12-23, `../renderings.md` §6); *gug₂* `עוגה`, *i₃-nun*
   `חמאה`; *banšur* `שולחן`; *aga* (vessel) `כלי־האָגָה`; *zabar* `ארד`; *a-da-min₃* `תחרות`; *gur₄* `עבה` (`מעבים`);
   *ma₂ an-na* `ספינת השמים` (pre-set, used), *u₅* `רכב`, *zag tag* `הדף`, *kar* "take away" `נטל`, *dab₅* `אחז`; *sa₂
   dug₄* `השיג`; *dib* (causative) `העביר`; *taḫ* `הוסיף`, noun `תוספת`; *dug₄* (noun) `אמירה`; *sag₂ dug₄* `פיזר`; *kur₂*

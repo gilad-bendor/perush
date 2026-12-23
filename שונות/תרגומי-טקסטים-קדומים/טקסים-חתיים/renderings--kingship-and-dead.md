@@ -54,7 +54,7 @@ The reviewer scans notes and intros for the reserved words too: a note may *quot
 | GIŠ {D}INANNA(.GAL) "(great) lyre"; *ḫunzinar* | `נבל (גדול)`; `חוּנְזִינַר` | `כינור` | the translator checks UL 1:56 and follows it |
 | É.NA₄ "stone house" (the mausoleum) | `בית־האבן` | `קבר`, `קבורה` | HL1 289 |
 | GIŠ.ZA.LAM.GAR; {GIŠ}GIGIR *ašannaš*; {GIŠ}*ḫapšalli-* | `אוהל`; `מרכבת־הישיבה`; `הדום` / `שרפרף` | | |
-| Ú.SAL "meadow" | `הַכַּר` | `אחו` (Egyptian loanword; SI 2:82 stands) | AZ 90–91 |
+| Ú.SAL "meadow" | `הַכַּר` | `אחו` (Egyptian loanword; SI 2:82–83 aligned 2026-12-23) | AZ 90–91 |
 | *ḫuḫḫeš ḫanneš* "grandfathers, grandmothers" | `הסבים והסבתות` | `אבות` (= *addaš*) | |
 | {D}UD.SIG₅ (*Izzištanu*) "the Good Day" | `היום הטוב` | `יום טוב` | a deity; {D}*Izzištanu* transliterated |
 | NINDA.ÉRIN{MEŠ} "soldier-bread" | `לחם־הצבא` | | |
@@ -69,7 +69,7 @@ The reviewer scans notes and intros for the reserved words too: a note may *quot
 | *āpi-* (ritual pit; {D}*Āpi* as a god) | `השוחה` (`שׁוּחָה`) | `אוב`, `בור` | see K0 |
 | *patteššar*; *ḫatteššar* | `בור`; `גומה` | | the plain pits |
 | {LÚ}AZU / {LÚ}ḪAL | `הַבּוֹחֵן` | `מכשף`, `קוסם`, `אשף` | the diviner-exorcist; the Akk. *bārû*'s Hebrew |
-| {MUNUS}ENSI | `השואלת` | | Sum. *ensi*, Akk. *šāʾiltu* |
+| {MUNUS}ENSI | `המגידה` [2026-12-23, K6; was `השואלת`] | | the prayers (SH 154) |
 | *ēšḫar*, *išḫaḫru*, *papratar*, *ḫurtai-*, *lingai-* / NĪŠ DINGIR, *waštul* / *waštai-*, *kurkurima-*, *pangawaš* EME | `דם`, `דמעות`, `טומאה`, `קללה`, `שבועה`, `חטא`, `אימה`? (HP 1:111 `חשש`; the translator fixes one), `לשון הרבים` | | the house's list of evils: one Hebrew each, in every list |
 | *ēšḫanaš* DINGIR-LUM "the god of blood" | `אֵל הדם` | | |
 | É-*er* "house" (DG); É DINGIR-LIM (NG) | `הבית`; `בית הָאֵלָה` | `מקדש` | |
@@ -91,7 +91,7 @@ The reviewer scans notes and intros for the reserved words too: a note may *quot
 | *IKRUB*, *mald-* | `נדר` (F62) | `הבטיח` | |
 | Ù(-TUM), *zašḫi-* | `חלום` | | |
 | KI.LÁ.BI NU.GÁL "its weight is not (fixed)" | `משקלו אינו נקוב` | | one string |
-| *AŠ.ME*, *ayaru*, *TUDITTUM* | `שמשה`, `פרח`, `כבנה` | | jewellery |
+| *AŠ.ME*, *ayaru*, *TUDITTUM* | `שמשה`, `פרח`, `סיכה` [2026-12-23, K6; was `כבנה`] | | jewellery |
 
 **Partial restorations (binding; the reviewers of six runs spent most of their fixes on it):** a restored sign or ending, the
 stem preserved → **no bracket** (`ḫuk[zi]` = `שוחט`; `[E]GIR-pa` = `בחזרה`); a restored stem → the **whole** Hebrew word in brackets
@@ -106,7 +106,7 @@ word** (`לו[חשים]` is wrong). An empty lacuna is `[…]`. A lost verb with
 `כינס`; *mayantatar* `עלומים`; *šanḫ-* "sweep" `טאטא`; DUG `כד`; *marnuwan* `מַרְנוּוַנְט`; {NINDA}*ḫarši-* `חלה`; NINDA.ZU₉ `לחם־שן`; {LÚ}A.ZU `רופא`; *mān lukkatta*
 `כשעולה השחר`; *adueni akueni* `אנו אוכלים, אנו שותים`; EGIR-*pa tezzi* `משיב ואומר`; *uktūri-* `נצחי` (adj.) / `מקום השריפה` (noun: D12 234 is the adjective).
 **Coordinator's rulings:** *kurkurima-* (DG) = **`פחד`** (`אימה` is *ḫatuga-*'s; TE 14 has the verb `פחד`; HP 1:111 `חשש` stays, by sense). RC's speaker keeps the Hebrew
-masculine as a grammatical default, said in the note at RC 16 and the intro. `נער` is not reserved here. For the lead: SR 15.9.1 *malk-* `שוזרים` → `טווים`.
+masculine as a grammatical default, said in the note at RC 16 and the intro. `נער` is not reserved here. SR 15.9.1 *malk-* is `טווים` too (2026-12-23).
 
 ## K3. Merged from translator 2 (D1, D8, D10, D12, BT, JS; 2026-12-23; accepted; the formula table: `3-…/project.md`, Proposals)
 **Words for DG, NG, OA, QV:** *wešk-* `ייליל`; *paršiya-* of bread `פרס`; {LÚ}SAGI.A `הַמַּשְׁקֶה`; {LÚ}ALAM.ZU₉ `השחקנים`; GIŠ {D}INANNA(.GAL) `נבל (גדול)`; {GIŠ}AL `מכוש`,
@@ -118,14 +118,14 @@ masculine as a grammatical default, said in the note at RC 16 and the intro. `נ
 
 ## K4. Merged from translator 3 (DG, NG; 2026-12-23; accepted; the formula tables: `4-…/project.md`, Proposals)
 **Rulings:** *pangawaš* EME `לשון הקהל` in every rite (`לשון הרבים` would write Jer 20:10 into the line); EN SÍSKUR `אדון הטקס` (EL, AZ; not K1's `בעל הטקס`); {MUNUS}ENSI `השואלת` here (= Sum. *ensi*,
-Akk. *šāʾiltu*), the prayers' `מגידה` is a split for the lead; *karuili-* `קדמון`, of the old house and goddess beside the new `הקודם` / `הקודמת`.
+Akk. *šāʾiltu*), the prayers' `מגידה` is a split for the lead [2026-12-23: `המגידה` here too, K6]; *karuili-* `קדמון`, of the old house and goddess beside the new `הקודם` / `הקודמת`.
 **Words for OA, QV:** *ḫanneššar* / DI `דין`; *aniyawar*, *aniur* `המעשה`; *arkamma-* `מס`; *uškiškattalla-* `צופה`; *kallišš-* `זימן`; *innarā* `*על דעת עצמי*`; *waršula-* `ריח`; *zaḫḫurai-* `ניפץ`; *karizz-* `שיטפון`; *watku-* `זינק`; *tiya-* `התייצב`; *šarra-*
 `חילק`; *lamniya-* `נקב`; *piyanai-* `גמל`; *šuppešš-* `נעשה קדוש`; {É}ABŪSI `מחסן`; {GIŠ}*tuppa-* `ארגז`; {NA₄}NUNUZ `אבן־חרוז`; AŠ.ME `שמשה`, *šittar-* `גלגל־שמש`; {GIŠ}TÚG `אשכרוע`; ZU₉ AM.SI `שן־פיל`; {GIŠ}*arkammi-* `כינור`; ZI-TUM (an object) `"נפש"`; 1 GÍN KÙ.BABBAR
 `שקל אחד כסף`; *ḫuppar* `קערה`, KUKKUB `קנקן`; GÚ.GAL `חימצה`, GÚ.GAL.GAL `פולים`, GÚ.TUR `עדשים`; *gangati-* `גַּנְגַּתִי`; SUR₁₄.DÙ.A `בז`.
 
 ## K5. Merged from translator 4 (OA, QV; 2026-12-23; accepted; the formula tables: `5-…/project.md`, Proposals)
 **Rulings:** NU.SIG₅-*du* `יהיו לא טובים` (the wish is *for* the bad sign; not K1's `לא יהיו טובים`); *ta* `תָּה`; *ēpta* IGI-*wa*: the subject is Ammattalla; *zankilatar* `קנס` / *šarnikzel* `פיצוי`; *ariya-* `שאל באות`, SI×SÁ `נקבע באות`,
-ER / *wek-* `ביקש`; *karū* without *kinuna* "already" `כבר`; TUDITTUM `כבנה` (AZ, PD `סיכה`: a split for the lead); SISKUR by sense: `מנחה` an offering (OA, QV, BT 9), `טקס` a prescribed rite.
+ER / *wek-* `ביקש`; *karū* without *kinuna* "already" `כבר`; TUDITTUM `כבנה` (AZ, PD `סיכה`: a split for the lead [2026-12-23: `סיכה` everywhere, K6]); SISKUR by sense: `מנחה` an offering (OA, QV, BT 9), `טקס` a prescribed rite.
 **Words:** *malai-* `אישר`; *dāliya-* `הותיר`; *punušš-* `שאל`; *watarnaḫḫ-* `ציווה`; *katta walḫ-* `מחץ מטה`; DUMU.MUNUS.GAL `הנסיכה הגדולה`; TAPPÛ `חבר`; UNŪTU `חפצים`; *išparza-*, *parš-* `נמלט`; ÉSAG `אסם`; *maškan* `תשורה`; *zaḫḫ-* `נאבק`; KARTAPPU `נוהג הסוסים`,
 KUŠ₇ `רַכָּב`; *mān* in a dream `כאילו`; KI.LÁ.BI ZI-*za daḫḫi* `את משקלו מן הנפש אקח`.
 
@@ -246,8 +246,6 @@ KUŠ₇ `רַכָּב`; *mān* in a dream `כאילו`; KI.LÁ.BI ZI-*za daḫ�
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:ערים)(?![֑-ׇא-ת])` | `lakn` | *laknu-* "stay awake" `עֵרִים` ("cities") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:שמנו)(?![֑-ׇא-ת])` | `dai\|d[aā][iī]\|\btiya` | *dai-* 1pl `שַׂמְנוּ` ("his oil") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:כדי)(?![֑-ׇא-ת])` | `dug\b\|\{dug\}` | `כַּדֵּי` "jars of" ("in order to") |
-| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:כבנה\|כבנות)(?![֑-ׇא-ת])` | `tu-?di-?it` | TUDITTUM `כְּבֵנָה` ("a sheep") |
-| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:כבנה\|כבנת\|כבנות)(?![֑-ׇא-ת])` | `tu-?di-?it` | TUDITTUM `כְּבֵנָה` ("a sheep") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אט)(?![֑-ׇא-ת])` | `gidim` | the ghost `אִט` ("slowly") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אנא)(?![֑-ׇא-ת])` | `tuwattu` | `אָנָּא` |
 
@@ -258,7 +256,12 @@ KUŠ₇ `רַכָּב`; *mān* in a dream `כאילו`; KI.LÁ.BI ZI-*za daḫ�
 | D1 1 | err | `כאשר בחַתּוּשָׁה קורה אובדן גדול:` |
 | RC 82 | ok | `אָנָּא, אֵלִים!` |
 | RC 82 | err | `חנוני, אלוהים!` |
-| DG 13.1 | err | `אדונטרי הבוחן, זולקי השואלת, אוב,` |
+| DG 13.1 | err | `אדונטרי הבוחן, זולקי המגידה, אוב,` |
 | QV A1.4 | ok | `לחֶבַּת של אוּדָה כך נדרה:` |
 | QV A1.4 | err | `לחֶבַּת של אוּדָה כך הבטיחה:` |
 | NG 1.1 | err | `כה (אומר) כוהן אֵלַת הַלַּיְלָה: כשאדם, בבית האלה,` |
+
+## K6. 2026-12-23 harmonization (after Round 11)
+By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
+- {MUNUS}ENSI `המגידה` (was `השואלת`; the five prayer lines, with their recorded reason at SH 154): DG 13.1, 17.3; TUDITTUM `סיכה` (was `כְּבֵנָה`; the Descents of Ištar and Inana, the Akkadian hymns, AZ, PD), its two trap rows removed: NG 4.1, 8.3, QV A1.10, A1.11.
+- *šarā dā-* "pick up" `הרים` (was `לקח מעלה`; D8, D10, D12): RC 249, BT 5 (D12 272, the preverb restored, keeps `לוקחים [*מעלה*?]`); *wellu-* vocalized, `הַכַּר` (plain `הכר` reads "recognize!"): NG 9.12, 24.4. Confirmed by sense: *karš-* `כרת` (a tree, a vine) / `חתך` (a meadow, a field, an animal).

@@ -84,7 +84,7 @@ mouth (Deut 31:21); Job's wish to have his words written (Job 19:23). In SHX the
 the breast, and – most strikingly – the pair "wall" and "door" (Song 8:9–10 ↔ SHX 121); Ps 45 is a [divergence] (God
 "blesses", the goddess "decrees a fate"); Ps 72:4 ↔ the king who protects the weak. Corrected false echoes of ETCSL:
 "holy" (*kug* `טהור`), "good shepherd" (*zid* `נאמן`), "justice" (*si sa₂* `יושר`, *niĝ₂-gen₆-na* `נכונה`), "judgments"
-(*di* `דין`), "go in peace" (*silim* `בריא`), "leprosy" (`מחלת־העפר`), "scoundrel" (*šer₇-da* `עבֵרה`).
+(*di* `דין`), "go in peace" (*silim* `בריא` [2026-12-23: now `שלום`, `../renderings.md` §15]), "leprosy" (`מחלת־העפר`), "scoundrel" (*šer₇-da* `עבֵרה`).
 
 ## Open decisions
 1. **SHX's description in the coordinator's plan** (renderings §14.5/§14.6, the brief's summary) names An and Gilgameš
