@@ -548,9 +548,9 @@ first copy fixes the string (read the Sanskrit and the morphology first), and ev
 |---|---|---|
 | *íṣaṃ stotŕ̥bhya ā́ bhara* | `רענון למשבחים הבא!` | 5.6.1–10e (10×): *íṣ* `רענון`, *stotár* `משבח`, ā́ √*bhr̥* `הבא` (Book 7) – translator 1 |
 | *utaídhi pr̥tsú no vr̥dhé* | `והיֵה לנו במאבקים לגדילה!` | 5.9.7e, 5.10.7e, 5.16.5e, 5.17.5e: *edhi* √*as* imperative, *pŕ̥t* `מאבק` (Books 2, 3), √*vr̥dh* `גדל` – translator 2 |
-| *vŕ̥ṣann indra vŕ̥ṣabhir vr̥trahantama* | `הפר, אינדרה, עם הפרים, הורג־ורטרה ביותר!` | 5.40.1–3c: *vŕ̥ṣan* `פר` (Books 7, 2, 3, 4) through the whole bull litany 5.40.1–4; *vr̥trahán* `הורג־וְרִטְרָה` + `ביותר` (7.94.11a) – translator 5 |
+| *vŕ̥ṣann indra vŕ̥ṣabhir vr̥trahantama* | F20 | 5.40.1–3c: fixed by translator 2 (a vocative: no article) |
 | 5.40.5–9, the sun struck with darkness | – | √*vyadh* `נקב` ("pierce": Book 2; check `lexmap '^vyadh$'`), *támas* `חושך`, *māyā́* `תחבולה`, *gūḷhá* `חבוי`, *turī́ya bráhman* `הנוסח הרביעי`, *ápavrata* `נוגד־התקנה` (*vratá* `תקנה`), ápa √*guh*; the word "eclipse" (`ליקוי`) belongs to the commentators: never in a line or a heading as if the text said it – translator 5 |
-| the Aśvin closing stanza *sám aśvínor ávasā nū́tanena / mayobhúvā supráṇītī gamema / ā́ no rayíṃ vahatam ótá vīrā́n / ā́ víśvāny amr̥tā saúbhagāni* | `עם עזרתם החדשה של האשווינים, / מביאת־ההנאה, הטובה־בהנהגתה, ניפגש נא; / עושר הובילו אלינו, וגם גיבורים, / וגם את כל המזלות הטובים, בני־האלמוות!` | 5.42.18 = 43.17 = 76.5 = 77.5: *ávas* `עזרה`, *nū́tana* `חדש`, *mayobhū́* `מביא־ההנאה`, *supráṇīti* `טוב־ההנהגה`, *vīrá* `גיבור`, *saúbhaga* `מזל טוב`, *amŕ̥ta* `בן־אלמוות` (check the case of each: *mayobhúvā supráṇītī* – instrumental with *ávasā*, or a dual?) – translator 5 fixes it at 5.42.18 |
+| the Aśvin closing stanza *sám aśvínor ávasā …* | F21–F21d | 5.42.18 = 43.17 = 76.5 = 77.5: fixed by translator 2 at 5.42.18 (the pre-set draft took *amr̥tā* as an adjective: wrong, it is a vocative dual) |
 | *haṃsā́v iva patatam ā́ sutā́m̐ úpa* | `כשני אווזים עופו הנה, אל הסחוטים!` | 5.78.1–3c: *haṃsá* `אווז` (§11.28), √*pat* `עף`, *sutá* `סחוט` – translator 9/10 |
 | *ā́ yāhy agne atrivát / suté raṇa* | `בוא, אגני, כמו אטרי; / עלוז בסחוט!` | 5.51.8–10cd: *atrivát* "as for / with Atri" (check `gra`), √*ran* `עלז` (Books 7, 3) – translator 6 |
 | *śúbhaṃ yātā́m ánu ráthā avr̥tsata* | `אחרי הנוסעים אל הנוי התגלגלו המרכבות.` | 5.55.1–9d: *śúbh* `נוי` (Book 7's Marut word), *yātā́m* gen. pl. participle of √*yā* (by chariot: `נסע`, §11.45), √*vr̥t* – translator 7 |
@@ -558,7 +558,7 @@ first copy fixes the string (read the Sanskrit and the morphology first), and ev
 | *mā́dhvī máma śrutaṃ hávam* | `בעלי־הדבש, שמעו את קריאתי!` | 5.75.1–9e: *mā́dhvī* `בעל־הדבש` (Book 7), *háva* `קריאה` – translator 9 |
 | *sújāte áśvasūnr̥te* | `טובת־הלידה, נדיבת־הסוסים!` | 5.79.1–10e: *sujātá* `טוב־הלידה`, *sūnŕ̥tā* `נדיבות` (Book 7) – translator 10 |
 | *satyáśravasi vāyyé* | `אצל סַטְיַשְׁרַוַס בן וַיְיָה,` | 5.79.1–3d: a patron's name (Jamison), not "whose fame is true" (say the meaning in the note) – translator 10 |
-| *evayā́marut* | `הַמַּרוּטִים נחפזים־בדרכם!` | 5.87.1–9b: an exclamation with no syntax of its own (Jamison), built on *evayā́ marútaḥ* (5.41.16b); translator 10 decides between the translated cry and `אֵוַיָאמַרוּט` with a note, and keeps one string in all nine |
+| *evayā́marut* | `המַרוּטִים הולכי־המסלול!` | 5.87.1–9b: an exclamation with no syntax of its own (Jamison), built on *evayā́ marútaḥ* (5.41.16b `להולכי־המסלול, המַרוּטִים`; *evayā́van* is `הולך־המסלול` in Books 7 and 2) – the translator of 5.87 confirms it at 5.87.1b and keeps one string in all nine |
 | the Marut cycle (5.52–61, 5.87) | Book 7.56–59's words | *r̥ṣṭí* `כידון`, *khādí* `צמיד`, *rukmá* `עדי־זהב`, *añjí* `קישוט`, *śúbh* `נוי`, *márya* `בחור`, *gaṇá* `להקה`, *śárdha(s)* `גדוד`, *dhū́ti* `מנערים`, *pŕ̥śni* `פְּרִשְׁנִי`, √*stan* `רעם`, *vidyút* `ברק`; new and recurring: *śíprā* (on the head, 5.54.11: a helmet?), *vā́śī*, *pŕ̥ṣatī* (their dappled mares), *párijri*, *syandrá*, *parvatacyút* – translator 7 fixes them, translator 8 follows |
 | *samrā́j* | `מלך עליון` | Varuṇa (5.63, 5.85; Books 7, 2) |
 | 5.85, the hymn to Varuṇa | Book 7's Varuṇa words | *ā́gas* `אשמה`, √*śrath* `התיר` (4d, 7d, and *śithirá* 8c: one root three times – keep it visible), *vratá* `תקנה`, *māyā́* `תחבולה`, *mā́na* the measuring instrument (5c–d √*mā* `מדד`: Isa 40:12, Job 38:5 only in the apparatus), *kitavá* `המהמר` (RV 10.34), *aryamyà* / *mitryà* the guilt toward a companion or an ally (`gra`). **No confession and no forgiveness** (§7.4): the survey's "a confession" is the plan's word, not the hymn's |
@@ -631,6 +631,11 @@ where the fire-offering is near.
 | F17b | `yahi sutasya pitaye` | `בוא לשתיית הסחוט` | RV 4.48.1d, 2d, 3d, 4d (pāda d) |
 | F18 | `isam stotrbhya a bhara` | `רענון למשבחים הבא` | RV 5.6.1e–10e (the refrain "bring refreshment to the praisers"; Round 11 run 1, translator 1) |
 | F19 | `utaidhi prtsu no vrdhe` | `והיה לנו במאבקים לגדילה` | RV 5.9.7e, 5.10.7e, 5.16.5e, 5.17.5e (written `וֶהֱיֵה …`; translator 1) |
+| F20 | `vrsann indra vrsabhir vrtrahantama` | `פר אינדרה עם הפרים הורג־ורטרה ביותר` | RV 5.40.1c, 2c, 3c (translator 2) |
+| F21 | `sam asvinor avasa nutanena` | `עם עזרתם החדשה של האשווינים` | RV 5.42.18a = 43.17a = 76.5a = 77.5a (the Atris' Aśvin closing stanza; translator 2, reviewer 5) |
+| F21b | `mayobhuva supraniti gamema` | `עם ההנהגה הטובה מביאת־ההנאה נתאחד נא` | pāda b (both instr. sg. fem.) |
+| F21c | `a no rayim vahatam ota viran` | `הנה הובילו אלינו עושר וגם גיבורים` | pāda c |
+| F21d | `a visvany amrta saubhagani` | `וגם בני־אלמוות את כל המזלות הטובים` | pāda d (*amr̥tā* an unaccented vocative dual) |
 
 
 ## 9. Repeated lines and the dossier
@@ -1231,3 +1236,11 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - A nominative `אִינְדְּרָה` between two commas is heard as a vocative: set it beside its verb.
 - New: *áparīta* `שאין להקיפו`; *sukháratha* `שמרכבתו נוחה`; *sárvasena* `שכל הצבא שלו`; *amená* `חסר־אישה`; *jánivant* `בעל־בת־זוג`; *śáktīvant* `בעל־הכושר`; *dā́nucitra* `מבהיק־נטף`; *vŕ̥ṣaprabharman* `שהבאתו פר`; *katpayá* `מתנפח (?)`; *asūryá* `חסר־שמש`; *asinvá* `שאינו שבע`; *abrahmátā* `חוסר־נוסח`; *ahiśuṣma* `שסערו נחש`; *tuvimaghá* `עצום־השפע`; *ájātaśatru* `שלא נולד לו אויב`; *mahā́vadha* `גדול־נשק־הקטל`; *sudhána* `טוב־ההון`; *viśváśardhas* `שכל הגדוד לו`; *vibhī́ṣaṇa* `מבעית`; *cakramāsajá* `מחבר־הגלגל (?)`; *bhogá* `פיתול`; √*vaś* `חפץ`; √*grabh* `תפס`.
 - Review (reviewer 4; 15 `>` lines): 5.30.8 Indra twirls the head; √*sthā* + a chariot `עמד על` (for the consistency pass: `עלה על` in 2.12.8c, 2.23.3b); jussives that read as a past are vocalized (`יֵדַע`, `וְיִשְׁמַע`).
+
+### 11.60 RV 5.35–5.42 (Book 5, translator 2 = part 5; merged 2026-12-23)
+- **F20, F21–F21d fixed** (§8). First copies for part 6: 5.42.16cd = 43.15cd `כל אֵל ואֵל קל־קריאה יהיה לי; / אל תשים אותנו האם הארץ ברצון רע!`; 5.42.17a = 43.16a `ב(מקום) רחב, אֵלִים, בבלי־מעצור, נהיה נא!`.
+- 5.40.5–9: √*vyadh* `נקב`, *āsurá* `בן האַסוּרָה`, *ápavrata* `נוגד־התקנה` (said of the darkness); "eclipse" only as the commentators' word in the notes. 5.42.9–10: no √*śap*, no ארר.
+- Names by hand: Śrutaratha `שְׁרוּטַרַתְהָה`, Kaṇva `קַנְוָה`, Āptya `אָאפְּטְיָה`.
+- New: *vŕ̥ṣantama* `הפר ביותר`; *vŕ̥ṣajūti* `בהמרצת־פר`; *ābhū́* `העומד־ליד`; *svákṣatra* `בעל שלטון משלו`; √*amitray* `נהג כמי שאינו בן־רעות`; *puroyā́van* `הנוסע־בראש`; *sayā́van* `הנוסע־יחד`; *dhanvacará* `הנודד־במדבר`; *vŕ̥ṣaratha* `שמרכבתו פר`; *duvoyā́* `בפאר`; *góṣakhi* `שחברותיו פרות`; *satvaná* `אביר`; *mehánā* `בזרם`; *ketasáp* `המשרת את הכוונה`; *ubhayāhastí* `בשתי הידיים`; *ditsú* `חפץ־נתינה`; *ákūpāra* `שאין לו גבול (?)`; √*muh* `התבלבל`; *irasyā́* `קנאה`; *éṣa* `בקשה`; *rathayúj* `רותם־המרכבה`; *poṣyā́vant* `בעל־השגשוג`; *svaítu* `ההולך מעצמו`; *vr̥kṣákeśa* `שעצים שערו`; *candrā́gra* `שהבהיר בראשו`; *áchokti* `אמירה־אליהם`; *práśravas* `שתהילתו בראש`; *upamātiváni* `הזוכה־בפנייה (?)`; *átūrtapanthā* `שלא עברו על דרכו`; *visarmán* `זרימה־לכל־עבר`; *sviṣú*, *sudhánvan* `טוב־חץ`, `טוב־קשת`; *udanimánt*, *abdimánt* `בעל־מים`, `בעל־עננים`.
+- Collisions recorded: *jarā́* / *jarás* / *jarimán* `זקנה`; *satvaná* / *sátvan* `אביר`; √*vip* / √*rej* `רעד`; *mehánā* / *dhā́rā* `בזרם`.
+- Review (reviewer 5; 14 `>` lines): *túj* `נדחק קדימה` (4.1.3f) also in 5.41.9a; a dative "for me" is not a possessive (5.41.15a). For the consistency pass, in the older books: 7.31.8b *sayā́van* → `הנוסעת־יחד`; 7.98.4c *vŕ̥t* → `פלוגה` (Books 4, 5); 2.34.14c vocalize `לַחָסוּת`.
