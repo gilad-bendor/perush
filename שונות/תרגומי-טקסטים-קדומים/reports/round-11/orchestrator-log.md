@@ -46,3 +46,7 @@ No run of this round waits for the user's approval.
 - 2026-12-23 10:50 UTC: batch B done and accepted (c69838c3, 103 `>` lines). It found that `hpm2md.py` had dropped two clauses of the Hittite prayers; the lead repaired the converter and added them (PP 3:28, KP 1). Batch C waits for run 5.
 - 2026-12-23 10:58 UTC: run 5 done: **all six runs are done.** Its question (*tat tvam asi* `זה מה שאתה`) is in `questions-for-user.md`. Batch C (the Rigveda books) and the independent reader of the bráhman change (the Upaniṣads, with *śuddha*) launched side by side on disjoint files.
 - 2026-12-23 11:10 UTC: the independent reader of the bráhman change is done (`review--brahman.md`): all 329 changed lines read beside the Sanskrit, 24 lines changed (15 for the word, 8 for *śuddha* `נקי` / *śuci* `טהור`, 1 older fault); accepted. Its four matters of taste stay as they are. For the lead after batch C: `4-העקדה/project.md` 110, 238 (`נֹסַח` → `בְּרַהְמַן`), the parallels index, guidelines §6.7.
+- 2026-12-23 11:23 UTC: batch C done and accepted (79 lines); the lead vocalized the prohibitive in the Upaniṣads (27 lines). All verifiers (67 checks, 64 pass, 3 known) and the quote check (3,691 files, 0 problems) run on the final state; `final.md`. **Round 11 is complete**: squash into `main`, then Round 12.
+
+## Handoff
+Nothing is left in this round. The next work is Round 12, in its own session.
