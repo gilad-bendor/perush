@@ -139,7 +139,7 @@ FKEYS.update({k: "B" for k in list(FORMULAS)[list(FORMULAS).index("子子孫孫�
 P = r"(?<![א-ת])ו?(?:ש|כש|מש)?[בלהמכ]?ה?"
 E = r"(?![א-ת])"
 TERMS = [
-    ("孚", "孚", r"נאמנ", "ZB"),
+    ("孚", "孚", r"נאמ[נן]", "ZB"),
     ("貞", "貞", r"שאלת־אות|שאלות־אות", "ZB"),
     ("亨享", "[亨享亯]", P + r"(?:מנחה|מנחת|מנחות|מנחתו|מנחתם)" + E, "ZB"),
     ("吉", "吉", P + r"(?:טובה|הטוב הראשון|טוב הראשון)" + E, "ZB"),
@@ -152,11 +152,11 @@ TERMS = [
     ("君子", "君子", P + r"(?:אציל|אצילים)" + E, "ZB"),
     ("大人", "大人", r"[הל]איש הגדול", "Z"),
     ("小人", "小人", r"[הל]איש הקטן|[הל]אנשים הקטנים", "Z"),
-    ("天", "天", r"שמים|שמיים", "ZB"),
+    ("天", "天", P + r"(?:שמים|שמיים)" + E, "ZB"),
     ("帝", "帝", r"ריבון|(?<![א-ת])ו?די[ ־]יי", "ZB"),
     ("命", "[命令]", r"(?<![א-ת])ו?(?:ש|כש)?[בלהמכ]?ה?(?:צו|צווים|צווי|צווך|צוויי|ציווה|ציוויתי|ציווית|מצווה|אצווה|יצווה|לצוות|צווה|צוויו|ציוו|צוו)(?![א-ת])", "ZB"),
     ("德", "德", r"(?<![א-ת])ו?(?:ש|כש)?[במכ]?ה?"  # not ל: `למעלה` "above"
-     r"(?:מעלה|מעלת|מעלתו|מעלתם|מעלות|מעלתך)" + E, "ZB"),
+     r"(?:מעלה|מעלת|מעלתו|מעלתם|מעלות|מעלתך|מעלתי)" + E, "ZB"),
     ("龍", "龍", r"דרקו[ןנ]", "ZB"),
     ("永", "永", r"לעד|עדי־עד|לימים רבים|לאורך ימים", "ZB"),
     ("休", "休", P + r"(?:חן|חינו|חינם|חינך)" + E, "B"),
@@ -492,8 +492,14 @@ def cmd_comm(ref):
 
 def cmd_legge(n):
     t = (SRC / "Legge-1882--Yi-King" / "text.txt").read_text(encoding="utf-8")
-    parts = re.split(r"(?m)^(?=[IVXL]+[.,] *The .{1,20}Hexagram)", t)
-    print(parts[int(n)] if int(n) < len(parts) else "not found")
+    n, seen = int(n), {}
+    for m in re.finditer(r"(?m)^([IVXL]+(?: 11 )?)[.,] *The .{1,22}Hexagram", t):
+        roman = m.group(1).replace(" 11 ", "II")  # the OCR's "LI 11" is LIII
+        v = [{"I": 1, "V": 5, "X": 10, "L": 50}[c] for c in roman]
+        seen[sum(-a if a < b else a for a, b in zip(v, v[1:] + [0]))] = m.start()
+    first = max(k for k in seen if k <= n)  # the headings of 42, 44 and 52 are lost in the OCR: they stand at the end of the one before
+    end = min([p for k, p in seen.items() if k > n], default=len(t))
+    print(("(the heading of this hexagram is lost: look in the second half)\n" if first != n else "") + t[seen[first]:end])
 
 
 def cmd_conc(rx):

@@ -93,3 +93,55 @@
 - 35.0 names the lord of Kang, whom a bronze of the early Western Zhou also names (BIRD 4059); the commentators had read "a lord who gives peace".
 - No parallel to the Bible was entered: none is a real meeting.
 - **Gates:** two lines in `exceptions.tsv`: 36.3a (狩 is a hunt, but `ציד` is licensed only by 田; DY 39 will hit it too) and 38.3c (天 "branded forehead").
+
+## Part Z6–Z8 (hexagrams 41–64; drafted 2026-12-23)
+
+### Proposals
+**Verbs:** 損 `גורע`, 益 `מוסיף` · 改 `משנה` (48.0, 49.4) · 革 and 變 both `חילוף, מחליף` (49, 50.3) · 遷 `להעביר` (42.4; HE 1 遷宅, DY 44) · 惠 `מיטיב` · 引 `מוביל` (45.2, 58.6) · 牽 `מושך` (9.2, 43.4) · 渙 `מפזר` · 艮 `עוצר` · 漸 `מתקרב` · 折 `שובר`, but 折首 `ראשים כרותים` · 焚 `נשרף` · 濡 `מרטיב` · 曳 `גורר` · 濟 `משלים את החצייה` · 躋, 登 `מטפס` · 和 `עונה, נענה` (58.1, 61.2) · 歌 `שר`, 泣 `בוכה`, 笑 `צוחק` · 信 `מאמין`, apart from 孚 · 防 `נשמר` · 占 `פוענח האות`.
+**The offerings:** 享 / 亨 `מנחה` · 禴 `קורבן דל` · 祭 `קורבן` · 祀 `זבח` · 用大牲 `לזבוח בהמה גדולה` · 鬯 `השיכר הריחני` (DY 37, MG 72) · 廟 `היכל האבות`, 宗 `בית האבות` · 假 (= 格) `בא אל`.
+**Things:** 匕 `כף`, 斗 `מצקת` · 瓶 `כד`, 缶 `כד חרס`, 甕 `קנקן`, 爵 `כוס`, 尊 `גביע` · 圭 `לוח ירקן`, 玉 `ירקן` · 紱 `סינר`, 朱 `ארגמן`, 赤 `אדום` · 資斧 `רכוש וגרזן` (56.4, 57.6) · 次 `חנייה` · 童僕 `משרת צעיר` · 娣 `אחות נלווית` · 陸 `רמה` · 陰 `צל` (61.2) · 史 `סופר`, 巫 `שמאן` · 里 `מיל` (51.0) · 慶 `חגיגה` · 章 `עיטור` · 節 `מידה`.
+**歸** of a woman is "marry" `נישואים, נישאת` (53.0, 54); else `חוזר` (6.2). **夷** is "wound" in 36, "level, ordinary" in 55.4 and 59.4. **方** is `ארצות` in 8.0 and 47.2 (the same 方來; Wang Bi too thinks of other lands at 47.2), "about to" in 50.3.
+
+### The coordinator's questions
+- **49 己日:** read 己 (a **נוסח** bullet at 49.0 and 49.2). The prints waver between 巳, 已 and 己; the book names its other days by stems (甲, 庚), a bronze has a day by its stem alone (BIRD 2473 厥日唯乙), and I found none in the bronzes by its branch alone. The base table keeps 巳.
+- **49 革:** `עור` in 49.1 and 49.6, `חילוף` in 49.2, 49.3, 49.5, 49.6; 49.6b has both (`מחליף את עור פניו`).
+- **57 `הכניעה` holds only as a posture:** the lines have a body under a bed (57.2, 57.6). `הכריעה` would show it better; if the coordinator changes it, 57.2, 57.3 and 57.6 follow.
+- **58 `העונג`:** all the commentators at hand say so. 58.4 商兌未寧 reads more easily as bargaining or talk; no line forbids "pleasure". Kept.
+- **59 `ההתפזרות` holds** (herd, sweat, cry, blood). "Gush" suits 59.5–6 as well; the note says so.
+- **60 `המידה` holds:** bitter, calm, sweet.
+- **42.4, 46.4:** the notes say that the line names neither the state nor the king. HE 1 is cited for a moved seat; the commentators' guesses are given as theirs.
+
+### Open readings
+| Label | Chosen | The alternative |
+|---|---|---|
+| 41.1a | "the affair is done" | 祀 "to a sacrifice one goes quickly" (Li Dingzuo) |
+| 42.4c | "to be a support, to move a state" | 依 = Yin (a modern reading) |
+| 43.5a | amaranth on the height | a mountain goat; purslane |
+| 44.1e | an entangled pig that surely paces | a lean pig; a sow |
+| 47.2b | "lands of the vermilion apron come" | "a vermilion apron is just coming" |
+| 50.2b | "my mate is ill" | "my enemy is ill" |
+| 51.2b, 51.5b | 億 an exclamation (Wang Bi, Yu Fan) | "a great many" |
+| 51.4a | the thunder goes down into the mud | sinks, falls (墜) |
+| 54.3a | 須 "waiting" (Yu Fan) | a lowly woman; an elder sister |
+| 56.2c, 56.3b | divination about getting / losing a servant | "gets a servant; firm" |
+| 58.4b | 介 "great", as in 35.2 | "sets a bound to the illness" |
+| 61.1a | 虞 "watchfulness" | "at ease" |
+| 63.2a | carriage screen | a head ornament (Wang Bi, Yu Fan) |
+| 63.4a | 濡 "wet": a leak stopped with rags (Wang Bi) | 繻 "fine silk turns to rags" |
+| 64.4c | "like thunder" | Zhen, a man's name |
+
+### Findings
+- The last two hexagrams are one river: wheels, a wet tail, a wet head. The completed crossing ends in disorder (63.0), and the book closes on a man who drinks too much (64.6), a fear that the bronzes share (DY, MG 59).
+- 53 is a song: the wild goose climbs from bank to height in six steps, and each step stands beside a human scene. 61.2 is a verse of four short lines.
+- 47 finds distress in rank as well as in want: ale and food, a bronze chariot, the red apron.
+- 50 and 48 walk round a vessel and a well as they would round a body; 31 and 52 climb a body.
+- A measure of gifts: two bowls are enough (41.0), a lean offering serves with good faith (45.2, 46.2), and it is better than the ox (63.5). Parallel, [equivalent], a shared motif: Ps 69:32 and Prov 15:17, both with an ox.
+- History named: 63.3 (Gaozong and the Guifang; a bronze of the early Western Zhou, BIRD 2839, also tells of a war on them).
+
+### Gates and tools
+- 孚: the regex `נאמנ` misses the final nun (`עונג נאמן`, 58.2) · 天: `שמים` also hits `הבשמים` (51.0) · 德: `מעלתי` is not in its list (42.5), and the verb `מעלה` "raises" is caught (59.4). I wrote round all four.
+- `legge N` drifts: `legge 42` prints 43, `legge 43` prints 45, `legge 50` prints 54, and 61–64 are not found (the split misses headings that the OCR garbled). I read the right texts by their headings.
+
+### The second reading of the whole (Z1–Z8)
+`verify` 0 on all eight; it has no note of the same source in different Hebrew. Changed in earlier parts: 17.6 拘 `תופסים` (`עוצר` now belongs to 艮) and 維 `כובלים`. General-knowledge background dropped from the notes at 3.0, 5.4, 8.0, 10.0, 11.1, 12.5; sources named instead where there is one.
+Two source words in one Hebrew word, left on purpose: 膚 / 革 `עור`, 遇 / 姤 `פגש`, 改 / 渝 `שינוי`, 革 / 變 `חילוף`, 大 / 碩 / 介 `גדול`, 明 / 光 `אור`, 婦 / 女 / 妻 `אישה`, 拘 / 執 `תופס`, 躋 / 登 `מטפס`.
