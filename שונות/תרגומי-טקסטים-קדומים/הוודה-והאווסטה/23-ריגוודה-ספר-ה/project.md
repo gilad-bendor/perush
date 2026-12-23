@@ -247,5 +247,73 @@ Where this table differs from the sections above, it replaces them.
 
 **For the coordinator:** *cittá* pl. is `כוונות` in 7.59.8b ("intentions"), `הבנה` here ("insight"): a split by sense; please record it, with *pári* √*bhū* `הקיף`.
 
+## RV5.18–5.28 (part 3: Agni, the last hymns; the riddle 5.19, the gift of a son 5.25, the donors 5.18 and 5.27, the household 5.28; translator 1, Round 11 run 1)
+
+### Scope
+RV 5.18–5.28, 224 pādas (21 + 18 + 17 + 17 + 17 + 17 + 8 + 36 + 27 + 24 + 22), all drafted, reviewed in three passes, built.
+
+### Sources consulted
+Zurich text and morphology; Grassmann for the rare words; `tr` (Griffith, Geldner, Renou) and Jamison's commentary V.18–V.28. In this part the
+translations were read before the lines were written down, not after. Every quoted rank-3 wording was checked by script against `tr` / the file.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 5.18.2a *dvitá*, *mr̥ktávāhas* | `לדְוִיטָה, שרִכְבּוֹ נפגע,` | *dvitá* a name (every translator; "the second", as Trita), the second word translated: a transparent compound set against the undamaged chariot of 3c (Jamison) |
+| 5.19.1b *vavrí* | `קדימה, מן הכיסוי, כיסוי נגלה;` | a common word (4.42.1d); the poet's name Vavri is only the tradition's |
+| 5.19.1a *avasthā́ḥ* | `המצבים (?)` | hapax; "states" by √*sthā*; Grassmann, Renou and Jamison each differ (note) |
+| 5.19.3a *śvaitreyá* | `שְׁוַיטְרֵיָה` | a metronymic (Griffith, Geldner, Renou); Jamison: "descendant of the white one", Agni. Both in the note |
+| 5.19.3c *br̥háduktha* | `בְּרִהַדוּקְתְּהָה` | a poet's name; the spelling of AB 8.23.13a |
+| 5.19.4ab | `לא־אחווה, יחד עם שתי בנות־האחווה` | the line has no coupling: the "incest" of Geldner and Renou is only in the note |
+| 5.19.5 | `עם אפר (?)`, `נועזים (?)`, `השלהבות (?)` | hapaxes and a triple homonym; left dark |
+| 5.20.2 | `הלאה את השנאה, הלאה את המלכודת,` | with *īráyanti* (Jamison); Geldner and Renou take the stanza in opposite ways |
+| 5.20.2d *anyávrata* | `בעל־תקנה־אחרת` | *vratá* `תקנה`; not "of another faith" (Griffith, Geldner) |
+| 5.22.1a *viśvasāman* | `וִישְׁוַסָאמַן` | a name: a man told to sing "like Atri"; its meaning in the note |
+| 5.23.1c | `אשר על כל העמים` | = 4.7.4b without its `(מושל)`: here the verb stands in the next line (`יגבר`). `verify` lists the difference |
+| 5.23.4b *abhímāti sáhaḥ* | `עוז נגד התנכלות` | a loose compound (Jamison) |
+| 5.25.5–6 | `אַגְנִי – (בן) רב־התהילה ביותר` … `בן נותן למגיש.` | "son" is held back to the last line, as in the source |
+| 5.25.7c *máhiṣī* | `המלכה־הָרָאשִׁית` | as 5.2.2b; Geldner "buffalo cow" in the note |
+| 5.27.1 | `שניים ועגלה עמם` … `שוורים` | the dual word order of the source |
+| 5.27.3b *navamám* | `בתשיעית (?)` | the pun *náviṣṭha* / *navamá* is certain, the sense is not |
+| 5.27.4cd | `"ייתן, להולך בפסוק אֶל זכייה, / ייתן דעת לנוהג בסדר."` | what the poet asks: to be paid for a verse, and insight |
+| 5.27.4–6 *áśvamedha* | `אַשְׁוַמֵדְהָה` | a donor (*sūrí*), never the sacrifice |
+| 5.28.1c *viśvávārā* | `בעלת כל המבחר` | an epithet of the ghee-ladle; **no woman is named in the lines**. The poetess Viśvavārā is the Anukramaṇī's (note and header only) |
+| 5.28.3c *jāspatyá* | `אדנות־המשפחה` | from *jā́spati* `אדון־המשפחה` (7.38.6a); `אדנות־בית` is *gārhapatya*'s |
+
+### Open decisions for the user
+- 5.19: whether *śvaitreyá* is a man or the fire. The Hebrew name keeps both open only through the note.
+- 5.27.3: who Trasadasyu is here (an ancestor, or a title of Tryaruṇa), and what is "ninth".
+
+### Progress log
+- Drafted 5.18 → 5.28. Pass (a): 5.20.1cd (the object *yújam* had read as an address), 5.28.2c, 5.19.1a. Pass (b), by script both ways: no lemma split left unrecorded.
+  Pass (c): the intros of 5.18, 5.26, 5.27 (requests told as requests; who speaks in 5.27.4).
+- `verify RV5.18-28 --strict`: no problems, one listed difference (5.23.1c, above); `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- Poetry is paid work, said without shame: fifty horses for a joint praise (5.18.5), an ornament on the poet's neck (5.19.3), a hundred oxen that elate like soma (5.27.5).
+- Not every possession is wealth: the poet wants "the wealth that even you think wealth" (5.20.1).
+- The hope is to be feast-companions *of the cows* and of the heroes (5.20.4). The gods too have a tribe, and come with all of it (5.26.9).
+- Every kindling repeats Manu's (5.21.1); the same fire was kindled by the ancients and by the gods (5.25.2).
+- A son is given to be the one who makes his father's name heard (5.25.5).
+- Rescue is width: "make it wide for us" (5.24.3); it is also a crossing by boat (5.25.9).
+- The household is a well-reined team (5.28.3). Recitations are guarded in the mouth (5.18.4).
+- The hidden birth is told without the god's name; the hymn ends without giving it (5.19).
+
+### Key parallels
+Shared motifs of cultures that never met: rescue as width, Ps 4:2 (5.24.3b); the son as the father's honour, Mal 1:6 (5.25.5c); rule like the sun, Ps 89:37 (5.27.6d).
+
+### Proposals for the shared renderings
+- **Names (new rows):** Dvita `דְוִיטָה` (5.18.2a), Śvaitreya `שְׁוַיטְרֵיָה` (5.19.3a), Viśvasāman `וִישְׁוַסָאמַן` (5.22.1a), Br̥haduktha `בְּרִהַדוּקְתְּהָה` (5.19.3c, as AB). The pre-set Tryaruṇa,
+  Traivr̥ṣṇa and Aśvamedha are used as given.
+- **New words:** *mr̥ktávāhas* `שרכבו נפגע`; *dīrghā́yuśocis* `שבערתו ארוכת־חיים`; *aśvadāvan* `נותן־הסוסים`; *niṣkágrīva* `שענק בצווארו`; *vā́jajaṭhara* `שהפרס בבטנו`; *dábha* `המרמה`;
+  *súsaṃśita* `מושחז־היטב`; *śravā́yya* `הראוי־להישמע`; √*pan* caus. `עורר התפעלות`; *mandrátama* `המשמח ביותר`; *devávyacastama* `המרווח לאלים ביותר`; *cikitvínmanas* `שמחשבתו מבחינה`;
+  *dámpati* sg. `בעל־הבית`; *prāsáh* `התגברות`; *varūthyà* `בעל־מגן`; *vásuśravas* `שתהילתו טובה`; *śociṣṭha* `הבוער ביותר`; *r̥ṣú* `להבה (?)`; *tuvíbrahman* `רב־נוסח`; *atū́rta* `שלא עברו עליו`;
+  *śrāvayátpati* `המשמיע את (שם) אדונו`; *rocís* `זוהר`; *sahasrajít* `הזוכה באלף`; *hotravā́h* `מוביל־הנסכים`; *ánasvant* `שעגלה עמו`; *paruṣá* `מנומר`; *tryā̀śir* `משולש־העירוב`; *śatadā́van* `נותן־המאה`; *jāspatyá* `אדנות־המשפחה`.
+- **First copies:** 5.20.3a = 5.26.4c `בך ככוהן־הקריאה אנו בוחרים`; 5.22.2a–d = 5.26.7a, 7c, 8a, 8b.
+- **Recorded splits:** √*naś* 1 imperative without object `הַגַּע` (5.24.2b) beside `השיג`; *paruṣá* `מנומר` (oxen) beside the river Paruṣṇī.
+
+### Lessons for the guidelines
+- The Anukramaṇī makes poets' names out of words in the hymn (Vavri, Sasa, Viśvavārā, Vasūyu): in the line they stay words.
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)
