@@ -4,7 +4,7 @@ You are an independent reviewer: you did not draft these texts. Read `run-5--tra
 reviewers' lessons), §6, and `../../הימנונות-ותפילות-אכדיים/renderings.md` §2, §4, §6, §7. Never run git or `build`; never edit a tool, `renderings.md`, or a text that is not yours. No sub-agent, no background job.
 
 ## Pass 0: the blind reading (before you open any annotated file, project.md or English)
-From `<DATA>/TEXT--source.txt` alone (ignore the Hebrew of the `=` lines that come from this run's own texts) write your own reading of the stretch the coordinator names to `/tmp/claude-0/s/568508176577/scratchpad/B/TEXT--blind.txt`: `label | a literal rendering | who acts, on whom; stem, tense, mood, person; what is doubtful`.
+From `/tmp/claude-0/s/568508176577/scratchpad/R/TEXT--source.txt` alone (eBL's normalization, lemmas and variants, without any Hebrew or English; for a rare word you may ask `hymn_tools.py prec '<lemma>'`) write your own reading of the stretch the coordinator names to `/tmp/claude-0/s/568508176577/scratchpad/B/TEXT--blind.txt`: `label | a literal rendering | who acts, on whom; stem, tense, mood, person; what is doubtful`.
 Save it section by section. Only then open our Hebrew and compare line by line: each difference is our mistake, yours, or an open point. **Say in the report whether the order was kept, and for which lines.**
 
 ## Pass 1: fidelity
