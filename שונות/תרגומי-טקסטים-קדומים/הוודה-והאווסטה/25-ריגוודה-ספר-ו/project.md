@@ -51,4 +51,84 @@ Book 5's reviewers: a name in the nominative between two commas is heard as an a
 
 <!-- The translators insert their sections here, above "## Parallels index". -->
 
+## RV6.1–6.8 (part 1: Agni – the first minder of the thought 6.1, the refrain of the crossing 6.2, the axe and the smelter 6.3, the family refrain 6.4, the forest fire 6.6; Vaiśvānara 6.7–6.8; translator 1, Round 12 run 1)
+
+### Scope
+RV 6.1–6.8, 273 pādas (52 + 45 + 32 + 32 + 28 + 28 + 28 + 28), all drafted, built and verified.
+
+### Sources consulted
+Zurich text and morphology (VedaWeb); Grassmann and MW per new word. The lines and word notes of all eight hymns were on disk before `tr` or Jamison was opened. After that:
+`tr` (Griffith, Geldner, Grassmann, Renou) and Jamison's commentary VI.1–VI.8. Every rank-3 wording quoted in the notes was matched by script against `tr`, Jamison's file or `gra`.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| **6.2.11 (= 6.14.6; e = 6.15.15e)** | see Proposals: **fixed strings** | three unaccented *tarema* = three main clauses, optative: `נעבור נא` three times; 11c √*vī* takes things and gods alike (Jamison), against the double accusative of Geldner and Renou |
+| **6.4.8d, the family refrain** | `נתבסם נא, בני־מאה־חורפים, רבי־גיבורים.` | **the §5.13 draft revised only in its hyphens**: *śatáhimāḥ* is a bahuvrīhi, nom. pl. masc., as 2.1.11c *śatáhimā* `בת־מאה־חורפים`; not the accusative of time *śatáṃ hímāḥ* `מאה חורפים` (2.33.2b, 5.54.15d) |
+| 6.1.12d (= 6.74.2d) | `לנו תהילות־טוב טובות יהיו.` | *sauśravasá* (*su-* + *śrávas*) beside *bhadrá*: "good" twice in the source; 3rd-person imperative, no `נא` |
+| 6.1.1a *manótar* | `נותן־הדעת הראשון` | as 2.9.4d; not "inventor" |
+| 6.1.1cd | `עשית אותו … עוז, לגבור על כל עוז` | infinitive in *-dhyai* with its object attracted into the dative; *sīm* stays an open "it" |
+| 6.1.5d | `אב, אם, בכל עת, לבני האנוש` | an identification, no "like" and no added "and" |
+| 6.1.4b *āpan* | past `השיגו` | Geldner, Renou, Grassmann; Zurich and Jamison: perfect subjunctive |
+| 6.2.3d *juhvé* | `נָסַךְ` (√*hu*, with Zurich, Geldner, Renou) | Jamison and Sāyaṇa: √*hvā* "has called" – strong; in the note |
+| 6.2.7c *jū́rya* | `זקן` | √*jr̥̄*; Jamison's √*jvar* "to be enflamed" in the note |
+| 6.2.9cd *dhā́mā*, *śíkvasaḥ* | `תחומיך … כורתים, (אתה) המסוגל` | gen. with *te* (Geldner, Renou); Zurich and Jamison: nom. pl. |
+| 6.3.1d *tyájasā … áṃhaḥ* | `מן המצוקה (הבאה) בעזיבה` | *áṃhaḥ* is an accusative where an ablative is expected; Geldner's "-sünde" is not in the word |
+| 6.3.3c | `*כמו כוחותיו של חמוש (?)*` | opaque; *héṣasvataḥ* read as genitive (Lüders, Jamison) |
+| 6.3.6a *práti vasta usrā́ḥ* | `לובש את הוורודות` | the transmitted accent (finite verb; Renou, Zurich); the emended formula *vásta usrā́ḥ* "at daybreak" in the note |
+| 6.3.7d *dáṃ supátnī* | `(ב)בית – בעלות הבעל הטוב`, verb supplied | no emendation (Oldenberg *tán*; *dáṃsupatnī*) |
+| 6.4.3a *dyā́vo ná* | `מתפעלים, כמו השמים` | nominative: the heavens marvel (Jamison), against Geldner |
+| 6.4.5cd | `על איבות *הזממים (?)* / … *מתעקל־סביב בעיקולים (?)*` | nearly insoluble; close to Jamison (a race-course) |
+| 6.4.7d *vāyúm* | `(כמו) את רוּחַ` | no emendation to *āyúm* (Geldner, Jamison) |
+| 6.7.1d | `כלי בפה, הולידו הָאֵלִים` | "in the mouth" – whose is not said |
+| 6.8.3a *mitró ádbhutaḥ* | `הרֵעַ הנפלא` (name licence) | the common noun, as 4.6.7c; Griffith and Geldner: Mitra |
+| 6.8.3b *antarvā́vat* | `*פנימה (?)*` | Grassmann, MW "inwardly"; Jamison "pregnant", Renou "un domaine-caché" in note and footnote |
+
+**Zurich tags read otherwise** (in the word notes): 6.1.2c *prathamám* (masc.), 6.2.9c *dhā́ma* (neuter pl.), 6.2.11a *naḥ* (dative), 6.3.3c (above), 6.8.4a *agr̥bhṇata* (3rd plural).
+
+### Open decisions for the user
+- 6.2.3d "poured" or "called"; 6.8.3b, whether the darkness is hidden or pregnant with light.
+
+### Progress log
+- Drafted 6.1 → 6.8 in one go, then rank 3, then the notes. What rank 3 changed: 6.2.9a, 6.3.1d, 6.3.3c, 6.4.3a, 6.4.3c, 6.4.5cd.
+- Pass (a): mood by mood (14 optatives `נא`; subjunctives future; 6.1.12d without `נא`). Pass (b), by script both ways: 6.4.5b `חולף` → `הולך`, 6.8.4b `ניגשו` → `עמדו ליד` (5.63.3c), 6.6.6c `הלאה` → `החוצה` (7.56.20c).
+  Pass (c): nominative names that sounded like an address moved beside their verbs (6.1.6a, 6.4.2b, 6.7.1b, 6.8.2d, 6.8.4d); imperatives that read as a past vocalized.
+- `verify RV6.1-8 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- The fire is the first to *mind* the poem, before the poet (6.1.1); it is father and mother without a "like" (6.1.5); men too get "names fit for the sacrifice" from it (6.1.4).
+- Distress is a narrow place; one crosses enemies "like a narrow place" (6.2.4), and the hymn ends by crossing three times (6.2.11).
+- The rescuer is himself "to be rescued, like a son" (6.2.7, against 6.1.5c). A house, not a man, lives a hundred years (6.2.5).
+- 6.3 looks at a fire for six stanzas: a bitted horse, an axe's tongue, a smelter, an archer, a bird, a hoarse singer. By day terrible, by night a lodging.
+- One root in four words: `הַלְהֵט, הלוהט ביותר, בלהט, רב־להט` (6.5.4d); 6.4.8 asks for paths "without a wolf".
+- 6.6: the fire *shaves* the earth (√*vap*, the barber's verb) with horses let loose.
+- The gods cry to the newborn fire as cows to a calf, and became immortal by *its* will (6.7.4); fire is a trough and a cup for them (6.7.1–2).
+- The newborn fire *finds* the sun (6.7.5), and the sun is its measuring eye (6.7.6); in 6.8 the fire itself measures and unrolls heaven and earth like two skins.
+- Mātariśvan brings the fire "from afar" (6.8.4): the hymn speaks of no theft and no punishment.
+
+### Key parallels
+Shared motifs of cultures that never met, never sources: father and mother, Ps 103:13, Isa 66:13 – and, nearer, the Hittite prayers to the Sun ("אב ואם אתה"); the god's track, Ps 77:20;
+the land shaved, Isa 7:20; the forest fire, Ps 83:15; the tongue of fire, Isa 5:24; the shout at a beginning, Job 38:7; the measured heaven, Isa 40:12, Job 38:5; heaven spread like a skin, Ps 104:2;
+light and darkness, Gen 1:4 (divergence: here the light does something *to* the darkness).
+
+### Proposals for the shared renderings
+- **Formulas (fixed; §8, F31 on):** `madema satahimah suvirah` → `נתבסם נא בני־מאה־חורפים רבי־גיבורים` (6.4.8d, 10.7b, 12.6d, 13.6d, 17.15b, 24.10d);
+  6.2.11 = 6.14.6: `acha no mitramaho deva devan` → `אל האלים למעננו גדול־הרעות אל` (written `אֶל הָאֵלִים, למעננו, גדול־הרעות, אֵל,`); `agne vocah sumatim rodasyoh` → `אגני אמור את הרצון הטוב של שתי המחצות`;
+  `vihi svastim suksitim divo nrn` → `רדוף אחר שלום אחר דירה טובה אחר גברי השמים`; `dviso amhamsi durita tarema` → `על השונאים על המצוקות על המכשולים נעבור נא`;
+  `ta tarema tavavasa tarema` → `עליהם נעבור נא בעזרתך נעבור נא` (also 6.15.15e).
+- **§5.13, revised row:** the refrain's `בני מאה חורפים` → `בני־מאה־חורפים`.
+- **First copies:** 6.1.12d → 6.74.2d. **Near-copies:** 6.1.11a / 6.4.6b `פרשת את שתי המחצות לרווחה בנהרה`; *sūno sahasaḥ* `בן העוז`.
+- **New words:** *cétya* `ראוי־להבחנה`; *saparyéṇya* `ראוי־לשירות`; *jñubā́dh* `דוחק־ברכיים`; *prétīṣaṇi* `חותר־קדימה`; *āréagha* `שהרע רחוק ממנו`; *vasútā* `טוּב`; *sauśravasá* `תהילת־טוב`;
+  *kṣaítavant* `של בעלי־יישובים`; *rajastúr* `עובר־המרחב`; *níśiti* `השחזה`; *vayā́vant* `עתיר־ענפים`; *śatā́yus* `בן מאה שנות־חיים`; *dyút* `הברקה`; *jū́rya* `זקן`; *trayayā́yya* `ראוי־לחילוץ`;
+  *dróṇa* `עריבת־עץ`; *kŕ̥tvya* `רב־מעש`; √*r̥dh* `הגשים`, *samŕ̥dh* `הגשמה`, *r̥dhádvāra* `מגשים־המבחר`; *ájuṣṭi* `אי־התענגות`; *prádr̥pti* `יוהרה`; *dr̥śatí* `מראית`; *héṣasvant* `חמוש (?)`;
+  *vanejā́* `נולד־ביער`; *yamasāná* `מתרסן`; *vi* √*jeh* `שרבב`; *draví*, √*dru* caus. `מתיך`; *dhā́rā* 2 `להב`; *dhrájas*, *dhrajati* `סחיפה`; *druṣádvan* `יושב־בעץ`; *raghupátmajaṃhas* `קל־כנפיים־במעוף`;
+  *rukṣá* `נוצץ`; *rabhasāná* `פראי`; *cakṣáṇi* `סוקר`; *vadmán* `דובר`; *admasádvan* `יושב־סעודה`; *ájman* `מסלול`; *ūrjasani* `זוכה־השובע`; *nítikti* `בחדות`; *vāraṇá* `מתנגד`; *rā́ṣṭrī* `בעל־ממלכה`;
+  *ādíś* `זמם (?)`; *hrút* `עיקול (?)`; *arkaśoká* `התלקחות־הזמר`; *ádroghavāc* `שאין שקר בדיבורו`; *tápasvant* `רב־להט`; *rayivánt* `בעל־עושר`; *vr̥ścádvana* `כורת־יערות`; *kr̥ṣṇáyāma* `ששחורה נסיעתו`;
+  √*bharv* `זלל`; *tuvimrakṣá* `עצום־הכתישה`; *śuciṣmant* `רב־הצחות`; √*vap* 1 `גילח`; *goṣuyúdh* `נלחם־על־פרות`; *kṣātí* `יקידה`; *citrakṣatra* `מבהיק־השלטון`; *āhāvá* `שוקת`; *visrúh* `נצר (?)`; *antarvā́vat* `פנימה (?)`.
+- **Recorded splits:** √*dhā* middle `קיבל` "receive" (6.1.4c, 9d, 6.8.3d; as 4.7.9c); *téjas* `זוהר` also where it is an edge (6.3.5b, 6.8.5d; as 3.2.10b); √*i* 2 `הניע` / with *ví* `הרחיק` (4.10.7c).
+  **Recorded collisions:** √*nad* and √*stan* `הרעים` / `רעם`; *rukṣá* / √*ruc* `נוצץ`; *cakṣáṇi* / *vicakṣaṇá* `סוקר`; *ájman* / *vartaní* `מסלול`.
+
+### Lessons for the guidelines
+- A "si-imperative" and a jussive injunctive read as a past in unvocalized Hebrew (`זבח`, `שמע`, `עשה`, `לחץ`): vocalize them while drafting.
+
 ## Parallels index
