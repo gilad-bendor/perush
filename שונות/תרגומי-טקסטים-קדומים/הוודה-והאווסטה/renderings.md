@@ -268,6 +268,7 @@ rendered).
 | Aśvatha (RV 6) | ` asvathah payave` | `אַשְׁוַתְהָה` |  | 6.47.24c |
 | Pāyu (RV 6) | ` payave\b` | `פָּאיוּ` |  | 6.47.24c; elsewhere *pāyú* is `שומר` |
 | Varcin (RV 6) | ` varcin` | `וַרְצִ'ין` |  | 2.14.6c, 4.30.15a, 7.99.5c, 6.47.21d |
+| Udavraja (RV 6) | ` udavraj` | `אוּדַוְרַגַ'ה` |  | 6.47.21d: a place |
 | Vadhryaśva (RV 6) | ` vadhryasv` | `וַדְהְרְיַשְׁוָה` |  | Divodāsa's father (6.61.1b) |
 | Br̥saya (RV 6) | ` brsay` | `בְּרִסַיָה` |  | 6.61.3b |
 | the Paṇis (RV 6) | ` pan(?:im\|ir\|ih\|er\|eh\|inam\|imr\|imh\|in\|ayah)\b` | `פַּנִי` |  | the rich who give nothing (`הַפַּנִי`, as Books 7, 2, 3, 4, 5) |

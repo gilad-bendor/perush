@@ -734,4 +734,75 @@ the note says it is one; 6.44.12d `(וגם)` stays (two accusatives, the only re
 vocalizing `תְּקָפִים` in 3.3.5c, 3.26.4a, 3.31.13d, 4.19.4b.
 `build` done; `verify RV6.35-44 --strict`: no problems; `check_bible_quotes.py`: 0.
 
+## RV6.45–6.47 (part 7: Indra – the one, and Br̥bu the generous Paṇi 6.45; a threefold shelter, the darts in the air, the horses like hawks 6.46; the composite 6.47: Soma, the wide world, Indra of every form, the narrow earth, the gifts, the chariot, the drum; translator 2, Round 12 run 1)
+
+### Scope
+RV 6.45–6.47, 277 pādas (100 + 56 + 121), all drafted, built and verified.
+
+### Sources consulted
+Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griffith, Geldner, Grassmann; no Renou here, Elizarenkova filtered out unread) and Jamison VI.45–VI.47, one hymn at a time.
+**Our lines of each hymn were on disk before `tr` or Jamison was opened for it.** The rank-3 wordings in the notes were matched by script. For 6.47.18 our own Hebrew of BAU 2.5.19 (Book 22) was read before drafting, as the coordinator asked.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 6.45.2c, 12c, 15c √*ji hitáṃ dhánam* | `כבש את ההון המוצב` | one phrase through the hymn; *jétar* `כובש` here (elsewhere `מנצח`) |
+| 6.45.8b *ūcúḥ* | `אמרו` | Zurich, Geldner; Jamison, Oldenberg: √*uc* "are at home" |
+| 6.45.22c | `לבעל־היכולת, כמו לשור` | the simile kept as it stands |
+| 6.45.24a *kuvítsa* | `*מישהו (?)*` | an indefinite (Grassmann, Geldner, Jamison), not a name |
+| 6.45.26b | `פרה אתה` | bare, no "like" (Geldner adds it) |
+| 6.45.31a, 31c | `בְּרִבּוּ, מעל הַפַּנִי`; `*הסבך (?)* שעל הגַנְגָּה` | Geldner; Jamison: "girth"; Grassmann: a man's name |
+| 6.45.33a *aryáḥ* | `(אף) הָאָרִי` | nom. pl. (Zurich, Geldner); Jamison: "away from the *arí*" |
+| 6.46.4b | `*הפראי (?)*, *שכמוהו כפסוק (?)*` | *ŕ̥cīṣama* is unexplained (Geldner leaves dots) |
+| 6.46.4d | `על הגופים, על המים, על השמש` | locatives of the stake, as 6.25.4 |
+| 6.46.9d–10b | `מאלה, אשר …` | Jamison: 10ab depends on *ebhyaḥ*; Geldner refers *ebhyaḥ* to the patrons |
+| 6.46.14b, 14d | `*כאשר אחרי הקריאה (בא) הרעש (?)*`; `*על הפרה (?)*` | the cow is the prize (Geldner, Jamison now); Grassmann: the rein |
+| 6.47.1a *svādú* | `טעים` | beside *mádhumant* `מתוק` in one line |
+| 6.47.2cd | one verb, `ריסק לגזרים` | Grassmann; Geldner and Jamison supply "did" |
+| 6.47.8b *svàrvat* | `אור של שמש` | `אור בעל־אור` is no Hebrew |
+| 6.47.9d | `אַל יעבור את עושרינו (איש) של הָאָרִי` | *aryáḥ* genitive (Zurich, Thieme); disputed |
+| **6.47.15d** | `את הקודם למאוחר` | the text's order (Geldner, Grassmann); Jamison: the last first. In walking both happen; in the note |
+| 6.47.16d, 17c | `*מכסה ומכסה (?)*`, `*אי־ההיענויות (?)*` | √*sku*, *ánānubhūti*: no agreement |
+| **6.47.18** | BAU 2.5.19bc word for word | see Proposals |
+| 6.47.21ab | noun left out, as the source | the nights (Geldner) or the enemy's brood (Jamison) |
+| 6.47.21d *udávraje* | `באוּדַוְרַגַ'ה` | a place (Geldner); Jamison: an epithet |
+| 6.47.25b *abhy àyaṣṭa* | `לבני בְּהַרַדְוָאגַ'ה זבח` | Zurich √*yaj*; "honoured" (Geldner) in the note |
+| 6.47.26c, 27c *góbhiḥ* | `בפרות` | the riddle stays; the leather is in the note |
+| 6.47.29b *víṣṭhita* | `העומד (וגם) הנע` | Geldner, Grassmann: "spread out" |
+
+### Open decisions for the user
+- 6.47.15d: "the first last" (the text's order) or "the last first" (Jamison)?
+
+### Progress log
+- What rank 3 changed after the own lines: 6.45.33a; 6.46.6cd, 14b–d; 6.47.8c, 15c, 20d. Further own corrections: 6.45.5b, 7c–8c, 16a, 22a, 23a; 6.47.6d, 7c, 9d, 13c, 14d, 20ac.
+- A slip: Jamison's 6.47 was printed before `tr` 6.47 was (a missing gloss stopped the script); the lines were already on disk.
+- **Copies:** 6.45.27 = 3.41.6; 6.46.4c = 7.32.25c; 6.46.1c = 6.26.2c (to `לאדון־הקיימים`); 6.47.12d = 4.51.10d; 6.47.13ab = 3.1.21cd = 3.59.4cd; 6.47.18 = BAU 2.5.19bc; near: 6.45.25c (3.41.5c), 6.47.10b (6.3.5b), 6.47.13d (7.58.6c).
+- `verify RV6.45-47 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0. (The one repeated-line difference it lists, 10.14.6d, is an older one: "their" / "his".)
+
+### The text on its own terms
+- The god gives vigour even to the uninspired and wins even with a slow horse (6.45.2); he helps "one, two, and such as we are" (6.45.5).
+- A Paṇi, elsewhere the enemy who hides cattle, is praised as the greatest giver (6.45.31–33).
+- The poet asks for himself whatever strength the other peoples have (6.46.7–8). The hymn ends in mid-race, without a main clause (6.46.13–14).
+- "Lead us to a wide world" (6.47.8) and "the earth, though wide, has become narrow" (6.47.20) stand in one hymn.
+- Indra helps only the strong, drops old friends for later ones, hates the prosperous (6.47.15–17); the stanza of the many forms follows directly (6.47.18). It says that he takes every form, to be looked at, by his *māyā́s*; it speaks of no One behind the many.
+- The chariot is a tree, water and cows, and is addressed as a god (6.47.26–28). The drum is Indra's fist (6.47.30).
+
+### Key parallels
+Shared motifs of cultures that never met: the race is not to the swift, Eccl 9:11 (6.45.2c); the arrow that flies, Ps 91:5 (6.46.11c); brought out to a wide place, Ps 18:20 (6.47.8a); he brings low and lifts up, 1 Sam 2:7 (6.47.15d);
+"you saw no form", Deut 4:15 (6.47.18a, divergence); from the narrow place, Ps 118:5 (6.47.20b, divergence); the trumpets of war and remembrance, Num 10:9 (6.47.29b).
+
+### Proposals for the shared renderings
+- **6.47.18 and BAU 2.5.19:** the Upaniṣad's Hebrew fits the Rigveda and was copied unchanged (`תואם`, `בתחבולות`, `רב־צורות` carry no later doctrine). One loss in both: `תואם` hides the figure *rūpáṃ-rūpam práti-rūpaḥ*; it is in the note.
+- ***svādú* `טעים`:** 6.44.21d has `מיץ מתוק`; `מיץ טעים` would make the lemma one (not changed: a reviewed line).
+- **New words, 6.45:** *súnīti* `הנהגה טובה` / `טוב־ההנהגה`; *aviprá* `שאינו נלהב`; *anāśú* `שאינו מהיר`; *ukthaśaṃsín* `מקלס־אמירות`; *amitrahán* `הורג שאינם בני־רעות`; *makṣū́javastama* `המהיר ביותר במרוצתו`; *rathī́tama* `רוכב־המרכבה ביותר`; *abhiyúgvan* `תוקף`; *rakṣohátya* `הריגת הרקשסים`; *kīricódana* `מדרבן־הדל`; *bráhmavāhastama* `מובל־הנוסחים ביותר`;
+  *purūtáma* `המרובה ביותר`; *kákṣa* `סבך (?)`; *gāṅgyá* `שעל הגַנְגָּה`; *sahasradā́tama* `הנותן־אלף ביותר`.
+- **6.46:** *sahásramuṣka* `בעל־אלף־האשכים`; *mīḷhá* `קרב־שלל`; *pibdaná* `מוצק (?)`; *suṣáha* `קל־לגבור־עליו`; *svastimánt* `בעל־השלום`; *parṇín* `בעל־נוצות`; *tigmámūrdhan* `חד־ראש`; *klóśa* `קריאה`; *sváni* `רעש`; *ā́mis* `בשר`.
+- **6.47:** *varimán* `רוחב`, *varṣmán* `גובה`; *citradŕ̥śīka* `מבהיק למראה`; *śukrásadman* `שמושבו בוהק`; *rayisthā́na* `מקום־העושר`; *atipārayá* `מעביר־מֵעֵבֶר`; *vāmánīti* `מנהיג־אל־הטוב`; *śatāvan* `בעל־המאות`; *jīvā́tu* `חיים`; *devávant* `מלווה בָּאֵלִים`; *sutrā́man* `טוב־החילוץ`; *edhamānadvíṣ* `שונא־המתעשר`; *prátirūpa* `תואם`; *praticákṣaṇa* `שיביטו בו`; *pákṣas* `צד`;
+  *agavyūtí* `בלי מרעה`; *aṃhūraṇá* `צר`; *jā́* `צאצאה`; *kóśayī* `תיבה (?)`; *ádhibhojana* `הנאה נוספת (?)`; *hiraṇyapiṇḍá* `גוש זהב`; *práṣṭimant* `עם סוסי־צד`; *vīḍvàṅga* `איתן־איברים`; *asmátsakhi* `חבר שלנו`; *āsthātár* `העומד על`; *jétva* `שיש לכבוש`; *ojmán* `כוח`; *dundubhí* `תוף`; *muṣṭí* `אגרוף`; *áśvaparṇa* `שכנפיו סוסים`; *Udavraja* `אוּדַוְרַגַ'ה` (by hand).
+- **The drum's verbs:** √*śvas* caus. `הַנְשֵׁם`, √*krand* `שאג`, √*stan* `רעם`, √*pruth* `נחר`; √*vad* int. `מדבר ומדבר`.
+- **Recorded splits:** *supārá* `טוב־ההעברה` of a god (6.47.7c) beside `נוח לחצייה` of rivers; *svàrvant* `של שמש` (6.47.8b); *pánthā* `נתיב` beside *ádhvan* `דרך` (6.46.13c); *dhenú* `חולבת` beside *gó* (6.45.28c); √*vr̥t* int. `פונה` of birds (6.46.14c); *jétar* (above). **Collision:** *ojmán* and *bála* `כוח`.
+
+### Lessons for the guidelines
+- When two lemmas with one Hebrew word meet in one line (6.47.1a *svādú*, *mádhumant*), split there and propose the change for the older place.
+
 ## Parallels index
