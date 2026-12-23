@@ -1,4 +1,4 @@
-# Shared renderings: the temple-building corpus (the Gudea Cylinders A and B)
+# Shared renderings: the writings of Lagaš (the Gudea Cylinders A and B; since Round 13, §11: the statues, the Pre-Sargonic inscriptions, the hymns of justice)
 
 Binding for every project of this folder (`corpus.md`). Echo tags follow guidelines §6.4: [cognate], [equivalent], [divergence], [absent]. Fixed by the corpus coordinator before the first run (2026-10-20), from the earlier Sumerian corpora and a survey of the whole text (ORACC lemma frequencies; a concordance of the key expressions in the transliteration). Translators add rows to the project's `renderings.md` and write proposals in `project.md`; the coordinator merges them here between runs (§9). **The translator of a formula's first occurrence may revise a pre-set rendering of §3, with the reason in `project.md`; after that it binds every copy.**
 
@@ -154,3 +154,91 @@ Full list: `1-גליליות-גודאה/project.md` ("Proposals (B3)") and the p
 ## 10. 2026-12-23 harmonization (after Round 11)
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *ne-saĝ* `*ביכורים*` (was `*ראשית*`; the laments, the Inana corpus): A.xxviii.10, B.xvii.5. Confirmed for every corpus: *ud ten* `צינת היום`, *maš₂-anše* `בהמות`.
+
+## 11. Round 13 run 1 (2026-12-23): the statues, the Pre-Sargonic inscriptions, the hymns of justice (GS, EN, U1, U3, U5, NSA, HSA)
+The Cylinders bind everything here (§1–§10). Beside them: the law corpus's Ur-Namma and Lipit-Ištar (`../חוקים-ובריתות/5-…`, `6-…`: the same royal phrases), the school canon, the laments, guidelines §6.7. **Rows are drafts until the first copy is drafted**; a translator who revises one says why in the `project.md`.
+
+### 11.1 How the case lines are cut
+One entry is one sense unit (`units.tsv`), its label the range of its case lines (`B.28–33`); in the source line and in the Hebrew the cases are parted by ` / `. **One segment per case, in the order of the cases**, so that the line reads as a sentence and each case can still be counted. A segment is never empty. Punctuation belongs to the sentence, not to the case:
+no comma where Hebrew has none. Where Hebrew cannot keep a word in its case, the smallest word moves and the **הערות** say so.
+
+### 11.2 Names (vocalized at the first occurrence in each text; ★ always)
+| Sumerian | Hebrew | Note |
+|---|---|---|
+| Uru-inimgina (*iri-inim-gi-na*, URU-KA-gi-na) | אוּרוּ־אִינִימְגִינָה | the reading of KA is debated; familiar in Hebrew as אורוכגינה: a note at the first occurrence of each text |
+| Enmetena; Enanatum; Eanatum; Ur-Nanše; Lugal-zagesi | אֶנְמֶטֶנָה; אֶנַנַתּוּם; אֵאַנַתּוּם; אוּר־נַנְשֶׁה; לוּגַל־זַגֵּסִי | the Rulers of Lagaš (`../אגדות-מלכים/14-…`) writes the later scribes' *an-ne₂-tum₂* אַנֶּתוּם |
+| Mesilim; Uš; Enakale; Ur-lumma; Il | מֶסִילִים; אוּשׁ ★; אֶנַכַּלֶה; אוּר־לוּמָּה; אִיל ★ | Il unvocalized reads "ram" |
+| Umma ★; Kiš ★; Zabalam; Ambar; Gu-edina; the Tigris | אוּמָּה; כִּישׁ; זַבַּלַם; אַמְבַּר; גּוּ־אֵדִינָה; הַחִדֶּקֶל | |
+| the Id-nun; the Lumma-ĝirnunta canal; Namnunda-kiĝara; Antasura; the U-giga field | אִידְנוּן; לוּמָּה־גִּירְנוּנְתַּה; נַמְנוּנְדַה־קִיגַרָה; אַנְתַּסוּרָה; אוּגִיגָה | the meaning in a note |
+| Šara ★; Ištaran; Šul-MUŠ×PA; Dimgal-abzu | שַׁרָא; אִשְׁתָּרַן; שׁוּל־לַחְשׁוּ? ; דִּימְגַּל־אַבְּזוּ | Enmetena's own god: the reading of the name is uncertain |
+| Ĝatumdug; Bau ★; Nindara; Nin-MARki; Ig-alim; Šul-šaga(na); Ḫendursaĝa; Dumuzid-abzu; Ĝeštin-ana; Nintur; Ninazu | גַּתוּמְדוּג; בָּאוּ; נִינְדַרָה; נִינְמַרְכִּי; אִיג־אַלִים; שׁוּל־שַׁגָּה (שׁוּל־שַׁגָּנָה where *-na* is written); חֶנְדּוּרְסַגָּה; דּוּמוּזִי־אַבְּזוּ; גֶּשְׁתִּין־אַנָּה; נִינְתּוּר; נִינַאזוּ | |
+| Lugal-Urub; Ama-ĝeštin; Ḫaya; Nisaba | לוּגַל־אוּרוּבּ; אַמַא־גֶּשְׁתִּין; חַיָה ★; נִיסַבָּה | |
+| Ĝirsu; Niĝin; Sirara; Iri-kug; Kinunir; Ki-eš; Sagub; Ḫenda | גִּירְסוּ; נִיגִין; סִירָרָה; אִירִי־כּוּג; כִּינוּנִיר; קִי־אֵשׁ; סַגוּבּ; חֶנְדָּה | Iri-kug "the pure city": never translated in the line |
+| E-ninnu; E-tar-sirsir; E-PA; E-ana; Eš-ninnu …; Tiraš; Bagara; E-babbar; the Abzu | אֵנִינּוּ; אֵתַרְסִירְסִיר; אֵפָּא; אֵאַנָּה; …; טִירַשׁ; בַּגַרָה; אֵבַּבַּר; הָאַפְסוּ (temple names *abzu-…*: אַבְּזוּ־) | §1 |
+| Magan ★; Meluḫḫa; Gubin; Dilmun; Amanus; Ebla ★; Uršu; Anšan; Elam; Kimaš; Madga; the Martu | מָגָן; מֶלוּחָה; גּוּבִּין; דִּלְמוּן; אֲמָנוֹן? (the first translator: *ama-a-num₂*); אֶבְּלָה; אוּרְשׁוּ; אַנְשָׁן; עֵילָם; כִּימַשׁ; מַדְגָּה; מַרְטוּ | **here the text itself names the Amanus** (Statue B v 28), as the Cylinders do not (§3); ↔ `אֲמָנָה` (שיר השירים ד:ח) is the apparatus's |
+
+### 11.3 Royal formulas (run 4 of this round takes them from here)
+| Sumerian | Hebrew | Note |
+|---|---|---|
+| *{d}X(-ra)* opening a dedication | `לX,` | the dative is often unwritten |
+| *ur-saĝ kalag-ga / {d}en-lil₂-la₂* | `הגיבור החזק / של אנליל,` | LI 497′ |
+| *lugal-a-ni*; *nin-a-ni*; *diĝir-ra-ni* | `מלכו`; `גבירתו`; `אֵלוֹ` ★ | the god is the king (§3) |
+| *ensi₂ / lagaš{ki}*; *lugal / lagaš{ki}* | `מושל / לגש`; `מלך / לגש` | |
+| *mu gil-sa* | `בעל שֵׁם־האוצר` | "a name that is a treasure"; the first translator may revise |
+| *sipad šag₄-ge pad₃-da / DN-ke₄* | `הרועה אשר בלבו מצא / DN,` | *pad₃* `מצא` (Cyl. A xxiii); the passive with its agent becomes an active clause, so that the god's name can keep its case line. So all the epithets of B 28–44 |
+| *igi zid bar-ra / DN-ke₄* | `אשר בעין נאמנה הביטה בו / DN,` | A.xvii.10; masculine `הביט` |
+| *a₂ šum₂-ma / DN* | `אשר כוח נתן לו / DN,` | EWO 244 |
+| *lu₂ inim-ma sig₁₀-ga / DN* | `האיש המסור לדברהּ / של DN,` | first translator |
+| *dumu tud-da / DN* | `הבן אשר ילדה / DN,` | |
+| *nam-nir-ĝal₂ ĝidru maḫ šum₂-ma / DN* | `אשר סמכות ושרביט נשגב נתן לו / DN,` | *ĝidru* `שרביט` |
+| *zi-šag₄-ĝal₂-la šu daĝal dug₄-ga / DN* | `אשר חיים־בלב ביד רחבה נתן לו / DN,` | A.xxiv.6; SHB 19 |
+| *mu pad₃-da / DN* | `אשר DN / נקב בשמו` in the order of the cases: `אשר בשמו נקב / DN,` | A.xiii.19 |
+| *lu₂ E₂ / DN-ka / in-du₃-a* | `האיש אשר את E / של DN / בנה` | |
+| *mu-na-du₃*; *mu-na-dim₂* | `לו / לה בנה`; `לו / לה עיצב` | the dative always shown |
+| *kur ma₂-gan{ki}-ta / {na₄}esi im-ta-ed₃* | `מהר מָגָן / אבן־הָבְנִים הוריד,` | §1; guidelines 2026-12-22 (*esi* `אבן־הָבְנִים`) |
+| *alan-na(-ni)-še₃ / mu-tud* | `לפסל האבן (שלו) / הוליד אותה.` | statues are born (*tud*), not made: a note once |
+| *X / mu-še₃ mu-na-še₂₁ (sa₄)* | `"X" – / לשם קרא לו,` | A.xxiii.18; the name of the statue in quotation marks |
+| *e₂-a / mu-na-ni-kur₉* | `ואל הבית / לו הכניס אותו.` | the statue |
+| *niĝ₂-ul-e (niĝ₂-du₇-e) pa mu-na-ed₂* | `את הדבר הראוי לו הופיע,` | GEN 4, LUG 664. ORACC reads *niĝ₂-ul* "the thing of old", CDLI *niĝ₂-du₇* "the fitting thing": the first copy notes it |
+| *ki-bi (mu-na-)gi₄* | `למקומו (לו) השיב` | §6.7 "after Round 12" |
+| *iri mu-kug / izi im-ma-ta-la₂* | `את העיר טיהר, / אש עליה מתח;` | A.xiii.12–13 |
+| *nu-siki lu₂ niĝ₂-tuku nu-na-ĝar; nu-mu-su lu₂ a₂-tuku …* | `את היתום לעשיר לא שָׂם / שַׂמְתִּי; את האלמנה לבעל הכוח לא …` | the Ur-Namma formula (§3), the person by the text |
+| *lu₂ …-a* opening a curse | `איש אשר …` | LI, UN |
+| *mu-sar-ra-bi šu … ur₃*; *mu-ni … ĝar / sar* | `את כתובתו … ימחה`; `את שמו … ישים / יכתוב` | |
+| *šu … bala* (a judgement); *inim … kur₂*; *inim … gi₄* | `יַהֲפֹךְ`; `ישנה דבר`; `ישיב דבר` (revoke) | |
+| *suḫuš-(a-)ni … gi-na* / *bur₁₂* | `את יסודו … יכונן` / `יעקור` | LI 494′ |
+| *numun-a-ni ḫe₂-til*; *bala-a-ni ḫe₂-kud* | `את זרעו יְכַלֶּה!`; `את תקופתו יגדע!` | *bala* `תקופה` |
+| *nam … kud*; *nam-tar-ra-ni … kur₂* | `אָרַר`; `את גורלו הנגזר ישנו` | |
+| *lugal {ĝeš}tukul-ke₄* | `מלך הנשק` | |
+
+Machine-read (`lagash_tools.py`; a regex on the source line, a regex on the bare Hebrew):
+
+| No. | Keys | Source | Hebrew | What |
+|---|---|---|---|---|
+| F1 | GS EN U1 U3 U5 | `(^\|/ )ensi₂ / lagaš\{ki\}` | `(?<![א-ת])[וה]?ל?מושל,? / ?(של )?ל?לגש` | *ensi₂ lagaš{ki}* |
+| F2 | GS | `mu-še₃ mu-na-še₂₁` | `לשם קרא ל[וה]` | the naming of the statue |
+| F3 | GS | `\{na₄\}esi im-ta-ed₃` | `אבן־הבנים הוריד` | the diorite of Magan |
+| F4 | GS EN U1 U3 | `mu-na-du₃( \|$)` | `ל([וה]\|הם) .{0,25}בנ\|בנ.{0,20} ל[וה]\|הקים\|כרה\|חפר` | the dative of *mu-na-du₃* |
+| F5 | U5 | `ba-ta-keš₂-keš₂` | `צרר` | the plunder refrain |
+| F6 | HSA | `me-zu maḫ-am₃ lu₂ al nu-um-me` | `ה־מה שלך` | the refrain of Ḫendursaĝa |
+
+### 11.4 Words of these texts
+| Sumerian | Hebrew | Note |
+|---|---|---|
+| *ki-sur-ra*; *e / eg₂ ki-sur-ra*; *na-ru₂-a*; *im-dub-ba*; *ki … sur* | `גבול`; `סוללת הגבול`; `מצבה`; `תל־הגבול?`; `תחם` | the border war; *na-ru₂-a* gated |
+| *sa-šuš-gal* | `השבכה הגדולה` | the loanword's Hebrew: Akk. *šuškallu* `שְׂבָכָה` (2026-10-22) |
+| SAḪAR.DU₆.TAG₄ | `תל־עפר` | the mounds over the dead |
+| *izi … sum*; *šu … til / bad*; *kug za-gin₃-bi ba-ta-keš₂-keš₂*; *gul*; *pad* | `אש נתן ב־`; first translator (ORACC *til*, CDLI *bad*); `את כספו וסַפִּירוֹ צרר והוציא`; `הרס`; `עקר` | U5: one string for each, all twelve copies |
+| *nam-tag / nam-dag*; *gu₂-na … il₂* | `עוון`; `על צווארהּ תישא` | gated |
+| *maškim*; *nu-banda₃*; *ugula*; *šagina*; *saĝĝa*; *aĝrig*; *sukkal-maḫ*; *niĝir*; *ensi*; *gudu₄*; *enkud*; *ka-guru₇* | `נציב`; `ממונה`; `מפקח`; `מצביא`; `מנהל־המקדש` (pl. `מנהלי־המקדשים`, CA 51); `סוכן`; `הווזיר הנשגב`; `כרוז`; `השואל`; `כוהן־הַגּוּדוּג`; `הַגּוֹבֶה`; `פקיד הכרי` | |
+| *gala*; *ama-er₂-(ke₄)*; *um-ma* | `המקונן`; `אם־הדמעות`; `הזקנה` | the proverbs' `מקונן` (an office on a pay-list), not the laments' transliteration `גָּלָה`: a split by sense, recorded |
+| *ama-ar-gi₄*; *ur₅*; *e₂-eš₂*; *šub-lugal (RU-lugal)*; *lu₂-gu-la*; *igi-nu-du₈* | `דרור` [cognate through Akk. *andurāru*: gated]; `חוב`; `בית־האסורים`; `כפוף־המלך`; `הגדול`; `העיוור` (a class of workers) | |
+| *inim-bi ka … keš₂* | `את הדבר ההוא בפה קשר עם` | the famous "covenant": `ברית` never (gated); the apparatus names it |
+| *niĝ₂-mussa*; *sa₂-dug₄*; *saĝ-e-eš rig₇* | `שי־הכלולות`; `המנחה הקבועה`; `העניק במתנה` | |
+| *kas / kaš*; *ninda*; *sila₃*; *ban₂*; *barig*; *gur*; *gu₂*; *giĝ₄*; *dug* | `שכר`; `לחם`; `קב`; `סאה`; `פַּרְסִיכְתּוּ`; `כור`; `כיכר`; `שקל`; `כד` | the law corpus. A numeral is written as a word up to ten, else as Hebrew writes it best |
+| *niĝ₂-erim₂*; *si sa₂*; *zid*; *lul* | `עוולה`; `יושר` / `ישר`; `נאמן` / `אמת`; `שקר` | *niĝ₂-erim₂* `רשע` in the older rows (§3): the first copy decides, one word in all seven texts |
+| *za₃-mi₂-zu dug₃-ga-am₃* | `תהילתך מתוקה!` | every corpus |
+| *zag-mu*; *an-bar₇*; *ĝi₆* | `ראשית השנה`-type wording without `ראש השנה` (reserved): `תחילת השנה`; `צהריים`; `לילה` | |
+
+### 11.5 Reserved and gated beside §4–§5 (`lagash_tools.py`)
+Never: `ברית`, `נביא`, `מלאך`, `איפה`, `נשך` / `תרבית`, `שמיטה`, `יובל`, `חמס`, `צדק` / `צדיק`, `חסד`, `תורה`, `גאל`, the root קדש. Gated: `יתום` *nu-siki*; `אלמנה` *nu-mu-su* / *nu-ma-kuš*; `דרור` *ama-(ar-)gi₄*; `עוון` *nam-tag* / *nam-dag*; `מצבה` *na-ru₂-a*; `ישר` *si sa₂*; `היכל` *e₂-gal*; and every inherited gate (the canon's Psalm words, the myths', the Cylinders').
