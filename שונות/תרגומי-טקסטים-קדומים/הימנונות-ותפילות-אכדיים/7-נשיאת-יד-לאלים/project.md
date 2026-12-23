@@ -43,7 +43,7 @@ eBL `Mag/2/1–31`, `Šui/1/14` (A. Lenzi's CASPo editions; eBL names him only a
 | SL1b 27 | *ilī lizziz ina imittīya* | אֵלִי יעמוד לימיני, | תהלים קט:לא | [divergence] | here a god on the right and a goddess on the left, sent by a third |
 | SL1b 28 | *ištarī lizziz ina šumēlīy[a]* | אֵלָתִי תעמוד לשמאלי, | – | [cognate] | the word: *šumēlu* ~ שמאל |
 | SL1b 37 | *ūmīšam-ma adi ūm balṭāku* | יום יום, כל ימי חיי, | תהלים קמו:ב | [equivalent] | praise as long as life |
-| SE1a 6 | *bābil mīli u hengalli murīš nārāti* | מביא הגאות והשפעה, הַמֵּגִיל את הנהרות; | – | [cognate] | the word: *nāru* ~ נהר |
+| SE1a 6 | *bābil mīli u hengalli murīš nārāti* | מביא הגאות והַשִּׁפְעָה, הַמֵּגִיל את הנהרות; | – | [cognate] | the word: *nāru* ~ נהר |
 | SE1a 7 | *ina tâmāti u ṣuṣê tudešši nuhša* | בַּיַּמִּים ובסבכי־הקנים אתה מדשיא שפע, | בראשית א:יא | [cognate] | *dešû* ~ דשא: there the earth, here Ea, in the waters |
 | SE1a 8 | *ina qerbēti tušabši napišti nišī ašnan* | בנאות אתה מביא לכלל הוויה את נפש האנשים, את הדגן. | תהלים קד:יד | [equivalent] | water, growth and bread for man, in one order |
 | SE1a 8 | *ina qerbēti tušabši napišti nišī ašnan* | בנאות אתה מביא לכלל הוויה את נפש האנשים, את הדגן. | – | [cognate] | the word: *napištu* ~ נפש |
@@ -69,10 +69,10 @@ eBL `Mag/2/1–31`, `Šui/1/14` (A. Lenzi's CASPo editions; eBL names him only a
 | SB1 3 | *ešʾēki ashurki kīma sissikti ilīya u ištarīya sissiktaki [aṣbat]* | ביקשתיך, פניתי אלייך; ככנף בגד אֵלִי ואֵלָתִי בכנף בגדך [אחזתי]; | זכריה ח:כג | [equivalent] | to seize the hem is not to let go |
 | SB1 3 | *ešʾēki ashurki kīma sissikti ilīya u ištarīya sissiktaki [aṣbat]* | ביקשתיך, פניתי אלייך; ככנף בגד אֵלִי ואֵלָתִי בכנף בגדך [אחזתי]; | שמואל א טו:כז | [equivalent] | the hem of the robe |
 | SB1 4 | *aššu dīna dânu purussâ parāsu* | כי לדון דין, להכריע הכרעה, | – | [cognate] | the word: *dīnu*, *dânu* ~ דין, דון |
-| SB1 5 | *aššu bulluṭu u šullumu bašû ittīk[i]* | כי להחיות ולהשלים – עמך, | תהלים לו:י | [equivalent] | "with you" is life: the same clause as a reason for turning to the god |
-| SB1 5 | *aššu bulluṭu u šullumu bašû ittīk[i]* | כי להחיות ולהשלים – עמך, | תהלים קל:ד | [equivalent] | "with you", the same clause |
-| SB1 5 | *aššu bulluṭu u šullumu bašû ittīk[i]* | כי להחיות ולהשלים – עמך, | – | [cognate] | the word: *šullumu* ~ שלם |
-| SB1 6 | *aššu eṭēra gamāla u šūzuba tīdî* | כי לחלץ, לחמול ולהציל – את יודעת; | – | [cognate] | the word: *edû* ~ ידע |
+| SB1 5 | *aššu bulluṭu u šullumu bašû ittīk[i]* | כי להחיות ולהשלים – עִמָּךְ, | תהלים לו:י | [equivalent] | "with you" is life: the same clause as a reason for turning to the god |
+| SB1 5 | *aššu bulluṭu u šullumu bašû ittīk[i]* | כי להחיות ולהשלים – עִמָּךְ, | תהלים קל:ד | [equivalent] | "with you", the same clause |
+| SB1 5 | *aššu bulluṭu u šullumu bašû ittīk[i]* | כי להחיות ולהשלים – עִמָּךְ, | – | [cognate] | the word: *šullumu* ~ שלם |
+| SB1 6 | *aššu eṭēra gamāla u šūzuba tīdî* | כי לחלץ, לחמול ולהציל – אַתְּ יודעת; | – | [cognate] | the word: *edû* ~ ידע |
 | SB1 8 | *ina maʾdūti kakkabī šamāmī* | בין כוכבי השמים הרבים | – | [cognate] | the word: *kakkabu* ~ כוכב; *šamāmū* ~ שמים |
 | SB1 9c | *ina lumun attalî sîn ša ina arah šabāṭi hamiššerû ūmu iššakna* | מפני רוע ליקוי סִין אשר בחודש שְׁבָט, ביום החמישה עשר, הושם, | – | [cognate] | the word: *Šabāṭu* ~ שבט |
 | SB1 9c | *ina lumun attalî sîn ša ina arah šabāṭi hamiššerû ūmu iššakna* | מפני רוע ליקוי סִין אשר בחודש שְׁבָט, ביום החמישה עשר, הושם, | ירמיהו י:ב | [divergence] | the signs of heaven, feared |
@@ -92,10 +92,10 @@ eBL `Mag/2/1–31`, `Šui/1/14` (A. Lenzi's CASPo editions; eBL names him only a
 | SB2 9 | *[ ... ] šipta muballiṭat mī[ti]* | […] קסם, המחיה את המת, | שמואל א ב:ו | [equivalent] | the deity who gives life to the dead |
 | SB2 9 | *[ ... ] šipta muballiṭat mī[ti]* | […] קסם, המחיה את המת, | – | [cognate] | the word: *mītu* ~ מת |
 | SB2 10 | *[ina pī]ki iballuṭ marṣu inessi tānēhšu* | [מפיך] חי החולה, מתרחקת אנחתו. | – | [cognate] | the word: *tānēhu* ~ אנחה |
-| SB2 13 | *[šaqâ]ti manzāza ina šamê šubatki [ṣ]īrat* | [גבוהה את] במעמד, בשמים מושבך נשגב. | תהלים קיג:ה | [cognate] | *šubtu*, root ישב: the high seat in heaven |
+| SB2 13 | *[šaqâ]ti manzāza ina šamê šubatki [ṣ]īrat* | [גבוהה אַתְּ] במעמד, בשמים מושבך נשגב. | תהלים קיג:ה | [cognate] | *šubtu*, root ישב: the high seat in heaven |
 | SB2 16 | *[ana nī]š qātīya qūlīm-ma šemî yât[i]* | [לנשיאת] ידיי האזיני, ושמעי אותי! | תהלים כח:ב | [equivalent] | hearing, supplication and lifted hands together |
 | SB2 16 | *[ana nī]š qātīya qūlīm-ma šemî yât[i]* | [לנשיאת] ידיי האזיני, ושמעי אותי! | – | [cognate] | the word: *nīšu* ~ נשא |
-| SB2 20 | *[ ... us]hī? murṣī ša bašû ina zumrī[ya?]* | […] נִסְחִי? את החוליים אשר בגופי; | – | [cognate] | the word: *nasāhu* ~ נסח |
+| SB2 20 | *[ ... us]hī? murṣī ša bašû ina zumrī[ya?]* | […] נִסְחִי? את חָלְיִי אשר בגופי; | – | [cognate] | the word: *nasāhu* ~ נסח |
 
 ### Key findings
 - **One verb from the dream to the sin** (SN1 5–16): *pašāru*, the verb of dream-interpretation (פשר, Dan 2), is said of the day, of evil dreams and signs, then of the sin and of the god's liver. To interpret, to forgive and to be appeased are one act of untying.
@@ -153,8 +153,8 @@ eBL `Mag/2/1–31`, `Šui/1/14` (A. Lenzi's CASPo editions; eBL names him only a
 | SA1a 23 | *mugur ikribīya šeme teslītī* | הַתְרַצֵּה לתפילותיי, שמע את תחנוני! | – | [cognate] | the word: *šemû* ~ שמע |
 | SA1a 27a | *anāku šarru-kīn mār ilīšu arad pālihka* | אני, סַרְגּוֹן, בן אֵלוֹ, עבדך הירא אותך, | ישעיהו כ:א | [cognate] | *Šarru-kīn* ~ סרגון: the same name |
 | SA1b 13' | *rēmannī-ma bēlu šime tes[lītī]* | רחם עליי, אדון, שמע את תחנוני; | – | [cognate] | the word: *rêmu* ~ רחם |
-| SA1b 14' | *hulliq ayyābīya ṭurud lem[nūtīya]* | הַאֲבֵד את אויביי, גָּרֵשׁ את מרעיי; | – | [cognate] | the word: *ayyābu* ~ אויב |
-| SA1b 23' | *[du₃-du₃]-bi enūma adad ina qereb šamê rigimšu ittanandû* | מעשהו: כאשר אדד בקרב השמים את קולו משליך ומשליך, | תהלים יח:יד | [equivalent] | thunder is a god's voice: there "given", here "thrown" |
+| SA1b 14' | *hulliq ayyābīya ṭurud lem[nūtīya]* | הַאֲבֵד את אויביי, גָּרֵשׁ את מְרֵעַי; | – | [cognate] | the word: *ayyābu* ~ אויב |
+| SA1b 23' | *[du₃-du₃]-bi enūma adad ina qereb šamê rigimšu ittanandû* | [מעשהו]: כאשר אדד בקרב השמים את קולו משליך ומשליך, | תהלים יח:יד | [equivalent] | thunder is a god's voice: there "given", here "thrown" |
 | SA2 3 | *[ ... e]rpēti muṣallil ūmi* | […] עננים, הַמֵּצֵל על היום, | – | [cognate] | the word: *ṣullulu* ~ צל |
 | SA2 7 | *[šu]mūka [ ... ] šemû zikirka* | שמותיך […] נשמע זִכרך. | – | [cognate] | the word: *šumu* ~ שם; *zikru* ~ זכר |
 | SA2 8 | *[in]a rigmī[ka h]adû hursānū* | בקולך שמחים הָרָמוֹת, | תהלים עז:יט | [equivalent] | the voice of thunder and what it does to the earth |
@@ -169,7 +169,7 @@ eBL `Mag/2/1–31`, `Šui/1/14` (A. Lenzi's CASPo editions; eBL names him only a
 | SA4 23 | *[ina] qab[īka išātu ištu] šamê turda[m-ma]* | בְּאָמְרְךָ [אש מן] השמים ירדה, | – | [cognate] | the word: *warādu* ~ ירד |
 | SA4 26 | *[i]l ālīya u l[ū ila ma]mma uqallû[šu]* | את אֵל עירי או [אֵל] כלשהו קָלוּ; | – | [cognate] | the word: *qalû* ~ קלה |
 | SA4 32 | *[lū l]ā iqarriba lū lā ikaššadanni yâ[ti]* | שלא יקרב, שלא ישיגני, אותי! | תהלים צא:י | [cognate] | *qerēbu* ~ קרב: evil that shall not come near |
-| SS1 2 | *nūru eddēšû pētû pān nišī mukallim nūri* | אור מתחדש תמיד, הפותח את פני האנשים, המראה אור, | – | [cognate] | the word: *petû* ~ פתח; *pānū* ~ פנים |
+| SS1 2 | *nūru eddēšû pētû pān nišī mukallim nūri* | אור מתחדש תמיד, הפותח את פני האנשים, הַמַּרְאֶה אור, | – | [cognate] | the word: *petû* ~ פתח; *pānū* ~ פנים |
 | SS1 10 | *eṭla ēda tappâ tušarši* | לְעֶלֶם יחיד – חבר אתה מַקְנֶה, | תהלים סח:ז | [equivalent] | the god gives the lonely someone to be with |
 | SS1 12 | *edlūti sikkūr šamê tupatti* | את נִגְרֵי השמים הנעולים אתה פותח, | – | [cognate] | the word: *petû* ~ פתח |
 | SS1 12 | *edlūti sikkūr šamê tupatti* | את נִגְרֵי השמים הנעולים אתה פותח, | דברים כח:יב | [equivalent] | heaven is opened: there for rain, here for the sun |
@@ -198,9 +198,9 @@ eBL `Mag/2/1–31`, `Šui/1/14` (A. Lenzi's CASPo editions; eBL names him only a
 | SS3 15 | *tušteššir dunnamâ tadân ekūti* | אתה מיישר את האביון, דן את היתומה, | – | [cognate] | the word: *dânu* ~ דין |
 | SS3 16 | *enša tuqarrad lā išānâ tušašra* | את החלש אתה עושה גיבור, את מי שאין לו אתה מעשיר. | שמואל א ב:ז | [equivalent] | the god makes rich |
 | SS3 16 | *enša tuqarrad lā išānâ tušašra* | את החלש אתה עושה גיבור, את מי שאין לו אתה מעשיר. | שמואל א ב:ז | [divergence] | there he also makes poor; here he only gives |
-| SS3 35 | *ša [taqabb]û ina pīka liṣâ damāq[i]* | אשר [תאמר, מפיך] ייצא חסדי; | – | [cognate] | the word: *aṣû* ~ יצא |
+| SS3 35 | *ša [taqabb]û ina pīka liṣâ damāq[i]* | אשר [תאמר], מפיך ייצא חסדי; | – | [cognate] | the word: *aṣû* ~ יצא |
 | SS5 1 | *en₂ šamaš bēlu rabû ša annašu anna ullašu ulla* | קסם. שַׁמַשׁ, האדון הגדול, אשר "הֵן!" שלו – הֵן, "לא!" שלו – לא, | במדבר כג:יט | [equivalent] | a god whose word does not change |
-| SS5 3 | *mušpēl idāti ittāti mal[a bašâ d]umqa* | ההופך סימנים (ו)אותות, [ככל אשר יהיו], לחסד, | דניאל ו:ט | [divergence] | there a royal word that nobody can change; here the god of the unchanging word is asked to change signs |
+| SS5 3 | *mušpēl idāti ittāti mal[a bašâ d]umqa* | ההופך סימנים (ו)אותות, ככל [אשר יהיו], לחסד, | דניאל ו:ט | [divergence] | there a royal word that nobody can change; here the god of the unchanging word is asked to change signs |
 | SS5 7 | *inanni ittu lemuttu ša ina ṣērīya ibbašû* | עתה, האות הרע אשר עליי היה – | – | [cognate] | the word: *ittu* ~ אות |
 | SS5 10 | *lumnu šū šupṭir eṭir napišta pusus ina zumrīya* | את הרוע ההוא הַפְטֵר, חַלֵּץ את הנפש, מְחֵה (אותו) מגופי! | ישעיהו מג:כה | [equivalent] | to wipe away |
 | SS5 10 | *lumnu šū šupṭir eṭir napišta pusus ina zumrīya* | את הרוע ההוא הַפְטֵר, חַלֵּץ את הנפש, מְחֵה (אותו) מגופי! | ישעיהו מג:כה | [divergence] | there sin, from memory; here evil, from the body |
@@ -209,7 +209,7 @@ eBL `Mag/2/1–31`, `Šui/1/14` (A. Lenzi's CASPo editions; eBL names him only a
 | SS5 15 | *ūmīya urrik [ ... ]* | את ימיי הַאֲרֵךְ […] | – | [cognate] | the word: *arāku* ~ ארך |
 | SS5 16 | *itta lemutta usuh kiṣir lumni idi ina ṣērīya* | את האות הרע נְסַח, את קשר הרוע השלך מעליי! | – | [cognate] | the word: *nasāhu* ~ נסח |
 | SS6 4 | *[šamaš] mīta bulluṭu kasâ paṭāru ina qātīkā-ma* | [שַׁמַשׁ], להחיות מת, לפטור כָּפוּת – בידך! | תהלים קמו:ז | [equivalent] | the god sets the bound free |
-| SS6 6 | *ṣibit māmīti u ṣibit tulîya ša rūʾa itbārī iṣbatu* | אחיזת השבועה ואחיזת שָׁדַיי, אשר עמית, ידידיי, אחזו, | בראשית כד:ב | [divergence] | an oath by touching the body: there it is asked for, here the seizing is the trouble |
+| SS6 6 | *ṣibit māmīti u ṣibit tulîya ša rūʾa itbārī iṣbatu* | אחיזת השבועה ואחיזת שָׁדַיי, אשר עמיתי, ידידי, אחז, | בראשית כד:ב | [divergence] | an oath by touching the body: there it is asked for, here the seizing is the trouble |
 | SS6 7 | *lū qātīšu iššâ [lū] ina pīšu uṣṣâ lū ahu lū ahātu* | בין שאת ידיו נשא, [בין] שמפיו יוצא, בין אח, בין אחות, | – | [cognate] | the word: *našû qāta* ~ נשא יד; *ahu*, *ahātu* ~ אח, אחות |
 | SS6 16 | *eli āmarīya marṣāku* | על רוֹאַיי קשה אני, | תהלים לח:יב | [equivalent] | those around the sufferer cannot bear him |
 | SS6 19 | *ina ūmi annî adi sebēšu u sebēšu lū pašir lū paṭ[ir]* | ביום הזה, עד שבע פעמים ושבע פעמים, יהי מותר, יהי פטור! | ויקרא כו:כא | [divergence] | seven as the measure of punishment there, of release here |
@@ -218,8 +218,8 @@ eBL `Mag/2/1–31`, `Šui/1/14` (A. Lenzi's CASPo editions; eBL names him only a
 | SS6 26 | *amsi qātīya u tulîya ana mu[hhīšu] u lānīšu ašpuk* | רחצתי את ידיי ואת שָׁדַיי, על קודקודו ועל גזרתו שפכתי; | דברים כא:ו | [equivalent] | hands washed over another body |
 | SS6 26 | *amsi qātīya u tulîya ana mu[hhīšu] u lānīšu ašpuk* | רחצתי את ידיי ואת שָׁדַיי, על קודקודו ועל גזרתו שפכתי; | – | [cognate] | the word: *šapāku* ~ שפך |
 | SS6 27 | *epšētē[šu] ana muhhīšu u lānīšu lillikū* | מעשיו על קודקודו ועל גזרתו ילכו! | תהלים ז:יז | [equivalent] | the deed comes back on the doer's head |
-| SS6 28 | *anāku lubbib luzku* | אני אינקה, אזכה; | תהלים עג:יג | [cognate] | *zakû* ~ זכה, with washing and cleanness |
-| SS6 28 | *anāku lubbib luzku* | אני אינקה, אזכה; | תהלים עג:יג | [divergence] | there an image of an upright life; here an act, poured over a figure |
+| SS6 28 | *anāku lubbib luzku* | אני אֶנָּקֶה, אזכה; | תהלים עג:יג | [cognate] | *zakû* ~ זכה, with washing and cleanness |
+| SS6 28 | *anāku lubbib luzku* | אני אֶנָּקֶה, אזכה; | תהלים עג:יג | [divergence] | there an image of an upright life; here an act, poured over a figure |
 | SS6 33 | *mersa sebe akal tilpā[nāti sebe akal kamān]āti* | מֶרְסוּ, שבעה לחמי מקלות־הטלה, [שבעה לחמי] כַּוָּנִים, | ירמיהו ז:יח | [cognate] | *kamānu* ~ כוון: the same word, in an offering to a deity of heaven |
 | SS6 34 | *akal kamān zīzi [ ... ] ina mahar šamaš tašakkan* | לחם־כַּוָּן של כוסמין […] לפני שַׁמַשׁ תשים; | – | [cognate] | the word: *kamānu* ~ כַּוָּן |
 | SS6 38 | *[kay]yāna qātīšu u tulîšu ina šamni tamessi* | תמיד את ידיו ואת שָׁדָיו בשמן תרחץ, | – | [cognate] | the word: *šamnu* ~ שמן |
@@ -261,3 +261,35 @@ eBL `Mag/2/1–31`, `Šui/1/14` (A. Lenzi's CASPo editions; eBL names him only a
 **The sun:** *talīmu* `האח החביב`; *sikkūr šamê* `נִגְרֵי השמים`; *rābiṣ šulmi* `רובץ השלום`; *šutlumu* `הרעיף`; *alaktī dummiq* `את הליכתי עשה לחסד`; *elâti (u) šaplâti* `המרומים (ו)התחתיות`; *šupêlu* `הפך`; *namburbû* `נַמְבּוּרְבּוּ`; *ṣētu* `שָׁרָב`; *tāmītu* `מענה`; *ruššû* `אדמדם`; *šār bēr* `שלושת אלפים ושש מאות בֵּרוּ`.
 **The man and the rite:** *hibiltu* `חבלה`; *utnēnu* `שיווע`; *gillatu* + *tebû* Š `הסר`; *ṣibit māmīti / tulî* `אחיזת השבועה / השדיים`; *huṣābu* `שבב`; *kulbābu* `נמלים`; *mašaddu* `יצול`; *sihiltu* `עוקץ`; *paris* `גזור`, *paṭir* `פטור` at the end of a rite; *kamānu* `כַּוָּן`; *lū ina riksi lū ina nignakki teppuš* `אם במערך, אם במקטרת תעשה (זאת)`; *kaskal-meš* (of heaven) `אורחות`.
 **Open:** SA1a 25 *pî kabti*; SA2 4 *gam-ra-a-ti*, 11–12; SA4 14–15, 27–28; SS1 11; SS3 3–4; SS5 7, 12, 16 *ina ṣērīya*; SS6 13a, 32; SK1 5–6 (singular verbs on the tablet).
+
+## Review 2 (2026-12-23, independent reviewer; all 643 lines)
+**Pass 0, blind:** SB1, SS1, SA1a, SE1a, SS6, SA4, SL1a, SS3 (325 lines), each written from the Akkadian and the lemmas alone before any Hebrew, note or English of this project was opened; the renderings (§2, §4, §6, §7, with the fixed strings) had been read first, as the brief asks, so a formula was not blind. The other thirteen prayers were not read blind. eBL's English was opened after the first comparison with our Hebrew.
+**`>` lines changed: 48 of 643** – pass 1 (fidelity) 17, pass 2 (consistency) 9, pass 3 (the Hebrew) 22. The index rows follow the new lines. `translation.rtl.md` is not rebuilt: until `build UG`, `verify UG` reports the mismatch.
+
+**Notable changes**
+- SS6 6: `אשר עמית, ידידיי, אחזו` → `אשר עמיתי, ידידי, אחז`: *itbārī* is a singular subject with "my", the verb is singular, as in line 7.
+- SL1a 21: `ושים עליי` → `שים עליי`: the `ו` came from *-ma*; now identical to SL1b 21.
+- SB1 6, SG1a 6, SG1b 8, SD1 5, SB2 13: `את` "you" → `אַתְּ` (R1's rule); the first three are a fixed string.
+- SB1 5, SG1a 5, SG1b 9, SL1a 14, SN1 11: `– עמך` → `עִמָּךְ` / `עִמְּךָ`: it read "your people"; the first three are a fixed string.
+- SS3 10, SA2 6: `הימים` → `הַיַּמִּים` (*tâmāti* "seas", not "days").
+- SL1b 4, 11: `תומר` → `תוּמַר`, as the other copies.
+- SE1a 27, SS6 28: `יינקו`, `אינקה` → `יִנָּקוּ`, `אֶנָּקֶה` (they read as `ינק` "suck").
+- SA1a 24: `את שפעה` → `את שִׁפְעָתָהּ`: *hegallaša*, "its abundance"; the suffix was lost.
+- SE1a 6, SL1a 20: `והשפעה`, `ושפעה הענק` → `והַשִּׁפְעָה`, `ושִׁפְעָה הַעֲנֵק` ("the influence", "the giant").
+- SA1b 14': `מרעיי` → `מְרֵעַי` (not "my friends").
+- SB2 20: `את החוליים` → `את חָלְיִי` (*murṣī*, "my illness", with eBL).
+- SK1 5: *uklu* `האופל` → `החושך` (renderings §6.3).
+- SS3 35, SS5 3, SS5 8: preserved words freed from brackets; SS3 18, SS5 6, SS6 2, SA4 33, SA1b 21': a word whose root is wholly restored bracketed.
+- SS6 18: `עמי` → `עִמִּי`; SS1 18: `עשה` → `עֲשֵׂה`; SS1 17'b: `עול` → `עֹל`.
+- Notes and heads: about twenty claims cut or softened (four verbs "each a step nearer", "the answer is bad", "Anu is the sky", the Igigi as "gods of heaven", the sea read as days at SS3 10).
+
+**Open points**
+- *ina ṣērīya*: "on me" stands at SS5 7 and 16. SA1a 25a has lost its context: now `עליי?`, with eBL's "in my steppe" in the note. SS5 12 stays `*בשדה שלי*`, marked: "on me" does not join "let me walk about", and eBL itself is unsure what the steppe is.
+- `הנאות` (*qerbētu*, SA1a 18, 20, SA2 9) can be read "the pleasant ones"; pointing does not tell them apart. Left.
+- SK1 4 `צרו?` (*eṣēru*) can be read "besieged"; the older corpora have it, so it is left.
+- SA4 22 (fire or Adad), SA4 14–15, SA2 4, 11–12, SL1b 23, SS1 11, SS3 4 stay as marked.
+
+**For the coordinator, elsewhere**
+- `renderings.md` §7.2: the strings `את יודעת`, `– עמך` need the pointing.
+- `הימים` "seas": SI8 4, ESM 31. `השפעה`: EB 28. *hegallaša* `את שפעה`: Maqlû VII 77e, 136 (the same line as SA1a 24).
+- `את` "you": AN 55, ISL v27', v39', v40', AGA vi47', IB 20. `עמי` "with me": MG 26. `אל ואדם`, `אל ומלך`: SYG 30, 27. `המראה`: MD 108, AN 135.

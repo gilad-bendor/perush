@@ -205,8 +205,8 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 | *alsīki bēltī izizzīm-ma šimî yâti* | `צעקתי אלייך, גבירתי; עמדי לי ושמעי אותי!` (*šasû* `צעק`; `קרא` is *nabû*'s) |
 | *ešʾēki asḫurki kīma sissikti ilīya u ištarīya sissiktaki aṣbat* | `ביקשתיך, פניתי אלייך; ככנף בגד אֵלִי ואֵלָתִי בכנף בגדך אחזתי;` |
 | *aššu dīna dânu purussâ parāsu* | `כי לדון דין, להכריע הכרעה,` |
-| *aššu bulluṭu u šullumu bašû ittīki* | `כי להחיות ולהשלים – עמך,` |
-| *aššu eṭēra gamāla u šūzuba tīdî* | `כי לחלץ, לחמול ולהציל – את יודעת;` |
+| *aššu bulluṭu u šullumu bašû ittīki* | `כי להחיות ולהשלים – עִמָּךְ,` |
+| *aššu eṭēra gamāla u šūzuba tīdî* | `כי לחלץ, לחמול ולהציל – אַתְּ יודעת;` |
 | *ina maʾdūti kakkabī šamāmī* | `בין כוכבי השמים הרבים` |
 | *bēltu kâši atkalki ibšâki uznāya* | `גבירה, בך בטחתי, לך אוזניי;` |
 | *lušpurki ana ilīya zenî ištarīya zenīti* | `אשלח אותך אל אֵלִי המתאנף, אל אֵלָתִי המתאנפת,` (*zenû* `אנף`, Maqlû, the Šamaš hymn) |
@@ -256,3 +256,4 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 
 ### 7.5 The independent reviews
 **R1 (project 6), 2026-12-23.** 42 of 501 lines changed (`## Review 1` there). It binds: the pronoun `אַתְּ` "you" vocalized wherever `את` could be the object marker; `אֶשְׁלַם`; `הַמְּסַפֵּר`; *nammaššû* `הַנָּע שב־`; *uʾʾurtu* `צו`; *tūšaru* `שדה־הקרב`; *damqāti īnāki* `עיני חסדך` (SI2 53; MD 171 keeps `עיניך הנאות`: a split).
+**R2 (project 7), 2026-12-23.** 48 of 643 lines changed (`## Review 2` there). It binds: `עִמָּךְ` / `עִמְּךָ`, `עִמִּי` vocalized; `הַיַּמִּים` "the seas"; `שִׁפְעָה` "abundance" and `תוּמַר` vocalized. The older texts of this corpus were aligned for these and for `אַתְּ`, `הַמַּרְאֶה` (AGA vi47′, ISL v27′, v39′, v40′, IB 20, AN 55, 135, MG 26, MD 108).
