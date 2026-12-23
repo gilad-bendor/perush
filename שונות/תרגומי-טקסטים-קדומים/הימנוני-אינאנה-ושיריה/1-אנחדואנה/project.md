@@ -11,6 +11,59 @@
 - **Sources:** `../../sources/ETCSL/4.07.3--Inana-C/`, `…/4.80.1--Temple-Hymns/`. © editions, records only: Sjöberg 1975 (*in-nin
   šà-gur₄-ra*), Sjöberg and Bergmann 1969 (*The Collection of the Sumerian Temple Hymns*), Helle 2023 (*Enheduana*).
 
+## Part 1 (INC 1–274)
+
+**Progress.** All 233 entries drafted, with header, 19 section headings and the intro (T3, 2026-12-23). ETCSL's English read after our own reading, section by section. Three passes: every `>` line against its source
+(brackets, negations, pronouns); consistency by script (each `>` line against the Hebrew of its own **פירוק**, 0 differences; the refrain, 203–208 and the repeated half-lines); the Hebrew read through. The notes were checked for reserved words, quotations and cross-references, not reread whole:
+the reviewer should read them.
+Quote checker: 0. `verify`: 4, all gate bugs (the plain word was written).
+
+**Gate bugs**
+- 19, 29: `מבול` for *mar-uru₅* (the canon's word: EB 4, 136). Regex `(מבול|המבול|מבולו|מבולה)`, licensed only by `a-ma-ru|amaru`: add `mar-uru₅`.
+- 22: `מבוכה` "despair" for *ga-ba-ra-ḫum* (precedent: the Lament for Sumer and Urim 65). The prefix class of the `(בוכה|…)` weeping gate reads it as מ + `בוכה`: exclude `מבוכה`, or add `ga-ba-ra-ḫum`.
+- 171: `לקחת` for *šu tiĝ₄-ĝe₂₆* (= *šu te(ĝ₃)*, as line 75): the `(לקח|…)` gate knows only *šu … ti*: add `šu (tiĝ₄|teĝ₃|te)`.
+
+**Open decisions**
+1. 5 *kušum₄ ki tag*: `*דוהרים*, בארץ נוגעים` (the folder's word for *kušum₄ tag*, of running animals); ETCSL "crawl".
+2. 10 *kaskal … sig₉-sig₉*: `*משקיטה*` ("makes silent"), or "levels" (ETCSL).
+3. 80, 250 *šer₇-da*: `עונש`, by sense (Akk. *šērtu* is both the crime and its punishment); the canon's `עבירה` stays for the crime. In 250 `עבירתך` would charge the goddess.
+4. 80–87: whose body, and who receives the weapon in 82, are unmarked; `לו` in 82 follows *nitaḫ-gin₇* "as a male". 83 stays broken.
+5. 16 *uzug*: `*מקום־האיסור*` (a place; ETCSL "shrine"), against `טמא` in `renderings.md` §4. TH should confirm.
+6. 106 *muš₃* `מתחם` (it stands beside *ki-tuš*), as in TH, not the canon's `מראה`.
+7. 113 *an {d}en-lil₂-da dirig-ga*: "surpassing An and Enlil" (as IB 59), or "surpassing together with" (*-da*; ETCSL "through the power of").
+8. 138 *nundum dim₃ sag₉* (gloss *našāqum*): `שפה רכה`, after the Louvre hymn's "soft lips" (i 43); in 117 the same *dim₃* is `חלש`, after its gloss *ulālu*: a split by sense.
+9. 176: deaf ears not opened (ours), or "does not … to one who can hear" (ETCSL).
+10. 207–208: *bi₂-in-dug₄* is written in the third person; `אמרת` follows the *-zu* of 202–206. *nu-DI* is unread, `*בא (בו)*`.
+11. 246 *ne-e a-na-am₃ i₃-til-le*: a question and a wish (ours); ETCSL's "This will always be so" has no word on the tablet.
+12. 206, 264 *ab-bi*: unknown, `…?` in both.
+13. 6, 199 *la₂*: `*מתח (יד)*`, after *šu la₂* (IB 118); a guess.
+
+**Proposals for the corpus renderings** (also for TH)
+- *Fixed strings:* `– שלך הוא, אִינַנָּה.` (115–172; brackets follow the copy); `מי ישים (מולה) ראש?` (15; 179); `מה הוּשַׂם שם – דבר לא ידוע` (7, 70); `לבדך – נשגבה את` (182, 218; 96; = Enmerkar and Ensuḫgirana 276);
+  *ḫe₂-am₃* `"כך יהי!"` (203–208); `שבח יעלה!` (255, 273); `לבך – יתקרר לי!` (246), `לבך – אל מקומו ישוב לי!` (271); `"רַב!"` / `"רַב לָךְ!"` for *muš₃-am₃(-zu)* (92, 244, 258; = the Lament for Urim 381);
+  *X-e "…" ḫu-mu-ra-ab-be₂* `X – "…!" – יאמר לך!` (261–262); `העלמה אִינַנָּה, תהילתך מתוקה.` (274 = ENK 89); `את אפו ארצה (לא) קירב לך` (110–111; = EB 34); `את החושך לאור` + `שם` (210, 253).
+- *Litany rule:* a Sumerian verb = an infinitive, a noun = a noun; the object stands before the infinitive.
+- *Power:* *gur₄* `גדול` (*šag₄ gur₄* `גדולת־הלב`), *nam-gur₄* `גדולה`; *nam-maḫ* `נשגבות`; *nam-nin* `גבירות`; *niĝ₂ gal-gal* `גדולות`; *nun-gal-e-ne* `הנסיכים הגדולים`; *zag gal* `הצד הגדול`; *sa₂* `השתווה` / *sig₁₀* `השווה`; *su-lim* `הוד`; *rab₃* `סד`.
+- *Roads, five words:* *ḫar-ra-an* `אורח`, *ḫe-en-du* `נתיב`, *in-di₃* `שביל`, *ĝiri₃-us₂* `מסלול`, *ka-ĝiri₃* `משעול`.
+- *War and flood:* *mar-uru₅* `מבול`; *ĝiš-ĝiš-la₂* `התגוששות`; *sul-sul* `החיש`; *erin₂-ḫuš* `תגרה`; *inbir* `מדון`; *suḫ₃* `מהומה`, *igi suḫ₃* `ערפול עיניים`; *igi suḫ* `עין שולף`; *u₃-dub₂* `גחלת`; *gu₂ ĝar* `צוואר לשים`; *za-ḫa-da* `מעצד`.
+- *Night and day:* *mul-sig₇* `אפלה`; *kana₆* `אופל`; *ku₁₀-ku₁₀* `החשיך` / `חושך`; *zalag* `האיר` / `אור`; *izi-ĝar* `לפיד`; *an-edin* `הערבה העליונה`.
+- *House, trade, speech:* *ki-šu-peš* `מקום־הפולחן`; *niĝ₂-gun₂* `כלים`; *dun* `תשואה`, *a₂-tuku* `רווח` (= *nēmelu*), *i-bi₂-za* `הפסד`; *šag₄-zig₃-ga* `התרוממות־הלב`; *teš₂* `הדר` (= *bāštu*), *alad* / *lamma* `רוח־מגן` / `אֵלַת־מגן`; *šul-a-lum* `פגיעה`;
+  *eme sig* `לשון שפלה`; *a-ša-an-gar₃* `מרמה`; *a-tar* `לעג`; *bi-ri-ig* `לעקם אף`; *šag₄ ḫul gig* `לב רע ומר`, *niĝ₂-gig* (of suffering) `דבר מר`; *šag₄ gur* `לב להשיב`; *igi lib* `עין נטולת שינה`.
+- *Cult persons:* *lu₂-ĝiš-gi* `לוּגִישְׁגִּי`, *ni₂-su-ub* `נִיסוּבּ`, *munus-ĝiš-gi* `מוּנוּסְגִישְׁגִּי`, *zirru* `כוהנת־הַזִּירוּ`.
+
+**Key findings**
+- *The plea is made of the litany.* The refrain word *za-(a-)kam* returns in 246, *ĝe₂₆-e za-kam*: after everything that is "yours, Inana", the last item is the speaker. Her complaint repeats items of the list: *niĝ₂-gig*, *šag₄ ḫul gig*
+  (160 → 244), *igi lib* (162 → 251); and so does her request: *šag₄ gur* (132 → 252), *ni₂ dub₂* "to rest", the end of the first item (115), what the goddess's heart "does not know" (92), and what her bed is asked to tell her (262).
+- *80–90, what is on the tablet:* a punishment is taken from a body, a blessing gesture made, a name given (80–81); spear broken, weapon given (82); weapon broken, spear given, "to the woman" (86): an exact chiasm of two weapons, with no
+  spindle or comb and no castration. "Turned" (*bal*) is said only of the *pilipili* (88). Man into woman and woman into man is said once, in 120.
+- *INC and the Louvre hymn to Ištar* share the refrain and some seventeen items (list in the header). The surest: *teš₂, alad, lamma* (125) = *bāštu, šēdu, lamassu* (i 25), in the same order; running, high and low, and the throne stand
+  together in both (139–142; i 55–56), which supports the Akkadian restoration *ša-[qú-ú]* "high". The order of the two lists otherwise differs.
+- *The Akkadian glosses decide* 117 (the "peace" of the road; going with the weak), 124 (one sign group, three words), 138 (to kiss), 160 (the sign "evil" means joy), 162 (to pursue).
+- *What is lost around Enheduana's name:* 219 has *-me-⟨en⟩*, the last sign supplied by the editors; 220 *{d}nanna-me-en* secures the first person. Then twenty lines are missing: her story is not on the tablet.
+- *ETCSL corrected or filled:* 17 "tremble" (*u₃-dub₂* is an ember); 32 "preying on" (only "falcon of the gods"); 46 "penetrate" (the spear *eats*); 203 (*bur₂* "undo"); 246 "always".
+- *The Bible,* all shared motifs: 49, 177 ↔ Amos 8:9, 5:8; 160 ↔ Isa 45:7 [with a divergence]; 141 ↔ Ezek 21:31; 119 ↔ Jer 1:10; 208 ↔ Jer 18:7–8 [divergence: there the sentence can be revoked]; 210, 253 ↔ Isa 42:16; 217 ↔ Mic 7:18, Exod 15:11;
+  218 ↔ Ps 148:13; 246 ↔ Ps 119:94; 23–24 ↔ Hos 13:7. Checked and left out for want of a real contact: Deut 32:39; 1 Sam 2:6, 8; Ps 113:7–8; Job 38 (from Job only 40:10–11, 12:13–14, 9:12, 4:15 and 29:9 stand).
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
