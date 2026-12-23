@@ -99,7 +99,7 @@ Quote checker: 0. `verify`: 6, one gate bug. The intro was written with the seco
 - *A house is a body.* It has right and left arms that are Sumer and Akkad (28), eats and drinks (4–5, 17), sees into the gods' hearts (114), lows and lifts horns (163), wears a beard of lapis (172–173, as the bulls of the lyres from Ur), and is told to stretch out its neck (171).
 - *Names are played on:* 48 (E-melem-ḫuš = "awe"), 80–81 (*dili*: the single woman and the Single Mound), 112 (*muš₃* "precinct" / *muš* "snake"), 119 (*ḫur-saĝ* hidden in the first line of the E-ḫursaĝ's hymn), 194–195.
 - *The two houses of the dead.* Enegir is a libation pipe by which the living give the dead to drink (179); Ĝišbanda is stocks, net, shackles and a trap outside, sunrise inside (187–192), in the words of Nungal's prison (`…NG` 4–6, 9, 24). Dumuzid's house is his pasture and his grave in one name, Arali (215).
-- *119–134:* the scribe himself marks Šulgi's hymn as an "addition" (an Akkadian word). So the collection went on growing some two centuries after Enheduana, and its copyists knew old from new; the line neither proves nor disproves her part in the rest. In hymn 8 (108–109) *nam-en* and the *ĝipar* are her office and her dwelling; no person is named.
+- *119–134:* the scribe himself marks Šulgi's hymn as an "addition" (an Akkadian word). So the collection went on growing some two centuries after Enheduana, and one copyist at least marked an addition as such; the line neither proves nor disproves her part in the rest. In hymn 8 (108–109) *nam-en* and the *ĝipar* are her office and her dwelling; no person is named.
 - *The Bible,* few and all of the genre: 1 ↔ Ps 78:69; 18 ↔ Gen 11:4 [divergence]; 23 ↔ Ps 132:13 [divergence: one place, against one house after another]; 24 ↔ Ps 87:6 [divergence: a list of cities in a song, counted; no claim of a link]; 53 ↔ Num 5:19; 171 ↔ Ps 24:7; 188 ↔ Gen 28:17; 201 ↔ Exod 25:37 (seven fires "raised");
   252 ↔ Ps 122:5; 180 Kutha ↔ 2 Kgs 17:24 [cognate]. Ps 48 and 84 were checked: no contact beyond the genre.
 
@@ -110,7 +110,7 @@ by script, each line against the Hebrew of its own **פירוק** and the **פי
 Quote checker: 0. `verify INC`: 0. `verify TH`: 3, all gate bugs.
 
 **Gate bugs**
-- 332 `שַׁד השמים` (*ubur an-na*, "the teat of heaven"): the demon gate reads `שד`; it should be licensed by *ubur*.
+- 332 *ubur an-na*, "the teat of heaven": the first draft's word set off the demon gate; settled by the folder's word, `דד השמים`.
 - 462, 463 `מֶסְלַם` (Meslam): read as the prefix מ + `סל` ("basket"); exclude the name.
 
 **The counts** (script, all 42). 39 numbers equal the lines above them; two of these are themselves restored (hymns 1, 23), and one is marked uncertain (hymn 40, `12?`). Hymn 24 does not fit: the scribe wrote 7, and there are 8 lines (294–301).
@@ -145,7 +145,7 @@ Hymns 28 and 32 prove nothing: their whole count lines are restored. Hymn 42's 1
 28. 544: a negation. *na-* + *ḫamṭu* is affirmative by default, but *na-me lu₂* "any man" needs the negative, and so does the boast. "Before" (ETCSL) is not written. "My king" is unnamed: Sargon, a later king, or the scribe's own; the note says so.
 29. 471 *e₂ lugal-ĝu₁₀*: the only "my" inside the hymns; `בית! מלכי, …`, addressed to the house or to Suen.
 30. 319, 391 *kurku₂-a ad … pad₃*: `*קול מצאה*` (as *ad pad₃* in Šulgi B 171); no subject is written.
-31. 390 *ubur 7 si sa₂-sa₂*: `שבעה שדיים מיישרת`; ETCSL's "flow" is an interpretation.
+31. 390 *ubur 7 si sa₂-sa₂*: `שבעה דדים מיישרת`; ETCSL's "flow" is an interpretation.
 32. 303 *sug₂-ga*, a plural verb: taken of the bowls in the temple's name, as in 248.
 33. 329, 432 *galam e₃*: `*בתחכום* הוציא / יצא` in both; ETCSL "clear as day" and "towering".
 34. 373: ETCSL's "As in Keš" and "your priests" are not in the line.
@@ -218,6 +218,62 @@ corrected, and the parallel with Prov 9:1, built on "opening", removed. The intr
 - `inana_tools.py`: traps for `בשבילך` (*in-di₃*), `גבירות` (*nam-nin*), `אלה` (the goddess). No false alarm.
 - **For the TH reviewer:** 429, 459 `מצטננת` (see IDA 103); 322 `נכרי`.
 - **Systematic, for the next reviewer:** Hebrew that is right by the dictionary and reads as something else in today's language (`להעדיף`, `שפל`, `הפוך`, `נכריות`, `בשבילך`), and notes that name a "rite" or a purpose.
+
+## Review R4 (TH)
+
+**Scope.** All 537 entries (hymns 1–42), the header, the 42 headings and the intro. Passes made: (1) fidelity, one reading in blocks of one to four hymns: transliteration, ETCSL's lemmas, our own parse, the `>` line and its bullets, and ETCSL's English after each block;
+(2) consistency: `lexmap TH`, `src` for some thirty words, and scripts for: every run of 2–4 Sumerian words that comes back with another Hebrew line; the 41 refrains; *-zu* / *-za* against `ך`; brackets against the source; the **פירוק** against its `>` line (0 differences); ETCSL's quoted English (0 misquotations);
+(3) the `>` lines alone, in sequence, without the refrains and the count lines; (4) notes, header, intro. The scribe's counts were checked again by script against the line numbers: only hymn 24 (7 for 8) and hymn 42 (14, without 543–544) differ.
+
+**Lines changed: 47 of 537**, with their bullets; besides, notes only at 12, 28, 53, 54, 200, 302, 308, 332, 379, 390, 391, 514, 529, 543, two sentences of the header and two of the intro.
+
+| Kind | `>` lines |
+|---|---|
+| Person (2) | 129, 181 |
+| Gender (1) | 180 |
+| Copula, mood (6) | 65, 249, 250, 317, 497, 535 |
+| Case, syntax, word order (8) | 18, 26, 123, 188, 215, 230, 264, 273 |
+| Vocalization of ambiguous words (10) | 94, 130, 171, 298, 437, 438, 440, 452, 461, 525 |
+| Wording, consistency (19) | 59, 64, 90, 91, 148, 161, 194, 213, 231, 240, 275, 295, 311, 320, 322, 418, 443, 451, 460 |
+| Punctuation (1) | 134 |
+
+**Notable fixes**
+- **181** `את צילך … הֲרֵי תלית` → `צילך … הֲרֵי תלוי`; **215** `ה…? שלך, בית אֲרַלִּי – לרועה הֲרֵי תלית` → `ה…? שלך בבית אֲרַלִּי לרועה הֲרֵי תלוי`: *ša-mu-ni-in-la₂* has no second person (that would be *-e-*); what is "yours" is the subject; *a-ra-li-ka* is a locative (*-ak-a*), as *kur-ra* in 181.
+- **129** `הגדיל (אותך)` → `הגדיל אותו`: *-b-* is written, and it is the house.
+- **249–250** `… לו הוא`, `אינו פוסק הוא` → `… לו`, `לא יפסוק`: *-dam* (R2's rule).
+- **317** `בהַ־מֶה הנאמנים, בהַ־מֶה` → `בהַ־מֶה אשר נאמנים הם`: the second *me* is "to be" (ETCSL's lemma and translation), not a repetition.
+- **65** `הכרעה של הַ־מֶה הנסיכיים הוא` → `ההכרעה – של הַ־מֶה הנסיכיים היא`.
+- **123** `אשר בארץ חגורה נתונה (בו)` ("a belt is given") → `קֶשֶׁר הנתון בארץ`: the verb of 543, and the noun of the temple's name in 457.
+- **273** `לנסיכה מנומרת` ("to a spotted princess") → `מנומרת לנסיכה`: the city is adorned for her. **188, 230** `במרעה קבוע`, `על דוכן קבוע` ("a permanent pasture / stand") → `קבוע במרעה`, `קבוע על דוכן`.
+- **94** `לבניך` ("to your sons") → `לְבֵנֶיךָ`; **213** `לבני אֵמוּשׁ` ("to the sons of") → `הלבנים של אֵמוּשׁ`; **171** `הקרב!` ("the battle!") → `הַקְרֵב!`; **452** `הרים` ("lifted") → `הָרִים`; **298, 440, 130** `נישאת` ("marries") → `נִשֵּׂאת`; `עָרֶיהָ`, `עַמָּהּ`, `מְשַׂחֵק`, `שוּלַּח`.
+- **64** `לימים שוכן` ("in time") → `ימים (רבים) שוכן`; **460** `רציף שפל` → `נמוך`; **275** `*המנוי* שלך` ("your subscriber") → `*הנמנה* שלך`, and so 91, 231.
+- **148, 418** `*פח*` → `*עיטור־דלת*`, `*עיטור־הדלת*`: ETCSL's lemma in both is a part of a building; 103, with a nest, stays `פח`.
+- **322** `דבר נכרי` → `דבר עוין` (§5.10). **320** `*כיוונה* לך` → `קבעה לך` (*ri*, as 92, 158, 188, 230). **26 = 295** *u₆-nir-ra il₂-la* `בזיקורת נישא`. **443** `לשׂגבו` → `לנשגבותו`.
+- *ubur*: the glosses and notes of 332, 390, 391, 514 and two lines of this file now say `דד`. In 390 "milk" and in 514 "breasts that suckle" went: the lines have only the teats.
+
+**The closing formulas.** 41 refrains (hymn 42 has none). Masculine 27, feminine 14 by the god's gender (Ninlil, Šu-zi-ana, Ninḫursaĝa twice, Inana three times, Ninšubur, Ningirim, Bau, Nanše, Ninmarki, Dumuzid-abzu, Ninisina), and hymn 29 masculine because its subject is Ašgi (375);
+so the "same source, different Hebrew" of 37, 133, 167, 196, 466 against 292, 301 is only gender and the bracket of 292. 394 and 414 `על הדוכן` follow *barag* without *-za*. 59 is aligned with the others (a name before the refrain takes ` – `).
+
+**Notes: claims removed or marked as ours.** 12 and the header ("every hymn" has "your prince": nine do not, 276 and 321 have "your lady", and the last has no refrain); 28 ("one country, its centre Nippur"); 53 (Nuska "in charge" of the ordeal); 181, 215 (the shade as protection of the dead; "the pasture and the grave");
+188 ("the gate of the netherworld"); 302 ("the only one": of the counts that survive); 308 ("not its builder"); 311; 379 ("not on an older mound"); 529 (tablet and starry sky "one thing").
+
+**Authorship.** 543–544, header and intro keep the text and scholarship apart, and stand: she *tied* the tablet; "my king" is unnamed; the two lines are outside the count. Corrected: the footnote of 543 said that she gathered "the songs" (the line has "the tablet"); 134 and the intro said that the scribe "knew"
+the Šulgi hymn was not of the old collection: he writes "addition", no more.
+
+**Decisions settled**
+- 14 (139, 308): "bless", by *šu … mu₂* with the dative in INC 111; starred. 17, 18, 20: as they are. 19: `במקום פרא`, as Nungal 24. 21: "of pure Inana": *kug {d}inana-ke₄* is the same genitive in 316. 25: above. 27, 28: as they are. 30: one Hebrew in 319 and 391. 31: `דדים … מיישרת`.
+- 32: the plural verb, by 248. 34: neither "as" nor "priests" is written. 36: the coordinator's. 39: `העיר …?` stays. 40, 41: reported in the notes.
+
+**Open points**
+- 15 (110) *saḫ₆-saḫ₆*: lemma "withdraw", translation "beaming"; the folder's other lines have "withdraw, perish": starred. 16 (143 = 511): no word for spittle, but no clear sense either. 22: the noun of 215 is unknown.
+- 23 (217): his breast or hers. 26 (111), 33 (329, 432), 35 (374, 430), 38 (510): starred, no second witness that decides. 29 (471): house or Suen. 37 (488): "flood" or "city".
+- 13 `אֶרִידוּ, אשר … לו` against 180 and 379–381, where the feminine follows the city itself: the rule "the house is masculine" fits an address, not a relative clause on a city's name. Only 180 was changed.
+- *kal-kal* `היקר־היקר` (140) is stiff; the folder has `יקר־יקר`.
+
+**Proposals**
+- `renderings.md`: *ĝiš-bur₂* `פח` / of a building `*עיטור־דלת*`; *šid* of a spell `נמנה`, never `מנוי`; *ri* "to set" `קבע`; *zu₂ keše₂* `קשר`.
+- `inana_tools.py`, traps: `לבניך` / `לבני` (*šeg₁₂*), `הקרב` (*te*), `הרים` (*kur*), `נישאת` (*il₂*, *u₁₈-ru*), `עמה` (*uĝ₃-bi*), `עריה` (*uru₂*), `משחק` (*e-ne*), `לימים` (*ud*). No false alarm.
+- The note of `verify` on the refrain could compare within one gender.
 
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.

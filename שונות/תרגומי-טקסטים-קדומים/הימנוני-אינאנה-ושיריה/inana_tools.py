@@ -104,6 +104,13 @@ RESERVED_I = {
     B + P + r'(ציון|משכן|משכנות|משכנך|משכנותיך|הדום)' + E: [],
 }
 TRAPS_I = {
+    'לבניך': ('*šeg₁₂* (לְבֵנֶיךָ; unvocalized "to your sons")', r'šeg₁₂'),
+    'לבני': ('*šeg₁₂* (write הלבנים של; unvocalized "to the sons of")', r'šeg₁₂'),
+    'הקרב': ('*te* (הַקְרֵב; unvocalized "the battle")', r'(?:^|-|\s)te(?:-|\s|$)'),
+    'הרים': ('*kur* (הָרִים; unvocalized "lifted")', r'(?:^|\s)kur-kur'),
+    'נישאת': ('*il₂* / *u₁₈-ru* (נִשֵּׂאת; unvocalized "marries")', r'il₂|u₁₈-ru'),
+    'עמה': ('*uĝ₃-bi* (עַמָּהּ; unvocalized "with her")', r'uĝ₃-bi'),
+    'עריה': ('*uru₂-bi* (עָרֶיהָ)', r'uru₂?-bi'),
     'בשבילך': ('*in-di₃* "path" (בִּשְׁבִילֵךְ; unvocalized "for your sake")', r'in-di'),
     'גבירות': ('*nam-nin* (גְּבִירוּת; unvocalized "ladies")', r'nam-nin'),
     'מזה': ('*su₃* / *sud* "sprinkle" (מַזֶּה; unvocalized "from this")', r'su₃|sud'),

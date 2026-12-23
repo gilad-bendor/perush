@@ -190,3 +190,8 @@ Vocalized against a misreading (the first three are traps now): `מַזֶּה` (
 *kur₂ dug₄* `לדבר עוינות` / `דבר עוין`; *nam-nin* `גבירוּת`; *inim … sag₉* `דבר … הנעים`; *ba-e-* in an address is "you"; a genitive (*-la*, *-ka*) is not an apposition.
 Coordinator: *šag₄-zig₃-ga* `נשיאת־הלב` (INC 121), the Hebrew of its Akkadian equation *nīš libbi* in Maqlû; *ni₂ te-en* stays `הצטנן` (harmonization 2026-12-22), though it also reads
 "caught a cold": for the lead.
+
+### 5.11 Review R4 (TH; merged 2026-12-23)
+47 of 537 lines changed; details in `1-אנחדואנה/project.md` "Review R4". Binding from it: *ĝiš-bur₂* `פח` (a snare) / `*עיטור־דלת*` (a part of a building); *šid* of a spell `נמנה`, never `מנוי`;
+*ri* "to set" `קבע`; *zu₂ keše₂* `קשר` / `קֶשֶׁר`; *ubur* `דד` in the notes too; *u₆-nir-ra il₂-la* `בזיקורת נישא`; *-b-* and *-ni-in-* are not "you".
+Coordinator: the house that is addressed is masculine, but a relative clause on a city's name is feminine (`אֶרִידוּ, אשר … לה` 13; `כּוּתָה … בה` 180; 379–381).
