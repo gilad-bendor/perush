@@ -1,0 +1,53 @@
+&P431898 = RIME 3/1.01.07 St Q composite
+#atf: lang sux 
+@object composite text 
+@surface a 
+1. {d}nin-gesz-zi-da 
+#tr.en: For Ningešzida 
+2. dingir-ra-ni 
+#tr.en: his (personal) god, 
+3. gu3-de2-a 
+#tr.en: Gudea, 
+4. ensi2 
+#tr.en: ruler 
+5. lagasz{ki} 
+#tr.en: of Lagash, 
+6. lu2 e2-ninnu 
+#tr.en: the man by whom the Eninnu 
+7. {d}nin-gir2-su-ka 
+#tr.en: of Ningirsu 
+8. in-du3-a 
+#tr.en: was built, 
+9. alan-na-ni 
+#tr.en: (this) stone figure of him 
+10. mu-du2 
+#tr.en: he formed. 
+11. e2 mu-ni-tum2 
+#tr.en: He Made the Temple Fitting For Him 
+12. mu-sze3 mu-na-sa4 
+#tr.en: he named it, 
+13. e2-a-ni-a 
+#tr.en: and into his temple 
+14. mu-na-ni-kux(KWU634) 
+#tr.en: he had it brought to him.
+
+&P232289 = RIME 3/1.01.07, St Q witness
+#atf: lang sux 
+@object statue 
+@surface a 
+@column 1 
+1. {d}nin-gesz-zi-da 
+2. dingir-ra-ni 
+3. gu3-de2-a 
+4. ensi2 
+5. lagasz{ki} 
+6. lu2 e2-ninnu 
+7. {d}nin-gir2-su-ka 
+@column 2 
+1. in-du3-a 
+2. alan-na-ni 
+3. mu-du2 
+4. e2 mu-ni-tum2 
+5. mu-sze3 mu-na-sa4 
+6. e2-a-ni-a 
+7. mu-na-ni-kux(KWU634)

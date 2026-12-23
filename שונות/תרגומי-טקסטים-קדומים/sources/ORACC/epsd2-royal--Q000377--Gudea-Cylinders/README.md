@@ -4,5 +4,5 @@
 - **Source:** `../_bulk/epsd2-royal.zip` (downloaded 2026-10-18 from `https://oracc.museum.upenn.edu/json/epsd2-royal.zip`, gitignored), member `epsd2/royal/corpusjson/Q000377.json` (extracted 2026-10-20); web https://oracc.museum.upenn.edu/epsd2/royal/Q000377 (HTML view saved as `Q000377--epsd2-royal.html`; it has no translation).
 - **Licence:** CC0 (ORACC JSON data). The `.md` is committed; the raw JSON (9.9 MB) and HTML (2 MB) are gitignored.
 - **File:** `Q000377--lemmatised-morph.md` (`tools/cdl2md.py --morph`).
-- **Numbering:** identical to ETCSL's `*A1.1*` labels (checked line by line, `בניין-המקדש/temple_tools.py conc GU`).
-- **Usefulness:** lemma + morph for every line (rank 2) of `בניין-המקדש/1-גליליות-גודאה/`; `temple_tools.py data` merges it into the translators' data files.
+- **Numbering:** identical to ETCSL's `*A1.1*` labels (checked line by line, `כתבי-לגש/temple_tools.py conc GU`).
+- **Usefulness:** lemma + morph for every line (rank 2) of `כתבי-לגש/1-גליליות-גודאה/`; `temple_tools.py data` merges it into the translators' data files.

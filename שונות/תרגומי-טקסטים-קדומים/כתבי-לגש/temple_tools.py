@@ -1,4 +1,5 @@
-"""Verify and build the temple-building corpus (the Gudea Cylinders A and B, ETCSL 2.1.7 / ORACC Q000377).
+"""Verify and build the Gudea Cylinders A and B (ETCSL 2.1.7 / ORACC Q000377), key GU of the corpus of Lagaš.
+The other keys (GS, EN, U1, U3, U5, NSA, HSA; `all2` = all of them; Round 13 run 1) are passed on to lagash_tools.py.
 
 Written 2026-10-20, adapted from ../קינות-על-ערים/lament_tools.py. Add a project as a PROJECTS entry.
 Labels are the RIME / Edzard 1997 column-line labels, written `A.i.1` … `B.xxiv.17` (cylinder.column.line);
@@ -470,6 +471,10 @@ def conc(key, out=None):
 
 def main():
     a = sys.argv[1:]
+    if len(a) > 1 and a[1] in ('GS', 'EN', 'U1', 'U3', 'U5', 'NSA', 'HSA', 'all2'):   # the keys of Round 13: lagash_tools.py
+        import subprocess
+        sys.exit(subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'lagash_tools.py'), a[0],
+                                 'all' if a[1] == 'all2' else a[1], *a[2:]]).returncode)
     if len(a) < 2:
         sys.exit(__doc__)
     if a[0] == 'verify':

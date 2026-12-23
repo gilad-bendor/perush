@@ -1,6 +1,6 @@
 """Tools of the everyday-voices corpus (`קולות-היום-יום/`): the OB love lyrics (ORACC AkkLove), the Sumerian proverbs
 (ETCSL 6.1) and the letters (ETCSL 5.5.1, 3.3.x). Written 2026-10-21 (Round 2, run 7), adapted from
-../קינות-על-ערים/lament_tools.py and ../בניין-המקדש/temple_tools.py. A text is a UNITS entry (one base text, one or more
+../קינות-על-ערים/lament_tools.py and ../כתבי-לגש/temple_tools.py. A text is a UNITS entry (one base text, one or more
 annotated files); a project is a group of units that builds one translation.rtl.md.
 
 Usage (from any directory; always `python3 -I`):

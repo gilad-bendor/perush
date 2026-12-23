@@ -3,7 +3,7 @@
 > The corpus-level glossary (guidelines §6.6). It binds `1-העשירייה/` (the Decad) and `2-הרביעייה/` (the Tetrad).
 > The Sumerian precedents of the other corpora bind it too: the creation corpus (`../סיפורי-הבריאה-המסופוטמיים/renderings.md`
 > §6–§8: *me* `הַ־מֶה`, *ĝarza₂* `פֻּלְחָן`, *ĝiš-ḫur* `צוּרָה`, *za-gin₃* `סַפִּיר`, *mušen* `צִפּוֹר` …), the laments
-> (`../קינות-על-ערים/renderings.md`), the temple corpus (`../בניין-המקדש/renderings.md`: royal and building words), the
+> (`../קינות-על-ערים/renderings.md`), the temple corpus (`../כתבי-לגש/renderings.md`: royal and building words), the
 > netherworld corpus and the Bilgameš poems (`../אפוס-גילגמש/renderings.md` §23). **Grep before fixing any new word**
 > (guidelines §5.2 ★): `python3 -I -B ../העולם-התחתון/netherworld_tools.py grep all '<Hebrew>'`, and
 > `canon_tools.py rel KEY FROM TO` for whole lines already translated.

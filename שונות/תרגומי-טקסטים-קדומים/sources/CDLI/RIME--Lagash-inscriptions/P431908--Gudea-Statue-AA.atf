@@ -1,0 +1,48 @@
+&P431908 = RIME 3/1.01.07 St AA composite
+#atf: lang sux 
+@object composite text 
+@surface a 
+1. [...] x 
+#tr.en: ... 
+2. e2 ki-ag2-ga2-ni 
+#tr.en: his beloved temple, 
+3. ki-be2 gi4-gi4-da 
+#tr.en: which was to be restored, 
+$ n lines broken 
+4'. kaskal-mah-x 
+#tr.en: ..., 
+5'. gu3-de2-a 
+#tr.en: for Gudea, 
+6'. ensi2 
+#tr.en: the ruler 
+7'. lagasz{ki}-ra 
+#tr.en: of Lagash, 
+$ n lines broken 
+8'. [...] 
+#tr.en: ... 
+9'. UR? [...] 
+#tr.en: ... 
+10'. [...] 
+#tr.en: ... 
+$ rest broken
+
+&P232299 = RIME 3/1.01.07, St AA witness
+#atf: lang sux 
+@object statue 
+@surface a 
+@column 1 
+1. [...] x 
+2. e2 ki-ag2-ga2-ni 
+3. ki-be2 gi4-gi4-da 
+$ rest broken 
+@column 2 
+1. kaskal-mah-x 
+2. gu3-de2-a 
+3. ensi2 
+4. lagasz[{ki}]-ra 
+$ rest broken 
+@column 3 
+1. [...] 
+2. UR? [...] 
+3. [...] 
+$ rest broken

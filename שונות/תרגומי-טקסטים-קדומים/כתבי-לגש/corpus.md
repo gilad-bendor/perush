@@ -38,6 +38,6 @@ Rank 3: ETCSL's English (complete); ETCSRI's English (after Edzard 1997; partial
 ## Status
 | # | Project | Status |
 |---|---|---|
-| 1 | The Gudea Cylinders A and B | **complete (first draft), 2026-10-20**: all 1,300 lines in seven files (runs 1–7), verified by `temple_tools.py verify GU --strict`; `1-גליליות-גודאה/translation.rtl.md` (generated, 120 footnotes); print stub `../הדפסה/בניין-המקדש/1-גליליות-גודאה.rtl.md`. Open decisions: `1-גליליות-גודאה/project.md`. |
+| 1 | The Gudea Cylinders A and B | **complete (first draft), 2026-10-20**: all 1,300 lines in seven files (runs 1–7), verified by `temple_tools.py verify GU --strict`; `1-גליליות-גודאה/translation.rtl.md` (generated, 120 footnotes); print stub `../הדפסה/כתבי-לגש/1-גליליות-גודאה.rtl.md`. Open decisions: `1-גליליות-גודאה/project.md`. |
 
 `parallels-index.md`: 561 rows from seven file indexes (Exodus first), with the coordinator's key findings at the top. Seven sequential translators (A i–vii; viii–xiv; xv–xxii; xxiii–xxx; B i–ix; x–xvi; xvii–xxiv), the renderings merged after each run (`renderings.md` §9).
