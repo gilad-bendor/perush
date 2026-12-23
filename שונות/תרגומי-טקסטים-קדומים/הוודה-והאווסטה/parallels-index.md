@@ -38,6 +38,9 @@ Mesopotamian origin of the Indian story is debated, and the Avesta's written for
   one answers. *Jer 17:10, Job 34:11* against 3.2.13, 4.4.5: each gets what he did, but no one repays: the doer becomes the deed. *Qoh 1:6–7, 9:5; Isa 55:10* against 2.4.12, 6.2: the rivers, the wheel and the
   rain, used to say that the dead come back. *Isa 60:19* against 4.3.6: when sun and moon are gone, the light left is the man himself, every night. *Lev 15:16* against 6.4.5: lost seed is lost strength, not
   impurity. *Mic 6:8* against 5.2: three demands, folded into the thunder's one syllable.
+- **The Rigveda, Book 6 (Round 12 run 1; 97 rows).** *Ps 63:2* against 6.34.4, reversed: the god is the man in the desert, and the offerings are the water. *Ezek 34:16* and 6.54.7: the lost and the broken of the flock – Pūṣan is asked that none be lost, none hurt,
+  none broken in a pit. *Ps 104:21* and 6.13.5: the god who feeds the wolf. *Eccl 1:9* against 6.48.22: heaven, earth and one cow's milk came once, and nothing is born after them. *Jer 31:28* and 6.51.7: let us not pay for what another did. *Ps 118:5* against 6.47.20: here the wide
+  earth itself has become narrow. *Deut 4:15* against 6.47.18: a god who takes every form, to be looked at. *Prov 5:22* and 6.74.3: a wrong as something tied to the body. *Ps 127:5* and 6.75.5: sons and the quiver. *Isa 59:17* and 6.75.19: the armour that is no metal.
 - **The Rigveda, Book 5 (Round 11 run 1; 176 rows).** *Qoh 1:7* against 5.85.6: the same wonder at the sea that all the rivers do not fill – there the sign of a cycle
   without end, here a god's own device (Varuṇa's). *Isa 40:12, Job 38:5* against 5.85.5: the god who measures the earth – and his measuring-rod is the sun. *Isa 58:6* against 5.85.7:
   guilt as a knot; there people untie the bound, here the god is asked to untie (no confession, no forgiveness). *Amos 8:9, Gen 1:17* against 5.40: the darkened sun – pierced by a
