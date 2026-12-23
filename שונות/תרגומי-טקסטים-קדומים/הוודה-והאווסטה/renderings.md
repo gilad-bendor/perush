@@ -71,7 +71,7 @@ rendered).
 |---|---|---|---|---|
 | Indra | ` indr(?!iy\|ady)` | `אִינְדְּרָה` |  | the storm and warrior god; Av. Indra a demon (Vd 10.9) |
 | Vṛtra (RV 1.32) | ` vrtr` | `וְרִטְרָה` |  | "the Obstruction" (√*vr̥* "cover, block"); the dossier's form |
-| Tvaṣṭṛ | ` tvast` | `תְּוַשְׁטָר` |  | the divine craftsman (the dossier's form) |
+| Tvaṣṭṛ | ` tvast(?!v)` | `תְּוַשְׁטָר` |  | the divine craftsman (the dossier's form) |
 | Dānu (1.32.9) | ` danu(?!c\|m)` | `דָּאנוּ` |  | Vṛtra's mother |
 | Varuṇa | ` varun` | `וַרוּנָה` |  | lord of the truth-order and its fetters (AB: the god who demands the son) |
 | Mitra–Varuṇa (ŚB 1.8.1.7) | ` mitravarun` | `מִיטְרָה וְוַרוּנָה` | ★ |  |
@@ -203,6 +203,7 @@ rendered).
 | Jānaśruti (CHU) | ` janasrut` | `גָ'אנַשְׁרוּטִי` |  | the generous king (4.1–4.2) |
 | Uṣasti (CHU) | ` usasti` | `אוּשַׁסְטִי` |  | the starving priest (1.10–1.11) |
 | Sanatkumāra (CHU) | ` sanatkumar` | `סַנַטְקוּמָארָה` |  | "Ever-a-boy", Nārada's teacher (7.1, 7.26) |
+| Skanda (CHU) | ` skanda` | `סְקַנְדָה` |  | the name given to Sanatkumāra at the end (7.26.2) |
 | Virocana (CHU) | ` virocan` | `וִירוֹצַ'נָה` |  | the asura who goes to Prajāpati with Indra (8.7–8.9) |
 
 ### 3.2 Common nouns that are names elsewhere
@@ -1413,4 +1414,5 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - **CHU5 (T1; merged 2026-12-23).** BAU 6.1–6.3 copied; the table of differences in its notes. *saṃpāta* `הנותר`; *ātman vaiśvānara* `הנפש וַאישְׁוָנָרָה`, its six names in single quotes, repeated in 5.18.2; *cakṣus* `העין` where it is a limb (5.13, 5.18). 5.10.5a: *yathetam* missing in GRETIL.
 - **CHU6 (T1; merged 2026-12-23).** The refrain 6.8.7a–f `הדַּקּוּת הזאת – היא הנפש של כל זה;` / `זו האמת;` / `זו הנפש;` / `זה מה שאתה, שְׁוֵטַקֵטוּ."` in eight copies; 6.16.3 without *aṇiman* and without the request. *vācārambhaṇa* `*אחיזה בדיבור*` (marked in all seven copies); *sat* `היֵשׁ`, *ekam evādvitīyam* `אחד בלבד, בלי שני`; *bahu syām* `אהיה נא רבים` (= TU 2.6; overrules `רב` in §5.12);
   *sam-√pad* `התאחד עם`; *trivṛt* `תלת־שזור`; *jīva* `חי`; *parā devatā* `האֵל העליון`; *loha* `נחושת` (before *kṛṣṇāyasa* `ברזל`, 6.1.5–6; 4.17.7b changed to match). 6.13.2n follows the base's *tat* (Hume *sat*).
-
+- **CHU7 (T1; merged 2026-12-23).** The ladder's frame and the *vijijñāsitavyam* pair as §5.12.2 (14 and 8 copies). *bhūman* `השפע`, *alpa* `המועט`; *kāmacāra* `הולך כחשקו` (8.1.6, 8.4.3, 8.5.4 copy it); *citta* `תשומת־הלב`, *mati* `החשיבה`, *niṣṭhā* `*ההתמדה*`, *sukha* `נחת`; *saṃ-√kḷp* `התכוון` (the pun with *saṃkalpa* `כוונה`); *ativādin* `מתעלה בדיבורו (על הכול)`; *svarāj* `מולך־בעצמו`;
+  *ahaṃkārādeśa* / *ātmādeśa* `ההוראה בלשון 'אני'` / `'הנפש'`. The disputed sciences are marked at 7.1.2 only. *sattva* 7.26.2 `המהות` (KU) stays apart from MUU's *viśuddhasattva* `הבהירות`. Skanda added to §3.1; the Tvaṣṭṛ gate skips *tvāstv* (7.15.2b's escape removed). 7.26.2l is doubled only in Hume.
