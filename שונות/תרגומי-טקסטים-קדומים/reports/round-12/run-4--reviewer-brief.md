@@ -28,3 +28,6 @@ Fix what you find in place, the `>` line and its bullets together. Where you are
 
 ## The commonest slips so far
 As in the translator brief §7.
+
+## A second agent may be working beside you
+The coordinator says so in your prompt. Then edit only the files of your own KEYs and, in a shared `project.md`, only your own section by exact-string edits; `build KEY` one key at a time (never `build` alone).
