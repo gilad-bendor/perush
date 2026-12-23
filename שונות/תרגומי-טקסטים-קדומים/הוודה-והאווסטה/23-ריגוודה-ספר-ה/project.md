@@ -343,5 +343,75 @@ three of them (25.9b, 26.9b, 27.1a) in vocalization only. Where this table diffe
 
 **For the coordinator:** in the shared renderings, *śatā́* pl. `מאות` and √*kā* `השתוקק` also hold for Book 5; the decision rows above for 5.19.5 are out of date.
 
+## RV5.29–5.34 (part 4: Indra; the three hundred buffaloes 5.29, the footprint and the four thousand cows 5.30, the race 5.31, the unnamed one in the dark 5.32, the donors 5.33, the god who does not flee 5.34; translator 1, Round 11 run 1)
+
+### Scope
+RV 5.29–5.34, 296 pādas (60 + 60 + 52 + 48 + 40 + 36), all drafted, reviewed in three passes, built.
+
+### Sources consulted
+Zurich text and morphology, Grassmann's dictionary. **All 296 lines were formed from the Sanskrit and saved before `tr` (Griffith, Geldner, Grassmann, Elizarenkova; no Renou here) and
+Jamison's commentary V.29–V.34 were opened.** About 110 lines were then revised, most for word order, consistency with Books 7, 2, 3, 4, or plain Hebrew.
+The comparison changed the sense of about eight places: 5.29.9a, 5.31.8b, 5.31.10c, 5.32.2c, 5.32.10c, 5.33.1cd, 5.33.2c, 5.34.6a. Quoted rank-3 wordings were checked by script.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 5.29.1a *trī́ aryamā́* | `שלושה – אַרְיַמַן –` | the noun is missing in the source; left open (Geldner: Aryaman has three; Jamison: neuter plural) |
+| 5.29.3c | the oblation "found the cows" | *havyám* is the subject (Griffith, Geldner); Jamison splits the line |
+| 5.29.7–8 | `תאואים שלוש מאות`, `שלושה אגמים` | cooked by Agni, drunk by Indra; both are in the lines. 8a in the 2nd person (*ághas*) |
+| 5.29.9a *uśánā* | `(אל) אוּשַׁנָא … נסעתם (שניכם)` | the dual is Indra and Kutsa (10.22.6; Geldner, Jamison). My first line, "you and Uśanā" (Griffith), is in the note |
+| 5.29.10c *anā́s* | `חסרי־הפה` | *an-ā́s* "mouthless", with 10d "of scornful speech"; *a-nā́s* "noseless" (Griffith) in the same note; nothing added |
+| 5.29.10d = 5.32.8d *duryoṇé* | `בבית (?)` | from *duroṇá*; Geldner "grave" |
+| 5.30.5d *dāsápatnīs* | `את כל המים כבש, את נשות הדָּאסָה.` | as 1.32.11a |
+| 5.30.8a "me" | no speaker named | Geldner: Namuci; Jamison: the present poet. Note only |
+| 5.30.9a | `כי את הנשים עשה לו הדָּאסָה לכלי־נשק;` | plainly; two accusatives |
+| 5.30.9c *dhéne* | `שני זרמיו (?)` | crux: voices, breasts, wives, rivers |
+| 5.30.12c, 14b *r̥ṇaṃcayá* | `רִנַנְצַ'יָה` | a king's name; "collector of debts" in the note |
+| 5.30.15c *gharmá* | `(כלי) החלב החם` | "of metal" shows that the vessel is meant |
+| 5.31.8b *pārá* | `(אתה) המעביר (?)` | a nominative beside "you" (Geldner, Jamison); my first word was `חוף (?)` |
+| 5.31.9 | no speaker named | Uśanā's speech according to Jamison: note only |
+| 5.32.2c *práyuta* | `המפוזר (?)` | Jamison "spread out"; Geldner "careless" |
+| 5.32.4d *śúṣṇa* | `שׁוּשְׁנָה` | the name; Jamison "the snorter" in the note |
+| 5.32.10a *devī́ svádhitiḥ* | `הָאֵלָה, הגרזן` | the attested sense (2.39.7, 3.8.6); "Autonomous Power" (Geldner) in the note |
+| 5.32.10c *ābhís* | `עם אלה` | instrumental plural feminine, the settlements of 10d |
+| 5.33.2c *yā́ḥ* | `תיסע (?)` | a verb (Geldner, Jamison); **against Zurich's relative pronoun**, which has no antecedent. The `פירוק` keeps Zurich's analysis |
+| 5.33.8–10 | `בן פּוּרוּקוּטְסָה`, `בן גִּירִיקְשִׁיט`, `בן מַרוּטָאשְׁוָה`, `בן לַקְשְׁמַנָה` | patronymics as `בן …` (as 7.19.3c); Dhvanya `דְהְוַנְיָה`, Cyavatāna `צְ'יַוַטָאנָה`, Saṃvaraṇa `סַמְוַרַנָה` |
+| 5.33.9b *vidátha* | `המועצה` | a common noun (Jamison); Geldner a name |
+| 5.34.4 | `(האיש) שאת אביו קטל (אִינְדְּרָה), שאת אמו, / שאת אחיו (קטל) היכול – אין הוא נמלט ממנו;` | *yásya* = the man; *śakrás* = the killer. **Indra killed the man's father, mother and brother**, does not shrink from him, and goes after his gifts. All translators agree |
+| 5.34.4d *kílbiṣa* | `העוולה` | new lemma; not `עוון` (*énas*) nor `אשמה` (*ā́gas*) |
+| 5.34.6a *cakramāsajá* | `מחבר־הגלגל (?)` | *ā́* √*sañj* "attach" (Jamison); "wheel-stopper" (all others) in the note |
+| 5.34.8b *ávet* | `מצא (?)` | √*vid*; Zurich √*av*, Jamison √*vī* |
+| 5.34.9 *ā́gniveśi*, *śátri* | `בן אַגְנִיוֵשָׁה`, `שַׁטְרִי` | a donor |
+
+### Open decisions for the user
+- 5.29.10c: "mouthless" or "noseless". The line chooses the first; the note gives both.
+- 5.33.4cd: whether Indra "made" or "cut away" the Dāsa's name. The line keeps `חישל … את שמו`.
+
+### Progress log
+- Drafted 5.29 → 5.34. Pass (a): accusatives that read as addresses (5.29.4, 5.32.8), 5.34.4. Pass (b), by script: √*ji* `כבש`, √*grabh* `תפס`, √*kā* `השתוקק`, √*dr̥* `הבקיע`, *apád* `בלי רגליים` aligned.
+  Pass (c): lines with the nominative `אִינְדְּרָה` between commas (it read as an address).
+- `verify RV5.29-34 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- The god has to be looked for, and is found by early risers with a pressing stone (5.30.1–3).
+- The feast comes before the fight, and in its size: three hundred buffaloes, three lakes (5.29.7–8). The song too is a tool: Indra presses heaven with the meter of this very hymn (5.29.6d).
+- The new-born god frightens the gods (5.30.5).
+- A payment is recorded in verse, with its sum said four times and the metal pot not forgotten (5.30.12–15).
+- The enemy is not named but pointed at: "even that one" (5.32.3–8). His mistake was to think himself the only one.
+- Without words the god's horses stay unharnessed (5.33.3).
+- A polite reproach: "I hear that you give; what then do your friends complain of?" (5.32.12).
+- 5.34 says of its god a deed that it calls *kílbiṣa*, "wrong", and gives no reason for it. The lines go no further, and neither do the notes.
+
+### Key parallels
+Job 23:3 [equivalent] and Psalm 77:20 [divergence] (5.30.1–2: seeking the god; his footprints), Joshua 10:13 [divergence] (5.31.11: the sun held back), Job 13:15 [divergence] (5.34.4: a god who kills).
+
+### Proposals for `renderings.md`
+- Names: Gaurivīti `גָּאוּרִיוִיטִי`, Babhru `בַּבְּהְרוּ`, Dhvanya, Cyavatāna, Saṃvaraṇa, Śatri, Āgniveśi, the Anus `בני אַנוּ` (table).
+- New: *áparīta* `שאין להקיפו`; *sukháratha* `שמרכבתו נוחה`; *sárvasena* `שכל הצבא שלו`; *amená* `חסר־אישה`; *jánivant* `בעל־בת־זוג`; *śáktīvant* `בעל־הכושר`; *dā́nucitra* `מבהיק־נטף`; *vŕ̥ṣaprabharman* `שהבאתו פר`; *katpayá* `מתנפח (?)`; *asūryá* `חסר־שמש`; *asinvá* `שאינו שבע`; *abrahmátā* `חוסר־נוסח`; *ahiśuṣma* `שסערו נחש`; *tuvimaghá* `עצום־השפע`; *ájātaśatru* `שלא נולד לו אויב` (the king's name in the Upaniṣads is another case); *mahā́vadha* `גדול־נשק־הקטל`; *sudhána* `טוב־ההון`; *viśváśardhas* `שכל הגדוד לו`; *vibhī́ṣaṇa* `מבעית`; *bhogá* of the serpent `פיתול`; √*vaś* `חפץ`.
+
+### Lessons
+- Saving one's own line first showed where a translation really adds something: in about eight places of 296 lines.
+- In a Hebrew line, `אִינְדְּרָה` between two commas is heard as a vocative; a nominative goes next to its verb.
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)
