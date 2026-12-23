@@ -374,7 +374,7 @@ its Proposals; later translators follow the merged table):
 | *dūtá* | `שָׁלִיחַ` | Agni the messenger |
 | *ródasī* | `שְׁתֵּי הַמַּחֲצוֹת` | "the two world-halves" (heaven and earth as a pair); *dyā́vāpr̥thivī́* keeps `שמים וארץ` |
 | *sáhas*, *sūnúḥ sáhasaḥ* | `עֹז`, `בֶּן הָעֹז` | Agni "son of strength" |
-| *śávas* | `עָצְמָה` | *bála* keeps `כוח` |
+| *śávas* | `עוֹצְמָה` (plene `עוצמה`, since 2026-12-23: the bare `בעצמה` reads "by herself") | *bála* keeps `כוח` |
 | *ŕ̥tāvan* | `נֶאֱמַן הַסֵּדֶר` | the cousin-cognate of Av. *aṣ̌auuan* (§11.3; guidelines §6.7) |
 | *amŕ̥ta* (a god, adj.) | `בֶּן־אַלְמָוֶת` | the noun *amŕ̥ta* / *amr̥tatvá* keeps `אלמוות` (plene) |
 | *jyótis* | `אוֹר` | *svàr* keeps `האור` (the sun-world: noted where both meet) |
@@ -1247,7 +1247,7 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - Atri `אַטְרִי`, *atrivát* `כמו אַטְרִי`; Gaviṣṭhira `גַוִישְׁתִירָה`. 5.3.1–3: the identifications as 2.1.3–4 (`אתה וַרוּנָה` …). 5.2: the riddle's names only in the notes; *yū́pa* `עמוד הזבח`, Śunaḥśepa as AB 7.17.
 - √*ji*: an enemy, a battle `ניצח` / a prize, booty `זכה ב־`; √*aj* `נהג` (a herd) / `גירש`; √*van* against a person `זכה נגד`; *hí* + imperative `הרי`; *ā́gas* `אשמה`, *énas* `עוון`.
 - New: *puruniṣṭhá* `בולט־בין־רבים`; *mārjālyà* `הראוי־למירוק`; *bhándiṣṭha* `המזהיר ביותר`; *bhānumánt* `בעל־הזיו`; *péṣī* `אומנת (?)`; *máhiṣī* `המלכה־הָרָאשִׁית`; *vás* / *vasatí* `מקום־הלינה`; *níndya* `ראוי־לגינוי`; √*nikṣ* `חורר`; *svāná* `רעש`; *paribā́dh* `הלוחצת־מסביב`; *svàrvant* `בעל־האור`; *tuvigrī́va* `עצום־הצוואר`; *aśatrú* `בלי אויב`; *barhíṣmant* `בעל־מצע־העשב`; *anukthá* `חסר־האמירה`; *dvayá* `כפילות`; *pr̥tsutí* `התגרות־המאבק`; *mádhuhastya* `שדבש בידו`; *vayovŕ̥dh* `מגדיל־המרץ`; *raghudrú* `קל־הריצה`; *pánīyas* `מעורר־ההתפעלות יותר`; *āśváśvya* `שפע־הסוסים־המהירים`.
-- Recorded: √*śrī* / √*pr̥c* `ערבב`; *marjayanta* transitive / reflexive (7.39.3b). Open: *kīrín* / *kīrí* `מזמר` ("poor, humble" in recent scholars); *aratí* `סוכן` at 5.2.1d.
+- Recorded: √*śrī* / √*pr̥c* `ערבב`; *marjayanta* transitive / reflexive (7.39.3b). *kīrí* / *kīrín* `דל` (§11.67); *aratí* `סוכן` at 5.2.1d.
 - Review (reviewer 1; 17 `>` lines): *ásta* `המשכן`; *prá* √*vac* `הכריז`; *prá* √*as* `(היה) בראש` (`עודף` is √*ric*'s); *sám* √*i* 2 `קיבץ יחד`; *pátvan* `התעופפות`. For the consistency pass: *kīrí* `הדל (?)` (7.21.8a) / `מזמר` (7.97.10c, 7.98.7c, 7.100.4c, 2.12.6b, *kīrín* 5.4.10a); *prá* √*vac* `נאמר` (7.58.6a, 4.32.10a).
 
 ### 11.58 RV 5.7–5.17 (Book 5, translator 1 = part 2; merged 2026-12-23)
@@ -1315,3 +1315,8 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - New, 5.83–87: *vŕ̥ṣṇyāvant* `בעל כוח־הפר`; *káśā* `שוט`; *stanátha*, *stanayitnú* `רעם`; *írā* `מזון`; *nipādá* `עמק`; *suprapāṇá* `שתייה טובה`; *khidrá* `משא`; √*heṣ* `צהל`; *nīcī́nabāra* `שפתחו מטה`; √*rip* `רימה`; *dī́v* `משחק`; *dā́ru* `עץ`; *adábha* `שאין להונותו`; *sukhādí* `טוב־הצמידים`; *suśúkvan* `בוער`; *svávidyut* `שברקו משלו`; *víṣpardhas* `מתחרה`; *vímahas* `רב־הרוממות`; *sthā́raśman* `שמיתריו איתנים`; *vr̥ddháśavas* `שעוצמתו גדלה`; *adveṣás* `בלי שנאה`; *durdhártu* `שקשה לעצור אותו`.
 - Splits by sense: *ví* √*hā* `נפער` / *úd* √*hā* `קם`; √*añc* `כופף` / `שאב`; √*kr̥ṣ* `משך` / `חרש`; √*gr̥bhāy* `אחז` / `קיבל` / `תפס`; *ví* √*han* `הכה לגזרים` / `הכה לרווחה`. Collisions: *dā́ru* / *vr̥kṣá* `עץ`.
 - Review (reviewer 10; 6 `>` lines): a vocative "you" to the Earth is `(אַתְּ)`, vocalized; *saṃdŕ̥ś* `ראייה`; *daṃsánā* `נפלאות־המעשה`. 5.81.1 keeps SVU 2.4's `הגדול` (*br̥hatáḥ*) and `יודע הדרכים` (*vayunāvíd*). Splits by sense: *mitryá*, *śithirá*, *ámavant* (the review table).
+
+### 11.67 Consistency pass over the five books (Round 11 run 1; merged 2026-12-23; table in `23-ריגוודה-ספר-ה/project.md`)
+- 81 `>` lines in Book 5 (9 in wording), 60 in Books 7, 2, 3, 4. **Binding from now on:** *kīrí* / *kīrín* `דל` ("poor, mere": Geldner, Monier-Williams' supplement, Jamison, against Grassmann's "singer"; only 5.52.12b `מזמר`); *śávas* `עוצמה`, plene in every form; *prá* √*vac*, *prá* √*brū* `הכריז`; *ā́* √*sthā* + a chariot `עמד על`; √*kṣemay* `ביקש מנוחה`; *nabhanú* `מבוע`; *vŕ̥t* `פלוגה`; *sayā́van* `הנוסע־יחד`; *práti* √*muc* middle `עטה`; √*rā* `העניק`; the sun masculine (*sū́rya*).
+- Vocalized in every occurrence: the prohibitive `אַל` (Book 5; the older books still have 53 bare ones), imperatives that read as a past (`הָבֵא` "bring" / "the next one": so F18 is written `רענון למשבחים הָבֵא!`), `לַחָסוּת`.
+- **Left for the harmonization:** *bráhmaṇas páti* `אדון הנוסח` in 7.41.1c, 7.44.1c, 7.97.3b, 9a against the name `בְּרַהְמַנַסְפַּתִי`; 2.28.9b √*bhuj* ("pay for", with 4.3.13d, 5.70.4b, 7.52.2c, 7.88.6c); the bare `אל`; the feminine sun in 2.24.9d, 4.25.4b, 7.104.24d.
