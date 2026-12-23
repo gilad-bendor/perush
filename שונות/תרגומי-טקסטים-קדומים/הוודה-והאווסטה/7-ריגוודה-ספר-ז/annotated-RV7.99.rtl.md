@@ -60,7 +60,7 @@
 
 ### 3a
 `írāvatī dhenumátī hí bhūtáṃ`
-> "היו נא (אתן) עמוסות־מזון, עשירות־פרות,
+> "הֱיוּ נא (אתן) עמוסות־מזון, עשירות־פרות,
 - **פירוק:** `írāvatī` – írāvant- "עמוס מזון", נקבה זוגי ("עמוסות־מזון"); `dhenumátī` – dhenumánt- "עשיר פרות חולבות", נקבה זוגי ("עשירות־פרות"); `hí` – hí (מדגיש) ("נא"); `bhūtám` – √bhū "היה", ציווי אאוריסט 2 זוגי ("היו").
 - **תרגומים:** גריפית': "Rich in sweet food be ye, and rich in milch-kine, with fertile pastures, fain to do men service. Both these worlds, Vishṇu, hast thou stayed asunder, and firmly fixed the earth with pegs around it"; ג'מיסון (עם גלדנר): 3ab – דבריו של וִישְׁנוּ אל שתי המחצות; *bhūtám* ציווי (או אינג'קטיב, רנו).
 - **הערות:** בעקבות גלדנר וג'מיסון – דברי וִישְׁנוּ אל השמים והארץ (*ródasī*, 3c), ולכן במירכאות.

@@ -1605,7 +1605,7 @@ Changed: KU2 4.15a, ISA 8a, SVU 2.15b, MUU 3.1.13a, 15a, 16a, 3.2.11a (*viśuddh
 - **Formulas:** F31–F32e and 7.4.9 copied exactly. **First copy:** 6.15.3e `לבְּהַרַדְוָאגַ'ה, נרחב!` → 6.16.33a.
 - **Near-copies:** *agníbhir idhānáḥ* `מוצת עם (כל) האַגְנִים` (6.10.2b, 11.6b, 12.6b); *purvaṇīka hotar* `רב־הפנים, כוהן־הקריאה`; 6.15.6d after 5.4.3d.
 - **New words:** *ótu* `עֵרֶב` (always vocalized); √*vā* / *u* `ארג`; *samará* `מפגש`; √*at* `שוטט`; *sáketa* `אחיד־כוונה`; *dūráādhī* `שהגותו ברחוק`; *puruvā́ja* `רב־פרסים`; *áva* √*tr̥̄* `הוריד`; *purás* √*dhā* `העמיד בראש`;
-  *hotrá* `כהונת־הקריאה`; *práyukti* `רתימה`; *vépiṣṭha* `הנלהב ביותר`; *chandá* `מזמר (?)`; √*sraṃs* `החליק`; *jáṃhas* `כנף (?)`; *vanerā́j* `מולך ביער`; *avartrá* `שאין לעצור אותו`; *dhávīyaṃs* `רץ מהר יותר`;
+  *hotrá* `כהונת־הקריאה`; *práyukti* `רתימה`; *vépiṣṭha* `הנלהב ביותר`; *chandá* `מזמר (?)`; √*sraṃs* `החליק`; *jáṃhas* `כנף (?)`; *vanerā́j* `מולך ביער`; *avartrá* `שאין לחסום אותו`; *dhávīyaṃs* `רץ מהר יותר`;
   *r̥ṇá* (masc.) `בעל־חוב`; *nídā* `גנאי`; *dasmávarcas* `מופלא־הזוהר`; *kṣattár* `המקצה`; *pūrtí* `מלאות`; *vedhástama* `הנבון ביותר`; *avratá* `חסר־תקנות`; *apsā́* `זוכה־המים`; *r̥tīṣáh* `עומד־בהתקפה`; √*tras* `חרד` (√*rej* is `רעד`);
   *ávr̥ta* `בלתי־חסום`; *ūrdhváśocis* `זקוף־הבערה`; *táruṣa* `העובר את`; *dyukṣávacas* `שמימי־הדיבור`; *ū́rṇāvant* `בעל־צמר`; *kulāyín* `דמוי־קן`; *atharvavát* `כמו אַתְהַרְוַן`; *asthūrí* `לא של סוס אחד`; *gā́rhapatya* `אדנות־הבית`.
 - **Recorded splits:** *vedyā́* `ידיעה (?)` (6.9.1b, 6.13.4b; against 7.21.5b, 3.56.1c); √*tūrv* `עבר את` (as 5.70.3c; against 5.65.4c); *táruṣa* (against the noun `עליונות`, 3.2.3a).
@@ -1705,3 +1705,14 @@ Changed: KU2 4.15a, ISA 8a, SVU 2.15b, MUU 3.1.13a, 15a, 16a, 3.2.11a (*viśuddh
 - **6.75, the rest:** *jīmū́ta* `ענן־סערה`; *ánāviddha* `שלא ננקב`; *apakāmá* `היפך־חשק`; √*śiñj* `זמזם (?)`; *ciścā́* `צִ'ישְׁצָ'א`; *sáṅkā* `תגרה`; √*kam* `חשק`; *suṣārathí* `עגלון טוב`; √*panāy* `התפעל`; *vŕ̥ṣapāṇi* `שפרסותיו פרים`; *prápada* `קצה הרגל`; *svāduṣaṃsád* `היושב־יחד־אצל־המתוק`; *citrásena* `שצבאו מבהיק`; *íṣubala* `שכוחו חיצים`; *satóvīra* `גיבור כאחד`; *vrātasāhá* `גובר־על־חבורות`; *ŕ̥jīti* `הולך־הישר`; *ā́lākta* `משוח ברעל`; *rúruśīrṣan* `שראשו ראש־צְבִי`; *parjányaretas* `שֶׁזַּרְעוֹ פַּרְגַ'נְיָה`; *bráhmasaṃśita* `מחודד־בנוסח`; √*śiṣ* `השאיר`; √*chad* `כיסה`; *níṣṭya* `נוכרי`.
 - **Recorded splits:** √*ji* `זכה ב־` with cows, race and regions (6.75.2, 6.73.3a) / `ניצח` (6.69.8, 6.75.1c, 5d, 18d); *pāṇí* `כף` / `פרסה` of a horse (6.75.7a); √*vr̥* 1 with *abhí* `כיסה` (6.70.4a); *sā́nu* `גב` of a horse (6.75.13a, as 1.32.7b). **Collisions:** *sávana* 2, *sávīman* and *prasavá* `האצה`; *raśmí* `מיתר` beside *jyā́* `יֶתֶר` in one hymn; *áhi* in 6.75.14a is a plain snake, in a simile.
 - Review: reviewer 2; 5 `>` lines. F36, F37 (§8). *raśmí* `המיתרים` "the reins" stays beside `יֶתֶר` in 6.75; √*prath* `הפיץ`; vocalized: `לִחְיוֹת`, `שֶׁזַּרְעָהּ`.
+
+### 11.82 The second reading of RV 6.1–6.34 and the consistency pass over the six Rigveda books (Round 12 run 1, reviewer 3; merged 2026-12-23; tables in `25-ריגוודה-ספר-ו/project.md`)
+**Binding for the later Rigveda books (8, 9, 1, 10):**
+- √*puṣ* transitive `הביא לשגשוג`, intransitive `שגשג`. √*tr̥̄*, √*tūrv*, *turváṇi* "cross, overcome" `עבר את` (the fixed adjective *duṣṭára* `שקשה לעבור עליו`). √*sādh* intransitive `בא להצלחה`. √*yā* 2 "implore" `התחנן על`.
+- *prámati* `דאגה ל־` (bare: "worry"). *dā́nu* `נטף` (2.41.6b too). *dādhāra* `מחזיק`, but `החזיק` in a row of past deeds (3.32.8c, 6.44.24d, 6.47.4d). *ádhrigu* `שאין לעצור אותו`, *avartrá* `שאין לחסום אותו`.
+- *svādú* `טעים`, *mádhumant* `מתוק`. *ardhá* `חצי` / `צד` by sense.
+- "His mothers" `אימותיו` (`אמותיו`: "his forearms").
+- **A vocative beside a noun takes `(אתה)` / `(אתם)` or moves**; a name in the nominative stands beside its verb.
+- **Vocalized wherever the bare form is misheard:** 2nd-person imperatives (`שְׁתֵה`, `הָבֵא`, `הוֹשֵׁט`, `עִזְרוּ`, `גְּבַר`, `דְּחֹף` …), `שָׂמוּ`, `שַׂמְתָּ`, `שָׂמִים`, `לַגָּדוֹל`, `לִחְיוֹת`, `חָפֵץ`, `תְּקָפִים`, `הַקְּרָבִיִּים`, `גדול־הָרֵעוּת`, `הָעוֹבֵר`.
+- **√*bhū* `נהיה` has two vowels: present *bhavati*, *bhavasi* `נִהְיֶה`, past *abhavat*, *abhūt*, *babhū́va* `נִהְיָה`.** The pass vocalized twelve presents as pasts by script; the coordinator found them by reading each vocalized form beside the Zurich tag and corrected them (2.1.4b, 9c; 3.5.4a; 3.8.4b; 3.18.5b; 3.29.11b; 3.53.8a; 5.3.1b, 2a; 5.81.4d, 5b; 7.83.2b).
+- *taráṇi* `החש` (vocalized `הֶחָשׁ`): it can still be heard as "who feels"; no free word was found.

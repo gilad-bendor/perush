@@ -63,6 +63,7 @@ Part 10 (reviewer 2): a bare spelling that is another word; a vocative or an adv
 Part 11 (reviewer 2): a bare word heard as another; a relative without its person; a heading that names the thing before the line does.
 
 ### For the consistency pass (the coordinator's list)
+**Settled on 2026-12-23 by the consistency pass (its section, below): every point of this list, by the coordinator's rulings, but these:** 1.32.6c keeps `עבר על` (another sense; the dossier's line); 6.64.6 = 1.124.12 waits for Book 1.
 - `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
 - `בגדלך` 4.3.6a ("in your size"?); √*tr̥̄* with `על` in 1.32.6c, 3.24.1c, 3.34.1a, 7.4.5b: `את` where the sense is "cross".
 - `אמותיו` "his mothers" (3.1.7d, 7.3.9c) is heard as "his forearms": vocalize or `אימותיו`.
@@ -1354,4 +1355,456 @@ What reviewer 1 did not hear is what part 6's reviewer named: vocatives beside a
 
 `build` done; `verify RV6.1-34 --strict`: problems 0 (one repeated-line difference, 6.16.40c, justified); `check_bible_quotes.py`: 0.
 
+## Consistency pass over the six books (reviewer 3, Round 12 run 1)
+**`>` lines changed: 577**, 42 of them in wording, the rest niqqud only.
+
+| Book | 7 | 2 | 3 | 4 | 5 | 6 | RV 10.18 |
+|---|---|---|---|---|---|---|---|
+| all | 137 | 103 | 152 | 110 | 44 | 30 | 1 |
+| wording | 8 | 5 | 6 | 4 | 5 | 14 | 0 |
+
+**Changes in wording**
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| 7.32.16b, 3.45.3b, 5.26.6b; 5.6.6b; 6.2.1d, 5c | `(אתה) משגשג את …`; `משגשגים`; `משגשג` | `מביא לשגשוג`; `מביאים לשגשוג`; `מביא לשגשוג` | ruling 2: √*puṣ* transitive |
+| 7.56.5b; 4.21.1d; 5.9.7c | `משגשג בגבריות`; `ישגשג`; `ישגשג (אותנו)` | `מביא לשגשוג את הגבריות`; `יביא לשגשוג`; `יביא (אותנו) לשגשוג` | the same (an object, or the causative) |
+| 3.24.1c, 3.34.1a, 7.4.5b | `עבר על`, `העובר על` | `עבר את`, `הָעוֹבֵר את` | ruling 4: √*tr̥̄* |
+| 7.82.6c, 2.23.5b, 3.49.2b, 2.11.19ab | `עבר עליו`, `עברו עליו`, `עובר (עליו) – את`, `(על)` | `עבר אותו`, `עברו אותו`, `עובר הוא את`, `(את)` / `(ואת)` | the same, found by script |
+| 4.20.1d, 5.35.3d, 6.46.8d | `העובר על`, `(על אויבים)`, `לגבור … על` | `הָעוֹבֵר את`, `(את האויבים)`, `לעבור … את` | *turváṇi*, √*tūrv*, as 5.70.3c, 6.14.3c |
+| 3.1.7d, 7.3.9c | `אמותיו` | `אימותיו` | ruling 5 |
+| 7.29.4d; 2.29.2a, 4.16.18c; 7.93.3b, 4a | `דאגתנו`; `דאגה`; `את הדאגה (שלכם)` | `דאגה לנו`; `דאגה (לנו)`; `את הדאגה (לנו)` | ruling 7: *prámati* |
+| 2.41.6b | `אדוני המתן` | `אדוני הנטף` | ruling 9 |
+| 3.42.6c, 6.53.9c | `את חסדך / חסדו … מתחננים` | `על …` | ruling 10 |
+| 6.52.4a | `בהיוולדם` | `בהיוולדן` | ruling 14 |
+| 6.19.2b | `הרם` | `את הרם` | ruling 16; see below for 3.32.7b |
+| 6.39.1c | `מזה המתלווה, אֵל` | `אֵל, מזה המתלווה` | the vocative was heard as Soma's epithet |
+| 6.50.6b | `בנוסח חדש, המהלל,` | `המהלל, בנוסח חדש,` | "a new formulation that praises" |
+| 6.59.4b, 6.63.8c, 6.63.10d | `מגדלי הסדר`; `בעלי־הדבש`; `רבי־הנפלאות` | `(אתם) …` | heard of "those", of the praises, of the rakṣases |
+| 6.12.3d | `שאין לעצור אותו` | `שאין לחסום אותו` | *avartrá* had taken *ádhrigu*'s Hebrew; √*vr̥* is `חסם` |
+| 6.66.7d, 6.70.3b | `מצליחה`, `הוא מצליח` | `באה להצלחה`, `הוא בא להצלחה` | √*sādh* as 5.45.3c, 6.53.4c; `המצליח` is *kr̥tnú* |
+| 4.3.6a | `בגדלך` | `כשאתה גדל` | heard "in your size"; *vr̥dhasāná* as 6.12.3b (2.2.5c, the plural: `בַּגְּדֵלוֹת`) |
+| 5.58.5d | `*נדבקו יחד (?)*` | `*הוצמדו יחד (?)*` | √*myakṣ* as 6.11.5c, 6.29.2a, 3a, 6.50.5a |
+
+**Niqqud only (535 lines), by script, the unvocalized line unchanged:**
+- Second-person imperatives (396 lines; the tables of the scratch files list each): singulars heard as a noun, a passive participle or a past (`זְבַח`, `הָבֵא`, `הֱיֵה`, `שְׁמוֹר`, `הֲרוֹג`, `נְקוֹב`, `הוֹשֵׁט`, `הַעֲנֵק`, `חַלֵּק` …); plurals in `־ו` heard as a past (`שְׁתוּ`, `שִׁמְעוּ`, `עִזְרוּ`, `הָסִירוּ` …), but not where the line has `!` or `אתם`. Lines with a formula of §8 were skipped.
+- √*dhā*: `שָׂמוּ` ("his name"), `שַׂמְתָּ` ("that died"), `שָׂמָה`, `שָׂמִים` ("heaven"); √*bhū*: `נִהְיָה` 3rd / 2nd sg. ("we shall be"). `חָפֵץ` where it opens a phrase; `לַגָּדוֹל` (10 lines), `לִחְיוֹת`, `לָעַז`, `רֵעוּת` / `הָרֵעוּת` (7.18.10b, 15c, 7.28.4b), `הָעוֹבֵר` "the crosser" (3.24.1c, 4.20.1d, 4.40.3d, 6.15.3b).
+- 6.35–6.75, imperatives: 6.45.27a, 6.47.10d, 6.52.3d, 7b, 7c (with 2.41.13bc), 6.60.15d. The vocatives of 6.35–6.75 (257 lines read): the five lines in the table; no other lands on the wrong noun.
+
+**The rulings.** Done: 1–3, 5, 6, 7, 9, 10, 12–15.
+- **4:** done, and the same verb in seven more places. **1.32.6c is not changed:** the sense is "withstood", not "crossed", and the line is the dossier's. *duṣṭára* `שקשה לעבור עליו` and *átūrta* `שלא עברו עליו` stay: fixed adjectives in all the books.
+- **8:** no line changed. 3.32.8c, 6.44.24d and 6.47.4d (as 10.121.1c) stand in rows of past deeds: `החזיק`; 3.59.1b, 6.30.2b, 6.51.8b stand alone: `מחזיק`.
+- **11:** nothing to change.
+- **16:** 6.19.2b has `את הרם`; **3.32.7b stays**: there the object hangs on `זובחים … לאִינְדְּרָה` (7a), so `את` would be wrong. (My note to the coordinator had not looked at 3.32.7a.) The note of 6.19.2b says so.
+- **17:** no free word (`זריז` is *ajirá*, *jīrá*, *írya*; `חרוץ` *suprāvī́*; `מהיר` *āśú*; `נחפז` *bhuraṇyú*). *taráṇi* stays, vocalized `הֶחָשׁ`, `הֶחָשִׁים`, `חָשׁ` in every line, as 7.26.4b already was.
+
+**Lemma ↔ Hebrew.** Book 6 against Books 7, 2, 3, 4, 5: 73 lemmas whose Hebrew in Book 6 has nothing like it in the older books, 170 where it is their minority word, 112 Hebrew words with a new lemma in Book 6. The rest are splits of sense or recorded. **New to the record** – splits: √*tūrv* `גובר וגובר` (6.47.17b, beside √*tr̥̄* int. in 17d); *mahína* `הכביר` / *mā́hina* `העצום` (two lemmas).
+Collisions: *pratnavát*, *pūrvavát*, *pūrváthā* `כמו לפנים`; *muṣṭí* and *kāśí* `אגרוף`; *samára*, *saṃgá*, *sáṃgati* `מפגש`; *jū́rya* and √*vr̥dh*, √*jr̥̄* `זקן`; *vákṣas* and *ápsas* `חזה`; *tantí* and *pā́śa* `חבל`; √*bhañj* and √*bhid* `שבר`; *purudatra* and *bhūridā́tra* `רב־המתנות`; *vígra (?)* and *váyasvant* `רב־המרץ`; *klóśa* and *háva* `קריאה`.
+**Repeated pādas** (81 pairs of Book 6 that share all words but one, read by script): they differ only where the Sanskrit or the Hebrew syntax does.
+**Justified repeated-line differences left by `verify`** (number, gender, or a noun on the line-end): 2.40.1d = 3.17.4d; 3.35.6c = 10.14.5d; 3.1.21d = 3.59.4d = 6.47.13b = 10.14.6d; 3.53.7d = 7.103.10d; 3.54.11b = 3.56.5d; 4.38.7b = 7.19.2b; 4.7.4b = 5.23.1c; 4.32.12c = 5.79.6a; 5.9.3d = 6.16.40c; 5.25.9c = 6.61.9a; 5.72.1–3c; 7.38.6b = 7.52.3b; **new:** 3.32.7b = 6.19.2b.
+**Left to the coordinator:** §11.72 of `renderings.md` still has *avartrá* `שאין לעצור אותו`; the generated parallels tables (`parallels-index.md`, Book 7's `project.md`) still quote 7.29.4d with `דאגתנו`; the masculine Dawns in some older lines were not searched for; the prose and Upaniṣad files were not touched.
+
+`build` and `verify --strict` of RV2, RV3, RV4, RV5, RV6, RV7, RV10.18: problems 0. `check_bible_quotes.py` on the files touched: 0.
+
+**The coordinator's check of the pass (2026-12-23):** every distinct vocalized form (147) was read, and `נִהְיָה`, `שָׂמוּ`, `שַׂמְתָּ`, `שָׂמִים`, `שָׂמָה`, `הֱיֵה`, `הֱיוּ` were compared by script with the Zurich tag of their line. Corrected: twelve
+presents (*bhavati*, *bhavasi*) that the script had made pasts, `נִהְיָה` → `נִהְיֶה` (2.1.4b, 9c; 3.5.4a; 3.8.4b; 3.18.5b; 3.29.11b; 3.53.8a; 5.3.1b, 2a; 5.81.4d, 5b; 7.83.2b); `גְּבוֹר` → `גְּבַר`; `דְּחַף` → `דְּחֹף`; `מוּנָעי` → `מוּנָעֵי`.
+
 ## Parallels index
+Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
+
+### Parallels index (RV6.1)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 4a | padáṃ devásya námasā vyántaḥ | רודפים אחר עקבת הָאֵל בקידה, | `וְעִקְּבוֹתֶיךָ לֹא נֹדָעוּ` (תהלים עז:כ) | divergence | שם עקבות האל אינן נודעות, וכאן הכוהנים הולכים אחר עקבת האל ומשיגים בה תהילה. מוטיב משותף לתרבויות שלא נפגשו. |
+| 5d | pitā́ mātā́ sádam ín mā́nuṣāṇām | אב, אם, בכל עת, לבני האנוש. | `כְּרַחֵם אָב עַל-בָּנִים רִחַם יְהוָה עַל-יְרֵאָיו` (תהלים קג:יג); `כְּאִישׁ אֲשֶׁר אִמּוֹ תְּנַחֲמֶנּוּ כֵּן אָנֹכִי אֲנַחֶמְכֶם` (ישעיהו סו:יג) | divergence | שם דימוי ("כ־"), כאן זיהוי: האש **היא** האב והאם. קרוב יותר נוסח התפילות החתיות לאל השמש, "של האדם העשוק והיתום – אב ואם אתה". מוטיב משותף, לא מקור. |
+| 6d | úpa jñubā́dho námasā sadema | דוחקי־ברכיים, בקידה, נשב נא קרוב. | `בֹּאוּ נִשְׁתַּחֲוֶה וְנִכְרָעָה נִבְרְכָה` (תהלים צה:ו) | equivalent | כריעה על הברכיים לפני האל. מוטיב משותף. |
+
+### Parallels index (RV6.2)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 5d | kṣáyam agne śatā́yuṣam | דירה, אַגְנִי, בת מאה שנות־חיים. | `כִּי הַנַּעַר בֶּן מֵאָה שָׁנָה יָמוּת` (ישעיהו סה:כ) | equivalent | מאה שנים כמידת החיים השלמים. מוטיב משותף. |
+| 6a | tveṣás te dhūmá r̥ṇvati | העשן הסוער שלך קם, | `וַיַּעַל עֲשָׁנוֹ כְּעֶשֶׁן הַכִּבְשָׁן` (שמות יט:יח) | divergence | שם העשן עולה כי האל ירד באש; כאן העשן עולה מן האל, שהוא האש. |
+
+### Parallels index (RV6.3)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 4c | vijéhamānaḥ paraśúr ná jihvā́ṃ | משרבב כמו גרזן את הלשון, | `לְשׁוֹן אֵשׁ` (ישעיהו ה:כד) | equivalent | הלהבה כלשון, בשתי תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.4)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.5)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.6)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1c | vr̥ścádvanaṃ kr̥ṣṇáyāmaṃ rúśantaṃ | אל כורת־היערות, ששחורה נסיעתו, הזוהר, | `כְּאֵשׁ תִּבְעַר-יָעַר וּכְלֶהָבָה תְּלַהֵט הָרִים` (תהלים פג:טו) | equivalent | שריפת היער ככוח שאין לעצור. שם דימוי לאל הרודף אויבים; כאן האש עצמה היא האל. מוטיב משותף. |
+| 4b | kṣā́ṃ vápanti víṣitāso áśvāḥ | מגלחים את התבל – הסוסים המוּתָּרִים – | `יְגַלַּח אֲדֹנָי בְּתַעַר הַשְּׂכִירָה` (ישעיהו ז:כ) | divergence | גם שם גילוח הוא חורבן ארץ, אבל התער הוא מלך אשור והמגולח הוא אדם. כאן האש מגלחת את התבל מצמחיה. מוטיב משותף לתרבויות שלא נפגשו. |
+| 5a | ádha jihvā́ pāpatīti prá vŕ̥ṣṇo | ואז לשון הפר עפה ועפה קדימה, | `כֶּאֱכֹל קַשׁ לְשׁוֹן אֵשׁ` (ישעיהו ה:כד) | equivalent | לשון האש. כאן הלשון היא של הפר. |
+
+### Parallels index (RV6.7)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 2a | nā́bhiṃ yajñā́nāṃ sádanaṃ rayīṇā́m | אֶל טבור הזבחים, מושב העושרים, | `יֹשְׁבֵי עַל טַבּוּר הָאָרֶץ` (יחזקאל לח:יב) | divergence | שם הטבור הוא מקום בארץ; כאן הטבור הוא האש, מרכז הזבחים. מוטיב משותף. |
+| 4b | śíśuṃ ná devā́ abhí sáṃ navante | הָאֵלִים, כמו אֶל תינוק, צועקים יחד; | `וַיָּרִיעוּ כָּל-בְּנֵי אֱלֹהִים` (איוב לח:ז) | divergence | גם שם צווחת בני האל מלווה התחלה, ייסוד הארץ; כאן היא באה בלידת האש, "כמו אֶל תינוק". מוטיב משותף. |
+| 6a | vaiśvānarásya vímitāni cákṣasā | בעין של וַאישְׁוָנָרָה מדודים לרווחה | `וְשָׁמַיִם בַּזֶּרֶת תִּכֵּן` (ישעיהו מ:יב) | divergence | שם מודדים את השמים בכף יד, בשאלה שתשובתה "אין איש"; כאן הם מדודים בעינו של וַאישְׁוָנָרָה. מוטיב משותף: העולם הוא דבר שנמדד. |
+| 7a | ví yó rájāṃsy ámimīta sukrátur | אשר מדד לרווחה את המרחבים, טוב־הרצון, | `מִי-שָׂם מְמַדֶּיהָ כִּי תֵדָע` (איוב לח:ה) | divergence | שם שאלה לאדם; כאן תשובה ששמה אַגְנִי. מוטיב משותף. |
+
+### Parallels index (RV6.8)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 3b | -antarvā́vad akr̥ṇoj jyótiṣā támaḥ | עשה, באור, את החושך *פנימה (?)*, | `וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ` (בראשית א:ד) | divergence | שם האור והחושך מובדלים; כאן האור עושה משהו לחושך עצמו: מכניס אותו פנימה, או ממלא אותו. מוטיב משותף, לא מקור. |
+| 3c | ví cármaṇīva dhiṣáṇe avartayad | גלגל לרווחה, כמו שני עורות, את שתי הדְּהִישַׁנוֹת; | `נוֹטֶה שָׁמַיִם כַּיְרִיעָה` (תהלים קד:ב) | equivalent | פריסת העולם כמו בד או עור. שם האל פורש את השמים; כאן האש מגלגלת לרווחה את שמים וארץ. מוטיב משותף. |
+
+### Parallels index (RV6.9)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1a | áhaś ca kr̥ṣṇám áhar árjunaṃ ca | היום השחור והיום הלבן | `וַיְהִי עֶרֶב וַיְהִי בֹקֶר יוֹם אֶחָד` (בראשית א:ה) | divergence | גם שם היממה בנויה משני חצאים; אבל שם הלילה אינו נקרא "יום", וכאן יש יום שחור ויום לבן, ושניהם "יום". מוטיב משותף לתרבויות שלא נפגשו. |
+| 2a | nā́háṃ tántuṃ ná ví jānāmy ótuṃ | לא את החוט, לא את הָעֵרֶב אני מכיר, | `הִנֵּה לֹא יָדַעְתִּי דַּבֵּר כִּי נַעַר אָנֹכִי` (ירמיהו א:ו) | divergence | מי שצריך לדבר אומר שאינו יודע. שם האל שם את הדיבור בפיו; כאן איש אינו עונה לדובר. מוטיב משותף. |
+| 6b | vī̀dáṃ jyótir hŕ̥daya ā́hitaṃ yát | לכל עבר – האור הזה, המושם בלב; | `נֵר יְהוָה נִשְׁמַת אָדָם חֹפֵשׂ כָּל-חַדְרֵי-בָטֶן` (משלי כ:כז) | divergence | גם שם אור ואדם. שם הנר הוא של האל, והוא מחפש פנימה; כאן האור מושם "בלב", והוא יוצא לכל עבר. מוטיב משותף. |
+| 7b | tvā́m agne támasi tasthivā́ṃsam | לך, אַגְנִי, העומד בחושך. | `וּמֹשֶׁה נִגַּשׁ אֶל הָעֲרָפֶל אֲשֶׁר שָׁם הָאֱלֹהִים` (שמות כ:יז) | equivalent | האל שוהה בחושך, ומי שקרב אליו ירא. מוטיב משותף, לא מקור. |
+
+### Parallels index (RV6.10)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 4c | ádha bahú cit táma ū́rmyāyās | ואז אף דרך החושך הרב של הלילה – | `הָעָם הַהֹלְכִים בַּחֹשֶׁךְ רָאוּ אוֹר גָּדוֹל` (ישעיהו ט:א) | equivalent | אור הנראה מתוך חושך. כאן הדברים כפשוטם: אש בלילה. מוטיב משותף. |
+
+### Parallels index (RV6.11)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 3d | mádhu chandó bhánati rebhá iṣṭaú | מכריז דבש, ה*מזמר (?)*, הרונן, בחיפוש. | `צוּף-דְּבַשׁ אִמְרֵי-נֹעַם` (משלי טז:כד) | equivalent | הדיבור הוא דבש. מוטיב משותף. |
+
+### Parallels index (RV6.12)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1d | dūrā́t sū́ryo ná śocíṣā tatāna | מרחוק, כמו השמש, נפרש בבערה. | `וְהוּא כְּחָתָן יֹצֵא מֵחֻפָּתוֹ; יָשִׂישׂ כְּגִבּוֹר לָרוּץ אֹרַח` (תהלים יט:ו) | equivalent | השמש כרץ בדרכו. כאן האש כמו השמש, ובבית 5 היא הרצה. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.13)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 5d | váyo vŕ̥kāyāráye jásuraye | מרץ לזאב, לָאָרִי הרעב. | `הַכְּפִירִים שֹׁאֲגִים לַטָּרֶף; וּלְבַקֵּשׁ מֵאֵל אָכְלָם` (תהלים קד:כא) | equivalent | האל מאכיל גם את הטורף. שם זה סדר העולם, וכאן זו כנראה הנמקה: אם אפילו לזאב, קל וחומר לנו. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.14)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1c | bhásan nú ṣá prá pūrvyáḥ- | עתה הוא, הקדום, ילעס קדימה, | `נִמְצְאוּ דְבָרֶיךָ וָאֹכְלֵם וַיְהִי דְבָרְיךָ (דְבָרְךָ) לִי לְשָׂשׂוֹן` (ירמיהו טו:טז) | equivalent | הדברים שהאל נתן נאכלים. המקבילה תלויה בקריאה שהמושא הוא ההגות. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.15)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 8a | tvā́ṃ dūtám agne amŕ̥taṃ yugé-yuge | אותך, אַגְנִי, בן־האלמוות, לשליח, עידן אחר עידן, | `עֹשֶׂה מַלְאָכָיו רוּחוֹת; מְשָׁרְתָיו אֵשׁ לֹהֵט` (תהלים קד:ד) | equivalent | האש כשליח. שם היא משרתת של האל; כאן השליח הוא אל בעצמו. מוטיב משותף של תרבויות שלא נפגשו. |
+| 8c | devā́saś ca mártāsaś ca jā́gr̥viṃ | הָאֵלִים וגם בני התמותה – את הער, | `הִנֵּה לֹא-יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל` (תהלים קכא:ד) | equivalent | השומר הער, כמו "לשומר" של 8b ו"הער" של 8c. מוטיב משותף. |
+| 19c | asthūrí no gā́rhapatyāni santu | לא של סוס אחד יהיו אדנויות־הבית שלנו; | `טוֹבִים הַשְּׁנַיִם מִן הָאֶחָד` (קהלת ד:ט) | equivalent | האחד לבדו הוא חיסרון. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.16)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 38a | úpa chāyā́m iva ghŕ̥ṇer | כמו אל צל מן החום | `מַחְסֶה מִזֶּרֶם צֵל מֵחֹרֶב` (ישעיהו כה:ד) | equivalent | האל כמחסה וכצל בחום, ושתי המלים יחד גם שם. כאן הפרדוקס: המחסה מן החום הוא האש. מוטיב משותף של תרבויות שלא נפגשו. |
+| 46d | uttānáhasto námasā́ vivāset | פשוט־ידיים, בקידה, יבקש נא לזכות. | `שִׁטַּחְתִּי אֵלֶיךָ כַפָּי` (תהלים פח:י) | equivalent | הידיים הפשוטות בתפילה. מוטיב משותף. |
+| 47c | té te bhavantūkṣáṇaḥ- | אלה יהיו לך שוורים, | `וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ` (הושע יד:ג); `וְתִיטַב לַיהוָה מִשּׁוֹר פָּר` (תהלים סט:לב) | equivalent | דיבור במקום פרים. המקבילה תלויה בקריאה הראשונה. שם הדיבור עדיף על השור, וכאן הוא "יהיה" לשוורים. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.17)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 9b | dvitā́namad bhiyásā svásya manyóḥ | התכופפו שוב הלאה, בפחד הכעס שלך, | `עַמּוּדֵי שָׁמַיִם יְרוֹפָפוּ; וְיִתְמְהוּ מִגַּעֲרָתוֹ` (איוב כו:יא) | equivalent | השמים נבהלים מכעס האל הלוחם, ומיד אחר כך, גם באיוב (כו:יג), הנחש. מוטיב משותף של תרבויות שלא נפגשו. |
+| 13d | ā́ bráhma návyam ávase vavr̥tyāt | יפנה נא הנה הנוסח החדש, לעזרה. | `שִׁירוּ לַיהוָה שִׁיר חָדָשׁ` (תהלים צו:א) | equivalent | לאל הלוחם אומרים דבר חדש. כאן הנוסח החדש צריך להביא את האל. מוטיב משותף. |
+
+### Parallels index (RV6.18)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 3c | ásti svin nú vīryàṃ tát ta indra | האם יש עתה, אִינְדְּרָה, הגבורה הזאת שלך? | `וְאַיֵּה כָל נִפְלְאֹתָיו אֲשֶׁר סִפְּרוּ לָנוּ אֲבוֹתֵינוּ` (שופטים ו:יג) | equivalent | ספק בגבורות האל שמספרים עליהן. מוטיב משותף של תרבויות שלא נפגשו. |
+| 12c | nā́sya śátrur ná pratimā́nam asti | אין לו אויב, אין שקול (לו), | `כִּי מִי בַשַּׁחַק יַעֲרֹךְ לַיהוָה` (תהלים פט:ז) | equivalent | אין מי שישווה לו. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.19)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 3c | yūthéva paśváḥ paśupā́ dámūnāḥ- | כמו שומר־בהמות אל עדרי הבהמה, שוכן־הבית, | `הִנְנִי אָנִי וְדָרַשְׁתִּי אֶת צֹאנִי` (יחזקאל לד:יא) | equivalent | האל כרועה הפונה אל עדרו. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.20)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 12c | prá yát samudrám áti śūra párṣi | כאשר קדימה מעבר לים, גיבור, תעביר, | `הַנּוֹתֵן בַּיָּם דָּרֶךְ וּבְמַיִם עַזִּים נְתִיבָה` (ישעיהו מג:טז) | equivalent | האל מעביר עמים במים. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.21)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 4a | yás tā́ cakā́ra sá kúha svid índraḥ | היכן הוא אִינְדְּרָה, שעשה את אלה? | `כָּל-הַיּוֹם אַיֵּה אֱלֹהֶיךָ` (תהלים מב:ד) | equivalent | "היכן האל?" שם שואלים האחרים, וכאן שואל המשורר עצמו. מוטיב משותף של תרבויות שלא נפגשו. |
+| 8c | tváṃ hy ā̀píḥ pradívi pitr̥̄ṇā́ṃ | כי אתה ידיד האבות מימי קדם, | `אֲבוֹתֵינוּ סִפְּרוּ-לָנוּ: פֹּעַל פָּעַלְתָּ בִימֵיהֶם בִּימֵי קֶדֶם` (תהלים מד:ב) | equivalent | האל שעזר לאבות, והדור הזה מבקש אותו דבר. מוטיב משותף. |
+| 10d | ná tvā́vām̐ anyó amr̥ta tvád asti | אין אחר כמוך, בן־האלמוות, מלבדך. | `כִּי אֵין כָּמוֹךָ וְאֵין אֱלֹהִים זוּלָתֶךָ` (שמואל ב ז:כב) | equivalent | גם שם שתי השלילות יחד, "כמוך" ו"זולתך". כאן יש אלים אחרים (בית 9), והשורה משבחת אחד מהם. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.22)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 2a | tám u naḥ pū́rve pitáro návagvāḥ | אליו אכן אבותינו הקדמונים, הַנַּוַגְוָה, | `אֱלֹהִים בְּאָזְנֵינוּ שָׁמַעְנוּ אֲבוֹתֵינוּ סִפְּרוּ-לָנוּ` (תהלים מד:ב) | equivalent | הפנייה אל האל נשענת על האבות. כאן האבות הם משוררים. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.23)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.24)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 5a | anyád adyá kárvaram anyád u śvó | פעולה אחת היום, ואחרת מחר; | `הִנְנִי עֹשֶׂה חֲדָשָׁה עַתָּה תִצְמָח` (ישעיהו מג:יט) | equivalent | גם שם המעשה הבא אינו חוזר על הקודם. כאן זה כך בכל יום. מוטיב משותף של תרבויות שלא נפגשו. |
+| 7a | ná yáṃ járanti śarádo ná mā́sāḥ- | אשר לא הסתווים מזקינים אותו, לא החודשים, | `וְאַתָּה-הוּא; וּשְׁנוֹתֶיךָ לֹא יִתָּמּוּ` (תהלים קב:כח) | equivalent | הזמן אינו פוגע באל. שם הוא אינו משתנה; כאן הוא עוד גדל, בשבח שבני־אדם נותנים לו. מוטיב משותף של תרבויות שלא נפגשו. |
+| 8c | ájrā índrasya giráyaś cid r̥ṣvā́ḥ- | מישורים הם לאִינְדְּרָה אף ההרים הנישאים, | `וְכָל הַר וְגִבְעָה יִשְׁפָּלוּ` (ישעיהו מ:ד) | equivalent | גם שם ההר נעשה דרך ישרה בבוא האל. כאן ההרים אינם זזים; לו הם מישור. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.25)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 5b | ná tvā yodhó mányamāno yuyódha | לא לוחם החושב (עצמו גיבור) נלחם בך; | `לֹא-אַכְזָר כִּי יְעוּרֶנּוּ; וּמִי הוּא לְפָנַי יִתְיַצָּב` (איוב מא:ב) | equivalent | גם שם אין גיבור שיעמוד מול הָאֵל. מוטיב משותף של תרבויות שלא נפגשו. |
+| 7a | ádha smā te carṣaṇáyo yád éjān | ואז, כאשר העמים שלך ירטטו, | `שָׁמְעוּ עַמִּים יִרְגָּזוּן` (שמות טו:יד) | divergence | שם רועדים העמים האחרים; כאן רוטטים העמים של האל עצמו, והוא מתבקש לחלץ אותם. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.26)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 6b | dabhī́taye cúmurim indra siṣvap | למען דַּבְּהִיטִי את צ'וּמוּרִי, אִינְדְּרָה, הרדמת; | `אֶשְׁתּוֹלְלוּ אַבִּירֵי לֵב נָמוּ שְׁנָתָם` (תהלים עו:ו) | equivalent | גם שם האל מנצח בשינה הנופלת על הלוחמים. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.27)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 4c | vájrasya yát te níhatasya śúṣmāt | כאשר מסַעַר הוַגְ'רָה שלך, שהונחתה, | — | equivalent | `וַיַּרְעֵם יְהוָה בְּקוֹל גָּדוֹל בַּיּוֹם הַהוּא עַל פְּלִשְׁתִּים וַיְהֻמֵּם` (שמואל־א ז:י) – גם שם הרעש מן השמים שובר את האויב בקרב. כאן הרעש הוא של נשק. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.28)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 2b | úpéd dadāti ná svám muṣāyati | עוד נותן הוא, אכן, לא בוזז את (רכושו) שלו. | `יֵשׁ מְפַזֵּר וְנוֹסָף עוֹד` (משלי יא:כד) | equivalent | גם שם הנותן מקבל יותר. כאן האל הוא המוסיף. מוטיב משותף של תרבויות שלא נפגשו. |
+| 5a | gā́vo bhágo gā́va índro me achān | הפרות – בְּהַגָה, הפרות – אִינְדְּרָה, נראו לי; | — | divergence | `וַיַּעַשׂ שְׁנֵי עֶגְלֵי זָהָב; וַיֹּאמֶר אֲלֵהֶם רַב לָכֶם מֵעֲלוֹת יְרוּשָׁלִַם הִנֵּה אֱלֹהֶיךָ יִשְׂרָאֵל` (מלכים־א יב:כח) – שם צלמי בקר מוצגים כאל, והספר מגנה זאת; כאן פרות חיות, שחולבים אותן, הן האל, והמשורר משבח. מוטיב משותף של תרבויות שלא נפגשו. |
+| 7b | śuddhā́ apáḥ suprapāṇé píbantīḥ | שותות מים נקיים במקום־שתייה טוב, – | `בִּנְאוֹת דֶּשֶׁא יַרְבִּיצֵנִי; עַל-מֵי מְנֻחוֹת יְנַהֲלֵנִי` (תהלים כג:ב) | divergence | גם שם מרעה, מים טובים וביטחון. שם הצאן הוא משל לאדם; כאן הפרות הן פרות. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.29)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 3d | svàr ṇá nr̥tav iṣiró babhūtha | כאור, רקדן, היית מרענן. | `וְנֹגַהּ כָּאוֹר תִּהְיֶה קַרְנַיִם מִיָּדוֹ לוֹ` (חבקוק ג:ד) | equivalent | גם שם האל הלוחם נראה כאור, וידו מתוארת. כאן הוא גם רקדן בגלימה. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.30)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1d | ardhám íd asya práti ródasī ubhé | רק חציו – כנגד שתי המחצות, שתיהן. | — | equivalent | `הִנֵּה הַשָּׁמַיִם וּשְׁמֵי הַשָּׁמַיִם לֹא יְכַלְכְּלוּךָ` (מלכים־א ח:כז) – גם שם השמים קטנים מן האל. כאן זו השוואה בין גופים: חצי האל כנגד שני חצאי העולם. מוטיב משותף של תרבויות שלא נפגשו. |
+| 2b | yā́ni dādhā́ra nákir ā́ mināti | את אשר הוא מחזיק, אין מי שמפר. | `חָק-נָתַן וְלֹא יַעֲבוֹר` (תהלים קמח:ו) | equivalent | גם שם מה שהאל קבע בטבע אינו מופר. מוטיב משותף של תרבויות שלא נפגשו. |
+| 4a | satyám ít tán ná tvā́vām̐ anyó asti- | אמת, אכן, הדבר: אין אחר שכמותך, | — | equivalent | `אֵין כָּמוֹךָ אֱלֹהִים בַּשָּׁמַיִם מִמַּעַל וְעַל הָאָרֶץ מִתָּחַת` (מלכים־א ח:כג) – גם שם אין מי שדומה לאל. כאן זה נאמר לאחד מאלים רבים. מוטיב משותף של תרבויות שלא נפגשו. |
+| 5a | tvám apó ví dúro víṣūcīr | אתה – את המים, את הדלתות, לרווחה, לכל עבר; | `וַיָּסֶךְ בִּדְלָתַיִם יָם` (איוב לח:ח) | divergence | גם שם מים ודלתות, אבל שם האל סוגר את הים, וכאן הוא פותח. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.31)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1b | ā́ hástayor adhithā indra kr̥ṣṭī́ḥ | בשתי ידיך שַׂמְתָּ, אִינְדְּרָה, את האומות; | `אֲשֶׁר בְּיָדוֹ מֶחְקְרֵי-אָרֶץ` (תהלים צה:ד) | equivalent | גם שם העולם ביד האל. כאן אלה העמים, הנתונים בשתי ידיו בעודם מתנצחים ביניהם. מוטיב משותף של תרבויות שלא נפגשו. |
+| 2a | tvád bhiyéndra pā́rthivāni víśvā- | מִפַּחַד מפניך, אִינְדְּרָה, כל הארציים, | `הָרִים רָעֲשׁוּ מִמֶּנּוּ` (נחום א:ה) | equivalent | גם שם ההרים והתבל נעים מפני האל הבא. מוטיב משותף של תרבויות שלא נפגשו. |
+| 3d | muṣāyáś cakrám áviver ápāṃsi | את הגלגל בזזת, פעלת את המפעלים. | `וַיִּדֹּם הַשֶּׁמֶשׁ וְיָרֵחַ עָמָד עַד יִקֹּם גּוֹי אֹיְבָיו` (יהושע י:יג) | divergence | גם שם הקרב נוגע במהלך השמש. שם היא נעצרת, וכאן האל נוטל את גלגלה. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.32)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 5d | divé-dive viviṣur apramr̥ṣyám | הבלתי־נשכח, יום יום הם פועלים. | `כָּל הַנְּחָלִים הֹלְכִים אֶל הַיָּם וְהַיָּם אֵינֶנּוּ מָלֵא` (קהלת א:ז) | equivalent | גם שם המים הולכים תמיד אל יעדם. שם זה סימן שאין חדש, וכאן זו מלאכה שאינה נשכחת. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.33)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.34)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 4c | jánaṃ ná dhánvann abhí sáṃ yád ā́paḥ | כמו אל איש במדבר, כאשר המים (באים) אליו יחד, | `צָמְאָה לְךָ נַפְשִׁי כָּמַהּ לְךָ בְשָׂרִי; בְּאֶרֶץ-צִיָּה וְעָיֵף בְּלִי-מָיִם` (תהלים סג:ב) | divergence | שם האדם צמא במדבר, והאל הוא המים. כאן האל הוא האיש במדבר, והזבחים וההזמנות של בני־האדם הם המים. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.35)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1a | kadā́ bhuvan ráthakṣayāṇi bráhma | מתי יהיו הנוסחים שוכני־מרכבה, | `מָתַי אָבוֹא; וְאֵרָאֶה פְּנֵי אֱלֹהִים` (תהלים מב:ג) | divergence | שם האדם שואל מתי יבוא הוא אל האל. כאן, שמונה פעמים בשלושה בתים, השאלה היא מתי ייתן האל, ומתי יבוא (3d). מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.36)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 4d | éko víśvasya bhúvanasya rā́jā | (אתה) המלך האחד של כל ההוויה. | `כִּי מֶלֶךְ כָּל-הָאָרֶץ אֱלֹהִים` (תהלים מז:ח) | equivalent | גם שם האל הוא מלך הכל. כאן זה אחד מאלים רבים. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.37)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1c | kīríś cid dhí tvā hávate svàrvān | כי אף הדל בעל־האור קורא לך; | `זֶה עָנִי קָרָא וַיהוָה שָׁמֵעַ` (תהלים לד:ז) | equivalent | גם שם העני הוא הקורא. כאן קוראים לאל כדי שיבוא לשתות. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.38)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.39)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 3a | ayáṃ dyotayad adyúto vy àktū́n | זה הבריק לרווחה את הלילות חסרי־הברק, | `וְלַיְלָה כַּיּוֹם יָאִיר` (תהלים קלט:יב) | divergence | שם הלילה מאיר לפני האל עצמו. כאן המשקה הוא שהבריק את הלילות. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.40)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.41)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.42)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.43)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.44)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 10c | nákir āpír dadr̥śe martyatrā́ | אין ידיד נראה בקרב בני־התמותה; | `אַל תִּבְטְחוּ בִנְדִיבִים בְּבֶן אָדָם שֶׁאֵין לוֹ תְשׁוּעָה` (תהלים קמו:ג) | equivalent | גם שם אין עוזר בין בני האדם. שם זה לקח; כאן זו טענה שנאמרת לאל, אם הוא "מדרבן־העלוב". מוטיב משותף של תרבויות שלא נפגשו. |
+| 23b | ayáṃ sū́rye adadhāj jyótir antáḥ | זה שָׂם אור בתוך השמש, | `וַיִּתֵּן אֹתָם אֱלֹהִים בִּרְקִיעַ הַשָּׁמָיִם לְהָאִיר עַל הָאָרֶץ` (בראשית א:יז) | divergence | שם האל נותן את המאורות ברקיע. כאן הסוֹמָה, משקה שהוא אל, שם אור בתוך השמש. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.45)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 2c | índro jétā hitáṃ dhánam | כובש אִינְדְּרָה את ההון המוצב. | `לֹא לַקַּלִּים הַמֵּרוֹץ` (קהלת ט:יא) | equivalent | גם שם המהיר אינו המנצח. שם זה עניין של עת ופגע; כאן האל הוא שכובש, אף בסוס איטי. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.46)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 11c | yád antárikṣe patáyanti parṇíno | כאשר בחלל האוויר עפים בעלי־הנוצות, | `מֵחֵץ יָעוּף יוֹמָם` (תהלים צא:ה) | equivalent | גם שם האל הוא מחסה מפני מה שעף באוויר. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.47)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 8a | urúṃ no lokám ánu neṣi vidvā́n | אל עולם רחב הַנְהֵג אותנו, (אתה) היודע, | `וַיּוֹצִיאֵנִי לַמֶּרְחָב` (תהלים יח:כ) | equivalent | גם שם האל מוציא למקום רחב. שם זה סיפור; כאן זו בקשה. מוטיב משותף של תרבויות שלא נפגשו. |
+| 15d | kr̥ṇóti pū́rvam áparaṃ śácībhiḥ | הוא עושה את הקודם למאוחר, ביכולות. | `מַשְׁפִּיל אַף מְרוֹמֵם` (שמואל א ב:ז) | equivalent | גם שם האל הופך את סדר בני האדם. כאן הוא עושה זאת כמי שהולך, ובלי טעם מוסרי. מוטיב משותף של תרבויות שלא נפגשו. |
+| 18a | rūpáṃ-rūpam prátirūpo babhūva | לכל צורה וצורה נִהְיָה תואם; | `לֹא רְאִיתֶם כָּל תְּמוּנָה` (דברים ד:טו) | divergence | שם לאל לא נראתה שום צורה. כאן האל לובש כל צורה, כדי שיביטו בה. מוטיב משותף של תרבויות שלא נפגשו. |
+| 20b | urvī́ satī́ bhū́mir aṃhūraṇā́bhūt | האדמה, אף שהיא רחבה, נעשתה צרה. | `מִן הַמֵּצַר קָרָאתִי יָּהּ; עָנָנִי בַמֶּרְחָב יָהּ` (תהלים קיח:ה) | divergence | אותו ניגוד של צר ורחב. שם נענה הקורא; כאן האדמה הרחבה עצמה נעשתה צרה, והדרך עוד מתבקשת. מוטיב משותף של תרבויות שלא נפגשו. |
+| 29b | purutrā́ te manutāṃ víṣṭhitaṃ jágat | במקומות רבים יחשוב עליך העומד (וגם) הנע! | `וַהֲרֵעֹתֶם בַּחֲצֹצְרֹת; וְנִזְכַּרְתֶּם` (במדבר י:ט) | equivalent | גם שם קול כלי במלחמה מעלה זיכרון. שם האל זוכר את העם; כאן העולם יחשוב על התוף. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.48)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 22a | sakŕ̥d dha dyaúr ajāyata | פעם אחת נולדו השמים, | `מַה שֶּׁהָיָה הוּא שֶׁיִּהְיֶה` (קהלת א:ט) | divergence | שם הכל חוזר. כאן השמים, האדמה וחלב פְּרִשְׁנִי היו פעם אחת, ואין אחריהם. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.49)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 6a | párjanyavātā vr̥ṣabhā pr̥thivyā́ḥ | פַּרְגַ'נְיָה ורוּחַ, שני פרי הארץ, | `בְּרָקִים לַמָּטָר עָשָׂה; מוֹצֵא רוּחַ מֵאוֹצְרוֹתָיו` (תהלים קלה:ז) | equivalent | גם שם הגשם והרוח יחד. שם האל מוציא את הרוח; כאן הגשם והרוח הם עצמם האלים. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.50)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 7c | yūyáṃ hí ṣṭhā́ bhiṣájo mātŕ̥tamāḥ- | כי אתם הרופאים האימהיים ביותר, | `הָרֹפֵא לִשְׁבוּרֵי לֵב` (תהלים קמז:ג) | divergence | שם האל הוא הרופא. כאן המים עצמם רופאים ואימהות. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.51)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 7a | mā́ va éno anyákr̥tam bhujema | אַל נשלם על עוון כלפיכם שעשה אחר, | `לֹא יֹאמְרוּ עוֹד אָבוֹת אָכְלוּ בֹסֶר; וְשִׁנֵּי בָנִים תִּקְהֶינָה` (ירמיהו לא:כח) | equivalent | גם שם רוצים שאיש לא יישא במה שעשה אחר. שם זו הבטחה לימים הבאים; כאן זו בקשה בפי המתפלל. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.52)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 5b | páśyema nú sū́ryam uccárantam | נראה נא עתה את השמש כשהוא עולה! | `וְטוֹב לַעֵינַיִם לִרְאוֹת אֶת הַשָּׁמֶשׁ` (קהלת יא:ז) | equivalent | גם שם לראות את השמש הוא לחיות. כאן זו בקשה מאדון הטוב. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.53)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 3c | paṇéś cid ví mradā mánaḥ | רַכֵּךְ אף את מחשבתו של הַפַּנִי! | `וְאֵל הֵרַךְ לִבִּי` (איוב כג:טז) | equivalent | גם שם אֵל מרכך לב של אדם, מפחד; כאן מרככים מחשבה כדי שתיתן. מוטיב משותף של תרבויות שלא נפגשו. |
+| 5b | ā́rayā hŕ̥dayā kave | במרצע את הלבבות, משורר; | `וְרָצַע אֲדֹנָיו אֶת אָזְנוֹ בַּמַּרְצֵעַ` (שמות כא:ו) | divergence | אותו כלי של בית מנקב גוף של אדם: שם אוזן, במעשה של חוק; כאן לב, בבקשה מאֵל. התרבויות לא נפגשו. |
+| 7b | paṇīnā́ṃ hŕ̥dayā kave | את לבבות הַפַּנִי, משורר; | `וְאֶקְרַע סְגוֹר לִבָּם` (הושע יג:ח) | equivalent | גם שם אֵל קורע את הלב, כדוב שַׁכּוּל, ומי שנקרע הוא עמו. כאן המשורר מבקש זאת על אחרים. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.54)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1c | yá evédám íti brávat | אשר יאמר: "ממש זה!" | `וְלָאֲתֹנוֹת הָאֹבְדוֹת לְךָ הַיּוֹם שְׁלֹשֶׁת הַיָּמִים אַל תָּשֶׂם אֶת לִבְּךָ לָהֶם כִּי נִמְצָאוּ` (שמואל א ט:כ) | equivalent | גם שם הולכים אל מי שיודע, והוא אומר היכן הבהמות. מוטיב משותף של תרבויות שלא נפגשו. |
+| 7a | mā́kir neśan mā́kīṃ riṣat- | אַל תֹּאבַד אף אחת, אַל תיזוק אף אחת, | `אֶת הָאֹבֶדֶת אֲבַקֵּשׁ וְאֶת הַנִּדַּחַת אָשִׁיב וְלַנִּשְׁבֶּרֶת אֶחֱבֹשׁ` (יחזקאל לד:טז) | equivalent | גם שם אֵל הוא רועה, והסכנות הן אותן סכנות: ללכת לאיבוד ולהישבר. שם הצאן הוא העם; כאן הפרות הן פרות. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.55)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 4c | svásur yó jārá ucyáte | אשר נאמר (עליו) "מאהב אחותו". | `עֶרְוַת אֲחוֹתְךָ בַת אָבִיךָ אוֹ בַת אִמֶּךָ` (ויקרא יח:ט) | divergence | שם הקרבה הזאת אסורה על בני אדם; כאן היא כינוי שבח של אֵל. ב־10.10 יָמִי מבקשת אותה ויָמָה מסרב. התרבויות לא נפגשו. |
+
+### Parallels index (RV6.56)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.57)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.58)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.59)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.60)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.61)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 2b | sā́nu girīṇā́ṃ taviṣébhir ūrmíbhiḥ | את רכס ההרים, בגלים עצומים. | `נְהָרוֹת תְּבַקַּע אָרֶץ` (חבקוק ג:ט) | equivalent | גם שם כוח אלוהי בוקע את הארץ בנהרות; כאן הנהר עצמו הוא האֵלָה. מוטיב משותף של תרבויות שלא נפגשו. |
+| 3d | viṣám ebhyo asravo vājinīvati | רעל להם הזרמת, בעלת סוסות־הפרס. | `וַיַּשְׁקֵנוּ מֵי רֹאשׁ` (ירמיהו ח:יד) | equivalent | גם שם אֵל משקה מים מורעלים; שם את עמו, כאן את מגני־הָאֵלִים. מוטיב משותף של תרבויות שלא נפגשו. |
+| 14d | mā́ tvát kṣétrāṇy áraṇāni ganma | אַל נלך ממך אל שדות זרים! | `עַל אַדְמַת נֵכָר` (תהלים קלז:ד) | divergence | שם השרים כבר יושבים בגולה, ליד נהרות זרים; כאן מבקשים מן הנהר עצמו שלא ללכת ממנו אל שדות זרים. התרבויות לא נפגשו. |
+
+### Parallels index (RV6.62)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 6a | tā́ bhujyúṃ víbhir adbhyáḥ samudrā́t | אתם את בְּהוּגְ'יוּ, בעופות, מן המים, מן הים, | `יַמְשֵׁנִי מִמַּיִם רַבִּים` (תהלים יח:יז) | equivalent | גם שם אֵל מוציא אדם מן המים; כאן אלה שניים, ובעופות. מוטיב משותף של תרבויות שלא נפגשו. |
+| 7b | śrutáṃ hávaṃ vr̥ṣaṇā vadhrimatyā́ḥ | שמעתם, הפרים, את קריאת וַדְהְרִימַטִי, | `וַיִּשְׁמַע אֵלֶיהָ` (בראשית ל:כב) | equivalent | גם שם אֵל שומע לאישה בלי ילדים; כאן לא נאמר מה ביקשה. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.63)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.64)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 6a | út te váyaś cid vasatér apaptan | אף העופות עפו מעלה ממקום־הלינה, | `תִּזְרַח הַשֶּׁמֶשׁ יֵאָסֵפוּן` (תהלים קד:כב) | divergence | גם שם האור מניע את החיות, והאדם יוצא לעבודתו; שם הן חוזרות אל מקומן, וכאן העופות עפים מקינם. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.65)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.66)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 9d | réjate agne pr̥thivī́ makhébhyaḥ | רועדת, אַגְנִי, הארץ מפני הַקְּרָבִיִּים. | `מִפְּנֵי אֱלֹהִים` (תהלים סח:ט) | equivalent | `אֶרֶץ רָעָשָׁה` …  – גם שם הארץ רועדת מפני בוא האל, עם גשם. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.67)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.68)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.69)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.70)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 5b | madhuścútā madhudúghe mádhuvrate | נוטפי־דבש, חולבי־דבש, שתקנתם דבש, | `יִטְּפוּ הֶהָרִים עָסִיס` (יואל ד:יח) | equivalent | גם שם העולם עצמו נוטף מתיקות; שם זו הבטחה ליום אחד, וכאן תואר. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.71)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.72)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 2c | úpa dyā́ṃ skambháthu skámbhanena- | תמכתם את השמים בעמוד־תמך, | `עַמּוּדֵי שָׁמַיִם יְרוֹפָפוּ` (איוב כו:יא) | equivalent | גם שם השמים עומדים על עמודים; שם הם רועדים, וכאן האֵלִים תומכים. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.73)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (RV6.74)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 3d | tanū́ṣu baddháṃ kr̥tám éno asmát | כפות בגופינו, את העוון העשוי, מאיתנו! | `וּבְחַבְלֵי חַטָּאתוֹ יִתָּמֵךְ` (משלי ה:כב) | equivalent | גם שם המעשה הרע הוא חבל; שם הוא אוחז באיש, וכאן מבקשים להתיר. מוטיב משותף של תרבויות שלא נפגשו. |
+
+### Parallels index (RV6.75)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 5a | bahvīnā́m pitā́ bahúr asya putráś | אב לרבות, רבים בניו; | `אֲשֶׁר מִלֵּא אֶת אַשְׁפָּתוֹ מֵהֶם` (תהלים קכז:ה) | equivalent | `אַשְׁרֵי הַגֶּבֶר` …  – שם הבנים הם חיצים, וכאן החיצים הם בנים. מוטיב משותף של תרבויות שלא נפגשו. |
+| 15b | átho yásyā áyo múkham | ואשר מתכת פיה – | `כִּי חִצֵּי שַׁדַּי עִמָּדִי אֲשֶׁר חֲמָתָם שֹׁתָה רוּחִי` (איוב ו:ד) | equivalent | גם שם חץ מורעל בידי כוח אלוהי; כאן קדים לחץ עצמו. מוטיב משותף של תרבויות שלא נפגשו. |
+| 19d | bráhma várma mámā́ntaram | הנוסח הוא שריוני הפנימי. | `וַיִּלְבַּשׁ צְדָקָה כַּשִּׁרְיָן` (ישעיהו נט:יז) | equivalent | גם שם השריון אינו עשוי חומר: שם צדקה, וכאן דיבור. מוטיב משותף של תרבויות שלא נפגשו. |

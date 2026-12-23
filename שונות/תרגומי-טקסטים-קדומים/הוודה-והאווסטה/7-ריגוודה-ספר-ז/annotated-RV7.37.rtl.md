@@ -38,7 +38,7 @@
 
 ### 2a
 `yūyáṃ ha rátnam maghávatsu dhattha`
-> אתם שמים אוצר בבעלי־השפע,
+> אתם שָׂמִים אוצר בבעלי־השפע,
 - **פירוק:** `yūyám` – tvám, רבים נושא ("אתם"); `ha` – ha ("–"); `rátnam` – rátna-, נייטרי יחסת המושא ("אוצר"); `maghávatsu` – maghávan- "בעלי־השפע", רבים יחסת המקום ("בבעלי־השפע"); `dhattha` – √dhā 1 "שם", הווה 2 רבים ("שמים").
 - **תרגומים:** גלדנר: "Ihr bringet unseren Gönnern das Kleinod ungeschmälert … Trinket zusammen, ihr Eigenmächtigen, bei den Opfern; teilet uns den Liedern entsprechend Belohnungen aus!"; ג'מיסון: *maghavan* של 3a חוזר על *maghávatsu* של 2a באותו מקום במשקל – זיהוי מרומז של הנדבנים האנושיים עם אִינְדְּרָה.
 - **הערות:** *rátna* `אוצר`, *maghávan* `בעל־השפע` (renderings §5.5).

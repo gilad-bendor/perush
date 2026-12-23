@@ -88,7 +88,7 @@
 
 ### 4a
 `prá yantu vā́jās táviṣībhir agnáyaḥ`
-> ילכו קדימה הפרסים! – בתקפים, האַגְנִים,
+> ילכו קדימה הפרסים! – בִּתְקָפִים, האַגְנִים,
 - **פירוק:** `prá` – prá "קדימה", מילת כיוון ("קדימה"); `yantu` – √i "ללכת", ציווי הווה פעיל 3 רבים ("ילכו"); `vā́jāḥ` – vā́ja- "פרס", זכר רבים נושא ("הפרסים"); `táviṣībhiḥ` – táviṣī- "תוקף", נקבה רבים יחסת הכלי ("בתקפים"); `agnáyaḥ` – agní- "אש, אגני", זכר רבים נושא ("האַגְנִים").
 - **תרגומים:** גלדנר: "Die Ehrengaben sollen zum Vorschein kommen! Mit ihren Stärken haben sich die Agni's zu voller Pracht vereint"; רנו: "Que s'avancent les prix-de-victoire".
 - **הערות:** *vā́ja* `פרס` (renderings §5.5): גלדנר "Ehrengaben", רנו "prix-de-victoire". *agnáyaḥ* `אַגְנִים` – נושא של 4b (גלדנר, רנו). *táviṣī* `תוקף` (ספר ז); אפשר שהוא הולך עם *sámmiślāḥ* של 4b ("מעורבים בתקפים").
