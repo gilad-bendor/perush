@@ -138,7 +138,7 @@ for _k in KEYS:
 # fixed strings (renderings.md §3): (keys, source regex on the cleaned transliteration, Hebrew regex on the stripped line, what)
 FORMULAS_I = [
     ('TH', r'muš₃-za e₂ (bi₂-)?⟨?(bi₂-)?(in⟩?-)?gub barag(-za)? dur₂ bi₂?-in-ĝar$',
-     r'במתחמך בית הציב(ה)?, על (דוכנך|הדוכן) – מושב שם(ה)?\.$', 'the refrain of the Temple Hymns'),
+     r'במתחמך בית הציב(ה)?, על (דוכנך|הדוכן) – מושב (שם|שמה)\.$', 'the refrain of the Temple Hymns'),
     ('TH', r'^\[?\d+\??\]? (taḫ-ḫu-um )?e₂', r'^\d+\?? שורות', "the hymn's line count and address"),
     ('INC', r'\{d\}?\[?⸢?\{?d?\}?⸢?inana⸣?\]? \[?za-a?-?(⟨)?kam', r'שלך הוא, איננה\.$', '*{d}inana za-(a-)kam* (as the Louvre hymn to Ištar)'),
     ('IDA', r'kug \{d\}inana-ra igi-ni-še₃ i₃-dib-be₂$', r'לפני איננה הטהורה, לעיניה – הם עוברים\.$', 'the procession refrain'),

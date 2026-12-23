@@ -16,10 +16,9 @@
 **Progress.** All 233 entries drafted, with header, 19 section headings and the intro (T3, 2026-12-23). ETCSL's English read after our own reading, section by section. Three passes: every `>` line against its source
 (brackets, negations, pronouns); consistency by script (each `>` line against the Hebrew of its own **פירוק**, 0 differences; the refrain, 203–208 and the repeated half-lines); the Hebrew read through. The notes were checked for reserved words, quotations and cross-references, not reread whole:
 the reviewer should read them.
-Quote checker: 0. `verify`: 4, all gate bugs (the plain word was written).
+Quote checker: 0. `verify`: 0 (the two gate bugs below are fixed).
 
 **Gate bugs**
-- 19, 29: `מבול` for *mar-uru₅* (the canon's word: EB 4, 136). Regex `(מבול|המבול|מבולו|מבולה)`, licensed only by `a-ma-ru|amaru`: add `mar-uru₅`.
 - 22: `מבוכה` "despair" for *ga-ba-ra-ḫum* (precedent: the Lament for Sumer and Urim 65). The prefix class of the `(בוכה|…)` weeping gate reads it as מ + `בוכה`: exclude `מבוכה`, or add `ga-ba-ra-ḫum`.
 - 171: `לקחת` for *šu tiĝ₄-ĝe₂₆* (= *šu te(ĝ₃)*, as line 75): the `(לקח|…)` gate knows only *šu … ti*: add `šu (tiĝ₄|teĝ₃|te)`.
 
@@ -45,7 +44,7 @@ Quote checker: 0. `verify`: 4, all gate bugs (the plain word was written).
 - *Litany rule:* a Sumerian verb = an infinitive, a noun = a noun; the object stands before the infinitive.
 - *Power:* *gur₄* `גדול` (*šag₄ gur₄* `גדולת־הלב`), *nam-gur₄* `גדולה`; *nam-maḫ* `נשגבות`; *nam-nin* `גבירות`; *niĝ₂ gal-gal* `גדולות`; *nun-gal-e-ne* `הנסיכים הגדולים`; *zag gal* `הצד הגדול`; *sa₂* `השתווה` / *sig₁₀* `השווה`; *su-lim* `הוד`; *rab₃* `סד`.
 - *Roads, five words:* *ḫar-ra-an* `אורח`, *ḫe-en-du* `נתיב`, *in-di₃* `שביל`, *ĝiri₃-us₂* `מסלול`, *ka-ĝiri₃* `משעול`.
-- *War and flood:* *mar-uru₅* `מבול`; *ĝiš-ĝiš-la₂* `התגוששות`; *sul-sul* `החיש`; *erin₂-ḫuš* `תגרה`; *inbir* `מדון`; *suḫ₃* `מהומה`, *igi suḫ₃* `ערפול עיניים`; *igi suḫ* `עין שולף`; *u₃-dub₂* `גחלת`; *gu₂ ĝar* `צוואר לשים`; *za-ḫa-da* `מעצד`.
+- *War and flood:* *mar-uru₅* `סופה` (`מבול` is *a-ma-ru*'s: corrected in 19 and 29, 2026-12-23), *dalḫamun₅* `מערבולת־אבק`; *ĝiš-ĝiš-la₂* `התגוששות`; *sul-sul* `החיש`; *erin₂-ḫuš* `תגרה`; *inbir* `מדון`; *suḫ₃* `מהומה`, *igi suḫ₃* `ערפול עיניים`; *igi suḫ* `עין שולף`; *u₃-dub₂* `גחלת`; *gu₂ ĝar* `צוואר לשים`; *za-ḫa-da* `מעצד`.
 - *Night and day:* *mul-sig₇* `אפלה`; *kana₆* `אופל`; *ku₁₀-ku₁₀* `החשיך` / `חושך`; *zalag* `האיר` / `אור`; *izi-ĝar* `לפיד`; *an-edin* `הערבה העליונה`.
 - *House, trade, speech:* *ki-šu-peš* `מקום־הפולחן`; *niĝ₂-gun₂* `כלים`; *dun* `תשואה`, *a₂-tuku* `רווח` (= *nēmelu*), *i-bi₂-za* `הפסד`; *šag₄-zig₃-ga* `התרוממות־הלב`; *teš₂* `הדר` (= *bāštu*), *alad* / *lamma* `רוח־מגן` / `אֵלַת־מגן`; *šul-a-lum* `פגיעה`;
   *eme sig* `לשון שפלה`; *a-ša-an-gar₃* `מרמה`; *a-tar* `לעג`; *bi-ri-ig* `לעקם אף`; *šag₄ ḫul gig* `לב רע ומר`, *niĝ₂-gig* (of suffering) `דבר מר`; *šag₄ gur* `לב להשיב`; *igi lib* `עין נטולת שינה`.
@@ -63,6 +62,47 @@ Quote checker: 0. `verify`: 4, all gate bugs (the plain word was written).
 - *ETCSL corrected or filled:* 17 "tremble" (*u₃-dub₂* is an ember); 32 "preying on" (only "falcon of the gods"); 46 "penetrate" (the spear *eats*); 203 (*bur₂* "undo"); 246 "always".
 - *The Bible,* all shared motifs: 49, 177 ↔ Amos 8:9, 5:8; 160 ↔ Isa 45:7 [with a divergence]; 141 ↔ Ezek 21:31; 119 ↔ Jer 1:10; 208 ↔ Jer 18:7–8 [divergence: there the sentence can be revoked]; 210, 253 ↔ Isa 42:16; 217 ↔ Mic 7:18, Exod 15:11;
   218 ↔ Ps 148:13; 246 ↔ Ps 119:94; 23–24 ↔ Hos 13:7. Checked and left out for want of a real contact: Deut 32:39; 1 Sam 2:6, 8; Ps 113:7–8; Job 38 (from Job only 40:10–11, 12:13–14, 9:12, 4:15 and 29:9 stand).
+
+## Part 2 (TH 1–271)
+
+**Progress.** Hymns 1–21 (Eridug to Iri-kug), 271 entries, with the header and 21 headings (T3, 2026-12-23). All 42 hymns were read first; ETCSL's English after our own reading. Passes: every `>` line against its source; by script,
+each line against the Hebrew of its own **פירוק** and the **פירוק** forms against the source line (0 differences), the refrain and the count lines (generated from one string, brackets by copy); the notes reread for reserved words and claims.
+Quote checker: 0. `verify`: 6, one gate bug. The intro file waits for the second half.
+
+**Gate bug**
+- 46, 85, 99, 208, 228, 270 (the goddesses; 238 escapes because its verb is bracketed): the refrain's regex has `מושב שם(ה)?`, with a final mem, which can never match `שמה`. It should be `מושב (שם|שמה)`.
+
+**The counts.** In all 21 hymns the scribe's number equals the lines above it (checked by script; in hymn 1 the number itself is restored).
+
+**Open decisions**
+14. 139 *šu mu-ra-ni-in-mu₂-uš*: `*יד לברכה הרימו לך*` (*šu mu₂* "to pray, bless", as INC 111), against ETCSL's "have enlarged it for you". The same verb stands in 308.
+15. 110 *iti₆ saḫ₆-saḫ₆*: `*נעלם ונעלם*`, by ETCSL's own lemma ("to withdraw"), against its translation "beaming".
+16. 143 (= 511) *eme sig-ga nu₂-a*: `*בלשון שפלה שוכבת (היא)*`; ETCSL's "pours spittle upon it" has no word for spittle.
+17. 29, 90, 95, 122 *bar-zu*: `חיצונך`, the pair of `תוכך`.
+18. 17, 19 *gir₄* `כּוּר` (the folder's word), here of an oven for bread.
+19. 89 *ki sumur-ra*: `במקום פרא` (= Nungal 24); Gudea has `במקום זועף`.
+20. 181 *nun kur-ra-ke₄-ne*: `נסיכי ההר`, the netherworld in the note; 182, 190 *ki gal* `המקום הגדול`, 179 *ki* `הארץ`.
+21. 211 *kug {d}inana-ke₄*: "of pure Inana" (the fixed epithet), or "the pure bedchamber of Inana" (so the Lament for Sumer and Urim 441, of Nanna).
+22. 215 *an-BAD₃-zu*: unknown, `…?`; built like 181, where "your shadow" is hung.
+23. 217: whose breast is pure, his or hers, is open.
+24. 224–228 Ninšubur feminine (as Inana's vizier); the text does not mark it.
+25. 148 *ĝiš-bur₂* `*פח*`; ETCSL "door decoration".
+26. 111 *ud MAŠ*: `*של אמצע היום*`.
+
+**Proposals for the second half and the corpus**
+- *Frames:* the refrain, a name before it set off by ` – `; a vocative inside the god's titles `X! – ` (36, 132, 166); `נסיכך, הנסיך …` / `נסיכתך, …`; the god's own line closes with ` –` before the refrain; `תוכך – …` / `חיצונך …`; `מסדך – …`; `שורשך – …`; `לפניך …, מאחוריך …` (106; 330); `לשמים מגיע`;
+  `אימה (גדולה) מטיל` (*ni₂ ri*), `טעון אימה גדולה` (*ni₂ gur₃*); `צהלה מרבה` (*ul šar₂*); `גורל יקר־יקר` (*nam kal-kal*); `בנסיכות נושא ראש`; `אשר גורל נגזר בו`; `תוספת` (*taḫ-ḫu-um*).
+- *Lines that come back:* 143 = 511; 253–254 = 385–386 (`אימה גדולה, סמר־בשר (בו) פרש. / אל הסובא הגדול שלך אלי הָאֲנוּנָּה הֲרֵי הם עומדים ועומדים.`); 176 = 491 `אוּתוּ, מלך אֵבַּבַּר –`; 74 ~ 409, 433 `ההר העוין`; 202 ~ 319, 391 *kurku₂* `משאלה`.
+- *Words:* *ul* "of old" `קדום` (≠ *ul* `צהלה`); *a₂-dam* `נווה`; *palil* `המוביל`; *kin-gal* `ראש־המועצה`; *šutum* `בית־האוצר`; *erim₃* `מחסן`; *dim gal* `העמוד הגדול`; *zag-e₃* `מעקה`; *dam ban₃-da* `האישה הקטנה`; *a-pap* `צינור־הנסך`; *agrun* `החדר`; *muru₉* `ערפל`; *šita* (a person) `כוהן־הַשִּׁיתָה`;
+  *a gub₂-ba* `מי־הרחצה`; *šid* (an incantation) `מנה`; *sug* `ביצה`; *dub₃-us₂ dili* `נתיב אחד`; *UN-gal* `שליטה`; *dadag* (in the ordeal) `עושה צח`; *a₂ pad₃-da* `נבחר־הזרוע` (= Šulgi C 1).
+
+**Key findings**
+- *A house is a body.* It has right and left arms that are Sumer and Akkad (28), eats and drinks (4–5, 17), sees into the gods' hearts (114), lows and lifts horns (163), wears a beard of lapis (172–173, as the bulls of the lyres from Ur), and is told to stretch out its neck (171).
+- *Names are played on:* 48 (E-melem-ḫuš = "awe"), 80–81 (*dili*: the single woman and the Single Mound), 112 (*muš₃* "precinct" / *muš* "snake"), 119 (*ḫur-saĝ* hidden in the first line of the E-ḫursaĝ's hymn), 194–195.
+- *The two houses of the dead.* Enegir is a libation pipe by which the living give the dead to drink (179); Ĝišbanda is stocks, net, shackles and a trap outside, sunrise inside (187–192), in the words of Nungal's prison (`…NG` 4–6, 9, 24). Dumuzid's house is his pasture and his grave in one name, Arali (215).
+- *119–134:* the scribe himself marks Šulgi's hymn as an "addition" (an Akkadian word). So the collection went on growing some two centuries after Enheduana, and its copyists knew old from new; the line neither proves nor disproves her part in the rest. In hymn 8 (108–109) *nam-en* and the *ĝipar* are her office and her dwelling; no person is named.
+- *The Bible,* few and all of the genre: 1 ↔ Ps 78:69; 18 ↔ Gen 11:4 [divergence]; 23 ↔ Ps 132:13 [divergence: one place, against one house after another]; 24 ↔ Ps 87:6 [divergence: a list of cities in a song, counted; no claim of a link]; 53 ↔ Num 5:19; 171 ↔ Ps 24:7; 188 ↔ Gen 28:17; 201 ↔ Exod 25:37 (seven fires "raised");
+  252 ↔ Ps 122:5; 180 Kutha ↔ 2 Kgs 17:24 [cognate]. Ps 48 and 84 were checked: no contact beyond the genre.
 
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
