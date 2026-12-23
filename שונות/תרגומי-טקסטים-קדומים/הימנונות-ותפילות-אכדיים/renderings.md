@@ -252,3 +252,4 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 **GU (BG, SYG), 2026-12-23.** The "Decisions" and "Proposals" of `8-ההימנונות-לגולה/project.md`, with its tables of the synonyms of strength and of the names, are **accepted as written and bind**; the refrain of self-praise is `… – אני!`.
 **GP (GPN, GPI), 2026-12-23.** The "Decisions" and "Proposals" of `9-התפילות-הגדולות/project.md` are **accepted as written and bind**.
 **TH-A (ESM, NM, SYI, NS), 2026-12-23.** The "Decisions" and "Proposals" of `10-ההימנונות-התאולוגיים/project.md` § TH-A are **accepted as written and bind**.
+**TH-B (QN) and EL (EB), 2026-12-23.** The "Decisions" and "Proposals" of `10-…/project.md` § TH-B and `11-רוממות-בבל/project.md` § EL are **accepted as written and bind**. The drafting is complete: 2,374 entries.

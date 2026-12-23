@@ -11,7 +11,7 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 
 ## TH-A (2026-12-23): ESM, NM, SYI, NS
 
-247 entries, all drafted, with the four heads, the sections and the first version of `translation--intro.rtl.md` (a paragraph on QN is still to be added there). **Readings, each a full pass:** (1) fidelity, Akkadian beside Hebrew, after the draft and again against the edition; (2) consistency (`lexmap ESM NM SYI NS`, `formulas`, `verify`, `notes`, and the lemmas against `prec`); (3) the `>` lines alone.
+247 entries, all drafted, with the four heads, the sections and the first version of `translation--intro.rtl.md` (the paragraph on QN was added in TH-B). **Readings, each a full pass:** (1) fidelity, Akkadian beside Hebrew, after the draft and again against the edition; (2) consistency (`lexmap ESM NM SYI NS`, `formulas`, `verify`, `notes`, and the lemmas against `prec`); (3) the `>` lines alone.
 **The English** was opened only after the Hebrew of the whole text stood on disk; so the comparison came one text at a time, longer than 40 lines for ESM, NM and NS. One leak: the tables `manuscripts.md`, read for the heads, open with eBL's English of each text's first line. All by one translator; nobody else has read it yet.
 
 ### Parallels index (TH-A)
@@ -177,3 +177,90 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 **Names:** Dagān דָּגָן; Addu אַדּוּ; Palil פָּלִיל; Andurunna אַנְדוּרוּנָּה; Ganzer גַּנְזֵר; Šarur שָׁרוּר, Šargaz שַׁרְגַּז; *Nēr-ē-tagmil* translated, `"קטול, אל תחמול!"`; Šukūdu שׁוּכּוּדוּ; Lā-tarāk לָאתָרַךְ; Nunamnir נוּנַמְנִיר; Dilbat דִּלְבַּת; the Wagon הָעֲגָלָה; Ninsikila נִינְסִיקִילָה; Šimaliya שִׁימַלִיָּה; Ninninna נִינִּינָּה; Ereškigal אֶרֶשְׁכִּיגַל; Opis אוּפִּי; Ninabdubur נִינַבְּדוּבּוּר; Ninabzu נִינַבְּזוּ; Ammu אַמּוּ, Gattu גַּתּוּ (the Tigris, the Euphrates); Nindagar נִינְדַּגַר.
 **Splits for the lead:** *šerʾu* `תלם` (BG) / `מענה` (Enūma eliš VII); *miṭṭu* `מִתּוּם` / `אלה`; *mêsu*; *šalbābu*.
 **Open:** ESM 9 *dešši*, 12 *munāmī*, 28 *mitḫurtu*, 43, 46 *ēnûti*, 56 *šubtu*, 71 *kabbābī*, 73 *ībubu*; NM 17, 27, 45, 54–55, 61; SYI 9 *āšišat*, 12 *šelûti*, 15, 18, 21 *nardappu*, 22, 26–27; NS 6, 11 *abrāti*, 15, 18, 21 *lēḫu*, 32–33, 38–40, 42–45, 53.
+
+## TH-B (2026-12-23): QN
+
+173 entries, all drafted, with the head, the sections, and the paragraph on QN in `translation--intro.rtl.md`; project 10 is now complete (420 entries). **Readings, each a full pass:** (1) fidelity, Akkadian beside Hebrew, after the draft and again against the edition; (2) consistency (`lexmap QN`, `formulas`: the refrain 17 of 17, `verify`, `notes`, and the lemmas against `prec`); (3) the `>` lines alone.
+**The English** was opened only after all 173 Hebrew lines stood on disk (so in one comparison, longer than 40 lines). All by one translator; nobody else has read it yet.
+
+### Parallels index (TH-B)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| QN 4 | *haṣin  utulša  ritpāšu  ... [ ... ] ...* | חיקה הרחב מחבק … […] … | – | [cognate] | the word: *ḫaṣānu* ~ חֹצֶן |
+| QN 12 | *ē tazzakrā  teslīta  [ana šan]ītim-ma  ilti* | אל תאמרו תחנון [אל] אֵלָה [אחרת]; | שמות לד:יד | [equivalent] | "no other": there no other god at all; here no other goddess, in a world full of them |
+| QN 14 | *[ ... ]  ramānkinā-ma  [ ( ... ) ]  ē tabtaṭlā* | […] את עצמכן, […] אל תִּבָּטְלוּ; | קהלת יב:ג | [cognate] | the word: *baṭālu* ~ בטל, "to stop working" |
+| QN 16 | *[tan]aššiqā?  qaqqara  pāniš () šiprīša* | תנשקו? את הקרקע לפני *מלאכתה*; | – | [cognate] | the word: *našāqu* ~ נשק |
+| QN B+3 | *[eṭlu]  u ardatu  isurrū  i[mmellū]* | [עלם] ועלמה מסתחררים, [משחקים]; | זכריה ח:ה | [equivalent] | young men and women play in the street: the city at peace, before the one who neglected her comes in |
+| QN B+10 | *[ ...  il]šu  ištaršu  inaddīšu* | [… אֵלוֹ], אֵלָתוֹ משליכה אותו; | תהלים עא:ט | [equivalent] | to be thrown away by one's god; there a plea against it, here it happens |
+| QN B+12 | *šīha  lānšu  gammalā-ma  ikappap* | תמיר גופו – כמו *מקל כפוף* הוא נכפף; | ישעיהו נח:ה | [cognate] | the word: *kapāpu* ~ כפף; the bent man as a stick, there as a reed |
+| QN B+15 | *ittanall[a]k  qaddadāniš  kamât () ālīšu* | מתהלך הוא שחוח מחוץ לעירו; | תהלים לח:ז | [equivalent] | the sick or guilty man walks about bent |
+| QN B+15 | *ittanall[a]k  qaddadāniš  kamât () ālīšu* | מתהלך הוא שחוח מחוץ לעירו; | ויקרא יג:מו | [equivalent] | he lives outside the settlement |
+| QN B+17 | *lā išteʾʾâ  ašraša  pāniš  lā izzizzu* | אשר לא ביקש את מקומה, לפניה לא עמד – | דברים יב:ה | [equivalent] | to serve a god is to seek his place |
+| QN B+20 | *lemniš  aptiš  ušīr  [š]uāti  išme* | ברעה בחלון הציצה, אותו שמעה; | מלכים ב ט:ל | [equivalent] | the woman who looks out of the window, a threat |
+| QN B+22 | *barīrīta  rābiṣu[š]  išakkan-ma* | את בָּרִירִיתוּ כמו רוֹבֵץ היא שׂמה, | בראשית ד:ז | [cognate] | the word: *rābiṣu* ~ רובץ, the evil that lies in wait |
+| QN B+23 | *ušanna  ṭēmāšu  [ ... ]* | משנה היא את טעמו […] | שמואל א כא:יד | [cognate] | the same idiom, *ṭēma šunnû* ~ שינה טעם: to go out of one's mind |
+| QN B+25 | *[ul] īde  bāšata  šan[âm-ma  ... ]* | [אינו] יודע *בושה*, אחר […] | צפניה ג:ה | [cognate] | the same idiom, "does not know shame", with a cognate word |
+| QN B+26 | *[mēr]ânûš?  ittanallak  [ ... ]* | ערום? מתהלך הוא […] | איוב כד:י | [equivalent] | naked he goes about |
+| QN C+16 | *[šu]šmû  pîšin  [ ... ]* | להשמיע את פיהם […] | – | [cognate] | the words: *šemû* ~ שמע; *pû* ~ פה |
+| QN C+18 | *[g]amār () šipṭīšin  elš[in  ... ]* | לגמור את משפטיהם, עליהם […] | – | [cognate] | the words: *gamāru* ~ גמר; *šipṭu* ~ משפט |
+| QN C+22 | *enēna  rêma  rummâ  [ ... ]* | להעניש, לרחם, להרפות […] | – | [cognate] | the words: *rêmu* ~ רחם; *ramû* ~ רפה |
+| QN C+24 | *ašar () uzzi  n[ash]ura  [ ... ]* | במקום הזעם – לפנות […] | חבקוק ג:ב | [equivalent] | to turn back in the middle of anger |
+| QN C+26 | *ina qaqqar () pu[šq]i  q[āta  ṣabā]ta* | בקרקע המצוקה [ביד לאחוז] | תהלים עג:כג | [equivalent] | the god takes the man in distress by the hand |
+| QN C+28 | *innanu () qabri  pālihša  [t]urra* | *מן* הקבר את היָרֵא אותה להשיב | – | [cognate] | the word: *qabru* ~ קבר |
+| QN C+28 | *innanu () qabri  pālihša  [t]urra* | *מן* הקבר את היָרֵא אותה להשיב | תהלים ל:ד | [equivalent] | brought back from the grave |
+| QN C+30 | *[b]ulluṭ () mīti  šub[ura?]  kešēra* | להחיות מת, את השבור? לתקן | – | [cognate] | the words: *mītu* ~ מת; *šebēru* ~ שבר |
+| QN C+30 | *[b]ulluṭ () mīti  šub[ura?]  kešēra* | להחיות מת, את השבור? לתקן | תהלים קמז:ג | [equivalent] | the broken are mended |
+| QN C+32 | *[b]alāṭa  arka  ana šēmîša  nadāna* | חיים ארוכים לשומע לה לתת | משלי ג:טז | [equivalent] | a female figure gives long life |
+| QN C+32 | *[b]alāṭa  arka  ana šēmîša  nadāna* | חיים ארוכים לשומע לה לתת | – | [cognate] | the word: *arku* ~ ארך |
+| QN C+53 | *ištiyûm-ma  šumša  siqraša  rabû* | הראשון – שמה, גדול זִכרהּ, | – | [cognate] | the word: *šumu*, *zikru* ~ שם, זכר |
+| QN C+54 | *ša qadmiš  izkurūši  abu  dādūša  ānu* | אשר מקדם הזכיר לה האב, אהובהּ, אָנוּ: | שמות כ:כ | [cognate] | the idiom *šuma zakāru* ~ הזכיר שם |
+| QN C+55 | *ninanna  šarrat () šamāmī* | נִינַנָּה, מלכת השמים, | ירמיהו ז:יח | [equivalent] | the same title, "Queen of Heaven" |
+| QN C+60 | *[ša] ušarbûši  āliduš  ili () duranki* | [אשר בו] רומם אותה מולידהּ, אל דּוּרַנְקִי: | – | [cognate] | the word: *ālidu* ~ ילד |
+| QN C+64 | *... () šamāmī  kadratu  ilat () rēmi* | … השמים, המתנשאת, אֵלַת הרחמים. | – | [cognate] | the word: *rēmu* ~ רחם, רחמים |
+| QN C+70 | *[muterr]et zikri  ana sinniš  u sinništi  ana zikri* | [ההופכת] זכר לאישה, ואישה לזכר, | דברים כב:ה | [divergence] | what the Torah forbids is here the praise of a goddess |
+| QN C+70 | *[muterr]et zikri  ana sinniš  u sinništi  ana zikri* | [ההופכת] זכר לאישה, ואישה לזכר, | – | [cognate] | the word: *zikaru* ~ זכר |
+| QN D+4 | *[īp]uš-ma  enlil  ramānuš  ašābu* | עשה (אותה) אנליל לעצמו לשבת. | – | [cognate] | the word: *ašābu* ~ ישב |
+| QN D+9 | *[u]llû  rēšāšu  šānin () ēkur* | מורם ראשו, מתחרה באֵכּוּר, | בראשית יא:ד | [cognate] | the high head of the temple; the word: *rēšu* ~ ראש |
+| QN D+13 | *kayyāna  qerbāšu  mali  rīšāti* | תמיד קרבו מלא גיל; | – | [cognate] | the word: *malû* ~ מלא |
+| QN D+18 | *ūmišam-(ma)  ipahhurūši  ilū  anunnakkū  malākiš  milka* | יום יום נאספים אליה האלים, האנונכי, להימלך עצה, | – | [cognate] | the word: *malāku* ~ נמלך |
+| QN D+26 | *binti  nannāri  gašratu  nūg libbi enlil* | בת נַנָּר, הכבירה, *צהלת* לב אנליל, | – | [cognate] | the word: *bintu* ~ בת |
+| QN D+33 | *kallat () pirigbanda  bēlet () eridu* | כלת פִּירִיגְבַּנְדָּה, גבירת אֶרִידוּ, | – | [cognate] | the word: *kallātu* ~ כלה |
+| QN D+36 | *zimrūša  duššupū  rabû  taknûša* | מדובשת זִמרתה, גדול טיפוחהּ. | – | [cognate] | the words: *zimru* ~ זמרה; *duššupu* ~ דבש |
+| QN D+39 | *mannu  kunnu  mal(a) šarrat-nippur  ilīšin* | מי מטופח כמו מלכת ניפור בין האלים שלהם? | שמות טו:יא | [equivalent] | "who is like …among the gods?" |
+| QN D+41 | *liṭīb  elki  annâ-ma  zamāru  ištar* | ייטב עלייך הזמר הזה, אשתר! | נחמיה ב:ה | [cognate] | the idiom *ṭiābu eli* ~ טוב על, "to please" |
+| QN D+41 | *liṭīb  elki  annâ-ma  zamāru  ištar* | ייטב עלייך הזמר הזה, אשתר! | תהלים קד:לד | [equivalent] | the song asks to please the one it is sung to |
+| QN D+42 | *ai ipparku  mahrāki  likūn  zikrukki* | אל יחדל לפנייך, ייכון במאמרך! | – | [cognate] | the word: *kânu* ~ כון |
+| QN D+48 | *šimî-ma  bēltu  kabattuk  lihd[i]* | שמעי, גבירה, כְּבֵדֵךְ ישמח, | – | [cognate] | the words: *šemû* ~ שמע; *kabattu* ~ כבד |
+| QN D+49 | *līliṣ  libbuk  līterriš  nigû[ta]* | יעלוץ לבך, רינה ישאל, | שמואל א ב:א | [cognate] | the same verb with the same heart: *elēṣu* ~ עלץ |
+| QN D+50 | *[libbila]kki  urru  hidûta  mūšu  tapšu[hta]* | [יביא] לך היום שמחה, הלילה מרגוע! | תהלים מב:ט | [equivalent] | day and night each bring their gift |
+| QN E+5 | *karāna?  ṭāba  šikar šadî  [ ... ]* | יין? טוב, שכר הרים […] | – | [cognate] | the words: *ṭābu* ~ טוב; *šikaru* ~ שכר |
+| QN E+6 | *šikara  matqa  [k]urunna  [e]b[b]a  ...* | שכר מתוק, סובא מובחר, צח, … | – | [cognate] | the word: *matqu* ~ מתוק |
+| QN E+11 | *liptiqū  kurunna  š[i]tâ  šitâ-ma* | יגמעו סובא מובחר! שתו, שתו! | שיר השירים ה:א | [cognate] | "drink, drink!": the call at a feast; the word: *šatû* ~ שתה |
+| QN E+13 | *...  linnabā-ma?  zīm[ū]ku[n]* | … *יזהר* זִיווכֶם, | – | [cognate] | the word: *zīmu* ~ זיו |
+| QN E+21 | *ša uruk  [qita]bbî  šulumšu* | של אורוך – *אמרי תמיד* את שלומה, | תהלים קכב:ו | [equivalent] | "say its peace": a blessing asked for a city |
+| QN E+21 | *ša uruk  [qita]bbî  šulumšu* | של אורוך – *אמרי תמיד* את שלומה, | תהלים קכב:ט | [equivalent] | after its peace, its good, in the same order |
+
+### Key findings
+1. **One goddess and no other, in a world full of goddesses** (QN 11–12): "turn to no other god, say no plea to another goddess". The wording stands close to Exod 34:14; the reason is not that the others do not exist, but what this one does to those who neglect her.
+2. **The neglectful man** (QN B+4–B+26): he did not feed the goddess and did not bow. His own god and goddess throw him away, his family is far, his city turns from him, he walks bent outside the walls, and his mind is changed (*ṭēma šunnû* = 1 Sam 21:14). Religion is told here as a man's whole social life coming apart.
+3. **The demoness at the window** (QN B+18–B+22): the punishment is sent as a woman who looks in, listens, and "pours a chill". Cf. 2 Kgs 9:30.
+4. **"No one can"** (QN C+3–C+35, 17 times): a list of divine powers in infinitives; among them to rage *and* to turn back, to take by the hand in distress, to bring back from the grave.
+5. **Names are gifts** (QN C+52–C+75): Anu, Enlil and Ea each give the goddess a name with a power in it, and a fourth follows. The first is "Queen of Heaven" (Jer 7:18).
+6. **She turns man to woman and woman to man** (QN C+70), told as praise.
+7. **The gods run to her house for their share** (QN D+18–D+24): the temple in Nippur as the place where the gods themselves are fed and ranked.
+8. **The hymn speaks of itself** (QN D+41–D+44): may it please her, may it serve as a dirge where there is mourning and as a delight where there is a glad heart.
+9. **It ends in a drinking party** (QN E+5–E+14) and with a blessing on two cities, "say its peace" (E+21, Ps 122).
+
+### Decisions
+- **The women addressed** (1–16): plural imperatives in the ordinary masculine form, as GPI 226–245; the feminine suffixes stay (`לבכן`). A note at QN 1 says so.
+- **The refrain** *mamman ul ileʾʾi* `איש לא יוכל […]`, unchanged from §7.2; its end is lost in all copies.
+- *bāštu* B+25 `*בושה*` against `הדר` (B+9), split by sense. *kânu* D `טיפח` / *kânu* G `ייכון`. *mala* `כדי מידתה` C+38.
+- *bābu* `פתח` against *abullu* `שער` (EB 93, 94) where the two stand side by side.
+- Cruxes, marked in the line: B+8 *malû* (eBL's lemma is *mēlulu*), B+16 *ziqnu* "beard", B+19 *kilīlu* taken as the demoness Kilīli, C+12 and D+3 *rēšēti*, C+28 *innanu*, D+40 *yammina* (eBL "seven").
+
+### Proposals
+**Gate bug:** QN D+29 `אהובת` (*rûmtu*): licence `r[uû]mt`.
+**Words:** *egû* `הסיח דעת`; *baṭālu* N `נבטל`; *ramāmu* `נהם`; *kapāpu* `נכפף`; *gamlu* `מקל כפוף`; *qūlu* `דומייה`; *enūtu* `כהונה`; *šibirru* `מקל־רועים`; *mēsū* `טקסי־הפולחן`; *malkātu* `נסיכות`; *uddû* `סימן`; *šiknat napišti* `בעלת הנפש`; *taknû*, *taknītu* `טיפוח`; *zimru* `זמרה`; *duššupu* `מדובש`; *ayyakku* `המקדש`; *nigûtu* `רינה`; *tapšuḫtu* `מרגוע`; *kurunnu* `סובא מובחר`; *matqu* `מתוק`; *patāqu* "drink" `גמע`; *elēṣu* `עלץ`; *ṣerḫu* `קינה`; *mitḫāriš* `כאחת`; uncertain: *šitqu* `*מחיצה*`, *duʾʾudu* `*מלטף*`, *nūgu* `*צהלה*`.
+**Idioms:** *ṭēma šunnû* `שינה את טעמו`; *libbāti malû* `מלא עברה`; *šulma qabû* `אמר את שלומה`.
+**Names:** Šiduri שִׁידוּרִי; Uzumua אוּזוּמוּאָה; Kilīli כִּילִילִי; Barīrītu בָּרִירִיתוּ; Ninanna נִינַנָּה; Minu-anna מִינוּ־אַנָּה; Minu-ulla מִינוּ־אוּלָּה; Ne-anna נֶאַנָּה; Zannaru זַנָּרוּ; Anunu אֲנוּנוּ; Ninšiku נִנְשִׁיכּוּ; Namraṣīt נַמְרַצִּית; Duranki דּוּרַנְקִי; Ebaradurgara אֵבַּרַדוּרְגַרָּה; Amazilla אַמַזִילָּה; Pirigbanda פִּירִיגְבַּנְדָּה; Eridu אֶרִידוּ; *zarbābu* זַרְבָּבּוּ.
+**Open** (every line with `*…*` or `?` in the Hebrew): 2, 6, 16, B+7, B+11, B+12, B+16, B+18, B+24, B+25, B+26, C+12, C+28, C+30, C+36, C+39, C+40, C+58, C+62, C+73, C+74, D+1, D+2, D+3, D+6, D+7, D+12, D+14, D+26, D+32, D+39, D+40, D+46, E+5, E+7, E+12, E+13, E+15, E+16, E+20, E+21, E+22.
