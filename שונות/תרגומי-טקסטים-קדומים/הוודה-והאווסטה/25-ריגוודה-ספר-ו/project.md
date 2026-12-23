@@ -51,9 +51,11 @@ Book 5's reviewers: a name in the nominative between two commas is heard as an a
 
 Part 1 (reviewer 1): an epithet between two commas heard as an address, and a vocative heard as a verb; bare words that read as another word (`הרעות`, `בכבדו`, `מונעות`); a verb's object
 marker that differs from the older books (√*tr̥̄* `עבר את`).
+Part 2 (reviewer 1): headings, contexts and intros that interpret beyond the lines (6.9: weaving = song is the commentators' reading); a word cut off from its verb; an injunctive between modal verbs rendered as a statement.
 
 ### For the consistency pass (the coordinator's list)
 - `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
+- `בגדלך` 4.3.6a ("in your size"?); √*tr̥̄* with `על` in 1.32.6c, 3.24.1c, 3.34.1a, 7.4.5b: `את` where the sense is "cross".
 
 <!-- The translators insert their sections here, above "## Parallels index". -->
 
@@ -203,7 +205,7 @@ The rank-3 wordings in the notes were matched by script against `tr` and Jamison
 | 6.13.6b *vājí no* | `זוכה־פרס, תן לנו` | as transmitted; Jamison *vājínaḥ* |
 | 6.14.1 | `על המחווה, על ההגות, התענג … ילעס קדימה` | both accusatives with √*juṣ*; what is chewed is left open |
 | 6.15.2c, 3d *vītáhavya* | `זה שרודפים אחר תקרובתו` | as 7.19.3a; Jamison now agrees; Geldner and Renou: a name |
-| 6.15.14a *viśáḥ* | `אחר (תקרובת) השבט` | accented, so outside the vocative phrase (Jamison) |
+| 6.15.14a *viśáḥ* | `אחר (תקרובת) השבט`, set in 14b beside `תרדוף` (reviewer 1) | accented, so outside the vocative phrase (Jamison) |
 | 6.15.16bc | `הרחם בעל־הצמר, דמוי־הקן` | words only; what is described (grass, twigs) stays in the note |
 | 6.15.17cd | `*מתחמק (?)*`, `*השחומות (?)*` | √*aṅkūy* hapax; *śyāvyā̀* from *śyāvá* `שחום` |
 | 6.15.19c | `לא של סוס אחד יהיו אדנויות־הבית שלנו` | literal *asthūrí* |
@@ -211,8 +213,7 @@ The rank-3 wordings in the notes were matched by script against `tr` and Jamison
 **Zurich tags read otherwise:** 6.11.1b, 6.11.4a, 6.12.2a, 6.12.5d (above); 6.14.4c *trásanti* (3rd plural).
 
 ### Open decisions for the user
-- *svápāka*: `טוב־האחור` in three places (4.3.2d, 6.11.4a, 6.12.2a), or Jamison's "very clever".
-- *vītáhavya*: epithet or name (6.15; 7.19.3a would follow).
+- Both ruled by reviewer 1 (below): *svápāka* stays `טוב־האחור (?)` in all three places (4.3.2d, 6.11.4a, 6.12.2a); *vītáhavya* is an epithet (6.15.2c, 3d, as 7.19.3a).
 
 ### Progress log
 - What rank 3 changed after the own lines: 6.11.1b, 3b, 4a; 6.12.3c, 5d; 6.15.1c, 5c, 14a. Pass (b): 6.13.3a `מכה` → `הורג`, 6.14.4c `רועדים` → `חרדים`, 6.15.17c `הביאו` → `הנהיגו הנה` (√*nī*), 6.13.5c `רוב` → `הרבה`.
@@ -239,11 +240,37 @@ speech as honey, Prov 16:24 (6.11.3d); the runner, Ps 19:6 (6.12.1d); two better
 - **New words:** *ótu* `עֵרֶב` (always vocalized); √*vā* / *u* `ארג`; *samará* `מפגש`; √*at* `שוטט`; *sáketa* `אחיד־כוונה`; *dūráādhī* `שהגותו ברחוק`; *puruvā́ja* `רב־פרסים`; *áva* √*tr̥̄* `הוריד`; *purás* √*dhā* `העמיד בראש`;
   *hotrá* `כהונת־הקריאה`; *práyukti* `רתימה`; *vépiṣṭha* `הנלהב ביותר`; *chandá* `מזמר (?)`; √*sraṃs* `החליק`; *jáṃhas* `כנף (?)`; *vanerā́j* `מולך ביער`; *avartrá* `שאין לעצור אותו`; *dhávīyaṃs* `רץ מהר יותר`;
   *r̥ṇá* (masc.) `בעל־חוב`; *nídā* `גנאי`; *dasmávarcas* `מופלא־הזוהר`; *kṣattár* `המקצה`; *pūrtí* `מלאות`; *vedhástama* `הנבון ביותר`; *avratá* `חסר־תקנות`; *apsā́* `זוכה־המים`; *r̥tīṣáh* `עומד־בהתקפה`; √*tras* `חרד` (√*rej* is `רעד`);
-  *ávr̥ta* `בלתי־חסום`; *ūrdhváśocis* `זקוף־הבערה`; *táruṣa* `העובר על`; *dyukṣávacas* `שמימי־הדיבור`; *ū́rṇāvant* `בעל־צמר`; *kulāyín* `דמוי־קן`; *atharvavát* `כמו אַתְהַרְוַן`; *asthūrí* `לא של סוס אחד`; *gā́rhapatya* `אדנות־הבית`.
-- **Recorded splits:** *vedyā́* `ידיעה (?)` (6.9.1b, 6.13.4b; against 7.21.5b, 3.56.1c); √*tūrv* `עבר (על)` (against 5.65.4c); *táruṣa* (against the noun `עליונות`, 3.2.3a).
+  *ávr̥ta* `בלתי־חסום`; *ūrdhváśocis* `זקוף־הבערה`; *táruṣa* `העובר את`; *dyukṣávacas* `שמימי־הדיבור`; *ū́rṇāvant* `בעל־צמר`; *kulāyín* `דמוי־קן`; *atharvavát* `כמו אַתְהַרְוַן`; *asthūrí* `לא של סוס אחד`; *gā́rhapatya* `אדנות־הבית`.
+- **Recorded splits:** *vedyā́* `ידיעה (?)` (6.9.1b, 6.13.4b; against 7.21.5b, 3.56.1c); √*tūrv* `עבר את` (as 5.70.3c; against 5.65.4c); *táruṣa* (against the noun `עליונות`, 3.2.3a).
   **Recorded collisions:** *dravitár* and *dā́tar* 2 `קוצר`; *nídā* and *níd* `גנאי`; *bā́dhas* and *sabā́dhas* `בדחיפות`.
 
 ### Lessons for the guidelines
 - `חפץ ב־` is a Hebrew idiom ("desires"): a locative beside √*vaś* needs `בתוך` or distance. `שמו` (√*dhā*, 3rd plural) reads "his name": vocalize `שָׂמוּ`.
+
+### Review (reviewer 1)
+**Blind order kept for all seven hymns:** the 230 readings were written from the Zurich files and `gra` alone, before our files, `data`, `tr`, Jamison or this section were opened. (The coordinator's message had already named the uncertain places.)
+**Lines changed: 9 of 230:** fidelity 1, consistency 4, Hebrew 4. None in 6.9.
+
+| Reading | Label | Before | After | Why |
+|---|---|---|---|---|
+| 1 | 6.15.15a | `כי תביט אל המעדנים` | `הַבֵּט אכן אל המעדנים` | an injunctive used as a command, beside 15b (optative) and 15c (imperative); `כי` was heard "for" or "when" |
+| 2 | 6.10.4c, 4d | `ואז אף את החושך הרב … / דרכו, בבערתו, נראה` | `ואז אף דרך החושך הרב … / בבערתו נראה` | *tirás* + *támas* + *dadr̥śe* as 7.9.2d; `את … דרכו` did not hold together |
+| 2 | 6.14.3c | `עוברים על הַדַּסְיוּ` | `עוברים את הַדַּסְיוּ` | √*tūrv* + *dásyu* as 5.70.3c |
+| 2 | 6.15.3b | `העובר על הָאָרִי` | `העובר את הָאָרִי` | √*tr̥̄* "cross" takes `את` (§11.71) |
+| 3 | 6.10.6b | `אשר לך, יושב, נוסך נושא־המנחה` | `אשר לך נוסך, יושב, נושא־המנחה` | the one who sits is the offerer, not the god |
+| 3 | 6.12.3b | `בגדלו` | `כשהוא גדל` | heard "in his size" |
+| 3 | 6.15.14a, 14b | `כאשר היום, אחר (תקרובת) השבט, … / תרדוף –` | `כאשר היום, … / תרדוף אחר (תקרובת) השבט –` | `היום, אחר` was heard "today, after"; the object moved beside its verb |
+
+**6.9, line by line:** all 28 lines say what the Sanskrit says and stay as they are. *dhruváṃ jyótir níhitaṃ dr̥śáye kám* `אור יציב, מונח לראייה`: "set down", nothing "inner". *máno jáviṣṭham* `מחשבה, המהירה ביותר`: beside the light, without a link. *ví … patayataḥ* `לכל עבר עפות`: literal.
+The notes and the intro did say more, and were cut back: the weaving *is* the song (now: the commentators' reading), "all the gods come to him" (the text: "to one will"), the son "must" surpass his father (Jamison's reading), the unkindled fire (now `כנראה`), a light "inside man" (6b). The riddle contest stands only as a disputed reading.
+**Rulings:**
+- ***svápāka*: keep `טוב־האחור (?)`, one word, in 4.3.2d, 6.11.4a, 6.12.2a.** It is built like two sure epithets of the fire, *svánīka* "fair-faced" and *suprátīka* "of fair appearance", both in 6.15; and in 4.3.2d it stands beside *pratīcī́ḥ* "facing". Jamison's "very clever" (*a-pāka* "not simple") is possible, "from afar" is not (her objection holds). Hence the question mark.
+- ***vītáhavya*: an epithet, `זה שרודפים אחר תקרובתו`.** It is the epithet of Sudās in 7.19.3a; in 6.15.3de the echo puts Bharadvāja in its place, so epithet and name are one person; and the hymn plays on √*vī* (1c, 14b). The name in the Anukramaṇī is probably drawn from these two lines (Jamison). 7.19.3a stays.
+**The uncertain places, confirmed with their marks:** 6.10.2, 6.11.1b, 6.12.2c, 3c, 4d, 5d, 6.15.1c, 9a, 17. **Emendations refused, rightly:** 6.13.6b; 6.13.4b too, though the case for *védyā* "at the altar" is strong (6.1.10c; *vedyā́* is otherwise only plural), and the note now says so. 6.13.5d: the datives are plain; the wolf is fed.
+**Copies:** 6.15.12 = 7.4.9, 6.14.6 = 6.2.11 and the refrain F31 are identical. 6.15.3e `לבְּהַרַדְוָאגַ'ה, נרחב!` is confirmed for 6.16.33a.
+Other notes, headings and intros: 6.13 `מכה` → `הורג`, and `אף לזאב` lost the `אף` that its own note says is not in the text; the intros of 6.10, 6.12 and 6.15 and the contexts of 6.12–6.14 follow the lines (no "rein", "dam" or "rich men").
+**Commonest slips, for the next translator:** (1) the lines are close, but the headings, contexts and intros interpret: check each phrase against its line; (2) a word cut from its verb by a comma or a line end (`את … דרכו`, `היום, אחר`); (3) an injunctive between modal verbs is a command, not a statement.
+**For the coordinator:** `בגדלך` (*vr̥dhasāná*) in 4.3.6a has the ambiguity of 6.12.3b; √*tr̥̄* with `על` remains in older lines (1.32.6c, 3.24.1c, 3.34.1a, 7.4.5b), some of them another sense.
+Checks: `build`, `verify RV6.9-15 --strict` no problems, `check_bible_quotes.py` 0; the rank-3 quotations of the notes matched by script against `tr` and Jamison's file.
 
 ## Parallels index
