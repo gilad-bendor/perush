@@ -175,4 +175,75 @@ The five forms read otherwise than Zurich (6.1.2c, 6.2.9c, 6.2.11a, 6.3.3c, 6.8.
 **For the coordinator:** `גדול־הרעות` is still bare in 2.1.5b, 4.4.15d, 7.5.6b (4.4.15d stands in a list of evils); transitive √*puṣ* is `הביא לשגשוג` in 3.55.19b against `שגשג` in four lines; `מונעי־הרוח` is bare in 4.33.1c.
 Checks after the changes: `build`, `verify RV6.1-8 --strict` no problems, `check_bible_quotes.py` 0; every rank-3 quotation of the notes matched by script against `tr`, Jamison's file or `gra`.
 
+## RV6.9–6.15 (part 2: Vaiśvānara, the thread and the weft 6.9; Agni 6.10–6.15, the thief in the desert 6.12, the hungry wolf 6.13, the guest and the woolly nest 6.15; translator 1, Round 12 run 1)
+
+### Scope
+RV 6.9–6.15, 230 pādas (28 + 26 + 24 + 24 + 24 + 25 + 79), all drafted, built and verified.
+
+### Sources consulted
+Zurich text and morphology; Grassmann and MW per new word; hymn by hymn: own lines on disk → `tr` (Griffith, Geldner, Grassmann, Renou) and Jamison VI.9–VI.15 → fixes and notes.
+The rank-3 wordings in the notes were matched by script against `tr` and Jamison's file.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 6.9 as a whole | literal; the note says "contest" is disputed | the lines name a thread, a weft, "someone's son", a light set for seeing; nothing calls it inner. Oldenberg and Jamison reject the riddle contest |
+| 6.9.1b *rájasī … vedyā́bhiḥ* | `מתגלגלים …, שני המרחבים, *בידיעתם (?)*` | *rájasī* subject (Geldner, Renou); Jamison: extent |
+| 6.9.2b *samará* | `אורגים המשוטטים במפגש` | "meeting", not "contest" |
+| 6.10.2 | verbless `אותו … את השבח`; `*מַמַטָא (?)*` | the source breaks off (Jamison); a hapax: a woman, or "mine-ness" |
+| 6.11.1b *bā́dhaḥ* | `*בדחיפות (?)*` | adverb like *sabā́dhaḥ* (Oldenberg, Geldner, Renou, Jamison); Zurich: acc. pl. |
+| 6.11.2d *yájasva tanvàm* | `זְבַח לגופך, שלך עצמך` | the body receives the sacrifice (Geldner); Renou: it is the offering |
+| 6.11.4a, 6.12.2a *svápāka* | `*טוב־האחור (?)*` | one word, as 4.3.2d; Zurich and Grassmann: *sú* + *ápāka* "from afar"; Jamison "very clever" |
+| 6.12.1ab | `מלך מצע העשב … (מלך) המַלְמָד` | *rā́ṭ* governs both genitives (Geldner, Jamison) |
+| 6.12.3c *dravitár* | `*קוצר (?)*` | √*drū* "reap" (Hoffmann, Jamison); others "runner", "smelter" |
+| 6.12.4d *jārayā́yi* | `*הוּעַר (?)*` | "awakened"; the pun on "lover" only in the note |
+| 6.12.5d *rāṭ* | `*מיישר דרך (?)*` | √*rāj* "go straight" (Jamison), not "rule" |
+| 6.13.4b *vedyā́* | `ב*ידיעה (?)*` | the text as transmitted, as 6.9.1b; the emendation "at the altar" (6.1.10c) in the note |
+| 6.13.5cd | `מרץ לזאב, לָאָרִי הרעב` | a dative of benefit, unsoftened; against Thieme and Renou "against the wolf" |
+| 6.13.6b *vājí no* | `זוכה־פרס, תן לנו` | as transmitted; Jamison *vājínaḥ* |
+| 6.14.1 | `על המחווה, על ההגות, התענג … ילעס קדימה` | both accusatives with √*juṣ*; what is chewed is left open |
+| 6.15.2c, 3d *vītáhavya* | `זה שרודפים אחר תקרובתו` | as 7.19.3a; Jamison now agrees; Geldner and Renou: a name |
+| 6.15.14a *viśáḥ* | `אחר (תקרובת) השבט` | accented, so outside the vocative phrase (Jamison) |
+| 6.15.16bc | `הרחם בעל־הצמר, דמוי־הקן` | words only; what is described (grass, twigs) stays in the note |
+| 6.15.17cd | `*מתחמק (?)*`, `*השחומות (?)*` | √*aṅkūy* hapax; *śyāvyā̀* from *śyāvá* `שחום` |
+| 6.15.19c | `לא של סוס אחד יהיו אדנויות־הבית שלנו` | literal *asthūrí* |
+
+**Zurich tags read otherwise:** 6.11.1b, 6.11.4a, 6.12.2a, 6.12.5d (above); 6.14.4c *trásanti* (3rd plural).
+
+### Open decisions for the user
+- *svápāka*: `טוב־האחור` in three places (4.3.2d, 6.11.4a, 6.12.2a), or Jamison's "very clever".
+- *vītáhavya*: epithet or name (6.15; 7.19.3a would follow).
+
+### Progress log
+- What rank 3 changed after the own lines: 6.11.1b, 3b, 4a; 6.12.3c, 5d; 6.15.1c, 5c, 14a. Pass (b): 6.13.3a `מכה` → `הורג`, 6.14.4c `רועדים` → `חרדים`, 6.15.17c `הביאו` → `הנהיגו הנה` (√*nī*), 6.13.5c `רוב` → `הרבה`.
+  Pass (c): 6.11.3a `בך חפצה` → `בתוכך … חפצה` (it read "desires you"); 6.15.2a, 8b `שמו` → `שָׂמוּ`; imperatives `הוֹשֵׁט`, `הוֹבֵל` vocalized.
+- `verify RV6.9-15 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- The poet does not know the thread or the weft, and asks whose son could speak "beyond the father below" (6.9.2); ears, eye and mind fly off in all directions (6.9.6).
+- The gods bow in fear to the fire that stands in the dark (6.9.7).
+- Fire sacrifices to its own body (6.11.2); heaven itself sacrifices inside the fire (6.12.2).
+- Fire runs like an indebted thief across the desert (6.12.5): praise, not blame.
+- The god feeds the wolf and the rival too (6.13.5).
+- A thought is enjoyed, chewed and chosen as food (6.14.1, if the object is the thought).
+- "We who do not know" serve "the one who knows better" (6.15.10): not knowing is no guilt.
+- A good household is "not one-horsed" (6.15.19).
+
+### Key parallels
+Shared motifs of cultures that never met: the god who feeds the predator, Ps 104:21 (6.13.5d); fire as messenger, Ps 104:4 (6.15.8a); the guard who does not sleep, Ps 121:4 (6.15.8c); words eaten, Jer 15:16 (6.14.1c, conditional);
+speech as honey, Prov 16:24 (6.11.3d); the runner, Ps 19:6 (6.12.1d); two better than one, Eccl 4:9 (6.15.19c); light seen out of darkness, Isa 9:1 (6.10.4c).
+
+### Proposals for the shared renderings
+- **Formulas:** F31–F32e and 7.4.9 copied exactly. **First copy:** 6.15.3e `לבְּהַרַדְוָאגַ'ה, נרחב!` → 6.16.33a.
+- **Near-copies:** *agníbhir idhānáḥ* `מוצת עם (כל) האַגְנִים` (6.10.2b, 11.6b, 12.6b); *purvaṇīka hotar* `רב־הפנים, כוהן־הקריאה`; 6.15.6d after 5.4.3d.
+- **New words:** *ótu* `עֵרֶב` (always vocalized); √*vā* / *u* `ארג`; *samará* `מפגש`; √*at* `שוטט`; *sáketa* `אחיד־כוונה`; *dūráādhī* `שהגותו ברחוק`; *puruvā́ja* `רב־פרסים`; *áva* √*tr̥̄* `הוריד`; *purás* √*dhā* `העמיד בראש`;
+  *hotrá* `כהונת־הקריאה`; *práyukti* `רתימה`; *vépiṣṭha* `הנלהב ביותר`; *chandá* `מזמר (?)`; √*sraṃs* `החליק`; *jáṃhas* `כנף (?)`; *vanerā́j* `מולך ביער`; *avartrá* `שאין לעצור אותו`; *dhávīyaṃs* `רץ מהר יותר`;
+  *r̥ṇá* (masc.) `בעל־חוב`; *nídā* `גנאי`; *dasmávarcas* `מופלא־הזוהר`; *kṣattár* `המקצה`; *pūrtí* `מלאות`; *vedhástama* `הנבון ביותר`; *avratá* `חסר־תקנות`; *apsā́* `זוכה־המים`; *r̥tīṣáh* `עומד־בהתקפה`; √*tras* `חרד` (√*rej* is `רעד`);
+  *ávr̥ta* `בלתי־חסום`; *ūrdhváśocis* `זקוף־הבערה`; *táruṣa* `העובר על`; *dyukṣávacas* `שמימי־הדיבור`; *ū́rṇāvant* `בעל־צמר`; *kulāyín* `דמוי־קן`; *atharvavát* `כמו אַתְהַרְוַן`; *asthūrí* `לא של סוס אחד`; *gā́rhapatya* `אדנות־הבית`.
+- **Recorded splits:** *vedyā́* `ידיעה (?)` (6.9.1b, 6.13.4b; against 7.21.5b, 3.56.1c); √*tūrv* `עבר (על)` (against 5.65.4c); *táruṣa* (against the noun `עליונות`, 3.2.3a).
+  **Recorded collisions:** *dravitár* and *dā́tar* 2 `קוצר`; *nídā* and *níd* `גנאי`; *bā́dhas* and *sabā́dhas* `בדחיפות`.
+
+### Lessons for the guidelines
+- `חפץ ב־` is a Hebrew idiom ("desires"): a locative beside √*vaś* needs `בתוך` or distance. `שמו` (√*dhā*, 3rd plural) reads "his name": vocalize `שָׂמוּ`.
+
 ## Parallels index
