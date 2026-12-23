@@ -615,3 +615,4 @@ in **הקבלה**. **Traps:** `דָּמוּ`, `גּוּלָה`, `שַׁכַּן`
   *sarāqu* of tears `זילף`; *kapāru* "wipe" `קינח`; the double stem of a Gtn shown by doubling. Decided: ***ašar* + clause = `מקום אשר`**, so the dog formula is `מקום אשר נשך – את בנו עזב`; *anzanuzû* transcribed (`תהום` only in the apparatus); names
   vocalized at their first occurrence **in each text**.
 - **Part 2 (EE, DG, SC, SN), 2026-12-23.** The "Proposals" of `project.md` (Part 2) are **accepted as written and bind**. Decided: *šuppatu* "rushes" `אגמון` (`סוף`, `גומא` are Exod 2's: the apparatus); *ṣabātu* = `תפס` in a text that also has *aḫāzu* (BB1.19–20 changed).
+- **Part 3 (GA, WM, FH), 2026-12-23.** The "Proposals" of `project.md` (Part 3) are **accepted as written and bind**; the seizing / releasing table of GA1–GA3 is there. The plant list, the "Marduk–Ea" dialogue and the chain of *walādu* are fixed strings.

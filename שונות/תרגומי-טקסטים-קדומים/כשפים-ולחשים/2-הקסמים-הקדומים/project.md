@@ -45,6 +45,7 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 - 2026-12-23: sources, selection, tool, renderings §12, brief, skeletons.
 - 2026-12-23: Part 1 (BR, BB, LM) drafted: 19 texts, 402 lines.
 - 2026-12-23: Part 2 (EE, DG, SC, SN) drafted: 24 texts, 368 lines.
+- 2026-12-23: Part 3 (GA, WM, FH) drafted: 23 texts, 347 lines.
 
 ## Decisions
 
@@ -71,6 +72,19 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 - *šuppatu* "rushes" = `אגמון` (`סוף`, `גומא` kept out of the line: Exod 2). *esittu* `עֱלִי` and `פִּיּוֹתָיו` are vocalized (unvocalized "upon me"; "fairies").
 - SC1.7–10: the scorpion is constant while the (unnamed, plural) waters come: SEAL's division, supported by the plural verbs; `(המים)` is marked as an addition.
 - *târu* D *ana* "turn into" = `הפך ל־` (SC2.20), elsewhere `השיב`: a split by sense.
+
+### Part 3 (GA, WM, FH), 2026-12-23
+- **Order:** the Hebrew of GA1–3, GA4–7, GA8–12, WM and FH was saved, block by block, before the English of that block was opened. Exception: opening GA1–3's English also printed that of GA10 and GA12 (GA11 has none), so those two were drafted after their
+  English had been seen. GA8–9 were drafted before theirs.
+- **GA1–GA3 are one tale; one table for the seizing and the releasing lists** (below). GA1 follows witness B; Avi24 + iii17 and Avi27 + iii19 follow A, which cuts those sentences in two. In iii1–iii9 A stands one line ahead of B. What one witness keeps is not bracketed.
+- **Differences shown:** the opening verb (*issuḫ* GA1, GA3; *ušēbiram* GA2) and the participle that follows it (`עוקרו` / `מעבירו`); GA1.iii26 B "in his land" against A `*במכלאתו*`; GA3 "(heart of) the shepherd Sîn"; GA3's releasing list in the 2nd person, to the plant.
+- *lū* + present in an oath or a command (GA3.9–14, WM1.11) = `אכן` + future, like *lū* + preterite.
+- **The vat is the belly** (GA8): the speaker addresses the brewing vat as a woman; `אותךְ`, `בלבךְ` with the shva.
+- *libbu* is `לב` also for the inside of a house (WM2.6), a vat (GA8.10), the Apsû (FH4.18).
+- WM6.19–21: the feminine "you" is the worm (SEAL's reading of *ši-na* as "tooth", against its lemma "two"); WM5.1–9 likewise the worm; WM5.15–18 is the speaker.
+- WM5.3, 9 *te-li*: one Hebrew, `תעלי`.
+- FH2.29–31 *a-dí-ší-im* = *nadû* "threw to her" (SEAL's lemma *diāšu* "thresh" is wrong; *nadānu* "gave" is possible).
+- FH1: *dalāpu* G `נודדת שנת־`, D `הדיר שינה`; *rubṣu* = `גלליה` (Sumerian *šurim* "dung"), elsewhere `רֵבֶץ`; *šasû* + object `קרא ל־`, elsewhere `צעק`: splits by sense.
 
 ## Proposals
 
@@ -139,6 +153,71 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 **SEAL's slips (lemma against form or its own English):** EE1.17 *yâti* for *attī*; EE2.3 *ṣertu* for *ṣerretu*; EE4.7 *kappu* "palm" in the glossary, "wing" at the line; DG3.6 *ezēbu* for *zâbu*; SC3.3 *tārītu* for *tarû*; SN3.7, 18 *ṣerru* "socket" for "snake"; SC2.18 "pinched" for *epēšu*.
 **Open:** EE1.2–4; EE1.24 (whom?); EE4.1–4; DG6.2–4 (plant or dog addressed); SC3.8–10, 22–28; SC4.1–3, 10; SC9.14–15; SN3.1–6, 10–13, 19–20.
 
+### Part 3 (GA, WM, FH)
+**The seizing and the releasing list (GA1–GA3; `את לב X ב־Y`, seizing verb `אחז`, releasing verb `יְשַׁלַּח` / `אכן תְּשַׁלַּח`):**
+| Akkadian | Hebrew | In |
+|---|---|---|
+| *libbi Sîn (ina šamê)* | `את לב סִין (בשמים)` | GA1, GA2; GA3 *rē'i Sîn* `את (לב) הרועה סִין` |
+| *libbi Šamaš nāsiḫīšu / nāsiḫīka / mušēbirīšu* | `את לב שַׁמַשׁ, עוֹקְרוֹ / עוקרך / מעבירו` | GA1 / GA3 / GA2 |
+| *libbi erṣetim qēbirtīšu* | `את לב הארץ, קוֹבַרְתּוֹ` | GA1 |
+| *alpim ina supūrim*; *immerim ina tarbaṣim* | `השור בדיר`; `הכבש במרבץ` | all three |
+| *kalbim ina rubṣīšu*; *šaḫîm ina irrītīšu* | `הכלב בְּרִבְצוֹ`; `החזיר *במכלאתו*` | GA1 |
+| *eṭlim ina šulêm*; *wardatim ina mēlulim / mēlultim* | `העלם ברחוב`; `העלמה במשחק` | GA1, GA2 |
+| *nūnim ina apsîm*; *iṣṣūrim ina appārim* | `הדג באפסו`; `הציפור בַּבִּצָּה` | GA1 |
+| *raqqim ina rušumtim*; *šeleppîm ina saḫsaḫḫatim* | `צב־המים בבוץ`; `הצב בְּסַחְסַחַּתוּ` | GA1 |
+| *annanna mār annanna ša ilšu annanna ištaršu annannītum* | `פלוני בן פלוני, שֶׁאֵלוֹ פלוני וְאֵלָתוֹ פלונית` | GA1, GA3, GA12 |
+
+**Fixed strings (byte for byte):**
+| Source | Hebrew |
+|---|---|
+| *Šamaš šammam ištu šadîm / ušēbiram* (GA2; compare DG6.1) | `שַׁמַשׁ את העשב מן ההר / העביר אליי` |
+| *anumma ana Asalluḫi mār Enki / qibiā-ma* | `עתה אל אֲסַלּוּחִי, בן אֶנְקִי, / אמרו:` |
+| *mannam lušpur ana …* (no *luwaʾʾer*) | `את מי אשלח / אל …` |
+| *libbu marṣu ša kīma pišanni katmu* | `הלב החולה, אשר כמו תיבה מכוסה הוא` |
+| *kīma mê nārim ēma illaku ul īdi*; *kīma mê būrti agâ ul īšu* | `כמו מי נהר, לאן ילך – אינו יודע`; `כמו מי באר, גל – אין לו` |
+| *kīma kakkulli pīšu katim; akalu u mû ul irrubūšum* | `כמו חבית פיו מכוסה; לחם ומים אינם נכנסים בו` |
+| *Marduk ippalissu-ma / ana abīšu Ea išassi*; *Ea Marduk ippal* | `מַרְדּוּךְ הסתכל בו / ואל אביו, אֵאָה, צועק הוא:`; `אֵאָה את מַרְדּוּךְ עונה:` |
+| *mārī, mīna lā tīdi-ma mīnam luṣṣib-šu* (GA4 "him"; elsewhere *-kum* "you") | `"בני, מה אינך יודע? ומה אוסיף לו?` (`לך`) |
+| *ša anāku īdû atta tīdi / ša atta tīdû anāku īdi* | `אשר אני יודע – אתה יודע, / ואשר אתה יודע – אני יודע.` |
+| *kīma šittim / gišûtim / šārim* (+ *liddi / ligšu / lišēṣi*) | `כמו צואה / גיהוק / רוח` (`ישליך / יגהק / יוציא`) |
+| *ṣī šārum*; *ina X ṣī šārum* | `צאי, רוח!`; `מן X צאי, רוח!` |
+| *Ningirim iqbi-ma / anāku addi* | `נִינְגִּירִימָה אמרה, / ואני השלכתי.` |
+| *X bēlet šipātim* | `X, גבירת הקסמים` |
+| *kikiṭṭum* (alone); *šinīšu šiptam tanaddīšum-ma* | `הטקס:`; `פעמיים קסם תשליך עליו` |
+| *kīma Anu šar šamê irḫû*; *šamû erṣetam irḫû* | `כמו שאָנוּ, מלך השמים, עיבר`; `השמים את הארץ עיברו` |
+| *būl Šakkan*; *Šakkan bēl būlim* | `בהמת שַׁכַּן`; `שַׁכַּן, אדון הבהמה` |
+| *X ulid Y*: Hebrew follows X's gender (WM4 → DS12) | `הארץ ילדה …`, `הטין ילד …`; *luḫummû*, *luḫāmu* `טין` |
+| *mītum ištu erṣetim iballuṭam-ma lā tellî* | `(עד אשר) המת מן הארץ / יחיה – / לא תעלי!` |
+| *anāku rīmu kadru ša šadî*; *addi šiptam ana ramānīya* | `אני ראם / מתנשא של ההר`; `השלכתי קסם / על עצמי` |
+| *tammuʾāti Anam u Antam, Laḫmam u Dūram, erṣatam u naʾilēša* | `מושבעת את באָנוּ ובאַנְתּוּ, / בלַחְמוּ ובדּוּרוּ, / בארץ ובנחליה:` |
+| KA.INIM.MA: *šà-gig-ga*; *nim-ma-kam ka-kíši-re-da-kam*; number + | `נוסח ללב חולה.`; `נוסח לזבוב, / לקשירתו.`; `4 נוסחים.` |
+| *ṣābu u mātum dalīlīka idallalū* | `הצבא והארץ את תפארתך מפארים` |
+
+**Words (GA):** *šūsumu* הולם מאוד, *damāqu* נוי; *šammu ša libbi* עשב הלב; *nasāḫu* עקר; *qebēru* קבר; *appāru* `בִּצָּה` ★ (*apu* אגם, *šuppatu* אגמון, *ṣuṣû* סבך); *rušumtu* בוץ; *ḫammu* בריכה; *anumma* עתה; *pišannu* תיבה; *agû* "wave" גל; *kakkullu* חבית; *namzītu* גיגית; *katāmu* מכוסה;
+*apālu* ענה; *waṣābu* הוסיף; *ḫašû* קורנית; *kirbānu* רגב, of salt `גוש מלח`; *šittu* II צואה; *gišûtu* גיהוק, *gešû* גהק; *dišpu* דבש; *qablu* pl. מותניים; *lêmu* אכל; *nâḫu* נח; *pašāḫu* נרגע; *qarrādu* גיבור; *êš* לאן; *nêru* קטל; *pursītu* ספל; *erû* III עירום; *ašru* מקום; *nuḫšu* שפע; *nišū* אנשים;
+*nakāpu* Gt התנגח; *almattu* אלמנה; *qatāru* D קודר; *ḫasāru* D פורר; *napāḫu* ניפח (of a torch הצית); *kukudru* קיבה; *eqlu* שדה (also *ṣēru*); *zappu* זיפים; *mūṣû* מוצא; *kušīru* הצלחה; *rakābu* רכב; *kuruppu* סל; *mašāḫu* מדוד; *kannu* `כַּן`; *burussu* מגופה; *qerītu* משתה; *tebû* קם, Š הרים מ־;
+*šalû* II זרק; *tuḫḫu* פסולת (*kupsu* גפת); *minûtu* דקלום; *rasānu* שרוי; *qibītu* אמרת־; *šūtu, ištānu, šadû, amurru* רוח הדרום, הצפון, המזרח, המערב; *lemnu* רע; *emru* אשר תפח; *qû* קב; *dabābu* D מדובב; *ubānu* אצבע; *tākaltu* `*קרביים*`; *kappu* "hand" כף; *suqtu* סנטר; *erû* Š `הָרָה עשה`;
+*nagāšu* הלך אל; *pānū šaknū* פניי שׂומים; *šipirtu* שליחות; *kupatinnu* כדור; *ašāgu* קוץ; *ḫepû* שבר; *qūlu* דממה; *kussû* כיסא; *erēšu* "ask" ביקש; *magāru* הסכים; *šatû* שתה. Transcribed: `סַחְסַחַּתוּ`, `כִּתּוּ`, `אַפָּרִיכּוּ`.
+**Words (WM):** *muḫḫu* גולגולת (*ina muḫḫi* על פני); *ḫarḫasannu* אפרכסת; *uznu*, *ḫasīsu* אוזן; *naḫīru* נחיר; *tibûtu* קימה; *erbû* ארבה; *askuppu / askuppatu* מפתן; *ramāku* טבילה; *lulīmu* יחמור; *šūru* פר; *nammaštu* רומשת; *arku* ארוך, *kurû* קצר; *ḫurru* חור; *mutūtu* `*גבורה*`; *idu* "side" צד; *supû* תחינה, *ṣūḫu* צחוק;
+*mūnu* זחל; *tānēḫu* אנחה; *tazzīqu* צער; *kanāku* חתם; *šibītu* תפר; *ramû* D הרפה; *birītu* בין; *tulû* שד; *walādu* ילד; *buʾšu* באושה; *zubbu* זבוב; *tūltu* תולעת; *lullumtu* `*בגד־דרך*`; *ḫabāru* `*סמיך*`; *pelû* D האדים; *ebû* עבה; *ṭabāḫu* טבח; *enēqu* ינק; *niggallu* מגל; *ṣurru* צור; *ṣalāmu* D השחיר;
+*nâlu* שכב; *rīštu* שמחה; *rīmu* ראם; *kadru* מתנשא; *ṭênu* טחן; *rakāsu* קשר; *bīšu* רכוש; *murru* מור.
+**Words (FH):** *mimma* שום דבר; *kaparru* נער־הרועה; *emqu* חכם; *rabîš* מאוד; *wâru* D ציווה; *ūmišam* יום יום; *šumēlu* שמאל; *kīma* + infinitive במקום; *awātu* pl. "lawsuit" בעל דברים; *ṣābu* צבא; *lēʾûtu* יכולת; *arqu* ירוק; *ṣillu* צל; *miṭirtu* תעלה; *burrumu* מנומר; *kakku* מקל (of the newborn boy נשק); *šibirru* מקל־רועים;
+*bâru* לכד; *bappiru* לחם־שכר; *šuršu* שורש; *nabalkutu* Š הפך; *diqāru* סיר (feminine); *kubtu* כובד; *ganūnu* מחסן; *pappāsu* דייסה; *kāsu* כוס; *kakkūsu* `כַּכּוּסוּ`; *pitiltu* פתיל; *pašāru* התיר; *qanû* קנה; *zibnu* מחצלת; *bāʾeru* דייג; *ammīni* למה; *lasāmu* רץ; *kašādu* השיג; *abarakkatu* סוכנת; *amšāli* אתמול; *pû* II מוץ;
+*itû* גבול; *ṭeḫû* התקרב; *nakru* אויב, *ḫabbātu* שודד; *šeʾu* שׂעורה.
+**Names:** `אַנְתּוּ` (FH3 *AN-tám*; EE1 *A-na-tám* `אֲנָתוּ`), `אַלַּתוּ`, `נוּסְכּוּ`, `אֶסִיכִּילָה`, `נִיפּוּר`, `נִינְגַּל`, `בּוּרוּ` (a field measure).
+**One Hebrew for two lemmas, kept:** עבה (*ebû*, DG *paglu*); שדה (*ṣēru*, *eqlu*); שבר (*ḫepû*, *šebēru*); לכד (*bâru*, *kamû*); אוזן (*uznu*, *ḫasīsu*); מפתן (*askuppu*, *askuppatu*).
+**Gate bugs (10 lines; `verify` still reports them):**
+- the `קסם` gate needs the spellings `en-ne-nu-ri` (GA3.15) and `en ni-nu-ri` (GA11.16');
+- the `השליך` gate needs `liddi` (GA4.19) and Old Assyrian `a-dí-ší`, `a-[d]í-ší` (FH2.29–31);
+- the `דודים` gate reads `מדודים` "measured" as `מ` + `דודים`: exempt the word (GA8.7);
+- the `ברא` gate finds `בראו` inside `בראותו` (FH1.9): it needs a word boundary;
+- the `קרא` gate needs `i-si-ma` (FH1.10);
+- the `תפח` words are free, but `תפוח` "swollen" is the reserved apple: we write `אשר תפח` (no change needed);
+- the formula check *utammī-* `השבעתיך` fires on GA11.15' `ú-ta-am-mi` without a suffix ("I put the threshold under oath"): it should ask for *-ka / -ki*.
+**SEAL's slips:** lemmas: GA2.1, 13 *šamšu* for *šammu*; GA3.1 *šammû* for *šammu*; GA4.2 *edû* "flood" for "know" (GA4.9 right); GA4.24 *leʾû* (its English: "consume"); GA5.25 *idu* for *nadû* (its English: "pour"); GA10.12 *kappu* "wing" (its English: "hand"); WM5.6 *ewû* (its English: "until there will be joy");
+WM6.19 *šina* "two" (its English: "tooth"); FH1.12 *āliku* for the imperative; FH2.29–31 *diāšu*. English: WM5.14 left out; WM6.23 "myth" for "myrrh".
+**Open:** GA1 `סַחְסַחַּתוּ`, `*במכלאתו*`; GA4.22–24; GA5.19, 23–25; GA8.1, 6, 11; GA10.3; GA11.10'; WM1.12; WM2.7, 12; WM3.9–10, 12, 14; WM5.2, 4; WM6.19–21; FH3.3, 7, 12; FH4.20, 27; FH5.16'–18'.
+
 ## Key findings
 
 ### Part 1 (BR, BB, LM)
@@ -162,6 +241,16 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 6. **"His god is not with him"** is what the lurking scorpion waits for (SC4.13–14; SC9.15–16), as Lamaštu does (LM3.18).
 7. **The Bible:** `נחש אשר אין לו קסם` (SN1.13) ↔ Jer 8:17 `אֲשֶׁר אֵין לָהֶם לָחַשׁ`, the same phrase; `שׂם לתל` (EE1.7–8 ↔ Josh 8:28) [cognate]; `קיווה` of a lurker (SC4.13 ↔ Ps 119:95) [cognate]; the lifted eyes (EE4.9 ↔ Gen 13:14) [cognate].
 8. Playing with the dangerous creature (SC3.7 ↔ Job 40:29; Isa 11:8); the snake's crawling as a god's gift, not a curse (SN2.7 ↔ Gen 3:14) [divergence]; the Ulāya (SN2.2 ↔ Dan 8:2).
+
+### Part 3 (GA, WM, FH)
+1. **The cure is an exact repetition:** a beautiful plant, brought by the sun himself, seizes every heart, the sun's first of all; the healing is the same list said again with "release" (GA1–GA3). The sick man is the last name in a list of sun, moon, earth, ox, fish and tortoise.
+2. **The body as a brewery:** the shut belly is a covered mash-tub (GA4.4); the vat has "a heart", its bung is thrown away and there is wind, its dregs become recitation and its water a spell (GA8); a messenger of Ea breaks the vat and the alewife weeps (GA11).
+3. **A heart that walks off:** "Heart, where are you going?" – "to kill the girl"; it must return to its place (GA5).
+4. **A pedigree for a worm:** Anu – sky – earth – stench – mud – fly – worm (WM4), and she is "daughter of Gula", the goddess who kills her. DS12 has the same chain with plants.
+5. **"Until the dead comes to life from the earth"** is a measure of never (WM5.6–9) ↔ Isa 26:19 [divergence].
+6. **Even a goat has a lord:** Enki condemns the goat that keeps him awake, and Šakkan is begged at once not to go to law over her (FH1.15–18).
+7. **The Bible:** wind in the belly and a sealed vessel (GA4 ↔ Job 32:18–19); the shepherd's flying sleep (FH1.6 ↔ Gen 31:40); `בעל דברים` of a lawsuit (FH1.18 ↔ Exod 24:14); "whom shall I send" (GA2.10 ↔ Isa 6:8).
+8. Worms and stench together (WM4.2–3 ↔ Exod 16:20); the sky's seed in the earth (GA12.v39 ↔ Isa 55:10); `רוח … רעה` (GA9.2' ↔ 1 Sam 16:15); a pot addressed, feminine (FH3 ↔ Ezek 24:6).
 
 ## Review
 
