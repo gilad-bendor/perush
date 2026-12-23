@@ -1,0 +1,26 @@
+# Round 12 – the orchestrator's log
+
+Parent session: `session_01UnH1L3P377RfKrSeUFoc7S` (title `Round12: …`), branch `translation-round-12` (from `origin/main` 50f658cd).
+Started by the Round 11 session. Plan: `translation-program.md`, "Round 12".
+
+| Run | Texts | Child session | Branch | Started | State |
+|---|---|---|---|---|---|
+| 1 (RV6) | the Rigveda, Book 6 whole | – | `translation-round-12-run-1` | – | launching |
+| 2 (SU5) | the laments for Nibru and Eridug, the Dumuzid cycle completed, Lu-diĝira's elegies, A Man and his God, proverb collections 4, 5, 8, 13 | – | `translation-round-12-run-2` | – | launching |
+| 3 (HI4) | the Hittite kings speak (I): Anitta, Ḫattušili I's Testament and Annals, the Palace Chronicle, Telipinu, the Apology of Ḫattušili III | – | `translation-round-12-run-3` | – | launching |
+| 4 (EG5) | the love songs, the Harpers' Songs, papyrus Chester Beatty IV, the Aten hymns | – | `translation-round-12-run-4` | – | waits for a slot |
+| 5 (AK3) | Standard Babylonian hymns and prayers | – | `translation-round-12-run-5` | – | waits for a slot |
+| 6 (AK4) | the pre-canonical incantations | – | `translation-round-12-run-6` | – | waits for a slot |
+
+No run of this round waits for the user's approval.
+
+## The user's instructions in force (their typed turns of 2026-12-22 in the Round 10 session, checked there by this session)
+- 19:30 UTC: the special schedule "should be kept untill I say otherwise - even into Round11 (Claude has double-usage and also a free-reset)";
+  20:16 UTC: "Ignore the weekly limit warning: take it to the end." STATUS §4 carries both into Round 12.
+- Read as: `allowed` and any `allowed_warning` go on; `rejected` waits for its reset (the weekly one: tell the user once, with the reset time);
+  `isUsingOverage: true` stops at once. At most three agents over the whole tree.
+
+## Log
+- 2026-12-23 11:25 UTC: the round started; quota `allowed` (five_hour, reset 15:20 UTC). Bases probed: VedaWeb's TEI of Book 6, ETCSL's live pages,
+  Zenodo's TLHdig, AED-TEI, eBL, SEAL, OAPEN all answer; ORACC, CAB, web.archive.org and zora do not (no run needs them as a base).
+- The hourly watchdog created (`25 * * * *`, "Round12 watchdog").
