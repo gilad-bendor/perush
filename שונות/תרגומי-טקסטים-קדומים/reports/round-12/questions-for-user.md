@@ -12,3 +12,5 @@ other readings in the notes (6.47.15d, 6.44.23d, 6.2.3d, 6.16.47).
 ## Run 2 (Sumerian) – none
 
 ## Run 3 (the Hittite kings) – none
+
+## Run 6 (the incantations) – none

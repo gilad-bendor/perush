@@ -10,7 +10,7 @@ Started by the Round 11 session. Plan: `translation-program.md`, "Round 12".
 | 3 (HI4) | the Hittite kings speak (I): Anitta, Ḫattušili I's Testament and Annals, the Palace Chronicle, Telipinu, the Apology of Ḫattušili III | `session_01UnH1L35X9rGw6Vb2QLQP8W` | `translation-round-12-run-3` | 2026-12-23 11:28 UTC | **done** 2026-12-23 15:52 UTC (6 texts, 1,129 entries, every text independently reviewed with a blind first reading – 303 lines changed; the new corpus `כתבי-המלכים-החתיים/`; report `run-3.md`, commit 4fc91144); archived |
 | 4 (EG5) | the love songs, the Harpers' Songs, papyrus Chester Beatty IV, the Aten hymns | `session_01UnH1L4KeVY1hVaMzTtazG7` | `translation-round-12-run-4` | 2026-12-23 17:07 UTC | working |
 | 5 (AK3) | Standard Babylonian hymns and prayers | `session_01UnH1L1Qizh86Vs6g5KoRbx` | `translation-round-12-run-5` | 2026-12-23 13:54 UTC | working |
-| 6 (AK4) | the pre-canonical incantations | `session_01UnH1L5VX6cFLMqgnu3oKPC` | `translation-round-12-run-6` | 2026-12-23 15:53 UTC | working |
+| 6 (AK4) | the pre-canonical incantations | `session_01UnH1L5VX6cFLMqgnu3oKPC` | `translation-round-12-run-6` | 2026-12-23 15:53 UTC | **done** 2026-12-23 18:25 UTC (92 texts in twelve themes, 1,630 lines, chosen by a measured rule from 198 non-love nodes; every line read blind by four reviewers – 120 lines changed; report `run-6.md`, commit 08e851a3); archived |
 
 No run of this round waits for the user's approval.
 
@@ -33,3 +33,5 @@ No run of this round waits for the user's approval.
 - 2026-12-23 16:25 UTC: check-in – runs 1, 5, 6 working.
 - 2026-12-23 17:04 UTC: run 1 done and accepted (the Vedic verifier, selftest and quotes pass here). Its questions 1–4 are readings, settled by the lead as drafted (the alternatives are in the notes); question 5 (*taráṇi*) is in `questions-for-user.md`. For the finalization: **535 lines of the six Rigveda books were vocalized largely by script and not read in context** (396 imperatives; the 147 distinct forms were checked): an independent reader of the changed `>` lines; masculine Dawns in the older books; the Elizarenkova headers of Book 5 (5.1, 5.31, 5.37–51). Run 4 (EG5), the last, takes the slot.
 - 2026-12-23 17:07 UTC: run 4 launched: all six runs are launched.
+- 2026-12-23 17:25 UTC: check-in – runs 4, 5, 6 working.
+- 2026-12-23 18:25 UTC: run 6 done and accepted (its 92 SEAL pages fetched here, its verifier, the hymn and love verifiers and the quotes pass); no question for the user. For the finalization: its splits (*qimmatu*, *šērtu*, *bāštu*, *ernittu*, *sūqu*, *kapāru*, *anzanuzû*); a reader for five lines changed after the reviews (FH1.6, FH1.7, SC9.11, GA1.iii19, DS5.9), the translation's head and the index's key findings. The free slot goes to the finalization's first batch, the Vedic one (its corpus is in no running run).
