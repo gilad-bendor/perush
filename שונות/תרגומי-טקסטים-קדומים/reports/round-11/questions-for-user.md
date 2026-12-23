@@ -10,3 +10,7 @@ the sexual similes of 5.61 explained in one plain sentence each. **A request:** 
 need its Books VI, VIII and IX.
 
 ## Run 2 (Inana) – none
+
+## Run 3 (Egyptian) – one wish, nothing blocked
+A photograph or a hieroglyphic edition of line 150 of the Victory Stela of Piye would settle one word: `טמאים` ("unclean", as drafted) or
+`ערלים` ("uncircumcised", the usual translation). Our open base gives no hieroglyphs.

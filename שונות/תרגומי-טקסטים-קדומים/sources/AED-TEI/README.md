@@ -43,7 +43,7 @@
 | `BD-125--pJuja-CG-51189/`, `BD-125--pMaiherperi-CG-24095/` | Tb 125 (pJuja; pMaiherperi) | ZJ45MN6I2BEBXIOF4E2OH4PK64, S4KP2OGKXFCPPK7Q5MHFEE6R7A | 121, 98 | witnesses (BD) |
 | `BD--pNu-BM-EA-10477/` | the other 135 TLA texts of pNu (Tb 1 … Tb 189, (Tb 190); TLA titles `pLondon BM EA 10477 (pNu)//Tb NNN`), each `<ID>.xml` + `_st` + `_wt`; retrieved 2026-11-06 (Round 6 run 2) | see `concordance_name_text_id.csv` | 1,778 (each text numbered from 1; Tb 149: "N. Stätte" headings; Tb 150: "N. Darstellung"; Tb 151: `1,1`…) | project 6 (NU1–NU10; the papyrus's order: `חכמה-ובריאה-במצרים/renderings.md` §12.1) |
 | `BD-175--pCha-Turin-8438/` | Tb 175 (pTurin Museo Egizio 8438, pCha) | PHHTCP56KNFFXCKMBRE6SCOCGU | 65 | project 6 (CH, the appendix) |
-| `Bremner-Rhind--4-Overthrowing-Apophis/`, `Bremner-Rhind--5-Names-of-Apophis/` | pBM 10188: the Book of Overthrowing Apophis; the Names of Apophis | A2PTGDCYB5E4XK6OORW6V4QHOE, 2Z3OHH5EKZEUTAFMAIWR2PXTGE | 264, 60 | (the Apophis spells: for the fifth-day dossier) |
+| `Bremner-Rhind--4-Overthrowing-Apophis/`, `Bremner-Rhind--5-Names-of-Apophis/` | pBM 10188: the Book of Overthrowing Apophis; the Names of Apophis | A2PTGDCYB5E4XK6OORW6V4QHOE, 2Z3OHH5EKZEUTAFMAIWR2PXTGE | 264, 60 | the dossier (AP); project 20 (BR4–BR7; Round 11 run 3) |
 
 | `Kagemni--pPrisse/`, `Ptahhotep--pPrisse/` | pPrisse (pBN 183–194): the Instruction for Kagemni (cols. 1–2), the Instruction of Ptahhotep, version P (cols. 4–19) | KI7QRD7K55C6PJRUN5AFW6OFLI, DKAFDVSXYFADJDS3Z3AOISAP4U | 21, 196 | project 11 (KG, PH; Round 9 run 4) |
 | `Ptahhotep--pBM-EA-10371-L1/`, `Ptahhotep--pBM-EA-10509-L2/`, `Ptahhotep--tCarnarvon-1/` | Ptahhotep, versions L1, L2+L2G, C | 3W45TQYQ3RCX5DXZ7DIZ43JWNQ, KETLFI2GYFFA5BT77EZJJRIEGQ, VPAOENGVZFEZ5G5MZFIAJUBKTQ | 174, 137, 7 | witnesses (PH) |
@@ -58,6 +58,10 @@
 | `Man-and-his-Ba--pBerlin-P-3024/` | pAmherst 3 + pBerlin P 3024: Der Lebensmüde | XZIG534KFVGODK6N7G5RP7SSDE | 165 | project 17 (BA) |
 | `Ipuwer--pLeiden-I-344-recto/` | pLeiden I 344 recto: Admonitions = Ipuwer | GJA5VMSJDFAOPG6TP6ZYY3KCRI | 226 | project 18 (IP) |
 | `LRL--Late-Ramesside-Letters/` | the 61 TLA letter records (`bbawbriefe`, ed. I. Hafemann) dated Ramesses XI, with text | see `egypt_tools.py` `LR_ORDER` and `19-…/project.md` | 1,037 | project 19 (LR1–LR3) |
+| `Bremner-Rhind--1-Songs-of-Isis-and-Nephthys/`, `--2-Colophon/`, `--3-Bringing-out-Sokar/` | pBM EA 10188: 1. Gesänge von Isis und Nephthys; 2. Kolophon; 3. Ritual des Herausbringens von Sokar | 45APBFH7ENHZVHELL64L5XSRBY, N37VGOQ35ZENJBCOH5XXVLY5TQ, 5IIW4OYCGJHHLBVVN4RV436BDM | 455, 41, 101 | project 20 (BR1–BR3; Round 11 run 3); with `--4-…` and `--5-…` above: BR4–BR7 |
+| `Piye--Victory-Stela-Cairo-JE-48862/` | Siegesstele des Piye: the text field and the 17 records of the picture field | 66ATQAWY55BNBFZYHSRGQK5RG4 (text); the others: `egypt_tools.py` `PI_ORDER` | 159 + 19 | project 21 (PI) |
+| `Heqanakht--letters/` | pMMA Hekanakhte I–IV; pCairo 31061 (CG 58045), Brief des Nechet | 7TJ2A6REXFGQRCQ4BIGHZS7SBQ, BXBN32WCKVGFVNI4AHW335JG3Y, RD55QJYC25AQNJXGO2R57C64VA, 3FDL33YHQRFGBFDPHX4PWAUE2M, NUO3VZSWOJC47JNC4ASNNGR3FY | 43, 58, 12, 6, 16 | project 22 (HK) |
+| `Letters-to-the-Dead/` | pLeiden I 371 (Brief an die Tote Anchiri); oLouvre 698 (Brief an den Sarg der toten Ichtai) | 35YX25CHO5FOFH5WUOQEG6DCHA, BCENVWDQJRGYTGLDTYHTUA6R4I | 37, 44 | project 23 (LD) |
 - **The order of pNu's chapters** (not in AED: each chapter is its own text): the Bonn Totenbuch-Projekt's object record
   TM 134299 (`https://totenbuch.awk.nrw.de/objekt/tm134299`, field "Inhalt"; retrieved 2026-11-06 with curl – the site's
   lists load by JavaScript, but an object page is plain HTML), matched to AED in `egypt_tools.py` `NU_ORDER`.
