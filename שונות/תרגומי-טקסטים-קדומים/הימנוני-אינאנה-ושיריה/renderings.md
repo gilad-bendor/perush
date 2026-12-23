@@ -146,3 +146,8 @@ The proposals of `3-שירי-דומוזי-ואינאנה/project.md` "Part 2" ar
 `ראוי־הצמרת שלי`, `נתחבק!`, `המחבצה קול תשמיע!`, `כעץ־מֵס – בחצר`, the lament words of DIJ). Coordinator: decisions 9–14 go to the
 reviewer; DIJ's reading (how the lament for Dumuzid began) stays in the notes, marked as ours; *na-gada* / *nāqidu*: `נוקד` is
 [cognate] through the Akkadian, the direction of the loan left open. The `ישר` gate is licensed by the split *si … sa₂*.
+
+### 5.3 Part 3 – T2: DIC1, DIP, DIR, DIB1, DID1 (merged 2026-12-23)
+The proposals of `3-שירי-דומוזי-ואינאנה/project.md` "Part 3" are binding as written there (the wedding summons, `פתחי את הבית,
+גבירתי`, the vulva song's nouns, the E-namtila refrain, `ללכת אדע!`, and for Iddin-Dagan A the royal blessing: `X … תני לו!`, `X עמו
+יהיה!`, `ראש מורם – הלך`, `ימים (שם) יאריך`). Coordinator: decisions 15–22 go to the reviewer. Gate: *kislaḫ* licenses `בּוּר`.
