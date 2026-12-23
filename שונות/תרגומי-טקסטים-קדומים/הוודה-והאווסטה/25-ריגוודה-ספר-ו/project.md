@@ -53,6 +53,7 @@ Part 1 (reviewer 1): an epithet between two commas heard as an address, and a vo
 marker that differs from the older books (√*tr̥̄* `עבר את`).
 Part 2 (reviewer 1): headings, contexts and intros that interpret beyond the lines (6.9: weaving = song is the commentators' reading); a word cut off from its verb; an injunctive between modal verbs rendered as a statement.
 Part 3 (reviewer 1): an adjective or a relative clause cut from its noun attaches to the nearest name; an unmarked object is heard as a subject; a verb supplied although the next line has one; "only here" written without checking `gra`.
+Part 4 (reviewer 1): an accusative without `את`; a word of the text put inside `( )` (*te* is in the text); a second Hebrew for a recurring word; images in the notes that the lines do not have.
 
 ### For the consistency pass (the coordinator's list)
 - `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
@@ -406,21 +407,20 @@ were written; in **6.24 Jamison's text was printed before our lines** were writt
 | 6.22.6a *māyáyā* | `בתחבולה הזאת את ההוא, שגדל` | whose wile: open in the line, as in the source |
 | 6.23.2c *dákṣasya bibhyúṣaḥ* | `בעוד הכשרון מפחד` | genitive absolute (Geldner); Grassmann: the god Dakṣa |
 | 6.23.5a *vāvā́na* | `את אשר בו זכה` | √*van* "win" (Geldner: "earned"); Jamison: "holds dear" |
-| 6.23.7a *bodhi* | `שִׂים לב לעוגת־הזבח שלנו` | √*budh* (Geldner): the cake is an object; Zurich: √*bhū* |
+| 6.23.7a *bodhi* | `הִתְעוֹרֵר אל עוגת־הזבח שלנו` | √*budh* (Geldner), as 6.21.5d: the cake is an object; Zurich: √*bhū* |
 | 6.24.1c *arcatryà* | `שעל הגברים לזמר לו` | the dative is the agent (Jamison) |
-| **6.24.3ab** | `כמו ציר משני גלגלים, גיבור, (גודלך) הרם / עודף קדימה` | noun supplied after 6.21.2 (Geldner, Jamison); Oldenberg: "the lofty axle" |
+| **6.24.3ab** | `כמו ציר משני גלגלים, גיבור, (הגודל) הרם / שלך עודף קדימה` | noun supplied after 6.21.2 (Geldner, Jamison); Oldenberg: "the lofty axle" |
 | 6.24.4d | `בעלות־קשר, בלי קשר, טוב־המתן` | *dā́man* is both "bond" and "gift"; pun in the note |
 | **6.24.5ab** | `פעולה אחת היום, ואחרת מחר; / ואת האַיִן ליֵשׁ, ברגע, עושה אִינְדְּרָה` | Geldner, Grassmann; Jamison's chiasm (today's deed is, tomorrow's is not yet) in the note |
 | 6.24.5cd | `עוקף את רצונו של הָאָרִי הוא` | singular verb: Indra (Grassmann, Jamison) or each of the three gods (Geldner); `עוקף` as 7.40.3d |
 | 6.24.6ab | `ממך לכל עבר, … התנהלו` | subject unnamed: worshippers (Geldner) or thoughts (Jamison, after 6.34.1) |
 | **6.24.7ab** | `אשר לא הסתווים מזקינים אותו, לא החודשים, / לא הימים מרזים את אִינְדְּרָה` | *śarád* `סתו` kept, not "years" |
-| 6.24.8b *stavā́n* | `*החזק (?)*` | as 2.19.5b, 2.20.5c; "praised" (Geldner, Jamison) in the note |
+| 6.24.8b *stavā́n* | `*המשובח (?)*` | √*stu* (Geldner, Jamison); review, with 2.19.5b, 2.20.5c to follow |
 
 **Zurich tags read otherwise:** 6.20.8d *iyádhyai* (√*i*, not √*yā*), 6.21.3d *íyakṣantaḥ* (√*naś*), 6.23.7a *bodhi* (√*budh*).
 
 ### Open decisions for the user
 - 6.20.8c: is Dyotana a man or "the shining one"? 6.23.7a: "take note of our cake" or "be generous to us"?
-- 6.24.8b: *stavā́n* "strong (?)" of Book 2, or "praised"? A change would touch three lines.
 
 ### Progress log
 - What rank 3 changed after the own lines: 6.20.3d; 6.23.2c, 7a; in 6.24 only the order of 8b.
@@ -442,7 +442,7 @@ Shared motifs of cultures that never met: the god as herdsman, Ezek 34:11 (6.19.
 a new deed, Isa 43:19 (6.24.5a); years without end, Ps 102:28 (6.24.7a, but this god still grows); mountains made level, Isa 40:4 (6.24.8c).
 
 ### Proposals for the shared renderings
-- **Names:** Dyotana `דְיוֹטַנָה` (6.20.8c: a dative in a stanza of names; Grassmann, Geldner; Jamison: adjective). Not names: *pakthín* `המבשל` (√*pac*, the third of four ritual tasks; Oldenberg weighed the people Paktha), *śā́radīḥ* `הסתוויים` (feminine adjective beside "forts"), *dhúni* in 6.20.12 `שואג`.
+- **Names:** Dyotana `דְּיוֹטַנָה` (6.20.8c: a dative in a stanza of names; Grassmann, Geldner; Jamison: adjective). Not names: *pakthín* `המבשל` (√*pac*, the third of four ritual tasks; Oldenberg weighed the people Paktha), *śā́radīḥ* `הסתוויים` (feminine adjective beside "forts"), *dhúni* in 6.20.12 `שואג`.
   Dabhīti `דַּבְּהִיטִי` is a name (existing row).
 - **New words, 6.19–6.20:** *aminá* `בלתי־נגרע`; *catín* `המסתתר (?)`; *ásāmi* `לא לחצאין`; *uttarā́t* `מלמעלה`; *sahásrabhara* `נושא־אלף`; *vr̥ddhámahas* `שרוממותו גדלה`; *dartnú* `מבקיע`; *arkásāti* `זכייה בזמר`; *pátana* `מעוף`; *áhimāya* `שתחבולותיו נחש`; *sudāman* `טוב־המתן`;
   *dáśamāya* `בעל־עשר־התחבולות`; *svabhiṣṭísumna* `שחסדו חסות טובה`; *vacoyúj* `נרתם־בדיבור`; *śā́rada* `סתווי`; *anudéya* `שיש למוסרו (?)`; *dhúnimant* `שואג`; *idhmábhr̥ti* `נושא־העצים`; *pakthín* `המבשל`.
@@ -455,5 +455,41 @@ a new deed, Isa 43:19 (6.24.5a); years without end, Ps 102:28 (6.24.7a, but this
 ### Lessons for the guidelines
 - A finite form can look like a name to the checker (*yamyāḥ*, 6.23.8d): license it in the note.
 - In a stanza of accusatives without a verb, leave the gap and say so in the note; every supplied verb decides who is friend and who is enemy.
+
+### Review (reviewer 1)
+**Blind order kept for all six hymns:** the 276 readings were written from the Zurich files and `gra` alone, before our files, `data`, `tr`, Jamison or this section were opened. The coordinator's message had already named the points to weigh and quoted a few renderings (6.24.3a, 6.24.8b, 6.23.7a and others).
+**6.24, independently:** the blind reading agrees with the lines except in 3ab, 6c and 8b (below) and in 4b, where I read *srutí* as "path" (`זרם` stays: 2.13.12b `הזרימה`, and the note gives Geldner's "Wege"); no line there says something only Jamison says.
+**Lines changed: 17 of 276:** fidelity 7, consistency 7, Hebrew 3. None in 6.19.
+
+| Reading | Label | Before | After | Why |
+|---|---|---|---|---|
+| 1 | 6.20.8a | `את וֵטַסוּ, את דַשׁוֹנִי בעל־עשר־התחבולות` | `את וֵטַסוּ בעל־עשר־התחבולות, את דַשׁוֹנִי` | *dáśamāya* stands beside Vetasu (Grassmann, Geldner) |
+| 1 | 6.20.8b | `הדוחק – אִינְדְּרָה` | `את הדוחק – אִינְדְּרָה` | *tū́tujim* is an accusative; it was heard as Indra's epithet |
+| 1 | 6.22.9a | `היית מלך` | `תהיה מלך` | *bhúvas* as 4.2.6c, 4.16.18a, 5.12.3b; not a past |
+| 1 | 6.24.3a, 3b | `(גודלך) הרם / עודף קדימה` | `(הגודל) הרם / שלך עודף קדימה` | *te* is in the text, only the noun is supplied |
+| 1 | 6.24.6c | `אליך, אותו האחד,` | `אליך,` | *táṃ tvā* is `אליך` / `אותך` everywhere; "the One" was an addition |
+| 1 | 6.24.8b | `*החזק (?)*` | `*המשובח (?)*` | below |
+| 2 | 6.20.8c | `פמליה לעולם, לדְיוֹטַנָה` | `פמליה תמיד, לדְּיוֹטַנָה` | *śáśvat* as 6.21.8d (`לעולם` is *nū́ cit*); the dagesh as in `דִּיווֹדָאסָה` |
+| 2 | 6.21.11d | `לדַסָה` | `לדַּסָה` | the dagesh, as `דָּאסָה` |
+| 2 | 6.23.5d | `הנוסח הגדלה` | `הנוסח מגדיל` | *bráhma várdhanam* as 2.12.14c, 5.73.10a |
+| 2 | 6.23.6a | `עשית לך הגדלות` | `עשית לך למגדילים` | the same; also the title and the intro |
+| 2 | 6.23.7a | `שִׂים לב לעוגת־הזבח` | `הִתְעוֹרֵר אל עוגת־הזבח` | √*budh* has one Hebrew (6.21.5d, 3.14.7c) |
+| 2 | 6.23.8a | `התבסם נא לפי` | `אתה – התבסם אכן לפי` | *sá mandasvā hí* = 3.41.6a |
+| 2 | 6.23.9a | `כאשר יחד בסחוטים` | `כדי (שיהיה) יחד בסחוטים` | *yáthā* as 5d and 10c of the hymn, whose verb is the one missing here |
+| 3 | 6.20.10c | `שבעת המבצרים, המחסה, הסתוויים, בקע` | `שבעת המבצרים הסתוויים, המחסה, בקע` | the adjective was cut off from its noun |
+| 3 | 6.21.1b | `הראוי־לקריאה, גיבור` | `את הראוי־לקריאה, גיבור` | after 1a it was heard as said of the bard |
+| 3 | 6.22.10a | `הנה לנו, אִינְדְּרָה, שלום` | `הנה (הָבֵא) לנו, אִינְדְּרָה, שלום` | a request was heard as a statement; *ā́ … bhara* stands in 3d |
+
+**6.24.3a: the line needs a noun.** *br̥hán* and *te* are both there without one, and Indra, who is addressed, cannot be the subject of a 3rd person; only the noun goes in `( )`. "The lofty axle" (Oldenberg) stays in the note.
+**6.24.8b, ruling: *stavā́n* = `*המשובח (?)*`, with its mark.** The form occurs three times, always of Indra. I found no root for "strong"; √*stu* is the only one that Oldenberg and Jamison leave standing, and Geldner has it here. The formation stays unexplained, hence the question mark.
+It touches two older lines, which I did not edit: 2.19.5b → `פינה, הָאֵל, לבן התמותה, המשובח (?),` and 2.20.5c → `בגוזלו את השחרים יחד עם השמש – המשובח (?) –`, with their notes ("strong (Grassmann)" in 2.19.5b: here his translation has "der Donnrer").
+**6.24.5cd, 6ab, confirmed:** the verb of 5d is singular and `הוא` leaves Indra or each god open; in 6b `התנהלו` names no subject, as the source.
+**6.20, confirmed:** 8ab without a verb (the next line opens another clause, so nothing in the text fills the gap); 8cd Indra's own speech (*sr̥jai*, 1st person; an imperative *sr̥ja* would have contracted with *iyádhyai*); 4d; 11c with its mark. Dyotana is a name (the recipient, in a stanza of names), spelled `דְּיוֹטַנָה`; *pakthín* `המבשל` and *śā́radīḥ* `הסתוויים` are not names.
+**6.21–6.23, confirmed:** 6.21.3ab with the marks; 6.21.11d (`מאוחר (?)`); *nakṣaddābhá*, *khidvas*, *vépī* / *vákvarī* with their marks; *sutúka* as 7.18.9c. 6.23.7a: √*budh*, because the cake needs a verb that governs it, and √*rā* "grant" would make Indra its giver.
+**First copies, confirmed letter for letter:** 6.19.9d = 6.35.2d `אִינְדְּרָה, הדר בעל־אור שִׂים בנו!`; 6.23.3a = 6.44.15a `יהיה אִינְדְּרָה שותה הסוֹמָה הסחוט,`.
+**Notes and intros that said more than the lines, cut:** "each worshipper sits under another branch" (6.24.3c), "drinks big, gives big" (6.24.9a), the danger to the praisers as a fact (6.22.2c, now Jamison's suggestion); in the intros, wealth that comes "by itself" (6.19), Dabhīti "awake" (6.20), the poet "seeking the answer" among the ancients (6.21), "god and sacrifice need each other" and "what he loves" (6.23, where the line says "won").
+**Commonest slips, for the next translator:** (1) an accusative without `את` beside a nominative (6.20.8b, 6.21.1b); (2) a word that *is* in the text put inside the `( )` with the supplied one (6.24.3a); (3) a second Hebrew for a word that recurs in the same part (*bodhi*, *yáthā*, *śáśvat*); (4) an image in a note that no line has.
+**For the coordinator:** the two lines of Book 2 above; the §3.1 row of Daśoṇi has `דַשׁוֹנִי` without the dagesh of the other names in initial ד (`דַּשׁוֹנִי`: the row, 6.20.4b, 8a); rows for Dyotana and Dasa.
+Checks: `build`, `verify RV6.19-24 --strict` no problems, `check_bible_quotes.py` 0; the rank-3 quotations of the notes matched by script against `tr` and Jamison's file.
 
 ## Parallels index

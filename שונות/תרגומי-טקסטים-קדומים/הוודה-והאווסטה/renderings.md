@@ -236,8 +236,8 @@ rendered).
 | Bharadvāja (RV 6) | ` bharadvaj` | `בְּהַרַדְוָאגַ'ה` |  | the poet of Book 6 and his family (pl. `בני בְּהַרַדְוָאגַ'ה`, as the Atris; the patronymic *bhā́radvāja* `בן בְּהַרַדְוָאגַ'ה`, 6.51.12b; *bharadvājavát* `כמו בְּהַרַדְוָאגַ'ה`); the Brāhmaṇas' and Upaniṣads' Bhāradvāja keeps its long ā (Round 12 run 1) |
 | Tugra (RV 6) | ` tugr` | `טוּגְרָה` |  | 6.20.8c, 6.26.4c; Bhujyu's father, 6.62.6b |
 | Vetasu (RV 6) | ` vetas(?:um\|ave)\b` | `וֵטַסוּ` |  | 6.20.8a, 6.26.4c |
-| Daśoṇi (RV 6) | ` dason(?:im\|aye)\b` | `דַשׁוֹנִי` |  | 6.20.4b, 8a |
-| Daśadyu (RV 6) | ` dasadyu` | `דַשַׁדְיוּ` |  | 6.26.4b |
+| Daśoṇi (RV 6) | ` dason(?:im\|aye)\b` | `דַּשׁוֹנִי` |  | 6.20.4b, 8a |
+| Daśadyu (RV 6) | ` dasadyu` | `דַּשַׁדְיוּ` |  | 6.26.4b |
 | Tuji (RV 6) | ` tujim\b` | `טוּגִ'י` |  | 6.26.4d |
 | Pīṭhīnas (RV 6) | ` pithinas` | `פִּיתְהִינַס` |  | 6.26.6c |
 | Raji (RV 6) | ` rajim\b` | `רַגִ'י` |  | 6.26.6c |
@@ -254,6 +254,8 @@ rendered).
 | Cumuri (RV 6) | ` cumur\|cumuri\b` | `צ'וּמוּרִי` |  | with Dhuni `דְּהוּנִי` (by hand: *dhúni* is also "roaring" `שואג`); 2.15.9a, 7.19.4c, 6.18.8b, 6.20.13b, 6.26.6b |
 | Namī (RV 6) | ` namim\b` | `נַמִי` |  | 6.20.6c |
 | Sāpya (RV 6) | ` sapyam\b` | `סָאפְּיָה` |  | Namī's surname or patronymic (6.20.6c) |
+| Dyotana (RV 6) | ` dyotanaya` | `דְּיוֹטַנָה` |  | 6.20.8c (Grassmann, Geldner; Jamison: an adjective) |
+| Dasa (RV 6) | ` uparam dasaya\b` | `דַּסָה` |  | 6.21.11d |
 | Navavāstva (RV 6) | ` navavastv` | `נַוַוָאסְטְוָה` |  | 6.20.11c |
 | Śāṇḍa (RV 6) | ` sando\b` | `שָׁאנְדָה` |  | a donor (6.63.9c) |
 | Sumīḷha (RV 6) | ` sumilhe\b` | `סוּמִילְהָה` |  | 6.63.9b |
@@ -1612,3 +1614,15 @@ Changed: KU2 4.15a, ISA 8a, SVU 2.15b, MUU 3.1.13a, 15a, 16a, 3.2.11a (*viśuddh
   *pányaṃs* `נערץ יותר`; *purudatra* `רב־המתנות`; √*dhvan* caus. `העלים (?)`; √*dambh* `הונה`; *tuvivā́ja* `עצום־הפרסים`; *pratiṣṭhí* `עומד־מנגד`; *sáhyu* `הגובר`; *áhighna* `הריגת־הנחש`; *ánu* √*hā* `נענה ל־`.
 - **Recorded splits:** *pánthā* `מסלול` in 6.16.3b, beside *ádhvan* `דרך` in 3a; *gárbha* `בטן` in 6.16.35a. **Recorded collisions:** *prasáh*, *sahantya*, *sáhyu* and √*sah* `גובר`; *gárbha* and *jaṭhára* `בטן`; *śatā́śri* and *kakúbh* `פאה`.
 - Review: reviewer 1; 12 `>` lines. 6.18.13b has no supplied verb (the names hang on 13c); `הָעוֹבֵר` "the crosser" vocalized (bare: "the embryo").
+
+### 11.74 RV 6.19–6.24 (Book 6, translator 1 = part 4; merged 2026-12-23)
+- **Names:** Dyotana `דְּיוֹטַנָה` (6.20.8c: a dative in a stanza of names; Grassmann, Geldner; Jamison: adjective). Not names: *pakthín* `המבשל` (√*pac*, the third of four ritual tasks; Oldenberg weighed the people Paktha), *śā́radīḥ* `הסתוויים` (feminine adjective beside "forts"), *dhúni* in 6.20.12 `שואג`.
+  Dabhīti `דַּבְּהִיטִי` is a name (existing row).
+- **New words, 6.19–6.20:** *aminá* `בלתי־נגרע`; *catín* `המסתתר (?)`; *ásāmi* `לא לחצאין`; *uttarā́t* `מלמעלה`; *sahásrabhara* `נושא־אלף`; *vr̥ddhámahas* `שרוממותו גדלה`; *dartnú* `מבקיע`; *arkásāti* `זכייה בזמר`; *pátana* `מעוף`; *áhimāya* `שתחבולותיו נחש`; *sudāman* `טוב־המתן`;
+  *dáśamāya* `בעל־עשר־התחבולות`; *svabhiṣṭísumna* `שחסדו חסות טובה`; *vacoyúj* `נרתם־בדיבור`; *śā́rada* `סתווי`; *anudéya* `שיש למוסרו (?)`; *dhúnimant* `שואג`; *idhmábhr̥ti* `נושא־העצים`; *pakthín* `המבשל`.
+- **6.21–6.22:** *ratheṣṭhā́* `העומד־במרכבה`; *yajñávr̥ddha* `שגדל־בזבח`; *avayuná* `חסר־המנהגים (?)`; *vayúnavant* `בעל־מנהגים (?)`; *tā́t* `כך`; *éṣṭi* `חיפוש`; *áśrama* `בלתי־נלאה`; *nakṣaddābhá* `מכשיל־המתקרבים (?)`; *parvateṣṭhā́* `העומד־על־ההר`; *khidvas* `לוחץ (?)`; *vépī* `רוטט (?)`;
+  *vákvan* `דובר (?)`; *tuvigrābhá* `עצום־התפיסה`; *rabhodā́* `נותן־הפראות`; *manojū́* `המהיר־כמחשבה`; √*vīḍ* `איתן`; *animāná* `חסר־המידה`; *suváhman* `הטוב־בהובלה`; *drúhvan* `המשקר`; *śatrutū́rya* `הכנעת־האויבים`; *madryadrík* `פונה אליי`.
+- **6.23–6.24:** *nímiśla* `מעורב`; *ábibhyant* `בלי פחד`; *pā́tar*, *papí* `שותה`; *praṇenī́* `המוביל־קדימה`; *rā́ṇḍya* `משמח (?)`; *vákṣaṇa* `מפריח`; *arcatryà* `שיש לזמר לו`; *urvyū̀ti* `שסיועו רחב`; *śā́ka* `יכולת`; *tantí* `חבל`; *adāmán* `בלי קשר`; *kárvara* `פעולה`; *śvás* `מחר`;
+  *ācakrí* `עושה`; *áva* √*kr̥ś* `הִרזה`; *dásyujūta* `מומרץ־בידי־הַדַּסְיוּ`; *amatrín* `בעל־הכלי`; *sutapā́van* `שותה־הנסחט`; *nāyá* `מנהיג`; *áraṇya* `יער`.
+- **Recorded splits:** *párā* √*dā* `מסר` (6.20.11d); √*ric* `הותיר` (6.20.4d); *avamá* `הקרוב ביותר` (6.21.5d); *dā́manvant* `בעל־קשר` (6.24.4d) beside `בעל־מתנות` (5.79.4d), the pun; √*nī* middle `התנהל` (6.24.6b); *amā́* `בבית` (6.24.10c). **Collision:** *śā́ka* and *śácī* `יכולת` (one root).
+- Review: reviewer 1; 17 `>` lines. *stavā́n* `המשובח (?)` (√*stu*: Geldner, Jamison) in 2.19.5b, 2.20.5c, 6.24.8b (Book 2 had `החזק (?)`, after Grassmann); 6.23.7a *bodhi* from √*budh* `הִתְעוֹרֵר אל`, as 6.21.5d.
