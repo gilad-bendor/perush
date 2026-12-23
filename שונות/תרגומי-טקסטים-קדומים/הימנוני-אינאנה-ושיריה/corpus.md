@@ -42,7 +42,7 @@ fewer than a quarter are undamaged:
 The near misses kept: P (64% readable), C1 (63%), F (64%), R (70%) – long songs with whole passages between their gaps.
 
 ## Status
-First draft complete (Round 11 run 2, 2026-12-22/23): three translators' chains, then four independent reviews (R1–R4: 195 of 2,134 `>` lines changed; the sections "Review R…" of the
+First draft complete (Round 11 run 2, 2026-12-22/23): three translators' chains, then four independent reviews (R1–R4: 198 of 2,134 `>` lines changed; the sections "Review R…" of the
 `project.md` files), not yet reviewed by the user. `inana_tools.py verify all --strict` and the quote checker: 0 problems. Report: `../reports/round-11/run-2.md`.
 
 ## Base, tools
