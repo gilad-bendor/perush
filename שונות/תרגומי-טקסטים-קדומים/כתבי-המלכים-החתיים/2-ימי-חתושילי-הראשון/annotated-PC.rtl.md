@@ -24,7 +24,7 @@
 
 ### 1.3
 `pa-ri-er še {LÚ}NINDA.DÙ.DÙ ḫu-u-up-pí-er ku-i-⸢da⸣ [IṢ-BAT pa-aš-ši-l]a-an šal-li-in`
-> ליבו, והם באופה *התעללו*, משום ש[תפס חלוק]־אבן גדול,
+> לִיבּוּ, והם באופה *התעללו*, משום [שתפס חלוק־אבן] גדול,
 - **פירוק:** `pa-ri-er` – parai- "blow, fan (a fire)", pret. 3pl ("ליבו"); `še` – šu + -e "they" ("והם"); `{LÚ}NINDA.DÙ.DÙ` – {LÚ}NINDA.DÙ.DÙ "baker" ("באופה"); `ḫu-u-up-pí-er` – ḫupp- "mistreat(?)", pret. 3pl ("התעללו"); `ku-i-⸢da⸣` – kuit "because" ("משום ש־"); `[IṢ-BAT` – ṢABĀTU "seize" (restored) ("תפס"); `pa-aš-ši-l]a-an` – {NA₄}paššila- "pebble", acc. (mostly restored) ("חלוק־אבן"); `šal-li-in` – šalli- "great, big", acc. ("גדול").
 - **הקבלה:** [equivalent] ↔ `חָטְאוּ מַשְׁקֵה מֶלֶךְ מִצְרַיִם וְהָאֹפֶה` (בראשית מ:א) – גם שם אופה של מלך נענש, וחטאו אינו נאמר. כאן הוא נאמר בדיוק: אבן אחת.
 - **הערות:** הסיפור אינו אומר "כעס המלך" או "ציווה". מוצאים אבן, הולכים, מדליקים. "גדול": כאילו אבן קטנה הייתה נסלחת.
@@ -40,7 +40,7 @@
 
 ### 2.1
 `{m}pa-ap-pa-as {LÚ}u-ri-an-ni-iš e-eš-ta {⸢URU⸣}[ta-a-ru-u]k?-ki-ma`
-> פַּפָּה אוּרִיַּנִּי היה. ובתַּרוּקָּה
+> פַּפָּה היה אוּרִיַּנִּי. [ובתַּרוּקָּה]
 - **פירוק:** `{m}pa-ap-pa-as` – Pappa (name), nom. ("פפה"); `{LÚ}u-ri-an-ni-iš` – {LÚ}uriyanni- (an official), nom. ("אוריני"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `{⸢URU⸣}[ta-a-ru-u]k?-ki-ma` – Tarukka (place), d.-l. + -ma (partly restored) ("ובתרוקה").
 - **הערות:** אוריני הוא נושא משרה בהיכל; כאן הוא מחלק מזון לצבא. השם נשאר בתעתיק, כי פירושו אינו ידוע.
 
@@ -48,18 +48,18 @@
 `NINDA.ÉRIN{MEŠ} mar-nu-an-na ma-ra-ak-ta {NINDA}šar-r[u?-wa(-)`
 > את לחם הצבא ואת הַמַּרְנוּוַנְט חילק, לחם־שַׁרּוּוָה […].
 - **פירוק:** `NINDA.ÉRIN{MEŠ}` – NINDA.ÉRIN{MEŠ} "bread of the troops" ("את לחם הצבא"); `mar-nu-an-na` – marnuwant- (a beer), acc. + -a "and" ("ואת המרנוונט"); `ma-ra-ak-ta` – mārk- "divide, share out", pret. 3sg ("חילק"); `{NINDA}šar-r[u?-wa(-)` – {NINDA}šarruwa- (a bread; partly restored) ("לחם־שרווה").
-- **הערות:** אשמתו אינה נאמרת במפורש. מן ההמשך נראה שלא חילק כראוי, או שלקח לעצמו.
+- **הערות:** אשמתו אינה נאמרת במפורש. מן ההמשך נראה שלא חילק כראוי, או שלקח לעצמו; במקור כתוב רק "חילק".
 
 ### 2.3
 `{m}pa-ap-pa-na {LÚ}u-ri-an-ni-in ša-ra-a šar-te-er A-NA GAL m[ar-nu-a]n-da-aš`
-> ואת פַּפָּה, האוּרִיַּנִּי, למעלה *סימנו*? אל כוס הַמַּרְנוּוַנְט
-- **פירוק:** `{m}pa-ap-pa-na` – Pappa (name), acc. + -a "and" ("ואת פפה"); `{LÚ}u-ri-an-ni-in` – {LÚ}uriyanni- (an official), acc. ("האוריני"); `ša-ra-a` – šarā "up" ("למעלה"); `šar-te-er` – šart- "wipe, mark(?)", pret. 3pl ("סימנו"); `A-NA` – ANA "to" (Akkadogram) ("אל"); `GAL` – GAL "cup" ("כוס"); `m[ar-nu-a]n-da-aš` – marnuwant- (a beer), gen. (partly restored) ("המרנוונט").
-- **הערות:** *šarā šarter* קשה; פירושו כאן אינו ברור.
+> ואת פַּפָּה, האוּרִיַּנִּי, *מרחו* למעלה. אל כוס הַמַּרְנוּוַנְט
+- **פירוק:** `{m}pa-ap-pa-na` – Pappa (name), acc. + -a "and" ("ואת פפה"); `{LÚ}u-ri-an-ni-in` – {LÚ}uriyanni- (an official), acc. ("האוריני"); `ša-ra-a` – šarā "up" ("למעלה"); `šar-te-er` – šart- "smear(?), wipe", pret. 3pl ("מרחו"); `A-NA` – ANA "to" (Akkadogram) ("אל"); `GAL` – GAL "cup" ("כוס"); `m[ar-nu-a]n-da-aš` – marnuwant- (a beer), gen. (partly restored) ("המרנוונט").
+- **הערות:** *šart-* הוא, לפי CHD (ערך *šart-*), "למרוח(?), לנגב". במה מרחו אותו אבד עם סוף השורה הקודמת; אולי בלחם שחילק.
 
 ### 2.4
 `MUN-an šu-uḫ-ḫa-a-er ša-na-aš-ta e-uk-ta {D[UG]}di-iš-šu-⸢um?-mi?-na⸣ [ ]`
-> מלח שפכו, והוא שתה (אותה) עד תום. ואת כלי־הַדִּישּׁוּמִי
-- **פירוק:** `MUN-an` – MUN "salt", acc. ("מלח"); `šu-uḫ-ḫa-a-er` – šuḫḫa- "pour, scatter", pret. 3pl ("שפכו"); `ša-na-aš-ta` – -aš "he" + -ašta ("והוא"); `e-uk-ta` – eku- "drink", pret. 3sg ("שתה"); `{D[UG]}di-iš-šu-⸢um?-mi?-na⸣` – {DUG}diššumi- (a vessel), acc. + -a "and" ("ואת כלי־הדישומי").
+> מלח שפכו, והוא שתה אותה עד תום. ואת כלי־הַדִּישּׁוּמִי
+- **פירוק:** `MUN-an` – MUN "salt", acc. ("מלח"); `šu-uḫ-ḫa-a-er` – šuḫḫa- "pour, scatter", pret. 3pl ("שפכו"); `ša-na-aš-ta` – šu + -an "it", acc. + -ašta ("והוא … אותה"); `e-uk-ta` – eku- "drink", pret. 3sg ("שתה"); `{D[UG]}di-iš-šu-⸢um?-mi?-na⸣` – {DUG}diššumi- (a vessel), acc. + -a "and" ("ואת כלי־הדישומי").
 - **הערות:** מי ששמר על המשקה שותה אותו, במלח. העונש עשוי מחומרי העבודה של הנענש.
 - **הערת שוליים:** פפה, הממונה על חלוקת המשקה, נענש בכוס של מלח.
 
@@ -79,13 +79,13 @@
 
 ### 3.1
 `KUR ar-za-ú-i-ia {m}nu-un-nu LÚ {URU}ḫu-u-ur-ma e-eš-t[a] KÙ.BABBAR-i[a KÙ].SI₂₂`
-> בארץ אַרְזַוָה נוּנּוּ, איש חוּרְמָה, היה. וכסף (ו)זהב
+> בארץ אַרְזַוָה היה נוּנּוּ, איש חוּרְמָה. וכסף (ו)זהב
 - **פירוק:** `KUR` – KUR "land" ("בארץ"); `ar-za-ú-i-ia` – Arzawa (place), d.-l. ("ארזוה"); `{m}nu-un-nu` – Nunnu (name) ("נונו"); `LÚ` – LÚ "man (of a city)" ("איש"); `{URU}ḫu-u-ur-ma` – Ḫurma (place) ("חורמה"); `e-eš-t[a]` – eš- "be", pret. 3sg (partly restored) ("היה"); `KÙ.BABBAR-i[a` – KÙ.BABBAR "silver" + -a ("וכסף"); `KÙ].SI₂₂` – KÙ.SI₂₂ "gold" ("זהב").
 
 ### 3.2
 `[n]a-at-ta ú-da-i ku-it ú-e-mi-ez-zi a-pa-aš-ša [pár]-na-aš-ša pí-⸢it-ta-ez-zi⸣`
-> אינו מביא; מה שהוא מוצא – את זה אל ביתו הוא *מריץ*.
-- **פירוק:** `[n]a-at-ta` – natta "not" ("אינו"); `ú-da-i` – uda- "bring", pres. 3sg ("מביא"); `ku-it` – kuit "what" ("מה ש־"); `ú-e-mi-ez-zi` – wemiya- "find", pres. 3sg ("מוצא"); `a-pa-aš-ša` – apā- "that" ("את זה"); `[pár]-na-aš-ša` – per, parn- "house" + -šša "his", all. ("אל ביתו"); `pí-⸢it-ta-ez-zi⸣` – piddai- "carry off, run", pres. 3sg ("מריץ").
+> אינו מביא; מה שהוא מוצא – את זה הוא מריץ אל ביתו.
+- **פירוק:** `[n]a-at-ta` – natta "not" ("אינו"); `ú-da-i` – uda- "bring", pres. 3sg ("מביא"); `ku-it` – kuit "what" ("מה ש־"); `ú-e-mi-ez-zi` – wemiya- "find", pres. 3sg ("מוצא"); `a-pa-aš-ša` – apā- "that" ("את זה"); `[pár]-na-aš-ša` – per, parn- "house" + -šša "his", all. ("אל ביתו"); `pí-⸢it-ta-ez-zi⸣` – piddai- "bring, carry" (CHD, piddai- B), pres. 3sg ("מריץ").
 - **הערות:** פתאום הווה: "אינו מביא … מוצא … מריץ". כך מספרים על הרגל של אדם, והשומע רואה אותו בשעת מעשה.
 
 ### 3.3
@@ -95,13 +95,13 @@
 
 ### 3.4
 `ú-wa-te-er pé-di-iš-ši-ma {m}šar-ma-aš-šu-un ḫa-at-ra-et pa-iz-zi-ma-aš`
-> הביאו; ובמקומו את שַׁרְמַשּׁוּ כתב. והוא הולך –
-- **פירוק:** `ú-wa-te-er` – uwate- "bring", pret. 3pl ("הביאו"); `pé-di-iš-ši-ma` – peda- "place" + -šši "his" + -ma, d.-l. ("ובמקומו"); `{m}šar-ma-aš-šu-un` – Šarmaššu (name), acc. ("את שרמשו"); `ḫa-at-ra-et` – ḫatrai- "write, send word", pret. 3sg ("כתב"); `pa-iz-zi-ma-aš` – pai- "go", pres. 3sg + -ma + -aš "he" ("והוא הולך").
-- **הערות:** "כתב": מינה אותו במכתב.
+> הביאו; ובמקומו את שַׁרְמַשּׁוּ כתב. והוא –
+- **פירוק:** `ú-wa-te-er` – uwate- "bring", pret. 3pl ("הביאו"); `pé-di-iš-ši-ma` – peda- "place" + -šši "his" + -ma, d.-l. ("ובמקומו"); `{m}šar-ma-aš-šu-un` – Šarmaššu (name), acc. ("את שרמשו"); `ḫa-at-ra-et` – ḫatrai- "write, send word", pret. 3sg ("כתב"); `pa-iz-zi-ma-aš` – pai- "go", pres. 3sg + -ma + -aš "he" ("והוא … הלך").
+- **הערות:** "כתב": מינה אותו במכתב. הפועל "הלך" עומד במקור בסוף השורה הזאת, ו"טרם" בראש הבאה; בחתית *nāwi* עם הווה הוא "טרם עשה".
 
 ### 3.5
 `na-a-ú-i A-BI LUGAL LÚ˽ŠUKUR.KÙ.SI₂₂ IŠ-PUR {m}šar-ma-a-aš-šu-un {m}nu-un-nu-un-⸢na⸣`
-> טרם; אבי המלך את איש חנית־הזהב שיגר, ואת שַׁרְמַשּׁוּ ואת נוּנּוּ
+> טרם הלך; אבי המלך את איש חנית־הזהב שיגר, ואת שַׁרְמַשּׁוּ ואת נוּנּוּ
 - **פירוק:** `na-a-ú-i` – nāwi "not yet" ("טרם"); `A-BI LUGAL` – ABI LUGAL "father of the king" ("אבי המלך"); `LÚ˽ŠUKUR.KÙ.SI₂₂` – LÚ ŠUKUR.KÙ.SI₂₂ "man of the golden spear" ("את איש חנית־הזהב"); `IŠ-PUR` – ŠAPĀRU "send" (Akkadogram), pret. 3sg ("שיגר"); `{m}šar-ma-a-aš-šu-un` – Šarmaššu (name), acc. ("ואת שרמשו"); `{m}nu-un-nu-un-⸢na⸣` – Nunnu (name), acc. + -a "and" ("ואת נונו").
 
 ### 3.6
@@ -109,17 +109,17 @@
 > אל הר תַּחָיָה הוליכו, וכשור רתמו אותם. ושל נוּנּוּ
 - **פירוק:** `ḪUR.SAG` – ḪUR.SAG "mountain" ("אל הר"); `ta-ḫa-ia-i` – Taḫaya (mountain), d.-l. ("תחיה"); `pé-ḫu-te-er` – peḫute- "lead (off)", pret. 3pl ("הוליכו"); `nu-uš` – -uš "them", acc. pl. ("אותם"); `GU₄-li` – GU₄-li "like an ox" ("כשור"); `tu-ri-er` – turiya- "harness", pret. 3pl ("רתמו"); `{m}nu-un-nu-uš-ša` – Nunnu (name), gen. + -a "and" ("ושל נונו").
 - **הקבלה:** [equivalent] ↔ `וַאֲסַרְתֶּם אֶת הַפָּרוֹת בָּעֲגָלָה` (שמואל א ו:ז) – הפועל של רתימת בהמה. השווה גם HA 20.5–6, ושם נרתמים מלכים לעגלה.
-- **הערות:** גם שרמשו, שעוד לא הלך, נרתם: טרם הספיק לחטוא, וכבר לומד.
+- **הערות:** גם שרמשו, שעוד לא הלך, נרתם.
 
 ### 3.7
 `{LÚ}ka-i-na-aš-ša-an e-ep-per ša-an {m}šar-ma-a-aš-šu-ú-i`
-> את מחותנו תפסו, ואותו לעיני שַׁרְמַשּׁוּ
-- **פירוק:** `{LÚ}ka-i-na-aš-ša-an` – {LÚ}kaina- "in-law" + -ššan "his", acc. ("את מחותנו"); `e-ep-per` – ēpp- "seize", pret. 3pl ("תפסו"); `ša-an` – -an "him", acc. ("ואותו"); `{m}šar-ma-a-aš-šu-ú-i` – Šarmaššu (name), d.-l. ("שרמשו").
+> את מחותנו תפסו, ואותו לפני שַׁרְמַשּׁוּ
+- **פירוק:** `{LÚ}ka-i-na-aš-ša-an` – {LÚ}kaina- "in-law" + -ššan "his", acc. ("את מחותנו"); `e-ep-per` – ēpp- "seize", pret. 3pl ("תפסו"); `ša-an` – -an "him", acc. ("ואותו"); `{m}šar-ma-a-aš-šu-ú-i` – Šarmaššu (name), d.-l. ("לפני שרמשו").
 
 ### 3.8
 `{m}nu-un-nu-ú-i-ia ša-ku-wa-aš-ma-〈aš〉 ḫu-e-ek-ta`
-> ונוּנּוּ, (לעיניהם), שחט.
-- **פירוק:** `{m}nu-un-nu-ú-i-ia` – Nunnu (name), d.-l. + -a "and" ("ונונו"); `ša-ku-wa-aš-ma-〈aš〉` – šakuwa- "eye", d.-l. pl. + -šmaš "their" ("לעיניהם"); `ḫu-e-ek-ta` – ḫuek- "slaughter", pret. 3sg ("שחט").
+> ולפני נוּנּוּ, לעיניהם, שחט.
+- **פירוק:** `{m}nu-un-nu-ú-i-ia` – Nunnu (name), d.-l. + -a "and" ("ולפני נונו"); `ša-ku-wa-aš-ma-〈aš〉` – šakuwa- "eye", d.-l. pl. + -šmaš "their" ("לעיניהם"); `ḫu-e-ek-ta` – ḫuek- "slaughter", pret. 3sg ("שחט").
 - **הקבלה:** [equivalent] ↔ `וְאֶת בְּנֵי צִדְקִיָּהוּ שָׁחֲטוּ לְעֵינָיו` (מלכים ב כה:ז) – אותו פועל ואותו עונש: לא האשם נהרג, אלא קרובו, והאשם רואה.
 - **הערת שוליים:** השווה מלכים ב כה:ז, "ואת בני צדקיהו שחטו לעיניו".
 
@@ -133,7 +133,7 @@
 
 ### 4.2
 `TÚG-SÚ-NU {TÚG}iš-ḫi-al-še-me-et-ta ku-it na-at-ta eš-ḫa-[aš]-kán-ta`
-> בגדיהם וחגורותיהם מדוע לא *מוכתמים בדם*?"
+> בגדיהם וחגורותיהם מדוע לא מוכתמים בדם?"
 - **פירוק:** `TÚG-SÚ-NU` – TÚG "garment" + -SUNU "their" ("בגדיהם"); `{TÚG}iš-ḫi-al-še-me-et-ta` – {TÚG}išḫiyal "belt" + -šmet "their" + -a "and" ("וחגורותיהם"); `ku-it` – kuit "why" ("מדוע"); `na-at-ta` – natta "not" ("לא"); `eš-ḫa-[aš]-kán-ta` – ešḫaškant- "bloodstained", n. pl. ("מוכתמים בדם").
 - **הערות:** החשד: אם הבגדים נקיים, לא עמדו קרוב. המלך לא היה שם, והוא חוקר לפי הכתמים.
 
@@ -144,22 +144,22 @@
 
 ### 4.4
 `na-i-er nu e-eš-ḫar LUGAL-uš! a-uš-ta UM-MA 〈{m}〉šar-ma-aš-šu {⸢D⸣}UTU-me-et`
-> הפכו, ואת הדם המלך ראה. כה שַׁרְמַשּׁוּ: "שִׁמְשִׁי!
-- **פירוק:** `na-i-er` – nai- "turn", pret. 3pl ("הפכו"); `e-eš-ḫar` – ēšḫar "blood", acc. ("ואת הדם"); `LUGAL-uš!` – LUGAL "king", nom. ("המלך"); `a-uš-ta` – au(š)- "see", pret. 3sg ("ראה"); `UM-MA` – UMMA "thus" (Akkadogram) ("כה"); `〈{m}〉šar-ma-aš-šu` – Šarmaššu (name) ("שרמשו"); `{⸢D⸣}UTU-me-et` – {D}UTU-met "my Sun" (the king's title) ("שמשי").
+> הפכו, והמלך ראה את הדם. כה שַׁרְמַשּׁוּ: "שִׁמְשִׁי!
+- **פירוק:** `na-i-er` – nai- "turn", pret. 3pl ("הפכו"); `e-eš-ḫar` – ēšḫar "blood", acc. ("את הדם"); `LUGAL-uš!` – LUGAL "king", nom. ("והמלך"); `a-uš-ta` – au(š)- "see", pret. 3sg ("ראה"); `UM-MA` – UMMA "thus" (Akkadogram) ("כה"); `〈{m}〉šar-ma-aš-šu` – Šarmaššu (name) ("שרמשו"); `{⸢D⸣}UTU-me-et` – {D}UTU-met "my Sun" (the king's title) ("שמשי").
 
 ### 4.5
 `pa-i-mi na-a-ú-i u-uḫ-ḫi na-a-ú-i UM-MA ⸢LUGAL⸣-MA i-it ki-ma-az kar!-da ši-iš-ta`
-> אני הולך – טרם; רואה – טרם!" כה המלך: "לך! ואת זה בלבך הטבע!"
-- **פירוק:** `pa-i-mi` – pai- "go", pres. 1sg ("אני הולך"); `na-a-ú-i` – nāwi "not yet" ("טרם"); `u-uḫ-ḫi` – au(š)- "see", pres. 1sg ("רואה"); `na-a-ú-i` – nāwi "not yet" ("טרם"); `UM-MA` – UMMA "thus" (Akkadogram) ("כה"); `⸢LUGAL⸣-MA` – LUGAL "king" + -ma ("המלך"); `i-it` – it "go!", imp. 2sg ("לך"); `ki-ma-az` – kī "this" + -ma + -z(a) ("ואת זה"); `kar!-da` – ker "heart", all. ("בלבך"); `ši-iš-ta` – šišša- "press, seal", imp. 2sg ("הטבע").
-- **הערות:** שרמשו גמגם: "אני הולך, טרם; רואה, טרם". התשובה היא הניב של הצוואה, "בלבך תטביע" (HT 21.4), ושם זו עצה של אב, וכאן אזהרה של מלך: הדם שראית הוא החותם.
+> טרם הלכתי, טרם ראיתי!" כה המלך: "לך! ואת זה בלבך הטבע!"
+- **פירוק:** `pa-i-mi` – pai- "go", pres. 1sg, with nāwi ("הלכתי"); `na-a-ú-i` – nāwi "not yet" ("טרם"); `u-uḫ-ḫi` – au(š)- "see", pres. 1sg, with nāwi ("ראיתי"); `na-a-ú-i` – nāwi "not yet" ("טרם"); `UM-MA` – UMMA "thus" (Akkadogram) ("כה"); `⸢LUGAL⸣-MA` – LUGAL "king" + -ma ("המלך"); `i-it` – it "go!", imp. 2sg ("לך"); `ki-ma-az` – kī "this" + -ma + -z(a) ("ואת זה"); `kar!-da` – ker "heart", all. ("בלבך"); `ši-iš-ta` – šišša- "press, seal", imp. 2sg ("הטבע").
+- **הערות:** שרמשו אומר שעוד לא הלך אל משרתו ועוד לא ראה דבר (*nāwi* עם הווה: "טרם עשה"). התשובה היא הניב של הצוואה, "בלבך תטביע" (HT 21.4), ושם זו עצה של אב, וכאן אזהרה של מלך: הדם שראית הוא החותם.
 - **הערת שוליים:** אותו ניב, "להטביע בלב" כחותם, בא גם בצוואה של חתושילי, § 21.
 
 
-## § 5 – שַׁנְדָּה הפחדן
+## § 5 – שַׁנְדָּה והחוּרִּים
 
 ### 5.1
 `{URU}ḫa-aš-šu-i {m}ša-an-da-aš DUMU.É.GAL LÚ {U[RU]}ḫu-ur-ma e-eš-ta ḫur-la-aš-ša`
-> בחַשּׁוּוָה שַׁנְדָּה, נער ההיכל, איש חוּרְמָה, היה; ומן החוּרִּים
+> בחַשּׁוּוָה היה שַׁנְדָּה, נער ההיכל, איש חוּרְמָה; ומן החוּרִּים
 - **פירוק:** `{URU}ḫa-aš-šu-i` – Ḫaššuwa (place), d.-l. ("בחשווה"); `{m}ša-an-da-aš` – Šanda (name), nom. ("שנדה"); `DUMU.É.GAL` – DUMU.É.GAL "palace attendant" ("נער ההיכל"); `LÚ` – LÚ "man (of a city)" ("איש"); `{U[RU]}ḫu-ur-ma` – Ḫurma (place) ("חורמה"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `ḫur-la-aš-ša` – Ḫurla- "Hurrian", d.-l. pl. + -a "and" ("ומן החורים").
 
 ### 5.2
@@ -173,12 +173,12 @@
 
 ### 6.1
 `[{m}ḫa]-ni-⸢i-iš⸣ {URU}ḫa-aš-šu-⸢an⸣ ḫar-⸢ta⸣ {m}e-wa-ri-ša-tu-ni-š[a] {〈LÚ〉}ZABAR.DAB e-eš-ta`
-> חָנִי את חַשּׁוּוָה החזיק, ואֶוַרִישַׁתּוּנִי מחזיק האָרָד היה.
+> חָנִי החזיק את חַשּׁוּוָה, ואֶוַרִישַׁתּוּנִי היה מחזיק האָרָד.
 - **פירוק:** `[{m}ḫa]-ni-⸢i-iš⸣` – Ḫani (name), nom. ("חני"); `{URU}ḫa-aš-šu-⸢an⸣` – Ḫaššuwa (place), acc. ("את חשווה"); `ḫar-⸢ta⸣` – ḫar(k)- "hold", pret. 3sg ("החזיק"); `{m}e-wa-ri-ša-tu-ni-š[a]` – Ewarišatuni (name), nom. + -a "and" ("ואורישתוני"); `{〈LÚ〉}ZABAR.DAB` – {LÚ}ZABAR.DAB (an official, "holder of bronze") ("מחזיק הארד"); `e-eš-ta` – eš- "be", pret. 3sg ("היה").
 
 ### 6.2
 `[nu A-NA L]Ú? {URU}⸢uš-ša⸣ {[DUG}M]UD₄ GEŠTIN! pa-iš ma-a-an A-⸢BI⸣ LUGAL IŠ-ME UM-MA LUGAL-MA`
-> [ולאי]ש(?) אוּשָּׁה כלי של יין נתן. כאשר אבי המלך שמע, כה המלך:
+> [ולאיש](?) אוּשָּׁה כלי של יין נתן. כאשר אבי המלך שמע, כה המלך:
 - **פירוק:** `A-NA L]Ú?` – ANA LÚ "to the man (of a city)" (mostly restored) ("ולאיש"); `{URU}⸢uš-ša⸣` – Ušša (place) ("אושה"); `{[DUG}M]UD₄` – {DUG}MUD₄ "vat, vessel" ("כלי"); `GEŠTIN!` – GEŠTIN "wine" ("יין"); `pa-iš` – pai- "give", pret. 3sg ("נתן"); `ma-a-an` – mān "when" ("כאשר"); `A-⸢BI⸣ LUGAL` – ABI LUGAL "father of the king" ("אבי המלך"); `IŠ-ME` – ŠEMÛ "hear" (Akkadogram), pret. 3sg ("שמע"); `UM-MA` – UMMA "thus" (Akkadogram) ("כה"); `LUGAL-MA` – LUGAL "king" + -ma ("המלך").
 - **הקבלה:** [cognate] *IŠME*, האכדוגרמה של "שמע", היא מן השורש "שמע" ↔ `וַיִּשְׁמַע שָׁאוּל` (שמואל א כב:ו).
 
@@ -220,12 +220,12 @@
 
 ### 7.4
 `ú-u]k BE-E-EL {GIŠ}TUKUL e-šu-un a-ap-pa-ma GA[L?`
-> אני אדון־הכלי הייתי, ולאחר מכן ראש […]
+> אני הייתי אדון־הכלי, ולאחר מכן ראש […]
 - **פירוק:** `ú-u]k` – ūk "I" (partly restored) ("אני"); `BE-E-EL` – BĒLU "lord" (Akkadogram) ("אדון"); `{GIŠ}TUKUL` – {GIŠ}TUKUL "tool, weapon" ("הכלי"); `e-šu-un` – eš- "be", pret. 1sg ("הייתי"); `a-ap-pa-ma` – āppa "after" + -ma ("ולאחר מכן"); `GA[L?` – GAL "chief" (partly restored) ("ראש").
 
 ### 7.5
 `ki-iš-ḫa-ḫ]a-at a-ap-pa-ma LUGAL-uš DUMU-aš-ša-an pa-⸢a?⸣-[iš?`
-> נעשיתי, ולאחר מכן המלך את בנו *נתן* […]
+> [נעשיתי], ולאחר מכן המלך את בנו *נתן* […]
 - **פירוק:** `ki-iš-ḫa-ḫ]a-at` – kiš- "become", pret. 1sg mp. (mostly restored) ("נעשיתי"); `a-ap-pa-ma` – āppa "after" + -ma ("ולאחר מכן"); `LUGAL-uš` – LUGAL "king", nom. ("המלך"); `DUMU-aš-ša-an` – DUMU "son" + -šan "his" ("את בנו"); `pa-⸢a?⸣-[iš?` – pai- "give"(?), pret. 3sg (partly restored) ("נתן").
 - **הערות:** מישהו מונה את תחנות עלייתו: אדון־הכלי, ראש של משהו, ומתנה מן המלך. סוף הסיפור אבד.
 
@@ -234,7 +234,7 @@
 
 ### 8.1
 `[{m}a-aš]-ka-li-ia-aš-ma GAL DUMU.É.GAL e-eš-ta {m}ḫa-ap-ru-zi-š[a ]`
-> אַשְׁקַלִיָּה ראש נערי ההיכל היה, וחַפְרוּזִי […]
+> אַשְׁקַלִיָּה היה ראש נערי ההיכל, וחַפְרוּזִי […]
 - **פירוק:** `[{m}a-aš]-ka-li-ia-aš-ma` – Aškaliya (name), nom. + -ma (partly restored) ("אשקליה"); `GAL` – GAL "chief" ("ראש"); `DUMU.É.GAL` – DUMU.É.GAL "palace attendant" ("נערי ההיכל"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `{m}ḫa-ap-ru-zi-š[a` – Ḫapruzi (name), nom. + -a "and" ("וחפרוזי").
 
 ### 8.2
@@ -244,8 +244,8 @@
 
 ### 8.3
 `] LUGAL-i a-ar-ta {m}iš-pu-taḫ-šu-un ku-e[n-ner`
-> […] לפני המלך עמד. את אִישְׁפּוּתַחְשׁוּ הרגו […]
-- **פירוק:** `LUGAL-i` – LUGAL "king", d.-l. ("לפני המלך"); `a-ar-ta` – ar- "stand", pret. 3sg mp. ("עמד"); `{m}iš-pu-taḫ-šu-un` – Išputaḫšu (name), acc. ("את אישפותחשו"); `ku-e[n-ner` – kuen- "kill", pret. 3pl (partly restored) ("הרגו").
+> […] לפני המלך עומד. את אִישְׁפּוּתַחְשׁוּ הרגו […]
+- **פירוק:** `LUGAL-i` – LUGAL "king", d.-l. ("לפני המלך"); `a-ar-ta` – ar- "stand", pres. 3sg mp. ("עומד"); `{m}iš-pu-taḫ-šu-un` – Išputaḫšu (name), acc. ("את אישפותחשו"); `ku-e[n-ner` – kuen- "kill", pret. 3pl (partly restored) ("הרגו").
 - **הערות:** רשימה של משרות והריגות: מי שמתמנה לראש, השורה הבאה הורגת אותו.
 
 ### 8.4
@@ -283,7 +283,7 @@
 
 ### 9.4
 `[ ]-ri-iš-ši-it nu tu-wa-a[r-`
-> […] שלו; ושבר[ו …]
+> […] שלו; ושברו […]
 - **פירוק:** `]-ri-iš-ši-it` – (broken noun) + -šit "his" ("שלו"); `tu-wa-a[r-` – duwarnai- "break" (ending lost) ("שברו").
 - **הערות:** מן הסיפור כולו נשארו שמות, חכמה ושבירה.
 
@@ -312,13 +312,13 @@
 
 ### 10.5
 `{m}ḫa-ki-pu-i-li-na ḫi-kán-ni ḫu-⸢iš⸣-nu-ut ša-an ⸢A?⸣-B[I?`
-> ואת חַקִּפּוּאִילִי במוות החיה, ואותו אבי [המלך] […]
-- **פירוק:** `{m}ḫa-ki-pu-i-li-na` – Ḫakkipuili (name), acc. + -a ("ואת חקפואילי"); `ḫi-kán-ni` – ḫinkan "death", d.-l. ("במוות"); `ḫu-⸢iš⸣-nu-ut` – ḫuišnu- "keep alive, save", pret. 3sg ("החיה"); `ša-an` – -an "him", acc. ("ואותו"); `⸢A?⸣-B[I?` – ABU "father" (Akkadogram, partly restored) ("אבי").
+> ואת חַקִּפּוּאִילִי *ממוות* החיה, ואותו אבי [המלך] […]
+- **פירוק:** `{m}ḫa-ki-pu-i-li-na` – Ḫakkipuili (name), acc. + -a ("ואת חקפואילי"); `ḫi-kán-ni` – ḫinkan "death", d.-l. ("ממוות"); `ḫu-⸢iš⸣-nu-ut` – ḫuišnu- "keep alive, save", pret. 3sg ("החיה"); `ša-an` – -an "him", acc. ("ואותו"); `⸢A?⸣-B[I?` – ABU "father" (Akkadogram, partly restored) ("אבי").
 
 ### 10.6
 `ša-an {LÚ}AGRIG-ḫi-iš a!-pa-aš-ša kat-ta-wa-an-na-aš LÚ-e[š e-eš-ta]`
-> ואותו לסוכן עשה. והוא איש קובלנה [היה].
-- **פירוק:** `ša-an` – -an "him", acc. ("ואותו"); `{LÚ}AGRIG-ḫi-iš` – {LÚ}AGRIG-aḫḫ- "make a steward", pret. 3sg ("לסוכן עשה"); `a!-pa-aš-ša` – apā- "that one, he", nom. + -a ("והוא"); `kat-ta-wa-an-na-aš` – kattawatar "grievance, revenge", gen. ("קובלנה"); `LÚ-e[š` – LÚ "man", nom. (partly restored) ("איש"); `e-eš-ta]` – eš- "be", pret. 3sg (restored) ("היה").
+> ואותו עשה לסוכן. והוא [היה] איש קובלנה.
+- **פירוק:** `ša-an` – -an "him", acc. ("ואותו"); `{LÚ}AGRIG-ḫi-iš` – {LÚ}AGRIG-aḫḫ- "make a steward", pret. 3sg ("עשה לסוכן"); `a!-pa-aš-ša` – apā- "that one, he", nom. + -a ("והוא"); `kat-ta-wa-an-na-aš` – kattawatar "grievance, revenge", gen. ("קובלנה"); `LÚ-e[š` – LÚ "man", nom. (partly restored) ("איש"); `e-eš-ta]` – eš- "be", pret. 3sg (restored) ("היה").
 - **הערות:** "איש קובלנה": אדם שיש לו חשבון פתוח. אותה מלה בפי חתושילי על בן אחותו (HT 4.3).
 
 
@@ -326,7 +326,7 @@
 
 ### 11.1
 `{m}zi-di {LÚ}ZABAR.DAB e-eš-ta A-BI LUGAL {DUG}⸢ḫar⸣-ḫa-ra-a-an ⸢GEŠTIN-it⸣`
-> זִידִי מחזיק האָרָד היה. אבי המלך כלי־חַרְחַרָה ביין
+> זִידִי היה מחזיק האָרָד. אבי המלך כלי־חַרְחַרָה ביין
 - **פירוק:** `{m}zi-di` – Zidi (name) ("זידי"); `{LÚ}ZABAR.DAB` – {LÚ}ZABAR.DAB (an official, "holder of bronze") ("מחזיק הארד"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `A-BI LUGAL` – ABI LUGAL "father of the king" ("אבי המלך"); `{DUG}⸢ḫar⸣-ḫa-ra-a-an` – {DUG}ḫarḫara- (a vessel), acc. ("כלי־חרחרה"); `⸢GEŠTIN-it⸣` – GEŠTIN "wine", instr. ("ביין").
 
 ### 11.2
@@ -341,7 +341,7 @@
 
 ### 11.4
 `ta-ma-in! GEŠTIN-an pí-i-e-er a-pa-a-aš-ša ú-et LUGAL-i te-et`
-> יין אחר נתנו. וההוא בא, למלך אמר:
+> יין אחר נתנו. וההוא בא, אמר למלך:
 - **פירוק:** `ta-ma-in!` – tamai- "other", acc. ("אחר"); `GEŠTIN-an` – GEŠTIN "wine", acc. ("יין"); `pí-i-e-er` – pai- "give", pret. 3pl ("נתנו"); `a-pa-a-aš-ša` – apā- "that one", nom. + -a ("וההוא"); `ú-et` – uwa- "come", pret. 3sg ("בא"); `LUGAL-i` – LUGAL "king", d.-l. ("למלך"); `te-et` – te- "say", pret. 3sg ("אמר").
 
 ### 11.5
@@ -356,7 +356,7 @@
 
 ### 11.7
 `ar-ḫa pé-e-ḫu-te-er ša-an e-eš-ši-ker ša-aš BA.ÚŠ`
-> משם הוליכו, ו"עשו" בו, ומת.
+> משם הוליכו, ועשו בו, ומת.
 - **פירוק:** `ar-ḫa` – arḫa "away" ("משם"); `pé-e-ḫu-te-er` – peḫute- "lead (off)", pret. 3pl ("הוליכו"); `ša-an` – -an "him", acc. ("בו"); `e-eš-ši-ker` – ešša- "do, make", iter. pret. 3pl ("עשו"); `ša-aš` – -aš "he" ("ומת"); `BA.ÚŠ` – BA.ÚŠ "he died" ("מת").
 - **הקבלה:** [equivalent] ↔ `וַיִּקְצֹף פַּרְעֹה עַל שְׁנֵי סָרִיסָיו` (בראשית מ:ב) – גם שם אנשי היין והלחם של מלך נענשים. שם יש כעס, אסיר וחלום; כאן שלוש מלים.
 - **הערות:** "עשו בו": הפועל הרגיל "לעשות", בלי לומר מה. התוצאה באה במלה הבאה: "ומת".
@@ -367,14 +367,14 @@
 
 ### 12.1
 `{m}a-aš-ga-li-ia-aš {URU}ḫu-ur-mi EN-aš e-eš-ta a-pa-a-aš-ša`
-> אַשְׁקַלִיָּה בחוּרְמָה אדון היה, והוא
+> אַשְׁקַלִיָּה היה אדון בחוּרְמָה, והוא
 - **פירוק:** `{m}a-aš-ga-li-ia-aš` – Aškaliya (name), nom. ("אשקליה"); `{URU}ḫu-ur-mi` – Ḫurma (place), d.-l. ("בחורמה"); `EN-aš` – EN "lord", nom. ("אדון"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `a-pa-a-aš-ša` – apā- "that one, he", nom. + -a ("והוא").
 
 ### 12.2
 `ku-wa-at-ta ku-wa-at-ta LÚ-eš₁₇ e-eš-ta ša-na-aš-ta at-ti-mi`
-> בכל דבר ודבר איש היה. ואותו אצל אבי
+> בכל דבר ודבר היה איש. ואותו אצל אבי
 - **פירוק:** `ku-wa-at-ta ku-wa-at-ta` – kuwatta kuwatta "in every respect, everywhere" ("בכל דבר ודבר"); `LÚ-eš₁₇` – LÚ "man", nom. ("איש"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `ša-na-aš-ta` – -an "him", acc. ("ואותו"); `at-ti-mi` – atta- "father" + -mi "my", d.-l. ("אצל אבי").
-- **הערות:** "איש היה": גבר לכל דבר. המחמאה באה לפני הנפילה.
+- **הערות:** "היה איש": גבר לכל דבר. המחמאה באה לפני הנפילה.
 
 ### 12.3
 `pa-ak-nu-er ša-an ar-nu-ut ša-an {URU}an-ku-i IR-DI`
@@ -384,7 +384,7 @@
 
 ### 12.4
 `ša-an {URU}an-ku-i-pát {LÚ}AGRIG-an i-e-et šar-ku-uš LÚ-eš₁₇ e-eš-ta`
-> ובאַנְקוּוָה ממש סוכן עשה אותו. איש רם היה –
+> ובאַנְקוּוָה ממש עשה אותו סוכן. איש רם היה –
 - **פירוק:** `ša-an` – -an "him", acc. ("אותו"); `{URU}an-ku-i-pát` – Ankuwa (place), d.-l. + -pat "just" ("ובאנקווה ממש"); `{LÚ}AGRIG-an` – {LÚ}AGRIG "steward", acc. ("סוכן"); `i-e-et` – iya- "make, do", pret. 3sg ("עשה"); `šar-ku-uš` – šarku- "eminent, high", nom. ("רם"); `LÚ-eš₁₇` – LÚ "man", nom. ("איש"); `e-eš-ta` – eš- "be", pret. 3sg ("היה").
 
 ### 12.5
@@ -394,27 +394,28 @@
 
 ### 12.6
 `ka-ak-ka₄-pu-uš ma-ra-ak-ta {URU}!an-ku-wa ka-ak-ka₄-pí-iš`
-> קַקַּפּוֹת חילק; אַנְקוּוָה – קַקַּפּוֹת
+> קַקַּפּוֹת חילק; (ב)אַנְקוּוָה – קַקַּפּוֹת
 - **פירוק:** `ka-ak-ka₄-pu-uš` – kakkapa- (a game bird), acc. pl. ("קקפות"); `ma-ra-ak-ta` – mārk- "divide, share out", pret. 3sg ("חילק"); `{URU}!an-ku-wa` – Ankuwa (place) ("אנקווה"); `ka-ak-ka₄-pí-iš` – kakkapa- (a game bird), nom. pl. ("קקפות").
+- **הערות:** *mārk-* הוא "לחלק", כמו ב־2.2; עם חיות הוא גם "לבתר", וכך מפרש CHD (ערך *mark-*) את השורה הזאת.
 
 ### 12.7
 `ma-ak-la-an-te-eš`
 > כחושות.
 - **פירוק:** `ma-ak-la-an-te-eš` – maklant- "thin, lean", nom. pl. ("כחושות").
 - **הערות:** כך אנו קוראים את הסוף, כבדיחה: האיש הרם, שהיה אדון בחורמה, מחלק ציפורים, ובעירו החדשה גם הציפורים כחושות. מלה אחת עומדת בשורה לבדה.
-- **הערת שוליים:** הקקפה היא ציפור ציד. האיש שהיה אדון בחורמה מסיים את ימיו בין ציפורים כחושות.
+- **הערת שוליים:** הקקפה היא, ככל הנראה, ציפור ציד. האיש שהיה אדון בחורמה מסיים את ימיו בין ציפורים כחושות.
 
 
 ## § 13 – אִישְׁפּוּדַשִׁינַרָה בבית המשמר
 
 ### 13.1
 `{m}iš-pu-da-aš-i-na-ra-aš {LÚ}ḫu-up-ra-la-aš e-eš-ta ša-an {m}a-aš-ka-li-ia-aš LÚ {URU}ḫu-ur-ma`
-> אִישְׁפּוּדַשִׁינַרָה חוּפְּרַלָּה היה, ואַשְׁקַלִיָּה, איש חוּרְמָה,
+> אִישְׁפּוּדַשִׁינַרָה היה חוּפְּרַלָּה, ואַשְׁקַלִיָּה, איש חוּרְמָה,
 - **פירוק:** `{m}iš-pu-da-aš-i-na-ra-aš` – Išpudašinara (name), nom. ("אישפודשינרה"); `{LÚ}ḫu-up-ra-la-aš` – {LÚ}ḫuprala- (a profession), nom. ("חופרלה"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `ša-an` – -an "him", acc. ("אותו"); `{m}a-aš-ka-li-ia-aš` – Aškaliya (name), nom. ("ואשקליה"); `LÚ` – LÚ "man (of a city)" ("איש"); `{URU}ḫu-ur-ma` – Ḫurma (place) ("חורמה").
 
 ### 13.2
 `da-a-aš ša-an I-NA {URU}u-taḫ-zu-mi {LÚ}ma-ni-aḫ-ḫa-tal-la-an i-e-et`
-> לקח אותו, ובאוּתַחְזוּמִי מופקד עשה אותו.
+> לקח אותו, ובאוּתַחְזוּמִי עשה אותו מופקד.
 - **פירוק:** `da-a-aš` – dā- "take", pret. 3sg ("לקח"); `ša-an` – -an "him", acc. ("אותו"); `I-NA` – INA "in" (Akkadogram) ("ב־"); `{URU}u-taḫ-zu-mi` – Utaḫzumi (place) ("באותחזומי"); `{LÚ}ma-ni-aḫ-ḫa-tal-la-an` – {LÚ}maniyaḫḫatalla- "administrator", acc. ("מופקד"); `i-e-et` – iya- "make, do", pret. 3sg ("עשה").
 - **נוסחים:** KBo 13.45+ כותב "באולמה" (*Ullamma*) במקום "באותחזומי".
 
@@ -428,7 +429,7 @@
 `{m}a-aš-ka-li-ma ud-da-a-⸢ar a⸣-ra-a-iš {m}iš-pu-ta-aš-i-na-ri-ma pí-i-er`
 > אבל על אַשְׁקַלִיָּה קמו דברים; ואל אִישְׁפּוּדַשִׁינַרָה *שיגרו*,
 - **פירוק:** `{m}a-aš-ka-li-ma` – Aškaliya (name), d.-l. + -ma ("אבל על אשקליה"); `ud-da-a-⸢ar` – uttar "word, matter", pl. ("דברים"); `a⸣-ra-a-iš` – arai- "rise", pret. 3sg ("קמו"); `{m}iš-pu-ta-aš-i-na-ri-ma` – Išpudašinara (name), d.-l. + -ma ("ואל אישפודשינרה"); `pí-i-er` – piya- "send" (or pai- "give"), pret. 3pl ("שיגרו").
-- **הערות:** "קמו דברים": האשמות, שקמות מעצמן, בלי בעלים.
+- **הערות:** "קמו דברים": האשמות; מי אמר אותן אינו נאמר.
 
 ### 13.5
 `ša-na-aš-ta IŠ-TU É EN.NU.UN tar-né-er ša-aš {m}a-aš-ki-li-pát ti-e-et`
@@ -445,20 +446,20 @@
 
 ### 14.1
 `⸢LUGAL⸣-un-wa-az me-ek-ki ḫa-li-iḫ-la-at-ti {D}!iš-pu-da-aš-i-na-ar-an LUGAL-uš da-a-aš`
-> לפני המלך הרבה אתה כורע!" את אִישְׁפּוּדַשִׁינַרָה המלך לקח.
+> הרבה אתה כורע לפני המלך!" את אִישְׁפּוּדַשִׁינַרָה המלך לקח.
 - **פירוק:** `⸢LUGAL⸣-un-wa-az` – LUGAL "king", acc. + -wa(r) + -z(a) ("לפני המלך"); `me-ek-ki` – mekki "much" ("הרבה"); `ḫa-li-iḫ-la-at-ti` – ḫaliḫla- "kneel, prostrate oneself", pres. 2sg ("אתה כורע"); `{D}!iš-pu-da-aš-i-na-ar-an` – Išpudašinara (name), acc. ("את אישפודשינרה"); `LUGAL-uš` – LUGAL "king", nom. ("המלך"); `da-a-aš` – dā- "take", pret. 3sg ("לקח").
 - **הקבלה:** [equivalent] ↔ `וַיְרִיצֻהוּ מִן הַבּוֹר` (בראשית מא:יד) – גם שם אסיר יוצא מן הכלא ונלקח ישר אל המלך, ומתמנה.
-- **הערות:** האסיר אומר בפני אדונו את מה שאיש לא אמר: מי שכורע יותר מדי הוא רמאי. המלך "לקח" אותו, אותו פועל שבו לקח אותו אשקליה (13.2).
-- **הערת שוליים:** "הרבה אתה כורע": האשמת החנופה היא שמעלה את האסיר.
+- **הערות:** האסיר מאשים את אדונו בחנופה: מי שכורע הרבה הוא רמאי. המלך "לקח" אותו, אותו פועל שבו לקח אותו אשקליה (13.2).
+- **הערת שוליים:** "הרבה אתה כורע": האסיר מאשים את אדונו בחנופה, ומיד אחר כך לוקח אותו המלך.
 
 ### 14.2
 `{m}šu-⸢up⸣-pí-u-ma-an {m}ma-ra-aš-ša-an-na UGULA 1! LI {LÚ.MEŠ}KUŠ₇ e-šer a-pu-u-na`
-> שׁוּפִּיוּמָן ומַרַשָּׁה ממוני אלף הָרַכָּבִים היו. ואת ההוא
+> שׁוּפִּיוּמָן ומַרַשָּׁה היו ממוני אלף הָרַכָּבִים. ואת ההוא
 - **פירוק:** `{m}šu-⸢up⸣-pí-u-ma-an` – Šuppiuman (name) ("שופיומן"); `{m}ma-ra-aš-ša-an-na` – Marašša (name) + -a "and" ("ומרשה"); `UGULA` – UGULA "overseer" ("ממוני"); `1! LI` – 1 LIM "1,000" ("אלף"); `{LÚ.MEŠ}KUŠ₇` – {LÚ}KUŠ₇ "charioteer, groom", pl. ("הרכבים"); `e-šer` – eš- "be", pret. 3pl ("היו"); `a-pu-u-na` – apā- "that one", acc. + -a ("ואת ההוא").
 
 ### 14.3
 `{LÚ}u-ra-al-la-aš-ša-ma-an i-e-et iš-pa-an-ti la-aḫ-ḫé-mu-uš ḫu-eš-ke-ez-zi`
-> אוּרַלָּה שלהם עשה; בלילה שליחויות הוא רץ.
+> אוּרַלָּה שלהם עשה; בלילה הוא רץ שליחויות.
 - **פירוק:** `{LÚ}u-ra-al-la-aš-ša-ma-an` – {LÚ}uralla- (an official) + -šmaš "their" ("אורלה שלהם"); `i-e-et` – iya- "make, do", pret. 3sg ("עשה"); `iš-pa-an-ti` – išpant- "night", d.-l. ("בלילה"); `la-aḫ-ḫé-mu-uš` – laḫḫema- "errand(?)", acc. pl. ("שליחויות"); `ḫu-eš-ke-ez-zi` – ḫuwai- "run", iter. pres. 3sg ("הוא רץ").
 - **הערות:** *laḫḫema-* הוא, לפי CHD (ערך *laḫḫema-*), "שליחות(?)".
 
@@ -466,15 +467,16 @@
 `ta! wa-aš-ta-uš ú-e-mi-er ku-i-da {m}šu-up-pí-um-ni {m}ma-ra-aš-ša-ia`
 > ומצאו חטאים. ומשום שלשׁוּפִּיוּמָן ולמַרַשָּׁה
 - **פירוק:** `ta!` – ta ("ו־"); `wa-aš-ta-uš` – waštai- "sin", acc. pl. ("חטאים"); `ú-e-mi-er` – wemiya- "find", pret. 3pl ("מצאו"); `ku-i-da` – kuit "because" + -a ("ומשום ש־"); `{m}šu-up-pí-um-ni` – Šuppiuman (name), d.-l. ("לשופיומן"); `{m}ma-ra-aš-ša-ia` – Marašša (name), d.-l. + -a "and" ("ולמרשה").
+- **נוסחים:** KBo 13.45+ כותב "הוא מוצא" (*ú-e-mi-ia-a[z*), יחיד: אישפודשינרה, ולא רבים סתם.
 
 ### 14.5
 `{GIŠ}ŠÚ.A {LÚ}ŠU.I pár-ku i-e-er a-pu-u-un ú-ba-ti-ia-aš-ša-aš pé-ra-an a-še-šer`
-> מושב גַּלָּב גבוה עשו, את האחד לפני *האוּבַּטִי* שלו הושיבו,
+> עשו מושב גַּלָּב גבוה, את האחד הושיבו לפני *האוּבַּטִי* שלו,
 - **פירוק:** `{GIŠ}ŠÚ.A` – {GIŠ}ŠÚ.A "seat, throne" ("מושב"); `{LÚ}ŠU.I` – {LÚ}ŠU.I "barber" ("גלב"); `pár-ku` – parku- "high" ("גבוה"); `i-e-er` – iya- "make, do", pret. 3pl ("עשו"); `a-pu-u-un` – apā- "that one", acc. ("את האחד"); `ú-ba-ti-ia-aš-ša-aš` – ubati- "estate(?)" + -ššaš "his", gen. ("האובטי שלו"); `pé-ra-an` – peran "before" ("לפני"); `a-še-šer` – ašeš- "seat, settle", pret. 3pl ("הושיבו").
 
 ### 14.6
 `a-pu-u-un-na ú-ba!-ti-ia-aš-〈ša-aš〉 pé-ra-an a-še-šer`
-> וגם את האחר לפני *האוּבַּטִי* שלו הושיבו.
+> וגם את האחר הושיבו לפני *האוּבַּטִי* שלו.
 - **פירוק:** `a-pu-u-un-na` – apā- "that one", acc. + -a "also" ("וגם את האחר"); `ú-ba!-ti-ia-aš-〈ša-aš〉` – ubati- "estate(?)" + -ššaš "his", gen. ("האובטי שלו"); `pé-ra-an` – peran "before" ("לפני"); `a-še-šer` – ašeš- "seat, settle", pret. 3pl ("הושיבו").
 - **הערות:** מה בדיוק נעשה להם אינו ברור לנו. קריאתנו: הם הושבו לעיני כול על מושב של גלב, כל אחד לפני אחוזתו שלו: מושב גבוה, אבל לא של גדולה.
 
@@ -489,8 +491,9 @@
 
 ### 15.2
 `a-am-mi-ia-an-tu-uš-mu-uš nu-uš {m}iš-pu-ta-aš-i-na-ar-aš ma-ni-ia-aḫ-ḫe-eš-ke-ez-zi`
-> קטנים (היו), אותם אִישְׁפּוּדַשִׁינַרָה מנהל:
-- **פירוק:** `a-am-mi-ia-an-tu-uš-mu-uš` – ammiyant- "small, young", acc. pl. + -(š)muš ("קטנים"); `nu-uš` – -uš "them", acc. pl. ("אותם"); `{m}iš-pu-ta-aš-i-na-ar-aš` – Išpudašinara (name), nom. ("אישפודשינרה"); `ma-ni-ia-aḫ-ḫe-eš-ke-ez-zi` – maniyaḫḫ- "administer, hand over", iter. pres. 3sg ("מנהל").
+> – את הקטנים שלהם – אותם אִישְׁפּוּדַשִׁינַרָה מנהל:
+- **פירוק:** `a-am-mi-ia-an-tu-uš-mu-uš` – ammiyant- "small, young", acc. pl. + -(š)muš "their" ("את הקטנים שלהם"); `nu-uš` – -uš "them", acc. pl. ("אותם"); `{m}iš-pu-ta-aš-i-na-ar-aš` – Išpudašinara (name), nom. ("אישפודשינרה"); `ma-ni-ia-aḫ-ḫe-eš-ke-ez-zi` – maniyaḫḫ- "administer, hand over", iter. pres. 3sg ("מנהל").
+- **הערות:** "ומשום ש" (15.1) נשאר במקור בלי פועל, והמשפט מתחיל מחדש ב"אותם".
 
 ### 15.3
 `GI-an {GIŠ}UMBIN ḫa-aš-ḫa-aš-šu-ar {GIŠ}TUKUL ap-pa-a-tar nu-uš a-pa-a-aš an-na-nu-ut!`
@@ -510,8 +513,8 @@
 
 ### 15.6
 `ku-u-uš {m}ki-iz-zu-i GAL {LÚ.MEŠ}ME-ŠE-DI pa-iš šu-uš ul-ke-eš-ša-ra-aḫ-ḫe-er`
-> את אלה לקִיזּוּ, ראש שומרי־המלך, נתן. והם בקיאים עשו אותם.
-- **פירוק:** `ku-u-uš` – kā- "this", acc. pl. ("את אלה"); `{m}ki-iz-zu-i` – Kizzu (name), d.-l. ("לקיזו"); `GAL` – GAL "chief" ("ראש"); `{LÚ.MEŠ}ME-ŠE-DI` – {LÚ}MEŠEDI "royal bodyguard", pl. ("שומרי־המלך"); `pa-iš` – pai- "give", pret. 3sg ("נתן"); `šu-uš` – -uš "them", acc. pl. ("אותם"); `ul-ke-eš-ša-ra-aḫ-ḫe-er` – walkeššaraḫḫ- "make skilled", pret. 3pl ("בקיאים עשו").
+> את אלה לקִיזּוּ, ראש שומרי־המלך, נתן. והם עשו אותם בקיאים.
+- **פירוק:** `ku-u-uš` – kā- "this", acc. pl. ("את אלה"); `{m}ki-iz-zu-i` – Kizzu (name), d.-l. ("לקיזו"); `GAL` – GAL "chief" ("ראש"); `{LÚ.MEŠ}ME-ŠE-DI` – {LÚ}MEŠEDI "royal bodyguard", pl. ("שומרי־המלך"); `pa-iš` – pai- "give", pret. 3sg ("נתן"); `šu-uš` – -uš "them", acc. pl. ("אותם"); `ul-ke-eš-ša-ra-aḫ-ḫe-er` – walkeššaraḫḫ- "make skilled", pret. 3pl ("עשו בקיאים").
 
 
 ## § 16 – היורה, היין והמים
@@ -530,22 +533,22 @@
 
 ### 16.3
 `[dan-na-a]t-ta-an né-ku-ma-an-za ú-wa-a-tar pí-it-ta-ez-zi`
-> [ריק(?)], עירום, מים הוא *מריץ*.
-- **פירוק:** `[dan-na-a]t-ta-an` – dannatta- "empty" (partly restored) ("ריק"); `né-ku-ma-an-za` – nekumant- "naked", nom. ("עירום"); `ú-wa-a-tar` – wātar "water", acc. ("מים"); `pí-it-ta-ez-zi` – piddai- "carry off, run", pres. 3sg ("מריץ").
-- **הערות:** כך אנו קוראים: מי שהחטיא רץ עירום להביא מים. גם העונש הוא חלק מן המשחק.
-- **הערת שוליים:** מי שפגע שותה יין; מי שהחטיא רץ עירום להביא מים.
+> [ריק(?)], עירום, *מים* הוא *מריץ*.
+- **פירוק:** `[dan-na-a]t-ta-an` – dannatta- "empty" (partly restored) ("ריק"); `né-ku-ma-an-za` – nekumant- "naked", nom. ("עירום"); `ú-wa-a-tar` – wātar "water", acc. ("מים"); `pí-it-ta-ez-zi` – piddai- "bring, carry" (or "run"), pres. 3sg ("מריץ").
+- **הערות:** כך אנו קוראים: מי שהחטיא מביא מים, עירום. CHD (ערך *piddai-*) רואה כאפשרית באותה מידה קריאה אחרת, "עירום הוא רץ (למבדק?)": *ú-wa-a-tar* יכול להיות גם "ראייה, מבדק".
+- **הערת שוליים:** מי שפגע שותה יין; מי שהחטיא מביא מים, עירום; לפי קריאה אחרת הוא רץ עירום.
 
 
 ## § 17 – במחנה
 
 ### 17.1
 `[ ]x x ⸢A-BI⸣ LUGAL e-eš-ta ANŠE.KUR.RA-uš ⸢{URU}ḫu-pí-iḫ-šu⸣-i ar-ta`
-> […] אבי המלך היה. סוס בחוּפִּיחְשׁוּ עמד.
-- **פירוק:** `⸢A-BI⸣` – ABU "father" (Akkadogram) ("אבי"); `LUGAL` – LUGAL "king" ("המלך"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `ANŠE.KUR.RA-uš` – ANŠE.KUR.RA "horse", nom. ("סוס"); `⸢{URU}ḫu-pí-iḫ-šu⸣-i` – Ḫupiḫšu (place), d.-l. ("בחופיחשו"); `ar-ta` – ar- "stand", pret. 3sg mp. ("עמד").
+> […] אבי המלך היה. סוס בחוּפִּיחְשׁוּ עומד.
+- **פירוק:** `⸢A-BI⸣` – ABU "father" (Akkadogram) ("אבי"); `LUGAL` – LUGAL "king" ("המלך"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `ANŠE.KUR.RA-uš` – ANŠE.KUR.RA "horse", nom. ("סוס"); `⸢{URU}ḫu-pí-iḫ-šu⸣-i` – Ḫupiḫšu (place), d.-l. ("בחופיחשו"); `ar-ta` – ar- "stand", pres. 3sg mp. ("עומד").
 
 ### 17.2
 `[ -š]i-in ⸢LÚ˽ŠUKUR⸣ [KÙ].SI₂₂ IŠ-PUR na-aš [a]n-da tu-uz-zi-ia pa-it`
-> […] את איש חנית־הזהב שיגר, והוא אל תוך המחנה הלך.
+> […] שיגר את איש חנית־הזהב, והוא הלך אל תוך המחנה.
 - **פירוק:** `⸢LÚ˽ŠUKUR⸣ [KÙ].SI₂₂` – LÚ ŠUKUR KÙ.SI₂₂ "man of the golden spear" ("איש חנית־הזהב"); `IŠ-PUR` – ŠAPĀRU "send" (Akkadogram), pret. 3sg ("שיגר"); `na-aš` – -aš "he" ("והוא"); `[a]n-da` – anda "in, into" ("אל תוך"); `tu-uz-zi-ia` – tuzzi- "army, camp", all. ("המחנה"); `pa-it` – pai- "go", pret. 3sg ("הלך").
 
 ### 17.3
@@ -594,9 +597,9 @@
 
 ### 18.4
 `e-et-mi p[é- ] {[L]Ú}ka-i-ni [ma-ni]-ia-aḫ-ḫi-iš ša-aš BA.ÚŠ`
-> אוכל!" […] למחותן הפקיד, ומת.
-- **פירוק:** `e-et-mi` – ēd- "eat", pres. 1sg ("אוכל"); `{[L]Ú}ka-i-ni` – {LÚ}kaina- "in-law", d.-l. ("למחותן"); `[ma-ni]-ia-aḫ-ḫi-iš` – maniyaḫḫ- "hand over, assign", pret. 3sg (partly restored) ("הפקיד"); `ša-aš` – -aš "he" ("ומת"); `BA.ÚŠ` – BA.ÚŠ "he died" ("מת").
-- **הערות:** דג, "אני טרם אוכל", מסירה למחותן, מוות. הקשר בין הדברים אבד עם השורות.
+> אכלתי!" […] למחותן הפקיד, ומת.
+- **פירוק:** `e-et-mi` – ēd- "eat", pres. 1sg, with nāwi of 18.3 ("אכלתי"); `{[L]Ú}ka-i-ni` – {LÚ}kaina- "in-law", d.-l. ("למחותן"); `[ma-ni]-ia-aḫ-ḫi-iš` – maniyaḫḫ- "hand over, assign", pret. 3sg (partly restored) ("הפקיד"); `ša-aš` – -aš "he" ("ומת"); `BA.ÚŠ` – BA.ÚŠ "he died" ("מת").
+- **הערות:** דג, "אני טרם אכלתי", מסירה למחותן, מוות. הקשר בין הדברים אבד עם השורות.
 
 
 ## § 19 – ארבעה עשר
@@ -623,8 +626,8 @@
 
 ### 19.5
 `a-ru-uš-šu-mu-uš-š[a? ]x-ni up-pí-er [ ] i-da-lu ḫé-en-kán taḫ-iš-ker!`
-> *…* […] העבירו […] מוות רע היו *גורמים*.
-- **פירוק:** `a-ru-uš-šu-mu-uš-š[a?` – (broken word, meaning unclear) ("…"); `up-pí-er` – uppa- "send (on)", pret. 3pl ("העבירו"); `i-da-lu` – idālu- "evil", acc. n. ("רע"); `ḫé-en-kán` – ḫinkan "death", acc. ("מוות"); `taḫ-iš-ker!` – taḫš-(?) "bring about(?)", iter. pret. 3pl ("גורמים").
+> *…* […] שיגרו […] מוות רע היו *גורמים*.
+- **פירוק:** `a-ru-uš-šu-mu-uš-š[a?` – (broken word, meaning unclear) ("…"); `up-pí-er` – uppa- "send (on)", pret. 3pl ("שיגרו"); `i-da-lu` – idālu- "evil", acc. n. ("רע"); `ḫé-en-kán` – ḫinkan "death", acc. ("מוות"); `taḫ-iš-ker!` – taḫš-(?) "bring about(?)", iter. pret. 3pl ("גורמים").
 
 
 ## § 20 – היושבים לפני המלך
@@ -633,16 +636,18 @@
 `A-ḪI LUGAL A-NA˽P[A-NI L]UGAL ku-i-⸢e⸣-eš e-eš-kán-ta {m}[am]-mu-na`
 > אחי המלך אשר לפני המלך יושבים: אַמּוּנָה,
 - **פירוק:** `A-ḪI LUGAL` – AḪI LUGAL "brother(s) of the king" ("אחי המלך"); `A-NA˽P[A-NI` – ANA PĀNI "before" (Akkadogram) ("לפני"); `L]UGAL` – LUGAL "king" ("המלך"); `ku-i-⸢e⸣-eš` – kuiš "who", nom. pl. ("אשר"); `e-eš-kán-ta` – eš- "sit", iter. pres. 3pl mp. ("יושבים"); `{m}[am]-mu-na` – Ammuna (name; partly restored) ("אמונה").
+- **נוסחים:** KBo 12.11 כותב "בני המלך" (DUMU{MEŠ}.LUGAL) במקום "אחי המלך".
 - **הקבלה:** [equivalent] ↔ `וּמַאֲכַל שֻׁלְחָנוֹ וּמוֹשַׁב עֲבָדָיו` (מלכים א י:ה) – גם שם שולחן המלך וסדר היושבים בו הם מראה הראוי לתיאור.
 
 ### 20.2
 `DUMU {URU}šu-uk-z[i-ia] a-ap-pa-an-na {m}pí-im-pí-ri-it [DUMU {UR]U}ni-na-aš-ša`
 > בן שׁוּקְזִיָּה, ואחריו פִּימְפִּירִית, בן נֶנַשָּׁה –
 - **פירוק:** `DUMU` – DUMU "son" ("בן"); `{URU}šu-uk-z[i-ia]` – Šukziya (place, partly restored) ("שוקזיה"); `a-ap-pa-an-na` – āppan "after, behind" + -a "and" ("ואחריו"); `{m}pí-im-pí-ri-it` – Pimpirit (name) ("פימפירית"); `[DUMU` – DUMU "son" (restored) ("בן"); `{UR]U}ni-na-aš-ša` – Ninašša (place) ("ננשה").
+- **נוסחים:** KBo 12.11: "איש שוקזיה" (LÚ) במקום "בן שוקזיה".
 
 ### 20.3
 `ki-i kar-di-i[a-aš-ša-a]š DUMU{MEŠ} e-eš-er nu-uš-ma-aš {[GIŠ]}ŠÚ.A`
-> אלה בני לבו היו; ולהם מושב
+> אלה היו בני לבו; ולהם מושב
 - **פירוק:** `ki-i` – kī "this, these" ("אלה"); `kar-di-i[a-aš-ša-a]š` – ker "heart", gen. + -šaš "his" (partly restored) ("לבו"); `DUMU{MEŠ}` – DUMU "son", pl. ("בני"); `e-eš-er` – eš- "be", pret. 3pl ("היו"); `nu-uš-ma-aš` – -šmaš "to them" ("ולהם"); `{[GIŠ]}ŠÚ.A` – {GIŠ}ŠÚ.A "seat, throne" ("מושב").
 - **הערות:** "בני לבו": האהובים עליו. אחרי הנענשים באים אלה שהמלך רוצה לידו, והקרבה נמדדת במה שמונח לפניהם: מושב, שולחן, צלחת.
 - **הערת שוליים:** "בני לבו": האהובים על המלך.
@@ -657,9 +662,11 @@
 > צלחת להם מונחת; (ו)*חַפַּשּׁוּ* בצלחת שָׂמִים.
 - **פירוק:** `{[GIŠ]}⸢za-lu-wa-ni-iš⸣-[ma-aš]` – {GIŠ}zaluwani- "plate" + -šmaš "to them" (partly restored) ("צלחת להם"); `ki-it-ta` – ki- "lie, be placed", pres. 3sg mp. ("מונחת"); `ḫa-pa-šu-uš` – ḫapaš- (a food? meaning unclear), acc. pl. ("חפשו"); `{GIŠ}za-lu-[wa-n]i` – {GIŠ}zaluwani- "plate", d.-l. (partly restored) ("בצלחת"); `zi-kán-zi` – dai- "put", iter. pres. 3pl ("שמים").
 
+## § 21 – מחותן המלך
+
 ### 21.1
 `[ ] DUMU {URU}ús-sa ga-i-na-aš-ši-iš e-eš-ta`
-> […], בן אוּשָּׁה, מחותנו היה;
+> […], בן אוּשָּׁה, היה מחותנו;
 - **פירוק:** `DUMU` – DUMU "son" ("בן"); `{URU}ús-sa` – Ušša (place) ("אושה"); `ga-i-na-aš-ši-iš` – gaina- "in-law" + -šiš "his", nom. ("מחותנו"); `e-eš-ta` – eš- "be", pret. 3sg ("היה").
 
 ### 21.2
@@ -672,6 +679,8 @@
 `{[GI]Š}za-⸢lu-wa-ni-iš⸣-[ši] k[i-i]t-ta`
 > צלחת לו מונחת.
 - **פירוק:** `{[GI]Š}za-⸢lu-wa-ni-iš⸣-[ši]` – {GIŠ}zaluwani- "plate" + -ši "to him" ("צלחת לו"); `k[i-i]t-ta` – ki- "lie, be placed", pres. 3sg mp. (partly restored) ("מונחת").
+
+## § 22 – הבן מחוּפִּישְׁנָה
 
 ### 22.1
 `a-ap-pa-an-na {m}k[a?- ]x ⸢DUMU⸣ {URU}ḫ[u-u-pí-i]š-na A-ḪU-ŠU`
@@ -705,12 +714,14 @@
 `⸢za⸣-ḫur-ti-iš-⸢ši⸣ ki-⸢it⸣-ta {GIŠ}BANŠUR-u[š-ši`
 > זַחוּרְתִּי לו מונח, שולחן [לו …]
 - **פירוק:** `⸢za⸣-ḫur-ti-iš-⸢ši⸣` – zaḫurti- (a seat) + -ši "to him" ("זחורתי לו"); `ki-⸢it⸣-ta` – ki- "lie, be placed", pres. 3sg mp. ("מונח"); `{GIŠ}BANŠUR-u[š-ši` – {GIŠ}BANŠUR "table" (partly restored) ("שולחן").
-- **הערות:** *zaḫurti-* הוא כלי ישיבה, ושמו נשאר בתעתיק. גם לבעל משרה יש מקום, אבל לא "מושב".
+- **הערות:** *zaḫurti-* הוא כלי ישיבה, ושמו נשאר בתעתיק. גם לאוריני יש מקום ליד השולחן, אבל המלה אינה "מושב".
 
 ### 23.4
 `⸢a⸣-ri-ia-⸢al⸣-li-⸢ma⸣ a-⸢pé⸣-el-la a-p[é-e]l-⸢la⸣ [`
 > *אַרִיַּלִּי* – של ההוא ושל ההוא […]
 - **פירוק:** `⸢a⸣-ri-ia-⸢al⸣-li-⸢ma⸣` – ariyalli- (an object? meaning unknown) + -ma ("אריילי"); `a-⸢pé⸣-el-la` – apā- "that one", gen. + -a "and" ("של ההוא"); `a-p[é-e]l-⸢la⸣` – apā- "that one", gen. + -a "and" (partly restored) ("ושל ההוא").
+
+## § 24 – הנכבדים ואנשי החנית
 
 ### 24.1
 `{LÚ.MEŠ}DUGUD LÚ{MEŠ}˽ŠUKUR.ZABAR pé-ra-aš!-mi-it a-ša-an-zi še-e-r[a-`
@@ -719,12 +730,12 @@
 
 ### 24.2
 `e-eš-zi {LÚ}u-ri-an-ni-⸢ma⸣ I-NA UD 3{KAM} 1 UDU IŠ-TU É.GAL ⸢da⸣-x[`
-> הוא יושב. והאוּרִיַּנִּי ביום השלישי שה אחד מן ההיכל […]
-- **פירוק:** `e-eš-zi` – eš- "sit" (or "is"), pres. 3sg ("הוא יושב"); `{LÚ}u-ri-an-ni-⸢ma⸣` – {LÚ}uriyanni- (an official), nom. + -ma ("והאוריני"); `I-NA` – INA "in, on" (Akkadogram) ("ב־"); `UD` – UD "day" ("ביום"); `3{KAM}` – 3 ("השלישי"); `1` – 1 ("אחד"); `UDU` – UDU "sheep" ("שה"); `IŠ-TU` – IŠTU "from" (Akkadogram) ("מן"); `É.GAL` – É.GAL "palace" ("ההיכל").
+> ישנו. והאוּרִיַּנִּי ביום השלישי שה אחד מן ההיכל […]
+- **פירוק:** `e-eš-zi` – eš- "be", pres. 3sg ("ישנו"); `{LÚ}u-ri-an-ni-⸢ma⸣` – {LÚ}uriyanni- (an official), nom. + -ma ("והאוריני"); `I-NA` – INA "in, on" (Akkadogram) ("ב־"); `UD` – UD "day" ("ביום"); `3{KAM}` – 3 ("השלישי"); `1` – 1 ("אחד"); `UDU` – UDU "sheep" ("שה"); `IŠ-TU` – IŠTU "from" (Akkadogram) ("מן"); `É.GAL` – É.GAL "palace" ("ההיכל").
 
 ### 24.3
 `[pá]r-⸢šu⸣-ur ⸢i⸣-iš-ša-an-zi ta {LÚ.MEŠ}DUGUD LÚ{MEŠ}˽ŠUKUR ḫa-p[a-a]š-*šu-uš* ⸢ma⸣-ni-ti(-)[`
-> תבשיל הם עושים, והנכבדים (ו)אנשי החנית *חַפַּשּׁוּ* […]
+> הם עושים תבשיל, והנכבדים (ו)אנשי החנית *חַפַּשּׁוּ* […]
 - **פירוק:** `[pá]r-⸢šu⸣-ur` – paršur "cooked dish" (partly restored) ("תבשיל"); `⸢i⸣-iš-ša-an-zi` – ešša- "do, make", pres. 3pl ("עושים"); `ta` – ta ("ו־"); `{LÚ.MEŠ}DUGUD` – {LÚ}DUGUD "dignitary", pl. ("הנכבדים"); `LÚ{MEŠ}˽ŠUKUR` – LÚ ŠUKUR "man of the spear", pl. ("אנשי החנית"); `ḫa-p[a-a]š-*šu-uš*` – ḫapaš- (a food? meaning unclear), acc. pl. ("חפשו").
 - **הערות:** הלוח, שהתחיל באבן בלחם, נגמר בשולחן ערוך: מי יושב, מי לפני מי, ומה אוכלים.
 

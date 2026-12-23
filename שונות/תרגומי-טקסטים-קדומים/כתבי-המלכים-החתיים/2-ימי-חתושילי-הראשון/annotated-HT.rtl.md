@@ -4,7 +4,7 @@
 
 סופי השורות של הטור החתי אבדו בסעיפים הראשונים; שם שמר הטור האכדי חלק מן המלים, והן באות כאן בסימן `{אכדית: …}`. הנוסח האכדי עומד בלוח רק מול §§ 1–6, מעט מול §§ 12–14, ומול §§ 21–22; § 23, הקולופון, כתוב אכדית בלבד. ההבדלים בין הטורים כתובים תחת "נוסחים", והטבלה המלאה ב־`project.md`. אין לטקסט תרגום מודרני פתוח, ולכן אין כאן שורת "תרגומים": במקום קשה כתוב "קריאתנו".
 
-זהו דיבור של אדם חולה. הוא קופץ מעניין לעניין, חוזר, משמיע קולות של אחרים בלי להודיע, ומשפטיו קצרים; התרגום אינו מיישר אותם. מירכאות באות רק במקום שהמקור מסמן ציטוט.
+זהו דיבור של אדם חולה. הוא קופץ מעניין לעניין, חוזר, משמיע קולות של אחרים בלי להודיע, ומשפטיו קצרים; התרגום אינו מיישר אותם. מירכאות באות במקום שהמקור מסמן ציטוט או אומר "אמר", ובמקומות שבורים לפי קריאתנו.
 
 סימנים: `[ ]` – משוחזר; `[…]` – שבור; `{אכדית: …}` – מן הטור האכדי; `( )` – הוסף לשם הבנה; `?` – קריאה או פירוש לא ודאיים; `*…*` – תרגום לא ודאי, או מלה שפירושה אינו ידוע. המלים הקבועות – `../renderings.md`; הנוסחאות – `project.md`, Proposals.
 
@@ -43,22 +43,22 @@
 
 ### 1.5
 `nu-uš-ši a-ap-pa-an ḫu-wa-⸢iš⸣-k[i-nu-un`
-> ואחריו הייתי רץ {אכדית: תמיד. והוא – ילד אשר *אין לראותו*}!
+> ואחריו הייתי רץ! {אכדית: והוא – ילד אשר *אין לראותו*}!
 - **פירוק:** `nu-uš-ši` – -šši "him", d.-l. ("ואחריו"); `a-ap-pa-an` – āppan "after, behind" ("ואחריו"); `ḫu-wa-⸢iš⸣-k[i-nu-un` – ḫuwai- "run", iter. pret. 1sg (partly restored) ("הייתי רץ").
 - **נוסחים:** האכדי: *u šū ṣeḫru ša lā amāri ittatta*(?): קריאת הפועל האחרון קשה.
 - **הערות:** "לרוץ אחרי" הוא לדאוג בלי הפסק. המלך הזקן רץ אחרי ילד.
 
 ### 1.6
 `Ú-UL iš-ḫa-aḫ-ru-wa-at-ta-at ⸢Ú⸣-[UL-aš`
-> לא דמע, {אכדית: רחמים לא עשה};
-- **פירוק:** `Ú-UL` – UL "not" (Akkadogram) ("לא"); `iš-ḫa-aḫ-ru-wa-at-ta-at` – išḫaḫru(wa)- "weep, shed tears", pret. 3sg mp. ("דמע").
+> לא דמע, לא {אכדית: עשה רחמים};
+- **פירוק:** `Ú-UL` – UL "not" (Akkadogram) ("לא"); `iš-ḫa-aḫ-ru-wa-at-ta-at` – išḫaḫru(wa)- "weep, shed tears", pret. 3sg mp. ("דמע"); `⸢Ú⸣-[UL-aš` – UL "not" (Akkadogram) + -aš "he" (partly restored) ("לא").
 - **נוסחים:** האכדי: "[דמעו]תיו לא שפך, רחמים לא עשה, וקר הוא" (*rēmam ul īpuš*: *rēmu* היא המלה האכדית הקרובה ל"רחמים").
 - **הקבלה:** [divergence] ↔ `בַּעֲבוּר הַיֶּלֶד חַי צַמְתָּ וַתֵּבְךְּ` (שמואל ב יב:כא) – גם שם דמעות ליד מיטת חולה, אבל שם בוכה המלך על הילד; כאן הילד אינו בוכה על המלך.
 - **הערות:** זו ההאשמה הראשונה, והיא אינה מרד אלא חוסר דמעות ליד מיטתו של חולה.
 
 ### 1.7
 `e-⸢ku⸣-na-ša-aš na-aš Ú-UL g[e-en-zu-wa-la-aš]`
-> קר הוא, ולא רחום הוא.
+> קר הוא, ולא [רחום] הוא.
 - **פירוק:** `e-⸢ku⸣-na-ša-aš` – ekuna- "cold", nom. + -aš "he" ("קר הוא"); `na-aš` – -aš "he" ("הוא"); `Ú-UL` – UL "not" (Akkadogram) ("לא"); `g[e-en-zu-wa-la-aš]` – genzuwala- "merciful", nom. (mostly restored) ("רחום").
 - **נוסחים:** האכדי: *kaṣṣi ul rēmēnû*.
 - **הקבלה:** [cognate] בנוסח האכדי: *rēmēnû* ו"רחום" משורש אחד ↔ `כִּי חַנּוּן וְרַחוּם הוּא` (יואל ב:יג). בחתית *genzu-* הוא "חיק, קרביים", ומשם רחמים.
@@ -78,7 +78,7 @@
 > ומה? עוד את בן אחותו {אכדית: אף אחד לא יגדל! את דבר המלך}
 - **פירוק:** `ku-it` – kuit "what, why" ("ומה"); `nam-ma-az` – namma "again, further" + -z(a) ("עוד"); `DUMU.NIN-TI-ŠU` – DUMU.NIN "sister's son" + -ŠU "his" ("את בן אחותו").
 - **נוסחים:** האכדי: *mamman ul urabba. awāt šarri*.
-- **הערות:** מאדם אחד נעשה כלל: לא רק הבן הזה נכשל, אלא איש לא יגדל עוד בן אחות. זו לשונו של נפגע.
+- **הערות:** מאדם אחד נעשה כלל: לא רק הבן הזה נכשל, אלא איש לא יגדל עוד בן אחות.
 
 ### 2.3
 `Ú-UL da-a-aš nu an-na-aš-ša-aš ⸢MUŠ⸣-[aš`
@@ -97,22 +97,22 @@
 
 ### 2.5
 `ud-da-a-ar iš-ta-ma-aš-⸢ke⸣-e[t`
-> {אכדית: ואת} דבריהם היה שומע. {אכדית: ואני, המלך, שמעתי}:
+> {אכדית: ואת} דבריהם היה שומע. {אכדית: ואני, המלך, שמעתי},
 - **פירוק:** `ud-da-a-ar` – uttar "word", pl. ("דבריהם"); `iš-ta-ma-aš-⸢ke⸣-e[t` – ištamaš- "hear", iter. pret. 3sg ("היה שומע").
 - **נוסחים:** האכדי: *u ša šunūti awātišunu ištenemme u šarru ešme-ma*.
 - **הערות:** הנער "היה שומע", תמיד; המלך "שמעתי", פעם אחת. באותו פועל נשברת הסבלנות.
 
 ### 2.6
 `[ ]`
-> {אכדית} "לריב אריב!"
-- **פירוק:** השורה החתית אבודה. האכדי: `a-na ṣe-e-le a-ṣe-li` – *ana ṣēlê aṣêl*, "to quarrel I will quarrel" ("לריב אריב").
+> {אכדית} ולריב אריב!
+- **פירוק:** השורה החתית אבודה. האכדי: `a-na ṣe-e-le a-ṣe-li` – *ana ṣēlê aṣêl*, "to quarrel I will quarrel" ("לריב אריב"); -*ma* שבסוף השורה הקודמת ("שמעתי, ו…") קושר את המלים אל המלך: הוא האומר.
 
 
 ## § 3 – "לא בני הוא!"
 
 ### 3.1
 `da-a-la Ú-UL DUMU-IA a-p[a-a-aš`
-> הַנַּח! לא בני הוא! {אכדית: ואימו כשור תגעה}:
+> הַנַּח! לא בני הוא! {אכדית: ואימו כשור גועה}:
 - **פירוק:** `da-a-la` – dāla- "leave", imp. 2sg ("הנח"); `Ú-UL` – UL "not" (Akkadogram) ("לא"); `DUMU-IA` – DUMU "son" + -YA "my" ("בני"); `a-p[a-a-aš` – apā- "that one", nom. (partly restored) ("הוא").
 - **נוסחים:** האכדי: *ul mārī šū u ummašu kīma alpi irammum*.
 - **הקבלה:** [equivalent] ↔ `כִּי אַתֶּם לֹא עַמִּי` (הושע א:ט) – ביטול קרבה במשפט אחד, במלות הקרבה עצמן בתוספת "לא".
@@ -128,21 +128,21 @@
 
 ### 3.3
 `ku-e-ti ⸢LUGAL⸣-ša-an i-da-a-lu [`
-> תהרוג (אותו)!" (ואני), המלך, (איזה) רע {אכדית: עשיתי? האם לא לכהונה}
+> *תהרוג* (אותו)!" (ואני), המלך, (איזה) רע {אכדית: עשיתי? האם לא לכהונה […]?}
 - **פירוק:** `ku-e-ti` – kuen- "kill", pres. 2sg ("תהרוג"); `⸢LUGAL⸣-ša-an` – LUGAL "king", nom. + -šan ("המלך"); `i-da-a-lu` – idālu- "evil", acc. n. ("רע").
 - **נוסחים:** האכדי: *šarru … mimma ēpuš? ul ana šangûti*, "וכי המלך עשה לו דבר? האם לא לכהונה […]".
 - **הערות:** *ku-e-ti* אינו ודאי; קריאתנו "תהרוג", גוף שני, המשך דבריה של האם.
 
 ### 3.4
 `na-an ⸢pa⸣-ra-a aš-šu-ú-i ḫu-[it-ti-ia-an-ni-eš-ke-nu-un`
-> […]? ואותו קדימה, לטובה הייתי מושך!
+> ואותו קדימה, לטובה [הייתי מושך]!
 - **פירוק:** `na-an` – -an "him", acc. ("ואותו"); `⸢pa⸣-ra-a` – parā "forward" ("קדימה"); `aš-šu-ú-i` – aššu- "good", d.-l. ("לטובה"); `ḫu-[it-ti-ia-an-ni-eš-ke-nu-un` – ḫuittiya- "draw, pull", iter. pret. 1sg (mostly restored) ("הייתי מושך").
 - **נוסחים:** האכדי: "[…] לפנים, להיטיב (לו) הייתי תמיד […]" (*ana panāti ana dam(m)uqim*).
 - **הקבלה:** [equivalent] ↔ `בְּחַבְלֵי אָדָם אֶמְשְׁכֵם` (הושע יא:ד) – אב מאוכזב נזכר איך משך את הבן בטוב. אותו פועל, "משך", ואותו כאב.
 
 ### 3.5
 `LUGAL-aš ge-en-zu-wa-et m[a-aḫ-ḫa-na-aš`
-> {אכדית: על דבר} המלך {אכדית: לא} ריחם. וכיצד הוא
+> {אכדית: על דבר} המלך {אכדית: לא} ריחם. [וכיצד] הוא
 - **פירוק:** `LUGAL-aš` – LUGAL "king", gen. ("המלך"); `ge-en-zu-wa-et` – genzuwai- "show kindness, be merciful", pret. 3sg ("ריחם"); `m[a-aḫ-ḫa-na-aš` – maḫḫan "how, as" + -aš "he" (mostly restored) ("וכיצד הוא").
 - **נוסחים:** האכדי: *awāt šarri ul ilqe ina ṭībi*, "את דבר המלך לא לקח בטוב". בחתי הפועל עצמו הוא "ריחם": "לדבר המלך [לא] ריחם".
 
@@ -151,14 +151,14 @@
 > לחַתּוּשָׁה רחמים [יחזיק]?
 - **פירוק:** `{URU}KÙ.BABBAR-ši` – {URU}KÙ.BABBAR (Ḫattuša, place), d.-l. ("לחתושה"); `ge-⸢en-zu⸣` – genzu- "lap, mercy", acc. ("רחמים"); `ḫ[ar-zi]` – ḫar(k)- "hold, have", pres. 3sg (mostly restored) ("יחזיק").
 - **נוסחים:** האכדי: "איך ייקח את חתי?".
-- **הערות:** מן הקטן אל הגדול: מי שלא ריחם על אדם אחד לא ירחם על עיר. הרחמים הם כישורו של מלך.
+- **הערות:** מן הקטן אל הגדול: מי שלא ריחם על אדם אחד לא ירחם על עיר.
 
 
 ## § 4 – מה יעשה הבן הדחוי
 
 ### 4.1
 `[a]n-na-aš-ši-iš MUŠ-aš nu ú-e[z-zi`
-> אימו נחש (היא). והוא יבוא, {אכדית: את דבר אימו, אחיו}
+> אימו נחש (היא). והוא יבוא, {אכדית: את דבר אימו, אחיו ו[…]}
 - **פירוק:** `[a]n-na-aš-ši-iš` – anna- "mother" + -šiš "his", nom. ("אימו"); `MUŠ-aš` – MUŠ "snake", nom. ("נחש"); `ú-e[z-zi` – uwa- "come", pres. 3sg (partly restored) ("יבוא").
 - **נוסחים:** האכדי: "[…] יבוא, דבר אימו, אחיו ו…יו".
 
@@ -233,7 +233,7 @@
 `DUMU-mi la-ba-ar-ni [É-e]r pé-eḫ-ḫu-[un A.ŠÀ{ḪI.A}-še me-e]k-ki`
 > לבני, לַבַּרְנָה, [בית] נתתי; [שדות לו] הרבה
 - **פירוק:** `DUMU-mi` – DUMU "son" + -mi "my", d.-l. ("לבני"); `la-ba-ar-ni` – labarna- (title or name), d.-l. ("לברנה"); `[É-e]r` – É "house", acc. (mostly restored) ("בית"); `pé-eḫ-ḫu-[un` – pai- "give", pret. 1sg ("נתתי"); `A.ŠÀ{ḪI.A}-še` – A.ŠÀ "field", pl. + -še "to him" (restored) ("שדות לו"); `me-e]k-ki` – mekki "much" ("הרבה").
-- **הקבלה:** [divergence] ↔ `יִסֹּב אֶל בֵּיתוֹ וּפָנַי לֹא יִרְאֶה` (שמואל ב יד:כד) – גם שם בן שסר מן החסד נשלח אל ביתו ואינו רואה את פני המלך. אבשלום מקבל בית בלבד; כאן המלך מונה שדות, שוורים וצאן.
+- **הקבלה:** [divergence] ↔ `יִסֹּב אֶל בֵּיתוֹ וּפָנַי לֹא יִרְאֶה` (שמואל ב יד:כד) – גם שם בן שהמלך כועס עליו נשלח אל ביתו ואינו רואה את פני המלך. אבשלום מקבל בית בלבד; כאן המלך מונה שדות, שוורים וצאן.
 - **הערות:** עוד לא חדל לקרוא לו "בני".
 
 ### 6.3
@@ -251,12 +251,12 @@
 
 ### 6.5
 `na-aš-ta ša-ra-a ú-⸢iš-ke⸣-[e]t-ta-ru ma-a-a[n-ma-aš pu-ug-ga-a]n-za`
-> ולמעלה יהיה בא! [ואם] *שנוא* הוא
+> ולמעלה יהיה בא! ואם *[שנוא]* הוא
 - **פירוק:** `ša-ra-a` – šarā "up" ("למעלה"); `ú-⸢iš-ke⸣-[e]t-ta-ru` – uwa- "come", iter. imp. 3sg mp. ("יהיה בא"); `ma-a-a[n-ma-aš` – mān "if" + -aš "he" (mostly restored) ("ואם הוא"); `pu-ug-ga-a]n-za` – puggant- "hated", nom. (mostly restored) ("שנוא").
 
 ### 6.6
 `ti-i-e-ez-zi na-aš-ma ku-uš-⸢du⸣-[wa-a-t]a ku-it-k[i na-aš-ma ḫar-nam]-ma ku-it-ki`
-> יצעד, או השמצה כלשהי, [או] *תסיסה* כלשהי –
+> יצעד, או השמצה כלשהי, [או] *[תסיסה]* כלשהי –
 - **פירוק:** `ti-i-e-ez-zi` – tiya- "step", pres. 3sg ("יצעד"); `na-aš-ma` – našma "or" ("או"); `ku-uš-⸢du⸣-[wa-a-t]a` – kušduwatar "slander", pl. (partly restored) ("השמצה"); `ku-it-k[i` – kuiški "any", n. ("כלשהי"); `na-aš-ma ḫar-nam]-ma` – našma "or" + ḫarnamma- "ferment, unrest" (mostly restored) ("או תסיסה"); `ku-it-ki` – kuiški "any", n. ("כלשהי").
 - **הערות:** *ḫarnamma-* הוא מלשון "שאור, תסיסה": אי שקט הוא בצק שתופח.
 
@@ -293,7 +293,7 @@
 
 ### 7.4
 `[me-ḫ]u-ni A-WA-AT KARAŠ pa-[iz-z]i n[a-aš-ma`
-> [ובש]עה אשר דבר המחנה *הולך*, [או] […]
+> ובשעה אשר דבר המחנה *הולך*, [או] […]
 - **פירוק:** `[me-ḫ]u-ni` – mēḫur "time", d.-l. (partly restored) ("שעה"); `A-WA-AT` – AWĀTU "word, matter" (Akkadogram) ("דבר"); `KARAŠ` – KARAŠ "camp, army" ("המחנה"); `pa-[iz-z]i` – pai- "go", pres. 3sg (mostly restored) ("הולך"); `n[a-aš-ma` – našma "or" (partly restored) ("או").
 
 ### 7.5
@@ -308,7 +308,7 @@
 `[ma-a-an M]U 3{KAM} na-aš la-aḫ-ḫa pa-id-du ki-n[u-na-an`
 > [כאשר] שנת שלוש (תגיע), למערכה ילך! ועתה [אותו]
 - **פירוק:** `[ma-a-an` – mān "when" (restored) ("כאשר"); `M]U` – MU "year" ("שנת"); `3{KAM}` – 3 ("שלוש"); `na-aš` – -aš "he" ("ילך"); `la-aḫ-ḫa` – laḫḫa- "campaign", all. ("למערכה"); `pa-id-du` – pai- "go", imp. 3sg ("ילך"); `ki-n[u-na-an` – kinun "now" + -a + -an "him" (partly restored) ("ועתה אותו").
-- **הערות:** מורשילי הוא ילד: עוד שלוש שנים, ורק אז מערכה. המלך סופר זמן שלא יהיה לו.
+- **הערות:** מורשילי הוא ילד: עוד שלוש שנים, ורק אז מערכה.
 
 ### 8.2
 `[i-i]š-ša-aḫ-ḫi ma-a-an na-a-ú-i ⸢ki-nu⸣-[n]a x[ ]x[ ]x(-)ta-aš-ša-an`
@@ -317,7 +317,7 @@
 
 ### 8.3
 `[ ]x NUMUN {D}UTU-ŠI!-KU-NU na-an-za-an ⸢UR⸣.SA[G-in LUGAL-un š]a-al-la-nu-ut-te-en`
-> […] זרעו של שִׁמְשִׁי שלכם; ואותו *גיבור* [למלך] גַּדְּלוּ!
+> […] זרעו של שִׁמְשִׁי שלכם; ואותו [למלך] גיבור גַּדְּלוּ!
 - **פירוק:** `NUMUN` – NUMUN "seed" ("זרעו"); `{D}UTU-ŠI!-KU-NU` – {D}UTU-ŠI "My Sun" (the king's title) + -KUNU "your" ("שמשי שלכם"); `na-an-za-an` – -an "him", acc. ("ואותו"); `⸢UR⸣.SA[G-in` – UR.SAG "hero", acc. (partly restored) ("גיבור"); `LUGAL-un` – LUGAL "king", acc. (restored) ("למלך"); `š]a-al-la-nu-ut-te-en` – šallanu- "bring up, make great", imp. 2pl (partly restored) ("גדלו").
 - **הערות:** "שמשי שלכם": תוארו של המלך, "שמשי", נעשה שם שאפשר לומר עליו "שלכם". *šallanu-* הוא גם לגדל ילד וגם לעשות גדול.
 
@@ -329,15 +329,15 @@
 
 ### 8.5
 `[nu-uš-ma-aš] ú-e-et-na-aš ma-a-an pa-an-ku-ur-še-me-e[t 1-EN] ⸢e⸣-eš-du`
-> [שלכם] כ(להקת) זאב *הלהקה* שלכם [אחת] תהיה!
-- **פירוק:** `[nu-uš-ma-aš]` – -šmaš "to you" (restored) ("שלכם"); `ú-e-et-na-aš` – wetna- "wolf(?)", gen. ("זאב"); `ma-a-an` – mān "like" ("כ־"); `pa-an-ku-ur-še-me-e[t` – pankur "group of related animals or persons" + -šmet "your" ("הלהקה שלכם"); `1-EN]` – 1 "one" (restored) ("אחת"); `⸢e⸣-eš-du` – eš- "be", imp. 3sg ("תהיה").
-- **הערות:** *pankur* הוא, לפי CHD (ערך *pankur*), קבוצה של חיות או אנשים קרובים. "זאב" הוא קריאתנו ל־*wetna-*. להקת זאבים טובה כאן, כי היא אחת.
+> [לכם] – כשל *זאב*, *הלהקה* שלכם [אחת] תהיה!
+- **פירוק:** `[nu-uš-ma-aš]` – -šmaš "to you" (restored) ("לכם"); `ú-e-et-na-aš` – wetna- "wolf(?)", gen. ("זאב"); `ma-a-an` – mān "like" ("כשל"); `pa-an-ku-ur-še-me-e[t` – pankur "group of related animals or persons" + -šmet "your" ("הלהקה שלכם"); `1-EN]` – 1 "one" (restored) ("אחת"); `⸢e⸣-eš-du` – eš- "be", imp. 3sg ("תהיה").
+- **הערות:** *pankur* הוא, לפי CHD (ערך *pankur*), קבוצה של חיות או אנשים קרובים. "זאב" הוא קריאתנו ל־*wetna-*, לפי משפט מקביל בצו חתי אחר, KBo 3.27, שבו כתוב UR.BAR.RA "זאב" (מובא ב־CHD שם).
 
 ### 8.6
 `[ n]u-wa-an e-eš-du ši-i-e-el ARAD{MEŠ}-ŠU [ŠA 1 AM]A ḫa-aš-ša-an-te-eš`
-> […] "עוד" לא יהיה! של אחת עבדיו, [של אֵם אחת] ילודים.
-- **פירוק:** `n]u-wa-an` – nuwan "never again, not (wish)" ("עוד לא"); `e-eš-du` – eš- "be", imp. 3sg ("יהיה"); `ši-i-e-el` – šia- "one", gen. ("של אחת"); `ARAD{MEŠ}-ŠU` – ARAD "servant", pl. + -ŠU "his" ("עבדיו"); `[ŠA 1 AM]A` – ŠA 1 AMA "of one mother" (mostly restored) ("של אם אחת"); `ḫa-aš-ša-an-te-eš` – ḫāš- "give birth", part. nom. pl. ("ילודים").
-- **הערות:** עבדי המלך הם כאחים: כולם "ילודים של אם אחת".
+> […] *…* יהיה! של אחת עבדיו, [של אֵם אחת] ילודים.
+- **פירוק:** `n]u-wa-an` – (broken word; perhaps nūwan "not (wish to)") ("…"); `e-eš-du` – eš- "be", imp. 3sg ("יהיה"); `ši-i-e-el` – šia- "one", gen. ("של אחת"); `ARAD{MEŠ}-ŠU` – ARAD "servant", pl. + -ŠU "his" ("עבדיו"); `[ŠA 1 AM]A` – ŠA 1 AMA "of one mother" (mostly restored) ("של אם אחת"); `ḫa-aš-ša-an-te-eš` – ḫāš- "give birth", part. nom. pl. ("ילודים").
+- **הערות:** המלה הראשונה שבורה, ופירושה אינו ודאי. עבדי המלך הם כאחים: כולם "ילודים של אם אחת".
 
 
 ## § 9 – כָּבֵד אחד ואוזן אחת
@@ -346,7 +346,7 @@
 `[nu-uš-ma-aš] 1-EN {UZU}NÍG.GIG 1-EN {UZU}ḫa-aḫ-ri-iš 1-EN [{UZU}GEŠTU-š]a ḫa-an-⸢ta⸣-an-te-eš`
 > [לכם] כָּבֵד אחד, ריאה אחת, [אוזן] אחת ערוכים.
 - **פירוק:** `[nu-uš-ma-aš]` – -šmaš "to you" (restored) ("לכם"); `1-EN` – 1 ("אחד"); `{UZU}NÍG.GIG` – {UZU}NÍG.GIG "liver" ("כבד"); `1-EN` – 1 ("אחת"); `{UZU}ḫa-aḫ-ri-iš` – {UZU}ḫaḫriš- "lung" ("ריאה"); `1-EN` – 1 ("אחת"); `[{UZU}GEŠTU-š]a` – {UZU}GEŠTU "ear" + -a (mostly restored) ("אוזן"); `ḫa-an-⸢ta⸣-an-te-eš` – ḫandai- "arrange, fit", part. nom. pl. ("ערוכים").
-- **הערות:** האחדות נאמרת באיברים: לכולם גוף אחד. הכבד הוא מקום הרצון, והאוזן – הציות.
+- **הערות:** האחדות נאמרת באיברים: לכולם גוף אחד.
 
 ### 9.2
 `[le-e-ma] šar-ka-li-ia-tu-ma-ri le-e ku-i[š-k]i [ku]-⸢ru⸣-ur na-aš-ta ut-tar`
@@ -367,7 +367,7 @@
 
 ### 9.5
 `[ -z]a-aš-ta DUMU-mi-iš am-me-el i-e-ez-zi`
-> […] בני את שלי יעשה.
+> […] בני יעשה את שלי.
 - **פירוק:** `DUMU-mi-iš` – DUMU "son" + -miš "my", nom. ("בני"); `am-me-el` – ammuk "I", gen. ("את שלי"); `i-e-ez-zi` – iya- "make, do", pres. 3sg ("יעשה").
 
 
@@ -382,7 +382,7 @@
 `[i-e-ez-zi n]a-at pár-ku-nu-mi ták-ku-wa-at e-eš-zi ⸢ták-ku⸣-wa-at NU.GÁL`
 > [עושה]; ואני אטהר אותו, אם ישנו ואם איננו!"
 - **פירוק:** `[i-e-ez-zi` – iya- "make, do", pres. 3sg (restored) ("עושה"); `n]a-at` – -at "it", acc. ("אותו"); `pár-ku-nu-mi` – parkunu- "clean, clear", pres. 1sg ("אטהר"); `ták-ku-wa-at` – takku "if" + -at "it" ("אם"); `e-eš-zi` – eš- "be", pres. 3sg ("ישנו"); `⸢ták-ku⸣-wa-at` – takku "if" + -at "it" ("ואם"); `NU.GÁL` – NU.GÁL "there is not" ("איננו").
-- **הערות:** "לטהר דבר" הוא לנקות אדם מאשמתו: איש החצר מתיימר להצדיק את המלך או את עצמו, בין שיש בדבר אמת ובין שאין. למלך זו השמצה.
+- **הערות:** "לטהר דבר" הוא לנקות אדם מאשמתו: איש החצר מתיימר לנקות את המלך או את עצמו, בין שיש בדבר אמת ובין שאין. למלך זו השמצה.
 
 ### 10.3
 `[a-pé-e-a k]u-uš-du-wa-a-ta le-e le-e ḫa-an-da-a-an-pát e-eš-du`
@@ -391,7 +391,7 @@
 
 ### 10.4
 `[šu-um-me-eš-m]a ki-nu-na ud-da-a-ar-mi-it ḫa-at-⸢ta⸣-a-da-mi-it-ta`
-> [ואתם], ועתה, (אתם) אשר את דְּבָרַי ואת חכמתי
+> [ואתם], ועתה, [אשר] את דְּבָרַי ואת חכמתי
 - **פירוק:** `[šu-um-me-eš-m]a` – šumeš "you" (pl.) + -ma (mostly restored) ("ואתם"); `ki-nu-na` – kinun "now" + -a ("ועתה"); `ud-da-a-ar-mi-it` – uttar "word", pl. + -mit "my" ("את דברי"); `ḫa-at-⸢ta⸣-a-da-mi-it-ta` – ḫattatar "wisdom" + -mit "my" + -a "and" ("ואת חכמתי").
 
 ### 10.5
@@ -405,21 +405,21 @@
 
 ### 11.1
 `[le-e-ma-za-kán] ka-a-aš ku-u-un EGIR-pa-an ša-az-ke-et-ta ⸢ka⸣-a-ša-za-kán ku-u-un`
-> [ואַל] זה את זה אחורה *ידחוף*, זה את זה
-- **פירוק:** `[le-e-ma-za-kán]` – lē "not" (prohibitive, restored) ("ואל"); `ka-a-aš` – kā- "this one", nom. ("זה"); `ku-u-un` – kā- "this one", acc. ("את זה"); `EGIR-pa-an` – āppan "behind, back" ("אחורה"); `ša-az-ke-et-ta` – šazk- (iter.; "press, push"?), pres. 3sg mp. ("ידחוף"); `⸢ka⸣-a-ša-za-kán` – kā- "this one", nom. ("זה"); `ku-u-un` – kā- "this one", acc. ("את זה").
-- **הערות:** הפועל *šazke-* אינו ודאי. קריאתנו "לדחוף" לפי שני הכיוונים, "אחורה" ו"קדימה".
+> [ואַל] זה את זה מאחור *ידחוף*, זה את זה
+- **פירוק:** `[le-e-ma-za-kán]` – lē "not" (prohibitive, restored) ("ואל"); `ka-a-aš` – kā- "this one", nom. ("זה"); `ku-u-un` – kā- "this one", acc. ("את זה"); `EGIR-pa-an` – āppan "behind" ("מאחור"); `ša-az-ke-et-ta` – šazk- (iter.; "press, push"?), pres. 3sg mp. ("ידחוף"); `⸢ka⸣-a-ša-za-kán` – kā- "this one", nom. ("זה"); `ku-u-un` – kā- "this one", acc. ("את זה").
+- **הערות:** הפועל *šazke-* אינו ודאי. "לדחוף" הוא פירושו המשוער ב־CHD (ערך *šazke-*, "push(?), shove(?)"): אדם לא ידחוף את רעהו מאחור ולא מקדימה.
 
 ### 11.2
 `[pé-ra-an ša-az-k]e-et-ta {LÚ.MEŠ}ŠU.GI ud-da-a-ar le-e me-mi-eš-⸢kán⸣-zi`
-> [קדימה *ידחוף*]! הזקנים דברים אַל ידברו:
-- **פירוק:** `[pé-ra-an` – peran "before, forward" (restored) ("קדימה"); `ša-az-k]e-et-ta` – šazk- (iter.; "press, push"?), pres. 3sg mp. (mostly restored) ("ידחוף"); `{LÚ.MEŠ}ŠU.GI` – {LÚ}ŠU.GI "old man, elder", pl. ("הזקנים"); `ud-da-a-ar` – uttar "word", pl. ("דברים"); `le-e` – lē "not" (prohibitive) ("אל"); `me-mi-eš-⸢kán⸣-zi` – mema- "speak", iter. pres. 3pl ("ידברו").
+> [מקדימה *ידחוף*]! הזקנים אַל ידברו דברים:
+- **פירוק:** `[pé-ra-an` – peran "before, in front" (restored) ("מקדימה"); `ša-az-k]e-et-ta` – šazk- (iter.; "press, push"?), pres. 3sg mp. (mostly restored) ("ידחוף"); `{LÚ.MEŠ}ŠU.GI` – {LÚ}ŠU.GI "old man, elder", pl. ("הזקנים"); `ud-da-a-ar` – uttar "word", pl. ("דברים"); `le-e` – lē "not" (prohibitive) ("אל"); `me-mi-eš-⸢kán⸣-zi` – mema- "speak", iter. pres. 3pl ("ידברו").
 
 ### 11.3
 `[zi-ik-wa-an-na-a]š? ḫal-za-it-ta nu-ut-ta {LÚ.MEŠ}ŠU.GI {URU}KÙ.BABBAR-TI le-e me-mi-eš-kán-du`
-> "[לנו] קרא!" ואליך זקני חַתִּי אַל ידברו!
-- **פירוק:** `[zi-ik-wa-an-na-a]š?` – zik "you" + -wa(r) + -naš "us" (mostly restored) ("לנו"); `ḫal-za-it-ta` – ḫalzai- "call", pret. 2sg or 3sg ("קרא"); `nu-ut-ta` – -tta "to you" ("ואליך"); `{LÚ.MEŠ}ŠU.GI` – {LÚ}ŠU.GI "old man, elder", pl. ("זקני"); `{URU}KÙ.BABBAR-TI` – Ḫatti (place) ("חתי"); `le-e` – lē "not" (prohibitive) ("אל"); `me-mi-eš-kán-du` – mema- "speak", iter. imp. 3pl ("ידברו").
+> "[אתה לנו] קראת!" ואליך זקני חַתִּי אַל ידברו!
+- **פירוק:** `[zi-ik-wa-an-na-a]š?` – zik "you" + -wa(r) + -naš "us" (mostly restored) ("אתה לנו"); `ḫal-za-it-ta` – ḫalzai- "call", pret. 2sg ("קראת"); `nu-ut-ta` – -tta "to you" ("ואליך"); `{LÚ.MEŠ}ŠU.GI` – {LÚ}ŠU.GI "old man, elder", pl. ("זקני"); `{URU}KÙ.BABBAR-TI` – Ḫatti (place) ("חתי"); `le-e` – lē "not" (prohibitive) ("אל"); `me-mi-eš-kán-du` – mema- "speak", iter. imp. 3pl ("ידברו").
 - **הקבלה:** [divergence] ↔ `וַיַּעֲזֹב אֶת עֲצַת הַזְּקֵנִים` (מלכים א יב:ח) – שם מלך צעיר נכשל כי לא שמע לזקנים; כאן המלך הזקן מצווה שלא ידברו אליו.
-- **הערות:** קריאתנו: הזקנים מתפארים "לנו קרא המלך", והמלך אוסר עליהם לבוא אל הנער בדברים. גם זה דיבור שעוקף אותו.
+- **הערות:** קריאתנו: הזקנים באים אל הנער בטענה "אתה קראת לנו", והמלך אוסר עליהם לדבר אליו. גם זה דיבור שעוקף אותו.
 
 ### 11.4
 `[LÚ {URU}ḫa-at-ra-a] ⸢le⸣-e LÚ {URU}ḫé-em-mu-wa le-e LÚ {URU}ta-ma-al-ki-ia le-e`
@@ -430,15 +430,15 @@
 `[LÚ {URU}za-al-pa le]-e ut-ni-ia-an-za-aš-ta le-e-pát ku-iš-ki me-ma-i`
 > [איש זַלְפָּה] אַל; תושבי הארץ – אַל ממש אף אחד ידבר!
 - **פירוק:** `[LÚ` – LÚ "man (of a city)" (restored) ("איש"); `{URU}za-al-pa` – Zalpa (place, restored) ("זלפה"); `le]-e` – lē "not" (prohibitive, partly restored) ("אל"); `ut-ni-ia-an-za-aš-ta` – utniyant- "population of the land", nom. ("תושבי הארץ"); `le-e-pát` – lē "not" (prohibitive) + -pat "just" ("אל ממש"); `ku-iš-ki` – kuiški "anyone", nom. ("אף אחד"); `me-ma-i` – mema- "speak", pres. 3sg ("ידבר").
-- **הערות:** "אל, אל, אל, אל": שוב ושוב אותה מלה קצרה, כמו טריקת דלתות.
+- **הערות:** "אל" חמש פעמים בשתי שורות.
 
 
 ## § 12 – הבן הקודם, חוּזִּיָּה
 
 ### 12.1
 `[a-ut-te-ni DUMU-l]a-ma-an {m}ḫu-uz-zi-ia-an LUGAL-ša-an ⸢A!-NA! {URU}⸣tap-pa-aš-ša-an-da`
-> [ראו] את בני, חוּזִּיָּה! (אני), המלך, בתַּפַּשַּׁנְדָּה
-- **פירוק:** `[a-ut-te-ni` – au(š)- "see", pres. 2pl (restored) ("ראו"); `DUMU-l]a-ma-an` – DUMU-la- "son" + -man "my", acc. (partly restored) ("את בני"); `{m}ḫu-uz-zi-ia-an` – Ḫuzziya (name), acc. ("חוזיה"); `LUGAL-ša-an` – LUGAL "king", nom. + -šan ("המלך"); `⸢A!-NA!` – ANA "to, in" (Akkadogram) ("ב־"); `{URU}⸣tap-pa-aš-ša-an-da` – Tappaššanda (place) ("בתפשנדה").
+> [רואים אתם] את בני, חוּזִּיָּה! (אני), המלך, בתַּפַּשַּׁנְדָּה
+- **פירוק:** `[a-ut-te-ni` – au(š)- "see", pres. 2pl (restored) ("רואים אתם"); `DUMU-l]a-ma-an` – DUMU-la- "son" + -man "my", acc. (partly restored) ("את בני"); `{m}ḫu-uz-zi-ia-an` – Ḫuzziya (name), acc. ("חוזיה"); `LUGAL-ša-an` – LUGAL "king", nom. + -šan ("המלך"); `⸢A!-NA!` – ANA "to, in" (Akkadogram) ("ב־"); `{URU}⸣tap-pa-aš-ša-an-da` – Tappaššanda (place) ("בתפשנדה").
 - **הערות:** מכאן המלך מספר על ילדיו האחרים. בן האחות לא היה הראשון שהכזיב.
 
 ### 12.2
@@ -459,7 +459,7 @@
 
 ### 12.5
 `[pár-ku-nu-ut-ta-ti] zi-ga pár-ku-ia-a-tar i-ia`
-> [טוהרו]; ואתה – טהרה עשה!"
+> [טוהרו]; ואתה – עשה טהרה!"
 - **פירוק:** `[pár-ku-nu-ut-ta-ti]` – parkunu- "clean, clear", pret. 3pl mp. (restored) ("טוהרו"); `zi-ga` – zik "you" + -a ("ואתה"); `pár-ku-ia-a-tar` – parkuyatar "purity, purification", acc. ("טהרה"); `i-ia` – iya- "make, do", imp. 2sg ("עשה").
 - **הערות:** הבתים הגדולים "לא טוהרו": קריאתנו, לא נוקו מאשמה. המסיתים מציעים לבן מרד בלשון של טהרה.
 
@@ -493,7 +493,7 @@
 `[LUGAL-u-e-ez-zi a-pa-a-ša na]m-ma {URU}ḫa-at-tu-ša-an ša-⸢al-la-ia⸣`
 > [ימלוך]!" [והיא ועוד]: את חַתּוּשָׁה, (ואת) [הבתים] הגדולים
 - **פירוק:** `[LUGAL-u-e-ez-zi` – LUGAL-(e)zziya- "be king, reign", pres. 3sg (restored) ("ימלוך"); `a-pa-a-ša` – apā- "that one, she", nom. + -a (restored) ("והיא"); `na]m-ma` – namma "again, further" (mostly restored) ("ועוד"); `{URU}ḫa-at-tu-ša-an` – Ḫattuša (place), acc. ("את חתושה"); `ša-⸢al-la-ia⸣` – šalli- "great", n. pl. ("הגדולים").
-- **הקבלה:** [equivalent] ↔ `תַּחַת עֶבֶד כִּי יִמְלוֹךְ` (משלי ל:כב) – עבד המולך הוא הדוגמה לעולם הפוך, במשלי ובפי המסיתים בחתושה.
+- **הקבלה:** [equivalent] ↔ `תַּחַת עֶבֶד כִּי יִמְלוֹךְ` (משלי ל:כב) – עבד המולך הוא הדוגמה לסדר הפוך, במשלי ובפי המסיתים בחתושה.
 - **הערת שוליים:** השווה משלי ל:כב, "תחת עבד כי ימלוך".
 
 ### 13.6
@@ -503,7 +503,7 @@
 
 ### 13.7
 `x[ ḫar-na]m?-ni-e-et`
-> […] *התסיסה*.
+> […] *[התסיסה]*.
 - **פירוק:** `ḫar-na]m?-ni-e-et` – ḫarnamniya- "stir, make ferment", pret. 3sg (mostly restored) ("התסיסה").
 
 
@@ -524,7 +524,7 @@
 > של מי [השור נלקח], ושל מי הצאן
 - **פירוק:** `ku-e-el-kán` – kui- "who", gen. ("של מי"); `[GU₄-uš` – GU₄ "ox", nom. (restored) ("השור"); `da-a-an-za` – dā- "take", part. nom. (restored) ("נלקח"); `k]u-e-el-kán` – kui- "who", gen. (partly restored) ("ושל מי"); `UDU-uš-⸢ma?⸣` – UDU "sheep", nom. ("הצאן").
 - **נוסחים:** באכדי נשאר "ושל זה" ו"שורו".
-- **הקבלה:** [equivalent] ↔ `אֶת שׁוֹר מִי לָקַחְתִּי וַחֲמוֹר מִי לָקַחְתִּי` (שמואל א יב:ג) – בשתי נאומי פרידה של מנהיג זקן לפני הקהל, אותה שאלה, "שור מי". שמואל מנקה בה את עצמו; המלך מאשים בה את בתו.
+- **הקבלה:** [equivalent] ↔ `אֶת שׁוֹר מִי לָקַחְתִּי וַחֲמוֹר מִי לָקַחְתִּי` (שמואל א יב:ג) – בשני נאומי פרידה של מנהיג זקן לפני הקהל, אותה שאלה, "שור מי". שמואל מנקה בה את עצמו; המלך מאשים בה את בתו.
 - **הערת שוליים:** השווה שמואל א יב:ג, "את שור מי לקחתי": גם שם זהו נאום אחרון של מנהיג זקן.
 
 ### 14.4
@@ -569,10 +569,9 @@
 
 ### 14.12
 `LUGAL-ša Ú-UL ku-⸢it⸣-[ki ša-a]g-ga-aḫ-ḫi`
-> ו(אני), המלך, שום דבר לא ידעתי!
-- **פירוק:** `LUGAL-ša` – LUGAL "king", nom. + -a ("והמלך"); `Ú-UL` – UL "not" (Akkadogram) ("לא"); `ku-⸢it⸣-[ki` – kuiški "anything", acc. n. (partly restored) ("שום דבר"); `ša-a]g-ga-aḫ-ḫi` – šakk- "know", pres. 1sg (partly restored) ("ידעתי").
+> ו(אני), המלך, איני יודע שום דבר!
+- **פירוק:** `LUGAL-ša` – LUGAL "king", nom. + -a ("והמלך"); `Ú-UL` – UL "not" (Akkadogram) ("איני"); `ku-⸢it⸣-[ki` – kuiški "anything", acc. n. (partly restored) ("שום דבר"); `ša-a]g-ga-aḫ-ḫi` – šakk- "know", pres. 1sg (partly restored) ("יודע").
 - **הקבלה:** [equivalent] ↔ `אֲדֹנִי הַמֶּלֶךְ לֹא יָדָעְתָּ` (מלכים א א:יח) – גם שם מלך זקן, בתוך ביתו, אינו יודע מה נעשה בשמו.
-- **הערות:** הפועל בהווה, "איני יודע"; העברית אומרת זאת בעבר. במשפט הקצר הזה נשמעת הבושה.
 - **הערת שוליים:** השווה מלכים א א:יח: "אדני המלך לא ידעת".
 
 
@@ -580,30 +579,31 @@
 
 ### 15.1
 `ma-a-an iš-ta-m[a-aš-šu-un nu DUMU]{MEŠ} {URU}ḪA-AT-TI uš-k[e?-nu-un]`
-> כאשר שמעתי, [ו]את בני חַתִּי הייתי רואה,
+> כאשר שמעתי, ואת בני חַתִּי הייתי רואה,
 - **פירוק:** `ma-a-an` – mān "when" ("כאשר"); `iš-ta-m[a-aš-šu-un` – ištamaš- "hear", pret. 1sg (partly restored) ("שמעתי"); `DUMU]{MEŠ}` – DUMU "son", pl. (partly restored) ("בני"); `{URU}ḪA-AT-TI` – Ḫatti (place) ("חתי"); `uš-k[e?-nu-un]` – au(š)-, ušk- "see", iter. pret. 1sg (partly restored) ("הייתי רואה").
+- **הערות:** CHD (ערך *šanḫ-*) משלים כאן אחרת, UŠ-M[IT]: "כאשר שמעתי: היא המיתה את בני חתי".
 
 ### 15.2
 `iš-ḫa-aḫ-ru-uš-m[i-it-aš-ta ša-a]n-ḫu-un ták-ku-ma-na-〈aš〉-⸢ta⸣`
-> את דמעותיי *[ניגבתי]*. ואילו
-- **פירוק:** `iš-ḫa-aḫ-ru-uš-m[i-it-aš-ta` – išḫaḫru- "tear" + -mit "my", acc. ("את דמעותיי"); `ša-a]n-ḫu-un` – šanḫ- "seek; wipe(?)", pret. 1sg (partly restored) ("ניגבתי"); `ták-ku-ma-na-〈aš〉-⸢ta⸣` – takku "if" + -man (irrealis) ("ואילו").
-- **הערות:** *šanḫ-* הוא "לדרוש"; עם דמעות קריאתנו "ניגבתי". אפשר גם "[דמעותיהם] דרשתי".
+> את דמעותיהם *[ניגבתי]*. ואילו
+- **פירוק:** `iš-ḫa-aḫ-ru-uš-m[i-it-aš-ta` – išḫaḫru- "tear" + -šmit "their" (or "your", pl.), acc. ("את דמעותיהם"); `ša-a]n-ḫu-un` – šanḫ- "seek; wipe(?)", pret. 1sg (partly restored) ("ניגבתי"); `ták-ku-ma-na-〈aš〉-⸢ta⸣` – takku "if" + -man (irrealis) ("ואילו").
+- **הערות:** *šanḫ-* הוא "לדרוש"; עם דמעות הוא אולי "לנגב" (CHD, ערך *šanḫ-*, בסימן שאלה). הסיומת -*šmit* היא "שלהם" או "שלכם": דמעותיהם של קרובי ההרוגים, לא דמעות המלך.
 
 ### 15.3
 `Ú-UL-ma ša-an-[ḫu-un GAM-an ša-ra-a]-am-mu la-a-li-it`
 > לא *[ניגבתי]* – [מלמטה עד למעלה] אותי בלשון
 - **פירוק:** `Ú-UL-ma` – UL "not" (Akkadogram) + -ma ("לא"); `ša-an-[ḫu-un` – šanḫ- "seek; wipe(?)", pret. 1sg (partly restored) ("ניגבתי"); `GAM-an` – kattan "below" (restored) ("מלמטה"); `ša-ra-a]-am-mu` – šarā "up" + -mu "me" (mostly restored) ("עד למעלה אותי"); `la-a-li-it` – lala- "tongue", instr. ("בלשון").
-- **הערות:** מי שבוכה לפני אויביו נעשה שיחה. שוב הלשון היא הנשק, ושוב הדמעות הן המבחן (1.6).
+- **הערות:** המשפט כולו הוא תנאי שלא התקיים: אילו לא ניגב המלך את הדמעות, היו מדברים בו רע. גם את בן האחות מדד המלך בדמעות (1.6).
 
 ### 15.4
 `e-ep-te-en ⸢e⸣-[eš-ḫar-wa? pa-ra]-a tar-na-aš LUGAL-ša`
-> תפסתם: "[דם] החוצה שילח; אבל המלך
-- **פירוק:** `e-ep-te-en` – ēpp- "seize", pret. 2pl ("תפסתם"); `⸢e⸣-[eš-ḫar-wa?` – ēšḫar "blood", acc. + -wa(r) (mostly restored) ("דם"); `pa-ra]-a` – parā "out" (mostly restored) ("החוצה"); `tar-na-aš` – tarna- "let go, release", pret. 3sg ("שילח"); `LUGAL-ša` – LUGAL "king", nom. + -a ("אבל המלך").
+> הייתם תופסים: "[דם החוצה] שילחה; אבל המלך
+- **פירוק:** `e-ep-te-en` – ēpp- "seize", pret. 2pl, irrealis with -man of 15.2 ("הייתם תופסים"); `⸢e⸣-[eš-ḫar-wa?` – ēšḫar "blood", acc. + -wa(r) (mostly restored) ("דם"); `pa-ra]-a` – parā "out" (mostly restored) ("החוצה"); `tar-na-aš` – tarna- "let go, release", pret. 3sg ("שילחה"); `LUGAL-ša` – LUGAL "king", nom. + -a ("אבל המלך").
 
 ### 15.5
 `Ú-UL ku-it-[ki UM-MA ŠI-MA ku-w]a-at-mu ki-i te-pu pa-it-⸢ta⸣`
-> שום דבר לא [(עשה)]!" [וכך היא]: "מדוע לי את זה, מעט, נתת?"
-- **פירוק:** `Ú-UL` – UL "not" (Akkadogram) ("לא"); `ku-it-[ki` – kuiški "anything", acc. n. (partly restored) ("שום דבר"); `UM-MA ŠI-MA` – UMMA ŠĪ-MA "thus she" (mostly restored) ("וכך היא"); `ku-w]a-at-mu` – kuwat "why" (partly restored) + -mu "to me" ("מדוע לי"); `ki-i` – kī "this", n. ("את זה"); `te-pu` – tepu- "little" ("מעט"); `pa-it-⸢ta⸣` – pai- "give", pret. 2sg ("נתת").
+> שום דבר לא (עשה)!" [כה היא]: "מדוע נתת לי את המעט הזה?"
+- **פירוק:** `Ú-UL` – UL "not" (Akkadogram) ("לא"); `ku-it-[ki` – kuiški "anything", acc. n. (partly restored) ("שום דבר"); `UM-MA ŠI-MA` – UMMA ŠĪ-MA "thus she" (mostly restored) ("כה היא"); `ku-w]a-at-mu` – kuwat "why" (partly restored) + -mu "to me" ("מדוע לי"); `ki-i` – kī "this", n. ("הזה"); `te-pu` – tepu- "little" ("את המעט"); `pa-it-⸢ta⸣` – pai- "give", pret. 2sg ("נתת").
 - **הערות:** הבת מתלוננת על מתנתה, והמלך עונה בכעס. אין מעבר בין הקולות; השומע צריך להכיר אותם.
 
 ### 15.6
@@ -669,7 +669,7 @@
 
 ### 16.9
 `[ tág-ga-aš-š]a-an nu az-zi-ik-ke-ed-du`
-> […] *עשוי*; ותהיה אוכלת,
+> […] *[עשוי]*; ותהיה אוכלת,
 - **פירוק:** `tág-ga-aš-š]a-an` – takkešš- "join, make", part. n. (partly restored) ("עשוי"); `az-zi-ik-ke-ed-du` – ēd- "eat", iter. imp. 3sg ("תהיה אוכלת").
 
 ### 16.10
@@ -683,19 +683,19 @@
 
 ### 17.1
 `[ i-da-a-lu le]-⸢e⸣ i-ia-at-te-ni a-pa-a-aš i-da-a-lu i-e-et`
-> [ואתם, רע אַל] תעשו (לה)! היא רע עשתה;
+> [… רע אַל] תעשו (לה)! היא עשתה רע;
 - **פירוק:** `i-da-a-lu` – idālu- "evil", acc. n. (restored) ("רע"); `le]-⸢e⸣` – lē "not" (prohibitive, mostly restored) ("אל"); `i-ia-at-te-ni` – iya- "make, do", pres. 2pl ("תעשו"); `a-pa-a-aš` – apā- "that one, she", nom. ("היא"); `i-da-a-lu` – idālu- "evil", acc. n. ("רע"); `i-e-et` – iya- "make, do", pret. 3sg ("עשתה").
 
 ### 17.2
 `[ a-ap-p]a Ú-UL i-ia-am-mi a-pa-a-aš-mu-za at-ta-an`
-> [ואני, רע] בחזרה לא אעשה. היא אותי אב
-- **פירוק:** `a-ap-p]a` – āppa "back" (mostly restored) ("בחזרה"); `Ú-UL` – UL "not" (Akkadogram) ("לא"); `i-ia-am-mi` – iya- "make, do", pres. 1sg ("אעשה"); `a-pa-a-aš-mu-za` – apā- "that one, she", nom. + -mu "me" ("היא אותי"); `at-ta-an` – atta- "father", acc. ("אב").
-- **הערות:** קריאתנו לפי מה שנשמר, "רע" ו"בחזרה לא אעשה": המלך מסרב לגמול רע ברע.
+> […] (ואני, רע) בחזרה לא אעשה. היא לי אב
+- **פירוק:** `a-ap-p]a` – āppa "back" (mostly restored) ("בחזרה"); `Ú-UL` – UL "not" (Akkadogram) ("לא"); `i-ia-am-mi` – iya- "make, do", pres. 1sg ("אעשה"); `a-pa-a-aš-mu-za` – apā- "that one, she", nom. + -mu "me" ("היא לי"); `at-ta-an` – atta- "father", acc. ("אב").
+- **הערות:** קריאתנו לפי מה שנשמר, "רע" שבשורה הקודמת ו"בחזרה לא אעשה": המלך מסרב לגמול רע ברע.
 
 ### 17.3
 `[ ] ú-ga-an-za DUMU.MUNUS-TI Ú-UL ḫal-zi-iḫ-ḫi`
-> [לא קראה], ואני אותה בת לא אקרא!
-- **פירוק:** `ú-ga-an-za` – ūk "I" + -a + -an "her" ("ואני אותה"); `DUMU.MUNUS-TI` – DUMU.MUNUS "daughter", acc. ("בת"); `Ú-UL` – UL "not" (Akkadogram) ("לא"); `ḫal-zi-iḫ-ḫi` – ḫalzai- "call", pres. 1sg ("אקרא").
+> […] (לא קראה), ואני לא אקרא לה בת!
+- **פירוק:** `ú-ga-an-za` – ūk "I" + -a + -an "her" ("ואני לה"); `DUMU.MUNUS-TI` – DUMU.MUNUS "daughter", acc. ("בת"); `Ú-UL` – UL "not" (Akkadogram) ("לא"); `ḫal-zi-iḫ-ḫi` – ḫalzai- "call", pres. 1sg ("אקרא").
 - **הקבלה:** [equivalent] ↔ `אָבִי תִּקְרְאִו (תִּקְרְאִי) לִי` (ירמיהו ג:יט) – גם שם אב מאוכזב מבת, והקריאה "אבי" היא הסימן לקשר שנשבר.
 - **הערות:** השם הוא הקשר: מי שלא קרא "אב" לא ייקרא "בת". גם בן האחות נעשה בן בקריאה (1.4) וחדל להיות בן במשפט אחד (3.1).
 - **הערת שוליים:** השווה ירמיהו ג:יט, "אבי תקראי לי".
@@ -705,7 +705,7 @@
 
 ### 18.1
 `[ ] ki-nu-un iš-ta-an-za-na-ma-an Ú-UL ku-iš-ki da-a-aš`
-> […] עד עתה את נפשי אף אחד לא לקח.
+> […] (עד) עתה את נפשי אף אחד לא לקח.
 - **פירוק:** `ki-nu-un` – kinun "now" ("עתה"); `iš-ta-an-za-na-ma-an` – ištanzan- "soul, mind" + -man "my", acc. ("את נפשי"); `Ú-UL` – UL "not" (Akkadogram) ("לא"); `ku-iš-ki` – kuiški "anyone", nom. ("אף אחד"); `da-a-aš` – dā- "take", pret. 3sg ("לקח").
 - **הערות:** "לקח את נפשי" הוא כמו "לקח את דבר המלך" (2.3): איש לא קיבל את רצונו. גם זו אכזבה של אדם זקן, לא רק האשמה.
 
@@ -716,14 +716,14 @@
 
 ### 18.3
 `[ ud-da-a-a]r pa-aḫ-ši ma-a-an at-ta-aš ut-tar pa-aḫ-⸢ḫa⸣-aš-ta`
-> […] [דברי האב] שמור! אם את דבר האב תשמור,
-- **פירוק:** `ud-da-a-a]r` – uttar "word", pl. (mostly restored) ("דברי"); `pa-aḫ-ši` – paḫš- "keep, guard", imp. 2sg ("שמור"); `ma-a-an` – mān "if" ("אם"); `at-ta-aš` – atta- "father", gen. ("האב"); `ut-tar` – uttar "word, matter", acc. ("את דבר"); `pa-aḫ-⸢ḫa⸣-aš-ta` – paḫš- "keep, guard", pres. 2sg mp. ("תשמור").
+> [… הדברים] שמור! אם את דבר האב תשמור,
+- **פירוק:** `ud-da-a-a]r` – uttar "word", pl. (mostly restored) ("הדברים"); `pa-aḫ-ši` – paḫš- "keep, guard", imp. 2sg ("שמור"); `ma-a-an` – mān "if" ("אם"); `at-ta-aš` – atta- "father", gen. ("האב"); `ut-tar` – uttar "word, matter", acc. ("את דבר"); `pa-aḫ-⸢ḫa⸣-aš-ta` – paḫš- "keep, guard", pres. 2sg mp. ("תשמור").
 
 ### 18.4
 `[ e-ez-za-aš-š]i wa-a-tar-ra e-ku-uš-ši ma-a-an {LÚ}ma-ia-[an-d]a-⸢tar⸣`
-> [לחם] תאכל, ומים תשתה! כאשר עלומים
+> [לחם תאכל], ומים תשתה! כאשר עלומים
 - **פירוק:** `e-ez-za-aš-š]i` – ēd- "eat", pres. 2sg (mostly restored) ("תאכל"); `wa-a-tar-ra` – wātar "water" + -a "and" ("ומים"); `e-ku-uš-ši` – eku- "drink", pres. 2sg ("תשתה"); `ma-a-an` – mān "when, if" ("כאשר"); `{LÚ}ma-ia-[an-d]a-⸢tar⸣` – {LÚ}mayandatar "young manhood" ("עלומים").
-- **הערות:** לחם ומים הם כל השכר, והוא חוזר גם לעבדים (19.2, 20.3): לא עושר, אלא חיים.
+- **הערות:** "לחם" הוא השלמה לפי 19.2 ו־20.3. לחם ומים הם כל השכר, והוא חוזר גם לעבדים (19.2, 20.3): לא עושר, אלא חיים.
 
 ### 18.5
 `[kar-di-it]-⸢ti⸣ nu-za UD-an 2-ŠU 3-ŠU e-et nu-za a-ar-[ši-i-ia]-aḫ-ḫu!-ut`
@@ -771,7 +771,7 @@
 `[{URU}ḫa-tu-tu-š]i!-ša-an Ú-UL ḫu-i-iš-te-ni nu ḫar-ak-te-ni`
 > [בחַתּוּשָׁה] לא תחיו, ותאבדו!
 - **פירוק:** `[{URU}ḫa-tu-tu-š]i!-ša-an` – Ḫattuša (place), d.-l. + -šan (mostly restored) ("בחתושה"); `Ú-UL` – UL "not" (Akkadogram) ("לא"); `ḫu-i-iš-te-ni` – ḫuiš- "live", pres. 2pl ("תחיו"); `ḫar-ak-te-ni` – ḫark- "perish", pres. 2pl ("ותאבדו").
-- **הקבלה:** [equivalent] ↔ `כִּי אָבֹד תֹּאבֵדוּן` (דברים ל:יח) – אותו מבנה: אם תשמרו – חיים, אם לא – אובדן. בתורה התנאי הוא של אל, כאן של מלך.
+- **הקבלה:** [equivalent] ↔ `כִּי אָבֹד תֹּאבֵדוּן` (דברים ל:יח) – אותו מבנה: אם תשמרו – חיים, אם לא – אובדן. שם התנאי הוא של אל, כאן של מלך.
 
 ### 19.6
 `[ku-iš-ma-kán] LUGAL-aš ud-da-a-ar ḫu-ur-ta-⸢li⸣-ez-zi na-aš ki-nu-na-pát`
@@ -785,8 +785,8 @@
 
 ### 19.8
 `[nu-še {UZU}Ú]R-da-an ḫa-at-ta-an-da-ru i-e-ni ḫu-uḫ-ḫa-ma-an`
-> [ואיבר] לו יידקרו! *…* את של סבי
-- **פירוק:** `[nu-še {UZU}Ú]R-da-an` – -še "to him" (restored) + {UZU}ÚR "limb, member" (mostly restored) ("ואיבר לו"); `ḫa-at-ta-an-da-ru` – ḫatta- "pierce, cut", imp. 3pl mp. ("יידקרו"); `i-e-ni` – ieni (meaning unclear) ("…"); `ḫu-uḫ-ḫa-ma-an` – ḫuḫḫa- "grandfather" + -man "my" ("את של סבי").
+> [ואיברים] לו יידקרו! *…* את של סבי
+- **פירוק:** `[nu-še {UZU}Ú]R-da-an` – -še "to him" (restored) + {UZU}ÚR "limb, member" (mostly restored) ("ואיברים לו"); `ḫa-at-ta-an-da-ru` – ḫatta- "pierce, cut", imp. 3pl mp. ("יידקרו"); `i-e-ni` – ieni (meaning unclear) ("…"); `ḫu-uḫ-ḫa-ma-an` – ḫuḫḫa- "grandfather" + -man "my" ("את של סבי").
 - **הערות:** *i-e-ni* אינו ברור. "סבי": מכאן סיפור שלישי, דור אחורה.
 
 ### 19.9
@@ -796,14 +796,14 @@
 
 ### 19.10
 `[la-ba-a]r-na-an DUMU-ša-an {URU}ša-na-ḫu-it-ti iš-ku-na-aḫ-ḫi-iš`
-> את לַבַּרְנָה, בנו, בשַׁנַחוּוִיתָּה *ייעד*.
+> את לַבַּרְנָה, בנו, בשַׁנַחוּוִיתָּה *סימן*.
 - **פירוק:** `[la-ba-a]r-na-an` – labarna- (title or name), acc. (mostly restored) ("את לברנה"); `DUMU-ša-an` – DUMU "son" + -šan "his", acc. ("בנו"); `{URU}ša-na-ḫu-it-ti` – Šanaḫuitta (place), d.-l. ("בשנחוויתה"); `iš-ku-na-aḫ-ḫi-iš` – iškunaḫḫ- "designate", pret. 3sg ("ייעד").
 
 ### 19.11
 `[EGIR-an-da-m]a-kán ARAD{MEŠ}-ŠU {LÚ.MEŠ}⸢GAL⸣.GAL ud-da-a-ar-še-et ḫu-ur-tal-li-e-er`
 > [ואחר כך] עבדיו, הגדולים, את דבריו *בלבלו*,
 - **פירוק:** `[EGIR-an-da-m]a-kán` – EGIR-anda "afterwards" + -ma + -kan (mostly restored) ("ואחר כך"); `ARAD{MEŠ}-ŠU` – ARAD "servant", pl. + -ŠU "his" ("עבדיו"); `{LÚ.MEŠ}⸢GAL⸣.GAL` – {LÚ}GAL.GAL "great one, noble", pl. ("הגדולים"); `ud-da-a-ar-še-et` – uttar "word", pl. + -šet "his" ("את דבריו"); `ḫu-ur-tal-li-e-er` – ḫurtaliya- "mix, muddle, contradict(?)", pret. 3pl ("בלבלו").
-- **הערות:** אותו פועל כמו באיום שלפניו (19.6): מה שהמלך אוסר כבר קרה פעם. *ḫurtaliya-* הוא "לערבב": דברי המלך הם כתבשיל שמישהו בחש בו.
+- **הערות:** אותו פועל כמו באיום שלפניו (19.6): מה שהמלך אוסר כבר קרה פעם. *ḫurtaliya-* הוא אולי "לערבב".
 
 ### 19.12
 `[nu-uš-š]a-an {m}pa-pa-aḫ-di-il-ma-ḫa-an a-še-še-er nu ma-ši-e-eš MU{ḪI.A} pa-a-er`
@@ -822,8 +822,8 @@
 
 ### 20.1
 `[šu-me-eš-ma] ⸢la-ba⸣-ar!-na-aš LUGAL GAL ud-da-a-ar-me-et pa-aḫ-ḫa-aš-nu-ut-te-en`
-> [ואתם, (אני)], לַבַּרְנָה, המלך הגדול – את דְּבָרַי שִׁמרו!
-- **פירוק:** `[šu-me-eš-ma]` – šumeš "you" (pl.) + -ma (restored) ("ואתם"); `⸢la-ba⸣-ar!-na-aš` – labarna- (title or name), nom. ("לברנה"); `LUGAL GAL` – LUGAL GAL "Great King" ("המלך הגדול"); `ud-da-a-ar-me-et` – uttar "word", pl. + -met "my" ("את דברי"); `pa-aḫ-ḫa-aš-nu-ut-te-en` – paḫšanu- "keep, guard", imp. 2pl ("שמרו").
+> [ואתם], את דְּבָרַי, של לַבַּרְנָה, המלך הגדול, שִׁמרו!
+- **פירוק:** `[šu-me-eš-ma]` – šumeš "you" (pl.) + -ma (restored) ("ואתם"); `⸢la-ba⸣-ar!-na-aš` – labarna- (title or name), gen. (as LUGAL-aš in 19.1) ("של לברנה"); `LUGAL GAL` – LUGAL GAL "Great King" ("המלך הגדול"); `ud-da-a-ar-me-et` – uttar "word", pl. + -met "my" ("את דברי"); `pa-aḫ-ḫa-aš-nu-ut-te-en` – paḫšanu- "keep, guard", imp. 2pl ("שמרו").
 
 ### 20.2
 `[ma-a-na-a]t pa-aḫ-ḫa-aš-⸢du-ma⸣ nu {URU}ḫa-at-tu-ša-aš ša-ra-a ar-ta KUR-še-me-et-ta`
@@ -837,7 +837,7 @@
 
 ### 20.4
 `[Ú-UL-m]a pa-aḫ-ḫa-aš-⸢du-ma⸣ KUR-e-še-me-et ta-me-u-ma-an ki-i-ša-ri šu-me-ša`
-> [לא] תשמרו, ארצכם של אחרים תיעשה. ואתם,
+> [לא] תשמרו, ארצכם תיעשה של אחרים. ואתם,
 - **פירוק:** `[Ú-UL-m]a` – UL "not" (Akkadogram) + -ma (restored) ("לא"); `pa-aḫ-ḫa-aš-⸢du-ma⸣` – paḫš- "keep, guard", pres. 2pl mp. ("תשמרו"); `KUR-e-še-me-et` – KUR "land" + -šmet "your" ("ארצכם"); `ta-me-u-ma-an` – tameuman- "of another, foreign" ("של אחרים"); `ki-i-ša-ri` – kiš- "become", pres. 3sg mp. ("תיעשה"); `šu-me-ša` – šumeš "you" (pl.) + -a ("ואתם").
 - **הקבלה:** [equivalent] ↔ `נַחֲלָתֵנוּ נֶהֶפְכָה לְזָרִים` (איכה ה:ב) – מה שכאן הוא איום, שם כבר קרה.
 
@@ -898,30 +898,30 @@
 
 ### 21.5
 `[nu ARAD]{MEŠ}-IA Ù {LÚ.MEŠ}GAL.GAL du-ud-du-uš-ke-ši wa-aš-du-ul ku-e-⸢el-ka₄⸣`
-> ואל עבדיי ואל הגדולים תהיה *רחמן*. חטא של מישהו
-- **פירוק:** `ARAD]{MEŠ}-IA` – ARAD "servant", pl. + -YA "my" (partly restored) ("עבדיי"); `Ù` – U "and" ("ו־"); `{LÚ.MEŠ}GAL.GAL` – {LÚ}GAL.GAL "great one, noble", pl. ("הגדולים"); `du-ud-du-uš-ke-ši` – duddu- "be gracious(?)", iter. pres. 2sg ("תהיה רחמן"); `wa-aš-du-ul` – waštul "sin" ("חטא"); `ku-e-⸢el-ka₄⸣` – kuiški "anyone", gen. ("של מישהו").
-- **הערות:** *dudduške-*: לפי הקריאה *duwaddu*, "חמלה!", בתפילות; אפשר גם "לנהל".
+> ותהיה *חומל* על עבדיי ועל הגדולים. חטא של מישהו
+- **פירוק:** `ARAD]{MEŠ}-IA` – ARAD "servant", pl. + -YA "my" (partly restored) ("עבדיי"); `Ù` – U "and" ("ו־"); `{LÚ.MEŠ}GAL.GAL` – {LÚ}GAL.GAL "great one, noble", pl. ("הגדולים"); `du-ud-du-uš-ke-ši` – duddu- "be gracious(?)", iter. pres. 2sg ("ותהיה חומל"); `wa-aš-du-ul` – waštul "sin" ("חטא"); `ku-e-⸢el-ka₄⸣` – kuiški "anyone", gen. ("של מישהו").
+- **הערות:** *dudduške-* אינו ודאי. קריאתנו "לחמול", לפי הקריאה *duwaddu*, "אָנָּא!", שבפי המתפללים (KZ 94); אפשר גם "לנהל".
 
 ### 21.6
 `[a-ut]-ti na-aš-šu DINGIR-LIM-ni ku-iš-ki pé-ra-an wa-aš-ti na-aš-ma u[t-tar ku]-iš-ki`
-> [תראה], או לפני אֵל מישהו חוטא, או דבר מישהו
-- **פירוק:** `[a-ut]-ti` – au(š)- "see", pres. 2sg (mostly restored) ("תראה"); `na-aš-šu` – naššu "either" ("או"); `DINGIR-LIM-ni` – DINGIR "god", d.-l. ("אל"); `ku-iš-ki` – kuiški "anyone", nom. ("מישהו"); `pé-ra-an` – peran "before" ("לפני"); `wa-aš-ti` – wašta- "sin", pres. 3sg ("חוטא"); `na-aš-ma` – našma "or" ("או"); `u[t-tar` – uttar "word, matter" (partly restored) ("דבר"); `ku]-iš-ki` – kuiški "anyone", nom. (partly restored) ("מישהו").
+> [תראה], או מישהו חוטא לפני אֵל, או מישהו
+- **פירוק:** `[a-ut]-ti` – au(š)- "see", pres. 2sg (mostly restored) ("תראה"); `na-aš-šu` – naššu "either" ("או"); `DINGIR-LIM-ni` – DINGIR "god", d.-l. ("אל"); `ku-iš-ki` – kuiški "anyone", nom. ("מישהו"); `pé-ra-an` – peran "before" ("לפני"); `wa-aš-ti` – wašta- "sin", pres. 3sg ("חוטא"); `na-aš-ma` – našma "or" ("או"); `u[t-tar` – uttar "word, matter" (partly restored; in the Hebrew it stands in 21.7) ("דבר"); `ku]-iš-ki` – kuiški "anyone", nom. (partly restored) ("מישהו").
 
 ### 21.7
 `[ku]-⸢it-ki⸣ te-ez-zi nu-⸢za⸣ pa-an-ku-un EGIR-pa pu-nu-uš-ke nu E[ME-aš-ša]`
-> כלשהו אומר – את הקהל שאל תמיד! וגם [הלשון]
+> אומר דבר כלשהו – את הקהל שאל תמיד! וגם [הלשון]
 - **פירוק:** `[ku]-⸢it-ki⸣` – kuiški "any", acc. n. (partly restored) ("כלשהו"); `te-ez-zi` – te- "say", pres. 3sg ("אומר"); `pa-an-ku-un` – panku- "all, assembly", acc. ("את הקהל"); `EGIR-pa` – āppa "back, again" ("שאל"); `pu-nu-uš-ke` – punušš- "ask", iter. imp. 2sg ("שאל"); `E[ME-aš-ša]` – EME "tongue" + -a "also" (partly restored) ("וגם הלשון").
 - **נוסחים:** באכדי נשאר "אל הכלל" (*nagbātam*, *ana nagbāti*).
 
 ### 21.8
 `⸢EGIR⸣-pa ⸢pa⸣-an-ga-u-i-pát ⸢wa⸣-ḫa-an-za e-eš-du DUMU-la-ma-aš-ša-⸢an⸣ [tu-el]`
-> בחזרה אל הקהל ממש מוסבת תהיה! בני, מה ש[בלבך],
-- **פירוק:** `⸢EGIR⸣-pa` – āppa "back, again" ("בחזרה"); `⸢pa⸣-an-ga-u-i-pát` – panku- "all, assembly", d.-l. + -pat "just" ("אל הקהל ממש"); `⸢wa⸣-ḫa-an-za` – weḫ- / waḫ- "turn", part. nom. ("מוסבת"); `e-eš-du` – eš- "be", imp. 3sg ("תהיה"); `DUMU-la-ma-aš-ša-⸢an⸣` – DUMU-la- "son" + -ma + -šan ("בני"); `[tu-el]` – tuel "your" (restored) ("בלבך").
-- **הערות:** המלך לא ישפוט לבד: כל חטא וכל לשון רעה חוזרים אל הקהל, אותו הקהל שלפניו נאמרת הצוואה (1.1).
+> בחזרה אל הקהל ממש תהיה מוסבת! בני,
+- **פירוק:** `⸢EGIR⸣-pa` – āppa "back, again" ("בחזרה"); `⸢pa⸣-an-ga-u-i-pát` – panku- "all, assembly", d.-l. + -pat "just" ("אל הקהל ממש"); `⸢wa⸣-ḫa-an-za` – weḫ- / waḫ- "turn", part. nom. ("מוסבת"); `e-eš-du` – eš- "be", imp. 3sg ("תהיה"); `DUMU-la-ma-aš-ša-⸢an⸣` – DUMU-la- "son" + -ma + -šan ("בני"); `[tu-el]` – tuel "your" (restored; with kardi of 21.9) ("בלבך").
+- **הערות:** המלך לא ידון לבד: כל חטא וכל לשון רעה חוזרים אל הקהל, אותו הקהל שלפניו נאמרת הצוואה (1.1).
 
 ### 21.9
 `ku-it kar-di nu-za a-pa-a-at e-eš-ši`
-> – את זה עשה!
+> מה שבלבך – את זה עשה!
 - **פירוק:** `ku-it` – kuit "what", nom.-acc. n. ("מה ש־"); `kar-di` – ker "heart", d.-l. ("בלבך"); `a-pa-a-at` – apā- "that", acc. n. ("את זה"); `e-eš-ši` – ešša- "do, make", imp. 2sg ("עשה").
 - **נוסחים:** באכדי נשאר "לבך, בני, אותו" (*libbaka mārī šuāti*).
 - **הקבלה:** [equivalent] ↔ `כֹּל אֲשֶׁר בִּלְבָבְךָ לֵךְ עֲשֵׂה` (שמואל ב ז:ג) – אותו משפט, כמעט מלה במלה. שם נביא אומר אותו למלך, וכאן אב לבנו, אחרי שהטביע את דבריו שלו באותו לב.
@@ -961,13 +961,13 @@
 
 ### 22.6
 `[pu-nu-uš-ke-ez-z]i Ú-UL ša-ag-ga-aḫ-ḫi nam-ma-mu-uš-ša-a[n]`
-> היא [שואלת]? לא ידעתי!" ועוד, אותי
-- **פירוק:** `[pu-nu-uš-ke-ez-z]i` – punušš- "ask", iter. pres. 3sg (mostly restored) ("היא שואלת"); `Ú-UL` – UL "not" (Akkadogram) ("לא"); `ša-ag-ga-aḫ-ḫi` – šakk- "know", pres. 1sg ("ידעתי"); `nam-ma-mu-uš-ša-a[n]` – namma "again, further" + -mu "me" ("ועוד אותי").
+> היא [שואלת]? איני יודע!" ועוד, אותי
+- **פירוק:** `[pu-nu-uš-ke-ez-z]i` – punušš- "ask", iter. pres. 3sg (mostly restored) ("היא שואלת"); `Ú-UL` – UL "not" (Akkadogram) ("איני"); `ša-ag-ga-aḫ-ḫi` – šakk- "know", pres. 1sg ("יודע"); `nam-ma-mu-uš-ša-a[n]` – namma "again, further" + -mu "me" ("ועוד אותי").
 - **נוסחים:** האכדי: "לא ידע(תי)" (*ul īde*).
 
 ### 22.7
 `[le-e] pa-aš-ku-i-it-t[a le]-⸢e⸣ EGIR-pa-mu-za pu-nu-nu-uš-ke-[pát]`
-> [אַל] תזניחי! [אַל]! אותי ממש תמיד שאלי! {אכדית: שאלי אותי, שאלי אותי!}
+> [אַל] תזניחי! אַל! אותי ממש תמיד שאלי!
 - **פירוק:** `[le-e]` – lē "not" (prohibitive, restored) ("אל"); `pa-aš-ku-i-it-t[a` – pašku(wai)- "neglect, reject", pres. 2sg ("תזניחי"); `le]-⸢e⸣` – lē "not" (prohibitive, partly restored) ("אל"); `EGIR-pa-mu-za` – āppa "back, again" + -mu "me" + -z(a) ("אותי"); `pu-nu-nu-uš-ke-[pát]` – punušš- "ask", iter. imp. 2sg + -pat "just" ("שאלי ממש").
 - **נוסחים:** האכדי מכפיל הכול: "אל … אותי, אל … אותי! שאלי אותי, שאלי אותי!" (*šitaʾʾilinni šitaʾʾilinni*).
 - **הערות:** אותי, לא את הזקנות. ההכפלה באכדי היא קולו של אדם חולה שמבקש שלא יעזבו אותו.
@@ -981,7 +981,7 @@
 
 ### 22.9
 `[tág-ga-n]i-ia-ta-mu-za-pa an-d[a ḫar-ak] nu-mu tág-ga-[ni-ia-ta]`
-> ו{אכדית: אל חזך} החזיקי אותי, ואותי {אכדית: בחזך}
+> ואל חזך {אכדית: החזיקי} אותי, ואותי בחזך
 - **פירוק:** `[tág-ga-n]i-ia-ta-mu-za-pa` – taggani- "breast" + -mu "me" + -apa (partly restored) ("חזך אותי"); `an-d[a` – anda "in, into" ("אל"); `ḫar-ak]` – ḫar(k)- "hold", imp. 2sg (restored) ("החזיקי"); `nu-mu` – -mu "me" ("ואותי"); `tág-ga-[ni-ia-ta]` – taggani- "breast" (partly restored) ("חזך").
 - **נוסחים:** האכדי: *ina irtīki kullānni ina irtīki*, "בחזך החזיקי אותי, בחזך".
 - **הקבלה:** [divergence] ↔ `וְשָׁכְבָה בְחֵיקֶךָ וְחַם לַאדֹנִי הַמֶּלֶךְ` (מלכים א א:ב) – גם שם גופה של אשה מחמם מלך זקן; אבל שם עבדיו מוצאים לו נערה, וכאן הוא עצמו מבקש ממישהי ששמה ידוע לו.

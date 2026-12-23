@@ -97,3 +97,9 @@ files.**
 **The first translators' own list of slips:** glosses beside the wrong word in broken lines; glosses that rest only on the data's German; notes that interpret; brackets of half-preserved words; reserved words in notes; verb-final Hebrew; `ואילו` for every -*ma*; `הָאֵלָה` "the goddess" beside `האלה` "these".
 Apply your corrections yourself (exact edits; keep the פירוק in step with the line), never rewrite what is only a matter of taste, and leave a crux open that the source leaves open. Then `verify KEY --strict`, `check_bible_quotes.py`. Report per pass: the count and the list of changed lines (label: old → new, reason in a few words), the
 commonest slips (for the next reviewer), and what you doubted but left. Append the same, short, to `project.md` as `### Reviewer <n>, <KEYS>` under `## Proposals`.
+
+**Reviewer 1's list of commonest slips (AT, HA; 2026-12-23):** notes that draw a moral or explain the king's motive; a sequence claimed in a note but contradicted a section later; `( )` around a word that is in fact written; a fully restored number without a bracket; a gap placed in the wrong line; an uncertain Akkadian
+verb glossed with one meaning only; `האלה` for "the goddess" in notes and headings; verb-final lines that are not formulas; a heading left empty.
+
+**Reviewer 2's list (HT, PC; 2026-12-23; 95 of 279 lines changed):** `( )` around words that are in the text, and `[ ]` around fills the composite does not have; `{אכדית}` on words the Hittite preserves; unbracketed words of which only a sign or two are left; present forms read as past (*šaggaḫḫi*, *arta*), and *nāwi* + present "had not yet";
+possessive clitics (-*šmit* against -*mit*: "their" / "my"); subject and speaker wrongly carried on; an iterative or a participle read as a plain past; verb-final `X Y היה`; plene words that read as another word (`ליבו` "his heart" / `לִיבּוּ`).

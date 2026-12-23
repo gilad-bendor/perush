@@ -150,6 +150,8 @@ IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Ak
 *appezziyan* `לאחר מכן` / `ולבסוף`; *maniyaḫḫ-* `הפקיד`, iterative `ניהל`.
 **Trap:** `עירום` "naked", never `ערום` ("cunning").
 
+**Superseded by reviewer 2 (2026-12-23):** *duddu-* `*חומל*` (not `רחמן`: `רחם` is *genzu-*'s); *šart-* `*מרח*`; *iškunaḫḫ-* `*סימן*` (`ייעד` is *lamniya-*'s, AH); *nāwi* + present `טרם` + past ("had not yet"); *šaggaḫḫi* `איני יודע`; *uppa-* `שיגר`; *artari* / *arta* `עומד`.
+
 ## G4. Merged from translator 1 (TP; 2026-12-23; accepted by the coordinator; the refrain's and the other tables: `3-…/project.md`, Proposals)
 **Words for AH and part II:** *waggariya-* `מרד`, act. `המריד`; *išduwa-* `נודע`; *munnai-* `הסתיר`; *weḫ-* `הסתובב`; *mārša-* / *maršatar* `רמאי` / `מרמה`; *pangariya-* `התפשט`; *makkešš-* `רב`, *maknu-* `הרבה`; *ḫantezzi-* `ראשון`, EGIR-*izzi-* `אחרון`; *ḫatkišnu-* `לחץ`; *karši* `בגלוי`;
 *ilaliya-* `חמד`; *ezzan* GIŠ-*ru* `מוץ (או) עץ`; *āra* `מותר`; GISKIM `אות`; *šarra-* `חילק`, *šarran* `חלק`; É {NA₄}KIŠIB `בית החותם`; EGIR-*anda šanḫ-* `דרש אחר`; *arḫa* + verb of ending `עד תום`; *kitpantalaz* `מן הרגע הזה`; *duddumili* `בשקט`; {LÚ}ŠÀ.TAM `גזבר`; the ordered `ראש שומרי־המלך`, `ראש היין`, `ממונה האלף`, `איש השרביט`.
