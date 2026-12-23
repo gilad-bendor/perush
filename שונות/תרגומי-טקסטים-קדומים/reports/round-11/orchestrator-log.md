@@ -8,7 +8,7 @@ Started by the Round 10 session. Plan: `translation-program.md`, "Round 11".
 | 1 (RV5) | the Rigveda, Book 5 whole | `session_01UnH1L238WrPoHqXTwaBZYB` | `translation-round-11-run-1` | 2026-12-22 22:51 UTC | running, 1 agent |
 | 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | `session_01UnH1L3ZMDmJt8MwAvQHpto` | `translation-round-11-run-2` | 2026-12-22 22:51 UTC | **done** 2026-12-23 03:29 UTC (25 texts, 2,134 lines, every text independently reviewed – 198 lines changed; the new corpus `הימנוני-אינאנה-ושיריה/`; report `run-2.md`, commit 88e9a3d1); archived |
 | 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | `session_01UnH1L4UTpSSJKNnrcXmjCa` | `translation-round-11-run-3` | 2026-12-22 22:51 UTC | running, 1 agent |
-| 4 (HI3) | the Hittite rites of kingship and the dead | – | – | – | next free slot |
+| 4 (HI3) | the Hittite rites of kingship and the dead | `session_01UnH1L5NJFuygMJGsWVFWaT` | `translation-round-11-run-4` | 2026-12-23 03:30 UTC | running, 1 agent |
 | 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | – | – | – | after run 1 (same corpus and tool) |
 | 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | – | – | – | after run 4 |
 
