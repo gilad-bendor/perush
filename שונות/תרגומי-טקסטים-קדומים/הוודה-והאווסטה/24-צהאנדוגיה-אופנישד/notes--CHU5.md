@@ -90,7 +90,7 @@ Drafted after reading BAU 6.1–6.3 (annotated, notes) whole; then compared with
 Ezek 17:24 (5.2.3b: the dry tree made to flourish); Eccl 12:7 (5.9.2b: back to where he came from); Ps 101:8 (5.11.5c: the king, the morning and the land without evildoers); Isa 66:1 (5.18.2a: heaven above, the earth for the feet); Ps 104:27 (5.24.5a: all creatures wait for food).
 
 ## For the consistency pass
-- **CHU4 (committed), glosses only:** `pāpīyāḥ` (4.16.3e) and `śreyāḥ` (4.16.5b) in the פירוק are DCS's normal forms; the text has *pāpīyān*, *śreyān*. The translation is not touched.
+- **CHU4 (committed), glosses only:** `pāpīyāḥ` (4.16.3e) and `śreyāḥ` (4.16.5b) in the פירוק were DCS's normal forms; done: they are now the text's *pāpīyān*, *śreyān*.
 - Splits: *cakṣus* `הראייה` / `העין` (5.13, 5.18); *bāla* `ילד` / KSU 3.3.8 `פתאים`; *saṃpāta* `הנותר` / *saṃsrava* `השארית`; *samiti*, *pariṣad* both `אסיפה`; *prāpta-* `כשהגיע`; *tvam … bhagavaḥ* to the breath `נכבדה`.
 - Collisions: `כבוד` *arhā* + *yaśas*; `נרתע`; `שוב` *punar* + *bhūyas*; `נפש` in `בכל הנפשות` (5.18.1d, 5.24.2a).
 - To copy later: 5.1.15c = 7.15.4a `כי הנשימה לבדה נעשית כל אֵלֶּה.`; 5.3.5d ~ 6.1.7; 5.11.7c → 8.7.2 `זרדים בידיהם`; 5.2.6f ~ 7.25.1; 5.24.4b ~ 6.8.

@@ -85,5 +85,5 @@ Qoh 9:12 (1.4.3a: the fish and death); Ezek 1:26 and the Egyptian Re with golden
 ## For the consistency pass
 - Splits: *gati* `יעד` / BAU 4.3.32 `מטרה`; *sam-√sṛj* `התחבר` / `התערב`; *anu-√jñā* `הסכים` / TU `מתיר`; *vi-√jñā* `הבין`, of smells `הבחין`; *puṇḍarīka* `לוטוס` / `לוטוס לבן`; *saṃstāva* `משובח כ־` (review R1; before: `שבח משותף`) / BAU `מקום־השבח המשותף`; *hiṅkāra* in 1.13.2d `ההברה "הִים"`, in ch. 2 the chant's part `ה"הִים"`.
 - Collisions: `יעד` *gati* + *artha* (RV, KU); `זהב` *hiraṇya* + *suvarṇa*; `הסכמה` *anujñā* + *anukṛti* (TU); `הציב` / `הקשור` are free words.
-- *Caikitāyana* `צַ'יְקִיטָאיַנָה` here (as Jaivali `גַ'יְוַלִי`); BAU 1.3.24 has Caikitāneya `צֶ'קִיטָאנָה`: one of the two vowels should win. *Uṣasti* (here) and *Uṣasta* `אוּשַׁסְטָה` (BAU 3.4) Cākrāyaṇa are probably one man.
+- *Caikitāyana* `צַ'יְקִיטָאיַנָה` here (as Jaivali `גַ'יְוַלִי`); BAU 1.3.24 Caikitāneya is now `צַ'יְקִיטָאנָה` (C1). *Uṣasti* (here) and *Uṣasta* `אוּשַׁסְטָה` (BAU 3.4) Cākrāyaṇa are probably one man.
 - 2.7 (*parovarīyas*), 2.8.3 (= 1.3.7j–k), 5.11.5b (= 1.10.6a), 5.3.1b (= 1.8.8a) copy from here.

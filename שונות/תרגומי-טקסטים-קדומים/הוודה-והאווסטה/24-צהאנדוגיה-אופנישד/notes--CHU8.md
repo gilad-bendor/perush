@@ -9,7 +9,7 @@ Drafted from the Sanskrit with DCS, Monier-Williams and the commentary ascribed 
 - ***The eight epithets*** (8.1.5d, 8.7.1a, 8.7.3d) as §5.12.1. 8.4.1 repeats only two of them as things that do not cross the dam (*jarā, mṛtyu, śoka* `זקנה, מָוֶת, צער`), and *apahatapāpman* of the world of *brahman*, m.
 - ***satya kāma*** `החשקים האמיתיים`, ***anṛta*** `אי־הסדר` (BAU 5.5.1), *apidhāna* `מכסה`; the note says "what is not true".
 - ***anta*** `תחום` (8.1.5f, 8.2.10a), *abhikāma* `חושק ב־`. `מחוז חפץ` avoided (Ps 107:30).
-- ***8.2*** *saṃkalpād eva* `בכוונתו לבדה`, *sam-ud-√sthā* `קם`, *saṃpanna* `משופע ב־` (PRU 5.3), *mahīyate* `מתפאר` (TU 1.5); so *mahay-* 8.8.4 `פיאר`: Virocana's gospel uses the word of 8.2 and 8.10.
+- ***8.2*** *saṃkalpād eva* `בכוונתו לבדה`, *sam-ud-√sthā* `קם`, *saṃpanna* `משופע ב־` (PRU 5.3), *mahīyate* `זוכה לגדולה` (KU 2.17, 3.16; TU 1.5; the coordinator's decision, C1; before: `מתפאר`); *mahay-* 8.8.4 `פיאר`: one Sanskrit root, two Hebrew ones.
 - ***saṃprasāda*** `השלווה` (BAU 4.3.15); 8.3.4a and 8.12.3a share `הקמה מן הגוויה הזאת, מגיעה אֶל האור העליון, ויוצאת בצורתה שלה`. *upa-sam-√pad* `הגיע`, *abhi-nis-√pad* `יצא ב־`, of the night turning to day (8.4.2d) `נעשה`.
 - ***setu*** `הסכר`; *dhṛti* `המחזיק` (BAU *vidharaṇa* `המחזיק לחוד`); a footnote: a bank that parts the waters and is walked on.
 - ***ātman*** in 8.7–8.8: `הנפש`, and `עצמו / עצמכם` where the speaker looks at or serves himself (8.8.1a, d; 8.8.4d–e). The note says that it is one word: the story turns on it.
@@ -28,7 +28,7 @@ Drafted from the Sanskrit with DCS, Monier-Williams and the commentary ascribed 
 |---|---|---|
 | *apahatapāpmā … satyasaṃkalpaḥ* | `שהחטא הדוף ממנה, בלי זקנה, בלי מָוֶת, בלי צער, בלי רעב, בלי צמא, שחשקיה אמת, שכוונותיה אמת` | 8.1.5d, 7.1a, 7.3d |
 | *teṣāṃ sarveṣu lokeṣu kāmacāro bhavati* | `בכל העולמות הם הולכים כחשקם.` | 8.1.6c, 4.3b, 5.4b (*akāma-* 8.1.6b `אינם`) |
-| *yadi X-lokakāmo bhavati / saṃkalpād evāsya X samuttiṣṭhanti / tena X-lokena saṃpanno mahīyate* | `אם הוא חושק בעולם X –` / `בכוונתו לבדה קמים X;` / `משופע בעולם X הזה, הוא מתפאר.` | 8.2.1–9 (nine; 8.2.10 sums up) |
+| *yadi X-lokakāmo bhavati / saṃkalpād evāsya X samuttiṣṭhanti / tena X-lokena saṃpanno mahīyate* | `אם הוא חושק בעולם X –` / `בכוונתו לבדה קמים X;` / `משופע בעולם X הזה, הוא זוכה לגדולה.` | 8.2.1–9 (nine; 8.2.10 sums up) |
 | *atha yad X ity ācakṣate brahmacaryam eva tat* | `ומה שקוראים לו "X" – הוא הוא הליכה־בִּבְרַהְמַן;` | 8.5.1–3 (six) |
 | *etad amṛtam abhayam etad brahma* | `"זה האלמוות, אין־הפחד; זה בְּרַהְמַן."` | 8.3.4b, 7.4b, 8.3c, 10.1b, 11.1b (4.15.1b) |
 | *sa sarvāṃś ca lokān āpnoti … vijānāti* | `את כל העולמות הוא משיג ואת כל החשקים – מי שמצא את הנפש הזאת ומבין אותה` | 8.7.1b, 7.3e, 12.6c |
@@ -56,7 +56,7 @@ Drafted from the Sanskrit with DCS, Monier-Williams and the commentary ascribed 
 
 ## New words and names
 *veśman* `בית`, *pra-√dhvaṃs* `נחרב`, *anv-ā-√viś* `הלך אחרי`, *kṣetrabhāga* `חלקת שדה` 8.1 | *mālya* `זר`, *vādita* `נגינה` 8.2 | *akṣetrajña* `שאינו מכיר את השדה`, *pratyūḍha* `מורחק`, *nirukta* `פירוש שם`, √*yam* `ריסן` 8.3 | *viddha* `פצוע`, *vibhāta* `מואר` 8.4 | *sattrāyaṇa* `הזבח הארוך`, *mauna* `התבודדות`, *anāśakāyana* `דרך־הצום`, *araṇyāyana* `ההליכה אֶל היער`, *arṇava* `הגועש`, *vimita* `אולם` 8.5 |
-*pīta* `צהוב`, *mahāpatha* `דרך גדולה`, *ākram* `פסע`, *lokadvāra* `שער העולם`, *nirodha* `מחסום` 8.6 | *pari-√khyā* `ניבט`, *asaṃvidāna* `בלי להסכים` 8.7 | *udaśarāva* `קערת מים`, *sādhvalaṃkṛta, suvasana, pariṣkṛta* `מקושט היטב, לבוש היטב, מהודר`, *parā-√bhū* `הובס`, *bata* `אהה` 8.8 | *parivṛkṇa* `קטוע`, *bhogya* `דבר ליהנות ממנו`, *anu-vy-ā-√khyā* `ביאר` 8.9 | *doṣa* `פגם`, *apriya* `לא־אהוב` 8.10 | *vināśa* `כיליון` 8.11 |
+*pīta* `צהוב`, *mahāpatha* `דרך גדולה`, *ākram* `פסע`, *lokadvāra* `דלת העולם` (as 2.24), *nirodha* `מחסום` 8.6 | *pari-√khyā* `ניבט`, *asaṃvidāna* `בלי להסכים` 8.7 | *udaśarāva* `קערת מים`, *sādhvalaṃkṛta, suvasana, pariṣkṛta* `מקושט היטב, לבוש היטב, מהודר`, *parā-√bhū* `הובס`, *bata* `אהה` 8.8 | *parivṛkṇa* `קטוע`, *bhogya* `דבר ליהנות ממנו`, *anu-vy-ā-√khyā* `ביאר` 8.9 | *doṣa* `פגם`, *apriya* `לא־אהוב` 8.10 | *vināśa* `כיליון` 8.11 |
 *adhiṣṭhāna* `מושב`, *ātta* `אחוז`, *uttamapuruṣa* `האָדָם העליון`, *upajana* `תוספת`, *prayogya* `בהמה (רתומה)`, *ācaraṇa* `עגלה` 8.12 | *nirvahitṛ* `המוציא`, *sabhā* `מועצה`, *adatka* `חסר־שיניים`, *lindu* `חלקלק` 8.14 | *kuṭumba* `בית`, *dhārmika* `איש משפט` 8.15.
 **Names for the table:** Virocana `וִירוֹצַ'נָה` 8.7.2; Rāhu `רָאהוּ` 8.13.1; the seas Ara `אַרָה` (KSU's lake Āra `אָרָה`) and Ṇya `נְיָה`, the lake Airaṃmadīya `אַיְרַמַּדִייָה`, the fig-tree Somasavana `סוֹמָה־סַוַנָה`, the city Aparājitā `אַפַּרָאגִ'יטָה` (KSU 1.3) 8.5.3.
 
@@ -83,11 +83,11 @@ Drafted from the Sanskrit with DCS, Monier-Williams and the commentary ascribed 
 ## Key parallels
 - 8.3.2c / Prov 2:4 (wisdom and hidden treasure: there one digs, here one walks over it); 8.4.2a / Isa 35:5 (the blind see); 8.15.1b / Ps 106:3. In the apparatus only.
 
-## For the consistency pass (all eight parts)
+## For the consistency pass (all eight parts; settled in `review--consistency.md`)
 **Splits to settle or record**
 - *gati* `יעד` 1.8–1.9, 4.x / BAU 4.3.32 `מטרה`. *puṇḍarīka* `לוטוס` 1.6.7, 8.1.1 / BAU `לוטוס לבן`. *pāda* `רבע` 3.18, 4.5–4.8 / BAU 4.1 `רגל`. *saṃstāva* 1.8.5–7 `משובח כ־` / BAU 4.2.3 `מקום־השבח המשותף`.
 - *sam-√pad* `התאחד עם` 6.8, 8.6.3d / `משופע ב־` 8.2 / `נשלם` 5.1, 8.11.3f. *sattva* `המהות` 7.26.2 / MUU `הבהירות`. *citta* `תשומת־לב` 7.5 / PRU, SVU `תודעה`. *smara* 7.13 / KSU 2.4. *cakṣus, śrotra* power / organ 5.13, 8.12.4.
 - *vi-√jñā* `הבין` / `הכיר` 7.13.1d, 8.6.3a, 8.11.1a / `הבחין` 1.2. *śuddha* `נקי` ch. 5, 7.26 / ISA, SVU `טהור`. *vadha*. *tīrtha* 8.15.1 / BAU 6.2.7. *nis-√sthā* 6.9.1 / 7.20. *upa-√tap* `הציק` 3.16 / *upatāpin* `חולה` 6.15, 8.4. *śrī* `תפארת` ch. 2–3 / AB `הצלחה`.
-- *dvāra* `שער` 8.6.5 / *dvārapa* `שומר־הדלת` 3.13. *āvartate* `שב` 4.15, 8.15 / BAU 6.2.15 `שיבה`.
-**Hebrew words that carry two lemmas:** `השפע` *bhūman* / *maghavan* (7.23, 8.9); `זכה ב־` √*ji* / *abhi-√sidh* (7.4.3) / *samaśnute*; `מתפאר` *mahīyate* only; `פתח` *kha*, *suṣi*, *bila*; `כבוד` *yaśas* / *arhā*; `הזיכרון` *smara* / *smṛti*; `אחוז` *ātta* 8.12 / `אוחז` *abhyātta* 3.14.
-**Names:** Caikitāyana `צַ'יְקִיטָאיַנָה` 1.8 / BAU Caikitāneya `צֶ'קִיטָאנָה`; Uṣasti 1.10 / Uṣasta BAU 3.4; Ara 8.5 / Āra KSU 1.3; the melody Gāyatra 2.11 / AB; *brahman* / Brahmā in 8.5.3g.
+- *lokadvāra* `דלת העולם` 2.24, 8.6.5 (C1), with *dvārapa* `שומר־הדלת` 3.13. *āvartate* `שב` 4.15, 8.15 / BAU 6.2.15 `שיבה`.
+**Hebrew words that carry two lemmas:** `השפע` *bhūman* / *maghavan* (7.23, 8.9); `זכה ב־` √*ji* / *abhi-√sidh* (7.4.3) / *samaśnute*; `פתח` *kha*, *suṣi*, *bila*; `כבוד` *yaśas* / *arhā*; `הזיכרון` *smara* / *smṛti*; `אחוז` *ātta* 8.12 / `אוחז` *abhyātta* 3.14.
+**Names:** Caikitāyana `צַ'יְקִיטָאיַנָה` 1.8 / BAU Caikitāneya `צַ'יְקִיטָאנָה` (C1); Uṣasti 1.10 / Uṣasta BAU 3.4; Ara 8.5 / Āra KSU 1.3; the melody Gāyatra 2.11 / AB; *brahman* / Brahmā in 8.5.3g.

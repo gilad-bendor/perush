@@ -75,6 +75,6 @@ Drafted khaṇḍa by khaṇḍa, then compared with Hume 1921 (one sentence of 
 Gen 8:22 (2.5.2a: the reliable seasons); Ps 104:22 (2.9.7c: wild beasts, man and the sun's hour); Job 10:11 (2.19.1a: the body in layers); Ps 72:10 (2.21.4b: tribute from all sides); Ps 11:1 (2.22.3e: "I have taken refuge in"); Ps 118:19 (2.24.4a: "open to me").
 
 ## For the consistency pass
-- Splits: *svara* `קול` (1.3–1.4) = 2.22 `קולות (התנועות)`; *pari-√hṛ* `נמנע` / `הרחיק`; *vāyu* `הרוח` / the god `וָאיוּ` (2.22.1, 2.24.9); *ātman* `נפש` / `עצמו` (2.9.4, 2.23.1d); *pra-√jan* `התרבה`, √*jan* `נולד`; *majjan* `מוח־העצם` / BAU 3.9.28 `המוח`; *gāyatra* above.
+- Splits: *svara* `קול` (1.3–1.4) = 2.22 `קולות (התנועות)`; *pari-√hṛ* `נמנע` / `הרחיק`; *vāyu* `הרוח` / the god `וָאיוּ` (2.22.1, 2.24.9); *ātman* `נפש` / `עצמו` (2.9.4, 2.23.1d); *pra-√jan* `התרבה`, √*jan* `נולד`; *majjan* `מוח־העצם` (BAU 3.9.28 and TU 1.7.3 too, C1); *gāyatra* above.
 - Collisions: `שבח` *prastuti* + √*stu*, *stoma*; `כוח` *bala* + *sārṣṭitā*; `קול` *svara* + (in notes) *ghoṣa*; `סיום` *nidhana* only.
 - 2.24.7a `אש־מצית־האש` should be used if *āgnīdhrīya* comes back.

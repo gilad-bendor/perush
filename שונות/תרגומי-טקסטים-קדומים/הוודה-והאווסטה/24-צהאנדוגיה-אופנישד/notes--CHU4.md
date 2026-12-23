@@ -11,7 +11,7 @@ Drafted khaṇḍa by khaṇḍa, then compared with Hume 1921 (no sentence of H
 - ***saṃvarga*** `החוטף־כליל`, *saṃ-√vṛj* `חטף כליל`; *api-√i* `נכנס אֶל`.
 - **4.3.6b *kaḥ sa jagāra*** `מי הוא?`; the other sense, *Ka* = Prajāpati, in the note. **4.3.7d** *brahmacārin nedam* divided *brahmacārinn ā-idam* "this we worship" (so Hume); "not this" (the commentary's other choice) in the note.
 - ***gotra*** `בית־אב`. **4.4.2c** *bahv ahaṃ carantī paricāriṇī yauvane* `כשהתהלכתי הרבה, משרתת, בנעוריי`: word for word. The note and a footnote say that readers dispute it (many men / busy with her service, so the commentary) and that the words say no more.
-- **4.5–4.8:** *pāda* `רבע`, *kalā* `חלק`; the names of the quarters `בעל־בהירות`, `אין־סופי`, `בעל־אור`, `בעל־מעון`. *madgu* `השלך` (a diving bird), *haṃsa* `האווז` as in 4.1 (Hume "swan" in 4.7).
+- **4.5–4.8:** *pāda* `רבע`, *kalā* `חלק`; the names of the quarters `בעל־בהירות`, `אין־סופי`, `בעל־אור`, `בעל־מעון`. *madgu* `הַשָּׁלָךְ` (a diving bird; always vocalized), *haṃsa* `האווז` as in 4.1 (Hume "swan" in 4.7).
 - **4.10.4–5 *kam / kham*** `הנחת / הפתח` (§5.12); a footnote. ***tapta*** `להט` (√*tap*, also "was heated", beside fires).
 - ***anvāhāryapacana*** `אש־בישול־התוספת`, but ***dakṣiṇāgni*** (4.17.5a) `האש הדרומית`: one fire, two names in the text.
 - **4.14.1c *gati*** `יעד` (1.8); Hume "the way".
@@ -68,7 +68,7 @@ Drafted khaṇḍa by khaṇḍa, then compared with Hume 1921 (no sentence of H
 Eccl 10:20 (4.1.5a: birds carry the word to the great man); 2 Kgs 5:16 (4.2.3a: the holy man refuses the gifts); Num 22:28 (4.5.1a: the beast speaks); Exod 34:30 (4.9.2a: the face that shines after the teaching); 1 Sam 1:8 (4.10.3c: "why do you not eat?").
 
 ## For the consistency pass
-- **CHU3 3.17.2 *upasad* `ימי־האוּפַּסַד` against BAU 6.3.1a `ימי־ההתקרבות`**: one word, two renderings. CHU3 is committed, so I report it; BAU's word should win (3.17.2 line, gloss and note; `notes--CHU3.md`).
+- **CHU3 3.17.2 *upasad* `ימי־האוּפַּסַד` against BAU 6.3.1a `ימי־ההתקרבות`**: one word, two renderings. Done: 3.17.2 has BAU's word.
 - Splits: *pāda* `רבע` / BAU 4.1 `רגל`; *gati* `יעד` / BAU 4.3.32 `מטרה`; *tapta* `להט` / *tapyamāna* `מתלהט` / *abhitapta* `מלוהט`; *anvāhāryapacana* / *dakṣiṇāgni* above; *grāma* `כפר`.
 - Collisions: `פתח` *kha* + *suṣi*, *bila* (3.13, 3.15); `טוב` *sādhu* + *vāma* + *śreyas*; `נכנס אֶל` *api-√i* + *abhi-sam-√viś* (3.6); `רבע` *pāda* only.
 

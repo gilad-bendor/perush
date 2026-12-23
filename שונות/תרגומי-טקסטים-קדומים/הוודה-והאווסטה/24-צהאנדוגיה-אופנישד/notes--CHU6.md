@@ -30,7 +30,7 @@ The whole prapāṭhaka was read in Sanskrit, with the commentary ascribed to Ś
 | *yad X-sya rohitaṃ rūpaṃ tejasas tad rūpam … apāgād X-ād X-tvam* | `הצורה האדומה של X – צורתו של הזוהר;` / `הלבנה – של המים;` / `השחורה – של המזון.` / `מן X סר היותו X;` | 6.4.1a–d |
 | *evam eva khalu somya* | `כך ממש, יקירי,` | 6.6.2a |
 | *tan me vijānīhi* | `את זה הָבֵן ממני.` | 6.3.4b |
-| *sanmūlāḥ somyemāḥ sarvāḥ prajāḥ …* | `כל הצאצאים הָאֵלֶּה, יקירי – היֵשׁ שורשם, היֵשׁ מעונם, היֵשׁ בסיסם.` | 6.8.4e |
+| *sanmūlāḥ somyemāḥ sarvāḥ prajāḥ …* | `כל הצאצאים הָאֵלֶּה (כל מי שנולד), יקירי – היֵשׁ שורשם, היֵשׁ מעונם, היֵשׁ בסיסם.` | 6.8.4e |
 | *vāṅ manasi saṃpadyate manaḥ prāṇe …* | `הדיבור מתאחד עם המחשבה, המחשבה – עם הנשימה, הנשימה – עם הזוהר, הזוהר – עם האֵל העליון` | 6.8.6f |
 | *ta iha vyāghro vā … tad ābhavanti* | `כאן, נמר, או אריה, … – כל מה שהם, זה הם נעשים (שוב).` | 6.9.3a |
 

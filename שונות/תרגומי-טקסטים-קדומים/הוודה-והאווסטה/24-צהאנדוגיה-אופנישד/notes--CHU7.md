@@ -84,7 +84,7 @@ Beside BAU 2.4.10, 4.1.2 (4.5.11): common to both are the three Vedas and *itih�
 - Slighter: 7.2.1c / Prov 18:21; 7.10.1c / Joel 2:23; 7.14.1a / Prov 13:12; 7.23.1b / Prov 15:16; 7.24.2a / Eccl 2:7. All in the apparatus, none in a line.
 
 ## For the consistency pass
-- **To copy later:** 7.25.2d `בכל העולמות הוא הולך כחשקו.` ← 8.1.6, 8.4.3, 8.5.4 (*teṣāṃ sarveṣu lokeṣu kāmacāro bhavati*: plural `הם הולכים כחשקם`); *saṃkalpa* `כוונה` ← 8.2; *mahīyate*, *saṃpanna* open; *paśya* `הרואה`; `החוף שמעבר ל־` ← 8.4.
+- **To copy later:** 7.25.2d `בכל העולמות הוא הולך כחשקו.` ← 8.1.6, 8.4.3, 8.5.4 (*teṣāṃ sarveṣu lokeṣu kāmacāro bhavati*: plural `הם הולכים כחשקם`); *saṃkalpa* `כוונה` ← 8.2;  *paśya* `הרואה`; `החוף שמעבר ל־` ← 8.4.
 - Splits by sense: *vijñā* `הבין`, of sons and cattle `הכיר` (7.13.1d); *citta*; *sattva*; *smara*; *ekāyana* `מקום־הכינוס האחד` / a science; *prabhu*.
 - Hebrew collisions: `הזיכרון` for *smara* and *smṛti*; `זכה ב־` for *abhi-√sidh* and √*ji*; `מגיע` for *gata* and *pra-√āp* (7.6.1h).
 - One escape: 7.15.2b `[היתר שם: Tvaṣṭṛ …]` (*tvāstv* = *tvā astu*).

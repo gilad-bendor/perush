@@ -44,7 +44,7 @@ Drafted section by section, compared with Hume 1921 section by section (no sente
 √*sañj* `נצמד` 1.3.8a | *Dūr* `דּוּר` 1.3.9a | *apa-√han* `הדף` 1.3.10a | *annādya* `המזון הראוי לאכילה`, *annāda* `אוכל־מזון` 1.3.17–18 | *bhartṛ* / *bhārya* / √*bhṛ* `כלכל` 1.3.18h–j | *alam* `די` |
 *sāyujya* / *salokatā* `חיבור` / `עולם אחד` 1.3.22d (1.5.23, 5.13) | *vi-√pat* caus. `התיז (ראש)` 1.3.24b (so 3.6, 3.9 intr. `ניתז`) | *sva* `נכס`, *svara* `קול`, *suvarṇa* `זהב` 1.3.25–26 | *ārtvijya* `מלאכת הכוהן` 1.3.25c |
 *prastotṛ* `כוהן־הפתיחה`, *pra-√stu* `פתח בנעימה`, *stotra* `שיר־שבח`, *pavamāna* `הזורם־המיטהר` 1.3.28 | *lokajit* `זוכה בעולם`, *alokyatā* `אי־עולם` 1.3.28o–p.
-Names: Ayāsya Āṅgirasa `אַיָאסְיָה בן־אַנְגִּירַס` 1.3.8c; Brahmadatta Caikitāneya `בְּרַהְמַדַטָּה מבני צֶ'קִיטָאנָה` 1.3.24a.
+Names: Ayāsya Āṅgirasa `אַיָאסְיָה בן־אַנְגִּירַס` 1.3.8c; Brahmadatta Caikitāneya `בְּרַהְמַדַטָּה מבני צַ'יְקִיטָאנָה` 1.3.24a.
 
 ## Base slips
 - None that needs a corrected reading. DCS differs: *arkasya* for *arkyasya* (1.2.1h–i; Hume reads *arkya*), *aśanāyām* for *aśanāyā* (1.2.4b); it doubles *adhriyata* (1.2.5c, 1.2.6f) and *asyāḥ* (1.3.9b), and *saḥ* / *yaḥ* often stands under the clause before.
