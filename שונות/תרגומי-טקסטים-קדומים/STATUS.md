@@ -152,7 +152,7 @@ survey (`curated-translation-candidates--world.md`), ranked together. **One run 
 
 **Round 10 run 7 (AVS1, from Round 8) is done** (2026-12-22): the Young Avestan Yasna, `האווסטה/` projects 4–7 (3,054 lines), every line independently reviewed; report `reports/round-10/run-7.md`. Open: the Old Avestan lines (projects 1–3) wait for a check against CAB, which refuses connections; the readings at 9.26 and 10.12–14 rest on a poor OCR of Bartholomae. Its renderings (§13) bind any later Young Avestan text (the Yašts, the Vīdēvdād).
 
-**Round 10 run 6 (UP2) is done** (2026-12-22): the Bṛhadāraṇyaka Upaniṣad whole (`הוודה-והאווסטה/22-בריהדארניקה-אופנישד/`, 2,707 clauses; report `reports/round-10/run-6.md`). Its renderings (§5.10, §11.54) bind the other old Upaniṣads (the Chāndogya, UP3, approved by the user 2026-12-22, is in Round 11).
+**Round 10 run 6 (UP2) is done** (2026-12-22): the Bṛhadāraṇyaka Upaniṣad whole (`הוודה-והאווסטה/22-בריהדארניקה-אופנישד/`, 2,707 clauses; report `reports/round-10/run-6.md`). Its renderings (§5.10, §11.54) bind the other old Upaniṣads (the Chāndogya, UP3, approved by the user 2026-12-22, is in Round 11). *bráhman* is `בְּרַהְמַן` in all of them since 2026-12-23 (the user; renderings §11.56).
 
 **Round 10 run 3 (EG3) is done** (2026-12-20 / 22): the Eloquent Peasant whole (a composite R + B1 + B2, 428), the Dialogue of a Man and his Ba (164), the Admonitions of Ipuwer (225), the Late Ramesside Letters (61 letters, 1,037) – `חכמה-ובריאה-במצרים/` projects 16–19, renderings §15; independently reviewed (326 lines changed); report `reports/round-10/run-3.md`.
 
