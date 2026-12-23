@@ -23,7 +23,7 @@ ETCSL's segment letter + number (`A5`); the Urim version with the prefix `U.` (`
 | Sumerian | Lines | Hebrew |
 |---|---|---|
 | *tug₂-gin₇ ba-e-dul gada-gin₇ ba-e-bur₂* | A5, A6 | `כבגד כיסתה, כפשתן פרשה` (LU 203) |
-| *ud ḫuš-e šeg₁₁ mi-ni-ib-gi₄-gi₄* | A7, A8 | `הסערה הנוראה שואגת ושואגת` |
+| *ud ḫuš-e šeg₁₁ mi-ni-ib-gi₄-gi₄* | A7, A8 | `הסערה הנוראה שואגת` |
 | *niĝ₂-me-ĝar u₁₈-lu-gin₇ ba-e-dul* | A9, A10 | `דממה, כרוח הדרום, כיסתה` |
 | *iri-ni iri kur₂-gin₇ bar-ta ba-ra-gub / ba-da-gub* | A11, A12; B6 | `מחוץ לעירו, כעיר נכריה, עמד` |
 | *er₂ gig mu-un-še₈-še₈* | A11–A13 | `דמעות מרות הוא בוכה` |

@@ -32,8 +32,8 @@ ETCSL's composite numbers. One file, `annotated-MH.rtl.md`.
 | *ur₅ (mu-)uš₂*, *šag₄ (mu-un-)sag₃* | 33, 34, 71 | `הכָּבֵד מת`, `הלב נכה` |
 | *šag₄ ḫul … dim₂ / du₃*, *ud … ib₂* | 43, 48 / 111 | `לב רע עיצב` / `הוקם`; `זעף` |
 | *la₂* | 44, 45, 62 | `אני פָּחוּת` |
-| *dam-bi nu-me-en-na*; *… tal₂-tal₂*; *ulu₃ ak-gin₇ … sig₁₀* | 78–80 / 126–128 | `אף שאשתו אינני`; `הרחיבה והרחיבה`; `כמעשה רוח הדרום הניחה` |
-| *ḫa-lam-ma … bur₂-ra / bad* | 106–107 / 114 | `האבוד`, `הגלוי` |
+| *dam-bi nu-me-en-na*; *… tal₂-tal₂*; *ulu₃ ak-gin₇ … sig₁₀* | 78–80 / 126–128 | `אף שאשתו אינני`; `הרחיבה והרחיבה`; `כמעשה רוח הדרום הִנִּיחָה` |
+| *ḫa-lam-ma … bur₂-ra / bad* | 106–107 / 114 | `האבוד`; `*הגלוי*` (*bur₂*) / `*הפתוח*` (*bad*) |
 | *inim ḫi-li-a ḫe₂-ni-be₇* | 108, 111 (112) | `דבר חן יאמר!` |
 | *ki-bi ḫa-ma-gi₄-gi₄* | 119, 141 | `למקומו ישוב לי!` (= INC 271, IB 110) |
 
@@ -44,7 +44,7 @@ ETCSL's composite numbers. One file, `annotated-MH.rtl.md`.
 4. *-ra-* "to you" in 31 and *mu-e-rig₇* (32), *-gi₄-gi₄-in* (40), *-ta-DU-un* (41): from 31 he speaks to the god, who is the giver of the toil.
 5. 101: *-ra- … -en* = "I do not rise for you" (first person), against ETCSL's "you do not let me rise".
 6. 106–107, 114: forgotten and open sins, read by the pair *ḫa-lam* / *bur₂*, *bad*; ETCSL's prose of 106–112 differs.
-7. 111–112: *ud …-a zu* = "who knows a day of wrath", not titles of prayers (ETCSL).
+7. 111–112: *ud …-a zu* = "who knows a day of wrath", not titles of prayers (ETCSL); 112 *ḫu-mu-dug₄* is *ḫamṭu*, affirmative (`אכן אמר`).
 8. *u₃-mi-zu* (113) = *u₃-mu-e-zu*, second person: the god makes him know his guilt.
 9. 126 keeps 78's first person inside the narrative: left as it stands, in quotation marks.
 10. 125 *ba-ra-* with *-ta*: ablative, "drew his hand away from".
@@ -67,7 +67,7 @@ ETCSL's composite numbers. One file, `annotated-MH.rtl.md`.
 - `פילח כחוט` *gu-gin₇ si-il* · `הָנִיחַ את הלב` *šag₄ ḫuĝ* · `נשגבות` *nam-maḫ* · `רב־דעת` *gal-an-zu* · `איש השקר` *lu₂-lul* (Šuruppag `שקרן`) · `השתחוויה` *šu-kin* · `מחסור` *su-gu₇* · `פָּחוּת` *la₂* · `אנקה` *zaraḫ* · `עד אימתי` *en-na-me-še₃* · `נתיב נאמן תפס` *us₂ zid dab₅* · `יום קדרות` *su-mu-ug* · `דמעות תחנונים` *er₂-šag₄-ne-ša₄* · `עקר` *bu₃ ak*.
 
 ## Key findings
-- **The ancient mind.** The sufferer does not ask why. His complaint against the god is one: "you do not answer the liar" (40), and "you gave me toil as a gift" (32), in the words of royal gifts.
+- **The ancient mind.** His "why" is only "why am I the lesser?" (44–45); he does not ask why the suffering came. His complaint against the god is one: "you do not answer the liar" (40), and "you gave me toil as a gift" (32), in the words of royal gifts.
 - Grief has bodies: the stricken heart embraces him as a husband though he is "not its wife", moaning opens its lap like a mother (78–79), Asag bathes in him (74).
 - Prayer is a team: mother, sister, wife and singer weep on his behalf (64–68), and prayer is oil on the god's flesh (124, as LNI 305–308).
 - Confession is uttered as praise (*ka tar … si-il*, 115).
@@ -86,13 +86,34 @@ ETCSL's composite numbers. One file, `annotated-MH.rtl.md`.
 - 2026-12-23: 122/122 drafted, read three times, verified; header, `translation--head.rtl.md` and `translation--intro-MH.rtl.md` written (translator T2). ETCSL's English was opened after the whole draft; it led to a second look at 44–45, 62–63, 75, 105, 109 and 111–112, each decided from the Sumerian.
 - 2026-12-23: base secured, skeleton generated, tools and brief ready (the coordinator, Round 12 run 2).
 
+## Review
+Reviewer R2 (independent), 2026-12-23. **Pass 0 was blind for all 122 lines**: read from `MH--source.txt` and saved before any annotated file, this file, the translation or ETCSL's English was opened (the shared word list in §5 of the translators' brief had been seen).
+
+**Changed `>` lines per pass:** pass 1 (fidelity) 20; pass 2 (consistency) 2; pass 3 (the Hebrew) 13; 33 different lines of 122.
+
+Notable changes:
+- 9: `כי אדם` → `אדם`: "for" is ETCSL's.
+- 42: `דבר *בושה* …` → `דבר *בושה הביא*`: *mu-DU* is written; the ergative subject and an object call for "bring", as 41.
+- 73: `בידי נַמְתָּר פניי שונו` → `בידו של נַמְתָּר – את (פניי) שינה`: active (*-n-*), and "my" is not written.
+- 74: `רוחץ` → `רחץ`; 112: `שמחה יאמר!` → `שמחה אכן אמר!`: *ḫamṭu*, in 112 with the affirmative *ḫu-*.
+- 101: `לא אקום לך` → `איני קם לך`: the same marû as 102. The first person stands: *-ra-* "to you" excludes "you do not let me rise".
+- 104: `ביום כלשהו` → `בשום יום`: *ud na-me* with a negation, as Šulgi B 274 and E 201.
+- 107: `והדבר הגלוי` → `הדבר *הגלוי*`: no "and"; *bur₂* starred. 114: `*הגלוי*` → `*הפתוח*`: *bad* is another word.
+- 106: `אֵלִי, האבוד` read "my god, the lost one" → `אֵלִי – האבוד`.
+- 11 `את יומו` → `את היום`; 19 `בלב` → `בלבו`; 140 the bracket set on the restored word only.
+- 80, 128 `הניחה` ("soothed", the poem's own word for *ḫuĝ*) → `הִנִּיחָה`; 131 `נוצרת פה` ("is created here") → `נוֹצֶרֶת פֶּה`; 28 `עמי` ("my people") → `עִמִּי`; 63 `מושב` → `מוּשָׁב`; 67 `תגלה` → `תְּגַלֶּה`.
+- Notes: "he does not ask why" (he does, 44–45); the friends "left him" (they do not tell him the truth); Job 3:20 at 32 removed (no real contact).
+
+**Asked by the coordinator.** The negations of 40, 78–79, 101–105 and 126 are right, with 104 as above. 126–128 repeat 78–80 in the same words, except where the Sumerian differs (*a₂* "arm" for *ur₂* "lap").
+
+Open points: 4 (who soothes whom); 30 (*mu-un-na-dab₅*: "I bowed" or "he made me bow"); 31; 44–45, 62 (*la₂* "less" or "tied"); 98; 105 *kuš₂ la-ba-sa₂*; 106–112, where ETCSL reads quite differently (prayer titles).
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated file(s); merged by Bible verse into `../parallels-index.md`. Do not edit the table by hand.
 
 ### Parallels index (MH)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
-| 32 | du-lum-ma ki gibil-gibil-la-bi saĝ-e-eš mu-e-rig₇ | את העמל, במקומו המתחדש ומתחדש, במתנה הענקת (לי). | `לָמָּה יִתֵּן לְעָמֵל אוֹר` (איוב ג:כ) | equivalent |  |
 | 35 | šul-me-en sipad zid-ĝu₁₀ mu-da-ib₂ igi erim₂ mu-un-du₈ | עלם אני; רועי הנאמן זעף עליי, בעין אויב ראה אותי; | `לָמָּה-פָנֶיךָ תַסְתִּיר; וְתַחְשְׁבֵנִי לְאוֹיֵב לָךְ` (איוב יג:כד) | equivalent |  |
 | 38 | gu₅-li-ĝu₁₀ inim zid dug₄-ga-ĝu₁₀-uš lul ma-ši-ĝa₂-ĝa₂ | רֵעִי, על דבר האמת אשר אמרתי, שקר לי שָׂם; | `גַּם-אִישׁ שְׁלוֹמִי אֲשֶׁר-בָּטַחְתִּי בוֹ אוֹכֵל לַחְמִי; הִגְדִּיל עָלַי עָקֵב` (תהלים מא:י) | equivalent | בלודלול I 84–88 האח, הרֵעַ, החבר והעמית. |
 | 44 | gal-an-zu-me-en šul nu-zu-ra a-na-aš mu-un-na-la₂-en | רב־דעת אני; מול עלם אשר אינו יודע – למה אני פָּחוּת? | `גַּם לִי לֵבָב כְּמוֹכֶם לֹא-נֹפֵל אָנֹכִי מִכֶּם` (איוב יב:ג); `וְעַתָּה שָׂחֲקוּ עָלַי צְעִירִים מִמֶּנִּי לְיָמִים` (איוב ל:א) | equivalent |  |
@@ -102,13 +123,13 @@ Generated by `../build_parallels_index.py` from the **הקבלה** bullets of th
 | 77 | ud šu₂-uš-e maš₂-ĝi₆ nu-ĝar-ra ĝa₂-la nu-mu-ta-dag-ge | יום־יום חזיון לילה של זדון אינו חדל ממני. | `וְחִתַּתַּנִי בַחֲלֹמוֹת; וּמֵחֶזְיֹנוֹת תְּבַעֲתַנִּי` (איוב ז:יד) | equivalent |  |
 | 98 | diĝir-ĝu₁₀ za-e a-a ugu-ĝu₁₀-me-en igi-ĝu₁₀ ḫe₂-⸢ši⸣-[X-il₂] | אֵלִי, אתה אבי מולידי אתה; עיניי אליך [יינשאו]! | `אֹמְרִים לָעֵץ אָבִי אַתָּה` (ירמיהו ב:כז) | equivalent | אותה פנייה עצמה בפי עובדי האלילים, "אבי אתה"; ושם בהמשך: "ילידתנו". |
 | 100 | en-na-me-⸢še₃⸣ en₃-ĝu₁₀ nu-tar-re-en ki-ĝu₁₀ nu-kiĝ₂-kiĝ₂-en | עד אימתי עליי לא תשאל, את מקומי לא תבקש? | `עַד-אָנָה יְהוָה תִּשְׁכָּחֵנִי נֶצַח` (תהלים יג:ב) | equivalent |  |
-| 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'ביום כלשהו, ילד אשר עוון אין לו – אִמו לא ילדה; | `כִּי אָדָם אֵין צַדִּיק בָּאָרֶץ אֲשֶׁר יַעֲשֶׂה טּוֹב וְלֹא יֶחֱטָא` (קהלת ז:כ); `כִּי אֵין אָדָם אֲשֶׁר לֹא יֶחֱטָא` (מלכים א ח:מו) | equivalent |  |
-| 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'ביום כלשהו, ילד אשר עוון אין לו – אִמו לא ילדה; | `מָה-אֱנוֹשׁ כִּי-יִזְכֶּה; וְכִי-יִצְדַּק יְלוּד אִשָּׁה` (איוב טו:יד) | equivalent | גם שם אלה דברי חכם אל הסובל, ובלשון של לידה; אלא ששם אומר אותם אליפז אל הסובל, וכאן הסובל עצמו מצטט אותם. |
-| 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'ביום כלשהו, ילד אשר עוון אין לו – אִמו לא ילדה; | `הֵן-בְּעָווֹן חוֹלָלְתִּי; וּבְחֵטְא יֶחֱמַתְנִי אִמִּי` (תהלים נא:ז) | divergence | שם בגוף ראשון ובשעת ההריון; כאן כלל על כל ילד. |
-| 106 | diĝir-ĝu₁₀ ḫa-lam-ma niĝ₂ saĝ-bi-še₃ mu-da-ab-sud-da-ĝu₁₀ | אֵלִי, האבוד, הדבר אשר לראשיתו רחק ממני, | `שְׁגִיאוֹת מִי-יָבִין; מִנִּסְתָּרוֹת נַקֵּנִי` (תהלים יט:יג) | equivalent |  |
-| 107 | niĝ₂ bur₂-ra X-bi igi-zu-še₃ ĝe₂₆-e bi₂-ak-a-ĝu₁₀ | והדבר הגלוי, …ו, אשר אני לפניך עשיתי – | `שַׁתָּ (שַׁתָּה) עֲוֹנֹתֵינוּ לְנֶגְדֶּךָ; עֲלֻמֵנוּ לִמְאוֹר פָּנֶיךָ` (תהלים צ:ח) | equivalent |  |
-| 113 | diĝir-ĝu₁₀ X X nam-tag-ĝu₁₀ igi-ĝu₁₀ u₃-mi-zu | אֵלִי, … … כשאת עווני לעיניי תודיע – | `כַּמָּה לִי עֲוֹנוֹת וְחַטָּאוֹת; פִּשְׁעִי וְחַטָּאתִי הֹדִיעֵנִי` (איוב יג:כג) | equivalent | אותה בקשה: שהאל יודיע לסובל את עוונו. איוב מבקש ראיה; כאן ההודעה היא הדרך אל הווידוי (114–115). |
+| 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'בשום יום, ילד אשר עוון אין לו – אִמו לא ילדה; | `כִּי אָדָם אֵין צַדִּיק בָּאָרֶץ אֲשֶׁר יַעֲשֶׂה טּוֹב וְלֹא יֶחֱטָא` (קהלת ז:כ); `כִּי אֵין אָדָם אֲשֶׁר לֹא יֶחֱטָא` (מלכים א ח:מו) | equivalent |  |
+| 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'בשום יום, ילד אשר עוון אין לו – אִמו לא ילדה; | `מָה-אֱנוֹשׁ כִּי-יִזְכֶּה; וְכִי-יִצְדַּק יְלוּד אִשָּׁה` (איוב טו:יד) | equivalent | גם שם אלה דברי חכם אל הסובל, ובלשון של לידה; אלא ששם אומר אותם אליפז אל הסובל, וכאן הסובל עצמו מצטט אותם. |
+| 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'בשום יום, ילד אשר עוון אין לו – אִמו לא ילדה; | `הֵן-בְּעָווֹן חוֹלָלְתִּי; וּבְחֵטְא יֶחֱמַתְנִי אִמִּי` (תהלים נא:ז) | divergence | שם בגוף ראשון ובשעת ההריון; כאן כלל על כל ילד. |
+| 106 | diĝir-ĝu₁₀ ḫa-lam-ma niĝ₂ saĝ-bi-še₃ mu-da-ab-sud-da-ĝu₁₀ | אֵלִי – האבוד, הדבר אשר *לראשיתו רחק ממני*, | `שְׁגִיאוֹת מִי-יָבִין; מִנִּסְתָּרוֹת נַקֵּנִי` (תהלים יט:יג) | equivalent |  |
+| 107 | niĝ₂ bur₂-ra X-bi igi-zu-še₃ ĝe₂₆-e bi₂-ak-a-ĝu₁₀ | הדבר *הגלוי*, …ו, אשר אני לפניך עשיתי – | `שַׁתָּ (שַׁתָּה) עֲוֹנֹתֵינוּ לְנֶגְדֶּךָ; עֲלֻמֵנוּ לִמְאוֹר פָּנֶיךָ` (תהלים צ:ח) | equivalent |  |
+| 113 | diĝir-ĝu₁₀ X X nam-tag-ĝu₁₀ igi-ĝu₁₀ u₃-mi-zu | אֵלִי, … … את עווני לעיניי כשתודיע – | `כַּמָּה לִי עֲוֹנוֹת וְחַטָּאוֹת; פִּשְׁעִי וְחַטָּאתִי הֹדִיעֵנִי` (איוב יג:כג) | equivalent | אותה בקשה: שהאל יודיע לסובל את עוונו. איוב מבקש ראיה; כאן ההודעה היא הדרך אל הווידוי (114–115). |
 | 115 | ĝuruš-me-en ka tar nam-tag-ĝu₁₀ igi-zu-še₃ ga-si-il | בחור אני; *תשבחת*, את עווני, לפניך אֲפַלֵּחַ! | `שִׂים נָא כָבוֹד לַיהוָה אֱלֹהֵי יִשְׂרָאֵל וְתֶן לוֹ תוֹדָה; וְהַגֶּד נָא לִי מֶה עָשִׂיתָ` (יהושע ז:יט); `אוֹדֶה עֲלֵי פְשָׁעַי לַיהוָה` (תהלים לב:ה) | equivalent | גם שם הווידוי על החטא הוא "תודה" לאל. והשוו . |
 | 130 | ⸢ĝuruš⸣-a du-lum-ma-ni ḫul₂-la mu-ni-in-kur₉ | את עמלו של הבחור אל שמחה הכניס; | `הָפַכְתָּ מִסְפְּדִי לְמָחוֹל לִי` (תהלים ל:יב) | equivalent |  |
-| 131 | {d}udug sig₅ ka?-e en-nu-uĝ₃ ak maškim mu-un-da-an-tab | רוּחַ־מָגֵן מעולה, נוצרת פה?, נציב, צירף אליו; | — | divergence | בלודלול I 45–46 רוח־המגן ואלת־המגן עוזבות; כאן הן ניתנות. |
+| 131 | {d}udug sig₅ ka?-e en-nu-uĝ₃ ak maškim mu-un-da-an-tab | רוּחַ־מָגֵן מעולה, נוֹצֶרֶת פֶּה?, נציב, צירף אליו; | — | divergence | בלודלול I 45–46 רוח־המגן ואלת־המגן עוזבות; כאן הן ניתנות. |
 | 142 | [nam-tag-ĝu₁₀] ḫe₂-mu-e-du₈ | [את עווני] תפטור! | `וּמֶה לֹא-תִשָּׂא פִשְׁעִי וְתַעֲבִיר אֶת-עֲוֹנִי` (איוב ז:כא) | equivalent |  |

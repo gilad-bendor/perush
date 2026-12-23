@@ -32,6 +32,14 @@ Written by the corpus coordinator (2026-10-20) from the five per-file indexes an
 17. **Daily life in the ruin:** the festival streets, the dance ground, the nursemaids, the women's quarters, the reservoirs, the fisheries tax-collector, the date-syrup orchards, the dairy offerings of ghee and milk (LU 361–364 ↔ `חֶמְאַת בָּקָר וַחֲלֵב צֹאן`, דברים לב:יד), the debt-prison, the five priesthoods (including the *en*-priestess in the *ĝipar*, Enḫeduana's office); in Agade the first empire's trade (Meluḫḫa, Magan, Dilmun), monkeys and elephants in the squares, gold in the grain stores – and every curse undoes one of these blessings.
 18. **History written as theology:** Naram-Suen did not destroy the Ekur (he restored it), and Agade did not fall in his day. The Curse of Agade explains how a dynasty's gift of kingship is withdrawn; its Ur III version lacks the explicit sin (line 99) that the OB version added.
 
+### Round 12 run 2 (2026-12-23): the Laments for Nibru (LNI) and Eridug (LER)
+19. **The question without an answer.** LNI 74 asks what the house did, and nobody replies; no sin is named, and the lord who destroyed it is not named for 133 lines. Lamentations names the sin at once (איכה א:ה, ח).
+20. **"How long?" with an answer:** `עַד מָתַי אַתָּה לֹא תְרַחֵם` … `שַׁבְתִּי לִירוּשָׁלִַם בְּרַחֲמִים` (זכריה א:יב, טז) beside LNI 80, 133–150 and 197. The poet tells the city what to cry (LNI 142–149) as in איכה ב:יט, where no answer comes.
+21. **"It knows no good, it knows no evil"** (LER A20) ↔ `לֹא יָדְעוּ הַיּוֹם טוֹב וָרָע` (דברים א:לט) [divergence]: there children, here a storm.
+22. **The god in exile:** "to live in a strange city is bitter" (LER C40) ↔ `אַדְמַת נֵכָר` (תהלים קלז:ד): there the people, here the god.
+23. **Defiled by being looked at** (LER A86–87, C12) ↔ `כִּי רָאֲתָה גוֹיִם בָּאוּ מִקְדָּשָׁהּ` (איכה א:י).
+24. **The ancient mind:** a god is present in his city when his name is said at dinner (LER C5–C33); a good time is first of all a time when people speak well to each other (LNI 284–293); the king's tears are oil and honey on the god's flesh (LNI 305–308).
+
 ## The table
 
 ### Lamentations

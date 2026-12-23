@@ -36,7 +36,7 @@ ETCSL's numbers, each poem its own. Files: `annotated-NAN.rtl.md`, `annotated-NA
 | *X me-am₃ ga-mu-ri-in-pad₃* | NAW 48–56 | `X – היכן? אמצאך נא!` |
 
 ### Rulings
-1. NAN 2 *ba-ra-an-bad*: ablative ("went far away"), not a negation: 16 finds the son "on a distant road".
+1. NAN 2 *ba-ra-an-bad*: ablative ("went far away"), not a negation: 16 goes "to a distant road, to his son".
 2. NAN 15, 21, 77: *ki-lul-la* = `מקום־הרצח` (the folder's Hebrew) and *ug₅* = `הומת`; the illness of 3–14 stands beside it, and the poem does not reconcile the two.
 3. NAN 19, 34, 24, 41: *-ra-* "to you": the narrator addresses the dead man before the son speaks.
 4. NAN 23: *nitalam-a-ni* is "her spouse": "your wife – her husband is indeed a thing of former days".
@@ -54,12 +54,12 @@ ETCSL's numbers, each poem its own. Files: `annotated-NAN.rtl.md`, `annotated-NA
 ## Key findings
 - **The ancient mind.** Illness is a person who "meets" the father face to face; seven lines of praise each break on the same three words. His piety is in the list and does not protect him.
 - The dead go before judges: at night the sun "gives birth" to the dark place as day, and judges there; the moon, on the day it vanishes, decrees; Gilgameš and Etana, who sought life and heaven, are now the helpers of the newly dead.
-- Forgiveness is accounting: "may he break its count" (NAN 102).
+- The guilt of the house has a count, and the prayer is that it be broken (NAN 102).
 - The dead still drink: the libation pipe (111), the name spoken together with the feeding (92).
 - "Death is a good thing of the god" (68), in the middle of a lament; the rest of the line is lost.
 - The son of "one who knows tablets" *writes* his lament (20). His wife's body is "like a golden statue" (NAW 15); so had he described his living mother (5.5.1, 28–30).
 - The husband's nine-fold "where? let me find you!" ends with her dancing (48–56).
-- **The Bible.** `וַיְשַׁנּוֹ אֶת טַעְמוֹ` (1 Sam 21:14) = *dim₂-ma-ni in-kur₂*; deliverance "from the hand of death" (Ps 89:49); `אִם-עֲוֹנוֹת תִּשְׁמָר-יָהּ` (Ps 130:3) beside the counted guilt; `רַב` (2 Sam 24:16) = *muš₃-am₃*; `אַחֲרִית` for *eĝer* (Num 23:10); `בִּקַּשְׁתִּיו וְלֹא מְצָאתִיו` (Song 3:2).
+- **The Bible.** `וַיְשַׁנּוֹ אֶת טַעְמוֹ` (1 Sam 21:14) = *dim₂-ma-ni in-kur₂*; deliverance "from the hand of death" (Ps 89:49); `אִם-עֲוֹנוֹת תִּשְׁמָר-יָהּ` (Ps 130:3) beside the counted guilt of NAN 102; `רַב` (2 Sam 24:16) = *muš₃-am₃*; `אַחֲרִית` for *eĝer* (Num 23:10); `בִּקַּשְׁתִּיו וְלֹא מְצָאתִיו` (Song 3:2).
 
 ## Gate bugs (the plain word is written)
 - NAN 6 `קומה` "stature" (*alan sud*) is stopped by the imperative gate `קום…`: license by `alan`.
@@ -68,5 +68,25 @@ ETCSL's numbers, each poem its own. Files: `annotated-NAN.rtl.md`, `annotated-NA
 ## Progress
 - 2026-12-23: NAN 102/102 and NAW 66/66 drafted, read three times, verified; headers and one `translation--intro.rtl.md` for both (translator T2). ETCSL's English was opened after the draft of each poem; it changed NAN 23 (re-parsed from the Sumerian).
 - 2026-12-23: base secured, skeleton generated, tools and brief ready (the coordinator, Round 12 run 2).
+
+## Review
+Reviewer R2 (independent), 2026-12-23. **Pass 0 was blind for NAW 1–66 and NAN 63–112**: read from the source files and saved before any annotated file, this file, the translation or ETCSL's English was opened (the shared word list in §5 of the translators' brief had been seen). NAN 1–57 was read beside the Hebrew.
+
+**Changed `>` lines per pass:** NAN: pass 1 (fidelity) 11, pass 2 (consistency) 5, pass 3 (the Hebrew) 8; 22 different lines of 102. NAW: 12, 4, 4; 19 different lines of 66.
+
+Notable changes:
+- NAN 13 starred: nothing in the line says who eats whom (ETCSL: he "was consumed with wailing for his children").
+- NAN 16: `בדרך רחוקה` → `אל דרך רחוקה` (*-še₃*). NAN 51: `לפניו` → `עִמּוֹ` (*-da-*). NAN 34: `מושבה` → `מושבם` (a plural stem).
+- NAN 25: `כבת־אומנה` → `כילד־אומנה`: the Sumerian has no gender.
+- NAN 92: `*המקום ההוא*` → `*מקום* …`: *TAR* is not understood. NAN 103: a `[…]` that the source lacks removed, `*נכונה*` starred.
+- NAN 41: `קורעת וקורעת` → `מפלחת ומפלחת`: *si-il*, as MH.
+- NAW 18: `אומרי השיר` → `השיר, הראש … …`: "sayers" was a guess at a broken word.
+- NAW 20: `[אומרים]`; NAW 29: `ממלא` → `מילא` (*ḫamṭu*); NAW 28 `*יורדת*` starred.
+- NAW 53: the lost `…־שלי` restored; NAW 30, 31, 65: *-bi* rendered once, and not dropped.
+- NAW 29, 62: *ud zalag* `היום המאיר` / `יום מאיר`, as the laments, INC 49 and MH 70.
+- Read as another word: NAN 27, NAW 46 `כפרה` ("atonement") → `כְּפָרָה`; NAN 25 `שינתה` ("her sleep") → `שִׁנְּתָה`; NAW 63 `עמך` ("your people") → `עִמָּךְ`; NAW 22 `אָבְדָה`; NAN 89 `אחרי שאת`.
+- Notes: "forgiveness is breaking the tablet" (NAN 102), "in both texts no one escapes" (NAN 66) and Gilgameš and Etana as "judges" (intro) are not in the lines.
+
+Open points: NAN 11, 17 (ETCSL the opposite), 24, 53, 69, 91–95, 103, 110; NAW 8, 13, 21, 25 (whose *nin-diĝir*: hers or Ninurta's), 26, 28, 30, 43, 48–56 (*pad₃* "find" or "call").
 
 (The parallels: `../parallels-index.md`, generated from the **הקבלה** bullets.)

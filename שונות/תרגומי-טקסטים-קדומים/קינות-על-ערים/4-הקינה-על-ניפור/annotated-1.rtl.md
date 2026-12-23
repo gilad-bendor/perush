@@ -658,8 +658,8 @@
 
 ### 110
 `šag₄ nu-ze₂-ba-bi mu-na-ni-ib-gi₄-gi₄`
-> את ליבו הלא־טוב לו (הבית) משיב ומשיב.
-- **פירוק:** `šag₄ nu-ze₂-ba-bi` – אמסל ze₂-ba = dug₃-ga, nu- + -bi ("ליבו הלא־טוב"); `mu-na-ni-ib-gi₄-gi₄` – gi₄ "to return", -na- "לו", סוכן -b-, marû ("לו … משיב ומשיב")
+> את ליבו הלא־טוב לו (הבית) משיב.
+- **פירוק:** `šag₄ nu-ze₂-ba-bi` – אמסל ze₂-ba = dug₃-ga, nu- + -bi ("ליבו הלא־טוב"); `mu-na-ni-ib-gi₄-gi₄` – gi₄ "to return", -na- "לו", סוכן -b-, marû ("לו … משיב")
 - **הערות:** הלב הוא של הבית (*-bi*, ולא *-ani* של אדם), והמשיב לא־אישי (*-b-*): הבית עונה לאומר הבלג (109), ולא להפך. ETCSL: "The lamenters who perform the dirges respond to it sorrowfully".
 
 ### 111
@@ -702,8 +702,8 @@
 
 ### 118
 `me-e ib₂-ši-ed₃-de₃-en er₂ im-ši-še₂₂-še₂₂-en`
-> אני אליו עולה, דמעות אליו בוכה ובוכה.
-- **פירוק:** `me-e` – אמסל = ĝe₂₆-e "I" ("אני"); `ib₂-ši-ed₃-de₃-en` – ed₃ "to go up or down", -ši- "אליו", marû, גוף ראשון -en ("אליו עולה"); `er₂ im-ši-še₂₂-še₂₂-en` – er₂ še₈, -ši-, marû ("דמעות אליו בוכה ובוכה")
+> אני אליו עולה, דמעות אליו בוכה.
+- **פירוק:** `me-e` – אמסל = ĝe₂₆-e "I" ("אני"); `ib₂-ši-ed₃-de₃-en` – ed₃ "to go up or down", -ši- "אליו", marû, גוף ראשון -en ("אליו עולה"); `er₂ im-ši-še₂₂-še₂₂-en` – er₂ še₈, -ši-, marû ("דמעות אליו בוכה")
 
 ### 119
 `a₂-še balaĝ di šir₃ zu-ne`
@@ -896,8 +896,8 @@
 
 ### 153
 `aĝ₂ kur₂-re za-a-ar i-ri-ib-ak-e šu-bi bi₂-ib-gi₄-gi₄-e`
-> את אשר הנכרי לך עושה – את ידו ישיב וישיב.
-- **פירוק:** `aĝ₂` – אמסל = niĝ₂ "thing" ("אשר"); `kur₂-re` – ארגטיב ("הנכרי"); `za-a-ar` – "to you" ("לך"); `i-ri-ib-ak-e` – ak, -ri- "לך", marû ("עושה"); `šu-bi bi₂-ib-gi₄-gi₄-e` – כמו בשורה 95, marû ("את ידו ישיב וישיב")
+> את אשר הנכרי לך עושה – את ידו ישיב.
+- **פירוק:** `aĝ₂` – אמסל = niĝ₂ "thing" ("אשר"); `kur₂-re` – ארגטיב ("הנכרי"); `za-a-ar` – "to you" ("לך"); `i-ri-ib-ak-e` – ak, -ri- "לך", marû ("עושה"); `šu-bi bi₂-ib-gi₄-gi₄-e` – כמו בשורה 95, marû ("את ידו ישיב")
 - **תרגומים:** ETCSL: "he will make good again the hostilities he is directing against you" – כאילו האל הוא העושה; *kur₂-re* הוא ארגטיב, כמו ב־167.
 - **הערות:** "להשיב יד" הוא לגמול לעושה; היפוכה של שורה 95, ששם נעשה הדבר לעיר.
 
@@ -967,8 +967,8 @@
 
 ### 165
 `gi-gun₄-na-bi ki-bi gi₄-gi₄-bi ud-gin₇ kar₂-kar₂-bi`
-> את הַגִּיגוּנָה שלה למקומה להשיב ולהשיב, כיום להבהיק ולהבהיק,
-- **פירוק:** `gi-gun₄-na-bi` – "temple terrace" + -bi ("הַגִּיגוּנָה שלה"); `ki-bi gi₄-gi₄-bi` – ki-bi gi₄, מוכפל ("למקומה להשיב ולהשיב"); `ud-gin₇` – "day(light)" + -gin₇ ("כיום"); `kar₂-kar₂-bi` – kar₂ "to blow, shine", מוכפל ("להבהיק ולהבהיק")
+> את הַגִּיגוּנָה שלה למקומה להשיב, כיום להבהיק ולהבהיק,
+- **פירוק:** `gi-gun₄-na-bi` – "temple terrace" + -bi ("הַגִּיגוּנָה שלה"); `ki-bi gi₄-gi₄-bi` – ki-bi gi₄, מוכפל ("למקומה להשיב"); `ud-gin₇` – "day(light)" + -gin₇ ("כיום"); `kar₂-kar₂-bi` – kar₂ "to blow, shine", מוכפל ("להבהיק ולהבהיק")
 
 ### 166
 `muš₃-ba barag tum₂-tum₂-mu in-na-an-dug₄-ga-am₃`

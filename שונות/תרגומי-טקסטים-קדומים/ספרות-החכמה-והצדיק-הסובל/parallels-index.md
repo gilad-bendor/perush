@@ -64,6 +64,12 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
     the disputation as court entertainment and moral school – each tree or beast lists what it gives gods, king and
     people, and a god judges; the weak bird's faith in the sun-god's justice.
 
+### Round 12 run 2 (2026-12-23): A Man and his God (MH)
+27. **"On no day did a mother bear a child without guilt"** (MH 104) ↔ `מָה-אֱנוֹשׁ כִּי-יִזְכֶּה    וְכִי-יִצְדַּק יְלוּד אִשָּׁה` (איוב טו:יד): there Eliphaz says it against Job, here the sufferer quotes it of himself. It says that all are guilty, not that birth is the guilt (so תהלים נא:ז is a [divergence]).
+28. **"Let me know my guilt"** (MH 113) ↔ `פִּשְׁעִי וְחַטָּאתִי הֹדִיעֵנִי` (איוב יג:כג); hidden and open sins (106–107) ↔ תהלים יט:יג, צ:ח; confession that is praise (115) ↔ `וְתֶן לוֹ תוֹדָה` (יהושע ז:יט).
+29. **The restoration answers the complaint in its own words** (120–130 ↔ 8, 16, 29, 38, 42, 47, 73, 78–80) for the body and the heart; the friend, the shepherd, hunger and the dreams are never mentioned again. In Job 42 the friends and the household return.
+30. **The ancient mind:** he does not ask why he suffers, only why he is "less" (44–45); his prayer is made by mother, sister, wife and singer together (64–68), and the god never speaks.
+
 ## The table
 
 ### Job
@@ -91,7 +97,6 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | איוב ג:ד | Ludlul IV a+16 | *namirti?* | [לנהרה?] | `וְאַל-תּוֹפַע עָלָיו נְהָרָה` (איוב ג:ד) | cognate | *nawirtu* = `נהרה` [cognate]; Job curses his day, here light returns. Restored word. |
 | איוב ג:ד | Šamaš Hymn 6 | eṭûtīšunu tušpardi | את עלטתן הִנְהַרְתָּ | `וְאַל-תּוֹפַע עָלָיו נְהָרָה` (איוב ג:ד) | [equivalent] | Job curses the day's dawn; here the god brightens the gloom. |
 | איוב ג:יז | Ludlul V 114 | *mānaḫtašu lištapšiḫ* | יגיעו יִירָגַע | `וְשָׁם יָנוּחוּ יְגִיעֵי כֹחַ` (איוב ג:יז) | divergence | Job's weary rest only in death; Ludlul blesses rest in life. |
-| איוב ג:כ | Man and his God 32 | du-lum-ma ki gibil-gibil-la-bi saĝ-e-eš mu-e-rig₇ | את העמל, במקומו המתחדש ומתחדש, במתנה הענקת (לי). | `לָמָּה יִתֵּן לְעָמֵל אוֹר` (איוב ג:כ) | equivalent |  |
 | איוב ד:ג | Theodicy 232–234 | the broad mind fallen | — | `הִנֵּה יִסַּרְתָּ רַבִּים` (איוב ד:ג) | [equivalent] | Eliphaz: you who instructed many are now weary (`כִּי עַתָּה תָּבוֹא אֵלֶיךָ וַתֵּלֶא`, איוב ד:ה). |
 | איוב ד:ד | Ludlul II 78 | *luʾtu imtaqut eli birkīya* | רפיון נפל על ברכיי, | `וּבִרְכַּיִם כֹּרְעוֹת תְּאַמֵּץ` (איוב ד:ד) | equivalent | Knees giving way. |
 | איוב ד:ד | Ludlul IV a+3 | *birkāya … ubbuṭā* | ברכיי … [כפותות] | `וּבִרְכַּיִם כֹּרְעוֹת תְּאַמֵּץ` (איוב ד:ד) | equivalent | Eliphaz on Job strengthening others' knees. |
@@ -158,7 +163,7 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | איוב יב:ו | Theodicy 48–53 | the beasts and the rich prosper without offerings | — | `יִשְׁלָיוּ אֹהָלִים לְשֹׁדְדִים וּבַטֻּחוֹת לְמַרְגִּיזֵי אֵל` (איוב יב:ו) | [equivalent] | Also `מַדּוּעַ רְשָׁעִים יִחְיוּ; עָתְקוּ גַּם-גָּבְרוּ חָיִל` (איוב כא:ז). |
 | איוב יב:יח | Ludlul IV c+12 | *šibbu?* | חגור? | `מוּסַר מְלָכִים פִּתֵּחַ; וַיֶּאְסֹר אֵזוֹר בְּמָתְנֵיהֶם` (איוב יב:יח) | divergence | Loosening a bond and girding a belt in one verse; in Job a humiliation of kings, here (if read so) a return to status. |
 | איוב יג:ד | Ludlul II 108 | *sakikkîya išhuṭ mašmaššu* | מתסמיניי נרתע המלחש, | `רֹפְאֵי אֱלִל כֻּלְּכֶם` (איוב יג:ד) | equivalent | Healers who do not heal (Job's friends) ↔ exorcist and diviner fail again (108–111). |
-| איוב יג:כג | Man and his God 113 | diĝir-ĝu₁₀ X X nam-tag-ĝu₁₀ igi-ĝu₁₀ u₃-mi-zu | אֵלִי, … … כשאת עווני לעיניי תודיע – | `כַּמָּה לִי עֲוֹנוֹת וְחַטָּאוֹת; פִּשְׁעִי וְחַטָּאתִי הֹדִיעֵנִי` (איוב יג:כג) | equivalent | אותה בקשה: שהאל יודיע לסובל את עוונו. איוב מבקש ראיה; כאן ההודעה היא הדרך אל הווידוי (114–115). |
+| איוב יג:כג | Man and his God 113 | diĝir-ĝu₁₀ X X nam-tag-ĝu₁₀ igi-ĝu₁₀ u₃-mi-zu | אֵלִי, … … את עווני לעיניי כשתודיע – | `כַּמָּה לִי עֲוֹנוֹת וְחַטָּאוֹת; פִּשְׁעִי וְחַטָּאתִי הֹדִיעֵנִי` (איוב יג:כג) | equivalent | אותה בקשה: שהאל יודיע לסובל את עוונו. איוב מבקש ראיה; כאן ההודעה היא הדרך אל הווידוי (114–115). |
 | איוב יג:כד | Man and his God 35 | šul-me-en sipad zid-ĝu₁₀ mu-da-ib₂ igi erim₂ mu-un-du₈ | עלם אני; רועי הנאמן זעף עליי, בעין אויב ראה אותי; | `לָמָּה-פָנֶיךָ תַסְתִּיר; וְתַחְשְׁבֵנִי לְאוֹיֵב לָךְ` (איוב יג:כד) | equivalent |  |
 | איוב יג:כז | Ludlul II 98 | *maškan ramānīya muqqutā šēpāya* | כבל עצמי – נפולות רגליי. | `וְתָשֵׂם בַּסַּד רַגְלַי` (איוב יג:כז) | equivalent | Feet in the stocks ↔ 'the fetter of my self – my feet collapsed' (98). |
 | איוב יג:כז | Šamaš Hymn 87 | rappu | סד | `וְתָשֵׂם בַּסַּד רַגְלַי` (איוב יג:כז) | [equivalent] | The clamp for the feet. |
@@ -170,7 +175,7 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | איוב טו:ד | Theodicy 79–81 | *kitta tattadû … tētiq temekki* | את האמת השלכת … חלפת, התעצלת | `אַף-אַתָּה תָּפֵר יִרְאָה; וְתִגְרַע שִׂיחָה לִפְנֵי-אֵל` (איוב טו:ד) | [equivalent] | **Eliphaz's accusation**: you do away with piety. |
 | איוב טו:ח | Theodicy 213 | *nēmeqa tuṭarrid* | את החכמה הברחת | `וְתִגְרַע אֵלֶיךָ חָכְמָה` (איוב טו:ח) | [equivalent] |  |
 | איוב טו:ח | Counsels A+99 | *muštakṣib šaplâti* | למגרע תחתיות | `הַבְסוֹד אֱלוֹהַּ תִּשְׁמָע; וְתִגְרַע אֵלֶיךָ חָכְמָה` (איוב טו:ח) | [equivalent] | `גרע` "draw to oneself" a hidden thing; the Akkadian verb is uncertain (SH 184 `מגרע`). Also `כִּי עוֹף הַשָּׁמַיִם יוֹלִיךְ אֶת הַקּוֹל` (קהלת י:כ). |
-| איוב טו:יד | Man and his God 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'ביום כלשהו, ילד אשר עוון אין לו – אִמו לא ילדה; | `מָה-אֱנוֹשׁ כִּי-יִזְכֶּה; וְכִי-יִצְדַּק יְלוּד אִשָּׁה` (איוב טו:יד) | equivalent | גם שם אלה דברי חכם אל הסובל, ובלשון של לידה; אלא ששם אומר אותם אליפז אל הסובל, וכאן הסובל עצמו מצטט אותם. |
+| איוב טו:יד | Man and his God 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'בשום יום, ילד אשר עוון אין לו – אִמו לא ילדה; | `מָה-אֱנוֹשׁ כִּי-יִזְכֶּה; וְכִי-יִצְדַּק יְלוּד אִשָּׁה` (איוב טו:יד) | equivalent | גם שם אלה דברי חכם אל הסובל, ובלשון של לידה; אלא ששם אומר אותם אליפז אל הסובל, וכאן הסובל עצמו מצטט אותם. |
 | איוב טו:לב | Šamaš Hymn 114 | ina lā ūmīšu | בלא יומו | `בְּלֹא-יוֹמוֹ תִּמָּלֵא` (איוב טו:לב) | [equivalent] | Word for word; in Job, too, the wicked man's end. |
 | איוב טז:יב | Ludlul II 61 | *labâna ītiqū urammû kišāda* | את עורפי חלפו, הרפו את צווארי; | `וְאָחַז בְּעָרְפִּי וַיְפַצְפְּצֵנִי` (איוב טז:יב) | equivalent | God seizes the sufferer by the nape ↔ the demons 'passed over' (strained) the nape tendon (*labiānu*). |
 | איוב טז:טז | Ludlul II 60 | *pūtu īkil inaʾʾilā īnāya* | המצח אָפֵל, עיניי הרטיבו; | `מִנִּי-בֶכִי; וְעַל עַפְעַפַּי צַלְמָוֶת` (איוב טז:טז) | equivalent | The face dark with weeping, the eyelids under the shadow of death (II 60 *pūtu īkil*, eyes 'moistened'). |
@@ -394,7 +399,7 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | תהלים יט:יג | Ludlul III 26 | *ana ubbubīka išpuranni* | לנקותך שלחני | `מִנִּסְתָּרוֹת נַקֵּנִי` (תהלים יט:יג) | equivalent | "Cleanse me" from hidden faults (III 61 *egâtu*); *ebēbu* D = `ניקה`. |
 | תהלים יט:יג | Ludlul III 61 | *egâtu* | שגגותיי | `שְׁגִיאוֹת מִי-יָבִין מִנִּסְתָּרוֹת נַקֵּנִי` (תהלים יט:יג) | equivalent | Faults of negligence, unknown to the sinner; the commentary glosses *egâti* = *ḫiṭâti* "sins". |
 | תהלים יט:יג | Ludlul IV a+23 | *ubbibanni* | ניקני | `מִנִּסְתָּרוֹת נַקֵּנִי` (תהלים יט:יג) | equivalent | The same Hebrew verb (*ebēbu* D = `ניקה`); also the verb of the River "clearing" the accused (LH §2 *ubtebbibūšu*), next to b+1. |
-| תהלים יט:יג | Man and his God 106 | diĝir-ĝu₁₀ ḫa-lam-ma niĝ₂ saĝ-bi-še₃ mu-da-ab-sud-da-ĝu₁₀ | אֵלִי, האבוד, הדבר אשר לראשיתו רחק ממני, | `שְׁגִיאוֹת מִי-יָבִין; מִנִּסְתָּרוֹת נַקֵּנִי` (תהלים יט:יג) | equivalent |  |
+| תהלים יט:יג | Man and his God 106 | diĝir-ĝu₁₀ ḫa-lam-ma niĝ₂ saĝ-bi-še₃ mu-da-ab-sud-da-ĝu₁₀ | אֵלִי – האבוד, הדבר אשר *לראשיתו רחק ממני*, | `שְׁגִיאוֹת מִי-יָבִין; מִנִּסְתָּרוֹת נַקֵּנִי` (תהלים יט:יג) | equivalent |  |
 | תהלים כ:ה | Šamaš Hymn 162 | ṣummirāt ikpudū tušakšad | כמיהות אשר חשבו – אתה הוא תשיג | `יִתֶּן-לְךָ כִלְבָבֶךָ וְכָל-עֲצָתְךָ יְמַלֵּא` (תהלים כ:ה) | [equivalent] |  |
 | תהלים כא:ה | Ludlul V 45 | *ina ka-namtila balāṭa ammaḫir* | … ("שער החיים") – חיים קיבלתי | `חַיִּים שָׁאַל מִמְּךָ נָתַתָּה לּוֹ` (תהלים כא:ה) | equivalent | NAM.TI.LA = *balāṭu*: the gate's name is the gift. |
 | תהלים כא:ה | Ludlul V 95 | *ūmī palêšu* | ימי שלטונו | `חַיִּים שָׁאַל מִמְּךָ נָתַתָּה לּוֹ; אֹרֶךְ יָמִים עוֹלָם וָעֶד` (תהלים כא:ה) | equivalent | Long reign for the king. |
@@ -549,7 +554,7 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | תהלים נ:כב | Šamaš Hymn 91 | mušēziba ul ī[ši] | ומציל [אין לו] | `פֶּן-אֶטְרֹף וְאֵין מַצִּיל` (תהלים נ:כב) | [equivalent] |  |
 | תהלים נא:ד | Ludlul IV a+23 | *ubbibanni* | ניקני | `כַּבְּסֵנִי מֵעֲוֹנִי; וּמֵחַטָּאתִי טַהֲרֵנִי` (תהלים נא:ד) | equivalent |  |
 | תהלים נא:ו | Šamaš Hymn 62 | [tuzakka dīnšun] | [תזכה את דינם] | `תִּזְכֶּה בְשָׁפְטֶךָ` (תהלים נא:ו) | [cognate] | Rests on eBL's restoration. |
-| תהלים נא:ז | Man and his God 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'ביום כלשהו, ילד אשר עוון אין לו – אִמו לא ילדה; | `הֵן-בְּעָווֹן חוֹלָלְתִּי; וּבְחֵטְא יֶחֱמַתְנִי אִמִּי` (תהלים נא:ז) | divergence | שם בגוף ראשון ובשעת ההריון; כאן כלל על כל ילד. |
+| תהלים נא:ז | Man and his God 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'בשום יום, ילד אשר עוון אין לו – אִמו לא ילדה; | `הֵן-בְּעָווֹן חוֹלָלְתִּי; וּבְחֵטְא יֶחֱמַתְנִי אִמִּי` (תהלים נא:ז) | divergence | שם בגוף ראשון ובשעת ההריון; כאן כלל על כל ילד. |
 | תהלים נא:ט | Ludlul III 24 | *bīna mullila tamiḫ rittuššu* | אשל מטהר – תפוש בכפו | `תְּחַטְּאֵנִי בְאֵזוֹב וְאֶטְהָר` (תהלים נא:ט) | equivalent | A purifying plant in the purifier's hand: tamarisk for hyssop (Lev 14:4 `וְעֵץ אֶרֶז וּשְׁנִי תוֹלַעַת וְאֵזֹב`; Num 19:6). |
 | תהלים נא:ט | Ludlul V 37 | *mesê … ūtallil* | ברחיצה … טיהרתי | `תְּחַטְּאֵנִי בְאֵזוֹב וְאֶטְהָר; תְּכַבְּסֵנִי וּמִשֶּׁלֶג אַלְבִּין` (תהלים נא:ט) | equivalent |  |
 | תהלים נא:טו | Ludlul I 39 | *lušalmid nišī qitruba gamālšin* | אלמד את האנשים: קרובה החמלה | `אֲלַמְּדָה פֹשְׁעִים דְּרָכֶיךָ` (תהלים נא:טו) | equivalent | The vow to teach others after deliverance; *lamādu* Š = למד [cognate]; Isa 56:1 `כִּי קְרוֹבָה יְשׁוּעָתִי`. |
@@ -624,7 +629,7 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | תהלים פט:לז | Šamaš Hymn 121 | zēršu dāri | זרעו נצחי | `זַרְעוֹ לְעוֹלָם יִהְיֶה` (תהלים פט:לז) | [cognate] | *zēru* / `זֶרַע`; there the king's seed; also Ps 112:2. |
 | תהלים פט:לז | Šamaš Hymn 188 | kussî | הכסא | `וְכִסְאוֹ כַשֶּׁמֶשׁ נֶגְדִּי` (תהלים פט:לז) | [equivalent] | The royal throne and the sun. |
 | תהלים צ:ו | Ludlul II 39 | *ša ina amšat ibluṭu imūt ūdiš* | אשר אתמול חי – מת היום; | `בַּבֹּקֶר יָצִיץ וְחָלָף; לָעֶרֶב יְמוֹלֵל וְיָבֵשׁ` (תהלים צ:ו) | equivalent | Transience. |
-| תהלים צ:ח | Man and his God 107 | niĝ₂ bur₂-ra X-bi igi-zu-še₃ ĝe₂₆-e bi₂-ak-a-ĝu₁₀ | והדבר הגלוי, …ו, אשר אני לפניך עשיתי – | `שַׁתָּ (שַׁתָּה) עֲוֹנֹתֵינוּ לְנֶגְדֶּךָ; עֲלֻמֵנוּ לִמְאוֹר פָּנֶיךָ` (תהלים צ:ח) | equivalent |  |
+| תהלים צ:ח | Man and his God 107 | niĝ₂ bur₂-ra X-bi igi-zu-še₃ ĝe₂₆-e bi₂-ak-a-ĝu₁₀ | הדבר *הגלוי*, …ו, אשר אני לפניך עשיתי – | `שַׁתָּ (שַׁתָּה) עֲוֹנֹתֵינוּ לְנֶגְדֶּךָ; עֲלֻמֵנוּ לִמְאוֹר פָּנֶיךָ` (תהלים צ:ח) | equivalent |  |
 | תהלים צ:טו | Ludlul V 113 | *maruštu īmuru* | תלאה ראה | `שַׂמְּחֵנוּ כִּימוֹת עִנִּיתָנוּ: שְׁנוֹת רָאִינוּ רָעָה` (תהלים צ:טו) | equivalent |  |
 | תהלים צא:ג | Theodicy 202 | *usandû* | יוקש | `כִּי הוּא יַצִּילְךָ מִפַּח יָקוּשׁ` (תהלים צא:ג) | [equivalent] | The commentary: "fowler" means "scribe". |
 | תהלים צא:ג | Šamaš Hymn 142 | usandû | היוקש | `כִּי הוּא יַצִּילְךָ מִפַּח יָקוּשׁ` (תהלים צא:ג) | [equivalent] | Also Jer 5:26. |
@@ -823,7 +828,7 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | קהלת ז:יז | Theodicy 64 | *ina ūm lā šīmati* | ביום לא־גורלו | `לָמָּה תָמוּת בְּלֹא עִתֶּךָ` (קהלת ז:יז) | [equivalent] | Death before one's time; also `אֲשֶׁר-קֻמְּטוּ וְלֹא-עֵת` (איוב כב:טז); `תְּאָכְלֵהוּ אֵשׁ לֹא-נֻפָּח` (איוב כ:כו). |
 | קהלת ז:יז | Šamaš Hymn 114 | ina lā ūmīšu | בלא יומו | `לָמָּה תָמוּת בְּלֹא עִתֶּךָ` (קהלת ז:יז) | [equivalent] | Death before one's time (cf. 89). |
 | קהלת ז:יז | Šamaš Hymn 89 | ina ūm lā šīmāti ugarri mūtu | ביום לא־גורלו – יתגרה (בו) המוות | `לָמָּה תָמוּת בְּלֹא עִתֶּךָ` (קהלת ז:יז) | [equivalent] | Death before the fated day. |
-| קהלת ז:כ | Man and his God 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'ביום כלשהו, ילד אשר עוון אין לו – אִמו לא ילדה; | `כִּי אָדָם אֵין צַדִּיק בָּאָרֶץ אֲשֶׁר יַעֲשֶׂה טּוֹב וְלֹא יֶחֱטָא` (קהלת ז:כ); `כִּי אֵין אָדָם אֲשֶׁר לֹא יֶחֱטָא` (מלכים א ח:מו) | equivalent |  |
+| קהלת ז:כ | Man and his God 104 | ud na-me dumu nam-tag nu-tuku ama-a-ni nu-tu-ud | 'בשום יום, ילד אשר עוון אין לו – אִמו לא ילדה; | `כִּי אָדָם אֵין צַדִּיק בָּאָרֶץ אֲשֶׁר יַעֲשֶׂה טּוֹב וְלֹא יֶחֱטָא` (קהלת ז:כ); `כִּי אֵין אָדָם אֲשֶׁר לֹא יֶחֱטָא` (מלכים א ח:מו) | equivalent |  |
 | קהלת ז:כא | Ludlul I 89 | *īruranni ardī* | ארר אותי עבדי | `אֲשֶׁר לֹא תִשְׁמַע אֶת עַבְדְּךָ מְקַלְלֶךָ` (קהלת ז:כא) | equivalent | The slave cursing his master. *arāru* = ארר [cognate]. |
 | קהלת ז:כו | Šamaš Hymn 84 | ina gišparrīka … ul uṣṣi | מפחך … לא יצא | `וְחוֹטֵא יִלָּכֶד בָּהּ` (קהלת ז:כו) | [equivalent] |  |
 | קהלת ז:כו | Dialogue 51 | *sinništu … šuttatu* | אישה – … שוחה | `וּמוֹצֶא אֲנִי מַר מִמָּוֶת אֶת הָאִשָּׁה אֲשֶׁר הִיא מְצוֹדִים וַחֲרָמִים לִבָּהּ` (קהלת ז:כו) | [equivalent] | The woman as a hunter's trap. |
@@ -1904,4 +1909,4 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | — | Fables F+10 | *ellā šullumā* | טהורים, שלמים | — | [equivalent] | Unblemished offerings (the Bible's `תָּמִים`, reserved here). |
 | — | Fables F+19 | *ašallal* | אשלול | — | [cognate] | *šalālu* / `שָׁלַל`. |
 | — | Fables 21 | *pīra* | הפיל | — | [cognate] | *pīru* / `פִּיל` (post-biblical). |
-| — | Man and his God 131 | {d}udug sig₅ ka?-e en-nu-uĝ₃ ak maškim mu-un-da-an-tab | רוּחַ־מָגֵן מעולה, נוצרת פה?, נציב, צירף אליו; | — | divergence | בלודלול I 45–46 רוח־המגן ואלת־המגן עוזבות; כאן הן ניתנות. |
+| — | Man and his God 131 | {d}udug sig₅ ka?-e en-nu-uĝ₃ ak maškim mu-un-da-an-tab | רוּחַ־מָגֵן מעולה, נוֹצֶרֶת פֶּה?, נציב, צירף אליו; | — | divergence | בלודלול I 45–46 רוח־המגן ואלת־המגן עוזבות; כאן הן ניתנות. |

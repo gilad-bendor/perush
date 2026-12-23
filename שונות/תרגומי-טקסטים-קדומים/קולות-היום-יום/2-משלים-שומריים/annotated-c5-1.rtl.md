@@ -236,8 +236,8 @@
 <!-- proverb 5.34 -->
 ### B11
 `ab₂ u₃-nu-tud-⸢da⸣-gin₇ amar-za nu-me-a mi-ni-ib-⸢kiĝ₂-kiĝ₂⸣-e-en`
-> כפרה שלא ילדה – את עגלך שאיננו את מחפשת ומחפשת.
-- **פירוק:** `ab₂` ("כפרה"); `u₃-nu-tud-⸢da⸣-gin₇` – tud "to give birth" + *nu-* + *-gin₇* ("שלא ילדה"); `amar-za` – amar "calf" + "שלך" ("עגלך"); `nu-me-a` – me "to be" + *nu-* ("שאיננו"); `mi-ni-ib-⸢kiĝ₂-kiĝ₂⸣-e-en` – kiĝ₂ "to seek", מוכפל, *-en* ("מחפשת ומחפשת").
+> כפרה שלא ילדה – את עגלך שאיננו את מחפשת.
+- **פירוק:** `ab₂` ("כפרה"); `u₃-nu-tud-⸢da⸣-gin₇` – tud "to give birth" + *nu-* + *-gin₇* ("שלא ילדה"); `amar-za` – amar "calf" + "שלך" ("עגלך"); `nu-me-a` – me "to be" + *nu-* ("שאיננו"); `mi-ni-ib-⸢kiĝ₂-kiĝ₂⸣-e-en` – kiĝ₂ "to seek", מוכפל, *-en* ("מחפשת").
 
 <!-- proverb 5.35 -->
 ### B12

@@ -14,8 +14,8 @@
 
 ### 1
 `ud ḫul dab₅?-be₂-da-na ki-sikil-ra ba-[X]`
-> ביום הרע, בתופסו – אל העלמה […];
-- **פירוק:** `ud ḫul` – "evil day" ("ביום הרע"); `dab₅?-be₂-da-na` – dab₅ "to seize" + -da + -ani + -a ("בתופסו"); `ki-sikil-ra` – "young woman" + -ra ("אל העלמה"); `ba-[X]` – פועל אבוד
+> ביום הרע, בתופסו? – אל העלמה […];
+- **פירוק:** `ud ḫul` – "evil day" ("ביום הרע"); `dab₅?-be₂-da-na` – dab₅ "to seize" + -da + -ani + -a ("בתופסו?"); `ki-sikil-ra` – "young woman" + -ra ("אל העלמה"); `ba-[X]` – פועל אבוד
 
 ### 2
 `munus sag₉-ga ki-sikil ḫe₂-du₇-ra igi ḫul ba-[X]`
@@ -31,14 +31,14 @@
 
 ### 4
 `ama gan ama dumu tur ĝiš-bur?-re ba-an-[X]`
-> את האם היולדת, אם ילדים קטנים – הפח […];
-- **פירוק:** `ama gan` – "childbearing mother" ("האם היולדת"); `ama dumu tur` – "small child" ("אם ילדים קטנים"); `ĝiš-bur?-re` – "snare" ("הפח"); `ba-an-[X]` – פועל אבוד
+> את האם היולדת, אם ילדים קטנים – הפח? […];
+- **פירוק:** `ama gan` – "childbearing mother" ("האם היולדת"); `ama dumu tur` – "small child" ("אם ילדים קטנים"); `ĝiš-bur?-re` – "snare" ("הפח?"); `ba-an-[X]` – פועל אבוד
 - **הערות:** *ama gan* כבירידת אִינַנָּה 230. האשה מתה בעוד ילדיה קטנים.
 
 ### 5
 `ab₂ sig₇-ga šilam bar-šu-ĝal₂ gakkul?-gin₇ bi₂-in-[X]`
-> את הפרה הרעננה, הפרה המניקה, בעלת־הנכסים – כגיגית־תסיסה […];
-- **פירוק:** `ab₂ sig₇-ga` – "cow", sig₇ "green, fresh" ("הפרה הרעננה"); `šilam` – "milk cow" ("הפרה המניקה"); `bar-šu-ĝal₂` – הלמה "loud-voiced?"; כבהוראות שורופך 220 ("בעלת־הנכסים"); `gakkul?-gin₇` – "fermenting vat" ("כגיגית־תסיסה"); `bi₂-in-[X]` – פועל אבוד
+> את הפרה הרעננה, הפרה המניקה, בעלת־הנכסים – כגיגית־תסיסה? […];
+- **פירוק:** `ab₂ sig₇-ga` – "cow", sig₇ "green, fresh" ("הפרה הרעננה"); `šilam` – "milk cow" ("הפרה המניקה"); `bar-šu-ĝal₂` – הלמה "loud-voiced?"; כבהוראות שורופך 220 ("בעלת־הנכסים"); `gakkul?-gin₇` – "fermenting vat" ("כגיגית־תסיסה?"); `bi₂-in-[X]` – פועל אבוד
 
 ### 6
 `{m}na-wi-ir-tum šilam bar-šu-ĝal₂ gakkul-gin₇ bi₂-in-[X]`
@@ -69,8 +69,8 @@
 
 ### 11
 `uĝ₃ daĝal-še u₁₁-u₈ im-ma-an-šub nam? mu-un-[X X]`
-> על העם הרחב "אוּ־אָה" הוטל; גורל? […];
-- **פירוק:** `uĝ₃ daĝal-še` – "people", "wide" + -še₃ ("על העם הרחב"); `u₁₁-u₈` – קריאת אבל ("אוּ־אָה"); `im-ma-an-šub` – šub "to throw", ḫamṭu ("הוטל"); `nam?` ("גורל?")
+> על העם הרחב "אוּ־אָה" הושלך; גורל? […];
+- **פירוק:** `uĝ₃ daĝal-še` – "people", "wide" + -še₃ ("על העם הרחב"); `u₁₁-u₈` – קריאת אבל ("אוּ־אָה"); `im-ma-an-šub` – šub "to throw", ḫamṭu ("הושלך"); `nam?` ("גורל?")
 
 ### 12
 `(gloss: a)akkil KI? gu₃-«{ĝiš}»kiri₆ šen-šen-gin₇ ba-an-KU?`
@@ -102,13 +102,13 @@
 
 ### 17
 `ama er₂-ra KA X sag₃-sag₃-ge NI NU? GABA sig₇-ga AN šu […]`
-> אִמּוֹת הדמעות … … מכות ומכות, … … חזה רענן … יד […];
-- **פירוק:** `ama er₂-ra` – "mother", "tears" ("אִמּוֹת הדמעות"); `sag₃-sag₃-ge` – sag₃ "to strike", מוכפל ("מכות ומכות"); `GABA sig₇-ga` – "breast", "fresh"? ("חזה רענן"); `šu` ("יד")
+> אִמּוֹת הדמעות … … המכות ומכות, … … חזה רענן … יד […];
+- **פירוק:** `ama er₂-ra` – "mother", "tears" ("אִמּוֹת הדמעות"); `sag₃-sag₃-ge` – sag₃ "to strike", מוכפל ("המכות ומכות"); `GABA sig₇-ga` – "breast", "fresh"? ("חזה רענן"); `šu` ("יד")
 
 ### 18
 `šir₃ saĝ X DI inim dug₃-ga-ke₄-e-ne`
-> אומרי השיר … …, בעלי הדבר הטוב,
-- **פירוק:** `šir₃` – "song" ("השיר"); `saĝ X DI` – אינו נקרא; `inim dug₃-ga-ke₄-e-ne` – "good word" + -ak + -ene ("בעלי הדבר הטוב")
+> השיר, הראש … … של בעלי הדבר הטוב,
+- **פירוק:** `šir₃` – "song" ("השיר"); `saĝ` – "head" ("הראש"); `X DI` – אינו נקרא; `inim dug₃-ga-ke₄-e-ne` – "good word" + -ak + -ene ("של בעלי הדבר הטוב")
 
 ### 19
 `i-lu šag₄-ne-⸢ša₄?⸣ ki-šar₂-ra ib₂-ši-kur₂-ru-a`
@@ -119,7 +119,7 @@
 
 ### 20
 `in-sag₉ IM X bi₂-ib₂-gi₄-a re šir₃-eš₂ mu-un-na-ab?-[be₂]`
-> – נאה היא! – … השיבו, ההם, שיר אומרים לה:
+> – נאה היא! – … השיבו, ההם, שיר [אומרים] לה:
 - **פירוק:** `in-sag₉` – "to be beautiful" ("נאה היא"); `bi₂-ib₂-gi₄-a re` – gi₄ "to answer" + -a, re "that" ("השיבו, ההם"); `šir₃-eš₂ mu-un-na-ab?-[be₂]` – "song", e "to say", marû, -na- ("שיר אומרים לה")
 
 ### 21
@@ -130,8 +130,8 @@
 
 ### 22
 `na₄ [X X] gu₂-a kud-da sa₂ nu-mu-un-pad₃ u₂-gu-e mu-un-de₅`
-> אשר אבן […] *מצווארה נגדעה* – עצה לא מצאה, אבדה;
-- **פירוק:** `na₄` – "stone" ("אבן"); `gu₂-a kud-da` – "neck", kud "to cut" + -a ("מצווארה נגדעה"); `sa₂ nu-mu-un-pad₃` – sa₂ "counsel", pad₃ "to find", nu- ("עצה לא מצאה"); `u₂-gu-e mu-un-de₅` – u₂-gu de₂ "to be lost" ("אבדה")
+> אשר אבן […] *מצווארה נגדעה* – עצה לא מצאה, אָבְדָה;
+- **פירוק:** `na₄` – "stone" ("אבן"); `gu₂-a kud-da` – "neck", kud "to cut" + -a ("מצווארה נגדעה"); `sa₂ nu-mu-un-pad₃` – sa₂ "counsel", pad₃ "to find", nu- ("עצה לא מצאה"); `u₂-gu-e mu-un-de₅` – u₂-gu de₂ "to be lost" ("אָבְדָה")
 
 ### 23
 `ur₂ dam-⸢ma?⸣-na-ka ud nu-sud-su₃-ra₂ i-si-iš nu-til-la re`
@@ -147,6 +147,7 @@
 `nin-diĝir ki aĝ₂-ĝa₂-a-ni ĝi₆-par₃-še₃ la-ba-ni-in-kur₉-ra re`
 > אשר הַנִּין־דִּינְגִּיר האהובה שלה אל הַגִּיפָּר לא נכנסה – ההיא!
 - **פירוק:** `nin-diĝir` – כוהנת ("הַנִּין־דִּינְגִּיר"); `ki aĝ₂-ĝa₂-a-ni` – "beloved" + -ani ("האהובה שלה"); `ĝi₆-par₃-še₃` – בית הכוהנת ("אל הַגִּיפָּר"); `la-ba-ni-in-kur₉-ra` – kur₉ "to enter", nu- + -a ("לא נכנסה"); `re` ("ההיא")
+- **הערות:** *-ani* "שלה" או "שלו"; ETCSL: "his beloved", כוהנתו של נִינוּרְתָּה (24).
 
 ### 26
 `eme₅ dam-še₃ mu-ni-pad₃-da niĝ₂-de₂-a-še₃ šu nu-mu-un-gid₂-de₂`
@@ -160,24 +161,24 @@
 
 ### 28
 `nam-gu-la sag₉-ga im-ma-an-ed₃-de₃ i-lu mu-un-na-ab-be₂ e-ne`
-> הגדוּלה הנאה יורדת; נהי הוא אומר לה.
-- **פירוק:** `nam-gu-la sag₉-ga` – nam-gu-la "greatness" ("הגדוּלה הנאה"); `im-ma-an-ed₃-de₃` – ed₃ "to go down", marû ("יורדת"); `i-lu mu-un-na-ab-be₂` – "lament", e, marû, -na- ("נהי … אומר לה"); `e-ne` ("הוא")
+> הגדוּלה הנאה *יורדת*; נהי הוא אומר לה.
+- **פירוק:** `nam-gu-la sag₉-ga` – nam-gu-la "greatness" ("הגדוּלה הנאה"); `im-ma-an-ed₃-de₃` – ed₃ "to go down or up", marû ("יורדת"); `i-lu mu-un-na-ab-be₂` – "lament", e, marû, -na- ("נהי … אומר לה"); `e-ne` ("הוא")
 
 ### 29
 `ama ugu-ni-ir ud zalag ba-da-ḫe₂-ši a₂-kar₂ mu-un-na-si`
-> לאמה יולדתה אור היום המאיר חָשַׁךְ; כלים הוא ממלא לה;
-- **פירוק:** `ama ugu-ni-ir` – "mother", ugu "to give birth" + -ani + -ra ("לאמה יולדתה"); `ud zalag` – "bright day" ("אור היום המאיר"); `ba-da-ḫe₂-ši` – "to become dark" ("חָשַׁךְ"); `a₂-kar₂ mu-un-na-si` – "implement", si "to fill", -na- ("כלים הוא ממלא לה")
+> לְאִמָּהּ הורתה היום המאיר חָשַׁךְ; כלים מילא לה;
+- **פירוק:** `ama ugu-ni-ir` – "mother", ugu "to give birth" + -ani + -ra ("לְאִמָּהּ הורתה"); `ud zalag` – "bright day" ("היום המאיר"); `ba-da-ḫe₂-ši` – "to become dark" ("חָשַׁךְ"); `a₂-kar₂ mu-un-na-si` – "implement", si "to fill", -na-, ḫamṭu ("כלים מילא לה")
 - **הקבלה:** [equivalent] `אֻמְלְלָה יֹלֶדֶת הַשִּׁבְעָה נָפְחָה נַפְשָׁהּ` (ירמיהו טו:ט) – האם השכולה; ההמשך שם מדבר על שמשה, שבאה "בעוד יומם".
 
 ### 30
 `ḫal-ḫal-bi si pad ak-a-bi zag-la mu-un-na-ak-e`
-> את חלקיו ההם, אשר קרניהם שבורות, … עושה לה;
-- **פירוק:** `ḫal-ḫal-bi` – "share" + -bi ("חלקיו ההם"); `si pad ak-a-bi` – "horn", pad "to break", ak + -a ("אשר קרניהם שבורות"); `zag-la` – לא ידוע; `mu-un-na-ak-e` – ak "to do", marû, -na- ("עושה לה")
+> את החלקים ההם, אשר קרניהם שבורות, … עושה לה;
+- **פירוק:** `ḫal-ḫal-bi` – "share" + -bi ("החלקים ההם"); `si pad ak-a-bi` – "horn", pad "to break", ak + -a ("אשר קרניהם שבורות"); `zag-la` – לא ידוע; `mu-un-na-ak-e` – ak "to do", marû, -na- ("עושה לה")
 
 ### 31
 `zi-bi igi-ni ab-ta-e₃ su ḫul-bi zil-zil-le`
-> חייה ההם מעיניה יצאו; הבשר הרע מתקלף ומתקלף;
-- **פירוק:** `zi-bi` – "life, breath" + -bi ("חייה ההם"); `igi-ni ab-ta-e₃` – "eye, face", e₃ "to go out", -ta- ("מעיניה יצאו"); `su ḫul-bi` – "flesh", "evil" ("הבשר הרע"); `zil-zil-le` – zil "to strip, peel", מוכפל, marû ("מתקלף ומתקלף")
+> החיים ההם מעיניה יצאו; הבשר הרע ההוא מתקלף ומתקלף;
+- **פירוק:** `zi-bi` – "life, breath" + -bi ("החיים ההם"); `igi-ni ab-ta-e₃` – "eye, face", e₃ "to go out", -ta- ("מעיניה יצאו"); `su ḫul-bi` – "flesh", "evil" + -bi ("הבשר הרע ההוא"); `zil-zil-le` – zil "to strip, peel", מוכפל, marû ("מתקלף ומתקלף")
 
 ### 32
 `[X] erin₂? im-ri-a-bi ba-da-X […] BI [X X]`
@@ -244,8 +245,8 @@
 
 ### 44
 `šu-ni? ⸢ba?⸣-an?-dab₅-be₂-eš šag₄-bi [X] mu-un-ra`
-> בידו? תופסים אותו; הלב ההוא […] מחץ;
-- **פירוק:** `šu-ni?` – "hand" + -ani ("בידו?"); `⸢ba?⸣-an?-dab₅-be₂-eš` – dab₅ "to seize", 3 רבים ("תופסים אותו"); `šag₄-bi` ("הלב ההוא"); `mu-un-ra` – ra "to strike" ("מחץ")
+> בידו? תופסים אותו; את הלב ההוא […] מחץ;
+- **פירוק:** `šu-ni?` – "hand" + -ani ("בידו?"); `⸢ba?⸣-an?-dab₅-be₂-eš` – dab₅ "to seize", 3 רבים ("תופסים אותו"); `šag₄-bi` ("את הלב ההוא"); `mu-un-ra` – ra "to strike" ("מחץ")
 
 ### 45
 `[X]-a-ni u₂-a ab-ta-an-kud zi-ni [X] ab-da-ra-ra`
@@ -254,13 +255,13 @@
 
 ### 46
 `[X X] ab₂-gin₇ ib₂-e₃ lu₂ TUG₂ dam? nu-tuku-tuku`
-> […] כפרה יצא; איש אשר בגד?, אשה? – אין לו ואין לו;
-- **פירוק:** `ab₂-gin₇` – "cow" ("כפרה"); `ib₂-e₃` – e₃ "to go out" ("יצא"); `lu₂` ("איש"); `TUG₂` – אולי "garment" ("בגד?"); `dam? nu-tuku-tuku` – "spouse", tuku, nu-, מוכפל ("אשה? – אין לו ואין לו")
+> […] כְּפָרָה יצא; איש אשר בגד?, אשה? – אין לו ואין לו;
+- **פירוק:** `ab₂-gin₇` – "cow" ("כְּפָרָה"); `ib₂-e₃` – e₃ "to go out" ("יצא"); `lu₂` ("איש"); `TUG₂` – אולי "garment" ("בגד?"); `dam? nu-tuku-tuku` – "spouse", tuku, nu-, מוכפל ("אשה? – אין לו ואין לו")
 
 ### 47
 `[X X]-bi bi₂-ib₂-mur₁₀-e er₂ am₃-ši-še₈-še₈`
-> […] הוא לובש, דמעות עליה הוא בוכה ובוכה:
-- **פירוק:** `[X X]-bi bi₂-ib₂-mur₁₀-e` – mur₁₀ "to dress", marû ("הוא לובש"); `er₂ am₃-ši-še₈-še₈` – "tears", še₈ "to weep", מוכפל, -ši- ("דמעות עליה הוא בוכה ובוכה")
+> […] הוא לובש, דמעות עליה הוא בוכה:
+- **פירוק:** `[X X]-bi bi₂-ib₂-mur₁₀-e` – mur₁₀ "to dress", marû ("הוא לובש"); `er₂ am₃-ši-še₈-še₈` – "tears", še₈ "to weep", marû, -ši- ("דמעות עליה הוא בוכה")
 
 ### 48
 `[X X] MU X TUG₂? GA DU? me-am₃ ga-mu-ri-in-pad₃`
@@ -292,8 +293,8 @@
 
 ### 53
 `UL X A IGI-ĝu₁₀ sud-aĝ₂ kal-la-ĝu₁₀ me-am₃ ga-mu-ri-in-pad₃`
-> … … … …, *נוגה* יקר שלי – היכן? אמצאך נא!
-- **פירוק:** `UL X A IGI-ĝu₁₀` – אינם נקראים; `sud-aĝ₂ kal-la-ĝu₁₀` – "brilliance", "precious" + -ĝu₁₀ ("נוגה יקר שלי"); `me-am₃ ga-mu-ri-in-pad₃` ("היכן? אמצאך נא")
+> … … … …־שלי, *נוגה* יקר שלי – היכן? אמצאך נא!
+- **פירוק:** `UL X A IGI-ĝu₁₀` – אינם נקראים, + -ĝu₁₀ ("…־שלי"); `sud-aĝ₂ kal-la-ĝu₁₀` – "brilliance", "precious" + -ĝu₁₀ ("נוגה יקר שלי"); `me-am₃ ga-mu-ri-in-pad₃` ("היכן? אמצאך נא")
 - **הערות:** אותו תואר עצמו שניתן לאב בקינה עליו, 4.
 
 ### 54
@@ -310,7 +311,7 @@
 `gu₄-ud-gu₄-ud šu il₂-il₂-i ma?-li-li-bi-ĝu₁₀ me-am₃ ga-mu-ri-in-pad₃`
 > המדלגת ומדלגת, המרימה ומרימה יד, *המשתובבת* שלי – היכן? אמצאך נא!
 - **פירוק:** `gu₄-ud-gu₄-ud` – "to jump", מוכפל ("המדלגת ומדלגת"); `šu il₂-il₂-i` – "hand", il₂ "to raise", מוכפל ("המרימה ומרימה יד"); `ma?-li-li-bi-ĝu₁₀` – "frolicking?" + -ĝu₁₀ ("המשתובבת שלי"); `me-am₃ ga-mu-ri-in-pad₃` ("היכן? אמצאך נא")
-- **הערות:** סוף הרשימה הוא תנועה: מי שדילגה ורקדה.
+- **הערות:** סוף הרשימה הוא תנועה: מי שדילגה.
 - **הקבלה:** [equivalent] `מְדַלֵּג עַל הֶהָרִים מְקַפֵּץ עַל הַגְּבָעוֹת` (שיר השירים ב:ח) – האהוב המדלג; מוטיב משותף.
 
 ### 57
@@ -344,14 +345,14 @@
 
 ### 62
 `{d}utu kur-ta ud zalag ḫa-ra-ta-e₃ a sig₉-ga KA?-e`
-> אוּתוּ מן הארץ אור יום מאיר לך יוציא, מים צלולים …!
-- **פירוק:** `{d}utu` ("אוּתוּ"); `kur-ta` – "netherworld; mountain" + -ta ("מן הארץ"); `ud zalag` ("אור יום מאיר"); `ḫa-ra-ta-e₃` – e₃ "to go/bring out", ḫa- + -ra- "to you" ("לך יוציא"); `a sig₉-ga` – "clear water" ("מים צלולים"); `KA?-e` – פועל שאינו נקרא
-- **הערות:** כנגד 29: לאם "אור היום המאיר חשך", ולבת, ששמה "המאירה", יזרח אור במקום שהיא בו. *kur* הוא גם "ההר" שממנו זורחת השמש.
+> אוּתוּ מן הארץ יום מאיר לך יוציא, מים צלולים …!
+- **פירוק:** `{d}utu` ("אוּתוּ"); `kur-ta` – "netherworld; mountain" + -ta ("מן הארץ"); `ud zalag` ("יום מאיר"); `ḫa-ra-ta-e₃` – e₃ "to go/bring out", ḫa- + -ra- "to you" ("לך יוציא"); `a sig₉-ga` – "clear water" ("מים צלולים"); `KA?-e` – פועל שאינו נקרא
+- **הערות:** כנגד 29: לאם "היום המאיר חָשַׁךְ", ולבת, ששמה "המאירה", יזרח אור במקום שהיא בו. *kur* הוא גם "ההר" שממנו זורחת השמש.
 
 ### 63
 `{d}nin-kur-ra-ke₄ ḫe₂-da-ši-DU? gu₂-zu ḫe₂-eb₂-il₂-e`
-> נִינְכּוּרָה עמך *תעמוד*, את צווארך תישא!
-- **פירוק:** `{d}nin-kur-ra-ke₄` – אלה ("נִינְכּוּרָה"); `ḫe₂-da-ši-DU?` – אולי gub "to stand", -da- "with" ("עמך תעמוד"); `gu₂-zu ḫe₂-eb₂-il₂-e` – "neck", il₂ "to raise", ḫe₂- ("את צווארך תישא")
+> נִינְכּוּרָה עִמָּךְ *תעמוד*, את צווארך תישא!
+- **פירוק:** `{d}nin-kur-ra-ke₄` – אלה ("נִינְכּוּרָה"); `ḫe₂-da-ši-DU?` – אולי gub "to stand", -da- "with" ("עִמָּךְ תעמוד"); `gu₂-zu ḫe₂-eb₂-il₂-e` – "neck", il₂ "to raise", ḫe₂- ("את צווארך תישא")
 
 ### 64
 `ud gig za-ra ma-ra-ni-ib-gi₄-a re an-ur₂ ḫe₂-eb₂-gi₄`
@@ -360,8 +361,8 @@
 
 ### 65
 `gal₅-la₂ šu-ni ma-ra-an-de₆-a aš₂ ḫul-bi ḫe₂-en-dug₄?`
-> על שֵׁד־גַּלָּה, אשר את ידו נשא אליך – קללה רעה תיאמר!
-- **פירוק:** `gal₅-la₂` ("שֵׁד־גַּלָּה"); `šu-ni ma-ra-an-de₆-a` – "hand" + -ani, de₆ "to carry" + -a, -ra- ("אשר את ידו נשא אליך"); `aš₂ ḫul-bi` – "curse", "evil" ("קללה רעה"); `ḫe₂-en-dug₄?` – dug₄, ḫe₂- ("תיאמר")
+> על שֵׁד־גַּלָּה, אשר את ידו נשא אליך – קללתו הרעה תיאמר?!
+- **פירוק:** `gal₅-la₂` ("שֵׁד־גַּלָּה"); `šu-ni ma-ra-an-de₆-a` – "hand" + -ani, de₆ "to carry" + -a, -ra- ("אשר את ידו נשא אליך"); `aš₂ ḫul-bi` – "curse", "evil" + -bi ("קללתו הרעה"); `ḫe₂-en-dug₄?` – dug₄, ḫe₂- ("תיאמר?")
 
 ### 66
 `ki-sikil dug₃ la-la-na gud-gin₇ nu₂-a re i-lu-zu ⸢gig⸣-ga-am₃`
