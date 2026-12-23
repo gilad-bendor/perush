@@ -243,7 +243,7 @@ for _f, _l in _ADD.items():
 for _k in [k for k in RESERVED_H if '(קדוש|' in k]:      # the cognate itself: *qadištu* (wisdom, everyday voices)
     RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš|qudduš|qašd|qadd?iš']   # and *quddušu* "holy" (SI2 28)
 # gates tested on eBL's normalized spelling (Round 12 run 5): the row (by a fragment of its regex), its further licences
-for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], '(רחם|רחמים': [r'tayy[aā]r|rēm\b|\brē'], '(אוב|אובות': [r'kašš[aā]p'], '(שוחה|': [r'atm[uû]|atw'], '(רשת|': [r'sapār'], '(גבול|': [r'puluk'], '(ברך|': [r'kar[uū]b'], '(דמות|דמותה|': [r'ug[aā]r'], 'שנער|': [r'b[aā]bil'],
+for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], '(רחם|רחמים': [r'tayy[aā]r|rēm\b|\brē'], '(אוב|אובות': [r'kašš[aā]p'], '(שוחה|': [r'atm[uû]|atw'], '(רשת|': [r'sapār'], '(גבול|': [r'puluk'], '(ברך|': [r'kar[uū]b'], '(דמות|דמותה|': [r'ug[aā]r'], 'שנער|': [r'b[aā]bil'], 'אהב|אוהב': [r'ru.?ūm'], '(לוח|': [r'lēʾu'], '(גן|': [r'kid[iī]n'],
                '(מחה|': [r'pas[aā]s|pusus'], '(ארך|': [r'ar[aā]k|urrik'], '(דוד|דודי|': [r'habt'], 'שוב' + E: [r'gur-gur']}.items():
     for _k in [k for k in RESERVED_H if _f in k]:
         RESERVED_H[_k] = RESERVED_H[_k] + _l
@@ -387,7 +387,7 @@ def form_checks(key):
                 bad.append(f'{k}: an empty lacuna is `[…]`, not `[ ]`')
             ws = [w for w in re.split(r'[\s־]+', re.sub(r'[\[\](),.;:!?–"…]', ' ', h)) if re.search(r'[א-ת]', w)]
             voc = [w for w in ws if NIQQUD.search(w)]
-            if len(ws) >= 5 and not re.search(r'aššur-bāni|šamaš-šuma|tēr', srcd.get(k, '')) and len(voc) > 0.6 * len(ws):
+            if len(ws) >= 5 and not (k.split('.')[0] in EBL and re.search(r'= [A-ZĒŠṢṬḪÂĀ]', kt.tsv_all(key)[1][k]['lem'])) and len(voc) > 0.6 * len(ws):
                 bad.append(f'{k}: {len(voc)} of {len(ws)} words vocalized: write plene, unvocalized (names, traps, ambiguous words only)')
             t = fold(srcd.get(k, ''))
             hs = re.sub(r'[\[\]⟨⟩"]', '', strip(FN.sub('', h)))
