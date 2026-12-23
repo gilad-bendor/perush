@@ -22,6 +22,14 @@
                                               in its note). A joined manuscript's line is named with its fragment, as
                                               `tlh2md.py lines` prints it (`{5} Vs. 2′`); a label TLHdig repeats even so
                                               takes `#n` (`{1} 1′#2` = the 2nd such line). (2026-10-25)
+  hittite_tools.py comp-wit KEY [--write]     fill the composite's witness column: every other manuscript of the CTH folder is
+                                              aligned to the composite sign by sign (in order), each line put beside the row
+                                              it shares most signs with. The Akkadian version of a bilingual is not touched:
+                                              its lines stand, set by hand, in an 8th column, `akk`.
+  hittite_tools.py comp-score KEY             per §: the preserved signs of the lead and of every aligned witness (the lead
+                                              rule's evidence); the §s that end in the composite against every witness's own
+                                              rulings; and every sign of a row that stands outside [ ] though neither the
+                                              lead line nor a line beside it has it (2026-12-23, Round 12 run 3)
   hittite_tools.py verify [KEY…] [--strict]
   hittite_tools.py build [KEY…]               translation-<KEY>.rtl.md + each project's translation.rtl.md
   hittite_tools.py grep '<regex>' [--all]     the unvocalized `>` lines of the Hittite texts (--all: every corpus)
@@ -315,9 +323,9 @@ def read_comp(key):
         for r in csv.reader(f, delimiter="\t"):
             if not r or r[0].startswith("#") or r[0] == "label":
                 continue
-            r += [""] * (7 - len(r))
+            r += [""] * (8 - len(r))
             out.append({"label": r[0].strip(), "sec": r[1].strip(), "ms": r[2].strip(), "mslines": r[3].strip(),
-                        "text": r[4].strip(), "wit": r[5].strip(), "note": r[6].strip()})
+                        "text": r[4].strip(), "wit": r[5].strip(), "note": r[6].strip(), "akk": r[7].strip()})
     return out
 
 
@@ -351,6 +359,10 @@ def rows(key):
                     st, lab = wtn.split(":", 1)
                     for ln in find_lines(cth, st.strip(), lab)[:1]:
                         mss.append((st.strip(), full_label(ln), ln["text"]))
+            for part in [x.strip() for x in r["akk"].split(";") if x.strip()]:  # the Akkadian version of a bilingual
+                st, lab = part.split(":", 1)
+                for ln in find_lines(cth, st.strip(), lab)[:1]:
+                    mss.append(("Akk. " + st.strip(), full_label(ln), ln["text"]))
             out.append({"label": r["label"], "sec": r["sec"], "hl": r["sec"], "sectitle": r["sec"], "text": r["text"],
                         "words": words, "mss": mss, "tr": "", "trlang": "", "note": r["note"]})
     _DATA[key] = out
@@ -1132,6 +1144,9 @@ def cmd_selftest():
 
 
 # ---------------------------------------------------------------- composites
+AKK_VERSION = {"HA": ("KBo 10.1",), "TP": ("KBo 71.215+",)}  # whole tablets in Akkadian (HT's stands on the same tablet, lg="Akk")
+
+
 def cmd_comp_init(key, ms, a, b, sec):
     cth = UNITS[key][4]
     L = tlh_ms(cth, ms)
@@ -1170,7 +1185,7 @@ def cmd_comp_check(key):
         if found and " ".join(found) != r["text"] and not r["note"]:
             print(f"{r['label']}: text differs from {r['ms']} {r['mslines']} without a note\n    C: {r['text']}\n    T: {' '.join(found)}")
             bad += 1
-        for wtn in [x.strip() for x in r["wit"].split(";") if x.strip()]:
+        for wtn in [x.strip() for x in (r["wit"] + ";" + r["akk"]).split(";") if x.strip()]:
             st, _, lab = wtn.partition(":")
             hit = find_lines(cth, st.strip(), lab)
             if not hit:
@@ -1181,6 +1196,118 @@ def cmd_comp_check(key):
                 bad += 1
     print(f"{key}: {len(labs)} composite rows, {bad} problem(s)")
     return bad == 0
+
+
+_SIGN = re.compile(r"[-\s=.˽]+")
+
+
+def signs(text, keep_restored=True):
+    """A line's signs, normalized (accents and marks off); `keep_restored=False` drops what stands inside [ ]."""
+    if not keep_restored:
+        text = re.sub(r"\[[^\]]*\]", lambda m: " " if " " in m.group(0) else "-", "\u0000" + text)
+        text = re.sub(r"\u0000[^\[\]]*\]", "", text)  # a line that opens inside a break
+        text = re.sub(r"\[[^\]]*$", "", text).replace("\u0000", "")
+    t = flat(text).translate(_FOLD).replace("{", "-").replace("}", "-")
+    return [x for x in _SIGN.split(t) if x and x not in ("x", "¶") and not re.fullmatch(r"[()x.,?〈〉]+", x)]
+
+
+def comp_align(key):
+    """{(stem, line index): [row indices, the best first]} – every manuscript of the CTH folder against the composite."""
+    cth = UNITS[key][4]
+    R = read_comp(key)
+    S, own = [], []
+    for i, r in enumerate(R):
+        for x in signs(r["text"]):
+            S.append(x)
+            own.append(i)
+    out = {}
+    for f in sorted(glob.glob(os.path.join(SRC, "TLHdig", cth, "*.xml"))):
+        stem = os.path.basename(f)[:-4]
+        W, wown = [], []
+        L = tlh_ms(cth, stem)
+        for j, ln in enumerate(L):
+            if ln["lg"] == "Akk" or stem in AKK_VERSION.get(key, ()):
+                continue
+            for x in signs(ln["text"]):
+                W.append(x)
+                wown.append(j)
+        hits = {}
+        for a, b, n in difflib.SequenceMatcher(None, S, W, autojunk=False).get_matching_blocks():
+            if n < 2:
+                continue
+            for k in range(n):
+                hits.setdefault(wown[b + k], {}).setdefault(own[a + k], 0)
+                hits[wown[b + k]][own[a + k]] += 1
+        for j, h in hits.items():
+            best = sorted(h, key=lambda i: (-h[i], i))
+            out[(stem, j)] = [i for i in best if i == best[0] or h[i] >= max(2, h[best[0]] / 3)]
+    return R, out
+
+
+def cmd_comp_wit(key, write=False):
+    cth = UNITS[key][4]
+    R, al = comp_align(key)
+    wit = {i: [] for i in range(len(R))}
+    lead = {(r["ms"], p.strip()) for r in R for p in r["mslines"].split(" + ")}
+    for (stem, j), rowsi in sorted(al.items(), key=lambda x: (x[0][0], x[0][1])):
+        ln = tlh_ms(cth, stem)[j]
+        if (stem, full_label(ln)) in lead:
+            continue
+        for i in rowsi:
+            wit[i].append(f"{stem}:{full_label(ln)}")
+    p = os.path.join(pdir(key), UNITS[key][3])
+    out, i = [], 0
+    for l in open(p, encoding="utf-8").read().split("\n"):
+        if l and not l.startswith("#") and not l.startswith("label\t"):
+            c = l.split("\t")
+            c += [""] * (7 - len(c))
+            c[5] = "; ".join(wit[i])
+            l = "\t".join(c).rstrip("\t") if len(c) > 7 and not "".join(c[7:]).strip() else "\t".join(c)
+            i += 1
+        out.append(l)
+    if write:
+        open(p, "w", encoding="utf-8").write("\n".join(out))
+    print(f"{key}: {sum(1 for i in wit if wit[i])} of {len(R)} rows have a witness" + (" (written)" if write else ""))
+
+
+def cmd_comp_score(key):
+    cth = UNITS[key][4]
+    R, al = comp_align(key)
+    secs = list(dict.fromkeys(r["sec"] for r in R))
+    last = {r["sec"]: i for i, r in enumerate(R)}
+    tab = {s: {} for s in secs}
+    for (stem, j), ri in al.items():
+        s = R[ri[0]]["sec"]
+        tab[s][stem] = tab[s].get(stem, 0) + len(signs(tlh_ms(cth, stem)[j]["text"], False))
+    for s in secs:
+        lead = ", ".join(dict.fromkeys(r["ms"] for r in R if r["sec"] == s))
+        best = sorted(tab[s].items(), key=lambda x: -x[1])
+        flag = "" if not best or best[0][0] == lead or tab[s].get(lead, 0) == best[0][1] else "  <-- not the fullest"
+        print(f"§{s}: lead {lead}{flag} | " + ", ".join(f"{a} {n}" for a, n in best[:5]))
+    print("\nRulings of the witnesses against the composite's §s:")
+    ends = set(last.values())
+    for stem in sorted({k[0] for k in al}):
+        extra, n = [], 0
+        for j, ln in enumerate(tlh_ms(cth, stem)):
+            if ln["par"] and (stem, j) in al:
+                n += 1
+                if not any(i in ends for i in al[(stem, j)]):
+                    extra.append(f"{full_label(ln)} (after {R[al[(stem, j)][0]]['label']})")
+        print(f"  {stem}: {n} aligned rulings; inside a § of ours: {', '.join(extra) or 'none'}")
+    print("\nSigns outside [ ] that no line beside the row has:")
+    bad = 0
+    for i, r in enumerate(R):
+        have = []
+        for p in r["mslines"].split(" + "):
+            have += [x for ln in find_lines(cth, r["ms"], p) for x in signs(ln["text"], False)]
+        for (stem, j), ri in al.items():
+            if i in ri or i - 1 in ri or i + 1 in ri:
+                have += signs(tlh_ms(cth, stem)[j]["text"], False)
+        miss = [x for x in signs(r["text"], False) if x not in have]
+        if miss:
+            bad += 1
+            print(f"  {r['label']}: {' '.join(miss)}   | {r['text']}")
+    print(f"{bad} row(s)")
 
 
 # ---------------------------------------------------------------- build
@@ -1282,6 +1409,10 @@ def main():
         return cmd_comp_init(*rest[:5])
     if cmd == "comp-check" and rest:
         sys.exit(0 if cmd_comp_check(rest[0]) else 1)
+    if cmd == "comp-wit" and rest:
+        return cmd_comp_wit(rest[0], "--write" in a)
+    if cmd == "comp-score" and rest:
+        return cmd_comp_score(rest[0])
     if cmd == "verify":
         sys.exit(0 if verify(rest, "--strict" in a) else 1)
     if cmd == "build":
