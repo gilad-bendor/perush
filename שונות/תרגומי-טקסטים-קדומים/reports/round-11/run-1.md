@@ -1,6 +1,6 @@
 # Round 11, run 1 – the Rigveda, Book 5, whole
 
-Child session `Round11/Run1: the Rigveda, Book 5`, branch `translation-round-11-run-1`; 2026-12-22 22:51 – 2026-12-23 ≈ 06:45 UTC,
+Child session `Round11/Run1: the Rigveda, Book 5`, branch `translation-round-11-run-1`; 2026-12-22 22:51 – 2026-12-23 ≈ 06:30 UTC,
 outside the time ranges by the user's waiver, one agent at a time. Candidate `iran-india-04`. Model: Book 4 (Round 10 run 1).
 
 ## Done
