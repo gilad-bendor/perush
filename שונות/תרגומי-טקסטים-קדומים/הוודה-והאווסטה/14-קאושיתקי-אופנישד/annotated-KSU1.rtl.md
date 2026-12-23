@@ -55,7 +55,7 @@
 ### 1.1.7a
 `tam ha uvāca brahma arhaḥ asi gotamaiḥ yaḥ na mānam upāgāḥ ehi vi eva tvā jñapayiṣyāmi iti`
 > הוא אמר לו: "ראוי לִבְרַהְמַן אתה, גָּאוּטַמָה, שלא באת אל היוהרה. בוא, אודיע לך."
-- **פירוק:** `tam ha uvāca` ("הוא אמר לו"); `brahma arhaḥ` – brahma-arha- "ראוי לנוסח" ("ראוי לִבְרַהְמַן"); `asi` ("אתה"); `gotamaiḥ` – (*gautama*, פנייה) ("גָּאוּטַמָה"); `yaḥ` ("ש־"); `na` ("לא"); `mānam` – mā́na- "יוהרה, גאווה" ("אל היוהרה"); `upāgāḥ` – upa-√gā, אאוריסט 2 יחיד ("באת"); `ehi` ("בוא"); `vi` ("–"); `eva` ("–"); `tvā` ("לך"); `jñapayiṣyāmi` – vi-√jñā, גורם, עתיד 1 יחיד ("אודיע").
+- **פירוק:** `tam ha uvāca` ("הוא אמר לו"); `brahma arhaḥ` – brahma-arha- "ראוי לִבְרַהְמַן" ("ראוי לִבְרַהְמַן"); `asi` ("אתה"); `gotamaiḥ` – (*gautama*, פנייה) ("גָּאוּטַמָה"); `yaḥ` ("ש־"); `na` ("לא"); `mānam` – mā́na- "יוהרה, גאווה" ("אל היוהרה"); `upāgāḥ` – upa-√gā, אאוריסט 2 יחיד ("באת"); `ehi` ("בוא"); `vi` ("–"); `eva` ("–"); `tvā` ("לך"); `jñapayiṣyāmi` – vi-√jñā, גורם, עתיד 1 יחיד ("אודיע").
 - **תרגומים:** הְיוּם: "Worthy of sacred knowledge (brahma) are you, O Gautama, who have gone not unto conceit. Come! I will cause you to understand" – ה־DCS כותב *gotamaiḥ* (לא ברור); הנוסח המקובל *gautama* (פנייה). *Gautama* `גָּאוּטַמָה` (`../renderings.md` §11.4).
 
 ## הירח ושאלתו (1.2.1–1.2.10) [הְיוּם 1.2]
@@ -138,7 +138,7 @@
 `saḥ etam deva yānam pathinam āpadya agni lokam āgacchati saḥ vāyu lokam saḥ varuṇa lokam saḥ indra lokam sa prajāpati lokam saḥ brahma lokam`
 > משעלה על דרך־האֵלִים הזאת, הוא בא אֶל עולם האש, אֶל עולם הרוח, אֶל עולם וַרוּנָה, אֶל עולם אִינְדְּרָה, אֶל עולם פְּרַגָ'אפַּתִי, אֶל עולם בְּרַהְמַן.
 - **פירוק:** `saḥ` ("הוא"); `etam` ("הזאת"); `deva yānam` – deva-yāna- "דרך האלים" ("דרך־האֵלִים"); `pathinam` – pathin- "דרך" ("–"); `āpadya` – ā-√pad, בינוני עבר מוחלט ("משעלה על"); `agni lokam` ("אל עולם האש"); `āgacchati` ("הוא בא"); `vāyu lokam` ("אל עולם הרוח"); `varuṇa lokam` ("אל עולם וַרוּנָה"); `indra lokam` ("אל עולם אִינְדְּרָה"); `prajāpati lokam` ("אל עולם פְּרַגָ'אפַּתִי"); `brahma lokam` ("אל עולם בְּרַהְמַן").
-- **תרגומים:** הְיוּם: "Having entered upon this Devayana path, he comes to the world of Agni (Fire), then to the world of Vayu (Wind), then to the world of Varuna, then to the world of Indra, then to the world of Prajapati, then to the world of Brahma", ובהערתו: נוסח A מוסיף "ואז אל עולם השמש". *brahmaloka* `עולם הנוסח` (`../renderings.md` §5.8). האש והרוח – העברית כבאַיְתַרֵיָה (`אש`, `רוח`): עולמות של איתנים.
+- **תרגומים:** הְיוּם: "Having entered upon this Devayana path, he comes to the world of Agni (Fire), then to the world of Vayu (Wind), then to the world of Varuna, then to the world of Indra, then to the world of Prajapati, then to the world of Brahma", ובהערתו: נוסח A מוסיף "ואז אל עולם השמש". *brahmaloka* `עולם בְּרַהְמַן` (`../renderings.md` §5.8). האש והרוח – העברית כבאַיְתַרֵיָה (`אש`, `רוח`): עולמות של איתנים.
 - **הערות:** **דרך האֵלִים** (*devayāna*): לעומת "דרך האבות", שמובילה דרך הירח בחזרה לארץ. העולמות הם תחנות בעלייה, ממה שקרוב (האש) אל העליון.
 
 ### 1.3.2a
@@ -159,7 +159,7 @@
 > בְּרַהְמָא אומר לו: "רוצו אליו בכבודי! הוא הגיע אל הנהר וִיגַ'רָה; הוא לא יזקין."
 - **פירוק:** `tam` ("לו"); `brahmā` – brahmán- (זכר: האל) ("בְּרַהְמָא"); `āha` ("אומר"); `abhidhāvata` – abhi-√dhāv, ציווי 2 רבים ("רוצו אליו"); `mama yaśasā` ("בכבודי"); `vijarām vai ayam nadīm prāpat` – pra-√āp, אאוריסט ("הוא הגיע אל הנהר וִיגַ'רָה"); `na vai ayam jarayiṣyati` – √jr̥̄, עתיד ("הוא לא יזקין"); `iti` ("–").
 - **תרגומים:** הְיוּם: "To him Brahma says: 'Run ye to him! With my glory, verily, he has reached the river Vijara ('Ageless'). He, verily, will not grow old.'" – *yaśas* `תהילה` בטַיְתִּירִיָּה; כאן "בכבודי" (`יקרי`?) – *yaśas* `תהילה` היה מחייב "בתהילתי": העברית `בכבודי` מסמנת פיצול; ראו `project.md`.
-- **הערות:** **בְּרַהְמָא** – האל, היושב על היצוע (1.5.25a) – לעומת `עולם בְּרַהְמַן`, הנייטרי. הקורא יראה ששתי הצורות שונות.
+- **הערות:** **בְּרַהְמָא** – האל, היושב על היצוע (1.5.25a) – לעומת בְּרַהְמַן, הנייטרי, ששמו בשם העולם הזה, בעיטור, בריח ובטעם. שתי הצורות קרובות גם בסנסקריט, ורק הסיומת מבחינה ביניהן: *brahmā* הוא מי שיושב ומדבר, *brahma* הוא מה שנכנס בבא.
 
 ## עיטור בְּרַהְמַן; האגם והנהר (1.4.1–1.4.14) [הְיוּם 1.4]
 
@@ -245,7 +245,7 @@
 `saḥ āgacchati ilyam vṛkṣam`
 > הוא בא אל העץ אִילְיָה.
 - **פירוק:** `saḥ āgacchati` ("הוא בא"); `ilyam vṛkṣam` ("אל העץ אִילְיָה").
-- **הערות:** [מקבילה: KSU1 1.4.4a] – התבנית "הוא בא אל X; ריח/טעם/תהילה/זוהר בְּרַהְמַן נכנס בו".
+- **הערות:** [מקבילה: KSU1 1.4.4a] – התבנית "הוא בא אל X; ריח/טעם/כבוד/זוהר בְּרַהְמַן נכנס בו".
 
 ### 1.5.2a
 `tam brahma gandhaḥ praviśati`
@@ -455,8 +455,8 @@
 
 ### 1.7.1a
 `yaju udaraḥ sāma śirāḥ asau ṛc mūrtiḥ avyayaḥ saḥ brahma iti vijñeyaḥ ṛṣiḥ brahma mayaḥ iti`
-> "אמרת־הזבח – בטנו, הנעימה – ראשו, הפסוק – צורתו; הוא, שאינו פוחת – ‘בְּרַהְמַן’ – כך יש להבינו; החוזה, העשוי מן בְּרַהְמַן."
-- **פירוק:** `yaju udaraḥ` – yajur-udara- ("אמרת־הזבח – בטנו"); `sāma śirāḥ` ("הנעימה – ראשו"); `asau` ("הוא"); `ṛc mūrtiḥ` – r̥ṅ-mūrti- ("הפסוק – צורתו"); `avyayaḥ` – a-vyaya- "שאינו כלה" ("שאינו פוחת"); `saḥ` ("–"); `brahma` ("בְּרַהְמַן"); `iti` ("–"); `vijñeyaḥ` – vi-√jñā, גֵּרוּנְדִּיב ("כך יש להבינו"); `ṛṣiḥ` ("החוזה"); `brahma mayaḥ` – brahma-maya- ("העשוי מן בְּרַהְמַן"); `iti` ("–").
+> "אמרת־הזבח – בטנו, הנעימה – ראשו, הפסוק – צורתו; הוא, שאינו פוחת – ‘בְּרַהְמַן’ – כך יש להבינו; החוזה, העשוי מִבְּרַהְמַן."
+- **פירוק:** `yaju udaraḥ` – yajur-udara- ("אמרת־הזבח – בטנו"); `sāma śirāḥ` ("הנעימה – ראשו"); `asau` ("הוא"); `ṛc mūrtiḥ` – r̥ṅ-mūrti- ("הפסוק – צורתו"); `avyayaḥ` – a-vyaya- "שאינו כלה" ("שאינו פוחת"); `saḥ` ("–"); `brahma` ("בְּרַהְמַן"); `iti` ("–"); `vijñeyaḥ` – vi-√jñā, גֵּרוּנְדִּיב ("כך יש להבינו"); `ṛṣiḥ` ("החוזה"); `brahma mayaḥ` – brahma-maya- ("העשוי מִבְּרַהְמַן"); `iti` ("–").
 - **תרגומים:** הְיוּם: "Having the Yajus as his belly, having the Saman as his head, Having the Rig as his form, yonder Imperishable 'Is Brahma!' Thus is he to be discerned – The great seer, consisting of the Sacred Word (brahma-maya)", ובהערתו: הקטע מן 1.6.8a עד כאן חסר בכתבי יד אחדים, "וכנראה הוא שרבוב". *mūrti* `גוש` (אַיְתַרֵיָה); כאן "צורה, גוף" – פיצול לפי הקשר. *-maya* `העשוי מ־` (§11.37). *avyaya* `שאינו פוחת` (`../renderings.md` §11.39; `הבלתי־כלה` שמור ל־*akṣara*).
 
 ### 1.7.2a

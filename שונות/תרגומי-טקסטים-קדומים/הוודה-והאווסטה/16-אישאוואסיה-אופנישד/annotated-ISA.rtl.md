@@ -110,8 +110,8 @@
 
 ### 8a
 `sa paryagāc chukram akāyam avraṇam asnāviraṃ śuddham apāpaviddham`
-> הוא הקיף (הכל) – הבוהק, חסר־הגוף, חסר־הפצע, חסר־הגידים, הטהור, שלא ננקב ברע;
-- **פירוק:** `saḥ` ("הוא"); `paryagāt` – pari-√gā "להקיף", אאוריסט 3 יחיד ("הקיף"); `śukram` – śukrá- "בוהק" ("הבוהק"); `akāyam` – a-kāya- ("חסר־הגוף"); `avraṇam` – a-vraṇa- "בלי פצע" ("חסר־הפצע"); `asnāviram` – a-snāvira- "בלי גידים" ("חסר־הגידים"); `śuddham` – śuddhá- ("הטהור"); `apāpaviddham` – a-pāpa-viddha- "שלא נוקב ברע" ("שלא ננקב ברע").
+> הוא הקיף (הכל) – הבוהק, חסר־הגוף, חסר־הפצע, חסר־הגידים, הנקי, שלא ננקב ברע;
+- **פירוק:** `saḥ` ("הוא"); `paryagāt` – pari-√gā "להקיף", אאוריסט 3 יחיד ("הקיף"); `śukram` – śukrá- "בוהק" ("הבוהק"); `akāyam` – a-kāya- ("חסר־הגוף"); `avraṇam` – a-vraṇa- "בלי פצע" ("חסר־הפצע"); `asnāviram` – a-snāvira- "בלי גידים" ("חסר־הגידים"); `śuddham` – śuddhá- ("הנקי"); `apāpaviddham` – a-pāpa-viddha- "שלא נוקב ברע" ("שלא ננקב ברע").
 - **תרגומים:** הְיוּם: "He has environed. The bright, the bodiless, the scatheless, The sinewless, the pure (suddha), unpierced by evil (a-papa-viddha)!" – כמונו. *pāpá* `רע`; `חטא` שמור ל־*pāpmán* (`../renderings.md` §11.44).
 - **הערות:** **המין משתנה:** *saḥ* (זכר) – ואחריו תארים בנייטרי (*śukram* …): מה שהיה "הוא" נעשה "זה" באמצע המשפט.
 

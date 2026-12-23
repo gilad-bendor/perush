@@ -87,7 +87,7 @@ Drafted from the Sanskrit with DCS, Monier-Williams and the commentary ascribed 
 **Splits to settle or record**
 - *gati* `יעד` 1.8–1.9, 4.x / BAU 4.3.32 `מטרה`. *puṇḍarīka* `לוטוס` 1.6.7, 8.1.1 / BAU `לוטוס לבן`. *pāda* `רבע` 3.18, 4.5–4.8 / BAU 4.1 `רגל`. *saṃstāva* 1.8.5–7 `משובח כ־` / BAU 4.2.3 `מקום־השבח המשותף`.
 - *sam-√pad* `התאחד עם` 6.8, 8.6.3d / `משופע ב־` 8.2 / `נשלם` 5.1, 8.11.3f. *sattva* `המהות` 7.26.2 / MUU `הבהירות`. *citta* `תשומת־לב` 7.5 / PRU, SVU `תודעה`. *smara* 7.13 / KSU 2.4. *cakṣus, śrotra* power / organ 5.13, 8.12.4.
-- *vi-√jñā* `הבין` / `הכיר` 7.13.1d, 8.6.3a, 8.11.1a / `הבחין` 1.2. *śuddha* `נקי` ch. 5, 7.26 / ISA, SVU `טהור`. *vadha*. *tīrtha* 8.15.1 / BAU 6.2.7. *nis-√sthā* 6.9.1 / 7.20. *upa-√tap* `הציק` 3.16 / *upatāpin* `חולה` 6.15, 8.4. *śrī* `תפארת` ch. 2–3 / AB `הצלחה`.
+- *vi-√jñā* `הבין` / `הכיר` 7.13.1d, 8.6.3a, 8.11.1a / `הבחין` 1.2. *śuddha* `נקי` (ch. 5, 7.26, and since §11.70 ISA, SVU, MUU, KU 4.15), *śuci* `טהור` (8.15.1b). *vadha*. *tīrtha* 8.15.1 / BAU 6.2.7. *nis-√sthā* 6.9.1 / 7.20. *upa-√tap* `הציק` 3.16 / *upatāpin* `חולה` 6.15, 8.4. *śrī* `תפארת` ch. 2–3 / AB `הצלחה`.
 - *lokadvāra* `דלת העולם` 2.24, 8.6.5 (C1), with *dvārapa* `שומר־הדלת` 3.13. *āvartate* `שב` 4.15, 8.15 / BAU 6.2.15 `שיבה`.
 **Hebrew words that carry two lemmas:** `השפע` *bhūman* / *maghavan* (7.23, 8.9); `זכה ב־` √*ji* / *abhi-√sidh* (7.4.3) / *samaśnute*; `פתח` *kha*, *suṣi*, *bila*; `כבוד` *yaśas* / *arhā*; `הזיכרון` *smara* / *smṛti*; `אחוז` *ātta* 8.12 / `אוחז` *abhyātta* 3.14.
 **Names:** Caikitāyana `צַ'יְקִיטָאיַנָה` 1.8 / BAU Caikitāneya `צַ'יְקִיטָאנָה` (C1); Uṣasti 1.10 / Uṣasta BAU 3.4; Ara 8.5 / Āra KSU 1.3; the melody Gāyatra 2.11 / AB; *brahman* / Brahmā in 8.5.3g.
