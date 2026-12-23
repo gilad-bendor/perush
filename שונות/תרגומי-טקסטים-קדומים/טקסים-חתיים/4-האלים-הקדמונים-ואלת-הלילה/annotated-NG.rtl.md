@@ -2,7 +2,7 @@
 
 נוסח הבסיס: `composite-NG.tsv` מתוך TLHdig 0.3: הלוח KUB 29.4+ מוביל לכל אורכו (הלוח הראשון; הקולופון אומר "לא תם"), וההשלמות בסוגריים הן של TLHdig לפי המקבילים KBo 34.79+ ו־KUB 12.23+. היחידה היא **שורת הלוח**, לא המשפט: משפטים רבים נמשכים מעבר לסוף השורה. מספרי הסעיפים שלנו, לפי הקווים החוצים של הלוח. אין לטקסט מהדורה מודרנית פתוחה, ולכן אין כאן שורת "תרגומים": במקום קשה כתוב "קריאתנו".
 
-כוהן מסביר מה עושים כאשר אדם שיש לו בית לאֵלַת הלילה רוצה לבנות לה בית שני. עושים לה פסל זהב, בגדים וכלים, מושכים אותה בדרכים של צמר ושמן מכל קצות העולם, מבקשים ממנה "לחלק את אֵלוּתה", ולבסוף מכתימים בדם את הפסל, את הקיר ואת הכלים, והם נעשים קדושים.
+כוהן מסביר מה עושים כאשר אדם שיש לו בית לאֵלַת הלילה רוצה לבנות לה בית שני. עושים לה פסל זהב, בגדים וכלים, מושכים אותה, בצמר אדום ובשמן, מכל קצות העולם, מבקשים ממנה "לחלק את אֵלוּתה", ולבסוף מכתימים בדם את הפסל, את הקיר ואת הכלים, והם נעשים קדושים.
 
 רשימות הציוד, הבגדים והלחמים מלאות מלים שפירושן אינו ידוע. מלה כזאת נשארת בתעתיק מנוקד, בלי הערה בכל פעם; הפירוק אומר איזה סוג של דבר היא, כשהדבר ידוע. שמות הטקסים (אוּלִיחִי, זוּרְקִי, שַׁרְלַתִּי, דוּפְּשָׁחִי, קֶלְדִּי, טוּחַלְזִי, אֶנוּמַשִּׁי) חוריים או לוויים, ומבוארים בהופעתם הראשונה.
 
@@ -16,18 +16,18 @@
 > כֹּה (אומר) כוהן אֵלַת הַלַּיְלָה: כשאדם,
 - **פירוק:** `UM-MA` – UMMA "thus (says)" (Akk.; F10) ("כה"); `{LÚ}SANGA ŠA DINGIR ⸢GE₆⸣` – {LÚ}SANGA "priest" + ŠA DINGIR GE₆ "of the Deity of the Night" ("כוהן אֵלַת הַלַּיְלָה"); `ma-a-an-za` – mān "when, if" + -za ("כש"); `an-tu-u-wa-aḫ-⸢ḫa⸣-aš` – antuwaḫḫa- "person", nom. ("אדם").
 - **נוסחים:** KBo 34.79+: "[כה (אומר) מתת־אֵל־הסערה …] בבל, ואוּלִיפִּי, כוהן אֵלַת הלילה".
-- **הערות:** DINGIR GE₆, "האֵל / האֵלה של הלילה". בחתית אין מין דקדוקי, והסופר כותב רק "אֵל". הלשון הנקבית כאן נשענת על שורה 24.3, שבה פונים אליה בצורת נקבה אכדית, "(העיר) שאת אוהבת"; אבל מכינים לה גם בגדי אשה וגם בגדי איש (8.3, 8.7).
+- **הערות:** DINGIR GE₆, "האֵל / האֵלה של הלילה". בחתית אין הבחנה בין זכר לנקבה, והסופר כותב רק "אֵל". הלשון הנקבית כאן נשענת על שורה 24.3, שבה פונים אליה בצורת נקבה אכדית, "(העיר) שאת אוהבת"; אבל מכינים לה גם בגדי אשה וגם בגדי איש (8.3, 8.7).
 - **הערת שוליים:** בחתית אין הבדל בין "אֵל" ל"אֵלה". תורגם "אֵלַת הלילה" כי בשורה 24.3 פונים אליה בצורת נקבה; אבל לפסל שלה מכינים גם בגדי אשה וגם בגדי איש (§ 8).
 
 ### 1.2
 `ku-e-da-ni ŠA É DINGIR GE₆ ŠA DINGIR GE₆ ki-ša-ri ú-ez-zi-ma-za-kán`
-> לבית כלשהו של אֵלַת הַלַּיְלָה, של אֵלַת הַלַּיְלָה, נעשה (שייך), ויבוא (הדבר),
-- **פירוק:** `ku-e-da-ni` – kui- "some, whichever", d.-l. ("כלשהו"); `ŠA É DINGIR GE₆` – ŠA É DINGIR GE₆ "of a house of the Deity of the Night" ("לבית … של אֵלַת הַלַּיְלָה"); `ŠA DINGIR GE₆` – ŠA DINGIR GE₆ "of the Deity of the Night" ("של אֵלַת הַלַּיְלָה"); `ki-ša-ri` – kiš- "become", pres. 3sg mp. ("נעשה"); `ú-ez-zi-ma-za-kán` – uwa- "come", pres. 3sg + -ma ("ויבוא").
+> לבית כלשהו של אֵלַת הַלַּיְלָה, של אֵלַת הַלַּיְלָה, נעשה (שייך), ובא (הדבר)
+- **פירוק:** `ku-e-da-ni` – kui- "some, whichever", d.-l. ("כלשהו"); `ŠA É DINGIR GE₆` – ŠA É DINGIR GE₆ "of a house of the Deity of the Night" ("לבית … של אֵלַת הַלַּיְלָה"); `ŠA DINGIR GE₆` – ŠA DINGIR GE₆ "of the Deity of the Night" ("של אֵלַת הַלַּיְלָה"); `ki-ša-ri` – kiš- "become", pres. 3sg mp. ("נעשה"); `ú-ez-zi-ma-za-kán` – uwa- "come", pres. 3sg + -ma ("ובא").
 - **הערות:** קריאתנו: אדם ש"נעשה לבית" האֵלה, כלומר הבית הוא באחריותו. הלוח חוזר על שם האֵלה פעמיים; המקביל KBo 34.79+ כתוב באותו אופן.
 
 ### 1.3
 `ma-a-an a-pé-e-ez IŠ-TU É DINGIR GE₆ pa-ra-a ta-ma-i É DINGIR GE₆`
-> שמן הבית ההוא של אֵלַת הַלַּיְלָה עוד בית אחר של אֵלַת הַלַּיְלָה
+> שֶׁמִּן הבית ההוא של אֵלַת הַלַּיְלָה עוד בית אחר של אֵלַת הַלַּיְלָה
 - **פירוק:** `ma-a-an` – mān "when, that" ("ש"); `a-pé-e-ez` – apā- "that", abl. ("ההוא"); `É DINGIR GE₆` – É DINGIR GE₆ "the house of the Deity of the Night" ("של אֵלַת הַלַּיְלָה"); `pa-ra-a` – parā "further, forth" ("עוד"); `ta-ma-i` – tamai- "other" ("אחר"); `É DINGIR GE₆` – É DINGIR GE₆ "the house of the Deity of the Night" ("של אֵלַת הַלַּיְלָה").
 - **הערות:** בית האֵלה החדש "נבנה הלאה" מן הישן, כבת מן האם. גם האֵלה עצמה תצא מן הבית הקודם אל החדש ותישאר בשניהם (21).
 
@@ -50,7 +50,7 @@
 - **פירוק:** `{LÚ.MEŠ}SIMUG.A-ma` – {LÚ}SIMUG.A "smith", pl. + -ma ("הנפחים"); `DINGIR-LAM` – DINGIR-LAM "the deity", acc. ("הָאֵלָה"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("מזהב"); `i-en-zi` – iya- "make, do", pres. 3pl ("עושים"); `A-NA DINGIR-LIM-ma` – ANA DINGIR-LIM "to the deity" + -ma ("ולָאֵלָה").
 - **הקבלה:** [divergence] ↔ `הַפֶּסֶל נָסַךְ חָרָשׁ וְצֹרֵף בַּזָּהָב יְרַקְּעֶנּוּ` (ישעיהו מ:יט) – אותה מלאכה עצמה. הנביא עוצר אצל הצורף ולועג; הטקסט החתי מראה מה חשבו העושים: הזהב הוא רק ההתחלה.
 - **הערות:** הפסל נקרא פשוט "האֵלה": "הנפחים את האֵלה עושים". אין הבדל בלשון בין הפסל לבין מי ששוכנת בו, אבל דרוש טקס של ימים כדי שתבוא אליו.
-- **הערת שוליים:** השווה ישעיהו מ:יט, הלעג לעושי הפסל. כאן מדברים העושים עצמם: הנפחים יוצקים את הזהב, אבל האֵלה צריכה עוד לבוא אל הפסל, בטקס שנמשך ימים.
+- **הערת שוליים:** השווה ישעיהו מ:יט, הלעג לעושי הפסל. כאן מדברים העושים עצמם: הנפחים עושים אֵלה של זהב, אבל האֵלה צריכה עוד לבוא אל הפסל, בטקס שנמשך ימים.
 
 ### 2.2
 `a-ni-u-ur-še-et ma-aḫ-ḫa-an na-an a-ni-ia-u-wa-an-zi`
@@ -84,8 +84,8 @@
 
 ### 2.7
 `na-aš i-ia-u-an-zi QA-TAM-MA ša-ra-a ti-it-ta-nu-wa-an-zi`
-> גם אותם לעשות – כך הם מעמידים.
-- **פירוק:** `i-ia-u-an-zi` – iya- "make", inf. ("לעשות"); `QA-TAM-MA` – QĀTAMMA "so" ("כך"); `ti-it-ta-nu-wa-an-zi` – tittanu- "set up", with šarā, pres. 3pl ("מעמידים").
+> ואותם, לעשותם, כך הם מעמידים.
+- **פירוק:** `na-aš` – nu + =aš "them" ("ואותם"); `i-ia-u-an-zi` – iya- "make", inf. ("לעשותם"); `QA-TAM-MA` – QĀTAMMA "so" ("כך"); `ti-it-ta-nu-wa-an-zi` – tittanu- "set up", with šarā, pres. 3pl ("מעמידים").
 
 
 ## § 3 – השמשה ששמה פִּירִינְקִיר
@@ -94,7 +94,7 @@
 `1 AŠ.ME KÙ.SI₂₂ ŠA 1 GÍN ŠUM-ŠU {D}*pí*-ri-in-kir 1 LI.DUR KÙ.SI₂₂`
 > שמשה אחת של זהב, של שקל אחד, שמה פִּירִינְקִיר; טבור אחד של זהב;
 - **פירוק:** `AŠ.ME` – AŠ.ME "sun-disk" ("שמשה"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("של זהב"); `GÍN` – GÍN "shekel" ("שקל אחד"); `ŠUM-ŠU` – ŠUMU "name" + -ŠU "its" (Akk.) ("שמה"); `{D}*pí*-ri-in-kir` – {D}Pirinkir ("פירינקיר"); `LI.DUR` – LI.DUR "navel" ("טבור"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("של זהב").
-- **הערות:** לתכשיט יש שם של אֵלה: שמשה קטנה של זהב, של שקל אחד, היא פִּירִינְקִיר. בהמשך מקריבים לה לבדה, על הגג, כשכוכב הערב מופיע (15–17).
+- **הערות:** לתכשיט יש שם של אֵלה: שמשה קטנה של זהב, של שקל אחד, היא פִּירִינְקִיר. בהמשך מקריבים לה לבדה, על הגג, כשכוכב "מזנק" (15–17).
 
 ### 3.2
 `1-NU-TIM pur-ki-iš KÙ.SI₂₂ na-at IŠ-TU {NA₄}KÁ.DINGIR.RA ti-ia-an-te-eš`
@@ -103,15 +103,15 @@
 
 ### 3.3
 `na-aš A-NA {LÚ.MEŠ}SIMUG.A a-ni-u-ur-še-et {LÚ}SANGA lam-*ni*-ia-zi`
-> ולנפחים – את המעשה שלהם הכוהן נוקב.
-- **פירוק:** `A-NA {LÚ.MEŠ}SIMUG.A` – ANA "to" + {LÚ}SIMUG.A "smith", pl. ("ולנפחים"); `a-ni-u-ur-še-et` – aniur "ritual work, prescribed form" + =šet "its" ("המעשה שלהם"); `{LÚ}SANGA` – {LÚ}SANGA "priest" ("הכוהן"); `lam-*ni*-ia-zi` – lamniya- "name, specify", pres. 3sg ("נוקב").
+> ואותם – את המעשה שלהם – לנפחים הכוהן נוקב.
+- **פירוק:** `na-aš` – nu + =aš "them", the ornaments ("ואותם"); `A-NA {LÚ.MEŠ}SIMUG.A` – ANA "to" + {LÚ}SIMUG.A "smith", pl. ("לנפחים"); `a-ni-u-ur-še-et` – aniur "ritual work, prescribed form" + =šet "its" ("המעשה שלהם"); `{LÚ}SANGA` – {LÚ}SANGA "priest" ("הכוהן"); `lam-*ni*-ia-zi` – lamniya- "name, specify", pres. 3sg ("נוקב").
 - **הקבלה:** [equivalent] ↔ `אֵת תַּבְנִית הַמִּשְׁכָּן וְאֵת תַּבְנִית כָּל כֵּלָיו` (שמות כה:ט) – גם שם האומנים עובדים לפי תבנית שנמסרה.
 - **הערות:** לא האומן מחליט איך האֵלה נראית: הכוהן "נוקב", מפרש, והנפח מבצע.
 
 ### 3.4
 `EGIR-an iš-ga-ra-an-ta-ia-aš-ši ŠA KÙ.BABBAR KÙ.SI₂₂ {NA₄}ZA.GÌN`
-> ומאחור קבועות להם – של כסף, זהב, ספיר,
-- **פירוק:** `EGIR-an` – āppan "behind" (EGIR) ("ומאחור"); `iš-ga-ra-an-ta-ia-aš-ši` – iškarant- "stuck on, fixed", part. pl. + =šši "to it" ("קבועות להם"); `ŠA KÙ.BABBAR` – ŠA "of" + KÙ.BABBAR "silver" ("של כסף"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `{NA₄}ZA.GÌN` – {NA₄}ZA.GÌN "lapis lazuli" ("ספיר").
+> ומאחור קבועות לה – של כסף, זהב, ספיר,
+- **פירוק:** `EGIR-an` – āppan "behind" (EGIR) ("ומאחור"); `iš-ga-ra-an-ta-ia-aš-ši` – iškarant- "stuck on, fixed", part. pl. + =šši "to it" (the disk) ("קבועות לה"); `ŠA KÙ.BABBAR` – ŠA "of" + KÙ.BABBAR "silver" ("של כסף"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `{NA₄}ZA.GÌN` – {NA₄}ZA.GÌN "lapis lazuli" ("ספיר").
 
 ### 3.5
 `{NA₄}GUG {NA₄}KÁ.DINGIR.RA {NA₄}DUḪ.ŠÚ.A {NA₄}NÍR {*NA₄*}AŠ.NU₁₁.GAL`
@@ -128,7 +128,7 @@
 
 ### 4.1
 `2 TU-U-DÌ-IT-TUM AN.BAR KÙ.SI₂₂ GAR.RA 2 GAG AN.BAR 2 ḫal-wa-né-eš KÙ.BABBAR`
-> שתי כבנות של ברזל, מצופות זהב; שתי יתדות של ברזל; שני ריטונים של כסף;
+> שתי כְּבֵנוֹת של ברזל, מצופות זהב; שתי יתדות של ברזל; שני ריטונים של כסף;
 - **פירוק:** `TU-U-DÌ-IT-TUM` – TUDITTUM "dress-pin, pectoral" (Akk.) ("כבנות"); `AN.BAR` – AN.BAR "iron" ("של ברזל"); `KÙ.SI₂₂ GAR.RA` – KÙ.SI₂₂ "gold" + GAR.RA "overlaid" ("מצופות זהב"); `GAG` – GAG "peg" ("יתדות"); `AN.BAR` – AN.BAR "iron" ("של ברזל"); `ḫal-wa-né-eš` – ḫalwani- "rhyton" ("ריטונים"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("של כסף").
 
 ### 4.2
@@ -247,13 +247,13 @@
 
 ### 7.2
 `⸢1 kat-ta-an˽ti-ia-an⸣-na-aš 1 pé-ra-an˽⸢pé-e⸣-d[u-na-aš ]x`
-> *כלי־הנחה* אחד, *כלי־נשיאה קדימה* […]
-- **פירוק:** `kat-ta-an˽ti-ia-an⸣-na-aš` – kattan tiyannaš "(thing) for setting down" ("כלי־הנחה"); `pé-ra-an˽⸢pé-e⸣-d[u-na-aš` – peran pedunaš "(thing) for carrying before" ("כלי־נשיאה קדימה").
+> כלי אחד *להנחה למטה*, כלי אחד *לנשיאה קדימה* […]
+- **פירוק:** `kat-ta-an˽ti-ia-an⸣-na-aš` – kattan tiyannaš "(thing) for setting down" ("להנחה למטה"); `pé-ra-an˽⸢pé-e⸣-d[u-na-aš` – peran pedunaš "(thing) for carrying before" ("לנשיאה קדימה").
 
 ### 7.3
 `⸢1⸣-[NU-TIM GIŠ.NÁ TUR Š]A {GIŠ}TÚG 1 x[ ] ⸢1-NU-TIM⸣ ŠA-GA-RU ZABAR`
-> [מיטה קטנה] אחת של אשכרוע; […] אחד; מערכת אחת של שָׁגָרוּ של אָרָד;
-- **פירוק:** `GIŠ.NÁ TUR` – GIŠ.NÁ "bed" + TUR "small" (restored) ("מיטה קטנה"); `Š]A {GIŠ}TÚG` – ŠA {GIŠ}TÚG "of boxwood" ("של אשכרוע"); `ŠA-GA-RU` – ŠAGARU, a bronze object (Akk.) ("שגרו"); `ZABAR` – ZABAR "bronze" ("של אָרָד").
+> [מערכת] אחת [של מיטה קטנה], של אשכרוע; […] אחד; מערכת אחת של שָׁגָרוּ של אָרָד;
+- **פירוק:** `⸢1⸣-[NU-TIM` – IŠTĒNŪTIM "one set" (Akk.; mostly restored) ("מערכת אחת"); `GIŠ.NÁ TUR` – GIŠ.NÁ "bed" + TUR "small" (restored) ("מיטה קטנה"); `Š]A {GIŠ}TÚG` – ŠA {GIŠ}TÚG "of boxwood" ("של אשכרוע"); `ŠA-GA-RU` – ŠAGARU, a bronze object (Akk.) ("שגרו"); `ZABAR` – ZABAR "bronze" ("של אָרָד").
 
 ### 7.4
 `1 ⸢QA-TÙ ZABAR ú-wa-an-na⸣-aš 1 {DUG}[ ] ⸢ZABAR⸣ 1 {URUDU}ŠEN.TUR`
@@ -283,7 +283,7 @@
 
 ### 8.3
 `1-NU-TIM TU-DÌ-IT-TUM KÙ.BABBAR ki-i ŠA MUNUS-TIM 1 TÚG 1-NU-TIM {TÚG}GÚ.È.A`
-> מערכת אחת של כבנות כסף – הללו של אשה. בגד אחד; מערכת אחת של מעיל;
+> מערכת אחת של כְּבֵנוֹת כסף – הללו של אשה. בגד אחד; מערכת אחת של מעיל;
 - **פירוק:** `1-NU-TIM` – IŠTĒNŪTIM "one set" (Akk.) ("מערכת אחת"); `TU-DÌ-IT-TUM` – TUDITTUM "dress-pin, pectoral" (Akk.) ("כבנות"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `ki-i` – kā- "this", n. pl. ("הללו"); `ŠA MUNUS-TIM` – ŠA MUNUS-TIM "of a woman" ("של אשה"); `TÚG` – TÚG "garment" ("בגד"); `1-NU-TIM` – IŠTĒNŪTIM "one set" (Akk.) ("מערכת אחת"); `{TÚG}GÚ.È.A` – {TÚG}GÚ.È.A "tunic, robe" ("מעיל").
 - **הקבלה:** [divergence] ↔ `לֹא יִהְיֶה כְלִי גֶבֶר עַל אִשָּׁה` (דברים כב:ה) – מה שהתורה אוסרת על אשה הוא כאן תלבושתה של אֵלה.
 - **הערות:** לאֵלה מכינים שתי מערכות: בגדי אשה עם כבנות, ובגדי איש עם קשת, אשפה, גרזן וסכין. השורות אינן מסבירות מדוע.
@@ -335,15 +335,15 @@
 
 ### 9.1
 `⸢lu⸣-uk-〈kat〉-ta-ma I-NA UD 2{KAM} ku-it-ma-an {D}UTU-uš nu-u-a ar-ta-ri`
-> ואילו בשחר, ביום השני, כל עוד אֵל הַשֶּׁמֶשׁ עודנו עומד,
-- **פירוק:** `⸢lu⸣-uk-〈kat〉-ta-ma` – lukkatt- "dawn, (next) morning" + -ma ("ואילו בשחר"); `UD 2{KAM}` – UD "day" + "second" ("ביום השני"); `ku-it-ma-an` – kuitman "while" ("כל עוד"); `{D}UTU-uš` – {D}UTU "the Sun-god", nom. ("אֵל הַשֶּׁמֶשׁ"); `nu-u-a` – nūwa "still" ("עודנו"); `ar-ta-ri` – ar- "stand", pres. 3sg mp. ("עומד").
-- **הערות:** *lukkatta* כאן הוא "למחרת": היום השני נמנה מן השחר, והמעשה עצמו לפני שקיעת השמש, "כל עוד אֵל השמש עומד". הטקסים של אֵלַת הלילה נעשים על סף הערב.
+> ואילו למחרת, ביום השני, כל עוד אֵל הַשֶּׁמֶשׁ עודנו עומד,
+- **פירוק:** `⸢lu⸣-uk-〈kat〉-ta-ma` – lukkatta "on the next morning" + -ma ("ואילו למחרת"); `UD 2{KAM}` – UD "day" + "second" ("ביום השני"); `ku-it-ma-an` – kuitman "while" ("כל עוד"); `{D}UTU-uš` – {D}UTU "the Sun-god", nom. ("אֵל הַשֶּׁמֶשׁ"); `nu-u-a` – nūwa "still" ("עודנו"); `ar-ta-ri` – ar- "stand", pres. 3sg mp. ("עומד").
+- **הערות:** *lukkatta* לבדו הוא "בבוקר הבא, למחרת" (TLHdig), ולא "כשעולה השחר" (12.1, 19.1, עם *mān*). המעשה עצמו נעשה לפני שקיעת השמש, "כל עוד אֵל השמש עומד", וגם רבים מן הטקסים הבאים נעשים על סף הערב.
 
 ### 9.2
 `nu a-pé-e-el IŠ-TU É EN SÍSKUR ki-i da-an-zi 1 tar-pa-la-aš SÍG SA₅`
 > מביתו שלו, של אדון הטקס, לוקחים את הללו: תַּרְפַּלָה אחת של צמר אָדֹם,
 - **פירוק:** `a-pé-e-el` – apā- "that one", gen. ("שלו"); `IŠ-TU É` – IŠTU "from" + É "house" ("מביתו"); `EN SÍSKUR` – EN SÍSKUR "the master of the ritual" ("אדון הטקס"); `ki-i` – kā- "this", n. pl. ("את הללו"); `da-an-zi` – dā- "take", pres. 3pl ("לוקחים"); `1 tar-pa-la-aš SÍG SA₅` – tarpala-, a (shaped) piece of wool + SÍG SA₅ "red wool" ("תרפלה אחת של צמר אָדֹם").
-- **הערות:** *tarpala-*, *kišri-*, *kazzarnul-*: צורות של צמר ושל בד שמביאים לכל שלב של הטקס. צמר, שמן, לחם דק ויין הם "הדרך" שבה מושכים אֵל.
+- **הערות:** *tarpala-*, *kišri-*, *kazzarnul-*: דברים עשויים צמר ובד, שלוקחים לרבים משלבי הטקס; צורתם אינה ידועה.
 
 ### 9.3
 `1 tar-pa-la-aš SÍG ZA.GÌN 1 {SÍG}ki-iš-ri-eš 1 GÍN KÙ.BABBAR 1 {GADA}kaz-za-ar-nu-ul`
@@ -377,8 +377,8 @@
 > הם נושאים, ועל הגג שָׂמִים; והם תחת הכוכבים
 - **פירוק:** `pé-e-da-an-zi` – pēda- "carry", pres. 3pl ("נושאים"); `šu-uḫ-ḫi` – šuḫḫa- "roof", d.-l. ("על הגג"); `ti-an-zi` – dai- "put", pres. 3pl ("שָׂמִים"); `ŠA-PAL MUL{ḪI.A}` – ŠAPAL "under" + MUL "star", pl. ("תחת הכוכבים").
 - **הקבלה:** [divergence] ↔ `אֲשֶׁר קִטְּרוּ עַל גַּגֹּתֵיהֶם לְכֹל צְבָא הַשָּׁמַיִם` (ירמיהו יט:יג) – הגג כמקום הפולחן לכוכבים; הנביא מגנה אותו, וכאן הוא סדר הטקס.
-- **הערות:** המים שוכבים לילה על הגג, מול הכוכבים: אֵלַת הלילה נוגעת בהם.
-- **הערת שוליים:** הגג הוא המקום שבו פוגשים את אֵלֵי השמים. ירמיהו יט:יג מתאר ומגנה את אותו נוהג: "אשר קטרו על גגותיהם לכל צבא השמים".
+- **הערות:** המים שוכבים לילה על הגג, מול הכוכבים: כנראה כדי שאֵלַת הלילה תיגע בהם.
+- **הערת שוליים:** המים לנים על הגג, מול הכוכבים. ירמיהו יט:יג מגנה נוהג דומה, פולחן לכוכבים על הגג: "אשר קטרו על גגותיהם לכל צבא השמים".
 
 ### 9.9
 `še-eš-zi nu še-ḫe-el-li-ia-aš A.A{ḪI.A}-ar ku-e-da-ni UD-ti da-an-zi`
@@ -400,7 +400,7 @@
 `ú-e-el-lu-wa-az ne-pí-ša-az ták-na-az`
 > מן הכר, מן השמים, מן הארץ
 - **פירוק:** `ú-e-el-lu-wa-az` – wellu- "meadow", abl. ("מן הכר"); `ne-pí-ša-az` – nepiš- "heaven", abl. ("מן השמים"); `ták-na-az` – tekan "earth", abl. ("מן הארץ").
-- **הערות:** אין יודעים היכן האֵלה נמצאת. לכן פותחים לה דרכים מכל מקום שבו אֵלים יכולים להיות.
+- **הערות:** כנראה אין יודעים היכן האֵלה נמצאת, ולכן פותחים לה דרכים מכל מקום שבו אֵלים יכולים להיות.
 
 
 ## § 10 – "מושכים" את האֵלה
@@ -410,14 +410,14 @@
 > ביום ההוא מושכים; ואותה, אל (הבית) הקודם,
 - **פירוק:** `⸢a⸣-pé-e-da-ni` – apā- "that", d.-l. ("ההוא"); `UD-ti` – UD "day", d.-l. ("ביום"); `ḫu-it-ti-ia-an-zi` – ḫuittiya- "draw, pull", pres. 3pl ("מושכים"); `ka-ru-ú-i-li-aš` – karuili- "former" ("הקודם").
 - **הקבלה:** [equivalent] ↔ `בְּחַבְלֵי אָדָם אֶמְשְׁכֵם בַּעֲבֹתוֹת אַהֲבָה` (הושע יא:ד) – אותו פועל, בכיוון הפוך: שם האל מושך את העם אליו בחבלים, כאן בני האדם מושכים אליהם אֵלה.
-- **הערות:** *ḫuittiya-*, "למשוך", הוא המעשה המרכזי בטקס: מניחים רצועת צמר אדום ועליה שמן, וקוראים לאֵלה לבוא בה.
-- **הערת שוליים:** "למשוך" אֵלה: מניחים לה דרך של צמר אדום ושמן, והיא באה בה. בהושע יא:ד האל הוא המושך: "בחבלי אדם אמשכם, בעבותות אהבה".
+- **הערות:** *ḫuittiya-*, "למשוך", הוא המעשה המרכזי בטקס: "בצמר אדום ובשמן טוב" (9.10), מכל הדרכים.
+- **הערת שוליים:** "מושכים" את האֵלה בצמר אדום ובשמן, מכל דרך שבה היא עשויה לבוא. בהושע יא:ד האל הוא המושך: "בחבלי אדם אמשכם, בעבותות אהבה".
 
 ### 10.2
 `A-NA É DINGIR-LIM an-da ḫu-it-ti-ia-an-zi nu-uš-ša-an ú-li-ḫi-in`
 > אֶל בית הָאֵלָה, פנימה מושכים. ואת הָאוּלִיחִי
 - **פירוק:** `A-NA É DINGIR-LIM` – ANA É DINGIR-LIM "to the deity's house" ("אל בית הָאֵלָה"); `an-da` – anda "in(to)" ("פנימה"); `ḫu-it-ti-ia-an-zi` – ḫuittiya- "draw, pull", pres. 3pl ("מושכים"); `ú-li-ḫi-in` – uliḫi- (Hurr.), a woollen cult object, acc. ("הָאוּלִיחִי").
-- **הערות:** *uliḫi-*: חפץ קטן של צמר, שם חורי. קושרים אותו אל האֵלה, ובו היא עוברת מבית לבית. את האֵלה עצמה אפשר לשאת בחתיכת צמר.
+- **הערות:** *uliḫi-*: חפץ קטן של צמר, שם חורי. קושרים אותו אל האֵלה, ובו היא עוברת מבית לבית.
 
 ### 10.3
 `A-NA DINGIR-LIM an-da ḫa-ma-an-kán-zi LÚ{MEŠ} DINGIR-LIM-ma ki-i da-an-zi`
@@ -540,8 +540,8 @@
 
 ### 12.4
 `ú-da-an-zi na-aš-ta EN SÍSKUR A-NA˽PA-NI DINGIR-LIM an-da`
-> הם מביאים; ואדון הטקס אֶל לפני הָאֵלָה פנימה
-- **פירוק:** `ú-da-an-zi` – uda- "bring", pres. 3pl ("מביאים"); `EN SÍSKUR` – EN SÍSKUR "the master of the ritual" ("אדון הטקס"); `A-NA˽PA-NI DINGIR-LIM` – ANA PĀNI DINGIR-LIM "to before the deity" ("אל לפני הָאֵלָה"); `an-da` – anda "in(to)" ("פנימה").
+> הם מביאים; ואדון הטקס פנימה, לפני הָאֵלָה,
+- **פירוק:** `ú-da-an-zi` – uda- "bring", pres. 3pl ("מביאים"); `EN SÍSKUR` – EN SÍSKUR "the master of the ritual" ("אדון הטקס"); `A-NA˽PA-NI DINGIR-LIM` – ANA PĀNI DINGIR-LIM "to before the deity" ("לפני הָאֵלָה"); `an-da` – anda "in(to)" ("פנימה").
 
 ### 12.5
 `ú-ez-zi na-aš A-NA DINGIR-LIM UŠ-KE-EN na-aš EGIR SISKUR ša-ra-a ḫu-it-ti-ia-u-aš`
@@ -558,7 +558,7 @@
 `ša-ra-a 7-ŠU ḫu-it-ti-ia-az-zi EN SÍSKUR-ia-kán`
 > מעלה שבע פעמים מושך, וגם אדון הטקס
 - **פירוק:** `ša-ra-a` – šarā "up" ("מעלה"); `7-ŠU` – "seven times" ("שבע פעמים"); `ḫu-it-ti-ia-az-zi` – ḫuittiya- "draw, pull", pres. 3sg ("מושך"); `EN SÍSKUR-ia-kán` – EN SÍSKUR "the master of the ritual" + =ya "also" ("וגם אדון הטקס").
-- **הקבלה:** [equivalent] ↔ `וְהַעֲלִי לִי אֵת אֲשֶׁר אֹמַר אֵלָיִךְ` (שמואל א כח:ח) – העלאה מן האדמה בלילה, בידי מומחה ולמען אדם שבא אליו. כאן עולה אֵלה, ובאנדור מת. *āpi-* הושוותה בידי הופנר (1967) אל `אוֹב`.
+- **הקבלה:** [equivalent] ↔ `וְהַעֲלִי לִי אֵת אֲשֶׁר אֹמַר אֵלָיִךְ` (שמואל א כח:ח) – העלאה מן האדמה, בעוד הכוכבים עומדים (12.2), בידי מומחה ולמען אדם שבא אליו. כאן עולה אֵלה, ובאנדור מת. חוקרים השוו את *āpi-* אל `אוֹב`.
 - **הערות:** האֵלה מועלית מן הבור: אולי מפני שהיא של הלילה, ומה שיורד מן השמים בסוף הלילה נמצא מתחת לאדמה. אותה מלה, *āpi-*, שב־DG היא הפתח אל האֵלים הקדמונים.
 - **הערת שוליים:** הכוהן מושך את האֵלה "מן השוחה" מעלה, שבע פעמים. "שוחה" היא *āpi*, המלה שחוקרים השוו אל "אוב"; השווה שמואל א כח:ח, "והעלי לי".
 
@@ -568,7 +568,7 @@
 - **פירוק:** `7-ŠU` – "seven times" ("שבע פעמים"); `ša-ra-a` – šarā "up" ("מעלה"); `ḫu-it-ti-ia-az-zi` – ḫuittiya- "draw, pull", pres. 3sg ("מושך").
 
 
-## § 13 – המחסן; כוכב הערב; הזוּרְקִי
+## § 13 – המחסן; הכוכב המזנק; הזוּרְקִי
 
 ### 13.1
 `nam-ma-at-kán IŠ-TU É DINGIR-LIM I-NA {É}A-BU-US-SÍ pa-ra-a`
@@ -610,7 +610,7 @@
 `MUL-aš wa-at-ku-uz-zi nu EN SÍSKUR ka-ru-ú-i-li`
 > כוכב מזנק, אדון הטקס אל (הבית) הקודם,
 - **פירוק:** `MUL-aš` – MUL "star", nom. ("כוכב"); `wa-at-ku-uz-zi` – watku- "leap", pres. 3sg ("מזנק"); `EN SÍSKUR` – EN SÍSKUR "the master of the ritual" ("אדון הטקס"); `ka-ru-ú-i-li` – karuili- "former" ("הקודם").
-- **הערות:** "כוכב מזנק": הכוכב הראשון של הערב "קופץ" אל השמים. זה השעון של הטקס, וזו גם האֵלה בהופעתה.
+- **הערות:** "כוכב מזנק": כוכב "קופץ" אל שמי הערב. זה השעון של הטקס (17.1, 31.1); איזה כוכב, הלוח אינו אומר.
 
 ### 13.9
 `I-NA É DINGIR-LIM ú-⸢ez⸣-zi na-aš A-NA DINGIR-LIM Ú-UL UŠ-KE-EN`
@@ -636,7 +636,8 @@
 `nu EN SÍSKUR ar-na-mi-in-ti na-aš ša-ra-a ti-ia-zi`
 > ואת אדון הטקס הם *אַרְנַמִינְטִי*, והוא קם מעלה.
 - **פירוק:** `EN SÍSKUR` – EN SÍSKUR "the master of the ritual" ("אדון הטקס"); `ar-na-mi-in-ti` – arnami- (Luw.), a ritual act, pres. 3pl ("ארנמינטי"); `ša-ra-a` – šarā "up" ("מעלה"); `ti-ia-zi` – tiya- "step", with šarā "rise", pres. 3sg ("קם").
-- **הערות:** הפועל הלווי *arnaminti* ("הם עושים לו … ") אינו ידוע; מן ההמשך, הוא היה כרוע או שוכב לפניו.
+- **נוסחים:** KBo 34.79+: *arnamitti*, בגוף שלישי יחיד: "ואדון הטקס …, והוא קם מעלה".
+- **הערות:** הפועל הלווי *arnaminti* ("הם עושים לו …") אינו ידוע (TLHdig: "להקריב(?)"); מן ההמשך, "והוא קם", נראה שאדון הטקס היה כרוע או שוכב.
 
 
 ## § 14 – השַׁרְלַתִּי והשרפה
@@ -707,8 +708,9 @@
 
 ### 15.8
 `še-eš-zi a-pé-e-ma 1 UDU 1 {NINDA}a-a-an ŠA ½ ⸢SA₂₀-A⸣-TI`
-> שוכבים. ואילו את ההם: שה אחד, לחם חם אחד של חצי סאה,
-- **פירוק:** `še-eš-zi` – šeš- "sleep, spend the night", pres. 3sg ("שוכבים"); `a-pé-e-ma` – apā- "that", n. pl. + -ma ("ואילו את ההם"); `1 UDU` – UDU "sheep" ("שה אחד"); `{NINDA}a-a-an` – {NINDA}ān "warm bread" ("לחם חם"); `ŠA ½ ⸢SA₂₀-A⸣-TI` – ŠA ½ SŪTU "of half a seah" (Akk.) ("של חצי סאה").
+> שוכבים. ואילו הם – שה אחד, לחם חם אחד של חצי סאה,
+- **פירוק:** `še-eš-zi` – šeš- "sleep, spend the night", pres. 3sg ("שוכבים"); `a-pé-e-ma` – apā- "that one, they", nom. pl. + -ma ("ואילו הם"); `1 UDU` – UDU "sheep" ("שה אחד"); `{NINDA}a-a-an` – {NINDA}ān "warm bread" ("לחם חם"); `ŠA ½ ⸢SA₂₀-A⸣-TI` – ŠA ½ SŪTU "of half a seah" (Akk.) ("של חצי סאה").
+- **הערות:** *apē* הוא "ההם": אפשר לקרוא "את (הדברים) ההם" או "(האנשים) ההם". קריאתנו: אנשי האֵלה (15.2), שהם הנושא של "לוקחים" (15.17); לרשימה שאחריה המלה הקבועה היא *kī*, "את הללו". כך גם ב־21.1, 27.1 ו־28.1, ושם "הם" באים כנגד אדון הטקס, שהולך או אינו בא.
 
 ### 15.9
 `5 NINDA.GÚG ŠA UP-NI 3 NINDA.Ì ŠA ½ UP-NI 1 {NINDA}mu-u-la-⸢ti-iš⸣`
@@ -717,12 +719,13 @@
 
 ### 15.10
 `ŠA ½ UP-NI 10 NINDA.SIG{MEŠ} 3 {NINDA}ḫar-aš-pa-u-wa-an-te-eš ZÌ.DA.MA.AD.⸢GÁ?⸣`
-> של חצי חופן, עשרה לחמים דקים, שלושה לחמי־חַרַשְׁפָּוַנְט; קמח־מַדְגָּה,
+> של חצי חופן, עשרה לחמים דקים, שלושה לחמי־חַרַשְׁפָּוַנְט של קמח־מַדְגָּה,
 - **פירוק:** `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן"); `10 NINDA.SIG{MEŠ}` – NINDA.SIG "thin bread", pl. ("עשרה לחמים דקים"); `{NINDA}ḫar-aš-pa-u-wa-an-te-eš` – {NINDA}ḫarašpawant-, a bread, nom. pl. ("לחמי־חרשפונט"); `ZÌ.DA.MA.AD.⸢GÁ?⸣` – ZÌ.DA.MA.AD.GÁ, a kind of flour ("קמח־מדגה").
+- **הערות:** המידה באה בלוח לפני קמח שעומד לעצמו ("חופן אחד קמח שעורה", 11.10), ואחרי לחם שהיא גודלו; לכן קמח־מַדְגָּה הוא קמחם של לחמי־חַרַשְׁפָּוַנְט, כמו "קמחם טַרְנָה" ב־28.2–3.
 
 ### 15.11
 `½ UP-NI TU₇ ga-an-ga-ti{SAR} TU₇˽BA.BA.ZA TU₇˽GÚ.GAL TU₇˽GÚ.GAL.GAL`
-> חצי חופן; תבשיל־גַּנְגַּתִי, דייסה, תבשיל־חימצה, תבשיל־פולים,
+> של חצי חופן; תבשיל־גַּנְגַּתִי, דייסה, תבשיל־חימצה, תבשיל־פולים,
 - **פירוק:** `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן"); `TU₇ ga-an-ga-ti{SAR}` – TU₇ gangati-, a stew with the gangati-plant ("תבשיל־גנגתי"); `TU₇˽BA.BA.ZA` – TU₇ BA.BA.ZA "porridge" ("דייסה"); `TU₇˽GÚ.GAL` – TU₇ "stew" + GÚ.GAL "chick-peas" ("תבשיל־חימצה"); `TU₇˽GÚ.GAL.GAL` – TU₇ "stew" + GÚ.GAL.GAL "broad beans" ("תבשיל־פולים").
 
 ### 15.12
@@ -748,14 +751,14 @@
 
 ### 15.16
 `ki-i A-NA {D}pí-ri-in-kir ke-el-di-ia šu-uḫ-ḫi-iš-ša-an`
-> את הללו לפִּירִינְקִיר ולקֶלְדִּי, על הגג,
-- **פירוק:** `ki-i` – kā- "this", n. pl. ("את הללו"); `A-NA {D}pí-ri-in-kir` – ANA {D}Pirinkir "to Pirinkir" ("לפירינקיר"); `ke-el-di-ia` – keldi- "well-being" (Hurr.), a rite, d.-l. ("ולקלדי"); `šu-uḫ-ḫi-iš-ša-an` – šuḫḫa- "roof", d.-l. + =ššan ("על הגג").
+> את הללו לפִּירִינְקִיר, לקֶלְדִּי, על הגג,
+- **פירוק:** `ki-i` – kā- "this", n. pl. ("את הללו"); `A-NA {D}pí-ri-in-kir` – ANA {D}Pirinkir "to Pirinkir" ("לפירינקיר"); `ke-el-di-ia` – keldi- "well-being" (Hurr.), a rite, d.-l. ("לקלדי"); `šu-uḫ-ḫi-iš-ša-an` – šuḫḫa- "roof", d.-l. + =ššan ("על הגג").
 
 ### 15.17
 `še-er da-an-zi 1 GÍN KÙ.BABBAR A-NA a-a-pí-ti-i 2 tar-pa-la-aš SÍG SA₅`
 > מלמעלה, הם לוקחים. שקל אחד כסף לַשּׁוּחָה, שתי תַּרְפַּלוֹת של צמר אָדֹם,
 - **פירוק:** `še-er` – šēr "above, on" ("מלמעלה"); `da-an-zi` – dā- "take", pres. 3pl ("לוקחים"); `GÍN KÙ.BABBAR` – GÍN "shekel" + KÙ.BABBAR "silver" ("שקל אחד כסף"); `A-NA a-a-pí-ti-i` – ANA "to" + āpi(t)- "ritual pit", d.-l. ("לשוחה"); `2 tar-pa-la-aš SÍG SA₅` – tarpala-, a (shaped) piece of wool + SÍG SA₅ "red wool" ("שתי תרפלות של צמר אָדֹם").
-- **הערות:** למעלה לכוכב, ולמטה לשוחה: האֵלה מקבלת משני כיווני העולם באותו לילה.
+- **הערות:** למעלה, על הגג, לפִּירִינְקִיר; ולמטה, לשוחה: באותו לילה נותנים בשני הכיוונים.
 
 ### 15.18
 `2 tar-*pa*-la-aš *SÍG* ZA.GÌN 2 {SÍG}ki-iš-ri-eš 〈〈IŠ〉〉 Ì.DU₁₀.GA te-pu`
@@ -779,7 +782,7 @@
 
 ### 15.22
 `3 {NINDA}ḫar-aš-pa-u-wa-an-te-eš ZÌ.DA.MA.AD.GÁ! ½ UP-NI`
-> שלושה לחמי־חַרַשְׁפָּוַנְט; קמח־מַדְגָּה, חצי חופן;
+> שלושה לחמי־חַרַשְׁפָּוַנְט של קמח־מַדְגָּה, של חצי חופן;
 - **פירוק:** `{NINDA}ḫar-aš-pa-u-wa-an-te-eš` – {NINDA}ḫarašpawant-, a bread, nom. pl. ("לחמי־חרשפונט"); `ZÌ.DA.MA.AD.GÁ!` – ZÌ.DA.MA.AD.GÁ, a kind of flour ("קמח־מדגה"); `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן").
 
 
@@ -812,14 +815,14 @@
 
 ### 16.6
 `EN SÍSKUR-ia A-*NA DINGIR-LIM* NÍG.*BA* ḫa-an-da-a-ez-zi ma-a-an ZI-TUM KÙ.BABBAR`
-> וגם אדון הטקס לָאֵלָה מתת מכין: אם "נפש" של כסף,
-- **פירוק:** `EN SÍSKUR-ia` – EN SÍSKUR "the master of the ritual" + =ya "also" ("וגם אדון הטקס"); `A-*NA DINGIR-LIM*` – ANA DINGIR-LIM "to the deity" ("לָאֵלָה"); `NÍG.*BA*` – NÍG.BA "gift" ("מתת"); `ḫa-an-da-a-ez-zi` – ḫandai- "prepare", pres. 3sg ("מכין"); `ma-a-an` – mān "whether, or" ("אם"); `ZI-TUM` – ZI-TUM "soul" (Akk. NAPIŠTUM): an ornament ("נפש"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("של כסף").
+> וגם אדון הטקס לָאֵלָה מתת מכין: בין "נפש" של כסף,
+- **פירוק:** `EN SÍSKUR-ia` – EN SÍSKUR "the master of the ritual" + =ya "also" ("וגם אדון הטקס"); `A-*NA DINGIR-LIM*` – ANA DINGIR-LIM "to the deity" ("לָאֵלָה"); `NÍG.*BA*` – NÍG.BA "gift" ("מתת"); `ḫa-an-da-a-ez-zi` – ḫandai- "prepare", pres. 3sg ("מכין"); `ma-a-an` – mān "whether, or" ("בין"); `ZI-TUM` – ZI-TUM "soul" (Akk. NAPIŠTUM): an ornament ("נפש"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("של כסף").
 - **הערות:** המתנה האישית של אדון הבית לאֵלה: נפש של כסף, או כוכב. נפשו של מי – הטקסט אינו אומר.
 
 ### 16.7
 `ma-a-an {MUL}wa-an-nu-up-pa-aš-ta-al-la-aš KÙ.BABBAR`
-> אם כוכב־וַנּוּפַּשְׁטַלָּה של כסף.
-- **פירוק:** `ma-a-an` – mān "whether, or" ("אם"); `{MUL}wa-an-nu-up-pa-aš-ta-al-la-aš` – {MUL}wannuppaštalla/i-, a star (comet? morning star?) ("כוכב־ונופשטלה"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("של כסף").
+> בין כוכב־וַנּוּפַּשְׁטַלָּה של כסף.
+- **פירוק:** `ma-a-an` – mān "whether, or" ("בין"); `{MUL}wa-an-nu-up-pa-aš-ta-al-la-aš` – {MUL}wannuppaštalla/i-, a star (comet? morning star?) ("כוכב־ונופשטלה"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("של כסף").
 
 ### 16.8
 `UD 3{KAM} QA-TI`
@@ -863,7 +866,7 @@
 `iš-ḫu-u-wa-an-zi na-an-kán É DINGIR-LIM an-da pé-e-da-an-zi`
 > הם זורים, ואותה אֶל בית הָאֵלָה פנימה הם נושאים.
 - **פירוק:** `iš-ḫu-u-wa-an-zi` – išḫuwa- "scatter, strew", pres. 3pl ("זורים"); `É DINGIR-LIM an-da` – É DINGIR-LIM "the deity's house" + anda "in(to)" ("אל בית הָאֵלָה פנימה"); `pé-e-da-an-zi` – pēda- "carry", pres. 3pl ("נושאים").
-- **הערות:** זורים לחם ופירות לרגלי אֵלה שיורדת מן הגג, כמו לכלה או למלך הנכנס לעירו.
+- **הערות:** זורים לחם ופירות תחת האֵלה כשהיא יורדת מן הגג; כך גם בדרכה אל בית אדון הטקס (26.9–10).
 
 
 ## § 18 – הקֶלְדִּי שבפנים
@@ -882,7 +885,7 @@
 `⸢{MUNUS.MEŠ⸣}kat-ri-eš-⸢ša⸣ pí-ia-na-a-ez-zi nu EN SÍSKUR UŠ-KE-EN`
 > וגם לנשות־הַקַּתְרָה גומל; ואדון הטקס משתחווה,
 - **פירוק:** `⸢{MUNUS.MEŠ⸣}kat-ri-eš-⸢ša⸣` – {MUNUS}katra- (katri-), a class of temple women, acc. pl. + =a "also" ("וגם לנשות־הקתרה"); `pí-ia-na-a-ez-zi` – piyanai- "reward, give a present", pres. 3sg ("גומל"); `EN SÍSKUR` – EN SÍSKUR "the master of the ritual" ("אדון הטקס"); `UŠ-KE-EN` – UŠKĒN (aruwai-) "bow down", pres. 3sg ("משתחווה").
-- **הערות:** האֵלה, הכוהן והנשים מקבלים תשלום באותו פועל: האֵלה היא חלק מן הבית ומן המשק שלו.
+- **הערות:** האֵלה, הכוהן והנשים מקבלים את מתנתם באותו פועל אחד, במשפט אחד.
 
 ### 18.4
 `na-aš-za ar-⸢ḫa pa⸣-iz-zi UD 4{KAM} QA-TI`
@@ -910,8 +913,8 @@
 
 ### 19.4
 `EN SÍSKUR-m[a n]am-ma Ú-UL ú-ez-⸢zi⸣ SISKUR ka-ru-⸢ú-i⸣-[li-ia-aš]`
-> ואילו אדון הטקס אינו בא עוד. הטקס הקודם
-- **פירוק:** `EN SÍSKUR-m[a` – EN SÍSKUR "the master of the ritual" + -ma ("ואילו אדון הטקס"); `n]am-ma` – namma "again, further" ("עוד"); `Ú-UL` – natta "not" (UL) ("אינו"); `ú-ez-⸢zi⸣` – uwa- "come", pres. 3sg ("בא"); `SISKUR` – SÍSKUR "ritual" ("טקס"); `ka-ru-⸢ú-i⸣-[li-ia-aš]` – karuili- "former" ("הקודם").
+> ואילו אדון הטקס אינו בא עוד. הטקס של (הבית) הקודם,
+- **פירוק:** `EN SÍSKUR-m[a` – EN SÍSKUR "the master of the ritual" + -ma ("ואילו אדון הטקס"); `n]am-ma` – namma "again, further" ("עוד"); `Ú-UL` – natta "not" (UL) ("אינו"); `ú-ez-⸢zi⸣` – uwa- "come", pres. 3sg ("בא"); `SISKUR` – SÍSKUR "ritual" ("טקס"); `ka-ru-⸢ú-i⸣-[li-ia-aš]` – karuili- "former", gen., with É "house" in 19.5 ("הקודם").
 
 ### 19.5
 `ŠA É DINGIR-L[IM] ⸢QA⸣-[TI]`
@@ -935,7 +938,7 @@
 `SILA₄-ia ar-ḫa ⸢wa⸣-aḫ-nu-wa-an-zi EGIR-ŠÚ-m[a ]`
 > וגם טלה הם מסובבים הלאה; ואילו אחר כך […]
 - **פירוק:** `SILA₄-ia` – SILA₄ "lamb" + =ya "also" ("וגם טלה"); `ar-ḫa` – arḫa "away, off" ("הלאה"); `⸢wa⸣-aḫ-nu-wa-an-zi` – waḫnu- "turn, swing", pres. 3pl ("מסובבים"); `EGIR-ŠÚ-m[a` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך").
-- **הערות:** מסובבים טלה בבית החדש. שתי השורות שבורות, ומי "הסתובבו" בו אינו ברור; קריאתנו: הבונים, והטלה מסיר את מה שהשאירו.
+- **הערות:** מסובבים טלה בבית החדש. שתי השורות שבורות, ומי "הסתובבו" בו אינו ידוע: מן השם נשארה רק ההתחלה, *na-* (20.1). אולי הטלה, המסובב "הלאה", מסיר את מה שהשאירו.
 
 ### 20.4
 `wa-aḫ-nu-wa-an-zi n[u DINGI]R-⸢LAM KÙ.SI₂₂ GIBIL QA⸣-D[U Ú-NU-TE{MEŠ}-ŠU]`
@@ -957,12 +960,12 @@
 
 ### 21.1
 `a-pé-e-ma-kán ma-⸢aḫ⸣-ḫa-an I-NA É DINGIR-LIM ka-ru-ú-i-li-aš`
-> ואילו את ההם – כאשר, בבית הָאֵלָה הקודם,
-- **פירוק:** `a-pé-e-ma-kán` – apā- "that", n. pl. + -ma ("ואילו את ההם"); `ma-⸢aḫ⸣-ḫa-an` – māḫḫan "when" ("כאשר"); `I-NA É DINGIR-LIM` – INA É DINGIR-LIM "in the deity's house" ("בבית הָאֵלָה"); `ka-ru-ú-i-li-aš` – karuili- "former" ("הקודם").
+> ואילו הם – כאשר, בבית הָאֵלָה הקודם,
+- **פירוק:** `a-pé-e-ma-kán` – apā- "that one, they", nom. pl. + -ma ("ואילו הם"); `ma-⸢aḫ⸣-ḫa-an` – māḫḫan "when" ("כאשר"); `I-NA É DINGIR-LIM` – INA É DINGIR-LIM "in the deity's house" ("בבית הָאֵלָה"); `ka-ru-ú-i-li-aš` – karuili- "former" ("הקודם").
 
 ### 21.2
 `SISKUR tu-ḫal-zi aš-n[u]-zi nu-uš-ša-an Ì.DU₁₀.GA {GIŠ}tal-la-i`
-> את טקס הטוּחַלְזִי הוא מסדיר – ושמן טוב אל כלי־הַטַּלַּי
+> את טקס הטוּחַלְזִי הוא מסדיר – שמן טוב אל כלי־הַטַּלַּי
 - **פירוק:** `SISKUR` – SÍSKUR "ritual" ("טקס"); `tu-ḫal-zi` – tuḫalzi- (Hurr.), an offering rite ("הטוחלזי"); `aš-n[u]-zi` – aššanu- "arrange, take care of", pres. 3sg ("מסדיר"); `Ì.DU₁₀.GA` – Ì.DU₁₀.GA "fine oil" ("שמן טוב"); `{GIŠ}tal-la-i` – {GIŠ}tallai-, a wooden (?) flask for oil ("כלי־הטלי").
 
 ### 21.3
@@ -986,9 +989,9 @@
 
 ### 21.6
 `nu-za na-ak-⸢ki⸣-i pé-e-da-an e-ep nu ma-aḫ-ḫa-an ⸢i⸣-ia-at-ta-ri`
-> ואת המקום הנכבד תפסי! וכאשר (הדבר) מתקדם,
-- **פירוק:** `na-ak-⸢ki⸣-i` – nakki- "honoured, weighty", n. ("הנכבד"); `pé-e-da-an` – peda- "place", acc. ("המקום"); `e-ep` – ēpp- "seize, take", imp. 2sg ("תפסי"); `ma-aḫ-ḫa-an` – māḫḫan "when" ("וכאשר"); `⸢i⸣-ia-at-ta-ri` – iya- "march, proceed", pres. 3sg mp. ("מתקדם").
-- **הערות:** הפועל בגוף שלישי, והנושא אינו נאמר: הטקס, או התהלוכה אל הבית החדש.
+> ואת המקום הנכבד תפסי! וכאשר אַתְּ מתקדמת,
+- **פירוק:** `na-ak-⸢ki⸣-i` – nakki- "honoured, weighty", n. ("הנכבד"); `pé-e-da-an` – peda- "place", acc. ("המקום"); `e-ep` – ēpp- "seize, take", imp. 2sg ("תפסי"); `ma-aḫ-ḫa-an` – māḫḫan "when" ("וכאשר"); `⸢i⸣-ia-at-ta-ri` – iya- "march, proceed", pres. 2sg (or 3sg) mp. ("מתקדמת").
+- **הערות:** הצורה *iyattari* יכולה להיות גוף שלישי וגם גוף שני. קריאתנו גוף שני: המשפט עומד בין שני ציוויים לאֵלה, "תפסי!", ולגוף שלישי לא נאמר כאן נושא.
 
 ### 21.7
 `nu-za e-ni-⸢pát⸣ pé-e-da-an e-ep nam-ma-kán DINGIR-LAM ku-⸢ut⸣-ta-az`
@@ -999,7 +1002,7 @@
 `ar-ḫa IŠ-TU SÍG SA₅ 7-ŠU ḫu-it-ti-ia-an-zi`
 > הלאה, בצמר אָדֹם, שבע פעמים הם מושכים;
 - **פירוק:** `ar-ḫa` – arḫa "away, off" ("הלאה"); `SÍG SA₅` – SÍG "wool" + SA₅ "red" ("צמר אָדֹם"); `7-ŠU` – "seven times" ("שבע פעמים"); `ḫu-it-ti-ia-an-zi` – ḫuittiya- "draw, pull", pres. 3pl ("מושכים").
-- **הערות:** האֵלה שוכנת גם בקיר ביתה, ולכן מושכים אותה ממנו. את הקיר של הבית החדש ישטפו בשמן שהובא מכאן (29).
+- **הערות:** כנראה האֵלה שוכנת גם בקיר ביתה, ולכן מושכים אותה ממנו. את הקיר של הבית החדש ישטפו במים שעורבב בהם השמן שהובא מכאן (29).
 
 ### 21.9
 `nam-ma-⸢kán⸣ ú-i-li-ḫi-in ŠA *Ì*.DU₁₀.GA {GIŠ}tal-la-i an-da da-⸢a-i⸣`
@@ -1012,8 +1015,9 @@
 
 ### 22.1
 `nu {GIŠ}tal-la-i an-da iš-tap-pa-an na-at I-NA É DINGIR-LIM GIBIL pé-e-da-an-zi`
-> וכלי־הַטַּלַּי מכוסה (מ)פנים, ואותו אֶל בית הָאֵלָה החדש הם נושאים,
-- **פירוק:** `{GIŠ}tal-la-i` – {GIŠ}tallai-, a wooden (?) flask for oil ("וכלי־הטלי"); `an-da` – anda "in" ("פנים"); `iš-tap-pa-an` – ištapp- "close, cover", part. n. ("מכוסה"); `I-NA É DINGIR-LIM` – INA É DINGIR-LIM "in / to the deity's house" (Akk.) ("בית הָאֵלָה"); `GIBIL` – GIBIL "new" ("החדש"); `pé-e-da-an-zi` – pēda- "carry", pres. 3pl ("נושאים").
+> וכלי־הַטַּלַּי סגור, ואותו אֶל בית הָאֵלָה החדש הם נושאים,
+- **פירוק:** `{GIŠ}tal-la-i` – {GIŠ}tallai-, a wooden (?) flask for oil ("וכלי־הטלי"); `an-da iš-tap-pa-an` – anda ištapp- "close, stop up", part. n. ("סגור"); `I-NA É DINGIR-LIM` – INA É DINGIR-LIM "in / to the deity's house" (Akk.) ("בית הָאֵלָה"); `GIBIL` – GIBIL "new" ("החדש"); `pé-e-da-an-zi` – pēda- "carry", pres. 3pl ("נושאים").
+- **הערות:** *anda ištapp-* הוא "לסגור, לסתום": אותו כלי ש"פותחים" ב־29.2.
 
 ### 22.2
 `na-at ⸢ar⸣-ḫa-ia-an kat-ta ti-an-zi Ú-UL-at IT-TI DINGIR-LIM ti-an-zi`
@@ -1083,7 +1087,7 @@
 > משׁוּשָׁן, מעֵילָם, מחוּרְסַגְקַלַמָּה,
 - **פירוק:** `{URU}šu-u-ša-az` – {URU}Šūša "Susa", abl. ("משושן"); `{URU}e-lam-ta-az` – {URU}Elamta "Elam", abl. ("מעילם"); `{URU}ḪUR.SAG.KALAM.MA-az` – {URU}ḪUR.SAG.KALAM.MA (Ḫursagkalamma, by Kish), abl. ("מחורסגקלמה").
 - **הקבלה:** [cognate] ↔ `בְּשׁוּשַׁן הַבִּירָה` (אסתר א:ב); `וּמֵעֵילָם וּמִשִּׁנְעָר` (ישעיהו יא:יא) – אותן ארצות, גם שם כמקומות שמהם אוספים ומחזירים.
-- **הערות:** קוראים לאֵלה מן הערים הגדולות והרחוקות של מסופוטמיה ועילם. בעיני הכוהן זו אותה אֵלה, והיא יכולה להיות עכשיו בכל אחת מהן.
+- **הערות:** קוראים לאֵלה מן הערים הגדולות והרחוקות של מסופוטמיה ועילם. כנראה בעיני הכוהן זו אותה אֵלה, והיא יכולה להיות עכשיו בכל אחת מהן.
 - **הערת שוליים:** האֵלה נקראת לבוא מאכד, מבבל (בראשית י:י), משושן (אסתר א:ב) ומעילם: היא עשויה לשהות עכשיו בכל אחת מהן.
 
 ### 24.3
@@ -1117,8 +1121,8 @@
 
 ### 25.2
 `nam-ma-aš-ša-an PA-NI ÍD {GIŠ}ZA.LAM.GAR{ḪI.A} i-ia-an`
-> ועוד: לפני הנהר אוהלים עשויים;
-- **פירוק:** `nam-ma-aš-ša-an` – namma "again, further" + =ššan ("ועוד"); `PA-NI ÍD` – PĀNI "before" + ÍD "river" ("לפני הנהר"); `{GIŠ}ZA.LAM.GAR{ḪI.A}` – {GIŠ}ZA.LAM.GAR "tent", pl. ("אוהלים"); `i-ia-an` – iya- "make", part. n. ("עשויים").
+> עשויים עוד, לפני הנהר, אוהלים;
+- **פירוק:** `nam-ma-aš-ša-an` – namma "again, further" + =ššan ("עוד"); `PA-NI ÍD` – PĀNI "before" + ÍD "river" ("לפני הנהר"); `{GIŠ}ZA.LAM.GAR{ḪI.A}` – {GIŠ}ZA.LAM.GAR "tent", pl. ("אוהלים"); `i-ia-an` – iya- "make", part. n. ("עשויים").
 - **הקבלה:** [equivalent] ↔ `וַיַּצִּגוּ אֹתוֹ בִּמְקוֹמוֹ בְּתוֹךְ הָאֹהֶל` (שמואל ב ו:יז) – אוהל כתחנה בדרך אל בית הקבע.
 
 ### 25.3
@@ -1161,8 +1165,8 @@
 
 ### 26.3
 `EGIR-ŠU-ma SILA₄ ⸢am⸣-ba-aš-ši wa-⸢ra⸣-a-ni EGIR-ŠU-ma A-NA DINGIR-LIM`
-> ואילו אחר כך טלה לַשְּׂרֵפָה? דולק; ואילו אחר כך לָאֵלָה,
-- **פירוק:** `EGIR-ŠU-ma` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `SILA₄` – SILA₄ "lamb" ("טלה"); `⸢am⸣-ba-aš-ši` – ambašši- (Hurr.), a burnt offering ("לשרפה"); `wa-⸢ra⸣-a-ni` – war- "burn", pres. 3sg mp. ("דולק"); `EGIR-ŠU-ma` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `A-NA DINGIR-LIM` – ANA DINGIR-LIM "to the deity" ("לָאֵלָה").
+> ואילו אחר כך טלה לַשְּׂרֵפָה? נשרף; ואילו אחר כך לָאֵלָה,
+- **פירוק:** `EGIR-ŠU-ma` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `SILA₄` – SILA₄ "lamb" ("טלה"); `⸢am⸣-ba-aš-ši` – ambašši- (Hurr.), a burnt offering ("לשרפה"); `wa-⸢ra⸣-a-ni` – war- "burn", pres. 3sg mp. ("נשרף"); `EGIR-ŠU-ma` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `A-NA DINGIR-LIM` – ANA DINGIR-LIM "to the deity" ("לָאֵלָה").
 
 ### 26.4
 `IŠ-TU LÚ˽{GIŠ}⸢BANŠUR⸣ TU₇{ḪI.A} ḫu-u-ma-an-da 1 {NINDA}a-a-an *〈〈ŠA ½ GU₄〉〉*`
@@ -1194,8 +1198,8 @@
 
 ### 26.9
 `nu-uš-ši NINDA EM-*ṢÚ* GA.KIN.AG pár-ša-a-an *IN-BI*{ḪI.A}-ia`
-> ולה לחם חמוץ, גבינה פרוסה, וגם תנובה
-- **פירוק:** `nu-uš-ši` – nu + =šši "to / for her" ("ולה"); `NINDA EM-*ṢÚ*` – NINDA "bread" + EMṢU "sour" (Akk.) ("לחם חמוץ"); `GA.KIN.AG` – GA.KIN.AG "cheese" ("גבינה"); `pár-ša-a-an` – paršiya- "break (bread)", part. n. ("פרוסה"); `*IN-BI*{ḪI.A}-ia` – INBU "fruit" (Akk.), pl. + =ya "also" ("וגם תנובה").
+> ולחם חמוץ, גבינה פרוסה, וגם תנובה
+- **פירוק:** `nu-uš-ši` – nu + =šši "her", with kattan "under her" (26.10); `NINDA EM-*ṢÚ*` – NINDA "bread" + EMṢU "sour" (Akk.) ("ולחם חמוץ"); `GA.KIN.AG` – GA.KIN.AG "cheese" ("גבינה"); `pár-ša-a-an` – paršiya- "break (bread)", part. n. ("פרוסה"); `*IN-BI*{ḪI.A}-ia` – INBU "fruit" (Akk.), pl. + =ya "also" ("וגם תנובה").
 
 ### 26.10
 `kat-ta-an iš-ḫu-u-wa-an-zi nam-ma DINGIR-LAM ḫu-u-uš-ti-it`
@@ -1215,7 +1219,7 @@
 
 ### 26.13
 `1 NINDA.Ì ½ UP-NI 1 UP-NU ZÌ.DA ŠE ½ UP-NI Ì.GIŠ ½ UP-NI Ì.NUN`
-> לחם־שמן אחד, חצי חופן; חופן אחד קמח שעורה, חצי חופן שמן צמחים, חצי חופן חמאה,
+> לחם־שמן אחד של חצי חופן, חופן אחד קמח שעורה, חצי חופן שמן צמחים, חצי חופן חמאה,
 - **פירוק:** `NINDA.Ì` – NINDA.Ì "oil-bread" ("לחם־שמן"); `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן"); `UP-NU` – UPNU "handful" (Akk.) ("חופן"); `ZÌ.DA ŠE` – ZÌ.DA "flour" + ŠE "barley" ("קמח שעורה"); `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן"); `Ì.GIŠ` – Ì.GIŠ "vegetable oil" ("שמן צמחים"); `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן"); `Ì.NUN` – Ì.NUN "butter, ghee" ("חמאה").
 
 ### 26.14
@@ -1237,7 +1241,7 @@
 `A-NA DINGIR-LIM GIBIL an-da ḫa-ma-an-kán-zi SISKUR zu-u-ur-ki-ia`
 > אֶל הָאֵלָה החדשה הם קושרים. טקס הזוּרְקִי
 - **פירוק:** `A-NA DINGIR-LIM GIBIL` – ANA DINGIR-LIM GIBIL "to the new deity" ("אל הָאֵלָה החדשה"); `ḫa-ma-an-kán-zi` – ḫamank- "tie", pres. 3pl ("קושרים"); `SISKUR` – SÍSKUR "ritual" ("טקס"); `zu-u-ur-ki-ia` – zurki- "blood(-rite)" (Hurr.) ("הזורקי").
-- **הערות:** הקשר הזה הוא רגע המעבר: מה שהיה באֵלה הקודמת קשור מעתה בפסל הזהב.
+- **הערות:** הקשר הזה הוא רגע המעבר: האוּלִיחִי, שנקשר אל האֵלה הקודמת (10.2–3), נקשר עכשיו אל האֵלה החדשה.
 
 ### 26.18
 `SISKUR šar-la-at-ta-an-za-ia NU.GÁL nu-za ⸢EN SISKUR⸣ ar-ḫa pa-iz-zi`
@@ -1249,8 +1253,8 @@
 
 ### 27.1
 `a-pé-e-ma 1 tar-pa-la-an ⸢SÍG SA₅⸣ 1 tar-pa-la-an ⸢SÍG ZA.GÌN⸣`
-> ואילו את ההם: תַּרְפַּלָה אחת של צמר אָדֹם, תַּרְפַּלָה אחת של צמר כחול,
-- **פירוק:** `a-pé-e-ma` – apā- "that", n. pl. + -ma ("ואילו את ההם"); `1 tar-pa-la-an ⸢SÍG SA₅⸣` – tarpala-, a (shaped) piece of wool, acc. + SÍG SA₅ "red wool" ("תרפלה אחת של צמר אָדֹם"); `1 tar-pa-la-an ⸢SÍG ZA.GÌN⸣` – tarpala-, a (shaped) piece of wool, acc. + SÍG ZA.GÌN "blue wool" ("תרפלה אחת של צמר כחול").
+> ואילו הם – תַּרְפַּלָה אחת של צמר אָדֹם, תַּרְפַּלָה אחת של צמר כחול,
+- **פירוק:** `a-pé-e-ma` – apā- "that one, they", nom. pl. + -ma ("ואילו הם"); `1 tar-pa-la-an ⸢SÍG SA₅⸣` – tarpala-, a (shaped) piece of wool, acc. + SÍG SA₅ "red wool" ("תרפלה אחת של צמר אָדֹם"); `1 tar-pa-la-an ⸢SÍG ZA.GÌN⸣` – tarpala-, a (shaped) piece of wool, acc. + SÍG ZA.GÌN "blue wool" ("תרפלה אחת של צמר כחול").
 
 ### 27.2
 `1 GÍN KÙ.BABBAR 1 {GADA}kaz-za-⸢ar⸣-nu-ul 1 {SÍG}ki-iš-ri-eš Ì.DU₁₀.GA`
@@ -1281,15 +1285,15 @@
 `nu a-pé-e-da-ni UD-ti Ú-UL ku-it-ki i-ia-an-zi`
 > וביום ההוא לא עושים מאומה.
 - **פירוק:** `a-pé-e-da-ni UD-ti` – apā- "that" + UD "day", d.-l. ("וביום ההוא"); `Ú-UL` – natta "not" (UL) ("לא"); `ku-it-ki` – kuiški "anything", n. ("מאומה"); `i-ia-an-zi` – iya- "make, do", pres. 3pl ("עושים").
-- **הערות:** יום המתנה: המים שוכבים תחת הכוכבים, והאֵלה מתרגלת לביתה. אין מה לזרז.
+- **הערות:** יום המתנה: המים שוכבים תחת הכוכבים, ורק אחר כך משתמשים בהם (29).
 
 
 ## § 28 – המנחה לבית החדש
 
 ### 28.1
 `a-pé-e-ma 20 NINDA.SIG{MEŠ} 2 {NINDA}mu-u-la-ti-iš ŠA ½ UP-NI`
-> ואילו את ההם: עשרים לחמים דקים, שני לחמי־מוּלָטִי של חצי חופן,
-- **פירוק:** `a-pé-e-ma` – apā- "that", n. pl. + -ma ("ואילו את ההם"); `20 NINDA.SIG{MEŠ}` – NINDA.SIG "thin bread", pl. ("עשרים לחמים דקים"); `2 {NINDA}mu-u-la-ti-iš` – {NINDA}mulati-, a bread ("שני לחמי־מולטי"); `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן").
+> ואילו הם – עשרים לחמים דקים, שני לחמי־מוּלָטִי של חצי חופן,
+- **פירוק:** `a-pé-e-ma` – apā- "that one, they", nom. pl. + -ma ("ואילו הם"); `20 NINDA.SIG{MEŠ}` – NINDA.SIG "thin bread", pl. ("עשרים לחמים דקים"); `2 {NINDA}mu-u-la-ti-iš` – {NINDA}mulati-, a bread ("שני לחמי־מולטי"); `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן").
 
 ### 28.2
 `3 NINDA.Ì ŠA ½ UP-NI 3 {NINDA}ḫar-aš-pa-u-wa-an-te-eš ZÌ.DA-ŠU-NU`
@@ -1313,7 +1317,7 @@
 
 ### 28.6
 `1 ⸢{NINDA}⸣a-a-an ŠA ½ SA₂₀-A-TI 1 NINDA.GÚG 1 NINDA.KU₇ 1 UP-NI`
-> לחם חם אחד של חצי סאה, עוגה אחת, לחם מתוק אחד, חופן אחד,
+> לחם חם אחד של חצי סאה, עוגה אחת, לחם מתוק אחד של חופן אחד,
 - **פירוק:** `⸢{NINDA}⸣a-a-an` – {NINDA}ān "warm bread" ("לחם חם"); `ŠA ½ SA₂₀-A-TI` – ŠA ½ SŪTU "of half a seah" (Akk.) ("של חצי סאה"); `NINDA.GÚG` – NINDA.GÚG, a cake ("עוגה"); `NINDA.KU₇` – NINDA.KU₇ "sweet bread" ("לחם מתוק"); `UP-NI` – UPNU "handful" (Akk.) ("חופן").
 
 ### 28.7
@@ -1341,14 +1345,14 @@
 
 ### 29.4
 `[nu-uš-š]i a-pa-a-at ka-ru-ú-i-li {GIŠ}tal-la-⸢ia-aš Ì⸣.DU₁₀.⸢GA⸣`
-> את השמן הטוב ההוא של כלי־הַטַּלַּי הקודם
-- **פירוק:** `a-pa-a-at` – apā- "that", n. ("ההוא"); `ka-ru-ú-i-li` – karuili- "former" ("הקודם"); `{GIŠ}tal-la-⸢ia-aš` – {GIŠ}tallai-, a wooden (?) flask for oil, gen. ("של כלי־הטלי"); `Ì⸣.DU₁₀.⸢GA⸣` – Ì.DU₁₀.GA "fine oil" ("השמן הטוב").
+> את השמן הטוב ההוא, הקודם, של כלי־הַטַּלַּי
+- **פירוק:** `a-pa-a-at` – apā- "that", n. ("ההוא"); `ka-ru-ú-i-li` – karuili- "former", n., with the oil ("הקודם"); `{GIŠ}tal-la-⸢ia-aš` – {GIŠ}tallai-, a wooden (?) flask for oil, gen. ("של כלי־הטלי"); `Ì⸣.DU₁₀.⸢GA⸣` – Ì.DU₁₀.GA "fine oil" ("השמן הטוב").
 
 ### 29.5
 `[an-d]a i-mi-ia-an-zi nu ku-ut-ta-an a-pé-e-⸢ez⸣`
-> הם מערבבים בהם, ואת הקיר במים ההם
+> הם מערבבים [בהם], ואת הקיר במים ההם
 - **פירוק:** `[an-d]a` – anda "in(to)" ("בהם"); `i-mi-ia-an-zi` – immiya- "mix", pres. 3pl ("מערבבים"); `ku-ut-ta-an` – kutt- "wall", acc. ("הקיר"); `a-pé-e-⸢ez⸣` – apā- "that", abl. ("ההם").
-- **הערות:** השמן בא מן הבית הישן והוא נספג בקיר החדש: הבית השני נעשה המשך של הראשון, ולא רק העתק שלו.
+- **הערות:** השמן שבא מן הבית הקודם מגיע עכשיו אל הקיר החדש: כנראה כך הבית השני נעשה המשך של הראשון, ולא רק העתק שלו.
 
 ### 29.6
 `[a]r-ra-an-zi nu ku-ú-uz-za šu-up-pí-iš EN SÍSKUR-ma`
@@ -1357,7 +1361,7 @@
 
 ### 29.7
 `[Ú-U]L ú-ez-zi`
-> אינו בא.
+> [אינו] בא.
 - **פירוק:** `[Ú-U]L` – natta "not" (UL) ("אינו"); `ú-ez-zi` – uwa- "come", pres. 3sg ("בא").
 
 
@@ -1390,12 +1394,12 @@
 `[nu I]T-TI DINGIR-LIM GIBIL ku-e 2 GÍR{ḪI.A} i-ia-an nu a-pé-e`
 > ושתי הסכינים אשר יחד עם הָאֵלָה החדשה נעשו – את ההן
 - **פירוק:** `I]T-TI DINGIR-LIM GIBIL` – ITTI DINGIR-LIM GIBIL "with the new deity" (Akk.) ("עם הָאֵלָה החדשה"); `ku-e` – kui- "which", n. pl. ("אשר"); `GÍR{ḪI.A}` – GÍR "knife", pl. ("הסכינים"); `i-ia-an` – iya- "make", part. n. ("נעשו"); `a-pé-e` – apā- "that", n. pl. ("ההן").
-- **הערות:** שתי הסכינים מרשימת הכלים (4.5): נעשו בשביל המעשה הזה.
+- **הערות:** כנראה אלה שתי הסכינים שברשימת הכלים (4.5).
 
 ### 31.4
 `[da-a]n-zi nu A-NA DINGIR-LIM PA-NI {GIŠ}BANŠUR a-a-pí pád-da-an-zi`
-> הם לוקחים, ולָאֵלָה, לפני השולחן, שוחה הם חופרים,
-- **פירוק:** `[da-a]n-zi` – dā- "take", pres. 3pl ("לוקחים"); `A-NA DINGIR-LIM` – ANA DINGIR-LIM "to / for the deity" ("ולָאֵלָה"); `PA-NI {GIŠ}BANŠUR` – PĀNI "before" + {GIŠ}BANŠUR "table" ("לפני השולחן"); `a-a-pí` – āpi- "ritual pit", acc. ("שוחה"); `pád-da-an-zi` – padda- "dig", pres. 3pl ("חופרים").
+> [הם לוקחים], ולָאֵלָה, לפני השולחן, שׁוּחָה הם חופרים,
+- **פירוק:** `[da-a]n-zi` – dā- "take", pres. 3pl (mostly restored) ("לוקחים"); `A-NA DINGIR-LIM` – ANA DINGIR-LIM "to / for the deity" ("ולָאֵלָה"); `PA-NI {GIŠ}BANŠUR` – PĀNI "before" + {GIŠ}BANŠUR "table" ("לפני השולחן"); `a-a-pí` – āpi- "ritual pit", acc. ("שוחה"); `pád-da-an-zi` – padda- "dig", pres. 3pl ("חופרים").
 
 ### 31.5
 `[na-a]š-[t]a 1 UDU A-NA DINGIR-LIM e-nu-ma-aš-ši-ia ši-pa-an-da-an-zi`
@@ -1420,7 +1424,7 @@
 
 ### 31.9
 `⸢ŠA⸣ [DINGIR-L]IM GIBIL ḫu-u-ma-an e-eš-ḫar-nu-ma-an-zi`
-> של הָאֵלָה החדשה – הכול – הם מכתימים בדם;
+> של [הָאֵלָה] החדשה – הכול – הם מכתימים בדם;
 - **פירוק:** `⸢ŠA⸣ [DINGIR-L]IM GIBIL` – ŠA DINGIR-LIM GIBIL "of the new deity" (partly restored) ("של הָאֵלָה החדשה"); `ḫu-u-ma-an` – ḫumant- "all" ("הכול"); `e-eš-ḫar-nu-ma-an-zi` – ēšḫarnumai- "make bloody", pres. 3pl ("מכתימים בדם").
 - **הקבלה:** [equivalent] ↔ `וְלָקַח מִדַּם הַפָּר וּמִדַּם הַשָּׂעִיר וְנָתַן עַל קַרְנוֹת הַמִּזְבֵּחַ סָבִיב` (ויקרא טז:יח); `וְלָקַחְתָּ מִדָּמוֹ וְנָתַתָּה עַל אַרְבַּע קַרְנֹתָיו` (יחזקאל מג:כ) – דם הניתן על הבית וכליו כדי להכשירם. במקרא הדם אינו בא על דמות האל, כי אין דמות; כאן היא הראשונה ברשימה.
 - **הערות:** *ēšḫarnumai-* הוא פשוט "לעשות מדומם", בלי מלה של זריקה או מריחה. דם השה בא על האֵלה עצמה, ואחריו היא והבית "נעשים קדושים" (31.10).
@@ -1434,8 +1438,8 @@
 
 ### 31.11
 `ar-⸢ḫa⸣ wa-ra-a-ni ⸢Ú-UL-at ku-iš-ki⸣ e-ez-za-az-zi`
-> דולק כליל; אף אחד אינו אוכל אותו.
-- **פירוק:** `ar-⸢ḫa⸣` – arḫa "away, off" ("כליל"); `wa-ra-a-ni` – war- "burn", pres. 3sg mp. ("דולק"); `⸢Ú-UL-at ku-iš-ki⸣` – natta "not" (UL) + =at "it" + kuiški "anyone" ("אף אחד אינו"); `e-ez-za-az-zi` – ed- "eat", pres. 3sg ("אוכל").
+> נשרף כליל; אף אחד אינו אוכל אותו.
+- **פירוק:** `ar-⸢ḫa⸣` – arḫa "away, off" ("כליל"); `wa-ra-a-ni` – war- "burn", pres. 3sg mp. ("נשרף"); `⸢Ú-UL-at ku-iš-ki⸣` – natta "not" (UL) + =at "it" + kuiški "anyone" ("אף אחד אינו"); `e-ez-za-az-zi` – ed- "eat", pres. 3sg ("אוכל").
 - **הקבלה:** [equivalent] ↔ `כָּל חֵלֶב וְכָל דָּם לֹא תֹאכֵלוּ` (ויקרא ג:יז) – גם שם הדם והשומן אינם לאדם, אלא לאל; כאן זו הוראה לקרבן אחד, ולא איסור כללי.
 
 
@@ -1455,7 +1459,7 @@
 `Ú-UL QA-TI`
 > לא תַּם.
 - **פירוק:** `Ú-UL` – natta "not" (UL) ("לא"); `QA-TI` – QATI "finished" (Akk.) ("תַּם").
-- **הערות:** הקולופון אומר שהחיבור לא נשלם בלוח הזה; ההמשך אינו בידינו.
+- **הערות:** הקולופון אומר שהחיבור לא נשלם בלוח הזה; ההמשך אינו בידינו, מלבד קטע קטן, EBo 359, שבסופו כתוב "לוח שני, לא תם".
 
 ### 32.4
 `ŠU {m}LÚ DUMU {m}NU.{GIŠ}KIRI₆ PA-NI {m}a-nu-wa-an-za`

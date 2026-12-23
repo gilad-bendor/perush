@@ -92,3 +92,45 @@ well, but it would put `דִּבַּת רַבִּים` (Jer 20:10; Ps 31:14) int
 **Parallels (for the index).** DG 1.1, 2.3, 4.2, 5.1, 12.1, 12.3, 12.5, 13.4, 13.5, 13.8, 13.9, 17.2, 19.3, 20.4, 20.5, 22.1, 23.1, 24.3, 24.4, 24.8, 28.5, 29.7, 32.1, 32.4, 32.6, 33.1, 38.7, 40.3, 40.4, 42.6, 43.5, 44.2, 47.2;
 NG 2.1, 2.6, 3.3, 4.7, 5.3, 7.4, 8.3, 9.8, 10.1, 11.10, 12.7, 21.5, 24.1, 24.2, 25.2, 26.8, 31.9, 31.10, 31.11. The strongest: DG 24.4 ↔ Ps 1:4 (chaff and wind); DG 42.6 ↔ Isa 5:18 (sin drawn like a cart); DG 38.7 ↔ Gen 4:11 (the earth swallows the blood);
 DG 29.7 ↔ Zech 5:11; DG 12.5 ↔ 1 Sam 28:13; NG 26.8 ↔ 2 Sam 6:5, 11; NG 31.9–10 ↔ Exod 29:37, Lev 16:18–19, Ezek 43:20; NG 21.5 ↔ 1 Kgs 8:27 [divergence], Num 11:17; NG 2.6 ↔ Isa 3:20.
+
+### Reviewer 3, DG, NG
+Written 2026-12-23. All 510 entries read three times, separately: against the transliteration, parsed line by line, with the other manuscripts on disk (KBo 10.45+, KBo 48.89+, KUB 7.41, IBoT 2.128+, KBo 7.57+, ABoT 2.29, KBo 39.12, 53.34, 54.18, 55.46, KUB 12.56; KBo 34.79+, KUB 12.23+, EBo 359);
+from the lemma ↔ Hebrew map both ways and the tables; and the `>` lines alone. There is no rank 3: a changed reading is ours. **78 `>` lines changed** (DG 42, NG 36; seven of them, DG 21.2, 22.4, 40.7, 45.2, NG 3.3, 21.6, 31.4, in two passes), glosses with them. The clean files are not rebuilt.
+
+**(a) Fidelity: DG 33, NG 29 lines.**
+*DG, grammar and sense.*
+- **6.1** *n=aš=šan* is a nominative: `והוא פנימה […]` ("and he …"), not "him". **17.6** *nu=uš* is an accusative ("spreads them out on the ground"), not "for them"; the added `(בד)`, `(עליו)` go. **27.5** *n=an* is singular: `ואותו`. **40.6–7** *n=at* was dropped: `ואותו – את רגליו / (ו)את ידיו – אִסְרוּ`.
+- **10.3** KIN-*az* is the nominative *aniyaz* (IBoT 2.128+ Vs. 5 *a-ni-ia!-az ḫ[u-u-ma-an*; ABoT 2.29), not an ablative: `היכן שהציוד, כולו, היה מונח`.
+- **21.1–3, 22.4** the answer is addressed to Ištar: feminine (`שַׁאֲבִי`, `אַתְּ מבקשת`, `קחי`, `אַתְּ נושאת`); EGIR-*pa tezzi* `משיב … ואומר` (K2); the quotation runs on to 22.6 (2sg in 22.4).
+- **18.1** *dāi* "takes" (he then goes to the water with the bread, wine and jug of 25.3–6; as 11.2–3, 36.1–2), not "puts". **38.4** *šuwandumat* is the 2pl ending, no "it". **48.1** *ēšḫanaš parnaš* "of the house of blood", not "of the blood of the house" (that is *parnaš … ēšḫar*, 38.5).
+- **12.4** `ומשם`, **11.4** `ואותו` were additions; **14.6** *paitten*, *itten* `לכו` (no *parā*); **27.8** GAM-*an* rendered twice; **19.2** `*הכבדה*` starred (*nakkī* does not agree with *šeknun*); **14.1–2** the verb back in its own line; **38.4** `[את …?]`.
+- *Brackets (the stem restored in the composite):* 4.1, 5.1, 8.2, 20.6, 21.2, 22.1, 25.1, 25.3, 31.5, 32.3, 32.4.
+*NG, grammar and sense.*
+- **15.8, 21.1, 27.1, 28.1** *apē=ma* is the subject, "but they" (the deity's men, 15.2; the verbs are 3pl; in 26.18, 23, 29.6 against the lord of the ritual), not "and those things": the list word is *kī*. `ואילו הם –`. **This replaces the fixed string `ואילו את ההם:`**; 21.2 then has its main clause (*laḫuwanzi*).
+- **21.6** *iyattari* 2sg mp. between two imperatives to the goddess: `וכאשר אַתְּ מתקדמת` (crux; 3sg possible, said in the note).
+- **15.10–11, 15.22** the *madga*-flour belongs to the *ḫarašpawant*-breads (a measure that precedes is of a loose thing, one that follows is the size of a bread; 28.2–3 "their flour"); **26.13, 28.6** `של חצי חופן`, `של חופן אחד` for the same reason (as 10.6).
+- **19.4** *karuiliyaš* is a genitive with É: "the ritual of the former house". **29.4** *karūili* agrees with the oil, not with the flask. **3.3** *n=aš*, **2.7** *n=aš* (no "also"), **3.4** =*šši* sg. `לה` (as 2.3). **15.16** *keldiya* is a dative, no "and". **26.9** =*šši … kattan* "under her", as 17.6. **22.1** *anda ištappan* `סגור` (opened again in 29.2). **26.3, 31.11** *warāni* `נשרף`. **9.1** *lukkatta* `למחרת`. **1.2** the participle `ובא (הדבר)`.
+- *Brackets:* 7.3 (`[מערכת] אחת [של מיטה קטנה]`), 29.5, 29.7, 31.4, 31.9.
+
+**(b) Consistency: DG 1, NG 2 lines.** DG 42.2 *daganzipa-* `קרקע` (as 6.4, 32.2; 42.3 keeps the invocation's `השמים והארץ`). NG 16.6–7 *mān … mān* `בין … בין` (as 4.7–6.7). (NG 7.2 *peran pedunaš* as 3.6, 7.3 and 3.4 were aligned already in the first pass.)
+All other fixed strings of the Proposals agree copy against copy (0 repeated-line differences). The rulings of Reviewers 1 and 2 hold: *namma* `ועוד`; with a negation "no more" `לא / אַל … עוד` (NG 19.4, DG 9.5).
+
+**(c) Hebrew: DG 12, NG 8 lines.**
+- *Misreadings, now vocalized:* DG 6.6 `יְשַׁלְּחוּ`, 8.1 `קָנֶה` ("bought"), 15.1, 40.7 `אִסְרוּ`, 21.2, 22.4 `אַתְּ`, 43.7 `יֵלְדוּ` (31.1 `הַבְּדִיל` in the first pass); NG **1.3 `שֶׁמִּן`** (it read "oil"), 4.1, 8.3 `כְּבֵנוֹת`, 21.6 `אַתְּ`, 31.4 `שׁוּחָה`.
+- DG 9.5 `ובחזרה אַל יבואו עוד!`; 13.8–9 `ולמעלה, השמים זעמו, / ולמטה, הארץ זעמה.` (it read "above the heavens they were angry"); 30.4 `מלמעלה`; 45.2 `ומעליה` (the trough is feminine). NG 3.3 the word order; 12.4 `פנימה, לפני הָאֵלָה,`; 25.2 a main clause cannot open with `ועוד:` (Reviewer 1).
+
+**Cruxes.**
+- *DG confirmed:* 13.4 (*āpi* without an ending also in the nominative list of KBo 48.89+, against the acc. *āpin* in 17.5: an address); 14.1–2 (the diviner is sent); 18.4–5; 19.1; 20.2–6 (the one who comes to draw speaks); 22.1–3 (`(אל) השיער` stays an addition); 24.2 (starred; KBo 10.45+ and KUB 12.56 *šakuwa*); 26.5–7 (left open); 31.3 (starred), 31.6–7 (transliterated); 32.3; 33.3 (starred); 42.2 (starred). *Changed:* 38.4, 48.1.
+- *NG confirmed:* 1.2, 7.1, 7.4, 20.2–3 (who "went about" there is lost: only *na-*, pl.; the guess "the builders" is out of the note), 24.4, 26.10, 31.7–8. 13.13: KBo 34.79+ has the 3sg *arnamitti* ("the lord of the ritual …, and he rises"): added. *Changed:* 9.1, 21.6.
+
+**Notes, headings, introductions.**
+- *Without a source on disk, removed:* Hoffner 1967 (DG 13.4, NG 12.7: now "scholars"); "the Hurrian Šawuška of Nineveh" (DG 18.5: the text gives GAŠAN, IŠTAR and the ending -*li*).
+- *Claims no line carries, removed or softened:* DG 8.4, 11.1, 11.4, 12.3, 16.2, 17.2, 19.4, 22.6, 23.1, 28.3, 30.1, 30.5, 31.2, 33.5 (they do get a lamb: 45.6), 34.2, 38.6, 38.7, 39.4, 42.6 (who pulls), 43.4, 46.1; NG 2.1, 3.1, 9.2, 9.8, 9.12, 10.1, 10.2, 13.8 (which star is not said), 15.17, 17.7, 18.3, 21.8, 24.2, 26.17, 27.7, 29.5, 31.3.
+- *Corrected:* NG 1.1 (Hittite has genders, but no masculine / feminine); NG 32.3 and the introduction (EBo 359 is a scrap of a second tablet: "tablet two, not complete"). *Added variants:* DG 1.2 (KBo 54.18 abl. *linkiyaz*), 10.1, 10.3, 12.4, 45.1; NG 13.13. Headings DG § 21, NG § 13.
+
+**The composites (not edited).** DG 31.5: KBo 10.45+ III 32 preserves [*ku-u*]-*un* {LÚ}AZU *i*[*š-*: the object "this *areša-*" and the subject "the diviner" are both to be had from it. DG 25.9: the restoration GÚ.GAL.GAL stays doubtful (KBo 10.45+ has GÚ.[…]). DG 48.1: ⸢LÚ⸣-*ši* is preserved in KUB 7.41 Rs. 25′: the bracket is too wide.
+DG 8.2, 22.1: words bracketed in the lead are preserved in the duplicate (KBo 10.45+ I 18′, II 39); the Hebrew follows the composite's brackets.
+
+**For the tables.** Trap rows that would have caught errors here: `שמן` for *mān* + ablative (`שֶׁמִּן`), `קנה` with GI (`קָנֶה`), `כבנות` with TUDITTUM (`כְּבֵנוֹת`; QV has it unvocalized too), `אסרו` with an imperative of *išḫiya-* (`אִסְרוּ`). The gate for AN.NA is still open (the coordinator's list above): DG 31.1 passes with the vocalized `הַבְּדִיל`, without an escape. One escape is left, NG 14.3 (`מטהרים`).
+**For other texts.** *war-* mp. "burn": `נשרף` of an offering here, AZ 60 `ארז דולק` (a split by sense, or harmonize). {GIŠ}*arkammi-* `כינור` stands (HE; TLHdig: "a kind of harp or lyre"); *galgalturi-* `מצלתיים` (HE, UL) is glossed "tambourine(?)" by TLHdig: a note for the lead.
+**Open.** The clean files must be rebuilt: until then `verify --strict` reports "translation != annotated" for the 78 changed lines and nothing else.

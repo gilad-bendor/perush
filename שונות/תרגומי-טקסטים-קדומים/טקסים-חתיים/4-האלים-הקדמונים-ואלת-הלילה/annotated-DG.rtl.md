@@ -21,6 +21,7 @@
 `[k]u-úr-ku-ri-ma-aš li-in-ki-ia-aš pár-ku-nu-wa-[an-zi]`
 > מפחד, משבועה מטהרים –
 - **פירוק:** `[k]u-úr-ku-ri-ma-aš` – kurkurimma- "fear, threat", gen. ("מפחד"); `li-in-ki-ia-aš` – lingai- "oath", gen. ("משבועה"); `pár-ku-nu-wa-[an-zi]` – parkunu- "purify", pres. 3pl ("מטהרים").
+- **נוסחים:** KBo 54.18 כותב כאן אבלטיב, [*li*]*nkiyaz*, "מן השבועה": "מטהרים מ־" גם בפירוש.
 - **הערות:** *kurkurimma-* היא מלה נדירה. TLHdig מציע "סבך(?)"; קריאתנו "פחד, איום", לפי הפועל *kurkuriya-* ("אל תפחדו", TE 14).
 
 ### 1.3
@@ -69,8 +70,8 @@
 
 ### 4.1
 `nu ki-iš-ša-an me-ma-i ták-na-a-aš {D}UTU-i ki-i p[u-ru-ut]`
-> וכך הוא אומר: "אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה, את החומר הזה
-- **פירוק:** `ki-iš-ša-an` – kiššan "thus" ("כך"); `me-ma-i` – mema- "say", pres. 3sg ("אומר"); `ták-na-a-aš {D}UTU-i` – taknaš {D}UTU "the Sun-goddess of the Earth", voc. or d.-l. ("אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה"); `ki-i` – kā- "this", n. ("הזה"); `p[u-ru-ut]` – purut- "mud, clay, plaster" (partly restored) ("את החומר").
+> וכך הוא אומר: "אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה, [את החומר] הזה
+- **פירוק:** `ki-iš-ša-an` – kiššan "thus" ("כך"); `me-ma-i` – mema- "say", pres. 3sg ("אומר"); `ták-na-a-aš {D}UTU-i` – taknaš {D}UTU "the Sun-goddess of the Earth", voc. or d.-l. ("אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה"); `ki-i` – kā- "this", n. ("הזה"); `p[u-ru-ut]` – purut- "mud, clay, plaster" (mostly restored) ("את החומר").
 - **הערות:** הסיומת -i של {D}UTU יכולה להיות פנייה או "אל": "לאֵלַת־השמש". קריאתנו פנייה, כי היא זו שתתבקש לפתוח את השער (12.3). היא מולכת על עולם המתים.
 
 ### 4.2
@@ -91,8 +92,8 @@
 
 ### 5.1
 `na-aš-šu DUMU.LÚ.U₁₉.LU li-in-kat-ta na-aš-ma e-eš-ḫar i-[ia-at]`
-> או שאדם נשבע, או שעשה דם,
-- **פירוק:** `DUMU.LÚ.U₁₉.LU` – DUMU.LÚ.U₁₉.LU "human being" ("אדם"); `li-in-kat-ta` – li(n)k- "swear", pret. 3sg ("נשבע"); `e-eš-ḫar` – ēšḫar "blood" ("דם"); `i-[ia-at]` – iya- "do, make", pret. 3sg ("עשה").
+> או שאדם נשבע, או [שעשה] דם,
+- **פירוק:** `DUMU.LÚ.U₁₉.LU` – DUMU.LÚ.U₁₉.LU "human being" ("אדם"); `li-in-kat-ta` – li(n)k- "swear", pret. 3sg ("נשבע"); `e-eš-ḫar` – ēšḫar "blood" ("דם"); `i-[ia-at]` – iya- "do, make", pret. 3sg (mostly restored) ("עשה").
 - **הקבלה:** [equivalent] ↔ `וּבָאָה אֶל בֵּית הַגַּנָּב וְאֶל בֵּית הַנִּשְׁבָּע בִּשְׁמִי לַשָּׁקֶר` (זכריה ה:ד) – שבועת שקר נכנסת לבית, לנה בו ומכלה אותו.
 - **הערות:** "עשה דם" הוא הביטוי החתי לרצח. "נשבע" – מן ההקשר, שבועת שקר. הבוחן אינו יודע מה קרה, ומונה את כל האפשרויות: הרעה חייבת להיקרא בשמה כדי שאפשר יהיה לסלק אותה.
 
@@ -118,8 +119,8 @@
 
 ### 6.1
 `[n]a-aš-ma-za a-ni-i-e-et ku-iš-ki na-ša-an an-da [`
-> או שמישהו *פעל* לעצמו, ואותו פנימה […]
-- **פירוק:** `a-ni-i-e-et` – aniya- "work, perform (a rite)", pret. 3sg, with -za ("פעל"); `ku-iš-ki` – kuiški "someone" ("מישהו"); `an-da` – anda "in(to)" ("פנימה").
+> או שמישהו *פעל* לעצמו, והוא פנימה […]
+- **פירוק:** `a-ni-i-e-et` – aniya- "work, perform (a rite)", pret. 3sg, with -za ("פעל"); `ku-iš-ki` – kuiški "someone" ("מישהו"); `na-ša-an` – n=aš=šan "and he" ("והוא"); `an-da` – anda "in(to)" ("פנימה").
 - **הערות:** *aniya-* הוא "לעשות מעשה־טקס". כאן, ברשימת הפשעים, מעשה של מאגיה עוינת: קריאתנו.
 
 ### 6.2
@@ -146,7 +147,7 @@
 
 ### 6.6
 `{É}ḫi-i-la-aš KÁ{ḪI.A}-eš ar-ḫa tar-na-an-[du]`
-> שערי החצר – ישלחו הלאה!"
+> שערי החצר – יְשַׁלְּחוּ הלאה!"
 - **פירוק:** `{É}ḫi-i-la-aš` – ḫila- "courtyard", gen. ("החצר"); `KÁ{ḪI.A}-eš` – KÁ (āška-) "gate", nom. pl. ("שערי"); `ar-ḫa` – arḫa "away, off" ("הלאה"); `tar-na-an-[du]` – tarna- "release", imp. 3pl ("ישלחו").
 - **הערות:** כל חלקי הבית נקראים בשמם ומצווים להרפות. הם אינם אשמים, הם אוחזים ברעה כמו יד קפוצה.
 
@@ -173,12 +174,12 @@
 
 ### 8.1
 `na-aš-kán pa-ra-a pa-iz-zi KÁ-aš pé-ra-an GI-an {URUDU}a-t[e-eš-ši-it]`
-> והוא יוצא. לפני השער קנה בגרזן
+> והוא יוצא. לפני השער קָנֶה בגרזן
 - **פירוק:** `pa-ra-a` – parā "out", with pai- ("יוצא"); `KÁ-aš` – KÁ (āška-) "gate", gen. ("השער"); `pé-ra-an` – peran "before" ("לפני"); `GI-an` – GI "reed", acc. ("קנה"); `{URUDU}a-t[e-eš-ši-it]` – atešša- "axe", instr. ("בגרזן").
 
 ### 8.2
 `ar-ḫa kar-aš-zi nu ki-iš-ša-an me-ma-i ku-u-un-wa [GI-an GIM-an]`
-> הוא כורת, וכך הוא אומר: "כמו שאת [הקנה] הזה
+> הוא כורת, וכך הוא אומר: "[כמו שאת הקנה] הזה
 - **פירוק:** `kar-aš-zi` – karš- "cut off", pres. 3sg ("כורת"); `ki-iš-ša-an` – kiššan "thus" ("כך"); `me-ma-i` – mema- "say", pres. 3sg ("אומר"); `ku-u-un-wa` – kā- "this", acc. + -wa (quot.) ("הזה"); `[GI-an` – GI "reed", acc. (restored) ("הקנה"); `GIM-an]` – māḫḫan "as" (restored) ("כמו ש").
 
 ### 8.3
@@ -191,7 +192,7 @@
 `[i-d]a-a-lu e-eš-ḫar QA-TAM-MA kar-aš-du na-at EGIR-pa l[e-e ú-ez-zi]`
 > כך יכרות את הדם הרע, ובחזרה אַל [יבוא]!"
 - **פירוק:** `[i-d]a-a-lu` – idālu- "evil", n. ("הרע"); `e-eš-ḫar` – ēšḫar "blood" ("הדם"); `QA-TAM-MA` – QĀTAMMA "so" ("כך"); `kar-aš-du` – karš- "cut off", imp. 3sg ("יכרות"); `EGIR-pa` – āppa "back" ("בחזרה"); `l[e-e` – lē "let not" ("אַל"); `ú-ez-zi]` – uwa- "come", pres. 3sg ("יבוא").
-- **הערות:** זו הצורה הקבועה של הדיבור המאגי: "כמו ש… – כך …". הדוגמה נעשית לעיני האֵלים והבית, והמלים קושרות אותה לדבר. אין בקשה ואין הסבר.
+- **הערות:** זו הצורה הקבועה של הדיבור המאגי: "כמו ש… – כך …". הדוגמה נעשית לעיני האֵלים והבית, והמלים קושרות אותה לדבר. 
 
 
 ## § 9 – היין והצינור
@@ -220,8 +221,8 @@
 
 ### 9.5
 `[kur-ku-ri-im-ma-aš pa-ra-a la-ḫu-wa]-ru na-at nam-ma EGIR-pa le-e ú-ez-zi`
-> [הפחד – החוצה יישפכו], ועוד בחזרה אַל יבואו!"
-- **פירוק:** `[kur-ku-ri-im-ma-aš` – kurkurimma- "fear, threat", nom. (restored) ("הפחד"); `pa-ra-a` – parā "out, forth" ("החוצה"); `la-ḫu-wa]-ru` – laḫuwa- "pour", imp. 3sg mp. (restored) ("יישפכו"); `nam-ma` – namma "again, still" ("ועוד"); `EGIR-pa` – āppa "back" ("בחזרה"); `le-e` – lē "let not" ("אַל"); `ú-ez-zi` – uwa- "come", pres. 3sg (with lē) ("יבואו").
+> [הפחד – החוצה יישפכו], ובחזרה אַל יבואו עוד!"
+- **פירוק:** `[kur-ku-ri-im-ma-aš` – kurkurimma- "fear, threat", nom. (restored) ("הפחד"); `pa-ra-a` – parā "out, forth" ("החוצה"); `la-ḫu-wa]-ru` – laḫuwa- "pour", imp. 3sg mp. (restored) ("יישפכו"); `nam-ma` – namma "again, still", with lē "no more" ("עוד"); `EGIR-pa` – āppa "back" ("בחזרה"); `le-e` – lē "let not" ("אַל"); `ú-ez-zi` – uwa- "come", pres. 3sg (with lē) ("יבואו").
 
 
 ## § 10 – הכלי הנשבר על הגג
@@ -230,6 +231,7 @@
 `[na]-aš-ta {DUG}ḫa-né-eš-ša-an šu-uḫ-ḫa-az GAM pé-eš-ši-ia-zi`
 > ואת כלי־השאיבה מן הגג הוא משליך מטה,
 - **פירוק:** `{DUG}ḫa-né-eš-ša-an` – ḫanišša- "vessel for drawing", acc. ("כלי־השאיבה"); `šu-uḫ-ḫa-az` – šuḫḫa- "roof", abl. ("מן הגג"); `GAM` – katta "down" (GAM) ("מטה"); `pé-eš-ši-ia-zi` – peššiya- "throw", pres. 3sg ("משליך").
+- **נוסחים:** KBo 48.89+: "הם משליכים", ברבים.
 
 ### 10.2
 `na-an ar-ḫa du-wa-ar-né-ez-zi pu-ru-ut-⸢ma⸣ ku-it`
@@ -238,8 +240,9 @@
 
 ### 10.3
 `[d]a-aš-ke-et nu ku-wa-pí KIN-az ḫu-[u]-⸢ma⸣-an kit-it-ta-at`
-> היה לוקח – היכן שהכול, מן הציוד, היה מונח,
-- **פירוק:** `[d]a-aš-ke-et` – dā- "take", iter. pret. 3sg ("היה לוקח"); `ku-wa-pí` – kuwapi "where" ("היכן ש"); `KIN-az` – KIN (aniyatt-) "(ritual) work, gear", abl. ("מן הציוד"); `ḫu-[u]-⸢ma⸣-an` – ḫumant- "all" ("הכול"); `kit-it-ta-at` – ki- "lie", pret. 3sg ("היה מונח").
+> היה לוקח – היכן שהציוד, כולו, היה מונח,
+- **פירוק:** `[d]a-aš-ke-et` – dā- "take", iter. pret. 3sg ("היה לוקח"); `ku-wa-pí` – kuwapi "where" ("היכן ש"); `KIN-az` – KIN (aniyatt-) "(ritual) work, gear", nom. (= aniyaz) ("הציוד"); `ḫu-[u]-⸢ma⸣-an` – ḫumant- "all" ("כולו"); `kit-it-ta-at` – ki- "lie", pret. 3sg ("היה מונח").
+- **נוסחים:** IBoT 2.128+ כותב במלים *aniyaz ḫ*[*ūman*], "הציוד, הכול", ומכאן קריאת KIN-*az* כנומינטיב; KBo 48.89+: "[ה]כול".
 
 ### 10.4
 `⸢a-pu-u⸣-un-na a-pí-ia pé-e-da-a-[i]`
@@ -254,7 +257,7 @@
 > והוא הולך אל גְּדַת הנהר; ושמן, יין־שכר,
 - **פירוק:** `wa-ap-pu-wa-aš` – wappu- "river-bank", d.-l. pl. ("אל גדת הנהר"); `pa-iz-zi` – pai- "go", pres. 3sg ("הולך"); `Ì-an` – Ì "oil", acc. ("שמן"); `KAŠ.GEŠTIN` – KAŠ.GEŠTIN "beer-wine" ("יין־שכר").
 - **נוסחים:** KBo 10.45+ כותב אחרי "שמן" *dāi*, "הוא לוקח", בטעות: הפועל בא רק בסוף הרשימה (11.3), וכך ב־KBo 48.89+.
-- **הערות:** *wappu-* היא הגדה שממנה לוקחים טיט, ושם גרים האֵלים שנוצרים מן הטיט. הטקס עובר מן הבית אל המקום שבו מתחיל עולם האדמה.
+- **הערות:** *wappu-* היא הגדה שממנה לוקחים טיט (15.2). הטקס עובר מן הבית אל המקום שבו מתחיל עולם האדמה.
 
 ### 11.2
 `wa-al-ḫi mar-nu-wa-an ku-it-⸢ta⸣ pa-⸢ra⸣-a GAL.GIR₄`
@@ -268,9 +271,9 @@
 
 ### 11.4
 `nu-uš-ša-an pát-te-eš-ni GAM-an-ta ḫu-u-uk-zi nu ⸢kiš-an me-ma-i⸣`
-> ואותו אל תוך הבור, מטה, הוא שוחט, וכך הוא אומר:
+> ו(אותו) אל תוך הבור, מטה, הוא שוחט, וכך הוא אומר:
 - **פירוק:** `pát-te-eš-ni` – patteššar "pit", d.-l. ("הבור"); `GAM-an-ta` – kattanda "down into" (GAM) ("מטה"); `ḫu-u-uk-zi` – ḫuek- / ḫuk- "slaughter", pres. 3sg ("שוחט"); `⸢kiš-an` – kiššan "thus" ("כך"); `me-ma-i⸣` – mema- "say", pres. 3sg ("אומר").
-- **הערות:** הדם יורד אל תוך האדמה, אל האֵלים הקדמונים: זו ההזמנה. רק אחריה באות המלים.
+- **הערות:** הדם יורד אל תוך האדמה, אל האֵלים הקדמונים: כנראה זו ההזמנה, והמלים באות אחריה.
 
 
 ## § 12 – "הִנֵּה אני, בן־אדם, באתי"
@@ -294,12 +297,13 @@
 > את הָאֵלִים – לזמן באתי. ואֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה את השער תפתח,
 - **פירוק:** `DINGIR{MEŠ}` – DINGIR "god", pl. ("הָאֵלִים"); `kal-le-eš-šu-wa-an-zi` – kallišš- "summon, invite", inf. ("לזמן"); `ú-wa-nu-un` – uwa- "come", pret. 1sg ("באתי"); `ták-na-aš {D}UTU-uš` – taknaš {D}UTU "the Sun-goddess of the Earth", nom. ("אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה"); `KÁ.GAL` – KÁ.GAL "(city-)gate" ("השער"); `ḫa-a-šu` – ḫaš(š)- "open", imp. 3sg ("תפתח").
 - **הקבלה:** [equivalent] ↔ `הֲנִגְלוּ לְךָ שַׁעֲרֵי מָוֶת` (איוב לח:יז); `אֵלֵכָה בְּשַׁעֲרֵי שְׁאוֹל` (ישעיהו לח:י) – לעולם המתים יש שערים גם במקרא; שם הם נפתחים כדי להיכנס, וכאן כדי לעלות.
-- **הערות:** המוות הוא עיר עם שער, והיא השוערת.
+- **הערות:** לעולם שמתחת לאדמה יש שער, ואֵלַת־השמש של האדמה היא הפותחת אותו.
 
 ### 12.4
 `na-aš-ta an-da ka-ru-ú-i-li-e-eš DINGIR{MEŠ}-uš ták-na-aš EN-uš`
-> ומשם את הָאֵלִים הקדמונים, אדוני האדמה,
+> ואת הָאֵלִים הקדמונים, אדוני האדמה,
 - **פירוק:** `an-da` – anda "in", with šarā tarna- "let up in" (not expressed); `ka-ru-ú-i-li-e-eš` – karuili- "former, primeval", pl. ("הקדמונים"); `DINGIR{MEŠ}-uš` – DINGIR "god", acc. pl. ("הָאֵלִים"); `ták-na-aš EN-uš` – tekan "earth", gen. + EN "lord", acc. pl. or sg. ("אדוני האדמה").
+- **נוסחים:** KBo 10.45+ (וגם KBo 55.46): "ואת הָאֵלִים הקדמונים וגם את אֵלַת־השמש של האדמה מן האדמה מעלה תשלח".
 - **הערות:** "האֵלים הקדמונים" הם דור האֵלים שקדם לאֵל הסערה והורד אל מתחת לאדמה (33.5–6). כאן הם נקראים לשפוט את בית הדם (29).
 
 ### 12.5
@@ -332,8 +336,8 @@
 `{D}a-a-pí na-aš-kán ša-ra-a tar-ni DUMU.LÚ.U₁₉.LU`
 > הַשּׁוּחָה, שלחי אותם מעלה! (אני,) בן־אדם,
 - **פירוק:** `{D}a-a-pí` – {D}Āpi "the (deified) ritual pit", voc. ("השוחה"); `ša-ra-a` – šarā "up" ("מעלה"); `tar-ni` – tarna- "release, let", imp. 2sg ("שלחי"); `DUMU.LÚ.U₁₉.LU` – DUMU.LÚ.U₁₉.LU "human being" ("בן־אדם").
-- **הקבלה:** [equivalent] ↔ `דִּרְשׁוּ אֶל הָאֹבוֹת וְאֶל הַיִּדְּעֹנִים` (ישעיהו ח:יט) – הופנר (1967) השווה את *āpi-* ואת מקבילותיה האכדיות והחוריות אל המלה העברית; התרגום אינו מכריע, ולכן "שוחה".
-- **הערות:** הַשּׁוּחָה (*āpi-*), הבור שדרכו מדברים עם העולם התחתון, היא עצמה אֵלה. שאר השמות באקוזטיב, ורק היא בלי סיומת, ולכן קריאתנו: אליה פונים. KBo 48.89+ מונה את כולם בנומינטיב.
+- **הקבלה:** [equivalent] ↔ `דִּרְשׁוּ אֶל הָאֹבוֹת וְאֶל הַיִּדְּעֹנִים` (ישעיהו ח:יט) – חוקרים השוו את *āpi-* אל המלה העברית; התרגום אינו מכריע, ולכן "שוחה".
+- **הערות:** הַשּׁוּחָה (*āpi-*), הבור שדרכו מדברים עם העולם התחתון, היא עצמה אֵלה. שאר השמות באקוזטיב, ורק היא בלי סיומת, ולכן קריאתנו: אליה פונים. גם ב־KBo 48.89+, שמונה את שאר האֵלים בנומינטיב, היא בלי סיומת, ואילו ברשימה של 17.5 היא באקוזטיב, *āpin*.
 - **הערת שוליים:** "השוחה" (בחתית *āpi*) היא הבור הטקסי שדרכו מדברים עם האֵלים שמתחת לאדמה, והיא עצמה אֵלה. חוקרים השוו את המלה אל "אוב" המקראי.
 
 ### 13.5
@@ -354,14 +358,14 @@
 
 ### 13.8
 `wa-aš-ta-uš ki-ša-at nu-za še-er ne-pí-iš ša-a-i[t]`
-> (ו)חטאים נעשו; ומעל השמים זעמו,
-- **פירוק:** `wa-aš-ta-uš` – waštai- "sin", pl. ("חטאים"); `ki-ša-at` – kiš- "become, happen", pret. 3sg mp. ("נעשו"); `še-er` – šēr "above, on" ("מעל"); `ne-pí-iš` – nepiš- "heaven" ("השמים"); `ša-a-i[t]` – šāi- "be angry", pret. 3sg ("זעמו").
+> (ו)חטאים נעשו; ולמעלה, השמים זעמו,
+- **פירוק:** `wa-aš-ta-uš` – waštai- "sin", pl. ("חטאים"); `ki-ša-at` – kiš- "become, happen", pret. 3sg mp. ("נעשו"); `še-er` – šēr "above" ("ולמעלה"); `ne-pí-iš` – nepiš- "heaven" ("השמים"); `ša-a-i[t]` – šāi- "be angry", pret. 3sg ("זעמו").
 - **הקבלה:** [equivalent] ↔ `אָלֹה וְכַחֵשׁ וְרָצֹחַ` (הושע ד:ב), `עַל כֵּן תֶּאֱבַל הָאָרֶץ` (הושע ד:ג) – שבועה ודם בבית אחד, והעולם כולו מגיב.
 
 ### 13.9
 `GAM-an-ma-za te-kán ša-a-it`
-> ומתחת הארץ זעמה.
-- **פירוק:** `GAM-an-ma-za` – kattan "below" (GAM) + -ma ("ומתחת"); `te-kán` – tekan "earth" ("הארץ"); `ša-a-it` – šāi- "be angry", pret. 3sg ("זעמה").
+> ולמטה, הארץ זעמה.
+- **פירוק:** `GAM-an-ma-za` – kattan "below" (GAM) + -ma ("ולמטה"); `te-kán` – tekan "earth" ("הארץ"); `ša-a-it` – šāi- "be angry", pret. 3sg ("זעמה").
 - **הקבלה:** [equivalent] ↔ `כִּי הַדָּם הוּא יַחֲנִיף אֶת הָאָרֶץ` (במדבר לה:לג) – הדם פוגע בארץ עצמה. בתורה דם השופך מיישב זאת; כאן מיישב זאת הטקס, והרוצח אינו מוזכר.
 - **הערות:** דם בבית אחד מקלקל את היחס בין הבית לשמים ולארץ. אין כאן מלה על מי שנהרג ועל עונשו של ההורג: השאלה היא איך מסלקים את מה שנשאר.
 - **הערת שוליים:** השווה במדבר לה:לג: "כי הדם הוא יחניף את הארץ". כאן השמים והארץ עצמם זועמים; אבל הטקס אינו מחפש את הרוצח, אלא את הדם שנשאר בבית.
@@ -371,14 +375,14 @@
 
 ### 14.1
 `šu-me-eš-ša ka-ru-ú-i-li-ia-aš DINGIR{MEŠ}-aš {D}10-aš {LÚ}AZU`
-> ואליכם, הָאֵלִים הקדמונים, שיגר אֵל הַסְּעָרָה את הבוחן
+> ואליכם, הָאֵלִים הקדמונים, אֵל הַסְּעָרָה את הבוחן
 - **פירוק:** `šu-me-eš-ša` – šumeš "you", pl. + =a ("ואליכם"); `ka-ru-ú-i-li-ia-aš DINGIR{MEŠ}-aš` – karuili- "primeval" + DINGIR "god", d.-l. pl. ("הָאֵלִים הקדמונים"); `{D}10-aš` – {D}10 "the Storm-god", nom. ("אֵל הַסְּעָרָה"); `{LÚ}AZU` – {LÚ}AZU "diviner-exorcist" ("הַבּוֹחֵן").
 - **הערות:** תחביר השורה פתוח. {LÚ}AZU כתוב בלי סיומת, ואפשר לקרוא גם "אֵל הסערה הבוחן שיגר (אותי)". קריאתנו: הבוחן הוא השליח. כך הוא מסביר מדוע "לא על דעת עצמי באתי".
 
 ### 14.2
 `ták-na-za u-i-ia-at nu-uš-ma-aš ki-i ut-tar te-et`
-> דרך האדמה, ואת הדבר הזה אמר לכם:
-- **פירוק:** `ták-na-za` – tekan "earth", abl. ("דרך האדמה"); `u-i-ia-at` – uiya- "send", pret. 3sg (at the end of 14.1 in Hebrew); `ki-i` – kā- "this", n. ("זה"); `ut-tar` – uttar "word" ("הדבר"); `te-et` – te- "say", pret. 3sg ("אמר").
+> דרך האדמה שיגר, ואת הדבר הזה אמר לכם:
+- **פירוק:** `ták-na-za` – tekan "earth", abl. ("דרך האדמה"); `u-i-ia-at` – uiya- "send", pret. 3sg ("שיגר"); `ki-i` – kā- "this", n. ("זה"); `ut-tar` – uttar "word" ("הדבר"); `te-et` – te- "say", pret. 3sg ("אמר").
 
 ### 14.3
 `[ ] ḪUL-lu pa-ap-⸢ra-tar⸣`
@@ -397,8 +401,8 @@
 
 ### 14.6
 `[ E]GIR-an pa-it-tén nu-kán i-it-tén`
-> […] צאו מאחור, ולכו;
-- **פירוק:** `E]GIR-an` – āppan "behind, after" (EGIR) ("מאחור"); `pa-it-tén` – pai- "go", imp. 2pl ("צאו"); `i-it-tén` – i- "go", imp. 2pl ("ולכו").
+> […] לכו מאחור, לכו;
+- **פירוק:** `E]GIR-an` – āppan "behind, after" (EGIR) ("מאחור"); `pa-it-tén` – pai- "go", imp. (or pret.) 2pl ("לכו"); `i-it-tén` – i- "go", imp. 2pl ("לכו").
 
 ### 14.7
 `[ ] ḪUL-lu pa-ap-ra-tar e-eš-ḫar`
@@ -421,7 +425,7 @@
 
 ### 15.1
 `[ GÌR{M]EŠ}-ŠÚ ŠU{MEŠ}-ŠÚ iš-ḫi-ia-at-tén na-at-kán GAM-an-ta`
-> [… את רגליו] (ו)את ידיו אסרו, ואותו מטה,
+> [… את רגליו] (ו)את ידיו אִסְרוּ, ואותו מטה,
 - **פירוק:** `GÌR{M]EŠ}-ŠÚ` – GÌR "foot", pl. + "its" (restored) ("את רגליו"); `ŠU{MEŠ}-ŠÚ` – ŠU "hand", pl. + "its" ("את ידיו"); `iš-ḫi-ia-at-tén` – išḫiya- "bind, tie up", imp. 2pl ("אסרו"); `GAM-an-ta` – kattanda "down into" (GAM) ("מטה").
 - **הערות:** הרעה היא אסיר: יש לה ידיים ורגליים, כובלים אותה ומורידים אותה אל הכלא שמתחת לאדמה. הדימוי חוזר ב־40.6–7.
 
@@ -460,7 +464,7 @@
 `[na-aš]-ša-an {TÚG}ku-re-eš-ni i-ia-an-na-i na-aš-kán an-da pa-iz-zi`
 > ועל המטפחת הוא יוצא לדרך, והוא הולך פנימה.
 - **פירוק:** `{TÚG}ku-re-eš-ni` – kureššar "(length of) cloth, scarf", d.-l. ("על המטפחת"); `i-ia-an-na-i` – iyannai- "march, set out", pres. 3sg ("יוצא לדרך"); `an-da` – anda "in(to)" ("פנימה"); `pa-iz-zi` – pai- "go", pres. 3sg ("הולך").
-- **הערות:** הבד הפרוש הוא דרך: הבוחן מוביל בו את הטיט, שעומד להיעשות אֵלים, אל מקומם. גם ב־NG מושכים אֵלה בדרכים כאלה (NG 21, 24).
+- **הערות:** הבד הפרוש הוא דרך, והבוחן הולך עליה; אולי הטיט, שעומד להיעשות אֵלים, בידו. גם ב־NG מושכים אֵלה בדרכים כאלה (NG 21, 24).
 
 
 ## § 17 – האֵלים של טיט
@@ -475,7 +479,7 @@
 > ואת הָאֵלִים האלה הוא עושה: אַדוּנְטַרִּי הבוחן,
 - **פירוק:** `[ku]-uš` – kā- "this", acc. pl. ("האלה"); `DINGIR{MEŠ}` – DINGIR "god", pl. ("הָאֵלִים"); `DÙ-zi` – iya- "make" (DÙ), pres. 3sg ("עושה"); `{D}a-du-un-tar-ri-in` – {D}Aduntarri, acc. ("אדונטרי"); `{LÚ}AZU` – {LÚ}AZU "diviner-exorcist" ("הַבּוֹחֵן").
 - **הקבלה:** [divergence] ↔ `וַיִּיצֶר יְהוָה אֱלֹהִים אֶת הָאָדָם עָפָר מִן הָאֲדָמָה` (בראשית ב:ז) – שם האל עושה אדם מן האדמה; כאן האדם עושה אֵלים מן הטיט.
-- **הערות:** בהכנת הטיט אין שום הסתרה: האֵלים הם מעשה ידיו של הבוחן, והם האֵלים עצמם. הטיט מן הגדה, שממנה עולים האֵלים, הוא הגוף הנכון להם.
+- **הערות:** הטקסט אינו מסתיר דבר: האֵלים הם מעשה ידיו של הבוחן, ובכל זאת הם נקראים "אֵלים", ומושיבים אותם.
 
 ### 17.3
 `{D}zu-ul-ki-in 〈〈ŠA〉〉 {MUNUS}ENSI {D}ir-pí-ti-ga-an`
@@ -494,17 +498,18 @@
 
 ### 17.6
 `nu-uš KI-an iš-pa-a-ri nu-uš-ša-an ku-u-uš DINGIR{MEŠ} a-ša-ši`
-> ולהם על הקרקע הוא פורש (בד), ואת הָאֵלִים האלה הוא מושיב (עליו).
-- **פירוק:** `KI-an` – tekan "earth, ground" (KI) ("על הקרקע"); `iš-pa-a-ri` – išpar- "spread out", pres. 3sg ("פורש"); `ku-u-uš` – kā- "this", acc. pl. ("האלה"); `DINGIR{MEŠ}` – DINGIR "god", pl. ("הָאֵלִים"); `a-ša-ši` – ašaš- "seat", pres. 3sg ("מושיב").
+> ואותם על הקרקע הוא פורשׂ, ואת הָאֵלִים האלה הוא מושיב.
+- **פירוק:** `nu-uš` – nu + =uš "them", acc. pl. ("ואותם"); `KI-an` – tekan "earth, ground" (KI) ("על הקרקע"); `iš-pa-a-ri` – išpar- "spread out", pres. 3sg ("פורשׂ"); `ku-u-uš` – kā- "this", acc. pl. ("האלה"); `DINGIR{MEŠ}` – DINGIR "god", pl. ("הָאֵלִים"); `a-ša-ši` – ašaš- "seat", pres. 3sg ("מושיב").
 
 
 ## § 18 – אל המים
 
 ### 18.1
 `4 {DUG}ḪAB.ḪAB GEŠTIN NINDA.GUR₄.RA me-ma-al TU₇˽BA.BA.ZA {TU₇}kán-kán-ti da-a-i`
-> ארבעה קיתונות של יין, לחם עבה, גריסים, דייסה, תבשיל־גַּנְגַּתִי הוא שָׂם;
-- **פירוק:** `4 {DUG}ḪAB.ḪAB` – {DUG}ḪAB.ḪAB "jug" ("ארבעה קיתונות"); `GEŠTIN` – GEŠTIN "wine" ("יין"); `NINDA.GUR₄.RA` – NINDA.GUR₄.RA "thick bread" ("לחם עבה"); `me-ma-al` – memal "groats" ("גריסים"); `TU₇˽BA.BA.ZA` – TU₇ BA.BA.ZA "porridge" ("דייסה"); `{TU₇}kán-kán-ti` – {TU₇}gangati-, a stew with the gangati-plant ("תבשיל־גנגתי"); `da-a-i` – dai- "put", pres. 3sg ("שָׂם").
+> ארבעה קיתונות של יין, לחם עבה, גריסים, דייסה, תבשיל־גַּנְגַּתִי הוא לוקח;
+- **פירוק:** `4 {DUG}ḪAB.ḪAB` – {DUG}ḪAB.ḪAB "jug" ("ארבעה קיתונות"); `GEŠTIN` – GEŠTIN "wine" ("יין"); `NINDA.GUR₄.RA` – NINDA.GUR₄.RA "thick bread" ("לחם עבה"); `me-ma-al` – memal "groats" ("גריסים"); `TU₇˽BA.BA.ZA` – TU₇ BA.BA.ZA "porridge" ("דייסה"); `{TU₇}kán-kán-ti` – {TU₇}gangati-, a stew with the gangati-plant ("תבשיל־גנגתי"); `da-a-i` – dā- "take", pres. 3sg ("לוקח").
 - **הערות:** *gangati-* הוא צמח של טיהור; התבשיל ממנו חוזר בכל הטקסים האלה, גם ב־NG. שמו נשאר בתעתיק.
+- **הערות:** *dāi* הוא גם "שָׂם" וגם "לוקח". קריאתנו "לוקח": מיד אחר כך הוא הולך, כמו ב־36.1–2, ובמעיין הוא פורס לחם, מנסך יין ומשתמש בקיתון (25.3, 25.6).
 
 ### 18.2
 `na-aš ú-i-te-ni pa-iz-zi nu ⸢ki⸣-iš-ša-an me-ma-⸢i⸣`
@@ -526,7 +531,7 @@
 `{D}GAŠAN-iš ú-li-li-ia-az ú-et`
 > אִשְׁתַּר מן *הירק* באה."
 - **פירוק:** `{D}GAŠAN-iš` – {D}GAŠAN (= {D}IŠTAR) "Ištar", nom. ("אשתר"); `ú-li-li-ia-az` – ulili(ya)- "greenery", abl. ("הירק"); `ú-et` – uwa- "come", pret. 3sg ("באה").
-- **הערות:** כאן מתחיל מיתוס בתוך הטקס: האֵלה באה אל המעיין לשאוב מים, והמים שהבוחן שואב עכשיו הם המים שלה. {D}GAŠAN ו־{D}IŠTAR הם האֵלה החורית שַׁוְשְׁכָּה מנינוה, הכתובה בשמה של אשתר.
+- **הערות:** כאן מתחיל מיתוס בתוך הטקס: האֵלה באה אל המעיין לשאוב מים, והמים שהבוחן שואב עכשיו הם המים שלה. {D}GAŠAN, "הגבירה", ו־{D}IŠTAR (23.1, IBoT 2.128+) הם כתיבים של אותה אֵלה; שמה בפי הכותבים אינו נאמר, ורק הסיומת *-li* (21.1) מראה איך הוא נגמר. ביתה בנינוה (23.1).
 
 
 ## § 19 – האֵלה והכד הריק
@@ -539,7 +544,7 @@
 
 ### 19.2
 `a-ši-iš-kán-zi na-ak-ki-i {TÚG}ši-ik-nu-un-ma Ú-UL [e-d]i? na-i`
-> יושבות; ואילו את האדרת הכבדה אינה מפנה [*הצידה*];
+> יושבות; ואילו את האדרת *הכבדה* אינה מפנה [*הצידה*];
 - **פירוק:** `a-ši-iš-kán-zi` – ašaš- "seat", iter. pres. 3pl ("יושבות"); `na-ak-ki-i` – nakki- "heavy, weighty" ("הכבדה"); `{TÚG}ši-ik-nu-un-ma` – šeknu- "cloak", acc. + -ma ("האדרת"); `Ú-UL` – natta "not" (UL) ("אינה"); `[e-d]i?` – edi "to that side, aside" (partly restored) ("הצידה"); `na-i` – nai- "turn", pres. 3sg ("מפנה").
 
 ### 19.3
@@ -552,7 +557,7 @@
 `I-NA SAG.DU-ŠÚ-ma šu-um-ma-an-za-a-aš pu-ru-ši-ia-l[a-aš ki-i]t-ta-at`
 > ואילו על ראשה חבל של פּוּרוּשִׁיַּלָה [היה מונח].
 - **פירוק:** `I-NA SAG.DU-ŠÚ-ma` – INA "on" + SAG.DU "head" + "her" + -ma ("ואילו על ראשה"); `šu-um-ma-an-za-a-aš` – šummanza- "cord, rope", nom. ("חבל"); `pu-ru-ši-ia-l[a-aš` – purušiyala-, a head-band ("פורושילה"); `ki-i]t-ta-at` – ki- "lie", pret. 3sg (partly restored) ("היה מונח").
-- **הערות:** *purušiyala-* הוא סרט או כיסוי ראש עם רצועה. כך נראית אשה ההולכת לשאוב: חבל על הראש, כד ביד. האֵלה תוארה כשואבת מים כפרית.
+- **הערות:** *purušiyala-* הוא סרט או כיסוי ראש עם רצועה. חבל על הראש וכד ריק ביד: כך, כנראה, נראית מי שהולכת לשאוב, והאֵלה מתוארת כמותה.
 
 
 ## § 20 – המעיין והאגם מדברים
@@ -589,35 +594,35 @@
 
 ### 20.6
 `[ḫur-ta]-⸢a⸣-in wa-aš-túl kur-ku-ra-in pár-ku-nu-zi`
-> את הקללה, את החטא, את הפחד מטהרים!"
+> [את הקללה], את החטא, את הפחד מטהרים!"
 - **פירוק:** `[ḫur-ta]-⸢a⸣-in` – ḫurtai- "curse", acc. (partly restored) ("הקללה"); `wa-aš-túl` – waštul "sin" ("החטא"); `kur-ku-ra-in` – kurkurai- "fear, threat", acc. ("הפחד"); `pár-ku-nu-zi` – parkunu- "purify", pres. 3sg ("מטהרים").
 
 
-## § 21 – "שאב מים שבע פעמים"
+## § 21 – "שַׁאֲבִי מים שבע פעמים"
 
 ### 21.1
 `[ EGI]R-pa {D}GAŠAN-li te-ez-zi ḫa-a-ni wa-a-tar [7-ŠU]`
-> […] בחזרה לאִשְׁתַּר הוא אומר: "שאב מים [שבע פעמים];
-- **פירוק:** `EGI]R-pa` – āppa "back" ("בחזרה"); `{D}GAŠAN-li` – {D}GAŠAN (= {D}IŠTAR) "Ištar", d.-l. ("לאשתר"); `te-ez-zi` – te- "say", pres. 3sg ("אומר"); `ḫa-a-ni` – ḫan- "draw (water)", imp. 2sg ("שאב"); `wa-a-tar` – wātar "water" ("מים"); `[7-ŠU]` – "seven times" (restored) ("שבע פעמים").
+> […] הוא משיב לאִשְׁתַּר ואומר: "שַׁאֲבִי מים [שבע פעמים];
+- **פירוק:** `EGI]R-pa` – āppa "back", with te- "answer" ("משיב"); `{D}GAŠAN-li` – {D}GAŠAN (= {D}IŠTAR) "Ištar", d.-l. ("לאשתר"); `te-ez-zi` – te- "say", pres. 3sg ("אומר"); `ḫa-a-ni` – ḫan- "draw (water)", imp. 2sg ("שאבי"); `wa-a-tar` – wātar "water" ("מים"); `[7-ŠU]` – "seven times" (restored) ("שבע פעמים").
 - **נוסחים:** IBoT 2.128+ מוסיף אחרי שבע הפעמים "שפוך": שואבים שבע פעמים ושופכים, ורק את המים של הפעם התשיעית לוקחים. כך עושה הבוחן ב־25.3–5.
-- **הערות:** מי אומר – אבד. קריאתנו: המעיין או האגם משיבים לאֵלה ונותנים את סדר השאיבה.
+- **הערות:** מי אומר – אבד. קריאתנו: המעיין או האגם משיבים לאֵלה ונותנים לה את סדר השאיבה, ולכן הציווי כאן ובהמשך (21–22) בלשון נקבה; החתית אינה מבחינה בין זכר לנקבה.
 
 ### 21.2
 `[ 9-an-t]i-ma KASKAL-ši ú-e-ek-ti ku-it w[a-a-tar]`
-> […] ואילו בפעם [התשיעית] – המים אשר אתה מבקש –
-- **פירוק:** `9-an-t]i-ma` – "ninth", d.-l. + -ma (mostly restored) ("התשיעית"); `KASKAL-ši` – KASKAL (palša-) "road; time, turn", d.-l. ("בפעם"); `ú-e-ek-ti` – wek- "ask for, demand", pres. 2sg ("מבקש"); `ku-it` – kui- "which", n. ("אשר"); `w[a-a-tar]` – wātar "water" (partly restored) ("המים").
+> […] ואילו בפעם [התשיעית] – [המים] אשר אַתְּ מבקשת –
+- **פירוק:** `9-an-t]i-ma` – "ninth", d.-l. + -ma (mostly restored) ("התשיעית"); `KASKAL-ši` – KASKAL (palša-) "road; time, turn", d.-l. ("בפעם"); `ú-e-ek-ti` – wek- "ask for, demand", pres. 2sg ("מבקשת"); `ku-it` – kui- "which", n. ("אשר"); `w[a-a-tar]` – wātar "water" (mostly restored) ("המים").
 
 ### 21.3
 `[nu a-pa-a-at wa]-a-tar ḫa-a-ni na-at-za da-[a]`
-> [את] המים [ההם] שאב, ואותם קח לך!"
-- **פירוק:** `a-pa-a-at` – apā- "that", n. (restored) ("ההם"); `wa]-a-tar` – wātar "water" ("המים"); `ḫa-a-ni` – ḫan- "draw (water)", imp. 2sg ("שאב"); `da-[a]` – dā- "take", imp. 2sg (partly restored) ("קח").
+> [את] המים [ההם] שַׁאֲבִי, ואותם קחי לך!
+- **פירוק:** `a-pa-a-at` – apā- "that", n. (restored) ("ההם"); `wa]-a-tar` – wātar "water" ("המים"); `ḫa-a-ni` – ḫan- "draw (water)", imp. 2sg ("שאבי"); `da-[a]` – dā- "take", imp. 2sg (partly restored) ("קחי").
 
 
 ## § 22 – המים שמתחת לכיסא, והבז
 
 ### 22.1
 `{D}ku-mar-pí-ia-aš-ta G[AM-an ar-ḫ]a {GIŠ}ŠÚ.A-za te-d[a-na-aš a-ar-aš-zi]`
-> מתחת לכיסאו של קוּמַרְבִּי הלאה – (אל) השיער – [הם זורמים],
+> [מתחת] לכיסאו של קוּמַרְבִּי [הלאה] – (אל) השיער – [הם זורמים],
 - **פירוק:** `{D}ku-mar-pí-ia-aš-ta` – {D}Kumarbi, gen. ("קומרבי"); `G[AM-an` – kattan "below" (GAM) ("מתחת"); `ar-ḫ]a` – arḫa "away, off" ("הלאה"); `{GIŠ}ŠÚ.A-za` – {GIŠ}ŠÚ.A "chair, throne", abl. ("לכיסאו"); `te-d[a-na-aš` – tetana- "hair", d.-l. pl. (partly restored) ("השיער"); `a-ar-aš-zi]` – arš- "flow", pres. 3sg (restored) ("זורמים").
 - **הקבלה:** [equivalent] ↔ `וְהִנֵּה מַיִם יֹצְאִים מִתַּחַת מִפְתַּן הַבַּיִת` (יחזקאל מז:א) – מים מרפאים הנובעים מתחת למקום מושבו של האל.
 - **הערות:** קומרבי הוא אבי האֵלים, שהורד מן המלכות. המים הטהורים נובעים מתחת לכיסאו, באדמה, ועוברים בין שערות אֵלַת־השמש שמתחת לאדמה: מפה מיתית של מי־מעיין. את "השיער" קשה לשלב בתחביר; קריאתנו.
@@ -635,8 +640,8 @@
 
 ### 22.4
 `pé-e-da-at-ti SUR₁₄.DÙ.⸢A⸣[{MUŠEN}-m]a EGIR-an-da`
-> אתה נושא. ואילו הַבַּז אחר כך
-- **פירוק:** `pé-e-da-at-ti` – pēda- "carry", pres. 2sg ("נושא"); `SUR₁₄.DÙ.⸢A⸣[{MUŠEN}-m]a` – SUR₁₄.DÙ.A "falcon" + -ma ("הבז"); `EGIR-an-da` – EGIR-anda "afterwards" ("אחר כך").
+> אַתְּ נושאת. ואילו הַבַּז אחר כך
+- **פירוק:** `pé-e-da-at-ti` – pēda- "carry", pres. 2sg ("נושאת"); `SUR₁₄.DÙ.⸢A⸣[{MUŠEN}-m]a` – SUR₁₄.DÙ.A "falcon" + -ma ("הבז"); `EGIR-an-da` – EGIR-anda "afterwards" ("אחר כך").
 - **נוסחים:** KBo 7.57+ כותב במקום השומרוגרמה את השם החתי, *kallikalli-* (ראו D8 188).
 
 ### 22.5
@@ -646,9 +651,9 @@
 
 ### 22.6
 `ZAG-za wa-tar ḫar-zi GÙB-⸢la⸣-za-ma ud-da-a-ar ḫar-zi`
-> בימין מים הוא מחזיק, ואילו בשמאל דברים הוא מחזיק.
+> בימין מים הוא מחזיק, ואילו בשמאל דברים הוא מחזיק."
 - **פירוק:** `ZAG-za` – ZAG "right", abl. ("בימין"); `wa-tar` – wātar "water" ("מים"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מחזיק"); `GÙB-⸢la⸣-za-ma` – GÙB "left", abl. + -ma ("ואילו בשמאל"); `ud-da-a-ar` – uttar "word", pl. ("דברים"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מחזיק").
-- **הערות:** הבז מביא שני דברים: מים, ומלים. שניהם נישאים בידיים, ובלי המלים אין המים מטהרים.
+- **הערות:** הבז מביא שני דברים: מים, ומלים. שניהם נישאים, אחד מימין ואחד משמאל. איפה נגמרים הדברים לאֵלה, הלוח אינו אומר; סגרנו אותם כאן, כי עד כאן פונים אליה ("את נושאת", 22.4), וב־23.1 היא בגוף שלישי.
 
 
 ## § 23 – אִשְׁתַּר לוקחת את המים ואת הדברים
@@ -657,7 +662,7 @@
 `{D}IŠTAR-iš li-li-wa-an-za na-aš-ta {URU}ni-nu-az`
 > אִשְׁתַּר מהירה; ומנִינְוֵה
 - **פירוק:** `{D}IŠTAR-iš` – {D}IŠTAR "Ištar", nom. ("אשתר"); `li-li-wa-an-za` – liliwant- "swift", nom. ("מהירה"); `{URU}ni-nu-az` – {URU}Ninuwa "Nineveh", abl. ("ומנינוה").
-- **הקבלה:** [cognate] נינוה היא העיר של יונה (יונה א:ב); כאן היא ביתה של אֵלה הידועה כמרפאה ומטהרת.
+- **הקבלה:** [cognate] נינוה היא העיר של יונה (יונה א:ב); כאן היא המקום שממנו האֵלה יוצאת לקראת הבז.
 
 ### 23.2
 `SUR₁₄.DÙ.A{MUŠEN} IGI-an-da pa-a-it ZAG-na-az wa-a-tar ME-aš`
@@ -730,7 +735,7 @@
 
 ### 25.1
 `na-aš-ša-an [an-d]a ḪUR.SAG-aš šu-up-pa-ia-aš pa-id-du`
-> והוא אל ההרים הקדושים פנימה ילך!
+> והוא אל ההרים הקדושים [פנימה] ילך!
 - **פירוק:** `[an-d]a` – anda "in(to)" ("פנימה"); `ḪUR.SAG-aš` – ḪUR.SAG "mountain", d.-l. pl. ("ההרים"); `šu-up-pa-ia-aš` – šuppi- "holy, pure", d.-l. pl. ("הקדושים"); `pa-id-du` – pai- "go", imp. 3sg ("ילך").
 - **הערות:** "הוא" (*n=aš*, מין משותף) – הדבר הרע; KBo 10.45+ כותב *n=at*, "הם". כמו בטקסי השילוח, הרעה הולכת אל ההרים ואל העמקים (AM 40).
 
@@ -741,8 +746,8 @@
 
 ### 25.3
 `1 NINDA.GUR₄.RA pár-ši-i[a BAL-t]i ⸢wa-a-tar 7-ŠÚ⸣ ḫa-a-ni`
-> לחם עבה אחד הוא פורס (ו)מקריב; מים שבע פעמים הוא שואב,
-- **פירוק:** `1 NINDA.GUR₄.RA` – NINDA.GUR₄.RA "thick bread" ("לחם עבה אחד"); `pár-ši-i[a` – paršiya- "break (bread)", pres. 3sg ("פורס"); `BAL-t]i` – šipant- "libate, offer" (BAL), pres. 3sg ("מקריב"); `⸢wa-a-tar` – wātar "water" ("מים"); `7-ŠÚ⸣` – "seven times" ("שבע פעמים"); `ḫa-a-ni` – ḫan- "draw (water)", pres. 3sg ("שואב").
+> לחם עבה אחד הוא פורס, [הוא מקריב]; מים שבע פעמים הוא שואב,
+- **פירוק:** `1 NINDA.GUR₄.RA` – NINDA.GUR₄.RA "thick bread" ("לחם עבה אחד"); `pár-ši-i[a` – paršiya- "break (bread)", pres. 3sg ("פורס"); `BAL-t]i` – šipant- "libate, offer" (BAL), pres. 3sg (restored) ("מקריב"); `⸢wa-a-tar` – wātar "water" ("מים"); `7-ŠÚ⸣` – "seven times" ("שבע פעמים"); `ḫa-a-ni` – ḫan- "draw (water)", pres. 3sg ("שואב").
 - **נוסחים:** KBo 10.45+: "לחם עבה הוא פורס, יין הוא מנסך".
 
 ### 25.4
@@ -846,7 +851,7 @@
 
 ### 27.5
 `⸢na-aš-kán⸣ pa-ra-a [wa]-ar-ša-an-zi na-an ku-gul-la-an`
-> ומנגבים אותם החוצה, ואותם *כופתה*
+> ומנגבים אותם החוצה, ואותו *כופתה*
 - **פירוק:** `pa-ra-a` – parā "out, forth" ("החוצה"); `[wa]-ar-ša-an-zi` – warš- "wipe", pres. 3pl ("ומנגבים"); `ku-gul-la-an` – kugulla-, a round thing of dough (disc, ball), acc. ("כופתה").
 
 ### 27.6
@@ -861,8 +866,8 @@
 
 ### 27.8
 `na-at e-eš-ḫa-na-〈aš〉 DINGIR-LIM-ni GAM-an da-a-i nu-uš-ša-an DINGIR{MEŠ} še-er a-ša-ši`
-> ואותו, למטה, אצל אֵל הדם הוא שָׂם, ואת הָאֵלִים עליו, מעל, הוא מושיב;
-- **פירוק:** `e-eš-ḫa-na-〈aš〉 DINGIR-LIM-ni` – ēšḫanaš DINGIR-LIM "the god of blood", d.-l. ("אל הדם"); `GAM-an` – kattan "below, beside" (GAM) ("אצל"); `da-a-i` – dai- "put", pres. 3sg ("שָׂם"); `DINGIR{MEŠ}` – DINGIR "god", pl. ("הָאֵלִים"); `še-er` – šēr "above, on" ("מעל"); `a-ša-ši` – ašaš- "seat", pres. 3sg ("מושיב").
+> ואותו אצל אֵל הדם הוא שָׂם, ואת הָאֵלִים מעליו הוא מושיב;
+- **פירוק:** `e-eš-ḫa-na-〈aš〉 DINGIR-LIM-ni` – ēšḫanaš DINGIR-LIM "the god of blood", d.-l. ("אל הדם"); `GAM-an` – kattan "below, beside" (GAM) ("אצל"); `da-a-i` – dai- "put", pres. 3sg ("שָׂם"); `DINGIR{MEŠ}` – DINGIR "god", pl. ("הָאֵלִים"); `še-er` – šēr "above, on" ("מעליו"); `a-ša-ši` – ašaš- "seat", pres. 3sg ("מושיב").
 
 ### 27.9
 `ku-gul-la-an PA-NI DINGIR-LIM da-a-i`
@@ -887,7 +892,7 @@
 `BAL-an-ti EGIR-ŠÚ-ma-kán 1 SILA₄ A-e-te-ni-it BAL-ti`
 > הוא מנסך; ואילו אחר כך טלה אחד – במים – הוא מקריב,
 - **פירוק:** `BAL-an-ti` – šipant- "libate, offer" (BAL), pres. 3sg ("מנסך"); `EGIR-ŠÚ-ma-kán` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `1 SILA₄` – SILA₄ "lamb" ("טלה אחד"); `A-e-te-ni-it` – wātar "water", instr. ("במים"); `BAL-ti` – šipant- "libate, offer" (BAL), pres. 3sg ("מקריב").
-- **הערות:** "מקריב במים": מתיזים מים על הבהמה, או מקדישים אותה בניסוך, לפני השחיטה.
+- **הערות:** "מקריב במים": כנראה מתיזים מים על הבהמה, או מקדישים אותה בניסוך, לפני השחיטה.
 
 ### 28.4
 `na-an ḫa-at-ta-an-zi nu-uš-ša-an e-eš-ḫar IM-aš`
@@ -950,7 +955,7 @@
 `nu PA-NI {D}A.NUN.NA.KE₄ {D}a-a-pí GÍR-it gi-nu-uz-zi`
 > ולפני הָאֲנוּנָּכִּי את הַשּׁוּחָה בסכין הוא פותח,
 - **פירוק:** `PA-NI` – PĀNI (peran) "before" ("לפני"); `{D}A.NUN.NA.KE₄` – {D}A.NUN.NA.KE₄ "the Anunnaki", the gods of the deep ("האנונכי"); `{D}a-a-pí` – {D}Āpi "the (deified) ritual pit" ("השוחה"); `GÍR-it` – GÍR "knife", instr. ("בסכין"); `gi-nu-uz-zi` – kinu- "open", pres. 3sg ("פותח").
-- **הערות:** פותחים אותה בסכין, לא במכוש: זה חתך בעור האדמה, פה שדרכו האֵלים שותים.
+- **הערות:** פותחים אותה בסכין, לא במכוש שבו חופרים בבית (2.3); הנוזלים נשפכים אל תוכה (30.2).
 
 ### 30.2
 `nu-kán Ì LÀL GEŠTIN wa-al-ḫi mar-nu-wa-an {D}a-a-pí an-da BAL-an-ti`
@@ -964,14 +969,14 @@
 
 ### 30.4
 `da-a-i nu-kán a-a-pí še-er ka-ri-ia-zi nu ki-iš-ša-an`
-> הוא לוקח, ואת הַשּׁוּחָה מעל הוא מכסה; וכך
-- **פירוק:** `da-a-i` – dā- "take", pres. 3sg ("לוקח"); `a-a-pí` – āpi- "ritual pit" ("השוחה"); `še-er` – šēr "above, on" ("מעל"); `ka-ri-ia-zi` – kariya- "cover", pres. 3sg ("מכסה"); `ki-iš-ša-an` – kiššan "thus" ("כך").
+> הוא לוקח, ואת הַשּׁוּחָה מלמעלה הוא מכסה; וכך
+- **פירוק:** `da-a-i` – dā- "take", pres. 3sg ("לוקח"); `a-a-pí` – āpi- "ritual pit" ("השוחה"); `še-er` – šēr "above, on" ("מלמעלה"); `ka-ri-ia-zi` – kariya- "cover", pres. 3sg ("מכסה"); `ki-iš-ša-an` – kiššan "thus" ("כך").
 
 ### 30.5
 `me-ma-i {D}a-a-pí pár-ku-nu-um-ma-aš-za {GIŠ}ŠÚ.A da-a`
 > הוא אומר: "הַשּׁוּחָה, את כיסא הטיהור קחי לך,
 - **פירוק:** `me-ma-i` – mema- "say", pres. 3sg ("אומר"); `{D}a-a-pí` – {D}Āpi "the (deified) ritual pit", voc. ("השוחה"); `pár-ku-nu-um-ma-aš-za` – parkunu- "purify", verbal noun gen. + -za ("הטיהור"); `{GIŠ}ŠÚ.A` – {GIŠ}ŠÚ.A "chair, throne" ("כיסא"); `da-a` – dā- "take", imp. 2sg ("קחי").
-- **הערות:** השוחה מוזמנת לשבת על כיסא, כשופטת: הכיסוי מבד הוא מושבה.
+- **הערות:** השוחה מוזמנת לקחת לה כיסא. אולי הבד שכיסה אותה (30.4) הוא המושב; השורה אינה אומרת זאת.
 
 ### 30.6
 `nu-za-kán me-na-aḫ-ḫa-an-ta pár-ku-nu-um-ma-[a]š a-ni-ia-an a-⸢ú⸣`
@@ -983,15 +988,15 @@
 
 ### 31.1
 `na-aš-ta KÙ.BABBAR KÙ.SI₂₂ AN.BAR AN.NA {NA₄}ZA.GÌN {NA₄}GUG`
-> והכסף, הזהב, הברזל, הבדיל, הספיר, האֹדֶם –
-- **פירוק:** `KÙ.BABBAR` – KÙ.BABBAR "silver" ("הכסף"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("הזהב"); `AN.BAR` – AN.BAR "iron" ("הברזל"); `AN.NA` – AN.NA "tin" ("הבדיל"); `{NA₄}ZA.GÌN` – {NA₄}ZA.GÌN "lapis lazuli" ("הספיר"); `{NA₄}GUG` – {NA₄}GUG "carnelian" ("הָאֹדֶם").
+> והכסף, הזהב, הברזל, הַבְּדִיל, הספיר, האֹדֶם –
+- **פירוק:** `KÙ.BABBAR` – KÙ.BABBAR "silver" ("הכסף"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("הזהב"); `AN.BAR` – AN.BAR "iron" ("הברזל"); `AN.NA` – AN.NA "tin" ("הַבְּדִיל"); `{NA₄}ZA.GÌN` – {NA₄}ZA.GÌN "lapis lazuli" ("הספיר"); `{NA₄}GUG` – {NA₄}GUG "carnelian" ("הָאֹדֶם").
 - **הערות:** AN.NA, המתכת בְּדִיל בה"א הידיעה, ולא הפועל שבבראשית א.
 
 ### 31.2
 `IŠ-TU GIŠ.NUNUZ.ZI.BA.NA IGI-an-da a-ú`
 > במאזניים, מולך, ראי (אותם)!
 - **פירוק:** `IŠ-TU GIŠ.NUNUZ.ZI.BA.NA` – IŠTU "with" + GIŠ.NUNUZ.ZI.BA.NA "scales" ("במאזניים"); `IGI-an-da` – menaḫḫanda "opposite" (IGI-anda) ("מולך"); `a-ú` – au(š)- "see", imp. 2sg ("ראי").
-- **הערות:** השוחה צריכה לראות שהתשלום מלא ונשקל כדין: משא ומתן ישר עם אֵלִים.
+- **הערות:** כנראה השוחה צריכה לראות שהתשלום נשקל כדין: משא ומתן ישר עם אֵלִים.
 
 ### 31.3
 `ku-it-⸢ša-an⸣ e-eš-ḫa-aš-ši-iš te-et ⸢{LÚ}ḪAL⸣-w[a ḫu-u-ma-an]`
@@ -1006,8 +1011,8 @@
 
 ### 31.5
 `ša-ra-a t[i-it-ta-nu-u]t x[ (-)ku-u-n]i?`
-> העמיד – […]
-- **פירוק:** `t[i-it-ta-nu-u]t` – tittanu- "set up", with šarā, pret. 3sg ("העמיד"); `(-)ku-u-n]i?` – unclear; KBo 10.45+ has [ku-u]-un {LÚ}AZU "this … the diviner" ("…").
+> [העמיד] – […]
+- **פירוק:** `t[i-it-ta-nu-u]t` – tittanu- "set up", with šarā, pret. 3sg (mostly restored) ("העמיד"); `(-)ku-u-n]i?` – unclear; KBo 10.45+ has [ku-u]-un {LÚ}AZU "this … the diviner" ("…").
 - **נוסחים:** KBo 10.45+ III 32: "[את ז]ה הבוחן […]". השורה כאן הושלמה על פי סימנים מעטים.
 
 ### 31.6
@@ -1033,17 +1038,17 @@
 ### 32.2
 `Ú-UL ḫa-an-na-t[um-ma-a]t nu-uš-ma-aš GAM-an da-ga-an-zi-pa-aš`
 > לא תדונו – (אז) מתחתיכם הקרקע
-- **פירוק:** `Ú-UL` – natta "not" (UL) ("לא"); `ḫa-an-na-t[um-ma-a]t` – ḫanna- "judge", pres. 2pl mp. ("תדונו"); `GAM-an` – kattan "below" (GAM) ("מתחתיכם"); `da-ga-an-zi-pa-aš` – daganzipa- "ground", nom. ("הקרקע").
+- **פירוק:** `Ú-UL` – natta "not" (UL) ("לא"); `ḫa-an-na-t[um-ma-a]t` – ḫanna- "judge", pres. 2pl mp. (TLHdig: pret.) ("תדונו"); `GAM-an` – kattan "below" (GAM) ("מתחתיכם"); `da-ga-an-zi-pa-aš` – daganzipa- "ground", nom. ("הקרקע").
 
 ### 32.3
 `GUL-wa-na-aš ki-š[a-ru še-er-m]a AN-iš pa-ak-ku-uš-šu-wa-ar`
-> *מכתש* תיעשה, ומעליכם השמים *עֱלִי*
-- **פירוק:** `GUL-wa-na-aš` – GUL-wannaš "of striking" (walḫ-): the thing on which one pounds, gen. ("מכתש"); `ki-š[a-ru` – kiš- "become", imp. 3sg mp. ("תיעשה"); `še-er-m]a` – šēr "above" + -ma (partly restored) ("ומעליכם"); `AN-iš` – nepiš- "heaven" (AN) ("השמים"); `pa-ak-ku-uš-šu-wa-ar` – pakkušš- "pound, crush", verbal noun: pestle ("עלי").
+> *מכתש* תיעשה, [ומעליכם] השמים *עֱלִי*
+- **פירוק:** `GUL-wa-na-aš` – GUL-wannaš "of striking" (walḫ-): the thing on which one pounds, gen. ("מכתש"); `ki-š[a-ru` – kiš- "become", imp. 3sg mp. ("תיעשה"); `še-er-m]a` – šēr "above" + -ma (mostly restored) ("ומעליכם"); `AN-iš` – nepiš- "heaven" (AN) ("השמים"); `pa-ak-ku-uš-šu-wa-ar` – pakkušš- "pound, crush", verbal noun: pestle ("עלי").
 - **הערות:** מלולית: "הקרקע תיעשה של־הכאה, והשמים – כתישה". KBo 48.89+ כותב *pakkuššuar* עם הסימן של כלי עץ, כלומר עלי. קריאתנו: מכתש ועלי.
 
 ### 32.4
 `ki-ša-ru nu {D}[A.NUN.NA.K]E₄ an-da za-aḫ-ḫur-ra-ed-du`
-> ייעשו, ואת הָאֲנוּנָּכִּי בתוכם ינפצו!
+> ייעשו, [ואת הָאֲנוּנָּכִּי] בתוכם ינפצו!
 - **פירוק:** `ki-ša-ru` – kiš- "become", imp. 3sg mp. ("ייעשו"); `{D}[A.NUN.NA.K]E₄` – {D}A.NUN.NA.KE₄ "the Anunnaki", the gods of the deep ("האנונכי"); `an-da` – anda "in(side)" ("בתוכם"); `za-aḫ-ḫur-ra-ed-du` – zaḫḫurai- "crush, smash", imp. 3sg ("ינפצו").
 - **הקבלה:** [equivalent] ↔ `וְהָיוּ שָׁמֶיךָ אֲשֶׁר עַל רֹאשְׁךָ נְחֹשֶׁת וְהָאָרֶץ אֲשֶׁר תַּחְתֶּיךָ בַּרְזֶל` (דברים כח:כג) – השמים מלמעלה והארץ מלמטה נעשים כלי של קללה. שם מקללים אדם בשם אלוהיו; כאן אדם מקלל אֵלים. למכתש ולעלי השוו `אִם תִּכְתּוֹשׁ אֶת הָאֱוִיל בַּמַּכְתֵּשׁ בְּתוֹךְ הָרִיפוֹת בַּעֱלִי` (משלי כז:כב).
 - **הערות:** הבוחן מאיים על האֵלים: אם לא תדונו באמת, העולם עצמו ירסק אתכם. האֵלים כפופים למלים שבטקס, וגם להם יש מה להפסיד.
@@ -1091,7 +1096,7 @@
 `{D}10-aš-ša-ma-aš-kán k[u]-wa-pí GAM-an-ta GE₆-i ták-ni-i`
 > כאשר אֵל הַסְּעָרָה אתכם מטה, אל האדמה האפלה,
 - **פירוק:** `{D}10-aš-ša-ma-aš-kán` – {D}10 "the Storm-god", nom. + =šmaš "you", pl. ("אֵל הַסְּעָרָה אתכם"); `k[u]-wa-pí` – kuwapi "when" ("כאשר"); `GAM-an-ta` – kattanda "down into" (GAM) ("מטה"); `GE₆-i ták-ni-i` – dankui- tekan "the dark earth", d.-l. (F37) ("אל האדמה האפלה").
-- **הערות:** סיפור קצר בתוך הטקס, תולדות האֵלים הקדמונים: אֵל הסערה ניצח את הדור הישן והסיע אותו אל מתחת לאדמה. מאז הם מקבלים ציפורים בלבד, בלי בקר וצאן. בשירי קומרבי (KU) נמצא הרקע לכך.
+- **הערות:** סיפור קצר בתוך הטקס, תולדות האֵלים הקדמונים: אֵל הסערה הסיע אותם אל מתחת לאדמה, וקבע להם את "ההקרבה הזאת", ציפורים בלי שור ושה. (בסוף הטקס, 45.6, הם מקבלים גם טלה.) בשירי קומרבי (KU) נמצא הרקע לכך.
 
 ### 33.6
 `pé-en-ni-eš-ta nu-[u]š-ma-aš-kán ki-〈i〉 ši-ip-pa-an-du-wa-ar`
@@ -1115,7 +1120,7 @@
 `{DUG}KA.GAG.NAG-i[a] PA-NI DINGIR{MEŠ} da-a-i nu 4 A.DA.GUR`
 > וגם כד־קָגָג לפני הָאֵלִים הוא שָׂם; וארבעה קני־שתייה
 - **פירוק:** `{DUG}KA.GAG.NAG-i[a]` – {DUG}KA.GAG.NAG, a jar of kagag-beer for drinking, + =ya "also" ("וגם כד־קגג"); `PA-NI` – PĀNI (peran) "before" ("לפני"); `DINGIR{MEŠ}` – DINGIR "god", pl. ("הָאֵלִים"); `da-a-i` – dai- "put", pres. 3sg ("שָׂם"); `4 A.DA.GUR` – {GI}A.DA.GUR "drinking-tube" ("ארבעה קני־שתייה").
-- **הערות:** שותים את השכר בקנים מן הכד עצמו. ארבעה קנים בכד אחד: האֵלים יושבים סביבו ושותים יחד.
+- **הערות:** שותים את השכר בקנים מן הכד עצמו. כנראה ארבעת הקנים מוכנסים אל הכד שלפני האֵלים, כדי שישתו ממנו יחד.
 
 ### 34.3
 `tar-na-a-i nu NUMUN[{ḪI].⸢A}⸣ ḫu-u-ma-an PA-NI DINGIR{MEŠ} da-a-i`
@@ -1234,8 +1239,8 @@
 
 ### 38.4
 `EGIR-an šu-wa-an-du-ma-at nu GE₆-iš KI-aš [la-ga-aš-mi-it]`
-> מאחור דחפו אותו! והאדמה האפלה [את …]
-- **פירוק:** `EGIR-an` – āppan "behind" (EGIR) ("מאחור"); `šu-wa-an-du-ma-at` – šuwa(i)- "push", imp. 2pl mp. + =at "it" ("דחפו אותו"); `GE₆-iš KI-aš` – dankui- tekan "the dark earth", nom. (F37) ("האדמה האפלה"); `[la-ga-aš-mi-it]` – lagaš=šmit, unknown (restored).
+> מאחור דחפו! והאדמה האפלה [את …?]
+- **פירוק:** `EGIR-an` – āppan "behind" (EGIR) ("מאחור"); `šu-wa-an-du-ma-at` – šuwa(i)- "push", imp. 2pl mp. ("דחפו"); `GE₆-iš KI-aš` – dankui- tekan "the dark earth", nom. (F37) ("האדמה האפלה"); `[la-ga-aš-mi-it]` – lagaš=šmit, unknown (restored).
 
 ### 38.5
 `ar-ḫa e-ep-〈du〉 pár-na-aš URU-aš e-eš-ḫar wa-aš-túl pa-ap-ra-tar`
@@ -1246,14 +1251,14 @@
 `NI-ÌŠ DINGIR-LIM ḪUL-lu-un GÌR-an pa-an-ga-wa-aš EME-an`
 > את שבועת הָאֵל, את הרגל הרעה, את לשון הקהל
 - **פירוק:** `NI-ÌŠ DINGIR-LIM` – NĪŠ DINGIR-LIM "oath of the god" (= lingai-) ("שבועת הָאֵל"); `ḪUL-lu-un GÌR-an` – idālu- "evil" + GÌR "foot", acc. ("הרגל הרעה"); `pa-an-ga-wa-aš EME-an` – pangawaš EME "the tongue of the community", acc. ("לשון הקהל").
-- **הערות:** "הרגל הרעה": מי שנכנס לבית ומביא אתו אסון. הרגל והלשון – הבא והמדבר.
+- **הערות:** "הרגל הרעה": כנראה מי שנכנס לבית ומביא אתו אסון. הרגל והלשון – הבא והמדבר.
 
 ### 38.7
 `GAM pa-a-šu`
 > תבלע מטה!"
 - **פירוק:** `GAM` – katta "down" (GAM) ("מטה"); `pa-a-šu` – pāš- "swallow", imp. 3sg ("תבלע").
-- **הקבלה:** [equivalent] ↔ `אֲשֶׁר פָּצְתָה אֶת פִּיהָ לָקַחַת אֶת דְּמֵי אָחִיךָ` (בראשית ד:יא) – האדמה בולעת דם. בבראשית היא זועקת אותו ומקללת את הרוצח; כאן מבקשים ממנה לבלוע אותו כדי שלא יישאר ממנו דבר.
-- **הערת שוליים:** השווה בראשית ד:י–יא: גם שם האדמה פותחת את פיה לדם. בבראשית הדם צועק ממנה; כאן מבקשים שתבלע אותו ותשתיק.
+- **הקבלה:** [equivalent] ↔ `אֲשֶׁר פָּצְתָה אֶת פִּיהָ לָקַחַת אֶת דְּמֵי אָחִיךָ` (בראשית ד:יא) – האדמה בולעת דם. בבראשית היא זועקת אותו ומקללת את הרוצח; כאן מבקשים ממנה לבלוע אותו, עם הטומאה והשבועה, אל מתחת לבית.
+- **הערת שוליים:** השווה בראשית ד:י–יא: גם שם האדמה פותחת את פיה לדם. בבראשית הדם צועק ממנה; כאן מבקשים ממנה לבלוע אותו.
 
 
 ## § 39 – סעודה בבָּר
@@ -1277,7 +1282,7 @@
 `nu {GI}A.DA.GUR{ḪI.A} tar-na-a-i e-ku-zi-ma Ú-UL ki-iš-ki`
 > ואת קני־השתייה הוא מכניס; ואף אחד אינו שותה.
 - **פירוק:** `{GI}A.DA.GUR{ḪI.A}` – {GI}A.DA.GUR "drinking-tube", pl. ("קני־השתייה"); `tar-na-a-i` – tarna- "let (in)", pres. 3sg ("מכניס"); `e-ku-zi-ma` – eku- "drink", pres. 3sg + -ma ("שותה"); `Ú-UL ki-iš-ki` – natta "not" + kuiški "anyone" ("ואף אחד אינו").
-- **הערות:** הקנים בתוך הכד, ואף אדם אינו שותה: המקומות תפוסים. זו סעודה של אורחים שאין רואים אותם.
+- **הערות:** הקנים בתוך הכד, ואיש אינו שותה: כנראה זו סעודה של אורחים שאין רואים אותם.
 
 
 ## § 40 – "בואו, אִכלו, שתו"
@@ -1313,12 +1318,12 @@
 
 ### 40.6
 `NI-ÌŠ DINGIR-LIM wa-aš-túl ḫur-da-a-in ar-ḫa pá[r-ku-n]u-ut-tén [n]a-at GÌR{MEŠ}-ŠÚ`
-> את שבועת הָאֵל, את החטא, את הקללה טהרו הלאה, ואת רגליו
-- **פירוק:** `NI-ÌŠ DINGIR-LIM` – NĪŠ DINGIR-LIM "oath of the god" (= lingai-) ("שבועת הָאֵל"); `wa-aš-túl` – waštul "sin" ("החטא"); `ḫur-da-a-in` – ḫurtai- "curse", acc. ("הקללה"); `ar-ḫa` – arḫa "away, off" ("הלאה"); `pá[r-ku-n]u-ut-tén` – parkunu- "purify", imp. 2pl ("טהרו"); `GÌR{MEŠ}-ŠÚ` – GÌR "foot", pl. + "its" ("את רגליו").
+> את שבועת הָאֵל, את החטא, את הקללה טהרו הלאה, ואותו – את רגליו
+- **פירוק:** `NI-ÌŠ DINGIR-LIM` – NĪŠ DINGIR-LIM "oath of the god" (= lingai-) ("שבועת הָאֵל"); `wa-aš-túl` – waštul "sin" ("החטא"); `ḫur-da-a-in` – ḫurtai- "curse", acc. ("הקללה"); `ar-ḫa` – arḫa "away, off" ("הלאה"); `pá[r-ku-n]u-ut-tén` – parkunu- "purify", imp. 2pl ("טהרו"); `[n]a-at` – nu + =at "it" ("ואותו"); `GÌR{MEŠ}-ŠÚ` – GÌR "foot", pl. + "its" ("את רגליו").
 
 ### 40.7
 `ŠU-ŠÚ iš-ḫi-ia-at-〈tén〉 na-at GE₆-iš KI-aš an-da ⸢e⸣-[e]p-du`
-> (ו)את ידיו אסרו, ואותו האדמה האפלה פנימה תתפוס!"
+> (ו)את ידיו – אִסְרוּ, ואותו האדמה האפלה פנימה תתפוס!"
 - **פירוק:** `ŠU-ŠÚ` – ŠU "hand" + "its" ("את ידיו"); `iš-ḫi-ia-at-〈tén〉` – išḫiya- "bind, tie up", imp. 2pl ("אסרו"); `GE₆-iš KI-aš` – dankui- tekan "the dark earth", nom. (F37) ("האדמה האפלה"); `an-da` – anda "in(to)" ("פנימה"); `⸢e⸣-[e]p-du` – ēpp- "seize", imp. 3sg ("תתפוס").
 
 
@@ -1359,8 +1364,8 @@
 
 ### 42.2
 `{D}GUL-aš-ša-kán gul-〈ša〉-an-za da-ga-zi-p[a?- ]`
-> *גּוּלְשֶׁשׁ חקוקה; והאדמה* […]
-- **פירוק:** `{D}GUL-aš-ša-kán` – {D}Gulš- "fate-goddess", nom. (?) ("גולשש"); `gul-〈ša〉-an-za` – gulš- "incise, mark", part. nom. ("חקוקה"); `da-ga-zi-p[a?-` – daganzipa- "earth, ground" (partly restored) ("והאדמה").
+> *גּוּלְשֶׁשׁ חקוקה; והקרקע* […]
+- **פירוק:** `{D}GUL-aš-ša-kán` – {D}Gulš- "fate-goddess", nom. (?) ("גולשש"); `gul-〈ša〉-an-za` – gulš- "incise, mark", part. nom. ("חקוקה"); `da-ga-zi-p[a?-` – daganzipa- "earth, ground" (partly restored) ("והקרקע").
 - **הערות:** משחק מלים שאינו ניתן לתרגום: *Gulš-*, אֵלַת הגזרות, ו*gulš-*, "לחקוק, לשרטט", מאותו שורש. האֵלה היא זו שחוקקת את חיי האדם. השורה עצמה שבורה, ושני כתבי היד חלוקים.
 
 ### 42.3
@@ -1382,9 +1387,9 @@
 `wa-aš-túl-li e-eš-ḫa-ni ḫur-ti-ia [ḫ]a-ap-pu-ut-ri ḫa-mi-in-kán-du`
 > אל החטא, אל הדם, אל הקללה את הַחַפּוּטְרִי יקשרו,
 - **פירוק:** `wa-aš-túl-li` – waštul "sin", d.-l. ("החטא"); `e-eš-ḫa-ni` – ēšḫar "blood", d.-l. ("הדם"); `ḫur-ti-ia` – ḫurtai- "curse", d.-l. ("הקללה"); `[ḫ]a-ap-pu-ut-ri` – ḫapputri-, a leather part of the harness ("החפוטרי"); `ḫa-mi-in-kán-du` – ḫamank- "tie", imp. 3pl ("יקשרו").
-- **הקבלה:** [equivalent] ↔ `הוֹי מֹשְׁכֵי הֶעָוֹן בְּחַבְלֵי הַשָּׁוְא וְכַעֲבוֹת הָעֲגָלָה חַטָּאָה` (ישעיהו ה:יח) – אותו דימוי: חטא הנמשך כעגלה בחבלים. אצל ישעיהו החוטאים מושכים אותו אליהם; כאן האֵלים מושכים אותו הלאה.
+- **הקבלה:** [equivalent] ↔ `הוֹי מֹשְׁכֵי הֶעָוֹן בְּחַבְלֵי הַשָּׁוְא וְכַעֲבוֹת הָעֲגָלָה חַטָּאָה` (ישעיהו ה:יח) – אותו דימוי: חטא הנמשך כעגלה בחבלים. אצל ישעיהו החוטאים מושכים אותו אליהם; כאן מושכים אותו החוצה, והאֵלים דוחפים מאחור.
 - **הערות:** *ḫapputri-* הוא רצועת עור של רתמת השוורים (HL2 131.1). הרעה היא עגלה כבדה: רותמים אותה, מושכים מלפנים ודוחפים מאחור.
-- **הערת שוליים:** אותו דימוי בישעיהו ה:יח, "כעבות העגלה חטאה": שם החוטאים מושכים את החטא אליהם; כאן האֵלים מושכים ודוחפים אותו הרחק מן הבית.
+- **הערת שוליים:** אותו דימוי בישעיהו ה:יח, "כעבות העגלה חטאה": שם החוטאים מושכים את החטא אליהם; כאן מושכים אותו החוצה, והאֵלים דוחפים מאחור.
 
 ### 42.7
 `na-at a-pí-〈ia〉 ⸢pa-ra-a ḫu-u-it-ti-ia⸣-[ad-du] šu-meš-ma-at`
@@ -1419,7 +1424,7 @@
 `GE₆-in KI-an ar-ga-ru nu-za ⸢e⸣-[eš-ḫ]ar pa-ap-ra-tar`
 > על האדמה האפלה יעלו! ובדם, בטומאה,
 - **פירוק:** `GE₆-in KI-an` – dankui- tekan "the dark earth", acc. ("האדמה האפלה"); `ar-ga-ru` – ark- "mount", imp. 3sg mp. ("יעלו"); `⸢e⸣-[eš-ḫ]ar` – ēšḫar "blood" ("דם"); `pa-ap-ra-tar` – papratar "impurity" ("טומאה").
-- **הערות:** האדמה היא רחם. הבית והעיר מזרימים אליה את הדם כזרע, והיא הרה בו ומחזיקה אותו בתוכה. הדימוי בוטה ומדויק: מה שנכנס להריון אינו חוזר אל מי שנתן אותו.
+- **הערות:** האדמה היא רחם. הבית והעיר מזרימים אליה את הדם כזרע, והיא הרה בו ומחזיקה אותו בתוכה. הדימוי נאמר בגלוי, בלי כיסוי.
 
 ### 43.5
 `wa-aš-túl GE₆-iš KI-aš ar-ma-aḫ-ḫu-ut [GI]M-an-ma MUNUS-za UDU-uš-ša`
@@ -1435,7 +1440,7 @@
 
 ### 43.7
 `pár-na-an-za-aš-ša ḪUL-lu e-eš-ḫar p[a-ap-ra-tar Q]A-TAM-MA ḫa-a-šu`
-> וגם הבית את הדם הָרַע, את [הטומאה] כך ילדו,
+> וגם הבית את הדם הָרַע, את [הטומאה] כך יֵלְדוּ,
 - **פירוק:** `pár-na-an-za-aš-ša` – É (parna-) "house", ergative + =a "also" ("וגם הבית"); `ḪUL-lu` – idālu- "evil" (ḪUL) ("הרע"); `e-eš-ḫar` – ēšḫar "blood" ("הדם"); `p[a-ap-ra-tar` – papratar "impurity" (mostly restored) ("הטומאה"); `Q]A-TAM-MA` – QĀTAMMA "so" ("כך"); `ḫa-a-šu` – ḫaš- "give birth", imp. 3sg ("ילדו").
 
 ### 43.8
@@ -1480,11 +1485,12 @@
 `ma-a-an ze-en-né-ez-zi nu-kán {LÚ}ḪAL a-ni-ia-an-ta-an`
 > כאשר הוא מסיים, הבוחן את (הציוד) העשוי
 - **פירוק:** `ma-a-an` – mān "when, if" ("כאשר"); `ze-en-né-ez-zi` – zinna- "finish", pres. 3sg ("מסיים"); `{LÚ}ḪAL` – {LÚ}ḪAL "diviner" (= {LÚ}AZU) ("הבוחן"); `a-ni-ia-an-ta-an` – aniya- "work, perform (a rite)", part. acc. ("העשוי").
+- **נוסחים:** KUB 7.41 כותב KIN-*an*, "את הציוד"; *aniyantan* כאן הוא אולי כתיב אחר של אותה מלה.
 
 ### 45.2
 `A-NA {URUDU}KA×GIŠ an-da da-a-i še-er-ra-aš-ša-an DINGIR{MEŠ} da-a-i`
-> אֶל ה*עריבה* פנימה שָׂם, ומעליו את הָאֵלִים שָׂם,
-- **פירוק:** `{URUDU}KA×GIŠ` – KA×GIŠ, a copper container for carrying (reading unknown) ("עריבה"); `an-da` – anda "in(to)" ("פנימה"); `da-a-i` – dai- "put", pres. 3sg ("שָׂם"); `še-er-ra-aš-ša-an` – šēr "above" + =a "and" ("ומעליו"); `DINGIR{MEŠ}` – DINGIR "god", pl. ("הָאֵלִים"); `da-a-i` – dai- "put", pres. 3sg ("שָׂם").
+> אֶל *העריבה* פנימה שָׂם, ומעליה את הָאֵלִים שָׂם,
+- **פירוק:** `{URUDU}KA×GIŠ` – KA×GIŠ, a copper container for carrying (reading unknown) ("עריבה"); `an-da` – anda "in(to)" ("פנימה"); `da-a-i` – dai- "put", pres. 3sg ("שָׂם"); `še-er-ra-aš-ša-an` – šēr "above" + =a "and" ("ומעליה"); `DINGIR{MEŠ}` – DINGIR "god", pl. ("הָאֵלִים"); `da-a-i` – dai- "put", pres. 3sg ("שָׂם").
 
 ### 45.3
 `na-at kar-pa-nu-zi na-at LÍL!-ri pé-da-a-i nu-kán ku-wa-pí gul-ša-an-za`
@@ -1505,7 +1511,7 @@
 `nu-kán 1 SILA₄ 9! MUŠEN A-NA {D}A.NUN.NA.KE₄ BAL-an-ti`
 > וטלה אחד (ו)תשע ציפורים לָאֲנוּנָּכִּי הוא מקריב;
 - **פירוק:** `1 SILA₄` – SILA₄ "lamb" ("טלה אחד"); `9! MUŠEN` – MUŠEN "bird" ("תשע ציפורים"); `{D}A.NUN.NA.KE₄` – {D}A.NUN.NA.KE₄ "the Anunnaki" ("לָאֲנוּנָּכִּי"); `BAL-an-ti` – šipant- "libate, offer" (BAL), pres. 3sg ("מקריב").
-- **נוסחים:** KUB 7.41: "תשע ציפורים לָאֵלִים הקדמונים הוא מנסך": אותם אֵלים, בשמם החתי.
+- **נוסחים:** KUB 7.41: "תשע ציפורים לָאֵלִים הקדמונים הוא מקריב": אותם אֵלים, בשמם החתי.
 
 ### 45.7
 `nu A-NA 3 GUNNI{MEŠ} QA-DU NINDA.SIG{MEŠ} {GIŠ}EREN`
@@ -1525,7 +1531,7 @@
 > "הָאֵלִים הקדמונים! הִנֵּה, המס
 - **פירוק:** `ka-ru-ú-i-li-ia-aš DINGIR{MEŠ}` – karuili- "primeval" + DINGIR "god", pl., voc. ("הָאֵלִים הקדמונים"); `ka-a-ša` – kāša "here, behold" (F21) ("הִנֵּה"); `ar-ga-ma-a[š` – arkamma(n)- "tribute", nom. ("המס"); `ša-ra-a]` – šarā "up" (restored; with tittanu-, 46.2).
 - **נוסחים:** KBo 10.45+: "הָאֵלִים, הָאֲנוּנָּכִּי! הִנֵּה לכם המס הועמד".
-- **הערות:** *arkamman* הוא מס של ארץ כבושה למלך. האֵלים שהובסו מקבלים כאן מס מן החיים: זו פנייה מכבדת אל מי שהיו פעם מלכים.
+- **הערות:** *arkamman* הוא מס של ארץ כבושה למלך. האֵלים שהורדו אל מתחת לאדמה (33.5) מקבלים כאן מס מן החיים, כמו מלכים.
 
 ### 46.2
 `ti-it-ta-nu-an-za ki-i-ma-aš-ma-aš SÍSKUR AD-DIN n[u-za pár-na-aš]`
@@ -1567,7 +1573,7 @@
 
 ### 48.1
 `DUB 1{KAM} QA-TI e-eš-ḫa-na-aš p[ár-na-aš LÚ-ši]`
-> לוח אחד – תַּם; של דם [הבית …].
-- **פירוק:** `DUB 1{KAM}` – DUB "tablet" + "one" ("לוח אחד"); `QA-TI` – QATI "finished" (Akk.) ("תם"); `e-eš-ḫa-na-aš` – ēšḫar "blood", gen. ("של דם"); `p[ár-na-aš LÚ-ši]` – É (parna-) "house", gen. (mostly restored) + LÚ-ši, unclear.
-- **הערות:** הסימנים האחרונים בקריאת TLHdig, LÚ-ši, אינם מובנים; אולי היה כאן שמו או תוארו של אדון הטקס.
+> לוח אחד – תַּם; של [בית] הדם […?].
+- **פירוק:** `DUB 1{KAM}` – DUB "tablet" + "one" ("לוח אחד"); `QA-TI` – QATI "finished" (Akk.) ("תם"); `e-eš-ḫa-na-aš` – ēšḫar "blood", gen. ("הדם"); `p[ár-na-aš LÚ-ši]` – É (parna-) "house", gen. (mostly restored) ("בית") + LÚ-ši, unclear.
+- **הערות:** "של בית הדם": הגניטיב *ēšḫanaš* קודם ל"בית" ומתאר אותו, כמו בשורה הראשונה (1.1). הסימנים האחרונים בקריאת TLHdig, LÚ-ši, אינם מובנים; אולי היה כאן שמו או תוארו של אדון הטקס.
 
