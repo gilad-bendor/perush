@@ -848,4 +848,83 @@ a note that gives Jamison a view the commentary does not hold.
 **Left to the coordinator:** `תואם־צורה` in 6.47.18a and BAU 2.5.19b; *prámati* `דאגה` in 7.29.4d, 2.29.2a, 4.16.18c ("our worry" to the ear); *dādhāra* `החזיק` (6.44.24d, 6.47.4d; Jamison, after Kümmel: always "holds", as 3.59.1b `מחזיק`).
 `build` done; `verify RV6.45-47 --strict`: no problems; `check_bible_quotes.py`: 0.
 
+## RV6.48–6.52 (part 8: the composite 6.48: Agni, the cow of all milk, Pūṣan, the Maruts, "one single time"; the All-Gods: the two daughters and the stars 6.49, the motherly healers 6.50, the wrong done by another, and *námas* itself 6.51, seeing the sun rise 6.52; translator 2, Round 12 run 1)
+
+### Scope
+RV 6.48–6.52, 336 pādas (89 + 61 + 60 + 64 + 62), all drafted, built and verified.
+
+### Sources consulted
+Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griffith, Geldner, Renou, Grassmann; Elizarenkova filtered out unread) and Jamison VI.48–VI.52, one hymn at a time.
+**Our lines of each hymn were on disk before `tr` or Jamison was opened for it.** The rank-3 wordings in the notes were matched by script. Sāyaṇa is cited (6.52.16c) only through Jamison.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 6.48.1d *mitrá* | `כמו רֵעַ אהוב` | the noun (Geldner, Jamison); Renou: the god |
+| **6.48.2a** *hinā́yám* | `כי הוא, זה, נוטה אלינו` | *hiná* + *ayám* (Grassmann, Geldner); Jamison: *hí nā́ ayám* "for this man" |
+| 6.48.5b *píprati* | `*מעבירים (?)*` | √*pr̥* "carry over" (Jamison); "nourish" (Geldner), "fill" (Renou) |
+| 6.48.13a *dhukṣata* | `חִלְבוּ` | imperative (Geldner, Jamison); Renou: 3rd sg. |
+| 6.48.14c *sr̥prábhojas* | `*שמזונו חלקלק (?)*`, of Aryaman | Jamison; Geldner joins it to Viṣṇu |
+| **6.48.16c** | `האיבות הָרָעוֹת של הָאָרִי!` | first copy: **6.59.8b copies it** |
+| 6.48.17 | 17cd between `*…(?)*` | no agreement on the stanza; no verb in 17c |
+| 6.48.18a | the god is likened to the skin | the genitive (Jamison); Geldner: the friendship |
+| 6.48.20ab | `הטובה, של הטוב, / תהיה (לנו) ההנהגה` | word order and cases both hard |
+| 6.48.21a | `אשר` | left open; Jamison: Indra |
+| **6.48.22** | `פעם אחת נולדו השמים, …` | every *sakŕ̥t* `פעם אחת`; √*jan* `נולד`, never "made" or "created" (Griffith) |
+| 6.49.1d = 6.51.10c | `טובי־השלטון – וַרוּנָה, מִיטְרָה, אַגְנִי.` | first copy |
+| 6.49.2d *yájadhyai* | `לזבוח` | who worships whom is open (Geldner: I; Jamison: Agni) |
+| 6.49.6cd, 8ab | `*העומד של הנע (?)*`; `*עשוי בחשק, הוא השיג את הזמר (?)*` | addressees change; who reaches whom is open |
+| 6.49.7a *pā́vīravī* | `*בת־הברק (?)*` | Griffith; Geldner: "daughter of Pavīru" |
+| 6.49.12cd | `הוא יַגִּיעַ אל גופו … את המלהיבות` | causative *pispr̥śati* (Jamison) |
+| 6.49.15e *ā́devīḥ* | `*המסורים לָאֵלִים (?)*` | Zurich's own lemma, Griffith; Geldner, Renou: "godless" |
+| 6.50.3cd | the objects of `עֲשׂוּ` stand in 3ab | Jamison; Geldner, Renou supply a verb there |
+| 6.50.5b *abhyardhayájvan* | `*שזובחים לו לחוד (?)*` | Renou; Jamison the opposite: with half the sacrifice |
+| 6.50.5d *právikte* | `*הנסערת (?)*` | √*vij* (Grassmann, Jamison); "chosen" (Geldner, Renou) |
+| 6.50.10c | `שחררתם` | past (Zurich); Oldenberg, Jamison: a request |
+| 6.50.13b | `*הממלא מתנות (?)*` | Geldner; Griffith: "dew" |
+| 6.51.4b *suvasaná* | `*הלבוש הטוב (?)*` | Grassmann, Renou; "good dwelling" (Geldner, Jamison) |
+| **6.51.7ab** | `אַל נשלם על עוון כלפיכם שעשה אחר,` | √*bhuj*, *énas* as 7.52.2; 7b = 7.52.2d |
+| **6.51.8** | `הקידה` six times, twice the subject | *námas* itself, no "power of" added; 8d `לגבור` splits *ā́ vivāse* (8a `לזכות`) |
+| 6.51.10d *vakmarā́jasatya* | `*מלכי־הנאום באמת (?)*` | Oldenberg, Renou, Jamison; Grassmann otherwise |
+| 6.51.13c *asya* | `הַשְׁלֵךְ` | imperative (Zurich, Geldner); Renou, Jamison: "his" |
+| 6.51.14b *vāvaśúḥ* | `חפצות` | Geldner, Renou; Jamison: "bellow" |
+| 6.52.1ab | `(בשם)` | instrumentals of the oath (Geldner, Jamison) |
+| 6.52.1d *atiyājá* | `*זבח־היתר (?)*` | Geldner, Renou; Griffith: a man's name |
+| 6.52.5d *óhāna* | `*המוצהר בין הָאֵלִים (?)*` | √*uh* as in the older books; Geldner: "may boast" |
+| 6.52.15ab | `במשכן השמים, (במשכן) המים` | both genitives with *sadhásthe* (Geldner) |
+| 6.52.16c | `האחד מוליד …, האחר …` | which god does which is open (Renou and Sāyaṇa are opposite) |
+
+### Open decisions for the user
+- None new. (6.48.17 stays a crux; its note gives Geldner's reading.)
+
+### Progress log
+- What rank 3 changed after the own lines: 6.48.20ab; 6.49.12cd, 15cd; 6.50.3cd; 6.51.2b, 8a, 10d; 6.52.1ab, 5d, 15b, 16c. Further own corrections: 6.48.3a, 15ab; 6.49.2d; 6.51.4c, 16cd; 6.52.8a.
+- The work was cut by the 5-hour limit after the lines of 6.51. For 6.49 Jamison was printed before `tr` (a word count in 15d stopped the script); the own lines were already on disk.
+- **Copies:** 6.48.7de = 5.23.4de; 6.49.1c = 10.15.5c; 6.51.2c = 4.1.17d, 7.60.2d; 6.51.7b = 7.52.2d; 6.52.3d = 3.30.17d; 6.52.7 = 2.41.13; 6.52.17a = 4.6.4a; near: 6.49.4a (3.33.5c), 6.50.15c (6.50.4b), 6.51.5d (5.55.9b), 6.51.8b (3.59.1b), 6.52.16a (2.40.5c).
+- `verify RV6.48-52 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- Sky, earth and Pr̥śni's milk are each "one single time"; nothing is born after it (6.48.22). The verb is birth.
+- The friendship of Pūṣan is praised by a skin of sour milk, whole and well filled (6.48.18).
+- One daughter of the ruddy one is adorned with stars; the song is to touch the god as the stars touch the vault (6.49.3, 12).
+- The waters are "human" and the most motherly healers (6.50.7). The sun is asked to go after the gods for the sake of blamelessness (6.50.2).
+- The eye of Mitra and Varuṇa sees straight and crooked; the prayer is not to pay for what another did (6.51.1–2, 7).
+- *námas* holds earth and heaven and is master of the gods (6.51.8).
+- To see the sun rise is asked for as a good in itself (6.52.5).
+
+### Key parallels
+Shared motifs of cultures that never met: "what has been is what will be", Eccl 1:9 (6.48.22a, divergence); lightnings, rain and wind, Ps 135:7 (6.49.6a); the healer of the broken-hearted, Ps 147:3 (6.50.7c, divergence);
+the fathers' sour grapes, Jer 31:28 in the numbering of our Bible text (6.51.7a); good for the eyes to see the sun, Eccl 11:7 (6.52.5b).
+
+### Proposals for the shared renderings
+- **New words, 6.48:** *hiná* `כי`; *túc* `צאצאים`; *áprayutvan* `שאינו מתרשל (?)`; *ánapasphura* `שאינה בועטת`; *viśvádohas* `חולבת־הכל`; *sr̥prábhojas* `שמזונו חלקלק (?)`; *apikarṇá* `באוזן`; *dadhanvánt* `מלא־החלב־החמוץ`; *súpūrṇa* `המלא היטב`; *vr̥trahá* `הורג־וְרִטְרָה`; *Kākambīra* `קָאקַמְבִּירָה` (by hand).
+- **6.49:** *suvratá* `טוב־התקנות`; √*sumnay* `שוחר־חסד`; *ádr̥ptakratu* `שרצונו מפוכח`; *br̥hádrayi* `רם־העושר`; *rathaprā́* `ממלא־המרכבה`; *virúkmant* `מנצנץ`; *parjányāvā́ta* `פַּרְגַ'נְיָה ורוּחַ`; *pā́vīravī* `בת־הברק (?)`; *citrā́yus* `שחייה מבהיקים`; *vīrápatnī* `אשת הגיבור`; *durādhárṣa* `שקשה לתקוף`; *páripati* `האדון־מסביב`; *prathamabháj* `שחלקו ראשון`; *ŕ̥bhva* `מיומן`; *paśurákṣi* `שומר־הבהמות`; *ā́deva* `המסור לָאֵלִים (?)`.
+- **6.50:** *abhikṣadā́* `הנותן בלי שיבקשו (?)`; *dvijánman* `כפול־לידה`; *árbha* `קטן`; *bādhá* `לחץ`; *abhyardhayájvan* `שזובחים לו לחוד (?)`; *dátravant* `רב־מתן`; *pápri* `ממלא`.
+- **6.51:** *gopá* `רועה`; *ádabdhadhīti* `שהגותו לא הונתה`; *suvasaná* `לבוש טוב (?)`; *vr̥kī́* `זאבה`; √*ci* 2 `העניש`; *pastyasád* `יושב־הבית`; *vakmarā́jasatya* `מלך־הנאום באמת (?)`; *sadmán* `מושב`; *bhā́radvāja* `בן בְּהַרַדְוָאגַ'ה`; *daviṣṭhá* `הרחוק ביותר`; *sakhitvaná* `רֵעוּת`; *svastigā́* `ההולך אל השלום`.
+- **6.52:** *atiyājá* `זבח־היתר (?)`; *yaṣṭár* `זובח`; *abhiśastipā́* `שומר מן ההשמצה`; *tváṣṭr̥mant* `עם תְּוַשְׁטָר`; *vayunaśás* `לפי המנהגים`; *iṣí* `רענון`; *agnī-parjanya* `אַגְנִי ופַּרְגַ'נְיָה`.
+- **Recorded split:** *ā́* √*van* desid. `מבקש לזכות` / `מבקש לגבור` (6.51.8a, 8d). **Collisions:** *túc* and *prajā́* `צאצאים`; *hiná* and *hí* `כי`; *sakhitvaná* `רֵעוּת` beside *mitrá* `רֵעַ`.
+
+### Lessons for the guidelines
+- None new.
+
 ## Parallels index
