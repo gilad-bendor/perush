@@ -23,12 +23,12 @@ BR4 26,8–26,20 and BR7 32,43–32,45, 32,50 are the dossier's excerpt AP (`../
   king burnt with him; erasing the name, the shadow, the children. Bible: Isa 27:1, Ps 74:13–14, Gen 3:14–15, Jer 51:63–64.
 - The creation told twice: a god alone, who thinks, spits, masturbates, weeps mankind; ḫpr as the one verb of being. Bible: Gen 1–2, Ps 33:6.
 
-## BR1 1,1–9,12
+## BR1 1,1–17,12
 
 ### Scope
-Columns 1,1–9,12 of the Songs of Isis and Nephthys: 225 of the key's 455 lines (the opening rubric; the first songs, up to the heading
-of 9,13). Well preserved: lost are a sign in 1,4, a word in 1,24 and 4,27; restored whole words in 1,2, 1,25, 1,27, 1,28, 5,26. Two women, "not opened",
-shaven and bewigged, a drum in their hands and the goddesses' names on their shoulders, call the dead Osiris home.
+The Songs of Isis and Nephthys whole, columns 1–17: 455 lines. Well preserved: lost are a sign in 1,4 and 9,28, a word in 1,24 and 4,27; restored
+whole words in 1,2, 1,25, 1,27, 1,28, 5,26. Two women, "not opened", shaven and bewigged, a drum in their hands and the goddesses' names on their shoulders, call
+the dead Osiris home; the lector priest speaks at 1,7 and 9,13. Files: `annotated-BR1.rtl.md`, `translation--intro-BR1.rtl.md`, and the built `translation-BR1.rtl.md`.
 
 ### Sources consulted
 The base (AED-TEI) with its lemmas and glosses; the TLA's German (`tr`), read only after each stretch was drafted, quoted in every entry. The
@@ -36,9 +36,15 @@ corpus's renderings through `lexmap`, `lex`, `grep`. No commentary or other tran
 (the kites, the shaven priests, the Khoiak feast, Isis in the marshes, the dismembered Osiris) rest on common knowledge, not on a source; they say no more than that.
 
 ### Decisions
-- **Refrains** (copied byte for byte): `הוֹ אִיחִי היפה, בוא אל ביתך!` (1,12 = 6,24; 8,14); `תבוא בנחת, אדוננו, ונחזה אותך!` (1,26 = 3,19; split over 2,7–2,8);
-  `תבוא אל ביתך, לא תירא!` (2,18, 6,22, 9,12); `אֵבֶל גדול בין הָאֵלִים!` (2,2 = 4,16; 7,23); `תתחבר עמנו כגבר!` (2,9 = 3,22); `בוא לכאן אל נגנותיך!` (4,8 = 4,10; 5,1);
-  `סֵת נהדף בשל כל הרע אשר עשה.` (2,19 = 6,21); `כאילו לא נהיה` (1,28, 6,3; 6,13 feminine, of `הבדידות`).
+- **Refrains** (copied byte for byte): `הוֹ אִיחִי היפה, בוא אל ביתך!` (1,12 = 6,24 = 9,14 = 11,20; 8,14); `תבוא בנחת, אדוננו, ונחזה אותך!` (1,26 = 3,19; split over 2,7–2,8);
+  `תבוא אל ביתך, לא תירא!` (2,18, 6,22, 9,12, 11,16, 12,1); `אֵבֶל גדול בין הָאֵלִים!` (2,2 = 4,16; 7,23); `תתחבר עמנו כגבר!` (2,9 = 3,22); `בוא לכאן אל נגנותיך!` (4,8 = 4,10; 5,1);
+  `סֵת נהדף בשל כל הרע אשר עשה.` (2,19 = 6,21); `כאילו לא נהיה` (1,28, 6,3, 14,26; 6,13 feminine, of `הבדידות`).
+- **Litany frames** (each fixed before its first line): the gods called to help, `הוֹ הָאֵלִים אשר ב…!` (12,2–12,6); `שלך …` (10,24, 11,4, 11,5); the body of precious stuff, `X – חומר` (15,21–16,1).
+- **ḥw.t** `בית` of the stanzas in 1,1, `שיר` in 9,19, where one song is named.
+- **10,17**: Imi-sehti "and his heir" are against "you", with the TLA (then Seth is addressed); `ו` added for Hebrew.
+- **11,10** tm sḫꜣ.w=k: `(פן) ייתם זכרונך`, "lest" supplied, with the TLA. **11,26**, **12,7** n without a suffix: read "to us", in `( )`.
+- **13,25** wr r=k: "he who is greater than you" (Seth), with the TLA.
+- **15,5, 15,28** ky-ḏd `נוסח אחר`: the scribe's two variant readings, kept in the line.
 - **2,18 jw=k jw pr=k**: the TLA reads the particle jw ("you are at your temple"); taken as a spelling of jwi̯=k (11,16 has the same jw pr=k after jwi̯=k), so the refrain stays one.
 - **ḫsf = `הדף`** throughout (Seth, the rebels, the Reds, but also the worry of 4,9 and the scattering of 5,20). The TLA has "punish" in 2,19, 6,21, 4,7.
 - **pr / ḥw.t / s.t**: `בית` / `בית` / `מקום`. The TLA has "temple", "song", "throne"; the plain words are kept because the songs play on them (home and temple; house and
@@ -50,18 +56,21 @@ corpus's renderings through `lexmap`, `lex`, `grep`. No commentary or other tran
 - **8,4 spꜣ.t-jqr.t** `המחוז המעולה`, as written; the TLA translates jgr.t "silence": the pun is in the note.
 - **8,10–8,11** one sentence ("the seas and the isles of the north recall | what you received in them"); jꜣr.t is rare: `*מחלפות*`, starred.
 - **Emended lines** follow the TLA; the הערות or the פירוק give what the scribe wrote (the larger ones in the הערות): 2,3, 2,17, 2,19, 3,3, 3,12, 3,13, 3,15, 4,19, 4,25, 5,1, 5,5, 5,14, 5,25, 6,4, 6,11, 6,13, 6,17, 6,21, 6,28, 7,2, 7,13, 7,21, 7,23, 7,25,
-  8,11, 8,17–8,19, 8,22, 8,23, 9,6, 9,8–9,10. 7,23 (mꜣṯ "thought" for pr.t "mourning") may be a variant rather than a slip.
+  8,11, 8,17–8,19, 8,22, 8,23, 9,6, 9,8–9,10; from 9,13 on every one is in the הערות (e.g. 11,3, 11,25, 13,2, 13,6, 14,16, 15,26, 17,9). 7,23 (mꜣṯ "thought" for pr.t "mourning") may be a variant rather than a slip.
 
 ### Open decisions for the user
-None that stops the work. 3,1 and 7,19 are the two lines whose sense stays doubtful.
+None that stops the work. Doubtful in sense: 3,1, 7,19, 10,17, 15,20; rare words, starred: jꜣr.t (8,11, 9,21), bt (15,13, 15,14).
 
 ### Progress log
 - 2026-12-23: 1,1–1,28 drafted, checked by the coordinator. 2,1–9,12 drafted in four saves, `fill` and `verify` after each.
 - Pass (a), fidelity: a script matched every base word to the פירוק and every Hebrew gloss to its line; then the lines against the TLA. Changed: 4,19 (one question), 5,9 (the
   genitive "of the rebels"), 7,20, 8,10–8,11, 7,6 (an added "for" removed), glosses in the פירוק.
 - Pass (b), consistency: `lexmap` both ways. Changed: 8,27 sḫm (`עוצמה` is bꜣ.w's) to `הַסֶּחֶם`; 8,11; jty `ריבון` and ḥqꜣ-ḏ.t `שליט־העד` by the corpus.
-- Pass (c), Hebrew: the lines read through as one text; `זְכַר` and `חֲזוֹת` vocalized. `build` is not run yet (the key is half done), so this pass will be repeated on the built file.
-- `verify BR1`: four problems, all false positives of two gates (below). `check_bible_quotes.py`: clean.
+- Pass (c), Hebrew: the lines read through as one text; `זְכַר` and `חֲזוֹת` vocalized. 
+- 9,13–17,12 drafted in three saves; then the three passes over the whole key. (a) The same script over all 455 lines, and the TLA: 9,19, 9,24, 10,16, 10,17, 11,10, 11,26, 12,13–12,14, 13,25 changed.
+  (b) `lexmap` both ways: 11,6 mꜣwj has the lemma of mꜣṯ, so `הגה`; the noun mꜣꜣ `חזות` (10,21, 10,22, 13,9), since `מראה` is jr.w's. (c) 9,13–17,12 read through as one text:
+  10,13, 13,18, niqqud on six ambiguous words. 1,1–9,12 re-read as one text in the built file: no change.
+- Intro written; `build BR1`: 455 lines, 9 footnotes. `verify BR1 --strict`: 0 problems, no repeated-line differences. `check_bible_quotes.py`: clean on the four files.
 
 ### The text on its own terms
 - **The death is never told.** "The evil", "as if it had not happened" (1,28, 6,3); he "went", "vanished", "is far" (1,13–1,14, 3,15). Seth is seldom named without a curse.
@@ -74,6 +83,11 @@ None that stops the work. 3,1 and 7,19 are the two lines whose sense stays doubt
 - **Illness and healing go both ways**: the sisters take the affliction from him (1,27–1,28); he is to drive the pains from Isis's body, in a physician's word (5,26).
 - **Solitude is the evil of death** (4,11, 6,13, 7,12, 7,17): the same word for the dead man and for the widow.
 - **Tenderness and execution stand side by side** (2,9–2,17, 5,3–5,9): his return and Seth's removal are one act.
+- **The complaint is answered in its own words**: he who went "at no appointed time", "not at his time" (1,14–1,15) "shines at his time, rises at his appointed time" (10,4–10,5); the darkness of 7,3 gets
+  its light in 16,13; the fallen sky (12,12) is carried again (16,24).
+- **The dead god is the moon and the flood**: the left eye of Atum, which wanes and fills (10,7, 10,13, 10,21); the Nile is what flowed from his body and feeds everyone (9,26).
+- **The new body cannot decay**: turquoise, lapis, silver, metal (15,21–16,1), and yet "you are a child" (15,26).
+- **The scribe is visible**: he copies "found damaged" (1,13), sets two variants side by side (15,5, 15,28), and writes "abomination" for "she who came forth" (17,9).
 
 ### Key parallels
 All are shared motifs, none a source, except the loanword of 1,7.
@@ -85,12 +99,15 @@ All are shared motifs, none a source, except the loanword of 1,7.
 - 3,3 the burning thought ↔ Ps 39:4 `בַּהֲגִיגִי תִבְעַר-אֵשׁ`.
 - 6,28 wife and sister ↔ Gen 20:12 [divergence: there not the mother's daughter, here just that].
 - 1,3–1,4 shaving, drum, names on the shoulders ↔ Num 8:7, Ex 15:20, Ex 28:12; 1,7 `חַרְטֹם` [cognate], Gen 41:8.
+- 12,14 the townspeople asked to join the search ↔ Song 5:8; 13,6 love as fire ↔ Song 8:6; 15,21–16,1 the beloved's body as precious stuff ↔ Song 5:14.
+- 15,7, 15,9 flesh back on the bones ↔ Ezek 37:6–7; 16,28 the dead come to meet a king ↔ Isa 14:9 [divergence: there in mockery, here in joy].
+- 9,28 `עץ־החיים` ↔ Gen 2:9: the same phrase, but a title of the god who feeds others. 14,29 grief without equal ↔ Lam 1:12.
 
 ### Lines shared with other texts
-None. Inside the key: the refrains above; 1,20 ~ 8,5; 1,21 ~ 5,27; 2,4 ~ 1,15; 5,21 ~ 8,20; 3,12–3,13 ~ 8,8; 5,7 ~ 12,12; 6,25–6,26 = 11,21 (one line there).
+None. Inside the key: the refrains above; 1,20 ~ 8,5; 1,21 ~ 5,27; 2,4 ~ 1,15; 5,21 ~ 8,20; 3,12–3,13 ~ 8,8; 5,7 ~ 12,12; 6,25–6,26 = 11,21 (one line there); 1,15 = 13,3; 1,9 = 11,19; 8,22 = 11,24 (~ 14,14); 2,12 ~ 13,16; 5,27 ~ 14,22; 5,4 ~ 11,25; 6,2 ~ 14,28; 6,27 ~ 14,3; 7,4 ~ 12,10–12,11; 8,6–8,7 = 15,15–15,16; 9,18 ~ 16,7; 5,17 ~ 16,18; 15,14 ~ 15,28.
 
 ### Proposals for the shared renderings
-Beyond §16.7.1 (tla ids):
+Up to 9,12 (merged as §16.7.2; tla ids):
 - **Gods, epithets:** ḫy (852398, 114450) `עולל`; ḥwn (500417) `עלם`; sḏ.tj (858943) `נער`; nww `ילד`; msṯ `יליד`; kꜣ `שור`; jd.t "cow" `פרה`, "womb" `רחם`; njk (80280) `בן־העונש`; Tebeh (170740) `תֶּבֶּהּ` ★;
   dšr.w (858938) `האדומים`; rp.t.du (851932) `שתי הגבירות`; rḥ.tj (95510) `שתי הָרֵעוֹת`; jty (852609) `ריבון`; ḥqꜣ-ḏ.t (851552) `שליט־העד`; nb-nḥḥ (400869) `אדון־הנצח`; bj.tj (853220) `מלך־הצפון`; nfr-ḥr `יפה־הפנים`;
   ꜥšꜣ-mrw.t (858937) `רב־האהבה`; wšb (50420) `וֶשֶׁבּ`; ꜣdj (856358) `אָדִי`; pr-ḥn `בית־חֶנוּ`; Mdnj.t `מֶדֶנִית`; ꜣw.tj (41) `אָאוּתִי`; nn-rḫ (858948) `הלא־נודע`.
@@ -98,17 +115,94 @@ Beyond §16.7.1 (tla ids):
   mꜣṯ (67590) `הגה`, `הגיג`; wfḥ (853374) `יקד`; tꜣ of the heart (854574) `רתח`; smꜣ.wt (134740) `עלטה`; wni̯ (46280) `הזניח`; gꜣ.w (166220) `חיסרון`; jhꜣy (853243, 30160) `הוֹי`; hy n=k (97780) `הידד לך`.
 - **Verbs:** pẖr (61900) `סבב`, pẖr n `סבב סביב`; ḫsf (854535) `הדף`; wdi̯ + sḏm=f (854503) `גרם ש־`; hbi (98020) `צנח`; jnq (27880) `כרך`; sꜣḥ (126980) `נגע`; ms (74700) `הוביל`; ḫpi̯ (116050) `חלף`; sḫn (142440) `נספח`; sqn (146130) `פצע`; ꜣpd (110) `אץ`;
   wšb ḥr (50340) `ענה בעד`; mki̯ (77020) `נצר`; ḥtm (111590) `השלים`; jꜥb (21680) `קיבץ`; sꜣq (127330) `אסף`; twt r (170480) `הלם`; ḫni̯ (117680) `נחת`; nmt (84490) `צעד`; pšš (62680) `פרש`; sfḫ (133780) `נשמט`; bṯ (854510) `נטש`; tnm (172530) `תעה`, passive `הותעה`; sḥꜣp (140410) `החביא`;
-  jmn (26030) `הסתיר`; nbj (82520) `יצק`; ẖkr (124730) `קישט`; bꜥḥ (55080) `הציף` (jwḥ, 23000, too: a collision); wrḏ (48260) `יעף` / `עייף`; mḥ jb m (854514) `בטח`; qni̯ (854565) `ניצח`; rḫ ḥnꜥ `מיודע עם`.
+  jmn (26030) `הסתיר`; nbj (82520) `יצק`; ẖkr (124730) `קישט`; bꜥḥ (55080) `הציף` (jwḥ, 23000, is `השקה`: ruled in §16.7.2); wrḏ (48260) `יעף` / `עייף`; mḥ jb m (854514) `בטח`; qni̯ (854565) `ניצח`; rḫ ḥnꜥ `מיודע עם`.
 - **Nouns:** nn.t (84660, 80950) `שחקים`; sꜣṯ.w (127650) `קרקע`; šn (155200, 155350) `חוג`; ḫb.t (115450, 98070) `גרדום`; ꜥḏ (42040) `שחיטה`; st.t (147400) `מיחוש`; jm.j.t-pr (854489) `שטר־הבית`; nh.t (85220) `מחסה`; qn (160970) `מצוקה`; nf (83280) `זדון`; ꜣd `זעם`, nšnj `רוגז` (§16.3); rḏw (97200) `הפרשה`; ḫm (116930) `דביר`;
   sꜥšꜣ (129290) `לחש־הגנה`; sḫm (858956) `הַסֶּחֶם`; ḏr-bꜣḥ (184800) `כמאז`; tp-ꜥ (171010) `כמלפנים`; ḫnt.w (119350) `קודם`.
 - **Splits by sense:** ꜣḫ `זהר` (4,20) / `מועיל` (6,27); ḫsr `הוסר` (hair) / `גירש`; ḫpr.w `צורה` here / `הוויה` in BR5; ṯꜣy `גבר` / `זְכַר` (3,10, of the cows).
 
-### Gate reports (not written around)
-- `תֶּבֶּהּ` (2,10, 2,17, 7,13) trips the ark gate (`תבה`): license it by `tbh` / tla170740.
-- `לשבת` "to sit" (4,11) trips the שבת gate: exempt the infinitive, or license it by tla177080.
+**New in 9,13–17,12** (tla ids):
+- **Light and sky:** sšp noun (144860) `אור`, verb (144850) `האיר`; mꜣw.t (66870) `אלומה`; jꜣḫ.w (20880) `אורה`; jtn verb (33100) `קרן`; ḥꜣi̯ (100730) `האיר`; sḥḏ `האיר`; wpš (45820) `מואר`; ḥḏḏ.wt (112940) `נוגה`; snk.w (138410) `אפלה` (smꜣ.wt is `עלטה`); psḏ (62420) `זהר`; wbn (854500) `זרח`; ꜥpi̯ (37000) `דאה`;
+  jꜣb.t-n-Jtm (853224) `עינו השמאלית של אתום`; jꜣḫḫ.w `דמדומים`; ḥꜣtj (101690) `עננים`; sp-tpj (132610) `הפעם הראשונה`; ngj (89630) `פרץ`; wbꜣ (44890) `פער`; smꜣ.tj (134350) `שביל`.
+- **Mourning, joy, love:** jꜣkb (21010) `התאבל`, ḥꜣb (103320) `אבל על`; gmw (167180) `דכדוך`; nnw (84700) `לאות`; nḥm tp (86430) `ניטל ראשן`; ḥꜥj (102060) `עלז`; hnw (98720) `צהל`, hn (98730) `צהלה`; ḫntš (119380, 119400) `חדה`, `חדווה`; ṯḥḥw.t `שמחה`; ꜣbi̯ (73) `חפץ`; hꜣy call (97760) `הֵי`; swꜣš (129900) `הוקיר`; dwꜣ (854584) `הילל`.
+- **The body:** qs (162200) `עצם`; jnm (27420) `עור`; ṯz.t (176810) `חוליה`; bjꜣ (54290) `מתכת`; mfkꜣ.t (69410) `טורקיז`; ḫsbḏ (120700) `ספיר`; sꜥḥ (129130) `גוף חנוט`; swḏꜣ (130960) `השלים` (a collision with ḥtm, 111590); ṯꜣz (176800) `קשר`; qd `בנה`; jpi̯ (24070) `מנה` (limbs) / `עשה חשבון` (an enemy); ꜥntjw `מור`; kꜣp (163320) `מוגמר`; bt (58100) `*שמן־ריח*`.
+- **Seth and his band:** sḏb (150450) `תקלה`; jri̯-ḏw (853221) `עושה־הרע`; hꜣy "brayer" (97800) `הַנּוֹעֵר`; mt-qn (859270) `אכזריות`; nkn (89340) `חבלה`; bw.t (55150) `תועבה`; ḥtm "destroy" (111600) `הכחיד` (§16.3); smꜣ.yt-Nbḏ (853237) `חבורת נבג׳`; spḥ.w (132990) `פלצור`; sḫr `הפיל` (§15.6.8).
+- **Names, epithets:** mꜣꜣ-sḏm `החוזה־השומע`; rs-wḏꜣ (95980) `המקיץ שלם`; mnḫ `מיטיב` (of the king, the heir, counsel); wtṯ-sw (859269) `אשר הוליד את עצמו`; Jm.j-sḥ.tj (858534) `אִימִי־סֶחְתִי`; Wp-wꜣ.wt (45580) `וֶפְּוָאוּת`; Jsdn (31880) `אִסְדֶּן`; Ꜣh.t (30130) `אִיהֶת`; šnty.t (156310) `שֶׁנְתָּאִית`; nb.t-Sꜣw (853793) `גבירת־סָאוּ`; mꜣkꜣtj (77010) `אשר־על־האלונקה`;
+  tꜣ-nṯr (169180) `ארץ־האל`; Tp-jḥ.w (171000) `ראש־הבקר`; ḥr.t-tp (108930) `זו־שעל־ראשך`; Ḏd (859261) `המתמיד`; ḥw (102270) `חוּ`; tp-rʾ (171130) `אמרה`; ṯsi̯ tw (854581) `הרם את עצמך`.
+- **Splits by sense:** twt `הלם` (4,11) / `תמים` (10,21) / `כינס` (170500); nḏ ḥr "greet" (90910) `ברך` / "protect" `שמר על`; mꜣꜣ noun (66280) `חזות` / in 14,23 `לחזות`; ꜥq `נכנס`; jri̯ ṯꜣy (17,7) `עשתה זָכָר`; šꜣ `נטה ל־`.
+- **To check against BR3–BR7:** ḥꜥj is `עלז` here (and in NU, UN), but §16.4 drafts `צהלו` for it in BR5, and `צהל` is hnw's; psḏ `זהר` stands beside the `הַזּוֹהֶרֶת` of §16.3; ḥtm / swḏꜣ `השלים`; ḥꜣi̯, sšp, sḥḏ all `האיר`.
+
+### Gate reports
+None open. The two false positives of 1,1–9,12 (`תֶּבֶּהּ`, `לשבת`) were licensed at the merge; 9,13–17,12 met none.
 
 ### Lessons for the guidelines
 - In a refrain text, read all copies before the first line: three pre-set refrains changed then, none after.
 - The TLA prints a sentence under the label of the line where the last one ended: shift by one when quoting it beside a line.
 
 ## Parallels index
+Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
+
+### Parallels index (BR1)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 1,1 | ḥꜣ,t-ꜥ-m ḥw,t.pl n,w ḥ(ꜣ)b Ḏr,tj.du jri̯ m pr Wsjr ḫnt,j-jmn,tt.pl nṯr-ꜥꜣ nb-ꜣbd m | ראשית הבתים של חג שתי הַדַּיּוֹת, הנעשה בבית אוֹסִירִיס, אשר־בראש־המערביים, האל הגדול, אדון אַבְּגֶ׳ו, | `וְהִנֵּה שָׁם הַנָּשִׁים יֹשְׁבוֹת מְבַכּוֹת אֶת הַתַּמּוּז` (יחזקאל ח:יד) | equivalent | נשים המבכות אל מת בבית מקדש, במועד קבוע. מוטיב משותף (שם אל מסופוטמי), לא מקור. |
+| 1,3 | ḥꜥ,(w) nn wpi̯ =sn ḫsr šn n ḥꜥ,(w) =sn mḏḥ tp =sn m sr | גוף, לא נפתחו הן; הוסר שיער גופן, ראשן חבוש פאה, | `וְהֶעֱבִירוּ תַעַר עַל כָּל בְּשָׂרָם` (במדבר ח:ז) | equivalent | הסרת שיער הגוף כטהרה לפני עבודת הקודש, שם ללויים. |
+| 1,3 | ḥꜥ,(w) nn wpi̯ =sn ḫsr šn n ḥꜥ,(w) =sn mḏḥ tp =sn m sr | גוף, לא נפתחו הן; הוסר שיער גופן, ראשן חבוש פאה, | `וַיִּפְתַּח אֶת רַחְמָהּ` (בראשית כט:לא) | equivalent | "פתיחה" כלשון ללידה ראשונה; כאן שלילתה. |
+| 1,4 | [_]? sr m ꜥ.du.wj =sn mtn rn =sn ḥr rmn.du =sn r ꜣs,t Nb,t-ḥw,t | […] תוף בידיהן; שמותיהן רשומים על כתפיהן: אִיסִיס, נֶפְתִּיס. | `וַתִּקַּח מִרְיָם הַנְּבִיאָה אֲחוֹת אַהֲרֹן אֶת הַתֹּף בְּיָדָהּ` (שמות טו:כ) | equivalent | אשה, אחות, ותוף בידה, בראש שירה פולחנית. |
+| 1,4 | [_]? sr m ꜥ.du.wj =sn mtn rn =sn ḥr rmn.du =sn r ꜣs,t Nb,t-ḥw,t | […] תוף בידיהן; שמותיהן רשומים על כתפיהן: אִיסִיס, נֶפְתִּיס. | `וְנָשָׂא אַהֲרֹן אֶת שְׁמוֹתָם לִפְנֵי יְהוָה עַל שְׁתֵּי כְתֵפָיו` (שמות כח:יב) | equivalent | שמות על הכתפיים בעבודת הקודש; שם נושא הכוהן שמות של אחרים, וכאן השם הוא זהותה של הנושאת. |
+| 1,7 | ḏd-mdw.pl jn ẖr,(j)-ḥꜣb,t-ḥr,(j)-tp n pr pn | דברים לאמר, בפי הכוהן־הקורא החרטום של הבית הזה: | `וַיִּקְרָא אֶת כָּל חַרְטֻמֵּי מִצְרַיִם` (בראשית מא:ח) | cognate | `חַרְטֹם` הוא *ḥrj-tp*, תוארו של הכוהן הזה עצמו (מלה שאולה מן המצרית). |
+| 1,8 | ꜥꜣ-n-p,t-n-tꜣ sp 4 | גדול השמים והארץ – ארבע פעמים. | `קֹנֵה שָׁמַיִם וָאָרֶץ` (בראשית יד:יט) | equivalent | "שמים וארץ" כתואר האל; צורת תואר נפוצה במזרח הקדום. |
+| 1,10 | ḥwn-nfr mj r pr =k | העלם היפה, בוא אל ביתך! | `עַד שֶׁהֲבֵיאתִיו אֶל בֵּית אִמִּי` (שיר השירים ג:ד) | equivalent | האהוב המובא הביתה. מוטיב משותף; כאן הבית הוא מקדשו של המת, והבקשה היא שיחזור. |
+| 1,11 | ḏr-ꜥ sp-2 nn mꜣꜣ =n tj | מכבר, מכבר לא חזינו אותך. | `בִּקַּשְׁתִּיו וְלֹא מְצָאתִיו` (שיר השירים ג:א) | equivalent | הגעגוע לאהוב שאיננו. מוטיב משותף. |
+| 1,14 | ḥwn-nfr šmi̯ n(n) nw | העלם היפה, שהלך בלא מועד; | `לָמָּה תָמוּת בְּלֹא עִתֶּךָ` (קהלת ז:יז) | equivalent | מוות לפני הזמן באותו ציור: "לא בעת". כאן אומרים "הלך" ולא "מת". |
+| 1,15 | rnp nn-js r tr =f | הצעיר, לא בעתו; | `אֲשֶׁר-קֻמְּטוּ וְלֹא-עֵת` (איוב כב:טז) | equivalent | "לא עת" כתיאור של מוות קודם זמנו. |
+| 1,16 | snn-ḏsr-n,t-jt(j)≡f-Tnn | הַצֶּלֶם המקודש של אביו טֶנֶן; | `וַיּוֹלֶד בִּדְמוּתוֹ כְּצַלְמוֹ` (בראשית ה:ג) | equivalent | הבן כצלם אביו; אותו רעיון, במלה אחרת לגמרי. |
+| 1,18 | nb =j sp 2 tn-sw-r-jt(j).pl≡f | אדוני – פעמיים – המנשא את עצמו מעל אבותיו; | `וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ` (דברי הימים א כט:יא) | equivalent | התנשאות כשבח של אל, לא כגאווה. |
+| 1,21 | ḥꜣpt =n tw nn ḥri̯ =k r =n | נחבק אותך, לא תתרחק ממנו. | `אֲחַזְתִּיו וְלֹא אַרְפֶּנּוּ` (שיר השירים ג:ד) | equivalent | החיבוק שאינו מניח לאהוב ללכת. מוטיב משותף. |
+| 1,24 | […] m wpi̯-ẖ,t | […] כְּפֶטֶר־בטן, | `כָל בְּכוֹר פֶּטֶר כָּל רֶחֶם` (שמות יג:ב) | equivalent | הבכור כ"פותח" גוף אמו: אותו ביטוי בשתי השפות. |
+| 1,27 | [ẖnm] sn,tj.du ḥꜥ,w =k nn jm =k s,t-ꜥ | [יתאחדו] שתי האחיות עם גופך; אין בך נֶגַע. | `וּמוּם אֵין בָּךְ` (שיר השירים ד:ז) | equivalent | שלמות הגוף האהוב בלשון שלילה; שם שבח ליופי, וכאן ריפוי של גוף מת. |
+| 2,2 | pr,t ꜥꜣ.t m-m nṯr.pl | אֵבֶל גדול בין הָאֵלִים! | `אֵבֶל כָּבֵד זֶה לְמִצְרָיִם` (בראשית נ:יא) | equivalent | קריאה קצרה של מי שרואה אבל של אחרים; שם זה אבל על מת חנוט, בעיני הכנעני. |
+| 2,12 | mn.ṱ m pr =k nn snḏ =k | קבוע אתה בביתך, לא תירא! | `לֹא-תִירָא מִפַּחַד לָיְלָה` (תהלים צא:ה) | equivalent | הבטחה למי שיושב בצל אל. כאן האל הוא זה שזקוק להבטחה. |
+| 2,16 | šꜥd rn =f m-m nṯr.pl nb.w.pl | נחתך שמו מבין כל הָאֵלִים. | `וְהִכְרִיתוּ אֶת שְׁמֵנוּ מִן הָאָרֶץ` (יהושע ז:ט) | equivalent | "חיתוך" השם כהשמדה גמורה: אותו ציור בשתי השפות. |
+| 2,23 | j[ꜣ]s ḥr wp,t =[n] | קרחת על קדקודנו. | `וְלֹא תָשִׂימוּ קָרְחָה בֵּין עֵינֵיכֶם לָמֵת` (דברים יד:א) | equivalent | הקרחת כסימן אבל על המת: המנהג עצמו, הנאסר שם. |
+| 3,3 | wfjḥ mꜣṱ ={mw}⟨n⟩ | יוקד הגיגנו. | `בַּהֲגִיגִי תִבְעַר-אֵשׁ` (תהלים לט:ד) | equivalent | ההגות הבוערת בלב של אדם סובל: אותו ציור, במלים אחרות. מוטיב משותף. |
+| 3,14 | jnk sn,t =k ꜣs,t mrw,t jb =k | אני אחותך איסיס, אהבת לבך. | `לִבַּבְתִּנִי אֲחֹתִי כַלָּה` (שיר השירים ד:ט) | equivalent | "אחות" כלשון אהובה. אצל איסיס היא גם אחות ממש, וגם רעיה. |
+| 4,3 | jwi̯ =k n ḫꜣr,t.du.pl | תבוא אל שתי האלמנות! | `הָיְתָה כְּאַלְמָנָה` (איכה א:א) | equivalent | האבלה המדברת כאלמנה; שם העיר היא הנמשלת, וכאן אלו נשיו של המת עצמן. |
+| 4,11 | nn twt r =k tjs m wꜥ,w | לא הולם אותך לשבת בבדידות. | `יָשְׁבָה בָדָד` (איכה א:א) | equivalent | "לשבת לבד" כמצבו של אבל; כאן המת הוא היושב לבדו. |
+| 4,11 | nn twt r =k tjs m wꜥ,w | לא הולם אותך לשבת בבדידות. | `לֹא טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ` (בראשית ב:יח) | equivalent | הבדידות כדבר שאינו ראוי לאדם. מוטיבים משותפים. |
+| 4,17 | Psḏ,t n =k m tp-mꜣs,t | התשיעייה בגללך ראשה על ברכיה, | `וַיָּשֶׂם פָּנָיו בֵּין בִּרְכָּו` (מלכים א יח:מב) | equivalent | אותה תנוחת גוף, הפנים אל הברכיים; אצל אליהו לא באבל אלא בציפייה לגשם. |
+| 4,23 | pꜣ bꜣ ꜥnḫ =k m-wḥm | הַבָּא, תחיה שוב! | `יִחְיוּ מֵתֶיךָ` (ישעיהו כו:יט) | equivalent | הבטחת חיים למתים בלשון עתיד. כאן היא נאמרת לאל אחד, שכל מת מקווה להיות כמוהו. |
+| 4,26 | nḫi̯ =⸢tw⸣ n =k m šn | סופדים לך בחוג (הארץ), | `הַיֹּשֵׁב עַל חוּג הָאָרֶץ` (ישעיהו מ:כב) | equivalent | העולם כעיגול: אותה תמונה. |
+| 5,17 | sbjw =k nn wnn =f | המורד בך – איננו. | `יִהְיוּ כְאַיִן וְיֹאבְדוּ אַנְשֵׁי רִיבֶךָ` (ישעיהו מא:יא) | equivalent | ביטול קיומו של האויב כהבטחה למי שמפחד. |
+| 6,9 | jwi̯ =k n mw,t =k Nw,t pš s(j) ḥr =k m jwi̯ =k n =s | תבוא אל אמך נוּת, הפורשת את עצמה עליך בבואך אליה. | `וּפָרַשְׂתָּ כְנָפֶךָ עַל אֲמָתְךָ` (רות ג:ט) | equivalent | פרישה על אדם כחסות. מוטיב משותף. |
+| 6,25 | qꜣi̯ sp-2 sꜣ =k r pr =k | גבוה, גבוה גבך מביתך, | `מִשִּׁכְמוֹ וָמַעְלָה גָּבֹהַּ מִכָּל הָעָם` (שמואל א ט:ב) | equivalent | גובה הקומה כסימן למלך, הנמדד בגב ובכתף. |
+| 6,28 | ḥm,t =k sn =⟨k⟩ n mw,t =k | אשתך, אחותך מאמך. | `אֲחֹתִי בַת אָבִי הִוא אַךְ לֹא בַת אִמִּי וַתְּהִי לִי לְאִשָּׁה` (בראשית כ:יב) | divergence | גם שם אשה ואחות כאחת, אלא שאברהם מדגיש שאינה בת אמו, ואיסיס מזכירה דווקא את האם המשותפת. |
+| 7,2 | ḏr jb =j n-⟨sꜣ⟩ mꜣꜣ ḥr =k r-sꜣ nn mꜣꜣ =j ḥr =k | כי לבי אחרי חֲזוֹת פניך, אחרי שלא חזיתי את פניך. | `אֶת-פָּנֶיךָ יְהוָה אֲבַקֵּשׁ` (תהלים כז:ח) | equivalent | "פנים" כמושא הגעגוע של הלב, בשפת מתפלל לאלוהיו. כאן מי שמבקשת היא רעיה, והמבוקש הוא אל ובעל כאחד. |
+| 7,3 | smꜣ,wt d(y) n =n m ḥr =j jw Rꜥw m p,t | עלטה כאן לנו, בפניי, ורַא בשמים. | `וְהַחֲשַׁכְתִּי לָאָרֶץ בְּיוֹם אוֹר` (עמוס ח:ט); `וְשַׂמְתִּיהָ כְּאֵבֶל יָחִיד` (עמוס ח:י) | equivalent | חושך בצהריים, ומיד אחריו שם . כאן החושך הוא בעיני האבלה, והשמש עצמה לא כבתה. |
+| 7,6 | tꜣw jb =j rdi̯.n =k sꜣ =k r =j | רותח לבי: הפנית אליי את גבך, | `כִּי פָנוּ אֵלַי עֹרֶף וְלֹא פָנִים` (ירמיהו ב:כז) | equivalent | הפניית הגב כבגידה ביחסי אהבה: אותו ציור. |
+| 7,7 | jw nn sp gmi̯.n =k sw r =j | ואין עניין אשר מצאת נגדי. | `מַה מָּצְאוּ אֲבוֹתֵיכֶם בִּי עָוֶל כִּי רָחֲקוּ מֵעָלָי` (ירמיהו ב:ה) | equivalent | טענת הנעזב: לא נמצא בי דבר שיצדיק את ההתרחקות. אותו פועל, "מצא", ואותו טיעון; מוטיב משותף, לא מקור. |
+| 7,9 | jw =j ḥḥ n-mrw,t mꜣꜣ =k | מבקשת אני, כדי לחזות אותך. | `אֲבַקְשָׁה אֵת שֶׁאָהֲבָה נַפְשִׁי` (שיר השירים ג:ב) | equivalent | האשה היוצאת לבקש את אהובה. מוטיב משותף; שם אהוב חי. |
+| 7,14 | jmn =(j) wj m b⟨ꜣ⟩jꜣ r sḥꜣpw sꜣ =k r wšb =k | הסתרתי את עצמי בשיח, להחביא את בנך, כדי שיענה בעדך, | `וַתִּצְפְּנֵהוּ שְׁלֹשָׁה יְרָחִים` (שמות ב:ב) | equivalent | אם המחביאה את בנה מפני שליט המבקש את נפשו, והסוף הוא קנים שעל שפת המים. מוטיב משותף; הסיפור של איסיס היה מוכר מאוד במצרים. |
+| 7,17 | šmi̯ =j m wꜥ,w pẖr m b⟨ꜣ⟩jꜣ | הולכת אני בבדידות, סובבת בשיח, | `וַאֲסוֹבְבָה בָעִיר` (שיר השירים ג:ב) | equivalent | האשה הסובבת לבדה ומחפשת: אותו פועל, "לסובב", שם ברחובות וכאן בסבך. |
+| 7,21 | pẖr.n =j wꜣ,t.pl tnm.n =j ḥr sn =j bṯ ⟨wj⟩ m nfj | סבבתי באורחות, תעיתי בגלל אחי, הנוטש אותי בזדון. | `בִּקַּשְׁתִּיהוּ וְלֹא מְצָאתִיהוּ` (שיר השירים ה:ו) | equivalent | החיפוש אחר האהוב שחמק. מוטיב משותף. |
+| 8,12 | ḫm =k m ꜥn,tj | דבירך במור. | `מֹר וַאֲהָלוֹת קְצִיעוֹת כָּל-בִּגְדֹתֶיךָ` (תהלים מה:ט) | equivalent | המור כריחו של החתן המלך; כאן המור הוא ריח המקדש והחניטה. |
+| 8,21 | jwi̯ =k m ḥtp nb =n rnp-m-wḥm | תבוא בנחת, אדוננו, הצעיר־שוב! | `תִּתְחַדֵּשׁ כַּנֶּשֶׁר נְעוּרָיְכִי` (תהלים קג:ה) | equivalent | השיבה לנעורים כמתנת חיים. |
+| 9,6 | ḫsr =k nšn,j =k sḥri̯ =k ꜣd =⟨k⟩ | תגרש את רוגזך, תרחיק את זעמך; | `וְהָפֵר כַּעַסְךָ עִמָּנוּ` (תהלים פה:ה) | equivalent | תפילה לאל שיסיר את כעסו וישוב אל אנשיו. |
+| 9,11 | m wrd.w m wrd.w jb =k nb =n | אל תיעף, אל ייעף לבך, אדוננו! | `לֹא יִיעַף וְלֹא יִיגָע` (ישעיהו מ:כח) | equivalent | אי־העייפות כסימן האל החי; כאן מבקשים אותה מאל מת. |
+| 9,28 | [_]? wr ḫt-n-ꜥnḫ dd-ḥtp.pl-⟨n⟩-nṯr.pl | […] הגדול, עץ־החיים, הנותן קורבנות לָאֵלִים, | `וְעֵץ הַחַיִּים בְּתוֹךְ הַגָּן` (בראשית ב:ט) | equivalent | אותו צירוף. כאן הוא תואר של אל המזין אחרים, ולא אילן שאוכלים מפריו. |
+| 10,7 | sšp =k n jꜣb,t-n-Jtm | תאיר כעינו השמאלית של אָתוּם. | `וְיָרֵחַ יָקָר הֹלֵךְ` (איוב לא:כו) | divergence | הירח המהלך ביקרו: שם פיתוי שאין להיענות לו, וכאן האל עצמו. |
+| 11,26 | ḥꜣy n ḥr =k m ḫntš =k | יאירו (לנו) פניך בחדוותך, | `יָאֵר יְהוָה פָּנָיו אֵלֶיךָ` (במדבר ו:כה) | equivalent | פנים מאירות כסימן לרצון טוב של אל. מוטיב משותף. |
+| 12,14 | ṯꜣ,y.pl ḥm,t.pl m nʾ,t ⟨tn⟩ ḥḥ nb =n | גברים ונשים בעיר הזאת, לבקש את אדוננו! | `הִשְׁבַּעְתִּי אֶתְכֶם בְּנוֹת יְרוּשָׁלִָם אִם תִּמְצְאוּ אֶת דּוֹדִי` (שיר השירים ה:ח) | equivalent | פנייה אל אנשי העיר לסייע בחיפוש האהוב. מוטיב משותף. |
+| 12,18 | snsn m ṯꜣw r fnḏ =k | שאף את הרוח אל אפך! | `וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים` (בראשית ב:ז) | equivalent | חיים כאוויר באף. מוטיב משותף; כאן זהו מת החוזר לנשום. |
+| 13,5 | ḫn⟨d⟩ =j tꜣ nn wrdw =j m ḥḥ =k | דורכת אני על הארץ, ולא איעף מלבקש אותך. | `אָקוּמָה נָּא וַאֲסוֹבְבָה בָעִיר` (שיר השירים ג:ב) | equivalent | האשה המשוטטת ומחפשת. מוטיב משותף; שם לילה אחד, וכאן כל הארץ. |
+| 13,6 | jw nbj,t {r}⟨m-ẖnw⟩ =j n mrw,t =k | דלקה בתוכי מאהבתך! | `רְשָׁפֶיהָ רִשְׁפֵּי אֵשׁ` (שיר השירים ח:ו) | equivalent | אהבה כאש, ליד המוות. מוטיב משותף. |
+| 14,1 | tꜣ sdd n ḥr,y =k | הארץ רועדת מאימתך. | `הַמַּבִּיט לָאָרֶץ וַתִּרְעָד` (תהלים קד:לב) | equivalent | רעדת הארץ מפני אל. מוטיב נפוץ במזרח הקדום. |
+| 14,12 | sꜣ =k Ḥr jḥy šn n p,t | בנך חורוס מקיף את חוג השמים, | `וְחוּג שָׁמַיִם יִתְהַלָּךְ` (איוב כב:יד) | equivalent | השמים כעיגול שהאל עובר בו: אותה תמונה. |
+| 14,17 | mꜣꜣ =j tj mjn jw stj n ḥꜥ,w =k n Pwn,t | אחזה אותך היום, וריח גופך מִפּוּנְט. | `מְקֻטֶּרֶת מֹר וּלְבוֹנָה מִכֹּל אַבְקַת רוֹכֵל` (שיר השירים ג:ו) | equivalent | ריח של בשמים מארץ רחוקה סביב גוף אהוב. מוטיב משותף. |
+| 14,29 | pr,t ꜥꜣ.t sp qsn nn mj,tt =f | אֵבֶל גדול, עניין קשה, אין כמוהו! | `אִם יֵשׁ מַכְאוֹב כְּמַכְאֹבִי` (איכה א:יב) | equivalent | האבל הטוען שאין כמוהו. מוטיב משותף. |
+| 15,7 | swḏꜣ =s n =k jwf =k r qs.pl =k | תשלים היא לך את בשרך על עצמותיך, | `וְהַעֲלֵתִי עֲלֵיכֶם בָּשָׂר` (יחזקאל לז:ו) | equivalent | הבשר השב אל העצמות בתחיית המת. מוטיב משותף; כאן אשה מחברת את גוף אישהּ בידיה. |
+| 15,9 | sꜣq =s n =k qs.pl =k tm.ṱ | תאסוף היא לך את עצמותיך כולן. | `וַתִּקְרְבוּ עֲצָמוֹת עֶצֶם אֶל עַצְמוֹ` (יחזקאל לז:ז) | equivalent | חיבור העצמות. |
+| 15,11 | qdjw =s tw m ꜥnḫ n ẖ,t =s | תבנה היא אותך בחיים מבטנה. | `וַיִּבֶן יְהוָה אֱלֹהִים אֶת הַצֵּלָע` (בראשית ב:כב) | equivalent | "בנייה" כלשון ליצירת גוף. |
+| 15,14 | bt r šn =k m ꜥntj pri̯ ḏs =f | *שמן־ריח* על שערך, ממור אשר יצא מעצמו. | `בְּשָׂמִים רֹאשׁ מָר דְּרוֹר` (שמות ל:כג) | equivalent | מור משובח; במצרית נאמר במפורש שהוא נוטף מעצמו, בלי שחותכים את העץ. |
+| 15,21 | šnj =k m mfk m ḏ,t =f m jwi̯ =k m Sḫ,t-mfk | שערך – טורקיז, מגופו, בבואך משדה־הטורקיז; | `מֵעָיו עֶשֶׁת שֵׁן מְעֻלֶּפֶת סַפִּירִים` (שיר השירים ה:יד) | equivalent | גוף האהוב מתואר איבר אחר איבר כחומר יקר. מוטיב משותף; כאן התיאור מונה אל שגופו באמת מתכת ואבן. |
+| 16,23 | ḥw pw tp-rʾ =k | חוּ הוא אמרתך; | `כִּי הוּא אָמַר וַיֶּהִי` (תהלים לג:ט) | equivalent | דיבור שמתקיים מיד. מוטיב משותף. |
+| 16,28 | šsp tw jmj,w.pl-dwꜣ,t m ḥꜥꜥ | מקבלים אותך אשר בַּדּוּאַת בעליצה, | `שְׁאוֹל מִתַּחַת רָגְזָה לְךָ לִקְרַאת בּוֹאֶךָ` (ישעיהו יד:ט) | divergence | המתים היוצאים לקראת מלך שבא אליהם: שם ללעג על נפילתו, וכאן בשמחה על מלכותו. |

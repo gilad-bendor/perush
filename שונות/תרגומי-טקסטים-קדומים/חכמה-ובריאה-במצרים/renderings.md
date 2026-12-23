@@ -1554,7 +1554,7 @@ telling's translator to confirm: `jnk pw ḫpr m Ḫpr.j` `אני הוא, שנה
 `nn ḫpr p.t nn ḫpr tꜣ nn qmꜣ sꜣtꜣ ḏdf.t m bw pwy` `לא נהיו השמים, לא נהייתה הארץ, לא נוצרו הקרקע והזוחלים במקום ההוא`; `ṯꜣs.n=j jm=sn m Nw.w m nnw` `קשרתי מהם בנוּן, מתוך רפיון`; `nn gmi̯.n=j bw
 ꜥḥꜥ.n=j jm` `לא מצאתי מקום לעמוד בו`; `snti̯.n=j m jb=j / m ḥr=j` `ייסדתי בלבי` / `בפניי`; `wꜥ.kw` `לבדי`; `nn jšš.n=j m Šw nn tf.n=j m Tfn.t` `לא עטשתי את שׁוּ, לא ירקתי את תֶּפְנוּת` (PT600); `nn ḫpr ky jri̯.n=f
 ḥnꜥ=j` `לא נהיה אחר שעשה עמי`; the hand and the mouth plainly, as the text has them; `ḫpr.n=j m nṯr wꜥ nṯr 3 pw r=j` `נהייתי מאל אחד – שלושה אלים הם לי`; `ḥꜥꜥ jr=f Šw Tfn.t m Nw.w wnn=sn jm=f`
-`צהלו שׁוּ ותֶּפְנוּת בנוּן אשר היו בו`; `rmi̯.n=j ḥr=sn, ḫpr rmṯ pw m rm.wt pri̯ m jr.t=j` `בכיתי עליהם: כך נהיו בני האדם – מן הדמעות אשר יצאו מעיני` (the pun rmṯ / rm.t: a note, as MK E130). **Look for:** Gen 1:2, 2:5
+`עלזו שׁוּ ותֶּפְנוּת בנוּן אשר היו בו` (ḥꜥj is `עלז`: §16.7.3); `rmi̯.n=j ḥr=sn, ḫpr rmṯ pw m rm.wt pri̯ m jr.t=j` `בכיתי עליהם: כך נהיו בני האדם – מן הדמעות אשר יצאו מעיני` (the pun rmṯ / rm.t: a note, as MK E130). **Look for:** Gen 1:2, 2:5
 ("not yet"), 2:7, 1:20–21; Ps 33:6 (creation by the mouth), Prov 8:22–31, Isa 44:24 `לְבַדִּי`: motifs, tagged, never in a line. The "one god … three gods" is no
 Trinity: say so in one sentence.
 
@@ -1588,3 +1588,8 @@ epithets never: the root ארר (`אָרוּר`), `גָּחוֹן`, `בָּרִ�
   mki̯ `נצר`, wšb ḥr `ענה בעד`, sḥꜣp `החביא`, jmn `הסתיר`, bꜥḥ `הציף`; nn.t `שחקים`, sꜣṯ.w `קרקע`, šn `חוג`, ḫb.t `גרדום`, ꜥḏ `שחיטה`, rḏw `הפרשה`, ḫm `דביר`; the mourning words pr.t `אֵבֶל` ★, bjf `התייפח`, nḫi̯ `ספד`, mꜣṯ `הגה` / `הגיג`,
   mḥi̯ `דאג`, wꜥ.w `בדידות`, smꜣ.wt `עלטה`, jhꜣy `הוֹי`, hy n=k `הידד לך`.
   **Rulings:** jwḥ (tla23000) `השקה` (KH, NF; so `הציף` is bꜥḥ's alone); `גדול־האהבה` for wr- and ꜥꜣ-mrw.t both (synonyms, a note), ꜥšꜣ-mrw.t `רב־האהבה`; `הרחיק` for dr and sḥri̯ both (the corpus's older practice); ḫpr.w `צורה` in the Songs, `הוויה` in BR5.
+- **16.7.3 Translator 1, BR1 9,13–17,12, merged 2026-12-23** (the full list with lemma ids: `20-…/project.md`, "Proposals", the second half). Binding for BR3–BR7: sšp `אור` / `האיר`, mꜣw.t `אלומה`, jꜣḫ.w `אורה`, ḥḏḏ.wt `נוגה`, snk.w `אפלה`, psḏ `זהר`
+  (the Eye's name ꜣḫ.t stays `הזוהרת`), wbn `זרח`, ꜥpi̯ `דאה`, sp-tpj `הפעם הראשונה`; jꜣkb `התאבל`, ḥꜣb `אבל על`; **ḥꜥj `עלז`** (NU, UN), hnw `צהל`, hn `צהלה`, ḫntš `חדה` / `חדווה`, ṯḥḥw.t `שמחה`; ꜣbi̯ (tla73) `חפץ`, the call hꜣy `הֵי`, jhꜣy `הוֹי`, dwꜣ `הילל`;
+  the body: qs `עצם`, jnm `עור`, ṯz.t `חוליה`, sꜥḥ `גוף חנוט`, ṯꜣz `קשר`; mfkꜣ.t `טורקיז`, ḫsbḏ `ספיר`, bjꜣ `מתכת`, ꜥntjw `מור`, kꜣp `מוגמר`; sḏb `תקלה`, jri̯-ḏw `עושה־הרע`, hꜣy `הַנּוֹעֵר`, nkn `חבלה`, smꜣ.yt-Nbḏ `חבורת נבג׳`; mꜣꜣ-sḏm `החוזה־השומע`,
+  rs-wḏꜣ `המקיץ שלם`, tꜣ-nṯr `ארץ־האל`, ṯsi̯ tw `הרם את עצמך`, Wp-wꜣ.wt `וֶפְּוָאוּת`, Jsdn `אִסְדֶּן`, Ꜣh.t `אִיהֶת`, šnty.t `שֶׁנְתָּאִית`.
+  **Rulings:** §16.4's `צהלו` for ḥꜥj goes; `האיר` for sšp, sḥḏ and ḥꜣi̯ (one act, a note where two meet); `השלים` for ḥtm "complete" and swḏꜣ (15,7); `הוליד` for bnn and wtṯ (older precedent); smsw `בכור` of Osiris (WE 9,7, NU4 85.9; the `בכיר` of §13 is the Pyramid Texts').
