@@ -24,6 +24,8 @@ Rank 3: Foster in eBL (Akkadian); ETCSL's English (Sumerian). Not available here
 
 **Round 3, run 5 (2026-10-21)** added projects 3–4: a god who goes down and does *not* come back alone (Nergal takes the queen of the dead as his wife and the netherworld as his kingdom), and a hero's friend who goes down after a toy and comes back only as a ghost, to tell how the dead live by how they lived. The comparisons: Gen 28:12, 17 (the stairway and the gate of heaven), Gen 32:27, 40:1; Esth 3:2; Gen 2–3 (the garden, the tree, the snake); Isa 34:14; 1 Sam 28; Deut 18:11, 26:14; the fates of the dead and the number of sons. Their renderings are fixed in `renderings.md` §11; project 4 takes the Hebrew of Gilgameš XII (its ancient Akkadian translation) where XII renders it.
 
+**The Hittite dead** (the royal funerary ritual, the bones brought home, the Journey of the Soul: CTH 450, 451, 457.7) are in `../טקסים-חתיים/3-טקסי-המתים-של-המלכים/` (Round 11 run 4): rites prescribed act by act, so they stand with the Hittite rites; read them beside this corpus.
+
 ## Shared conventions
 - **`renderings.md` binds both projects**: it fixes ONE Hebrew for the shared episodes, formulas and names (guidelines §5.2 "A formula takes the same Hebrew across languages"), inherits the Gilgameš corpus for the Akkadian netherworld vocabulary (`../אפוס-גילגמש/renderings.md`; Gilg. VII 184–192 = Ištar 4–11 and VI 97–100 ≈ Ištar 17–20 are copied from there) and the lament, temple and creation corpora for the Sumerian.
 - **Repeated lines get identical Hebrew**; `netherworld_tools.py verify` lists identical sources with different Hebrew (inside each text) and checks the fixed formulas, also across the two texts.

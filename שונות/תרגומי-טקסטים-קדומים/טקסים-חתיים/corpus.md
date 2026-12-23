@@ -38,5 +38,12 @@ Prayers if a later round wants them beside the rites.
 |---|---|---|
 | 1 | `1-טקסי-השילוח-החתיים/` (AS 109, UH 33, PU 56, AM 260, AM2 23 clauses) | **Complete** 2026-10-30 (Round 4 run 6 sub 4): drafted by one Opus translator in four parts, three review passes, intros, built (`translation.rtl.md`), 102 parallels rows, print stub `../הדפסה/טקסים-חתיים/1-טקסי-השילוח-החתיים.rtl.md`. |
 
-The corpus tool is `../tools/hittite_tools.py` (keys AS, UH, PU, AM, AM2); the parallels index is built by
+| 2 | `2-טקסי-המלוכה-הקדומים/` (RC 268, PB 224) | **Complete (first draft)** 2026-12-23 (Round 11 run 4) |
+| 3 | `3-טקסי-המתים-של-המלכים/` (D1 170, D8 139, D10 62, D12 271, BT 25, JS 132) | same |
+| 4 | `4-האלים-הקדמונים-ואלת-הלילה/` (DG 255, NG 255) | same; our reading, no modern translation to check against |
+| 5 | `5-כעס-האל-ונדרי-המלכה/` (OA 486, QV 402) | same; QV is our reading |
+
+Projects 2–5: 2,689 entries, four translators, four independent reviewers (314 lines changed), 171 parallels rows, print stubs. Report: `../reports/round-11/run-4.md`.
+
+The corpus tool is `../tools/hittite_tools.py` (keys AS, UH, PU, AM, AM2; RC, PB; D1, D8, D10, D12, BT, JS; DG, NG; OA, QV); the parallels index is built by
 `build_parallels_index.py` here (it also writes each text's "Part <KEY>: parallels index" into the project's `project.md`).

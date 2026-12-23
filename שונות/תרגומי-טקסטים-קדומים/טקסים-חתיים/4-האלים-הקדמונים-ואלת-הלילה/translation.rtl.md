@@ -1,8 +1,16 @@
 <!--
 GENERATED FILE. Do not edit by hand.
-Built by tools/hittite_tools.py build from translation-<KEY>.rtl.md of DG, NG.
+Built by tools/hittite_tools.py build from translation-<KEY>.rtl.md of DG, NG and translation--intro.rtl.md.
 To change the text, edit those files and run: python3 -I -B tools/hittite_tools.py build
 -->
+
+# האלים הקדמונים ואלת הלילה
+
+לפניכם שני טקסים ארוכים שבהם מומחה חתי פונה אל אלים מן האדמה ומן הלילה. בראשון (CTH 446) בית שנשפך בו דם מטוהר בעזרת "האֵלים הקדמונים", הדור שהורד אל מתחת לאדמה: מעלים אותם דרך שוחה, עושים אותם מטיט הנהר, מושיבים אותם לדין, ושולחים אותם בחזרה עם הרעה. בשני (CTH 481) בונים לאֵלַת הלילה בית שני, ומבקשים ממנה לחלק את אֵלוּתה בלי לעזוב את ביתה הראשון.
+
+לשני הטקסטים אין מהדורה מודרנית פתוחה, ולא היה לנו תרגום מודרני לבדוק מולו. הבסיס הוא TLHdig 0.3 (Thesaurus Linguarum Hethaeorum digitalis, CC BY 4.0), והקריאה במקומות הקשים היא שלנו. כל שורה עברית כאן היא שורה של הלוח, לא משפט.
+
+לכל טקסט הקדמה משלו, ובה הלוחות, מה חסר, ואיך לקרוא את הסימנים.
 
 ## הטקס לאֵלים הקדמונים: טיהור בית הדם (CTH 446)
 
