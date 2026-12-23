@@ -1,6 +1,6 @@
 # Round 11 – the lead's finalization: plan (2026-12-23)
 
-Runs 1, 2, 3, 4 and 6 are merged; run 4 at (09:07 UTC); run 5 (the Chāndogya, `הוודה-והאווסטה/`) is drafting. Each batch owns its
+Runs 1, 2, 3, 4 and 6 are merged; run 4 last (09:07 UTC); run 5 (the Chāndogya, `הוודה-והאווסטה/`) is drafting. Each batch owns its
 corpora; the agents never run git; the lead commits each batch by path. Brief: `reports/round-9/harmonization-brief.md`, with §2 below.
 
 ## 1. The items (the runs' "Cross-corpus splits left for the lead" – read the full text in each report)
