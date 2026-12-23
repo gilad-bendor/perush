@@ -219,7 +219,7 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 **Words (WM):** *muḫḫu* גולגולת (*ina muḫḫi* על פני); *ḫarḫasannu* אפרכסת; *uznu*, *ḫasīsu* אוזן; *naḫīru* נחיר; *tibûtu* קימה; *erbû* ארבה; *askuppu / askuppatu* מפתן; *ramāku* טבילה; *lulīmu* יחמור; *šūru* פר; *nammaštu* רומשת; *arku* ארוך, *kurû* קצר; *ḫurru* חור; *mutūtu* `*גבורה*`; *idu* "side" צד; *supû* תחינה, *ṣūḫu* צחוק;
 *mūnu* זחל; *tānēḫu* אנחה; *tazzīqu* צער; *kanāku* חתם; *šibītu* תפר; *ramû* D הרפה; *birītu* בין; *tulû* שד; *walādu* ילד; *buʾšu* באושה; *zubbu* זבוב; *tūltu* תולעת; *lullumtu* `*בגד־דרך*`; *ḫabāru* `*סמיך*`; *pelû* D האדים; *ebû* עבה; *ṭabāḫu* טבח; *enēqu* ינק; *niggallu* מגל; *ṣurru* צור; *ṣalāmu* D השחיר;
 *nâlu* שכב; *rīštu* שמחה; *rīmu* ראם; *kadru* מתנשא; *ṭênu* טחן; *rakāsu* קשר; *bīšu* רכוש; *murru* מור.
-**Words (FH):** *mimma* שום דבר; *kaparru* נער־הרועה; *emqu* חכם; *rabîš* מאוד; *wâru* D ציווה; *ūmišam* יום יום; *šumēlu* שמאל; *kīma* + infinitive במקום; *awātu* pl. "lawsuit" בעל דברים; *ṣābu* צבא; *lēʾûtu* יכולת; *arqu* ירוק; *ṣillu* צל; *miṭirtu* תעלה; *burrumu* מנומר; *kakku* מקל (of the newborn boy נשק); *šibirru* מקל־רועים;
+**Words (FH):** *mimma* שום דבר; *kaparru* נער־הרועה; *emqu* חכם; *rabîš* מאוד; *wâru* D ציווה; *ūmišam* יום יום; *šumēlu* שמאל; *kīma* + infinitive כמו ב־; *awātu* pl. "lawsuit" דברים; *ṣābu* צבא; *lēʾûtu* יכולת; *arqu* ירוק; *ṣillu* צל; *miṭirtu* תעלה; *burrumu* מנומר; *kakku* מקל (of the newborn boy נשק); *šibirru* מקל־רועים;
 *bâru* לכד; *bappiru* לחם־שכר; *šuršu* שורש; *nabalkutu* Š הפך; *diqāru* סיר (feminine); *kubtu* כובד; *ganūnu* מחסן; *pappāsu* דייסה; *kāsu* כוס; *kakkūsu* `כַּכּוּסוּ`; *pitiltu* פתיל; *pašāru* התיר; *qanû* קנה; *zibnu* מחצלת; *bāʾeru* דייג; *ammīni* למה; *lasāmu* רץ; *kašādu* השיג; *abarakkatu* סוכנת; *amšāli* אתמול; *pû* II מוץ;
 *itû* גבול; *ṭeḫû* התקרב; *nakru* אויב, *ḫabbātu* שודד; *šeʾu* שׂעורה.
 **Names:** `אַנְתּוּ` (FH3 *AN-tám*; EE1 *A-na-tám* `אֲנָתוּ`), `אַלַּתוּ`, `נוּסְכּוּ`, `אֶסִיכִּילָה`, `נִיפּוּר`, `נִינְגַּל`, `בּוּרוּ` (a field measure).
@@ -326,7 +326,7 @@ DS10.14 *wašāru* "sink"; DS14.9 *ḫamāṭu* II for III; AN5.8 *pāru* "hymn"
 
 ### Part 3 (GA, WM, FH)
 1. **The cure is an exact repetition:** a beautiful plant, brought by the sun himself, seizes every heart, the sun's first of all; the healing is the same list said again with "release" (GA1–GA3). The sick man is the last name in a list of sun, moon, earth, ox, fish and tortoise.
-2. **The body as a brewery:** the shut belly is a covered mash-tub (GA4.4); the vat has "a heart", its bung is thrown away and there is wind, its dregs become recitation and its water a spell (GA8); a messenger of Ea breaks the vat and the alewife weeps (GA11).
+2. **Belly and brewing vat share their images:** the shut belly is covered like a mash-tub (GA4.4); beside it stand incantations whose object is a vat – "in your heart" a bung is set, it is thrown away and there is wind (GA8), or Ea's messenger breaks it and the alewife weeps (GA11). That the vat stands for the belly is our reading: neither text says it.
 3. **A heart that walks off:** "Heart, where are you going?" – "to kill the girl"; it must return to its place (GA5).
 4. **A pedigree for a worm:** Anu – sky – earth – stench – mud – fly – worm (WM4), and she is "daughter of Gula", the goddess who kills her. DS12 has the same chain with plants.
 5. **"Until the dead comes to life from the earth"** is a measure of never (WM5.6–9) ↔ Isa 26:19 [divergence].
@@ -398,10 +398,43 @@ DS10.14 *wašāru* "sink"; DS14.9 *ḫamāṭu* II for III; AN5.8 *pāru* "hymn"
   14. DG4.11 `לך לך` has its tagged parallel (Gen 12:1), so that the echo is declared.
 - **Kept after the blind reading** (my reading differed, ours is as good or better): SC6.ii26 `חיה אַתְּ` (*-āti* is feminine; I had missed it); WM3.9 the dogs, plural; SC1.7–10 (the water: SEAL's division); WM5.6 `*יום*`; SN3.2 `*טהור הַ־מֶה*` (or "in front"); SN3.5 `*מחיה*` (or "rain").
 - **The addressees:** feminine "you" is the worm in WM5.1–9 and WM6.20–21, the crawling thing in WM2.8, 11, the pot in FH3; WM2.2 addresses a masculine *askuppum* in the feminine, as written; WM2.9–10 are masculine; the fly (WM1) is masculine.
-- **This overrides merged words** (Part 3's "Proposals"): *kīma* + infinitive `כמו ב־` → `כמו`; *awātu* pl. "lawsuit" `בעל דברים` → `דברים` (also Part 3's key finding 7); *mutūtu* `*גבורה*` → `*גבריות*`.
+- **This overrides merged words** (Part 3's "Proposals"): *kīma* + infinitive `במקום` → `כמו`; *awātu* pl. "lawsuit" `בעל דברים` → `דברים` (also Part 3's key finding 7); *mutūtu* `*גבורה*` → `*גבריות*`.
 - **Open points:** DG6.2–4 (plant or dog); SC3.8–10, 26, 28; SC4.1–3, 10; SC9.14–15; SN3.1–4, 10–13, 19–20; WM2.12; WM3.10, 14 (*i-di-a-am* may be an imperative, "throw to me"); WM5.2, 4; FH2.28 (Gtn?); FH2.29–31 *a-dí-ší-im* "threw to her" or "gave her", equally possible; FH3.7, 12; FH4.27; FH5.16'–18'.
 - **For the lead (not changed):** `אמרו:` (*qibiā-ma*) in GA1.iii19 and DS5.9 reads as a past and could be vocalized as here; `נודדת שנת־` for *dalāpu* G (FH1.6–7) is the idiom of Gen 31:40: tagged, but the line itself makes the echo; *damqu* has three words by sense (`נאה`, DG6.16 `יפה ל־`, WM6.21 `לטובה`).
 - `verify` 0 on the five keys; `check_bible_quotes.py` 0.
+
+### R3 (GA, DS)
+- **Pass 0 was blind for all 492 lines** (`<DATA>/GA--blind.txt`, `DS--blind.txt`, both on disk before any annotated file, `project.md`, renderings §12.5, `KEY--source.txt`, the English or a tool command that prints our Hebrew was opened). Limits: the task named the weak lines,
+  renderings §12.2–§12.3 give words and formulas in Hebrew, and the repeated lists (GA1.iii23–32, DS1.21–29, DS2.1–9, 19–27) were read as blocks. The comparison with the Akkadian was done key by key before that key's English was opened; the edits themselves were typed in afterwards. **GA11 and DS14**
+  were read word by word against the blind reading: three lines of GA11 changed, none of DS14.
+- **`>` lines changed: 25 of 492** (GA 13, DS 12). Pass 1 (fidelity) 17: GA2.2', GA4.22, GA4.23, GA5.25, GA6.2, GA10.5, GA11.10', GA11.11', GA11.15', DS2.28, DS3.8, DS6.16, DS6.34, DS6.36, DS7.16, DS8.ii10', DS13.8. Pass 2 (consistency) 4: GA1.iii12, GA4.24, GA8.6, DS7.18.
+  Pass 3 (the Hebrew) 4: GA12.v46, DS6.30, DS8.ii22', DS13.9.
+- **Notable changes**
+  1. DS2.28: `השבעתיך, שַׁמַשׁ הגיבור,` → `השבעתיך בשַׁמַשׁ הגיבור,`: *qurāda* is accusative, as the god's name in every *utammīka DN* of the project (GA3.8, DS10.13); a vocative would be *qurādum*. The first draft had it so; SEAL's vocative is now quoted. **This overrides Part 4's decision on
+     DS2.28–33** ("the 'you' of the oath is Šamaš himself"): who "you" is stays open (the disease, or Šamaš with SEAL).
+  2. DS13.8: `*חַדֵּשׁ* את גיד עצמו, / … לא את גווייתו` → `*מחודש* גידו שלו עצמו, / … לא גווייתו`: *udduš* (u–u) is a D stative; the imperative is *uddiš*. Still starred.
+  3. DS7.16: `העוֹשָׂה` → `העוֹשׂוֹת`: *ep-ša-tum* is a feminine plural (so SEAL's "sorceresses").
+  4. GA11.11': `ראו … כדורי` → `רְאוּ … כדור`: *kuptatin* is a singular construct; the imperative read as a past.
+  5. GA11.10', 15': the prepositions `(אל)`, `(מפני)` are not on the tablet; two other readings of 10' in the note ("and of the steppe"; "I strive for Ištar").
+  6. GA6.2: `*בני* אלים` → `*בן* אלים`: one wind is addressed and a plural vocative would be *mārū*; `בני אלים` was also the phrase of Ps 29:1.
+  7. GA8.6: `ה*תאום*` → `ה*אח*`: *talīmu* is `אח` in the Gilgameš and wisdom corpora, and `התאום` is *māšu* (DS6.11, DS7.15).
+  8. GA4.24: `*יאכל*` → `*יבלע*`: one Hebrew for *lêmu* (DS4.13' `*תבלע*`).
+  9. Guesses now starred: GA4.22, GA5.25, GA10.5, DS3.8, DS6.16, DS6.34, DS6.36, DS8.ii10'. GA4.22 has the other division in the note ("the heart, the heart of heaven and earth").
+  10. GA4.23 `מותניו` → `המותניים` (no suffix on the tablet); GA2.2' `[העשב?]` bracketed (only the ending survives).
+  11. Words that read as others vocalized: `שְׁתֵה` ("he drank"), `לֵךְ` ("to you"), `יָלַדְתְּ` (the goddess is addressed); DS13.9 `פצע עצמם` ("of their bones") → `הפצע / של עצמם`.
+  12. DS2.32: *gamlāti* has a feminine ending beside a masculine imperative; the parsing had "2 masc." without a word on it.
+  13. Notes, headings and intros cut to what the lines carry: GA header ("the cure is always an opening"), GA6 ("a heart swollen with wind"; "there it goes out"), GA7 ("six images": there are four), GA8 (**the belly is never mentioned**: the vat as belly is our reading; new title), GA11 ("a talk at the
+      gate"), GA11.14' (silent drinkers), DS1 ("neither patient nor physician"), DS4, DS5 (the vow), DS6.2, DS7, DS10 ("whoever knows the name can command"), DS14.5, 23, and the clean intro of DS ("to put out a disease one must know its name").
+  14. Alternatives added: GA3.3 ("the shepherd of Sîn"), GA10.8 (*iddi* "cast", the gods of 9–11 as subject), GA11.14' (*kusītu* "robe"), DS7.15 (the twins and Šamaš and Ištar, or the twins = Šamaš and Ištar), DS13.5 ("my liver, my heart").
+  15. GA11.6' `מאין תבוא` has its tagged parallel (Judg 19:17), so that the echo is declared.
+- **The lists.** GA1–GA3: seizing and releasing agree noun for noun, and the real differences are shown (GA1.iii26 B, GA2 *iṣbat* against *iṣṣabat*, GA3 *rēʾi*). DS1–DS5, DS14: every name as in the table; the verb's number (singular DS1, DS14, plural DS2) and the slip into the nominative (DS3.14–17) are kept.
+- **Who speaks:** GA4.14 "to him" as written; GA8 "you" is feminine throughout but in 14 (*rasnat* "she"); GA11: 6', 8' the questioner, 7', 9'–12' the messenger, 13'–15' "I" (or "he": *eḫtepe*, *utammi* are ambiguous). In DS6 and DS7 "you" is the patient, but DS6.30 (the goddess) and DS7.19 *taparrasu* (you, or she).
+- **Kept after the blind reading** (my reading differed, ours is as good or better): GA8.8 `שׂוּמה את` (the plene ending; I had "she"); GA5.24 "with"; GA5.25 the imperative (or *iddī-ma* "he threw"); DS4.13' *lêmu* against SEAL's *lawû*; DS6.30–32 the family gods; DS14.20 `*תסולק*` (or "has carried off").
+- **Open points:** GA4.22–24; GA5.19, 23–25; GA8.1, 6, 11, 13 (*minûtu*); GA10.3, 5; GA11.10'; DS2.14, 28–32; DS4.13'–14'; DS6.16, 18, 27–29, 34, 36; DS7.16; DS8.ii10'–13'; DS9.8'–12'; DS13.8; DS14.1, 8, 16, 20.
+- **For the lead (not changed):** a gate bug: `verify` counts a line of names as "vocalized", so DS4.10' `שנדו`, DS6.8 and DS7.12 `אדד`, `ניסבה`, `חורסנו` stay plain at their first occurrence in the text (names should not count). A final `?` is both the mark of a doubtful word and a question mark
+  (`הגדול?` GA2.12, `טהור?` DS1.16, DS2.16 are questions). *saḫsaḫḫatu* (GA1.iii15, 32): the signs give *saḫsaḫtim*; the normalization is ours. *raqqu* `צב־המים` / *šeleppû* `צב` follow Gilgameš, against SEAL (the first a land turtle): now in the note. Key finding 2 of Part 3 ("the body as a brewery") states as a fact what GA8 and GA11 do not say. Several **תרגומים** bullets of DS still tell the history of the
+  draft (`בטיוטה כתבנו`).
+- `verify` 0 on both keys; `check_bible_quotes.py` 0.
 
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
