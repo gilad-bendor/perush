@@ -1,6 +1,6 @@
 # Round 11 – the lead's finalization: plan (2026-12-23)
 
-Runs 1, 2, 3 and 6 are merged; run 4 (Hittite) is in its reviews, run 5 (the Chāndogya, `הוודה-והאווסטה/`) is drafting. Each batch owns its
+Runs 1, 2, 3, 4 and 6 are merged; run 4 at (09:07 UTC); run 5 (the Chāndogya, `הוודה-והאווסטה/`) is drafting. Each batch owns its
 corpora; the agents never run git; the lead commits each batch by path. Brief: `reports/round-9/harmonization-brief.md`, with §2 below.
 
 ## 1. The items (the runs' "Cross-corpus splits left for the lead" – read the full text in each report)
@@ -12,6 +12,11 @@ Bastet and Kemet are names: one spelling each; mḏꜣ.t and Letopolis may stay 
 - *ni₂ te-en* `הצטנן` reads "caught a cold" in modern Hebrew: a reader must not laugh. `צינן את עצמו` (or `נרגע` if free), in every text that has it.
 - *zeb* / *ze₂-ba*, *tuku* of a wife, *nesaĝ*, *maš₂-anše*, *muš₃*, *silim*, *nitalam* / *mu-ud-na*, *šen*: survey; keep a real split by sense.
 - Grain and Sheep 187 `מצאת אוּתוּ`: vocalize (`מִצֵּאת`).
+- *Run 4* (every item of its last section). First: **Ḫedammu HE 4:15 `וכחמור ישן`** reads "an old donkey"; it is `יָשֵׁן` "asleep" – in the myth corpus and
+  in the fifth-day dossier's HD, both at once (`hittite_tools.py verify HE` keeps them identical). Then {MUNUS}ENSI, TUDITTUM, *malk-* ("spin"), SG 1:169,
+  *ḫaḫḫal-*, *karap-*, *ark-*, *war-*, *šarā dā-*, *karš-*, *wellu-*, *galgalturi-*: align one lemma in one sense, keep a real split by sense.
+- The older HPM editions with a missing clause number (GEBET 378.3 [28], 374 [1]; MYTH 345.I.3.1 [150], 348.I.3 [1], 324.4 [17]): look at the edition on disk;
+  if a clause of the text was dropped by our converter, report it (the lead decides), do not translate it.
 
 **Batch C – Vedic** (`הוודה-והאווסטה/`; `run-1.md`, seven items; `run-5.md`) – only after run 5 is merged:
 - *bráhmaṇas páti* – the name in every book; √*bhuj* 2.28.9b; the sun masculine in 2.24.9d, 4.25.4b, 7.104.24d; `אַל` vocalized in the 53 lines

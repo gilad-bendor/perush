@@ -16,3 +16,5 @@ A photograph or a hieroglyphic edition of line 150 of the Victory Stela of Piye 
 `ערלים` ("uncircumcised", the usual translation). Our open base gives no hieroglyphs.
 
 ## Run 6 (the Zhouyi and the bronzes) – none
+
+## Run 4 (the Hittite rites) – none
