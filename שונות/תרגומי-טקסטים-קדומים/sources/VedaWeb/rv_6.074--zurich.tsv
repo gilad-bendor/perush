@@ -1,0 +1,19 @@
+# Rigveda 6.74 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_06.tei.
+1a	sómārudrā dhāráyethām asuryàm	`sómārudrā` – somārudra- (nominal stem; VOC.M.DU) ‖ `dhāráyethām` – √dhr̥- (root; DU.2.IMP.PRS.MED.CAUS) ‖ `asuryàm` – asuryà- (nominal stem; ACC.N.SG)
+1b	prá vām iṣṭáyó 'ram aśnuvantu	`prá` – prá (invariable; LP) ‖ `vām` – tvám (pronoun; ACC.DU) ‖ `iṣṭáyaḥ` – iṣṭí- (nominal stem; NOM.F.PL) ‖ `áram` – áram (invariable) ‖ `aśnuvantu` – √aś- (root; PL.3.IMP.PRS.ACT)
+1c	dáme-dame saptá rátnā dádhānā	`dáme-dame` – dáma- (nominal stem; LOC.M.SG) ‖ `saptá` – saptá- (nominal stem; ACC.PL) ‖ `rátnā` – rátna- (nominal stem; ACC.N.PL) ‖ `dádhānā` – √dhā- 1 (root; NOM.M.DU.PRS.MED.PTCP)
+1d	śáṃ no bhūtaṃ dvipáde śáṃ cátuṣpade	`śám` – śám (invariable) ‖ `naḥ` – ahám (pronoun; GEN.PL) ‖ `bhūtam` – √bhū- (root; DU.2.IMP.AOR.ACT) ‖ `dvipáde` – dvipád- (nominal stem; DAT.N.SG) ‖ `śám` – śám (invariable) ‖ `cátuṣpade` – cátuṣpad- (nominal stem; DAT.N.SG)
+2a	sómārudrā ví vr̥hataṃ víṣūcīm	`sómārudrā` – somārudra- (nominal stem; VOC.M.DU) ‖ `ví` – ví (invariable; LP) ‖ `vr̥hatam` – √vr̥h- (root; DU.2.IMP.PRS.ACT) ‖ `víṣūcīm` – víṣvañc- (nominal stem; ACC.F.SG)
+2b	ámīvā yā́ no gáyam āvivéśa	`ámīvā` – ámīvā- (nominal stem; NOM.F.SG) ‖ `yā́` – yá- (pronoun; NOM.F.SG) ‖ `naḥ` – ahám (pronoun; GEN.PL) ‖ `gáyam` – gáya- (nominal stem; ACC.M.SG) ‖ `āvivéśa` – √viś- (root; SG.3.IND.PRF.ACT.LP)
+2c	āré bādhethāṃ nírr̥tim parācaír	`āré` – āré (invariable) ‖ `bādhethām` – √bādhⁱ- (root; DU.2.IMP.PRS.MED) ‖ `nírr̥tim` – nírr̥ti- (nominal stem; ACC.F.SG) ‖ `parācaís` – parācaís (invariable)
+2d	asmé bhadrā́ sauśravasā́ni santu	`asmé` – ahám (pronoun; DAT.PL) ‖ `bhadrā́` – bhadrá- (nominal stem; NOM.N.PL) ‖ `sauśravasā́ni` – sauśravasá- (nominal stem; NOM.N.PL) ‖ `santu` – √as- 1 (root; PL.3.IMP.PRS.ACT)
+3a	sómārudrā yuvám etā́ny asmé	`sómārudrā` – somārudra- (nominal stem; VOC.M.DU) ‖ `yuvám` – tvám (pronoun; NOM.DU) ‖ `etā́ni` – eṣá (pronoun; ACC.N.PL) ‖ `asmé` – ahám (pronoun; LOC.PL)
+3b	víśvā tanū́ṣu bheṣajā́ni dhattam	`víśvā` – víśva- (nominal stem; ACC.N.PL) ‖ `tanū́ṣu` – tanū́- (nominal stem; LOC.F.PL) ‖ `bheṣajā́ni` – bheṣajá- (nominal stem; ACC.N.PL) ‖ `dhattam` – √dhā- 1 (root; DU.2.IMP.PRS.ACT)
+3c	áva syatam muñcátaṃ yán no ásti	`áva` – áva (invariable; LP) ‖ `syatam` – √sā- ~ si- (root; DU.2.IMP.PRS.ACT) ‖ `muñcátam` – √muc- (root; DU.2.IMP.PRS.ACT) ‖ `yát` – yá- (pronoun; NOM.N.SG) ‖ `naḥ` – ahám (pronoun; GEN.PL) ‖ `ásti` – √as- 1 (root; SG.3.IND.PRS.ACT)
+3d	tanū́ṣu baddháṃ kr̥tám éno asmát	`tanū́ṣu` – tanū́- (nominal stem; LOC.F.PL) ‖ `baddhám` – √bandh- (root; NOM.N.SG.PTCP-ta) ‖ `kr̥tám` – √kr̥- (root; ACC.N.SG.PTCP-ta) ‖ `énaḥ` – énas- (nominal stem; ACC.N.SG) ‖ `asmát` – ahám (pronoun; ABL.PL)
+4a	tigmā́yudhau tigmáhetī suśévau	`tigmā́yudhau` – tigmā́yudha- (nominal stem; NOM.M.DU) ‖ `tigmáhetī` – tigmáheti- (nominal stem; NOM.M.DU) ‖ `suśévau` – suśéva- (nominal stem; NOM.M.DU)
+4b	sómārudrāv ihá sú mr̥ḷataṃ naḥ	`sómārudrau` – somārudra- (nominal stem; VOC.M.DU) ‖ `ihá` – ihá (invariable) ‖ `sú` – sú (invariable) ‖ `mr̥ḷatam` – √mr̥ḍ- (root; DU.2.IMP.PRS.ACT) ‖ `naḥ` – ahám (pronoun; DAT.PL)
+4c	prá no muñcataṃ váruṇasya pā́śād	`prá` – prá (invariable; LP) ‖ `naḥ` – ahám (pronoun; ACC.PL) ‖ `muñcatam` – √muc- (root; DU.2.IMP.PRS.ACT) ‖ `váruṇasya` – váruṇa- (nominal stem; GEN.M.SG) ‖ `pā́śāt` – pā́śa- (nominal stem; ABL.M.SG)
+4d	gopāyátaṃ naḥ sumanasyámānā	`gopāyátam` – √gopāy- (root; DU.2.IMP.PRS.ACT.DEN) ‖ `naḥ` – ahám (pronoun; ACC.PL) ‖ `sumanasyámānā` – √sumanasy- (root; NOM.M.DU.PRS.MED.PTCP.DEN)

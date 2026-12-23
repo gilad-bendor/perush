@@ -20632,6 +20632,19 @@
    }
   },
   {
+   "id": "VedaWeb/rv_book_06.tei",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://raw.githubusercontent.com/VedaWebProject/vedaweb-data/main/rigveda/TEI/rv_book_06.tei",
+   "note": "VedaWeb TEI (Round 12 run 1); the TSVs are made by הוודה-והאווסטה/vedic_tools.py convert RV6",
+   "files": {
+    "VedaWeb/rv_book_06.tei": [
+     16764669,
+     "03e16cb1b8f7e06fac982b7902a860590620fb275bc71b05278d89220aaf91d9"
+    ]
+   }
+  },
+  {
    "id": "DEAPS/raw/12283.html",
    "kind": "url",
    "tier": "work",
@@ -21308,6 +21321,1947 @@
     "SEAL/YOS-11-23--node-26977/base.tsv": [
      87040,
      "f3acb25790c496eaf81b45d50988e57a3c54e2d1c894ad6acbcfb745ce48a49b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-13429.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "13429",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-13429.html": [
+     157027,
+     "2148ae7554a44c778d99265778a4bcd686b02ce9021a4eb0a8adac60c07f2688"
+    ],
+    "SEAL/Incantations--pre-canonical/node-13429.md": [
+     7027,
+     "164a036e49bd6d0e2b238ad507677bc65e96e72705d54a5a3d29549b57d8e914"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-13484.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "13484",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-13484.html": [
+     123283,
+     "35d4ca75cb008b914ccbe78965787a66cf3ab82e0d39e125cf8b9ea900d8d0a4"
+    ],
+    "SEAL/Incantations--pre-canonical/node-13484.md": [
+     3268,
+     "d909354794ddcfdad47cb2784ea2a4590309a40d9206d83e62562c359373e561"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-26467.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "26467",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-26467.html": [
+     109899,
+     "295d7458277c2c3c4eb2bfcdd382cd16bfe341f67699f75c6b92e609a0c83a49"
+    ],
+    "SEAL/Incantations--pre-canonical/node-26467.md": [
+     3558,
+     "0ab188b2306b931e5aabf32f73e502a3e667a88c490775d63459af4fcd0e8716"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-26519.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "26519",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-26519.html": [
+     142800,
+     "f1a6ee16204408f87ca5e21471ad683cc1c99baff4746f5f1d2bc6f4153da69a"
+    ],
+    "SEAL/Incantations--pre-canonical/node-26519.md": [
+     5464,
+     "9942363fa85f82065a1776b2a2ab7580b52d601fdf7f9c5be93edfad364b1588"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-26866.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "26866",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-26866.html": [
+     156732,
+     "2b9bb6fb47b8e8b5dab3fa4ac18157fa39a82c0d0afbff5e5cc43524a9375b0a"
+    ],
+    "SEAL/Incantations--pre-canonical/node-26866.md": [
+     6266,
+     "313bd80482dc70a043018bc0d11d80336f10f3378a5f76213eb1ce101a50b9d3"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-27568.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "27568",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-27568.html": [
+     110465,
+     "b2483acd6f84a168865d6b4ee55b5c96d0c4ba7fe9c8c93863c5c7f9de15453d"
+    ],
+    "SEAL/Incantations--pre-canonical/node-27568.md": [
+     4837,
+     "6ed2dcb7c449610b861ea53cbb0d6aa722e896067321382d40604a76d620cb20"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-27569.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "27569",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-27569.html": [
+     105858,
+     "d6c6af204bf33069437b6802cac5e95611a7797059968e7f5e28a17cec56db26"
+    ],
+    "SEAL/Incantations--pre-canonical/node-27569.md": [
+     2332,
+     "6d0153fc003ef0f74af0e49ee802c7c7c949d39cd26cc96b157d0c116871269b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7038.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7038",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7038.html": [
+     131974,
+     "a42c1ac8dc7a02e552baf262f130ebd08c01d07ef6f088d752bd0793b7a7640f"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7038.md": [
+     4384,
+     "2700f2bf36245d26ef5da26852dc7726e13322b09f83d5234c667449f2790d78"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7045.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7045",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7045.html": [
+     144136,
+     "ea0832f470348b87718247e83e5134636621ee7994d7a2839fa2a0cd34d7ff9b"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7045.md": [
+     4802,
+     "5aeb71b975c0130877b80e71f0050c9462af55db3fdddcb48f94a71512e6b159"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7046.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7046",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7046.html": [
+     147222,
+     "9e3ccd9941dec56995057fb6dcb764d841140c362a8c9efbb2922b9db5cea551"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7046.md": [
+     5541,
+     "e07cec8cfff14c484dc4df0c2d6ebf2f77ddf1ccf17cc7d81c21b5bdb9cad053"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7049.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7049",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7049.html": [
+     167609,
+     "6ad98a9695684717e64daf4e0a03200bf37f532eaf25f51ce3309dcdf0361af4"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7049.md": [
+     7878,
+     "01bfaf9156a13b52054cf522f7bc94fbfacc7bf471086c94cf3f3efc219df51a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7051.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7051",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7051.html": [
+     151174,
+     "70c74b44ec794726dfdf8016d0a0005a7218cd330e04736637180af060f2e479"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7051.md": [
+     5173,
+     "f1f7d004091688c7041d98a547eade982742181f954e37e340cc99f4ccf01057"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7052.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7052",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7052.html": [
+     128643,
+     "8fecaea204d67d2fa3b4401f36361aa4848b3e7498272213f0acd01eea2de70b"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7052.md": [
+     4213,
+     "729d7e71d8af99893ae68cafa9d0d4276a5406c727321fa0a0adf8d0667c78b3"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7053.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7053",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7053.html": [
+     139489,
+     "56fa34c9f333b9c98977107d2188f6efe850d332441f624ff2780531dd0b3cdc"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7053.md": [
+     4806,
+     "e18df9b12ec8e10f2a1e03fee35b254c562e6810f9faf093db5ca5d51a4a8c2b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7054.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7054",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7054.html": [
+     149665,
+     "5ce23ef6d258357d7396998547a2a55c71ca80228ea1e8969204398bd16fce29"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7054.md": [
+     5238,
+     "77e4771cab4429b025616fdb96c36a255c58aed638203bde1a7e8ba905cb9f53"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7056.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7056",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7056.html": [
+     162222,
+     "5bd5dc8d1eb5978355f3eddfc0abd8aed7a7b434d708ab3fc9890bebd852fceb"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7056.md": [
+     6174,
+     "f52f1519a5e2aa454def7d329775fab9de5c0a8349dec46419d1514438a60eb3"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7058.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7058",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7058.html": [
+     169993,
+     "cb68c34c703319bd9474ba1c5efe8642c3d3c48e5d5855614a84764e8e6642ac"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7058.md": [
+     11493,
+     "11092c111bb86765fc79947b28570c0354c75fddf3ee27d4bdfee4e4caf9242d"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7059.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7059",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7059.html": [
+     150443,
+     "b0ac6e34d9c014894302adb7a0590fc30ee3860b0542dfdeb012733f4fee01fb"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7059.md": [
+     6245,
+     "2aca6f5a438f86f81f7308c353607e526d9ff3203206d4c4b9d2cb255756e6d0"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7061.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7061",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7061.html": [
+     170212,
+     "7155ee57a6ce4c0e8086d469be5169801d11975aa854a7e0bee7f22050ef1129"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7061.md": [
+     7673,
+     "362f5931abc04d33bdf2499fc3f794e80549b683703e2ce6da0b0b69167cff58"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7063.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7063",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7063.html": [
+     138846,
+     "f031128045324b379b9621a145cf418eee6673f0178036986a5e0d07b4a79e35"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7063.md": [
+     5425,
+     "afed0730bb5452431210e37ec60d68347c9ec0d6e43d102dc0a46d3f57a3ea42"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7065.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7065",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7065.html": [
+     186840,
+     "6eaabcae62bad784923c5dbc806b6035e462c9543a9866b71cfda42cf53fd8e8"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7065.md": [
+     10980,
+     "9ada914741a693c4f27c0fdcde7ffe640d12d67efb8d1f144a920afcc4dc8156"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7067.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7067",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7067.html": [
+     146699,
+     "1c5269de89b60f7fca1d3575ec9997a29dc0920955122cc76e5367a3a3f92fd2"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7067.md": [
+     5549,
+     "f3019a8cb8a82a6d58fa4bc4932a2ed4aca6ee18012c046cf8d7f9665f9c79ca"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7068.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7068",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7068.html": [
+     183360,
+     "0c74aeb819df65c08cdcfb6f97534b048d0646df1a7f91694da552dd0e96d90b"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7068.md": [
+     7821,
+     "d9cd9ce433f542eeb644d6902c14fa5cce2c2ae37ee0c1d595d01059da6135da"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7069.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7069",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7069.html": [
+     127989,
+     "cb1c62e1647e6a493e583237f53eecdd6c143aae5d7b5985a1fabd40a12c4bbd"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7069.md": [
+     3684,
+     "df8518290f8bfd2412252437ee3b70281a77711b97ef6c4ab35cc51fb363b01c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7070.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7070",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7070.html": [
+     137217,
+     "6a29483ce0ca961f8c92eeffad3b1f2c353498c2323716938a97469e0ab6ae1a"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7070.md": [
+     4736,
+     "c22945688ef7f17ea4a2e32be172e04ce1e74836d9601a3879666277bf511222"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7071.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7071",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7071.html": [
+     210071,
+     "11b3aaa9d56c37c159a5713521fd4a5aac5a1f0830ad03ab18999728aaf1ce70"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7071.md": [
+     10247,
+     "10921663ab9b59c0869f3857171442048cf052b5c5016e51d73e9d99be4caeca"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7072.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7072",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7072.html": [
+     138582,
+     "08c0f53115209f344c566b7c8e1c5588a6c01da7a7edb3d8a8098be17733e0b7"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7072.md": [
+     5309,
+     "6bad4529d2ad4f38ee617da2b31a078172689e0cf7f650a763b84632adc0fe90"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7074.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7074",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7074.html": [
+     219504,
+     "4caf9b6c1a358fd37b8ccb40b92fdf484598f84fa8028855550de2fac787e0c7"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7074.md": [
+     11711,
+     "b1561659e4546bd0ecdf33c77153dc8d5668dc239560df4c93f6cae784e391f3"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7075.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7075",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7075.html": [
+     190468,
+     "54e6a67867e62afaf3187befa7e07ae045cde7ac91f4851be479a34128f6e311"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7075.md": [
+     9630,
+     "4ad238c04ed47d846e3eb6314da5505f19d4dfe49e6b710ff4ba0041aa0893e3"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7076.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7076",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7076.html": [
+     193135,
+     "dafac5c34def325dd0c1d2b322c01bb7226a88de8d4747a4bcd1082ea55f8796"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7076.md": [
+     9253,
+     "ced9b501b07b54a7e738d5bcf6a385e69ac8575f5c6390761e3e92e292e656be"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7077.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7077",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7077.html": [
+     141315,
+     "a08b675a762b53a0654b5491c3dc44cc15366a468113937006ced06174b1dd5a"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7077.md": [
+     4534,
+     "ce1772f8f07f1dba4c1de15e4f59ae033ae34a9e586e77e93a9db465f4bf269e"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7078.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7078",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7078.html": [
+     151862,
+     "dafa64fc4a1d18c71f12deecadb50b1e81530e88329fc2479baaaf960f16096a"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7078.md": [
+     6430,
+     "105e89f7cfa8b5513ebd911c8f5f2f72c9858741fca9ba347baec8d82c3d2259"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7080.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7080",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7080.html": [
+     140669,
+     "2834a46e098b6980d7a8ce20b879c11753495ff5a1fbf11b010eb6bae14af922"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7080.md": [
+     4665,
+     "efca46dc1325ce7f805a7ba92d1e743224b14d572168051c8c298a7bf24f208f"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7081.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7081",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7081.html": [
+     140608,
+     "68300f6617f4eba53fc9550597a6d98503d27f8f531e260c2540a68ec9e196ed"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7081.md": [
+     3989,
+     "b2319874fe8a7d9adfb3ff93ec8e106305360e70be71a14c3691b87294ff0c53"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7082.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7082",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7082.html": [
+     154253,
+     "b2e2dc76dd00c6ad01ba4c12e0ede7cad81e08491b95c798e7fe19984e718f7d"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7082.md": [
+     5472,
+     "8ed0b737a2158a6bc2a1f3a7599378b605f336e6febb3b228da3cfae2cbeae38"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7083.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7083",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7083.html": [
+     152632,
+     "63380b0a96417c97fa5e657f52f467c7fb1e7ff819cace4b2740594a862db8d7"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7083.md": [
+     4616,
+     "abb028f7365b687fbea757ead7e39f694499227ac4308a22e113e8f26389df04"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7084.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7084",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7084.html": [
+     132059,
+     "531e3da7bf5ce69ab8c6bda7936989f964b96bd509c263d0ed62329cf2dc1019"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7084.md": [
+     3830,
+     "2dab54033bdc153a56f24f00650b8f006d6dbecc6520beaa8d42b20dd66f2a98"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7087.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7087",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7087.html": [
+     156985,
+     "936ab4959cc4eb56b150f412d55bc3cccd8b007caf2bb6f145d489edee93c11b"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7087.md": [
+     6225,
+     "70758df15c4091fa961988f752cf4d108991ff3e62dc2097e3008167e51373ec"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7094.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7094",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7094.html": [
+     133405,
+     "de5a858899b10e08df8110b4714d06f08f48d68b41be380cf5b4f7f34a04f8c5"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7094.md": [
+     3898,
+     "a297c691e938a968f22785ad186ab665630bf1682a80a5b9077c307718e9638b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7098.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7098",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7098.html": [
+     138314,
+     "ec18129305153f5287b7ed4ec3d2801189bc5bca58349a865118bc381e424dd5"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7098.md": [
+     4102,
+     "2fe65c802fe4c12b98e56798f5bdbfc56592d8a8ab1689b996cff88aa5f32e13"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7102.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7102",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7102.html": [
+     163889,
+     "d1657b671ff37c56a3c76cc5057d07bf3a8fc0fb38766a488973089d78830db0"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7102.md": [
+     5963,
+     "14bbf3864d6a9a7de7d67093b76714112ffc9543f6aedf3ab61e3115b9ffe353"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7105.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7105",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7105.html": [
+     153324,
+     "328bfc4d4301ca20f620c63009d7e6bb5953ed38a6d6bd45bcd0a4f0b2325326"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7105.md": [
+     6202,
+     "781aaef4877cb7fc907a87daab0a457e48adf156c55275eb6b3ff8572e8fc1e4"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7106.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7106",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7106.html": [
+     146343,
+     "39738b7fe959f897a89178a324b91d474070b638fc0bf81a113651dc6aae574b"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7106.md": [
+     6585,
+     "085736ab81acf66f75956fade3c97886de3e1238808a9c6f9a13a786ebdd18bf"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7108.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7108",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7108.html": [
+     142678,
+     "88334c7c3fdcd7cdb6e4a1f96b60fcc7c10485bd9d7ed3f12fc0fee7fe6a91f4"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7108.md": [
+     4830,
+     "743238807388acede18d6550a6dea176ca6858fa580d78c1db6b76a35108171c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7109.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7109",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7109.html": [
+     137997,
+     "7cd5af48414ce6d6fa054f03f8fcd2068e8d9c88e35e4f6185071a6af491bea9"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7109.md": [
+     4753,
+     "478b48945a8bd283f12ee691f7abed35a27438207f033aafdb8074d00b4dc1be"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7112.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7112",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7112.html": [
+     145876,
+     "be14247ded360b8238e9b29d9efe78595814ef623b3bee6c8453f2c852e70400"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7112.md": [
+     4650,
+     "ece1d70ccb6531238471594c72b7428de9b14b27b02e5e661065a6f88579d9d0"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7114.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7114",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7114.html": [
+     140128,
+     "f47db563f0b38e08d593a79538ea5656f868a5ece1226e979f571d1806e17bf6"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7114.md": [
+     5360,
+     "16eea5b7e586e3c06f3c55f3a86b2dc1359e84d5aff7c56c5a8c5eb72a971c83"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7115.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7115",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7115.html": [
+     167820,
+     "8a31f115472aa9699e1f349ff5d86220e2d185eb61b65eac7aae1c940c89241f"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7115.md": [
+     7600,
+     "df0b0f60c7f1a2512c0208e52ec6f994bcfc227ec6faed1806e32ef5441fe94f"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7116.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7116",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7116.html": [
+     137263,
+     "50a2b6d001c96d366690a7c11bed08b7531b4b760bfec1e7b3691583aa811aaa"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7116.md": [
+     5648,
+     "7d77f8eb92c29f0791892b9ca31b0ae0f9a66c3778709cfcfdd4e82b9c995154"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7117.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7117",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7117.html": [
+     201406,
+     "15e635a41dff70fef9b75dcc5ff0515cd0637f80fcf5cf37bde0112dfecd5e61"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7117.md": [
+     20848,
+     "b0e3a56b8f4b52cb5b1d5afc5ad9cce0a8abfc3f1b7469bae44c413c9cde87f9"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7120.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7120",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7120.html": [
+     144391,
+     "683add41056128958e51f76f266c19793ece34e9cbe32f10c49d7a9b7510376f"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7120.md": [
+     4675,
+     "4b6230b8ac7a8268c024d6dd6f8c30e6032499e983b1134376d4956c08413c31"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7124.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7124",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7124.html": [
+     148276,
+     "f5692740e9796349956dcfe3cc2376d038335c857f4720aaab069a29f495c7bd"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7124.md": [
+     7173,
+     "bf276028238e42badb07c8dfd266f40638acdaf385975e8dab646d09d0339db6"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7125.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7125",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7125.html": [
+     146049,
+     "c01fba3dd4dbdfdcbd923dc88848d34399cab7b290b7113acb12f10fcbf4e6f2"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7125.md": [
+     7288,
+     "91541955c1b886a7dd3b1f1061741fbbf15e8e701e0830fe9ac6afc606d8c656"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7129.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7129",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7129.html": [
+     137224,
+     "3086fb7465e63fc17942dd4e3e574771434af60043c416516834547bded0307a"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7129.md": [
+     4299,
+     "afdacafe0288b44f788b0e3f030dff30d7475883fc30a164d031d3ee2257d0c7"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7131.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7131",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7131.html": [
+     178419,
+     "f8187685dd364d80493eed10daffcaea32d9e0c6fed11b681a8e8501004a8a32"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7131.md": [
+     6822,
+     "97149156874e0d8e1ffdabfc2e552aef3f555db57643169d16b94aef7ff0ab63"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7134.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7134",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7134.html": [
+     167291,
+     "ad557e5f6aea536e630954445382027fd50672e0a3b66d5ea9059e2ef5b6b0c0"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7134.md": [
+     6973,
+     "97be2431ccec09c41198e108d9ed1a3622120bc9df7f437afec13a13760ebdc4"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7135.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7135",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7135.html": [
+     142510,
+     "3b0d00f257a11285c645b2133557e0374ad192121410aa58f11b81964c2da81f"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7135.md": [
+     4568,
+     "da35ce3d3abdb9a2792056afd59270084dfd9c8ce5bec7d508fe900ad9b13919"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7153.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7153",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7153.html": [
+     126226,
+     "0c6544bba77fb59267577bd9a9fcf67e85b13a9ae0d48e94df72fa4446ac56c3"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7153.md": [
+     4118,
+     "09b3c6e3168eeca978f6f3b92f45912b7e65a1012ff45b29a42680882eb30827"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7154.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7154",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7154.html": [
+     137346,
+     "e523b21a0e6e322dbb586477e8b0e185eee5246a26292772b3228124affb07c8"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7154.md": [
+     4621,
+     "a0fa5d2a184ac94ea0132157560e964d64a20574ad832e7103e6c5eeb743e8f7"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7155.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7155",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7155.html": [
+     140087,
+     "7b48f5aa7c55540c11fa964ea6d99a68a78fa6022a7f4a2c83ce216334d1e91e"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7155.md": [
+     4855,
+     "d9d3690e43a2e560b34c3dfc03606c68c5b62b8562431dde2d28cc1029d52ac1"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7157.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7157",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7157.html": [
+     125137,
+     "116dffdd61a900f1bb3079690d55c6c26f1b3873e407eabf0c7a2ac2e6fab912"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7157.md": [
+     2939,
+     "830080ab0b823f344ddd33c3566344aed09c548dfbd4e5d79688f53c89d907b0"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7158.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7158",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7158.html": [
+     136747,
+     "4efd3cc662fb3e2efbdd8914787c93fc94d90f06400bc5ad832d4ae1f352a9be"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7158.md": [
+     4762,
+     "0f97f3d711340b579745af92173a33648156314fd68e94e77482371c72265722"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7160.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7160",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7160.html": [
+     150271,
+     "07dbfceca8d32c830dde161bbd4c84e67c54df2e02417e60bb5b50ce1e0f2075"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7160.md": [
+     5283,
+     "bb033237a01164a7c4341c5ddab159f5016515eb120e504c71e1d170966ae197"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7165.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7165",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7165.html": [
+     139191,
+     "3b38add76d3dce1ead77f51ccf9d706a697b7cf1a2d2bd04c57a4ba645366be8"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7165.md": [
+     3974,
+     "caf7a6b191a225dae3774f6f7769d9d3899332ca207bb0ec3812f9fda42817b3"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7167.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7167",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7167.html": [
+     133013,
+     "fdb475bc240338b4b8bca09ce7dadb8e45e535c45429deb4b8b756d58cf8323b"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7167.md": [
+     3713,
+     "51e845f642ce34c227fa529e7e397bebc8883ab92ce05cff3797067111f4e60a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7169.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7169",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7169.html": [
+     125024,
+     "a1188eaf6b3b51310c97a7d1485c2e340fd66e94bd47e4db205c764b57e881e7"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7169.md": [
+     3961,
+     "4432f37b2c5f492bd38472dc1efe4869b8187a3a23ad1fbf9c3b2570579969da"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7171.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7171",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7171.html": [
+     142468,
+     "e83b9215b90c79876817a1618798a407c53b38aba0904db1a315f2287bbcb921"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7171.md": [
+     4248,
+     "e7f5af94a700c2b71ef556e866193e2d94790b586dd3b5d7b531bf6fe0cb07b4"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7172.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7172",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7172.html": [
+     152883,
+     "de02d6edfd4b53b4dc3710b953d9cc8bdbbed16e9bb9ac90e5eeac3c02ae0744"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7172.md": [
+     5323,
+     "cdc693fc6575692be2815594567668da6f63517e2693144772a784bf5b4079d2"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7174.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7174",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7174.html": [
+     157305,
+     "33268c05b8319cf062584f35b0e5ac92a4b13d5de9ba4bc1a030cc5343f92cdc"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7174.md": [
+     6249,
+     "a02a19e0de658a94fbb0b12720386589b257a570b2f4f561518d577d4b39b5c5"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7175.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7175",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7175.html": [
+     137717,
+     "8fc2a51c504718e8b719a92dbd453fd29d0b2615e330a7a0ccb921445690ce34"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7175.md": [
+     4039,
+     "918030fa08523690aeb37b4999bc91b00292cd4f200790410b7e46d3c836cf51"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7176.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7176",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7176.html": [
+     150648,
+     "598a669ab7a65b2e3074d25b9f44087e0e478b573c7ec2a81ce06b5e26cf9b55"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7176.md": [
+     5394,
+     "3f13b892e1d4860c8d0b6de321e20528d13df520dfe4fbbd979fecd2008623d5"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7179.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7179",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7179.html": [
+     171045,
+     "28d9a7d4573d529eabb90a977cd76819f05787e88977297f187da16e72ec00cb"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7179.md": [
+     6952,
+     "463a41db26d1fc0349f50f8e77f4af020025c84a0db89191c208c2996e0d512c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7180.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7180",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7180.html": [
+     139218,
+     "427964cde2118fd1037da1f462fed4fb21ad9e52633e91a689e41a936ef477f0"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7180.md": [
+     4558,
+     "9914a81fd40c104334dbf4ee6ea9f279fbfd2d8e1d3cb27dce263d19f33dbdf2"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7184.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7184",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7184.html": [
+     160341,
+     "15cdb7a0c3f73891bde5ab46f2e3c2a1f8fe9146bbcb12105509256d38196e16"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7184.md": [
+     6176,
+     "66d3f1046c7797fce39a06996ace97d61ea1863f0cf0f8d6f3567a9ff17dfd76"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7186.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7186",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7186.html": [
+     156144,
+     "cc555f3dc2aca9e0102d52e2d314f1fed18e0fdbd46641b6f8e463b4a64f604f"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7186.md": [
+     6292,
+     "d69645bb84be021844493a658915ff3255458438526fe8ba3a45fdf33840d306"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7187.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7187",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7187.html": [
+     151381,
+     "dd544eb9d4931b1060450136206b9484db92be74b079724d188cce94d0a7e9b9"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7187.md": [
+     5742,
+     "2107fbb3ab0772b72f6c8262cd86946adfb1b6116223ed818bce8cea83505846"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7188.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7188",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7188.html": [
+     150777,
+     "f7151dfeff871ab71022d835a4a40fcf40d03fdcec56cbaea25a22c5a7dd37d6"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7188.md": [
+     7144,
+     "819bd0209c8222d9e72791a27c152301e7edee98bae25b00908440d43549377e"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7190.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7190",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7190.html": [
+     211709,
+     "cbcf91382197346ed45d51f43b8a0f70a6973463c0c10443b81e0998d6d9fe94"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7190.md": [
+     15645,
+     "5497eddc79778e54af00e8faf2b1384030c438ef30abb93ba931fd4617f89e00"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7191.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7191",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7191.html": [
+     178993,
+     "731ecdf152d5a529f294ba56235fd0c7cff230c6e767f60651dba098fe1b1872"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7191.md": [
+     9495,
+     "4552e15aacc069715a64dbff6318fa6d6afc596ecee9e7103b9fbe9a241306f2"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7192.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7192",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7192.html": [
+     143808,
+     "9cfb81f1e7e392a8857a60c7760cb45eb385d3facdf21eb86d394b51abd68780"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7192.md": [
+     5857,
+     "5ae448e4de233c720d1e9df597e84711a87fc043d51c378c74d89bdb1c70db6a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7193.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7193",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7193.html": [
+     155509,
+     "87bbcb5b510370242d9571f3ea8766ba412a36b8c1fed5301fcaa44c0b911883"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7193.md": [
+     6267,
+     "634028eb3aa8d89bbaa05519a5ac38c1c970206c6b9f84ed5f91ba92552cc99c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7209.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7209",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7209.html": [
+     133232,
+     "2578ace0fc2b8155dc9d03cb42a5c00b09d1220cd921fe7ed9240bd737a18d0b"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7209.md": [
+     4131,
+     "d7940378a3d91c3e3a030a42f717bfecd8897150b2f0135d247e28ea9d3caf42"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7210.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7210",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7210.html": [
+     131073,
+     "4889b4202c99414d4c958ff91b44b40e8a7ef27b58ee40e8afb0f72d70865a7c"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7210.md": [
+     4086,
+     "e7801ede12edb1e7ffa7058da03740b48508abe9f91b998ae45563e1a809b37c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7216.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7216",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7216.html": [
+     124397,
+     "97d828714552a8adb7bbb7c9da08ae8070fb542157f098ac21b4a3d15579af77"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7216.md": [
+     4690,
+     "10f6ea509b979a355e1760f1da67f0f43cd24a20a0e1498b13dd2bf7e0811536"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7217.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7217",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7217.html": [
+     129060,
+     "981b008ff792b7aca1c97faefebcca0174ff3c371e8a897b9b77e595d431ca52"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7217.md": [
+     4032,
+     "72081de6567246e9d5c52190da6f974f6a1e7487ccb5afb4c6766c29e6b3ba7e"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7218.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7218",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7218.html": [
+     142783,
+     "e7a93b926c58dc389926baaa8b445d86fee61318fba913531b6d42f82363eaa2"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7218.md": [
+     6967,
+     "3cd63a5932bf55bda9a9ba4e85f8b6d95dcd812f9055568147c977d90c8f453e"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7221.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7221",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7221.html": [
+     158273,
+     "ec05b6baab922d0be42c5bf2691a423f064cc96941e0b8548bc7ee08927f5203"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7221.md": [
+     6418,
+     "35564e1253b5ae277aea19d9779581280b4135b7b205580c38f4cd91e4f1c7e2"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7222.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7222",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7222.html": [
+     123718,
+     "13c1be1c9d7bbb1e4de385292968dcac83218caa5fccf67f33d11c6ad45ef300"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7222.md": [
+     4434,
+     "fdc6a93ec482d276e59fe99052e26fae889dab9c0db1b6abe1bebd67dda7ffb5"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7223.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7223",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7223.html": [
+     126509,
+     "5a07e4567c9d7a49a48983aa0da12e259261d5e66fa745bf8fe344f3e640ffab"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7223.md": [
+     4389,
+     "c7f235714fa619e89203764df6074ff7167a4463694c023724b29e898318f33c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7224.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7224",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7224.html": [
+     143258,
+     "73c41f7081d8f4b03792df9b93084ebed0a8e03b84fd2fd1429c7b7979dabf16"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7224.md": [
+     5899,
+     "d432a4e85097ce865ef0bde2cf91de450f7d80cfe577cbbcbd2012b2596f195c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7225.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7225",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7225.html": [
+     140617,
+     "88dc52a0e26221817cb18a8caaa9fd6ff756ac51f0fb91fb7722e5692ad6eaee"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7225.md": [
+     5234,
+     "ca045d63482ce941ddf2846fb09a9ee2fe61832c41944e52124affe2d721329a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/node-7604.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "7604",
+   "note": "",
+   "files": {
+    "SEAL/Incantations--pre-canonical/node-7604.html": [
+     134023,
+     "edd3d47158057b16bc5e2334d715021527e992ac87e08925ed0747f49f085c0d"
+    ],
+    "SEAL/Incantations--pre-canonical/node-7604.md": [
+     4505,
+     "be758a7a4b9b3c1f5d96551b83d8f42f5f75afd64e42ae7d68537eaf1ee9ed0f"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Incantations--pre-canonical/base/BR1/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I -B כשפים-ולחשים/incant_tools.py base (Round 12 run 6; 92 files)",
+   "files": {
+    "SEAL/Incantations--pre-canonical/base/AN1/base.tsv": [
+     1949,
+     "3ba30ab8f8de303bbb39c51d0be0e36593557c54fcee2e494e53fa7245847d88"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN10/base.tsv": [
+     1326,
+     "b99a165064917bed9f4fc9d01069bc61eb9a5a695151c4fe93d58be4337b4435"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN11/base.tsv": [
+     1532,
+     "e804a542696fb544c454c92b54c6a489c3db98a1a8c0bd3a8beb8b671f3b85d9"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN12/base.tsv": [
+     1914,
+     "86f9bb6b99fb82fdfba863b641557ecdba2f1238bebc3babf863be93c1a080ee"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN2/base.tsv": [
+     2453,
+     "1c8d8893529950fe2cc815a10185fc146294c405672e95fc6149e71dd588005c"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN3/base.tsv": [
+     3262,
+     "917d05a89dc2ced306ededad733cc7976156c4f9e98535855ff9caf07242f49f"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN4/base.tsv": [
+     2589,
+     "62ae3161a8b904d1161af6b459f553732579967571a3c0d412c763267ce2e65d"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN5/base.tsv": [
+     1588,
+     "9a1c20401463568f04ab96093d7175cd4fbb071e23f406b1e46cd1780c8213d3"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN6/base.tsv": [
+     9669,
+     "b2f7fee1bd2bac9b2134f9fbfe15c90493d32eb1f52086b4d449294e97472b86"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN7/base.tsv": [
+     5647,
+     "a930a12b5aba0e9ec654c8422169ca40733f2f0319dad4a5d19fee6d2c51b9f1"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN8/base.tsv": [
+     2076,
+     "58b9ac3c8eb70e2462dc7fa339c47a710a296d6f58fac77fe6d8861d63fd00c2"
+    ],
+    "SEAL/Incantations--pre-canonical/base/AN9/base.tsv": [
+     3101,
+     "a71fd8efd2e9a383c8a9df856bd821c68e22d1016770a537f5bd8bfe17529003"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BB1/base.tsv": [
+     4354,
+     "b25acdf28c2e91865abd041e9e75ced3289d7ae0976b562969e00c811ce4a44f"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BB2/base.tsv": [
+     2499,
+     "68447378b753ae5d3ba3edbb103342124e3184f218316b2515ea8a3741ab4a67"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BB3/base.tsv": [
+     2214,
+     "c95a54cb0275f2c37652012114fe0d6e2df2950a1ee698dd2aef62331c778e73"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BB4/base.tsv": [
+     2000,
+     "900e15f7c3b5f3e62676ce1ecbc8d0f0e9bf486577788aa4d6acc4f441b63add"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BB5/base.tsv": [
+     1490,
+     "85232efcbe16723b3edb09c332178093dd087070f26f776ad1b4c8d08026a781"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BR1/base.tsv": [
+     3978,
+     "7722dd45cae22adc1e188a97bcc5ec516158386d64281f96b02d95e3f728e907"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BR2/base.tsv": [
+     2329,
+     "3bdae106a96f8ab81a744eb16834a838a42d00202ee49e64345115a627e3a625"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BR3/base.tsv": [
+     3065,
+     "a023f5cdcb7d6b75f2f885ea2bb1072b2778387bada7ed71c9bc19d9d2c6ef38"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BR4/base.tsv": [
+     2993,
+     "1fef02f9452ef2bb0f5bad062be366ff9641a6a4ae42a552443f4cd6dae2bf06"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BR5/base.tsv": [
+     3488,
+     "5543b38fb83bc0b35256788b99f4f763dd6647a937862b49180055501a36c6fe"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BR6/base.tsv": [
+     2384,
+     "807c1dc192183c73c29c611c70681d627d06033654dc8720fa663cc6a97377a4"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BR7/base.tsv": [
+     1373,
+     "a359e07a171575cacb1db97f559e06f7eed38ebffe89ca11c7cf4ff448f22942"
+    ],
+    "SEAL/Incantations--pre-canonical/base/BR8/base.tsv": [
+     7028,
+     "23cc92f1c066277b434fc99540da83cfc688189861681fa73b0339f263f7d03c"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DG1/base.tsv": [
+     2499,
+     "7c4a26d94ebcf9f2d936661ec971127cce8804333ea85a1ace893a1eb8a45660"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DG2/base.tsv": [
+     1282,
+     "ae33f36b048bbaabbc7c575584f7749fe497de4692fb9e79b1f97ba8bbebc347"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DG3/base.tsv": [
+     1338,
+     "1f4296e2298abd3039d3eba33c7b005b8dbc7c5602007996e3beaafb9f2e544a"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DG4/base.tsv": [
+     1769,
+     "888d38930495bea1269a052ec07baf6bd58dba2c1384615b55c7119e0453fed2"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DG5/base.tsv": [
+     1208,
+     "8ebaef308ddcc9f171b9a740563d5feded36a18b4bd0acc3a187f63644b92235"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DG6/base.tsv": [
+     2963,
+     "3b8bf85b79fa94084b825188f21f62ec0a9a90afdf89ed6425992a436f84356b"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DG7/base.tsv": [
+     1145,
+     "439a4518a2f4bb550f9227047bb1f989eacb07775cc88495e7ba38a08574b09f"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS1/base.tsv": [
+     5428,
+     "e236fe52b9d9063c4b00cb530562668c61d6d13e9f2ab56fe766b06999214385"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS10/base.tsv": [
+     1851,
+     "4fe726930e109a0e6abbdd338242050afa96606194c12b893056d2b9e0811d13"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS11/base.tsv": [
+     2080,
+     "e630b689fb8cf555a55c91bf1f0a321056bac2f57828d580e7ba025f89f56635"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS12/base.tsv": [
+     2995,
+     "2038b3fc0179f0659df8101a66a458e8b46712dd55789203155198d386c38fa5"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS13/base.tsv": [
+     1451,
+     "2d00fcf9fe37dba4cf11d880e66f8f07574326b3c3679e9183c7067e61926303"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS14/base.tsv": [
+     2610,
+     "53c0930067ee66f3074283aa73baacd8cdb2a0c3947fc64d7c705630435746f2"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS2/base.tsv": [
+     5146,
+     "49dd0a17910d91fd2594e438263e37b7052cd64a1e2b3c14bacf6aff4d6c1bb8"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS3/base.tsv": [
+     3100,
+     "5e0537f95c94081c2772aac106d5dea2ec34d174a3503d0337f66e5994a82003"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS4/base.tsv": [
+     1812,
+     "2a41670d9e1dfb0ab03d18fa8af33616be8f345cbc6bb1b0e4f57d99f6c6497e"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS5/base.tsv": [
+     2203,
+     "70b831d8fe071506ba6ba26fed73d7f9399571e1236b3af6c61a7026c256e566"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS6/base.tsv": [
+     7463,
+     "0ed72fbd2337aaa90bd483c3a8c4546ed5e2f50ef284ae443959d1aef56b4a68"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS7/base.tsv": [
+     6451,
+     "59623973d19447b568c8d67de283e32f6ca92d0dddceace871580858bfbc0586"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS8/base.tsv": [
+     2362,
+     "751b6dafa583ecad6a391d52c2121ae4ca3be73dbf3f55646bfbce64a6c3d098"
+    ],
+    "SEAL/Incantations--pre-canonical/base/DS9/base.tsv": [
+     1694,
+     "b29447388a7654be041c986943c2599ac04bbce2913fad39b199ec271daa5d86"
+    ],
+    "SEAL/Incantations--pre-canonical/base/EE1/base.tsv": [
+     3147,
+     "968c98fd22fe14a775f33e8defbd2041cc9221956de5fb33d0491cd2c05d6b37"
+    ],
+    "SEAL/Incantations--pre-canonical/base/EE2/base.tsv": [
+     2758,
+     "cf6514ce3fe29f6cedd9c6f160a2d29b7b1dc9114a3701813da9249893e4031e"
+    ],
+    "SEAL/Incantations--pre-canonical/base/EE3/base.tsv": [
+     3345,
+     "31d221a864c6a4076941834cb40cf0e4a008eb1fb881e9be941ab8cc45885497"
+    ],
+    "SEAL/Incantations--pre-canonical/base/EE4/base.tsv": [
+     3060,
+     "b0d6e1517f09f36a41d9faffec5b612e2e8ae272684e21ceb67799f6aac28f2c"
+    ],
+    "SEAL/Incantations--pre-canonical/base/FH1/base.tsv": [
+     4320,
+     "5461954dd12eccb34c58620f51c30c9da18a8b78294c261df90249cc615e2536"
+    ],
+    "SEAL/Incantations--pre-canonical/base/FH2/base.tsv": [
+     1693,
+     "ff33813c0cfbefc671e90ccfd8dc4a19ce32e57d74be3189def4c806968923fb"
+    ],
+    "SEAL/Incantations--pre-canonical/base/FH3/base.tsv": [
+     1664,
+     "153b8b8c19a877fac7cd6a73a7d69c4e3916648abd524758acbc40843a5f9457"
+    ],
+    "SEAL/Incantations--pre-canonical/base/FH4/base.tsv": [
+     2412,
+     "f84240d4142bbd91a9a8e1899f57baf3c6defdf293dbfa16cf0c893454617cd3"
+    ],
+    "SEAL/Incantations--pre-canonical/base/FH5/base.tsv": [
+     838,
+     "f001fc595c11be85a2c444a6c11b423f54c2529b23fe72828e4753df09754e05"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA1/base.tsv": [
+     16097,
+     "de591bc904577b9f0023788a1bb69558e825a637919ca4541a39320a6c886517"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA10/base.tsv": [
+     1777,
+     "474f52c441c516bbf8d40cd23ee2548ec158cd08e81bb9dbeda82512848e858e"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA11/base.tsv": [
+     2344,
+     "a7cffbdfe4f1662922dfdaca2af3a54ebfdaa5a05e4e4603b7bb7290c49f0bf7"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA12/base.tsv": [
+     2750,
+     "e83e5ed4ac3952412df466d2d4ba33998f4445b2ac472f7b8419688cc425eb6b"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA2/base.tsv": [
+     3770,
+     "331987a5df0e604bab08fcbac1c8f7f62085a9872db1eb40fc21e8361aef2074"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA3/base.tsv": [
+     3949,
+     "a14cd0c913b6182fdc9427ad5e47c0884a02e079c3cb104ec6a57a95f070a47b"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA4/base.tsv": [
+     6715,
+     "a6541662c76fe2137c161d49df95416f2a5071338642c78faf10e20466ae6cca"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA5/base.tsv": [
+     1925,
+     "36403092703b324c15779dfafb4c84a38ac0858f00c7714cbb15ab7592ea846b"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA6/base.tsv": [
+     2024,
+     "4b0263dacb19154fef46562564d529d095884023394b074947c43e8c069d96dd"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA7/base.tsv": [
+     1100,
+     "8784884288134b06f4163aadb467b0ea0dfd7a86f43eeded6db5185b18159f74"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA8/base.tsv": [
+     4501,
+     "7ed4e651f850ce896e475140500786b8fed992976f39924b1d6f165e2f9e9cdb"
+    ],
+    "SEAL/Incantations--pre-canonical/base/GA9/base.tsv": [
+     2572,
+     "608400f65379bffff5a8982c05226148e80342304ef514d9f9feaa413d74d382"
+    ],
+    "SEAL/Incantations--pre-canonical/base/LM1/base.tsv": [
+     3351,
+     "501b97fe33605396f84b34e936968f09993d6203cbb4d1e8178b71f779ab85f8"
+    ],
+    "SEAL/Incantations--pre-canonical/base/LM2/base.tsv": [
+     3397,
+     "df346e002919845daa7a5d5cd7c194e54f912fb71f3ef9b3d2718e750f4d1d9d"
+    ],
+    "SEAL/Incantations--pre-canonical/base/LM3/base.tsv": [
+     2714,
+     "52edf039cbe8ea2e82203a635bbf5e384be91e3e7f8fe8799891378cc34aafae"
+    ],
+    "SEAL/Incantations--pre-canonical/base/LM4/base.tsv": [
+     2236,
+     "8693630fabacf440a98e6b3254d0c2869e07b170899acdf97f04acdf4d8fb6ad"
+    ],
+    "SEAL/Incantations--pre-canonical/base/LM5/base.tsv": [
+     1591,
+     "94cfa49d8138808ceac6b2cb28eab9daaf216b2e918959512bd6e241964579e1"
+    ],
+    "SEAL/Incantations--pre-canonical/base/LM6/base.tsv": [
+     3635,
+     "1fc4b48fa5b17a19e374f2619f220f9825084506e9d6437c85b9ae11b7260162"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SC1/base.tsv": [
+     1365,
+     "a19989d49bd9a83959c752bceaaefba43dcd7b15ae33d87287b173bd23b63866"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SC10/base.tsv": [
+     1161,
+     "942e91e177fd7f179b520360a27b21cdd2cdf5615de29893058662516f12b9c9"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SC2/base.tsv": [
+     1336,
+     "d49e4c74adba0e30d1a47bd7291c8141ba575acbb0657d170941e2858f40a1b4"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SC3/base.tsv": [
+     3757,
+     "5666b1a76d04b22e3eea2ebc6fdb3bf626359c5d612b036a6c493354a6710d18"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SC4/base.tsv": [
+     1554,
+     "5bfd5799bcd6af1e39c672fd109ff9c5554f2d2fdfeabeff9f7d8de20d5c328e"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SC5/base.tsv": [
+     1347,
+     "54edb6c7373fe15324cc5a2a9990d373cdd75f41437bb004c8c984e5a81a7f2c"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SC6/base.tsv": [
+     3765,
+     "ca8688935c84eb73c9ae4b35ba5b2ad791c087683313a78946dbe120414a6eb9"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SC7/base.tsv": [
+     729,
+     "e3be42d9a055ba4c4d11c5d5112299ac9a407e0ccc55a7cb02752927f2391d6c"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SC8/base.tsv": [
+     2251,
+     "0c8847f1f716bbd1855ca34464646d4bc0c3710409f730a3864fc15316efb03b"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SC9/base.tsv": [
+     1810,
+     "9bb3720db218990e232007b294f82b91cb30c1fc94865f1790d0c7dfc70099b1"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SN1/base.tsv": [
+     2386,
+     "7aae0c68a0bc47d95eb8a3e5fc754ec17ff1ed94d683a53e5f78659bef8c2a45"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SN2/base.tsv": [
+     1864,
+     "49c7a303941b8eb3df1c5f9456aa5d1f9b8ea8a43fb8cc6dd0dd5ee2c0fc9b68"
+    ],
+    "SEAL/Incantations--pre-canonical/base/SN3/base.tsv": [
+     4483,
+     "4924dc93938608877cad3d57a224afead264fce01c8fdf7671f6d0c5417e6988"
+    ],
+    "SEAL/Incantations--pre-canonical/base/WM1/base.tsv": [
+     1759,
+     "a0a3760a6322832dadc49d513ff12c4d0e34c4eb82e48b5850d88af97d8d810e"
+    ],
+    "SEAL/Incantations--pre-canonical/base/WM2/base.tsv": [
+     1973,
+     "15cd1e09a074547ff657af5ab2a20883ef0539a64b9936cf1a4a722c243615d9"
+    ],
+    "SEAL/Incantations--pre-canonical/base/WM3/base.tsv": [
+     3136,
+     "af08f3616af6e9be0d779996e0d1a2780d110685384dac4c517b82d89118f331"
+    ],
+    "SEAL/Incantations--pre-canonical/base/WM4/base.tsv": [
+     3182,
+     "960e66ea40e885d5d62e6c09f91b6853f84932465fb83f9d56b54bc0ac80f3c0"
+    ],
+    "SEAL/Incantations--pre-canonical/base/WM5/base.tsv": [
+     2676,
+     "eaeb1fa1d5f6cf2c88e93ebb51729c5bf41ad7760bb90674da4072089da94c65"
+    ],
+    "SEAL/Incantations--pre-canonical/base/WM6/base.tsv": [
+     1476,
+     "0112e54d75ab0d133d854d3a19e3263ca3845c2755270dd51d02a3c906868e7e"
     ]
    }
   },

@@ -1,0 +1,159 @@
+# The Annals of Ḫattušili I (CTH 4), the Hittite version: our composite from TLHdig 0.3 (Round 12 run 3, 2026-12-23).
+# Lead: KBo 10.2 throughout (the most preserved signs in every § but §11, where KUB 57.48+ has 54 against 50 and starts in the middle; the other copies are fragments); a word that a duplicate preserves stands without brackets, and the note names the copy. [ ] = lost in every copy; what stands inside it is TLHdig's restoration.
+# The Akkadian version, KBo 10.1 (one tablet, nearly whole), is a second version, not a duplicate: the column `akk` names its line(s) beside each Hittite line, set by hand by content.
+# KBo 50.198, filed under CTH 4, tells of a later king (Aleppo and Babylon destroyed) and is not used.
+# §§: the rulings of KBo 10.2 (§14 runs from its column II into column III); the last § is the colophon.
+label	sec	ms	ms_lines	text	witnesses	note	akk
+1.1	1	KBo 10.2	obv. I 1	[LUGAL GAL ta-ba-ar]-⸢na⸣ {M}ḫa-at-tu-ši-⸢li⸣ ⸢LUGAL⸣ GAL			KBo 10.1:obv. 1
+1.2	1	KBo 10.2	obv. I 2	[LUGAL KUR {URU}ḪA-AT]-TI LÚ {URU}ku-uš-šar KUR {URU}ḪA-AT-⸢TI⸣			KBo 10.1:obv. 1
+1.3	1	KBo 10.2	obv. I 3	[LUGAL-ez-zi-a]t ŠA {F}ta-wa-an-na-an-na DUMU.ŠEŠ-ŠU	KBo 10.3:obv. I 1′; KBo 10.3:obv. I 2′		KBo 10.1:obv. 1
+1.4	1	KBo 10.2	obv. I 4	[I-NA {URU}š]a-na-u-i-it-ta pa-it ša-an na-at-ta	KBo 10.3:obv. I 2′; KBo 10.3:obv. I 3′		KBo 10.1:obv. 2
+1.5	1	KBo 10.2	obv. I 5	[ḫar-ni-ik-t]a nu ud-né-e-eš-še-et ḫar-ni-ik-ta	KBo 10.3:obv. I 3′		KBo 10.1:obv. 2
+1.6	1	KBo 10.2	obv. I 6	[nu-kán(?) ÉRIN{M]EŠ} 2 AŠ-RA a-ša-an-du-la-an-ni da-〈la〉-⸢aḫ-ḫu⸣-un	KBo 10.3:obv. I 4′; KBo 10.3:obv. I 5′		KBo 10.1:obv. 3
+1.7	1	KBo 10.2	obv. I 7	[nu ku-e k]u-e a-ša-u-wa-ar e-eš-[t]a			KBo 10.1:obv. 3
+1.8	1	KBo 10.2	obv. I 8	[na-at] ⸢A-NA⸣ ÉRIN{MEŠ} a-ša-an-du-li pé-eḫ-ḫu-⸢un⸣	KBo 10.3:obv. I 6′		KBo 10.1:obv. 3
+2.1	2	KBo 10.2	obv. I 9	[EGIR-an-d]a-ma I-NA {URU}za-al-pa pa-a-u[n]	KBo 10.3:obv. I 7′		KBo 10.1:obv. 4
+2.2	2	KBo 10.2	obv. I 10	[na-a]n ⸢ḫar⸣-ni-in-ku-⸢un⸣ nu-uš-ši DINGIR{MEŠ}-ŠU ša-ra-a da-aḫ-ḫu-un	KBo 10.3:obv. I 8′		KBo 10.1:obv. 4
+2.3	2	KBo 10.2	obv. I 11	Ù 3 {GIŠ}GIGIR{MEŠ} MA-AD-NA-NU A-NA {D}UTU {URU}PÚ-na pé-eḫ-ḫu-un			KBo 10.1:obv. 4; KBo 10.1:obv. 5
+3.1	3	KBo 10.2	obv. I 12	1 GU₄ KÙ.BABBAR 1 GÉŠPU KÙ.BABBAR I-NA É {D}IŠKUR pé-eḫ-ḫu-un			KBo 10.1:obv. 5
+3.2	3	KBo 10.2	obv. I 13	a-aš-še-er-ma-kán ku-i-e-eš na-aš I-NA É {D}me-ez-zu-ul-la	KUB 23.41+:{1} 1′		KBo 10.1:obv. 5; KBo 10.1:obv. 6
+3.3	3	KBo 10.2	obv. I 14	pé-eḫ-ḫu-un			KBo 10.1:obv. 6
+4.1	4	KBo 10.2	obv. I 15	MU.IM.MA-an-ni-ma I-NA {URU}a-l[a]-al-ḫa pa-a-⸢un⸣			KBo 10.1:obv. 6
+4.2	4	KBo 10.2	obv. I 16	na-an ḫar-ni-in-ku-un EGIR-an-da-[m]a ⸢I-NA {URU}⸣wa-ar-šu-wa			KBo 10.1:obv. 7
+4.3	4	KBo 10.2	obv. I 17	pa-a-un {URU}wa-ar-šu-wa-az-ma ⸢I-NA⸣ {⸢URU}i⸣-ka-ka-li			KBo 10.1:obv. 7; KBo 10.1:obv. 8
+4.4	4	KBo 10.2	obv. I 18	pa-a-un {URU}i-ka-ka-la-az-ma I-NA {URU}ta-aš-ḫi-ni-⸢ia⸣			KBo 10.1:obv. 8; KBo 10.1:obv. 9
+4.5	4	KBo 10.2	obv. I 19	pa-a-un nu ke-e KUR.KUR{MEŠ} ḫar-ni-in-ku-un a-aš-šu-ma-aš-ši			KBo 10.1:obv. 9
+4.6	4	KBo 10.2	obv. I 20	ša-ra-a da-aḫ-ḫu-un nu É-er-mi-it a-aš-ša-u-i-it			KBo 10.1:obv. 10
+4.7	4	KBo 10.2	obv. I 21	ša-ra-a šu-un-na-aḫ-ḫu-un			KBo 10.1:obv. 10
+5.1	5	KBo 10.2	obv. I 22	MU.IM.MA-an-ni-ma ⸢I⸣-NA {URU}ar-za-u-wa pa-a-un			KBo 10.1:obv. 10
+5.2	5	KBo 10.2	obv. I 23	nu-uš-ma-aš-kán GU₄{MEŠ}-un UDU{ḪI.A}-un ar-ḫa da-aḫ-ḫu-un	KUB 23.31:obv. 1′		KBo 10.1:obv. 11
+5.3	5	KBo 10.2	obv. I 24	EGIR-az-ia-za-ma-mu-kán {LÚ}KÚR ŠA {URU}ḫur-ri KUR-e an-da ú-et	KUB 23.31:obv. 2′		KBo 10.1:obv. 11
+5.4	5	KBo 10.2	obv. I 25	nu-mu KUR.KUR{MEŠ} ḫu-⸢u-ma⸣-an-da me-na-aḫ-ḫa-an-da ku-ru-ri-aḫ-ḫe-er	KUB 23.20+:{1} 1′; KUB 23.31:obv. 3′		KBo 10.1:obv. 12
+5.5	5	KBo 10.2	obv. I 26	na-aš-ta {URU}ḫa-⸢at-tu⸣-ša-aš-pát URU-⸢ri⸣-aš 1-aš ⸢a⸣-aš-ta	KUB 23.31:obv. 4′		KBo 10.1:obv. 12
+5.6	5	KBo 10.2	obv. I 27	LUGAL GAL ⸢ta-ba-ar-na-aš⸣ NA-⸢RA-AM⸣ {⸢D}UTU⸣ {URU}⸢a-ri⸣-in-na	KUB 23.31:obv. 5′		KBo 10.1:obv. 13
+5.7	5	KBo 10.2	obv. I 28	nu-mu-za-kán ⸢an⸣-[da ge-nu-wa-aš-š]a-[aš(?) ḫ]a-l[i]-⸢iš⸣-t[a](?)	KUB 23.31:obv. 6′		KBo 10.1:obv. 13
+5.8	5	KBo 10.2	obv. I 29	⸢nu-mu⸣ [ke-eš-šar-ta IṢ-BAT n]a-⸢aš⸣-mu MÈ-⸢ia pé⸣-ra-an	KUB 23.31:obv. 7′		KBo 10.1:obv. 14
+5.9	5	KBo 10.2	obv. I 30	ḫu-u-wa-a-iš nu I-NA {URU}né-na-aš-ša MÈ-⸢ia⸣ pa-a-un			KBo 10.1:obv. 14
+5.10	5	KBo 10.2	obv. I 31	nu-mu ma-aḫ-ḫa-an LÚ{MEŠ} {URU}né-na-aš-ša me-na-aḫ-ḫa-an-da			KBo 10.1:obv. 15
+5.11	5	KBo 10.2	obv. I 32	⸢a⸣-ú-er nu EGIR-pa ḫé-eš-šer			KBo 10.1:obv. 15
+6.1	6	KBo 10.2	obv. I 33	[EG]IR-an-da-ma I-NA KUR {URU}ul-ma za-aḫ-ḫi-ia pa-a-un			KBo 10.1:obv. 15
+6.2	6	KBo 10.2	obv. I 34	nu-mu LÚ{MEŠ} {URU}ul-ma MÈ-ia me-na-aḫ-ḫa-an-da			KBo 10.1:obv. 16
+6.3	6	KBo 10.2	obv. I 35	2-⸢ŠU⸣ 〈〈a〉〉ú-〈e〉-er na-aš 2-ŠU-pát ḫu-ul-li-ia-nu-un	KUB 23.20+:{1} 2′		KBo 10.1:obv. 16
+6.4	6	KBo 10.2	obv. I 36	⸢nu KUR {URU⸣}ul-ma-an ḫar-ni-in-ku-un nu-uš-ši-kán pé-di-iš-ši	KUB 23.41+:{1} 2′; KUB 23.41+:{1} 3′		KBo 10.1:obv. 17; KBo 10.1:obv. 18
+6.5	6	KBo 10.2	obv. I 37	[ZÀ.AḪ.L]I{SAR} šu-un-ni-ia-nu-un nu 7 DINGIR{MEŠ} I-NA É {D}UTU {URU}PÚ-na	KUB 23.20+:{1} 3′; KUB 23.41+:{1+2} 4′/1′		KBo 10.1:obv. 18
+6.6	6	KBo 10.2	obv. I 38	[pé-e]-da-⸢aḫ⸣-ḫu-un 1 GU₄ KÙ.BABBAR DINGIR-LIM MUNUS-TUM! {F}ka-ti-ti	KUB 23.20+:{1} 4′; KUB 23.41+:{1+2} 4′/1′; KUB 23.41+:{1+2} 5′/2′		KBo 10.1:obv. 18; KBo 10.1:obv. 19
+6.7	6	KBo 10.2	obv. I 39	{⸢ḪUR.SAG⸣}a-ra-an-ḫa-pí-la-an-ni a-aš-še-er-ma-kán ku-i-e-eš DINGIR{MEŠ}	KUB 23.20+:{1+2} 5′/obv. 1′; KUB 23.31:rev. 1′; KUB 23.41+:{1+2} 5′/2′; KUB 23.41+:{1+2} 7′/4′		KBo 10.1:obv. 19
+6.8	6	KBo 10.2	obv. I 40	na-aš I-NA É {D}me-ez-zu-ul-la pé-eḫ-ḫu-un	KUB 23.41+:{1+2} 8′/5′		KBo 10.1:obv. 20
+6.9	6	KBo 10.2	obv. I 41	[m]a-aḫ-ḫa-an-ma KUR {URU}ul-ma-za EGIR-pa ú-wa-nu-un	KUB 23.41+:{1+2} 9′/6′		KBo 10.1:obv. 20
+6.10	6	KBo 10.2	obv. I 42	nu I-NA KUR {URU}šal-la-aḫ-šu-wa pa-a-un nu-za KUR {URU}šal-la-aḫ-šu-⸢wa⸣-aš	KUB 23.20+:{1+2} 6′/obv. 2′; KUB 23.41+:{1+2} 10′/7′		KBo 10.1:obv. 21
+6.11	6	KBo 10.2	obv. I 43	IZI-it a-pa-ši-la kat-⸢ta⸣-an tar-na-aš a-pu-u-uš-ma-mu	KUB 23.20+:{2} obv. 3′; KUB 23.41+:{2} 8′; KUB 23.41+:{2} 9′		KBo 10.1:obv. 21; KBo 10.1:obv. 22
+6.12	6	KBo 10.2	obv. I 44	⸢ARAD⸣{MEŠ}-ni wa-aḫ-nu-er nu {URU}ḫa-at-tu-ši	KUB 23.20+:{2} obv. 3′; KUB 23.41+:{2} 10′		KBo 10.1:obv. 22
+6.13	6	KBo 10.2	obv. I 45	⸢URU⸣-ri-mi-⸢it⸣ EGIR-⸢pa⸣ ú-wa-nu-un			KBo 10.1:obv. 22
+7.1	7	KBo 10.2	obv. I 46	[ I-N]A {URU}ša-na-aḫ-⸢ḫu⸣-it-ta MÈ-ia pa-a-un	KUB 23.20+:{2+3} obv. 5′/obv. 1′		KBo 10.1:obv. 23
+7.2	7	KBo 10.2	obv. I 47	[nu {URU}ša-na-aḫ-ḫu-it]-ta-an ⸢I-NA⸣ ITU 5{KAM} za-aḫ-ḫi-eš-ke-nu-un	KUB 23.20+:{2+3} obv. 5′/obv. 1′		KBo 10.1:obv. 23
+7.3	7	KBo 10.2	obv. I 48	[ I-NA I]TU 6{KAM} ḫar-ni-in-⸢ku⸣-un nu-za LUGAL GAL	KUB 23.20+:{2+3} obv. 6′/obv. 2′	the sixth month: KUB 23.20+ {2+3} obv. 6′/obv. 2′	KBo 10.1:obv. 24
+7.4	7	KBo 10.2	obv. I 49	[ZI-an wa-ar-ši-i]a-nu-nu-un ⸢nu⸣-kán ŠÀ KUR.KUR{MEŠ}			KBo 10.1:obv. 24; KBo 10.1:obv. 25
+7.5	7	KBo 10.2	obv. I 50	[ {D}UT]U-u[š] ti-⸢ia⸣-at LÚ-na-tar-ma! ku-⸢it⸣ [ ]	KUB 23.20+:{2+3} obv. 7′/obv. 3′	kuit: KUB 23.20+ {2+3} obv. 7′/obv. 3′	KBo 10.1:obv. 25
+7.6	7	KBo 10.2	obv. I 51	[ a-pa]-⸢a⸣-[at(?)] ⸢A⸣-NA {⸢D⸣}UTU {URU}a-ri-in-na	KBo 10.3:obv. I 9′		KBo 10.1:obv. 25; KBo 10.1:obv. 26
+7.7	7	KBo 10.2	obv. I 52	[ pé]-da-*aḫ*-ḫu-un	KUB 23.20+:{3} obv. 4′	KUB 23.20+ {3} obv. 4′	KBo 10.1:obv. 26
+8.1	8	KBo 10.2	obv. I 53	[ŠA KUR {URU}]⸢a-ap⸣-pa-ia ḫu-ul-li-ia-nu-un [ ]	KUB 23.20+:{3} obv. 5′	the verb: KUB 23.20+ {3} obv. 5′ (ŠA KUR restored there by TLHdig)	KBo 10.1:obv. 26
+8.2	8	KBo 10.2	obv. I 54	[ {URU}ták-š]a-⸢an-na⸣-ia			KBo 10.1:obv. 27
+8.3	8	KBo 10.2	obv. II 1	pé-ra-an ša-ra-a da-aḫ-ḫu-un	KUB 23.20+:{3} obv. 6′		KBo 10.1:obv. 27
+8.4	8	KBo 10.2	obv. II 2	nu I-NA {URU}pár-ma-an-na an-da-an pa-a-un			KBo 10.1:obv. 28
+8.5	8	KBo 10.2	obv. II 3	{URU}pár-ma-an-na-aš-ma-kán a-pé-e-da-aš A-NA LUGAL{[MEŠ]}	KUB 23.20+:{3} obv. 7′		KBo 10.1:obv. 28
+8.6	8	KBo 10.2	obv. II 4	SAG.DU-aš e-eš-ta KASKAL{ḪI.A}-aš-ša-ma-aš a-pa-a-aš			KBo 10.1:obv. 28
+8.7	8	KBo 10.2	obv. II 5	pé-ra-an ták-ša-⸢an-ni⸣-iš-ke-et	KUB 23.20+:{3} obv. 8′		KBo 10.1:obv. 28
+9.1	9	KBo 10.2	obv. II 6	[nu]-mu-kán ma-aḫ-ḫa-an me-na-aḫ-ḫa-an-da ⸢a⸣-[ú-er]	KUB 23.20+:{3} obv. 8′		KBo 10.1:obv. 29
+9.2	9	KBo 10.2	obv. II 7	⸢nu⸣ KÁ.GAL{ḪI.A} EGIR-pa ḫé-še-er na-aš-z[a			KBo 10.1:obv. 29
+9.3	9	KBo 10.2	obv. II 8	me-mi-e-ni ne-pí-⸢ša⸣-aš {D}U[TU	KUB 23.20+:{3} obv. 9′		KBo 10.1:obv. 29; KBo 10.1:obv. 30
+9.4	9	KBo 10.2	obv. II 9	an-da-ma-mu KUR {URU}al-ḫa-aš ku-r[u-ri-aḫ-ta]			KBo 10.1:obv. 30
+9.5	9	KBo 10.2	obv. II 10	nu {URU}al-ḫa-an ḫar-ni-in-ku-[un]			KBo 10.1:obv. 30
+10.1	10	KBo 10.2	obv. II 11	MU{KAM}-an-ni-ma I-NA KUR {⸢URU⸣}[za-r]u-n[a pa]-⸢a⸣-u[n]			KBo 10.1:obv. 31
+10.2	10	KBo 10.2	obv. II 12	nu {URU}za-ru-na-an ḫar-ni-[in]-ku-un nu I-NA {UR[U}ḫa-aš-šu-wa]			KBo 10.1:obv. 31; KBo 10.1:obv. 32
+10.3	10	KBo 10.2	obv. II 13	pa-a-un nu-mu LÚ{ME[Š} {URU}ḫ]a-aš-šu-wa za-aḫ-ḫi-ia			KBo 10.1:obv. 32
+10.4	10	KBo 10.2	obv. II 14	me-na-aḫ-ḫa-⸢an⸣-d[a ú-e-e]r ÉRIN{MEŠ}-ia-aš-ma-aš			KBo 10.1:obv. 32
+10.5	10	KBo 10.2	obv. II 15	ŠA KUR {URU}ḫ[a-la-ap šar-di]-an-ni kat-ta-an e-eš-ta			KBo 10.1:obv. 32; KBo 10.1:obv. 33
+10.6	10	KBo 10.2	obv. II 16	na-aš-mu M[È-ia] ⸢ú⸣-et na-an ḫu-ul-li-i[a-nu-un]			KBo 10.1:obv. 33
+10.7	10	KBo 10.2	obv. II 17	nu kap-p[u-u]-wa-an-da-〈aš〉 UD{KAM.ḪI.A}-aš {ÍD}pu-u-ra-n[a-an]			KBo 10.1:obv. 34
+10.8	10	KBo 10.2	obv. II 18	ze-eḫ-ḫ[u-un] nu KUR {URU}ḫa-aš-šu-wa UR.MAḪ GIM-an			KBo 10.1:obv. 34; KBo 10.1:obv. 35
+10.9	10	KBo 10.2	obv. II 19	GÌR{ḪI.A}-i[t a]r-ḫa ša-ak-ku-ri-ia-nu-un			KBo 10.1:obv. 34; KBo 10.1:obv. 35
+10.10	10	KBo 10.2	obv. II 20	nu-⸢za⸣ U[RU-an(?) ma-a]ḫ-ḫa-an wa-al-ḫu-un			KBo 10.1:obv. 35
+10.11	10	KBo 10.2	obv. II 21	[nu-uš-ma-aš SAḪAR{ḪI.A}-u]š še-er ar-nu-nu-un			KBo 10.1:obv. 35; KBo 10.1:obv. 36
+10.12	10	KBo 10.2	obv. II 22	[a-aš-šu-ma-aš-ši ḫu]-⸢u⸣-ma-an ša-ra-a da-aḫ-[ḫu-un]			KBo 10.1:obv. 36
+10.13	10	KBo 10.2	obv. II 23	nu {URU}⸢KÙ.BABBAR⸣-a[n URU-an-ma-an š]u-un-na-aḫ-ḫu-un	KUB 57.48+:{1} obv. II 1′	nu Ḫattušan: KUB 57.48+ {1} obv. II 1′	KBo 10.1:obv. 36
+11.1	11	KBo 10.2	obv. II 24	nu-kán KÙ.BABBAR KÙ.S[I₂₂ ]-un	KUB 57.48+:{1} obv. II 2′	beginning: KUB 57.48+ {1} obv. II 2′	KBo 10.1:obv. 37
+11.2	11	KBo 10.2	obv. II 25	nam-ma-aš-ši DINGIR{MEŠ} š[a-ra-a ] {D}10 EN ar-ru-uz-za	KUB 57.48+:{1} obv. II 3′; KUB 57.48+:{1} obv. II 4′	KUB 57.48+ {1} obv. II 3′–4′; the traces in KBo 10.2 II 25 (…t]u?-u[k?…) point to a name in ‑ruk, as the Akkadian (Armaruk)	KBo 10.1:obv. 37
+11.3	11	KBo 10.2	obv. II 26	{⸢D⸣}[10 EN {URU}ḫa-la]-a[p]	KUB 57.48+:{1} obv. II 4′	beginning: KUB 57.48+ {1} obv. II 4′ (EN ḫa-la-ap restored there by TLHdig)	KBo 10.1:obv. 38
+11.4	11	KBo 10.2	obv. II 27	{[D]}⸢AL-LA-TÙ {D}a-ta-al-lu-ur {D⸣}[le-el-lu-ri]	KUB 57.48+:{1} obv. II 5′		KBo 10.1:obv. 38
+11.5	11	KBo 10.2	obv. II 28	[2] GU₄{ḪI.A} ŠA KÙ.BABBAR 〈1〉3 ALAM KÙ.[BABBAR KÙ.SI₂₂]	KUB 57.48+:{1} obv. II 6′		KBo 10.1:obv. 38; KBo 10.1:obv. 39
+11.6	11	KBo 10.2	obv. II 29	[2] ḫa-am-ri-ta I-GA!-A-RU EGIR-[ez-zi-ia-an]			KBo 10.1:obv. 39
+11.7	11	KBo 10.2	obv. II 30	[I]Š-TU KÙ.BABBAR KÙ.SI₂₂ ḫa-li-iš-ši-i[a-nu-un]	KUB 57.48+:{1} obv. II 8′		KBo 10.1:obv. 40
+11.8	11	KBo 10.2	obv. II 31	[{GI]Š}IG-ia IŠ-TU KÙ.BABBAR KÙ.SI₂₂ ḫa-[li-iš-ši-ia-nu-un]	KUB 57.48+:{1} obv. II 9′		KBo 10.1:obv. 40
+12.1	12	KBo 10.2	obv. II 32	[1 {GIŠ}BANŠ]UR KÙ.SI₂₂ TÁM-LU-Ú 3 {G[IŠ}BANŠU]R KÙ.BABBAR	KUB 57.48+:{2+1} obv. II 1′/obv. II 10′		KBo 10.1:obv. 40; KBo 10.1:obv. 41
+12.2	12	KBo 10.2	obv. II 33	[3 {GIŠ}BANŠUR] KÙ.BABBAR 1 {GIŠ}GU.ZA NÉ-ME-D[I] TÁM-LU-Ú	KUB 57.48+:{2} obv. II 2′		KBo 10.1:obv. 41
+12.3	12	KBo 10.2	obv. II 34	i[š- ] x-at ⸢ŠA⸣ KÙ.SI₂₂ 1 {⸢GIŠ⸣}MA-AD-NA-NU ⸢KÙ.SI₂₂⸣	KUB 57.48+:{2} obv. II 3′		KBo 10.1:obv. 42
+12.4	12	KBo 10.2	obv. II 35	2 ⸢{GIŠ⸣}GI[DRU ŠA N]A₄ ⸢IŠ⸣-TU ⸢KÙ.SI₂₂⸣ GAR.RA			KBo 10.1:obv. 42
+12.5	12	KBo 10.2	obv. II 36	ku-u-u[š DINGIR{MEŠ} ŠA {URU}ḫ]a-aš-šu-wa	KUB 57.48+:{2} obv. II 4′		KBo 10.1:obv. 43
+12.6	12	KBo 10.2	obv. II 37	A-NA {D}UT[U {URU}PÚ-na p]é-da-aḫ-ḫu-un	KUB 57.48+:{2} obv. II 4′		KBo 10.1:obv. 43
+12.7	12	KBo 10.2	obv. II 38	DUMU.MUNUS {D}A[L-LA-TI {D}]ḫé-pát 3 ALAM KÙ.BABBAR	KUB 57.48+:{2} obv. II 5′		KBo 10.1:obv. 43; KBo 10.1:obv. 44
+12.8	12	KBo 10.2	obv. II 39	2 ALAM KÙ.S[I₂₂ ki-i]-ma I-NA É {D}me-ez-zu-ul-la	KUB 57.48+:{2} obv. II 6′		KBo 10.1:obv. 44
+12.9	12	KBo 10.2	obv. II 40	pé-e-da-a[ḫ-ḫu-u]n	KBo 10.3:obv. I 10′; KUB 57.48+:{2} obv. II 7′		KBo 10.1:obv. 44
+13.1	13	KBo 10.2	obv. II 41	1 I-MI-IT-TUM KÙ.[SI₂₂? 1] {GIŠ}⸢GIDRU⸣ KÙ.SI₂₂ 5 {GIŠ}TUKUL KÙ.BABBAR			KBo 10.1:obv. 45
+13.2	13	KBo 10.2	obv. II 42	3 ḪU-U-UR-PA-A-LU-⸢U⸣ Š[A {NA₄}Z]A.GÌN			KBo 10.1:obv. 45
+13.3	13	KBo 10.2	obv. II 43	1 ḪU-U-UR-PA-A-LU-U ŠA ⸢KÙ.SI₂₂⸣			KBo 10.1:obv. 45
+13.4	13	KBo 10.2	obv. II 44	ki-i-ma I-NA É {D}10 pé-e-⸢da-aḫ⸣-ḫu-un	KBo 10.3:obv. I 11′		KBo 10.1:obv. 46
+14.1	14	KBo 10.2	obv. II 45	nu-za KUR {URU}ḫa-aš-šu-wa I-NA MU 1{KAM} tar-uḫ-ḫu-un			KBo 10.1:obv. 46
+14.2	14	KBo 10.2	obv. II 46	〈A-IA-LU KÙ.SI₂₂〉 nu {M}ta-wa-an-na-ga-*aš* ma-a-ri-i[n]	KBo 10.3:obv. I 12′		KBo 10.1:obv. 46
+14.3	14	KBo 10.2	obv. II 47	ar-ḫa pé-eš-še-er LUGAL GAL-ma-an-kán SAG.DU-SÚ	KUB 23.31:rev. 2′		KBo 10.1:obv. 47
+14.4	14	KBo 10.2	obv. II 48	ku-e-er-šu-un nu I-NA {URU}zi-ip-pa-aš-na pa-a-un			KBo 10.1:obv. 47
+14.5	14	KBo 10.2	obv. II 49	nu-kán {⸢URU}zi⸣-ip-pa-aš-na-an GE₆-az-pát			KBo 10.1:obv. 48
+14.6	14	KBo 10.2	obv. II 50	ša-ra-a pa-a-un nu-uš-ma-aš MÈ-ia	KBo 10.3:obv. I 13′		KBo 10.1:obv. 48
+14.7	14	KBo 10.2	obv. II 51	an-da ti-ia-nu-un nu-uš-ma-aš SAḪAR{ḪI.A}-uš!			KBo 10.1:obv. 48
+14.8	14	KBo 10.2	obv. II 52	še-er ar-nu-nu-un na-aš-ta ŠÀ KUR.KUR{MEŠ}		
+14.9	14	KBo 10.2	obv. II 53	an-da {D}UTU-uš ti-ia-at	IBoT 4.264:1′		KBo 10.1:rev. 1
+15.1	15	KBo 10.2	obv. II 54	⸢LUGAL GAL⸣ ta-ba-ar-na-aš I-NA {URU}zi-ip-pa-aš-na	IBoT 4.264:2′		KBo 10.1:rev. 1; KBo 10.1:rev. 2
+15.2	15	KBo 10.2	obv. II 55	[p]a-⸢a-un⸣		
+15.3	15	KBo 10.2	rev. III 1	{URU}ḫa-aḫ-ḫa-an-ma-za-kán UR.MAḪ ma-⸢aḫ-ḫa⸣-an	IBoT 4.264:3′; KUB 23.31:rev. 4′		KBo 10.1:rev. 2; KBo 10.1:rev. 3
+15.4	15	KBo 10.2	rev. III 2	ar-ḫa tar-ku-wa-al-li-iš-ke-nu-un	IBoT 4.264:4′		KBo 10.1:rev. 3
+15.5	15	KBo 10.2	rev. III 3	nu {URU}zi-ip-pa-aš-ša-na-an ḫar-ni-in-ku-un	IBoT 4.264:5′		KBo 10.1:rev. 3
+15.6	15	KBo 10.2	rev. III 4	DINGIR{MEŠ}-ma-aš-ši ša-ra-a da-aḫ-ḫu-un	IBoT 4.264:6′		KBo 10.1:rev. 3
+15.7	15	KBo 10.2	rev. III 5	na-aš A-NA {D}UTU {URU}PÚ-na pé-e-da-aḫ-ḫu-un	IBoT 4.264:7′; KBo 10.3:obv. I 14′		KBo 10.1:rev. 4
+16.1	16	KBo 10.2	rev. III 6	nu I-NA {URU}ḫa-aḫ-ḫa pa-a-un nu-kán I-NA {URU}ḫa-aḫ-ḫa			KBo 10.1:rev. 4
+16.2	16	KBo 10.2	rev. III 7	KÁ.GAL{ḪI.A}-aš 3-ŠU an-da MÈ-in te-eḫ-ḫu-un			KBo 10.1:rev. 5
+16.3	16	KBo 10.2	rev. III 8	nu {URU}ḫa-aḫ-ḫa-an ḫar-ni-in-ku-un a-aš-šu-ma-aš-ši			KBo 10.1:rev. 5
+16.4	16	KBo 10.2	rev. III 9	ša-ra-a da-aḫ-ḫu-un na-at {URU}ḫa-at-tu-ši			KBo 10.1:rev. 5; KBo 10.1:rev. 6
+16.5	16	KBo 10.2	rev. III 10	URU-ri-mi-it ar-ḫa ú-da-aḫ-ḫu-un			KBo 10.1:rev. 6
+16.6	16	KBo 10.2	rev. III 11	2 TA-PAL {GIŠ}MAR.GÍD.DA{MEŠ} IŠ-TU KÙ.BABBAR			KBo 10.1:rev. 6; KBo 10.1:rev. 7
+16.7	16	KBo 10.2	rev. III 12	ta-a-iš-ti-ia-an e-eš-ta		
+17.1	17	KBo 10.2	rev. III 13	1 {GIŠ}GIGIR MA-AD-NA-NU 1 A-IA-LU KÙ.BABBAR 1 {GIŠ}BANŠUR KÙ.SI₂₂			KBo 10.1:rev. 7
+17.2	17	KBo 10.2	rev. III 14	1 {GIŠ}BANŠUR KÙ.BABBAR ku-u-uš DINGIR{MEŠ} {URU}ḫa-aḫ-ḫa 1 GU₄ MAḪ KÙ.BABBAR			KBo 10.1:rev. 8
+17.3	17	KBo 10.2	rev. III 15	1 {GIŠ}⸢MÁ⸣ SAG-SÚ KÙ.SI₂₂ GAR.RA LUGAL GAL ta-ba-ar-na-aš	KUB 23.20+:{4} rev. 1′		KBo 10.1:rev. 9; KBo 10.1:rev. 10
+17.4	17	KBo 10.2	rev. III 16	ŠA GÉME{MEŠ}-ŠU ŠU{MEŠ}-uš IŠ-TU {NA₄}ARA₅ da-aḫ-ḫu-un	KUB 23.20+:{4} rev. 2′		KBo 10.1:rev. 11
+17.5	17	KBo 10.2	rev. III 17	ŠA ARAD{MEŠ}-ia ŠU{MEŠ}-ŠU-NU IŠ-TU KIN da-aḫ-ḫu-un			KBo 10.1:rev. 12
+17.6	17	KBo 10.2	rev. III 18	na-aš-kán ša-aḫ-ḫa-ni-it lu-uz-zi-it	KUB 23.20+:{4} rev. 3′		KBo 10.1:rev. 12
+17.7	17	KBo 10.2	rev. III 19	a-ra-wa-aḫ-ḫu-un na-aš QÁB-LI-ŠU-NU ar-ḫa la-a-nu-un			KBo 10.1:rev. 13
+17.8	17	KBo 10.2	rev. III 20	na-aš A-NA {D}UTU {URU}PÚ-na GAŠAN-IA EGIR-an tar-na-⸢aḫ-ḫu-un⸣	KUB 23.20+:{4} rev. 4′		KBo 10.1:rev. 13; KBo 10.1:rev. 14
+17.9	17	KBo 10.2	rev. III 21	nu-za ki-i ALAM-IA ŠA KÙ.SI₂₂ i-ia-nu-⸢un⸣	KUB 23.20+:{4} rev. 5′		KBo 10.1:rev. 14
+17.10	17	KBo 10.2	rev. III 22	na-at A-NA {D}UTU {URU}PÚ-na GAŠAN-IA ti-it-⸢ta⸣-[nu-nu-un]	KUB 23.20+:{4} rev. 6′		KBo 10.1:rev. 14
+17.11	17	KBo 10.2	rev. III 23	ku-ut-ta-an-na kat-ta-an ša-ra-*zi*-ia	KUB 23.20+:{4} rev. 7′		KBo 10.1:rev. 15
+17.12	17	KBo 10.2	rev. III 24	IŠ-TU KÙ.BABBAR ḫa-li-iš-ši-ia-nu-un			KBo 10.1:rev. 15
+18.1	18	KBo 10.2	rev. III 25	1 {GIŠ}GIGIR KÙ.BABBAR LUGAL {URU}ti-ku!-na A-NA LUGAL GAL [	KUB 23.20+:{4} rev. 8′		KBo 10.1:rev. 16
+18.2	18	KBo 10.2	rev. III 26	[ú-uk-m]a-at A-NA {D}UTU {URU}PÚ-na pé-e-[da-aḫ-ḫu-un]	KUB 23.20+:{4} rev. 9′		KBo 10.1:rev. 17
+18.3	18	KBo 10.2	rev. III 27	⸢2 ALAM ŠA⸣ {NA₄}AŠ.NU₁₁.GAL	KUB 23.20+:{4} rev. 9′		KBo 10.1:rev. 17
+18.4	18	KBo 10.2	rev. III 28	A-NA {D}UTU {URU}PÚ-na pé-e-da-aḫ-ḫu-u[n]			KBo 10.1:rev. 18
+19.1	19	KBo 10.2	rev. III 29	{ÍD}ma-a-⸢la⸣-an-na Ú-UL ku-[iš-ki ]	KUB 23.20+:{4} rev. 10′	UL ku‑: KUB 23.20+ {4} rev. 10′	KBo 10.1:rev. 18
+19.2	19	KBo 10.2	rev. III 30	na-an ú-uk ⸢LUGAL GAL⸣ t[a-ba-ar-na-aš	KBo 10.3:obv. I 16′		KBo 10.1:rev. 19
+19.3	19	KBo 10.2	rev. III 31	ze-eḫ-ḫu-un KARAŠ{Ḫ[I.A}-mi-it-ma-an(?)	KUB 23.20+:{4} rev. 11′		KBo 10.1:rev. 19
+19.4	19	KBo 10.2	rev. III 32	GÌR{MEŠ}-it za-a-iš LUGAL-G[I-na-ša-an	KUB 23.20+:{4} rev. 12′		KBo 10.1:rev. 19; KBo 10.1:rev. 20
+19.5	19	KBo 10.2	rev. III 33	ÉRIN{MEŠ} {URU}ḫa-aḫ-ḫi-aš ḫu-ul-[li-ia-at	KUB 23.20+:{4} rev. 12′; KUB 23.31:rev. 5′; KUB 23.31:rev. 6′		KBo 10.1:rev. 20; KBo 10.1:rev. 21
+19.6	19	KBo 10.2	rev. III 34	Ú-UL ku-it-ki i-ia-[at	KUB 23.31:rev. 6′		KBo 10.1:rev. 21
+19.7	19	KBo 10.2	rev. III 35	ar-ḫa wa-ar-nu-uz-zi [	KUB 23.20+:{4} rev. 13′		KBo 10.1:rev. 21
+19.8	19	KBo 10.2	rev. III 36	ne-pí-ša-aš {D}10-ni Ú-[UL	KUB 23.31:rev. 7′		KBo 10.1:rev. 22
+20.1	20	KBo 10.2	rev. III 37	LUGAL GAL ta-ba-ar-na-aš {URU}[ḫa-aš-šu-wa-an]	KUB 23.20+:{4} rev. 14′; KUB 23.31:rev. 8′		KBo 10.1:rev. 22
+20.2	20	KBo 10.2	rev. III 38	{URU}ḫa-aḫ-ḫa-an-na ḫar-ni-i[n-ku-u]n	KUB 23.20+:{4} rev. 15′	end: KUB 23.20+ {4} rev. 15′	KBo 10.1:rev. 23
+20.3	20	KBo 10.2	rev. III 39	na-aš IZI-az kat-ta-an	KUB 23.20+:{4} rev. 15′		KBo 10.1:rev. 23
+20.4	20	KBo 10.2	rev. III 40	túḫ-ḫu-wa-in-ma ne-pí-[ša-aš			KBo 10.1:rev. 23; KBo 10.1:rev. 24
+20.5	20	KBo 10.2	rev. III 41	nu 〈LUGAL〉 {URU}ḫa-aš-šu-wa LUGAL {URU}ḫa-a[ḫ-ḫa-ia]	KUB 23.20+:{4} rev. 16′; KUB 23.31:rev. 8′; KUB 23.31:rev. 9′		KBo 10.1:rev. 24
+20.6	20	KBo 10.2	rev. III 42	A-NA {GIŠ}MAR.GÍD.DA tu-u-ri-[ia-nu]-un	KUB 23.20+:{4} rev. 17′; KUB 23.31:rev. 10′	end: KUB 23.20+ {4} rev. 17′	KBo 10.1:rev. 25
+21.1	21	KBo 10.2	rev. IV 1	D[UB		
+21.2	21	KBo 10.2	rev. IV 2	LÚ-na-an-na-aš ŠA {M}ḫa-⸢at-tu⸣-[ši-li x x x x] x x x		

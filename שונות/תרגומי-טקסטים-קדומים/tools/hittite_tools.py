@@ -4,7 +4,7 @@
 (the elimination rituals, project 1). Run with python3 -I -B from any folder.
 
   hittite_tools.py units                      the texts (KEYs), their folder, base and line counts
-  hittite_tools.py data KEY [FROM [TO]]       a translator's line data: each base line (the composite), its words with
+  hittite_tools.py data KEY [FROM [TO]] [--blind]  (--blind: without our Hebrew of similar lines, for a reviewer) a translator's line data: each base line (the composite), its words with
                                               lemma and German gloss (CHiL; else TLHdig, by manuscript line or by form),
                                               every manuscript's line, the names / formulas / gates that apply, the
                                               Old Hittite or variant version of the same § (HL1), and the lines of the
@@ -22,6 +22,14 @@
                                               in its note). A joined manuscript's line is named with its fragment, as
                                               `tlh2md.py lines` prints it (`{5} Vs. 2′`); a label TLHdig repeats even so
                                               takes `#n` (`{1} 1′#2` = the 2nd such line). (2026-10-25)
+  hittite_tools.py comp-wit KEY [--write]     fill the composite's witness column: every other manuscript of the CTH folder is
+                                              aligned to the composite sign by sign (in order), each line put beside the row
+                                              it shares most signs with. The Akkadian version of a bilingual is not touched:
+                                              its lines stand, set by hand, in an 8th column, `akk`.
+  hittite_tools.py comp-score KEY             per §: the preserved signs of the lead and of every aligned witness (the lead
+                                              rule's evidence); the §s that end in the composite against every witness's own
+                                              rulings; and every sign of a row that stands outside [ ] though neither the
+                                              lead line nor a line beside it has it (2026-12-23, Round 12 run 3)
   hittite_tools.py verify [KEY…] [--strict]
   hittite_tools.py build [KEY…]               translation-<KEY>.rtl.md + each project's translation.rtl.md
   hittite_tools.py grep '<regex>' [--all]     the unvocalized `>` lines of the Hittite texts (--all: every corpus)
@@ -35,6 +43,8 @@ KEYs and bases:
   IN   the Instructions for Temple Personnel (CTH 264): our composite, `9-…/composite-IN.tsv` (labels "<§>.<n>")
   RC PB (kingship), D1 D8 D10 D12 BT JS (the dead), DG NG (the deep gods, the new temple), OA QV (oracle and vows):
        `טקסים-חתיים/` projects 2–5 (Round 11 run 4); OMIT = the sections left out as too damaged
+  AT (Anitta), HA HT PC (Ḫattušili I), TP (Telipinu), AH (Ḫattušili III): `כתבי-המלכים-החתיים/` (Round 12 run 3), KINGS_KEYS; they read the
+       law, ritual, myth and prayer tables and `כתבי-המלכים-החתיים/renderings.md`; NAME_ALIAS = names written with logograms
   AS   Ašḫella (HPM CTH 394)  UH Uḫḫamuwa (CTH 410)  PU Puliša (CTH 407)  AM Ambazzi (CTH 391.1)  AM2 (CTH 391.2)
 Annotated file: <project>/annotated-<KEY>.rtl.md. The machine-read tables (names H2, reserved H3, gated H4, formulas H5,
 traps H6, selftest H9) are read from BOTH corpus renderings files (`חוקים-ובריתות/renderings.md` §H…,
@@ -65,6 +75,7 @@ import json
 import os
 import re
 import sys
+re._MAXCACHE = 50000  # the tables hold more than 512 patterns: the default cache recompiled them at every line (12× slower)
 import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -93,6 +104,11 @@ P_KING = os.path.join(RIT, "2-טקסי-המלוכה-הקדומים")  # Round 11
 P_DEAD = os.path.join(RIT, "3-טקסי-המתים-של-המלכים")
 P_DEEP = os.path.join(RIT, "4-האלים-הקדמונים-ואלת-הלילה")
 P_VOW = os.path.join(RIT, "5-כעס-האל-ונדרי-המלכה")
+KINGS = "כתבי-המלכים-החתיים"  # Round 12 run 3 (2026-12-23): the Hittite historical texts
+P_ANI = os.path.join(KINGS, "1-אניתה")
+P_HAT = os.path.join(KINGS, "2-ימי-חתושילי-הראשון")
+P_TEL = os.path.join(KINGS, "3-הצהרת-תליפינו")
+P_APO = os.path.join(KINGS, "4-האפולוגיה-של-חתושילי-השלישי")
 
 
 def _hpm_myth(cth, parts=None):
@@ -170,6 +186,13 @@ UNITS = {
     "NG": (P_DEEP, "בית חדש לאֵלַת הַלַּיְלָה (CTH 481)", "comp", "composite-NG.tsv", "CTH-481"),
     "OA": (P_VOW, "חקירת האותות על האל של אַרוּשְׁנָה (CTH 566)", "hdivt", "HPM/HDIVT--CTH-566", ""),
     "QV": (P_VOW, "חלומות ונדרים של הזוג המלכותי (CTH 584)", "comp", "composite-QV.tsv", "CTH-584"),
+    # Round 12 run 3 (2026-12-23): the Hittite kings speak – our composites, and HPM's score of the Apology
+    "AT": (P_ANI, "דברי אַנִיתָּה, מלך קוּשָּׁרָה (CTH 1)", "comp", "composite-AT.tsv", "CTH-1"),
+    "HT": (P_HAT, "הצוואה של חַתּוּשִׁילִי הראשון (CTH 6)", "comp", "composite-HT.tsv", "CTH-6"),
+    "HA": (P_HAT, "מעשי חַתּוּשִׁילִי הראשון (CTH 4)", "comp", "composite-HA.tsv", "CTH-4"),
+    "PC": (P_HAT, "סיפורי ההיכל (CTH 8)", "comp", "composite-PC.tsv", "CTH-8"),
+    "TP": (P_TEL, "הצהרת תֶּלִיפִּינוּ (CTH 19)", "comp", "composite-TP.tsv", "CTH-19"),
+    "AH": (P_APO, "האפולוגיה של חַתּוּשִׁילִי השלישי (CTH 81)", "hist", "HPM/HIST--CTH-81", "CTH-81"),
 }
 # Sections of an HPM edition left out by a measured rule (Round 11 run 4; the user's rule on damaged texts, guidelines §1):
 # fewer than a quarter of the section's clauses keep two whole words (or are whole). {KEY: section ids, with the part prefix}
@@ -188,14 +211,14 @@ PROJECT_ORDER = {P_HL: ["HL1", "HL2", "HLPT"], P_IN: ["IN"], P_RIT: ["AS", "UH",
                  P_SUN: ["ST", "SH", "KZ", "KP", "AA"], P_MUR: ["AR", "TL", "PP", "MP", "GA"],
                  P_LATE: ["MW", "MK", "HP", "PD", "UT"],
                  P_KING: ["RC", "PB"], P_DEAD: ["D1", "D8", "D10", "D12", "BT", "JS"], P_DEEP: ["DG", "NG"],
-                 P_VOW: ["OA", "QV"]}
+                 P_VOW: ["OA", "QV"], P_ANI: ["AT"], P_HAT: ["HA", "HT", "PC"], P_TEL: ["TP"], P_APO: ["AH"]}
 WITNESSES_HL1 = {"291.1": "HPM/CHiL--CTH-291.1", "291.3": "HPM/CHiL--CTH-291.3", "291.4": "HPM/CHiL--CTH-291.4",
                  "291.5": "HPM/CHiL--CTH-291.5"}
 NIQ = "֑-ֽֿ-ׇ"
 RITUAL_GLOSS_FOLDERS = ["CTH-394", "CTH-410", "CTH-407", "CTH-391", "CTH-757"]
 REND = [os.path.join(ROOT, LAWS, "renderings.md"), os.path.join(ROOT, RIT, "renderings.md"),
         os.path.join(ROOT, MYTH, "renderings.md"), os.path.join(ROOT, PRAY, "renderings.md"),
-        os.path.join(ROOT, RIT, "renderings--kingship-and-dead.md")]
+        os.path.join(ROOT, RIT, "renderings--kingship-and-dead.md"), os.path.join(ROOT, KINGS, "renderings.md")]
 MYTH_KEYS = ("IL", "HE", "KU", "UL", "SR", "ZA", "AP", "EL", "TE", "SG", "LI", "AZ", "MU", "LA", "SI", "GI")  # the myth renderings' H-tables apply to these only;
 # the law and ritual files' H-tables apply to every Hittite text (2026-10-30, Round 5 run 2)
 PRAYER_KEYS = ("ST", "SH", "KZ", "KP", "AA", "AR", "TL", "PP", "MP", "GA", "MW", "MK", "HP", "PD", "UT")
@@ -203,6 +226,14 @@ PRAYER_KEYS = ("ST", "SH", "KZ", "KP", "AA", "AR", "TL", "PP", "MP", "GA", "MW",
 # reservations, the dark earth) and their own (the Psalms' and Job's vocabulary, renderings §H…)
 RITE_KEYS = tuple(k for p in (P_KING, P_DEAD, P_DEEP, P_VOW) for k in PROJECT_ORDER[p])
 # the rites of kingship and the dead (Round 11 run 4) read the law, ritual and myth tables and their own (the fifth file)
+KINGS_KEYS = tuple(k for p in (P_ANI, P_HAT, P_TEL, P_APO) for k in PROJECT_ORDER[p])
+# the historical texts (Round 12 run 3) read the first four files and their own (the sixth); part II adds its projects here
+NAME_ALIAS = [  # names written with logograms, whose parts would fire the gods' and cities' rows (KINGS_KEYS only)
+    (r"\{m\} ?(?:\{d\} ?(?:sîn|xxx|30)|arma)-\{d\} ?(?:[iị]škur|u)\b", "{m}armatarḫunta"),
+    (r"\{uru\} ?\{d\} ?u-", "{uru}tarḫuntašša-"), (r"\{m\}urḫi-\{d\} ?u\b", "{m}urḫiteššup"),
+    (r"\{m\} ?\{d\} ?lamma", "{m}kurunta"), (r"\{f\} ?dingir(?:\{meš\})?-ir", "{f}maššanauzzi"),
+    (r"\{m\}šip+a-lú", "{m}šippaziti"), (r"\{m\.d\}(?:10|u)-mi-im-ma", "{m}tarḫumimma"),
+    (r"\{d\}utu-me-et", "{d}utu-ši")]  # PC 4.4 "my Sun", the title
 DOSSIER_DIR = os.path.join(ROOT, "מיתוסים-אוגריתיים", "3-תיק-היום-החמישי")
 # The fifth-day dossier's excerpts copied from the myth corpus (checked by `verify <KEY>`): KEY → (the dossier's annotated
 # file, span). IL: the dossier's KBo 3.7 i 9–20 (tablet lines, TLHdig) = our clauses 8–17, compared with the Hebrew joined
@@ -245,9 +276,15 @@ def fold(s):
     return " ".join(out)
 
 
+def alias(f):
+    for rx, name in NAME_ALIAS:
+        f = re.sub(rx, name, f)
+    return f
+
+
 def src_forms(key, text):
     """The forms of a base line the names / formulas regexes are tried on: the flat line, and for a composite also folded."""
-    f = flat(text)
+    f = alias(flat(text)) if key in KINGS_KEYS else flat(text)
     return [f, fold(f)] if UNITS[key][2] == "comp" else [f]
 
 
@@ -315,9 +352,9 @@ def read_comp(key):
         for r in csv.reader(f, delimiter="\t"):
             if not r or r[0].startswith("#") or r[0] == "label":
                 continue
-            r += [""] * (7 - len(r))
+            r += [""] * (8 - len(r))
             out.append({"label": r[0].strip(), "sec": r[1].strip(), "ms": r[2].strip(), "mslines": r[3].strip(),
-                        "text": r[4].strip(), "wit": r[5].strip(), "note": r[6].strip()})
+                        "text": r[4].strip(), "wit": r[5].strip(), "note": r[6].strip(), "akk": r[7].strip()})
     return out
 
 
@@ -327,7 +364,7 @@ def rows(key):
         return _DATA[key]
     proj, title, kind, base, cth = UNITS[key]
     out = []
-    if kind in ("chil", "besrit", "myth", "gebet", "hdivt"):
+    if kind in ("chil", "besrit", "myth", "gebet", "hdivt", "hist"):
         parts = base if isinstance(base, list) else [("", base)]
         idx = form_index(cth) if cth else {}
         for pre, b in parts:
@@ -351,6 +388,10 @@ def rows(key):
                     st, lab = wtn.split(":", 1)
                     for ln in find_lines(cth, st.strip(), lab)[:1]:
                         mss.append((st.strip(), full_label(ln), ln["text"]))
+            for part in [x.strip() for x in r["akk"].split(";") if x.strip()]:  # the Akkadian version of a bilingual
+                st, lab = part.split(":", 1)
+                for ln in find_lines(cth, st.strip(), lab)[:1]:
+                    mss.append(("Akk. " + st.strip(), full_label(ln), ln["text"]))
             out.append({"label": r["label"], "sec": r["sec"], "hl": r["sec"], "sectitle": r["sec"], "text": r["text"],
                         "words": words, "mss": mss, "tr": "", "trlang": "", "note": r["note"]})
     _DATA[key] = out
@@ -364,6 +405,9 @@ def _hpm_rows(key, kind, pre, base, idx, done):
     secs = {s["id"]: s for s in d["sections"]}
     for c in d["clauses"]:
         if (f"{pre} {c['sec']}" if pre else c["sec"]) in OMIT.get(key, ()):
+            continue
+        if kind == "hist" and not c["master"].strip() and out:
+            out[-1]["mss"] = out[-1]["mss"] + c["mss"]  # HPM misnumbered one copy's line of CTH 81 [27] as [7]
             continue
         words = []
         if c["words"]:
@@ -391,7 +435,7 @@ def _hpm_rows(key, kind, pre, base, idx, done):
             s = {"title": "Colofone"}
         elif kind == "chil" and not sec and key == "HL1":
             hl = "1"  # CHiL has no heading before HL 1
-        if any(o["label"] == lab for o in out) and kind in ("myth", "gebet", "besrit"):
+        if any(o["label"] == lab for o in out) and kind in ("myth", "gebet", "besrit", "hist"):
             lab = lab + "b"  # HPM numbers a clause twice (MU 178 / 178: the second stands for 180): 178b (2026-11-14)
         if pre:
             lab, sec = f"{pre}:{lab}", f"{pre} {sec}"
@@ -421,7 +465,10 @@ def license_text(key, lab):
         lems += " | " + lems.replace("=", "") + " | " + fold(flat(r["text"]))
     # an empty composite (HPM's `b` clauses, MW 131b …): the manuscripts' lines license the gates (2026-12-22)
     txt = r["text"] if r["text"].strip() else " ".join(m[2] for m in r["mss"])
-    return f"{flat(txt)} | {lems}"
+    txt = alias(flat(txt)) if key in KINGS_KEYS else flat(txt)
+    if key in KINGS_KEYS:  # the Akkadian version's line licenses the words translated from it
+        txt += "".join(" | " + flat(m[2]) for m in r["mss"] if m[0].startswith("Akk"))
+    return f"{txt} | {lems}"
 
 
 # ---------------------------------------------------------------- annotated files
@@ -480,6 +527,7 @@ def all_hebrew():
 
 def strip_marks(s):
     s = re.sub(r"\[\^[^\]]+\]", "", s)
+    s = re.sub(r"\{[^{}:]*: ?([^{}]*)\}", r"\1", s)  # `{אכדית: words}`: the words are checked, the tag is not
     s = re.sub(r"\{[^}]*\}", "", s)
     s = re.sub(r"[\[\]⟨⟩*?\"'“”״]", "", s)
     s = re.sub(rf"[{NIQ}]", "", s)
@@ -498,7 +546,9 @@ def _rend_for(key):
     if key is None:
         return REND
     if key in RITE_KEYS:
-        return REND[:3] + REND[4:]  # not the prayers' tables
+        return REND[:3] + REND[4:5]  # not the prayers' tables
+    if key in KINGS_KEYS:
+        return REND[:4] + REND[5:]
     if key in PRAYER_KEYS:
         return REND[:4]
     return REND[:3] if key in MYTH_KEYS else REND[:2]
@@ -624,12 +674,14 @@ def _find_word(heb, hp):
     """The word of `heb` that begins the name `hp` (for the first-occurrence vocalization check). Brackets inside a word
     are ignored (`[לִיחְ]זִינָה`), and a word equal to the name's first word counts only where the name's other words follow
     (an unvocalized preposition `אל` before `אֵל הַסְּעָרָה` is not the name: fixed 2026-11-14, Round 8 run 5)."""
+    heb = re.sub(r"\{[^{}:]*: ?([^{}]*)\}", r"\1", heb)
     parts = [x for x in re.split(r"[\s־]+", strip_marks(hp)) if x]
     ws = [w for w in re.split(r"[\s־,.;:!?–—()]+", heb) if w]
+    same = lambda p, q: re.fullmatch("".join(re.escape(c) + "[יו]?" for c in q), p)  # the matres that _heb_has allows
     ps = [strip_marks(w.replace("[", "").replace("]", "")) for w in ws]
     for i, p in enumerate(ps):
         for k in range(0, 4):
-            if re.fullmatch(r"[ובלמהכש]{0,3}", p[:k]) and p[k:] == parts[0] and ps[i + 1:i + len(parts)] == parts[1:]:
+            if re.fullmatch(r"[ובלמהכש]{0,3}", p[:k]) and same(p[k:], parts[0]) and ps[i + 1:i + len(parts)] == parts[1:]:
                 return ws[i]
     return ""
 
@@ -978,7 +1030,7 @@ def cmd_data(key, a=None, b=None):
         gated = [why for hx, lx, why in rs_ if lx and re.search(lx, lt)]
         if gated:
             print("- GATES licensed here: " + "; ".join(gated))
-        if srcf and len(srcf.split()) >= 3:
+        if srcf and len(srcf.split()) >= 3 and "--blind" not in sys.argv:
             for rr, k2, l2, n2, h in _similar(key, r["label"], srcf, corpus, allh)[:5]:
                 print(f"- {'identical' if rr == 1.0 else f'similar {rr:.2f}'}: {k2} {l2} → {h}")
         print()
@@ -1132,6 +1184,9 @@ def cmd_selftest():
 
 
 # ---------------------------------------------------------------- composites
+NOT_WITNESS = {"HA": ("KBo 50.198",)}  # filed under the same CTH number, another text (Akkadian versions are skipped by lg="Akk")
+
+
 def cmd_comp_init(key, ms, a, b, sec):
     cth = UNITS[key][4]
     L = tlh_ms(cth, ms)
@@ -1170,7 +1225,7 @@ def cmd_comp_check(key):
         if found and " ".join(found) != r["text"] and not r["note"]:
             print(f"{r['label']}: text differs from {r['ms']} {r['mslines']} without a note\n    C: {r['text']}\n    T: {' '.join(found)}")
             bad += 1
-        for wtn in [x.strip() for x in r["wit"].split(";") if x.strip()]:
+        for wtn in [x.strip() for x in (r["wit"] + ";" + r["akk"]).split(";") if x.strip()]:
             st, _, lab = wtn.partition(":")
             hit = find_lines(cth, st.strip(), lab)
             if not hit:
@@ -1181,6 +1236,118 @@ def cmd_comp_check(key):
                 bad += 1
     print(f"{key}: {len(labs)} composite rows, {bad} problem(s)")
     return bad == 0
+
+
+_SIGN = re.compile(r"[-\s=.˽]+")
+
+
+def signs(text, keep_restored=True):
+    """A line's signs, normalized (accents and marks off); `keep_restored=False` drops what stands inside [ ]."""
+    if not keep_restored:
+        text = re.sub(r"\[[^\]]*\]", lambda m: " " if " " in m.group(0) else "-", "\u0000" + text)
+        text = re.sub(r"\u0000[^\[\]]*\]", "", text)  # a line that opens inside a break
+        text = re.sub(r"\[[^\]]*$", "", text).replace("\u0000", "")
+    t = flat(text).translate(_FOLD).replace("{", "-").replace("}", "-")
+    return [x for x in _SIGN.split(t) if x and x not in ("x", "¶") and not re.fullmatch(r"[()x.,?〈〉]+", x)]
+
+
+def comp_align(key):
+    """{(stem, line index): [row indices, the best first]} – every manuscript of the CTH folder against the composite."""
+    cth = UNITS[key][4]
+    R = read_comp(key)
+    S, own = [], []
+    for i, r in enumerate(R):
+        for x in signs(r["text"]):
+            S.append(x)
+            own.append(i)
+    out = {}
+    for f in sorted(glob.glob(os.path.join(SRC, "TLHdig", cth, "*.xml"))):
+        stem = os.path.basename(f)[:-4]
+        W, wown = [], []
+        L = tlh_ms(cth, stem)
+        for j, ln in enumerate(L):
+            if ln["lg"] == "Akk" or stem in NOT_WITNESS.get(key, ()):
+                continue
+            for x in signs(ln["text"]):
+                W.append(x)
+                wown.append(j)
+        hits = {}
+        for a, b, n in difflib.SequenceMatcher(None, S, W, autojunk=False).get_matching_blocks():
+            if n < 2:
+                continue
+            for k in range(n):
+                hits.setdefault(wown[b + k], {}).setdefault(own[a + k], 0)
+                hits[wown[b + k]][own[a + k]] += 1
+        for j, h in hits.items():
+            best = sorted(h, key=lambda i: (-h[i], i))
+            out[(stem, j)] = [i for i in best if i == best[0] or h[i] >= max(2, h[best[0]] / 3)]
+    return R, out
+
+
+def cmd_comp_wit(key, write=False):
+    cth = UNITS[key][4]
+    R, al = comp_align(key)
+    wit = {i: [] for i in range(len(R))}
+    lead = {(r["ms"], p.strip()) for r in R for p in r["mslines"].split(" + ")}
+    for (stem, j), rowsi in sorted(al.items(), key=lambda x: (x[0][0], x[0][1])):
+        ln = tlh_ms(cth, stem)[j]
+        if (stem, full_label(ln)) in lead:
+            continue
+        for i in rowsi:
+            wit[i].append(f"{stem}:{full_label(ln)}")
+    p = os.path.join(pdir(key), UNITS[key][3])
+    out, i = [], 0
+    for l in open(p, encoding="utf-8").read().split("\n"):
+        if l and not l.startswith("#") and not l.startswith("label\t"):
+            c = l.split("\t")
+            c += [""] * (7 - len(c))
+            c[5] = "; ".join(wit[i])
+            l = "\t".join(c).rstrip("\t") if len(c) > 7 and not "".join(c[7:]).strip() else "\t".join(c)
+            i += 1
+        out.append(l)
+    if write:
+        open(p, "w", encoding="utf-8").write("\n".join(out))
+    print(f"{key}: {sum(1 for i in wit if wit[i])} of {len(R)} rows have a witness" + (" (written)" if write else ""))
+
+
+def cmd_comp_score(key):
+    cth = UNITS[key][4]
+    R, al = comp_align(key)
+    secs = list(dict.fromkeys(r["sec"] for r in R))
+    last = {r["sec"]: i for i, r in enumerate(R)}
+    tab = {s: {} for s in secs}
+    for (stem, j), ri in al.items():
+        s = R[ri[0]]["sec"]
+        tab[s][stem] = tab[s].get(stem, 0) + len(signs(tlh_ms(cth, stem)[j]["text"], False))
+    for s in secs:
+        lead = ", ".join(dict.fromkeys(r["ms"] for r in R if r["sec"] == s))
+        best = sorted(tab[s].items(), key=lambda x: -x[1])
+        flag = "" if not best or best[0][0] == lead or tab[s].get(lead, 0) == best[0][1] else "  <-- not the fullest"
+        print(f"§{s}: lead {lead}{flag} | " + ", ".join(f"{a} {n}" for a, n in best[:5]))
+    print("\nRulings of the witnesses against the composite's §s:")
+    ends = set(last.values())
+    for stem in sorted({k[0] for k in al}):
+        extra, n = [], 0
+        for j, ln in enumerate(tlh_ms(cth, stem)):
+            if ln["par"] and (stem, j) in al:
+                n += 1
+                if not any(i in ends for i in al[(stem, j)]):
+                    extra.append(f"{full_label(ln)} (after {R[al[(stem, j)][0]]['label']})")
+        print(f"  {stem}: {n} aligned rulings; inside a § of ours: {', '.join(extra) or 'none'}")
+    print("\nSigns outside [ ] that no line beside the row has:")
+    bad = 0
+    for i, r in enumerate(R):
+        have = []
+        for p in r["mslines"].split(" + "):
+            have += [x for ln in find_lines(cth, r["ms"], p) for x in signs(ln["text"], False)]
+        for (stem, j), ri in al.items():
+            if i in ri or i - 1 in ri or i + 1 in ri:
+                have += signs(tlh_ms(cth, stem)[j]["text"], False)
+        miss = [x for x in signs(r["text"], False) if x not in have]
+        if miss:
+            bad += 1
+            print(f"  {r['label']}: {' '.join(miss)}   | {r['text']}")
+    print(f"{bad} row(s)")
 
 
 # ---------------------------------------------------------------- build
@@ -1282,6 +1449,10 @@ def main():
         return cmd_comp_init(*rest[:5])
     if cmd == "comp-check" and rest:
         sys.exit(0 if cmd_comp_check(rest[0]) else 1)
+    if cmd == "comp-wit" and rest:
+        return cmd_comp_wit(rest[0], "--write" in a)
+    if cmd == "comp-score" and rest:
+        return cmd_comp_score(rest[0])
     if cmd == "verify":
         sys.exit(0 if verify(rest, "--strict" in a) else 1)
     if cmd == "build":

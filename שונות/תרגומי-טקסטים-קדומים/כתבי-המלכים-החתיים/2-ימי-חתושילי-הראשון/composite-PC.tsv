@@ -1,0 +1,127 @@
+# The Palace Chronicle (CTH 8): our composite from TLHdig 0.3 (Round 12 run 3, 2026-12-23).
+# Lead: KBo 3.34 (the most preserved signs in every § it has, but §2: 90 against 93 in KUB 36.104, whose line ends are lost); where it is broken off, the copies that carry the text on: KBo 3.35 (§§7–8), KBo 13.45+ (§§9–10), KUB 36.104 (§§23–24, the end, and the colophon K).
+# A word that another copy preserves stands without brackets, and the note names the copy; [ ] = lost in every copy; what stands inside it is TLHdig's restoration.
+# Left out, too damaged (fewer than a quarter of the lines keep two whole words): KBo 3.34 I 32′–33′, II 43 – III 5′; KBo 13.45+ {1} 11′ – {2} 4′; KUB 31.38 Vs. (33 line ends); KBo 56.229.
+# §§: the rulings of the lead of each stretch, numbered through (ours: the editions number them otherwise). The end of KUB 36.104 (Rs. 3′–9′) belongs with the seating at the king's table (§§20–22) but its place after them is ours.
+label	sec	ms	ms_lines	text	witnesses	note	akk
+1.1	1	KBo 3.34	Vs. I 1	UM-MA LUGAL GAL-ma {URU}ku-uš-ša-ri A-BI LUGAL {NI[NDA}tu]-ni-in-ki	KBo 12.10+:{3} Vs. I 1	
+1.2	1	KBo 3.34	Vs. I 2	pa-aš-ši-la-an IṢ-BAT še pa-a-er ḪUR.SAG-i š[a-an-na-pí-l]i pa-aḫ-ḫu-ur	KBo 12.10+:{3} Vs. I 2; KUB 31.38:Vs.? 12′	
+1.3	1	KBo 3.34	Vs. I 3	pa-ri-er še {LÚ}NINDA.DÙ.DÙ ḫu-u-up-pí-er ku-i-⸢da⸣ [IṢ-BAT pa-aš-ši-l]a-an šal-li-in	KBo 12.10+:{3} Vs. I 3; KUB 36.104:Vs. 1′	
+1.4	1	KBo 3.34	Vs. I 4	ša-an ḫa-at-ta-an-ni-er ša-an ša-mi-[nu-er]	KBo 12.10+:{3} Vs. I 4; KUB 36.104:Vs. 2′	
+2.1	2	KBo 3.34	Vs. I 5	{m}pa-ap-pa-as {LÚ}u-ri-an-ni-iš e-eš-ta {⸢URU⸣}[ta-a-ru-u]k?-ki-ma	KBo 12.10+:{3} Vs. I 5; KUB 36.104:Vs. 3′	
+2.2	2	KBo 3.34	Vs. I 6	NINDA.ÉRIN{MEŠ} mar-nu-an-na ma-ra-ak-ta {NINDA}šar-r[u?-wa(-)	KBo 12.10+:{3} Vs. I 6; KUB 36.104:Vs. 4′; KUB 48.77:2′	
+2.3	2	KBo 3.34	Vs. I 7	{m}pa-ap-pa-na {LÚ}u-ri-an-ni-in ša-ra-a šar-te-er A-NA GAL m[ar-nu-a]n-da-aš	KBo 12.10+:{3} Vs. I 7; KUB 36.104:Vs. 5′; KUB 48.77:3′	šarter ANA GAL m‑: KUB 36.104 Vs. 5′
+2.4	2	KBo 3.34	Vs. I 8	MUN-an šu-uḫ-ḫa-a-er ša-na-aš-ta e-uk-ta {D[UG]}di-iš-šu-⸢um?-mi?-na⸣ [ ]	KBo 12.10+:{3} Vs. I 8; KUB 36.104:Vs. 6′; KUB 48.77:4′	end: KUB 36.104 Vs. 6′; KUB 48.77 4′: di-iš-šu-me-e[n-na]
+2.5	2	KBo 3.34	Vs. I 9	A-NA SAG.DU-ŠU tu-wa-⸢ar⸣-ni-er {URU}ḫa-at-tu-ši-ma ÉRIN{MEŠ}-aš ⸢wa⸣-al-ḫi	KBo 12.10+:{3} Vs. I 9; KUB 36.104:Vs. 7′; KUB 48.77:5′	end: KUB 36.104 Vs. 7′
+2.6	2	KBo 3.34	Vs. I 10	ma-ra-ak-ta {DUG}ša-ak-ka₄-a-an da-a-er nu A-NA [S]AG.DU-ŠU tu-w[a-ar-n]i-er	KBo 12.10+:{3} Vs. I 10; KUB 36.104:Vs. 8′; KUB 48.77:5′; KUB 48.77:6′	middle: KUB 36.104 Vs. 8′
+3.1	3	KBo 3.34	Vs. I 11	KUR ar-za-ú-i-ia {m}nu-un-nu LÚ {URU}ḫu-u-ur-ma e-eš-t[a] KÙ.BABBAR-i[a KÙ].SI₂₂	KBo 12.10+:{2} 3′; KUB 36.104:Vs. 9′	
+3.2	3	KBo 3.34	Vs. I 12	[n]a-at-ta ú-da-i ku-it ú-e-mi-ez-zi a-pa-aš-ša [pár]-na-aš-ša pí-⸢it-ta-ez-zi⸣	KBo 12.10+:{1+2} 1′/4′; KUB 36.104:Vs. 10′	
+3.3	3	KBo 3.34	Vs. I 13	ša-an LÚ {URU}ḫu-un-ta-ra-a i-ši-aḫ-ḫi-iš A-BI LUGAL I[Š-P]UR ša-an ša-ra-a	KBo 12.10+:{1+2} 2′/5′; KUB 36.104:Vs. 11′	
+3.4	3	KBo 3.34	Vs. I 14	ú-wa-te-er pé-di-iš-ši-ma {m}šar-ma-aš-šu-un ḫa-at-ra-et pa-iz-zi-ma-aš	KBo 12.10+:{1+2} 3′/6′; KUB 36.104:Vs. 12′	
+3.5	3	KBo 3.34	Vs. I 15	na-a-ú-i A-BI LUGAL LÚ˽ŠUKUR.KÙ.SI₂₂ IŠ-PUR {m}šar-ma-a-aš-šu-un {m}nu-un-nu-un-⸢na⸣	KBo 12.10+:{1+2} 4′/7′; KUB 36.104:Vs. 13′	
+3.6	3	KBo 3.34	Vs. I 16	ḪUR.SAG ta-ḫa-ia-i pé-ḫu-te-er nu-uš GU₄-li tu-ri-er {m}nu-un-nu-uš-ša	KBo 12.10+:{1+2} 5′/8′; KUB 36.104:Vs. 14′	
+3.7	3	KBo 3.34	Vs. I 17	{LÚ}ka-i-na-aš-ša-an e-ep-per ša-an {m}šar-ma-a-aš-šu-ú-i	KBo 12.10+:{1+2} 6′/9′; KUB 36.104:Vs. 15′	
+3.8	3	KBo 3.34	Vs. I 18	{m}nu-un-nu-ú-i-ia ša-ku-wa-aš-ma-〈aš〉 ḫu-e-ek-ta	KBo 12.10+:{1} 7′; KUB 36.104:Vs. 16′	
+4.1	4	KBo 3.34	Vs. I 19	ma-a-an lu-uk-ta-at nu A-BI LUGAL ḫal-za-iš ku-u-uš ar-ḫa ku-⸢iš⸣ pé-ḫu-te-et	KBo 12.10+:{1} 8′; KUB 36.104:Vs. 17′	
+4.2	4	KBo 3.34	Vs. I 20	TÚG-SÚ-NU {TÚG}iš-ḫi-al-še-me-et-ta ku-it na-at-ta eš-ḫa-[aš]-kán-ta	KBo 12.10+:{1} 9′; KUB 36.104:Vs. 18′	
+4.3	4	KBo 3.34	Vs. I 21	UM-MA {LÚ.MEŠ}ME-ŠE-DI še-ku-nu-uš-me-et an-da ne-e-an n[u] TÚG{ḪI.A}-uš ar-ḫa	KBo 12.10+:{1} 10′; KUB 36.104:Vs. 19′	
+4.4	4	KBo 3.34	Vs. I 22	na-i-er nu e-eš-ḫar LUGAL-uš! a-uš-ta UM-MA 〈{m}〉šar-ma-aš-šu {⸢D⸣}UTU-me-et	KBo 12.10+:{1} 11′	
+4.5	4	KBo 3.34	Vs. I 23	pa-i-mi na-a-ú-i u-uḫ-ḫi na-a-ú-i UM-MA ⸢LUGAL⸣-MA i-it ki-ma-az kar!-da ši-iš-ta		
+5.1	5	KBo 3.34	Vs. I 24	{URU}ḫa-aš-šu-i {m}ša-an-da-aš DUMU.É.GAL LÚ {U[RU]}ḫu-ur-ma e-eš-ta ḫur-la-aš-ša		
+5.2	5	KBo 3.34	Vs. I 25	⸢na-aḫ⸣-ta nu eš-ḫé pé-en-ni-iš A-BI L[UGAL] IŠ-PUR ša-a[n] ku-uk-ku-re-eš-ke-er	KBo 3.35:Vs. I 1′	
+6.1	6	KBo 3.34	Vs. I 26	[{m}ḫa]-ni-⸢i-iš⸣ {URU}ḫa-aš-šu-⸢an⸣ ḫar-⸢ta⸣ {m}e-wa-ri-ša-tu-ni-š[a] {〈LÚ〉}ZABAR.DAB e-eš-ta	KBo 3.35:Vs. I 2′	Ewarišatuni: KBo 3.35 Vs. I 2′
+6.2	6	KBo 3.34	Vs. I 27	[nu A-NA L]Ú? {URU}⸢uš-ša⸣ {[DUG}M]UD₄ GEŠTIN! pa-iš ma-a-an A-⸢BI⸣ LUGAL IŠ-ME UM-MA LUGAL-MA	KBo 12.11:3′; KBo 3.35:Vs. I 3′	the vessel of wine: KBo 3.35 Vs. I 3′
+6.3	6	KBo 3.34	Vs. I 28	[ ]x LUGAL-uš-ša ka-pa-zi-la-an pé-eḫ-ḫi	KBo 3.35:Vs. I 4′	KBo 3.35 Vs. I 4′
+6.4	6	KBo 3.34	Vs. I 29	[ ]-na ku-uk-ku-ri-iš-ke-er zi-ik-wa {UR[U} ]	KBo 3.35:Vs. I 5′	beginning and end: KBo 3.35 Vs. I 5′
+6.5	6	KBo 3.34	Vs. I 30	[ ] ⸢ú?-uš⸣-ke-ši		
+7.1	7	KBo 3.35	Vs. I 6′	[{m}iš-pu-taḫ]-⸢šu⸣-un {m}ki-le-en-ti-un-na A-ḪI LUGAL ⸢IŠ-ŠI-MA⸣	KBo 3.34:Vs. I 31′	end: KBo 3.34 Vs. I 31′
+7.2	7	KBo 3.35	Vs. I 7′	](-)še-er-ma LUGAL-i-ma a-ra-an-⸢da⸣-ti [		
+7.3	7	KBo 3.35	Vs. I 8′	ŠA] A-ḪI-IA ták-ka-ni-aš-ša-aš pár-ḫu-uš-šu-uš [		
+7.4	7	KBo 3.35	Vs. I 9′	ú-u]k BE-E-EL {GIŠ}TUKUL e-šu-un a-ap-pa-ma GA[L?	KBo 56.229:2′	
+7.5	7	KBo 3.35	Vs. I 10′	ki-iš-ḫa-ḫ]a-at a-ap-pa-ma LUGAL-uš DUMU-aš-ša-an pa-⸢a?⸣-[iš?		
+8.1	8	KBo 3.35	Vs. I 11′	[{m}a-aš]-ka-li-ia-aš-ma GAL DUMU.É.GAL e-eš-ta {m}ḫa-ap-ru-zi-š[a ]	KBo 13.45+:{1} 2′	‑kaliya‑: KBo 13.45+ {1} 2′
+8.2	8	KBo 3.35	Vs. I 12′	[{m}a-aš-ka-li-ia-a]n? ku-en-ner {m}iš-pu-taḫ-šu-uš GAL DUMU{MEŠ}.É.[GAL	KBo 13.45+:{1} 3′	
+8.3	8	KBo 3.35	Vs. I 13′	] LUGAL-i a-ar-ta {m}iš-pu-taḫ-šu-un ku-e[n-ner	KBo 13.45+:{1} 4′	
+8.4	8	KBo 3.35	Vs. I 14′	]x GAL ŠA GEŠTIN {m}ḫa-ap-ru-uz-zi-iš-ša x[	KBo 13.45+:{1} 5′	
+8.5	8	KBo 3.35	Vs. I 15′	[ ]x-ki ša-aš BA.ÚŠ nam-ma {m}na-ak-ki-li-az LÚ {URU}[ ]	KBo 13.45+:{1} 6′	end: KBo 13.45+ {1} 6′
+8.6	8	KBo 3.35	Vs. I 16′	GAL ŠA GEŠ]TIN ki-ša-at {m}ḫa-ap-ru-uz-zi-i[š-ša		
+9.1	9	KBo 13.45+	{1} 7′	[ap-p]é-ez-zi-an-na {m}ḫa-a[p-ru-zi-iš-ša		
+9.2	9	KBo 13.45+	{1} 8′	[ ]x-er {m}ḫu-ur-ri-li x x[		
+9.3	9	KBo 13.45+	{1} 9′	[ ]x an-ku ḫa-ad-da-tar-še-e[t		
+9.4	9	KBo 13.45+	{1} 10′	[ ]-ri-iš-ši-it nu tu-wa-a[r-		
+10.1	10	KBo 13.45+	{2} Vs. 5′	{m}ḫa-a[k-ki-pu-i-li(-)		
+10.2	10	KBo 13.45+	{2} Vs. 6′	ḫa-ra-⸢ap⸣-t[a?-ti		
+10.3	10	KBo 13.45+	{2} Vs. 7′	{LÚ}KAŠ₄!.E! pa-a-⸢iš ḫa-at⸣-x[		
+10.4	10	KBo 13.45+	{2} Vs. 8′	GI-it ku-iš-ki ḫa-zi-it ša-a[š?(-)		
+10.5	10	KBo 13.45+	{2} Vs. 9′	{m}ḫa-ki-pu-i-li-na ḫi-kán-ni ḫu-⸢iš⸣-nu-ut ša-an ⸢A?⸣-B[I?		
+10.6	10	KBo 13.45+	{2} Vs. 10′	ša-an {LÚ}AGRIG-ḫi-iš a!-pa-aš-ša kat-ta-wa-an-na-aš LÚ-e[š e-eš-ta]	KUB 31.38:Vs.? 15′; KUB 31.38:Vs.? 16′	
+11.1	11	KBo 3.34	Vs. II 1	{m}zi-di {LÚ}ZABAR.DAB e-eš-ta A-BI LUGAL {DUG}⸢ḫar⸣-ḫa-ra-a-an ⸢GEŠTIN-it⸣	KBo 13.45+:{2} Vs. 11′	
+11.2	11	KBo 3.34	Vs. II 2	A-NA {f}ḫi-iš-ta-i-ia-ra {m}ma-ra-at-ti-ia ma-ni-ia-aḫ-ḫi-iš	KBo 13.45+:{2} Vs. 12′	
+11.3	11	KBo 3.34	Vs. II 3	LUGAL-i SIG₅-an-ta-an GEŠTIN-an ḫi-in-kat-ta a-pé-e-da-aš-ša	KBo 13.45+:{2} Vs. 12′	
+11.4	11	KBo 3.34	Vs. II 4	ta-ma-in! GEŠTIN-an pí-i-e-er a-pa-a-aš-ša ú-et LUGAL-i te-et	KBo 13.45+:{2} Vs. 13′	
+11.5	11	KBo 3.34	Vs. II 5	na-at-ta a-pu-u-un GEŠTIN-an pí-i-e-er LUGAL-uš ku-in	KBo 13.45+:{2} Vs. 13′	
+11.6	11	KBo 3.34	Vs. II 6	a-uš-ta a-pa-a-aš-ša ú-et QA-TAM-MA IQ-BI ša-na-aš-ta!	KBo 13.45+:{2} Vs. 14′	
+11.7	11	KBo 3.34	Vs. II 7	ar-ḫa pé-e-ḫu-te-er ša-an e-eš-ši-ker ša-aš BA.ÚŠ	KBo 13.45+:{2} Vs. 14′; KBo 13.45+:{2} Vs. 15′	
+12.1	12	KBo 3.34	Vs. II 8	{m}a-aš-ga-li-ia-aš {URU}ḫu-ur-mi EN-aš e-eš-ta a-pa-a-aš-ša	KBo 13.45+:{2} Vs. 16′	
+12.2	12	KBo 3.34	Vs. II 9	ku-wa-at-ta ku-wa-at-ta LÚ-eš₁₇ e-eš-ta ša-na-aš-ta at-ti-mi	KBo 13.45+:{2} Vs. 16′; KBo 13.45+:{2} Vs. 17′	
+12.3	12	KBo 3.34	Vs. II 10	pa-ak-nu-er ša-an ar-nu-ut ša-an {URU}an-ku-i IR-DI	KBo 13.45+:{2} Vs. 17′	
+12.4	12	KBo 3.34	Vs. II 11	ša-an {URU}an-ku-i-pát {LÚ}AGRIG-an i-e-et šar-ku-uš LÚ-eš₁₇ e-eš-ta	KBo 13.45+:{2} Vs. 18′	
+12.5	12	KBo 3.34	Vs. II 12	a-ki-iš-ma-aš te-ep-ša-u-wa-an-ni {URU}ku-zu-ru-ú-i	KBo 13.45+:{2} Vs. 19′	
+12.6	12	KBo 3.34	Vs. II 13	ka-ak-ka₄-pu-uš ma-ra-ak-ta {URU}!an-ku-wa ka-ak-ka₄-pí-iš	KBo 13.45+:{2} Vs. 19′; KBo 13.45+:{2} Vs. 20′	
+12.7	12	KBo 3.34	Vs. II 14	ma-ak-la-an-te-eš	KBo 13.45+:{2} Vs. 20′	
+13.1	13	KBo 3.34	Vs. II 15	{m}iš-pu-da-aš-i-na-ra-aš {LÚ}ḫu-up-ra-la-aš e-eš-ta ša-an {m}a-aš-ka-li-ia-aš LÚ {URU}ḫu-ur-ma	KBo 13.45+:{2} Vs. 21′	
+13.2	13	KBo 3.34	Vs. II 16	da-a-aš ša-an I-NA {URU}u-taḫ-zu-mi {LÚ}ma-ni-aḫ-ḫa-tal-la-an i-e-et	KBo 13.45+:{2} Vs. 22′	
+13.3	13	KBo 3.34	Vs. II 17	ma-na-an-kán {m}a-aš-ka-li-ia-aš ku-i-en-zi ša-an A-NA ⸢É⸣ EN.NU.UN da-iš	KBo 13.45+:{2} Vs. 22′; KBo 13.45+:{2} Vs. 23′	
+13.4	13	KBo 3.34	Vs. II 18	{m}a-aš-ka-li-ma ud-da-a-⸢ar a⸣-ra-a-iš {m}iš-pu-ta-aš-i-na-ri-ma pí-i-er	KBo 13.45+:{2} Vs. 23′	
+13.5	13	KBo 3.34	Vs. II 19	ša-na-aš-ta IŠ-TU É EN.NU.UN tar-né-er ša-aš {m}a-aš-ki-li-pát ti-e-et	KBo 13.45+:{2} Vs. 24′; KUB 48.77:6′	
+13.6	13	KBo 3.34	Vs. II 20	mar-ša-an-za-wa zi-ik	KBo 13.45+:{2} Vs. 24′	
+14.1	14	KBo 3.34	Vs. II 21	⸢LUGAL⸣-un-wa-az me-ek-ki ḫa-li-iḫ-la-at-ti {D}!iš-pu-da-aš-i-na-ar-an LUGAL-uš da-a-aš	KBo 13.45+:{2} Vs. 25′	
+14.2	14	KBo 3.34	Vs. II 22	{m}šu-⸢up⸣-pí-u-ma-an {m}ma-ra-aš-ša-an-na UGULA 1! LI {LÚ.MEŠ}KUŠ₇ e-šer a-pu-u-na	KBo 13.45+:{2} Vs. 26′	
+14.3	14	KBo 3.34	Vs. II 23	{LÚ}u-ra-al-la-aš-ša-ma-an i-e-et iš-pa-an-ti la-aḫ-ḫé-mu-uš ḫu-eš-ke-ez-zi	KBo 13.45+:{2} Vs. 26′	
+14.4	14	KBo 3.34	Vs. II 24	ta! wa-aš-ta-uš ú-e-mi-er ku-i-da {m}šu-up-pí-um-ni {m}ma-ra-aš-ša-ia	KBo 13.45+:{2} Vs. 27′	
+14.5	14	KBo 3.34	Vs. II 25	{GIŠ}ŠÚ.A {LÚ}ŠU.I pár-ku i-e-er a-pu-u-un ú-ba-ti-ia-aš-ša-aš pé-ra-an a-še-šer		
+14.6	14	KBo 3.34	Vs. II 26	a-pu-u-un-na ú-ba!-ti-ia-aš-〈ša-aš〉 pé-ra-an a-še-šer		
+15.1	15	KBo 3.34	Vs. II 27	ta iš-pa-an-ti ḫal-zi-iš-ša-an-zi da-i-iš-ša-an ANŠE.KUR.RA-aš ku-i-da {LÚ.MEŠ}KUŠ₇		
+15.2	15	KBo 3.34	Vs. II 28	a-am-mi-ia-an-tu-uš-mu-uš nu-uš {m}iš-pu-ta-aš-i-na-ar-aš ma-ni-ia-aḫ-ḫe-eš-ke-ez-zi		
+15.3	15	KBo 3.34	Vs. II 29	GI-an {GIŠ}UMBIN ḫa-aš-ḫa-aš-šu-ar {GIŠ}TUKUL ap-pa-a-tar nu-uš a-pa-a-aš an-na-nu-ut!		
+15.4	15	KBo 3.34	Vs. II 30	ku-u-⸢un⸣ a-pa-aš an-na-nu-ut ku-u-uš-ša A-BI LUGAL A-NA {〈m〉}na-ak-ki-li-it		
+15.5	15	KBo 3.34	Vs. II 31	GAL {LÚ.MEŠ}SAGI pa-iš ku-u-uš {m}ḫu-uz-zi-i GAL {LÚ.MEŠ}NIMGIR		
+15.6	15	KBo 3.34	Vs. II 32	ku-u-uš {m}ki-iz-zu-i GAL {LÚ.MEŠ}ME-ŠE-DI pa-iš šu-uš ul-ke-eš-ša-ra-aḫ-ḫe-er		
+16.1	16	KBo 3.34	Vs. II 33	ma-a-an ⸢LUGAL⸣-wa-aš pé-ra-an ši-eš-kán-zi ku-iš ḫa-az-zi-iz-zi nu-uš-še GEŠTIN-an a-ku-wa-an-na pí-an-⸢zi⸣	KUB 36.104:Rs. 2′	
+16.2	16	KBo 3.34	Vs. II 34	e-az [LÚ{MEŠ} ÉRI]N LUGAL ku-iš na-at-ta-ma ḫa-az-zi-iz-zi nu-uš-še i-ia-al GAL-ri pí-an-zi		
+16.3	16	KBo 3.34	Vs. II 35	[dan-na-a]t-ta-an né-ku-ma-an-za ú-wa-a-tar pí-it-ta-ez-zi		
+17.1	17	KBo 3.34	Vs. II 36	[ ]x x ⸢A-BI⸣ LUGAL e-eš-ta ANŠE.KUR.RA-uš ⸢{URU}ḫu-pí-iḫ-šu⸣-i ar-ta		
+17.2	17	KBo 3.34	Vs. II 37	[ -š]i-in ⸢LÚ˽ŠUKUR⸣ [KÙ].SI₂₂ IŠ-PUR na-aš [a]n-da tu-uz-zi-ia pa-it		
+17.3	17	KBo 3.34	Vs. II 38	[ ]-ḫu-[ da?]-a-aš a-pé-e-ma-an n[a]-at-ta a-ú-er	KUB 31.38:Vs.? 17′; KUB 31.38:Vs.? 18′	
+17.4	17	KBo 3.34	Vs. II 39	[ ]x[ -a]n-te-eš ú-wa-te-er [nu-u]š-ma-aš iš-tar-ni-ik-ta-at		
+17.5	17	KBo 3.34	Vs. II 40	[ ]x ⸢{m}nu⸣-un-nu-un A-ḪI LÚ {[UR]U}pa-kum-ma-li-ia		
+17.6	17	KBo 3.34	Vs. II 41	[ ]x {⸢m⸣}ku-uḫ-še-iš [ma]r-ki-ia-ru		
+17.7	17	KBo 3.34	Vs. II 42	[ E]GIR-pa tu-[uz]-zi-ia pé-ḫu-te-er		
+18.1	18	KBo 3.34	Rs. III 6′	[ {URU}]⸢dur⸣-mi-it-ti-ma	KUB 31.38:Rs.? 8′	KUB 31.38 Rs.? 8′
+18.2	18	KBo 3.34	Rs. III 7′	a-ru-na-⸢aš⸣ [ a-ru]-⸢ni KU₆-un⸣ IṢ-BAT	KUB 31.38:Rs.? 9′	‑ni KU₆‑un: KUB 31.38 Rs.? 9′
+18.3	18	KBo 3.34	Rs. III 8′	A-BI LUGAL x[ ú-u]k na-a-ú-i	KUB 31.38:Rs.? 10′	ūk: KUB 31.38 Rs.? 10′
+18.4	18	KBo 3.34	Rs. III 9′	e-et-mi p[é- ] {[L]Ú}ka-i-ni [ma-ni]-ia-aḫ-ḫi-iš ša-aš BA.ÚŠ	KUB 31.38:Rs.? 11′; KUB 31.38:Rs.? 12′	kaini: KUB 31.38 Rs.? 11′
+19.1	19	KBo 3.34	Rs. III 10′	I-NA QA-TI A-BI [LUGAL		
+19.2	19	KBo 3.34	Rs. III 11′	{m}ta-az-zi-iš-[ ]-ni?		
+19.3	19	KBo 3.34	Rs. III 12′	ḫa-a-li-er ⸢nu 14⸣ [ d]a?-a-er	KUB 31.38:Rs.? 15′	nu 14: KUB 31.38 Rs.? 15′, KBo 12.11 2′
+19.4	19	KBo 3.34	Rs. III 13′	ḫal-zi-ia-ti-w[a ]x		
+19.5	19	KBo 3.34	Rs. III 14′	a-ru-uš-šu-mu-uš-š[a? ]x-ni up-pí-er [ ] i-da-lu ḫé-en-kán taḫ-iš-ker!	KBo 12.11:4′; KUB 31.38:Rs.? 17′	‑ni uppier: KUB 31.38 Rs.? 17′; idalu: KBo 12.11 4′
+20.1	20	KBo 3.34	Rs. III 15′	A-ḪI LUGAL A-NA˽P[A-NI L]UGAL ku-i-⸢e⸣-eš e-eš-kán-ta {m}[am]-mu-na	KBo 12.11:5′	
+20.2	20	KBo 3.34	Rs. III 16′	DUMU {URU}šu-uk-z[i-ia] a-ap-pa-an-na {m}pí-im-pí-ri-it [DUMU {UR]U}ni-na-aš-ša	KBo 12.11:6′; KBo 12.11:10′; KBo 56.229:3′; KBo 56.229:4′	
+20.3	20	KBo 3.34	Rs. III 17′	ki-i kar-di-i[a-aš-ša-a]š DUMU{MEŠ} e-eš-er nu-uš-ma-aš {[GIŠ]}ŠÚ.A	KBo 12.11:11′	
+20.4	20	KBo 3.34	Rs. III 18′	ki-it-ta {G[IŠ}BANŠ]UR-uš-ma-aš ki-it-ta		
+20.5	20	KBo 3.34	Rs. III 19′	{[GIŠ]}⸢za-lu-wa-ni-iš⸣-[ma-aš] ki-it-ta ḫa-pa-šu-uš {GIŠ}za-lu-[wa-n]i zi-kán-zi		
+21.1	21	KBo 3.34	Rs. III 20′	[ ] DUMU {URU}ús-sa ga-i-na-aš-ši-iš e-eš-ta		
+21.2	21	KBo 3.34	Rs. III 21′	[ ki-it-t]a {GIŠ}BANŠUR-⸢uš⸣-še ki-it-⸢ta⸣		
+21.3	21	KBo 3.34	Rs. III 22′	{[GI]Š}za-⸢lu-wa-ni-iš⸣-[ši] k[i-i]t-ta		
+22.1	22	KBo 3.34	Rs. III 23′	a-ap-pa-an-na {m}k[a?- ]x ⸢DUMU⸣ {URU}ḫ[u-u-pí-i]š-na A-ḪU-ŠU		
+22.2	22	KBo 3.34	Rs. III 24′	e-eš-ta {GIŠ}ŠÚ.A-š[i? ki-it-ta {GIŠ}B]ANŠUR-u[š]-še ki-it-ta		
+22.3	22	KBo 3.34	Rs. III 25′	{GIŠ}za-lu-wa-ni-iš-ši [ ki-it]-ta		
+23.1	23	KUB 36.104	Rs. 3′	pé-ra-a-na {LÚ}u-ri-⸢an⸣-[		
+23.2	23	KUB 36.104	Rs. 4′	⸢at⸣-ta-ma-ri [ ]x wa-x[		
+23.3	23	KUB 36.104	Rs. 5′	⸢za⸣-ḫur-ti-iš-⸢ši⸣ ki-⸢it⸣-ta {GIŠ}BANŠUR-u[š-ši		
+23.4	23	KUB 36.104	Rs. 6′	⸢a⸣-ri-ia-⸢al⸣-li-⸢ma⸣ a-⸢pé⸣-el-la a-p[é-e]l-⸢la⸣ [		
+24.1	24	KUB 36.104	Rs. 7′	{LÚ.MEŠ}DUGUD LÚ{MEŠ}˽ŠUKUR.ZABAR pé-ra-aš!-mi-it a-ša-an-zi še-e-r[a-		
+24.2	24	KUB 36.104	Rs. 8′	e-eš-zi {LÚ}u-ri-an-ni-⸢ma⸣ I-NA UD 3{KAM} 1 UDU IŠ-TU É.GAL ⸢da⸣-x[		
+24.3	24	KUB 36.104	Rs. 9′	[pá]r-⸢šu⸣-ur ⸢i⸣-iš-ša-an-zi ta {LÚ.MEŠ}DUGUD LÚ{MEŠ}˽ŠUKUR ḫa-p[a-a]š-*šu-uš* ⸢ma⸣-ni-ti(-)[		
+K.1	K	KUB 36.104	Rs. 10′	TIL.LA		
