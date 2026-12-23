@@ -208,3 +208,4 @@ Nor may the later Chinese cosmology speak in a line: no yin and yang, no "change
 用 is `בזה` only where it looks back to what was just said; "with, by means of" is `ב…`, `משתמשים ב…` · 艱 `בעת קושי` (never `בקושי`, "barely") · 以 of a companion `ועימה` · 大人否, 小人否 `לאיש … – …` · homographs vocalized or avoided: `בַּצֵּל`, `בָּרָמָה`, `הַבַּז`, `הדם שלהם`, `גדת הנהר`, `שׁוֹקוֹ`, `זְקָנוֹ`, `אבן ירקן`, `השגחה` (Providence) ·
 **a fact about ancient China in a note stands on the text, a commentary on disk, a dictionary or a bronze – or it goes.**
 虞 (an office, before a name; Zhouyi 3.3) `היערן` · 辰在 + day `והיום –` · 康 "rest" `מנוחה` (HG 3, MG 36) · 即 before a penalty or a place `ניגש אל`.
+小子: of oneself or of one person `הבן הקטן` (HE, HG, ZZ, MG; 17.2–3, 53.1), of men in a house's service `הצעירים` (W5 27, SP 38, MG 68) · 小臣 `משרתים זוטרים` · 邛 `לצער` · 引 `רב` (MG 3).
