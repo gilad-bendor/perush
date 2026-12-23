@@ -10,6 +10,46 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/pChester-Beatty-IV/`. T
 
 Labels, names, key terms, fixed strings, gates: `../renderings.md` §17.
 
+## CB1
+
+The recto, 6,1–11,15, 81 lines, drafted 2026-12-23 (one translator, three readings of their own; no independent review yet). The words of the sun were fixed together with AT1 and AT2 (project 27). The German was opened four times: after 6,1–8,6, 8,7–9,9, 9,10–11,7 and 11,8–11,15 were each on disk.
+
+### Decisions
+1. **`tjw` is the pronoun "you", not "yes".** §17.3's draft was `הֵן` for a *tjw* litany. The base has lemma 174900 (*ṯw*) after an adjective in *.wj*: `hru̯.wj tjw` "how content you are". So `מה שָׁלֵו אתה`, `מה חם אתה`, `מה טוב אתה`, `מה נאה אתה`, `מה תקיף אתה`, `מה קדוש אתה`; `הֵן` does not occur.
+2. nfr.wj tjw `מה טוב אתה` (the god is "the good one for all", 9,13), nfr.wj wbn=k `מה יפה זריחתך` (§17.4): the recorded split of nfr.
+3. ḥr-nb `כולם`, jr.t-nb.t `כל עין`, ẖ.t-nb.t `כל בטן`, bw-nb `כל אדם`, tmm `האנושות`: four idioms for "everyone", kept apart.
+4. pẖr "turn to" `פנה` (the corpus's `סבב` only in 8,8), ꜥnn "turn oneself back to" `שב`.
+5. 6,1–7,1 the participles are feminine: the flame on Re's brow, "her father" (6,7). mꜣꜥ.t is `אמת`, but in 9,7 (the mother of Amun) the goddess `מַאַת`.
+6. 6,13–7,1 "what is said is what happens to them, at once" (after the TLA; first drafted "said as a thing that happened").
+7. 7,11–7,12 "all say: yours are the strong and the weak" (after the TLA; first drafted "all say: we are yours").
+8. 8,11 "as he told the mountains" (with the TLA); "comes from heaven … to the mountains" in the parse.
+9. 10,5–10,6 "in the eyes of | the shores", 10,6–10,7 "bowing | when you rise", 11,6–11,7 "the provision of | every eye": sentences that run over the line end (after the TLA).
+10. 11,7–11,8 `šsp n=w | sjp.w` "a swoon (?) took them", with the TLA. 11,11 "who turns to the heart of one who says: why?".
+11. ẖsj `חלש` beside qnj `תקיף` (KG 1,6 `עלוב`), wsr `עשיר` / šwꜣ `רש`; šꜣ `ביצה` (7,7) / `מרעה` (11,12), by sense.
+12. psḏ is `זהר`, sḥḏ `האיר`, wbn `זרח`, ḫꜥi̯ `הופיע`, ḥtp `נח` (never `שקע`).
+
+### Fixed strings
+- `מה X אתה` (above); `מה יפה זריחתך` (11,8), `מה יפה זריחתך, רַא אדוני` (11,10, 11,12), `מה יפה זריחתך, רַא` (11,13, 11,15); `הוֹ הרועה היודע לרעות` (10,12–10,13, 11,6); `אהוב הוא` (8,7, 8,9, 9,1); `על צד־המערב`; `אין בטן ריקה מ־` (6,6, 7,13); `כמי שאינם` / `כמי שאיננו` (6,1, 11,5); `תזרח – והם חיים` (wbn=k ꜥnḫ=sn: 11,8 = AT1 G10); `בא הוא, בטוב, לכָּא של` (7,1, NH 14,11).
+
+### Proposals
+- mnj.w `רועה`, mnj `רעה`, mẖr `פרנסה`, ẖr.t `צורך`; ḏꜥr `דרש`; mnmn.t `מקנה`, ꜥw.t `צאן`, jḥ.w `בקר`, pꜣy.t-ḫnn.t `העף והנוחת`; ṯhb `דילג`, jbꜣ `רקד`; rnp.yt `צמחים רעננים`; jꜣd.t `שדות־מרעה`.
+- srf `חם`, hrw `שלו`, ꜥn `נאה`, wꜣḥ-jb `ארך־הלב`, ḫꜣḫ-jb `חיפזון־הלב`, ḏsr `קדוש`; ṯḥḥ `גל` / ṯḥḥ.wt `גילה`, hꜣy `הידד`; sdm `כחל`; mtn `גמל`, twn `גמול`; zẖꜣ.w-qd `צייר`; šmꜥ.w `נגן`, ḥs.w `זמר`.
+- bkꜣ `עיבר`, bštꜣ `התקומם`, ḫnj `נעל`, dmꜣ-pḏ.t `דורכת־הקשתות`, jtḥ-sšr `מושכת־החצים`, jwn.tj `איש־קשת`, mḥn.yt `המתפתלת`; pẖr-wr `הסובב־הגדול`, šn-wr `החוג־הגדול`; sbḫ `חבק`, sr `הכריז`, wpi̯ mꜣꜥ.t `שפט באמת`, ḥḏ-tꜣ `עם שחר`, snhsi̯ `העיר`, sfḫ `התיר`, wnḫ `לבש`, sḥḏ.w `הארות`.
+- Names: `מֶרְסֶחְמֶת`, `אִיוּסְעָאס`, `רֶנֶנוּטֶת`, `רֶפּוּת`, `חַרְאַחְתִּי`.
+
+### Key findings
+- The god is claimed as kin by those who have none: widows say "you are our husband", the little ones "our father, our mother" (7,13–8,1); the strong and the weak are his "as one crew", the rich like the poor "with one mouth" (7,12).
+- Sunlight is written as a medical prescription: a remedy for every eye, "truly proven", working at once, eye-paint, driving off cloud (9,2–9,3).
+- The night is questioned, not described: have you come from guiding the netherworld, did you lie down, conceived by Nut (9,3–9,5)?
+- 11,8 `wbn=k ꜥnḫ=sn` "you rise, they live" is letter for letter a sentence of the Great Hymn to the Aten (G10; G6 and G12 vary it), here said to Amun-Re.
+- The singer is a draughtsman with his arms on the harp; the price of the song is named: a good burial (7,2–7,4).
+- Bible, all shared motifs: the shepherd, the pasture and the water with a single speaker (11,12 / Ps 23:1–2; there no sun and no breath, here no dark valley and no table); the god who "seeks the hearts" (8,8 / 1 Chr 28:9); the open ear (8,5 / Ps 34:16); judgement at dawn (11,5 / Ps 101:8, Zeph 3:5); creation by the mouth (7,5–7,6 / Ps 33:6, 9: there the heavens, here people, animals and the gods); the question "have you come?" (9,3 / Job 38:16, where the god asks the man).
+
+### Open points
+- Gate bug: `חותמו` 8,11 (the seal; the base writes `ḫtj`, lemma 121690): license the חתם gate by `ḫtj` / tla121690. Passed for now by the entry's mark.
+- Not understood or doubtful: 8,10 the opening; 9,4 *ꜥw.tj.w* and *bkꜣ.tj*; 11,7 *jkn.w* "tombs"; 11,8 *sjp.w* "swoon"; 11,10 `jpt=n`; 11,15 `js n=j`.
+- 11,15 breaks off: its subject ("those two eyes") stands in column 12, left out by the rule.
+
 ## CB2
 
 The verso, v1,1–v7,2, 84 lines, drafted 2026-12-23 (one translator, three readings of their own; no independent review yet). The words shared with HR1–HR2 were fixed together with them; the German was opened after v1,1–v3,11 and after v3,11b–v7,2 were on disk.
