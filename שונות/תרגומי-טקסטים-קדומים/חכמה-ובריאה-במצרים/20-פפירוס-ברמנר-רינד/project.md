@@ -138,6 +138,139 @@ None open. The two false positives of 1,1–9,12 (`תֶּבֶּהּ`, `לשבת`
 - In a refrain text, read all copies before the first line: three pre-set refrains changed then, none after.
 - The TLA prints a sentence under the label of the line where the last one ended: shift by one when quoting it beside a line.
 
+## BR2 1–39 (the colophon of the priest Nesmin)
+
+### Scope
+41 labels, whole (one preposition restored, in 15-18). The date, about twenty priestly titles, the parents, the blessing on the three names, the curse on a foreigner who takes the
+scroll, the blessing on the reader who keeps the name. Files: `annotated-BR2.rtl.md`, `translation--intro-BR2.rtl.md`, the built `translation-BR2.rtl.md`.
+
+### Sources consulted
+The base (AED-TEI) with its lemmas and glosses; the TLA's German (`tr`), read once the parse was made, quoted in every entry. The corpus's renderings through `lexmap` and `grep`. No commentary is
+in the folder and none is cited; notes on the priesthood (the monthly phyles, the wab, the sistrum), on Alexander IV's posthumous dates and on Hu rest on common knowledge.
+
+### Decisions
+- **The frame of the titles:** `ḥm-nṯr-n-X` = `כוהן X,` (construct; the letters' `כוהן מונתו`), never `נביא` (the TLA's "Prophet" is the Greek title); ḥm-nṯr alone and ḥm-nṯr-tp.j with the article, `הכוהן (הראשון)`. An epithet follows
+  after a comma (`חד־הקרניים`, `גבה־הנוצות`), `ḥr.j-jb` = `אשר בתוך` (UN). wꜥb `הכוהן־הטהור` (KP, IP), jt-nṯr `אבי־האל` (AM, PH, LR), ḥꜣ.tj-ꜥ `הנגיד` (SI, SS; PH has `הרוזן`), sẖꜣ.w `סופר`, sꜣ "phyle" `משמרת`, jtn.w (= jdn.w) `סגן` (LR).
+- **ḫtm.t-nṯr** `אוצר־האל` ("what is sealed"), by sense; the note keeps the seal.
+- **26, 28**: the inserted `jpw`; 28 `jw jr=sn hi̯ rn jpw`: "as they descend – these names": apposition; the TLA adds "(with)".
+- **33–38**: every blessing word returns in the curse, so each lemma has one Hebrew in both (`מי־צינה`, `קטורת`, `קרני־האור`, `גופותיהם`, `המגילה הזאת`, `הנה, כל אדם`). hi̯ `ירד` three times (28, 32, 33).
+- **34 mnmn** transitive `טלטל` (`הזיז` is rmni̯'s; the TLA has "take away"). Nḥs `נוּבְּיָה`, Kš `כּוּשׁ`, Ḫꜣrw `חָארוּ` (AN): the lands, as the lemmas have them, not the peoples.
+- **35 jꜥb** `קיבץ` (BR1), not "bury": it is Ezekiel's own verb for the same thing (29:5).
+- **38 jri̯.n=f mn …** "who has made that … last": `עשה ש־`, so that jri̯ keeps one Hebrew in 38–39 (did, will do, did).
+
+### Open decisions for the user
+None.
+
+### Progress log
+- 2026-12-23: drafted in two saves; after 1–24 re-read against the bracket and the plene rules (two notes corrected). `fill` and `verify` after each.
+- (a) a script matched every base word to the פירוק and every Hebrew gloss to its line: clean. (b) `lexmap` / `grep` of every title word. (c) the built file read as one text; the intro's last sentence changed (it echoed Lev 24:19).
+- `build BR2`; `check_bible_quotes.py` clean; `verify BR2 --strict`: 2 problems, both gate false positives (below).
+
+### The text on its own terms
+- A scribe signs with everything he is: some twenty offices, and only then a name (3–19).
+- An office for the forgotten: "priest of the gods who have no priest" (15-18).
+- The scroll of the temple becomes a private book of the dead: the gods of the Songs (Osiris, Horus, Isis, Nephthys) are the gods he serves at Hu (11-12) and the witnesses of his name (25–26).
+- What a name needs: to be firm, to last, not to perish, "before Osiris" (25). The names themselves go down to the netherworld (28).
+- A priest's family hopes for what kings have (31).
+- The curse is the blessing undone word by word: water, incense, a son, the name, the sun (35–38). Nothing is said of the thief's life, only of his death.
+- The reader is paid in his own coin: "it shall be done for him likewise" (39). Reading the line fulfils it.
+
+### Key parallels
+Shared motifs, except the two names.
+- 35 "their corpses shall not be gathered" ↔ Ezek 29:5 `לֹא תֵאָסֵף וְלֹא תִקָּבֵץ` (said to Pharaoh), Jer 8:2: the same idiom, "gather" for bury.
+- 25 the name that will not perish, in the temple ↔ Isa 56:5 `שֵׁם עוֹלָם אֶתֶּן לוֹ אֲשֶׁר לֹא יִכָּרֵת`.
+- 37 the name not remembered on earth, no light ↔ Job 18:17, Ps 49:20. 36 the son who keeps the name ↔ 2 Sam 18:18.
+- 20-21 the father's name is built like `פּוֹטִי פֶרַע` (Gen 41:45), also a priest in Egypt. 34 `כּוּשׁ` [cognate], Gen 10:6. 1 `פַּרְעֹה` before the king's name ↔ Jer 44:30.
+
+### Lines shared with other texts
+None. The date's formula is BR1 1,2's; `m-ẖr.t-hrw n.t rꜥ-nb` §16.3's.
+
+### Proposals for the shared renderings
+ḥm-nṯr-n-X `כוהן X` (855724, 104940; NU2 1.13 `משרת־האל` for the finalization); sꜣ "phyle" `משמרת`; jtn.w / jdn.w `סגן`; jḥy.t (852592) `נגנת־המנענע`; ẖrd `ילד`; wꜣḥ (43010) of a name `מתמיד` (PH; ḏdi̯ is `מתמיד` too: synonyms); nn ski̯ (854552) `בלי אובדן`; stj.t (147910)
+`קרני־אור` (NU); mnmn (70710) transitive `טלטל`; rwj (93540) `הסיר`; ssn (144080) `נשם` (UN8); mnj (854513) `עגינה` (MR); qbḥ (160330) `מי־צינה`; ꜥbꜣ (36530) `אבן־הקורבן`; sbḫ.t (131970) `מבוא` (NU; IP 2,10 `אכסדרה`); wjꜣ (44020) `צי`.
+Names: Neferhotep `נֶפֶרְחֹתֶפּ`, Horus-pa-Re `חוֹרוּס־פָּרַא`, Benenet `בֶּנֶנֶת`, Asheru `אִישֶׁרוּ`, Hu `חוּ`, Hut-sekhem `חוּת־סֶחֶם`, Mehit `מֶחִית`; the parents `פֶּטֶ־אָמוֹן־נֶבּ־נֶסוּת־תָּאוִי`, `תָּא־שֶׁרִית־אֶן־תָּא־אִיחֶת` called `אִירֶתוּ־אֶרוּ`.
+
+### Gate reports
+- BR2 7: `אִיפֶּת־סוּת` (the form §16.2 fixes) trips the `איפה` gate: license `jpy-s,t` (Jp.t-s.wt, tla852580).
+- BR2 13: the name `מֶחִית` (Mḥy.t, tla852587) trips the `מחה` gate: license `Mḥy,t`.
+
+### Lessons for the guidelines
+- A curse built from the words of the blessing must be drafted with the blessing, one Hebrew per lemma, or the reversal disappears.
+
+## BR3 18,1–21,6 (the ritual of Bringing out Sokar)
+
+### Scope
+101 labels. Whole words restored only in 18,31 (n[hꜣj]s) and 19,32 ([wnn]=[t]). A title; 42 calls "O …" to the god (18,2–19,12); Isis's announcement and the names of Hathor, each with its deed
+(19,13–19,31); twelve greetings to Hathor by her towns (20,3–20,14); the lifting of the bark and the cries of the procession (20,15–21,4); two directions (21,5–21,6).
+**Numbering:** the TLA has no 20,1–20,2; 19,32 stands after 19,25, in two labels (`19,32a`, `19,32b`). Files: `annotated-BR3.rtl.md`, `translation--intro-BR3.rtl.md`, the built `translation-BR3.rtl.md`.
+
+### Sources consulted
+As BR2. Each litany was read whole and its table fixed before the entries were written; the TLA's German was read against the finished table.
+
+### Decisions
+**The litanies: one frame, one Hebrew per lemma**
+| Place | Frame | Fixed words |
+|---|---|---|
+| 18,2–19,12 | `הוֹ <epithet>!`; with mj `…, בוא אל X!` | nb-X `אדון X`; ꜥšꜣ `רב־`; ꜥꜣ- `גדול־`; ḫpr.w `צורות`; psḏ `זהר`, wbn `זרח`, ḥtp `נח`; srwḏ `חיזק`; snḏ `יראה`; štꜣ.yt `מקום־הסתר`; šps `נכבד` (BR1); m ẖr.t-nṯr `בחלקת־האל` |
+| 19,13–19,31 | `<deed>, בשמה זה, "X".`; pfy `בשמה ההוא` | jji̯.tj m-ḥtp `באה בנחת`; nb.t-X `גבירת X`; Nbw.t `הזהובה`; sḫm `שלט` |
+| 20,3–20,14 | `שלום לפנייך, חתחור, גבירת X! הָאֵלִים נוצרים אותו.` | mki̯ `נצר` (BR1); ḥn.wt `גברת` (nb.t is `גבירת`) |
+| 20,17–21,4 | `הוֹ, <call>!` (a comma where a sentence follows, none before an epithet) | ḥꜣbi `חגג`; ḏdi̯ `התמיד`; sꜣ-tꜣ `חסות־הארץ`; stp-sꜣ `פרישת־חסות` |
+- **Town names that are words are translated** where the ritual plays on them, as BR1 has `ראש־הבקר` and `שדה־הטורקיז`: Tp-jḥ.w `ראש־הבקר` (19,16–19,17 "heads cut off": the pun survives), Mfk `הטורקיז`, Jnb `החומה`,
+  š-dšr `האגם האדום`, Nh.t `השקמה`; the others are transcribed. The TLA's place names are in the apparatus.
+- **štꜣ.yt** `מקום־הסתר`, not a transcription: the title, 18,16, 18,27 and 19,10 turn on hiding. In 19,10 jmn and štꜣ share the root `סתר` (BR1's practice).
+- **18,1 n.t-ꜥ** `מנהג` (AM, AD, AN). **18,10 jḥ.tj** `גרון` (AM 14.7). **18,16 sšm** `צורת־התהלוכה` (AN 20.13).
+- **18,5 pẖr** passive `המוקף` (a split: pẖr is `סבב`). **18,25 kkw.t** starred and transcribed; `קיקיון` only in the apparatus (the plant is not certain).
+- **19,15 wp.t** `הקרניים` in the epithet nb.t-wp.t (with the TLA), `קדקוד` elsewhere. **19,30** the TLA's emendation (nfr.t for Wꜣḏ.t) followed: HC 24 has "the beautiful one in Imau".
+- **20,16 jji̯ nṯr** an infinitive heading a direction: `ביאת האל:`. **20,17, 20,20 ḥꜣbi** `חגג`, the verb of ḥꜣb "feast"; the TLA's "triumph" in the apparatus.
+- **21,3 ḥwi̯=⟨tw⟩ mnj.t** a wish (`יכו`), against the TLA's past; 21,4 ḥwi̯.n=f is the past that answers it.
+
+### Open decisions for the user
+None. Rare words, starred: kkw.t (18,25), ḥn (19,16).
+
+### Progress log
+- 2026-12-23: drafted in three saves (18,1–19,12; 19,13–19,31; 20,3–21,6), `fill`, `verify` and the quote check after each.
+- (a) the same script over the 101 lines: clean; the lines against the TLA: 18,9, 19,29, 20,16 (notes). (b) `lexmap` / `grep`: 19,14 pḫꜣ `הפריד` (BD 2). (c) the built file read as one text: `עד הָאִיר` vocalized (18,24).
+- `build BR3`; quotes clean; `verify BR3 --strict`: 2 problems, one gate false positive (below).
+
+### The text on its own terms
+- The whole event is one adverb, "out" (18,1): the hidden one comes out once a year.
+- A god is called by what he does, never by name: child and first-born, crowned king and weary dead, self-made and son (18,2–18,18).
+- "Come!" asks him back to his own house, by widening circles: the hidden place, the city, the house, the offerings, the houses (18,16–18,23).
+- The people "do not know him" (18,30): rḫ and rḫ.yt.
+- Deed and name are one: she is Sekhmet because she has power, Wadjet because she makes green (19,28–19,29). Hathor's rage and her beauty in one verb (19,29–19,30), as in the Heavenly Cow.
+- Birth and execution in one line: the egg, the cut heads (19,16), as in the Songs.
+- The bearers are sons carrying their father (20,15): a funeral that is a festival.
+- "I, Pharaoh" is said by a priest's son (20,24, 20,26).
+- Everyone on the road is sorted (21,1–21,4): the servant who follows is safe from Bastet's plague; the one the temple hates gets the mooring post in his neck.
+- "Come!" is answered: "he has come" (21,4, 21,6).
+
+### Key parallels
+Shared motifs, except the names and loanwords.
+- 18,1, 19,12 fixed words at the going out of the god, and his enemies fallen ↔ Num 10:35.
+- 20,15 the bearers ↔ 1 Chr 15:15. 18,30 the hidden god ↔ Isa 45:15 `אֵל מִסְתַּתֵּר`.
+- 21,1 "who puts the fear of him in the crooked of heart" ↔ Deut 2:25 `תֵּת פַּחְדְּךָ וְיִרְאָתְךָ`: the same phrase. 21,3 the peg ↔ Judg 4:21. 19,7 ↔ Ps 104:5. 20,21 ↔ Isa 49:23.
+- [cognate]: `יְאֹר` (19,13), `פַּרְעֹה` (20,26), `חָנֵס` (19,1).
+
+### Lines shared with other texts
+None whole. Epithets of BR1 kept: 18,2 ~ 16,15; 18,18, 20,28 = 16,21; 18,9 ~ 10,11; 18,21 ~ 6,2, 14,28; 21,6 = 17,12. 19,30 ~ HC 24. Inside the key: the two litanies; 18,4 ~ 18,12; 18,11 ~ 18,17.
+
+### Proposals for the shared renderings
+- **Sokar:** Skr (146890) `סוֹכַּר` ★; Skr-Wsjr (852610) `סוכר־אוסיריס`; štꜣ.yt (158440) `מקום־הסתר`; ḥnw `הַחֶנוּ`; mskt.t `מֶסְקְטֶת` (UN); wjꜣ-n-ḥḥ `צִי־אלפי־האלפים` (CH); 9-smr.w (853348) `תשעת הָרֵעִים`.
+- **Epithets:** pꜣw.tj `קדמון`; nb-ḥr.w (851771) `אדון־הפנים`; nb-snḏ (851375) `אדון־היראה`; wrd-jb (48310) `עייף־הלב` (BR1); gꜣḥ `יגע`; stni̯ `מוכתר`; sfj `תינוק` (nḫn is `פעוט` in BR1, `תינוק` in AN and IP: for the finalization); sjp.y `בודק`; nṯr.j `אֵלִי`, nṯr.jt `אֵלִית` (NU, CH).
+- **Hathor:** nb.t-wp.t (853330) `גבירת־הקרניים`; Nbw.t (81770) `הזהובה` (SI B270 `הזהב`); ḥn.wt `גברת`; Tꜣy.t (169440) `תָּאיִת` (NU, SI); Bꜣs.t (53640) `בָּאסְטֶת` (NU1; NF 9 `בַּסְטֶת`, for the finalization); Šsm.t (157450) `שֶׁסְמֶת`; Wꜣḏ.t `וָאגֶ׳ת`; Sḫm.t `סֶחְמֶת`; Nj.t `נֵית`.
+- **Words:** hꜣy noun (97780) `הידד`; ꜣḫꜣḫ `רענן` (AM); wꜣḏ causative sense `הוריק` (NH); qꜣb `כפל`; mn.w "endowments" `מתנות־הקבע`; smn `קבע`; pḫꜣ (61730) `הפריד`; swḥ.t (130630) `ביצה`; ḥn (106050) `*מי־השוליים*`; ḥsq (110200) `כרת`; smꜣ (134360) `קדקוד`; ḫnm (118230) `ריח` (with sṯj: synonyms); ḥꜣbi (103560) `חגג`;
+  snj tꜣ (136240) `נשק את הארץ`; sꜣ-tꜣ (126140) `חסות־הארץ`; stp-sꜣ (853352) `פרישת־חסות`; bsj `הכניס`; šdi̯ "recite" (854561) `קרא`; ḥꜣb "festival roll" (103410) `סדר־החג` (NU2); ḫḫ (120510) `צוואר`; mnj.t (70140) `יתד־עגינה` (SS); šsp.w-dḫn (851322) `מקהלת מכי־הקצב`.
+- **Places:** Jm.t `אִימֶת`, Jmꜣ.w `אִימָאוּ` (HC), Nꜥr.t `נַעֶרֶת`, Rʾ-ḥsꜣ.w `רֶא־חֶסָאוּ`, Wꜣwꜣ `וָאוָא`, Ḥtp.t `חֶתֶפֶּת`, Ḏd.t-ḥr.t `גֶ׳דֶת־העליונה`, pr-wr `פֶּר־וֶר`.
+
+### Gate reports
+- BR3 20,14, 21,5: `שש־עשרה` "sixteen" trips the `שש` gate: license the numeral `16` as `6` is.
+- **Labels:** fixed at the merge (2026-12-23): the TLA's two parts of line 19,32 are `19,32a`, `19,32b`; the three false positives above are licensed too.
+- 19,14: pḫꜣ was drafted `בוקע` (barred, root בקע); `מפריד` is the corpus's own word for the lemma (BD 2), so nothing is needed.
+
+### Lessons for the guidelines
+- In a ritual that plays on names, translate a place name that is an ordinary word: otherwise the text's own explanation of the name is lost.
+- A label with a bracket character must be compared by code point: U+2329 / U+232A turn into U+3008 / U+3009 when a tool normalizes the text.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
