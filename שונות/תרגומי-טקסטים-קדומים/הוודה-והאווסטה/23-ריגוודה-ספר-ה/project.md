@@ -156,5 +156,76 @@ quotation against `tr` / Jamison's file (Grassmann's glosses against `gra`), and
 **For the coordinator:** (1) *kīrí* is `הדל (?)` in 7.21.8a but `מזמר` in 7.97.10c, 7.98.7c, 7.100.4c, 2.12.6b: settle it together with *kīrín* 5.4.10a. (2) *prá* √*vac*
 is `נאמר` in 7.58.6a and 4.32.10a against `הכריז` elsewhere. (3) §11.56 still records the *prá* √*as* collision; add *ásta* `משכן`, *sám* √*i* 2 `קיבץ יחד`.
 
+## RV5.7–5.17 (part 2: Agni; the reaper 5.7, the smelter 5.9, the order 5.12, the support 5.15; the refrain F19; translator 1, Round 11 run 1)
+
+### Scope
+RV 5.7–5.17, 275 pādas (41 + 28 + 30 + 30 + 24 + 24 + 18 + 18 + 20 + 21 + 21), all drafted, reviewed in three passes, built.
+
+### Sources consulted
+Zurich text and morphology; Grassmann for the rare words; after drafting: `tr` (Griffith, Geldner, Renou) and Jamison's commentary V.7–V.17.
+Every quoted rank-3 wording was checked by script against `tr` / the file.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 5.9.7e = 10.7e = 16.5e = 17.5e (refrain) | `וֶהֱיֵה לנו במאבקים לגדילה!` | the §5.11 draft, *edhi* vocalized ("be", not "was"); **fixed string** |
+| 5.9.7b (= 5.23.2b) | `את העושר, (אתה) בעל־העוז, הבא!` | first copy for the next translator |
+| 5.7.5b | `זיעה בדרכים הם נוסכים` | the *servants* pour out sweat as an oblation (√*hu*; Jamison); the fire does not sweat |
+| 5.7.7ab | `כי הוא אכן את המדבר, את המיושב, / כמו קוצר קוצר – הבהמה,` | √*dā* "mow": a reaper and a grazing beast. **No barber and no shaving in the source**; *ā́kṣita* / *ákṣita* sandhi in the note |
+| 5.7.10ab | `כך אף את הכעס, (הוא) שאין לעצור (?), / את הבהמה הניתנת־ממך, לקח לו.` | Zurich: *adhríjas* nominative, *dade* 3rd person. Not "the poet's anger": for Jamison it is the enemy's, taken from him |
+| 5.7.10e *iṣáḥ* | `על הרענונים` | accusative plural (Zurich, Renou, Jamison); Geldner's name Iṣa rejected |
+| 5.8.2d *jaradvíṣ* | `מביא־הזקנה (?)` | "effecting old age" (Scarlatta, Jamison); "busy in the old wood" (Oldenberg, Geldner, Renou) in the note |
+| 5.8.3b *vívici* | `המבדיל` | as AB 7.6.3b, d, which quotes 5.8.3a for Agni Vivici |
+| 5.9.4b *hvāryā́ṇām* | `כמו בנם של המתעקלים` | snakes (Griffith), birds (Geldner), skittish horses (Jamison, from 6.2.8): not decided; *áhi* is absent, so no `נחש` |
+| 5.9.5de *dhmā́tar* | `נופח כמו נַפָּח, / הוא משחיז (את עצמו) כמו בנפיחה` | √*dham* `נפח`: the Hebrew keeps the figure |
+| 5.9.7a *abhī́ náraḥ* | `אל הגברים` | Zurich accusative, Griffith; Hoffmann, Renou, Jamison: nominative with a supplied verb |
+| 5.12 *r̥tá* | `סדר` in all seven places, *ánr̥ta* `אי־הסדר` | 5.12.2: four times in one stanza |
+| 5.12.3c *r̥tupā́* | `שומר־העונה` | √*pā* "protect" here (all translators, Jamison), against `שותה־בעונה` in 3.20.4b, 4.34.7c |
+| 5.12.6b | `ישרת את הסדר` | Zurich *sápāti*; the transmitted *sá pāti* ("he guards") in the note |
+| 5.15 √*dhr̥* | `מחזיק`, `החזיקו`, *dharúṇa* `בסיס`, *dhárman* `יסוד` | the root is one, the Hebrew two; said in the note |
+| 5.15.2d *ájāta* | `הלא־נולדים` | who they are is left open (gods / Jamison: fires or children to come) |
+| 5.15.3a *tanvàḥ* | `הגופים` | never `הגופות` (corpses) |
+| 5.16.4d *pári* √*bhū* | `סבבו, את התהילה` | Renou, as *paribhū́* 13.6b; "surpass" (Geldner, Griffith) needs a negation the line lacks |
+
+### Open decisions for the user
+- 5.17.2: whom the poet addresses as *vidharman* is unknown; `המשתרע (?)` follows 3.2.3a.
+- 5.7.5cd and 5.7.8 are cruxes in every translation; the lines are marked and the notes give the alternatives.
+
+### Progress log
+- Drafted 5.7 → 5.17. Pass (a): 5.12.2c (`(לא) בעוז ולא בכפילות`: without it the line said "by force, yes"), 5.8.3c, 4c, 7c (vocatives and *sá* with the
+  2nd person `אתה`), 5.12.1d. Pass (b), by script both ways: *ghr̥tápr̥ṣṭha* `בעל גב־החמאה`, *abhíṣṭi* `חסות`, *vājasā́tama* `הזוכה בפרס ביותר`
+  brought to Books 7, 2, 3, 4. Pass (c): the intros of 5.7, 5.8, 5.15 and the refrain's quotations.
+- `verify RV5.7-17 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- Work is an offering: the priests' sweat is poured like ghee (5.7.5).
+- Fire makes a home by destroying: it mows the waste, and is "a homestead even for Āyu" (5.7.6–7).
+- Order is water behind rock: "split open the many streams of order" (5.12.2). Order holds order up (5.15.2), and one keeps order by order (5.12.3).
+- Untruth has guardians and a nourishing source of its own, and they turn out to be yesterday's friends (5.12.4–5). Their words harm the speakers, with no judge.
+- Agni does Indra's deeds: born, he kills the Dasyus and the dark in one verb and finds cows, waters, sun (5.14.4).
+- The fire is a newborn, the ancient one, a lion ringed by priests, a mother, a thief who hides his track (5.15.3–5).
+- A name is explained by an act: he is churned out as "a great might", *so* they call him "son of might" (5.11.6).
+- The patrons are prayed for with the poets; the poets say plainly that they are "after goods" (5.10.3–6, 5.13.2, 5.16.5).
+
+### Key parallels
+Shared motifs of cultures that never met: the smith who blows the fire, Isa 54:16 (5.9.5d); the friend turned hostile, Ps 41:10 (5.12.5a); evil returned to its
+doer, Ps 7:17 (5.12.5c); fire as a servant and messenger, Ps 104:4 (5.8.6b); light and darkness, Gen 1:4, a divergence: divided there, killed here (5.14.4b).
+
+### Proposals for the shared renderings
+- **Refrain (F19 is free):** `utaidhi prtsu no vrdhe` → `וֶהֱיֵה לנו במאבקים לגדילה!` (5.9.7e, 10.7e, 16.5e, 17.5e).
+- **For the coordinator, outside my files:** AB 7.6.3c quotes RV 5.8.3a as `אותך, אַגְנִי, מפארים השבטים האנושיים`, with "ה 8.3 (?)" in its note. The reference is right; the
+  Rigveda's Hebrew is now `אליך, אַגְנִי, מתפללים השבטים האנושיים,` (√*īḍ* `התפלל אל`).
+- **New words:** *svéda* `זיעה`; *svájenya* `המולד־משלו (?)`; *svā́dana* `המטעים`; *ástatāti* `מקום־משכן`; √*dā* 2 `קצר`; *híriśmaśru* `זהוב־הזקן`; *suṣū́* `קלת־הלידה`;
+  *ápr̥ṇant* `שאינו ממלא`; *br̥hátketu* `רם־המשואה`; *ratnadhā́tama* `מעמיד־האוצרות ביותר`; *suyáj* `טוב־הזובח`; *ghr̥taśrī́* `שתפארתו חמאה מזוקקת`; *dharṇasí* `המחזיק־מעמד`;
+  *tvíṣi* `התלקחות`; *urujráyas* `רחב־השטח`; *codayánmati* `מדרבן־רעיון`; √*durgr̥bhīy* `קשה לתפיסה`; *dágdhar* `שורף`; *dhūmín* `עשן` (adj.); √*tur* `עבר על`;
+  *áśvarādhas* `שמתתו סוסים`; *vibhvāsáha* `הגובר על הגדולים (?)`; *ásammr̥ṣṭa* `לא־ממורק`; *sādhuyā́* `כראוי`; √*dhūrv* `הרע`; √*r̥jūy* `נהג ביושר`; *ghr̥táprasatta* `היושב בחמאה מזוקקת`;
+  *aṃhoyú* `מרחיק־המצוקה`; *saṃvát* `חבל־ארץ`; *dógha* `חליבה`; *vr̥ddháśocis* `שבערתו גדלה`; *tuviṣván* `רב־השאון`; *citráśocis* `מבהיק־הבערה`.
+- **Recorded splits:** *r̥tupā́* (above); √*mī* `השמיד` (5.7.4d) / `הפר`; √*śubh* transitive `ייפה` (5.10.4b) / `התנאה`; √*rī* middle `זרם` / `הזרים`; *śāká* `תמיכה` / `תומך`.
+  **Recorded collisions:** *tuviṣván* and *tuviṣvaṇás* `רב־השאון`; √*tur* and √*tr̥̄* `עבר`; √*rī* and √*sr̥* `זרם`.
+
+### Lessons for the guidelines
+- A preset "look for" can hold an image from another hymn (the barber): check the lemma before looking for the image.
+- One negation over a pair ("not by X nor by Y") needs both negations in Hebrew, or the first half turns into a claim.
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)
