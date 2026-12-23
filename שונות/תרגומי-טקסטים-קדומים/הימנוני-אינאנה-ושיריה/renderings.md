@@ -178,3 +178,8 @@ The proposals of `1-אנחדואנה/project.md` "Part 3" are binding as written
 32 of 516 lines changed; details in `3-שירי-דומוזי-ואינאנה/project.md` "Review R1". Binding from it: *mu-e-ši-*, *mu-e-da-*, *-u₈-da-* are second person
 (`אליך`, `עמך`; name the *-e-* in the **פירוק**); *šag₄ ki aĝ₂* `לב אוהב` (DIC 20, DID 5); `שַׁמְנוֹ` (*i₃-ni*), `מוֹשָׁבָהּ`, `דְּבָרָהּ` vocalized (the first two are traps now);
 a genitive after *-da* / *-ra* is `(איש) הפשתה …`, not a clause; a copula *-am₃* is `הוא` only where Hebrew needs it.
+
+### 5.9 Review R2 (DIZ BAL DIO DIF DIJ DIP DIR DIC1 DIB1 DID1; merged 2026-12-23)
+42 of 607 lines changed; details in `3-שירי-דומוזי-ואינאנה/project.md` "Review R2". Binding from it: *-dam* / *-e-dam* = what is about to be done (a future), not `הוא`;
+*mi₂ zid … i-i* `טיפוח נאמן יעלה` (IDA 190); *sig₉* `הניח` (DID1 11, IDA 196); *ĝiš₃ … du₃* `נטע` (never `תקע`); *mi₂ … dug₄* by sense: `בטיפוח דיבר / אמר` of speech, `טיפח` of food.
+Vocalized against a misreading (the first three are traps now): `מַזֶּה` (*su₃*), `בְּחֵן` (*ḫi-li*), `מִצֵּאת` (*e₃-ta*); `סָכָה`, `הִכְנִיסָה`, `כְּבֵדָהּ`, `הַשְּׂמֵחָה`, `בְּקוּמָהּ`.

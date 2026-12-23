@@ -228,6 +228,58 @@ By kind: person 6; tense / mood / voice 3; brackets 2; words added without `( )`
 - `inana_tools.py`: traps for `שמנו` (*i₃-ni*) and `מושבה` (*ki-tuš*); a check that quotation marks close within a song (four did not).
 - No false alarm of the tool was met.
 
+## Review R2 (DIZ BAL DIO DIF DIJ DIP DIR DIC1 DIB1 DID1)
+
+**Scope.** 607 entries, song by song. The passes made: (1) fidelity: `lines` for a whole song (DIZ: the transliteration in the file itself), our own reading of the chains, then the Hebrew with its bullets, then ETCSL's English;
+(2) consistency: `lexmap` over the ten keys, a script comparing every repeated line of the project's 22 songs (no difference left), and a script for near-identical lines in the whole folder (`rel` took more than two minutes
+for ten songs and was stopped after DIZ); (3) the `>` lines alone, read in sequence; (4) headers, notes, intros; scripts for quotation marks, brackets and ETCSL's quoted English.
+
+**Lines changed: 42 of 607**, and 4 more in R1's songs (one word, vocalized). Headers, notes or intros of all ten songs except DIO.
+
+| Key | `>` lines | Which |
+|---|---|---|
+| DIZ | 1 | B12 (person) |
+| BAL | 2 | 26 (vocalization), 34 (copula) |
+| DIO | 0 | – |
+| DIF | 3 | 1, 39 (person), 13 (case) |
+| DIJ | 1 | 8 (brackets) |
+| DIP | 11 | A1 (quotation mark), A5, A6 (gender), B6, B7 (person), B28 (word order), C1 (copula), C9, C16, C53 (vocalization), C26 (syntax) |
+| DIR | 3 | 7, 8 (person), C.8 (quotation mark) |
+| DIC1 | 4 | B13, D11 (vocalization), D13 (punctuation), D17 (quotation mark) |
+| DIB1 | 8 | 4 (omitted suffix), 17, 19 (vocalization), 44, 45, 52, 53 (brackets), 46 (wording) |
+| DID1 | 9 | 8 (copula), 14, 15 (mood, copula), 11 (consistency), 30, 31 (wording), 35, 42 (vocalization), 57 (syntax) |
+
+By kind: person / gender 9; copula, mood 5; brackets 5; omission 1; case, syntax, word order 4; wording, consistency 4; vocalization of ambiguous words 10; quotation marks and punctuation 4.
+
+**Notable fixes**
+- **DIZ B12** `בלבי נבחרת – לי – איש הלב אתה` → `בלבי בחרתי בך אני; איש הלב אתה`: *me-e* is "I", the one who chooses, and *-en* is "you", as in B11.
+- **DIF 1** `אתפעל` → `אתפעל עמך`: *-e-da-* passed over (R1's error). **DIF 39** `ישמח (בך)` → `ישמח לו`: *-n-ši-* is third person. **DIF 13** `הָאֵכּוּר – מים אזה (בו)` → `בָּאֵכּוּר – מים אזה` (*-a*).
+- **DIP B6, B7** `[…] אותה`, `[אומר] אותה` → `[…]`, `[אומר]`: *-b-* does not refer to a person. **DIP A5, A6** feminine, as the "I" of A2 and A7. **DIP C26** `שמן חלבם טוב הוא` → `שמנם וחלבם טובים`: two nouns side by side, as in C53.
+- **DIR 7–8** `אני` → `את`: they continue the pair "maiden" / "Inana" of 1–6 inside the same speech; when she speaks of herself the ending is on the title and the name (9, 16).
+- **DIB1 4** `את הכבד להאיר` → `את כְּבֵדָהּ להאיר`: *-bi*, the liver of the stall. **DIB1 44, 45, 52, 53** `אחרי ש[רכב]` → `אחרי [שרכב]`: no bracket inside a word. **DIB1 46** `[תקע]` → `[נטע]`: *du₃* "erect, plant"; `תקע` is coarse in today's Hebrew.
+- **DID1 14–15** `היום אשר בו עין בוחנת ובוחנת את המשכב הוא`, `היום אשר בו האדון *בטיפוח ינהג* הוא` → `… עין תבחן ותבחן את המשכב`, `… האדון *טיפוח נאמן יעלה*`: *-dam* is what is about to be done, not `הוא`; the second is
+  the phrase of IDA 190 (*mi₂ zid … i-i*). **DID1 8** the same `הוא` removed. **DID1 11** `תקע` → `הניח` (*sig₉*, as IDA 196). **DID1 30–31** `(לבוא)` added: she calls him to the bed; the line read as if she turned to it.
+  **DID1 57** `בפרדס … יינשאו` → `הפרדס … יישא`: *pu₂-kiri₆* has no locative, and `יינשאו` reads "will marry".
+- Words that read as others without vowels: `מזה` ("from this"), `בקומה` ("upright"), `השמחה` ("the joy"), `סכה` ("a pin"), `מושבה`, `הכניסה` ("the entrance"), `מצאת` ("you found"), `בחן` ("tested") → vocalized. `בְּחֵן` also in R1's songs: **DIA 7, 8, DID 9, DIE 3**.
+- *Quotation marks:* DIP A1, DIR C.8 opened; DIC1 closed at D17, the last prohibition whose verb is clear. No song has an odd number now.
+- *Claims the lines do not carry, removed or marked as ours:* DIF 37 (the listener "knew" what would happen to Dumuzid), DIF header (she "brings" him to the temple); DIJ 19 (whoever becomes *en* becomes Dumuzid); DIP B22 ("virginity"), B26 ("a question about the
+  harvest"), C54; DIR 24, 28 ("a town girl"), B.8 (Dumuzid's death); DIC1 C18 ("her first prayer"), D24 (the evening star); DIB1 2, 20, 24, 47, 58; DID1 14 (a check that all is "proper"), 34. The header of DID1 said that she embraces him, the line that he embraces her:
+  the verb does not mark it, and the header and note now say so.
+
+**Decisions settled**
+- 13: indicative in DIF 14–16. 15: C7 `היכנס אליי`; C12 `אשכיבך`, the same chain as C11 (*mu-e-…-en*). 16: *la-ba-ni-ib-gu₇* ḫamṭu (D7, D9 and D13 have the *marû* ending), D21 stays open.
+- 17: DIP B31, the copula *-kam*: a statement, not a command. 18: `שדה השמים`, beside `ספינת השמים` (B20), and C9 "she", marked in the note. 19: "you" in DIR 7–8 (above).
+- 22: "she spreads for him": *mu-un-na-* is "to him" in 30–32 too. 21, first half: `אִילוּ … משמיעה` in DIB1: the subject is the ewe, as ETCSL has it. IDA's decision 8: the note of DID1 11 corrected (the rushes, not the bed, are purified with cedar).
+- *mi₂ … dug₄* is a split by sense: `בטיפוח דיבר / אמר` of speech (DIA, DIF 4, 35), `טיפח` where the gloss has *likanniam* and the object is food (DIC1).
+
+**Open points**
+- 12: DIO 11 ("womb", "mother", to a man?): the signs are clear, the addressee is not. 14: DIJ: what joins the mourning, the en-ship and the singers is our reading; *nu-u₆-di* as before. 20: *ga-ga-ĝu₁₀*: no second occurrence in the folder.
+- 21, second half: DIB1 55–56 stay obscure. DIB1 11–14 *ga-me-ši-*: we read *-ši-* "to it"; a hidden *-e-* ("for you") cannot be excluded.
+- DIR 20–28 *du₅-mu-u₅-zu*: the sign *-u₅-* before the root is unexplained. DID1 16 *ze₂-eĝ₃-ĝa₂-a*: imperative (with 17) or "to give". DID1 18–32: the asking and spreading woman is not named.
+- DID1 70: who embraces whom; IDA 199–200 has "she embraced him".
+- **For the other reviewers:** `מזה` for *sud / su₃* "sprinkles" stands unvocalized in INC 48 and IDA 78, 186: it reads "from this" (`מַזֶּה` here). `מצאת אוּתוּ` in Grain and Sheep 187 has the trap of DID1 42.
+- **For the tool:** traps worth adding: `מזה` (*su₃ / sud*), `בחן` (*ḫi-li*), `מצאת` (*e₃-ta*). `rel` over a whole song is too slow to use as a pass.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 

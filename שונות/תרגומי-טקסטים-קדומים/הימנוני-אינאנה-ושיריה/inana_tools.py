@@ -104,6 +104,9 @@ RESERVED_I = {
     B + P + r'(ציון|משכן|משכנות|משכנך|משכנותיך|הדום)' + E: [],
 }
 TRAPS_I = {
+    'מזה': ('*su₃* / *sud* "sprinkle" (מַזֶּה; unvocalized "from this")', r'su₃|sud'),
+    'בחן': ('*ḫi-li* (בְּחֵן; unvocalized "tested")', r'ḫi-li'),
+    'מצאת': ('*e₃-ta* (מִצֵּאת; unvocalized "you found")', r'e₃'),
     'שמנו': ('*i₃-ni* (שַׁמְנוֹ; unvocalized "they grew fat")', r'i₃'),
     'מושבה': ('*ki-tuš* (מוֹשָׁבָהּ; unvocalized "a colony")', r'ki-|tuš|dur₂'),
     'שרא': ('Šara (שַׁרָא)', r'šara₂?'),
