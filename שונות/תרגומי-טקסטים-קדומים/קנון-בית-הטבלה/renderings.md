@@ -309,7 +309,7 @@ Coordinator: 25 – the workarounds stand (EB 174 `תוף` for *ub*; NG 113–11
   `רשע` (= Gudea); *zid-du* `הנאמן`; *bar ak* `הפריד` (`הבדיל` reserved); *kun₄* `מדרגה`; *a-sal-bar* `אַסַלְבָּר`; *dub-la₂*
   `מגדל־שער`; *ĝiš nu-kuš₂-u₃* `צירי־הדלת`; *suḫub₄* `מנעול`; *umbin* `טופר`; *er₉* `עצום`; *muš₃* `*במה*`; *unken* `אספה`;
   *ĝiš-bur₂* `פח`; *a-ĝi₆* `גל`; *i-si-iš* `יללה` (`מספד` reserved); *ma₅* `כתש`; *ni₁₀* `החזיר`; *e₂-gi₄-a* `כלה`; *gi-dur kud*
-  `כריתת פתיל־הקנה`; *mi₂ zid dug₄* `טיפוח נאמן`; *ni₂ silim-eš₂ e* `את עצמו, כשלם, משבח` (= Anzud); *kindagal* `גַּלָּב`;
+  `כריתת פתיל־הקנה`; *mi₂ zid dug₄* `טיפוח נאמן`; *ni₂ silim-eš₂ e* `על עצמו "בריא!" אמר` (2026-12-23, §7; `שיבח` is *iri … me*'s: NG 62, Anzud 97); *kindagal* `גַּלָּב`;
   *gal₅-la₂* `גַּלָּה`; *im nam-til₃* `טיט החיים`; *ḫuĝ* (calm) `השקיט`; *luḫ* `רחץ`; *udu-i₃* `כבש־שמן`; *igištu* `*מגוננת*`.
   Names: Elam `עֵילָם`, Subir `שׁוּבִּיר`, Lullubi `לוּלוּבִּי`, Gibil `גִּיבִּיל`, Nungal `נוּנְגַּל`, Nin-egala `נִין־אֵגַלָּה`, Birtum
   `בִּירְתּוּם`, Ig-alim `אִיגְאַלִים`, Ninḫarana `נִין־חַרַנָּה`, Nezila `נֵזִילָה`, Nindimgul `נִין־דִּימְגּוּל`.
@@ -341,4 +341,8 @@ Coordinator: 25 – the workarounds stand (EB 174 `תוף` for *ub*; NG 113–11
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *ni₂ te-en* `צינן את עצמו` (was `הצטנן`, which also reads "caught a cold"; the laments and Gudea had it): EL 76, SA 33; *te-en* of the heart: IB 39 `נשגב הוא מִלְּצַנְּנוֹ` (was `צינונו נשגב הוא`), IB 41 `זעף שאינו מצטנן` (was `הזועפת שאינה מצטננת`). `הצטנן` stays only for a heart, anger or food that cools.
 - *nitalam* `בן־זוג` / `בת־זוג` (was `איש` / `אשה`; the Inana songs, Enmerkar, the Death of Ur-Namma, the proverbs): EL 156, IB 111, LA 37, 99, NG 85, SA 82; and so *dam* `בעל` (was `בן־זוג`): IB 55, 142, EN 34, LB 16.
-- *nesaĝ* `ביכורים` (was `ראשית`, which alone reads "first of all"): EB 61, LA 62, EN 90, 115, NI 22; *maš₂-anše* `בהמות` (was `חיות`): EL 130; *muš₃* of a temple's ground `מתחם` (was `מראה`; the Temple Hymns): NG 29, NI 39 (KH 13, 14, 26 keep `*מראה*`; EL 138 is a face); *silim*, a greeting, `שלום` (was `בריא`): EB 65, 166, IB 151.
+- *nesaĝ* `ביכורים` (was `ראשית`, which alone reads "first of all"): EB 61, LA 62, EN 90, 115, NI 22; *maš₂-anše* `בהמות` (was `חיות`): EL 130; *muš₃* of a temple's ground `מתחם` (was `מראה`; the Temple Hymns): NG 29, NI 39 (KH 13, 14, 26 keep `*מראה*`; EL 138 is a face); *silim*, a greeting, `שלום` (was `בריא`): EB 65, IB 151 (EB 166 is self-praise, not a greeting: back to `בריא`, §7).
+
+## 7. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62): NG 63 (was `את עצמה, כשלמה, משבחת`), EB 166 (was `"שלום!"`: it opens a self-praise, as Enki and the World Order 61, 87).

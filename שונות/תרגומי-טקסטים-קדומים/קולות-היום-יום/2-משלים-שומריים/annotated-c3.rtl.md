@@ -1666,8 +1666,8 @@
 
 ### A244
 `en-na-bi-še₃-am₃ ka silim šum₂-ma`
-> כל עוד – המתהללים בפה –
-- **פירוק:** `en-na-bi-še₃-am₃` "עד אשר, כל עוד"; `ka silim šum₂-ma` – *ka silim šum₂* "לתת פה (של) שלום" – להתהלל.
+> כל עוד – הנותנים "בריא!" בפה –
+- **פירוק:** `en-na-bi-še₃-am₃` "עד אשר, כל עוד"; `ka silim šum₂-ma` – *ka silim šum₂* "לתת בפה 'בריא!'" – להתהלל (*silim-eš₂ dug₄* `אמר "בריא!"`; שולגי D 170 `לאומרי "בריא!" בפה`).
 - **תרגומים:** ETCSL: "As long as the boasters haven't departed," – כמונו.
 
 ### A245

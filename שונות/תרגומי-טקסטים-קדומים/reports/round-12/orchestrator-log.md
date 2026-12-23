@@ -40,3 +40,4 @@ No run of this round waits for the user's approval.
 - 2026-12-23 18:55 UTC: the lead pointed the 73 imperatives that batch V had left bare (they read as a past).
 - 2026-12-23 19:05 UTC: the Vedic verifier read `renderings.md` again at every line: slow, and it crashed when the lead edited that file during a run. The table is now read once per run (`vedic_tools.py`, `_table`): 43 s for the whole corpus, 0 problems. Rule: no edit of a renderings file while its verifier runs.
 - 2026-12-23 18:57 UTC: run 5 done; no question for the user; its split table and the 28 lines no one read after the reviews go to batch A, launched in its slot. A 5-hour `allowed_warning` (reset 20:20 UTC). Only run 4 is left of the runs.
+- 2026-12-23 19:08 UTC: batch S done and accepted: 43 lines (Sumerian 23, Hittite 20), each read by the lead beside its old form; the twelve undoubled lines read independently (10 stand, 2 changed). Its three judgement calls stand. Run 4 may use two agents.

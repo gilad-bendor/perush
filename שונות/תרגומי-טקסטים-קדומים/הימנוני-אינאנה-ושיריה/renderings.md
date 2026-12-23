@@ -15,7 +15,7 @@ Inana אִינַנָּה ★; An אַן ★; Utu אוּתוּ ★; Nanna נַנ�
 Enlil אֶנְלִיל (Emesal *mu-ul-lil₂*: מוּלִּיל, as in Enlil and Ninlil); Ninlil נִינְלִיל; Nunamnir נוּנַמְנִיר; Enki אֶנְקִי; Nudimmud נוּדִימּוּד;
 Iškur אִישְׁכּוּר; the Anuna הָאֲנוּנָּה; Ninsiana נִינְסִיאַנָּה; Dilibad (*{mul}dili-bad*) דִּילִיבַּד; Ninegala נִין־אֵגַלָּה; Šakkan שַׁכַּן ★; Gibil גִּיבִּיל.
 **The lovers' circle:** Dumuzid דּוּמוּזִי; Ama-ušumgal-ana אַמָא־אוּשׁוּמְגַּל־אַנָּה (Dumuzid's name); Ušumgal-ana אוּשׁוּמְגַּל־אַנָּה; Ama-ušum(gal)
-אַמָא־אוּשׁוּם / אַמָא־אוּשׁוּמְגַּל; Dumuzid-abzu דּוּמוּזִי־אַבְּזוּ (in TH a goddess); Durtur דּוּרְטוּר (his mother); Ĝeštin-ana גֶּשְׁטִינַנָּה (his
+אַמָא־אוּשׁוּם / אַמָא־אוּשׁוּמְגַּל; Dumuzid-abzu דּוּמוּזִי־אַבְּזוּ (in TH a goddess); Durtur דּוּרְטוּר (his mother); Ĝeštin-ana גֶּשְׁתִּין־אַנָּה (his
 sister); Enkimdu אֶנְקִימְדּוּ; Ninšubur נִינְשׁוּבּוּר; Bau בָּאוּ ★; Ningikuga נִינְגִּיקוּגָה; Lugalbanda, Ninsumun לוּגַלְבַּנְדָּה, נִינְסוּן; Iddin-Dagan
 אִידִּין־דָּגָן ★; Enheduana אֶנְחֶדּוּאַנָּה; Šulgi שׁוּלְגִּי; Ebiḫ אֶבִּיחַ ★.
 **Cities:** Eridug אֶרִידוּ; Nibru נִיפּוּר; Tummal תּוּמַּל; Keš כֵּשׁ ★; Urim אוּר ★; Kuara כּוּאַרָה; Ki-abrig קִי־אַבְּרִיג; Gaeš גַּאֵשׁ; Larsam לַרְסָה;
@@ -200,3 +200,8 @@ Coordinator: the house that is addressed is masculine, but a relative clause on 
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *ni₂ te-en* `צינן את עצמו` (was `הצטנן`, which also reads "caught a cold"; the laments and Gudea had it); the reduplicated marû stem is not doubled in Hebrew: TH 429, 459, IDA 103.
 - *tuku* of a wife `נשא` / `נישא` (was `קנה`; the laws, Enki and Ninḫursaĝa), without a footnote: INC 135, ENK 12, 16, 20, 23, 34; *dam* `בעל` (not `בן־זוג`, *nitalam*'s): TH 233. Confirmed for every corpus: *nitalam* / *mu-ud-na* `בן־זוג` / `בת־זוג`, *nesaĝ* `ביכורים`, *muš₃* `מתחם` (a temple's ground) / `מראה` (a face), *silim* (a greeting) `שלום`. *šen* `קלחת` stays for the vessel of the bath (`דּוּד` cooks; `דוד` in a love song reads "beloved").
+
+## 7. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62): DIP A27, B14, B16 (were `כשלם … משבח`).
+- Ĝeštin-ana `גֶּשְׁתִּין־אַנָּה` (was `גֶּשְׁטִינַנָּה`, the Akkadian hymns' form): DIC1 D12, DII 15, DIJ 7.

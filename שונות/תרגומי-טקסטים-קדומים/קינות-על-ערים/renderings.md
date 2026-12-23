@@ -157,3 +157,9 @@ The fixed strings of each text stand in its `project.md` ("Repeated strings"). T
 - *suḫ* "tear out, pull": `נעקר` of a building's ornament (LER A44, starred), `נבחר` in *me-bi me-ta suḫ* "chosen from among the *me*" (LNI 220).
 - *kud* `גדע` (`כרת` is kept for a covenant); *sud* of years `ארך`, of place `רחק`; *sed₄* `צָנַן` / `צינן` (`הצטנן` reads "caught a cold"); *ki-ulutim₂* `מקום ההולדת`.
 - **Grammar:** a line-final *-a-am₃* is a plain past. *ba-ra-* with a verb of motion is "out of", before *zu* and *pad₃* the emphatic negation `בַּל`. *ḫe₂-* + *ḫamṭu* affirms (`אכן`), *ḫe₂-* + *marû* wishes, unless a negative twin shows a statement (LER C8 / C33). *-b-* is the people, the house or the enemy, never the lord.
+
+## 13. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *šu-bi … gi₄* "requite" `גמול השיב` (was `את ידה השיב`, `את ידו ישיב`, which read "drew back his hand"; Šulgi D): LNI 95, 153.
+- *ud-gin₇* beside "shine" `כאור־יום` (was `כיום`, "nowadays"; Lugal-e 514), and *kar₂-kar₂* once, `להבהיק`: LNI 165, 201.
+- Read again after the undoubling of 2026-12-23, and confirmed: LNI 110, 118, 214, 221, LER A7, A8.

@@ -1233,8 +1233,8 @@
 
 ### D2.4
 `GAL DUB.SAR{MEŠ} GIŠ nam-ma-ia-wa-aš-ši`
-> שַׂר סופרי העץ, ועוד לו
-- **פירוק:** `GAL` – GAL "chief" ("שַׂר"); `DUB.SAR{MEŠ}` – DUB.SAR "scribe", pl. ("סופרי"); `GIŠ` – GIŠ "wood" ("העץ"); `nam-ma-ia-wa-aš-ši` – namma "still, further" + =ši "to him" ("ועוד לו").
+> ראש סופרי העץ, ועוד לו
+- **פירוק:** `GAL` – GAL "chief" ("ראש"); `DUB.SAR{MEŠ}` – DUB.SAR "scribe", pl. ("סופרי"); `GIŠ` – GIŠ "wood" ("העץ"); `nam-ma-ia-wa-aš-ši` – namma "still, further" + =ši "to him" ("ועוד לו").
 - **הערות:** "סופרי העץ" הם סופרים של לוחות עץ, לצד סופרי הטיט. החלום מסדר את אנשי החצר לפי תאריהם.
 
 ### D2.5

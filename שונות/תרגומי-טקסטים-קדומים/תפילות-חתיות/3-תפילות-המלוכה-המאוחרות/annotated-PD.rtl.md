@@ -695,8 +695,8 @@
 
 ### 1:126
 `[n]u=z(a) {d}zintuḫīš GAŠAN-YA [ … p]arā ḫandandatar [ … ]`
-> ואַתְּ, זִינְטוּחִי, גבירתי, […] הלאה – יושר […]!
-- **פירוק:** `{d}zintuḫīš GAŠAN-YA` (vocative); `[p]arā` ("הלאה"); `ḫandandatar` – "divine justice, providence" ("יושר"; PP 2:176 `יושר`, P2).
+> ואַתְּ, זִינְטוּחִי, גבירתי, […] ההנהגה הישרה […]!
+- **פירוק:** `{d}zintuḫīš GAŠAN-YA` (vocative); `[p]arā ḫandandatar` – parā "forth" + ḫandandatar "right ordering, divine guidance" ("ההנהגה הישרה", as PP 2:176, AH 2).
 
 ### 1:127
 `nu=kan {d}IM-ni tuel ḫuḫḫi [Ù ANA] {d}UTU {URU}PÚ-na tuel ḫanni [ŠA {m}ḫa]ttušili ARAD-KA TI-tar MU{ḪI.A} GÍD.DA=ya [parā] arnut`

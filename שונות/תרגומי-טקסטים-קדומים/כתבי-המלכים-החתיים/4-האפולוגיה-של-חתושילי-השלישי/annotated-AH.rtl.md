@@ -1234,9 +1234,9 @@
 
 ### 208
 `[A]ŠAT {m}Arma-{D}IŠKUR=ma DUMU-ŠU=ya INA {URU}Alašiya uppaḫḫun`
-> ואילו את אשת ארמה־תרחונתה ואת בנו שיגרתי לאֲלַשִׁיָּה,
-- **פירוק:** `[A]ŠAT` – aššatu "wife" (Akkadogram) ("אשת"); `{m}Arma-{D}IŠKUR=ma` – Arma-Tarḫunta (name) + -ma ("ואילו … ארמה־תרחונתה"); `DUMU-ŠU=ya` – DUMU "son" + -ŠU "his" + -ya "and" ("ואת בנו"); `{URU}Alašiya` – Alašiya = Cyprus (name) ("אלשיה"); `uppaḫḫun` – uppa- "send", pret. 1sg ("שיגרתי").
-- **הערות:** אלשיה היא האי קפריסין: מעבר לים, כמו "צד הים" שאליו ישגר אחר כך את אחיינו (309).
+> ואילו את אשת ארמה־תרחונתה ואת בנו העברתי לאֲלַשִׁיָּה,
+- **פירוק:** `[A]ŠAT` – aššatu "wife" (Akkadogram) ("אשת"); `{m}Arma-{D}IŠKUR=ma` – Arma-Tarḫunta (name) + -ma ("ואילו … ארמה־תרחונתה"); `DUMU-ŠU=ya` – DUMU "son" + -ŠU "his" + -ya "and" ("ואת בנו"); `{URU}Alašiya` – Alašiya = Cyprus (name) ("אלשיה"); `uppaḫḫun` – uppa- "send", pret. 1sg ("העברתי").
+- **הערות:** אלשיה היא האי קפריסין: מעבר לים, כמו "צד הים" שאליו יעביר אחר כך את אחיינו (309).
 
 ### 209
 `[A.ŠÀ]-ma takš[a]n šarran šarā daḫḫun`
@@ -1809,8 +1809,8 @@
 
 ### 309
 `n=an=kan A.AB.BA tapuša uppaḫḫun`
-> ושיגרתי אותו אל צד הים.
-- **פירוק:** `A.AB.BA tapuša` – A.AB.BA "sea" + tapuša "to the side of" ("צד הים"); `uppaḫḫun` – uppa- "send", pret. 1sg ("שיגרתי").
+> והעברתי אותו אל צד הים.
+- **פירוק:** `A.AB.BA tapuša` – A.AB.BA "sea" + tapuša "to the side of" ("צד הים"); `uppaḫḫun` – uppa- "send", pret. 1sg ("העברתי").
 - **תרגומים:** HPM: "an das (andere?) Ufer des Meeres"; לפי קריאה אחרת אל שפת הים, ולא אל מעבר לו. "צד" שומר על הספק.
 
 ### 310
@@ -1930,20 +1930,20 @@
 
 ### 330
 `uppeššar{ḪI.A}=ma=mu uppiškiuwan tier`
-> ותשורות החלו לשגר לי.
-- **פירוק:** `uppeššar{ḪI.A}=ma=mu` – uppeššar "gift, consignment", pl. + -ma + -mu "to me" ("ותשורות … לי"); `uppiškiuwan tier` – uppa- "send", iter. supine + dai- "begin", pret. 3pl ("לשגר … החלו").
+> ותשורות החלו להעביר לי.
+- **פירוק:** `uppeššar{ḪI.A}=ma=mu` – uppeššar "gift, consignment", pl. + -ma + -mu "to me" ("ותשורות … לי"); `uppiškiuwan tier` – uppa- "send", iter. supine + dai- "begin", pret. 3pl ("להעביר … החלו").
 - **הקבלה:** [equivalent] ↔ `וַיִּשְׁלַח תֹּעִי אֶת יוֹרָם בְּנוֹ אֶל הַמֶּלֶךְ דָּוִד לִשְׁאָל לוֹ לְשָׁלוֹם` (שמואל ב ח:י) – שליחים וכלים יקרים כהכרה של מלכים במלך חדש.
-- **הערות:** "תשורה" ו"לשגר" הן בחתי משורש אחד, *uppeššar uppa-*.
+- **הערות:** "תשורה" ו"להעביר" הן בחתי משורש אחד, *uppeššar uppa-*.
 
 ### 331
 `uppeššar{ḪI.A}=ma=mu kue uppiškanzi`
-> והתשורות אשר הם משגרים לי –
-- **פירוק:** `uppeššar{ḪI.A}=ma=mu` – uppeššar "gift, consignment", pl. + -ma + -mu "to me" ("והתשורות … לי"); `kue` – kui- "which", acc. pl. n. ("אשר"); `uppiškanzi` – uppa- "send", iter. pres. 3pl ("משגרים").
+> והתשורות אשר הם מעבירים לי –
+- **פירוק:** `uppeššar{ḪI.A}=ma=mu` – uppeššar "gift, consignment", pl. + -ma + -mu "to me" ("והתשורות … לי"); `kue` – kui- "which", acc. pl. n. ("אשר"); `uppiškanzi` – uppa- "send", iter. pres. 3pl ("מעבירים").
 
 ### 332
 `n=at ANA ABBA{ḪI.A} U ABBA ABBA{ḪI.A} {}=ya UL kuedanikki [up]pir`
-> לאף אחד מן האבות ומאבות האבות לא שיגרו אותן.
-- **פירוק:** `ABBA{ḪI.A} U` – abu "father" (Akkadogram), pl. + U "and" (Akkadogram) ("האבות ו־"); `ABBA ABBA{ḪI.A}` – abu "father" + abu "father" (Akkadogram), pl. ("אבות האבות"); `UL` – UL "not" (Akkadogram) ("לא"); `kuedanikki` – kuiški "anyone", d.-l. ("לאף אחד מ־"); `[up]pir` – uppa- "send", pret. 3pl ("שיגרו").
+> לאף אחד מן האבות ומאבות האבות לא העבירו אותן.
+- **פירוק:** `ABBA{ḪI.A} U` – abu "father" (Akkadogram), pl. + U "and" (Akkadogram) ("האבות ו־"); `ABBA ABBA{ḪI.A}` – abu "father" + abu "father" (Akkadogram), pl. ("אבות האבות"); `UL` – UL "not" (Akkadogram) ("לא"); `kuedanikki` – kuiški "anyone", d.-l. ("לאף אחד מ־"); `[up]pir` – uppa- "send", pret. 3pl ("העבירו").
 
 ### 333
 `naḫḫūwaš=ma=mu kuiš LUGAL-uš ēšta`

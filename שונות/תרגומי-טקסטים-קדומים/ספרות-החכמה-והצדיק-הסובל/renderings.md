@@ -413,3 +413,7 @@ Fixed strings and the table "does the restoration answer the complaint?": its `p
 - *niĝ₂-gig* suffered (75) `הדבר המר`, not `תועבה`; *ud na-me* with a negation `בשום יום` (104).
 - *ḫa-lam* `האבוד` / *bur₂* `*הגלוי*` / *bad* `*הפתוח*`: the forgotten and the open sins (106–107, 114).
 - `הִנִּיחָה` (laid) is always vocalized: `הניחה` reads "soothed", the poem's own word for *ḫuĝ*.
+
+## 14. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62): the Instructions of Šuruppag 108 `האומר "בריא!" – פה ריק הֲרֵי ישים.` (was `"שלום!" – בפה ריק …`; the pair of 107).

@@ -137,8 +137,8 @@
 
 ### 152
 `ni₂ silim dug₄-dug₄-ge sila ur₃-ra ni₂ silim na-mu-un-e`
-> את עצמו משבח – ברחוב את עצמו *אכן משבח*;
-- **פירוק:** `ni₂ silim dug₄-dug₄-ge` – *ni₂* "עצמו" + *silim* "בריא, שלם; שבח" + *dug₄* (marû): "משבח את עצמו"; `sila ur₃-ra` – כ־151; `ni₂ silim na-mu-un-e` – כ־151.
+> על עצמו "בריא!" אומר – ברחוב על עצמו "בריא!" *אכן אומר*;
+- **פירוק:** `ni₂ silim dug₄-dug₄-ge` – *ni₂* "עצמו" + *silim* "בריא, שלם" + *dug₄* (marû): "אומר על עצמו 'בריא!'", כלומר משבח את עצמו; `sila ur₃-ra` – כ־151; `ni₂ silim na-mu-un-e` – כ־151.
 - **תרגומים:** ETCSL: "and he praised himself in the broad square, never wanting to stop praising himself" – ראו 151.
 - **הערות:** המלך המשתבח ברחוב – עליזות שגובלת בעריצות, כמו בפתיחת האפוס האכדי (גילגמש I 67 ואילך): המלך שאינו נותן מנוחה לאנשי עירו.
 
