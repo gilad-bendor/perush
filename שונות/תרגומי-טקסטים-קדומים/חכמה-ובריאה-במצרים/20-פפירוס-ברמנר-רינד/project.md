@@ -384,7 +384,9 @@ against §16.3 (reason given); **N** = new. A noun and a verb of one Egyptian ro
 **Added in BR5** (each checked at its first line, binding for BR6–BR7): tꜣ.w (168950) `רתיחה` (29,12); ꜥḫm (40630) `כבה` / `כיבה` (28,2, 29,15); smꜣ (134370) `הרג` (27,25; smꜣ 134180 is `חיבר`); ḫbꜣ (115490) `ניתץ` (27,11); ḫtm (121710) `חתם` (27,11);
 qꜥ (159200) `הקיא`; šdi̯ (854561) `חילץ`; ḥngg (107350) `לוע`; sjn (128320) of a name or a writing `מחק`, of the enemy `מחץ`; hnw (98760) `תומכים`; rwy (93420) `שער־קברו`; mꜥḥꜥ (68920) `בית־קבורה`; tkn m (173680) `נגע ב־ (לרעה)`;
 jm.jw-sꜣ.w (860789) `אשר־במשמרות`; mk.t (76890) `מעמד`; Wnm-wꜣḏ (860791) `אוכל־הנא`; ṯꜣs.t (500155) `צרור`; mnḥ `שעווה`; sꜣtꜣ (127650) `קרקע`.
-**Only in BR6–BR7** (drafts: check at the first occurrence): ssf (144000) `הפך לאפר` (31,19); ḏꜣf (182120) `צלה` (31,15); pꜥ (59660) `זיק` (30,23); sḥm (140710) `מעך` (29,22); sꜥm `גמע`; štb (158290) `סתם` (31,17); ḫnp `חטף`; šꜥd "slaughter" (152300) `טבח` (30,4); ds "flint" (180610) `צור` (30,18).
+**Settled in BR6** (each checked at its first line): ssf verb (144000) `הפך לאפר` (31,19), noun (144010) `אפר` (30,23); ḏꜣf (182120) `צלה` (31,15); pꜥ (59660) `זיק` (30,23); sḥm (140710) `מעך` (29,22, 31,11); sꜥm (128840) `גמע` (30,21); štb (158290) `סתם` (31,17); ḫnp (117850) `חטף` (31,19);
+šꜥ.t "slaughter" (152300) `טבח` (30,4, 30,15, 31,15, 31,25), nb.t-šꜥ.t (501007) `גבירת־הטבח`; ds "flint" (180610) `צור` (30,18); ḫtḫt (121890) `הסתלק` (with ḫti̯); wsḥ (49010) `גזם` (31,11); ꜣqꜣ (290) `אבד` (31,10), ꜣq (291) `אובדן`; bjn (54605) `מרושע`; jw=k n X `של X אתה`; ḥꜣ=k `אחורה`, ḥꜣ=k jr=k `אחורה לך`; gr (167750) `שתק`; nḏri̯ (91670) `לכד`; šꜣs (151900, 151920) `שט`, `שיטוט`;
+wp.t (45530) `קדקוד`; wꜣ.t (42490) `אורח`; ḫmt (117300) `קלשון`; bḥn "knife" (56870) `מגדעת`; tpḥ.t (175280) `מערה`, bꜣbꜣ (53420) `מאורה`; js (31010) `קבר`, ꜥꜥ (21480) `כוך`; ršw (96220) `שמחה`; jhꜣy (30170) `רינה`.
 
 ## BR4 22,1–26,20 (the Book of Overthrowing Apophis: the ritual)
 
@@ -576,6 +578,145 @@ mn (69660) `חלה`; my.t (69240) `מי־רגליים`; ꜥmꜥ.t (37730) `בת�
 ### Lessons for the guidelines
 - Two tellings of one story: fix a clause table first and look its strings up by script at the end; what still differs is then the text's own difference, and the notes can rest on it.
 - Check quotations of the reference translation by script too, not only the Bible's.
+
+## BR6 29,16–32,12 (the secret book of Overthrowing Apophis, and two short books)
+
+### Scope
+77 labels, 2,630 words. The secret book (29,16–32,3): its contents and the list of what goes (29,16–29,22); the fall (29,23–29,26-27); "you belong to X" (30,1–30,16); the Ennead and the fire (30,17–30,26); "you shall not come to be" (31,1–31,13); fire from the four quarters, and the water (31,14–32,2).
+The Book of Overthrowing Apophis (32,3–32,6), a report to the gods; another book (32,6–32,12), against men and gods who speak against Pharaoh. Files: `annotated-BR6.rtl.md`, `translation--intro-BR6.rtl.md`, the built `translation-BR6.rtl.md`.
+
+### Sources consulted
+The base (AED-TEI), its lemmas and glosses; the TLA's German; the corpus. No commentary is in the folder and none is cited. Notes from general knowledge: Selket, Mahes, the House of Life, Apophis as an umbilical cord (only as a question).
+
+### Decisions
+- **The refrain 31,4–31,10** is `nn ḫpr=k nn ḫpr X=k` thirty times (not 27: counted by script), `לא תהיה, לא יהיה / תהיה / יהיו X`, the frame of 25,12–25,13 and 28,7–28,9. ḫpr and wn are one Hebrew future; the note at 31,4 says that the verb is the creation story's. ḏ.t stands twice (31,5, 31,9), as in the text.
+- **mtw.t** `זרע` in 31,7, `ארס` in 31,10 beside the teeth (one Egyptian word: a note). **šp** (153620) "be blind" 31,10, 31,18, 31,24 `תיסמא`, against 153630 `תיספה`.
+- **30,1 dbdb** `תקף`, against the TLA's "slurp". **30,18 šꜥd** of a blade `חיתוכים`, the same word as elsewhere (29,24 too), against its "swords".
+- **30,19 ḥkꜣ** `קסום אתה` (the TLA: cursed); 29,24 `מקסימה אותך`. **30,20 šni̯** `מושבע`, as BR4.
+- **29,22 np** `המעי` (the TLA translates "umbilical cord", its lexicon "gut"); qꜣb `הכרוך`.
+- **30,13 jmi̯=k ṯꜣs** `לא תקשור`, literal: the verb of 26,22. **30,3–30,4 dp=k ṯꜣw** `טעימתך רוח`.
+- **31,16–31,17** šrj taken with the ears; the TLA stops after `stop!`. **32,7** Pr-ꜥꜣ, with the TLA's translation, against its lemma ("evil"). **32,11 dšr** `אדום`: the TLA leaves it out.
+- **32,10 Mꜣꜥ.t** `מַאַת`. **jwi̯=f-pw** `בא הוא` (SI B311).
+
+### Open decisions for the user
+None. Starred or with `?`: 30,18, 31,12 (sb-ꜣqꜣ-n-mdw.w=f), 31,17 (ḥmi̯ of the spear), 32,6 (Ḥw.t-msq).
+
+### Progress log
+- 2026-12-23: six saves, `fill` and `verify` after each. (a) every base word in the פירוק, every gloss in its line, every German quotation in the TLA's text: by script. (b) the last pass over BR4–BR7, below. (c) the built file read as one text; names unvocalized after their first occurrence.
+- `build BR6`; `check_bible_quotes.py`: 0 problems; `verify BR6 --strict`: 2 problems, gate false positives.
+
+### The last consistency pass, BR4–BR7 (324 lines)
+Three scripts: every lemma of the table, base against Hebrew; every phrase that recurs, its Hebrew side by side; every other lemma that occurs twice or more, with its Hebrew. No verb of the litany was found missing or doubled. Drifted and fixed:
+- BR4 25,5 `קולה אתכם` → `קולה היא אתכם` (as 25,9); BR4 26,9 `קודקוד` → `קדקוד` (BR1, BR3, NU9). BR5: nothing.
+- BR6, drafts brought back to BR4's word: `אחורה לך` → `אחורה` (ḥꜣ=k alone); `אשר־בְּאוֹן` → `אשר בְּאוֹן` (23,21); `דום` → `שתוק` (24,13); `נס` → `מוט` (26,10); `דרכיך` → `אורחותיך` (26,13); `תהלך` → `תשוט` (26,15); `אוחזים` → `לוכדים` (22,20); 30,21 `בפניך` → `בקדמת־גופך` (23,18).
+Left on purpose: ḏbꜣ `חסם` (26,13) / `המיר` (BR5); ḥtp `נח` / `נחת`; ḫpr.w `צורה` of the enemy / `הֲוָויָה` of the god; the r of protection `מפני` (32,11) / of the enemy `נגד`.
+
+### The text on its own terms
+- **A secret book with a table of contents** (29,16–29,17): "no eye shall see it", and the user's instructions beside it.
+- **Belonging as punishment** (30,6–30,16): the one who has no place gets a dozen owners.
+- **The serpent that eats itself** (29,22, 30,16) is a punishment, and the figure of 32,44 is this line drawn.
+- **The creation run backwards** (31,4–31,10): thirty members, from the ba to "any place where you are".
+- **The map of Egypt closes on him** (31,21–31,22): Sothis and Anukis, Wadjet, Ha, Sopdu.
+- **Fire, then water** (31,14–32,2): "the water from which you came": the only plain word on where he comes from.
+- **The last book forgets the serpent** (32,6–32,12): the battle for the sun is the battle for the kingship, against voices and eyes; it ends with every one in his place, and the mk.t of the Raw-eater (27,19) is now Re's (32,10).
+
+### Key parallels
+Shared motifs only: 30,26 a sleep without waking ↔ Jer 51:39; 31,1 the fish-trap on the head ↔ Job 40:31; 31,10 the teeth, the venom ↔ Ps 58:7, 58:5; 31,18 "you shall die, you shall not live" ↔ Ps 118:17; 31,25 the god as author of evil ↔ Isa 45:7; 32,2 sinking and not rising ↔ Jer 51:64.
+
+### Lines shared with other texts
+31,24 ~ 27,8 (the names of the Eye); 31,26 ~ 24,3; 31,3 ~ 27,13; 32,6, 32,11, 32,12 ~ 28,15; 32,9 ~ BR3 19,14.
+
+### Proposals for the shared renderings
+The table's "Settled in BR6". Also: pr-ꜥnḫ (550421) `בית־החיים`; štꜣ (400452) `נסתר`; ḏꜣjs (182000) `מאמר`; mẖtw (74690) `קרביים`, qꜣb (159270) `מעיים`; ḫꜣy.tjw (860812, 860814) `שדי־המגפה`; ꜥḫ (40500) `כירה`; ḫnm (854533) `הריח`; twt (170470) `דמות`; qꜣ.j (159670) `תואר`; grg (168020) `ציוד`; gnn (167540) `רפה`; jdi̯ (33890) `חירש`; ẖn.w `חותרים`; wjꜣ-n-ḥḥ `צי־אלפי־האלפים` (CH);
+ḫrw.yw (120070) `אנשי־ריב`; mki̯ `נצר`, mk.t (76880) `הגנה`; snḫḫ (138000) `הצעיר`; ḏꜣḏꜣ.t (854673) `מועצה`; Mr-nḫꜣ.wj `תעלת־שתי־הסכינים` (NU8).
+**Names:** Srq.t `סֶרְקֶת`, Mꜣj-ḥsꜣ `מָאחֶס`, ꜥnq.t `עַנְקֶת`, Ḥꜣ `חָא`, Sḫm (Letopolis) `סֶחֶם`, P-Dp `פֶּ־וּדֶפּ`, Ḥw `חוּ`, Sjꜣ `סִיָא`, Jmn-m-jp.t=f `אָמוֹן־בְּאִיפָּתוֹ`, Jwn.w-šmꜥ.w / -mḥ.w `אוֹן־הדרום` / `אוֹן־הצפון`.
+
+### Gate reports
+- 29,26 (and BR7 32,44, 32,46): `נחש` for ḥf: license tla104390; the papyrus writes `ḥf`, the gate looks for `ḥfꜣw`.
+- 32,7: `רוח הצפון` for mḥ.w (73860), as NF 28.
+
+### Lessons for the guidelines
+- After a long litany, compare the Hebrew of every recurring phrase, not only of the listed verbs: all the drift was in words nobody had put in the table.
+
+## BR7: the names of Apophis, and the frame of the hymn (translator 3; fixed before the first line)
+**The rule for a name.** (1) If the TLA gives its sense and that sense is an ordinary word, the name is translated, with the word the litany's table or the corpus already has. (2) If the TLA itself marks the sense as doubtful, "(?)", the translation stands in asterisks. (3) If the TLA only transcribes it, the name is transcribed and vocalized,
+and the note says it is opaque. `ꜥꜣpp ḫr` is `אפופיס הנופל` in all 29 names and in the figures; `ḫr` as a statement is `נפול` (33,14). One lemma has one Hebrew (500299: nos. 8 and 23; the TLA doubts the sense at no. 8 but not at no. 23, so neither is starred). The same rule moves the dossier's `בֶּצ׳` (32,45 bṯ, "poisonous snake") to `הארסי`.
+
+| No. | Line | Name | tla | TLA's sense | Hebrew | |
+|---|---|---|---|---|---|---|
+| 1 | 32,14 | mnšd | 71390 | Zerfleischter (?) | `*הקרוע*` | sense? |
+| 2 | 32,15 | ḏwḏw | 183100 | sehr Böser | `רַע־הרעים` | sense |
+| 3 | 32,16 | ⟨n⟩ḥꜣ-ḥr | 86020 | Wildgesicht | `אֲיֹם־הפנים` | sense |
+| 4 | 32,17 | hmhm,dj | 98510 | Brüller | `השואג` | sense |
+| 5 | 32,18 | ḏw-qd | 871019 | Bösartiger | `רַע־האופי` | sense |
+| 6 | 32,19 | qrnr | 161750 | Qerner(?) | `קֶרְנֶר` | opaque |
+| 7 | 32,20 | yw~bꜣ~ny | 23750 | Yubani(?) | `יוּבָּנִי` | opaque |
+| 8 | 32,21 | ꜥmꜣ | 500299 | Verschlinger (?) | `הבולע` | sense |
+| 9 | 32,22 | wbꜣ-jdb.pl | 860978 | der die Ufer heimsucht | `פורץ־הגדות` | sense |
+| 10 | 32,23 | sjꜣ,d(j)-tꜣ | 860980 | Verstümmler des Landes | `מקצץ־הארץ` | sense |
+| 11 | 32,24 | ḫrw,{wtj}⟨y⟩ | 860993 | Aufrührer | `הרועש` | sense |
+| 12 | 32,25 | knm,tj | 164870 | (Sohn) der Finsternis | `בן־החושך` | sense |
+| 13 | 32,26 | štꜣ | 860769 | 'Schildkröte' | `הצב` | sense |
+| 14 | 32,27 | srm | 139520 | Serm(?) | `סֶרֶם` | opaque |
+| 15 | 32,28 | sḫm-ḥr | 500227 | Machtgesicht | `תקיף־הפנים` | sense |
+| 16 | 32,29 | wntj | 47150 | Usurpator | `הכובש` | sense |
+| 17 | 32,30 | krjw-mmtj | 860981 | Kar-memti (?) | `קָרִיוּ־מֶמֶתִי` | opaque |
+| 18 | 32,31 | ḫsf-ḥr | 860982 | Abweisenden Gesichtes | `הודף־הפנים` | sense |
+| 19 | 32,32 | sbꜣ-n-sbꜣ | 131170 | Seba-en-Seba(?) | `סֶבָּא־אֶן־סֶבָּא` | opaque |
+| 20 | 32,33 | ẖꜣk-jb | 860983 | Übelgesinnter | `נְלוֹז־הלב` | sense |
+| 21 | 32,34 | ḫꜣ~n~rʾ-ꜥꜣ | 860984 | großer Heiserer - andere Lesart: Syrer | `*הצרוד הגדול* – נוסח אחר: איש־חָארוּ` | sense? |
+| 22 | 32,35 | nꜥy | 80510 | sich Windender | `המתפתל` | sense |
+| 23 | 32,36 | ꜥm | 500299 | Verschlinger | `הבולע` | sense |
+| 24 | 32,37 | tw~rw~⟨ꜥꜣ⟩ | 860986 | Wurm | `התולעת` | sense |
+| 25 | 32,38 | yw~bꜣ~⟨tʾ⟩ | 23310 | Vernichteter(?) | `*המשמיד*` | sense? |
+| 26 | 32,39 | wꜣ,y | 42600 | Unheil Sinnender | `החורש־רעה` | sense |
+| 27 | 32,40 | ḫꜣ~rw~bw-ḏw | 860987 | üble Gestalt | `צורת־הרוע` | sense |
+| 28 | 32,41 | sꜣ,w | 126310 | Gefangener(?) | `*השמור*` | sense? |
+| 29 | 32,42 | sbj | 131530 | Frevler | `המורד` | sense |
+
+In the figures: bṯ (58320) `הארסי`; štꜣ-mdw.w (860988) `נסתר־הדברים`; ꜥꜣ~gꜣ~rw~yw~wꜣ~bꜣ (860989) `עָאגָרְיוּבָּא` (opaque).
+
+**The hymn: 33,1–33,18**, from the heading `Hymning Re after these things` to the colophon `jwi̯=f-pw`. Its frame: address (33,1–33,3) · "come, Re, see me with your eyes": `בוא נא, רַא, תחזה … בעיניך` (33,4–33,5, again 33,8–33,9) · report on the enemy, `מפיל אני`, `משמיד אני` · blessing in the stative, `X אתה`, the negative of the litany's `X אתה` (33,10–33,12) · Apophis's mistake (33,12–33,14) · joy (33,14–33,15) · the four vindications.
+The words of joy: ršw (96220) `שמחה` (the corpus's word: NH, AN, IP), ꜣw.t-jb (42) `שמחת־לב`, ꜣwi̯ of the heart (49) `רחב`, nḏm (500020) `נעם`. BR1's ḥꜥj, hnw, ḫntš, ṯḥḥw.t **do not occur** in the hymn, so `עלז`, `צהל`, `חדה` are not used in it.
+
+## BR7 32,13–33,18 (the names of Apophis, the figures, the hymn)
+
+### Scope
+60 labels, 497 words: the names (32,13–32,42), the figures to draw and burn (32,43–32,54), the hymn (33,1–33,18). Files: `annotated-BR7.rtl.md`, `translation--intro-BR7.rtl.md`, the built `translation-BR7.rtl.md`; `translation--head.rtl.md` for the whole project.
+
+### Sources consulted
+The base, its lemmas; the TLA's German; the corpus; the dossier's AP (32,43–32,45, 32,50).
+
+### Decisions
+- The names and the hymn's frame: above. **32,15 ḏwḏw** `רַע־הרעים` keeps the doubling. **32,34** two readings, the scribe's own. **32,37 tw~rw~ꜥꜣ** `התולעת`; the likeness to `תּוֹלָע` is only noted.
+- **The dossier's lines, all four changed:** 32,43 `הכרע` → `הפל`; 32,44 `ושים` → `ותן` (rdi̯); 32,45 `בֶּצ׳` → `הארסי`; 32,50 `מסוכן־הפנים` → `אֲיֹם־הפנים`. Marked `[סטייה מן התיק: …]`. The half brackets ⸢ ⸣ are not carried.
+- **32,51 mꜣ-ḥḏ** `דישון לבן` (the white oryx; `ראם` is smꜣ's, NU1 17.94).
+- **33,1-2** `נהייתה כל הֲוָויָה אחרי שנהיה` = 26,22 in the third person. **33,3 nṯri̯** `של אֵל`. **33,8 sp-2** the intensifier, `בשמחה, בשמחה`; **33,11 sp 2** the direction, `– פעמיים`.
+
+### Open decisions for the user
+None. Starred names: nos. 1, 21, 25, 28.
+
+### Progress log
+- 2026-12-23: the names' rule first, then three saves; the passes with BR6. `build BR7`; `check_bible_quotes.py`: 0 problems; `verify BR7 --strict`: 2 problems, both the gate on `נחש` (BR6).
+
+### The text on its own terms
+- **A list made to be erased**: the title says "who shall not be", and no name is written without "the Fallen".
+- **Word, picture, fire**: what the spell said (30,16) the painter draws (32,44) and the flame finishes.
+- **The hymn gives back what the litany took**: house, body, cities, children, sailing; the same `– twice` that beat (31,11) now blesses (33,11).
+- **"He thought you were far from him"** (33,12–33,13): the serpent's one thought in the whole book, and a wrong one.
+- **The last victor is Thoth**, lord of the god's words: the writing wins.
+
+### Key parallels
+32,44 ↔ Isa 27:1; 32,50 ↔ Ezek 32:2 [divergence]; 33,11 new every morning ↔ Lam 3:23; 33,13 the evil turned on its planner ↔ Ps 7:17.
+
+### Lines shared with other texts
+33,1-2 ~ 26,22, 28,23; 33,15 ~ 26,19; 33,15-16 ~ 22,1, 22,17; 32,50 ~ WE 4,1 (nḥꜣ).
+
+### Proposals for the shared renderings
+The names' table; ṯz.t (860994) `פסלון־הקללה`; mtn (77560) `רישום`; sꜣḫ.w (127220) `לחשי־האָח` (NU9); mnḫ (71080) `מצטיין`, `מצוין`; ḥzi̯ (109620) `שיבח`; ḏdi̯ (854593) `התמיד`; ꜥḏ (41890) `תקין`; rnpi̯ (95000) `התחדש`; grg (854571) `כונן`; wꜣs (43410) `חרב`; wꜣi̯ "plot" (42420, 42600) `חרש`; qn (160970) `עבירה`; mdw-nṯr `דברי־האל`; Wꜣmm.tj `וָאמֶמְתִּי` (BD 42).
+
+### Gate reports
+See BR6.
 
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.

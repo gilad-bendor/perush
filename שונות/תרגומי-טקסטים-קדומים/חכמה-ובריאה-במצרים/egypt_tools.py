@@ -855,7 +855,7 @@ RESERVED = [
     (W + alt("שחת", "השחית", "השחיתו", "נשחת", "נשחתה", "משחית", "המשחית", "להשחית", "אשחית", "ישחית", "שחתה", "שחיתות", "השחתה", "שחתו") + E + r"(?<!משחת)", None, "the root שחת never (Gen 6:11–13, 17, 9:11, 15): render the Cow's verbs of killing by their own sense (smꜣ = הָרַג …)"),
     (W + alt("יצר", "יצרו", "יצרה", "יצרי", "וייצר", "יוצר", "יוצרו", "יוצרם", "ייצר", "יצרתי") + E, r"qmꜣ", "the root יצר only for qmꜣ 'create' [equivalent Gen 2:7] (the noun יֵצֶר of Gen 6:5 never; qd 'build' = בָּנָה)"),
     (W + alt("אדמה", "האדמה", "אדמתו") + E, None, "אֲדָמָה never (no Egyptian cognate; tꜣ = אֶרֶץ, ꜣḥ.t = שָׂדֶה)"),
-    (W + alt("רוח", "רוחות", "הרוח", "רוחו", "רוחי", "רוחה", "רוחם") + E, r"ṯꜣw|ṯꜣ,w|\bnfw|šw\b|šw,t|ṯꜣ\.wj", "רוּחַ only for ṯꜣw 'breath, wind, air' (the dossier's E130) [equivalent Gen 1:2, 2:7]"),
+    (W + alt("רוח", "רוחות", "הרוח", "רוחו", "רוחי", "רוחה", "רוחם") + E, r"ṯꜣw|ṯꜣ,w|\bnfw|šw\b|šw,t|ṯꜣ\.wj|tla73860", "רוּחַ only for ṯꜣw 'breath, wind, air' (the dossier's E130) [equivalent Gen 1:2, 2:7]"),
     (W + alt("צלם", "צלמו", "צלמיו", "צלמים", "בצלמו", "צלמי") + E, r"snn|ẖnty|tjt|twt|ẖnt", "צֶלֶם only for snn (the dossier's E131) and the image words (twt, tjt): Gen 1:26–27"),
     (W + alt("דמות", "דמותו", "בדמות", "כדמות", "דמותם") + E, r"twt|tjt|tj\.t|qj|qd\b", "דְּמוּת only for twt / tjt / qj 'form' (Gen 1:26)"),
     (W + alt("טוב", "טובה", "טובים", "טובות", "היטיב", "ייטב", "טובו", "טובי", "טובתו", "טובתי", "מיטב", "הטוב", "הטובה") + E, r"nfr",
@@ -959,7 +959,7 @@ RESERVED = [
     (W + alt("ערל", "ערלים", "הערלים", "ערלה") + E, r"ꜥmꜥ", "עָרֵל only for ꜥmꜥ (Piye 150: §16.6)", RUN11),
     (W + alt("שרף", "שרפים", "השרף", "השרפים", "שרפי") + E, None, "שָׂרָף never (Num 21:6–8, Isa 6:2, 14:29, 30:6): the serpent words by their own sense", UNAS),
     (W + alt("מלאך", "מלאכים", "המלאך", "המלאכים", "מלאכי", "מלאכיו") + E, None, "מַלְאָךְ never (Gen 28:12; the netherworld corpus's reservation): wpw.tj = שָׁלִיחַ", UNAS),
-    (W + alt("נחש", "נחשים", "הנחש", "הנחשים", "נחשי", "נחשה") + E, r"ḥfꜣ|ḥfꜣw|ḥfꜣ,w|ḥfy|ḥfj|ꜥꜣpp|ḏdf|nḥꜣ|nꜣw|ꜥpp|sꜣ-tꜣ|zꜣ-tꜣ|ḏd\b|ḏd,t|ꜥrꜥr", "נָחָשׁ only for a serpent word (ḥfꜣw …) [equivalent Gen 3:1, Ex 7:9–12]", TALES),
+    (W + alt("נחש", "נחשים", "הנחש", "הנחשים", "נחשי", "נחשה") + E, r"ḥfꜣ|ḥfꜣw|ḥfꜣ,w|ḥfy|ḥfj|ꜥꜣpp|ḏdf|nḥꜣ|nꜣw|ꜥpp|sꜣ-tꜣ|zꜣ-tꜣ|ḏd\b|ḏd,t|ꜥrꜥr|tla104390", "נָחָשׁ only for a serpent word (ḥfꜣw …) [equivalent Gen 3:1, Ex 7:9–12]", TALES),
 ]
 
 V = NIQ
