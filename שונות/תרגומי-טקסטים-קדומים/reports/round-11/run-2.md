@@ -1,7 +1,7 @@
 # Round 11, run 2 – Inana's hymns and songs (report)
 
 Session `Round11/Run2: Inana – Enheduana, Iddin-Dagan A, the Dumuzid–Inana songs`, branch `translation-round-11-run-2`;
-2026-12-22 22:51 – 2026-12-23 ≈ 04:00 UTC, outside the time ranges by the user's waiver, one agent at a time.
+2026-12-22 22:51 – 2026-12-23 ≈ 03:35 UTC, outside the time ranges by the user's waiver, one agent at a time.
 
 ## Done
 The new corpus **`הימנוני-אינאנה-ושיריה/`** (plan row SU4; candidates sumer-03, sumer-10, sumer-05): 25 texts, 2,134 entries, a first draft.
@@ -58,7 +58,7 @@ Then a consistency check by script (`lexmap` over all the texts): two lines alig
 - English echoes with no Sumerian behind them: "male prostitutes" (IDA 45), "holy" for *kug*; no castration and no named rite in INC 80–90; *mar-uru₅* (INC 19, 29) is a storm, not the flood.
 
 ## Decisions taken (minor; recorded in `renderings.md` and the `project.md` files)
-- Emesal words take the main dialect's Hebrew (*ze₂-ba* = *dug₃* `טוב`); *gal₄-la* `ערווה`, *ĝiš₃* `זכרות`: sexual lines say what the Sumerian says, the notes one plain sentence.
+- Emesal words take the main dialect's Hebrew (*ze₂-ba* = *dug₃* `טוב`); *gal₄-la* `ערווה`: sexual lines say what the Sumerian says, the notes one plain sentence.
 - *tuku* of a wife `קנה` (footnote: not a purchase); *šer₇-da* `עונש` (suffered) / `עבירה` (a deed); *šag₄-zig₃-ga* `נשיאת־הלב`, after Maqlû's *nīš libbi*; *šen* `קלחת`.
 - The Temple Hymns: *muš₃* `מתחם`; the house addressed is masculine, a relative clause on a city's name feminine; 543 `קושרת הלוח – אֶנְחֶדּוּאַנָּה.`
 - D 8–11: the friend, not Inana, speaks ("met *you*"), marked as probable. IDA 131: she, not the king, is chosen. INC 250: "you have made your great punishment known to my flesh".
