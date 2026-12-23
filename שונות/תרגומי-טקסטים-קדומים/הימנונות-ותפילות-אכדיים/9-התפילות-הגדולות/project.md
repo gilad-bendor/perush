@@ -67,7 +67,7 @@ GPN: eBL `L/3/5` (ed. G. Rozzi, tr. B. R. Foster); GPI: eBL `L/3/9` (ed. and tr.
 | GPN 180 | *arka tadmīqša damiq perʾu nu[haš?]* | אחר כך תמרי־הַנּוֹי שלו נאים, החוטר שופע?. | איוב יד:ז | [equivalent] | hope for what grows; *perʾu* ~ פרח |
 | GPN 182 | *ikūš ina rabêšū-ma bilta u[tār?]* | *מתאחרת* היא בְּגָדְלָהּ, ומשא (תבואה) [תשיב?]. | קהלת ג:ב | [equivalent] | each stage has its time |
 | GPN 183 | *mūṣu ša libbi () urullātīšu ikkib () ilī kalāma ana nišī ... [...]* | ההפרשה שבתוך ערלתו – תועבת כל האלים, לאנשים … […]. | ויקרא טו:ב | [equivalent] | the same discharge: unclean there, an abomination to the gods here |
-| GPN 184 | *ašar eklet namrat šēzuzu tayy[ār]* | במקום החשכה – בהיר; הזועם – שב (מכעסו). | עמוס ה:ח | [equivalent] | darkness turned to morning |
+| GPN 184 | *ašar eklet namrat šēzuzu tayy[ār]* | במקום (שיש בו) חשכה – בהיר; הזועם – שב (מכעסו). | עמוס ה:ח | [equivalent] | darkness turned to morning |
 | GPN 185 | *māru ašru sanqu ahammu zārûšu ikar[rab]* | בן עניו, מרוסן – במיוחד מולידו מברך (אותו); | משלי י:א | [equivalent] | the good son and his father |
 | GPN 186 | *māru lā ašru lā sanqu adi enêšu irrar b[ānīšu?]* | בן לא עניו, לא מרוסן – עד השתנותו אורר (אותו) בונהו?. | דברים כא:יח | [divergence] | the rebellious son: death there, here a curse that ends when he changes; *arāru* ~ ארר |
 | GPN 187 | *tasanniq aradka nappaša šu[pte?]* | מרסן אתה את עבדך; פֶּתַח לְהִנָּפֵשׁ [פְּתַח?]! | ירמיהו לא:יז | [equivalent] | discipline by the god |
