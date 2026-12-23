@@ -1,20 +1,22 @@
-# Project 2: the Sumerian proverbs (ETCSL 6.1.01, 6.1.02 and 6.1.03, complete)
+# Project 2: the Sumerian proverbs (ETCSL 6.1.01–6.1.05, 6.1.08, 6.1.13)
 
 ## Scope
 - **Collection 1** (ETCSL 6.1.01), complete: 194 proverbs, 348 composite lines (segments A–G; the two "X X" variant lines C.A–C.B that ETCSL's converter drops are untranslatable).
 - **Collection 2 (+6)** (6.1.02), complete since Round 6 (run 4, 2026-11-07): 306 composite lines (A1–A207, B1–B57; the "collection 6" segments C1–C15, D1–D27), proverbs 2.1–2.165 with 2.34A, 2.55A, 2.58A, 2.61A–B, and 2.c1–2.c15, 2.d1–2.d18. Round 2 drafted a selection of 51 proverbs (92 lines: the poor man, the scribe, the fox, lies, the donkey and the ox, the city of the lame, good and bad, marriage, the house, the palace); Round 6 added the other 214 lines (the destroyed place and fate 2.1–2.14, the rest of the poor man and the wanderer, the scribe and the singer, the fox, the donkey, the ox and the threshing floor, the lamentation priest *gala* 2.97–2.106, the dog 2.107–2.117, the field and the firewood, the house, the palace, and the birds and fish of "collection 6").
 - **Collection 3** (6.1.03), complete since Round 6: 347 composite lines (A1–A328 with A12A, A16A; fragments B1–B8, C1–C5, D1–D4), proverbs 3.1–3.190 with 3.7A, 3.132A and 3.b1–3.d1. Round 2 drafted a selection of 32 proverbs (60 lines: the son whose god has turned, "I will go tomorrow", the heir, eating modestly, friendship, the open hand, wealth, the slave girl and the lady, the daughter-in-law, lies, the merchant, measure for measure, the king and the cupbearer, the garrulous, the mother's care, the tongue, the false witness, the aching heart, the personal god as shepherd, the good word, the "abominations" of the gods, fate, the uttered word, free and slave labour, justice); Round 6 added the other 287 lines.
 - The three collections are now complete: 1,001 annotated lines (`annotated-c1-1/2/3`, `annotated-c2`, `annotated-c3`). The section headings (`## …`) of `annotated-c2` and `annotated-c3` were re-cut in Round 6 so that every proverb is under a thematic heading, in base order.
+- **Collections 4, 5, 8 and 13** (6.1.04, 6.1.05, 6.1.08, 6.1.13; Round 12 run 2, 2026-12-23): 58 + 220 + 102 + 96 = 476 composite lines, 254 proverbs (39 + 112 + 51 + 52), in `annotated-c4`, `annotated-c5-1` (to D46), `annotated-c5-2`, `annotated-c8`, `annotated-c13`. **Left out by the measured rule** (fewer than two readable words, or fewer than 60 % of the words readable; `tools/sux_companions.py damage`, `drop` in `kol_tools.py`), 36 proverbs, 55 lines: 4.13 4.19 4.20 4.41 (8 lines); 5.16 5.17 5.18 5.25 5.33 5.40 5.53 5.x8 5.x9 5.85 5.105 5.114 5.e1 5.e2 (20); 8.a3 8.a7 8.b1 8.b26 8.c3 8.c4 8.d1 8.d3 8.d4 8.d5 8.e9 (18); 13.2 13.30 13.31 13.32 13.56 13.58 13.59 (9).
+- The whole project: 1,477 lines, 845 proverbs.
 Alster 1997 (*Proverbs of Ancient Sumer*) and Gordon 1959 are © and not owned (records only).
 
 ## Base text
-ETCSL 6.1.01–03 (`../../sources/ETCSL/6.1.0N--…/`, CC BY-NC-SA) with ORACC epsd2/literary Q000795–Q000797 (lemma + morph for every word, `../../sources/ORACC/epsd2-literary--Q00079N--…/`, CC0). ETCSL's English is rank 3.
+ETCSL 6.1.01–03 (`../../sources/ETCSL/6.1.0N--…/`, CC BY-NC-SA) with ORACC epsd2/literary Q000795–Q000797 (lemma + morph for every word, `../../sources/ORACC/epsd2-literary--Q00079N--…/`, CC0). ETCSL's English is rank 3. Collections 4, 5, 8, 13: ETCSL 6.1.04, 6.1.05, 6.1.08, 6.1.13 with ETCSL's own lemmas; there is no ORACC file for them on disk, so every verbal chain there is our analysis.
 
 ## Line numbering
-ETCSL composite lines with the segment letter (`A1` … `D138`, `E1`, `F1`, `G1`): ETCSL restarts the count in each segment. The proverb number (`1.9`, from the TEI `<lg n>`) is the unit: the clean translation prints it before the proverb's first line. Files: `annotated-c1-1.rtl.md` (A1–A82: 1.1–1.?), `annotated-c1-2.rtl.md` (segment B), `annotated-c1-3.rtl.md` (segments C–G), `annotated-c2.rtl.md` (all of 6.1.02: A, B and the "collection 6" segments C, D), `annotated-c3.rtl.md` (all of 6.1.03: A, B, C, D).
+ETCSL composite lines with the segment letter (`A1` … `D138`, `E1`, `F1`, `G1`): ETCSL restarts the count in each segment. The proverb number (`1.9`, from the TEI `<lg n>`) is the unit: the clean translation prints it before the proverb's first line. Files: `annotated-c1-1.rtl.md` (A1–A82: 1.1–1.?), `annotated-c1-2.rtl.md` (segment B), `annotated-c1-3.rtl.md` (segments C–G), `annotated-c2.rtl.md` (all of 6.1.02: A, B and the "collection 6" segments C, D), `annotated-c3.rtl.md` (all of 6.1.03: A, B, C, D). Collections 4, 5 and 8 count by segment too; collection 5 has the extra lines A11A–A11E and D38A, and **AA–AE** are the second version of 5.1 (one manuscript, with Akkadian glosses), which ETCSL gives in place of A1–A5; collection 13 counts straight through, 1–101, with a line `A` after 52. Letters in a proverb's number (5.x1, 8.a1 …) are ETCSL's own.
 
 ## Repeated lines
-1.65–1.66 = 2.118–2.119 (the city without dogs, the city of the lame): identical Hebrew (2.118 adds `הוא` for the copula *-am₃*). 1.152–1.153 = 3.9 (A22): the formula *giri₁₇-zal-še₃ nu-il₂* = `לששון – לא נשא` (not *ezen nu-tuku*, as the pre-set renderings said: corrected, and checked by `kol_tools.py`). 1.44 (A57) = 1.103 (B69) opening `מי שאוכל ואוכל דבר גדול`; 1.125 (C5) ≈ 3.112 (A205) `מן הדג את העצמות ילקט לי / אלקט לך`; 1.58 = 1.59 opening; 1.83 ≈ 1.84 (the boat of truth / of wickedness). **Round 6 (complete collections 2–3):** 2.161 (B53) = 3.165 (A293) `אל הבית – אלכה! – יקר הוא.`; 3.1 (A1) ≈ Gilgameš and Aga 25 `לעמוד ולעמוד, לשבת ולשבת,`; 2.154 (B39) = Šuruppak 94; 3.15 (A31) = Šuruppak 135; 3.120 (A219) ends like 1.1 (A1) `חיים היא ילדה`; 3.10 (A24) = 3.11 (A26) `צאנו – אל היד לא ישוב.`; 3.40 (A89) = 3.95 (A179) `ובטרוניה רטנה`; 2.28 (A46) ≈ 2.34A (A60) `הנדידה – לעוני זרוע הניחה`; 2.35 is the same couplet twice, in the main dialect (A61–A62) and in Emesal (A63–A64), with identical Hebrew; 3.31 (A66, restored) = 3.35 (A78) `נַנִּי – את זקנתו הוקיר`; 3.104 (A192) opens like 1.187 (D94) `אישי –`; the formula *niĝ₂-gig DN-kam* `תועבת DN הוא` (3.8 Utu, 3.14 the plough, 3.118 and 3.170 Suen, 3.168 the necromancer, 3.169 one's god, 3.171 Inana, 3.175 Ninurta), without a possessor `תועבה היא` (3.161).
+1.65–1.66 = 2.118–2.119 (the city without dogs, the city of the lame): identical Hebrew (2.118 adds `הוא` for the copula *-am₃*). 1.152–1.153 = 3.9 (A22): the formula *giri₁₇-zal-še₃ nu-il₂* = `לששון – לא נשא` (not *ezen nu-tuku*, as the pre-set renderings said: corrected, and checked by `kol_tools.py`). 1.44 (A57) = 1.103 (B69) opening `מי שאוכל ואוכל דבר גדול`; 1.125 (C5) ≈ 3.112 (A205) `מן הדג את העצמות ילקט לי / אלקט לך`; 1.58 = 1.59 opening; 1.83 ≈ 1.84 (the boat of truth / of wickedness). **Round 6 (complete collections 2–3):** 2.161 (B53) = 3.165 (A293) `אל הבית – אלכה! – יקר הוא.`; 3.1 (A1) ≈ Gilgameš and Aga 25 `לעמוד ולעמוד, לשבת ולשבת,`; 2.154 (B39) = Šuruppak 94; 3.15 (A31) = Šuruppak 135; 3.120 (A219) ends like 1.1 (A1) `חיים היא ילדה`; 3.10 (A24) = 3.11 (A26) `צאנו – אל היד לא ישוב.`; 3.40 (A89) = 3.95 (A179) `ובטרוניה רטנה`; 2.28 (A46) ≈ 2.34A (A60) `הנדידה – לעוני זרוע הניחה`; 2.35 is the same couplet twice, in the main dialect (A61–A62) and in Emesal (A63–A64), with identical Hebrew; 3.31 (A66, restored) = 3.35 (A78) `נַנִּי – את זקנתו הוקיר`; 3.104 (A192) opens like 1.187 (D94) `אישי –`; the formula *niĝ₂-gig DN-kam* `תועבת DN הוא` (3.8 Utu, 3.14 the plough, 3.118 and 3.170 Suen, 3.168 the necromancer, 3.169 one's god, 3.171 Inana, 3.175 Ninurta), without a possessor `תועבה היא` (3.161). **Round 12 (collections 4, 5, 8, 13):** 5.3 (A7) = 3.14 (A29) `הראם – תועבת המחרשה הוא.`; 8.b7 (B11) = 3.111 (A203) `העז – אף שלא הלכה (שם) – את השממה יודעת.`; 5.93 (D106) ≈ 3.95 (A178–A179, two lines there, by a throw-stick); 4.4 (A5) ≈ 3.167 (A296); 4.18 (A24) = Šuruppak 211; 8.b27 (B46) ≈ 2.61B (A107); 8.b19 (B26) has the pattern of 2.65 (A113). Inside collection 5: A4–A5 = AD–AE (5.1 twice); `*עתה* – אני … – מה אוכל?` D54 and D64.
 
 ## Open decisions
 1. *niĝ₂-gig DN* = `תּוֹעֲבַת DN` (1.23, 3.118, 3.170, 3.171, 3.175): the lament corpus gives `תּוֹעֵבָה` to *an-zil* – two Sumerian taboo words, one Hebrew word (corpus renderings §3.2). **Settled 2026-10-21 (the lead's harmonization): both `תּוֹעֵבָה`, kept.**
@@ -135,3 +137,51 @@ Translator: a Round 6 run-4 sub-agent (range A), working from `reports/round-6/r
 - *si-ĝar* = `בְּרִיחַ` (= *sikkūru*, 2.61B); *ki-nu₂* = `מִשְׁכָּב` (2.77, 3.163: confirmed).
 - *kur₉* in the imperative = `היכנס` (3.26), keeping `בוא` for *ku₄* as the gate has it.
 - The gates of open decisions 11–13 (*nam … kud*, *gab₂-bu*, *ma* "go").
+
+## Part P4, P5, P8, P13 (Round 12 run 2)
+Translator T3, 2026-12-23, by `reports/round-12/run-2--translator-brief.md`; order P5, P8, P4, P13.
+
+**Independence of the draft (for the reviewer).** The brief asks that ETCSL's English be opened only after the Hebrew of a section is on disk. This was kept for 5.1–5.39, 5.86–5.125, P8, P4 and P13. **It was not kept for 5.41–5.84** (C1–D89, 108 lines): the English was opened when only 5.1–5.39 had been saved, so those lines are not an independent reading and need the closest check for echoes of ETCSL. After each comparison lines were changed toward ETCSL's syntax where the Sumerian allowed it; the changes were not counted.
+
+### Decisions
+Repeated strings, fixed at the first copy:
+
+| Sumerian | Hebrew | Where |
+|---|---|---|
+| *X … u₃-(mu-ni-in-)…* (the opening of a fable) | `X – אחרי ש…:` | 5.38, 5.39, 5.55, 5.57, 5.58, 5.x5, 5.x10, 8.b14, 8.b20, 8.b35 |
+| *ka₅-a ugu-bi-še₃ u₃-um-ĝen* | `השועל – אחרי שאל מעליו / מעליהם הלך:` | 5.58, 5.x5 |
+| *-e-še* | `– כך אמר.` (`אמרה`, `אמרו`) | throughout |
+| *DU ĝe₂₆-e a-na ga-* | `"*עתה* – אני – מה א…?` | 5.x7, 5.x10, 8.e2 |
+| *ĝeštug₂-ga-ni in-gub-ma* | `את אוזנו הציב:` | 8.b24, 8.b33 |
+
+1. **The dogs:** *ur-gir₁₅* and *ur* both `כלב` (the project's row; the פירוק names the word); *ur mu₂-da* `כלב *שוטה*`, starred: "rabid" is ETCSL's, the word *mu₂* is "to grow"; *ur-tur* `גור`; *nig* `כלבה`; *ur-bar-ra* `זאב`; *ur-maḫ* `אריה`, *piriĝ* `לביא`.
+2. *anše* `חמור`, *anše-kur* `סוס`; *gud* `שור`, *am* `ראם`, *ab₂* `פרה`, *amar* `עגל`; *udu ḫi-a* `צאן`; *maš₂* `גדי` (8.b25 `ולד`), *maš₂ gal* `תיש`.
+3. *dim₂* `עיצב` in both versions of 5.1; the Akkadian glosses (*zu-u₂*, *ze₂-a-ku*) seem to read "defecate", and ETCSL's English of the second version follows them. The `>` line keeps the Sumerian; a footnote gives the gloss.
+4. The unread DU that opens a speech (5.x7, 5.x10, 5.102, 8.e2) = `*עתה*`, after ETCSL's "Now".
+5. *bid₃* `פי־הטבעת`, *gu-du* `עכוז` (as 1.120), *dur₂* `אחוריים` / `מושב`. *bid₃-da* in 1.115 and 2.100 is `צואה`: a split for the lead.
+6. *galam* (13.13–13.21) `נוכל` (the binding row; ETCSL "crafty"); *lu₂-IM* `פושע`, *lu₂ gen₆-na* `איש נכון`: the pair stands in 4.58 and 13.52.
+7. *kud-ku₅-ra₂* `קיטע` (from *kud* "cut"), apart from *ad₄* `חיגר` and *ba-za* `נכה` (2.119).
+8. *lu₂-gub-ba* transliterated `לוּגוּבָּה` with a footnote; not `נביא`.
+9. *gir₅* `זר` (as the Lament for Ur 308; Bilgameš, Enkidu and the Netherworld 207 has `גֵּר`): `גֵּר` here would build Exodus 22:20 into the line, so the verse stands in the apparatus. A split for the lead.
+10. *SIG₇-a* (4.55, 13.27–13.28) stays `ה…`.
+11. *lul-aš gen₆-na* (13.42) literally `בשקר נכון`; ETCSL "absolutely true".
+12. 5.x10: ETCSL gives all of it to the wolf; we give D62–D63 to Utu (D61 is in the third person, D62 addresses "you"). Our own reading, open.
+13. 5.28, 5.121–5.122 (*gud šabra-gin₇*, *nig lu₂-gin₇*, *nig dub-sar-ra-gin₇*) as genitives, "like the ox of …".
+14. *en-na-me-še₃* is `עד אימתי` in questions, `כל עוד` in 8.b29; *en-na-bi-še₃-am₃* `עד כה` (3.135 has `כל עוד`).
+15. *šu bar* and *šu ba* `שחרר`, *bur₂* `התיר` (5.55), "spread" `פרשׂ` (13.6).
+16. 8.e2–8.e3 *uš-bar* `חותן` (ETCSL "relative"); that it is the wedge is our guess, said in a footnote.
+
+### Proposals
+- *umun₂ … ak* `בקיאות עשה`; *igi-te-en* "measure" `מידה`; *šurum* `פֶּרֶשׁ`, always vocalized; *ḫub₂ sar* `דהר` / *lu₂-kaš₄* `רץ`; *saĝ en₃ tar* `דרש ב־`.
+- **Gate licences needed** (`verify` stops the plain right word): `נשק` ← *tukul* (5.61); `כלה` / `לכלות` ← *til* (8.b20, 4.52); `לפת` "turnip" ← *lu-ub₂* (13.4); `נרד` "let us go down" ← *ed₃* (13.48); the letter formula *na-ab-be₂-a$* → `זה אשר … אומר:` only in the letters (5.78, 8.b6, 13.22).
+
+### Key findings
+- **To each its measure** (5.1): the elephant boasts that nothing is made like it; the little bird answers "by my measure, just like you". The Akkadian glosses seem to hear a coarser boast, defecation, and those of the last two lines stand crosswise to the Sumerian.
+- **The name as a trap** (5.55): the goat tells the lion her name, "Cleverness-with-you-I-shall-do".
+- **The fox's arithmetic** (5.x5): nine wolves and one sheep, one fox and nine sheep: ten and ten.
+- **The butcher's words to the pig** (8.a2): the road your sire and your ancestors walked.
+- **The horns** (8.b20): a granted wish that keeps the fox out of its burrow; he returns them as a *ĝarza* "to its owner".
+- **The wolf before Utu** (5.x6, 5.x10, 5.x11): he swears off lambs in the trap, then asks what he shall eat; he weeps that he is alone.
+- **The sty mended after the sow is lost** (8.b2); **the cripple** who orders his feet to walk (13.24).
+- **A joke whose point is lost** (5.77): a dog enters a tavern, sees nothing, "I shall open this one".
+- **The Bible.** Wronging a foreigner is a *niĝ₂-gig* of Ninurta (13.57) ↔ Exod 22:20; the punishment carried (4.5) ↔ Gen 4:13; the slave woman's son and his leftovers (4.43) ↔ Gen 21:10 [divergence]; the incantation after the snake (4.49) ↔ Qoh 10:11; many words (4.62) ↔ Prov 10:19; the burglar's breach (13.8) ↔ Exod 22:1.

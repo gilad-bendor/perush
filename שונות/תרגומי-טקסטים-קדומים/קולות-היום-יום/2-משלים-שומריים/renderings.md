@@ -56,3 +56,23 @@ Words used only in this project (the corpus `../renderings.md` binds first). Tab
 2026-10-21 harmonization (the lead's cross-corpus decisions; `../renderings.md` §9): the row above; kept: *niĝ₂-gig* `תּוֹעֵבָה` (also *an-zil*'s, in the laments), *šudu₃* `בְּרָכָה` (B64), *uĝ₃* by sense.
 
 2026-11-07 (Round 6, run 4): the rows from *nam-tar* on were added when collections 2 and 3 were completed (`project.md`, "Part P2–P3").
+
+## Collections 4, 5, 8, 13 (Round 12 run 2, 2026-12-23)
+The decisions behind the rows: `project.md`, "Part P4, P5, P8, P13". ★ = always vocalized.
+
+| Source | Hebrew | Notes | Where |
+|---|---|---|---|
+| *am-si*; *al-ti-ri₂-gu₇*; *anše-kur*; *su-a*; *az*; *kir₄*; *lu-lim*; *megida₂*; *dim₃-šaḫ₂* | `פיל`; `אַלְתִּירִיגוּ`; `סוס`; `חתול`; `דוב`; `צבוע`; `אייל`; `חזירה`; `דִּימְשַׁח` | the last an unidentified animal, transliterated | 5.1; 5.37; 8.b2–8.b18 |
+| *ur-bar-ra*; *ur-tur*; *nig*; *ur mu₂-da* | `זאב`; `גור`; `כלבה`; `כלב *שוטה*` | *ur*, *ur-gir₁₅* both `כלב` | 5.x2–5.125 |
+| *ĝiri₃-pax-ra₂*; *šurum*; *kaš₃* | `עצם`; `פֶּרֶשׁ` ★; `שתן` | | 5.51, 5.75, 5.84; 5.26; 5.52 |
+| *bid₃*; *gu-du*; *šir*; *ĝiš₃* | `פי־הטבעת`; `עכוז`; `אשך`; `איבר` | the plain words | 4.60–4.62, 5.84; 8.b21; 5.44 |
+| *umun₂*; *igi-te-en*; *šabra*; *zu-a* | `בקיאות`; `מידה`; `שַׁבְּרָה`; `מַכָּר` ★ | | 5.55; 5.1; 5.28; 5.60 |
+| *šu bar*, *šu ba*; *bur₂*; *šu te* | `שחרר`; `התיר`; `לקח` | *šu te* "receive" `קיבל` (5.62) | 5.55; 5.x5; 8.b35 |
+| *zu₂ kud*; *gu₃ ra*; *dum-dam za*; *ḫul gig* | `נשך`; `צווח`; `רטן בטרוניה`; `שנא` | | 4.17, 5.120; 5.57, 8.a2; 5.93; 5.92 |
+| *si-am*; *ḫabrud*; *ĝarza* (an insignia) | `קרן־ראם`; `מחילה`; `פולחן` | | 8.b20 |
+| *uš-bar* (of a tree) | `חותן` | perhaps the wedge | 8.e2–8.e3 |
+| *šul-a-lum*; *nam-lu₂-inim-ma*; *ga-šum* | `עונש`; `עדות`; `רוצח` | | 4.5; 4.45; 4.8 |
+| the winds *si-sa₂*; *u₁₈-lu*; *sa₁₂-ti-um*; *mar-tu* | `רוח הצפון`; `הדרום`; `המזרח`; `המערב` | the people *mar-tu*: `מַרְתּוּ` | 4.9 |
+| *lu₂-zuḫ-a*; *lu₂-IM*; *lu₂ gen₆-na*; *galam*; *kud-ku₅-ra₂*; *lu₂-gub-ba* | `גנב`; `פושע`; `איש נכון`; `נוכל`; `קיטע`; `לוּגוּבָּה` | | 13.3–13.54; 4.58 |
+| *buru₃* (a wall); *ḫub₂ sar*; *e₂ ur₅-ra*; *gir₅*; *a₂-ki-te* | `חתר`; `דהר`; `בית החוב`; `זר`; `אָקִיתוּ` | | 13.8, 13.10; 13.5, 13.22; 13.49–13.51; 13.57; 13.25 |
+| *niĝ₂-dara₂* | `חגורת־מתניים` | as 3.24 | 13.44 |

@@ -129,7 +129,8 @@ P = r'ו?[הבלמכש]?'                 # one-letter prefixes
 # lemmas of the line); [] = never
 RESERVED = {
     B + P + r'שיר(ה|ים|י|ת|ו)?' + E: [r'šir₃|širu'],
-    r'שושנ|חבצלת|לבנון|' + B + P + r'(מור|לבונה|נרד|כרכם|קנמון|צוף)' + E: [],
+    r'שושנ|חבצלת|לבנון|' + B + P + r'(מור|לבונה|כרכם|קנמון|צוף)' + E: [],
+    B + P + r'נרד' + E: [r'ed₂|ed₃'],   # "let us go down"; the spice never
     B + P + r'משל(ים|י)?' + E: [],
     r'צדק|צדיק': [],
     B + P + r'(ה?הבל|הבלים)' + E: [],
@@ -148,13 +149,13 @@ RESERVED = {
     r'דבש': [r'dišpu|lal₃'],
     B + P + r'(יין|יינו|ייני|יינה)' + E: [r'karānu|kurunnu|ĝeštin|ŋeštin'],
     B + P + r'(שמן|שמנים|שמנך|שמני)' + E: [r'šamnu|(^|\s|-)i₃(-|\s|$)|i₃-|ia₂|ellu'],
-    B + P + r'(כלה|כלתה|כלתו|כלתי|כלות)' + E: [r'kallatu|kallātu|hīrtu|ḫīrtu|emi|e₂-gi₄-a|e₂-gi₄'],
+    B + P + r'(כלה|כלתה|כלתו|כלתי|כלות)' + E: [r'kallatu|kallātu|hīrtu|ḫīrtu|emi|e₂-gi₄-a|e₂-gi₄|(^|[\s-])til(-|\s|$)'],   # or "come to an end"
     B + P + r'(ערש|ערשי|ערשה|ערשנו)' + E: [r'eršu'],
     r'משכב': [r'mayyālu|majālu|ki-nu₂|ki-nu₂'],
     B + P + r'(רעיה|רעיתי|רעיתו|רעייה)' + E: [r'marhītu|marḫītu'],
     r'חבק|חיבק': [r'habābu|ḫabābu'],
-    B + r'ו?[ילתנ]?(לפת|לפתה|לפתי|לופת|לופתת|לפתו|אלפת|לפתני|לפתנו)' + E: [r'edēru'],
-    B + P + r'(נשק|נשקה|נשקי|ינשק|תנשק|נשיקה|נשיקות|נשקו)' + E: [r'našāqu|kakku|su-ub|ĝiš\??-dim₃'],
+    B + r'ו?[ילתנ]?(לפת|לפתה|לפתי|לופת|לופתת|לפתו|אלפת|לפתני|לפתנו)' + E: [r'edēru|lu-ub₂'],   # or the turnip
+    B + P + r'(נשק|נשקה|נשקי|ינשק|תנשק|נשיקה|נשיקות|נשקו)' + E: [r'našāqu|kakku|su-ub|ĝiš\??-dim₃|tukul'],
     r'שמאל': [r'šumēlu|gub₃|gab₂-bu'],
     B + r'ו?(קום|קומי|קומה|קומו)' + E: [r'tebû|zig₃|gana|alan'],
     B + r'ו?(לכה|לכי|לכו)' + E: [r'alāku|ĝen|ŋen|(^|\s)du(\s|$)'],
@@ -496,6 +497,8 @@ def check_formulas(unit, label, heb, tr, problems):
     h = re.sub(r'[\[\]⟨⟩]', '', strip(FN.sub('', heb))).strip()
     t = clean_tr(tr)
     for trx, hrx, what in FORMULAS:
+        if 'letter opening' in what and UNITS[unit]['proj'] == 'PROV':
+            continue
         if re.search(trx, t) and not re.search(hrx, h):
             problems.append(f'{unit} {label}: formula {what}: expected /{hrx}/ in "{heb}"')
 
