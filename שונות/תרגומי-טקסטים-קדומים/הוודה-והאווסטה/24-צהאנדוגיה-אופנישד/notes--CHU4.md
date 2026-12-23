@@ -10,7 +10,7 @@ Drafted khaṇḍa by khaṇḍa, then compared with Hume 1921 (no sentence of H
 - **4.2.5a** as it stands: `בפנים הָאֵלֶּה לבדן היית גורם לי לדבר!` The commentary's *mukha* as the "gate" of learning is in the note only. *ājahāra* `הוא הביא`, third person, as Hume.
 - ***saṃvarga*** `החוטף־כליל`, *saṃ-√vṛj* `חטף כליל`; *api-√i* `נכנס אֶל`.
 - **4.3.6b *kaḥ sa jagāra*** `מי הוא?`; the other sense, *Ka* = Prajāpati, in the note. **4.3.7d** *brahmacārin nedam* divided *brahmacārinn ā-idam* "this we worship" (so Hume); "not this" (the commentary's other choice) in the note.
-- ***gotra*** `בית־אב`. **4.4.2c** *bahv ahaṃ carantī paricāriṇī yauvane* `הרבה התהלכתי, משרתת, בנעוריי`: word for word. The note and a footnote say that readers dispute it (many men / busy with her service, so the commentary) and that the words say no more.
+- ***gotra*** `בית־אב`. **4.4.2c** *bahv ahaṃ carantī paricāriṇī yauvane* `כשהתהלכתי הרבה, משרתת, בנעוריי`: word for word. The note and a footnote say that readers dispute it (many men / busy with her service, so the commentary) and that the words say no more.
 - **4.5–4.8:** *pāda* `רבע`, *kalā* `חלק`; the names of the quarters `בעל־בהירות`, `אין־סופי`, `בעל־אור`, `בעל־מעון`. *madgu* `השלך` (a diving bird), *haṃsa* `האווז` as in 4.1 (Hume "swan" in 4.7).
 - **4.10.4–5 *kam / kham*** `הנחת / הפתח` (§5.12); a footnote. ***tapta*** `להט` (√*tap*, also "was heated", beside fires).
 - ***anvāhāryapacana*** `אש־בישול־התוספת`, but ***dakṣiṇāgni*** (4.17.5a) `האש הדרומית`: one fire, two names in the text.
@@ -27,7 +27,7 @@ Drafted khaṇḍa by khaṇḍa, then compared with Hume 1921 (no sentence of H
 |---|---|---|
 | *satyakāma iti / bhagava iti ha pratiśuśrāva* | `פנה אליו X: "סַטְיַקָאמָה!"` / `"נכבדי!" השיב.` | 4.5.1a–b |
 | *bravītu me bhagavān iti / tasmai hovāca* | `"יאמר לי הנכבד!"` / `אמר לו:` | 4.5.2b–c |
-| *brahmaṇaḥ somya te pādaṃ bravāṇīti* | `"אומר לך, יקירי, רבע של בְּרַהְמַן."` | 4.6.3a |
+| *brahmaṇaḥ somya te pādaṃ bravāṇīti* | `"אומר נא לך, יקירי, רבע של בְּרַהְמַן."` | 4.6.3a |
 | *sa ha śvo bhūte … prāṅ upopaviveśa* | `למוחרת הנהיג את הפרות;` / `במקום שהגיעו אליו לעת ערב, שם העמיד אש, כלא את הפרות, הניח זרד, והתיישב ממערב לאש, פניו מזרחה.` | 4.6.1b–c |
 | *X kalā / eṣa vai somya catuṣkalaḥ pādo brahmaṇo X-vān nāma* | `X – חלק;` / `זה, יקירי, הרבע בן ארבעת החלקים של בְּרַהְמַן, ששמו 'X'.` | 4.5.2d, h |
 | *sa ya etam evaṃ vidvāṃś … X-vān asmiṃl loke bhavati / X-vato ha lokāñ jayati …* | `מי שיודע אותו כך וסוגד לרבע בן ארבעת החלקים של בְּרַהְמַן כ'X' – X הוא נעשה בעולם הזה.` / `בעולמות X הוא זוכה – מי שיודע אותו כך וסוגד לרבע …` | 4.5.3a–b |

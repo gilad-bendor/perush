@@ -4,7 +4,7 @@ Read clause by clause: the GRETIL line and DCS, then the Hebrew, then Hume 1921,
 
 ## Counts
 41 `>` lines changed: *eva* left out 23 (20 of them the four frame lines of 3.6–3.10); another small word left out (*asmin*, *vā*, *atha*) 5; a word added, or not bracketed 4; the sense or reference of a word 5; tense or aspect 3; one Hebrew per lemma 1.
-Also 6 notes: 3.1.1a, 3.12.1a ("sacred" out: the root קדש), 3.12.6a (all the differences from RV 10.90.3), 3.18.2a and 3.19.3a (they said more than the text), 3.19.1c (the root ברא out). The glosses follow the lines. The intro is unchanged.
+Also 7 notes: 3.1.1a, 3.12.1a ("sacred" out: the root קדש), 3.13.1a ("blessings" out: the root ברך), 3.12.6a (all the differences from RV 10.90.3), 3.18.2a and 3.19.3a (they said more than the text), 3.19.1c (the root ברא out). The glosses follow the lines. The intro is unchanged.
 
 ## Changed `>` lines
 | Label | Before | After | Why |
