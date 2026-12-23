@@ -1515,8 +1515,8 @@ with a reason, in its Proposals); a brief says "look for", never "translate as".
   [cognate Isa 30:4]; Memphis `מֹף` ★; On `אוֹן` ★ [cognate]; Pr-Bꜣst.t (Bubastis) `פִּי־בֶסֶת` [cognate Ezek 30:17]; Thebes Wꜣs.t `וָאסֶת`; Karnak Jp.t-s.wt
   `אִיפֶּת־סוּת`; Itj-tawi `אִתְ־תָּאוִי` (SI B247); Busiris `גֶ׳דוּ`; Tꜣ-mḥw / Tꜣ-šmꜥw `אֶרֶץ־הַצָּפוֹן` / `אֶרֶץ־הַדָּרוֹם`.
 - **The letters:** Heqanakht `חֶקָא־נַחְט`; Merisu `מֶרִיסוּ`; Heti's son Nakht `נַחְט בן חֶתִי`; Sihathor `סִיחַתְחוֹר`; Sinebniut `סִינֶבְּנִיוּת`; Anpu `אִנְפּוּ`; Snefru
-  `סְנֶפְרוּ`; Ipi `אִיפִּי`; Hetepet `חֶתֶפֶּת`; Nofret `נֶפֶרֶת`; Iutenhab `אִיוּתֶנְחָאבּ`; Herunefer `חֶרוּנֶפֶר`; Herishef `חֶרְיְשֶׁף`; Montu `מוֹנְתוּ`; Khentkhety `חֶנְתְחֶתִי`;
-  Nebesyt `נֶבֶּסִית`; Perhaa `פֶּר־הָאָא`; Ankhiry `עַנְחִירִי`; Akhtay `אָחְתָּאִי`; Butehamun `בּוּתֶהָאָמוֹן` (§15.2).
+  `סְנֶפְרוּ`; Ipi `אִיפִּי`; Hetepet `חֶתֶפֶּת`; Nofret `נֶפֶרֶת`; Iutenhab `אִיוּתֶנְחָאבּ`; Herunefer `חֶרוּנֶפֶר`; Herishef `חֶרִישֶׁף` (PE, LR); Montu `מוֹנְתוּ`; Khentkhety `חֶנְתְחֶתִי`;
+  Nebesyt `נֶבֶּסִית`; Perhaa `פֶּר־הָאָא`; Ankhiry `עַנְחִירִי`; Akhtay `אִיחְתַּאי` (LR1 3.v2); Butehamun `בּוּתֶהָאָמוֹן` (§15.2).
 
 ### 16.3 The litany of the Apophis book (one Hebrew per lemma, BR4–BR7; the book's force is the piling up of verbs)
 | Egyptian (TLA) | Hebrew | Note |
@@ -1612,3 +1612,5 @@ epithets never: the root ארר (`אָרוּר`), `גָּחוֹן`, `בָּרִ�
   **Rulings:** wꜣ.t `אורח` in PI 52 and 82 (AM, KH `דרך החיים` kept: the proverb's own phrase); wn / sš both `פתח`, nḫ.w / nḫt both `חזק`: synonyms, accepted. `sp 2` inside speech = the words twice (as §16.7.1).
 - **16.7.9 Translator 4, PI 85–159, merged 2026-12-23: the stela whole** (the tables and the Proposals: `21-…/project.md`). ꜥmꜥm (150) `טמאים` (the text sets them against Nimlot, who is wꜥb `טהור`; `ערלים` in the note); sꜣṯ `קרקע`, ṯsm `מעקה`, ḥsmn `נתרון`, pr-dwꜣ.t `בית־הבוקר`, šꜥy-qꜣi̯ `החול־הגבוה`, ꜥnḫ nṯr `שבועת אל`, ẖr-ḏbꜥ `תחת־אצבע`,
   jws.w `פלס`, qd.t `קדט`, `בלי ידיעתו / ידיעתך`; Letopolis (written Sḫm) `סֶחֶם` / BD `חֶם`. Licences added: tla33370 (`יאור`), sdb (`בגד`), sšr-nswt (`שֵׁשׁ־המלך`), `נביא` "we will bring" (jni̯ =n), the place Ḥry-pꜣ-dmj.
+- **16.7.10 Translator 5, HK and LD, merged 2026-12-23** (the tables of people, places, measures: `22-…/project.md`; the frames of LD: `23-…/project.md`). ḥm-kꜣ `משרת־הכָּא`; `ꜥḥꜣ ṯw zp-2` `היזהר, היזהר!` (not §16.5's `מאוד`), `m ꜥm jb=k` `אל תסיח את לבך מ־`; ḥbs.wt `פילגש`, ꜥq.w `מנות`, qdb `חכירה`, šnꜥ.t `ערך`, jp `מנה על`, jkn `תחח`, šm.w `עונת־הקציר`; bꜣk.t "maid" `אָמָה`, with a suffix always vocalized (`אֲמָתָהּ`), `אֲמַת־הבית`;
+  letter frames `מצבך כחי, אלפי אלפים פעמים!`, `יעשה למענך X`, `ינעים X את לבך בחיים`, `יהי כבודך טוב לפני הכָּא של X`. LD: `מה עשיתי נגדך?`, `הרי ראי`, `ישפטו אותך עמי`, `כמנהג X`, `אוי, לא איתנה אִיחְתַּאי`; ꜥfd `ארון` (the loanword `תֵּבָה` is ḏbꜣ.t's). Splits by sense: mrḥ.t `שמן` / `משחה`; š `אגן` / `אגם`; spꜣ.t `אחוזה` / `מחוז`; šdi̯ `גבה` in accounts.
