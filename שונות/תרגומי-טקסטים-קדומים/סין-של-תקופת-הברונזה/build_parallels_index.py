@@ -42,6 +42,7 @@ def gem(s):
 
 def refs(cell):
     out = []
+    cell = cell.replace('תהילים', 'תהלים')
     for m in refre.finditer(re.sub(r'`[^`]*`', '', cell)):
         b = re.sub(r'\s+', ' ', m.group(1).replace('-', ' '))
         if b in BOOKS:

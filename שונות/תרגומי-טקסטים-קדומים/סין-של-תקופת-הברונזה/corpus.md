@@ -44,3 +44,16 @@ found, though the plan names it); the bells of Su of Jin 晉侯穌編鐘 (one, r
 
 ## Reading order
 The Da Yu ding (why Shang fell), the He zun (the state in the middle), then the Zhouyi's first hexagrams beside them; the San shi pan for a boundary walked and sworn; the Mao Gong ding for a frightened king.
+
+## Status
+First draft complete (2026-12-23), every line independently reviewed: R1 and R2 (the Zhouyi), R3 and R4 (the bronzes; R4 blind), and a consistency pass over the whole Zhouyi (R5); not yet reviewed by the user. `zhou_tools.py verify all --strict`: 0 problems. Report: `../reports/round-11/run-6.md`.
+
+## Key findings
+- **The Zhouyi asks what will happen, not what is right.** Read by its own usage, its fixed words are an offering (亨), a question to the oracle (貞), luck and harm (吉, 凶, 咎): no guilt, no cosmology. The moral book is the Wings' work.
+- **One sign, two verdicts:** by rank or sex (20.1, 23.6, 32.5, 33.4). It speaks to people who set up lords, march and marry; the commoner is told not to act.
+- **What is lost comes back by itself** (24.0, 38.1, 51.2, 63.2): the advice is often not to chase.
+- **The mandate is a thing one holds, and drops** (DY 15): Shang's fall through drink is the victor's word in a speech of appointment, and the first gift in the same speech is ale.
+- **The king is afraid** (MG 14–20, 37): the same Heaven that "does not weary" turns to autumn; he fears for his dead as much as for the state.
+- **中國 in the He zun** is a place that King Wu points to, "this one in the centre", not the name of a state.
+- **Land is walked** (W5, SP): the boundary is trodden, marked and sworn to; the word is the "treading" of hexagram 10.
+- **The Bible:** eleven parallels, all shared motifs, none a source (`parallels-index.md`).
