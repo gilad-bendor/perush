@@ -56,12 +56,14 @@ Part 3 (reviewer 1): an adjective or a relative clause cut from its noun attache
 Part 4 (reviewer 1): an accusative without `את`; a word of the text put inside `( )` (*te* is in the text); a second Hebrew for a recurring word; images in the notes that the lines do not have.
 Part 5 (reviewer 1): a verb supplied although the line before governs both objects; a vocative heard as another man's epithet; plene words with a second reading (`אמות` "mothers" / "forearms", `חפץ`, `גוויות`); an intro that states the commentators' view as the line's; a header that names a translation nobody compared.
 Part 6 (reviewer 2, a fresh reader: 39 lines): a vocative after a noun is heard as its epithet; a genitive or particle (*te*, *ná*, *yád*, *ápi*) attached to the wrong word; objects without `את`; bare words with a second reading (`בעז` "in a goat", `לגדול`, `התקפים`); a heading that cuts across a tercet; an intro that tells a wish as a fact.
+Part 7 (reviewer 2): a title that says more than the lines; a lost case or small word (*hí*); a second Hebrew where `lexmap` has one (*purūtáma*); a fixed word that says something else in its new line; a note that gives Jamison a view the commentary does not hold.
 
 ### For the consistency pass (the coordinator's list)
 - `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
 - `בגדלך` 4.3.6a ("in your size"?); √*tr̥̄* with `על` in 1.32.6c, 3.24.1c, 3.34.1a, 7.4.5b: `את` where the sense is "cross".
 - `אמותיו` "his mothers" (3.1.7d, 7.3.9c) is heard as "his forearms": vocalize or `אימותיו`.
 - *dāmán* `נתינה` / "giver" (6.44.2b); *ardhá* `לחצי` (6.44.18d, 2.30.5d) / `צד` (4.32.1b, 6.27.5d); `תְּקָפִים` vocalized in 3.3.5c, 3.26.4a, 3.31.13d, 4.19.4b. **Parts 1–5 (reviewer 1 alone) get a second reading by a fresh agent, above all for the slips of part 6's list.**
+- *prámati* `דאגה` (7.29.4d, 2.29.2a, 4.16.18c), heard as "worry"; *dādhāra* `החזיק` (6.44.24d, 6.47.4d) past, or present as in 3.59.1b.
 
 <!-- The translators insert their sections here, above "## Parallels index". -->
 
@@ -734,7 +736,7 @@ the note says it is one; 6.44.12d `(וגם)` stays (two accusatives, the only re
 vocalizing `תְּקָפִים` in 3.3.5c, 3.26.4a, 3.31.13d, 4.19.4b.
 `build` done; `verify RV6.35-44 --strict`: no problems; `check_bible_quotes.py`: 0.
 
-## RV6.45–6.47 (part 7: Indra – the one, and Br̥bu the generous Paṇi 6.45; a threefold shelter, the darts in the air, the horses like hawks 6.46; the composite 6.47: Soma, the wide world, Indra of every form, the narrow earth, the gifts, the chariot, the drum; translator 2, Round 12 run 1)
+## RV6.45–6.47 (part 7: Indra – the young friend, and Br̥bu the generous Paṇi 6.45; a threefold shelter, the darts in the air, the horses like hawks 6.46; the composite 6.47: Soma, the wide world, Indra of every form, the narrow earth, the gifts, the chariot, the drum; translator 2, Round 12 run 1)
 
 ### Scope
 RV 6.45–6.47, 277 pādas (100 + 56 + 121), all drafted, built and verified.
@@ -751,16 +753,17 @@ Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griff
 | 6.45.22c | `לבעל־היכולת, כמו לשור` | the simile kept as it stands |
 | 6.45.24a *kuvítsa* | `*מישהו (?)*` | an indefinite (Grassmann, Geldner, Jamison), not a name |
 | 6.45.26b | `פרה אתה` | bare, no "like" (Geldner adds it) |
-| 6.45.31a, 31c | `בְּרִבּוּ, מעל הַפַּנִי`; `*הסבך (?)* שעל הגַנְגָּה` | Geldner; Jamison: "girth"; Grassmann: a man's name |
-| 6.45.33a *aryáḥ* | `(אף) הָאָרִי` | nom. pl. (Zurich, Geldner); Jamison: "away from the *arí*" |
-| 6.46.4b | `*הפראי (?)*, *שכמוהו כפסוק (?)*` | *ŕ̥cīṣama* is unexplained (Geldner leaves dots) |
+| 6.45.16a *yá éka ít* | `אשר לבדו אכן` | as 6.22.1a (reviewer 2) |
+| 6.45.31a, 31c | `בְּרִבּוּ, של הַפַּנִי`; `*הסבך (?)* שעל הגַנְגָּה` | the genitive goes with "peak" (Grassmann, reviewer 2); Geldner: "high above the Paṇis"; 31c Geldner; Jamison: "girth"; Grassmann: a man's name |
+| 6.45.33a *aryáḥ* | `(אף) הָאָרִיִּים` | nom. pl. (Zurich, Geldner); Jamison: "away from the *arí*" |
+| 6.46.4b | `*הפראי (?)*, (אתה) *שכמוך כפסוק (?)*` | *ŕ̥cīṣama* is unexplained (Geldner leaves dots) |
 | 6.46.4d | `על הגופים, על המים, על השמש` | locatives of the stake, as 6.25.4 |
-| 6.46.9d–10b | `מאלה, אשר …` | Jamison: 10ab depends on *ebhyaḥ*; Geldner refers *ebhyaḥ* to the patrons |
+| 6.46.9d–10b | `מאלה, אשר …` | the patrons; 10ab depends on *ebhyaḥ* (Geldner, Jamison) |
 | 6.46.14b, 14d | `*כאשר אחרי הקריאה (בא) הרעש (?)*`; `*על הפרה (?)*` | the cow is the prize (Geldner, Jamison now); Grassmann: the rein |
 | 6.47.1a *svādú* | `טעים` | beside *mádhumant* `מתוק` in one line |
 | 6.47.2cd | one verb, `ריסק לגזרים` | Grassmann; Geldner and Jamison supply "did" |
 | 6.47.8b *svàrvat* | `אור של שמש` | `אור בעל־אור` is no Hebrew |
-| 6.47.9d | `אַל יעבור את עושרינו (איש) של הָאָרִי` | *aryáḥ* genitive (Zurich, Thieme); disputed |
+| 6.47.9d | `*אַל יעבור אותנו עושר הָאָרִי (?)*` | *rā́yo aryáḥ* one phrase, as 4.48.1b (Geldner; reviewer 2); Thieme, Zurich: *rā́yaḥ* accusative |
 | **6.47.15d** | `את הקודם למאוחר` | the text's order (Geldner, Grassmann); Jamison: the last first. In walking both happen; in the note |
 | 6.47.16d, 17c | `*מכסה ומכסה (?)*`, `*אי־ההיענויות (?)*` | √*sku*, *ánānubhūti*: no agreement |
 | **6.47.18** | BAU 2.5.19bc word for word | see Proposals |
@@ -792,17 +795,57 @@ Shared motifs of cultures that never met: the race is not to the swift, Eccl 9:1
 "you saw no form", Deut 4:15 (6.47.18a, divergence); from the narrow place, Ps 118:5 (6.47.20b, divergence); the trumpets of war and remembrance, Num 10:9 (6.47.29b).
 
 ### Proposals for the shared renderings
-- **6.47.18 and BAU 2.5.19:** the Upaniṣad's Hebrew fits the Rigveda and was copied unchanged (`תואם`, `בתחבולות`, `רב־צורות` carry no later doctrine). One loss in both: `תואם` hides the figure *rūpáṃ-rūpam práti-rūpaḥ*; it is in the note.
+- **6.47.18 and BAU 2.5.19:** the Upaniṣad's Hebrew fits the Rigveda and was copied unchanged (`תואם`, `בתחבולות`, `רב־צורות` carry no later doctrine). One loss in both: `תואם` hides the figure *rūpáṃ-rūpam práti-rūpaḥ*; it is in the note. Reviewer 2 proposes `תואם־צורה` for both places.
 - ***svādú* `טעים`:** 6.44.21d has `מיץ מתוק`; `מיץ טעים` would make the lemma one (not changed: a reviewed line).
 - **New words, 6.45:** *súnīti* `הנהגה טובה` / `טוב־ההנהגה`; *aviprá* `שאינו נלהב`; *anāśú* `שאינו מהיר`; *ukthaśaṃsín* `מקלס־אמירות`; *amitrahán* `הורג שאינם בני־רעות`; *makṣū́javastama* `המהיר ביותר במרוצתו`; *rathī́tama* `רוכב־המרכבה ביותר`; *abhiyúgvan* `תוקף`; *rakṣohátya* `הריגת הרקשסים`; *kīricódana* `מדרבן־הדל`; *bráhmavāhastama* `מובל־הנוסחים ביותר`;
-  *purūtáma* `המרובה ביותר`; *kákṣa* `סבך (?)`; *gāṅgyá* `שעל הגַנְגָּה`; *sahasradā́tama* `הנותן־אלף ביותר`.
+  *kákṣa* `סבך (?)`; *gāṅgyá* `שעל הגַנְגָּה`; *sahasradā́tama* `הנותן־אלף ביותר`.
 - **6.46:** *sahásramuṣka* `בעל־אלף־האשכים`; *mīḷhá* `קרב־שלל`; *pibdaná* `מוצק (?)`; *suṣáha* `קל־לגבור־עליו`; *svastimánt* `בעל־השלום`; *parṇín* `בעל־נוצות`; *tigmámūrdhan* `חד־ראש`; *klóśa* `קריאה`; *sváni* `רעש`; *ā́mis* `בשר`.
 - **6.47:** *varimán* `רוחב`, *varṣmán* `גובה`; *citradŕ̥śīka* `מבהיק למראה`; *śukrásadman* `שמושבו בוהק`; *rayisthā́na* `מקום־העושר`; *atipārayá* `מעביר־מֵעֵבֶר`; *vāmánīti* `מנהיג־אל־הטוב`; *śatāvan* `בעל־המאות`; *jīvā́tu* `חיים`; *devávant* `מלווה בָּאֵלִים`; *sutrā́man* `טוב־החילוץ`; *edhamānadvíṣ* `שונא־המתעשר`; *prátirūpa* `תואם`; *praticákṣaṇa* `שיביטו בו`; *pákṣas* `צד`;
   *agavyūtí* `בלי מרעה`; *aṃhūraṇá* `צר`; *jā́* `צאצאה`; *kóśayī* `תיבה (?)`; *ádhibhojana* `הנאה נוספת (?)`; *hiraṇyapiṇḍá* `גוש זהב`; *práṣṭimant* `עם סוסי־צד`; *vīḍvàṅga* `איתן־איברים`; *asmátsakhi* `חבר שלנו`; *āsthātár* `העומד על`; *jétva* `שיש לכבוש`; *ojmán* `כוח`; *dundubhí* `תוף`; *muṣṭí* `אגרוף`; *áśvaparṇa* `שכנפיו סוסים`; *Udavraja* `אוּדַוְרַגַ'ה` (by hand).
-- **The drum's verbs:** √*śvas* caus. `הַנְשֵׁם`, √*krand* `שאג`, √*stan* `רעם`, √*pruth* `נחר`; √*vad* int. `מדבר ומדבר`.
-- **Recorded splits:** *supārá* `טוב־ההעברה` of a god (6.47.7c) beside `נוח לחצייה` of rivers; *svàrvant* `של שמש` (6.47.8b); *pánthā* `נתיב` beside *ádhvan* `דרך` (6.46.13c); *dhenú* `חולבת` beside *gó* (6.45.28c); √*vr̥t* int. `פונה` of birds (6.46.14c); *jétar* (above). **Collision:** *ojmán* and *bála* `כוח`.
+- **The drum's verbs:** *úpa* √*śvas* caus. `בנשימתך מַלֵּא`, √*krand* `שאג`, √*stan* `רעם`, √*pruth* `נחר`; √*vad* int. `מדבר ומדבר`.
+- **Recorded splits:** *supārá* `טוב־ההעברה` of a god (6.47.7c) beside `נוח לחצייה` of rivers; *svàrvant* `של שמש` (6.47.8b); *pánthā* `מסלול` beside *ádhvan* `דרך` (6.46.13c, as 6.16.3b); *asamaná* `לא־חֲלָקָה` (against 7.5.3b `מפוזרים`); *dhenú* `חולבת` beside *gó* (6.45.28c); √*vr̥t* int. `פונה` of birds (6.46.14c); *jétar* (above). **Collision:** *ojmán* and *bála* `כוח`.
 
 ### Lessons for the guidelines
 - When two lemmas with one Hebrew word meet in one line (6.47.1a *svādú*, *mádhumant*), split there and propose the change for the older place.
+
+### Review (reviewer 2)
+**Order.** Reading 0 was kept for all three hymns: `blind-RV6.45-47.tsv` (277 lines) was written from the Zurich files and `gra` alone, before our files, this section, `data`, `tr` or Jamison were opened. Before it, this part was seen only through the coordinator's
+table of parts and the pre-set rows of renderings §5.13 (Br̥bu, the drum), read for part 6. The blind reading left open 6.45.8b, 6.46.14b, 6.47.9d, 6.47.16d, 17c.
+**19 `>` lines changed:** 6 for fidelity, 5 for consistency, 8 for the Hebrew.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| **1. Fidelity** | | | |
+| 6.45.8b | `הטובות מונחות` | `הטובות (מונחות) מטה` | only *ní* is in the text |
+| 6.45.31a | `מעל הַפַּנִי` | `של הַפַּנִי` | *paṇīnā́m* is a genitive (with "peak"); *ádhi* governs the locative of 31b |
+| 6.45.33a | `(אף) הָאָרִי` | `(אף) הָאָרִיִּים` | nom. pl. (Zurich), as 7.92.4b |
+| 6.47.9d | `אַל יעבור את עושרינו (איש) של הָאָרִי` | `*אַל יעבור אותנו עושר הָאָרִי (?)*` | *rā́yo aryáḥ* is one phrase in our books (4.48.1b, 6.14.3b, 6.36.5b), and no man need be supplied; the singular verb stays a crux |
+| 6.47.14a | `כמו גל במורד` | `כמו גל מן המורד` | *pravátaḥ* ablative (Zurich) |
+| 6.47.26a | `הֱיֵה נא` | `אכן הֱיֵה נא` | *hí* was left out |
+| **2. Consistency** | | | |
+| 6.45.16a | `אשר הוא האחד לבדו` | `אשר לבדו אכן` | *yá éka ít* as 6.22.1a; one *éka* had two words, and "the One" is not in the line |
+| 6.45.22a | `ליד הסחוט` | `בסחוט, יחד` | *suté sácā* as 3.53.10b |
+| 6.45.29a | `המרובה ביותר ברבים` | `הראשון מן הרבים, ברבים` | *purūtáma* in all nine older lines |
+| 6.46.13c | `הלא־ישרה, בנתיב` | `הלא־חֲלָקָה, במסלול` | *pánthā* beside *ádhvan* as 6.16.3b; "uneven" (Jamison), not a second "crooked" |
+| 6.47.25a | `לנוטלים` | `למקבלים` | √*dhā* middle "receive" (§11.71) |
+| **3. Hebrew** | | | |
+| 6.45.4c | `דאגתנו הגדולה` | `הדאגה הגדולה לנו` | heard as "our great worry" |
+| 6.45.6c, 6.47.16a | `אתה נאמר`; `נשמע שהוא גיבור` | `נאמר שאתה`; `נשמע שהגיבור מאלף` | no Hebrew; "it sounds as if he is a hero" |
+| 6.46.4b | `שכמוהו כפסוק` | `(אתה) שכמוך כפסוק` | the vocative was heard as an epithet of the battle |
+| 6.47.29a | `הַנְשֵׁם את הארץ` | `בנשימתך מַלֵּא את הארץ` | heard as "resuscitate"; *úpa* √*śvas* caus. "fill with roaring" (Grassmann) |
+| 6.47.30b; 6.45.12c, 6.47.25b | – | `(הלאה)`; a comma dropped | "presses the obstacles"; verb cut from its object |
+
+**Headings, intros, notes:** the title of 6.45 was "the one god" (`האל האחד`) and a heading "the One": now `החבר הצעיר` and words of the lines; the heading "the great worry" is gone. The intro of 6.47 said "one god" of stanza 18: now "Indra".
+Notes corrected: 6.46.9d (Jamison does not read "the spear of these"; 10a refers to the patrons in that commentary too), 6.47.18c (Jamison does see *māyā́* nearing "illusion" here), 6.47.22c (Atithigva: "probably" another name).
+**The points weighed.** *kuvítsa*, *kákṣa*, *ŕ̥cīṣama*, 6.46.14b, 14d, 6.47.4c, 16d, 17c, 21, 22b, 23b: kept, the marks of doubt are right. 6.46.9d–10b: "these" are the patrons. *ayám* in 6.47.1–5 is Soma throughout (4d), though 5cd uses Indra's epithets; `אשר` of 2c is Indra.
+**6.47.15d, ruling:** `את הקודם למאוחר` stays: the text's order, and stanza 17 tells the same (the former friends dropped, the later taken); Jamison's reading in the note. 6.47.25b `זבח` stays (Zurich √*yaj*), with its note. 6.47.29b `העומד (וגם) הנע` stays: MW has *viṣṭhita* "stationary, opposed to *jagat*" for the Rigveda.
+**6.47.18:** every word fits the Rigveda's Sanskrit, and line, note and intro keep the later doctrine out. A Hebrew that shows *rūpáṃ-rūpam práti-rūpaḥ*: `לכל צורה וצורה נהיה תואם־צורה` ("form-matching", the compound as it is built). Recommended for both places, **not entered**: it must change BAU 2.5.19b too.
+**6.44.21d** `מיץ טעים`: confirmed. **The gift list 22–25:** all numbers and things confirmed (10 chests, 10 horses; 10 horses, 10 casks, 10 garments, 10 lumps of gold; 10 chariots, 100 cows). **The drum:** √*śvas* `נשימה`, √*krand* `שאג`, √*stan* `רעם`, √*pruth* `נחר`, one Hebrew each.
+**All copies** (6.45.27, 6.46.1c, 4c, 6.47.12d, 13ab, 18) hold.
+
+**The commonest slips:** a title or heading that says more than the lines ("the one god"); a case or a small word lost (*pravátaḥ*, *paṇīnā́m*, *hí*); a second Hebrew for a word that `lexmap` has (*purūtáma*, √*dhā* middle, *éka ít*); a fixed word that says something else in its new line (`דאגתנו`, `הַנְשֵׁם`, `נשמע ש`);
+a note that gives Jamison a view the commentary does not hold.
+**Left to the coordinator:** `תואם־צורה` in 6.47.18a and BAU 2.5.19b; *prámati* `דאגה` in 7.29.4d, 2.29.2a, 4.16.18c ("our worry" to the ear); *dādhāra* `החזיק` (6.44.24d, 6.47.4d; Jamison, after Kümmel: always "holds", as 3.59.1b `מחזיק`).
+`build` done; `verify RV6.45-47 --strict`: no problems; `check_bible_quotes.py`: 0.
 
 ## Parallels index
