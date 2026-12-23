@@ -41,7 +41,7 @@ Quote checker: 0. `verify`: 0 (the two gate bugs below are fixed).
   *ḫe₂-am₃* `"כך יהי!"` (203–208); `שבח יעלה!` (255, 273); `לבך – יתקרר לי!` (246), `לבך – אל מקומו ישוב לי!` (271); `"רַב!"` / `"רַב לָךְ!"` for *muš₃-am₃(-zu)* (92, 244, 258; = the Lament for Urim 381);
   *X-e "…" ḫu-mu-ra-ab-be₂* `X – "…!" – יאמר לך!` (261–262); `העלמה אִינַנָּה, תהילתך מתוקה.` (274 = ENK 89); `את אפו ארצה (לא) קירב לך` (110–111; = EB 34); `את החושך לאור` + `שם` (210, 253).
 - *Litany rule:* a Sumerian verb = an infinitive, a noun = a noun; the object stands before the infinitive.
-- *Power:* *gur₄* `גדול` (*šag₄ gur₄* `גדולת־הלב`), *nam-gur₄* `גדולה`; *nam-maḫ* `נשגבות`; *nam-nin* `גבירות`; *niĝ₂ gal-gal* `גדולות`; *nun-gal-e-ne* `הנסיכים הגדולים`; *zag gal* `הצד הגדול`; *sa₂* `השתווה` / *sig₁₀* `השווה`; *su-lim* `הוד`; *rab₃* `סד`.
+- *Power:* *gur₄* `גדול` (*šag₄ gur₄* `גדולת־הלב`), *nam-gur₄* `גדולה`; *nam-maḫ* `נשגבות`; *nam-nin* `גבירוּת`; *niĝ₂ gal-gal* `גדולות`; *nun-gal-e-ne* `הנסיכים הגדולים`; *zag gal* `הצד הגדול`; *sa₂* `השתווה` / *sig₁₀* `השווה`; *su-lim* `הוד`; *rab₃* `סד`.
 - *Roads, five words:* *ḫar-ra-an* `אורח`, *ḫe-en-du* `נתיב`, *in-di₃* `שביל`, *ĝiri₃-us₂* `מסלול`, *ka-ĝiri₃* `משעול`.
 - *War and flood:* *mar-uru₅* `סופה` (`מבול` is *a-ma-ru*'s: corrected in 19 and 29, 2026-12-23), *dalḫamun₅* `מערבולת־אבק`; *ĝiš-ĝiš-la₂* `התגוששות`; *sul-sul* `החיש`; *erin₂-ḫuš* `תגרה`; *inbir* `מדון`; *suḫ₃* `מהומה`, *igi suḫ₃* `ערפול עיניים`; *igi suḫ* `עין שולף`; *u₃-dub₂* `גחלת`; *gu₂ ĝar* `צוואר לשים`; *za-ḫa-da* `מעצד`.
 - *Night and day:* *mul-sig₇* `אפלה`; *kana₆* `אופל`; *ku₁₀-ku₁₀* `החשיך` / `חושך`; *zalag* `האיר` / `אור`; *izi-ĝar* `לפיד`; *an-edin* `הערבה העליונה`.
@@ -170,6 +170,54 @@ Hymns 28 and 32 prove nothing: their whole count lines are restored. Hymn 42's 1
 - *Agade, Sargon's capital,* has two hymns, all war; in what is preserved they name neither a king nor Enheduana.
 - *NAĜA,* the soap plant, is the sign that writes both Nisaba and Ereš, and the last hymn plays on it (532, 540); the goddess of writing is born of the reed one writes with (540).
 - *The Bible,* few: 279 ↔ Ps 104:26 [divergence]; 330 ↔ Hab 3:5 [divergence]; 347 ↔ Job 38:25; 465 ↔ 2 Kgs 17:30 [cognate]; 481 ↔ Jer 23:24, almost the same words; 482 ↔ Ps 121:4 [divergence: there the keeper does not sleep]; 483 ↔ Ps 104:22; 501 ↔ Ps 139:15; 541 ↔ Job 38:5; 544 ↔ Qoh 1:10 [divergence]. No Zion psalm.
+
+## Review R3 (INC)
+
+**Scope.** All 233 entries, the header, the headings and the intro. Passes made: (1) fidelity: transliteration, glosses and lemmas, then the Hebrew with its bullets, then ETCSL's English; every member of each litany line (115–172) compared by eye with the Sumerian, none missing and
+the order kept; (2) consistency: `lexmap`, the scripts described in "Review R3 (IDA)" (0 differences), the cross-references to Inana B, Inana and Ebiḫ, the Louvre hymn and others printed and compared; (3) the `>` lines alone, in sequence; (4) notes, header, intro; English quotations by script.
+
+**Lines changed: 30 of 233**, with their bullets; besides, notes only at 9, 17, 20, 83, 84, 92, 107, 113, 135, 249, 253, the heading of 80–90, the header and the intro.
+
+| Kind | `>` lines |
+|---|---|
+| Person (2) | 250, 256 |
+| Mood, copula (2) | 31, 246 |
+| Omitted or added word (3) | 62, 80, 100 |
+| Brackets (3) | 132, 248, 260 |
+| Syntax (3) | 85, 142, 266 |
+| Vocalization of ambiguous words (4) | 48, 61, 214, 267 (and 260, 266) |
+| Wording (13) | 10, 28, 73, 88, 98, 117, 122, 140, 155, 157, 158, 159, 185 |
+
+**Notable fixes**
+- **250** `את עונשך הגדול – בשרי ידע` → `את עונשך הגדול לבשרי הוֹדַעַתְּ`: *ba-e-zu-zu*: the *-e-* is "you" (as *ba-e-zu* elsewhere in the folder), and *zu-zu* is "make known", as in 84. ETCSL ("My body has experienced") passes over both.
+- **256** `לאלוהותך – מי ישתווה?` → `אַתְּ – באלוהותך – מי ישתווה לך?`: *za-e* was missing, and *e-da-* is "with you".
+- **80** `מן הבשר` → `מבשרו`: *su-ni*, the possessor was left out; the note says that `מבשרה` is as possible.
+- **88** `ההפוך` → `שנהפך`: `הפוך` reads "upside down" or as a slur; *bal* is "turned".
+- **142** `שרביט, מלכות לתת` → `שרביט מלכות לתת`: the sceptre of kingship. **155** `שפל, רחב` → `*צר*, רחב`: *sig* / *daĝal* are a pair, like *tur* / *maḫ*.
+- **157, 159** `לדבר נכריות`, `דבר נכרי` → `עוינות`, `דבר עוין` (the first read "foreign women"). **158** `אלימות לדבר` → `לעשות` (*dug₄* as an auxiliary). **122** `להעדיף כסף` ("to prefer money") → `כסף עודף`. **140** `איש שפל` ("a villain") → `איש חלש`.
+- **98** `בשבילך` ("for your sake") → `על שבילך`. **73** `*מלאת־חזה*` ("buxom") → `*מלאת־גאווה*`. **266, 267, 214, 260** `גבירות` "ladies" / `גבירוּת` "ladyship". **100**: a lacuna that the line does not have, removed.
+- **10** `*משקיטה*` → `*משטיחה*`: the lemma, and this hymn writes "silent" with another sign (*sig-ga*, 49); the parallel with Isa 33:8, which depended on the old reading, removed. **246** `ייתם!` → `ייתם`: indicative, not a wish.
+
+**80–90.** The heading `טקס ההיפוך` named a rite that no line names → `עונש, שם חדש וכלי נשק שבורים`; "rite" removed from the notes of 80, 83, 84, 88, 250. 84 and the header said that she *opens* the house of wisdom, and that whoever passed the rite learns what is inside: the verb of the door is not understood;
+corrected, and the parallel with Prov 9:1, built on "opening", removed. The intro said that she "changes the weapons and the names" of the cult persons; it now lists what is written. Kept: no castration, no spindle; man into woman only in 120.
+
+**Authorship.** Header, intro and the notes of 219–220 keep apart what the text says ("I am Enheduana", 219; "I", 220 and 246–254, without the name) and scholarship. The intro's "she is ill" → what 250–251 say. In header and notes `האלה` ("these") → `האֵלה`.
+
+**Decisions settled**
+- 2: "levels" (above). 3 stays. 4: `לו` stays, `מבשרו` to match it, both marked as a choice of the Hebrew. 6: as the coordinator decided. 7: "surpassing An and Enlil": *dirig* with *-da* is "surpass" in Proverb 1 B76 (*nam-uš₂-da nu-ub-dirig*). 8: the gloss carries it.
+- 10: `אמרת` stays (*-zu* in 202–206). 11: a question and a statement; "always" is not written.
+
+**Open points**
+- 1 (5): *kušum₄* alone is a stampede (Enmerkar 414), but *ki … tag*, "touch the ground", may support ETCSL's "crawl": starred. 5 (16) *uzug*: a place, by the parallel with "city" and "house". 9 (176): both readings fit the signs. 12 *ab-bi*, 13 *la₂* (6, 199): no new evidence.
+- 249, 270 *pa bi₂-a-e₃*: *-a-* may be "you" (*bi₂-e-e₃* `הופעת`, Lipit-Eštar B 26): "you made your divinity shine". Noted at 249, not changed.
+- 121 `התרוממות־הלב` for *šag₄-zig₃-ga* reads as elation; the sexual sense stands only in the note. A single word for the folder (and *nīš libbi*) is the coordinator's.
+- 198, 136 *DI-DI*; 98 *ki-šu* `*מקום־היד*`: starred.
+
+**Proposals**
+- `renderings.md`: *kur₂ dug₄* `עוינות / דבר עוין לדבר` (TH 322 has `דבר נכרי`); *inim … sag₉* `דבר … הנעים` (= Enlil and Sud A60); *nam-nin* always `גבירוּת`; *ba-e-* in an address = "you".
+- `inana_tools.py`: traps for `בשבילך` (*in-di₃*), `גבירות` (*nam-nin*), `אלה` (the goddess). No false alarm.
+- **For the TH reviewer:** 429, 459 `מצטננת` (see IDA 103); 322 `נכרי`.
+- **Systematic, for the next reviewer:** Hebrew that is right by the dictionary and reads as something else in today's language (`להעדיף`, `שפל`, `הפוך`, `נכריות`, `בשבילך`), and notes that name a "rite" or a purpose.
 
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.

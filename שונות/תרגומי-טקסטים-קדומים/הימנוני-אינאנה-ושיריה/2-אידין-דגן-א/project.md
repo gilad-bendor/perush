@@ -34,9 +34,9 @@ Quote checker: 0. The pre-set refrains of `../renderings.md` §3 stand as they w
   נשגבה היא.` (110, 126 = 167); `לבת הגדולה של סוּאֵן, אִינַנָּה – "שלום!" אומר לה.` (9 = 43 = 68); `מלמעלה אכן יצאה` (90, 128, 136).
 - *The star:* *izi-ĝar* `לפיד`; *si gal* `קרן גדולה`; *an-ta e₃* `יוצא מלמעלה`; *an-še₃ la₂-a* `התלויה בשמים`; *an-zag* `קצה השמים`; *an-zib₂* (= *telītu*) `המיומנת`; *ud gal* `אור־יום גדול`; *mul dili* `הכוכב היחיד`.
 - *The procession:* *šu … tag* (instruments) `ביד נוגע`; *al-ĝar* `אַלְגַּר`; *saĝ-ur-saĝ* `אנשי־הסַּגּוּרְסַג`, *kur-ĝar-ra* `אנשי־הכּוּרְגַּרָּה`; *a₂ me₃* `זרוע הקרב`; *tug₂ nitaḫ₂* / *nam-munus* `בגד גברים` / `בגד נשיות`; *ešemen* `חבל־הקפיצה`;
-  *rab₃* `סד`; *uš₂* `שפך־דם` / *urin* `דם`; *bal* (libate) `נסך`, of blood (80) and of wine (160); *de₂* `יצק`.
-- *Evening and offerings:* *ĝiri₃ … ul₄* `רגל ממהרים`; *ama₅* `חדרי־הנשים`; *na-izi* `קטורת`; *ĝiš … tag* `הגיש`; *nesaĝ* `ראשית`; *kurun* `סובא`; *gug₂* `עוגה`; *niĝ₂-sa-ḫa* `תנובה`; *eša* `קמח־*אֵשָׁה*`; *diĝir lu₂-ulu₃* `אלי האדם`.
-- *The palace:* *e₂ na de₅* `בית העצה`; *barag … ri* `דוכן הקים`; *niĝ₂-barag₂* `מצע`; *mi₂ zid … i-i* `טיפוח נאמן מעלה` (probably also DID1 15 *mi₂ zi-zi-i*); *ki-nu₂ … ak* `משכב עושה`; *ĝišbun* `משתה`; `ראש מורם – הלך` (= DID1 65–66).
+  *rab₃* `סד`; *uš₂* and *urin* both `דם` (R3); *bal* (libate) `נסך`, of blood (80) and of wine (160); *de₂* `יצק`.
+- *Evening and offerings:* *ĝiri₃ … ul₄* `ממהרים רגל`; *ama₅* `חדרי־הנשים`; *na-izi* `קטורת`; *ĝiš … tag* `הגיש`; *nesaĝ* `ביכורים` (R3; = DIJ 29); *kurun* `סובא`; *gug₂* `עוגה`; *niĝ₂-sa-ḫa* `תנובה`; *eša* `קמח־*אֵשָׁה*`; *diĝir lu₂-ulu₃* `אלי האדם`.
+- *The palace:* *e₂ na de₅* `בית העצה`; *barag … ri* `דוכן הקים`; *niĝ₂-barag₂* `מצע`; *mi₂ zid … i-i* `טיפוח נאמן יעלה` (probably also DID1 15 *mi₂ zi-zi-i*); *ki-nu₂ … ak* `משכב עושה`; *ĝišbun* `משתה`; `ראש מורם – הלך` (= DID1 65–66).
 
 **Key findings**
 - *The ancient mind.* A singer says "hello" (*silim*) to a star. It looks back: in the refrain she marvels at the people (*u₆*, 84), and later the Land marvels at her (135). At her rising beasts, orchards, fish and birds go to
@@ -49,6 +49,51 @@ Quote checker: 0. The pre-set refrains of `../renderings.md` §3 stand as they w
 - *The Bible.* A historical contact of the cult (not of this text) is possible for the roofs, incense, libations and cakes: 145 ↔ Jer 19:13, Zeph 1:5; 158 ↔ Jer 7:18; 160 ↔ Jer 44:19. Shared motifs: 60 ↔ Deut 22:5 [divergence]; 78 ↔ 1 Kgs 18:28;
   18 ↔ Judg 5:31, Ps 19:6; 99 ↔ Ps 104:22 [divergence: there sunrise sends the beasts to bed]; 119 ↔ Job 38:13; 13 ↔ Isa 14:12; 202 ↔ Ps 45:10 [divergence: there the queen stands beside the king].
 - *ETCSL corrected:* 115, 141 "storehouses" (*ama₅*, the women's quarters); 128 "like a warrior" (a copula); 99 "because of my lady" (no such word); 182–192 "thighs" (*ur₂*, lap).
+
+## Review R3 (IDA)
+
+**Scope.** All 241 entries, the header, the headings and the intro. Passes made: (1) fidelity: transliteration and lemmas, then the Hebrew with its bullets, then ETCSL's English; (2) consistency: `lexmap`, and a script for repeated lines (0 differences), for near-identical
+lines (ratio over 0.72), and for each `>` line against the Hebrew of its **פירוק**; DID1 read beside 169–216; (3) the `>` lines alone, in sequence, after the corrections; (4) notes, header, intro; every English quotation checked by script against ETCSL.
+
+**Lines changed: 43 of 241**, with their bullets; besides, notes only at 60, 177, 193, 194, 200, 202, and the header.
+
+| Kind | `>` lines |
+|---|---|
+| Subject, gender, voice (3) | 131, 143, 186 |
+| Tense, copula (3) | 173, 190, 212 |
+| Genitive, apposition (6) | 15, 51, 90, 136, 158, 201 |
+| Omitted, or added without `( )` (4) | 94, 140, 148, 156 |
+| Brackets (3) | 2, 3, 75 |
+| Wording, consistency (24) | 53, 72, 78, 80, 93, 99, 112, 129, 133, 139, 142, 151, 157, 157A, 195, 203, 205, 207, 208, 209, 216, 218, 220, 228 |
+
+**Notable fixes**
+- **143** `לגבירתי, מלב השמים – בטוב הם שָׂמִים` → `גבירתי – מלב השמים – אכן בטוב היא שָׂמָה`: no *-ra* and no *-na-*, a singular verb, and the frame of the refrain (84): the lady is the subject.
+- **131** `אותו לבדו תבחר!` → `היא לבדה תיבחר!`: decision 1, below.
+- **78, 80** `שפך־דם` → `דם`: `שְׁפָךְ דָּם` is the phrase of 1 Kgs 18:28, the very parallel cited there: the translation had made part of the echo. The folder has `דם` for *uš₂* and for *u₃-mun*.
+- **90, 136** `בגבורתה` → `הגיבורה`: *ur-saĝ* is the person ("the hero"), and `בגבורתו` is Judg 5:31, cited at 18.
+- **186** `מזה` → `מַזָּה`: she sprinkles; the form was masculine as well as ambiguous. The added "and" ("oil *and*") removed. **78** `מַזֶּה` (the dagger).
+- **94** *-na-* "for her" was missing (as in 45). **140** `אליה`, **148** `לה` are not written: `( )`. **156** *-da-* `עמה`, as in 141.
+- **173** `בגוזרה` → `בבואה לגזור`: *-ed*, what is about to be done; the one purpose the song gives. **190** `יעלה` (*-ed*; `renderings.md` §5.9).
+- **15** the genitive that precedes its noun: `בגדולתה של נוּגִיג השמים`. **51** *-gal-la*: `האישה של הזקנות הגדולות`. **158** `בדבש תמרים`, not honey and dates.
+- **112, 207, 220** *me-te* `הולמת / הולם` → `עֲדִי`: *me-te unken-na* is `עֲדִי האספה` in the Death of Ur-Namma (33). **151, 195** *nesaĝ* `ביכורים`, as DIJ 29 (`ראשית … ממלאים` read as "first of all").
+- **129** `*משקוף*` → `ה…?`: *zag-si* is unknown (so in Šuruppag 219), and the guess had no support. **2, 3, 75** whole restored words now bracketed.
+
+**Notes, header.** 60: that each person wore both garments is the likely reading, not stated (*a₂* is also "side"); the heading `גברים מימין, נשים משמאל` said that men and women stood apart → `בגד גברים מימין, בגד נשים משמאל`. 194: the speaker is not marked. 202: "in Sumerian he who sits
+beside another is the lesser" had no source; removed; so 200, "almost always he embraces". 99: "for the song there is no difference" removed. Header: "'for the sake of' is not in the song" contradicted 173; it now says that the one purpose stated is the fate of the lands.
+Checked and left: no cult prostitution and no castration are claimed; whose blood is shed is said to be unknown; the goddess's place is given to no woman or priestess.
+
+**Decisions settled**
+- 1: she is chosen. *dili-ni* is said of her in 82, 133 praises her *nam-šul*, and the king has not been named yet. 2: "the true first day" stays: it stands beside *ud nu₂-a* and *zag-mu* (174–176). 3: one Hebrew, as decided. 5: 187A `הלכה`: whoever goes to Iddin-Dagan's lap is not Iddin-Dagan.
+
+**Open points**
+- 4 *sug₄*: the folder has it as "be full" and "be empty"; `*מילאה*` stays starred. 6 (198): who enters whose Egal-maḫ; *-a-ni* and *-da-* decide nothing. 7 (72): no second occurrence. 2 could still be ETCSL's "servants".
+- 143: what she "sets" is not said. 177 *-da-* is left untranslated (noted). 219 (= the variants of 149, 162) *šir₃-ra … ĝal₂* stays starred.
+- 103 `מצטננת` also reads "catches a cold" in today's Hebrew; it is the folder's word for *ni₂ te-en* (TH 429, 459; Enlil in the E-kur 76), so it was not changed here alone. One decision for the four places: perhaps `מצננת את עצמה`.
+- **DID1 15**, its note quotes IDA 190 as `טיפוח נאמן מעלה`: now `יעלה`.
+
+**Proposals**
+- `renderings.md`: *nesaĝ* `ביכורים`; *me-te* `עֲדִי`; *uš₂* `דם` (never `שפך־דם`); *zag-si* `…?`; §3 *mi₂ zid … i-i* as in 190. For the next reviewer: a genitive (*-la*, *-ka*) read as an apposition, and *-na-*, *-da-* passed over.
+- `inana_tools.py`: the trap of *su₃* accepts any vocalized form; the gender (`מַזֶּה` / `מַזָּה`) is the reviewer's. No false alarm.
 
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.

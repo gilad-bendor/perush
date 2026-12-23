@@ -183,3 +183,10 @@ a genitive after *-da* / *-ra* is `(איש) הפשתה …`, not a clause; a cop
 42 of 607 lines changed; details in `3-שירי-דומוזי-ואינאנה/project.md` "Review R2". Binding from it: *-dam* / *-e-dam* = what is about to be done (a future), not `הוא`;
 *mi₂ zid … i-i* `טיפוח נאמן יעלה` (IDA 190); *sig₉* `הניח` (DID1 11, IDA 196); *ĝiš₃ … du₃* `נטע` (never `תקע`); *mi₂ … dug₄* by sense: `בטיפוח דיבר / אמר` of speech, `טיפח` of food.
 Vocalized against a misreading (the first three are traps now): `מַזֶּה` (*su₃*), `בְּחֵן` (*ḫi-li*), `מִצֵּאת` (*e₃-ta*); `סָכָה`, `הִכְנִיסָה`, `כְּבֵדָהּ`, `הַשְּׂמֵחָה`, `בְּקוּמָהּ`.
+
+### 5.10 Review R3 (IDA, INC; merged 2026-12-23)
+43 of 241 and 30 of 233 lines changed; details in `2-אידין-דגן-א/project.md` and `1-אנחדואנה/project.md`, "Review R3". Binding from it:
+*nesaĝ* `ביכורים` (as LSU; the school canon has `ראשית`: a split for the lead); *me-te* `עֲדִי`; *uš₂*, *urin* `דם` (never `שפך־דם`: 1 Kgs 18:28); *ur-saĝ* of Inana `הגיבורה`;
+*kur₂ dug₄* `לדבר עוינות` / `דבר עוין`; *nam-nin* `גבירוּת`; *inim … sag₉* `דבר … הנעים`; *ba-e-* in an address is "you"; a genitive (*-la*, *-ka*) is not an apposition.
+Coordinator: *šag₄-zig₃-ga* `נשיאת־הלב` (INC 121), the Hebrew of its Akkadian equation *nīš libbi* in Maqlû; *ni₂ te-en* stays `הצטנן` (harmonization 2026-12-22), though it also reads
+"caught a cold": for the lead.
