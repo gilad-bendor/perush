@@ -1470,8 +1470,8 @@
 
 ### 267
 `nin₉ nin-e-ne nam nam-ma-tar-re nam-nin-a tum₂-ma`
-> *אחות* הגבירות, אכן גוזרת את הגורל, היאה לגבירוּת,
-- **פירוק:** `nin₉ nin-e-ne` – nin₉ "אחות", אולי כתיב של nin "גבירה", + nin + *-ene-ak* ("*אחות* הגבירות"); `nam nam-ma-tar-re` – nam tar "לגזור גורל", *na-* מחייב ("אכן גוזרת את הגורל"); `nam-nin-a tum₂-ma` – כמו בשורה 260 ("היאה לגבירוּת")
+> *אחות* הַגְּבִירוֹת, אכן גוזרת את הגורל, היאה לגבירוּת,
+- **פירוק:** `nin₉ nin-e-ne` – nin₉ "אחות", אולי כתיב של nin "גבירה", + nin + *-ene-ak* ("*אחות* הַגְּבִירוֹת"); `nam nam-ma-tar-re` – nam tar "לגזור גורל", *na-* מחייב ("אכן גוזרת את הגורל"); `nam-nin-a tum₂-ma` – כמו בשורה 260 ("היאה לגבירוּת")
 - **תרגומים:** ETCSL: "Being fitted for ladyship, you determine the destiny of noble ladies."
 
 ### 268
