@@ -38,3 +38,4 @@ No run of this round waits for the user's approval.
 - 2026-12-23 18:32 UTC: `finalization-plan.md` written; batch V (the Vedic lines, 553 to read) launched as a sub-agent beside runs 4 and 5: three agents.
 - 2026-12-23 18:42 UTC: batch V done and accepted: all 553 lines read, 110 lines changed (25 of them among the 553; the rest the same faults elsewhere in the six books); report `harmonization-batch-V.md`. Batch S (Sumerian, Hittite) launched in its place.
 - 2026-12-23 18:55 UTC: the lead pointed the 73 imperatives that batch V had left bare (they read as a past).
+- 2026-12-23 19:05 UTC: the Vedic verifier read `renderings.md` again at every line: slow, and it crashed when the lead edited that file during a run. The table is now read once per run (`vedic_tools.py`, `_table`): 43 s for the whole corpus, 0 problems. Rule: no edit of a renderings file while its verifier runs.
