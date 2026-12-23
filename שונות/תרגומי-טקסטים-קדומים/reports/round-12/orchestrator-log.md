@@ -10,7 +10,7 @@ Started by the Round 11 session. Plan: `translation-program.md`, "Round 12".
 | 3 (HI4) | the Hittite kings speak (I): Anitta, Ḫattušili I's Testament and Annals, the Palace Chronicle, Telipinu, the Apology of Ḫattušili III | `session_01UnH1L35X9rGw6Vb2QLQP8W` | `translation-round-12-run-3` | 2026-12-23 11:28 UTC | **done** 2026-12-23 15:52 UTC (6 texts, 1,129 entries, every text independently reviewed with a blind first reading – 303 lines changed; the new corpus `כתבי-המלכים-החתיים/`; report `run-3.md`, commit 4fc91144); archived |
 | 4 (EG5) | the love songs, the Harpers' Songs, papyrus Chester Beatty IV, the Aten hymns | – | `translation-round-12-run-4` | – | waits for a slot |
 | 5 (AK3) | Standard Babylonian hymns and prayers | `session_01UnH1L1Qizh86Vs6g5KoRbx` | `translation-round-12-run-5` | 2026-12-23 13:54 UTC | working |
-| 6 (AK4) | the pre-canonical incantations | – | `translation-round-12-run-6` | – | waits for a slot |
+| 6 (AK4) | the pre-canonical incantations | `session_01UnH1L5VX6cFLMqgnu3oKPC` | `translation-round-12-run-6` | 2026-12-23 15:53 UTC | working |
 
 No run of this round waits for the user's approval.
 
