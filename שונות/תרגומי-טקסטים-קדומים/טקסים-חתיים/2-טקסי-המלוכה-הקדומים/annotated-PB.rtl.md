@@ -159,7 +159,7 @@
 
 ### 26
 `wettann=a kutreš=met NU.GÁL`
-> ולשנים – סוף אין לי.
+> ולַשָּׁנִים – סוף אין לי.
 - **פירוק:** `wettann=a` – witt- "year", gen. pl. + =a ("ולשנים"); `kutreš=met` – kutri- "end, limit"(?) + =met "my" ("סוף … לי"); `NU.GÁL` – "there is not" ("אין").
 - **הערות:** kutri- – מלה נדירה, שפירושה "סוף, גבול" עולה מן ההקשר (כאן, 81 ו־150).
 
@@ -168,7 +168,7 @@
 
 ### 27
 `LUGAL-ue=mu maniyaḫḫaen {GIŠ}ḫulugannien {GIŠ}DAG-iz arunaza udaš`
-> לי, למלך, הביא הַכֵּס מן הים את השלטון (ואת) העגלה;
+> לי, למלך, הביא הַכֵּס מן הים את השלטון (ואת) הָעֲגָלָה;
 - **פירוק:** `LUGAL-ue=mu` – dat. + =mu ("לי, למלך"); `maniyaḫḫaen` – maniyaḫḫai- "administration, rule", acc. ("את השלטון"); `{GIŠ}ḫulugannien` – {GIŠ}ḫulukanni- "carriage", acc. ("העגלה"); `{GIŠ}DAG-iz` – nom. ("הַכֵּס"); `arunaza` – aruna- "sea", abl. ("מן הים"); `udaš` – uda- "bring", pret. 3sg ("הביא").
 - **נוסחים:** B: {D}Ḫalmaššuiz, שמו החתי של הַכֵּס כתוב במלואו.
 - **הערות:** השלטון והעגלה (עגלת המלך) באים מן הים; מדוע מן הים, הטקסט אינו אומר.
@@ -189,8 +189,8 @@
 
 ### 30
 `nu EGIR-pa addaš=man {D}U-an walluškimi`
-> ועוד, את אבי, אֵל הַסְּעָרָה, אני משבח."
-- **פירוק:** `EGIR-pa` – "again, further" ("ועוד"); `addaš=man` – atta- "father", acc. + =man "my" ("את אבי"); `{D}U-an` – acc. ("אֵל הַסְּעָרָה"); `walluškimi` – walla- "praise", iter. pres. 1sg ("אני משבח").
+> ואת אבי, אֵל הַסְּעָרָה, אני חוזר ומשבח."
+- **פירוק:** `EGIR-pa` – "back, again" ("חוזר ו־"); `addaš=man` – atta- "father", acc. + =man "my" ("ואת אבי"); `{D}U-an` – acc. ("אֵל הַסְּעָרָה"); `walluškimi` – walla- "praise", iter. pres. 1sg ("אני … משבח").
 
 ### 31
 `nu GIŠ{ḪI.A} LUGAL-uš {D}U-ni wēkzi`
@@ -241,13 +241,13 @@
 
 ### 38
 `[G]U4{ḪI.A}-uš=ma=šmaš kattan wešittat`
-> והבקר רעה תחתיכם,
-- **פירוק:** `[G]U4{ḪI.A}-uš=ma=šmaš` – "cattle", nom. pl. + -ma + =šmaš ("והבקר … תחתיכם"); `wešittat` – wešiya- "graze", mid. pret. ("רעה").
+> והבקר רעו תחתיכם,
+- **פירוק:** `[G]U4{ḪI.A}-uš=ma=šmaš` – "cattle", nom. pl. + -ma + =šmaš ("והבקר … תחתיכם"); `wešittat` – wešiya- "graze", mid. pret. 3sg, collective ("רעו").
 
 ### 39
 `UDU{ḪI.A}-uš=šmaš [ka]ttan wešeyatta`
-> הצאן רעתה תחתיכם.
-- **פירוק:** `UDU{ḪI.A}-uš=šmaš` – "sheep", nom. pl. + =šmaš ("הצאן … תחתיכם"); `wešeyatta` – wešiya- "graze", mid. ("רעתה").
+> הצאן רעו תחתיכם.
+- **פירוק:** `UDU{ḪI.A}-uš=šmaš` – "sheep", nom. pl. + =šmaš ("הצאן … תחתיכם"); `wešeyatta` – wešiya- "graze", mid. 3sg, collective ("רעו").
 
 ### 40
 `kinuna=šmaš=za LUGAL-uš l[aba]rnaš ulanun`
@@ -488,7 +488,7 @@
 
 ### 81
 `wettann=a kutreš=šmit kappūwauwar=šamet UL duqqāri`
-> ולשנים – סופן ומניינן אינם נראים."
+> ולַשָּׁנִים – סופן ומניינן אינם נראים."
 - **פירוק:** `wettann=a` – witt- "year", gen. pl. + =a ("ולשנים"); `kutreš=šmit` – kutri- "end, limit"(?) + =šmit "their" ("סופן"); `kappūwauwar=šamet` – kappuwauwar "counting" + =šamet "their" ("ומניינן"); `UL duqqāri` – tukk- "be visible" + UL ("אינם נראים").
 - **הערות:** המשפטים 80–81 אינם מסומנים כדיבור (אין בהם ‎-wa), אבל הם ממשיכים את תשובתו של הנשר.
 - **הקבלה:** [equivalent] בקשת חיים ארוכים למלך ↔ `יָמִים עַל יְמֵי מֶלֶךְ תּוֹסִיף שְׁנוֹתָיו כְּמוֹ דֹר וָדֹר` (תהלים סא:ז).
@@ -668,7 +668,7 @@
 
 ### 112
 `[LUGAL-i=wa=k]an kāš kāš ištarningain EGIR-pa dāš`
-> "[מן המלך] לקח זה (וגם) זה בחזרה את התחלואה;
+> "זה (וגם) זה לקח בחזרה [מן המלך] את התחלואה;
 - **פירוק:** `[LUGAL-i=wa=k]an` – dat. + -wa ("מן המלך"); `kāš kāš` – kā- "this one", nom., twice ("זה (וגם) זה"); `ištarningain` – ištarningai- "ailment", acc. ("את התחלואה"); `EGIR-pa` – "back, away" ("בחזרה"); `dāš` – dā- "take", pret. 3sg ("לקח").
 
 
@@ -807,8 +807,8 @@
 
 ### 135
 `MU{ḪI.A}-a=šši EGIR-pa newaḫḫir`
-> את שנותיו חידשו בחזרה,
-- **פירוק:** `MU{ḪI.A}-a=šši` – "year", pl. + =šši "his" ("את שנותיו"); `EGIR-pa` – "back, again" ("בחזרה"); `newaḫḫir` – newaḫḫ- "renew", pret. 3pl ("חידשו").
+> חזרו וחידשו את שנותיו,
+- **פירוק:** `MU{ḪI.A}-a=šši` – "year", pl. + =šši "his" ("את שנותיו"); `EGIR-pa` – "back, again" ("חזרו ו־"); `newaḫḫir` – newaḫḫ- "renew", pret. 3pl ("חידשו").
 
 ### 136
 `naḫšaratta[n] newaḫḫir`
@@ -1003,8 +1003,8 @@
 
 ### 167
 `nu namma QĀTAMMA iyanzi`
-> ועוד: עושים כמו כן.
-- **פירוק:** `nu namma` – "again, further" ("ועוד"); `QĀTAMMA` – "likewise" ("כמו כן"); `iyanzi` – iya- "do", pres. 3pl ("עושים").
+> עושים כמו כן עוד פעם.
+- **פירוק:** `nu namma` – "again, further" ("עוד פעם"); `QĀTAMMA` – "likewise" ("כמו כן"); `iyanzi` – iya- "do", pres. 3pl ("עושים").
 
 
 ## §39 – הטחת הבתים החדשים: בפנים
@@ -1075,12 +1075,12 @@
 - **פירוק:** כמו 3.
 
 
-## §43 – "הָאֵלִים שמו את האח"
+## §43 – "הָאֵלִים שָׂמוּ את האח"
 
 ### 179
 `DINGIR{MEŠ}=wa GUNNI dāir`
-> "הָאֵלִים שמו את הָאָח,
-- **פירוק:** `DINGIR{MEŠ}=wa` – nom. pl. + -wa ("הָאֵלִים"); `GUNNI` – "hearth" ("את האח"); `dāir` – dai- "put", pret. 3pl ("שמו").
+> "הָאֵלִים שָׂמוּ את הָאָח,
+- **פירוק:** `DINGIR{MEŠ}=wa` – nom. pl. + -wa ("הָאֵלִים"); `GUNNI` – "hearth" ("את האח"); `dāir` – dai- "put", pret. 3pl ("שָׂמוּ").
 - **הקבלה:** [equivalent] האח שבבית המלך ↔ `וְהַמֶּלֶךְ יוֹשֵׁב בֵּית הַחֹרֶף` … `וְאֶת הָאָח לְפָנָיו מְבֹעָרֶת` (ירמיהו לו:כב), המקום היחיד במקרא שבו נזכרת אח; שם היא מקום השריפה של דבר האל, כאן מקום מושבם של האלים.
 
 ### 180
@@ -1173,8 +1173,8 @@
 
 ### 195
 `LUGAL-ušš=a MUNUS.LUGAL-ašš=a DINGIR{MEŠ}-aš x[ … ] ašandu`
-> והמלך והמלכה – של הָאֵלִים […] יהיו!
-- **פירוק:** `LUGAL-ušš=a MUNUS.LUGAL-ašš=a` – nom. ("והמלך והמלכה"); `DINGIR{MEŠ}-aš` – gen. (or dat.) pl. ("של הָאֵלִים"); `ašandu` – eš- "be", imp. 3pl ("יהיו").
+> גם המלך וגם המלכה – של הָאֵלִים […] יהיו!
+- **פירוק:** `LUGAL-ušš=a MUNUS.LUGAL-ašš=a` – nom. + =a … =a ("גם המלך וגם המלכה"); `DINGIR{MEŠ}-aš` – gen. (or dat.) pl. ("של הָאֵלִים"); `ašandu` – eš- "be", imp. 3pl ("יהיו").
 
 ### 196
 `LUGAL-aš DUMU{MEŠ} [ … ]`
@@ -1214,7 +1214,7 @@
 
 ### 202
 `1 wakšur Ì.ŠAḪ 1 wakšur LÀL 1 GA.KIN.AG 1 EMṢU SÍG BABBAR SÍG GE6 1 ŠĀDU BAPPIR 1 ŠĀDU DIM4 {GIŠ}šamama {GIŠ}GEŠTIN ḪÁD.DU.A {GIŠ}lēti {GIŠ}šuwaitar KUŠ.GU4 MUN mašiwan=šan ḫaššī anda ḫandaittari`
-> וַקְשׁוּר אחד של שומן־חזיר, וַקְשׁוּר אחד של דבש, גבינה אחת, קֵבָה אחת(?), צמר לָבָן, צמר שחור, שָׁאדוּ אחד של לחם־שכר, שָׁאדוּ אחד של לתת, אגוזי־שַׁמַּמָּה, צימוקים, (עץ) לֶיטִי, (עץ) שׁוּוַיְתַר, עור שור, מלח – ככל אשר נערך אל תוך הָאָח.
+> וַקְשׁוּר אחד של שומן־חזיר, וַקְשׁוּר אחד של דבש, גבינה אחת, קֵבָה אחת(?), צמר לָבָן, צמר שחור, שָׁאדוּ אחד של לחם־שכר, שָׁאדוּ אחד של לֶתֶת, *אגוזי־שַׁמַּמָּה*, צימוקים, (עץ) לֶיטִי, (עץ) שׁוּוַיְתַר, עור שור, מלח – ככל אשר נערך אל תוך הָאָח.
 - **פירוק:** `1 wakšur Ì.ŠAḪ` – wakšur (a measure or vessel) of lard ("וקשור אחד של שומן־חזיר"); `1 wakšur LÀL` – "honey" ("וקשור אחד של דבש"); `1 GA.KIN.AG` – "cheese" ("גבינה אחת"); `1 EMṢU` – "rennet"(?) ("קבה אחת"); `SÍG BABBAR` – "white wool" ("צמר לָבָן"); `SÍG GE6` – "black wool" ("צמר שחור"); `1 ŠĀDU BAPPIR` – Akk. ŠĀDU (a measure) of beer-bread ("שאדו אחד של לחם־שכר"); `1 ŠĀDU DIM4` – "malt" ("שאדו אחד של לתת"); `{GIŠ}šamama` – (a nut) ("אגוזי־שממה"); `{GIŠ}GEŠTIN ḪÁD.DU.A` – "raisins" ("צימוקים"); `{GIŠ}lēti` – (a tree or its product) ("ליטי"); `{GIŠ}šuwaitar` – (a tree or its product) ("שוויתר"); `KUŠ.GU4` – "ox-hide" ("עור שור"); `MUN` – "salt" ("מלח"); `mašiwan=šan` – mašiwant- "as much as" ("ככל אשר"); `ḫaššī anda` – "into the hearth" ("אל תוך האח"); `ḫandaittari` – ḫandai- "arrange", mid. pres. 3sg ("נערך").
 
 
@@ -1292,8 +1292,8 @@
 
 ### 215
 `LUGAL-š=a MUNUS.LUGAL-š=a QĀTAMMA iyatnianteš ašandu`
-> כך גם המלך והמלכה שופעים יהיו,
-- **פירוק:** `LUGAL-š=a MUNUS.LUGAL-š=a` – nom. + =a "also" ("גם המלך והמלכה"); `QĀTAMMA` – "likewise" ("כך"); `iyatnianteš` – iyatniyant-, nom. pl. ("שופעים"); `ašandu` – eš- "be", imp. 3pl ("יהיו").
+> כך גם המלך וגם המלכה שופעים יהיו,
+- **פירוק:** `LUGAL-š=a MUNUS.LUGAL-š=a` – nom. + =a "also" ("גם המלך וגם המלכה"); `QĀTAMMA` – "likewise" ("כך"); `iyatnianteš` – iyatniyant-, nom. pl. ("שופעים"); `ašandu` – eš- "be", imp. 3pl ("יהיו").
 
 ### 216
 `uddārr=a=šmaš QĀTAMMA uktūri ēšdu`

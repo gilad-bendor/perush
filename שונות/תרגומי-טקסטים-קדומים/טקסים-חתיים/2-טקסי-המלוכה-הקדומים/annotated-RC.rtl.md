@@ -31,8 +31,8 @@
 
 ### 11
 `[a]nda=ma namma 2 GAL lāleš AN.B[AR-aš (…)] anda DUMU.É.GAL pētai`
-> ועוד: שתי לשונות ברזל גדולות […] – פנימה נושא (אותן) נער ההיכל,
-- **פירוק:** `[a]nda=ma namma` – anda "in, in addition" + -ma, namma "further" ("ועוד"); `2` – "two" ("שתי"); `GAL` – GAL "great" ("גדולות"); `lāleš` – lāla- "tongue", nom. pl. ("לשונות"); `AN.B[AR-aš` – AN.BAR "iron", gen. ("ברזל"); `anda pētai` – peda- "carry" + anda "in", pres. 3sg ("פנימה נושא"); `DUMU.É.GAL` – a palace attendant ("נער ההיכל").
+> ונוסף על כך – ועוד: שתי לשונות ברזל גדולות […] – פנימה נושא (אותן) נער ההיכל,
+- **פירוק:** `[a]nda=ma namma` – anda "in, in addition" + -ma, namma "further" ("ונוסף על כך – ועוד"); `2` – "two" ("שתי"); `GAL` – GAL "great" ("גדולות"); `lāleš` – lāla- "tongue", nom. pl. ("לשונות"); `AN.B[AR-aš` – AN.BAR "iron", gen. ("ברזל"); `anda pētai` – peda- "carry" + anda "in", pres. 3sg ("פנימה נושא"); `DUMU.É.GAL` – a palace attendant ("נער ההיכל").
 - **הערות:** הלשון היא מן הסתם הדיבור הרע, הדיבה והקללה; כאן היא נעשית חפץ של ברזל, שאפשר לשים בפה ולהוציא ממנו (44). אפשר גם לפרש GAL "כוסות": "שתי כוסות, לשונות ברזל"; אבל השורה הבאה מונה "אחת למלך, אחת למלכה".
 - **הקבלה:** [equivalent] לשון כדבר מזיק, שמבקשים להינצל ממנו ↔ `יְהוָה הַצִּילָה נַפְשִׁי מִשְּׂפַת שֶׁקֶר מִלָּשׁוֹן רְמִיָּה` (תהלים קכ:ב); שם הלשון היא משל לדובר, כאן – חפץ ברזל הנמסר בפועל.
 
@@ -286,8 +286,8 @@
 
 ### 55
 `tarueni=ma=at ēšḫar`
-> ואנו אומרים לה: "דם".
-- **פירוק:** `tarueni=ma=at` – tar- "say, call", pres. 1pl + =at "it" ("ואנו אומרים לה"); `ēšḫar` – ēšḫar "blood" ("דם").
+> ואנו אומרים עליה: "דם".
+- **פירוק:** `tarueni=ma=at` – tar- "say, call", pres. 1pl + =at "it" ("ואנו אומרים עליה"); `ēšḫar` – ēšḫar "blood" ("דם").
 - **הערות:** נותנים לנוזל שֵׁם, "דם"; בהמשך (203, 224) הטרליפה והדם נזכרים יחד.
 
 ### 56
@@ -349,8 +349,8 @@
 
 ### 66
 `MUNUS.LUGAL-an=a šāwataraš ḫalzai`
-> ואת המלכה קורא איש־הקרן.
-- **פירוק:** `MUNUS.LUGAL-an=a` – MUNUS.LUGAL, acc. + =a ("ואת המלכה"); `šāwataraš` – šāwatar "horn", gen.: "(the one) of the horn" ("איש־הקרן"); `ḫalzai` – ḫalzai- "call", pres. 3sg ("קורא").
+> ולמלכה קורא איש־הקרן.
+- **פירוק:** `MUNUS.LUGAL-an=a` – MUNUS.LUGAL, acc. + =a ("ולמלכה"); `šāwataraš` – šāwatar "horn", gen.: "(the one) of the horn" ("איש־הקרן"); `ḫalzai` – ḫalzai- "call", pres. 3sg ("קורא").
 
 ### 67
 `LUGAL-uš ERÍN{MEŠ}-an 3-Š[U alla]ppaḫḫi`
@@ -441,8 +441,8 @@
 
 ### 81
 `ta [DING]IR{MEŠ}-aš kiššan mēmaḫḫi`
-> ואומר אני לָאֵלִים כך:
-- **פירוק:** `ta` – "and" ("ו"); `[DING]IR{MEŠ}-aš` – DINGIR "god", dat. pl. ("לָאֵלִים"); `kiššan` – "thus" ("כך"); `mēmaḫḫi` – mema- "say", pres. 1sg ("אומר אני").
+> ואני אומר לָאֵלִים כך:
+- **פירוק:** `ta` – "and" ("ו"); `[DING]IR{MEŠ}-aš` – DINGIR "god", dat. pl. ("לָאֵלִים"); `kiššan` – "thus" ("כך"); `mēmaḫḫi` – mema- "say", pres. 1sg ("אני אומר").
 
 ### 82
 `tuwattu DINGIR{MEŠ}-eš`
@@ -974,8 +974,8 @@
 
 ### 173
 `anda=ma [mān LUGAL-aš] MUNUS.LU[GAL-aš=a] ḫatūgan ēšḫar papra[tar d]āḫḫ[i]`
-> ועוד: [כאשר] אני לוקח [מן המלך] ומן המלכה את האימה, את הדם, את הטומאה,
-- **פירוק:** `anda=ma` – "in addition" ("ועוד"); `[mān` – "when" ("כאשר"); `LUGAL-aš]` – gen. ("מן המלך"); `MUNUS.LU[GAL-aš=a]` – gen. ("ומן המלכה"); `ḫatūgan` – ḫatuga- "terrible, terror" ("את האימה"); `ēšḫar` – "blood" ("את הדם"); `papra[tar` – paprātar "impurity" ("את הטומאה"); `d]āḫḫ[i]` – dā- "take", pres. 1sg ("אני לוקח").
+> ונוסף על כך: [כאשר] אני לוקח [מן המלך] ומן המלכה את האימה, את הדם, את הטומאה,
+- **פירוק:** `anda=ma` – "in addition" ("ונוסף על כך"); `[mān` – "when" ("כאשר"); `LUGAL-aš]` – gen. ("מן המלך"); `MUNUS.LU[GAL-aš=a]` – gen. ("ומן המלכה"); `ḫatūgan` – ḫatuga- "terrible, terror" ("את האימה"); `ēšḫar` – "blood" ("את הדם"); `papra[tar` – paprātar "impurity" ("את הטומאה"); `d]āḫḫ[i]` – dā- "take", pres. 1sg ("אני לוקח").
 
 ### 174
 `ta išpanti 2-TAM išš[anaš(?)] zuwālu[wa]l iemi`
@@ -1028,8 +1028,8 @@
 
 ### 183
 `anda=ma 9 muri[yala]n išgarandan ūk kuin ḫarmi`
-> ועוד: תשע מוּרִיַּלוֹת מושחלות, אשר אני מחזיק.
-- **פירוק:** `anda=ma` – "in addition" ("ועוד"); `9` – "nine" ("תשע"); `muri[yala]n` – muriyala-, acc. ("מוריילות"); `išgarandan` – išgarant- "strung, stuck", ptcp. acc. ("מושחלות"); `ūk` – "I" ("אני"); `kuin` – kui- rel., acc. ("אשר"); `ḫarmi` – ḫark- "hold" ("מחזיק").
+> ונוסף על כך: תשע מוּרִיַּלוֹת מושחלות, אשר אני מחזיק.
+- **פירוק:** `anda=ma` – "in addition" ("ונוסף על כך"); `9` – "nine" ("תשע"); `muri[yala]n` – muriyala-, acc. ("מוריילות"); `išgarandan` – išgarant- "strung, stuck", ptcp. acc. ("מושחלות"); `ūk` – "I" ("אני"); `kuin` – kui- rel., acc. ("אשר"); `ḫarmi` – ḫark- "hold" ("מחזיק").
 
 
 ## §34 – הלילה: ספל ליד המלך, ספל ליד המלכה
@@ -1241,7 +1241,7 @@
 
 ### 226
 `ta LUGAL-i MUNUS.LUGAL-(i)=ya tarueni`
-> למלך ולמלכה אנו אומרים.
+> למלך ולמלכה אנו אומרים (אותו).
 - **פירוק:** `LUGAL-i MUNUS.LUGAL-(i)=ya` – dat. ("למלך ולמלכה"); `tarueni` – tar- "say, tell", pres. 1pl ("אנו אומרים").
 
 ### 227
@@ -1432,8 +1432,8 @@
 
 ### 260
 `anda ḫalkiyaš=a ZÍZ{ḪI.A}-aš=a ḫaršār=a`
-> ועוד: גם ראשי התבואה וגם ראשי הכוסמת –
-- **פירוק:** `anda` – "in addition" ("ועוד"); `ḫalkiyaš=a` – ḫalki- "grain", gen. + =a ("גם התבואה"); `ZÍZ{ḪI.A}-aš=a` – ZÍZ, gen. + =a ("וגם הכוסמת"); `ḫaršār=a` – "heads" + =a ("ראשי").
+> ונוסף על כך: גם ראשי התבואה וגם ראשי הכוסמת –
+- **פירוק:** `anda` – "in addition" ("ונוסף על כך"); `ḫalkiyaš=a` – ḫalki- "grain", gen. + =a ("גם התבואה"); `ZÍZ{ḪI.A}-aš=a` – ZÍZ, gen. + =a ("וגם הכוסמת"); `ḫaršār=a` – "heads" + =a ("ראשי").
 
 ### 261
 `nu apat=a GÌR=ŠUNU kitta`

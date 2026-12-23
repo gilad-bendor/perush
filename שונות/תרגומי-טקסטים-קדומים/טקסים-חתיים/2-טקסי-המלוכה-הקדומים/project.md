@@ -129,3 +129,15 @@ The clean files are not rebuilt (no `build` in the brief): until then `verify` r
 
 **Tables and other texts.** *ḫaḫḫal-*: RC `זרד`, SG 1:16 `שיח` (accept as a split by sense, or harmonize). *karap-*: JS `בולע`, the Laws `יטרוף`. *ark-*: PB 36 `טיפס`, ZA 2.4 `עולה`. The fixed string of RC 145 (*uktūri* with a bread) and of PB 131 changed: see above.
 **Open.** The CHD references in the notes (PB 147, 180, 210; RC 240) could not be checked: no CHD volume is on disk.
+
+**Second and third read-throughs, separately (after the merge and build).** The list above is the first reading; where a line is in both, this one holds.
+- **(b) Consistency** (the lemma ↔ Hebrew map both ways, per text and over RC, PB, BT, JS; every near-identical pair of lines side by side): RC 5, PB 4 `>` lines.
+  RC 11, 173, 183, 260 *anda(=ma)* `ועוד` → `ונוסף על כך` (the Instructions' fixed string; `ועוד` is *namma*'s, and RC 11 has both words); RC 81 the order of RC 33 (`ואני אומר … כך:`);
+  PB 30 EGIR-*pa* `ועוד` → `חוזר ומשבח` (as 148); PB 195, 215 X=*a* Y=*a* `גם המלך וגם המלכה` (as 210); PB 202 `*אגוזי־שַׁמַּמָּה*` starred as in D12 and JS.
+  All fixed strings and command / execution pairs (RC 85, 92, 120, 157, 169–172; PB 3, 7–10 / 171–175, 91–98 / 113–119, 158 / 176, 189–200) agree but for brackets.
+- **(c) Hebrew** (the `>` lines alone, in order): RC 3, PB 10 `>` lines (PB 202 in both passes).
+  RC 55 `אומרים עליה` (`לה` reads as an address to the liquid); RC 66 `ולמלכה קורא` (`את המלכה קורא` reads "reads"); RC 226 `(אותו)` (the relative clause hung in the air).
+  PB 26, 81 `ולַשָּׁנִים` ("for two"); PB 27 `הָעֲגָלָה` ("the heifer"); PB 38, 39 `רעו` (`רעה` reads "evil", the word just before); PB 112 the subject before the verb (`לקח זה` read "took this"); PB 135 `חזרו וחידשו`;
+  PB 167 a main clause cannot open with `ועוד:`, now `עושים כמו כן עוד פעם.`; PB 179 `שָׂמוּ` ("his name"); PB 202 `לֶתֶת` ("to give").
+- **Kept after checking:** RC 34 `יושבי הארץ` (*utniyant-*: so SH 15, ST 1:28); RC 258, 271 `כאב, אוי ואת מצוקות־`; PB 137 `תואר` (the table).
+- **For other texts:** `לתת` "malt" unvocalized in DG 34.4; a trap row for `שמו` (*dai-* pret.) and `לתת` (DIM₄) would help.

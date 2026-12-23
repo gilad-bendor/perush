@@ -1124,8 +1124,8 @@
 
 ### 34.4
 `ŠE ZÍZ še-pí-it pá[r-ḫ]u-e-na GÚ.GAL GÚ.GAL.GAL GÚ.TUR kar-aš DIM₄ BAPPIR`
-> שעורה, כוסמת, שֶׁפִּיט, פַּרְחוּאֶנָה, חימצה, פולים, עדשים, קַרַשׁ, לתת, לחם־שכר,
-- **פירוק:** `ŠE` – ŠE "barley" ("שעורה"); `ZÍZ` – ZÍZ "emmer" ("כוסמת"); `še-pí-it` – šeppit-, a cereal ("שפיט"); `pá[r-ḫ]u-e-na` – parḫuena-, a cereal or pulse ("פרחואנה"); `GÚ.GAL` – GÚ.GAL "chick-peas" ("חימצה"); `GÚ.GAL.GAL` – GÚ.GAL.GAL "broad beans" ("פולים"); `GÚ.TUR` – GÚ.TUR "lentils" ("עדשים"); `kar-aš` – karaš, a wheat (elsewhere the word for ZÍZ) ("קרש"); `DIM₄` – DIM₄ "malt" ("לתת"); `BAPPIR` – BAPPIR "beer-bread" ("לחם־שכר").
+> שעורה, כוסמת, שֶׁפִּיט, פַּרְחוּאֶנָה, חימצה, פולים, עדשים, קַרַשׁ, לֶתֶת, לחם־שכר,
+- **פירוק:** `ŠE` – ŠE "barley" ("שעורה"); `ZÍZ` – ZÍZ "emmer" ("כוסמת"); `še-pí-it` – šeppit-, a cereal ("שפיט"); `pá[r-ḫ]u-e-na` – parḫuena-, a cereal or pulse ("פרחואנה"); `GÚ.GAL` – GÚ.GAL "chick-peas" ("חימצה"); `GÚ.GAL.GAL` – GÚ.GAL.GAL "broad beans" ("פולים"); `GÚ.TUR` – GÚ.TUR "lentils" ("עדשים"); `kar-aš` – karaš, a wheat (elsewhere the word for ZÍZ) ("קרש"); `DIM₄` – DIM₄ "malt" ("לֶתֶת"); `BAPPIR` – BAPPIR "beer-bread" ("לחם־שכר").
 - **הערות:** *karaš* הוא במקום אחר הקריאה החתית של ZÍZ, "כוסמת"; כאן שתי המלים באות זו לצד זו, ולכן *karaš* נשאר בתעתיק.
 
 ### 34.5

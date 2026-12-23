@@ -111,3 +111,12 @@ goes on; said in the note). JS 2: no line says "the dead" or that they "know": o
 **For other texts.** OA (project 5) has `מחוצה` unvocalized twice (`נִי, שִׁי, הדרך משמאל מחוצה,`; `"פַּתִּיָּה מחוצה מטה."`): it reads "outside"; vocalize `מְחוּצָה`. A trap row for `מחוץ` / `מחוצה` with *walḫ-* would catch it (a table gap). SISKUR in BT 9 is `מנחה` (an offering given), as in OA and QV:
 K5's "rites `טקס`" needs the words "by sense".
 **Index.** BT 5 ↔ Gen 50:10 is now conditional (whether the first ritual is for a dead person is not said).
+
+**Second and third read-throughs, separately (after the merge and build).**
+- **(b) Consistency:** BT 0, JS 1: JS 1:114 *līta* is PB 202's *lēti-*: `לֶיטִי?`. The bone rite's offerings (BT 11–25) and the poem's refrains agree copy against copy.
+- **(c) Hebrew:** BT 1, JS 10.
+  BT 7 `מארץ (אחרת)` (`מן הארץ` reads "from the Land" or "from the ground"; HW² and CHD in HPM's footnote: a distant land).
+  **JS 1:1–4** `יָשֵׁן`, `יְשֵׁנִים`, `יְשֵׁנָה` vocalized: unvocalized, the poem opened with an *old* ox, sheep, heaven and earth (the heading and the introduction too).
+  JS 1:10, 13, 16, 21, 24 `ותשים אותו במקומו!` / `וישימו …` (`ובמקומו תשים אותו` reads "and instead of it"): **this replaces the fixed string of translator 2's table**, at all five copies.
+  JS 1:119 `ומתחת (לה) לחם־צבא` (it read "and beneath a soldier-bread").
+- **For other texts:** `ישן` "asleep" stands unvocalized in HE 4:15 (`וכחמור ישן`: "an old donkey"); a trap row for `ישן` with *šupp-* would catch it.
