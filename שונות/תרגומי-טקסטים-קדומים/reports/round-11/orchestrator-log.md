@@ -6,7 +6,7 @@ Started by the Round 10 session. Plan: `translation-program.md`, "Round 11".
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
 | 1 (RV5) | the Rigveda, Book 5 whole | `session_01UnH1L238WrPoHqXTwaBZYB` | `translation-round-11-run-1` | 2026-12-22 22:51 UTC | running, 1 agent |
-| 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | `session_01UnH1L3ZMDmJt8MwAvQHpto` | `translation-round-11-run-2` | 2026-12-22 22:51 UTC | running, 1 agent |
+| 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | `session_01UnH1L3ZMDmJt8MwAvQHpto` | `translation-round-11-run-2` | 2026-12-22 22:51 UTC | **done** 2026-12-23 03:29 UTC (25 texts, 2,134 lines, every text independently reviewed – 198 lines changed; the new corpus `הימנוני-אינאנה-ושיריה/`; report `run-2.md`, commit 88e9a3d1); archived |
 | 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | `session_01UnH1L4UTpSSJKNnrcXmjCa` | `translation-round-11-run-3` | 2026-12-22 22:51 UTC | running, 1 agent |
 | 4 (HI3) | the Hittite rites of kingship and the dead | – | – | – | next free slot |
 | 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | – | – | – | after run 1 (same corpus and tool) |
@@ -28,3 +28,5 @@ No run of this round waits for the user's approval.
 - 2026-12-22 22:51 UTC: the hourly watchdog created (`25 * * * *`, `trig_012Wrjf2q2rxavDNgDAL6koE`); runs 1, 2, 3 launched, one agent each.
 - 2026-12-22 ≈ 23:15 UTC: **the 5-hour limit stopped all three runs** (24 minutes in: Round 10 had used most of that window; the weekly limit stood at 43%). Pushed by then: the set-ups of runs 2 and 3; nothing of run 1. Reset 00:20 UTC.
 - 2026-12-23 00:26 UTC: the watchdog's first firing after the reset found the three failed turns; quota `allowed` (next 5-hour reset 05:20 UTC); runs 1, 2, 3 resumed.
+- 2026-12-23 01:25, 02:25, 03:25 UTC: check-ins – all three runs working; from 03:15 a 5-hour `allowed_warning` (reset 05:20 UTC).
+- 2026-12-23 03:30 UTC: run 2 done; no question for the user. For the finalization: its ten bullets of splits; `check_bible_quotes.py` silently skips a book name written with a maqaf (`שמואל־ב`) – fix it once the parallel runs are done and re-check the folder. Run 4 (HI3) takes its slot.
