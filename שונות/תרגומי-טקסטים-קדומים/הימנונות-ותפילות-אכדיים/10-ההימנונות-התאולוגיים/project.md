@@ -17,7 +17,7 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 ### Parallels index (TH-A)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
-| ESM 3 | *hamim tašīlāti ahiz riddi ša šūturu hasīsa* | האוסף חגיגות, האוחז הגינות, אשר יתר (הוא) בתבונה, | – | [cognate] | the words: *aḫāzu* ~ אחז; *šūturu* ~ יתר |
+| ESM 3 | *hamim tašīlāti ahiz riddi ša šūturu hasīsa* | האוסף חגיגות, האוחז הגינות, אשר יָתֵר (הוא) בתבונה, | – | [cognate] | the words: *aḫāzu* ~ אחז; *šūturu* ~ יתר |
 | ESM 6 | *marūtuk ina ilī atra hasīs palka uznī* | מַרְדּוּךְ, בין האלים – יתר־תבונה, רחב־אוזניים, | – | [cognate] | the words: *atru* ~ יתר; *uznu* ~ אוזן |
 | ESM 7 | *beʾer ṣurrašu šadil karšāšu ṣemer niklāti* | *מובחרות* טוחותיו, מרווחת בטנו, תפוחה ממחוכמות, | איוב לח:לו | [equivalent] | wisdom sits in the inward parts of the body |
 | ESM 8 | *rūq niṭlāšu arkā īnāšu ibarrâ gimra* | רחוק מבטו, ארוכות עיניו, בוחנות את הכול; | – | [cognate] | the words: *rêqu* ~ רחק; *arāku* ~ ארך; *īnu* ~ עין |
@@ -37,8 +37,8 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 | ESM 28 | *ša ina igigal(li) mērešīšu ibannû mithurta šamê u erṣeta uddišu anu (u) enlil īhuzū aširta* | אשר בשכל בינתו בונה הוא *התאמה*; את השמים ואת הארץ חידש, אָנוּ ואֶנְלִיל אחזו מקדש; | – | [cognate] | the word: *edēšu* ~ חדש |
 | ESM 29 | *nagbu rikis kala qātuššu paqdu uznu rapaštu šumdulu (šūturu) hasīsu zikirka marūtuk-ma* | המעמקים, קשר הכול, בידו מופקדים; אוזן רחבה, תבונה מרווחת ויתרה: זִכרך – מרדוך. | – | [cognate] | the word: *paqādu* ~ פקד |
 | ESM 30 | *šumka addu ērim sihip šamāmī ša ina kiṣir urpāti urtaṣṣanu ramīmšu* | שמך אַדּוּ – המחפה את כסות השמים, אשר בקשר העננים רועמת נהמתו. | תהלים עז:יט | [equivalent] | thunder as the god's voice |
-| ESM 31 | *ana rigmīšu šamû u erṣetu irūbū šadû ītarrurū iddallahā tâmātu* | לקולו השמים והארץ רועדים, ההרים מזדעזעים, נדלחים הימים; | שמואל ב כב:ח | [equivalent] | heaven and earth shake at the god's storm: a shared motif |
-| ESM 31 | *ana rigmīšu šamû u erṣetu irūbū šadû ītarrurū iddallahā tâmātu* | לקולו השמים והארץ רועדים, ההרים מזדעזעים, נדלחים הימים; | – | [cognate] | the words: *dalāḫu* ~ דלח; *tiāmtu* ~ תהום |
+| ESM 31 | *ana rigmīšu šamû u erṣetu irūbū šadû ītarrurū iddallahā tâmātu* | לקולו השמים והארץ רועדים, ההרים מזדעזעים, נדלחים הַיַּמִּים; | שמואל ב כב:ח | [equivalent] | heaven and earth shake at the god's storm: a shared motif |
+| ESM 31 | *ana rigmīšu šamû u erṣetu irūbū šadû ītarrurū iddallahā tâmātu* | לקולו השמים והארץ רועדים, ההרים מזדעזעים, נדלחים הַיַּמִּים; | – | [cognate] | the words: *dalāḫu* ~ דלח; *tiāmtu* ~ תהום |
 | ESM 32 | *nabnīt ayyaba iṭṭarrada ana šupli ina tirik qinnazīšu unammaru kibrāti* | בְּנוּי הים מגורש אל העומק; בהצלפת שוטו מאיר הוא את הקצוות; | איוב כו:יב | [equivalent] | the god against the sea and its creatures |
 | ESM 33 | *gugal šamê u erṣeti mušaznin nuhši pātiq tiʾûti mudeššû urqīti zikirka marūtuk-ma* | מפקח התעלות של השמים והארץ, הממטיר שפע, המעצב מזון, המדשיא ירק: זִכרך – מרדוך. | – | [cognate] | the words: *dešû* ~ דשא; *urqītu* ~ ירק |
 | ESM 34 | *šumka nannāru muddiš arhi mušaqqil middat ūmi u mūši munammer eṭûti* | שמך נַנָּר – המחדש את החודש, השוקל את מידת היום והלילה, המאיר עלטה, | – | [cognate] | the words: *edēšu* ~ חדש; *šaqālu* ~ שקל; *middatu* ~ מידה |
@@ -51,13 +51,13 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 | ESM 41 | *šumka utaʾūlu bēlu gašru ṣāmid abūbi rākib mehî dāʾiš raggi u ... [ ... ]* | שמך אוּתַאוּלוּ – אדון כביר, הרותם מבול, הרוכב על סופה, הַדָּשׁ את הרשע ו… […] | תהלים קד:ג | [equivalent] | the storm as the god's mount; here the flood too is harnessed |
 | ESM 42 | *ša ina tāhāzīšu danni zaqti munnarbu ana napšati lā uṣṣû* | אשר במלחמתו החזקה, המחודדת, (גם) המהיר אל החיים אינו יוצא, | – | [cognate] | the words: *aṣû* ~ יצא; *napištu* ~ נפש |
 | ESM 44 | *šadû dannūtu kīma baṣṣi išahhuhū zikirka marūtuk-ma* | הרים חזקים כמו חול מתפוררים: זִכרך – מרדוך. | חבקוק ג:ו | [equivalent] | mountains crumble before the god |
-| ESM 46 | *kāmû ēnûti ( ... ) lā ānihu ša kakkašu abūbu dabru maṣi lā īdû* | האוסר את *המחליפים* … שאינו עייף; אשר נשקו מבול תוקפן, "דַּי" אינו יודע; | ישעיהו מ:כח | [equivalent] | the god does not tire |
+| ESM 46 | *kāmû ēnûti ( ... ) lā ānihu ša kakkašu abūbu dabru maṣi lā īdû* | האוסר את *ההפכפכים* … שאינו עייף; אשר נשקו מבול תוקפן, "דַּי" אינו יודע; | ישעיהו מ:כח | [equivalent] | the god does not tire |
 | ESM 50 | *māhiṣ mu[hhi ... ] ...* | המוחץ קודקוד […] … | תהלים סח:כב | [cognate] | *maḫāṣu* ~ מחץ, with the same object, the skull |
-| ESM 53 | *šumka pa[lil š]ūturu ālik mahri ašar[ēdu ... ]* | שמך פָּלִיל – היתר, ההולך לפנים, הראשון […] | שמות יג:כא | [equivalent] | the god who goes in front |
+| ESM 53 | *šumka pa[lil š]ūturu ālik mahri ašar[ēdu ... ]* | שמך פָּלִיל – הַיָּתֵר, ההולך לפנים, הראשון […] | שמות יג:כא | [equivalent] | the god who goes in front |
 | ESM 54 | *pētû urhi u ṭūdi ēsih isqi ... [ ... ]* | הפותח דרך ונתיב, המקצה חלק … […] | – | [cognate] | the word: *petû* ~ פתח |
 | ESM 58 | *muṭahhid sattukkī mudeššû tiʾûti nišī murīš isinnī nādin isqāti u nindabê* | הגודש את קורבנות־התמיד, המדשיא מזון לאנשים, הַמֵּגִיל את החגים, הנותן חלקים ומנחות־לחם, | שמות כט:מב | [equivalent] | the daily offering |
-| ESM 63 | *taštakan zikrīka ina kalîš māhāzī* | שַׂמְתָּ את זִכרך בכל המחוזות כולם; | שמות כ:כ | [divergence] | the god sets his name in every cult city at once |
-| ESM 63 | *taštakan zikrīka ina kalîš māhāzī* | שַׂמְתָּ את זִכרך בכל המחוזות כולם; | דברים יב:ה | [divergence] | "to put his name there": one chosen place there, all the cities here |
+| ESM 63 | *taštakan zikrīka ina kalîš māhāzī* | שַׂמְתָּ את זִכרך בכל המחוזות; | שמות כ:כ | [divergence] | the god sets his name in every cult city at once |
+| ESM 63 | *taštakan zikrīka ina kalîš māhāzī* | שַׂמְתָּ את זִכרך בכל המחוזות; | דברים יב:ה | [divergence] | "to put his name there": one chosen place there, all the cities here |
 | ESM 64 | *[ult]u išid šamê ana elât šamê ēma šamšu aṣû iziqqu šāru mû (u) gīru ukallū napša* | מיסוד השמים אל מרומי השמים, בכל מקום אשר השֶׁמֶשׁ יוצאת, נושבת הרוח, מים ואש מחזיקים נשימה – | מלאכי א:יא | [equivalent] | the god's name is great wherever the sun rises |
 | ESM 64 | *[ult]u išid šamê ana elât šamê ēma šamšu aṣû iziqqu šāru mû (u) gīru ukallū napša* | מיסוד השמים אל מרומי השמים, בכל מקום אשר השֶׁמֶשׁ יוצאת, נושבת הרוח, מים ואש מחזיקים נשימה – | – | [cognate] | the word: *aṣû* ~ יצא |
 | ESM 65 | *[šeṭ]û sapārūka zakru šarhu (šaqû) narbûka ēdukka kunnu* | [שטוחות] רשתותיך, זָכָר הדור וגבוה! גדולתך – לך לבדך היא מכוננת. | – | [cognate] | the words: *zakkāru* ~ זָכָר; *kânu* ~ כון |
@@ -74,7 +74,7 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 | ESM 86 | *lēʾû pāqid mimma šumšu mukīn uṣurāt šamê u erṣeti bēlu attā-ma* | רב־היכולת, הפוקד כל אשר לו שם, המכונן את צורות השמים והארץ, האדון – אתה! | – | [cognate] | the words: *paqādu* ~ פקד; *kânu* ~ כון; *attā* ~ אתה |
 | ESM 88 | *šūpâ bēla šūpâ bēla qarrāda marūtuk ša ina emūqīšu ušarbû dannūssu šūpâ bēl bēlī* | גַּלּוּ את האדון, גַּלּוּ את האדון, הגיבור מרדוך, אשר בכוחו רומם את חוזקו; גַּלּוּ את אדון האדונים! | דברים י:יז | [equivalent] | "lord of lords" |
 | NM 1 | *azammur zamāra ... [ ... ]* | אזמר זֶמֶר … […] | – | [cognate] | the word: *zamāru* ~ זמר |
-| NM 5 | *talqī-ma parṣīšunu ... [ ... ]* | לקחת את פולחניהם … […] | – | [cognate] | the word: *leqû* ~ לקח |
+| NM 5 | *talqī-ma parṣīšunu ... [ ... ]* | לָקַחְתָּ את פולחניהם … […] | – | [cognate] | the word: *leqû* ~ לקח |
 | NM 9 | *bēlu pānūka šamaš qimmatka z[appu?]* | פניך, אדון – שַׁמַשׁ; בלוריתך – [כימה?]; | שיר השירים ה:יא | [divergence] | a body described limb by limb, there as gold and ivory, here as gods |
 | NM 10 | *īnāka bēlu enlil u n[inlil]* | עיניך, אדון – אֶנְלִיל [ונִינְלִיל]; | – | [cognate] | the word: *īnu* ~ עין |
 | NM 11 | *lamassat īnīka gula bēlet-il[ī ... ]* | אֵלַת עיניך (האישון) – גּוּלָה, בֵּלֶת־אִילִי […]; | תהלים יז:ח | [equivalent] | the pupil is a small figure in the eye: a little man in Hebrew, a little goddess in Akkadian |
@@ -86,13 +86,13 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 | NM 16 | *ānu u āntu šaptāka qibītka ul i[nnenni]* | אָנוּ ואַנְתּוּ – שפתיך; אמירתך לא תוחלף; | תהלים פט:לה | [equivalent] | the lips' word is not changed |
 | NM 17c | *šinnātūka sebettu mušamqitū lemnū[ti (...)]* | שיניך – השִּׁבְעָה, מפילי הרעים […]; | – | [cognate] | the words: *šinnu* ~ שן; *sebettu* ~ שבע |
 | NM 21 | *napšatka zarpanītu bānât nišī ša rikis têrēti hammat* | גרונך – צַרְפָּנִיתוּ, בונת האנשים, אשר את קשר ההוראות היא אוספת; | תהלים סט:ב | [cognate] | *napištu* ~ נפש "throat" |
-| NM 22 | *iratka nabû bārû libbi ilī nūr mātāti* | חזך – נָבוּ, הבוחן את לב האלים, אור הארצות; | תהלים ז:י | [equivalent] | the one who tests hearts |
+| NM 22 | *iratka nabû bārû libbi ilī nūr mātāti* | חָזְךָ – נָבוּ, הבוחן את לב האלים, אור הארצות; | תהלים ז:י | [equivalent] | the one who tests hearts |
 | NM 32 | *lubšūka nusku gīru kābib kalāma* | לבושך – נוּסְכּוּ, האש החורכת את הכול; | – | [cognate] | the word: *lubšu* ~ לבוש |
-| NM 33 | *tahmum kala ilī zikir šumīka bēlu* | אספת את כל האלים, (ב)זֵכֶר שמך, אדון. | – | [cognate] | the word: *zikru*, *šumu* ~ זכר, שם |
+| NM 33 | *tahmum kala ilī zikir šumīka bēlu* | אָסַפְתָּ את כל האלים, (ב)זֵכֶר שמך, אדון. | – | [cognate] | the word: *zikru*, *šumu* ~ זכר, שם |
 | NM 39 | *mubaʾʾû lemnūti ša dannūti ṣīrūti kīma karpati uhappû* | מבקשי הרעים, אשר את החזקים, הנשגבים כמו כלי־חרס מנפצים, | תהלים ב:ט | [equivalent] | enemies shattered like pottery: the same image for the same thing |
 | NM 40 | *ša šad abni danna ana ṭikmēni urbāti utarrū* | אשר הר אבן חזק לאפר גומא משיבים; | – | [cognate] | the word: *abnu* ~ אבן |
 | NM 41 | *ina imnīka našatā-ma tâmta gallata kīma mê pappāsi tusarrip* | בימינך נושא אתה (אותם), ואת הים המתגלגל כמו מי *דייסה* גמעת; | איוב מא:כג | [equivalent] | the sea as something cooked in a pot |
-| NM 46 | *gulgullāt lā māgirī kīma tīl baṣṣi ušappiku* | את גולגלות הסרבנים כמו תל חול ערם, | – | [cognate] | the words: *gulgullu* ~ גולגולת; *tīlu* ~ תל |
+| NM 46 | *gulgullāt lā māgirī kīma tīl baṣṣi ušappiku* | את גולגלות הסרבנים כמו תל חול עָרַם, | – | [cognate] | the words: *gulgullu* ~ גולגולת; *tīlu* ~ תל |
 | NM 49 | *ina šumēlīka taṣbat-ma qašatka ašaretta* | בשמאלך תפסת את קשתך הראשונה, | – | [cognate] | the words: *šumēlu* ~ שמאל; *qaštu* ~ קשת |
 | NM 51 | *šākinat sikipti kāšidat ayyābi mukannišat ašṭūti* | הַשָּׂמָה מפלה, הכובשת אויבים, המכניעה את הקשים, | – | [cognate] | the word: *ayyābu* ~ אויב |
 | NM 59 | *ša ina nanmurīšu ilū iparrurū šadû itar[rurū šamû? ihallul]ū?* | אשר בהיראותו האלים מתפוררים, ההרים מזדעזעים, [השמים? *מהדהדים*?]; | נחום א:ה | [equivalent] | mountains quake when the god appears |
@@ -104,10 +104,10 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 | SYI 16 | *qarittu ša ina mithur kakkī petûti ana arkīša lā iturra gušēʾa* | גיבורה, אשר במפגש נשקים פתוחים (שלופים) לאחוריה אינה שבה – גּוּשֵׁאָה. | תהלים לז:יד | [cognate] | *petû* ~ פתח: "to open" a weapon is to draw it |
 | SYI 17 | *ana tanūqātīša dūr šadî iquppūši aban šadî ihillūši (gušēʾa)* | לתרועותיה חומות ההרים קורסות לפניה, אבני ההרים נמסות לפניה – גושאה. | יהושע ו:כ | [equivalent] | a battle cry brings down a wall; here the wall is the mountains |
 | SYI 19 | *ninninna alluhappu ša ina idi gišparrīša iṣṣūru lā ušp[arši]du bēltu ša urmahhī* | נִינִּינָּה, רשת־ציד, אשר ליד פחיה אינה מניחה לציפור להימלט – גבירת האריות. | קהלת ט:יב | [equivalent] | birds in the trap |
-| SYI 22 | *uluh šarrūti iṣṣa ezza kak lā pīdi ana idīša u[šṭ]īb ša balṭi? ...* | את *מַטֵּה* המלכות, עץ זועם, נשק ללא חוס, היטיב לזרועה – של *החיים*? … | – | [cognate] | the words: *iṣu* ~ עץ; *ṭiābu* ~ טוב |
+| SYI 22 | *uluh šarrūti iṣṣa ezza kak lā pīdi ana idīša u[šṭ]īb ša balṭi? ...* | את *מַטֵּה* המלכות, עץ זועם, נשק ללא חוס, היטיב לזרועה, של *החיים*? … | – | [cognate] | the words: *iṣu* ~ עץ; *ṭiābu* ~ טוב |
 | SYI 25 | *kišād māti rapašti kīma ṣerri kubsī-ma ana šēpīki liknuš ištar akkade* | על צוואר הארץ הרחבה כמו (על) נחש דרכי, ולרגלייך ייכנע – אשתר של אכד! | יהושע י:כד | [equivalent] | the foot on the neck of the conquered |
 | SYI 25 | *kišād māti rapašti kīma ṣerri kubsī-ma ana šēpīki liknuš ištar akkade* | על צוואר הארץ הרחבה כמו (על) נחש דרכי, ולרגלייך ייכנע – אשתר של אכד! | תהלים צא:יג | [equivalent] | treading on a snake |
-| SYI 26 | *ayyu ilu ana idi meṣherūtīšu zitti athê sebet ihmum* | איזה אל, *בעודו נער*, שבעה חלקי אחים אסף – | – | [cognate] | the word: *sebe* ~ שבע |
+| SYI 26 | *ayyu ilu ana idi meṣherūtīšu zitti athê sebet ihmum* | איזה אל, *בעודו נער*, חלק שבעה אחים אסף – | – | [cognate] | the word: *sebe* ~ שבע |
 | SYI 27 | *bābili nippuru sippar aššur DAKsê uruk u akkade* | בבל, נִיפּוּר, סִיפַּר, אַשּׁוּר, *דַּכְּסוּ*, אוּרוּךְ ואַכַּד? | בראשית י:י | [cognate] | Babylon, Uruk and Akkad in one list |
 | SYI 35 | *bēlet-ilī ša itâtīša ilu mamman lā ittiqu eru* | בֵּלֶת־אִילִי, אשר את גבולותיה שום אל אינו עובר – אֵרוּ. | ירמיהו ה:כב | [equivalent] | the boundary that is not crossed |
 | SYI 36 | *( ... ) šumi ištarāti šūt pî mūdû <mūdâ> likallim lā mūdû ai īmur* | … שמות האלות, אשר בעל־פה; היודע ⟨ליודע⟩ יַרְאֶה, שאינו יודע – אל יִרְאֶה! | – | [cognate] | the words: *pû* ~ פה; *šumu* ~ שם |
@@ -134,20 +134,20 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 | NS 39 | *šahhû  ša ina īnī  nemerkû  (u) ina uznī  rūqu* | *הסופר*, אשר בעיניים מתמהמה, ובאוזניים רחוק – | – | [cognate] | the word: *rūqu* ~ רחוק |
 | NS 44 | *ūmu  ištēn manâ-(ma)  uṣṣab  urqa* | (לזה) מוסיף היום מָנֶה אחד של *צהוב* (זהב), | – | [cognate] | the words: *manû* ~ מָנֶה; *urqu* ~ ירק |
 | NS 44 | *ūmu  ištēn manâ-(ma)  uṣṣab  urqa* | (לזה) מוסיף היום מָנֶה אחד של *צהוב* (זהב), | תהלים סח:יד | [equivalent] | gold called "green / yellow": *urqu* ~ ירקרק |
-| NS 45 | *u šuātu  ana pîšu  ul ubbal  ūmšu* | ולַהוא אפילו מוץ אינו מביא יומו. | קהלת ט:יא | [equivalent] | no bread for the wise |
+| NS 45 | *u šuātu  ana pîšu  ul ubbal  ūmšu* | ולאותו (איש) אפילו מוץ אינו מביא יומו. | קהלת ט:יא | [equivalent] | no bread for the wise |
 | NS 47 | *našâ () rēši  šarrahû  ela kâtu  tiʾûssina  mīnu* | נישא הראש, המתהדר! בלעדיך – מזונם מהו? | תהלים קמה:טו | [equivalent] | all are fed by the god |
 | NS 48 | *muštāmû  muntalku  ahiz riddi  mannu  šāninka  (ina ilī)* | השוקל דבריו, הנמלך בדעתו, האוחז הגינות – מי מתחרה לך בין האלים? | שמות טו:יא | [equivalent] | "who is like you among the gods?" |
-| NS 50 | *ikkar  īkīšu  mê šahluqti  itbalū(šū)-ma  uštānihu  inīlu* | איכר, אשר את סוללתו מי כיליון נטלו, והוא מיוגע ושוכב – | – | [cognate] | the word: *ikkaru* ~ אִכָּר |
+| NS 50 | *ikkar  īkīšu  mê šahluqti  itbalū(šū)-ma  uštānihu  inīlu* | איכר, אשר את סוללתו מי כיליון נטלו, והוא התייגע ושכב – | – | [cognate] | the word: *ikkaru* ~ אִכָּר |
 | NS 51 | *lēʾû  itpēšu  bēl () mērešti () kitti  tapaqqissū-ma  ana nindagar* | רב־היכולת, הנבון, אדון החריש הנאמן, אתה מפקיד אותו בידי נִינְדַּגַר. | – | [cognate] | the word: *paqādu* ~ פקד |
 | NS 52 | *manīt () mīšari  iddekkâššum-ma  ša īṣa  uhalliqu  irâbšu  māda?* | רוח־קלה של מישרים מתעוררת לו; אשר מעט איבד – גומל הוא לו הרבה?. | איוב מב:י | [equivalent] | the loss repaid with more |
 | NS 54 | *ezib  zērašū-ma  lā ihalliqa  rēhu* | הותר את זרעה, ולא יאבד הנותר. | – | [cognate] | the word: *zēru* ~ זרע |
 
 ### Key findings
-1. **Three ways to say that many gods are one** (ESM, NM, SYI): as names ("your name is Adad … your mention is Marduk"), as limbs ("your eyes are Enlil and Ninlil"), as an answer after a gap ("torch of the settlements – Dilbat"). In none do the other gods vanish: each keeps its work.
-2. **Why there are many names** (ESM 61–65): "you have set your names in every cult city". The hymn explains its own theology by geography; Deut 12:5 has the same verb and object, and one place.
-3. **No "like"** (NM 9–32): the limb *is* the god. Language had prepared it: the pupil is "the goddess of the eye", the palate "the heaven of the mouth" (11, 17b). In 33 the verb of the title is "gather": *taḫmum kala ilī*.
+1. **Three ways to set many gods beside one** (ESM, NM, SYI): as names ("your name is Adad … your mention is Marduk"), as limbs ("your eyes are Enlil and Ninlil"), as an answer after a gap ("torch of the settlements – Dilbat"). In none do the other gods vanish: they bow, wait and receive light (ESM 19, 24, 82). No line says that all the gods are one.
+2. **Why there are many names** (ESM 61–65): "you have set your names in every cult city". Deut 12:5 has the same verb and object, and one place.
+3. **No "like"** (NM 9–32): limb and god stand side by side, without "like" and without a verb. Language had prepared it: the pupil is "the goddess of the eye", the palate "the heaven of the mouth" (11, 17b). In 33 the verb of the title is "gather": *taḫmum kala ilī*.
 4. **The world is as small as a wedge** (ESM 9): to the god's look the circle of the earth does not reach one impression of the stylus.
-5. **The god helps without being asked** (NS): nobody in it prays or gives thanks. The one "I" (38) counts itself among the helpless; the one request (54) is for a city.
+5. **The god helps without being asked** (NS): nobody in it prays or gives thanks. The one "I" (38) counts itself among the helpless; the requests at the end are for a city (54) and for the speaker (55).
 6. **The race is not to the swift** (NS 3–10, 41–45) beside Eccl 9:11: the runner, the warrior and the scholar without bread, all three; there chance decides, here the god.
 7. **Reversal works both ways** (NS 6, 43–45): the armed man falls by a cripple, and the master of all scribal learning earns less than chaff while the accountant earns gold.
 8. **"I set my foot on the neck"** (SYI 25) and Josh 10:24; "opened" weapons (SYI 16) and Ps 37:14, the same root; *bašmu* and *imtu* (SYI 11), both words of Deut 32:33.
@@ -170,12 +170,12 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 **Gate bugs (right word kept; all nine are reported by `verify`):** ESM 58 `קורבנות־התמיד` (*sattukku*): licence `satt?ukk`; ESM 86 `הפוקד` (*pāqidu*): licence `p[aā]qid`; ESM 87 `הגיבור` (Sumerian *ur-saĝ*): licence `ur-sa[gĝ]`; NM 40 `גומא` (*urbatu*): licence `urb[aā]t`; NM 62 `נוצתו` (*gappu*): licence `gapp`; NS 23, SYI 19 `רשת`, `רשת־ציד` (*pasuttu*, *alluḫappu*): licence `pasu[nt]t|alluhapp`; SYI 11 `תָּפוּחַ` "swollen" (*ṣemēru*; the gate reads "apple"): licence `ṣem[eēr]`; SYI 14 `מגן־עור` (*tukšu*, caught as `גן`): licence `tukš`.
 **Strings:** *rikis têrēti ḫamāmu* `אסף את קשר ההוראות`; *tâmtu gallatu* `הים המתגלגל`; *ṣerret X aḫāzu / tamāḫu* `אחז ברסן / את רסן X`; *appa labānu* `ליטף אף`; *ina aggi libbi* `בקצף לב`; *kīma mê silḫāti* `כמו מי הזאה`; *manīt mīšari* `רוח־קלה של מישרים`; *rēḫānī ezēbu* `הותיר נותרים`; *ela kâtu mannu mīnâ ippuš* `בלעדיך – מי יעשה, ומה?`; *mimma šumšu*, *kal šumīšu* `כל אשר לו שם`.
 **Wisdom:** *igigallu* `שכל` / `בעל־שכל`; *mērešu* `בינה`; *ṣurru* `טוחות`; *mitḫurtu* `*התאמה*` / of weapons `מפגש`; *epēšu* Gt, *itepšu* `*מומחה*`; *šummu* `*הגה*`; *riddu* `הגינות`; *muntalku* `נמלך בדעתו`; *muštāmû* `השוקל דבריו`.
-**The god:** *rappu* `סד`; *kašūšu* `מַפֵּץ`; *miṭṭu* `מִתּוּם` (Enūma eliš `אלה`); *taḫtû* `תבוסה`, *sikiptu* `מפלה`; *kaškaššu* `תקיף`; *šupluḫu* `מפחיד`; *arāmu* `חיפה`; *ramīmu* `נהמה`; *qinnāzu* `שוט`; *lā māgiru* `סרבן`; *gašrūtu* `כבירות`; *kiššūtu* `שררה`; *ruʾubtu* `חרון`; *šaḫāḫu*, *parāru* `התפורר`; *radādu* `רדף`; *ḫašû* `ריסק`; *laʾātu* `בלע`; *sarāpu* `גמע`; *salātu* `ביתר`.
+**The god:** *rappu* `סד`; *kašūšu* `מַפֵּץ`; *miṭṭu* `אַלָּה` (as Enūma eliš; Review 4); *taḫtû* `תבוסה`, *sikiptu* `מפלה`; *kaškaššu* `תקיף`; *šupluḫu* `מפחיד`; *arāmu* `חיפה`; *ramīmu* `נהמה`; *qinnāzu* `שוט`; *lā māgiru* `סרבן`; *gašrūtu* `כבירות`; *kiššūtu* `שררה`; *ruʾubtu* `חרון`; *šaḫāḫu*, *parāru* `התפורר`; *radādu* `רדף`; *ḫašû* `ריסק`; *laʾātu* `בלע`; *sarāpu* `גמע`; *salātu* `ביתר`.
 **The body:** *qimmatu* `בלורית`; *lamassat īni* `אֵלַת העין (האישון)`; *šūru* `גבה`; *kappi īni* `כנפי העין (העפעפיים)`; *šamê pî* `שמי הפה (החך)`; *nakkaptu* `רקה`; *napištu* "throat" `גרון`; *naglabu* `שכם`; *abunnatu* `טבור` (of a bow too); *matnu* `מיתר`; *sikdu* `*זרוע* (הקשת)`.
 **The animals and the field:** *serrēmu* `חמור־בר`; *ṣabītu* `צבייה`; *pasuttu* `רשת`, *alluḫappu* `רשת־ציד`; *quppu* `כלוב`; *absinnu* `מענית`, *šerʾu* `תלם`, *apkīsu* `חריץ`; *ṣimru* `הון`; *išpikū* `אסמים`; *makūru* `דוברה`; *marturrû* `עגלונת`; *malāḫu* `מַלָּח`; *mēreštu* `חריש`.
 **The needy:** *pāšilu* `זוחל`, *lāsimu* `רץ`; *ḫašḫāšu* `צולע`; *akû* `תשוש`; *dunnamû* `אביון`; *muqqu* `רפה`; *pētân birki* `פתוח־הברכיים`; *miḫiltu* `סימני־הכתב`; *tupšarrūtu* `אומנות הסופרים`.
 **Names:** Dagān דָּגָן; Addu אַדּוּ; Palil פָּלִיל; Andurunna אַנְדוּרוּנָּה; Ganzer גַּנְזֵר; Šarur שָׁרוּר, Šargaz שַׁרְגַּז; *Nēr-ē-tagmil* translated, `"קטול, אל תחמול!"`; Šukūdu שׁוּכּוּדוּ; Lā-tarāk לָאתָרַךְ; Nunamnir נוּנַמְנִיר; Dilbat דִּלְבַּת; the Wagon הָעֲגָלָה; Ninsikila נִינְסִיקִילָה; Šimaliya שִׁימַלִיָּה; Ninninna נִינִּינָּה; Ereškigal אֶרֶשְׁכִּיגַל; Opis אוּפִּי; Ninabdubur נִינַבְּדוּבּוּר; Ninabzu נִינַבְּזוּ; Ammu אַמּוּ, Gattu גַּתּוּ (the Tigris, the Euphrates); Nindagar נִינְדַּגַר.
-**Splits for the lead:** *šerʾu* `תלם` (BG) / `מענה` (Enūma eliš VII); *miṭṭu* `מִתּוּם` / `אלה`; *mêsu*; *šalbābu*.
+**Splits for the lead:** *šerʾu* `תלם` (BG) / `מענה` (Enūma eliš VII); *mêsu*; *šalbābu*.
 **Open:** ESM 9 *dešši*, 12 *munāmī*, 28 *mitḫurtu*, 43, 46 *ēnûti*, 56 *šubtu*, 71 *kabbābī*, 73 *ībubu*; NM 17, 27, 45, 54–55, 61; SYI 9 *āšišat*, 12 *šelûti*, 15, 18, 21 *nardappu*, 22, 26–27; NS 6, 11 *abrāti*, 15, 18, 21 *lēḫu*, 32–33, 38–40, 42–45, 53.
 
 ## TH-B (2026-12-23): QN
@@ -192,7 +192,7 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 | QN 16 | *[tan]aššiqā?  qaqqara  pāniš () šiprīša* | תנשקו? את הקרקע לפני *מלאכתה*; | – | [cognate] | the word: *našāqu* ~ נשק |
 | QN B+3 | *[eṭlu]  u ardatu  isurrū  i[mmellū]* | [עלם] ועלמה מסתחררים, [משחקים]; | זכריה ח:ה | [equivalent] | young men and women play in the street: the city at peace, before the one who neglected her comes in |
 | QN B+10 | *[ ...  il]šu  ištaršu  inaddīšu* | [… אֵלוֹ], אֵלָתוֹ משליכה אותו; | תהלים עא:ט | [equivalent] | to be thrown away by one's god; there a plea against it, here it happens |
-| QN B+12 | *šīha  lānšu  gammalā-ma  ikappap* | תמיר גופו – כמו *מקל כפוף* הוא נכפף; | ישעיהו נח:ה | [cognate] | the word: *kapāpu* ~ כפף; the bent man as a stick, there as a reed |
+| QN B+12 | *šīha  lānšu  gammalā-ma  ikappap* | את גזרתו התמירה כמו *מקל כפוף* הוא כופף; | ישעיהו נח:ה | [cognate] | the word: *kapāpu* ~ כפף; the bent man as a stick, there as a reed |
 | QN B+15 | *ittanall[a]k  qaddadāniš  kamât () ālīšu* | מתהלך הוא שחוח מחוץ לעירו; | תהלים לח:ז | [equivalent] | the sick or guilty man walks about bent |
 | QN B+15 | *ittanall[a]k  qaddadāniš  kamât () ālīšu* | מתהלך הוא שחוח מחוץ לעירו; | ויקרא יג:מו | [equivalent] | he lives outside the settlement |
 | QN B+17 | *lā išteʾʾâ  ašraša  pāniš  lā izzizzu* | אשר לא ביקש את מקומה, לפניה לא עמד – | דברים יב:ה | [equivalent] | to serve a god is to seek his place |
@@ -200,11 +200,11 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 | QN B+22 | *barīrīta  rābiṣu[š]  išakkan-ma* | את בָּרִירִיתוּ כמו רוֹבֵץ היא שׂמה, | בראשית ד:ז | [cognate] | the word: *rābiṣu* ~ רובץ, the evil that lies in wait |
 | QN B+23 | *ušanna  ṭēmāšu  [ ... ]* | משנה היא את טעמו […] | שמואל א כא:יד | [cognate] | the same idiom, *ṭēma šunnû* ~ שינה טעם: to go out of one's mind |
 | QN B+25 | *[ul] īde  bāšata  šan[âm-ma  ... ]* | [אינו] יודע *בושה*, אחר […] | צפניה ג:ה | [cognate] | the same idiom, "does not know shame", with a cognate word |
-| QN B+26 | *[mēr]ânûš?  ittanallak  [ ... ]* | ערום? מתהלך הוא […] | איוב כד:י | [equivalent] | naked he goes about |
+| QN B+26 | *[mēr]ânûš?  ittanallak  [ ... ]* | עירום? מתהלך הוא […] | איוב כד:י | [equivalent] | naked he goes about |
 | QN C+16 | *[šu]šmû  pîšin  [ ... ]* | להשמיע את פיהם […] | – | [cognate] | the words: *šemû* ~ שמע; *pû* ~ פה |
 | QN C+18 | *[g]amār () šipṭīšin  elš[in  ... ]* | לגמור את משפטיהם, עליהם […] | – | [cognate] | the words: *gamāru* ~ גמר; *šipṭu* ~ משפט |
 | QN C+22 | *enēna  rêma  rummâ  [ ... ]* | להעניש, לרחם, להרפות […] | – | [cognate] | the words: *rêmu* ~ רחם; *ramû* ~ רפה |
-| QN C+24 | *ašar () uzzi  n[ash]ura  [ ... ]* | במקום הזעם – לפנות […] | חבקוק ג:ב | [equivalent] | to turn back in the middle of anger |
+| QN C+24 | *ašar () uzzi  n[ash]ura  [ ... ]* | במקום (שיש בו) זעם – לפנות […] | חבקוק ג:ב | [equivalent] | to turn back in the middle of anger |
 | QN C+26 | *ina qaqqar () pu[šq]i  q[āta  ṣabā]ta* | בקרקע המצוקה [ביד לאחוז] | תהלים עג:כג | [equivalent] | the god takes the man in distress by the hand |
 | QN C+28 | *innanu () qabri  pālihša  [t]urra* | *מן* הקבר את היָרֵא אותה להשיב | – | [cognate] | the word: *qabru* ~ קבר |
 | QN C+28 | *innanu () qabri  pālihša  [t]urra* | *מן* הקבר את היָרֵא אותה להשיב | תהלים ל:ד | [equivalent] | brought back from the grave |
@@ -236,7 +236,7 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 | QN E+5 | *karāna?  ṭāba  šikar šadî  [ ... ]* | יין? טוב, שכר הרים […] | – | [cognate] | the words: *ṭābu* ~ טוב; *šikaru* ~ שכר |
 | QN E+6 | *šikara  matqa  [k]urunna  [e]b[b]a  ...* | שכר מתוק, סובא מובחר, צח, … | – | [cognate] | the word: *matqu* ~ מתוק |
 | QN E+11 | *liptiqū  kurunna  š[i]tâ  šitâ-ma* | יגמעו סובא מובחר! שתו, שתו! | שיר השירים ה:א | [cognate] | "drink, drink!": the call at a feast; the word: *šatû* ~ שתה |
-| QN E+13 | *...  linnabā-ma?  zīm[ū]ku[n]* | … *יזהר* זִיווכֶם, | – | [cognate] | the word: *zīmu* ~ זיו |
+| QN E+13 | *...  linnabā-ma?  zīm[ū]ku[n]* | … *יזהר* זִיוְכֶם, | – | [cognate] | the word: *zīmu* ~ זיו |
 | QN E+21 | *ša uruk  [qita]bbî  šulumšu* | של אורוך – *אמרי תמיד* את שלומה, | תהלים קכב:ו | [equivalent] | "say its peace": a blessing asked for a city |
 | QN E+21 | *ša uruk  [qita]bbî  šulumšu* | של אורוך – *אמרי תמיד* את שלומה, | תהלים קכב:ט | [equivalent] | after its peace, its good, in the same order |
 
@@ -260,7 +260,32 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 
 ### Proposals
 **Gate bug:** QN D+29 `אהובת` (*rûmtu*): licence `r[uû]mt`.
-**Words:** *egû* `הסיח דעת`; *baṭālu* N `נבטל`; *ramāmu* `נהם`; *kapāpu* `נכפף`; *gamlu* `מקל כפוף`; *qūlu* `דומייה`; *enūtu* `כהונה`; *šibirru* `מקל־רועים`; *mēsū* `טקסי־הפולחן`; *malkātu* `נסיכות`; *uddû* `סימן`; *šiknat napišti* `בעלת הנפש`; *taknû*, *taknītu* `טיפוח`; *zimru* `זמרה`; *duššupu* `מדובש`; *ayyakku* `המקדש`; *nigûtu* `רינה`; *tapšuḫtu* `מרגוע`; *kurunnu* `סובא מובחר`; *matqu* `מתוק`; *patāqu* "drink" `גמע`; *elēṣu* `עלץ`; *ṣerḫu* `קינה`; *mitḫāriš* `כאחת`; uncertain: *šitqu* `*מחיצה*`, *duʾʾudu* `*מלטף*`, *nūgu* `*צהלה*`.
+**Words:** *egû* `הסיח דעת`; *baṭālu* N `נבטל`; *ramāmu* `נהם`; *kapāpu* `כופף`; *gamlu* `מקל כפוף`; *qūlu* `דומייה`; *enūtu* `כהונה`; *šibirru* `מקל־רועים`; *mēsū* `טקסי־הפולחן`; *malkātu* `נסיכות`; *uddû* `סימן`; *šiknat napišti* `בעלת הנפש`; *taknû*, *taknītu* `טיפוח`; *zimru* `זמרה`; *duššupu* `מדובש`; *ayyakku* `המקדש`; *nigûtu* `רינה`; *tapšuḫtu* `מרגוע`; *kurunnu* `סובא מובחר`; *matqu* `מתוק`; *patāqu* "drink" `גמע`; *elēṣu* `עלץ`; *ṣerḫu* `קינה`; *mitḫāriš* `כאחת`; uncertain: *šitqu* `*מחיצה*`, *duʾʾudu* `*מלטף*`, *nūgu* `*צהלה*`.
 **Idioms:** *ṭēma šunnû* `שינה את טעמו`; *libbāti malû* `מלא עברה`; *šulma qabû* `אמר את שלומה`.
 **Names:** Šiduri שִׁידוּרִי; Uzumua אוּזוּמוּאָה; Kilīli כִּילִילִי; Barīrītu בָּרִירִיתוּ; Ninanna נִינַנָּה; Minu-anna מִינוּ־אַנָּה; Minu-ulla מִינוּ־אוּלָּה; Ne-anna נֶאַנָּה; Zannaru זַנָּרוּ; Anunu אֲנוּנוּ; Ninšiku נִנְשִׁיכּוּ; Namraṣīt נַמְרַצִּית; Duranki דּוּרַנְקִי; Ebaradurgara אֵבַּרַדוּרְגַרָּה; Amazilla אַמַזִילָּה; Pirigbanda פִּירִיגְבַּנְדָּה; Eridu אֶרִידוּ; *zarbābu* זַרְבָּבּוּ.
 **Open** (every line with `*…*` or `?` in the Hebrew): 2, 6, 16, B+7, B+11, B+12, B+16, B+18, B+24, B+25, B+26, C+12, C+28, C+30, C+36, C+39, C+40, C+58, C+62, C+73, C+74, D+1, D+2, D+3, D+6, D+7, D+12, D+14, D+26, D+32, D+39, D+40, D+46, E+5, E+7, E+12, E+13, E+15, E+16, E+20, E+21, E+22.
+
+## Review 4 (2026-12-23, independent reviewer; all 420 lines)
+**Pass 0, blind:** NS (55), NM (68), ESM (88) and QN from C+2 on, one short line each, written from the Akkadian and the lemmas alone and saved before any Hebrew, note, `project.md` or English of projects 10 and 11 was opened. `renderings.md` §7 had been read first, as the brief asks. SYI and QN 1–B+26 were not read blind.
+**`>` lines changed: 37 of 420** – fidelity 14, consistency 4, the Hebrew 19. The count is by the kind of fault: the lines were read against the Akkadian, then by `lexmap` and a script (**פירוק** against line), then alone, but many faults of the last two kinds were already seen in the first reading. The index rows follow the new lines. `translation.rtl.md` is not rebuilt: until `build TH`, `verify TH` reports the mismatch.
+
+**Notable changes**
+- QN C+24, D+43, D+44: `במקום הזעם`, `במקום תאנייה`, `במקום טוב כבד` → `במקום (שיש בו) …`: it read "instead of" (*ašar* "where"); the intro had copied the misreading.
+- QN B+7: `לא *התכופף*` → `לא *התכופפתי*`: *ekpû* is the first person, as *anāku* beside it.
+- QN B+12: `תמיר גופו – … הוא נכפף` → `את גזרתו התמירה … הוא כופף`: *šīḫa lānšu* is the object, the verb is G.
+- QN 1: `הרימו, שידורי` → `הרימו את שידורי`: an object, not a single woman addressed in the plural.
+- QN C+57: `הפרועה, אימה` → `הפרועה באימה` (accusative of relation).
+- SYI 26: `שבעה חלקי אחים` → `חלק שבעה אחים`: "the share of seven brothers".
+- NS 50: `מיוגע ושוכב` → `התייגע ושכב`; NM 56: `אתה משליך` → `השלכת` (preterites).
+- NS 49: *ḫašikku* `אילמים` → `חירשים`: "deaf", not "mute".
+- ESM 12: *munāmī* `*לרווחה*` → `*בנועמו*` ("loveliness" or "abundance" in the dictionaries), *asmu* `ההולם`, as EB 146.
+- ESM 24: `לדברו` → `לדבריו`; ESM 63: `כולם` deleted (a second "all" the line lacks); ESM 46: `*המחליפים*` ("exchangers") → `*ההפכפכים*`.
+- ESM 72: *miṭṭu* `מִתּוּמְךָ` → `אַלָּתְךָ`, Enūma eliš's word.
+- NM 5: `לקחת` ("to take") → `לָקַחְתָּ`; NM 24: *šākin* `המחולל` → `הַשָּׂם`, as everywhere else; NM 55: `אֲרַלּוּ`, as EB 94.
+- NS 1: `מעבר הרציף` ("beyond the pier") → `מַעְבַּר`.
+
+**Notes and intro:** sentences that made the hymns say that all the gods are one, or that every city worships Marduk under another name, are gone (ESM head, 21, 63; NM 24, 33; the intro; Key findings 1–3); so are remarks that no line and no source on disk carries (NM 30, 31, 37; QN 12, D+6), "the only request" of NS (55 asks too), and "what only she can do" of QN (the end of the refrain is lost; "but she" is eBL's restoration).
+
+**Open:** QN C+22 *enēna* "to punish" (eBL's lemma, our line) or "to grant favour" (Foster); QN B+25 *bāštu* `*בושה*` beside `הדר` (B+9), and with it the parallel of Zeph 3:5; NS 33, who sets the offerings; NS 38 *ḫaššamû* "splendid" or "weak" (eBL's notes differ); NM 33, how *zikir šumīka bēlu* is divided.
+**For the lead, collisions left:** *andullu* / *tabīnu* `סוכה`; *gērû* (SYI 11) / *zāmânû* (ESM 47) `יריב`; *riksu* / *kiṣru* `קשר`; *parāru* / *šaḫāḫu* `התפורר`; *bāštu*.
+**Words that stand elsewhere:** `במקום` before a noun, "where", reads "instead of": GPN 184. `עמך` "with you" unvocalized: DA 22, 59, 63, MD aii7′.
