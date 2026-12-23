@@ -1408,4 +1408,6 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   (*gāyatra* `הגָּאיַטְרָה`), the verses *śakvaryaḥ*, *revatyaḥ* `פסוקי הX`; *majjan* `מוח־העצם`. Base slips: 2.3.2a (*varṣati hāsmai* missing), 2.2.3a.
 - **CHU3 (T1; merged 2026-12-23).** The honey (3.1–3.5), the nectars (3.6–3.10), the openings (3.13), the refuges (3.15), the quarters (3.18) as in its notes. *tajjalān* transcribed `"טַגַּ'לָאן"` (the crux in the note); *kośa* `ארגז`; *pāda* `רבע`; *caturthaḥ pādaḥ* `רבע אחד מארבעת רבעיו`; *amṛta* `אלמוות` (the nectar too); *śrī* `תפארת`; *upa-√tap* `הציק`.
   Base slips: 3.11.2a *nimumloca*, 3.11.6b (doubled), 3.12.9c *pūrṇām*. The lineage 3.11.4 (= 8.15.1): `בְּרַהְמָא`, then `בְּרַהְמַן`.
+- **CHU4 (T1; merged 2026-12-23).** 4.15.5 the first copy of the road of light; 4.15.1 `האָדָם הזה הנראה בעין – זו הנפש," אמר;` / `"זה האלמוות, אין־הפחד; זה בְּרַהְמַן."`; the quarters `'בעל־בהירות'` … (notes); *sayugvan* `בעל־העגלה`, *kṛta* `ההטלה השלמה`, *gotra* `בית־אב`, *vāmanī* `מוביל־הטוב`, *mānava* / *amānava* `בן־אנוש` / `שאינו בן־אנוש`; *upasad* `ימי־ההתקרבות` (as BAU 6.3.1a; 3.17.2a changed);
+  *antavelā* `שעת הסוף` (3.17.6c). Its notes end with a list of what CHU1–4 fixed for CHU5–8.
 
