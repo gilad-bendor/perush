@@ -377,4 +377,83 @@ Against it: the verb of c is unaccented, so it does not strictly belong to the *
 **For the coordinator:** `העובר` "the crosser" is also bare in 6.12.2c and 6.15.5c (part 2; in 6.15 the embryo of 1d is near): vocalize there too, `הָעוֹבֵר`.
 Checks: `build`, `verify RV6.16-18 --strict` no problems (one justified repeated-line difference, 6.16.40c), `check_bible_quotes.py` 0; the rank-3 quotations of the notes matched by script against `tr` and Jamison's file (6.18.10d *verhüllen*: in `gra`).
 
+## RV6.19–6.24 (part 4: Indra – come to us from every side 6.19, enemies and protégés 6.20, "where is he?" and the ancient, middle and new poets 6.21, a newer thought as of old 6.22, formulations that strengthen 6.23, the axle, the branches and the god whom the years do not age 6.24; translator 1, Round 12 run 1)
+
+### Scope
+RV 6.19–6.24, 276 pādas (52 + 52 + 48 + 44 + 40 + 40), all drafted, built and verified.
+
+### Sources consulted
+Zurich text and morphology; Grassmann (`gra`) for the new words; hymn by hymn: own lines on disk → `tr` (in our files here: Griffith, Geldner, Grassmann; no Renou) and Jamison VI.19–VI.24 → fixes and notes. **Order not kept in two hymns:** in 6.23 Jamison was opened just before `tr`, after the lines
+were written; in **6.24 Jamison's text was printed before our lines** were written (`tr` after them). The rank-3 wordings in the notes were matched by script against `tr`, Jamison's file or `gra`.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 6.19.1b *aminá* | `בלתי־נגרע` | √*mī* (Geldner, Jamison); Grassmann: √*am* |
+| 6.19.4a *catín* | `*המסתתר (?)*` | Grassmann; Geldner differs |
+| 6.19.5c *rā́yaḥ* | `שבילי העושר` | read as a genitive, as 7.18.3c; the accent is that of a nominative |
+| 6.20.1ab | `כמו השמים מעל האדמה, … העושר אשר / עומד … מעל אנשי הָאָרִי` | wealth above the stranger's people; the words are interlaced |
+| 6.20.3d | `כאשר עזר למבקיע` | subject open in the line; soma (Geldner, Jamison's correction) in the note |
+| 6.20.4d | `מן המאכל לא הותיר דבר` | opaque; Jamison does not understand it either |
+| **6.20.8ab** | two accusatives, no verb | who does what to Vetasu and Daśoṇi stays unclear in the line |
+| **6.20.8cd** | in quotation marks, `אשלח` | 1st person = Indra speaks (Geldner, Jamison) |
+| 6.20.11c *anudéya* | `*שיש למוסרו (?)*` | the debt to the fathers (Jamison) in the note |
+| 6.21.3ab *avayuná, vayúnavat* | `*חסר־המנהגים (?)* … *בעל־מנהגים (?)*` | *vayúna* `מנהג` of the earlier books; "timeless … ordered in time" (Geldner) in the note |
+| 6.21.5 | `הנולדים מקדם, / העתיקים … / אמצעיים וגם חדשים; / … הקרוב ביותר` | *avamá* the latest in time: the poet himself |
+| 6.21.11d *úpara* | `*מאוחר (?)* לדַסָה` | "later" (Geldner); "above" lacks lexical support |
+| 6.22.2c *nakṣaddābhá* | `*מכשיל־המתקרבים (?)*` | only here |
+| 6.22.5 *vépī, vákvarī* | `*הרוטט, הדובר (?)*` | said of the song, which itself asks and seeks its way |
+| 6.22.6a *māyáyā* | `בתחבולה הזאת את ההוא, שגדל` | whose wile: open in the line, as in the source |
+| 6.23.2c *dákṣasya bibhyúṣaḥ* | `בעוד הכשרון מפחד` | genitive absolute (Geldner); Grassmann: the god Dakṣa |
+| 6.23.5a *vāvā́na* | `את אשר בו זכה` | √*van* "win" (Geldner: "earned"); Jamison: "holds dear" |
+| 6.23.7a *bodhi* | `שִׂים לב לעוגת־הזבח שלנו` | √*budh* (Geldner): the cake is an object; Zurich: √*bhū* |
+| 6.24.1c *arcatryà* | `שעל הגברים לזמר לו` | the dative is the agent (Jamison) |
+| **6.24.3ab** | `כמו ציר משני גלגלים, גיבור, (גודלך) הרם / עודף קדימה` | noun supplied after 6.21.2 (Geldner, Jamison); Oldenberg: "the lofty axle" |
+| 6.24.4d | `בעלות־קשר, בלי קשר, טוב־המתן` | *dā́man* is both "bond" and "gift"; pun in the note |
+| **6.24.5ab** | `פעולה אחת היום, ואחרת מחר; / ואת האַיִן ליֵשׁ, ברגע, עושה אִינְדְּרָה` | Geldner, Grassmann; Jamison's chiasm (today's deed is, tomorrow's is not yet) in the note |
+| 6.24.5cd | `עוקף את רצונו של הָאָרִי הוא` | singular verb: Indra (Grassmann, Jamison) or each of the three gods (Geldner); `עוקף` as 7.40.3d |
+| 6.24.6ab | `ממך לכל עבר, … התנהלו` | subject unnamed: worshippers (Geldner) or thoughts (Jamison, after 6.34.1) |
+| **6.24.7ab** | `אשר לא הסתווים מזקינים אותו, לא החודשים, / לא הימים מרזים את אִינְדְּרָה` | *śarád* `סתו` kept, not "years" |
+| 6.24.8b *stavā́n* | `*החזק (?)*` | as 2.19.5b, 2.20.5c; "praised" (Geldner, Jamison) in the note |
+
+**Zurich tags read otherwise:** 6.20.8d *iyádhyai* (√*i*, not √*yā*), 6.21.3d *íyakṣantaḥ* (√*naś*), 6.23.7a *bodhi* (√*budh*).
+
+### Open decisions for the user
+- 6.20.8c: is Dyotana a man or "the shining one"? 6.23.7a: "take note of our cake" or "be generous to us"?
+- 6.24.8b: *stavā́n* "strong (?)" of Book 2, or "praised"? A change would touch three lines.
+
+### Progress log
+- What rank 3 changed after the own lines: 6.20.3d; 6.23.2c, 7a; in 6.24 only the order of 8b.
+- Pass (c): objects marked in 6.23.4c (`את הגיבור`) and 6.24.8b (the epithet moved away from the enemy); 6.23.5a put in Hebrew order; `פּוּשָׁן` respelled.
+- **Copies:** 6.19.11 = 3.47.5; 6.19.2b = 3.32.7b; 6.19.3b = 3.54.22b, 5.4.2d; 6.20.5a = 4.28.2d; 6.20.6b = 5.30.8b; 6.23.7c = 3.53.3c; 6.23.9b = 2.14.10b; 6.24.10d = F31. **First copies:** 6.19.9d (→ 6.35.2d), 6.23.3a (→ 6.44.15a).
+- `verify RV6.19-24 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- Indra has "makers" (6.19.1d) and was given the gods' own lordship by the gods (6.20.2).
+- The question "where is he?" is the poet's own, not a scoffer's (6.21.4); he measures praise by knowledge: "as far as we indeed know" (6.21.6).
+- The poet asks what the ancients really got from the god (6.22.4). The song itself goes out and arrives (6.22.5).
+- The hater of the formulation is to be burnt with earth and *water* (6.22.8).
+- The god makes the formulations that make him grow (6.23.5–6).
+- Help grows from the god like branches (6.24.3); his powers bind "without a bond", like a calf's rope (6.24.4).
+- Time does not wear him down, and yet he is still to grow, by praise (6.24.7).
+
+### Key parallels
+Shared motifs of cultures that never met: the god as herdsman, Ezek 34:11 (6.19.3c); a way through the sea, Isa 43:16 (6.20.12c); "where is your God", Ps 42:4 (6.21.4a, there said by others); the fathers and the days of old, Ps 44:2 (6.21.8c, 6.22.2a); none like you, none beside you, 2 Sam 7:22 (6.21.10d);
+a new deed, Isa 43:19 (6.24.5a); years without end, Ps 102:28 (6.24.7a, but this god still grows); mountains made level, Isa 40:4 (6.24.8c).
+
+### Proposals for the shared renderings
+- **Names:** Dyotana `דְיוֹטַנָה` (6.20.8c: a dative in a stanza of names; Grassmann, Geldner; Jamison: adjective). Not names: *pakthín* `המבשל` (√*pac*, the third of four ritual tasks; Oldenberg weighed the people Paktha), *śā́radīḥ* `הסתוויים` (feminine adjective beside "forts"), *dhúni* in 6.20.12 `שואג`.
+  Dabhīti `דַּבְּהִיטִי` is a name (existing row).
+- **New words, 6.19–6.20:** *aminá* `בלתי־נגרע`; *catín* `המסתתר (?)`; *ásāmi* `לא לחצאין`; *uttarā́t* `מלמעלה`; *sahásrabhara* `נושא־אלף`; *vr̥ddhámahas* `שרוממותו גדלה`; *dartnú* `מבקיע`; *arkásāti* `זכייה בזמר`; *pátana* `מעוף`; *áhimāya* `שתחבולותיו נחש`; *sudāman* `טוב־המתן`;
+  *dáśamāya* `בעל־עשר־התחבולות`; *svabhiṣṭísumna* `שחסדו חסות טובה`; *vacoyúj* `נרתם־בדיבור`; *śā́rada* `סתווי`; *anudéya* `שיש למוסרו (?)`; *dhúnimant* `שואג`; *idhmábhr̥ti* `נושא־העצים`; *pakthín* `המבשל`.
+- **6.21–6.22:** *ratheṣṭhā́* `העומד־במרכבה`; *yajñávr̥ddha* `שגדל־בזבח`; *avayuná* `חסר־המנהגים (?)`; *vayúnavant* `בעל־מנהגים (?)`; *tā́t* `כך`; *éṣṭi* `חיפוש`; *áśrama* `בלתי־נלאה`; *nakṣaddābhá* `מכשיל־המתקרבים (?)`; *parvateṣṭhā́* `העומד־על־ההר`; *khidvas* `לוחץ (?)`; *vépī* `רוטט (?)`;
+  *vákvan* `דובר (?)`; *tuvigrābhá* `עצום־התפיסה`; *rabhodā́* `נותן־הפראות`; *manojū́* `המהיר־כמחשבה`; √*vīḍ* `איתן`; *animāná* `חסר־המידה`; *suváhman* `הטוב־בהובלה`; *drúhvan* `המשקר`; *śatrutū́rya* `הכנעת־האויבים`; *madryadrík* `פונה אליי`.
+- **6.23–6.24:** *nímiśla* `מעורב`; *ábibhyant* `בלי פחד`; *pā́tar*, *papí* `שותה`; *praṇenī́* `המוביל־קדימה`; *rā́ṇḍya* `משמח (?)`; *vákṣaṇa* `מפריח`; *arcatryà* `שיש לזמר לו`; *urvyū̀ti* `שסיועו רחב`; *śā́ka* `יכולת`; *tantí* `חבל`; *adāmán* `בלי קשר`; *kárvara* `פעולה`; *śvás* `מחר`;
+  *ācakrí* `עושה`; *áva* √*kr̥ś* `הִרזה`; *dásyujūta* `מומרץ־בידי־הַדַּסְיוּ`; *amatrín* `בעל־הכלי`; *sutapā́van* `שותה־הנסחט`; *nāyá* `מנהיג`; *áraṇya* `יער`.
+- **Recorded splits:** *párā* √*dā* `מסר` (6.20.11d); √*ric* `הותיר` (6.20.4d); *avamá* `הקרוב ביותר` (6.21.5d); *dā́manvant* `בעל־קשר` (6.24.4d) beside `בעל־מתנות` (5.79.4d), the pun; √*nī* middle `התנהל` (6.24.6b); *amā́* `בבית` (6.24.10c). **Collision:** *śā́ka* and *śácī* `יכולת` (one root).
+
+### Lessons for the guidelines
+- A finite form can look like a name to the checker (*yamyāḥ*, 6.23.8d): license it in the note.
+- In a stanza of accusatives without a verb, leave the gap and say so in the note; every supplied verb decides who is friend and who is enemy.
+
 ## Parallels index
