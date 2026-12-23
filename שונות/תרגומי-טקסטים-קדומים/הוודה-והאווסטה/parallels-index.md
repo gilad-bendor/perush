@@ -38,6 +38,13 @@ Mesopotamian origin of the Indian story is debated, and the Avesta's written for
   one answers. *Jer 17:10, Job 34:11* against 3.2.13, 4.4.5: each gets what he did, but no one repays: the doer becomes the deed. *Qoh 1:6–7, 9:5; Isa 55:10* against 2.4.12, 6.2: the rivers, the wheel and the
   rain, used to say that the dead come back. *Isa 60:19* against 4.3.6: when sun and moon are gone, the light left is the man himself, every night. *Lev 15:16* against 6.4.5: lost seed is lost strength, not
   impurity. *Mic 6:8* against 5.2: three demands, folded into the thunder's one syllable.
+- **The Rigveda, Book 5 (Round 11 run 1; 176 rows).** *Qoh 1:7* against 5.85.6: the same wonder at the sea that all the rivers do not fill – there the sign of a cycle
+  without end, here a god's own device (Varuṇa's). *Isa 40:12, Job 38:5* against 5.85.5: the god who measures the earth – and his measuring-rod is the sun. *Isa 58:6* against 5.85.7:
+  guilt as a knot; there people untie the bound, here the god is asked to untie (no confession, no forgiveness). *Amos 8:9, Gen 1:17* against 5.40: the darkened sun – pierced by a
+  rival, not by the god, and put back in the sky by a priest. *Gen 22:9* against 5.2.7: Śunaḥśepa bound and freed, here as a precedent the poet pleads. *Gen 3:22* against 5.4.10: immortality is
+  asked for, and given through children. *Gen 1:4* against 5.14.4: the light does not divide from the darkness, it kills it. *Num 20:8* against 5.45.1: a rock opened by words, and light comes out, not water.
+  *1 Sam 25:3, Prov 31:20* against 5.61.6–7: the generous woman better than a man who gives nothing. *Job 38:28* against 5.83.6: "has the rain a father?" – here the rain-god is called "our father". *Ps 22:10, Job
+  39:2* against 5.78.9: a birth charm, ten months counted.
 
 ## The table
 
