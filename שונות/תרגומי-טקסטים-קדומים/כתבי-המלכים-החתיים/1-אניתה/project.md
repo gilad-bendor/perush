@@ -8,7 +8,8 @@ Round 12 run 3 (2026-12-23). Read `../corpus.md`, `../renderings.md`, `../transl
 - No open critical edition (Neu 1974 is ©); no open modern translation on disk.
 
 ## Progress
-Set up 2026-12-23. (The coordinator records each part and review here.)
+- 2026-12-23: set up; AT drafted (translator 1), then independently reviewed (reviewer 1; blind first pass): AT 10 of 79 lines changed. Built; `verify --strict` and `check_bible_quotes.py`: 0 problems.
+- Where a row of the translator's Proposals and a reviewer's section differ, the reviewer's holds (`../renderings.md`, "Superseded by").
 
 ## Proposals
 

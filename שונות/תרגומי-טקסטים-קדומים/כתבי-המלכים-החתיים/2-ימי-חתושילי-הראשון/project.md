@@ -10,7 +10,8 @@ Round 12 run 3 (2026-12-23). Read `../corpus.md`, `../renderings.md`, `../transl
 - No open critical edition of any of the three; no open modern translation on disk.
 
 ## Progress
-Set up 2026-12-23. (The coordinator records each part and review here.)
+- 2026-12-23: set up; HA, HT, PC drafted (translator 1), then independently reviewed (reviewers 1 and 2; blind first pass): HA 9 of 153, HT 47 of 158, PC 48 of 121 lines changed. Built; `verify --strict` and `check_bible_quotes.py`: 0 problems.
+- Where a row of the translator's Proposals and a reviewer's section differ, the reviewer's holds (`../renderings.md`, "Superseded by").
 
 ## Proposals
 

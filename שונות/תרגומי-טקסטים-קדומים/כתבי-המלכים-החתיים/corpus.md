@@ -23,4 +23,11 @@ open edition appears; it adds its keys to `KINGS_KEYS` in `../tools/hittite_tool
 - Parallels index: each project's in its `project.md`, merged in `parallels-index.md` by verse (`build_parallels_index.py`).
 
 ## Status
-See each `project.md`.
+| # | Project | Status |
+|---|---|---|
+| 1 | `1-אניתה/` (AT 79) | **Complete (first draft)** 2026-12-23 (Round 12 run 3); independently reviewed |
+| 2 | `2-ימי-חתושילי-הראשון/` (HA 153, HT 158, PC 121) | same |
+| 3 | `3-הצהרת-תליפינו/` (TP 241) | same; the reading is ours (no open modern translation), as in projects 1 and 2 |
+| 4 | `4-האפולוגיה-של-חתושילי-השלישי/` (AH 377) | same; checked against HPM's German |
+
+1,129 entries, two translators, four independent reviewers (303 lines changed), 181 parallels rows, print stubs. Report: `../reports/round-12/run-3.md`. Verify: `python3 -I -B tools/hittite_tools.py verify AT HA HT PC TP AH --strict`.
