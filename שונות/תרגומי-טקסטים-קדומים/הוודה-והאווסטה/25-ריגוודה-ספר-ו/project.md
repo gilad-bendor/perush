@@ -273,4 +273,76 @@ Other notes, headings and intros: 6.13 `מכה` → `הורג`, and `אף לזא
 **For the coordinator:** `בגדלך` (*vr̥dhasāná*) in 4.3.6a has the ambiguity of 6.12.3b; √*tr̥̄* with `על` remains in older lines (1.32.6c, 3.24.1c, 3.34.1a, 7.4.5b), some of them another sense.
 Checks: `build`, `verify RV6.9-15 --strict` no problems, `check_bible_quotes.py` 0; the rank-3 quotations of the notes matched by script against `tr` and Jamison's file.
 
+## RV6.16–6.18 (part 3: Agni 6.16, the string of tercets, the lotus and the offering in verse; Indra 6.17, the serpent and Tvaṣṭar's club; 6.18, "is it, or is it not?"; translator 1, Round 12 run 1)
+
+### Scope
+RV 6.16–6.18, 266 pādas (148 + 58 + 60), all drafted, built and verified.
+
+### Sources consulted
+Zurich text and morphology; Grassmann for the new words; hymn by hymn: own lines on disk → `tr` (Griffith, Geldner, Grassmann; Renou only for 6.16) and Jamison VI.16–VI.18 → fixes and notes. In 6.16 Jamison was opened
+minutes before `tr`, after all 148 lines were written. The rank-3 wordings in the notes were matched by script against `tr`, Jamison's file or `gra`.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 6.16.5 | `אתה (נתת) את דברי המבחר` | no verb; Geldner and Renou supply "give!" |
+| 6.16.8a *yakṣi* | `להופעתך אזבח נא קדימה` | 1st singular (Zurich, Geldner); Renou and Jamison: imperative – open |
+| 6.16.13c | `מקודקודו של כל איש־טקס` | *vāghátaḥ* gen. sg.; nom. pl. "the priests … from the head of all" (Geldner, Renou) in the note |
+| 6.16.15a *pāthyó vŕ̥ṣā* | `הפר פָּאתְהְיָה` | a name (Geldner, Renou); Grassmann: an adjective |
+| 6.16.16b | `כך את השירים האחרים` | object of *brávāṇi* (Jamison's correction); not "the hymns of rivals" |
+| 6.16.18ab | `מלואך לא *כנופל בעין (?)* / יהיה` | *akṣipát* "what falls into the eye", a speck; unaccented *nemānām* belongs to the vocative |
+| 6.16.31 | `המרושע אשר אותנו … מגיש לנשק הקטל – / ממנו (ו)מן המצוקה` | √*dāś*, the verb of offering, kept; *tásmāt* resumes *yáḥ* (Jamison) |
+| 6.16.35b *akṣáre* | `ב*בלתי־כלה (?)*` | as 3.55.1b; "syllable" (Geldner, Jamison) in the note |
+| 6.16.40a *khādín* | `*צמיד (?)*` | "one with a bangle"; all translators: the bangle |
+| **6.16.47** | `לך, אַגְנִי, בפסוק, המנחה, / המחושלת בלב, – אנו מביאים (אותה); / אלה יהיו לך שוורים, …` | literal; verse *as* bulls (Geldner) or bulls beside the offering (Grassmann): both in the note |
+| 6.17.1ab *abhí yám … tárdaḥ* | `אשר אליה תפלח … / (אל) מכלאת הפרות` | the relative points to the pen (Jamison); Geldner: to the soma |
+| 6.17.7a *paprā́tha* | `מילאת` | √*prā*, 2nd person, as 7.20.4b (Grassmann, Jamison); Geldner, Zurich: √*prath* |
+| 6.17.9a *sā́* | `(ו)היא, (הארץ)` | a second subject beside heaven (Jamison) |
+| 6.17.9d | `למשכב לכל אורך החיים` | *śayáthe* as purpose (Geldner, Jamison); "in his lair" in the note |
+| 6.17.10a *maháḥ* | `לך, הגדול` | genitive with *te*; Grassmann, Zurich: "great Tvaṣṭar" |
+| 6.17.11c *dhāvan* | `*שטפו (?)*` | √*dhāv* 2 "rinse" (Jamison), as 7.32.6d; not "made flow" |
+| **6.18.3cd** | `האם יש עתה, אִינְדְּרָה, הגבורה הזאת שלך? / האם אין היא?` | two questions, the doubt unsoftened; 4a answers |
+| 6.18.8ab | `אינו איש להתבלבל, ואינו (איש) בכזב, / ששמו קל להרהר בו` | *muhé* infinitive, *míthū* adverb |
+| 6.18.9d *abhí prá manda* | `בַּסֵּם קדימה … את התחבולות` | the verb is always positive: Indra's own wiles (Jamison); Geldner: the enemy's |
+| 6.18.13b | `(הכנעת) לו את קוּטְסָה, את אָיוּ, את אַתִיתִיגְוָה` | the verb from 1.53.10 (Geldner); here Indra is against Kutsa |
+| 6.18.14c *káraḥ* | `תעשה` | subjunctive, future (Jamison); Geldner: past |
+
+**Zurich tags read otherwise:** 6.16.27b *iṣáyantaḥ* (with √*iṣay*), 6.17.7a, 6.17.10a, 6.17.11c (above).
+
+### Open decisions for the user
+- 6.16.47: are the verses the bulls? 6.16.8a: "I sacrifice" or "sacrifice!".
+
+### Progress log
+- What rank 3 changed after the own lines: 6.16.18b, 19a, 31c; 6.17.1a, 7a, 9a, 9d, 10a, 11c; 6.18.8a, 9d, 13b.
+- Pass (c): 6.16.31a (`אַגְנִי, מרושע` sounded like an address to a wicked Agni), 6.18.14c `לַלָּחוּץ` ("to press"), 6.16.1ab, 23a.
+- **One justified difference from an older copy:** 6.16.40c `של השבטים, את אַגְנִי טוב־הטקס` against 5.9.3d without `של`: there the genitive hangs on the line before; here the bare `השבטים` would be heard as the subject of `נושאים`.
+- `verify RV6.16-18 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- Atharvan churns the fire out of a lotus, his son kindles it (6.16.13–14): three lines, no story told.
+- The fire is its father's father in its mother's belly (6.16.35), a babe carried in the arms (6.16.40).
+- One comes to the *fire* "as to shade from the heat" (6.16.38).
+- The wicked man "offers" us, with the verb of piety, to the weapon (6.16.31).
+- The serpent is struck down to lie "for a whole lifetime", dead (6.17.9); the club has a will of its own (6.17.10).
+- The poet asks Indra whether his strength still exists, and answers himself: "it does, I think" (6.18.3–4).
+- The last request is for what has *not* yet been done (6.18.15).
+
+### Key parallels
+Shared motifs of cultures that never met: lips for bulls, Hos 14:3 and Ps 69:32 (6.16.47, only if the verse is the offering); shelter and shade from the heat, Isa 25:4 (6.16.38); hands spread in prayer, Ps 88:10 (6.16.46d);
+heaven's pillars shaking at the rebuke, and then the serpent, Job 26:11–13 (6.17.9); a new song, Ps 96:1 (6.17.13d); "where are all his wonders", Judg 6:13 (6.18.3c); none to compare, Ps 89:7 (6.18.12c).
+Nearer in kind: Kothar's two axes for Baal, KTU 1.2 IV (6.17.10).
+
+### Proposals for the shared renderings
+- **Copies:** 6.15.3e, F31, 7.16.9b, 5.26.1c, 5.21.3d, 5.52.4b, 7.15.15a, 4.3.1b, 5.6.5a exactly; 6.16.29b = 36b `יוֹדֵעַ־הַנּוֹלָדִים, שאין לך גבול`.
+- **Names:** Pāthya `פָּאתְהְיָה` (6.16.15a; no row yet).
+- **New words:** *áñjasā* `היישר`; *dasyuhántama* `הורג־הַדַּסְיוּ ביותר`; *pūrtá* `מלוא`; *akṣipát* `כנופל בעין (?)`; *purucétana* `רב־המודעות`; *ávāta* `בלתי־מנוצח`; *ástr̥ta* `בלתי־מופל`; *pratnavát* `כמו לפנים`; √*iṣay* `התרענן`;
+  *surékṇas* `טוב־ירושה`; *sahantya* `הגובר`; *śaryahán* `ההורג־בחץ`; *vasuvíttama* `מוצא־הטוב ביותר`; *r̥ṣabhá* `פר־עדר`; √*tr̥h* `מחץ`; *amitríya* `שאינו בן־רעות`; *śípravant* `בעל־השפתיים`; *vajrabhŕ̥t* `נושא־הוַגְ'רָה`;
+  *víbhūti* `המשתרע`; *prasáh* `הגובר`; *abhyóhasāna* `המצהיר (על עצמו) נגד`; *śayátha* `משכב`; *śatā́śri* `בעל־מאה־הפאות`; *arámaṇas* `שמחשבתו כראוי`; √*r̥d* caus. `הזרים`; *nadanumánt* `המרעים`; *br̥hádreṇu* `שאבקו רם`;
+  √*damāy* `אילף`; *sahiṣṭha* `הגובר ביותר`; *radhratúr* `מעביר־העלובים`; *tokásāti* `זכייה בעולל`; *vitantasā́yya* `ראוי־להתמודדות (?)`; *sámokas* `שותף־לבית`; *sumántunāman* `ששמו קל להרהר בו`; *míthu* `בכזב`; √*muh* `התבלבל`;
+  *pányaṃs* `נערץ יותר`; *purudatra* `רב־המתנות`; √*dhvan* caus. `העלים (?)`; √*dambh* `הונה`; *tuvivā́ja* `עצום־הפרסים`; *pratiṣṭhí* `עומד־מנגד`; *sáhyu* `הגובר`; *áhighna* `הריגת־הנחש`; *ánu* √*hā* `נענה ל־`.
+- **Recorded splits:** *pánthā* `מסלול` in 6.16.3b, beside *ádhvan* `דרך` in 3a; *gárbha* `בטן` in 6.16.35a. **Recorded collisions:** *prasáh*, *sahantya*, *sáhyu* and √*sah* `גובר`; *gárbha* and *jaṭhára* `בטן`; *śatā́śri* and *kakúbh* `פאה`.
+
+### Lessons for the guidelines
+- In a tercet the adjective often stands a line before its noun (6.16.2ab, 12, 21): move the noun or a parenthesis up, or the adjective dangles. A nominative adjective beside the vocative `אַגְנִי` is heard as his.
+
 ## Parallels index
