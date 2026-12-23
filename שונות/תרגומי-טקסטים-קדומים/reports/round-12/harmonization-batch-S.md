@@ -83,4 +83,4 @@ The undoubling itself is right in all twelve: each stem is a *marû* reduplicati
 
 ### F. The lead's rulings (2026-12-23)
 - All 43 lines read and accepted; the three judgement calls of E 1 stand.
-- E 3 settled: the four doubled verbs are *marû* stems like the twelve, and are undoubled: EJ 7 `יום זורח`, DID1 14 `עין תבחן`, IDA 174 `לבחון`, LNI 108 `דמעות עוכר`. INC 151 keeps its repetition (`לבחון ולבחון`): there the verb is written three times.
+- E 3 settled: the four doubled verbs are *marû* stems like the twelve, and are undoubled: EJ 7 `יום זורח`, DID1 14 `עין תבחן`, IDA 174 `לבחון`, LNI 108 `דמעות עוכר`. INC 124 keeps its repetition (`לבחון ולבחון`): there the verb is written three times.
