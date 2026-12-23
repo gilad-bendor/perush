@@ -49,11 +49,11 @@ AED-TEI (TLA 2018), `data`, and `tr` only after drafting; the Late Ramesside Let
 2. **wpi̯ "part, judge" = the root `שפט`** (TB 7,1; 19,5): `ישפטו אותך עמי`, `אני אישפט עמך`; sḫn (142520) `התדיין`. The biblical noun is not used.
 3. **ẖr-s.t-rʾ=t** `כחפץ־פיך`; **m sḫr n X** `כמנהג X` (TB); sḫr elsewhere by sense: `מצב` (1.2), `עניין` (1.30, 2.v20, 2.v22).
 4. **1.7, 1.11, 1.15 …**: the pronouns the scribe left out (`⟨=j⟩`, `⟨=t⟩`) are the TLA's; read whole, unmarked (renderings §2.1).
-5. **1.21 `n.tj tw`**: "where *I* am" (his new post), against the TLA's "where *you* were".
+5. **1.21 `n.tj tw`**: "where *you* are" (reviewer 4; the draft had "where *I* am"): the writing of 1.2.
 6. **1.28, 1.32**: the TLA's "(sent)", "(came)" are guesses: `[…]`. **1.30** *pꜣ sḫr* "this matter": his euphemism for her death; the TLA adds "evil".
 7. **2: the coffin** is feminine in Egyptian, masculine in Hebrew (`ארון`, LR3 51.3): it is addressed in the masculine; note.
 8. **The refrain of letter 2** `אוי, לא איתנה אִיחְתַּאי` (rwḏ is `איתן` in the corpus), brackets by the word in 2.15, 2.17, 2.v6; 2.v9 `אוי, אִיחְתַּאי` is not a copy (no *bw rwḏ*).
-9. **Words written but not understood** `…?` (1.5 *j*, 1.23 *ḫn*, 2.v8 *sḥq.n*, 2.v11 *tḥt*); a lost noun after a surviving article or possessive is just `[…]`.
+9. **Words written but not understood** `…?` (1.5 *j*, 1.23 *ḫn*, 2.v8 *sḥq.n*, 2.v11 *tḥt*); a lost noun after a written article or possessive is `ה־[…]` (reviewer 4: project 19's practice).
 10. **2.v13** *nswt.yw* "the kings" (the TLA's German has "Götter").
 11. **2.v10** ḫꜣm "bend": `לא כופפה את אחיה`, against the TLA's "never parted from".
 
@@ -97,6 +97,37 @@ AED-TEI (TLA 2018), `data`, and `tr` only after drafting; the Late Ramesside Let
 - Fix a lawsuit's frames (question, denial, verdict) before the first line, as one would a hymn's refrain: the plea's force is in the repetition.
 - In a broken text parse the bare article or possessive before a gap, but print only `[…]`: a dangling Hebrew prefix suggests a reading that nobody has.
 
+## Independent review (Round 11 run 3, reviewer 4): LD
+**35 of 81 `>` lines changed** (letter 1: 16; letter 2: 19), against `data` and `tr`, every line and every bracket.
+
+| Kind | Lines | Old → new, reason |
+|---|---|---|
+| Reading, person (8) | 1.5 | `זה אשר עשיתי` → `זה אשר נעשה`: no *=j* on j:jri̯ |
+| | 1.12, 1.13 | `לא קיבלתי אותם (אלא) כחפץ־פיך` → `האם לא קיבלתי אותם כחפץ־פיך … ?`: `(אלא)` reversed a sentence that is a question (so the TLA) |
+| | 1.21 | `אשר אני בו` → `אשר את בו`: the same *n.tj tw* as 1.2; the scribe always writes "I" *tw=j* |
+| | 2.2 | `הַנָּחָה תחתיך` → `הַנָּח תחתיה`: *=st* is the third person, "her", as in 2.3; the coffin lies under her |
+| | 2.7 | `תשובה` → `עֲנִי?`: a verb |
+| | 2.v17–2.v18 | the closing quotation mark after `קטנים הם`: the plural imperative still speaks to the lords of eternity |
+| Tense, number (8) | 1.9, 1.29, 2.v15 | `ואת היית עמי`, `היית אומרת` (a present inside a past), `נהיה אנחנו אחרייך` (Third Future) |
+| | 1.38, 2.v1, 2.v7, 2.14, 2.v20 | `אחיותיהם` (nꜣ=w, as `אנשיהם` 1.33), `הם` (st plural), `אותו`, `זאת`, `ענייני` and `עשה` (singular) |
+| Brackets, gaps, omitted words (10) | 1.10, 1.21, 1.32 | `עשיתי זאת` (=f is written); `(על)`, `(אל) המקום` |
+| | 1.23, 1.28 | `והוא …?`, `ואני […]`: jw=f, jw=j are written |
+| | 2.11, 2.v3, 2.v6, 2.14 | a **written** article or possessive before a lost noun is `ה־[…]`, the practice of project 19 (LR2 29, LR3 38–61); a restored one stays `[…]` |
+| | 2.13 | `šd` is written: `…?`, not `[…]` |
+| | 2.15 | `[ה]מביאה` → `המביאה`: no bracket inside a word |
+| | 2.v11 | `כל …?, כל …?` (the Hebrew order) |
+| Hebrew aloud (9) | 1.8, 1.10 | `ועשיתי בכל משרה` → `ושימשתי` (jri̯ m jꜣw.t) |
+| | 1.11, 1.22, 1.30, 1.36 | `לפרעה`; `(כך ש)איני יודע`; `נהיה לך העניין (הזה)`; `עד עתה` (`הנה` reads "look") |
+| | 2.1, 2.v2, 2.v7, 2.v9, 2.v18–19 | no comma after `אוֹסִירִיס`; `חֲבֵרָהּ`, `וּמִשְׂרָתָהּ`, `קָרֵב הַקָּרֵב`, `[הַנָּאָה]` vocalized (company, servant, battle, pleasure); the bare `ב` at the line end moved to `בחלקת־האל` |
+
+A line with two kinds is counted once, under the first.
+
+**Decisions amended:** 3 (1.12 is a question), 5 (1.21 "you"), 9 (a written article is `ה־[…]`). Frames of table (a): unchanged, all copies identical. The refrain: six copies identical but for their brackets.
+**The addressee:** feminine in every verb and suffix of letter 1; in letter 2 the coffin is masculine (2.1–2.4) and the woman feminine wherever she is addressed or spoken of: consistent.
+**Notes and intro:** one sentence at the head of the file; the statuette softened (no source on disk); "guilt after guilt", "clean hands", "beyond the letter of the law", "the court does not judge by grace" cut as descriptions of the Egyptian; Dhutmose in project 19's form.
+**Second opinions** (bullets `סקירה`): 1.5, 1.21, 1.23, 2.2, 2.7, 2.11, 2.13, 2.14, 2.v8, 2.v10 (`כופפה` stands), 2.v11.
+**For the lead:** the gate reads `>` lines only; nothing else open. 1.21 and 2.2 are the two readings where another translator may differ.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
@@ -110,19 +141,19 @@ Generated by `../build_parallels_index.py` from the **הקבלה** bullets of th
 | 1.6 | jw =j ⟨r⟩ sḫn ḥnꜥ m md(w),t rʾ =j m-bꜣḥ tꜣ psḏ,t n,tj jmn,t | אתדיין עמך בדברי פי לפני התשיעייה אשר (ב)מערב, | `אֶעֶרְכָה לְפָנָיו מִשְׁפָּט וּפִי אֲמַלֵּא תוֹכָחוֹת` (איוב כג:ד) | equivalent | טוען שבא לפני בית הדין האלוהי בפיו. |
 | 1.7 | mtw =tw wpi̯.wt tw ḥnꜥ ⟨=j⟩ ⟨m⟩ pꜣ zẖꜣ,w pꜣ wnn md(w),t ḥnꜥ ⟨=t⟩ pꜣ hꜣb | וישפטו אותך עמי על פי הכתב הזה. (הרי) יש דבר (ריב) עמך, אשר שלחתי | `הִנְנִי נִשְׁפָּט אוֹתָךְ עַל אָמְרֵךְ לֹא חָטָאתִי` (ירמיהו ב:לה) | equivalent | אותו צירוף משפטי, "להישפט עם" אישה, בריב שבין בעל לאשתו. |
 | 1.7 | mtw =tw wpi̯.wt tw ḥnꜥ ⟨=j⟩ ⟨m⟩ pꜣ zẖꜣ,w pꜣ wnn md(w),t ḥnꜥ ⟨=t⟩ pꜣ hꜣb | וישפטו אותך עמי על פי הכתב הזה. (הרי) יש דבר (ריב) עמך, אשר שלחתי | `הִנְנִי נִשְׁפָּט אוֹתָךְ עַל אָמְרֵךְ לֹא חָטָאתִי` (ירמיהו ב:לה) | divergence | בירמיהו היא הטוענת לחפותה; כאן הבעל. |
-| 1.9 | m jꜣw,t nb jw =t ḥnꜥ =j bw-pw =j ḫꜣꜥ bw-pw =j rḏi̯.t šni̯.tw | בכל משרה, כשאת עמי; לא עזבתי (אותך), לא נתתי שיסבול | `אִם-נִפְתָּה לִבִּי עַל-אִשָּׁה וְעַל-פֶּתַח רֵעִי אָרָבְתִּי` (איוב לא:ט) | equivalent | רשימת הכחשות של בעל, חטא אחר חטא, לפני בית דין שאינו נראה; כאן ההכחשות הן "לא …תי" ישירות, כבספר המתים 125. |
+| 1.9 | m jꜣw,t nb jw =t ḥnꜥ =j bw-pw =j ḫꜣꜥ bw-pw =j rḏi̯.t šni̯.tw | בכל משרה, ואת היית עמי; לא עזבתי (אותך), לא נתתי שיסבול | `אִם-נִפְתָּה לִבִּי עַל-אִשָּׁה וְעַל-פֶּתַח רֵעִי אָרָבְתִּי` (איוב לא:ט) | equivalent | רשימת הכחשות של בעל, מעשה אחר מעשה, לפני בית דין שאינו נראה; כאן ההכחשות הן "לא …תי" ישירות, כבספר המתים 125. |
 | 1.20 | j:m =t m sḫr n(,j) ꜥḥ,wtj ḥr ꜥq r ky pr bw-pw =j ḏi̯.t | בך, כמנהג חוכר, נכנס אל בית אחר. לא נתתי | `וְעַל-פֶּתַח רֵעִי אָרָבְתִּי` (איוב לא:ט) | equivalent | ביתו של אחר ככינוי לניאוף, וההכחשה בפי הבעל. |
 | 1.26 | jri̯.t m ṯḥr j:m =t ḫr ptr bn tw=t rḫ nfr jri̯.y =j m =t | אעשה עלבון בך. הרי ראי, אינך יודעת את הטוב אשר עשיתי עמך. | `וְהַמֵּתִים אֵינָם יוֹדְעִים מְאוּמָה וְאֵין עוֹד לָהֶם שָׂכָר כִּי נִשְׁכַּח זִכְרָם` (קהלת ט:ה) | divergence | לקהלת המת אינו יודע דבר, ומה שהיה בינו לבין החיים אבד: "גם אהבתם גם שנאתם"; לאלמן המצרי המתה יודעת, זוכרת ושונאת, ואי־ידיעתה היא עוול שאפשר לתבוע עליו. |
 | 1.27 | jw =j ḥr hꜣb [=t] r ḏi̯.t ꜥmꜣm m nꜣ n,tj tw=t ḥr jri̯.t ḫr-jr tw⟨=t⟩ | ואני שולח אלייך לתת (לך) להבין את אשר את עושה. וכאשר | `יִדְרֹשׁ בְּעַד הַחַיִּים אֶל הַמֵּתִים` (ישעיהו ח:יט) | divergence | המעשה עצמו, פנייה של חי אל מת, הוא זה שהנביא מגנה; במצרים הוא מנהג של בית, בלי בעל־אוב ובלי סתר: מכתב. |
 | 1.33 | n,tj tw=t jm jw =j ḥr rmi̯ r-jqr ḥnꜥ nꜣy =w r(m)ṯ m-bꜣḥ tꜣy =j | אשר את שם, ובכיתי מאוד עם אנשיהם לפני | `וַיָּבֹא אַבְרָהָם לִסְפֹּד לְשָׂרָה וְלִבְכֹּתָהּ` (בראשית כג:ב) | equivalent | בעל שאשתו מתה במקום אחר בא אליה, בוכה לפניה, ודואג לקבורתה. |
 | 1.35 | qn,w jw =j tm wꜣḥ nfr r tm ḏi̯.t jri̯.t =f n =t ḫr ptr jri̯ =j | רבים; לא הנחתי (דבר) טוב לבלי לתת שייעשה לך. הרי ראי, עשיתי | `וְלֹא נָתַתִּי מִמֶּנּוּ לְמֵת` (דברים כו:יד) | divergence | שתי הצהרות בגוף ראשון על מה שניתן למת: האיכר הישראלי מעיד לפני האל שלא נתן מן המעשר, האלמן המצרי מעיד לפני אלי המערב שנתן הכול. |
 | 1.37 | mj-qd ḫr ptr jri̯ =j sw =t ẖr-s,t-rʾ =t ḫr ptr bn tw=t rḫ nfr r bjn | שכמותי. הרי ראי, עשיתי זאת כחפץ־פיך. הרי ראי, אינך יודעת טוב מרע. | `אֲשֶׁר לֹא יָדְעוּ הַיּוֹם טוֹב וָרָע` (דברים א:לט) | equivalent | "לדעת טוב ורע" כבשלות של מי שאפשר לדרוש ממנו; כאן הטענה שהמתה אינה מבחינה בין הטוב לה לבין הרע לה. |
-| 1.38 | jw =tw r wpi̯.t tw ḥnꜥ ⟨=j⟩ ḫr ptr nꜣ =w sn,t.pl m pꜣ pr bw-pw =j ꜥq n wꜥ j:m =sn | ישפטו אותך עמי. הרי ראי, האחיות אשר בבית – לא נכנסתי אל אחת מהן. | `אֶת שׁוֹר מִי לָקַחְתִּי וַחֲמוֹר מִי לָקַחְתִּי` (שמואל א יב:ג) | equivalent | סיום של נקיון כפיים: האדם מזמין את השופט לבדוק, ומונה מה לא עשה. |
+| 1.38 | jw =tw r wpi̯.t tw ḥnꜥ ⟨=j⟩ ḫr ptr nꜣ =w sn,t.pl m pꜣ pr bw-pw =j ꜥq n wꜥ j:m =sn | ישפטו אותך עמי. הרי ראי, אחיותיהם אשר בבית – לא נכנסתי אל אחת מהן. | `אֶת שׁוֹר מִי לָקַחְתִּי וַחֲמוֹר מִי לָקַחְתִּי` (שמואל א יב:ג) | equivalent | סיום של הצהרת חפות: האדם מזמין את השופט לבדוק, ומונה מה לא עשה. |
 | 2.5 | n pꜣy =t sn pꜣy =t jr,y wy tꜣ [nfr,t] ḥr =st | אחיך, חברך. אוי, [היפה] בפניה – | `צַר לִי עָלֶיךָ אָחִי יְהוֹנָתָן נָעַמְתָּ לִּי מְאֹד` (שמואל ב א:כו) | equivalent | הבכי על המת הקרוב כ"אח" ועל נועמו. |
 | 2.6 | nn ky,t m-qd =st bw gmi̯ ⟨=j⟩ zp bw,t […] gmi̯ st n =t | אין אחרת כמותה; לא מצאתי מעשה תועבה […] נמצא בך. | `כֻּלָּךְ יָפָה רַעְיָתִי וּמוּם אֵין בָּךְ` (שיר השירים ד:ז) | equivalent | שבח האישה: יפה, ואין בה פגם. |
 | 2.6 | nn ky,t m-qd =st bw gmi̯ ⟨=j⟩ zp bw,t […] gmi̯ st n =t | אין אחרת כמותה; לא מצאתי מעשה תועבה […] נמצא בך. | `כֻּלָּךְ יָפָה רַעְיָתִי וּמוּם אֵין בָּךְ` (שיר השירים ד:ז) | divergence | שם אישה חיה; כאן השבח הוא גם עדות זכות למתה. |
-| 2.7 | ꜥš =j m jꜣd,t nb ḥꜥ =t wšb.t […] ꜣḫ | קורא אני בכל רגע, (אל) עצמך; תשובה […] מועילים | `הֲלַמֵּתִים תַּעֲשֶׂה-פֶּלֶא אִם-רְפָאִים יָקוּמוּ יוֹדוּךָ` (תהלים פח:יא) | divergence | למשורר התהילים המתים אינם עונים ואינם מודים, והוא אומר זאת לאל; בותהאמון קורא למתה "בכל רגע" ומצפה לתשובתה. |
-| 2.14 | m jp,t 52 jw wpi̯ […] st nꜣy […] ḏi̯.t | של אֵיפָה, חמישים ושתיים; ושפט? […] היא […] לתת | `אֵיפָה וְאֵיפָה` (דברים כה:יד) | cognate | *jp.t* היא המלה המצרית שעברה לעברית; כאן מידת התבואה של בעלת בית. |
-| 2.v15 | mn wꜥ jw jw =f ꜥḥꜥ jw =n m-sꜣ =t ḏr jnn tw=tw | אין אחד אשר יעמוד (במקומו); אנחנו אחרייך, לבסוף. אם | `דּוֹר הֹלֵךְ וְדוֹר בָּא` (קהלת א:ד) | equivalent | תהלוכת הדורות אל המוות; במצרית השמש עצמה, המלכים וכל האדם הולכים בה. |
+| 2.7 | ꜥš =j m jꜣd,t nb ḥꜥ =t wšb.t […] ꜣḫ | קורא אני בכל רגע, (אל) עצמך; עֲנִי? […] מועילים | `הֲלַמֵּתִים תַּעֲשֶׂה-פֶּלֶא אִם-רְפָאִים יָקוּמוּ יוֹדוּךָ` (תהלים פח:יא) | divergence | למשורר התהילים המתים אינם עונים ואינם מודים, והוא אומר זאת לאל; בותהאמון קורא למתה "בכל רגע" ומצפה לתשובתה. |
+| 2.14 | m jp,t 52 jw wpi̯ […] st nꜣy […] ḏi̯.t | של חמישים ושתיים אֵיפָה; ושפט? […] זאת; ה־[…] לתת | `אֵיפָה וְאֵיפָה` (דברים כה:יד) | cognate | *jp.t* היא המלה המצרית שעברה לעברית; כאן מידת התבואה של בעלת בית. |
+| 2.v15 | mn wꜥ jw jw =f ꜥḥꜥ jw =n m-sꜣ =t ḏr jnn tw=tw | אין אחד אשר יעמוד (במקומו); נהיה אנחנו אחרייך, לבסוף. אם | `דּוֹר הֹלֵךְ וְדוֹר בָּא` (קהלת א:ד) | equivalent | תהלוכת הדורות אל המוות; במצרית השמש עצמה, המלכים וכל האדם הולכים בה. |
 | 2.v16 | sḏm n =j pꜣ n,tj =t jm j:ḏd nꜣ nb,w-nḥḥ jmi̯ spr.n | שומעים לי במקום אשר את שם, אמרי אל אדוני־הנצח: "תנו שיגיע | `הֲיִוָּדַע בַּחֹשֶׁךְ פִּלְאֶךָ` (תהלים פח:יג) | divergence | ארץ המתים שאין בה קול ואין בה ידיעה; אצל בותהאמון היא מקום שבו מתה יכולה לדבר בעדו לפני אדוני הנצח. |
-| 2.v19 | ẖr,t-nṯr yꜣ bw jri̯.w =j bw,t j:r =t jw ⟨=t⟩ ḥr tꜣ ḫr mḥ pꜣy [=j] | חלקת־האל: אכן, לא עשיתי תועבה נגדך כשהיית על הארץ. והרי מלאי את | `לָמָּה הִרְגַּזְתַּנִי לְהַעֲלוֹת אֹתִי` (שמואל א כח:טו) | divergence | גם שם חי מבקש דבר מן המת; שם זו עבירה, המת רוגז, ובשורתו מוות; כאן הבקשה גלויה ורכה, והמתה היא סנגורית. |
+| 2.v19 | ẖr,t-nṯr yꜣ bw jri̯.w =j bw,t j:r =t jw ⟨=t⟩ ḥr tꜣ ḫr mḥ pꜣy [=j] | בחלקת־האל: אכן, לא עשיתי תועבה נגדך כשהיית על הארץ. והרי מלאי את | `לָמָּה הִרְגַּזְתַּנִי לְהַעֲלוֹת אֹתִי` (שמואל א כח:טו) | divergence | גם שם חי מבקש דבר מן המת; שם זו עבירה, המת רוגז, ובשורתו מוות; כאן הבקשה גלויה ורכה, והמתה היא סנגורית. |
