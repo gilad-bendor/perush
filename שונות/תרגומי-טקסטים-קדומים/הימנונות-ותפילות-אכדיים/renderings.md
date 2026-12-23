@@ -201,7 +201,7 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 | *(ina) lumun idāti ittāti lemnēti lā ṭābāti* | `מפני רוע סימנים ואותות רעים, לא טובים,` – *idātu* `סימנים`, *ittu* `אות` [cognate]: two words, against Maqlû VII 118 `אותות, אותות` (a split for the lead) |
 | *ša ina ēkallīya u mātīya ibšâ* | `אשר בהיכלי ובארצי היו` |
 | *palḫākū-ma adrāku u šutādurāku* | `פוחד אני, חרד אני ואחוז־חרדה אני` |
-| *lumunšu yâši u bītīya ai iṭḫâ ai isniq ai iqriba ai ikšudanni* | `רועו אליי ואל ביתי – אל ייגש, אל יגיע, אל יקרב, אל ישיגני!` |
+| *lumunšu yâši u bītīya ai iṭḫâ ai isniq ai iqriba ai ikšudanni* | `הרוע שלו אליי ואל ביתי – / אל ייגש, אל יגיע, אל יקרב, אל ישיגני!` (`רועו` reads "his shepherd") |
 | *alsīki bēltī izizzīm-ma šimî yâti* | `צעקתי אלייך, גבירתי; עמדי לי ושמעי אותי!` (*šasû* `צעק`; `קרא` is *nabû*'s) |
 | *ešʾēki asḫurki kīma sissikti ilīya u ištarīya sissiktaki aṣbat* | `ביקשתיך, פניתי אלייך; ככנף בגד אֵלִי ואֵלָתִי בכנף בגדך אחזתי;` |
 | *aššu dīna dânu purussâ parāsu* | `כי לדון דין, להכריע הכרעה,` |
@@ -247,3 +247,4 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 **UI-A (SI1–SI5, SI8), 2026-12-23.** The "Decisions" and "Proposals" of `6-נשיאת-יד-לאשתר/project.md` § UI-A are **accepted as written and bind** every later text: read both lists before drafting (light, epithets, the sufferer, the plea, the rite). The heads: *aḫulapki* `"רַב!" (מפיך)`,
 *aḫulap* + noun `"רַב!" על …`; *ilūtu* `אֵלוּת`, vocalized (ISL i2, vi and MD aligned the same day, from `אלוהות`); *šamāru* "extol" `העריץ`.
 **UI-B (SI10–SI31), 2026-12-23.** The "Decisions" and "Proposals" of § UI-B are **accepted as written and bind**. Ruled: *šarāḫu*, *šarḫu*, *šitarruḫu* in the Standard Babylonian texts `הידר` / `הדור` / `מתהדר` (`פאר` is *dalālu*'s; the noun *bāštu* `הָדָר` stays beside it, a split by word class); the Old Babylonian texts keep `התפאר`: for the lead.
+**UG-A (SN1, SL1a, SL1b, SE1a, SE2, SD1, SB1, SB2), 2026-12-23.** The "Decisions" and "Proposals" of `7-נשיאת-יד-לאלים/project.md` § UG-A are **accepted as written and bind**.

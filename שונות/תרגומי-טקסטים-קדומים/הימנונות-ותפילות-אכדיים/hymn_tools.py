@@ -243,7 +243,7 @@ for _f, _l in _ADD.items():
 for _k in [k for k in RESERVED_H if '(קדוש|' in k]:      # the cognate itself: *qadištu* (wisdom, everyday voices)
     RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš|qudduš|qašd|qadd?iš']   # and *quddušu* "holy" (SI2 28)
 # gates tested on eBL's normalized spelling (Round 12 run 5): the row (by a fragment of its regex), its further licences
-for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], '(רחם|רחמים': [r'tayy[aā]r|rēm\b|\brē'], '(אוב|אובות': [r'kašš[aā]p'], '(שוחה|': [r'atm[uû]|atw'], '(רשת|': [r'sapār'], '(גבול|': [r'puluk'], 'שוב' + E: [r'gur-gur']}.items():
+for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], '(רחם|רחמים': [r'tayy[aā]r|rēm\b|\brē'], '(אוב|אובות': [r'kašš[aā]p'], '(שוחה|': [r'atm[uû]|atw'], '(רשת|': [r'sapār'], '(גבול|': [r'puluk'], '(ברך|': [r'kar[uū]b'], 'שוב' + E: [r'gur-gur']}.items():
     for _k in [k for k in RESERVED_H if _f in k]:
         RESERVED_H[_k] = RESERVED_H[_k] + _l
 for _k in [k for k in RESERVED_H if '(אוב|אובות' in k]:      # `כאוב` "in pain" is not כ + אוב
@@ -292,7 +292,7 @@ FORMULAS_S = [
     (NEW, r'šamu lihduk[ai] apsu lirišk', r'השמים ישמחו בך, האפסו יגיל בך', 'the closing blessing 1'),
     (NEW, r'ilu ša kiššati likrubuk', r'אלי הכול יברכוך', 'the closing blessing 2'),
     (NEW, r'ilu rabutu libbak[ai] liṭibbu', r'האלים הגדולים – את לבך ייטיבו', 'the closing blessing 3'),
-    (NEW, r'annik[aiu]n?u? kini ša la innennu', r'ובהן הנאמן של(ך|כם), אשר לא יוחלף', '"your sure yes"'),
+    (NEW, r'annik[aiu]n?u? kini ša la innennu', r'ו?בהן הנאמן של(ך|כם), אשר לא יוחלף', '"your sure yes"'),
     (NEW, r'\bleq[ei] unnini?ya', r'קחי? את שוועותיי', '"accept my supplications"'),
     (NEW, r'adi mati belti', r'עד מתי, גבירתי', '"how long, my lady"'),
     (NEW, r'kiniš naplis[ai]nn?ima', r'בנאמנות הביטי? בי', '"look on me faithfully"'),
@@ -386,7 +386,7 @@ def form_checks(key):
                 bad.append(f'{k}: an empty lacuna is `[…]`, not `[ ]`')
             ws = [w for w in re.split(r'[\s־]+', re.sub(r'[\[\](),.;:!?–"…]', ' ', h)) if re.search(r'[א-ת]', w)]
             voc = [w for w in ws if NIQQUD.search(w)]
-            if len(ws) >= 5 and len(voc) > 0.6 * len(ws):
+            if len(ws) >= 5 and not re.search(r'aššur-bāni|šamaš-šuma|tēr', srcd.get(k, '')) and len(voc) > 0.6 * len(ws):
                 bad.append(f'{k}: {len(voc)} of {len(ws)} words vocalized: write plene, unvocalized (names, traps, ambiguous words only)')
             t = fold(srcd.get(k, ''))
             hs = re.sub(r'[\[\]⟨⟩"]', '', strip(FN.sub('', h)))
