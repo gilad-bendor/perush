@@ -193,7 +193,7 @@ eBL `reading-edition.md` (N, T, L, notes, every ATF line, incl. all `BabaLBCom1`
 | 139 | *raqêš lurtappud* | כמסתתר אשוטטה | `וּמִפָּנֶיךָ אֶסָּתֵר; וְהָיִיתִי נָע וָנָד בָּאָרֶץ` (בראשית ד:יד) | [divergence] | **Hiding and wandering**: Cain's curse, here chosen; *rapādu* kept `שוטט` (not `נד`). |
 | 139 | *lurtappud* | אשוטטה | `נָע וָנָד תִּהְיֶה בָאָרֶץ` (בראשית ד:יב) | [divergence] | |
 | 140 | *bītbītiš lūterruba lunēʾ bubūta* | מבית לבית אבוא ואבוא, אפנה לאחור את הרעבון | `חָתַר בַּחֹשֶׁךְ בָּתִּים` (איוב כד:טז) | [equivalent] | House-breaking; also `לֹא-יָבוּזוּ לַגַּנָּב כִּי יִגְנוֹב לְמַלֵּא נַפְשׁוֹ כִּי יִרְעָב` (משלי ו:ל). |
-| 141 | *bīriš … sulê luṣṣayyud* | בכפן … ובשווקים אצודה | `צָדוּ צְעָדֵינוּ מִלֶּכֶת בִּרְחֹבֹתֵינוּ` (איכה ד:יח) | [equivalent] | *ṣâdu* ~ `צוד` (perhaps [cognate]); also `וִיסוֹבְבוּ עִיר` (תהלים נט:טו). |
+| 141 | *bīriš … sulê luṣṣayyud* | בכפן … ובסמטאות אצודה | `צָדוּ צְעָדֵינוּ מִלֶּכֶת בִּרְחֹבֹתֵינוּ` (איכה ד:יח) | [equivalent] | *ṣâdu* ~ `צוד` (perhaps [cognate]); also `וִיסוֹבְבוּ עִיר` (תהלים נט:טו). |
 | 143 | *bēš(u) dumqu šīmatī* | זז החסד, גורלי | `וְהֻסַּג אָחוֹר מִשְׁפָּט` (ישעיהו נט:יד) | [equivalent] | Good fortune withdrawn. |
 
 ### The text on its own terms
@@ -312,9 +312,8 @@ eBL `reading-edition.md` (N, T, L, notes, every ATF line of 144–297 with all `
 | 201 | (same) | | `וַאֲנִי אָמַרְתִּי בְשַׁלְוִי בַּל-אֶמּוֹט לְעוֹלָם` (תהלים ל:ז) | [equivalent] | |
 | 202 | *usandû* | יוקש | `כִּי הוּא יַצִּילְךָ מִפַּח יָקוּשׁ` (תהלים צא:ג) | [equivalent] | The commentary: "fowler" means "scribe". |
 | 204 | *karbā šalbābā šūḫuzā šaptāya* | מבורכות, מחוכמות, מואחזות – שפתיי | `אֲדֹנָי יְהוִה נָתַן לִי לְשׁוֹן לִמּוּדִים` (ישעיהו נ:ד) | [equivalent] | The schooled tongue of the scribe. |
-| 205 | *šukāmu* | *חרט* | `וּכְתֹב עָלָיו בְּחֶרֶט אֱנוֹשׁ` (ישעיהו ח:א) | [equivalent] | *šukāmu* "scribal art" or "stylus". |
 | 207 | *kaṣrūti edlūti upattâ ana pānīya* | את הקשורות, הנעולות – פתח לפניי | `וּמְשָׁרֵא קִטְרִין` (דניאל ה:יב) | [equivalent] | "Loosening knots" = solving hard problems: the same metaphor of knotted, locked knowledge. |
-| 209 | *ana ḫur pî sulê aṣayyad* | לחור הפה – בשווקים אצוד | `וְיָשֻׁבוּ לָעֶרֶב יֶהֱמוּ כַכָּלֶב; וִיסוֹבְבוּ עִיר` (תהלים נט:טו) | [equivalent] | Hunger in the streets; the same image as Th1 141. |
+| 209 | *ana ḫur pî sulê aṣayyad* | לחור הפה – בסמטאות אצוד | `וְיָשֻׁבוּ לָעֶרֶב יֶהֱמוּ כַכָּלֶב; וִיסוֹבְבוּ עִיר` (תהלים נט:טו) | [equivalent] | Hunger in the streets; the same image as Th1 141. |
 | 209 | (same) | | `נֹדֵד הוּא לַלֶּחֶם אַיֵּה` (איוב טו:כג) | [equivalent] | Eliphaz's wicked man wandering for bread. |
 | 200–209 | the scholar reduced to hunger | — | `וְחָכְמַת הַמִּסְכֵּן בְּזוּיָה` (קהלת ט:טז) | [equivalent] | Also Job 29–30 (former honour, present humiliation). |
 | 212 | *ripitta nakla ṣurraka tušarša* | שוטטות שנונה – לטוחותיך הקנית | `הֶחָכָם יַעֲנֶה דַעַת-רוּחַ` (איוב טו:ב) | [equivalent] | The friend's (Eliphaz's) charge that the sufferer's cleverness misleads him. |
@@ -439,7 +438,7 @@ eBL `reading-edition.md` (N, T, L, notes, every ATF line of 144–297 with all `
 ### Lines shared with other files
 - **256** = Th1 82b (`כקרב השמים … התרחק`; first half *libbi ili* `לב האל` instead of *šibqi ili* `תחבולות האל`) and ~ Ludlul II 36 (`קרב השמים`).
 - **257b = 264b** (*nišū lā lamdā*) `והאנשים – לא למדו`, identical.
-- With Th1: 159 *bāntu* `בונה` (11); 209 *sulê aṣayyad* ~ 141 (`בשווקים אצוד`); 227/270 *ṭēm ili puqqu* ~ 131; 240 *nīr ili* against 74 *abšānu* (`מוטה` / `עול`); 251 *qadmu* ~ 39; 275 *bēl pāni* ~ 52, 63; 288 *namrāṣu* ~ 2; 295–296 ~ 11 (the ring).
+- With Th1: 159 *bāntu* `בונה` (11); 209 *sulê aṣayyad* ~ 141 (`בסמטאות אצוד`); 227/270 *ṭēm ili puqqu* ~ 131; 240 *nīr ili* against 74 *abšānu* (`מוטה` / `עול`); 251 *qadmu* ~ 39; 275 *bēl pāni* ~ 52, 63; 288 *namrāṣu* ~ 2; 295–296 ~ 11 (the ring).
 - With Ludlul: 233 *ḫašikkiš ītemi* ~ I 71 (`כחרש נהייתי`); 244 *alakta parāsu* ~ I 52 (`לא נחתכה הליכתי`); 292 *šapû* ~ I 72; 216 *šitkun* `שׂוּם` ~ I 94; 282, 288 *ālik idi* ~ I 98, II 113; 295–296 *iddânni* / *ipparkânni* ~ I 43–44 (`השליכני אֵלִי … חדלה אֵלָתִי`); 297 *šamšu nišī* ~ I 55 (`שֶׁמֶשׁ אנשיו`); 212 *ripittu* ~ III 20 (`שוטטות`); 187 *tattūru* ~ II 26 (`יתרון`).
 - No eBL exact parallels in 144–297; `verify` reports no repeated-line difference.
 

@@ -62,7 +62,7 @@ BG: Bullussa-rabi's hymn, eBL `L/3/7` (ed. Zs. J. Földi, tr. B. R. Foster), who
 | BG 30 | *ṣābit ellu ... pāṣid abnī muallid ašnan* | האוחז טהור …, המבקע אבנים, המוליד דגן, | – | [cognate] | the words: *abnu* ~ אבן, *alādu* ~ ילד |
 | BG 32 | *muṭahhid nišī apâti mušēšib tīlī nadûti* | הממלא בשפע את האנשים הרבים, המושיב תילים נטושים, | ישעיהו נח:יב | [equivalent] | settling abandoned mounds again: there the work of men, here of the god; the words *tīlu* ~ תל, *ašābu* Š ~ הושיב |
 | BG 35 | *pētât šerʾi muštēširat namāri* | הפותחת את התלם, המיישרת את אור־הבוקר, | ישעיהו כח:כד | [cognate] | *petû* ~ פתח, of opening the ground by the plough |
-| BG 37 | *ruʾūmat kakkabī idāt erēši* | אהובת הכוכבים, סימני החריש, | – | [cognate] | the word: *erēšu* ~ חרש |
+| BG 37 | *ruʾūmat kakkabī idāt erēši* | אהובת הכוכבים, אותות החריש, | – | [cognate] | the word: *erēšu* ~ חרש |
 | BG 38 | *šāpikat imrî ana alpī* | העורמת מספוא לשוורים, | – | [cognate] | the word: *šapāku* ~ שפך |
 | BG 39 | *nādinat damiqti ana ikkari* | הנותנת חסד לאיכר, | – | [cognate] | the word: *ikkaru* ~ איכר |
 | BG 40 | *bēlet quppi zēri epinni harbi kakki u rēdî* | גבירת תיבת הזרע, המחרשה, מחרשת־הַנִּיר, *המטה* והנוהג, | – | [cognate] | the word: *zēru* ~ זרע |

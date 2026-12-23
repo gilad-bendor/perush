@@ -108,7 +108,7 @@ Vocalize at the first occurrence in each file; **always** where marked ★ (they
 
 ### 2.3 The witch's acts on the victim (I 96–109, IV 13–73, VII 55–61)
 
-*bunnannû* = `תֹּאַר` (↔ שמואל א כח:יד `מַה תָּאֳרוֹ`, the necromancy at En-dor) · *mašālu* D (*umaššilū*) = `הִמְשִׁיל` [cognate] (ישעיהו יד:י `אֵלֵינוּ נִמְשָׁלְתָּ`) · *lānu* = `גִּזְרָה` · *bāltu* = `גַּאֲוָה` · *nabnītu* = `יְצִיר` (changed 2026-10-23: *binûtu* = `מִבְנֶה` as in Gilgameš and Enūma eliš) · *gattu* = `קוֹמָה` · *lamassu* (of a person: his protective spirit, his "image") = `אֵלַת־מָגֵן` (wisdom; the note explains) · *ṣillu* = `צֵל` [cognate] (VI 55 the shadow taken from the wall; ↔ במדבר יד:ט `סָר צִלָּם`) · *paqādu* (hand over) = `הִפְקִיד` [cognate] · *aḫāzu* "marry, betroth" (*ana mīti iḫīrū*: *ḫâru* "choose a bride") — *ḫâru* = `אֵרַשׂ` (by sense; `אָרַשׂ` is *erēšu*'s false friend in the law corpus, so note it) · *nīš libbi* "sexual drive" = `נְשִׂיאַת לֵב` (Tablet I).
+*bunnannû* = `תֹּאַר` (↔ שמואל א כח:יד `מַה תָּאֳרוֹ`, the necromancy at En-dor) · *mašālu* D (*umaššilū*) = `הִמְשִׁיל` [cognate] (ישעיהו יד:י `אֵלֵינוּ נִמְשָׁלְתָּ`) · *lānu* = `גִּזְרָה` · *bāltu* = `הָדָר` (until 2026-12-23 `גַּאֲוָה`) · *nabnītu* = `יְצִיר` (changed 2026-10-23: *binûtu* = `מִבְנֶה` as in Gilgameš and Enūma eliš) · *gattu* = `קוֹמָה` · *lamassu* (of a person: his protective spirit, his "image") = `אֵלַת־מָגֵן` (wisdom; the note explains) · *ṣillu* = `צֵל` [cognate] (VI 55 the shadow taken from the wall; ↔ במדבר יד:ט `סָר צִלָּם`) · *paqādu* (hand over) = `הִפְקִיד` [cognate] · *aḫāzu* "marry, betroth" (*ana mīti iḫīrū*: *ḫâru* "choose a bride") — *ḫâru* = `אֵרַשׂ` (by sense; `אָרַשׂ` is *erēšu*'s false friend in the law corpus, so note it) · *nīš libbi* "sexual drive" = `נְשִׂיאַת לֵב` (Tablet I).
 
 ### 2.4 Verbs of the ceremony against her
 
@@ -487,8 +487,7 @@ harmonization; settled 2026-10-23: `פֵּאֵר` / `תִּפְאֶרֶת` every
   (plene); *ṭuḫḫudu* `דִּשֵּׁן` (Ps 23:5); *riksu* stays `קֶשֶׁר` also for Gula's bandage (VII 42: the witch's knot and the
   healer's bandage are one word); *ṭarādu* `הִבְרִיחַ`; *samāku* `גֵּרֵשׁ`; *ṣubbû* `סָקַר`, *šurruḫu* `פֵּאֵר`, *kanānu* D
   `כָּרַךְ`, *manānu* `מֵיתָר`, *wuʾʾuru* `צִוָּה`; *gimilla gamālu* `גָּמַל … גְּמוּל` [cognate]; *šaḫāṭu* N `נִתְלַשׁ` (=
-  V 54); *bāʾirtu* `צַיֶּדֶת`; *šalāpu* `שָׁלַף`; *ruqbūtu* `רִקָּבוֹן`; *muppišūtu* `עוֹשׂוּת`; *idātu* / *ittātu* both
-  `אוֹתוֹת` (both are plurals of *ittu*); *ṭūb libbi* / *ṭūb šīri* `טוּב לֵב` / `טוּב בָּשָׂר`; *gummuru* `גָּמַר` (Gilgameš);
+  V 54); *bāʾirtu* `צַיֶּדֶת`; *šalāpu* `שָׁלַף`; *ruqbūtu* `רִקָּבוֹן`; *muppišūtu* `עוֹשׂוּת`; *idātu* / *ittātu* `סִימָנִים` / `אוֹתוֹת` (as the hymns; until 2026-12-23 both `אוֹתוֹת`); *ṭūb libbi* / *ṭūb šīri* `טוּב לֵב` / `טוּב בָּשָׂר`; *gummuru* `גָּמַר` (Gilgameš);
   *annaku* `אֲנָךְ` (open: Amos 7:7's meaning is disputed); *nīš ili* `נֶפֶשׁ אֵל`.
 - **For the lead's next harmonization** [settled 2026-10-23: *nissatu* `יָגוֹן`, *ašuštu* `דַּאֲבוֹן`]: *nissatu* `דַּאֲבוֹן` here (V gave `יָגוֹן` to *ašuštu*) against *nissatu* `יגון`
   in the wisdom corpus and Gilgameš; *gamāru* `כִּלָּה` (prophecy) / `גָּמַר` (Gilgameš, here).

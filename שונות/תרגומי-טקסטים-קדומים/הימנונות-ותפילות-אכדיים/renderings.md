@@ -62,7 +62,7 @@ that list for its range. **Follow the precedent unless its sense does not fit; t
 | *šarru*; *bēlu*, *bēlī*; *bēltu*, *bēltī*; *šarratu*; *ardu*; *etellu* | מֶלֶךְ; אָדוֹן, אֲדוֹנִי; גְּבִירָה, גְּבִירְתִּי; מַלְכָּה; עֶבֶד; נָגִיד | `בַּעַל` never for *bēlu* of a god |
 | *kibrāt erbettim*; *dadmū*; *nišū*; *tenēšētu*; *awīlu*; *ṣalmāt qaqqadi* | אַרְבַּע הַקְּצָווֹת; הַיִּשּׁוּבִים; הָאֲנָשִׁים; בְּנֵי הָאֱנוֹשׁוּת? (`זֶרַע הָאֱנוֹשׁוּת` CL) by sense; אָדָם; שְׁחוֹרֵי הָרֹאשׁ | `אֱנוֹשׁ` alone reserved (Job, Ps 8) |
 | *inbu*; *kuzbu*; *ruʾāmu*; *mēqû*; *mēleṣu*; *dādu*; *lalû*; *ṣīḫtu* | תְּנוּבָה; עֲגָבִים; אַהֲבָה [cognate-sense]; כַּחַל־עֵינַיִם? (draft); עֲלִיצוּת; דּוֹדִים; עֹנֶג; צְחוֹק | `פְּרִי` never |
-| *bāštu*; *simtu*; *šarāḫu*; *zaʾānu* | הָדָר; הָרָאוּי / צִבְיוֹן by sense; הִתְפָּאֵר; עִטֵּר | |
+| *bāštu*; *simtu*; *šarāḫu*; *zaʾānu* | הָדָר; הָרָאוּי / צִבְיוֹן by sense; הִדֵּר, הָדוּר ("boast" הִתְפָּאֵר); עִטֵּר | |
 | *parakku*; *gegunnû*; *šubtu*; *ayyakku*; *bītu*; *bābu*; *šigaru*, *sikkūru*; *askuppatu*; *sippu*; *gagû*; *gipāru* | דּוּכָן; גֶּגוּנָּה; מוֹשָׁב (`מִשְׁכָּן` gated); מִקְדָּשׁ (gated); בַּיִת; שַׁעַר; בְּרִיחַ; מִפְתָּן; מְזוּזָה; גָּגוּ (note); גִּיפָּר (note) | |
 | *ellu*; *ebbu*; *elēlu*; *mesû*; *kapāru* "wipe" | טָהוֹר; צַח; טָהַר; רָחַץ; כִּפֵּר ★ (DA 6: *akpur pîya* `כִּפַּרְתִּי אֶת פִּי`) | [cognate], the physical sense of `כִּפֶּר` ↔ Isa 6:7 – a finding, in the note |
 | *simmiltu* | מַדְרֵגוֹת | the netherworld corpus; `סֻלָּם` never (Gen 28:12 in the note: DB 9!) |
@@ -198,7 +198,7 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 | DU₃.DU₃.BI / KID₃.KID₃.BI | `מעשהו: …` |
 | *anāku annanna mār annanna, ša ilšu annanna ištaršu annannītu* | `אני, פלוני בן פלוני, שֶׁאֵלוֹ פלוני, שֶׁאֵלָתוֹ פלונית,` (Maqlû; a woman: `פלונית בת פלוני`); *mār ilīšu* `בן אֵלוֹ`; *arad pāliḫka* `עבדך היָרֵא אותך` |
 | *ina lumun attalî Sîn ša ina araḫ X ūmu Y iššakna* | `מפני רוע ליקוי סִין אשר בחודש X, ביום הY, הושם,` |
-| *(ina) lumun idāti ittāti lemnēti lā ṭābāti* | `מפני רוע סימנים ואותות רעים, לא טובים,` – *idātu* `סימנים`, *ittu* `אות` [cognate]: two words, against Maqlû VII 118 `אותות, אותות` (a split for the lead) |
+| *(ina) lumun idāti ittāti lemnēti lā ṭābāti* | `מפני רוע סימנים ואותות רעים, לא טובים,` – *idātu* `סימנים`, *ittu* `אות` [cognate]: two words, in Maqlû VII 118 too (since 2026-12-23); *idātu* alone is `אותות` |
 | *ša ina ēkallīya u mātīya ibšâ* | `אשר בהיכלי ובארצי היו` |
 | *palḫākū-ma adrāku u šutādurāku* | `פוחד אני, חרד אני ואחוז־חרדה אני` |
 | *lumunšu yâši u bītīya ai iṭḫâ ai isniq ai iqriba ai ikšudanni* | `הרוע שלו אליי ואל ביתי – / אל ייגש, אל יגיע, אל יקרב, אל ישיגני!` (`רועו` reads "his shepherd") |
@@ -255,7 +255,7 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 **TH-B (QN) and EL (EB), 2026-12-23.** The "Decisions" and "Proposals" of `10-…/project.md` § TH-B and `11-רוממות-בבל/project.md` § EL are **accepted as written and bind**. The drafting is complete: 2,374 entries.
 
 ### 7.5 The independent reviews
-**R1 (project 6), 2026-12-23.** 42 of 501 lines changed (`## Review 1` there). It binds: the pronoun `אַתְּ` "you" vocalized wherever `את` could be the object marker; `אֶשְׁלַם`; `הַמְּסַפֵּר`; *nammaššû* `הַנָּע שב־`; *uʾʾurtu* `צו`; *tūšaru* `שדה־הקרב`; *damqāti īnāki* `עיני חסדך` (SI2 53; MD 171 keeps `עיניך הנאות`: a split).
+**R1 (project 6), 2026-12-23.** 42 of 501 lines changed (`## Review 1` there). It binds: the pronoun `אַתְּ` "you" vocalized wherever `את` could be the object marker; `אֶשְׁלַם`; `הַמְּסַפֵּר`; *nammaššû* `הַנָּע שב־`; *uʾʾurtu* `צו`; *tūšaru* `שדה־הקרב`; *damqāti īnāki* `עיני חסדך` (SI2 53; MD 171 too, since 2026-12-23).
 **R2 (project 7), 2026-12-23.** 48 of 643 lines changed (`## Review 2` there). It binds: `עִמָּךְ` / `עִמְּךָ`, `עִמִּי` vocalized; `הַיַּמִּים` "the seas"; `שִׁפְעָה` "abundance" and `תוּמַר` vocalized. The older texts of this corpus were aligned for these and for `אַתְּ`, `הַמַּרְאֶה` (AGA vi47′, ISL v27′, v39′, v40′, IB 20, AN 55, 135, MG 26, MD 108).
 **R3 (projects 8, 9), 2026-12-23.** 47 of 665 lines changed (`## Review 3` in both). It binds: *lipû* `חֵלֶב`; *uzzatu* `זעם` (as *uzzu*); *kamāru* `צבר`; *karru* `מעטה האבל`; `קְנֵה`, `הָקֵם`, `לֶחְיְךָ` / `לֶחְיֵךְ`, `הֶעֱרִיץ` vocalized. Aligned elsewhere: MD 150, 154, 206, SI3 6, NM 18, SI13 x+11, ISL ii26.
 **R4 (projects 10, 11), 2026-12-23.** 66 of 565 lines changed (`## Review 4` in both). It binds: *ašar* "where" is never `במקום` + a noun ("instead of"); *miṭṭu* `אַלָּה` (Enūma eliš); *šurbû* (verb) `רומם`; *surriš* `מיד`; `עִמְּךָ` "with you" vocalized. Aligned elsewhere: GPN 184, DA 22, 59, 63, MD aii7′. **All 2,374 lines are reviewed: 203 changed (42 + 48 + 47 + 66).**

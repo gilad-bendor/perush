@@ -75,7 +75,7 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 | ESM 88 | *šūpâ bēla šūpâ bēla qarrāda marūtuk ša ina emūqīšu ušarbû dannūssu šūpâ bēl bēlī* | גַּלּוּ את האדון, גַּלּוּ את האדון, הגיבור מרדוך, אשר בכוחו רומם את חוזקו; גַּלּוּ את אדון האדונים! | דברים י:יז | [equivalent] | "lord of lords" |
 | NM 1 | *azammur zamāra ... [ ... ]* | אזמר זֶמֶר … […] | – | [cognate] | the word: *zamāru* ~ זמר |
 | NM 5 | *talqī-ma parṣīšunu ... [ ... ]* | לָקַחְתָּ את פולחניהם … […] | – | [cognate] | the word: *leqû* ~ לקח |
-| NM 9 | *bēlu pānūka šamaš qimmatka z[appu?]* | פניך, אדון – שַׁמַשׁ; בלוריתך – [כימה?]; | שיר השירים ה:יא | [divergence] | a body described limb by limb, there as gold and ivory, here as gods |
+| NM 9 | *bēlu pānūka šamaš qimmatka z[appu?]* | פניך, אדון – שַׁמַשׁ; תלתליך – [כימה?]; | שיר השירים ה:יא | [divergence] | a body described limb by limb, there as gold and ivory, here as gods |
 | NM 10 | *īnāka bēlu enlil u n[inlil]* | עיניך, אדון – אֶנְלִיל [ונִינְלִיל]; | – | [cognate] | the word: *īnu* ~ עין |
 | NM 11 | *lamassat īnīka gula bēlet-il[ī ... ]* | אֵלַת עיניך (האישון) – גּוּלָה, בֵּלֶת־אִילִי […]; | תהלים יז:ח | [equivalent] | the pupil is a small figure in the eye: a little man in Hebrew, a little goddess in Akkadian |
 | NM 13 | *kappi īnīka šarūr(ū) šamši ša šamê u erṣeta [sahpu?]* | כנפי עיניך (העפעפיים) – קרני־האור של השֶׁמֶשׁ, אשר על השמים והארץ [פרושות?]; | איוב מא:י | [equivalent] | eyelids that are the light of the rising sun (there of Leviathan) |

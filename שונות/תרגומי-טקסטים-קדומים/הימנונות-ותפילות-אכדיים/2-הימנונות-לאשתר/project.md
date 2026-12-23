@@ -13,7 +13,7 @@ Each part below was written by its translator, each review by an independent rev
 | ISA 5 | *mēleṣim … labšat* | זו של העליצות – לבושה אהבה, | תהלים צג:א; שמואל א ב:א | [cognate] | a quality worn as a garment (*labāšu* ~ לבש); *elēṣu* ~ עלץ |
 | ISA 6 | *inbī mēqiam u kuzbam* | עטורה תנובה, כחל־עיניים ועגבים; | יחזקאל כג:מ | [equivalent] | eye-paint and ornament of the desirable woman |
 | ISA 9 | *šaptīn duššupat balāṭum pīša* | ממותקת שפתיים, חיים פיה; | שיר השירים ד:יא; משלי ח:לה | [equivalent] | sweet lips; *duššupu* < *dišpu* ~ דבש [cognate]; life in her mouth |
-| ISA 11 | *irīmū … rēšušša* | מפוארת; חרוזים מונחים על ראשה; | שיר השירים א:י | [equivalent] | beads as ornament; in Akkadian also a love charm |
+| ISA 11 | *irīmū … rēšušša* | הדורה; חרוזים מונחים על ראשה; | שיר השירים א:י | [equivalent] | beads as ornament; in Akkadian also a love charm |
 | ISA 13 | *ištāša ibašši milkum* | האֵלָה – עִמה יש עצה; | איוב יב:יג; משלי ח:יד | [equivalent] | "with her there is counsel": the same construction; *milku* ~ Aram. מלכא (Dan 4:24) |
 | ISA 14 | *šīmat mimmāmi qātišša* | גורל הכול – בידה היא אוחזת; | תהלים לא:טז; משלי ג:טז | [equivalent] | destiny held in the deity's hand |
 | ISA 19 | *ardat tattaddû umma tarašši* | עלמה אשר *הושלכה* – אם היא קונה לה; | תהלים כז:י; תהלים כב:יא | [equivalent] | the cast-out child gathered by the deity; the verb is a conjecture |

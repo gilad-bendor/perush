@@ -299,12 +299,12 @@ Rows added by the tablet translators (lemma | Hebrew | first line | note).
 | *iṣratu/isratu*; *šukūsu* II / I | *תְּחוּמִים*; *מִצְנֶפֶת* / שְׂדֵה הַמִּחְיָה | VII 1; 8 / 73 | |
 | *ʾu* (ŠE); *qû*; *šuʾu*; *laḫru* | שְׂעוֹרָה; פִּשְׁתָּה; *חִמְּצָה*; רָחֵל [cognate] | VII 2; 2; 67; 79 | `דָּגָן` stays for *ašnan*. |
 | *ḫegallu*; *nuḫšu*; *ṭuḫdu*; *maʾdû*; *ṣimru*; *kubuttû*; *mašrû*; *išpiku* | שֶׁפַע; עֲתֶרֶת; דֶּשֶׁן; רֹב; הוֹן; כָּבוֹד [cognate]; עֹשֶׁר; אָסָם | VII 8, 60, 65, 22, 21, 21, 66, 65 | Abundance words, one Hebrew word each. |
-| *gugallu*; *miṭirtu*; *palgu*; *īku*; *absinnu*; *apkīsu*; *šerʾu* | מְמֻנֶּה (על המים/התעלות); תְּעָלָה; פֶּלֶג [cognate]; סוֹלְלָה; תֶּלֶם; *חָרִיץ*; מַעֲנָה | VII 62a, 64; 63; 62a; 63; 73 | `פָּקַד` stays for *paqādu*. |
+| *gugallu*; *miṭirtu*; *palgu*; *īku*; *absinnu*; *apkīsu*; *šerʾu* | מְמֻנֶּה (על המים/התעלות); תְּעָלָה; פֶּלֶג [cognate]; סוֹלְלָה; מַעֲנִית; *חָרִיץ*; תֶּלֶם (*absinnu* / *šerʾu* were `תֶּלֶם` / `מַעֲנָה` until 2026-12-23) | VII 62a, 64; 63; 62a; 63; 73 | `פָּקַד` stays for *paqādu*. |
 | *rîtu*; *nawû*; *edû*; *qerbetu*; *berātu*; *ṣēru* (steppe) | מַרְעִית; נָאוֹת [cognate]; אֵד [cognate]; כַּר; *אֲגַמִּים*; עֲרָבָה | VII 59; 61; 61; 84; 60; 62b | *merītu* stays `מִרְעֶה` (VI 124); `נָוֶה` = *simakku*; *edû* ↔ `וְאֵד יַעֲלֶה` (בראשית ב:ו); not `מִקְוֶה`; *ṣēru* = Sum. *edin*, never `עֵדֶן`. |
 | *rukūbu*; *malāḫu*; *titurru* | רְכוּב [cognate]; מַלָּח [cognate]; גֶּשֶׁר | VII 77; 77; 75 | ↔ `הַשָּׂם-עָבִים רְכוּבוֹ` (תהלים קד:ג). |
 | *tīlu*; *karû*; *bitrû*; *šalgu* | תֵּל [cognate]; כְּרִי (pl. כְּרִים) [cognate]; נִשְׂגָּב; שֶׁלֶג [cognate] | VII 78; 78; 78; 82 | *karû* was `עֲרֵמָה`; `כְּרִי` since the 2026-10-21 harmonization (*guru₇* = *karû* = `כְּרִי` in all corpora; KAR 4 rev. 2). |
 | *etēqu* (pass by); *ebēru* Gtn; *nēbertu* | חָלַף; עָבַר (שוב ושוב); מַעֲבָר [cognate] | VII 75; 74, 128; 124 | `הִסִּיג` stays for *etēqu* of a boundary (IV 10). |
-| *dalālu*; *šarāḫu* D; *šamāru* Gt; *zamāru* | פֵּאֵר (*dalīlu* תִּפְאֶרֶת); הִדֵּר; סִלְסֵל; זִמְרָה [cognate] | VII 24; 25, 139; 55; 161 | Praise family with *nâdu* `שִׁבַּח`, *alālu* `הִלֵּל`, *nagû* `רִנֵּן`. |
+| *dalālu*; *šarāḫu* D; *šamāru* Gt; *zamāru* | פֵּאֵר (*dalīlu* תִּפְאֶרֶת); הִדֵּר; הֶעֱרִיץ (until 2026-12-23 `סִלְסֵל`); זִמְרָה [cognate] | VII 24; 25, 139; 55; 161 | Praise family with *nâdu* `שִׁבַּח`, *alālu* `הִלֵּל`, *nagû* `רִנֵּן`. |
 | *zāwiānu*; *raggu*; *munnabtu* | מְשַׂנֵּא; רָשָׁע; נִמְלָט | VII 52; 45; 53 | Enemy word 8 (*zayyāru*/*zāʾeru* stay `שׂוֹנֵא`). |
 | *mašālu* Dt / D (intrans.) | נִמְשַׁל | VII 14, 98 | G stative stays `מָשׁוּל`. |
 | *wussû* Dt | הֻפְלָה (מֻפְלִים) | VII 40 | ↔ `אֲשֶׁר יַפְלֶה יְהוָה` (שמות יא:ז); not `הִבְדִּיל`. |
