@@ -4,7 +4,7 @@ Fixed 2026-10-30 by the Round 5 run 2 coordinator, **before the first line**. Bi
 IL, HE, KU, UL, SR, ZA, AP, EL, TE of `tools/hittite_tools.py`), on top of:
 - `translation-guidelines.md` (§5.2 the ★ rules; §6.7, especially "The Hittite texts" and the cross-language principles of
   the 2026-10-30 harmonization);
-- the Hittite tables of `../חוקים-ובריתות/renderings.md` §7 and **§H2–§H9** and of `../טקסי-שילוח-וטיהור/renderings.md`
+- the Hittite tables of `../חוקים-ובריתות/renderings.md` §7 and **§H2–§H9** and of `../טקסים-חתיים/renderings.md`
   §R1–§R5 and §H2–§H9: **they apply to every Hittite line, these myths included** (the tool reads them);
 - the translator brief `../חוקים-ובריתות/translator-brief--hittite.md` and this corpus's addendum
   `translator-brief--myths.md`;
@@ -311,7 +311,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `nin\.urta` | `נִינוּרְתָּה` | | Ninurta (LA; the Akkadian corpora's form) |
 | `ḫupešn` | `חוּפֶּשְׁנָה` | | Ḫupešna (SI) |
 | `giš\.gim\.maš\|giš\.gim\.\|gilgam` | `גִּלְגָּמֶשׁ` | | Gilgameš (GI; the Gilgameš corpus's form) |
-| `\{d\}en\.ki\.dù\|enkit\|enkid` | `אֶנְקִידוּ` | | Enkidu (GI) |
+| `\{d\}en\.ki\.dù\|(?<!p)enkit\|enkid` | `אֶנְקִידוּ` | | Enkidu (GI) |
 | `ḫuwaw` | `חוּוָוָה` | ★ | Ḫuwawa (GI; unvocalized "Eve"; the Gilgameš corpus's form) |
 | `\{d\}\]?ullu(?!ku\|ik\|-ku)` | `אוּלּוּ` | | Ullu, the Hurrian name of the flood hero (= Ūta-napišti; GI) |
 | `uršanab` | `אוּרְשַׁנַבִּי` | | Ur-šanabi (GI) |
@@ -329,7 +329,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ברא\|בורא\|יברא\|נברא\|נבראו\|בריאה\|בריאת\|בראשית)(?![א-ת])` | NEVER | Gen 1:1 |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שאול\|שאולה)(?![א-ת])` | NEVER | Sheol (*dankui- tekan* = `האדמה האפלה`); `לשאול` "to ask" is never written (guidelines §6.7) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תהום\|תהומות\|תהו\|בהו)(?![א-ת])` | NEVER | Gen 1:2 |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רקיע\|הבדיל\|יבדיל\|מבדיל\|הבדילו\|הובדלו\|הבדלה\|נבדל\|נבדלו\|ויבדל)(?![א-ת])` | NEVER | Gen 1:6–7 (*kuer-* = `חתך`) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:רקיע\|הבדיל\|יבדיל\|מבדיל\|הבדילו\|הובדלו\|הבדלה\|נבדל\|נבדלו\|ויבדל)(?![א-ת])` | `\ban\.na\b\|nagga` | Gen 1:6–7 (*kuer-* = `חתך`); only `הבדיל` "the tin" AN.NA (the rites, DG) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מבול\|המבול)(?![א-ת])` | NEVER | Gen 6–9 (no flood in these texts) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נפלים\|נפילים)(?![א-ת])` | NEVER | Gen 6:4 |
 | `(?<![א-ת])ו?(?:כש)?[בלהמכ]?(?:מחה\|ימחה\|אמחה\|נמחה\|נמחו\|למחות\|וימח)(?![א-ת])` | NEVER | Gen 6:7, 7:23 (*ḫarnink-* = `השמיד`); the bare `ש` prefix dropped by translator 3 (SR 15.6.4: it read `שמחה` "rejoices" as ש־מחה, as the law `גר` row read `שגר`) |

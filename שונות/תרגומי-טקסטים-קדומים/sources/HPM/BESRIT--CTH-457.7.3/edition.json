@@ -1,0 +1,555 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 457.7.3",
+"citation": "F. Fuscagni (ed.), hethiter.net/: CTH 457.7.3 (TX 20.12.2012, TRde 19.12.2012)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] … [ … ]",
+"words": [],
+"mss": [
+[
+"B",
+"1'",
+"[ … ] x [ … ]"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] … [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 1'",
+"[ ca. 5-6 Zeichen ]x x [ … ]"
+],
+[
+"B",
+"2'",
+"[ … -š]a-a[n … ]"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] … LÚ … [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 2'",
+"[ ca. 5-6 Zeichen ]x LÚ-x[ … ]"
+],
+[
+"B",
+"2'",
+"[ … ] [ … ]"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] … -at paiši",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 3'",
+"[ ca. 4-5 Zeichen p]a-i-ši"
+],
+[
+"B",
+"3'",
+"[ … ]x-at pa[- … ]"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1",
+"hl": "",
+"master": "a[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 3'",
+"a[ … ]"
+],
+[
+"B",
+"3'",
+"[ … ] [ … ]"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1",
+"hl": "",
+"master": "[dā]šana=šsan pāi[mi]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 4'",
+"[da-]⸢a-ša-na-aš⸣-ša-an1 pa-a-i[- _ ]"
+],
+[
+"B",
+"4'",
+"[ … -n]a-ša-an [ … ]"
+]
+],
+"tr": "[Ich werde] in den/die/das [dā]šana- gehe[n].",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] UR.BAR.RA-aš ārrašḫi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 4'",
+"[ … ] ⸢UR⸣.BAR.RA-aš a-ar-ra-aš-ḫi"
+],
+[
+"B",
+"5'",
+"[ … .R]A a-⸢ar⸣-<aš->ḫi"
+]
+],
+"tr": "Ich [ … ] des? Wolfes …1",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1",
+"hl": "",
+"master": "lu[- … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 5'",
+"lu[- … ]"
+],
+[
+"B",
+"5'",
+"l[u … ]"
+]
+],
+"tr": "… [ … ]",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 1",
+"hl": "",
+"master": "tēnauwa=ššan pāimi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 6'",
+"⸢te⸣-e-na-u-wa-aš-ša-an pa-a-i-m[i]"
+],
+[
+"B",
+"6'",
+"[ … pa-]a-i-mi ¬¬¬"
+]
+],
+"tr": "ich werde in den/die/das tenawa- gehen,",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] tēnauwaš ḪUL-lun K[ASKAL-an … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 6'",
+"[ … ] ⸢te-e⸣-na-u-wa-aš ḪUL-lu-un K[ASKAL-an … ]2"
+]
+],
+"tr": "[ich werde] den bösen W[eg] des tenawa- [begehen].",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] ḪUL-luš KASKAL-aš kulalit[a-(…)] … -yaš … pa[- … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 7'",
+"[ … ] ḪUL-lu-uš KASKAL-aš ku-la-li-t[a?- … ]"
+],
+[
+"B",
+"7'",
+"[ … ]x x -ia-aš x x ⸢pa⸣[- … ]"
+]
+],
+"tr": "[ … ] der böse Weg … [ … ] … [ … ]",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 1",
+"hl": "",
+"master": "{NA4}ZÚ-aš=kan waršanza",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 9'",
+"⸢{NA4}ZÚ⸣-aš-kán <wa->ar-ša-an-za"
+],
+[
+"B",
+"8'",
+"[{NA4}Z]Ú!?-aš-kán wa-ar-⸢ša-an⸣[-za]3"
+]
+],
+"tr": "Der Obsidian (ist) abgewischt.",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] papparšanza",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 9'",
+"[ … ] ⸢pa-ap⸣-pa-ar-ša-an-za"
+],
+[
+"B",
+"9'",
+"[ … -z]a"
+]
+],
+"tr": "[ … ] (ist) besprengt",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 1",
+"hl": "",
+"master": "n=an ḫu[l- … ] ēšḫanta- … [(… )]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 10'",
+"na-an ḫu-u[l- … ]"
+],
+[
+"B",
+"9'",
+"e-eš-ḫa-an-ta-x[(… )]4"
+]
+],
+"tr": "[ … ] ihn/sie … [ … ] … [ … ]",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] ANA šēliyaš ašanz[a]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 10'",
+"[ … ] še-e-li-ia-aš a-ša-an-z[a?] ¬¬¬"
+],
+[
+"B",
+"10'",
+"[ … ] ⸢A?-NA?⸣ še-e-li-ia-⸢aš⸣ [ … ]"
+]
+],
+"tr": "[Er/Sie (ist)] auf den Getreidehaufen [ge]blieben",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 1",
+"hl": "",
+"master": "[n]=an=kan attaš {D}UTU-uš nepīš[i … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 12'",
+"[n]a-an-kán at-ta-aš {D}UTU-uš [ … ]"
+],
+[
+"B",
+"11'",
+"[ … {D}UT]U-⸢uš⸣ ne-pí-⸢i?⸣-š[i … ]"
+]
+],
+"tr": "und der Vater Sonnengott ihn/sie in den Himmel [ … ]",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ] … -ma=aš paizzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 13'",
+"[ _ ]x-ma-aš pa-iz-zi"
+],
+[
+"B",
+"12'",
+"[ … ]"
+]
+],
+"tr": "Er/sie geht [ … ]",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 1",
+"hl": "",
+"master": "[š]uppiš {D}U[TU ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 13'",
+"šu-up-pí-i[š … ]"
+],
+[
+"B",
+"12'",
+"[šu-]up-pí-iš {D}U[TU? … ]5"
+]
+],
+"tr": "Rein [(ist)] [ … ] des Son[nengottes]2",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 1",
+"hl": "",
+"master": "[Z]I-anza dandukišš=a[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 14'",
+"[Z]I-an-za da-an-du-ki-iš-⸢ša⸣ [ … ]"
+]
+],
+"tr": "auch die sterbliche [Se]ele [(ist) … ].",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ]-tan ḫarzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 15'",
+"[ _ _ ]-ta-an ḫar-zi"
+]
+],
+"tr": "Er/sie hält [ … ] …",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 1",
+"hl": "",
+"master": "miura[n … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 15'",
+"mi-u-ra-a[n … ]"
+]
+],
+"tr": "…3 [ … ]",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … marn]uwalan KASKAL-an ḪUL[- … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 15'",
+"[ … ] [mar-n]u-wa-la-an KASKAL-an ḪUL[- … ]"
+]
+],
+"tr": "[ … den unsicht]baren Weg bö[se … ]",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 1",
+"hl": "",
+"master": "[ḪUL-l]uš marnuwalaš KA[SKAL- … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 16'",
+"[ … ] [ḪUL-l]u-uš mar-nu-wa-la-aš KA[SKAL- … ]"
+]
+],
+"tr": "[ … der bös]e unsichtbare W[eg … ]",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ]-š=apa uit",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 18'",
+"[ _ _ ]-ša-pa ú-it"
+]
+],
+"tr": "[ … ] kam er/sie",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 18'",
+"[ … ]"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ]=kan lili[- … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 19'",
+"[ _ _ -]kán li-li[- … ]"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... -š]=apa … [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 20'",
+"[ _ _ -š]a-pa x[ … ]"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] … [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 20'",
+"[ _ _ (_ )]x x[ … ]"
+]
+],
+"tr": "",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1:1": "Für die Ergänzung vgl. KUB 43.60 Vs. I 33.",
+"§ 1:2": "Anscheinend ist dieses kolon in Exemplar B ausgelassen.",
+"§ 1:3": "Lesung nach der Transkription in den Feldumschriften der AdW Mainz.",
+"§ 1:4": "Vielleicht handelt es sich um eine Form MedP., doch bleibt ešha- ein hapax.",
+"§ 1:5": "Exemplar bricht hier ab. Zeile 13' zeigt nur unlesbare Zeichenspuren.",
+"§ 1:T1": "Die Form ārrašḫi bleibt unklar. Vielleicht ist an ein sonst nicht belegtes Verb arrašḫ- zu denken.",
+"§ 1:T2": "Unsichere Übersetzung nach KUB 43.60 Vs. I 31.",
+"§ 1:T3": "Das Wort miura- deutet ein unidentifiziertes Körperteil an.",
+"T1": "Die Form ārrašḫi bleibt unklar. Vielleicht ist an ein sonst nicht belegtes Verb arrašḫ- zu denken.",
+"T2": "Unsichere Übersetzung nach KUB 43.60 Vs. I 31.",
+"T3": "Das Wort miura- deutet ein unidentifiziertes Körperteil an."
+}
+}

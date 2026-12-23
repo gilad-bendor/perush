@@ -1,0 +1,6140 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 416",
+"citation": "C. Montuori (ed.), hethiter.net/: CTH 416 (TX 08.02.2017, TRit 24.07.2015)",
+"sections": [
+{
+"id": "§1",
+"title": "§1",
+"hl": ""
+},
+{
+"id": "§2",
+"title": "§2",
+"hl": ""
+},
+{
+"id": "§3",
+"title": "§3",
+"hl": ""
+},
+{
+"id": "§4",
+"title": "§4",
+"hl": ""
+},
+{
+"id": "§5",
+"title": "§5",
+"hl": ""
+},
+{
+"id": "§6",
+"title": "§6",
+"hl": ""
+},
+{
+"id": "§7",
+"title": "§7",
+"hl": ""
+},
+{
+"id": "§8",
+"title": "§8",
+"hl": ""
+},
+{
+"id": "§9",
+"title": "§9",
+"hl": ""
+},
+{
+"id": "§10",
+"title": "§10",
+"hl": ""
+},
+{
+"id": "§11",
+"title": "§11",
+"hl": ""
+},
+{
+"id": "§12",
+"title": "§12",
+"hl": ""
+},
+{
+"id": "§13",
+"title": "§13",
+"hl": ""
+},
+{
+"id": "§14",
+"title": "§14",
+"hl": ""
+},
+{
+"id": "§15",
+"title": "§15",
+"hl": ""
+},
+{
+"id": "§16",
+"title": "§16",
+"hl": ""
+},
+{
+"id": "§17",
+"title": "§17",
+"hl": ""
+},
+{
+"id": "§18",
+"title": "§18",
+"hl": ""
+},
+{
+"id": "§19",
+"title": "§19",
+"hl": ""
+},
+{
+"id": "§20",
+"title": "§20",
+"hl": ""
+},
+{
+"id": "§21",
+"title": "§21",
+"hl": ""
+},
+{
+"id": "§22",
+"title": "§22",
+"hl": ""
+},
+{
+"id": "§23",
+"title": "§23",
+"hl": ""
+},
+{
+"id": "§24",
+"title": "§24",
+"hl": ""
+},
+{
+"id": "§25",
+"title": "§25",
+"hl": ""
+},
+{
+"id": "§26",
+"title": "§26",
+"hl": ""
+},
+{
+"id": "§27",
+"title": "§27",
+"hl": ""
+},
+{
+"id": "§28",
+"title": "§28",
+"hl": ""
+},
+{
+"id": "§29",
+"title": "§29",
+"hl": ""
+},
+{
+"id": "§30",
+"title": "§30",
+"hl": ""
+},
+{
+"id": "§31",
+"title": "§31",
+"hl": ""
+},
+{
+"id": "§32",
+"title": "§32",
+"hl": ""
+},
+{
+"id": "§33",
+"title": "§33",
+"hl": ""
+},
+{
+"id": "§34",
+"title": "§34",
+"hl": ""
+},
+{
+"id": "§35",
+"title": "§35",
+"hl": ""
+},
+{
+"id": "§36",
+"title": "§36",
+"hl": ""
+},
+{
+"id": "§37",
+"title": "§37",
+"hl": ""
+},
+{
+"id": "§38",
+"title": "§38",
+"hl": ""
+},
+{
+"id": "§40",
+"title": "§40",
+"hl": ""
+},
+{
+"id": "§41",
+"title": "§41",
+"hl": ""
+},
+{
+"id": "§42",
+"title": "§42",
+"hl": ""
+},
+{
+"id": "§43",
+"title": "§43",
+"hl": ""
+},
+{
+"id": "§44",
+"title": "§44",
+"hl": ""
+},
+{
+"id": "§45",
+"title": "§45",
+"hl": ""
+},
+{
+"id": "§46",
+"title": "§46",
+"hl": ""
+},
+{
+"id": "§47",
+"title": "§47",
+"hl": ""
+},
+{
+"id": "§48",
+"title": "§48",
+"hl": ""
+},
+{
+"id": "§49",
+"title": "§49",
+"hl": ""
+},
+{
+"id": "§50",
+"title": "§50",
+"hl": ""
+},
+{
+"id": "§51",
+"title": "§51",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§1",
+"hl": "",
+"master": "[…]",
+"words": [],
+"mss": [
+[
+"B9",
+"Ro. I 1'",
+"[…] x […]"
+]
+],
+"tr": "[…]",
+"trlang": "IT"
+},
+{
+"n": "2",
+"sec": "§1",
+"hl": "",
+"master": "[… A]NA MUNUS.LUGAL(-)[...]",
+"words": [],
+"mss": [
+[
+"B9",
+"Ro. I 2'",
+"[… A]-NA MUNUS.LUGAL(-)[...]"
+]
+],
+"tr": "[…] alla regina",
+"trlang": "IT"
+},
+{
+"n": "3",
+"sec": "§1",
+"hl": "",
+"master": "[…]-zi",
+"words": [],
+"mss": [
+[
+"B9",
+"Ro. I 3'",
+"[…]x-zi"
+]
+],
+"tr": "[…] (v. 3 pers. Sing./Pl.)",
+"trlang": "IT"
+},
+{
+"n": "4",
+"sec": "§1",
+"hl": "",
+"master": "[…]-ušan",
+"words": [],
+"mss": [
+[
+"B9",
+"Ro. I 4'",
+"[…]x-u-ša-an"
+]
+],
+"tr": "[…]",
+"trlang": "IT"
+},
+{
+"n": "5",
+"sec": "§1",
+"hl": "",
+"master": "[…]-zi",
+"words": [],
+"mss": [
+[
+"B9",
+"Ro. I 5'",
+"[…]x-zi ¬¬¬"
+]
+],
+"tr": "[…] (v. 3 pers. Sing./Pl.)",
+"trlang": "IT"
+},
+{
+"n": "6",
+"sec": "§2",
+"hl": "",
+"master": "[…]-awa ḫarmi",
+"words": [],
+"mss": [
+[
+"B9",
+"Ro. I 6'",
+"[ …]-a-wa ḫar-mi"
+]
+],
+"tr": "[…] io ho",
+"trlang": "IT"
+},
+{
+"n": "7",
+"sec": "§2",
+"hl": "",
+"master": "[… ta]ggani?=ši",
+"words": [],
+"mss": [
+[
+"B9",
+"Ro. I 7'",
+"[… tá]g-ga-ni-ši"
+]
+],
+"tr": "[…] al suo [pe]tto?",
+"trlang": "IT"
+},
+{
+"n": "8",
+"sec": "§3",
+"hl": "",
+"master": "[… kalu]lupi=šmi kankanzi",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 1'",
+"[x x]-lu-⸢pí-iš-mi ga-an-ga-an-zi⸣1"
+]
+],
+"tr": "[…] al loro [di]to essi appendono",
+"trlang": "IT"
+},
+{
+"n": "9",
+"sec": "§3",
+"hl": "",
+"master": "[and]a DUMU.É.GAL",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 1'",
+"x[…] [an-d]a DUMU.É.GAL"
+]
+],
+"tr": "[…] inoltre (è presente) un attendente di palazzo",
+"trlang": "IT"
+},
+{
+"n": "10",
+"sec": "§3",
+"hl": "",
+"master": "nu=kkan apāš kal[ulupi=šmi … k]ān[ki]",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 2'",
+"nu-uk-kán a-pa-a-aš ka-l[u- ...] [k]a-a-an-[ki] ¬¬¬"
+]
+],
+"tr": "e quello al [loro] dito [… ap]pend[e]",
+"trlang": "IT"
+},
+{
+"n": "11",
+"sec": "§4",
+"hl": "",
+"master": "[a]nda=ma namma 2 GAL lāleš AN.B[AR-aš (…)] anda DUMU.É.GAL pētai",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 4'",
+"[a]n-da-ma nam-ma 2 GAL la-a-le-eš AN.B[AR-aš (…)] an-da DUMU.É.GAL pé-e-ta-i"
+]
+],
+"tr": "[D]opo, inoltre, l'attendente di palazzo porta dentro due grosse lingue di fer[ro],",
+"trlang": "IT"
+},
+{
+"n": "12",
+"sec": "§4",
+"hl": "",
+"master": "1-EN ANA LU[GAL 1-EN ANA MUNUS.LUGAL]",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 5'",
+"1-EN A-NA LU[GAL …]"
+]
+],
+"tr": "una per il re [ed una per la regina]",
+"trlang": "IT"
+},
+{
+"n": "13",
+"sec": "§4",
+"hl": "",
+"master": "ta LUGAL-uš MUNUS.LUGAL-(a)š=a iššā(š)=šma [(dānzi?)]",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 6'",
+"ta LUGAL-uš MUNUS.LUGAL-ša iš-ša-a-aš-ma […]"
+]
+],
+"tr": "ed il re e la regina nelle loro bocche [(le pongono)].",
+"trlang": "IT"
+},
+{
+"n": "14",
+"sec": "§4",
+"hl": "",
+"master": "[m]ān=kan kalulupi=šmi kānk[i]",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 7'",
+"[m]a-a-an-kán ka-lu-lu-pí-iš-mi ka-a-an-k[i]"
+]
+],
+"tr": "Quando al loro dito (egli) appende […]",
+"trlang": "IT"
+},
+{
+"n": "15",
+"sec": "§4",
+"hl": "",
+"master": "[išš]ā(š)=šma […]",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 8'",
+"[iš-š]a-a-aš-ma […] ¬¬¬"
+]
+],
+"tr": "nelle loro bocche [… (v. 3 pers. Sing.)]",
+"trlang": "IT"
+},
+{
+"n": "16",
+"sec": "§5",
+"hl": "",
+"master": "[ta? ū]k anda paimi",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 9'",
+"[ ú]-uk an-da pa-i-mi"
+]
+],
+"tr": "Poi io entro dentro",
+"trlang": "IT"
+},
+{
+"n": "17",
+"sec": "§5",
+"hl": "",
+"master": "ḫāra[nan? … š]īnan=a wilna[š …]",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 9'",
+"ḫa-a-ra-n[a-an? ...] [… ši]-⸢i⸣-na-an-na ú-⸢il⸣-n[a-…]"
+]
+],
+"tr": "e l'aquila (acc.) […] ed una figurina d'argilla (acc.) […]",
+"trlang": "IT"
+},
+{
+"n": "18",
+"sec": "§5",
+"hl": "",
+"master": "[…{M]}EŠ kanka[nzi …]",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 11'",
+"[… {M]}EŠ ka-an-ká[n-…]"
+]
+],
+"tr": "[…] essi appendono […]",
+"trlang": "IT"
+},
+{
+"n": "19",
+"sec": "§5",
+"hl": "",
+"master": "[…]x-ē[t …]",
+"words": [],
+"mss": [
+[
+"B1",
+"Ro. I 12'",
+"[…]x-⸢e?-et⸣ [ …]"
+]
+],
+"tr": "[…]",
+"trlang": "IT"
+},
+{
+"n": "20",
+"sec": "§6",
+"hl": "",
+"master": "[…]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 1'",
+"[…] x x x ⸢ta⸣? x x ki x […]"
+]
+],
+"tr": "[…]",
+"trlang": "EN"
+},
+{
+"n": "21",
+"sec": "§6",
+"hl": "",
+"master": "[allap]paḫḫan[zi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 2'",
+"[al-la-ap]-pa-aḫ-ḫa-an-z[i] ¬¬¬"
+]
+],
+"tr": "[…] essi sputano […]",
+"trlang": "EN"
+},
+{
+"n": "22",
+"sec": "§7",
+"hl": "",
+"master": "[3-i]š LUGAL-un MUNUS.LUGAL-an=a ḫuianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 3'",
+"[3-i]š LUGAL-un MUNUS.LUGAL-an-na ḫu-ia-an-zi"
+]
+],
+"tr": "[Tre] volte essi corrono verso il re e la regina",
+"trlang": "EN"
+},
+{
+"n": "23",
+"sec": "§7",
+"hl": "",
+"master": "3-kiš=a(š)=šmaš šī[na]n [pa]rā ēpzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 3'",
+"3-ki-ša-aš-ma-aš ši-i-[na-a]n [pa]-ra-a e-ep-zi"
+]
+],
+"tr": "ed egli porge tre volte a loro la figurina.",
+"trlang": "EN"
+},
+{
+"n": "24",
+"sec": "§7",
+"hl": "",
+"master": "GU4-(u)n=a(š)=šmaš 3-iš parā ēpzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 4'",
+"GU4-na-aš-ma-aš 3-iš pa-ra-a e-ep-zi"
+]
+],
+"tr": "Egli porge tre volte a loro un bue.",
+"trlang": "EN"
+},
+{
+"n": "25",
+"sec": "§7",
+"hl": "",
+"master": "LUGAL-uš [3]-iš GU4-un 1 šīnan=a allappaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 4'",
+"LUGAL-uš [3]-iš GU4-un 1 ši-i-na-an-na al-la-ap-pa-aḫ-ḫi"
+]
+],
+"tr": "Il re sputa [tre] volte sul bue ed una volta sulla figurina,",
+"trlang": "EN"
+},
+{
+"n": "26",
+"sec": "§7",
+"hl": "",
+"master": "MUNUS.LUGAL-aš=šan 3-iš [al]lappaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 5'",
+"MUNUS.LUGAL-aš-ša-an 3-iš [al]-la-ap-pa-aḫ-ḫi"
+],
+[
+"B2",
+"Ro. I 1'",
+"[a]l-⸢la⸣-a[p- … ]"
+]
+],
+"tr": "la regina sputa lì tre volte.",
+"trlang": "EN"
+},
+{
+"n": "27",
+"sec": "§7",
+"hl": "",
+"master": "partaunit=uš LUGAL-un MUNUS.LUGAL-an=a ašaškizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 6'",
+"pár-ta-ú-ni-tu-uš LUGAL-un MUNUS.LUGAL-an-na a-ša-aš-ki-iz-zi ¬¬¬"
+],
+[
+"B2",
+"Ro. I 1'",
+"[…] ¬¬¬"
+]
+],
+"tr": "Egli, con un'ala, esorta il re e la regina a sedersi.",
+"trlang": "EN"
+},
+{
+"n": "28",
+"sec": "§8",
+"hl": "",
+"master": "[ug]=a arḫari",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 7'",
+"[ú-g]a ar-ḫa-ri"
+],
+[
+"B2",
+"Ro. I 2'",
+"[ú-g]a ar-ḫa-ri"
+]
+],
+"tr": "Io invece sto in piedi",
+"trlang": "EN"
+},
+{
+"n": "29",
+"sec": "§8",
+"hl": "",
+"master": "nu ḫurtiyallan ḫarmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 7'",
+"nu ḫu-ur-ti-ya-al-la-an ḫar-mi"
+],
+[
+"B2",
+"Ro. I 2'",
+"[…]"
+]
+],
+"tr": "e tengo un bacile",
+"trlang": "EN"
+},
+{
+"n": "30",
+"sec": "§8",
+"hl": "",
+"master": "ḫurtiyali=ma [AN.BA]R-aš nēpiš 1{EN} kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 7'",
+"ḫu-ur-ti-ia-li-ma [AN.BA]R-aš ne-e-pí-iš 1{EN} ki-it-ta"
+],
+[
+"B2",
+"Ro. I 3'",
+"[AN.BA]R-aš ne-pí-iš […]"
+]
+],
+"tr": "e nel bacile si trovano un “cielo” di ferro",
+"trlang": "EN"
+},
+{
+"n": "31",
+"sec": "§8",
+"hl": "",
+"master": "URUDU-aš=a 1{EN} kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 8'",
+"URUDU-aš-ša 1{EN} ki-it-ta"
+],
+[
+"B2",
+"Ro. I 3'",
+"[…]"
+]
+],
+"tr": "ed uno di rame;",
+"trlang": "EN"
+},
+{
+"n": "32",
+"sec": "§8",
+"hl": "",
+"master": "tarmaš=šan 9-an andan kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 9'",
+"[tar-m]a-aš-ša-an 9-an an-da-an ki-it-ta"
+],
+[
+"B2",
+"Ro. I 4'",
+"⸢tar⸣-m]a-aš-ša-an 9-a[n …]"
+]
+],
+"tr": "chiodi, nove di numero, sono posti all'interno",
+"trlang": "EN"
+},
+{
+"n": "33",
+"sec": "§8",
+"hl": "",
+"master": "ta LUGAL-i MUNUS.LUGAL-(i)=ya kiššan mēmaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 9'",
+"ta LUGAL-i MUNUS.LUGAL-ya [ki-iš]-ša-an me-e-ma-aḫ-ḫi ¬¬¬"
+],
+[
+"B2",
+"Ro. I 4'",
+"[…] ki-iš-ša-an […] ¬¬¬"
+]
+],
+"tr": "ed al re e alla regina parlo nel modo seguente:",
+"trlang": "EN"
+},
+{
+"n": "34",
+"sec": "§9",
+"hl": "",
+"master": "kāšata=šmaš=kan utniyandan lālūš dāḫḫ[un]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 11'",
+"[ka]-a-ša-ta-aš-ma-aš-kán ut-ni-ya-an-da-an la-a-lu-uš da-a-aḫ-ḫu-[un]"
+],
+[
+"B2",
+"Ro. I 6'",
+"ka-a-ša-ta-aš-ma-aš-kán ⸢ut-ni⸣-i[a- … ]"
+]
+],
+"tr": "“Ecco, vi ho preso le maldicenze (lett. le lingue) della popolazione,",
+"trlang": "EN"
+},
+{
+"n": "35",
+"sec": "§9",
+"hl": "",
+"master": "irma(n)=šmaš=kan dāḫḫun",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 12'",
+"[ir-m]a-aš-ma-aš-kán da-a-aḫ-ḫu-un"
+],
+[
+"B2",
+"Ro. I 7'",
+"ir-ma-aš-ma-aš-kán da-a-aḫ-ḫu-un"
+]
+],
+"tr": "vi ho preso la malattia,",
+"trlang": "EN"
+},
+{
+"n": "36",
+"sec": "§9",
+"hl": "",
+"master": "kardi=šmi=ya=at=kan dāḫḫun",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 12'",
+"kar-di-iš-mi-ya-at-kán da-a-aḫ-ḫu-[un]"
+],
+[
+"B2",
+"Ro. I 7'",
+"[…]"
+]
+],
+"tr": "l'ho presa al vostro cuore",
+"trlang": "EN"
+},
+{
+"n": "37",
+"sec": "§9",
+"hl": "",
+"master": "ḫaršani=šmi=ya=at=kan dāḫḫun",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 13'",
+"[ḫar-ša]-ni-iš-mi-ya-at-kán da-a-aḫ-ḫu-un"
+],
+[
+"B2",
+"Ro. I 8'",
+"ḫar-ša-ni-iš-mi-ya-at-kán da-a-aḫ-ḫ[u-un]"
+]
+],
+"tr": "e l'ho presa alla vostra testa”.",
+"trlang": "EN"
+},
+{
+"n": "38",
+"sec": "§9",
+"hl": "",
+"master": "ta=šmaš ḫurtiya[llan] parā ēpmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 13'",
+"ta-aš-ma-aš ḫu-ur-ti-ya-[al-la-an] [pa-r]a-a e-ep-mi"
+],
+[
+"B2",
+"Ro. I 8'",
+"[…] pa-ra-a e-ep-mi"
+]
+],
+"tr": "Tengo davanti a loro il bacile,",
+"trlang": "EN"
+},
+{
+"n": "39",
+"sec": "§9",
+"hl": "",
+"master": "DUMU.É.GAL šuppi wātar parā ēpzi LUGAL-i MUNUS.LUGAL-(i)=ya",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 14'",
+"DUMU.É.[GA]L šu-up-pí wa-a-tar pa-ra-a e-ep-⸢zi⸣ [LUGAL]-i MUNUS.LUGAL-ya"
+],
+[
+"B2",
+"Ro. I 9'",
+"DUMU.É.GAL šu-up-pí w[a-…] LUGAL-i MUNUS.LUGAL-ya"
+]
+],
+"tr": "l'attendente di palazzo porge dell'acqua pura al re ed alla regina.",
+"trlang": "EN"
+},
+{
+"n": "40",
+"sec": "§9",
+"hl": "",
+"master": "LUGAL-uš 3-ŠU aiš=šet ārri",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 15'",
+"LUGAL-uš 3-ŠU a-i-iš-še-et a-ar-ri"
+],
+[
+"B2",
+"Ro. I 10'",
+"LUGAL-uš 3-ŠU a-i-i[š-…]"
+]
+],
+"tr": "Il re per tre volte lava la sua bocca",
+"trlang": "EN"
+},
+{
+"n": "41",
+"sec": "§9",
+"hl": "",
+"master": "ta=at ḫurtiyali=ya lāḫui",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 16'",
+"[ta-a]t ḫ[u-u]r-t[i-ya-li]-ya la-a-ḫu-i"
+],
+[
+"B2",
+"Ro. I 11'",
+"ta-at ḫu-ur-ti-ya-li-ya la-a-ḫu-⸢i⸣"
+]
+],
+"tr": "e versa l'(acqua) nel bacile;",
+"trlang": "EN"
+},
+{
+"n": "42",
+"sec": "§9",
+"hl": "",
+"master": "MUNUS.LUGAL-(a)š=a 3-ŠU aiš=šet ārri",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 16'",
+"MUNUS.LUGAL-ša 3-ŠU a-i-iš-še-et [a-a]r-ri"
+],
+[
+"B2",
+"Ro. I 11'",
+"[…] a-i-iš-še-et a-ar-ri"
+]
+],
+"tr": "anche la regina per tre volte lava la sua bocca",
+"trlang": "EN"
+},
+{
+"n": "43",
+"sec": "§9",
+"hl": "",
+"master": "n(u)=at ḫurtiyali=ya lāḫui",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 17'",
+"na-at ḫu-ur-⸢ti⸣-ya-li-ya la-a-ḫu-i ¬¬¬"
+],
+[
+"B2",
+"Ro. I 12'",
+"na-⸢at⸣ ḫu-ur-ti-[y]a-l[i-ya …] ¬¬¬"
+]
+],
+"tr": "e versa l'(acqua) nel bacile.",
+"trlang": "EN"
+},
+{
+"n": "44",
+"sec": "§10",
+"hl": "",
+"master": "[DU]MU.É.GAL LUGAL-aš MUNUS.LUGAL-aš=a iššaz=(š)mit lālan AN.BAR-aš [d]āi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 18'",
+"[DUMU].É.GAL LUGAL-aš ⸢MUNUS.LUGAL⸣-aš-ša iš-ša-⸢az⸣-mi-it la-a-la-an AN.BAR-aš [d]a-a-i"
+],
+[
+"B2",
+"Ro. I 13'",
+"[DUM]U.É.GAL LUGAL-wa-aš MUNUS.LUGAL-ša iš-⸢ša-az⸣-mi-it la-a-la-an ⸢AN⸣.[BAR-aš] [d]a-⸢a⸣-i"
+]
+],
+"tr": "L'attendente di palazzo prende dalla loro bocca, del re e della regina, la lingua di ferro;",
+"trlang": "IT"
+},
+{
+"n": "45",
+"sec": "§10",
+"hl": "",
+"master": "kalulupi(t)=šmit=ašta išgaranta dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 19'",
+"ka-lu-lu-pí-iš-mi-ta-aš-ta iš-g[a-ra]-an-ta da-a-i"
+],
+[
+"B2",
+"Ro. I 14'",
+"ka-lu-lu-pí-iz-mi-da-aš-ta iš-ga-ra-an-da da-a-⸢i⸣"
+]
+],
+"tr": "prende inoltre dalle loro dita (gli oggetti) infilati",
+"trlang": "IT"
+},
+{
+"n": "46",
+"sec": "§10",
+"hl": "",
+"master": "[nu]=e=(a)n kiššari=mi dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 20'",
+"[n]e-en ki-iš-ša-ri-<iš>-mi da-a-i"
+],
+[
+"B2",
+"Ro. I 15'",
+"[ -e]n ki-iš-ša-ri-mi da-a-i"
+]
+],
+"tr": "e li pone nella mia mano.",
+"trlang": "IT"
+},
+{
+"n": "47",
+"sec": "§10",
+"hl": "",
+"master": "n(u)=ašta parā paiwani",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 20'",
+"na-aš-t[a pa-r]a-a pa-i-wa-ni ¬¬¬"
+],
+[
+"B2",
+"Ro. I 15'",
+"na-aš-ta pa-ra-a pa-i-wa-n[i] ¬¬¬"
+]
+],
+"tr": "Poi andiamo via.",
+"trlang": "IT"
+},
+{
+"n": "48",
+"sec": "§11",
+"hl": "",
+"master": "apūš ḫantezumni tēḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 21'",
+"a-pu-u-uš ḫa-an-te-zum-ni te-e-eḫ-ḫi"
+],
+[
+"B2",
+"Ro. I 16'",
+"[ _ _ _ _ ḫ]a-a[n-d]i-zu-um-ni te-e-eḫ-ḫé"
+]
+],
+"tr": "Metto questi oggetti nel cortile anteriore",
+"trlang": "EN"
+},
+{
+"n": "49",
+"sec": "§11",
+"hl": "",
+"master": "weš=a namma anda [p]aiwani",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 21'",
+"ú-e-š[a n]am-ma an-da [p]a-i-wa-ni"
+],
+[
+"B2",
+"Ro. I 16'",
+"ú-e-ša nam-ma an-d[a] […]"
+]
+],
+"tr": "e noi rientriamo di nuovo.",
+"trlang": "EN"
+},
+{
+"n": "50",
+"sec": "§11",
+"hl": "",
+"master": "2 {D}Ḫantašepūš ḫarwani GIŠ-aš",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 22'",
+"2 {D}ḫa-an-ta-še-pu-uš ḫar-wa-ni G[IŠ-aš]"
+],
+[
+"B2",
+"Ro. I 17'",
+"[2 {D}Ḫ]a-an-ta-še-pu-uš ḫar-wa-ni GIŠ-aš"
+]
+],
+"tr": "Teniamo in mano due divinità Ḫantašepa di legno.",
+"trlang": "EN"
+},
+{
+"n": "51",
+"sec": "§11",
+"hl": "",
+"master": "ḫarkanzi=ma=an {D}Ḫantašepēš anduḫšaš ḫaršārra {GIŠ}ŠUKUR{ḪI.A}=ya",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 22'",
+"ḫar-kán-zi-ma-*an* ⸢{D}Ḫa⸣-an-ta-še-pé-eš an-du-uḫ-ša-aš ḫar-ša-a-a[r-r]a {GIŠ}ŠUKUR{<ḪI>.A}-ya"
+],
+[
+"B2",
+"Ro. I 17'",
+"ḫar-kán-zi-ma-⸢an⸣ [ … -e]š an-du-uḫ-ša-aš ḫar-ša-ar-ra {GIŠ}ŠUKUR{ḪI.A}-<ya>2"
+]
+],
+"tr": "Le divinità Ḫantašepa reggono teste umane e lance.",
+"trlang": "EN"
+},
+{
+"n": "52",
+"sec": "§11",
+"hl": "",
+"master": "šākuwa=šmet išḫaškanta",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 24'",
+"ša-a-⸢ku⸣-wa-aš-me-et iš-ḫa-aš-kán-ta"
+],
+[
+"B2",
+"Ro. I 19'",
+"[… iš-ḫ]a-aš-kán-ta"
+]
+],
+"tr": "I loro occhi (sono) macchiati di sangue,",
+"trlang": "EN"
+},
+{
+"n": "53",
+"sec": "§11",
+"hl": "",
+"master": "wēššanda=ma išḫarwantūš TÚG{ḪI.A}-uš putaliyanteš=a",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 24'",
+"ú-e-eš-ša-[a]n-da-ma iš-ḫar-wa-an-tu-uš TÚG{ḪI.A}-uš pu-ta-li-ya-[an]-te-eš-ša ¬¬¬"
+],
+[
+"B2",
+"Ro. I 19'",
+"ú-e-eš-ša-an-da-ma [… -u]š pu-ta-li-ya-an-te-eš-ša ¬¬¬"
+]
+],
+"tr": "indossano abiti rosso sangue e (sono) vestite per la battaglia?.",
+"trlang": "EN"
+},
+{
+"n": "54",
+"sec": "§12",
+"hl": "",
+"master": "anda=kan ḫalīnaš teššummiuš tarlipit šūwamuš 2-TAM3 pētumini",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 26'",
+"an-da-⸢kán⸣ ḫa-li-i-na-aš te-eš-šum-mi-uš tar-⸢li-pí-it⸣ šu-u-wa-mu-uš 2-TAM pé-e-⸢tu⸣-mi-ni"
+],
+[
+"B2",
+"Ro. I 21'",
+"[ … -u]š tar-li-pí-it šu-u-wa-mu-uš […]"
+]
+],
+"tr": "Portiamo dentro coppe d'argilla riempite con tarlipa- due volte",
+"trlang": "EN"
+},
+{
+"n": "55",
+"sec": "§12",
+"hl": "",
+"master": "tarueni=ma=at ēšḫar",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 27'",
+"ta-ru-e-ni-ma-at e-eš-ḫar"
+],
+[
+"B2",
+"Ro. I 22'",
+"[…-a]t e-eš-ḫar"
+]
+],
+"tr": "e lo chiamiamo “sangue”.",
+"trlang": "EN"
+},
+{
+"n": "56",
+"sec": "§12",
+"hl": "",
+"master": "DUMU.É.GAL-iš {D}Ḫantašepan LUGAL-i kiššarī dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 27'",
+"DUMU.É.GAL-iš {D}Ḫa-an-t[a-š]e-pa-an LUGAL-i ki-iš-ša-ri-⸢i⸣ da-a-i"
+],
+[
+"B2",
+"Ro. I 22'",
+"DUMU.É.GAL [ … -r]i-⸢i⸣ da-a-i"
+]
+],
+"tr": "L'attendente di palazzo pone in mano al re una divinità Ḫantašepa",
+"trlang": "EN"
+},
+{
+"n": "57",
+"sec": "§12",
+"hl": "",
+"master": "teššummin=a pāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 29'",
+"te-eš-šu-um-m[e-i]n?-na pa-a-i"
+],
+[
+"B2",
+"Ro. I 23'",
+"ti-iš-šu-mi-in-na [… ]"
+]
+],
+"tr": "e (gli) dà una coppa.",
+"trlang": "EN"
+},
+{
+"n": "58",
+"sec": "§12",
+"hl": "",
+"master": "MUNUS.LUGAL-(i)=ya QATAMMA pāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 29'",
+"MUNUS.LUGAL-ya [QA]-TAM-MA pa-a-i"
+],
+[
+"B2",
+"Ro. I 24'",
+"[…]"
+]
+],
+"tr": "Lo stesso dà alla regina.",
+"trlang": "EN"
+},
+{
+"n": "59",
+"sec": "§12",
+"hl": "",
+"master": "{NINDA}šarrui=ma=šan ERÍN{MEŠ}-az ēšzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 30'",
+"{NINDA}šar-ru-i-m[a-aš-š]a-an ERÍN{MEŠ}-az ⸢e⸣-eš-zi ¬¬¬"
+],
+[
+"B2",
+"Ro. I 24'",
+"[… -m]a-aš-ša-an ERÍN{MEŠ}-az e-eš-z[i] ¬¬¬"
+]
+],
+"tr": "Una truppa si siede sopra un pane šarruwa-.",
+"trlang": "EN"
+},
+{
+"n": "60",
+"sec": "§13",
+"hl": "",
+"master": "šer=šmet=a [1 G]ÍR ZABAR kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 31'",
+"še-er-še-me-ta [1 G]ÍR ZABAR ki-it-ta"
+],
+[
+"B2",
+"Ro. I 25'",
+"[…]"
+]
+],
+"tr": "Un pugnale di bronzo sta sopra di essi;",
+"trlang": "EN"
+},
+{
+"n": "61",
+"sec": "§13",
+"hl": "",
+"master": "apattan anda pētumeni",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 31'",
+"a-pa-at-ta-an an-da pé-e-tu-me-ni"
+],
+[
+"B2",
+"Ro. I 25'",
+"[…] {Ras.} an-da pé-du-me-ni"
+]
+],
+"tr": "(lo) portiamo lì dentro.",
+"trlang": "EN"
+},
+{
+"n": "62",
+"sec": "§13",
+"hl": "",
+"master": "ERÍN{MEŠ}-nan kuiš anda pētai",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 32'",
+"⸢ERÍN⸣{MEŠ}-na-an ku-iš an-da pé-e-ta-i"
+],
+[
+"B2",
+"Ro. I 26'",
+"[…]"
+]
+],
+"tr": "(A) chi porta dentro la truppa,",
+"trlang": "EN"
+},
+{
+"n": "63",
+"sec": "§13",
+"hl": "",
+"master": "DUMU.É.GAL-(i)š=a pēra=šet {GIŠ}zupāri ḫarzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 32'",
+"⸢DUMU.É⸣.GAL-ša pé-e-ra-aš-še-et ⸢{GIŠ}zu-pa-a-ri⸣ ḫar-zi"
+],
+[
+"B2",
+"Ro. I 26'",
+"[… pí]-⸢er⸣-ra-aš-ši-it […]"
+]
+],
+"tr": "davanti a lui l'attendente di palazzo porta una fiaccola",
+"trlang": "EN"
+},
+{
+"n": "64",
+"sec": "§13",
+"hl": "",
+"master": "ERÍN{MEŠ}-nan āppananda pētai",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 33'",
+"ERÍN{MEŠ}-na-an a-ap-pa-an-an-da pé-e-ta-i ¬¬¬"
+],
+[
+"B2",
+"Ro. I 27'",
+"[… pí]-⸢e⸣-da-i ¬¬¬"
+]
+],
+"tr": "(ed) egli porta dietro la truppa.",
+"trlang": "EN"
+},
+{
+"n": "65",
+"sec": "§14",
+"hl": "",
+"master": "LUGAL-un=kan 3-ŠU [ ...]-zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 35'",
+"LUGAL-un-kán 3-ŠU x[…]-zi"
+],
+[
+"B2",
+"Ro. I 28'",
+"[…]"
+]
+],
+"tr": "Egli per tre volte [(v. 3 pers. Sing.)] il re (acc.)",
+"trlang": "EN"
+},
+{
+"n": "66",
+"sec": "§14",
+"hl": "",
+"master": "MUNUS.LUGAL-an=a šāwataraš ḫalzai",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 35'",
+"MUNUS.LUGAL-an-na ša-a-wa-tar-aš ḫal-za-i"
+],
+[
+"B2",
+"Ro. I 28'",
+"[… ḫal-z]a-i"
+]
+],
+"tr": "ed (il suonatore) di corno chiama la regina.",
+"trlang": "EN"
+},
+{
+"n": "67",
+"sec": "§14",
+"hl": "",
+"master": "LUGAL-uš ERÍN{MEŠ}-an 3-Š[U alla]ppaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 36'",
+"LUGAL-uš ERÍN{MEŠ}-an 3-Š[U al-la-a]p-pa-aḫ-ḫi"
+],
+[
+"B2",
+"Ro. I 29'",
+"[…]"
+]
+],
+"tr": "Il re sputa tre volte sulla truppa,",
+"trlang": "EN"
+},
+{
+"n": "68",
+"sec": "§14",
+"hl": "",
+"master": "MUNUS.LUGAL-aš=a 3-ŠU [allap]paḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 36'",
+"MUNUS.LUGAL-aš-ša 3-ŠU al-[...]"
+],
+[
+"B2",
+"Ro. I 29'",
+"[… al-la-ap-p]a-aḫ-ḫi"
+]
+],
+"tr": "anche la regina sputa tre volte",
+"trlang": "EN"
+},
+{
+"n": "69",
+"sec": "§14",
+"hl": "",
+"master": "šāwataraš=a ḫal[zai]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 37'",
+"ša-a-wa-ta-ra-ša ḫal-za-⸢a-i⸣"
+]
+],
+"tr": "ed (il suonatore) di corno chiama.",
+"trlang": "EN"
+},
+{
+"n": "70",
+"sec": "§14",
+"hl": "",
+"master": "[DUMU.É].GAL LUGAL-aš MUNUS.LUGAL-aš=a ki[ššaraz] {D}Ḫantašepuš teššummiuš=a dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 37'",
+"[DUMU.É].GAL LUGAL-aš MUNUS.LUGAL-aš-ša ki-[…] {D}Ḫa-an-ta-še-pu-uš te-eš-šu-um-mi-uš-ša da-a-i"
+]
+],
+"tr": "L'attendente di palazzo prende [dalla] mano del re e della regina le divinità Ḫantašepa e le coppe,",
+"trlang": "EN"
+},
+{
+"n": "71",
+"sec": "§14",
+"hl": "",
+"master": "n[(u)?=ašta] parā paiwani",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 38'",
+"n[a?-aš-ta] pa-ra-a pa-i-wa-ni ¬¬¬"
+]
+],
+"tr": "poi andiamo fuori.",
+"trlang": "EN"
+},
+{
+"n": "72",
+"sec": "§15",
+"hl": "",
+"master": "[...]-šumiyaš? KASKAL-an LUGAL-uš kuin uizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 40'",
+"[x-]x-šu-mi-y[a-]aš KASKAL-an LUGAL-uš ku-in ú-iz-zi"
+]
+],
+"tr": "[…] la via (acc.) per la quale il re viene [...]",
+"trlang": "EN"
+},
+{
+"n": "73",
+"sec": "§15",
+"hl": "",
+"master": "ta? a-[...] [x-x]-x[-x-]x uīlnaš GU4-un ḫuekmi […]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. I 40'",
+"⸢ta a⸣-x[ x ] x x x [x-x]-x[-x-]x ú-i-il-na-aš GU4-un ḫu-ek-mi […] ¬¬¬"
+]
+],
+"tr": "[…] io macello il bue d'argilla […]",
+"trlang": "EN"
+},
+{
+"n": "74",
+"sec": "§16",
+"hl": "",
+"master": "[… {D}Ḫant]ašepuš teššummiuš=a ERÍN{MEŠ}-an [(dāḫḫi?)]",
+"words": [],
+"mss": [
+[
+"C1",
+"Ro. II 1",
+"[… {D}Ḫa-an-t]a-še-pu-uš te-eš-šum-mi-uš-ša ERÍN{MEŠ}-an […]"
+]
+],
+"tr": "[…] le divinità Ḫantašepa, le coppe e la truppa [(prendo)?],",
+"trlang": "EN"
+},
+{
+"n": "75",
+"sec": "§16",
+"hl": "",
+"master": "[ … daganzipa]n? paddaḫḫi",
+"words": [],
+"mss": [
+[
+"C1",
+"Ro. II 2",
+"[… -a]n? pád-da-aḫ-ḫi"
+]
+],
+"tr": "scavo [la ter]ra",
+"trlang": "EN"
+},
+{
+"n": "76",
+"sec": "§16",
+"hl": "",
+"master": "t(a)=uš ḫariemi",
+"words": [],
+"mss": [
+[
+"C1",
+"Ro. II 2",
+"tu-uš ḫa-ri-e-mi"
+]
+],
+"tr": "e le seppellisco.",
+"trlang": "EN"
+},
+{
+"n": "77",
+"sec": "§16",
+"hl": "",
+"master": "[…]-mi",
+"words": [],
+"mss": [
+[
+"B10",
+"(",
+"Ro. II) 1' […] x x […] ¬¬¬"
+],
+[
+"C1",
+"Ro. II 3",
+"[…]-mi ¬¬¬"
+]
+],
+"tr": "[…] (v. 1 pers. Sing.)",
+"trlang": "EN"
+},
+{
+"n": "78",
+"sec": "§17",
+"hl": "",
+"master": "[…] parianzi",
+"words": [],
+"mss": [
+[
+"B10",
+"(",
+"Ro II) 2' [ … ]x pa-ri-an-zi"
+],
+[
+"C1",
+"Ro. II 4'",
+"[ … -r]i-an-zi"
+]
+],
+"tr": "[…] essi suonano (il corno?)",
+"trlang": "EN"
+},
+{
+"n": "79",
+"sec": "§17",
+"hl": "",
+"master": "UDU-(a)n=a nēpišaš {D}UTU-i [… {D}Ḫanti]taššui {URU}Kātapaš MUNUS.LUGAL-ri […] {D}UTU-i {URU}Ḫattušaš {D}Inari [… ḫuekm]i?",
+"words": [],
+"mss": [
+[
+"B10+3",
+"(",
+"UDU-na ne-e-p[í- … ] Ro II) 3'/Ro. II 1' [ … ] {D}Ḫa-an-ti-ta!-aš-šu {URU}⸢Ka-a⸣-[ … ] Ro II) 4'/Ro. II 2' [ … ]x {D}UTU-i {URU}Ḫa-at-tu-⸢ša⸣-aš ⸢{D}⸣I-na-a[r … ]"
+],
+[
+"C1",
+"Ro. II 5",
+"UDU-na ne-e-pí-⸢ša⸣-aš {D}UTU-i [… {D}Ḫa-an-ti]-ta!-aš-šu-i {URU}Ka-a-ta-pa-aš MUNUS.LUGAL-ri [ … {URU}Ḫ]a-at-tu-ša-aš {D}I-na-ri [… -m]i"
+]
+],
+"tr": "ed una pecora [io macel]lo alla divinità Sole del Cielo, […] alla dea Ḫantitaššu, alla Regina di Katapa, […] alla divinità Sole [della Terra(?)], ad Inara di Ḫattuša",
+"trlang": "EN"
+},
+{
+"n": "80",
+"sec": "§17",
+"hl": "",
+"master": "ḫappēni=ma=an LÀL-it Ì-na p[ešši]emi",
+"words": [],
+"mss": [
+[
+"B10+3",
+"(",
+"Ro. II) 5'/Ro. II 3' [ḫ]a-ap-pí-⸢e-ni!-ma-an LÀL⸣-it Ì-na p[é-…] ¬¬¬"
+],
+[
+"C1",
+"Ro. II 7",
+"ḫa-ap-pé-e-ni-ma-an [ … -]⸢e⸣-mi ¬¬¬"
+]
+],
+"tr": "e [getto] nella fiamma miele e grasso.",
+"trlang": "EN"
+},
+{
+"n": "81",
+"sec": "§18",
+"hl": "",
+"master": "ta [DING]IR{MEŠ}-aš kiššan mēmaḫḫi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro. II 1'",
+"[ta DING]IR{MEŠ}-aš ki-i[š-ša-an]"
+],
+[
+"B3",
+"Ro. II 4'",
+"ta DI[NGIR{MEŠ}-aš ki-i]š-ša-an me-e-ma-aḫ-ḫé"
+],
+[
+"C1",
+"Ro. II 9",
+"[… me-m]a-aḫ-ḫi"
+]
+],
+"tr": "Poi [agli dei] parlo nel modo seguente:",
+"trlang": "EN"
+},
+{
+"n": "82",
+"sec": "§18",
+"hl": "",
+"master": "tuwattu DINGIR{MEŠ}-eš",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro. II 1'",
+"[…]"
+],
+[
+"B3",
+"Ro. II 4'",
+"tu-wa-at-tu DIN[GIR{MEŠ}-eš]"
+],
+[
+"C1",
+"Ro. II 9",
+"tu-wa-at-tu DINGIR{MEŠ}-eš"
+]
+],
+"tr": "“Pietà, o dei!",
+"trlang": "EN"
+},
+{
+"n": "83",
+"sec": "§18",
+"hl": "",
+"master": "kāša LUGAL-aš MUNUS.LUGAL-ša DUMU{MEŠ} {URU}Ḫattušaš=a idālu=šmit paprātar=šmet ḫatugauš lāluš AN.BAR {D}Ḫantašepa[š? TÚG{ḪI.A}-uš] išḫaškantuš dāḫḫun",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro. II 2'",
+"[k]a-a-ša LUGAL-aš MUNUS.LU[GAL-ša …] ⸢i⸣-da-a-lu-uš-mi-i[t …] ⸢{D}Ḫa-an⸣-ta-še-pa-[aš? …]"
+],
+[
+"B3",
+"Ro. II 5'",
+"⸢ka⸣-a-ša L[UGAL-a]š MUNUS.LUGAL-ša DUMU{MEŠ} {URU}Ḫa-at-tu-ša-aš-ša […] pa-ap-ra-a-tar-ša-me-et ḫa-tu-ga-uš la-a-lu-uš AN.B[AR ...] iš-ḫa-aš-kán-tu-uš da-a-aḫ-ḫu-un"
+],
+[
+"C1",
+"Ro. II 10",
+"[… {UR]}UḪa-at-tu-ša-aš-ša [… -m]e-et ḫa-tu-ka-uš EM[E]-u[š] [… -u]š da-a-aḫ-ḫ[u-un]"
+]
+],
+"tr": "Ecco, del re, della regina e dei figli in Ḫattuša [il loro male], la loro impurità, le spaventose lingue di ferro, [le vesti?] insanguinate delle divinità Ḫantašepa io ho preso.",
+"trlang": "EN"
+},
+{
+"n": "84",
+"sec": "§18",
+"hl": "",
+"master": "šumeš=uš DINGIR{MEŠ}-eš [paḫḫašt]e[n]",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro. II 4'",
+"[…]-⸢uš⸣ […] ¬¬¬"
+],
+[
+"B3",
+"Ro. II 7'",
+"šu-me-eš-šu-uš DINGIR{MEŠ}-eš […] ¬¬¬"
+],
+[
+"C1",
+"Ro. II 12",
+"[…] […]-e[n] ¬¬¬"
+]
+],
+"tr": "Voi, o dei, [protegge]teli!”",
+"trlang": "EN"
+},
+{
+"n": "85",
+"sec": "§19",
+"hl": "",
+"master": "adueni akueni",
+"words": [],
+"mss": [
+[
+"B3",
+"Ro. II 8'",
+"a-du-e-ni a-ku-e-ni"
+],
+[
+"C1",
+"Ro. II 14",
+"[…]"
+]
+],
+"tr": "Mangiamo e beviamo",
+"trlang": "EN"
+},
+{
+"n": "86",
+"sec": "§19",
+"hl": "",
+"master": "nu {URU}Ḫattuša iyannaḫ[ḫi]",
+"words": [],
+"mss": [
+[
+"B3",
+"Ro. II 8'",
+"nu {URU}ḫa-at-tu-ša i-ya-an-na-aḫ-ḫ[é]"
+],
+[
+"C1",
+"Ro. II 14",
+"[…] ⸢i-ya-an⸣-n[a-aḫ-ḫi]"
+]
+],
+"tr": "ed io mi dirigo verso Ḫattuša,",
+"trlang": "EN"
+},
+{
+"n": "87",
+"sec": "§19",
+"hl": "",
+"master": "[L]UGAL-(u)š=a {URU}Arinna paizzi",
+"words": [],
+"mss": [
+[
+"B3",
+"Ro. II 9'",
+"[L]UGAL-ša {URU}a-ri-in-na pa-iz-zi ¬¬¬"
+]
+],
+"tr": "mentre il re si reca ad Arinna.",
+"trlang": "EN"
+},
+{
+"n": "88",
+"sec": "§20",
+"hl": "",
+"master": "LUGAL-uš nūwa {URU}K[ā]tapi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 1'",
+"L[UGAL …]"
+],
+[
+"B3",
+"Ro. II 10'",
+"LUGAL-uš nu-u-wa {URU}k[a]-a-ta-pí"
+]
+],
+"tr": "Il re è ancora a Katapa",
+"trlang": "EN"
+},
+{
+"n": "89",
+"sec": "§20",
+"hl": "",
+"master": "nu mān LUGAL-un MUNUS.LUGAL-a[n=a] aniemi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 1'",
+"[…] a-ni-e-mi"
+],
+[
+"B3",
+"Ro. II 10'",
+"nu ma-a-an LUGAL-un MUNUS.LUGAL-a[n- …]"
+]
+],
+"tr": "e quando io tratto ritualmente il re e la regina",
+"trlang": "EN"
+},
+{
+"n": "90",
+"sec": "§20",
+"hl": "",
+"master": "[t]a LUGAL-i kišš[a]n tēmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 2'",
+"[…]"
+],
+[
+"B3",
+"Ro. II 11'",
+"[t]a LUGAL-i ki-iš-ša-[a]n te-e-mi"
+]
+],
+"tr": "allora parlo al re nel modo seguente:",
+"trlang": "EN"
+},
+{
+"n": "91",
+"sec": "§20",
+"hl": "",
+"master": "pai=mu DUMU.É.GAL-in",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 2'",
+"[…]"
+],
+[
+"B3",
+"Ro. II 11'",
+"pa-i-mu DUMU.É.GAL-in"
+]
+],
+"tr": "“Dammi un attendente di palazzo",
+"trlang": "EN"
+},
+{
+"n": "92",
+"sec": "§20",
+"hl": "",
+"master": "ta DUMU{MEŠ}-an parna paimi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 3'",
+"ta DUMU{MEŠ}-an p[ár-na …]"
+],
+[
+"B3",
+"Ro. II 11'",
+"t[a …] [p]ár-na pa-i-mi"
+]
+],
+"tr": "ed io andrò alla casa dei figli!”.",
+"trlang": "EN"
+},
+{
+"n": "93",
+"sec": "§20",
+"hl": "",
+"master": "LUGAL-uš=mu DUMU.É.GAL pāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 3'",
+"[…]"
+],
+[
+"B3",
+"Ro. II 12'",
+"LUGAL-⸢uš⸣-mu DUMU.É.GAL pa-a-i"
+]
+],
+"tr": "Il re mi dà un attendente di palazzo",
+"trlang": "EN"
+},
+{
+"n": "94",
+"sec": "§20",
+"hl": "",
+"master": "nu kuit LUGAL-uš tezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 4'",
+"nu kuit LUGAL-uš […]"
+],
+[
+"B3",
+"Ro. II 12'",
+"nu kuit LUGAL-uš te-ez-zi"
+]
+],
+"tr": "e ciò che dice il re,",
+"trlang": "EN"
+},
+{
+"n": "95",
+"sec": "§20",
+"hl": "",
+"master": "nu apāt iyami",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 4'",
+"[…] ==="
+],
+[
+"B3",
+"Ro. II 13'",
+"nu a-pa-a-at i-ya-mi ==="
+]
+],
+"tr": "quello io faccio.",
+"trlang": "EN"
+},
+{
+"n": "96",
+"sec": "§21",
+"hl": "",
+"master": "mān {MUŠEN}ḫāranan ḫušuwandan appanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 5'",
+"ma-a-an {MUŠEN}ḫa-a-ra-⸢na-an ḫu⸣-[…]"
+],
+[
+"B3",
+"Ro. II 14'",
+"[ma]-a-an {MUŠEN}ḫa-ra-na-an ḫu-šu-wa-an-da-an ap-pa-an-zi"
+]
+],
+"tr": "Quando catturano un'aquila viva,",
+"trlang": "EN"
+},
+{
+"n": "97",
+"sec": "§21",
+"hl": "",
+"master": "n(u)=an udanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 6'",
+"na-an ú-da-an-zi"
+],
+[
+"B3",
+"Ro. II 14'",
+"na-an ú-da-an-zi"
+]
+],
+"tr": "la portano qui",
+"trlang": "EN"
+},
+{
+"n": "98",
+"sec": "§21",
+"hl": "",
+"master": "ug=a uilnaš ERÍN{MEŠ}-an iyami",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 6'",
+"ú-ga ú-i-[…]"
+],
+[
+"B3",
+"Ro. II 15'",
+"[…]x ⸢ú-il-na-aš ERÍN⸣{MEŠ}-an i-ya-mi"
+]
+],
+"tr": "mentre io faccio una truppa d'argilla",
+"trlang": "EN"
+},
+{
+"n": "99",
+"sec": "§21",
+"hl": "",
+"master": "n(u)=a(n)=šan {NINDA}šarruwanti [ (tēḫḫi)?]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 7'",
+"na-aš-ša-an {NINDA}šar-ru-wa-an-ti […]"
+],
+[
+"B3",
+"Ro. II 15'",
+"na-aš-ša-an {NINDA}šar-ru-wa-an-ti […]"
+]
+],
+"tr": "e questa [pongo] sopra ad un pane šarruwa-.",
+"trlang": "EN"
+},
+{
+"n": "100",
+"sec": "§21",
+"hl": "",
+"master": "[ḫalīn]aš teššummiuš 4-uš tarli[p]it šūwamuš iyami",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 7'",
+"[…] te-eš-šu-um-mi-uš ⸢4-uš⸣ tar-li-[...]"
+],
+[
+"B3",
+"Ro. II 16'",
+"[ -n]a-aš ti-iš-šum-mi-uš 4-uš t[ar-…]"
+],
+[
+"C2",
+"Ro. II 1'",
+"[ -n]⸢a⸣-aš […]-⸢it šu-u-wa-mu⸣-uš i-ya-mi"
+]
+],
+"tr": "Preparo quattro coppe d'argilla riempite di tarlipa-,",
+"trlang": "EN"
+},
+{
+"n": "101",
+"sec": "§21",
+"hl": "",
+"master": "4 ḫaršaūš šiwaēš iemi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 9'",
+"4 NINDA.GUR4.RA-uš EM-SÚ-TIM i-e-[mi …]"
+],
+[
+"B3",
+"Ro. II 17'",
+"[ ḫa]⸢r-ša-ú⸣-uš ši-wa-e-e[š …]"
+],
+[
+"C2",
+"Ro. II 3'",
+"[…]"
+]
+],
+"tr": "preparo quattro pani alti acidi.",
+"trlang": "EN"
+},
+{
+"n": "102",
+"sec": "§21",
+"hl": "",
+"master": "GEŠTIN-an ḫupparan [ma]rnuan ḫupparan UDU-un ḫarmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 9'",
+"[…] [ma]r-nu-an ḫu-up-pa-ra-an UDU-un […]"
+],
+[
+"B3",
+"Ro. II 18'",
+"[… ḫu-u]⸢p-pa-ra-an⸣ […]"
+],
+[
+"C2",
+"Ro. II 3'",
+"GEŠTIN-an ḫu-up-pa-ra-an […] ḫar-mi"
+]
+],
+"tr": "Ho una ciotola di vino, una ciotola di bevanda marnuwa- ed una pecora;",
+"trlang": "EN"
+},
+{
+"n": "103",
+"sec": "§21",
+"hl": "",
+"master": "Ù 2 {<GIŠ>}ŠUKUR ZABAR ḫarmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 10'",
+"[…] ¬¬¬"
+],
+[
+"C2",
+"Ro. II 4'",
+"Ù 2 ŠUKUR ZABAR ḫar-mi ¬¬¬"
+]
+],
+"tr": "inoltre, ho due lance di bronzo.",
+"trlang": "EN"
+},
+{
+"n": "104",
+"sec": "§22",
+"hl": "",
+"master": "[mā]n mištiliya m[ē]ḫur {MUŠEN}ḫāranan anda [pētaḫ]ḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 11'",
+"[ma-a-a]n mi-iš-ti-li-ya me-[...] [pé-e-taḫ]-ḫi"
+],
+[
+"C2",
+"Ro. II 5'",
+"[… me-e]-ḫu-ur {MUŠEN}ḫa-a-ra-na-an an-da […]"
+]
+],
+"tr": "Quando è il tempo del pasto serale, porto dentro l'aquila,",
+"trlang": "EN"
+},
+{
+"n": "105",
+"sec": "§22",
+"hl": "",
+"master": "ERÍN{MEŠ}-nan pētaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 12'",
+"ERÍN{MEŠ}-na-an pé-e-[...]"
+],
+[
+"C2",
+"Ro. II 6'",
+"[… pé-e]-taḫ-ḫi"
+]
+],
+"tr": "porto la truppa",
+"trlang": "EN"
+},
+{
+"n": "106",
+"sec": "§22",
+"hl": "",
+"master": "teššummiuš=a pētaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 12'",
+"[…]"
+],
+[
+"C2",
+"Ro. II 6'",
+"te-eš-šum-me-uš-ša pé-e-taḫ-ḫi"
+]
+],
+"tr": "e porto le coppe.",
+"trlang": "EN"
+},
+{
+"n": "107",
+"sec": "§22",
+"hl": "",
+"master": "[1{EN} ] teš[šum]min ANA LU[GAL p]ēḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 13'",
+"[x x] ⸢te-eš⸣-[šum]-mi-in A-NA LU[GAL …]"
+],
+[
+"C2",
+"Ro. II 7'",
+"[… pé]-e-eḫ-ḫi"
+]
+],
+"tr": "Una coppa (la) do al re,",
+"trlang": "EN"
+},
+{
+"n": "108",
+"sec": "§22",
+"hl": "",
+"master": "1{EN} ANA MUNUS.LUGAL pēḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 13'",
+"[…]"
+],
+[
+"C2",
+"Ro. II 7'",
+"1{EN} A-NA MUNUS.LUGAL pé-e-eḫ-ḫi"
+]
+],
+"tr": "una (la) do alla regina,",
+"trlang": "EN"
+},
+{
+"n": "109",
+"sec": "§22",
+"hl": "",
+"master": "1{EN} ANA ḫalmašuitti [pē]ḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 14'",
+"1{EN} A-NA ḫal-ma-šu-it-ti […]"
+],
+[
+"C2",
+"Ro. II 8'",
+"[… pé-e-e]ḫ-ḫi"
+]
+],
+"tr": "una (la) do al trono",
+"trlang": "EN"
+},
+{
+"n": "110",
+"sec": "§22",
+"hl": "",
+"master": "Ù 1{EN} ANA ḫaššī [pēḫḫi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 14'",
+"[…]"
+],
+[
+"C2",
+"Ro. II 8'",
+"Ù 1{EN} A-NA ḫa-aš-ši-i […]"
+]
+],
+"tr": "ed una (la) do al focolare.",
+"trlang": "EN"
+},
+{
+"n": "111",
+"sec": "§22",
+"hl": "",
+"master": "2 {GIŠ}ŠUKUR{ḪI.A} ZABAR [pē]tumeni",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 15'",
+"2 {GIŠ}ŠUKUR{ḪI.A} ZABAR […] ¬¬¬"
+],
+[
+"C2",
+"Ro. II 9'",
+"[… pé]-⸢e⸣-tu-me-ni ¬¬¬"
+]
+],
+"tr": "Portiamo le due lance di bronzo.",
+"trlang": "EN"
+},
+{
+"n": "112",
+"sec": "§23",
+"hl": "",
+"master": "{MUŠEN}ḫāranan [LUGAL-aš MUNUS-LUGAL-aš=a] šēr=šmet 3-ŠU DUMU.É.GAL-aš waḫnu[zi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 16'",
+"{MUŠEN}ḫa-a-ra-na-an […]x ⸢še-e⸣-er-ša-me-et ⸢3⸣-[ŠU] DUMU.É.GAL-aš wa-aḫ-nu-[zi]"
+],
+[
+"C2",
+"Ro. II 10'",
+"[…]x še-e-er-ša-me-et 3-ŠU […]"
+]
+],
+"tr": "L'attendente di palazzo fa girare l'aquila tre volte sopra di loro, il re e la regina,",
+"trlang": "EN"
+},
+{
+"n": "113",
+"sec": "§23",
+"hl": "",
+"master": "[ug]=a=šmaš=šan ERÍN{MEŠ}-an šēr 3-ŠU waḫnūmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 17'",
+"[ú-g]a-aš-ma-aš-⸢ša⸣-an ERÍN{MEŠ}-an še-e-[er] 3-ŠU wa-aḫ-nu-ú-mi"
+],
+[
+"C2",
+"Ro. II 11'",
+"[…]-ma-aš-ša-an ERÍN{MEŠ}-an še-e-er […]"
+]
+],
+"tr": "mentre io faccio girare la truppa tre volte sopra di loro.",
+"trlang": "EN"
+},
+{
+"n": "114",
+"sec": "§23",
+"hl": "",
+"master": "[LUGAL-uš 3]-ŠU MUNUS.LUGAL-aš=a 3-ŠU ERÍN{MEŠ}-an allappaḫḫanz[i]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 18'",
+"[… 3]-ŠU MUNUS.LUGAL-aš-ša 3-ŠU ERÍN{MEŠ}-an al-la-ap-pa-aḫ-ḫa-an-z[i]"
+],
+[
+"C2",
+"Ro. II 12'",
+"[…3-Š]U MUNUS.LUGAL-ša 3-ŠU ERÍN{MEŠ}-an […]"
+]
+],
+"tr": "Tre volte il re e tre volte la regina sputano sulla truppa.",
+"trlang": "EN"
+},
+{
+"n": "115",
+"sec": "§23",
+"hl": "",
+"master": "[ERÍN{MEŠ}]-ti=ma=šan šēr GÍR ZABAR kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 19'",
+"[ x x]-ti ma-aš-ša-an š[e]-e-er GÍR ZA[BAR] ki-it-ta"
+],
+[
+"C2",
+"Ro. II 13'",
+"[…]-ša-an še-e-er GÍR ZABAR […]"
+]
+],
+"tr": "Sopra alla truppa è posto un pugnale di bronzo.",
+"trlang": "EN"
+},
+{
+"n": "116",
+"sec": "§23",
+"hl": "",
+"master": "{MUŠEN}ḫāran[an] ERÍN{MEŠ}-an=a LUGAL-aš MUNUS-LUGAL-aš=a šēr=šmet waḫnumeni",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 20'",
+"{MUŠEN}ḫa-a-ra-n[a-an] ⸢ERÍN{MEŠ}-an-na⸣ LUGAL-⸢aš⸣ MUNUS-LUGAL-aš-ša še-e-[er …] wa-aḫ-nu-me-ni"
+],
+[
+"C2",
+"Ro. II 14'",
+"[…]x LUGAL-aš MUNUS-LUGAL-ša še-e-er-ša-me-et […]"
+]
+],
+"tr": "Facciamo girare l'aquila e la truppa sopra al re ed alla regina.",
+"trlang": "EN"
+},
+{
+"n": "117",
+"sec": "§23",
+"hl": "",
+"master": "2 DUMU{MEŠ}.É.GAL [a]randari",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 21'",
+"2 DUMU{MEŠ}.É.GAL [a-r]⸢a-a⸣[n-da-r]i"
+],
+[
+"C2",
+"Ro. II 15'",
+"[… a]-ra-an-da-ri"
+]
+],
+"tr": "Due attendenti di palazzo stanno lì in piedi",
+"trlang": "EN"
+},
+{
+"n": "118",
+"sec": "§23",
+"hl": "",
+"master": "kāš=a {GIŠ}ŠUKUR ZABAR kāš=a {GIŠ}ŠUKUR ZABAR ḫarzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 21'",
+"ka-a-aš-ša {GIŠ}ŠUKUR ZA[BAR] ka-a-aš-ša {GIŠ}ŠUKUR ZABAR […]"
+],
+[
+"C2",
+"Ro. II 15'",
+"ka-a-aš-ša […]x {GIŠ}ŠUKUR ZABAR ḫar-zi"
+]
+],
+"tr": "e questo una lancia di bronzo, quello una lancia di bronzo tiene",
+"trlang": "EN"
+},
+{
+"n": "119",
+"sec": "§23",
+"hl": "",
+"master": "[n(u)=e? 3]-ŠU walḫanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 22'",
+"[né? 3]-ŠU wa-al-ḫa-an-⸢zi⸣ ¬¬¬"
+],
+[
+"C2",
+"Ro. II 17'",
+"[… wa-al-ḫa-an]-zi ¬¬¬"
+]
+],
+"tr": "[(e le)?] battono tra loro tre volte.",
+"trlang": "EN"
+},
+{
+"n": "120",
+"sec": "§24",
+"hl": "",
+"master": "{MUŠEN}ḫāranan=ašta [par]ā pētanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 23'",
+"{MUŠEN}ḫa-a-ra-na-an-na-aš-ta [pa-ra-a pé]-⸢e-ta⸣-an-zi"
+],
+[
+"C2",
+"Ro. II 18'",
+"[…]-a pé-e-ta-an-zi"
+]
+],
+"tr": "Essi portano via l'aquila,",
+"trlang": "EN"
+},
+{
+"n": "121",
+"sec": "§24",
+"hl": "",
+"master": "DUMU.É.GAL ⸢LUGAL⸣-aš MUNUS.LUGAL-aš=a kišša[raz]=(š)met teššummiuš dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 23'",
+"DUMU.É.GA[L] ⸢LUGAL⸣-aš MUNUS.LUGAL-aš-ša ⸢ki-iš-ša-r⸣[a- ... te-e]š-šu-um-mi-uš da-a-[i]"
+],
+[
+"C2",
+"Ro. II 18'",
+"DUMU.É.GAL […-m]e-et te-eš-šum-me-uš da-a-i"
+]
+],
+"tr": "l'attendente di palazzo prende le coppe dalle loro mani, del re e della regina,",
+"trlang": "EN"
+},
+{
+"n": "122",
+"sec": "§24",
+"hl": "",
+"master": "ḫalmašuittaz ḫašš[az ap]ē=a dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 25'",
+"⸢ḫal-ma⸣-aš-šu-⸢it⸣-ta-az ḫa-aš-š[a-az ...da]-a-i"
+],
+[
+"C2",
+"Ro. II 20'",
+"[… a-p]é-e-a ⸢da-a-i⸣"
+]
+],
+"tr": "prende anche quelle dal trono e dal focolare",
+"trlang": "EN"
+},
+{
+"n": "123",
+"sec": "§24",
+"hl": "",
+"master": "ta=šan {NINDA}šarruwanti ERÍN{MEŠ}-ti šēr d[ā]i",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 25'",
+"ta-aš-ša-an {NINDA}šar-ru-wa-an-ti ERÍN{MEŠ}-ti še-⸢e-er⸣ d[a-a-i]"
+],
+[
+"B6",
+"Ro. II 1'",
+"[š]e-e-er […]"
+],
+[
+"C2",
+"Ro. II 20'",
+"ta-aš-ša-an […] ⸢še-e-er⸣ [da-a]-i ¬¬¬"
+]
+],
+"tr": "e le pone sopra alla truppa sul pane šarruwa-.",
+"trlang": "EN"
+},
+{
+"n": "124",
+"sec": "§24",
+"hl": "",
+"master": "[nu? ERÍN]{MEŠ}-an teššumiuš=[a] Ù {GIŠ}ŠUKUR ZABAR ANA É.ŠÀ-na pē[tai]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 26'",
+"[…]{MEŠ}-an te-eš-šu-mi-uš-š[a] Ù {GIŠ}ŠUKUR ZABAR A-NA É.ŠÀ-na pé-e-[ta-i]"
+],
+[
+"B6",
+"Ro. II 2'",
+"[A]-NA É.Š[À-na …]"
+]
+],
+"tr": "Egli porta la truppa, le coppe e le lance di bronzo nella camera interna",
+"trlang": "EN"
+},
+{
+"n": "125",
+"sec": "§24",
+"hl": "",
+"master": "[t]a LUGAL-aš MUNUS.LUGAL-aš=[a] kitkar=šmet dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 27'",
+"[t]a LUGAL-aš MUNUS.LUGAL-aš-[ša] ki-it-kar-ša-me-et da-a-i"
+],
+[
+"B6",
+"Ro. II 2'",
+"[…] […] da-a-i"
+]
+],
+"tr": "e le pone presso la loro testa, del re e della regina.",
+"trlang": "EN"
+},
+{
+"n": "126",
+"sec": "§24",
+"hl": "",
+"master": "{MUŠEN}ḫāranan=a parā ḫilam[ni] pētumeni",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 28'",
+"{MUŠEN}ḫa-a-ra-⸢na-an-na pa-ra⸣-a ḫi-lam-[ni] pé-e-tu-me-ni"
+],
+[
+"B6",
+"Ro. II 3'",
+"[…] [p]é-e-tu-[me-ni]"
+]
+],
+"tr": "Portiamo l'aquila verso il portale",
+"trlang": "EN"
+},
+{
+"n": "127",
+"sec": "§24",
+"hl": "",
+"master": "ta šašueni",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 29'",
+"ta ša-šu-e-⸢ni⸣ ¬¬¬"
+],
+[
+"B6",
+"Ro. II 4'",
+"[…] ¬¬¬"
+]
+],
+"tr": "e dormiamo.",
+"trlang": "EN"
+},
+{
+"n": "128",
+"sec": "§25",
+"hl": "",
+"master": "mān lukkatta=ma LUGAL-uš araḫza nāui p[aizzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 30'",
+"ma-a-an lu-uk-kat-ta-ma ⸢LUGAL⸣-uš a-ra-⸢aḫ-za⸣ ⸢na-a⸣-ú-i p[a-iz-zi]"
+],
+[
+"B2+6",
+"Ro. II 1'/Ro. II 5'",
+"m[a-a-a]n lu-uk-[...]"
+]
+],
+"tr": "Quando fa luce, il re non esce ancora (dalla camera interna)",
+"trlang": "EN"
+},
+{
+"n": "129",
+"sec": "§25",
+"hl": "",
+"master": "ug=an ⸢namma⸣ anda [pa]imi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 31'",
+"ú-ga-⸢an nam-ma⸣ an-⸢da⸣ [pa]-i-mi"
+],
+[
+"B2",
+"Ro. II 2'",
+"ú-g[a-an …]"
+]
+],
+"tr": "(ed) io vi entro dentro di nuovo.",
+"trlang": "EN"
+},
+{
+"n": "130",
+"sec": "§25",
+"hl": "",
+"master": "DUMU.É.[GA]L {MUŠEN}ḫāra[nan] LUGAL-aš MUNUS.LUGAL-[aš]=a šēr=[šm]et wa[ḫn]uzzi 3-[ŠU]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 31'",
+"DUMU.É.[GA]L ⸢{MUŠEN}ḫa⸣-a-ra-[na-an] LUGAL-aš MUNUS.LUGAL-[aš]-ša še-e-er-[ša-m]e-et wa-a[ḫ-n]u-uz-zi 3-[ŠU]"
+],
+[
+"B2",
+"Ro. II 2'",
+"[...] [… wa]-aḫ-nu-w[a-an-zi …]"
+]
+],
+"tr": "L'attendente di palazzo fa girare l'aquila tre volte sopra al re ed alla regina,",
+"trlang": "EN"
+},
+{
+"n": "131",
+"sec": "§25",
+"hl": "",
+"master": "[a]pē {MUŠEN}ḫāranan wa[ḫnuš]kanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 33'",
+"[a]-pé-e {MUŠEN}ḫa-a-ra-na-an wa-a[ḫ-nu-uš]-⸢kán⸣-zi"
+],
+[
+"B2",
+"Ro. II 4'",
+"[…]"
+]
+],
+"tr": "questi continuano a far girare l'aquila.",
+"trlang": "EN"
+},
+{
+"n": "132",
+"sec": "§25",
+"hl": "",
+"master": "IŠTU É.ŠÀ E[RÍ]N{MEŠ}-[an t]eššumiuš=a Ù {GIŠ}ŠUKUR ZABAR udanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 33'",
+"IŠ-TU É.[ŠÀ …] [t]e-eš-šu-mi-uš-ša Ù {GIŠ}ŠUKUR ZABAR ⸢ú⸣-da-an-zi"
+],
+[
+"B2",
+"Ro. II 4'",
+"[…] IŠ-TU É.ŠÀ E[RÍ]N{MEŠ}-[an] [… ZABA]R ú-da-an-zi"
+]
+],
+"tr": "Dalla camera interna essi portano la truppa, le coppe e le lance.",
+"trlang": "EN"
+},
+{
+"n": "133",
+"sec": "§25",
+"hl": "",
+"master": "LUGAL-uš MUNUS.LUGAL-aš[=a t]eššumiuš danzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 34'",
+"⸢LUGAL⸣-uš MUNUS.LUGAL-aš-[ša] [t]e-eš-šu-mi-uš da-an-zi"
+],
+[
+"B2",
+"Ro. II 5'",
+"LUGAL-u[š …] […]"
+]
+],
+"tr": "Il re e la regina prendono le coppe",
+"trlang": "EN"
+},
+{
+"n": "134",
+"sec": "§25",
+"hl": "",
+"master": "ḫalmaššuitti ḫašši=ya=šan tianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 35'",
+"ḫal-ma-aš-šu-it-[ti] ḫa-⸢aš-ši⸣-ya-[aš-ša]-an ti-an-zi"
+],
+[
+"B2",
+"Ro. II 6'",
+"[ḫal-m]a-aš-šu-it-ti ḫa-aš-ši-ya-aš-⸢ša⸣-[an] […]"
+]
+],
+"tr": "e (le) pongono presso il trono ed il focolare.",
+"trlang": "EN"
+},
+{
+"n": "135",
+"sec": "§25",
+"hl": "",
+"master": "{GIŠ}ŠUKUR ZABAR walḫannianzi 3-ŠU",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 36'",
+"{GIŠ}ŠUKUR ZABAR wa-al-ḫa-an-ni-an-zi 3-ŠU ¬¬¬"
+],
+[
+"B2",
+"Ro. II 7'",
+"[…w]a-al-ḫa-an-⸢ni-an⸣-zi 3-Š[U] ¬¬¬"
+]
+],
+"tr": "Essi battono (tra loro) tre volte le lance di bronzo.",
+"trlang": "EN"
+},
+{
+"n": "136",
+"sec": "§26",
+"hl": "",
+"master": "mān {MUŠEN}ḫāranan ERÍN{MEŠ}-tan=a 3-ŠU waḫnumi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 37'",
+"ma-a-an {MUŠEN}ḫa-a-ra-na-an ERÍN{MEŠ}-an-na 3-⸢ŠU⸣ wa-aḫ-nu-mi"
+],
+[
+"B2",
+"Ro. II 8'",
+"[… ḫa-a-ra-na]-an ERÍN{MEŠ}-ta-na 3-iš wa-aḫ-nu-mi"
+]
+],
+"tr": "Quando faccio girare l'aquila e la truppa per la terza volta",
+"trlang": "EN"
+},
+{
+"n": "137",
+"sec": "§26",
+"hl": "",
+"master": "ḫāranan=ašta ⸢parā⸣ pētanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 37'",
+"ḫa-a-ra-na-an-aš-⸢ta⸣ ⸢pa-ra-a pé-e-ta-an⸣-zi"
+],
+[
+"B2",
+"Ro. II 8'",
+"ḫ[a- ...] […]-an-zi"
+]
+],
+"tr": "(allora) essi portano fuori l'aquila.",
+"trlang": "EN"
+},
+{
+"n": "138",
+"sec": "§26",
+"hl": "",
+"master": "ERÍN{MEŠ}-tan teššumiuš=a Ù {GIŠ}ŠUKUR ZABAR [(dānzi?)]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 38'",
+"ERÍN{MEŠ}-ta-an te-eš-⸢šu⸣-mi-uš-ša Ù {GIŠ}ŠUKUR ZABAR [...]"
+],
+[
+"B2",
+"Ro. II 9'",
+"ERÍN{MEŠ}-ta-an ti-iš-šum-mi-uš-[ša …] [ ...]"
+]
+],
+"tr": "La truppa, le coppe e le lance di bronzo (acc.) [(prendiamo)?]",
+"trlang": "EN"
+},
+{
+"n": "139",
+"sec": "§26",
+"hl": "",
+"master": "ta=ašta parā pētumeni",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 39'",
+"[…]x pa-ra-a pé-e-tu-me-ni ¬¬¬"
+],
+[
+"B2",
+"Ro. II 10'",
+"ta-aš-ta pa-ra-a pé-e-tu-me-e-ni ¬¬¬"
+]
+],
+"tr": "e (le) portiamo fuori.",
+"trlang": "EN"
+},
+{
+"n": "140",
+"sec": "§27",
+"hl": "",
+"master": "ta ḪUR.SAG-a {D}UTU-i mēnaḫḫanda paimi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 40'",
+"[… me-e]-⸢na⸣-aḫ-ḫa-an-da pa-i-[mi]"
+],
+[
+"B2",
+"Ro. II 11'",
+"ta ḪUR.SAG-a {D}UTU-i me-e-na-aḫ-ḫa-an-da pa-i-mi"
+]
+],
+"tr": "Allora io vado alla montagna davanti alla dea Sole",
+"trlang": "EN"
+},
+{
+"n": "141",
+"sec": "§27",
+"hl": "",
+"master": "ta {D}UTU-i {D}IM-(i)=ya kiššan mēmaḫḫé",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 40'",
+"ta {D}⸢UTU⸣-[i] {D}IM-ya […]"
+],
+[
+"B2",
+"Ro. II 11'",
+"ta {D}UTU-i {D}IM-[ya] ki-iš-ša-an me-e-ma-aḫ-ḫé"
+]
+],
+"tr": "ed alla dea Sole e al dio della Tempesta parlo nel modo seguente:",
+"trlang": "EN"
+},
+{
+"n": "142",
+"sec": "§27",
+"hl": "",
+"master": "tuwattu {D}UTU {D}IM {MUŠEN}ḫāraš [te?]riyala(š)=šmiš",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 41'",
+"[t]u-wa-at-tu {D}UTU ⸢{D}⸣IM [{MUŠEN}]⸢ḫa-a-ra⸣-aš […]"
+],
+[
+"B2",
+"Ro. II 12'",
+"tu-wa-at-tu {D}UTU {D}IM ḫa-a-ra-aš [x]-ri-ya-la-aš-mi-iš"
+]
+],
+"tr": "“Pietà, o dea Sole e dio della Tempesta! L'aquila (è) il loro [so]stituto?.",
+"trlang": "EN"
+},
+{
+"n": "143",
+"sec": "§27",
+"hl": "",
+"master": "LUGAL-uš kullupi ḫarzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 42'",
+"[… -u]š ⸢ku⸣-ul-lu-pí ⸢ḫar⸣-[zi]"
+],
+[
+"B2",
+"Ro. II 13'",
+"LUGAL-uš ku-ul-lu-pí ḫar-zi"
+]
+],
+"tr": "Il re tiene la falce",
+"trlang": "EN"
+},
+{
+"n": "144",
+"sec": "§27",
+"hl": "",
+"master": "MUNUS.LUGAL-(a)š=a {NA4}ARÀ-an [ḫarzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 42'",
+"⸢MUNUS.LUGAL-ša {NA4}⸣ARÀ-an […]"
+],
+[
+"B2",
+"Ro. II 13'",
+"MUNUS.LUGAL-ša {NA4}ARÀ-an […]"
+]
+],
+"tr": "e la regina [tiene] la macina",
+"trlang": "EN"
+},
+{
+"n": "145",
+"sec": "§27",
+"hl": "",
+"master": "[(nu)? š]umāš uktūri {NINDA}ḫaršin išpantuzzi=ya [ḫandan]zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro. II 43'",
+"[… uk]-⸢tu⸣-u-ri {NINDA}ḫar-ši-in iš-⸢pa-an-tu-uz⸣-zi-ya [ḫa-an-da-an]-zi ¬¬¬"
+],
+[
+"B2",
+"Ro. II 14'",
+"[… š]u-ma-a-aš uk-tu-u-ri {NINDA}ḫar-ši-in iš-pa-an-tu-uz-zi-ya […]"
+]
+],
+"tr": "[ed essi stabilisco]no per voi in eterno offerte di pane alto e bevande.”",
+"trlang": "EN"
+},
+{
+"n": "146",
+"sec": "§28",
+"hl": "",
+"master": "māḫḫanda {D}UTU-uš {D}IM-aš nēpiš tēkan=a uktūreš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 1",
+"[ma-a-a]ḫ-ḫa-an-da {D}UTU-uš {D}IM-aš ne-e-pí-iš te-e-[...] ⸢uk-tu-u-re-e?-eš⸣"
+],
+[
+"B2",
+"Ro. II 15'",
+"ma-a-an {D}UTU {D}IM ne-e-pí-iš te-e-kán-na [uk-tu-u]-re-eš"
+]
+],
+"tr": "“Come la dea Sole ed il dio della Tempesta, il cielo e la terra (sono) eterni,",
+"trlang": "EN"
+},
+{
+"n": "147",
+"sec": "§28",
+"hl": "",
+"master": "LUGAL-uš MUNUS.LUGAL-aš=a DUMU{MEŠ}-eš=a uktūreš ašantu",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 2",
+"LUGAL-uš MUNUS.LUGAL-aš-ša DUMU{MEŠ}-ša uk-tu-u-re-eš a-⸢ša-an-tu⸣ ¬¬¬"
+],
+[
+"B2",
+"Vo. III 1",
+"LUGAL-uš MUNUS.LUGAL-ša! DUMU{MEŠ}-eš-ša […-e]š a-ša-an-tu ¬¬¬"
+]
+],
+"tr": "(così) il re, la regina ed i figli siano eterni!”.",
+"trlang": "EN"
+},
+{
+"n": "148",
+"sec": "§29",
+"hl": "",
+"master": "ta namma {MUŠEN}ḫāranan nēpiša tarnaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 3",
+"ta nam-ma {MUŠEN}ḫa-a-ra-na-an ne-e-pí-ša tar-na-aḫ-ḫi"
+],
+[
+"B2",
+"Vo. III 3",
+"ta nam-ma ḫa-a-ra-na-an ne-e-pí-ša tar-na-aḫ-ḫé"
+]
+],
+"tr": "In seguito, lascio libera l'aquila verso il cielo",
+"trlang": "EN"
+},
+{
+"n": "149",
+"sec": "§29",
+"hl": "",
+"master": "āppananda=ma=ši kē mēmaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 4",
+"a-ap-pa-an-an-da-ma-aš-še ke-e me-e-ma-aḫ-ḫi"
+],
+[
+"B2",
+"Vo. III 3",
+"a-ap-pa-an-a[n- …] ⸢ke⸣-e me-e-ma-aḫ-ḫé"
+]
+],
+"tr": "e dietro a quella dico queste cose:",
+"trlang": "EN"
+},
+{
+"n": "150",
+"sec": "§29",
+"hl": "",
+"master": "natta=an ūk tarnaḫḫun",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 4",
+"na-at-ta-an ú-uk t[ar-na-aḫ]-⸢ḫu-un⸣"
+],
+[
+"B2",
+"Vo. III 4",
+"na-at-ta-an ú-uk tar-na-aḫ-ḫu-un"
+]
+],
+"tr": "“Non io l'ho liberata,",
+"trlang": "EN"
+},
+{
+"n": "151",
+"sec": "§29",
+"hl": "",
+"master": "LUGAL-(uš)=šan MUNUS.LUGAL-(a)š=a tarnaš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 5",
+"⸢LUGAL⸣-ša-an MUNUS.LUGAL-ša tar-na-aš"
+],
+[
+"B2",
+"Vo. III 4",
+"LUGAL-ša-an MUNUS.LUGAL-ša tar-na-aš"
+]
+],
+"tr": "proprio il re e la regina (la) ha(nno) liberata.",
+"trlang": "EN"
+},
+{
+"n": "152",
+"sec": "§29",
+"hl": "",
+"master": "nu īt",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 5",
+"nu i-it"
+],
+[
+"B2",
+"Vo. III 5",
+"nu i-it"
+]
+],
+"tr": "Ora va',",
+"trlang": "EN"
+},
+{
+"n": "153",
+"sec": "§29",
+"hl": "",
+"master": "{D}UTU-i {D}IM-(i)=ya mēmiški",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 5",
+"{D}UTU-i {D}IM-ya me-e-[mi-iš]-ki"
+],
+[
+"B2",
+"Vo. III 5",
+"{D}UTU-i {D}IM-ya me-e-mi-iš-ki"
+]
+],
+"tr": "ed alla dea Sole e al dio della Tempesta ripeti:",
+"trlang": "EN"
+},
+{
+"n": "154",
+"sec": "§29",
+"hl": "",
+"master": "{D}UTU-uš {D}IM-aš mān uktūreš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 6",
+"{D}UTU-uš {D}IM-aš ma-a-an uk-tu-u-re-eš"
+],
+[
+"B2",
+"Vo. III 6",
+"{D}UTU-uš {D}IM-aš ma-a-an uk-tu-u-re-eš"
+]
+],
+"tr": "‘Come la dea Sole ed il dio della Tempesta (sono) eterni,",
+"trlang": "EN"
+},
+{
+"n": "155",
+"sec": "§29",
+"hl": "",
+"master": "LUGAL-uš MUNUS.LUGAL-aš=a QATAMMA uktūreš ašantu",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 7",
+"LUGAL-uš MUNUS.LUGAL-aš-ša QA-TAM-MA uk-tu-u-re-eš a-ša-an-tu ¬¬¬"
+],
+[
+"B2",
+"Vo. III 6",
+"LUGAL-uš MUNUS.LUGAL-ša QA-TAM-MA uk-tu-u-re-eš a-ša-an-tu ¬¬¬"
+]
+],
+"tr": "il re e la regina allo stesso modo siano eterni!’ ”.",
+"trlang": "EN"
+},
+{
+"n": "156",
+"sec": "§30",
+"hl": "",
+"master": "uīlnaš ERÍN{MEŠ}-an teššummiuš=a taknā ḫariemi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 8",
+"ú-i-il-na-aš ERÍN{MEŠ}-an te-eš-šu-um-mi-uš-ša ta-ak-na-a ḫa-ri-e-mi"
+],
+[
+"B2",
+"Vo. III 8",
+"ú-il-na-aš ERÍN{MEŠ}-an ti-iš-šum-mi-uš-ša ta-ak-na-⸢a⸣ […]"
+]
+],
+"tr": "Seppellisco nella terra la truppa d'argilla e le coppe",
+"trlang": "EN"
+},
+{
+"n": "157",
+"sec": "§30",
+"hl": "",
+"master": "t(a)=uš tarmaemi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 9",
+"tu-uš ⸢tar-ma⸣-e-mi"
+],
+[
+"B2",
+"Vo. III 9",
+"tu-uš tar-ma-e-mi"
+]
+],
+"tr": "e le inchiodo,",
+"trlang": "EN"
+},
+{
+"n": "158",
+"sec": "§30",
+"hl": "",
+"master": "ta kiššan tēmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 9",
+"ta ki-iš-ša-an te-e-mi"
+],
+[
+"B2",
+"Vo. III 9",
+"ta ki-iš-ša-an te-e-mi"
+],
+[
+"C2",
+"Vo. III 1'",
+"[…] x"
+]
+],
+"tr": "poi parlo nel modo seguente:",
+"trlang": "EN"
+},
+{
+"n": "159",
+"sec": "§30",
+"hl": "",
+"master": "{D}UTU-uš {D}IM-aš kāša LUGAL-i MUNUS.LUGAL-ri DUMU{MEŠ}-maš=a {URU}Ḫattuši ērma(n)=šmet ēšḫar=šmet idālu=šmet ḫatuka=šmet ḫarienun",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 10",
+"{D}UTU-uš {D}IM-aš ka-a-š[a LU]GAL-i MUNUS.LUGAL-ri DUMU{MEŠ}-ma-aš-ša {URU}ḫa-at-tu-ši e-er-ma-aš-me-et e-eš-[ḫar-ša]-me-et i-da-a-lu-uš-me-et ḫa-tu-ka-aš-me-et ḫa-ri-[e-nu-u]n"
+],
+[
+"B2",
+"Vo. III 9",
+"{D}UTU-uš […] ka-a-ša LUGAL-i MUNUS.LUGAL-ri DUMU{MEŠ}-ma-aš-ša {URU}ḫa-a[t-tu-ši] e-er-⸢ma-aš-me-et⸣ e-eš-ḫar-ša-me-et i-da-a-lu-uš-[me-et] ḫa-tu-ga-[aš-me-et] ḫa-ri-e-nu-un"
+],
+[
+"C2",
+"Vo. III 2'",
+"[… MUNUS.LUGAL?]-ia [… i-d]a-⸢a-lu⸣-uš-me-et […]"
+]
+],
+"tr": "“O dea Sole e dio della Tempesta, ecco, al re, alla regina ed ai figli in Ḫattuša ho seppellito la loro malattia, il loro sangue, il loro male, la loro paura",
+"trlang": "EN"
+},
+{
+"n": "160",
+"sec": "§30",
+"hl": "",
+"master": "ta=at āppa šarā lē uizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 12",
+"ta-at a-ap-pa ša-ra-a le-e ú-e-iz-zi"
+],
+[
+"B2",
+"Vo. III 12",
+"ta-at a-ap-p[a …] le-e ú-[iz-zi]"
+],
+[
+"C2",
+"Vo. III 4'",
+"[…ta-a]š?-ta a-ap-pa ša-ra-a […]"
+]
+],
+"tr": "e che ciò non riemerga di nuovo!",
+"trlang": "EN"
+},
+{
+"n": "161",
+"sec": "§30",
+"hl": "",
+"master": "{LÚ}KÚR-naš=at pētau",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 13",
+"[…]-ša-at pé-e-ta?-<ú> ¬¬¬"
+],
+[
+"B2",
+"Vo. III 13",
+"⸢{LÚ}KÚR-na⸣-ša-at pé-e-[ta(-) ] ¬¬¬"
+],
+[
+"C2",
+"Vo. III 5'",
+"[…] pé-e-ta-<ú> ¬¬¬"
+]
+],
+"tr": "Il nemico lo porti via!”",
+"trlang": "EN"
+},
+{
+"n": "162",
+"sec": "§31",
+"hl": "",
+"master": "1 UDU ḫuēk[mi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 14",
+"1 UDU"
+],
+[
+"B2",
+"Vo. III 14",
+"1 UDU ḫu-e-ek-[mi …]"
+],
+[
+"C2",
+"Vo. III 6'",
+"[…]"
+]
+],
+"tr": "Macello una pecora",
+"trlang": "EN"
+},
+{
+"n": "163",
+"sec": "§31",
+"hl": "",
+"master": "[ {NINDA}ḫarš]in parašḫa",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 14",
+"[ ...]-in pár-aš-ḫa"
+],
+[
+"B2",
+"Vo. III 14",
+"[…]"
+],
+[
+"C2",
+"Vo. III 6'",
+"[… pár-aš]-ḫa"
+]
+],
+"tr": "(e) spezzo una forma di pane,",
+"trlang": "EN"
+},
+{
+"n": "164",
+"sec": "§31",
+"hl": "",
+"master": "GEŠTIN-an išpantaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 14",
+"GEŠTIN-an iš-pa-an-taḫ-ḫi"
+],
+[
+"B2",
+"Vo. III 14",
+"[…]"
+],
+[
+"C2",
+"Vo. III 6'",
+"GEŠTIN-an iš-pa-an-taḫ-ḫi"
+]
+],
+"tr": "libo del vino",
+"trlang": "EN"
+},
+{
+"n": "165",
+"sec": "§31",
+"hl": "",
+"master": "marnuan išp[antaḫḫi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 15",
+"mar-nu-a[n ...]"
+],
+[
+"B2",
+"Vo. III 15",
+"mar-nu-wa-an iš-p[a- ...]"
+],
+[
+"C2",
+"Vo. III 7'",
+"[…]"
+]
+],
+"tr": "e libo della bevanda marnuwa-.",
+"trlang": "EN"
+},
+{
+"n": "166",
+"sec": "§31",
+"hl": "",
+"master": "[a]tueni akueni",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 15",
+"[a]-tu-e-ni a-ku-e-ni"
+],
+[
+"B2",
+"Vo. III 15",
+"[…]"
+],
+[
+"C2",
+"Vo. III 7'",
+"[… -n]i a-ku-e-ni"
+]
+],
+"tr": "Mangiamo e beviamo,",
+"trlang": "EN"
+},
+{
+"n": "167",
+"sec": "§31",
+"hl": "",
+"master": "ta šarā uwaueni",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 15",
+"ta ša-ra-a […]"
+],
+[
+"B2",
+"Vo. III 15",
+"[…] ú-wa-u-e-ni"
+],
+[
+"C2",
+"Vo. III 7'",
+"ta ša-ra-a […]"
+]
+],
+"tr": "poi saliamo",
+"trlang": "EN"
+},
+{
+"n": "168",
+"sec": "§31",
+"hl": "",
+"master": "Ù {GI[}ŠŠUKUR ZA]BAR āppa šarā pētumeni",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 16",
+"[… ZA]BAR a-ap-pa ša-ra-a pé-e-tu-me-ni ¬¬¬"
+],
+[
+"B2",
+"Vo. III 16",
+"Ù {GI[}ŠŠUKUR …] ¬¬¬"
+],
+[
+"C2",
+"Vo. III 8'",
+"[… š]a-ra-a pé-e-tu-me-ni ¬¬¬"
+]
+],
+"tr": "e portiamo di nuovo sopra la lancia di bronzo.",
+"trlang": "EN"
+},
+{
+"n": "169",
+"sec": "§32",
+"hl": "",
+"master": "mān LUGAL-uš MUNUS.LU[GAL-(a)š=a t]ezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 17",
+"[… t]e-ez-zi"
+],
+[
+"B2",
+"Vo. III 17",
+"ma-a-an LUGAL-uš MUNUS.LU[GAL-ša …]"
+],
+[
+"C2",
+"Vo. III 9'",
+"[…]"
+]
+],
+"tr": "Quando il re e la regina (lo) dicono,",
+"trlang": "EN"
+},
+{
+"n": "170",
+"sec": "§32",
+"hl": "",
+"master": "ta DUMU{MEŠ}-an parna pa[i]mi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 17",
+"ta DUMU{MEŠ}-an pár-⸢na⸣ p[a- …]"
+],
+[
+"B2",
+"Vo. III 17",
+"[…]"
+],
+[
+"C2",
+"Vo. III 9'",
+"ta DUMU{MEŠ}-an pár-na pa-[i]-mi"
+]
+],
+"tr": "allora io vado nella casa dei figli.",
+"trlang": "EN"
+},
+{
+"n": "171",
+"sec": "§32",
+"hl": "",
+"master": "mān natta=ma [tara]anzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 18",
+"[… ta-ra]-an-zi"
+],
+[
+"B2",
+"Vo. III 18",
+"ma-a-an na-⸢at-ta-ma⸣ […]"
+],
+[
+"C2",
+"Vo. III 10'",
+"[…]"
+]
+],
+"tr": "Quando invece non parlano,",
+"trlang": "EN"
+},
+{
+"n": "172",
+"sec": "§32",
+"hl": "",
+"master": "nu natta paimi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 18",
+"nu na-at-ta pa-i-[mi] = = ="
+],
+[
+"B2",
+"Vo. III 18",
+"[…] = = ="
+],
+[
+"C2",
+"Vo. III 10'",
+"[… n]u na-at-ta pa-i-mi = = ="
+]
+],
+"tr": "allora io non vado.",
+"trlang": "EN"
+},
+{
+"n": "173",
+"sec": "§33",
+"hl": "",
+"master": "anda=ma [mān LUGAL-aš] MUNUS.LU[GAL-aš=a] ḫatūgan ēšḫar papra[tar d]āḫḫ[i]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 19",
+"[…] MUNUS.LU[GAL-aš-ša ḫa-tu]-ú-ga-an e-eš-ḫar [… d]⸢a-a-aḫ-ḫ⸣[i]"
+],
+[
+"B2",
+"Vo. III 19",
+"an-da-ma […] pa-ap-ra-[a-tar …]"
+],
+[
+"C2",
+"Vo. III 11'",
+"[…] ḫa-tu-ú-ga-an e-eš-ḫar […]"
+]
+],
+"tr": "Inoltre, [quando] prendo paura, sangue, impurità [del re] e della regina,",
+"trlang": "EN"
+},
+{
+"n": "174",
+"sec": "§33",
+"hl": "",
+"master": "ta išpanti 2-TAM išš[anaš(?)] zuwālu[wa]l iemi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 20",
+"[… iš]-pa-an-ti 2-TAM iš-š[a- …] […] ⸢i⸣-e-mi"
+],
+[
+"B2",
+"Vo. III 20",
+"[…] zu-wa-a-lu-[wa-al …]"
+],
+[
+"C2",
+"Vo. III 12'",
+"ta iš-pa-an-ti 2-TAM [… -a]l i-ya-mi"
+]
+],
+"tr": "allora, durante la notte, faccio due zuwaluwal [di pasta].",
+"trlang": "EN"
+},
+{
+"n": "175",
+"sec": "§33",
+"hl": "",
+"master": "zēanteš SÍG ZA.GÌN-it [… and]a(?) ḫulāliyami",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 21",
+"ze-e-[an-t]e-eš SÍG ZA.GÌN-it […]x ḫu-la-a-li-ya-[mi]"
+],
+[
+"B2",
+"Vo. III 21",
+"[…] ⸢ḫu-la-a-li⸣-[...]"
+],
+[
+"C2",
+"Vo. III 13'",
+"ze-e-an-te-eš [… an-d]a(?) ḫu-la-a-li-ya-mi"
+]
+],
+"tr": "Una volta cotti (lett. essendo cotti), io (li ) avvolgo con della lana blu […].",
+"trlang": "EN"
+},
+{
+"n": "176",
+"sec": "§33",
+"hl": "",
+"master": "LUGAL-i MUNUS.LUGAL-(i)=ya [ … ḫalī]naš teššummiuš iemi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 22",
+"[L]UGAL-i MUNUS.LUGAL-ya [ … ḫa-li-i]-na-aš te-eš-šu-mi-uš [i]-e-mi"
+],
+[
+"B2",
+"Vo. III 22",
+"[…] ti-iš-šum-mi-[uš …]"
+],
+[
+"C2",
+"Vo. III 14'",
+"LUGAL-i [… -n]a-aš te-eš-šum-mi-iš i-ya-mi"
+]
+],
+"tr": "Al re ed alla regina […] faccio delle coppe d'argilla.",
+"trlang": "EN"
+},
+{
+"n": "177",
+"sec": "§33",
+"hl": "",
+"master": "kunkumati{S[}AR … anda tēḫ]ḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 23",
+"ku-un-ku-ma-ti{S[}AR] […]"
+],
+[
+"B2",
+"Vo. III 23",
+"[…]"
+],
+[
+"C2",
+"Vo. III 16'",
+"[…]-ḫi"
+]
+],
+"tr": "[Dentro, pon]go dello zafferano? […].",
+"trlang": "EN"
+},
+{
+"n": "178",
+"sec": "§33",
+"hl": "",
+"master": "pattar=a ḫarmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 24",
+"[… pát-t]a-ar-ra ḫar-mi"
+],
+[
+"B2",
+"Vo. III 24",
+"pát-ta-ar-r[a …]"
+],
+[
+"C2",
+"Vo. III 16'",
+"pát-ta-ar-ra ḫar-mi"
+]
+],
+"tr": "Tengo una cesta",
+"trlang": "EN"
+},
+{
+"n": "179",
+"sec": "§33",
+"hl": "",
+"master": "nu=šan NUMUN-an [… an]da kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 24",
+"nu-uš-⸢ša⸣-an NUMUN-an [… k]i-it-ta"
+],
+[
+"B2",
+"Vo. III 24",
+"[…]"
+],
+[
+"C2",
+"Vo. III 17'",
+"[… an]-da ki-it-ta ¬¬¬"
+]
+],
+"tr": "ed un seme è posto (all'interno),",
+"trlang": "EN"
+},
+{
+"n": "180",
+"sec": "§33",
+"hl": "",
+"master": "{GIŠ}zuppāri kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 25",
+"{GIŠ}zu-pa-a-ri ki-it-ta"
+],
+[
+"B2",
+"Vo. III 25",
+"{GIŠ}zu-up-pa-a-ri […]"
+],
+[
+"C2",
+"Vo. III 18'",
+"[…]"
+]
+],
+"tr": "una fiaccola è posta (all'interno).",
+"trlang": "EN"
+},
+{
+"n": "181",
+"sec": "§33",
+"hl": "",
+"master": "1 MÁŠ.GAL-ri garau[ni]=ši muriyaleš ganganteš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 25",
+"1 MÁŠ.GAL-r[i] […]-ši mu-ri-ya-le-eš ga-an-ga-an-te-eš"
+],
+[
+"B5+2",
+"Vo. III 1'",
+"[… -r]i ga-ra-ú-[ni …] mu-ri-ya-le-[eš …]"
+],
+[
+"C2",
+"Vo. III 18'",
+"[ MÁŠ.G]AL-ri I-NA SI-ŠU mu-ri-ya-le-eš […]"
+]
+],
+"tr": "Ad un caprone, al suo corno, (sono) appesi pani muriyala-",
+"trlang": "EN"
+},
+{
+"n": "182",
+"sec": "§33",
+"hl": "",
+"master": "kēt=a ga[rauni]=ši muriyaleš ganganteš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 26",
+"ke-e-e[t-ta] […]-ši mu-ri-ya-le-eš ga-an-ga-an-te-eš"
+],
+[
+"B5+2",
+"Vo. III 2'",
+"[…] ke-e-et-ta ga-[...] mu-ri-ya-la-aš [… -t]e-eš"
+],
+[
+"C2",
+"Vo. III 19'",
+"[…] I-NA SI-ŠU mu-ri-ya-le-eš ga-an-ga-an-te-eš"
+]
+],
+"tr": "e qui, al suo (altro) corno (sono) appesi pani muriyala-.",
+"trlang": "EN"
+},
+{
+"n": "183",
+"sec": "§33",
+"hl": "",
+"master": "anda=ma 9 muri[yala]n išgarandan ūk kuin ḫarmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 27",
+"an-da-m[a] […]-an iš-ga-ra-an-da-an ú-uk ku-in ḫar-mi ¬¬¬"
+],
+[
+"B5+2+4",
+"Vo. III 3'",
+"an-da-ma 9 mu-ri-i[a-...] iš-ga-ra-an-da-[an] ú-uk ku-in ḫar-m[i] ¬¬¬"
+],
+[
+"C2",
+"Vo. III 20'",
+"[… iš]-⸢ga-ra-an⸣-da-an ú-uk ku-in ḫar-mi ¬¬¬"
+]
+],
+"tr": "Inoltre, (ci sono) nove pani muriyala- infilati, che tengo io.",
+"trlang": "EN"
+},
+{
+"n": "184",
+"sec": "§34",
+"hl": "",
+"master": "mān LUGAL-uš [MUN]US.LUGAL-(a)š=a išpanti ašanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 29",
+"[…]-ša iš-pa-an-ti a-ša-an-zi"
+],
+[
+"B5+2+4",
+"Vo. III 5'/Vo. III 29/Vo. III 2'",
+"ma-a-an LUGAL-uš [MUN]US.LUGAL-ša iš-pa-an-ti a-ša-an-zi"
+],
+[
+"C2",
+"Vo. III 21'",
+"[… a-š]a-an-zi"
+]
+],
+"tr": "Quando il re e la regina sono durante la notte,",
+"trlang": "EN"
+},
+{
+"n": "185",
+"sec": "§34",
+"hl": "",
+"master": "ug=an kē ḫūmanda anda pētaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 29",
+"ú-ga-[an ...] […] pé-e-taḫ-ḫi"
+],
+[
+"B5+2+4",
+"Vo. III 5'",
+"ú-ga-[an ...] ḫu-u-ma-an-da [a]n-da pé-e-taḫ-ḫé"
+],
+[
+"C2",
+"Vo. III 21'",
+"ú-ga-an ke-e […]"
+]
+],
+"tr": "io porto dentro tutte queste cose.",
+"trlang": "EN"
+},
+{
+"n": "186",
+"sec": "§34",
+"hl": "",
+"master": "1{EN} zuwāluwal ANA LUGAL [tēḫḫi(?)]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 30",
+"[1]{EN} zu-wa-a-lu-wa-al […]"
+],
+[
+"B5",
+"Vo. III 6'",
+"1{EN} zu-wa-a-lu-wa-al […]"
+],
+[
+"C2",
+"Vo. III 22'",
+"[… zu-wa]-⸢a-lu-wa⸣-al A-NA LUGAL […]"
+]
+],
+"tr": "[Pongo] uno zuwaluwal vicino al re",
+"trlang": "EN"
+},
+{
+"n": "187",
+"sec": "§34",
+"hl": "",
+"master": "teššummin=a ḫalīnaš pēḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 31",
+"[te-eš-š]u-um-mi-in-n[a] ḫa-li-i-na-aš pé-e-eḫ-[ḫi]"
+],
+[
+"B5+2+4",
+"Vo. III 7'/Vo. III 31/Vo. III 4'",
+"ti-iš-šum-mi-i[n-na] ḫa-li-i-na-<na>-aš pé-e-eḫ-ḫé"
+],
+[
+"C2",
+"Vo. III 23'",
+"[… pé-e-e]ḫ-ḫi"
+]
+],
+"tr": "e (gli) do una coppa d'argilla;",
+"trlang": "EN"
+},
+{
+"n": "188",
+"sec": "§34",
+"hl": "",
+"master": "Ù 1{EN} [zuwāluwal] ANA MUNUS.LUGAL t[ēḫḫ]e",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 31",
+"[…] [… MUNUS].LUGAL t[e-e-eḫ-ḫ]é"
+],
+[
+"B5+2+4",
+"Vo. III 7'",
+"Ù 1{EN} […] A-NA MUNUS.LUGAL t[e-e-eḫ-ḫ]é"
+],
+[
+"C2",
+"Vo. III 23'",
+"Ù 1{EN} […] […]"
+]
+],
+"tr": "pongo uno zuwaluwal vicino alla regina",
+"trlang": "EN"
+},
+{
+"n": "189",
+"sec": "§34",
+"hl": "",
+"master": "teššummin=ši pēḫḫe",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 32",
+"te-eš-šu-mi-na-aš-[ši] [pé-e-eḫ]-ḫé ¬¬¬"
+],
+[
+"B4+5+3",
+"Vo. III 5'/ Vo. III 8'/ Vo. III 1'",
+"ti-iš-šum-mi-na-mu pé-e-⸢eḫ-ḫé⸣ ¬¬¬"
+],
+[
+"C2",
+"Vo. III 24'",
+"⸢pé-e-eḫ⸣-ḫi ¬¬¬"
+]
+],
+"tr": "e le do una coppa.",
+"trlang": "EN"
+},
+{
+"n": "190",
+"sec": "§35",
+"hl": "",
+"master": "n(u)=a[šta …] x x x x [… {GIŠ}]zuppāri 9 mūriyala[n? …] šēr=šmet 3-ŠU [waḫnuzi(?)]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. III 34",
+"[…] ⸢9 mu⸣-r[i-y]a-[...]"
+],
+[
+"B5+2+4+3",
+"Vo. III 9'/Vo. III 33/Vo. III 6'/Vo. III 2'",
+"na-[aš-ta …] x x x x […] zu-up-pa-a-ri 9 mu-u-ri-ya-la-[an?] […] še-e-er-ša-me-et 3-ŠU […]"
+]
+],
+"tr": "Poi […] la fiaccole (ed) i nove pani muriyala- (acc.) [(egli fa girare)?] sopra di loro tre volte",
+"trlang": "EN"
+},
+{
+"n": "191",
+"sec": "§35",
+"hl": "",
+"master": "[…]-it artari",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 4'",
+"[…]-it ar-ta-ri ¬¬¬"
+]
+],
+"tr": "[(e) … ] egli sta in piedi.",
+"trlang": "EN"
+},
+{
+"n": "192",
+"sec": "§36",
+"hl": "",
+"master": "[… -p]inti 10? ḫantalaš [… d]āi",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 5'",
+"[… -p]í-in-ti 10? ḫa-an-ta-la-aš [… d]a-a-i"
+]
+],
+"tr": "[…] 10 ḫandala- (un pezzo di stoffa di lana?) […] egli pone",
+"trlang": "EN"
+},
+{
+"n": "193",
+"sec": "§36",
+"hl": "",
+"master": "ug=a LUGAL-aš MUNUS.LUGAL-(a)š=[a …]x dāḫḫe",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 6'",
+"ú-ga LUGAL-aš MUNUS.LUGAL-š[a] […]x da-a-aḫ-ḫé"
+]
+],
+"tr": "ed io prendo […] del re e della regina",
+"trlang": "EN"
+},
+{
+"n": "194",
+"sec": "§36",
+"hl": "",
+"master": "[… nam]ma?=ašta [… pa]ddani tēḫ[ḫe]",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 8'",
+"[… nam]-ma?-aš-ta x[… pá]d-da-ni te-e-eḫ-[ḫé]"
+]
+],
+"tr": "e poi […] pongo nella cesta.",
+"trlang": "EN"
+},
+{
+"n": "195",
+"sec": "§36",
+"hl": "",
+"master": "[…]-ša mūriyaluš ⸢MÁŠ.GAL-ša⸣ garaun[i=ši dāḫḫe?]",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 9'",
+"[…]-ša mu-u-ri-ya-⸢lu-uš MÁŠ.GAL-ša⸣ ga-ra-u-n[i- ] […]"
+]
+],
+"tr": "[(Prendo)?] i pani muriyala- (appesi) al corno del caprone",
+"trlang": "EN"
+},
+{
+"n": "196",
+"sec": "§36",
+"hl": "",
+"master": "[…]-ša paddāni tēḫḫe",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 10'",
+"[…]-ša pád-da-a-ni te-e-eḫ-ḫé"
+]
+],
+"tr": "[(e li)?] pongo nella cesta",
+"trlang": "EN"
+},
+{
+"n": "197",
+"sec": "§36",
+"hl": "",
+"master": "t(a)=uš=(š)t[a par]a pitaḫḫe",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 10'",
+"⸢tu-uš⸣-t[a pa-r]a pí-taḫ-ḫé"
+]
+],
+"tr": "e poi (li) porto fuori.",
+"trlang": "EN"
+},
+{
+"n": "198",
+"sec": "§36",
+"hl": "",
+"master": "[…] araḫza paiwani",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 11'",
+"[…] a-ra-aḫ-za pa-i-wa-ni"
+]
+],
+"tr": "[…] andiamo fuori",
+"trlang": "EN"
+},
+{
+"n": "199",
+"sec": "§36",
+"hl": "",
+"master": "MÁŠ.GAL-(a)n=a pienniuein",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 11'",
+"MÁŠ.GAL-na pí-en-⸢ni⸣-ú-e-in"
+],
+[
+"C3",
+"Vo. III 1'",
+"[MÁ]Š.G[AL …]"
+]
+],
+"tr": "e spingiamo via il caprone.",
+"trlang": "EN"
+},
+{
+"n": "200",
+"sec": "§36",
+"hl": "",
+"master": "[…]x {DUG}ḪAB.ḪAB GEŠTIN 10 {NINDA}ḫaršin tumēni",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 12'",
+"[…]x {DUG}ḪAB.ḪAB GEŠTIN 10 {NINDA}ḫar-ši-in tu-me-e-ni ¬¬¬"
+],
+[
+"C3",
+"Vo. III 2'",
+"[… -i]n tu-⸢me-n⸣[i] ¬¬¬"
+]
+],
+"tr": "[…] prendiamo […] brocche di vino e dieci pani alti.",
+"trlang": "EN"
+},
+{
+"n": "201",
+"sec": "§37",
+"hl": "",
+"master": "[…]x pēra=šmit urāni",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 13'",
+"[…]x pé-e-ra-az-mi-it ú-ra-a-ni"
+],
+[
+"C3",
+"Vo. III 3'",
+"[…]"
+]
+],
+"tr": "Egli brucia […] davanti a loro",
+"trlang": "EN"
+},
+{
+"n": "202",
+"sec": "§37",
+"hl": "",
+"master": "ḫilamnaz=pat [… {NA4}]pērunaš paiwani",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 13'",
+"ḫi-lam-na-az-pát [… {NA4}]pé-e-ru-na-aš pa-i-wa-ni"
+],
+[
+"C3",
+"Vo. III 3'",
+"[… ḫi-la]m-na-az-pá[t]"
+]
+],
+"tr": "e dal portale […] andiamo verso le rocce.",
+"trlang": "EN"
+},
+{
+"n": "203",
+"sec": "§37",
+"hl": "",
+"master": "išpanti(=pat?) [… tarl]ipaš=šan išḫanda [… a]nda paršuwani",
+"words": [],
+"mss": [
+[
+"A3",
+"Vo. III 1'",
+"[… a]n-da […]"
+],
+[
+"B3",
+"Vo. III 14'",
+"iš-pa-an-ti [… tar-l]i-pa-aš-ša-an iš-ḫa-an-da [… a]n-da pár-šu-wa-ni"
+],
+[
+"C3",
+"Vo. III 4'",
+"[…]-pát […]-da […]"
+]
+],
+"tr": "Durante la notte […] il suo tarlipa- (acc.) con il sangue […] noi rompiamo",
+"trlang": "EN"
+},
+{
+"n": "204",
+"sec": "§37",
+"hl": "",
+"master": "ta [ {N]}A4pērun[aš … pa]rtiue[ni (??)]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vo. III 2'",
+"[… pá]r?-ti-u-e?-[...]"
+],
+[
+"B3",
+"Vo. III 16'",
+"ta […]"
+],
+[
+"C3",
+"Vo. III 6'",
+"[… {N]}A4pé-e-ru-n[a-aš]"
+]
+],
+"tr": "e presso le rocce [… sle]ghia[mo??].",
+"trlang": "EN"
+},
+{
+"n": "205",
+"sec": "§37",
+"hl": "",
+"master": "[…] GEŠTIN-(i)t=a šun[na]ḫḫi",
+"words": [],
+"mss": [
+[
+"A3",
+"Vo. III 2'",
+"[…]"
+],
+[
+"B3",
+"Vo. III 17'",
+"[...]x GEŠTIN-ta šu-un-n[a- ...]"
+],
+[
+"C3",
+"Vo. III 7'",
+"[… -a]ḫ-ḫi"
+]
+],
+"tr": "Io riempio [(una coppa)? …] e con del vino",
+"trlang": "EN"
+},
+{
+"n": "206",
+"sec": "§37",
+"hl": "",
+"master": "[… ḫ]aššā[š peran(?)] tēḫḫe",
+"words": [],
+"mss": [
+[
+"A3",
+"Vo. III 3'",
+"[… ḫ]a-aš-ša-a-a[š …] ¬¬¬"
+],
+[
+"B3",
+"Vo. III 18'",
+"[…] te-e-⸢eḫ-ḫé⸣ ¬¬¬"
+],
+[
+"C3",
+"Vo. III 8'",
+"[…] te?-e[ḫ-ḫi] ¬¬¬"
+]
+],
+"tr": "[…] e (la) pongo [davanti] al focolare.",
+"trlang": "EN"
+},
+{
+"n": "207",
+"sec": "§38",
+"hl": "",
+"master": "[… AMAR(??) i]šnāš ḫuēkku[eni]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vo. III 4'",
+"[… i]š-na-a-aš ḫu-e-[...]"
+],
+[
+"B3",
+"Vo. III 19'",
+"[…] ḫu-e-ek-ku-[e-ni]"
+],
+[
+"C1",
+"Vo. III bordo",
+"[…]-aš"
+]
+],
+"tr": "[…] noi macelliamo [un vitel]lo? di pasta […]",
+"trlang": "EN"
+},
+{
+"n": "208",
+"sec": "§38",
+"hl": "",
+"master": "[… t]eššummiuš=a […]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vo. III 5'",
+"[… t]e-⸢eš-šum-mi-uš⸣-[...]"
+],
+[
+"B3",
+"Vo. III 20'",
+"[… ti-iš-šu]m-mi-uš-ša"
+]
+],
+"tr": "[…] e le coppe […]",
+"trlang": "EN"
+},
+{
+"n": "209",
+"sec": "§38",
+"hl": "",
+"master": "[… -a]nti […]",
+"words": [],
+"mss": [
+[
+"B3",
+"Vo. III 21'",
+"[… -a]n-ti […]"
+]
+],
+"tr": "[…]",
+"trlang": "EN"
+},
+{
+"n": "210",
+"sec": "§38",
+"hl": "",
+"master": "[…]x-mu=a[š? …]",
+"words": [],
+"mss": [
+[
+"C1",
+"Vo. III 1''",
+"[…]x-mu-a[š? …]"
+]
+],
+"tr": "[…]",
+"trlang": "EN"
+},
+{
+"n": "211",
+"sec": "§38",
+"hl": "",
+"master": "[…]{ḪI-A}-anna[š? …]",
+"words": [],
+"mss": [
+[
+"C1",
+"Vo. III 2''",
+"[…]{ḪI-A}-an-na-a[š? …]"
+]
+],
+"tr": "[…]",
+"trlang": "EN"
+},
+{
+"n": "212",
+"sec": "§40",
+"hl": "",
+"master": "[ …]-š=a[t …]x-at […]-ia ḫalmašuitt[i …]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 1",
+"[ ...]-ša-a[t …]x-at […]-ia ḫal-ma-šu-it-t[i] […]"
+]
+],
+"tr": "",
+"trlang": "IT"
+},
+{
+"n": "213",
+"sec": "§40",
+"hl": "",
+"master": "[…]-nar [… ḫa]tūgan idālu ērman paprātar [d]āḫḫu[n]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 2",
+"[…]-na-ar [… ḫa]-tu-ú-ga-an i-da-a-lu e-er-ma-an pa-ap-ra-a-tar [d]a-a-aḫ-ḫu-u[n]"
+]
+],
+"tr": "[…] ho preso la paura, il male, la malattia e l'impurità",
+"trlang": "EN"
+},
+{
+"n": "214",
+"sec": "§40",
+"hl": "",
+"master": "[n(u)=at] āppa lē uēḫzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 3",
+"[…] a-ap-pa le-e ú-e-eḫ-zi"
+]
+],
+"tr": "e ciò non si volti indietro!",
+"trlang": "EN"
+},
+{
+"n": "215",
+"sec": "§40",
+"hl": "",
+"master": "n(u)=at {LÚ.MEŠ}KÚR[-neš] pētantu",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 4",
+"na-at {LÚ.MEŠ}KÚR[-né-eš] pé-e-ta-an-tu ¬¬¬"
+]
+],
+"tr": "I nemici lo portino via!”",
+"trlang": "EN"
+},
+{
+"n": "216",
+"sec": "§41",
+"hl": "",
+"master": "{NINDA}ḫaršauš para[šḫa]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 5",
+"{NINDA}ḫar-ša-uš pár-a[š- ]"
+],
+[
+"B2",
+"Vo. IV 1",
+"[…]"
+]
+],
+"tr": "[Spe]zzo i pani alti",
+"trlang": "EN"
+},
+{
+"n": "217",
+"sec": "§41",
+"hl": "",
+"master": "[GEŠTIN]-an marnuan=a išpant[aḫ]ḫe",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 5",
+"[ x]-an mar-⸢nu-an-na⸣ iš-pa-an-t[aḫ-ḫé]"
+],
+[
+"B2",
+"Vo. IV 1",
+"[…]-ḫé"
+]
+],
+"tr": "e libo [il vino ] e la bevanda marnuwa-,",
+"trlang": "EN"
+},
+{
+"n": "218",
+"sec": "§41",
+"hl": "",
+"master": "[… AM]AR? išnāš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 5",
+"x x x x x [AM]AR? iš-na-a-aš"
+],
+[
+"B2",
+"Vo. IV 2",
+"[…]"
+]
+],
+"tr": "[il vitel]lo?? di pasta,",
+"trlang": "EN"
+},
+{
+"n": "219",
+"sec": "§41",
+"hl": "",
+"master": "a[tue]ni akueni",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 6",
+"a-[tu-e]-ni a-ku-e-ni"
+],
+[
+"B2",
+"Vo. IV 2",
+"[…]"
+]
+],
+"tr": "mangiamo e beviamo",
+"trlang": "EN"
+},
+{
+"n": "220",
+"sec": "§41",
+"hl": "",
+"master": "{LÚ.MEŠ}A.ZU-(e)š=a katti=mi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 6",
+"{LÚ.MEŠ}A.ZU-ša kat-ti-mi"
+],
+[
+"B2",
+"Vo. IV 2",
+"[… {LÚ.MEŠ}]A.ZU-ša […]"
+]
+],
+"tr": "ed i medici (sono) presso di me",
+"trlang": "EN"
+},
+{
+"n": "221",
+"sec": "§41",
+"hl": "",
+"master": "ta uwaueni",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 6",
+"ta ú-wa-u-e-ni"
+],
+[
+"B2",
+"Vo. IV 3",
+"[…]"
+]
+],
+"tr": "e noi veniamo.",
+"trlang": "EN"
+},
+{
+"n": "222",
+"sec": "§41",
+"hl": "",
+"master": "mā[n] lukkatta=ma",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 7",
+"m[a-a-an] lu-uk-kat-ta-ma"
+],
+[
+"B2",
+"Vo. IV 3",
+"[…]-ma"
+]
+],
+"tr": "Quando fa luce,",
+"trlang": "EN"
+},
+{
+"n": "223",
+"sec": "§41",
+"hl": "",
+"master": "nu {LÚ}A.ZU ūg=a paiwani",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 7",
+"nu {LÚ}A.ZU ú-ug-ga pa-i-wa-ni"
+],
+[
+"B2",
+"Vo. IV 3",
+"nu {LÚ}A.ZU […]"
+]
+],
+"tr": "allora il medico ed io andiamo",
+"trlang": "EN"
+},
+{
+"n": "224",
+"sec": "§41",
+"hl": "",
+"master": "nu išḫanāš [tar]lipa(n)=šan teššumin ḫāššan=a umeni",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 8",
+"nu iš-ḫa-na-a-aš [tar]-li-pa-aš-ša-an te-eš-šu-mi-in ḫa-a-aš-ša-an-na ú-me-ni"
+],
+[
+"B2",
+"Vo. IV 4",
+"[… -š]a-an ti-iš-šum-mi-in […]"
+]
+],
+"tr": "ed osserviamo il suo tarlipa- di sangue, la coppa ed il focolare.",
+"trlang": "EN"
+},
+{
+"n": "225",
+"sec": "§41",
+"hl": "",
+"master": "[k]uiš šagaī[š] kīšari",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 9",
+"[k]u-iš ša-ga-i-[iš] ki-i-ša-ri"
+],
+[
+"B2",
+"Vo. IV 5",
+"[… -š]a-ri"
+]
+],
+"tr": "Qualunque segno appaia,",
+"trlang": "EN"
+},
+{
+"n": "226",
+"sec": "§41",
+"hl": "",
+"master": "ta LUGAL-i MUNUS.LUGAL-(i)=ya tarueni",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 9",
+"ta LUGAL-i MUNUS.LUGAL-ya ta-ru-e-ni"
+],
+[
+"B2",
+"Vo. IV 5",
+"ta LUGAL-i […]"
+]
+],
+"tr": "lo riferiamo al re ed alla regina.",
+"trlang": "EN"
+},
+{
+"n": "227",
+"sec": "§41",
+"hl": "",
+"master": "[{NINDA}]ḫaršin par[aš]ḫari",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 10",
+"[{NINDA}]ḫar-ši-in pár-[aš]-ḫa-ri"
+],
+[
+"B2",
+"Vo. IV 6",
+"[…]"
+]
+],
+"tr": "Spezzo il pane alto",
+"trlang": "EN"
+},
+{
+"n": "228",
+"sec": "§41",
+"hl": "",
+"master": "išpantaḫḫi=ya",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 10",
+"iš-pa-an-taḫ-ḫi-ya ==="
+],
+[
+"B2",
+"Vo. IV 6",
+"iš-pa-an-taḫ-ḫi-ya ==="
+]
+],
+"tr": "e libo.",
+"trlang": "EN"
+},
+{
+"n": "229",
+"sec": "§42",
+"hl": "",
+"master": "[m]ān LUGAL-uš MUNUS.LUGAL-aš=a taranzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 11",
+"[ma]-a-an LUGAL-uš MUNUS.LUGAL-aš-ša ta-ra-an-zi"
+],
+[
+"B2",
+"Vo. IV 7",
+"[…]"
+]
+],
+"tr": "Quando il re e la regina (lo) dicono,",
+"trlang": "EN"
+},
+{
+"n": "230",
+"sec": "§42",
+"hl": "",
+"master": "ta DUMU{MEŠ}-an parna paimi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 11",
+"ta DUMU{MEŠ}-an pár-na pa-i-mi"
+],
+[
+"B2",
+"Vo. IV 7",
+"[t]a DUMU{MEŠ} pár-na pa-i-mi"
+]
+],
+"tr": "allora io vado alla casa dei figli,",
+"trlang": "EN"
+},
+{
+"n": "231",
+"sec": "§42",
+"hl": "",
+"master": "[takk]u natta=ma taranzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 12",
+"[ -k]u na-at-ta-ma ta-ra-an-zi"
+],
+[
+"B2",
+"Vo. IV 8",
+"[…]"
+]
+],
+"tr": "se però non (lo) dicono,",
+"trlang": "EN"
+},
+{
+"n": "232",
+"sec": "§42",
+"hl": "",
+"master": "nu natta paimi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 12",
+"nu na-at-ta pa-i-mi"
+],
+[
+"B2",
+"Vo. IV 8",
+"[… na-at]-ta pa-i-mi"
+]
+],
+"tr": "allora io non vado.",
+"trlang": "EN"
+},
+{
+"n": "233",
+"sec": "§42",
+"hl": "",
+"master": "karū=ma [INA(?)] È DUMU{MEŠ}-an paišgaḫat",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 12",
+"ka-ru-ú-ma [x] È DUMU{MEŠ}-an pa-iš-ga-ḫa-at"
+],
+[
+"B2",
+"Vo. IV 9",
+"[…]"
+]
+],
+"tr": "Mentre in passato ero solito andare [nella] casa dei figli,",
+"trlang": "EN"
+},
+{
+"n": "234",
+"sec": "§42",
+"hl": "",
+"master": "kinun=a natta kuwāpikki pāun",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 13",
+"ki-nu-na na-⸢at⸣-ta ku-wa-a-pí-ik-ki pa-a-un ==="
+],
+[
+"B2",
+"Vo. IV 9",
+"[… ki-nu]-na na-at-ta ku-wa-a-pí-ki pa-a-un ==="
+]
+],
+"tr": "ora non sono più andato.",
+"trlang": "EN"
+},
+{
+"n": "235",
+"sec": "§43",
+"hl": "",
+"master": "[m]ān [a]īn wāīn pittuliuš=a LUGAL-i MUNUS.LUGAL-(i)=ya daškiemi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 14",
+"[ma]-a-an [a]-i-in wa-a-i-in pít-tu-li-u[š-ša LU]GAL-i MUNUS.LUGAL-ya [da]-aš-k[i-e-m]i"
+],
+[
+"B2",
+"Vo. IV 10",
+"[…] pít-tu-li-uš-ša LUGAL-i MUNUS.LUGAL-ya da-aš-ki-e-mi"
+]
+],
+"tr": "Quando prendo pena, dolore e costrizione al re ed alla regina,",
+"trlang": "EN"
+},
+{
+"n": "236",
+"sec": "§43",
+"hl": "",
+"master": "nu=mu MUNUS.LUGAL 5 gāpinan TUR.TUR pāi 1 BABBAR 1 GE6 1 SA5 [1] SIG7.SI[G7 ] Ù SÍG ZA.GÌN",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 15",
+"nu-mu MUNUS.LUGAL 5 ga-a-pí-na-an ⸢TUR.TUR⸣ pa-a-i 1 BABBAR ⸢1 GE6 1 SA5⸣ [1] SIG7.SI[G7 ] Ù SÍG ZA.GÌN"
+],
+[
+"B2",
+"Vo. IV 11",
+"[…] TUR.TUR pa-a-i 1 BABBAR 1 GE6 1 SA5 […]"
+]
+],
+"tr": "allora la regina mi dà cinque piccoli fili: uno bianco, uno nero, uno rosso, uno giallo ed uno blu.",
+"trlang": "EN"
+},
+{
+"n": "237",
+"sec": "§43",
+"hl": "",
+"master": "ta {GIŠ}tāru kattan 1{EN}",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 16",
+"ta GIŠ-ru kat-ta-an ⸢1⸣{EN}"
+],
+[
+"B2",
+"Vo. IV 12",
+"[…] {GIŠ}ta-a-ru kat-ta-an 1{EN}"
+]
+],
+"tr": "Sotto (c'è) un albero",
+"trlang": "EN"
+},
+{
+"n": "238",
+"sec": "§43",
+"hl": "",
+"master": "5 alkištāš=šiš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 16",
+"5 al-ki-iš-ta-aš-⸢ši-iš⸣"
+],
+[
+"B2",
+"Vo. IV 12",
+"5 al-ki-iš-ta-a-aš-ši-iš"
+]
+],
+"tr": "e cinque (sono) i suoi rami",
+"trlang": "EN"
+},
+{
+"n": "239",
+"sec": "§43",
+"hl": "",
+"master": "[ta]=kan [g]āpinan kuwāpitta 1-an gāngaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 17",
+"[tá]k-kán [g]a-a-pí-na-an ku-wa-a-pí-it-ta 1-an ga-a-an-ga-aḫ-ḫi"
+],
+[
+"B2",
+"Vo. IV 13",
+"[… ku]-wa-a-pí-it-ta 1-an ga-a-an-ga-aḫ-ḫé"
+]
+],
+"tr": "e da tutte le parti io appendo un filo.",
+"trlang": "EN"
+},
+{
+"n": "240",
+"sec": "§43",
+"hl": "",
+"master": "2? {GIŠ}[ḫarp]a TUR.TUR 1{EN} šīnan uīl[na]š šaluinit [...]-it=a araummi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 18",
+"2? {GIŠ}[x-p]a TUR.TUR 1{EN} ši-i-na-an ú-i-il-[na]-aš ša-lu-i-ni-it ⸢x x x⸣-it-ta a-ra-um-mi"
+],
+[
+"B2",
+"Vo. IV 14",
+"[…] ⸢1{EN}⸣ [š]i-i-na-an ú-il-na-a-aš ša-lu-i-ni-it [...]-it-ta a-ra-um-mi"
+]
+],
+"tr": "Due [cataste di legna] piccole, una figura d'argilla con salwina- e con […] io dispongo.",
+"trlang": "EN"
+},
+{
+"n": "241",
+"sec": "§43",
+"hl": "",
+"master": "ḫalkiyaš ḫarš[ā]r išḫiyanda",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 19",
+"ḫal-ki-aš ḫar-ša-[a-a]r iš-ḫi-ya-an-da"
+],
+[
+"B2",
+"Vo. IV 15",
+"ḫal-ki-ya-aš ḫar-ša-a-ar iš-ḫi-ya-an-da"
+]
+],
+"tr": "Le “teste” dell'orzo (sono) legate",
+"trlang": "EN"
+},
+{
+"n": "242",
+"sec": "§43",
+"hl": "",
+"master": "[Z]ÍZ{ḪI.A}-aš=a ḫaršār išḫiyanda",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 20",
+"[Z]ÍZ{ḪI.A}-aš-[ša] ḫar-ša-a-ar iš-ḫi-ya-an-da"
+],
+[
+"B2",
+"Vo. IV 16",
+"[ZÍZ{Ḫ]}I.A-ša ḫar-ša-a-ar iš-ḫi-ya-an-da"
+]
+],
+"tr": "e le “teste” del grano (sono) legate",
+"trlang": "EN"
+},
+{
+"n": "243",
+"sec": "§43",
+"hl": "",
+"master": "kē=šan ḫūmanda [pa]ddanī tēḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 20",
+"ke-[eš]-ša-an ḫu-u-ma-an-⸢da⸣ [pá]d-da-ni-i te-e-eḫ-ḫi"
+],
+[
+"B2",
+"Vo. IV 16",
+"ke-e-eš-ša-an ḫu-u-ma-an-da [pá]t-ta-ni-i te-e-eḫ-ḫé"
+]
+],
+"tr": "e tutte queste cose io pongo in una cesta",
+"trlang": "EN"
+},
+{
+"n": "244",
+"sec": "§43",
+"hl": "",
+"master": "n(u)=e LUGAL-aš MUNUS.LUGAL-aš=a kitkar=šmet tēḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 21",
+"ne LUGAL-aš MUNUS.LUGAL-aš-ša [ki-i]t-kar-ša-me-et te-e-eḫ-ḫi"
+],
+[
+"B2",
+"Vo. IV 17",
+"ne LUGAL-aš MUNUS.LUGAL-ša ki-it-kar-ša-me-et te-e-eḫ-ḫé"
+]
+],
+"tr": "e le metto sopra alle teste del re e della regina.",
+"trlang": "EN"
+},
+{
+"n": "245",
+"sec": "§43",
+"hl": "",
+"master": "šēr=aš=šan GAD-an peššiemi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 22",
+"še-e-ra-aš-ša-an GAD-an pé-eš-ši-e-mi"
+],
+[
+"B2",
+"Vo. IV 18",
+"še-e-ra-aš-ša-an GAD-an pé-eš-ši-ya-mi"
+]
+],
+"tr": "Al di sopra getto un panno",
+"trlang": "EN"
+},
+{
+"n": "246",
+"sec": "§43",
+"hl": "",
+"master": "šu=uš LÚ-aš natta aušzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 22",
+"šu-uš [...] na-at-ta a-uš-zi ¬¬¬"
+],
+[
+"B2",
+"Vo. IV 18",
+"šu-uš LÚ-aš na-at-ta a-uš-zi ¬¬¬"
+]
+],
+"tr": "e nessuno le vede.",
+"trlang": "EN"
+},
+{
+"n": "247",
+"sec": "§44",
+"hl": "",
+"master": "3 {NINDA}ḫaršaēš išpantuzzi=ya marnuan kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 23",
+"3 {NINDA}ḫar-ša-[e]-eš iš-pa-an-tu-uz-zi-ya […] ki-it-ta"
+],
+[
+"B2",
+"Vo. IV 20",
+"3 {NINDA}ḫar-ša-eš iš-pa-an-tu-uz-zi-ya mar-nu-an ki-it-ta"
+]
+],
+"tr": "Tre pani alti e libagioni di bevanda marnuwa- stanno (lì).",
+"trlang": "EN"
+},
+{
+"n": "248",
+"sec": "§44",
+"hl": "",
+"master": "mān lukkatta=ma",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 24",
+"ma-a-an lu-[uk-k]at-ta-ma"
+],
+[
+"B2",
+"Vo. IV 21",
+"ma-a-an lu-ug-ga-at-ta-ma"
+]
+],
+"tr": "Quando fa luce, poi,",
+"trlang": "EN"
+},
+{
+"n": "249",
+"sec": "§44",
+"hl": "",
+"master": "nu {LÚ}Ú.ḪÚB-za ug=a anda paiwani",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 24",
+"nu {LÚ}Ú.ḪÚB-za [… a]n-da pa-i-wa-ni"
+],
+[
+"B2",
+"Vo. IV 21",
+"nu {LÚ}Ú.ḪÚB-za ú-ug-ga an-da pa-i-wa-ni"
+],
+[
+"A1",
+"Vo. IV 25",
+"tu-uš-ta [ša]-ra-a tu-me-e-ni"
+],
+[
+"B2",
+"Vo. IV 22",
+"tu-uš-ta ša-ra-a tu-me-e-ni"
+]
+],
+"tr": "un uomo sordo ed io entriamo",
+"trlang": "EN"
+},
+{
+"n": "251",
+"sec": "§44",
+"hl": "",
+"master": "LUGAL-uš MUNUS.LUGAL-(a)š=a ašanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 25",
+"⸢LUGAL-uš⸣ MU[NUS.LUGAL- ] a-ša-⸢an-zi⸣"
+],
+[
+"B2",
+"Vo. IV 22",
+"LUGAL-uš MUNUS.LUGAL-ša ašanzi"
+]
+],
+"tr": "Il re e la regina sono (presenti)",
+"trlang": "EN"
+},
+{
+"n": "252",
+"sec": "§44",
+"hl": "",
+"master": "ta kalulupu(š)=šmuš gāpinit ḫulāliemi ŠA QATI=ŠUNU",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 26",
+"⸢ta ka-lu⸣-[lu-p]u-⸢uš-mu-uš⸣ ga-a-pí-ni-it […] [… QA]-TI-⸢ŠU⸣-NU"
+],
+[
+"B2",
+"Vo. IV 23",
+"ta ka-lu-lu-pu-uš-mu-uš ga-a-pí-ni-it ḫu-la-a-li-e-mi ŠA QA-TI-ŠU-NU"
+]
+],
+"tr": "ed io lego con il filo le loro dita, delle loro mani.",
+"trlang": "EN"
+},
+{
+"n": "253",
+"sec": "§44",
+"hl": "",
+"master": "ug=a ḫāḫḫal ḫarmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 27",
+"[… ḫa]-a-aḫ-ḫa-al ḫar-mi"
+],
+[
+"B2",
+"Vo. IV 24",
+"ú-ga ḫa-a-aḫ-ḫa-al ḫar-mi"
+]
+],
+"tr": "Io però tengo (in una mano) un arbusto spinoso",
+"trlang": "EN"
+},
+{
+"n": "254",
+"sec": "§44",
+"hl": "",
+"master": "šīnan=a ḫarmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 27",
+"x[…]"
+],
+[
+"B2",
+"Vo. IV 24",
+"ši-i-na-an-na ḫar-mi"
+]
+],
+"tr": "e tengo (nell'altra) la statuetta.",
+"trlang": "EN"
+},
+{
+"n": "255",
+"sec": "§44",
+"hl": "",
+"master": "{GIŠ}ḫarpa=ma 1-anta LUGAL-aš GÌR=ši kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 28",
+"[ ḫar]-pa-ma 1-an […] ⸢GÌR-ši⸣ ki-it-ta"
+],
+[
+"B2",
+"Vo. IV 25",
+"{GIŠ}ḫar-pa-ma 1-an-ta LUGAL-aš GÌR-ši ki-it-ta"
+]
+],
+"tr": "Le cataste di legna, una è disposta ai piedi del re",
+"trlang": "EN"
+},
+{
+"n": "256",
+"sec": "§44",
+"hl": "",
+"master": "MUNUS.LUGAL 1-anta kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 28",
+"[…] [ki]-it-[ta] ¬¬¬"
+],
+[
+"B2",
+"Vo. IV 25",
+"MUNUS.LUGAL 1-an-ta ki-it-ta"
+]
+],
+"tr": "ed una è disposta (a quelli) della regina.",
+"trlang": "EN"
+},
+{
+"n": "257",
+"sec": "§45",
+"hl": "",
+"master": "ta šīni tēmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 30",
+"ta ši-i-ni te-e-[mi]"
+],
+[
+"B2",
+"Vo. IV 26",
+"ta ši-i-ni te-e-mi"
+]
+],
+"tr": "Poi dico alla statuetta:",
+"trlang": "EN"
+},
+{
+"n": "258",
+"sec": "§45",
+"hl": "",
+"master": "dā LUGAL-aš MUNUS.LUGAL-aš=a aīn wāīn pittuliu(š)=šmuš=a",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 30",
+"[…] ⸢MUNUS.LUGAL-aš-ša⸣ […] pít-tu-li-uš-mu-uš-š[a]"
+],
+[
+"B2",
+"Vo. IV 26",
+"da-a LUGAL-aš MUNUS.LUGAL-ša a-i-in wa-a-i-in pít-tu-li-uš-mu-uš-ša"
+]
+],
+"tr": "“Prendi la pena ed il dolore del re e della regina e le loro costrizioni!”.",
+"trlang": "EN"
+},
+{
+"n": "259",
+"sec": "§45",
+"hl": "",
+"master": "ta ḫāḫḫallit gāpinan dāḫḫe kalulupi=šmi ḫulalian kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 31",
+"[…] da-a-aḫ-ḫé ka-lu-lu-p[í-iš-mi …]"
+],
+[
+"B2",
+"Vo. IV 27",
+"ta ḫa-a-aḫ-ḫa-al-li-it ga-a-pí-na-an da-a-aḫ-ḫé ka-lu-lu-pí-iš-mi ḫu-la-li-an ki-it-ta"
+]
+],
+"tr": "Con l'arbusto spinoso prendo il filo che sta avvolto al loro dito.",
+"trlang": "EN"
+},
+{
+"n": "260",
+"sec": "§45",
+"hl": "",
+"master": "anda ḫalkiyaš=a ZÍZ{ḪI.A}-aš=a ḫaršār=a",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 33",
+"ḫal-ki-ya-ša ZÍZ{ḪI.A}-aš-ša ḫar-ša-a-[ar …]"
+],
+[
+"B2",
+"Vo. IV 28",
+"an-da ḫal-ki-ya-ša ZÍZ{ḪI.A}-ša ḫar-ša-a-ar-ra"
+]
+],
+"tr": "Inoltre (ci sono) le “teste” dell'orzo e del grano",
+"trlang": "EN"
+},
+{
+"n": "261",
+"sec": "§45",
+"hl": "",
+"master": "nu apat=a GÌR=ŠUNU kitta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 33",
+"[…] ¬¬¬"
+],
+[
+"B2",
+"Vo. IV 29",
+"nu a-pa-at-ta GÌR-ŠU-NU ki-it-ta ¬¬¬"
+]
+],
+"tr": "ed anche quelle giacciono ai loro piedi.",
+"trlang": "EN"
+},
+{
+"n": "262",
+"sec": "§46",
+"hl": "",
+"master": "gāpinan kalulupi(t)=šmet ḫaḫḫallit mārkaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 34",
+"ga-a-pí-na-an ka-lu-lu-pí-iz-me-e[t …] ma-a-ar-ka-aḫ-ḫi"
+],
+[
+"B2",
+"Vo. IV 30",
+"ga-a-pí-na-an ka-lu-lu-pí-iz-mi-it ḫa-aḫ-ḫa-al-li-it ma-a-ar-ka-aḫ-ḫi"
+]
+],
+"tr": "Separo il filo dalle loro dita con l'arbusto spinoso.",
+"trlang": "EN"
+},
+{
+"n": "263",
+"sec": "§46",
+"hl": "",
+"master": "ḫalīnaš zēri ḫarmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 35",
+"ḫa-[li]-i-na-aš GAL-ri ḫ[ar-mi]"
+],
+[
+"B2",
+"Vo. IV 31",
+"ḫa-li-i-na-aš zi-e-ri ḫar-mi"
+]
+],
+"tr": "Tengo una coppa d'argilla",
+"trlang": "EN"
+},
+{
+"n": "264",
+"sec": "§46",
+"hl": "",
+"master": "ta=an anda 3-iš LUGAL-uš MUNUS.LUGAL-aš=a zēri=ya allappaḫḫanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 35",
+"[…] LUGAL-uš MUNUS.LUGAL-aš-ša GA[L-y]a al-la-ap-pa-aḫ-[ḫa-an-zi]"
+],
+[
+"B2",
+"Vo. IV 31",
+"ta-an an-da 3-iš LUGAL-uš MUNUS.LUGAL-ša zi-e-ri-ya al-la-ap-pa-aḫ-ḫa-an-zi"
+]
+],
+"tr": "e lì dentro, nella coppa, il re e la regina sputano tre volte.",
+"trlang": "EN"
+},
+{
+"n": "265",
+"sec": "§46",
+"hl": "",
+"master": "ištappulli=šet=a šulīyaš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 36",
+"[…] šu-li-i-ya-aš"
+],
+[
+"B2",
+"Vo. IV 32",
+"iš-tap-pu-ul-li-še-ta šu-li-i-aš"
+]
+],
+"tr": "Il suo coperchio (è) di piombo",
+"trlang": "EN"
+},
+{
+"n": "266",
+"sec": "§46",
+"hl": "",
+"master": "ta ištāpḫe",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 37",
+"ta iš-ta-a-ap-ḫé"
+],
+[
+"B2",
+"Vo. IV 33",
+"⸢ta iš⸣-ta-a-ap-ḫé"
+]
+],
+"tr": "ed io (la) chiudo.",
+"trlang": "EN"
+},
+{
+"n": "267",
+"sec": "§46",
+"hl": "",
+"master": "2 {MUŠEN}partūniuš tuttumili ḫarmi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 37",
+"2 {MUŠEN} ⸢pár-tu⸣-u-ni-uš […] ḫar-mi"
+],
+[
+"B2",
+"Vo. IV 33",
+"2 {MUŠEN}pár-tu-u-ni-uš tu-ut-tu-mi-li ḫar-mi"
+]
+],
+"tr": "Tengo di nascosto due uccelli partuni-",
+"trlang": "EN"
+},
+{
+"n": "268",
+"sec": "§46",
+"hl": "",
+"master": "t(a)=uš alkištān tarnaḫḫe",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 38",
+"tu-uš al-ki-i[š-t]a-a-an tar-na-[aḫ]-ḫé"
+],
+[
+"B2",
+"Vo. IV 34",
+"[… tar-na-a]ḫ-ḫé"
+]
+],
+"tr": "e poi li lascio liberi verso il ramo.",
+"trlang": "EN"
+},
+{
+"n": "269",
+"sec": "§46",
+"hl": "",
+"master": "LUGAL-uš MUNUS.LUGAL-(a)š=a waritanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 38",
+"LUGAL-uš MUNUS.[LUGAL- …] wa-ri-ta-an-zi"
+],
+[
+"B2",
+"Vo. IV 34",
+"LUGAL-uš MUNUS.LUGAL-ša wa-ri-ta-an-zi"
+]
+],
+"tr": "Il re e la regina si spaventano",
+"trlang": "EN"
+},
+{
+"n": "270",
+"sec": "§46",
+"hl": "",
+"master": "u[g=a ḫalz]iḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 39",
+"ú-[ga ḫal-z]i-iḫ-ḫi"
+],
+[
+"B2",
+"Vo. IV 35",
+"[…]"
+]
+],
+"tr": "ed io chiamo:",
+"trlang": "EN"
+},
+{
+"n": "271",
+"sec": "§46",
+"hl": "",
+"master": "dāḫḫu(n)=šmaš=(š)ta aīn wāīn [pittuli(š)=šm]uš=a",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo. IV 39",
+"d[a]-a-aḫ-ḫu-uš-ma-[aš-ta] a-i-in wa-a-i-[in … -m]u-uš-[ša] ¬¬¬"
+],
+[
+"B2",
+"Vo. IV 35",
+"[… -m]a-aš-ta a-i-in wa-a-i-in […]-ša ¬¬¬"
+]
+],
+"tr": "“Io vi ho preso la pena, il dolore e le vostre costrizioni”.",
+"trlang": "EN"
+},
+{
+"n": "272",
+"sec": "§47",
+"hl": "",
+"master": "[… g]āpinuš […]",
+"words": [],
+"mss": [
+[
+"B2",
+"Vo. IV 37",
+"[… ga]-⸢a-pí-nu-uš⸣"
+]
+],
+"tr": "[…] i fili (acc.) […]",
+"trlang": "EN"
+},
+{
+"n": "273",
+"sec": "§48",
+"hl": "",
+"master": "[…]-rā [… ar]aḫza pēt[aḫ]ḫ[e]",
+"words": [],
+"mss": [
+[
+"B7+8+9",
+"Vo. IV 1'/Vo. IV 1'/Vo. IV 1'",
+"[…]-⸢ra-a⸣ [… a-r]a-aḫ-za pé-e-ta-[aḫ]-ḫ[é]"
+]
+],
+"tr": "[…] io porto fuori […]",
+"trlang": "EN"
+},
+{
+"n": "274",
+"sec": "§48",
+"hl": "",
+"master": "[ḫalkiyaš(?) ZÍZ{ḪI.A}]-(a)š=a ḫaršā[r … šī]nan partūniuš=a […]",
+"words": [],
+"mss": [
+[
+"B7+8+9",
+"Vo. IV 2'/Vo. IV 2'/Vo. IV 2'",
+"[…]-⸢ša⸣ ḫar-ša-a-a[r …]-na-an pár-tu-u-ni-uš-ša […]"
+]
+],
+"tr": "[…] le “teste” [dell'orzo? e del grano? ... la fi]gurina e gli uccelli partuni- (acc.) […]",
+"trlang": "EN"
+},
+{
+"n": "275",
+"sec": "§48",
+"hl": "",
+"master": "kē araḫza pē[t]aḫḫe",
+"words": [],
+"mss": [
+[
+"B7+8+9",
+"Vo. IV 3'/Vo. IV 3'/Vo. IV 3'",
+"ke-e a-ra-aḫ-za pé-[e-t]a-aḫ-ḫé"
+]
+],
+"tr": "Queste cose io porto fuori",
+"trlang": "EN"
+},
+{
+"n": "276",
+"sec": "§48",
+"hl": "",
+"master": "t(a)=uš tarmāe[mi]",
+"words": [],
+"mss": [
+[
+"B7+8+9",
+"Vo. IV 3'/Vo. IV 3'/Vo. IV 3'",
+"tu-uš tar-ma-a-e-[mi]"
+]
+],
+"tr": "e le fisso.",
+"trlang": "EN"
+},
+{
+"n": "277",
+"sec": "§48",
+"hl": "",
+"master": "[…] kitta",
+"words": [],
+"mss": [
+[
+"B7",
+"Vo. IV 4'",
+"[…] ki-it-ta"
+]
+],
+"tr": "[…] è posto",
+"trlang": "EN"
+},
+{
+"n": "278",
+"sec": "§48",
+"hl": "",
+"master": "ta kiššan mēmaḫḫe",
+"words": [],
+"mss": [
+[
+"B7+8+9",
+"Vo. IV 4'/Vo. IV 4'/Vo. IV 4'",
+"ta ki-iš-ša-an me-e-ma-aḫ-ḫé ¬¬¬"
+]
+],
+"tr": "ed io parlo nel modo seguente:",
+"trlang": "EN"
+},
+{
+"n": "279",
+"sec": "§49",
+"hl": "",
+"master": "[(kāša)=a]šta LUGAL-i MUNUS.LUGAL-(i)=ya aīn uwāīn pittuliuš=a [dāḫḫ]un",
+"words": [],
+"mss": [
+[
+"B7+8+9",
+"Vo. IV 5'/Vo. IV 5'/Vo. IV 5'",
+"[… -a]šta LUGAL-i MUNUS.LUGAL-ya a-i-in ú-wa-a-i-in pít-tu-li-uš-ša [da-a-aḫ-ḫ]u-un"
+]
+],
+"tr": "“[Ecco], ho preso al re ed alla regina pena, dolore e costrizioni,",
+"trlang": "EN"
+},
+{
+"n": "280",
+"sec": "§49",
+"hl": "",
+"master": "{GIŠ}ŠÚ.A-kaz=(š)mit {GIŠ}NÁ-az=(š)mit kartaz=(š)mit [tugg]az=(š)mit dāḫḫun",
+"words": [],
+"mss": [
+[
+"B7+8+9",
+"Vo. IV 6'Vo. IV 6'/Vo. IV 6'",
+"{GIŠ}ŠÚ.A-ka-az-mi-it {GIŠ}NÁ-az-mi-it kar-ta-az-mi-it [...]-az-mi-it da-a-aḫ-ḫu-un"
+]
+],
+"tr": "(li) ho presi dal loro trono, dal loro letto, dal loro cuore (e) dalle loro [membra].",
+"trlang": "EN"
+},
+{
+"n": "281",
+"sec": "§49",
+"hl": "",
+"master": "n[ēpiš]aš {D}UTU-uš […]x taknaš {D}UTU-uš šumeš[=a LUGAL-aš MUNU]S.LUGAL-aš=a […] aīn wāīn [pittuliuš=a] dātten",
+"words": [],
+"mss": [
+[
+"B7+9",
+"Vo. IV 7'/Vo. IV 7'",
+"n[e-e-pí-ša]-aš {D}UTU-uš […]x ták-na-aš {D}UTU-uš šu-me-eš-š[a … MUNU]S.LUGAL-aš-ša […] a-i-in wa-a-i-in […] da-a-at-te-en"
+]
+],
+"tr": "O divinità Sole del Cielo! […] O dea Sole della Terra! Voi ora prendete […] pena, dolore [e costrizioni del re] e della regina!",
+"trlang": "EN"
+},
+{
+"n": "282",
+"sec": "§49",
+"hl": "",
+"master": "[… p]īšten",
+"words": [],
+"mss": [
+[
+"B9",
+"Vo. IV 10'",
+"[… p]í-i-iš-te-en ¬¬¬"
+]
+],
+"tr": "[…] voi date!”.",
+"trlang": "EN"
+},
+{
+"n": "283",
+"sec": "§50",
+"hl": "",
+"master": "[ … ] … URU-i=ya uwami",
+"words": [],
+"mss": [
+[
+"B9",
+"Vo. IV 11'",
+"[ … ]x URU-ya ú-wa-mi ==="
+]
+],
+"tr": "[…] ed io vengo in città.",
+"trlang": "EN"
+},
+{
+"n": "284",
+"sec": "§51",
+"hl": "",
+"master": "[(mān LUGAL-uš tēzzi ta DUMU{MEŠ}-an parna paimi) mā]n natta=ma [taranzi(?)]",
+"words": [],
+"mss": [
+[
+"B9",
+"Vo. IV 12'",
+"[… ma-a]-an na-at-ta-ma […]"
+],
+[
+"B9",
+"Vo. IV 13'",
+"[… pa]-i-mi ==="
+]
+],
+"tr": "[Quando il re e la regina (lo) dicono, allora io vado nella casa dei figli,] quando invece non [parlano]",
+"trlang": "EN"
+}
+],
+"notes": {
+"§3:1": "Lettura in base alla collazione sulla foto. Diversamente Otten H. - Souček V. 1969a, 17: k[a]-a[n-ka]-an-z[i].",
+"§11:2": "Il segno sembra essere stato cancellato.",
+"§12:3": "Otten-Souçek (1969, p. 21): 2-[ki].",
+"§16:4": "Poiché la fine della col. I, frammentaria, è presente solo in A, mentre l'inizio della col. II è testimoniato solo da C, è possibile che una piccola parte di testo sia in questo punto persa.",
+"§28:5": "Questa divisione di paragrafo è presente solo in A, mentre in B il testo prosegue di continuo.",
+"§45:6": "Questa divisione di paragrafo è presente solo in A, mentre in B il testo prosegue di continuo."
+}
+}
