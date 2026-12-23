@@ -14,7 +14,7 @@ Labels, names, key terms, fixed strings, gates: `../renderings.md` §17.
 
 ## HR1
 
-The Antef song and the songs of Neferhotep (three), Paser and Inherkhau, 115 lines, drafted 2026-12-23 (one translator, three readings of their own; no independent review yet). HR2 and CB2 were read in the Egyptian before the shared words were fixed. The German was opened only after A, B, G + J and C + D were on disk.
+The Antef song and the songs of Neferhotep (three), Paser and Inherkhau, 115 lines, drafted 2026-12-23 (one translator, three readings of their own), then reviewed independently ("Review", below). HR2 and CB2 were read in the Egyptian before the shared words were fixed. The German was opened only after A, B, G + J and C + D were on disk.
 
 ### Decisions
 1. **The tomb words, one Hebrew each** (binding for HR2 and CB2): ḥw.t `אחוזת־קבר` (a god's ḥw.t: `בית`, J15), mꜥḥꜥ.t `בית־קבורה` (LR1 9.22; revises the draft `קבר` of §17.4, because js is `קבר` in AM, PH, LO1), ḥr.t `מתחם־קבר` (one man's tomb; SI B303 `בית־הקברות` is the cemetery), js `קבר`, mr `פירמידה`, ꜥꜥ `כוך`, ẖr.t-nṯr `חלקת־האל`, s.t `מקום`, jm.j-wr.t `צד־המערב` beside jmn.t(t) `המערב`.
@@ -22,9 +22,9 @@ The Antef song and the songs of Neferhotep (three), Paser and Inherkhau, 115 lin
 3. mn `נשאר` everywhere (the other generations A6,4, the tombs C2, the name D6, CB2 v2,6): the texts answer each other with this word.
 4. A6,3 ⟨wḏy⟩ "journey" with the base; the papyrus has "harm", and the note says so.
 5. A6,6 `sḏdw=tj m sḏd.w=sn` "with whose sayings one converses" (after the TLA; first drafted "told in their sayings").
-6. A6,9 four clauses; `šms jb=k` an imperative of its own, because Paatenemheb's copy has it without "useful for you".
+6. A6,9 two sentences: `ꜣḫ n=k šms jb=k` "it is useful for you to follow your heart" is one (revised in the review; the TLA divides otherwise, in the note).
 7. A6,12 `m wḏ jb=k` "at your heart's command"; Paatenemheb's copy has `m ḥḏi̯ jb=k` "do not harm your heart" (= D9): in the note.
-8. B21–B22 `[jw bn mꜣꜣ=f]` passive, "and is not seen", with the TLA; active in the note.
+8. B21–B22 `[jw bn mꜣꜣ=f]` "and is not to be seen" (*bn* + infinitive + object), with the TLA; active in the note.
 9. C11–C12 dmḏ.yt "the sum of their hours" is what `ḥr=s` refers to.
 10. D2 `jnk` kept as written ("I am this noble"); that it may stand for wrd.wj (B1-2) is in the note. nfr opens the next clause ("good is what the god did for him").
 11. D7 Nun and the north wind rendered with one verb pair, ḫdi̯ / ḫnti̯ `מפליג צפונה` / `דרומה`.
@@ -57,7 +57,7 @@ The Antef song and the songs of Neferhotep (three), Paser and Inherkhau, 115 lin
 
 ## HR2
 
-Nefersekheru, Thotemhab, Tjanefer, Panniut, Piay, Amenemhet, 89 lines, drafted 2026-12-23; the German was opened after S, after F + H, and after I + K + L were on disk. No independent review yet.
+Nefersekheru, Thotemhab, Tjanefer, Panniut, Piay, Amenemhet, 89 lines, drafted 2026-12-23; the German was opened after S, after F + H, and after I + K + L were on disk. Reviewed independently ("Review", below).
 
 ### Decisions
 1. The tomb words, zbi̯, wni̯, ḥn, wꜣḥ, sḫꜣ.tw=k, the opening: as HR1.
@@ -65,14 +65,14 @@ Nefersekheru, Thotemhab, Tjanefer, Panniut, Piay, Amenemhet, 89 lines, drafted 2
 3. S8–S9 "'dead' and 'akhs' one says to them" (after the TLA's division), so S9's `sr pw` opens the address to the tomb's owner.
 4. S13 `swt zp-2` the word twice, `ואולם, ואולם` (§16.7.1), though the base has the lemma of the repetition mark.
 5. F9 `ḥ~n~r ḫru̯=tw` "'If only!' they say" (after the TLA), not a wish of the singer.
-6. F10–F12 the possessive before its noun stands on a line of its own: `זה שלי, | לבבי,`. F12 `m gḥ=f` "from its exhaustion"; "in its exhaustion" in the note.
+6. F10–F12 the possessive before its noun stands on a line of its own; the Hebrew changes the two words' places: `הלבב | שלי` (revised in the review). F12 `m gḥ=f` "from its exhaustion"; "in its exhaustion" in the note.
 7. F13 wꜣḥ "lay down" `הניח`, F4 "cease" `חדל` (and HR1 C11): by sense.
-8. H, I, K, L: the chains of sḏm=f are futures of promise, as in the Book of the Dead.
+8. H, I, K, L: the chains of sḏm=f are futures, wishes or promises (the form does not decide).
 9. I3, I4 `n jy=f n=k` "for he comes to you" (the base's n is the conjunction), not a negative.
-10. `אֵלְךָ` K3, `תַּמִּים` H9, L6, `הֱיוֹתְךָ` S12 vocalized: unvocalized "I will go", "innocent", a loose form.
+10. `אֵלְךָ` K3, `תַּמִּים` H9, L6, vocalized: unvocalized "I will go", "innocent".
 
 ### Fixed strings
-- `תקיץ בשלום` (rs.ṯ m-ḥtp: S1, K2); `יקראו לך` (njs.tw=k: H13, K2, L3-4); `יזכרו אותך` (sḫꜣ.tw=k: HR1 J8, S13, L3); `יענה לך אָתוּם` (H2, I8); `עם בוקר` (HR1 B4, I6, K6); `אמיתי־קול תהיה` (H9, L2).
+- `תקיץ בשלום` (rs.ṯ m-ḥtp: S1, K2); `יקראו לך` (njs.tw=k: H13, K2; with a named caller `תִּיקָּרֵא`, L3-4); `יזכרו אותך` (sḫꜣ.tw=k: HR1 J8, S13, L3); `יענה לך אָתוּם` (H2, I8); `עם בוקר` (HR1 B4, I6, K6); `אמיתי־קול תהיה` (H9, L2).
 
 ### Proposals
 - wḥm + infinitive "do again" `חזר ל־`; ḫꜣꜥ `עזב`; wšb `ענה`; ꜥš / njs both `קרא`; spr.t `עתירה`; ḏm `הגה` (a name); fqꜣ `שכר`; ẖr.t `חלק`; bjꜣ "firmament" `כיפת־השמים`; mt `עורק`, ḏ.t `גווייה`, ꜥ.t `איבר`; sḫni̯ `שכן`; gḥ `תשישות`; r-tr.wj `בשתי־העתות`.
@@ -80,7 +80,7 @@ Nefersekheru, Thotemhab, Tjanefer, Panniut, Piay, Amenemhet, 89 lines, drafted 2
 
 ### Key findings
 - S8–S9, S14: even the first gods have lost their names and are only "akhs"; the dead man's hope is that his is uttered twice a day "in the mouth of men": the subject of CB2 v3.
-- S11 plays on the owner's name: *nfr sḫr.w*, Nefer-sekheru.
+- S11 plays on the owner's name: *nfr sḫr.w* `אשר טוב עניינו`, Nefer-sekheru.
 - S13 "Who is here for ever?" stands alone among blessings.
 - F6–F8: they are asked for by name, and there is not a brick; "their goods are left to others", beside `וְעָזְבוּ לַאֲחֵרִים חֵילָם` and `קָרְאוּ בִשְׁמוֹתָם` (תהילים מט:יא–יב): the closest verbal contact of the two keys; a shared motif.
 - H and K answer the Antef song in detail: one eats there "as on earth", goes out to be fed, hears the children's requests at the door.
@@ -89,5 +89,30 @@ Nefersekheru, Thotemhab, Tjanefer, Panniut, Piay, Amenemhet, 89 lines, drafted 2
 ### Open points
 - S6 jbr, S7 `[t]w[ti̯]` and L12: uncertain or lost. I2–I4 are broken; who "comes to you" is not said.
 - No gate bug in this key.
+
+## Review: HR1, HR2 (2026-12-23, an independent reviewer)
+
+**Pass 0 was blind for all 204 lines** (HR1 115, HR2 89): the reading was written to disk from the source file alone, before any annotated file, intro, this file or the German; the coordinator's points and `renderings.md` §17 were opened after it.
+
+`>` lines changed per pass: **HR1** 18 (fidelity), 1 (consistency), 3 (the Hebrew), 21 lines in all; **HR2** 17, 0, 5, 21 lines in all. Some 60 bullets of the apparatus were changed, most of them cut down to what the lines or the base say; three rows of comparison were dropped or reworded (B23 rests on a gap; S12 / Prov 27:1; D16).
+
+Notable changes:
+- A6,9 `תהיה שלם! לבך (נתון) להשכיח זאת מן הלב; מועיל לך. לֵךְ אחר לבך בהיותך` → `יהיה לבך שלם, להשכיח זאת מן הלב; מועיל לך ללכת אחר לבך בהיותך`: the division was the TLA's and left "useful for you" without a subject. Paatenemheb's copy lacks the whole passage from *wḏꜣ* on, not only these words, so it does not decide.
+- J9 `יעבור את ארונך` → `יעבור ארונך`: the coffin passes, the ba does not pass it.
+- J9-10 `מסור` → `מסור אתה`: the stative's person.
+- C11 `לא חדל שַׁאי` → `אין שַׁאי חדל` (*bw sḏm.n=f*); B19 `לא יונח` → `לא הונח` (*n sḏm.tw=f*).
+- B18 "works of the storehouses" → `לאוצרות`; B10 `ל־[…]ו` → `לאלה אשר לו […]`; J3 `אליהם` dropped (it is J4's `לפניהם`).
+- D3 `תארים אשר נהיו כדור` → `תֳּאָרִים אשר נהיו לדור`: "titles", "a ball".
+- B15 `מועמדים גופיהם` ("candidates") → `מעמידים את גופיהם`; B8 `משורר` ("poet") → `נגן`, as CB1 7,3; B21 `[החוזה]` ("the contract") → `[מי] [שחוזה]`.
+- S10–S11 `בצו האל, חורוס. תהיה חי; | טוב העניין` → `בצו־האל של חורוס. תהיה חי, | אשר טוב עניינו`: a genitive read as an apposition, and an epithet like *nfr ꜥḥꜥ.w* in S2.
+- S12 `אשר אינן באות` → `אשר לא יבואו` (*nn sḏm=f*); S7 the ka `עובר` → `עבר`, F8 `ממהרים` → `מיהרו` (statives).
+- F9–F10 `אומרים הם` → `אומרים`; `מאשר אני חוזה` ("than what I see") → `את אשר חזיתי`.
+- F10-11, F11 `זה שלי, | לבבי` → `הלבב | שלי` (the two words change places, and the note says so).
+- I3–I5 `אז יאמרו | [לך]: תהלל` → `… אליך" – יאמרו | [לך]. תהלל`: *kꜣ=tw* closes its quotation, as *ḫru̯=tw* in F9; I3-4 `נִתֵּן`.
+- H12 `כשכר` ("as beer") → `כְּשָׂכָר`; I10 `פניות` → `פָּנִיוּת`; L3-4 `יקראו לך` → `תִּיקָּרֵא`, because the caller is named (L4, "by Re").
+
+Open: G1, D1 *n* "of" or "to" the owner of the tomb; J3, J15 "eye"; S8–S9 whether "[the dead]?" belongs to "their names are forgotten"; F7 the second *r*; I2–I4 who comes; B22 `[spr]=[f]` may be "when he arrives".
+
+`../renderings.md` §17 rows to change: §17.6.3 `לֵךְ אחר לבך` (imperative; A6,9 has the infinitive), `יקראו לך` (not with a named caller: L3-4), add šmꜥ.w `נגן`; §17.3 ḥs / šmꜥ likewise. For the finalization: wꜥb-ꜥ.wj is `טהור־הזרועות` (BD 73, HR1) but `טהור־הידיים` in AT2 P5, P13; ẖzj is `עלוב` (KG, MR, PH, HR1) but `חלש` in CB1 7,12.
 
 ## Parallels index
