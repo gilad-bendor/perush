@@ -456,6 +456,9 @@ parallels table.
 | HR1 A6,3 | ok | `הזמר בַּנֵּבֶל` |
 | HR1 A6,3 | err | `הזמר בנבל` |
 | HR1 B2 | err | `הבל הבלים, תחת השמש` |
+| HR1 B4 | ok | `אָתוּם נח בְּמָאנוּ` |
+| CB2 v6,1 | ok | `ניתנת לו פת במאזניים` |
+| CB2 v6,2 | ok | `רצועת־עור, מוט־משא וסל` |
 | AT1 G7 | ok | `כמה רבים הם הדברים שאתה עושה; נסתרים הם מן הפנים, הוֹ האל` |
 | AT1 G7 | err | `מה רבו מעשיך` |
 | AT1 G8 | ok | `היחיד, אין אחר חוץ ממנו` |
@@ -1706,7 +1709,7 @@ the Amarna hymns of Huya (27 %), Meryra's second prayer (26 %), TA tomb Bouriant
   (which of the two is earlier: say it only from Davies or the line); ḏi̯ ꜥnḫ ḏ,t nḥḥ `נתון חיים לעד ולנצח`; nsw-bjt `מלך־הדרום־והצפון`; ꜥnḫ-m-Mꜣꜥ,t `החי על האמת` (NU8 96.9); nb-tꜣ.du `אדון שתי הארצות`; zꜣ-Rꜥw `בן־רַא`; nb-ḫꜥ.pl `אדון הכתרים` (LR3 61.3); ꜥꜣ-m-ꜥḥꜥ,w≡f `הגדול בימי חייו`; ḥm,t-nzw-wr,t `אשת־המלך הגדולה`; mri̯.t =f `אהובתו`; nb,t-tꜣ.du `גבירת שתי הארצות`; ꜥnḫ.t `החיה`; wḥm-ꜥnḫ `השב־לחיות`;
   nṯr-nfr `האל הטוב`; ḥz,y-n-nṯr-nfr `משובח האל הטוב`; ṯꜣ,y-ḫw-ḥr-wnm,j-nzw `נושא־המניפה לימין המלך`; jt(j)-nṯr `אבי־האל`; zẖꜣ,w-nzw-mꜣꜥ-mri̯≡f `סופר־המלך האמיתי, אהובו`; n kꜣ n X `לכָּא של X`; mꜣꜥ-ḫrw `אמיתי־הקול`; ḥꜣb-sd `חג־סֶד`.
 - grḥ (the scribe's stop between songs, TLA "Pause"): `הפסקה.` – a rubric, not a part of the song: one note, then always the same word; ḥw.t mḥ-N.t `הבית ה־N` (§6.1; LO3 C: the stanzas are "houses"); ḥꜣ~n~rʾ n=j `הלוואי ואהיה…` / `הלוואי` (corpus); the refrain nfr.wj wbn=k Rꜥ `מה יפה זריחתך, רַא` (CB1 11,8–12) and the hru̯.wj tjw litany (CB1 9,9–10,13): fix them at the first copy.
-- The harpers' opening `ḏd.n pꜣ ḥs(.w) m bn.t n.tj m tꜣ mꜥḥꜥ.t n Wsjr X mꜣꜥ-ḫrw` `אמר הזמר בַּנֵּבֶל, אשר בקבר של אוֹסִירִיס X אמיתי־הקול`.
+- The harpers' opening `ḏd.n pꜣ ḥs(.w) m bn.t n.tj m tꜣ mꜥḥꜥ.t n Wsjr X mꜣꜥ-ḫrw` `אמר הזמר בַּנֵּבֶל, אשר בבית־הקבורה של אוֹסִירִיס X אמיתי־הקול` (HR1: js is already `קבר`).
 
 ### 17.5 Reserved and gated (added; `LOVE`, `HARP`, `ATEN`, `RUN12` in `egypt_tools.py`)
 The gates of the tales (§11.4) and of the Instructions (§14.4) apply to every key of the run. New:
@@ -1725,6 +1728,10 @@ Each text's full list, with reasons: `## <KEY>` in its `project.md`. Binding for
 2. **LO2, LO3 (2026-12-23).** ḫtm "seal-ring" `חותם` [cognate: loanword, Song 8:6]; ꜥ.t-n.t-ḫt `גן־העצים`; bꜣq `שמן־בָּאק`; nb.t (N16,10, LO1 5,3) `סוכה`; ḥḏ-ẖ.t / ꜥḏ "fat" `חֵלֶב`; ḥnw.t of the goddess and of the sister `גבירה`; Nbw.t `הזהובה`, Nb.t-p.t `גבירת־השמים`; wḏ (the goddess) `ציווה … ל־`; jri̯ hrw m nfr `בילה את היום בטוב`;
    sfy `נער` of a young man whom women desire (by sense; `פעוט` stays for the child); rrw.t "lair" `מאורה`; ḫnms `רֵעַ`; sn "kiss" `נשק`; nh.t `שקמה`, kꜣ.w `פירות־שקמה`; ṯr.t `ערבה`; mss `כותונת`; pꜣq.t `מלמל`; sšr-nsw `שֵׁשׁ־המלך`; gmḥ `התבונן`, dwꜣ `הילל`, sqꜣi̯ `רומם`, ḥꜥi̯ `עלז`, wrr `גדל`, tfi̯ `קפץ`, jfd `נמלט`, zwꜣ `חלף`, sšwꜣ `הוקיר`, smj `הגיד`,
    ẖꜥm `ניגש` / tkn `קרב`; ršrš / wnf / ršw `שמח`, ꜥḏꜥḏ `רינן`, ṯḥḥ.wt `גילה`, ḫntš `חדה`, nhm `הריע`; qbb "calm" `רגוע`; wḏꜥ `שפט`; ḏr.t `דיה`; qꜣr `בריח`, ṯr `מנעול`; pnꜥ.t `מפתן`.
+3. **HR1, HR2, CB2 (2026-12-23).** **The tomb words:** ḥw.t `אחוזת־קבר` (a god's: `בית`; IP has the phrase for ḥꜣ.t), mꜥḥꜥ.t `בית־קבורה`, js `קבר`, ḥr.t `מתחם־קבר`, mr `פירמידה`, ꜥꜥ `כוך`, wḏ `אסטלה`, bḫn `טירה`, jm.j-wr.t `צד־המערב` / jmn.t(t) `המערב`. zbi̯ of generations `עבר` (Qoh 1:4's `הֹלֵךְ` is the apparatus's), mn `נשאר`, šfd `מגילה` (not `ספר`),
+   sr j:jy.t `הגיד מראש את הבאות`, dm / ḏm (a name) `הגה`, ṯꜣs `מימרה` / sḏd.w `אמרה` / ḫnw `ניב`, Ḏd.w `ג׳דו`. ꜣḫ, pl. always `אָחִים` ("brothers"), sꜥḥ `אציל` / `גוף חנוט`, ꜥḥꜥ.w `משך־ימים`, mnj `עגן` / `עגינה`, šꜣ.w `גורל` / the god `שַׁאי`.
+   **Fixed:** `עֲשֵׂה יום טוב`; `לֵךְ אחר לבך`; `דורות עוברים`, `ונוער בא אל מקומם`, `מאז ימי האל`; `עד בוא היום ההוא, שעוגנים בו`; `אין הולך אשר בא שוב`; `תן שפע על`; `אל ייעף לבך`; `שמן־קֶמְיוּ, שמן־הראשית`; `תקיץ בשלום`; `יקראו לך`; `יזכרו אותך`; `עם בוקר`; `הֱיֵה סופר`; `הכתב הוא הנותן שייזכר(ו)`; `הישמר לך מ־`.
+   **People and things:** jwꜥ `יורש`, ḥm-kꜣ `משרת־הכָּא`, sm `כוהן־הסֶם`, wꜥw `חייל`, ꜥr `עט`, sbꜣ.yt pl. `מוּסָרִים`, ḥmt `נחושת`, jwtn `קרקע`, tri̯ / swꜣš `הוקיר`, mki̯ `נצר`, ẖnẖn `ניגש`, bjꜣ "firmament" `כיפת־השמים`, ẖ.t "generation" `דור`, ḏꜣm `נוער`.
 
 ### 17.7 bn.t "harp"
 bn.t (the harp) = `נֵבֶל` ★ in the whole corpus from this run on: the harpers' songs are known in Hebrew by it, and `כינור` is the violin to a Modern Hebrew ear. The three older lines had `כינור` for bn.t, and one of them `נֶבֶל` for ḏꜣḏꜣ.t: exchanged (NH 14,2, IP 7,13, PI 134). Ps 33:2, 57:9 pair the two words; no contact.
