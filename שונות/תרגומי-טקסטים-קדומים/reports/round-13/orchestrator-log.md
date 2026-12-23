@@ -1,0 +1,25 @@
+# Round 13 – the orchestrator's log
+
+Parent session: `session_01UnH1L2yjtW59fc4hnZTRgj` (title `Round13: …`), branch `translation-round-13` (from `origin/main` beae508f).
+Started by the Round 12 session. Plan: `translation-program.md`, "Round 13".
+
+| Run | Texts | Child session | Branch | Started | State |
+|---|---|---|---|---|---|
+| 1 (SU6) | Lagaš: Nanše A, Ḫendursaĝa A, Gudea's statues, the Pre-Sargonic inscriptions | | `translation-round-13-run-1` | | |
+| 2 (AK5) | Akkadian wisdom and humour, the Divine Love Lyrics | | `translation-round-13-run-2` | | |
+| 3 (PA1) | the Dhammapada | | `translation-round-13-run-3` | | |
+| 4 (AK6) | the royal inscriptions of the kings of Akkade | | `translation-round-13-run-4` | | |
+| 5 (EG6) | the Late Egyptian tales, Kadesh, the letter of Hori | | `translation-round-13-run-5` | | |
+| 6 (PR1) | the Ācārāṅga, Book I | | `translation-round-13-run-6` | | |
+
+No run of this round waits for the user's approval (`translation-program.md`, "The decisions on large texts": none is listed there).
+
+## The user's instructions in force (their typed turns of 2026-12-22, checked by this session with `search_sessions`)
+- Round 10 session, 19:30 UTC: the special schedule "should be kept untill I say otherwise - even into Round11 (Claude has double-usage and also a free-reset)"; 20:16 UTC: "Ignore the weekly limit warning: take it to the end."
+- The reason, 04:26 UTC: "Anthropic offers x2 on the 5-hours limit until Jan-4. Also, I have a "Full Reset" one-time action … expiring Dec-25. So only until I use the full-reset, I want to utilize my limits."
+- Read as: `allowed` and any `allowed_warning` go on; `rejected` waits for its reset (the weekly one: tell the user once); `isUsingOverage: true` stops at once. At most three agents over the whole tree.
+- **It ends** at the user's word; without one, once 25 December is over in Israel, or once the weekly limit shows that the reset was used: then back to the time ranges of §5.1. The Round 12 session asked them; no answer yet at 21:10 UTC on 23 December.
+
+## Log
+- 2026-12-23 21:05 UTC: the round started; quota: weekly `allowed_warning` (reset 28 December 07:00 UTC), no overage. The hourly watchdog created (`25 * * * *`, "Round13 watchdog", `trig_01CdQ5qG1pPPXyKe5d1uAPCV`). Bases probed: SuttaCentral's bilara-data, CDLI, SEAL, GRETIL answer; ETCSL's site does not (both hymns of run 1 are in the OTA zip, which was fetched); ORACC, CAB, web.archive.org, zora, sabaweb, edizionicafoscari do not.
+- Order of launch: 1, 2, 5 (the long ones, three corpora); then 3, 4, 6 – 4 after 1 where possible (it takes 1's royal formulas), 6 after 3 (it takes 3's Buddhist terms for the shared Indian vocabulary).
