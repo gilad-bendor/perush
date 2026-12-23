@@ -107,7 +107,7 @@ TRAPS_I = {
     'כלה': ('*e₂-gi₄-a* (כַּלָּה; unvocalized "finished")', r'gi₄-a'),
     'אלי': ('*diĝir* "my god" (אֵלִי; unvocalized "to me")', r'diĝir-(ĝu₁₀|ĝa₂)'),
     'אלך': ('*diĝir-zu* (אֵלְךָ; unvocalized "I shall go")', r'diĝir-z'),
-    'שמים': ('*ĝar* (שָׂמִים; unvocalized "heaven")', r'(^|\s)\S*ĝa₂-ĝa₂\S*'),
+    'שמים': ('*ĝar* (שָׂמִים; unvocalized "heaven")', r'^(?!.*(?:^|\s)an(?:-|\s|$)).*ĝa₂-ĝa₂'),
     'מס': ('the *meš₃* tree (מֵס; unvocalized "tax")', r'meš₃'),
 }
 # *mussa* "son-in-law, brother-in-law" = `חתן` (the proverbs); the plain word, never around the gate
@@ -116,9 +116,12 @@ for _k in list(nw.RESERVED):
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'mussa']
     if _k == B + P + r'בור' + E:   # *kislaḫ* "fallow ground" = `אדמת־בור` (DIP B22)
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'kislaḫ']
+    if _k == r'קטרת|קטורת':   # *na-izi* (Lugalbanda; IDA 147, 196)
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'na-izi']
 
+# *(u₃-)sumun₂* "wild cow" = `פרת־הבר` (IDA 20) is not the Euphrates;
 # *bappir* "beer-bread" = `לחם־השכר` (DIB 8) is not drunkenness
-_RM = {k: v + [r'bappir'] if '|שיכור|' in k else v for k, v in mt.RESERVED_M.items()}
+_RM = {k: v + [r'bappir'] if '|שיכור|' in k else v + [r'u₃-sumun₂|sumun₂|immal₂'] if '(פרת|' in k else v for k, v in mt.RESERVED_M.items()}
 for _k in KEYS:
     nw.RESERVED_KEY[_k] = dict(mt._RC) | _RM | RESERVED_I
     nw.TRAPS_KEY[_k] = dict(ct.TRAPS_C) | mt.TRAPS_M | TRAPS_I
