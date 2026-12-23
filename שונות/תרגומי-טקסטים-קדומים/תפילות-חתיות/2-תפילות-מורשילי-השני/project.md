@@ -14,7 +14,7 @@ TLHdig 0.3 (`../../sources/TLHdig/CTH-<n>/`).
 ## Progress
 - AR whole (1:1–1:170, 2:1–2:43, 3:1–3:7, 4:1–4:38; 258 entries) and its intro file drafted by Round 10 run 4 translator 3 (2026-12-22). `verify AR --strict`: 0 problems. Not reviewed yet.
 - TL whole (1–63) and its intro file drafted by the same translator (2026-12-22). `verify TL --strict`: 0 problems. Not reviewed yet.
-- PP whole (1:1–1:148, 2:1–2:184, 3:1–3:40, 4:1–4:123, 5:1–8:12; 533 entries), MP whole (1–57) and GA whole (1:1–3:2; 65 entries), with their intro files, drafted by Round 10 run 4 translator 4 (2026-12-22). `verify PP MP GA --strict`: 0 problems; `check_bible_quotes.py` on the six files: 0 problems. Not reviewed yet.
+- PP whole (1:1–1:148, 2:1–2:184, 3:1–3:40, 4:1–4:123, 5:1–8:12; 533 entries; 3:28, which `hpm2md.py` had dropped, added 2026-12-23), MP whole (1–57) and GA whole (1:1–3:2; 65 entries), with their intro files, drafted by Round 10 run 4 translator 4 (2026-12-22). `verify PP MP GA --strict`: 0 problems; `check_bible_quotes.py` on the six files: 0 problems. Not reviewed yet.
 
 ## Proposals
 

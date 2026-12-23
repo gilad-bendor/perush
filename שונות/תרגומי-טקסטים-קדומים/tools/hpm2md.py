@@ -181,15 +181,17 @@ def parse_besrit(out):
         body = t[t.find("<!-- Textteil-Zelle -->"):]
         for row in re.findall(r"<tr>(.*?)</tr>", body, re.S):
             kn = re.search(r'<div\s+class="AOKolonNr">\s*([^<]*?)\s*</div>', row)
-            ex = re.search(r'<div\s+class="AOExemplar">(.*?)</div>', row, re.S)
-            tl = re.search(r'<div\s+(?:id=\'master\'\s+)?class="AOTextline-Hit">(.*?)</div>', row, re.S)
+            # HPM leaves the siglum's class empty in some rows and calls the text cell "STD" in others (378.3 [28], 374 [1])
+            ex = re.search(r'<div\s+class="(?:AOExemplar)?">(.*?)</div>', row, re.S)
+            tl = re.search(r'<div\s+(?:id=\'master\'\s+)?class="(?:AOTextline-Hit|STD)">(.*?)</div>', row, re.S)
             if not ex or not tl:
                 continue
-            sig = clean_frag(ex.group(1), "B")
+            new = kn and kn.group(1).strip() and not (clauses and clauses[-1]["n"] == kn.group(1).strip()
+                                                      and clauses[-1]["sec"] == prg)
+            sig = clean_frag(ex.group(1), "B") or ("--" if new else "?")  # no siglum: the composite is the clause's first row
             lab = re.search(r'<span class="AO-LineNrExpl">(.*?)</span>', tl.group(1), re.S)
             text = clean_frag(tl.group(1), "B")
-            if kn and kn.group(1).strip() and not (clauses and clauses[-1]["n"] == kn.group(1).strip()
-                                                   and clauses[-1]["sec"] == prg):
+            if new:
                 clauses.append({"n": kn.group(1).strip(), "sec": prg, "hl": "", "master": text if sig == "--" else "",
                                 "words": [], "mss": [], "tr": "", "trlang": meta.get("lg", "")})
                 if sig != "--":

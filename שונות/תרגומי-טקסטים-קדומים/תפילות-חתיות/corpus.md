@@ -13,11 +13,11 @@ plus the law, ritual and myth corpora's Hittite tables. Translator brief: `trans
 | `1-התפילות-לאלי-השמש/` | ST | Prayer to the Sun-goddess of the Earth (CTH 371.1–2) | 101 |
 | | SH | Hymn and prayer to the Sun-god (CTH 372) | 211 |
 | | KZ | Kantuzili's prayer (CTH 373) | 103 |
-| | KP | A king's prayer to the Sun-god (CTH 374) | 113 |
+| | KP | A king's prayer to the Sun-god (CTH 374) | 114 |
 | | AA | Arnuwanda I and Ašmunikal on the Kaška (CTH 375.1–17) | 256 |
 | `2-תפילות-מורשילי-השני/` | AR | Muršili II to the Sun-goddess of Arinna (CTH 376.1–4) | 258 |
 | | TL | Muršili II to Telipinu (CTH 377) | 63 |
-| | PP | The Plague Prayers (CTH 378.1–8) | 533 |
+| | PP | The Plague Prayers (CTH 378.1–8) | 534 |
 | | MP | A prayer of Muršili II (CTH 379) | 57 |
 | | GA | The prayers for Gaššuliyawiya (CTH 380.1–3) | 65 |
 | `3-תפילות-המלוכה-המאוחרות/` | MW | Muwatalli II to the assembly of the gods (CTH 381) | 293 |
@@ -26,7 +26,7 @@ plus the law, ritual and myth corpora's Hittite tables. Translator brief: `trans
 | | PD | Puduḫepa (CTH 384.1–3) | 190 |
 | | UT | Muršili III / Urḫi-Teššub (CTH 387.1) | 112 |
 
-2,708 entries (HPM's 2,638 clauses, plus the clauses HPM numbers twice, labelled `b`). **Scope rule (the coordinator,
+2,710 entries (HPM's 2,640 clauses, plus the clauses HPM numbers twice, labelled `b`). **Scope rule (the coordinator,
 2026-12-21):** every HPM edition of the three plan rows is taken, the small parallel editions included (CTH 375.2–17,
 376.2–4, 378.5–8, 380.2–3, 383.2, 384.2–3: 2–43 clauses each, 0–43 % heavily damaged), as parts of their composition's
 KEY, as Ḫedammu's fragments were: they are versions of the same prayers, and they cost little once the main text's Hebrew

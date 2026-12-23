@@ -15,7 +15,7 @@ TLHdig 0.3 (`../../sources/TLHdig/CTH-<n>/`).
 - SH 1–119 drafted by Round 10 run 4 translator 1 (stopped by the quota); SH 120–211, the SH intro file and the SH notes' prose revision by translator 2 (2026-12-22). `verify SH --strict`: 0 problems.
 - ST whole (1:1–1:90, 2:1–2:11) and its intro file drafted by translator 2 (2026-12-22). `verify ST --strict`: 0 problems.
 - KZ whole (1–103) and its intro file drafted by translator 2 (2026-12-22). `verify KZ --strict`: 0 problems. Not reviewed yet.
-- KP whole (2–114) and its intro file drafted by translator 2 (2026-12-22). `verify KP --strict`: 0 problems.
+- KP whole (2–114; clause 1, which `hpm2md.py` had dropped, added 2026-12-23) and its intro file drafted by translator 2 (2026-12-22). `verify KP --strict`: 0 problems.
 - AA whole (1:1–1:92 and the parallel editions 2:1–17:5, 256 entries) and its intro file drafted by translator 2 (2026-12-22). `verify AA --strict`: 0 problems. The four gate escapes of SH removed after the coordinator's gate fixes.
 
 ## Proposals

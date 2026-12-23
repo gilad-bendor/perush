@@ -100,3 +100,10 @@ I read every changed `>` line against its old form. **Not checked:** no independ
    {MUNUS}ENSI `מגידה`; TUDITTUM `סיכה`; *wellu-* `הַכַּר`; *šarā dā-* `הרים`; *karš-* of a tree `כרת`. The line there about the canon's *ni₂ te-en* `הצטנן` (Round 10) is superseded.
 5. The layout modules' source checksums are stale for every rebuilt `translation*.rtl.md`.
 6. I ran one read-only git command by mistake (`git check-ignore` on a SEAL file) before the first edit; it changed nothing. No other git command was run.
+
+## E. The lead, after the batch (2026-12-23)
+- The 103 changed lines read one by one against their old forms and accepted, the four judgement calls of D 2 included.
+- D 1 settled: `tools/hpm2md.py` reads both kinds of row now (a cell without a class; the class `STD`); tested on six editions. The two dropped clauses are translated: **PP 3:28**
+  `[…] אֶל ארצות האויב שַׁגְּרוּ!` (as 1:140) and **KP 1** `[… השתחוויתי].`; the prayers now hold 2,710 entries. `sources/HPM/GEBET--CTH-378.3` and `--CTH-374` replaced by the repaired output; the other editions were not parsed again
+  (their numbering has no gap that loses a translated clause). `hittite_tools.py verify --strict`: 52 keys, 0 problems; selftest 93 lines, 0 failures. No independent reader has seen the two clauses.
+- D 3 (*silim-eš₂ dug₄*, *suḫ*) left as it is, recorded.
