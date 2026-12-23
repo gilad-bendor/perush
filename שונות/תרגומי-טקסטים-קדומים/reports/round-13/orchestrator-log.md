@@ -5,11 +5,11 @@ Started by the Round 12 session. Plan: `translation-program.md`, "Round 13".
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (SU6) | Lagaš: Nanše A, Ḫendursaĝa A, Gudea's statues, the Pre-Sargonic inscriptions | | `translation-round-13-run-1` | | |
-| 2 (AK5) | Akkadian wisdom and humour, the Divine Love Lyrics | | `translation-round-13-run-2` | | |
+| 1 (SU6) | Lagaš: Nanše A, Ḫendursaĝa A, Gudea's statues, the Pre-Sargonic inscriptions | `session_01UnH1L4Jbz5PbXpZYn5UWFn` | `translation-round-13-run-1` | 2026-12-23 21:08 UTC | launched |
+| 2 (AK5) | Akkadian wisdom and humour, the Divine Love Lyrics | `session_01UnH1L3zEScme584tuVz62K` | `translation-round-13-run-2` | 2026-12-23 21:08 UTC | launched |
 | 3 (PA1) | the Dhammapada | | `translation-round-13-run-3` | | |
 | 4 (AK6) | the royal inscriptions of the kings of Akkade | | `translation-round-13-run-4` | | |
-| 5 (EG6) | the Late Egyptian tales, Kadesh, the letter of Hori | | `translation-round-13-run-5` | | |
+| 5 (EG6) | the Late Egyptian tales, Kadesh, the letter of Hori | `session_01UnH1L4PVAqGUzNwD41nWKs` | `translation-round-13-run-5` | 2026-12-23 21:08 UTC | launched |
 | 6 (PR1) | the Ācārāṅga, Book I | | `translation-round-13-run-6` | | |
 
 No run of this round waits for the user's approval (`translation-program.md`, "The decisions on large texts": none is listed there).
@@ -23,3 +23,4 @@ No run of this round waits for the user's approval (`translation-program.md`, "T
 ## Log
 - 2026-12-23 21:05 UTC: the round started; quota: weekly `allowed_warning` (reset 28 December 07:00 UTC), no overage. The hourly watchdog created (`25 * * * *`, "Round13 watchdog", `trig_01CdQ5qG1pPPXyKe5d1uAPCV`). Bases probed: SuttaCentral's bilara-data, CDLI, SEAL, GRETIL answer; ETCSL's site does not (both hymns of run 1 are in the OTA zip, which was fetched); ORACC, CAB, web.archive.org, zora, sabaweb, edizionicafoscari do not.
 - Order of launch: 1, 2, 5 (the long ones, three corpora); then 3, 4, 6 – 4 after 1 where possible (it takes 1's royal formulas), 6 after 3 (it takes 3's Buddhist terms for the shared Indian vocabulary).
+- 2026-12-23 21:08 UTC: runs 1, 2, 5 launched, one agent each. The prompts of runs 3, 4, 6 take the same common part (rules 1–4 with the waived ranges; "what paid"): read it in the first event of any of the three, or build it from `reports/child-prompt-template.md`.
