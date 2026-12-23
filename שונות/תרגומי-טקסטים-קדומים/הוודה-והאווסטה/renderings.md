@@ -1406,4 +1406,6 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   **GRETIL and TITUS share slips** (one e-text behind both): DCS, Hume and the commentary's lemmata catch them. Tool: `כְּפָר` "village" is licensed by *grāma*.
 - **CHU2 (T1; merged 2026-12-23).** The frames of the fivefold and sevenfold chant and of the ten melodies as in its notes (`מי שיודע כך את X הזאת, ארוגה בY –`); *svara* / *ūṣman* / *sparśa* `קולות (התנועות)` / `נשיפות (השורקים)` / `מגעים (הסותמים)`; *megha* / *abhra* `עב` / `ענן`; *dharmaskandha* `ענפי המשפט`; the melodies transcribed
   (*gāyatra* `הגָּאיַטְרָה`), the verses *śakvaryaḥ*, *revatyaḥ* `פסוקי הX`; *majjan* `מוח־העצם`. Base slips: 2.3.2a (*varṣati hāsmai* missing), 2.2.3a.
+- **CHU3 (T1; merged 2026-12-23).** The honey (3.1–3.5), the nectars (3.6–3.10), the openings (3.13), the refuges (3.15), the quarters (3.18) as in its notes. *tajjalān* transcribed `"טַגַּ'לָאן"` (the crux in the note); *kośa* `ארגז`; *pāda* `רבע`; *caturthaḥ pādaḥ* `רבע אחד מארבעת רבעיו`; *amṛta* `אלמוות` (the nectar too); *śrī* `תפארת`; *upa-√tap* `הציק`.
+  Base slips: 3.11.2a *nimumloca*, 3.11.6b (doubled), 3.12.9c *pūrṇām*. The lineage 3.11.4 (= 8.15.1): `בְּרַהְמָא`, then `בְּרַהְמַן`.
 
