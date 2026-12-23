@@ -10,7 +10,7 @@ Started by the Round 10 session. Plan: `translation-program.md`, "Round 11".
 | 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | `session_01UnH1L4UTpSSJKNnrcXmjCa` | `translation-round-11-run-3` | 2026-12-22 22:51 UTC | **done** 2026-12-23 06:59 UTC (four projects, 1,315 lines, every text independently reviewed – 221 lines changed; report `run-3.md`, commit 3aa9bfb1); archived |
 | 4 (HI3) | the Hittite rites of kingship and the dead | `session_01UnH1L5NJFuygMJGsWVFWaT` | `translation-round-11-run-4` | 2026-12-23 03:30 UTC | running, 1 agent |
 | 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | `session_01UnH1L27qXirNgUgpSmozHC` | `translation-round-11-run-5` | 2026-12-23 07:00 UTC | running, 1 agent |
-| 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | `session_01UnH1L5uZhcyirmgc3pVsoc` | `translation-round-11-run-6` | 2026-12-23 06:31 UTC | running, 1 agent |
+| 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | `session_01UnH1L5uZhcyirmgc3pVsoc` | `translation-round-11-run-6` | 2026-12-23 06:31 UTC | **done** 2026-12-23 08:51 UTC (the Zhouyi whole, 1,340 clauses; twelve bronzes, 468; every line independently reviewed, the bronzes twice; the new corpus `סין-של-תקופת-הברונזה/`; report `run-6.md`, commit e5e742c9); archived |
 
 No run of this round waits for the user's approval.
 
@@ -38,3 +38,5 @@ No run of this round waits for the user's approval.
 - 2026-12-23 06:31 UTC: `main` (82b25fc6) merged by hand (`history.md`, `tools.md`: both additions kept); run 6 launched.
 - 2026-12-23 06:59 UTC: run 3 done; no question that blocks; its twelve splits are for the finalization. Run 5 (UP3, the Chāndogya) takes the slot.
 - 2026-12-23 07:00 UTC: run 5 launched: all six runs are launched.
+- 2026-12-23 07:25, 08:25 UTC: check-ins – runs 4, 5, 6 working.
+- 2026-12-23 08:51 UTC: run 6 done; no question for the user, no split to change. Run 5 raised to 2 agents. A 5-hour `allowed_warning` (reset 10:20 UTC): the harmonization batches start after the reset. `check_bible_quotes.py` now reads a book name with a maqaf (tested; the whole folder: 0 problems). The finalization planned: `finalization-plan.md`.
