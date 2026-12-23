@@ -167,3 +167,78 @@ English for DB and Starr 1983 is not reachable: the reading is ours.
 DB asks for good signs in its first half (21, 70) and against the client in its second (74–76, 129): "true, not good" holds for DA and must not be said of DB.
 
 **2026-12-22 harmonization (after Round 10):** *tāḫāzu* `מלחמה` (was `מערכה`): ISL.i33, ISL.ii26, HM.i17, DA.62; *tamḫāru* `מערכה` (was `עימות`): AGA.iii7, AGA.iii11 (and the heading and the intro's quotation), PG.v18'. *unnīnu* `שוועה` is now every Akkadian corpus's.
+
+## 7. The Standard Babylonian prayers and hymns (Round 12 run 5, eBL; projects 6–11)
+Fixed 2026-12-23 by the coordinator **before the first line**, after reading every line of the texts in Akkadian. §1–§6 bind; the
+wisdom corpus's personal religion (its §2, §3) and Maqlû's rite (`../כשפים-ולחשים/renderings.md` §3) come next. eBL writes `h` for ḫ.
+Rows marked *(draft)* are "look for". A fixed string is changed only at its first copy, with a reason in Proposals, and then everywhere.
+
+### 7.1 Names (★ = vocalized at every occurrence; the others at the first occurrence in each text)
+| Source | Hebrew |
+|---|---|
+| Nabû ★; Tašmētu; Zarpānītu; Marduk; Asalluḫi; Šazu; Enbilulu | נָבוּ; תַּשְׁמֵתוּ; צַרְפָּנִיתוּ; מַרְדּוּךְ; אֲסַלּוּחִי; שָׁזוּ; אֶנְבִּילוּלוּ |
+| Gula ★; Bau / Baba ★; Ninkarrak; Nintinugga; Ninsun; Nanše; Ninigizibarra; Ninmadiriga | גּוּלָה; בָּאוּ; נִינְכַּרַּכּ; נִינְתִּינוּגָּה; נִינְסוּן; נַנְשֶׁה; נִינִיגִיזִיבַּרָּה; נִינְמַדִירִיגָּה |
+| Ea; Enlilbanda; Nudimmud; Ninšīku; Damkina; Damgalnuna; Damkianna | אֵאָה; אֶנְלִילְבַּנְדָּה; נוּדִימּוּד; נִנְשִׁיכּוּ; דַּמְכִּינָה; דַּמְגַּלְנוּנָה; דַּמְכִּיאַנָּה |
+| Ellil / Enlil; Ninlil; Ninmaḫ; Bēlet-ilī; Mami ★; Namma; Aya ★; Bunene; Šāla ★; Šalaš | אֶנְלִיל; נִינְלִיל; נִינְמַח; בֵּלֶת־אִילִי; מָמִי; נַמָּה; אַיָּה; בּוּנֶנֶה; שָׁלָה; שָׁלַשׁ |
+| Ninurta; Ningirsu; Utaʾulu; Zababa; Pabilsag; Panigara; Ninazu; Lugalbanda; Palil; Erra ★; Girra ★; Nusku; Dagan ★; Tišpak; Ḫaniš; Ištaran; Laḫmu | נִינוּרְתָּה; נִינְגִּירְסוּ; אוּתַאוּלוּ; זַבַּבָּה; פָּבִּילְסַג; פָּנִיגַרָה; נִינַאזוּ; לוּגַלְבַּנְדָּה; פָּלִיל; אֶרָּה; גִּירָּה; נוּסְכּוּ; דָּגָן; תִּישְׁפַּךְ; חָנִישׁ; אִישְׁתַּרָן; לַחְמוּ |
+| Inninna / Inninni; Irnina / Irnini; Gušea; Telītu | אִינִינָּה; אִירְנִינָה; גּוּשֵׁאָה (= Agušaya, a note); הַמְיֻמֶּנֶת (an epithet, not a name) |
+| Namraṣīt (Sîn, "bright of rising"); Nannaru as a name | נַמְרַצִּית; נַנָּר |
+| Babylon; Nippur; Sippar; Borsippa; Uruk; Ur ★; Eridu; Kiš ★; Akkad; Assur; Dilbat; Badtibira | בָּבֶל; נִיפּוּר; סִיפַּר; בּוֹרְסִיפָּה; אוּרוּךְ; אוּר; אֶרִידוּ; כִּישׁ; אַכַּד; אַשּׁוּר; דִּלְבַּת; בַּד־טִיבִּירָה |
+| Ekur; Esagil; Ezida; Ešarra; Eanna; Ebabbar(ra); Ešumeša; Eninnu; Duku; Duranki; Ḫursagkalamma; the Apsû | אֵכּוּר; אֵסַגִּיל; אֵזִידָה; אֵשַׁרָּה; אֵאַנָּה; אֵבַּבַּר; אֵשׁוּמֶשָׁה; אֵנִינּוּ; דּוּכּוּ; דּוּרַנְקִי; חֻרְסַגְקָלַמָּה; הָאַפְּסוּ |
+| Other temples and Sumerian names | `אֵ…` + the reading, by the vowels eBL gives; hyphen as a maqaf where it helps; the meaning in a note only if eBL's note or a corpus of the folder gives it |
+| Assurbanipal; Šamaš-šumu-ukīn; Šarru-kīn (Sargon II: the king who fears the eclipse, SA1a) | אַשּׁוּר־בָּנִי־אַפְלִי; שַׁמַשׁ־שׁוּם־אוּכִּין; סַרְגּוֹן [cognate name, Isa 20:1] |
+| Months: Šabāṭu; Abu; Araḫsamnu | שְׁבָט [cognate]; אָב; מַרְחֶשְׁוָן |
+
+### 7.2 The fixed strings of the prayers (`FORMULAS_S` in `hymn_tools.py`; `formulas` counts every copy)
+Unvocalized here as in a line, but for the ★ words. Feminine and masculine copies differ only in the ending.
+| Akkadian | Hebrew |
+|---|---|
+| EN₂ (at the opening) | `קסם. …` (Maqlû) |
+| KA.INIM.MA ŠU.IL₂.LA₂ X.KAM | `נוסח: נשיאת־יד לX.` – *šu-il₂-la₂* "hand-lifting" = *nīš qāti* `נשיאת יד` |
+| DU₃.DU₃.BI / KID₃.KID₃.BI | `מעשהו: …` |
+| *anāku annanna mār annanna, ša ilšu annanna ištaršu annannītu* | `אני, פלוני בן פלוני, שֶׁאֵלוֹ פלוני, שֶׁאֵלָתוֹ פלונית,` (Maqlû; a woman: `פלונית בת פלוני`); *mār ilīšu* `בן אֵלוֹ`; *arad pāliḫka* `עבדך היָרֵא אותך` |
+| *ina lumun attalî Sîn ša ina araḫ X ūmu Y iššakna* | `מפני רוע ליקוי סִין אשר בחודש X, ביום הY, הושם,` |
+| *(ina) lumun idāti ittāti lemnēti lā ṭābāti* | `מפני רוע סימנים ואותות רעים, לא טובים,` – *idātu* `סימנים`, *ittu* `אות` [cognate]: two words, against Maqlû VII 118 `אותות, אותות` (a split for the lead) |
+| *ša ina ēkallīya u mātīya ibšâ* | `אשר בהיכלי ובארצי היו` |
+| *palḫākū-ma adrāku u šutādurāku* | `פוחד אני, חרד אני ואחוז־חרדה אני` |
+| *lumunšu yâši u bītīya ai iṭḫâ ai isniq ai iqriba ai ikšudanni* | `רועו אליי ואל ביתי – אל ייגש, אל יגיע, אל יקרב, אל ישיגני!` |
+| *alsīki bēltī izizzīm-ma šimî yâti* | `צעקתי אלייך, גבירתי; עמדי לי ושמעי אותי!` (*šasû* `צעק`; `קרא` is *nabû*'s) |
+| *ešʾēki asḫurki kīma sissikti ilīya u ištarīya sissiktaki aṣbat* | `ביקשתיך, פניתי אלייך; ככנף בגד אֵלִי ואֵלָתִי בכנף בגדך אחזתי;` |
+| *aššu dīna dânu purussâ parāsu* | `כי לדון דין, להכריע הכרעה,` |
+| *aššu bulluṭu u šullumu bašû ittīki* | `כי להחיות ולהשלים – עמך,` |
+| *aššu eṭēra gamāla u šūzuba tīdî* | `כי לחלץ, לחמול ולהציל – את יודעת;` |
+| *ina maʾdūti kakkabī šamāmī* | `בין כוכבי השמים הרבים` |
+| *bēltu kâši atkalki ibšâki uznāya* | `גבירה, בך בטחתי, לך אוזניי;` |
+| *lušpurki ana ilīya zenî ištarīya zenīti* | `אשלח אותך אל אֵלִי המתאנף, אל אֵלָתִי המתאנפת,` (*zenû* `אנף`, Maqlû, the Šamaš hymn) |
+| *il ālīya ša šabsū-ma kamlu ittīya* | `אל עירי אשר כועס ורוגז עמי` (*šabāsu* `כעס`, *kamālu* `רגז`) |
+| *ilī šabsu litūra ištarī zenītu lissaḫra* | `אֵלִי הכועס ישוב, אֵלָתִי המתאנפת תפנה אליי;` |
+| *ša īziza linūḫa ša īguga lippašra* | `אשר זעם – ינוח, אשר קצף – יתפייס;` |
+| *aggu libbaka linūḫa kabattaka lippašra* | `לבך הקוצף ינוח, כְּבֵדְךָ יתפייס` (*pašāru* of a god `התפייס`) |
+| *ina amāt qibītīki ṣīrti ša ina Ēkur šurbât* | `בדבר אמירתך הנשגבת, המרוממת באכור,` |
+| *u annīki kīni ša lā innennû* | `ובהֵן הנאמן שלך, אשר לא יוחלף` (*annu* "yes" `הֵן` ★; *enû* N `הוחלף`) |
+| *ina qibītīka ṣīrti ša lā uttakkaru* | `באמירתך הנשגבת, אשר לא תומר` (*nakāru* Dt `הומר`) |
+| *ṣābitat abbūt enši; abbūtī ṣabtī qibî dameqtī* | `אוחזת באבהות החלש; אחזי באבהותי, אמרי את חסדי!` (wisdom) |
+| *ṣulūlki rapšu tayyarātūki kabtātu libšânim-ma* | `צילך הרחב, שיבות־רחמייך הנכבדות – יהיו לי,` *(draft)* |
+| *gimil dumqi u balāṭi elīya šuknī-ma* | `חמלת חסד וחיים שימי עליי,` |
+| *leqê unnīnīya; šimê teslītī; mugur supêya* | `קחי את שוועותיי; שמעי את תחנוני; התרצי לתחינתי` |
+| *kīniš naplisannī-ma* | `בנאמנות הביטי בי` |
+| *dīnī dīn purussâya purus alaktī limad* | `את דיני דון, את הכרעתי הכרע, את הליכתי למד!` |
+| *nīš qātīya muḫur* | `את נשיאת ידי קבל` |
+| *adi mati bēltī* | `עד מתי, גבירתי,` |
+| *narbîka lušāpi dalīlīka ludlul* | `את גדולתך אגלה, את תפארתך אפאר!` (Maqlû, byte for byte) |
+| *šamû liḫdûki apsû lirīški* (SS1: *erṣetu lirīška*) | `השמים ישמחו בך, האפסו יגיל בך` (`הארץ תגיל בך`) – *ḫadû* `שמח`, *riāšu* / *rīštu* `גיל`, as all corpora; so Ps 96:11 stands beside it by itself: a finding, in the note |
+| *ilū ša kiššati likrubūki; ilū rabûtu libbaki liṭibbū* | `אֵלֵי הכול יברכוך, האלים הגדולים – את לבך ייטיבו` |
+| *kittu lizziz ina imittīya mīšaru lizziz ina šumēlīya* | `האמת תעמוד לימיני, המישרים יעמדו לשמאלי` |
+| *lubluṭ lušlim-ma* | `אחיה, אשלם,` |
+| *kišpū ruḫû rusû upšāšû (lemnūtu)* | `כשפים, ריר, כבל, מזימות (רעות)` (Maqlû) |
+| the rite: *ana maḫar X ašar šēpu parsat ūra tašabbiṭ mê ellūti tasallaḫ* | `לפני X, במקום שהרגל גזורה ממנו, את הגג תטאטא, מים טהורים תזה,` |
+| *nignak burāši tašakkan; miḫḫa tanaqqī; šipta annīta šalāšīšu tamannū-ma tuškên* | `מקטרת ברוש תשים; מִיחוּ תנסך; את הקסם הזה שלוש פעמים תמנה, ותשתחווה` (*miḫḫu*, a beer, transcribed) |
+| ESM: *šumka X … zikirka Marūtuk-ma* | `שמך X … זִכרך – מרדוך.` – *šumu* `שם`, *zikru* `זכר` [cognate], side by side as in Exod 3:15 (a note only) |
+| EB 82–85 *ikarrabū ana Marūtuk* | `… מברכים את מרדוך` · QN *mamman ul ileʾʾi* `איש לא יוכל` · BG *… anākū-ma* `… – אני!` *(draft)* |
+
+### 7.3 Words these texts will meet (drafts; `prec` and the data files show more)
+*qibītu* `אמירה`, *amātu* `דבר`, *zikru* "utterance" `מאמר` / "name, mention" `זכר`; *šurbû* `מרומם`, *ṣīru* `נשגב`, *šaqû* `גבוה`, *gitmālu* `מושלם` (`תמים` never), *gašru* `כביר`, *dannu* `חזק`, *šūpû* `רב־יפעה`,
+*kanūtu* / *kunnû* `מטופח`, *muttallu* (fix at the first copy); *etellu* `נגיד`, *rubû* `נשיא` (wisdom; `שר` is *šarru*'s false friend), *malku* `נסיך`, *massû* `מנהיג`, *apkallu* `חכם`; *tašmû*, *magāru*, *salīmu*: `היענות`, `ריצוי`, `השלמה` (`שלום` is
+*šulmu*'s); *egerrû* `קול־מקרה`; *bāštu* `הדר`, *dūtu* `און`; *šēdu* / *lamassu* `רוח־מגן` / `אֵלַת־מגן`; *šubarrû* `פטור`; *šēṭu*, *egû*, *ḫaṭû* as §2; *eʾiltu* `חוב`; *bulluṭu* `החיה`; *asû* / *asâtu* `רופא(ה)`; *šīmtu* `גורל`, *gišḫurru* / *uṣurtu*
+`צורה`; *markasu* `מוסרה` (Enūma eliš); *ḫamāmu* (of the *parṣu*) `אסף`; *abūbu* `מבול`; *kippatu* `חוג`; *ikkaru* `איכר`; *ṣerretu* `רסן`; *dadmū* `יישובים`; *baʾūlātu* `נתינים`; *apâtu* `הרבים`; *šārtu* / *šillatu*, *gullulu* `פשע`; the self-praise of a goddess in feminine.
+**Reserved, as §4**, and it will be tempting here: no `צדק`, `ישועה`, `מושיע`, `סלח`, `מזמור`, `תמים`, `כבוד`, `עולם`, `תורה`; *mīšaru* `מישרים`, *kittu* `אמת`; the healer Gula is `רופאה`, "her hands' work" is never `ברא`.

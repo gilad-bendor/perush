@@ -1,0 +1,27 @@
+# Reviewer brief: Round 12 run 5, the Standard Babylonian hymns and prayers (2026-12-23)
+
+You are an independent reviewer: you did not draft these texts. Read `run-5--translator-brief.md` whole (paths, data, rules: it is what the translators were told, and its §5 binds), then `../../translation-guidelines.md` §5.2 (the
+reviewers' lessons), §6, and `../../הימנונות-ותפילות-אכדיים/renderings.md` §2, §4, §6, §7. Never run git or `build`; never edit a tool, `renderings.md`, or a text that is not yours. No sub-agent, no background job.
+
+## Pass 0: the blind reading (before you open any annotated file, project.md or English)
+From `<DATA>/TEXT--source.txt` alone (ignore the Hebrew of the `=` lines that come from this run's own texts) write your own reading of the stretch the coordinator names to `/tmp/claude-0/s/568508176577/scratchpad/B/TEXT--blind.txt`: `label | a literal rendering | who acts, on whom; stem, tense, mood, person; what is doubtful`.
+Save it section by section. Only then open our Hebrew and compare line by line: each difference is our mistake, yours, or an open point. **Say in the report whether the order was kept, and for which lines.**
+
+## Pass 1: fidelity
+Every line of the Akkadian with its lemmas against the `>` line: every content word there, nothing added outside `( )`; stem, tense, mood, person, number, gender of the address; who acts on whom; genitive or apposition; negations; the brackets by the rule with its examples; `?` and `*…*` where eBL doubts or we guess; the **פירוק**'s Hebrew equal to the line's.
+
+## Pass 2: consistency (a separate reading)
+`hymn_tools.py formulas` and `lexmap TEXT…`: a lemma with two Hebrew words, a Hebrew word for two lemmas – align, unless a split by sense is recorded. Parallel prayers (1a / 1b, SB1 / SG1a, SL1a / SL1b) against each other. Every word against renderings §2 and §7 and the harmonizations.
+
+## Pass 3: the Hebrew and the apparatus (a separate reading)
+First the `>` lines alone, aloud, without the Akkadian: words that read as another word, sentences a Hebrew reader cannot parse, biblical idiom the Akkadian lacks. Then heads, notes, intros, `project.md`: claims the lines do not carry, facts from memory, reserved words outside quotations, judgement of the people in the text, English quoted inexactly (check in `E/`), parallels that are not real contacts, wrong tags; every quotation by script.
+
+Fix what you find in place, the `>` line and its bullets together. Where you are not sure, leave the line, add `?` or a note if the reader needs it, and list it.
+
+## Deliver
+- In the project's `project.md`, a section `## Review <n>`: whether pass 0 was blind and for which lines; the number of `>` lines changed **per pass** and in all; the notable changes (`label: before → after`, why), at most fifteen; open points.
+- `verify KEY` and `check_bible_quotes.py` on your files: 0.
+- Report in under 300 words, with **the list of the commonest slips** you found (the coordinator gives it to the next reviewer and translator).
+
+## The commonest slips so far
+(run 2's and Round 10's lists: translator brief §6)
