@@ -165,3 +165,7 @@ Dumuzid's Dream, Lugal-e; the Death of Ur-Namma has *a-ma-ru mar-uru₅* `המב
 19 and 29 corrected); *šer₇-da* `עונש` where it is suffered on the body (INC 80, 250), `עבירה` for the deed: a split by sense; *uzug* as a
 place `*מקום־האיסור*`, *uz-ga* `אוּזְגָּה` (the laments), the adjective `טמא`; *muš₃* `מתחם` of a dwelling (INC 106, TH). Decisions 1–2, 4, 7–13 go
 to the reviewer. Gates: *ga-ba-ra-ḫum* licenses `מבוכה`, *šu te* `לקח`.
+
+### 5.6 Part 6 – T3: TH 1–271 (merged 2026-12-23)
+The proposals of `1-אנחדואנה/project.md` "Part 2" are binding as written there (the frames, the lines that come back, the words). Coordinator:
+decisions 14–26 go to the reviewer; Ninšubur is feminine (as in Inana's Descent); *ul* "of old" `קדום` / *ul* `צהלה` a split by sense.
