@@ -1,0 +1,163 @@
+# Renderings – Western Zhou China (corpus-level; binding for every project here, and the start for every later Chinese corpus)
+
+Fixed by the coordinator before the first line (Round 11 run 6, 2026-12-23); §8 holds what the translators added. The fixed strings, terms and
+gates live as tables in `zhou_tools.py` (`FORMULAS`, `line_name`, `TERMS`, `NEVER`, `GATED`, `TRAPS`): this file says why. A place where a term is
+rendered otherwise on purpose is one line in `exceptions.tsv` (key, label, term, reason).
+
+**Status of the arguments below.** The dictionaries at hand are open ones: Unihan, Wiktionary, the old commentaries in Kanripo (Wang Bi, Li Dingzuo's
+collection, Zhu Xi) and the usage of the texts themselves (`conc`). What is said about modern scholarship (Gao Heng, Li Jingchi, Qiu Xigui, Kunst, Rutt,
+Shaughnessy) is **recalled, not opened**: it is named as "a modern reading", never quoted, and never the only ground of a rendering.
+
+## 1. Grammar: Classical Chinese → Hebrew
+The language does not mark tense, number, gender, or (often) the subject. Hebrew has to choose; the choice is ours and must stay cautious.
+
+| Chinese | Hebrew | Note |
+|---|---|---|
+| no tense | Zhouyi images: **present participle or a noun clause** (`דרקון עף בשמים`); a command or advice only where the text has 勿, 利, 可, 用. Bronze narrative: past; royal speech: as the sense asks | never a narrative past in the Zhouyi, except where the line itself tells an event (高宗伐鬼方, 帝乙歸妹) |
+| no subject | keep it open: participle, or an impersonal plural (`קושרים אותו`). An added subject stands in `( )` | "the superior man", "the subject of the line" are the commentators' |
+| no number / gender | singular masculine by default; plural where a number, 群, 眾 or the sense asks | 女, 婦, 牝 are feminine |
+| 不 · 弗 · 无/亡 · 勿/毋 · 匪 · 未 · 莫 | `לא` · `לא` (弗 has an object understood: `לא … אותו` where Hebrew needs it) · `אין` · `אַל` + future · `לא` before a noun · `טרם` · `אין איש`, `אין מי ש` | the kinds of negation stay visible |
+| 其 · 厥 · 之 | `שלו` / suffix · `שלו` / suffix · object pronoun; "of" (construct or `של`) | 其 before a verb = a wish or "may well": `יהי ש…`, `אולי` |
+| 于 · 以 · 用 | `ב`, `אל`, `על` · `ב`, `עם`, `על ידי` · `בזה`, `ועל כן` (用作 `ועשה בזה`) | 用 looks back to what was just said |
+| 乃/廼 · 則 · 既 · 肆 · 亦 · 或 · 唯/隹/惟 | `אז`, `ואז` · `ואז`, `הרי` · `כבר`, `אחרי ש` · `על כן` · `גם` · `יש ש…`, `אולי` · opening a date `היה זה`, else `רק`, `אכן` | |
+| X如 · X若 · X然 | an adverb or a state: `כרוך ואחוז` – no `כמו` | 如/若 after a word is a suffix; before it, "like / if" |
+| doubled words (乾乾, 坦坦, 倉倉) | doubled Hebrew (`נמרץ ונמרץ`), or a sound word in the bronzes' bell-sounds | the doubling is the music of the line |
+| 也 矣 焉 哉 者 兮 (for later corpora) | mostly unwritten: 也 a verbless clause; 矣 `כבר`, a change; 焉 `בו`, `שם`; 哉 `!`, `מה…`; 者 `אשר…`, `מי ש…`; 兮 the breath of the Songs: a dash | almost absent here |
+
+## 2. The hexagram statements and lines
+- **Line names** (`line_name`): 初九 / 初六 `תשע בהתחלה:` / `שש בהתחלה:`; 九二 `תשע במקום השני:` …; 上九 `תשע למעלה:`; 用九 / 用六 `השימוש בתשע:` / `השימוש בשש:`. The lines are counted
+  from the bottom; nine = an unbroken line, six = a broken one.
+- **The hexagram's name** opens its statement, with a colon, in the Hebrew of §4. Where the name's word comes back inside the lines, it keeps the name's Hebrew root.
+- **The Ten Wings are not translated and not used as the meaning of a line.** Where the later moral reading parts from the older sense, **הערות** says so in one sentence.
+
+## 3. The formulas – the disputed ones argued
+One Chinese formula = one Hebrew string (`FORMULAS`; `verify` checks each). The words:
+
+- **亨 `מנחה`** (offering). Received gloss: "to go through, success" (Legge: "progress and success"). But 亨, 享 and 烹 were one graph, and the text itself uses 亨 for offering:
+  王用亨于西山 (17.6), 公用亨于天子 (14.3), 王用亨于岐山 (46.4, where Li Dingzuo's text has 享); 47.2 享祀 is 亨祀 there. So the formula, too, is about the offering: made, and received. The bare noun leaves both open.
+  元亨 `מנחה עליונה`, 小亨 `מנחה קטנה`. The reading "success" is told in the notes at its first copy.
+- **元 `עליון/ה`** ("head, first, great"): kept apart from 大 `גדול`: 元吉 / 大吉.
+- **貞 `שאלת־אות`** (asking for a sign, divination), 可貞 `אפשר לערוך שאלת־אות` (`לשאול` reads "to Sheol": never). Received gloss: "correct and firm". Shuowen itself has 卜問也 ("to ask by the crack"), the sense of the Shang oracle bones, and only that sense
+  explains 利牝馬之貞, 利女貞, 利武人之貞, 不可疾貞, 貞疾. So 利貞 `מועיל לשאלת־אות`; 貞吉 `שאלת־אות: לטובה`. `שָׁאַל בְּ־` is also the Bible's word for asking an oracle (a shared motif: the apparatus says it once).
+- **利 `מועיל`**, always the same verb: 无攸利 `אין דבר שיועיל`, 无不利 `אין דבר שלא יועיל`, 利用 + verb `מועיל בזה ל…`.
+- **吉 / 凶 `לטובה` / `לרעה`** (of an omen; not `מזל טוב`, a modern greeting). 有凶 `יש רעה`.
+- **咎 `פגע`** ("harm that strikes one"): not "blame" (Legge: "error, blame"): the Zhouyi knows luck and harm, not guilt. 无咎 `אין פגע`.
+- **悔 `חרטה`, 吝 `צער`, 厲 `סכנה`**: four degrees of ill with 凶. 悔亡 `החרטה חולפת`.
+- **孚 `נאמנות`** – the hardest word. Three readings: (a) received: "trust, sincerity"; (b) a modern reading from the graph (孚 = 俘, a hand on a child): "captives, booty" – BIRD's 多友鼎 has 衣孚 in just that sense; (c) a modern reading from
+  the oracle bones: the sign "proves true". `נאמנות` serves (a) and (c) – a sign that is `נאמן` holds. Where (b) is strong (9.4 有孚血去, 34.1, 43.0, 45.1, 61.5) **הערות** gives it.
+- **征 `מסע־מלחמה`** (a campaign, as in the bronzes), 往 `הליכה`, 有攸往 `יש לאן ללכת`. **涉 `חצה`**, 濟 `השלים את החצייה`.
+- **勿用 `אל תפעל בזה`** (do not act on this sign), the reverse of 利用.
+- **君子 `האציל`** (the lord's son: a rank, not yet the "gentleman" of Confucius), **小人 `האיש הקטן`** (a commoner), **大人 `האיש הגדול`**, 丈夫 `גבר`, 夫 `בעל` / `איש`, 婦 `אישה` / `כלה`, 王 `המלך`, 公 `האדון`, 侯 `מושל`, 大君 `השליט הגדול`.
+
+## 4. The sixty-four names
+The number, the Chinese name, its reading, the Hebrew that opens the statement. Read by the tool; a translator may propose a better word with a reason (the lines that carry the word decide).
+
+| No. | Name | Reading | Hebrew | Where the word stands in the lines; the other readings |
+|---|---|---|---|---|
+| 1 | 乾 | צְ׳יֵן | הנמרץ | 1.3 終日乾乾; later: Heaven |
+| 2 | 坤 | קוּן | קוּן | the word is nowhere else: its old sense is not known, so it is not translated; later: Earth, the compliant |
+| 3 | 屯 | ג׳וּן | הצבירה | 3.2, 3.5; also "hardship at the start" |
+| 4 | 蒙 | מֶנְג | הסתום | 4.1–4.6; "covered, dim; a dim youth"; a creeper (dodder) in a modern reading |
+| 5 | 需 | שׁוּ | ההמתנה | 5.1–5.5; "getting wet" in a modern reading |
+| 6 | 訟 | סוֹנְג | הריב | 6.2–6.5 |
+| 7 | 師 | שִׁי | הצבא | 7.1–7.5 |
+| 8 | 比 | בִּי | ההיצמדות | 8.1–8.6 |
+| 9 | 小畜 | שְׁיָאו־שׁוּ | המקנה הקטן | 畜 "to rear, to pen livestock"; 26; also "the small holds back" |
+| 10 | 履 | לוּ | הדריכה | 10.1–10.6; 2.1; also "shoe" |
+| 11 | 泰 | טָאי | הרווחה | not in the lines; "ample, at ease" |
+| 12 | 否 | פִּי | החסימה | 12.2, 12.5, 12.6 |
+| 13 | 同人 | טוֹנְג־רֶן | האנשים יחד | 13.1–13.6 |
+| 14 | 大有 | דָא־יוֹאוּ | השפע הגדול | 有 "having, a rich harvest" |
+| 15 | 謙 | צְ׳יֵן | הענווה | 15.1–15.6; a rodent (鼸) in a modern reading |
+| 16 | 豫 | יוּ | השאננות | 16.1–16.6; also "elephant", "preparing" |
+| 17 | 隨 | סְווֵי | ההליכה אחרי | 17.3, 17.4 |
+| 18 | 蠱 | גוּ | הריקבון | 18.1–18.5; worms in a vessel, a poison-curse |
+| 19 | 臨 | לִין | ההשקפה מלמעלה | 19.1–19.6; the bronzes: Heaven 臨 `משקיף` |
+| 20 | 觀 | גְּוָואן | ההתבוננות | 20.1–20.6 |
+| 21 | 噬嗑 | שִׁי־הֶה | הנשיכה | 21.2–21.5 |
+| 22 | 賁 | בִּי | הקישוט | 22.1–22.6 |
+| 23 | 剝 | בּוֹ | הקילוף | 23.1–23.6 |
+| 24 | 復 | פוּ | השיבה | 24.1–24.6 |
+| 25 | 无妄 | ווּ־וָאנְג | הלא־צפוי | 25.1–25.6; also "no falsehood" |
+| 26 | 大畜 | דָא־שׁוּ | המקנה הגדול | the lines have a horse, a calf, a boar |
+| 27 | 頤 | יִי | הלסתות | 27.1–27.6 |
+| 28 | 大過 | דָא־גְווֹ | המעבר הגדול | 28.6 過涉; also "great excess" |
+| 29 | 習坎 | שִׁי־קָאן | הבורות הכפולים | 29.1–29.5 |
+| 30 | 離 | לִי | הלהט | 30.2, 30.3; also "net", "oriole", "to cling" |
+| 31 | 咸 | שְׁיֵן | הנגיעה | 31.1–31.6; also "to feel, to stir", "to cut" |
+| 32 | 恆 | הֶנְג | ההתמדה | 32.1–32.6 |
+| 33 | 遯 | דוּן | הנסיגה | 33.1–33.6; a piglet (豚) in a modern reading |
+| 34 | 大壯 | דָא־ג׳וָאנְג | העוצמה הגדולה | 34.1–34.4; also "a wound" |
+| 35 | 晉 | גִ׳ין | ההתקדמות | 35.1–35.6 |
+| 36 | 明夷 | מִינְג־יִי | האור הפצוע | 36.1–36.5, where it flies and has wings: a bird in a modern reading |
+| 37 | 家人 | גְ׳יָה־רֶן | בני הבית | 37.3 |
+| 38 | 睽 | קְווֵי | הניכור | 38.4, 38.6; "eyes that turn away" |
+| 39 | 蹇 | גְ׳יֵן | הצליעה | 39.1–39.6 |
+| 40 | 解 | גְ׳יֶה | ההתרה | 40.4, 40.5 |
+| 41 | 損 | סוּן | הגריעה | 41.1–41.6 |
+| 42 | 益 | יִי | ההוספה | 42.2–42.6 |
+| 43 | 夬 | גְוָואי | הנחרצות | 43.3, 43.5; 10.5 |
+| 44 | 姤 | גוֹאוּ | הפגישה | 44.6 |
+| 45 | 萃 | צְווֵי | ההתקבצות | 45.1, 45.3, 45.5 |
+| 46 | 升 | שֶׁנְג | העלייה | 46.1–46.6 |
+| 47 | 困 | קוּן | המצוקה | 47.1–47.6; 4.4 |
+| 48 | 井 | גִ׳ינְג | הבאר | 48.1–48.6 |
+| 49 | 革 | גֶה | חילוף העור | 49.1–49.6; hide, and to change |
+| 50 | 鼎 | דִינְג | הקדרה | 50.1–50.6; the tripod of the bronzes |
+| 51 | 震 | גֶ׳ן | הרעם | 51.1–51.6 |
+| 52 | 艮 | גֶן | (no name prefix) | the name is the sentence's first word: 艮其背; `עצר` |
+| 53 | 漸 | גְ׳יֵן | ההתקרבות | 53.1–53.6 |
+| 54 | 歸妹 | גְווֵי־מֵיי | נישואי האחות הצעירה | 54.1–54.5; 11.5 |
+| 55 | 豐 | פֶנְג | המלאות | 55.2–55.6 |
+| 56 | 旅 | לוּ | הנדודים | 56.1–56.6 |
+| 57 | 巽 | שׁוּן | הכניעה | 57.2, 57.3, 57.6: crouching |
+| 58 | 兌 | דְווֵי | העונג | 58.1–58.6 |
+| 59 | 渙 | הְוָואן | ההתפזרות | 59.2–59.6; also "a gush" |
+| 60 | 節 | גְ׳יֶה | המידה | 60.3–60.6 |
+| 61 | 中孚 | ג׳וֹנְג־פוּ | הנאמנות שבלב | 61.5 |
+| 62 | 小過 | שְׁיָאו־גְווֹ | המעבר הקטן | 62.2–62.6 |
+| 63 | 既濟 | גִ׳י־גִ׳י | החצייה שהושלמה | |
+| 64 | 未濟 | וֵיי־גִ׳י | החצייה שטרם הושלמה | 64.3 |
+
+## 5. General terms (both projects, and later Chinese texts)
+| Chinese | Hebrew | Reason; what is rejected |
+|---|---|---|
+| 天 | `השמים` | sky and highest power in one word, as in Hebrew; never `אלוהים`. 皇天 `השמים הנשגבים`; 旻天 `השמים` + the sense of 旻; 天子 `בן השמים`; 天命, 大命 `הצו הגדול` |
+| 帝, 上帝 | `הריבון`, `הריבון אשר ממעל` | the high god of the Shang and Zhou; 上帝 is also the word of the Chinese Bibles for God: the Hebrew must not suggest it. 帝乙 (a Shang king) is a name: `דִי יִי` |
+| 神, 鬼, 百神 | `רוח` / `רוחות`, `רוח־מת`, `מאה הרוחות` | never `אל`, `שד`; 鬼方 (a people) `גְווֵי־פָאנְג` |
+| 命, 令 | `צו`, `ציווה` | charge, order, fate: one root; never `מצווה`, `ברית` |
+| 德 | `מעלה` | inner power, virtue, a gift that binds; not `צדק`, not `סגולה` (Exod 19:5) |
+| 休 | `חן` | grace shown by a lord; `חסד` never |
+| 敬, 畏, 恭 | `בכובד ראש`, `ירא`, `בהכנעה` | 畏天威 `ירא את אימת השמים` |
+| 孝 | `כיבוד אבות` | in the bronzes toward the dead, with offerings |
+| 祖, 考, 妣, 母 | `סב`, `אב מנוח`, `סבתא מנוחה`, `אם` | 皇祖 `הסב הנשגב`; 文祖, 文考 `… המפואר` |
+| 文, 武 (kings) | `המלך וֶן`, `המלך ווּ` | 文武 together `וֶן ווּ`: write `וֶן וְווּ` |
+| 丕顯, 皇, 穆穆, 烈, 魯 | `הזוהר עד מאוד`, `הנשגב`, `ההדור`, `העז`, `הטוב` | |
+| 民, 庶人, 百姓, 邦, 國, 四方 | `העם`, `פשוטי העם`, `מאה המשפחות`, `ממלכה`, `מדינה`, `ארבע הרוחות` | 中國 `המדינה שבמרכז` – a place, not yet "China" |
+| 王若曰, 王曰 | `כך אמר המלך:`, `המלך אמר:` | never `כה אמר` (the prophets' formula; compared once in the notes) |
+| 余一人, 余小子 | `אני, האיש האחד`, `אני, הבן הקטן` | the king of himself |
+| 永, 萬年, 無疆 | `לעד`, `עשרת אלפים שנה`, `בלי גבול` | 永貞 `לימים רבים` |
+| 對揚…休 | `להשיב ולרומם את חינו … של …` | 拜稽首 `השתחווה והניח ראשו על הקרקע` |
+| 田, 野, 郊, 邑 | `שדה` (to hunt: `ציד`), `מרחבי הבר`, `קצה העיר`, `יישוב` | |
+| 龍 | `דרקון` | a water-and-sky being, bringer of rain; never `תנין` |
+| 鼎, 簋, 盤, 尊, 彝, 鐘 | `קדרה`, `קערה`, `אגן`, `גביע`, `כלי־טקס`, `פעמון` | |
+| 封 (a boundary), 履 (a boundary) | `תל־גבול`, `דרך את הגבול` | the same 履 "to tread" as hexagram 10 |
+
+## 6. Names: transcription from pinyin (the modern reading; the ancient sounds were other)
+No Hebrew standard for Chinese was found (the Academy's rules cover foreign names in general), so this table is ours, for every Chinese corpus:
+b `ב` · p `פּ` · m `מ` · f `פ` · d `ד` · t `ט` · n `נ` · l `ל` · g `ג` · k `ק` · h `ה` · **j, zh `ג׳`** · **q, ch `צ׳`** · **x, sh `שׁ`** · r `ר` · z `דְז` · c `צ` · s `ס` · y `י` · w `ו`;
+a `ָא` · e `ֶ` (alone or final `ֶה`) · i `ִי` · -i after z, c, s, zh, ch, sh, r: `ְה` (子 `דְזְה`) or `ִי` (`שִׁי`) · o `וֹ` · u, ü `וּ` · ai `ָאי` · ei `ֵיי` · ao `ָאו` · ou `וֹאוּ` · ian `ְיֵן` · iang `ְיָאנְג` · ong `וֹנְג` · ui `ְווֵי` · uan `ְוָואן` · -n `ן`, -ng `נְג`.
+Always vocalized at the first occurrence in a file; the ★ names (one or two letters: `יוּ`, `קֶה`, `הֶה`, `הוּ`, `בָּאן`) always. In a compound name the maqaf joins (`גִ׳י דְזְה`).
+
+**The sixty-day cycle.** Stems: 甲 `גְ׳יָה` 乙 `יִי` 丙 `בִּינְג` 丁 `דִינְג` 戊 `ווּ` 己 `גִ׳י` 庚 `גֶנְג` 辛 `שִׁין` 壬 `רֶן` 癸 `גְווֵי`; branches: 子 `דְזְה` 丑 `צ׳וֹאוּ` 寅 `יִין` 卯 `מָאוֹ` 辰 `צֶ׳ן` 巳 `סְה` 午 `ווּ` 未 `וֵיי` 申 `שֶׁן` 酉 `יוֹאוּ` 戌 `שׁוּ` 亥 `הָאי`.
+A day is `יום` + both (`יום גְ׳יָה־שׁוּ`), its number in the cycle in the notes. The month's quarters: 初吉 `הטוב הראשון`, 既生霸 `אחרי הולדת האור`, 既望 `אחרי המילוי`, 既死霸 `אחרי מות האור`.
+
+Kings and people: 周 `ג׳וֹאוּ`, 殷 / 商 `יִין` / `שָׁאנְג`, 成周 `צֶ׳נְג־ג׳וֹאוּ`, 宗周 `דְזוֹנְג־ג׳וֹאוּ`, 高宗 `גָאו־דְזוֹנְג`, 箕子 `גִ׳י־דְזְה`, 康侯 `המושל של קָאנְג`, 岐山 `הר צִ׳י`, 成王, 康王, 昭王, 穆王, 恭王 `המלך צֶ׳נְג`, `… קָאנְג`, `… גָ׳או`, `… מוּ`, `… גוֹנְג`;
+何 `הֶה`, 盂 `יוּ`, 班 `בָּאן`, 牆 `צְ׳יָאנְג`, 裘衛 `צְ׳יוֹאוּ־וֵיי`, 克 `קֶה`, 散 `סָאן`, 夨 `דְזֶה`, 㝬 `הוּ`, 毛公 `האדון מָאוֹ`, 父𢉩 `אבא יִין` (父 "father": a king's address to an elder kinsman), 兮甲 `שִׁי־גְ׳יָה`, 虢季子白 `גְווֹ־גִ׳י דְזְה־בָּאי`, 玁狁 `שְׁיֵן־יוּן`, 南淮夷 `יִי של הוָּאי הדרומי`.
+
+## 7. Reserved words
+`NEVER` and `GATED` in the tool, for `>` lines; **notes and intros obey them too**, except inside a quoted verse or where the note is about the word. The purpose: China never met Israel. Where a mandate from Heaven, a lost kingdom, an oath on a
+boundary, a seventh day or a well recalls the Bible, the apparatus says "a shared motif", and the Hebrew line does not say it for the reader: no `ברית`, `תורה`, `נביא`, `כה אמר`, `חסד`, `צדיק`, `קדוש`, `חטא`, `עוון`, `ברא`, `תהום`, `תנין`.
+Nor may the later Chinese cosmology speak in a line: no yin and yang, no "changes" as a doctrine.
+
+## 8. Added by the translators, merged by the coordinator

@@ -1,0 +1,14 @@
+# Kanripo – the Kanseki Repository (Zhouyi and its old commentaries)
+- **What:** plain texts of the Chinese canon, one GitHub repository per text (Christian Wittern, Kyoto University). https://github.com/kanripo – files read from `https://raw.githubusercontent.com/kanripo/<ID>/<branch>/<ID>_<NNN>.txt`. Retrieved 2026-12-23.
+- **Licence:** "Licensed as CC BY SA 4.0" (the organisation's page, seen by the survey of 2026-11-02); the texts themselves are public domain. Committed.
+- **From a cloud session** the raw files answer; the repository pages and the GitHub API are refused by the proxy.
+
+| Folder | Text | Branch | Use |
+|---|---|---|---|
+| `KR1a0001--Zhouyi/` | 周易, the TLS text: 001–064 one file per hexagram (statement, lines, and the *Tuan*, *Xiang*, *Wenyan* wings between them), 065–069 the other wings | master | **BASE** of `סין-של-תקופת-הברונזה/1-ספר-התמורות/` |
+| `KR1a0006--Wang-Bi/` | 周易, Wang Bi's text and commentary (3rd c.), Sibu congkan print | SBCK | variants; rank 4 |
+| `KR1a0008--Jijie/` | 周易集解, Li Dingzuo's collection of Han–Tang commentaries (8th c.) | WYG | variants; rank 4 |
+| `KR1a0032--Benyi/` | 周易本義, Zhu Xi (12th c.) | WYG | variants; rank 4 |
+- `zhouyi-base.tsv` (label, text, variants): made by `zhou_tools.py convert`. **Traps in the TLS text:** the hexagram glyph in the headers of 18, 29 and 39 is wrong; hexagram 31 has a piece of the *Xiang* wing (君子以虛受人) after its statement; `&KRnnnn;` stands for a graph that Unicode lacked.
+- **Numbering:** ours: `<hexagram>.<line><clause>`.
+- **Other Chinese texts wait there** (the Shijing KR1c0001, the Shangshu KR1b0001, the Chuci KR4a0001, the Daodejing KR5c0057 …). The Shuowen (KR1j0018) lacks its head characters: of no use as a dictionary.
