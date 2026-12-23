@@ -85,7 +85,7 @@ files.**
 
 ## 5. For the independent reviewers (one per text or pair of texts; never its translator)
 **Three separate readings of the whole text, one after the other, each with its own count of changed `>` lines and its own list:**
-1. **Fidelity, blind.** Section by section: open only `data KEY FROM TO` (never the annotated file), parse every form, and **write your own plain reading of each line to a scratch
+1. **Fidelity, blind.** Section by section: open only `data KEY FROM TO --blind` (never the annotated file), parse every form, and **write your own plain reading of each line to a scratch
    file on disk**; when the section is written, open our Hebrew and compare. If you could not keep it blind somewhere, say where. Then decide each difference by the transliteration, the other copies, the Akkadian version, a dictionary headword.
    Look for: who acts and to whom; voice, tense and mood; a lost negation or question; a word left out or added without `( )`; a bracket on the wrong word, or inside a word; the tag `{אכדית: …}` (is it really only in the Akkadian? is the gloss
    right?); a guess without `*…*` or `?`; a פירוק gloss beside the neighbouring word.
@@ -103,3 +103,6 @@ verb glossed with one meaning only; `האלה` for "the goddess" in notes and he
 
 **Reviewer 2's list (HT, PC; 2026-12-23; 95 of 279 lines changed):** `( )` around words that are in the text, and `[ ]` around fills the composite does not have; `{אכדית}` on words the Hittite preserves; unbracketed words of which only a sign or two are left; present forms read as past (*šaggaḫḫi*, *arta*), and *nāwi* + present "had not yet";
 possessive clitics (-*šmit* against -*mit*: "their" / "my"); subject and speaker wrongly carried on; an iterative or a participle read as a plain past; verb-final `X Y היה`; plene words that read as another word (`ליבו` "his heart" / `לִיבּוּ`).
+
+**Reviewer 3's list (TP; 2026-12-23; 79 of 241 lines changed):** verb-final lines that are not formulas; `ממש` for a -*pat* that means "only"; brackets, tags or asterisks inside a word; `[ ]` or a tag on a word that another copy or the Hittite has; a gap `[…]` where the source has none; `?`, `!` or quotation marks that the source does not support;
+Akkadian verbs glossed from the wrong root; notes that make the king's motives explicit.

@@ -45,17 +45,17 @@ The Akkadian (KBo 71.215+) is in scraps; where it is only broken words nothing i
 | Line | Hittite | Akkadian | What it changes |
 |---|---|---|---|
 | 1.4–2.1 | "the land was small" | "the lands were small" (*ṣeḫrū ibbašû*) | Number |
-| 2.2 | "the enemy's land he held overcome by (his) arm" | "in whatever land of his enemy he set his face to the campaign, the land of the enemies he kept defeating(?)" | No arm; "set his face" |
+| 2.2 | "the enemy's land he held overcome by (his) arm" | "in whatever land of his enemy he set his face to the campaign, the land of the enemies he kept defeating(?)" | "Set his face"; the word after "with" (*ištu*) is broken: the arm may have stood there |
 | 3.1 | *arḫa tarranut* "made powerless(?)" | *urappiš* "he enlarged" | The lands are weakened, or the realm widened |
 | 3.2 | "made them borders of the sea" | "made the lands to the border of the sea" | The same, clearer |
 | 3.3 | "each of his sons went to some land" | "[…] were trusting(?), and the king's sons, who to which land, goes" | A clause more |
 | 4.1–4.2 | seven towns | four preserved: Ḫupišna, Landa, Zallara, Lušna | The order differs; the rest may be lost |
-| 13.1–13.4 | the gods call the Hurrians, "foxes of the bushes" | "[…] of Muršili […] men of Ḫurri, donkeys […] they let them seize […] they fall upon(?) the land of Ḫatti […] and in the midst of the land they roamed […] defeat" | More of the raid; no foxes preserved |
+| 13.1–13.4 | the gods call the Hurrians, "foxes of the bushes" | "[…] of Muršili […] men of Ḫurri, donkeys […] they incited(?) (*uštaḫizzū*) against them […] they arrived(?) (*issanqūnim*, *sanāqu*); the land of Ḫatti […] and in the midst of the land they roamed […] defeat" | More of the raid; no foxes preserved |
 | 14.1 | – | "the men of Ḫurri from my land they drove out" | Only Akkadian |
 | 15.1–15.2 | […] Šukziya; "began to die" | "Ḫarapšili with her sons in Šugaziya"; "Ḫarapšili the queen fell ill" | Names the queen; illness ↔ dying |
 | 15.3–16.8 | almost lost | Ilaliuma, the palace attendant; the plot; "let (her) die!", they seized (her) with (her) sons | The whole scene |
 | 16.11 | "'let the queen of Šukziya die!', and they killed her" | "let (her) die!, they seized (her) with (her) sons" | Seizure and sons |
-| 17.1–17.2 | "sought after the queen and her sons: who killed [them]?" | "when Ḫantili … the queen of Šukziya and her sons … he inquired: who killed them?" | Supplies the object |
+| 17.1–17.2 | "sought after the queen and her sons: who killed [them]?" | "when Ḫantili … the queen of Šukziya and her sons … he inquired: who killed them?" | The same: Hittite *-war-aš-kan* has "them" too |
 | 17.3–17.4 | the chief of the palace attendants brought a message; the family […] to Tagarama | a "son of the house" brought word out to the gate; "of Ilaliuma, his family they seized"; to Tagalaḫa | Whose family; the town's name |
 | 18.1–18.2 | "grew old and began to become a god" | "grew old, went to his fate" (*ana šīmtišu illik*) | The idiom of a king's death |
 | 18.2 | (lost) | Pišeni, son of Ḫantili, with [his] sons | Supplies the name |
@@ -63,6 +63,14 @@ The Akkadian (KBo 71.215+) is in scraps; where it is only broken words nothing i
 | 39.1 | "I multiplied the grain" | "the king in the cities […]" | Person |
 | 46.1–46.3 | "they do … a *ḫāli*-bread they do not … beer, wine" | "others do; big bread they do not make; honey-beer they do not make" | Supplies the negations |
 | 46.6 | "a knife behind, at his neck" | "knives behind the neck" | Confirms GÌR = GÍR |
+| 48.3 | "therefore they were struck by a god(?)" (*šiuniyaḫḫati*) | "[…] from the god it was heavy(?)" (*ištu ili ikbit*) | Perhaps the same; no verb of speaking |
 | 48.4–48.6 | "if the fathers live and someone calls for division" | "[if] father (and) mother live, and 'divide!' … [he who] says 'divide!' … his share shall pass from him" | Fathers ↔ father and mother; direct speech |
 | 49.2–49.3 | "'let him die!' – let him die; … to the king – nothing" | "'let him die!' – and let him die"; *ana šarri lā mimma* | The same |
-| 50.2–50.3 | "whoever knows sorcery within the family, seize him" | "who knows a sorceress(?) …; you, of whose family …, shall bring him; let him die!" | A death sentence only in Akkadian |
+| 50.2–50.3 | "whoever knows sorcery within the family, seize him" | "[who] knows sorcery (*kaššāpūtam*) …; you, of whose family …, shall bring him; let him die!" | A death sentence only in Akkadian |
+
+### Reviewer 3, TP
+2026-12-23. Blind reading of all 241 lines on disk before ours was opened (leaks: `data`'s "similar" lines and H9 showed the Hebrew of 1.3, 5.1, 5.2, 19.2). Changed `>` lines: fidelity 48, consistency 2, Hebrew 38; 79 different lines of 241.
+- **Changed strings** (they replace translator 1's above): *tittiyant-* `*מוצבות*` (4.3, 6.4; as HL1); SAG.DU-*az-pat* `בראשו בלבד יפצה` (31.6, 32.1) and *ḫantezziyaš-pat* `ראשון בלבד` (28.1): -*pat* "only"; the refrain `וכאשר בחזרה מן המערכה היה בא, מבניו היה כל אחד הולך אל ארץ כלשהי`; *lē kuiški* `אף אחד אַל`; *arḫa parkunummi* `עד תום אטהר` (as HT 10.2); *utniyant-* `תושבי הארץ` (11.2); EGIR-*an šakk-* `זכר` (33.3, CHD); *nai-* `הפנה` (35.3); *karši-* (persons) `של אמת` (26.4–5, CHD "real"); A-A-I PA-AB-BÍ `*חלילה*` (47.1, 48.2, CHD); *mān* in a law `אם`.
+- **Tags corrected:** 17.1 "and" is restored in the Akkadian too; 17.2 "them" stands in the Hittite (-*aš*).
+- **Footnotes** (12): new at 3.1 (*tarranu-*) and 23.3 (no negation, no question mark); dropped at 12.2 and 39.5.
+- **Open:** 3.1 *tarranu-* (both witnesses on disk speak against `*החליש*`); 14.1; 23.3; 26.4 the eyes; 31.1–2; 34.3; 35.3; 37.16 "of the mountain"; 47.1; 48.3 ("went crazy(?)", CHD); 49.3.

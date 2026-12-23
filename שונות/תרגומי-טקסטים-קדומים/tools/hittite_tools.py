@@ -4,7 +4,7 @@
 (the elimination rituals, project 1). Run with python3 -I -B from any folder.
 
   hittite_tools.py units                      the texts (KEYs), their folder, base and line counts
-  hittite_tools.py data KEY [FROM [TO]]       a translator's line data: each base line (the composite), its words with
+  hittite_tools.py data KEY [FROM [TO]] [--blind]  (--blind: without our Hebrew of similar lines, for a reviewer) a translator's line data: each base line (the composite), its words with
                                               lemma and German gloss (CHiL; else TLHdig, by manuscript line or by form),
                                               every manuscript's line, the names / formulas / gates that apply, the
                                               Old Hittite or variant version of the same § (HL1), and the lines of the
@@ -1030,7 +1030,7 @@ def cmd_data(key, a=None, b=None):
         gated = [why for hx, lx, why in rs_ if lx and re.search(lx, lt)]
         if gated:
             print("- GATES licensed here: " + "; ".join(gated))
-        if srcf and len(srcf.split()) >= 3:
+        if srcf and len(srcf.split()) >= 3 and "--blind" not in sys.argv:
             for rr, k2, l2, n2, h in _similar(key, r["label"], srcf, corpus, allh)[:5]:
                 print(f"- {'identical' if rr == 1.0 else f'similar {rr:.2f}'}: {k2} {l2} → {h}")
         print()

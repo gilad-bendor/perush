@@ -157,6 +157,8 @@ IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Ak
 *ilaliya-* `חמד`; *ezzan* GIŠ-*ru* `מוץ (או) עץ`; *āra* `מותר`; GISKIM `אות`; *šarra-* `חילק`, *šarran* `חלק`; É {NA₄}KIŠIB `בית החותם`; EGIR-*anda šanḫ-* `דרש אחר`; *arḫa* + verb of ending `עד תום`; *kitpantalaz* `מן הרגע הזה`; *duddumili* `בשקט`; {LÚ}ŠÀ.TAM `גזבר`; the ordered `ראש שומרי־המלך`, `ראש היין`, `ממונה האלף`, `איש השרביט`.
 *tarranu-* (TP 3, 6, 8) `*החליש*` against the Akkadian's "enlarged": a crux, footnoted. **Trap:** `גָּבַר` with *tarḫ-* ("man").
 
+**Superseded by reviewer 3 (2026-12-23):** *tittiyant-* `*מוצב*`; -*pat* `בלבד` where it means "only", `ממש` where it stresses; EGIR-*an šakk-* `זכר`; *karši-* of persons `של אמת`; *nai-* `הפנה`; A-A-I PA-AB-BÍ `*חלילה*`; *utniyant-* `תושבי הארץ`; LÚ.MEŠ before a title is a determinative. The refrain, bare: `וכאשר בחזרה מן המערכה היה בא, מבניו היה כל אחד הולך אל ארץ כלשהי`.
+
 ## G5. Merged from translator 2 (AH; 2026-12-23; accepted by the coordinator; the full tables: `4-…/project.md`, Proposals)
 **Fixed strings (part II: the same royal house writes with the same words):** {D}IŠTAR GAŠAN-YA `אִשְׁתַּר, גבירתי,`; ŠU-*za* IṢBAT / *ḫarta* `תפסה / החזיקה בידי`; *kaniššan ḫarta* `הכירה בי`, *kaniššuwar* `ההכרה של …`; *parā ḫandandatar* `ההנהגה הישרה`, *parā ḫandantešš-* `נעשה מנהיג ישר`; *piran ḫuwai-* `רץ לפני`,
 *piran ḫuyant-* `רץ בראש`; ŠU-*i dai-* `שָׂם בידי`; KARAŠ ANŠE.KUR.RA.MEŠ `המחנה והסוסים`; *dannatta* … EGIR-*pa ašešanu-* `השוממות … יישב בחזרה`; ŠEŠ-YA *nakkiyanni ḫandaš* `למען כובדו של אחי` (= HP 1:64); *kururiyaḫḫ-* `נעשה אויב`; *katterraḫḫ-* / *šarāzziyaḫḫ-* `עשה תחתון ל־` / `עשה עליון על`; *šulliya-* `פתח עמי במחלוקת`; IŠTU NÍ.TE-YA `בעצמי`;
@@ -461,6 +463,8 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:גברתי)(?![֑-ׇא-ת])` | `tarḫ\|taruḫ\|tar-uḫ\|taraḫ` | *tarḫ-* `גָּבַרְתִּי` ("my lady") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:ערום\|ערומה\|ערומים)(?![֑-ׇא-ת])` | `nekum\|né-ku-m` | "naked" `עירום` ("cunning") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:גבר)(?![֑-ׇא-ת])` | `tarḫ\|taruḫ\|tar-uḫ\|taraḫ` | *tarḫ-* `גָּבַר` ("man") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:לו)(?![֑-ׇא-ת])` | `^\S*a-ši-ma-an-wa\|\bāši=man` | irrealis `לוּ` ("to him") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:פצה)(?![֑-ׇא-ת])` | `šar-?ni-?in-?ki` | imperative `פַּצֵּה` |
 
 ## H9. Selftest
 | Line | Expect | Hebrew |
