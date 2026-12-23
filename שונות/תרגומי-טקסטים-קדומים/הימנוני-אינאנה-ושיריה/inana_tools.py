@@ -114,6 +114,8 @@ TRAPS_I = {
 for _k in list(nw.RESERVED):
     if '(חתן|חתני' in _k:
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'mussa']
+    if _k == B + P + r'בור' + E:   # *kislaḫ* "fallow ground" = `אדמת־בור` (DIP B22)
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'kislaḫ']
 
 # *bappir* "beer-bread" = `לחם־השכר` (DIB 8) is not drunkenness
 _RM = {k: v + [r'bappir'] if '|שיכור|' in k else v for k, v in mt.RESERVED_M.items()}

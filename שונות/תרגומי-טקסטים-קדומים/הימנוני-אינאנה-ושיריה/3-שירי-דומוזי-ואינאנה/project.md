@@ -120,6 +120,56 @@ has a footnote on `קנה`.
 - *ETCSL corrected:* BAL 25 ("extensive": the verb is "sprinkle on the ground"), BAL 32 ("produce": "speak"), DIF 1 ("queen", "foliage"), DIF 14–15 (first
   person), and its lemmas at DIY 33 ("summer"), DIO 32 (*nu-gig*), DII 27.
 
+## Part 3 (DIC1, DIP, DIR, DIB1, DID1)
+
+**Progress.** All five long songs drafted, with headers, headings and intros (T2, 2026-12-23): DIC1 106, DIP 132 (A–C), DIR 62 (three versions), DIB1 59, DID1 70 =
+429 entries; the project is complete (1,123). ETCSL's English read after our own reading. Three passes (every `>` line against its source; consistency, with a
+script comparing each line with the Hebrew of its **פירוק**; the Hebrew read through). Quote checker: 0. `verify`: 0 except the gate bug below.
+
+**Gate bug (the plain word was written):**
+- DIP B22 `אדמת־הַבּוּר הזאת, בערבה *מושלכת* […]` for *kislaḫ* "uncultivated land" (`בּוּר` in Enki and Ninḫursaĝa 155, the Farmer's Instructions 91, Summer and Winter 144):
+  the gate `(^|[\s־"\'(\[–—])ו?[הבלמכש]{0,2}בור($|…)` is licensed only by `bur₃`; it needs `kislaḫ`.
+
+**Open decisions** (numbered on from Part 2)
+15. DIC1 C7 *kur₉-ra-ma(!)-ni*: "come in to me" (ours, *-ma-* "to me"), where ETCSL has "take me into the house". DIC1 C12: he lays her down, or she lies down.
+16. DIC1 D10–D12 *la-ba-ni-ib-gu₇* read as ḫamṭu, "has not eaten there" (ETCSL: "does not eat"). DIC1 D21 *nam*: perhaps a fifth prohibition (bread); left open.
+17. DIP B31 *ur₁₁-ru … -kam*: "he who ploughs … is the man of my heart" (the copula), against ETCSL's imperative "Plough!".
+18. DIP B24 *a-šag₄ an-na* `שדה השמים` (as *ma₂ an-na* `ספינת השמים`), or "the high field". DIP C9: "as she rises" (Sumerian has no gender).
+19. DIR 7–8 *-ĝen*: Inana already speaks ("I"), as in 9–12; ETCSL translates "you" in 7–8 and "I" from 9.
+20. DIR *ga-ga-ĝu₁₀* `*חלב־חלבי*`: a noun in any case (*-ĝu₁₀* rules out the prefix *ga-*); ETCSL "my cream"; a third possibility, "my bringing" (Emesal *ga* = *de₆*).
+21. DIB1 44, 52 *i-lu mu-un-du-du*: "she cries *ilu*" (ours) – the same words are "he goes in lament" in Dumuzid's Dream 4. DIB1 55–56 stay obscure.
+22. DID1 28–29 *mu-un-na-barag₂-ge*: "she spreads for him" (with ETCSL), or "he (the officiant of line 10) spreads for her".
+
+**Proposals for the corpus renderings**
+- *Wedding (DIC1):* the summons `X – איש אשלח!` / `Y – יטפח לי!` (*mi₂ de₃-ĝa₂-ab-be₂*, gloss *likanniam*); *i₃ saĝ*, *ga saĝ* `שמן ראש`, `חלב ראש`; *mušen-du₃* `צייד־הציפורים`; *šu-ku₆*
+  `דייג`; *ĝiš-gi* / *mu-gi* `סבך־הקנים`; *suḫur{ku₆}* `דג־סוחור`; *niĝ₂-de₂-a* `מתנות־הכלולות` (= Enlil and Sud); *zag* `כתף` (gloss *būdu*); *šu-še₃ … la₂* `אל ידו תלה` (= Inana's Descent
+  15); *e₂ ĝal₂-lu nin-ĝu₁₀ e₂ ĝal₂-lu* `פתחי את הבית, גבירתי, פתחי את הבית!` (= the Descent 76); *i-gi₄-in-zu* `כאילו`; *mu-lu-ug* (= *bulug*) `מחט`; *kišib* `חותם`; *šen* `צח`; *zag gu-la* `הצד הגדול`.
+- *na-ma-* + marû `אל … לי!`: `אל תארגי לי!`, `אל תטווי לי!`, `אל … תמתחי לי לשתי!` – the verbs of DIA.
+- *Vulva song (DIP):* *ne-en* `הזה / הזאת`; *kislaḫ* `אדמת־הַבּוּר`; *uz* `ברווז`; *a ma-ra* `מושקה מים`; *du₆ du₈-du₈* `תל פתוח ופתוח`; `X אני – מי חורשהּ?`; *silim-e-eš e* `כשלם – משבח` (canon).
+- *E-namtila (DIP C):* the refrain `X, אני – לך אעמיד; / באֵ־נַמְתִּילָה שלך – לפנייך שם אעמיד`; *ga sig₇-a-ma-ab* `חלב *הצהב* לי!`; *am-si-ḫar-ra-an* `גמל`; *nam-til₃ ud su₃-ra₂* `חיים לימים ארוכים`; *pa-pa-al* `שריג`.
+- *DIR:* the refrain `אל X – חלבי, *חלב־חלבי* – ללכת אדע!`; *kun-sig₃* `רעמה`; *še-zar-maš* `ערימת אלומות`; *mu-un-da-an-di-di-in* `עמו אני הולכת והולכת`; *u₅ / ga gur₃-ru* `טעון־השמן`, `טעון־החלב`; *lu* `הִרְבָּה`;
+  *asal₂* `צפצפה`, *in-nu-uš* `עשב־הָאִינּוּשׁ`, *rib-ba* `עשב־הָרִיבּ`; *pa-paḫ* `הַפַּפָּח` (= *papāḫu*); *unud* `רועה־הבקר`.
+- *DIB1:* `X אכן היה`; *šag₄ kug-ga na-an-tum₄* `בלב טהור – אכן נשא (זאת)`; *itid* in a list of times `ירח`; *en₃ tar* `דרש`; *niĝ₂-me-ĝar … dab₅* `דממה אחזה`; *lu₃* `נעכר`; *u₅* (animals) `רכב`, *ĝiš₃ du₃* `בָּעַל`
+  (vocalized); *a … ri* `מים … הטיל` (= Šulgi B 11); *nin an-na* / *ga-ša-an an-na* `גבירת השמים`; E-tur-kalama as preset.
+- *The royal blessing (DID1; IDA shares it):* `X … תני לו!` (*šum₂-mu-na-ab*); *ešgiri₂ šibir* `מטה ומקל־רועים` (= Inana and Enki); `X עמו יהיה! / יצמח! / ירבה!` (*ḫe₂-en-da-*, always "with him"); *ud … su₃-ud* `ימים (שם) יאריך`;
+  *saĝ il₂-la … ĝen* `ראש מורם – הלך` (= Bird and Fish 133; **IDA 187–188 has the same line**); *al … dug₄* `ביקשה`; *ze₂-ba-ni-da* `בהיטיבה`; *ki-nu₂ … barag₂* `פרש משכב`; *ud ba-an-nu₂* `היום שכב` (cf. IDA 175); *i-bi₂ /
+  igi kar₂-kar₂* `בחן ובחן` (cf. IDA 174); *kišib-la₂ zid-da* `פרק ידו הימנית`; *pu₂-kiri₆* `פרדס`; *mu₂-sar* `ערוגה`; *utu e₃-ta utu šu₂-še₃* `מצאת אוּתוּ עד בוא אוּתוּ` (= Grain and Sheep 187).
+
+**Key findings**
+- *DIC1 answers DIA.* What she must not do in his house (D14–D17) is the work of cloth: weaving, spinning, (combing?) goat hair, warping – the crafts the bride of DIA asks about one by one, with the same verbs. No cooking is
+  named. The first promise explains it: "not as my slave-girl" (D5). Before that, her mother calms her: he is "as if your father, as if your mother" (B7–B8).
+- *DIP: the body as farmland.* The vulva is named plainly, and all the images from B22 on are the farmer's; "who is its plougher?" is a question about the harvest, answered when flax and barley rise "with her" from the king's lap (C10).
+  Inana chooses a man of the people "for the godship of the Land" (A22–A23).
+- *DIR:* a town girl asks to *know the way* to the shepherd; version B is its mirror, where the shepherd cannot find his own fold.
+- *DIB1: what is on the tablet.* A lamb and its mother, a kid and its sister; the brother explains, "her heart did not grasp it"; her answer (55–56) is unintelligible, and the tablet breaks at "he speaks to his sister". No act between them and no
+  invitation is preserved: the incest is the literature's inference.
+- *DID1: what the rite says and does not say.* An officiant prepares the bed, Inana asks for it and spreads it, Ninšubur leads the king by the right wrist (the scene of the seals) and asks for rule and growth "with him". Not said: a human woman in
+  Inana's place, an act beyond the embrace, the New Year, the king's name, or even the name Dumuzid.
+- *The Bible, shared motifs:* DIR 20–28 ↔ Song 1:7–8 (to know where the shepherd is; the same verb); DIR 12 ↔ Song 1:3; DIC1 A31, B19 ↔ Song 5:2–4 (the door) [divergence]; DIC1 B13 ↔ Ruth 3:3; DIC1 D14 ↔ Prov 31:13 [divergence]; DIP B26 ↔ Judg 14:18
+  (ploughing); DIP C11 ↔ Isa 51:3; DIP C24 ↔ Gen 32:16 (milch camels); DIB1 40 ↔ Gen 31:10; DID1 37–59 ↔ Ps 72:8, 16 and Deut 17:20 (sea to sea, grain, long days: the common royal blessing); DID1 34 ↔ Ps 73:23, Isa 45:1. DIB1 7: *ga-ša-an an-na*
+  and Jeremiah's `מלכת השמים` – the same goddess, "lady" and not "queen".
+- *ETCSL corrected:* DIC1 C7, D10; DIP B31; DIR 7–8; DIB1 55 (*ba-u₅* is not an imperative); DID1 15 ("make love": *mi₂* is tender care), DID1 50–59 ("under him": "with him").
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
