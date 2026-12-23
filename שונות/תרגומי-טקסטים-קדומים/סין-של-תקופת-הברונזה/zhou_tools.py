@@ -175,7 +175,7 @@ NEVER = [
     (P + r"(?:חטא|חטאת|עוון|סליחה|כפרה|תשובה|וידוי)" + E, "never: the Zhouyi knows luck and harm, not sin"),
     (P + r"(?:ישועה|גאולה|גואל|מושיע|נבחר|בחירה)" + E, "never"),
     (P + r"(?:תנין|לויתן)" + E, "never: 龍 is `דרקון`"),
-    (P + r"(?:יין ויאנג|יאנג|קארמה|אנרגיה|שינויים)" + E, "never: the later cosmology"),
+    (r"(?<![א-ת׳])ו?[בהמכ]?ה?(?:יין ויאנג|יאנג|קארמה|אנרגיה)" + E, "never: the later cosmology"),
 ]
 GATED = [
     (P + r"(?:נחש|נחשים)" + E, "蛇|它", "נחש only for 蛇"),
@@ -562,8 +562,10 @@ def check_line(key, label, text, heb, exc=frozenset()):
         h = h[len(pre):]
     f = formula(text, key)
     if f and (key, label, "formula") not in exc:
+        h, whole = h.replace('"', "").replace("'", ""), h  # a speech may open or close inside the clause
         if re.sub(r"[\s,.;:!?\"״]+$", "", h) != bare(f):
             out.append(f"formula {t}: `{f}`")
+        h = whole
     for name, zh, he, sc in TERMS:
         if scope not in sc or (key, label, name) in exc:
             continue

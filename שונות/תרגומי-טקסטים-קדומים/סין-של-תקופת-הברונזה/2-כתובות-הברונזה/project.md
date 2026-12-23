@@ -4,3 +4,49 @@
 - **No open translation exists**: the reading is ours, from the graphs, the old commentaries' language and the usage of 800 other inscriptions. Every doubtful graph is in the entry's **נוסח** bullet.
 
 # Parts and reviews
+
+## Part HE DY BG SQ W5 (drafted 2026-12-23; 195 clauses)
+The rubbings of HE and SQ (Wikimedia Commons, `He zun inscription.png`, `Shi Qiang pan inscription.jpg`, 960 px) and of DY were looked at for the disputed graphs; BG and W5 were not.
+
+### Proposals (all occurrences read; later places are named where the word must also fit)
+**Formulas:** 唯 (date) `היה זה …` · 在宗周 `בדְזוֹנְג־ג׳וֹאוּ` (DK 25) · 初吉 `(ברבע) "הטוב הראשון"` (GZ 1) · 唯王五祀 `היה זה בשנה החמישית למלך.` (HG 23) · 四方 `ארבע הרוחות`; 匍有 `אחז ב…` · 夙夕 `השכם והערב` (MG 30, 61), 夙夜 `משכם ועד לילה` (DK 44), 朝夕 `בבוקר ובערב` · 用作 X for Y `ועשה בזה … ל…` · 其萬年永寶用 `יהי ש… עשרת אלפים שנה ינצרהו לעד כאוצר וישתמש בו` (suffix after the vessel's gender: 盤 and 簋) · 賜汝 `אני מעניק לך` · 蔑𤯍 `*מנה את שבחו של*` (30 occurrences in BIRD; the sense is inferred from the gift that follows).
+**The mandate:** 受命 `קיבל את הצו` · 墜 `הפיל` (DY 15, SQ 50; MG 60), beside 喪 `איבד` · 嗣 `בא אחרי` (not "inherit"; ZZ 9) · 臨 `השקיף` (MG 12) · 保 `שמר` · 徹 `עד תומו` · 德經 `מסלול המעלה` · 亡斁 `אינו נלאה` (MG 11) · 旻天 `השמים הסתוויים` (MG 14), 昊 `שמי הקיץ` · 上下 `העליונים והתחתונים` (DK 11, MG 26; `במעלה ובמטה` would trip the 德 gate).
+**Rulers and people:** 辟, 君 `שליט` · 先王 `המלכים הקודמים` · 正 `ממונה` · 有司 / 司 `פקיד` · 服 `משרה` (DK 18, MG 60) · 公氏 `אדון הבית` · 宗小子 `הבן הקטן של בית האבות` · 伯 in a name `־בּוֹ`, explained once (XJ 19, GZ 14), as a counter `ראשים` · 毛父 `אבא מָאוֹ`, like 父𢉩 · 徒馭 `רגלים ורכבים` · 司徒 / 司土 `פקיד האדמות`, 司馬 `פקיד הסוסים`, 司工 `פקיד המלאכות` (SP 31–37) · 內史 `סופר הפנים` · 蠻 `נוכרים` (GZ 18, XJ 17) · 王姒 `סְה אשת המלך`.
+**Verbs:** 乂 `הנהיג` (DK 7, 23; MG 9, 23) · 尹 `ניהל` (DK 24, MG 66) · 畯 `תמיד`, an adverb before the verb (DK 24, HG 21, ZZ 20) · 正 `הישיר` · 詔 `סייע` · 夾 `תמך מן הצדדים` · 逑 `עמד לצד` · 型 `דוגמה` (MG 62) · 遹 `סייר`, 省 `בחן` (ZZ 1) · 諫 `הוכיח` (DK 7) · 靜 `הרגיע` (MG 18) · 比 `נצמד`, 從 `הצטרף` · 競 `התחרה` (ZZ 8) · 纘 `המשיך` · 舍 `נתן` (SP 34; MG 48 otherwise) · 履 `דרך את הגבול`, 眔 `עם`, 付 `מסר` (SP) · 訊 `חקר` · 誓 `נשבע`, 使 / 俾 … 誓 `הביאו … להישבע` (SP) · 賈 `סחר` (XJ 12, 16, 17) · 咸 `נשלם`.
+**Epithets and gifts:** 懿 `נאה` · 聖 `חכם` · 哲 `נבון` (DK 5, 15) · 烈 `עז` (HG 11) · 文 (father, ancestor) `המפואר` · 純 `שלמות`: 得純亡愍 `השיג שלמות בלי צער` (DK 12) · 釐 `מתת` (DK 13) · 猷 `עצה` (DK 4, HG 17, ZZ 8, MG 31), 謀 / 謨 `תוכנית` · 眉壽 `גבות של זקנה` (XJ 20) · 屏 `מגן` (MG 25) · 極 `ציר` (MG 52) · 卣 `פך`, 韍 / 芾 `סינר`, 舃 `נעליים`, 旂 `דגל`, 勒 `רסן`, 鈴 `פעמוניות` (MG 72–78).
+**Names:** 厲 is written `לִיי` in W5, since `לִי` reads "to me" (`הסכים לי`).
+
+### Open readings
+| Label | Chosen | The alternative |
+|---|---|---|
+| HE 2 | a libation "from Heaven" | the name of a rite or a hall |
+| HE 13 | 有唯 = 有雖 "though" (BIRD 4311, HG 2) | empty particles (W) |
+| HE 17–18 | W: "help the king …; I wish Heaven …" | the base (B): "the king's reverent virtue is ample toward Heaven" |
+| HE 18 | 臨 "look down" (W, base) | 順 "go along with" (B): the rubbing shows flowing strokes at the left, as in 順 |
+| DY 8, SQ 8 | 畯 "lastingly" | "govern" (W) |
+| DY 11 | 擾 "riot" in drink (酉 in the graph) | "disturb" |
+| DY 22 | the king went up to his small school | "I brought you to it" |
+| DY 31 | "moreover": 而 on the rubbing | 或 "again" (W, base); 耐 (B) |
+| DY 41, 43 | 人鬲 "people of service" | status unknown |
+| BG 11 | the third order goes to Ban | 遣 a man's name |
+| BG 15–17 | the base's division | W: 不畀純。陟公 …; B joins "Heaven's awe" to 15 |
+| BG 31 | 爽 a name | "and his consort" (BIRD 4144); 奭 (W) |
+| SQ 10–11 | two peoples, then the Yi | B: 狄柤，微伐夷童 |
+| SQ 13, 24–28, 44, 48 | guesses, marked | see the entries |
+| SQ 25 | two graphs left as … | – |
+| W5 5 | 逆 = north | "going to meet"; the four sides of 20–23 decide |
+| W5 8, 10 | 賈 "trade" | 貯 "store, hold" (B) |
+| W5 19 | 宇 "house" | a plot with a house |
+
+### Findings
+- **HE 10:** 中國 is a spot that King Wu points to before Heaven ("this one, in the centre"), next to the move to Cheng-Zhou in HE 1; the graph is 或, without the frame of 國. It is not the name of a state.
+- **DY 15–19:** the fall of Shang through drink is the victor's word ("I have heard") in a speech of appointment. The rule is not abstinence: it is order at the offerings; the first gift is ale.
+- **DY 40–44:** 17 chiefs and 1,709 people are given and moved off their land, in one list with clothes and horses.
+- **BG:** the same man is 毛伯 before the office and 毛公 after it. The defeated "were dim to Heaven's command": the enemy, too, is judged by the mandate.
+- **SQ:** two parallel hymns, six kings and five ancestors, in one mould; the family came to King Wu only after Yin was cut down, and says so. The southern campaign of King Zhao is praised; its end is not told.
+- **W5:** promised, admitted: five fields; walked and handed over: four, and a dwelling. No price is named, nor the words of the oath. "The first land sale" rests on one graph.
+- Parallels: four, all shared motifs: HE 18 (1 Kgs 3:7), DY 15 (Dan 2:21), DY 18 (Prov 31:4–5), W5 23 (Gen 23:16–18, divergence).
+
+### Tool
+- A formula clause cannot take an opening quotation mark (DY 3, 32, 45; BG 23 are in `exceptions.tsv`): strip `"` at both ends and inside before the comparison, or DK 30 and MG 1, 21, 38, 50, 64 will need the same.
+- The gate for "yang" flags the names `צ׳יָאנְג` and `לְיָאנְג` (SQ 50, 52, 56; W5 2, 11): the lookbehind should include the geresh.
