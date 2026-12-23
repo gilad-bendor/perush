@@ -35,3 +35,4 @@ No run of this round waits for the user's approval.
 - 2026-12-23 17:07 UTC: run 4 launched: all six runs are launched.
 - 2026-12-23 17:25 UTC: check-in – runs 4, 5, 6 working.
 - 2026-12-23 18:25 UTC: run 6 done and accepted (its 92 SEAL pages fetched here, its verifier, the hymn and love verifiers and the quotes pass); no question for the user. For the finalization: its splits (*qimmatu*, *šērtu*, *bāštu*, *ernittu*, *sūqu*, *kapāru*, *anzanuzû*); a reader for five lines changed after the reviews (FH1.6, FH1.7, SC9.11, GA1.iii19, DS5.9), the translation's head and the index's key findings. The free slot goes to the finalization's first batch, the Vedic one (its corpus is in no running run).
+- 2026-12-23 18:32 UTC: `finalization-plan.md` written; batch V (the Vedic lines, 553 to read) launched as a sub-agent beside runs 4 and 5: three agents.
