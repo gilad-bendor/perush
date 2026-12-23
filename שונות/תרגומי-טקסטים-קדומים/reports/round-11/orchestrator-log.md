@@ -7,7 +7,7 @@ Started by the Round 10 session. Plan: `translation-program.md`, "Round 11".
 |---|---|---|---|---|---|
 | 1 (RV5) | the Rigveda, Book 5 whole | `session_01UnH1L238WrPoHqXTwaBZYB` | `translation-round-11-run-1` | 2026-12-22 22:51 UTC | **done** 2026-12-23 06:30 UTC (87 hymns, 2,860 pādas, every part independently reviewed + a consistency pass; report `run-1.md`, commit 4bc6dd65); archived |
 | 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | `session_01UnH1L3ZMDmJt8MwAvQHpto` | `translation-round-11-run-2` | 2026-12-22 22:51 UTC | **done** 2026-12-23 03:29 UTC (25 texts, 2,134 lines, every text independently reviewed – 198 lines changed; the new corpus `הימנוני-אינאנה-ושיריה/`; report `run-2.md`, commit 88e9a3d1); archived |
-| 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | `session_01UnH1L4UTpSSJKNnrcXmjCa` | `translation-round-11-run-3` | 2026-12-22 22:51 UTC | running, 1 agent |
+| 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | `session_01UnH1L4UTpSSJKNnrcXmjCa` | `translation-round-11-run-3` | 2026-12-22 22:51 UTC | **done** 2026-12-23 06:59 UTC (four projects, 1,315 lines, every text independently reviewed – 221 lines changed; report `run-3.md`, commit 3aa9bfb1); archived |
 | 4 (HI3) | the Hittite rites of kingship and the dead | `session_01UnH1L5NJFuygMJGsWVFWaT` | `translation-round-11-run-4` | 2026-12-23 03:30 UTC | running, 1 agent |
 | 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | – | – | – | the next free slot (run 1 is merged; the *bráhman* rules: renderings §11.56) |
 | 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | `session_01UnH1L5uZhcyirmgc3pVsoc` | `translation-round-11-run-6` | 2026-12-23 06:31 UTC | running, 1 agent |
@@ -36,3 +36,4 @@ No run of this round waits for the user's approval.
 - 2026-12-23 06:25 UTC: check-in – runs 1, 3, 4 working. `main` moved: Round 10.2 (another session) compared Vd 2 and the Old Avestan Yasna with avesta.org and TITUS and corrected nine lines; taken in at the next `new-child`.
 - 2026-12-23 06:30 UTC: run 1 done. Its six questions are readings, settled by the lead as drafted (the alternatives are in the notes): `questions-for-user.md`. Its seven splits are for the finalization. Run 6 (ZH4) takes the slot; run 5 (UP3) gets the next one.
 - 2026-12-23 06:31 UTC: `main` (82b25fc6) merged by hand (`history.md`, `tools.md`: both additions kept); run 6 launched.
+- 2026-12-23 06:59 UTC: run 3 done; no question that blocks; its twelve splits are for the finalization. Run 5 (UP3, the Chāndogya) takes the slot.
