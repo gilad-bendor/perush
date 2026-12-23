@@ -1,0 +1,23 @@
+# Rigveda 6.32 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_06.tei.
+1a	ápūrvyā purutámāny asmai	`ápūrvyā` – ápūrvya- (nominal stem; ACC.N.PL) ‖ `purutámāni` – purutáma- (nominal stem; ACC.N.PL.SUP) ‖ `asmai` – ayám (pronoun; DAT.M.SG)
+1b	mahé vīrā́ya taváse turā́ya	`mahé` – máh- (nominal stem; DAT.M.SG) ‖ `vīrā́ya` – vīrá- (nominal stem; DAT.M.SG) ‖ `taváse` – tavás- (nominal stem; DAT.M.SG) ‖ `turā́ya` – turá- 1 (nominal stem; DAT.M.SG)
+1c	virapśíne vajríṇe śáṃtamāni	`virapśíne` – virapśín- (nominal stem; DAT.M.SG) ‖ `vajríṇe` – vajrín- (nominal stem; DAT.M.SG) ‖ `śáṃtamāni` – śáṃtama- (nominal stem; ACC.N.PL.SUP)
+1d	vácāṃsy āsā́ sthávirāya takṣam	`vácāṃsi` – vácas- (nominal stem; ACC.N.PL) ‖ `āsā́` – ā́s- (nominal stem; INS.N.SG) ‖ `sthávirāya` – sthávira- (nominal stem; DAT.M.SG) ‖ `takṣam` – √takṣ- (root; SG.1.SBJV.AOR.ACT)
+2a	sá mātárā sū́ryeṇā kavīnā́m	`sá` – sá- ~ tá- (pronoun; NOM.M.SG) ‖ `mātárā` – mātár- (nominal stem; ACC.F.DU) ‖ `sū́ryeṇa +` – sū́rya- (nominal stem; INS.M.SG) ‖ `kavīnā́m` – kaví- (nominal stem; GEN.M.PL)
+2b	ávāsayad rujád ádriṃ gr̥ṇānáḥ	`ávāsayat` – √vas- 1 (root; SG.3.IND.IPRF.ACT.CAUS) ‖ `ruját` – √ruj- (root; SG.3.INJ.PRS.ACT) ‖ `ádrim` – ádri- (nominal stem; ACC.M.SG) ‖ `gr̥ṇānáḥ` – √gr̥̄- 1 (root; NOM.M.SG.PRS.MED.PTCP)
+2c	svādhī́bhir ŕ̥kvabhir vāvaśānáḥ-	`svādhī́bhiḥ` – svādhī́- (nominal stem; INS.F.PL) ‖ `ŕ̥kvabhiḥ` – ŕ̥kvan- (nominal stem; INS.M.PL) ‖ `vāvaśānáḥ` – √vaś- (root; NOM.M.SG.PRF.MED.PTCP)
+2d	úd usríyāṇām asr̥jan nidā́nam	`út` – úd (invariable; LP) ‖ `usríyāṇām` – usríya- (nominal stem; GEN.F.PL) ‖ `asr̥jat` – √sr̥j- (root; SG.3.IND.IPRF.ACT) ‖ `nidā́nam` – nidā́na- (nominal stem; ACC.N.SG)
+3a	sá váhnibhir ŕ̥kvabhir góṣu śáśvan	`sá` – sá- ~ tá- (pronoun; NOM.M.SG) ‖ `váhnibhiḥ` – váhni- (nominal stem; INS.M.PL) ‖ `ŕ̥kvabhiḥ` – ŕ̥kvan- (nominal stem; INS.M.PL) ‖ `góṣu` – gáv- ~ gó- (nominal stem; LOC.M.PL) ‖ `śáśvat` – śáśvant- (nominal stem; ACC.N.SG)
+3b	mitájñubhiḥ purukŕ̥tvā jigāya	`mitájñubhiḥ` – mitájñu- (nominal stem; INS.M.PL) ‖ `purukŕ̥tvā` – purukŕ̥tvan- (nominal stem; NOM.M.SG) ‖ `jigāya` – √ji- 1 (root; SG.3.IND.PRF.ACT)
+3c	púraḥ purohā́ sákhibhiḥ sakhīyán	`púraḥ` – púr- (nominal stem; ACC.F.PL) ‖ `purohā́` – purohán- (nominal stem; NOM.M.SG) ‖ `sákhibhiḥ` – sákhi- (nominal stem; INS.M.PL) ‖ `sakhīyán` – √sakhīy- (root; NOM.M.SG.PRS.ACT.PTCP.DEN)
+3d	dr̥ḷhā́ ruroja kavíbhiḥ kavíḥ sán	`dr̥ḷhā́ḥ` – √dr̥h- (root; ACC.F.PL.PTCP-ta) ‖ `ruroja` – √ruj- (root; SG.3.IND.PRF.ACT) ‖ `kavíbhiḥ` – kaví- (nominal stem; INS.M.PL) ‖ `kavíḥ` – kaví- (nominal stem; NOM.M.SG) ‖ `sán` – √as- 1 (root; NOM.M.SG.PRS.ACT.PTCP)
+4a	sá nīvyā̀bhir jaritā́ram áchā	`sá` – sá- ~ tá- (pronoun; NOM.M.SG) ‖ `nīvyā̀bhiḥ` – nīvyā̀- (nominal stem; INS.F.PL) ‖ `jaritā́ram` – jaritár- (nominal stem; ACC.M.SG) ‖ `ácha +` – ácha (invariable)
+4b	mahó vā́jebhir mahádbhiś ca śúṣmaiḥ	`maháḥ` – mahá- (nominal stem; NOM.M.SG) ‖ `vā́jebhiḥ` – vā́ja- (nominal stem; INS.M.PL) ‖ `mahádbhiḥ` – mahā́nt- (nominal stem; INS.M.PL) ‖ `ca` – ca (invariable) ‖ `śúṣmaiḥ` – śúṣma- (nominal stem; INS.M.PL)
+4c	puruvī́rābhir vr̥ṣabha kṣitīnā́m	`puruvī́rābhiḥ` – puruvī́ra- (nominal stem; INS.F.PL) ‖ `vr̥ṣabha` – vr̥ṣabhá- (nominal stem; VOC.M.SG) ‖ `kṣitīnā́m` – kṣití- (nominal stem; GEN.F.PL)
+4d	ā́ girvaṇaḥ suvitā́ya prá yāhi	`ā́` – ā́ (invariable; LP) ‖ `girvaṇaḥ` – gírvaṇas- (nominal stem; VOC.M.SG) ‖ `suvitā́ya` – suvitá- (nominal stem; DAT.N.SG) ‖ `prá` – prá (invariable; LP) ‖ `yāhi` – √yā- 1 (root; SG.2.IMP.PRS.ACT)
+5a	sá sárgeṇa śávasā taktó átyair	`sá` – sá- ~ tá- (pronoun; NOM.M.SG) ‖ `sárgeṇa` – sárga- (nominal stem; INS.M.SG) ‖ `śávasā` – śávas- (nominal stem; INS.N.SG) ‖ `taktáḥ` – √tak- (root; NOM.M.SG.PTCP-ta) ‖ `átyaiḥ` – átya- (nominal stem; INS.M.PL)
+5b	apá índro dakṣiṇatás turāṣā́ṭ	`apáḥ` – áp- (nominal stem; ACC.F.PL) ‖ `índraḥ` – índra- (nominal stem; NOM.M.SG) ‖ `dakṣiṇatáḥ` – dakṣiṇatás (invariable) ‖ `turāṣā́ṭ` – turāṣáh- (nominal stem; NOM.M.SG)
+5c	itthā́ sr̥jānā́ ánapāvr̥d árthaṃ	`itthā́` – itthā́ (invariable) ‖ `sr̥jānā́ḥ` – √sr̥j- (root; NOM.F.PL.AOR.MED.PTCP) ‖ `ánapāvr̥t` – ánapāvr̥t (invariable) ‖ `ártham` – ártha- (nominal stem; ACC.N.SG)
+5d	divé-dive viviṣur apramr̥ṣyám	`divé-dive` – dyú- ~ div- (nominal stem; DAT.M.SG) ‖ `viviṣuḥ` – √viṣ- 2 (root; PL.3.IND.PRF.ACT) ‖ `apramr̥ṣyám` – apramr̥ṣyá- (nominal stem; ACC.N.SG)

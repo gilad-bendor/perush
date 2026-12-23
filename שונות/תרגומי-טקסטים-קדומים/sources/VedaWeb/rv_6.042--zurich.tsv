@@ -1,0 +1,19 @@
+# Rigveda 6.42 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_06.tei.
+1a	práty asmai pípīṣate	`práti` – práti (invariable; LP) ‖ `asmai` – ayám (pronoun; DAT.M.SG) ‖ `pípīṣate` – √pā- 2 (root; DAT.M.SG.PRS.ACT.PTCP.DES)
+1b	víśvāni vidúṣe bhara	`víśvāni` – víśva- (nominal stem; ACC.N.PL) ‖ `vidúṣe` – √vid- 2 (root; DAT.M.SG.PRF.ACT.PTCP) ‖ `bhara` – √bhr̥- (root; SG.2.IMP.PRS.ACT)
+1c	araṃgamā́ya jágmaye-	`araṃgamā́ya` – araṃgamá- (nominal stem; DAT.M.SG) ‖ `jágmaye` – jágmi- (nominal stem; DAT.M.SG)
+1d	-ápaścāddaghvane náre	`ápaścāddaghvane` – ápaścāddaghvan- (nominal stem; DAT.M.SG) ‖ `náre` – nár- (nominal stem; DAT.M.SG)
+2a	ém enam pratyétana	`ā́` – ā́ (invariable; LP) ‖ `īm` – īm (invariable) ‖ `enam` – ena- (pronoun; ACC.M.SG) ‖ `pratyétana` – √i- 1 (root; PL.2.IMP.PRS.ACT.LP)
+2b	sómebhiḥ somapā́tamam	`sómebhiḥ` – sóma- (nominal stem; INS.M.PL) ‖ `somapā́tamam` – somapā́tama- (nominal stem; ACC.M.SG.SUP)
+2c	ámatrebhir r̥jīṣíṇam	`ámatrebhiḥ` – ámatra- 2 (nominal stem; INS.N.PL) ‖ `r̥jīṣíṇam` – r̥jīṣín- (nominal stem; ACC.M.SG)
+2d	índraṃ sutébhir índubhiḥ	`índram` – índra- (nominal stem; ACC.M.SG) ‖ `sutébhiḥ` – √su- (root; INS.M.PL.PTCP-ta) ‖ `índubhiḥ` – índu- (nominal stem; INS.M.PL)
+3a	yádī sutébhir índubhiḥ	`yádi +` – yádi (invariable) ‖ `sutébhiḥ` – √su- (root; INS.M.PL.PTCP-ta) ‖ `índubhiḥ` – índu- (nominal stem; INS.M.PL)
+3b	sómebhiḥ pratibhū́ṣatha	`sómebhiḥ` – sóma- (nominal stem; INS.M.PL) ‖ `pratibhū́ṣatha` – √bhūṣ- (root; PL.2.IND.PRS.ACT.LP)
+3c	védā víśvasya médhiro	`véda +` – √vid- 2 (root; SG.3.IND.PRF.ACT) ‖ `víśvasya` – víśva- (nominal stem; GEN.N.SG) ‖ `médhiraḥ` – médhira- (nominal stem; NOM.M.SG)
+3d	dhr̥ṣát táṃ-tam íd éṣate	`dhr̥ṣát` – √dhr̥ṣ- (root; ACC.N.SG.PRS.ACT.PTCP) ‖ `táṃ-tam` – sá- ~ tá- (pronoun; ACC.M.SG) ‖ `ít` – íd (invariable) ‖ `ā́` – ā́ (invariable; LP) ‖ `īṣate` – √īṣ- (root; SG.3.IND.PRS.MED)
+4a	asmā́-asmā íd ándhasaḥ-	`asmā́-asmai` – ayám (pronoun; DAT.M.SG) ‖ `ít` – íd (invariable) ‖ `ándhasaḥ` – ándhas- 2 (nominal stem; GEN.N.SG)
+4b	-ádhvaryo prá bharā sutám	`ádhvaryo` – adhvaryú- (nominal stem; VOC.M.SG) ‖ `prá` – prá (invariable; LP) ‖ `bhara +` – √bhr̥- (root; SG.2.IMP.PRS.ACT) ‖ `sutám` – √su- (root; ACC.M.SG.PTCP-ta)
+4c	kuvít samasya jényasya śárdhato	`kuvít` – kuvíd (invariable) ‖ `samasya` – sama- (pronoun; GEN.M.SG) ‖ `jényasya` – jénya- (nominal stem; GEN.M.SG) ‖ `śárdhataḥ` – √śardh- (root; GEN.M.SG.PRS.ACT.PTCP)
+4d	-abhíśaster avaspárat	`abhíśasteḥ` – abhíśasti- (nominal stem; ABL.F.SG) ‖ `avaspárat` – √spr̥- (root; SG.3.SBJV.AOR.ACT.LP)
