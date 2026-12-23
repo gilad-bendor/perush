@@ -1,0 +1,15 @@
+# Rigveda 6.73 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_06.tei.
+1a	yó adribhít prathamajā́ r̥tā́vā	`yáḥ` – yá- (pronoun; NOM.M.SG) ‖ `adribhít` – adribhíd- (nominal stem; NOM.M.SG) ‖ `prathamajā́ḥ` – prathamajā́- (nominal stem; NOM.M.SG) ‖ `r̥tā́vā` – ŕ̥tāvan- (nominal stem; NOM.M.SG)
+1b	bŕ̥haspátir āṅgirasó havíṣmān	`bŕ̥haspátiḥ` – bŕ̥haspáti- (nominal stem; NOM.M.SG) ‖ `āṅgirasáḥ` – āṅgirasá- (nominal stem; NOM.M.SG) ‖ `havíṣmān` – havíṣmant- (nominal stem; NOM.M.SG)
+1c	dvibárhajmā prāgharmasát pitā́ naḥ-	`dvibárhajmā` – dvibárhajman- (nominal stem; NOM.M.SG) ‖ `prāgharmasát` – prāgharmasád- (nominal stem; NOM.M.SG) ‖ `pitā́` – pitár- (nominal stem; NOM.M.SG) ‖ `naḥ` – ahám (pronoun; GEN.PL)
+1d	ā́ ródasī vr̥ṣabhó roravīti	`ā́` – ā́ (invariable; LP) ‖ `ródasī` – ródasī- (nominal stem; ACC.F.DU) ‖ `vr̥ṣabháḥ` – vr̥ṣabhá- (nominal stem; NOM.M.SG) ‖ `roravīti` – √rū- (root; SG.3.IND.PRS.ACT.INT)
+2a	jánāya cid yá ī́vata ulokám	`jánāya` – jána- (nominal stem; DAT.M.SG) ‖ `cit` – cid (invariable) ‖ `yáḥ` – yá- (pronoun; NOM.M.SG) ‖ `ī́vate` – ī́vant- (nominal stem; DAT.M.SG) ‖ `ulokám` – uloká- (nominal stem; ACC.M.SG)
+2b	bŕ̥haspátir deváhūtau cakā́ra	`bŕ̥haspátiḥ` – bŕ̥haspáti- (nominal stem; NOM.M.SG) ‖ `deváhūtau` – deváhūti- (nominal stem; LOC.F.SG) ‖ `cakā́ra` – √kr̥- (root; SG.3.IND.PRF.ACT)
+2c	ghnán vr̥trā́ṇi ví púro dardarīti	`ghnán` – √han- (root; NOM.M.SG.PRS.ACT.PTCP) ‖ `vr̥trā́ṇi` – vr̥trá- (nominal stem; ACC.N.PL) ‖ `ví` – ví (invariable; LP) ‖ `púraḥ` – púr- (nominal stem; ACC.F.PL) ‖ `dardarīti` – √dr̥- ~ dr̥̄- (root; SG.3.IND.PRS.ACT.INT)
+2d	jáyañ chátrūm̐r amítrān pr̥tsú sā́han	`jáyan` – √ji- 1 (root; NOM.M.SG.PRS.ACT.PTCP) ‖ `śátrūn` – śátru- (nominal stem; ACC.M.PL) ‖ `amítrān` – amítra- (nominal stem; ACC.M.PL) ‖ `pr̥tsú` – pŕ̥t- (nominal stem; LOC.F.PL) ‖ `sā́han` – √sah- (root; NOM.M.SG.PRS.ACT.PTCP)
+3a	bŕ̥haspátiḥ sám ajayad vásūni	`bŕ̥haspátiḥ` – bŕ̥haspáti- (nominal stem; NOM.M.SG) ‖ `sám` – sám (invariable; LP) ‖ `ajayat` – √ji- 1 (root; SG.3.IND.IPRF.ACT) ‖ `vásūni` – vásu- (nominal stem; ACC.N.PL)
+3b	mahó vrajā́n gómato devá eṣáḥ	`maháḥ` – máh- (nominal stem; ACC.M.PL) ‖ `vrajā́n` – vrajá- (nominal stem; ACC.M.PL) ‖ `gómataḥ` – gómant- (nominal stem; ACC.M.PL) ‖ `deváḥ` – devá- (nominal stem; NOM.M.SG) ‖ `eṣáḥ` – eṣá (pronoun; NOM.M.SG)
+3c	apáḥ síṣāsan svàr ápratīto	`apáḥ` – áp- (nominal stem; ACC.F.PL) ‖ `síṣāsan` – √sanⁱ- (root; NOM.M.SG.PRS.ACT.PTCP.DES) ‖ `svàr` – svàr- (nominal stem; ACC.N.SG) ‖ `ápratītaḥ` – ápratīta- (nominal stem; NOM.M.SG)
+3d	bŕ̥haspátir hánty amítram arkaíḥ	`bŕ̥haspátiḥ` – bŕ̥haspáti- (nominal stem; NOM.M.SG) ‖ `hánti` – √han- (root; SG.3.IND.PRS.ACT) ‖ `amítram` – amítra- (nominal stem; ACC.M.SG) ‖ `arkaíḥ` – arká- (nominal stem; INS.M.PL)

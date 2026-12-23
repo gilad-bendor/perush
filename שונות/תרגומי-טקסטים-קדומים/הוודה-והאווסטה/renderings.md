@@ -61,7 +61,7 @@ In the apparatus, Sanskrit and Avestan words are written in Latin transliteratio
   §7 at every occurrence.
 
 ## 3. Names (binding; checked by script: where the source regex matches the folded line, the Hebrew must be in it)
-Rows marked **(BAU)** apply to the Bṛhadāraṇyaka Upaniṣad only, **(CHU)** to the Chāndogya only, **(BAU, CHU)** to both. Rows marked **(RV 7)**, **(RV 2)**, **(RV 3)**, **(RV 4)** or **(RV 5)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3), Book 3 (Round 9 run 1) Book 4 (Round 10 run 1) and Book 5 (Round 11 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
+Rows marked **(BAU)** apply to the Bṛhadāraṇyaka Upaniṣad only, **(CHU)** to the Chāndogya only, **(BAU, CHU)** to both. Rows marked **(RV 7)**, **(RV 2)**, **(RV 3)**, **(RV 4)**, **(RV 5)** or **(RV 6)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3), Book 3 (Round 9 run 1) Book 4 (Round 10 run 1) and Book 5 (Round 11 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
 s, ṛ = r, ϑ = th, ə = e, spaces around words). A name used as a common noun in another text (Agni = fire, Mitra =
 friend, Vṛtra = obstacle) is written here only for the texts where it is a name (§3.2 says how the common noun is
 rendered).
@@ -233,6 +233,49 @@ rendered).
 | Śucadratha (RV 5) | ` saucadrath` | `שׁוּצַ'דְרַתְהָה` |  | patronymic `בן …` (5.79.2a) |
 | Vayya, Vāyya (RV 5) | ` vayy(?:e\|aya)\b` | `וַיְיָה` |  | 2.13.12b, 4.19.6b; `בן וַיְיָה` 5.79.1–3 |
 | Trivr̥ṣan (RV 5) | ` traivrsn` | `טְרִיוְרִשַׁן` |  | patronymic `בן …` (5.27.1c) |
+| Bharadvāja (RV 6) | ` bharadvaj` | `בְּהַרַדְוָאגַ'ה` |  | the poet of Book 6 and his family (pl. `בני בְּהַרַדְוָאגַ'ה`, as the Atris; the patronymic *bhā́radvāja* `בן בְּהַרַדְוָאגַ'ה`, 6.51.12b; *bharadvājavát* `כמו בְּהַרַדְוָאגַ'ה`); the Brāhmaṇas' and Upaniṣads' Bhāradvāja keeps its long ā (Round 12 run 1) |
+| Tugra (RV 6) | ` tugr` | `טוּגְרָה` |  | 6.20.8c, 6.26.4c; Bhujyu's father, 6.62.6b |
+| Vetasu (RV 6) | ` vetas(?:um\|ave)\b` | `וֵטַסוּ` |  | 6.20.8a, 6.26.4c |
+| Daśoṇi (RV 6) | ` dason(?:im\|aye)\b` | `דַשׁוֹנִי` |  | 6.20.4b, 8a |
+| Daśadyu (RV 6) | ` dasadyu` | `דַשַׁדְיוּ` |  | 6.26.4b |
+| Tuji (RV 6) | ` tujim\b` | `טוּגִ'י` |  | 6.26.4d |
+| Pīṭhīnas (RV 6) | ` pithinas` | `פִּיתְהִינַס` |  | 6.26.6c |
+| Raji (RV 6) | ` rajim\b` | `רַגִ'י` |  | 6.26.6c |
+| Pratardana (RV 6) | ` pratardan` | `פְּרַתַרְדַּנָה` |  | patronymic `בן …` (6.26.8c); the form of KSU 3 |
+| Kṣatraśrī (RV 6) | ` ksatrasri` | `קְשַׁטְרַשְׁרִי` |  | 6.26.8c |
+| Abhyāvartin (RV 6) | ` abhyavart` | `אַבְּהְיָאוַרְטִין` |  | the donor of 6.27.5b, 8c |
+| Cayamāna (RV 6) | ` cayamanaya\b\|(?<=abhyavarti) cayamano` | `צַ'יַמָאנָה` |  | patronymic `בן …` (6.27.5b, 8c); *cā́yamāna* in 7.18.8d is a participle |
+| Varaśikha (RV 6) | ` varasikh` | `וַרַשִׁיקְהָה` |  | 6.27.4b, 5a |
+| the Vr̥cīvants (RV 6) | ` vrciv` | `וְרִצִ'יוַנְט` |  | 6.27.5–7 |
+| Hariyūpīyā (RV 6) | ` d?hariyupi` | `הַרִיוּפִּייָא` |  | 6.27.5c: a place or a river |
+| Yavyāvatī (RV 6) | ` yavyavat` | `יַוְיָאוַטִי` |  | 6.27.6b: a river |
+| Pr̥thu (RV 6) | ` parthav` | `פְּרִתְהוּ` |  | *pārthavá* `בני פְּרִתְהוּ` (6.27.8d) |
+| Tūrvayāṇa (RV 6) | ` turvayan` | `טוּרְוַיָאנָה` |  | 6.18.13d |
+| Cumuri (RV 6) | ` cumur\|cumuri\b` | `צ'וּמוּרִי` |  | with Dhuni `דְּהוּנִי` (by hand: *dhúni* is also "roaring" `שואג`); 2.15.9a, 7.19.4c, 6.18.8b, 6.20.13b, 6.26.6b |
+| Namī (RV 6) | ` namim\b` | `נַמִי` |  | 6.20.6c |
+| Sāpya (RV 6) | ` sapyam\b` | `סָאפְּיָה` |  | Namī's surname or patronymic (6.20.6c) |
+| Navavāstva (RV 6) | ` navavastv` | `נַוַוָאסְטְוָה` |  | 6.20.11c |
+| Śāṇḍa (RV 6) | ` sando\b` | `שָׁאנְדָה` |  | a donor (6.63.9c) |
+| Sumīḷha (RV 6) | ` sumilhe\b` | `סוּמִילְהָה` |  | 6.63.9b |
+| Peruka (RV 6) | ` peruke` | `פֵּרוּקָה` |  | 6.63.9b |
+| Puraya (RV 6) | ` purayasya\b` | `פּוּרַיָה` |  | 6.63.9a |
+| Purupanthā (RV 6) | ` purupanth` | `פּוּרוּפַּנְתְהָא` |  | 6.63.10b |
+| Br̥bu (RV 6) | ` brbu` | `בְּרִבּוּ` |  | the generous Paṇi carpenter (6.45.31–33) |
+| Prastoka (RV 6) | ` prastok` | `פְּרַסְטוֹקָה` |  | 6.47.22a |
+| Sārñjaya (RV 6) | ` sarnjay` | `סְרִנְגַ'יָה` |  | patronymic `בן …` (6.47.25b) |
+| Aśvatha (RV 6) | ` asvathah payave` | `אַשְׁוַתְהָה` |  | 6.47.24c |
+| Pāyu (RV 6) | ` payave\b` | `פָּאיוּ` |  | 6.47.24c; elsewhere *pāyú* is `שומר` |
+| Varcin (RV 6) | ` varcin` | `וַרְצִ'ין` |  | 2.14.6c, 4.30.15a, 7.99.5c, 6.47.21d |
+| Vadhryaśva (RV 6) | ` vadhryasv` | `וַדְהְרְיַשְׁוָה` |  | Divodāsa's father (6.61.1b) |
+| Br̥saya (RV 6) | ` brsay` | `בְּרִסַיָה` |  | 6.61.3b |
+| the Paṇis (RV 6) | ` pan(?:im\|ir\|ih\|er\|eh\|inam\|imr\|imh\|in\|ayah)\b` | `פַּנִי` |  | the rich who give nothing (`הַפַּנִי`, as Books 7, 2, 3, 4, 5) |
+| Atithigva (RV 6) | ` atithigv` | `אַתִיתִיגְוָה` |  | Divodāsa's other name (6.18.13b, 6.26.3d, 6.47.22c) |
+| Dadhyañc (RV 6) | ` dadhyann` | `דַּדְהְיַנְץ'` |  | Atharvan's son (6.16.14a); the form of BAU 2.5 |
+| Atharvan (RV 6) | ` atharv` | `אַתְהַרְוַן` |  | 6.15.17a, 6.16.13–14, 6.47.24b |
+| Tr̥kṣi (RV 6) | ` trks` | `טְרִקְשִׁי` |  | 6.46.8a |
+| Druhyu (RV 6) | ` druhy(?:av\|u\|avas\|avah\|avo\|um)\b` | `דְּרוּהְיוּ` |  | 6.46.8a, 7.18 |
+| Vadhrimatī (RV 6) | ` vadhrimat` | `וַדְהְרִימַטִי` |  | "she whose husband is a gelding" (6.62.7b) |
+| Kākambīra (RV 6) | ` kakambir` | `קָאקַמְבִּירָה` |  | a tree (6.48.17a) |
 | Yājñavalkya (BAU) | ` yajnavalky` | `יָאגְ'נַוַלְקְיָה` |  | the sage of BAU 2–4 (Round 10 run 6) |
 | Maitreyī (BAU) | ` maitrey` | `מַיְטְרֵיִי` |  | his wife, "who spoke of brahman" (2.4, 4.5) |
 | Kātyāyanī (BAU) | ` katyayan(?!iputr)` | `קָאטְיָאיַנִי` |  | his other wife |
@@ -710,6 +753,30 @@ Never in a line, a note or an intro as if the text said it: `בראשית`, the 
 - **2.13** (the chant woven on the act of love) and **5.8** (the woman as a fire): translate as it stands; the note says in one plain sentence what it says, 2.13.2h (*na kāṃcana pariharet*) included.
 - **5.10.7** (birth in a good or a foul womb, "a dog's, a pig's, or a *caṇḍāla*'s") and **5.24.4**: the caste words stand as the text has them; the note says plainly what they mean, without softening.
 - The famous paraphrases are to be checked, not followed: "thou art that", "Being", "the Infinite" (*bhūman*), "the Self", "the city of Brahman", "I am indeed this whole world" (7.25.1: *aham evedaṃ sarvam* in a list of directions).
+
+### 5.13 The Rigveda, Book 6 (Round 12 run 1; pre-set by the coordinator before the first line, from `vedic_tools.py freq RV6` and the book's repeated pādas)
+Book 6 is the hymnal of the Bharadvājas: 16 hymns to Agni (6.1–16), 30 to Indra (6.17–27, 29–46, with the blessing of the cows 6.28), the composite 6.47 (Soma,
+Indra, the donors, the chariot, the drum) and 6.48, the All-Gods (6.49–52), the Pūṣan group (6.53–58), Indra–Agni (6.59–60), Sarasvatī (6.61), the Aśvins, Dawn, the
+Maruts, the pairs of gods (6.67–74), and the blessing of the weapons (6.75). **Books 7, 2, 3, 4 and 5 bind every lemma they fixed** (§5.5–§5.7, §5.9, §5.11,
+§11.10–§11.35, §11.46–§11.53, §11.57–§11.67, and the harmonizations §11.22, §11.28, §11.45, §11.55, **§11.69**; `freq` and `lexmap` print them) – one Hebrew per
+lemma across the six books. The rows are **drafts**: the translator who meets the first copy reads the Sanskrit, its accents and cases, fixes the string, and every later copy follows it.
+| Source | Hebrew (draft) | Why / note |
+|---|---|---|
+| *mádema śatáhimāḥ suvī́rāḥ* | `נתבסם נא, בני מאה חורפים, רבי־גיבורים.` | the family refrain (6×: 6.4.8d, 10.7b, 12.6d, 13.6d, 17.15b, 24.10d): √*mad* `התבסם`; *śatáhimā* `בת־מאה־חורפים` (2.1.11c); *suvī́ra* `רב־גיבורים` – translator 1 |
+| *áchā no mitramaho deva devā́n … tā́ tarema távā́vasā tarema* | – | 6.2.11 = 6.14.6 (the last pāda also 6.15.15e): five pādas; √*tr̥̄* three times – keep one verb; *mitrámahas* by `lexmap` – translator 1 |
+| *ayáṃ sá sóma indra te sutáḥ píba* | `הנה הסומה הזה, אִינְדְּרָה, סחוט לך: שתה!` | 6.43.1–4c – translator 2 (`סוֹמָה` always vocalized) |
+| *sómaḥ sutáḥ sá indra te / ásti svadhāpate mádaḥ* | – | 6.44.1–3cd: *svadhā́* `כוח עצמי` (Books 7, 4) – translator 2 |
+| *áthem asmábhyaṃ randhaya* | – | 6.53.5–7c: √*radh* `lexmap '^radh'` – translator 3 |
+| the weapons of 6.75 | *várman* `שריון`; *dhánus* / *dhánvan* `קשת` (one bow, two stems; *dhánvan* "waste land" is `מדבר`); *jyā́* `יֶתֶר` (vocalized: "remainder"); *ā́rtnī* the bow's two tips; *iṣudhí* `אַשְׁפָּה` (always vocalized: "rubbish"); *íṣu* `חץ`; *bā́ṇa* another word than *íṣu*; *hastaghná* `מגן־היד`; *áśvājani* `שוט־סוסים` (5.62.7d) | the hymn blesses each weapon in turn: **the riddles of stanzas 3–5 stay riddles in the line** (the bowstring whispers like a woman, the quiver is the father of many) – the solution only where the Sanskrit names it; the Bible's `אשפה` with sons (Ps 127:5) and `מגן` only in the apparatus – translator 3 |
+| 6.28, the cows | *gā́vaḥ* `הפרות`; *goṣṭhá*, *khilyá*, *saṃskr̥tatrá*, *taskará* `השודד`, *stená* `הגנב`, *gópati* `אדון־הפרות`, *hetí* `קליע`, √*pr̥c* `ערבב` | "the cows are Bhaga, the cows are Indra": keep the bare identification; no `ברכה` for *bhadrá* (`טוב`) – translator 2 |
+| Pūṣan 6.53–58 | *ā́ghr̥ṇi* `הלוהט`; *ajā́śva* "whose horses are goats"; *ā́rā* the awl; *karambhā́d* (`דייסת־שעורה`, 3.52); *paśupā́* `שומר־הבהמות`; *pathás pati* "lord of the road"; √*rikh* + *kikirā́* | the god of roads who finds lost cattle; the violence of 6.53 (tear open the Paṇis' hearts with an awl) stands as it is – translator 3 |
+| Sarasvatī 6.61 | *vājínīvatī* `בעלת סוסות־הפרס`; *saptásvasar*; *triṣadhásthā*; *r̥ṇacyút* | river and goddess at once; *r̥ṇacyút* is disputed ("debt-remover" / "who shakes the debtor", Jamison) – translator 3 |
+| the drum 6.47.29–31 | *dundubhí* `תוף` (BAU) | the drum is addressed; √*śvas*, √*krand*, √*stan* `רעם` one Hebrew each – translator 3 |
+| the donors 6.27, 6.45.31–33, 6.47.22–25, 6.63.9–10 | §3.1 "(RV 6)" | the gift lists: every number and kind of thing; words opaque to the editors marked `(?)` |
+| 6.9 the light inside | *jyótis* `אור`, *mánas* `מחשבה`, *hŕ̥d* `לב`; the weaving words *tántu*, *ótu* | Agni Vaiśvānara, "a light set for seeing"; the poet's "my ears fly open, my eye": no "enlightenment", no "soul" in line, note or intro – translator 1 |
+| *hímā*, *hemantá* | `חורף` | "a hundred winters" is a full life; Ps 90 / Gen 6:3 only in the apparatus, if at all |
+| *ari*, *aryá*, *ā́rya* | `הארי` … by `lexmap` | Book 7's distinctions: never "Aryan" |
+| *ā́bharat … bhr̥ṣṭí*, *vájra* | `וַגְ'רָה` | Books 7, 2, 3, 4, 5 |
 
 ## 6. (reserved for the LXX layer – not applicable: no Greek)
 

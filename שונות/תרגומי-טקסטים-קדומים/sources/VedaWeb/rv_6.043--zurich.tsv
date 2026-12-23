@@ -1,0 +1,15 @@
+# Rigveda 6.43 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_06.tei.
+1a	yásya tyác chámbaram máde	`yásya` – yá- (pronoun; GEN.M.SG) ‖ `tyát` – syá- ~ tyá- (pronoun; ACC.N.SG) ‖ `śámbaram` – śámbara- (nominal stem; ACC.M.SG) ‖ `máde` – máda- (nominal stem; LOC.M.SG)
+1b	dívodāsāya randháyaḥ	`dívodāsāya` – dívodāsa- (nominal stem; DAT.M.SG) ‖ `randháyaḥ` – √randh- (root; SG.2.INJ.PRS.ACT.CAUS)
+1c	ayáṃ sá sóma indra te sutáḥ píba	`ayám` – ayám (pronoun; NOM.M.SG) ‖ `sá` – sá- ~ tá- (pronoun; NOM.M.SG) ‖ `sómaḥ` – sóma- (nominal stem; NOM.M.SG) ‖ `indra` – índra- (nominal stem; VOC.M.SG) ‖ `te` – tvám (pronoun; DAT.SG) ‖ `sutáḥ` – √su- (root; NOM.M.SG.PTCP-ta) ‖ `píba` – √pā- 2 (root; SG.2.IMP.PRS.ACT)
+2a	yásya tīvrasútam mádam	`yásya` – yá- (pronoun; GEN.M.SG) ‖ `tīvrasútam` – tīvrasúta- (nominal stem; ACC.M.SG) ‖ `mádam` – máda- (nominal stem; ACC.M.SG)
+2b	mádhyam ántaṃ ca rákṣase	`mádhyam` – mádhya- (nominal stem; ACC.N.SG) ‖ `ántam` – ánta- (nominal stem; ACC.M.SG) ‖ `ca` – ca (invariable) ‖ `rákṣase` – √rakṣⁱ- (root; SG.2.IND.PRS.MED)
+2c	ayáṃ sá sóma indra te sutáḥ píba	`ayám` – ayám (pronoun; NOM.M.SG) ‖ `sá` – sá- ~ tá- (pronoun; NOM.M.SG) ‖ `sómaḥ` – sóma- (nominal stem; NOM.M.SG) ‖ `indra` – índra- (nominal stem; VOC.M.SG) ‖ `te` – tvám (pronoun; DAT.SG) ‖ `sutáḥ` – √su- (root; NOM.M.SG.PTCP-ta) ‖ `píba` – √pā- 2 (root; SG.2.IMP.PRS.ACT)
+3a	yásya gā́ antár áśmano	`yásya` – yá- (pronoun; GEN.M.SG) ‖ `gā́ḥ` – gáv- ~ gó- (nominal stem; ACC.F.PL) ‖ `antár` – antár (invariable; LP) ‖ `áśmanaḥ` – áśman- (nominal stem; ABL.M.SG)
+3b	máde dr̥ḷhā́ avā́sr̥jaḥ	`máde` – máda- (nominal stem; LOC.M.SG) ‖ `dr̥ḷhā́ḥ` – √dr̥h- (root; ACC.F.PL.PTCP-ta) ‖ `avā́sr̥jaḥ` – √sr̥j- (root; SG.2.IND.IPRF.ACT.LP)
+3c	ayáṃ sá sóma indra te sutáḥ píba	`ayám` – ayám (pronoun; NOM.M.SG) ‖ `sá` – sá- ~ tá- (pronoun; NOM.M.SG) ‖ `sómaḥ` – sóma- (nominal stem; NOM.M.SG) ‖ `indra` – índra- (nominal stem; VOC.M.SG) ‖ `te` – tvám (pronoun; DAT.SG) ‖ `sutáḥ` – √su- (root; NOM.M.SG.PTCP-ta) ‖ `píba` – √pā- 2 (root; SG.2.IMP.PRS.ACT)
+4a	yásya mandānó ándhaso	`yásya` – yá- (pronoun; GEN.M.SG) ‖ `mandānáḥ` – √mand- (root; NOM.M.SG.AOR.MED.PTCP) ‖ `ándhasaḥ` – ándhas- 2 (nominal stem; GEN.N.SG)
+4b	mā́ghonaṃ dadhiṣé śávaḥ	`mā́ghonam` – mā́ghona- (nominal stem; ACC.N.SG) ‖ `dadhiṣé` – √dhā- 1 (root; SG.2.IND.PRF.MED) ‖ `śávaḥ` – śávas- (nominal stem; ACC.N.SG)
+4c	ayáṃ sá sóma indra te sutáḥ píba	`ayám` – ayám (pronoun; NOM.M.SG) ‖ `sá` – sá- ~ tá- (pronoun; NOM.M.SG) ‖ `sómaḥ` – sóma- (nominal stem; NOM.M.SG) ‖ `indra` – índra- (nominal stem; VOC.M.SG) ‖ `te` – tvám (pronoun; DAT.SG) ‖ `sutáḥ` – √su- (root; NOM.M.SG.PTCP-ta) ‖ `píba` – √pā- 2 (root; SG.2.IMP.PRS.ACT)
