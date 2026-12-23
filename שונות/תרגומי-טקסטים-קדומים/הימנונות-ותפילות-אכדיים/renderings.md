@@ -246,3 +246,4 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 ### 7.4 Merged from the parts
 **UI-A (SI1–SI5, SI8), 2026-12-23.** The "Decisions" and "Proposals" of `6-נשיאת-יד-לאשתר/project.md` § UI-A are **accepted as written and bind** every later text: read both lists before drafting (light, epithets, the sufferer, the plea, the rite). The heads: *aḫulapki* `"רַב!" (מפיך)`,
 *aḫulap* + noun `"רַב!" על …`; *ilūtu* `אֵלוּת`, vocalized (ISL i2, vi and MD aligned the same day, from `אלוהות`); *šamāru* "extol" `העריץ`.
+**UI-B (SI10–SI31), 2026-12-23.** The "Decisions" and "Proposals" of § UI-B are **accepted as written and bind**. Ruled: *šarāḫu*, *šarḫu*, *šitarruḫu* in the Standard Babylonian texts `הידר` / `הדור` / `מתהדר` (`פאר` is *dalālu*'s; the noun *bāštu* `הָדָר` stays beside it, a split by word class); the Old Babylonian texts keep `התפאר`: for the lead.

@@ -56,7 +56,7 @@ two rite blocks of SI2 (107–110) and SI3 (25–29) are printed by eBL as one p
 | SI2 16 | *ēkīam lā uṣṣurā uṣurātīki ēkīam lā nadû parakkūki* | היכן לא צוירו צורותייך? היכן לא הונחו דוכנייך? | יחזקאל מג:יא | [cognate] | *eṣēru*, *uṣurtu* ~ צורה, the drawn plan of a temple |
 | SI2 20 | *ana hissat šumīki šamû u erṣetu irubbū* | להזכרת שמך השמים והארץ רועדים, | תהלים קד:לב | [equivalent] | the earth quakes; there at his look, here at her name |
 | SI2 22 | *šumki rašbu ištammarā tenēšētu* | את שמך הנורא מעריצים בני האדם. | תהלים צט:ג | [equivalent] | the name itself is awesome |
-| SI2 25 | *dīn baʾūlāti ina kitti u mīšari tadinnī attī* | את דין הנתינים באמת ובמישרים אַתְּ דנה. | תהלים צו:י | [cognate] | *diānu* ~ דין, *mīšaru* ~ מישרים, the peoples judged: three matching words |
+| SI2 25 | *dīn baʾūlāti ina kitti u mīšari tadinnī attī* | את דין הנתינים באמת ובמישרים דנה אַתְּ. | תהלים צו:י | [cognate] | *diānu* ~ דין, *mīšaru* ~ מישרים, the peoples judged: three matching words |
 | SI2 26 | *tapallasī habla u šagša tušteššerī uddakam* | אַתְּ מביטה בחבול ובמוכה, מיישרת (אותם) כל היום. | תהלים קמו:ז | [equivalent] | justice for the wronged |
 | SI2 27 | *ahulapki bēlet šamê u erṣeti rēʾât nišī apâti* | "רַב!" (מפיך), גבירת השמים והארץ, רועת האנשים הרבים! | שמואל ב כד:טז; תהלים כג:א | [equivalent] | *aḫulap* "enough!" = רב, the word that stops the plague; the shepherd of people |
 | SI2 28 | *ahulapki bēlet eanna quddušu šutummu ellu* | "רַב!" (מפיך), גבירת אֵאַנָּה המקודש, האוצר הטהור! | – | [cognate] | the word: *quddušu* ~ מקודש |
@@ -80,7 +80,7 @@ two rite blocks of SI2 (107–110) and SI3 (25–29) are printed by eBL as one p
 | SI2 52 | *rīmu šabbasû kabattaki lippašra* | רְאֵם כועס מאוד, כְּבֵדֵךְ יתפייס; | במדבר כג:כב | [cognate] | *rīmu* ~ ראם, of a deity |
 | SI2 53 | *damqātu īnāki libšâ elīya* | עיני חסדך יהיו עליי; | תהלים לג:יח | [equivalent] | the deity's eyes with favour upon the worshipper |
 | SI2 54 | *ina būnīki namrūti kīniš naplisīnni yâši* | בתוארך הבהיר בנאמנות הביטי בי, בי; | במדבר ו:כה | [equivalent] | the shining face |
-| SI2 55 | *ukkišī upīša lemnūti ša zumrīya nūrki namra lūmur* | גרשי את המַעֲבָדִים הרעים אשר בגופי, את אורך הבהיר אראה נא! | תהלים לו:י | [equivalent] | to see (the) light by the deity's light |
+| SI2 55 | *ukkišī upīša lemnūti ša zumrīya nūrki namra lūmur* | גרשי את המַעֲבָדִים הרעים אשר בגופי, את אוֹרֵךְ הבהיר אראה נא! | תהלים לו:י | [equivalent] | to see (the) light by the deity's light |
 | SI2 56 | *adi mati bēltī bēlū dabābīya nekelmûʾinnī-ma* | עד מתי, גבירתי, בעלי ריבי מזעיפים אליי פנים, | תהלים ו:ד | [cognate] | *adi mati* ~ עד מתי: the cry itself |
 | SI2 56 | *adi mati bēltī bēlū dabābīya nekelmûʾinnī-ma* | עד מתי, גבירתי, בעלי ריבי מזעיפים אליי פנים, | איוב לא:לה | [equivalent] | the opponent at law |
 | SI2 57 | *ina surrāti u lā kīnāti ikappudūni lemnēti* | בשקרים ובלא־נְכוֹנוֹת חושבים עליי רעות? | תהלים מא:ח | [equivalent] | planning evil against me |
@@ -166,7 +166,7 @@ two rite blocks of SI2 (107–110) and SI3 (25–29) are printed by eBL as one p
 - **A form for a woman** (SI4 12′): she sets a meal before the goddess, asks to be judged, healed and given "name and seed".
 
 ### Decisions
-- ***aḫulap*** (for the whole run): the word is `רַב!`, always vocalized and in quotation marks. With the suffix of the goddess (*aḫulapki*) `"רַב!" (מפיך)`; with the speaker's suffix `"רַב!" עליי`; + noun `"רַב!" על …`. `רב שלך` / `רב ממך` were rejected ("your rabbi", "greater than you"). It recurs in SI10 47, SI11, SI13, GPI, GPN.
+- ***aḫulap*** (for the whole run): the word is `רַב!`, always vocalized and in quotation marks. With the suffix of the goddess (*aḫulapki*) `"רַב!" (מפיך)`; with the speaker's suffix `"רַב!" עליי`; + noun `"רַב!" על …`. `רב שלך` / `רב ממך` were rejected ("your rabbi", "greater than you"). It recurs in SI10 44, SI11 20′, SI13 y+5, GPI, GPN.
 - ***ilūtu*** = `אֵלוּת`, vocalized (`אֵלוּתֵךְ`, `אֵלוּתְךָ`), with Gilgameš, Enūma eliš, Maqlû, the wisdom corpus and the netherworld corpus. This corpus's Old Babylonian texts have `אלוהות` (the Louvre hymn, two lines; the prayer to Marduk, two lines): a split for the coordinator, who should align them.
 - *māhiru* `העומד מול` beside *šāninu* `מתחרה` (SI1 11 / 12 stand together; MD's `מתחרה` for *māhiru* stands).
 - *nadû* by sense: a brick, a dais laid `הונח`; fire `השליך`; the neck `השליך` (as Sum. *gu₂ šub*); the cheek `הטה`. *damqu* of eyes `חסד`. *ešēru* G `נעשה ישר` / `ישר`.
@@ -179,7 +179,124 @@ two rite blocks of SI2 (107–110) and SI3 (25–29) are printed by eBL as one p
 **Light:** *šarūru* `קרני־אור`; *namrīrū* `נגהות`; *dipāru* `לפיד`; *nūru* `אור`; *nawru* / *namirtu* `בהיר(ה)`; *nannartu* `מְאוֹר`; *nawāru* G / D `האיר`; *zīmū* `זיו`; *akukūtu* `להבה`; *napāḫu* G / N `דלק` / `הודלק`; *kinūnu* `כירה`; *eṭû* `חשוך`; *qatru* `עשן`; *ukkulu* `חשוך מאוד`; *naʾduru* `קודר`; *belû* `כבוי`.
 **Epithets:** *kanūtu* `מטופחת`; *muttallu* `נעלה` (Ludlul); *gašru* `כביר`; *malkatu* `נסיכה`; *šagapūru* `גאה`; *lēʾû* / *lēʾât* + genitive `רבת־היכולת ב־`; *telītu* `מיומנת`; *ezzu* `זועם`; *alīlu* `אדיר`; *mummiltu* `מסעירה`; *labbu* / *labbatu* `לביא` / `לביאה`; *rīmu* `רְאֵם`; *nadru* `אכזר`; *ekdu* `פרוע`; *muttabbilat kakkī* `הנושאת כלי נשק`; *muttakkipat šadî* `המנגחת הרים` (SI13 too); *āpirat agê* `החובשת כתר`; *ḫāmimat parṣī* `האוספת את הפולחנים`; *Irninītu* `אִירְנִינִיתוּ`; *Mummu* `מוּמּוּ`.
 **The goddess acts:** *puqqu* `קשוב`; *šamāru* Gt / Gtn "extol" `העריץ` (not `שיבח`, *nâdu*'s; the older corpora have `סלסל`, `שורר`, `שיבח`: for the lead), *šamāru* "rage" `סער`; *atāru* Š `הרבה`; *šaqû* Š `הגביה`; *elû* D `העלה`; *rabû* Š `רומם`; *šâbu* `התנודד`; *narāṭu* `רטט`; *râbu* `רעד`; *ḫissatu* `הזכרה`; *kullat* / *naphar* / *gimir* `כלל`; *šupêlu* `הפך`; *paqādu* `פקד`; *ṭêmu* `דאג ל־`; *baʾūlātu* `נתינים`; *šagšu* `מוכה`, *ḫablu* `חבול`; *šutēšuru* `יישר`; *nammaššû* `הַנָּעִים`.
-**The sufferer:** *anḫu* `עייף`, *šūnuḫu* `מיוגע`, *šumruṣu* `כאוב`, *nassu* `נאנק`, *šudlupu* `נטול־שינה`; *ešâti u dalḫāti* `נבוכות ודלוחות` (the Šamaš hymn, Ludlul); *bēl dabābi* `בעל ריב` (Maqlû); *nekelmû* `הזעיף פנים`; *lillu* `כסיל`, *akû* `תשוש`, *muqqu* `רפה`; *sabāʾu* `מיטלטל`; *ṣarpiš* `בצריבה`; *ūʾa*, *â* `אוי`, `הוי`; *ḫuluqqû* `אובדן`, *šaḫluqtu* `כיליון`; *pardātu* `ביעותים`; *suḫḫur pānī* `הסבת פנים`; *libbātu* `עברה`, *raʾbu* `אחוז־חרון`, *uzzu* `זעם`, *uggatu* `קצף`, *šibsātu* `כעס`, *zenû* `התאנף`, *kimiltu* `רוגז`; *šibṭu* `מכה`, *ešītu* `מבוכה`, *saḫmaštu* `מהומה`; *niziqtu* `צער`; *šuḫarruru* `קפוא`, *šaqummatu* `דממה`; *sagû* `אולם`, *ešertu* `מקדש`; *illatu* `חבורה`, *tabīnu* `סוכה`; *pušqu* `מצוקה`, *dannatu* `דוחק`, *šapšāqu* `מצר`; *maruštu* `תלאה` + *maḫāru* `פגע` (SI10 11 too); *kīsu* `אסורים`, *kasītu* `כפיתה` (SI23 too); *upīšū* `מַעֲבָדִים` (Maqlû); *mungu* `קישיון`.
+**The sufferer:** *anḫu* `עייף`, *šūnuḫu* `מיוגע`, *šumruṣu* `כאוב`, *nassu* `נאנק`, *šudlupu* `נטול־שינה`; *ešâti u dalḫāti* `נבוכות ודלוחות` (the Šamaš hymn, Ludlul); *bēl dabābi* `בעל ריב` (Maqlû); *nekelmû* `הזעיף פנים`; *lillu* `כסיל`, *akû* `תשוש`, *muqqu* `רפה`; *sabāʾu* `מיטלטל`; *ṣarpiš* `בצריבה`; *ūʾa*, *â* `אוי`, `הוי`; *ḫuluqqû* `אובדן`, *šaḫluqtu* `כיליון`; *pardātu* `ביעותים`; *suḫḫur pānī* `הסבת פנים`; *libbātu* `עברה`, *raʾbu* `אחוז־חרון`, *uzzu* `זעם`, *uggatu* `קצף`, *šibsātu* `כעס`, *zenû* `התאנף`, *kimiltu* `רוגז`; *šibṭu* `מכה`, *ešītu* `מבוכה`, *saḫmaštu* `מהומה`; *niziqtu* `צער`; *šuḫarruru* `קפוא`, *šaqummatu* `דממה`; *sagû* `אולם`, *ešertu* `מקדש`; *illatu* `חבורה`, *tabīnu* `סוכה`; *pušqu* `מצוקה`, *dannatu* `דוחק`, *šapšāqu* `מצר`; *maruštu* `תלאה` + *maḫāru* `פגע` (SI10 12 too); *kīsu* `אסורים`, *kasītu* `כפיתה` (SI23 too); *upīšū* `מַעֲבָדִים` (Maqlû); *mungu* `קישיון`.
 **The plea and the vow:** *šubarrû* `פטור`; *mêšu* `התעלם`; *labān appi* `ליטוף אף`; *supû* `תחינה`, *sulû* / *teslītu* `תחנון`, *sullû* / *suppû* `התחנן`, *bâlu* `עתר`; *tayyarātu* `שיבות־רחמים`; *napšuru* `התפייס`; *rēša quʾʾû* `חיכה לראש`; *serdû* `מוט־נשיאה`, *abšānu* `מוטה`; *ūsu* `נוהג` (BG has *bēlet ūsi*); *išdiḫu* `מסחר משגשג`; *āmirūya* `רואיי`; *nišū rapšātu* `האנשים הפרושים לרוחב`; *ṭapiltu* `דיבה`; *dabābu* `סיפר`.
 **The rite:** *paṭīru* `מעמד` (Maqlû; so is *manzāzu*: the context separates them), *kunnu* `כונן`, *riksa rakāsu* `ערך`, *riksu* (the ritual assemblage) `מערך`, *riksa paṭāru* `פירק`; *miḫḫu* `מִיחוּ`; *riqqū* `בשמים`; *maṣḫatu* `קמח־מַצְחַתּוּ` (Ludlul); *saskû* `סולת`; *suluppu* `תמרים`; *mersu* `מֶרְסוּ`; *ḫimētu* `חמאה`; *adagurru* `כלי־אֲדַגוּרּוּ`; *zidubdubbû* `ערימות־קמח`; *šiddī šadādu* `*מתח יריעות*` (disputed); *ašāgu* `קוץ־גמלים`, *pēmtu* `גחלים`; *šahâ* `באלכסון`; *minûtu* `מניין`; *kurummatu* `מנה`.
 **Open:** SI1 8 *taklimtu*; SI2 34 *nanšât nandât*; SI2 96; SI3 27 *muqqû*; SI4 19′ *lū rēmu silītī*; SI4 27′, 29′.
+
+## UI-B (2026-12-23): SI10, SI11, SI12, SI13, SI23, SI31
+
+252 entries, all drafted; the intro now covers the twelve prayers. **Readings, each a full pass over UI-B:** (1) fidelity, Akkadian beside Hebrew; (2) consistency (`lexmap` over all twelve texts, `formulas`, `notes`); (3) the `>` lines alone.
+The fidelity pass over SI2 left open in UI-A was done too: 5 lines changed – SI2 24 (*nammaššû tenēšēti* is a genitive: `הַנָּעִים של בני האדם`), 25 (*attī* at the end, as in the Akkadian), 53b (one bracket), 55 and 64′ (`אוֹרֵךְ`: plain `אורך`
+reads "length"); and `בְּשָׂמִים` "aromatics" is vocalized (SI2 108, SI4 8′: it reads "in heaven"). The English was opened, text by text, only after the Hebrew stood on disk (SI13 in two parts; SI10, SI12, SI31 whole, in stretches longer than 40 lines).
+
+### Parallels index (UI-B)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| SI10 1 | *en₂ ištar kakkabī ilat šērti* | קסם. אִשְׁתַּר הכוכבים, אֵלַת הבוקר, | איוב לח:ז | [cognate] | *kakkabu* ~ כוכב: the stars of the morning sing to God; here the morning star is the goddess |
+| SI10 9 | *ana qibītīya qūlīm-ma šimê qabâya* | לאמירתי האזיני, שמעי את אשר אומַר! | תהלים ה:ב | [equivalent] | "give ear to my words" |
+| SI10 10 | *kīniš naplissīnnī-ma maruštī limdī* | בנאמנות הביטי בי, את תלאתי לִמְדי! | תהלים כה:יח | [equivalent] | "see my trouble" |
+| SI10 14 | *ērub nissata uṣi kūra* | באתי ביגון, יצאתי בדכדוך; | דברים כח:יט | [cognate] | *aṣû* ~ יצא: coming in and going out under a curse |
+| SI10 16 | *etbi ūʾi ušib tanēha* | קמתי ב"אוי!", ישבתי באנחה; | תהלים קלט:ב | [cognate] | *ašābu* ~ ישב: sitting and rising, the whole of a life |
+| SI10 17 | *lā ṭābam-ma aklu murrurāku kī marti* | לא טוב לי לחם, מומרר אני כמרה; | איכה ג:טו | [cognate] | *marāru* ~ מרר, *martu* ~ מרה: bitterness as food |
+| SI10 18 | *ina mayyāl mūši gilittu u pardātu* | במשכב הלילה – פלצות וביעותים; | איוב ז:יג; איוב ז:יד | [equivalent] | the bed at night brings terrors instead of rest |
+| SI10 20 | *ina dimti bullulāku ina eperī ballāku* | בדמעה מבולל אני, בעפר בלול אני. | – | [cognate] | the word: *balālu* ~ בלל, *eperu* ~ עפר |
+| SI10 20 | *ina dimti bullulāku ina eperī ballāku* | בדמעה מבולל אני, בעפר בלול אני. | תהלים קב:י | [equivalent] | tears mixed with dust / ash |
+| SI10 21 | *ištar ašar tārurī zamar tappaššara* | אשתר, במקום אשר אָרַרְתְּ – חיש תתפייסי; | – | [cognate] | the word: *arāru* ~ ארר |
+| SI10 21 | *ištar ašar tārurī zamar tappaššara* | אשתר, במקום אשר אָרַרְתְּ – חיש תתפייסי; | תהלים ל:ו | [equivalent] | anger short, favour quick |
+| SI10 22 | *aggu libbaki lirēm dīnī* | לבך הקוצף – ירחם על דיני; | – | [cognate] | the word: *rêmu* ~ רחם |
+| SI10 25 | *tayyārāti u rēmēnâti* | שָׁבָה (מכעסך) את ורחומה, | שמות לד:ו | [cognate] | *rēmēnû* ~ רחום and *enēnu* ~ חנון, in the same order, with the turning from anger (25–26) |
+| SI10 28 | *libbaki kīma abi u ummi ana ašrīšu litūr* | לבך, כמו אב ואם, אל מקומו ישוב; | תהלים קג:יג | [cognate] | *abu* ~ אב, *ummu* ~ אם: the mercy of a parent |
+| SI10 28 | *libbaki kīma abi u ummi ana ašrīšu litūr* | לבך, כמו אב ואם, אל מקומו ישוב; | הושע יא:ח | [equivalent] | the deity's heart turns over |
+| SI10 30 | *ina pīki liṣâ balāṭu* | מפיך ייצאו חיים, | דברים ח:ג | [cognate] | *aṣû* ~ יצא, *pû* ~ פה: life goes out from the deity's mouth |
+| SI10 34 | *ilu šarru kabtu u rubû [lišāqirūʾi]nni* | אֵל, מלך, נכבד ונשיא [יוקירו] אותי, | ישעיהו מג:ד | [cognate] | *aqāru* ~ יקר, with "honoured" |
+| SI10 36 | *ardu u amtu kimtu salāt[u it]bāru* | עבד ואמה, משפחה, בית־אב, ידיד, | איוב יט:טו | [equivalent] | slaves and household; in Job they already treat him as a stranger |
+| SI10 40 | *ubānu damiqtu litarriṣ arkīya* | אצבע של חסד תושט אחריי. | ישעיהו נח:ט | [divergence] | the pointed finger: only evil there, also favourable here |
+| SI10 47 | *mihha tanaqqi šamna ṭāba qaqqara tasallah šipta annīta šalāšīšu tam[annū-ma]* | מִיחוּ תנסך; שמן טוב על הקרקע תזה; את הקסם הזה שלוש פעמים תמנה. | תהלים קלג:ב | [cognate] | *šamnu ṭābu* ~ שמן טוב |
+| SI11 4' | *rubātu ša itti ellil šitluṭat danāna?* | נְשִׂיאָה אשר עם אנליל שולטת בעוז?, | – | [cognate] | the word: *šalāṭu* ~ שלט |
+| SI11 5' | *gašertu ša šarūrūša ušnammaru eklēta* | כבירה, אשר קרני־אורה מאירות חשכה, | ישעיהו ט:א | [equivalent] | light for those in darkness |
+| SI11 6' | *ittu damiqtu ša kalû abrāti* | אות של חסד לכל ההמונים, | תהלים פו:יז | [cognate] | *ittu* ~ אות: a sign for good |
+| SI11 8' | *šēru ša urhāti upattû kīma šamši* | בוקר אשר פותח דרכים כמו הַשֶּׁמֶשׁ; | – | [cognate] | the word: *petû* ~ פתח, *šamšu* ~ שמש |
+| SI11 11' | *enša ana danni teleʾʾî turra* | חלש לְחָזָק את יכולה להפוך; | ישעיהו מ:כט; תהלים עה:ח | [equivalent] | the weak made strong, the low raised |
+| SI11 12' | *šīmat lā dumqi dummuqu baši ittī[ki]* | גורל שאין בו חסד לעשות לחסד – עִמָּךְ הוא. | תהלים קל:ז | [equivalent] | favour is "with" the deity |
+| SI11 13' | *ardāti ša muššū ikkišū tudaššî parṣa [ ... ]* | עלמות אשר *זנחו את שְׁדֵיהֶן* – אַתְּ מַדְשִׁיאָה פולחן […] | בראשית א:יא | [cognate] | *dešû* ~ הדשיא |
+| SI11 24' | *ina kitti u mīša[ri lislimū ittīya]* | באמת ובמישרים [ישלימו עִמִּי]; | תהלים פה:יא | [cognate] | *salāmu* ~ שלום, reconciliation beside justice |
+| SI11 25' | *urhī līšir [padānī lidmiq]* | דרכי תִּישַׁר, [שבילי ייעשה לחסד]; | משלי ג:ו | [cognate] | *ešēru* ~ ישר, *urḫu* ~ אורח: may my way be straight |
+| SI12 6 | *mārat sîn ana dīnīya qūlī-ma* | בת סִין, לדיני האזיני; | תהלים ט:ה | [cognate] | *dīnu* ~ דין: my case before the judge |
+| SI12 7 | *ana dânīki išarūta lulli[k]* | כשאת דנה (אותי) – ביושר אלך; | מיכה ב:ז | [cognate] | *išaru* ~ ישר, *alāku* ~ הלך: to walk straight |
+| SI12 9 | *mārat sîn anhā[ku]* | בת סִין, עייף אני, | תהלים ו:ז | [cognate] | *anāḫu* ~ אנחה |
+| SI12 36 | *[mā]rat sîn lū tuklī [ ... ]* | בת סִין, היי לי מבטח […] | תהלים עא:ה | [equivalent] | "my trust" |
+| SI12 18' | *kaššāpu k[aššaptu ... ]* | מכשף ומכשפה […] | שמות כב:יז | [cognate] | *kaššaptu* ~ מכשפה |
+| SI12 19' | *ṣalmīya [ ... ]* | את צלמיי […] | – | [cognate] | the word: *ṣalmu* ~ צלם |
+| SI12 20' | *[ina akali] ušākilūʾin[ni ina šikari] išqûninni* | [בלחם] האכילו אותי, [בשיכר] השקו אותי, | – | [cognate] | the word: *akālu* ~ אכל, *šaqû* ~ השקה |
+| SI13 1 | *šumma amēlu bēl lemutti irašši lišānu ... [ ... ] ... irteneddûšu* | אם אדם קנה לו בעל־רעה, לשון … […] … רודפים ורודפים אותו, | תהלים קמ:יב | [cognate] | *lišānu* ~ לשון: "tongue" alone = slander |
+| SI13 2 | *dibbīšu idabbubū amâtīšu uštannanû karṣīšu ikkalū* | את דיבוריו הם מספרים, את דבריו משנים, את קְרָצָיו אוכלים, | תהלים נו:ו | [equivalent] | my words twisted |
+| SI13 2 | *dibbīšu idabbubū amâtīšu uštannanû karṣīšu ikkalū* | את דיבוריו הם מספרים, את דבריו משנים, את קְרָצָיו אוכלים, | דניאל ג:ח | [cognate] | *karṣī akālu* ~ אכלו קרציהון: the whole idiom |
+| SI13 4 | *ina lā edê sahrūšu ilu šarru kabtu rubû tīru nanzāzu u bāb ēkalli* | בלא ידיעה סובבים אותו; אֵל, מלך, נכבד, נשיא, איש החצר, המשמש ושער ההיכל – | תהלים יב:ט | [equivalent] | surrounded by the hostile |
+| SI13 4 | *ina lā edê sahrūšu ilu šarru kabtu rubû tīru nanzāzu u bāb ēkalli* | בלא ידיעה סובבים אותו; אֵל, מלך, נכבד, נשיא, איש החצר, המשמש ושער ההיכל – | – | [cognate] | the word: *ēkallu* ~ היכל |
+| SI13 15 | *niqâ ebba tanaqqi imitta himṣa šumê tuṭahha* | זבח צח תזבח; כתף, חֵלֶב, צלי תגיש; | ויקרא ג:ג; ויקרא ז:לב | [equivalent] | fat and a cut of the right side for the deity |
+| SI13 17 | *gizillâ ina išāt kibrīti taqâd-ma abra tuštahhaz* | אבוקה באש גפרית תקדח, ובמדורה תאחיז (אש); | – | [cognate] | the word: *kibrītu* ~ גפרית, *aḫāzu* ~ אחז |
+| SI13 18 | *kīma abra alaktašu uqtattû erēna šurmēna qanâ ṭāba asa* | כאשר המדורה את הליכתה תכלה – ארז, שורבין, קנה טוב, הדס, | ירמיהו ו:כ | [cognate] | *qanû ṭābu* ~ קנה הטוב: the two words of Jeremiah, the same incense |
+| SI13 20 | *ina mahar ištar tamannū-ma uškên mala libbašu ṣabtu idabbub teslīssu šemât* | לפני אשתר תמנה, והוא ישתחווה; את כל אשר לבו אחוז בו יספר – ותחנונו נשמע. | תהלים סב:ט | [equivalent] | free prayer: pour out your heart |
+| SI13 21 | *amēlu šū ilu šarru kabtu rubû tīru nanzāza u bāb ēkalli ittīšu isallimū* | האדם ההוא – אֵל, מלך, נכבד, נשיא, איש החצר, המשמש ושער ההיכל עמו ישלימו; | משלי טז:ז | [cognate] | *salāmu* ~ השלים: when a man pleases the god, his enemies too make peace with him |
+| SI13 27 | *irnini [ ... ] binti ellil māliku šadû igigî* | אִירְנִינָה […], בת אנליל היועץ, הר האִיגִיגִי, | – | [cognate] | the word: *bintu* ~ בת |
+| SI13 31 | *gušeʾa ša tuqunta šalumma[t namr]iš? lābišat šarūra* | גּוּשֵׁאָה, רבת־הוד בתגרה, [בבהירות]? לבושה קרני־אור, | תהלים קד:ב; תהלים קד:א | [cognate] | *labāšu* ~ לבש: a deity clothed in light |
+| SI13 33 | *mukinnat? kussî u palê ana kalīšunu šarrāni* | המכוננת? כיסא ותקופת־שלטון לכל המלכים, | שמואל ב ז:יג | [cognate] | *kussâ kunnu* ~ כונן כיסא |
+| SI13 33 | *mukinnat? kussî u palê ana kalīšunu šarrāni* | המכוננת? כיסא ותקופת־שלטון לכל המלכים, | משלי ח:טו | [equivalent] | kings rule through her (Wisdom / Ištar) |
+| SI13 37 | *[...]-lat muparr[ir]at kiṣir muštarhi* | […] המפוררת את קשר המתהדרים, | תהלים פט:יא | [equivalent] | enemies scattered |
+| SI13 x+4 | *[ ... ] ēkalli iprusū lū? [i]qabbû lemuttī* | […] ההיכל חסמו; …? אומרים רעתי; | תהלים לח:יג | [equivalent] | those who speak my harm |
+| SI13 x+14 | *[ ... ] kâši atakk[il bašâ? uzn]āya? šapalki akmis* | […] בך בטחתי, [לך] אוזניי?; תחתייך כרעתי; | תהלים לא:טו | [equivalent] | "in you I trust" |
+| SI13 x+15 | *[ ... ] lamûʾinni ... [ ... ] ... ša ... tebû arkīya* | […] מקיפים אותי … […] … אשר … קמים אחריי; | תהלים קיח:יא; תהלים ג:ב | [equivalent] | surrounded; those who rise against me |
+| SI13 x+16 | *[ ... ] eklēti [ ... ] ...-ni sapāriš* | […] חשכה […] … כמו ברשת; | תהלים ט:טז | [equivalent] | caught in a net |
+| SI13 y+5 | *ina ṣīt pīki ša lā nakār ana annanna mār annanna ardīki liqqabi ahulap* | במוצא פיך, אשר לא יוּמַר, על פלוני בן פלוני, עבדך, ייאמר: "רַב!" | תהלים פט:לה | [cognate] | *ṣīt pî* ~ מוצא פה: what has left the deity's mouth is not changed |
+| SI23 2 | *šamû u erṣetu lirīšūnikki* | השמים והארץ יגילו בך; | תהלים צו:יא | [cognate] | *šamû* ~ שמים, *erṣetu* ~ ארץ: heaven and earth rejoice |
+| SI23 7 | *ella mušēšira našâti gamla* | מקל טהור, מיישר, את נושאת; | תהלים מה:ז | [cognate] | *ešēru* ~ מישור: a rod that sets straight, in the deity's hand |
+| SI23 8 | *ana dīn kitti u mīšari attaziz maharki* | לדין אמת ומישרים עמדתי לפנייך; | תהלים ה:ד | [equivalent] | coming before the deity as before a judge |
+| SI23 9 | *ushī murṣī qibî balāṭī* | נִסְחִי את חוליי, אמרי את חַיַּי! | – | [cognate] | the word: *nasāḫu* ~ נסח |
+| SI23 12 | *šutli[mīm-m]a zēra perʾa lubēl* | הרעיפי עליי זרע; לחוטר אהיה אדון! | – | [cognate] | the word: *zēru* ~ זרע |
+| SI23 12 | *šutli[mīm-m]a zēra perʾa lubēl* | הרעיפי עליי זרע; לחוטר אהיה אדון! | ישעיהו יא:א | [equivalent] | a child as a shoot |
+| SI23 13 | *narbîki luttaʾʾ[id da]līlī ilūtīki rabīti lūtami ana apâti* | את גדולתך אשבח ואשבח, את תפארת אֵלוּתֵךְ הגדולה אשוחח לָרַבִּים. | תהלים מ:י | [equivalent] | praise before the many |
+| SI23 15 | *du₃.du₃-bi unīqa lā-petīta tanakkis libba taqallu* | מעשהו: גדייה שלא נפתחה תשחט, את הלב תקלה. | ירמיהו כט:כב | [cognate] | *qalû* ~ קלה, roast |
+| SI31 2 | *hāmimat parṣī ša ittīša šāninki mannu* | האוספת את הפולחנים אשר עמה – מתחרך מי? | שמות טו:יא | [equivalent] | "who is like you?" |
+| SI31 8 | *[ina] puhur igigî šumki ulli* | באספת האיגיגי את שמך העלה, | תהלים פב:א | [equivalent] | the assembly of the gods |
+| SI31 11 | *[šar]rūt šamê u erṣeti iqīški ellil* | את מלכות השמים והארץ העניק לך אנליל; | ירמיהו ז:יח | [equivalent] | a goddess who is queen of heaven |
+| SI31 12 | *[il]ī šūt izzazzū ṣubbutū māhāzī* | [האלים] העומדים (לפנייך) אוחזים במחוזות, | תהלים קז:ל | [cognate] | *māḫāzu* ~ מחוז |
+| SI31 13 | *[šar]rū kamsū maharki upaqqû ana kâši* | המלכים כורעים לפנייך, קשובים אלייך; | תהלים עב:יא | [equivalent] | all kings bow |
+| SI31 14 | *[dīnū] kitti mīšari maharki kunnû* | [דיני] אמת (ו)מישרים לפנייך מכוננים; | תהלים פט:טו | [equivalent] | justice established before the throne |
+| SI31 19 | *udašši serqī ellūti ana ilī šūt parṣī* | הדשאתי מנחות־פיזור טהורות לאלים של הפולחנים; | בראשית א:יא | [cognate] | *dešû* ~ הדשיא |
+| SI31 20 | *gamla pāṭir marṣī kalīšunu ummudat šumēl[ī]* | במקל, הפוטר את כל החולאים, שמאלי נסמכת; | תהלים כג:ד | [equivalent] | the staff that comforts |
+| SI31 23 | *suhhurī-ma bēltu dīnī ana surri dīnīm-ma* | פני אליי, גבירה; את דיני מיד דוּני! | תהלים כה:טז | [equivalent] | "turn to me" |
+| SI31 23 | *suhhurī-ma bēltu dīnī ana surri dīnīm-ma* | פני אליי, גבירה; את דיני מיד דוּני! | – | [cognate] | the word: *dīnu* ~ דין |
+| SI31 24 | *namru nūrki likabbiba lemnūti* | אוֹרֵךְ הבהיר יחרוך את הרעים! | תהלים צז:ג | [equivalent] | a fire that burns the enemies |
+| SI31 42 | *ša riksi šitta ina ammāti tereqqam-ma* | למערך; שתי אַמּוֹת תתרחק, | – | [cognate] | the word: *ammatu* ~ אמה |
+| SI31 49 | *šipta ištar bēlet ālī šalāšīšu tušamnāšū-ma* | ואת הקסם "אשתר, גבירת הערים" שלוש פעמים תיתן לו למנות; | הושע יד:ג | [equivalent] | to give a man the words to say |
+| SI31 51 | *balṭu mimma lemnu lā iṭehhēšu* | חייו כל רע לא ייגש אליו. | תהלים צא:י | [equivalent] | no evil shall come near |
+
+### Key findings
+- **Seven people, one mood** (SI10 34–40, SI13 4–13): god, king, notable, courtier and "the gate of the palace" are angry in one breath, and one word (*isallimū ittīšu*) reconciles them all. Prov 16:7 has it with the same verb: `בִּרְצוֹת יְהוָה דַּרְכֵי אִישׁ; גַּם אוֹיְבָיו יַשְׁלִם אִתּוֹ`.
+- **What leaves the goddess's mouth is not changed** (SI13 y+5 *ṣīt pīki ša lā nakār*): the cognate of `מוֹצָא שְׂפָתַי לֹא אֲשַׁנֶּה` (Ps 89:35); life itself "goes out" of her mouth (SI10 30; Deut 8:3).
+- **Merciful and gracious** (SI10 25–26): *rēmēnâti … ennenēti* are the cognates of `רַחוּם וְחַנּוּן` (Exod 34:6), in the same order, between two words for turning from anger.
+- **The one who cursed is the one who relents** (SI10 21–24): the sufferer names her as the source of his trouble without reproach; it is his reason for hope.
+- **A social illness with a ritual** (SI13 1–24): slander, words twisted, doors shut, treated in the form of a physician's or a lawgiver's case (*šumma amēlu*). Its aim is standing: that he speak, be heard, be agreed with. After the set prayer the man says "all that his heart holds" in his own words (20).
+- **The star itself is addressed** (SI10 1–7, SI11 5′–8′, SI31 29–30): the rite waits for Ištar to be seen, at evening or morning; she "opens the ways" before the sun.
+- **Words and hands say the same** (SI31 20–21 / 47–48): the crook in the left hand, the grain in the right; the grain is the goddess Nisaba, who makes the angry god relent.
+- **A name as a prayer** (SI12): "daughter of Sîn" opens almost every line, twice in some; between the calls there is room for one word.
+- **Three fathers** (SI12 Sîn, SI13 27 Enlil, SI31 7 Anu): "father" says who stands behind her power.
+
+### Decisions
+- **SI31 47–48:** eBL's normalization has exchanged right and left. The tablet writes the crook `ina GUB₃-šu₂` "in his left" and the flour `ina ZAG-šu₂` "in his right" (`../../sources/eBL/Shuila-Ishtar-31/reading-edition.md`), as eBL's own English and the prayer (20–21) have it. Translated from the tablet; the Akkadian line above the Hebrew keeps eBL's slip, with a note.
+- *šūtuqu* `העולה על` (the table's `נעלה על` would fall together with *muttallu* `נעלה`). *šarāḫu* D `הידר`, *šarḫu* `הדור`, *muštarḫu* `מתהדר` (Enūma eliš; `פיאר` is *dalālu*'s; the Old Babylonian hymn has `התפאר`, `פאר`: a split).
+- *napāḫu* of the star `זרח` (Maqlû), of a flame `דלק`. *šakānu* Š in *ušaškinū*, *šuškunāku* `הבאיש`, `מובאש` (Maqlû). *dešû* D `הדשיא` [cognate]. *marṣu* as a noun `חולי`, pl. `חולאים`, where it is expelled or released (SI31 20, 25, 26), "sick man" elsewhere.
+- *egerrû lā damqu* `אין בו חסד`, *egerrû* + *damāqu* `ייעשה לחסד`; *ubānu damiqtu* `אצבע של חסד`: the family of *dumqu* stays `חסד`.
+- `אֵל` "a god" at the head of a list is vocalized (it reads "to" or "do not").
+- **Not followed (in תרגומים):** SI11 13′ (eBL: women who do not breast-feed; marked uncertain), SI13 5 (eBL: "to remove him from office"), SI23 10 (impersonal plural), SI12 7 ("prosper").
+
+### Proposals
+**Gate bugs (right word kept):** SI10 22, 24 `ירחם` (*lirēm*, *rêmu*): licence `rēm`; SI12 18′ `מכשף` (*kaššāpu*): licence `kašš[aā]p`; SI13 x+8 `שיחה` (*atmû*; the gate reads "pit"): licence `atm[uû]|atw`; SI13 x+16 `ברשת` (*sapāru*): licence `sapār`; SI23 6 `יתד־הגבול` (*pulukku*): licence `puluk`.
+**The list of the angry:** *ilu šarru kabtu u rubû* `אֵל, מלך, נכבד ונשיא`; *tīru* `איש החצר`; *nanzāzu* `המשמש`; *bāb ēkalli* `שער ההיכל`; *ardu*, *amtu* `עבד`, `אמה`; *kimtu* `משפחה`; *salātu* `בית־אב`; *itbāru* `ידיד`; *ibru* `רֵעַ`; *tappû* `חבר`; *kinattu* `בן־גיל`; *ilūšu zenûtu* `האלים שלו המתאנפים` (`אֵלָיו` reads "to him").
+**Light:** *nawirtu* `נהרה`; *nebû* `זוהר`; *nabāṭu* Ntn `הבהיק תמיד`; *melemmū* `זוהר` (noun); *šalummatu* `הוד`; *rašubbatu* `מורא`; *ekletu* `חשכה`; *ištar kakkabī* `אשתר הכוכבים`; *šērtu* / *šēru* `בוקר`.
+**Epithets:** *etelletu* `נגידה`; *rubātu* `נְשִׂיאָה`; *šitluṭu* `שולט`; *ašarettu* `הראשונה`; *kuzbu* `עגבים`; *ulluḫu* `מקושט`; *zuʾʾunu* `מעוטר`; *allallu* `אדיר`; *lītu*, *ernittu* `ניצחון`; *abūb lā maḫār* `מבול שאין לעמוד מולו`; *palû* `תקופת־שלטון`; *kidudû* `טקסים`; *kummu* `חדר`; *māḫāzu* `מחוז`; *šūt parṣī* `(האלים) של הפולחנים`; *tayyārāti* `שָׁבָה (מכעסך) את`; *ennenēti* `חנונה את`; *dārû* `נצחי`.
+**The sufferer:** *nissatu* `יגון`, *kūru* `דכדוך`; *gilittu* `פלצות`; *murruru* `מומרר`, *martu* `מרה`; *šadādu* "drag" `גרר`, "stretch" `מתח`; *egerrû* `קול־מקרה`; *uššušu* `דואב`, *šunzuqu* `מצוער`; *gērû* `יריב`, *zāʾiru* `שונא`; *nullâtu* `נְבָלוֹת`; *atwû* `שיחה`, *awû* Gt `שוחח`; *zīru* `שנאה`; *saḫāpu* `סחף`; *rabābu* Š `ריכך`; *dibbu* `דיבור`; *bēl lemutti* `בעל־רעה`; *kiṣru* `קשר`.
+**The plea:** *zamar* `חיש`; *ana surri*, *surriš* `מיד`; *qâlu* `האזין`; *aqāru* `יקר`, Š `הוקיר`; *perʾu* `חוטר`; *šutlumu* `הרעיף`; *kabābu* `חרך`; *pašāru* N of an illness `הותר`; *tuklu* `מבטח`; *ina ṣīt pīki ša lā nakār* `במוצא פיך, אשר לא יומר`; *ṣummirātu* `שאיפות`.
+**The rite:** *gamlu* `מקל` (its bent head in a note); *gizillû* `אבוקה`; *abru* `מדורה`; *bâʾu* Š (censer and torch past a man) `הוליך על פניו`; *manû* Š `נתן לו למנות`; *niqû ebbu … naqû* `זבח צח … זבח`; *imittu* `כתף`, *ḫimṣu* `חֵלֶב`, *šumû* `צלי`; *qanû ṭābu* `קנה טוב`; *asu* `הדס`; *ballukku* `בַּלּוּכּוּ`; *bīnu* `אשל`; *lahannu* `צלוחית`; *ḫaṣbu* `חרס`; *šizbu* `חָלָב`; *inbi kirî* `תנובת גן`, *muzzuʾu* `סחט`; *šamnu ḫalṣu* `שמן מזוקק`; *šuluḫḫī sulluḫu* `הזה טקסי־טהרה`; *kiššatu* (grain) `כוסמת`; *nindabû* `מנחות־הלחם`; *piššatu* `שמן־משחה`; *unīqu lā petītu* `גדייה שלא נפתחה`; *er₂-ša₃-ḫun-ga₂* `בכי להניח את הלב`; *šanîš ša pī ṭuppi šanê* `שנית, מפי לוח שני`.
+**Open:** SI10 7 *tušnammar* (2nd or 3rd person); SI10 43; SI11 10′ *a[d]lāti*, 13′, 19′; SI13 5, 31, x+11; SI23 6; SI31 53–54 (the scribe's own gaps).
