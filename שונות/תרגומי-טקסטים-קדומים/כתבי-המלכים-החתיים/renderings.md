@@ -142,6 +142,14 @@ gives the Akkadian with a Hebrew gloss.
 IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Akkadian version's words stand in `{אכדית: …}`: the gates now read them, licensed by the Akkadian line.
 **Traps:** `יְיַשֵּׁב` (*ašeš-*), `גָּבַרְתִּי` (*tarḫ-*), `יְדֵי`, `אֲמָהוֹת`.
 
+## G3. Merged from translator 1 (HT, PC; 2026-12-23; accepted by the coordinator; the full tables: `2-…/project.md`, Proposals)
+**Fixed strings:** `לחם תאכלו, ומים תשתו!` (HT 18.4, 19.2, 20.3); `חַתּוּשָׁה למעלה תעמוד, וארצכם` + `רגועה` / `תרגיעו` (HT 19, 20); `השמצה אַל – באמת ממש – תהיה!` (HT 9.4, 10.3); `בלבך` + `הטבע` / `תטביע` (*karda- šišša-*); `ומת` for BA.ÚŠ; PC's seating
+`מושב … מונח, שולחן … מונח, צלחת … מונחת`; *lē* is `אַל`, always vocalized; "my words" `דְּבָרַי`.
+**Words for TP, AH:** *kušduwai-* `השמיץ`, *kušduwatar* `השמצה`; *kattawatar* `קובלנה`; *edi nai-* `הצידה הטה`; *zinna-* `סיים`; *šarra-* (a word) `חצה`; *parkunu-* `טיהר`; *duddumili* `בשקט`; *šallanu-* `גידל`; *mayandatar* `עלומים`; ŠU.GI-*tar* `זקנה`; *waršiya-* / *waršanu-*
+`רגוע` / `הרגיע`; *punušk-* `שאל תמיד`; *tamai-* `אחר`; *utniyant-* `תושבי הארץ`; *ešša-* `עשה` (iterative); *paknu-* `*הלשין*`; *ḫaliḫla-* `כרע`; *šarku-* `רם`; {GIŠ}BANŠUR `שולחן`; KAŠ₄.E `רץ`; Akk. *ṭeḫû* `ניגש`, *wuʾʾuru* `מינה`. *ḫazziya-* `חבט`, of a target `פגע`;
+*appezziyan* `לאחר מכן` / `ולבסוף`; *maniyaḫḫ-* `הפקיד`, iterative `ניהל`.
+**Trap:** `עירום` "naked", never `ערום` ("cunning").
+
 ## H2. Names (machine-read; the king texts only)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
@@ -363,6 +371,7 @@ IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Ak
 | `ḫadawa` | `חַדַוָה` | | TP 37 |
 | `\{uru\}kuršan` | `קוּרְשָׁה` | | TP 38 |
 | `ar+uz+a` | `אַרּוּזָּה` | | HA 11 |
+| `taḫaya\|taḫaia` | `תַּחָיָה` | | PC 3, a mountain |
 | `karandun` | `קַרַנְדּוּנִיָּשׁ` |  | AH (Babylonia) |
 | `\{uru\}maraššantiya` | `מַרַשַׁנְתִּיָּה` |  | AH 271 |
 | `\{íd\}\??maraššan` | `מַרַשַׁנְתָּה` |  | AH |
@@ -436,6 +445,7 @@ IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Ak
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:שיו)(?![֑-ׇא-ת])` | `\{d\}ši\|šiu` | the god Šiu `שִׁיוּ` |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:יישב\|מיישב)(?![֑-ׇא-ת])` | `ašeš\|ašaš\|a-še-š\|a-ša-š` | *ašeš-* `יְיַשֵּׁב` ("will sit") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:גברתי)(?![֑-ׇא-ת])` | `tarḫ\|taruḫ\|tar-uḫ\|taraḫ` | *tarḫ-* `גָּבַרְתִּי` ("my lady") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:ערום\|ערומה\|ערומים)(?![֑-ׇא-ת])` | `nekum\|né-ku-m` | "naked" `עירום` ("cunning") |
 
 ## H9. Selftest
 | Line | Expect | Hebrew |
