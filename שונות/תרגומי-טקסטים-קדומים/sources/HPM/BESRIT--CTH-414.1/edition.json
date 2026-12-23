@@ -1,0 +1,4604 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 414.1",
+"citation": "S. Görke (ed.), hethiter.net/: CTH 414.1 (TX 11.06.2015, TRde 13.03.2015)",
+"sections": [
+{
+"id": "§1",
+"title": "§1",
+"hl": ""
+},
+{
+"id": "§2",
+"title": "§2",
+"hl": ""
+},
+{
+"id": "§3",
+"title": "§3",
+"hl": ""
+},
+{
+"id": "§4",
+"title": "§4",
+"hl": ""
+},
+{
+"id": "§5",
+"title": "§5",
+"hl": ""
+},
+{
+"id": "§6",
+"title": "§6",
+"hl": ""
+},
+{
+"id": "§7",
+"title": "§7",
+"hl": ""
+},
+{
+"id": "§8",
+"title": "§8",
+"hl": ""
+},
+{
+"id": "§9",
+"title": "§9",
+"hl": ""
+},
+{
+"id": "§10",
+"title": "§10",
+"hl": ""
+},
+{
+"id": "§11",
+"title": "§11",
+"hl": ""
+},
+{
+"id": "§12",
+"title": "§12",
+"hl": ""
+},
+{
+"id": "§13",
+"title": "§13",
+"hl": ""
+},
+{
+"id": "§14",
+"title": "§14",
+"hl": ""
+},
+{
+"id": "§15",
+"title": "§15",
+"hl": ""
+},
+{
+"id": "§16",
+"title": "§16",
+"hl": ""
+},
+{
+"id": "§17",
+"title": "§17",
+"hl": ""
+},
+{
+"id": "§18",
+"title": "§18",
+"hl": ""
+},
+{
+"id": "§19",
+"title": "§19",
+"hl": ""
+},
+{
+"id": "§20",
+"title": "§20",
+"hl": ""
+},
+{
+"id": "§21",
+"title": "§21",
+"hl": ""
+},
+{
+"id": "§22",
+"title": "§22",
+"hl": ""
+},
+{
+"id": "§23",
+"title": "§23",
+"hl": ""
+},
+{
+"id": "§24",
+"title": "§24",
+"hl": ""
+},
+{
+"id": "§25",
+"title": "§25",
+"hl": ""
+},
+{
+"id": "§26",
+"title": "§26",
+"hl": ""
+},
+{
+"id": "§27",
+"title": "§27",
+"hl": ""
+},
+{
+"id": "§28",
+"title": "§28",
+"hl": ""
+},
+{
+"id": "§29",
+"title": "§29",
+"hl": ""
+},
+{
+"id": "§30",
+"title": "§30",
+"hl": ""
+},
+{
+"id": "§31",
+"title": "§31",
+"hl": ""
+},
+{
+"id": "§32",
+"title": "§32",
+"hl": ""
+},
+{
+"id": "§33",
+"title": "§33",
+"hl": ""
+},
+{
+"id": "§34",
+"title": "§34",
+"hl": ""
+},
+{
+"id": "§35",
+"title": "§35",
+"hl": ""
+},
+{
+"id": "§36",
+"title": "§36",
+"hl": ""
+},
+{
+"id": "§37",
+"title": "§37",
+"hl": ""
+},
+{
+"id": "§38",
+"title": "§38",
+"hl": ""
+},
+{
+"id": "§39",
+"title": "§39",
+"hl": ""
+},
+{
+"id": "§40",
+"title": "§40",
+"hl": ""
+},
+{
+"id": "§41",
+"title": "§41",
+"hl": ""
+},
+{
+"id": "§42",
+"title": "§42",
+"hl": ""
+},
+{
+"id": "§43",
+"title": "§43",
+"hl": ""
+},
+{
+"id": "§44",
+"title": "§44",
+"hl": ""
+},
+{
+"id": "§45",
+"title": "§45",
+"hl": ""
+},
+{
+"id": "§46",
+"title": "§46",
+"hl": ""
+},
+{
+"id": "§47",
+"title": "§47",
+"hl": ""
+},
+{
+"id": "§48",
+"title": "§48",
+"hl": ""
+},
+{
+"id": "§49",
+"title": "§49",
+"hl": ""
+},
+{
+"id": "§50",
+"title": "§50",
+"hl": ""
+},
+{
+"id": "§51",
+"title": "§51",
+"hl": ""
+},
+{
+"id": "§52",
+"title": "§52",
+"hl": ""
+},
+{
+"id": "§53",
+"title": "§53",
+"hl": ""
+},
+{
+"id": "§54",
+"title": "§54",
+"hl": ""
+},
+{
+"id": "§55",
+"title": "§55",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§1",
+"hl": "",
+"master": "[mān=za LUGAL=uš É.GAL-LAM kuwapikki] wetezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 1",
+"[ma-a-an-za LUGAL -uš É.GAL-LAM ku-wa-pí-ik-ki]1 ú-e-te-ez-zi"
+]
+],
+"tr": "[Wenn sich der König irgendwo einen Palast] baut,",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§1",
+"hl": "",
+"master": "[mān=ašta suḫḫanzi GI]Š-ruaz",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 2",
+"[ma-a-na-aš-ta šu-uḫ-ḫa-an-zi GI]Š-ru-az"
+]
+],
+"tr": "[und man (ihn)] mit Holz [bedeckt, ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§1",
+"hl": "",
+"master": "[nu kī uddār memiyanzi]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 3",
+"[nu ki-i ud-da-a-ar me-mi-ya-an-zi]2"
+]
+],
+"tr": "[spricht man diese Worte:]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§1",
+"hl": "",
+"master": "[kuit É.GA]L wedāsi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 3",
+"[ku-it É.GA]L! ú-e-da-a-ši"
+]
+],
+"tr": "[„Wegen eines Palastes,] den du baust,",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§1",
+"hl": "",
+"master": "[apēdani {D}UTU-un {D}]IM-ann=a āraiēr",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 4",
+"[a-pe-e-da-ni {D}UTU-un {D}]IM-an-na a-a-ra-i-e-er ¬¬¬"
+]
+],
+"tr": "hat man [den Sonnengott] und den Wettergott befragt.1“",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§2",
+"hl": "",
+"master": "[mān=wa É.GAL-LAM wetumm]anzi zinniši",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 5",
+"[ma-a-an-wa É.GAL-LAM ú-e-tum-ma-]an-zi zi-in-ni-ši"
+]
+],
+"tr": "[„Wenn du den Palastb]au beendest",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§2",
+"hl": "",
+"master": "[mān=wa=za É-ir andurza ḫāni]šši",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 6",
+"[ma-a-an-wa-za É-ir an-dur-za ḫa-a-an-i]š-ši"
+]
+],
+"tr": "[und das Haus drinnen verp]utzt,",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§2",
+"hl": "",
+"master": "nu MU.KAM{ḪI.A} GÍD.DA [ḫāniš āššu ḫāni]š",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 6",
+"nu MU.KAM{ḪI.A} GÍD.DA [ḫa-a-ni-iš a-aš-šu ḫa-a-ni-i]š"
+]
+],
+"tr": "[verputze] lange Jahre, [verput]ze [das Gute!]",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§2",
+"hl": "",
+"master": "araḫza=ma [mān ḫānišši]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 7",
+"a -ra-⸢aḫ-za!⸣-ma [ma-a-an ḫa-a-ni-iš-ši]"
+]
+],
+"tr": "[Wenn Du] aber außen [verputzt,]",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§2",
+"hl": "",
+"master": "[nu n]aḫšarattan ḫāniš [išḫaššarwāt]ar ḫāniš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 8",
+"[nu n]a-aḫ-ša-ra-at-ta-an ḫa-a-ni-iš [iš-ḫa-aš-šar-wa-a-t]ar ḫa-a-ni-iš ¬¬¬"
+]
+],
+"tr": "verputze Furcht, verputze [Herrschaftlichk]eit!“",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§3",
+"hl": "",
+"master": "[nu LUGAL-u]š {GIŠ}DAG-ti tezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 10",
+"[nu LUGAL-u]š {GIŠ}DAG-ti te-ez-zi"
+]
+],
+"tr": "[Und der Köni]g spricht zum Thron:",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§3",
+"hl": "",
+"master": "eḫu pāiwani",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 10",
+"e-ḫu pa-a-i-wa-ni"
+]
+],
+"tr": "„Komm! Lass uns gehen!",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§3",
+"hl": "",
+"master": "[zigg]=a ḪUR.SAG{MEŠ}-aš EGIR-an tīya",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 11",
+"[zi-ig-g]a ḪUR.SAG {MEŠ}-aš EGIR-an ti-i-ya"
+]
+],
+"tr": "Und stehe [du] hinter den Bergen,",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§3",
+"hl": "",
+"master": "LÚ-aš=miš [l]ē kišta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 11",
+"LÚ<< {MEŠ} >>-aš-mi-iš [le-]⸢e⸣ ki-iš-ta"
+]
+],
+"tr": "mein Mensch sollst du [ni]cht werden,",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§3",
+"hl": "",
+"master": "gāinaš=miš lē kišta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 12",
+"ga3-a-i-na-aš-mi-iš le-e4 ki-iš-ta"
+],
+[
+"C1",
+"Vs. 1'",
+"[ … ]"
+]
+],
+"tr": "mein Verwandter sollst du nicht werden,",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§3",
+"hl": "",
+"master": "araš=miš arāš=miš ēš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 13",
+"[a-r]a-aš-mi-iš a-ra-a-aš-mi-<iš> e-eš ¬¬¬"
+],
+[
+"C1",
+"Vs. 2'",
+"⸢a⸣-ra-a?-[ … ] ¬¬¬"
+]
+],
+"tr": "sei (aber) mein Gefährte, mein Gefährte!“",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§4",
+"hl": "",
+"master": "eḫu ḪUR.SAG-ri pāiwāni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 14",
+"⸢e⸣-ḫu ḪUR.SAG-ri pa-a-i-wa-a-ni"
+],
+[
+"C1",
+"Vs. 3'",
+"e-ḫu ḪUR.S[AG-ri … ]"
+]
+],
+"tr": "„Auf, lass uns ins Gebirge gehen;",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§4",
+"hl": "",
+"master": "nu=tta LUGAL-uš zapziki piḫḫi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 14",
+"nu-ut-ta LUGAL-uš za-⸢ap⸣-zi-ki pí-iḫ-ḫi"
+],
+[
+"C1",
+"Vs. 3'",
+"[ … ] za-ap-z[i-ki … ]"
+]
+],
+"tr": "und ich, der König, werde dir zapziki geben",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§4",
+"hl": "",
+"master": "nu=za=kan zapzikit eduwāni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 15",
+"nu-za-kán za-ap-zi-ki-it e-du-wa-a-ni"
+],
+[
+"C1",
+"Vs. 4'",
+"[ … ] e-du-x[ … ]"
+]
+],
+"tr": "und von / aus zapziki wollen wir essen.",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§4",
+"hl": "",
+"master": "zik ḪUR.SAG-andan paḫḫaššanut",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 15",
+"zi-ik ḪUR.SAG-an-da-an pa-aḫ-ḫa-aš-ša-nu-ut ¬¬¬"
+],
+[
+"C1",
+"Vs. 5'",
+"[ … ] ¬¬¬"
+]
+],
+"tr": "Du beschütze den Berg!“",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§5",
+"hl": "",
+"master": "LUGAL-i=ma=mu DINGIR{MEŠ} {D}UTU-uš {D}IM-ašš=a udnē É-ir=mitt=a maniyaḫḫir",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 17",
+"LUGAL-i-ma-mu DINGIR{MEŠ} {D}UTU -uš {D}IM-aš-ša ud-ne-e É-ir-⸢mi⸣-it-ta ma-ni-ya-aḫ-ḫi-ir"
+],
+[
+"C1",
+"Vs. 6'",
+"[ … ]-⸢i?⸣-ma[ … ] [ ma-ni-ya-aḫ-]ḫi-i[r]"
+]
+],
+"tr": "„Mir aber, dem König, haben die Götter, (nämlich) Sonnengott und Wettergott, das Land und mein Haus übergeben.",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§5",
+"hl": "",
+"master": "nu=za LUGAL-ušš=a udne=met É-ir=mitt=a paḫḫašmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 18",
+"nu-za LUGAL-uš-ša ud-ne-me-et É-ir-mi-it-ta pa-aḫ-ḫa-aš-mi"
+],
+[
+"C1",
+"Vs. 8'",
+"[ … ud-n]e-me-et [ … ]"
+]
+],
+"tr": "Und ich, der König, werde mein Land und mein Haus schützen!",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§5",
+"hl": "",
+"master": "zik ammel É-na lē uwaši",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 19",
+"zi-ik am-me-el É-na le-e ú-wa-ši"
+],
+[
+"C1",
+"Vs. 9'",
+"[zi-]ik am-⸢me-el⸣[ … ]"
+]
+],
+"tr": "Komm du nicht in mein Haus,",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§5",
+"hl": "",
+"master": "ug=a tuēl parna UL uwāmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 20",
+"ú-ga tu-e-el pár-na Ú-UL ú-wa-a-mi ¬¬¬"
+],
+[
+"C1",
+"Vs. 10'",
+"[ú-g]a tu-el ⸢pár⸣-n[a … ] ¬¬¬"
+]
+],
+"tr": "ich aber komme nicht in dein Haus.“",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§6",
+"hl": "",
+"master": "LUGAL-e=mu DINGIR{MEŠ} mekkuš MU.KAM{ḪI.A}-uš maniyaḫḫir",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 21",
+"LUGAL-e-mu DINGIR{MEŠ} me-ek-ku-uš MU.KAM{ḪI.A} -uš ma-ni-ya-aḫ-ḫi-ir"
+],
+[
+"B",
+"Vs. 1'",
+"5LUGA[L-e-mu … ]"
+],
+[
+"C1",
+"Vs. 11'",
+"[ … ]-mu DINGIR{MEŠ} me-ek-[ku-uš … ]"
+]
+],
+"tr": "„Mir, dem König, haben die Götter viele Jahre übergeben,",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§6",
+"hl": "",
+"master": "wettann=a kutreš=met NU.GÁL",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 22",
+"ú-et-ta-an-na ku-ut-re-eš-me-et NU.GÁL ¬¬¬"
+],
+[
+"B",
+"Vs. 2'",
+"ú-e[t-ta-an-na … ] ¬¬¬"
+],
+[
+"C1",
+"Vs. 12'",
+"[ú-]et-ta-an-na k[u-ut-re-eš-me-et … ] ¬¬¬"
+]
+],
+"tr": "Und meiner Jahre Kürze gibt es nicht.“",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§7",
+"hl": "",
+"master": "LUGAL-ue=mu maniyaḫḫaen {GIŠ}ḫulugannien {GIŠ}DAG-iz arunaza udaš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 23",
+"LUGAL-u-e-mu ma-ni-ya-aḫ-ḫa-en {GIŠ}ḫu-lu-ga-an-ni-en {GIŠ}DAG-iz a-ru-na-za ú-da-aš"
+],
+[
+"B",
+"Vs. 3'",
+"LUGAL-i-mu ⸢ma-ni⸣[-ya-aḫ-ḫa-en … ] {D}Ḫal-ma-aš-šu-i-iz ⸢a⸣-r[u-n]a[-za … ]"
+],
+[
+"C1",
+"Vs. 13'",
+"[LUGA]L-i-mu ma-ni-ya[-aḫ-ḫa-en … ] {D}DAG-iz a-ru-n[a-za … ]"
+]
+],
+"tr": "„Halmasuit brachte mir, dem König, Herrschaft (und) Kutsche vom Meer.",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§7",
+"hl": "",
+"master": "annaš=maš KUR-e ḫēšer",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 24",
+"an-na-aš-ma-aš KUR-e ḫe-e-še-er"
+],
+[
+"B",
+"Vs. 4'",
+"[ … ] ḫé-e-še-er"
+],
+[
+"C1",
+"Vs. 14'",
+"[ … ] ḫé-e-šir"
+]
+],
+"tr": "Sie öffneten meiner Mutter Land",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§7",
+"hl": "",
+"master": "nu=mu=za LUGAL-un labarnan ḫalzīēr",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 24",
+"nu-mu-za LUGAL-un la-ba-ar-na-an ḫal-zi-i-e-er ¬¬¬"
+],
+[
+"B",
+"Vs. 5'",
+"nu-mu-uz LUGAL-un-na l[a-ba-ar-na-an … ] ¬¬¬"
+],
+[
+"C1",
+"Vs. 15'",
+"nu-mu[-za … ] ḫal-zi-i-ir ¬¬¬"
+]
+],
+"tr": "und nannten mich, den König, Labarna.“",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§8",
+"hl": "",
+"master": "nu EGIR-pa addaš=man {D}U-an walluškimi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 26",
+"nu EGIR-pa ad-da-aš-ma-an {D}U-an wa-al-lu-uš-ki-mi"
+],
+[
+"B",
+"Vs. 6'",
+"nu a-ap-pa at-ta-ma-an {D}IM-a[n … ]"
+],
+[
+"C1",
+"Vs. 17'",
+"nu EGIR-pa ad-d[a-aš-ma-an … ]"
+]
+],
+"tr": "„Und wiederum preise ich den Wettergott, meinen Vater.“",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§8",
+"hl": "",
+"master": "nu GIŠ{ḪI.A} LUGAL-uš {D}U-ni wēkzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 26",
+"nu GIŠ{ḪI.A} LUGAL-uš {D}U-ni ú-e-ek-zi"
+],
+[
+"B",
+"Vs. 7'",
+"nu an-ku GIŠ{ḪI.A} LUGAL-uš ta-al-l[i-ya-zi?]"
+],
+[
+"C1",
+"Vs. 18'",
+"x x x x [ … ]"
+]
+],
+"tr": "Der König verlangt vom Wettergott Hölzer,",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§8",
+"hl": "",
+"master": "ḫēyauēš kuit tašnuškir šallanuškir",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 27",
+"ḫé-e-ya-u-e-eš ku-it ta-aš-nu-uš-ki-ir šal-la-nu-uš-ki-ir ¬¬¬"
+],
+[
+"B",
+"Vs. 8'",
+"ḫé-e-a-u-e-eš-ma-aš ša-a[l-la-nu-uš-kir ] ša-al-la-nu-uš-kir x[ … ] ša-al-la-nu-uš-k[i-ir] ¬¬¬"
+]
+],
+"tr": "welche die Regengüsse stark (und) groß gemacht haben.2",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§9",
+"hl": "",
+"master": "nepišaš kattan uliliškiddumat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 28",
+"ne-pí-ša-aš kat-ta-an ú-li-li-iš-ki-id-du-ma-at"
+],
+[
+"B",
+"Vs. 11'",
+"[n]e-e-⸢pí-ša-aš kat⸣-t[a … ]"
+]
+],
+"tr": "„Unter dem Himmel wuchset ihr.",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§9",
+"hl": "",
+"master": "UR.MAḪ-aš kattan šeškit",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 28",
+"UR.MAḪ-aš kat-ta-an še-eš-ki-it"
+]
+],
+"tr": "Der Löwe hat darunter geschlafen,",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§9",
+"hl": "",
+"master": "UG.TUR-aš=(š)maš6 kattan šeškit",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 29",
+"UG.TUR-aš-ma-aš kat-ta-an še-eš-ki-it"
+]
+],
+"tr": "und der Leopard hat unter euch geschlafen.",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§9",
+"hl": "",
+"master": "ḫartaggaš=ma=šmaš šarā arkiškitta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 29",
+"ḫar-tág-ga-aš-ma-aš-ma-[aš] ša-ra-a ar-ki-iš-ki-it-ta"
+]
+],
+"tr": "Der Bär kletterte auf euch.",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§9",
+"hl": "",
+"master": "nu=šmaš=za {D}U addaš=miš parā idālu zikkit",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 30",
+"nu-uš-ma-aš-za {D}U ad-da-aš-mi-iš pa-ra-a i-da-a-lu zi-ik-ki-it ¬¬¬"
+]
+],
+"tr": "Der Wettergott, mein Vater, legte Böses zu euch.“3",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§10",
+"hl": "",
+"master": "[G]U4{ḪI.A}-uš=ma=šmaš kattan wešittat",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 32",
+"[G]U4{ḪI.A}-uš-ma-aš-ma-aš kat-ta-an ú-e-ši-it-ta-at"
+]
+],
+"tr": "„[Ri]nder aber weideten unter euch,",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§10",
+"hl": "",
+"master": "UDU{ḪI.A}-uš=šmaš [ka]ttan wešeyatta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 32",
+"UDU{ḪI.A}-uš-⸢ma-aš⸣ [k]at-ta-an ú-e-še-ya-at-ta"
+]
+],
+"tr": "Schafe weideten unter euch.",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§10",
+"hl": "",
+"master": "kinuna=šmaš=za LUGAL-uš l[aba]rnaš ulanun",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 33",
+"ki-nu-na-aš-ma-aš-za LUGAL-uš l[a-ba-a]r-na-aš ú-la-nu-un"
+]
+],
+"tr": "Jetzt habe ich, der König Labarna, mich mit euch verbündet4",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§10",
+"hl": "",
+"master": "nu {GIŠ}DAG-an aram=man ḫalziḫḫu[n]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 34",
+"nu {GIŠ}DAG-an a-ra-am-ma-an ḫal-zi-iḫ-ḫu-[un] ¬¬¬"
+]
+],
+"tr": "und rief die Throngöttin, meine Gefährtin, an.“",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§11",
+"hl": "",
+"master": "UL=wa LUGAL-waš araš=miš zik",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 35",
+"Ú-UL-wa LUGAL-wa-aš a-ra-aš-mi-iš zi-ik"
+]
+],
+"tr": "„Bist du nicht mein, des Königs, Gefährtin?",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§11",
+"hl": "",
+"master": "nu=wa=mu ini GIŠ-ru maniyaḫ",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 35",
+"nu-wa-mu i-ni GIŠ-ru ma-ni-ya-aḫ"
+]
+],
+"tr": "Übergib mir dieses Holz da",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§11",
+"hl": "",
+"master": "n=at=kan karašmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 36",
+"na-at-kán kar-aš-mi"
+]
+],
+"tr": "und ich werde es schneiden.“",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§11",
+"hl": "",
+"master": "{D}DAG-iz=ma EGIR-pa LUGAL-i tezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 36",
+"{D}DAG-iz-ma EGIR-pa LUGAL-i te-ez-zi"
+]
+],
+"tr": "Der Thron antwortet dem König:",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§11",
+"hl": "",
+"master": "karašš=at=kan karaš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 37",
+"kar-aš-ša-at-kán kar-aš"
+]
+],
+"tr": "„Fälle es, fälle!",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§11",
+"hl": "",
+"master": "{D}UTU-ušš=at=ta {D}IM-tašš=a maniyaḫḫir",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 37",
+"{D}UTU-uš-ša-at-ta {D}IM-ta-aš-ša ma-ni-ya-aḫ-ḫi-ir ¬¬¬"
+]
+],
+"tr": "Der Sonnengott und der Wettergott haben es dir übergeben.“",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§12",
+"hl": "",
+"master": "kinun=a=kan kēz KUR-eaz šarā ītten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 39",
+"ki-nu-na-kán ke-e-ez KUR-e-az ša-ra-a i-it!-tén"
+]
+],
+"tr": "„Geht jetzt aber von diesem Land hinauf!",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§12",
+"hl": "",
+"master": "{D}U-a=šmaš LUGAL-i maniaḫta7",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 39",
+"{D}U-aš-ma-aš LUGAL-i ma-ni-aḫ-ta"
+]
+],
+"tr": "Der Wettergott hat euch dem König übergeben.",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§12",
+"hl": "",
+"master": "nu=šmaš=šan šarā KIN-ti tianzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 40",
+"nu-uš-ma-aš-ša-an ša-ra-a KIN-ti ti-an-zi"
+]
+],
+"tr": "Man wird auf euch die Regalia stellen.5",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§12",
+"hl": "",
+"master": "šumašš=a šer ḫūinuzzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 41",
+"šu-ma-aš-ša še-er ḫu-u-i-nu-uz-zi"
+]
+],
+"tr": "Er wird euch oben laufen lassen",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§12",
+"hl": "",
+"master": "nu=šmaš=an šarā ḫūkkiškanzi8",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 42",
+"nu-uš-ma-ša-an ša-ra-a ḫu-u-uk-ki-<iš>-kán-zi ¬¬¬"
+]
+],
+"tr": "und über euch6 wird man beschwören.“",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§13",
+"hl": "",
+"master": "kuit=ma=šmaš=kan kardi=šmi anda",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 43",
+"ku-it-ma-aš-<ma-aš>-kán kar-di-eš-mi!9 an-da"
+]
+],
+"tr": "„Was aber in eurem Inneren (ist),",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§13",
+"hl": "",
+"master": "n=at uššitten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 43",
+"na-at uš-ši-it-tén"
+]
+],
+"tr": "enthüllt es!",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§13",
+"hl": "",
+"master": "takku ḫazziyaššar",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 44",
+"ták-ku ḫa-az-zi-ya-aš-šar"
+]
+],
+"tr": "Wenn es Bekümmernis (ist),",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§13",
+"hl": "",
+"master": "n=at udatten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 44",
+"na-at ú-da-at-tén"
+]
+],
+"tr": "bringt es her!",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§13",
+"hl": "",
+"master": "takku idāluš [ … ]-uēš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 44",
+"ták-ku i-da-a-lu-uš x10-u-e-eš"
+]
+],
+"tr": "Wenn es das böse [x] (ist),",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§13",
+"hl": "",
+"master": "n=at uššetten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 45",
+"na-at uš-še-et-tén"
+]
+],
+"tr": "enthüllt es!",
+"trlang": "DE"
+},
+{
+"n": "59",
+"sec": "§13",
+"hl": "",
+"master": "takku ḫurtaš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 45",
+"ták-ku ḫur-ta-aš"
+]
+],
+"tr": "Wenn es Verfluchung (ist),",
+"trlang": "DE"
+},
+{
+"n": "60",
+"sec": "§13",
+"hl": "",
+"master": "n=at uššiyatten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 45",
+"na-at uš-ši-ya-at-tén ¬¬¬"
+]
+],
+"tr": "enthüllt sie!“",
+"trlang": "DE"
+},
+{
+"n": "61",
+"sec": "§14",
+"hl": "",
+"master": "takku ilaš kardi=šmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 46",
+"⸢ták⸣-ku i-la-aš kar-di-iš-mi"
+]
+],
+"tr": "„Wenn in eurem Inneren die ila-Krankheit",
+"trlang": "DE"
+},
+{
+"n": "62",
+"sec": "§14",
+"hl": "",
+"master": "naššuma {D}UTU-waš ištarningaiš kardi=šmi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 46",
+"na-aš-šu-ma {D}UTU-wa-aš ⸢iš⸣-tar-ni-in-ga-iš kar-di-iš-mi"
+]
+],
+"tr": "oder in eurem Innern die Krankheit des Sonnengottes (ist),",
+"trlang": "DE"
+},
+{
+"n": "63",
+"sec": "§14",
+"hl": "",
+"master": "n=at=kan šarā [š]āḫten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 47",
+"na-at-kán ša-ra-a [š]a-a-aḫ-te-en"
+]
+],
+"tr": "[f]egt es/sie aus!7",
+"trlang": "DE"
+},
+{
+"n": "64",
+"sec": "§14",
+"hl": "",
+"master": "nu=šmaš=kan uizzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 48",
+"nu-uš-ma-aš-kán ú-iz-zi"
+]
+],
+"tr": "Der König Labarna kommt und",
+"trlang": "DE"
+},
+{
+"n": "65",
+"sec": "§14",
+"hl": "",
+"master": "LUGAL -uš labarnaš kardi=šmi AN.NA AN.BAR=ya [ … -]ḫai",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 48",
+"LUGAL-uš la-ba-ar-na-aš kar-di-iš-mi AN.NA AN.BAR-ya x x 11 ¬¬¬"
+],
+[
+"F",
+"1'",
+"[ … t]a?-ba-ar-na-as kar-d[i-iš-mi] [ … ]-ḫa-i ¬¬¬"
+]
+],
+"tr": "[schütt]et in euer Herz Zinn und Eisen!“8",
+"trlang": "DE"
+},
+{
+"n": "66",
+"sec": "§15",
+"hl": "",
+"master": "mān=ma LUGAL andan parna uizzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 50",
+"ma-a-an-ma LUGAL an-da-an pár-na ú-iz-zi"
+],
+[
+"F",
+"3'",
+"[ … ] pár-na ú-iz-zi"
+]
+],
+"tr": "Wenn der König in das Haus eintritt,",
+"trlang": "DE"
+},
+{
+"n": "67",
+"sec": "§15",
+"hl": "",
+"master": "nu {GIŠ}DAG-iz TI8{MUŠEN}-an ḫalzāi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 50",
+"nu {GIŠ}DAG-iz TI8{MUŠEN}-an ḫal-za-a-i"
+],
+[
+"F",
+"4'",
+"[ … TI8{MUŠE]}N-an ḫal-za-i"
+]
+],
+"tr": "ruft der Thron den Adler:",
+"trlang": "DE"
+},
+{
+"n": "68",
+"sec": "§15",
+"hl": "",
+"master": "eḫu=ta aruna pēimi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 51",
+"e-ḫu-ta a-ru-na pé-e-i-mi"
+],
+[
+"F",
+"4'",
+"e-ḫu-ut-ta [ … ]"
+]
+],
+"tr": "„Komm, ich schicke dich zum Meer.",
+"trlang": "DE"
+},
+{
+"n": "69",
+"sec": "§15",
+"hl": "",
+"master": "mān pāiši=ma",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 51",
+"ma-a-an pa-a-i-ši-ma"
+],
+[
+"F",
+"5'",
+"[ma-a-a]n pa-i-ši-ma"
+]
+],
+"tr": "Wenn du aber gehst,",
+"trlang": "DE"
+},
+{
+"n": "70",
+"sec": "§15",
+"hl": "",
+"master": "nu uliliya {GIŠ}TIR-na šūwaya",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 52",
+"nu ú-li-li-ya {GIŠ}TIR-na šu-ú-wa-ya"
+],
+[
+"F",
+"6'",
+"[ … šu-ú-w]a-ya"
+]
+],
+"tr": "spähe in den grünen Wald,",
+"trlang": "DE"
+},
+{
+"n": "71",
+"sec": "§15",
+"hl": "",
+"master": "kuiēš ašanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. I 53",
+"ku-i-e-eš a-ša-an-zi ¬¬¬ (Kolumnenende)"
+],
+[
+"C5",
+"1'",
+"[ … a-š]a-⸢an-zi⸣ ¬¬¬"
+],
+[
+"F",
+"6'",
+"ku-i-e-eš [ … ]"
+]
+],
+"tr": "wer dort ist (Pl.)!“9",
+"trlang": "DE"
+},
+{
+"n": "72",
+"sec": "§16",
+"hl": "",
+"master": "apāšš=a EGIR-pa tezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 1",
+"a-pa-a-aš-ša EGIR-pa te-ez-⸢zi⸣"
+],
+[
+"C5",
+"2'",
+"[ … EG]IR-pa te-ez-zi"
+],
+[
+"F",
+"7'",
+"[ … ]te-ez-zi"
+]
+],
+"tr": "Und jener antwortet:",
+"trlang": "DE"
+},
+{
+"n": "73",
+"sec": "§16",
+"hl": "",
+"master": "šuwayaūn=wa",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 1",
+"šu-wa-ya-u-un-wa"
+],
+[
+"C5",
+"2'",
+"šu-⸢ú?⸣[-wa-a-u-un-wa ]"
+],
+[
+"F",
+"7'",
+"šu-wa-[ya-u-un-wa] ¬¬¬"
+]
+],
+"tr": "„Ich beobachtete.",
+"trlang": "DE"
+},
+{
+"n": "74",
+"sec": "§16",
+"hl": "",
+"master": "nu=wa {D}Išduštayaš {D}Papayaš katterreš karūeliēš DINGIR{MEŠ} kūšeš ḫālianteš ašanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 2",
+"nu-wa {D}Iš-du-uš-ta-ya-aš {D}Pa-pa-ya-aš kat-te-er-re-⸢eš⸣ ka-ru-ú-e-li-e-eš DINGIR{MEŠ} ku-ú-še-eš ḫa-a-li-an-te-eš a-ša-an-zi ¬¬¬"
+],
+[
+"C5",
+"3'",
+"[ … {D}I]š-tu-uš!-ta-ia-aš12 ⸢{D}⸣[ … ] [ … ] ka-ru-ú-i-li-eš [ … ] [ḫa-a-li-a]n-te-eš a-ša-⸢an⸣-[zi] ¬¬¬"
+],
+[
+"F",
+"8'",
+"[ … -]x-aš ka-ru-ú[- … ] [ … a-š]a-an-zi13 ¬¬¬"
+]
+],
+"tr": "Išduštaya (und) Papaya, die unteren, uralten, weiblichen10 Götter knien dort.“",
+"trlang": "DE"
+},
+{
+"n": "75",
+"sec": "§17",
+"hl": "",
+"master": "EGIR-pa=ma tezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 5",
+"EGIR-pa!-ma te-ez-zi"
+],
+[
+"C5",
+"6'",
+"[ … t]e-ez-⸢zi⸣"
+]
+],
+"tr": "Und wieder spricht er:",
+"trlang": "DE"
+},
+{
+"n": "76",
+"sec": "§17",
+"hl": "",
+"master": "nu kuit iššanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 5",
+"nu ku-it iš-ša-an-zi"
+],
+[
+"C5",
+"6'",
+"⸢nu⸣ k[u-it … ]"
+]
+],
+"tr": "„Was machen sie?“",
+"trlang": "DE"
+},
+{
+"n": "77",
+"sec": "§17",
+"hl": "",
+"master": "apaš=a=šši EGIR-pa tezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 5",
+"a-pa-ša-aš-ši EGIR-pa te-ez-zi"
+],
+[
+"C5",
+"7'",
+"[ … ] x [ … ] (Text bricht ab.)"
+]
+],
+"tr": "Und jener antwortet ihm:",
+"trlang": "DE"
+},
+{
+"n": "78",
+"sec": "§17",
+"hl": "",
+"master": "{GIŠ}ḫūlali ḫarzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 6",
+"{GIŠ}ḫu-u-la-li ḫar-zi"
+]
+],
+"tr": "„Sie hält einen Spinnrocken",
+"trlang": "DE"
+},
+{
+"n": "79",
+"sec": "§17",
+"hl": "",
+"master": "{GIŠ}ḫūšuš šūwaduš ḫarkanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 7",
+"{GIŠ}ḫu-u-šu-uš šu-u-wa-du-uš ḫar-kán-zi ¬¬¬"
+]
+],
+"tr": "(und) sie halten volle Spindeln.“11",
+"trlang": "DE"
+},
+{
+"n": "80",
+"sec": "§18",
+"hl": "",
+"master": "nu LUGAL-waš MU.KAM{ḪI.A}-uš malkiyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 8",
+"nu LUGAL-wa-aš MU.KAM{ḪI.A}-uš ma-al-ki-ya-an-zi"
+]
+],
+"tr": "„Sie spinnen die Jahre des Königs.",
+"trlang": "DE"
+},
+{
+"n": "81",
+"sec": "§18",
+"hl": "",
+"master": "wettann=a kutreš=šmit kappūwauwar=šamet UL duqqāri",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 9",
+"ú-et-ta-an-na ku-ut-re-eš-mi-it kap-pu-u-wa-u-wa-ar-ša-me-et Ú-UL du-uq-qa-a-ri ¬¬¬"
+],
+[
+"C2",
+"Vs. II 2'",
+"[ … ] x [ … Ú-UL du-u]q-⸢qa-a⸣-ri ¬¬¬"
+]
+],
+"tr": "Und die Kürze der Jahre12 (und) ihre Anzahl ist nicht offensichtlich.“",
+"trlang": "DE"
+},
+{
+"n": "82",
+"sec": "§19",
+"hl": "",
+"master": "{GIŠ}DAG-iz LUGAL-i tezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 11",
+"{GIŠ}DAG-iz LUGAL-i te-ez-zi"
+],
+[
+"C2",
+"Vs. II 3'",
+"[ _ _ _ LUGAL-]⸢i⸣ te-ez-z[i]"
+]
+],
+"tr": "Der Thron spricht zum König:",
+"trlang": "DE"
+},
+{
+"n": "83",
+"sec": "§19",
+"hl": "",
+"master": "ḫuitti=wa namma=ma DUMU.DUMU{MEŠ}=ŠU LUGAL-waš parna luttiya",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 11",
+"ḫu-it-ti-wa nam-ma-ma DUMU.DUMU{MEŠ}-ŠU LUGAL-wa-aš pár-na lu-ut-ti-ya ¬¬¬"
+],
+[
+"C2",
+"Vs. II 3'",
+"[ḫu-it-]⸢ti-wa⸣ [ _ _ _ DUMU.DUMU{ME]}Š-ŠU LUGAL-aš ⸢pár-na⸣ lu-ut-⸢ti-ya⸣ ¬¬¬"
+]
+],
+"tr": "„Und zieh ferner seine Enkel an ein Fenster des Hauses des Königs!“13",
+"trlang": "DE"
+},
+{
+"n": "84",
+"sec": "§20",
+"hl": "",
+"master": "{MUNUS.MEŠ}UŠ.BAR ulkiššaruš {LÚ.MEŠ}BAR.DUL8",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 13",
+"{MUNUS.MEŠ}UŠ.BAR ul-ki-iš-ša-ru-uš {LÚ.MEŠ}BAR.DUL8"
+],
+[
+"C2",
+"Vs. II 5'",
+"[ _ _ _ _ ul-k]i-iš-ša-ru-uš {LÚ.MEŠ}⸢UŠ.BAR⸣"
+]
+],
+"tr": "Den kundigen Weberinnen (und) Weber –",
+"trlang": "DE"
+},
+{
+"n": "85",
+"sec": "§20",
+"hl": "",
+"master": "apēdaš peran zapzaki dāi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 13",
+"a-pé-e-da-aš pé-ra-an za-ap-za-ki da-a-i"
+],
+[
+"C2",
+"Vs. II 5'",
+"a-pé-e-da-aš [ _ _ _ za-a]p-za-ki da-a-i"
+]
+],
+"tr": "vor jene stellt er zapzaki hin",
+"trlang": "DE"
+},
+{
+"n": "86",
+"sec": "§20",
+"hl": "",
+"master": "nu {GIŠ}PÈŠ šuḫḫāi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 14",
+"nu {GIŠ}PÈŠ šu-uḫ-ḫa-a-i"
+],
+[
+"C2",
+"Vs. II 6'",
+"nu {GIŠ}PÈŠ!14 šu-uḫ-ḫa-a-i"
+]
+],
+"tr": "und schüttet Feigen hin.",
+"trlang": "DE"
+},
+{
+"n": "87",
+"sec": "§20",
+"hl": "",
+"master": "apēdašš=a peran kēnupi dāi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 15",
+"a-pé-e-da-⸢aš⸣-ša pé-ra-an ke-e-nu-pí da-a-i"
+],
+[
+"C2",
+"Vs. II 7'",
+"[a-pé-e-d]a-ša pé-ra-an ke-nu-ú-pí da-a-i"
+]
+],
+"tr": "Und vor jene stellt er ein kenupi",
+"trlang": "DE"
+},
+{
+"n": "88",
+"sec": "§20",
+"hl": "",
+"master": "nu {GIŠ}GEŠTIN ḪÁD.DU.A {GIŠ}ḫašigga=ya šuḫḫai",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 16",
+"nu {GIŠ}GEŠTIN ḪÁD.DU.A {GIŠ}ḫa-ši-ig-ga-ya šu-uḫ-ḫa-i"
+],
+[
+"C2",
+"Vs. II 8'",
+"[ _ _ _ ḪÁ]D.DU.A {GIŠ}ḫa-ši-ig-ga-ya šu-uḫ-ḫa-a-i"
+]
+],
+"tr": "und schüttet Rosinen und ḫašigga hin.14",
+"trlang": "DE"
+},
+{
+"n": "89",
+"sec": "§20",
+"hl": "",
+"master": "LUGAL-un=wa liliškitten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 17",
+"LUGAL-un-wa li-li-iš-ki-it-tén ¬¬¬"
+],
+[
+"C2",
+"Vs. II 9'",
+"[LUGAL-un-w]a li-li-iš-ki-it-tén ¬¬¬"
+]
+],
+"tr": "„Besänftigt den König!“",
+"trlang": "DE"
+},
+{
+"n": "90",
+"sec": "§21",
+"hl": "",
+"master": "šākuwa=ššet lileškitten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 18",
+"ša-a-ku-wa-aš-še-et li-le-eš-ki-it-tén"
+],
+[
+"C2",
+"Vs. II 10'",
+"[ _ _ _ ] x [ _ _ l]i-li-iš-ki-it-<tén>"
+]
+],
+"tr": "„Besänftigt seine Augen,",
+"trlang": "DE"
+},
+{
+"n": "91",
+"sec": "§21",
+"hl": "",
+"master": "irman=ši=kan datten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 18",
+"ir-ma-an-ši-kán da-at-tén"
+],
+[
+"C2",
+"Vs. II 10'",
+"ir-ma-an-ši-kán [ _ _ _ ]"
+]
+],
+"tr": "nehmt ihm die Krankheit,",
+"trlang": "DE"
+},
+{
+"n": "92",
+"sec": "§21",
+"hl": "",
+"master": "weritman=ši=kan datten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 19",
+"ú-e-<ri>-it-ma-an-ši-kán da-at-tén"
+],
+[
+"C2",
+"Vs. II 11'",
+"[ú-e-ri-i]t-ma-an-ši-kán [ _ _ _ ]"
+]
+],
+"tr": "nehmt ihm Furcht,",
+"trlang": "DE"
+},
+{
+"n": "93",
+"sec": "§21",
+"hl": "",
+"master": "ḫurnapišta=šši=kan datten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 19",
+"ḫur-na-pí-iš-ta-aš-ši-kán da-at-tén"
+],
+[
+"C2",
+"Vs. II 12'",
+"[ḫur-na-pí-iš-ta-aš]-ši-kán da-at-tén"
+]
+],
+"tr": "nehmt ihm ḫurnapišta,",
+"trlang": "DE"
+},
+{
+"n": "94",
+"sec": "§21",
+"hl": "",
+"master": "ḫaraššanaš GIG-an dātten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 20",
+"ḫar-aš-ša-na-aš GIG-an da-a-at-tén"
+],
+[
+"C2",
+"Vs. II 13'",
+"[ _ _ _ _ _ _ _ da-a]t-tén"
+]
+],
+"tr": "nehmt Kopfschmerz,",
+"trlang": "DE"
+},
+{
+"n": "95",
+"sec": "§21",
+"hl": "",
+"master": "antuḫšaš idālu INIM{MEŠ}-ar datten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 20",
+"an-tu-uḫ-ša-aš i-da-a-lu INIM{MEŠ}-ar da-at-tén"
+],
+[
+"C2",
+"Vs. II 13'",
+"an-tu-uḫ-ša15-aš [ … ] x x [ … ]"
+]
+],
+"tr": "nehmt die bösen Worte eines Menschen,",
+"trlang": "DE"
+},
+{
+"n": "96",
+"sec": "§21",
+"hl": "",
+"master": "kattawātar datten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 21",
+"kat-ta-wa-a-tar da-at-tén"
+]
+],
+"tr": "nehmt Rache(pläne),",
+"trlang": "DE"
+},
+{
+"n": "97",
+"sec": "§21",
+"hl": "",
+"master": "g[in]uwaš GIG-an datten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 22",
+"g[i-n]u-wa-aš GIG-an da-at-tén"
+]
+],
+"tr": "nehmt Krankheit des Knies,",
+"trlang": "DE"
+},
+{
+"n": "98",
+"sec": "§21",
+"hl": "",
+"master": "ŠÀ-aš GIG-an datten",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 22",
+"ŠÀ-aš GIG-an da-at-tén ¬¬¬"
+]
+],
+"tr": "nehmt Krankheit des Herzens!“",
+"trlang": "DE"
+},
+{
+"n": "99",
+"sec": "§22",
+"hl": "",
+"master": "tīya šalliš MUL-aš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 23",
+"ti-⸢i⸣-ya šal-li-iš MUL-aš"
+]
+],
+"tr": "„Tritt hin, großer Stern!“",
+"trlang": "DE"
+},
+{
+"n": "100",
+"sec": "§22",
+"hl": "",
+"master": "nu ḪUR.SAG{MEŠ}-uš pedi=šmi a[šaš]i",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 23",
+"nu ḪUR.SAG{MEŠ}-uš pé-di-iš-mi a-[ša-š]i"
+]
+],
+"tr": "Er s[etz]t die Berge an ihren Platz.",
+"trlang": "DE"
+},
+{
+"n": "101",
+"sec": "§22",
+"hl": "",
+"master": "{ḪUR.SAG}Pentayaš pēdi=tti ēš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 24",
+"{⸢ḪUR.SAG⸣}Pé-en-ta-ya-aš pé-e-di!16-it-ti e-eš"
+]
+],
+"tr": "„Berg Pentaya, sei an deinem Platz!",
+"trlang": "DE"
+},
+{
+"n": "102",
+"sec": "§22",
+"hl": "",
+"master": "GAL-in=za lē karapši",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 25",
+"⸢GAL-in⸣-za ⸢le⸣-e kar-ap-ši"
+]
+],
+"tr": "Den Großen15 sollst du nicht vertreiben!16",
+"trlang": "DE"
+},
+{
+"n": "103",
+"sec": "§22",
+"hl": "",
+"master": "{ḪUR.SAG}Ḫargaš pēti=ddi ēš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 25",
+"{ḪUR.SAG}Ḫar-ga-aš pé-e-ti-id-di e-eš"
+]
+],
+"tr": "Berg Harga, sei an deinem Platz!",
+"trlang": "DE"
+},
+{
+"n": "104",
+"sec": "§22",
+"hl": "",
+"master": "{ḪUR.SAG}Dudḫaliyaš pēdi=tti ēš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 26",
+"{ḪUR.SAG}⸢Du-ud⸣-ḫa-li-ya-aš pé-e-di-it-ti e-eš"
+]
+],
+"tr": "Berg Tutḫaliya, sei an deinem Platz!",
+"trlang": "DE"
+},
+{
+"n": "105",
+"sec": "§22",
+"hl": "",
+"master": "[GA]L{ḪI.A}=za lē karapši",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 27",
+"[GA]L{ḪI.A}-za ⸢le⸣-e kar-ap-ši ¬¬¬"
+]
+],
+"tr": "[Die Gro]ßen sollst du nicht vertreiben!“",
+"trlang": "DE"
+},
+{
+"n": "106",
+"sec": "§23",
+"hl": "",
+"master": "{ḪUR.S[}AGŠi]ddueni {ḪUR.SAG}Piškurunuwa pēdi=šmi ē[šten]",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 28",
+"{ḪUR.S[}AG Ši-i]d?-du-e-ni {ḪUR.SAG}Piš-ku-ru-nu-wa pé-e-di-iš-mi ⸢e⸣-[eš-tén]"
+]
+],
+"tr": "„Ber[g Ši]tuwani, Berg Piškurunuwa, s[eid] an eurem Platz!",
+"trlang": "DE"
+},
+{
+"n": "107",
+"sec": "§23",
+"hl": "",
+"master": "GAL{ḪI.A}=za lē karapteni",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 29",
+"[GA]L{ḪI.A}-za le-e kar-ap-te-ni ¬¬¬"
+]
+],
+"tr": "die Großen vertreibt nicht!“17",
+"trlang": "DE"
+},
+{
+"n": "108",
+"sec": "§24",
+"hl": "",
+"master": "[…]x LUGAL-uš ḪUR.SAG-i paizzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 30",
+"[ _ _ _ ]x17 LUGAL-uš ḪUR.SAG-i pa-iz-zi"
+]
+],
+"tr": "[ … ] der König geht ins Gebirge",
+"trlang": "DE"
+},
+{
+"n": "109",
+"sec": "§24",
+"hl": "",
+"master": "GAL-in {D}UTU-un karapzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 30",
+"GAL-in {D}UTU-un kar-ap-zi"
+]
+],
+"tr": "und hebt die große Sonnengöttin hoch18",
+"trlang": "DE"
+},
+{
+"n": "110",
+"sec": "§24",
+"hl": "",
+"master": "[nu ḫū]kkiškizzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 31",
+"[nu ḫu-u-u]k-ki-iš-ki-iz-zi"
+]
+],
+"tr": "[und be]schwört",
+"trlang": "DE"
+},
+{
+"n": "111",
+"sec": "§24",
+"hl": "",
+"master": "ḫulteškizzi",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 31",
+"ḫu-ul-te-eš-ki-iz-zi"
+]
+],
+"tr": "und singt?:",
+"trlang": "DE"
+},
+{
+"n": "112",
+"sec": "§24",
+"hl": "",
+"master": "[LUGAL-i=wa=k]an kāš kāš ištarningain EGIR-pa dāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 32",
+"[LUGAL-i-wa-k]án ka-a-aš ka-a-aš iš-tar-ni-in-ga-in EGIR-pa da-a-aš ¬¬¬"
+]
+],
+"tr": "„[Dem König] nahm dieser (und) dieser die Krankheit weg.“19",
+"trlang": "DE"
+},
+{
+"n": "113",
+"sec": "§25",
+"hl": "",
+"master": "[šāuw]ar EGIR-pa dāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 33",
+"[ša-a-u-w]a-ar18 EGIR-pa da-a-aš"
+]
+],
+"tr": "„[Gro]ll nahm er zurück,",
+"trlang": "DE"
+},
+{
+"n": "114",
+"sec": "§25",
+"hl": "",
+"master": "kattawātar EGIR-pa dāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 33",
+"kat-ta-wa-a-tar EGIR-pa da-a-aš"
+]
+],
+"tr": "Rache nahm er zurück,",
+"trlang": "DE"
+},
+{
+"n": "115",
+"sec": "§25",
+"hl": "",
+"master": "[naḫša]rattan EGIR-pa dāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 34",
+"[na-aḫ-š]a-ra-at-ta-an EGIR-pa da-a-aš"
+]
+],
+"tr": "[Fur]cht nahm er zurück,",
+"trlang": "DE"
+},
+{
+"n": "116",
+"sec": "§25",
+"hl": "",
+"master": "weritiman [EGI]R-pa dāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 34",
+"ú-e-ri-ti-ma-an [EGI]R-⸢pa⸣ da-a-aš"
+]
+],
+"tr": "Schrecken nahm er [zur]ück,",
+"trlang": "DE"
+},
+{
+"n": "117",
+"sec": "§25",
+"hl": "",
+"master": "kardiyaš GIG-an EGIR-pa dāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 35",
+"kar-di-ya-aš GIG-an EGIR-pa da-a-aš"
+]
+],
+"tr": "Krankheit des Herzens nahm er zurück,",
+"trlang": "DE"
+},
+{
+"n": "118",
+"sec": "§25",
+"hl": "",
+"master": "GIG-an=ši=kan dāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 36",
+"GIG-an-ši-kán da-a-aš"
+]
+],
+"tr": "Krankheit nahm er ihm,",
+"trlang": "DE"
+},
+{
+"n": "119",
+"sec": "§25",
+"hl": "",
+"master": "miḫuntatar=še=kan dāš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 36",
+"mi-ḫu-un-ta-tar-še-kán da-a-aš"
+]
+],
+"tr": "Greisenalter nahm er ihm.",
+"trlang": "DE"
+},
+{
+"n": "120",
+"sec": "§25",
+"hl": "",
+"master": "mayatatar=ma=šši EGIR-pa paiš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 37",
+"ma-ya-ta-tar-ma-aš-ši EGIR-pa pa-iš"
+]
+],
+"tr": "Jugend aber gab er ihm wieder,",
+"trlang": "DE"
+},
+{
+"n": "121",
+"sec": "§25",
+"hl": "",
+"master": "ḫullatar=ma=šši EGIR-pa pāiš",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 37",
+"⸢ḫu!⸣-ul-la-tar-ma-aš-ši EGIR-pa pa-a-iš ¬¬¬"
+]
+],
+"tr": "Kampfeskraft aber gab er ihm zurück.“",
+"trlang": "DE"
+},
+{
+"n": "122",
+"sec": "§26",
+"hl": "",
+"master": "eḫu zik TI8{MUŠEN} īt",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 39",
+"e-ḫu zi-ik TI8{MUŠEN} i-it"
+]
+],
+"tr": "„Auf, du Adler, geh!",
+"trlang": "DE"
+},
+{
+"n": "123",
+"sec": "§26",
+"hl": "",
+"master": "1-EN=mu=kan uttar arḫa merta",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 39",
+"1-EN-mu-kán ut-tar ar-ḫa me-er-ta"
+]
+],
+"tr": "Eine Sache fehlt mir!",
+"trlang": "DE"
+},
+{
+"n": "124",
+"sec": "§26",
+"hl": "",
+"master": "uktūriyaš īt",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 40",
+"uk-tu-u-ri-ya-aš i-it"
+]
+],
+"tr": "Zum Verbrennungsplatz geh!",
+"trlang": "DE"
+},
+{
+"n": "125",
+"sec": "§26",
+"hl": "",
+"master": "nu kinūpi uda",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 41",
+"nu ki-nu-u-pí ú-da ¬¬¬"
+]
+],
+"tr": "Bring ein kinupi-Gefäß!“",
+"trlang": "DE"
+},
+{
+"n": "126",
+"sec": "§27",
+"hl": "",
+"master": "kinupi=ma=ššan anda ŠA UR.MAḪ šiešai paršanaš {UZU}šišai šumumaḫ",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 42",
+"ki-nu-pí-ma-aš-ša-an an-da ŠA UR.MAḪ ši-e-ša-i pár-ša-na-aš {UZU}ši-ša-i šu-mu-ma-aḫ"
+]
+],
+"tr": "„In dem kinupi-Gefäß schichte die Pranke? eines Löwen und die Pranke? eines Leoparden aufeinander20",
+"trlang": "DE"
+},
+{
+"n": "127",
+"sec": "§27",
+"hl": "",
+"master": "n=at ḫarak",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 43",
+"na-at ḫar-ak ¬¬¬"
+]
+],
+"tr": "Und halte sie!“",
+"trlang": "DE"
+},
+{
+"n": "128",
+"sec": "§28",
+"hl": "",
+"master": "n=at tarup",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 44",
+"na-at ta-ru-up"
+]
+],
+"tr": "„Flicht sie zusammen,",
+"trlang": "DE"
+},
+{
+"n": "129",
+"sec": "§28",
+"hl": "",
+"master": "n=at 1-EN iya",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 44",
+"na-at 1-EN i-ya"
+]
+],
+"tr": "mache sie zu einem!",
+"trlang": "DE"
+},
+{
+"n": "130",
+"sec": "§28",
+"hl": "",
+"master": "n=at LÚ-aš ŠÀ-ši pēda",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 44",
+"na-at LÚ-aš ŠÀ-ši pé-e-da"
+]
+],
+"tr": "Bring das zum Herzen eines Mannes.",
+"trlang": "DE"
+},
+{
+"n": "131",
+"sec": "§28",
+"hl": "",
+"master": "nu LUGAL-waš ZI-aš kardi=šši=ya taruptaru",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 45",
+"nu LUGAL-wa-aš ZI-aš kar-di-iš-ši-ya ta-ru-up-ta-ru ¬¬¬"
+]
+],
+"tr": "Die Seele des Königs soll mit seinem Herzen verflochten sein!“21",
+"trlang": "DE"
+},
+{
+"n": "132",
+"sec": "§29",
+"hl": "",
+"master": "nu {D}UTU-uš {D}IM-ašš=a LUGAL-waš takšuli=šit dandu",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 47",
+"nu {D}UTU-uš {D}IM-aš-ša LUGAL-wa-aš ták-šu-li-ši-it da-an-du"
+]
+],
+"tr": "„Sonnengöttin und Wettergott sollen einen Pakt mit dem König eingehen,",
+"trlang": "DE"
+},
+{
+"n": "133",
+"sec": "§29",
+"hl": "",
+"master": "nu uttar=šamet 1-EN kišaru",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 48",
+"nu ut-tar-ša-me-et 1-EN ki-ša-ru"
+]
+],
+"tr": "ihre Angelegenheit soll eine werden!",
+"trlang": "DE"
+},
+{
+"n": "134",
+"sec": "§29",
+"hl": "",
+"master": "nu {D}UTU-uš {D}U-ašš=a udnē EGIR-pa LUGAL-i maniaḫḫir",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 48",
+"nu {D}UTU-uš {D}U-aš-ša ud-ne-e EGIR-pa LUGAL-i ma-ni-aḫ-ḫi!19-<ir>"
+]
+],
+"tr": "Sonnengott und Wettergott händigten dem König das Land wieder aus.",
+"trlang": "DE"
+},
+{
+"n": "135",
+"sec": "§29",
+"hl": "",
+"master": "MU{ḪI.A}-a=šši EGIR-pa newaḫḫir",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 50",
+"MU{ḪI.A}-aš-ši EGIR-<pa>20 ne-wa-aḫ-ḫi-ir"
+]
+],
+"tr": "Sie erneuerten ihm wieder Jahre,",
+"trlang": "DE"
+},
+{
+"n": "136",
+"sec": "§29",
+"hl": "",
+"master": "naḫšaratta[n] newaḫḫir",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 50",
+"na-aḫ-ša-ra-at-ta-⸢an⸣ ne-wa-aḫ-ḫi-ir ¬¬¬"
+]
+],
+"tr": "sie erneuerten Ehrfurcht.“",
+"trlang": "DE"
+},
+{
+"n": "137",
+"sec": "§30",
+"hl": "",
+"master": "ALAM-i=šši AN.NA-aš iēr",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 52",
+"ALAM-iš-ši AN.NA-aš i-e-er"
+]
+],
+"tr": "„Sie machten ihm eine Gestalt aus Zinn.",
+"trlang": "DE"
+},
+{
+"n": "138",
+"sec": "§30",
+"hl": "",
+"master": "SAG.DU-ZU AN.BAR-aš iēr",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 52",
+"SAG.DU-ZU AN.BAR-aš i-e-er"
+]
+],
+"tr": "Seinen Kopf machten sie aus Eisen.",
+"trlang": "DE"
+},
+{
+"n": "139",
+"sec": "§30",
+"hl": "",
+"master": "šākuwaš=ši TI8{MUŠEN}-aš iēr",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 53",
+"ša-a-ku-wa-aš-ši TI8{MUŠEN}-aš i-e-er"
+]
+],
+"tr": "Sie machten ihm Augen eines Adler.",
+"trlang": "DE"
+},
+{
+"n": "140",
+"sec": "§30",
+"hl": "",
+"master": "ZU9{ḪI.A}=ma=šši UR.MAḪ-aš iēr",
+"words": [],
+"mss": [
+[
+"A",
+"Vs. II 54",
+"ZU9{ḪI.A}-ma-aš-ši UR.MAḪ-aš i-e-er ¬¬¬ (Kolumnenende)"
+]
+],
+"tr": "Sie machten ihm Zähne eines Löwen.“",
+"trlang": "DE"
+},
+{
+"n": "141",
+"sec": "§31",
+"hl": "",
+"master": "{D}Telibinuš uiddu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 1",
+"{D}Te-li-bi-nu-uš ú-id-du"
+]
+],
+"tr": "„Telipinu soll kommen!",
+"trlang": "DE"
+},
+{
+"n": "142",
+"sec": "§31",
+"hl": "",
+"master": "xxx[ … ] ḫāšu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 1",
+"x x x[ _ _ _ _ _ _ ] ḫa-a-šu"
+]
+],
+"tr": "[ … ] soll er öffnen!22",
+"trlang": "DE"
+},
+{
+"n": "143",
+"sec": "§31",
+"hl": "",
+"master": "nu GEŠTIN-an udau 9 šaptamenzu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 2",
+"nu GEŠTIN-an ú-da-ú 9 ša-ap-ta-mi-en-zu"
+]
+],
+"tr": "Wein soll er herbeibringen, neun Siebenfache!",
+"trlang": "DE"
+},
+{
+"n": "144",
+"sec": "§31",
+"hl": "",
+"master": "nu ḪUR.SAG-i pēdau",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 3",
+"nu ḪUR.SAG-i pé-e-da-ú"
+]
+],
+"tr": "Ins Gebirge soll er (es) bringen!“",
+"trlang": "DE"
+},
+{
+"n": "145",
+"sec": "§31",
+"hl": "",
+"master": "DINGIR{MEŠ} ḫūmanteš ḪUR.SAG-i taruppanteš",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 3",
+"DINGIR{MEŠ} ḫu-u-ma-an-te-eš ḪUR.SAG-i ta-ru-up-pa-an-te-eš"
+]
+],
+"tr": "Alle Götter (sind) im Gebirge versammelt.",
+"trlang": "DE"
+},
+{
+"n": "146",
+"sec": "§31",
+"hl": "",
+"master": "nu=za=kan LUGAL-un duškeškanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 4",
+"nu-za-kán LUGAL-un du-uš-ke-eš-kán-zi"
+]
+],
+"tr": "Sie erfreuen sich am König23",
+"trlang": "DE"
+},
+{
+"n": "147",
+"sec": "§31",
+"hl": "",
+"master": "n=an=z(a)=an=kan palkuiyanta",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 5",
+"na-an-za-an-kán pal-ku-i-ya-an-ta21 ¬¬¬"
+]
+],
+"tr": "und ihn schätzen24 sie.",
+"trlang": "DE"
+},
+{
+"n": "148",
+"sec": "§32",
+"hl": "",
+"master": "{D}UTU=uš=za {D}IM-ašš=a LUGAL-un EGIR-pa kappūēr",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 6",
+"{D}UTU-uš-za {D}IM-aš-ša LUGAL-un EGIR-pa kap-pu-u-e-er"
+]
+],
+"tr": "Sonnengott und Wettergott kümmerten sich um den König.",
+"trlang": "DE"
+},
+{
+"n": "149",
+"sec": "§32",
+"hl": "",
+"master": "n=an dān mayandaḫḫir",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 7",
+"na-an da-a-an ma-ya-an-da-aḫ-ḫi-ir"
+]
+],
+"tr": "Sie verjüngten ihn.25",
+"trlang": "DE"
+},
+{
+"n": "150",
+"sec": "§32",
+"hl": "",
+"master": "MU.KAM{ḪI.A}=šaš=šan kutriš UL iēr",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 7",
+"MU.KAM{ḪI.A}-ša-aš-ša-an ku-ut-ri-iš Ú-UL i-e-er ¬¬¬"
+]
+],
+"tr": "Seinen Jahren gaben sie keine Begrenzung.",
+"trlang": "DE"
+},
+{
+"n": "151",
+"sec": "§33",
+"hl": "",
+"master": "nu šeppit euwann=a šuḫḫair",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 9",
+"nu še-ep-pí-it e-u-wa-an-na šu-uḫ-ḫa-ir"
+]
+],
+"tr": "Sie schütteten Weizen und Gerste hin",
+"trlang": "DE"
+},
+{
+"n": "152",
+"sec": "§33",
+"hl": "",
+"master": "nu pakkuškanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 9",
+"nu pa-ak-ku-uš-kán-zi"
+]
+],
+"tr": "und zerstampfen (sie).",
+"trlang": "DE"
+},
+{
+"n": "153",
+"sec": "§33",
+"hl": "",
+"master": "kuiš LUGAL-i idālu šanḫazzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 10",
+"ku-iš LUGAL-i i-da-a-lu ša-an-ḫa-az-zi"
+],
+[
+"C3",
+"1'",
+"[ku-i]š LU[GAL-i i-d]a-⸢a⸣[-lu _ _ _ _ _ ]"
+]
+],
+"tr": "Wer dem König Böses plant,",
+"trlang": "DE"
+},
+{
+"n": "154",
+"sec": "§33",
+"hl": "",
+"master": "apūnn=a DINGIR{MEŠ} idalūe peššeyandu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 10",
+"a-pu-u-un-na DINGIR{MEŠ} i-da-⸢lu⸣-u-e pé-eš-še-ya-an-du"
+],
+[
+"C3",
+"2'",
+"[ _ _ _ _ _ DINGIR]⸢{MEŠ⸣} i-⸢da-a⸣-la-u[-e _ _ _ _ _ _ ]"
+]
+],
+"tr": "jenen sollen die Götter sowohl dem Bösen preisgeben,",
+"trlang": "DE"
+},
+{
+"n": "155",
+"sec": "§33",
+"hl": "",
+"master": "nu apunn=a pakkuškandu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 11",
+"nu a-pu-un-na pa-ak-ku-uš-kán-du ¬¬¬"
+],
+[
+"C3",
+"3'",
+"[ _ _ _ _ _ p]a-ak-ku-uš-kán[-du] ¬¬¬"
+]
+],
+"tr": "als auch sollen sie jenen zerstampfen!",
+"trlang": "DE"
+},
+{
+"n": "156",
+"sec": "§34",
+"hl": "",
+"master": "mān kuwapi kuwapi URU-ri É.GAL-LAM wetezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 13",
+"ma-a-an ku-wa-pí ku-wa-pí URU-ri É.GAL-LAM ú-e-te-ez-zi"
+],
+[
+"C3",
+"4'",
+"[ _ _ _ _ _ _ k]u-wa-pí URU-ri É.GA[L-LAM] [ú-e-te-ez-z]i"
+]
+],
+"tr": "Wenn er (i.e. der König) in irgendeiner Stadt einen Palast baut,",
+"trlang": "DE"
+},
+{
+"n": "157",
+"sec": "§34",
+"hl": "",
+"master": "nu kuiš {LÚ}NAGAR IṢṢI ḪUR.SAG {GIŠ}innaššaš karšūwanzi paizzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 14",
+"nu ku-iš {LÚ}NAGAR GIŠ-ṢÍ22 ḪUR.SAG23 {GIŠ}in-na-aš-ša-aš kar-šu-u-wa-an-zi pa-iz-zi"
+],
+[
+"C3",
+"5'",
+"nu ku-iš {LÚ}NAGAR G[IŠ-ṢÍ] [ _ _ {GIŠ}in-na-]aš!-ša!-aš!24 kar-šu-wa-an!-z[i]25 [ _ _ _ ]"
+]
+],
+"tr": "nimmt der Zimmermann, welcher geht, um in den Bergen Holz (und) innašša-Holz zu schlagen,",
+"trlang": "DE"
+},
+{
+"n": "158",
+"sec": "§34",
+"hl": "",
+"master": "nu IŠTU É.GAL-LIM 1 GU4.MAḪ 3 UDU{ḪI.A} 3 DUG GEŠTIN 1 DUG marnuwan 10 {NINDA}wageššar 20 NINDA.ZU9 50 NINDA. ÉRIN{MEŠ}=ya dāi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 15",
+"nu IŠ-TU É.GAL-LIM 1 GU4.MAḪ 3 UDU{ḪI.A} 3 DUG GEŠTIN 1 DUG mar-nu-wa-an 10 {NINDA}wa-ge-eš-šar 20 NINDA.ZU9 50 NINDA.ÉRIN{MEŠ}-ya da-a-i ¬¬¬"
+],
+[
+"C3",
+"7'",
+"[ _ I]Š-TU É.GAL-LIM 1 GU4.MA[Ḫ _ _ _ _ ] [ _ _ _ _ _ ma]r-nu-wa-an 10 {NINDA}wa-ge-eš-ša[r] [ _ _ _ _ NINDA.ÉRIN]{MEŠ}-ya da-a-i ¬¬¬"
+]
+],
+"tr": "aus dem Palast 1 Stier, 3 Schafe, 3 Gefäße Wein, 1 Gefäß marnuwan, 10 wageššar-Brote, 20 Zahnbrote und 50 Soldatenbrote.",
+"trlang": "DE"
+},
+{
+"n": "159",
+"sec": "§35",
+"hl": "",
+"master": "mān {LÚ}NAGAR {GIŠ}iškiššanaš {GIŠ}išparuzzi karšūwanzi paizzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 18",
+"ma-a-an {LÚ}NAGAR {GIŠ}iš-ki-iš-ša-na-aš {GIŠ}iš-pa-ru-uz-zi kar-šu-u-wa-an-zi pa-iz-zi"
+],
+[
+"C3",
+"10'",
+"[ _ _ _ _ _ {GI]}Šiš-ke!26-eš-na-aš {GIŠ}i[š-pa-ru-uz-zi] [kar-šu-u-wa-an-z]i pa-iz-zi27"
+]
+],
+"tr": "Wenn der Zimmermann geht, um išḫiššana- und išparuzzi-Holz zu schlagen,",
+"trlang": "DE"
+},
+{
+"n": "160",
+"sec": "§35",
+"hl": "",
+"master": "nu=za IŠTU É.GAL-LIM 20 NINDA.ZU9 50 NINDA.ÉRIN{MEŠ}-ya dāi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 19",
+"nu-za IŠ-TU É.GAL-LIM 20 NINDA.ZU9 50 NINDA.ÉRIN{MEŠ}-ya da-a-i ¬¬¬"
+],
+[
+"C3",
+"12'",
+"[ _ _ _ _ ] ⸢É⸣.GAL-LIM 3 UDU{ḪI.A} ⸢3⸣ D[UG _ ] [ _ _ mar-nu-wa-a]n? 10 {NINDA}⸢wa⸣-g[e-eš-šar … ]"
+]
+],
+"tr": "nimmt er aus dem Palast 20 Zahnbrote und 50 Soldatenbrote.26",
+"trlang": "DE"
+},
+{
+"n": "161",
+"sec": "§36",
+"hl": "",
+"master": "mān=kan šamanuš=ma išḫuwanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 21",
+"ma-a-an-kán ša-ma-nu-uš-ma iš-ḫu-wa-an-zi"
+]
+],
+"tr": "Wenn man aber die Grundsteine hin schüttet,",
+"trlang": "DE"
+},
+{
+"n": "162",
+"sec": "§36",
+"hl": "",
+"master": "nu IŠTU É.GAL-LIM 1 GU4.MAḪ 1 GU4.ÁB 10 UDU{ḪI.A}=ya danzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 21",
+"nu IŠ-TU É.GAL-LIM 1 GU4.MAḪ 1 GU4.ÁB 10 UDU{ḪI.A}-ya da-an-zi"
+]
+],
+"tr": "nimmt man aus dem Palast 1 Stier, 1 Kuh und 10 Schafe.",
+"trlang": "DE"
+},
+{
+"n": "163",
+"sec": "§36",
+"hl": "",
+"master": "nu=kan GU4.MAḪ ANA {D}U 1 GU4.ÁB=ma=kan ANA {D}UTU {URU}Arinna šipantanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 22",
+"nu-kán GU4.MAḪ A-NA {D}U 1 GU4.ÁB-ma-kán A-NA {D}UTU {URU}A-ri-in-na ši-pa-an-ta-an-zi ¬¬¬"
+],
+[
+"C2",
+"Rs. III 1'",
+"[ … ] {URU}A[-ri-in-na ] 28[ … ] ¬¬¬"
+]
+],
+"tr": "Den Stier opfert man dem Wettergott, die Kuh aber opfert man der Sonnengöttin von Arinna.",
+"trlang": "DE"
+},
+{
+"n": "164",
+"sec": "§37",
+"hl": "",
+"master": "UDU{ḪI.A}=ma=kan kuinna kuedani ANA DINGIR-LIM šipandanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 25",
+"UDU{ḪI.A}-ma-kán ku-in-na ku-e-da-ni A-NA DINGIR-LIM ši-pa-an-⸢da-an⸣-zi"
+],
+[
+"C2",
+"Rs. III 3'",
+"29 [ … k]u-e-da-ni[ … ] [ … ] x"
+]
+],
+"tr": "Die Schafe aber: jedes opfert man jedem Gott.",
+"trlang": "DE"
+},
+{
+"n": "165",
+"sec": "§37",
+"hl": "",
+"master": "NINDA{ḪI.A}=ma GEŠTIN=ya IŠTU É.GAL-LIM danzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 26",
+"NINDA{ḪI.A}-ma GEŠTIN-ya IŠ-TU É.GAL-LIM da-an-z[i] ¬¬¬"
+],
+[
+"C2",
+"Rs. III 4'",
+"[NINDA{Ḫ]}I.A-ma GEŠTIN-ya [ d]a-⸢an⸣-zi ¬¬¬"
+]
+],
+"tr": "Brote aber und Wein nimmt man aus dem Palast.",
+"trlang": "DE"
+},
+{
+"n": "166",
+"sec": "§38",
+"hl": "",
+"master": "mān=šan {GIŠ}innaššuš=ma ḫuittianzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 27",
+"ma-a-an-ša-an {GIŠ}in-na-aš-šu-uš-ma ḫu-it-ti-an-zi"
+],
+[
+"C2",
+"Rs. III 6'",
+"[ … ]-ma [ … ]"
+]
+],
+"tr": "Wenn man darauf die innaššu-Hölzer zieht,",
+"trlang": "DE"
+},
+{
+"n": "167",
+"sec": "§38",
+"hl": "",
+"master": "nu namma QĀTAMMA iyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 27",
+"nu ⸢nam⸣-ma QA-TAM-MA i-ya-an-zi ==="
+],
+[
+"C2",
+"Rs. III 6'",
+"[ … ]-ma [ … ]"
+]
+],
+"tr": "macht man (es) ferner genauso.",
+"trlang": "DE"
+},
+{
+"n": "168",
+"sec": "§39",
+"hl": "",
+"master": "mān=za=kan {LÚ.MEŠ}KISAL.LUḪ É{MEŠ} GIBIL ḫaneššūwanzi appanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 29",
+"ma-a-an-za-⸢kán?⸣30 {LÚ.MEŠ}KISAL.LUḪ É{MEŠ} GIBIL ḫa-ni-eš-šu-u-wa-an-zi ap-pa-an-zi"
+]
+],
+"tr": "Wenn die Vorhofreiniger beginnen, neue Häuser zu verputzen,",
+"trlang": "DE"
+},
+{
+"n": "169",
+"sec": "§39",
+"hl": "",
+"master": "nu kī uddār memiyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 30",
+"nu ki-i ud-da-a-ar me-mi-ya-an-zi"
+]
+],
+"tr": "sprechen sie diese Worte:",
+"trlang": "DE"
+},
+{
+"n": "170",
+"sec": "§39",
+"hl": "",
+"master": "{GIŠ}DAG-iz=wa taraškizzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 30",
+"{GIŠ}DAG-iz-wa [t]ar-aš-ki-iz-zi"
+]
+],
+"tr": "„Der Thron spricht:",
+"trlang": "DE"
+},
+{
+"n": "171",
+"sec": "§39",
+"hl": "",
+"master": "mān=wa=za É-ir andurza ḫanešteni",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 31",
+"ma-a-an-wa-za É-ir an-dur-za ḫa-ni-eš-te-ni"
+]
+],
+"tr": "‘Wenn ihr das Haus innen verputzt,",
+"trlang": "DE"
+},
+{
+"n": "172",
+"sec": "§39",
+"hl": "",
+"master": "nu=wa MU.KAM{ḪI.A} GÍD.DA ḫanešteni āššu ḫaništeni",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 32",
+"nu-wa MU.KAM{ḪI.A} GÍD.DA ḫa-ni-eš-te-ni a-aš-šu ḫa-ni-iš-te-ni ¬¬¬"
+]
+],
+"tr": "verputzt ihr lange Jahre (und) verputzt ihr das Gute.’",
+"trlang": "DE"
+},
+{
+"n": "173",
+"sec": "§40",
+"hl": "",
+"master": "mānn=at araḫza=ma ḫanešteni",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 33",
+"ma-a-an-na-at a-⸢ra⸣-aḫ-za-ma ḫa-ni-eš-te-ni"
+]
+],
+"tr": "‘Wenn ihr es aber außen verputzt,",
+"trlang": "DE"
+},
+{
+"n": "174",
+"sec": "§40",
+"hl": "",
+"master": "nu naḫšaraddan ḫanešten",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 33",
+"nu na-aḫ-ša-ra-ad-da-an ḫa-ni-<eš>-te-en"
+]
+],
+"tr": "verputzt Furcht",
+"trlang": "DE"
+},
+{
+"n": "175",
+"sec": "§40",
+"hl": "",
+"master": "nu išḫaššarwātar ḫanešten",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 34",
+"nu iš-ḫa-aš-šar-wa-a-tar ḫa-ni-eš-te-en ¬¬¬"
+]
+],
+"tr": "und verputzt Herrschaftlichkeit!’“",
+"trlang": "DE"
+},
+{
+"n": "176",
+"sec": "§41",
+"hl": "",
+"master": "IŠTU É.GAL-LIM=ma 3 UDU 3 DUG GEŠTIN 3 DUG marnuwan 10 {NINDA}wageššar 20 NINDA.ZU9 50 NINDA.ÉRIN{MEŠ}=ya danzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 35",
+"IŠ-TU É.GAL-LIM-ma 3 UDU 3 DUG GEŠTIN 3 DUG mar-nu-wa-an 10 {NINDA}wa-ge-eš-šar 20 NINDA.ZU9 50 NINDA.ÉRIN{MEŠ}-ya da-an-zi ¬¬¬"
+]
+],
+"tr": "Aus dem Palast aber nimmt man 3 Schafe, 3 Gefäße Wein, 3 Gefäße marnuwan, 10 wageššar-Brote, 20 Zahnbrote und 50 Soldatenbrote.",
+"trlang": "DE"
+},
+{
+"n": "177",
+"sec": "§42",
+"hl": "",
+"master": "mān {LÚ.MEŠ}KISAL.LUḪ=ma É{MEŠ} GIBIL-TIM=kan GUNNI-an GIBIL-an tianzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 37",
+"ma-a-an {LÚ.MEŠ}KISAL.LUḪ-ma É{MEŠ} GIBIL-TIM-⸢kán⸣ GUNNI-an GIBIL-an ti-an-zi"
+]
+],
+"tr": "Wenn die Vorhofreiniger aber in den neuen Häusern neue Öfen hinstellen,",
+"trlang": "DE"
+},
+{
+"n": "178",
+"sec": "§42",
+"hl": "",
+"master": "nu kī uddār memi[y]anzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 38",
+"nu ki-i ud-da-a-ar me-m[i-y]a-an-zi ¬¬¬"
+]
+],
+"tr": "sprechen sie folgende Worte:",
+"trlang": "DE"
+},
+{
+"n": "179",
+"sec": "§43",
+"hl": "",
+"master": "DINGIR{MEŠ}=wa GUNNI dāir",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 39",
+"DINGIR{MEŠ}-wa GUNNI da-a-ir"
+]
+],
+"tr": "„Die Götter haben den Herd hingestellt.",
+"trlang": "DE"
+},
+{
+"n": "180",
+"sec": "§43",
+"hl": "",
+"master": "nu=war=an [{NA₄}]kunnanit ḫūraīr",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 39",
+"nu-wa-ra-an [{NA₄}ku-u]n-na-ni-it ḫu-u-ra-i-ir"
+],
+[
+"D1",
+"1'",
+"[nu-wa-r]a-⸢an ku-un-na-ni⸣-i[t _ _ _ _ _ ]"
+]
+],
+"tr": "Sie haben ihn mit Kupfer(perlen) besprengt.27",
+"trlang": "DE"
+},
+{
+"n": "181",
+"sec": "§43",
+"hl": "",
+"master": "n=an AN.BAR-it šan[ḫ]ir",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 40",
+"na-an AN.BAR-it ša-an-[ḫi]-ir"
+],
+[
+"D1",
+"2'",
+"[n]a-an ḫa-pal-ki-it š[a-an-ḫi-ir]"
+]
+],
+"tr": "Sie haben ihn mit Eisen abgew[is]cht.28",
+"trlang": "DE"
+},
+{
+"n": "182",
+"sec": "§43",
+"hl": "",
+"master": "n=uš=šan DINGIR{MEŠ} ešantari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 41",
+"nu-uš-ša-an DINGIR{MEŠ} e-ša-an-ta-ri"
+],
+[
+"D1",
+"3'",
+"[nu]-wa-aš-ša-an DINGIR{MEŠ} e-š[a-an-ta-ri] ¬¬¬"
+]
+],
+"tr": "Die Götter sitzen darauf.",
+"trlang": "DE"
+},
+{
+"n": "183",
+"sec": "§43",
+"hl": "",
+"master": "nu=z(a=š)an É-aš BĒLU{MEŠ}-TIM LUGAL-uš MUNUS.LUGAL-š=a DAM{MEŠ} paḫḫuwaršeš ešantari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 41",
+"nu-za-an É-aš BE-LU{MEŠ}-TIM LUGAL-uš MUNUS.LUGAL-ša DAM{MEŠ} pa-aḫ-ḫu-wa-ar-še-eš e-ša-an-ta-ri"
+],
+[
+"D1",
+"4'",
+"[nu-u]š-ša-an pé-e-ri pé-e-r[a-an _ _ _ _ ] [LUGA]L-⸢uš⸣ ⸢MUNUS⸣.LUGAL-aš-ša DAM{ME[}Š _ _ _ _ _ _ _ ] [ … ]⸢e⸣-ša-an-⸢ta⸣-ti"
+]
+],
+"tr": "Die Herren des Hauses – König und Königin, Zweitfrauen – setzen sich.29",
+"trlang": "DE"
+},
+{
+"n": "184",
+"sec": "§43",
+"hl": "",
+"master": "n=at=za=kan šāšaš maḫḫan kunkiškantari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 43",
+"na-at-za-kán ša-a-ša-aš ma-aḫ-ḫa-an ku-un-ki-iš-kán-ta-ri ¬¬¬"
+],
+[
+"D1",
+"6'",
+"⸢ne⸣-[za-kán … ] ¬¬¬"
+]
+],
+"tr": "Und sie bewegen sich wie šaša-Tiere.30",
+"trlang": "DE"
+},
+{
+"n": "185",
+"sec": "§44",
+"hl": "",
+"master": "nu=z(a=š)an DUMU.MUNUS{MEŠ} É-TIM ešantari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 45",
+"nu-za-an DUMU.MUNUS{MEŠ} É-TIM e-ša-an-ta-ri"
+],
+[
+"D1",
+"7'",
+"[nu-u]š-⸢ša⸣-an ⸢DUMU!.MUNUS!⸣{ME[}Š! … ]"
+]
+],
+"tr": "Und die Töchter des Hauses setzen sich.",
+"trlang": "DE"
+},
+{
+"n": "186",
+"sec": "§44",
+"hl": "",
+"master": "nu=z(a=š)an {GIŠ}tuḫḫana kittari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 45",
+"nu-za-an {GIŠ}túḫ-ḫa-na ki-it-ta-ri"
+],
+[
+"D1",
+"8'",
+"[nu-u]š-⸢ša⸣-an {G[}IŠtúḫ-ḫa-na … ]"
+]
+],
+"tr": "Die tuḫḫan-Hölzer liegen darauf,",
+"trlang": "DE"
+},
+{
+"n": "187",
+"sec": "§44",
+"hl": "",
+"master": "kattan=ma=šmaš šaḫuwan kittari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 46",
+"kat-ta-an-ma-aš-ma-aš ša-ḫu-wa-an ki-it-ta-ri"
+],
+[
+"D1",
+"9'",
+"[kat-t]i-⸢iš⸣-š[i-ma … ]"
+]
+],
+"tr": "neben ihnen aber liegt šaḫuwan.31",
+"trlang": "DE"
+},
+{
+"n": "188",
+"sec": "§44",
+"hl": "",
+"master": "nu memal kitta",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 47",
+"nu me-ma-al ki-it-ta"
+],
+[
+"D1",
+"10'",
+"[ … ] ⸢me-ma⸣-[al … ]"
+]
+],
+"tr": "Und memal liegt da.",
+"trlang": "DE"
+},
+{
+"n": "189",
+"sec": "§44",
+"hl": "",
+"master": "GUNNI tezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 47",
+"GUNNI te-ez-zi"
+],
+[
+"D1",
+"10'",
+"[GUNNI te-ez-zi]"
+]
+],
+"tr": "Der Herd spricht:",
+"trlang": "DE"
+},
+{
+"n": "190",
+"sec": "§44",
+"hl": "",
+"master": "apāt=wa=mu=kan āššu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 48",
+"a-pa-a-at-wa-mu-kán a-aš-šu ¬¬¬"
+],
+[
+"D2",
+"1'",
+"[ … ] a-aš-š[u] ¬¬¬"
+]
+],
+"tr": "„Dies da ist gut für mich.“",
+"trlang": "DE"
+},
+{
+"n": "191",
+"sec": "§45",
+"hl": "",
+"master": "nu=z(a=š)an pappanegneš ešantari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 49",
+"nu-za-an pa-ap-pa-né-eg-né-eš e-ša-an-ta-ri"
+],
+[
+"C4",
+"1'",
+"[ … ] x x [ … ]"
+],
+[
+"D2",
+"2'",
+"[ … e-]ša-an-da-ti"
+]
+],
+"tr": "Und die Brüder setzen sich.",
+"trlang": "DE"
+},
+{
+"n": "192",
+"sec": "§45",
+"hl": "",
+"master": "n=at=za TI8{MUŠEN.ḪI.A} GIM?-an x duškantari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 50",
+"na-at-za TI8{MUŠEN.ḪI.A} ⸢GIM?-an x du-uš⸣-kán-ta-ri"
+],
+[
+"C4",
+"2'",
+"[na-at-z]a ⸢TI8⸣{MUŠEN.ḪI.A} ma-aḫ-ḫa-a[n … ]"
+],
+[
+"D2",
+"3'",
+"[ … du-uš]-kán-ta-[ri]"
+]
+],
+"tr": "Sie freuen sich wie? Adler.",
+"trlang": "DE"
+},
+{
+"n": "193",
+"sec": "§45",
+"hl": "",
+"master": "GUNNI=ma tezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 51",
+"GUNNI-ma te-ez-z[i]"
+],
+[
+"C4",
+"3'",
+"[GUNNI-]ma te-ez-zi"
+],
+[
+"D2",
+"4'",
+"[ … ]"
+]
+],
+"tr": "Und der Herd spricht:",
+"trlang": "DE"
+},
+{
+"n": "194",
+"sec": "§45",
+"hl": "",
+"master": "ap[āt=wa=mu] ā[š]šu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 51",
+"[a-pa-a-at-wa-mu a-aš-]šu ¬¬¬"
+],
+[
+"C4",
+"3'",
+"a-p[a-a-at-wa-mu … ] ¬¬¬"
+],
+[
+"D2",
+"4'",
+"[ … ]x-x-ma-aš-ta a-a[š-šu] ¬¬¬"
+]
+],
+"tr": "„Die[s da ist g]ut [für mich]!“32",
+"trlang": "DE"
+},
+{
+"n": "195",
+"sec": "§46",
+"hl": "",
+"master": "LUGAL-ušš=a MUNUS.LUGAL-ašš=a DINGIR{MEŠ}-aš x[ … ] ašandu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 52",
+"LUGAL-uš-ša x[ _ _ _ _ _ _ _ _ _ _ ] a-ša-an-du"
+],
+[
+"C4",
+"4'",
+"[ … ]-⸢ma⸣ MUNUS.LUGAL-aš-ša DINGIR{MEŠ}-aš x[ … ] [ … ]-du"
+],
+[
+"D2",
+"5'",
+"[ … ]x-x-e-eš a-ša-an-d[u]"
+]
+],
+"tr": "Und der König33 und die Königin [ … ] sollen [ … ] der Götter sein!",
+"trlang": "DE"
+},
+{
+"n": "196",
+"sec": "§46",
+"hl": "",
+"master": "LUGAL-aš DUMU{MEŠ} [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. III 53",
+"[ _ _ ] x31 [ … ] ¬¬¬ (Kolumnenende)"
+],
+[
+"C4",
+"5'",
+"LUGAL-aš DUMU{MEŠ} ḫa-x?[- … ]"
+],
+[
+"D2",
+"6'",
+"[ … -]x-x-aš-ma-aš-ta a-aš-š[u] ¬¬¬"
+]
+],
+"tr": "Die Söhne des Königs [ … ]34",
+"trlang": "DE"
+},
+{
+"n": "197",
+"sec": "§47",
+"hl": "",
+"master": "n=at=šan ḫaššī ḫaliḫliyandāri",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 1",
+"na-at-ša-an ḫa-aš-ši-i ḫa-li-iḫ-li-ya-an-da-a-ri"
+],
+[
+"C4",
+"6'",
+"[ … ]-ša-an ḫa-aš-ši-i ḫa[- … ]"
+],
+[
+"D2",
+"7'",
+"[ … ḫ]a-an-za-aš-še-eš [ … ḫa-l]i-iḫ-li-ya-an-da-ru ¬¬¬"
+]
+],
+"tr": "Sie knien am Herd nieder.35",
+"trlang": "DE"
+},
+{
+"n": "198",
+"sec": "§47",
+"hl": "",
+"master": "nu DUMU.NÍTA{MEŠ} DUMU.MUNUS{MEŠ} ḫaššeš ḫanzaššeš makkeššandu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 2",
+"nu DUMU.NÍTA{MEŠ} DUMU.MUNUS{MEŠ} ḫa-aš-še-eš ḫa-an-za-aš-še-eš ma-ak-ke-eš-⸢ša⸣-an-du"
+],
+[
+"C4",
+"7'",
+"[ … ]⸢DUMU.MUNUS{MEŠ}⸣ ⸢ḫa-aš-še-eš⸣ [ … ]"
+],
+[
+"D2",
+"9'",
+"[ … -i]š? ḫa-an-za-aš-ši-iš"
+]
+],
+"tr": "Söhne, Töchter, Enkel (und) Urenkel sollen zahlreich werden!",
+"trlang": "DE"
+},
+{
+"n": "199",
+"sec": "§47",
+"hl": "",
+"master": "GUNNI=ma tezzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 3",
+"GUNNI-ma te-ez-zi"
+]
+],
+"tr": "Der Herd aber spricht:",
+"trlang": "DE"
+},
+{
+"n": "200",
+"sec": "§47",
+"hl": "",
+"master": "apat=wa=mu āššu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 3",
+"a-pa-at-wa-mu a-aš-šu ¬¬¬"
+],
+[
+"D2",
+"10'",
+"[ … ] KI.MIN ¬¬¬"
+]
+],
+"tr": "„Dies da ist gut für mich!“36",
+"trlang": "DE"
+},
+{
+"n": "201",
+"sec": "§48",
+"hl": "",
+"master": "IŠTU É.GAL-LIM=ma kī danzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 4",
+"IŠ-TU É.GAL-LIM-ma ki-i da-an-zi"
+]
+],
+"tr": "Aus dem Palast aber nimmt man dies:",
+"trlang": "DE"
+},
+{
+"n": "202",
+"sec": "§48",
+"hl": "",
+"master": "1 wakšur Ì.ŠAḪ 1 wakšur LÀL 1 GA.KIN.AG 1 EMṢU SÍG BABBAR SÍG GE6 1 ŠĀDU BAPPIR 1 ŠĀDU DIM4 {GIŠ}šamama {GIŠ}GEŠTIN ḪÁD.DU.A {GIŠ}lēti {GIŠ}šuwaitar KUŠ.GU4 MUN mašiwan=šan ḫaššī anda ḫandaittari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 4",
+"1 wa-ak-šur Ì.ŠAḪ 1 wa-ak-šur LÀL 1 GA.KIN.AG 1 EM-ṢU SÍG BABBAR SÍG GE6 1 ŠA-A-DU BAPPIR 1 ŠA-A-DU DIM4 {GIŠ}ša-ma-ma {GIŠ}GEŠTIN ḪÁD.DU.A {GIŠ}le-e-ti {GIŠ}šu-wa-i-tar KUŠ.GU4 MUN ma-ši-wa-an-ša-an ḫa-aš-ši-i an-da ḫa-an-da-it-ta-ri ¬¬¬"
+],
+[
+"C1",
+"Rs. 1'",
+"⸢ḫa⸣-a[n-da-it-ta-ri] ¬¬¬"
+],
+[
+"D2",
+"11'",
+"[ … wa-ak]-šur Ì.ŠAḪ [ … ] [ … ] 1 EM-⸢ṢÚ⸣ [ … ] [ … ] x PA DI[M4 … ] [ … {G]}IŠle-⸢e⸣-[ti … ] [ … KU]Š.GU4 [ … ] [ … ]x-i?-x [ … ]"
+]
+],
+"tr": "1 wakšur Schaffett, 1 wakšur Honig, 1 Käse, 1 Lab, weiße Wolle, schwarze Wolle, 1 ŠADU Bierwürze37, 1 ŠADU Malz, Nüsse, Rosinen, leti-Holz, šuwaitar-Holz, Rinderfell, Salz, soviel wie im Herd angerichtet werd(en kann).38",
+"trlang": "DE"
+},
+{
+"n": "203",
+"sec": "§49",
+"hl": "",
+"master": "nu 10 walluš tianzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 9",
+"nu 10 wa-al-lu-uš ti-an-zi"
+],
+[
+"C1",
+"Rs. 2'",
+"nu 10 wa-a[l-lu-uš … ]"
+]
+],
+"tr": "Man legt 10 Schenkel hin.",
+"trlang": "DE"
+},
+{
+"n": "204",
+"sec": "§49",
+"hl": "",
+"master": "nu kiššan memiyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 9",
+"nu ki-iš-ša-an me-mi-ya-an-zi"
+]
+],
+"tr": "Man spricht folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "205",
+"sec": "§49",
+"hl": "",
+"master": "kī=wa wallēš maḫḫan arlipa artari",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 10",
+"ki-i-wa wa-al-le-e-eš ma-aḫ-ḫa-an ar-li-pa ar-ta-ri"
+],
+[
+"C1",
+"Rs. 3'",
+"ke-e-wa [ … ] a-ra-an[-ta-ri ]"
+]
+],
+"tr": "„Wie diese Schenkel arlipa stehen ,",
+"trlang": "DE"
+},
+{
+"n": "206",
+"sec": "§49",
+"hl": "",
+"master": "LUGAL-š=a uddār QĀTAMMA arlipa artaru",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 11",
+"LUGAL-ša ud-da-a-ar QA-TAM-MA ar-li-pa ar-ta-ru ¬¬¬"
+],
+[
+"C1",
+"Rs. 5'",
+"ar-li-p[a … ] ¬¬¬"
+]
+],
+"tr": "so soll(en) auch des Königs Worte ebenso arlipa stehen!“39",
+"trlang": "DE"
+},
+{
+"n": "207",
+"sec": "§50",
+"hl": "",
+"master": "nu {GIŠ}GEŠTIN-aš {GIŠ}maḫlan tianzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 13",
+"nu {GIŠ}GEŠTIN-aš {GIŠ}ma-aḫ-la-an ti-an-zi"
+],
+[
+"C1",
+"Rs. 6'",
+"nu {GIŠ}GEŠTIN-aš [ … ]"
+]
+],
+"tr": "Und man stellt Weinreben auf.",
+"trlang": "DE"
+},
+{
+"n": "208",
+"sec": "§50",
+"hl": "",
+"master": "KI.MIN",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 13",
+"KI.MIN"
+]
+],
+"tr": "Ebenso:",
+"trlang": "DE"
+},
+{
+"n": "209",
+"sec": "§50",
+"hl": "",
+"master": "{GIŠ}GEŠTIN=wa maḫḫan katta šūrkuš šarā=ma=wa {GIŠ}maḫluš šīyaizzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 13",
+"{GIŠ}GEŠTIN-wa ma-aḫ-ḫa-an kat-ta šu-u-ur-ku-uš ša-ra-a-ma-wa {GIŠ}ma-aḫ-lu-uš ši-i-ya-iz-zi"
+],
+[
+"C1",
+"Rs. 7'",
+"ma-aḫ-ḫa-an [ … ] {GIŠ}ma-aḫ-lu-u[š … ]"
+]
+],
+"tr": "„Wie der Wein nach unten Wurzeln, nach oben aber Reben treibt,",
+"trlang": "DE"
+},
+{
+"n": "210",
+"sec": "§50",
+"hl": "",
+"master": "LUGAL-š=a MUNUS.LUGAL-š=a katta šurkuš katta=ma {GIŠ}maḫluš šīyandu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 15",
+"LUGAL-ša MUNUS.LUGAL-ša kat-ta šur-ku-uš kat-ta-ma {GIŠ}ma-aḫ-lu-uš ši-i-ya-an-du ¬¬¬"
+],
+[
+"C1",
+"Rs. 9'",
+"kat-ta šu-u-x[ … ] ši-ya-an[-du] ¬¬¬"
+]
+],
+"tr": "so sollen auch König und Königin die Wurzeln nach unten und die Reben nach oben! treiben.“40",
+"trlang": "DE"
+},
+{
+"n": "211",
+"sec": "§51",
+"hl": "",
+"master": "nu {GIŠ}eyan tiyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 17",
+"nu {GIŠ}e-ya-an «ti-ya-an» ti-ya-an-zi"
+],
+[
+"C1",
+"Rs. 11'",
+"nu {GIŠ}e-a-an ti-a[n-zi]"
+],
+[
+"D3",
+"Rs. 2'",
+"32 {GIŠ}e-ya-a-a[n … ]"
+]
+],
+"tr": "Man stellt einen eya-Baum auf.",
+"trlang": "DE"
+},
+{
+"n": "212",
+"sec": "§51",
+"hl": "",
+"master": "KI.MIN",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 17",
+"KI.MIN"
+]
+],
+"tr": "Ebenso:",
+"trlang": "DE"
+},
+{
+"n": "213",
+"sec": "§51",
+"hl": "",
+"master": "{GIŠ}eyan maḫḫan uktūri iyatniyan",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 17",
+"{GIŠ}e-ya-an ma-aḫ-ḫa-an uk-tu-u-ri i-ya-at-ni-ya-an"
+],
+[
+"C1",
+"Rs. 12'",
+"ma-aḫ-ḫa-an uk-t[u-u-ri … ]"
+],
+[
+"D3",
+"Rs. 3'",
+"⸢ki⸣-i {GIŠ}e-[ya-a-an … ] i-ya-at-ni-[ya-an]"
+]
+],
+"tr": "„Wie der41 eya-Baum immer wachsend (ist)",
+"trlang": "DE"
+},
+{
+"n": "214",
+"sec": "§51",
+"hl": "",
+"master": "nu ḫurpaštanuš arḫa UL išḫuwai",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 18",
+"nu ḫur-pa-aš-ta-nu-uš ar-ḫa Ú-UL iš-ḫu-wa-i"
+],
+[
+"C1",
+"Rs. 13'",
+"nu ḫur-pa-a-aš-ta-a-nu-u[š … ]"
+],
+[
+"D3",
+"Rs. 4'",
+"[ … ] ar-ḫa na[-at-ta … ] ¬¬¬"
+]
+],
+"tr": "und die Blätter nicht abwirft,",
+"trlang": "DE"
+},
+{
+"n": "215",
+"sec": "§51",
+"hl": "",
+"master": "LUGAL-š=a MUNUS.LUGAL-š=a QĀTAMMA iyatnianteš ašandu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 19",
+"LUGAL-ša MUNUS.LUGAL-ša QA-TAM-MA i-ya-at-ni-an-te-eš a-ša-an-du33"
+],
+[
+"C1",
+"Rs. 14'",
+"LUGAL-ša MUNUS.LUGAL-aš-ša [ … ] a-ša-an-du"
+],
+[
+"D3",
+"Rs. 6'",
+"LUGAL-uš MUNUS.LUGAL-aš-š[a … ] a-ša-an-du"
+]
+],
+"tr": "so sollen König und Königin ebenso wachsend sein",
+"trlang": "DE"
+},
+{
+"n": "216",
+"sec": "§51",
+"hl": "",
+"master": "uddārr=a=šmaš QĀTAMMA uktūri ēšdu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 20",
+"ud-da-a-ar-ra-aš-ma-aš QA-TAM-MA uk-tu-u-ri e-eš-du ¬¬¬"
+],
+[
+"C1",
+"Rs. 15'",
+"ud-d[a-a-ar- … ] ¬¬¬"
+],
+[
+"D3",
+"Rs. 7'",
+"ud-[da-a-ar- … ] ¬¬¬ IŠ-TU DUMU.NITA{MEŠ}-ya [ … ] QA-TAM-MA i-ya-x[ … ] ¬¬¬"
+]
+],
+"tr": "und ihre Worte sollen ebenso beständig sein.“42",
+"trlang": "DE"
+},
+{
+"n": "217",
+"sec": "§52",
+"hl": "",
+"master": "nu {GIŠ}artartin {GIŠ}maršiqqann=a tianzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 22",
+"nu {GIŠ}ar-tar-ti-in {GIŠ}ma-ar-ši-iq-qa-an-na ti-an-zi"
+],
+[
+"D3",
+"Rs. 10'",
+"ar-tar-ti-in ma-a-a[r-ši-iq-qa-an-na … ]"
+]
+],
+"tr": "Man stellt einen artarti- und einen maršiqqa-Baum auf",
+"trlang": "DE"
+},
+{
+"n": "218",
+"sec": "§52",
+"hl": "",
+"master": "nu kiššan memiyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 23",
+"nu ki-iš-ša-an me-mi-ya-an-zi"
+],
+[
+"D3",
+"Rs. 11'",
+"nu ki-iš-ša-an xx[ … ]"
+]
+],
+"tr": "und man spricht folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "219",
+"sec": "§52",
+"hl": "",
+"master": "kē=wa maḫḫan aršeškanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 23",
+"ke-e-wa ma-aḫ-ḫa-an ar-ši-eš-kán-zi"
+],
+[
+"D3",
+"Rs. 12'",
+"pa-ra-a pa-ra-a ar-x[ … ]"
+]
+],
+"tr": "„Wie man diese (Text D3 add.: mehr und mehr43) pflegt,",
+"trlang": "DE"
+},
+{
+"n": "220",
+"sec": "§52",
+"hl": "",
+"master": "nu LUGAL-un MUNUS.LUGAL-unn=a ḫaššeš ḫanzaššeš anda QĀTAMMA aršiyandu",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 24",
+"nu LUGAL-un MUNUS.LUGAL-un-na ḫa-aš-še-eš ḫa-an-za-aš-še-eš an-da QA-TAM-MA ar-ši-ya-an-du ¬¬¬"
+],
+[
+"D3",
+"Rs. 12'",
+"[ … ] ḫa-a-aš-še-eš ḫa-a-an-za-aš-š[e-eš … ] a-ar-ša-aš-kán-d[u] ¬¬¬"
+]
+],
+"tr": "so sollen auch Enkel (und) Urenkel den König und die Königin ebenso pflegen.“44",
+"trlang": "DE"
+},
+{
+"n": "221",
+"sec": "§53",
+"hl": "",
+"master": "kē ḫūman ŠAPAL GUNNI zikkanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 26",
+"ke-e ḫu-u-ma-an ŠA-PAL GUNNI zi-ik-kán-zi ¬¬¬"
+],
+[
+"D3",
+"Rs. 15'",
+"nam-ma {GIŠ}KAK{ḪI.A}34 x[ … ] ⸢A-NA GUNNI⸣ [ … ]"
+]
+],
+"tr": "Dies alles legt man unter den Herd.45",
+"trlang": "DE"
+},
+{
+"n": "222",
+"sec": "§54",
+"hl": "",
+"master": "IŠTU É.GAL-LIM=ma 3 UDU{ḪI.A} 1 ME NINDA{ḪI.A} 3 DUG GEŠTIN 5 DUG marnuwan danzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 27",
+"IŠ-TU É.GAL-LIM-ma 3 UDU{ḪI.A} 1 ME NINDA{ḪI.A} 3 DUG GEŠTIN 5 DUG mar-nu-wa-an da-an-zi"
+]
+],
+"tr": "Aus dem Palast aber nimmt man 3 Schafe, 100 Brote, 3 Gefäße Wein, 5 Gefäße marnuwan",
+"trlang": "DE"
+},
+{
+"n": "223",
+"sec": "§54",
+"hl": "",
+"master": "nu GUNNI-i šipantanzi",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 28",
+"nu GUNNI-i ši-pa-an-ta-an-zi ==="
+]
+],
+"tr": "und opfert sie dem Herd.",
+"trlang": "DE"
+},
+{
+"n": "224",
+"sec": "§55",
+"hl": "",
+"master": "ŠU {m}Pikku PĀNI {m}Anuwanza IŠṬUR",
+"words": [],
+"mss": [
+[
+"A",
+"Rs. IV 29'",
+"ŠU {m}Pí-ik-ku PA-NI {m}A-nu-wa-an-za IŠ-ṬUR"
+]
+],
+"tr": "Hand des Pikku, vor Anuwanza hat er geschrieben.",
+"trlang": "DE"
+}
+],
+"notes": {
+"§1:1": "Ergänzt nach § 34 Kolon 156.",
+"§1:2": "Vgl. zur Ergänzung § 39 Kolon 168f.",
+"§1:T1": "Die korrekte Form von ariya- / arai- „Orakel befragen“ sollte eigentlich ariyair oder arier lauten (vgl. HED 1, 137); Cohen 2002, 35, liest a-a-ra i-e-er mit einer Übersetzung „they worshipped correctly the [sun-god] and the storm-god.“ Ebenso Beckman 2010, 72.",
+"§3:3": "Links oben neben dem Zeichen sind weitere nicht zugehörige Zeichenreste.",
+"§3:4": "Nach Lesung des Fotos sieht es so aus, als stünde E über einem älteren Zeichen, von dem noch Reste rechts von E zu erkennen sind.",
+"§6:5": "Vor der Zeile verläuft ein Paragraphenstrich.",
+"§8:T2": "Text B: „Regengüsse ma[chten] sie groß, [ … ] machten (sie) groß, [ … ] machten (sie) groß.“",
+"§9:6": "Vgl. dazu HEG II 1014.",
+"§9:T3": "Vgl. CHD P 115 und Beckman 2010, 73: „And my father, the Storm-god, turned evil over to you.“",
+"§10:T4": "Siehe Hoffner – Melchert 2008, 358.",
+"§12:7": "Vgl. CHD Š 215b.",
+"§12:8": "Vgl. CHD Š 219a mit Diskussion von KIN-ti.",
+"§12:T5": "Vgl. CHD Š 219a.",
+"§12:T6": "Wörtlich „hinauf in euch“ - vgl. CHD Š 219a („up into you“). Ich danke Cyril Brosch für den Hinweis.",
+"§13:9": "EŠ ist sehr weit auseinander gezogen und MI ist deutlich über ein anderes Zeichen geschrieben, dessen letzter Senkrechter noch deutlich zu erkennen ist.",
+"§13:10": "Siehe CHD Š 67 a für eine Diskussion der unterschiedlichen Ergänzungsvorschläge. Das Foto lässt nur einen eventuell liegenden Keil erkennen.",
+"§14:11": "Unklar. Carini 1982, 490 liest: ni-ni<-ik-zi>.",
+"§14:T7": "Vgl. CHD Š 170b.",
+"§14:T8": "Vgl. Kellerman 1980, 27 mit Kommentar auf S. 46. Anders Beckman 2010, 73: „The king, the Labarna, will come to you. [Let there be] tin and iron in your heart.“ In Text F steht evtl. „tabarna“.",
+"§15:T9": "Anders Beckman 2010, 73: „When you go, spy out the grove in the steppe. Who is present (there)?“",
+"§16:12": "Das Zeichen -uš!- ist ein -da-.",
+"§16:13": "Nach Güterbocks Umschrift folgt in Zeile 10': [ …M]EŠ aš[ … ].",
+"§16:T10": "So nach HED 4, 288.",
+"§17:T11": "Vgl. Beckman 2010, 73: „(One) holds a distaff; (others) hold full spindles.“",
+"§18:T12": "Wörtlich: „Der Jahre ihre Kürze.“",
+"§19:T13": "Vgl. CHD P 277b. Beckman 2010, 73: „your(!)“.",
+"§20:14": "Das Zeichen besitzt einen Senkrechten zu viel.",
+"§20:T14": "Vgl. zur Übersetzung Haas 2003, 274. HED II, 88, übersetzt: „vor die einen … vor die anderen.“",
+"§21:15": "Zeichen sieht fast aus wie TA.",
+"§22:16": "Zeichen sieht wie KI aus.",
+"§22:T15": "Das Sumerogramm GAL kann für šalli - „groß“ oder zeri- „Becher“ stehen (vgl. auch die unterschiedlichen Übersetzungen von Marazzi 1982/3, 155, und Carini 1982, 493). Während die Determination mit {ḪI.A} eher auf eine Interpretation als „Becher“ weist, wird hier aufgrund des Kontexts und besonders wegen Kolon 99 und 109 eine Übersetzung mit „groß“ bevorzugt. Ebenso Beckman 2010, 73f.",
+"§22:T16": "Nach HED 4, 92.",
+"§23:T17": "Siehe zu einem Abschnitt des AN.TAḪ.ŠUM-Festes, bei dem gleichfalls Statuen von Bergen namentlich genannt werden, darunter Piškurunwa, Haas 1994, 824f.",
+"§24:17": "Carini 1982, 494, ergänzt: [ma-a-an-m]a; das erste fragmentarische Zeichen könnte jedoch auch -ta sein, so dass eine Ergänzung [na-aš-t]a möglich erscheint.",
+"§24:T18": "Vgl. CHD Š 94a.",
+"§24:T19": "Anders Beckman 2010, 74: „[Then] the King will go [once more] to the mountain and dislodge the great Sun-goddess. [Then] he will conjure and defeat (his enemies). [Furthermore], this one or that one has taken back the illness.“",
+"§25:18": "Carini 1982, 494 om. -u-; Marazzi 1982/3, 154, ergänzt [INIM{ME]Š}-ar.",
+"§27:T20": "Übersetzung folgt HEG II, 1165; siehe zu §27-§29 auch Haas 2003, 520; Rieken 2000, 171.",
+"§28:T21": "Vgl. HEG II, 1165. Rieken 2000, 171: „Herz“. Im Folgenden: „Die Seele des Königs soll auch in seinem Herzen vereinigt werden! Und die Sonnengottheit und der Wettergott sollen die Zusammenfügung des Königs annehmen, ihre Sache soll eins werden!“",
+"§29:19": "Zeichen sieht aus wie DIN.",
+"§29:20": "Carini 1982, 494; Kellerman 1980, 15 om. Siehe die Diskussion bei Marazzi 1982/3, 166 Anm. 11.",
+"§31:21": "Vgl. CHD P 68. Nach dem Foto scheinen zwischen AN und TA noch Reste zweier weiterer Zeichen vorhanden zu sein.",
+"§31:T22": "Vgl. CHD Š 208b für eine Ergänzung „open the storehouse“. Ebenso Beckman 2010, 74.",
+"§31:T23": "So überzeugend Cammarosano 2014, bes. 144 mit Anm. 36.",
+"§31:T24": "Siehe dazu HED 8, 68, und CHD P, 68.",
+"§32:T25": "Vgl. zu dem Ausdruck CHD L-N 118a.",
+"§34:22": "Oder akk. IṢ-ṢÍ zu lesen.",
+"§34:23": "Carini 1982, 496 add. <-ri>.",
+"§34:24": "Die letzten drei Zeichen sind offensichtlich über älteren geschrieben, deren Reste noch zu erkennen sind.",
+"§34:25": "Das Zeichen kar ist in der Autographie nur mit einem Senkrechten sowie einem gebrochenen Senkrechten wiedergegeben. Das Foto weist allerdings zwei Senkrechte sowie einen gebrochenen Senkrechten auf.",
+"§35:26": "Zeichen ist DI.",
+"§35:27": "Es folgt ein GAM, das wohl nicht dazu gehört.",
+"§35:T26": "Text C3: „[nimmt er aus] dem Palast 3 Schafe, 3 Ge[fäße Wein?, 1 Gefäß? marnuwa]n?, 10 wage[ššar-] Brote[ … ].“",
+"§36:28": "In der Autographie nicht mitgezählt.",
+"§37:29": "In Autographie als Zeile 2 bezeichnet.",
+"§39:30": "Erkennbar ist nur ein Winkelhaken über einem Waagerechten.",
+"§43:T27": "HED 3, 397: „spray, sprinkle“ als terminus technicus für Metallverarbeitung.",
+"§43:T28": "HED 3, 397: „to flush“ als terminus technicus für Metallverarbeitung. CHD Š 171a lässt beide Verben unübersetzt (mit Diskussion).",
+"§43:T29": "Vgl. CHD P 17a. Text D1: „Vor dem Haus saßen [ … ] König und Königin, [paḫḫurši-]Frauen [ … ]“.",
+"§43:T30": "Vgl. CHD Š 301a mit Diskussion.",
+"§44:T31": "Text D1: „[be]i ih[m aber … ]“",
+"§45:T32": "Text D2: „[Fern]er? aber (ist) es g[ut.]“",
+"§46:31": "Eventuell -in.",
+"§46:T33": "Text C4: „Der König aber“.",
+"§46:T34": "Text D2 add.(?): „[…] ist gut.“",
+"§47:T35": "Text D2: „ [ … Ur]enkel sollen [ … nieder]knien.“",
+"§47:T36": "Text D2: „Ebenso.“",
+"§48:T37": "Siehe CHD Š 114f.",
+"§48:T38": "Übersetzung nach HED 6, 96; anders HEG II 1226 und Beckman 2010, 75.",
+"§49:T39": "Zu arlip(a) als Adverb- oder Prädikatergänzung, das nur in Zusammenhang mit „Schenkeln“ auftritt, siehe HED 1, 151.",
+"§50:T40": "Siehe CHD L-N, 112f., HED 6, 5, und HEG II 1209.",
+"§51:32": "In Rs. 1' sind noch vier bis fünf Zeichen zu erkennen sowie ein Paragraphenstrich vor Zeile Rs. 2'. Die Vs. ist bis auf wenige Zeichen unleserlich und nicht in den Kontext von CTH 414.1 einzuordnen.",
+"§51:33": "Siehe Starke 1990, 473 mit Anm. 1729: „Wie die Eibe andauernd blühend (grünend) (ist), so sollen auch sowohl König als auch Königin andauernd blühend sein.“",
+"§51:T41": "Text D3: „dieser“.",
+"§51:T42": "Text D3 ergänzt: „und von den Söhnen [ … ] ebenso [ … ].“",
+"§52:T43": "Vgl. dazu CHD P 123.",
+"§52:T44": "Text D3 weist die Verbalform mit -sk-Erweiterung auf.",
+"§53:34": "Lesung nach Otten.",
+"§53:T45": "Text D3: „Ferner Pflöcke [ … ] zum Herd [ … ].“",
+"T1": "Die korrekte Form von ariya- / arai- „Orakel befragen“ sollte eigentlich ariyair oder arier lauten (vgl. HED 1, 137); Cohen 2002, 35, liest a-a-ra i-e-er mit einer Übersetzung „they worshipped correctly the [sun-god] and the storm-god.“ Ebenso Beckman 2010, 72.",
+"T2": "Text B: „Regengüsse ma[chten] sie groß, [ … ] machten (sie) groß, [ … ] machten (sie) groß.“",
+"T3": "Vgl. CHD P 115 und Beckman 2010, 73: „And my father, the Storm-god, turned evil over to you.“",
+"T4": "Siehe Hoffner – Melchert 2008, 358.",
+"T5": "Vgl. CHD Š 219a.",
+"T6": "Wörtlich „hinauf in euch“ - vgl. CHD Š 219a („up into you“). Ich danke Cyril Brosch für den Hinweis.",
+"T7": "Vgl. CHD Š 170b.",
+"T8": "Vgl. Kellerman 1980, 27 mit Kommentar auf S. 46. Anders Beckman 2010, 73: „The king, the Labarna, will come to you. [Let there be] tin and iron in your heart.“ In Text F steht evtl. „tabarna“.",
+"T9": "Anders Beckman 2010, 73: „When you go, spy out the grove in the steppe. Who is present (there)?“",
+"T10": "So nach HED 4, 288.",
+"T11": "Vgl. Beckman 2010, 73: „(One) holds a distaff; (others) hold full spindles.“",
+"T12": "Wörtlich: „Der Jahre ihre Kürze.“",
+"T13": "Vgl. CHD P 277b. Beckman 2010, 73: „your(!)“.",
+"T14": "Vgl. zur Übersetzung Haas 2003, 274. HED II, 88, übersetzt: „vor die einen … vor die anderen.“",
+"T15": "Das Sumerogramm GAL kann für šalli - „groß“ oder zeri- „Becher“ stehen (vgl. auch die unterschiedlichen Übersetzungen von Marazzi 1982/3, 155, und Carini 1982, 493). Während die Determination mit {ḪI.A} eher auf eine Interpretation als „Becher“ weist, wird hier aufgrund des Kontexts und besonders wegen Kolon 99 und 109 eine Übersetzung mit „groß“ bevorzugt. Ebenso Beckman 2010, 73f.",
+"T16": "Nach HED 4, 92.",
+"T17": "Siehe zu einem Abschnitt des AN.TAḪ.ŠUM-Festes, bei dem gleichfalls Statuen von Bergen namentlich genannt werden, darunter Piškurunwa, Haas 1994, 824f.",
+"T18": "Vgl. CHD Š 94a.",
+"T19": "Anders Beckman 2010, 74: „[Then] the King will go [once more] to the mountain and dislodge the great Sun-goddess. [Then] he will conjure and defeat (his enemies). [Furthermore], this one or that one has taken back the illness.“",
+"T20": "Übersetzung folgt HEG II, 1165; siehe zu §27-§29 auch Haas 2003, 520; Rieken 2000, 171.",
+"T21": "Vgl. HEG II, 1165. Rieken 2000, 171: „Herz“. Im Folgenden: „Die Seele des Königs soll auch in seinem Herzen vereinigt werden! Und die Sonnengottheit und der Wettergott sollen die Zusammenfügung des Königs annehmen, ihre Sache soll eins werden!“",
+"T22": "Vgl. CHD Š 208b für eine Ergänzung „open the storehouse“. Ebenso Beckman 2010, 74.",
+"T23": "So überzeugend Cammarosano 2014, bes. 144 mit Anm. 36.",
+"T24": "Siehe dazu HED 8, 68, und CHD P, 68.",
+"T25": "Vgl. zu dem Ausdruck CHD L-N 118a.",
+"T26": "Text C3: „[nimmt er aus] dem Palast 3 Schafe, 3 Ge[fäße Wein?, 1 Gefäß? marnuwa]n?, 10 wage[ššar-] Brote[ … ].“",
+"T27": "HED 3, 397: „spray, sprinkle“ als terminus technicus für Metallverarbeitung.",
+"T28": "HED 3, 397: „to flush“ als terminus technicus für Metallverarbeitung. CHD Š 171a lässt beide Verben unübersetzt (mit Diskussion).",
+"T29": "Vgl. CHD P 17a. Text D1: „Vor dem Haus saßen [ … ] König und Königin, [paḫḫurši-]Frauen [ … ]“.",
+"T30": "Vgl. CHD Š 301a mit Diskussion.",
+"T31": "Text D1: „[be]i ih[m aber … ]“",
+"T32": "Text D2: „[Fern]er? aber (ist) es g[ut.]“",
+"T33": "Text C4: „Der König aber“.",
+"T34": "Text D2 add.(?): „[…] ist gut.“",
+"T35": "Text D2: „ [ … Ur]enkel sollen [ … nieder]knien.“",
+"T36": "Text D2: „Ebenso.“",
+"T37": "Siehe CHD Š 114f.",
+"T38": "Übersetzung nach HED 6, 96; anders HEG II 1226 und Beckman 2010, 75.",
+"T39": "Zu arlip(a) als Adverb- oder Prädikatergänzung, das nur in Zusammenhang mit „Schenkeln“ auftritt, siehe HED 1, 151.",
+"T40": "Siehe CHD L-N, 112f., HED 6, 5, und HEG II 1209.",
+"T41": "Text D3: „dieser“.",
+"T42": "Text D3 ergänzt: „und von den Söhnen [ … ] ebenso [ … ].“",
+"T43": "Vgl. dazu CHD P 123.",
+"T44": "Text D3 weist die Verbalform mit -sk-Erweiterung auf.",
+"T45": "Text D3: „Ferner Pflöcke [ … ] zum Herd [ … ].“"
+}
+}

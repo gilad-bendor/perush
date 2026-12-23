@@ -1,0 +1,3372 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 450.1.1.2",
+"citation": "M. Kapełuś (ed.), hethiter.net/: CTH 450.1.1.2 (TX 17.08.2011, TRen 16.02.2011)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+},
+{
+"id": "§ 6'",
+"title": "§ 6'",
+"hl": ""
+},
+{
+"id": "§ 7''",
+"title": "§ 7''",
+"hl": ""
+},
+{
+"id": "§ 8''",
+"title": "§ 8''",
+"hl": ""
+},
+{
+"id": "§ 9''",
+"title": "§ 9''",
+"hl": ""
+},
+{
+"id": "§ 10''",
+"title": "§ 10''",
+"hl": ""
+},
+{
+"id": "§ 11''",
+"title": "§ 11''",
+"hl": ""
+},
+{
+"id": "§ 12''",
+"title": "§ 12''",
+"hl": ""
+},
+{
+"id": "§ 13''",
+"title": "§ 13''",
+"hl": ""
+},
+{
+"id": "§ 14''",
+"title": "§ 14''",
+"hl": ""
+},
+{
+"id": "§ 15'''",
+"title": "§ 15'''",
+"hl": ""
+},
+{
+"id": "§ 16'''",
+"title": "§ 16'''",
+"hl": ""
+},
+{
+"id": "§ 17'''",
+"title": "§ 17'''",
+"hl": ""
+},
+{
+"id": "§ 18'''",
+"title": "§ 18'''",
+"hl": ""
+},
+{
+"id": "§ 19'''",
+"title": "§ 19'''",
+"hl": ""
+},
+{
+"id": "§ 20'''",
+"title": "§ 20'''",
+"hl": ""
+},
+{
+"id": "§ 21'''",
+"title": "§ 21'''",
+"hl": ""
+},
+{
+"id": "§ 22'''",
+"title": "§ 22'''",
+"hl": ""
+},
+{
+"id": "§ 23''''",
+"title": "§ 23''''",
+"hl": ""
+},
+{
+"id": "§ 24''''",
+"title": "§ 24''''",
+"hl": ""
+},
+{
+"id": "§ 25''''",
+"title": "§ 25''''",
+"hl": ""
+},
+{
+"id": "§ 26''''",
+"title": "§ 26''''",
+"hl": ""
+},
+{
+"id": "§ 27''''",
+"title": "§ 27''''",
+"hl": ""
+},
+{
+"id": "§ 28''''",
+"title": "§ 28''''",
+"hl": ""
+},
+{
+"id": "§ 29''''",
+"title": "§ 29''''",
+"hl": ""
+},
+{
+"id": "§ 30''''",
+"title": "§ 30''''",
+"hl": ""
+},
+{
+"id": "§ 31''''",
+"title": "§ 31''''",
+"hl": ""
+},
+{
+"id": "§ 32''''",
+"title": "§ 32''''",
+"hl": ""
+},
+{
+"id": "§ 33*",
+"title": "§ 33*",
+"hl": ""
+},
+{
+"id": "§ 34*",
+"title": "§ 34*",
+"hl": ""
+},
+{
+"id": "§ 35*",
+"title": "§ 35*",
+"hl": ""
+},
+{
+"id": "§ 36*",
+"title": "§ 36*",
+"hl": ""
+},
+{
+"id": "§ 37**",
+"title": "§ 37**",
+"hl": ""
+},
+{
+"id": "§ 38**",
+"title": "§ 38**",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... p]iran=kan [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 1",
+"[ ... p]í-ra-an-kán [ … ]"
+]
+],
+"tr": "[ ... in] front of [ … ]",
+"trlang": "EN"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... GU4{ḪI.A} ]x UDU{ḪI.A}=ia [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 2",
+"[ ... GU4{ḪI.A} ]x UDU{ḪI.A}-ia [ ... ]"
+]
+],
+"tr": "[ ... ] and X sheep [ … ]",
+"trlang": "EN"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "[m]aḫḫan [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 3",
+"[m]a-aḫ-ḫa-an [ … ]"
+]
+],
+"tr": "[W]hen [ … ]",
+"trlang": "EN"
+},
+{
+"n": "4",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ]X.GÀR-it [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 4",
+"[ ... ]X.GÀR-it1 [ ... ]"
+]
+],
+"tr": "[ ... wit]h ...",
+"trlang": "EN"
+},
+{
+"n": "5",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … (-)p]ianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 5",
+"[ … (-)p]í-an-zi ¬¬¬"
+]
+],
+"tr": "[ ... they g]ive?.",
+"trlang": "EN"
+},
+{
+"n": "6",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ]x-anzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 6",
+"[ ... ]x-an-zi"
+]
+],
+"tr": "[ ... they] ...",
+"trlang": "EN"
+},
+{
+"n": "7",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ]x-anti",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 7",
+"[ ... ]x-an-ti"
+]
+],
+"tr": "[ … -]ing",
+"trlang": "EN"
+},
+{
+"n": "8",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ]GUŠKIN GAR.RA [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 8",
+"[ ... ]GUŠKIN GAR.RA [ ... ]"
+]
+],
+"tr": "[ ... ]inlaid with gold [ … ]",
+"trlang": "EN"
+},
+{
+"n": "9",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ]x {LÚ}QARTAPPU [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 9",
+"[ ... ]x {LÚ}QÁR-TAP-PU [ ... ]"
+]
+],
+"tr": "[ … ] ... the charioteer [ … ]",
+"trlang": "EN"
+},
+{
+"n": "10",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... ḫa]rzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 10",
+"[ ... ḫa]r-zi ¬¬¬"
+]
+],
+"tr": "[ ... he ho]lds.",
+"trlang": "EN"
+},
+{
+"n": "11",
+"sec": "§ 3",
+"hl": "",
+"master": "[ … ]-an [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 11",
+"[ … ]-an [ ... ]"
+]
+],
+"tr": "[ … ] …",
+"trlang": "EN"
+},
+{
+"n": "12",
+"sec": "§ 3",
+"hl": "",
+"master": "[ … -]zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 12",
+"[ … -]zi"
+]
+],
+"tr": "[ ... he/they] …",
+"trlang": "EN"
+},
+{
+"n": "13",
+"sec": "§ 3",
+"hl": "",
+"master": "[ … -]x [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 13",
+"[ … -]x [ ... ]"
+]
+],
+"tr": "[ … ] …",
+"trlang": "EN"
+},
+{
+"n": "14",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … -]na?[- … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I x+1",
+"[ … -]na?[- … ]"
+]
+],
+"tr": "[ … ] … [ … ]",
+"trlang": "EN"
+},
+{
+"n": "15",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … -]x-ašši[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 2'",
+"[ … -]x-aš-ši[ … ]"
+]
+],
+"tr": "[ … ] … [ … ]",
+"trlang": "EN"
+},
+{
+"n": "16",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … (-)ḫ]uiya[nzi]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 3'",
+"[ … (-)ḫ]u-i-ia-a[n-zi]"
+]
+],
+"tr": "[ ... they r]u[n?]",
+"trlang": "EN"
+},
+{
+"n": "17",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 3'",
+"[ ... ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "EN"
+},
+{
+"n": "18",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … {KUŠ}É.MÁ.U]RU5 [ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 4'",
+"[ … {KUŠ}É.MÁ.U]RU5 [ … ] ¬¬¬"
+]
+],
+"tr": "[ … a qui]ver [ … ]",
+"trlang": "EN"
+},
+{
+"n": "19",
+"sec": "§ 5'",
+"hl": "",
+"master": "[ ... KAxU ŠAḪ Š]A KÙ.BABBAR 10 GÍN.GÍ[N PÚ KÙ.BABBAR 20 GÍN.GÍN {GIŠ}AL {GIŠ}MAR IŠT]U KÙ.BABBAR 3 AŠRA ḫališš[ianda ... -]x iyanda",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. I 5'",
+"[ _ _ _ _ _ _ KAxU ŠAḪ Š]A KÙ.BABBAR 10 GÍN.GÍ[N PÚ KÙ.BABBAR] [20 GÍN.GÍN {GIŠ}AL {GIŠ}MAR IŠ-T]U KÙ.BABBAR 3 AŠ-RA ḫa-li-<iš>-š[i-an-da] [ _ _ _ _ _ _ _ _ -]x i-ia-an-da"
+]
+],
+"tr": "[ … a pig’s snout] of silver (weighing) ten sheke[ls, a silver basin (weighing) twenty shekels, a hoe, a spade] inlai[d wit]h silver in three places, [ … ] ... are made.",
+"trlang": "EN"
+},
+{
+"n": "20",
+"sec": "§ 5'",
+"hl": "",
+"master": "n=at [ ... -n]anz[i]",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vs. I 7'",
+"na-at [ ... ] [ _-n]a-an-z[i]"
+]
+],
+"tr": "And them [ ... they] ...",
+"trlang": "EN"
+},
+{
+"n": "21",
+"sec": "§ 5'",
+"hl": "",
+"master": "[na]mma=kan 14 {NA4}paššilu[š? katta išḫ]ūwanzi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"V.s I 8'",
+"[na]m-ma-kán 14 {NA4}pa-aš-ši-lu-u[š? kat-ta] [iš-ḫ]u-u-wa-an-zi"
+]
+],
+"tr": "[Th]en [they th]row fourteen pebble[s] (inside),",
+"trlang": "EN"
+},
+{
+"n": "22",
+"sec": "§ 5'",
+"hl": "",
+"master": "[ŠÀ].BA 7 ŠA NA4 {NA4}DUḪ.ŠÚ.A 7 ŠA {N[}A4 KÁ.DINGIR.RA]",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vs. I 9'",
+"[ŠÀ].BA 7 ŠA <NA4> {NA4}DUḪ.ŠÚ.A 7 ŠA {N[}A4 KÁ.DINGIR.RA] ¬¬¬"
+]
+],
+"tr": "[inclu]ding seven rock crystals (and) seven Ba[bylon-stones].",
+"trlang": "EN"
+},
+{
+"n": "23",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ ... ]x PÚ KÙ.BABBAR=ma awan katta daganzi[pi- ... ḫad?]dānzi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vs. I 10'",
+"[ ... ]x PÚ KÙ.BABBAR-ma a-wa[-a]n kat-ta da-ga-an-zi- {x} -[pí ... ] [ ... ḫa- ad?-]da-a-an-zi"
+]
+],
+"tr": "[ … ] they [f]ix the silver basin down to the groun[d].",
+"trlang": "EN"
+},
+{
+"n": "24",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu PÚ[ … ]iyanzi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vs. I 11'",
+"nu PÚ[ … ]i-ia-an-zi"
+]
+],
+"tr": "They make? [ … ] the basin.",
+"trlang": "EN"
+},
+{
+"n": "25",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu=ššan {GIŠ}Š[EN IŠTU K]Ù.BABBAR GAR.RA tianzi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vs. I 11'",
+"nu-uš-ša-an {GIŠ}Š[EN IŠ-TU] [K]Ù.BABBAR GAR.RA ti-an-zi"
+]
+],
+"tr": "They take a waterpipe inlaid [with si]lver.",
+"trlang": "EN"
+},
+{
+"n": "26",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu mān PA5 mannink[u- ... ]",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vs. I 12'",
+"nu ma-a-an PA5 ma-an-ni-in-k[u- ... ]"
+]
+],
+"tr": "And when the canal nearby[ … ]",
+"trlang": "EN"
+},
+{
+"n": "27",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ … -i]a EGIR-an x[- ... -]x-zi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vs. I 13'",
+"[ _ -i]a EGIR-an x[- _ -]x-zi"
+]
+],
+"tr": "[ … ] behind [ … ]",
+"trlang": "EN"
+},
+{
+"n": "28",
+"sec": "§ 6'",
+"hl": "",
+"master": "mān PA5 [man]ninkuan?",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vs. I 13'",
+"ma-a-an PA5 [ma-an]-ni-in-ku-an?"
+]
+],
+"tr": "the canal nearby[ … ]",
+"trlang": "EN"
+},
+{
+"n": "29",
+"sec": "§ 6'",
+"hl": "",
+"master": "[ ... ]x-in-x[- … -]x-dan-x[ … ]",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vs. I 14'",
+"[ _ _ ]x-in-x[- _ _ _ -]x-da?-an-x[ … ]"
+]
+],
+"tr": "[ … ] … [ … ]",
+"trlang": "EN"
+},
+{
+"n": "30",
+"sec": "§ 7''",
+"hl": "",
+"master": "[ … -]x[ ... ]",
+"words": [],
+"mss": [
+[
+"A4",
+"Vs. I x+1",
+"[ _ _ _ _ _ _ -]x[ ... ]"
+]
+],
+"tr": "[ … ] … [ … ]",
+"trlang": "EN"
+},
+{
+"n": "31",
+"sec": "§ 7''",
+"hl": "",
+"master": "[ … -]ez ḫimma[n iyanzi?]",
+"words": [],
+"mss": [
+[
+"A4",
+"Vs. I 2''",
+"[ _ _ _ -]e-iz ḫi-im-ma-a[n i-ia-an-zi?]"
+]
+],
+"tr": "[ … they make?] a figurin[e … ]",
+"trlang": "EN"
+},
+{
+"n": "32",
+"sec": "§ 7''",
+"hl": "",
+"master": "[ ... -]x {GIŠ}AL {GIŠ}MAR Š[A GIŠ=pat ... ]",
+"words": [],
+"mss": [
+[
+"A4",
+"Vs. I 2''",
+"[ ... ]? [ _ _ -]x {GIŠ}AL {GIŠ}MAR Š[A GIŠ-pát ... ]"
+]
+],
+"tr": "[ … ] … the very hoe (and) spade o[f wood … ]",
+"trlang": "EN"
+},
+{
+"n": "33",
+"sec": "§ 7''",
+"hl": "",
+"master": "[1 DUG GEŠ]TIN 1 DUG taw[al ... ]",
+"words": [],
+"mss": [
+[
+"A4",
+"Vs. I 4''",
+"[1 DUG GEŠ]TIN 1 DUG ta-w[a-al ... ] ¬¬¬"
+]
+],
+"tr": "[one DUG-jar of wi]ne, one DUG-jar of taw[al-beverage … ].",
+"trlang": "EN"
+},
+{
+"n": "34",
+"sec": "§ 8''",
+"hl": "",
+"master": "[namm]a 1 ŠAḪ-an 5 ard[ušš=a{MUŠEN.ḪI.A} ... ]",
+"words": [],
+"mss": [
+[
+"A4",
+"Vs. I 5''",
+"[nam-m]a {x} 1 ŠAḪ-an 5 ar-d[u-uš-ša{MUŠEN.ḪI.A} ... ]"
+]
+],
+"tr": "[The]n [they ... ] one pig [and] five arta-bir[ds … ].",
+"trlang": "EN"
+},
+{
+"n": "35",
+"sec": "§ 8''",
+"hl": "",
+"master": "[n]=ašta ANA ŠAḪ KAxU KÙ.BABBAR[ anda neianzi]",
+"words": [],
+"mss": [
+[
+"A4",
+"Vs. I 6''",
+"[n]a-aš-ta A-NA ŠAḪ KAxU KÙ.BABBAR[ an-da ne-ia-an-zi]"
+]
+],
+"tr": "[They attach] the silver snout to the pig.",
+"trlang": "EN"
+},
+{
+"n": "36",
+"sec": "§ 8''",
+"hl": "",
+"master": "[ ... ] ANA 5 artaš=ma=kan 5 D[UG{ḪI.A} KÙ.BABBAR GUŠKIN=ia] ŠA 5 GÍN.GÍN KI.LÁ.BI anda[ neianzi]",
+"words": [],
+"mss": [
+[
+"A4",
+"Vs. I 7''",
+"[ ... ] A-NA 5 ar-ta-aš-ma-kán 5 D[UG{ḪI.A} KÙ.BABBAR GUŠKIN-ia] ŠA 5 GÍN.GÍN KI.LÁ.BI an-da[ ne-ia-an-zi]"
+]
+],
+"tr": "[ … ] they at[tach] five [silver and gold] D[UG-jars ]of five shekels of weight to five arta-birds.",
+"trlang": "EN"
+},
+{
+"n": "37",
+"sec": "§ 8''",
+"hl": "",
+"master": "[namma ŠAḪ-an] ardušš=a{MUŠEN.ḪI.A} ANA[ PÚ a]nda x[ ... ]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 8''",
+"[nam-ma ŠAḪ-an] ar-du-uš-ša{MUŠEN.ḪI.A} A-NA[ PÚ a]n-da x[ ... ]"
+]
+],
+"tr": "[Then they put the pig] and the arta-birds into [the basin]",
+"trlang": "EN"
+},
+{
+"n": "38",
+"sec": "§ 8''",
+"hl": "",
+"master": "n=ašta ŠAḪ-aš wāta[r n]āi",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 10''",
+"na-aš-ta ŠAḪ-aš wa-a-ta[r n]a-a-i"
+]
+],
+"tr": "and the pig [di]verts wate[r (for irrigation)]1.",
+"trlang": "EN"
+},
+{
+"n": "39",
+"sec": "§ 8''",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 10''",
+"nu ki-iš-ša-an me-ma-i ¬¬¬"
+]
+],
+"tr": "[She speaks] as foll[ows:]",
+"trlang": "EN"
+},
+{
+"n": "40",
+"sec": "§ 9''",
+"hl": "",
+"master": "kāša=wa=kan ŠAḪ[-aš ]wātar nāiš",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 11''",
+"ka-a-ša-wa-kán ŠAḪ[-aš ]wa-a-tar na-a-iš"
+]
+],
+"tr": "'See, the pi[g] has diverted the water (for irrigation).",
+"trlang": "EN"
+},
+{
+"n": "41",
+"sec": "§ 9''",
+"hl": "",
+"master": "nu=wa=tt[a ... ēšdu]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 11''",
+"nu-wa-at-t[a ... e-eš-du]"
+]
+],
+"tr": "May [ … be … ] for yo[u].",
+"trlang": "EN"
+},
+{
+"n": "42",
+"sec": "§ 9''",
+"hl": "",
+"master": "nu=wa=za GU4{ḪI.A} UDU{ḪI.A} [ANŠ]E.KUR.RA{MEŠ} ANŠE.GIR.NUN.NA{ḪI.A} ša[kruandaru]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 12''",
+"nu-wa-za GU4{ḪI.A} UDU{ḪI.A} [ANŠ]E.KUR.RA{MEŠ} ANŠE.GIR.NUN.NA{ḪI.A} ša[-ak-ru-an-da-ru]"
+]
+],
+"tr": "May the oxen, sheep, [ho]rses (and) mules w[ater] themselves!'",
+"trlang": "EN"
+},
+{
+"n": "43",
+"sec": "§ 9''",
+"hl": "",
+"master": "1 GU4 7 UDU{ḪI.A}=i[a] A-NA PÚ auwan katta ḫad[danzi]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 13''",
+"1 GU4 7 UDU{ḪI.A}-i[a] A-NA PÚ a-u-wa-an kat-ta ḫa-ad[-da-an-zi] ¬¬¬"
+]
+],
+"tr": "They sla[ughter] one ox a[nd] seven sheep downwards to the basin.",
+"trlang": "EN"
+},
+{
+"n": "44",
+"sec": "§ 10''",
+"hl": "",
+"master": "namma AN[A]!? 3 NINDA ān 1 NINDA.GUR4.RA GA.KIN.AG {MUNUS}Š[U.GI dāi]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 14''",
+"nam-ma A-N[A]!? 3 NINDA a-a-an 1 NINDA.GUR4.RA GA.KIN.AG {MUNUS}Š[U.GI da-a-i]"
+]
+],
+"tr": "Then the O[ld] Woman [puts] one thick loaf (with) cheese o[n] the three warm loaves.",
+"trlang": "EN"
+},
+{
+"n": "45",
+"sec": "§ 10''",
+"hl": "",
+"master": "ANA {GIŠ}[ÉRIN ZI.B]A.NA=ia=ššan zapzagāia [dāi]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 15''",
+"A-NA {GIŠ}[ÉRIN ZI.B]A.NA-ia-aš-ša-an za-ap-za-ga-a-ia [da-a-i]"
+]
+],
+"tr": "And [she puts] pieces of glass? on the b[ala]nce.",
+"trlang": "EN"
+},
+{
+"n": "46",
+"sec": "§ 10''",
+"hl": "",
+"master": "[n=]at?=kán? [{MUNUS}Š]U.GI {D}UTU-i menaḫḫanda ēpz[i]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 16''",
+"[na-]at?-kán? [{MUNUS}Š]U.GI {D}UTU-i me-na-aḫ-ḫa-an-da e-ep-z[i]"
+]
+],
+"tr": "[The O]ld [Woman] hold[s] it in front of the Sun-goddess",
+"trlang": "EN"
+},
+{
+"n": "47",
+"sec": "§ 10''",
+"hl": "",
+"master": "[nu kiššan memiškizz]i",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 16''",
+"[nu ki-iš-ša-an] [me-mi-iš-ki-iz-z]i"
+]
+],
+"tr": "[and she speak]s [as follows:]",
+"trlang": "EN"
+},
+{
+"n": "48",
+"sec": "§ 10''",
+"hl": "",
+"master": "{D}UTU-i kāša=wa=ta=kan kē [šuppala? ḫaddaw]en",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 17''",
+"{D}UTU-i ka-a-ša-wa-tak-kán ke-e [šu-up-pa-la]? [ḫa-ad-da-ú-]en"
+]
+],
+"tr": "'O Sun-goddess, look, [we have slaughtere]d these [animals] for you.",
+"trlang": "EN"
+},
+{
+"n": "49",
+"sec": "§ 10''",
+"hl": "",
+"master": "nu=war=at=ši=ššan šarr[izzi lē kuiški]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 18''",
+"nu-wa-ra-at-ši-iš-ša-an šar-r[i-iz-zi le-e] [ku-iš-ki]"
+]
+],
+"tr": "[May no one] tak[e] them away from him,",
+"trlang": "EN"
+},
+{
+"n": "50",
+"sec": "§ 10''",
+"hl": "",
+"master": "[ḫa]nnari=ia=wa=šši=ššan l[ē kuiški]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 19''",
+"[ḫa-a]n-na-ri-ia-wa-aš-ši-iš-ša-an l[e-e ku-iš-ki] ¬¬¬"
+]
+],
+"tr": "and may n[o one s]ue him!'",
+"trlang": "EN"
+},
+{
+"n": "51",
+"sec": "§ 11''",
+"hl": "",
+"master": "[n=ašt]a {GIŠ}GIGIR ašannaš šer ANA ALAM[ akūwanna pianzi]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 20''",
+"[na-aš-t]a {GIŠ}GIGIR a-ša-an-na-aš še-er A-NA ALAM[ a-ku-u-wa-an-na] [pí-an-zi]"
+]
+],
+"tr": "[Then they give] to the statue [to drink] on the sitting-chariot.",
+"trlang": "EN"
+},
+{
+"n": "52",
+"sec": "§ 11''",
+"hl": "",
+"master": "[{L]}Ú.MEŠNAR=ma {D}UTU ŠAMÊ IŠTU {GI[}Šḫunzinarit SÌR-RU]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 21''",
+"[{L]}Ú.MEŠNAR-ma {D}UTU ŠA-ME-E IŠ-TU {GI[}Šḫu-un-zi-na-ri-it SÌR-RU]"
+]
+],
+"tr": "And [the s]ingers [sing (with the accompaniment of) the hunzinari-instrument] (to) the Sun-god of Heaven,",
+"trlang": "EN"
+},
+{
+"n": "53",
+"sec": "§ 11''",
+"hl": "",
+"master": "[nu {LÚ}SAG]I.A NINDA.GUR4.RA EMṢA paršiya",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 22''",
+"[nu {LÚ}SAG]I.A NINDA.GUR4.RA EM-ṢA pár-ši-ia"
+]
+],
+"tr": "[the cupbe]arer breaks a sour thick loaf,",
+"trlang": "EN"
+},
+{
+"n": "54",
+"sec": "§ 11''",
+"hl": "",
+"master": "namma=an=ka[n ... ]",
+"words": [],
+"mss": [
+[
+"A4+5",
+"Vs. I 22''",
+"nam-ma-an-ká[n ... ] ¬¬¬"
+]
+],
+"tr": "then [ … ] it.",
+"trlang": "EN"
+},
+{
+"n": "55",
+"sec": "§ 12''",
+"hl": "",
+"master": "[EGIR=ŠU=ma 1 ŠAḪ-]an 5 ardušš=a{MUŠEN.ḪI.A} ḫattešni[ ḫaddanzi]",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 23''",
+"[EGIR-ŠU-ma 1 ŠAḪ-]an 5 ar-du-uš-ša{MUŠEN.ḪI.A} ḫa-at-te-eš-ni[ ḫa-ad-da-an-zi]"
+]
+],
+"tr": "[Then they slaughter one pi]g and five arta-birds in the pit.",
+"trlang": "EN"
+},
+{
+"n": "56",
+"sec": "§ 12''",
+"hl": "",
+"master": "[KAxU KÙ.BABBAR-i]a?=ma=šši=kan arḫa danzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 24''",
+"[KAxU KÙ.BABBAR-i]a?-ma-aš-ši-kán ar-ḫa da-an-zi"
+]
+],
+"tr": "[An]d they detach [the silver snout] from it.",
+"trlang": "EN"
+},
+{
+"n": "57",
+"sec": "§ 12''",
+"hl": "",
+"master": "ANA MUŠEN{ḪI.A}=i[a?=kan DUG{ḪI.A} KÙ.BABBAR GUŠ]KIN-ia arḫa danzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 24''",
+"A-NA MUŠEN{ḪI.A}-i[a?-kán DUG{ḪI.A}] [KÙ.BABBAR GUŠ]KIN-ia ar-ḫa da-an-zi"
+]
+],
+"tr": "A[nd] they detach [silver] and [go]ld D[UG-jugs] from the birds.",
+"trlang": "EN"
+},
+{
+"n": "58",
+"sec": "§ 12''",
+"hl": "",
+"master": "ANA {GIŠ}ŠEN-ia=ka[n KÙ.BABBAR arḫ]a danzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 25''",
+"A-NA {GIŠ}ŠEN-ia-ká[n KÙ.BABBAR] [ar-ḫ]a da-an-zi"
+]
+],
+"tr": "And they [d]etach [the silver] from the waterpipe.",
+"trlang": "EN"
+},
+{
+"n": "59",
+"sec": "§ 12''",
+"hl": "",
+"master": "n=at anda kinanzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 26''",
+"na-at an-da ki-na-an-zi"
+]
+],
+"tr": "They sort them",
+"trlang": "EN"
+},
+{
+"n": "60",
+"sec": "§ 12''",
+"hl": "",
+"master": "n=at=š[an INA É.NA4 pē]dan[zi]",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 26''",
+"na-at-š[a-an I-NA É.NA4] [pé-e-]da-an-[zi] ¬¬¬"
+]
+],
+"tr": "and [t]ak[e] them [into the stone-house].",
+"trlang": "EN"
+},
+{
+"n": "61",
+"sec": "§ 13''",
+"hl": "",
+"master": "[DUG KAŠ DU]G GEŠTIN arḫa duwarnanzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 28''",
+"[DUG KAŠ DU]G GEŠTIN ar-ḫa du-wa-ar-na-an-zi"
+]
+],
+"tr": "They smash [the beer DUG-jug (and) the] wine [DU]G-jug.",
+"trlang": "EN"
+},
+{
+"n": "62",
+"sec": "§ 13''",
+"hl": "",
+"master": "{GIŠ}AL=ma {GIŠ}MAR a[pēdani pidi w]arnūwanzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 28''",
+"{GIŠ}AL-ma {GIŠ}MAR a[-pé-e-da-ni] [pí-di w]a-ar-nu-u-wa-an-zi"
+]
+],
+"tr": "And they [b]urn the hoe (and) the spade in t[his place].",
+"trlang": "EN"
+},
+{
+"n": "63",
+"sec": "§ 13''",
+"hl": "",
+"master": "SAḪAR{ḪI.A}=uš=ma šarā danzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 29''",
+"SAḪAR{ḪI.A}-uš-ma ša-ra-a da-an-zi"
+]
+],
+"tr": "They take up the ashes",
+"trlang": "EN"
+},
+{
+"n": "64",
+"sec": "§ 13''",
+"hl": "",
+"master": "nu SA[G.DU{MEŠ} ANŠE.KUR.RA{MEŠ} SAG.DU]{MEŠ} GU4{MEŠ} kuwapi warandat",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 29''",
+"nu SA[G.DU{MEŠ} ANŠE.KUR.RA{MEŠ}] [SAG.DU]{MEŠ} GU4{MEŠ} ku-wa-pí wa-ra-an-da-at"
+]
+],
+"tr": "and where the h[eads of horses (and) the head]s of oxen were burnt,",
+"trlang": "EN"
+},
+{
+"n": "65",
+"sec": "§ 13''",
+"hl": "",
+"master": "n=uš apiya išḫūw[anzi]",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 30''",
+"nu-uš a-pí-ia iš-ḫu-u-w[a-an-zi] ¬¬¬"
+]
+],
+"tr": "they pou[r] them there.",
+"trlang": "EN"
+},
+{
+"n": "66",
+"sec": "§ 14''",
+"hl": "",
+"master": "[namma {G]}IŠAL {GIŠ}MAR apē=pat ŠA GIŠ danzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 31''",
+"[nam-ma {G]}IŠAL {GIŠ}MAR a-pé-e-pát ŠA GIŠ da-an-zi"
+]
+],
+"tr": "[Then] they take [the h]oe (and) the spade, these (made) of wood,",
+"trlang": "EN"
+},
+{
+"n": "67",
+"sec": "§ 14''",
+"hl": "",
+"master": "n=ašta Ú[.SAL-lu karša]nzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 31''",
+"na-aš-ta Ú[.SAL-lu] [kar-ša-a]n-zi"
+]
+],
+"tr": "and they [cu]t off the me[adow].",
+"trlang": "EN"
+},
+{
+"n": "68",
+"sec": "§ 14''",
+"hl": "",
+"master": "nu=ššan Ú.SAL-la12 {MUNUS}ŠU.GI ANA NINDA.GUR4.RA [šer dāi]",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 32''",
+"nu-uš-ša-an Ú.SAL-la12 {MUNUS}ŠU.GI A-NA NINDA.GUR4.RA [še-er] [da-a-i]"
+]
+],
+"tr": "The Old Woman [puts] the meadow on/to the thick loaf.",
+"trlang": "EN"
+},
+{
+"n": "69",
+"sec": "§ 14''",
+"hl": "",
+"master": "[n=at {D}UT]U[-i] menaḫḫanda appanzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 33''",
+"[na-at {D}UT]U[-i] me-na-aḫ-ḫa-an-da ap-pa-an-zi"
+]
+],
+"tr": "They hold [them] in front of [the S]u[n-goddess].",
+"trlang": "EN"
+},
+{
+"n": "70",
+"sec": "§ 14''",
+"hl": "",
+"master": "{GIŠ}É[RIN ZI.BA.NA danzi]",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 33''",
+"{GIŠ}É[RIN ZI.BA.NA da-an-zi]"
+]
+],
+"tr": "[They take?] the ba[lance]",
+"trlang": "EN"
+},
+{
+"n": "71",
+"sec": "§ 14''",
+"hl": "",
+"master": "[n=at {D}UTU-i mena]ḫḫanda appanzi",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 34''",
+"[na-at {D}UTU-i me-na-a]ḫ-ḫa-an-da ap-pa-an-zi"
+]
+],
+"tr": "[and] hold [it in fr]ont of [the Sun-goddess].",
+"trlang": "EN"
+},
+{
+"n": "72",
+"sec": "§ 14''",
+"hl": "",
+"master": "nu ki[ššan memai]",
+"words": [],
+"mss": [
+[
+"A6",
+"Vs. I 34''",
+"nu ki[-iš-ša-an me-ma-i]"
+]
+],
+"tr": "[She speaks] as f[ollows]:",
+"trlang": "EN"
+},
+{
+"n": "73",
+"sec": "§ 15'''",
+"hl": "",
+"master": "kunn=a=wa=šši Ú.SAL-la {D}UTU-uš āra iyan ḫarak",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 1",
+"ku-un-na-wa-aš-ši Ú.SAL-la12 {D}UTU-uš a-a-ra i-ia-an ḫar-ak"
+]
+],
+"tr": "'And this meadow, O Sun-goddess, make rightful for him!",
+"trlang": "EN"
+},
+{
+"n": "74",
+"sec": "§ 15'''",
+"hl": "",
+"master": "nu=war=aš=ši=ššan šarrizzi ḫannari lē kuiški",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 2",
+"nu-wa-ra-aš-ši-iš-ša-an šar-ri-iz-zi ḫa-an-na-ri le-e ku-iš-ki"
+]
+],
+"tr": "May no one take it away from him, (nor) sue (him)!",
+"trlang": "EN"
+},
+{
+"n": "75",
+"sec": "§ 15'''",
+"hl": "",
+"master": "nu=wa=šši=kan kēdani ANA Ú.SAL GU4{ḪI.A} UDU{ḪI.A}=ia ANŠE.KUR.RA{MEŠ} ANŠE.GÌR.NUN.NA{ḪI.A} ušeddu",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 3",
+"nu-wa-aš-ši-kán ke-e-da-ni A-NA Ú.SAL GU4{ḪI.A} UDU{ḪI.A}-ia ANŠE.KUR.RA{MEŠ} ANŠE.GÌR.NUN.NA{ḪI.A} ú-še-ed-du"
+]
+],
+"tr": "May the oxen and sheep, the horses (and) mules graze for him on this meadow!'",
+"trlang": "EN"
+},
+{
+"n": "76",
+"sec": "§ 15'''",
+"hl": "",
+"master": "nu SAG.DU{MEŠ} ANŠE.KUR.RA{MEŠ} SAG.DU{MEŠ} GU4{ḪI.A} kuwapi warandat",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 4",
+"nu SAG.DU{MEŠ} ANŠE.KUR.RA{MEŠ} SAG.DU{MEŠ} GU4{ḪI.A} ku-wa-pí wa-ra-an-da-at"
+]
+],
+"tr": "Where the heads of horses (and) the heads of oxen were burnt,",
+"trlang": "EN"
+},
+{
+"n": "77",
+"sec": "§ 15'''",
+"hl": "",
+"master": "nu Ú.SAL-lu apiya pēdanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 5",
+"nu Ú.SAL-lu a-pí-ia pé-e-da-an-zi"
+]
+],
+"tr": "they carry the meadow there",
+"trlang": "EN"
+},
+{
+"n": "78",
+"sec": "§ 15'''",
+"hl": "",
+"master": "n=an=šan apiya šer išḫūwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 6",
+"na-an-ša-an a-pí-ia še-er iš-ḫu-u-wa-an-zi"
+]
+],
+"tr": "and pour it on top.",
+"trlang": "EN"
+},
+{
+"n": "79",
+"sec": "§ 15'''",
+"hl": "",
+"master": "NINDA.GUR4.RA=ma=za ŠA 1 ŠĀTI {MUNUS}ŠU.GI dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 7",
+"NINDA.GUR4.RA-ma-za ŠA 1 ŠA-A-TI {MUNUS}ŠU.GI da-a-i ¬¬¬"
+]
+],
+"tr": "The Old Woman takes for herself the thick loaf of one ŠĀTU-measure.",
+"trlang": "EN"
+},
+{
+"n": "80",
+"sec": "§ 16'''",
+"hl": "",
+"master": "namma=ššan ANA ALAM {GIŠ}GIGIR ašannaš šer akūwanna pianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 8",
+"nam-ma-aš-ša-an A-NA ALAM {GIŠ}GIGIR a-ša-an-na-aš še-er a-ku-u-wa-an-na pí-an-zi"
+]
+],
+"tr": "Then they give to drink to the statue on the sitting-chariot.",
+"trlang": "EN"
+},
+{
+"n": "81",
+"sec": "§ 16'''",
+"hl": "",
+"master": "nu {D}UTU-un ekuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 9",
+"nu {D}UTU-un e-ku-zi"
+]
+],
+"tr": "He drinks the Sun-goddess.",
+"trlang": "EN"
+},
+{
+"n": "82",
+"sec": "§ 16'''",
+"hl": "",
+"master": "{LÚ}NAR {GIŠ}ḫunzinarit SÌR-RU",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 9",
+"{LÚ}NAR {GIŠ}ḫu-un-zi-na-ri-it SÌR-RU"
+]
+],
+"tr": "The singer sings (with the accompaniment of) the hunzinari-instrument.",
+"trlang": "EN"
+},
+{
+"n": "83",
+"sec": "§ 16'''",
+"hl": "",
+"master": "{LÚ.MEŠ}ALAM.ZU9 aḫā ḫalzianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 10",
+"{LÚ.MEŠ}ALAM.ZU9 a-ḫa-a ḫal-zi-an-zi"
+]
+],
+"tr": "The performers exclaim 'aha!',",
+"trlang": "EN"
+},
+{
+"n": "84",
+"sec": "§ 16'''",
+"hl": "",
+"master": "memian=ma ḫušteškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 10",
+"me-mi-an-ma ḫu-uš-te-eš15-kán-zi"
+]
+],
+"tr": "while whispering the word.",
+"trlang": "EN"
+},
+{
+"n": "85",
+"sec": "§ 16'''",
+"hl": "",
+"master": "{LÚ}kīdaš UL ḫalzāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 11",
+"{LÚ}ki-i-da-aš Ú-UL ḫal-za-a-i ¬¬¬"
+]
+],
+"tr": "Kita-functionary does not exclaim.",
+"trlang": "EN"
+},
+{
+"n": "86",
+"sec": "§ 17'''",
+"hl": "",
+"master": "n=ašta ALAM IŠTU {GIŠ}GIGIR ašannaš katta danzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 12",
+"na-aš-ta ALAM IŠ-TU {GIŠ}GIGIR a-ša-an-na-aš kat-ta da-an-zi"
+]
+],
+"tr": "They take the statue off from the sitting-chariot.",
+"trlang": "EN"
+},
+{
+"n": "87",
+"sec": "§ 17'''",
+"hl": "",
+"master": "nu {GIŠ}ZA.LAM.GAR apēdani=pat pidi karū šiyan",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 13",
+"nu {GIŠ}ZA.LAM.GAR a-pé-e-da-ni-pát pí-di ka-ru-ú ši-ia-an"
+]
+],
+"tr": "The tent (was) erected in this place beforehand.",
+"trlang": "EN"
+},
+{
+"n": "88",
+"sec": "§ 17'''",
+"hl": "",
+"master": "n=at=kan {GIŠ}ZA.LAM.GAR-aš anda pēdanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 14",
+"na-at-kán {GIŠ}ZA.LAM.GAR-aš an-da pé-e-da-an-zi"
+]
+],
+"tr": "They bring it into the tent",
+"trlang": "EN"
+},
+{
+"n": "89",
+"sec": "§ 17'''",
+"hl": "",
+"master": "n=an=šan ANA {GIŠ}GU.ZA GUŠKIN ašešanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 14",
+"na-an-ša-an A-NA {GIŠ}GU.ZA GUŠKIN a-še-ša-an-zi"
+]
+],
+"tr": "and set it up on the golden throne,",
+"trlang": "EN"
+},
+{
+"n": "90",
+"sec": "§ 17'''",
+"hl": "",
+"master": "mān MUNUS-za=ma",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 15",
+"ma-a-an MUNUS-za-ma"
+]
+],
+"tr": "but if it is a woman,",
+"trlang": "EN"
+},
+{
+"n": "91",
+"sec": "§ 17'''",
+"hl": "",
+"master": "n=an=šan {GIŠ}ḫaššalliyaš GUŠKIN ašešanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 16",
+"na-an-ša-an {GIŠ}ḫa-aš-ša-al-li-ia-aš GUŠKIN a-še-ša-an-zi ¬¬¬"
+]
+],
+"tr": "they set it up on the golden hassaliya-benches.",
+"trlang": "EN"
+},
+{
+"n": "92",
+"sec": "§ 18'''",
+"hl": "",
+"master": "nu UD{KAM}-aš NAPTANU GAL ḫalziya",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 17",
+"nu UD{KAM}-aš NAP-TA-NU GAL ḫal-zi-ia"
+]
+],
+"tr": "The great feast of the day is announced.",
+"trlang": "EN"
+},
+{
+"n": "93",
+"sec": "§ 18'''",
+"hl": "",
+"master": "pangawi {MUNUS.MEŠ}tapdara[š] {NINDA}šaramma pianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 17",
+"pa-an-ga-u-i {MUNUS.MEŠ}tap-da-ra[-aš] {NINDA}ša-ra-am-ma pí-an-zi"
+]
+],
+"tr": "They give saramma-allotment to all taptara-wome[n].",
+"trlang": "EN"
+},
+{
+"n": "94",
+"sec": "§ 18'''",
+"hl": "",
+"master": "akūwanna waššanz[i]! {LÚ}SAGI.A-aš piškizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 18",
+"<a->ku-u-wa-an-na wa-aš-ša-an-z[i]! {LÚ}SAGI.A-aš pí-iš-ki-iz-zi"
+]
+],
+"tr": "The dresse[d] cupbearer gives to drink.",
+"trlang": "EN"
+},
+{
+"n": "95",
+"sec": "§ 18'''",
+"hl": "",
+"master": "{D}UTU {D}U {D}LAMMA takna[š] {D}UTU-un kuinna arḫaian 1-ŠU ekuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 19",
+"{D}UTU {D}U {D}LAMMA ták-na-a[š] {D}UTU-un ku-in-na ar-ḫa-ia-an 1-ŠU e-ku-zi"
+]
+],
+"tr": "He drinks the Sun-goddess, the Storm-god, the Tutelary Deity, the Sun-goddess of the Earth – each one separately once.",
+"trlang": "EN"
+},
+{
+"n": "96",
+"sec": "§ 18'''",
+"hl": "",
+"master": "{LÚ}N[AR GI]Š {D}INANNA.GAL SÌR-RU",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 20",
+"{LÚ}N[AR] [GI]Š {D}INANNA.GAL SÌR-RU"
+]
+],
+"tr": "The sin[ger] sings (with the accompaniment of) the great [Inanna-instrume]nt.",
+"trlang": "EN"
+},
+{
+"n": "97",
+"sec": "§ 18'''",
+"hl": "",
+"master": "{LÚ.MEŠ}ALAM.ZU9 aḫā ḫalzian[zi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 21",
+"{LÚ.MEŠ}ALAM.ZU9 a-ḫa-a ḫal-zi-an[-zi]"
+]
+],
+"tr": "The performers exc[l]aim 'aha!',",
+"trlang": "EN"
+},
+{
+"n": "98",
+"sec": "§ 18'''",
+"hl": "",
+"master": "[me]mian=ma ḫušteškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 22",
+"[me-]mi-an-ma ḫu-uš-te-eš15-kán-zi"
+]
+],
+"tr": "while whispering the [w]ord.",
+"trlang": "EN"
+},
+{
+"n": "99",
+"sec": "§ 18'''",
+"hl": "",
+"master": "NINDA.GUR4.RA{MEŠ} paršiya[nz]i",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 22",
+"NINDA.GUR4.RA{MEŠ} pár-ši-ia[-an-z]i"
+]
+],
+"tr": "They bre[a]k thick loaves.",
+"trlang": "EN"
+},
+{
+"n": "100",
+"sec": "§ 19'''",
+"hl": "",
+"master": "[EGIR-]anda=ma ḫuḫḫiš ḫanniš ekuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 23",
+"[EGIR-]an-da-ma ḫu-uḫ-ḫi-iš ḫa-an-ni-iš e-ku-zi"
+]
+],
+"tr": "[The]n he drinks the Ancestors.",
+"trlang": "EN"
+},
+{
+"n": "101",
+"sec": "§ 19'''",
+"hl": "",
+"master": "[{LÚ}N]AR [GIŠ {D}INANNA].GAL SÌR-RU",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 23",
+"[{LÚ}N]AR [GIŠ {D}INANNA].GAL SÌR-RU"
+]
+],
+"tr": "[The sin]ger sings (with the accompaniment of) the great Inanna-[instrument].",
+"trlang": "EN"
+},
+{
+"n": "102",
+"sec": "§ 19'''",
+"hl": "",
+"master": "{LÚ.MEŠ}ALAM.ZU9 aḫā ḫalz[ianz]i",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 24",
+"{LÚ.MEŠ}ALAM.ZU9 a-ḫa-a ḫal-z[i-an-z]i"
+]
+],
+"tr": "The performers ex[cl]aim 'aha!',",
+"trlang": "EN"
+},
+{
+"n": "103",
+"sec": "§ 19'''",
+"hl": "",
+"master": "memian=ma [ḫušt]eškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 24",
+"me-mi-an-ma [ḫu-uš-t]e-eš15-kán-zi"
+]
+],
+"tr": "while [whi]spering the word.",
+"trlang": "EN"
+},
+{
+"n": "104",
+"sec": "§ 19'''",
+"hl": "",
+"master": "NINDA.GUR4.RA paršiya",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 25",
+"NINDA.GUR4.RA pár-ši-ia"
+]
+],
+"tr": "He breaks a thick loaf.",
+"trlang": "EN"
+},
+{
+"n": "105",
+"sec": "§ 19'''",
+"hl": "",
+"master": "[EGIR-a]nda=ma [apel Z]I-an 3-ŠU ekuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 25",
+"[EGIR-a]n-da-ma [a-pé-el Z]I-an 3-ŠU e-ku-zi"
+]
+],
+"tr": "[The]n he drinks [His S]oul three times.",
+"trlang": "EN"
+},
+{
+"n": "106",
+"sec": "§ 19'''",
+"hl": "",
+"master": "x[ ... {LÚ}NA]R GIŠ {D}INANNA.GAL [SÌR-RU]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 26",
+"x[ _ {LÚ}NA]R GIŠ {D}INANNA.GAL [SÌR-RU]"
+]
+],
+"tr": "[The singe]r [sings] (with the accompaniment of) the great Inanna-instrument.",
+"trlang": "EN"
+},
+{
+"n": "107",
+"sec": "§ 19'''",
+"hl": "",
+"master": "[{LÚ.ME]}ŠALAM.ZU9 [aḫ]ā ḫalz[i]anzi",
+"words": [],
+"mss": [
+[
+"A1+7",
+"Vs. II 27",
+"[{LÚ.ME]}ŠALAM.ZU9 [a-ḫ]a-⸢a⸣ ḫal-z[i-]an-zi"
+]
+],
+"tr": "[The co]medians ca[l]l out ['ah]a!',",
+"trlang": "EN"
+},
+{
+"n": "108",
+"sec": "§ 19'''",
+"hl": "",
+"master": "memian=ma [ḫušteškanzi]",
+"words": [],
+"mss": [
+[
+"A1+7",
+"Vs. II 27",
+"me-mi-an-ma [ḫu-uš-te-eš15-kán-zi]"
+]
+],
+"tr": "while [whispering] the word.",
+"trlang": "EN"
+},
+{
+"n": "109",
+"sec": "§ 19'''",
+"hl": "",
+"master": "[{LÚ}]kīda[š U]L ḫalzāi",
+"words": [],
+"mss": [
+[
+"A1+7",
+"Vs. II 28",
+"[{LÚ}]ki-i-da-a[š Ú-U]L ḫal-za-a-i"
+]
+],
+"tr": "[Ki]ta-functionary[ does n]ot exclaim.",
+"trlang": "EN"
+},
+{
+"n": "110",
+"sec": "§ 19'''",
+"hl": "",
+"master": "[2 NINDA.GUR4.RA KU7 par]šianzi",
+"words": [],
+"mss": [
+[
+"A1+7",
+"Vs. II 29",
+"[2 NINDA.GUR4.RA KU7 pár-]ši-an-zi ¬¬¬"
+]
+],
+"tr": "[They br]eak [two sweet thick loaves.]",
+"trlang": "EN"
+},
+{
+"n": "111",
+"sec": "§ 20'''",
+"hl": "",
+"master": "[maḫḫan=]ma INA 3 KASKAL-NI apel[ Z]I-an ekuzi",
+"words": [],
+"mss": [
+[
+"A1+7",
+"Vs. II 30",
+"[ma-aḫ-ḫa-an-]ma I-NA 3 KASKAL-NI a-pé-el[ Z]I-an e-ku-zi"
+]
+],
+"tr": "[When] he drinks His [So]ul for the third time",
+"trlang": "EN"
+},
+{
+"n": "112",
+"sec": "§ 20'''",
+"hl": "",
+"master": "[{D}UD.SIG5=i]a=ššan anda te[zz]i",
+"words": [],
+"mss": [
+[
+"A1+7",
+"Vs. II 31",
+"[{D}UD.SIG5-i]a-aš-ša-an an-da te-e[z-z]i"
+]
+],
+"tr": "[a]nd na[me]s [the Propitious Day],",
+"trlang": "EN"
+},
+{
+"n": "113",
+"sec": "§ 20'''",
+"hl": "",
+"master": "NINDA.GUR4.RA UL paršiya",
+"words": [],
+"mss": [
+[
+"A1+7",
+"Vs. II 31",
+"NINDA.GUR4.RA Ú-UL pár-ši-ia"
+]
+],
+"tr": "he does not break the thick loaf.",
+"trlang": "EN"
+},
+{
+"n": "114",
+"sec": "§ 20'''",
+"hl": "",
+"master": "[{LÚ}SAGI.A=]ma=šša[n išqāruḫ] dagān [duwarniyazzi]",
+"words": [],
+"mss": [
+[
+"A1+7",
+"Vs. II 32",
+"[{LÚ}SAGI.A-]ma-aš-ša-a[n iš-qa-a-ru-uḫ] da-ga-a-an [du-wa-ar-ni-ia-az-zi]"
+]
+],
+"tr": "[The cupbearer smashes isqaruh-vessel] against the ground.",
+"trlang": "EN"
+},
+{
+"n": "115",
+"sec": "§ 20'''",
+"hl": "",
+"master": "[namma kalgal]inaizzi",
+"words": [],
+"mss": [
+[
+"A1+7",
+"Vs. II 33",
+"[nam-ma kal-ga-l]i-na-iz-zi"
+]
+],
+"tr": "[Then he lame]nts.",
+"trlang": "EN"
+},
+{
+"n": "116",
+"sec": "§ 20'''",
+"hl": "",
+"master": "[pankušš=a wīškiuwan dā]i",
+"words": [],
+"mss": [
+[
+"A1+7",
+"Vs. II 34",
+"[pa-an-ku-uš-ša ú-i-iš-ki-u-wa-an da-a-]i ¬¬¬"
+]
+],
+"tr": "[And the assembly begin]s [to wail].",
+"trlang": "EN"
+},
+{
+"n": "117",
+"sec": "§ 21'''",
+"hl": "",
+"master": "[n=ašta ALAM {GIŠ}ZA.LAM.GAR-az parā ud]anzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 35",
+"[na-aš-ta ALAM {GIŠ}ZA.LAM.GAR-az pa-ra-a ú-d]a-an-zi"
+]
+],
+"tr": "[They car]ry [the statue out of the tent],",
+"trlang": "EN"
+},
+{
+"n": "118",
+"sec": "§ 21'''",
+"hl": "",
+"master": "[n=at=šan ANA {GIŠ}GIGIR ašannaš ]ašešanz[i]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 36",
+"[na-at-ša-an A-NA {GIŠ}GIGIR a-ša-an-na-aš ]a-še-ša-an-z[i]"
+]
+],
+"tr": "[they] se[t it up on the sitting-chariot].",
+"trlang": "EN"
+},
+{
+"n": "119",
+"sec": "§ 21'''",
+"hl": "",
+"master": "[EGIR-an=ma {MUNUS.MEŠ}tapdaraš iyattari]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 37",
+"[EGIR-an-ma {MUNUS.MEŠ}ta-ap-da-ra-aš i-ia-at-ta-ri]"
+]
+],
+"tr": "[Taptara-women walk behind].",
+"trlang": "EN"
+},
+{
+"n": "120",
+"sec": "§ 21'''",
+"hl": "",
+"master": "[n]=at=ka[n pēdanzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 37",
+"[n]a-at-ká[n] [pé-e-da-an-zi]"
+]
+],
+"tr": "[They take] them",
+"trlang": "EN"
+},
+{
+"n": "121",
+"sec": "§ 21'''",
+"hl": "",
+"master": "[nu weškanzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 38",
+"[nu ú-e-iš-kán-zi]"
+]
+],
+"tr": "[and wail].",
+"trlang": "EN"
+},
+{
+"n": "122",
+"sec": "§ 21'''",
+"hl": "",
+"master": "[ … ]ašešan[zi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 38",
+"[ … ]a-še-ša-an[-zi] ¬¬¬"
+]
+],
+"tr": "[ … ] they set [up].",
+"trlang": "EN"
+},
+{
+"n": "123",
+"sec": "§ 22'''",
+"hl": "",
+"master": "[ ... ]x-zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. II 39",
+"[ ... ]x-zi"
+]
+],
+"tr": "[ … he] …",
+"trlang": "EN"
+},
+{
+"n": "124",
+"sec": "§ 23''''",
+"hl": "",
+"master": "[ … ]x[ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III x+1",
+"[ … ]x[ ... ]"
+]
+],
+"tr": "[ … ] …",
+"trlang": "EN"
+},
+{
+"n": "125",
+"sec": "§ 23''''",
+"hl": "",
+"master": "[ ... -]zi[ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 2'",
+"[ ... -]zi[ ... ] ¬¬¬"
+]
+],
+"tr": "[ … he] …",
+"trlang": "EN"
+},
+{
+"n": "126",
+"sec": "§ 24''''",
+"hl": "",
+"master": "[ … -]ga [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 3'",
+"[ … -]ga [ ... ]"
+]
+],
+"tr": "[ … ] …",
+"trlang": "EN"
+},
+{
+"n": "127",
+"sec": "§ 24''''",
+"hl": "",
+"master": "[ ... -m]a? [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 4'",
+"[ ... -m]a? [ ... ]"
+]
+],
+"tr": "[ … ] …",
+"trlang": "EN"
+},
+{
+"n": "128",
+"sec": "§ 24''''",
+"hl": "",
+"master": "[nu=war=at=ši=ššan šarrizzi l]ē kuiški",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 5'",
+"[nu-wa-ra-at-ši-iš-ša-an šar-ri-iz-zi] [l]e-e ku-iš-ki"
+]
+],
+"tr": "'[May n]o one [take it away from him?]",
+"trlang": "EN"
+},
+{
+"n": "129",
+"sec": "§ 24''''",
+"hl": "",
+"master": "[ḫannari=ia=wa=šši=ššan lē kuiš]ki",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 6'",
+"[ḫa-an-na-ri-ia-wa-aš-ši-iš-ša-an le-e ku-iš-]ki"
+]
+],
+"tr": "[and may no on]e [sue him!]'",
+"trlang": "EN"
+},
+{
+"n": "130",
+"sec": "§ 24''''",
+"hl": "",
+"master": "[ ... -u]š? GEŠTIN [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 7'",
+"[ ... -u]š? GEŠTIN [ ... ]"
+]
+],
+"tr": "[ … ] wine [ … ]",
+"trlang": "EN"
+},
+{
+"n": "131",
+"sec": "§ 24''''",
+"hl": "",
+"master": "[ ... d]āi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 8'",
+"[ ... d]a-a-i ¬¬¬"
+]
+],
+"tr": "[ … t]akes/puts.",
+"trlang": "EN"
+},
+{
+"n": "132",
+"sec": "§ 25''''",
+"hl": "",
+"master": "[ ... ]x-anzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 9'",
+"[ ... ]x-an-zi"
+]
+],
+"tr": "[ … they] …",
+"trlang": "EN"
+},
+{
+"n": "133",
+"sec": "§ 25''''",
+"hl": "",
+"master": "{MUNUS.MEŠ}tapdaraš [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 9'",
+"{MUNUS.MEŠ}tap-da-ra-aš [ … ]"
+]
+],
+"tr": "Taptara-women [ … ]",
+"trlang": "EN"
+},
+{
+"n": "134",
+"sec": "§ 25''''",
+"hl": "",
+"master": "[ ... ]-zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 10'",
+"[ ... ]-zi ¬¬¬"
+]
+],
+"tr": "[ … he] …",
+"trlang": "EN"
+},
+{
+"n": "135",
+"sec": "§ 26''''",
+"hl": "",
+"master": "[nu UD{KAM}-aš NAPTANU GAL ḫalziya]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 11'",
+"[nu UD{KAM}-aš NAP-TA-NU GAL ḫal-zi-ia]"
+]
+],
+"tr": "[The great feast of the day is announced].",
+"trlang": "EN"
+},
+{
+"n": "136",
+"sec": "§ 26''''",
+"hl": "",
+"master": "[panga]wi {MUNUS.MEŠ}tapdari [{NINDA}šaramma pianzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 11'",
+"[pa-an-ga-]u-i {MUNUS.MEŠ}tap-da-ri [{NINDA}ša-ra-am-ma pí-an-zi]"
+]
+],
+"tr": "[They give saramma-allotment to al]l taptara-women.",
+"trlang": "EN"
+},
+{
+"n": "137",
+"sec": "§ 26''''",
+"hl": "",
+"master": "[nu NINDA.GUR4.RA?{Ḫ]}I.A waššanza [{LÚ}SAGI.A-aš piškizzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 12'",
+"[nu NINDA.GUR4.RA?{Ḫ]}I.A wa-aš-ša-an-za [{LÚ}SAGI.A-aš pí-iš-ki-iz-zi]"
+]
+],
+"tr": "The dressed [cupbearer gives thick loave]s?",
+"trlang": "EN"
+},
+{
+"n": "138",
+"sec": "§ 26''''",
+"hl": "",
+"master": "[t]aknašša {D}UTU-un",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 13'",
+"[t]ák-na-aš-ša {D}UTU-un ¬¬¬"
+]
+],
+"tr": "and (he drinks) the Sun-goddess of the [E]arth.",
+"trlang": "EN"
+},
+{
+"n": "139",
+"sec": "§ 27''''",
+"hl": "",
+"master": "[ … ekuzi]?",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 14'",
+"[ … e-ku-zi]?"
+]
+],
+"tr": "[ … drinks? … ]",
+"trlang": "EN"
+},
+{
+"n": "140",
+"sec": "§ 27''''",
+"hl": "",
+"master": "[EGI]R-anda=ma [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 14'",
+"[EGI]R-an-da-ma [ ... ]"
+]
+],
+"tr": "[Th]en [ … ]",
+"trlang": "EN"
+},
+{
+"n": "141",
+"sec": "§ 27''''",
+"hl": "",
+"master": "[EGIR-an]da apel [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 15'",
+"[EGIR-an-]da a-pé-el [ ... ]"
+]
+],
+"tr": "[Th]en his [ … ]",
+"trlang": "EN"
+},
+{
+"n": "142",
+"sec": "§ 27''''",
+"hl": "",
+"master": "[ZI-an 3-ŠU eku]zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 16'",
+"[ZI-an 3-ŠU e-ku-]zi ¬¬¬"
+]
+],
+"tr": "[Th]en [he drin]ks His [Soul three times].",
+"trlang": "EN"
+},
+{
+"n": "143",
+"sec": "§ 28''''",
+"hl": "",
+"master": "[ ... GEŠTIN?] KU7 ekuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 17'",
+"[ ... GEŠTIN?] KU7 e-ku-zi"
+]
+],
+"tr": "[ ... ] drinks sweet [wine?].",
+"trlang": "EN"
+},
+{
+"n": "144",
+"sec": "§ 28''''",
+"hl": "",
+"master": "[ ... -]ianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 18'",
+"[ ... -]ia-an-zi"
+]
+],
+"tr": "[ ... they ] ...",
+"trlang": "EN"
+},
+{
+"n": "145",
+"sec": "§ 28''''",
+"hl": "",
+"master": "[ ... -z]i=pat",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 19'",
+"[ ... -z]i-pát ¬¬¬"
+]
+],
+"tr": "[ ... he/they] ...",
+"trlang": "EN"
+},
+{
+"n": "146",
+"sec": "§ 29''''",
+"hl": "",
+"master": "[ ... ANA {D}UD.S]IG5? akuwanna [pianzi?]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 20'",
+"[ ... A-NA {D}UD.S]IG5? a-ku-wa-an-na [pí-an-zi?]"
+]
+],
+"tr": "[ … they give?] to drink [to? the Propiti]ous [Day].",
+"trlang": "EN"
+},
+{
+"n": "147",
+"sec": "§ 29''''",
+"hl": "",
+"master": "[ ... NINDA.GU]R4.RA{ḪI.A} [paršiya]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 21'",
+"[ ... NINDA.GU]R4.RA{ḪI.A} [pár-ši-ia]"
+]
+],
+"tr": "[He breaks th]ick [loav]es [ … ].",
+"trlang": "EN"
+},
+{
+"n": "148",
+"sec": "§ 29''''",
+"hl": "",
+"master": "[{LÚ}NAR GIŠ {D}INANNA.GAL SÌR-RU]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 22'",
+"[{LÚ}NAR {GIŠ} {D}INANNA.GAL SÌR-RU]"
+]
+],
+"tr": "[The singer sings (with the accompaniment of) the great Inanna-instrument].",
+"trlang": "EN"
+},
+{
+"n": "149",
+"sec": "§ 29''''",
+"hl": "",
+"master": "[{LÚ.MEŠ}ALA]M.ZU9 aḫā [ḫalzianzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 22'",
+"[{LÚ.MEŠ}ALA]M.ZU9 a-ḫa-a [ḫal-zi-an-zi]"
+]
+],
+"tr": "[The per]formers [exclaim] 'aha!',",
+"trlang": "EN"
+},
+{
+"n": "150",
+"sec": "§ 29''''",
+"hl": "",
+"master": "[memian=ma ḫušt]eškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 23'",
+"[me-mi-an-ma ḫu-uš-t]e-eš15-kán-zi"
+]
+],
+"tr": "[while whis]pering [the word].",
+"trlang": "EN"
+},
+{
+"n": "151",
+"sec": "§ 29''''",
+"hl": "",
+"master": "[ ... ]-i",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 24'",
+"[ ... ]-i ¬¬¬"
+]
+],
+"tr": "[ … he] …",
+"trlang": "EN"
+},
+{
+"n": "152",
+"sec": "§ 30''''",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 25'",
+"[ ... ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "EN"
+},
+{
+"n": "153",
+"sec": "§ 30''''",
+"hl": "",
+"master": "[ ... -]x-zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 26'",
+"[ ... -]x-zi"
+]
+],
+"tr": "[ … he/they] …",
+"trlang": "EN"
+},
+{
+"n": "154",
+"sec": "§ 30''''",
+"hl": "",
+"master": "[ ... -]x-ialeš [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 27'",
+"[ ... -]x-ia-le-eš [ ... ]"
+]
+],
+"tr": "[ … ] …",
+"trlang": "EN"
+},
+{
+"n": "155",
+"sec": "§ 30''''",
+"hl": "",
+"master": "[ ... ]zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 28'",
+"[ ... ]zi"
+]
+],
+"tr": "[ … he/they] …",
+"trlang": "EN"
+},
+{
+"n": "156",
+"sec": "§ 30''''",
+"hl": "",
+"master": "[ ... ]-zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 29'",
+"[ ... ]-zi ¬¬¬"
+]
+],
+"tr": "[ … he/they] …",
+"trlang": "EN"
+},
+{
+"n": "157",
+"sec": "§ 31''''",
+"hl": "",
+"master": "[ ... a]nda pēdanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 30'",
+"[ ... a]n-da pé-e-da-an-zi"
+]
+],
+"tr": "[ … ] they carry [i]n.",
+"trlang": "EN"
+},
+{
+"n": "158",
+"sec": "§ 31''''",
+"hl": "",
+"master": "[EGIR-an=ma {MUNUS.MEŠ}tapdaraš iyat]ari",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 31'",
+"[EGIR-an-ma {MUNUS.MEŠ}tap-da-ra-aš i-ia-at-t]a-ri"
+]
+],
+"tr": "[Taptara-women wa]lk [behind]",
+"trlang": "EN"
+},
+{
+"n": "159",
+"sec": "§ 31''''",
+"hl": "",
+"master": "nu wēškanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 31'",
+"nu ú-e-eš-kán-zi"
+]
+],
+"tr": "and wail.",
+"trlang": "EN"
+},
+{
+"n": "160",
+"sec": "§ 31''''",
+"hl": "",
+"master": "[ ... -]x-ir=ma=kan[ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 32'",
+"[ ... -]x-ir-ma-kán [ ... ]"
+]
+],
+"tr": "[ … ] …",
+"trlang": "EN"
+},
+{
+"n": "161",
+"sec": "§ 31''''",
+"hl": "",
+"master": "[GIM-a]n=ma UD{KAM}-az SIG5-tari",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 33'",
+"[GIM-a]n-ma UD{KAM}-az SIG5-ta-ri"
+]
+],
+"tr": "[Whe]n the day becomes favourable,",
+"trlang": "EN"
+},
+{
+"n": "162",
+"sec": "§ 31''''",
+"hl": "",
+"master": "[ ... -z]i",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 34'",
+"[ ... -z]i"
+]
+],
+"tr": "[ … he/they] …",
+"trlang": "EN"
+},
+{
+"n": "163",
+"sec": "§ 31''''",
+"hl": "",
+"master": "nu GAL{ḪI.A} apuš=pat [ ... ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 34'",
+"nu GAL{ḪI.A} a-pu-uš-pát [ ... ]"
+]
+],
+"tr": "Those cups [ … ]",
+"trlang": "EN"
+},
+{
+"n": "164",
+"sec": "§ 31''''",
+"hl": "",
+"master": "[ ... ]-zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 35'",
+"[ ... ]-zi ¬¬¬"
+]
+],
+"tr": "[ … he/they] …",
+"trlang": "EN"
+},
+{
+"n": "165",
+"sec": "§ 32''''",
+"hl": "",
+"master": "[ ... ]kišari",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 36'",
+"[ ... ]ki-ša-ri"
+]
+],
+"tr": "[ … ] becomes.",
+"trlang": "EN"
+},
+{
+"n": "166",
+"sec": "§ 32''''",
+"hl": "",
+"master": "nu=kán {É}ḫilamni anda [kiššan iy]anzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 36'",
+"nu-kán {É}ḫi-lam-ni an-da [ki-iš-ša-an i-i]a-an-zi"
+]
+],
+"tr": "Inside the gate-house they [do as follows]:",
+"trlang": "EN"
+},
+{
+"n": "167",
+"sec": "§ 32''''",
+"hl": "",
+"master": "5 PA ZÍZ šelin [tianzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 37'",
+"5 PA ZÍZ še-li-in [ti-an-zi]"
+]
+],
+"tr": "[they pile] a heap of five PARĪSU-measure of emmer.",
+"trlang": "EN"
+},
+{
+"n": "168",
+"sec": "§ 32''''",
+"hl": "",
+"master": "[n]u mān LÚ-iš akkanza",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 38'",
+"[n]u ma-a-an LÚ-iš ak-kán<-za>"
+]
+],
+"tr": "If a man (is) dead,",
+"trlang": "EN"
+},
+{
+"n": "169",
+"sec": "§ 32''''",
+"hl": "",
+"master": "n=uš=šan šeliya [a]nda ŠA {GIŠ}INBI ALAM gulšanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 38'",
+"nu-uš-ša-an še-li-ia [a]n-da ŠA {GIŠ}IN-BI ALAM gul-ša-an-zi"
+]
+],
+"tr": "they decorate the statue with fruits on the heap.",
+"trlang": "EN"
+},
+{
+"n": "170",
+"sec": "§ 32''''",
+"hl": "",
+"master": "mān MUNUS-za=ma :akkanza",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 39'",
+"<ma>-a-an MUNUS-za-ma :ak-kán-za"
+]
+],
+"tr": "If a woman (is) dead,",
+"trlang": "EN"
+},
+{
+"n": "171",
+"sec": "§ 32''''",
+"hl": "",
+"master": "n=uš=šan ZÍZ-aš šeliya :anda IŠTU {GIŠ}INBI",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 40'",
+"nu-uš-ša-an ZÍZ-aš še-li-ia :an-da IŠ-TU {GIŠ}IN-BI ==="
+]
+],
+"tr": "(they decorate the statue) on the heap of emmer with fruits.",
+"trlang": "EN"
+},
+{
+"n": "172",
+"sec": "§ 33*",
+"hl": "",
+"master": "[{LÚ}NA]R GIŠ {D}INANNA.G[AL SÌR-RU]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV x+1",
+"[{LÚ}NA]R GIŠ {D}INANNA.G[AL SÌR-RU]"
+]
+],
+"tr": "[The singe]r [sings] (with the accompaniment of) the g[reat] Inanna-instrument.",
+"trlang": "EN"
+},
+{
+"n": "173",
+"sec": "§ 33*",
+"hl": "",
+"master": "[{LÚ.MEŠ}ALAM.ZU9 aḫ]ā ḫalziyanzi",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV x+1",
+"[{LÚ.MEŠ}ALAM.ZU9] [a-ḫ]a-a ḫal-zi-ia-an-zi"
+]
+],
+"tr": "[The performers] exclaim ['ah]a!',",
+"trlang": "EN"
+},
+{
+"n": "174",
+"sec": "§ 33*",
+"hl": "",
+"master": "memian=ma ḫ[ušteškanzi]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 2'",
+"me-mi-an-ma ḫ[u-uš-te-eš15-kán-zi]"
+]
+],
+"tr": "while w[hispering] the word.",
+"trlang": "EN"
+},
+{
+"n": "175",
+"sec": "§ 34*",
+"hl": "",
+"master": "maḫḫan=ma=šši INA 3 KASKAL-NI ANA DUG K[A.GAG gulšanti] akūwanna pianzi",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 3'",
+"ma-aḫ-ḫa-an-ma-aš-ši I-NA 3 KASKAL-NI A-NA DUG K[A.GAG gul-ša-an-ti] a-ku-u-wa-an-na pí-an-zi"
+]
+],
+"tr": "When they give him to drink for the third time from the [engraved] K[A.GAG-vessel],",
+"trlang": "EN"
+},
+{
+"n": "176",
+"sec": "§ 34*",
+"hl": "",
+"master": "nu {LÚ}SAGI.[A ... ] šipanti",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 4'",
+"nu {LÚ}SAGI.[A ... ] ši-pa-an-ti"
+]
+],
+"tr": "the cupbearer offers [ … ],",
+"trlang": "EN"
+},
+{
+"n": "177",
+"sec": "§ 34*",
+"hl": "",
+"master": "makku[i]a=ššan kuiš anda",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 5'",
+"ma-ak-ku-[i]a-aš-ša-an ku-iš an-da"
+]
+],
+"tr": "which (is) inside the churn.",
+"trlang": "EN"
+},
+{
+"n": "178",
+"sec": "§ 34*",
+"hl": "",
+"master": "[GIM-an=ma ŠA ZI-ŠU GAL ]GIR4 waḫnuzi",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 5'",
+"[GIM-an-ma ŠA ZI-ŠU] [GAL ]GIR4 wa-aḫ-nu-zi"
+]
+],
+"tr": "[When] he turns over [the cup] of baked clay [of His Soul]",
+"trlang": "EN"
+},
+{
+"n": "179",
+"sec": "§ 34*",
+"hl": "",
+"master": "n=an=šan dā[g]an[ GUL-aḫzi]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 6'",
+"na-an-ša-an da-a-[g]a-an[ GUL-aḫ-zi]"
+]
+],
+"tr": "and [smashes] it against the ground,",
+"trlang": "EN"
+},
+{
+"n": "180",
+"sec": "§ 34*",
+"hl": "",
+"master": "[nu kalg]alinaizzi",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 7'",
+"[nu kal-g]a-li-na-iz-zi"
+]
+],
+"tr": "[he la]ments.",
+"trlang": "EN"
+},
+{
+"n": "181",
+"sec": "§ 34*",
+"hl": "",
+"master": "nu {MUNUS.MEŠ}tapdaraš w[ēškiuwan dāi]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 7'",
+"nu {MUNUS.MEŠ}tap-da-ra-aš ú[-e-eš15-ki-u-wa-an da-a-i] ¬¬¬"
+]
+],
+"tr": "Taptara-women [begin] to w[ail].",
+"trlang": "EN"
+},
+{
+"n": "182",
+"sec": "§ 35*",
+"hl": "",
+"master": "[ … ]x {MUNUS.MEŠ}tapdaraš makkuian a-x[ ...]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 8'",
+"[ _ _ -]x {MUNUS.MEŠ}tap-da-ra-aš ma-ak-ku-ia-an a-x[ ... ]"
+]
+],
+"tr": "[ … ] … taptara-women [ … ] churn",
+"trlang": "EN"
+},
+{
+"n": "183",
+"sec": "§ 35*",
+"hl": "",
+"master": "[ ... k]uiš ḫaššannaššiš",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 9'",
+"[ _ _ k]u-iš ḫa-aš-ša-an-na-aš-ši-iš"
+]
+],
+"tr": "[ … someone w]ho (is) of the family.",
+"trlang": "EN"
+},
+{
+"n": "184",
+"sec": "§ 35*",
+"hl": "",
+"master": "nu=za x[- ... d]āi",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 9'",
+"nu-za x[- ... ] [ _ _ d]a-a-i"
+]
+],
+"tr": "[He t]akes [ … ] for himself.",
+"trlang": "EN"
+},
+{
+"n": "185",
+"sec": "§ 35*",
+"hl": "",
+"master": "nu m[a]kkuian apāš[ ... ]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 10'",
+"nu m[a-a]k-ku-ia-an a-pa-a-aš[ ... ]"
+]
+],
+"tr": "He [ … ] the ch[u]rn.",
+"trlang": "EN"
+},
+{
+"n": "186",
+"sec": "§ 35*",
+"hl": "",
+"master": "[nu {GIŠ}i]ndaluzzin KÙ.BABBAR apāš[ … ]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 11'",
+"[nu {GIŠ}i]n-da-lu-uz-zi-in KÙ.BABBAR a-pa-a-aš[ … ]"
+]
+],
+"tr": "[ … ] the silver [s]hovel this [ … ]",
+"trlang": "EN"
+},
+{
+"n": "187",
+"sec": "§ 35*",
+"hl": "",
+"master": "[ ... kē d]ānzi",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 11'",
+"[ ... ] [ke-e d]a-a-an-zi"
+]
+],
+"tr": "[ … they t]ake [the following]:",
+"trlang": "EN"
+},
+{
+"n": "188",
+"sec": "§ 35*",
+"hl": "",
+"master": "{GIŠ}kalmiya KÙ.BAB[BAR ... kalli]kallišša IŠTU KÙ.B[ABBAR ḫališšiyanza]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 12'",
+"{GIŠ}kal-mi-ia KÙ.BAB[BAR ... ] [kal-li-]kal-li-iš-ša IŠ-TU KÙ.B[ABBAR ḫa-liš-ši-ia-an-za]"
+]
+],
+"tr": "silv[er] log, [ … ] and [fal]con [adorned] with sil[ver].",
+"trlang": "EN"
+},
+{
+"n": "189",
+"sec": "§ 35*",
+"hl": "",
+"master": "[nu? k]īezza? kuiš",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 14'",
+"[nu? ki?-]i-e-ez-za ku-iš"
+]
+],
+"tr": "Who (is) on this sid[e],",
+"trlang": "EN"
+},
+{
+"n": "190",
+"sec": "§ 35*",
+"hl": "",
+"master": "n=at=za ap[āš?dāi?]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 14'",
+"na-at-za a-p[a-a-aš?da-a-i?] ¬¬¬"
+]
+],
+"tr": "h[e? takes?] it.",
+"trlang": "EN"
+},
+{
+"n": "191",
+"sec": "§ 36*",
+"hl": "",
+"master": "[ ... -]x-za=ma",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 15'",
+"[ ... -]x-za-ma"
+]
+],
+"tr": "[ … ]",
+"trlang": "EN"
+},
+{
+"n": "192",
+"sec": "§ 36*",
+"hl": "",
+"master": "n=u[š?- ... ]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 15'",
+"nu-u[š?<-> ... ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "EN"
+},
+{
+"n": "193",
+"sec": "§ 36*",
+"hl": "",
+"master": "[ … -]x x[- ... ]",
+"words": [],
+"mss": [
+[
+"A4",
+"Rs. IV 16'",
+"[ _ _ -]x x[- ... ]"
+]
+],
+"tr": "[ … ] x x [ … ]",
+"trlang": "EN"
+},
+{
+"n": "194",
+"sec": "§ 37**",
+"hl": "",
+"master": "[ ... š]a?rā[ … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. IV x+1",
+"[ ... š]a?-ra-a[ … ]"
+]
+],
+"tr": "[u]p? [ … ]",
+"trlang": "EN"
+},
+{
+"n": "195",
+"sec": "§ 37**",
+"hl": "",
+"master": "[nu=]šši=kan kat?[ta? ... ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. IV 2''",
+"[nu-u]š-ši-kán kat?[-ta? ... ]"
+]
+],
+"tr": "do[wn? to h]im [ … ]",
+"trlang": "EN"
+},
+{
+"n": "196",
+"sec": "§ 37**",
+"hl": "",
+"master": "[ ... ]wēškanz[i]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. IV 3''",
+"[ ... ]ú-e-eš-kán-z[i] ¬¬¬"
+]
+],
+"tr": "[ … ] they wai[l].",
+"trlang": "EN"
+},
+{
+"n": "197",
+"sec": "§ 38**",
+"hl": "",
+"master": "D[UB … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. IV 4''",
+"D[UB … ]"
+]
+],
+"tr": "The ta[blet … ]",
+"trlang": "EN"
+},
+{
+"n": "198",
+"sec": "§ 38**",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A3",
+"Rs. IV 5''",
+"[ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "EN"
+}
+],
+"notes": {
+"§ 1:1": "The context is too damaged to choose between the possible readings: [ … ]A.GÀR-it, [ … A]LAM-it, [ … AN.Z]A.GÀR-it.",
+"§ 8'':T1": "CHD L-N, 351-352 s.v. nai-. Cf. in Telipinu Myth about filling water canals for irrigation.",
+"T1": "CHD L-N, 351-352 s.v. nai-. Cf. in Telipinu Myth about filling water canals for irrigation."
+}
+}

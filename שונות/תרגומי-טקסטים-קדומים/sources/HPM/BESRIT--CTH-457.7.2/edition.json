@@ -1,0 +1,456 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 457.7.2",
+"citation": "F. Fuscagni (ed.), hethiter.net/: CTH 457.7.2 (TX 20.12.2012, TRde 19.12.2012)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 1'",
+"[ … ] ¬¬¬"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 2",
+"hl": "",
+"master": "… [ … ]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 1'/Vs. II 2'",
+"x[ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... Ḫ]UL-lu[n] tēn[awan … ]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 1'/Vs. II 2'",
+"[ … Ḫ]UL-lu-u[n2] te-e-n[a- … ]"
+]
+],
+"tr": "[ … das b]öse ten[awa- (Akk.) … ]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … U]L kanē[šanzi]3",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 2'/Vs. II 3'",
+"[ … Ú-U]L ka-né-⸢e⸣[- … ]"
+]
+],
+"tr": "[ … ] erk[ennen sie ni]cht [ … ];",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2",
+"hl": "",
+"master": "araš ar[an UL kanēšša]nzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 3'/Vs. II 4'",
+"a-ra-aš a-r[a- _ _ _ _ _ _ _ _ -a]n-zi4"
+]
+],
+"tr": "sie [erken]nen einand[er nicht];",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 2",
+"hl": "",
+"master": "annanekē[š UL kan]ēššanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 4'/Vs. II 5'",
+"an-na-né-ke-⸢e⸣[- _ _ _ _ _ _ -]eš-ša-an-zi"
+]
+],
+"tr": "die Schwester[n erken]nen (sich) [nicht];",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 2",
+"hl": "",
+"master": "pappa-ŠE[Š{MEŠ} UL kan]ēššanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 5'/Vs. II 6'",
+"pa-ap-pa(-!)ŠE[Š _ _ _ _ -n]é-e-eš-ša-an-zi"
+]
+],
+"tr": "die Brüde[r erke]nnen (sich) [nicht];",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 2",
+"hl": "",
+"master": "annaš=za DUMU-a[n5 UL k]anēšzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 6'/Vs. II 7'",
+"⸢an-na-aš⸣-za DUMU-a[n _ _ k]a-né-e-eš- zi"
+]
+],
+"tr": "die Mutter [er]kennt [nicht] den Sohn;",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 2",
+"hl": "",
+"master": "[DUMU-aš=za] AMA-a[n UL k]anēšzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 7'/Vs. II 8'",
+"[ _ _ _ ] AMA-a[š _ _ k]a-né-e-eš- zi"
+]
+],
+"tr": "[der Sohn er]kennt [nicht] die Mutter",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … ] … [UL kan]ēšzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 8'/Vs. II 9'",
+"[ … ] x [ … ka-n]é-e-eš- zi"
+]
+],
+"tr": "[ … erken]nt [nicht … ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … L]Ú [UL] kanēš[zi]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. II 9'/Vs. II 10'",
+"[ … L]Ú? [ … ] ka-né-e-eš- [zi] ==="
+]
+],
+"tr": "[ … ] … [nicht] erkenn[t].",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 2",
+"hl": "",
+"master": "[šani]zziya[z=ka]n {GIŠ}BANŠUR-az [U]L adanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Rs. III 1",
+"[ša-ni-i]z-zi-ia-a[z-ká]n {GIŠ}BANŠUR-az [ ] [Ú-U]L a-da-an-⸢zi⸣"
+]
+],
+"tr": "Sie essen [ni]cht von dem [erst]klassigen Tisch;",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 2",
+"hl": "",
+"master": "[šan]izziyaz=kan ḫapš[alliyaz U]L adanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Rs. III 2",
+"[ša-n]i-iz-zi-ia-az-kán ḫa-ap-š[a- … ] [Ú-U]L a-da-an-zi"
+]
+],
+"tr": "sie essen nicht von dem [erst]klassigen Sche[mel];",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 2",
+"hl": "",
+"master": "[šan]izziyaz=kan GAL-az UL akuanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Rs. III 3",
+"[ša-n]i-iz-zi-ia-az-kán GAL-az [ ] ⸢Ú⸣-UL a-ku-an-⸢zi⸣"
+]
+],
+"tr": "sie trinken nicht aus dem [erst]klassigen Becher;",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 2",
+"hl": "",
+"master": "[āšš]u adatar UL adanz[i]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Rs. III 4",
+"[ _ _ -š]u a-da-tar Ú-UL a-da-an-z[i]"
+]
+],
+"tr": "sie essen nicht das [gut]e Essen;",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 2",
+"hl": "",
+"master": "āššu akuwatar=mi[t U]L akuwanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Rs. III 5",
+"⸢a⸣-aš-šu a-ku-wa-tar-mi-[it Ú-U]L a-ku-wa-an-zi"
+]
+],
+"tr": "sie trinken [ni]cht mein1 gutes Getränk;",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 2",
+"hl": "",
+"master": "šalwinuš az[zikanz]i",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Rs. III 6",
+"šal-ú-i-nu-uš az-[zi-kán-z]i"
+]
+],
+"tr": "sie es[sen] Klumpen Schlamm;",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 2",
+"hl": "",
+"master": "mirmirruš [akkuška]nzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Rs. III 7",
+"mi-ir-mi-ir-ru-uš [ _ _ _ -ká]n-zi ¬¬¬"
+]
+],
+"tr": "sie [trink]en schlammige Wasser2.",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 3",
+"hl": "",
+"master": "wetri[š … ] …",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Rs. III 8",
+"ú-e-et-ri-i[š(-) ca. 5 Zeichen ]x"
+]
+],
+"tr": "Abmagerung(?) [ … ]",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 3",
+"hl": "",
+"master": "šer=š(a)ma[š … ] ...",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Rs. III 9",
+"še-er-ša-ma[- … ] x x"
+]
+],
+"tr": "auf ihr [ … ]",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 3",
+"hl": "",
+"master": "nu add[aš … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 10",
+"nu ad-d[a-aš … ]"
+]
+],
+"tr": "und der Vat[er … ]",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 3",
+"hl": "",
+"master": "[ … ] ḫaz[- … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. III 10",
+"[ … ] ḫa-az[- … ]"
+]
+],
+"tr": "[ … ] … [ … ]",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … -z]i",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 1'",
+"[ … -z]i?"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 2'",
+"[ … ]"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … w]ātar eku",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 3'",
+"[ … w]a-a-tar e-ku"
+]
+],
+"tr": "",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … l]ē [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. IV 4'",
+"[ … l]e-⸢e⸣"
+]
+],
+"tr": "",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 2:1": "Die Ergänzungen, soweit nicht anders vermerkt, entstammen #tmpltx#Hoffner 1988#tmplty#.",
+"§ 2:2": "Die Fotokollation bestätigt, dass das Zeichen nicht als -u[š], sondern als -u[n] zu lesen ist. Vgl. Hoffner 1988, 191 mit Anm. 4.",
+"§ 2:3": "Ebenso ist auch eine Ergänzung ka-né-⸢e⸣[-eš-zi] möglich (so Hoffner 1988, 191), aber die 3. Pl. könnte eine Symmetrie andeuten, sodass die ersten vier Sätze mit 3. Pl. (kola 4-7) und die folgenden vier Sätze mit 3. Sg. (kola 8-11) konstruiert wären.",
+"§ 2:4": "Pace Hoffner 1988, 191, kann es sich nicht um eine 3. Sg. handeln, weil die Fotokollation deutlich zeigt, dass das Zeichen nach der Lücke nicht als -eš gelesen werden kann.",
+"§ 2:5": "Die Ergänzung DUMU-a[n-ši-in Ú-UL] in Hoffner 1988, 192 fordert zu viel Raum in der Lücke.",
+"§ 2:T1": "Die Anwesenheit des Possessivpronomens ist schwierig zu erklären, weil unklar bleibt, auf wen es sich bezieht (vgl. auch Hoffner 1988, 198). Dasselbe Problem tritt auch in KUB 43.60 Vs. I 11 (kola 18) (CTH 457.7.1) auf, in dem der Bezug des Possessivpronomens in i-ya-tar-mi-it unsicher bleibt, auch wenn die menschliche Seele d]a-an-du-ki-iš ZI-an-za (Vs. I 4; kolon 6) in Betracht gezogen werden kann,.vgl. KBo 22.178+, wo die menschliche Seele dann im verlorenen Teil zu erwarten wäre.",
+"§ 2:T2": "Zu šalwinuš und mirmirruš vgl. Hoffner 1988, 197.",
+"T1": "Die Anwesenheit des Possessivpronomens ist schwierig zu erklären, weil unklar bleibt, auf wen es sich bezieht (vgl. auch Hoffner 1988, 198). Dasselbe Problem tritt auch in KUB 43.60 Vs. I 11 (kola 18) (CTH 457.7.1) auf, in dem der Bezug des Possessivpronomens in i-ya-tar-mi-it unsicher bleibt, auch wenn die menschliche Seele d]a-an-du-ki-iš ZI-an-za (Vs. I 4; kolon 6) in Betracht gezogen werden kann,.vgl. KBo 22.178+, wo die menschliche Seele dann im verlorenen Teil zu erwarten wäre.",
+"T2": "Zu šalwinuš und mirmirruš vgl. Hoffner 1988, 197."
+}
+}

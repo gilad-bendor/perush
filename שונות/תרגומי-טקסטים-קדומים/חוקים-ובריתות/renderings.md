@@ -246,7 +246,7 @@ Each Sumerian legal formula takes the Hebrew of its standard Akkadian equivalent
 
 ## 7. The Hittite texts: the Laws (project 8) and the Instructions for Temple Personnel (project 9) (fixed 2026-10-24 by the Round 4 run 6 coordinator, before drafting)
 **Binding for every Hittite text of the folder** (`tools/hittite_tools.py` keys HL1, HL2, HLPT, IN) and, for the tables
-§H2–§H9, for the Hittite rituals too (`../טקסי-שילוח-וטיהור/`): the tool reads the H-tables of both corpus files. The
+§H2–§H9, for the Hittite rituals too (`../טקסים-חתיים/`): the tool reads the H-tables of both corpus files. The
 translator brief is `translator-brief--hittite.md` (grammar mapping, ★ rules). **The cuneiform law collections' binding
 rules (§5–§6) hold for the Hittite Laws:** one particle for one particle (*takku* = `אִם`), the class terms visible, the
 small words where the laws differ from the Torah kept as the Hittite has them. Hittite is not Semitic: its contacts with

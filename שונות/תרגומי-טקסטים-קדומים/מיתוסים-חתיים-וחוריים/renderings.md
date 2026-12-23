@@ -4,7 +4,7 @@ Fixed 2026-10-30 by the Round 5 run 2 coordinator, **before the first line**. Bi
 IL, HE, KU, UL, SR, ZA, AP, EL, TE of `tools/hittite_tools.py`), on top of:
 - `translation-guidelines.md` (§5.2 the ★ rules; §6.7, especially "The Hittite texts" and the cross-language principles of
   the 2026-10-30 harmonization);
-- the Hittite tables of `../חוקים-ובריתות/renderings.md` §7 and **§H2–§H9** and of `../טקסי-שילוח-וטיהור/renderings.md`
+- the Hittite tables of `../חוקים-ובריתות/renderings.md` §7 and **§H2–§H9** and of `../טקסים-חתיים/renderings.md`
   §R1–§R5 and §H2–§H9: **they apply to every Hittite line, these myths included** (the tool reads them);
 - the translator brief `../חוקים-ובריתות/translator-brief--hittite.md` and this corpus's addendum
   `translator-brief--myths.md`;

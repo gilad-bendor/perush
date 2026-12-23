@@ -4,7 +4,7 @@ Written 2026-10-30 by the Round 5 run 2 coordinator, before the first line. **Bi
 (keys IL, HE, KU, UL, SR, ZA, AP, EL, TE of `tools/hittite_tools.py`). It adds to – never replaces –
 `../חוקים-ובריתות/translator-brief--hittite.md` (read it in full: the ★ rules, the grammar mapping, the entry format, the
 tools) and `translation-guidelines.md` (in full). Read also `renderings.md` of this corpus (M0–M2, H2–H9) and the Hittite
-H-tables of `../חוקים-ובריתות/renderings.md` and `../טקסי-שילוח-וטיהור/renderings.md` (they apply to these lines too).
+H-tables of `../חוקים-ובריתות/renderings.md` and `../טקסים-חתיים/renderings.md` (they apply to these lines too).
 
 ## 1. What is different here
 - **These are songs and tales, not laws or rituals.** The Hurrian songs (Kumarbi, Ḫedammu, Ullikummi, the Song of Release)

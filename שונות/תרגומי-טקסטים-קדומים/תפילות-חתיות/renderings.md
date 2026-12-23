@@ -4,7 +4,7 @@ Fixed 2026-12-21 by the Round 10 run 4 coordinator, **before the first line**. B
 ST, SH, KZ, KP, AA, AR, TL, PP, MP, GA, MW, MK, HP, PD, UT of `tools/hittite_tools.py`; `PRAYER_KEYS`), on top of:
 - `translation-guidelines.md` (§5.2 the ★ rules; §6.7, especially "The Hittite texts", the Hurro-Hittite myths and the
   cross-language principles of the 2026-10-30 harmonization);
-- the Hittite tables of `../חוקים-ובריתות/renderings.md` §7 and §H2–§H9, of `../טקסי-שילוח-וטיהור/renderings.md` §R1–§R5
+- the Hittite tables of `../חוקים-ובריתות/renderings.md` §7 and §H2–§H9, of `../טקסים-חתיים/renderings.md` §R1–§R5
   and §H2–§H9, **and of `../מיתוסים-חתיים-וחוריים/renderings.md` M1–M4 and §H2–§H9**: the tool reads all four files for
   the prayer keys (the myth tables bring their names, the Gen 1–11 reservations, *dankui- tekan* `הָאֲדָמָה הָאֲפֵלָה`, ZI
   `נֶפֶשׁ`, *walliya-* `שִׁבַּח`, *mugai-* `הִפְצִיר`);

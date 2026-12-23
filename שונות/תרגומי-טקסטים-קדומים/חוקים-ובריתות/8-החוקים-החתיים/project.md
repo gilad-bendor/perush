@@ -736,7 +736,7 @@ headings (§ I–XLI, with CHiL's combined § XXVII–XXVIII, + the colophon), e
 no repeated-line differences; `check_bible_quotes.py`: 0; `selftest`: 0 failures; `verify HL1 --strict`: still 0.
 CHiL's Italian inserted after drafting (every entry), with the disagreements marked **מחלוקת** (18, 151, 165).
 
-**Tool false positive (for the coordinator; I may not edit the tables).** `../טקסי-שילוח-וטיהור/renderings.md` §H2 row
+**Tool false positive (for the coordinator; I may not edit the tables).** `../טקסים-חתיים/renderings.md` §H2 row
 `ḫapall` → `חַפַּלָּה` (the place Ḫapalla) is unanchored and fires on the verb *ḫapallašai-* "injure (the head)" (HLPT 42).
 Suggested regex: `ḫapall(?!aš)` (or the determinative: `\{(?:uru|kur)\}ḫapall`). After the fix `verify HLPT` = 0.
 
