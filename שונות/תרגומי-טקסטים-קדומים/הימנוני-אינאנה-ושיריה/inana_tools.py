@@ -121,6 +121,11 @@ for _k in KEYS:
     nw.RESERVED_KEY[_k] = dict(mt._RC) | _RM | RESERVED_I
     nw.TRAPS_KEY[_k] = dict(ct.TRAPS_C) | mt.TRAPS_M | TRAPS_I
 
+# *si … sa₂* split by its prefix chain (DIJ 16 *si ba-ni-in-sa₂*), as myth_tools does for its own keys
+for _k in KEYS:
+    for _g in [g for g in nw.RESERVED_KEY[_k] if '(ישר|' in g]:
+        nw.RESERVED_KEY[_k][_g] = nw.RESERVED_KEY[_k][_g] + [r'\bsi ⸢?\S*sa₂|sa₂\[to equal']
+
 # fixed strings (renderings.md §3): (keys, source regex on the cleaned transliteration, Hebrew regex on the stripped line, what)
 FORMULAS_I = [
     ('TH', r'muš₃-za e₂ (bi₂-)?⟨?(bi₂-)?(in⟩?-)?gub barag(-za)? dur₂ bi₂?-in-ĝar$',

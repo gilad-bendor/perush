@@ -72,6 +72,54 @@ lines (fidelity, consistency, Hebrew), the quote checker (0 problems). `verify`:
 - *ETCSL's English corrected:* "your goddess" (DIC 21), "with" the *šuba* stones (DII 25: they are what is ploughed), "pour wine into his mouth" (DIC 29:
   "from the mouth"), "with me" (DIC 33: *-e-da-* "with you"), future for ḫamṭu (DIB 15, DIC 19–20).
 
+## Part 2 (DIT, DIW, DIY, DIZ, BAL, DIO, DIF, DIJ)
+
+**Progress.** All eight songs drafted, with headers, headings and intros (2026-12-23): DIT 48, DIW 40, DIY 54, DIZ 28, BAL 36, DIO 34, DIF 42, DIJ 38 =
+320 entries. ETCSL's English read after our own reading. ENK (part 1) was revised as asked: the guessed milk and beer names are starred in the line, and 12
+has a footnote on `קנה`.
+
+**Gate bug (the plain word was written):**
+- DIJ 16 `אל פונדק ההיכל – (את דרכה) יישרה.` for *si ba-ni-in-sa₂*: the `ישר` gate knows `si-sa₂`, `si sa₂`, `sa₂-sa₂` …, not the split verb. The myths'
+  tool licenses it by `\bsi ⸢?ba⸣?-(ni-)?(in-)?sa₂|sa₂\[to equal`, but only for its own keys. (*si bi₂-sa₂*, DIC 10, passes only because its Hebrew is `יישרתי`.)
+
+**Open decisions** (numbered on from Part 1)
+9. DIW: the speaker is taken as the shepherd (main dialect, *udu*, *ḫa-ma-*), so that "my long hair" is the beloved's; a woman's voice is not excluded.
+10. DIY 9–18: the speaker is not named (ETCSL supplies Utu). DIY 34 ff.: *suḫur* = `צמרת` (tree-top and hair-crest, one word in Sumerian).
+11. DIT 11–24: `תכשיט־הערווה` and the "well of honey" (21) stand as written; six of the ornaments are guesses (starred). DIT 37–39 *BU*: `*ימתחו*`.
+12. DIO 11: a blessing to a man as "womb" and "mother" – or a line to a woman. DIO 33: *šag₄ kuš₂* "take counsel" (canon), not "soothe".
+13. DIF 14–16: indicative ("he grows", "he sprinkled"), where ETCSL has "I will make … grow", "I will sprinkle".
+14. DIJ: what the text is about (below). DIJ 15 *nu-u₆-di*: *u₆* taken as superfluous, as in Inana's Descent 180. *nam-en* = `אדנות` (canon), here the
+    en-ship of Uruk.
+
+**Proposals for the corpus renderings**
+- *DIT:* the frame `את X היא בוחרת – על Y־ה היא שָׂמָה;`; *du₆* (heap) `תל`; *nunuz* `חרוזים`; *mu₆-sub₃* `רועה־העדר`; *na-gada* `נוקד`; *araḫ₄* `מחסן` (*ĝa₂-nun* `אסם`);
+  *i-lu-lam-ma* `האִילוּלַמָּה`; *de₃-ma-ab-…-ne* `… לי!`, *de₃-ma-ni-ib-ku₄-ku₄-ne* `יכניסו אליי!`; *ĝiš-nu₂ / mu-nu₂ gi-rin-na* `מיטת־הפרחים`; *gi-rin* `פרחים`.
+- *DIW:* the refrain `עשבי, X שלי – צאני יאכל לי!`; plants: known in Hebrew, unknown transliterated (`קנה־האֶנְבַּר`, `קנה־האוּבְּזַל`, `קנה־הגִּיזִי`, `עשב־הַתֵּמֶה`,
+  `עשב־הלִילַנְגִּי`), guesses starred (`*השמיר*`, `*השַׁכְרוֹנִית*`, `*קישוא־הטִיכִּיל*`, `*השוּשׁ*`, `*החרוב*`); *numun₂* `חלפה`, *sas* `עשב־הטרשים`, *išin* `גבעולים`;
+  *šudu₃ … ša₄* `ברכה בירך`.
+- *DIY:* *suḫur-e du₇-ĝu₁₀* `ראוי־הצמרת שלי!`; *mussa-me* `חתננו`; *bad₃-si* `מעקה`; *gakkul₃* `גיגית־התסיסה`; *me-dim₂* `מבנה`; *zabar-šu* `מראת־יד`; *gi-ru* `*גִּירוּ*`;
+  *ud me-zal*, *ĝi₆ me-sa₂* `היום יחלוף`, `הלילה ישווה לו`; *saĝ-kul* `בריח`; *diĝir-zu* `אֵלְךָ` (always vocalized).
+- *DIZ:* *gu₂-da ĝa₂-la₂-e-en-de₃-en* `נתחבק!`; *ĝa₂-nu e-ne di de₃-ḫul₂-…* `בוא, בשעשוע נשמח!`; *šag₄-ge … pad₃* `בלב בחר`; *ma-ra-* `לך`.
+- *BAL:* *{dug}šakir₃* `מחבצה`; *gu₃ ḫe₂-em-me* `קול תשמיע!`; *ur₅-re ša-mu-u₈-ḫul₂-le* `כך – הֲרֵי תשמחי!`; *ša-* `הֲרֵי`; *ki … sud* `הזה על הארץ` (= DIH B8).
+- *DIO:* *X ḫe₂-me-en* `X תהיה!`; *i₃-ma-al* / *nu-ma-al* `יש` / `אין`; *di-da-ĝu₁₀-ne* `בלכתי` (= DID 1). *DIF:* *meš₃-gin₇ kisal-la* `כעץ־מֵס – בחצר`; *pa … e₃*
+  `הופיע`; *a … su₃* `הזה מים`; *balaĝ er₂* `בָּלַג של דמעות`.
+- *DIJ:* *er₂-šem₃* `אֵרְשֶׁמָּה`; *šir₃ zig₃ / ĝar* `הרים / הניח שיר`; *ad ša₄-ša₄* `נוהה־קול`; *išib* `אִישִׁיבּ`, *susbu* `אנשי־הסוּסְבּוּ`; the mourning gestures copied from
+  Dumuzid's Dream 242–244.
+
+**Key findings**
+- *DIJ is not a love song.* Inana is absent. Ĝeštin-ana scratches face and thighs for her brother in the lines of Dumuzid's Dream, hears that he "laid a hand on
+  the en-ship", and then divides a song between two choirs whose singers "cannot find its head". We read it as a story of how the lament for Dumuzid
+  began (an interpretation, marked as such).
+- *DIO is a blessing* on a young man, "son of his god" (a human being); only its opening and subscription belong to the love songs.
+- *The lament inside the love song:* DIF 37 "I shall bring you a *balaĝ* of tears" – the verb of the lovers' gifts.
+- *The body listed without shame:* DIT gives each limb its stone and passes, in the same frame, from jewels to the body itself; DIY 49–50 equates mouth and vulva.
+- *A brother of the canon's royal language:* DIZ B11–13 (chosen in the heart, crown and diadem) makes the bridegroom a king.
+- *The Bible, all shared motifs:* DIF 14–16 ↔ Ps 92:13–14 (a tree in the court of the god's house); DIY 34–47 ↔ Song 5:10–16 (hair, gold, ivory, the
+  craftsman's work); DIZ B13 ↔ Song 3:11; DIT 11–24 ↔ Ezek 16:11–12; DIY 64–65 ↔ Isa 40:4; BAL 25–26 ↔ Job 29:6; DIJ 14 ↔ Lev 19:28, Deut 14:1, Jer
+  16:6 (one custom, forbidden and practised); DIJ 35 ↔ 2 Chr 35:25, Ezek 8:14.
+- *ETCSL corrected:* BAL 25 ("extensive": the verb is "sprinkle on the ground"), BAL 32 ("produce": "speak"), DIF 1 ("queen", "foliage"), DIF 14–15 (first
+  person), and its lemmas at DIY 33 ("summer"), DIO 32 (*nu-gig*), DII 27.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
