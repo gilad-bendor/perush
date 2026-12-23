@@ -989,5 +989,83 @@ translator's name against that translator's stanza, every cross-reference to a t
 **For the coordinator:** (1) formulas for §8: 5.75.1–9e, 5.75.7ab (new wording), 5.66.3a, 5.72.1c = 2c. (2) `כישרון` stands also in 5.38.4a, 4b and 5.43.5b → `כשרון`; and in renderings §11.63 (*dhr̥tádakṣa*).
 (3) 4.3.13d `אל נא ניזון מכשרון של חבר` has the same *mā́ … bhujema*: align → "pay for".
 
+## RV5.78–5.87 (part 10: the last Aśvin hymn, the man in the tree and the birth charm 5.78; Dawn 5.79–80; Savitṛ 5.81–82; Parjanya 5.83; the Earth 5.84; Varuṇa 5.85; Indra–Agni 5.86; Viṣṇu and the Maruts, the cry 5.87; translator 3, Round 11 run 1)
+
+### Scope
+RV 5.78–5.87, 310 pādas (33 + 50 + 24 + 20 + 28 + 40 + 12 + 32 + 26 + 45), all drafted, three passes, built. The end of Book 5.
+
+### Sources consulted
+Zurich text and morphology, Grassmann's dictionary. **All 310 lines were formed from the Sanskrit and saved before `tr` (Griffith, Geldner, Grassmann, Renou) and Jamison's commentary V.78–V.87 were opened;** about 30 were then revised.
+The comparison changed the sense in 5.79.5; 5.82.2b; 5.84.3cd; 5.85.4bd, 8a; 5.86.3cd; 5.87.1b, 3e, 7e, 8c. Renou has no 5.78 in `tr` (its header says so). Macdonell (5.83–84 in `tr`) and Elizarenkova are not cited.
+Quotations with an author's name were checked by script against that author's stanza in `tr`, Jamison's file or `gra`.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| copies | 5.78.1ab = 5.75.7ab (F26, F26b); 5.86.4a = 5.66.3a (F27); 5.79.7b = 4.55.9a; 5.82.3b = 7.66.4c; 5.86.2c = 7.15.2a; 5.81.1 = SVU 2.4 | character for character, but for the punctuation at the line end |
+| 5.79.6a | `שימי בהם כבוד בעל־גיבורים,` | 4.32.12c in the feminine (Dawn): the one repeated-line difference |
+| **5.78.1–3c** | `כשני אווזים עוּפוּ הנה, אל הסחוטים!` | the §5.11 draft, imperative vocalized |
+| 5.78.4d *śáṃtamena* | `המאושרת ביותר` | of the falcon's speed (Geldner, Grassmann); Jamison's "(help)" in the note |
+| 5.78.5a, 6d | `הִפָּעֵר, אדון־היער` / `את העץ מכופפים יחד, וגם לרווחה` | *ví* √*hā*; *sáṃ ca ví ca* is both ways (Geldner), not "shattered" (Griffith) |
+| **5.78.7–8** | `כך ירטוט עוברך` / `רֵד יחד עם השִּׁלְיָה!` | BAU 6.4.23 where the words agree; there *vāyu* and one long line, 7d is missing, and "come down" is 3 sg. (notes) |
+| **5.79.1–10e**, **1–3d** | `טובת־הלידה, נדיבת־הסוסים!` / `אצל סַטְיַשְׁרַוַס בן וַיְיָה,` | the §5.11 drafts, unchanged |
+| 5.79.5 | `נראות (לך) לנתינת־שפע, / אף הקיפו, חפצות, / נותנות …` | *dádataḥ* nominative (Geldner, Renou); Jamison's accusative in the note |
+| 5.80.6b *ápsas* | `*מזרימה מטה את החזה (?)*` | Geldner's breast; Grassmann's veil, Griffith's forehead in the note |
+| 5.81.1b *vipaścítaḥ* | `מבין־ההשראה` | genitive, as SVU 2.4 (Zurich, Renou), against Geldner and Jamison (the poets) |
+| 5.81.3c–d | `– הוא אֵטַשָׁה –` | a parenthesis; Jamison's split of the two objects in the note |
+| 5.82.1d *túra* | `*הגובר (?)*` | not settled |
+| 5.82.4b *sāvīḥ* | `תאיץ` | a wish (Geldner); Jamison: recent past |
+| 5.82.4c, 5b | `הָאֵץ הלאה` | the use of these verses in later rite is **not** said: no source on disk says it |
+| 5.83.7–8 | `הנאד המותר, הפונה מטה` / `החבית … שְׁאַב מעלה, צוֹק מטה` | *dŕ̥ti*, *kóśa* as in 7.101–103 |
+| 5.83.10b *ákar* | `עשית` | 2 sg. with the stanza, **against Zurich's** 3 sg. |
+| 5.84.2 | `(את) הנודדת לרווחה` / `*המעביר (?)*` | Jamison reads a "wobbler" and a riddle: note only |
+| 5.84.3cd | `כאשר ברקי עננך, / גשמי השמים, ממטירים` | one verb for both (Jamison); Geldner supplies "flash" |
+| **5.85.2** | seven pairs, `שם` only in 2d | 2a has its own verb (`פרש`), six pairs hang on 2d (Geldner, Renou, Jamison) |
+| **5.85.4b** | `כאשר וַרוּנָה חפץ בנחלב – אז, אכן!` | *ā́d ít* as a whole, cut-off clause (Jamison) |
+| **5.85.4d, 7d, 8c** √*śrath* | `מַתִּירִים (עצמם)` / `הַתֵּר` / `מוּתָּרִים` | one root three times; 4d is middle |
+| 5.85.5c–d | `במידה … מדד` | *mā́na*, √*mā* |
+| 5.85.8a | `מה ש(רימינו), כמו שהמהמרים רימו במשחק` | the Sanskrit's frame ("we") is not said: added in brackets |
+| 5.85.8b | `או מה שאכן אמת, וגם מה שאין אנו יודעים` | two clauses (Renou's syntax); "whether we know it or not" (Geldner, Jamison) in the note |
+| 5.86.3cd | italics, `(?)` | opaque also to Jamison; `(בבקשת)` from 4a |
+| **5.87.1–9b** *evayā́marut* | `המַרוּטִים הולכי־המסלול!` | **confirmed by Jamison's V.87**: an exclamation with no syntax, about the Maruts, built on 5.41.16; one string in all nine, after a dash. Geldner's nominal sentence about Viṣṇu in the note |
+| 5.87.1b *girijā́* | `יליד ההר` | Viṣṇu (Geldner, Jamison), not the thoughts (Grassmann, Renou) |
+| 5.87.1d, 3c, 7e | `*שחיפושו מזהיר (?)*`, `הזריז`, `*שעוונם … נפלא (?)*` | rare words, literal; the proposals in the notes |
+| 5.87.8c | `של וִישְׁנוּ הגדול, (אתם) שווי־הכעס` | Viṣṇu's men (Geldner); Oldenberg's "with Viṣṇu" in the note |
+
+### Open decisions for the user
+- 5.85.8b: "what is true and what we do not know", or "whether we know it or not".
+- 5.85.4d: the heroes loosen themselves, or the clouds.
+
+### The text on its own terms
+- Birth runs through 5.78: a woman's cry, a tree told to open like a womb, and then the charm itself; the child moves like wind, wood and sea.
+- Dawn may outstay her hour, and the sun would then scorch her like a thief (5.79.9).
+- She is a woman who knows her own body and stands up to be seen (5.80.5).
+- A god is his root: Savitṛ, the Impeller, is asked to impel things toward us and away from us (5.82.4–5).
+- The storm is also a judge: it strikes trees, demons and evil-doers with one verb, and the guiltless runs too (5.83.2). The hymn thanks it and asks it to stop (5.83.10).
+- Varuṇa's wonders are a surveyor's (the sun as his measure) and a riddle (the sea that does not fill). **The end asks for loosening, not more:** the hymn has no word for confessing or forgiving, and neither has our apparatus.
+
+### Key parallels
+Shared motifs of cultures that never met: called from the lowest pit, Lam 3:55 (5.78.4a); drawn from the belly, Ps 22:10 (5.78.9c); the laws of heaven, Job 38:33 (5.80.4c); the wicked shaken out at dawn, Job 38:13 (5.80.5c); new every morning, Lam 3:23 (5.80.6d); waters by measure, Job 28:25 (5.81.3d);
+rule over all, Ps 103:19 (5.81.5c); a law not passed, Ps 148:6 (5.82.2c); the keeper who does not sleep, Ps 121:4 (5.82.8b); rain that makes the earth bear, Isa 55:10 (5.83.1d); winds as messengers, Ps 104:4 (5.83.3b); thunder as a roar, Job 37:4 (5.83.3c); the waterskins of heaven, Job 38:37 (5.83.7c); the rain held back, Gen 8:2 (5.83.10a);
+the earth not to be moved, Ps 104:5 (5.84.3a); lightnings for the rain, Ps 135:7 (5.84.3d); the earth beaten out, Isa 42:5 (5.85.1d); water bound in clouds, Job 26:8 (5.85.3b); heaven covered with clouds, Ps 147:8 (5.85.4c); **who measured, Isa 40:12 and Job 38:5 (5.85.5d); the sea is not full, Qoh 1:7 (5.85.6d)**;
+near to those who call, Ps 145:18 (5.86.4d); lightning out of the fire, Ezek 1:13 (5.87.3d); he comes out of his place, Mic 1:3 (5.87.4a); greatness without end, Ps 145:3 (5.87.6a).
+Divergences: the sea out of the womb, Job 38:8 (5.78.8b); counting the months, Job 39:2 (5.78.9a); commanding the morning, Job 38:12 (5.79.9b); the sun risen on the thief, Exod 22:2 (5.79.9c); a lamp to my feet, Ps 119:105 (5.80.2b); like the dawn, Song 6:10 (5.80.6b); wrapped in light, Ps 104:2 (5.81.2a);
+frightened with dreams, Job 7:14 (5.82.4c); breaking cedars, Ps 29:5 (5.83.2a); has the rain a father, Job 38:28 (5.83.6d); valleys and hills, Isa 40:4 (5.83.7d); rain on the desert, Job 38:26 (5.83.10b); the earth hung on nothing, Job 26:7 (5.84.1b); undo the bands, Isa 58:6 (5.85.7d); hidden errors, Ps 19:13 (5.85.8b);
+years without end, Ps 102:28 (5.86.5a); the earth quaked, Ps 68:9 (5.87.7c). Jonah and Ps 51, 130 were weighed and left out.
+
+### Proposals for the shared renderings
+- **Formulas for §8:** 5.78.1–3c; 5.79.1–10e; 5.79.1–3d; 5.87.1–9b (the end of the line). F26, F26b, F27 are now copied.
+- **Names (by hand):** Sunītha `סוּנִיטְהָה`, Śaucadratha `בן שׁוּצַ'דְרַתְהָה`, Vāyya `בן וַיְיָה`; Aryaman's and Mitra's man `איש־אַרְיַמַן`, `איש־מִיטְרָה`.
+- **New words, 5.78–82:** *hariṇá* `צבי`; *r̥bī́sa* `נקיק`; *ákṣata* `בלי פגע`; *dáśamāsya* `בן עשרת החודשים`; *ābharádvasu* `מביא־הטוב`; *dā́manvant* `בעל־מתנות`; *surātí* `טוב־ההענקה`; *maghátti* `נתינת־שפע`; *gavyá* `של פרות`; *dyutádyāman* `זוהר־המסע`; *aruṇápsu* `אדום־המראה`; *br̥hadrathá* `שמרכבתו רמה`;
+  *áprāyu* `שאינו סר`; *vyènī* `מגוונת`; *ubhayátas* `משני הצדדים`; *sarvadhā́tama* `המעמיד הכל ביותר`; *duṣvápnya* `חלום רע`; *satyásava* `שהאצתו אמת`.
+- **New words, 5.83–87:** *vŕ̥ṣṇyāvant* `בעל כוח־הפר`; *káśā* `שוט`; *stanátha*, *stanayitnú* `רעם`; *írā* `מזון`; *nipādá* `עמק`; *suprapāṇá* `שתייה טובה`; *khidrá* `משא`; √*heṣ* `צהל`; *nīcī́nabāra* `שפתחו מטה`; √*rip* `רימה`; *dī́v* `משחק`; *dā́ru* `עץ`; *adábha* `שאין להונותו`; *sukhādí* `טוב־הצמידים`; *suśúkvan* `בוער`;
+  *svávidyut* `שברקו משלו`; *víṣpardhas* `מתחרה`; *vímahas* `רב־הרוממות`; *sthā́raśman* `שמיתריו איתנים`; *vr̥ddháśavas* `שעוצמתו גדלה`; *adveṣás* `בלי שנאה`; *durdhártu* `שקשה לעצור אותו`.
+- **Splits by sense:** *ví* √*hā* `נפער` / *úd* √*hā* `קם`; √*añc* `כופף` / `שאב`; √*kr̥ṣ* `משך` / `חרש`; √*gr̥bhāy* `אחז` (5.83.10a) / `קיבל` (2.28, 3.36, 4.4) / `תפס` (7.104.18b); *smát* `יחד` (5.87.8d) / `וגם`; *ví* √*han* `הכה לגזרים` (5.83.2a) / `הכה לרווחה` (5.85.1c). **Collisions:** *dā́ru*, *vr̥kṣá* `עץ`; *írā* `מזון`.
+
+### Progress log
+- Drafted 5.78 → 5.87, own lines first. This time the ten line files were written in one go (the drafts were ready), then filled hymn by hymn. The word notes were generated from the Zurich tags and re-read one by one; departures from a tag are stated at the word.
+- Pass (a): vocatives and nominatives (5.83.6d, 5.84.1–2, 5.87.6a, 8c). Pass (b), by script both ways: the splits above. Pass (c): imperatives vocalized (`עוּפוּ`, `הִפָּעֵר`, `הָאֵץ`, `מְשׁוֹךְ`).
+- `verify RV5.78-87 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)
