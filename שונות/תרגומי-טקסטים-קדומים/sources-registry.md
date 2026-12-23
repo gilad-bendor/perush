@@ -303,7 +303,15 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 - **Darmesteter 1892** (*Le Zend-Avesta* I, archive.org `lezendavestatrad01darm`: the Yasna with the ritual) and **Reichelt 1911**
   (*Avesta Reader*, `39002003156933.med.yale.edu`: notes and an English glossary): public domain, OCR.
 - **CAB was down** (22 Dec 2026), its dictionary too: the Old Avestan base check did not run on that VM.
-- Wolff 1910 (*Avesta*, German, after Bartholomae; public domain) was not found on archive.org by title.
+- Wolff 1910 (*Avesta*, German, after Bartholomae; public domain) was not found on archive.org by title. **It is on avesta.org** (found 2026-12-23):
+  `yasna/yasna_de.htm` (Y 28–34 and 53 in Bartholomae's version; Y 43–51 missing) and `vendidad/vd_de.htm`; read online, not stored.
+
+**Controls for the CAB-based texts** (Round 10.2, 2026-12-23; report `reports/round-10/run-7--avestan-control-check.md`):
+- **avesta.org, the Vidēvdād**: `https://www.avesta.org/vendidad/vd_tr.pdf` – Peterson's transcription of Geldner 1896, all 22 chapters, **CC BY 4.0**, in the
+  same font encoding as the Yasna; local as `sources/Avesta-org/vendidad_transcription.pdf` / `.txt`. An open base for any later Vidēvdād text.
+- **TITUS, the Vidēvdād**: `avest095.htm`–`avest116.htm` (chapter + 94; Vd 2 = `avest096.htm`, where 2.13 is headed "9" by mistake); the Visperad starts at
+  `avest117.htm`. Local only. TITUS marks with `^` what it takes from Geldner's "Additions and corrections": it is not always his printed page.
+- `האווסטה/control_check.py OA|VD2` compares our lines with both. CAB still refused on 2026-12-23, so the check against CAB itself is still to do.
 
 ### 4.4x Northwest Semitic inscriptions (`מילים-באבן/`; Round 5 run 4, 2026-10-31)
 - **`Compston-1919--Mesha-Stele/`** – Compston 1919 (PD; English Wikisource, proofread): the Mesha stele in square script, `mesha.tsv`, committed. **BASE** of project 1.

@@ -358,3 +358,7 @@ Avesta-org/yasna_transcription.pdf	url	work	https://www.avesta.org/yasna/yasna_t
 Avesta-org/yasna_transcription.txt	pdftotext	work	Avesta-org/yasna_transcription.pdf	pdftotext -layout
 Archive-org--PD-translations/Darmesteter-1892--Le-Zend-Avesta-I_djvu.txt	url	work	https://archive.org/download/lezendavestatrad01darm/lezendavestatrad01darm_djvu.txt	PD OCR text
 Archive-org--PD-translations/Reichelt-1911--Avesta-Reader_djvu.txt	url	work	https://archive.org/download/39002003156933.med.yale.edu/39002003156933.med.yale.edu_djvu.txt	PD OCR text
+# Round 10.2 (the control check of Vd 2)
+Avesta-org/vendidad_transcription.pdf	url	work	https://www.avesta.org/vendidad/vd_tr.pdf	Peterson, the Vendidad after Geldner 1896 (CC BY 4.0); control of Vd 2
+Avesta-org/vendidad_transcription.txt	pdftotext	work	Avesta-org/vendidad_transcription.pdf	pdftotext -layout
+TITUS/avest/avest096.htm	url	work	https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest096.htm	TITUS Avesta, Videvdad 2 (local only)
