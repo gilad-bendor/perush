@@ -85,7 +85,7 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 - WM6.19–21: the feminine "you" is the worm (SEAL's reading of *ši-na* as "tooth", against its lemma "two"); WM5.1–9 likewise the worm; WM5.15–18 is the speaker.
 - WM5.3, 9 *te-li*: one Hebrew, `תעלי`.
 - FH2.29–31 *a-dí-ší-im* = *nadû* "threw to her" (SEAL's lemma *diāšu* "thresh" is wrong; *nadānu* "gave" is possible).
-- FH1: *dalāpu* G `נודדת שנת־`, D `הדיר שינה`; *rubṣu* = `גלליה` (Sumerian *šurim* "dung"), elsewhere `רֵבֶץ`; *šasû* + object `קרא ל־`, elsewhere `צעק`: splits by sense.
+- FH1: *dalāpu* G `ער` (Gilgameš; `נודדת שנת־` would write Gen 31:40), D `הדיר שינה`; *rubṣu* = `גלליה` (Sumerian *šurim* "dung"), elsewhere `רֵבֶץ`; *šasû* + object `קרא ל־`, elsewhere `צעק`: splits by sense.
 
 ### Part 4 (DS, AN), 2026-12-23
 - **Order:** the Hebrew of every text was on disk before its English was opened; the English was then printed in groups of saved texts (DS1–5, 6, 7–9, 10–13; AN1–5, 6–11). One leak: a folder-wide search for *šaššaṭu* printed two
@@ -331,7 +331,7 @@ DS10.14 *wašāru* "sink"; DS14.9 *ḫamāṭu* II for III; AN5.8 *pāru* "hymn"
 4. **A pedigree for a worm:** Anu – sky – earth – stench – mud – fly – worm (WM4), and she is "daughter of Gula", the goddess who kills her. DS12 has the same chain with plants.
 5. **"Until the dead comes to life from the earth"** is a measure of never (WM5.6–9) ↔ Isa 26:19 [divergence].
 6. **Even a goat has a lord:** Enki condemns the goat that keeps him awake, and Šakkan is begged at once not to go to law over her (FH1.15–18).
-7. **The Bible:** wind in the belly and a sealed vessel (GA4 ↔ Job 32:18–19); the shepherd's flying sleep (FH1.6 ↔ Gen 31:40); `בעל דברים` of a lawsuit (FH1.18 ↔ Exod 24:14); "whom shall I send" (GA2.10 ↔ Isa 6:8).
+7. **The Bible:** wind in the belly and a sealed vessel (GA4 ↔ Job 32:18–19); the shepherd's sleepless nights (FH1.6 ↔ Gen 31:40); "words" for a lawsuit (FH1.18 ↔ Exod 24:14); "whom shall I send" (GA2.10 ↔ Isa 6:8).
 8. Worms and stench together (WM4.2–3 ↔ Exod 16:20); the sky's seed in the earth (GA12.v39 ↔ Isa 55:10); `רוח … רעה` (GA9.2' ↔ 1 Sam 16:15); a pot addressed, feminine (FH3 ↔ Ezek 24:6).
 
 ### Part 4 (DS, AN)
@@ -374,6 +374,34 @@ DS10.14 *wašāru* "sink"; DS14.9 *ḫamāṭu* II for III; AN5.8 *pāru* "hymn"
 - **For the lead (not changed):** *ṣerretu* `רסן` here and in DS2, `אפסר` (draft) in the hymns; *kapāru* "wipe" `קינח` (LM2.4) against the hymns' `כיפר`; `הומה` stands for *ḫalālu* (LM6.12) and *šagīmu* (EE1.7, EE3.11'), and *šagīmu* of a lion is `שואג` (SC3.2, AN7.6);
   the theme's title `עין הרע` (in the tool's KEYS) is the later Hebrew phrase, the lines and the rubric have `עין רעה`.
 - `verify` 0 on the four keys and on all twelve; `check_bible_quotes.py` 0.
+
+### R2 (DG, SC, SN, WM, FH)
+- **Pass 0 was blind for all 414 lines** (`<DATA>/KEY--blind.txt`, all five keys on disk before any annotated file, `project.md`, renderings §12.5, `KEY--source.txt` or a tool command that prints our Hebrew was opened). Limits: the task named the weak lines, the brief's §6 names some
+  slips, renderings §12.3 gives the formulas in Hebrew, and the lost lines WM1.13–21 were read as one block. **SEAL's English was opened last:** the pass-1 changes that rest on the Akkadian were applied before it; DG4.8, WM3.9, 10, 14 were changed after it.
+- **`>` lines changed: 26 of 414.** Pass 1 (fidelity) 13: DG4.8, DG6.2, SC4.7, SC6.ii7, SC9.12, SN3.19, WM2.7, WM3.9, WM3.10, WM3.14, FH1.15, FH1.18, FH4.20. Pass 2 (consistency) 3: DG4.1, SN3.6, SN3.7. Pass 3 (the Hebrew) 10: DG5.5, DG5.8, SC3.7, SC4.2, SC4.12, WM5.4,
+  WM6.20, FH1.8, FH2.28, FH5.16'.
+- **Notable changes**
+  1. DG6.2: `שילשת, ונשיכה אתה נושך!` → `*שילשת*, ואת הנושך אתה נושך!`: *nāšikam* is the participle "biter" (*nišku* would be *niškam*); against SEAL's lemma and English ("bitten a bite"), quoted. "You" may then be the plant of DG6.1.
+  2. FH1.15: `העז, במקום לישון, תמות!` → `העז, כמו בשנתה, תמות!`: *kīma* and Sumerian *-gin₇* are "like"; "instead of" is SEAL's marked guess.
+  3. FH1.18: `כבעל דברים` → `לדברים`: no *bēlu* stands on the tablet, and the word made half of the parallel with Exod 24:14 (the parallel of "words" = a lawsuit stays).
+  4. SC6.ii7: `אין לכלוא` → `אינו כלוא`: *lā kali* is a stative, not an infinitive.
+  5. SC9.12: `(אל)` dropped: it came from SEAL's "(to)"; now quoted. SC4.7: `זאת` dropped, not on the tablet.
+  6. WM3.9: `*בגבורה*` → `*בגבריות*`: *mutūtu* is from *mutu* "man, husband"; "bravery" is SEAL's.
+  7. SN3.6–7: `*הסבך*` → `השׁוּפּוּ`, transcribed: *šuppu* is only "a topographical term", and `סבך` is *ṣuṣû*'s (FH4.20).
+  8. DG4.1: `מהיר` → `מהיר מאוד`: *urruḫ* has the same intensive form as *urruk* (DG1.1 `ארוך מאוד`).
+  9. Guesses now starred: DG4.8, SN3.19, WM2.7, WM3.10, WM3.14.
+  10. Imperatives that read as pasts vocalized (`אִמְרוּ`, `הַכְנִיסוּ`), and words that read as others: `לְבֵנָה` (beside the moon god), `האוֹרַח` ("the guest"), `הִשְׁחַרְתְּ` and `אַתְּ` (feminine: the worm), `רָעֲתָה` ("her evil"), `הוא רעה` ("evil nights"), `עַיִר` ("city").
+  11. SEAL credited in **תרגומים** where the line follows it: WM2.7, 12; WM3.10, 12, 14; WM5.1–4, 6; WM6.19–21; FH2.29; FH3.7; FH5.17'–18'.
+  12. Parsing only: DG6.15 *ṣamādu* G (was D); WM1.9 preterite (was perfect); WM2.2 Št; SC2.21' the stem is open (a D precative would begin with *lu-*); FH3.3, 6 *mala* + genitive "as much as" beside SEAL's *malû* (`מלוא` holds both).
+  13. Notes and intros cut to what the lines carry: DG1 ("the wound is pregnant"), DG5 ("the fastest thing", "far lands"), SC4 (the god as a model for man), SC5.2 and SC10.9 (scorpions hiding under brick moulds), SC8 (the scorpion's mistake; the recipe of *mersu*),
+      SN3 (a primeval snake, gods who built it), FH4 ("goddess of fish"), the clean intros of DG, SC, SN, WM, FH. The reserved `אלוהיו` replaced by `אֵלוֹ` in SC.
+  14. DG4.11 `לך לך` has its tagged parallel (Gen 12:1), so that the echo is declared.
+- **Kept after the blind reading** (my reading differed, ours is as good or better): SC6.ii26 `חיה אַתְּ` (*-āti* is feminine; I had missed it); WM3.9 the dogs, plural; SC1.7–10 (the water: SEAL's division); WM5.6 `*יום*`; SN3.2 `*טהור הַ־מֶה*` (or "in front"); SN3.5 `*מחיה*` (or "rain").
+- **The addressees:** feminine "you" is the worm in WM5.1–9 and WM6.20–21, the crawling thing in WM2.8, 11, the pot in FH3; WM2.2 addresses a masculine *askuppum* in the feminine, as written; WM2.9–10 are masculine; the fly (WM1) is masculine.
+- **This overrides merged words** (Part 3's "Proposals"): *kīma* + infinitive `כמו ב־` → `כמו`; *awātu* pl. "lawsuit" `בעל דברים` → `דברים` (also Part 3's key finding 7); *mutūtu* `*גבורה*` → `*גבריות*`.
+- **Open points:** DG6.2–4 (plant or dog); SC3.8–10, 26, 28; SC4.1–3, 10; SC9.14–15; SN3.1–4, 10–13, 19–20; WM2.12; WM3.10, 14 (*i-di-a-am* may be an imperative, "throw to me"); WM5.2, 4; FH2.28 (Gtn?); FH2.29–31 *a-dí-ší-im* "threw to her" or "gave her", equally possible; FH3.7, 12; FH4.27; FH5.16'–18'.
+- **For the lead (not changed):** `אמרו:` (*qibiā-ma*) in GA1.iii19 and DS5.9 reads as a past and could be vocalized as here; `נודדת שנת־` for *dalāpu* G (FH1.6–7) is the idiom of Gen 31:40: tagged, but the line itself makes the echo; *damqu* has three words by sense (`נאה`, DG6.16 `יפה ל־`, WM6.21 `לטובה`).
+- `verify` 0 on the five keys; `check_bible_quotes.py` 0.
 
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
