@@ -14,8 +14,7 @@
 ## Part 1 (INC 1–274)
 
 **Progress.** All 233 entries drafted, with header, 19 section headings and the intro (T3, 2026-12-23). ETCSL's English read after our own reading, section by section. Three passes: every `>` line against its source
-(brackets, negations, pronouns); consistency by script (each `>` line against the Hebrew of its own **פירוק**, 0 differences; the refrain, 203–208 and the repeated half-lines); the Hebrew read through. The notes were checked for reserved words, quotations and cross-references, not reread whole:
-the reviewer should read them.
+(brackets, negations, pronouns); consistency by script (each `>` line against the Hebrew of its own **פירוק**, 0 differences; the refrain, 203–208 and the repeated half-lines); the Hebrew read through. The notes were reread whole in Part 3.
 Quote checker: 0. `verify`: 0 (the two gate bugs below are fixed).
 
 **Gate bugs**
@@ -67,7 +66,7 @@ Quote checker: 0. `verify`: 0 (the two gate bugs below are fixed).
 
 **Progress.** Hymns 1–21 (Eridug to Iri-kug), 271 entries, with the header and 21 headings (T3, 2026-12-23). All 42 hymns were read first; ETCSL's English after our own reading. Passes: every `>` line against its source; by script,
 each line against the Hebrew of its own **פירוק** and the **פירוק** forms against the source line (0 differences), the refrain and the count lines (generated from one string, brackets by copy); the notes reread for reserved words and claims.
-Quote checker: 0. `verify`: 6, one gate bug. The intro file waits for the second half.
+Quote checker: 0. `verify`: 6, one gate bug. The intro was written with the second half.
 
 **Gate bug**
 - 46, 85, 99, 208, 228, 270 (the goddesses; 238 escapes because its verb is bracketed): the refrain's regex has `מושב שם(ה)?`, with a final mem, which can never match `שמה`. It should be `מושב (שם|שמה)`.
@@ -103,6 +102,74 @@ Quote checker: 0. `verify`: 6, one gate bug. The intro file waits for the second
 - *119–134:* the scribe himself marks Šulgi's hymn as an "addition" (an Akkadian word). So the collection went on growing some two centuries after Enheduana, and its copyists knew old from new; the line neither proves nor disproves her part in the rest. In hymn 8 (108–109) *nam-en* and the *ĝipar* are her office and her dwelling; no person is named.
 - *The Bible,* few and all of the genre: 1 ↔ Ps 78:69; 18 ↔ Gen 11:4 [divergence]; 23 ↔ Ps 132:13 [divergence: one place, against one house after another]; 24 ↔ Ps 87:6 [divergence: a list of cities in a song, counted; no claim of a link]; 53 ↔ Num 5:19; 171 ↔ Ps 24:7; 188 ↔ Gen 28:17; 201 ↔ Exod 25:37 (seven fires "raised");
   252 ↔ Ps 122:5; 180 Kutha ↔ 2 Kgs 17:24 [cognate]. Ps 48 and 84 were checked: no contact beyond the genre.
+
+## Part 3 (TH 272–545)
+
+**Progress.** Hymns 22–42 (Sirara to Ereš), 266 entries, 21 headings, the header brought up to date, and `translation--intro-TH.rtl.md` for the whole cycle (T3, 2026-12-23). ETCSL's English of 272–545 was read after the lemmas and before the last wording. Passes: every `>` line against its source;
+by script, each line against the Hebrew of its own **פירוק** and the **פירוק** forms against the source line, and all 537 source lines against the skeleton (0 differences); the lines read through as one text, and the notes reread. INC's notes were reread whole: two slips corrected (84, 160).
+Quote checker: 0. `verify INC`: 0. `verify TH`: 3, all gate bugs.
+
+**Gate bugs**
+- 332 `שַׁד השמים` (*ubur an-na*, "the teat of heaven"): the demon gate reads `שד`; it should be licensed by *ubur*.
+- 462, 463 `מֶסְלַם` (Meslam): read as the prefix מ + `סל` ("basket"); exclude the name.
+
+**The counts** (script, all 42). 39 numbers equal the lines above them; two of these are themselves restored (hymns 1, 23), and one is marked uncertain (hymn 40, `12?`). Hymn 24 does not fit: the scribe wrote 7, and there are 8 lines (294–301).
+Hymns 28 and 32 prove nothing: their whole count lines are restored. Hymn 42's 14 are 529–542, so 543–544 stand outside the hymn, as lines of a colophon.
+
+| Hymn | Lines | Temple | God | City | Count |
+|---|---|---|---|---|---|
+| 22 | 272–282 | the house of Sirara | Nanše | Sirara | 10 |
+| 23 | 283–293 | E-ab-šaga-la | Ninmarki (286 Ninĝagia) | Gu-aba | [10] |
+| 24 | 294–302 | the house of Kinirša | Dumuzid-abzu (a goddess) | Kinirša | 7 (8 lines) |
+| 25 | 303–314 | E-bur-sigsig, E-maḫ | Šara | Umma | 11 |
+| 26 | 315–327 | E-šerzi-guru | Inana | Zabalam | 12 |
+| 27 | 328–351 | the house of Karkara | Iškur | Karkara | 23 |
+| 28 | 352–362 | lost | lost | lost | [10] |
+| 29 | 363–378 | E-maḫ, E-suga | Ašgi (375); Ninḫursaĝa in the count | Adab | 15 |
+| 30 | 379–395 | the house of Isin | Ninisina | Isin | 16 |
+| 31 | 396–406 | Kun-satu | Numušda | Kazallu | 10 |
+| 32 | 407–415 | E-igi-kalama | Lugal-Marda (restored) | Marda (restored) | [8] |
+| 33 | 416–424 | E-dim-gal-kalama | Ištaran | Dēr | 8 |
+| 34 | 425–447 | E-sikil | Ninazu | Ešnunna | 22 |
+| 35 | 448–456 | E-dub | Zababa | Kiš | 8 |
+| 36 | 457–467 | E-ĝiškešda-kalama, Meslam | Nergal | Kutha | 10 |
+| 37 | 468–478 | E-ab-lua | Suen | Urum | 10 |
+| 38 | 479–493 | E-nun-ana, E-babbar | Utu | Sippar | 14 |
+| 39 | 494–506 | E-ḫursaĝ | Ninḫursaĝa (500 Nintur) | *ḪI.ZA* (unread) | 12 |
+| 40 | 507–519 | the house of Ulmaš | Inana | Ulmaš | 12? |
+| 41 | 520–528 | the house of Agade | Ilaba (*{d}a-ba₄*) | Agade | 8 |
+| 42 | 529–545 | E-zagin | Nisaba | Ereš | 14 |
+
+**Open decisions**
+27. 543 *lu₂ dub zu₂ keše₂-da*: `קושרת הלוח`. *zu₂ keše₂* is to tie together (a girdle, a troop, a bond); it claims gathering, not composing. *lu₂* is genderless; the feminine is ours, from the name.
+28. 544: a negation. *na-* + *ḫamṭu* is affirmative by default, but *na-me lu₂* "any man" needs the negative, and so does the boast. "Before" (ETCSL) is not written. "My king" is unnamed: Sargon, a later king, or the scribe's own; the note says so.
+29. 471 *e₂ lugal-ĝu₁₀*: the only "my" inside the hymns; `בית! מלכי, …`, addressed to the house or to Suen.
+30. 319, 391 *kurku₂-a ad … pad₃*: `*קול מצאה*` (as *ad pad₃* in Šulgi B 171); no subject is written.
+31. 390 *ubur 7 si sa₂-sa₂*: `שבעה שדיים מיישרת`; ETCSL's "flow" is an interpretation.
+32. 303 *sug₂-ga*, a plural verb: taken of the bowls in the temple's name, as in 248.
+33. 329, 432 *galam e₃*: `*בתחכום* הוציא / יצא` in both; ETCSL "clear as day" and "towering".
+34. 373: ETCSL's "As in Keš" and "your priests" are not in the line.
+35. 374, 430 *du₈*: `*משטח*`.
+36. 459 *ni₂ te-en-te-en*: `מצטננת` (as 429), against ETCSL's "terrifying".
+37. 488 *uru₂*: `*שיטפון*` with ETCSL; "city" is possible (255, 437).
+38. 510 *du₇-du₇*: `*הנוגחת ונוגחת*` (the signs of 508); ETCSL's lemma is "to circle".
+39. 495, 505, 506 *ḪI.ZA{ki}*: `העיר …?`; an alternative is `[עיר ששמה לא נקרא]` (`renderings.md` §1).
+40. 286 / 291 Ninĝagia and Ninmarki, 375 / 378 Ašgi and Ninḫursaĝa: two names in one hymn; reported, not explained.
+41. 361, 414: the god's gender is lost; the masculine refrain is a default.
+
+**Proposals for the corpus renderings**
+- *kurku₂-a ad mi-ni-in-pad₃* `במשאלה *קול מצאה*` (319, 391); *gurun-na sig₇-ga* `בתנובה רענן` (199, 494); *galam kad₅* `*בתחכום קשור*` (380, 461); *nin-bi-ra tum₂-ma* `היאה לגבירתו` (294, 367); *ki us₂-sa* `נשען ארצה` (408, 453); *an-ne₂ ki ĝar-ra* `אשר אַן ייסד` (352, 379).
+- *aĝrig* (f.) `סוכנת`; *enkud* `גובה`; *ku₃-ĝal₂* `מפקח התעלות`; *su-lim* `הוד`; *muš-ĝiri₂* `נחש־הפגיון`; *ĝiš-ḫe₂* `כיפת (השמים)`; *saĝ-kul* `בריח`; *mas-su* `מנהיג`; *šita₂* `מַפֵּץ`; *kar* `רציף`; *ki-sa₂* `תשתית בנויה`; *šag₄-zu* (a title) `מיילדת`; *a₂-kar₂* `כלי־נשק`; *gu₂-da la₂* `חיבק`; *zu₂ keše₂* (a tablet) `קשר`.
+
+**Key findings**
+- *Ninazu, one god with two faces.* At Enegir (179–186) he is Ereškigal's son and plays an instrument by the pipe that gives the dead to drink; at Ešnunna (425–447) he is the son of Enlil and Ninlil, twenty-two lines of war. The collection sets them side by side and does not reconcile them.
+- *The house and the god take turns.* At Ešnunna the warrior first cools himself and eats at home (429–430), and only then come the storm and the net. At Kiš the house fights by itself, right hand and left (452), before the god is named.
+- *Two gates of the sun.* Utu judges "where the sun rises" (489); Nergal rules Ud-šuš, "sunset" (464). When Utu lies down the people lie down (482–483): a whole day in two short lines.
+- *504 šag₄-zu:* "midwife" is written like "your inside" (495): the house whose inside is plenty belongs to her who knows the inside. Birth and coronation are one act in her dark room (501–503); no king is named.
+- *Isin and Agade share a goddess's titles.* Both ladies are *nu-gig* and hold the Niĝin-ĝar; one straightens seven teats (390), the other seven maces (514), with the same verb.
+- *Agade, Sargon's capital,* has two hymns, all war; in what is preserved they name neither a king nor Enheduana.
+- *NAĜA,* the soap plant, is the sign that writes both Nisaba and Ereš, and the last hymn plays on it (532, 540); the goddess of writing is born of the reed one writes with (540).
+- *The Bible,* few: 279 ↔ Ps 104:26 [divergence]; 330 ↔ Hab 3:5 [divergence]; 347 ↔ Job 38:25; 465 ↔ 2 Kgs 17:30 [cognate]; 481 ↔ Jer 23:24, almost the same words; 482 ↔ Ps 121:4 [divergence: there the keeper does not sleep]; 483 ↔ Ps 104:22; 501 ↔ Ps 139:15; 541 ↔ Job 38:5; 544 ↔ Qoh 1:10 [divergence]. No Zion psalm.
 
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
