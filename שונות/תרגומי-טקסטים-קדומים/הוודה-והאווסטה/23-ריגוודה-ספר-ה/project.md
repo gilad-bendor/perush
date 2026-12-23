@@ -444,5 +444,87 @@ Where this table differs from the sections above, it replaces them.
 **For the coordinator:** 3 judgment calls: 5.33.2c *yā́ḥ* as a verb, against Zurich; 5.34.6a *cakramāsajá* with Jamison, against all the translators; 5.34.2d *yámat* as a future.
 √*sthā* with a chariot is `עלה על` in 2.12.8c and 2.23.3b, `עמד על` elsewhere: for the final consistency pass.
 
+## RV5.35–5.42 (part 5: Indra; the bull litanies 5.36, 5.40.1–4, the bride 5.37, the twin hymns 5.38–39, the sun pierced with darkness 5.40.5–9, the All-Gods 5.41–42; translator 2, Round 11 run 1)
+
+### Scope
+RV 5.35–5.42, 299 pādas (33 + 24 + 20 + 20 + 21 + 33 + 79 + 69), all drafted, reviewed in three passes, built.
+
+### Sources consulted
+Zurich text and morphology, Grassmann's dictionary. **All 299 lines were formed from the Sanskrit and saved before `tr` (Griffith, Geldner, Grassmann, Elizarenkova; Renou for 5.41–42 only) and
+Jamison's commentary V.35–V.42 were opened.** About 60 lines were then revised, a quarter of them in vocalization only. The comparison changed the sense in 13 places: 5.35.4a, 5.39.2cd, 5.39.3d, 5.39.4d,
+5.41.6c–d, 5.41.7a, 5.41.7c, 5.41.10c, 5.41.12b, 5.41.14a–b, 5.41.15b, 5.42.3c, 5.42.14c. All 152 rank-3 quotations were checked by script against `tr` / Jamison's file / `gra`.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 5.40.1–3c (refrain) | `פר, אִינְדְּרָה, עם הפרים, הורג־וְרִטְרָה ביותר!` | the §5.11 draft without the article: *vr̥ṣan* is a vocative, `פר` as in 7.31.4b, 2.17.8d, 5.33.2b; **fixed string** |
+| 5.42.18 (= 43.17, 76.5, 77.5) | `עם עזרתם החדשה של האַשְׁוִינִים,` / `עם ההנהגה הטובה, מביאת־ההנאה, נתאחד נא!` / `הנה, עושר הובילו אלינו, וגם גיבורים,` / `וגם, בני־אלמוות, את כל המזלות הטובים!` | the draft **revised**: *mayobhúvā supráṇītī* are both instr. sg. fem., a second companion beside *ávasā*; *amr̥tā* is an unaccented **vocative dual** ("you two immortals"), not an adjective of *saúbhagāni*; *sám* √*gam* `התאחד עם` (10.14.8a, 7.81.2d) |
+| 5.42.16cd–17 (= 43.15cd–16a) | `כל אֵל ואֵל קל־קריאה יהיה לי;` / `אל תשים אותנו האם הארץ ברצון רע!` / `ב(מקום) רחב, אֵלִים, בבלי־מעצור, נהיה נא!` | first copies; 17a in the words of 3.1.11a |
+| 5.35.2 | `ארבעה … שלושה … חמישה` | the noun is missing in the source ("aids", Griffith; "peoples", Geldner); nothing added |
+| 5.36.5 | `פר` eight times | *vŕ̥ṣan* alone and in compounds; *váṃsaga* (1c) is another word: `שור־בר (?)` |
+| 5.36.3d *purūvásuḥ* | `(הוא) רב־הטובות` | a nominative: the singer, not the god; a name in Geldner and Griffith |
+| 5.37.3 | nobody is named | the bride: Speech (the common view) or Dawn (Jamison): in the note |
+| 5.37.4c *vr̥trám* | `המחסום` | said of a king's deed (name licence) |
+| 5.38.3c | `שני האֵלִים` | the second god is not named (Geldner, Jamison: Varuṇa) |
+| 5.39.2cd | `כזה נדע נא אותך … שאין לו גבול (?), לתת` | *tásya te … ákūpārasya*: Indra himself, not his gift |
+| 5.39.3ab | `חפצת־נתינה, ראויה־להשגה … מחשבה` | *ditsú*: the mind that wants to give is what is addressed |
+| 5.40.5ab ≈ 9ab | `כאשר אותך, שמש, סְוַרְבְּהָאנוּ / בחושך נקב, בן האַסוּרָה –` / `את השמש אשר, באמת, סְוַרְבְּהָאנוּ / …` | √*vyadh* `נקב`; *āsurá* `בן האַסוּרָה`. **"Eclipse" only in the notes and one footnote, as the commentators' word** |
+| 5.40.5d | `ההוויות הגו (מבט)` | √*dhī*, as 7.33.5b; the translators "looked like" |
+| 5.40.6 | Indra `ריסקת מטה` the wiles; Atri `מצא` the sun | two verbs, two agents. *ápavratena* goes with *támasā* (grammar, Geldner); Jamison refers it to the sun's own deed: note |
+| 5.40.7 | quotation marks; `השקרן … יבלע`; `אתם השניים … (אתה) ווַרוּנָה` | the sun speaks; *drugdháḥ* is the subject; c–d: the "you" is Atri (most), Indra (Jamison): note |
+| 5.40.8cd | `אַטְרִי את עין השמש בשמים שם; / … החביא הלאה` | √*guh* as in 6c: the hider's wiles are hidden |
+| 5.41.1b *dé* | `למתן (?)` | the sentence is broken in the source too |
+| 5.41.5b | `בבקשת העושר, לעזרה, תושם נא ההגות.` | *dhī́ḥ* is the nominative, the middle *dadhīta* has a passive sense |
+| 5.41.6c–d | `(אתם) השואפים (?), משרתי־הסדר – את הפּוּרַמְדְהִיּוֹת.` | masculine nominatives = the priests; *púraṃdhīḥ* accusative (Zurich, Jamison); Griffith joins all to the wives |
+| 5.41.7a *éṣe* | `אני ממהר` | a verb (Griffith, Grassmann, Geldner, Renou, Elizarenkova, Jamison; 1.186.4), **against Zurich's locative**, which holds in 5b, 8d |
+| 5.41.12cd, 13cd | literal, with `(?)` | Geldner leaves dots in 12d; in 13c Jamison reads *ca ná* "and like (birds)" |
+| 5.41.15a, 17de | `מונחת הזקנה`; `אף את הזקנה שלי תזלול נא האֲבַדּוֹן` | old age is a gift in 15, given up in 17; Jamison reads 17e as a fear ("otherwise"): note; not smoothed |
+| 5.41.16b | `להולכי־המסלול, המַרוּטִים, באמירה־אליהם,` | see Proposals |
+| 5.42.3c *hitā́ni* | `מונחות` | √*dhā* (Geldner, Renou), **against Zurich's √*hi*** |
+| 5.42.5b | `מנצחי וְרִטְרָה, (מנצחי) ההון` | plural *saṃjítaḥ* kept; the others supply "slayer of" |
+| 5.42.9–10 | `הסר מן השמש!`; `ריקים יעשה את חשקיו, אחרי שהזיע` | no √*śap*, so no ארר and no curse word, in the note either |
+| 5.42.13cd | `תאוותן, בבטני הבת / צורות מפר` | plain; Tvaṣṭar named only in the note |
+| 5.42.14c *íyarti* | `מניע … את שתי המחצות` | transitive as elsewhere (Jamison); Geldner, Renou: "moves forward" |
+
+### Open decisions for the user
+- 5.41.17e: whether the poet asks Nirr̥ti to take his old age, or fears it. The Hebrew keeps the wish of the optative.
+- *kīrín* (5.40.8b) stays `מזמר`, as 5.4.10a; "humble, bare" (Geldner) in the note. It belongs to the open *kīrí* question of part 1.
+
+### Progress log
+- Drafted 5.35 → 5.42, own lines first. Pass (a): 5.35.6c, 5.39.4ab (accusatives that read as addresses), 5.38.2a, 5.42.18d. Pass (b), by script both ways: no split left unrecorded.
+  Pass (c): imperatives that read as a past vocalized (`הָבִיאוּ`, `עֲשׂוּ`, `שַׁבֵּחַ`, `זְבַח`, `עִזְרוּ`), `שָׂמִים` "they set" against `שמים` "sky"; the intros of 5.36, 5.40, 5.42.
+- `verify RV5.35-42 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- A riddle can be as short as a stanza: four epithets, and only the last word says "chariot" (5.35.7).
+- The poet's fear has a name, and it is poverty; the same word can be heard as "lack of thought" (5.36.3).
+- The god is asked to give with both hands (5.36.4, 5.39.1), and to choose the gift by his own judgment (5.39.2).
+- Saying "let us press for Indra" is itself the merit: the dawns come for the man who says it (5.37.1).
+- Darkness is a weapon that pierces. The sun is lost, not dead: it is *found*, with words, by a priest, and then set in place (5.40.5–9). The sun can be afraid, and says so.
+- The story is a family's title: "for others could not" (5.40.9).
+- Gods and men exchange with one verb: men "bring" a thought, gods "bring" wealth (5.41.3, 5).
+- How to speak to gods is asked in the middle of speaking to them (5.41.11, 16).
+- Trees are the mountains' hair (5.41.11). Old age is a deposit laid down at each step (5.41.15).
+- Wealth is found with those who give it away; who enjoys the song and does not pay loses his goods and the sun (5.42.8–9).
+
+### Key parallels
+Shared motifs of cultures that never met: the sun darkened, Amos 8:9, and set in the sky, Gen 1:17, both divergences (5.40.5b, 8c; the darkness in the legend of Sargon, CH.60–64); wages withheld, Jer 22:13 (5.42.9a);
+deprived of the sun, Ps 58:9 (5.42.9d); none before and none after, 1 Kgs 3:12 (5.42.6d); old age secured by a deity, Isa 46:4 (5.41.15a); the thirst, Ps 42:2, a divergence: here the god thirsts (5.36.1c);
+the shepherd, Ps 23:1 (5.38.5c); the wounder who heals, Job 5:18 (5.42.11a). Inside the corpus: 7.76.4c, the fathers "found the hidden light", with the verbs of 5.40.6 and 9.
+
+### Proposals for the shared renderings
+- **5.87's cry *evayā́marut*:** 5.41.16b is `הולכי־המסלול, המַרוּטִים`, because *evayā́van* is already `הולך־המסלול` (7.100.2b, 2.34.11a). For 5.87.1–9b I propose `המַרוּטִים הולכי־המסלול!` in place of the draft `נחפזים־בדרכם`.
+- **Formulas:** 5.40.1–3c; 5.42.16cd, 17a, 18a–d (above) for §8; the two rows of §5.11 to be revised accordingly.
+- **Names (by hand):** Śrutaratha `שְׁרוּטַרַתְהָה` (5.36.6d), Kaṇva `קַנְוָה` (5.41.4a), Āptya `אָאפְּטְיָה` (5.41.9c). Svarbhānu as pre-set.
+- **New words:** *vŕ̥ṣantama* `הפר ביותר`; *vŕ̥ṣajūti* `בהמרצת־פר`; *ābhū́* `העומד־ליד`; *svákṣatra* `בעל שלטון משלו`; √*amitray* `נהג כמי שאינו בן־רעות`; *puroyā́van* `הנוסע־בראש`; *dhanvacará* `הנודד־במדבר`; *dakṣiṇít* `בימין`;
+  *vŕ̥ṣaratha* `שמרכבתו פר`; *vŕ̥ṣakratu* `שרצונו פר`; *duvoyā́* `בפאר`; *góṣakhi* `שחברותיו פרות`; *satvaná* `אביר`; *mehánā* `בזרם`; *ketasáp* `המשרת את הכוונה`; *sugopā́* (of men) `בעל רועה טוב`; *ubhayāhastí* `בשתי הידיים`; *ditsú* `חפץ־נתינה`;
+  *ákūpāra* `שאין לו גבול (?)`; *ákṣetravid* `שאינו יודע את השדה`; √*muh* `התבלבל`; *ápavrata* `נוגד־התקנה`; *irasyā́* `קנאה`; *éṣa* `בקשה`; *rathayúj* `רותם־המרכבה`; *poṣyā́vant* `בעל־השגשוג`; *svaítu* `ההולך מעצמו`;
+  *vr̥kṣákeśa* `שעצים שערו`; *candrā́gra* `שהבהיר בראשו`; *áchokti* `אמירה־אליהם`; *práśravas* `שתהילתו בראש`; *upamātiváni* `הזוכה־בפנייה (?)`; *átūrtapanthā* `שלא עברו על דרכו`; *visarmán* `זרימה־לכל־עבר`; *sviṣú*, *sudhánvan* `טוב־חץ`, `טוב־קשת`; *udanimánt*, *abdimánt* `בעל־מים`, `בעל־עננים`.
+- **Recorded splits:** *sayā́van* `הנוסע־יחד` (5.35.7c, paired with *puroyā́van*) / `המתלווה` (7.31.8b); *túj* `ולד (?)` (5.41.9a) / `נדחק קדימה` (4.1.3f); √*vip* `רעד` of a wheel (5.36.3a) / `הלהיב`; *páti* `בעל` of a husband (5.37.3a).
+  **Recorded collisions:** *jarā́*, *jarás*, *jarimán* `זקנה`; *satvaná* and *sátvan* `אביר`; √*vip* and √*rej* `רעד`.
+
+### Lessons for the guidelines
+- An accent can decide a "look for": *amr̥tā* without accent is a vocative, so the pre-set adjective was wrong.
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)
