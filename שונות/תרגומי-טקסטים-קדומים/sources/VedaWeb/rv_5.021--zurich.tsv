@@ -1,0 +1,20 @@
+# Rigveda 5.21 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	manuṣvát tvā ní dhīmahi	`manuṣvát` – manuṣvát (invariable) ‖ `tvā` – tvám (pronoun; ACC.SG) ‖ `ní` – ní (invariable; LP) ‖ `dhīmahi` – √dhā- 1 (root; PL.1.OPT.AOR.MED)
+1b	manuṣvát sám idhīmahi	`manuṣvát` – manuṣvát (invariable) ‖ `sám` – sám (invariable; LP) ‖ `idhīmahi` – √idh- 1 (root; PL.1.OPT.AOR.MED)
+1c	ágne manuṣvád aṅgiro	`ágne` – agní- (nominal stem; VOC.M.SG) ‖ `manuṣvát` – manuṣvát (invariable) ‖ `aṅgiraḥ` – áṅgiras- (nominal stem; VOC.M.SG)
+1d	devā́n devayaté yaja	`devā́n` – devá- (nominal stem; ACC.M.PL) ‖ `devayaté` – √devay- (root; DAT.M.SG.PRS.ACT.PTCP.DEN) ‖ `yaja` – √yaj- (root; SG.2.IMP.PRS.ACT)
+2a	tváṃ hí mā́nuṣe jáne-	`tvám` – tvám (pronoun; NOM.SG) ‖ `hí` – hí (invariable) ‖ `mā́nuṣe` – mā́nuṣa- (nominal stem; LOC.M.SG) ‖ `jáne` – jána- (nominal stem; LOC.M.SG)
+2b	-ágne súprīta idhyáse	`ágne` – agní- (nominal stem; VOC.M.SG) ‖ `súprītaḥ` – súprīta- (nominal stem; NOM.M.SG) ‖ `idhyáse` – √idh- 1 (root; SG.2.IND.PRS.PASS)
+2c	srúcas tvā yanty ānuṣák	`srúcaḥ` – srúc- (nominal stem; NOM.F.PL) ‖ `tvā` – tvám (pronoun; ACC.SG) ‖ `yanti` – √i- 1 (root; PL.3.IND.PRS.ACT) ‖ `ānuṣák` – ānuṣák (invariable)
+2d	sújāta sárpirāsute	`sújāta` – sujātá- (nominal stem; VOC.M.SG) ‖ `sárpirāsute` – sarpírāsuti- (nominal stem; VOC.M.SG)
+3a	tvā́ṃ víśve sajóṣaso	`tvā́m` – tvám (pronoun; ACC.SG) ‖ `víśve` – víśva- (nominal stem; NOM.M.PL) ‖ `sajóṣasaḥ` – sajóṣas- (nominal stem; NOM.M.PL)
+3b	devā́so dūtám akrata	`devā́saḥ` – devá- (nominal stem; NOM.M.PL) ‖ `dūtám` – dūtá- (nominal stem; ACC.M.SG) ‖ `akrata` – √kr̥- (root; PL.3.IND.AOR.MED)
+3c	saparyántas tvā kave	`saparyántaḥ` – √sapary- (root; NOM.M.PL.PRS.ACT.PTCP.DEN) ‖ `tvā` – tvám (pronoun; ACC.SG) ‖ `kave` – kaví- (nominal stem; VOC.M.SG)
+3d	yajñéṣu devám īḷate	`yajñéṣu` – yajñá- (nominal stem; LOC.M.PL) ‖ `devám` – devá- (nominal stem; ACC.M.SG) ‖ `īḷate` – √īḍ- ~ īḷ- (root; PL.3.IND.PRS.MED)
+4a	deváṃ vo devayajyáyā-	`devám` – devá- (nominal stem; ACC.M.SG) ‖ `vaḥ` – tvám (pronoun; PL) ‖ `devayajyáyā` – devayajyā́- (nominal stem; INS.F.SG)
+4b	-agním īḷīta mártyaḥ	`agním` – agní- (nominal stem; ACC.M.SG) ‖ `īḷīta` – √īḍ- ~ īḷ- (root; SG.3.OPT.PRS.MED) ‖ `mártyaḥ` – mártya- (nominal stem; NOM.M.SG)
+4c	sámiddhaḥ śukra dīdihi-	`sámiddhaḥ` – √idh- 1 (root; NOM.M.SG.PTCP-ta.LP) ‖ `śukra` – śukrá- (nominal stem; VOC.M.SG) ‖ `dīdihi` – √dī- 1 (root; SG.2.IMP.PRF.ACT)
+4d	r̥tásya yónim ā́sadaḥ	`r̥tásya` – r̥tá- (nominal stem; GEN.N.SG) ‖ `yónim` – yóni- (nominal stem; ACC.M.SG) ‖ `ā́` – ā́ (invariable; LP) ‖ `asadaḥ` – √sad- (root; SG.2.IND.AOR.ACT)
+4e	sasásya yónim ā́sadaḥ	`sasásya` – sasá- (nominal stem; GEN.M.SG) ‖ `yónim` – yóni- (nominal stem; ACC.M.SG) ‖ `ā́` – ā́ (invariable; LP) ‖ `asadaḥ` – √sad- (root; SG.2.IND.AOR.ACT)

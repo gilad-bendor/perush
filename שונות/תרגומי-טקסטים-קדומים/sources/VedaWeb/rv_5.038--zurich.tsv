@@ -1,0 +1,23 @@
+# Rigveda 5.38 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	uróṣ ṭa indra rā́dhaso	`uróḥ` – urú- (nominal stem; GEN.N.SG) ‖ `te` – tvám (pronoun; GEN.SG) ‖ `indra` – índra- (nominal stem; VOC.M.SG) ‖ `rā́dhasaḥ` – rā́dhas- (nominal stem; GEN.N.SG)
+1b	vibhvī́ rātíḥ śatakrato	`vibhvī́` – vibhú- (nominal stem; NOM.F.SG) ‖ `rātíḥ` – rātí- (nominal stem; NOM.F.SG) ‖ `śatakrato` – śatákratu- (nominal stem; VOC.M.SG)
+1c	ádhā no viśvacarṣaṇe	`ádha +` – ádha (invariable) ‖ `naḥ` – ahám (pronoun; DAT.PL) ‖ `viśvacarṣaṇe` – viśvácarṣaṇi- (nominal stem; VOC.M.SG)
+1d	dyumnā́ sukṣatra maṃhaya	`dyumnā́` – dyumná- (nominal stem; ACC.N.PL) ‖ `sukṣatra` – sukṣatrá- (nominal stem; VOC.M.SG) ‖ `maṃhaya` – √maṃh- (root; SG.2.IMP.PRS.ACT.CAUS)
+2a	yád īm indra śravā́yyam	`yát` – yá- (pronoun; ACC.N.SG) ‖ `īm` – īm (invariable) ‖ `indra` – índra- (nominal stem; VOC.M.SG) ‖ `śravā́yyam` – śravā́yya- (nominal stem; ACC.N.SG.GDV)
+2b	íṣaṃ śaviṣṭha dadhiṣé	`íṣam` – íṣ- (nominal stem; ACC.F.SG) ‖ `śaviṣṭha` – śáviṣṭha- (nominal stem; VOC.M.SG.SUP) ‖ `dadhiṣé` – √dhā- 1 (root; SG.2.IND.PRF.MED)
+2c	paprathé dīrghaśrúttamaṃ	`paprathé` – √prathⁱ- (root; SG.3.IND.PRF.MED) ‖ `dīrghaśrúttamam` – dīrghaśrúttama- (nominal stem; NOM.N.SG.SUP)
+2d	híraṇyavarṇa duṣṭáram	`híraṇyavarṇa` – híraṇyavarṇa- (nominal stem; VOC.M.SG) ‖ `duṣṭáram` – duṣṭára- (nominal stem; NOM.N.SG)
+3a	śúṣmāso yé te adrivo	`śúṣmāsaḥ` – śúṣma- (nominal stem; NOM.M.PL) ‖ `yé` – yá- (pronoun; NOM.M.PL) ‖ `te` – tvám (pronoun; GEN.SG) ‖ `adrivaḥ` – adrivant- (nominal stem; VOC.M.SG)
+3b	mehánā ketasā́paḥ	`mehánā` – mehánā- (nominal stem; INS.F.SG) ‖ `ketasā́paḥ` – ketasáp- (nominal stem; NOM.M.PL)
+3c	ubhā́ devā́v abhíṣṭaye	`ubhā́` – ubhá- (pronoun; NOM.M.DU) ‖ `devaú` – devá- (nominal stem; NOM.M.DU) ‖ `abhíṣṭaye` – abhiṣṭí- ~ abhíṣṭi- (nominal stem; DAT.F.SG)
+3d	diváś ca gmáś ca rājathaḥ	`diváḥ` – dyú- ~ div- (nominal stem; GEN.M.SG) ‖ `ca` – ca (invariable) ‖ `gmáḥ` – kṣám- (nominal stem; GEN.F.SG) ‖ `ca` – ca (invariable) ‖ `rājathaḥ` – √rāj- (root; DU.2.IND.PRS.ACT)
+4a	utó no asyá kásya cid	`utá` – utá (invariable) ‖ `u` – u (invariable) ‖ `naḥ` – ahám (pronoun; DAT.PL) ‖ `asyá` – ayám (pronoun; GEN.M.SG) ‖ `kásya` – ká- (pronoun; GEN.M.SG) ‖ `cit` – cid (invariable)
+4b	dákṣasya táva vr̥trahan	`dákṣasya` – dákṣa- (nominal stem; GEN.M.SG) ‖ `táva` – tvám (pronoun; GEN.SG) ‖ `vr̥trahan` – vr̥trahán- (nominal stem; VOC.M.SG)
+4c	asmábhyaṃ nr̥mṇám ā́ bhara-	`asmábhyam` – ahám (pronoun; DAT.PL) ‖ `nr̥mṇám` – nr̥mṇá- (nominal stem; ACC.N.SG) ‖ `ā́` – ā́ (invariable; LP) ‖ `bhara` – √bhr̥- (root; SG.2.IMP.PRS.ACT)
+4d	-asmábhyaṃ nr̥maṇasyase	`asmábhyam` – ahám (pronoun; DAT.PL) ‖ `nr̥maṇasyase` – √nr̥maṇasy- (root; SG.2.IND.PRS.MED.DEN)
+5a	nū́ ta ābhír abhíṣṭibhis	`nú +` – nú (invariable) ‖ `te` – tvám (pronoun; GEN.SG) ‖ `ābhíḥ` – ayám (pronoun; INS.F.PL) ‖ `abhíṣṭibhiḥ` – abhiṣṭí- ~ abhíṣṭi- (nominal stem; INS.F.PL)
+5b	táva śármañ chatakrato	`táva` – tvám (pronoun; GEN.SG) ‖ `śárman` – śárman- (nominal stem; LOC.N.SG) ‖ `śatakrato` – śatákratu- (nominal stem; VOC.M.SG)
+5c	índra syā́ma sugopā́ḥ	`índra` – índra- (nominal stem; VOC.M.SG) ‖ `syā́ma` – √as- 1 (root; PL.1.OPT.PRS.ACT) ‖ `sugopā́ḥ` – sugopā́- (nominal stem; NOM.M.PL)
+5d	śū́ra syā́ma sugopā́ḥ	`śū́ra` – śū́ra- (nominal stem; VOC.M.SG) ‖ `syā́ma` – √as- 1 (root; PL.1.OPT.PRS.ACT) ‖ `sugopā́ḥ` – sugopā́- (nominal stem; NOM.M.PL)

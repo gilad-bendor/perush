@@ -37,7 +37,9 @@ SECTIONS = [("Genesis", ['בראשית']), ("Exodus", ['שמות']), ("Leviticus
             ("Psalms", ['תהלים']),
             ("Wisdom and the Writings", ['משלי', 'איוב', 'קהלת', 'שיר השירים', 'רות', 'איכה', 'אסתר', 'דניאל', 'עזרא', 'נחמיה',
                                          'דברי הימים א', 'דברי הימים ב'])]
-BOOKRX = '|'.join(b.replace(' ', '[ \\-]') for b in sorted(BOOKS, key=len, reverse=True))
+# plene spellings used in the notes; without them their rows were filed under "no verse"
+ALIAS = {'תהילים': 'תהלים', 'קוהלת': 'קהלת', 'יהושוע': 'יהושע', 'דנייאל': 'דניאל'}
+BOOKRX = '|'.join(b.replace(' ', '[ \\-]') for b in sorted(BOOKS + list(ALIAS), key=len, reverse=True))
 refre = re.compile(r'(%s)[\s\-]+([א-ת]{1,3}):([א-ת]{1,3})' % BOOKRX)
 TAG = re.compile(r'\[(cognate|equivalent|divergence|absent)\]')
 PAIR = re.compile(r'`([^`]*[֑-ׇ][^`]*)`\s*\(((?:%s)[\s\-]+[א-ת]{1,3}:[א-ת]{1,3}[^)]*)\)' % BOOKRX)
@@ -52,6 +54,7 @@ def refs(cell):
     out = []
     for m in refre.finditer(re.sub(r'`[^`]*`', '', cell)):
         b = re.sub(r'\s+', ' ', m.group(1).replace('-', ' '))
+        b = ALIAS.get(b, b)
         if b in BOOKS:
             out.append((b, gem(m.group(2)), gem(m.group(3)), m.group(2), m.group(3)))
     return out

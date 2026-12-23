@@ -84,13 +84,15 @@ P8 = "8-קטהה-אופנישד"
 P9 = "9-ריגוודה-ספר-ב"
 P10 = "10-ריגוודה-ספר-ג"
 P21 = "21-ריגוודה-ספר-ד"
+P23 = "23-ריגוודה-ספר-ה"
 PROJECT_TITLES = {P1: "מזמורי הראשית של הריגוודה", P2: "אינדרה והנחש (ריגוודה א 32)", P3: "המבול ההודו־איראני",
                   P4: "העקדה: שונהשפה, הקרבן המחליף, נצ'יקטס", P5: "יאמה והמתים", P6: "המהמר והצפרדעים",
                   P7: "הריגוודה, ספר ז: ספר בית וסישטהה",
                   P8: "קטהה אופנישד: נצ'יקטס אצל המוות",
                   P9: "הריגוודה, ספר ב: ספר בית גְּרִטְסַמַדָה",
                   P10: "הריגוודה, ספר ג: ספר בית וִישְׁוָמִיטְרָה",
-                  P21: "הריגוודה, ספר ד: ספר וָאמַדֵוָה"}
+                  P21: "הריגוודה, ספר ד: ספר וָאמַדֵוָה",
+                  P23: "הריגוודה, ספר ה: ספר בית אַטְרִי"}
 # a project whose clean translation also embeds a text that lives in another project (Round 7 run 1: RV 7.103, the
 # frogs, moved into the whole Book 7; project 6 keeps its title and embeds it)
 PROJECT_EMBEDS = {P6: ["RV10.34", "RV7.103"],
@@ -188,6 +190,21 @@ assert len(B4_ADDRESSEES) == 58
 for _h in range(1, 59):
     UNITS[f"RV4.{_h}"] = (P21, f"ריגוודה ד {_heb_num(_h)}: {B4_ADDRESSEES[_h - 1]}", "rv", (4, _h))
 B4_KEYS = [f"RV4.{_h}" for _h in range(1, 59)]
+# Rigveda Book 5 whole (Round 11 run 1): the addressees of VedaWeb's TEI (the Anukramaṇī), as fallback headings
+B5_ADDRESSEES = (
+    "אל אגני|אל אגני|אל אגני|אל אגני|שיר האפרי|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|"
+    "אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|"
+    "אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אגני|אל אינדרה|אל אינדרה|"
+    "אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה|אל אינדרה, השמש ואַטְרִי|"
+    "אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|אל כל האלים|"
+    "אל כל האלים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|אל המרוטים|"
+    "המרוטים ושְׁיָאוָואשְׁוָה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל מיטרה ווָרונה|"
+    "אל מיטרה ווָרונה|אל מיטרה ווָרונה|אל האשווינים|אל האשווינים|אל האשווינים|אל האשווינים|אל האשווינים|אל האשווינים|אל השחר|אל השחר|"
+    "אל סויטר|אל סויטר|אל פרג'ניה|אל הארץ|אל ורונה|אל אינדרה ואגני|אל המרוטים").split("|")
+assert len(B5_ADDRESSEES) == 87
+for _h in range(1, 88):
+    UNITS[f"RV5.{_h}"] = (P23, f"ריגוודה ה {_heb_num(_h)}: {B5_ADDRESSEES[_h - 1]}", "rv", (5, _h))
+B5_KEYS = [f"RV5.{_h}" for _h in range(1, 88)]
 # Round 9 run 3: the Aitareya Brāhmaṇa 7–8 whole (DCS; 7.13–18 = AB7, moved here from P4, which embeds it) and the
 # principal Upaniṣads (DCS / GRETIL), each its own project beside the Kaṭha (P8). kind "tsv": (path under ../sources,
 # first section from, to) – a base made by `convert` (convert_dcs, convert_gretil_up)
@@ -249,9 +266,9 @@ BAU_PARTS = {
 for _k, (_t, _a, _b) in BAU_PARTS.items():
     UNITS[_k] = (P22, "בְּרִיהַדָארַנְיַקָה אופנישד " + _t, "tsv", ("GRETIL/gretil_bau.tsv", _a, _b))
 BAU_KEYS = list(BAU_PARTS)
-BOOK_KEYS = {7: B7_KEYS, 2: B2_KEYS, 3: B3_KEYS, 4: B4_KEYS}
+BOOK_KEYS = {7: B7_KEYS, 2: B2_KEYS, 3: B3_KEYS, 4: B4_KEYS, 5: B5_KEYS}
 # the whole-book projects: their name rows "(RV 7)" / "(RV 2)" / "(RV 3)" and the stricter short licences apply to all
-RV_BOOK_PROJECTS = (P7, P9, P10, P21)
+RV_BOOK_PROJECTS = (P7, P9, P10, P21, P23)
 
 
 def expand_keys(ks):
@@ -261,7 +278,7 @@ def expand_keys(ks):
         if k == "BAU":  # the Bṛhadāraṇyaka whole
             out += BAU_KEYS
             continue
-        m = re.fullmatch(r"(?:RV|B)([2347])(?:\.(\d+)-(\d+))?", k)
+        m = re.fullmatch(r"(?:RV|B)([23457])(?:\.(\d+)-(\d+))?", k)
         if m:
             bk = int(m.group(1))
             a, b = (int(m.group(2)), int(m.group(3))) if m.group(2) else (1, len(BOOK_KEYS[bk]))
