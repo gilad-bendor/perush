@@ -241,7 +241,13 @@ for _f, _l in _ADD.items():
         if RESERVED_H[_k] or _l:   # (a "never" row with a licence here becomes a gate: `שרף` "resin", *zāʾu*)
             RESERVED_H[_k] = RESERVED_H[_k] + _l
 for _k in [k for k in RESERVED_H if '(קדוש|' in k]:      # the cognate itself: *qadištu* (wisdom, everyday voices)
-    RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš']
+    RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš|qudduš|qašd|qadd?iš']   # and *quddušu* "holy" (SI2 28)
+# gates tested on eBL's normalized spelling (Round 12 run 5): the row (by a fragment of its regex), its further licences
+for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], }.items():
+    for _k in [k for k in RESERVED_H if _f in k]:
+        RESERVED_H[_k] = RESERVED_H[_k] + _l
+for _k in [k for k in RESERVED_H if '(אוב|אובות' in k]:      # `כאוב` "in pain" is not כ + אוב
+    RESERVED_H[B + r'(?!ו?ה?כאוב)' + _k[len(B):]] = RESERVED_H.pop(_k)
 for _k in KEYS:
     kt.RESERVED[_k] = RESERVED_H
 
