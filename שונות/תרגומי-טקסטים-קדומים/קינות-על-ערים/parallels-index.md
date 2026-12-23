@@ -34,7 +34,7 @@ Written by the corpus coordinator (2026-10-20) from the five per-file indexes an
 
 ### Round 12 run 2 (2026-12-23): the Laments for Nibru (LNI) and Eridug (LER)
 19. **The question without an answer.** LNI 74 asks what the house did, and nobody replies; no sin is named, and the lord who destroyed it is not named for 133 lines. Lamentations names the sin at once (איכה א:ה, ח).
-20. **"How long?" with an answer:** `עַד מָתַי אַתָּה לֹא תְרַחֵם` … `שַׁבְתִּי לִירוּשָׁלִַם בְּרַחֲמִים` (זכריה א:יב, טז) beside LNI 80, 133–150 and 197. The poet tells the city what to cry (LNI 142–149) as in איכה ב:יט, where no answer comes.
+20. **"How long?" with an answer:** `עַד מָתַי אַתָּה לֹא תְרַחֵם` (זכריה א:יב) and `שַׁבְתִּי לִירוּשָׁלִַם בְּרַחֲמִים` (זכריה א:טז) beside LNI 80, 133–150 and 197. The poet tells the city what to cry (LNI 142–149) as in איכה ב:יט, where no answer comes.
 21. **"It knows no good, it knows no evil"** (LER A20) ↔ `לֹא יָדְעוּ הַיּוֹם טוֹב וָרָע` (דברים א:לט) [divergence]: there children, here a storm.
 22. **The god in exile:** "to live in a strange city is bitter" (LER C40) ↔ `אַדְמַת נֵכָר` (תהלים קלז:ד): there the people, here the god.
 23. **Defiled by being looked at** (LER A86–87, C12) ↔ `כִּי רָאֲתָה גוֹיִם בָּאוּ מִקְדָּשָׁהּ` (איכה א:י).
