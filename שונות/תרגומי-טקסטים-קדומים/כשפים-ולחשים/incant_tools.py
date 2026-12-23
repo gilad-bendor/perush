@@ -90,9 +90,9 @@ R.update({
     r'ילך לנו|מי ילך': [],
     r'את מי אשלח': [r'mannam lušpur|mannam lušpuram|mannam.*lušpur|mannam luwa|ma-na-?m? lá-áš-pur|mannam lašpur|manam lašpur|šapāru'],   # Isa 6:8, word by word
     B + P + r'(כשף|כשפים|כשפיה|כשפיו|כשפי|מכשף|מכשפה|מכשפת|מכשפים|מכשפות|כישוף|כישף|כישפה|מכושף)' + E: [r'kaš+[aā]p|kiš+?p|kišip|kušāp|uš₇|uš₁₁|ki-iš-p'],
-    B + P + r'(קסם|קסמים|קסמי|קסמו|קסמה|קסמך|קסמת|קוסם)' + E: [r'šipt|šipat|šipāt|ši-ip-t|ší-ip-t|ší-pá-at|én|TU₆|tu₆|tuen|tu\.en|en\.?nu|ni-?i?n-nu|nin?\.nu|en-n[ei]-nu'],
+    B + P + r'(קסם|קסמים|קסמי|קסמו|קסמה|קסמך|קסמת|קוסם)' + E: [r'šipt|šipat|šipāt|ši-ip-t|ší-ip-t|ší-pá-at|én|TU₆|tu₆|tuen|tu\.en|en\.?nu|ni-?i?n-nu|nin?\.nu|en-n[ei]-nu|in-ne-nu|nam-šub'],
     B + P + r'(לחש|לחשים|לחשו|לחשה|לחשי|מלחש|מלחשת|מלחשים|לוחש)' + E: [r'\btû\b|tu₆|TU₆|\btu\b|⌈tu⌉|tu-en|tu-un|tuen|mašmaš|t[uū]\b|tê\b|tu-ú|te-e|ti-i'],
-    B + P + r'(אשף|אשפים|אשפות|אשפית)' + E: [r'[aā]šip|a-ši-p|wāšip|išippu|wašāp|ušap'],
+    B + P + r'(אשף|אשפים|אשפות|אשפית)' + E: [r'uš-ša-[ap]|[aā]šip|a-ši-p|wāšip|išippu|wašāp|ušap'],
     B + P + r'(חובר|חבר)' + E: [r'tapp|ibr'],
     B + P + r'(לילית)' + E: [],
     B + P + r'(פשר|פושר|פתר|פותר)' + E: [],
@@ -125,7 +125,7 @@ for _k in [k for k in R if '(דוד|דודי|' in k]:                # `מדוד
     R[_k.replace('(דוד|דודי|', '(?<!מ)(דוד|דודי|')] = R.pop(_k)
 for _k in [k for k in R if '|בראו|' in k]:                    # `בראותו` "when he saw" (FH1)
     R[_k.replace('|בראו|', '|בראו(?!ת)|')] = R.pop(_k)
-for _f, _l in {'(השליך|': r'liddi|di-ší-im|dí-ší', 'קרא|קורא': r'i-si-ma'}.items():
+for _f, _l in {'(השליך|': r'liddi|di-ší-im|dí-ší|\bi-di\b', '(בור|': r'ši-it-pi|šitp', '(ראם|': r'ri-mi-ni|ri-mi', '(טוב|': r'sa₆', 'קרא|קורא': r'i-si-ma'}.items():
     for _k in [k for k in R if _f in k]:
         R[_k] = R[_k] + [_l]
 for _k in [k for k in R if 'שוב' + E in k and 'ישובו' in k]:   # Sumerian *gi₄* (BR8)

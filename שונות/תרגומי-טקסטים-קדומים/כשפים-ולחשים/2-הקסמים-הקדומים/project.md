@@ -46,6 +46,7 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 - 2026-12-23: Part 1 (BR, BB, LM) drafted: 19 texts, 402 lines.
 - 2026-12-23: Part 2 (EE, DG, SC, SN) drafted: 24 texts, 368 lines.
 - 2026-12-23: Part 3 (GA, WM, FH) drafted: 23 texts, 347 lines.
+- 2026-12-23: Part 4 (DS, AN; the second translator) drafted: 26 texts, 513 lines.
 
 ## Decisions
 
@@ -85,6 +86,23 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 - WM5.3, 9 *te-li*: one Hebrew, `תעלי`.
 - FH2.29–31 *a-dí-ší-im* = *nadû* "threw to her" (SEAL's lemma *diāšu* "thresh" is wrong; *nadānu* "gave" is possible).
 - FH1: *dalāpu* G `נודדת שנת־`, D `הדיר שינה`; *rubṣu* = `גלליה` (Sumerian *šurim* "dung"), elsewhere `רֵבֶץ`; *šasû* + object `קרא ל־`, elsewhere `צעק`: splits by sense.
+
+### Part 4 (DS, AN), 2026-12-23
+- **Order:** the Hebrew of every text was on disk before its English was opened; the English was then printed in groups of saved texts (DS1–5, 6, 7–9, 10–13; AN1–5, 6–11). One leak: a folder-wide search for *šaššaṭu* printed two
+  half-lines of SEAL's English of DS1 before DS1 was drafted (the word itself was transcribed in any case). Lines changed after SEAL say so in **תרגומים**.
+- **DS1–DS5 and DS14 are one tale; one disease table** (below): a name whose sense is plain is translated, an opaque one transcribed. DS3.14–17: the scribe slips from the accusative to the nominative in mid-line; the Hebrew drops `את` where he does.
+- **Where the diseases come down from** differs and is shown: *ziqqurrat* `מזיקורת` (DS1), *ṣerret* `מ*רסן*` (DS2; or "udder", in the footnote), *kakkab* `מכוכב` (DS3), *zuqqurān* `מ*גובה*` (DS4), plain "heaven" (DS5, DS14).
+- *šuruppû* = `צינה` (Maqlû V, Ludlul), not the draft's `צמרמורת`, which is *ḫurbāšu*'s. *ṣēnu* `זדוני` (Maqlû's `זד`). *ṣītu / ṣētu* (DS2.6, 24): `*חום־השמש*` after SEAL's English, against its lemma "exit".
+- *sikkatu*: transcribed, though DS5.17 writes it with the Sumerian "peg" (*gag*): in the notes and the footnote.
+- DS2.28–33: the "you" of the oath is Šamaš himself (after SEAL). DS6.30–32: "goddess of his father, goddess of his mother, god of his mother's brother" are one list of family gods (after SEAL).
+- *lā libbi ili* (DS6.28, DS7.17) = `ומי שאינו (מ)לב האל עליך …`, one string; DS7.17's precative is a concession ("should he be angry").
+- DS10–DS11: `לא משכדו – שׁוּאוּ / שׁוּחוּ!`: the two spellings of *šuḫû* stay apart; DS10.15 *šu-ḫu-ur* is read as the name (SEAL: "become still").
+- AN1.8–11 = BB4.20–21 (*kīma askuppatim … lūtetiqka*): `כמו מפתן … אחלוף עליך`, the same words to the angry man and to the crying baby.
+- AN3.9 *bu-lu* `הבהמה` as written and as SEAL's lemma; its English reads *bēlū* "masters". *ḫabāru* = `רועש` for speech and rain (WM4 `סמיך` of blood): a split by sense.
+- AN6: the Akkadian, with `{שומרית: …}` where it is lost or where the scribe left a blank; the scribe left the Marduk–Ea dialogue untranslated. *ḫé-a* (38–44) `אם … הוא` "be it", after SEAL.
+- AN7 follows witness B in 1–6 and A from 7 on; AN10 follows A (B's last line in a footnote).
+- AN9.12, 15, 16 use Atra-ḫasīs's Hebrew: *andurāra šakānu* `כונן דרור`, *inūma ilū* `כשהאלים היו`, *tupšikku* `סל`. So *inūma* is `כש` here and `כאשר` elsewhere.
+- *malû libbāti* `מלא חרון`; *ernittu* `ניצחון` in a trial (Gilgameš's `משאלה`: by sense); *qimmatu* `תלתלים`; *karpatu* `כד` (jars of lapis).
 
 ## Proposals
 
@@ -218,6 +236,70 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 WM6.19 *šina* "two" (its English: "tooth"); FH1.12 *āliku* for the imperative; FH2.29–31 *diāšu*. English: WM5.14 left out; WM6.23 "myth" for "myrrh".
 **Open:** GA1 `סַחְסַחַּתוּ`, `*במכלאתו*`; GA4.22–24; GA5.19, 23–25; GA8.1, 6, 11; GA10.3; GA11.10'; WM1.12; WM2.7, 12; WM3.9–10, 12, 14; WM5.2, 4; WM6.19–21; FH3.3, 7, 12; FH4.20, 27; FH5.16'–18'.
 
+### Part 4 (DS, AN)
+**The disease table (nominative; with `את` and the article for a translated name in the accusative list):**
+| Akkadian | Hebrew | In |
+|---|---|---|
+| *sikkatu* | `סִיכַּתּוּ` | DS1–6, DS14 |
+| *išātu* | `אש` | DS1–6, DS14 |
+| *ašû* | `אַשּׁוּ` ★ (unvocalized "his fire") | DS1–4, DS6, DS14 |
+| *ziqtu* | `עקיצה` | DS1, DS2 |
+| *miqtu* (*ṣēnu*) | `נפילה (זדונית)` | DS1–4, 6, 8, 9, 14 |
+| *šamagu*; *šanadu*; *šanūdu*; *našadu* | `שַׁמַגוּ`; `שַׁנַדוּ`; `שַׁנוּדוּ`; `נַשַׁדוּ` | DS1; DS2, 4, 6; DS3; DS14 |
+| *samānu* | `סָמָנוּ` ★ | DS1–4, DS14 |
+| *girgiššu* | `גִּירְגִּישּׁוּ` | DS1–3, DS14 |
+| *ṣernettu* | `צֶרְנֶתּוּ` | DS1 |
+| *simmu matqu* | `פצע מתוק` | DS1, DS2 |
+| *ekketu*; *rišītu / rišûtu* | `גרדת`; `סומק` | DS1, DS2 |
+| *nīṭu* (*ṣēnu*) | `נִיטוּ (זדוני)` | DS1, DS2 |
+| *šuruppû* (*lemnu*) | `צינה (רעה)` | DS1, 2, 6, 9 |
+| *šagbānu*; *šaššaṭu*; *šawinu* | `שַׁגְבָּנוּ`; `שַׁשַּׁטוּ`; `שַׁוִינוּ` | DS1, 2; DS1, AN6; DS2 |
+| *ṣītu / ṣētu*; *būšānu* | `*חום־השמש*`; `סירחון` | DS2 |
+| *epqēnu*; *šalattinu* | `אֶפְּקֵנוּ`; `שַׁלַתִּינוּ` | DS2, 3; DS3 |
+| *šamû* (disease) | `שַׁמוּ` | DS14 |
+| *diʾu*; *asakku*; *šibbu*; *ebbiṭu* | `כאב־ראש`; `אַסַּכּוּ`; `שִׁיבּוּ`; `אֶבִּיטוּ` | DS6 |
+
+**Fixed strings (byte for byte):**
+| Source | Hebrew |
+|---|---|
+| *uḫtammiṭ / uḫtammiṭū immerī kalūmī* | `הלהיט / הלהיטו … כבשים, טלאים` |
+| *ina būd tārītim* | `על כתף האומנת` |
+| *ša kannūšina (ša) ḫurāṣum, karpātūšina uqnû ellu* | `אשר כַּנֵּיהֶן (של) זהב, כַּדֵּיהֶן ספיר טהור` |
+| *lisābāni mê tiāmtim (ellūti); lislaḫā, liballiā* | `ישאבו לי מי ים (טהורים); יַזּוּ, יְכַבּוּ` |
+| *innapiḫ išātum; sikkatum imtaqut* | `ניצתה האש; סִיכַּתּוּ נפלה` |
+| *liddīkum Ea šipat balāṭim* | `ישליך עליך אֵאָה קסם חיים` |
+| *ina rabbātim qātīša* | `בידיה הרכות` |
+| *ilū qašdūtum; lillilūka* | `האלים הקדושים; יטהרו אותך` |
+| *Māšum u Māštum mārū Sîn* | `התאום והתאומה, בני סִין` |
+| *martam pāšittam; ekkēmtam* | `את המרה המוחקת; את החוטפת` |
+| *šiptam ṭāridat kala murṣī* | `קסם המבריח את כל החוליים` |
+| *kalûm panūšu* | `משחה צהובה – פניו` |
+| *māḫiṣ muḫḫim … ē tamḫaṣ muḫḫam* | `מוחץ גולגולת … אל תמחץ גולגולת` |
+| *ereb būlim irrub, waṣê būlim uṣṣi* | `בהיכנס הבהמה ייכנס, בצאת הבהמה ייצא.` |
+| *uzzum illaka(m) rīmāni(š)*; *ezzi alāka(m)* | `הזעם הולך כראם`; `זועם הוא בהליכתו` |
+| *qibītī el qibītīka lū X* | `אִמְרָתִי על אמרתך תהי X` |
+| *Sumuqan ramānšu uššap*; *lūšip ramānī, lūšip šiptam* | `שַׁכַּן את עצמו מְאַשֵּׁף`; `אֲאַשֵּׁף נא את עצמי, אֲאַשֵּׁף נא קסם` |
+
+**Words (DS):** *ziqqurratu* זיקורת; *kakkabu* כוכב; *annânu* כאן; *maḫāru* קיבל; *qutru* קיטור; *imbaru* ערפל; *adāru* D, Š הפחיד; *lêmu* תבלע (beside *akālu* אכל); *laliu* גדי; *ḫadû* שמח, *riāšu* גיל; *šamšatu* עיגול שמש; *teknû* טיפוח; *gamālu* חמל; *sullû* התחנן; *ṣibtu* אחיזה;
+*anāḫu* יגע, *mānaḫtu* יגיעה; *ṭeḫû* D קירב; *šagaštu* רצח; *muštabbabbu* `*הלוהט*`; *meḫû* סופה; *murṣu* חולי; *kīsu* כבילה; *bunnannû* תואר; *ḫālu* אחי אמו; *pušqu* מצר; *erru* מעי; *ellēt* ברשות; *mušīmu* גוזר; *diāšu* דש; *etēqu* Š, *ebēru* Š העביר; *šabbasû* כועס, *šabāsu* כעס; *dalpu* נדוד השינה;
+*gunnuṣu* מעקם האף; *mašmaššu* מלחש; *agāmu* `*קוצף*`; *qitmu* משחה שחורה; *pitnu* ארגז; *līqu* חיך; *abālu* D ייבש; *birti* בין; *attalû* ליקוי; *bubuʾtu* בועה; *šitpu* בור; *mayyālu* משכב; *naglabu* תער; *išīnu* גבעול; *šubultu* שיבולת; *mitḫāru* מרובע; *eṣēdu* קצר; *paḫāru* Š כינס; *agubbû* אגן;
+*rīmānu* `*ראם שבראמים*`; *šēlebu* שועל; *inḫu* אנקה; *lêku* ליקק; *nābalu* יבשה; *tabālu* `*סולק*`.
+**Words (AN):** *libbātu* חרון; *bâʾu* צעד; *arkabinnu* חצי־דלת; *šuqallulu* תלוי; *šummannu* אפסר; *nêʾu* הפנה לאחור; *lakādu* דהר; *bāštu* גאווה; *quliu* `*פכית*`; *titūru* גשר; *sanāqu* הגיע; *karābu* בירך; *šapû* אטם; *rupuštu* כיח; *awû* / *tiwītu* שח / שיחה; *sanāpu* הידק; *akī lā* שלא;
+*wašāṭu* קשה; *patālu* פתל; *kutummu* כסות; *ṣênu* עמוס; *paššūru* שולחן; *mamman* איש; *pāru* עור; *šikkû* חולדה, *arrabu* עכבר; *awurriqānu* ירקון; *karašu* כרישה; *mušāṭu* שיער סרוק; *šikaru* שכר; *muttalliku* מתהלך; *manānu* מיתר; *kiṣru* צרור; *watmu* אפרוח; *šalamtu* נבלה; *gašīšu* כלונס; *ḫerû* חפר; *nadāru* N השתולל;
+*ṣertu* "teat" דד; *baṣāru* קרע; *šêtu* החמיץ; *perʾu* פרח; *zarû* זרה; *šanû* D שנה; *aplu* יורש; *dalāḫu* נדלח; *dubbubtu* תלונה; *libittu* לבנה; *temēru* טמן; *epinnu* מחרשה; *biṣṣūru* ערווה; *emūqu* כוח; *gitmālu* מושלם; *muštālu* שקול; *igitallû* `*חד־העין*`; *andurāru* דרור; *napīšu* ריח; *duppuru* הסתלק; *pūtu* מצח; *dāriš* לעד.
+**Names:** `נוּנַמְנִיר`, `נוּדִימּוּד`, `אֶנְלִיל־בַּנְדָּה`, `נַמּוּ`, `אֲנוּנִיתוּ`, `נִיסַבָּה`, `אִיגִיגִי`, `חוּרְסָנוּ`; the diseases `מַשְׁכַּדוּ`, `שׁוּחוּ`, `מֶרְחוּ` (a stye and a blight of the ear of corn); `חוּלָלוּ` (a stone), `חַשּׁוּתוּ`, `סִיכִּילּוּ` (plants); `נִירָחוּ` (a snake); `אוּתוּ`, `גִּיבִּיל`, `נִינְגִּישְׁזִידָה`, `נהר־המבחן`; `נִינְגִּירְגִּילוּ`, `נִינְמַשׁ`.
+**One Hebrew for two lemmas, kept:** העביר (*etēqu* Š, *ebēru* Š); השדה (*ṣēru*, *eqlu*, `*ikû*`); מיתר (*matnu*, *manānu*); רעה (*lemnu*, *lumnu*); מחק (*pašāṭu* in *pāšittu*, DG *pasāsu*); חולי (*murṣu*) beside חולה (*marṣu*).
+**Gate bugs (9 lines; `verify` still reports them):**
+- `קסם` gate: licence `in-ne-nu-ri` (DS6.38) and Sumerian `nam-šub` (AN6.27);
+- `השליך` gate: licence `i-di` = *iddi* (DS7.6; SEAL's lemma is *idu*);
+- `בור` gate: licence *šitpu*, `ši-it-pi` (DS10.10);
+- `ראם` gate: licence `rīmāni`, `ri-mi-ni` (AN2.2);
+- `טוב` gate: licence Sumerian `sa₆` (AN6.50);
+- `אשף` gate: licence `uš-ša-ap`, `uš-ša-pu` (AN8.2, 6, 8).
+**SEAL's slips (lemma against form or its own English):** DS1.7, 27 *rīštu* "joy" for *rišītu*; DS1.25 *ṣertu* for *ṣernettu*; DS2.14 *annaku* "tin" for Anu; DS3.1 *sikkatu* "peg", *šanūdu* "heroic"; DS6.3 *nâḫu* for *anāḫu*; DS7.6 *idu* for *nadû*; DS7.8 *rabû* for *rabbu*; DS8.ii15', 19' *wabālu* for *abālu*;
+DS10.14 *wašāru* "sink"; DS14.9 *ḫamāṭu* II for III; AN5.8 *pāru* "hymn" for "hide"; AN6.22 Akkadian lemmas on a Sumerian line; AN6.23a *karru*, *elû* for *kāru*, *malû*; AN6.33 *šīru* for *šerʾānu*; AN7.23 *kīnu* for *kinūnu*; AN9.8 *akāmu* for *kamû*. English: DS6.2–3 and DS7.4 left out.
+**Open:** DS2.14, 29–30; DS4.13'–14'; DS6.16, 18, 27–29, 34; DS7.16; DS8.ii10'–13'; DS9.8'–12'; DS13.8; DS14.1, 8, 16, 20; AN2.18–24; AN3.1, 9; AN4.21–23; AN5.10–12; AN6.31; AN7.5–8; AN8.4–5; AN9.5–6, 12; AN10.1; AN11.ii3'–iii8'; AN12 throughout.
+
 ## Key findings
 
 ### Part 1 (BR, BB, LM)
@@ -251,6 +333,18 @@ WM6.19 *šina* "two" (its English: "tooth"); FH1.12 *āliku* for the imperative;
 6. **Even a goat has a lord:** Enki condemns the goat that keeps him awake, and Šakkan is begged at once not to go to law over her (FH1.15–18).
 7. **The Bible:** wind in the belly and a sealed vessel (GA4 ↔ Job 32:18–19); the shepherd's flying sleep (FH1.6 ↔ Gen 31:40); `בעל דברים` of a lawsuit (FH1.18 ↔ Exod 24:14); "whom shall I send" (GA2.10 ↔ Isa 6:8).
 8. Worms and stench together (WM4.2–3 ↔ Exod 16:20); the sky's seed in the earth (GA12.v39 ↔ Isa 55:10); `רוח … רעה` (GA9.2' ↔ 1 Sam 16:15); a pot addressed, feminine (FH3 ↔ Ezek 24:6).
+
+### Part 4 (DS, AN)
+1. **Diseases are fire that falls:** they come down from a heaven that has a ziggurat, a lead-rope and stars, and what puts them out is sea water in lapis jars. The list is said twice, once as attackers and once as what is extinguished: to be put out, each must be named.
+2. **One name denied, the true one spoken:** "not *maškadum*: *šuḫûm*!" (DS10, DS11).
+3. **The eye's stye has a farm pedigree:** earth – mud – stalk – ear – *merḫu*, and it entered a young man's eye while the moon reaped and the sun gathered (DS12); WM4 ends the same chain in a worm.
+4. **Dangerous people stand in a list of demons:** the angry woman, the sleepless man, the one who wrinkles his nose, the one whom the god does not favour (DS7.16–17), beside "the tooth of mankind".
+5. **Anger is tamed with the parts of a house:** the raging bull becomes a threshold to step over (AN1); in AN2 a bridge, with the Tigris under it. At law the fight is voice against voice: "my word over your word", as rain is over the ground (AN3).
+6. **The witch's work, step by step,** and its exact reversal on her own body (AN6). A house's trouble is a brick: pull it out of the threshold, and the complaint is pulled out with it, the same verb (AN7.23–24).
+7. **AN9.12–16 stands beside Atra-ḫasīs:** *inūma ilū kīma awīlī* "when the gods were like man" (with *kīma*, as the later incipit), "I established the gods' freedom" (I 243) and the earth basket thrown down: the speaker claims the rescue of the toiling gods.
+8. **The oldest text already has the closing formula** (AN11, Old Akkadian), in the dual: "the two spells are not mine".
+9. **The Bible (shared motifs):** fire from heaven on "the sheep and the boys" (DS1.11–12, DS14.9–11 ↔ Job 1:16, the same pair); sowing and reaping evil (AN7.3 ↔ Job 4:8; Prov 22:8); `דרור` = *andurāru* (AN9.12 ↔ Lev 25:10) [cognate].
+10. Living water in a vessel, then sprinkling (DS1.19–20 ↔ Num 19:17–18); going in and coming out (DS10.12 ↔ Deut 28:6) [divergence]; the witch (AN6.30 ↔ Exod 22:17) [cognate]; the River that judges (AN6.43 ↔ Num 5:22).
 
 ## Review
 

@@ -616,3 +616,4 @@ in **הקבלה**. **Traps:** `דָּמוּ`, `גּוּלָה`, `שַׁכַּן`
   vocalized at their first occurrence **in each text**.
 - **Part 2 (EE, DG, SC, SN), 2026-12-23.** The "Proposals" of `project.md` (Part 2) are **accepted as written and bind**. Decided: *šuppatu* "rushes" `אגמון` (`סוף`, `גומא` are Exod 2's: the apparatus); *ṣabātu* = `תפס` in a text that also has *aḫāzu* (BB1.19–20 changed).
 - **Part 3 (GA, WM, FH), 2026-12-23.** The "Proposals" of `project.md` (Part 3) are **accepted as written and bind**; the seizing / releasing table of GA1–GA3 is there. The plant list, the "Marduk–Ea" dialogue and the chain of *walādu* are fixed strings.
+- **Part 4 (DS, AN), 2026-12-23** (a second translator). The "Proposals" of `project.md` (Part 4), with the table of the diseases, are **accepted as written and bind**. Decided: *šuruppû* `צינה` (as Maqlû V); *inūma ilū awīlum* keeps Atra-ḫasīs's `כש` (AN9), elsewhere `כאשר`.
