@@ -170,6 +170,64 @@ script comparing each line with the Hebrew of its **פירוק**; the Hebrew rea
   and Jeremiah's `מלכת השמים` – the same goddess, "lady" and not "queen".
 - *ETCSL corrected:* DIC1 C7, D10; DIP B31; DIR 7–8; DIB1 55 (*ba-u₅* is not an imperative); DID1 15 ("make love": *mi₂* is tender care), DID1 50–59 ("under him": "with him").
 
+## Review R1 (DIA DIB DIC DID DIE DIG DIH DII ENK DIT DIW DIY)
+
+**Scope.** 516 lines, in one full reading song by song, each line read against the transliteration before the Hebrew and before ETCSL's English; then `lexmap` over the twelve keys, a script comparison of every
+repeated Sumerian line of the project with its Hebrew (no difference left), a script check of brackets, of quotation marks and of ETCSL's quoted English, and the headers,
+notes and intros.
+
+**Lines changed: 32 of 516** (4 of them only a quotation mark), and the notes, headers or intros of 9 songs.
+
+| Key | `>` lines | Which |
+|---|---|---|
+| DIA | 2 | 53 (voice), 54 (wording) |
+| DIB | 3 | 4 (wording), 22, 23 (person) |
+| DIC | 1 | 12 (grammar) |
+| DID | 9 | 5 (consistency), 6 (wording), 8–11 (person), 17 (added word); 7, 12 (quotation marks) |
+| DIE | 2 | 1 (vocalization), 10 (quotation mark) |
+| DIG | 1 | 16 (added word) |
+| DIH | 2 | B11, B12 (vocalization) |
+| DII | 1 | 2 (grammar) |
+| ENK | 5 | 14, 17A (vocalization), 18 (tense), 24, 25 (grammar) |
+| DIT | 2 | 19 (notation), 47 (wording) |
+| DIW | 2 | 43 (tense), 44 (brackets) |
+| DIY | 2 | 27 (brackets), 55 (quotation mark) |
+
+By kind: person 6; tense / mood / voice 3; brackets 2; words added without `( )` 2; grammar, wording, consistency 9; vocalization of ambiguous words 5; notation 1; quotation marks 4.
+
+**Notable fixes**
+- **DID 8–11** `פגש אותי`, `אליי קרב, עמי לבדי שמח`, `הכניסני`, `השכיבני` → `פגש אותך`, `אלייך קרב, עמך לבדך שמח`, `הכניסך`, `השכיבך`. *mu-e-ši-* and *mu-e-da-* in 9 are second person
+  (*-e-da-* is `עמך` in DIC 33 and DIH A25), and the **פירוק** had passed over the *-e-*; *-en* (10–11) fits "you" as well as "me". So the friend of 1–6 goes on to 11, and Inana speaks from 12. Header,
+  notes and intro follow. "My beloved" (8) in the friend's mouth is what speaks against it: marked as probable, not certain.
+- **DIA 53** `לא עדור הוא – וכרי נערם ונערם הוא` → `אינו עודר – וכרי נערם ונערם (לו)`: *nu-ak-am₃* without *-a* is the active participle, the man and not the field.
+- **DIB 22** `אל ראשי הטלת` → `אל ראשי מוטלת`: *im-ši-ri* marks no agent. **DIB 23** `שפיך אל פי יקרב` → `שאת פיך אל פי תקרב`: *u₃-mu-e-*, "you", as in 24.
+- **DIC 12** `הַנָּאֶה לתקופתו` → `אשר (בו) התקופה לו נאה`: *-na-* "for him" belongs to the verb, as in 48.
+- **DID 5** `לב אהוב` → `לב אוהב` (= DIC 20). **DID 17** `עם אחי` → `אחי`: the "with" comes only in 18. **DIG 16** `לנו` → `(לנו)`.
+- **DII 2** `העלם! אילולא …` → `העלם – אילולא …`: *šul-e* is the subject of "chase", not a vocative.
+- **ENK 18** `עמך הוא אוכל` → `עמך – יאכל`: *marû* in a proposal. **ENK 24–25** `הפשתה מנומרת` → `(איש) הפשתה המנומרת`: a genitive under *-da*, not a clause.
+- **DIW 44** `[דּוּמוּזִי – ברכה עמה]` → `[דּוּמוּזִי – ברכה] עמה`: *-da-* is preserved. **DIY 27**: a `[…]` that the line does not have, removed.
+- Words that read as others without vowels: `שמנו` ("they grew fat"), `מושבה` ("colony"), `דברה`, `פרח` ("a flower") → `שַׁמְנוֹ`, `מוֹשָׁבָהּ`, `דְּבָרָהּ`, `פָּרַח`.
+- Claims the lines do not carry, removed or marked as ours: DID "a night" (the text has only *ud*); DIB 25 "he swears without words"; DIH A14 "the song knows it is funny"; ENK 19 "who marries her becomes king";
+  ENK 73 "the winner"; DIY header "among the longest in Sumerian"; DIY 59 "to see herself in him"; DIC intro "rejoice because of Bau" (she is addressed).
+
+**Decisions settled** (numbers as in Parts 1–2)
+- 1 (second half): one bridegroom, farmer and shepherd: 53–56 continue "he is the man of my heart" (51), and nothing in them offers a choice.
+- 2: *til₃* `השוכן`: the locative *uru₂ bar-ra* (14) governs the verb. 3: *{d}inana-zu* is "your Inana" (the name stands on the tablet), and *ba-ba* fills the slot of *{d}ba-u₂* (46).
+- 4: as above: 1–11 the friend, 12–18 Inana, 19–20 the man. 5: *-di-* as the glosses have it (*ittiša*, 3rd person feminine verbs in A15–A16).
+- 6: `למי`, by *e-ne-er* in the answer (37); *ga-am₃-me-* < *ga-b-e-* "speak", not "be". 7 (second half): *na-* + ḫamṭu affirmative, by 84–87. 10 (second half): `צמרת` everywhere.
+
+**Open points**
+- 1 *ri* (retting or combing): no other flax line with the verb; the star stays. 2 *mu?* (DIB 26): the reading itself is uncertain. 4 DID 22: obscure.
+- 5 *me-a-am* `*ידידי*`: two occurrences in the whole folder, both only by their slot. 7 *tuku* of a wife `קנה`: for the lead. 8 the beers and milks: starred.
+- 9 DIW: the shepherd as speaker is the better reading (*udu* and *ḫa-ma-*, not *e-ze₂* and *de₃-*), not proved. 10 DIY 9–18: "I shall make the stars small" (12) suits Utu; no name in the lines.
+- 11 DIT 37–39 *BU*, and the six ornaments: starred. DIC 26 *na-de₆*: "she" or "I" brought.
+- ENK 67–68 *lu* `הִרְבָּה` (ETCSL's lemma "to be abundant", its English "pasturing"): one word with DIR; if DIR's reviewer changes it, these two lines follow.
+
+**Proposals**
+- `renderings.md` §5.1: *mu-e-ši-*, *mu-e-da-*, *-u₈-da-* = second person (`אליך`, `עמך`): name the *-e-* in the **פירוק**. *šag₄ ki aĝ₂* = `לב אוהב` (DIC 20, DID 5).
+- `inana_tools.py`: traps for `שמנו` (*i₃-ni*) and `מושבה` (*ki-tuš*); a check that quotation marks close within a song (four did not).
+- No false alarm of the tool was met.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 

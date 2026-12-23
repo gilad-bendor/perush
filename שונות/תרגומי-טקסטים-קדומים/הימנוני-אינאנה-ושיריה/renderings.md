@@ -173,3 +173,8 @@ decisions 14–26 go to the reviewer; Ninšubur is feminine (as in Inana's Desce
 ### 5.7 Part 7 – T3: TH 272–545 (merged 2026-12-23)
 The proposals of `1-אנחדואנה/project.md` "Part 3" are binding as written there. Coordinator's decisions: *ubur* = `דד` as in the whole folder
 (332, 390 corrected; `שד` is the demon's gate); 543 `קושרת הלוח – אֶנְחֶדּוּאַנָּה.` (tying, not composing); decisions 27–41 go to the reviewer.
+
+### 5.8 Review R1 (DIA DIB DIC DID DIE DIG DIH DII ENK DIT DIW DIY; merged 2026-12-23)
+32 of 516 lines changed; details in `3-שירי-דומוזי-ואינאנה/project.md` "Review R1". Binding from it: *mu-e-ši-*, *mu-e-da-*, *-u₈-da-* are second person
+(`אליך`, `עמך`; name the *-e-* in the **פירוק**); *šag₄ ki aĝ₂* `לב אוהב` (DIC 20, DID 5); `שַׁמְנוֹ` (*i₃-ni*), `מוֹשָׁבָהּ`, `דְּבָרָהּ` vocalized (the first two are traps now);
+a genitive after *-da* / *-ra* is `(איש) הפשתה …`, not a clause; a copula *-am₃* is `הוא` only where Hebrew needs it.
