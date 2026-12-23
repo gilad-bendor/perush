@@ -18,7 +18,7 @@ Drafted from the Sanskrit with DCS, Monier-Williams and the commentary ascribed 
 - ***maghavan*** `בעל־השפע` (RV, KENA): it now shares a word with *bhūman* `השפע` of ch. 7 (a collision, left).
 - ***cakṣus*, *śrotra*** in 8.12.4: `העין`, `האוזן` as instruments "for sight", "for hearing" (5.13 `העין`).
 - ***śyāma / śabala*** `הכהה / המנומר` (BAU 6.4.16; RV 10.14.10). ***kṛtātman*** `נפשי עשויה` against *akṛta* `הלא־עשוי` (MUU 3.2.9a).
-- ***śyeta … lindu*** (8.14.1f) `לבנבן` marked; both readings (old age, Hume; the female organ, the commentary, whence "no more rebirth") in the note and the footnote, plainly.
+- ***śyeta … lindu*** (8.14.1f) `לבנבן` marked; both readings (old age, Hume; the female organ, the commentary) in the note and the footnote, plainly. The commentary says nothing of rebirth (review R4).
 - ***tīrtha*** 8.15.1 `המקומות הראויים` (BAU 6.2.7 `מעבר`): what the scriptures allow, the sacrifice.
 - **8.8.5:** the note keeps to the line: people who dress and adorn their dead. No archaeology (no file on disk).
 - **Overruled in §5.12:** nothing.
@@ -62,7 +62,7 @@ Drafted from the Sanskrit with DCS, Monier-Williams and the commentary ascribed 
 
 ## Base slips
 - **8.3.5** has no number in GRETIL: restored by the coordinator from the same file; DCS and Hume have it. 8.3.3b *hṛd ayam* the second time too (= *hṛdayam*).
-- **8.1.6c** *anivudya* for *anuvidya* (GRETIL, TITUS). **8.7.3f** *avāstam* "you lived" for *avāsva* "we lived"; translated by the sense. **8.4.1b** *na duṣkṛtam* is missing (GRETIL, TITUS; Hume has "nor evil-doing"): the line follows the base, the note says it. **8.4.2b** *viddhaḥ …* is missing in Hume.
+- **8.1.6c** *anivudya* for *anuvidya* (GRETIL, TITUS). **8.7.3f** *avāstam* "you lived" where *avāsva* "we lived" is expected: so GRETIL, TITUS and the commentary; translated by the sense. **8.4.1b** *na duṣkṛtam* is missing (GRETIL, TITUS); the commentary glosses it and Hume has "nor evil-doing": supplied in `( )` (review R4). **8.4.2b** *viddhaḥ …* is missing in Hume.
 - **8.7.2b** *ātmaānam anvecchāmo*, **8.8.3a** *sādhvallaṃ-*, **8.8.5d** *ammuṃ*, **8.9.2d** *khalvayyaṃ*, **8.5.3d** *tṛtīyasyām* (sic), 8.15.1b *dharmikān*: spelling.
 - **8.15.1b** Senart *karma kṛtvā*, *sthitvā*. DCS: *satya-* etc. split; 8.4.2a *vai*, 8.11.3c *no eva*, 8.14.1d *anuprāpatsi* missing, supplied.
 - **8.15.1d** *na ca punar āvartate* stands twice, in one clause, in GRETIL, TITUS and Hume.
