@@ -595,7 +595,7 @@ In a `>` line everything is **plene and unvocalized**, but for first-occurrence 
 | *mannam lušpur u luwaʾʾer (ana)* ★ | `את מי אשלח ואצווה (אל)` – word by word ↔ `אֶת מִי אֶשְׁלַח וּמִי יֵלֶךְ לָנוּ` (ישעיהו ו:ח) [equivalent]: in the apparatus, once per theme |
 | *mārāt Anim sebe u sebe* ★; OA *mārāt / amâtim ša Šassūrātim sebettu* | `בנות אָנוּ, שבע ושבע`; their gold jars and lapis pots, "let them draw for me pure water of the sea, let them sprinkle, let them put out": one string for every copy |
 | *utammīka / utammīki DN* ★ | `השבעתיך ב־DN` (fem. `השבעתיךְ`); OA *tamuʾāti DN* ★ `מושבעת את ב־DN` |
-| *ina pīšu naši nīlšu, ašar iššuku mārašu īzib* | `בפיו נושא הוא את זרעו: מקום שם נשך – את בנו עזב.` *(draft; the first copy fixes it, each variant verb shown)* |
+| *ina pīšu naši nīlšu, ašar iššuku mārašu īzib* | `בפיו נושא הוא את זרעו: מקום אשר נשך – את בנו עזב.` *(draft; the first copy fixes it, each variant verb shown)* |
 | *lillik … libluṭ, … limūt*; *kalbum limūt-ma awīlum libluṭ* | `הכלב ימות, והאדם יחיה` |
 | *šumma zikar … šumma sinnišat …* (birth) | `אם זכר הוא – … אם נקבה היא – …` |
 | *kīma dādīm šūṣi ramānka* | `כילד אהוב הוצא את עצמך!` *(draft)* |
@@ -611,3 +611,6 @@ in **הקבלה**. **Traps:** `דָּמוּ`, `גּוּלָה`, `שַׁכַּן`
 
 ### 12.5 Merged from the parts
 (The coordinator adds one record per part.)
+- **Part 1 (BR, BB, LM), 2026-12-23.** The "Proposals" of `2-הקסמים-הקדומים/project.md` (Part 1: fixed strings, words, names) are **accepted as written and bind**. They revise §12.2–§12.3: *ayabba* `אַיַּבָּה` ★; *kīma dādim* `כאהוב`;
+  *sarāqu* of tears `זילף`; *kapāru* "wipe" `קינח`; the double stem of a Gtn shown by doubling. Decided: ***ašar* + clause = `מקום אשר`**, so the dog formula is `מקום אשר נשך – את בנו עזב`; *anzanuzû* transcribed (`תהום` only in the apparatus); names
+  vocalized at their first occurrence **in each text**.

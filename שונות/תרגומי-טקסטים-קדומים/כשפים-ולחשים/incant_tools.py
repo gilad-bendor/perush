@@ -90,7 +90,7 @@ R.update({
     r'ילך לנו|מי ילך': [],
     r'את מי אשלח': [r'mannam lušpur|mannam lušpuram|mannam.*lušpur|mannam luwa|ma-na-?m? lá-áš-pur|mannam lašpur|manam lašpur|šapāru'],   # Isa 6:8, word by word
     B + P + r'(כשף|כשפים|כשפיה|כשפיו|כשפי|מכשף|מכשפה|מכשפת|מכשפים|מכשפות|כישוף|כישף|כישפה|מכושף)' + E: [r'kaš+[aā]p|kiš+?p|kišip|kušāp|uš₇|uš₁₁|ki-iš-p'],
-    B + P + r'(קסם|קסמים|קסמי|קסמו|קסמה|קסמך|קסמת|קוסם)' + E: [r'šipt|šipat|šipāt|ši-ip-t|ší-ip-t|ší-pá-at|én|TU₆|tu₆|tuen'],
+    B + P + r'(קסם|קסמים|קסמי|קסמו|קסמה|קסמך|קסמת|קוסם)' + E: [r'šipt|šipat|šipāt|ši-ip-t|ší-ip-t|ší-pá-at|én|TU₆|tu₆|tuen|en\.?nu'],
     B + P + r'(לחש|לחשים|לחשו|לחשה|לחשי|מלחש|מלחשת|מלחשים|לוחש)' + E: [r'\btû\b|tu₆|TU₆|\btu\b|⌈tu⌉|tu-en|tu-un|tuen|mašmaš|t[uū]\b|tê\b|tu-ú|te-e|ti-i'],
     B + P + r'(אשף|אשפים|אשפות|אשפית)' + E: [r'[aā]šip|a-ši-p|wāšip|išippu|wašāp|ušap'],
     B + P + r'(חובר|חבר)' + E: [r'tapp|ibr'],
@@ -117,6 +117,10 @@ _ADD = {   # licences of the inherited gates on this corpus's words and spelling
 for _f, _l in _ADD.items():
     for _k in [k for k in R if _f in k]:
         R[_k] = R[_k] + _l
+for _k in [k for k in R if '(שיר|שירי|' in k]:               # `הכשיר` "made ready" is not ה־כ־שיר (BR2)
+    R[_k.replace('(שיר|שירי|', '(?<!הכ)(שיר|שירי|')] = R.pop(_k)
+for _k in [k for k in R if 'שוב' + E in k and 'ישובו' in k]:   # Sumerian *gi₄* (BR8)
+    R[_k] = R[_k] + [r'gi₄']
 for _k in KEYS:
     kt.RESERVED[_k] = R
     kt.FORMULAS[_k] = []
@@ -410,7 +414,7 @@ def src(rx):
 def selftest():
     S = [('את מי אשלח', 'ma-an-nam lu-uš-pu-ur', True), ('את מי אשלח', 'x', False), ('קסם', 'ši-ip-tum', True), ('קסם', 'x', False),
          ('לחש', 'tu-en-ni-in-nu-ri', True), ('מכשפה', 'ka-aš-ša-ap-tim', True), ('מכשפה', 'x', False), ('זרעו', 'ni-il-šu', True),
-         ('עולם', 'x', False), ('לילית', 'li-li-tum', False), ('נחש', 'ṣe-ru-um', True), ('שבו', 'x', True), ('בטן', 'x', True), ('שדה', 'x', True), ('רחם', 'ša-sú-ra-tim', True), ('קדחת', 'i-ša-tum', False)]
+         ('עולם', 'x', False), ('לילית', 'li-li-tum', False), ('נחש', 'ṣe-ru-um', True), ('שבו', 'x', True), ('בטן', 'x', True), ('שדה', 'x', True), ('רחם', 'ša-sú-ra-tim', True), ('קדחת', 'i-ša-tum', False), ('הכשיר', 'x', True), ('שיר', 'x', False), ('משיב', 'gi₄-gi₄', True)]
     bad = 0
     for h, t, ok in S:
         pr = []

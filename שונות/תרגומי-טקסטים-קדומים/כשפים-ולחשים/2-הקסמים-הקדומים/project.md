@@ -43,13 +43,121 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 
 ## Progress
 - 2026-12-23: sources, selection, tool, renderings §12, brief, skeletons.
+- 2026-12-23: Part 1 (BR, BB, LM) drafted: 19 texts, 402 lines.
 
 ## Decisions
 
+### Part 1 (BR, BB, LM), 2026-12-23
+- **Order:** every text was drafted and saved before SEAL's English was opened; then compared line by line.
+- *ayabba* = `אַיַּבָּה` ★, a transcribed name (the draft `האיבה?` reads "the enmity"); *anzanuzû* = `אַנְזָנוּזוּ` with a footnote (Ludlul has `התהום` for *anzanunzû*: here three
+  names of the deep stand in one slot, beside *tiāmtu* `ים`, the cognate of `תהום`, so the word stays in the apparatus); *apsû* `האפסו`.
+- *ašar* + clause = `מקום אשר`; for the biting-dog formula (§12.3 `מקום שם נשך`) please choose one of the two.
+- *kasû* = `אסר`, and *maksû* `מוסרות` keeps the Akkadian root-play (BR1.8 / 12). *eʾēlu* (BR8) = `נקשר` (also *rakāsu*'s verb; SEAL's "wobbles" is a guess).
+- *sarāqu* by sense: "sprinkle (tears)" = `זילף` (Maqlû's `זרק` = "strew" reads "threw"). *kapāru* "wipe" (a newborn) = `קינח`, not `כיפר`. *wuššuru* of a bolt `משולח`, of hair `משולח`.
+- *dalāpu* = `הדיר שינה מ־`; *dekû* `העיר`, *nagaltû* `הקיץ`, *galātu* D `הבהיל`, *adāru* Š `הפחיד`. *ḫalāpu* = `חמק` (through the door pivot), stative `עטוף` (in the womb): a split by sense.
+- *redû* = `רדף` (LM2.7, Gtn) / `מלוות` (LM6.2): a split by sense. A Gtn is shown by doubling (`מונה ומונה`, `רודפת ורודפת`).
+- Names are vocalized at their first occurrence **in each text**, not only in the file: the texts are short and read one by one.
+- `{שומרית: …}` marks what stands only in Sumerian (BR8). Wholly restored Sumerian lines are translated inside `[ ]`; a line lost in both languages is `[…]`.
+
 ## Proposals
 
+### Part 1 (BR, BB, LM)
+**Fixed strings (byte for byte):**
+| Source | Hebrew |
+|---|---|
+| *ina mê nâkim* / *ibbani eṣemtum* / *ibbani lillidum* (BR1–3) | `במי הבעילה` / `נבנתה עצם` / `נבנה צאצא` (*ibnû lillidam* `בנו צאצא`) |
+| *ašar ṣeḫrum kussâ idāšu*; *katmā īnāšu* | `מקום אשר הקטן – אסורות ידיו`; `מכוסות עיניו` |
+| *īmuršu-ma Asalluḫi*; *īmurši(-ma) DN* | `ראה אותו אֲסַלּוּחִי`; `ראה אותה DN` |
+| *ṭūdam iškunšum, padānam iptēšum* | `נתיב שׂם לו, שביל פתח לו` |
+| *wašbatkum Bēlet-ilī*; *bāniat X* | `יושבת לך בֵּלֶת־אִילִי`; `בונת X` |
+| *kīma dādim šūṣi / šulup ramānka* | `כאהוב / הוצא את עצמך!`, `שלוף את עצמך!` (the draft's `ילד` is not in the text) |
+| *ammīnim DN ibakki*; *illakā dīmāšu* | `למה זה DN בוכה`; `הולכות דמעותיו` |
+| *arḫīya / lītīya lā petītim, unīqīya lā wālittim* | `פרתי שלא נפתחה, גדייתי שאינה יולדת` |
+| *mārāt Anim*; *merʾuāt šassūrātim* / *šassūr* | `בנות אָנוּ`; `בנות אלות־הרחם` / `אֵלַת־הרחם` |
+| *marrīkina u tapšukātīkina leqeānim-ma* | `את מָרֵיכֶן ואת סלי־העפר שלכן קחו, ו…` |
+| *šumma zikar … šumma sinnišat …* | `אם זכר הוא – … אם נקבה היא – …`; *mār / mārat* `בן הוא / בת היא` |
+| *limqut(am) qaqqaršu(m)* | `ייפול אל הקרקע` |
+| *ammīni ina libbi ummika kīam lā …* | `למה בלב אמך כך לא היית עושה? / כך לא עשית?` |
+| *ilī bītim ul iṣallal, ištar bītim ul iḫḫaz(ši) šittum* | `אֵל הבית אינו ישן, אֵלַת הבית – לא תאחז (אותה) שינה` |
+| *lū tattaṣâm, (lū) tātamar …* | `אכן יצאת, (אכן) ראית …` |
+| *ezzat; pulḫat / palḫat; ilat; nam(m)urrat; barbaratum; mārat Anim* | `זועמת היא`; `אימה היא` / `נוראה היא`; `אֵלָה היא`; `זוהרת היא`; `זאבה`; `בת אָנוּ` |
+| *kalû*, *mê bišrim / pišrī šaqû* (LM4, LM5) | `כולאת`; `משקה מי *השפיר*` |
+| *DN taddī-ši-ma anāku alqē-ši* | `DN השליכה אותו, ואני לקחתי אותו` |
+| *bēl šipātim u bēl tîm* | `אדון הקסמים ואדון הלחש` |
+| *utammīki* (f.); *lā terrubī* | `השבעתיךְ` (the shva vocalized); `לא תיכנסי` |
+
+**Words:** *lillidu* צאצא; *dagālu* צפה ב־; *nasāqu* Št הכשיר; *mitḫuṣu* (Gt) היאבק; *šalāpu* שלף; *wildu* ולד; *atūdu* עתוד; *šappāru* `*איל־בר*`; *napṭartu* `*נַפְּטַרְתּוּ*`; *ḫabātu* בזז; *sakpu ilišu* `דחוי אֵלוֹ`;
+*esēqu* חרט; *šabāṭu* טאטא; *qadādu* קדד; *rīqu* בשמים; *sāmtu* אודם; *tašīltu* חגיגה; *kāru* נמל; *lišdu* שמנת; *abunnatu* טבור; *šarūru* זוהר; *ṣalālu* ישן; *šittu* שינה; *ṣabītu* צבייה, *arwiu* צבי; *kalūmtu* `טְלָיוֹת`; *rēmu* "womb" רחם;
+*šalītu* `שִׁלְיָה`; *ammatu* אמה, *ūṭu* `זֶרֶת`; *ṣupru* ציפורן; *emšu* שיפולי הבטן; *saḫlû* `שַׁחֲלַיִים`; *tarbuʾu* אבק; *šabsūtu* מיילדת, *asâtu* רופאה; *kibsu* עקבות; *ḫiāru* בחר; *paʾāṣu* ריסק; *ṭēmu* דעת, *malku* עצה; *lābu* לביא; *enēšu* `*החלישה*`;
+*elpetu* חילף, *sassatu* חציר; *parû* פרד; *napāṣu* D ניפץ; *ḫanāqu* חנק; *qatāpu* קטף; *lalû* עונג; *šaḫāṭu* זינק (II: תלש); *ḫalālu* המה; *ḫāwiru* חתן, *mutu* אישהּ; *nuḫḫullu* `*הרוח הרעה*`, *zīqīqu* `המַשַּׁב`; *rapādu* שוטט; *ruʾtu* רוק.
+**Names:** `אֲרַחְתּוּ`, `נִינְכִּילִיל`, `אֶנְשֶׁדָה` (Enšēda), `חֲדַנִישׁ` (Ḫadaniš), `סוּג־בַּנְדָּה` (Sugbanda), `דַּדָּרוּ` (*daddaru*, a thorn); `טהור הַ־מֶה` (*ella-mê*).
+**Gate bugs (3 lines, `verify` still reports them):** BR2.12 `הכשיר`: the `שיר` gate allows the prefix `הכ`: exempt the word. BR8.21 `משיב`: the `שוב` gate needs Sumerian `gi₄` as a licence. LM5.13b `קסם` for `en.nu.ru`: the `קסם` gate needs `en\.?nu`.
+**SEAL's slips:** lemmas: BR5.6 *apu* for *appu*; BR5.13 *arḫu* for *Araḫtu*; BR5.16 *šapāru* for *šappāru*; BR2.15 *arītu* (its own glossary: *aruḫtu* "quick"); BB1.24 *šinnatu* for *šittu*; LM1.7–8, 14 *ṣēru* for *ṣerru*; LM1.14 *pūtu* for *petû*; LM1.18
+*damqu* for *daqqu*; LM4.5 *sassu* for *sassatu*; LM5.12 *šaqû* "be high" for "give to drink"; glossaries: *šerru* "child" as *ṣerrum* "snake" (BR2, BR4, LM6). English: BB3.9 "beer" for *karānu* "wine"; LM6.15–16 left out; BR1–3 "substance" for *eṣemtu* "bone", "homunculus" for *lillidu*.
+
 ## Key findings
+
+### Part 1 (BR, BB, LM)
+1. **The unborn child is a bound prisoner in a dark sea, and the actor of his own birth.** The god only sees him, unties him and opens a path; then the child is told "bring yourself out", "wrestle with the bone and the sinews" (BR1.27, BR3.15–18). A bone comes first; in
+   BR1 the offspring *is built in* the flesh of sinews, in BR2 flesh and sinews *build* it.
+2. **Birth, earth-work and trade:** Assyrian midwives come with spades and earth baskets to open "the mouth of the Araḫtu" (BR5, BR7); the woman is a loaded ship tied to "the quay of celebrations", who does not know if she carries carnelian or lapis (BR8).
+3. **A third case beside male and female:** "one rejected of his god" is also lifted out and falls to the ground (BR5.17–20).
+4. **The crying baby is argued with, not exorcised:** he keeps the god of the house awake, and sleep is fetched from those who have it (BB1–BB3).
+5. **Lamaštu is a midwife turned round:** "not a physician, and she binds; not a midwife, and she wipes the child" (LM2.3–4); she enters by the door pivot and is put out by it (LM1.7–8, LM2.14); the one who binds is bound.
+6. **LM6 pities its demon:** no bridegroom opened her shoulders, she kissed no child's lip (two lines missing in SEAL's English), she bore none.
+7. **The Bible (shared motifs):** bone, flesh, sinews (Job 10:11; Eccl 11:5) and the bone seen in secret (Ps 139:15); a path in the sea (Isa 43:16); infants who saw no light (Job 3:16); sea, womb, doors and bolt together (Job 38:8, 10).
+8. "Look … if a son … if a daughter" at the birth (BR8.36–37 ↔ Exod 1:16); "whom shall I send" (Isa 6:8); months of pregnancy counted (LM2.5 ↔ Job 39:2); `נפץ` of small children, the same verb (LM4.14 ↔ Ps 137:9).
+9. The daughter of Anu smashed from heaven to the ground for her thought and counsel (LM3.8–15 ↔ Isa 14:12); `שליה` = *šalītu* (BB4.15 ↔ Deut 28:57).
 
 ## Review
 
 ## Parallels index
+Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
+
+### Parallels index (BR)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (BB)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (LM)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (EE)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (DG)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (SC)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (SN)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (WM)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (GA)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (DS)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (FH)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+
+### Parallels index (AN)
+| Line | Source | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
