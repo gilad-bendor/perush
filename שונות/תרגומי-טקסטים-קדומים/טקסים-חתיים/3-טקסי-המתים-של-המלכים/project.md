@@ -12,7 +12,8 @@ Round 11 run 4 (2026-12-23). Read `../corpus.md`, `../renderings--kingship-and-d
 
 ## Progress
 Set up 2026-12-23. (The coordinator records each part and review here.)
-- 2026-12-23: drafted whole by one translator (799 entries), merged as §K3 of `../renderings--kingship-and-dead.md`, built; `verify --strict` 0 problems. **Next: the independent review.**
+- 2026-12-23: drafted whole by one translator (799 entries), merged as §K3 of `../renderings--kingship-and-dead.md`, built; `verify --strict` 0 problems.
+- 2026-12-23: **independently reviewed** (Reviewer 1: BT, JS; Reviewer 2: D1–D12; separate passes): BT 5, JS 20, D1 13, D8 25, D10 11, D12 41 of 799 lines changed. `verify --strict`, `check_bible_quotes.py`: 0 problems.
 
 ## Proposals
 

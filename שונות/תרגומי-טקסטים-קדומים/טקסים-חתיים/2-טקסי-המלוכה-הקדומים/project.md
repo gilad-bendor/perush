@@ -11,6 +11,7 @@ Round 11 run 4 (2026-12-23). Read `../corpus.md`, `../renderings--kingship-and-d
 ## Progress
 Set up 2026-12-23. (The coordinator records each part and review here.)
 - 2026-12-23: RC, PB drafted by translator 1 (492 entries), merged (K2), built; review pending.
+- 2026-12-23: **independently reviewed** (Reviewer 1; fidelity, consistency and Hebrew as separate passes): RC 25 and PB 20 of 492 lines changed. `verify --strict`, `check_bible_quotes.py`: 0 problems.
 
 ## Proposals
 

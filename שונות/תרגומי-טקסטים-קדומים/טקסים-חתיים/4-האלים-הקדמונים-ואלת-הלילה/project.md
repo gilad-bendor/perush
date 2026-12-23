@@ -11,7 +11,8 @@ Round 11 run 4 (2026-12-23). Read `../corpus.md`, `../renderings--kingship-and-d
 
 ## Progress
 Set up 2026-12-23. (The coordinator records each part and review here.)
-- 2026-12-23: DG and NG drafted whole by one translator (510 lines), merged as §K4 of `../renderings--kingship-and-dead.md`, built; `verify --strict` 0 problems. **Next: the independent review.**
+- 2026-12-23: DG and NG drafted whole by one translator (510 lines), merged as §K4 of `../renderings--kingship-and-dead.md`, built; `verify --strict` 0 problems.
+- 2026-12-23: **independently reviewed** (Reviewer 3; separate passes): DG 43, NG 36 of 510 lines changed. `verify --strict`, `check_bible_quotes.py`: 0 problems.
 
 ## Proposals
 
@@ -45,7 +46,7 @@ the open evidence was TLHdig (text, the other manuscripts, the glosses) and the 
 | the stews (*gangati*, BA.BA.ZA, GÚ.GAL, GÚ.GAL.GAL, GÚ.TUR, *euwan*, ARSĀNU); *kuitta* ½ UPNI | `תבשיל־גַּנְגַּתִי, דייסה, תבשיל־חימצה, תבשיל־פולים, תבשיל־עדשים, תבשיל־אֶוַן, תבשיל־אַרְסָנוּ – מכל אחד חצי חופן` | 15.11–12, 16.1–2, 28.3–4 |
 | *nat šeḫelliyaš* / A.A-*aš panzi nu šeḫelliyaš* A.A-*ar* | `והם, אל (מי) הטוהר,` / `אל המים, … הולכים; ואת מי הטוהר` | 9.4–5, 15.4–5, 27.3–4 |
 | *n=at=šan šuḫḫi tianzi n=at* ŠAPAL MUL.ḪI.A *šešzi* | `ועל הגג שָׂמִים; והם תחת הכוכבים שוכבים` | 9.8–9, 15.7–8, 27.5–6 |
-| *kī* / *kī=ma* ANA SÍSKUR X *danzi*; *apē=ma* | `(ואילו) את הללו לטקס X הם לוקחים`; `ואילו את ההם:` | 10.7–10, 11.6–10, 16.5; 15.8, 27.1, 28.1 |
+| *kī* / *kī=ma* ANA SÍSKUR X *danzi*; *apē=ma* | `(ואילו) את הללו לטקס X הם לוקחים`; `ואילו הם –` (the subject; Reviewer 3) | 10.7–10, 11.6–10, 16.5; 15.8, 27.1, 28.1 |
 | (IŠTU) 7 KASKAL 7 KA.GÌR; ḪUR.SAG-*az* ÍD-*az* …; *ḫuittiyanzi* | `משבע דרכים, (ו)משבעה שבילים`; `מן ההר, מן הנהר, (מן הים, מן העמק,) מן הכר … מן השמים, מן הארץ`; `מושכים` | 9.11–10.1, 24.3–6 |
 | MUL-*aš watkuzi*; EGIR SÍSKUR … *tiyazi*; UD n{KAM} QATI | `כוכב מזנק`; `ומאחורי טקס … הוא מתייצב`; `היום ה־n – תַּם.` | 13.8, 17.1, 31.1; 12.5–6, 13.10, 14.1, 17.2–3 |
 

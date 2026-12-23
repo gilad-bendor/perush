@@ -8,7 +8,7 @@
 
 | בלוח | כאן | מה ידוע |
 |---|---|---|
-| ni / nieš | נִי | *nipašuri-* (לפי HPM); מקביל כנראה ל"מעמד" (*manzāzu*) של הכבד הבבלי |
+| ni / nieš | נִי | *nipašuri-* (לפי HPM) |
 | ši / šiš | שִׁי | *šintaḫi-* |
 | ke | קֶה | *keldi-*, חורית "רווחה, שלום" |
 | ta | תָּה | *tanani-* |
@@ -72,9 +72,9 @@
 
 ### 8
 `zi=ma šuriš`
-> ואילו זִי – שׁוּרִי:
+> ואילו זִי, שׁוּרִי:
 - **פירוק:** `zi=ma` – zi(zaḫi)- (an oracle term) + -ma "but" ("זִי"); `šuriš` – šuri- (an oracle term), nom. ("שׁוּרִי").
-- **הערות:** התשובה הראשונה היתה טובה, אלא שנראו בקרביים זִי ושׁוּרִי, והם הפכו אותה (כך גם ב־131–133, ובהיפוך ב־160–162 וב־484–486).
+- **הערות:** (לפי HPM: שני סימנים שנראו יחד, לא "זִי הוא שׁוּרִי".) התשובה הראשונה היתה טובה, אלא שנראו בקרביים זִי ושׁוּרִי, והם הפכו אותה (כך גם ב־131–133, ובהיפוך ב־160–162 וב־484–486).
 
 ### 9
 `NU.SIG₅`
@@ -281,15 +281,15 @@
 
 ### 44
 `A-NA MUNUS.LUGAL=ma=wa memiaš uwāi tiyat`
-> הדבר התייצב על המלכה לאוי,
-- **פירוק:** `A-NA MUNUS.LUGAL=ma=wa` – MUNUS.LUGAL "queen" + -ma "but" + -wa (quot.) ("המלכה"); `memiaš` – memiya(n)- "word, matter" ("הדבר"); `uwāi` – uwāi- "woe" ("לאוי"); `tiyat` – tiya- "step, stand", pret. 3sg ("התייצב").
+> ואילו למלכה הדבר התייצב לאוי,
+- **פירוק:** `A-NA MUNUS.LUGAL=ma=wa` – MUNUS.LUGAL "queen" + -ma "but" + -wa (quot.) ("למלכה"); `memiaš` – memiya(n)- "word, matter" ("הדבר"); `uwāi` – uwāi- "woe" ("לאוי"); `tiyat` – tiya- "step, stand", pret. 3sg ("התייצב").
 - **תרגומים:** HPM: "the affair caused suffering to the queen"
 
 ### 45
 `nu=war=an=kan IŠ-TU É.GAL-LIM katta uyēr`
 > ואותה מן ההיכל למטה שיגרו.
 - **פירוק:** `IŠ-TU É.GAL-LIM` – É.GAL "palace" ("ההיכל"); `katta` – katta "down" ("למטה"); `uyēr` – uiya- "send", pret. 3pl ("שיגרו").
-- **הערות:** ההיכל הוא תמיד "למעלה" (78, 136, 221), והנשלחת ממנו יורדת. זה גירוש; הלוח אינו אומר מי ציווה.
+- **הערות:** ההיכל הוא תמיד "למעלה" (78, 136, 221), והנשלחת ממנו יורדת. HPM מתרגמת "expelled"; הלוח אינו אומר מי ציווה.
 
 ### 46
 `uit=ma=wa MUNUS.LUGAL {URU}wuruliaz A-NA {D}UTU-ŠI EGIR-pa IŠ-PUR`
@@ -322,8 +322,8 @@
 `nu=war=at A-NA DINGIR-LIM arḫa uppi`
 > ואותן אֶל הָאֵל הַעֲבֵר הלאה!'
 - **פירוק:** `A-NA DINGIR-LIM` – DINGIR "deity", with preposition ("הָאֵל"); `arḫa` – arḫa "away" ("הלאה"); `uppi` – upp(a)- "send", imp. 2sg ("הַעֲבֵר").
-- **הקבלה:** [equivalent] ↔ `וְהִנָּם טְמוּנִים בָּאָרֶץ בְּתוֹךְ הָאָהֳלִי` (יהושע ז:כא): רכוש שנועד לאלוה, מוחבר ונמצא, והאסון הציבורי הוא שמביא לגילויו.
-- **הערות:** המלכה מן הגלות מודה שהחזיקה בידה את רכוש הָאֵל, ומבקשת מן המלך להשיב אותו. החולי והעטרה עדיין לא נקשרו זה בזה; זה מה שהאותות עתידים לומר.
+- **הקבלה:** [equivalent] ↔ `וְהִנָּם טְמוּנִים בָּאָרֶץ בְּתוֹךְ הָאָהֳלִי` (יהושע ז:כא): רכוש השייך לאלוה מתגלה אצל אדם, והפגע הוא שמביא לגילויו. [divergence] עכן טמן; המלכה הניחה בבית פקיד המשק, והיא עצמה אומרת היכן.
+- **הערות:** המלכה, אחרי שנשלחה מן ההיכל, אומרת היכן העטרה ומבקשת מן המלך להעבירה לָאֵל. החולי והעטרה עדיין לא נקשרו זה בזה; זה מה שהאותות עתידים לומר.
 
 ### 52
 `nu eni GILIM KÙ.SI₂₂ wemier`
@@ -335,13 +335,13 @@
 > ואצלה היו מונחים בז זהב, אשכול גפן מאבן, שמונה פִּינְקִיתָה של פרח, גבה ועפעף של אבן;
 - **פירוק:** `kattann=a=šši` – kattan "beside, with it" + -a "also" + =ši "to him, his" ("ואצלה"); `SUR₁₄.DÙ.A{MUŠEN}` – SUR₁₄.DÙ.A{MUŠEN} "falcon" ("בז"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `{GIŠ}GEŠTIN` – GEŠTIN "vine, wine" ("גפן"); `ÍS-ḪU-NA-TÙ` – ISḪUNNATU (Akk.) "bunch of grapes" ("אשכול"); `NA₄` – NA₄ "stone" ("אבן"); `8` – 8 "eight" ("שמונה"); `A-IA-RI` – AYARU (Akk.) "blossom, rosette" ("פרח"); `𒀹pinkita` – pinkit- (Luwian; Akk. pinku "knob"): pendants or caps ("פִּינְקִיתָה"); `ŠU-ÚR` – ŠŪR ĪNI (Akk.) "eyebrow(s)" ("גבה"); `E-NI` – ĪNU "eye", gen. (see ŠŪR, KAPPI); `KAP-P[Í]` – KAPPI ĪNI (Akk.) "wing of the eye", eyelid ("עפעף"); `ŠA NA₄` – NA₄ "stone" ("אבן"); `kittat` – ki- "lie", pret. 3sg mp. ("מונחים").
 - **תרגומים:** HPM: "and with it lay a golden falcon, a grape cluster of (precious) stone, eight rosette-shaped pendants, eyebrow(s) (and) eye lid(s) of (precious) stone."
-- **הערות:** גבה ועפעף של אבן הם חלקים של פסל. לצד הידיעה ש"את עיני הָאֵל תפסה" (25) קשה שלא לחשוב שהם שייכים לאותו פסל; הלוח אינו אומר זאת.
+- **הערות:** גבה ועפעף של אבן הם חלקים של פסל. לצד הידיעה ש"את עיני הָאֵל תפסה" (25) אפשר לחשוב על אותו פסל; הלוח אינו אומר זאת.
 
 ### 54
 `n=at=kan I-NA É {NA₄}ḫekur {D}KAL A-NA ALAM MUNUS.LUGAL anda pēter`
 > ואותם אל בית־הצוק של אֵל הַמָּגֵן, אל פסל המלכה, נשאו פנימה.
 - **פירוק:** `I-NA É` – É "house", d.-l. ("בית"); `{NA₄}ḫekur` – {NA₄}ḫekur "rock(-sanctuary)" ("הצוק"); `{D}KAL` – {D}KAL (= {D}LAMMA) "the Protective god", the Stag-god ("אֵל הַמָּגֵן"); `A-NA ALAM` – ALAM "statue", d.-l. ("פסל"); `MUNUS.LUGAL` – MUNUS.LUGAL "queen" ("המלכה"); `anda` – anda "in(to)" ("פנימה"); `pēter` – peda- "carry", pret. 3pl ("נשאו").
-- **הערות:** השליחים מביאים את האוצר אל המקום הלא נכון: לא אל הָאֵל שביקש, אלא אל פסל המלכה.
+- **הערות:** החפצים מגיעים לא אל הָאֵל של ארושנה אלא אל פסל המלכה.
 
 ### 55
 `𒀹takkiššara=ma=wa=kan 𒀹atupalaššan kue anda kittat`
@@ -471,7 +471,7 @@
 `DUMU.MUNUS.GAL kuit {f}ammatallan I-NA É.GAL-LIM karuššiyantili šarā w[idāet]`
 > ומה שהנסיכה הגדולה הביאה את אַמַּתַּלָּה בשתיקה למעלה אל ההיכל –
 - **פירוק:** `DUMU.MUNUS.GAL` – DUMU.MUNUS.GAL "great daughter", great princess (a title) ("הנסיכה הגדולה"); `kuit` – kui- "what; that, because" ("מה ש"); `{f}ammatallan` – {f}Ammat(t)alla- (a woman) ("אַמַּתַּלָּה"); `I-NA É.GAL-LIM` – É.GAL "palace" ("ההיכל"); `karuššiyantili` – karuššiyantili "in silence, secretly" ("בשתיקה"); `šarā` – šarā "up" ("למעלה"); `w[idāet]` – uda- "bring", pret. 3sg ("הביאה").
-- **הערות:** "הבת הגדולה" (DUMU.MUNUS.GAL) היא תואר של נסיכה בחצר. מעשה שנעשה "בשתיקה", בלי שאיש דיווח עליו, הוא עילה בפני עצמה: הָאֵל ידע, ואנשי החצר לא.
+- **הערות:** "הבת הגדולה" (DUMU.MUNUS.GAL) היא תואר של נסיכה בחצר. מעשה שנעשה "בשתיקה", בלי שאיש דיווח עליו, נבחן כעילה אפשרית לזעם.
 
 ### 79
 `nu=z(a) mān DINGIR-LIM apadda šer TUKU.TUKU-wanza`
@@ -500,8 +500,8 @@
 
 ### 84
 `punuššuweni=ma nāwi`
-> ואילו אנו טרם נשאל (עליו),
-- **פירוק:** `punuššuweni=ma` – punušš- "question", pres. 1pl + -ma "but" ("נשאל"); `nāwi` – nāwi "not yet" ("טרם").
+> ואילו אנו טרם שאלנו (עליו),
+- **פירוק:** `punuššuweni=ma` – punušš- "question", pres. 1pl + -ma "but" ("שאלנו"); `nāwi` – nāwi "not yet" ("טרם").
 
 ### 85
 `mān memiaš ašanza`
@@ -627,7 +627,7 @@
 `nu=war=at=z(a) DINGIR-LIM šāk`
 > את זה, הָאֵל, דע!
 - **פירוק:** `DINGIR-LIM` – DINGIR "deity" ("הָאֵל"); `šāk` – šakk- "know", imp. 2sg ("דע").
-- **הערות:** המלכה פונה אל הָאֵל עצמו ומבקשת שיֵדע וילך אחרי פַּלָּא. צורף בשם פַּלָּא נזכר בלוח אחר בעניין רכוש שנעלם, והמבוא של HPM מזהה את השניים.
+- **הערות:** המלכה פונה אל הָאֵל עצמו ומבקשת שיֵדע וילך אחרי פַּלָּא. צורף בשם פַּלָּא נזכר בלוח אחר בעניין רכוש שנעלם, ולפי המבוא של HPM קרוב לוודאי שזה אותו אדם.
 
 ### 108
 `{m}pallānn=a=wa=kan EGIR-an iyaḫḫut`
@@ -656,7 +656,7 @@
 
 ### 113
 `n=an punuššuweni`
-> ועליו נשאל –
+> ועליו אנו נשאל –
 - **פירוק:** `punuššuweni` – punušš- "question", pres. 1pl ("נשאל").
 - **הערות:** "מונח מאחור": נדחה. החוקרים מתחייבים בפני הָאֵל להמשיך בחקירה.
 
@@ -732,14 +732,14 @@
 
 ### 127
 `nu=war=[at=k]an A-NA DINGIR-LIM {URU}arušna kuit pešteni`
-> מה שאתם נותנים אותם לָאֵל של אַרוּשְׁנָה –
-- **פירוק:** `A-NA DINGIR-LIM` – DINGIR "deity", with preposition ("הָאֵל"); `{URU}arušna` – {URU}Arušna- (a place) ("ארושנה"); `kuit` – kui- "what; that, because" ("מה ש"); `pešteni` – pai- "give", pres. 2pl ("נותנים").
+> כי אתם נותנים אותם לָאֵל של אַרוּשְׁנָה –
+- **פירוק:** `A-NA DINGIR-LIM` – DINGIR "deity", with preposition ("הָאֵל"); `{URU}arušna` – {URU}Arušna- (a place) ("ארושנה"); `kuit` – kui- "what; that, because" ("כי"); `pešteni` – pai- "give", pres. 2pl ("נותנים").
 
 ### 128
 `nu=wa=kan dāliyatten kuitki`
 > הותירו משהו!'"
 - **פירוק:** `dāliyatten` – dāliya- "leave", imp. 2pl ("הותירו"); `kuitki` – kuiški "something, at all", n. ("משהו").
-- **הערות:** חלום נגד חלום. בראשון ביקש הָאֵל את העטרה (39); כאן "מישהו" בלא שם מצווה להשאיר משהו לפסלה של המלכה. אנשי החקירה אינם מכריעים מי דיבר בחלום. הם שואלים אם החלום הוא שהרגיז.
+- **הערות:** חלום נגד חלום. בראשון ביקש הָאֵל את העטרה (39); כאן "מישהו" בלא שם מצווה להשאיר משהו שם. אנשי החקירה אינם מכריעים מי דיבר בחלום. הם שואלים אם החלום הוא שהרגיז.
 
 ### 129
 `nu mān kāš zilaš apēz [kiš]at`
@@ -758,7 +758,7 @@
 
 ### 132
 `zi=ma šuriš`
-> ואילו זִי – שׁוּרִי:
+> ואילו זִי, שׁוּרִי:
 - **פירוק:** כמו 8.
 
 ### 133
@@ -848,7 +848,7 @@
 `KI.MIN`
 > וכו';
 - **פירוק:** `KI.MIN` – KI.MIN "ditto" ("וכו'").
-- **הערות:** KI.MIN, "כמו לעיל", מקצר נוסח קבוע שאינו חוזר ונכתב. כאן, ובכל סעיף שבו מציעים לָאֵל תשלום, הוא עומד במקום "ואם אתה, הָאֵל, כך אישרת" (158).
+- **הערות:** KI.MIN, "כמו לעיל", מקצר נוסח קבוע שאינו חוזר ונכתב. בסעיפים שבהם מציעים לָאֵל תשלום הוא עומד במקום "ואם אתה, הָאֵל, כך אישרת" (158). במקומות אחרים HPM משלימה נוסח אחר: כאן "יהיו הקרביים לא טובים", וב־304, 326, 397 ו־404 "ואין עוד מאומה אחר".
 
 ### 149
 `[…] … GAM-an arḫa GAR-ru`
@@ -886,7 +886,7 @@
 
 ### 155
 `n=a[t] ariyaweni (erasure)`
-> ועליו נשאל באות,
+> ועליו אנו נשאל באות,
 - **פירוק:** `ariyaweni` – ariya- "ask by oracle", pres. 1pl ("נשאל באות").
 
 ### 156
@@ -918,7 +918,7 @@
 
 ### 161
 `zi=ma šuriš`
-> ואילו זִי – שׁוּרִי:
+> ואילו זִי, שׁוּרִי:
 - **פירוק:** כמו 8.
 
 ### 162
@@ -1129,8 +1129,8 @@
 
 ### 201
 `{D}UTU-ŠI=ma=kan memian menaḫḫanda kaništa`
-> ואילו שִׁמְשִׁי את הדבר מנגד הכיר,
-- **פירוק:** `{D}UTU-ŠI=ma=kan` – {D}UTU-ŠI "My Sun", His Majesty + -ma "but" ("שִׁמְשִׁי"); `memian` – memiya(n)- "word, matter" ("הדבר"); `menaḫḫanda` – menaḫḫanda "facing, against" ("מנגד"); `kaništa` – kane/išš- "recognize", pret. 3sg ("הכיר").
+> ואילו שִׁמְשִׁי את הדבר *מנגד הכיר*,
+- **פירוק:** `{D}UTU-ŠI=ma=kan` – {D}UTU-ŠI "My Sun", His Majesty + -ma "but" ("שִׁמְשִׁי"); `memian` – memiya(n)- "word, matter" ("הדבר"); `menaḫḫanda` – menaḫḫanda "facing, against" ("*מנגד*"); `kaništa` – kane/išš- "recognize", pret. 3sg ("*הכיר*").
 - **תרגומים:** HPM: "but His Majesty had already anticipated the matter:"
 
 ### 202
@@ -1176,7 +1176,7 @@
 `nu mān DINGIR-LIM apadda šer A-NA {D}UTU-ŠI zankilatar kuitki šanaḫta`
 > ואם אתה, הָאֵל, גם על זה דרשת משִׁמְשִׁי קנס כלשהו –
 - **פירוק:** `DINGIR-LIM` – DINGIR "deity" ("הָאֵל"); `apadda` – apa- + -a: "that too", or apadda(n) šer "therefore" ("זה"); `šer` – šer "over, because of" ("על"); `A-NA {D}UTU-ŠI` – {D}UTU-ŠI "My Sun", His Majesty, with preposition ("שִׁמְשִׁי"); `zankilatar` – zankilatar "penalty, fine" ("קנס"); `kuitki` – kuiški "something, at all", n. ("כלשהו"); `šanaḫta` – šanḫ- "seek, demand", pret. 2sg ("דרשת").
-- **הערות:** *zankilatar*, "קנס", מוטל על אדם; *šarnikzel*, "פיצוי", משיב דבר שאבד. הלוח מבחין ביניהם בעקביות.
+- **הערות:** *zankilatar*, "קנס", מוטל על אדם; *šarnikzel*, "פיצוי", משיב דבר שאבד. HPM מציינת שהלוח מחלק את הנתינות לשתי הקבוצות האלה.
 
 ### 210
 `nu SU{MEŠ} NU.SIG₅-du`
@@ -1235,6 +1235,7 @@
 > ואילו שִׁמְשִׁי עמה לא (היה),
 - **פירוק:** `{D}UTU-ŠI=ma=šši` – {D}UTU-ŠI "My Sun", His Majesty + -ma "but" + =ši "to him, his" ("שִׁמְשִׁי"); `kattan` – kattan "with, beside" ("עמה").
 - **תרגומים:** HPM: "but His Majesty was not with her"
+- **הערות:** אין פועל. ב"(היה)" הפועל מושלם מן השורה הבאה (כך HPM). אפשר גם שהסופר השמיט "טען": בסיכום, 256, כתוב על אותו עניין "ואילו שִׁמְשִׁי עמה לא טען".
 
 ### 221
 `{f}pattiyaš=ma=kan I-NA É.GAL-LIM šer ēšta`
@@ -1271,7 +1272,7 @@
 `ammuk=ma=wa KALA.GA-aš GÉŠPU-aš anda tamaššan ḫarzi`
 > ואילו אותי אגרוף חזק לוחץ פנימה!"
 - **פירוק:** `ammuk=ma=wa` – ammuk "I, me" + -ma "but" + -wa (quot.) ("אותי"); `KALA.GA-aš` – KALA.GA "strong", nom. ("חזק"); `GÉŠPU-aš` – GÉŠPU "fist, force", nom. ("אגרוף"); `anda` – anda "in(to)" ("פנימה"); `tamaššan` – tamašš- "press, oppress", part. + ḫar(k)- (perfect) ("לוחץ").
-- **הערות:** אחד הקולות החשופים ביותר בלוח: מלכה שאיש אינו שומע לה, וכוח שלא נקרא בשמו לוחץ אותה. החוקרים מצטטים אותה כדי לברר אם תלונתה היא שהרגיזה את הָאֵל.
+- **הערות:** המלכה אומרת שלא שמעו לה ושכוח, שאינו נקרא בשמו, לוחץ אותה. החוקרים מצטטים אותה כדי לברר אם תלונתה היא שהרגיזה את הָאֵל.
 
 ### 228
 `nu mān zilaš apēz kišat`
@@ -1302,7 +1303,7 @@
 
 ### 233
 `{f}ammattallan kuit DUMU.MUNUS.GAL I-NA É.GAL-LIM karuššiyantili šarā widāet`
-> ומה שאת אַמַּתַּלָּה הנסיכה הגדולה הביאה אל ההיכל בשתיקה למעלה;
+> ומה שאת אַמַּתַּלָּה הנסיכה הגדולה הביאה בשתיקה למעלה אל ההיכל;
 - **פירוק:** `{f}ammattallan` – {f}Ammat(t)alla- (a woman) ("אַמַּתַּלָּה"); `kuit` – kui- "what; that, because" ("מה ש"); `DUMU.MUNUS.GAL` – DUMU.MUNUS.GAL "great daughter", great princess (a title) ("הנסיכה הגדולה"); `I-NA É.GAL-LIM` – É.GAL "palace" ("ההיכל"); `karuššiyantili` – karuššiyantili "in silence, secretly" ("בשתיקה"); `šarā` – šarā "up" ("למעלה"); `widāet` – uda- "bring", pret. 3sg ("הביאה").
 
 ### 234
@@ -1404,7 +1405,7 @@
 
 ### 253
 `DINGIR-LIM=ya=kan kuit ŠÀ É DINGIR-LIM TUKU.TUKU-atti SI×SÁ-at`
-> וגם הָאֵל, מה שבתוך בית הָאֵל נקבע באות בזַעַם;
+> וגם מה שהָאֵל בתוך בית הָאֵל נקבע באות בזַעַם;
 - **פירוק:** `DINGIR-LIM=ya=kan` – DINGIR "deity" + -ya "and, also" ("הָאֵל"); `kuit` – kui- "what; that, because" ("מה ש"); `É` – É "house" ("בית"); `DINGIR-LIM` – DINGIR "deity" ("הָאֵל"); `TUKU.TUKU-atti` – TUKU.TUKU-att- (kartimmiyatt-) "anger", d.-l. ("בזעם"); `SI×SÁ-at` – SI×SÁ (ḫandai-) "be determined (by oracle)", pret. 3sg mp. ("נקבע באות").
 
 ### 254
@@ -1455,14 +1456,15 @@
 
 ### 263
 `Ú-NU-TE{MEŠ}=wa kueka tepauwa`
-> 'חפצים מעטים אחדים –
+> 'חפצים מעטים אחדים
 - **פירוק:** `Ú-NU-TE{MEŠ}=wa` – UNŪTU "implements, objects", pl. + -wa (quot.) ("חפצים"); `kueka` – kuiški "some", n. pl. ("אחדים"); `tepauwa` – tepu- "little, few", n. pl. ("מעטים").
 
 ### 264
 `DUMU.MUNUS.GAL A-NA Ú-NU-TE{MEŠ} menaḫḫanda iyat`
-> הנסיכה הגדולה עשתה (אחרים) מול החפצים,
-- **פירוק:** `DUMU.MUNUS.GAL` – DUMU.MUNUS.GAL "great daughter", great princess (a title) ("הנסיכה הגדולה"); `A-NA Ú-NU-TE{MEŠ}` – UNŪTU "implements, objects", pl. ("החפצים"); `menaḫḫanda` – menaḫḫanda "facing, against" ("מול"); `iyat` – iya- "do, make", pret. 3sg ("עשתה").
+> עשתה הנסיכה הגדולה כנגד החפצים,
+- **פירוק:** `DUMU.MUNUS.GAL` – DUMU.MUNUS.GAL "great daughter", great princess (a title) ("הנסיכה הגדולה"); `A-NA Ú-NU-TE{MEŠ}` – UNŪTU "implements, objects", pl. ("החפצים"); `menaḫḫanda` – menaḫḫanda "facing, against" ("כנגד"); `iyat` – iya- "do, make", pret. 3sg ("עשתה").
 - **תרגומים:** HPM: "The great princess replaced (them) with (other) implements"
+- **הערות:** "חפצים מעטים" (263) הם המושא של "עשתה": היא עשתה מעטים כנגד החפצים, כלומר במקומם, ואותם העבירה. כך קריאתנו; HPM מפרידה בין שתי השורות ("the implements that (were already) few").
 
 ### 265
 `nu=war=at A-NA DINGIR-LIM {URU}arušna uppešta`
@@ -1473,7 +1475,7 @@
 
 ### 266
 `nu apūn memian punuššuweni`
-> ועל הדבר ההוא נשאל,
+> ועל הדבר ההוא אנו נשאל,
 - **פירוק:** `apūn` – apa- "that"; `memian` – memiya(n)- "word, matter" ("הדבר"); `punuššuweni` – punušš- "question", pres. 1pl ("נשאל").
 
 ### 267
@@ -1506,7 +1508,7 @@
 
 ### 272
 `[a]pūšš=a punuššuweni`
-> גם עליהם נשאל;
+> גם עליהם אנו נשאל;
 - **פירוק:** `[a]pūšš=a` – apa- "that" + -a "also" ("עליהם"); `punuššuweni` – punušš- "question", pres. 1pl ("נשאל").
 
 ### 273
@@ -1626,7 +1628,7 @@
 
 ### 295
 `nu mān DINGIR-LIM apadda šer šarnikzel Ú-UL kuitki šanaḫta`
-> ואם אתה, הָאֵל, גם על זה לא דרשת פיצוי כלל –
+> ואם אתה, הָאֵל, גם על זה פיצוי לא דרשת כלל –
 - **פירוק:** `DINGIR-LIM` – DINGIR "deity" ("הָאֵל"); `apadda` – apa- + -a: "that too", or apadda(n) šer "therefore" ("זה"); `šer` – šer "over, because of" ("על"); `šarnikzel` – šarnikzel "compensation, reparation" ("פיצוי"); `Ú-UL` – UL "not" ("לא"); `kuitki` – kuiški "something, at all", n. ("כלל"); `šanaḫta` – šanḫ- "seek, demand", pret. 2sg ("דרשת").
 
 ### 296
@@ -1700,9 +1702,10 @@
 
 ### 309
 `kūn=ma=kan INIM {f}pattiy[a … ša]rnikzilaš A-NA {f}ḫepamūwa EGIR-pa tiyer`
-> ואילו את הדבר הזה, של פַּתִּיָּה, [… של] הפיצוי, אל חֶפַּמוּוָה בחזרה שָׂמוּ.
-- **פירוק:** `kūn=ma=kan` – kā- "this", acc. + -ma "but" ("הזה"); `INIM` – INIM (memiya-, uttar) "word, matter, affair" ("דבר"); `{f}pattiy[a` – {f}Pattiya- (a woman) ("פַּתִּיָּה"); `ša]rnikzilaš` – šarnikzel "compensation, reparation" ("הפיצוי"); `A-NA {f}ḫepamūwa` – {f}Ḫepamuwa- (a woman) ("חֶפַּמוּוָה"); `EGIR-pa` – EGIR-pa (āppa) "back" ("בחזרה"); `tiyer` – dai- "put", pret. 3pl (EGIR-pa "refer back; postpone") ("שָׂמוּ").
+> ואילו את הדבר הזה, של פַּתִּיָּה, [… של] הפיצוי, לחֶפַּמוּוָה מאחור שָׂמוּ.
+- **פירוק:** `kūn=ma=kan` – kā- "this", acc. + -ma "but" ("הזה"); `INIM` – INIM (memiya-, uttar) "word, matter, affair" ("דבר"); `{f}pattiy[a` – {f}Pattiya- (a woman) ("פַּתִּיָּה"); `ša]rnikzilaš` – šarnikzel "compensation, reparation" ("הפיצוי"); `A-NA {f}ḫepamūwa` – {f}Ḫepamuwa- (a woman) ("חֶפַּמוּוָה"); `EGIR-pa` – EGIR-pa (āppa) "back" ("מאחור"); `tiyer` – dai- "put", pret. 3pl (EGIR-pa "refer back; postpone") ("שָׂמוּ").
 - **תרגומים:** HPM: "They have postponed this affair of Pattiya concerning the […] of the reparation for Ḫepamuwa."
+- **הערות:** "מאחור שָׂמוּ" הוא הצד הפעיל של "מונח מאחור" (99, 112): דחו את הדבר והשאירו אותו לחֶפַּמוּוָה, שתסיים אותו גם לפי 480.
 
 ### 310
 `maḫḫan=ma {f}ḫepam[u-… …]`
@@ -1824,8 +1827,8 @@
 
 ### 333
 `eni=kan kue Ú-NU-T[E{MEŠ} … I-NA É {NA₄}ḫek]ur {D}KAL (erasure) ēšta`
-> הדבר ההוא, החפצים אשר [… בבית־הצוק] של אֵל הַמָּגֵן היו,
-- **פירוק:** `eni=kan` – aši / eni "that (aforesaid)", n. ("הדבר ההוא"); `Ú-NU-T[E{MEŠ}` – UNŪTU "implements, objects", pl. ("החפצים"); `I-NA É` – É "house", d.-l. ("בית"); `{NA₄}ḫek]ur` – {NA₄}ḫekur "rock(-sanctuary)" ("הצוק"); `{D}KAL` – {D}KAL (= {D}LAMMA) "the Protective god", the Stag-god ("אֵל הַמָּגֵן"); `ēšta` – eš- "be", pret. 3sg ("היו").
+> החפצים ההם אשר [… בבית־הצוק] של אֵל הַמָּגֵן היו,
+- **פירוק:** `eni=kan` – aši / eni "that (aforesaid)", n. ("ההם"); `Ú-NU-T[E{MEŠ}` – UNŪTU "implements, objects", pl. ("החפצים"); `I-NA É` – É "house", d.-l. ("בית"); `{NA₄}ḫek]ur` – {NA₄}ḫekur "rock(-sanctuary)" ("הצוק"); `{D}KAL` – {D}KAL (= {D}LAMMA) "the Protective god", the Stag-god ("אֵל הַמָּגֵן"); `ēšta` – eš- "be", pret. 3sg ("היו").
 
 ### 334
 `šarnikzell=a=šmaš kuit kattan SI×SÁ-at`
@@ -1852,7 +1855,7 @@
 > כי תוצאת האות של הקללה טרם הסתיימה."
 - **פירוק:** `zilaš=wa` – zila- "oracle result, outcome", nom. + -wa (quot.) ("תוצאת האות"); `kuit` – kui- "what; that, because" ("כי"); `ḫurtiyaš` – ḫurtai- "curse", gen. ("הקללה"); `nāwi` – nāwi "not yet" ("טרם"); `zinn[attari]` – zinna- "finish", mp. "come to an end", pres. 3sg ("הסתיימה").
 - **תרגומים:** HPM: "because the oracle sign about the curse [has] not yet come to an end.”"
-- **הערות:** קללה "מסתיימת": היא פועלת כל עוד לא נגמרה, ואין טעם להשיב את החפצים לפני כן.
+- **הערות:** קללה "מסתיימת": יש לה סוף, והאות הוא שאומר אם הגיע.
 
 ### 339
 `[… ḫur]tiyaš nāwi zinnattari`
@@ -1903,8 +1906,8 @@
 
 ### 348
 `nu=kan mān I-NA É.LUGAL kuit ḫurtiyaš uttar nūwa EGIR-an`
-> ואם בבית המלך עוד דבר קללה עדיין מאחור,
-- **פירוק:** `I-NA É.LUGAL` – É.LUGAL "house of the king" ("בית המלך"); `ḫurtiyaš` – ḫurtai- "curse", gen. ("קללה"); `uttar` – uttar "word, matter" ("דבר"); `nūwa` – nūwa "still" ("עדיין"); `EGIR-an` – EGIR-an "behind, after" ("מאחור").
+> ואם (זה) כי בבית המלך דבר־קללה עדיין מאחור,
+- **פירוק:** `I-NA É.LUGAL` – É.LUGAL "house of the king" ("בית המלך"); `kuit` – kui- "what; that, because" ("כי"); `ḫurtiyaš` – ḫurtai- "curse", gen. ("קללה"); `uttar` – uttar "word, matter" ("דבר"); `nūwa` – nūwa "still" ("עדיין"); `EGIR-an` – EGIR-an "behind, after" ("מאחור").
 - **הערות:** הקללה דבקה בבית, לא רק באדם.
 
 ### 349
@@ -1944,8 +1947,8 @@
 
 ### 356
 `namma=ma=kan ŠÀ É.LUGAL (erasure) wekuwar naw[i? …]`
-> ואילו עוד בתוך בית המלך הבקשה טרם? […] –
-- **פירוק:** `namma=ma=kan` – namma "still, further" + -ma "but" ("עוד"); `É.LUGAL` – É.LUGAL "house of the king" ("בית המלך"); `wekuwar` – wek- (ER) "ask", verbal noun ("בקשה"); `naw[i?` –  ("טרם?").
+> ועוד: בתוך בית המלך הבקשה טרם? […] –
+- **פירוק:** `namma=ma=kan` – namma "still, further" + -ma "but" ("עוד"); `É.LUGAL` – É.LUGAL "house of the king" ("בית המלך"); `wekuwar` – wek- (ER) "ask", verbal noun ("בקשה"); `naw[i?` – nāwi "not yet" ("טרם?").
 - **תרגומים:** HPM: "and furthermore a demand in the house of the king no[t yet …]"
 
 ### 357
@@ -1967,8 +1970,8 @@
 
 ### 360
 `〈e〉-ni=z(a)=kan kuit {f}ammatallaš DINGIR-LUM I[GI{ḪI.A}-wa ēpta]`
-> הדבר ההוא, שאַמַּתַּלָּה את [עיני] הָאֵל [תפסה]
-- **פירוק:** `〈e〉-ni=z(a)=kan` – ĪNU "eye", gen. (see ŠŪR, KAPPI) + -za (refl.); `{f}ammatallaš` – {f}Ammat(t)alla- (a woman) ("אַמַּתַּלָּה"); `DINGIR-LUM` – DINGIR "deity" ("הָאֵל"); `I[GI{ḪI.A}-wa` – IGI (šakuwa) "eyes", acc. pl. ("עיני"); `ēpta]` – ēpp- "seize, take", pret. 3sg ("תפסה").
+> הדבר ההוא, שאַמַּתַּלָּה את [עיני] הָאֵל [תפסה],
+- **פירוק:** `〈e〉-ni=z(a)=kan` – aši / eni "that (aforesaid)", n. + -za (refl.) ("הדבר ההוא"); `{f}ammatallaš` – {f}Ammat(t)alla- (a woman) ("אַמַּתַּלָּה"); `DINGIR-LUM` – DINGIR "deity" ("הָאֵל"); `I[GI{ḪI.A}-wa` – IGI (šakuwa) "eyes", acc. pl. ("עיני"); `ēpta]` – ēpp- "seize, take", pret. 3sg ("תפסה").
 
 ### 361
 `[n=aš A-NA DINGIR-LIM p]eran EGIR-pa Ú-UL iyatta[t]`
@@ -2006,7 +2009,7 @@
 `zankilatar=ma [IŠ-TU SISK]UR 2 UDU{ḪI.A} SI×SÁ-at 𒉽`
 > ואילו הקנס נקבע באות: [במנחה], שתי צאן.
 - **פירוק:** `zankilatar=ma` – zankilatar "penalty, fine" + -ma "but" ("קנס"); `[IŠ-TU SISK]UR` – SISKUR "offering" ("במנחה"); `2` – 2 "two" ("שתי"); `UDU{ḪI.A}` – UDU "sheep" ("צאן"); `SI×SÁ-at` – SI×SÁ (ḫandai-) "be determined (by oracle)", pret. 3sg mp. ("נקבע באות").
-- **הערות:** אחרי כל השאלות, קנסו של המלך על שתיקתו הוא שתי צאן. מה ששוקל כאן אינו המחיר אלא ההודאה.
+- **הערות:** קנסו של המלך על שתיקתו (203–208): מנחה של שתי צאן.
 
 ## § 23 – הקנס על בן אַמַּתַּלָּה
 
@@ -2037,7 +2040,7 @@
 
 ### 373
 `zi=ma šuriš`
-> ואילו זִי – שׁוּרִי:
+> ואילו זִי, שׁוּרִי:
 - **פירוק:** כמו 8.
 
 ### 374
@@ -2063,7 +2066,7 @@
 
 ### 378
 `{TÚG}termaza 1 TÚG 1 {TÚG}kariūlli kinanda=ya (traces of ca. two or three signs) ŠA MUNUS-TI SI×SÁ-at (erasure?) 𒉽`
-> בבגד־תֶּרְמָה נקבע באות בגד אחד, *ברדס* אחד וגם *ממוינים* … של אשה.
+> בבגד־תֶּרְמָה נקבע באות בגד אחד, *ברדס* אחד וגם (בגדים) *ממוינים* … של אשה.
 - **פירוק:** `{TÚG}termaza` – {TÚG}terma- (a garment), abl. ("בבגד־תֶּרְמָה"); `1` – 1 "one" ("אחד"); `TÚG` – TÚG "garment" ("בגד"); `{TÚG}kariūlli` – {TÚG}kariulli- "hood"? ("*ברדס*"); `kinanda=ya` – kinai- "sort, sift", part. n. pl. + -ya "and, also" ("*ממוינים*"); `ŠA MUNUS-TI` – MUNUS "woman", gen. ("של אשה"); `SI×SÁ-at` – SI×SÁ (ḫandai-) "be determined (by oracle)", pret. 3sg mp. ("נקבע באות").
 
 ## § 24 – אַמַּתַּלָּה הוזהרה, ופטורה מקנס
@@ -2096,8 +2099,8 @@
 
 ### 384
 `[mān DINGIR-LIM] ŠA {f}ammatalla zankilatar Ú-UL kuitki šanaḫta`
-> [ואם אתה, הָאֵל], קנס של אַמַּתַּלָּה לא דרשת כלל –
-- **פירוק:** `[mān` – mān "if" ("ואם"); `DINGIR-LIM]` – DINGIR "deity" ("הָאֵל"); `ŠA {f}ammatalla` – {f}Ammat(t)alla- (a woman) ("אַמַּתַּלָּה"); `zankilatar` – zankilatar "penalty, fine" ("קנס"); `kuitki` – kuiški "something, at all", n. ("כלל"); `šanaḫta` – šanḫ- "seek, demand", pret. 2sg ("דרשת").
+> [אם אתה, הָאֵל], קנס של אַמַּתַּלָּה לא דרשת כלל –
+- **פירוק:** `[mān` – mān "if" ("אם"); `DINGIR-LIM]` – DINGIR "deity" ("הָאֵל"); `ŠA {f}ammatalla` – {f}Ammat(t)alla- (a woman) ("אַמַּתַּלָּה"); `zankilatar` – zankilatar "penalty, fine" ("קנס"); `kuitki` – kuiški "something, at all", n. ("כלל"); `šanaḫta` – šanḫ- "seek, demand", pret. 2sg ("דרשת").
 
 ### 385
 `nu TE{MEŠ} SIG₅-ru`
@@ -2120,12 +2123,12 @@
 `eni=kan kuit {m}zarniya-LÚ-iš Ú-NU-TE{MEŠ} I-NA ŠÀ É {NA₄}ḫekur {D}KAL pēdaš`
 > הדבר ההוא, שזַרְנִיָּה־זִיטִי את החפצים אל תוך בית־הצוק של אֵל הַמָּגֵן נשא –
 - **פירוק:** `eni=kan` – aši / eni "that (aforesaid)", n. ("הדבר ההוא"); `{m}zarniya-LÚ-iš` – {m}Zarniya-LÚ (Zarniyaziti; a man) ("זַרְנִיָּה־זִיטִי"); `Ú-NU-TE{MEŠ}` – UNŪTU "implements, objects", pl. ("החפצים"); `É` – É "house" ("בית"); `{NA₄}ḫekur` – {NA₄}ḫekur "rock(-sanctuary)" ("הצוק"); `{D}KAL` – {D}KAL (= {D}LAMMA) "the Protective god", the Stag-god ("אֵל הַמָּגֵן"); `pēdaš` – peda- "carry", pret. 3sg ("נשא").
-- **הערות:** עתה נקרא בשמו האיש שנשא את האוצר אל המקום הלא נכון (54, 66).
+- **הערות:** עתה נקרא בשמו האיש שנשא את האוצר אל בית־הצוק (54, 66).
 
 ### 389
 `[mān DINGIR-LIM Š]A {m}zarniya-LÚ zankilatar Ú-UL kuitki šanaḫta`
-> [ואם אתה, הָאֵל], קנס של זַרְנִיָּה־זִיטִי לא דרשת כלל –
-- **פירוק:** `[mān` – mān "if" ("ואם"); `DINGIR-LIM` – DINGIR "deity" ("הָאֵל"); `Š]A {m}zarniya-LÚ` – {m}Zarniya-LÚ (Zarniyaziti; a man) ("זַרְנִיָּה־זִיטִי"); `zankilatar` – zankilatar "penalty, fine" ("קנס"); `kuitki` – kuiški "something, at all", n. ("כלל"); `šanaḫta` – šanḫ- "seek, demand", pret. 2sg ("דרשת").
+> [אם אתה, הָאֵל], קנס של זַרְנִיָּה־זִיטִי לא דרשת כלל –
+- **פירוק:** `[mān` – mān "if" ("אם"); `DINGIR-LIM` – DINGIR "deity" ("הָאֵל"); `Š]A {m}zarniya-LÚ` – {m}Zarniya-LÚ (Zarniyaziti; a man) ("זַרְנִיָּה־זִיטִי"); `zankilatar` – zankilatar "penalty, fine" ("קנס"); `kuitki` – kuiški "something, at all", n. ("כלל"); `šanaḫta` – šanḫ- "seek, demand", pret. 2sg ("דרשת").
 
 ### 390
 `nu MUŠEN˽ḪUR-RI SIG₅-ru (erasure)`
@@ -2299,8 +2302,8 @@
 
 ### 423
 `uktūri=ma=šši šer ši KASKAL 10 {ŠÀ}DIR`
-> ומעל ה*נצחי* שלו – שִׁי, הדרך, עשרה פיתולי מעיים:
-- **פירוק:** `uktūri=ma=šši` – uktūri- "firm, everlasting" (an oracle term) + -ma "but" + =ši "to him, his" ("ה*נצחי* שלו"); `šer` – šer "over, because of" ("ומעל"); `ši` – ši(ntaḫi)- (an oracle term) ("שִׁי"); `KASKAL` – KASKAL "road, path" (an oracle term) ("הדרך"); `10` – 10 "ten" ("עשרה"); `{ŠÀ}DIR` – {ŠÀ}TIR / DIR (TĪRĀNU) "coils of the intestines" ("פיתולי מעיים").
+> ומעל *הנצחי* שלו – שִׁי, הדרך, עשרה פיתולי מעיים:
+- **פירוק:** `uktūri=ma=šši` – uktūri- "firm, everlasting" (an oracle term) + -ma "but" + =ši "to him, his" ("*הנצחי* שלו"); `šer` – šer "over, because of" ("ומעל"); `ši` – ši(ntaḫi)- (an oracle term) ("שִׁי"); `KASKAL` – KASKAL "road, path" (an oracle term) ("הדרך"); `10` – 10 "ten" ("עשרה"); `{ŠÀ}DIR` – {ŠÀ}TIR / DIR (TĪRĀNU) "coils of the intestines" ("פיתולי מעיים").
 
 ### 424
 `SIG₅`
@@ -2329,8 +2332,9 @@
 
 ### 429
 `ni GÙB-laza=maš arḫayan ši {GIŠ}TUKUL GÙB-laš EGIR-pa duwarnanza ŠU-TI ZAG-aš 12 {ŠÀ}DIR`
-> נִי – משמאל להם לבדו, שִׁי, הנשק השמאלי מאחור שבור, שׁוּתִי ימני, שנים עשר פיתולי מעיים:
-- **פירוק:** `ni` – ni(pašuri)- (an oracle term) ("נִי"); `GÙB-laza=maš` – GÙB "left", abl. + =šmaš "them" ("משמאל"); `arḫayan` – arḫayan "apart, separately" ("לבדו"); `ši` – ši(ntaḫi)- (an oracle term) ("שִׁי"); `{GIŠ}TUKUL` – {GIŠ}TUKUL "weapon" (an oracle term) ("הנשק"); `GÙB-laš` – GÙB "left" ("השמאלי"); `EGIR-pa` – EGIR-pa (āppa) "back" ("מאחור"); `duwarnanza` – duwarni- "break", part. nom. ("שבור"); `ŠU-TI` – ŠU-TI (an oracle term; HPM "troops") ("שׁוּתִי"); `ZAG-aš` – ZAG "right" ("ימני"); `12` – 12 "twelve" ("שנים עשר"); `{ŠÀ}DIR` – {ŠÀ}TIR / DIR (TĪRĀNU) "coils of the intestines" ("פיתולי מעיים").
+> נִי; ואילו משמאל הוא לבדו, שִׁי, הנשק השמאלי מאחור שבור, שׁוּתִי ימני, שנים עשר פיתולי מעיים:
+- **פירוק:** `ni` – ni(pašuri)- (an oracle term) ("נִי"); `GÙB-laza=maš` – GÙB "left", abl. + -ma "but" + =aš "he, they" ("ואילו משמאל הוא"); `arḫayan` – arḫayan "apart, separately" ("לבדו"); `ši` – ši(ntaḫi)- (an oracle term) ("שִׁי"); `{GIŠ}TUKUL` – {GIŠ}TUKUL "weapon" (an oracle term) ("הנשק"); `GÙB-laš` – GÙB "left" ("השמאלי"); `EGIR-pa` – EGIR-pa (āppa) "back" ("מאחור"); `duwarnanza` – duwarni- "break", part. nom. ("שבור"); `ŠU-TI` – ŠU-TI (an oracle term; HPM "troops") ("שׁוּתִי"); `ZAG-aš` – ZAG "right" ("ימני"); `12` – 12 "twelve" ("שנים עשר"); `{ŠÀ}DIR` – {ŠÀ}TIR / DIR (TĪRĀNU) "coils of the intestines" ("פיתולי מעיים").
+- **נוסחים:** הלוח כותב GÙB-*la-za-ma-aš ar-ḫa-ia-an*, אותם סימנים כמו ב־422; גם כאן אלה -*ma* "ואילו" ו־=*aš* "הוא", ולא "להם".
 
 ### 430
 `SIG₅`
@@ -2507,7 +2511,7 @@
 `kī=š(a)maš=kan kuit A-NA DINGIR-LIM {URU}arušna ZI-an šanḫiškanzi`
 > הדבר הזה, שדורשים למענם את נפש הָאֵל של אַרוּשְׁנָה –
 - **פירוק:** `kī=š(a)maš=kan` – kā- "this", n. + =šmaš "to them" ("הדבר הזה"); `A-NA DINGIR-LIM` – DINGIR "deity", with preposition ("הָאֵל"); `{URU}arušna` – {URU}Arušna- (a place) ("ארושנה"); `ZI-an` – ZI (ištanza-) "soul, will", acc. ("נפש"); `šanḫiškanzi` – šanḫ- (iter.) "seek", pres. 3pl ("דורשים").
-- **הערות:** "לדרוש את נפש הָאֵל" הוא לחפש מה הוא רוצה. כל הלוח כולו הוא החיפוש הזה.
+- **הערות:** "לדרוש את נפש הָאֵל" הוא לחפש מה הוא רוצה. הלוח כולו הוא חיפוש כזה.
 
 ### 462
 `nu mān ER-war kuitki wemiyanzi`
@@ -2516,7 +2520,7 @@
 
 ### 463
 `mān katta walḫanta kuitki wemiyanzi`
-> אם ימצאו מחץ מטה כלשהו,
+> או אם ימצאו מחץ מטה כלשהו,
 - **פירוק:** `katta` – katta "down" ("מטה"); `walḫanta` – walḫ- + katta "strike down", part. n. pl. ("מחץ"); `kuitki` – kuiški "something, at all", n. ("כלשהו"); `wemiyanzi` – wemiya- "find", pres. 3pl ("ימצאו").
 
 ### 464
@@ -2546,7 +2550,7 @@
 
 ### 469
 `nu menaḫḫanda MUŠEN˽ḪUR-RI kallaranni ER-ker`
-> ושאלו כנגד, על ציפור־החורים, ל*רעה*:
+> ושאלו כנגד, על ציפור־החורים, *לרעה*:
 - **פירוק:** `menaḫḫanda` – menaḫḫanda "facing, against" ("כנגד"); `MUŠEN˽ḪUR-RI` – MUŠEN ḪURRI "bird of the hole" (cave- or shelduck?) ("ציפור־החורים"); `kallaranni` – kallaratar "ill omen, misfortune", d.-l. ("*רעה*"); `ER-ker` – ER (wek-, iter.) "ask", pret. 3pl ("שאלו").
 - **הקבלה:** [equivalent] ↔ `אֲנַסֶּה נָּא רַק הַפַּעַם בַּגִּזָּה` (שופטים ו:לט).
 - **הערות:** שאלה שכנגד: אחרי תשובה טובה שואלים שוב, והפעם מבקשים את הסימן הרע, כדי לוודא.
@@ -2564,7 +2568,7 @@
 
 ### 472
 `paizzi=kan {f}pattiyan DAM {m}pir=wa KASKAL-ši parā pēḫutezzi`
-> תלך ואת פַּתִּיָּה אשת פִּירְוָה אל הדרך החוצה תוליך,
+> תלך אשת פִּירְוָה ותוליך את פַּתִּיָּה החוצה אל הדרך,
 - **פירוק:** `paizzi=kan` – pai- "go", pres. 3sg, serial ("תלך"); `{f}pattiyan` – {f}Pattiya- (a woman) ("פַּתִּיָּה"); `DAM` – DAM "wife" ("אשת"); `{m}pir=wa` – {m}Pirwa- (a man; the tablet writes the name with a break) + -wa (quot.) ("פִּירְוָה"); `KASKAL-ši` – KASKAL "road", d.-l. ("אל הדרך"); `parā` – parā "forth, out" ("החוצה"); `pēḫutezzi` – peḫute- "lead", pres. 3sg ("תוליך").
 
 ### 473
@@ -2582,7 +2586,7 @@
 > "הָאֵל, אָמָה לך!"
 - **פירוק:** `DINGIR-LUM` – DINGIR "deity" ("הָאֵל"); `GÉME-iš=wa=tta` – GÉME "maidservant", nom. + -wa (quot.) + =tta "to you" ("אָמָה").
 - **תרגומים:** HPM: "“O deity! I am your servant.”" – "אני" אינו כתוב. המשפט הוא "אֵל, אָמָה לך", ואפשר גם שאַנַּנְזָה היא האומרת אותו על פַּתִּיָּה.
-- **הערת שוליים:** פַּתִּיָּה, שעל נוכחותה בהיכל רבו המלכה והמלך, נמסרת לבסוף לָאֵל הזועם. לא ברור מי אומר את המלים האלה: היא עצמה, או מי שמוליכה אותה.
+- **הערת שוליים:** פַּתִּיָּה, שעליה כתבה המלכה אל המלך, נמסרת לבסוף לָאֵל הזועם. לא ברור מי אומר את המלים האלה: היא עצמה, או מי שמוליכה אותה.
 
 ## § 30 – חֶפַּמוּוָה תסיים את הדבר
 
@@ -2635,7 +2639,7 @@
 
 ### 485
 `zi=ma 𒀹šuriš`
-> ואילו זִי – שׁוּרִי:
+> ואילו זִי, שׁוּרִי:
 - **פירוק:** כמו 8.
 
 ### 486

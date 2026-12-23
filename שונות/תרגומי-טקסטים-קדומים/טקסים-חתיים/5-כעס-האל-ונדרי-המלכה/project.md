@@ -11,7 +11,8 @@ Round 11 run 4 (2026-12-23). Read `../corpus.md`, `../renderings--kingship-and-d
 
 ## Progress
 Set up 2026-12-23. (The coordinator records each part and review here.)
-- 2026-12-23: OA and QV drafted whole by one translator (888 entries), merged as §K5 of `../renderings--kingship-and-dead.md` (the gate and name gaps of the Proposals fixed in the tables, the escapes removed), built; `verify --strict` 0 problems. **Next: the independent review.**
+- 2026-12-23: OA and QV drafted whole by one translator (888 entries), merged as §K5 of `../renderings--kingship-and-dead.md` (the gate and name gaps of the Proposals fixed in the tables, the escapes removed), built; `verify --strict` 0 problems.
+- 2026-12-23: **independently reviewed** (Reviewer 4; separate passes): OA 33, QV 42 of 888 lines changed. `verify --strict`, `check_bible_quotes.py`: 0 problems.
 
 ## Proposals
 
@@ -94,3 +95,43 @@ QV D2.1 Ù is "dream", not "and"; C2.11 *ú-e-ta-an-ta-at* is *wete-* "build", n
 
 **Parallels (for the index).** OA 1, 4, 27, 42, 51, 64, 164, 285, 434, 444, 469, 486; QV A1.4, 1.5, 7.2, 9.3, 10.2, 17.5, 18.2, B1.6, 2.3, C2.34, D2.1, 2.69, 3.8, E2.3, 3.4. The strongest: OA 285 ↔ 1 Sam 14:38 (the suspects narrowed by yes and no); OA 1 ↔ 2 Kgs 1:2 (a sick king inquires; [divergence]: he asks whether, they ask why);
 OA 4, 469 ↔ Judg 6:39 (the sign reversed); OA 434 ↔ Num 31:23 (vessels through fire); QV A1.4–5 ↔ Gen 28:20, 1 Sam 1:11; QV E3.4 ↔ Qoh 5:3, Deut 23:22 (a vow paid late); QV A9.3 ↔ 1 Sam 6:4 (gold in the shape of the ill).
+
+### Reviewer 4, OA, QV
+Written 2026-12-23. All 888 entries read three times, separately: against the transliteration, parsed line by line (then rank 3 for OA, Christiansen, with the HPM introduction on disk; QV has none: a changed reading there is ours); from a lemma ↔ Hebrew map both ways
+and a script that sets every near-identical pair of lines side by side; and the `>` lines alone. **73 `>` lines changed** (QV 42, OA 31; QV C2.36 and OA 264 in two passes), glosses with them. The clean files are not rebuilt.
+
+**(a) Fidelity: QV 36, OA 23 lines.**
+*QV, grammar and sense.*
+- **A4.6** SIG₅-*ri* is a verb (3sg mp., as B2.3, E2.3; the plague itself "gets well" also in PP 2:112), not "for good": `המגפה *תיטב*, ואת המגפה הרעה`; 4.7 the vow's `[לשַׁרּוּמָּה]`.
+- **A6.2, A11.2** one finite verb ("were pressing") closes the clause: the queen is its object, `כאשר את המלכה ב…`. **A8.5** *kuitman* "until" (as A10.6), `ועד אשר`. **A21.5–6** [*maši*]*wan*: the new statue is the size of the statue of Ištar of Šaḫpina, `[כמידתו]`.
+- **B1.14** "whose soul" had an added "his": `אשר הנפש (תרצה)`. B1.9 `(אחת)` … `(אחרת)`. **C1.7** GE₆ SISKUR *išḫaḫruwaš* `בליל טקס הדמעות`. C1.18 an added "too" removed; C1.11 the lost sign shown. **C2.35** *kuit* "because". **C2.36** the "I", "him" and "for you" ask for a verb: `*איטיב*`.
+- D2.1, 2.61 the queen is the subject of IMUR: `חלום ראתה המלכה באַנְקוּוָה:`. D2.48 the queen speaks: `אומרת`. **D3.14** *kappi-* "small" (as HL1 476), `*הקטן*`. D3.20 the dropped -*ya*.
+- **E2.2** *arān* is a participle without *ḫark-* and stands beside *išḫianteš*: "the earth is held", `האדמה [האפלה] *עצורה*`, not "you have held". E3.3 *apēz* `מזה`; E3.9 =*ši* was dropped. F3.3 *kēdani* belongs to the god: `לָאֵל הזה`. F5.5 "of the king".
+- *Brackets, signs:* A1.2, 3.1 (`…?` for NUN), 4.2, 8.9, B2.4, D2.72, 2.74, F5.6, F9.2. *Vocalized:* A13.9 `אֲחִי`, C1.27 `רָעָב`, C2.40 `יִשְׂבַּע`, E3.14 `אוֹת`.
+*OA, grammar and sense.*
+- **429** the tablet has GÙB-*la-za-ma-aš ar-ḫa-ia-an*, sign for sign as 422 (TLHdig's line in `data`): -*ma*-*aš* "but it", not =*šmaš* "to them": `נִי; ואילו משמאל הוא לבדו,`.
+- **472** the Hebrew made Pattiya the wife of Pirwa: `תלך אשת פִּירְוָה ותוליך את פַּתִּיָּה החוצה אל הדרך,`.
+- **263–264** "a few objects" are the object of "made": `'חפצים מעטים אחדים / עשתה הנסיכה הגדולה כנגד החפצים,`; the added `(אחרים)` goes. Against HPM, said in the note.
+- **309** EGIR-*pa tiyer* is the active of EGIR-*pa kittat* (99, 112): `לחֶפַּמוּוָה מאחור שָׂמוּ` (so HPM: postponed).
+- **8, 132, 161, 373, 485** two signs side by side, not a predicate (HPM's introduction): `ואילו זִי, שׁוּרִי:`. **This replaces the fixed string with the dash.**
+- 44 the dative and -*ma*; 127 *kuit* "since"; 253 `וגם מה שהָאֵל …`; 333 `החפצים ההם אשר` (as 325, 340); 348 *kuit* was rendered `עוד`; 356 *namma=ma* `ועוד:`; 463 the second *mān* `או אם` (as 86, 417); 360 a comma (and a wrong gloss: *eni* had been glossed "eye").
+- `נשאל` / `טרם נשאל` read as a passive: 84 `אנו טרם שאלנו`, 113, 155, 266, 272 `אנו נשאל`.
+
+**(b) Consistency: QV 1, OA 5 lines.** QV E3.4 *parā* `החוצה` (`הלאה` is *arḫa*'s). OA 233 the order of 78; 264 *menaḫḫanda* `כנגד` (as 469); 295 the order of 362, 370; 384, 389 *mān* without *nu* `[אם …]` (as 33, 396). All other fixed strings agree copy against copy, brackets apart.
+
+**(c) Hebrew: QV 6, OA 4 lines.** QV A1.10, 1.11 `כְּבֵנַת` (and the heading); C2.36, D2.64, 2.65 `לָךְ` ("go"); D2.65 `*אַרְאֶה*` ("I shall see"); D2.17 `גָּבַר` ("a man"). OA 201 `*מנגד הכיר*` starred (HPM "had already anticipated"); 378 `(בגדים)`; 423, 469 the star outside the word.
+
+**Cruxes, OA.** *Confirmed:* 3 (starred), 25 (Ammattalla is the subject; literal, both explanations in the note), 27, 42 / 57 (silver / gold), 88 / 129 / 228, 140–141 (`?`, starred), 145, 149 (*kattan arḫa* GAR `הצדה`), **200, 366, 409 active** (240, 227, 258; the passive in the footnote), 213 (starred), 230, 271 (open), 314, 318,
+408 (literal; HPM "shaped like a morning star"), 434 (literal; the halves and two fires are HPM's), **455 "as … so"** (GIM-*an* … QĀTAMMA), 461, 469, **475** (no "I" on the tablet; who speaks stays open), 477–478 (starred). *Changed:* 264, 309, 429. *220:* `(היה)` kept, taken from 221 as HPM does; the note adds that 256 has *arkutta* in the same sentence.
+**Cruxes, QV.** *Confirmed:* A1.2–3 (starred), 2.1, 3.3 (transliterated), 8.3–4, 13.3–4 (starred), 23.5, B1.5, 1.8, 2.5, C1.9–21 (the father rises, draws up and speaks; the wolf is pulled up; *mān* "as if", only in 1.19–21 "whether"), 2.19–20, 2.37–41 (open), D2.9, 2.28, 2.35 (`…?`), 2.40 (starred), 2.46–49, 2.65–66, 2.74, E2.6–7, 3.6–8, 6.3–4,
+7.6 / 8.6 (*peran*, place or time: said in the note), 8.4–5, F7.3, 8.1, 9.2. *Changed:* A3.1, 4.6, 8.5, 21.6, C2.35–36, D3.14, E2.2, 3.9. The gender of the deity follows the name; confirmed.
+
+**Notes, headings, introductions.**
+- *Claims no line carries, removed or softened:* QV A1.1, 1.4, 6.3, 7.2, 10.2, 18.1, B2.3, C1.7, 1.9, 1.19, D2.4, 2.30, 2.37 (she says that it was *not* done), 2.66, E2.1, 3.9, 6.3, 7.6, 8.5; OA 45 (exile), 51 (nothing was hidden; Josh 7:21 now also a [divergence]), 53, 54, 78, 107, 128, 209, 227, 338, 367, 388, 461, 475.
+- *Corrected:* OA 148 (what KI.MIN stands for differs: HPM at 148, 304, 326, 397, 404). *Added:* QV A4.6, B1.14, D3.14, E2.2; OA 220, 264, 309, 429.
+- *Without a source on disk, removed:* the equation of *nipašuri-* with *manzāzu* (the table at the head of OA); wax tablets (QV D2.4).
+- Introductions: QV ("most", not "always / almost all"; the father draws up an old thing, water and a wolf), OA (Tawananna "was sent from the palace"; "ditto").
+- *Index:* OA 51 (Josh 7:21) now has both tags.
+
+**Tables and other texts.** Trap rows that would have caught errors here: `נשאל` with *punušš-* / *ariya-* 1pl., `לך` with =*tta*, `אראה` with *maniyaḫḫ-*, `ישבע` with *ḫaššik-*, `כבנת` with TUDITTUM. K5 stands. `renderings--kingship-and-dead.md` needs no change. For other texts: nothing.
+**Open.** The clean files must be rebuilt: until then `verify --strict` reports "translation != annotated" for the 73 changed lines and nothing else (one justified repeated line, OA 202 / 223). `check_bible_quotes.py` on the four files: 0 problems.

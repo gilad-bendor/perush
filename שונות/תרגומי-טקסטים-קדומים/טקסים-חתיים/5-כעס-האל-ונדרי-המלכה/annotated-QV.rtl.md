@@ -6,17 +6,17 @@
 
 סימנים: `[ ]` – משוחזר; `[…]` – שבור; `…` – סימנים שלא נקראו; `…?` – מלה שנקראה ואינה מובנת; `( )` – הוסף לשם הבנה; `⟨ ⟩` – השלמת השמטה של הסופר; `?` – קריאה או פירוש לא ודאיים; `*…*` – תרגום לא ודאי. המלים הקבועות – `../renderings--kingship-and-dead.md`, `../renderings.md`, `../../מיתוסים-חתיים-וחוריים/renderings.md`, ומלות הנדר של פּוּדוּחֶפָּה ב־`../../תפילות-חתיות/`.
 
-## KUB 15.1+ §1 – חֶבַּת של אוּדָה: פסל, פרח וכבנה בעד חיי המלך
+## KUB 15.1+ §1 – חֶבַּת של אוּדָה: פסל, פרח וכְבֵנָה בעד חיי המלך
 
 ### A1.1
 `{D}ḫe-pát {URU}u-da`
 > חֶבַּת של אוּדָה.
 - **פירוק:** `{D}ḫe-pát` – {D}Ḫepat (a goddess) ("חֶבַּת"); `{URU}u-da` – {URU}Uda- (a town) ("אוּדָה").
-- **הערות:** כל סעיף של הלוח נפתח בשם האל או במלים "חלום המלכה". הלוח הוא מעין פנקס: מה נחלם, מה נדרו ולמי. חֶבַּת היא בת זוגו של אֵל הַסְּעָרָה, ואִמּוֹ של שַׁרּוּמָּה.
+- **הערות:** רבים מסעיפי הלוח נפתחים בשם האל או במלים "חלום המלכה". הלוח הוא מעין פנקס: מה נחלם, מה נדרו ולמי. חֶבַּת היא בת זוגו של אֵל הַסְּעָרָה, ואִמּוֹ של שַׁרּוּמָּה.
 
 ### A1.2
 `Ù-TUM MUNUS.LUGAL INIM {UZU}GÚ.ḪAL-kán GAM ma-ni-⸢ia⸣-[aḫ-ta]`
-> חלום המלכה: דבר ה*גרון* *הפקידה* למטה
+> חלום המלכה: דבר *הגרון* *הפקידה* למטה
 - **פירוק:** `Ù-TUM` – Ù-TUM "dream" ("חלום"); `MUNUS.LUGAL` – MUNUS.LUGAL "queen", nom. ("המלכה"); `INIM` – INIM "word, matter" ("דבר"); `{UZU}GÚ.ḪAL-kán` – {UZU}GÚ.ḪAL "(part of the) throat"? ("*הגרון*"); `GAM` – GAM (katta) "down" ("למטה"); `ma-ni-⸢ia⸣-[aḫ-ta]` – maniyaḫḫ- "hand over", pret. 3sg ("*הפקידה*").
 - **הערות:** קשה: {UZU}GÚ.ḪAL הוא חלק של הצוואר או הגרון; קריאתנו: בחלום היה דבר הנוגע לגרון (כאב? חלק של בהמה?). תחביר הפסוקית נמשך אל השורה הבאה.
 
@@ -31,7 +31,7 @@
 - **פירוק:** `A-NA {D}ḫe-pát` – {D}Ḫepat (a goddess) ("חֶבַּת"); `{URU}u-da` – {URU}Uda- (a town) ("אוּדָה"); `ki-iš-ša-an` – kiššan "thus" ("כך"); `IK-RU-UB` – IKRUB (Akk. karābu) "(s)he vowed", pret. 3sg ("נדרה").
 - **הקבלה:** [equivalent] ↔ `וַתִּדֹּר נֶדֶר וַתֹּאמַר יְהוָה צְבָאוֹת אִם רָאֹה תִרְאֶה` (שמואל א א:יא): אשה נודרת בלשון "אם … ונתתי". [divergence] חנה מבקשת בן ונותנת את הבן עצמו; המלכה מבקשת את חיי בעלה ונותנת זהב.
 - **הערות:** הנדר נעשה בתוך החלום, והוא מחייב כאילו נעשה בהקיץ. לכן הוא נרשם מיד.
-- **הערת שוליים:** כך בנוי כל נדר בלוחות האלה: שם האל, "כך נדרה", תנאי ("אם את שִׁמְשִׁי חי תחזיקי"), ומה יינתן, ולבסוף, אם המשקל לא נקבע, "משקלו אינו נקוב".
+- **הערת שוליים:** כך בנויים רוב הנדרים בלוחות האלה: שם האל, "כך נדרה", תנאי ("אם את שִׁמְשִׁי חי תחזיקי"), ומה יינתן, ולבסוף, אם המשקל לא נקבע, "משקלו אינו נקוב".
 
 ### A1.5
 `⸢ma⸣-a-an-wa DINGIR-LUM GAŠAN-IA {D}UTU-ŠI TI-nu-an ḫar-ti`
@@ -64,13 +64,13 @@
 
 ### A1.10
 `{UZU}GABA-aš-ma-wa-du-za TU-TI-TUM KÙ.SI₂₂ i-ia-mi`
-> ואילו לְחָזֵךְ כבנת זהב אעשה,
-- **פירוק:** `{UZU}GABA-aš-ma-wa-du-za` – {UZU}GABA "breast" + =du "to you", d.-l. ("לְחָזֵךְ"); `TU-TI-TUM` – TUDITTUM (Akk.) "(breast-)pin" ("כבנת"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `i-ia-mi` – iya- (DÙ) "make, do", pres. 1sg ("אעשה").
+> ואילו לְחָזֵךְ כְּבֵנַת זהב אעשה,
+- **פירוק:** `{UZU}GABA-aš-ma-wa-du-za` – {UZU}GABA "breast" + =du "to you", d.-l. ("לְחָזֵךְ"); `TU-TI-TUM` – TUDITTUM (Akk.) "(breast-)pin" ("כְּבֵנַת"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `i-ia-mi` – iya- (DÙ) "make, do", pres. 1sg ("אעשה").
 
 ### A1.11
 `nu-wa-ra-at-za TU-TI-TUM DINGIR-LIM ḫal-zi-iš-ša-an-zi`
-> ואותה 'כבנת הָאֵלָה' יקראו."
-- **פירוק:** `TU-TI-TUM` – TUDITTUM (Akk.) "(breast-)pin" ("כבנת"); `DINGIR-LIM` – DINGIR "deity", gen. ("הָאֵלָה"); `ḫal-zi-iš-ša-an-zi` – ḫalzišša- (iter.) "call", pres. 3pl ("יקראו").
+> ואותה 'כְּבֵנַת הָאֵלָה' יקראו."
+- **פירוק:** `TU-TI-TUM` – TUDITTUM (Akk.) "(breast-)pin" ("כְּבֵנַת"); `DINGIR-LIM` – DINGIR "deity", gen. ("הָאֵלָה"); `ḫal-zi-iš-ša-an-zi` – ḫalzišša- (iter.) "call", pres. 3pl ("יקראו").
 
 ## KUB 15.1+ §2 – חֶבַּת מבקשת תכשיטים בחלום
 
@@ -94,8 +94,8 @@
 
 ### A3.1
 `Ù˽NUN Ù-it-wa-m[u] LUGAL IQ-BI {D}ḫe-pát-wa`
-> חלום?: "בחלום המלך אמר לי: 'חֶבַּת
-- **פירוק:** `Ù˽NUN` – Ù NUN "dream (of) the prince"?, an unclear logogram ("חלום"); `Ù-it-wa-m[u]` – Ù "dream", instr. ("בחלום"); `LUGAL` – LUGAL "king" ("המלך"); `IQ-BI` – QABÛ "say", pret. 3sg ("אמר"); `{D}ḫe-pát-wa` – {D}Ḫepat (a goddess) ("חֶבַּת").
+> חלום …?: "בחלום המלך אמר לי: 'חֶבַּת
+- **פירוק:** `Ù˽NUN` – Ù NUN "dream (of) the prince"?, an unclear logogram ("חלום …?"); `Ù-it-wa-m[u]` – Ù "dream", instr. ("בחלום"); `LUGAL` – LUGAL "king" ("המלך"); `IQ-BI` – QABÛ "say", pret. 3sg ("אמר"); `{D}ḫe-pát-wa` – {D}Ḫepat (a goddess) ("חֶבַּת").
 - **הערות:** דיבור בתוך דיבור בתוך חלום: האלה מדברת אל המלך, והמלך אל המלכה.
 
 ### A3.2
@@ -123,7 +123,7 @@
 
 ### A4.2
 `IK-RU-UB ma-a-an-mu {ḪUR.SA[G} ] x EN-IA`
-> נדרה: "אם לי, [ההר …] … אדוני,
+> נדרה: "אם לי, ההר […] … אדוני,
 - **פירוק:** `IK-RU-UB` – IKRUB (Akk. karābu) "(s)he vowed", pret. 3sg ("נדרה"); `ma-a-an-mu` – mān "if; (in a dream) as if"; `{ḪUR.SA[G}` –  ("ההר"); `EN-IA` – EN-YA "my lord" ("אדוני").
 
 ### A4.3
@@ -143,12 +143,13 @@
 
 ### A4.6
 `ÚŠ-an SIG₅-ri ḪUL-lu-kán Ú[Š-an`
-> את המגפה *לטובה*, ואת המגפה הרעה
-- **פירוק:** `ÚŠ-an` – ÚŠ (ḫinkan) "plague, death", acc. ("המגפה"); `SIG₅-ri` – SIG₅ "good", d.-l. (or "gets well"?) ("*לטובה*"); `ḪUL-lu-kán` – ḪUL-lu- (idalu-) "evil" ("הרעה"); `Ú[Š-an` – ÚŠ (ḫinkan) "plague, death", acc. ("המגפה").
+> המגפה *תיטב*, ואת המגפה הרעה
+- **פירוק:** `ÚŠ-an` – ÚŠ (ḫinkan) "plague, death", nom. ("המגפה"); `SIG₅-ri` – SIG₅ (lazziya-) "get well", pres. 3sg mp. ("*תיטב*"); `ḪUL-lu-kán` – ḪUL-lu- (idalu-) "evil" ("הרעה"); `Ú[Š-an` – ÚŠ (ḫinkan) "plague, death", acc. ("המגפה").
+- **הערות:** SIG₅-*ri* הוא פועל, "ייטב, יחלים", כמו ב־B2.3 וב־E2.3; גם בתפילת המגפה של מוּרְשִׁילִי המגפה עצמה היא ש"תחלים" (PP 2:112).
 
 ### A4.7
 `Ú-UL tar-na-at-ti nu A-NA [{D}LUGAL-ma`
-> לא תְּשַׁלַּח – אל [שַׁרּוּמָּה]
+> לא תְּשַׁלַּח – [לשַׁרּוּמָּה]
 - **פירוק:** `tar-na-at-ti` – tarna- + parā "let go, release", pres. 2sg ("תְּשַׁלַּח"); `A-NA [{D}LUGAL-ma` – {D}LUGAL-ma "Šarruma" (son of Ḫepat) ("שַׁרּוּמָּה").
 
 ### A4.8
@@ -175,14 +176,14 @@
 
 ### A6.2
 `ŠÀ Ù-TI-kán GIM-an MUNUS.LUGAL I-NA {URU}i-ia-am-ma`
-> בתוך החלום, כאשר המלכה באִיַּמָּה,
-- **פירוק:** `Ù-TI-kán` – Ù-TI "dream", gen. ("החלום"); `GIM-an` – GIM-an (maḫḫan) "when" ("כאשר"); `MUNUS.LUGAL` – MUNUS.LUGAL "queen", nom. ("המלכה"); `I-NA {URU}i-ia-am-ma` – {URU}Iyamma- (a town), d.-l. ("אִיַּמָּה").
+> בתוך החלום, כאשר את המלכה באִיַּמָּה,
+- **פירוק:** `Ù-TI-kán` – Ù-TI "dream", gen. ("החלום"); `GIM-an` – GIM-an (maḫḫan) "when" ("כאשר"); `MUNUS.LUGAL` – MUNUS.LUGAL "queen", acc. (the object of the verb in A6.4) ("את המלכה"); `I-NA {URU}i-ia-am-ma` – {URU}Iyamma- (a town), d.-l. ("אִיַּמָּה").
 
 ### A6.3
 `{É}tar-nu-ú-i EGIR-an {LÚ.MEŠ}GURUŠ ku-i-e-eš-ka₄`
 > בבית־הַתַּרְנוּ, מאחור בחורים כלשהם
 - **פירוק:** `{É}tar-nu-ú-i` – {É}tarnu- (a building, perhaps for washing), d.-l. ("בית־הַתַּרְנוּ"); `EGIR-an` – EGIR-an "behind" ("מאחור"); `{LÚ.MEŠ}GURUŠ` – {LÚ}GURUŠ "young man", pl. ("בחורים"); `ku-i-e-eš-ka₄` – kuiški "some", nom. pl. ("כלשהם").
-- **הערות:** חלום של איום: המלכה סגורה בבניין, ובחורים שאינה מכירה דוחקים אותה מאחור. מתוך החלום עצמו היא נודרת, והבניין שבו נלחצה הוא גם המתנה.
+- **הערות:** המלכה בתוך בניין, ובחורים שאינם נקובים בשם דוחקים אותה מאחור. מתוך החלום עצמו היא נודרת, והבניין שבו נלחצה הוא גם המתנה.
 
 ### A6.4
 `ḫa-at-ki-iš-ša-nu-uš-ker MUNUS.LUGAL-ma-za-kán ŠÀ Ù-TI`
@@ -211,7 +212,7 @@
 > "נפש" אחת של זהב, משקלו אינו נקוב, "נפש" אחת של כסף, עשרה שקלים, נדרה.
 - **פירוק:** `1` – 1 "one" ("אחת"); `ZI` – ZI "soul" (an object) (""נפש""); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `⸢KI⸣.LÁ.BI` – KI.LÁ.BI "its weight" ("משקלו"); `NU.GÁL` – NU.GÁL "there is not", i.e. not (fixed) ("אינו נקוב"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `10` – 10 "ten" ("עשרה"); `GÍN` – GÍN "shekel" ("שקלים"); `IK-RU-UB` – IKRUB (Akk. karābu) "(s)he vowed", pret. 3sg ("נדרה").
 - **הקבלה:** [equivalent] ↔ `אִישׁ כִּי יַפְלִא נֶדֶר בְּעֶרְכְּךָ נְפָשֹׁת לַיהוָה` (ויקרא כז:ב): גם שם נודרים נפשות ומשלמים כסף, אבל לפי ערך קבוע; כאן המשקל פתוח.
-- **הערות:** ה"נפש" היא חפץ: דמות קטנה של מתכת יקרה, הניתנת בעד נפש חיה. איך נראתה, הלוחות אינם אומרים. "משקלו אינו נקוב": בשעת הנדר לא נקבע משקל, והנודרת חופשית לקבוע אותו.
+- **הערות:** ה"נפש" היא חפץ: דבר של זהב או של כסף, הניתן בעד נפש חיה. איך נראתה, הלוחות אינם אומרים. "משקלו אינו נקוב": בשעת הנדר לא נקבע משקל, והנודרת חופשית לקבוע אותו.
 
 ## KUB 15.1+ §8 – השבועות שהמלכה אינה יכולה לסיים
 
@@ -238,8 +239,8 @@
 
 ### A8.5
 `⸢ku⸣-it-ma-an-na-aš-za ar-⸢ḫa⸣ BAL-aḫ-ḫi *〈〈nu x〉〉*`
-> וכל עוד אותן לעצמי הלאה *אקריב* –
-- **פירוק:** `⸢ku⸣-it-ma-an-na-aš-za` – kuitman "while, until" + -a + =aš "them" ("וכל עוד אותן"); `ar-⸢ḫa⸣` – arḫa "away, off" ("הלאה"); `BAL-aḫ-ḫi` – BAL (šipant-) "offer", pres. 1sg ("אקריב").
+> ועד אשר אותן לעצמי הלאה *אקריב* –
+- **פירוק:** `⸢ku⸣-it-ma-an-na-aš-za` – kuitman "while, until" + -a + =aš "them" ("ועד אשר אותן"); `ar-⸢ḫa⸣` – arḫa "away, off" ("הלאה"); `BAL-aḫ-ḫi` – BAL (šipant-) "offer", pres. 1sg ("אקריב").
 - **נוסחים:** הסופר כתב "ו־" ועוד סימן, ומחק.
 
 ### A8.6
@@ -260,7 +261,7 @@
 
 ### A8.9
 `[ A-NA {D}UTU]-⸢ŠI⸣-kán ḪUL-lu NÍ.TE-iš-š[i]`
-> […] לשִׁמְשִׁי רעה בגופו
+> [… לשִׁמְשִׁי] רעה בגופו
 - **פירוק:** `A-NA {D}UTU]-⸢ŠI⸣-kán` – {D}UTU-ŠI "My Sun", His Majesty, d.-l. ("לשִׁמְשִׁי"); `ḪUL-lu` – ḪUL-lu- (idalu-) "evil" ("רעה"); `NÍ.TE-iš-š[i]` – NÍ.TE "body" + =ši "his", d.-l. ("בגופו").
 
 ### A8.10
@@ -310,7 +311,7 @@
 > אשר מן הברכיים של הָאֵלָה באתם הלאה,
 - **פירוק:** `A-NA DINGIR-LIM-kán` – DINGIR "deity", d.-l. ("הָאֵלָה"); `gi-nu-wa-az` – genu- "knee, lap", abl. ("מן הברכיים"); `ar-ḫa` – arḫa "away, off" ("הלאה"); `ú-wa-at-tén` – uwa- + arḫa "come away", pret. 2pl ("באתם").
 - **הקבלה:** [equivalent] ↔ `וְתֵלֵד עַל בִּרְכַּי וְאִבָּנֶה גַם אָנֹכִי מִמֶּנָּה` (בראשית ל:ג).
-- **הערות:** "מן הברכיים של האלה": ילדיה. הילדים הקטנים של בית הָאֵלִים הם המתווכים הטובים ביותר, כי הם קרובים לאמם ולאחיהם.
+- **הערות:** "מן הברכיים של האלה": ילדיה. הילדים מתבקשים לדבר אל אחיהם, שַׁרּוּמָּה (A10.4).
 
 ### A10.3
 `nu-mu ma-a-an ku-u-un ⸢INIM⸣-an iš-ta-ma-aš-⸢te⸣-ni`
@@ -358,8 +359,8 @@
 
 ### A11.2
 `ŠÀ Ú-TI-kán GIM-an ⸢MUNUS⸣.LUGAL I-*NA!* {〈URU〉}la-i-ú-na`
-> בתוך החלום, כאשר המלכה בלָיוּנָה,
-- **פירוק:** `Ú-TI-kán` – Ù-TI "dream", gen. ("החלום"); `GIM-an` – GIM-an (maḫḫan) "when" ("כאשר"); `⸢MUNUS⸣.LUGAL` – MUNUS.LUGAL "queen", nom. ("המלכה"); `I-*NA!* {〈URU〉}la-i-ú-na` – {URU}Laiuna- (a town) ("לָיוּנָה").
+> בתוך החלום, כאשר את המלכה בלָיוּנָה,
+- **פירוק:** `Ú-TI-kán` – Ù-TI "dream", gen. ("החלום"); `GIM-an` – GIM-an (maḫḫan) "when" ("כאשר"); `⸢MUNUS⸣.LUGAL` – MUNUS.LUGAL "queen", acc. (the object of the verb in A11.4) ("את המלכה"); `I-*NA!* {〈URU〉}la-i-ú-na` – {URU}Laiuna- (a town) ("לָיוּנָה").
 - **נוסחים:** הסופר השמיט את סימן העיר ({URU}) לפני השם.
 - **הערות:** אותו חלום בדיוק כמו ב־A6, במקום אחר, ואותו נדר לאותו אֵל כפי שהוא יושב בעיר ההיא.
 
@@ -443,8 +444,8 @@
 
 ### A13.9
 `[ ]-x ŠEŠ {D}UTU-ŠI-wa-ra-at ku-it(-)x(-)[`
-> […] אחי שִׁמְשִׁי, אשר אותם … […]
-- **פירוק:** `ŠEŠ` – ŠEŠ "brother" ("אחי"); `{D}UTU-ŠI-wa-ra-at` – {D}UTU-ŠI "My Sun", His Majesty + =at "it, them" ("שִׁמְשִׁי").
+> […] אֲחִי שִׁמְשִׁי, אשר אותם … […]
+- **פירוק:** `ŠEŠ` – ŠEŠ "brother" ("אֲחִי"); `{D}UTU-ŠI-wa-ra-at` – {D}UTU-ŠI "My Sun", His Majesty + =at "it, them" ("שִׁמְשִׁי").
 
 ## KUB 15.1+ §17 – גוּרְוַשׁוּ מבטיח מאה שנים לבעלה של המלכה
 
@@ -508,7 +509,7 @@
 `{D}UTU-ŠI-kán A-NA {D}ka-taḫ-ḫa kiš-an IK-RU-UB`
 > שִׁמְשִׁי לקַתַחְחָה כך נדר:
 - **פירוק:** `{D}UTU-ŠI-kán` – {D}UTU-ŠI "My Sun", His Majesty ("שִׁמְשִׁי"); `A-NA {D}ka-taḫ-ḫa` – {D}Katahha "the Queen" (goddess of Ankuwa), d.-l. ("קַתַחְחָה"); `IK-RU-UB` – IKRUB (Akk. karābu) "(s)he vowed", pret. 3sg ("נדר").
-- **הערות:** שלושה נדרים על עיר אחת בסכנת שרפה (18–20): המלך והמלכה מחלקים ביניהם את הָאֵלִים, ומבטיחים לכל אחד אותו דבר. הזמן הוא של שעת חירום: האש עוד בוערת, או עוד מאיימת.
+- **הערות:** שלושה נדרים על עיר אחת בסכנת שרפה (18–20): המלך והמלכה מחלקים ביניהם את הָאֵלִים, ומבטיחים לכל אחד אותו דבר. הנדר נעשה כשעוד לא ידוע אם העיר תינצל.
 
 ### A18.2
 `ma-a-an-kán {URU}an-ku-wa-aš URU-aš iš-pár-za-zi`
@@ -616,9 +617,9 @@
 
 ### A21.6
 `ma-ši]-⸢wa⸣-an {GIŠ}TUKUL{ḪI.A}-ia-aš-ši ḫa-li-iš-ši-ia-mi`
-> [… כמידת] …, וגם כלי נשק לה אצפה,
-- **פירוק:** `ma-ši]-⸢wa⸣-an` – māšiwant- "as much as" ("[כמידת]"); `{GIŠ}TUKUL{ḪI.A}-ia-aš-ši` – {GIŠ}TUKUL "weapon", pl. + -ya + =ši "for her" ("כלי נשק לה"); `ḫa-li-iš-ši-ia-mi` – ḫališšiya- "overlay, plate", pres. 1sg ("אצפה").
-- **הערות:** אִשְׁתַּר היא גם אלת מלחמה, ולכן פסלה מקבל נשק מצופה.
+> [כמידתו], וגם כלי נשק לה אצפה,
+- **פירוק:** `ma-ši]-⸢wa⸣-an` – māšiwant- "as much as" ("כמידתו"); `{GIŠ}TUKUL{ḪI.A}-ia-aš-ši` – {GIŠ}TUKUL "weapon", pl. + -ya + =ši "for her" ("כלי נשק לה"); `ḫa-li-iš-ši-ia-mi` – ḫališšiya- "overlay, plate", pres. 1sg ("אצפה").
+- **הערות:** הפסל החדש יהיה כמידת פסלה של אִשְׁתַּר של שַׁחְפִּינָה (A21.5), ועמו כלי נשק מצופים: אִשְׁתַּר היא גם אלת מלחמה.
 
 ### A21.7
 `ma-a-an] ⸢IŠ-TU⸣ KÙ.BABBAR ⸢ma-a-an⸣ IŠ-TU KÙ.SI₂₂`
@@ -705,7 +706,7 @@
 
 ### B1.9
 `MU{KAM}-ti 1 GAL KÙ.BABBAR MU{KAM}-ti-ma-aš-ši 1 GAL KÙ.SI₂₂`
-> בשנה כוס אחת של כסף, ואילו בשנה כוס אחת של זהב לו,
+> בשנה (אחת) כוס אחת של כסף, ואילו בשנה (אחרת) כוס אחת של זהב לו,
 - **פירוק:** `MU{KAM}-ti` – MU "year", d.-l. ("בשנה"); `1` – 1 "one" ("אחת"); `GAL` – GAL "chief; cup" ("כוס"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `MU{KAM}-ti-ma-aš-ši` – MU "year", d.-l. ("בשנה … לו"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב").
 
 ### B1.10
@@ -732,8 +733,9 @@
 
 ### B1.14
 `ku-iš ZI-an-za nu ITU{KAM.ḪI.A} ŠA KÙ.BABBAR KÙ.SI₂₂ a-pé-e-da-ni`
-> אשר נפשו (תרצה), את החודשים של כסף (ו)זהב לו
-- **פירוק:** `ku-iš` – kui- "who, which" ("אשר"); `ZI-an-za` – ZI "soul, will", nom. ("נפשו"); `ITU{KAM.ḪI.A}` – ITU "month" ("חודשים"); `ŠA KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `a-pé-e-da-ni` – apa- "that", d.-l. ("לו").
+> אשר הנפש (תרצה), את החודשים של כסף (ו)זהב לו
+- **פירוק:** `ku-iš` – kui- "who, which" ("אשר"); `ZI-an-za` – ZI "soul, will", nom. ("הנפש"); `ITU{KAM.ḪI.A}` – ITU "month" ("חודשים"); `ŠA KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `a-pé-e-da-ni` – apa- "that", d.-l. ("לו").
+- **הערות:** "אשר הנפש": אֵל הַיָּרֵחַ של איזו עיר שתבחר הנודרת ("נפש" היא כאן הרצון, כמו ב־B1.12), באוּרִיקִינָה או בכל מקום אחר. קריאתנו; הלוח אינו אומר נפשו של מי.
 
 ### B1.15
 `pé-eš-ki-mi ma-a-an {URU}ú-ri-ki-na`
@@ -763,11 +765,11 @@
 > האש ההיא של רגליו חיש תיטב – לנִינְגַּל
 - **פירוק:** `⸢e⸣-ni` – aši / eni "that (aforesaid)" ("ההיא"); `IZI` – IZI "fire" ("האש"); `ŠA GÌR{MEŠ}-ŠÚ` – GÌR "foot", gen. pl. + "his" ("רגליו"); `nu-un-tar-aš` – nuntaraš "quickly" ("חיש"); `SIG₅-ri` – SIG₅ "get well", pres. 3sg mp. ("תיטב"); `A-NA {D}NI[N.GAL]` – {D}NIN.GAL, d.-l. ("נִינְגַּל").
 - **הקבלה:** [equivalent] ↔ `וַיֹּאמֶר יְשַׁעְיָהוּ קְחוּ דְּבֶלֶת תְּאֵנִים וַיִּקְחוּ וַיָּשִׂימוּ עַל הַשְּׁחִין וַיֶּחִי` (מלכים ב כ:ז): גם שם מחלה של מלך, הנרפאת בזכות פנייה לאלוה.
-- **הערות:** "אש הרגליים": חום או דלקת ברגלי המלך. זו מחלתו של בן אדם אחד, מתוארת בשתי מלים פשוטות.
+- **הערות:** "אש הרגליים": כאב בוער ברגלי המלך; איזו מחלה היא, השורה אינה אומרת.
 
 ### B2.4
 `[𒑱t]al-la-an KÙ.SI₂₂ {NA₄}ZA.GÌN GAR.RA i-ia-mi 𒑱tal-la-an DA.[BI-an`
-> תַּלַּאי זהב, מצופה סַפִּיר, אעשה, את הַתַּלַּאי כולו …"'"
+> תַּלַּאי זהב, מצופה סַפִּיר, אעשה, את הַתַּלַּאי כולו […]"'"
 - **פירוק:** `[𒑱t]al-la-an` – tallai- (a vessel), acc. ("הַתַּלַּאי"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `{NA₄}ZA.GÌN` – {NA₄}ZA.GÌN "lapis lazuli" ("סַפִּיר"); `GAR.RA` – GAR.RA "overlaid" ("מצופה"); `i-ia-mi` – iya- (DÙ) "make, do", pres. 1sg ("אעשה"); `𒑱tal-la-an` – tallai- (a vessel), acc. ("הַתַּלַּאי"); `DA.[BI-an` – DA.BI-ant- (ḫūmant-) "all, whole", acc. ("כולו").
 
 ### B2.5
@@ -854,9 +856,9 @@
 
 ### C1.7
 `A-NA GE₆ SISKUR iš-ḫa-aḫ-ru-wa-aš`
-> בלילה, בטקס הדמעות,
-- **פירוק:** `A-NA GE₆` – GE₆ "night", d.-l. ("בלילה"); `SISKUR` – SISKUR "ritual" ("בטקס"); `iš-ḫa-aḫ-ru-wa-aš` – išḫaḫru- "tears", gen. ("הדמעות").
-- **הערות:** טקס לילי של דמעות, ואחריו החלום: המלכה בוכה, נרדמת, ואביה המת בא.
+> בליל טקס הדמעות,
+- **פירוק:** `A-NA GE₆` – GE₆ "night", d.-l. ("בליל"); `SISKUR` – SISKUR "ritual", gen. ("טקס"); `iš-ḫa-aḫ-ru-wa-aš` – išḫaḫru- "tears", gen. ("הדמעות").
+- **הערות:** טקס לילי של דמעות, ובאותו לילה החלום. מי בוכה בטקס, השורה אינה אומרת.
 
 ### C1.8
 `[k]u-u-un Ù-TUM I-MUR nu-wa za-aš-ḫi-ia A-BU-IA`
@@ -868,7 +870,7 @@
 `ma-a-an EGIR-pa TI-eš-ša-an-za-*pát?*`
 > כאילו בחזרה נעשה חי ממש,
 - **פירוק:** `ma-a-an` – mān "if; (in a dream) as if" ("כאילו"); `EGIR-pa` – EGIR-pa "back" ("בחזרה"); `TI-eš-ša-an-za-*pát?*` – TI-eššant- "come back to life", nom. + -pat "indeed" ("נעשה חי ממש").
-- **הערות:** *mān*, "כאילו", חוזר בחלום הזה כמעט בכל שורה: החולמת יודעת שמה שראתה רק נדמה לה.
+- **הערות:** *mān*, "כאילו", חוזר בחלום הזה פעמים רבות: כך מסופר מה שנראה בחלום.
 
 ### C1.10
 `nu-wa-kán u-ša-ru-un-ti-in ma-a-an ku-in-ki`
@@ -877,7 +879,7 @@
 
 ### C1.11
 `an-na-al-li-in ŠA A-BI A-BI-IA x?`
-> ישָׁן, של אבי אבי,
+> ישָׁן, של אבי אבי …,
 - **פירוק:** `an-na-al-li-in` – annalli- "old, former", acc. ("ישָׁן"); `ŠA A-BI` – ABU (Akk.) "father", gen. ("אבי"); `A-BI-IA` – ABU (Akk.) "father" + "my" ("אבי").
 
 ### C1.12
@@ -913,14 +915,14 @@
 
 ### C1.18
 `[nu-wa-r]a-an-kán ša-ra-a ḫu-u-it-⸢ti-ia-nu-un⸣`
-> גם אותו למעלה משכתי.'
-- **פירוק:** `ša-ra-a` – šarā "up" ("למעלה"); `ḫu-u-it-⸢ti-ia-nu-un⸣` – ḫuittiya- "pull", pret. 1sg ("משכתי").
+> אותו למעלה משכתי.'
+- **פירוק:** `[nu-wa-r]a-an-kán` – nu + =an "him" ("אותו"); `ša-ra-a` – šarā "up" ("למעלה"); `ḫu-u-it-⸢ti-ia-nu-un⸣` – ḫuittiya- "pull", pret. 1sg ("משכתי").
 
 ### C1.19
 `[ma-a-a]n-ma a-ši UR.BAR.RA TI-an-⸢za⸣ ma-⸢a⸣-an(-)x?`
 > ואילו הזאב ההוא, אם חי, אם …
 - **פירוק:** `[ma-a-a]n-ma` – mān "if; (in a dream) as if" ("אם"); `a-ši` – aši "that (aforesaid)", nom. ("ההוא"); `UR.BAR.RA` – UR.BAR.RA "wolf" ("הזאב"); `TI-an-⸢za⸣` – TI-ant- (ḫuišwant-) "alive", nom. ("חי").
-- **הערות:** *mān … mān* כאן הוא "אם … אם": חי הוא או לא? הזאב שנמשך למעלה נשאר בחלום בין חי למת.
+- **הערות:** *mān … mān* כאן הוא "אם … אם": חי הוא או לא? החולמת אינה מכריעה.
 
 ### C1.20
 `[ ]x 𒑱ša-an-du-ri-[š]a ma-a-an`
@@ -959,7 +961,7 @@
 
 ### C1.27
 `[ ]x x x ka-a-aš-⸢za⸣ [`
-> […] … רעב […]
+> […] … רָעָב […]
 - **פירוק:** `ka-a-aš-⸢za⸣` – kašt- "hunger", nom. ("רעב").
 
 ## KUB 31.77 §2 – "פּוּדוּחֶפָּה, אַל *תיראי*!"
@@ -1140,13 +1142,13 @@
 
 ### C2.35
 `zi-ik-wa-an-kán ku-it {D}x[`
-> אַתְּ, אשר אותו האֵל … […]
-- **פירוק:** `zi-ik-wa-an-kán` – zik "you" + =an "him" ("אַתְּ … אותו"); `ku-it` – kui- "what; that, because" ("אשר").
+> אַתְּ, כי אותו הָאֵל … […]
+- **פירוק:** `zi-ik-wa-an-kán` – zik "you" + =an "him" ("אַתְּ … אותו"); `ku-it` – kui- "what; that, because" ("כי").
 
 ### C2.36
 `⸢nu-wa⸣-ra-an-ta ⸢am⸣-mu-⸢uk⸣ SIG₅(-)[`
-> ואותו לך אני לטובה […]
-- **פירוק:** `⸢am⸣-mu-⸢uk⸣` – ammuk "I, me" ("אני"); `SIG₅(-)[` – SIG₅ "good" (ending lost) ("לטובה").
+> ואותו לָךְ אני *איטיב* […]
+- **פירוק:** `⸢am⸣-mu-⸢uk⸣` – ammuk "I, me" ("אני"); `SIG₅(-)[` – SIG₅- "make good, heal"? (ending lost; "I", "him", "for you" ask for a verb) ("*איטיב*").
 
 ### C2.37
 `⸢nu⸣-wa-za a-⸢ši⸣ {LÚ}GURUŠ MUNUS.LUGAL x[`
@@ -1165,8 +1167,8 @@
 
 ### C2.40
 `ḫa-aš-ši-ik-du nu-wa-ra-aš {GIŠ}ku-ra-[ak-ki(-)`
-> ישבע, והוא את העמוד […]
-- **פירוק:** `ḫa-aš-ši-ik-du` – ḫaššik- "be sated", imp. 3sg ("ישבע"); `{GIŠ}ku-ra-[ak-ki(-)` – {GIŠ}kurakki- "pillar" ("עמוד").
+> יִשְׂבַּע, והוא את העמוד […]
+- **פירוק:** `ḫa-aš-ši-ik-du` – ḫaššik- "be sated", imp. 3sg ("יִשְׂבַּע"); `{GIŠ}ku-ra-[ak-ki(-)` – {GIŠ}kurakki- "pillar" ("עמוד").
 - **נוסחים:** הפועל הוא *ḫaššik-*, "לשׂבוע".
 
 ### C2.41
@@ -1215,7 +1217,7 @@
 
 ### D2.1
 `Ù MUNUS.LUGAL I-NA {URU}an-ku-wa ⸢I⸣-MUR`
-> חלום המלכה באַנְקוּוָה ראתה:
+> חלום ראתה המלכה באַנְקוּוָה:
 - **פירוק:** `Ù` – Ù "dream" ("חלום"); `MUNUS.LUGAL` – MUNUS.LUGAL "queen", nom. ("המלכה"); `I-NA {URU}an-ku-wa` – {URU}Ankuwa- (a town), d.-l. ("אַנְקוּוָה"); `⸢I⸣-MUR` – AMĀRU (Akk.) "see", pret. 3sg ("ראתה").
 - **הקבלה:** [equivalent] ↔ `וַיִּיקַץ פַּרְעֹה` (בראשית מא:ד): גם פרעה חולם שני חלומות, ובשניהם מזון ורעב; השווה את האסמים ב־D2.69. [divergence] כאן אין פותר, והחלום נרשם כמות שהוא.
 
@@ -1233,7 +1235,7 @@
 `GAL DUB.SAR{MEŠ} GIŠ nam-ma-ia-wa-aš-ši`
 > שַׂר סופרי העץ, ועוד לו
 - **פירוק:** `GAL` – GAL "chief" ("שַׂר"); `DUB.SAR{MEŠ}` – DUB.SAR "scribe", pl. ("סופרי"); `GIŠ` – GIŠ "wood" ("העץ"); `nam-ma-ia-wa-aš-ši` – namma "still, further" + =ši "to him" ("ועוד לו").
-- **הערות:** "סופרי העץ" כותבים על לוחות עץ מצופים שעווה, לצד סופרי החומר. החלום מסדר את אנשי החצר לפי תאריהם, כמו טקס.
+- **הערות:** "סופרי העץ" הם סופרים של לוחות עץ, לצד סופרי הטיט. החלום מסדר את אנשי החצר לפי תאריהם.
 
 ### D2.5
 `me-ek-ki BE-LU{ḪI.A} pé-ra-[a]n ar-ta-ri`
@@ -1298,8 +1300,8 @@
 
 ### D2.17
 `[ ] x tar-uḫ-ta`
-> […] … גבר
-- **פירוק:** `tar-uḫ-ta` – tarḫ- "prevail", pret. 3sg ("גבר").
+> […] … גָּבַר
+- **פירוק:** `tar-uḫ-ta` – tarḫ- "prevail", pret. 3sg ("גָּבַר").
 
 ### D2.18
 `[ ] x-ku-ut`
@@ -1365,7 +1367,7 @@
 `nu-wa tàš-ku-pí-iš-ke-u-wa-an ⸢ti⸣-ia-⸢nu⸣-un`
 > והתחלתי לזעוק;
 - **פירוק:** `tàš-ku-pí-iš-ke-u-wa-an` – taškupai- (iter.) "cry out", supine + dai- "begin" ("לזעוק"); `⸢ti⸣-ia-⸢nu⸣-un` – dai- + supine "begin", pret. 1sg ("התחלתי").
-- **הערות:** מכאן עד D2.60 החלום נהפך לסיוט: המלכה על הארץ, צועקת, ונוהגי הסוסים צוחקים.
+- **הערות:** מכאן עד D2.60 החלום מאיים: המלכה יושבת וזועקת, ונוהגי הסוסים, לפי קריאתנו, צוחקים לה ומוליכים ממנה את הסוסים.
 
 ### D2.31
 `nu-mu-kán {LÚ.MEŠ}KAR-TAP-PU pa-ra-a`
@@ -1401,7 +1403,7 @@
 `ku-iš-ki še-e-ḫu-ri-⸢ia⸣-[a]t`
 > השתין איש.
 - **פירוק:** `ku-iš-ki` – kuiški "any(one)", nom. ("איש"); `še-e-ḫu-ri-⸢ia⸣-[a]t` – šēḫuriya- "urinate", pret. 3sg ("השתין").
-- **הערות:** המלה שלא הובנה בשורה D2.35 היא מלה לווית שאיננו מכירים, ואולי גם היא מעשה גס כזה. פחד ההשפלה הגופנית נאמר כאן בלי כיסוי.
+- **הערות:** המלה שלא הובנה בשורה D2.35 היא מלה לווית שאיננו מכירים, ואולי גם היא מעשה גס כזה. המלכה מספרת שהדבר לא נעשה לה: איש לא השתין עליה.
 
 ### D2.38
 `nu-wa GIM-an i-ia-an-⸢ni-ia-nu-un⸣`
@@ -1457,8 +1459,8 @@
 
 ### D2.48
 `ku-in nu-wa me-ma-aḫ-ḫi-pát`
-> את אשר – ואני אומר ממש;
-- **פירוק:** `ku-in` – kui- "who, which", acc. ("אשר"); `me-ma-aḫ-ḫi-pát` – mema- "say", pres. 1sg + -pat "indeed" ("אומר ממש").
+> את אשר – ואני אומרת ממש;
+- **פירוק:** `ku-in` – kui- "who, which", acc. ("אשר"); `me-ma-aḫ-ḫi-pát` – mema- "say", pres. 1sg + -pat "indeed" ("אומרת ממש").
 
 ### D2.49
 `DINGIR{MEŠ}-wa-ra-aš-ši-kán an-da le-e`
@@ -1523,7 +1525,7 @@
 
 ### D2.61
 `Ù MUNUS.LUGAL I-NA {URU}!an-ku-wa ⸢I⸣-[MUR]`
-> חלום המלכה באַנְקוּוָה ראתה:
+> חלום ראתה המלכה באַנְקוּוָה:
 - **פירוק:** כמו D2.1.
 
 ### D2.62
@@ -1538,19 +1540,19 @@
 
 ### D2.64
 `nu-wa-mu me-mi-eš-ke-ez-zi e-ḫu-wa-at-ta`
-> ואומר לי: 'בואי, לך
-- **פירוק:** `me-mi-eš-ke-ez-zi` – mema- (iter.) "say", pres. 3sg ("אומר"); `e-ḫu-wa-at-ta` – eḫu "come!" + =tta "to you" ("בואי, לך").
+> ואומר לי: 'בואי, לָךְ
+- **פירוק:** `me-mi-eš-ke-ez-zi` – mema- (iter.) "say", pres. 3sg ("אומר"); `e-ḫu-wa-at-ta` – eḫu "come!" + =tta "to you" ("בואי, לָךְ").
 
 ### D2.65
 `ma-ni-ia-aḫ-mi ŠÀ É-TI-KA-wa-ták-kán`
-> *אראה*, בתוך ביתך לך
-- **פירוק:** `ma-ni-ia-aḫ-mi` – maniyaḫḫ- "hand over; show", pres. 1sg ("*אראה*"); `É-TI-KA-wa-ták-kán` – É-TI-KA "your house" + =ta "for you" ("ביתך").
+> *אַרְאֶה*, בתוך ביתך לָךְ
+- **פירוק:** `ma-ni-ia-aḫ-mi` – maniyaḫḫ- "hand over; show", pres. 1sg ("*אַרְאֶה*"); `É-TI-KA-wa-ták-kán` – É-TI-KA "your house" + =ta "for you" ("ביתך").
 
 ### D2.66
 `ku-it ne-ia-at-ta-at`
 > מה *פנה*.'
 - **פירוק:** `ku-it` – kui- "what; that, because" ("מה"); `ne-ia-at-ta-at` – nai- mp. "turn", pret. 3sg ("*פנה*").
-- **הערות:** מדריך צעיר לוקח את החולמת ומראה לה מה קרה בביתה שלה: המחסנים, מה נרקב ומה נוקה.
+- **הערות:** בן־המלך לוקח את החולמת ומראה לה מה קרה בביתה שלה: המחסנים, מה נרקב ומה נוקה.
 
 ### D2.67
 `nu-wa-mu-kán an-da ku-e-da-ni-ik-ki`
@@ -1580,7 +1582,7 @@
 
 ### D2.72
 `nu-wa {GIŠ}KA×GIŠ{ḪI.A} ma-a-an ku-e-ka₄`
-> ו*עריבות* כאילו כלשהן
+> *ועריבות* כאילו כלשהן
 - **פירוק:** `{GIŠ}KA×GIŠ{ḪI.A}` – {GIŠ}KA×GIŠ (a wooden trough or bucket), pl. ("*עריבות*"); `ma-a-an` – mān "if; (in a dream) as if" ("כאילו"); `ku-e-ka₄` – kuiški "some", n. pl. ("כלשהן").
 
 ### D2.73
@@ -1590,8 +1592,8 @@
 
 ### D2.74
 `A-NA ⸢{GIŠ}KA×GIŠ⸣{ḪI.A} an-da GA.KIN.AG ⸢ÉRIN⸣ LIBIR.⸢RA⸣`
-> ב*עריבות*, גבינת צבא ישנה,
-- **פירוק:** `A-NA ⸢{GIŠ}KA×GIŠ⸣{ḪI.A}` – {GIŠ}KA×GIŠ (a wooden trough or bucket), pl. ("ב*עריבות*"); `GA.KIN.AG` – GA.KIN.AG "cheese" ("גבינת"); `⸢ÉRIN⸣` – ÉRIN "troops" (a kind of cheese) ("צבא"); `LIBIR.⸢RA⸣` – LIBIR.RA "old" ("ישנה").
+> *בעריבות*, גבינת צבא ישנה,
+- **פירוק:** `A-NA ⸢{GIŠ}KA×GIŠ⸣{ḪI.A}` – {GIŠ}KA×GIŠ (a wooden trough or bucket), pl. ("*בעריבות*"); `GA.KIN.AG` – GA.KIN.AG "cheese" ("גבינת"); `⸢ÉRIN⸣` – ÉRIN "troops" (a kind of cheese) ("צבא"); `LIBIR.⸢RA⸣` – LIBIR.RA "old" ("ישנה").
 
 ### D2.75
 `{GIŠ}PÈŠ LIBIR.⸢RA⸣ {GIŠ}GEŠTIN.ḪÁD.DU.A LIBIR.RA ḫar-ra-an`
@@ -1700,8 +1702,9 @@
 
 ### D3.14
 `kap-pí-iš-ma-wa ⸢da⸣-lu-ga-aš-[ti]`
-> ואילו ה*קַפִּי* – אורכו
-- **פירוק:** `kap-pí-iš-ma-wa` – kappi- (a container?), nom. ("*קַפִּי*"); `⸢da⸣-lu-ga-aš-[ti]` – dalugašti- "length" ("אורכו").
+> ואילו *הקטן* – אורכו
+- **פירוק:** `kap-pí-iš-ma-wa` – kappi- "small" (or a container?), nom. ("*הקטן*"); `⸢da⸣-lu-ga-aš-[ti]` – dalugašti- "length" ("אורכו").
+- **הערות:** *kappi-* הוא "קטן" בחוקים (HL1 476: "החזרזיר הקטן"); TLHdig מציע גם "כלי" או "מנה". מה הוא הדבר הקטן, נשבר.
 
 ### D3.15
 `ŠU.SI ma-a-ši-wa-[a]n-za nu-wa-x [`
@@ -1730,8 +1733,8 @@
 
 ### D3.20
 `] x-i ⸢ú⸣-e-eḫ-ta-ri-ia`
-> […] … סובב
-- **פירוק:** `⸢ú⸣-e-eḫ-ta-ri-ia` – weḫ- mp. "turn", pres. 3sg + -ya ("סובב").
+> […] … וגם סובב
+- **פירוק:** `⸢ú⸣-e-eḫ-ta-ri-ia` – weḫ- mp. "turn", pres. 3sg + -ya ("וגם סובב").
 
 ### D3.21
 `] ku-it`
@@ -1754,12 +1757,13 @@
 `[MUNUS.LUGAL] A-NA {D}al-la-ni IK-RU-⸢UB⸣ ⸢nu?⸣ DINGIR-LUM ku-it GAŠAN-IA`
 > [המלכה] לאַלָּנִי נדרה: כי הָאֵלָה, גבירתי,
 - **פירוק:** `[MUNUS.LUGAL]` – MUNUS.LUGAL "queen", nom. ("המלכה"); `A-NA {D}al-la-ni` – {D}Allani- (the Sun-goddess of the Earth), d.-l. ("אַלָּנִי"); `IK-RU-⸢UB⸣` – IKRUB (Akk. karābu) "(s)he vowed", pret. 3sg ("נדרה"); `DINGIR-LUM` – DINGIR "deity", nom. ("הָאֵלָה"); `ku-it` – kui- "what; that, because" ("כי"); `GAŠAN-IA` – GAŠAN-YA "my lady" ("גבירתי").
-- **הערות:** אַלָּנִי היא אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה, מלכת המקום שמתחת לארץ. התבואה צומחת מתוך תחומה, ולכן היא שמחזיקה אותה.
+- **הערות:** אַלָּנִי היא אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה, מלכת המקום שמתחת לארץ. התבואה צומחת מתוך תחומה, ואליה פונים כשהיא נעצרת.
 
 ### E2.2
 `[GE₆-in] ⸢KI⸣-an a-ra-a-an nu ḫal-ki-iš iš-ḫi-ia-an-te-eš`
-> את האדמה [האפלה] *עצרת*, והתבואה כבולה –
-- **פירוק:** `[GE₆-in]` – GE₆ (dankui-) "dark", acc. ("האפלה"); `⸢KI⸣-an` – KI (tekan) "earth", acc. ("האדמה"); `a-ra-a-an` – arāi- "stop, hold back"?, part. (perfect) ("*עצרת*"); `ḫal-ki-iš` – ḫalki- "grain" ("התבואה"); `iš-ḫi-ia-an-te-eš` – išḫiya- "bind", part. pl. ("כבולה").
+> האדמה [האפלה] *עצורה*, והתבואה כבולה –
+- **פירוק:** `[GE₆-in]` – GE₆ (dankui-) "dark" ("האפלה"); `⸢KI⸣-an` – KI (tekan) "earth", nom. n. ("האדמה"); `a-ra-a-an` – arāi- "stop, hold back"?, part. nom. n. ("*עצורה*"); `ḫal-ki-iš` – ḫalki- "grain" ("התבואה"); `iš-ḫi-ia-an-te-eš` – išḫiya- "bind", part. pl. ("כבולה").
+- **הערות:** שתי צורות בינוני זו מול זו, "עצורה" ו"כבולה", בלי פועל עזר ובלי גוף שני: הלוח אינו אומר כאן מי עצר. *arāi-* הוא "עצר" גם בשיר אוליכומי (UL 3.1:35). ב־E2.3 האלה היא שמתבקשת להתיר.
 
 ### E2.3
 `[ma-a-a]n GAŠAN-IA GE₆-in KI-an la-a-ši 〈nu〉 ḫal-ki-iš SIG₅-ri`
@@ -1802,13 +1806,13 @@
 
 ### E3.3
 `[A-N]A DINGIR-LIM pé-eš-ke-u-wa-an te-eḫ-ḫi ki-nu-un-ma-at a-pé-ez-x[`
-> לָאֵלָה אתחיל לתת" – ואילו עתה אותם מן … […]
-- **פירוק:** `[A-N]A DINGIR-LIM` – DINGIR "deity", d.-l. ("לָאֵלָה"); `pé-eš-ke-u-wa-an` – pai- (iter.) "give", supine + dai- "begin" ("לתת"); `te-eḫ-ḫi` – dai- "put", pres. 1sg ("אתחיל"); `ki-nu-un-ma-at` – kinun "now" ("עתה").
+> לָאֵלָה אתחיל לתת" – ואילו עתה אותם מזה … […]
+- **פירוק:** `[A-N]A DINGIR-LIM` – DINGIR "deity", d.-l. ("לָאֵלָה"); `pé-eš-ke-u-wa-an` – pai- (iter.) "give", supine + dai- "begin" ("לתת"); `te-eḫ-ḫi` – dai- "put", pres. 1sg ("אתחיל"); `ki-nu-un-ma-at` – kinun "now" + =at "them" ("עתה אותם"); `a-pé-ez-x[` – apa- "that", abl. ("מזה").
 
 ### E3.4
 `[ ]x-an pa-ra-a Ú-UL ku-wa-pí AD-DIN ki-nu-un-ma [`
-> […] … הלאה אף פעם לא נתתי; ואילו עתה […]
-- **פירוק:** `pa-ra-a` – parā "forth, out" ("הלאה"); `ku-wa-pí` – kuwapi "when, where" ("אף פעם"); `AD-DIN` – NADĀNU (Akk.) "give", pret. 1sg ("נתתי"); `ki-nu-un-ma` – kinun "now" ("עתה").
+> […] … החוצה אף פעם לא נתתי; ואילו עתה […]
+- **פירוק:** `pa-ra-a` – parā "forth, out" ("החוצה"); `ku-wa-pí` – kuwapi "when, where" ("אף פעם"); `AD-DIN` – NADĀNU (Akk.) "give", pret. 1sg ("נתתי"); `ki-nu-un-ma` – kinun "now" ("עתה").
 - **הקבלה:** [equivalent] ↔ `כַּאֲשֶׁר תִּדֹּר נֶדֶר לֵאלֹהִים אַל תְּאַחֵר לְשַׁלְּמוֹ` (קהלת ה:ג); `כִּי דָּרֹשׁ יִדְרְשֶׁנּוּ יְהוָה אֱלֹהֶיךָ מֵעִמָּךְ` (דברים כג:כב): אותה דאגה – נדר שאיחרו לשלמו.
 - **הערות:** המלכה מודה: נדרתי לתת שנה שנה, ולא נתתי. מכאן ואילך היא מחשבת כמה "ראשים" היא חייבת וכמה כבר שלחה, כמו מי שפורע חוב ישן.
 
@@ -1834,9 +1838,9 @@
 
 ### E3.9
 `ša-ra-a SIG₅-in ú-ez-zi ⸢DA.BI-an⸣-za-aš-ši DA.BI-⸢an⸣-[za]`
-> למעלה בטוב יבוא, כולו, כולו –
-- **פירוק:** `ša-ra-a` – šarā "up" ("למעלה"); `SIG₅-in` – SIG₅-in "well" ("בטוב"); `ú-ez-zi` – uwa- "come", pres. 3sg ("יבוא"); `⸢DA.BI-an⸣-za-aš-ši` – DA.BI-ant- "all, whole", nom. + =ši "to him" ("כולו"); `DA.BI-⸢an⸣-[za]` – DA.BI-ant- (ḫūmant-) "all, whole", nom. ("כולו").
-- **הערות:** "כולו, כולו": המלך צריך לחזור מן המערכה שלם, על כל איבריו.
+> למעלה בטוב יבוא, כולו לו, כולו –
+- **פירוק:** `ša-ra-a` – šarā "up" ("למעלה"); `SIG₅-in` – SIG₅-in "well" ("בטוב"); `ú-ez-zi` – uwa- "come", pres. 3sg ("יבוא"); `⸢DA.BI-an⸣-za-aš-ši` – DA.BI-ant- "all, whole", nom. + =ši "to him" ("כולו לו"); `DA.BI-⸢an⸣-[za]` – DA.BI-ant- (ḫūmant-) "all, whole", nom. ("כולו").
+- **הערות:** "כולו, כולו": קריאתנו, שהמלך יחזור מן המערכה שלם; אפשר גם "והכול (יהיה טוב) לו, הכול".
 
 ### E3.10
 `nu a-pí-ia-ia A-NA DINGIR-LIM 6 SA[G.DU{MEŠ} up-p]a-⸢aḫ-ḫi⸣ [`
@@ -1860,8 +1864,8 @@
 
 ### E3.14
 `I-NA {URU}šu-ḫu-ri-ia GISKI[M`
-> בשׁוּחוּרִיָּה אות […]
-- **פירוק:** `I-NA {URU}šu-ḫu-ri-ia` – {URU}Šuḫuriya- (a town), d.-l. ("שׁוּחוּרִיָּה"); `GISKI[M` – GISKIM "sign, omen" ("אות").
+> בשׁוּחוּרִיָּה אוֹת […]
+- **פירוק:** `I-NA {URU}šu-ḫu-ri-ia` – {URU}Šuḫuriya- (a town), d.-l. ("שׁוּחוּרִיָּה"); `GISKI[M` – GISKIM "sign, omen" ("אוֹת").
 
 ### E3.15
 `Ù A-NA KUR {URU}KÙ.BABBAR-TI [`
@@ -1955,7 +1959,7 @@
 `[IK-RU-U]B {MUNUS}al-li-na-ra-liš e-šu-un`
 > [נדרה], אשת־אַלִּינַרַלִי הייתי –
 - **פירוק:** `[IK-RU-U]B` – IKRUB (Akk. karābu) "(s)he vowed", pret. 3sg ("נדרה"); `{MUNUS}al-li-na-ra-liš` – {MUNUS}allinarali- (a woman's role), nom. ("אשת־אַלִּינַרַלִי"); `e-šu-un` – eš- "be", pret. 1sg ("הייתי").
-- **הערות:** הפועל הראשון בגוף שלישי והשני בראשון ("הייתי"): הסופר רושם את דברי המלכה, והיא פורצת לתוך הרישום. מה היא "אשת־אלינרלי" אין אנו יודעים; תפקיד בפולחן, מן הסתם.
+- **הערות:** הפועל הראשון בגוף שלישי והשני בראשון ("הייתי"): הסופר עובר מן הרישום על המלכה אל דבריה. מה היא "אשת־אלינרלי" אין אנו יודעים; אולי תפקיד בפולחן.
 
 ### E6.4
 `[nu-za] {MUNUS.MEŠ}al-li-na-〈ra〉-li-za še-eš-ḫa-aḫ-ḫi`
@@ -1999,7 +2003,7 @@
 `KÙ.SI₂₂ 1 MA.NA pé-ra-an DÙ-mi k[a?-ru]-⸢ú⸣ pí-[ia-an]`
 > של זהב, מנה אחת, מקדימה אעשה"; כבר ניתן.
 - **פירוק:** `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב"); `1` – 1 "one" ("אחת"); `MA.NA` – MA.NA "mina" ("מנה"); `pé-ra-an` – peran "before" ("מקדימה"); `DÙ-mi` – iya- (DÙ) "make, do", pres. 1sg ("אעשה"); `k[a?-ru]-⸢ú⸣` – karū "already, formerly" ("כבר"); `pí-[ia-an]` – pai- "give", part. n. ("ניתן").
-- **הערות:** "כבר ניתן": הערת הגזבר. הנדר שולם, והתיק נסגר.
+- **הערות:** "כבר ניתן": הערה של הרושם, שהנדר שולם. "מקדימה" (*peran*): "לפנים", במקום או בזמן; השורה אינה מכריעה.
 
 ## KBo 60.99+ §8 – לַמַשְׁתּוּ, שלא תשוב אליו
 
@@ -2027,7 +2031,7 @@
 `[ ]x {⸢D⸣}UTU-ŠI-ia-at-ta KÙ.SI₂₂`
 > […] …, וגם לך 'שִׁמְשִׁי' של זהב
 - **פירוק:** `{⸢D⸣}UTU-ŠI-ia-at-ta` – {D}UTU-ŠI "My Sun", His Majesty (a figure) + -ya + =tta "to you" ("שִׁמְשִׁי"); `KÙ.SI₂₂` – KÙ.SI₂₂ "gold" ("זהב").
-- **הערות:** "שמשי" של זהב: פסלון של המלך עצמו, הניתן לאלה במקומו.
+- **הערות:** "שמשי" של זהב: קריאתנו, דמות של המלך; אפשר גם גלגל שמש.
 
 ### E8.6
 `[ p]é-⸢ra⸣-an DÙ-mi`
@@ -2071,8 +2075,8 @@
 
 ### F3.3
 `[ ke]-⸢e⸣-da-ni A-NA DINGIR-LIM A-NA {⸢D⸣}[UTU-ŠI`
-> […] לזה, לָאֵל, לשִׁמְשִׁי […]
-- **פירוק:** `ke]-⸢e⸣-da-ni` – kā- "this", d.-l. ("לזה"); `A-NA DINGIR-LIM` – DINGIR "deity", d.-l. ("לָאֵל"); `A-NA {⸢D⸣}[UTU-ŠI` – {D}UTU-ŠI "My Sun", His Majesty, d.-l. ("לשִׁמְשִׁי").
+> […] לָאֵל הזה, לשִׁמְשִׁי […]
+- **פירוק:** `ke]-⸢e⸣-da-ni` – kā- "this", d.-l. ("הזה"); `A-NA DINGIR-LIM` – DINGIR "deity", d.-l. ("לָאֵל"); `A-NA {⸢D⸣}[UTU-ŠI` – {D}UTU-ŠI "My Sun", His Majesty, d.-l. ("לשִׁמְשִׁי").
 
 ## KBo 55.208 §4 – "הכול כבר"
 
@@ -2105,12 +2109,12 @@
 
 ### F5.5
 `[ ] LUGAL-ia-aš-ši AL[AM`
-> […] וגם המלך לו פסל […]
-- **פירוק:** `LUGAL-ia-aš-ši` – LUGAL "king" + -ya "also" + =ši "to him" ("המלך לו"); `AL[AM` – ALAM "statue" ("פסל").
+> […] וגם של המלך לו פסל […]
+- **פירוק:** `LUGAL-ia-aš-ši` – LUGAL "king", gen. + -ya "also" + =ši "to him" ("של המלך לו"); `AL[AM` – ALAM "statue" ("פסל").
 
 ### F5.6
 `[KI.LÁ].BI-za-kán ZI-za [da-aḫ-ḫi`
-> את משקלו מן הנפש [אקח …]
+> [את משקלו] מן הנפש [אקח …]
 - **פירוק:** `[KI.LÁ].BI-za-kán` – KI.LÁ.BI "its weight" ("משקלו"); `ZI-za` – ZI "soul, will", abl. ("מן הנפש"); `[da-aḫ-ḫi` – dā- "take", pres. 1sg ("אקח").
 
 ## KBo 55.208 §7 – בתי הערמות
@@ -2177,7 +2181,7 @@
 
 ### F9.2
 `[ ]x EZEN₄ ḫar-pí-i[a-aš`
-> […] … חג ה*ערמות* […]
+> […] … חג *הערמות* […]
 - **פירוק:** `EZEN₄` – EZEN₄ "festival" ("חג"); `ḫar-pí-i[a-aš` – ḫarpi- "heap" (a harvest festival), gen. ("*הערמות*").
 
 ### F9.3
