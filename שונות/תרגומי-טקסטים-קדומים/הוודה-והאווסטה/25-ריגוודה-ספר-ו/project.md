@@ -492,4 +492,90 @@ It touches two older lines, which I did not edit: 2.19.5b → `פינה, הָא�
 **For the coordinator:** the two lines of Book 2 above; the §3.1 row of Daśoṇi has `דַשׁוֹנִי` without the dagesh of the other names in initial ד (`דַּשׁוֹנִי`: the row, 6.20.4b, 8a); rows for Dyotana and Dasa.
 Checks: `build`, `verify RV6.19-24 --strict` no problems, `check_bible_quotes.py` 0; the rank-3 quotations of the notes matched by script against `tr` and Jamison's file.
 
+## RV6.25–6.34 (part 5: Indra – the nearest and the farthest help 6.25, "you … you" and the protégés 6.26, five questions and five answers, and the battle at Hariyūpīyā 6.27; the cows 6.28; the dancer in a fragrant cloak 6.29, half of him against both worlds 6.30, sole lord of riches 6.31, a poet among poets 6.32, enemies Dāsa and Ārya 6.33, the man in the desert 6.34; translator 2, Round 12 run 1)
+
+### Scope
+RV 6.25–6.34, 257 pādas (36 + 32 + 32 + 32 + 24 + 20 + 21 + 20 + 20 + 20), all drafted, built and verified.
+
+### Sources consulted
+Zurich text and morphology; Grassmann and MW for the new words; then `tr` (in our files here: Griffith, Geldner, Grassmann; no Renou) and Jamison VI.25–VI.34. `tr` was opened after our lines of each hymn were on disk, in all ten. Jamison too in 6.25–6.30 and 6.32;
+**not in 6.31, 6.33 and 6.34**, whose stretch of her file (6.34: down to its stanza 4) was printed with the hymn before, so those lines are not independent of her. The rank-3 wordings in the notes were matched by script against `tr` and Jamison's files.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 6.25.1c *avīḥ*, 2d *áva tārīḥ* | `עֲזוֹר`, `הוֹרֵד` | injunctives as requests (Hoffmann, Jamison) |
+| 6.25.2b √*vyath* caus. / 3c *vithurá* | `הָנֵד` / `המתנודדות` | one root (`התנודד`); 3c is governed by `רַסֵּק` of 3d, no verb supplied (Jamison: "(render) … faltering") |
+| 6.25.4d *krándasī* | `שתי הזעקות` | as 2.12.8a (10.121.6a has `שתי המערכות`): they *speak* here |
+| 6.25.4c, 4d, 6c; 6.31.1c, the locatives of the stake | `על עולל, על פרות …` | what the battle is about (Geldner "um") |
+| 6.25.6c *mahó* | `דירה גדולה, רבת־גברים` | not congruent; Geldner. "Mightily" in the note |
+| 6.25.7c *aryáḥ* | `לפני הָאָרִי` | abl. with *puráḥ* (Jamison, who calls it fragile); Geldner: nom. pl., the patrons |
+| 6.26.5b *dárṣi* | `כאשר … תבקיע` | a -*si* form in a *yád* clause; purpose (Jamison) in the note |
+| 6.26.6c *rajím* | object of `הרגת` of 6d | Geldner; "handing Raji over" (Griffith, Grassmann) in the note |
+| 6.26.7cd *tváyā … náhuṣā* | `איתך … עם נַהוּשׁ משולש־המגן` | accompaniment (Jamison), against Geldner's "praised by you" |
+| **6.27.1–2** | `מה` ×5, `יֵשׁ` ×5, each in the same place | *sát* as 6.24.5b, 10.129; Geldner's "das Wahre" and Grassmann's "Heil" in the note. *ráṇā(ḥ)* nom. pl. (padapāṭha, Geldner); Jamison: instr. |
+| 6.27.3a *samasya* | `כל גדולה שלך` | "any" (Jamison's correction); Geldner "whole" |
+| 6.27.4d *paramá* | `הרחוק ביותר` | the farthest man, not "the highest" (Geldner, Grassmann) |
+| 6.27.6a *triṃśácchatam* | `מאה ושלושים` | dictionaries, Geldner; Griffith's 3,000 rejected |
+| 6.27.6d *pā́trā bhindānā́ḥ* | `בוקעים כלים` | a warriors' slang, opaque; literal, no "like" |
+| 6.27.7ab | `אשר שני שוריו …` | whose they are is left open (Indra: Sāyaṇa, Jamison; Sr̥ñjaya: Geldner) |
+| **6.28.5a** | `הפרות – בְּהַגָה, הפרות – אִינְדְּרָה, נראו לי` | bare; no "like" (against Geldner) |
+| **6.28.5c** | `אלה, אשר הן פרות, הוא – אנשים! – אִינְדְּרָה.` | F11 exact |
+| 6.28.2b *svám* | `(רכושו) שלו` | the sacrificer's own, not Indra's (Jamison) |
+| 6.28.2d, 4a, 4b | `*שדה־בור בלתי־בקוע (?)*`, `*מאובק־העורף (?)*`, `*מקום־הביתור (?)*` | rare or only here |
+| 6.28.8 *upapárcana*, √*pr̥c* | `המיזוג`, `יימזג` | plain; Jamison "inseminator" in the note |
+| 6.29.2–4 √*myakṣ*, *ā́miślatama* | `הוצמדו` ×2, `המעורב ביותר` | the hymn's "attachment" (Jamison); *nímiśla* is `מעורב` in 6.23 |
+| 6.29.5b | `הוא … בגודלו` | 3rd person after "your might", as the source |
+| 6.30.1d | `רק חציו – כנגד שתי המחצות, שתיהן.` | *ardhá* against *ródasī* |
+| 6.30.5a | no verb supplied | two verbs (Jamison) or one with two accusatives (Geldner): in the note |
+| 6.31.3c *dáśa* | `*(את) העשרה (?)*` | the numeral (Grassmann's translation, Oldenberg, Jamison); Zurich, Geldner: √*daṃś* "goad!" |
+| 6.31.3d *áviver ápāṃsi* | `פעלת את המפעלים` | Zurich, Jamison; Geldner *rápāṃsi* |
+| 6.32.2c *vāvaśāná* | `חפץ` | √*vaś* (Zurich, Geldner); Jamison hears "bellowing" too |
+| 6.32.4a *nīvyā̀bhiḥ* | `ב*צרורות (?)*` | "tied in the loincloth" (Geldner); Jamison now √*vī* |
+| 6.33.2c *ví … aśāyaḥ* | `לכל עבר *השגת (?)*` | the form is unclear; Jamison now "you penetrated through" |
+| 6.33.3c *átkaiḥ* | `ב*גלימות (?)*` | the word is "cloak" everywhere; "lightnings" (Griffith, Grassmann) and the emendation *arkaíḥ* rejected |
+| 6.33.3cd *vádhīḥ … darṣi* | `קטול … הַבְקַע` | both commands (Geldner) |
+| 6.34.4ab | `*שני המאירים, (השמש) והירח (?)*`, `*צמוד (?)*` | near-insoluble; an elliptical dual (Geldner) |
+
+**Zurich tags read otherwise** (in the word notes): 6.27.6c *pátyamānāḥ* (√*pat* 1), 6.28.3a *naśanti* (√*naś* "be lost": Grassmann, Geldner), 6.29.3a *dúvaḥ* (nominative), 6.31.2b *cyāvayante* (plural), 6.31.3c *dáśa*, 6.33.5b *mr̥ḷīká* (locative: Oldenberg, Jamison).
+
+### Open decisions for the user
+- 6.27.7: whose two red cattle? 6.28.8: "the mixing" or "the inseminator"?
+
+### Progress log
+- What rank 3 changed after the own lines: 6.25.4b, 6c; 6.26.1c, 6c, 7c; 6.27.3a, 4d; 6.28.2b; 6.29.3b; 6.32.4c, 5b; 6.33.3cd.
+- Pass (b), by script both ways: 6.27.8a `זוגות` → `שניים־שניים` (*mithuná*), 6.32.3c `מנפץ` → `מרסק־המבצרים` (√*han*, beside √*ruj* `ניפץ` in 3d), 6.27.7a `המרעה` → `האחו הטוב`.
+  Pass (c): `ההרים ישבו מַטָּה` (`מטה ההרים` read "below the mountains"), `מַטָּה` vocalized in 6.29.6d, 6.31.4a (it read "tilts"), `מִפַּחַד` 6.31.2a, `יוֹנֶה` 6.28.3a.
+- **Copies:** 6.26.3d = 7.19.8d; 6.28.7c after 2.42.3c, 7d after 2.33.14a; 6.30.4c = 3.32.11a, 4.19.2c; 6.32.4b = 4.22.3b; near: 6.26.2b (6.10.6d), 6.30.1a (6.19.1c), 6.31.1a (2.9.4c), 6.33.2d (7.56.23d).
+- `verify RV6.25-34 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- Kin and non-kin alike can be the enemy (6.25.3); both armies' strength is the god's (6.25.6); Ārya and Dāsa foes are felled together (6.33.3).
+- Peoples in dispute call one god, who holds them all in his two hands (6.31.1, 6.33.2).
+- A question is answered by its own stanza with one word changed, "what?" to "it is" (6.27.1–2). What the "it" is, is not said.
+- The mere noise of the thrown weapon bursts the farthest man (6.27.4).
+- The cows are the god, without a "like", in the words of the heroic refrain of 2.12; the hymn does not call itself a blessing (6.28.5).
+- Heaven and earth, "the two halves", equal one half of Indra (6.30.1). The rivers' work goes on "even today, even now" (6.30.3).
+- The poet urges the god into a battle long since won (6.31.3).
+- Indra breaks the rock with singers on their knees, "being a poet" (6.32.3).
+- Insights go out from the god, songs come together in him (6.34.1); he is the thirsty man, and the offerings are the water (6.34.4).
+
+### Key parallels
+Shared motifs of cultures that never met: the god as water for the thirsty, Ps 63:2 (6.34.4c, **reversed**); cattle and god, 1 Kgs 12:28 (6.28.5a, divergence: living cows, praised); pasture and still water, Ps 23:2 (6.28.7b); the giver enriched, Prov 11:24 (6.28.2b);
+thunder that breaks an army, 1 Sam 7:10 (6.27.4c); heaven too small for the god, 1 Kgs 8:27 (6.30.1d); the sun touched in battle, Josh 10:13 (6.31.3d); a law of nature not passed, Ps 148:6 (6.30.2b); doors and the sea, Job 38:8 (6.30.5a, divergence); rivers that always go, Eccl 1:7 (6.32.5d).
+
+### Proposals for the shared renderings
+- **First copies:** 6.29.5c → 6.37.5d `את אלה ממלא הנדבן, הנדחק קדימה,`; 6.26.2c → 6.46.1c `לך במחסומים, אִינְדְּרָה, לאדון־הקיימים, …`. **Near-copies to come:** 6.25.4c (6.66.8c), 6.33.5c (6.68.8c), 6.32.1b (6.49.12a), 6.29.2d (6.44.19a).
+- **§5.13, the cows, revised:** √*pr̥c* `מזג` (4.38.10d, 6.20.6d), not `ערבב`; *goṣṭhá* `מרבץ־הפרות` (`רפת` is *gotrá*'s, `מכלאה` *vrajá*'s); *khilyá* `שדה־בור (?)`; *saṃskr̥tatrá* `מקום־הביתור (?)`. *táskara* `השודד`, *stená* `הגנב`, *gópati* `אדון־הפרות`, *hetí* `קליע` confirmed.
+- **Names:** all the §3.1 rows of 6.25–27 hold; the peoples `בני וְרִצִ'יוַנְט`, `בני פְּרִתְהוּ`. Kuyava `קוּיַוָה` (6.31.3b) by hand, as the older books.
+- **New words, 6.25–6.27:** *vithurá* `מתנודד`; *nr̥ṣáhya* `הכנעת־הגברים`; *vājineyá* `בן־זוכת־הפרס`; *sadhavīra* `שהגיבורים יחד איתו`; *mahína* `הכביר`; √*tū* red. aor. `העצים`; *maghavattvá* `היות בעל־שפע`; *varmín* `משוריין`; *sūyavasyú* `שוחר־האחו־הטוב`; *dūṇā́śa* 1 `קשה להשיגו`; *dvayá* `שניים־שניים`.
+- **6.28–6.30:** *āmitrá* `שאינו בן־רעות`; *reṇúkakāṭa* `מאובק־העורף (?)`; √*med* caus. `השמין`; *aśrīrá* `חסר־תפארת`; *bhadravā́c* `טוב־הדיבור`; √*riś* `תלש`; *upapárcana* `מיזוג`; *brahmakārá* `עושה־נוסח`; *devávātatama* `הנחשק־ביותר־לָאֵלִים`; *ánūti* `אי־סיוע` (in the line `בלי סיוע`); *ásamātyojas* `שחוסנו אין לו שווה`.
+- **6.31–6.34:** *sutakra* `הקנוי־בנסחט`; *satyasatvan* `אביר־האמת`; *prapathín* `המרחיק־במסע`; *madrík* `פונה אליי`; *nidā́na* `מוֹסֵרָה`; *purukŕ̥tvan* `רב־העשייה`; *purohán* `מרסק־המבצרים`; *nīvyā̀* `צרור (?)`; √*tak* `שעט`; *ánapāvr̥t* `בלי לסור`; *saúvaśvya* `שפע־הסוסים`; *svabhiṣṭí* `טוב־החסות`;
+  *aparā́ya* `להבא`; *goṣátama* `הזוכה ביותר בפרות`; *stutí* `שבח`; *ukthārká* `אמירות־וזמרים`; *purugūrtá* `שרבים מהללים אותו`; *ŕ̥bhvan* `המיומן`; *purupraśastá* `המקולס־בידי־רבים`; *mimikṣá* `צמוד (?)`.
+- **Recorded splits:** *paramá* `הרחוק ביותר` (6.27.4d); *pū́rva* / *ápara* `קדמי` / `אחורי` of place (6.27.5d); √*naś* 2 `אבד`; *mā́s* `ירח` (6.34.4a); *svabhiṣṭí* `טובת־החסות` against 7.101.2d `המיטיב`; *krándasī* (above). **Collisions:** *yodhá* and *yudhmá* `לוחם`; *mahína* and *mahín* `כביר`; *ájman* and *vartaní* `מסלול`; *stutí* and *stóma* `שבח`.
+
+### Lessons for the guidelines
+- `מטה` before a noun or after `אתה` is heard as "below" or "tilts": vocalize `מַטָּה`, or put the noun first.
+- Read the commentary file one hymn at a time: a stretch cut by line numbers runs on into the next hymn and spoils its first reading.
+
 ## Parallels index

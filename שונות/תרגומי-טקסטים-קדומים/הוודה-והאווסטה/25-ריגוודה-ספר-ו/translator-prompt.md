@@ -75,3 +75,5 @@ the part's commonest slips, in 2–5 lines, for the next translator; rulings you
 - `data` and `freq` read every unit of the corpus; if a source is missing (a fresh VM: TITUS), a note on stderr says so –
   harmless for Book 6. The first run of a tool may be slow (≈ 10 seconds); never loop over it per word: one script that
   imports `vedic_tools` once and prints every lemma of your range is far faster.
+- **The file's header line `**תרגומים להשוואה …**` names only what was really compared** for that hymn: Griffith, Grassmann, Geldner, Jamison's commentary; Renou only where `tr` prints him; Elizarenkova only if you read
+  and used her lines. (Until 2026-12-23 the headers of 6.1–6.34 named both everywhere: corrected by the coordinator.)
