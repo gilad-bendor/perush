@@ -60,7 +60,7 @@ In the apparatus, Sanskrit and Avestan words are written in Latin transliteratio
   §7 at every occurrence.
 
 ## 3. Names (binding; checked by script: where the source regex matches the folded line, the Hebrew must be in it)
-Rows marked **(BAU)** apply to the Bṛhadāraṇyaka Upaniṣad only. Rows marked **(RV 7)**, **(RV 2)**, **(RV 3)** or **(RV 4)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3), Book 3 (Round 9 run 1) and Book 4 (Round 10 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
+Rows marked **(BAU)** apply to the Bṛhadāraṇyaka Upaniṣad only. Rows marked **(RV 7)**, **(RV 2)**, **(RV 3)**, **(RV 4)** or **(RV 5)** apply to the whole-book projects only – Book 7 (Round 7 run 1), Book 2 (Round 8 run 3), Book 3 (Round 9 run 1) Book 4 (Round 10 run 1) and Book 5 (Round 11 run 1) – every kind to every book. The regex is matched on the **folded** source (`vedic_tools.py` `fold`: lower case, no accents or diacritics, ś/ṣ/š =
 s, ṛ = r, ϑ = th, ə = e, spaces around words). A name used as a common noun in another text (Agni = fire, Mitra =
 friend, Vṛtra = obstacle) is written here only for the texts where it is a name (§3.2 says how the common noun is
 rendered).
@@ -71,7 +71,7 @@ rendered).
 | Indra | ` indr(?!iy)` | `אִינְדְּרָה` |  | the storm and warrior god; Av. Indra a demon (Vd 10.9) |
 | Vṛtra (RV 1.32) | ` vrtr` | `וְרִטְרָה` |  | "the Obstruction" (√*vr̥* "cover, block"); the dossier's form |
 | Tvaṣṭṛ | ` tvast` | `תְּוַשְׁטָר` |  | the divine craftsman (the dossier's form) |
-| Dānu (1.32.9) | ` danu` | `דָּאנוּ` |  | Vṛtra's mother |
+| Dānu (1.32.9) | ` danu(?!c\|m)` | `דָּאנוּ` |  | Vṛtra's mother |
 | Varuṇa | ` varun` | `וַרוּנָה` |  | lord of the truth-order and its fetters (AB: the god who demands the son) |
 | Mitra–Varuṇa (ŚB 1.8.1.7) | ` mitravarun` | `מִיטְרָה וְוַרוּנָה` | ★ |  |
 | Soma | ` som(?!a \|ak)` | `סוֹמָה` | ★ | the pressed drink and its god (`סומה` "blind") |
@@ -167,6 +167,22 @@ rendered).
 | Sāhadevya (RV 4) | ` sahadev` | `סָאהַדֵוְיָה` |  | the prince of 4.15.7–10 ("son of Sahadeva"), Somaka |
 | Somaka (RV 4) | ` somak` | `סוֹמַקָה` |  | the same prince (4.15.9c); vocalized against `סומה` |
 | Sṛñjaya (RV 4) | ` srnjay` | `סְרִנְגַ'יָה` |  | Daivavāta's people / king (4.15.4a) |
+| Atri (RV 5) | ` atr(?:i\|ih\|ir\|im\|er\|eh\|e\|aye\|ayah\|ayas\|ayo\|inam\|ibhyah\|ivat)\b` | `אַטְרִי` |  | the seer of Book 5 and his family (pl. *átrayaḥ* "the Atris" `בני אַטְרִי`, as the Gotamas; *atrivát* `כמו אַטְרִי`; Round 11 run 1); Book 7's form. The noun *atrín* "devourer" takes `[היתר שם: …]` |
+| Svarbhānu (RV 5) | ` svarbhan` | `סְוַרְבְּהָאנוּ` |  | the *ā́sura* who struck the sun with darkness (5.40.5–9) |
+| Śyāvāśva (RV 5) | ` syavasv` | `שְׁיָאוָואשְׁוָה` |  | "Dark-horse", the poet of the Marut cycle (5.52.1, 5.61.5, 5.81.5) |
+| Saptavadhri (RV 5) | ` saptavadhr` | `סַפְּטַוַדְהְרִי` |  | the man caught in the tree (5.78.5–6) |
+| Satyaśravas (RV 5) | ` satyasravas(?:i\|y)` | `סַטְיַשְׁרַוַס` |  | Satyaśravas Vāyya (`בן וַיְיָה`), the patron of 5.79 |
+| Tryaruṇa (RV 5) | ` tryarun` | `טְרְיַרוּנָה` |  | the patron of 5.27 (Traivṛṣṇa `בן טְרִיוְרִשַׁן`) |
+| Aśvamedha (RV 5) | ` asvamedh` | `אַשְׁוַמֵדְהָה` |  | a patron's name in 5.27.4–6, not the horse sacrifice |
+| the Ruśamas (RV 5) | ` rusam` | `רוּשַׁמָה` |  | the people whose king gave four thousand cows (5.30.12–15) |
+| Ṛṇaṃcaya (RV 5) | ` rnamcay` | `רִנַנְצַ'יָה` |  | their king (5.30.12, 14) |
+| Rathavīti (RV 5) | ` rathavit` | `רַתְהַוִיטִי` |  | the patron in the hills (5.61.18–19) |
+| Purumīḷha (RV 5) | ` purumil` | `פּוּרוּמִילְהָה` |  | 5.61.9 |
+| Dvita (RV 5) | ` dvitaya\b` | `דְוִיטָה` |  | the seer or patron of 5.18.2a; the adverb *dvitā́* is another word |
+| Śvaitreya (RV 5) | ` svaitrey` | `שְׁוַיטְרֵיָה` |  | 5.19.3a: a man (Geldner, Renou) or the fire (Jamison) |
+| Br̥haduktha (RV 5) | ` brhadukth(?:o\|ah)\b` | `בְּרִהַדוּקְתְּהָה` |  | 5.19.3c; the form of AB 8.23.13a |
+| Viśvasāman (RV 5) | ` visvasaman` | `וִישְׁוַסָאמַן` |  | 5.22.1a |
+| Uśanā (RV 5) | ` usana\b` | `אוּשַׁנָא` |  | Kāvya Uśanas, Kutsa's and Indra's ally (5.29.9, 5.31.8); Book 4's form |
 | Yājñavalkya (BAU) | ` yajnavalky` | `יָאגְ'נַוַלְקְיָה` |  | the sage of BAU 2–4 (Round 10 run 6) |
 | Maitreyī (BAU) | ` maitrey` | `מַיְטְרֵיִי` |  | his wife, "who spoke of brahman" (2.4, 4.5) |
 | Kātyāyanī (BAU) | ` katyayan(?!iputr)` | `קָאטְיָאיַנִי` |  | his other wife |
@@ -260,7 +276,7 @@ the Bible passages the corpus is compared with (Gen 1–3, 6–9, 22; Lev 18): *
 | *√hu*, *āhuti* | `נָסַךְ`, `נֶסֶךְ` | `עֹלָה` (never) | pouring into the fire (ŚB 1.8.1.7, 9) |
 | *√vidh* | `כִּבֵּד` |  | the refrain of 10.121 (§8) |
 | *paśú* | `בְּהֵמָה` |  | "domestic / sacrificial animal" |
-| *bráhman* (n.) | `נֹסַח` |  | "sacred formulation"; *brāhmaṇá* (a priest) `בְּרַהְמִין`; *brahmán* (m., a priest) `כֹּהֵן־הַנֹּסַח` |
+| *bráhman* (n.) | `נֹסַח` |  | "sacred formulation"; *brāhmaṇá* (a priest) `בְּרַהְמִין`; *brahmán* (m., a priest) `כֹּהֵן־הַנֹּסַח`. **In the Upaniṣads: `בְּרַהְמַן`** (§11.56) |
 | *r̥ṣi* | `חוֹזֶה` |  | "seer"; *saptarṣi* `שִׁבְעַת הַחוֹזִים` |
 | *kaví* | `מְשׁוֹרֵר` |  | "poet-sage" |
 | *hŕ̥d* | `לֵב` |  |  |
@@ -344,7 +360,7 @@ its Proposals; later translators follow the merged table):
 | √*pr̥* caus. (*piprtam*), √*tr̥̄* | `הֶעֱבִיר` | precedent *pāraya-*; "carry across (troubles)" |
 | √*mr̥ḍ* | `רִחֵם` | precedent RV 10.34.14a; F7 |
 | *sumatí* | `רָצוֹן טוֹב` | precedent RV 10.14.6c |
-| *bráhman* (n.) | `נֹסַח` | precedent; *brahmakŕ̥ti* `עשיית הנוסח` |
+| *bráhman* (n.) | `נֹסַח` | precedent (the Rigveda and the Brāhmaṇas only; the Upaniṣads `בְּרַהְמַן`, §11.56); *brahmakŕ̥ti* `עשיית הנוסח` |
 | *dhī́* | `הֲגוּת` | precedent RV 10.10.1d; *dhītí* `הגייה` |
 | *gír* | `שִׁיר` |  |
 | *stóma*, √*stu*, *stotár* | `שֶׁבַח`, `שִׁבֵּחַ`, `מְשַׁבֵּחַ` | one root for the family |
@@ -358,7 +374,7 @@ its Proposals; later translators follow the merged table):
 | *dūtá* | `שָׁלִיחַ` | Agni the messenger |
 | *ródasī* | `שְׁתֵּי הַמַּחֲצוֹת` | "the two world-halves" (heaven and earth as a pair); *dyā́vāpr̥thivī́* keeps `שמים וארץ` |
 | *sáhas*, *sūnúḥ sáhasaḥ* | `עֹז`, `בֶּן הָעֹז` | Agni "son of strength" |
-| *śávas* | `עָצְמָה` | *bála* keeps `כוח` |
+| *śávas* | `עוֹצְמָה` (plene `עוצמה`, since 2026-12-23: the bare `בעצמה` reads "by herself") | *bála* keeps `כוח` |
 | *ŕ̥tāvan* | `נֶאֱמַן הַסֵּדֶר` | the cousin-cognate of Av. *aṣ̌auuan* (§11.3; guidelines §6.7) |
 | *amŕ̥ta* (a god, adj.) | `בֶּן־אַלְמָוֶת` | the noun *amŕ̥ta* / *amr̥tatvá* keeps `אלמוות` (plene) |
 | *jyótis* | `אוֹר` | *svàr* keeps `האור` (the sun-world: noted where both meet) |
@@ -412,9 +428,9 @@ Proposals; later translators follow the merged table):
 | Source | Hebrew | Not | Why |
 |---|---|---|---|
 | *ātmán* | `נֶפֶשׁ` (the reflexive "himself" by sense: `עצמו`) | `נְשָׁמָה` (never), `עצמי` | the Kaṭha and AB 7.13 precedent; a first-occurrence note per text: "the self" |
-| *bráhman* (n.) | `נֹסַח` (*brahmaloka* `עולם הנוסח`) | `אלוהות`, `האחד` | the Kaṭha's decision ("also in the Upaniṣad", renderings §11.7): one Hebrew from the Rigveda's "formulation" to the Upaniṣads' absolute – the note at its first occurrence in each text says what the word has become |
-| *brahmán* (m., the priest) / *brāhmaṇá* | `כוהן־הנוסח` / `ברהמין` | | AB 7.16 / KU precedents |
-| *Brahmā* (the god, Muṇḍaka 1.1.1, Kauṣītaki 1) | `בְּרַהְמָא` | `נֹסַח` | the masculine personal god |
+| *bráhman* (n.) | **`בְּרַהְמַן`** (always vocalized, no article; *brahmaloka* `עולם בְּרַהְמַן`) – since 2026-12-23, the user's decision, §11.56 | `נֹסַח` (the rendering until then: a modern ear hears "version"), `אלוהות`, `האחד`, `המוחלט` | the name itself; the note at its first occurrence in each text says that it is the Rigveda's `נֹסַח`, and what it has become. AB 7–8 keep `נֹסַח` |
+| *brahmán* (m., the priest) / *brāhmaṇá* | `כוהן־בְּרַהְמַן` (AB 7–8: `כוהן־הנוסח`) / `ברהמין` | | AB 7.16 / KU precedents |
+| *Brahmā* (the god, Muṇḍaka 1.1.1, Kauṣītaki 1) | `בְּרַהְמָא` | `בְּרַהְמַן` | the masculine personal god |
 | *prāṇá* (pl. "the breaths, the vital powers") | `נְשִׁימָה` / `הנשימות` | `רוּחַ`, `נְשָׁמָה` (§7) | §7.2 |
 | *mánas* / *vā́c* / *cákṣus* / *śrótra* (the faculties) | `מחשבה` / `דיבור` / `ראייה` / `שמיעה`; the organ itself `עין` / `אוזן` / `פה` by context | | the faculties as the Upaniṣads count them; one Hebrew each across the texts |
 | *amŕ̥ta* (n.), *amṛtatvá* / *amŕ̥ta* (adj.) | `אלמוות` / `בן־אלמוות` | | precedent |
@@ -459,7 +475,7 @@ its Proposals; later translators follow the merged table):
 | Source | Hebrew | Not | Why |
 |---|---|---|---|
 | *ātmán* | `נֶפֶשׁ` (feminine; first-occurrence note "the self") | `עצמי` | §5.8. **In the story 1.4.1–1.4.8** the self is "like a man" (*puruṣavidha* `כמין־אָדָם`), fears, desires and splits into husband and wife: after 1.4.1a its verbs follow `אָדָם` (masculine); note it |
-| *bráhman* / *kṣatra* / *viś* / *śūdra* | `הנֹּסַח` / `השלטון` / `וִישׁ` (the people) / `שׁוּדְרָה` | | AB 7–8; *ahaṃ brahmāsmi* `אני הנֹּסַח` |
+| *bráhman* / *kṣatra* / *viś* / *śūdra* | `הנֹּסַח` / `השלטון` / `וִישׁ` (the people) / `שׁוּדְרָה` | | AB 7–8; *ahaṃ brahmāsmi* `אני בְּרַהְמַן` (§11.56); in BAU 1.4.11–15 the pair is `בְּרַהְמַן` / `השלטון` |
 | *neti neti* | `לא כך, לא כך` | `לא זה` | *na iti*: "not – thus" (the translator reads 2.3.6e–f before accepting it) |
 | *vijñāna*, *vi-√jñā*, *vijñātṛ* / *prajñā*, *prājña ātman* / *saṃjñā* / *jñāna*, √*jñā* | `הבנה`, `הבין`, `המבין` / `בינה`, `נפש־הבינה` / `הכרה` / `ידיעה`, `הכיר` | `תודעה`, `דעת` | Kaṭha, TU, AIU 3.2, KSU 3 |
 | √*dṛś*, √*śru*, √*man*, *ni-√dhyai* | `ראה`, `שמע`, `חשב`, (translator of 2.4 fixes; √*dhyai* `הגה` KSU) | | the four gerundives of 2.4.5k: one frame `יש ל…` |
@@ -490,10 +506,10 @@ its Proposals; later translators follow the merged table):
 | Where | Source | Hebrew (draft) |
 |---|---|---|
 | 1.3.2–7 | *tvaṃ na udgāya* / *tebhyo X udagāyat* / *te 'vidur anena vai na udgātrātyeṣyanti* / *tam abhidrutya pāpmanāvidhyan* | `"שיר לנו את שירת־הרום!"` / `X שר להם את שירת־הרום.` / `הם (האַסוּרוֹת) ידעו: "בכוהן־הזמרה הזה הם יעלו עלינו."` / `רצו אליו ונקבו אותו בחטא.` (the faculties: `דיבור` m.; `נשימה`, `ראייה`, `שמיעה`, `מחשבה` f.) |
-| 2.1.2–13 | the twelve persons | KSU 4's frame: `אמר גָּארְגְּיָה: "האדם ההוא שבX – לו אני סוגד, כנֹּסַח."` / `אמר אַגָ'אטַשַׁטְרוּ: "אַל תשוחח איתי עליו!` / `'Y' – כך אני סוגד לו."` / `מי שסוגד לו כך – …` |
+| 2.1.2–13 | the twelve persons | KSU 4's frame: `אמר גָּארְגְּיָה: "האדם ההוא שבX – לו אני סוגד, כִּבְרַהְמַן."` / `אמר אַגָ'אטַשַׁטְרוּ: "אַל תשוחח איתי עליו!` / `'Y' – כך אני סוגד לו."` / `מי שסוגד לו כך – …` |
 | 2.3.6, 3.9.26, 4.2.4, 4.4.22, 4.5.15 | *sa eṣa neti nety ātmā / agṛhyo na hi gṛhyate / aśīryo na hi śīryate / asaṅgo na (hi) sajyate / asito na vyathate / na riṣyati* | `הנפש הזאת היא 'לא כך, לא כך'.` / `לא־נאחזת היא, כי אינה נאחזת;` / `לא־מתפוררת היא, כי אינה מתפוררת;` / `לא־נצמדת היא, כי אינה נצמדת;` (3.9.26n without *hi*: `לא־נצמדת היא, אינה נצמדת;`) / `לא־כבולה היא; אינה מתערערת,` / `אינה ניזוקה.` |
-| 2.4 = 4.5 | the two dialogues with Maitreyī | the second copies the first wherever the Sanskrit is the same, and changes exactly what it changes: `לא למען X אהוב X, אלא למען הנפש אהוב X.` / `הנֹּסַח הפקיר את מי שיודע את הנֹּסַח במקום אחר מאשר בנפש.` / `אחרי המוות אין הכרה` |
-| 2.5.1–14 | *ayaṃ X sarveṣāṃ bhūtānāṃ madhu …* | `X הזה הוא דבש לכל היצורים;` / `לX הזה כל היצורים הם דבש.` / `והאָדָם העשוי מזוהר, העשוי מאלמוות, שבX הזה, והאָדָם … ש(הוא), בעניין הנפש, Y – הוא זה שהוא הנפש הזאת.` / `זה האלמוות, זה הנֹּסַח, זה הכול.` |
+| 2.4 = 4.5 | the two dialogues with Maitreyī | the second copies the first wherever the Sanskrit is the same, and changes exactly what it changes: `לא למען X אהוב X, אלא למען הנפש אהוב X.` / `בְּרַהְמַן הפקיר את מי שיודע את בְּרַהְמַן במקום אחר מאשר בנפש.` / `אחרי המוות אין הכרה` |
+| 2.5.1–14 | *ayaṃ X sarveṣāṃ bhūtānāṃ madhu …* | `X הזה הוא דבש לכל היצורים;` / `לX הזה כל היצורים הם דבש.` / `והאָדָם העשוי מזוהר, העשוי מאלמוות, שבX הזה, והאָדָם … ש(הוא), בעניין הנפש, Y – הוא זה שהוא הנפש הזאת.` / `זה האלמוות, זה בְּרַהְמַן, זה הכול.` |
 | 3.1–3.9 | *yājñavalkyeti hovāca* / *atha hainaṃ X papraccha* / *tato ha X upararāma* | `"יָאגְ'נַוַלְקְיָה," אמר,` / `ואז שאל אותו X:` / `ואז השתתק X.` |
 | 3.2, 1.2, 3.3 | *apa punarmṛtyuṃ jayati* | `הוא מנצח את המָוֶת החוזר.` |
 | 3.4–3.7 | *eṣa ta ātmā sarvāntaraḥ* / *ato 'nyad ārtam* | `זו הנפש שלך, שבתוך הכול.` / `מה שאחר ממנה – דווי.` |
@@ -519,6 +535,49 @@ its Proposals; later translators follow the merged table):
 Never in a line, a note or an intro as if the text said it: `צלע`, `עזר כנגדו`, the root דבק, `לא טוב`, `אהיה (אשר אהיה)`, `בראשית`, the root ברא, `בצלם`, `דמות`, `תולדות`, `שמע …`, `אין עוד`. **1.4.1–4** (the self alone, afraid, joyless, splits into
 husband and wife "like a half") is the text's great neighbour of Gen 2:18–24 and 5:2: the Hebrew must stay the Sanskrit's (`לבדה`, `חצי`, `מילאה`), and the apparatus compares. *aham asmi* (1.4.1c) never with `אהיה`.
 The famous paraphrases are to be checked, not followed: "From the unreal lead me to the real" (*asat* / *sat* are `אַיִן` / `יֵשׁ` here), "thou art that" (not in this text), "the whole is full" (*pūrṇa* `מלא`), "the bridge" of 4.4.22 (*setu*: RV `סכר`, Kaṭha – look).
+
+### 5.11 The Rigveda, Book 5 (Round 11 run 1; pre-set by the coordinator before the first line, from `vedic_tools.py freq RV5` and the book's repeated pādas)
+Book 5 is the hymnal of the Atris: 28 hymns to Agni (5.1–28, the Āprī 5.5), 12 to Indra (5.29–40, with the darkened sun
+5.40.5–9), 11 to the All-Gods (5.41–51), the great Marut cycle of Śyāvāśva (5.52–61), 11 to Mitra and Varuṇa (5.62–72),
+the Aśvins (5.73–78, with Saptavadhri and the birth charm), Dawn (5.79–80), Savitṛ (5.81–82), Parjanya (5.83), the Earth
+(5.84), Varuṇa (5.85), Indra–Agni (5.86), Viṣṇu and the Maruts (5.87). **Books 7, 2, 3 and 4 bind every lemma they
+fixed** (§5.5–§5.7, §5.9, §11.10–§11.35, §11.46–§11.53, and the harmonizations §11.22, §11.28, §11.45, **§11.55**; `freq` and
+`lexmap` print them) – one Hebrew per lemma across the five books. The rows are drafts: the translator who meets the
+first copy fixes the string (read the Sanskrit and the morphology first), and every later copy follows it.
+| Source | Hebrew (draft) | Why / note |
+|---|---|---|
+| *íṣaṃ stotŕ̥bhya ā́ bhara* | `רענון למשבחים הבא!` | 5.6.1–10e (10×): *íṣ* `רענון`, *stotár* `משבח`, ā́ √*bhr̥* `הבא` (Book 7) – translator 1 |
+| *utaídhi pr̥tsú no vr̥dhé* | `והיֵה לנו במאבקים לגדילה!` | 5.9.7e, 5.10.7e, 5.16.5e, 5.17.5e: *edhi* √*as* imperative, *pŕ̥t* `מאבק` (Books 2, 3), √*vr̥dh* `גדל` – translator 2 |
+| *vŕ̥ṣann indra vŕ̥ṣabhir vr̥trahantama* | F20 | 5.40.1–3c: fixed by translator 2 (a vocative: no article) |
+| 5.40.5–9, the sun struck with darkness | – | √*vyadh* `נקב` ("pierce": Book 2; check `lexmap '^vyadh$'`), *támas* `חושך`, *māyā́* `תחבולה`, *gūḷhá* `חבוי`, *turī́ya bráhman* `הנוסח הרביעי`, *ápavrata* `נוגד־התקנה` (*vratá* `תקנה`), ápa √*guh*; the word "eclipse" (`ליקוי`) belongs to the commentators: never in a line or a heading as if the text said it – translator 5 |
+| the Aśvin closing stanza *sám aśvínor ávasā …* | F21–F21d | 5.42.18 = 43.17 = 76.5 = 77.5: fixed by translator 2 at 5.42.18 (the pre-set draft took *amr̥tā* as an adjective: wrong, it is a vocative dual) |
+| *haṃsā́v iva patatam ā́ sutā́m̐ úpa* | F28 | 5.78.1–3c: fixed by translator 3 |
+| *ā́ yāhy agne atrivát / suté raṇa* | F22, F22b | 5.51.8–10cd: fixed by translator 2; `abhí práyaḥ` (5.51.5–7d) `אל המעדן.` |
+| *śúbhaṃ yātā́m ánu ráthā avr̥tsata* | F23 | 5.55.1–9d: the draft confirmed by translator 3 and reviewer 7 |
+| F24 | `haye naro maruto mrlata nas` | `הוי גברים מרוטים רחמו עלינו` | RV 5.57.8a = 5.58.8a (the Marut closing stanza; translator 3) |
+| F24b | `tuvimaghaso amrta rtajnah` | `עצומי־השפע בני־אלמוות יודעי הסדר` | RV 5.57.8b = 5.58.8b |
+| F24c | `satyasrutah kavayo yuvano` | `שומעי־האמת משוררים צעירים` | RV 5.57.8c = 5.58.8c |
+| F24d | `brhadgirayo brhad uksamanah` | `שהריהם רמים פורחים ברום` | RV 5.57.8d = 5.58.8d |
+| F25 | `madhvi mama srutam havam` | `בעלי־הדבש שמעו את קריאתי` | RV 5.75.1e–9e (translator 3) |
+| F26 | `asvinav eha gachatam` | `אשוינים לכאן בואו` | RV 5.75.7a = 5.78.1a |
+| F26b | `nasatya ma vi venatam` | `נאסטיה אל תערגו הרחק \(מאיתנו\)` | RV 5.75.7b = 5.78.1b (reviewer 9) |
+| F27 | `ta vam ese rathanam` | `אתכם בבקשת המרכבות` | RV 5.66.3a = 5.86.4a |
+| F28 | `hamsav iva patatam a sutam upa` | `כשני אווזים עופו הנה אל הסחוטים` | RV 5.78.1c, 2c, 3c (translator 3) |
+| F29 | `sujate asvasunrte` | `טובת־הלידה נדיבת־הסוסים` | RV 5.79.1e–10e |
+| F29b | `satyasravasi vayye` | `אצל סטישרוס בן וייה` | RV 5.79.1d, 2d, 3d |
+| F30 | ` evayamarut` | `המרוטים הולכי־המסלול` | RV 5.87.1b–9b (the end of the pāda; a cry with no syntax of its own) |
+| *háye náro máruto mr̥ḷátā nas …* | F24–F24d | 5.57.8 = 5.58.8: fixed by translator 3; *ukṣámāṇāḥ* is √*vakṣ* "grow" |
+| *mā́dhvī máma śrutaṃ hávam* | F25 | 5.75.1–9e: the draft confirmed (`שִׁמְעוּ` vocalized) |
+| *sújāte áśvasūnr̥te* | F29 | 5.79.1–10e: the draft confirmed |
+| *satyáśravasi vāyyé* | F29b | 5.79.1–3d: a patron's name (Jamison), not "whose fame is true" (the meaning in the note) |
+| *evayā́marut* | F30 | 5.87.1–9b: an exclamation with no syntax of its own (Jamison), built on *evayā́ marútaḥ* (5.41.16b); confirmed by translator 3 |
+| the Marut cycle (5.52–61, 5.87) | Book 7.56–59's words | *r̥ṣṭí* `כידון`, *khādí* `צמיד`, *rukmá* `עדי־זהב`, *añjí* `קישוט`, *śúbh* `נוי`, *márya* `בחור`, *gaṇá* `להקה`, *śárdha(s)* `גדוד`, *dhū́ti* `מנערים`, *pŕ̥śni* `פְּרִשְׁנִי`, √*stan* `רעם`, *vidyút* `ברק`; new and recurring: *śíprā* (on the head, 5.54.11: a helmet?), *vā́śī*, *pŕ̥ṣatī* (their dappled mares), *párijri*, *syandrá*, *parvatacyút* – translator 7 fixes them, translator 8 follows |
+| *samrā́j* | `מלך עליון` | Varuṇa (5.63, 5.85; Books 7, 2) |
+| 5.85, the hymn to Varuṇa | Book 7's Varuṇa words | *ā́gas* `אשמה`, √*śrath* `התיר` (4d, 7d, and *śithirá* 8c: one root three times – keep it visible), *vratá* `תקנה`, *māyā́* `תחבולה`, *mā́na* the measuring instrument (5c–d √*mā* `מדד`: Isa 40:12, Job 38:5 only in the apparatus), *kitavá* `המהמר` (RV 10.34), *aryamyà* / *mitryà* the guilt toward a companion or an ally (`gra`). **No confession and no forgiveness** (§7.4): the survey's "a confession" is the plan's word, not the hymn's |
+| 5.78.5–9, the tree and the birth | – | ví √*hā* middle "gape, open" (`נפער`, BAU 5.10), *yóni* `רחם`, *sū́ṣyantī* "about to give birth", *vánaspáti* `אדון־היער`, *jarā́yu* `שליה`, *gárbha* `עובר`, √*ej* (AB / ISA `רטט`; BAU 6.4.23 translated 5.78.7–8 first – copy it where the words agree), *jīvá* `חי` (gated) – translator 9/10 |
+| 5.83, Parjanya | 7.101–102's words | *rétas* `זרע` (gated), *óṣadhi* `צמח`, *kóśa* `חבית`, √*stan* `רעם`, *duṣkŕ̥t* `עושה־הרע`; the bull, the whip and the wet-nurse of the plants are the storm: leave them as images – translator 10 |
+| *kumārá*, *yuvatí*, *máhiṣī* (5.2.1–2) | `נער`, `צעירה`, `המלכה־הָרָאשִׁית` (always vocalized; `[היתר שער: הראשית – …]` at the line) | the riddle of the hidden boy: keep it a riddle; who the mothers are goes to the note (*péṣī*: `gra`, Jamison). 5.2.7 has the name Śunaḥśepa in tmesis (*śúnaś cic chépaṃ*): `שׁוּנַהְשֵׁפָּה` by hand, as AB 7 – translator 1 |
+| 5.44, the enigma hymn | – | even the editors give it up in places: a plain, literal Hebrew with `(?)` and italics; never smooth it – translator 6 |
 
 ## 6. (reserved for the LXX layer – not applicable: no Greek)
 
@@ -582,6 +641,16 @@ where the fire-offering is near.
 | F16d | `dhiya syama rathyah sadasah` | `בהגות נהיה נא רוכבי־מרכבה זוכי־תמיד` | pāda d; also RV 4.56.4d |
 | F17 | `vayav a candrena rathena` | `רוח הנה במרכבה הבהירה` | RV 4.48.1c, 2c, 3c, 4c (the Vāyu refrain, pāda c; translator 6) |
 | F17b | `yahi sutasya pitaye` | `בוא לשתיית הסחוט` | RV 4.48.1d, 2d, 3d, 4d (pāda d) |
+| F18 | `isam stotrbhya a bhara` | `רענון למשבחים הבא` | RV 5.6.1e–10e (the refrain "bring refreshment to the praisers"; Round 11 run 1, translator 1) |
+| F19 | `utaidhi prtsu no vrdhe` | `והיה לנו במאבקים לגדילה` | RV 5.9.7e, 5.10.7e, 5.16.5e, 5.17.5e (written `וֶהֱיֵה …`; translator 1) |
+| F20 | `vrsann indra vrsabhir vrtrahantama` | `פר אינדרה עם הפרים הורג־ורטרה ביותר` | RV 5.40.1c, 2c, 3c (translator 2) |
+| F21 | `sam asvinor avasa nutanena` | `עם עזרתם החדשה של האשוינים` | RV 5.42.18a = 43.17a = 76.5a = 77.5a (the Atris' Aśvin closing stanza; translator 2, reviewer 5) |
+| F21b | `mayobhuva supraniti gamema` | `עם ההנהגה הטובה מביאת־ההנאה נתאחד נא` | pāda b (both instr. sg. fem.) |
+| F21c | `a no rayim vahatam ota viran` | `הנה הובילו אלינו עושר וגם גיבורים` | pāda c |
+| F21d | `a visvany amrta saubhagani` | `וגם בני־אלמוות את כל המזלות הטובים` | pāda d (*amr̥tā* an unaccented vocative dual) |
+| F22 | ` a yahy agne atrivat` | `בוא אגני כמו אטרי` | RV 5.51.8c, 9c, 10c (translator 2) |
+| F22b | ` sute rana` | `עלוז בסחוט` | RV 5.51.8d, 9d, 10d |
+| F23 | `subham yatam anu ratha avrtsata` | `אחרי הנוסעים אל הנוי התגלגלו המרכבות` | RV 5.55.1d–9d (translator 3) |
 
 
 ## 9. Repeated lines and the dossier
@@ -712,7 +781,7 @@ where the fire-offering is near.
 
 ### 11.7 The Kaṭha Upaniṣad, vallīs 2–3 (translator 3, part 2; merged 2026-10-30)
 - *śréyas* / *préyas* `הַטּוֹב` / `הַנָּעִים` (`נעים` split from *priyá* `אהוב`); *buddhí* `שכל`, *indriyá* `חוש`,
-  *vijñāna* `הבנה`, *avyakta* `הבלתי־גלוי`; *bráhman* `נֹסַח` also in the Upaniṣad (*brahmaloka* `עולם הנוסח`);
+  *vijñāna* `הבנה`, *avyakta* `הבלתי־גלוי`; *bráhman* `בְּרַהְמַן` also in the Upaniṣad (*brahmaloka* `עולם בְּרַהְמַן`);
   *akṣára* `הבלתי־כלה` (noted: also "syllable"); *rátha* `מרכבה`, *sā́rathi* `עגלון`, *pragraha* `מושכות`, *háya*
   `סוס`, *gocara* `מרעה`, √*yuj* `רתם`, *yoga* `רתימה`; *saṃsāra* `הסבב`; *padá* `מדרך`; *nitya* `קבוע`, *dhruvá*
   `יציב`, *dhárma* `משפט`; *kṣura* `תער`; *medhā́* `דעת`. The base (GRETIL) lacks KU 2.15 (noted at 2.14b).
@@ -844,7 +913,7 @@ by sense (*daδuuā̊* `העושה`, Vd 2.20–21; *dātō* "I was made"). Chang
 23 lines in 15 hymns aligned. **Binding from now on:** *prámati* `דאגה` (*ádhyakṣa* `המשגיח`); *mithatí* `מצה` (*spŕ̥dh* `תחרות`); *saparyú* `משרת` (√*sap* `שירת`; √*vidh* `כיבד`); *purā́* `לפנים`; *sadhástha* `משכן`; √*kṣi* `שכן`; *áriṣṭa* `שלא ניזוק`; √*prath* tr. `הפיץ`; √*tan* `פרש`; √*han* `הרג`; √*īr* `הניע`; *sumedhás* `טוב־הדעת`; *ā́deva* `דבק־האֵלִים`. Kept: √*sr̥* / √*sru* `זרם` (1.32.12d); √*yā* 2 `התחנן` / `ביקש` (for the lead). Open for part 10: *kīrí* (7.97.10 = 7.98.7), *dakṣā́yya*.
 
 ### 11.21 The Kaṭha Upaniṣad, adhyāya 2 = KU2, vallīs 4–6 (Round 7 run 3, translator 1; merged 2026-11-09)
-- **Kept from KU1 (one Hebrew inside one text):** *ātmán* `נפש`, *bráhman* `נֹסַח` (*brahmaloka* `עולם הנוסח`), *mr̥tyú* `מָוֶת` (a name; *vimr̥tyu* `נטול־מָוֶת`), *dhīra* `חכם`, *amr̥tatva* `אלמוות`, *dhruva* `יציב`, *guhā* `הסתר`, *puruṣa* `אָדָם`, *manas* `מחשבה`, *buddhi* `שכל`, *indriya* `חוש`, *avyakta* `הבלתי־גלוי`, *yoga* `רתימה`, *vidyā* `ידיעה` (also *jñāna*, as KU1), *śarīra* `גוויה`, *agni* `האש`, but `אַגְנִי` where the text speaks of the god (4.8b, a quotation of RV 3.29.2; 6.3a, in a list of gods: §3); 6.7–6.8 = KU1 3.10–3.11 word for word; 4.4b = KU1 2.22b.
+- **Kept from KU1 (one Hebrew inside one text):** *ātmán* `נפש`, *bráhman* `בְּרַהְמַן` (*brahmaloka* `עולם בְּרַהְמַן`), *mr̥tyú* `מָוֶת` (a name; *vimr̥tyu* `נטול־מָוֶת`), *dhīra* `חכם`, *amr̥tatva* `אלמוות`, *dhruva* `יציב`, *guhā* `הסתר`, *puruṣa* `אָדָם`, *manas* `מחשבה`, *buddhi* `שכל`, *indriya* `חוש`, *avyakta* `הבלתי־גלוי`, *yoga* `רתימה`, *vidyā* `ידיעה` (also *jñāna*, as KU1), *śarīra* `גוויה`, *agni* `האש`, but `אַגְנִי` where the text speaks of the god (4.8b, a quotation of RV 3.29.2; 6.3a, in a list of gods: §3); 6.7–6.8 = KU1 3.10–3.11 word for word; 4.4b = KU1 2.22b.
 - **The refrain** *etad vai tat* `זהו, באמת, הדבר ההוא.` (identical in every occurrence).
 - **New:** *svayaṃbhū* `הקיים־מעצמו`; *kha* `פתח`; *parāñc* / *pratyañc* `החוצה` / `פנימה`; *antarātman* `הנפש־שבפנים`; *pāśa* `חבל` (`חבל מָוֶת`); *araṇi* `מקל האש`; *aṅguṣṭhamātra* `בגודל אגודל`; *muni* `המתבודד` (open); *pur* `עיר`, *dvār* `שער`; *haṃsa* `ברבור`; *vyoman* `מרום` (`רקיע` reserved); *apāna* `הנשימה־הנכנסת`; *sukha* `נחת` (`אושר` stays *śám*'s); *śānti* `שקט`; harmonized with KU1 in the revision: *sanātana* `הנצחי`, *duḥkha* `סבל`, *vaśin* `המושל`, *jantu* `היצור`, pra-√*vr̥h* `הפריד`, *pūrvam* `קודם`, √*iṣ* `רצה`, pra-√*arth* `ביקש`; KU1 3.14a *ni-√budh* `למד` (as 1.14a); *aśvattha* `עץ האַשְׁוַתְּהָה` (transcribed: not `תאנה`, Gen 3:7); *sarga* `שנוצרו` (ברא is reserved); *nāḍī* `עורק`; *granthi* `קשר`; *virajas* `נקי מאבק` (the Virāj name regex of §3.1 now excludes *virajo*); the full list in `8-קטהה-אופנישד/annotated-KU2.rtl.md`.
 - **Open for the review:** √*śri* `נשען` (5.8c, 6.1c) / `שוכן` (6.14a); *amr̥ta* adj. `בן־אלמוות` written plene unvocalized (the table has it vocalized); the cruxes 4.6a, 5.1b, 5.2b, 6.4, 6.5b, 6.13a (noted in the file).
@@ -981,21 +1050,21 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   harmonization: *védas* `ידע` / `רכוש`; *sajātyà*, *pratīcī́na*, *padá* `עקבות` / `מדרך`.
 
 ### 11.36 The Aitareya, Kena and Īśā Upaniṣads (Round 9 run 3, translator U = part 1; merged 2026-12-19)
-- **Fixed for every later part:** *upa-√ās* `סגד (ל־X כ־Y)` (KU2 5.3b precedent; gerundive `יש לסגוד לו`; the Kena refrain `לא זה שסוגדים לו כ"זה"`); *ātmán* `נפש` (feminine: the creating self of AIU takes feminine verbs); *bráhman* `נֹסַח`, *brahmā* `בְּרַהְמָא`; the faculties `מחשבה` / `דיבור` / `ראייה` / `שמיעה`; *prāṇa* `נשימה`, *apāna* `הנשימה־הנכנסת`; √*sṛj* `שילח`; *agre* `בַּתְּחִלָּה`; F15 `מי שיודע כך` (with a pronoun inside where the source has one).
+- **Fixed for every later part:** *upa-√ās* `סגד (ל־X כ־Y)` (KU2 5.3b precedent; gerundive `יש לסגוד לו`; the Kena refrain `לא זה שסוגדים לו כ"זה"`); *ātmán* `נפש` (feminine: the creating self of AIU takes feminine verbs); *bráhman* `בְּרַהְמַן`, *brahmā* `בְּרַהְמָא`; the faculties `מחשבה` / `דיבור` / `ראייה` / `שמיעה`; *prāṇa* `נשימה`, *apāna* `הנשימה־הנכנסת`; √*sṛj* `שילח`; *agre* `בַּתְּחִלָּה`; F15 `מי שיודע כך` (with a pronoun inside where the source has one).
 - **AIU:** √*īkṣ* `הרהר` (AB 7.16); abhi-√*tap* `ליהט` (never a רחף verb); √*mūrch* caus. `גיבש`, *mūrti* `גוש`; nir-√*bhid* `נבקע`; *devatā* `אֵלִים`; *āyatana* `מעון`; *pratiṣṭhā* / prati-√*sthā* `בסיס` / `התבסס`; *prajñāna* / *prajñā* `בינה` (`תבונה` is *manīṣā*'s); *vidṛti* `הקרע`; *āditya* `שמש` (a recorded split with *sūrya*); names Idandra `אִידַנְדְּרָה`, Vāmadeva `וָאמַדֵּוָה`.
 - **Kena:** the speaking gods by name (`אַגְנִי`, `וָאיוּ`, `אִינְדְּרָה`, Maghavan `בעל־השפע`); *yakṣa* `מראה־פלא` (RV 7.61); Umā Haimavatī `אוּמָא הַיְמָוַטִי`; *vināśa* `כיליון`; *upaniṣad* `אוּפַּנִישַׁד`.
 - **Īśā:** *īś* `השליט` (never `ה'` / `אֱלֹהִים`; `אדון` is *páti*'s); √*gṛdh* `חמד` ([equivalent] Ex 20); *sambhūti* / *sambhava* `היווצרות` (part 2: `הוויה` is *bhuvana*'s); *svayambhū* `הקיים־מעצמו`; *kavi* `משורר`; *anila* `הנושב`.
 - Aligned to the corpus: √*miṣ* `מעפעף`, *mati* `רעיון`, *dhṛti* `עמידה`, √*ej* `רוטט`, vi-√*vic* `הבדיל`, *śāśvata* `תמידי`.
 
 ### 11.37 The Taittirīya Upaniṣad (Round 9 run 3, translator U = part 2; merged 2026-12-19)
-- *-maya* `העשוי/ה מ־` (the Kaṭha), *rasa* `טעם`; the sheath refrain fixed (`מזה, מן העשויה מ־X, אחרת היא הנפש הפנימית, העשויה מ־Y` / `בה מלא זה.` / `גם זה – כמין־אָדָם הוא;` – `דְּמוּת` reserved) and the bird-altar parts; *tad apy eṣa śloko bhavati* `על כך יש גם בית זה:` (*śloka* `בית` in the Upaniṣads; RV `שמע` – a split by sense); the measure of bliss `מאה עונגים של X – הם עונג אחד של Y, וגם של בקי־הוֵדָה שלא הוכה בחשק.`; Bhṛgu's refrain `בלהט בקש להבין את הנֹּסַח; / הלהט – הנֹּסַח.`, `הוא התלהט בלהט.`; 2.6 `הוא חשק: "אהיה נא רבים; אוולד נא!"` (`פרו ורבו` avoided); 2.7.1a = RV 10.72.2d (`אַיִן … היֵשׁ`); *anṛta* `אי־הסדר`; 1.11 `דבר אמת! לֵךְ במשפט!`, `היה (איש) שאמו אֵל לו!`; *kuśala* `הראוי`; the vyāhṛtis transcribed (`בְּהוּר`, `בְּהוּוַס`, `סוּוַר`, `מַהַס`), *vyāhṛti* `ביטוי`; *vyāna* / *udāna* / *samāna* `הנשימה־המתפשטת` / `־העליונה` / `־המאזנת`; *brahmacārin* `תלמיד־הנֹּסַח`, *brahmavarcasa* `זוהר־הנֹּסַח`, *svāhā* `סְוָאהָא`, *vrata* `תקנה`; names Bhṛgu `בְּרִיגוּ`, Triśaṅku `טְרִישַׁנְקוּ`, Atharvan `אַתְהַרְוַן` and the teachers of 1.6–1.9; Varuṇa `וַרוּנָה` (a father here). Aligned to the RV: *sāman* `נעימה`, *ṛc* `פסוק`, *yajus* `אמרת־הזבח`, *chandas* `משקל`, *mahas* `רוממות`, *prathamaja* `בכור`, *bhuvana* `הוויה`.
+- *-maya* `העשוי/ה מ־` (the Kaṭha), *rasa* `טעם`; the sheath refrain fixed (`מזה, מן העשויה מ־X, אחרת היא הנפש הפנימית, העשויה מ־Y` / `בה מלא זה.` / `גם זה – כמין־אָדָם הוא;` – `דְּמוּת` reserved) and the bird-altar parts; *tad apy eṣa śloko bhavati* `על כך יש גם בית זה:` (*śloka* `בית` in the Upaniṣads; RV `שמע` – a split by sense); the measure of bliss `מאה עונגים של X – הם עונג אחד של Y, וגם של בקי־הוֵדָה שלא הוכה בחשק.`; Bhṛgu's refrain `בלהט בקש להבין את בְּרַהְמַן; / הלהט – בְּרַהְמַן.`, `הוא התלהט בלהט.`; 2.6 `הוא חשק: "אהיה נא רבים; אוולד נא!"` (`פרו ורבו` avoided); 2.7.1a = RV 10.72.2d (`אַיִן … היֵשׁ`); *anṛta* `אי־הסדר`; 1.11 `דבר אמת! לֵךְ במשפט!`, `היה (איש) שאמו אֵל לו!`; *kuśala* `הראוי`; the vyāhṛtis transcribed (`בְּהוּר`, `בְּהוּוַס`, `סוּוַר`, `מַהַס`), *vyāhṛti* `ביטוי`; *vyāna* / *udāna* / *samāna* `הנשימה־המתפשטת` / `־העליונה` / `־המאזנת`; *brahmacārin* `תלמיד־בְּרַהְמַן`, *brahmavarcasa* `זוהר־בְּרַהְמַן`, *svāhā* `סְוָאהָא`, *vrata* `תקנה`; names Bhṛgu `בְּרִיגוּ`, Triśaṅku `טְרִישַׁנְקוּ`, Atharvan `אַתְהַרְוַן` and the teachers of 1.6–1.9; Varuṇa `וַרוּנָה` (a father here). Aligned to the RV: *sāman* `נעימה`, *ṛc* `פסוק`, *yajus* `אמרת־הזבח`, *chandas* `משקל`, *mahas* `רוממות`, *prathamaja* `בכור`, *bhuvana* `הוויה`.
 - **Revision of part 1:** the Īśā's *sambhūti* / *sambhava* `היווצרות` (applied there).
 - **Base gaps (DCS against Hume):** 1.4.10a lacks *annapāne ca sarvadā*; 2.1.19a lacks *annād retaḥ, retasaḥ*; the peace chant *saha nāv avatu* stands at 2.1 and 3.1 (not in Hume); slips noted in the entries.
 
 ### 11.38 The Kauṣītaki Upaniṣad (Round 9 run 3, translator U = part 3; merged 2026-12-19)
 - Names: Citra Gāṅgyāyani `צִ'יטְרָה גָּאנְגְיָאיַנִי`, Āruṇi `אָרוּנִי`, Śvetaketu `שְׁוֵטַקֵטוּ`, Gautama `גָּאוּטַמָה`, Kauṣītaki `קָאוּשִׁיטַקִי`, Paiṅgya `פַּיְנְגְיָה`, Śuṣkabhṛṅgāra `שׁוּשְׁקַבְּהְרִינְגָּארָה`, Pratardana `פְּרַטַרְדַנָה` (son of Divodāsa `דִּיווֹדָאסָה`), Gārgya Bālāki `גָּארְגְּיָה בָּאלָאקִי`, Ajātaśatru `אַגָ'אטַשַׁטְרוּ`, Janaka `גַ'נַקָה`; Brahmā's world: Āra `אָרָה`, Vijarā `וִיגַ'רָה`, Ilya `אִילְיָה`, Amitaujas `אַמִיטָאוּגַ'ס`; the Yatis, Tvaṣṭṛ's son and the asuras as the RV has them.
 - Terms: *ṛtu* `עונה`, *ārtava* `בן־העונות`; *prajñātman* `נפש־הבינה`; *bhūtamātrā* / *prajñāmātrā* `יסוד־היצורים` / `יסוד־הבינה`; *daiva parimara* `הגסיסה־סביב של האֵלִים`; *niḥśreyasa* `הטוב־העליון`; *yaśas* `כבוד` (TU's `תהילה` is *kīrti*'s); *asu* `חיוּת`.
-- Formulas (copied exactly): the handing-over `"את X־י אשים נא בך," – האב.` / `"את X־ך אני שם בי," – הבן.`; the dying-around `הנֹּסַח הזה מאיר כש־X; / וזה מת כש־לא X;`; Ajātaśatru's refusal `אמר לו אַגָ'אטַשַׁטְרוּ: "אל תגרום לי לשוחח עליו!` (16×).
+- Formulas (copied exactly): the handing-over `"את X־י אשים נא בך," – האב.` / `"את X־ך אני שם בי," – הבן.`; the dying-around `בְּרַהְמַן הזה מאיר כש־X; / וזה מת כש־לא X;`; Ajātaśatru's refusal `אמר לו אַגָ'אטַשַׁטְרוּ: "אל תגרום לי לשוחח עליו!` (16×).
 - **Kept as decided by the coordinator:** a repeated Sanskrit line keeps its Hebrew even where the grammar of the context differs (KSU2 2.12.9a = 2.12.6a), with a note; *dhī* and *manas* both `מחשבה` for now (a split to watch); *smara* `כיסופים`.
 - **Base gaps (DCS against Hume):** KSU2 2.3 (the oblation to the eye), 2.9.4a *annādam*; KSU3 3.4.11a (the "all-obtaining" sentence), 3.8.14a *vistāram* for *vijñātāram* (`?`), 3.8.31a *ananta* for *ānanda*; KSU4 4.19.15–16 (Bālāki's silence and the king's question again).
 - Tool fix: the `צלם` / `דמות` gate now catches every suffixed form (`ודמותה` had passed).
@@ -1110,17 +1179,17 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   *ati-√vah / muc / kram* + *mṛtyu* `אֶל מעבר למָוֶת`; *rasa* `מיץ` through the whole text (RV, AB; TU's `טעם` a recorded split); `נפש` also where *ātman* is the body (say so in the note); *devatā* of one power `האֵל`; √*śvi* `תפח`;
   *annādya* `המזון הראוי לאכילה`, *annāda* `אוכל־מזון`; *sāyujya* / *salokatā* `חיבור` / `עולם אחד`; *asat* / *sat* `מן האַיִן אֶל היֵשׁ הוליכני!`; Ayāsya Āṅgirasa `אַיָאסְיָה בן־אַנְגִּירַס`.
   Review R1 (18 `>` lines): *arka* `הזֶּמֶר` and *adhipati* `שַׂר` always vocalized ("singer", "sang"); *asau* `ההוא`; *eva* rendered where it limits (`בלבד`, `רק`); what shatters on the breath (1.3.7e) are the asuras.
-- **BAU1.4-6 (T1; merged 2026-12-22).** *aham asmi* `אני יֶשְׁנִי` (never `אהיה`), *aham brahmāsmi* `אני הנֹּסַח`; *sṛṣṭi* / *visṛṣṭi* / *atisṛṣṭi* `השילוח` / `ההשלחה` / `השילוח־מעבר`; *vy-ā-√kṛ* `פורט`, *avyākṛta* `בלתי־מפורט` (not `הבדיל`);
+- **BAU1.4-6 (T1; merged 2026-12-22).** *aham asmi* `אני יֶשְׁנִי` (never `אהיה`), *aham brahmāsmi* `אני בְּרַהְמַן`; *sṛṣṭi* / *visṛṣṭi* / *atisṛṣṭi* `השילוח` / `ההשלחה` / `השילוח־מעבר`; *vy-ā-√kṛ* `פורט`, *avyākṛta* `בלתי־מפורט` (not `הבדיל`);
   *vi-√bhū* `הגיע למלואו`; *kṛtsna* `שלם`; *padanīya* `העקבה`; *pāṅkta* `מחומש` (AB; TU1's `בן חמישה` for the consistency pass); a quoted phrase repeats its verse's Hebrew exactly (1.5.1–3); the 1.6 frame.
 - **BAU2.1-3, BAU2.4-6 (T1; merged 2026-12-22).** `לא כך, לא כך` confirmed (2.3.6d); 2.1's refusal `אַל תשוחח איתי עליו!` (simple verb; KSU 4 has the causative); *mūrta* / *amūrta* `המגובש` / `הלא־מגובש`; *sat* / *tya* `היֵשׁ` / `"ההוא"` (the split of *satya* in the note);
   *satyasya satyam* `האמת של האמת`; *upaniṣad* `תורת־הסוד`, *ādeśa* `ההוראה`, *anuśāsana* `הלימוד`; *nididhyāsitavya* `יש להגות לעומק`; *dvaita* `שניוּת`; *ekāyana* `מקום־הכינוס האחד`; *vijñānaghana* `גוש הבנה בלבד`; *moha* `מבוכה`; *pur* `עיר` (KU 5.1);
   the whole of 2.4 is tabled against 4.5 in `notes--BAU2.4-6.md`; the honey frame 2.5.1.
   Review R1 (11 `>` lines): *anantaram abāhyam* `אין לו תוך ואין לו חוץ`; *na mene* one Hebrew (2.1.16b = 3.9.26t); *cakṣus* `העין` for the solid organ; *tvāṣṭraṃ madhu* the honey "of Tvaṣṭṛ"; 2.4.12b, d as in the notes' table for 4.5.
-- **BAU3.1-6 (translator T2; merged 2026-12-22).** *mukti* / *atimukti* `השחרור` / `השחרור־מעבר`; *graha* / *atigraha* `אוחז` / `אוחז־על`; *brahmiṣṭha* `הגדול בנֹּסַח`; *sākṣād aparokṣāt* `שלנגד העין, לא מעבר לעין`; *eṣaṇā* `כמיהה`; *nir-√vid* `נפטר מ־`;
+- **BAU3.1-6 (translator T2; merged 2026-12-22).** *mukti* / *atimukti* `השחרור` / `השחרור־מעבר`; *graha* / *atigraha* `אוחז` / `אוחז־על`; *brahmiṣṭha* `הגדול בִּבְרַהְמַן`; *sākṣād aparokṣāt* `שלנגד העין, לא מעבר לעין`; *eṣaṇā* `כמיהה`; *nir-√vid* `נפטר מ־`;
   *muni* `מתבודד` (KU); *ati-√prach* `שאל אֶל מעבר`; the bursting head (*vi-√pat*) `יינתז` / `ניתז`; *uparararāma* `השתתק`; *otaṃ ca protaṃ ca* `ארוג שתי וערב על`; *ud-√aj* `נהג החוצה`. *dṛṣṭi* / *cakṣus* both `ראייה`, *mati* / *manas* both `מחשבה`: decide at 4.3.23–31.
   Review R1 (5 `>` lines): the bracketed referents of 3.3.2 (`את בני פָּארִיקְשִׁטָה`, `הגַּנְדְהַרְוָה`); 3.3.1h opens the question to Yājñavalkya; *tena* rendered (3.5.1l).
 - **BAU3.7-9 (T2; merged 2026-12-22).** The frame of 3.7: *antara* + ablative `פנימי מן`, *eṣa ta ātmā* `זו הנפש שלך` (as 3.4); *sūtra* `החוט`, *sam-√dṛbh* `שזור יחד`; 3.7.23b = 3.8.11a `אין רואים אותו, והוא הרואה; …`; the negatives of 3.8.8 `לא X` / `בלי X`;
-  *vi-√vac* `ענה על`; *praśāsana* `מצווה`, *vidhṛta* `מוחזק כל אחד לחוד`; *brahmodya* `ויכוח על הנֹּסַח`; *kṛpaṇa* `אומלל`; *nivid* `ההכרזה`; *adhyardha* `אחד וחצי`; *mahiman* `גדולה`; *āyatana* `מעון`, *parāyaṇa* `יעד אחרון`; *kiṃdevata* `מי האֵל שלך`; *dīkṣā* `חניכה`; *aupaniṣada* `של תורת־הסוד`; *vanaspati* `אדון־היער`; *rātir dātuḥ* `מתנת הנותן`.
+  *vi-√vac* `ענה על`; *praśāsana* `מצווה`, *vidhṛta* `מוחזק כל אחד לחוד`; *brahmodya* `ויכוח על בְּרַהְמַן`; *kṛpaṇa* `אומלל`; *nivid* `ההכרזה`; *adhyardha* `אחד וחצי`; *mahiman* `גדולה`; *āyatana* `מעון`, *parāyaṇa* `יעד אחרון`; *kiṃdevata* `מי האֵל שלך`; *dīkṣā* `חניכה`; *aupaniṣada* `של תורת־הסוד`; *vanaspati* `אדון־היער`; *rātir dātuḥ* `מתנת הנותן`.
   Review R2 (29 `>` lines, 16 of them the frame of 3.9.10–17): *sa vai veditā syāt* `הוא אכן יהיה יודע,`, *vada* `רק אמור`; *bahu √man* `חשב לדבר גדול`; *aṣṭau* + a definite noun `שמונת` (3.2.1d, 3.2.9d too).
 - **BAU4.1-2 (T2; merged 2026-12-22).** The frame of 4.1.2–7 as in its notes (`מי שיש לו אם, שיש לו אב, שיש לו מורה`; `בעל רגל אחת הוא`; `X עצמו הוא מעונו, החלל בסיסו; יסגוד לו (איש) כ'Y'`; *-tā* `מה עושה אותו ל'Y'`; `הוא נעשה אֵל, ונכנס אֶל האֵלִים`; `אבי חשב: 'בלי ללמד – אין לקחת.'`); *samrāj* `מלך עליון`; *abhi-√kṣar* `זרם אֶל`;
   *vṛndāraka* `ראש לרבים`; *indha* `אִינְדְהָה`; *saṃstāva* `מקום־השבח המשותף`; *praviviktāhāra* `נזון ממזון מעודן`; *abhaya* `אין־הפחד`. **Decided for the whole text:** *dṛṣṭi* and *cakṣus* both `ראייה`, *mati* and *manas* both `מחשבה` (they never meet in one line; the note says which word it is).
@@ -1153,3 +1222,101 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - *śarīra*: one spelling `גוויה` (`גווייה` in BAU before: 44 lines, 23 of them in 3.7–9). *xšaēta* `המאיר`: VD2.20, 21 (the Avestan corpus's word).
 
 **Kept (recorded):** *setu* by sense: `גשר` one crosses (KU1 3.2a, MUU 2.2.10c, SVU 6.19b) / `סכר` that holds apart (RV 7.65.3a, BAU 4.4.22k); *kha* `פתח` / `חלל` (the element); *abhi-√man* `התנכל` (BAU 1.2.5a, the plan) / `התעלל` (AB7 28.1a, the deed); the pairs that all four Books of the Rigveda share: *ūrvá* / *vrajá*, *yajatá* / *yájatra*, √*naś* / √*aś*, *abjā́* / *r̥tajā́*, *ī́vant*. The Avestan / Vedic pairs: `../האווסטה/renderings.md` §12.
+
+### 11.56 *bráhman* `בְּרַהְמַן` in the Upaniṣads (2026-12-23, the user's decision)
+`נֹסַח` "sounds like 'the edited version'" (the user). In the Upaniṣads (projects 8, 12–20, 22, and every later one) the word is now the name itself; the Rigveda and the Brāhmaṇas (AB 7–8, project 11) keep `נֹסַח`, where it means the powerful formulation. The introductions tell the road from the one to the other (in full: `22-בריהדארניקה-אופנישד/translation--head.rtl.md`; in short: the first introduction of each Upaniṣad).
+- **Form:** always vocalized; no article, masculine: `אני בְּרַהְמַן`, `בְּרַהְמַן הזה`, `בְּרַהְמַן העליון`. Prefixes: `בִּבְרַהְמַן`, `לִבְרַהְמַן`, `כִּבְרַהְמַן`, `וּבְרַהְמַן`, `מִבְּרַהְמַן`, `שֶׁבְּרַהְמַן`.
+- **Never confuse** with *Brahmā* `בְּרַהְמָא` (the god, masculine) and *brāhmaṇa* `בְּרַהְמִין` (the priest).
+
+| Sanskrit | Hebrew in the Upaniṣads | (was) |
+|---|---|---|
+| *ahaṃ brahmāsmi* | `אני בְּרַהְמַן` | `אני הנֹּסַח` |
+| *brahmaloka* | `עולם בְּרַהְמַן` | `עולם הנֹּסַח` |
+| *brahmavid*, *brahmavidyā* | `יודע־בְּרַהְמַן`, `ידיעת־בְּרַהְמַן` | `…־הנֹּסַח` |
+| *brahmacārin*, *brahmacarya* | `תלמיד־בְּרַהְמַן`, `הליכה־בִּבְרַהְמַן` | `תלמיד־הנֹּסַח`, `הליכה־בנֹּסַח` |
+| *brahmavarcasa* | `זוהר־בְּרַהְמַן` | `זוהר־הנֹּסַח` |
+| *brahmán* (m., the overseeing priest) | `כוהן־בְּרַהְמַן` | `כוהן־הנֹּסַח` |
+| *brahmiṣṭha*, *brahmodya*, *brahmagavī* | `הגדול בִּבְרַהְמַן`, `ויכוח על בְּרַהְמַן`, `פרות־בְּרַהְמַן` | |
+| *brahmavādin*, *brahmarṣi*, *brahmaniṣṭha* | `אומרי־בְּרַהְמַן`, `חוזי־בְּרַהְמַן`, `עומד בִּבְרַהְמַן` | |
+| *brahman* / *kṣatra* (BAU 1.4.11–15, 2.4.6, KU1 2.25a, PRU 2.6b) | `בְּרַהְמַן` / `השלטון` | `הנֹּסַח` / `השלטון` |
+- **The exception:** a verse of the older Veda quoted inside an Upaniṣad, where the word is still the poet's: SVU 2.5a (= RV 10.13.1), 2.7a `הנֹּסַח הקדמון`, with a note.
+- Not the same word: `נוסח` for a formula to be spoken (√*mantray*, BAU 6.4.5a, 6a, 28a) stays.
+
+### 11.57 RV 5.1–5.6 (Book 5, translator 1 = part 1; merged 2026-12-23)
+- **F18 fixed** (§8): `רענון למשבחים הבא!`. First copies: 5.6.7a = 5.10.5a `השלהבות ההן שלך, אַגְנִי,`; 5.2.11b = 5.29.15d `כמו מרכבה, חכם, טוב־מלאכה, חישלתי.`
+- Atri `אַטְרִי`, *atrivát* `כמו אַטְרִי`; Gaviṣṭhira `גַוִישְׁתִירָה`. 5.3.1–3: the identifications as 2.1.3–4 (`אתה וַרוּנָה` …). 5.2: the riddle's names only in the notes; *yū́pa* `עמוד הזבח`, Śunaḥśepa as AB 7.17.
+- √*ji*: an enemy, a battle `ניצח` / a prize, booty `זכה ב־`; √*aj* `נהג` (a herd) / `גירש`; √*van* against a person `זכה נגד`; *hí* + imperative `הרי`; *ā́gas* `אשמה`, *énas* `עוון`.
+- New: *puruniṣṭhá* `בולט־בין־רבים`; *mārjālyà* `הראוי־למירוק`; *bhándiṣṭha* `המזהיר ביותר`; *bhānumánt* `בעל־הזיו`; *péṣī* `אומנת (?)`; *máhiṣī* `המלכה־הָרָאשִׁית`; *vás* / *vasatí* `מקום־הלינה`; *níndya* `ראוי־לגינוי`; √*nikṣ* `חורר`; *svāná* `רעש`; *paribā́dh* `הלוחצת־מסביב`; *svàrvant* `בעל־האור`; *tuvigrī́va* `עצום־הצוואר`; *aśatrú* `בלי אויב`; *barhíṣmant* `בעל־מצע־העשב`; *anukthá* `חסר־האמירה`; *dvayá* `כפילות`; *pr̥tsutí* `התגרות־המאבק`; *mádhuhastya* `שדבש בידו`; *vayovŕ̥dh* `מגדיל־המרץ`; *raghudrú* `קל־הריצה`; *pánīyas* `מעורר־ההתפעלות יותר`; *āśváśvya* `שפע־הסוסים־המהירים`.
+- Recorded: √*śrī* / √*pr̥c* `ערבב`; *marjayanta* transitive / reflexive (7.39.3b). *kīrí* / *kīrín* `דל` (§11.67); *aratí* `סוכן` at 5.2.1d.
+- Review (reviewer 1; 17 `>` lines): *ásta* `המשכן`; *prá* √*vac* `הכריז`; *prá* √*as* `(היה) בראש` (`עודף` is √*ric*'s); *sám* √*i* 2 `קיבץ יחד`; *pátvan* `התעופפות`. For the consistency pass: *kīrí* `הדל (?)` (7.21.8a) / `מזמר` (7.97.10c, 7.98.7c, 7.100.4c, 2.12.6b, *kīrín* 5.4.10a); *prá* √*vac* `נאמר` (7.58.6a, 4.32.10a).
+
+### 11.58 RV 5.7–5.17 (Book 5, translator 1 = part 2; merged 2026-12-23)
+- **F19 fixed** (§8): `וֶהֱיֵה לנו במאבקים לגדילה!`. First copy: 5.9.7b = 5.23.2b `את העושר, (אתה) בעל־העוז, הבא!`.
+- *r̥tá* `סדר` in every case (5.12, seven times), *ánr̥ta* `אי־הסדר`; *r̥tupā́* `שומר־העונה` (√*pā* "protect", 5.12.3c) / `שותה־בעונה` (3.20.4b, 4.34.7c); √*sap* `שירת`; √*mī* `השמיד` / `הפר`; √*śubh* tr. `ייפה` / `התנאה`; √*rī* `זרם` / caus. `הזרים`; *dharúṇa* `בסיס`, *dhárman* `יסוד`; pl. *tanvàḥ* `הגופים` (never `הגופות`).
+- New: *svéda* `זיעה`; √*dā* 2 "mow" `קצר`; *svájenya* `המולד־משלו (?)`; *svā́dana* `המטעים`; *ástatāti* `מקום־משכן`; *híriśmaśru* `זהוב־הזקן`; *suṣū́* `קלת־הלידה`; *ápr̥ṇant* `שאינו ממלא`; *br̥hátketu* `רם־המשואה`; *ratnadhā́tama* `מעמיד־האוצרות ביותר`; *suyáj* `טוב־הזובח`; *ghr̥taśrī́* `שתפארתו חמאה מזוקקת`; *dharṇasí* `המחזיק־מעמד`; *tvíṣi* `התלקחות`; *urujráyas* `רחב־השטח`; *codayánmati* `מדרבן־רעיון`; *dágdhar* `שורף`; *dhūmín* `עשן`; √*tur* `עבר על`; *áśvarādhas* `שמתתו סוסים`; *vibhvāsáha* `הגובר על הגדולים (?)`; *ásammr̥ṣṭa* `לא־ממורק`; *sādhuyā́* `כראוי`; √*dhūrv* `הרע`; √*r̥jūy* `נהג ביושר`; *ghr̥táprasatta* `היושב בחמאה מזוקקת`; *aṃhoyú* `מרחיק־המצוקה`; *saṃvát* `חבל־ארץ`; *dógha* `חליבה`; *vr̥ddháśocis* `שבערתו גדלה`; *tuviṣván* `רב־השאון`; *citráśocis* `מבהיק־הבערה`; √*dham* `נפח`, *dhmā́tar* `נַפָּח`.
+- Recorded collisions: *tuviṣván* / *tuviṣvaṇás* `רב־השאון`; √*tur* / √*tr̥̄* `עבר`; √*rī* / √*sr̥* `זרם`. AB 7.6.3c, a quotation of RV 5.8.3a, now has its Hebrew.
+- Review (reviewer 2; 5 `>` lines): *cittá* by sense `הבנה` (5.7.9d) / `כוונות` (7.59.8b); *pári* √*bhū* `הקיף` (*paribhū́* `סובב`); *bódhati tmánā* `מתעורר מעצמו` (2.25.2b); a locative singular is written so that it does not read as an address (`ברב־השאון`).
+
+### 11.59 RV 5.18–5.28 (Book 5, translator 1 = part 3; merged 2026-12-23)
+- 5.19 stays a riddle (no solution in the lines); the Anukramaṇī's poets made of the hymns' words (Vavri, Sasa, Viśvavārā, Vasūyu) stay words in the line. Aśvamedha is a donor, never the sacrifice. *máhiṣī* `המלכה־הָרָאשִׁית` (5.25.7c).
+- First copies: 5.20.3a = 5.26.4c; 5.22.2a–d = 5.26.7a, 7c, 8a, 8b. 5.23.1c drops the `(מושל)` of 4.7.4b (the verb stands in the next line; listed by `verify`).
+- New: *mr̥ktávāhas* `שרכבו נפגע`; *dīrghā́yuśocis* `שבערתו ארוכת־חיים`; *aśvadāvan* `נותן־הסוסים`; *niṣkágrīva* `שענק בצווארו`; *vā́jajaṭhara* `שהפרס בבטנו`; *anyávrata* `בעל־תקנה־אחרת`; *abhímāti* `התנכלות`; *súsaṃśita* `מושחז־היטב`; *śravā́yya* `הראוי־להישמע`; √*pan* caus. `עורר התפעלות`; *mandrátama* `המשמח ביותר`; *devávyacastama* `המרווח לאלים ביותר`; *cikitvínmanas* `שמחשבתו מבחינה`; *dámpati* `בעל־הבית`; *prāsáh* `התגברות`; *varūthyà* `בעל־מגן`; *vásuśravas* `שתהילתו טובה`; *śociṣṭha* `הבוער ביותר`; *r̥ṣú* `להבה (?)`; *tuvíbrahman* `רב־נוסח`; *atū́rta* `שלא עברו עליו`; *śrāvayátpati* `המשמיע את (שם) אדונו`; *rocís* `זוהר`; *sahasrajít* `הזוכה באלף`; *hotravā́h* `מוביל־הנסכים`; *ánasvant* `שעגלה עמו`; *paruṣá* `מנומר`; *tryā̀śir* `משולש־העירוב`; *śatadā́van* `נותן־המאה`; *jāspatyá* `אדנות־המשפחה`; *viśvávāra* `בעל כל המבחר`.
+- Splits: √*naś* 1 `הַגַּע` (5.24.2b) / `השיג`. Open: 5.19.1a, 5.19.5 (hapaxes); 5.27.3 "the ninth" and Trasadasyu.
+- Review (reviewer 3; 14 `>` lines): *śatā́* pl. `מאות`; √*kā* `השתוקק`; 5.25.1c the son is the subject; *me … sūráye* `הנדבן שלי` (5.27.4). The renderings of the hapaxes of 5.19.5 are those of the review table in `23-ריגוודה-ספר-ה/project.md`.
+
+### 11.60 RV 5.29–5.34 (Book 5, translator 1 = part 4; merged 2026-12-23)
+- Names by hand (no rows): Gaurivīti `גָּאוּרִיוִיטִי`, Babhru `בַּבְּהְרוּ` (the poet of 5.30, beside *babhrú* `חום`), Dhvanya `דְהְוַנְיָה`, Cyavatāna `צְ'יַוַטָאנָה`, Saṃvaraṇa `סַמְוַרַנָה`, Śatri `שַׁטְרִי`; patronymics `בן …` (`בן פּוּרוּקוּטְסָה`, `בן גִּירִיקְשִׁיט`, `בן מַרוּטָאשְׁוָה`, `בן לַקְשְׁמַנָה`, `בן אַגְנִיוֵשָׁה`), as 7.19.3c.
+- 5.29.10c *anā́s* `חסרי־הפה` ("mouthless", with *mr̥dhrávāc* beside it; "noseless" in the note); 5.29.10d = 5.32.8d *duryoṇé* `בבית (?)`; 5.34.4 Indra killed the man's father, mother, brother (*kílbiṣa* `עוולה`; not `עוון`, `אשמה`). Speakers are named only in the notes (5.30.8, 5.31.9).
+- A nominative `אִינְדְּרָה` between two commas is heard as a vocative: set it beside its verb.
+- New: *áparīta* `שאין להקיפו`; *sukháratha* `שמרכבתו נוחה`; *sárvasena* `שכל הצבא שלו`; *amená* `חסר־אישה`; *jánivant* `בעל־בת־זוג`; *śáktīvant* `בעל־הכושר`; *dā́nucitra* `מבהיק־נטף`; *vŕ̥ṣaprabharman* `שהבאתו פר`; *katpayá* `מתנפח (?)`; *asūryá* `חסר־שמש`; *asinvá* `שאינו שבע`; *abrahmátā* `חוסר־נוסח`; *ahiśuṣma* `שסערו נחש`; *tuvimaghá* `עצום־השפע`; *ájātaśatru* `שלא נולד לו אויב`; *mahā́vadha* `גדול־נשק־הקטל`; *sudhána* `טוב־ההון`; *viśváśardhas* `שכל הגדוד לו`; *vibhī́ṣaṇa* `מבעית`; *cakramāsajá* `מחבר־הגלגל (?)`; *bhogá* `פיתול`; √*vaś* `חפץ`; √*grabh* `תפס`.
+- Review (reviewer 4; 15 `>` lines): 5.30.8 Indra twirls the head; √*sthā* + a chariot `עמד על` (for the consistency pass: `עלה על` in 2.12.8c, 2.23.3b); jussives that read as a past are vocalized (`יֵדַע`, `וְיִשְׁמַע`).
+
+### 11.61 RV 5.35–5.42 (Book 5, translator 2 = part 5; merged 2026-12-23)
+- **F20, F21–F21d fixed** (§8). First copies for part 6: 5.42.16cd = 43.15cd `כל אֵל ואֵל קל־קריאה יהיה לי; / אל תשים אותנו האם הארץ ברצון רע!`; 5.42.17a = 43.16a `ב(מקום) רחב, אֵלִים, בבלי־מעצור, נהיה נא!`.
+- 5.40.5–9: √*vyadh* `נקב`, *āsurá* `בן האַסוּרָה`, *ápavrata* `נוגד־התקנה` (said of the darkness); "eclipse" only as the commentators' word in the notes. 5.42.9–10: no √*śap*, no ארר.
+- Names by hand: Śrutaratha `שְׁרוּטַרַתְהָה`, Kaṇva `קַנְוָה`, Āptya `אָאפְּטְיָה`.
+- New: *vŕ̥ṣantama* `הפר ביותר`; *vŕ̥ṣajūti* `בהמרצת־פר`; *ābhū́* `העומד־ליד`; *svákṣatra* `בעל שלטון משלו`; √*amitray* `נהג כמי שאינו בן־רעות`; *puroyā́van* `הנוסע־בראש`; *sayā́van* `הנוסע־יחד`; *dhanvacará* `הנודד־במדבר`; *vŕ̥ṣaratha* `שמרכבתו פר`; *duvoyā́* `בפאר`; *góṣakhi* `שחברותיו פרות`; *satvaná* `אביר`; *mehánā* `בזרם`; *ketasáp* `המשרת את הכוונה`; *ubhayāhastí* `בשתי הידיים`; *ditsú* `חפץ־נתינה`; *ákūpāra* `שאין לו גבול (?)`; √*muh* `התבלבל`; *irasyā́* `קנאה`; *éṣa* `בקשה`; *rathayúj* `רותם־המרכבה`; *poṣyā́vant* `בעל־השגשוג`; *svaítu* `ההולך מעצמו`; *vr̥kṣákeśa* `שעצים שערו`; *candrā́gra* `שהבהיר בראשו`; *áchokti* `אמירה־אליהם`; *práśravas* `שתהילתו בראש`; *upamātiváni* `הזוכה־בפנייה (?)`; *átūrtapanthā* `שלא עברו על דרכו`; *visarmán* `זרימה־לכל־עבר`; *sviṣú*, *sudhánvan* `טוב־חץ`, `טוב־קשת`; *udanimánt*, *abdimánt* `בעל־מים`, `בעל־עננים`.
+- Collisions recorded: *jarā́* / *jarás* / *jarimán* `זקנה`; *satvaná* / *sátvan* `אביר`; √*vip* / √*rej* `רעד`; *mehánā* / *dhā́rā* `בזרם`.
+- Review (reviewer 5; 14 `>` lines): *túj* `נדחק קדימה` (4.1.3f) also in 5.41.9a; a dative "for me" is not a possessive (5.41.15a). For the consistency pass, in the older books: 7.31.8b *sayā́van* → `הנוסעת־יחד`; 7.98.4c *vŕ̥t* → `פלוגה` (Books 4, 5); 2.34.14c vocalize `לַחָסוּת`.
+
+### 11.62 RV 5.43–5.51 (Book 5, translator 2 = part 6; merged 2026-12-23)
+- **F22, F22b fixed** (§8). First copy: 5.43.11a = 5.76.4c `אלינו, מן השמים, מן ההר הרם,`. *svastí* `שלום` / `לשלום` / `בשלום` (5.51.11–15).
+- 5.44: literal, solved nowhere; in 44.10–13 a word with a clear sense is translated, an opaque one transliterated with `(?)` (`סַדְהְרִי`, `אַוַטְסָארָה`, `בָּאהוּוְרִקְטָה`, `טַרְיָה`, `קְרַוַנָה`). √*gr̥* perfect `ער`.
+- New: *tridhā́tuśr̥ṅga* `משולש־הקרניים`; *sādádyoni* `היושב־ברחם`; *āṇí* `פין`; √*(ś)cand* `זהר`; *jyeṣṭhátāti* `בכירות`; *áriṣṭagātu* `שנתיבו לא ניזוק`; *abhī́śu* `מושכה`; *pravaṇá* `מדרון`; *yādŕ̥ś … tādŕ̥ś* `כפי ש … כזה`; *udáñcana* `דלי`; *nyòkas* `שוכן־מעון`; *hástayata* `מרוסנת־היד`; *saptā́śva* `בעל שבעת הסוסים`; *trā́man* `חילוץ`; *divikṣayá* `השוכן־בשמים`; *devápatnī* `שבעליהן אֵלִים`; *cáturanīka* `בעל ארבעת הפנים`; *puruṣatvátā* `אנושיות`; *purubhuj* `רב־הסעודה`; *sacathyà* `ליווי`; *patheṣṭhā́* `העומד־בדרך`; *ráthaspáti* `אדון־המרכבה`; *sárvagaṇa* `שכל להקתו עמו`; *sajū́s* `יחד עם`; *anarváṇa* `שאין לו מתקיף`.
+- Splits: *yamī́* `תאומה` / the name; *ádhi* √*i* `למד`; √*iṣ* of rivers `מתרענן`; *āvŕ̥t* `פנייה שוב` / `תור`. Collisions: √*arthay* / √*r̥j* `כיוון`; *suśévya* / *suśéva* `חביב`; *táru* / *vanín* `עץ`.
+- Review (reviewer 6; 12 `>` lines). For the consistency pass, in the older books: 4.33.10d √*kṣemay* → `כמבקשי־מנוחה` (`שלום` is *svastí*'s); *śávasā* `בעצמה` → plene `בעוצמה` (≈ 20 lines of Books 7, 2, 3, 4: it can read "by herself").
+
+### 11.63 RV 5.52–5.56 (Book 5, translator 3 = part 7; merged 2026-12-23)
+- **F23 fixed** (§8). **The Marut cycle's words, binding for 5.57–5.61 and 5.87:** *śíprā* pl. on the head `שָׂפוֹת` (always vocalized; a footnote says "visors"); *vā́śī* `גרזן`; *pŕ̥ṣatī* `המנומרות`; *kilāsī́* `בעלות־הכתמים`; *éta* / *énī* `ססגוני`; *párijri* `הרץ־סביב`; *syandrá* `שועט`; *parvatacyút* `מסיע־ההרים`; *vrā́ta* `חבורה`; *yā́man* `מסע`, *yā́ma* `נסיעה`; *svábhānu* `בעל זיו משלו`; *tveṣá* `סוער`, *tvíṣ* `התלקחות`, *vā́tatviṣ* `שהתלקחותו רוח`; *áma* `הסתערות`; *śíkvas* `מסוגל`; *purīṣín* `בעל־הלחות`; *udanyú* `שוחר־המים`; √*svar* `הדהד`; *kabandhín* `בעל־החביות` (*kávandha* `חבית`, 5.85.3); *mahitvaná* `גודל`; *rodasī́* the goddess `רוֹדַסִי`; *rudrā́ḥ* pl. `הרוּדְרָה`, in addresses too.
+- 5.52.10 the four "ways"; 5.54.9 `מורדות` at the head of all four pādas; 5.56.3 *mīḷhúṣmatī* `בעלת־גומל`. Rivers of 5.53.9: `רַסָה, אַנִיטַבְּהָא, קוּבְּהָא, קְרוּמוּ, סִינְדְהוּ, סַרַיוּ`; Tiṣya `טִישְׁיָה`.
+- New: *dhr̥ṣadvín* `מעיז`; *ásāmiśavas* `שעוצמתו אינה חצויה`; *satyáśavas* `שעוצמתו אמת`; *r̥ṣṭívidyut* `שברקיו כידונים`; *chandastúbh* `מפזם במשקל`; *gharmastúbh* `מפזם כמו החלב החם`; *yā́maśruta* `מפורסם־במסעו`; *bandhveṣá* `בקשת הקרבה`; *sudevá* `טוב־הָאֵלִים`; *pr̥ṣṭhayájvan* `זובח־על־הגב`; *dyumnáśravas* `שתהילתו הדר`; *vidyúnmahas* `שרוממותו ברק`; *áśmadidyu* `שרומחו צור`; *hrādunīvŕ̥t* `מגלגל־הברד`; *údojas* `מתרומם־החוסן`; *ágr̥bhītaśocis* `שבערתו לא נתפסת`; *arṇasá* `גועש`; *kapanā́* `זחל`; *grāmajít* `מנצח־מחנות`; *sábharas* `נושא־משא־יחד`; *svàrṇar* `גבר־האור`; *agníbhrājas* `שהבזקו אַגְנִי`; *píppala* `פרי`; *sā́mavipra* `נלהב־בנעימה`; *śruṣṭimánt* `בעל־משמעת`; *sadyáūti* `שסיועו מיידי`; *didr̥kṣéṇya* `שחפצים לראותו`; *bhīmásaṃdr̥ś* `נורא־המראה`; *bhīmayú* `מטיל־מורא`; *ŕ̥kṣa* `דוב`; *durdhúr* `שרע לו המוט`; *ratheśúbh* `שנויו במרכבה`; *panasyú* `שוחר־הערצה`.
+- Splits by sense: √*ram* `הרגיע` / `השהה`; √*śrath* middle `התרופף` / `התיר`; *párvata* `הסלעי` / `הר`; *áma* `הסתערות` / `אימה`. Collisions kept (review 7; 5 `>` lines): *áma* / *sámr̥ti* `הסתערות`; *tvíṣ* / *tvíṣi* `התלקחות`; *kabandhín* / *kóśa* `חבית`; *vr̥jána* / *vrā́ta* `חבורה`; *aktú* / *śárvarī* `לילה`; *vā́śī* / *paraśú* / *svádhiti* `גרזן`.
+
+### 11.64 RV 5.57–5.64 (Book 5, translator 3 = part 8; merged 2026-12-23)
+- **F24–F24d fixed** (§8). 5.61: *śáśīyasī* a word (`מתמידה יותר`; 4.32.3a `הרב יותר`, a split by sense), *bruve* passive (5.61.8b); the later legend of the marriage only in the note. 5.64.7b words, not a patron's name.
+- Names by hand: Śyāva `שְׁיָאוָה`, Vaidadaśvi `בן וִידַדַשְׁוָה`, Taranta `טַרַנְטָה`, Dārbhya `בן דַּרְבְּהָה`, Arcanānas `אַרְצַ'נָאנַס`.
+- Maruts: *vā́śīmant* `בעל־גרזן`; *pŕ̥śnimātar* `שאימו פְּרִשְׁנִי`; *piśáṅgāśva* `שסוסיו אדמונים`; *aruṇā́śva* `שסוסיו אדומים`; *prátvakṣas* `רב־החיל`; *purudrapsá* `רב־הטיפות`; *añjimánt* `בעל־הקישוטים`; *tveṣásaṃdr̥ś* `סוער־המראה`; *satyaśrút* `שומע־האמת`; *br̥hádgiri* `שהריו רמים`; *āśvàśva* `מהיר־סוסים`; *khā́dihasta* `שצמידים בידיו`; *dhúnivrata* `שתקנתו שאגה` (also 5.87.1e); *udavāhá* `מוביל־המים`; *muṣṭihán* `המכה באגרוף`; *bāhújūta* `מומרץ־הזרועות`; *rábhiṣṭha* `הפראי ביותר`; *ajyeṣṭhá*, *ákaniṣṭha*, *ámadhyama* `שאין בו בכיר / קטן ביותר / אמצעי`; *nabhanú* `מבוע`; √*mā* 2 `המה`; *vará* `חתן`; *códa* `דורבן`; *kathám* `כיצד`; *arādhás* `חסר־המתת`; *vaíradeya* `תשלום־הדמים`; √*rap* `מלמל`.
+- Mitra and Varuṇa: *yatáraśmi* `מרוסן־המיתרים`; *dhr̥tádakṣa* `מחזיק־הכשרון`; *ákravihasta* `שידו בלי דם`; *híraṇyanirṇij* `לבוש־זהב`; *áyasthūṇa* `שעמודו מתכת`; *sahásrasthūṇa* `בעל אלף העמודים`; *aśvā́janī* `שוט־סוסים`; *tílvila* `פורה`; *báṃhiṣṭha* `הצפוף ביותר`; *ádhigartya* `אשר על הכס`; *tanyú* `רועם`; *áhiṃsāna* `שאינו פוגע`; *devákṣatra* `שלטון־הָאֵלִים`; *rúśadgav* `שפרותיו זוהרות`.
+- Collisions: *syandrá* / *tū́rṇi* `שועט`; *vr̥ṣṭí* / *varṣá* `גשם`; *aruṇá* / *róhita* `אדום`. `שמש` is masculine as *sū́rya*. A bare vocative `עזים` reads "goats": `(אתם) העזים`.
+- Review (reviewer 8; 6 `>` lines). For the consistency pass, in the older books: 4.19.7a *nabhanú* → `מבועים`; 4.41.4b the vocative `עזים`.
+
+### 11.65 RV 5.65–5.77 (Book 5, translator 3 = part 9; merged 2026-12-23)
+- **F25, F26–F26b, F27 fixed** (§8). *ví* √*ven* `ערג הרחק` (5.31.2a, 5.36.4d). 5.72.1c = 2c `שְׁבוּ …`, 3c `יֵשְׁבוּ …` (*sadatām* is 3rd dual: `verify` lists the difference). √*bhuj* 2 "pay for" `נשלם` (5.70.4b, 7.52.2c, 7.88.6c) / `ניזון`.
+- Names by hand: Paura `פַּאוּרָה` (the puns of 5.74.4 only in the note), Dhiṣaṇā pl. `הדְּהִישַׁנוֹת`.
+- Mitra and Varuṇa: *śréṣṭhavarcas* `שזוהרו מעולה`; *cetúna* `קשב`; *prá* √*tūrv* `גבר קדימה`; *sapráthastama* `הנרחב ביותר`; *tvóti* `נעזר בך`; *gopīthá* `משמר`; *r̥tápeśas* `שעיטורו סדר`; *ávihruta* `בלתי מעוקם`; *pūtádakṣas* `שכשרונו טהור` (*dákṣa* is always `כשרון`); *śravaeṣá* `בקשת התהילה`; *jrayasāná* `מתפשט`; *īyacakṣas* `שעינו נוסעת`; *bahupā́yya* `השומר על רבים`; *báṭ* `נכון` (also 5.84.1a); *máhikṣatra* `ששלטונו גדול`; *vr̥ṣṭídyav* `ששמיו גשם`; *rītyàp* `שמימיו זורמים`; *dā́numant* `בעל־הנטף`; *purūrú* `לרוחב רב`; *adruhvan* `שאינו משקר`; *sutrātrá* `מחלץ טוב`; *ádbhutakratu* `שרצונו נפלא`; *tánas* `צאצא`.
+- The Aśvins: *purubhū́tama* `המרובה ביותר`; *dáṃsas* `מעשה־פלא`; *varasyā́* `בקשת המבחר`; *tuvíṣṭama* `העצום ביותר`; *ātáp* `להט`; *cétas* `קשב`; *yayí* `נוסע`; *saṃtaní* `המולה`; *madhūyú* `שוחר־הדבש`; *yāmahū́tama* `הנקרא־למסע ביותר`; *mr̥ḷayáttama* `הרחמן ביותר`; *kú* `איפה`; *gr̥bhītátāti* `אחיזה`; *carkr̥tí* `הזכרה`; *kárhi cid* `מתי שלא יהיה`; *pŕ̥c* `מזיגה`; *vasuvā́hana* `מוביל־הטוב`; *híraṇyavartani* `שמסלולו זהב`; *suṣumná* `טוב־החסד`; *bodhínmanas* `שמחשבתו ערה`; *rúśatpaśu* `שבהמותיו זוהרות`; *saṃgavá* `שעת איסוף־הפרות`; *sāyám* `בערב`; *vánīyas* `הזוכה יותר`; *híraṇyatvac* `שעורו זהב`; *mádhuvarṇa* `שצבעו דבש`; *vā́taraṃhas* `שמרוצתו רוח`; *ánūrdhvabhās* `שזיוו אינו זקוף`.
+- Splits: *samyáñc* adverb `במשותף`; *gŕ̥dhra* `חמדן` / `עיט`. Collisions: *ātáp* / *tápas* `להט`; *gr̥há* / *duroṇá* `בית`; *cetúna* / *cétas* `קשב`.
+- Review (reviewer 9; 4 `>` lines). For the consistency pass, in the older books: 4.3.13d *mā́ … bhujema* `ניזון` → "pay for" (`נשלם`).
+
+### 11.66 RV 5.78–5.87 (Book 5, translator 3 = part 10; merged 2026-12-23)
+- **F28–F30 fixed** (§8). 5.78.7–8 share the Hebrew of BAU 6.4.23 where the words agree; 5.81.1 = SVU 2.4. 5.85: √*śrath* visible three times (`מַתִּירִים` 4d, `הַתֵּר` 7d, `מוּתָּרִים` 8c); no confession, no forgiveness: a request to be untied. 5.79.6a is feminine (Dawn) against 4.32.12c (listed by `verify`).
+- Names by hand: Sunītha `סוּנִיטְהָה`, Śaucadratha `בן שׁוּצַ'דְרַתְהָה`, Vāyya `בן וַיְיָה`; *aryamyà* `איש־אַרְיַמַן`, *mitryà* `איש־מִיטְרָה`.
+- New, 5.78–82: *hariṇá* `צבי`; *r̥bī́sa* `נקיק`; *ákṣata* `בלי פגע`; *dáśamāsya* `בן עשרת החודשים`; *ābharádvasu* `מביא־הטוב`; *dā́manvant* `בעל־מתנות`; *surātí* `טוב־ההענקה`; *maghátti* `נתינת־שפע`; *gavyá* `של פרות`; *dyutádyāman* `זוהר־המסע`; *aruṇápsu* `אדום־המראה`; *br̥hadrathá* `שמרכבתו רמה`; *áprāyu* `שאינו סר`; *vyènī* `מגוונת`; *ubhayátas* `משני הצדדים`; *sarvadhā́tama* `המעמיד הכל ביותר`; *duṣvápnya* `חלום רע`; *satyásava* `שהאצתו אמת`.
+- New, 5.83–87: *vŕ̥ṣṇyāvant* `בעל כוח־הפר`; *káśā* `שוט`; *stanátha*, *stanayitnú* `רעם`; *írā* `מזון`; *nipādá* `עמק`; *suprapāṇá* `שתייה טובה`; *khidrá* `משא`; √*heṣ* `צהל`; *nīcī́nabāra* `שפתחו מטה`; √*rip* `רימה`; *dī́v* `משחק`; *dā́ru* `עץ`; *adábha* `שאין להונותו`; *sukhādí* `טוב־הצמידים`; *suśúkvan* `בוער`; *svávidyut* `שברקו משלו`; *víṣpardhas* `מתחרה`; *vímahas* `רב־הרוממות`; *sthā́raśman* `שמיתריו איתנים`; *vr̥ddháśavas* `שעוצמתו גדלה`; *adveṣás* `בלי שנאה`; *durdhártu* `שקשה לעצור אותו`.
+- Splits by sense: *ví* √*hā* `נפער` / *úd* √*hā* `קם`; √*añc* `כופף` / `שאב`; √*kr̥ṣ* `משך` / `חרש`; √*gr̥bhāy* `אחז` / `קיבל` / `תפס`; *ví* √*han* `הכה לגזרים` / `הכה לרווחה`. Collisions: *dā́ru* / *vr̥kṣá* `עץ`.
+- Review (reviewer 10; 6 `>` lines): a vocative "you" to the Earth is `(אַתְּ)`, vocalized; *saṃdŕ̥ś* `ראייה`; *daṃsánā* `נפלאות־המעשה`. 5.81.1 keeps SVU 2.4's `הגדול` (*br̥hatáḥ*) and `יודע הדרכים` (*vayunāvíd*). Splits by sense: *mitryá*, *śithirá*, *ámavant* (the review table).
+
+### 11.67 Consistency pass over the five books (Round 11 run 1; merged 2026-12-23; table in `23-ריגוודה-ספר-ה/project.md`)
+- 81 `>` lines in Book 5 (9 in wording), 60 in Books 7, 2, 3, 4. **Binding from now on:** *kīrí* / *kīrín* `דל` ("poor, mere": Geldner, Monier-Williams' supplement, Jamison, against Grassmann's "singer"; only 5.52.12b `מזמר`); *śávas* `עוצמה`, plene in every form; *prá* √*vac*, *prá* √*brū* `הכריז`; *ā́* √*sthā* + a chariot `עמד על`; √*kṣemay* `ביקש מנוחה`; *nabhanú* `מבוע`; *vŕ̥t* `פלוגה`; *sayā́van* `הנוסע־יחד`; *práti* √*muc* middle `עטה`; √*rā* `העניק`; the sun masculine (*sū́rya*).
+- Vocalized in every occurrence: the prohibitive `אַל` (Book 5; the older books still have 53 bare ones), imperatives that read as a past (`הָבֵא` "bring" / "the next one": so F18 is written `רענון למשבחים הָבֵא!`), `לַחָסוּת`.
+- **Left for the harmonization:** *bráhmaṇas páti* `אדון הנוסח` in 7.41.1c, 7.44.1c, 7.97.3b, 9a against the name `בְּרַהְמַנַסְפַּתִי`; 2.28.9b √*bhuj* ("pay for", with 4.3.13d, 5.70.4b, 7.52.2c, 7.88.6c); the bare `אל`; the feminine sun in 2.24.9d, 4.25.4b, 7.104.24d.

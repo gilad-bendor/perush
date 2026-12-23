@@ -1,0 +1,18 @@
+# Rigveda 5.68 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	prá vo mitrā́ya gāyata	`prá` – prá (invariable; LP) ‖ `vaḥ` – tvám (pronoun; GEN.PL) ‖ `mitrā́ya` – mitrá- (nominal stem; DAT.M.SG) ‖ `gāyata` – √gā(y)- (root; PL.2.IMP.PRS.ACT)
+1b	váruṇāya vipā́ girā́	`váruṇāya` – váruṇa- (nominal stem; DAT.M.SG) ‖ `vipā́` – víp- (nominal stem; INS.F.SG) ‖ `girā́` – gír- ~ gīr- (nominal stem; INS.F.SG)
+1c	máhikṣatrāv r̥tám br̥hát	`máhikṣatrau` – máhikṣatra- (nominal stem; VOC.M.DU) ‖ `r̥tám` – r̥tá- (nominal stem; N.SG) ‖ `br̥hát` – br̥hánt- (nominal stem; N.SG)
+2a	samrā́jā yā́ ghr̥táyonī	`samrā́jā` – samrā́j- (nominal stem; NOM.M.DU) ‖ `yā́` – yá- (pronoun; NOM.M.DU) ‖ `ghr̥táyonī` – ghr̥táyoni- (nominal stem; NOM.M.DU)
+2b	mitráś cobhā́ váruṇaś ca	`mitráḥ` – mitrá- (nominal stem; NOM.M.SG) ‖ `ca` – ca (invariable) ‖ `ubhā́` – ubhá- (pronoun; NOM.M.DU) ‖ `váruṇaḥ` – váruṇa- (nominal stem; NOM.M.SG) ‖ `ca` – ca (invariable)
+2c	devā́ devéṣu praśastā́	`devā́` – devá- (nominal stem; NOM.M.DU) ‖ `devéṣu` – devá- (nominal stem; LOC.M.PL) ‖ `praśastā́` – √śaṃs- (root; NOM.M.DU.PTCP-ta.LP)
+3a	tā́ naḥ śaktam pā́rthivasya	`tā́` – sá- ~ tá- (pronoun; NOM.M.DU) ‖ `naḥ` – ahám (pronoun; DAT.PL) ‖ `śaktam` – √śak- (root; DU.2.IMP.AOR.ACT) ‖ `pā́rthivasya` – pā́rthiva- (nominal stem; GEN.M.SG)
+3b	mahó rāyó divyásya	`maháḥ` – máh- (nominal stem; GEN.M.SG) ‖ `rāyáḥ` – rayí- ~ rāy- (nominal stem; GEN.M.SG) ‖ `divyásya` – divyá- (nominal stem; GEN.M.SG)
+3c	máhi vāṃ kṣatráṃ devéṣu	`máhi` – máh- (nominal stem; NOM.N.SG) ‖ `vām` – tvám (pronoun; GEN.DU) ‖ `kṣatrám` – kṣatrá- (nominal stem; NOM.N.SG) ‖ `devéṣu` – devá- (nominal stem; LOC.M.PL)
+4a	r̥tám r̥téna sápantā-	`r̥tám` – r̥tá- (nominal stem; ACC.N.SG) ‖ `r̥téna` – r̥tá- (nominal stem; INS.N.SG) ‖ `sápantā` – √sap- (root; NOM.M.DU.PRS.ACT.PTCP)
+4b	-iṣiráṃ dákṣam āśāte	`iṣirám` – iṣirá- (nominal stem; ACC.M.SG) ‖ `dákṣam` – dákṣa- (nominal stem; ACC.M.SG) ‖ `āśāte` – √aś- (root; DU.3.IND.PRF.MED)
+4c	adrúhā devaú vardhete	`adrúhā` – adrúh- (nominal stem; NOM.M.DU) ‖ `devaú` – devá- (nominal stem; NOM.M.DU) ‖ `vardhete` – √vr̥dh- (root; DU.3.IND.PRS.MED)
+5a	vr̥ṣṭídyāvā rītyā̀pā-	`vr̥ṣṭídyāvā` – vr̥ṣṭídyav- (nominal stem; NOM.M.DU) ‖ `rītyā̀pā` – rītyàp- (nominal stem; NOM.M.DU)
+5b	-iṣás pátī dā́numatyāḥ	`iṣáḥ` – íṣ- (nominal stem; GEN.F.SG) ‖ `pátī` – páti- (nominal stem; NOM.M.DU) ‖ `dā́numatyāḥ` – dā́numant- (nominal stem; GEN.F.SG)
+5c	br̥hántaṃ gártam āśāte	`br̥hántam` – br̥hánt- (nominal stem; ACC.M.SG) ‖ `gártam` – gárta- (nominal stem; ACC.M.SG) ‖ `āśāte` – √aś- (root; DU.3.IND.PRF.MED)

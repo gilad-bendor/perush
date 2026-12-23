@@ -26,3 +26,4 @@
   `titus.fkidg1…` does not). Geldner 1886–96, "preliminary edition", with TITUS's own arrangement in sense and verse lines;
   small type = what Geldner abbreviates, written out; Y 9 carries a Pahlavi and a Sanskrit version (span classes `cept…`,
   `iip…`, `iit…`; Avestan is `iija…` / `iiaa…`, rubrics `iipzc12`). The control of `../Avesta-org/yasna.tsv`. Local only.
+- **2026-12-23 (Round 10.2):** `avest/avest096.htm` – Vidēvdād 2 (chapter + 94), the control of our Vd 2. Local only.

@@ -1,0 +1,11 @@
+# Rigveda 5.24 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	ágne tváṃ no ántamaḥ-	`ágne` – agní- (nominal stem; VOC.M.SG) ‖ `tvám` – tvám (pronoun; NOM.SG) ‖ `naḥ` – ahám (pronoun; PL) ‖ `ántamaḥ` – ántama- ~ antamá- (nominal stem; NOM.M.SG.SUP)
+1b	utá trātā́ śivó bhavā varūthyàḥ	`utá` – utá (invariable) ‖ `trātā́` – trātár- (nominal stem; NOM.M.SG) ‖ `śiváḥ` – śivá- (nominal stem; NOM.M.SG) ‖ `bhava +` – √bhū- (root; SG.2.IMP.PRS.ACT) ‖ `varūthyàḥ` – varūthyà- (nominal stem; NOM.M.SG)
+2a	vásur agnír vásuśravāḥ-	`vásuḥ` – vásu- (nominal stem; NOM.M.SG) ‖ `agníḥ` – agní- (nominal stem; NOM.M.SG) ‖ `vásuśravāḥ` – vásuśravas- (nominal stem; NOM.M.SG)
+2b	áchā nakṣi dyumáttamaṃ rayíṃ dāḥ	`ácha +` – ácha (invariable) ‖ `nakṣi` – √naś- 1 (root; SG.2.IMP-si.ACT) ‖ `dyumáttamam` – dyumáttama- (nominal stem; ACC.M.SG.SUP) ‖ `rayím` – rayí- ~ rāy- (nominal stem; ACC.M.SG) ‖ `dāḥ` – √dā- 1 (root; SG.2.INJ.AOR.ACT)
+3a	sá no bodhi śrudhī́ hávam	`sá` – sá- ~ tá- (pronoun; NOM.M.SG) ‖ `naḥ` – ahám (pronoun; PL) ‖ `bodhi` – √budh- (root; SG.2.IMP.AOR.ACT) ‖ `śrudhí +` – √śru- 1 (root; SG.2.IMP.AOR.ACT) ‖ `hávam` – háva- (nominal stem; ACC.M.SG)
+3b	uruṣyā́ ṇo aghāyatáḥ samasmāt	`uruṣyá +` – √uruṣy- (root; SG.2.IMP.PRS.ACT.DEN) ‖ `naḥ` – ahám (pronoun; ACC.PL) ‖ `aghāyatáḥ` – √aghāy- (root; ABL.M.SG.PRS.ACT.PTCP.DEN) ‖ `samasmāt` – sama- (pronoun; ABL.M.SG)
+4a	táṃ tvā śociṣṭha dīdivaḥ	`tám` – sá- ~ tá- (pronoun; ACC.M.SG) ‖ `tvā` – tvám (pronoun; ACC.SG) ‖ `śociṣṭha` – śociṣṭha- (nominal stem; VOC.M.SG.SUP) ‖ `dīdivaḥ` – √dī- 1 (root; VOC.M.SG.PRF.ACT.PTCP)
+4b	sumnā́ya nūnám īmahe sákhibhyaḥ	`sumnā́ya` – sumná- (nominal stem; DAT.N.SG) ‖ `nūnám` – nūnám (invariable) ‖ `īmahe` – √yā- 2 (root; PL.1.IND.PRS.MED) ‖ `sákhibhyaḥ` – sákhi- (nominal stem; DAT.M.PL)

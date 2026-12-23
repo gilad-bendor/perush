@@ -199,6 +199,7 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 | `VedaWeb/rv_1.032--zurich.tsv` | Rigveda 1.32, the Zurich text and morphology layer (**CC BY 4.0**), extracted by `dossier_tools.py rvtsv` from VedaWeb's `rv_book_01.tei` (ignored: `VedaWeb/*.tei`). |
 | `VedaWeb/rv_2.001…043--zurich.tsv` | The whole of Rigveda Book 2, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert` from `rv_book_02.tei` (Round 8 run 3; 1,694 pādas – the converter now reads pādas `a`–`j`). |
 | `VedaWeb/rv_4.001…058--zurich.tsv` | The whole of Rigveda Book 4, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert RV4` from `rv_book_04.tei` (Round 10 run 1; 2,247 pādas = the TEI's `_zur_` lines). |
+| `VedaWeb/rv_5.001…087--zurich.tsv` | The whole of Rigveda Book 5, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert RV5` from `rv_book_05.tei` (Round 11 run 1; 2,860 pādas = the TEI's `_zur_` lines). |
 | `VedaWeb/rv_3.001…062--zurich.tsv` | The whole of Rigveda Book 3, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert RV3` from `rv_book_03.tei` (Round 9 run 1; 2,357 pādas = the TEI's `_zur_` lines). |
 | `VedaWeb/rv_7.001…104--zurich.tsv` | The whole of Rigveda Book 7, the Zurich text and morphology (**CC BY 4.0**, committed), made by `הוודה-והאווסטה/vedic_tools.py convert` from `rv_book_07.tei` (Round 7 run 1). |
 | `Bugge-1867--Saemundar-Edda/hymis.html` | *Hýmiskviða* from Bugge 1867 (PD), `etext.old.no`. |
@@ -274,7 +275,7 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
   analyses with Bartholomae's lemmas).
 - **Dictionaries** (`sources/Sanskrit-lexicon--csl-orig/`): Monier-Williams and Grassmann from csl-orig on GitHub raw (the
   Cologne site answers 403); ignored, per word.
-- **Rank 3** (`sources/Jamison--Rigveda-commentary/`, ©, ignored): Jamison's online commentary (2026-09 version), PDFs + **Book II** (`II-9-25-26.pdf` / `.txt`) added in Round 8 run 3. **Book III** (`III-9-25-26.pdf` / `.txt`) fetched in Round 9 run 1 (2026-11-15); **since December 2026 the site answers scripted requests with a CrowdSec bot challenge** (a fresh VM cannot restore the PDFs: not worked around – the later parts of Book 3 were checked with `tr` and the dictionaries only). **Book IV** (`IV-9-25-26.pdf` / `.txt`) came on 2026-12-20 from the user's Google Drive (folder `perush-jamison`, via the Drive connector: `download_file_content`) – the way to restore it on a fresh VM; the other books' PDFs are in the same Drive folder.
+- **Rank 3** (`sources/Jamison--Rigveda-commentary/`, ©, ignored): Jamison's online commentary (2026-09 version), PDFs + **Book II** (`II-9-25-26.pdf` / `.txt`) added in Round 8 run 3. **Book III** (`III-9-25-26.pdf` / `.txt`) fetched in Round 9 run 1 (2026-11-15); **since December 2026 the site answers scripted requests with a CrowdSec bot challenge** (a fresh VM cannot restore the PDFs: not worked around – the later parts of Book 3 were checked with `tr` and the dictionaries only). **Book IV** (`IV-9-25-26.pdf` / `.txt`) came on 2026-12-20 from the user's Google Drive (folder `perush-jamison`, via the Drive connector: `download_file_content`) – the way to restore it on a fresh VM; the other books' PDFs are in the same Drive folder. **Book V** (`V.1–40-9-25-26` and `V.41–87-9-25-26`, `.pdf` / `.txt`) came the same way on 2026-12-22 (Round 11 run 1; file ids in the folder's README).
   Book 7 is complete since Round 7 run 1: `VII.1–55-9-25-26.pdf` / `.txt` added (2026-11-09; recipe + manifest items).
   text; (`sources/Archive-org--PD-translations/`, ignored): Eggeling SBE 12, Keith HOS 25, Darmesteter SBE 4, Hume 1921,
   Ganguli vols. 2–3, Bartholomae 1904 (OCR text).
@@ -303,7 +304,15 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 - **Darmesteter 1892** (*Le Zend-Avesta* I, archive.org `lezendavestatrad01darm`: the Yasna with the ritual) and **Reichelt 1911**
   (*Avesta Reader*, `39002003156933.med.yale.edu`: notes and an English glossary): public domain, OCR.
 - **CAB was down** (22 Dec 2026), its dictionary too: the Old Avestan base check did not run on that VM.
-- Wolff 1910 (*Avesta*, German, after Bartholomae; public domain) was not found on archive.org by title.
+- Wolff 1910 (*Avesta*, German, after Bartholomae; public domain) was not found on archive.org by title. **It is on avesta.org** (found 2026-12-23):
+  `yasna/yasna_de.htm` (Y 28–34 and 53 in Bartholomae's version; Y 43–51 missing) and `vendidad/vd_de.htm`; read online, not stored.
+
+**Controls for the CAB-based texts** (Round 10.2, 2026-12-23; report `reports/round-10/run-7--avestan-control-check.md`):
+- **avesta.org, the Vidēvdād**: `https://www.avesta.org/vendidad/vd_tr.pdf` – Peterson's transcription of Geldner 1896, all 22 chapters, **CC BY 4.0**, in the
+  same font encoding as the Yasna; local as `sources/Avesta-org/vendidad_transcription.pdf` / `.txt`. An open base for any later Vidēvdād text.
+- **TITUS, the Vidēvdād**: `avest095.htm`–`avest116.htm` (chapter + 94; Vd 2 = `avest096.htm`, where 2.13 is headed "9" by mistake); the Visperad starts at
+  `avest117.htm`. Local only. TITUS marks with `^` what it takes from Geldner's "Additions and corrections": it is not always his printed page.
+- `האווסטה/control_check.py OA|VD2` compares our lines with both. CAB still refused on 2026-12-23, so the check against CAB itself is still to do.
 
 ### 4.4x Northwest Semitic inscriptions (`מילים-באבן/`; Round 5 run 4, 2026-10-31)
 - **`Compston-1919--Mesha-Stele/`** – Compston 1919 (PD; English Wikisource, proofread): the Mesha stele in square script, `mesha.tsv`, committed. **BASE** of project 1.
@@ -373,6 +382,9 @@ Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_o
 
 ### 4.4ac The Sumerian myths of the gods (`מיתוסים-שומריים/`; Round 10 run 2, 2026-12-21)
 - **`ETCSL/1.6.2--Lugal-e/`, `1.6.1--Angim/`, `1.3.1--Inana-and-Enki/`, `1.2.1--Enlil-and-Ninlil/`, `1.2.2--Enlil-and-Sud/`** (2026-12-21; CC BY-NC-SA, committed): c- and t-XML from the local OTA 2518 zip, converted with `tools/etcsl2md.py`; base texts (rank 1) of the three projects (1,859 composite entries). **No ORACC copy**: ORACC fails TLS from the cloud and `epsd2-literary.zip` is not local – the gates are licensed by ETCSL's own TEI lemmas (`myth_tools.py`), and every verbal analysis is ours. Records only (©, not reachable): van Dijk 1983 (Lugal-e), Cooper 1978 (Angim), Seminara 2001, Farber-Flügge 1973 (Inana and Enki), Behrens 1978 (Enlil and Ninlil), Civil 1983 (Sud).
+
+### 4.4ae Inana's hymns and songs (`הימנוני-אינאנה-ושיריה/`; Round 11 run 2, 2026-12-22)
+- **`ETCSL/4.07.3--…/` (Inana C), `4.80.1--…/` (the Temple Hymns), `2.5.3.1--…/` (Iddin-Dagan A), `4.08.*--…/` (the Dumuzid–Inana songs, Dumuzid and Enkimdu, a balbale)** (2026-12-22; CC BY-NC-SA, committed; 30 texts, five of them left out of the translation by `inana_tools.py damage`): c- and t-XML from the OTA 2518 zip, converted with `tools/etcsl2md.py`; base texts (rank 1) of `הימנוני-אינאנה-ושיריה/`. No ORACC copy (unreachable): the gates are licensed by ETCSL's TEI lemmas; the Akkadian glosses in Dumuzid–Inana A, H, I, T, C1, ENK and Inana C are rank 4. Records only (©): Sefati 1998 (the songs), Sjöberg 1969 (the Temple Hymns) and 1975 (Inana C), Reisman 1973 (Iddin-Dagan A), Helle 2023 (Enheduana).
 
 ### 4.4ad The Old Babylonian hymns and prayers (`הימנונות-ותפילות-אכדיים/`; Round 10 run 5, 2026-12-22)
 - **SEAL** (© HUJI, ignored; `sources/SEAL/<Text>--node-<N>/`: html, `seal2md.py` → md, `seal_base.py` → `base.tsv`), **base texts**: 7493 / 7494 Agušaya A / B, 7495 Ammī-ditāna's hymn, 7498 the Louvre hymn, 1808 a man and his god, 1813 "Ištar Baghdad", 1829 Anuna (PBS 1/1 2), 1814 the prayer to Marduk (CT 44 21 with its late copies; `--lead b`), 1815 Mama, 7511 Papulegara, 7521 the hymn of Hammurabi CT 21 40–42 (bilingual), 26600 / 26977 YOS 11 22 / 23 (**23 has no English**). Taken but not translated: 7523 (UET 1 146 // VS 24 41, too damaged).

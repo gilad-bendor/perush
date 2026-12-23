@@ -38,7 +38,7 @@ Twelve keys, one project (`22-בריהדארניקה-אופנישד/`; its `proj
   the Sanskrit first, overrule a row when the text or MW demands it, and say so in your notes with the reason.
 - ★ **The refrains are the texture of this text.** Fix the Hebrew at the first copy, then copy it character for character; change exactly what the Sanskrit
   changes. `data` shows identical and similar lines with their Hebrew; `verify <KEY>` lists every difference.
-- ★ Grammar of the Hebrew: the faculties `דיבור` (m.), `נשימה`, `ראייה`, `שמיעה`, `מחשבה`, `לשון` (f.); `נפש` f.; `נֹּסַח` m.; `חלל` m.; `מָוֶת` m. Agreement errors are the reviewers' commonest find.
+- ★ Grammar of the Hebrew: the faculties `דיבור` (m.), `נשימה`, `ראייה`, `שמיעה`, `מחשבה`, `לשון` (f.); `נפש` f.; `בְּרַהְמַן` m.; `חלל` m.; `מָוֶת` m. Agreement errors are the reviewers' commonest find.
 - *prāṇa* beside *apāna* … in one line: TU's five (`הנשימה`, `הנשימה־הנכנסת`, `הנשימה־המתפשטת`, `הנשימה־העליונה`, `הנשימה־המאזנת`). In 1.3.3 and 3.2.2 *prāṇa* is the smelling breath.
 - `אֶל` "to" is vocalized in any line that has *deva*; `מָוֶת` always; `סוֹמָה`, `יָמָה`, `מָנוּ`, `אַדִיטִי` always.
 - √*bhū*: the present `נעשה`, the past `נהיה` / `היה`; augmentless and optative forms by their mood (`נא` with optatives and the 1st person, not with a 3rd-person imperative).

@@ -1,0 +1,20 @@
+# Rigveda 5.23 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	ágne sáhantam ā́ bhara	`ágne` – agní- (nominal stem; VOC.M.SG) ‖ `sáhantam` – √sah- (root; ACC.M.SG.PRS.ACT.PTCP) ‖ `ā́` – ā́ (invariable; LP) ‖ `bhara` – √bhr̥- (root; SG.2.IMP.PRS.ACT)
+1b	dyumnásya prāsáhā rayím	`dyumnásya` – dyumná- (nominal stem; GEN.N.SG) ‖ `prāsáhā` – prāsáh- (nominal stem; INS.F.SG) ‖ `rayím` – rayí- ~ rāy- (nominal stem; ACC.M.SG)
+1c	víśvā yáś carṣaṇī́r abhí	`víśvāḥ` – víśva- (nominal stem; ACC.F.PL) ‖ `yáḥ` – yá- (pronoun; NOM.M.SG) ‖ `carṣaṇī́ḥ` – carṣaṇí- (nominal stem; ACC.F.PL) ‖ `abhí` – abhí (invariable; LP)
+1d	-āsā́ vā́jeṣu sāsáhat	`āsā́` – ā́s- (nominal stem; INS.N.SG) ‖ `vā́jeṣu` – vā́ja- (nominal stem; LOC.M.PL) ‖ `sāsáhat` – √sah- (root; SG.3.SBJV.PRF.ACT)
+2a	tám agne pr̥tanāṣáhaṃ	`tám` – sá- ~ tá- (pronoun; ACC.M.SG) ‖ `agne` – agní- (nominal stem; VOC.M.SG) ‖ `pr̥tanāṣáham` – pr̥tanāṣáh- (nominal stem; ACC.M.SG)
+2b	rayíṃ sahasva ā́ bhara	`rayím` – rayí- ~ rāy- (nominal stem; ACC.M.SG) ‖ `sahasvaḥ` – sáhasvant- (nominal stem; VOC.M.SG) ‖ `ā́` – ā́ (invariable; LP) ‖ `bhara` – √bhr̥- (root; SG.2.IMP.PRS.ACT)
+2c	tváṃ hí satyó ádbhuto	`tvám` – tvám (pronoun; NOM.SG) ‖ `hí` – hí (invariable) ‖ `satyáḥ` – satyá- (nominal stem; NOM.M.SG) ‖ `ádbhutaḥ` – ádbhuta- (nominal stem; NOM.M.SG)
+2d	dātā́ vā́jasya gómataḥ	`dātā́` – dātár- (nominal stem; NOM.M.SG) ‖ `vā́jasya` – vā́ja- (nominal stem; GEN.M.SG) ‖ `gómataḥ` – gómant- (nominal stem; GEN.M.SG)
+3a	víśve hí tvā sajóṣaso	`víśve` – víśva- (nominal stem; NOM.M.PL) ‖ `hí` – hí (invariable) ‖ `tvā` – tvám (pronoun; ACC.SG) ‖ `sajóṣasaḥ` – sajóṣas- (nominal stem; NOM.M.PL)
+3b	jánāso vr̥ktábarhiṣaḥ	`jánāsaḥ` – jána- (nominal stem; NOM.M.PL) ‖ `vr̥ktábarhiṣaḥ` – vr̥ktábarhis- (nominal stem; NOM.M.PL)
+3c	hótāraṃ sádmasu priyáṃ	`hótāram` – hótar- (nominal stem; ACC.M.SG) ‖ `sádmasu` – sádman- (nominal stem; LOC.N.PL) ‖ `priyám` – priyá- (nominal stem; ACC.M.SG)
+3d	vyánti vā́ryā purú	`vyánti` – √vī- (root; PL.3.IND.PRS.ACT) ‖ `vā́ryā` – vā́rya- (nominal stem; ACC.N.PL.GDV) ‖ `purú` – purú- (nominal stem; ACC.N.PL)
+4a	sá hí ṣmā viśvácarṣaṇir	`sá` – sá- ~ tá- (pronoun; NOM.M.SG) ‖ `hí` – hí (invariable) ‖ `sma +` – sma (invariable) ‖ `viśvácarṣaṇiḥ` – viśvácarṣaṇi- (nominal stem; NOM.M.SG)
+4b	abhímāti sáho dadhé	`abhímāti` – abhímāti- (nominal stem; ACC.N.SG) ‖ `sáhaḥ` – sáhas- (nominal stem; ACC.N.SG) ‖ `dadhé` – √dhā- 1 (root; SG.3.IND.MED)
+4c	ágna eṣú kṣáyeṣv~ā́	`ágne` – agní- (nominal stem; VOC.M.SG) ‖ `eṣú` – ayám (pronoun; LOC.M.PL) ‖ `kṣáyeṣu` – kṣáya- (nominal stem; LOC.M.PL) ‖ `ā́` – ā́ (invariable; LP)
+4d	reván naḥ śukra dīdihi	`revát` – revánt- (nominal stem; ACC.N.SG) ‖ `naḥ` – ahám (pronoun; DAT.PL) ‖ `śukra` – śukrá- (nominal stem; VOC.M.SG) ‖ `dīdihi` – √dī- 1 (root; SG.2.IMP.PRF.ACT)
+4e	dyumát pāvaka dīdihi	`dyumát` – dyumánt- (nominal stem; ACC.N.SG) ‖ `pāvaka` – pāvaká- (nominal stem; VOC.M.SG) ‖ `dīdihi` – √dī- 1 (root; SG.2.IMP.PRF.ACT)

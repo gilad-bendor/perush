@@ -29,7 +29,7 @@ each file (always vocalize `אָסוּרִי`, `אָסוּרָאיַנָה`, `ט
 | Ekarṣi ("the one seer", ISA 16a `החוזה היחיד` as an epithet) | אֵקַרְשִׁי | Vipracitti / Viprajitti | וִיפְּרַצִ'יטִּי |
 | Vyaṣṭi | וְיַשְׁטִי | Sanāru | סַנָארוּ |
 | Sanātana | סַנָאטַנָה | Sanaga | סַנַגָה |
-| Parameṣṭhin | פַּרַמֵשְׁתְהִין | Brahman / *svayaṃbhu* / *namaḥ* | הנֹּסַח / הקיים־מעצמו / קידה לנֹּסַח |
+| Parameṣṭhin | פַּרַמֵשְׁתְהִין | Brahman / *svayaṃbhu* / *namaḥ* | בְּרַהְמַן / הקיים־מעצמו / קידה לִבְרַהְמַן |
 | Gārgya ★ | גָּארְגְּיָה | Gārgyāyaṇa | גָּארְגְּיָאיַנָה |
 | Uddālakāyana | אוּדָּאלַקָאיַנָה | Jābālāyana | גָ'אבָּאלָאיַנָה |
 | Mādhyandināyana | מָאדְהְיַנְדִינָאיַנָה | Saukarāyaṇa | סָאוּקַרָאיַנָה |

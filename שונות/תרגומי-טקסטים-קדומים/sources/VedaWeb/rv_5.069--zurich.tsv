@@ -1,0 +1,19 @@
+# Rigveda 5.69 – the Zurich text and morphology of VedaWeb (CC BY 4.0), one pāda per row:
+# label<TAB>pāda<TAB>tokens (surface – lemma (grammar; features), joined by ' ‖ ').
+# Made by הוודה-והאווסטה/vedic_tools.py convert from ../VedaWeb/rv_book_05.tei.
+1a	trī́ rocanā́ varuṇa trī́m̐r utá dyū́n	`trī́` – trí- (nominal stem; ACC.N.PL) ‖ `rocanā́` – rocaná- (nominal stem; ACC.N.PL) ‖ `varuṇa` – váruṇa- (nominal stem; VOC.M.SG) ‖ `trī́n` – trí- (nominal stem; ACC.M.PL) ‖ `utá` – utá (invariable) ‖ `dyū́n` – dyú- ~ div- (nominal stem; ACC.M.PL)
+1b	trī́ṇi mitra dhārayatho rájāṃsi	`trī́ṇi` – trí- (nominal stem; ACC.N.PL) ‖ `mitra` – mitrá- (nominal stem; VOC.M.SG) ‖ `dhārayathaḥ` – √dhr̥- (root; DU.2.IND.PRS.ACT.CAUS) ‖ `rájāṃsi` – rájas- (nominal stem; ACC.N.PL)
+1c	vāvr̥dhānā́v amátiṃ kṣatríyasya-	`vāvr̥dhānaú` – √vr̥dh- (root; NOM.M.DU.PRF.MED.PTCP) ‖ `amátim` – amáti- (nominal stem; ACC.F.SG) ‖ `kṣatríyasya` – kṣatríya- (nominal stem; GEN.N.SG)
+1d	-ánu vratáṃ rákṣamāṇāv ajuryám	`ánu` – ánu (invariable; LP) ‖ `vratám` – vratá- (nominal stem; ACC.N.SG) ‖ `rákṣamāṇau` – √rakṣⁱ- (root; NOM.M.DU.PRS.MED.PTCP) ‖ `ajuryám` – ajuryá- (nominal stem; ACC.N.SG)
+2a	írāvatīr varuṇa dhenávo vām	`írāvatīḥ` – írāvant- (nominal stem; NOM.F.PL) ‖ `varuṇa` – váruṇa- (nominal stem; VOC.M.SG) ‖ `dhenávaḥ` – dhenú- (nominal stem; NOM.F.PL) ‖ `vām` – tvám (pronoun; GEN.DU)
+2b	mádhumad vāṃ síndhavo mitra duhre	`mádhumat` – mádhumant- (nominal stem; ACC.N.SG) ‖ `vām` – tvám (pronoun; GEN.DU) ‖ `síndhavaḥ` – síndhu- (nominal stem; NOM.M.PL) ‖ `mitra` – mitrá- (nominal stem; VOC.M.SG) ‖ `duhre` – √duh- (root; PL.3.IND.PRS.MED)
+2c	tráyas tasthur vr̥ṣabhā́sas tisr̥ṇā́ṃ	`tráyaḥ` – trí- (nominal stem; NOM.M.PL) ‖ `tasthuḥ` – √sthā- (root; PL.3.IND.PRF.ACT) ‖ `vr̥ṣabhā́saḥ` – vr̥ṣabhá- (nominal stem; NOM.M.PL) ‖ `tisr̥ṇā́m` – trí- (nominal stem; GEN.F.PL)
+2d	dhiṣáṇānāṃ retodhā́ ví dyumántaḥ	`dhiṣáṇānām` – dhiṣáṇā- (nominal stem; GEN.F.PL) ‖ `retodhā́ḥ` – retodhā́- (nominal stem; NOM.M.PL) ‖ `ví` – ví (invariable; LP) ‖ `dyumántaḥ` – dyumánt- (nominal stem; NOM.M.PL)
+3a	prātár devī́m áditiṃ johavīmi	`prātár` – prātár (invariable) ‖ `devī́m` – devī́- (nominal stem; ACC.F.SG) ‖ `áditim` – áditi- (nominal stem; ACC.F.SG) ‖ `johavīmi` – √hū- (root; SG.1.IND.PRS.ACT.INT)
+3b	madhyáṃdina úditā sū́ryasya	`madhyáṃdine` – madhyáṃdina- (nominal stem; LOC.M.SG) ‖ `úditā` – úditi- (nominal stem; LOC.F.SG) ‖ `sū́ryasya` – sū́rya- (nominal stem; GEN.M.SG)
+3c	rāyé mitrāvaruṇā sarvátātā-	`rāyé` – rayí- ~ rāy- (nominal stem; DAT.M.SG) ‖ `mitrāvaruṇā` – mitrā́váruṇa- (nominal stem; VOC.M.DU) ‖ `sarvátātā` – sarvátāti- (nominal stem; LOC.F.SG)
+3d	-ī́ḷe tokā́ya tánayāya śáṃ yóḥ	`ī́ḷe` – √īḍ- ~ īḷ- (root; SG.1.IND.PRS.MED) ‖ `tokā́ya` – toká- (nominal stem; DAT.N.SG) ‖ `tánayāya` – tánaya- (nominal stem; DAT.N.SG) ‖ `śám` – śám (invariable) ‖ `yós` – yós (invariable)
+4a	yā́ dhartā́rā rájaso rocanásya-	`yā́` – yá- (pronoun; NOM.M.DU) ‖ `dhartā́rā` – dhartár- (nominal stem; NOM.M.DU) ‖ `rájasaḥ` – rájas- (nominal stem; GEN.N.SG) ‖ `rocanásya` – rocaná- (nominal stem; GEN.N.SG)
+4b	-utā́dityā́ divyā́ pā́rthivasya	`utá` – utá (invariable) ‖ `ādityā́` – ādityá- (nominal stem; NOM.M.DU) ‖ `divyā́` – divyá- (nominal stem; NOM.M.DU) ‖ `pā́rthivasya` – pā́rthiva- (nominal stem; GEN.N.SG)
+4c	ná vāṃ devā́ amŕ̥tā ā́ minanti	`ná` – ná (invariable) ‖ `vām` – tvám (pronoun; GEN.DU) ‖ `devā́ḥ` – devá- (nominal stem; NOM.M.PL) ‖ `amŕ̥tāḥ` – amŕ̥ta- (nominal stem; NOM.M.PL) ‖ `ā́` – ā́ (invariable; LP) ‖ `minanti` – √mī- (root; PL.3.IND.PRS.ACT)
+4d	vratā́ni mitrāvaruṇā dhruvā́ṇi	`vratā́ni` – vratá- (nominal stem; ACC.N.PL) ‖ `mitrāvaruṇā` – mitrā́váruṇa- (nominal stem; VOC.M.DU) ‖ `dhruvā́ṇi` – dhruvá- (nominal stem; ACC.N.PL)

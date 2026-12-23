@@ -10,3 +10,4 @@
 - **Access (2026-12-18):** the site now answers scripted requests (curl) with a CrowdSec bot challenge; it is not
   worked around. A person can save the PDFs from a browser into this folder.
 - **Book IV (2026-12-20, Round 10 run 1):** `IV-9-25-26.pdf` / `.txt`, from the user's Google Drive (folder `perush-jamison`, file id 1ijWzQkTYhYcoOACROo52ptLGK9otU5go), downloaded through the Drive connector – the way to restore the PDFs while the site refuses scripts.
+- **Book V (2026-12-22, Round 11 run 1):** `V.1–40-9-25-26.pdf` / `.txt` (file id 1szOf-I7gC6jlw7k8o35wUcMvM-rpVSlr) and `V.41–87-9-25-26.pdf` / `.txt` (file id 1pwblMwhhc71NJX_yTB5G8drtV2lKdr8K), from the same Drive folder (id 1rB3cS0_IBYVrE0KnuTkpkGSzccJbGFNr), through the Drive connector's `download_file_content`; text by `pdftotext -layout`. The same folder holds Books VI, VIII and IX for the later rounds.
