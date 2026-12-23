@@ -12,7 +12,7 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 ## TH-A (2026-12-23): ESM, NM, SYI, NS
 
 247 entries, all drafted, with the four heads, the sections and the first version of `translation--intro.rtl.md` (the paragraph on QN was added in TH-B). **Readings, each a full pass:** (1) fidelity, Akkadian beside Hebrew, after the draft and again against the edition; (2) consistency (`lexmap ESM NM SYI NS`, `formulas`, `verify`, `notes`, and the lemmas against `prec`); (3) the `>` lines alone.
-**The English** was opened only after the Hebrew of the whole text stood on disk; so the comparison came one text at a time, longer than 40 lines for ESM, NM and NS. One leak: the tables `manuscripts.md`, read for the heads, open with eBL's English of each text's first line. All by one translator; nobody else has read it yet.
+**The English** was opened only after the Hebrew of the whole text stood on disk; so the comparison came one text at a time, longer than 40 lines for ESM, NM and NS. One leak: the tables `manuscripts.md`, read for the heads, open with eBL's English of each text's first line. All by one translator; nobody else has read it before the independent review (Review 4 below).
 
 ### Parallels index (TH-A)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
@@ -181,7 +181,7 @@ NS Ninurta as Savior, eBL `L/3/10` (ed. T. D. N. Mitto; tr. Mitto, W. R. Mayer);
 ## TH-B (2026-12-23): QN
 
 173 entries, all drafted, with the head, the sections, and the paragraph on QN in `translation--intro.rtl.md`; project 10 is now complete (420 entries). **Readings, each a full pass:** (1) fidelity, Akkadian beside Hebrew, after the draft and again against the edition; (2) consistency (`lexmap QN`, `formulas`: the refrain 17 of 17, `verify`, `notes`, and the lemmas against `prec`); (3) the `>` lines alone.
-**The English** was opened only after all 173 Hebrew lines stood on disk (so in one comparison, longer than 40 lines). All by one translator; nobody else has read it yet.
+**The English** was opened only after all 173 Hebrew lines stood on disk (so in one comparison, longer than 40 lines). All by one translator; nobody else has read it before the independent review (Review 4 below).
 
 ### Parallels index (TH-B)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |

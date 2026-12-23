@@ -12,7 +12,7 @@ EB: eBL `L/1/3` (ed. and tr. E. Jiménez, A. A. Fadhil), 192 lines today (134 wh
 ## EL (2026-12-23): EB
 
 145 entries, all drafted, with the head, the sections and `translation--intro.rtl.md`. **Readings, each a full pass:** (1) fidelity, Akkadian beside Hebrew, after the draft of each section and once over the whole; (2) consistency (`lexmap QN EB`, `formulas`, `verify`, `notes`, and the lemmas against `prec`); (3) the `>` lines alone.
-**The English** was opened section by section (at most 39 lines), each after its Hebrew stood on disk. Two leaks: the edition's notes on 52 and on 62–72 (among them the sense "bind" for *russû*, 68) were seen before 62–77 were drafted, and its note on Urukugû (104). All by one translator; nobody else has read it yet.
+**The English** was opened section by section (at most 39 lines), each after its Hebrew stood on disk. Two leaks: the edition's notes on 52 and on 62–72 (among them the sense "bind" for *russû*, 68) were seen before 62–77 were drafted, and its note on Urukugû (104). All by one translator; nobody else has read it before the independent review (Review 4 below).
 **Numbering:** eBL has no lines 160–179: a gap of estimated length between the copies.
 
 ### Parallels index (EL)

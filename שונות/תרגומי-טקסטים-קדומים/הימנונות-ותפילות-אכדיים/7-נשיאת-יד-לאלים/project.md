@@ -129,7 +129,7 @@ eBL `Mag/2/1–31`, `Šui/1/14` (A. Lenzi's CASPo editions; eBL names him only a
 ## UG-B (2026-12-23): SG1a, SG1b, SA1a, SA1b, SA2, SA4, SS1, SS2, SS3, SS5, SS6, SK1, SK5
 
 395 entries, all drafted; the project is whole (643), and `translation--intro.rtl.md` covers all of it. **Readings, each a full pass:** (1) fidelity, Akkadian beside Hebrew; (2) consistency (`lexmap`, `formulas`, `notes`, SG1a / 1b against SB1, SA1a against SA1b); (3) the `>` lines alone.
-**The English:** opened only after the Hebrew of that text stood on disk; SS1 in two parts, the others whole, so SG1b (43 lines) and SS6 (46) went over the 40 lines of a section. All by one translator; nobody else has read it yet.
+**The English:** opened only after the Hebrew of that text stood on disk; SS1 in two parts, the others whole, so SG1b (43 lines) and SS6 (46) went over the 40 lines of a section. All by one translator; nobody else has read it before the independent review (Review 2 below).
 
 ### Parallels index (UG-B)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |

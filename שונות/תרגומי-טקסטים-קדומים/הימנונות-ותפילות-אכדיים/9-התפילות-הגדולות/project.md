@@ -12,7 +12,7 @@ GPN: eBL `L/3/5` (ed. G. Rozzi, tr. B. R. Foster); GPI: eBL `L/3/9` (ed. and tr.
 ## GP (2026-12-23): GPN, GPI
 
 286 entries, all drafted, with the two heads and `translation--intro.rtl.md`. **Readings, each a full pass:** (1) fidelity, the Akkadian line beside the Hebrew, for brackets, `?`, stems and persons; (2) consistency (`lexmap GPN GPI`, `formulas`, `notes`, and the lemmas against `prec` and the wisdom corpus); (3) the `>` lines alone.
-**The English and Rozzi's commentary** were opened only after the Hebrew of that text stood on disk, each text whole, so in one stretch longer than 40 lines; the lines were then revised. Nobody else has read the part yet.
+**The English and Rozzi's commentary** were opened only after the Hebrew of that text stood on disk, each text whole, so in one stretch longer than 40 lines; the lines were then revised. Nobody else has read the part before the independent review (Review 3 below).
 **Who speaks** is not marked on the tablets; the heads give our division (the sufferer "I"; a mediator, "your servant", "he"; "she" in praise; "you", feminine plural, GPI 226–245).
 
 ### Parallels index (GP)
