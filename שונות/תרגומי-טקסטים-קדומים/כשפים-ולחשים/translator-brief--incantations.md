@@ -65,4 +65,6 @@ You did not draft these texts. Read §0–§3.
 ## 6. The commonest slips so far
 - **Known in advance:** the translators report that some hard lines were changed to follow SEAL's English without saying so (WM2.12, WM3.9–14, WM5.1–3, WM6.19–21, FH2.29–31, FH3.2–7, FH5.16'–17'); check that the line rests on the Akkadian, mark a guess, and credit SEAL in **תרגומים**. Some glosses
   (*talīmu*, *lêmu* …) come from memory: name them as our reading unless a finished corpus (`prec`) or SEAL's lemma carries them.
+- **R1 (BR, BB, LM, EE; 17 of 492 lines, about 25 notes):** 1. Notes and intros that say more than the line: motives, "died", "sent her", several texts run into one story. 2. An imperative that reads as a past after a run of pasts (`מַחֲצוּ`, `מַלְּאוּ`: vocalize).
+  3. A singular stative given to a plural noun, or a plural read as singular. 4. A broken case blamed on the scribe where another parsing fits. 5. A Š shown as a plain active; Gt and Gtn mislabelled; a Gtn not doubled. 6. Plene words that read as others (`שערה`, `תעלה`). 7. SEAL quoted without its name, or its italics (= uncertain) not said.
 - (From earlier runs: a second Hebrew for one lemma; the last word of a line dropped; active read as passive; the wrong noun bracketed; guesses without an asterisk; plene words that read as another word; notes that say more than the line.)
