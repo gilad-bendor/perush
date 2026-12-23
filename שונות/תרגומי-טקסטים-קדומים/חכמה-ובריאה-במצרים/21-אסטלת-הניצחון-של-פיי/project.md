@@ -46,6 +46,8 @@ Bꜣk-n-nf (711916) `בָּכֶּנְּנֶפִי`; Ns-nꜣ-ꜥꜣj (861257; 116
 The second half: ꜥnḫ-Ḥr `עַנְחְחוֹר`, Nḫt-Ḥr-nꜣ-šnw `נַחְטחוֹר־נָא־שֶׁנוּ`, Pꜣ-n-tꜣ-wr.t `פֶּנְתָּאוּרֶת`, Pꜣ-n-tj-bḫn.t `פֶּנְתִּיבֶּחְנֶת`, Pꜣ-dj-Ḥr-smꜣ-tꜣ.wj `פֶּטֶ־חוֹר־סֶמָא־תָּאוִי`, Ḥrbs `חוֹרְבֶּס`,
 Ḏd-ḫjw `גֶ׳דְחִיוּ`, Pꜣ-bs `פָּבֶּס`, Pꜣ-dj-Jmn-nb-ns.wt-tꜣ.wj (701158) `פֶּטֶ־אָמוֹן־נֶבּ־נֶסוּת־תָּאוִי` (BR2 has him).
 
+**Always vocalized in the lines (R3):** `כֵּמֶת` ("as a dead man"), `וֶנוּ` ("and Nu"), `הַמָּא`, `אִתְ־תָּאוִי`; and `אֹרַח`, `אֳרָחוֹת` (wꜣ.t: "a guest", "women guests").
+
 **Places. The rule:** the Bible's form where it is the same place; `פֶּר` / `חוּת` names built on a god's or a king's name are translated with `בית־…` ("house of …"), because a reader then sees what the town is;
 opaque ones are transcribed.
 
@@ -97,8 +99,12 @@ opaque ones are transcribed.
 | `ḥḏ nbw ḫsbd mfkꜣ.t …` | `כסף, זהב, ספיר, טורקיז …` in the order of each line | 57, 71, 88, 108–110, 118, 141, 153 |
 | `rdi̯.t mꜣꜥ ꜥꜣb.t ꜥꜣ.t n` | `הקריב מנחה גדולה ל…` (mꜣꜥ `הקריב`, ꜥꜣb.t `מנחה`: MR) | 83, 84, 85, 98, 102, 108 |
 | `ḫtm` (121710) of a town, a gate, a mouth, a chest | the root `חתם` everywhere (corpus); ḫtm (121740) "fort" `מבצר` | 3, 77, 79, 81–83, 85, 86, 96, 99, 105, 145, 146 |
-| the message to a shut town | `הנה שתי אורחות לפניכם …: פתחו – תחיו; חתמו – תמותו` | 77–78, 82, 85–86 |
-| `m stp / tp n jḥ` | stp `ממבחר האורווה` (71); tp `ראש אורוותך` (11); `מיטב` is gated (nfr only) | 11, 71, 109, 114 |
+| the message to a shut town | `הנה שתי אֳרָחוֹת לפניכם …: פתחו – תחיו; חתמו – תמותו` | 77–78, 82, 85–86 |
+| `m stp / tp n jḥ` | stp `ממבחר האורווה` (71); tp `אשר בראש האורווה` (R3: the bare `ראש אורוותך` was heard as an address); `מיטב` is gated (nfr only) | 71; 11, 109, 113, 114 |
+| `wn.jn … ḥr sḏm` (R3) | `ואז היו … שולחים` (the past durative, as WE and HC); with rdi̯.t, one act: `ואז שם`, `ואז נתן` | 6, 60, 63, 90; 107, 125 |
+| `ꜥḥꜥ.n X (ḥr) sḏm`, an infinitive in the story (R3) | a past, the verb before the subject: `ואז שלח`, `ואז יצא`, `ואז חזה` | 17, 23, 27, 30, 31, 33, 77, 90, 92; `הגיע` 87, 89; `באו` 149 |
+| `r mrr=f / =tn / jb=k`, `⟨m⟩ mrr=f` (R3) | `ככל אשר יאהב / תאהבו / יאהב לבך`; the bare object mrr=k `את אשר תאהב` | 80, 82, 114; 113 |
+| `mj ꜥšꜣ=sn` (R3) | `ככל ריבוין` | 94, 95 |
 | `qn nb n Tꜣ-mḥw` | `כל תקיף של ארץ־הצפון` | 16, 28, 77, 83 |
 | `r mꜣꜣ nfr.w ḥm=f` | `לחזות ביופיו של הוד מלכותו` | 100, 106, 107, 149 |
 | `Ḥr nb ꜥḥ` | `חורוס אדון הארמון` | A4.1b, 34, 56 |
@@ -138,7 +144,7 @@ folder: not quoted; "other readings" in the notes are named without a scholar.
 6. nꜥi̯ `שט` / ḫdi̯ `הפליג צפונה` / wḏꜣ `נסע`: three verbs of the king's movement kept apart.
 7. 5 `sd-m-rʾ` "tail-in-mouth" literally: `זנב־בפה`, with a footnote.
 8. 28 `jwn-n-ms` `*עמוד־הובלה*` (hapax; the TLA: a movable siege tower; others: a ram).
-9. **Departures from the TLA:** 1 "a king", not "the king"; 5 the town, not Tefnakht, is made "tail-in-mouth" (`sw` fits both); 12 `sfḫ ꜥḥꜣ` "loosen the arrow" (from the string), not "take the arrows out"; 31 "it is a year that completes the end", not "a year has passed";
+9. **Departures from the TLA:** 1 "a king", not "the king"; 5 the town, not Tefnakht, is made "tail-in-mouth" (`sw` fits both) (**reversed by R3**: the base has two different lemmas for the two `sw`); 12 `sfḫ ꜥḥꜣ` "loosen the arrow" (from the string), not "take the arrows out"; 31 "it is a year that completes the end", not "a year has passed";
    32 the nose is choked by the smell, not Wenu deprived of her good smell; 34 `mj-n n=j` "come to me", not "let us go"; 54 `qbb` "coolness" (starred), not "fields"; 55 `m-ꜥ jtj=f` "with his father", not "by"; 63 "did not turn his face to them" without the TLA's "(hostile)";
    68 both `n` as negations. Each is argued at its line.
 10. `sp 2` in 77 is a writing abbreviation inside a spoken message: the words are written twice (as the TLA does), **not** `– פעמיים` (§16.7.1's rule is for ritual directions).
@@ -199,7 +205,7 @@ Lines 85–159 (75 labels), then the three passes over all 178. Memphis; Heliopo
 As in the first half. The base gives no hieroglyphs, so a determinative could not be checked (150).
 
 ### Decisions
-1. **150 ꜥmꜥm = `טמאים`**, not `ערלים`. The word stands only here in the base (tla37680, "Unreiner"); the reading "uncircumcised" (ꜥmꜥ) rests on the determinative, which our transliteration does not show; the text itself sets against it Nimlot, who is `wꜥb` "pure" and eats no fish (152). `ערלים` is given as the usual alternative in the note and a footnote.
+1. **150 ꜥmꜥm = `טמאים`**, not `ערלים`. The word stands only here in the base (tla37680, "Unreiner"); the reading "uncircumcised" (ꜥmꜥ) rests on the determinative, which our transliteration does not show; the text itself sets against it Nimlot, who is `wꜥb` "pure" and eats no fish (152). `ערלים` is given as the usual alternative in the note and a footnote. (**R3:** the contrast with 152 fits both readings and is no proof; the note now says so.)
 2. 85–89: Memphis answers with no words; the letter to Memphis has no threat; Tefnakht's flight on horseback is ḫdi̯ `הפליג צפונה` like every journey north.
 3. 93 `wn=sn n=f m-wꜣ`: past, with "they" left open (the TLA: a wish unfulfilled, of Memphis); 94 `r-ḥꜣ.t mni̯` "before mooring" (the TLA), the prow-rope as the alternative.
 4. 97–106: the infinitives are kept as a ritual protocol, each act in the stone's order: climb, stand alone, break the bolts, open, see, consecrate the two barks, close, clay, seal. The TLA's "sealed" bolts is its addition.
@@ -207,7 +213,7 @@ As in the first half. The base gives no hieroglyphs, so a determinative could no
 6. 111 `kꜣ mwt=f n⟨=f⟩ mwt jtj=f ⟨n⟩=f` "he shall die, his father shall die" (the verb is "die", not "kill"); the curse is on everyone present.
 7. 128 šp: the TLA's "anger" (`כעס`), "shame" as the alternative; 131 a statement (the TLA), a plea as the alternative.
 8. 142–144 the oath has no "any more": th `תעה` (as 52) and wjn `מאס` (as 7). He swears before the king's two envoys in a temple, not before the king; he confesses nothing but "his fault" in the letter (137).
-9. 107 writes w "districts" where 19 and 146 have jw "islands": `האיים־שבתווך` in all three, with a note.
+9. 107 writes w "districts" where 19 and 146 have jw "islands": `האיים־שבתווך` in all three, with a note. (**R3:** 107 is `בפלכים־שבתווך`, as the base.)
 
 ### Open decisions for the user
 93 who "they" are; 95 the lost beginning ("no commoner wept"?); 91 the sails; 103 sḫd.j (starred); 136–137 spḫꜣ; 158 "those in the valley" (the living or the dead).
@@ -239,6 +245,61 @@ Splits by sense: sjp `נמסר` / `בדק`; ẖnw `בירה` / `תוך`; sr `ה�
 
 ### Lessons for the guidelines
 A gate should be licensed by the lemma id and not by spellings alone: four of the six false positives here are known lemmas in a Late spelling.
+
+## Independent review (Round 11 run 3, reviewer 3): PI
+
+All 178 lines read against the base (`data`, the morphology and the lemma ids, `tr`); every change of sense or grammar and every second opinion is a `- **סקירה:**` bullet of its entry (a word only vocalized, or a slip of Hebrew, may have none). By script: every gloss
+against its line, about 40 frames of table (b) and titles in all their copies, every quotation of a changed line in the notes. `verify PI --strict` 0 problems, 0 repeated-line differences; `check_bible_quotes.py` 0 problems. **Lines changed: 66 of 178** (50 in their words or marks, 16 only
+vocalized or punctuated); no caption changed. Where this section differs from the "Decisions" above, this section holds; the changed and added rows of the tables are marked (R3).
+
+### The lines changed
+| Kind | Lines | Old → new | Reason |
+|---|---|---|---|
+| who | 5 | `עשה אותה זנב־בפה` → `עשה הוא את עצמו זנב־בפה` | the base: this `sw` is "himself" (129490), the next one "it", the town (127770); the snake is the one that surrounds |
+| tense: `wn.jn … ḥr sḏm` | 6, 60, 63, 90 | `ואז … שולחים`, `מריעים`, `מוקירות`, `אומר` → `ואז היו / היה …` | the corpus's rendering (WE, HC) |
+| tense: the infinitive of the story | 27, 30, 77, 87, 90, 107, 149 | `שומעים`, `יוצא`, `שולח`, `מגיע`, `חוזה`, `שם`, `באים` → `שמעו`, `יצא`, `שלח`, `הגיע`, `חזה`, `שם`, `באו` | ꜥḥꜥ.n and the narrative infinitive are pasts, as the translator has them in 17, 23, 31, 89, 92 |
+| tense, mood | 92, 127, 134, 96, 144 | `מוצא אני` → `מצאתי אני`; `איני חוזה` → `לא אוכל לחזות`; `לא הובל` → `לא מובל`; `עלוב הוא: נחתום` → `עלוב הוא שנחתום`; `ואז הוד מלכותו שָׁלֵו` → `ואז היה …` | sḏm.n=f; n sḏm.n=f "cannot"; a row of presents; a plan he rejects, not one he proposes; the stative in a past |
+| omitted word | 23 | `שמעו הם` → `ואז שמעו הם` | ꜥḥꜥ.n |
+| lemma | 90 | `מצוידים בעוז` → `מצוידים בחזקים` | nḫt 87580, "strong men" (10–11), not 87630 "stronghold" |
+| | 159 | `ניצחונך קבוע` → `חוזקך קבוע` | nḫt 87620 "strength" |
+| | 107 | `באיים־שבתווך` → `בפלכים־שבתווך` | w (42350), as 19; not jw |
+| | 78, 86 | `ספסל־הטבח` → `בית־המטבחיים` | nm.t (84050): one Hebrew with BR4–BR7 and BD 36 (the lead's ruling at the merge) |
+| preposition, number | 11, 20, 86, 54, 90, 145 | `להיות לחזקיו` → `אל חזקיו`; `יצאו הם אליהם` → `נגדם`; `אל כמה מצבאות` → `נגד …`; `במה שבעוצמת` → `בשל מה ש…`; `בצבאות` → `מצבאות`; `פתחו הם` → `פתחה היא` | r of aim / of hostility; n "because of"; m of the part; the base's {n} |
+| relative, infinitive | 147, 156, 103, 113 | `נותנים שיוגש רכושם` → `מגישים את רכושם`; `שיר תרועה, אומרים הם` → `שיר התרועה אשר אומרים הם`; `הובל לו` → `הובלת … אליו`; `תבחר כאשר תאהב` → `תבחר את אשר תאהב` | rdi̯.t mꜣꜥ is one phrase; a relative form; the one finite verb in the ritual's list; an object |
+| conjunction | 61, 80, 82, 96–97, 144 | `כאשר מגן אתה` → `כשם שמגן אתה`; `כאשר יאהב / תאהבו / אמר` → `ככל אשר …`; `אחרי כן. [הארץ] [האירה],` → `אחרי אשר [הארץ] [האירה], …,` | all four were heard as "when"; jr-m-ḫt opens a clause of time |
+| nothing outside `( )` | 56, 113, 104, 158 | `(נגדי)`, `תנוח (דעתך)`, `(זו אל זו)`, `(ולב) הגבר` | the object is not on the stone; the other three are added for sense |
+| bracket | 2 | `ב[וַעאֶמְחוּ]` → `[בוַעאֶמְחוּ]` | never inside a word |
+| doubt marked | 22, 94, 111 (and 30: a star, no question mark) | `*מדרום לאנשי־הריב*`, `*לפני העגינה בבתיה*`, `*אז ימות הוא לו, ימות אביו לו*` | the last two stand only on the editor's supplements |
+| a Hebrew ear got it wrong | 158 | `הגבר אשר הזריע בך` → `(ולב) הגבר אשר זרעו בך` | the old words address a sexual act to the king; 68 has `זרע האל בי` |
+| | 78 | `תחת־אצבעו של המלך הוא!` → `תחת־אצבע הם למלך!` | said of whom? pw takes up "the fallen"; the word is that of 131 |
+| | 11, 109, 113, 114 | `ראש אורוותך`, `ראשי אורוות־הסוסים` → `אשר בראש …` | read as a person, "head of your stable" |
+| | 6, 7, 14, 24, 31, 32, 33, 56, 87, 94, 95, 104, 112, 134, 153, 155 | `בגודל־לב` → `כגדול־לב`; `לו` → `לעצמו`; `עוגנת את` → `מעגינה את`; `לאבד את קצם` → `לְאַבֵּד עד קצם`; `שנה היא` → `השנה היא`, `עשה לו הוא` → `עשה הוא לעצמו`; `לאף, צר` → `לאף הַצַּר`; `ואז ונו שמה` → `ואז שמה וֶנוּ`; `אשר מס עליו במסים` → `החייב במסים`; `בני אדם שמונת אלפים` → `שמונת אלפים בני אדם`; `ככל רובן` → `ככל ריבוין`; `חזיית אביו` → `חֲזוֹת את אביו`; `זהב, כל אבן־חן` → `של זהב, של כל אבן־חן`; `לחם ברעב` → `לחם של רעב`; `נכנס בית־` → `נכנס אל בית־`; `כל צדיו` → `כל אשר לצדיו` | each read otherwise, or not at all |
+| vocalized | 8, 9, 14, 18, 22, 23, 27, 28, 30, 32, 33, 43, 60, 61, 73, 78, 80, 82, 83, 89, 90, 92, 99, 110, 112, 115, 116, 119, 126, 135 | `כֵּמֶת`, `וֶנוּ`, `הַמָּא`, `אִתְ־תָּאוִי`; `אֹרַח`, `אֳרָחוֹת`; `מִקְנָהּ`, `חֲשׂוֹף`, `מִשׂוֹנֵא`, `בִּצְפוֹנָהּ`, `בְּכַדֵּי`, `כַּדֵּי`, `צָמָא`, `חות־וֶרֶת` | "as a dead man", "and Nu"; "guest", "two women guests are before you" (82!); "in order to" |
+
+### Brackets, titles, frames, the TLA's added words
+- 35–50, 79–86, 118–123 and the captions, word by word: right (one fix, in line 2). 21: `[…]` stays for the blank; the footnote says what it is.
+- `מלך` for Piye and the four others in every line, `הוד מלכותו` of Piye alone, in the notes and the intro too; Tefnakht is never `מלך` in a line.
+- None of the TLA's additions ("feindlich" 63, "künftig nicht mehr" 142–144, "versiegelten" 104) has come in.
+
+### Second opinions on the doubtful readings
+- **10–14, who speaks:** Piye to the army as far as `קרב מראש` (11); the challenge to the enemy, in the singular, from `איננו יודעים` to `המשלח אותנו` (12); Piye again, in the plural; the prayer he puts in their mouths (14). The lines have it so.
+- **12**: the pronoun is written: "sends us" is certain. **13**: right (no strength *for* the strong, *in his not-knowing*). **22**: the base's lemma is "strife", not "enemies": "Khmun faces strife from His Majesty's troops" is at least as good; now starred. **28, 30, 54, 91, 103**: starred rightly; 54: the TLA's "fields" is the same lemma as "ground" in AH 2,5.
+- **66**: the scribe writes *nb* for *k* in this very line and in 53 and 74; so perhaps *m kfꜣ-jb=k*, "in the wantonness of your heart", better sense than "of all the trusty". The base does not emend; the line stays starred. **67–68**: both *n* are negations in the base's own lemmas, against its translation: kept. **72–73**: kept.
+- **93**: "they opened to him" as a past agrees with 4 and with the clauses after it; the base marks a prospective. "They" are probably the South's own people. **94**: without the emendation ⟨r⟩ the word is the prow-rope, "their prow-rope tied to its houses", which suits the high water of 89; starred, with a footnote.
+- **111**: without the emendations "he shall die the death of his father"; starred. In either reading the curse is on whoever hides horses. **128**: `כעס` (the lemma, written špt elsewhere in the base texts, is always "anger"). **131**: a statement: a plea would be written *m*, as in 132. **137**: possible also "that has purged my ka and cleansed the servant".
+- **150**: `טמאים` stays, on the base's lemma. The contrast with `wꜥb` (152) fits "uncircumcised" as well, so it is no proof; the note and the footnote now say this, and that our base cannot show the sign on which the other reading rests.
+- **158**: "those in the valley": the base's lemma is an epithet of gods or of the dead; the line leaves both open.
+
+### Notes and intro
+- A sentence at the head of the annotated file, and one in the intro, say that what lies outside the stela (the date, the dynasty and its genealogy, el-Kurru, Tefnakht's later kingship, the Greek names) and the remarks on myth and custom rest on common knowledge.
+- Softened or cut: 17 (footnote: the end, not the middle, of the 8th century), 64, 65 (and its footnote), 70, 94, 125 (who rebelled at Mesed is lost), 144 (and its footnote), 148 (the uraei touching the ground), 150, 151 ("the true Egyptian"), 154. Biblical or later religious words for Egyptian things: `קודש הקודשים`, `פנים אל פנים` (104), `עולה רגל` (12, 85), `משכן` (79), `לידתו האלוהית` (68).
+- Intro: "it is the Kushite who teaches the Egyptians who is an Egyptian" is not in the lines: the gate measures purity, and the one who enters is the rebel. "The likeness … is that of the same generations" now says: shared motifs, nothing in the lines points to influence.
+- Headings that said more than the stone: 35–50, 120–126, 127–144. New footnotes: 14 (`כתף`), 28, 30, 78, 94.
+
+### Left for the lead
+- **§16.7.8–16.7.9 to amend:** `wn.jn … ḥr sḏm` `ואז היו …`; tp n `אשר בראש`; `mj ꜥšꜣ=sn` `ככל ריבוין`; nḫt 87620 `חוזק`; nm.t `בית־המטבחיים` (settled at the merge; AM 15.3 has `ספסל־הטבח`); the four names always vocalized. The other files of the corpus write `כמת` unvocalized.
+- The parallels index was not rebuilt; its Hebrew column has the old lines (no row added or removed).
+- "כמו כאן" may still stand beside a TLA past that we render as a present in some entries.
 
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
