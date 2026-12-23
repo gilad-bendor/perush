@@ -1513,7 +1513,7 @@ with a reason, in its Proposals); a brief says "look for", never "translate as".
   Sheshonq `שֵׁשׁוֹנְק` (the name of the Bible's `שִׁישַׁק`, 1 Kgs 14:25, borne by another man: a note); Peftjauawybast `פֶּפְטְיָאוּעָאוּיבַּסְט`;
   Padiese `פֶּטֶ־אִיסִיס`; Purem `פּוּרֶם`; Mꜥ (the Libyan Ma) `הַמָּא`; the rest by §2.2. Places: Hermopolis `חֶמְנוּ`, its city Wnw `וֶנוּ`; Herakleopolis `חָנֵס`
   [cognate Isa 30:4]; Memphis `מֹף` ★; On `אוֹן` ★ [cognate]; Pr-Bꜣst.t (Bubastis) `פִּי־בֶסֶת` [cognate Ezek 30:17]; Thebes Wꜣs.t `וָאסֶת`; Karnak Jp.t-s.wt
-  `אִיפֶּת־סוּת`; Itj-tawi `אִיתְ־תָּאוִי`; Busiris `גֶ׳דוּ`; Tꜣ-mḥw / Tꜣ-šmꜥw `אֶרֶץ־הַצָּפוֹן` / `אֶרֶץ־הַדָּרוֹם`.
+  `אִיפֶּת־סוּת`; Itj-tawi `אִתְ־תָּאוִי` (SI B247); Busiris `גֶ׳דוּ`; Tꜣ-mḥw / Tꜣ-šmꜥw `אֶרֶץ־הַצָּפוֹן` / `אֶרֶץ־הַדָּרוֹם`.
 - **The letters:** Heqanakht `חֶקָא־נַחְט`; Merisu `מֶרִיסוּ`; Heti's son Nakht `נַחְט בן חֶתִי`; Sihathor `סִיחַתְחוֹר`; Sinebniut `סִינֶבְּנִיוּת`; Anpu `אִנְפּוּ`; Snefru
   `סְנֶפְרוּ`; Ipi `אִיפִּי`; Hetepet `חֶתֶפֶּת`; Nofret `נֶפֶרֶת`; Iutenhab `אִיוּתֶנְחָאבּ`; Herunefer `חֶרוּנֶפֶר`; Herishef `חֶרְיְשֶׁף`; Montu `מוֹנְתוּ`; Khentkhety `חֶנְתְחֶתִי`;
   Nebesyt `נֶבֶּסִית`; Perhaa `פֶּר־הָאָא`; Ankhiry `עַנְחִירִי`; Akhtay `אָחְתָּאִי`; Butehamun `בּוּתֶהָאָמוֹן` (§15.2).
@@ -1563,6 +1563,7 @@ Trinity: say so in one sentence.
 - **The Songs:** `j jḥy-nfr mj r pr=k` `הוֹ אִיחִי היפה, בוא אל ביתך!`; `ḥwn-nfr` `העלם היפה`; `jwi̯=k m ḥtp nb=n, mꜣꜣ=n tw` `תבוא בנחת, אדוננו, ונחזה אותך!`; `mj m ḥtp` `בוא בנחת` (HC: ḥtp is
   `נחת`; `שלום` is wḏꜣ's); `jwi̯=k r pr=k nn snḏ=k` `תבוא אל ביתך, לא תירא!`; `mj mꜣꜣ=j tw` `בוא, ואחזה אותך!`; `smꜣ=k jm=n mj ṯꜣy` `תתחבר עמנו כגבר!`; `rnp nn-js r tr=f` `הצעיר, לא בעתו`;
   `sꜣ=k Ḥr r nḏ ḥr=k` `בנך חוֹרוּס ישמור עליך!`; `pr.t ꜥꜣ.t m-m nṯr.w` `אבל גדול בין הָאֵלִים!`; nb-mrw.t `אדון־האהבה`, nb-nḏmnḏm `אדון־העונג`; sn / sn.t `אח` / `אחות`.
+(Piye: the frames of table (b) in `21-…/project.md` replace the drafts below where they differ: `שם הוא את עצמו על בטנו`, `ערמת־פגרים גדולה`, `כענן־גשם של מים`, `האירה הארץ, בבוקר השכם`.)
 - **Piye:** `rdi̯.n=f sw ḥr ẖ.t=f` `השליך את עצמו על בטנו`; `ḥḏ.n rf tꜣ dwꜣ.w` `האירה הארץ, עם שחר,`; `wḏꜣ pw jri̯.n ḥm=f` `נסע הוד מלכותו`; `ḫdi̯ pw` `הפליג הוד מלכותו צפונה`; the oath `ꜥnḫ=j mri̯ wj Rꜥ
   ḥsi̯ wj jtj=j Jmn` `חי אני, אוהב אותי רַא, משבח אותי אבי אָמוֹן`; `mj gp n mw` `כענן של מים` (MR E72); `ḫꜥr … mj ꜣby` `קצף … כנמר`; `sjp pr-ḥḏ=f r pr-ḥḏ šnw.t=f r ḥtp-nṯr` `נמסר בית־כספו לבית־הכסף,
   ואסמו לקורבן־האל`; `jwꜣ.w wnḏ.w ꜣpd.w` `שוורים, בקר קצר־קרניים, עופות`; `sqr-ꜥnḫ` `שבויים`; `jri̯ ẖꜣy.t ꜥꜣ.t jm=sn` `עשו בהם הרג רב`; the princes who may not enter (150: ꜥmꜥm, TLA "Unreiner"; the usual reading
@@ -1606,3 +1607,6 @@ epithets never: the root ארר (`אָרוּר`), `גָּחוֹן`, `בָּרִ�
   pꜣw `קדם`, pꜣw.t `קדמות`, pꜣw.tj `קדמון`; `אדון הכל, אומר הוא`; the acts of begetting plainly (`אוֹנֵן`, `הזדווג`, `טיפת־זרע`). The litany's table gained its "Added in BR5" block (binding for BR6–BR7).
 - **16.7.7 Translator 3, BR6 and BR7, merged 2026-12-23: pBremner-Rhind drafted whole.** The litany's table is settled (324 lines counted by script, no verb missing). The 29 names of Apophis: one rule (a sense given by the TLA is translated, a doubtful one starred, an opaque name transcribed) and a numbered table in `20-…/project.md`, "BR7: the names of Apophis"; `אפופיס הנופל, X.`
   Hymn: ršw `שמחה`, ꜣw.t-jb `שמחת־לב`, nḏm `נעם`, jhꜣy `רינה`. For PI: the rage words keep the table (ḫꜥr `קצף`, ꜣ.t `הסתערות`); mḥ.w (tla73860) `רוח הצפון`; ḥm.t=s `הוד מלכותה`.
+- **16.7.8 Translator 4, PI A1.1–84, merged 2026-12-23** (tables (a) people, titles, places and (b) formulas: `21-…/project.md`; they bind both halves). nswt `מלך` for Piye and the four others alike; ḥꜣ.tj-ꜥ `הנגיד` (the Libyan princes too: §16.7.4's doubt is settled), jr.j-pꜥ.t `הנסיך`, wr `גדול`, wr-n-Mꜥ `גדול־המא`, ḥqꜣ-ḥw.t `שליט־אחוזה`;
+  nꜥi̯ `שט` / ḫdi̯ `הפליג צפונה` / wḏꜣ `נסע`; ḫꜣy.t `ערמת־פגרים` (SS); gwꜣ `צר על`, whn `הרס`, ṯrry `סוללה`, sbtj `ביצורים`, jnb `חומה`, sꜣ `קיר`, qn `תקיף`, nhdh `בהלה`; places: a name built on a god's or a king's name `בית־…`, an opaque one `פֶּר־…`.
+  **Rulings:** wꜣ.t `אורח` in PI 52 and 82 (AM, KH `דרך החיים` kept: the proverb's own phrase); wn / sš both `פתח`, nḫ.w / nḫt both `חזק`: synonyms, accepted. `sp 2` inside speech = the words twice (as §16.7.1).
