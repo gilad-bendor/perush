@@ -888,5 +888,82 @@ translator's name against that translator's stanza, every cross-reference to a t
 **For the coordinator:** (1) formula for §8: the four lines of 5.57.8. (2) *nabhanú* is `מבוע` in 5.59.7d but `מעיינות` in 4.19.7a, which is *útsa*'s word: align 4.19.7a → `מבועים`.
 (3) Vocative *ugra* as a bare `עזים` also in 4.41.4b.
 
+## RV5.65–5.77 (part 9: Mitra and Varuṇa – room out of distress 5.65, the opaque 5.66, the golden womb 5.67, order by order 5.68, three and three 5.69, another's *yakṣá* 5.70, the soma refrain 5.72; the Aśvins – the held wheel and Sūryā 5.73, Paura and Cyavāna 5.74, the refrain 5.75, all the hours 5.76, morning not evening 5.77; translator 3, Round 11 run 1)
+
+### Scope
+RV 5.65–5.77, 295 pādas (25 + 24 + 20 + 15 + 16 + 12 + 9 + 9 + 40 + 40 + 45 + 20 + 20), all drafted, three passes, built.
+
+### Sources consulted
+Zurich text and morphology, Grassmann's dictionary. **All 295 lines were formed from the Sanskrit and saved before `tr` (Griffith, Geldner, Grassmann, Renou) and Jamison's commentary V.65–V.77 were opened;** about 25 were then revised.
+The comparison changed the sense in 5.65.6d; 5.66.2c, 3b, 5a; 5.70.4b; 5.74.1b, 5c, 6b; 5.75.2b, 7c; 5.77.1d, 2c. Renou has no Aśvin hymns in `tr` (the headers of 5.73–77 say so); Elizarenkova was not read.
+Quotations with an author's name were checked by script against that author's stanza in `tr`, Jamison's file or `gra`.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| copies | 5.76.5 = 5.77.5 = 5.42.18 (F21–F21d); 5.76.4c = 5.43.11a; 5.67.3b = 4.55.10b; 5.67.3d = 5.52.4d; 5.71.2c = 7.94.2c; 5.71.3c = 4.49.5c; 5.76.3b = 5.69.3b | character for character |
+| **5.72.1–3c** | `שְׁבוּ על מצע העשב, לשתיית הסוֹמָה!` (1, 2) / `יֵשְׁבוּ …` (3) | **not one string:** *sadatam* is 2 du., *sadatām* 3 du. The tool folds them together and reports one repeated-line difference (not a problem) |
+| **5.75.1–9e** | `בעלי־הדבש, שִׁמְעוּ את קריאתי!` | the §5.11 draft, with the imperative vocalized (bare it reads "they heard"); Zurich tags *śrutam* as indicative, said at the word |
+| **5.66.3a** (= 5.86.4a) | `אתכם, בבקשת המרכבות,` | nothing supplied in this line, so it can be copied; `(אנו קוראים)` stands in 3b |
+| **5.75.7ab** (= 5.78.1ab) | `אַשְׁוִינִים, לכאן בּוֹאוּ; / נָאסַטְיָה, אַל תחדלו לערוג!` | *ví* √*ven*: `ערג` (Books 2, 4) with *ví* "cease" |
+| **5.65.4** | `מִיטְרָה, אף מן המצר, אז, ב(מקום) רחב, / בנתיב לדירה, יזכה` | *urú* and *gātúm* are two objects (*gātú* is masculine): Jamison |
+| 5.65.5d *váruṇaśeṣas* | `*שנצרנו של וַרוּנָה (?)*` | a hapax; *śéṣas* `נצר` kept |
+| 5.65.6c–d | `אַל תביטו מעבר לבעל־השפע, / ואַל (מעבר) לנו, החוזים` | *pári* √*khyā* "overlook" with genitives, as Zurich |
+| 5.66.5 | `זה הסדר הרם, (הוי) הארץ! …` | stanza 5b–d in italics: "opaque" (Jamison); the seers are the subject of "stream" |
+| 5.67.1a *báṭ* | `נכון` | `אכן` is *íd*, `באמת` is *vaí* |
+| 5.68.1c | `(אתם) ששלטונכם גדול – הסדר הרם!` | nominal, no verb supplied (Geldner "hear", Renou "sing") |
+| 5.68.5a | `ששמיהם גשם, שמימיהם זורמים` | possessive compounds (Jamison), not "making heaven rain" |
+| 5.69.1cd | `גדלים; על מראה השלטון, / לפי התקנה …, אתם מגוננים` | *amátim* is the object of "guard", as 5.62.5 (Renou, Jamison) |
+| 5.69.2cd | `שלושה פרים … של שלוש / הדְּהִישַׁנוֹת` | the word stays; "the three parts of the world" in the note |
+| **5.70.4** | `אַל – של איש … / על מראה־הפלא נשלם בגופינו` | √*bhuj* as 7.52.2c, 7.88.6c (pay, suffer); Griffith's "enjoy another's feast" and Jamison's *ákasya* in the note |
+| 5.73.3 | `חיש, את האחד … ריסנתם; … ב(גלגל) האחר` | *anyā́* instr. sg. (Zurich, Jamison), the other wheel |
+| 5.73.2a–b | `אל ההם, המרובים ביותר` | object of *yāmi*, *huvé*, against Zurich's nominative (the forms are identical) |
+| 5.73.5d | `את השרב חוסמים, מן הלהט` | *ghr̥ṇā́ḥ* acc. pl. |
+| **5.74.4** *paurá* | `פַּאוּרָה … (אתם) הפַּאוּרָה, לפַּאוּרָה` | the name three times; the pun on *purú* only in the note; 4c–d is a truncated clause and left so |
+| 5.74.5d *r̥ṇvé* | `הוא נע` | 3 sg. (Geldner, Griffith), **against Zurich's** 1 sg. |
+| 5.74.1b | `(בני) השמים` | Geldner, Jamison |
+| 5.75.4b *vā́ṇīcī* | `*המקהלה (?)*` | a hapax, from *vā́ṇī* `מקהלה` |
+| 5.75.7c *aryayā́* | `*מעבר אף (לסחיטות) של הָאָרִי (?)*` | read *aryá ā́* (Renou, Jamison) with 4.29.1c |
+| 5.76.1a | `זורח אַגְנִי, פני השחרים` | nominative apposition (Griffith), **against Zurich's** accusative (Geldner, Grassmann) |
+| 5.77.1b *gŕ̥dhra* | `הקמצן החמדן` | the adjective; "vulture" (Geldner) in the note |
+| 5.77.1d *pūrvabhā́jaḥ* | `את נוטלי־החלק־הראשון` | the gods who receive the first share (Geldner, Jamison), **against Zurich's** nominative |
+| 5.77.2c *ca* | `כשהפציעה (השחר)` | subordinating *ca* (accented verb): Geldner, Jamison |
+
+### Open decisions for the user
+- 5.72.3c: two Hebrew forms in the refrain, as in the Sanskrit, or one.
+- 5.70.4b: `נשלם על` or `נהנה מ־`.
+
+### The text on its own terms
+- The narrow and the wide: Mitra's gift is room, "even out of the narrow" (5.65.4, 5.67.4).
+- Putting people in line is a god's work, and the poet asks to be lined up under it (5.65.6, 5.66.6, 5.72.2).
+- The gods keep their own ordinances, following them like footprints (5.67.3), and the other gods do not break them (5.69.4).
+- The poet fears to pay with his body and his children for a thing another has done (5.70.4).
+- The Aśvins are asked for by questions: where, with whom, to whom (5.74.1–3, 7).
+- A hymn is a chariot: the poets fashion it (5.73.10) and it brings the gods (5.74.7–8).
+- Two neighbouring hymns disagree: every hour is right (5.76.2–3), only the morning is (5.77.1–2).
+
+### Key parallels
+Shared motifs of cultures that never met: from the strait to the wide place, Ps 118:5 (5.65.4a); the eyes that range over the earth, Zech 4:10 (5.66.6a); kept from all harm, Ps 121:7 (5.67.3d); "sing to", Ps 96:1 (5.68.1a); hills that run with milk, Joel 4:18 (5.69.2b);
+evening, morning and noon, Ps 55:18 (5.69.3a); the fathers' sour grapes, Ezek 18:2 (5.70.4b); rule over all, Ps 103:19 (5.71.2b); a god near or far, Jer 23:23 (5.73.1a); "where is he", 2 Kgs 2:14 (5.74.1a); back to the days of youth, Job 33:25 (5.74.5c);
+on eagles' wings, Exod 19:4 (5.74.9d); "hear when I call", Ps 27:7 (5.75.1e); "do not hide your face", Ps 27:9 (5.75.7b); morning and night, Ps 92:3 (5.76.3c); he comes from the mountain, Hab 3:3 (5.76.4c); those who seek early, Prov 8:17 (5.77.1a); the lamp that goes out, Prov 13:9 (5.77.4d).
+Divergences: hear, O earth, Deut 32:1 (5.66.5a); who is like you among the gods, Exod 15:11 (5.68.2c); the heaven of heavens, 1 Kgs 8:27 (5.69.1a); the guests under the tree, Gen 18:4 (5.72.1c); the wheels taken off, Exod 14:25 (5.73.3b); the sun as bridegroom, Ps 19:6 (5.73.5a);
+Sarah's laughter, Gen 18:12 (5.74.5d); waking the dawn, Ps 57:9 (5.76.1b); the evening lamb, Num 28:4 (5.77.2b).
+
+### Proposals for the shared renderings
+- **Formulas for §8:** 5.75.1–9e; 5.75.7ab (for 5.78.1ab); 5.66.3a (for 5.86.4a); 5.72.1–2c, with 3c apart.
+- **Names (by hand):** Paura `פַּאוּרָה`; Dhiṣaṇā pl. `הדְּהִישַׁנוֹת`; Cyavāna, Sūryā, Atri as §11.16; *rudrā* du. `הרוּדְרָה`.
+- **New words, Mitra and Varuṇa:** *śréṣṭhavarcas* `שזוהרו מעולה`; *cetúna* `קשב`; *prá* √*tūrv* `גבר קדימה`; *sapráthastama* `הנרחב ביותר`; *tvóti* `נעזר בך`; *gopīthá* `משמר`; *r̥tápeśas* `שעיטורו סדר`; *ávihruta* `בלתי מעוקם`; *pūtádakṣas* `שכשרונו טהור`; *śravaeṣá* `בקשת התהילה`;
+  *jrayasāná* `מתפשט`; *īyacakṣas* `שעינו נוסעת`; *bahupā́yya* `השומר על רבים`; *báṭ* `נכון`; *máhikṣatra* `ששלטונו גדול`; *vr̥ṣṭídyav* `ששמיו גשם`; *rītyàp* `שמימיו זורמים`; *dā́numant* `בעל־הנטף`; *purūrú* `לרוחב רב`; *adruhvan* `שאינו משקר`; *sutrātrá* `מחלץ טוב`; *ádbhutakratu* `שרצונו נפלא`; *tánas* `צאצא`.
+- **New words, the Aśvins:** *purubhū́tama* `המרובה ביותר`; *dáṃsas* `מעשה־פלא` (*dasrá* `עושה־הפלאות`); *varasyā́* `בקשת המבחר`; *tuvíṣṭama* `העצום ביותר`; *ātáp* `להט`; *cétas* `קשב`; *yayí* `נוסע`; *saṃtaní* `המולה`; *madhūyú* `שוחר־הדבש`; *yāmahū́tama* `הנקרא־למסע ביותר`; *mr̥ḷayáttama* `הרחמן ביותר`;
+  *kú* `איפה` (*kúha*, *kvà* `היכן`); *manāvasu* `שטובו שקידה`; *gr̥bhītátāti* `אחיזה`; *vipravāhas*, *síndhuvāhas* `נישא־הנלהבים`, `נישא־הנהרות`; *carkr̥tí* `הזכרה`; *kárhi cid* `מתי שלא יהיה`; *pŕ̥c* `מזיגה`; *vasuvā́hana* `מוביל־הטוב`; *híraṇyavartani* `שמסלולו זהב`; *suṣumná* `טוב־החסד`; *vāpuṣá* `בעל־המחזה`;
+  *bodhínmanas* `שמחשבתו ערה`; *rúśatpaśu* `שבהמותיו זוהרות`; *saṃgavá* `שעת איסוף־הפרות`; *sāyám* `בערב`; *vánīyas* `הזוכה יותר`; *híraṇyatvac* `שעורו זהב`; *mádhuvarṇa* `שצבעו דבש`; *vā́taraṃhas* `שמרוצתו רוח`; *ánūrdhvabhās* `שזיוו אינו זקוף`.
+- **Splits by sense:** √*bhuj* 2 `נשלם` (5.70.4b) / `ניזון`; *samyáñc* adverb `במשותף` / `פונה זה אל זה`; *paurá* the name / `הממלא` (2.11); *gŕ̥dhra* `חמדן` / `עיט`; √*yam* `ריסן` / `הושיט`. **Collisions:** *ātáp*, *tápas* `להט`; *gr̥há*, *duroṇá* `בית` (5.76.4b); *cetúna*, *cétas* `קשב`.
+- *dákṣa* is spelled `כשרון` here, as in Books 7, 3, 4 and RV 5.29; part 8 has `כישרון` (5.62.5c): one spelling for the consistency pass.
+
+### Progress log
+- Drafted 5.65 → 5.77, own lines first, each hymn saved. The word notes were generated from the Zurich tags and re-read one by one; every departure from a tag is stated at the word.
+- Pass (a): accusatives and nominatives that read as addresses (5.67.1b, 5.73.6c, 5.75.1b, 8c); bare vocatives given `(אתם)`. Pass (b), by script both ways: the splits and collisions above. Pass (c): imperatives vocalized (`שִׁמְעוּ`, `שְׁבוּ`, `דְּאוּ`).
+- `verify RV5.65-77 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)
