@@ -1078,4 +1078,72 @@ No other background about Pūṣan stands without a source. Headings unchanged.
 **Left to the coordinator:** 6.53.9c `את חסדו … אנו מתחננים` follows 3.42.6c (*sumnám īmahe*), but `התחנן` with `את` is hard Hebrew; if it is changed, both together (`לחסד`). `תיזוק` / `ניזוק` stand beside `אינזק` (10.18.13b) and `ינזק` (7.20.6a).
 `build` done; `verify RV6.53-61 --strict`: problems 0 (one repeated-line difference, 6.61.9a, justified); `check_bible_quotes.py`: 0.
 
+## RV6.62–6.68 (part 10: the Aśvins – Bhujyu, Śayu's cow and the liar's word 6.62, the Sun's daughter on the chariot 6.63; Dawn – the breast unveiled 6.64, "now" four times 6.65; the Maruts – one name, "cow", for two udders 6.66; Mitra and Varuṇa – the holders of the people and their rivals 6.67; Indra and Varuṇa – one kills, the other accompanies 6.68; translator 3, Round 12 run 1)
+
+### Scope
+RV 6.62–6.68, 265 pādas (44 + 41 + 24 + 24 + 44 + 44 + 44), all drafted, built and verified.
+
+### Sources consulted
+Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griffith, Geldner, Grassmann, and Renou for 6.64–6.68; Elizarenkova filtered out unread) and Jamison VI.62–VI.68, one hymn at a time.
+Our lines of each hymn were on disk before `tr` or Jamison was opened for it, **with one exception: Jamison's remarks on 6.67.1–2 were seen (printed along with 6.66) before the lines of 6.67 were written.** Oldenberg, von Bradke and Sāyaṇa are cited only through Jamison.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 6.62.1c *usrā́ḥ* | `בהפצעת הוורודה` | genitive (Oldenberg, Jamison); Zurich: a dual |
+| 6.62.3cd | `*כדי לשכב (?)*`, `*סביב (?)* תעייתו` | the infinitive and *pári* are open |
+| 6.62.6c, 10d | `*מתעקלים (?)*`, `*כּוֹפְפוּ (?)*` | the roots are disputed |
+| 6.62.9ab | `מי אשר, (מבין) שני המלכים …` | Mitra or Varuṇa |
+| 6.63.3c *vavanda* | `הוקרתי` | 1st person (the form allows both) |
+| 6.63.7d *iṣídh* | `*הגשות (?)*` | unknown |
+| 6.64.1d | `ונִהְיתה, טובה, שכר־הכוהנים, בעלת־השפע` | Dawn as Dakṣiṇā (Jamison); the epithet feminine, as 2.11.21b |
+| 6.64.4b *avāté* | `בלי רוח` | locative (Geldner, Jamison); Griffith reads *ávātā*, the word of 5a |
+| 6.65.2a *tád* | `אותו (את החושך)` | Geldner, Renou; "then" in the note |
+| 6.65.4d | `הובלתן … אף לפנים` | present with *purā́* |
+| 6.65.6b | `כמו (אל) בְּהַרַדְוָאגַ'ה` | Renou; Geldner: he who worships like Bharadvāja |
+| **6.66.1** | `האדון לשם המשותף, "פרה"; האחד … פעם אחת …` | the riddle stays: the second "one" is not supplied |
+| 6.66.3c *maháḥ* | `(כ)אם של הגדול` | genitive, the flock (Jamison); Geldner, Zurich: acc. pl. |
+| 6.66.3d *subhvè* | `*לטוב (?)*` | Pr̥śni plants the embryo (Jamison); Geldner, Renou supply Rudra |
+| 6.66.4d *ukṣámāṇa* | `מזים` | √*ukṣ* (Zurich, Grassmann); Geldner, Renou, Jamison: "growing" |
+| 6.66.5c *stauná* | `*עצלים (?)*` | hapax; the contrast with `הבלתי־נלאים` |
+| 6.66.7a *anená* | `בלי *צְבָיִים (?)*` | vocalized always: bare it reads "armies" |
+| **6.67.3c** *apnasthás* | `*כמו אנשי־מפעל את העומדים במעש (?)*` | Geldner, Renou; Jamison: of the people |
+| 6.67.3d *śrudhīyát* | `*האומרים "שְׁמַע" (?)*` | Oldenberg, Renou, Jamison; Grassmann: obedient |
+| 6.67.4d *ní dīdhaḥ* | `*החזיקה (אתכם) מטה (?)*` | as 4.2.12b |
+| 6.67.6d *dhāsínāyóḥ* | `של אָיוּ` | Padapāṭha, Zurich; Geldner, Renou, Jamison: *ayóḥ* "of these two" |
+| **6.67.10d** *nákis* | `*לעולם אינכם מתיישרים עם הָאֵלִים בגודלכם (?)*` | Geldner, Renou; Jamison: a broken sentence, "No one …" |
+| **6.67.11cd** | `*כאשר הפרות יקפצו אחרי ישר־המעוף (?)*` | literal; bowstring and arrow (Geldner, Renou) or milk and soma (Jamison) in the note |
+| 6.68.3cd | `האחד … הורג את וְרִטְרָה, / האחר, נלהב, מתלווה בחבורות` | no names in the line |
+| 6.68.4d | `(וכך גם) הייתם (אתם), השמים והארץ, הרחבים` | vocatives: Heaven and Earth are addressed |
+
+### Open decisions for the user
+- None new.
+
+### Progress log
+- Corrected after rank 3: 6.64.1d, 6.65.2a, 4d, 6.66.5d, 7a, 7c, 6.67.3cd, 7b, 6.68.1b, 6c, 7d. In the reading aloud: 6.66.2c, 3c, 8b (a relative beside the wrong noun), 6.67.2d, 6.68.3b.
+- **Copies:** 6.64.6 = 1.124.12 (Book 1 not yet translated); 6.68.8d = 7.65.3d. Near: 6.66.1d (4.3.10d), 6.66.8c (6.25.4c), 6.68.6b (4.34.10b, 7.84.4b), 6.68.8c (6.33.5c), 6.68.11d (6.52.13d).
+- `verify RV6.62-68 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- Dawn is seen: mountains made easy to tread, a bared breast, oxen that draw her (6.64.1–4); at her light the birds fly up and the men eat (6).
+- "Now" is the hour of reward (6.65.4–5a), and in the same "now" the Aṅgirases praise the cow-pens.
+- The Maruts are "milked out" of a mother who does not suckle them (6.66.4–5); their journey needs no horse, no reins and no charioteer (7).
+- Mitra and Varuṇa hold people like a rein (6.67.1), have spies who are not deceived (5d), and rivals who break their domains (9).
+- Indra and Varuṇa are told apart only once (6.68.3cd), and by "the one … the other".
+
+### Key parallels
+Shared motifs of cultures that never met: drawn out of many waters, Ps 18:17 (6.62.6a); a god hears the barren, Gen 30:22 (6.62.7b); the earth quakes before the god, Ps 68:9 (6.66.9d). Divergence: at dawn the beasts gather home, Ps 104:22 (6.64.6a).
+
+### Proposals for the shared renderings
+- **New words, 6.62:** *váras* `רוחב`; *áradhra* `שאינו עלוב`; *mánojava* `מהיר־כמחשבה`; *vyáthis* `תעייה`; *citrárāti* `שמתנותיו מבהיקות`; *puruśā́katama* `רב־היכולת ביותר`; *yójana* `יוּגַ'נָה`; *jayúṣ* `מנצח(ת)`; *bhuraṇyú* `נחפז`; *rakṣoyúj* `רתום־לָרַקְשָׁס`; *drógha* `שקרי`; *ā́nava* `של בן־אַנוּ`; *sánutya* `מרוחק`; *tyájas* `עזיבה`. Names by hand: `בְּהוּגְ'יוּ`, `טוּגְרָה`, `וַדְהְרִימַטִי`, `שַׁיְיוּ`.
+- **6.63:** *várīman* / *váriman* `מרחב` / `רוחב`; *suprāyaṇátama* `הנוח ביותר לדריכה`; *jūrṇín* `לוהט`; *gūrtámanas* `שמחשבתו מהללת`; *nr̥tú* `רקדן`; *ásakra* `שאינו חדל`; *stút* `שבח`. Names: `פּוּרַיָה`, `סוּמִילְהָה`, `פֵּרוּקָה`, `שָׁאנְדָה`, `פּוּרוּפַּנְתְהָא`.
+- **6.64–6.65:** *avātá* 1 `בלי רוח`; *pr̥thuyāman* `רחב־המסע`; *pitubháj* `נוטל־המזון`; *divojā́* `יליד־השמים`; *aruṇayúj* `רתום, אדמדם`; *adrisānu* `(השוכן) ברכס הסלע`; *bharadvājavát* `כמו (אל) בְּהַרַדְוָאגַ'ה`.
+- **6.66:** *areṇú* `בלי אבק` (6.62.6b `שאין בו אבק`); *dā́dhr̥vi* `מחזיק איתן`; *stauná* `עצל (?)`; *sváśocis* `שבערתו משלו`; *róka* `נצנוץ`; *anená* `בלי צְבָיִים (?)`; *árathī* `מי שאינו רוכב־מרכבה`; *anavasá* `בלי עצירה`; *tarutár* `מכריע`; *dártar* `בוקע`; *tr̥ṣucyávas* `נע בצמא`; *arcátri* `מזמר`; *bhrā́jajjanman* `שלידתו מבזיקה`; *havás* `קריאה`.
+- **6.67:** *raśmán* `מושכה`; *yámiṣṭha* `המרסן ביותר`; *apnasthá* `עומד במעש (?)`; √*śrudhīy* `אמר "שְׁמַע" (?)`; *pūtábandhu* `טהור־הקרבה`; *vigrá* `רב־המרץ (?)`; *sábhr̥ti* `בן אותו הגידול (?)`; *viśvajinva* `מקדם־הכל`; *yuvádhita* `שקבעתם`; *óhas* `ערך (?)`; *áyajñasac* `שאינו נלווה לזבח`; *kīstá* `מרנן (?)`.
+- **6.68:** *dāśvàdhvara* `מגיש־הטקס`; √*bhañj* `שבר`; *máhivrata* `גדול־התקנה`.
+- **Recorded splits:** √*yam* `ריסן` with *sám* (6.67.1c; as *yatáraśmi*), `הורם` with *úd* (6.68.1a); *juhū́* of Agni `לשון` (6.66.10b, as 7.3.4d); √*sphr̥̄* `קפץ` (6.67.11c); *nákis* with a 2nd person `לעולם אינכם` (6.67.10d); *gó* m. of Dawn's team `השוורים` (6.64.3b). **Collisions:** *juhū́* and *jihvā́* `לשון`; *tarutár* and *tárutra* `מכריע`; *havás* and *háva* `קריאה`; *dártar* and √*bhid* `בקע`; *arcátri* and √*r̥c* `זימר`.
+
+### Lessons for the guidelines
+- None new. (A vocative before a relative takes it over: `מַרוּטִים, אשר לו …` → `אשר לו תעזרו, מַרוּטִים, …`.)
+
 ## Parallels index
