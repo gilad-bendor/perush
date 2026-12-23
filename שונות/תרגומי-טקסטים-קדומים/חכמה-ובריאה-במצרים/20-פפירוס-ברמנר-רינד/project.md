@@ -271,6 +271,199 @@ None whole. Epithets of BR1 kept: 18,2 ~ 16,15; 18,18, 20,28 = 16,21; 18,9 ~ 10,
 - In a ritual that plays on names, translate a place name that is an ordinary word: otherwise the text's own explanation of the name is lost.
 - A label with a bracket character must be compared by code point: U+2329 / U+232A turn into U+3008 / U+3009 when a tool normalizes the text.
 
+## BR4–BR7: the litany's table (translator 3; fixed before the first line of BR4, binding for BR5–BR7)
+§16.3 checked against the TLA's lemma ids and glosses at the first occurrences in BR4, completed from `freq` and a list of every violence word in BR4–BR7. One Hebrew per lemma id. **C** = changed
+against §16.3 (reason given); **N** = new. A noun and a verb of one Egyptian root get one Hebrew root wherever Hebrew has it, because the litany plays on it (25,5–25,9).
+
+**Falling, going, removing**
+| Egyptian (tla) | Hebrew | |
+|---|---|---|
+| ḫr (119610) / ḫr.ṱ; sḫr (142780) / sḫr.ṱ | `נפל`, imp. `נפול!`; stative `נפול אתה`; `הפיל`, `מופל אתה` | |
+| ḥmi̯ (105200); sḥmi̯ (140700) | `סר`, imp. `סור!`, stative `סר אתה`; with an object and sḥmi̯ `הסיר`, passive `הוסר`, `הוסרת` (`מוסר` reads as sbꜣ.yt's word) | ḥꜣ=k `אחורה!` |
+| ḫti̯ (854832); sḫtḫt (143240) | `הסתלק!`, `מסתלק אתה`; with an object and sḫtḫt `סילק` | |
+| ḫsf (854535); dr (180130); ḥri̯ (108340) | `הדף`; `הרחיק`; `רחוק` | dr and ḥri̯ share a root (older corpus) |
+| sbn / snb (131760); sjn "run" (128370); hꜣrp (99170); sḫd (143250) | `זחל`; `רץ`; `שקע`; `צלל` | |
+| nḥm (86430) | `נטל` (an enemy's power); `הציל` + m-ꜥ (23,16) | corpus |
+| stnm (148360) | `התעה` | **N** (BR1 tnm) |
+
+**Ceasing to be**
+| Egyptian (tla) | Hebrew | |
+|---|---|---|
+| tm / dm (854578) | `כלה`: imp. `כְּלֵה אפוא!`, pl. `כְּלוּ!`; `כָּלֶה אתה`, `כָּלִים אתם`; `תִּכְלֶה`; with an object `כילה` | dm.ṱ tm=k `כָּלֶה אתה, תִּכְלֶה` |
+| sḥtm (141190); ḥtm (111600) | `השמיד`; `הכחיד` | |
+| ski̯ (854552) | `אבד` / `איבד` | |
+| šp (153630) | `נספה` (`תיספה`) | **C** §16.3 had `אבד` for ski̯ and šp both; ski̯ keeps it (BR2, UN), so the dossier's `תאבד` goes |
+| šp "be blind" (153620) | `סומא`, pl. `סומים` | |
+| sksk (147010); wšr (854502); ꜣqꜣ (290) | `התפורר`; `יבש`; `אבד` | **N** (ꜣqꜣ, BR6: the older corpus's word; a synonym of ski̯) |
+| nn wn / nn wnn=k / nn ḫpr=tn | `לא יהיה` / `לא תהיה` / `לא תהיו` | prospective; wn and ḫpr are one Hebrew future (corpus): say so where both stand in one line (25,1) |
+
+**Cutting, striking**
+| Egyptian (tla) | Hebrew | |
+|---|---|---|
+| bḥn (56830); šꜥd (152600), noun šꜥd (152610) | `גדע`; `חתך`, `חיתוך` | |
+| ḥsq (110200); snj (854546); jw (21960) | `כרת`; `התיז`; `ניתק` | |
+| mds (78280); ds verb (180630); sjꜣt (127960) | `ערץ`; `דקר`; `קיצץ` | ds **N** |
+| wsḥ (49780); wsḥ (49010) | `שדף`; `גזם` | **C** two lemmas: 49780 (25,6) is "burn" in the TLA; `גזם` stays for 49010 "slaughter" (31,11) |
+| ḥwi̯ (854530); qnqn (161450); mḏd (78770) | `הכה`; `חבט`; `פגע ב־` | qnqn, mḏd **N** |
+| sswn (143890); sꜣw (126330); sd (150110) | `ריסק`; `ניפץ`; `שבר` | sꜣw, sd **N**: both `שבר` in the older corpus |
+| srq of a throat (139770); nkn (89330); sjꜣd (128640) | `שיסף`; `חבל`; `שיתק` | **N** |
+| ꜥd verb (41940) and noun (42040); njk (80270), noun (80280); sjkn (128600) | `שחט`, `שחיטה`; `ענש`, `בן־העונש`; `הוציא להורג` | the dossier's `הנענש` goes (BR1) |
+| sjn "crush" (128320); pgꜣs ḥr (62340) | `מחץ`; `ירק על` | |
+
+**Burning** (verb and noun by pairs)
+| Egyptian (tla) | Hebrew | |
+|---|---|---|
+| snwḫ(t) (136860); ss (143720) | `שרף`; `כילה באש` | |
+| wbd (45410), wbdy (45430) | `חרך`, `חריכה` | |
+| ntb (852755) | `צרב` | |
+| ꜣm(m) (128), ꜣmm (142); nb.t-ꜣmm | `כווה`, `כווייה`; `גבירת־הכווייה` | **C** §16.3 `להט`, which is hh's; NU1 17.119 has `נכווה` |
+| rkḥ (96440, 96450) | `הצית`, `הצתה` | |
+| nsr verb (88270), nsr.t (88300); nsr (88280) | `לִהֵב`, `להבה`; `להב` | verb **N** |
+| ḫnfy verb (854701), noun (118010) | `הוקיד`, `יקוד` | **N** |
+| hwt verb (854725), noun (97960) | `פיחם`, `פיחום` | **N** |
+| wps (45800), with the name Wps.t | `קלה` | **N**; Hebrew cannot keep the pun: a note |
+| psi̯ (62180); sti̯ (854553) | `בישל`; `ירה ב־` (fire) | **N** |
+| ḫ.t (113020); sḏ.t (150140); hh (99260); nbj.t (82650); wꜣwꜣ (42730); tkꜣ.w; bs (856590) | `אש`; `שלהבת`; `להט`; `דליקה`; `גחלת`; `אבוקה`; `לפיד` | |
+| ꜣfy.t (120) | `חמימות` | **N** |
+| ꜣḫ.t (223); wnm.yt (46800, 852396) | `הזוהרת`; `האוכלת` | with a suffix `הזוהרת שלה` |
+| wnm (46710); qq (162310); psḥ (62220); wšꜥ (50270) | `אכל`; `כרסם`; `נשך`; `לעס` | |
+
+**Binding, handing over**
+| Egyptian (tla) | Hebrew | |
+|---|---|---|
+| qꜣjs (159470); snḥ (137850); ntt (90670); ḫnj (118320) | `כפת`; `אסר`; `כבל`; `נעל` | ḫnj **N** (NU2, NU3) |
+| sjp n (854525); wḏ n (51970); wdi̯ sḏb=k (854503, 150450) | `מסר ל־`; `ציווה`; `הטיל תקלה` | sḏb `תקלה` (BR1): the dossier's `פורענות` goes (it is jy.t's) |
+| ḏbꜣ (854590); šrj (156670) | `חסם`; `סגר` | |
+
+**Rage, attack**
+| Egyptian (tla) | Hebrew | |
+|---|---|---|
+| ꜣ.t (5, 6) | `הסתערות` | "at the moment of her wish" (25,16) `ברגע` |
+| ꜣd (346) | `זעם` | BR1 7,18 |
+| dndn (180050, 180040) | `זעף` | **C** §16.3 gave `זעם` to ꜣd and dndn both; the dossier's `זעם` for dndn goes |
+| nšnj (88780); ḫꜥr; rdḥ (96540); wnwn (46490) | `רגז`, `רוגז`; `קצף`; `הבעית`; `התקדם נגד` | the last two **N** |
+| dbdb (858677) | `תקף` | AM |
+
+**Weapons and places**
+| Egyptian (tla) | Hebrew | |
+|---|---|---|
+| ds (180620); mꜥbꜣ (68700) n bjꜣ; mtꜣ (77400, verb 77380) | `סכין`; `רומח`, `רומח־המתכת`; `שיפוד`, `שיפד` | |
+| nm.t (84050); ḫb.t (115450), ḫb.tjw (115950); mn.t (69820) | `בית־המטבחיים`; `גרדום`, `אנשי־הגרדום`; `כור` | |
+
+**The enemy and his parts**
+| Egyptian (tla) | Hebrew | |
+|---|---|---|
+| ḫft (116800), ḫft-n-Rꜥ (853111); sbj (131530); ḫr.y (119960); ẖꜣk-jb (122640); kꜣṯy (163840) | `אויב`, `אויב־רַא`; `מורד`; `הנופל`; `נלוזי־הלב`; `אחרים` | |
+| ḏw-qd; hmhm.tj; nḥꜣ-ḥr; Wnwtj (47150); štꜣ (860769) | `רע־האופי`; `השואג`; `אֲיֹם־הפנים`; `הכובש`; `הצב`. Vocalize `רַע־האופי` (the Re trap). His fighter ꜥḥꜣ-ꜥ (851742) `הלוחם` (NU5) | |
+| ms.w-bdš.t (850485); wr.w-bdš (860843); smꜣy.t (134600) | `בני־העייפה` (plene, as NU1); `גדולי־העייפה`; `חבורה` | |
+| bꜣ; ẖꜣ.t; ꜣḫ; šw.t; rn; ḥkꜣ.w; ꜣḫ.w; ḥꜥ.w; ḏ.t (181350); jwf | `הבָּא שלך` ★ (pl. `הבָּאִים שלכם`); `גופה`; `האָח שלך` ★; `הצל שלך` (`צילך` reads "saved you"); `שם`; `קסמים`; `גבורות`; `גוף`; `גווייה`; `בשר` | the dossier's `פגר` goes |
+| ḫnt.j of a serpent (118790); ṯꜣs.t (176930); nḥb.t (86210); wsr.t (49650); jḥ.tj (111160); qs; ꜥ.t; šnb.t | `קדמת־הגוף`; `חוליות`; `צוואר`; `עורף`; `גרון`; `עצם`; `איבר`; `חזה` | |
+| jr.w (29610); ḫpr.w (116300) | `מראה`; `צורה` | |
+| bnbn (55770); tꜣtꜣ (855348); nhp (854520); jwr; ms | `הזדקר`; `הזדווג`; `בעילה`; `הרה`; `ילד` | |
+
+**Formulas and particles**
+| Egyptian | Hebrew |
+|---|---|
+| `mꜣꜥ-ḫrw X r Y sp 4` | `אמיתי קול X נגד Y – ארבע פעמים!`; smꜣꜥ-ḫrw (134670) `אימת את קול`; the noun (66740) `אמיתות־קול` |
+| `ḫr ḥr ḥr=k` | `נפול על פניך`; pl. `נפלו על פניכם` |
+| `dp=k` / `tp=k` (178970) | `תטעם` |
+| the particle `jr=k` / `jr=f` (28170) | `לך` after an imperative of going (`סור לך!`, `בוא לך`); else `אפוא` |
+| `jw=k ḫr.ṱ n X` | `נפול אתה בידי X`, of a fire `נפול אתה בשלהבת`; `ḫr=tn n` `תיפלו ב־` |
+| `ṯsi̯ tw jr=k` | `הרם את עצמך אפוא` |
+| `r` / `jw` of the enemy | `נגד`; of the fire that comes down `על` |
+| `m-ẖr.t-hrw n.t rꜥ-nb`; `rꜥ-nb` (93320) | `במשך כל יום ויום`; `בכל יום ויום` (the dossier's `יום יום` goes) |
+| `m mwt m ꜥnḫ` | `במתים ובחיים` |
+| `m s.t=sn nb m bw nb n.tj-jw=sn jm` | `בכל מקומותיהם, בכל מקום אשר הם שם` |
+| `sẖꜣ.w` (600375) of a figure / of a name | `מצויר` / `כתוב`; `mtn` (77560) `רשום` |
+| `mj.tt` (851472); `ꜥšꜣ sp-2`; `m wn-mꜣꜥ` (46200) | `כמו כן`; `הרבה, הרבה`; `באמת` |
+| mḏꜣ.t (78470, and in the titles) | `ספר` (§16.3's title; šfd is `מגילה`, BR2): the dossier's `מגילת הסרת` goes |
+| sb-n-sḏ.t (852379) / sb-n-ḫ.t (131461) | `שילוח־לשלהבת` (SS) / `שילוח־לאש`: the dossier's `קורבן־` goes ("what is sent to the fire"; ḥtp.w is `קורבנות`) |
+| jm.j-krjw=f (860765) | `אשר־במקדשו` (krjw is `מקדש` in the corpus, BR1): the dossier's `היכלו` goes |
+| ḥꜥꜥ (102120); ꜣw.t-jb (42) | `עליצה` (NU, BR1); `שמחת־לב` (NU1): the dossier's `צהלה`, `שמחה` go |
+
+**Only in BR5–BR7** (drafts: check at the first occurrence): ssf (144000) `הפך לאפר`; ḏꜣf (182120) `צלה`; pꜥ (59660) `זיק`; tꜣ.w (168950) `רתיחה`; ꜥḫm `כיבה`; sḥm (140710) `מעך`; sꜥm `גמע`; smꜣ `הרג`; ḫbꜣ (115490) `ניתץ`; ḫtm `חתם`;
+štb (158290) `סתם`; ḫnp `חטף`; šꜥd "slaughter" (152300) `טבח`; ds "flint" (180610) `צור`.
+
+## BR4 22,1–26,20 (the Book of Overthrowing Apophis: the ritual)
+
+### Scope
+115 labels, 3,209 words; no lacuna in the TLA's text, but many emendations of the scribe's slips. The title (22,1); six short spells, each with its act: spitting, the left foot, the spear, binding, the knife, fire (22,2–23,4);
+the directions, the hours, the storm (23,5–23,16); "the first book" (23,17–24,21); "the second house", to the whole band of rebels (24,21–25,18); the report "I have felled", god by god (25,18-19–26,2); the wax figures and the furnace (26,2–26,7);
+the shorter book for every day (26,7–26,11) and the book of the morning (26,11-12–26,20). Files: `annotated-BR4.rtl.md`, `translation--intro-BR4.rtl.md` (for the whole Apophis part), the built `translation-BR4.rtl.md`.
+
+### Sources consulted
+The base (AED-TEI) with its lemmas and glosses; the TLA's German (`tr`), read once a section's parse was made; the corpus through `lexmap`, `lex`, `grep`. The dossier's AP for 26,8–26,20. No commentary is in the folder and none is cited;
+the notes on ritual (execration figures, the two boats, Seth in the prow, the turtle, Horus of Letopolis) rest on common knowledge.
+
+### Decisions
+The words: the table above. Beyond it:
+- **Forms are kept apart**: stative `נפול אתה`, `סר אתה`; sḏm.n=f `הפלתי`, `הסירה היא`; sḏm=f of a running act `אוכלת היא`, of a wish or promise `תטעם`, `תסור`, `תִּכְלֶה`; sḏm.ḫr=f (23,5–23,15) an instruction, `תמחץ`, `תיתן`; infinitives of the rubrics as nouns, `יריקה עליו`, `נתינתו`; nn + sḏm=f `לא` + future.
+- **22,2 dp=k** "taste", with the TLA (UN1 34.3); it may be a spelling of a verb "spit" (the note).
+- **22,18–22,19** who "wounded himself" and "whose throat is cut": left open; the TLA thinks of Horus.
+- **šꜥd jrw m** (22,11, 22,12) `נעשה חיתוך ב־`, on the model of jri̯ ꜥd, not the TLA's "the sword did it".
+- **23,3 tm** opens the next clause (as in 23,4), against the TLA's "total evil". **23,6 smꜣꜥ-ḫrw** a verb without a subject: `תאמת`.
+- **23,13 rdi̯** stands alone and the TLA passes over it: `*נתינתו (אל האש)*`, after 23,12.
+- **ꜣḫ.t** `הזוהרת`, the Eye's name, also with a suffix (25,7, 25,9) and in 24,16, where the TLA starts a new sentence with it.
+- **25,16 ꜣ.t** `ברגע`, everywhere else `הסתערות`. **25,20 r sḫr.n=j**: r written for jw.
+- **25,14, 25,15, 25,22, 26,18 J** = Thoth, `תחות`: 25,22 calls him lord of Hermopolis.
+- **sẖꜣ.w** `מצויר` of a figure, `כתוב` of a name; 26,20 is left at `כתוב`.
+- **Lost puns, each in a note:** sꜣw "guard / smash" (24,5), ds "knife / to knife" (25,7), wps ~ Wps.t (25,9), mrw.t ~ Mr.t (25,16), šp "perish / blind" (26,11-12). sd ~ sḏ.t survives by chance (`שוברת` / `שלהבת`).
+- **The dossier's lines:** all 13 changed (marks in the הערות): the table (`זחל`, `חיתוך`, `זעף`, `תיספה`, `בית־המטבחיים`, `התיז`, `ניתק`, `הסתערות`, `להבה`, `תקלה`, `שילוח־ל־`, `בן־העונש`, `גופה`, `עליצה`, `שמחת־לב`), the names (`סופדת`, `תחות`), `מקדשו`, `ספר`,
+  `דרכיך`, `בדכדוך`, `יצעד`, `תביט`, `לוקח`, `חדי־הסכין`. The dossier's headings (26,11-12 "מגילת הסרת"), its list of fixed words and the notes built on `קורבן` (Lev 6:2) and `להט` (Ex 7:11) need the same revision; those two contacts are not repeated here.
+
+### Open decisions for the user
+None. Uncertain and starred: 23,10 and 26,4 ḫsꜣ.w (a plant), 23,13, 23,18, 26,8 "who comes out of not-knowing", 26,17.
+
+### Progress log
+- 2026-12-23: the table fixed first; then twelve saves, `fill` and `verify` after each; the first section re-read against the bracket, plene and table rules.
+- (a) a script matched every base word to the פירוק and every gloss to its line; a second script counted each table lemma in the base against its Hebrew in the line (111 lemmas), and the repeat signs (sp 2, sp 4): no repeat missing. Changed: 23,3, and four counts in the notes.
+- (b) `lexmap` / `grep` for every new word. Changed: krjw to `מקדש`, ḫni̯ to `נעל`, mr.t to `הכאב` (`מכאוב` is mn.t), `הוסר` for the passive of ḥmi̯.
+- (c) the built file read as one text. Changed: 22,18, 22,20, `תְּאַבֵּד`, `צוּוָה`; the names unvocalized after their first occurrence.
+- `build BR4`; `check_bible_quotes.py` clean on the three files; `verify BR4 --strict`: 4 problems, all gate false positives (below).
+
+### The text on its own terms
+- **The enemy was never made.** He has no arms, no legs (23,17), no moment of his own (26,13); he is sent back to Nun, not killed (26,8).
+- **Won, and to be won again**: "for ever and ever" stands beside "your binding is repeated" (24,4), "your place of yesterday" (26,13), "again – twice" (26,14).
+- **Speech is the weapon**: Isis repels with her utterance (23,19), Thoth with his magic (25,14); "this magic that comes out of my mouth" (24,18) uses the verb of the flame that comes out of the Eye (24,7-8).
+- **Command and report**: "Fall! … I have driven you back" (23,2). The spell says the end before the fight: Re "has come" ten times (22,2–22,4).
+- **The battle is a lawsuit**: "true of voice", testimony against the enemy (22,18, 22,23), Truth herself vindicated (25,18).
+- **A person is taken apart**: flesh from body, ba from shadow, then name and magic (24,3); the name locked, silenced, fallen, unknown (24,11-12–24,13). It is the reverse of what is done for Osiris.
+- **Not to be, in every negation of the language** (25,1, 25,12–25,13), just before the book of coming into being (BR5).
+- **Fire has as many verbs as Egyptian owns** (25,5–25,9), each with its noun; the goddess's name is her act (25,3, 25,9).
+- **Seth, the murderer of the Songs, fights for the sun** (23,21, 23,22).
+- **The storm is the serpent** (23,9–23,15): the rite ends "until the disk shines".
+- **The king's living enemies burn too**, with the names of father, mother and children (26,2–26,4); and the performer gains power against his superior (23,16).
+- **Magic and disgust together**: green ink on new papyrus, and a pot of urine (23,6, 23,10).
+
+### Key parallels
+Shared motifs, except the names.
+- 23,15 the sky clears and the serpent is beaten ↔ Job 26:13 `בְּרוּחוֹ שָׁמַיִם שִׁפְרָה; חֹלְלָה יָדוֹ נָחָשׁ בָּרִחַ`: the same two things in one breath.
+- 23,7 wax in the fire ↔ Ps 68:3 `כְּהִמֵּס דּוֹנַג מִפְּנֵי-אֵשׁ`: there a simile, here an act.
+- 26,3 the written curse, bound and thrown ↔ Jer 51:63. 26,2 father and mother in the curse ↔ Ps 109:14. 26,17 the name not remembered ↔ Jer 11:19, Ps 109:13. 24,3 ↔ Deut 25:19.
+- 25,1 "you are not, you shall not be" ↔ Obad 16 `וְהָיוּ כְּלוֹא הָיוּ`.
+- 22,5 the foot on the serpent ↔ Gen 3:15, and 23,17 the serpent without legs ↔ Gen 3:14 [divergence]. 26,16 "you shall not bear" ↔ Gen 1:22 [divergence].
+- 22,16 "they are not in peace" ↔ Isa 48:22. 22,18 "bound is he who bound" ↔ Jer 30:16.
+- [cognate]: `פַּרְעֹה` (22,2), `אֹן` (23,21), `פִי בֶסֶת` (25,23).
+
+### Lines shared with other texts
+The dossier's AP (26,8–26,20, revised). Inside the key: 22,9 ~ 22,10; 22,11 ~ 22,12; 24,20 ~ 26,4–26,5; the vindication formula (22,17, 23,2, 23,4, 23,5, 24,17, 25,18, 25,18-19); the report (25,18-19–26,2). NU1 17.6 `בני־העייפה`; SS 56 `שילוח־לשלהבת`.
+
+### Proposals for the shared renderings
+The whole table above. Also: swtwt (130890) `התהלך`; js.t (31120) `צוות`; mꜣꜥ (66510) `הפליג`, mꜣꜥ (66790) `משב נכון`; ꜥḥꜥ (40380) `צהריים`; ꜥnḫ.t (38780) `ארץ־החיים`; pẖr-šw.t (860585) `סיבוב־הצל`; ẖꜣ.tj (122690) `סערה`, šnꜥ (155760) `עבים`, dšr.t (180800) `אודם`; sšm (144990) `נוהל`;
+srḫ.y (139680) `מלשין`; mj-n.tj-r ḥꜣ.t (854116) `כאמור לפני כן`; r-ḏr-n-ḥr (860763) `כרצונה`; mn.w (70510) `חוט`, šn (155940) `חבל`; ḥr-sꜣ `אחרי ש־`; twr (854576) `מזוקק`; wsr.t (858850) `החסינה`; mꜣꜣ-Ḥr (860768) `חזות־חורוס`; nb.t-rkḥ (501036) `גבירת־ההצתה` (NU9).
+**Names:** Wps.t `וֶפְּסֶת`, Nsr.t `נֶסֶרֶת`, ꜣsby.t (279) `אַסְבִּית`, Mr.t (72050) `מֶרֶת`, Jwi̯=s-ꜥꜣ=s (23080) `אִיוּסְעָאס`, Ḫwꜣw (115120) `חוּאוּ`, Jn-ḥr.t-Šw (400804) `אוֹנוּרִיס־שׁוּ`, Ḥr-mr.tj (852442) `חורוס־שתי־העיניים`, Ḥr-mḫnt.j-jr.tj (852420) `חורוס־אשר־בראש־שתי־העיניים`, Ḥr-smꜣ-tꜣ.wj (858652) `חורוס־מאחד־שתי־הארצות`,
+Ḥr-wr (550351) `חורוס הגדול`, Mnḥ.w `הטבח`; places: Bꜣs.t `בָּאסְט`, Ḏd.t `גֶ׳דֶת`, Zmꜣ-Bḥd.t `סְמָא־בֶּחְדֶת`, Šdn.w `שֶׁדֶנוּ`, Šn.wt `שֶׁנוּת`, Ḫꜣ-dj `חָאדִי`, Jꜣ.t-pgꜣ `תֵּל־פֶּגָא`, ꜥnḫ-tꜣ.wj `עַנְח־תָּאוִי`.
+**For the finalization:** dndn is `זעם` in NU9 145.58, here `זעף` (which NU3 14 has for špt); sꜣw `ניפץ` here, `שבר` in AM, AN; mḏꜣ.t `ספר` here and in §16.3, `מגילה` in HC, UN, LR; mṯn `דרך` / wꜣ.t `אורח` hold.
+
+### Gate reports
+- 22,1, 25,21: `איפת־סות` trips the `איפה` gate, because the source writes Jpj-s,t.pl: license tla550406 / `Jpj-s,t`.
+- 23,16: `כל דבר רע` trips the Re trap: the line has no Rꜥ; `license_text` joins the edge word of 23,17 (…-Rꜥw). The joined edges should not feed the traps.
+- 25,15: `מוסר הוא אתכם` "he hands you over" trips the `מוסר` gate: license sjp (tla854525).
+
+### Lessons for the guidelines
+- In a litany, count lemmas by script, base against Hebrew, not only strings: it finds the one place where a verb slipped.
+- A Hebrew suffix can turn a fixed noun into another word (`צילך` → `מצילך` "saves you", `מוסר` "removed" / "instruction"): test a table's words with their suffixes and prepositions before fixing them.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 

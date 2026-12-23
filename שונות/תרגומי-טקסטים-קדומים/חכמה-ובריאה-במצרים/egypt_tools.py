@@ -736,7 +736,7 @@ def plain_src(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
-def license_text(key, lab):
+def license_text(key, lab, edges=True):
     r = row(key, lab)
     if not r:
         return ""
@@ -754,7 +754,7 @@ def license_text(key, lab):
         extra += " " + plain_src(rs[i - 1]["text"]).split()[-1] + t.split()[0]
     if i + 1 < len(rs) and plain_src(rs[i + 1]["text"]).split() and t.split():
         extra += " " + t.split()[-1] + plain_src(rs[i + 1]["text"]).split()[0]
-    return (t + extra + " | " + lems).lower()
+    return (t + (extra if edges else "") + " | " + lems).lower()
 
 
 # ---------------------------------------------------------------- annotated files
@@ -867,7 +867,7 @@ RESERVED = [
     (W + alt("השיג", "תשיג", "ישיג", "אשיג", "השיגו", "משיג") + E, r"pḥ", "השיג (נשג 'reach') only for pḥ 'reach' (MK E138, HC 29); it shares the letters of the reserved הִסִּיג"),
     (W + alt("אלמנה", "אלמנות", "אלמנת", "האלמנה", "אלמנתו") + E, r"ḫꜣr|ḫꜣrj|ḫꜣ\(rj\)|ḫꜣrt", "אַלְמָנָה only for ḫꜣr.t [equivalent Prov 23:10 (the emendation `גבול אלמנה`), Deut 24:19–21]"),
     (W + alt("יתום", "יתומים", "היתום", "יתומה", "יתומי") + E, r"\btfn|tfn,t|tfn\.t", "יָתוֹם only for the PT word tfn 'orphan' (Round 8 run 1; Ps 82:3); else never: nmḥ = דַּל (Late Egyptian 'poor man'; Prov 23:10 `יְתוֹמִים` in the apparatus)"),
-    (W + alt("איפה", "האיפה", "איפות", "איפת", "ואיפה") + E, r"jp,t|jp\.t|\bjpt|jp\b|jpy-s,t", "אֵיפָה only for jp.t (the oipe) [cognate: an Egyptian loanword, Deut 25:14–15, Lev 19:36, Prov 20:10]"),
+    (W + alt("איפה", "האיפה", "איפות", "איפת", "ואיפה") + E, r"jp,t|jp\.t|\bjpt|jp\b|jpy-s,t|jpj-s,t", "אֵיפָה only for jp.t (the oipe) [cognate: an Egyptian loanword, Deut 25:14–15, Lev 19:36, Prov 20:10]"),
     (W + alt("פלס", "הפלס", "פלסים") + E, r"jws|jwsw|jws,w|jwsꜣ", "פֶּלֶס only for jws(w) 'the hand-balance' [equivalent Prov 16:11, Isa 40:12]"),
     (W + alt("מאזנים", "מאזני", "המאזנים", "מאזניו", "מאזניים") + E, r"mḫꜣ|mḫꜣy|mḫꜣ,t|mḫꜣ\(y\)", "מֹאזְנַיִם only for mḫꜣ.t 'the balance' [equivalent Lev 19:36, Prov 16:11, 11:1]"),
     (W + alt("שחד", "השחד", "שוחד") + E, None, "שֹׁחַד never: fqꜣ 'reward' = שָׂכָר (Ex 23:8, Deut 16:19 in the apparatus)"),
@@ -875,7 +875,7 @@ RESERVED = [
     (W + alt("פסח", "הפסח", "פסחים", "פיסח") + E, r"qbqb", "פִּסֵּחַ only for qbqb 'lame' [equivalent Lev 21:18]"),
     (W + alt("גר", "הגר", "גרים", "לגר", "גרך") + E, None, "גֵּר never (Amenemope's stranger ḏrjḏrj = נָכְרִי; Deut 24:19 in the apparatus)"),
     (W + alt("גואל", "גאל", "גואלו", "גואלם", "הגואל", "גואלי", "גאלם") + E, None, "גֹּאֵל never (the wisdom corpus's reservation; Prov 23:11 in the apparatus)"),
-    (W + alt("מוסר", "המוסר", "מוסרי", "מוסרו") + E, r"sbꜣ|sbꜣ,yt|sbꜣyt|sbꜣ,y\(t\)|sbꜣ\.yt|sbꜣ,tj", "מוּסָר only for sbꜣ.yt [equivalent Prov 1:8, 23:12]"),
+    (W + alt("מוסר", "המוסר", "מוסרי", "מוסרו") + E, r"sbꜣ|sbꜣ,yt|sbꜣyt|sbꜣ,y\(t\)|sbꜣ\.yt|sbꜣ,tj|tla854525", "מוּסָר only for sbꜣ.yt [equivalent Prov 1:8, 23:12]"),
     (W + alt("שלושים", "שלשים", "שלישים", "השלושים", "השלשים") + E, r"\b30\b|mꜥbꜣ|mꜥbꜣ,yt", "שְׁלֹשִׁים only for the number 30 / the Thirty (Prov 22:20)"),
     (W + r"(?<!ל)" + alt("חם", "החם", "חמים", "החמים", "חמם") + E,  # (?<!ל): `לחם` "bread" (+ prefixes) is not the hot man (AM 5.5)
      r"šmm|šmw|\bšm\b|šmmt|srf|(?<![\w,.-])ḫm(?![\w,-])|-ḫm\b", "the hot man (and the place name Ḫm, Letopolis `חֶם`: BD): pꜣ šmm = הַחַם (always vocalized: Ham, Gen 9:18)"),
@@ -1037,8 +1037,8 @@ def fixed_lines():
     return out
 
 
-def lic(rx, key, lab):
-    return rx is None or re.search(rx, license_text(key, lab), re.I) is not None
+def lic(rx, key, lab, edges=True):
+    return rx is None or re.search(rx, license_text(key, lab, edges), re.I) is not None
 
 
 def check_line(key, lab, heb, body, fixed, out):
@@ -1074,7 +1074,7 @@ def check_line(key, lab, heb, body, fixed, out):
         rx, cond, why = t[:3]
         if len(t) > 3 and key not in t[3]:   # a trap scoped to a key set (Round 9 run 4)
             continue
-        if re.search(rx, hv) and lic(cond, key, lab):
+        if re.search(rx, hv) and lic(cond, key, lab, edges=False):   # a neighbour line's word sets no trap (BR4 23,16)
             out.append(f"UNVOCALIZED {key} {lab}: {why}\n    {heb}")
             bad += 1
     for ent in FORMULAS:
