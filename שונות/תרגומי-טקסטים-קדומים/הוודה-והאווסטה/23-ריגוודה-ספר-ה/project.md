@@ -559,5 +559,85 @@ against its own author's stanza in `tr`, Jamison's file or `gra`, every cross-re
 (2) *túj*: the split was not justified and is gone; drop it and `ולד (?)` from the Proposals. (3) *vŕ̥t* is `פלוגה` in 4.17.9a, 4.31.1c, 5.37.5b but `הגדודים (החוסמים)` in 7.98.4c (`גדוד` is *śárdha*'s): align 7.98.4c.
 (4) Collision to record: *mehánā* and *dhā́rā* (3.36.7d) `בזרם`. (5) `לחסות` in 2.34.14c and 5.17.5c has the same ambiguity as 5.38.3c: vocalize.
 
+## RV5.43–5.51 (part 6: the All-Gods; the hot pot 5.43, the enigma 5.44, the rock opened by speech 5.45, the wives of the gods 5.46, the riddles 5.47–48, the refrains and the *svastí* litany 5.51; translator 2, Round 11 run 1)
+
+### Scope
+RV 5.43–5.51, 346 pādas (65 + 60 + 44 + 32 + 28 + 20 + 20 + 21 + 56), all drafted, three passes, built.
+
+### Sources consulted
+Zurich text and morphology, Grassmann's dictionary. **All 346 lines were formed from the Sanskrit and saved before `tr` (Griffith, Geldner, Grassmann, Elizarenkova, Renou) and Jamison's commentary V.43–V.51 were opened.**
+50 lines were then revised. The comparison changed the sense in: 5.44.3d, 8b, 9c, 10a–b, 11b, 12a–b, 13a; 5.45.3d; 5.46.1c; 5.47.1b, 6c; 5.48.1c, 2a; 5.49.3a, 4b; 5.50.2b, 4a–b, 4d, 5de.
+Every quotation with an author's name was checked by script against that author in `tr`, Jamison's file or `gra`.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| copies | 5.43.15cd–16a, 17 = F21–F21d; 5.45.10a = 7.60.4b; 5.46.8c = 7.34.22b; 5.51.6a = 4.47.2a; 5.51.7b = 7.32.4b; 5.44.15d = 14d | character for character |
+| 5.43.11a (= 5.76.4c) | `אלינו, מן השמים, מן ההר הרם,` | first copy |
+| 5.43.4c | `הגבעול טוב־היד` | one clause (Renou); Geldner and Jamison's correction supply a priest: note |
+| 5.43.7 | the riddle kept: "whom" is named only in 7d | the pot is the son, the fire the lap |
+| 5.43.14d *vāsé* | `בבגד (?)` | clothing, dwelling or night-time: three commentators, three answers |
+| **5.44, the whole** | literal; italics and `(?)`; nothing solved in lines, headings, title or intro | Agni + Soma (Jamison), Indra (Geldner) only in the notes |
+| **5.44.10–13, names or words** | a word with a clear sense is **translated**, an opaque one is **transliterated** with `(?)` | see the next table |
+| 5.44.2a, 7c | the syntax left broken | the translators' smooth versions are in the notes |
+| 5.44.14–15 | `מי שער – … / אַגְנִי ער – …` | √*gr̥* perfect `ער` (7.5.1d); 14abc and 15abc differ in the subject only |
+| 5.45.1a *vidā́* | `תמצא` | the Pada text, Geldner; Jamison "with knowledge": note |
+| 5.45.3d | `המבקשים לזכות באדמה *מתכלים (?)*` | *bhū́ma* as object (Jamison), against Zurich's nominative |
+| 5.45.5b | `נניע הלאה את הפורענות` | *duchúnām inavāma* |
+| 5.45.7c, 8d | `בלכתה אל הסדר` / `בדרך הסדר` | *r̥táṃ yatī́* / *r̥tásya pathā́*: kept apart |
+| 5.45.11a | `במים, שמת, זוכת־האור` | "in the waters" can go with either word, as in the source |
+| 5.46.1c *āvŕ̥t* | `לא בפנייה שוב` | elsewhere `תור` (2.36.6c, 3.42.3c); here a turning back: recorded split |
+| 5.46.7b *tují* | `לדחיפה־קדימה (?)` | √*tuj* as settled; most: "offspring"; Renou: inspiration |
+| 5.46.8b | `אשת אִינְדְּרָה, אשת אַגְנִי, אשת האַשְׁוִינִים, המלכה` | as 2.32.8 |
+| 5.47.1–5 | feminines and epithets without a name | the solutions (Dawn, thought, paths, sun, fire) only in the notes |
+| 5.47.6c | `*למגע הפר (?)*` | genitive (Zurich, most); Jamison "the bulls", nominative plural |
+| 5.48.3b *ā́ jigharti* | `מזלף` the *vájra* | the verb as it is (Jamison); Geldner, Renou: "hurls, brandishes" |
+| 5.48.5b | `וַרוּנָה` | Geldner's emendation *áruṇo* rejected |
+| 5.49.1a *éṣe* | `אני ממהר` | as 5.41.7a (√*iṣ*), not Zurich's √*īṣ* |
+| 5.49.3a *adatrayā́* | `בלי מתנה (?)` | a hapax; "without a gift in return" (Geldner) is a gloss |
+| 5.50.1ab | `של האֵל המנהיג, כל / בן תמותה` | the delay of "mortal" is in the source |
+| **5.51.5d, 6d, 7d** | `אל המעדן.` | *abhí práyaḥ*; refrain, **proposed as a fixed string** |
+| **5.51.8cd, 9cd, 10cd** | `בוא, אַגְנִי, כמו אַטְרִי;` / `עלוז בסחוט!` | the §5.11 draft revised: *atrivát* is "like Atri", *suté* a locative; **proposed as fixed strings** |
+| 5.51.11–15 *svastí* | `שלום` seventeen times: subject/object `שלום`, dative `לשלום`, adverb `בשלום` (13d, 15a) | in its case |
+| 5.51.11b *anarváṇaḥ* | `שאין לה מתקיף` | said of Aditi, as 2.40.6c, 7.40.4c; Geldner and Renou: a plural |
+
+| 5.44 | Hebrew | Who reads otherwise |
+|---|---|---|
+| *kṣatrá manasá* (10a) | `השלטון *המחשבתי (?)*` | Griffith, Geldner, Renou: names |
+| *evāvadá*, *yajatá* (10b, 11b, 12a) | `האומר־כך`, `הראוי לזבח` | Griffith, Renou: names (Geldner: Yajata only) |
+| *viśvávāra*, *māyín* (11b) | `בעל כל המבחר`, `בעל־התחבולות` | Griffith, Geldner, Renou: names; both are settled epithets |
+| *sadāpr̥ṇá*, *śrutavíd*, *sutambhará* | `הנותן־תמיד`, `מוצא־הנשמע`, `נושא־הסחוט` | names in Griffith; Geldner and Renou: the last two |
+| *sádhri*, *avatsārá*, *bāhuvr̥ktá*, *tárya*, *kravaṇá* (9c) | `סַדְהְרִי`, `אַוַטְסָארָה`, `בָּאהוּוְרִקְטָה`, `טַרְיָה`, `קְרַוַנָה`, all `(?)` | Jamison translates all five |
+
+### Open decisions for the user
+- 5.44.10–13: if names are preferred throughout (Griffith, Geldner, Renou), nine more words (first four rows of the 5.44 table) are to be transliterated.
+- 5.48.1a: whose "own dear foundation" it is stays open.
+
+### The text on its own terms
+- A pot of hot milk on the fire is a son on his father's lap (5.43.7).
+- The most obscure hymn says of its subject: "as he is seen, so he is spoken of" (5.44.6a), and ends with a plain rule: the verses desire the one who is awake (5.44.14).
+- Rock opens to speech; the thought we make today is the one that opened the pen (5.45.1, 6).
+- The poet yokes himself, knowing, and does not ask to be unyoked (5.46.1).
+- Not knowing is said aloud, and the gift is still expected (5.48.5cd).
+- Peace is measured out, set down, walked in (5.51.11–15).
+
+### Key parallels
+Shared motifs of cultures that never met: the rock and speech, Num 20:8 (5.45.1a); the sun's horses, 2 Kgs 23:11 (5.45.9a); the waters that stand, Josh 3:16 (5.45.10d); wisdom loves those who rise early, Prov 8:17 (5.44.14a);
+the one who does not sleep, Ps 121:4 (5.44.15a); a child in the lap, Num 11:12 (5.43.7c); the rivers that run and the water that stays, Eccl 1:7 (5.47.5b); a garment from a mother, 1 Sam 2:19 (5.47.6b);
+God is great and we do not know, Job 36:26 (5.48.5c); "set peace", Num 6:26 (5.51.11c); peace for the road, Judg 18:6 (5.51.15a). Divergences: the horse without understanding, Ps 32:9 (5.46.1a);
+the queen of heaven, Jer 44:17 (5.46.7a); the pillars of heaven, Job 26:11 (5.45.2d).
+
+### Proposals for the shared renderings
+- **Formulas for §8:** 5.51.5d and 5.51.8cd (above); 5.43.11a for 5.76.4c.
+- **New words:** *tridhā́tuśr̥ṅga* `משולש־הקרניים`; *sādádyoni* `היושב־ברחם`; *āṇí* `פין`; *óman* `סעד`; *vapā́vant* `בעל־חֵלֶב`; √*(ś)cand* `זהר`; *jyeṣṭhátāti* `בכירות`; *áriṣṭagātu* `שנתיבו לא ניזוק`; *abhī́śu* `מושכה`;
+  *pravaṇá* `מדרון`; *yādŕ̥ś … tādŕ̥ś* `כפי ש … כזה`; *udáñcana* `דלי`; *nyòkas* `שוכן־מעון`; *hástayata* `מרוסנת־היד`; *saptā́śva* `בעל שבעת הסוסים`; *trā́man* `חילוץ`; *divikṣayá* `השוכן־בשמים`; *devápatnī* `שבעליהן אֵלִים`;
+  *pratiṣṭhā́* `בסיס`; *cáturanīka* `בעל ארבעת הפנים`; *puruṣatvátā* `אנושיות`; *purubhuj* `רב־הסעודה`; *sacathyà* `ליווי`; *patheṣṭhā́* `העומד־בדרך`; *ráthaspáti* `אדון־המרכבה`; *sárvagaṇa* `שכל להקתו עמו`; *sajū́s* `יחד עם`.
+- **Recorded splits:** *yamī́* `תאומה` / the name; *ádhi* √*i* `למד`; √*iṣ* `מתרענן` of rivers (5.49.4b) / `הזעיק`; √*pr̥kṣ* `מגע` / `הזין`; *āvŕ̥t* (above). **Collisions:** √*arthay* and √*r̥j* `כיוון`; *suśévya* and *suśéva* `חביב`; *táru* and *vanín* `עץ`.
+
+### Progress log
+- Drafted 5.43 → 5.51, own lines first. Pass (a): addresses and stray adjectives (5.43.2d, 5d; 5.51.14c). Pass (b), by script both ways. Pass (c): imperatives that read as a past vocalized (`הוֹבֵל`, `שְׁתֵה`, `הִתְעַנְּגוּ`), `נָשִׂים` "let us put" against "women".
+- Zurich slips corrected in the word notes: *gantu* (5.43.8b, 11b, 13b) and *mr̥janti* (14d) in number, *khā́doarṇāḥ* (5.45.2c), *sárasvatī* (5.46.2d), *iṣastútaḥ* (5.50.5d).
+- `verify RV5.43-51 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)
