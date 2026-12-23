@@ -242,3 +242,7 @@ Unvocalized here as in a line, but for the ★ words. Feminine and masculine cop
 *šulmu*'s); *egerrû* `קול־מקרה`; *bāštu* `הדר`, *dūtu* `און`; *šēdu* / *lamassu* `רוח־מגן` / `אֵלַת־מגן`; *šubarrû* `פטור`; *šēṭu*, *egû*, *ḫaṭû* as §2; *eʾiltu* `חוב`; *bulluṭu* `החיה`; *asû* / *asâtu* `רופא(ה)`; *šīmtu* `גורל`, *gišḫurru* / *uṣurtu*
 `צורה`; *markasu* `מוסרה` (Enūma eliš); *ḫamāmu* (of the *parṣu*) `אסף`; *abūbu* `מבול`; *kippatu* `חוג`; *ikkaru* `איכר`; *ṣerretu* `רסן`; *dadmū* `יישובים`; *baʾūlātu* `נתינים`; *apâtu* `הרבים`; *šārtu* / *šillatu*, *gullulu* `פשע`; the self-praise of a goddess in feminine.
 **Reserved, as §4**, and it will be tempting here: no `צדק`, `ישועה`, `מושיע`, `סלח`, `מזמור`, `תמים`, `כבוד`, `עולם`, `תורה`; *mīšaru* `מישרים`, *kittu* `אמת`; the healer Gula is `רופאה`, "her hands' work" is never `ברא`.
+
+### 7.4 Merged from the parts
+**UI-A (SI1–SI5, SI8), 2026-12-23.** The "Decisions" and "Proposals" of `6-נשיאת-יד-לאשתר/project.md` § UI-A are **accepted as written and bind** every later text: read both lists before drafting (light, epithets, the sufferer, the plea, the rite). The heads: *aḫulapki* `"רַב!" (מפיך)`,
+*aḫulap* + noun `"רַב!" על …`; *ilūtu* `אֵלוּת`, vocalized (ISL i2, vi and MD aligned the same day, from `אלוהות`); *šamāru* "extol" `העריץ`.

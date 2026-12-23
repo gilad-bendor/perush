@@ -243,7 +243,7 @@ for _f, _l in _ADD.items():
 for _k in [k for k in RESERVED_H if '(קדוש|' in k]:      # the cognate itself: *qadištu* (wisdom, everyday voices)
     RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš|qudduš|qašd|qadd?iš']   # and *quddušu* "holy" (SI2 28)
 # gates tested on eBL's normalized spelling (Round 12 run 5): the row (by a fragment of its regex), its further licences
-for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], }.items():
+for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], '(רחם|רחמים': [r'tayy[aā]r'], 'שוב' + E: [r'gur-gur']}.items():
     for _k in [k for k in RESERVED_H if _f in k]:
         RESERVED_H[_k] = RESERVED_H[_k] + _l
 for _k in [k for k in RESERVED_H if '(אוב|אובות' in k]:      # `כאוב` "in pain" is not כ + אוב
@@ -279,7 +279,7 @@ SU = ' '.join(c for c in EBL if c[0] == 'S' and c != 'SYG' and c != 'SYI')
 NEW = ' '.join(EBL)
 FORMULAS_S = [
     (SU, r'^en (?!e )', r'^קסם\.', 'the opening EN₂'),
-    (SU, r'^kainimma', r'^נוסח: נשיאת־יד', 'the rubric *ka-inim-ma šu-il₂-la₂*'),
+    (SU, r'^kainimma ?šu', r'^נוסח: נשיאת־יד', 'the rubric *ka-inim-ma šu-il₂-la₂*'),
     (SU, r'^(du|kid) ?\.?(du|kid) ?bi', r'^מעשהו:', 'the heading of the rite'),
     (NEW, r'anaku annanna mar annanna', r'אני, פלוני בן פלוני', 'the self-presentation 1'),
     (NEW, r'ša il[ui]?šu annanna,? ?(ša )?ištaršu annannitu', r'שאלו פלוני, (ש|ו)אלתו פלונית', 'the self-presentation 2'),
