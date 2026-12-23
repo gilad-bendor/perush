@@ -54,5 +54,80 @@ run 1 (2026-12-22 →), candidate `iran-india-04` of `../../translation-program.
 
 <!-- The translators insert their sections here, above "## Parallels index". -->
 
+## RV5.1–5.6 (part 1: Agni; the riddle of the hidden boy 5.2; the Āprī hymn 5.5; the refrain 5.6; translator 1, Round 11 run 1)
+
+### Scope
+RV 5.1–5.6, 272 pādas (48 + 49 + 48 + 44 + 33 + 50), all drafted, reviewed in three passes, built.
+
+### Sources consulted
+Zurich text and morphology (VedaWeb); Grassmann and MW per word; after drafting: `tr` (Griffith, Geldner, Renou;
+Grassmann's verse and Elizarenkova only for 5.1) and Jamison's commentary V.1–V.6. Every quoted rank-3 wording was checked by script against `tr` / the file.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 5.6.1–10e (refrain) | `רענון למשבחים הבא!` | the §5.11 draft confirmed: word order of the source, one line, no added word; **fixed string** |
+| 5.6.7a = 5.10.5a; 5.2.11b = 5.29.15d | `השלהבות ההן שלך, אַגְנִי,` ; `כמו מרכבה, חכם, טוב־מלאכה, חישלתי.` | first copies for translators 2 and 4 |
+| 5.2, the riddle | no name before 5.2.7 in the lines; who the mothers and the boy are only in the notes | fire in the kindling wood / the sun carried by Night (Thieme) |
+| 5.2.1c *ná minát* | `את פניו, שאינם מפרים (תקנות), האנשים / לפניהם רואים` | the negation goes with the participle (Thieme, Jamison; position), so the people *do* see him; against Geldner and Renou |
+| 5.2.2b *péṣī*, *máhiṣī* | `אומנת (?)`, `המלכה־הָרָאשִׁית` | Grassmann, Jamison (wet nurse < *páyas*); the reserved-word gate reads `ראשית`: licensed in the entry, always vocalized |
+| 5.2.4b *ná* | "not" (`(ואת) העדר, יחד, לא מתנאה הרבה`) | Geldner, Renou, Jamison; "like a herd" (Griffith) in the note |
+| 5.2.4d *páliknīr íd yuvatáyo bhavanti* | `אפורות, אכן, צעירות נעשות` | ambiguous in the source (gray → young or young → gray); the Hebrew keeps both |
+| 5.2.5a *yavanta* | past `הסירו` | Zurich injunctive, Geldner, Renou; Jamison: subjunctive |
+| 5.2.7a *śúnaś cic chépam* | `אף את שׁוּנַהְשֵׁפָּה הכפות מן האלף` | the Hebrew of AB 7.17.1k; *yū́pa* `עמוד הזבח`, √*śam* `טרח` |
+| 5.3.1–3 | `אתה וַרוּנָה` … `אתה מִיטְרָה נהיה` | as 2.1.3–4; no "like" |
+| 5.3.2c *mitrá* | `רֵעַ` (name licence), the pun with Mitra in the note | |
+| 5.3.3a *marjayanta* | transitive `ממרקים (אותך)` | Jamison's new reading; 7.39.3b stays reflexive |
+| 5.3.5d, 6 √*van* + a person | `יזכה נגד` | Book 2 (2.25.1a) |
+| 5.3.7, 5.3.12 *ā́gas*, *énas* | `אשמה`, `עוון`; *avāci* `נאמרה` | what others bring on the poet (Jamison), not an act he owns |
+| 5.4.1c, 5.2.11d √*ji* + booty | `זכה ב־` (a battle or an enemy: `ניצח`) | "win the prize"; `ננצח פרס` is not Hebrew |
+| 5.4.6a *hí* + imperative | `הרי` | the ground for the next imperative (Brereton, in Jamison) |
+| 5.4.10 *prajā́bhir … amr̥tatvám* | `בצאצאים, אַגְנִי, אלמוות אשיג נא!` | AB 7.13.4 says the same in prose |
+| 5.5 | the Hebrew of 7.2 / 2.3 / 3.4 for every shared word; *mahī́* `הגדולה` | the third goddess: Bhāratī in the other three; Geldner and Renou print a name, Mahī |
+| 5.6.10a *ajuryamur* | `הבלתי־מזדקן (?), ריסנו (?)` | haplology *ajuryáṃ yamuḥ* (Bloomfield, Geldner, Renou, Jamison) |
+
+### Open decisions for the user
+- 5.4.10a *kīrín* `מזמר` follows Grassmann and Book 7 (*kīrí*, 7.97.10); recent scholars read "poor, humble". A change would touch every *kīrí* line.
+- *aratí* `סוכן` (Books 7, 2) reads oddly at 5.2.1d, where Thieme and Jamison have "spoked wheel".
+
+### Progress log
+- Drafted 5.1 → 5.6. Pass (a): 5.1.7ab (`אֶל … מתפללים`), 5.6.5d (an added pronoun removed), 5.1.8a.
+  Pass (b), by script both ways: √*ji* + booty; new words checked against all Rigveda files. Pass (c): the intros of 5.1, 5.2,
+  5.4, 5.6 cut back to what the lines say.
+- `verify RV5.1-6 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- The fire wakes *before* Dawn, to meet her (5.1.1); the hymn then climbs by catchwords from stanza to stanza and ends with the sun as an ornament in the sky (5.1.12).
+- A god can be sucked, groomed, taxed and housed: Agni is a foal of two mothers, a race-horse rubbed with ghee, a king who gets tribute, a guest (5.1.3–10).
+- A riddle may stay a riddle: 5.2 withholds the god's name for six stanzas, and one line can be read both ways (5.2.4d).
+- The man bound for sacrifice is a precedent one can plead: "you freed even Śunaḥśepa; so free us" (5.2.7).
+- One god bears the other gods' names, and that is his praise (5.3.1–3). The priest is the fire's father and its son (5.3.9).
+- Evil speech is a thing: it can be brought, killed, and set back on its speaker (5.3.7; 5.2.6d).
+- Immortality for a mortal is children (5.4.10). Rescue is a crossing by boat (5.4.9).
+- The Āprī hymn calls the post "lord of the wood" and never mentions the death (5.5.10).
+
+### Key parallels
+Shared motifs of cultures that never met, never sources: the hidden child, Exod 2:2 (and the Sargon legend I.5); the bound man, Gen 22:9;
+the loosened bonds, Ps 116:16; the horns, Deut 33:17; evil returned to its doer, Ps 7:17; the crossing of the waters, Isa 43:2;
+offspring as survival, 2 Sam 18:18, against Gen 3:22; the gates addressed, Ps 24:7; the secret divine name, Judg 13:18; the god who eats, Ps 50:13.
+
+### Proposals for the shared renderings
+- **Refrain (F18 is free):** `isam stotrbhya a bhara` → `רענון למשבחים הבא` (5.6.1–10e).
+- **Names (by hand, no row needed):** Gaviṣṭhira `גַוִישְׁתִירָה` (5.1.12c); Atri confirmed, *atrivát* `כמו אַטְרִי` (5.4.9c).
+- **New words:** *puruniṣṭhá* `בולט־בין־רבים`; *mārjālyà* `הראוי־למירוק`; *bhándiṣṭha* `המזהיר ביותר`; *bhānumánt* `בעל־הזיו`; *péṣī* `אומנת (?)`;
+  *máhiṣī* `המלכה־הָרָאשִׁית`; *maryaká* `הבחור הקטן`; *vás* / *vasatí* `מקום־הלינה`; *níndya* `ראוי־לגינוי`; √*nikṣ* `חורר`; *svāná* `רעש`;
+  *paribā́dh* `הלוחצת־מסביב`; *svàrvant* `בעל־האור`; *tuvigrī́va* `עצום־הצוואר`; *aśatrú* `בלי אויב`; *barhíṣmant* `בעל־מצע־העשב`; *vipŕ̥kvat* `בלתי־מעורב (?)`;
+  *anukthá* `חסר־האמירה`; *dvayá* `כפילות`; *saṃsthá* `מקום־היקוות`; *ájñātaketa* `שכוונתו לא ניכרת`; *tvadrík* `פונה אליך`; *pr̥tsutí* `התגרות־המאבק`;
+  *sugārhapatyá* `של אדנות־בית טובה`; *mádhuhastya* `שדבש בידו`; *vayovŕ̥dh* `מגדיל־המרץ`; *raghudrú* `קל־הריצה`; *pánīyas* `מעורר־ההתפעלות יותר`;
+  *āśváśvya* `שפע־הסוסים־המהירים`; √*yam* "guide a horse" `ריסן` (as Book 4).
+- **Recorded splits:** √*aj* `נהג` of driving a herd (5.2.5d, 12b) / `גירש` "drive out"; √*ji* `ניצח` / `זכה ב־`; √*śās* with *ánu* `הדריך` (4.2.12a) /
+  `כוון`; *marjayanta* transitive / reflexive (7.39.3b). **Recorded collisions:** √*śrī* and √*pr̥c* `ערבב`; *prá* √*as* and √*ric* `עודף`;
+  *pátvan* `מעופפות` beside *pátman* `מעוף` (one root).
+- **§5.11, revised row:** `המלכה־הראשית` must be written `המלכה־הָרָאשִׁית`; the `ראשית` gate could exempt it.
+
+### Lessons for the guidelines
+- Where the source line is truly ambiguous, look first for a Hebrew word order that is ambiguous too (5.2.4d), before choosing and footnoting.
+- A script that vocalizes names must not take the preposition for a prefix (`ממנו` became `ממָנוּ`): exclude it.
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)

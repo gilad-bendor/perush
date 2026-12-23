@@ -560,7 +560,7 @@ first copy fixes the string (read the Sanskrit and the morphology first), and ev
 | 5.85, the hymn to Varuṇa | Book 7's Varuṇa words | *ā́gas* `אשמה`, √*śrath* `התיר` (4d, 7d, and *śithirá* 8c: one root three times – keep it visible), *vratá* `תקנה`, *māyā́* `תחבולה`, *mā́na* the measuring instrument (5c–d √*mā* `מדד`: Isa 40:12, Job 38:5 only in the apparatus), *kitavá* `המהמר` (RV 10.34), *aryamyà* / *mitryà* the guilt toward a companion or an ally (`gra`). **No confession and no forgiveness** (§7.4): the survey's "a confession" is the plan's word, not the hymn's |
 | 5.78.5–9, the tree and the birth | – | ví √*hā* middle "gape, open" (`נפער`, BAU 5.10), *yóni* `רחם`, *sū́ṣyantī* "about to give birth", *vánaspáti* `אדון־היער`, *jarā́yu* `שליה`, *gárbha* `עובר`, √*ej* (AB / ISA `רטט`; BAU 6.4.23 translated 5.78.7–8 first – copy it where the words agree), *jīvá* `חי` (gated) – translator 9/10 |
 | 5.83, Parjanya | 7.101–102's words | *rétas* `זרע` (gated), *óṣadhi* `צמח`, *kóśa* `חבית`, √*stan* `רעם`, *duṣkŕ̥t* `עושה־הרע`; the bull, the whip and the wet-nurse of the plants are the storm: leave them as images – translator 10 |
-| *kumārá*, *yuvatí*, *máhiṣī* (5.2.1–2) | `נער`, `צעירה`, `המלכה־הראשית` (?) | the riddle of the hidden boy: keep it a riddle; who the mothers are goes to the note (*péṣī*: `gra`, Jamison). 5.2.7 has the name Śunaḥśepa in tmesis (*śúnaś cic chépaṃ*): `שׁוּנַהְשֵׁפָּה` by hand, as AB 7 – translator 1 |
+| *kumārá*, *yuvatí*, *máhiṣī* (5.2.1–2) | `נער`, `צעירה`, `המלכה־הָרָאשִׁית` (always vocalized; `[היתר שער: הראשית – …]` at the line) | the riddle of the hidden boy: keep it a riddle; who the mothers are goes to the note (*péṣī*: `gra`, Jamison). 5.2.7 has the name Śunaḥśepa in tmesis (*śúnaś cic chépaṃ*): `שׁוּנַהְשֵׁפָּה` by hand, as AB 7 – translator 1 |
 | 5.44, the enigma hymn | – | even the editors give it up in places: a plain, literal Hebrew with `(?)` and italics; never smooth it – translator 6 |
 
 ## 6. (reserved for the LXX layer – not applicable: no Greek)
@@ -625,6 +625,7 @@ where the fire-offering is near.
 | F16d | `dhiya syama rathyah sadasah` | `בהגות נהיה נא רוכבי־מרכבה זוכי־תמיד` | pāda d; also RV 4.56.4d |
 | F17 | `vayav a candrena rathena` | `רוח הנה במרכבה הבהירה` | RV 4.48.1c, 2c, 3c, 4c (the Vāyu refrain, pāda c; translator 6) |
 | F17b | `yahi sutasya pitaye` | `בוא לשתיית הסחוט` | RV 4.48.1d, 2d, 3d, 4d (pāda d) |
+| F18 | `isam stotrbhya a bhara` | `רענון למשבחים הבא` | RV 5.6.1e–10e (the refrain "bring refreshment to the praisers"; Round 11 run 1, translator 1) |
 
 
 ## 9. Repeated lines and the dossier
@@ -1196,3 +1197,10 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - *śarīra*: one spelling `גוויה` (`גווייה` in BAU before: 44 lines, 23 of them in 3.7–9). *xšaēta* `המאיר`: VD2.20, 21 (the Avestan corpus's word).
 
 **Kept (recorded):** *setu* by sense: `גשר` one crosses (KU1 3.2a, MUU 2.2.10c, SVU 6.19b) / `סכר` that holds apart (RV 7.65.3a, BAU 4.4.22k); *kha* `פתח` / `חלל` (the element); *abhi-√man* `התנכל` (BAU 1.2.5a, the plan) / `התעלל` (AB7 28.1a, the deed); the pairs that all four Books of the Rigveda share: *ūrvá* / *vrajá*, *yajatá* / *yájatra*, √*naś* / √*aś*, *abjā́* / *r̥tajā́*, *ī́vant*. The Avestan / Vedic pairs: `../האווסטה/renderings.md` §12.
+
+### 11.56 RV 5.1–5.6 (Book 5, translator 1 = part 1; merged 2026-12-23)
+- **F18 fixed** (§8): `רענון למשבחים הבא!`. First copies: 5.6.7a = 5.10.5a `השלהבות ההן שלך, אַגְנִי,`; 5.2.11b = 5.29.15d `כמו מרכבה, חכם, טוב־מלאכה, חישלתי.`
+- Atri `אַטְרִי`, *atrivát* `כמו אַטְרִי`; Gaviṣṭhira `גַוִישְׁתִירָה`. 5.3.1–3: the identifications as 2.1.3–4 (`אתה וַרוּנָה` …). 5.2: the riddle's names only in the notes; *yū́pa* `עמוד הזבח`, Śunaḥśepa as AB 7.17.
+- √*ji*: an enemy, a battle `ניצח` / a prize, booty `זכה ב־`; √*aj* `נהג` (a herd) / `גירש`; √*van* against a person `זכה נגד`; *hí* + imperative `הרי`; *ā́gas* `אשמה`, *énas* `עוון`.
+- New: *puruniṣṭhá* `בולט־בין־רבים`; *mārjālyà* `הראוי־למירוק`; *bhándiṣṭha* `המזהיר ביותר`; *bhānumánt* `בעל־הזיו`; *péṣī* `אומנת (?)`; *máhiṣī* `המלכה־הָרָאשִׁית`; *vás* / *vasatí* `מקום־הלינה`; *níndya* `ראוי־לגינוי`; √*nikṣ* `חורר`; *svāná* `רעש`; *paribā́dh* `הלוחצת־מסביב`; *svàrvant* `בעל־האור`; *tuvigrī́va* `עצום־הצוואר`; *aśatrú* `בלי אויב`; *barhíṣmant* `בעל־מצע־העשב`; *anukthá* `חסר־האמירה`; *dvayá* `כפילות`; *pr̥tsutí* `התגרות־המאבק`; *mádhuhastya* `שדבש בידו`; *vayovŕ̥dh* `מגדיל־המרץ`; *raghudrú* `קל־הריצה`; *pánīyas* `מעורר־ההתפעלות יותר`; *āśváśvya* `שפע־הסוסים־המהירים`.
+- Recorded: √*śrī* / √*pr̥c* `ערבב`; *prá* √*as* / √*ric* `עודף`; *marjayanta* transitive / reflexive (7.39.3b). Open: *kīrín* / *kīrí* `מזמר` ("poor, humble" in recent scholars); *aratí* `סוכן` at 5.2.1d.
