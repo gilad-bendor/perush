@@ -1,0 +1,163 @@
+# The Testament of Ḫattušili I (CTH 6): the Hittite column of the bilingual KUB 1.16 + KUB 40.65 (a single manuscript), from TLHdig 0.3 (Round 12 run 3, 2026-12-23).
+# One tablet only, so nothing is taken from a duplicate: every [ ] is a loss of the tablet, and what stands inside it is TLHdig's restoration.
+# The Akkadian version stands on the same tablet (cols. I and IV): the column `akk` names its line beside each Hittite line – line by line where both columns run together (§§1–6, 21–22), else by content.
+# §§: the tablet's rulings (22), as the editions count them; §23 is the colophon, written in Akkadian only.
+label	sec	ms	ms_lines	text	witnesses	note	akk
+1.1	1	KUB 40.65+	{2} Vs. II 1	L[UGAL GAL] ta-ba-ar-na pa-a[n-ga-u-i			KUB 40.65+:{2} Vs. I 1
+1.2	1	KUB 40.65+	{2} Vs. II 2	me-⸢mi⸣-i[š-t]a ka-a-ša ar-[ma-ni-ia-aḫ-ḫa-at			KUB 40.65+:{2} Vs. I 2
+1.3	1	KUB 40.65+	{2} Vs. II 3	la-ba-ar-na-an te-nu-un [			KUB 40.65+:{2} Vs. I 3
+1.4	1	KUB 40.65+	{2} Vs. II 4	DUMU-la-ma-an ḫal-zi-iḫ-ḫu-un [			KUB 40.65+:{2} Vs. I 4
+1.5	1	KUB 40.65+	{2} Vs. II 5	nu-uš-ši a-ap-pa-an ḫu-wa-⸢iš⸣-k[i-nu-un			KUB 40.65+:{2} Vs. I 5
+1.6	1	KUB 40.65+	{2} Vs. II 6	Ú-UL iš-ḫa-aḫ-ru-wa-at-ta-at ⸢Ú⸣-[UL-aš			KUB 40.65+:{2} Vs. I 6
+1.7	1	KUB 40.65+	{2} Vs. II 7	e-⸢ku⸣-na-ša-aš na-aš Ú-UL g[e-en-zu-wa-la-aš]			KUB 40.65+:{2} Vs. I 7
+2.1	2	KUB 40.65+	{2} Vs. II 8	LUGAL-ša-an e-ep-pu-un na-an-za-ká[n			KUB 40.65+:{2} Vs. I 8
+2.2	2	KUB 40.65+	{2} Vs. II 9	nu ku-it nam-ma-az DUMU.NIN-TI-ŠU [			KUB 40.65+:{2} Vs. I 9
+2.3	2	KUB 40.65+	{2} Vs. II 10	Ú-UL da-a-aš nu an-na-aš-ša-aš ⸢MUŠ⸣-[aš			KUB 40.65+:{2} Vs. I 10
+2.4	2	KUB 40.65+	{2} Vs. II 11	nu-uš-ši ŠEŠ{MEŠ}-uš NIN₉{MEŠ}-uš u[d-da-a-ar			KUB 40.65+:{2} Vs. I 11
+2.5	2	KUB 40.65+	{2} Vs. II 12	ud-da-a-ar iš-ta-ma-aš-⸢ke⸣-e[t			KUB 40.65+:{2} Vs. I 12
+2.6	2	KUB 40.65+	{2} Vs. II 13	[ ]			KUB 40.65+:{2} Vs. I 13
+3.1	3	KUB 40.65+	{2} Vs. II 14	da-a-la Ú-UL DUMU-IA a-p[a-a-aš			KUB 40.65+:{2} Vs. I 14
+3.2	3	KUB 40.65+	{2} Vs. II 15	ḫu-iš-wa-an-ti-wa-mu-kán {G[U₄}AMAR-un			KUB 40.65+:{2} Vs. I 15
+3.3	3	KUB 40.65+	{2} Vs. II 16	ku-e-ti ⸢LUGAL⸣-ša-an i-da-a-lu [			KUB 40.65+:{2} Vs. I 16
+3.4	3	KUB 40.65+	{2} Vs. II 17	na-an ⸢pa⸣-ra-a aš-šu-ú-i ḫu-[it-ti-ia-an-ni-eš-ke-nu-un			KUB 40.65+:{2} Vs. I 17
+3.5	3	KUB 40.65+	{2} Vs. II 18	LUGAL-aš ge-en-zu-wa-et m[a-aḫ-ḫa-na-aš			KUB 40.65+:{2} Vs. I 18
+3.6	3	KUB 40.65+	{2} Vs. II 19	{URU}KÙ.BABBAR-ši ge-⸢en-zu⸣ ḫ[ar-zi]			KUB 40.65+:{2} Vs. I 19
+4.1	4	KUB 40.65+	{2} Vs. II 20	[a]n-na-aš-ši-iš MUŠ-aš nu ú-e[z-zi			KUB 40.65+:{2} Vs. I 20
+4.2	4	KUB 40.65+	{2} Vs. II 21	[u]d-da-a-ar iš-ta-ma-aš-k[e-u-an da-a-i			KUB 40.65+:{2} Vs. I 21
+4.3	4	KUB 40.65+	{2} Vs. II 22	[ka]t-ta!-wa-a-tar ša-an-ḫi-eš-ke-[u-an da-a-i			KUB 40.65+:{2} Vs. I 22
+4.4	4	KUB 40.65+	{2} Vs. II 23	L[UG]AL-ša-an ku-i-e-eš ki-ia-an-[ta			KUB 40.65+:{2} Vs. I 23
+4.5	4	KUB 40.65+	{2} Vs. II 24	n[u-š]a-pa ú-ez-zi zi-in-[na-i			KUB 40.65+:{2} Vs. I 24
+4.6	4	KUB 40.65+	{2} Vs. II 25	i-⸢iš⸣-šu-wa-an da-a-i nu [			KUB 40.65+:{2} Vs. I 25
+5.1	5	KUB 40.65+	{2} Vs. II 26	nu ú-ez-zi DUMU{MEŠ} {URU}KÙ.BABBAR-TI ku-[i-e-eš-ma			KUB 40.65+:{2} Vs. I 26
+5.2	5	KUB 40.65+	{2} Vs. II 27	ku-⸢e⸣-el-la GU₄-uš UDU-uš ú-[wa-te-ez-zi			KUB 40.65+:{2} Vs. I 27
+5.3	5	KUB 40.65+	{2} Vs. II 28	{LÚ.MEŠ}[K]ÚR-uš-mu-uš ma-a-la-at-[ti ḫar-k]u-u[n ḫar-ku-u]n			KUB 40.65+:{2} Vs. I 28
+5.4	5	KUB 40.65+	{2} Vs. II 29	nu le-e ú-ez-zi ap-p[é-ez-zi-ia]-an [			KUB 40.65+:{2} Vs. I 29
+6.1	6	KUB 40.65+	{2} Vs. II 30	ki-nu-na le-e le-e [ ] ⸢kar⸣-ši k[at-ta			KUB 40.65+:{2} Vs. I 30
+6.2	6	KUB 40.65+	{2} Vs. II 31	DUMU-mi la-ba-ar-ni [É-e]r pé-eḫ-ḫu-[un A.ŠÀ{ḪI.A}-še me-e]k-ki			KUB 40.65+:{2} Vs. I 31
+6.3	6	KUB 40.65+	{2} Vs. II 32	pé-⸢eḫ⸣-ḫu-un GU₄{ḪI.A}-še me-e[k-k]i pé-eḫ-ḫu-u[n UDU{ḪI.A}-še me-ek-k]i pé-eḫ-ḫu-un			KUB 40.65+:{2} Vs. I 32
+6.4	6	KUB 40.65+	{2} Vs. II 33	nu az-zi-ik-ke-ed-du [a]k-ku-u[š-ke-e]d-d[u			KUB 40.65+:{2} Vs. I 33
+6.5	6	KUB 40.65+	{2} Vs. II 34	na-aš-ta ša-ra-a ú-⸢iš-ke⸣-[e]t-ta-ru ma-a-a[n-ma-aš pu-ug-ga-a]n-za			KUB 40.65+:{2} Vs. I 34
+6.6	6	KUB 40.65+	{2} Vs. II 35	ti-i-e-ez-zi na-aš-ma ku-uš-⸢du⸣-[wa-a-t]a ku-it-k[i na-aš-ma ḫar-nam]-ma ku-it-ki			KUB 40.65+:{2} Vs. I 35
+6.7	6	KUB 40.65+	{2} Vs. II 36	na-aš-kán ša-ra-a le-e ú-i[š-k]e-et-ta n[a-aš É-ri-iš-ši e-eš]-du			KUB 40.65+:{2} Vs. I 36
+7.1	7	KUB 40.65+	{2} Vs. II 37	[k]a-a-aš-ma {m}mu-ur-ši-li-iš DUMU-I[A nu-z]a a-p[u-u-un			KUB 40.65+:{2} Vs. I 37
+7.2	7	KUB 40.65+	{2} Vs. II 38	[nu-u]š-ša-an a-pu-u-un a-še-eš-te!-e[n ]x[ -z]a pé-ia-an-pát			KUB 40.65+:{2} Vs. I 38
+7.3	7	KUB 40.65+	{2} Vs. II 39	[DINGIR-LI]M-iš UR.MAḪ-aš pé-di UR.[MAḪ-an-pát			KUB 40.65+:{2} Vs. I 39
+7.4	7	KUB 40.65+	{2} Vs. II 40	[me-ḫ]u-ni A-WA-AT KARAŠ pa-[iz-z]i n[a-aš-ma		
+7.5	7	KUB 40.65+	{2} Vs. II 41	[DUGUD-eš-k]et₉-ta-ri ARAD{MEŠ}-IA Ù {LÚ.MEŠ}GAL.GAL-[IA e]-eš-te-en		
+8.1	8	KUB 40.65+	{2} Vs. II 42	[ma-a-an M]U 3{KAM} na-aš la-aḫ-ḫa pa-id-du ki-n[u-na-an		
+8.2	8	KUB 40.65+	{2} Vs. II 43	[i-i]š-ša-aḫ-ḫi ma-a-an na-a-ú-i ⸢ki-nu⸣-[n]a x[ ]x[ ]x(-)ta-aš-ša-an		
+8.3	8	KUB 40.65+	{2} Vs. II 44	[ ]x NUMUN {D}UTU-ŠI!-KU-NU na-an-za-an ⸢UR⸣.SA[G-in LUGAL-un š]a-al-la-nu-ut-te-en		
+8.4	8	KUB 40.65+	{2} Vs. II 45	[DUMU-an ták-k]u la-aḫ-ḫa-ma pé-e-ḫu-te-et-⸢te⸣-n[i na-an SIG₅-in] EGIR-pa ú-wa-te-tén		
+8.5	8	KUB 40.65+	{2} Vs. II 46	[nu-uš-ma-aš] ú-e-et-na-aš ma-a-an pa-an-ku-ur-še-me-e[t 1-EN] ⸢e⸣-eš-du		
+8.6	8	KUB 40.65+	{2} Vs. II 47	[ n]u-wa-an e-eš-du ši-i-e-el ARAD{MEŠ}-ŠU [ŠA 1 AM]A ḫa-aš-ša-an-te-eš		
+9.1	9	KUB 40.65+	{2} Vs. II 48	[nu-uš-ma-aš] 1-EN {UZU}NÍG.GIG 1-EN {UZU}ḫa-aḫ-ri-iš 1-EN [{UZU}GEŠTU-š]a ḫa-an-⸢ta⸣-an-te-eš		
+9.2	9	KUB 40.65+	{2} Vs. II 49	[le-e-ma] šar-ka-li-ia-tu-ma-ri le-e ku-i[š-k]i [ku]-⸢ru⸣-ur na-aš-ta ut-tar		
+9.3	9	KUB 40.65+	{2} Vs. II 50	[le-e k]u-iš-⸢ki⸣ šar-ra-at-ta ki-i {URU}ši-na-[ḫu]-wa-〈aš〉 {URU}ú-ba-ri-ia-aš-ša		
+9.4	9	KUB 40.65+	{2} Vs. II 51	[ut-tar le]-⸢e⸣ i-ia-at-te-ni ku-uš-du-wa-a-ta le-e ḫa-an-da-a-an-pát e-eš-du		
+9.5	9	KUB 40.65+	{2} Vs. II 52	[ -z]a-aš-ta DUMU-mi-iš am-me-el i-e-ez-zi		
+10.1	10	KUB 40.65+	{2} Vs. II 53	[le-e ku-i]š-ki te-ez-zi LUGAL-ša du-ud-du-mi-li kar-di-ia-aš-ša-aš		
+10.2	10	KUB 40.65+	{2} Vs. II 54	[i-e-ez-zi n]a-at pár-ku-nu-mi ták-ku-wa-at e-eš-zi ⸢ták-ku⸣-wa-at NU.GÁL		
+10.3	10	KUB 40.65+	{2} Vs. II 55	[a-pé-e-a k]u-uš-du-wa-a-ta le-e le-e ḫa-an-da-a-an-pát e-eš-du		
+10.4	10	KUB 40.65+	{2} Vs. II 56	[šu-um-me-eš-m]a ki-nu-na ud-da-a-ar-mi-it ḫa-at-⸢ta⸣-a-da-mi-it-ta		
+10.5	10	KUB 40.65+	{2} Vs. II 57	[ku-i-e-eš ša]-ak-te-ni nu DUMU-la-ma-an ḫa-at-⸢ta⸣-aḫ-ḫi-iš-ke-te-en		
+11.1	11	KUB 40.65+	{2} Vs. II 58	[le-e-ma-za-kán] ka-a-aš ku-u-un EGIR-pa-an ša-az-ke-et-ta ⸢ka⸣-a-ša-za-kán ku-u-un		
+11.2	11	KUB 40.65+	{2} Vs. II 59	[pé-ra-an ša-az-k]e-et-ta {LÚ.MEŠ}ŠU.GI ud-da-a-ar le-e me-mi-eš-⸢kán⸣-zi		
+11.3	11	KUB 40.65+	{2} Vs. II 60	[zi-ik-wa-an-na-a]š? ḫal-za-it-ta nu-ut-ta {LÚ.MEŠ}ŠU.GI {URU}KÙ.BABBAR-TI le-e me-mi-eš-kán-du		
+11.4	11	KUB 40.65+	{2} Vs. II 61	[LÚ {URU}ḫa-at-ra-a] ⸢le⸣-e LÚ {URU}ḫé-em-mu-wa le-e LÚ {URU}ta-ma-al-ki-ia le-e		
+11.5	11	KUB 40.65+	{2} Vs. II 62	[LÚ {URU}za-al-pa le]-e ut-ni-ia-an-za-aš-ta le-e-pát ku-iš-ki me-ma-i		
+12.1	12	KUB 40.65+	{2} Vs. II 63	[a-ut-te-ni DUMU-l]a-ma-an {m}ḫu-uz-zi-ia-an LUGAL-ša-an ⸢A!-NA! {URU}⸣tap-pa-aš-ša-an-da		
+12.2	12	KUB 40.65+	{2} Vs. II 64	[iš-ḫa-a-an i-ia-nu-u]n a-pé-e-ma-an e-ep-per nu-uš-ši ku-uš-⸢tu⸣-e-eš-ke-er		
+12.3	12	KUB 40.65+	{2} Vs. II 65	[nu-mu ku-u-ru-ri-i-ia-a]ḫ-ḫe-er at-ta-aš-ta-aš-wa SAG.DU-še-et wa-⸢ag!⸣-ga-ri-ia		
+12.4	12	KUB 40.65+	{2} Vs. II 66	[I-NA {URU}tap-pa-aš-ša-an-da ša-a]l-la É-er ku-e ne na-at-ta		
+12.5	12	KUB 40.65+	{2} Vs. II 67	[pár-ku-nu-ut-ta-ti] zi-ga pár-ku-ia-a-tar i-ia			KUB 40.65+:{1} Vs. I 1′
+13.1	13	KUB 40.65+	{2} Vs. II 68	[LUGAL-ša {m}ḫu-uz-zi-ia-an na-at-t]a e-ep-pu-un nu-uk-kán DUMU{MEŠ} {URU}ḪA-AT-TI		
+13.2	13	KUB 40.65+	{2} Vs. II 69	[{m}ḫu-uz-zi-ia-an ku-e-n]er nam-ma DUMU.MUNUS e-ep-per a-pa-a-ša ḫa-ša-a-tar			KUB 40.65+:{1} Vs. I 2′
+13.3	13	KUB 40.65+	{2} Vs. II 70	[DUMU.NITA-an ku-it ḫar-ta nu-mu] ku-u-ru-ri-i-ia-aḫ-ḫe-er at-ta-aš-ta-aš-wa		
+13.4	13	KUB 40.65+	{2} Vs. II 71	[{GIŠ}ŠÚ.A-ši DUMU.NITA NU.GÁL A]RAD-iš-wa-aš-ša-an e-ša-ri ARAD-iš-wa		
+13.5	13	KUB 40.65+	{2} Vs. II 72	[LUGAL-u-e-ez-zi a-pa-a-ša na]m-ma {URU}ḫa-at-tu-ša-an ša-⸢al-la-ia⸣		
+13.6	13	KUB 40.65+	{2} Vs. II 73	[É-er e-di na-a-iš nu-mu ARAD{MEŠ}-IA] Ù DUMU{MEŠ}.É.GAL-IA ku-u-ru-⸢ur⸣-ri-⸢ia⸣-aḫ-ḫe-er		
+13.7	13	KUB 40.65+	{1+2} Vs. II 1′/Vs. II 74	x[ ḫar-na]m?-ni-e-et		
+14.1	14	KUB 40.65+	{1+2} Vs. II 2′/Vs. II 75	DUMU{MEŠ} {U[RU} ku-u-uš-kán] ku-u-ru-ri ku-e-en-ta			KUB 40.65+:{1} Vs. I 3′
+14.2	14	KUB 40.65+	{1+2} Vs. II 3′/Vs. II 76	ku-uš-ša-k[án ku-e-e]n?-ta DUMU{MEŠ} {URU}ḪA-AT-TI		
+14.3	14	KUB 40.65+	{1+2} Vs. II 4′/Vs. II 77	ku-e-el-kán [GU₄-uš da-a-an-za k]u-e-el-kán UDU-uš-⸢ma?⸣			KUB 40.65+:{1} Vs. I 5′; KUB 40.65+:{1} Vs. I 6′
+14.4	14	KUB 40.65+	{1+2} Vs. II 5′/Vs. II 78	da-a-an-za ⸢ku-e⸣-e[l-kán {GIŠ}KIRI₆.G]EŠTIN Ù A.ŠÀ{ḪI.A}-⸢uš⸣		
+14.5	14	KUB 40.65+	{1+2} Vs. II 6′/Vs. II 79	da-a-an-za [ ]x x[		
+14.6	14	KUB 40.65+	{1+2} Vs. II 7′/Vs. II 80	⸢GU₄⸣-i[a ] tu-u-ri-i[š-ke-e]t? ke?-e-el?-l[a-kán		
+14.7	14	KUB 40.65+	{1+2} Vs. II 8′/Vs. II 81	[G]U₄-⸢ši⸣-iš ku-[ra-a]n-za		
+14.8	14	KUB 40.65+	{1+2} Rs. III 1	⸢ka⸣-[ ] ku-u-⸢uš⸣-š[a?-kán		
+14.9	14	KUB 40.65+	{1+2} Rs. III 2	ku-u-uš-k[án ] ARAD{MEŠ} LUGAL x x[		
+14.10	14	KUB 40.65+	{1+2} Rs. III 3	nu-uš ⸢{LÚ.MEŠ}APIN⸣.L[Á? ] LÚ{MEŠ}˽{GIŠ}TUKUL x[		
+14.11	14	KUB 40.65+	{1+2} Rs. III 4	Ù A.ŠÀ{ḪI.A}-ŠU-NU da-⸢a⸣-[an-za a]-pé-el ke-e-⸢ma⸣ x[		
+14.12	14	KUB 40.65+	{1+2} Rs. III 5	LUGAL-ša Ú-UL ku-⸢it⸣-[ki ša-a]g-ga-aḫ-ḫi		
+15.1	15	KUB 40.65+	{1+2} Rs. III 6	ma-a-an iš-ta-m[a-aš-šu-un nu DUMU]{MEŠ} {URU}ḪA-AT-TI uš-k[e?-nu-un]		
+15.2	15	KUB 40.65+	{1+2} Rs. III 7	iš-ḫa-aḫ-ru-uš-m[i-it-aš-ta ša-a]n-ḫu-un ták-ku-ma-na-〈aš〉-⸢ta⸣		
+15.3	15	KUB 40.65+	{1+2} Rs. III 8	Ú-UL-ma ša-an-[ḫu-un GAM-an ša-ra-a]-am-mu la-a-li-it		
+15.4	15	KUB 40.65+	{1+2} Rs. III 9	e-ep-te-en ⸢e⸣-[eš-ḫar-wa? pa-ra]-a tar-na-aš LUGAL-ša		
+15.5	15	KUB 40.65+	{1+2} Rs. III 10	Ú-UL ku-it-[ki UM-MA ŠI-MA ku-w]a-at-mu ki-i te-pu pa-it-⸢ta⸣		
+15.6	15	KUB 40.65+	{1+2} Rs. III 11	ták?-ku? te-p[u pé-eḫ-ḫu-un ták-ku-ma-an]-ta GU₄{ḪI.A}-ma me-ek-⸢ki⸣ pé-eḫ-ḫu-un		
+15.7	15	KUB 40.65+	{1+2} Rs. III 12	UDU{ḪI.A}-uš-[ma-an-ta A.ŠÀ{ḪI.A}-uš me-ek-ki pé]-eḫ-ḫu-un e-eš-ḫar-ma-an		
+15.8	15	KUB 40.65+	{1+2} Rs. III 12a	⸢le⸣-e! [e-ku-uš-ši]		
+16.1	16	KUB 40.65+	{2} Rs. III 13	[ a]m-me-e-la la-a-am-ma-a-mi-it		
+16.2	16	KUB 40.65+	{2} Rs. III 14	[ da]-aḫ-ḫu-un ⸢ke⸣-e-et-ta {URU}ḫa-at-tu-ša-az		
+16.3	16	KUB 40.65+	{2} Rs. III 15	[ ] nu-uš-ša-an KUR-e še-er KUR-e te-eḫ-ḫu-un		
+16.4	16	KUB 40.65+	{2} Rs. III 16	[ te-eḫ-ḫu-u]n at-ta-aš ut-tar pé-e-eš-ši-i-e-et		
+16.5	16	KUB 40.65+	{2} Rs. III 17	[ e-eš-ḫa]r-ši-mi-it e-ku-ut-ta ki-nu-na-aš		
+16.6	16	KUB 40.65+	{2} Rs. III 18	[ ma]-⸢a⸣-na-aš pár-nam-ma ú-ez-zi nu-kán É-er-me-et		
+16.7	16	KUB 40.65+	{2} Rs. III 19	[ {UR]U}ḫa-⸢at-tu⸣-ši-ma ú-ez-zi		
+16.8	16	KUB 40.65+	{2} Rs. III 20	[ e-d]i na-a-i ut-ne-e-še		
+16.9	16	KUB 40.65+	{2} Rs. III 21	[ tág-ga-aš-š]a-an nu az-zi-ik-ke-ed-du		
+16.10	16	KUB 40.65+	{2} Rs. III 22	[ak-ku-uš-ke-ed]-du		
+17.1	17	KUB 40.65+	{2} Rs. III 23	[ i-da-a-lu le]-⸢e⸣ i-ia-at-te-ni a-pa-a-aš i-da-a-lu i-e-et		
+17.2	17	KUB 40.65+	{2} Rs. III 24	[ a-ap-p]a Ú-UL i-ia-am-mi a-pa-a-aš-mu-za at-ta-an		
+17.3	17	KUB 40.65+	{2} Rs. III 25	[ ] ú-ga-an-za DUMU.MUNUS-TI Ú-UL ḫal-zi-iḫ-ḫi		
+18.1	18	KUB 40.65+	{2} Rs. III 26	[ ] ki-nu-un iš-ta-an-za-na-ma-an Ú-UL ku-iš-ki da-a-aš		
+18.2	18	KUB 40.65+	{2} Rs. III 27	[ DUMU-I]A {⸢m⸣}mu-ur-ši-li na-an-za zi-ik da-a		
+18.3	18	KUB 40.65+	{2} Rs. III 28	[ ud-da-a-a]r pa-aḫ-ši ma-a-an at-ta-aš ut-tar pa-aḫ-⸢ḫa⸣-aš-ta		
+18.4	18	KUB 40.65+	{2} Rs. III 29	[ e-ez-za-aš-š]i wa-a-tar-ra e-ku-uš-ši ma-a-an {LÚ}ma-ia-[an-d]a-⸢tar⸣		
+18.5	18	KUB 40.65+	{2} Rs. III 30	[kar-di-it]-⸢ti⸣ nu-za UD-an 2-ŠU 3-ŠU e-et nu-za a-ar-[ši-i-ia]-aḫ-ḫu!-ut		
+18.6	18	KUB 40.65+	{2} Rs. III 31	[ {LÚ}]ŠU.GI-tar-ra kar-di-it-ti nu-za ni-in-ki-iḫ-ḫ[u-ut]		
+18.7	18	KUB 40.65+	{2} Rs. III 32	[le-e at-ta-aš-š]a ut-tar pé-e-eš-ši-ia		
+19.1	19	KUB 40.65+	{2} Rs. III 33	[nu ḫa-an-te-e]z-zi-ia-aš-mi-iš ARAD{MEŠ}-IA šu-me-eš nu LUGAL-aš ud-⸢da⸣-[a]-ar-mi-it		
+19.2	19	KUB 40.65+	{2} Rs. III 34	[pa-aḫ-ḫa-aš-d]u-ma-at nu NINDA-an az-za-aš-te-ni wa-a-tar-ra e-ku-ut!-te-ni		
+19.3	19	KUB 40.65+	{2} Rs. III 35	[nu {URU}ḫa-at-t]u-ša-aš-ša ša-ra-a ar-ta-ri KUR-e-〈še〉-me-et-ta		
+19.4	19	KUB 40.65+	{2} Rs. III 36	[wa-ar-ši-i]-⸢ia⸣-an ma-a-an A-WA-AT LUGAL-ma Ú-UL pa-aḫ-ḫa-aš-nu-ut-te-ni		
+19.5	19	KUB 40.65+	{2} Rs. III 37	[{URU}ḫa-tu-tu-š]i!-ša-an Ú-UL ḫu-i-iš-te-ni nu ḫar-ak-te-ni		
+19.6	19	KUB 40.65+	{2} Rs. III 38	[ku-iš-ma-kán] LUGAL-aš ud-da-a-ar ḫu-ur-ta-⸢li⸣-ez-zi na-aš ki-nu-na-pát		
+19.7	19	KUB 40.65+	{2} Rs. III 39	[a-ku le-e MA]ŠKIM?-aš-mi-iš a-⸢pa⸣-a-aš ḫa-an-te-ez-zi-ia-aš-ša-aš ARAD le-e		
+19.8	19	KUB 40.65+	{2} Rs. III 40	[nu-še {UZU}Ú]R-da-an ḫa-at-ta-an-da-ru i-e-ni ḫu-uḫ-ḫa-ma-an		
+19.9	19	KUB 40.65+	{2} Rs. III 41	[ ud]-da-a-ar-še-et ⸢UL⸣ DUMU{MEŠ}-ŠU e-di na-a-er ḫu-uḫ-ḫa-aš!-mi-iš		
+19.10	19	KUB 40.65+	{2} Rs. III 42	[la-ba-a]r-na-an DUMU-ša-an {URU}ša-na-ḫu-it-ti iš-ku-na-aḫ-ḫi-iš		
+19.11	19	KUB 40.65+	{2} Rs. III 43	[EGIR-an-da-m]a-kán ARAD{MEŠ}-ŠU {LÚ.MEŠ}⸢GAL⸣.GAL ud-da-a-ar-še-et ḫu-ur-tal-li-e-er		
+19.12	19	KUB 40.65+	{2} Rs. III 44	[nu-uš-š]a-an {m}pa-pa-aḫ-di-il-ma-ḫa-an a-še-še-er nu ma-ši-e-eš MU{ḪI.A} pa-a-er		
+19.13	19	KUB 40.65+	{2} Rs. III 45	[ma-ši-eš-ša]-kán ḫu-wa-a-er ŠA {LÚ}GAL.GAL-TIM É-SÚ-NU ku-wa-pí Ú-UL-at ḫar-ke-e-er		
+20.1	20	KUB 40.65+	{2} Rs. III 46	[šu-me-eš-ma] ⸢la-ba⸣-ar!-na-aš LUGAL GAL ud-da-a-ar-me-et pa-aḫ-ḫa-aš-nu-ut-te-en		
+20.2	20	KUB 40.65+	{2} Rs. III 47	[ma-a-na-a]t pa-aḫ-ḫa-aš-⸢du-ma⸣ nu {URU}ḫa-at-tu-ša-aš ša-ra-a ar-ta KUR-še-me-et-ta		
+20.3	20	KUB 40.65+	{2} Rs. III 48	[wa-ar-a]š-nu-ut-te-ni ⸢NINDA⸣-an az-za-aš-⸢te⸣-ni wa-a-tar-ra e-ku-ut-te-ni ma-a-an		
+20.4	20	KUB 40.65+	{2} Rs. III 49	[Ú-UL-m]a pa-aḫ-ḫa-aš-⸢du-ma⸣ KUR-e-še-me-et ta-me-u-ma-an ki-i-ša-ri šu-me-ša		
+20.5	20	KUB 40.65+	{2} Rs. III 50	[DINGIR{MEŠ}-aš u]d-da-a-ni-i na-aḫ-ḫa-an-te-eš e-eš-tén nu NINDA.GUR₄.RA{ḪI.A}-ŠU iš-pa-an-du-uz-zi-iš-me-e[t]		
+20.6	20	KUB 40.65+	{2} Rs. III 51	[pár-šu-u]r-še-me-et-ta me-ma-al-še-me-et ša-ra-a ar-ta-ru nu-uš-ša-an pa-ra-ia		
+20.7	20	KUB 40.65+	{2} Rs. III 52	[le-e] na-it-ti EGIR-pa-ia-kán le-e ma-uš-ta ma-a-an-ga-an		
+20.8	20	KUB 40.65+	{2} Rs. III 53	[pa-ra-a] na-it-ti i-da-a-lu-ma-an ka-ru-ú-i-li-iš		
+20.9	20	KUB 40.65+	{2} Rs. III 54	[a-pa-a]-⸢at⸣-pát e-eš-du		
+21.1	21	KUB 40.65+	{2} Rs. III 55	[LUGAL GA]L la-ba-ar-na A-NA {m}mu-ur-ši-i-li DUMU-ŠU			KUB 40.65+:{2} Rs. IV 60′
+21.2	21	KUB 40.65+	{2} Rs. III 56	[me-mi]-iš-ke-u-an da-a-iš ud-da-a-ar-me-et-ta pé-eḫ-ḫu-un nu ki-i		
+21.3	21	KUB 40.65+	{2} Rs. III 57	[tup-p]í ITU-mi ITU-mi pé-ra-an-ti-it ḫal-ze-eš-ša-an-du nu-za-an		
+21.4	21	KUB 40.65+	{2} Rs. III 58	[ud-da]-⸢a⸣-ar-me-et ḫa-at-ta-〈ta〉-me-et-ta kar-ta ši-iš-at-ti		
+21.5	21	KUB 40.65+	{2} Rs. III 59	[nu ARAD]{MEŠ}-IA Ù {LÚ.MEŠ}GAL.GAL du-ud-du-uš-ke-ši wa-aš-du-ul ku-e-⸢el-ka₄⸣		
+21.6	21	KUB 40.65+	{2} Rs. III 60	[a-ut]-ti na-aš-šu DINGIR-LIM-ni ku-iš-ki pé-ra-an wa-aš-ti na-aš-ma u[t-tar ku]-iš-ki			KUB 40.65+:{2} Rs. IV 61′
+21.7	21	KUB 40.65+	{2} Rs. III 61	[ku]-⸢it-ki⸣ te-ez-zi nu-⸢za⸣ pa-an-ku-un EGIR-pa pu-nu-uš-ke nu E[ME-aš-ša]			KUB 40.65+:{2} Rs. IV 62′
+21.8	21	KUB 40.65+	{2} Rs. III 62	⸢EGIR⸣-pa ⸢pa⸣-an-ga-u-i-pát ⸢wa⸣-ḫa-an-za e-eš-du DUMU-la-ma-aš-ša-⸢an⸣ [tu-el]		
+21.9	21	KUB 40.65+	{2} Rs. III 63	ku-it kar-di nu-za a-pa-a-at e-eš-ši			KUB 40.65+:{2} Rs. IV 63′
+22.1	22	KUB 40.65+	{2} Rs. III 64	LUGAL GAL la-ba-ar-na-aš A-NA {f}ḫa-aš-ta-ia-ar me-mi-iš-k[e-e]z-zi			KUB 40.65+:{2} Rs. IV 64′
+22.2	22	KUB 40.65+	{2} Rs. III 65	le-e-ma-mu-uš-ša-an pa-aš-ku〈〈aš〉〉-i-it-ta le-e-ma-an-še			KUB 40.65+:{2} Rs. IV 65′
+22.3	22	KUB 40.65+	{2} Rs. III 66	[LUGA]L-uš ki-iš-ša-an ⸢te⸣-ez-zi DUMU{MEŠ}.É.GAL-ša da-ra-an-zi			KUB 40.65+:{2} Rs. IV 65′; KUB 40.65+:{2} Rs. IV 66′
+22.4	22	KUB 40.65+	{2} Rs. III 67	[ka-a-š]a-wa-az {MUNUS.MEŠ}ŠU.GI pu-nu-uš-ke-ez-zi LUGAL-ša-aš-[ma-aš]			KUB 40.65+:{2} Rs. IV 66′; KUB 40.65+:{2} Rs. IV 67′
+22.5	22	KUB 40.65+	{2} Rs. III 68	[ki-iš-ša]-an te-ez-zi ki-nu-un-wa-az nu-u-wa {MUNUS.MEŠ}ŠU.GI-[uš]			KUB 40.65+:{2} Rs. IV 67′
+22.6	22	KUB 40.65+	{2} Rs. III 69	[pu-nu-uš-ke-ez-z]i Ú-UL ša-ag-ga-aḫ-ḫi nam-ma-mu-uš-ša-a[n]			KUB 40.65+:{2} Rs. IV 68′
+22.7	22	KUB 40.65+	{2} Rs. III 70	[le-e] pa-aš-ku-i-it-t[a le]-⸢e⸣ EGIR-pa-mu-za pu-nu-nu-uš-ke-[pát]			KUB 40.65+:{2} Rs. IV 68′; KUB 40.65+:{2} Rs. IV 69′
+22.8	22	KUB 40.65+	{2} Rs. III 71	[nu-ut-ta] ud-da-a-ar-m[e-et ša-a-ki-i]š-ke-mi SIG₅-an-[za-mu ar-ri]			KUB 40.65+:{2} Rs. IV 69′; KUB 40.65+:{2} Rs. IV 70′
+22.9	22	KUB 40.65+	{2} Rs. III 72	[tág-ga-n]i-ia-ta-mu-za-pa an-d[a ḫar-ak] nu-mu tág-ga-[ni-ia-ta]			KUB 40.65+:{2} Rs. IV 70′; KUB 40.65+:{2} Rs. IV 71′
+22.10	22	KUB 40.65+	{2} Rs. III 73	𒀹 ták-na-az pa-aḫ-⸢ši⸣			KUB 40.65+:{2} Rs. IV 71′; KUB 40.65+:{2} Rs. IV 72′
+23.1	23	KUB 40.65+	{2} Rs. 73	tup-pí ta-ba-ar-na LUGAL GAL i-nu-ma		
+23.2	23	KUB 40.65+	{2} Rs. 74	LUGAL GAL ta-ba-ar-na i-na {URU}ku-uš-šar{KI} im-ra-aṣ-ṣú-ma TUR-am {m}mu-u[r-ši-li]		
+23.3	23	KUB 40.65+	{2} Rs. 75	a-na LUGAL-ru-tim ú-wa-a-ru		

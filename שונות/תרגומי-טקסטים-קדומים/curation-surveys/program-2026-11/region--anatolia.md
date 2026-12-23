@@ -19,7 +19,7 @@ Scratch: `/tmp/claude-0/-home-user-perush/9e6bbf02-8a7e-53d2-b931-c3b2780a7b2f/s
   and Puduḫepa) come to 878. Three runs, ≈ 2,640 clauses.
 - **Royal self-presentation is the second unfilled pillar.** It covers the Old Kingdom texts (Anitta, Ḫattušili I's
   Testament and Annals, the Palace Chronicle), the Proclamation of Telipinu, the Apology of Ḫattušili III and Muršili's
-  Ten-Year Annals. HPM has **no historical-texts edition** (its link returns 404). These need TLHdig composites, as Zalpa
+  Ten-Year Annals. HPM has **no historical-texts edition** (its link returns 404) [wrong, corrected 2026-12-23: `hethport.net/txhet_hist/textindex.php` has CTH 63, 72, 81–86, 90, 101]. These need TLHdig composites, as Zalpa
   and HL2 had: the Apology's main tablet KUB 1.1+ has 328 lines, 5 % broken; the Ten-Year Annals' KBo 3.4+ has 292 lines,
   5 % broken.
 - **Treaties are on HPM** (Wilhelm, Fuscagni), Akkadian and Hittite: Šattiwaza, Šunaššura, Ḫuqqana, Tuppi-Teššub,
