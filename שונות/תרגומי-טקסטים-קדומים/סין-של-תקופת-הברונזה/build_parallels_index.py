@@ -166,7 +166,7 @@ def main():
             out.append(f'| {verse} | {label} | {cell(src)} | {cell(heb)} | {cell(bible) or "—"} | {tag} | {cell(com)} |')
             n += 1
     head = open(OUT, encoding='utf-8').read().split('\n## The table\n')[0] + '\n' if os.path.exists(OUT) else \
-        '# Parallels index: Inana\'s hymns and songs\n\n'
+        '# Parallels index: Western Zhou China\n\n'
     open(OUT, 'w', encoding='utf-8').write(head + '## The table\n' + '\n'.join(out) + '\n')
     print(n, 'rows in parallels-index.md')
     return 0

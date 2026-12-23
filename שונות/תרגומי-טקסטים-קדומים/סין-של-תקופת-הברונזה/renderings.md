@@ -165,7 +165,7 @@ Nor may the later Chinese cosmology speak in a line: no yin and yang, no "change
 ### 8.1 Hexagrams 1–16 (Z1–Z2)
 **Small words and patterns**
 - 或 `יש ש…` (2.3, 6.3, 6.6, 7.3; 1.4 `יש שהוא קופץ`) · 用 as an adverb `בזה` (4.1, 8.5, 11.2, 14.3) · 終日 `כל היום` (1.3, 16.2; 63.4) · 何 `איזה` (9.1; 17.4, 38.5) · 其 before a verb `אולי` (12.5) · 匪人 `לא־אנשים` (8.3, 12.0).
-- 貞 with a **person**: `שאלת־אות של …` (3.2, 7.0, 9.6, 10.2, 12.0, 13.0; so 20.2, 37.0, 47.0, 54.2, 56.2–3, 57.1); with an animal, a thing or an act: `שאלת־אות על …` (2.0, 16.5; the formulas 居貞, 安貞; 36.3).
+- 貞 with a **person**: `שאלת־אות של …` (3.2, 9.6, 10.2, 12.0, 13.0; so 20.2, 37.0, 54.2, 56.2–3, 57.1); but where 貞 stands **before** the person and the verdict: `שאלת־אות: ל־X – לטובה` (7.0, 32.5, 47.0); with an animal, a thing or an act: `שאלת־אות על …` (2.0, 16.5; the formulas 居貞, 安貞; 36.3).
 - `X – לטובה` / `X – לרעה` with a dash when the subject stands in the same clause.
 
 **Four words of losing, kept apart:** 亡 `נעלם` (11.2, 12.5; 56.5, 61.4; only 悔亡 stays `חולפת`) · 喪 `מאבד` (2.0; 34.5, 38.1, 51.2, 56, 57.6, 63.2) · 失 `שומט` (8.5; 17.2–3 beside 係 "tie", 35.5, 64.6) · 遺 `מותיר` (11.2; 62.0).

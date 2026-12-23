@@ -123,7 +123,7 @@ FORMULAS = {
     "有孚": "יש נאמנות",
     # images that come back
     "小有言": "יש מעט דיבורים", "君子有終": "לאציל יש סיום", "无初有終": "אין התחלה, יש סיום", "匪寇": "לא שודדים", "婚媾": "מבקשי נישואים",
-    "密雲不雨": "עננים כבדים ואין גשם", "自我西郊": "מקצה העיר שלנו במערב", "月幾望": "הירח כמעט מלא", "致寇至": "מביא את השודדים לבוא",
+    "密雲不雨": "עננים כבדים ואין גשם", "自我西郊": "מקצה העיר שלנו במערב", "月幾望": "הירח כמעט מלא", "致寇至": "גורם לשודדים לבוא",
     "帝乙歸妹": "דִי יִי משיא את אחותו הצעירה", "乘馬班如": "סוסים רתומים סובבים במקומם", "不富以其鄰": "לא עשיר, בגלל שכנו",
     "眇能視": "עיוור בעין אחת יכול לראות", "跛能履": "פיסח יכול לדרוך", "三歲不覿": "שלוש שנים אין רואים אותו", "勿逐": "אל תרדוף", "七日得": "בשבעה ימים תשיג",
     # the bronzes
@@ -298,7 +298,7 @@ def cmd_convert():
                 for a, b, x, y in differences(whole, window[:end]):
                     notes.setdefault(a, {}).setdefault((x, y), []).append(ed)
             # a missing graph counts only where all three editions lack it (else it is one Kanripo could not encode)
-            notes = {a: [f"{'·'.join(e)} {x}→{y or '∅'}" for (x, y), e in d.items() if x and "象" not in y and (len(x) == len(y) or (not y and len(e) == 3)) and a >= len(head)]
+            notes = {a: [f"{'·'.join(e)} {x}→{y or '∅'}" for (x, y), e in d.items() if x and len(x) < 3 and "象" not in y and (len(x) == len(y) or (not y and len(e) == 3)) and a >= len(head)]
                      for a, d in notes.items()}
             pos = len(head)
             for c, part in enumerate(parts):
@@ -487,7 +487,7 @@ def cmd_comm(ref):
         ch = edition_chunks(sub, js).get(n, "").replace("¶", "")
         at = ch.find(name) if name else 0
         nxt = [m.start() for m in re.finditer(LINE + "|彖曰", ch) if m.start() > at + 1]
-        print(f"== {ed}\n" + ch[at:(nxt[0] if nxt else at + 900)][:1500])
+        print(f"== {ed}\n" + ch[at:(nxt[0] if nxt else at + 900)][:6000])
 
 
 def cmd_legge(n):
