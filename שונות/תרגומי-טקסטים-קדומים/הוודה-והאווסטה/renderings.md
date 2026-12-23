@@ -205,6 +205,9 @@ rendered).
 | Sanatkumāra (CHU) | ` sanatkumar` | `סַנַטְקוּמָארָה` |  | "Ever-a-boy", Nārada's teacher (7.1, 7.26) |
 | Skanda (CHU) | ` skanda` | `סְקַנְדָה` |  | the name given to Sanatkumāra at the end (7.26.2) |
 | Virocana (CHU) | ` virocan` | `וִירוֹצַ'נָה` |  | the asura who goes to Prajāpati with Indra (8.7–8.9) |
+| Rāhu (CHU) | ` rahu` | `רָאהוּ` |  | the demon who swallows the moon (8.13.1) |
+| Somasavana (CHU) | ` somasavana` | `סוֹמָה־סַוַנָה` |  | the fig-tree in the world of *bráhman* (8.5.3) |
+| Airaṃmadīya (CHU) | ` airammadiya` | `אַיְרַמַּדִייָה` |  | the lake there (8.5.3) |
 
 ### 3.2 Common nouns that are names elsewhere
 - *agní* outside the RV (ŚB, AB, KU, MBh): `אֵשׁ` (the fire), and `אַגְנִי` only where the text speaks of the god.
@@ -1418,3 +1421,5 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
   *ahaṃkārādeśa* / *ātmādeśa* `ההוראה בלשון 'אני'` / `'הנפש'`. The disputed sciences are marked at 7.1.2 only. *sattva* 7.26.2 `המהות` (KU) stays apart from MUU's *viśuddhasattva* `הבהירות`. Skanda added to §3.1; the Tvaṣṭṛ gate skips *tvāstv* (7.15.2b's escape removed). 7.26.2l is doubled only in Hume.
 - **Review R1, CHU1–2 (31 `>` lines; `24-…/review--CHU1.md`, `review--CHU2.md`).** *yad … tena* 1.2.10–13 is one sentence (`משום כך.` closes it); *svarga-saṃstāva* `משובח כעולם האור`; *jaya* of the sun `זכייה` (AB `ניצחון`, by sense); *virūpa* `שונה־צורה` (the corpus's); 2.13 *jñapayate* `מבקש`, *mithunī-√bhū* `נעשה בעל־זיווג`; *puṇyalokā bhavanti* `נעשים בעלי עולמות כשרים`. Commonest slip: *eva* left out or put on the wrong word.
 - **Review R2, CHU3–4 (77 `>` lines; `24-…/review--CHU3.md`, `review--CHU4.md`).** 3.6–3.10: *eva* visible in the frame (`הם רק רואים את האלמוות הזה, ושבעים.`, `אֶל הצורה הזאת עצמה`); *akṣita* `בלתי־נגרע` (3.17.6c; RV `שאינו נגרע`; `בלתי־כלה` is *akṣara*'s); *ha smāha* `היה אומר`; 4.4.2 = 4.4.4 the mother's words without added links; 4.14 the teacher speaks *of* the fires. *prajāḥ* `האנשים` where it is "people" (4.1, 8.1.5), else `הצאצאים`.
+- **CHU8 (T1; merged 2026-12-23).** The self's epithets `שהחטא הדוף ממנה, בלי זקנה, …, שחשקיה אמת, שכוונותיה אמת` (8.1.5d = 7.1a, 7.3d); *satya kāma* `החשקים האמיתיים`; *mahīyate* `מתפאר`, *mahay-* `פיאר`; *saṃpanna* `משופע ב־`; *setu* `הסכר` with a footnote (BAU); *saṃprasāda* `השלווה`; *nāham atra bhogyaṃ paśyāmi* `איני רואה כאן דבר ליהנות ממנו`;
+  *ātman* in 8.7–8.8 `הנפש` / `עצמו` where the speaker looks at himself (the story's misunderstanding); *srāma* `*צולע*`, *vicchādayanti* `*מפשיטים*`, *śyeta* `*לבנבן*` marked. 8.6.6 = KU 6.16; 8.15.1a = 3.11.4. 8.7.3f *avāstam* translated by the sense ("we"); 8.4.1b lacks "nor evil-doing" (only Hume has it). Seas Ara `אַרָה`, Ṇya `נְיָה`.
