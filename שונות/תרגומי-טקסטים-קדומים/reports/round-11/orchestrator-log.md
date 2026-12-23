@@ -9,8 +9,8 @@ Started by the Round 10 session. Plan: `translation-program.md`, "Round 11".
 | 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | `session_01UnH1L3ZMDmJt8MwAvQHpto` | `translation-round-11-run-2` | 2026-12-22 22:51 UTC | **done** 2026-12-23 03:29 UTC (25 texts, 2,134 lines, every text independently reviewed – 198 lines changed; the new corpus `הימנוני-אינאנה-ושיריה/`; report `run-2.md`, commit 88e9a3d1); archived |
 | 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | `session_01UnH1L4UTpSSJKNnrcXmjCa` | `translation-round-11-run-3` | 2026-12-22 22:51 UTC | running, 1 agent |
 | 4 (HI3) | the Hittite rites of kingship and the dead | `session_01UnH1L5NJFuygMJGsWVFWaT` | `translation-round-11-run-4` | 2026-12-23 03:30 UTC | running, 1 agent |
-| 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | – | – | – | after run 1 is merged (the *bráhman* rules are in: renderings §11.56) |
-| 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | – | – | – | after run 4 |
+| 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | – | – | – | the next free slot (run 1 is merged; the *bráhman* rules: renderings §11.56) |
+| 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | `session_01UnH1L5uZhcyirmgc3pVsoc` | `translation-round-11-run-6` | 2026-12-23 06:31 UTC | running, 1 agent |
 
 No run of this round waits for the user's approval.
 
@@ -35,3 +35,4 @@ No run of this round waits for the user's approval.
 - 2026-12-23 05:55 UTC: the user's *bráhman* decision (their typed turns of 05:39 and 05:43 UTC in the Round 10 session, checked) is on `main`, ea5bf020; merged here (`history.md`: both additions kept). Rules: `הוודה-והאווסטה/renderings.md` §11.56. The hold on run 5 ends; it still waits for run 1. Run 1 also numbered a section 11.56: told to renumber its own (11.57 on). No independent reader went over the change on `main`: for the finalization.
 - 2026-12-23 06:25 UTC: check-in – runs 1, 3, 4 working. `main` moved: Round 10.2 (another session) compared Vd 2 and the Old Avestan Yasna with avesta.org and TITUS and corrected nine lines; taken in at the next `new-child`.
 - 2026-12-23 06:30 UTC: run 1 done. Its six questions are readings, settled by the lead as drafted (the alternatives are in the notes): `questions-for-user.md`. Its seven splits are for the finalization. Run 6 (ZH4) takes the slot; run 5 (UP3) gets the next one.
+- 2026-12-23 06:31 UTC: `main` (82b25fc6) merged by hand (`history.md`, `tools.md`: both additions kept); run 6 launched.
