@@ -1289,4 +1289,69 @@ Shared motifs of cultures that never met: the hills drip sweet wine, Joel 4:18 (
 **Left to the coordinator:** `רבע־בית` in the heads of Books 2–7 (perhaps `שורת־שיר, לרוב רבע בית`).
 `build` done; `verify RV6.69-75 --strict`: no problems; `check_bible_quotes.py`: 0.
 
+## Second reading, RV6.1–6.34 (reviewer 3, Round 12 run 1)
+**52 of 1,302 `>` lines changed:** 3 for fidelity, 2 for consistency, 47 for the Hebrew (19 of them niqqud only). **Order:** reading 1 (the `>` lines alone; `ear-RV6.1-34.tsv`, 23 lines noted before the Sanskrit was opened) → reading 2 → reading 3; reviewer 1's tables of parts 1–5 were opened only after the edits.
+The first list was too short: 22 of the 52 lines below come from it; the other 30 were found only when the vocatives and the imperatives of the Zurich files were printed beside the Hebrew, or bare words were searched for.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| **Fidelity (3)** | | | |
+| 6.4.8a, 6.4.8b | `עתה לנו, אַגְנִי, ב(דרכים) שאין בהן זאב, לשלום, / רדוף אחר העושר בדרכים; הַעֲבֵר (אותנו) מעבר למצוקה!` | `עתה לנו, אַגְנִי, לשלום, באלה שאין בהן זאב – / בדרכים – רְדוֹף אחר העושר; הַעֲבֵר (אותנו) מעבר למצוקה!` | *avr̥kébhiḥ … pathíbhiḥ* is one phrase; a second "ways" had been supplied in `( )` |
+| 6.17.12c | `לאורך המורדות שלהם, אִינְדְּרָה, את הדרך,` | `לאורך המורדות שלהם, אִינְדְּרָה, (לאורך) הדרך,` | *ánu* governs both accusatives (Geldner "ihrem Weg entlang"); `את הדרך` hung on nothing |
+| **Consistency (2)** | | | |
+| 6.23.10c | `כדי שיהיה למהלל אף נדבן,` | `כדי שיהיה למהלל גם נדבן,` | *utá* is `וגם` / `גם` in 6.35–6.75 and the older books |
+| 6.17.4b | `האלה, השתויות, רם יפריחו, את רב־ההדר,` | `האלה, שנשתו, רם יפריחו, את רב־ההדר,` | √*pā* "drink", as 4.37.2d `משנשתו`; heard as "the drunken women" |
+| **Hebrew (47): a vocative or a nominative on the wrong noun** | | | |
+| 6.1.1b | `על ההגות הזאת היית, מופלא, – כוהן־הקריאה;` | `על ההגות הזאת, מופלא, היית כוהן־הקריאה;` | "you were wonderful" |
+| 6.1.7d | `באזור־האור הרם, אַגְנִי, של השמים –` | `באזור־האור הרם של השמים, אַגְנִי –` | "Agni of heaven", and the genitive cut off |
+| 6.1.11c | `בפרסים רמים, איתנים, לנו,` | `לנו, בפרסים רמים, איתנים,` | 11d `עשירים` was heard of "us", not of the prizes |
+| 6.1.12a | `(עושר) רב־גברים, טוֹב, בכל עת שים בנו,` | `(עושר) רב־גברים בכל עת שים בנו, (אתה) הטוב,` | heard as the epithet of the wealth |
+| 6.2.1d | `טוֹב, כמו את השגשוג, משגשג.` | `(אתה) הטוב, כמו את השגשוג, משגשג.` | heard as an adverb |
+| 6.2.6a | `הסוער, העשן שלך, קם,` | `העשן הסוער שלך קם,` | heard as an address |
+| 6.5.5c | `הוא, בין בני התמותה, בן־האלמוות, רב־קשב,` | `הוא, רב־קשב בין בני התמותה, (אתה) בן־האלמוות,` | heard as the epithet of the mortal |
+| 6.5.7b | `נשיג נא עושר, בעל־העושר, רב־גיבורים,` | `נשיג נא, בעל־העושר, עושר רב־גיבורים,` | the vocative stood between "wealth" and its adjective |
+| 6.16.8b | `וגם על הרצון (שלך), טובי־המתן,` | `וטובי־המתן גם על הרצון (שלך)` | heard as an address |
+| 6.17.11d | `לו, את הגבעול המרנין, הורג־וְרִטְרָה.` | `לו, את הגבעול המרנין הורג־וְרִטְרָה.` | the stalk is the killer; heard as an address to Indra |
+| 6.19.12a | `את האיש, נושא הוַגְ'רָה, החושב (עצמו) אף גדול,` | `נושא הוַגְ'רָה, את האיש החושב (עצמו) אף גדול,` | the enemy was "the man, bearer of the vajra" |
+| 6.20.3b, 6.20.5c, 6.20.5d | `אִינְדְּרָה, שנוסחו עשוי, שרוממותו גדלה, / עשה רחב, במרכבה אחת, לעגלון, / הוא, אִינְדְּרָה, לקוּטְסָה, בזכייה בשמש.` | `אִינְדְּרָה שנוסחו עשוי, שרוממותו גדלה, / עשה רחב, במרכבה אחת, לעגלון – / הוא, אִינְדְּרָה – לקוּטְסָה, בזכייה בשמש.` | a nominative between commas |
+| 6.21.5d, 6.27.6b | `וגם אל הקרוב ביותר, שרבים קוראים לך, הִתְעוֹרֵר! / ביַוְיָאוַטִי, שרבים קוראים לך, בתאוות־תהילה,` | `וגם אל הקרוב ביותר, (אתה) שרבים קוראים לך, הִתְעוֹרֵר! / ביַוְיָאוַטִי, (אתה) שרבים קוראים לך, בתאוות־תהילה,` | heard of "the nearest", of the river |
+| 6.24.9a | `ב(כלי) העמוק, הרחב, בעל־הכלי, לנו` | `ב(כלי) העמוק, הרחב, (אתה) בעל־הכלי, לנו` | heard as a third item of the list |
+| 6.25.8c | `(ניתן) השלטון, (ניתן) העוז, הראוי לזבח,` | `(ניתן) השלטון, (ניתן) העוז, (אתה) הראוי לזבח,` | heard as the epithet of the might |
+| 6.26.7d | `העצום ביותר, עם נַהוּשׁ משולש־המגן.` | `(אתה) העצום ביותר, עם נַהוּשׁ משולש־המגן.` | a singular address after a plural |
+| **Hebrew: a subject, an object or an adjective not marked** | | | |
+| 6.4.7d | `(כמו) את רוּחַ, ממלאים במתת הגבריים ביותר.` | `(כמו) את רוּחַ, הגבריים ביותר ממלאים במתת.` | "in the gift of the manliest": the subject was lost |
+| 6.14.3c | `עוברים את הַדַּסְיוּ בני אָיוּ,` | `עוברים בני אָיוּ את הַדַּסְיוּ,` | "the Dasyus, sons of Āyu" |
+| 6.16.2a, 6.16.2b | `אתה, למעננו, בטקס, במשמחות, / בלשונות, זְבַח לגדולים;` | `אתה, למעננו, בטקס, בלשונות / משמחות זְבַח לגדולים;` | an adjective before its noun, over the line-end |
+| 6.17.5d, 6.17.13b | `דחפת, הבלתי־מוסעת, ממושבה שלה. / הגדול, העז, הבלתי־מזדקן, נותן־העוז,` | `דחפת, את הבלתי־מוסעת, ממושבה שלה. / את הגדול, העז, הבלתי־מזדקן, נותן־העוז,` | an accusative without `את` |
+| 6.24.8b | `– *המשובח (?)* – לא לפני המתגרה, מומרץ־בידי־הַדַּסְיוּ;` | `– *המשובח (?)* – לא לפני המתגרה, המומרץ־בידי־הַדַּסְיוּ;` | a dangling participle |
+| 6.28.4c, 6.28.4d | `לאורך חוסר־הפחד רחב־הצעד שלו הן, / הפרות, של בן התמותה הזובח, נודדות לכל עבר.` | `הן, לאורך חוסר־הפחד רחב־הצעד שלו, / של בן התמותה הזובח, נודדות לכל עבר – הפרות.` | two genitives and two subjects could not be followed |
+| **Hebrew: a bare word that is another word (niqqud only)** | | | |
+| 6.3.7d | `בעלות` | `בַּעֲלוֹת` | heard "ownership" |
+| 6.4.1d, 6.10.6a | `חפץ` | `חָפֵץ` | heard "object" |
+| 6.4.2d, 6.18.4d, 6.30.2c | `נהיה` | `נִהְיָה` | heard "we shall be" |
+| 6.5.2d | `שמו` | `שָׂמוּ` | heard "his name" |
+| 6.8.7b, 6.16.30a | `שמור` | `שְׁמוֹר` | heard "guarded" |
+| 6.9.4a | `ראו` | `רְאוּ` | heard "they saw" |
+| 6.15.12b | `מקלון` | `מִקָּלוֹן` | heard "a small stick" |
+| 6.19.3b | `מדוד` | `מְדוֹד` | heard "measured" |
+| 6.23.8a | `התבסם` | `הִתְבַּסֵּם` | heard "he got drunk" |
+| 6.23.9b | `מלאו` | `מַלְּאוּ` | heard "they filled" |
+| 6.24.9b | `הושט` | `הוֹשֵׁט` | heard "was held out" |
+| 6.24.10a | `התלווה` | `הִתְלַווֵּה` | heard "he accompanied" |
+| 6.31.1b | `שמת` | `שַׂמְתָּ` | heard "that died" |
+| 6.33.3c | `קטול` | `קְטוֹל` | heard "slain" |
+| 6.34.4b | `הושט` | `הוּשַׁט` | heard "hold out!" |
+
+**What the sample showed.** 6.4, 6.13, 6.18, 6.22, 6.29 (184 lines, every word with its Zurich morphology): no wrong case, mood, tense, voice or attachment; only the doubled noun of 6.4.8a. Reviewer 1's fidelity reading is sound (far below one error in 40 lines), so the full comparison was not extended.
+A lighter one was: all the other 1,118 lines against the text, with the morphology printed only for the subjunctives, optatives, imperatives, infinitives, ablatives, vocatives and the middle of √*dhā*. It gave 6.4.8b and 6.17.12c, nothing else. `gra` and `mw` were not opened again for single words; the cruxes and their marks were left as they stand.
+What reviewer 1 did not hear is what part 6's reviewer named: vocatives beside a noun (most of them without `(אתה)`, which the same part uses elsewhere), and bare imperatives.
+**Consistency** by script, lemma → Hebrew and Hebrew → lemmas, 6.1–6.34 against 6.35–6.75 (word analyses): about 110 lemmas flagged, all but the two above splits of sense or already recorded (§11.71–§11.75). The script passes two Hebrew words that share their consonants, so a split of form inside one root can still stand.
+**Headings, intros, contexts:** the heading of 6.1.3–4 said "the first who followed the light": now `אחרי אַגְנִי הזוהר`. Intros: 6.4 ("light between the halves": the line spreads the halves), 6.8 (the two Dhiṣaṇās told as heaven and earth: now `כנראה`), 6.19 and 6.29 (a request told as a fact), 6.20 ("two demons": the text has two names), 6.21 (the poet as the last of the line: now `כנראה`), 6.31 (`האל אחד`: now `לבדו`). Contexts of 6.1–34: the same in 6.8, 6.20, 6.31; an "altar" in 6.11.
+**Left to the coordinator**
+- **Niqqud in the older books, the same traps:** the imperative `הוֹשֵׁט` is bare in 3.1.22c, 3.36.9d, 3.36.10a, 4.2.20d, 4.12.5d, 4.32.7c, 7.5.9c, 7.16.8d, 7.88.6d, and the passive `הוּשַׁט` in 2.41.2b, 4.47.1a; `הִתְלַווֵּה` in 3.53.17d, 5.31.2b; `מִקָּלוֹן` in 7.4.9b (= 6.15.12b, same wording); `בַּעֲלוֹת` in 6.44.23a and 10.18.7a. Bare `חפץ`, `שמו` (√*dhā*), `שמת`, `מדוד`, `מלאו` occur in some lines of each book: by script in the consistency pass.
+- 3.32.7b = 6.19.2b `הרם, הנישא, …`: accusatives, heard as nominatives; `את הרם` would have to go into both. Not changed.
+- *taráṇi* `החש` (all books; 6.1.5c) is heard as "who feels"; `רדוף אחר` in F32c could be `רְדוֹף` (6.4.8b now has it).
+
+`build` done; `verify RV6.1-34 --strict`: problems 0 (one repeated-line difference, 6.16.40c, justified); `check_bible_quotes.py`: 0.
+
 ## Parallels index
