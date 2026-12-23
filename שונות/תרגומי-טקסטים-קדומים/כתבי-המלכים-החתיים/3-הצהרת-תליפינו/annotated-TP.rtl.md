@@ -1004,7 +1004,6 @@
 `{URU}ḫa-at]-tu-ši-ma ú-e-da-an-te-eš URU{DIDLI.ḪI.A} ⸢pa-aḫ-ḫa⸣-aš-nu-wa-an-⸢te-eš⸣`
 > ובחַתּוּשָׁה הערים הבנויות שמורות (הן).
 - **פירוק:** `{URU}ḫa-at]-tu-ši-ma` – Ḫattuša (place), d.-l. + -ma (partly restored) ("ובחתושה"); `ú-e-da-an-te-eš` – wedant- "built, fortified", nom. pl. ("הבנויות"); `URU{DIDLI.ḪI.A}` – URU "city", pl. ("הערים"); `⸢pa-aḫ-ḫa⸣-aš-nu-wa-an-⸢te-eš⸣` – paḫḫašnuwant- "guarded, protected", nom. pl. ("שמורות").
-- **הערות:**
 
 ### 35.2
 `[ nu]-uš le-e tar-na-at-ti ú-e-da-an-te-eš URU{⸢DIDLI.ḪI.A⸣} K[UR-ia-aš]`
