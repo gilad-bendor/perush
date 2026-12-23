@@ -16,6 +16,9 @@ Translate, complete, the two great Sumerian poems about the destruction of a cit
 |---|---|---|---|---|---|
 | 1 | `1-הקינה-על-אור/` | The Lament for Ur | ETCSL 2.2.2 (`../sources/ETCSL/2.2.2--Lament-for-Ur/`); ORACC Q000379 for lemma + morph | 442 (1–438 + 18A, 100A, 209A, 432A) | `annotated-1.rtl.md` (1–170, *kirugu* 1–4), `annotated-2.rtl.md` (171–329, 5–7), `annotated-3.rtl.md` (330–438, 8–11) |
 | 2 | `2-קללת-אכד/` | The Curse of Agade | ETCSL 2.1.5 (`../sources/ETCSL/2.1.5--Curse-of-Agade/`); ORACC Q000375 | 284 OB + 37 Ur III (labels `A1`…`F7`) | `annotated-1.rtl.md` (1–148), `annotated-2.rtl.md` (149–281 + A1–F7) |
+| 3 | `3-הקינה-על-שומר-ואור/` | The Lament for Sumer and Urim | ETCSL 2.2.3; ORACC Q000380 | 524 | see "Status" |
+| 4 | `4-הקינה-על-ניפור/` | The Lament for Nibru (Round 12 run 2) | ETCSL 2.2.4 (`../sources/ETCSL/`) | 326 | `annotated-1.rtl.md`, `annotated-2.rtl.md` |
+| 5 | `5-הקינה-על-ארידו/` | The Lament for Eridug, with the Urim version (Round 12 run 2) | ETCSL 2.2.6 | 180 of 191 (A75–80, C54–58 out: damage) | `annotated.rtl.md` |
 
 Rank 3: ETCSL's English (both). Rank 5: Kramer 1940 (`../sources/Kramer-1940--AS-12--Lamentation-over-Ur/`, local only). Not available: Samet 2014, Cooper 1983 (lending only), Jacobsen 1987, Michalowski 1989, Dobbs-Allsopp 1993 (`../sources/_records-only--City-laments/`).
 
@@ -46,3 +49,5 @@ Rank 3: ETCSL's English (both). Rank 5: Kramer 1940 (`../sources/Kramer-1940--AS
 `parallels-index.md`: 475 rows from five file indexes (Lamentations first), with the coordinator's key findings at the top. Five sequential translators (LU 1–170; 171–329; 330–438; CA 1–148; 149–281 + A1–F7), the renderings merged after each run (`renderings.md` §9).
 
 **Project 3, the Lament for Sumer and Urim** (ETCSL 2.2.3, Round 6 run 4, 2026-11-07): **complete (first draft)**, 524 entries in two files (1–284, 289–519), one translator, three passes and an independent fidelity review; base from the live ETCSL page (`tools/etcslhtml2md.py`) + ORACC Q000380; `lament_tools.py` key LSU; `3-הקינה-על-שומר-ואור/translation.rtl.md` (generated); print stub `../הדפסה/קינות-על-ערים/3-הקינה-על-שומר-ואור.rtl.md`. Its terms: the project's `renderings.md`; decisions: its `project.md`; merged here: `renderings.md` §10.
+
+**Projects 4 and 5, the Laments for Nibru and Eridug** (Round 12 run 2, 2026-12-23): **complete (first draft)**, 326 + 180 entries; one translator, three passes; then a fresh reviewer, partly blind (34 + 24 lines changed). Base ETCSL's TEI with its lemmas (no ORACC); `lament_tools.py` keys LNI, LER (`skip` holds the lines left out); data by `../tools/sux_companions.py`. Print stubs in `../הדפסה/קינות-על-ערים/`. Merged: `renderings.md` §12. All five Sumerian city laments are now here (Uruk's, 2.2.5, is not translated). In this run the index builder learnt `####` headings: 87 rows of the Lament for Sumer and Urim had never entered `parallels-index.md`.

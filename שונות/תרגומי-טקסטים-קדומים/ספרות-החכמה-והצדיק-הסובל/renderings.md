@@ -405,3 +405,11 @@ epithet; *qablu* `קרב` beside *qerbu* (vocalized); *emēdu* by sense (`השי
 2026-11-15 harmonization (after Round 8) (`../reports/round-8/harmonization-batch-B.md`): *perʾu* = `חֹטֶר` (Gilgameš I 133, V 94, 170; `צֶאֱצָא` is *bukru*'s): PM 38 `יפריחו את חוטריו`.
 
 **2026-12-22 harmonization (after Round 10):** *nīru* `עול` and *abšānu* `מוטה` as in Enūma eliš, Atra-ḫasīs and everywhere else (the Theodicy had them the other way round): Th 74, 176 (*sarmāʾu* = *nīru* by the ancient commentary), 240; Sum. *ten* of the heart `צינן` (was `שיכך`): SU 274, 275.
+
+## 13. Round 12 run 2 (2026-12-23): project 9, A Man and his God (MH; Sumerian)
+Fixed strings and the table "does the restoration answer the complaint?": its `project.md`. The corpus rules from it:
+- *gu-gin₇ … si-il* `כחוט … פילח`; *šag₄ … ḫuĝ* `הָנִיחַ את הלב`; *ur₅ uš₂* `הכָּבֵד מת`, *šag₄ sag₃* `הלב נכה`; *šu ḫul dug₄* `יד רעה שלח ב־` (as the laments).
+- *la₂* + dative `פָּחוּת`; *gal-an-zu* `רב־דעת`; *su-gu₇* `מחסור`; *zaraḫ* `אנקה`; *šu-kin* `השתחוויה`; *lu₂-lul* `איש השקר`; *šag₄-ne-ša₄* `תחנונים`.
+- *niĝ₂-gig* suffered (75) `הדבר המר`, not `תועבה`; *ud na-me* with a negation `בשום יום` (104).
+- *ḫa-lam* `האבוד` / *bur₂* `*הגלוי*` / *bad* `*הפתוח*`: the forgotten and the open sins (106–107, 114).
+- `הִנִּיחָה` (laid) is always vocalized: `הניחה` reads "soothed", the poem's own word for *ḫuĝ*.

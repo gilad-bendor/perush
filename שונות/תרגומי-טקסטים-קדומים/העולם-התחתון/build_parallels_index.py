@@ -30,6 +30,9 @@ PROJECTS = [
     # Round 4, run 5 (2026-10-24)
     ('ER', os.path.join(A, '5-ארה-ואישום'), ['annotated.rtl.md']),
     ('DD', os.path.join(A, '6-חלומו-של-דומוזיד'), ['annotated-1.rtl.md', 'annotated-2.rtl.md']),
+    # Round 12, run 2 (2026-12-23)
+    ('DGA', os.path.join(A, '7-דומוזי-וגשתין-אנה'), ['annotated.rtl.md']),
+    ('IBL', os.path.join(A, '8-איננה-ובילולו'), ['annotated.rtl.md']),
 ]
 OUT = os.path.join(A, 'parallels-index.md')
 G = {'א': 1, 'ב': 2, 'ג': 3, 'ד': 4, 'ה': 5, 'ו': 6, 'ז': 7, 'ח': 8, 'ט': 9, 'י': 10, 'כ': 20, 'ל': 30, 'מ': 40, 'נ': 50,

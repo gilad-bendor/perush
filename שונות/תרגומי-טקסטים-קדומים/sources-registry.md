@@ -404,6 +404,9 @@ Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_o
 - **SEAL** (© HUJI, ignored; `sources/SEAL/<Text>--node-<N>/`: html, `seal2md.py` → md, `seal_base.py` → `base.tsv`), **base texts**: 7493 / 7494 Agušaya A / B, 7495 Ammī-ditāna's hymn, 7498 the Louvre hymn, 1808 a man and his god, 1813 "Ištar Baghdad", 1829 Anuna (PBS 1/1 2), 1814 the prayer to Marduk (CT 44 21 with its late copies; `--lead b`), 1815 Mama, 7511 Papulegara, 7521 the hymn of Hammurabi CT 21 40–42 (bilingual), 26600 / 26977 YOS 11 22 / 23 (**23 has no English**). Taken but not translated: 7523 (UET 1 146 // VS 24 41, too damaged).
 - **eBL** lists "Prayer to Marduk 1" (L/3/1) without lines (2026-12-22): check again. Records only: Starr 1983, *The Rituals of the Diviner* (YOS 11 22–23), not reachable – our reading of YOS 11 23 should be compared with it; Oshima 2011 (the Marduk prayers), known here only through SEAL.
 
+### 4.4ag Sumerian companions II (four corpora; Round 12 run 2, 2026-12-23)
+- **`ETCSL/2.2.4--Lament-for-Nibru/`, `2.2.6--Lament-for-Eridug/`, `1.4.1.1--Dumuzid-and-Geshtin-ana/`, `1.4.4--Inana-and-Bilulu/`, `5.5.2--Elegy-on-the-death-of-Nannaya/`, `5.5.3--Elegy-on-the-death-of-Nawirtum/`, `5.2.4--Man-and-his-god/`, `6.1.04`, `6.1.05`, `6.1.08`, `6.1.13--Proverbs-Collection-…/`** (2026-12-23; CC BY-NC-SA, committed): c- and t-XML from the OTA 2518 zip, converted with `tools/etcsl2md.py`; base texts (rank 1), read by `tools/sux_companions.py`. No ORACC copy (unreachable): the gates are licensed by ETCSL's TEI lemmas. Records only (©, not consulted): Tinney 1996 (Nibru), Green 1978 (Eridug), Alster 1997 (the proverbs), Kramer 1955 and 1960 (A Man and his God, the elegies), Jacobsen and Kramer 1953 (Inana and Bilulu).
+
 ## 9. Paid sources
 
 Buying is the user's decision; ask before assuming. Status as of 2026-10-16, ranked by value for the current work:

@@ -126,3 +126,14 @@ The project's `2-משלים-שומריים/renderings.md` (21 rows added) binds.
 ## 10. 2026-12-23 harmonization (after Round 11)
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *nitalam* `בת־זוג` (was `אשה`; = *mu-ud-na* B81, C5, C13): proverbs c1 A75. Kept: *dam tuku* `לקח אשה` (in D13 `נשא` would repeat *il₂*).
+
+## 11. Round 12 run 2 (2026-12-23): the proverb collections 4, 5, 8 and 13; project 4, Lu-diĝira's elegies (NAN, NAW)
+Fixed strings: each `project.md`. The corpus rules from them:
+- **Names:** Nannaya (the father, not the goddess Nanaya) `נַנָּיָה`; Nawirtum `נַוִּירְתּוּם`; Lu-diĝira `לוּ־דִּינְגִּירָה`.
+- **Quotations:** a written *-e-še* takes `– כך אמר` (`אמרה`, `אמרו`), also in 1.D6, 1.D105, 2.A113, 2.A117. A fable's opening *u₃-…*: `X – אחרי ש…:`.
+- **Animals:** *ur-gir₁₅*, *ur* `כלב`, *ur-tur* `גור`, *nig* `כלבה`; *ur-bar-ra* `זאב`; *ur-maḫ* `אריה`, *piriĝ* `לביא`; *anše* `חמור`, *anše-kur* `סוס`; *udu ḫi-a* `צאן`; *maš₂* `גדי`, *maš₂ gal* `תיש`.
+- **Body:** *bid₃* `פי־הטבעת` in every collection (1.115 and 2.100 changed from `צואה`, which is *še₁₀*'s); *gu-du* `עכוז`; *dur₂* `אחוריים` / `מושב`. *kud-ku₅-ra₂* `קיטע`, *ad₄* `חיגר`, *ba-za* `נכה`.
+- **People:** *lu₂-IM* `פושע` / *lu₂ gen₆-na* `איש נכון`; *galam* `נוכל`; *lu₂-gub-ba* `לוּגוּבָּה` (not `נביא`); *gir₅* `זר` (not `גֵּר`: that would write Exodus into 13.57).
+- **Death (the elegies):** *gaba ri* `פגש`; *ki-lul-la* `מקום־הרצח`; *ug₅* `המית` / `הומת`; *kur* `הארץ`; *a-pap* `צינור־הנסך`; *ki-naĝ* `מקום־השתייה`; *šul-a-lum* `עונש`; *si-il* `פילח`; *dim₂-ma kur₂* `שינה את טעמו`.
+- **Unread stays unread:** *SIG₇-a* `ה…`; the *DU* that opens a speech `*עתה*`; *ur mu₂-da* `כלב *שוטה*` (the word is "to grow"; "rabid" is ETCSL's).
+- **Damage:** a proverb with fewer than two readable words, or under 60 % readable, is left out; the lists stand in the report and in `kol_tools.py` (`drop`).
