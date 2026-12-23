@@ -120,3 +120,44 @@ K5's "rites `טקס`" needs the words "by sense".
   JS 1:10, 13, 16, 21, 24 `ותשים אותו במקומו!` / `וישימו …` (`ובמקומו תשים אותו` reads "and instead of it"): **this replaces the fixed string of translator 2's table**, at all five copies.
   JS 1:119 `ומתחת (לה) לחם־צבא` (it read "and beneath a soldier-bread").
 - **For other texts:** `ישן` "asleep" stands unvocalized in HE 4:15 (`וכחמור ישן`: "an old donkey"); a trap row for `ישן` with *šupp-* would catch it.
+
+### Reviewer 2, D1, D8, D10, D12
+Written 2026-12-23. All 642 entries read three times, separately: against the transliteration and the manuscripts (then rank 3, Kapełuś, with HPM's introductions and notes on disk); from the lemma ↔ Hebrew map and a script that sets every near-identical pair of lines side by side; and the `>` lines alone. **90 `>` lines changed** (D1 13, D8 25, D10 11, D12 41), glosses with them. The clean files are not rebuilt.
+
+**(a) Fidelity: 50 lines.**
+- *Brackets (stem restored, or a preserved word bracketed):* D1 80 `[ואותה]`, 97, 147 `[מסובב]`; D8 19, 21, 46, 49 `[ואַל אף אחד]`, 111, 112, 115, 172; D10 4, 8; D12 28, 44, 50, 55 `[הסבתות]`, 109, 127, 144, 206, 221, 268.
+- *Words the scribe left out, now `⟨ ⟩` with a note:* D10 56 `⟨יחלק?⟩`, 63 `⟨זהב⟩`; D12 55 `⟨לשתות⟩`.
+- *Grammar and sense:*
+  D1 56 `ובימים` (accusative of time); D8 23, 24 the silver spring is the object; D8 50 `יתדיין עמו` (the line has no "about them"); D8 185, 186 *apāš* is a nominative ("that man"), not "that vessel";
+  D10 22 `…?`; **D10 39** `ואשר על *המורג* […]` (*kuiš* is the man, resumed by *apāš* in 40); D10 45 one form of *aramni-*; **D10 56–58** *lē kuiški* closes the first clause (so HPM): `"וגם את *המורג* אַל ⟨יחלק?⟩ ממנו / אף אחד, ואַל יתדיין עליו אף אחד;`;
+  D12 107 (`החוצה` was unbracketed and has no sense with "mix"), 111 `משם`, 112 `דרך החלון`, 116 the verb is third person (`יהיו`), 126 `ואת הכסף (ו)את הזהב` (they read as the subject), 147 `על *עמוד מגביהים*`, 154 `אצל הָאָח, למטה`, 186 `את הנפש` (no "his" in the restoration),
+  198 `נוסף על כך` (`עמה` read "her people"), 228 `על ברכי`, 232 (an added `(מעתה)` removed), 272 *danzi* `לוקחים`.
+- *Misreading:* D1 40 `שֵׁם?`; D8 186 `יְעֵה`.
+
+**(b) Consistency: 30 lines.**
+- *namma* `ועוד` (Reviewer 1's ruling, all rites) for `ואז`: D1 15, 78, 85, 86; D8 54, 115; D12 15, 71, 75, 112, 178, 188, 197.
+- *karū* without *kinuna* `כבר` (K5) for `מלפנים`, which also read "in front": D8 87; D12 11, 18, 144.
+- *akuwanna / adanna / waganna pai-* in one order, `נותנים לשתות`: D1 167, 176, 177; D8 80, 94; D10 23; D12 136, 153, 157, 261.
+- *tawal* `תַּוַל` (as LA 1:48): D8 33. *awan katta* with *tarše* `אצל הטרשה, למטה` (as D12 21): D12 73. `שורפים כליל` D10 35. `הוא פורס`, `הוא מקריב` D12 141, 150. The formula's singular `ואותו` after "three breads" (as D1 110): D12 195.
+
+**(c) Hebrew: 12 lines.** D1 49, D12 217 `*עֵרִים*` ("cities"); D8 57 `כַּדֵּי` ("in order to"); D12 231 `שַׂמְנוּ`; D8 35, 36 `[מחברים]` (`פנימה מחברים` is not Hebrew); D8 137 word order; D8 169, 171 `בתוך הערמה`; D8 182 `את המַקּוּיָה`; D12 102 `(לַחַּנְזוֹת) חיות` (it read "animals"); D12 147.
+
+**These replace the fixed strings of translator 2's table:** D1 15; the rows with `נותנים לשתות`; D8 87 `כבר נטוי`; D10 56–57; D10 63 `⟨זהב⟩`; D12 178, 188. All other rounds agree copy against copy, brackets apart (checked by script).
+
+**Notes, headings, introductions.**
+- *Claims no line carries, removed or softened:* D1 1, 2 ("the king is not 'dead'": the text calls him *akkant-*, 17), 3, 7, 12, 77, 100 and 136 (sour bread is not only the gods': 143–146), 105, 132, 137, 149, 153, 178; D8 19, 22, 42, 67, 73, 75, 91, 92, 100, 161, 167; D10 5, 13 (with its footnote), 35, 39, 46;
+  D12 4, 5, 6, 11, 14, 17, 22, 36 (the vine is not yet cut there), 71, 144, 178, 198, 204, 229, 232, 237, 258, 273.
+- *Corrected:* D8 89 (the change of pronoun is reversed at D10 60–61); D1 8, 192 HPM's other construction added; D12 109 (GI 1:126 has the same word as a plant); D12 116.
+- *Without a source on disk, removed:* D8 51 (KUB 30.15+, Otten), D8 75 (Puhvel 1969); the introduction of D1 ("at least fourteen days").
+- *Parallels:* D1 172 now Ps 106:28 (Isa 14:18 had nothing to do with the line); D8 51 now 2 Kgs 23:30 (in 2 Chr 35:24 Josiah is still alive in the chariot); D12 234 now Ps 132:12. **For the index:** these three rows.
+- Headings D8 §§ 10″, 14″, 15‴, 32⁗; D12 §§ 1, 8, 29′, 30′, 42′; the introductions of D1, D10, D12.
+
+**Cruxes.**
+- *Who drinks:* confirmed – no line names the drinker; D8 80–81 ("they give the statue to drink; he drinks the Sun-god") is the only place where the statue may be the subject, and the note says so. HPM's summaries ("the statue is given to drink") go further than the lines of D1. No round says that he stands or sits.
+- *The dead one:* `המת` (*akkant-*), `אִט` (GIDIM, D1 77), `נפש`, `פסל` (ALAM) kept apart as the text has them; there are no bones in these four texts.
+- *Confirmed:* D1 7, 49, 86–87, 139, 149 (starred: a sound or a lament; nothing on disk decides, HPM "laments"); D8 22, 38, 46 ({D}UTU masculine), 94 / 137, 169 (a drawn figure: our reading, said in the note), 176–177, 188; D10 9 (left open), 12; D12 13, 18, 32, 102 (thirty is the sum of the made birds), 109, 124 (open) / 127 (the birds burn beside the statue), 234, 240, 247, 268; D1 33–34 and D8 158 the plural for the wailing women with a singular verb.
+- *Changed:* D8 23, D10 22, 39, 56–58; D12 144 (*1=ia kīzza* "on the one side").
+- *šarā dā-* stays `הרים` for ashes and the vine (D8 63, D10 14, 36, D12 15) beside BT 5 and RC 249 `לקח מעלה`; *karš-* `חתך` (the meadow, as the Laws) / `כרת` (the vine, as the cedar of GI): splits by sense. *šarra-* … -*ši* `חילק … ממנו` ("withhold from him") kept with K4.
+
+**For other texts and the tables.** Nothing to change elsewhere. Trap rows that would have caught errors here: `ערים` with *laknu-* (`עֵרִים`), `שמנו` with *dai-* pret. (`שַׂמְנוּ`), `כדי` with DUG (`כַּדֵּי`). No gate escape is left in the four files (three stale remarks about gates removed).
+**Open.** The clean files must be rebuilt: until then `verify` reports "translation != annotated" for the 90 changed lines and nothing else. No CHD volume is on disk (HPM's note at D10 57 cites CHD Š 295b).

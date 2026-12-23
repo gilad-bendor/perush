@@ -11,9 +11,9 @@
 
 ### 19
 `[ ... KAxU ŠAḪ Š]A KÙ.BABBAR 10 GÍN.GÍ[N PÚ KÙ.BABBAR 20 GÍN.GÍN {GIŠ}AL {GIŠ}MAR IŠT]U KÙ.BABBAR 3 AŠRA ḫališš[ianda ... -]x iyanda`
-> […] [פה של חזיר], של כסף, עשרה שקלים, [מעיין של כסף, עשרים שקל, מכוש (ו)מעדר], בכסף בשלושה מקומות [מצופים …] … עשויים;
-- **פירוק:** `KAxU ŠAḪ` – "mouth of a pig" (restored) ("פה של חזיר"); `Š]A KÙ.BABBAR` – "of silver" ("של כסף"); `10 GÍN.GÍ[N` – "ten shekels" ("עשרה שקלים"); `PÚ KÙ.BABBAR 20 GÍN.GÍN` – "a silver spring, twenty shekels" (restored) ("מעיין של כסף, עשרים שקל"); `{GIŠ}AL {GIŠ}MAR` – "hoe, spade" (restored) ("מכוש ומעדר"); `IŠT]U KÙ.BABBAR` – "with silver" ("בכסף"); `3 AŠRA` – "at three places" ("בשלושה מקומות"); `ḫališš[ianda]` – ḫališšiya- "plate, cover (with metal)", part. (restored ending uncertain) ("מצופים"); `iyanda` – iya- "make", part. n. pl. ("עשויים").
-- **הערות:** דגמים קטנים של כלי איכר, מצופים כסף: המת יקבל מעיין, ומכוש ומעדר לחפור בו פלגים.
+> […] [פה של חזיר], של כסף, עשרה שקלים, [מעיין של כסף, עשרים שקל, מכוש (ו)מעדר], בכסף בשלושה מקומות מצופים […] … עשויים;
+- **פירוק:** `KAxU ŠAḪ` – "mouth of a pig" (restored) ("פה של חזיר"); `Š]A KÙ.BABBAR` – "of silver" ("של כסף"); `10 GÍN.GÍ[N` – "ten shekels" ("עשרה שקלים"); `PÚ KÙ.BABBAR 20 GÍN.GÍN` – "a silver spring, twenty shekels" (restored) ("מעיין של כסף, עשרים שקל"); `{GIŠ}AL {GIŠ}MAR` – "hoe, spade" (restored) ("מכוש ומעדר"); `IŠT]U KÙ.BABBAR` – "with silver" ("בכסף"); `3 AŠRA` – "at three places" ("בשלושה מקומות"); `ḫališš[ianda]` – ḫališšiya- "plate, cover (with metal)", part. (the ending is restored) ("מצופים"); `iyanda` – iya- "make", part. n. pl. ("עשויים").
+- **הערות:** הכלים של הימים האלה, חלקם של כסף וחלקם מצופים כסף: פה החזיר (35), המעיין (23–24), המכוש והמעדר.
 
 ### 20
 `n=at [ ... -n]anz[i]`
@@ -22,27 +22,28 @@
 
 ### 21
 `[na]mma=kan 14 {NA4}paššilu[š? katta išḫ]ūwanzi`
-> ועוד: ארבעה עשר חלוקי־אבן [מטה זורים],
-- **פירוק:** `na]mma=kan` – "further" ("ועוד"); `14 {NA4}paššilu[š` – {NA4}paššila- "pebble", acc. pl. ("ארבעה עשר חלוקי־אבן"); `katta išḫ]ūwanzi` – išḫuwa- "strew" + katta "down", pres. 3pl (restored) ("מטה זורים").
+> ועוד: ארבעה עשר חלוקי־אבן [מטה] זורים,
+- **פירוק:** `na]mma=kan` – "further" ("ועוד"); `14 {NA4}paššilu[š` – {NA4}paššila- "pebble", acc. pl. ("ארבעה עשר חלוקי־אבן"); `katta išḫ]ūwanzi` – išḫuwa- "strew" + katta "down", pres. 3pl ("מטה זורים").
 
 ### 22
 `[ŠÀ].BA 7 ŠA NA4 {NA4}DUḪ.ŠÚ.A 7 ŠA {N[}A4 KÁ.DINGIR.RA]`
 > מהם שבעה של אבן דוּשׁוּ, שבעה של [אֶבֶן־בָּבֶל];
 - **פירוק:** `ŠÀ].BA` – "among them" ("מהם"); `7 ŠA NA4 {NA4}DUḪ.ŠÚ.A` – "seven of dušû-stone" ("שבעה של אבן דוּשׁוּ"); `7 ŠA {N[}A4 KÁ.DINGIR.RA]` – "seven of Babylon-stone" ("שבעה של אֶבֶן־בָּבֶל").
-- **הערות:** אבן דוּשׁוּ (DUḪ.ŠÚ.A, אכדית *dušû*) – זיהויה אינו בטוח (HPM: "rock crystals"); אֶבֶן־בָּבֶל – זכוכית או אבן צבעונית (גם אצל אמבזי, AM 113). אלה אבנים יקרות במקום חלוקי הנחל של הקרקעית.
+- **הערות:** אבן דוּשׁוּ (DUḪ.ŠÚ.A, אכדית *dušû*) – זיהויה אינו בטוח (HPM: "rock crystals"); אֶבֶן־בָּבֶל – זכוכית או אבן צבעונית (גם אצל אמבזי, AM 113). אבנים מיוחדות באות אפוא בין חלוקי האבן שזורים.
 
 
 ## § 6' – (שבר) המעיין, הצינור והפלג
 
 ### 23
 `[ ... ]x PÚ KÙ.BABBAR=ma awan katta daganzi[pi- ... ḫad?]dānzi`
-> […] ומתחת למעיין הכסף, בקרקע […] *דוקרים*?,
-- **פירוק:** `PÚ KÙ.BABBAR=ma` – "silver spring" + -ma ("ו… למעיין הכסף"); `awan katta` – "down along, beneath" ("מתחת"); `daganzi[pi-]` – daganzipa- "ground, floor", d.-l. ("בקרקע"); `ḫad?]dānzi` – ḫatta- "stab, pierce, dig"? ("*דוקרים*?").
+> […] ואת מעיין הכסף למטה, בקרקע […] [*דוקרים*?],
+- **פירוק:** `PÚ KÙ.BABBAR=ma` – "silver spring" + -ma ("ואת מעיין הכסף"); `awan katta` – "down" (43) ("למטה"); `daganzi[pi-]` – daganzipa- "ground, floor", d.-l. ("בקרקע"); `ḫad?]dānzi` – ḫatta- "stab, pierce, dig"? (mostly restored) ("*דוקרים*?").
+- **תרגומים:** HPM: "they [f]ix the silver basin down to the groun[d]" – קובעים את המעיין בקרקע.
 
 ### 24
 `nu PÚ[ … ]iyanzi`
-> והמעיין […] עושים,
-- **פירוק:** `nu PÚ[` – "and the spring" ("והמעיין"); `iyanzi` – iya- "make", pres. 3pl ("עושים").
+> ואת המעיין […] עושים,
+- **פירוק:** `nu PÚ[` – "and the spring", obj. ("ואת המעיין"); `iyanzi` – iya- "make", pres. 3pl ("עושים").
 
 ### 25
 `nu=ššan {GIŠ}Š[EN IŠTU K]Ù.BABBAR GAR.RA tianzi`
@@ -90,8 +91,8 @@
 
 ### 33
 `[1 DUG GEŠ]TIN 1 DUG taw[al ... ]`
-> [כד אחד] של יין, כד אחד של טַוַל […]
-- **פירוק:** `1 DUG` – "one jar" (restored) ("כד אחד"); `GEŠ]TIN` – "wine" ("יין"); `1 DUG taw[al` – tawal, a beer-like drink ("כד אחד של טַוַל").
+> [כד אחד] של יין, כד אחד של תַּוַל […]
+- **פירוק:** `1 DUG` – "one jar" (restored) ("כד אחד"); `GEŠ]TIN` – "wine" ("יין"); `1 DUG taw[al` – tawal, a beer-like drink ("כד אחד של תַּוַל").
 
 
 ## § 8'' – החזיר ופה הכסף: "החזיר מַפנה את המים"
@@ -104,14 +105,14 @@
 
 ### 35
 `[n]=ašta ANA ŠAḪ KAxU KÙ.BABBAR[ anda neianzi]`
-> ולחזיר פה של כסף [פנימה מחברים],
-- **פירוק:** `n]=ašta ANA ŠAḪ` – "to the pig" ("ולחזיר"); `KAxU KÙ.BABBAR` – "a mouth of silver" ("פה של כסף"); `anda neianzi` – nai- "turn" + anda "in" = "attach", pres. 3pl (restored) ("פנימה מחברים").
+> ולחזיר פה של כסף [מחברים],
+- **פירוק:** `n]=ašta ANA ŠAḪ` – "to the pig" ("ולחזיר"); `KAxU KÙ.BABBAR` – "a mouth of silver" ("פה של כסף"); `anda neianzi` – nai- "turn" + anda "in" = "attach", pres. 3pl (restored) ("מחברים").
 - **הערות:** לחזיר החי מולבש חוטם של כסף: חזיר נובר באדמה, וכאן ה"חפירה" שלו מביאה את המים (38).
 
 ### 36
 `[ ... ] ANA 5 artaš=ma=kan 5 D[UG{ḪI.A} KÙ.BABBAR GUŠKIN=ia] ŠA 5 GÍN.GÍN KI.LÁ.BI anda[ neianzi]`
-> […] ולחמש האַרְתּוֹת חמישה כדים [של כסף וזהב], משקלם חמישה שקלים, [פנימה מחברים].
-- **פירוק:** `ANA 5 artaš=ma=kan` – arta-, d.-l. pl. + -ma ("ולחמש האַרְתּוֹת"); `5 D[UG{ḪI.A}` – "five jars" ("חמישה כדים"); `KÙ.BABBAR GUŠKIN=ia` – "silver and gold" (restored) ("של כסף וזהב"); `ŠA 5 GÍN.GÍN KI.LÁ.BI` – "of five shekels their weight" ("משקלם חמישה שקלים"); `anda neianzi` – nai- + anda "attach" (restored) ("פנימה מחברים").
+> […] ולחמש האַרְתּוֹת חמישה כדים [של כסף וזהב], משקלם חמישה שקלים, [מחברים].
+- **פירוק:** `ANA 5 artaš=ma=kan` – arta-, d.-l. pl. + -ma ("ולחמש האַרְתּוֹת"); `5 D[UG{ḪI.A}` – "five jars" ("חמישה כדים"); `KÙ.BABBAR GUŠKIN=ia` – "silver and gold" (restored) ("של כסף וזהב"); `ŠA 5 GÍN.GÍN KI.LÁ.BI` – "of five shekels their weight" ("משקלם חמישה שקלים"); `anda neianzi` – nai- + anda "attach" (restored) ("מחברים").
 
 ### 37
 `[namma ŠAḪ-an] ardušš=a{MUŠEN.ḪI.A} ANA[ PÚ a]nda x[ ... ]`
@@ -148,7 +149,7 @@
 `nu=wa=za GU4{ḪI.A} UDU{ḪI.A} [ANŠ]E.KUR.RA{MEŠ} ANŠE.GIR.NUN.NA{ḪI.A} ša[kruandaru]`
 > ושוורים, צאן, סוסים ופרדים [ישתו]!"
 - **פירוק:** `nu=wa=za GU4{ḪI.A}` – "cattle" ("ושוורים"); `UDU{ḪI.A}` – "sheep" ("צאן"); `ANŠ]E.KUR.RA{MEŠ}` – "horses" ("סוסים"); `ANŠE.GIR.NUN.NA{ḪI.A}` – "mules" ("ופרדים"); `ša[kruandaru]` – šakruwai- "water, drink (of animals)", imp. 3pl mp. (restored) ("ישתו").
-- **הערות:** המים אינם לשתיית המת עצמו אלא לעדריו: המת הוא בעל מקנה, ובעולמו צריך מעיין וכַר (73–75).
+- **הערות:** המים הם לבהמות; אותם מיני בהמות ירעו "לו" בַּכַּר (75).
 
 ### 43
 `1 GU4 7 UDU{ḪI.A}=i[a] A-NA PÚ auwan katta ḫad[danzi]`
@@ -156,7 +157,7 @@
 - **פירוק:** `1 GU4` – "one ox" ("שור אחד"); `7 UDU{ḪI.A}=i[a]` – "seven sheep" + =ya ("וגם שבע צאן"); `A-NA PÚ` – "to, at the spring" ("אל המעיין"); `auwan katta` – "down" ("למטה"); `ḫad[danzi]` – ḫatta- "stab", pres. 3pl ("דוקרים").
 
 
-## § 10'' – הזקנה והמאזניים: "ואיש לא יחלק אותם ממנו"
+## § 10'' – הזקנה והמאזניים: "ואַל אף אחד יחלק אותם ממנו"
 
 ### 44
 `namma AN[A]!? 3 NINDA ān 1 NINDA.GUR4.RA GA.KIN.AG {MUNUS}Š[U.GI dāi]`
@@ -172,7 +173,7 @@
 
 ### 46
 `[n=]at?=kán? [{MUNUS}Š]U.GI {D}UTU-i menaḫḫanda ēpz[i]`
-> [ואותם] הזקנה כלפי אֵל הַשֶּׁמֶשׁ מחזיקה,
+> ואותם הזקנה כלפי אֵל הַשֶּׁמֶשׁ מחזיקה,
 - **פירוק:** `n=]at?=kán?` – "and them" ("ואותם"); `{MUNUS}Š]U.GI` – "the Old Woman" ("הזקנה"); `{D}UTU-i` – the Sun-god, d.-l. ("אֵל הַשֶּׁמֶשׁ"); `menaḫḫanda` – "facing" ("כלפי"); `ēpz[i]` – ēpp- "hold", pres. 3sg ("מחזיקה").
 - **תרגומים:** HPM: "hold[s] it in front of the Sun-goddess" – אלת השמש, מן הסתם זו של עולם המתים; הסימן {D}UTU אינו מבחין, ואצלנו `אֵל הַשֶּׁמֶשׁ` כבכל הטקסטים, משום שאין כאן *taknaš* "של האדמה".
 
@@ -188,14 +189,14 @@
 
 ### 49
 `nu=war=at=ši=ššan šarr[izzi lē kuiški]`
-> ואַל [אף אחד] יחלק אותם ממנו,
+> [ואַל אף אחד] יחלק אותם ממנו,
 - **פירוק:** `nu=war=at=ši=ššan` – "and them, from him" ("ו… אותם ממנו"); `šarr[izzi` – šarra- "divide, separate", pres. 3sg ("יחלק"); `lē kuiški` – "let no one" (restored) ("אַל אף אחד").
 - **הערות:** *šarra-* "לחלק": להפריש ממנו מה שהוא שלו. הזקנה חוששת לא ממוות אלא מגזל: שמישהו (בעולם שאליו הוא הולך? הטקסט אינו אומר) יערער על רכושו של המת.
 
 ### 50
 `[ḫa]nnari=ia=wa=šši=ššan l[ē kuiški]`
-> וגם [אַל אף אחד] יתדיין עליהם עמו!"
-- **פירוק:** `ḫa]nnari=ia=wa=šši=ššan` – ḫanna- mp. "judge, litigate", pres. 3sg + =ya + =šši "with him" ("וגם … יתדיין … עמו"); `l[ē kuiški]` – "let no one" (restored) ("אַל אף אחד").
+> וגם אַל [אף אחד] יתדיין עמו!"
+- **פירוק:** `ḫa]nnari=ia=wa=šši=ššan` – ḫanna- mp. "judge, litigate", pres. 3sg + =ya + =šši "with him" ("וגם … יתדיין … עמו"); `l[ē kuiški]` – "let no one" (kuiški restored) ("אַל אף אחד").
 - **הערות:** המשפט החתי נכנס אל העולם שאחרי המוות: אֵל הַשֶּׁמֶשׁ, השופט, מתבקש להבטיח את קניינו של המת מפני תביעה.
 
 
@@ -205,8 +206,8 @@
 `[n=ašt]a {GIŠ}GIGIR ašannaš šer ANA ALAM[ akūwanna pianzi]`
 > ועל מרכבת־הישיבה לפסל [נותנים לשתות];
 - **פירוק:** `n=ašt]a` – nu + -ašta ("ו־"); `{GIŠ}GIGIR ašannaš šer` – "chariot of sitting" + šer "upon" ("על מרכבת־הישיבה"); `ANA ALAM` – "to the statue" ("לפסל"); `akūwanna pianzi` – "they give to drink" (restored) ("נותנים לשתות").
-- **הערות:** ALAM הוא הפסל של המת. הלוחות של הימים 3–7 אבודים כאן; לפי קטע אחר של הטקס (KUB 30.15+, H. Otten) הנשים אוספות ביום השלישי את העצמות מן השרֵפה. מעתה עושים עם הפסל מה שעושים עם אדם: משקים אותו, מסיעים אותו ומושיבים אותו. "מרכבת־ישיבה" – מרכבה שיושבים בה, ולא מרכבת מלחמה.
-- **הקבלה:** [divergence] המלך המת במרכבה ↔ `וַיַּעֲבִירֻהוּ עֲבָדָיו מִן הַמֶּרְכָּבָה וַיַּרְכִּיבֻהוּ עַל רֶכֶב הַמִּשְׁנֶה` (דברי הימים ב לה:כד): שם גופו של יאשיהו, כאן פסל.
+- **הערות:** ALAM הוא הפסל; HPM מסכמת את הסעיף: "The statue of the deceased seated in the sitting-chariot is given to drink". הלוחות של הימים 3–7, שמן הסתם אמרו מתי ואיך נעשה, אבודים כאן. רק תחילת היום השלישי שרדה בלוח אחר (KUB 30.15+ Vs. 1–2): "כאשר ביום השלישי מאיר היום, הנשים הולכות אל ה־*uktūri* לאסוף את העצמות", ומכבות את האש בשכר, ביין וב־*walḫi*. מעתה עושים עם הפסל מה שעושים עם אדם: משקים אותו, מסיעים אותו ומושיבים אותו. "מרכבת־ישיבה" – מרכבה שיושבים בה, ולא מרכבת מלחמה.
+- **הקבלה:** [divergence] המלך המת במרכבה ↔ `וַיַּרְכִּבֻהוּ עֲבָדָיו מֵת מִמְּגִדּוֹ` (מלכים ב כג:ל): שם גופו של יאשיהו, כאן פסל.
 
 ### 52
 `[{L]}Ú.MEŠNAR=ma {D}UTU ŠAMÊ IŠTU {GI[}Šḫunzinarit SÌR-RU]`
@@ -220,8 +221,8 @@
 
 ### 54
 `namma=an=ka[n ... ]`
-> ואז אותו […]
-- **פירוק:** `namma=an=ka[n` – "then it" ("ואז אותו").
+> ועוד: אותו […]
+- **פירוק:** `namma=an=ka[n` – "further, it" ("ועוד … אותו").
 
 
 ## § 12'' – החזיר בגומה; הכסף אל בית־האבן
@@ -238,8 +239,8 @@
 
 ### 57
 `ANA MUŠEN{ḪI.A}=i[a?=kan DUG{ḪI.A} KÙ.BABBAR GUŠ]KIN-ia arḫa danzi`
-> וגם מן הציפורים [את כדי הכסף] והזהב לוקחים הלאה,
-- **פירוק:** `ANA MUŠEN{ḪI.A}=i[a` – "from the birds" + =ya ("וגם מן הציפורים"); `DUG{ḪI.A} KÙ.BABBAR` – "silver jars" (restored) ("את כדי הכסף"); `GUŠ]KIN-ia` – "and gold" ("והזהב"); `arḫa danzi` – dā- + arḫa ("לוקחים הלאה").
+> וגם מן הציפורים [את כַּדֵּי הכסף] והזהב לוקחים הלאה,
+- **פירוק:** `ANA MUŠEN{ḪI.A}=i[a` – "from the birds" + =ya ("וגם מן הציפורים"); `DUG{ḪI.A} KÙ.BABBAR` – "silver jars" (restored) ("את כַּדֵּי הכסף"); `GUŠ]KIN-ia` – "and gold" ("והזהב"); `arḫa danzi` – dā- + arḫa ("לוקחים הלאה").
 
 ### 58
 `ANA {GIŠ}ŠEN-ia=ka[n KÙ.BABBAR arḫ]a danzi`
@@ -282,7 +283,7 @@
 `nu SA[G.DU{MEŠ} ANŠE.KUR.RA{MEŠ} SAG.DU]{MEŠ} GU4{MEŠ} kuwapi warandat`
 > והיכן שראשי [הסוסים (ו)ראשי] השוורים נשרפו,
 - **פירוק:** `SA[G.DU{MEŠ} ANŠE.KUR.RA{MEŠ}` – "heads of horses" ("ראשי הסוסים"); `SAG.DU]{MEŠ} GU4{MEŠ}` – "heads of oxen" ("ראשי השוורים"); `kuwapi` – "where" ("היכן ש־"); `warandat` – war- "burn", pret. 3pl mp. ("נשרפו").
-- **הערות:** ראשי הסוסים והשוורים נשרפו ביום קודם, בחלק שאבד. לשם נאסף כל מה שנשרף אחר כך: מקום אחד מקבל את כל מה שנעשה אפר בשביל המת.
+- **הערות:** ראשי הסוסים והשוורים נשרפו מן הסתם ביום קודם, בחלק שאבד. לשם נאסף כל מה שנשרף אחר כך: מקום אחד מקבל את כל מה שנעשה אפר בשביל המת.
 
 ### 65
 `n=uš apiya išḫūw[anzi]`
@@ -291,7 +292,7 @@
 - **הקבלה:** [equivalent] זריית האפר ↔ `וַיִּשְׂרֹף בָּאֵשׁ וַיִּטְחַן עַד אֲשֶׁר דָּק` (שמות לב:כ), והמשכו `וַיִּזֶר` על המים: שם לביזוי, כאן כמתנה.
 
 
-## § 14'' – חותכים כַּר ומושיטים אותו אל אֵל הַשֶּׁמֶשׁ
+## § 14'' – חותכים כַּר ומחזיקים אותו כלפי אֵל הַשֶּׁמֶשׁ
 
 ### 66
 `[namma {G]}IŠAL {GIŠ}MAR apē=pat ŠA GIŠ danzi`
@@ -303,7 +304,7 @@
 `n=ašta Ú[.SAL-lu karša]nzi`
 > ואת הַכַּר [חותכים],
 - **פירוק:** `n=ašta Ú[.SAL-lu` – Ú.SAL (wellu-) "meadow", acc. ("ואת הַכַּר"); `karša]nzi` – karš- "cut (off)", pres. 3pl (restored) ("חותכים").
-- **הערות:** חותכים חתיכת אחו ממשית, רגבי עשב, ומגישים אותה: החלק עומד במקום השלם, ומי שמחזיק ברגב מחזיק בכר כולו.
+- **הערות:** מן הסתם חותכים חתיכה מן האחו: אפשר להניח אותה על לחם (68), להחזיק אותה (69), לשאת אותה ולזרות אותה (77–78).
 
 ### 68
 `nu=ššan Ú.SAL-la12 {MUNUS}ŠU.GI ANA NINDA.GUR4.RA [šer dāi]`
@@ -331,13 +332,13 @@
 - **פירוק:** `nu ki[ššan]` – "and thus" ("ו… כך"); `memai` – mema- "speak", pres. 3sg (restored) ("אומרת").
 
 
-## § 15''' – "עשה לו את הַכַּר הזה למותר, אֵל הַשֶּׁמֶשׁ!"
+## § 15''' – "וגם את הַכַּר הזה, אֵל הַשֶּׁמֶשׁ, עֲשֵׂה לו למותר!"
 
 ### 73
 `kunn=a=wa=šši Ú.SAL-la {D}UTU-uš āra iyan ḫarak`
 > "וגם את הַכַּר הזה, אֵל הַשֶּׁמֶשׁ, עֲשֵׂה לו למותר!
 - **פירוק:** `kunn=a=wa=šši` – kā- "this", acc. + =a "also" + -wa + =šši "for him" ("וגם את … הזה … לו"); `Ú.SAL-la` – Ú.SAL "meadow", acc. ("הַכַּר"); `{D}UTU-uš` – the Sun-god, nom. as voc. ("אֵל הַשֶּׁמֶשׁ"); `āra iyan ḫarak` – āra "right, permitted" + iya- "make", part. + ḫark-, imp. 2sg ("עֲשֵׂה למותר").
-- **הערות:** *āra* הוא מה שמותר וראוי (היפוכו "לא *āra*", אסור). האֵל מתבקש לעשות את הַכַּר לקניין כשר של המת, כמו שמלך נותן קרקע.
+- **הערות:** *āra* הוא מה שמותר וראוי (היפוכו "לא *āra*", אסור). האֵל מתבקש לעשות את הַכַּר לדבר המותר למת, שלו כדין.
 - **הקבלה:** [equivalent] כַּר רחב לעדריו של אדם ↔ `יִרְעֶה מִקְנֶיךָ בַּיּוֹם הַהוּא כַּר נִרְחָב` (ישעיהו ל:כג); [divergence] שכרו של המת ↔ `וְאֵין עוֹד לָהֶם שָׂכָר כִּי נִשְׁכַּח זִכְרָם` (קהלת ט:ה).
 - **הערת שוליים:** המלך המת מקבל לעולמו כַּר, ובו ירעו שוורים, צאן, סוסים ופרדים; אֵל הַשֶּׁמֶשׁ, השופט, מתבקש שאיש לא יערער על קניינו.
 
@@ -350,7 +351,7 @@
 `nu=wa=šši=kan kēdani ANA Ú.SAL GU4{ḪI.A} UDU{ḪI.A}=ia ANŠE.KUR.RA{MEŠ} ANŠE.GÌR.NUN.NA{ḪI.A} ušeddu`
 > ובכַּר הזה ירעו לו שוורים וגם צאן, סוסים, פרדים!"
 - **פירוק:** `nu=wa=šši=kan` – "and for him" ("ו… לו"); `kēdani ANA Ú.SAL` – "in this meadow" ("בכַּר הזה"); `GU4{ḪI.A} UDU{ḪI.A}=ia` – "cattle and sheep" ("שוורים וגם צאן"); `ANŠE.KUR.RA{MEŠ}` – "horses" ("סוסים"); `ANŠE.GÌR.NUN.NA{ḪI.A}` – "mules" ("פרדים"); `ušeddu` – weši-(ya-) "graze", imp. 3sg ("ירעו").
-- **הערות:** עולם המתים של המלך אינו חושך אלא אחו עם עדרים. J. Puhvel (1969) השווה את הַכַּר הזה לאחו של המתים במסורות הודו־אירופיות אחרות.
+- **הערות:** השורות אינן אומרות היכן הַכַּר; ב־D12 246 המת הוא ש"הולך" אליו.
 - **הקבלה:** [divergence] ↔ `אֶל אֶרֶץ חֹשֶׁךְ וְצַלְמָוֶת` (איוב י:כא).
 
 ### 76
@@ -380,7 +381,7 @@
 
 ### 80
 `namma=ššan ANA ALAM {GIŠ}GIGIR ašannaš šer akūwanna pianzi`
-> ועוד: לפסל, על מרכבת־הישיבה, לשתות נותנים,
+> ועוד: לפסל, על מרכבת־הישיבה, נותנים לשתות,
 - **פירוק:** `namma=ššan` – "further" + -šan ("ועוד"); `ANA ALAM` – "to the statue" ("לפסל"); `{GIŠ}GIGIR ašannaš šer` – "on the chariot of sitting" ("על מרכבת־הישיבה"); `akūwanna` – eku- "drink", inf. ("לשתות"); `pianzi` – pai- "give", pres. 3pl ("נותנים").
 
 ### 81
@@ -420,8 +421,8 @@
 
 ### 87
 `nu {GIŠ}ZA.LAM.GAR apēdani=pat pidi karū šiyan`
-> ואוהל במקום ההוא ממש מלפנים נטוי;
-- **פירוק:** `nu {GIŠ}ZA.LAM.GAR` – "tent" ("ואוהל"); `apēdani=pat pidi` – "in that very place" ("במקום ההוא ממש"); `karū` – "already", F2 ("מלפנים"); `šiyan` – šiya- "fix, pitch", part. n. ("נטוי").
+> ואוהל במקום ההוא ממש כבר נטוי;
+- **פירוק:** `nu {GIŠ}ZA.LAM.GAR` – "tent" ("ואוהל"); `apēdani=pat pidi` – "in that very place" ("במקום ההוא ממש"); `karū` – "already" ("כבר"); `šiyan` – šiya- "fix, pitch", part. n. ("נטוי").
 
 ### 88
 `n=at=kan {GIŠ}ZA.LAM.GAR-aš anda pēdanzi`
@@ -432,7 +433,7 @@
 `n=an=šan ANA {GIŠ}GU.ZA GUŠKIN ašešanzi`
 > ואותו על כיסא זהב מושיבים.
 - **פירוק:** `n=an=šan` – "and him" (common gender) ("ואותו"); `ANA {GIŠ}GU.ZA GUŠKIN` – "on a golden throne" ("על כיסא זהב"); `ašešanzi` – ašaš- / ašeš- "seat", pres. 3pl ("מושיבים").
-- **הערות:** בשורה 88 הכינוי הוא "אותו" הסתמי (הפסל, חפץ); כאן, ברגע ההושבה, הוא "אותו" של אדם. החתית עוברת מן הפסל אל המת.
+- **הערות:** בשורה 88 הכינוי הוא "אותו" הסתמי (הפסל, חפץ), וכאן "אותו" של המין המשותף, כמו של אדם. ב־D10 60–61 הסדר הפוך, ולכן אין לדעת אם יש בחילוף כוונה.
 
 ### 90
 `mān MUNUS-za=ma`
@@ -443,7 +444,7 @@
 `n=an=šan {GIŠ}ḫaššalliyaš GUŠKIN ašešanzi`
 > אותה על שרפרף זהב מושיבים.
 - **פירוק:** `n=an=šan` – "her" (common gender) ("אותה"); `{GIŠ}ḫaššalliyaš GUŠKIN` – {GIŠ}ḫaš(š)alli- "stool", d.-l. + "gold" ("על שרפרף זהב"); `ašešanzi` – ašeš- "seat", pres. 3pl ("מושיבים").
-- **הערות:** הטקסט כתוב למלך ולמלכה כאחד. מקומה של המלכה הוא שרפרף ולא כיסא, גם במותה.
+- **הערות:** הטקסט כתוב למלך ולמלכה כאחד. לפסל של אישה – שרפרף, ולא כיסא.
 
 
 ## § 18''' – הסעודה הגדולה: ארבעת האֵלִים, כל אחד לבדו
@@ -452,7 +453,7 @@
 `nu UD{KAM}-aš NAPTANU GAL ḫalziya`
 > והסעודה הגדולה של היום נקראת;
 - **פירוק:** `nu UD{KAM}-aš` – UD "day", gen. ("של היום"); `NAPTANU GAL` – Akk. naptanu "meal", GAL "great" ("הסעודה הגדולה"); `ḫalziya` – ḫalzai- mp. "is called", pres. 3sg ("נקראת").
-- **הערות:** קוראים (מכריזים) על הסעודה, כמו בהיכל של מלך חי.
+- **הערות:** קוראים (מכריזים) על הסעודה.
 
 ### 93
 `pangawi {MUNUS.MEŠ}tapdara[š] {NINDA}šaramma pianzi`
@@ -461,7 +462,7 @@
 
 ### 94
 `akūwanna waššanz[i]! {LÚ}SAGI.A-aš piškizzi`
-> לשתות הַמַּשְׁקֶה *הלבוש* נותן.
+> הַמַּשְׁקֶה *הלבוש* נותן לשתות.
 - **פירוק:** `akūwanna` – eku- "drink", inf. ("לשתות"); `waššanz[i]!` – waššant- "dressed" (cf. 137; D12 136); the tablet's ending is emended ("*הלבוש*"); `{LÚ}SAGI.A-aš` – "cupbearer", nom. ("הַמַּשְׁקֶה"); `piškizzi` – peške-, iter. of pai- "give", pres. 3sg ("נותן").
 - **הערות:** "המשקה הלבוש": מי שלבוש בבגדי תפקידו? הכתיב קשה, והפירוש לפי 137 ו־D12 136.
 
@@ -499,8 +500,8 @@
 `[EGIR-]anda=ma ḫuḫḫiš ḫanniš ekuzi`
 > ואחר כך את הסבים (ו)הסבתות הוא שותה;
 - **פירוק:** `EGIR-]anda=ma` – "afterwards" + -ma ("ואחר כך"); `ḫuḫḫiš` – ḫuḫḫa- "grandfather", acc. pl. ("את הסבים"); `ḫanniš` – ḫanna- "grandmother", acc. pl. ("הסבתות"); `ekuzi` – eku- "drink", pres. 3sg ("הוא שותה").
-- **הערות:** אבות השושלת, זכרים ונקבות, כבר "נעשו אֵלִים" לפניו; הם נשתים ככל האֵלִים, צמוד לנפשו של המת החדש, המצטרף אליהם.
-- **הקבלה:** [equivalent] המת המצטרף אל אבותיו ↔ `וַיִּגְוַע וַיֵּאָסֶף אֶל עַמָּיו` (בראשית מט:לג).
+- **הערות:** אבות המשפחה המתים, זכרים ונקבות, נשתים כאן כמו האֵלִים, ומיד לפני נפשו של המת החדש (105).
+- **הקבלה:** [equivalent] המת לצד אבותיו ↔ `וַיִּגְוַע וַיֵּאָסֶף אֶל עַמָּיו` (בראשית מט:לג).
 
 ### 101
 `[{LÚ}N]AR [GIŠ {D}INANNA].GAL SÌR-RU`
@@ -557,13 +558,13 @@
 
 ### 111
 `[maḫḫan=]ma INA 3 KASKAL-NI apel[ Z]I-an ekuzi`
-> וכאשר בפעם השלישית את נפשו הוא שותה,
+> [וכאשר] בפעם השלישית את נפשו הוא שותה,
 - **פירוק:** כמו D1 138.
 
 ### 112
 `[{D}UD.SIG5=i]a=ššan anda te[zz]i`
-> וגם את היום הטוב הוא מוסיף ואומר,
-- **פירוק:** `{D}UD.SIG5=i]a=ššan` – "the Good Day" + =ya ("וגם את היום הטוב"); `anda te[zz]i` – te- "say" + anda "in, thereto", pres. 3sg ("הוא מוסיף ואומר").
+> וגם את [היום הטוב] הוא מוסיף ואומר,
+- **פירוק:** `{D}UD.SIG5=i]a=ššan` – "the Good Day" (restored) + =ya ("וגם את היום הטוב"); `anda te[zz]i` – te- "say" + anda "in, thereto", pres. 3sg ("הוא מוסיף ואומר").
 
 ### 113
 `NINDA.GUR4.RA UL paršiya`
@@ -578,8 +579,8 @@
 
 ### 115
 `[namma kalgal]inaizzi`
-> [ואז] *מצלצל*,
-- **פירוק:** `namma` – "then" (restored) ("ואז"); `kalgal]inaizzi` – kalgalinai-, a verb of sound (D1 149), pres. 3sg ("*מצלצל*").
+> [ועוד: *מצלצל*],
+- **פירוק:** `namma` – "further" (restored) ("ועוד"); `kalgal]inaizzi` – kalgalinai-, a verb of sound (D1 149), pres. 3sg ("*מצלצל*").
 
 ### 116
 `[pankušš=a wīškiuwan dā]i`
@@ -601,7 +602,7 @@
 
 ### 137
 `[nu NINDA.GUR4.RA?{Ḫ]}I.A waššanza [{LÚ}SAGI.A-aš piškizzi]`
-> [ולחמים עבים?] *הלבוש* [הַמַּשְׁקֶה נותן].
+> [ולחמים עבים? הַמַּשְׁקֶה] *הלבוש* [נותן].
 - **פירוק:** `NINDA.GUR4.RA?{Ḫ]}I.A` – "thick breads"? (restored) ("ולחמים עבים"); `waššanza` – waššant- "dressed", nom. ("*הלבוש*"); `{LÚ}SAGI.A-aš piškizzi` – "the cupbearer gives" (restored) ("הַמַּשְׁקֶה נותן").
 
 ### 138
@@ -656,7 +657,7 @@
 `[GIM-a]n=ma UD{KAM}-az SIG5-tari`
 > וכאשר היום נעשה טוב,
 - **פירוק:** `GIM-a]n=ma` – "when" + -ma ("וכאשר"); `UD{KAM}-az` – UD "day", nom. ("היום"); `SIG5-tari` – SIG₅ (lazziya-) mp. "become good", pres. 3sg ("נעשה טוב").
-- **הערות:** ביטוי לשעה של היום, מן הסתם כשהחום פג.
+- **הערות:** מן הסתם ביטוי לשעה של היום. HPM: "the day becomes favourable".
 
 ### 162
 `[ ... -z]i`
@@ -674,7 +675,7 @@
 - **פירוק:** אין מלה שלמה.
 
 
-## § 32'''' – בבית־השער: ערמת כוסמת, ועליה תואר של תנובה
+## § 32'''' – בבית־השער: ערמת כוסמת, ובתוכה תואר של תנובה
 
 ### 165
 `[ ... ]kišari`
@@ -690,7 +691,7 @@
 `5 PA ZÍZ šelin [tianzi]`
 > חמישה פָּרִיסִים כוסמת, ערמה, [שָׂמִים];
 - **פירוק:** `5 PA ZÍZ` – "five parisu of emmer" ("חמישה פָּרִיסִים כוסמת"); `šelin` – šeli- "grain heap, pile", acc. ("ערמה"); `tianzi` – dai- "put" (restored) ("שָׂמִים").
-- **הערות:** ערמת תבואה של גורן, בשערו של היכל: המשק של המת ממשיך להיבנות.
+- **הערות:** ערמת תבואה בבית־השער; בתוכה יסומן התואר (169).
 
 ### 168
 `[n]u mān LÚ-iš akkanza`
@@ -699,10 +700,10 @@
 
 ### 169
 `n=uš=šan šeliya [a]nda ŠA {GIŠ}INBI ALAM gulšanzi`
-> אל תוך הערמה תואר של תנובה הם *משרטטים*.
-- **פירוק:** `n=uš=šan šeliya [a]nda` – šeli- "heap", d.-l. + anda ("אל תוך הערמה"); `ŠA {GIŠ}INBI` – "of fruit" ("של תנובה"); `ALAM` – "figure, image" ("תואר"); `gulšanzi` – gulš- "incise, draw, mark", pres. 3pl ("*משרטטים*").
+> בתוך הערמה תואר של תנובה הם *משרטטים*.
+- **פירוק:** `n=uš=šan šeliya [a]nda` – šeli- "heap", d.-l. + anda ("בתוך הערמה"); `ŠA {GIŠ}INBI` – "of fruit" ("של תנובה"); `ALAM` – "figure, image" ("תואר"); `gulšanzi` – gulš- "incise, draw, mark", pres. 3pl ("*משרטטים*").
 - **תרגומים:** HPM: "they decorate the statue with fruits on the heap"; הפועל *gulš-* הוא "לחרוט, לסמן".
-- **הערות:** ALAM הוא הסימן של "הפסל"; כאן אין זה פסל אלא דיוקן המסומן בפירות על גבי ערמת התבואה, ולכן `תואר` (כבגילגמש החתי, GI 1:2).
+- **הערות:** ALAM הוא הסימן של "הפסל"; לפי הבנתנו אין זה פסל אלא דיוקן המסומן בפירות בתוך ערמת התבואה, ולכן `תואר` (כבגילגמש החתי, GI 1:2).
 
 ### 170
 `mān MUNUS-za=ma :akkanza`
@@ -712,15 +713,15 @@
 
 ### 171
 `n=uš=šan ZÍZ-aš šeliya :anda IŠTU {GIŠ}INBI`
-> אל תוך ערמת הכוסמת – בתנובה.
-- **פירוק:** `n=uš=šan ZÍZ-aš šeliya :anda` – "in the heap of emmer" ("אל תוך ערמת הכוסמת"); `IŠTU {GIŠ}INBI` – "with fruit" ("בתנובה").
+> בתוך ערמת הכוסמת – בתנובה.
+- **פירוק:** `n=uš=šan ZÍZ-aš šeliya :anda` – "in the heap of emmer" ("בתוך ערמת הכוסמת"); `IŠTU {GIŠ}INBI` – "with fruit" ("בתנובה").
 
 
 ## § 33* – (שבר) הנבל הגדול
 
 ### 172
 `[{LÚ}NA]R GIŠ {D}INANNA.G[AL SÌR-RU]`
-> [המשורר שר] בנבל גדול;
+> המשורר [שר] בנבל גדול;
 - **פירוק:** כמו 96.
 
 ### 173
@@ -778,8 +779,8 @@
 
 ### 182
 `[ … ]x {MUNUS.MEŠ}tapdaraš makkuian a-x[ ...]`
-> […] המקוננות המַקּוּיָה … […]
-- **פירוק:** `{MUNUS.MEŠ}tapdaraš` – "wailing women" ("המקוננות"); `makkuian` – makkuya-, acc. ("המקויה").
+> […] המקוננות את המַקּוּיָה … […]
+- **פירוק:** `{MUNUS.MEŠ}tapdaraš` – "wailing women" ("המקוננות"); `makkuian` – makkuya-, acc. ("את המקויה").
 
 ### 183
 `[ ... k]uiš ḫaššannaššiš`
@@ -793,12 +794,12 @@
 
 ### 185
 `nu m[a]kkuian apāš[ ... ]`
-> ואת המַקּוּיָה ההוא […]
+> ואת המַקּוּיָה – ההוא […]
 - **פירוק:** `m[a]kkuian` – makkuya-, acc. ("המקויה"); `apāš` – apā- "that one", nom. ("ההוא").
 
 ### 186
 `[nu {GIŠ}i]ndaluzzin KÙ.BABBAR apāš[ … ]`
-> [ואת] יעה הכסף ההוא […]
+> [ואת] יְעֵה הכסף – ההוא […]
 - **פירוק:** `{GIŠ}i]ndaluzzin` – {GIŠ}intaluzzi- "shovel, ladle", acc. ("את יעה …"); `KÙ.BABBAR` – "silver" ("הכסף"); `apāš` – "that one", nom. ("ההוא").
 
 ### 187

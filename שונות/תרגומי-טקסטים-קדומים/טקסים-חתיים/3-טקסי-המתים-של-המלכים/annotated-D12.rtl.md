@@ -7,7 +7,7 @@
 סימנים: `[ ]` – משוחזר; `[…]` – שבור; `…` – מלה שלא נקראה או שלא הובנה; `( )` – הוסף לשם הבנה; `?` – קריאה או פירוש לא ודאיים; `*…*` – תרגום לא ודאי. ההווה החתי, לשון ההוראה של הטקס, מתורגם בבינוני. המלים הקבועות – `../renderings--kingship-and-dead.md`, `../renderings.md`, והטבלאות החתיות של קורפוס החוקים; הנוסחאות החוזרות בארבעת הלוחות – `project.md`, Proposals.
 
 
-## § 1 – שחר היום השנים עשר: קרבן לפסל
+## § 1 – שחר היום השנים עשר: מקריבים לפסל
 
 ### 1
 `mān INA UD 12{KAM} lukatta`
@@ -28,7 +28,7 @@
 `1 UDU taknaš {D}UTU-i 1 UDU {D}UTU ŠAMÊ 2 UDU ḫuḫḫa[š ḫ]annaš 2 UDU 1 GU4.NIGA akkantaš ZI-ni 1 UDU=ma=kan A[N]A {D}UD.SIG5 šipandanzi`
 > שה אחד לאֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה, שה אחד לאֵל הַשֶּׁמֶשׁ של השמים, שתי צאן לסבים (ו)לסבתות, שתי צאן (ו)שור מפוטם אחד לנפש המת, ושה אחד ליום הטוב – מקריבים.
 - **פירוק:** `1 UDU taknaš {D}UTU-i` – "one sheep, to the Sun-goddess of the Earth" ("שה אחד לאֵלַת־הַשֶּׁמֶשׁ של האדמה"); `1 UDU {D}UTU ŠAMÊ` – "one sheep, (to) the Sun-god of heaven" ("שה אחד לאֵל הַשֶּׁמֶשׁ של השמים"); `2 UDU ḫuḫḫa[š ḫ]annaš` – "two sheep, to the grandfathers and grandmothers" ("שתי צאן לסבים (ו)לסבתות"); `2 UDU 1 GU4.NIGA akkantaš ZI-ni` – "two sheep, one fattened ox, to the soul of the dead" ("שתי צאן (ו)שור מפוטם אחד לנפש המת"); `1 UDU=ma=kan A[N]A {D}UD.SIG5` – "one sheep to the Good Day" ("ושה אחד ליום הטוב"); `šipandanzi` – šipant- "offer", pres. 3pl ("מקריבים").
-- **הערות:** החלוקה מסכמת את עולמו של המת: השמש שמתחת והשמש שממעל, אבות המשפחה, נפשו שלו (החלק הגדול, ובו השור), והיום הטוב. 1+1+2+2+1 – שבע הצאן של שורה 3.
+- **הערות:** החלוקה: השמש שמתחת והשמש שממעל, אבות המשפחה, נפשו שלו (החלק הגדול, ובו השור), והיום הטוב. 1+1+2+2+1 – שבע הצאן של שורה 3.
 
 
 ## § 2 – הפסל יוצא על המרכבה
@@ -37,13 +37,13 @@
 `maḫḫan=ma=ššan {UZU}NÍG.GIG EGIR[-pa ]tianzi`
 > וכאשר את הכבד בחזרה שָׂמִים,
 - **פירוק:** `maḫḫan=ma=ššan` – "when" + -ma ("וכאשר"); `{UZU}NÍG.GIG` – "liver" ("את הכבד"); `EGIR[-pa]` – "back" ("בחזרה"); `tianzi` – dai- "put", pres. 3pl ("שָׂמִים").
-- **הערות:** הכבד המבושל של הקרבן מוחזר ומוגש.
+- **הערות:** מן הסתם כבד הבהמות שהוקרבו (3–4).
 
 ### 6
 `nu akkanti waganna pianzi`
 > למת נותנים לנגוס.
 - **פירוק:** `nu akkanti` – akkant-, d.-l. ("למת"); `waganna` – wak- "bite", inf.: "a snack, breakfast" ("לנגוס"); `pianzi` – pai- "give", pres. 3pl ("נותנים").
-- **הערות:** "לנגוס" – ארוחת הבוקר של החתים. המת אוכל בבוקר כמו אדם חי.
+- **הערות:** "לנגוס" – מן הסתם ארוחה קלה, עם שחר (1).
 
 ### 7
 `n=ašta [ALA]M É-irza parā udanzi`
@@ -63,15 +63,15 @@
 ### 10
 `nu wēškanzi`
 > ומייללות.
-- **פירוק:** כמו D1 34.
+- **פירוק:** כמו D8 159.
 
 ## § 3 – הגפן מובאת
 
 ### 11
 `annaš=ma=kan {GIŠ}GEŠTIN-aš a[r- … -a]z? karū arranza`
-> ואֵם־הגפן […] מלפנים שטופה,
-- **פירוק:** `annaš=ma=kan {GIŠ}GEŠTIN-aš` – anna- "mother" + "vine": the mother-vine ("ואֵם־הגפן"); `karū` – "already", F2 ("מלפנים"); `arranza` – arra- "wash", part. nom. ("שטופה").
-- **הערות:** "אֵם־הגפן" היא מן הסתם הגזע שממנו צומחות הזמורות. שוטפים אותה כמו ששוטפים גוף לקראת טקס.
+> ואֵם־הגפן […] כבר שטופה,
+- **פירוק:** `annaš=ma=kan {GIŠ}GEŠTIN-aš` – anna- "mother" + "vine": the mother-vine ("ואֵם־הגפן"); `karū` – "already" ("כבר"); `arranza` – arra- "wash", part. nom. ("שטופה").
+- **הערות:** "אֵם־הגפן" היא מן הסתם הגזע שממנו צומחות הזמורות.
 
 ### 12
 `n=aš udanza`
@@ -93,12 +93,12 @@
 > ועוד: באשכול של תנובת הגפן, באשכול של צמר־אִיַּתְנָה מקשטים אותה,
 - **פירוק:** `namma=an` – "further, it" ("ועוד … אותה"); `IŠTU {GIŠ}GEŠTIN {GIŠ}INB[I] mūrinit` – muri- "cluster", instr., "of the vine's fruit" ("באשכול של תנובת הגפן"); `{SÍG}iyatnaš mūrinit` – "with a cluster of iyatna-wool" ("באשכול של צמר־אִיַּתְנָה"); `unūwanzi` – unuwai- "adorn", pres. 3pl ("מקשטים").
 - **תרגומים:** HPM: "adorn it with grapes, with clusters of fruit[s] (and) with clusters of iyatna-wool".
-- **הערות:** *iyatna-* קשור מן הסתם ל־*iyatar* "שפע, צמיחה" (TE): צמר שמעוצב כאשכול, סימן לפוריות.
+- **הערות:** *iyatna-* קשור מן הסתם ל־*iyatar* "שפע, צמיחה" (TE): צמר שמעוצב כאשכול.
 
 ### 15
 `namma=an šarā danzi`
-> ואז אותה מרימים,
-- **פירוק:** `namma=an` – "then, it" ("ואז אותה"); `šarā danzi` – dā- + šarā "take up", pres. 3pl ("מרימים").
+> ועוד: מרימים אותה,
+- **פירוק:** `namma=an` – "further, it" ("ועוד … אותה"); `šarā danzi` – dā- + šarā "take up", pres. 3pl ("מרימים").
 
 ### 16
 `n=an=kan {MUNUS}taptaraš {GIŠ}ZA.LAM.GAR-aš anda pēdai`
@@ -109,15 +109,15 @@
 `n=an=šan ANA {GIŠ}BANŠUR akkantaš anda laknūwanzi`
 > ואותה אל שולחן המת *מַטִּים*.
 - **פירוק:** `n=an=šan` – "and it" ("ואותה"); `ANA {GIŠ}BANŠUR akkantaš` – "to the table of the dead one" ("אל שולחן המת"); `anda laknūwanzi` – laknu- "make lean, topple" + anda, pres. 3pl ("*מַטִּים*").
-- **הערות:** אותו פועל של "מטים את הלילה" (D1 49). הגפן נשענת על שולחנו: הוא בעליה.
+- **הערות:** אותו פועל של "מטים את הלילה" (D1 49). הגפן נשענת על שולחנו של המת.
 
 
 ## § 5 – (שבר) הטַרְשָׁה: כסף, גלגלים ובצק
 
 ### 18
 `{GIŠ}taršeš=ma karū udan[za … K]Ù.BABBAR GAR.RA`
-> והטַרְשָׁה מלפנים מובאת, […] מצופה כסף,
-- **פירוק:** `{GIŠ}taršeš=ma` – {GIŠ}tarša-, a wooden object, nom. ("והטַרְשָׁה"); `karū` – "already", F2 ("מלפנים"); `udan[za` – uda- "bring", part. nom. ("מובאת"); `K]Ù.BABBAR GAR.RA` – "overlaid with silver" ("מצופה כסף").
+> והטַרְשָׁה כבר מובאת, […] מצופה כסף,
+- **פירוק:** `{GIŠ}taršeš=ma` – {GIŠ}tarša-, a wooden object, nom. ("והטַרְשָׁה"); `karū` – "already" ("כבר"); `udan[za` – uda- "bring", part. nom. ("מובאת"); `K]Ù.BABBAR GAR.RA` – "overlaid with silver" ("מצופה כסף").
 - **הערות:** {GIŠ}*tarša-* – חפץ של עץ ששמו נותר בתעתיק. מן ההמשך: מצפים אותו כסף (וזהב, 66), מביאים אותו עם הגפן, ולבסוף קורעים אותו ושורפים (68–69).
 
 ### 19
@@ -142,7 +142,6 @@
 `namma=kan ANA {GIŠ}GEŠTIN GEŠTIN[ laḫūwanzi]`
 > ועוד: אל הגפן יין [שופכים],
 - **פירוק:** `namma=kan` – "further" ("ועוד"); `ANA {GIŠ}GEŠTIN` – "to the vine" ("אל הגפן"); `GEŠTIN` – "wine" ("יין"); `laḫūwanzi` – laḫuwa- "pour" (restored) ("שופכים").
-- **הערות:** יין שופכים אל הגפן: מה שיצא ממנה חוזר אליה.
 
 ### 23
 `na-x[(-) … ]`
@@ -163,7 +162,7 @@
 `nu {GIŠ}tarše 1 GU4 7 UDU{ḪI.A}=ia ḫukanzi`
 > ולטרשה שור אחד וגם שבע צאן שוחטים;
 - **פירוק:** `nu {GIŠ}tarše` – {GIŠ}tarša-, d.-l. ("ולטרשה"); `1 GU4 7 UDU{ḪI.A}=ia` – "one ox and seven sheep" ("שור אחד וגם שבע צאן"); `ḫukanzi` – ḫuek- "slaughter", pres. 3pl ("שוחטים").
-- **הערות:** על הטרשה, או למענה. – `ḫukanzi` הוא *ḫuek-* "לשחוט", בכתיב שהשער אינו מכיר.
+- **הערות:** על הטרשה, או למענה.
 
 ### 27
 `namma=aš za-[ ... ] {LÚ.MEŠ}MUḪALDIM danzi`
@@ -172,7 +171,7 @@
 
 ### 28
 `nu {GIŠ}GEŠTIN u[dan]zi`
-> ואת הגפן מביאים.
+> ואת הגפן [מביאים].
 - **פירוק:** `nu {GIŠ}GEŠTIN` – "vine" ("ואת הגפן"); `u[dan]zi` – uda- "bring", pres. 3pl ("מביאים").
 
 
@@ -182,7 +181,7 @@
 `nu mān gimma[nza]`
 > ואם חורף הוא –
 - **פירוק:** `nu mān` – "and if" ("ואם"); `gimma[nza]` – gimmant- "winter", nom. ("חורף הוא").
-- **הערות:** הטקס נערך בכל עת שהמלך מת, ולכן הוא צופה גם את החורף. השווה 104: "ואם אין זו עונת הלחנזות".
+- **הערות:** מן הסתם הטקס נערך בכל עת שהמלך מת, ולכן הוא צופה גם את החורף. השווה 104: "ואם אין זו עונת הלחנזות".
 
 ### 30
 `[nu(-) ... ḫ]apuštiyan laḫūwanzi`
@@ -219,7 +218,7 @@
 `n=at akkanti pi[anzi]`
 > ואותו למת נותנים.
 - **פירוק:** `n=at` – "and it" ("ואותו"); `akkanti` – akkant-, d.-l. ("למת"); `pi[anzi]` – pai- "give", pres. 3pl ("נותנים").
-- **הערות:** מה שזורם מן הגפן הכרותה נאסף בכוס וניתן למת.
+- **הערות:** מה "זורם" (33, 35) – אבד; הוא נאסף בכוס החרס (34) וניתן למת. הגפן עצמה תיכרת רק ב־77.
 
 ### 37
 `[ … -]x 1 NINDA.GÚG 1 GA.KIN.AG DUMU.É.GAL x[- … -]x-x[- ... ]`
@@ -227,7 +226,7 @@
 - **פירוק:** `1 NINDA.GÚG` – "one GÚG-cake" ("עוגה אחת"); `1 GA.KIN.AG` – "one cheese" ("גבינה אחת"); `DUMU.É.GAL` – "attendant" ("נער ההיכל").
 
 
-## § 8 – (שבר) "אֵל הַשֶּׁמֶשׁ, את הגפן הזאת לו": המאזניים
+## § 8 – (שבר) "אֵל הַשֶּׁמֶשׁ, את זה לו": המאזניים
 
 ### 38
 `ANA {GIŠ}NUNUZ ZÉ.BÁ.NA=šš[an ... ]`
@@ -265,7 +264,7 @@
 
 ### 44
 `n=ašta ALAM IŠTU {GIŠ}GIGIR a[šannaš katta danzi]`
-> ואת הפסל [ממרכבת־הישיבה מורידים],
+> ואת הפסל ממרכבת־הישיבה [מורידים],
 - **פירוק:** כמו D8 86.
 
 ### 45
@@ -297,7 +296,7 @@
 
 ### 50
 `nu {D}U[T]U {D}U {D}LAMMA ta[knaš {D}UTU-un kuinna] arḫai[an 1-Š]U ekuzi`
-> ואת אֵל הַשֶּׁמֶשׁ, את אֵל הַסְּעָרָה, את אֵל הַמָּגֵן, את אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה – [כל אחד] לבדו, פעם אחת, הוא שותה;
+> ואת אֵל הַשֶּׁמֶשׁ, את אֵל הַסְּעָרָה, את אֵל הַמָּגֵן, את [אֵלַת־הַשֶּׁמֶשׁ שֶׁל הָאֲדָמָה – כל אחד] לבדו, [פעם אחת], הוא שותה;
 - **פירוק:** כמו D8 95.
 
 ### 51
@@ -324,8 +323,9 @@
 
 ### 55
 `EGIR-anda[=ma ḫanni]š ḫuḫḫiš akūwanna pianzi`
-> ואחר כך את הסבתות (ו)הסבים נותנים לשתות;
-- **פירוק:** `EGIR-anda[=ma` – "afterwards" + -ma ("ואחר כך"); `ḫanni]š` – ḫanna- "grandmother", acc. pl. ("את הסבתות"); `ḫuḫḫiš` – ḫuḫḫa- "grandfather", acc. pl. ("הסבים"); `akūwanna pianzi` – "they give to drink" ("נותנים לשתות").
+> ואחר כך את [הסבתות] (ו)הסבים נותנים ⟨לשתות⟩;
+- **פירוק:** `EGIR-anda[=ma` – "afterwards" + -ma ("ואחר כך"); `ḫanni]š` – ḫanna- "grandmother", acc. pl. (restored) ("את הסבתות"); `ḫuḫḫiš` – ḫuḫḫa- "grandfather", acc. pl. ("הסבים"); `akūwanna pianzi` – "they give to drink" ("נותנים לשתות").
+- **נוסחים:** `akūwanna` "לשתות" אינה כתובה בלוח; המהדורה השלימה אותה לפי שאר הסבבים, אף שבתרגומה "to eat".
 - **הערות:** כאן הסבתות קודמות לסבים. HPM: "they give (it) to the ancestors to eat"; אבל הצורות הן של מושא, כמו ב־D8 100.
 
 ### 56
@@ -414,9 +414,9 @@
 
 ### 71
 `namma=at=šan ḫa[š]šī tianzi`
-> ואז אותם אל הָאָח שָׂמִים,
-- **פירוק:** `namma=at=šan` – "then, them" ("ואז אותם"); `ḫa[š]šī` – ḫašša-, d.-l. ("אל הָאָח"); `tianzi` – dai- "put", pres. 3pl ("שָׂמִים").
-- **הערות:** מושיטים למת, ואז אל האש: האש היא הדרך שבה הוא מקבל.
+> ועוד: אותם אל הָאָח שָׂמִים,
+- **פירוק:** `namma=at=šan` – "further, them" ("ועוד … אותם"); `ḫa[š]šī` – ḫašša-, d.-l. ("אל הָאָח"); `tianzi` – dai- "put", pres. 3pl ("שָׂמִים").
+- **הערות:** מושיטים למת, ואחר כך אל האש: מן הסתם האש היא הדרך שבה הוא מקבל.
 
 ### 72
 `Ì.DUG.GA=ia=ššan anda laḫuwanz[i]`
@@ -425,8 +425,8 @@
 
 ### 73
 `[{GIŠ}t]aršeia kuit kui[t? ]1 DUG GEŠTIN 1 DUG KAŠ=ia awan katta kittari`
-> וכל אשר לטרשה, למטה, מונח – כד יין אחד וגם כד שכר אחד –
-- **פירוק:** `{GIŠ}t]aršeia` – {GIŠ}tarša-, d.-l. + =ya ("ו… לטרשה"); `kuit kui[t?` – "whatever" ("כל אשר"); `1 DUG GEŠTIN` – "one jar of wine" ("כד יין אחד"); `1 DUG KAŠ=ia` – "one jar of beer" + =ya ("וגם כד שכר אחד"); `awan katta` – "down along" ("למטה"); `kittari` – ki- "lie", pres. 3sg ("מונח").
+> וכל אשר אצל הטרשה, למטה, מונח – כד יין אחד וגם כד שכר אחד –
+- **פירוק:** `{GIŠ}t]aršeia` – {GIŠ}tarša-, d.-l. + =ya ("ו… אצל הטרשה"); `kuit kui[t?` – "whatever" ("כל אשר"); `1 DUG GEŠTIN` – "one jar of wine" ("כד יין אחד"); `1 DUG KAŠ=ia` – "one jar of beer" + =ya ("וגם כד שכר אחד"); `awan katta` – "down along" ("למטה"); `kittari` – ki- "lie", pres. 3sg ("מונח").
 
 ### 74
 `[n=a]t arḫa d[uw]arnanzi`
@@ -438,8 +438,8 @@
 
 ### 75
 `namma kuiš antuḫšaš ŠA MÁŠ=ŠU`
-> ואז אדם אשר מן המשפחה שלו –
-- **פירוק:** `namma` – "then" ("ואז"); `kuiš antuḫšaš` – kui- "who" + antuḫša- "person" ("אדם אשר"); `ŠA MÁŠ=ŠU` – "of his family" ("מן המשפחה שלו").
+> ועוד: אדם אשר מן המשפחה שלו –
+- **פירוק:** `namma` – "further" ("ועוד"); `kuiš antuḫšaš` – kui- "who" + antuḫša- "person" ("אדם אשר"); `ŠA MÁŠ=ŠU` – "of his family" ("מן המשפחה שלו").
 - **הערות:** "שלו" – של המת. הכורת הוא קרוב משפחה, כמו מי שנזכר ב־D8 183.
 
 ### 76
@@ -517,7 +517,7 @@
 ### 89
 `[nu] wē[škanzi]`
 > ומייללות.
-- **פירוק:** כמו D1 34.
+- **פירוק:** כמו D8 159.
 
 ## § 19 – (שבר) סוף היום השנים עשר: "של כריתת הגפן"
 
@@ -572,7 +572,7 @@
 
 ### 102
 `n=aš 30 laḫḫanza ḫūišwantešša`
-> והן שלושים לַחַּנְזוֹת; וגם חיות –
+> והן שלושים לַחַּנְזוֹת; וגם (לַחַּנְזוֹת) חיות –
 - **פירוק:** `n=aš` – "and they" ("והן"); `30 laḫḫanza` – "thirty laḫḫanza" ("שלושים לַחַּנְזוֹת"); `ḫūišwantešša` – ḫuišwant- "living", nom. pl. + =a "also" ("וגם חיות").
 - **הערות:** עץ, צמר ובצק – עשר מכל חומר, ומולן מעט ציפורים חיות (103). הדגם והחי ילכו יחד אל האש (127). HPM: "And thirty lahanza-ducks are living"; לפי החשבון שלושים הוא סכום העשויות.
 - **הקבלה:** [equivalent] ציפורים "חיות" בטקס ↔ `אֶת הַצִּפֹּר הַחַיָּה יִקַּח אֹתָהּ` (ויקרא יד:ו); [divergence] שם הציפור החיה משולחת לחופשי, וכאן היא נשרפת אצל הפסל.
@@ -604,8 +604,8 @@
 
 ### 107
 `menaḫḫanda=ma {GIŠ}INBI{ḪI.A} ḫūmanda {GI[}ŠPÈŠ {GIŠ}GEŠTIN ḪÁD.DU.A {GIŠ}S]ERDUM {GIŠ}šamammanza {GIŠ}ḪAŠḪUR {GIŠ}ḪAŠḪUR.KUR.RA kuitt[a parā imm]iyanzi`
-> וכנגד זה את כל התנובה – [תאנים, צימוקים], זיתים, *אגוזי־שַׁמַּמָּה*, תפוחים, תפוחי־הרים – הכול *[מערבבים]* החוצה.
-- **פירוק:** `menaḫḫanda=ma` – "facing, thereto" + -ma ("וכנגד זה"); `{GIŠ}INBI{ḪI.A} ḫūmanda` – "fruits" + ḫūmant- "all" ("את כל התנובה"); `{GI[}ŠPÈŠ]` – "figs" (restored) ("תאנים"); `{GIŠ}GEŠTIN ḪÁD.DU.A` – "dried grapes, raisins" (restored) ("צימוקים"); `{GIŠ}S]ERDUM` – Akk. serdu "olive" ("זיתים"); `{GIŠ}šamammanza` – {GIŠ}šamama-, a nut? ("*אגוזי־שַׁמַּמָּה*"); `{GIŠ}ḪAŠḪUR` – "apples" ("תפוחים"); `{GIŠ}ḪAŠḪUR.KUR.RA` – "mountain-apples" (apricots?) ("תפוחי־הרים"); `kuitt[a` – kuišša "each, everything" ("הכול"); `parā imm]iyanzi` – immiya- "mix" + parā, pres. 3pl (restored) ("מערבבים החוצה").
+> וכנגד זה את כל התנובה – [תאנים, צימוקים], זיתים, *אגוזי־שַׁמַּמָּה*, תפוחים, תפוחי־הרים – הכול [*מערבבים*].
+- **פירוק:** `menaḫḫanda=ma` – "facing, thereto" + -ma ("וכנגד זה"); `{GIŠ}INBI{ḪI.A} ḫūmanda` – "fruits" + ḫūmant- "all" ("את כל התנובה"); `{GI[}ŠPÈŠ]` – "figs" (restored) ("תאנים"); `{GIŠ}GEŠTIN ḪÁD.DU.A` – "dried grapes, raisins" (restored) ("צימוקים"); `{GIŠ}S]ERDUM` – Akk. serdu "olive" ("זיתים"); `{GIŠ}šamammanza` – {GIŠ}šamama-, a nut? ("*אגוזי־שַׁמַּמָּה*"); `{GIŠ}ḪAŠḪUR` – "apples" ("תפוחים"); `{GIŠ}ḪAŠḪUR.KUR.RA` – "mountain-apples" (apricots?) ("תפוחי־הרים"); `kuitt[a` – kuišša "each, everything" ("הכול"); `parā imm]iyanzi` – immiya- "mix" + parā, pres. 3pl (restored) ("*מערבבים*").
 
 
 ## § 22 – הלחנזות החיות קשורות אל המצופות
@@ -617,9 +617,9 @@
 
 ### 109
 `[ … -]x-an {SÍG}iyatnaš lappinan i[yanzi]`
-> […] של צמר־אִיַּתְנָה *פתיל* עושים,
+> […] של צמר־אִיַּתְנָה *פתיל* [עושים],
 - **פירוק:** `{SÍG}iyatnaš` – "of iyatna-wool" ("של צמר־אִיַּתְנָה"); `lappinan` – lappina-, acc.: "wick"(?) (cf. lap(p)- "glow") ("*פתיל*"); `i[yanzi]` – iya- "make", pres. 3pl (restored) ("עושים").
-- **הערות:** *lappina-* – תרגום על פי הפועל *lap-* "ללהוט"; יש המפרשים אותו כשם צמח.
+- **הערות:** *lappina-* – תרגום על פי הפועל *lap-* "ללהוט"; בגילגמש החתי (GI 1:126) אותה מלה תורגמה `סרפד?`, צמח.
 
 ### 110
 `[ ... ŠA? Z]I-ŠU kuiš {GIŠ}TUKUL`
@@ -628,16 +628,16 @@
 
 ### 111
 `n=uš=kan apizza [ … ]-zi`
-> ואותן שם […]
-- **פירוק:** `n=uš=kan` – "and them" ("ואותן"); `apizza` – "thence, there" ("שם").
+> ואותן משם […]
+- **פירוק:** `n=uš=kan` – "and them" ("ואותן"); `apizza` – "thence" ("משם").
 
 
 ## § 23 – הציפורים בחלון
 
 ### 112
 `namma=an=kan {GIŠ}AB-az andan 2-Š[U appanzi]`
-> ואז אותה מן החלון פנימה פעמיים [מחזיקים],
-- **פירוק:** `namma=an=kan` – "then, it" ("ואז אותה"); `{GIŠ}AB-az` – {GIŠ}AB "window", abl. ("מן החלון"); `andan` – "into" ("פנימה"); `2-Š[U]` – "twice" ("פעמיים"); `appanzi` – ēpp- "hold" (restored) ("מחזיקים").
+> ועוד: אותה דרך החלון פנימה פעמיים [מחזיקים],
+- **פירוק:** `namma=an=kan` – "further, it" ("ועוד … אותה"); `{GIŠ}AB-az` – {GIŠ}AB "window", abl. "by way of" ("דרך החלון"); `andan` – "into" ("פנימה"); `2-Š[U]` – "twice" ("פעמיים"); `appanzi` – ēpp- "hold" (restored) ("מחזיקים").
 
 ### 113
 `[INA 3 KASKAL-N]I=ma=aš=kan maḫḫan andan appanzi`
@@ -658,9 +658,9 @@
 
 ### 116
 `[ … š]umeš=a ašan[du]`
-> […] ואתן תהיינה!
-- **פירוק:** `š]umeš=a` – šumeš "you" (pl.) + =a ("ואתן"); `ašan[du]` – eš- "be", imp. 3pl ("תהיינה").
-- **נוסחים:** הפועל בגוף שלישי, "תהיינה הן", אחרי "אתן".
+> […] ואתן – יהיו!
+- **פירוק:** `š]umeš=a` – šumeš "you" (pl.) + =a ("ואתן"); `ašan[du]` – eš- "be", imp. 3pl ("יהיו").
+- **נוסחים:** הפועל בגוף שלישי רבים, "יהיו (הם)", אחרי "אתן"; מי הנושא – אבד. HPM: "And you let them b[e … ]".
 
 ### 117
 `[ ... NU.]GÁL`
@@ -717,19 +717,19 @@
 
 ### 126
 `nu KÙ.BABBAR GUŠKIN INA É.NA4 pēdanzi`
-> והכסף (ו)הזהב אל בית־האבן נושאים,
-- **פירוק:** `nu KÙ.BABBAR GUŠKIN` – "silver, gold" ("והכסף (ו)הזהב"); `INA É.NA4` – "to the stone house" ("אל בית־האבן"); `pēdanzi` – peda- "carry", pres. 3pl ("נושאים").
+> ואת הכסף (ו)את הזהב אל בית־האבן נושאים,
+- **פירוק:** `nu KÙ.BABBAR GUŠKIN` – "silver, gold" ("ואת הכסף (ו)את הזהב"); `INA É.NA4` – "to the stone house" ("אל בית־האבן"); `pēdanzi` – peda- "carry", pres. 3pl ("נושאים").
 
 ### 127
 `[ ... -ma laḫḫan]zuš ḫūišwanduš=a=kan laḫ[ḫ]anzuš [ ... ITT]I ALAM warnūwanzi`
-> [… ואת] הלַחַּנְזוֹת, וגם את הלַחַּנְזוֹת החיות […] אצל הפסל שורפים.
+> [… ואת הלַחַּנְזוֹת], וגם את הלַחַּנְזוֹת החיות [… אצל] הפסל שורפים.
 - **פירוק:** `laḫḫan]zuš` – laḫḫanza-, acc. pl. ("הלַחַּנְזוֹת"); `ḫūišwanduš=a=kan laḫ[ḫ]anzuš` – "and the living laḫḫanza" ("וגם את הלַחַּנְזוֹת החיות"); `ITT]I ALAM` – ITTI "with, beside" + "the statue" ("אצל הפסל"); `warnūwanzi` – warnu- "burn", pres. 3pl ("שורפים").
 
 ### 128
 `[ … -]x-an laḫḫanzuš{MUŠEN} {GIŠ}allan-G[I]Š-rui [anda ḫamenkanzi]`
 > […] את ציפורי־הלַחַּנְזָה אל עץ־אַלַּן [קושרים],
 - **פירוק:** `laḫḫanzuš{MUŠEN}` – laḫḫanza-, acc. pl. ("את ציפורי־הלַחַּנְזָה"); `{GIŠ}allan-G[I]Š-rui` – "allan-tree" (oak?), d.-l. ("אל עץ־אַלַּן"); `anda ḫamenkanzi` – "they bind to" (restored) ("קושרים").
-- **הקבלה:** [equivalent] *allan-*, שם של עץ, מן הסתם מלה שאולה מלשון שמית ↔ `תַּחַת הָאַלּוֹן` (בראשית לה:ח).
+- **הקבלה:** [equivalent] *allan-*, שם של עץ (HPM: "o[a]k"), מן הסתם מלה שאולה מלשון שמית ↔ `תַּחַת הָאַלּוֹן` (בראשית לה:ח).
 
 ### 129
 `n=aš=kan apīya anda warnūwanzi`
@@ -774,8 +774,8 @@
 
 ### 136
 `[nu=š]ši akūwanna waššanza {LÚ}SAGI.A pāi`
-> ולו לשתות הַמַּשְׁקֶה *הלבוש* נותן.
-- **פירוק:** `nu=š]ši` – "and to him" ("ולו"); `akūwanna` – eku- "drink", inf. ("לשתות"); `waššanza` – waššant- "dressed", nom. ("*הלבוש*"); `{LÚ}SAGI.A` – "cupbearer" ("הַמַּשְׁקֶה"); `pāi` – pai- "give", pres. 3sg ("נותן").
+> והַמַּשְׁקֶה *הלבוש* נותן לו לשתות.
+- **פירוק:** `nu=š]ši` – "and to him" ("ו… לו"); `akūwanna` – eku- "drink", inf. ("לשתות"); `waššanza` – waššant- "dressed", nom. ("*הלבוש*"); `{LÚ}SAGI.A` – "cupbearer" ("הַמַּשְׁקֶה"); `pāi` – pai- "give", pres. 3sg ("נותן").
 
 ### 137
 `[GIM-an ŠA NAPTANI G]AL [GAL]{ḪI.A} irḫaizzi`
@@ -799,21 +799,21 @@
 
 ### 141
 `[NINDA.GUR4.RA{MEŠ} paršiya]`
-> [לחמים עבים פורס],
-- **פירוק:** `NINDA.GUR4.RA{MEŠ} paršiya` – "he breaks thick breads" (restored) ("לחמים עבים פורס").
+> [לחמים עבים הוא פורס],
+- **פירוק:** `NINDA.GUR4.RA{MEŠ} paršiya` – "he breaks thick breads" (restored) ("לחמים עבים הוא פורס").
 
 ### 142
 `[{LÚ}kīdaš ]UL ḫalzā[i]`
 > [איש־הַקִּיתָה] אינו קורא.
 - **פירוק:** כמו D8 85.
 
-## § 29' – צברי הלחם שעל האח
+## § 29' – הצברים שעל האח
 
 ### 144
 `[ANA GUNN]I 1=ia kīzza 2 ḫarpal[i kīzziya 2 ḫa]rpali ištarna=ia=kan 2 ḫarpali kar[ū ḫarp]an`
-> [על הָאָח] מכאן שני צְבָרִים, [וגם מכאן שני] צברים, וגם באמצע שני צברים מלפנים צבורים,
-- **פירוק:** `ANA GUNN]I` – "on the hearth" ("על הָאָח"); `1=ia` – unclear; `kīzza` – "on this side" ("מכאן"); `2 ḫarpal[i` – ḫarpali- "heap, pile" ("שני צברים"); `kīzziya` – "and on that side" (restored) ("וגם מכאן"); `ištarna=ia=kan` – "in the middle" + =ya ("וגם באמצע"); `kar[ū` – "already", F2 ("מלפנים"); `ḫarp]an` – ḫarp- "heap up", part. n. ("צבורים").
-- **הערות:** שישה צברים (מן הסתם של עץ) על האח: שניים מכל צד ושניים במרכז.
+> [על הָאָח] מכאן שני צְבָרִים, [וגם מכאן שני] צברים, וגם באמצע שני צברים כבר [צבורים],
+- **פירוק:** `ANA GUNN]I` – "on the hearth" ("על הָאָח"); `1=ia kīzza` – "and on the one side" (`1=ia` is not clear) ("מכאן"); `2 ḫarpal[i` – ḫarpali- "heap, pile" ("שני צברים"); `kīzziya` – "and on that side" (restored) ("וגם מכאן"); `ištarna=ia=kan` – "in the middle" + =ya ("וגם באמצע"); `kar[ū` – "already" ("כבר"); `ḫarp]an` – ḫarp- "heap up", part. n. ("צבורים").
+- **הערות:** שישה צברים על האח: שניים מכל צד ושניים במרכז.
 
 ### 145
 `šer=a=ššan kuwapi 1 GA.KIN.AG[ 1 NINDA.GUR4.R]A KU7 tianzi`
@@ -826,12 +826,12 @@
 - **פירוק:** `4 ḫarpali=ma` – "four heaps" + -ma ("ארבעה צברים"); `piran katta` – "before, down" ("לפני … למטה"); `{GIŠ}I[N.BI{ḪI.]}A` – "fruits" ("תנובה"); `{GIŠ}PÈŠ` – "figs" ("תאנים"); `{GIŠ}GEŠTIN.ḪÁD.DU.A` – "raisins" ("צימוקים"); `{GIŠ}SERDUM` – "olives" ("זיתים"); `{GIŠ}šamama` – {GIŠ}šamama-, a nut? ("*אגוזי־שַׁמַּמָּה*"); `{GIŠ}ḪAŠḪUR` – "apples" ("תפוחים"); `{GIŠ}ḪAŠḪUR[.KUR.R]A` – "mountain-apples" ("תפוחי־הרים"); `{NINDA}arpama[r]ra` – {NINDA}arpamar, a bread ("לחם־אַרְפַּמַר"); `:t[ia]nzi` – dai- "put", pres. 3pl ("שָׂמִים").
 
 
-## § 30' – הפסל והקרבן לנפש המת
+## § 30' – הפסל; שור וצאן לנפש המת
 
 ### 147
 `n=ašta ALAM {GIŠ}kurakkiya parkiyan[zi]`
-> ואת הפסל *בעמוד מגביהים*,
-- **פירוק:** `n=ašta ALAM` – "the statue" ("ואת הפסל"); `{GIŠ}kurakkiya` – {GIŠ}kurakki- "pillar, column", d.-l. ("*בעמוד*"); `parkiyan[zi]` – parkiya- "raise, lift", pres. 3pl ("*מגביהים*").
+> ואת הפסל על *עמוד מגביהים*,
+- **פירוק:** `n=ašta ALAM` – "the statue" ("ואת הפסל"); `{GIŠ}kurakkiya` – {GIŠ}kurakki- "pillar, column", d.-l. ("על *עמוד*"); `parkiyan[zi]` – parkiya- "raise, lift", pres. 3pl ("*מגביהים*").
 - **תרגומים:** HPM: "Then they li[ft] the statue onto the pedestal?".
 
 ### 148
@@ -846,8 +846,8 @@
 
 ### 150
 `namma=kan ITTI[ GUNNI 1 GU4.NIG]A 8 UDU{ḪI.A} akkantaš Z[I-ni] šipanti`
-> ועוד: אצל [הָאָח שור מפוטם אחד] (ו)שמונה צאן לנפש המת מקריב,
-- **פירוק:** `namma=kan` – "further" ("ועוד"); `ITTI[ GUNNI` – "with, by the hearth" (restored) ("אצל הָאָח"); `1 GU4.NIG]A` – "one fattened ox" ("שור מפוטם אחד"); `8 UDU{ḪI.A}` – "eight sheep" ("שמונה צאן"); `akkantaš Z[I-ni]` – "to the soul of the dead" ("לנפש המת"); `šipanti` – šipant- "offer", pres. 3sg ("מקריב").
+> ועוד: אצל [הָאָח שור מפוטם אחד] (ו)שמונה צאן לנפש המת הוא מקריב,
+- **פירוק:** `namma=kan` – "further" ("ועוד"); `ITTI[ GUNNI` – "with, by the hearth" (restored) ("אצל הָאָח"); `1 GU4.NIG]A` – "one fattened ox" ("שור מפוטם אחד"); `8 UDU{ḪI.A}` – "eight sheep" ("שמונה צאן"); `akkantaš Z[I-ni]` – "to the soul of the dead" ("לנפש המת"); `šipanti` – šipant- "offer", pres. 3sg ("הוא מקריב").
 
 ### 151
 `n[=ašta awan katt]anda ḫaddan[zi]`
@@ -861,16 +861,16 @@
 
 ### 153
 `n=at a[qqandaš ZI-ni waganna pianzi]`
-> ואותם [לנפש המת לנגוס נותנים].
-- **פירוק:** `n=at` – "and them" ("ואותם"); `a[qqandaš ZI-ni` – "to the soul of the dead" (restored) ("לנפש המת"); `waganna pianzi` – "they give to bite" (restored) ("לנגוס נותנים").
+> ואותם [לנפש המת נותנים לנגוס].
+- **פירוק:** `n=at` – "and them" ("ואותם"); `a[qqandaš ZI-ni` – "to the soul of the dead" (restored) ("לנפש המת"); `waganna pianzi` – "they give to bite" (restored) ("נותנים לנגוס").
 
 
 ## § 31' – השמן הטוב, והסבב לנפש
 
 ### 154
 `[namma Ì.DÙG.GA {DUG}kunga]niliiš ḫašši auwa[n katta artari]`
-> [ועוד: שמן טוב, כלי־קוּנְגָּנִילִי], מתחת לָאָח [עומד],
-- **פירוק:** `namma Ì.DÙG.GA` – "further, fine oil" (restored) ("ועוד: שמן טוב"); `{DUG}kunga]niliiš` – {DUG}kunganili-, a vessel, nom. ("כלי־קוּנְגָּנִילִי"); `ḫašši auwa[n katta]` – "down by the hearth" ("מתחת לָאָח"); `artari` – ar- mp. "stand" (restored) ("עומד").
+> [ועוד: שמן טוב, כלי־קוּנְגָּנִילִי], אצל הָאָח, למטה, [עומד],
+- **פירוק:** `namma Ì.DÙG.GA` – "further, fine oil" (restored) ("ועוד: שמן טוב"); `{DUG}kunga]niliiš` – {DUG}kunganili-, a vessel, nom. ("כלי־קוּנְגָּנִילִי"); `ḫašši auwa[n katta]` – "down by the hearth" (cf. 21) ("אצל הָאָח, למטה"); `artari` – ar- mp. "stand" (restored) ("עומד").
 
 ### 155
 `[ ... ]`
@@ -884,7 +884,7 @@
 
 ### 157
 `[nu ak]kanti akūwann[a pianzi]`
-> ולמת לשתות [נותנים],
+> ולמת [נותנים] לשתות,
 - **פירוק:** `nu ak]kanti` – akkant-, d.-l. ("ולמת"); `akūwann[a` – eku- "drink", inf. ("לשתות"); `pianzi` – pai- "give" (restored) ("נותנים").
 
 ### 158
@@ -996,9 +996,9 @@
 
 ### 178
 `namma [{MUNUS.MEŠ}tapdaraš kar]uššiyanzi`
-> ואז [המקוננות] משתתקות.
-- **פירוק:** `namma` – "then" ("ואז"); `{MUNUS.MEŠ}tapdaraš` – "wailing women" (restored) ("המקוננות"); `kar]uššiyanzi` – karuššiya- "be silent", pres. 3pl ("משתתקות").
-- **הערות:** לראשונה בטקס נאמר שהיללה פוסקת. מכאן ואילך משתיקים אותה בכל סבב (188, 197): האבל נסגר בהדרגה.
+> ועוד: [המקוננות] משתתקות.
+- **פירוק:** `namma` – "further" ("ועוד"); `{MUNUS.MEŠ}tapdaraš` – "wailing women" (restored) ("המקוננות"); `kar]uššiyanzi` – karuššiya- "be silent", pres. 3pl ("משתתקות").
+- **הערות:** לראשונה בלוחות שנותרו נאמר שהיללה פוסקת; בסבבים הבאים משתיקים אותה (188, 197).
 - **הקבלה:** [divergence] ↔ `הֵאָנֵק דֹּם מֵתִים אֵבֶל לֹא תַעֲשֶׂה` (יחזקאל כד:יז).
 
 
@@ -1041,8 +1041,8 @@
 
 ### 186
 `[ZI-an 3-ŠU ekuzi]`
-> [את נפשו שלוש פעמים הוא שותה];
-- **פירוק:** כמו D1 132, בלי "ואחר כך"; השורה כולה השלמה.
+> [את הנפש שלוש פעמים הוא שותה];
+- **פירוק:** כמו D1 132, בלי "ואחר כך" ובלי *apel* "שלו"; השורה כולה השלמה.
 
 ### 187
 `[nu {MUNUS.M]}EŠtapdaraš wēškiuwan [dāi]`
@@ -1051,8 +1051,8 @@
 
 ### 188
 `[namma {MUNUS.MEŠ}taptaran ]karuššiyanūwanzi`
-> [ואז את המקוננות] משתיקים.
-- **פירוק:** `namma {MUNUS.MEŠ}taptaran` – "then, the wailing women", acc. (restored) ("ואז את המקוננות"); `karuššiyanūwanzi` – karuššiyanu- "make silent", pres. 3pl ("משתיקים").
+> [ועוד: את המקוננות] משתיקים.
+- **פירוק:** `namma {MUNUS.MEŠ}taptaran` – "further, the wailing women", acc. (restored) ("ועוד: את המקוננות"); `karuššiyanūwanzi` – karuššiyanu- "make silent", pres. 3pl ("משתיקים").
 
 
 ## § 35' – כמו כן, כמו כן, כמו כן
@@ -1089,8 +1089,8 @@
 
 ### 195
 `n=an=šan akkandaš ZI-aš ANA NINDA.ERÍN{MEŠ} tianzi`
-> ואותם על לחם־הצבא של נפש המת שָׂמִים.
-- **פירוק:** `n=an=šan` – "and it" (sg.) ("ואותם"); `akkandaš ZI-aš` – "of the soul of the dead", gen. ("של נפש המת"); `ANA NINDA.ERÍN{MEŠ}` – "on the soldier-bread" ("על לחם־הצבא"); `tianzi` – dai- "put", pres. 3pl ("שָׂמִים").
+> ואותו על לחם־הצבא של נפש המת שָׂמִים.
+- **פירוק:** `n=an=šan` – "and it" (sg.) ("ואותו"); `akkandaš ZI-aš` – "of the soul of the dead", gen. ("של נפש המת"); `ANA NINDA.ERÍN{MEŠ}` – "on the soldier-bread" ("על לחם־הצבא"); `tianzi` – dai- "put", pres. 3pl ("שָׂמִים"). הכינוי ביחיד גם אחרי "שלושה לחמים", כמו ב־D1 110.
 
 ### 196
 `{MUNUS.MEŠ}tapdaraš wēškiuwan dāi`
@@ -1099,17 +1099,17 @@
 
 ### 197
 `namma=an karuššiyanūwanzi`
-> ואז משתיקים אותן.
-- **פירוק:** `namma=an` – "then, her / them" (sg.: the group) ("ואז אותן"); `karuššiyanūwanzi` – karuššiyanu- "make silent", pres. 3pl ("משתיקים").
+> ועוד: משתיקים אותן.
+- **פירוק:** `namma=an` – "further, her / them" (sg.: the group) ("ועוד … אותן"); `karuššiyanūwanzi` – karuššiyanu- "make silent", pres. 3pl ("משתיקים").
 
 
 ## § 36' – הפעם התשיעית: "היום"
 
 ### 198
 `I-NA 9 KASKAL-NI=ma=ššan anda {D}UD-MAM ekuzi`
-> ובפעם התשיעית עמה את אֵל הַיּוֹם הוא שותה;
-- **פירוק:** `I-NA 9 KASKAL-NI=ma=ššan` – "on the ninth time" + -ma ("ובפעם התשיעית"); `anda` – "in, along with" ("עמה"); `{D}UD-MAM` – Akk. ūmu "day", acc., with the god-sign ("את אֵל הַיּוֹם"); `ekuzi` – eku- "drink", pres. 3sg ("הוא שותה").
-- **הערות:** תשע פעמים = שלוש פעמים שלוש (176, 180, 190). {D}UD-MAM הוא מן הסתם "היום הטוב" בכתיב קצר.
+> ובפעם התשיעית, נוסף על כך, את אֵל הַיּוֹם הוא שותה;
+- **פירוק:** `I-NA 9 KASKAL-NI=ma=ššan` – "on the ninth time" + -ma ("ובפעם התשיעית"); `anda` – "in, in addition" ("נוסף על כך"); `{D}UD-MAM` – Akk. ūmu "day", acc., with the god-sign ("את אֵל הַיּוֹם"); `ekuzi` – eku- "drink", pres. 3sg ("הוא שותה").
+- **הערות:** איך סופרים עד תשע – הטקסט אינו מפרש; אולי שלוש פעמים שלוש (180, 186, 190). {D}UD-MAM הוא מן הסתם "היום הטוב" בכתיב קצר.
 
 ### 199
 `{LÚ}NAR [GIŠ ]{D}INANNA.GAL SÌR-RU`
@@ -1140,7 +1140,7 @@
 `[NINDA.GU]R4.RA EMṢA=ma=ššan ŠA {D}U[D-M]AM ANA NINDA.ERÍN{MEŠ}-aš dāi`
 > ואת הלחם העבה החמוץ על לחם־הצבא של אֵל הַיּוֹם שָׂם.
 - **פירוק:** `NINDA.GU]R4.RA EMṢA=ma=ššan` – "the sour thick bread" + -ma ("ואת הלחם העבה החמוץ"); `ŠA {D}U[D-M]AM` – "of the Day-god" ("של אֵל הַיּוֹם"); `ANA NINDA.ERÍN{MEŠ}-aš` – "on the soldier-bread" ("על לחם־הצבא"); `dāi` – dai- "put", pres. 3sg ("שָׂם").
-- **הערות:** כאן מתברר הכלל: מתוק לנפש המת, חמוץ לאֵל.
+- **הערות:** כאן שני הלחמים זה מול זה: מתוק לנפש המת, חמוץ לאֵל.
 
 
 ## § 37' – אֵלַת־הַשֶּׁמֶשׁ של האדמה
@@ -1152,7 +1152,7 @@
 
 ### 206
 `{LÚ}N[AR G]IŠ {D}INANNA.GAL [SÌR-R]U`
-> המשורר שר בנבל גדול;
+> המשורר [שר] בנבל גדול;
 - **פירוק:** כמו D8 96.
 
 ### 207
@@ -1213,8 +1213,8 @@
 
 ### 217
 `nu kuitman GE6-an laknū[wanzi]`
-> ובעוד הם מעבירים את הלילה *ערים*,
-- **פירוק:** `nu kuitman` – "and while" ("ובעוד"); `GE6-an laknū[wanzi]` – laknu- "make lie down", with GE₆ "night" (D1 49) ("הם מעבירים את הלילה *ערים*").
+> ובעוד הם מעבירים את הלילה *עֵרִים*,
+- **פירוק:** `nu kuitman` – "and while" ("ובעוד"); `GE6-an laknū[wanzi]` – laknu- "make lie down", with GE₆ "night" (D1 49) ("הם מעבירים את הלילה *עֵרִים*").
 
 ### 218
 `[nu QĀTAMMA=pat išpantanzi]`
@@ -1236,7 +1236,7 @@
 
 ### 221
 `kuitman akkanda[š ZI-an akkuškanzi]`
-> בעוד את נפש המת [שותים],
+> בעוד את [נפש] המת [שותים],
 - **פירוק:** `kuitman` – "while" ("בעוד"); `akkanda[š ZI-an]` – "the soul of the dead", acc. ("את נפש המת"); `akkuškanzi` – akkuške-, iter. of eku- "drink", pres. 3pl (restored) ("שותים").
 - **הערות:** ההשלמה היא ברבים, "שותים", ובשורה 225 שוב "הוא שותה".
 
@@ -1264,7 +1264,7 @@
 `{LÚ}SA[GI].A=m[a=kan ḫaššī anda] kezza kē[z]zi[ya š]ipanz[akanzi]`
 > הַמַּשְׁקֶה [אל תוך הָאָח], מכאן ומכאן, מנסך.
 - **פירוק:** `{LÚ}SA[GI].A=m[a=kan` – "cupbearer" + -ma ("הַמַּשְׁקֶה"); `ḫaššī anda` – "into the hearth" (restored) ("אל תוך הָאָח"); `kezza kē[z]zi[ya]` – "from this side and from that side" ("מכאן ומכאן"); `š]ipanz[akanzi]` – šipanzake-, iter. of šipant- "libate", pres. 3pl ("מנסך").
-- **הערות:** השתייה והניסוך נעשים בבת אחת. – `šipanzakanzi` הוא *šipant-* בצורה חוזרת, בכתיב שהשער אינו מכיר.
+- **הערות:** השתייה והניסוך נעשים בבת אחת.
 
 
 ## § 41' – לחם־הצבא על ברכי הפסל
@@ -1276,17 +1276,17 @@
 
 ### 228
 `n=an=ššan A-N[A ALAM] gēnuwašš[aš š]er tianzi`
-> ואותו מעל ברכי [הפסל] שָׂמִים,
-- **פירוק:** `n=an=ššan` – "and it" ("ואותו"); `A-N[A ALAM]` – "to the statue" (restored) ("הפסל"); `gēnuwašš[aš š]er` – genu- "knee", d.-l. pl. + =šaš "his" + "upon" ("מעל ברכי"); `tianzi` – dai- "put", pres. 3pl ("שָׂמִים").
+> ואותו על ברכי [הפסל] שָׂמִים,
+- **פירוק:** `n=an=ššan` – "and it" ("ואותו"); `A-N[A ALAM]` – "to the statue" (restored) ("הפסל"); `gēnuwašš[aš š]er` – genu- "knee", d.-l. pl. + =šaš "his" + "upon" ("על ברכי"); `tianzi` – dai- "put", pres. 3pl ("שָׂמִים").
 
 ### 229
 `n=a[n=šši=šan] :ginūwaš antuwaḫḫaš anda :ḫarzi`
 > ואותו על ברכיו אדם מחזיק.
 - **פירוק:** `n=a[n=šši=šan]` – "and it, for him" ("ואותו"); `:ginūwaš` – genu- "knee", d.-l. pl. (with a gloss wedge) ("על ברכיו"); `antuwaḫḫaš` – antuḫša- "person", nom. ("אדם"); `anda :ḫarzi` – ḫark- "hold" + anda, pres. 3sg ("מחזיק").
-- **הערות:** הפסל אינו יכול לאחוז; אדם עומד ומחזיק את הלחם על ברכיו. כל הלחמים שהונחו לנפש המת במשך הלילה מגיעים כך אליו.
+- **הערות:** הפסל אינו יכול לאחוז; אדם עומד ומחזיק את הלחם על ברכיו.
 
 
-## § 42' – "מעתה אַל תזעם עוד!"
+## § 42' – "אַל תזעם עוד!"
 
 ### 230
 `nu kiššan dara[nzi]`
@@ -1295,14 +1295,14 @@
 
 ### 231
 `āšawaddušša[n ANA GÌR{MEŠ}=KA] šer NINDA.ERÍN{MEŠ} dāwē[n]`
-> "הנה, [על רגליך] לחם־הצבא שמנו;
-- **פירוק:** `āšawaddušša[n]` – āšma "behold" + -wa + =du "you" + -šan ("הנה"); `ANA GÌR{MEŠ}=KA] šer` – "upon your feet" (partly restored) ("על רגליך"); `NINDA.ERÍN{MEŠ}` – "soldier-bread" ("לחם־הצבא"); `dāwē[n]` – dai- "put", pret. 1pl ("שמנו").
+> "הנה, [על רגליך] לחם־הצבא שַׂמְנוּ;
+- **פירוק:** `āšawaddušša[n]` – āšma "behold" + -wa + =du "you" + -šan ("הנה"); `ANA GÌR{MEŠ}=KA] šer` – "upon your feet" (partly restored) ("על רגליך"); `NINDA.ERÍN{MEŠ}` – "soldier-bread" ("לחם־הצבא"); `dāwē[n]` – dai- "put", pret. 1pl ("שַׂמְנוּ").
 
 ### 232
 `[nu=wa=ka]n namma lē kartimm[iyaši]`
-> [ו](מעתה) אַל תזעם עוד!
-- **פירוק:** `nu=wa=ka]n` – (restored) ("ו־"); `namma lē` – "no longer, not again" ("אַל … עוד"); `kartimm[iyaši]` – kartimmiya- "be angry", pres. 2sg ("תזעם").
-- **הערות:** המת החתי עלול לזעום על החיים, ולכן מאכילים אותו ומבקשים ממנו. הבקשה באה ברגע האחרון, לפני שהוא הולך אל הַכַּר (246).
+> אַל תזעם עוד!
+- **פירוק:** `nu=wa=ka]n` – "and" + -wa (restored; not rendered); `namma lē` – "no longer, not again" ("אַל … עוד"); `kartimm[iyaši]` – kartimmiya- "be angry", pres. 2sg ("תזעם").
+- **הערות:** המת החתי עלול לזעום על החיים, ולכן מאכילים אותו ומבקשים ממנו. הבקשה באה לפני הדברים על ההליכה אל הַכַּר (246).
 - **הקבלה:** [divergence] ↔ `גַּם אַהֲבָתָם גַּם שִׂנְאָתָם גַּם קִנְאָתָם כְּבָר אָבָדָה` (קהלת ט:ו): אצל קהלת המתים אינם אוהבים ואינם שונאים; כאן זעמו של המת הוא הסכנה.
 - **הערת שוליים:** הדברים האחרונים אל המת: אַל תזעם, הֱיֵה טוב אל בניך.
 
@@ -1319,7 +1319,7 @@
 > [מלכותך] שלך – לנכדים [ולנינים] – נצחית *תהיה*!
 - **פירוק:** `tuel` – "your" ("שלך"); `LUGAL-UTTA` – "kingship" (restored) ("מלכותך"); `katta ḫašša[ ḫanzašša` – ḫašša- ḫanzašša- "grandchildren and great-grandchildren" (partly restored) ("לנכדים ולנינים"); `uk]tūri` – uktūri- "everlasting", nom.-acc. n. ("נצחית"); `ēšta` – eš- "be": written as pret. 3sg "was" ("*תהיה*").
 - **נוסחים:** הלוח כותב `ēšta`, "הייתה"; לפי ההקשר מצופה `ēšdu`, "תהיה", וכך גם HPM.
-- **הקבלה:** [equivalent] מלכות לדורות ↔ `כָּל מַלְכֵי גוֹיִם כֻּלָּם שָׁכְבוּ בְכָבוֹד אִישׁ בְּבֵיתוֹ` (ישעיהו יד:יח), ולהפך: המלך של ישעיהו מושלך מקברו.
+- **הקבלה:** [equivalent] מלכות לבנים ולבני הבנים (המלה "מלכות" עצמה היא השלמה) ↔ `גַּם בְּנֵיהֶם עֲדֵי עַד יֵשְׁבוּ לְכִסֵּא לָךְ` (תהלים קלב:יב).
 
 ### 235
 `nu=wa u[izzi]`
@@ -1336,7 +1336,7 @@
 `SISKUR=ia=[tta šarā] arta[r]i`
 > וגם מנחה לך [מוכנה] תעמוד!"
 - **פירוק:** `SISKUR=ia=[tta]` – "offering" + =ya + =tta "for you" ("וגם מנחה לך"); `šarā arta[r]i` – ar- mp. "stand" + šarā "up, ready", pres. 3sg ("מוכנה תעמוד").
-- **הערות:** עסקה: אתה לא תזעם ותיטיב לבניך; הם יכבדו את ביתך ויעמידו לך קרבנות. המלך המת מקבל פולחן קבע כאֵל.
+- **הערות:** עסקה: אתה לא תזעם ותיטיב לבניך; הם יכבדו את ביתך ויעמידו לך מנחה.
 
 ### 238
 `namma apē[dani UD{KAM}-ti] L[Ú{M]}EŠ {GIŠ}B[ANŠUR] {NINDA}arpamar {GIŠ}I[NBI{ḪI.A} danzi]`
@@ -1392,7 +1392,7 @@
 `[n=aš=ta šummanzanan lē] ḫuittiyaši`
 > [אַל] תמשוך [את החבל]!
 - **פירוק:** `n=aš=ta šummanzanan lē` – "the rope, do not" (restored) ("אַל … את החבל"); `ḫuittiyaši` – ḫuittiya- "draw, pull", pres. 2sg ("תמשוך").
-- **הערות:** החבל: אולי המוסרה שבה מושכים בהמה, ואולי הקשר שבין המת לחיים, שמבקשים ממנו שלא ימשוך אותם אחריו. הטקסט אינו מפרש. את החבל עצמו כבר שרפו (243).
+- **הערות:** החבל: אולי המוסרה שבה מושכים בהמה, ואולי הקשר שבין המת לחיים, שמבקשים ממנו שלא ימשוך אותם אחריו. הטקסט אינו מפרש. מן הסתם זה החבל שמושלך אל האח (241–243, ברובו השלמה).
 - **הקבלה:** [equivalent] חבל בגבול שבין חיים למוות ↔ `חֶבֶל הַכֶּסֶף` (קהלת יב:ו).
 
 ### 248
@@ -1457,7 +1457,7 @@
 > "אלה יהיו לך *מפייסים*!"
 - **פירוק:** `kī=wa=tta` – kā- "this, these", n. + -wa + =tta "to you" ("אלה … לך"); `talleš` – talli-, nom. pl.: "conciliating, favourable" ("*מפייסים*"); `aša[ndu]` – eš- "be", imp. 3pl ("יהיו").
 - **תרגומים:** HPM: "May these b[e] favorable for you!".
-- **הערות:** *talleš* נשמע כמו שם הלחמים *tallu-* (253): אולי לשון נופל על לשון. הלחם אומר בשמו מה הוא עושה.
+- **הערות:** *talleš* נשמע כמו שם הלחמים *tallu-* (253): אולי לשון נופל על לשון; אבל שם הלחם שם הוא השלמה.
 
 
 ## § 47' – סוף היציקה; עוד כוס אחת
@@ -1474,7 +1474,7 @@
 
 ### 261
 `[nu ANA ALAM] {LÚ}SAGI.A akuwanna pāi`
-> [ולפסל] הַמַּשְׁקֶה לשתות נותן,
+> [ולפסל] הַמַּשְׁקֶה נותן לשתות,
 - **פירוק:** `nu ANA ALAM` – "to the statue" (restored) ("ולפסל"); `{LÚ}SAGI.A` – "cupbearer" ("הַמַּשְׁקֶה"); `akuwanna` – eku- "drink", inf. ("לשתות"); `pāi` – pai- "give", pres. 3sg ("נותן").
 
 ### 262
@@ -1512,7 +1512,7 @@
 
 ### 268
 `{DUG}le[lḫuntallin] taršanzipi EGIR-an dāgan dūwarn[iyanzi]`
-> את כלי־היציקה, מאחורי הטַרְשַׁנְזִיפָּה, על הקרקע שוברים,
+> [את כלי־היציקה], מאחורי הטַרְשַׁנְזִיפָּה, על הקרקע שוברים,
 - **פירוק:** `{DUG}le[lḫuntallin]` – the pouring vessel, acc. ("את כלי־היציקה"); `taršanzipi EGIR-an` – taršanzipa-, a part of the room (partition? stove?), d.-l. + "behind" ("מאחורי הטַרְשַׁנְזִיפָּה"); `dāgan` – "on the ground" ("על הקרקע"); `dūwarn[iyanzi]` – duwarnai- "break", pres. 3pl ("שוברים").
 
 ### 269
@@ -1534,14 +1534,14 @@
 
 ### 272
 `n=a[t šarā?] danzi`
-> אותו *מרימים*,
-- **פירוק:** `n=a[t` – "it" ("אותו"); `šarā?] danzi` – dā- + šarā? "take up", pres. 3pl ("*מרימים*").
+> אותו לוקחים [*מעלה*?],
+- **פירוק:** `n=a[t` – "it" ("אותו"); `šarā?] danzi` – dā- + šarā? "take up", pres. 3pl ("לוקחים *מעלה*").
 
 ### 273
 `{É}ḫilamni anda tarnan[zi]`
 > (ו)אל בית־השער מכניסים.
 - **פירוק:** `{É}ḫilamni anda` – {É}ḫilammar "gatehouse", d.-l. + anda ("אל בית־השער"); `tarnan[zi]` – tarna- + anda "let in, put in", pres. 3pl ("מכניסים").
-- **הערות:** המעשה האחרון של הטקס הוא קיפול האוהל. הבית חוזר להיות בית.
+- **הערות:** זה המעשה האחרון בלוח.
 
 
 ## § 50' – חתימת הלוח
