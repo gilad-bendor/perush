@@ -30,7 +30,7 @@ Round 7 run 1.
   trailing double daṇḍa before a refrain is stripped. **KU1 therefore gains 2.15a–c**, to be drafted, and its intro's
   sentence about 2.15 corrected.
 - **One Hebrew inside one text:** the Kaṭha keeps its own precedents (*vára* `מַשְׁאָלָה`, *purā́* `מקדם`, *sūnŕ̥tā*
-  `נועם דיבור`, *śraddhā́* `אמונה`, *svargá loká* `עולם האור`, *śréyas* / *préyas* `הטוב` / `הנעים`, *bráhman* `נֹסַח`,
+  `נועם דיבור`, *śraddhā́* `אמונה`, *svargá loká* `עולם האור`, *śréyas* / *préyas* `הטוב` / `הנעים`, *bráhman* `בְּרַהְמַן`,
   *ātmán* `נפש`, *mr̥tyú* `מָוֶת` as a name …) even where Book 7 (Round 7 run 1) differs; every such pair goes to the
   report's *Cross-corpus splits*, for the lead. The Kaṭha's uses of the roots run 1 proposed to reserve (חטא, `פשע`,
   `סליחה`, `וידוי`, `חרון`) are listed there too (run `vedic_tools.py grep` on them).

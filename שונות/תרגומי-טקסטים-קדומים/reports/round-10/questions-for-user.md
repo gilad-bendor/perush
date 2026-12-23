@@ -32,6 +32,7 @@ of Ivan Starr, *The Rituals of the Diviner* (1983), in a library for instance, t
 ## Run 6 (the Bṛhadāraṇyaka) – two choices you may overrule, nothing blocked
 1. *ātman* is `נפש` and *brahman* `נֹסַח`, as in the other Upaniṣads; here they carry the most famous sentences
    (`אני הנֹּסַח`, `הנפש הזאת היא 'לא כך, לא כך'`).
+   **Answered 2026-12-23:** *brahman* is `בְּרַהְמַן` in all the Upaniṣads (`אני בְּרַהְמַן`); `נֹסַח` stays in the Rigveda and AB 7–8.
 2. The begetting rite (6.4) is translated literally, including the order to the husband to force his wife (6.4.7), with a plain note.
 
 ## The finalization – one choice you may overrule

@@ -25,7 +25,7 @@ Three passes done: (a) fidelity (every distinct gloss of the פירוק read as 
 | *nānyo 'to 'sti draṣṭā* … | `אין רואה אחר ממנו` … | 3.7.23c, 3.8.11b–e |
 | *evam evaitad yājñavalkya* | `כך הוא, יָאגְ'נַוַלְקְיָה.` (4.3.2d) | 3.7.2e |
 | *mūrdhā te vipatiṣyati* / *mūrdhā vipapāta* | `ראשך יינתז` / `וראשו ניתז.` | 3.7.1o, 3.9.26s / u |
-| *na vai jātu yuṣmākam imaṃ kaścid brahmodyaṃ jetā* | `לא ינצח אותו לעולם איש מכם בוויכוח על הנֹּסַח.` | 3.8.1c, 3.8.12b |
+| *na vai jātu yuṣmākam imaṃ kaścid brahmodyaṃ jetā* | `לא ינצח אותו לעולם איש מכם בוויכוח על בְּרַהְמַן.` | 3.8.1c, 3.8.12b |
 | *yad ūrdhvaṃ divo … kasmiṃs tad otaṃ ca protaṃ ca* / *ākāśa (eva) tad …* | `מה שמעל השמים … – על מה הוא ארוג שתי וערב?` / `… על החלל (עצמו) הוא ארוג שתי וערב.` | 3.8.3a / 4a |
 | *etasya vā akṣarasya praśāsane gārgi … vidhṛtau tiṣṭhataḥ* | `במצוותו של הבלתי־כלה הזה, גָּארְגִּי, עומדים … מוחזקים כל אחד לחוד.` | 3.8.9a |
 | *katy eva devā yājñavalkyeti* / *om iti hovāca* / *katame X* | `"כמה הם, באמת, האֵלִים, יָאגְ'נַוַלְקְיָה?"` / `"אוֹם," אמר,` / `מי הם X?` | 3.9.1 |
@@ -34,7 +34,7 @@ Three passes done: (a) fidelity (every distinct gloss of the פירוק read as 
 | *martyaḥ svin mṛtyunā vṛkṇaḥ kasmān mūlāt prarohati* | `בן־תמותה שכרת אותו המָוֶת – מאיזה שורש הוא צומח?` | 3.9.28h, l |
 
 ## New words and names
-*yājñika* `לומדי־הזבח`, *para loka* `העולם שמעבר`, *sam-√dṛbh* `שזור יחד`, *brahmagavī* `פרות־הנֹּסַח` 3.7.1 | *vi-√sraṃs* `התפרק` 3.7.2c | *brahmodya* `ויכוח על הנֹּסַח` 3.8.1c | *ugraputra* `בן לאב עז`, *ujjya* / *adhijya* `רפויה` / `דרוכה` 3.8.2a | *praśāsana* `מצווה`, *vi-√dhṛ* `מוחזק לחוד`, *nimeṣa* `עפעופי־העין`, *muhūrta* `רגע`, *pra-√śaṃs* `קילס`, *anvāyatta* `קשור אֶל`, *darvī* `מצקת` 3.8.9 | *kṛpaṇa* `אומלל` 3.8.10a |
+*yājñika* `לומדי־הזבח`, *para loka* `העולם שמעבר`, *sam-√dṛbh* `שזור יחד`, *brahmagavī* `פרות־בְּרַהְמַן` 3.7.1 | *vi-√sraṃs* `התפרק` 3.7.2c | *brahmodya* `ויכוח על בְּרַהְמַן` 3.8.1c | *ugraputra* `בן לאב עז`, *ujjya* / *adhijya* `רפויה` / `דרוכה` 3.8.2a | *praśāsana* `מצווה`, *vi-√dhṛ* `מוחזק לחוד`, *nimeṣa* `עפעופי־העין`, *muhūrta* `רגע`, *pra-√śaṃs* `קילס`, *anvāyatta* `קשור אֶל`, *darvī* `מצקת` 3.8.9 | *kṛpaṇa* `אומלל` 3.8.10a |
 *nivid* `הכרזה` 3.9.1b | *aśani* `חזיז` 3.9.6d | *pavate* `נושב` 3.9.8g | *āyatana* `מעון`, *veditṛ* `היודע` 3.9.10a | *prātiśrutka* `שבהד` 3.9.13c | *aṅgārāvakṣayaṇa* `מכבה־הגחלים` 3.9.18b | *dīkṣā* `חניכה` 3.9.23d | *dhruvā diś* `הכיוון היציב` 3.9.24a | *ahallika* `פטפטן (?)` 3.9.25a | *parimoṣin* `גנב` 3.9.26v | *utpaṭa* `שְׂרף`, *śakara* `שכבות העץ`, *kināṭa* `הסיב הפנימי` 3.9.28.
 Names: Kabandha Ātharvaṇa `קַבַּנְדְהָה בן אַתְהַרְוַן`; Gautama `גָּאוּטַמָה`; Vidagdha Śākalya `וִידַגְדְהָה שָׁאקַלְיָה`; the Kurupañcālas `הקוּרוּ־פַּנְצָ'אלָה`.
 

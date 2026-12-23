@@ -5,7 +5,7 @@ every quotation of 1.5.2–3 checked against the verses of 1.5.1), (c) Hebrew (1
 
 ## Decisions
 - **The self's gender:** 1.4.1a has the feminine (`הנפש לבדה הייתה`); from 1.4.1b, and again after 1.4.17a, masculine verbs (`הוא`), as pre-set; a note at 1.4.1a and a line in the intro. In 1.4.7k–1.4.8 the self is feminine again where the noun stands in the line (`בה`, `אהובה`).
-- ***aham asmi*** (1.4.1c) `אני יֶשְׁנִי` (from `יֵשׁ`, which renders √*as* in *sat*); never `אהיה`, `אני הוא`. *aham brahmāsmi* `אני הנֹּסַח`.
+- ***aham asmi*** (1.4.1c) `אני יֶשְׁנִי` (from `יֵשׁ`, which renders √*as* in *sat*); never `אהיה`, `אני הוא`. *aham brahmāsmi* `אני בְּרַהְמַן`.
 - ***idam agra āsīt*:** `(כל) זה … בתחילה` in all four beginnings; *eva* `לבדה` / `לבדו`.
 - **√*sṛj*, three nouns:** *sṛṣṭi* `השילוח`, *visṛṣṭi* `ההשלחה` (= RV 10.129), *atisṛṣṭi* `השילוח־מעבר`; *ati-√sṛj* `שילח אֶל מעבר לעצמו` (KSU 1's `שחרר הלאה` is another sense).
 - ***vy-ā-√kṛ*** `פּוֹרַט` (vocalized: unvocalized it reads "details") / `התפרט`, *avyākṛta* `בלתי־מפורט`; rejected: the root בדל (Gen 1). ***nāmarūpa*** `שם וצורה`; *asau* as "so-and-so" (1.4.6e, 1.4.7b–c) `פלוני`.
@@ -21,7 +21,7 @@ every quotation of 1.5.2–3 checked against the verses of 1.5.1), (c) Hebrew (1
 ### The refrains
 | Sanskrit | Hebrew | First copy |
 |---|---|---|
-| *X vā idam agra āsīt (ekam eva)* | `הנֹּסַח היה (כל) זה בתחילה, אחד לבדו.` / `הנפש לבדה הייתה (כל) זה בתחילה` | 1.4.1a, 1.4.10a, 1.4.11a |
+| *X vā idam agra āsīt (ekam eva)* | `בְּרַהְמַן היה (כל) זה בתחילה, אחד לבדו.` / `הנפש לבדה הייתה (כל) זה בתחילה` | 1.4.1a, 1.4.10a, 1.4.11a |
 | *tāṃ sam evābhavat* | `ואכן הזדווג עמה;` (review R1: she is the same woman in another shape, not another one) | 1.4.4d |
 | *sa naiva vyabhavat* | `הוא לא הגיע למלואו.` | 1.4.12a |
 | *tac chreyo rūpam atyasṛjata* | `הוא שילח אֶל מעבר לעצמו צורה טובה ממנו, את X` | 1.4.11c |
@@ -32,7 +32,7 @@ every quotation of 1.5.2–3 checked against the verses of 1.5.1), (c) Hebrew (1
 | *X enaṃ tad bhūtvāvati* | `X, כשנעשה זה, עוזר לו.` | 1.5.8d |
 | *tad yāvaty eva X tāvatī Y tāvān Z* | `כשיעור X – כן שיעור Y, כן שיעור Z.` | 1.5.11c |
 | *saṃcaraṃś cāsaṃcaraṃś ca na vyathate 'tho na riṣyati* | `שבין שהיא נעה ובין שאינה נעה – אינה מתערערת, ואינה ניזוקה` | 1.5.20b |
-| *etad eṣām uktham / sāma / brahma* | `זו האמירה של אלה` / `זו הנעימה של אלה` / `זה הנֹּסַח של אלה` | 1.6.1b, d, f |
+| *etad eṣām uktham / sāma / brahma* | `זו האמירה של אלה` / `זו הנעימה של אלה` / `זה בְּרַהְמַן של אלה` | 1.6.1b, d, f |
 | *ato hi sarvāṇi X uttiṣṭhanti / etad dhi sarvaiḥ … samam / sarvāṇi … bibharti* | `כי מזה קמים כל X;` / `כי זה שווה לכל X;` / `כי זה נושא את כל X.` | 1.6.1c, e, g |
 
 ## New words and names
