@@ -5,9 +5,9 @@ Started by the Round 10 session. Plan: `translation-program.md`, "Round 11".
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (RV5) | the Rigveda, Book 5 whole | – | `translation-round-11-run-1` | – | first wave |
-| 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | – | `translation-round-11-run-2` | – | first wave |
-| 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | – | `translation-round-11-run-3` | – | first wave |
+| 1 (RV5) | the Rigveda, Book 5 whole | `session_01UnH1L238WrPoHqXTwaBZYB` | `translation-round-11-run-1` | 2026-12-22 22:51 UTC | running, 1 agent |
+| 2 (SU4) | Inana C, the Temple Hymns, Iddin-Dagan A, the Dumuzid–Inana songs | `session_01UnH1L3ZMDmJt8MwAvQHpto` | `translation-round-11-run-2` | 2026-12-22 22:51 UTC | running, 1 agent |
+| 3 (EG4) | pBremner-Rhind whole, the Victory Stela of Piye, the Heqanakht papers | `session_01UnH1L4UTpSSJKNnrcXmjCa` | `translation-round-11-run-3` | 2026-12-22 22:51 UTC | running, 1 agent |
 | 4 (HI3) | the Hittite rites of kingship and the dead | – | – | – | next free slot |
 | 5 (UP3) | the Chāndogya Upaniṣad whole (approved by the user 2026-12-22) | – | – | – | after run 1 (same corpus and tool) |
 | 6 (ZH4) | the Zhouyi core text, the great Western Zhou bronzes | – | – | – | after run 4 |
@@ -23,5 +23,8 @@ No run of this round waits for the user's approval.
   time – their free reset expires on 25 December); `isUsingOverage: true` stops at once. At most three agents over the whole tree.
 
 ## Log
-- 2026-12-22 23:00 UTC: the round started; quota `allowed` (five_hour). Bases probed: VedaWeb book 5, the ETCSL zip (whole, 808 files; every
+- 2026-12-22 22:48 UTC: the round started; quota `allowed` (five_hour). Bases probed: VedaWeb book 5, the ETCSL zip (whole, 808 files; every
   text of run 2 in it), GRETIL's Chāndogya, HPM's BESRIT index, Kanripo KR1a0001 (`master/KR1a0001_001.txt`), zh.wikisource all answer.
+- 2026-12-22 22:51 UTC: the hourly watchdog created (`25 * * * *`, `trig_012Wrjf2q2rxavDNgDAL6koE`); runs 1, 2, 3 launched, one agent each.
+- 2026-12-22 ≈ 23:15 UTC: **the 5-hour limit stopped all three runs** (24 minutes in: Round 10 had used most of that window; the weekly limit stood at 43%). Pushed by then: the set-ups of runs 2 and 3; nothing of run 1. Reset 00:20 UTC.
+- 2026-12-23 00:26 UTC: the watchdog's first firing after the reset found the three failed turns; quota `allowed` (next 5-hour reset 05:20 UTC); runs 1, 2, 3 resumed.
