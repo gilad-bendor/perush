@@ -552,7 +552,7 @@ first copy fixes the string (read the Sanskrit and the morphology first), and ev
 | 5.40.5–9, the sun struck with darkness | – | √*vyadh* `נקב` ("pierce": Book 2; check `lexmap '^vyadh$'`), *támas* `חושך`, *māyā́* `תחבולה`, *gūḷhá* `חבוי`, *turī́ya bráhman* `הנוסח הרביעי`, *ápavrata* `נוגד־התקנה` (*vratá* `תקנה`), ápa √*guh*; the word "eclipse" (`ליקוי`) belongs to the commentators: never in a line or a heading as if the text said it – translator 5 |
 | the Aśvin closing stanza *sám aśvínor ávasā …* | F21–F21d | 5.42.18 = 43.17 = 76.5 = 77.5: fixed by translator 2 at 5.42.18 (the pre-set draft took *amr̥tā* as an adjective: wrong, it is a vocative dual) |
 | *haṃsā́v iva patatam ā́ sutā́m̐ úpa* | `כשני אווזים עופו הנה, אל הסחוטים!` | 5.78.1–3c: *haṃsá* `אווז` (§11.28), √*pat* `עף`, *sutá* `סחוט` – translator 9/10 |
-| *ā́ yāhy agne atrivát / suté raṇa* | `בוא, אגני, כמו אטרי; / עלוז בסחוט!` | 5.51.8–10cd: *atrivát* "as for / with Atri" (check `gra`), √*ran* `עלז` (Books 7, 3) – translator 6 |
+| *ā́ yāhy agne atrivát / suté raṇa* | F22, F22b | 5.51.8–10cd: fixed by translator 2; `abhí práyaḥ` (5.51.5–7d) `אל המעדן.` |
 | *śúbhaṃ yātā́m ánu ráthā avr̥tsata* | `אחרי הנוסעים אל הנוי התגלגלו המרכבות.` | 5.55.1–9d: *śúbh* `נוי` (Book 7's Marut word), *yātā́m* gen. pl. participle of √*yā* (by chariot: `נסע`, §11.45), √*vr̥t* – translator 7 |
 | *háye náro máruto mr̥ḷátā nas / túvīmaghāso ámr̥tā ŕ̥tajñāḥ / sátyaśrutaḥ kávayo yúvāno / bŕ̥hadgirayo br̥hád ukṣámāṇāḥ* | (translator 8) | 5.57.8 = 5.58.8: √*mr̥ḍ* `רחם`, *maghá* `שפע`, *r̥tá* `סדר`, *satyá* `אמת`, *kaví* `משורר`, *yúvan* `צעיר`, *br̥hánt* `רם`, √*ukṣ* `הזה` / √*vakṣ* (which root? Zurich and `gra`) |
 | *mā́dhvī máma śrutaṃ hávam* | `בעלי־הדבש, שמעו את קריאתי!` | 5.75.1–9e: *mā́dhvī* `בעל־הדבש` (Book 7), *háva* `קריאה` – translator 9 |
@@ -636,6 +636,8 @@ where the fire-offering is near.
 | F21b | `mayobhuva supraniti gamema` | `עם ההנהגה הטובה מביאת־ההנאה נתאחד נא` | pāda b (both instr. sg. fem.) |
 | F21c | `a no rayim vahatam ota viran` | `הנה הובילו אלינו עושר וגם גיבורים` | pāda c |
 | F21d | `a visvany amrta saubhagani` | `וגם בני־אלמוות את כל המזלות הטובים` | pāda d (*amr̥tā* an unaccented vocative dual) |
+| F22 | ` a yahy agne atrivat` | `בוא אגני כמו אטרי` | RV 5.51.8c, 9c, 10c (translator 2) |
+| F22b | ` sute rana` | `עלוז בסחוט` | RV 5.51.8d, 9d, 10d |
 
 
 ## 9. Repeated lines and the dossier
@@ -1244,3 +1246,10 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - New: *vŕ̥ṣantama* `הפר ביותר`; *vŕ̥ṣajūti* `בהמרצת־פר`; *ābhū́* `העומד־ליד`; *svákṣatra* `בעל שלטון משלו`; √*amitray* `נהג כמי שאינו בן־רעות`; *puroyā́van* `הנוסע־בראש`; *sayā́van* `הנוסע־יחד`; *dhanvacará* `הנודד־במדבר`; *vŕ̥ṣaratha* `שמרכבתו פר`; *duvoyā́* `בפאר`; *góṣakhi* `שחברותיו פרות`; *satvaná* `אביר`; *mehánā* `בזרם`; *ketasáp* `המשרת את הכוונה`; *ubhayāhastí* `בשתי הידיים`; *ditsú* `חפץ־נתינה`; *ákūpāra* `שאין לו גבול (?)`; √*muh* `התבלבל`; *irasyā́* `קנאה`; *éṣa* `בקשה`; *rathayúj* `רותם־המרכבה`; *poṣyā́vant* `בעל־השגשוג`; *svaítu* `ההולך מעצמו`; *vr̥kṣákeśa* `שעצים שערו`; *candrā́gra* `שהבהיר בראשו`; *áchokti* `אמירה־אליהם`; *práśravas* `שתהילתו בראש`; *upamātiváni* `הזוכה־בפנייה (?)`; *átūrtapanthā* `שלא עברו על דרכו`; *visarmán* `זרימה־לכל־עבר`; *sviṣú*, *sudhánvan* `טוב־חץ`, `טוב־קשת`; *udanimánt*, *abdimánt* `בעל־מים`, `בעל־עננים`.
 - Collisions recorded: *jarā́* / *jarás* / *jarimán* `זקנה`; *satvaná* / *sátvan* `אביר`; √*vip* / √*rej* `רעד`; *mehánā* / *dhā́rā* `בזרם`.
 - Review (reviewer 5; 14 `>` lines): *túj* `נדחק קדימה` (4.1.3f) also in 5.41.9a; a dative "for me" is not a possessive (5.41.15a). For the consistency pass, in the older books: 7.31.8b *sayā́van* → `הנוסעת־יחד`; 7.98.4c *vŕ̥t* → `פלוגה` (Books 4, 5); 2.34.14c vocalize `לַחָסוּת`.
+
+### 11.61 RV 5.43–5.51 (Book 5, translator 2 = part 6; merged 2026-12-23)
+- **F22, F22b fixed** (§8). First copy: 5.43.11a = 5.76.4c `אלינו, מן השמים, מן ההר הרם,`. *svastí* `שלום` / `לשלום` / `בשלום` (5.51.11–15).
+- 5.44: literal, solved nowhere; in 44.10–13 a word with a clear sense is translated, an opaque one transliterated with `(?)` (`סַדְהְרִי`, `אַוַטְסָארָה`, `בָּאהוּוְרִקְטָה`, `טַרְיָה`, `קְרַוַנָה`). √*gr̥* perfect `ער`.
+- New: *tridhā́tuśr̥ṅga* `משולש־הקרניים`; *sādádyoni* `היושב־ברחם`; *āṇí* `פין`; √*(ś)cand* `זהר`; *jyeṣṭhátāti* `בכירות`; *áriṣṭagātu* `שנתיבו לא ניזוק`; *abhī́śu* `מושכה`; *pravaṇá* `מדרון`; *yādŕ̥ś … tādŕ̥ś* `כפי ש … כזה`; *udáñcana* `דלי`; *nyòkas* `שוכן־מעון`; *hástayata* `מרוסנת־היד`; *saptā́śva* `בעל שבעת הסוסים`; *trā́man* `חילוץ`; *divikṣayá* `השוכן־בשמים`; *devápatnī* `שבעליהן אֵלִים`; *cáturanīka* `בעל ארבעת הפנים`; *puruṣatvátā* `אנושיות`; *purubhuj* `רב־הסעודה`; *sacathyà* `ליווי`; *patheṣṭhā́* `העומד־בדרך`; *ráthaspáti* `אדון־המרכבה`; *sárvagaṇa* `שכל להקתו עמו`; *sajū́s* `יחד עם`; *anarváṇa* `שאין לו מתקיף`.
+- Splits: *yamī́* `תאומה` / the name; *ádhi* √*i* `למד`; √*iṣ* of rivers `מתרענן`; *āvŕ̥t* `פנייה שוב` / `תור`. Collisions: √*arthay* / √*r̥j* `כיוון`; *suśévya* / *suśéva* `חביב`; *táru* / *vanín* `עץ`.
+- Review (reviewer 6; 12 `>` lines). For the consistency pass, in the older books: 4.33.10d √*kṣemay* → `כמבקשי־מנוחה` (`שלום` is *svastí*'s); *śávasā* `בעצמה` → plene `בעוצמה` (≈ 20 lines of Books 7, 2, 3, 4: it can read "by herself").
