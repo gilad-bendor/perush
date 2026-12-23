@@ -767,8 +767,8 @@ lemma across the six books. The rows are **drafts**: the translator who meets th
 |---|---|---|
 | *mádema śatáhimāḥ suvī́rāḥ* | F31: `נתבסם נא, בני־מאה־חורפים, רבי־גיבורים.` | the family refrain (6×: 6.4.8d, 10.7b, 12.6d, 13.6d, 17.15b, 24.10d): fixed by translator 1, confirmed by reviewer 1; *śatáhimāḥ* an adjective, as 2.1.11c `בת־מאה־חורפים` |
 | *áchā no mitramaho deva devā́n … tā́ tarema távā́vasā tarema* | F32–F32e | 6.2.11 = 6.14.6 (the last pāda also 6.15.15e): fixed by translator 1, pādas a, d, e corrected by reviewer 1 (√*tr̥̄* takes `את`) |
-| *ayáṃ sá sóma indra te sutáḥ píba* | `הנה הסומה הזה, אִינְדְּרָה, סחוט לך: שתה!` | 6.43.1–4c – translator 2 (`סוֹמָה` always vocalized) |
-| *sómaḥ sutáḥ sá indra te / ásti svadhāpate mádaḥ* | – | 6.44.1–3cd: *svadhā́* `כוח עצמי` (Books 7, 4) – translator 2 |
+| *ayáṃ sá sóma indra te sutáḥ píba* | F33 | 6.43.1–4c – translator 2 (`סוֹמָה` always vocalized) |
+| *sómaḥ sutáḥ sá indra te / ásti svadhāpate mádaḥ* | F34, F34b | 6.44.1–3cd: *svadhā́* `כוח עצמי` (Books 7, 4) – translator 2 |
 | *áthem asmábhyaṃ randhaya* | – | 6.53.5–7c: √*radh* `lexmap '^radh'` – translator 3 |
 | the weapons of 6.75 | *várman* `שריון`; *dhánus* / *dhánvan* `קשת` (one bow, two stems; *dhánvan* "waste land" is `מדבר`); *jyā́* `יֶתֶר` (vocalized: "remainder"); *ā́rtnī* the bow's two tips; *iṣudhí* `אַשְׁפָּה` (always vocalized: "rubbish"); *íṣu* `חץ`; *bā́ṇa* another word than *íṣu*; *hastaghná* `מגן־היד`; *áśvājani* `שוט־סוסים` (5.62.7d) | the hymn blesses each weapon in turn: **the riddles of stanzas 3–5 stay riddles in the line** (the bowstring whispers like a woman, the quiver is the father of many) – the solution only where the Sanskrit names it; the Bible's `אשפה` with sons (Ps 127:5) and `מגן` only in the apparatus – translator 3 |
 | 6.28, the cows | *gā́vaḥ* `הפרות`; *goṣṭhá*, *khilyá*, *saṃskr̥tatrá*, *taskará* `השודד`, *stená* `הגנב`, *gópati* `אדון־הפרות`, *hetí* `קליע`, √*pr̥c* `מזג` (the pre-set `ערבב` was wrong: `lexmap`), *goṣṭhá* `מרבץ־הפרות` | "the cows are Bhaga, the cows are Indra": keep the bare identification; no `ברכה` for *bhadrá* (`טוב`) – translator 2 |
@@ -859,6 +859,9 @@ where the fire-offering is near. The prohibitive *mā́* `אַל` (since 2026-12
 | F32c | `vihi svastim suksitim divo nrn` | `רדוף אחר שלום אחר דירה טובה אחר גברי השמים` | RV 6.2.11c = 6.14.6c |
 | F32d | `dviso amhamsi durita tarema` | `את השונאים את המצוקות את המכשולים נעבור נא` | RV 6.2.11d = 6.14.6d |
 | F32e | `ta tarema tavavasa tarema` | `אותם נעבור נא בעזרתך נעבור נא` | RV 6.2.11e = 6.14.6e = 6.15.15e |
+| F33 | `ayam sa soma indra te sutah piba` | `זה הסומה ההוא אינדרה סחוט לך שתה` | RV 6.43.1c–4c (written `… לך: שְׁתֵה!`; translator 2, reviewer 2) |
+| F34 | `somah sutah sa indra te` | `הסומה הסחוט ההוא אינדרה לך` | RV 6.44.1c–3c (*te* goes with *mádaḥ*; reviewer 2) |
+| F34b | `asti svadhapate madah` | `הוא ההתבסמות אדון־הכוח־העצמי` | RV 6.44.1d–3d |
 
 
 ## 9. Repeated lines and the dossier
@@ -1637,3 +1640,12 @@ Changed: KU2 4.15a, ISA 8a, SVU 2.15b, MUU 3.1.13a, 15a, 16a, 3.2.11a (*viśuddh
   *aparā́ya* `להבא`; *goṣátama* `הזוכה ביותר בפרות`; *stutí* `שבח`; *ukthārká* `אמירות־וזמרים`; *purugūrtá* `שרבים מהללים אותו`; *ŕ̥bhvan* `המיומן`; *purupraśastá* `המקולס־בידי־רבים`; *mimikṣá* `צמוד (?)`.
 - **Recorded splits:** *paramá* `הרחוק ביותר` (6.27.4d); *pū́rva* / *ápara* `קדמי` / `אחורי` of place (6.27.5d); √*naś* 2 `אבד`; *mā́s* `ירח` (6.34.4a); *svabhiṣṭí* `טובת־החסות` against 7.101.2d `המיטיב`; *krándasī* (above). **Collisions:** *yodhá* and *yudhmá* `לוחם`; *mahína* and *mahín* `כביר`; *ájman* and *vartaní* `מסלול`; *stutí* and *stóma* `שבח`.
 - Review: reviewer 1; 11 `>` lines. 6.27.1–2 the responsion `מה` ×5 / `יֵשׁ` ×5 confirmed; 6.31.3c `*(ב)עשרה (?)*`; 6.25.7c `*האָרִיִּים (?)*`.
+
+### 11.76 RV 6.35–6.44 (Book 6, translator 2 = part 6; merged 2026-12-23)
+- **Refrains, fixed at the first copy:** 6.43.1–4c `זה הסוֹמָה ההוא, אִינְדְּרָה, סחוט לך: שְׁתֵה!` (replaces the §5.13 draft); 6.44.1–3c `הסוֹמָה הסחוט ההוא, אִינְדְּרָה, לך` (corrected by reviewer 2), 1–3d `הוא ההתבסמות, אדון־הכוח־העצמי.` (*svadhā́* `כוח עצמי`, not transcribed).
+- **New words, 6.35–6.40:** *ráthakṣaya* `שוכן־מרכבה`; *sahasrapoṣyà* `שגשוג של אלף`; *viśvápsu* `של כל הצורות`; *áśvaścandra* `שזוהרו סוסים`; *śukradúgha* `שחליבתו בוהקת`; *syūmagŕ̥bh* `תופס־המושכות`; *dúdhi* `משתולל`; *uktháśuṣma* `שסערו אמירות`; *sucakrá* `טוב־גלגלים`; *rathyà* `(סוס) המרכבה`;
+  *tuvikūrmítama* `עצום־המעש ביותר`; *vajrivant* `בעל־הוַגְ'רָה`; *hániṣṭha* `הורג ביותר`; *índrahūti* `קריאה לאִינְדְּרָה`; √*vas* 3 `שהה`; √*tan* `רעם`; *vípramanman* `שהרהוריו נלהבים`; *vacaná* `הדובר`; *sacaná* `המתלווה`; *árugṇa* `שלא נופץ`; *adyút* `חסר־ברק`; *arúc* `חסר־נצנוץ`; *aviṣá* `בלי רעל`.
+- **6.41–6.44:** *áheḷamāna* `בלי רוגז`; *kākúd* `חך`; *araṃgamá* `הבא־כראוי`; *ápaścāddaghvan* `שאינו מפגר מאחור`; *somapā́tama* `שותה־הסוֹמָה ביותר`; *tīvrasút* `חריף־הסחיטה`; *mā́ghona* `של בעל־השפע`; *rayíṃtama* `רב־העושר ביותר`; *dyumnávattama* `בעל־ההדר ביותר`; *svadhāpati* `אדון־הכוח־העצמי`;
+  *tuviśagma* `עצום־התועלת`; *áprahan* `שאינו הורג`; *sakṣít* `שוכן יחד`; *uruṣyā́* `בהרחיבו`; *várṣīyaṃs* `גבוה יותר`; *martyatrā́* `בקרב בני־התמותה`; *radhracódana* `מדרבן־העלוב`; *jásvan* `המורעב`; *jeṣá* `כיבוש`; *vŕ̥ṣaraśmi* `שמיתריו פרים`; *asmatrā́ñc* `הפונה אלינו`; *vajraváh* `מוביל־הוַגְ'רָה`; *svādú* `מתוק`; *dáśayantra* `בעל־עשרת־הרסנים`.
+- **Recorded splits:** *śrútya* `ראוי־לשמיעה` beside √*śru* `מפורסם`; √*stabhāy* `עצר` (6.44.22b); *adāmán* `חסר־נתינה` (6.44.12d) beside `בלי קשר` (6.24.4d: another *dā́man*); *mitrá* `רֵעַ` (6.44.7a, common noun); *tritá* `שלישי (?)` (6.44.23d); *vr̥trá* `מחסום` (6.44.14b). **Collisions:** *svādú* and *mádhumant* `מתוק`; *vacaná* and √*brū* ptc. `הדובר`; *barháṇā* and *śávas* `עוצמה`; √*tan* (6.38.2b) and √*stan* `רעם`; *áprahan* and *ághnant* `שאינו הורג`.
+- Review: reviewer 2 (a fresh reader); 39 `>` lines. F33, F34, F34b fixed (§8). 6.44.22–24 every *ayám* is Soma; *tritéṣu* `*השלישיים (?)*`, not Trita.
