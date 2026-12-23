@@ -86,19 +86,28 @@ P20 = "20-פפירוס-ברמנר-רינד"
 P21 = "21-אסטלת-הניצחון-של-פיי"
 P22 = "22-מכתבי-חקא-נחט"
 P23 = "23-מכתבים-אל-המתים"
-PROJECTS = (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23)
+# the love songs, the harpers' songs, papyrus Chester Beatty IV, the Aten hymns (Round 12 run 4, 2026-12-23)
+P24 = "24-שירי-האהבה"
+P25 = "25-שירי-הנוגנים-בנבל"
+P26 = "26-פפירוס-צסטר-ביטי-4"
+P27 = "27-הימנוני-האטון"
+PROJECTS = (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27)
 INSTR = {"KG", "PH", "AH", "KH", "NH", "AD", "AN", "NF", "KP"}   # Round 9 run 4: the Instructions (renderings §14)
 DISC = {"PE", "BA", "IP"}   # Round 10 run 3: the discourses (renderings §15)
 LETTERS = {"LR1", "LR2", "LR3"}   # Round 10 run 3: the Late Ramesside Letters (renderings §15)
 BREM = {"BR1", "BR2", "BR3", "BR4", "BR5", "BR6", "BR7"}   # Round 11 run 3: pBremner-Rhind (renderings §16)
 RUN11 = BREM | {"PI", "HK", "LD"}   # Round 11 run 3: every key of the run
-WISE = RUN11 | INSTR | DISC | LETTERS   # the Instructions' gates (Proverbs', Qohelet's, the prophets' words) since Round 10 run 3
+LOVE = {"LO1", "LO2", "LO3"}   # Round 12 run 4: the love songs (renderings §17)
+HARP = {"HR1", "HR2"}   # … the harpers' songs
+ATEN = {"AT1", "AT2"}   # … the Aten hymns
+RUN12 = LOVE | HARP | ATEN | {"CB1", "CB2"}   # Round 12 run 4: every key of the run
+WISE = RUN12 | RUN11 | INSTR | DISC | LETTERS   # the Instructions' gates (Proverbs', Qohelet's, the prophets' words) since Round 10 run 3
 UNAS = {f"UN{i}" for i in range(1, 10)}
 NU_KEYS = {f"NU{i}" for i in range(1, 11)}
 BOOK = NU_KEYS | {"BD", "CH"}   # the Book of the Dead keys (formulas scoped to them: renderings §12)
 # the gates scoped to the tales (RESERVED entries with a key set); since Round 6 run 2 also the Book of the Dead and
 # Merikare (the Decalogue / Ps 15 / Ps 24 / Deut 26 words concern them as much as BD 125)
-TALES = {"TB", "WE", "BD", "SI", "SS"} | RUN11 | BOOK | {"MR"} | UNAS | INSTR | DISC | LETTERS   # DISC, LETTERS since Round 10 run 3; INSTR since Round 9 run 4; the gates scoped to the tales (RESERVED entries with a key set); UNAS since Round 8 run 1
+TALES = {"TB", "WE", "BD", "SI", "SS"} | RUN12 | RUN11 | BOOK | {"MR"} | UNAS | INSTR | DISC | LETTERS   # DISC, LETTERS since Round 10 run 3; INSTR since Round 9 run 4; the gates scoped to the tales (RESERVED entries with a key set); UNAS since Round 8 run 1
 
 # The Book of the Dead of Nu (pBM EA 10477), whole (Round 6 run 2, 2026-11-06): the papyrus's 136 AED chapter texts in
 # the papyrus's order (the Bonn Totenbuch-Projekt's object record TM 134299, "Inhalt"; ../sources/AED-TEI/README.md),
@@ -472,6 +481,77 @@ UNITS.update({
     "HK": (P22, "מכתבי חֶקָא־נַחְט", "aed-HK", HK_ORDER, None),
     "LD": (P23, "מכתבים אל המתים", "aed-HK", LD_ORDER, None),
 })
+# Round 12 run 4 (renderings §17.1): several AED records in one KEY: (label prefix, folder, TLA id, source, regex of the TLA labels
+# taken or None). The rule of the selection: >= 30 readable words (Amarna walls: 100), <= 17 % lost, <= 10 gaps in 100 words.
+MX = {
+    "LO1": [
+            ("", "Love-Songs", "LKHDBPGV3BF2TKDYQKKCLGRB2Y", "pHarris 500 1–4", None),
+            ("", "Love-Songs", "BPDD4GCB5FFWBFALLSNU34H5EA", "pHarris 500 4–6", None),
+            ("", "Love-Songs", "6XPQVMR7ONHF5LQ7FU5QARPW2U", "pHarris 500 7–8", None)],
+    "LO2": [
+            ("K", "Love-Songs", "EQIBN475XNAFHFIAIKSY7UOX7E", "oCairo CG 25218 + oDeM 1266, group A", None),
+            ("K", "Love-Songs", "EKIFOLBAJBBRDHLFXULHWTRLLI", "oCairo CG 25218 + oDeM 1266, group B", None),
+            ("T", "Love-Songs", "3ED4YHZWSNELZNSXUIT5TYOJKM", "pTurin Cat. 1966", r"^[12],")],
+    "LO3": [
+            ("C", "Love-Songs", "R47DMKUHQRCMBK7Q7UHBQCANTM", "pChester Beatty I vso C", None),
+            ("G", "Love-Songs", "QJODJSHPVVDW5PS6NQLLJOT7YI", "pChester Beatty I vso G", None),
+            ("N", "Love-Songs", "WLCXZZBZKJHJ3HHONGRCH6R2DA", "pChester Beatty I rto 16–17", None),
+            ("OB", "Love-Songs", "7SHAMTWA7RHSTHNZFXN2TKMCUA", "oBorchardt 1", None),
+            ("OG", "Love-Songs", "MKEMAJAAVFBCHLAAYB5SDOE6YU", "oGardiner 304", None),
+            ("OL", "Love-Songs", "5TLPIRZA6FDKZHEPAL66ECQI4U", "oLeipzig 6", None),
+            ("ON", "Love-Songs", "YUGM4PLIDJDM7LET3XUJE3CRVQ", "oNash 12", None)],
+    "HR1": [
+            ("A", "Harpers-Songs", "CRNQNNDNPNBYNNLJCWIBBH3PNY", "pHarris 500 6–7 (text A)", None),
+            ("B", "Harpers-Songs", "765C6N5PVNEORN5DEHL6WG3CVA", "TT 50, song 1 (text B)", None),
+            ("G", "Harpers-Songs", "522DM4N7M5ACNJP7XNYS67A5DY", "TT 50, song 2 (text G)", None),
+            ("J", "Harpers-Songs", "REZHGPEWMBBZJOYJCMFGVEPFDY", "TT 50, song 3 (text J)", None),
+            ("C", "Harpers-Songs", "H6Z5TORPQFFZXOU6CJODODZHYQ", "TT 106 (text C)", None),
+            ("D", "Harpers-Songs", "LI2DSUZ53RDGFCSXTR75S3ZVLE", "TT 359 (text D)", None)],
+    "HR2": [
+            ("S", "Harpers-Songs", "RIIJ4RYBENDH3BP7UBAETPJMSI", "Zawyet el-Maiyitin (Nefersekheru)", None),
+            ("F", "Harpers-Songs", "F44BBAWVMRCDFAGTKR5XS2HJ5E", "TT 194 (text F)", None),
+            ("H", "Harpers-Songs", "MI4X56V63ZF3BNYR5J4OJIJ4DY", "TT 158, song 2 (text H)", None),
+            ("I", "Harpers-Songs", "W6NIQJOSU5AK3EXHOERNIZFWPQ", "TT 331 (text I)", None),
+            ("K", "Harpers-Songs", "YAZ4UC2BZ5HCPHLLA4BQ6GXAJY", "TT 263 (text K)", None),
+            ("L", "Harpers-Songs", "SWR3J3XHONEOTBLEBKUG2LRVJM", "TT 163 (text L)", None)],
+    "CB1": [
+            ("", "pChester-Beatty-IV", "AOIMS4GPWNHIJAQBXCQ6YENXFY", "pBM EA 10684 rto", r"^([6-9]|1[01]),")],
+    "CB2": [
+            ("v", "pChester-Beatty-IV", "7FDMTLPMUNBJBISDY7GBZUD6QM", "pBM EA 10684 vso", None),
+            ("v", "pChester-Beatty-IV", "X2NOT5BNYZGHRAPYUO42HD2MRA", "pBM EA 10684 vso", None),
+            ("v", "pChester-Beatty-IV", "IBK6BDNXVNGERGJ3UJ7UN6GQ2E", "pBM EA 10684 vso", None),
+            ("v", "pChester-Beatty-IV", "V2A66SL4K5DZRBEUWCTP5YXK2I", "pBM EA 10684 vso", None),
+            ("v", "pChester-Beatty-IV", "LGLONUYVPNAIHMLI7DEXF5QLW4", "pBM EA 10684 vso", None),
+            ("v", "pChester-Beatty-IV", "ZFOM3ZD53ZEP3NB6P7WRRJLRQE", "pBM EA 10684 vso", None),
+            ("v", "pChester-Beatty-IV", "LXIJGM24PNAW3L2ATHH2LZ2QLA", "pBM EA 10684 vso", None)],
+    "AT1": [
+            ("G", "Amarna-hymns", "OMHRPP2KC5B5NNXEUP34OYYX44", "tomb of Ay (TA 25), west wall", None),
+            ("S", "Amarna-hymns", "VZCANMEK45DWXK53GMFZI5J4GE", "tomb of Apy (TA 10)", None)],
+    "AT2": [
+            ("H", "Amarna-hymns", "JC2QAKPNPNDHRHWSTI4SCOSISY", "tomb of Ahmes (TA 3)", None),
+            ("P", "Amarna-hymns", "AHWOVKY54FDQ3IG3XIPVIBY7DM", "tomb of Parennefer (TA 7)", None),
+            ("M", "Amarna-hymns", "TJKS7OPJ3ZDURNA44Q4E54UUTI", "tomb of Meryra (TA 4), west wall", None),
+            ("N", "Amarna-hymns", "OB7SN7EVI5GUHN5J6ISMATD74M", "tomb of Meryra (TA 4), south wall east", None),
+            ("O", "Amarna-hymns", "XC6QAUTJCVHPLDGRSYE6AQR4AM", "tomb of Meryra (TA 4), south wall west", None),
+            ("A", "Amarna-hymns", "IZS6YZFIIFH3NPD2VGZU4CQBYE", "tomb of Ay (TA 25), east wall, hymn 1", None),
+            ("A", "Amarna-hymns", "4LXXQOTAV5DWPJZ5XPS6EV7RH4", "tomb of Ay (TA 25), east wall, hymn 2", None),
+            ("A", "Amarna-hymns", "CHXQZFEZPFFRTGT7QALPHXTLFU", "tomb of Ay (TA 25), east wall, prayer", None),
+            ("D", "Amarna-hymns", "Q4RZXCLSGNDP3PTKDQSSZBGP4E", "tomb of Ay (TA 25), doorjamb", None),
+            ("E", "Amarna-hymns", "N7N6MDXUFBFIHMB4IVREFEFJZE", "tomb of Ay (TA 25), ceiling", None),
+            ("R", "Amarna-hymns", "Q53LNJAIPRHGXHUI2S4BPN3WZU", "tomb of Ramose (TA 11)", None),
+            ("Y", "Amarna-hymns", "HAIRUHGX4VH6LKWWAVSANWV2A4", "tomb of Apy (TA 10), doorjamb", None)],
+}
+UNITS.update({
+    "LO1": (P24, "שירי האהבה: פפירוס האריס 500", "aed-MX", None, None),
+    "LO2": (P24, "שירי האהבה: כד קהיר; פפירוס טורינו 1966", "aed-MX", None, None),
+    "LO3": (P24, "שירי האהבה: פפירוס צ׳סטר ביטי 1; ארבעה אוסטרקונים", "aed-MX", None, None),
+    "HR1": (P25, "שירי הנוגנים בנבל: שיר אנתף, קברי נפרחתפ, פסר ואנחרחעוי", "aed-MX", None, None),
+    "HR2": (P25, "שירי הנוגנים בנבל: שירי הקברים האחרים", "aed-MX", None, None),
+    "CB1": (P26, "פפירוס צ׳סטר ביטי 4, צד קדמי: ההמנונים לאָמוֹן־רַא", "aed-MX", None, None),
+    "CB2": (P26, "פפירוס צ׳סטר ביטי 4, צד אחורי: שבח הסופרים ומוסר הסופר", "aed-MX", None, None),
+    "AT1": (P27, "ההמנון הגדול לאָטוֹן; ההמנון הקצר", "aed-MX", None, None),
+    "AT2": (P27, "הימנוני קברי אל־עמארנה ותפילותיהם", "aed-MX", None, None),
+})
 PROJECT_TITLES = {P1: "מוסר אמנמופה", P2: "בריאת העולם במצרים: מריכרע, התאולוגיה של מֹף, טקסטי הפירמידות",
                   P3: "ספר הפרה השמימית", P4: "מעשה בשני האחים", P5: "סיפורי פפירוס וסטקר",
                   P6: "ספר המתים של נוּ", P9: "המוסר למריכרע", P7: "סיפור סינוהה", P8: "סיפור המלח הנטרף",
@@ -480,7 +560,9 @@ PROJECT_TITLES = {P1: "מוסר אמנמופה", P2: "בריאת העולם במ
                   P14: "נבואת נפרתי", P15: "תלונות חע־חפר־רע־סנב",
                   P16: "הכפרי צח־הלשון", P17: "שיחת האיש עם הבא שלו", P18: "דברי איפואר",
                   P19: "מכתבי סוף ימי רעמסס", P20: "פפירוס ברמנר־רינד", P21: "אסטלת הניצחון של פיי",
-                  P22: "מכתבי חקא־נחט", P23: "מכתבים אל המתים"}
+                  P22: "מכתבי חקא־נחט", P23: "מכתבים אל המתים",
+                  P24: "שירי האהבה של מצרים", P25: "שירי הנוגנים בנבל", P26: "פפירוס צ׳סטר ביטי 4",
+                  P27: "הימנוני האטון"}
 # the variant witnesses a translator consults (printed by `data KEY --wit`)
 WITNESSES = {
     "AM": ["Amenemope--tLouvre-E-17173/J54RCGRIM5CYLB5T27RUS5G7D4.xml", "Amenemope--oKairo-SR-1840/WWBWAINUHFAXBCPM4JT7CR4EZA.xml",
@@ -504,6 +586,10 @@ WITNESSES = {
            "Any--oDeM-1259/26K3H7MFJ5EZVFOLKGYCM46NPA.xml", "Any--oDeM-1659/E7Z4XR3RGRASHHBTF3AN3H7ZYA.xml",
            "Any--oDeM-1063/AREJSMC3K5F3BLED4DZP63CGFI.xml", "Any--oDeM-1658/USV4EUUIMNEAZAFJQZLJ6NPQNE.xml",
            "Any--oDeM-1639/32A74UPOABEMBLADK2SQG2C6FE.xml", "Any--oGardiner-357/HUZOX73ZHRB43AUMGWQCO4RXEI.xml"],
+    # Round 12 run 4: the other copies of the Antef song (Saqqara), of the harpers' texts F (TT 364, TT 23) and H (TT 373, 178, 159), of the Short Hymn
+    "HR1": ["Harpers-Songs/OZGXYRCUPBBHHB2EBELUU5FTEM.xml"],
+    "HR2": ["Harpers-Songs/ISUS5NE27VBDVMPHTRD4MWXB6E.xml", "Harpers-Songs/DK2E3OFE7RB3ZCBBNYTFSP3VQE.xml", "Harpers-Songs/SGAKROLJYZEERAM7HO3ZZWRF3E.xml", "Harpers-Songs/6VQGJW7VPBEZDCRR2ZTRDJ6M5E.xml", "Harpers-Songs/ZBJJXNTU5FAGNCE3PGFJTB2VDE.xml"],
+    "AT1": ["Amarna-hymns/SVWMJDCVWRCZDN2GDN6BDE6GWU.xml", "Amarna-hymns/NISRGA5VJFDDJFPIFX7F2OA4TY.xml", "Amarna-hymns/JDBPXAA6FJCLPISS6IBYWXRM2Q.xml", "Amarna-hymns/C6P4LHWKSNF6LBCPZHBPCPOYGQ.xml", "Amarna-hymns/Q7QGPPO4YVFU3DLASSVCGONIS4.xml"],
     "KP": ["Khakheperreseneb--oKairo-JE-50249/UIJINU5ZIRFNRFODPVMJDQZUYM.xml"],
 }
 # pWestcar 2,21–4,7: the fifth-day dossier's excerpt (WC). Its `>` lines are the dossier's, kept identical by verify
@@ -676,6 +762,30 @@ def rows(key):
                 lab = ln["label"].strip().replace("rto", "").replace("vso", "v").replace("vs.", "v").replace(" ", "")
                 out.append({"label": f"{no}.{lab}", "text": " ".join(w["surf"] for w in ln["words"]), "words": ln["words"],
                             "sents": ln["sents"], "orig": f"{pap} {ln['label']}", "letter": no, "tid": f"{d}/{tid}"})
+    elif kind == "aed-MX":   # Round 12 run 4: several records; a label the TLA repeats gets b, c …
+        seen = set()
+        for pre, d, tid, src, rx in MX[key]:
+            for ln in aed2md.parse(os.path.join(AED, d, tid + ".xml")):
+                lab = ln["label"].strip()
+                if lab.lstrip("[").startswith("Beischrift"):   # Ay's prayer: the caption of his wife's picture is no part of it
+                    break
+                if not ln["words"] or (rx and not re.search(rx, lab)):
+                    continue
+                if lab == "?":   # the words before the record's first <lb>: the end of the line the record before stops in
+                    lab = {"LKHDB": "1,1", "BPDD4": "4,1"}.get(tid[:5], "x")
+                lab = re.sub(r"^(Rto\. |Vso |Vso\. (?=\d))", lambda m: "v" if m.group(1) == "Vso. " else "", lab)
+                lab = lab.replace("VI 6", "6,6").replace("C 17", "17").replace("&quot;1&quot;", "0")   # "0": the caption beside song 2
+                if tid.startswith("VZCANM") and lab == "11":   # the TLA's slip for the Short Hymn's line 2
+                    lab = "2"
+                if pre in ("C", "G") and re.match(pre + r" \d", lab):
+                    lab = lab[2:]
+                lab = {"Westkolumne": "W", "Mittelkolumne": "M", "Ostkolumne": "O"}.get(lab, lab)
+                lab = (pre + lab).replace(" ", "")
+                while lab in seen:
+                    lab += "b"
+                seen.add(lab)
+                out.append({"label": lab, "text": " ".join(w["surf"] for w in ln["words"]), "words": ln["words"],
+                            "sents": ln["sents"], "orig": f"{src} {ln['label']}", "tid": f"{d}/{tid}"})
     elif kind == "aed-AD":
         # Any's lost opening (Round 9 run 4): pDeM 1 (Quack's D) from its first line to the line before pBoulaq 4's
         # first preserved words (D x+7.7 = B 13,x+3: renderings §14.1)
@@ -848,7 +958,7 @@ RESERVED = [
     (W + alt("שאול", "שאולה") + E, None, "dwꜣ.t = הַדּוּאַת (transliterated); שְׁאוֹל never"),
     (W + alt("מבול", "המבול") + E, None, "no flood in these texts: מַבּוּל never"),
     (W + alt("שבת", "השבת", "שבתו", "שביתה", "וישבות", "שבתה", "שבות") + E, None, "the root שבת never (Gen 2:2–3): ḥtp = נָח (Ex 20:11 `וַיָּנַח`)"),
-    (W + alt("נשמה", "נשמת", "נשמתו", "נשמות") + E, None, "ṯꜣw = רוּחַ (the dossier's E130); נְשָׁמָה never (Gen 2:7 in the apparatus)"),
+    (W + alt("נשמה", "נשמת", "נשמתו", "נשמות") + E, r"nšm,t|nšm\.t", "ṯꜣw = רוּחַ (the dossier's E130); נְשָׁמָה never (Gen 2:7 in the apparatus)"),
     (W + alt("נחם", "ניחם", "נחמתי", "וינחם", "נחמה", "התנחם", "נחמו") + E, None, "the root נחם never (Gen 6:6–7): no Egyptian word for 'regret' in the Cow"),
     (W + alt("התעצב", "ויתעצב", "עצב", "עצבון", "עיצבון", "תתעצב", "יתעצב", "מתעצב", "נעצב", "עצוב") + E, None, "עצב never (Gen 6:6, 3:16–17)"),
     (W + alt("מחה", "אמחה", "ימחה", "נמחה", "מחו", "מחית") + E, r"\bMḥy,t|tla852587", "the root מחה never (Gen 6:7, 7:4, 23): render the Egyptian verb by its own sense"),
@@ -869,9 +979,9 @@ RESERVED = [
     (W + alt("יתום", "יתומים", "היתום", "יתומה", "יתומי") + E, r"\btfn|tfn,t|tfn\.t", "יָתוֹם only for the PT word tfn 'orphan' (Round 8 run 1; Ps 82:3); else never: nmḥ = דַּל (Late Egyptian 'poor man'; Prov 23:10 `יְתוֹמִים` in the apparatus)"),
     (W + alt("איפה", "האיפה", "איפות", "איפת", "ואיפה") + E, r"jp,t|jp\.t|\bjpt|jp\b|jpy-s,t|jpj-s,t", "אֵיפָה only for jp.t (the oipe) [cognate: an Egyptian loanword, Deut 25:14–15, Lev 19:36, Prov 20:10]"),
     (W + alt("פלס", "הפלס", "פלסים") + E, r"jws|jwsw|jws,w|jwsꜣ", "פֶּלֶס only for jws(w) 'the hand-balance' [equivalent Prov 16:11, Isa 40:12]"),
-    (W + alt("מאזנים", "מאזני", "המאזנים", "מאזניו", "מאזניים") + E, r"mḫꜣ|mḫꜣy|mḫꜣ,t|mḫꜣ\(y\)", "מֹאזְנַיִם only for mḫꜣ.t 'the balance' [equivalent Lev 19:36, Prov 16:11, 11:1]"),
+    (W + alt("מאזנים", "מאזני", "המאזנים", "מאזניו", "מאזניים") + E, r"mḫꜣ|mḫꜣy|mḫꜣ,t|mḫꜣ\(y\)|mꜥḫꜣ|tla74300", "מֹאזְנַיִם only for mḫꜣ.t 'the balance' [equivalent Lev 19:36, Prov 16:11, 11:1]"),
     (W + alt("שחד", "השחד", "שוחד") + E, None, "שֹׁחַד never: fqꜣ 'reward' = שָׂכָר (Ex 23:8, Deut 16:19 in the apparatus)"),
-    (W + alt("עור", "עיוור", "עוור", "העור", "העיוור", "העוור", "עורים", "עיוורים", "עוורים") + E, r"kꜣmn|kꜣmꜣn|špw|šp\.w|\bšp\b|tla153620|bꜣk|jnm|dḥr|mskꜣ|tla123140", "עִוֵּר (and `עוֹר` 'skin': jnm, dḥr) only for kꜣmn 'blind' [equivalent Lev 19:14, Deut 27:18]"),
+    (W + alt("עור", "עיוור", "עוור", "העור", "העיוור", "העוור", "עורים", "עיוורים", "עוורים") + E, r"kꜣmn|kꜣmꜣn|špw|šp\.w|\bšp\b|tla153620|bꜣk|jnm|dḥr|mskꜣ|tla123140|ḫꜥr|tla600161", "עִוֵּר (and `עוֹר` 'skin': jnm, dḥr) only for kꜣmn 'blind' [equivalent Lev 19:14, Deut 27:18]"),
     (W + alt("פסח", "הפסח", "פסחים", "פיסח") + E, r"qbqb", "פִּסֵּחַ only for qbqb 'lame' [equivalent Lev 21:18]"),
     (W + alt("גר", "הגר", "גרים", "לגר", "גרך") + E, None, "גֵּר never (Amenemope's stranger ḏrjḏrj = נָכְרִי; Deut 24:19 in the apparatus)"),
     (W + alt("גואל", "גאל", "גואלו", "גואלם", "הגואל", "גואלי", "גאלם") + E, None, "גֹּאֵל never (the wisdom corpus's reservation; Prov 23:11 in the apparatus)"),
@@ -879,7 +989,7 @@ RESERVED = [
     (W + alt("שלושים", "שלשים", "שלישים", "השלושים", "השלשים") + E, r"\b30\b|mꜥbꜣ|mꜥbꜣ,yt", "שְׁלֹשִׁים only for the number 30 / the Thirty (Prov 22:20)"),
     (W + r"(?<!ל)" + alt("חם", "החם", "חמים", "החמים", "חמם") + E,  # (?<!ל): `לחם` "bread" (+ prefixes) is not the hot man (AM 5.5)
      r"šmm|šmw|\bšm\b|šmmt|srf|(?<![\w,.-])ḫm(?![\w,-])|-ḫm\b", "the hot man (and the place name Ḫm, Letopolis `חֶם`: BD): pꜣ šmm = הַחַם (always vocalized: Ham, Gen 9:18)"),
-    (W + alt("כסיל", "הכסיל", "כסילים", "אויל", "האויל", "אוילים", "נבל", "הנבל") + E, r"wḫꜣ|\bḫm\b|ḫm,w", "the fool words of Proverbs only for the Egyptian fool words: wḫꜣ = כְּסִיל, ḫm 'the ignorant' = הַבּוּר? (renderings §4.3)"),
+    (W + alt("כסיל", "הכסיל", "כסילים", "אויל", "האויל", "אוילים", "נבל", "הנבל") + E, r"wḫꜣ|\bḫm\b|ḫm,w|\bbn,t\b|\bbn\(,t\)|bn,\(t\)|tla54650", "the fool words of Proverbs only for the Egyptian fool words: wḫꜣ = כְּסִיל, ḫm 'the ignorant' = הַבּוּר? (renderings §4.3)"),
     # --- Egyptian loanwords in Hebrew (renderings §4.2): only for their Egyptian source ---
     (W + alt("תבה", "תיבה", "התבה", "התיבה", "תבת", "תיבת", "תבתו", "תיבתו", "תבתך", "תיבתך") + E, r"ḏbꜣ|ḏb\(ꜣ\)|ḏbꜣ,t|ṯbt|db\.t|\btbhꜣ?\b|tla170740", "תֵּבָה only for ḏbꜣ.t 'chest, coffin' [cognate: Egyptian loanword, Gen 6:14, Ex 2:3]"),
     (W + alt("יאור", "היאור", "יאורים", "היאורים", "יאורי", "יאוריהם", "יאר") + E, r"jtrw|jtr\b|jwtr|jtwr|jwtwr|jtr,w|jꜣtr|\bjtrw|tla33370", "יְאֹר only for jtrw 'river' [cognate: Egyptian loanword, Gen 41:1, Ex 2:3]"),
@@ -887,10 +997,10 @@ RESERVED = [
     (W + alt("אחו", "האחו", "באחו") + E, r"ꜣḫ\b|ꜣḫ,w|ꜣḫ-w|ꜣḫw|bꜣẖ|bꜣḫ", "אָחוּ only (the place Bꜣẖ.w `בָּאחוּ` licensed: BD 108, 125) for ꜣḫ(w) 'reed meadow' [cognate: loanword, Gen 41:2]"),
     (W + alt("פרעה", "פרעו", "לפרעה", "הפרעה") + E, r"pr-ꜥꜣ|pr-ꜥꜣ", "פַּרְעֹה only for pr-ꜥꜣ 'the Great House' [cognate]; nsw = מֶלֶךְ, ḥm=f = הוֹד מַלְכוּתוֹ"),
     (W + alt("חרטם", "חרטמים", "החרטם", "החרטמים", "חרטמי") + E, r"ḥr,j-tp|ḥry-tp|ḥr\(,j\)-tp|ḥrj-tp", "חַרְטֹם only for ḥry-tp [cognate: loanword, Gen 41:8, Ex 7:11]"),
-    (W + alt("שש", "השש", "בשש") + E, r"šs\b|šs,w|\bšsr|\bsšr|šsꜣ|(?<![\w,.])1?6(?![\w,.])|\bsjs\b|sjsw", "שֵׁשׁ 'linen' only for šs [cognate] (always vocalized: 'six'); the number six licensed by `6` / sjs (Round 10 run 3)"),
+    (W + alt("שש", "השש", "בשש") + E, r"gmgm|šs\b|šs,w|\bšsr|\bsšr|šsꜣ|(?<![\w,.])1?6(?![\w,.])|\bsjs\b|sjsw", "שֵׁשׁ 'linen' only for šs [cognate] (always vocalized: 'six'); the number six licensed by `6` / sjs (Round 10 run 3)"),
     (W + alt("קסת", "הקסת") + E, r"gstj|gst", "קֶסֶת only for gstj 'the scribe's palette' [cognate: loanword, Ezek 9:2]"),
     (W + alt("טבעת", "הטבעת", "טבעות", "טבעתו") + E, r"ḏbꜥ,t|ḏbꜥ\.t|ḏbꜥt|ḫtm", "טַבַּעַת only for ḏbꜥ.t 'seal' [cognate: loanword, Gen 41:42]; ḏbꜥ 'finger' = אֶצְבַּע"),
-    (W + alt("חותם", "החותם", "חתם", "חתום", "חתומה", "נחתם", "חותמו") + E, r"ḫtm|ḫtm,w|ḫtm\.t", "the root חתם only for ḫtm 'seal' [cognate: loanword, Gen 38:18]"),
+    (W + alt("חותם", "החותם", "חתם", "חתום", "חתומה", "נחתם", "חותמו") + E, r"ḫtm|ḫtm,w|ḫtm\.t|tla121690", "the root חתם only for ḫtm 'seal' [cognate: loanword, Gen 38:18]"),
     (W + alt("שיטה", "שיטים", "עצי שיטים") + E, r"šnḏ|šnḏ,t", "שִׁטָּה only for šnḏ.t 'acacia' [cognate: loanword, Ex 25:5]"),
     (W + alt("קוף", "קופים", "הקוף", "הקופים") + E, r"\bgf\b|gjf|gfn|gwf|gꜣf|gfw|ꜥnꜥn", "קוֹף only for gf [cognate: loanword, 1 Kgs 10:22]; the baboon jꜥnꜥ = בַּבּוּן"),
     (W + alt("כתם", "הכתם", "כתמים") + E, r"ktm|kꜣ~tj~mt", "כֶּתֶם 'fine gold' only for ktm.t [cognate: loanword, Job 28:16, Lam 4:1] (AM 18.12)"),
@@ -907,9 +1017,9 @@ RESERVED = [
     (W + alt("שכב", "שכבה", "שכבי", "שכבו", "ישכב", "תשכב", "נשכב", "אשכב", "לשכב", "שוכב", "שוכבת", "שכבנו", "שכבתי", "משכב", "משכבה", "משכבו") + E,
      r"sḏr|tla150740\b|nk\b|nk\.|nk=|nkk|nkj|nki̯|ẖdr|ḫdr|wnm-ẖdr|sḏr\.t", "the root שכב only for sḏr 'lie, sleep' / nk 'copulate' [equivalent Gen 39:7, 12, 14 `שִׁכְבָה עִמִּי`]", TALES),
     (W + alt("בגד", "בגדו", "בגדים", "בגדיו", "הבגד", "הבגדים", "בגדי", "בגדה", "בגדיה") + E,
-     r"\bsdb\b|ḥbs|dꜣj|mnḫ|šs\b|šsr|ḥꜣ,tj|sḏꜣ|dꜣjw|jfd|sšd|ḥbs\.w", "בֶּגֶד only for a garment word (ḥbs, dꜣjw, mnḫ.t …) [Gen 39:12–18: the garment left in her hand]", TALES),
+     r"\bsdb\b|\bmss|wnḫ|jd~?gꜣ|j~dgꜣ|bhꜣ|bh\[ꜣ\]n|ḥbs|dꜣj|mnḫ|šs\b|šsr|ḥꜣ,tj|sḏꜣ|dꜣjw|jfd|sšd|ḥbs\.w", "בֶּגֶד only for a garment word (ḥbs, dꜣjw, mnḫ.t …) [Gen 39:12–18: the garment left in her hand]", TALES),
     (W + alt("צחק", "לצחק", "צחוק", "מצחק", "צחקה", "צחקו", "ויצחק", "יצחק", "ותצחק") + E, r"sbṯ|zbṯ|sbt", "the root צחק only for sbṯ 'laugh' (Gen 39:14, 17 `לְצַחֶק בָּנוּ`; Gen 18:12–15)", TALES),
-    (W + r"(?:[אתינ]?" + alt("מאן", "מאנו", "סרב", "סרבו", "סרבי") + "|" + alt("מיאן", "מאנה", "מסרב", "מסרבת", "מסרבים", "סירב", "סירבה", "סירבו", "סירבתי", "מיאנה", "מיאנו") + ")" + E, None, "the refusal verbs never (Gen 39:8 `וַיְמָאֵן`): render the Egyptian by its own sense", TALES),
+    (W + r"(?:[אתינ]?" + alt("מאן", "מאנו", "סרב", "סרבו", "סרבי") + "|" + alt("מיאן", "מאנה", "מסרב", "מסרבת", "מסרבים", "סירב", "סירבה", "סירבו", "סירבתי", "מיאנה", "מיאנו") + ")" + E, r"mꜣnw|Mꜣnw|tla67160", "the refusal verbs never (Gen 39:8 `וַיְמָאֵן`): render the Egyptian by its own sense", TALES),
     (W + alt("חרה", "ויחר", "יחר", "חרון", "חרי", "חרונו", "חרתה") + E, r"ḥry-p", "the root חרה never (Gen 39:19 `וַיִּחַר אַפּוֹ`): the Egyptian anger words by their own sense (the leopard simile literal)", TALES),
     (W + alt("סהר", "הסהר", "בסהר") + E, None, "`בֵּית הַסֹּהַר` never (Gen 39:20)", TALES),
     (W + alt("עברי", "העברי", "עבריה", "עברים", "העברים", "עבריות") + E, None, "עִבְרִי never", TALES),
@@ -929,9 +1039,9 @@ RESERVED = [
     (W + alt("אוני", "באוני") + E, None, "`בְאֹנִי` never (Deut 26:14)", TALES),
     (W + alt("בער", "ביער", "בערתי", "ביערתי", "תבער", "יבער", "בוער", "בוערת", "בערה", "הבערה") + E, None, "the root בער never (Deut 26:13–14 `בִּעַרְתִּי`): the fire / removal verbs by their own sense", TALES),
     # Deut 8:8 (Sinuhe's land of Yaa): the seven species only for their Egyptian words
-    (W + alt("תאנה", "תאנים", "התאנים", "תאנתו", "תאני") + E, r"dꜣb|dꜣb\.w|nḥ,t|nh,t", "תְּאֵנָה only for dꜣb 'fig' [equivalent Deut 8:8]", TALES),
+    (W + alt("תאנה", "תאנים", "התאנים", "תאנתו", "תאני") + E, r"dꜣb|dꜣb\.w|nḥ,t|nh,t|tla177710", "תְּאֵנָה only for dꜣb 'fig' [equivalent Deut 8:8]", TALES),
     (W + alt("גפן", "הגפן", "גפנים", "ענבים", "הענבים", "ענב", "ענבי") + E, r"jꜣrr|jꜣrr,t|jrp|jꜣ~jr", "גֶּפֶן / עֲנָבִים only for jꜣrr.t 'grapes, vine' [equivalent Deut 8:8]", TALES),
-    (W + alt("דבש", "הדבש", "דבשה", "דבשו") + E, r"bj,t|bj\.t|bj\b|bjt", "דְּבַשׁ only for bj.t 'honey' [equivalent Deut 8:8; Ex 3:8]", TALES),
+    (W + alt("דבש", "הדבש", "דבשה", "דבשו") + E, r"bj,t|bj\.t|bj\b|bjt|by,t|tla54210", "דְּבַשׁ only for bj.t 'honey' [equivalent Deut 8:8; Ex 3:8]", TALES),
     (W + alt("זית", "זיתים", "הזית", "הזיתים", "זיתי") + E, r"ḏd,t|ḏd\.t|ḏdt|bꜣq|bꜣq,t|\bbq\b|bq,t", "זַיִת only for ḏd.t / bꜣq 'olive' [equivalent Deut 8:8]", TALES),
     (r"(?<![א-ת])ו?" + alt("זבת", "זבה") + E, None, "`זָבַת חָלָב וּדְבָשׁ` never (Ex 3:8)", TALES),
     # the serpent (the dossier rule: `נָחָשׁ` the comparison word for every culture's serpent)
@@ -940,14 +1050,14 @@ RESERVED = [
     (W + alt("נתר", "הנתר", "בנתר") + E, r"nṯr,j|nṯr\(,j\)|nṯrj|tla90510", "נֶתֶר only for nṯr.j 'natron' [cognate: loanword, Jer 2:22]; the whole corpus since the 2026-11-15 harmonization (bd = בֹּרִית, ḥzmn = נתרון)"),
     (W + alt("סולם", "הסולם", "סולמות", "בסולם", "סולמו") + E, r"mꜣq,t|mꜣq\.t|mꜣqt|tla67390", "סֻלָּם only for mꜣq.t 'ladder' [equivalent Gen 28:12]", UNAS),
     # --- the Instructions (renderings §14; Round 9 run 4): Proverbs', Qohelet's and the prophets' own words ---
-    (W + alt("זר", "זרה", "זרים", "זרות", "הזר", "הזרה", "הזרים", "מזרה") + E, None, "זָר / זָרָה never (Prov 2:16, 5:3, 7:5 `אִשָּׁה זָרָה`): ḏrḏr = `נָכְרִי` (corpus), rwtj = `חוּץ` (§14.3)", WISE),
+    (W + alt("זר", "זרה", "זרים", "זרות", "הזר", "הזרה", "הזרים", "מזרה") + E, r"mꜣḥ|ḫpp", "זָר / זָרָה never (Prov 2:16, 5:3, 7:5 `אִשָּׁה זָרָה`): ḏrḏr = `נָכְרִי` (corpus), rwtj = `חוּץ` (§14.3)", WISE),
     (W + alt("אויל", "האויל", "אוילים", "אוולת", "סכל", "הסכל", "סכלות") + E, None, "Proverbs' and Qohelet's other fools never: ḫm = `בּוּר`; wḫꜣ = `כְּסִיל` (the corpus's §5.2 licence, AM) (§14.3)", WISE),
     (W + alt("חכם", "החכם", "חכמים", "החכמים", "חכמה", "החכמה", "חכמתו", "חכמתך", "חכמי", "חוכמה", "החוכמה", "חוכמתו", "חוכמתך", "התחכם") + E, r"sꜣꜣ|sjꜣ|\bsꜣ\b|tla126220|tla126160|tla126230|šsꜣ", "חָכָם / חָכְמָה only for sꜣꜣ / šsꜣ 'wise, skilled' [equivalent Prov passim] (rḫ = `יָדַע`, rḫ-ḫ.t = `יוֹדֵעַ־דָּבָר`) (§14.3)", WISE),
     (W + alt("הבל", "ההבל", "הבלים", "הבלי", "הבלו") + E, None, "הֶבֶל never (Qoh 1:2) (§14.3)", WISE),
     (W + alt("חדש", "חדשה", "חדשים", "חדשות", "החדש", "החדשה", "החדשים", "החדשות", "מחודש", "מחודשים", "התחדש", "חידש") + E, r"mꜣw|mꜣ,w|mꜣ\.w|tla550136|tla66150|tla66940|tla66830|tla66820|tla95000|\bꜣbd", "חָדָשׁ only for mꜣw 'new' (Qoh 1:9–10 `אֵין כָּל חָדָשׁ`: Khakheperreseneb's 'new words') (§14.3)", WISE),
-    (W + alt("נבא", "ניבא", "נביא", "הנביא", "נביאים", "נבואה", "הנבואה", "נבואת", "התנבא", "יתנבא", "מתנבא", "נבואתו") + E, r"jni̯ =n\b", "the root נבא never (no Egyptian prophet: sr 'foretell' = `הִגִּיד מֵרֹאשׁ`, ẖry-ḥb = `הַכֹּהֵן־הַקּוֹרֵא`) (§14.3)", WISE),
+    (W + alt("נבא", "ניבא", "נביא", "הנביא", "נביאים", "נבואה", "הנבואה", "נבואת", "התנבא", "יתנבא", "מתנבא", "נבואתו", "ניבאו", "נבאו", "ניבאתי", "התנבאו", "מתנבאים", "הנביאים", "נבואות") + E, r"jni̯ =n\b", "the root נבא never (no Egyptian prophet: sr 'foretell' = `הִגִּיד מֵרֹאשׁ`, ẖry-ḥb = `הַכֹּהֵן־הַקּוֹרֵא`) (§14.3)", WISE),
     (W + alt("משיח", "המשיח", "משיחו", "ישועה", "הישועה", "מושיע", "המושיע", "הושיע", "יושיע", "ישע", "תשועה") + E, None, "משיח and the root ישע never (Neferti's saviour king: nḥm = `הִצִּיל`, ḏꜣ = `חִלֵּץ`) (§14.3)", WISE),
-    (W + alt("חזון", "החזון", "חזיון", "חזה", "חוזה", "החוזה", "חזו") + E, r"mꜣꜣ|mꜣ\.w|tla66270|ptr|gmḥ|dgi̯|nwꜣ", "the root חזה only for a seeing verb (mꜣꜣ, ptr, gmḥ, dgi̯) (§14.3)", WISE),
+    (W + alt("חזון", "החזון", "חזיון", "חזה", "חוזה", "החוזה", "חזו") + E, r"mꜣꜣ|mꜣ\.w|tla66270|ptr|gmḥ|dgi̯|nwꜣ|tla159290", "the root חזה only for a seeing verb (mꜣꜣ, ptr, gmḥ, dgi̯) (§14.3)", WISE),
     # --- the discourses and the letters (renderings §15.5; Round 10 run 3): Lamentations', Qohelet's and Exodus's own words ---
     (W + alt("איכה", "ואיכה") + E, None, "אֵיכָה never (Lam 1:1; the laments' reservation): the Egyptian lament words by their own sense (§15.5)", DISC | LETTERS),
     (r"(?<![א-ת])" + alt("תחת השמש", "תחת השמים") + E, None, "`תַּחַת הַשֶּׁמֶשׁ` never (Qoh 1:3): the Egyptian phrase by its own words (§15.5)", DISC | LETTERS),
@@ -957,6 +1067,21 @@ RESERVED = [
     (W + alt("ארור", "ארורה", "ארורים", "גחון", "גחונך", "גחונו", "בריח", "עקלתון", "רהב") + E, None, "Gen 3:14's curse and the sea-dragon's epithets (Isa 27:1, 51:9) never (§16.6)", BREM),
     (W + alt("קינה", "קינות", "הקינה", "דודי", "דודך", "דודה", "דוד", "רעיה", "רעייתי", "רעייתך") + E, None, "Lamentations' and the Song of Songs' own words never: ḥw.t (a stanza) = `בַּיִת`, sn = `אָח` (§16.6)", RUN11),
     (W + alt("ערל", "ערלים", "הערלים", "ערלה") + E, r"ꜥmꜥ", "עָרֵל only for ꜥmꜥ (Piye 150: §16.6)", RUN11),
+    # --- the love songs, the harpers, Chester Beatty IV, the Aten (renderings §17.5; Round 12 run 4) ---
+    (W + alt("דוד", "דודי", "דודך", "דודה", "דודו", "דודים", "דודיך", "דודיי", "רעיה", "רעייה", "רעייתי", "רעיתי", "רעייתך", "רעייתו", "כרם", "כרמי", "כרמים", "סמדר", "נרד", "קינמון", "קנמון", "כרכום", "נופת", "השבעתי", "קינה", "קינות") + E, None, "the Song of Songs' own words never: sn / sn.t = `אָח` / `אָחוֹת`, mry.t = `אֲהוּבָה` (§17.5)", RUN12),
+    (r"(?<![א-ת])(?:אחותי כלה|חולת אהבה|קול התור|מלכת השמים|מלכת השמיים|גן נעול|נעים זמירות)" + E, None, "a phrase of the Song of Songs / Jeremiah never (§17.5)", RUN12),
+    (W + alt("דודאים", "הדודאים", "דודאי", "דודאיה", "דודא") + E, r"rrm,t|rrm\.t|rmr,t|tla95400", "דּוּדָאִים only for rrm.t 'mandrake' [equivalent Song 7:14, Gen 30:14]", RUN12),
+    (W + alt("צבי", "הצבי", "צביה", "צבייה", "צבאים", "הצבאים") + E, r"gꜣḥs|gḥs|gsꜣ", "צְבִי only for gꜣḥs 'gazelle' [equivalent Song 2:9, 17]", LOVE),
+    (W + alt("מור", "המור") + E, r"ꜥnt,jw|ꜥntjw|ꜥnt\(,\)jw|ꜥntj|tla39010|zꜣw", "מוֹר only for ꜥntjw 'myrrh' [equivalent Song 1:13, 5:5]", RUN12),
+    (W + alt("גן", "הגן", "גני", "גנו", "גנים", "גינה", "גנן", "גננים", "גנניי", "הגנן") + E, r"kꜣm|kꜣn|ḥsp|ꜥ,t-n,t-ḫt|ꜥ,t-\S*ḫt|ḫnt\S*-š|ḫwi̯|mki̯|tla115110|tla77020|tla181280|tla34660", "גַּן only for a garden word (kꜣm …) [Song 4:12–5:1]; `הֵגֵן` 'protected' licensed by ḫwi̯ / mki̯", LOVE),
+    (W + alt("יונה", "היונה", "יונתי", "יונים", "תור", "התור", "תורים") + E, r"mnw,t|mnj,t|tla70670", "יוֹנָה only for mnw.t, `תּוֹר` never (Song 2:12, 14): mn.t = `סנונית`", LOVE),
+    (W + alt("תפוח", "תפוחים", "התפוח", "לבנון", "הלבנון") + E, r"dpḥ|ḏpḥ|rmnn", "תַּפּוּחַ only for dpḥ, לְבָנוֹן only for rmnn (Song 2:3, 4:8)", RUN12),
+    (W + alt("שיר", "שירים", "השיר", "השירים", "שירי", "שיריו", "שירייך", "שירה", "השירה", "שירת", "שירך", "שיריך") + E, r"\bḥs|šmꜥ|ḥsi̯|ḥsj|tla109[34]\d0|\bṯs", "שִׁיר only for ḥs 'sing, song' / šmꜥ (the everyday voices' reservation; Song 1:1)", RUN12),
+    (r"(?<![א-ת])(?:מה רבו|אין עוד|ואין עוד|ברכי נפשי|עוטה אור)" + E, None, "Ps 104's and Deut 4:35's own phrases never (§17.5): `כמה רבים`, `אין אחר חוץ ממנו`", RUN12),
+    (W + alt("מעשיך", "מעשייך", "כפיר", "כפירים", "הכפירים", "הללויה", "אמן", "מלבדך", "מלבדו", "מבלעדיך", "מבלעדי", "בלעדיך", "בלעדיו", "זולתך", "זולתו", "זולתי", "בלתך") + E, None, "Ps 104's and Isa 45:5's own words never (§17.5): jri̯.y=k `אשר אתה עושה`, mꜣj `אריה`, tjw `הֵן`, ḥr-ḫw=f `חוץ ממנו`", ATEN | {"CB1"}),
+    (W + alt("קדוש", "הקדוש", "קדושה", "הקדושה", "קדושים", "הקדושים") + E, r"ḏsr|\bnṯr,j|\bntr,j|\bntrj|nṯrj", "קָדוֹשׁ only for ḏsr 'holy' (and nṯr.j 'divine' where the translator chose it) (§17.5)", RUN12),
+    (W + alt("עמל", "עמלו", "עמלי", "עמלם", "יתרון") + E, None, "Qohelet's עָמָל / יִתְרוֹן never (Qoh 1:3) (§17.5)", HARP | {"CB2"}),
+    (W + alt("איכה", "ואיכה") + E + r"|(?<![א-ת])(?:תחת השמש|תחת השמים|רעות רוח)" + E, None, "אֵיכָה, `תַּחַת הַשֶּׁמֶשׁ`, `רְעוּת רוּחַ` never (§17.5)", RUN12),
     (W + alt("שרף", "שרפים", "השרף", "השרפים", "שרפי") + E, None, "שָׂרָף never (Num 21:6–8, Isa 6:2, 14:29, 30:6): the serpent words by their own sense", UNAS),
     (W + alt("מלאך", "מלאכים", "המלאך", "המלאכים", "מלאכי", "מלאכיו") + E, None, "מַלְאָךְ never (Gen 28:12; the netherworld corpus's reservation): wpw.tj = שָׁלִיחַ", UNAS),
     (W + alt("נחש", "נחשים", "הנחש", "הנחשים", "נחשי", "נחשה") + E, r"ḥfꜣ|ḥfꜣw|ḥfꜣ,w|ḥfy|ḥfj|ꜥꜣpp|ḏdf|nḥꜣ|nꜣw|ꜥpp|sꜣ-tꜣ|zꜣ-tꜣ|ḏd\b|ḏd,t|ꜥrꜥr|tla104390", "נָחָשׁ only for a serpent word (ḥfꜣw …) [equivalent Gen 3:1, Ex 7:9–12]", TALES),
@@ -968,6 +1093,10 @@ RE_ = rf"(?![{V}א-ת])"
 # (regex on the RAW line; condition regex on the licence text: if it matches, the unvocalized string is an error;
 # None = always), why. Renderings §5.3 "Always vocalized".
 TRAPS = [
+    (RW + r"(?:נבל)" + RE_, r"\bbn,t\b|bn,\(t\)|tla54650", "the harp bn.t must be vocalized נֵבֶל ('scoundrel', 'withered': §17.7)"),
+    (RW + r"(?:שר)" + RE_, r"\bḥs\b|\bḥsi̯|\bḥsj|tla109390|tla109430", "'sings' (ḥs) / 'official' (sr): vocalize שָׁר / שַׂר (§17.3)", RUN12),
+    (RW + r"(?:אתון)" + RE_, r"jtn", "the Aten is אָטוֹן: `אתון` reads 'she-ass' (§3.1, §17.2)"),
+    (RW + r"(?:כלה|הכלה)" + RE_, None, "in a love song `כלה` must be vocalized ('bride' / 'ended': §17.5)", LOVE),
     (RW + r"(?:היו)" + RE_, r"tla97860|\bhjw\b", "the serpent Hiu must be vocalized הִיוּ ('were')"),
     (RW + r"(?:אונס)" + RE_, r"wnjs", "Unas is אונאס (plene, with א): `אונס` reads 'rape' (renderings §13.2)"),
     (RW + r"(?:אני)" + RE_, r"J~ni|Jnj\b|Jnjj|J~nj", "the scribe Any must be vocalized אָנִי ('I'); in a line that names him, vocalize the pronoun אֲנִי (§14.2)", INSTR),
@@ -1443,7 +1572,7 @@ def cmd_tr(key, a=None, b=None):
         fs = tuple(dict.fromkeys(f"{LR_DIR}/{r['tid']}.xml" for r in _span(key, a, b)))
     elif UNITS[key][2] == "aed-PI":
         fs = tuple(dict.fromkeys(f"{PI_DIR}/{r['tid']}.xml" for r in _span(key, a, b)))
-    elif UNITS[key][2] == "aed-HK":
+    elif UNITS[key][2] in ("aed-HK", "aed-MX"):
         fs = tuple(dict.fromkeys(r["tid"] + ".xml" for r in _span(key, a, b)))
     else:
         fs = UNITS[key][3] if isinstance(UNITS[key][3], tuple) else (UNITS[key][3],)
