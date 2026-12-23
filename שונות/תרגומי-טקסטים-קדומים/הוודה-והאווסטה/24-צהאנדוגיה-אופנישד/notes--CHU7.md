@@ -7,7 +7,7 @@ All fifteen rungs were read in Sanskrit, with the commentary ascribed to Śaṅk
 - **The frame (7.1.5a–e)** as in §5.12.2, no change. The slots: *nāman* `השֵׁם` (`לַשֵּׁם`), *vāc* `הדיבור`, *manas* `המחשבה`, *saṃkalpa* `הכוונה`, *citta* `תשומת־הלב`, *dhyāna* `ההגות`, *vijñāna* `ההבנה`, *bala* `הכוח`, *anna* `המזון`, *ap* `המים`, *tejas* `הזוהר`, *ākāśa* `החלל`, *smara* `הזיכרון`, *āśā* `התקווה`; after them *prāṇa* `הנשימה`. Fifteen different words, all from the corpus but `תשומת־הלב`.
 - ***kāmacāra*, *yathākāmacāra*** `הולך כחשקו` (7.1.5b, 7.25.2d), *akāmacāra* `אינם הולכים כחשקם` (7.25.2f). 8.1.6, 8.4.3, 8.5.4 should copy 7.25.2d.
 - ***bhūman*** `השפע`: by meaning (MW "abundance, plenty"; the commentary: great, unsurpassed, much), and free: AB 8.5.4 and CHU 1.5.4 have the same word, the RV's *bhū́man* is another ("earth, region"). It is the noun of *bhūyas* `יותר`. Hume "Plenum" and the common "the Infinite" are in the note and a footnote (7.23.1a). *alpa* `המועט` (7.23–24), `הקטנים` of people (7.6.1i), `מעט` with *vid* (7.5.2d).
-- ***saṃkalpa / saṃ-√kḷp*** 7.4.2: the pun (heaven and earth "came into order" / "intended") is kept by one Hebrew root, `התכוונו השמים והארץ`, `כוונה`, `עולמות מכוונים` (*kḷpta*). The commentary hears the same ("as if they had intended"); Hume "were formed".
+- ***saṃkalpa / saṃ-√kḷp*** 7.4.2: the noun is `כוונה`, *saṃkalpayate* `מתכוון`; the simple middle is `התכונן` (MW, citing this Upaniṣad: "to be brought about, come into existence", "to be in order or ready"), so that the pun stays in one Hebrew root (כון); *kḷpta* `מכוונים`. The commentary hears "as if they had intended"; Hume "were formed". (Review R4; the draft had `התכוונו`.)
 - ***citta*** `תשומת־לב`, *cetayate* `שׂם לב`, *acitta* `חסר תשומת־לב`: 7.5.2 shows that it means presence of mind. PRU, SVU `תודעה / מחשבה`, KSU `דעתו`: a split by sense, already in §5.12.
 - ***mati*** `החשיבה` (AIU `רעיון`): it has to carry √*man* `חשב` of its own frame, and to differ from *manas* `המחשבה`.
 - ***niṣṭhā, nis-√sthā*** `ההתמדה, התמיד`, marked at 7.20.1a only: "stand out to the end": Hume "grow forth", the commentary devotion to the teacher, 6.9.1 `מכינים`.
@@ -32,7 +32,7 @@ All fifteen rungs were read in Sanskrit, with the commentary ascribed to Śaṅk
 | *X vāva Y-ād bhūyaḥ* / *X upāssveti* | `"X הוא יותר מן Y.` / `סגוד לX!` | 7.2.1a, 7.1.4c |
 | *dhruvān dhruvaḥ pratiṣṭhitān pratiṣṭhito 'vyathamānān avyathamāno 'bhisidhyati* | `הוא זוכה בעולמות …, ביציבים – והוא יציב, במבוססים – והוא מבוסס, בשאינם מתערערים – והוא אינו מתערער;` | 7.4.3b |
 | *draṣṭā bhavati śrotā bhavati …* | `נעשה רואה, נעשה שומע, נעשה חושב, נעשה משכיל, נעשה עושה, נעשה מבין` | 7.8.1f |
-| *X tv eva vijijñāsitavyam iti / X bhagavo vijijñāsa iti* | `אבל את X יש לבקש להבין."` / `"את X, נכבד, אני מבקש להבין."` | 7.16.1c–d |
+| *X tv eva vijijñāsitavyam iti / X bhagavo vijijñāsa iti* | `אבל את X עצמו/ה יש לבקש להבין."` / `"את X, נכבד, אני מבקש להבין."` | 7.16.1c–d |
 | *sa evādhastāt … / sa evedaṃ sarvam* | `הוא עצמו למטה, הוא למעלה, הוא במערב, הוא במזרח, הוא בדרום, הוא בצפון;` / `הוא עצמו כל זה.` | 7.25.1a–b |
 | *evaṃ paśyann evaṃ manvāna evaṃ vijānan* | `מי שרואה כך, חושב כך, מבין כך` | 7.15.4b |
 
@@ -54,7 +54,7 @@ Beside BAU 2.4.10, 4.1.2 (4.5.11): common to both are the three Vedas and *itih�
 | 7.26.2j | KU 6.15, MUU 2.2.8, 3.2.9 | there the knots are cut by seeing; here by pure food, and memory |
 
 ## New words and names
-*vākovākya, ekāyana, pitrya, rāśi* (above) 7.1 | *hṛdayajña* `קרוב ללב`, *adharma* `אי־משפט` 7.2 | *āmalaka* `פרי אַמְלָה` (not transcribed: `אמלק`), *kola* `שיזף`, *akṣa* `אגוז־קובייה`, *muṣṭi* `אגרוף`, √*manasy* `חשב במחשבתו` 7.3 | *īray* `הניע`, *saṃkḷpti* `התכוונות`, *abhi-√sidh* `זכה ב־` 7.4 | *śuśrūṣante* `רוצים לשמוע` 7.5 |
+*vākovākya, ekāyana, pitrya, rāśi* (above) 7.1 | *hṛdayajña* `קרוב ללב`, *adharma* `אי־משפט` 7.2 | *āmalaka* `פרי אַמְלָה` (not transcribed: `אמלק`), *kola* `שיזף`, *akṣa* `אגוז־קובייה`, *muṣṭi* `אגרוף`, √*manasy* `חשב במחשבתו` 7.3 | *īray* `הניע`, *saṃkḷpti* `התכוננות`, *abhi-√sidh* `זכה ב־` 7.4 | *śuśrūṣante* `רוצים לשמוע` 7.5 |
 *āpāda* `שכר`, *kalahin* `בעל מריבה`, *upavādin* `מוציא דיבה`, *prabhu* `רב־יכולת`, *mahattā* `גדוּלה` 7.6 | *ākampay* `הרעיד` 7.8 | *suvṛṣṭi* `גשם טוב`, *vyādhīyate* `חולה`, *tṛptimat* `שָׂבֵעַ` 7.10 | *ni-√śuc* `יקד`, *ni-√tap* `לוהט`, *āhrāda* `קול רעם`, *bhāsvat* `מאיר` 7.11 | *asaṃbādha* `שאין בו דוחק`, *urugāyavat* `רחב־צעד` 7.12 | *amogha* `לא לשווא`, √*indh* `הצית` 7.14 |
 *dhik* `בוז`, *X-han* `הורג X`, *śūla* `שיפוד`, *apa-√hnu* `הכחיש` 7.15 | *kṛti* `עשייה` 7.21 | *kṣayyaloka* `שעולמותיו כלים` 7.25 | *āvirbhāva, tirobhāva* `הופעה, היעלמות`, *āhāra* `מאכל`, *vipramokṣa* `שחרור`, *kaṣāya* `כתם` 7.26.
 **Names:** Nārada `נָארַדָה`, Sanatkumāra `סַנַטְקוּמָארָה` (§3.1). **Skanda** `סְקַנְדָה` 7.26.2l: new, for the table.
