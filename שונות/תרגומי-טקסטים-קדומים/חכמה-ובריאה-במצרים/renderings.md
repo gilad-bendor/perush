@@ -442,6 +442,9 @@ parallels table.
 | LO1 5,6 | ok | `קול הסנונית מדבר, אומר: האירה הארץ` |
 | LO1 5,6 | err | `קול התור נשמע בארצנו` |
 | LO1 4,6 | ok | `משוח במור הטוב` |
+| LO1 1,2 | ok | `אם תבקש למשש אותי` |
+| LO1 3,12 | ok | `כשפניי אל גן הדִידִית` |
+| LO1 5,12 | ok | `בשל אחרת, (שהוא) מוזר?` |
 | LO1 4,7 | err | `ריח המור` |
 | LO3 G2,1 | ok | `מהר, כצבי הקופץ במדבר` |
 | HR1 A6,3 | ok | `הזמר בַּנֵּבֶל` |
@@ -1708,6 +1711,11 @@ The gates of the tales (§11.4) and of the Instructions (§14.4) apply to every 
   the shepherd ↔ Ps 23, 80:2, 121; the Great Hymn ↔ Ps 104 **verse by verse, with what is absent on each side** (the lions 104:20–22, the ships 104:26, "how many" 104:24, the breath 104:29–30; the chick in the egg, the peoples' tongues and the two floods have no verse there), Gen 11, Deut 4:35, Isa 45:5–7.
 
 ### 17.6 Proposals merged (filled by the coordinator after each translator)
+Each text's full list, with reasons: `## <KEY>` in its `project.md`. Binding for the later parts:
+1. **LO1 (2026-12-23).** The lovers `אח` / `אחות` with the article where the Egyptian has no suffix ("the brother"), "my" only where it is written; address `אָח`. mrw.t `אהבה` (`אַהֲבָתְךָ`, `אַהֲבָתִי` vocalized), mri̯ `אהב`, ꜣbi̯ `חפץ`, jb (verb) `רצה`, wḫꜣ `ביקש`, ḫꜣꜥ `עזב`, sḫs `רץ` / ꜣs `מיהר`, gmgm `מישש`, sḏr `שכב`. Second-person suffixes vocalized, so that
+   the reader hears who speaks to whom. **Fixed:** `ראשית שירי שעשוע הלב`; grḥ `הפסקה.`, grḥ jri̯.w `הפסקה. נַעֲשָׂה.`; ḥꜣ~n~rʾ n=j `הלוואי ו־` + future; the plant's name + jm=f `X בו:`; tw=j m ḫdi̯ `מפליג אני צפונה`.
+   **The body:** mnḏ `שד` (`שָׁדַיי`), msd.t / mn.t `ירך`, gꜣb.t `זרוע`, qꜣb.t `חזה`, qnj `חיק`, dhn.t `מצח`, mꜣꜥ `רקה`, šnj `שיער`, nbd `קלע` / `קליעה`, ẖ.t `בטן`, ḫnm "breath, scent" `ניחוח` (stj `ריח`). **Birds and the trap:** gb `אווז־בר`, mn.t `סנונית`, bjk `בז`, ꜣpd `עוף`, gry `ציפורים`, pḫꜣ `מלכודת`, wꜥw.yt `פיתיון`, šnw `רשת`, ṯb.w `כלוב`, grg `הציב`, sfḫ `התיר`, wnš `תן`.
+   **Plants:** rrm.t `דודאים`, zšn `שושן`, nḥm.t `ניצן`, ḥrr.t `פרח` (prḫ `פריחה`), jsj `קנים`, šwꜣb `פרסאה`, qmy.t `שרף`, smw `עשב`, ḫꜣ.w `צמח`, šꜣ `צמחים`, mrw `ברוש`, mꜣḥ `זר` (a wreath: licensed). **House:** ḥnk.yt `חדר־מיטה`, sbꜣ / ꜥꜣ `דלת`, ꜥꜣ.wj `כנפי־הדלת`, jr.j-ꜥꜣ `שוער`, bḫn `טירה`; swtwt `התהלך`, sḏꜣ-ḥr `עונג`, šdḥ `שֶׁדֶח`, nḥ.t `משאלה`, mẖn.t `מעבורת`, wꜣ.t `אֹרַח`.
 
 ### 17.7 bn.t "harp"
 bn.t (the harp) = `נֵבֶל` ★ in the whole corpus from this run on: the harpers' songs are known in Hebrew by it, and `כינור` is the violin to a Modern Hebrew ear. The three older lines had `כינור` for bn.t, and one of them `נֶבֶל` for ḏꜣḏꜣ.t: exchanged (NH 14,2, IP 7,13, PI 134). Ps 33:2, 57:9 pair the two words; no contact.
