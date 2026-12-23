@@ -626,6 +626,7 @@ where the fire-offering is near.
 | F17 | `vayav a candrena rathena` | `רוח הנה במרכבה הבהירה` | RV 4.48.1c, 2c, 3c, 4c (the Vāyu refrain, pāda c; translator 6) |
 | F17b | `yahi sutasya pitaye` | `בוא לשתיית הסחוט` | RV 4.48.1d, 2d, 3d, 4d (pāda d) |
 | F18 | `isam stotrbhya a bhara` | `רענון למשבחים הבא` | RV 5.6.1e–10e (the refrain "bring refreshment to the praisers"; Round 11 run 1, translator 1) |
+| F19 | `utaidhi prtsu no vrdhe` | `והיה לנו במאבקים לגדילה` | RV 5.9.7e, 5.10.7e, 5.16.5e, 5.17.5e (written `וֶהֱיֵה …`; translator 1) |
 
 
 ## 9. Repeated lines and the dossier
@@ -1205,3 +1206,9 @@ sense (one Hebrew per lemma; the corpus majority of the lemma); the generated fi
 - New: *puruniṣṭhá* `בולט־בין־רבים`; *mārjālyà* `הראוי־למירוק`; *bhándiṣṭha* `המזהיר ביותר`; *bhānumánt* `בעל־הזיו`; *péṣī* `אומנת (?)`; *máhiṣī* `המלכה־הָרָאשִׁית`; *vás* / *vasatí* `מקום־הלינה`; *níndya* `ראוי־לגינוי`; √*nikṣ* `חורר`; *svāná* `רעש`; *paribā́dh* `הלוחצת־מסביב`; *svàrvant* `בעל־האור`; *tuvigrī́va* `עצום־הצוואר`; *aśatrú* `בלי אויב`; *barhíṣmant* `בעל־מצע־העשב`; *anukthá* `חסר־האמירה`; *dvayá* `כפילות`; *pr̥tsutí* `התגרות־המאבק`; *mádhuhastya* `שדבש בידו`; *vayovŕ̥dh* `מגדיל־המרץ`; *raghudrú* `קל־הריצה`; *pánīyas* `מעורר־ההתפעלות יותר`; *āśváśvya* `שפע־הסוסים־המהירים`.
 - Recorded: √*śrī* / √*pr̥c* `ערבב`; *marjayanta* transitive / reflexive (7.39.3b). Open: *kīrín* / *kīrí* `מזמר` ("poor, humble" in recent scholars); *aratí* `סוכן` at 5.2.1d.
 - Review (reviewer 1; 17 `>` lines): *ásta* `המשכן`; *prá* √*vac* `הכריז`; *prá* √*as* `(היה) בראש` (`עודף` is √*ric*'s); *sám* √*i* 2 `קיבץ יחד`; *pátvan* `התעופפות`. For the consistency pass: *kīrí* `הדל (?)` (7.21.8a) / `מזמר` (7.97.10c, 7.98.7c, 7.100.4c, 2.12.6b, *kīrín* 5.4.10a); *prá* √*vac* `נאמר` (7.58.6a, 4.32.10a).
+
+### 11.57 RV 5.7–5.17 (Book 5, translator 1 = part 2; merged 2026-12-23)
+- **F19 fixed** (§8): `וֶהֱיֵה לנו במאבקים לגדילה!`. First copy: 5.9.7b = 5.23.2b `את העושר, (אתה) בעל־העוז, הבא!`.
+- *r̥tá* `סדר` in every case (5.12, seven times), *ánr̥ta* `אי־הסדר`; *r̥tupā́* `שומר־העונה` (√*pā* "protect", 5.12.3c) / `שותה־בעונה` (3.20.4b, 4.34.7c); √*sap* `שירת`; √*mī* `השמיד` / `הפר`; √*śubh* tr. `ייפה` / `התנאה`; √*rī* `זרם` / caus. `הזרים`; *dharúṇa* `בסיס`, *dhárman* `יסוד`; pl. *tanvàḥ* `הגופים` (never `הגופות`).
+- New: *svéda* `זיעה`; √*dā* 2 "mow" `קצר`; *svájenya* `המולד־משלו (?)`; *svā́dana* `המטעים`; *ástatāti* `מקום־משכן`; *híriśmaśru* `זהוב־הזקן`; *suṣū́* `קלת־הלידה`; *ápr̥ṇant* `שאינו ממלא`; *br̥hátketu* `רם־המשואה`; *ratnadhā́tama* `מעמיד־האוצרות ביותר`; *suyáj* `טוב־הזובח`; *ghr̥taśrī́* `שתפארתו חמאה מזוקקת`; *dharṇasí* `המחזיק־מעמד`; *tvíṣi* `התלקחות`; *urujráyas* `רחב־השטח`; *codayánmati* `מדרבן־רעיון`; *dágdhar* `שורף`; *dhūmín* `עשן`; √*tur* `עבר על`; *áśvarādhas* `שמתתו סוסים`; *vibhvāsáha* `הגובר על הגדולים (?)`; *ásammr̥ṣṭa* `לא־ממורק`; *sādhuyā́* `כראוי`; √*dhūrv* `הרע`; √*r̥jūy* `נהג ביושר`; *ghr̥táprasatta* `היושב בחמאה מזוקקת`; *aṃhoyú* `מרחיק־המצוקה`; *saṃvát* `חבל־ארץ`; *dógha* `חליבה`; *vr̥ddháśocis* `שבערתו גדלה`; *tuviṣván* `רב־השאון`; *citráśocis* `מבהיק־הבערה`; √*dham* `נפח`, *dhmā́tar* `נַפָּח`.
+- Recorded collisions: *tuviṣván* / *tuviṣvaṇás* `רב־השאון`; √*tur* / √*tr̥̄* `עבר`; √*rī* / √*sr̥* `זרם`. AB 7.6.3c, a quotation of RV 5.8.3a, now has its Hebrew.
