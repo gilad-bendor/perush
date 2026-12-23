@@ -82,7 +82,7 @@ The reviewer scans notes and intros for the reserved words too: a note may *quot
 | SU / TE{MEŠ} (the exta) | `הקרביים` | `האותות` | |
 | SIG₅ / NU.SIG₅ (the answer) | `טוב` / `לא טוב`; -*ru* / -*du* `יהיו טובים` / `לא יהיו טובים` | `כשר` | UT; one form each in the whole text |
 | IGI-*zi*, EGIR-*zi* | `הראשונים`, `האחרונים` | | |
-| *ni*, *ši*, *ta*, *ke*, *zi*; SAG.ME; {GIŠ}ŠÚ.A-*ḫi*; {GIŠ}TUKUL; ŠÀ.TIR / DIR | the abbreviations transliterated `נִי`, `שִׁי`, `טָה`, `קֶה`, `זִי`; the words translated by sense (`הכיסא`, `הנשק`, `פיתולי המעיים`) | | the Babylonian liver terms in Hittite dress: a table of them in the intro |
+| *ni*, *ši*, *ta*, *ke*, *zi*; SAG.ME; {GIŠ}ŠÚ.A-*ḫi*; {GIŠ}TUKUL; ŠÀ.TIR / DIR | the abbreviations transliterated `נִי`, `שִׁי`, `תָּה` (K5), `קֶה`, `זִי`; the words translated by sense (`הכיסא`, `הנשק`, `פיתולי המעיים`) | | the Babylonian liver terms in Hittite dress: a table of them in the intro |
 | MUŠEN ḪURRI | `ציפור־החורים` | | the cave- or shelduck: a note |
 | SI×SÁ-*at* "was established (by oracle)"; ER / *ariya-* | `נקבע באות`; `שאל באות` | | PP, UT |
 | *zankilatar*; *šarnikzel* | `קנס`; `פיצוי` | | IN 15.10; the Laws |
@@ -123,6 +123,12 @@ Akk. *šāʾiltu*), the prayers' `מגידה` is a split for the lead; *karuili-
 `חילק`; *lamniya-* `נקב`; *piyanai-* `גמל`; *šuppešš-* `נעשה קדוש`; {É}ABŪSI `מחסן`; {GIŠ}*tuppa-* `ארגז`; {NA₄}NUNUZ `אבן־חרוז`; AŠ.ME `שמשה`, *šittar-* `גלגל־שמש`; {GIŠ}TÚG `אשכרוע`; ZU₉ AM.SI `שן־פיל`; {GIŠ}*arkammi-* `כינור`; ZI-TUM (an object) `"נפש"`; 1 GÍN KÙ.BABBAR
 `שקל אחד כסף`; *ḫuppar* `קערה`, KUKKUB `קנקן`; GÚ.GAL `חימצה`, GÚ.GAL.GAL `פולים`, GÚ.TUR `עדשים`; *gangati-* `גַּנְגַּתִי`; SUR₁₄.DÙ.A `בז`.
 
+## K5. Merged from translator 4 (OA, QV; 2026-12-23; accepted; the formula tables: `5-…/project.md`, Proposals)
+**Rulings:** NU.SIG₅-*du* `יהיו לא טובים` (the wish is *for* the bad sign; not K1's `לא יהיו טובים`); *ta* `תָּה`; *ēpta* IGI-*wa*: the subject is Ammattalla; *zankilatar* `קנס` / *šarnikzel* `פיצוי`; *ariya-* `שאל באות`, SI×SÁ `נקבע באות`,
+ER / *wek-* `ביקש`; *karū* without *kinuna* "already" `כבר`; TUDITTUM `כבנה` (AZ, PD `סיכה`: a split for the lead); SISKUR `מנחה` in OA, QV (offerings), `טקס` in the prescribed rites.
+**Words:** *malai-* `אישר`; *dāliya-* `הותיר`; *punušš-* `שאל`; *watarnaḫḫ-* `ציווה`; *katta walḫ-* `מחץ מטה`; DUMU.MUNUS.GAL `הנסיכה הגדולה`; TAPPÛ `חבר`; UNŪTU `חפצים`; *išparza-*, *parš-* `נמלט`; ÉSAG `אסם`; *maškan* `תשורה`; *zaḫḫ-* `נאבק`; KARTAPPU `נוהג הסוסים`,
+KUŠ₇ `רַכָּב`; *mān* in a dream `כאילו`; KI.LÁ.BI ZI-*za daḫḫi* `את משקלו מן הנפש אקח`.
+
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
@@ -158,11 +164,11 @@ Akk. *šāʾiltu*), the prayers' `מגידה` is a split for the lead; *karuili-
 | `\{uru\}šuša` | `שׁוּשָׁן` | | |
 | `\{uru\}elamta` | `עֵילָם` | | |
 | `arušn` | `אַרוּשְׁנָה` | | OA |
-| `am+at+al+[aā]` | `אַמַּתַּלָּה` | | |
+| `am+at+al+[aā]` | `אַמַּתַּלָּה` | ★ | ("a pretext") |
 | `\{f\}m[aā]la` | `מָלָה` | ★ | (a woman; "word") |
-| `pattiy` | `פַּתִּיָּה` | | |
-| `n[aā]ru[nš]` | `נָרוּ` | | |
-| `\{m\}pall[aā]` | `פַּלָּא` | | |
+| `pattiy` | `פַּתִּיָּה` | ★ | ("a fool") |
+| `n[aā]ru[nš]` | `נָרוּ` | ★ | ("his lamp") |
+| `\{m\}pall[aā]` | `פַּלָּא` | ★ | ("a wonder") |
 | `pallili` | `פַּלִּילִי` | | |
 | `zarniya` | `זַרְנִיָּה־זִיטִי` | | |
 | `ḫepam[uū]` | `חֶפַּמוּוָה` | | |
@@ -181,6 +187,29 @@ Akk. *šāʾiltu*), the prayers' `מגידה` is a split for the lead; *karuili-
 | `mizri` | `מִצְרַיִם` | | |
 | `n[eē]ri[kq]` | `נֵרִיק` | | |
 | `šamuḫ` | `שָׁמוּחָה` | | |
+| `wuruliy` | `ווּרוּלִיָּה` | | OA (HPM: Utruli) |
+| `\{m\}uba-lú` | `אוּפָּה־זִיטִי` | |  |
+| `ziwini` | `זִיווִינִי` | |  |
+| `annanza` | `אַנַּנְזָה` | |  |
+| `\{m\}pir=?wa` | `פִּירְוָה` | |  |
+| `\{uru\}uda\b` | `אוּדָה` | | QV |
+| `(?<![a-zšḫ])mukiš` | `מוּקִישׁ` | |  |
+| `\{uru\}iam+a` | `אִיַּמָּה` | |  |
+| `\{uru\.d\}10-?aš+a` | `תַּרְחוּנְתַּשָּׁה` | |  |
+| `gurwašu` | `גוּרְוַשׁוּ` | |  |
+| `šaḫpin` | `שַׁחְפִּינָה` | |  |
+| `nin\.gal` | `נִינְגַּל` | |  |
+| `zitḫar` | `זִיתְּחַרָה` | |  |
+| `\{d\}karzi` | `קַרְזִי` | |  |
+| `maraš+an` | `מַרַשַׁנְתָּה` | |  |
+| `karandun` | `קַרַנְדּוּנִיָּשׁ` | | Babylonia |
+| `zamuwa` | `זַמוּוַתִּי` | |  |
+| `\{f\}u+wa` | `אוּוָה` | |  |
+| `\{d\}al+ani` | `אַלָּנִי` | |  |
+| `manuzi` | `מַנוּזִיָּה` | |  |
+| `šuḫuri` | `שׁוּחוּרִיָּה` | |  |
+| `al+azi` | `אַלַּזִיַּשִׁי` | |  |
+| `d[iì]m\.nun` | `לַמַשְׁתּוּ` | | {D}DÌM.NUN.ME |
 
 ## H3. Reserved: never in these lines (machine-read)
 | Hebrew (regex on the unvocalized, bracket-free line) | Licence | Why |

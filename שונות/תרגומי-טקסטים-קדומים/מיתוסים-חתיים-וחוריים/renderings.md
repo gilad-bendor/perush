@@ -311,7 +311,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `nin\.urta` | `נִינוּרְתָּה` | | Ninurta (LA; the Akkadian corpora's form) |
 | `ḫupešn` | `חוּפֶּשְׁנָה` | | Ḫupešna (SI) |
 | `giš\.gim\.maš\|giš\.gim\.\|gilgam` | `גִּלְגָּמֶשׁ` | | Gilgameš (GI; the Gilgameš corpus's form) |
-| `\{d\}en\.ki\.dù\|enkit\|enkid` | `אֶנְקִידוּ` | | Enkidu (GI) |
+| `\{d\}en\.ki\.dù\|(?<!p)enkit\|enkid` | `אֶנְקִידוּ` | | Enkidu (GI) |
 | `ḫuwaw` | `חוּוָוָה` | ★ | Ḫuwawa (GI; unvocalized "Eve"; the Gilgameš corpus's form) |
 | `\{d\}\]?ullu(?!ku\|ik\|-ku)` | `אוּלּוּ` | | Ullu, the Hurrian name of the flood hero (= Ūta-napišti; GI) |
 | `uršanab` | `אוּרְשַׁנַבִּי` | | Ur-šanabi (GI) |
