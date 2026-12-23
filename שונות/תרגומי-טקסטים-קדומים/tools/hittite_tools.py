@@ -465,6 +465,8 @@ def license_text(key, lab):
     # an empty composite (HPM's `b` clauses, MW 131b …): the manuscripts' lines license the gates (2026-12-22)
     txt = r["text"] if r["text"].strip() else " ".join(m[2] for m in r["mss"])
     txt = alias(flat(txt)) if key in KINGS_KEYS else flat(txt)
+    if key in KINGS_KEYS:  # the Akkadian version's line licenses the words translated from it
+        txt += "".join(" | " + flat(m[2]) for m in r["mss"] if m[0].startswith("Akk"))
     return f"{txt} | {lems}"
 
 
@@ -524,6 +526,7 @@ def all_hebrew():
 
 def strip_marks(s):
     s = re.sub(r"\[\^[^\]]+\]", "", s)
+    s = re.sub(r"\{[^{}:]*: ?([^{}]*)\}", r"\1", s)  # `{אכדית: words}`: the words are checked, the tag is not
     s = re.sub(r"\{[^}]*\}", "", s)
     s = re.sub(r"[\[\]⟨⟩*?\"'“”״]", "", s)
     s = re.sub(rf"[{NIQ}]", "", s)
@@ -670,6 +673,7 @@ def _find_word(heb, hp):
     """The word of `heb` that begins the name `hp` (for the first-occurrence vocalization check). Brackets inside a word
     are ignored (`[לִיחְ]זִינָה`), and a word equal to the name's first word counts only where the name's other words follow
     (an unvocalized preposition `אל` before `אֵל הַסְּעָרָה` is not the name: fixed 2026-11-14, Round 8 run 5)."""
+    heb = re.sub(r"\{[^{}:]*: ?([^{}]*)\}", r"\1", heb)
     parts = [x for x in re.split(r"[\s־]+", strip_marks(hp)) if x]
     ws = [w for w in re.split(r"[\s־,.;:!?–—()]+", heb) if w]
     ps = [strip_marks(w.replace("[", "").replace("]", "")) for w in ws]

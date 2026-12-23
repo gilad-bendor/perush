@@ -134,6 +134,14 @@ preserves stands without brackets (the `note` column and the note say which copy
 `{אכדית}` at the start of a line, `{אכדית: …}` around words. Where both stand and differ, the line follows the Hittite and the **נוסחים** bullet
 gives the Akkadian with a Hebrew gloss.
 
+## G2. Merged from translator 1 (AT, HA; 2026-12-23; accepted by the coordinator; the full tables: the projects' `project.md`, Proposals)
+**These override G1 where they differ.** "To the battle" (*zaḫḫiya*, MÈ-*ya*) = `אל הקרב` (never `לקרב`: Lev 18, and "to approach"); *laḫḫa pai-* = `הלך למערכה` (*pai-* is `הלך` everywhere).
+**Words for HT, PC, TP, AH:** *takkešš-* `עשה`; *pangarit* `בהמון`; *ḫullanza-* `תבוסה`; *ḫulla-* of a tablet or a word `התנגד ל־`; *ḫink-* `הגיש`, *ḫenkur* `שי`; *dāla-*, *dāliya-* `הניח`; *parā pai-* `מסר`; *aniya-* (seed) `זרע`;
+*ḫazziya-* `חבט`; *ḫuittiya-* `משך`; *ḫališšiya-* `ציפה`; *ṢIMDU* `צמד`; *iyanniya-* `יצא לדרך`; *tunnakkeššar*, É.ŠÀ `החדר הפנימי`; *ašandul(atar)* `חיל־מצב`; *šunna-* `מילא`; ARAD-*natar* `עבדוּת`; *šardiya-* `עוזר`, *šardiyatar* `עזרה`; *zai-* `עבר`;
+*kuer-* `חתך`; *tiya-* `צעד`; *turiya-* `רתם`; KIN `מלאכה`; *lā-* `התיר`; *arawaḫḫ-* `פטר`; *āšš-* "remain" `נותר`; IMITTU `חנית`, *māri-* `רומח`; {GIŠ}*tūri-* `כידון`; TĀPAL `זוג`; *ḫark-* + participle: a state (`היה … ` / the perfect by sense).
+IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Akkadian version's words stand in `{אכדית: …}`: the gates now read them, licensed by the Akkadian line.
+**Traps:** `יְיַשֵּׁב` (*ašeš-*), `גָּבַרְתִּי` (*tarḫ-*), `יְדֵי`, `אֲמָהוֹת`.
+
 ## H2. Names (machine-read; the king texts only)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
@@ -354,6 +362,7 @@ gives the Akkadian with a Hebrew gloss.
 | `\{uru\}uinta` | `אוּוִינְטָה` | | TP 37 |
 | `ḫadawa` | `חַדַוָה` | | TP 37 |
 | `\{uru\}kuršan` | `קוּרְשָׁה` | | TP 38 |
+| `ar+uz+a` | `אַרּוּזָּה` | | HA 11 |
 | `karandun` | `קַרַנְדּוּנִיָּשׁ` |  | AH (Babylonia) |
 | `\{uru\}maraššantiya` | `מַרַשַׁנְתִּיָּה` |  | AH 271 |
 | `\{íd\}\??maraššan` | `מַרַשַׁנְתָּה` |  | AH |
@@ -425,6 +434,8 @@ gives the Akkadian with a Hebrew gloss.
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:רכב\|הרכב\|רכבים)(?![֑-ׇא-ת])` | `kuš7\|kuš₇` | {LÚ}KUŠ₇ `רַכָּב` ("rode") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:דברי)(?![֑-ׇא-ת])` | `uddār?\|ud-da-a-ar-mi\|ud-da-a-ar-me` | "my words" `דְּבָרַי` / "the words of" `דִּבְרֵי` |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:שיו)(?![֑-ׇא-ת])` | `\{d\}ši\|šiu` | the god Šiu `שִׁיוּ` |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:יישב\|מיישב)(?![֑-ׇא-ת])` | `ašeš\|ašaš\|a-še-š\|a-ša-š` | *ašeš-* `יְיַשֵּׁב` ("will sit") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:גברתי)(?![֑-ׇא-ת])` | `tarḫ\|taruḫ\|tar-uḫ\|taraḫ` | *tarḫ-* `גָּבַרְתִּי` ("my lady") |
 
 ## H9. Selftest
 | Line | Expect | Hebrew |
