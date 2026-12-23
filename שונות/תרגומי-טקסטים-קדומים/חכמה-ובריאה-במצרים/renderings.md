@@ -1560,7 +1560,7 @@ Trinity: say so in one sentence.
 
 ### 16.5 Fixed strings of the other texts (drafts)
 - **The Songs:** `j jḥy-nfr mj r pr=k` `הוֹ אִיחִי היפה, בוא אל ביתך!`; `ḥwn-nfr` `העלם היפה`; `jwi̯=k m ḥtp nb=n, mꜣꜣ=n tw` `תבוא בנחת, אדוננו, ונחזה אותך!`; `mj m ḥtp` `בוא בנחת` (HC: ḥtp is
-  `נחת`; `שלום` is wḏꜣ's); `jwi̯=k r pr=k nn snḏ=k` `תבוא אל ביתך, באין יראה לך!`; `mj mꜣꜣ=j tw` `בוא, ואחזה אותך!`; `smꜣ=k jm=n mj ṯꜣy` `תתאחד עמנו כגבר!`; `rnp nn-js r tr=f` `הרענן, לא בעתו`;
+  `נחת`; `שלום` is wḏꜣ's); `jwi̯=k r pr=k nn snḏ=k` `תבוא אל ביתך, לא תירא!`; `mj mꜣꜣ=j tw` `בוא, ואחזה אותך!`; `smꜣ=k jm=n mj ṯꜣy` `תתחבר עמנו כגבר!`; `rnp nn-js r tr=f` `הצעיר, לא בעתו`;
   `sꜣ=k Ḥr r nḏ ḥr=k` `בנך חוֹרוּס ישמור עליך!`; `pr.t ꜥꜣ.t m-m nṯr.w` `אבל גדול בין הָאֵלִים!`; nb-mrw.t `אדון־האהבה`, nb-nḏmnḏm `אדון־העונג`; sn / sn.t `אח` / `אחות`.
 - **Piye:** `rdi̯.n=f sw ḥr ẖ.t=f` `השליך את עצמו על בטנו`; `ḥḏ.n rf tꜣ dwꜣ.w` `האירה הארץ, עם שחר,`; `wḏꜣ pw jri̯.n ḥm=f` `נסע הוד מלכותו`; `ḫdi̯ pw` `הפליג הוד מלכותו צפונה`; the oath `ꜥnḫ=j mri̯ wj Rꜥ
   ḥsi̯ wj jtj=j Jmn` `חי אני, אוהב אותי רַא, משבח אותי אבי אָמוֹן`; `mj gp n mw` `כענן של מים` (MR E72); `ḫꜥr … mj ꜣby` `קצף … כנמר`; `sjp pr-ḥḏ=f r pr-ḥḏ šnw.t=f r ḥtp-nṯr` `נמסר בית־כספו לבית־הכסף,
@@ -1580,3 +1580,6 @@ epithets never: the root ארר (`אָרוּר`), `גָּחוֹן`, `בָּרִ�
 (famine and rations), Gen 16, 21 (the household and the concubine), Qoh 9:4; the letters to the dead ↔ Deut 26:14, 1 Sam 28, Isa 8:19. All motifs: Egypt on its own terms first.
 
 ### 16.7 Proposals merged (filled by the coordinator after each translator)
+- **16.7.1 Translator 1, BR1 1,1–1,28, merged 2026-12-23** (`20-פפירוס-ברמנר-רינד/annotated-BR1.rtl.md`): `nn snḏ=k` `לא תירא` (nn + sḏm=f, a negated future); rnp `צעיר` (`רענן` is wꜣḏ's); smꜣ (tla134180) `התחבר`, ẖnm (tla123420)
+  `התאחד`; nw `מועד` beside tr `עת`; tni̯ `נישא`; s.t-ꜥ `נֶגַע`; mj-n.tj nn ḫpr=f `כאילו לא נהיה`; tš `נעלם`; wr-mrw.t `גדול־האהבה`; wpi̯-ẖ.t `פֶּטֶר־בטן`; ḫsr (of an evil) `גירש`; `אֵבֶל` always vocalized ("but"); a promise with r + infinitive ends in a full stop.
+  **Ruling (the coordinator):** `sp-2` the intensifier (tla70011: `ḏr-ꜥ sp-2`, `qꜣi̯ sp-2`) = the Hebrew word itself twice (`מכבר, מכבר`); `sp 2` / `sp 4` the direction to repeat (tla854543) = `– פעמיים` / `– ארבע פעמים`.
