@@ -18,7 +18,7 @@ Plan row EG5 (candidates egypt-11, -12, -14, -13): four projects in `חכמה-ו
 | | AT2 | the hymns and prayers of six tomb owners | 110 |
 
 **Left out by a rule, measured by script:** a text is taken with at least 30 readable words (100 on the Amarna walls), at most 17 % of its words lost, at most 10 open gaps in 100 words. The list with the share lost is in `renderings.md` §17.1; the most substantial are the harper Djehutimes (TT 32, 26 %), Chester Beatty IV recto 1–5 and 12 (22–47 %) and verso 7,3–10,15 (35 %),
-the hymns of Huya and Meryra's second prayer (27 %, 26 %), and love songs 19A–B (32 %). Taken near the limit: the Cairo vase (15 %, 9 gaps), Neferhotep's first song (14 %, 11), Paser (15 %), Apy's doorjamb (16 %); two of Ay's three ceiling lines stand at 16 % with 10 and 11 gaps.
+the hymns of Huya and Meryra's second prayer (27 %, 26 %), and love songs 19A–B (32 %). Taken near the limit: the Cairo vase (15 %, 9 gaps), Neferhotep's first song (14 %, 10–11 by how suffixes are counted), Paser (15 %), Apy's doorjamb (16 %); two of Ay's three ceiling lines stand at 16 % with 10 and 11 gaps.
 **Not in the TLA's corpus:** the hymns of Tutu, May and Suty.
 
 **Files.** Per key: `annotated-…`, `translation--intro-…`, `translation-…`; per project a head, `translation.rtl.md`, `project.md` (decisions, fixed strings, findings, review); four print stubs. Corpus: `renderings.md` §17, `corpus.md`, `parallels-index.md` (rebuilt, 2,852 rows; new key findings), `translator-brief--egyptian.md` §15. Sources: four folders in `AED-TEI/` (58 records), `Davies-1908--Rock-Tombs-of-El-Amarna-VI/` (public domain).
@@ -37,7 +37,7 @@ Tool: `egypt_tools.py` (nine keys, kind `aed-MX`, new gates and licences). Brief
 | HR1, HR2, CB2 | R2 | 54 | 2 | 18 | 69 of 288 (a line can count twice in the passes) |
 | CB1, AT1, AT2 | R3 | 37 | 3 | 22 | 62 of 214 |
 
-Together **203 of 739 lines (27 %)**. Then **a fourth agent read the clean Hebrew alone**, all nine keys, and only then looked at the source: 122 lines changed, most of them vowels on words that were heard as other words. The coordinator changed nine more lines afterwards (below); no reviewer saw those.
+Together **203 of 739 lines (27 %)**. Then **a fourth agent read the clean Hebrew alone**, all nine keys, and only then looked at the source: 122 lines changed, most of them vowels on words that were heard as other words. Between the two readings the coordinator changed eleven lines (below, and two brackets); after the last one, three (CB1 6,6, 8,11, IP 2,5), which no reviewer saw.
 - **What the blind pass found:** "you sought *me*, to touch" (LO1 1,2: a word was lost); the writers "hid their magic from everyone", where we had it *for* everyone (CB2 v3,9–10); the coffin passes, not the soul (HR1 J9); "beloved is he, the moon", not "like the moon" (CB1 8,7); the line does not name the *Teaching of Amenemhet*, though our note had said so (CB2 v6,13–14).
 - **Not checked:** the HTML and PDF pages of the stubs; no layout modules were made. The standard editions (Mathieu, Fox, Lichtheim, Gardiner, Sandman) are in copyright or not on disk, and were not consulted.
 
