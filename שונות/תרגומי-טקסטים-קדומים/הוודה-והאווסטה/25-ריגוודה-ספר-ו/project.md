@@ -1189,4 +1189,70 @@ Shared motifs of cultures that never met: drawn out of many waters, Ps 18:17 (6.
 **Left to the coordinator:** 4.34.10b has the same bare `עושר אתם שמים` (its pronoun helps, 6.68.6b had none); 6.52.4a `השחרים, בהיוולדם` is masculine beside the feminine Dawns of 6.64–65 (older lines have both).
 `build` done; `verify RV6.62-68 --strict`: no problems; `check_bible_quotes.py`: 0.
 
+## RV6.69–6.75 (part 11: Indra and Viṣṇu – two jars of soma, and the thousand in three 6.69; Heaven and Earth – clarified butter and honey 6.70; Savitṛ – the golden arms, today and tomorrow 6.71; Indra and Soma – "you found the sun" 6.72; Br̥haspati, breaker of the rock 6.73; Soma and Rudra – the guilt bound in our bodies 6.74; the weapons – "the formulation is my inner armour" 6.75; translator 3, Round 12 run 1)
+
+### Scope
+RV 6.69–6.75, 205 pādas (32 + 24 + 24 + 20 + 12 + 16 + 77), all drafted, built and verified. The book's last part.
+
+### Sources consulted
+Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griffith, Geldner, Grassmann; Renou for 6.69–6.71, 6.73–6.74; Macdonell for parts of 6.71, read and not quoted; Elizarenkova filtered out unread) and Jamison VI.69–VI.75.
+**Our lines of each hymn were on disk before `tr` or Jamison was opened for it.** Renou on 6.75, Oldenberg and the VS commentary are cited only through Jamison.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 6.69.2b, 6d *kaláśa somadhā́na* | `כדים מכילי־סוֹמָה`, `הכד מכיל־הסוֹמָה` | the gods themselves are the jars; no "like" supplied |
+| 6.69.3c *aktúbhiḥ* | `במשחות` | the figure with √*añj* (all); "through the nights" in the note |
+| **6.69.8** | `לא נוצח אף אחד מן השניים שבהם … אלף – בשלושה (חלקים)` | the line only; the later shares (2/3, 1/3) in one sentence of the note, from Jamison |
+| 6.70.1a *abhiśrī́* | `ראשי ההוויות` | as 7.91.3b |
+| 6.70.2c–3d | `שתי המחצות` feminine beside masculine `השמים והארץ` | the Hebrew nouns decide; the address is the text's |
+| 6.70.4b, 5b | three compounds of *ghr̥tá*, three of *mádhu* | every one visible |
+| 6.71.1b *sávanāya* | `להאצה` | √*sū* 1 (Zurich, Jamison); Grassmann: the gift |
+| **6.71.3d** = 6.75.10d | `גוֹנֵן; אַל ישלוט בנו אף מקלס־רע!` | first copy; √*īś* as 6.28.7c |
+| 6.71.6c *kṣáyasya* | `כי בטוב, בדירה רבה` | the text as handed down; the emendation *kṣáyasi* (Geldner, Renou, Jamison) in the note |
+| 6.72.4d *jágatīṣu* | `הנעות` | "moving" (Jamison); "cow", "female" in the note |
+| 6.72.5ab | `(העושר)` | as 2.30.11 (Geldner, Jamison) |
+| **6.73.1c** | `*שמסלולו כפול (?)*, *היושב־קדימה אצל החלב החם (?)*` | the transmitted words; Jamison's emendation in the note |
+| 6.74.3cd | `הַתִּירוּ, שַׁחְרְרוּ, את אשר יש לנו / כפות בגופינו, את העוון העשוי, מאיתנו!` | no confession and no forgiveness: a thing tied on is untied |
+| 6.75.3–5, 11 | the riddles stand; `זאת הַיֶּתֶר` (3d), `שתי קְצוֹת־הקשת` (4d), `הָאַשְׁפָּה` (5c), `החיצים` (11d) | named only where the Sanskrit names them; gender kept until the name |
+| 6.75.3c *śiṅkte* | `*מְזַמְזֶמֶת (?)*` | Grassmann, MW: whirr, hum; "whispers" is Griffith's |
+| 6.75.5a *bahúr asya putráḥ* | `רבים בניו` | a singular in Sanskrit (note) |
+| 6.75.6d *raśmí* | `המיתרים` | the lemma's Hebrew; the note says that they are the reins |
+| 6.75.7d *ánapavyayant* | `בלי לחדול` | Grassmann, MW; Jamison: "without divesting" |
+| 6.75.8a | `"מנחה" הוא שמו` | the word as it stands; Geldner: the oblation cart |
+| 6.75.9b *kr̥chreśrít* | `*הניצבים בסכנה (?)*` | MW, Grassmann; Geldner: a refuge in need |
+| 6.75.16b *śaravyā̀* | `יְרִיָּה` | a feminine is needed for the address; `שֶׁלַח` is *śáru*'s |
+| **6.75.17b** *viśikhá* | `*פרועי־שיער (?)*` | Geldner, Jamison; "without hair" (Grassmann, MW) and "unshorn" (Griffith) in the note |
+| 6.75.19d | `הנוסח הוא שריוני הפנימי` | *ántara* "inner" (Geldner) |
+
+### Open decisions for the user
+- None new.
+
+### Progress log
+- Corrected after rank 3: 6.69.3b, 6.70.3ab, 4a, 4d, 6.71.2ab, 2d, 3ab, 6.72.4bcd, 5, 6.73.1a, 6.74.3d, 6.75.3d, 4d, 5c, 6d, 15c, 17b, 19ab.
+- **Copies:** 6.71.3d = 6.75.10d; 6.74.2d = 6.1.12d; 6.75.12d = 17d; 6.74.1c = 5.1.5c (dual participle). Near: 6.69.4d and 7d; 6.71.1a and 4a (7.38.1a, 2.38.1a); 6.74.1d (7.54.1d).
+- `verify RV6.69-75 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- Two gods who are always named together part company in the last stanza: they contended, and neither lost (6.69.8).
+- Heaven and Earth are wet: butter, honey, milk and seed (6.70.1–5), and only at the end "father and mother" (6b).
+- One gesture, two arms raised, sets the world going and lays it to rest (6.71.1–2).
+- Guilt, like illness, is something that has entered or been tied on; remedies and untying are asked for in one breath (6.74.2–3).
+- The weapons have kin and bodies: a woman at the ear, a mother's lap, a father of many, a tooth, a mouth of metal (6.75.3–5, 11, 15). The last armour is speech (19d).
+
+### Key parallels
+Shared motifs of cultures that never met: the hills drip sweet wine, Joel 4:18 (6.70.5b); the pillars of heaven, Job 26:11 (6.72.2c); a wrong as a rope, Prov 5:22 (6.74.3d); sons as arrows and the quiver, Ps 127:5 (6.75.5a); poisoned arrows of a god, Job 6:4 (6.75.15b); armour that is no metal, Isa 59:17 (6.75.19d).
+
+### Proposals for the shared renderings
+- **A formula row for §8:** `raksa makir no aghasamsa isata` → `גונן; אל ישלוט בנו אף מקלס־רע` (6.71.3d, 6.75.10d); `aditih sarma yachatu` → `אדיטי תושיט מחסה` (6.75.12d, 17d).
+- **6.69–6.70:** *madapati* `אדון־ההתבסמות`; *panayā́yya* `ראוי להתפעלות`; *agrādvan* `האוכל־ראשון`; *katará* `אחד מן השניים`; *aktú* "ointment" `משחה`; *madhudúgha* `חולב־דבש`; *bhū́ridhāra* `רב־זרמים`; *krámaṇa* `פסיעה`; *sávrata* `שתקנתו אחת`; *ghr̥tapŕ̥c* `ממוזג בחמאה מזוקקת`; *ghr̥tāvŕ̥dh* `הגדל בחמאה מזוקקת`; *hotr̥vū́rya* `בחירת כוהן־הקריאה`; √*mikṣ* `ערבב`; *mádhuvrata* `שתקנתו דבש`; *viśváśambhū* `מביא־האושר לכול`.
+- **6.71–6.72:** *sávana* 2 `האצה`; √*pruṣ* `התיז`; *híraṇyajihva* `בעל לשון־הזהב`; *pratidoṣám* `לעת ערב`; *áyohanu* `שלסתו מתכת`; *róhas* `מרום`; *pariṣṭhā́* `המקיף`; *ánapinaddha* `שאינו קשור`; *jágatī* `נעה`.
+- **6.73–6.74:** *adribhíd* `מבקיע־הסלע`; *dvibárhajman* `שמסלולו כפול (?)`; *prāgharmasád* `היושב־קדימה אצל החלב החם (?)`; *parācaís* `הלאה`; √*gopāy* `היה רועה`; √*sumanasy* `בהיותו טוב־לב`.
+- **6.75, the weapons:** *várman* `שריון`; *dhánus* / *dhánvan* `קשת`; *jyā́* `יֶתֶר`; *ā́rtnī* `קצה־הקשת`; *iṣudhí* `אַשְׁפָּה`; *íṣu* `חץ`; *bāṇá* `חץ־קנה`; *śaravyā̀* `יְרִיָּה`; *aśvā́janī* `שוט־סוסים`; *hastaghná* `מגן־היד`; *rathavā́hana* `נושא־המרכבה`.
+- **6.75, the rest:** *jīmū́ta* `ענן־סערה`; *ánāviddha* `שלא ננקב`; *apakāmá* `היפך־חשק`; √*śiñj* `זמזם (?)`; *ciścā́* `צִ'ישְׁצָ'א`; *sáṅkā* `תגרה`; √*kam* `חשק`; *suṣārathí* `עגלון טוב`; √*panāy* `התפעל`; *vŕ̥ṣapāṇi* `שפרסותיו פרים`; *prápada* `קצה הרגל`; *svāduṣaṃsád* `היושב־יחד־אצל־המתוק`; *citrásena* `שצבאו מבהיק`; *íṣubala* `שכוחו חיצים`; *satóvīra* `גיבור כאחד`; *vrātasāhá* `גובר־על־חבורות`; *ŕ̥jīti* `הולך־הישר`; *ā́lākta* `משוח ברעל`; *rúruśīrṣan* `שראשו ראש־צְבִי`; *parjányaretas* `שזרעו פַּרְגַ'נְיָה`; *bráhmasaṃśita* `מחודד־בנוסח`; √*śiṣ* `השאיר`; √*chad* `כיסה`; *níṣṭya* `נוכרי`.
+- **Recorded splits:** √*ji* `זכה ב־` with cows, race and regions (6.75.2, 6.73.3a) / `ניצח` (6.69.8, 6.75.1c, 5d, 18d); *pāṇí* `כף` / `פרסה` of a horse (6.75.7a); √*vr̥* 1 with *abhí* `כיסה` (6.70.4a); *sā́nu* `גב` of a horse (6.75.13a, as 1.32.7b). **Collisions:** *sávana* 2, *sávīman* and *prasavá* `האצה`; *raśmí* `מיתר` beside *jyā́* `יֶתֶר` in one hymn; *áhi* in 6.75.14a is a plain snake, in a simile.
+
+### Lessons for the guidelines
+- None new.
+
 ## Parallels index
