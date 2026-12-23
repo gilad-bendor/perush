@@ -42,7 +42,9 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 | AN | anger, the trial, the witch, the speaker's power | 12 | 232 |
 
 ## Progress
-- 2026-12-23: sources, selection, tool, renderings §12, brief, skeletons.
+- 2026-12-23: sources, selection, tool, renderings §12, brief, skeletons (coordinator).
+- Drafted in four parts: BR BB LM (402), EE DG SC SN (368), GA WM FH (347) by one translator, DS AN (513) by a second.
+- Reviewed by four fresh reviewers, each with a blind reading of every line on disk first: R1 BR BB LM EE (17 of 492 lines changed), R2 DG SC SN WM FH (26 of 414), R3 GA DS (25 of 492), R4 AN (34 of 232); then R4's consistency reading of the whole (18 more). After the reviews the coordinator changed FH1.6–7, SC9.11 and vocalized `אִמְרוּ` twice.
 - 2026-12-23: Part 1 (BR, BB, LM) drafted: 19 texts, 402 lines.
 - 2026-12-23: Part 2 (EE, DG, SC, SN) drafted: 24 texts, 368 lines.
 - 2026-12-23: Part 3 (GA, WM, FH) drafted: 23 texts, 347 lines.
@@ -136,7 +138,7 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 *šalītu* `שִׁלְיָה`; *ammatu* אמה, *ūṭu* `זֶרֶת`; *ṣupru* ציפורן; *emšu* שיפולי הבטן; *saḫlû* `שַׁחֲלַיִים`; *tarbuʾu* אבק; *šabsūtu* מיילדת, *asâtu* רופאה; *kibsu* עקבות; *ḫiāru* בחר; *paʾāṣu* ריסק; *ṭēmu* דעת, *malku* עצה; *lābu* לביא; *enēšu* `*החלישה*`;
 *elpetu* חילף, *sassatu* חציר; *parû* פרד; *napāṣu* D ניפץ; *ḫanāqu* חנק; *qatāpu* קטף; *lalû* עונג; *šaḫāṭu* זינק (II: תלש); *ḫalālu* המה; *ḫāwiru* חתן, *mutu* אישהּ; *nuḫḫullu* `*הרוח הרעה*`, *zīqīqu* `המַשַּׁב`; *rapādu* שוטט; *ruʾtu* רוק.
 **Names:** `אֲרַחְתּוּ`, `נִינְכִּילִיל`, `אֶנְשֶׁדָה` (Enšēda), `חֲדַנִישׁ` (Ḫadaniš), `סוּג־בַּנְדָּה` (Sugbanda), `דַּדָּרוּ` (*daddaru*, a thorn); `טהור הַ־מֶה` (*ella-mê*).
-**Gate bugs (3 lines, `verify` still reports them):** BR2.12 `הכשיר`: the `שיר` gate allows the prefix `הכ`: exempt the word. BR8.21 `משיב`: the `שוב` gate needs Sumerian `gi₄` as a licence. LM5.13b `קסם` for `en.nu.ru`: the `קסם` gate needs `en\.?nu`.
+**Gate bugs (3 lines; all fixed in the tool at the merge):** BR2.12 `הכשיר`: the `שיר` gate allows the prefix `הכ`: exempt the word. BR8.21 `משיב`: the `שוב` gate needs Sumerian `gi₄` as a licence. LM5.13b `קסם` for `en.nu.ru`: the `קסם` gate needs `en\.?nu`.
 **SEAL's slips:** lemmas: BR5.6 *apu* for *appu*; BR5.13 *arḫu* for *Araḫtu*; BR5.16 *šapāru* for *šappāru*; BR2.15 *arītu* (its own glossary: *aruḫtu* "quick"); BB1.24 *šinnatu* for *šittu*; LM1.7–8, 14 *ṣēru* for *ṣerru*; LM1.14 *pūtu* for *petû*; LM1.18
 *damqu* for *daqqu*; LM4.5 *sassu* for *sassatu*; LM5.12 *šaqû* "be high" for "give to drink"; glossaries: *šerru* "child" as *ṣerrum* "snake" (BR2, BR4, LM6). English: BB3.9 "beer" for *karānu* "wine"; LM6.15–16 left out; BR1–3 "substance" for *eṣemtu* "bone", "homunculus" for *lillidu*.
 
@@ -167,7 +169,7 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 *šapru* `השלוח`, *mār šipri* and *našparu* שליח; *maḫṣu* מחוץ; *līšu* בצק; *šaḫātu* בית־שחי; *annanna* פלוני; *malāku* Gt נמלך; *mākaltu* קערה; *simmu* פצע; *baltu* שיח דוקרני; *bāṣu* חול; *šatāḫu* מוארך; *sumkīnu* רקב; *qištu* יער; *bukānu* בוכנה; *pašālu* זחל;
 *ebīḫu* חבל; *ekēpu* נצמד; *letû* בקע; *matnu* מיתר; *allānu* אלון; *buṭumtu* `בָּטְנָה`; *darāsu* דרס; *kamû* לכד.
 **Names:** `אֲנָתוּ` (*A-na-tám*; SEAL "Anat"), `לַחְמוּ`, `דּוּרוּ`, `שָׁלָה` (*Ša-la*), `כּוּדִימְשׁוּ`, `פָּרַחְשׁוּ`, `סִיפִּירוּ`, `הדִלְמוּנִי`, `בּוּלּוּחוּ`, `אֶנְסִיגַלְאַבְּזוּ`, `לוּגַל־מָרַד`, `כּוּסוּ`, `אִינְדַּגְרָה`, `מֶרְסוּ`, `צוּפָּן`; the snakes `פַּרְכּוּלָּה`, `פַּרַכּוּלָּה`, `שַׁמַּנוּ`, `שׁוּבָּדוּ`.
-**Gate bugs (3 lines):** DG3.13 `tu.en.ni.nu.ri` and SC3.29 `te-ni-in-nu-ri`: the `קסם` gate needs both spellings as licences. SC6.ii3 `השלוח`: the `לוח` gate reads `הש` as prefixes: exempt the word.
+**Gate bugs (3 lines; all fixed in the tool at the merge):** DG3.13 `tu.en.ni.nu.ri` and SC3.29 `te-ni-in-nu-ri`: the `קסם` gate needs both spellings as licences. SC6.ii3 `השלוח`: the `לוח` gate reads `הש` as prefixes: exempt the word.
 **SEAL's slips (lemma against form or its own English):** EE1.17 *yâti* for *attī*; EE2.3 *ṣertu* for *ṣerretu*; EE4.7 *kappu* "palm" in the glossary, "wing" at the line; DG3.6 *ezēbu* for *zâbu*; SC3.3 *tārītu* for *tarû*; SN3.7, 18 *ṣerru* "socket" for "snake"; SC2.18 "pinched" for *epēšu*.
 **Open:** EE1.2–4; EE1.24 (whom?); EE4.1–4; DG6.2–4 (plant or dog addressed); SC3.8–10, 22–28; SC4.1–3, 10; SC9.14–15; SN3.1–6, 10–13, 19–20.
 
@@ -224,7 +226,7 @@ English for GA11, DS14, SC3, SC4, SN3, AN12: there the reading is ours alone.
 *itû* גבול; *ṭeḫû* התקרב; *nakru* אויב, *ḫabbātu* שודד; *šeʾu* שׂעורה.
 **Names:** `אַנְתּוּ` (FH3 *AN-tám*; EE1 *A-na-tám* `אֲנָתוּ`), `אַלַּתוּ`, `נוּסְכּוּ`, `אֶסִיכִּילָה`, `נִיפּוּר`, `נִינְגַּל`, `בּוּרוּ` (a field measure).
 **One Hebrew for two lemmas, kept:** עבה (*ebû*, DG *paglu*); שדה (*ṣēru*, *eqlu*); שבר (*ḫepû*, *šebēru*); לכד (*bâru*, *kamû*); אוזן (*uznu*, *ḫasīsu*); מפתן (*askuppu*, *askuppatu*).
-**Gate bugs (10 lines; `verify` still reports them):**
+**Gate bugs (10 lines; all fixed in the tool at the merge):**
 - the `קסם` gate needs the spellings `en-ne-nu-ri` (GA3.15) and `en ni-nu-ri` (GA11.16');
 - the `השליך` gate needs `liddi` (GA4.19) and Old Assyrian `a-dí-ší`, `a-[d]í-ší` (FH2.29–31);
 - the `דודים` gate reads `מדודים` "measured" as `מ` + `דודים`: exempt the word (GA8.7);
@@ -289,7 +291,7 @@ WM6.19 *šina* "two" (its English: "tooth"); FH1.12 *āliku* for the imperative;
 *ṣertu* "teat" דד; *baṣāru* קרע; *šêtu* החמיץ; *perʾu* פרח; *zarû* זרה; *šanû* D שנה; *aplu* יורש; *dalāḫu* נדלח; *dubbubtu* תלונה; *libittu* לבנה; *temēru* טמן; *epinnu* מחרשה; *biṣṣūru* ערווה; *emūqu* כוח; *gitmālu* מושלם; *muštālu* שקול; *igitallû* `*חד־העין*`; *andurāru* דרור; *napīšu* ריח; *duppuru* הסתלק; *pūtu* מצח; *dāriš* לעד.
 **Names:** `נוּנַמְנִיר`, `נוּדִימּוּד`, `אֶנְלִיל־בַּנְדָּה`, `נַמּוּ`, `אֲנוּנִיתוּ`, `נִיסַבָּה`, `אִיגִיגִי`, `חוּרְסָנוּ`; the diseases `מַשְׁכַּדוּ`, `שׁוּחוּ`, `מֶרְחוּ` (a stye and a blight of the ear of corn); `חוּלָלוּ` (a stone), `חַשּׁוּתוּ`, `סִיכִּילּוּ` (plants); `נִירָחוּ` (a snake); `אוּתוּ`, `גִּיבִּיל`, `נִינְגִּישְׁזִידָה`, `נהר־המבחן`; `נִינְגִּירְגִּילוּ`, `נִינְמַשׁ`.
 **One Hebrew for two lemmas, kept:** העביר (*etēqu* Š, *ebēru* Š); השדה (*ṣēru*, *eqlu*, `*ikû*`); מיתר (*matnu*, *manānu*); רעה (*lemnu*, *lumnu*); מחק (*pašāṭu* in *pāšittu*, DG *pasāsu*); חולי (*murṣu*) beside חולה (*marṣu*).
-**Gate bugs (9 lines; `verify` still reports them):**
+**Gate bugs (9 lines; all fixed in the tool at the merge):**
 - `קסם` gate: licence `in-ne-nu-ri` (DS6.38) and Sumerian `nam-šub` (AN6.27);
 - `השליך` gate: licence `i-di` = *iddi* (DS7.6; SEAL's lemma is *idu*);
 - `בור` gate: licence *šitpu*, `ši-it-pi` (DS10.10);
@@ -341,7 +343,7 @@ DS10.14 *wašāru* "sink"; DS14.9 *ḫamāṭu* II for III; AN5.8 *pāru* "hymn"
 4. **Dangerous people stand in a list of demons:** the angry woman, the sleepless man, the one who wrinkles his nose, the one whom the god does not favour (DS7.16–17), beside "the tooth of mankind".
 5. **Anger is tamed with the parts of a house:** the raging bull becomes a threshold to step over (AN1); in AN2 a bridge, with the Tigris under it. At law the fight is voice against voice: "my word over your word", as rain is over the ground (AN3).
 6. **The witch's work, step by step,** and its exact reversal on her own body (AN6). A house's trouble is a brick: pull it out of the threshold, and the complaint is pulled out with it, the same verb (AN7.23–24).
-7. **AN9.12–16 stands beside Atra-ḫasīs:** *inūma ilū kīma awīlī* "when the gods were like man" (with *kīma*, as the later incipit), "I established the gods' freedom" (I 243) and the earth basket thrown down: the speaker claims the rescue of the toiling gods.
+7. **"When the gods were like man" is told in the first person** (AN9.12–16): the speaker set up the gods' freedom and made them throw down the basket. Three phrases stand side by side with Atra-ḫasīs I 1, 2 and 239 (*inūma ilū kīma awīli, andurāru, tupšikku*); who the speaker is the tablet does not say.
 8. **The oldest text already has the closing formula** (AN11, Old Akkadian), in the dual: "the two spells are not mine".
 9. **The Bible (shared motifs):** fire from heaven on "the sheep and the boys" (DS1.11–12, DS14.9–11 ↔ Job 1:16, the same pair); sowing and reaping evil (AN7.3 ↔ Job 4:8; Prov 22:8); `דרור` = *andurāru* (AN9.12 ↔ Lev 25:10) [cognate].
 10. Living water in a vessel, then sprinkling (DS1.19–20 ↔ Num 19:17–18); going in and coming out (DS10.12 ↔ Deut 28:6) [divergence]; the witch (AN6.30 ↔ Exod 22:17) [cognate]; the River that judges (AN6.43 ↔ Num 5:22).
@@ -436,53 +438,285 @@ DS10.14 *wašāru* "sink"; DS14.9 *ḫamāṭu* II for III; AN5.8 *pāru* "hymn"
   draft (`בטיוטה כתבנו`).
 - `verify` 0 on both keys; `check_bible_quotes.py` 0.
 
+### R4 (AN)
+- **Pass 0 was blind for all 232 lines** (`<DATA>/AN--blind.txt`, on disk before any annotated file, `project.md`, renderings §12.5, the English or a tool command that prints our Hebrew was opened). Limits: it was written in one go after all twelve texts had been read,
+  not saved text by text; the Sumerian-only lines AN6.13–22 and 39–43 were read as blocks; the task named the weak lines, renderings §12.2–§12.3 give words in Hebrew. **SEAL's English was not opened last:** it was printed together with the end of our Hebrew, after pass 0 and before the edits of pass 1.
+- **`>` lines changed: 34 of 232.** Pass 1 (fidelity) 32: AN1.8; AN2.12, 19; AN3.1, 4, 14; AN4.13, 15, 21; AN5.10; AN6.2, 8, 10, 11, 12, 16, 25, 29, 43, 44, 53; AN7.17; AN9.6, 7, 15; AN11.ii1', iii8'; AN12.3, 4, 5, 14, 17. Pass 2 (consistency) 0. Pass 3 (the Hebrew) 2: AN4.23, AN9.11.
+- **A source nobody had used:** SEAL's page of each text has a **vocabulary by line** (`node-<N>.md`, "Catalogue"), and it sometimes glosses words that have no line lemma. It decided AN1.8, AN3.1, six words of AN12 and SN3.20.
+- **Notable changes**
+  1. AN1.8: `ישבת לי כמו מפתן` → `*שֵׁב!* כמו מפתן`: the preterite of *wašābu* would be *tušbam*; the vocabulary has *tašābu*, SEAL "Sit down!". The text's introduction, built on "you sat", rewritten.
+  2. AN3.1: `קמתי עליך` (*tebû*, with an accusative suffix it does not take) → `*אחזתי* אותך`: the vocabulary files the line under *ṣabātu*, as if *aṣ-ba-at-ka*.
+  3. AN3.14: `שלא אמחץ את לחייך` → `איך לא מחצתי את לחייך!`: a perfect without the subjunctive *-u* is a main clause, not SEAL's purpose clause; the first draft had it so. **This overrides** Part 4's *akī lā* `שלא`.
+  4. AN4.13: `קשה אתה` → `קשה אַתְּ`: *-āti* is feminine, as decided in SC6.ii26 and GA8.8; every "your" of AN4.14, 18 is restored, but line 23 addresses a man (as on the tablet).
+  5. AN6.8: `*השליכה*` → `*מושלכים הם*`: *šu-ud-du* is a Š stative (so SEAL).
+  6. AN6.11, 12, 29: the scribe's blanks filled from the Sumerian inside `{שומרית: …}`, as 5, 28 and 30–32 already did. AN6.10, 25, 53: only the lost words stay in brackets.
+  7. AN6.16: `מה אשיב על זה?` → `*מה ירגיע אותו*?` (after SEAL; the verb is not a first person).
+  8. AN9.6: `*ישאל, ואשאל*` → `«איסאל אוּ אסאל»`: before a vowel this scribe writes *š* (*mu-uš-ta-la-at*, from the same *šâlu*; *ša-di-i*), so *i-sà-al* belongs with the sounds of 1–2.
+  9. AN9.7, 15: a line break that is not in the transliteration removed. AN9.11: `ונוֹצֵר` vocalized ("and was created").
+  10. AN12.3, 4, 5, 14, 17: `*של רצועות*`, `*מדוכתי שמחה*`, `*מושכותיכם*` (was `*אפיכם*`), `*שן* טהורה`, `*אשמות*`, from the vocabulary.
+  11. AN11.ii1': `שלחה אותי` → `שלחה אליי`: a ventive, not an accusative suffix.
+  12. Guesses now starred: AN2.12, 19; AN3.4; AN4.21; AN6.43, 44; AN11.iii8'.
+  13. **AN9.12–16 and Atra-ḫasīs, side by side:** *i-nu-ma i-lu ki-ma a-wi-li* ↔ I 1 *inūma ilū awīlum* (and the Assyrian *enūma ilū kī amēli*); *an-du-ra-ar i-li as-ku-un* ↔ I 239 (Lambert and Millard 243) *andurā[ra ašku]n*; *tu-up-ši-ka-am ú-ša-ad-di* ↔ I 2 *izbilū šupšikka*. **The claim holds for these three contacts.**
+      Removed: "the speaker claims to be the liberator of I 243", "he was there" (so also Part 4's key finding 7). AN9.16 *-u* may also be a subjunctive ("when I heap up").
+  14. Notes, headings and intros cut to what the lines carry: AN3 (mockery), AN4.16, AN6.4, AN7 ("where evil enters"), AN8 ("fills himself with power"), AN10.2 (the stench is SEAL's), the clean intro. The nine `בטיוטה` are gone.
+- **AN6, the border and the witch's words:** every `{שומרית: …}` checked; `כשפים`, `ריר`, `רוק`, `מכשפה`, `שבכה` as renderings §2.
+- **Open points:** AN2.7, 10, 18–24; AN3.1, 4, 9 (*bu-lu* as written; the feminine *ḫabrat* stands with masculine nouns in 9 and 11); AN4.15, 21–23, 25; AN5.8–9 (insults or materials: GA8.2 has the same pair), 10–12; AN6.31 (the Sumerian end), 36–37; AN7.5–8; AN8.4–5; AN9.3 (`זרוע`), 5–6; AN10.1 (*ṣītu* or *ṣētu*, as in DS2.6);
+  AN11.ii3'–iii8'; AN12 whole.
+
+### R4 (the consistency reading of the whole)
+- **What was read:** `lexmap` over all the keys, `formulas`, my own comparison of identical transliterations (`verify` reports none), the Hebrew of all 1,630 lines alone, the twelve clean intros, all the headings and sub-headings, every note of GA and DS. This part was not blind. The notes of the other ten files were searched, not read again.
+- **`>` lines changed outside AN: 18** (DS 15, BR 1, SC 1, SN 1). Pass 1: SN3.20. Pass 2: SC6.ii4. Pass 3: BR2.4; DS1.21, 28, 29; DS2.19, 24, 25; DS3.14; DS4.10', 12'; DS5.17; DS6.8; DS7.12; DS12.16, 25; DS14.20.
+- **Notable changes**
+  1. **`סִיכַּתּוּ` is always vocalized now** (`נפלה סיכתו` reads "his pin fell"), also in the heading, sub-heading and footnotes; so are `נִיטוּ`, `שַׁשַּׁטוּ`, `שַׁוִינוּ`, `שַׁגְבָּנוּ`, `מֶרְחוּ` ("they smeared"). They should join the ★ names.
+  2. The gods of DS6.8, DS7.12 and AN4.23 vocalized at their first occurrence: the corrected gate allows it.
+  3. SC6.ii4 `עקרב עקץ` → `עקרב עקץ אותו`, as SC7.9' (the same signs, *iz-qú-[sú]*).
+  4. SN3.20 `*כֵּפַי*` ("my rocks") → `*חבל־הקפיצה שלי*`: *ke-pi-ia* is *keppû* in SEAL's vocabulary, and Gilgameš has the same Hebrew; line 18 has "like a rope".
+  5. BR2.4 `בָּנוּ` vocalized ("his son", before "offspring").
+  6. LM1.16 (dust and the mouth) has its tagged parallel (Lam 3:29).
+  7. **Working history removed:** no `בטיוטה` is left in any file; the other reading stays as "also possible".
+  8. GA11's introduction said "from GA8 we know that the vat can be the belly", against GA8's own note: corrected. The clean intro of GA ran GA8 and GA11 into one story: separated.
+  9. Words in notes that read as others: `הַמְעַבֵּר`, `לְעַבֵּר`, `אִמְרוּ`, `חַיֵּה`; `עושה רוח` ("shows off", GA8).
+  10. The reserved `אלוהיו` / `אלוהיה` replaced by `אֵלוֹ` / "her lord Šakkan" (BR5.18, LM3.18, DS5, the clean intro of BR).
+  11. **One style:** `מילה` in every file (was `מלה` in most), `שומרית` (was `סומרית` in GA and WM); the six texts without English say so in the same words in the sub-headings and the clean intros; DS14 has its period.
+  12. Clean intros cut to the lines: BR ("when a woman sat down to give birth"), EE ("ancient gods"; EE3.17' is a wish, `אֵל הבית ישוב`), DS (only three copies say the list twice; DS5 has no list), GA, SN.
+- **The formulas** agree in every copy; each difference has its difference in the source (`ואצווה` only with *luwaʾʾer*; the vessels "of gold" with or without *ša*; `נוסח [ליולדת]` for *ālittum*; `אימה היא` *pulḫat* / `נוראה היא` *palḫat*; "I threw" / "I took").
+- **One lemma with several Hebrews, by sense, not yet recorded:** *redû* `רדף` / `מלוות` / `נהג` (AN9.8); *kannu* I `כַּן`, II `רצועה`; *nagāšu* `הלך אל`, Gtn `הולכים והולכים`; *ṣītu* `מוצא` (AN10) / `*חום־השמש*` (DS2). **One Hebrew for two lemmas:** `נאה` (*damqu*, *banû*); `הראש` (*qaqqadu*, *rēšu*); `מוצא` (*mūṣû*, *ṣītu*); `ללכת אל` (*nagāšu*, *âru*); `מורם` (*tarû*, *dīku*).
+- **Left for the lead (they reach other corpora):** *ernittu* `ניצחון` here, `משאלה` in Gilgameš; *qimmatu* `תלתלים` / `צמרת`; *šērtu* `אשמה` (also `עונש`); *bāštu* `גאווה`; *ṣerretu* `רסן` / the hymns' `אפסר`.
+- **For the coordinator:** merge into §12.5 the ★ names of point 1, and the words changed in AN (*akī lā* `איך לא`; *ṣabātu* at AN3.1; *kannu* II, *appatu*, *urṣu*, *keppû*, *šērtu*). `verify` prints no "same transliteration, different Hebrew" line for this project; my own comparison found SC6.ii4, so the report seems not to be passed on. No other tool bug.
+- `verify all` 0; `check_bible_quotes.py` 0 on all the project's files.
+
 ## Parallels index
 Generated by `../build_parallels_index.py` from the **הקבלה** bullets of the annotated files; merged by Bible verse into `../parallels-index.md`. Do not edit the tables by hand.
 
 ### Parallels index (BR)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| BR1.2 | _ib-ba-ni_ _e-ṣé-em-tum_ | נבנתה עצם, | `כַּעֲצָמִים בְּבֶטֶן הַמְּלֵאָה` (קהלת יא:ה) | cognate | גם שם העצם היא מה שנוצר בנסתר. |
+| BR1.2 | _ib-ba-ni_ _e-ṣé-em-tum_ | נבנתה עצם, | `וַיִּבֶן יְהוָה אֱלֹהִים אֶת הַצֵּלָע` (בראשית ב:כב) | cognate | *banû* ↔ : אותו שורש, על עצם ועל גוף. |
+| BR1.3 | _i-na_ _ši-i-ir_ [_še_₂₀]_-er-ḫa-nìm_ | בבשר הגידים | `עוֹר וּבָשָׂר תַּלְבִּישֵׁנִי; וּבַעֲצָמוֹת וְגִידִים תְּשֹׂכְכֵנִי` (איוב י:יא) | cognate | עצם, בשר וגיד בשני הטקסטים, על היווצרות הילד בבטן; מוטיב משותף. |
+| BR1.5 | _i-na_ _me-e_ _ayabba_(A.AB.BA) _ša-am-ru-tim_ | במי אַיַּבָּה הסוערים, | `וַיָּסֶךְ בִּדְלָתַיִם יָם; בְּגִיחוֹ מֵרֶחֶם יֵצֵא` (איוב לח:ח) | equivalent | שם הים עצמו יוצא מרחם; כאן הרחם הוא ים. בשני הטקסטים גם דלתות ובריח (`וָאָשִׂים בְּרִיחַ וּדְלָתָיִם`, איוב לח:י; כאן 23–24). |
+| BR1.8 | _a-šar_ _ṣe-eḫ-ru-um_ _ku-us-sà-a_ _i-da-a-šu_ | מקום אשר הקטן – אסורות ידיו, | `יָדֶךָ לֹא אֲסֻרוֹת` (שמואל ב ג:לד) | equivalent | אותו ביטוי, בשלילה, על גיבור מת. |
+| BR1.10 | _i-in_ _ša-am-ši-im_ | עין השֶׁמֶשׁ, | `כְּעֹלְלִים לֹא רָאוּ אוֹר` (איוב ג:טז) | equivalent |  |
+| BR1.10 | _i-in_ _ša-am-ši-im_ | עין השֶׁמֶשׁ, | `גַּם חֹשֶׁךְ לֹא יַחְשִׁיךְ מִמֶּךָּ` (תהלים קלט:יב) | divergence | שם אין מקום שהאל אינו רואה בו; כאן השמש אינה מגיעה, ואל אחר רואה (שורה 11). |
+| BR1.11 | _i-mu-ur-šu-ú-ma_ {d}_Asar-lú-ḫi_ _ma-ri_ {d}_En-ki_ | ראה אותו אֲסַלּוּחִי, בן אֶנְקִי, | `לֹא נִכְחַד עָצְמִי מִמֶּךָּ: אֲשֶׁר עֻשֵּׂיתִי בַסֵּתֶר` (תהלים קלט:טו) | equivalent | העצם הנוצרת בסתר והאל הרואה אותה. מוטיב משותף; אין כאן תלות. |
+| BR1.12 | _ip-ṭù-ur_ _ma-ak-sí-i-šu_ | פטר את מוסרותיו | `וּמוֹסְרוֹתֵיהֶם יְנַתֵּק` (תהלים קז:יד) | equivalent | שם באסירים היוצאים מחושך. |
+| BR1.14 | _ṭù-ú-da-am_ _iš-ku-un-šum_ | נתיב שׂם לו, | `הַנּוֹתֵן בַּיָּם דָּרֶךְ וּבְמַיִם עַזִּים נְתִיבָה` (ישעיהו מג:טז) | equivalent | דרך ונתיב בתוך מים סוערים, במעשה של אל. שם לעם, כאן לתינוק. |
+| BR1.24 | _[ru-um]-ma-a_ _da-la-t[u-(x)]_ | רפויות הדלתות. | `כִּי לֹא סָגַר דַּלְתֵי בִטְנִי` (איוב ג:י) | equivalent | דלתות על הרחם גם בפי איוב. |
+| BR1.27 | _šu-ṣí_ _ra-ma-an-ka_ | הוצא את עצמך!" | `כִּי אַתָּה גֹחִי מִבָּטֶן` (תהלים כב:י) | divergence | שם האל מוציא; כאן האל רק פתח, והילד מוציא את עצמו. |
+| BR2.8 | _a-ša-ar_ ⌈_še_₂₀-_er_-_ru_⌉-_um_ | מקום אשר העולל – | `כְּעֹלְלִים לֹא רָאוּ אוֹר` (איוב ג:טז) | equivalent | עם שורה 10: עוללים שלא ראו אור, שם מתים, כאן בדרך החוצה. |
+| BR3.4 | _a-ša-ar_ _ma-am-ma-an_ _la_ <_i_>_-du-_[_ú_] | מקום אשר איש אינו יודע, | `נָתִיב לֹא יְדָעוֹ עָיִט` (איוב כח:ז) | equivalent | מקום נסתר ונתיב; שם אל מה שחבוי בעומק ההר. |
+| BR4.9 | _[a-n]a_ _ar-ḫi-ia-mi_ _la-a_ _pe-ti-i-tim_ | "על פרתי שלא נפתחה, | `כָל פֶּטֶר רֶחֶם` (שמות יג:יב) | equivalent | הלידה הראשונה היא "פתיחה" גם בעברית, מן השורש `פטר`; כאן *petû* [cognate `פתח`]. |
+| BR4.11 | _[ma-na]-am-mi_ _lu-u[š-pu-ur]_ | את מי [אשלח] | `אֶת מִי אֶשְׁלַח וּמִי יֵלֶךְ לָנוּ` (ישעיהו ו:ח) | equivalent | שאלת אל המחפש שליח, מילה במילה. שם עונה אדם; כאן השליחות היא למיילדות השמימיות. |
+| BR4.18 | _li-im-qú-ta-am_ _qá-aq-qá-ar-[šu]m_ | ייפול אל הקרקע!" | `יְשׁוּעֹת בַּל נַעֲשֶׂה אֶרֶץ וּבַל יִפְּלוּ יֹשְׁבֵי תֵבֵל` (ישעיהו כו:יח) | equivalent | "ליפול" במובן להיוולד, אחרי הרה שיולדת רוח. |
+| BR6.5 | [_l_]_i-ti_ _i-qá-da_{?}_-da_{?} | פרתי קָדָה, | `תִּכְרַעְנָה יַלְדֵיהֶן תְּפַלַּחְנָה` (איוב לט:ג) | equivalent | חיות כורעות ללדת. |
+| BR8.8 | ⌈ma-še⌉-ma-ta še-em im-mi-in-si ‖ _ki-ma_ _e-le-ep_ _ri-qí_ _ri-qí_ _ma-li-a-at_ | כמו ספינת בשמים, בשמים מלאה היא; | `הָיְתָה כָּאֳנִיּוֹת סוֹחֵר; מִמֶּרְחָק תָּבִיא לַחְמָהּ` (משלי לא:יד) | equivalent | אישה כאוניית סוחר עמוסה. מוטיב משותף; שם המשא הוא לחם הבית, כאן הילד. |
+| BR8.11 | ma-gu-ug-za-gi-na gu-ug-za-gi-na im-mi-i[n-si] ‖ _ki-ma_ _e-le-ep_ _sa-am-tim_ _ù_ _uq-ni-im_ _sa-am-t_[_a-am_ _ù_ _uq-na-am_ _ma-li-a-at_] | כמו ספינת אודם וספיר, אודם [וספיר מלאה היא]; | `אֹדֶם פִּטְדָה וּבָרֶקֶת` (שמות כח:יז) | equivalent | אותן אבנים; *uqnû* היא לפיס לזולי, הספיר של המקרא. |
+| BR8.13 | ma kar za-la-na kar-ta ba-an-ta-ge₄ ‖ _a-na_ _ka-ar_ _ta-ši-la-tim_ _i-te-i-_i[_l_] | אל נמל החגיגות נקשרה. | `וַיַּנְחֵם אֶל מְחוֹז חֶפְצָם` (תהלים קז:ל) | equivalent | סוף טוב של סערה בים, אל החוף הרצוי. |
+| BR8.36 | [tukum-bi ni]n?-ta x tukul-a-ni igi [mu-u]n-ši-in-bar ‖ [_šum-ma_] ⌈_ma_⌉_-ar_ _a-na_ _ka-ki_ _šu-a-ši_ [_ip-pa_]_-_⌈_li-su_⌉ | [אם] בן הוא – אל הנשק שלו הסתכלו; | `וּרְאִיתֶן עַל הָאָבְנָיִם: אִם בֵּן הוּא וַהֲמִתֶּן אֹתוֹ וְאִם בַּת הִוא וָחָיָה` (שמות א:טז) | equivalent | אותו מעמד ואותו משפט כפול: מסתכלים ברגע הלידה, "אם בן … אם בת". שם ההבחנה גוזרת מוות או חיים; כאן היא רק הבחנה. |
 
 ### Parallels index (BB)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| BB1.4 | _lu-ú_ _ta-ta-mar_ {d}UTU _nu-r_[_a-am_?] | אכן ראית את השֶׁמֶשׁ, האור. | `לָמָּה יִתֵּן לְעָמֵל אוֹר` (איוב ג:כ) | equivalent | שם מי שיצא מן הבטן אל האור שואל "למה"; כאן שואלים אותו "למה", והאור הוא טובה. |
+| BB1.10 | _ta-ad-da-li-ip_ _mu-še-ni-iq-ta-am_ | הדרת שינה מן המינקת. | `וַתִּדַּד שְׁנָתִי מֵעֵינָי` (בראשית לא:מ) | equivalent |  |
+| BB1.12 | _ú-ul_ _i-ṣa-al-la-al_ | אינו ישן, | `הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל` (תהלים קכא:ד) | divergence | שם אי־השינה של האל היא שמירה; כאן היא תקלה, והאל זקוק לשנתו. |
+| BB1.15 | [_m_]_a-an-na-am_ _lu-uš-pu-ur_ | את מי אשלח | `אֶת מִי אֶשְׁלַח וּמִי יֵלֶךְ לָנוּ` (ישעיהו ו:ח) | equivalent | שאלת המשלח, מילה במילה. |
+| BB1.18 | _a-na_ _ma-aṣ-ṣa-ra-tim_ | לנצירות: | `רֹאשׁ הָאַשְׁמֹרֶת הַתִּיכוֹנָה` (שופטים ז:יט) | equivalent | לילה של שלוש משמרות. |
+| BB1.25 | _a-li-ik_ _warki_(EGIR) _alpī_(GUD.ḪÁ) _ši-it-ta-šu_ | ההולך אחרי השוורים את שנתו | `מְתוּקָה שְׁנַת הָעֹבֵד` (קהלת ה:יא) | equivalent | שנתו הטובה של מי שעמל כל היום. |
+| BB3.5 | _ì-lí_ _bi-tim_ _te-ed-ki_ _ku-sa-ri-_[_k_]_u-u_[_m_] _i-gi-il-_TIM | את אֵל הבית הערת, הכּוּסָרִיכּוּ הקיץ: | `אוּלַי יָשֵׁן הוּא וְיִקָץ` (מלכים א יח:כז) | equivalent | אל ישן שקול גדול מקיץ אותו; שם לעג, כאן תלונה של ממש. |
+| BB3.11 | _li-im-qù-ta-šum_ _ši-tum_ | תיפול עליו שינה! | `וְתַרְדֵּמָה נָפְלָה עַל אַבְרָם` (בראשית טו:יב); `וַיַּפֵּל יְהוָה אֱלֹהִים תַּרְדֵּמָה עַל הָאָדָם` (בראשית ב:כא) | equivalent | השינה "נופלת" על הישן באותו ציור. |
+| BB3.11 | _li-im-qù-ta-šum_ _ši-tum_ | תיפול עליו שינה! | `כְּגִבּוֹר מִתְרוֹנֵן מִיָּיִן` (תהלים עח:סה) | equivalent | שנת היין. |
+| BB4.15 | [_l_]_u-ub-bu-ša-at_ _ša-li-ta-am_ | לבוש שִׁלְיָה – | `וּבְשִׁלְיָתָהּ הַיּוֹצֵת מִבֵּין רַגְלֶיהָ` (דברים כח:נז) | cognate | אותה מילה. |
+| BB4.15 | [_l_]_u-ub-bu-ša-at_ _ša-li-ta-am_ | לבוש שִׁלְיָה – | `בְּשׂוּמִי עָנָן לְבֻשׁוֹ; וַעֲרָפֶל חֲתֻלָּתוֹ` (איוב לח:ט) | equivalent | לבוש ליוצא מרחם, שם לים. |
 
 ### Parallels index (LM)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| LM1.7 | _i-ḫa-lu-up_ _ṣé-ra-am_ | חומקת דרך הצִיר; | `כִּי עָלָה מָוֶת בְּחַלּוֹנֵינוּ … לְהַכְרִית עוֹלָל מִחוּץ` (ירמיהו ט:כ) | equivalent | המוות נכנס אל הבית שלא דרך הדלת, ולוקח עוללים. |
+| LM1.16 | _ep-ra-am_ _pí-ki_ | בעפר – את פיך, | `יִתֵּן בֶּעָפָר פִּיהוּ` (איכה ג:כט) | equivalent | פה בעפר; שם האדם עושה זאת בעצמו, כאן ממלאים בעפר את פיה של למשתו (19). |
+| LM2.4 | _ú-ul_ _ša-ab-sà-at_ _ú-ka-ap-pa-ar_ _š[e]-er-ra-am_ | לא מיילדת היא – ומקנחת את העולל, | `וּבְמַיִם לֹא רֻחַצְתְּ לְמִשְׁעִי` (יחזקאל טז:ד) | equivalent | מעשי המיילדת בתינוק שזה עתה נולד: חיתוך הטבור, הרחצה. |
+| LM2.5 | _wa-ra-aḫ_ _e-ri-a-tim_ _im-ta-na-an-nu_ | את ירח ההרות היא מונה ומונה, | `תִּסְפֹּר יְרָחִים תְּמַלֶּאנָה; וְיָדַעְתָּ עֵת לִדְתָּנָה` (איוב לט:ב) | equivalent | ספירת ירחי ההריון; שם האל יודע ואיש אחר אינו יודע, כאן האויבת סופרת ומחכה. *warḫu* ו*manû* |
+| LM2.5 | _wa-ra-aḫ_ _e-ri-a-tim_ _im-ta-na-an-nu_ | את ירח ההרות היא מונה ומונה, | `תִּסְפֹּר יְרָחִים תְּמַלֶּאנָה; וְיָדַעְתָּ עֵת לִדְתָּנָה` (איוב לט:ב) | cognate | `ירח`, `מנה`. |
+| LM3.12 | _ša-ma-e_ : _i-pu-ṣa-ší_ | השמים ריסק אותה | `אֵיךְ נָפַלְתָּ מִשָּׁמַיִם הֵילֵל בֶּן שָׁחַר; נִגְדַּעְתָּ לָאָרֶץ` (ישעיהו יד:יב) | equivalent | יצור שמימי מושלך מן השמים אל הארץ בשל מה שחשב. מוטיב משותף. |
+| LM4.14 | _na-pu-ṣú-um_ _tù-na-pí-_/_iṣ_ | נַפֵּץ ניפצה, | `שֶׁיֹּאחֵז וְנִפֵּץ אֶת עֹלָלַיִךְ אֶל הַסָּלַע` (תהלים קלז:ט) | cognate | אותו פועל, על קטנים. שם כובשים, כאן למשתו. |
+| LM5.7 | _[...as-ku]-pa-ti_ _ma-za-[zu-ša_ _]_ | […] מפתנים מעמדה; | `לַפֶּתַח חַטָּאת רֹבֵץ` (בראשית ד:ז) | equivalent | רובץ בפתח; כאן שתי השורות יחד, מקום רביצה (5) ומפתן. |
+| LM6.13 | _ú-ul_ _i-ip-te_ _[ḫ]a-wi-[i_?_-ru-u]m_ | לא פתח חתן | `וַתֵּבְךְּ עַל בְּתוּלֶיהָ עַל הֶהָרִים` (שופטים יא:לח) | equivalent | נערה שמתה לפני נישואיה, ובנות גילה הזוכרות אותה בכל שנה. מוטיב משותף. |
+| LM6.20 | _še_₂₀_-e-er-ra-a[m]_ | עולל. | `הָבָה לִּי בָנִים וְאִם אַיִן מֵתָה אָנֹכִי` (בראשית ל:א) | equivalent |  |
 
 ### Parallels index (EE)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| EE1.7 | _bé-tám_ : _ša-gi_₄_-ma-am_ : _tí-li-šu_ | את הבית ההומה לתל | `וַיְשִׂימֶהָ תֵּל עוֹלָם שְׁמָמָה` (יהושע ח:כח) | cognate | "לשׂום לתל", אותו שם ואותו ציור; שם עיר, כאן בית אחד. |
+| EE1.17 | _la-mu-tum_ : _a-tí_ : _ší-ip-tum_ | רעה את! הקסם | `אַל תִּלְחַם אֶת לֶחֶם רַע עָיִן` (משלי כג:ו) | equivalent | שם אדם צר עין; כאן העין עצמה היא הרעה. "עין הרע" של העברית המאוחרת קרובה יותר. |
+| EE3.13' | _i-ta-ṣi_ _ì-lí_ _bi-tim_ | יצא אֵל הבית. | `וַיֵּצֵא כְּבוֹד יְהוָה מֵעַל מִפְתַּן הַבָּיִת` (יחזקאל י:יח) | equivalent | אל היוצא מביתו כשהוא נפגע; שם מקדש של עם, כאן פינה בבית. |
+| EE4.9 | _i-ši-i-ma_ _i-ni-ka_ | שא את עיניך: | `שָׂא נָא עֵינֶיךָ וּרְאֵה` (בראשית יג:יד) | cognate | אותו צירוף, אותו פועל, אותה מילה לעין. |
+| EE4.12 | ⌈_ú_?⌉-[_u_]_l_? _im-ta-ag-ga-ra_ | אינם מסכימים זה עם זה: | `הִנֵּה מַה טּוֹב וּמַה נָּעִים שֶׁבֶת אַחִים גַּם יָחַד` (תהלים קלג:א) | divergence | אותו מראה, אחים יושבים יחד; כאן העין כבר עברה ביניהם. |
+| EE4.20 | IGI _li-tu-ur_ _a-na_ _be-lí-_[_ša_] | העין תשוב אל בעליה! | `יָשׁוּב עֲמָלוֹ בְרֹאשׁוֹ` (תהלים ז:יז) | equivalent | הרע שב אל בעליו. |
 
 ### Parallels index (DG)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| DG2.4 | _as-ku-pa-tum_ _na-ar-ba-ṣu-šu_ | המפתן – מקום רביצתו. | `לַפֶּתַח חַטָּאת רֹבֵץ` (בראשית ד:ז) | equivalent | הרובץ בפתח, מוכן; השורש `רבץ` |
+| DG2.4 | _as-ku-pa-tum_ _na-ar-ba-ṣu-šu_ | המפתן – מקום רביצתו. | `לַפֶּתַח חַטָּאת רֹבֵץ` (בראשית ד:ז) | cognate | בשני הטקסטים, כאן על כלב. |
+| DG4.11 | _at-la-ak_ ⌈ḪUL?⌉ x [...] x x-ú | לך לך, *רע* … […] … | `לֶךְ לְךָ מֵאַרְצְךָ` (בראשית יב:א) | equivalent | גם ה־Gt של *alāku* וגם "לך לך" מציינים הליכה מכאן והלאה; כאן בגירוש. |
+| DG6.14 | [x ]x _i-na_ _ru-qí_ _ta-ra-ba-ak-ma_ | […] … בקלחת תרתיח, | `מֻרְבֶּכֶת תְּבִיאֶנָּה` (ויקרא ו:יד) | cognate | אותו שורש, `רבך`, על תערובת בשמן. |
 
 ### Parallels index (SC)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| SC2.17' | [_i-na_ _ṭī_]_dim_([I]M) _ša_ _qá-ti-ia_ | בטיט של ידיי | `זְכָר נָא כִּי כַחֹמֶר עֲשִׂיתָנִי` (איוב י:ט) | equivalent | יצור מטיט, מעשה ידיים; שם היצור מדבר אל יוצרו, כאן היוצר אל יצירו. |
+| SC3.7 | _ni-im-mé-li-la-aš-šu_ _i-na_ _qá-ti-ni_ | נשׂחק בו בידינו! | `הַתְשַׂחֶק בּוֹ כַּצִּפּוֹר` (איוב מ:כט) | equivalent | משחק ביד ביצור שאי אפשר ללכדו. |
+| SC3.7 | _ni-im-mé-li-la-aš-šu_ _i-na_ _qá-ti-ni_ | נשׂחק בו בידינו! | `וְשִׁעֲשַׁע יוֹנֵק עַל חֻר פָּתֶן` (ישעיהו יא:ח) | equivalent | ארסי שנעשה צעצוע. |
+| SC4.13 | _ú-qá-a_ _e-eṭ-lam_ _ša_ _il-šu_ | מקווה הוא לעלם אשר אֵלוֹ | `לִי קִוּוּ רְשָׁעִים לְאַבְּדֵנִי` (תהלים קיט:צה) | cognate | אותו פועל, של אורב הממתין לקורבנו. |
+| SC10.9 | _im-ta_ _i-šu_ _i-na_ _na-al-ba-ni_ | חֵמָה יש לו במַלְבֵּן. | `חֲמַת תַּנִּינִם יֵינָם` (דברים לב:לג) | cognate | *imtu* ו`חמה`, ארס. |
 
 ### Parallels index (SN)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| SN1.13 | _šu-ba-dam_ _ṣerri_(MUŠ) _la_ _ši-ip-tim_ | את שׁוּבָּדוּ, נחש אשר אין לו קסם, | `נְחָשִׁים צִפְעֹנִים אֲשֶׁר אֵין לָהֶם לָחַשׁ` (ירמיהו ח:יז); `אֲשֶׁר לֹא יִשְׁמַע לְקוֹל מְלַחֲשִׁים` (תהלים נח:ו) | equivalent | אותו צירוף ממש: נחש שאין נגדו לחש. גם . |
+| SN2.1 | _[í]d-⌈ug⌉-lá-at_! _ú-li-is-sú_ | חִדֶּקֶל ילדה אותו, | `וְשֵׁם הַנָּהָר הַשְּׁלִישִׁי חִדֶּקֶל` (בראשית ב:יד) | cognate | אותו שם. |
+| SN2.2 | {íd}_Ù-la-a_ _ú-ra-ab-bi-i-šu_ | אוּלַי גידלה אותו; | `וַאֲנִי הָיִיתִי עַל אוּבַל אוּלָי` (דניאל ח:ב) | cognate | אותו נהר, בעילם. |
+| SN2.7 | _[_(x)] _⌈_x_⌉_ BÍL _ša_ AN _pí-ta-aš-šu-lam_ _id-di-iš-š[um]_ | … … של השמים, את הזחילה נתן לו. | `עַל גְּחֹנְךָ תֵלֵךְ` (בראשית ג:יד) | divergence | גם שם אל נותן לנחש את הזחילה; שם כקללה, כאן כמתנה. |
 
 ### Parallels index (WM)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| WM1.1 | _am-ḫa-aṣ-ka_ | מחצתיך | — | cognate | *maḫāṣu* `מחץ`. |
+| WM1.8 | _a-na_ _na-ḫi-ri-im_ _ša_ _ap-pí-im_ | אל נחיר האף. | — | cognate | *naḫīru* `נחיר`, *appu* `אף`. |
+| WM1.10 | _ti-bu-ti_ _er-bi-im_ | קימת הארבה | `וְרוּחַ הַקָּדִים נָשָׂא אֶת הָאַרְבֶּה` (שמות י:יג) | cognate | *erbû* `ארבה`; השווה , שם רוח הקדים נושאת אותו; כאן הזבוב הוא שיקום כמוהו. |
+| WM2.5 | _bīt(É)_ _E-sikil-la_ _as-ku-pa-as-sú_ _bu-ra-šu_ | בית אֶסִיכִּילָה – מפתנו ברוש, | — | cognate | *burāšu* `ברוש`. |
+| WM2.7 | _ši-ir_ _bītum(É)_ _šu-ú-ur_ _as-ku-pu_ | *בשר* הוא הבית, *פר* הוא המפתן. | — | cognate | *šūru* ↔ `שור`; כאן `פר`, כי `שור` הוא *alpu*. |
+| WM2.8 | _nam-ma-áš-ti_ _šu_!_-ṣi-i_ _ra-ma-_⌈_an_⌉_-ki_ | רומשת, הוציאי את עצמך! | `נֶפֶשׁ הַחַיָּה הָרֹמֶשֶׂת` (בראשית א:כא) | equivalent | שתי הלשונות קוראות לכל מה שזוחל ונע בשם אחד, בנקבה. |
+| WM2.11 | _i-na_ _pî_(KA) _ḫu-ur-ri-i-⌈ki⌉_ | בפי חורךְ | — | cognate | *ḫurru* `חור`. |
+| WM3.9 | _i-nu-ma_ {d}_Gu-la_ _il-li-ku_ _mu-tu-tam_ _kal-bu_ _il-li-ku_ _wa-ar-ki-i-ša_ | כאשר הלכה גּוּלָה *בגבריות*, הכלבים הלכו אחריה, | — | cognate | *mutu* ↔ `מתים` (אנשים). |
+| WM4.1 | {d}_A-nu_ _ir-ḫi-a-am_ _ša-me-e_ _ša-mu-ú_ _er-ṣe-tam_ _ul-d_[_u-n_]_im_ | אָנוּ עיבר את השמים, השמים את הארץ ילדו; | — | cognate | *walādu* `ילד`. |
+| WM4.2 | _er-ṣe-tum_ _ú-li-id_ _bu-ša-am_ _bu-šum_ _ú-li-id_ _lu-ḫu-ma-a-am_ | הארץ ילדה באושה, הבאושה ילדה טין, | `בָאְשׁוֹ` (יואל ב:כ) | cognate | *buʾšu* ↔ . |
+| WM4.3 | _lu-ḫu-mu-um_ _ú-li-id_ _zu_!_-ba_! _zu_!_-u_[_b_]_-bu_ _ú-li-id_ _tu-ul-tam_ | הטין ילד זבוב, הזבוב ילד תולעת, | `וַיָּרֻם תּוֹלָעִים וַיִּבְאַשׁ` (שמות טז:כ) | cognate | *zubbu* `זבוב`, *tūltu* `תולעת`. הרקב, הבאושה והתולעת באים יחד גם ב |
+| WM4.3 | _lu-ḫu-mu-um_ _ú-li-id_ _zu_!_-ba_! _zu_!_-u_[_b_]_-bu_ _ú-li-id_ _tu-ul-tam_ | הטין ילד זבוב, הזבוב ילד תולעת, | `וַיָּרֻם תּוֹלָעִים וַיִּבְאַשׁ` (שמות טז:כ) | equivalent | שם במן שהותירו עד הבוקר. |
+| WM4.4 | _tu-ul-tum_ _mārat_(DUMU!.SAL!) {d}_Gu-la_ _lu-ul-lu-um-tam_ _lu-ub-bu-ša-at_ _da-mi_ _ḫa-ab-ra-at_ | התולעת, בת גּוּלָה, *בגד־דרך* לבושה, *סמיכת דם*, | `לָבַשׁ בְּשָׂרִי רִמָּה` (איוב ז:ה) | equivalent | שם הבשר לובש תולעים, כאן התולעת היא הלבושה. |
+| WM4.6 | _id-⌈di_ _ši-ip-tam_ {d}_Da-mu_ _ù_ {d}_Gu-la⌉_ _ú-ni-ra_ ⌈_tu-ul-tam_⌉ [_e_?-_bi_?]_-_⌈_tam_?⌉/ _iṭ-bu-uḫ-šu-⌈nu-ti⌉_ _a-na_ _ṣ_[_e_?]_-eḫ_?!_-r_[_i_?-_im_?] | השליך קסם דָּמוּ וגּוּלָה, קטלו את התולעת [העבה]; טבח אותם עבור הקטן. | — | cognate | *ṭabāḫu* `טבח`. |
+| WM4.7 | _ip-te_ _pí-i-šu_ _iṣ-ṣa-bat_ _tu-la-a-am_ _iš-ši-i-ma_ _i-ni-šu_ _i-_[_ni_?_-iq_?] | פתח את פיו, אחז בשד, נשא את עיניו, [ינק]. | — | cognate | *enēqu* `ינק`. |
+| WM5.1 | _tu-ul-tum_ _la_ _t_[_a-ka-li_] | תולעת, לא [תאכלי] | — | cognate | *akālu* `אכל`. |
+| WM5.2 | _níg-gal-la_ ⌈_ša_ _ṣur_⌉-[_ri-im_] | את מגל הצור! | — | cognate | אולי *ṣurru* ↔ `צור`, אבן שמחתכים בה. |
+| WM5.3 | _t_[_e_]-_l_[_i_] ⌈_a-na_ _ša-di_⌉_-i_ | תעלי אל ההר! | — | cognate | *elû* `עלה`. |
+| WM5.5 | _i-ti-li_ _li-ṣa-li-lu_-⌈_ni-ik_⌉_-ki_ | שכבי, יְיַשְּׁנוּךְ | `וַתְּיַשְּׁנֵהוּ` (שופטים טז:יט) | equivalent |  |
+| WM5.8 | _i-ba-lu-ṭa-am-ma_ | יחיה – | `יִחְיוּ מֵתֶיךָ נְבֵלָתִי יְקוּמוּן` (ישעיהו כו:יט) | divergence | שם הבטחה, כאן דבר שלא יקרה, ולכן הוא מידה לזמן שאין לו סוף. |
+| WM5.15 | _a-na-ku_ _ri-mu_ | אני ראם | — | cognate | *rīmu* `ראם`. |
+| WM6.19 | ÉN!(MIN+AN) KAL KÙ.GI _ši-na_ _i-ṭe-en-ni-a-am_ _mu-ši_ _ù_ _ur-ri-im_ | קסם. *יקר* זהב. את השן טוחנת היא לילה ויום. | — | cognate | *ṭênu* `טחן` |
+| WM6.19 | ÉN!(MIN+AN) KAL KÙ.GI _ši-na_ _i-ṭe-en-ni-a-am_ _mu-ši_ _ù_ _ur-ri-im_ | קסם. *יקר* זהב. את השן טוחנת היא לילה ויום. | `וּבָטְלוּ הַטֹּחֲנוֹת כִּי מִעֵטוּ` (קהלת יב:ג) | equivalent | שם הטוחנות, לפי הפירוש המקובל, הן השיניים. |
+| WM6.22 | _murram_(ŠIM.ŠEŠ) _i-na_ _mu-úḫ-ḫi_ _ši-in-ni_ _ša_ _t_[_u_]-⌈_ul-tum_⌉ [x x x x x] | מור על פני השן של התולעת […] | — | cognate | *murru* `מור`, *šinnu* `שן`. |
 
 ### Parallels index (GA)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| GA1.iii3 | B: _li-ib-bi_ {d}_Sîn_(EN.ZU) _iṣ_-[_ṣa-ba-at_] ‖ A: _li-ib-bi_ ⌈{d}_Šamaš_(UTU) _na-si_⌉-_ḫi_-⌈_šu_⌉ _iṣ-ṣa-ba-a_[_t_] | את לב סִין אחז, | — | cognate | *libbu* `לב`. המילה האכדית היא גם הלב וגם פנים הגוף, ולכן "לב" כאן הוא גם הבטן. |
+| GA1.iii5 | B: _li-ib-bi_ _er-ṣe-tim_ _qé_-⌈_bi_⌉-_i_[_r-ti-šu_] ‖ A: ⌈_li_⌉-_ib-bi_ _al-pi-im_ _i-na_ _sú-pu-ri-im_ | את לב הארץ, קוֹבַרְתּוֹ, אחז, | — | cognate | *qebēru* `קבר`. |
+| GA2.2 | _ù-še_₂₀_-bi-ra-am_ | העביר אליי. | — | cognate | *ebēru* `עבר`. |
+| GA2.10 | _ma-an-na-am_ _lu-uš-pu-ur_ | את מי אשלח | `אֶת מִי אֶשְׁלַח וּמִי יֵלֶךְ לָנוּ` (ישעיהו ו:ח) | equivalent | אותה שאלה, "את מי אשלח". שם האל שואל והשליח יוצא אל העם; כאן אדם שואל, והשליח יוצא אל האל. |
+| GA4.4 | gakkùl-gin₇! ⌈ka-bi⌉ ba-dul ‖ _ki-ma_ _ka-ak-ku-li_ [_pí_?-_šu_?] _ka-ti-im_ | כמו חבית [פיו] מכוסה; | `כִּי מָלֵתִי מִלִּים; הֱצִיקַתְנִי רוּחַ בִּטְנִי. הִנֵּה בִטְנִי כְּיַיִן לֹא יִפָּתֵחַ` (איוב לב:יח–יט) | equivalent | גם אליהוא מתאר בטן מלאה רוח ככלי משקה סתום; אצלו אלה מילים המבקשות לצאת, כאן מחלה. |
+| GA4.19 | še₁₀-<gin₇> ki-šè ḫé-si-il-le _ki-ma_ _ši-it-[ti-im_ _liddi_?] | כמו צואה [ישליך], | `צֵאָתֶךָ` (דברים כג:יד) | cognate | אולי , מן *aṣû* `יצא`: שתי הלשונות קוראות לצואה על שם היציאה. |
+| GA4.25 | _li-ib-bu_ _i-na-aḫ_ _l_[_i-_x x x x x] | הלב ינוח, […] | — | cognate | *nâḫu* `נוח`. |
+| GA5.27 | _ša_ _a-ḫe-kà_ _e-ru-tem_ | של זרועותיך העירומות. | — | cognate | *erû* ↔ `ערום`, `ערה`. |
+| GA6.1 | _ṣi-i_ _ša-a-ru-um_ _ṣi-i_ _ša-a-ru-um_ | צאי, רוח! צאי, רוח! | — | cognate | *aṣû* `יצא`. |
+| GA7.34 | _ki-ma_ _al-ma-at-ti-im_ | כמו אלמנה | — | cognate | *almattu* `אלמנה`. |
+| GA7.37 | _i-pu-uḫ-an-ni_ _ku-ku-id_?_-ri_ | ניפח לי את קיבתי. | — | cognate | *napāḫu* `נפח`. |
+| GA8.3 | [_mu-ṣa_]_-a-am_ _ú-ul_ ⌈_i-šu_⌉ | [מוצא] אין לו. | — | cognate | *mūṣû* `מוצא`. |
+| GA8.6 | [_a_]-⌈_na_ _mu-uḫ_⌉_-ḫi_ {ḪI} _ta-li_[_m_] _ša_ _É-a_ _É-a_ _ir-ka_!_-ab_ | על פני ה*אח* של אֵאָה רכב אֵאָה. | — | cognate | *rakābu* `רכב`. |
+| GA9.2' | _ša-ra-am_ _le-_<_em_>_-na-am_ | רוח רעה, | `רוּחַ אֱלֹהִים רָעָה` (שמואל א טז:טו) | equivalent | אותן שתי מילים; שם רוח שנשלחה מאת האל והיא מבעתת את הנפש, כאן רוח בבטנה של בהמה. |
+| GA9.10' | _ki-ik-ki-it-tum_ _a-na_ 1 _qa_ _me-e_ | הטקס: אל 1 קב מים | — | cognate | אולי *qû* `קב` (מלכים ב ו:כה): מידת נפח קטנה. |
+| GA9.12' | _ta-ša-aq-qí-šu-ma_ | ותשקה אותו, | — | cognate | *šaqû* `השקה`. |
+| GA9.13' | _mu-da-ab-bi-ba-am_ _i-na_ _pi-šu_ _ta-ša-ak-ka-an_ | *מדובב* בפיו תשׂים, | `דּוֹבֵב שִׂפְתֵי יְשֵׁנִים` (שיר השירים ז:י) | cognate | אותו שורש, מה שמניע שפתיים. |
+| GA10.5 | _bu-ul_ {d}_Šákkan_ _rēšam_(SAG) [_l_]_u-šu-ri-ma_ | את בהמת שַׁכַּן – את הראש *הָרָה אעשה נא*! | — | cognate | *erû* `הרה`. |
+| GA10.10 | _bēlet-ilī_({d}Maḫ) _be-le-et_ _re-mi-im_ | בֵּלֶת־אִילִי, גבירת הרחם! | — | cognate | *rēmu* `רחם`. |
+| GA10.12 | ⌈_kap_⌉_-pa-šu_ _lu-pu-ut_ | גע בכפו, | — | cognate | *kappu* `כף`; SEAL רושם את הלמה "כנף" ומתרגם "יד". |
+| GA10.13 | _zu-qá-as-sú_ _i-ši_ _ti-bé-e_!_-mi_ _/_ _qí-bi-šum_ | שׂא סנטרו, "קום!" אמור לו. | — | cognate | *našû* `נשא`. |
+| GA11.6' | _eṭ-lu-um_ _a-a-nu-um_ _ta-al-la-ka-am_ | "עלם, מאין תבוא?" | `אָנָה תֵלֵךְ וּמֵאַיִן תָּבוֹא` (שופטים יט:יז) | equivalent | שאלתו של אדם אל עובר דרך; מוטיב משותף. |
+| GA11.7' | _iš-tu_ _ṣe-ri-im_ _a-na_ _na-ga-aš_ _sà-bi-tim_ / _pa-nu-ú-a_ _ša-ak-nu_ | "מן השדה, ללכת אל מוכרת השכר פניי שׂומים." | `וַיָּשֶׂם אֶת פָּנָיו הַר הַגִּלְעָד` (בראשית לא:כא) | equivalent | אותו ניב: לשים פנים אל מקום היעד. |
+| GA11.13' | _i-ba-ak-ki_ _sà-bi-tum_ _eḫ-te-pe-e_ _na-am-zi-tam_ | בוכה מוכרת השכר, שברתי את הגיגית; | — | cognate | *bakû* `בכה`. |
+| GA11.14' | _qú-ú-lam_ _at-ta-di_ _e-li_ _ku-sí-a-tim_ | דממה השלכתי על הכיסאות, | — | cognate | *kussû* `כיסא`. |
+| GA12.v39 | A: _ša-mu-ú_ _er-ṣe-ta-am_ _ir-ḫu-ú_ ‖ B: _ša-mu-ú_ _er-ṣe-ta-am_ _ir-ḫu-ú_ | השמים את הארץ עיברו, | `כִּי אִם הִרְוָה אֶת הָאָרֶץ וְהוֹלִידָהּ וְהִצְמִיחָהּ` (ישעיהו נה:י) | equivalent | הגשם מן השמים "מוליד" את הארץ; שם זה דימוי לדבר האל, כאן השמים עצמם הם הַמְעַבֵּר. |
+| GA12.v40 | A: _b_[_u_]_-ul_ {d}_Šákkan_ _ir-ta-ak_-⌈_bu_⌉ ‖ B: _bu-ul_ {d}_Šákkan_ _i-na_ _ṣe-ri-im_ _ir-ta-ak-bu_ | בהמת שַׁכַּן בשדה רכבו זה על זה. | — | cognate | *rakābu* `רכב`. |
+| GA12.v46 | [x x x] ⌈x x x-_tim_?⌉ _ši-ti-a_-[_am_] | […] … שְׁתֵה לי! | — | cognate | *šatû* `שתה`. |
 
 ### Parallels index (DS)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| DS1.11 | _úḫ-ta-mi-iṭ_ _i-me-ri_ _ka-lu-mi_ | הלהיט כבשים, טלאים, | `אֵשׁ אֱלֹהִים נָפְלָה מִן הַשָּׁמַיִם וַתִּבְעַר בַּצֹּאן וּבַנְּעָרִים וַתֹּאכְלֵם` (איוב א:טז) | equivalent | אש היורדת מן השמים ופוגעת בצאן ובנערים יחד, אותו זוג נפגעים. שם אסון אחד, כאן מחלה. מוטיב משותף. |
+| DS1.12 | _uḫ-ta-di-_<_ir_?/_ru_?> _ṣú-ḫa-re-e_ _i-na_ _bu-ud_ _ta-ri-tim_ | הפחיד נערים על כתף האומנת. | `כַּאֲשֶׁר יִשָּׂא הָאֹמֵן אֶת הַיֹּנֵק` (במדבר יא:יב) | equivalent | הקטן הנישא בידי אומן. |
+| DS1.13 | _ma-an-na_ _lu--pu-ur_ _ù_ _lu-wa-ir_ | את מי אשלח ואצווה | `אֶת מִי אֶשְׁלַח וּמִי יֵלֶךְ לָנוּ` (ישעיהו ו:ח) | equivalent | אותה שאלה, מילה במילה בראשה; שם האל מחפש שליח אל אנשים, כאן אדם מחפש שליח אל אלות. |
+| DS1.19 | _li-sà-ba-ni_ _me-e_ _ta_-⌈_me_⌉-[_tim_] _e-lu-ti_ | ישאבו לי מי ים טהורים, | `וְנָתַן עָלָיו מַיִם חַיִּים אֶל כֶּלִי` (במדבר יט:יז) | equivalent | מים מן המקור בתוך כלי, ואחריהם הזאה (פסוק יח, `וְהִזָּה`). שם לטהר מטומאת מת, כאן לכבות מחלה. |
+| DS3.6 | _an-na-nu-um_ _er-ṣe-tum_ _šu-nu-ti_ _im-ḫu-ur_ | כאן הארץ אותם קיבלה. | `אֲשֶׁר פָּצְתָה אֶת פִּיהָ לָקַחַת אֶת דְּמֵי אָחִיךָ` (בראשית ד:יא) | divergence | הארץ המקבלת אליה את הרע; שם היא מקבלת דם, כאן את המחלות. |
+| DS3.8 | _ki-ma_ _qù-ut-ri-i[m_ _]_ _e-l[i]_ _š[a]-ma-n[i_?_]_ | כמו קיטור עֲלֵה *אל השמים*, | `וְהִנֵּה עָלָה קִיטֹר הָאָרֶץ כְּקִיטֹר הַכִּבְשָׁן` (בראשית יט:כח) | cognate | *qutru* `קיטור`, העולה. |
+| DS4.13' | <_i_?>-_ta-_KU_-ul_ _i-ma-ra_ _ka-lu_!_-ma-am_ _/_ _ù_ _ṣú-ḫa-ra-am_ _i-li-im_?_-mi_? | *אכלה* כבש, טלה, / ואת הנער *תבלע*; | `וַתִּבְעַר בַּצֹּאן וּבַנְּעָרִים וַתֹּאכְלֵם` (איוב א:טז) | equivalent | גם שם האש "אוכלת" (ראו DS1.11). |
+| DS5.10 | _bu-lu-um_ _li-wi-ru_ _pa-nu-š[u!]_ | "הבהמה – יאירו פניה, | `יָאֵר יְהוָה פָּנָיו אֵלֶיךָ` (במדבר ו:כה) | equivalent | פנים מאירות כסימן לטובה; שם פני האל, כאן פני הבהמה. |
+| DS6.9 | _i-lu_ _qá-aš-du-tum_ _ka-lu-šu-nu_ _ša_ _ša-di-im_ _li-iš-ši-pu-ka_ | האלים הקדושים, כולם, של ההר, יְאַשְּׁפוּ אותך, | `הַחַרְטֻמִּים הָאַשָּׁפִים` (דניאל א:כ) | cognate | *āšipu* "אשף"; כאן הפועל, שהעברית אינה מכירה, והאלים הם שעושים אותו. |
+| DS7.11 | _li-di-iš_ _An-nu-ni-tum_ _i-na_ _tu-i-ša_ | תדוש (אותם) אֲנוּנִיתוּ בלחשה! | — | cognate | *diāšu* `דוש`: דריסת התבואה על הגורן. |
+| DS8.ii15' | _mu-bi-il_ _li-_[_iq_ _pi-i_]_m_ | מייבש חיך פה, | `דָּבַק לְשׁוֹן יוֹנֵק אֶל חִכּוֹ בַּצָּמָא` (איכה ד:ד) | equivalent | החיך היבש כסימן של סבל. |
+| DS9.8' | [_u_]_l_!?-_da-šu-ú_-_ma_ _bubuʾtum_(BU.UL)_-ma_ | *ילדה אותו* הבועה, | `לִשְׁחִין פֹּרֵחַ אֲבַעְבֻּעֹת` (שמות ט:ט) | equivalent | בועות על העור כמחלה. |
+| DS10.12 | _e-re-eb_ _bu-li-im_ _i-ru-ab_ _wa-ṣú_ _bu-li-im_ _iṣ-ṣí_ | בהיכנס הבהמה ייכנס, בצאת הבהמה ייצא. | `בָּרוּךְ אַתָּה בְּבֹאֶךָ; וּבָרוּךְ אַתָּה בְּצֵאתֶךָ` (דברים כח:ו) | divergence | הכניסה והיציאה כמכלול חיי היום; שם הן מתברכות, כאן המחלה מתלווה אליהן. |
+| DS11.3 | _na-ša-ak_ _ba-ar-ba-ri-um_ _i-na-aš-ša-ak_ _ša-ḫa-aṭ_ _kal-bi-im_ _e-la-m_[_i_] ⌈_i-ša_⌉_-ḫi-iṭ_ | נשיכת זאב הוא נושך, זינוק כלב עֵילָמִי הוא מזנק; | `עֵילָם` (בראשית י:כב) | cognate | *našāku* `נשך`; עילם – |
+| DS11.3 | _na-ša-ak_ _ba-ar-ba-ri-um_ _i-na-aš-ša-ak_ _ša-ḫa-aṭ_ _kal-bi-im_ _e-la-m_[_i_] ⌈_i-ša_⌉_-ḫi-iṭ_ | נשיכת זאב הוא נושך, זינוק כלב עֵילָמִי הוא מזנק; | `עֵילָם` (בראשית י:כב) | cognate |  |
+| DS11.5 | [_ṣ_]_i-i_ _ma-aš-_⌈_ka_⌉-⌈_du_⌉-⌈_um_⌉ ⌈_la_⌉_-a-ma_ _ik-šu-du-ka_ _ṣú-ur-ru_ _na-ag-la-b_[_u_ (_ša_) {d}]_Gu-la_ | צא, משכדו, לפני שישיגו אותך תערי הצור של גּוּלָה! | `וַתִּקַּח צִפֹּרָה צֹר` (שמות ד:כה) | cognate | *ṣurru* ו`צר`, להב האבן. |
+| DS12.2 | _ú-li-id_ _lu-ḫa-ma_ | ילדה טין, | — | cognate | *walādu* `ילד`. |
+| DS12.6 | _šu-bu-ul-tam_ {TUM} | שיבולת, | `וְהִנֵּה שֶׁבַע שִׁבֳּלִים עֹלוֹת בְּקָנֶה אֶחָד` (בראשית מא:ה) | cognate | *šubultu* ו`שיבולת`. |
+| DS13.4 | _ri-mu_ _ri-ma-ni_ / _še_₂₀_-le-bu_ _la-ba-tu_ | ראם, *ראם שבראמים*, / שועל, לביאה, | — | cognate | *rīmu* `ראם`, *šēlebu* `שועל`, *lābatu* `לביאה`. |
+| DS13.10 | _li-li-i-ku_ | ילקקו. | — | equivalent | `לָקְקוּ הַכְּלָבִים אֶת דַּם נָבוֹת` (מלכים־א כא:יט) – כלבים ופצע; שם דמו של אחר, כאן פצעם שלהם, והליקוק הוא כנראה ריפוי. |
+| DS14.11 | _ṣú-ḫa-ri-i_ | נערים. | `וַתִּבְעַר בַּצֹּאן וּבַנְּעָרִים וַתֹּאכְלֵם` (איוב א:טז) | equivalent | אותו זוג, צאן ונערים, באש מן השמים (ראו DS1.11). |
 
 ### Parallels index (FH)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| FH1.4 | ùz-e x-nu [ ] ‖ _e-za_ _i-mu-ur-m[a_ ] | את העז ראה, ו[…] | — | cognate | *enzu* `עז`. |
+| FH1.6 | igi-lib sipa nu-dúr-dúru-na ‖ _i-da-al-li-ip_ _re-e-ú_ _ù-li_ _i-ṣa-al-la-al_ | ער הרועה, אינו ישן; | — | cognate | *rēʾû* `רועה`. |
+| FH1.6 | igi-lib sipa nu-dúr-dúru-na ‖ _i-da-al-li-ip_ _re-e-ú_ _ù-li_ _i-ṣa-al-la-al_ | ער הרועה, אינו ישן; | `וַתִּדַּד שְׁנָתִי מֵעֵינָי` (בראשית לא:מ) | equivalent | גם יעקב, רועה הצאן, מתאר כך את לילותיו; הדימוי של שינה נודדת הוא של הפסוק, לא של הלוח. |
+| FH1.8 | šú-šú-ba níg-ud [gi₆?] mu-un-lu-lu ‖ _ša_ _i-[t]a-na-la-ku_ _ú-mi_ _ú_ _mu-ši_ _ir-te-e-ú_ | אשר הולך והולך, ימים ולילות הוא רעה. | — | cognate | *reʾû* `רעה`. |
+| FH1.14 | géštu-bi ù-mu-ni-in-gar ‖ _a-na_ _uz-ni-ša_ _ša_ _šu_!(text: _iš_)_-me-li_ _<li>-iš-ku-[u]n-ma_ | אל אוזנה של שמאל ישׂים, | — | cognate | *uznu* `אוזן`, *šumēlu* `שמאל`. |
+| FH1.15 | ùz-e ù-sá-ni-gin₇ ḫé-ug₅-ga ‖ _e-zu_ _ki-ma_ _ṣa-la-li-ša_ _li-mu-ut_ | העז, כמו בשנתה, תמות! | — | cognate | *mâtu* `מת`. |
+| FH1.18 | [ini]m?-šè mu-ri-gi₄ ‖ _a-na_ _a-wa-a-tim_ _la_ _i-ṣa-ba-ta-an-ni_ | לדברים לא יאחז אותי! | `מִי בַעַל דְּבָרִים יִגַּשׁ אֲלֵהֶם` (שמות כד:יד) | equivalent | בשתי הלשונות "דברים" הם גם משפט. |
+| FH1.19 | erín kalam-e ḫé-si-li-dè ‖ _ṣa-bu_ _ù_ _ma-tum_ _da-li-li-ka_ _i-da-la-lu_ | הצבא והארץ את תפארתך מפארים, | — | cognate | *ṣābu* `צבא`. |
+| FH2.25 | _e-ri-iq-tum_ _e-er-qá-at_ | הירוקה ירוקה. | — | cognate | *arqu* `ירוק`. |
+| FH2.26 | _i-ṣí-li_ _:_ _mì-iṭ-ra-tim_ | בצל תעלות | — | cognate | *ṣillu* `צל`. |
+| FH2.28 | _ba-ru-ma-tum_ _ta-ar-té-/e_ | מנומרת רָעֲתָה. | `עֲקֻדִּים נְקֻדִּים וּבְרֻדִּים` (בראשית לא:י) | equivalent | גם בצאן לבן הבהמה נקראת על שם כתמיה. |
+| FH2.33 | _[š]u-ur-ší-ša_ _šu-ba-al-ku-tu[m]_ _uš-ba-al-k[i-s]í_ | שורשה הפוך הפכתי אותה. | — | cognate | *šuršu* `שורש`; המקור לפני הפועל לחיזוק, כמו `הפוך הפכתי`, הוא דרך משותפת לשתי הלשונות. |
+| FH3.1 | _dí-qá-ru-mì_ _dí-qá-ru-um_ | סיר! סיר! | `סִיר אֲשֶׁר חֶלְאָתָה בָהּ` (יחזקאל כד:ו) | equivalent | גם שם פונים אל סיר, והוא בנקבה. |
+| FH3.2 | _ku-ub-ta-ki_!(Text: DI) _tí-lu-ma_ | כובדךְ תל, | — | cognate | *kubtu* ↔ `כבד`, *tīlu* `תל`. |
+| FH3.3 | _e-pá-ki_ _ma-lá_ _ga-ni-nem_ | *עוביךְ* מלוא המחסן, | — | cognate | *malû* `מלא`. |
+| FH3.4 | _ma-ú-ki_ _tí-am-tum_ | מימייךְ הים, | — | cognate | *tiāmtu* ↔ `תהום`. |
+| FH3.6 | _ma-lá_ _kà-sé-em_ | מלוא הכוס, | — | cognate | *kāsu* `כוס`. |
+| FH3.13 | _ù_ _pì-tí-il_₅-_tám_ | ופתיל | — | cognate | *pitiltu* `פתיל`. |
+| FH4.16 | _apum_(GIŠ.GI) _ša_ {d}_Sîn_ _qanûm_(GI) _ša_ _má-gan-na_ | אגם של סִין, קנה של מָגָן! | — | cognate | *qanû* `קנה`. |
+| FH4.18 | _da-an-nu-um_ _li-ri-id_ _a-na_ _libbi_(ŠÀ) ABZUₓ(DÉ)_-e_ | החזק יירד אל לב האַפְּסוּ, | — | cognate | *warādu* `ירד`. |
+| FH4.23 | _Na-zi_ _a-ba-ra-k[a-a]t_ {d}_Nin-gal_ | נַנְשֶׁה, סוכנת נִינְגַּל – | `וּתְהִי לוֹ סֹכֶנֶת` (מלכים א א:ב) | equivalent | אם הבית שבבית הגדול. |
+| FH5.17' | _am-ša_!(Text: TA)_-lí_ _pa-a_ _mu-ša-nu-um_ | אתמול את המוץ *הזורה*, | — | cognate | אולי *amšāli* ↔ `אמש`. |
 
 ### Parallels index (AN)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
+| AN1.1 | ⌈_ú⌉-zu-um_ _i-la-ka_ _ri-ma-ni_ | הזעם הולך כראם, | `כְּתוֹעֲפֹת רְאֵם לוֹ` (במדבר כג:כב) | cognate | *rīmu* `ראם`: , כוח שאין עומד בפניו. |
+| AN1.18 | _ša_ _li-ib-bi-ka_ | אשר בלבך! | `חַם לִבִּי בְּקִרְבִּי בַּהֲגִיגִי תִבְעַר אֵשׁ` (תהלים לט:ד) | equivalent | אש שבתוך הלב; שם של מי ששותק, כאן של כועס. |
+| AN2.11 | _ša_ _li-bi-šu-ú_ | אשר בלבו. | `נִשְׁכַּחְתִּי כְּמֵת מִלֵּב; הָיִיתִי כִּכְלִי אֹבֵד` (תהלים לא:יג) | equivalent | לב וכלי שאבד; כאן הכלי בתוך הלב, והזעם שובר אותו. |
+| AN2.16 | [_I_]-di-ig-la-at | חִדֶּקֶל, | `וְשֵׁם הַנָּהָר הַשְּׁלִישִׁי חִדֶּקֶל` (בראשית ב:יד) | cognate |  |
+| AN3.4 | _el-qé_ _ma-at-na-am_ _uš-ta-pu_ _ša-ap-ti-[ka]_ | לקחתי מיתר, *אטמתי* את שפתיך, | `תֵּאָלַמְנָה שִׂפְתֵי שָׁקֶר הַדֹּבְרוֹת עַל צַדִּיק עָתָק` (תהלים לא:יט) | equivalent | בקשה ששפתי היריב ייסתמו; שם תפילה, כאן מעשה בחוט. |
+| AN3.11 | _ki-ma_ _ša-mu-um_ _el_ _qa-aq-qa-ri-im_ _ḫa-ab-ra-at_ | כמו שהגשם על הקרקע *רועש*, | `יַעֲרֹף כַּמָּטָר לִקְחִי תִּזַּל כַּטַּל אִמְרָתִי` (דברים לב:ב) | equivalent | אמרה שהיא גשם על הארץ; שם גשם רך המפרה, כאן גשם רועש המשתיק. |
+| AN3.14 | _a-ki_ _la_ _am-ta-ḫa-aṣ_ _le-et-k[a]_ | איך לא מחצתי את לחייך! | `כִּי הִכִּיתָ אֶת כָּל אֹיְבַי לֶחִי` (תהלים ג:ח) | equivalent | הכאת היריב על הלחי כהשפלה. |
+| AN4.19 | _ap-ta-ṭa-ar_ _ri-i[k]-sà-a[m]_ x [...] | פטרתי את הקשר … […], | — | cognate | *paṭāru* `פטר`. |
+| AN4.23 | _qāt_(ŠU?) {d}UTU _ku-tu-um-mi_ {d}INAN[NA]_-ma_? {d}_Ni[n-gi]r-gi_₄_-[lum]_ / _ù_ {d}Nin-MAŠ _wa-e-ru_ _la_ _te-ṭe-eḫ-ḫe-e_ _e-li-[...]_ | יד שַׁמַשׁ כסותי; אִשְׁתַּר, נִינְגִּירְגִּילוּ / ונִינְמַשׁ … לא תתקרב אל […] | `וּבְצֵל יָדִי כִּסִּיתִיךָ` (ישעיהו נא:טז) | equivalent | יד האל ככיסוי מגן. |
+| AN5.11 | [x x (x)] _ša_ _a-mu-ri-qá-nim_ | […] של ירקון. | `וּבַשִּׁדָּפוֹן וּבַיֵּרָקוֹן` (דברים כח:כב) | cognate | *awurriqānu* ו`ירקון`, מחלת הצבע הצהוב־ירוק. |
+| AN6.1 | [ḫul-gá]l ⌈igi⌉ [ḫul dumu ḫa-lam-ma-ke₄] ‖ _li-li-tum_ _ša_ ⌈_i_⌉-[_in-ša_ _lem-ne-et_ ...] | לִילִיתוּ, אשר עינה [רעה …], | `אַךְ שָׁם הִרְגִּיעָה לִּילִית` (ישעיהו לד:יד) | cognate | *lilītu* ו`לילית`. |
+| AN6.2 | uš₇!-zu uš₇!-ri š[u dag-dag-ge nita-líl-lá-àm ì-bu-bu] ‖ _ki-iš-pu_ _ru-ḫu-ú_ _it-t_[_a_?_-na_?_-ag_?_-ga_?_-šu_?...] | כשפים, ריר [*הולכים והולכים* …], | — | cognate | `וּכְשָׁפֶיהָ הָרַבִּים` (מלכים־ב ט:כב) – *kišpu* ו`כשפים`. |
+| AN6.4 | ì-gen im! abzu ḫabrud-da ḫumuze[r(SÍG.ŠAB)-re šu im-ma-ab-ti] ‖ _il-li-ik-ma_ _ṭi-ṭa-am_ _i-na_ ABZU _i-na_ _ḫu-u_[_r-ri-im_ ...] | הלכה, וטיט באפסו, בַּחוֹר […], | — | cognate | *ṭīdu* `טיט`. |
+| AN6.9 | [u]š₇ kaš-e dé-a eme-gar ḫul g[i!?-ga] ‖ _ru-uḫ-tim_ _ši-ka-rum_ _id-di-ma_ _lem-ni-iš_ [...] | רוק (אל) השכר השליכה, ברוע […]; | — | cognate | *šikaru* `שכר`. |
+| AN6.30 | LÚ+ LÚ uš₇!-ri-a-ni {giš}sa-šú-uš-gal ḫu-mu-šú ‖ _ša-lam-ti_ _ka-aš-ša-ap-ti_ _šu-a-ti_ (_vacat_) [_l_]_i-is-ḫu-up_ | את נבלת המכשפה ההיא {שומרית: בשבכה הגדולה} יחפה! | `מְכַשֵּׁפָה לֹא תְחַיֶּה` (שמות כב:יז) | cognate | *kaššaptu* ו`מכשפה`; שם דין, כאן בקשה, והיא כבר נקראת "נבלה". |
+| AN6.32 | dumu gír-tab-ba-gin₇ uš₇-ri-a-ni uš₇!-zu!-e-ne ḫé-š[ub-b]u-uš ‖ _ki-ma_ (_vacat_) _ša_! (_vacat_) _ka-ša-ap-tam_ _šu-a-ti_ _ki-iš-pu-ša_ _li-ša-am-qí-tu-ši_! | כמו {שומרית: בני העקרב}, את המכשפה ההיא כשפיה יַפִּילוּ! | `יָשׁוּב עֲמָלוֹ בְרֹאשׁוֹ` (תהלים ז:יז) | equivalent | המעשה הרע חוזר אל עושיו. |
+| AN6.43 | ⌈ur?-sag?⌉ {d}Íd-lú-r[u-gú ...] ḫé-a | {שומרית: אם *הגיבור*, נהר־המבחן, […] הוא,} | `וּבָאוּ הַמַּיִם הַמְאָרְרִים הָאֵלֶּה בְּמֵעַיִךְ` (במדבר ה:כב) | equivalent | מים המבררים אשמה נסתרת; שם מים שנשתים, כאן נהר שהנאשם נכנס אליו. |
+| AN7.2 | A: _lu-mu-un-šu_ _pi-ri-iḫ-šu_ _ú-ul_ _ú-wa-aš-šar_ ‖ B: _lu-mu-un-šu_ _pi-ri-iḫ-šu_ _ú-ul_ _ú_!_-wa-šar_ | רעתו את פרחו לא תְּשַׁלַּח. | `פֹּקֵד עֲוֹן אָבוֹת עַל בָּנִים` (שמות לד:ז) | equivalent | הרעה עוברת אל הצאצאים. |
+| AN7.3 | A: _za-a-ri_ _lum-nim_ _i-iṣ-ṣi-da_ _qá-ta-_[_šu_] ‖ B: _za-ri_ _lu-um-nim_ _i-ṣi-da_ _qá-ta-šu_ | זורה רעה – יקצרו ידיו! | `חֹרְשֵׁי אָוֶן וְזֹרְעֵי עָמָל יִקְצְרֻהוּ` (איוב ד:ח); `זוֹרֵעַ עַוְלָה` (משלי כב:ח) | equivalent | אותו פתגם, זריעת רע וקצירתו; גם . מוטיב משותף. *zarû* |
+| AN7.3 | A: _za-a-ri_ _lum-nim_ _i-iṣ-ṣi-da_ _qá-ta-_[_šu_] ‖ B: _za-ri_ _lu-um-nim_ _i-ṣi-da_ _qá-ta-šu_ | זורה רעה – יקצרו ידיו! | `חֹרְשֵׁי אָוֶן וְזֹרְעֵי עָמָל יִקְצְרֻהוּ` (איוב ד:ח); `זוֹרֵעַ עַוְלָה` (משלי כב:ח) | cognate | `זרה`. |
+| AN7.18 | 7 ŠE _sikillu_(Ú.SIKIL) _billatu_?(KAŠ.Ú!.SA!)(Text: SA.Ú) _ù_ _ṭabā_[_tu]_(A.GEŠTI[N.NA]) | 7 גרגרי סִיכִּילּוּ, בלילה וחומץ | — | cognate | *billatu* `בליל`. |
+| AN7.19 | _i-na_ _ṣi-ir-ri_ _daltim_({giš}IG) _te-te-me-e[r_] | בצִיר הדלת תטמון. | `הַדֶּלֶת תִּסּוֹב עַל צִירָהּ` (משלי כו:יד) | cognate | *ṣerru* ו`ציר`, *daltu* ו`דלת`. |
+| AN7.22 | _ša-ak-na-sú_ _li-bi-it-tam_ _ša_ _askuppi_(I.LU)_-šu_ | שׂוּמה לו – את לבנת מפתנו | — | cognate | *libittu* `לבנה`. |
+| AN8.1 | APINₓ(AK) _er-ṣé-tam_ _i-ra-ḫi_ | המחרשה את הארץ מְעַבֶּרֶת, | `וְהוֹלִידָהּ וְהִצְמִיחָהּ` (ישעיהו נה:י) | equivalent | הארץ כמי שנעשית הרה; שם הגשם, כאן המחרשה. |
+| AN8.2 | {d}_Sumuqan_ _ra-ma-na-šu_ _uš-_⌈_ša-ap_⌉ | שַׁכַּן את עצמו מְאַשֵּׁף; | `הָאַשָּׁפִים` (דניאל א:כ) | cognate | *āšipu* "אשף"; כאן הפועל, שהעברית אינה מכירה. |
+| AN9.12 | [_i-n_]_a_ _da-an-nu-ti-ia_ _i-gi-ti-li-a-am_ / _a-du-uk_ _an-du-ra-ar_ _i-li_ _as-ku-un_ | בחוזקי את *חד־העין* / הרגתי, דרור האלים כוננתי. | `וּקְרָאתֶם דְּרוֹר בָּאָרֶץ` (ויקרא כה:י) | cognate | *andurāru* ו`דרור`: שחרור מעול. |
+| AN11.i6' | _ta-sa-bi-ir_ | תשבור, | `כְּשֵׁבֶר נֵבֶל יוֹצְרִים` (ישעיהו ל:יד) | equivalent | שבירה ככלי חרס; *šebēru* |
+| AN11.i6' | _ta-sa-bi-ir_ | תשבור, | `כְּשֵׁבֶר נֵבֶל יוֹצְרִים` (ישעיהו ל:יד) | cognate | `שבר`. |

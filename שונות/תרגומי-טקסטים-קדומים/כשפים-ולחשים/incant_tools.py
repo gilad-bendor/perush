@@ -142,6 +142,8 @@ kt.TRAPS.update({
     'גירה': ('Girra (גִּירָה; "cud")', r'[Gg]i-?ra|GIBIL|BIL\.GI'), 'חלב': ('*šizbu* חָלָב / *lipû* חֵלֶב', r'ši-iz-b|li-pi|li-pa|GA\b|Ì\.UDU'),
     'אט': ('*eṭemmu* (אִט; "slowly")', r'e-ṭe-em|GIDIM'), 'גלה': ('Gula', r'[Gg]u-la'),
     'דמו': ('Damu (דָּמוּ; "his blood")', r'\bDa-?₇?\(?U?D?\)?-?mu|\{d\}Da'), 'אולי': ('the river Ulāya (אוּלַי; "perhaps")', r'[ÚúUu]₂?-la-a'),
+    'סיכתו': ('*sikkatu* (סִיכַּתּוּ; "his pin")', r'si-(ik-)?ka|gag'), 'מרחו': ('*merḫu* (מֶרְחוּ; "they smeared")', r'm[ei]-e?r-ḫ'), 'שוינו': ('*šawinu* (שַׁוִינוּ)', r'ša-wi'),
+    'אשו': ('the disease *ašû* (אַשּׁוּ; "his fire")', r'a-šu-|a-ša-'),
     'ציר': ('*ṣerru* "door pivot" (צִיר)', r'ṣ[eé]-e?r'), 'ארה': ('Erra (אֶרָּה)', r'Èr-ra|Er-ra'),
 })
 
@@ -381,7 +383,7 @@ def build():
             for ln in open(p, encoding='utf-8'):
                 ln = ln.rstrip('\n')
                 if ln.startswith('## '):
-                    out.append('\n## ' + re.sub(r'^[A-Z]{2}\d+: ', '', ln[3:]) + '\n')
+                    out.append('\n' + ln + '\n')          # with the text's code: the intros refer to it
                 elif ln.startswith('<!-- תת־כותרת: '):
                     out.append('*' + ln[len('<!-- תת־כותרת: '):-4].strip() + '*\n')
                 elif re.match(r'^### (\S+)\s*$', ln) and ln[4:].strip() in ent:
