@@ -965,4 +965,81 @@ Kept as marked: 6.48.2a, 5b, 14c, 17; 6.49.6cd, 7a, 8b; 6.50.5b, 5d; 6.51.4b, 10
 **Left to the coordinator:** the near copy 2.40.5c `עזרו להגות שלי` has no niqqud (6.52.16a now has it); 2.41.6b *dā́nunas pátī* `אדוני המתן` stands alone against `נטף` in Book 5 and here.
 `build` done; `verify RV6.48-52 --strict`: no problems; `check_bible_quotes.py`: 0.
 
+## RV6.53–6.61 (part 9: Pūṣan – the awl and the Paṇi's heart 6.53, "may none be lost" 6.54, his mother's suitor 6.55, the porridge-eater 6.56, one wants soma and one porridge 6.57, golden ships 6.58; Indra and Agni – the twins with mothers here and there 6.59, "both of you" 6.60; Sarasvatī, river and goddess 6.61; translator 3, Round 12 run 1)
+
+### Scope
+RV 6.53–6.61, 270 pādas (31 + 30 + 18 + 19 + 18 + 16 + 40 + 51 + 47), all drafted, built and verified.
+
+### Sources consulted
+Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griffith, Geldner, Grassmann, Renou; Elizarenkova filtered out unread) and Jamison VI.53–VI.61, one hymn at a time.
+**Our lines of each hymn were on disk before `tr` or Jamison was opened for it.** Oldenberg, Hoffmann and Sāyaṇa are cited only through Jamison.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| **6.53.5–7c** (refrain) | `ואז הַכְנֵעַ אותו לנו!` | first copy; *īm* "him" = the Paṇi (`הַפַּנִי` is a singular form in Hebrew); Griffith adds "our will" |
+| 6.53.5a *paṇīnā́m* | `סביב פַּלַּח לַפַּנִי` | the genitive as a possessive dative, since the hearts come in 5b; `לַפַּנִי` always vocalized (bare: "before"); `מסביב ל־` would read "around the Paṇi" |
+| **6.53.7a = 8d** *kikirā́ kr̥ṇu* | `שְׂרוֹט, עֲשֵׂה לקרעים` | MW, Grassmann ("Fetzen"); Jamison: a play of sounds, perhaps with no lexical meaning |
+| 6.53.6a √*tud* | `נַקֵּר` | as 10.16.6a; `דקר` is √*śnath*'s, `נקב` √*vyadh*'s |
+| 6.53.8ab | `במדרבן־הנוסח, … במרצע אשר אתה נושא` | the relative drawn into the case of 8c *táyā* `בו` |
+| 6.53.9a *góopaśa* | `*שגדילו (עור) פרה (?)*` | Grassmann, MW; Geldner: a horn tip |
+| 6.54.1c, 2c *evá* | `ממש` | emphatic, as in the Upaniṣads (beside `כך`) |
+| 6.54.7 *mā́kis*, *mā́kīm* ×2 | `אַל … אף אחת` ×3 | one subject (Geldner, Jamison); Grassmann: "nimmer" |
+| 6.54.10a *parástāt* | `מן העבר הרחוק` | horizontal here (beside `מלמעלה`) |
+| 6.55.1a *vimúco napāt* | `נכד ההתרה מן הרתמה` | *vimúc* is the unharnessing (5.46.1c); "Deliverance" (Griffith) in the note |
+| 6.55.2c *rāyáḥ* | `לעושר` | acc. (Zurich); Jamison hears "friend of wealth" too |
+| 6.55.4c, 5a | `"מאהב אחותו"`, `אל המבקש את אמו (לאישה)` | plain words; one sentence in the note |
+| 6.55.6b | both hapaxes in italics | Jamison would emend to *tejana-śríyam*: not followed |
+| 6.56.1c *ná téna … ādíśe* | `אין האֵל (נתון) להצבעה בידי ההוא` | left as open as the line |
+| 6.56.2a, 3c *rathī́tama* | no name supplied | Geldner, Renou: Indra; Jamison: Pūṣan |
+| 6.57.6a *úd* √*yu* | `*אנו מושכים מעלה (?)*` | read in opposite directions: "pull tight" (Grassmann), "slacken" (Geldner, Jamison) |
+| **6.58.1ab** | `בוהק האחד שלך, ראוי לזבח האחר שלך – / שני הימים …` | the two are day and night (so Jamison); the others supply two "forms" of Pūṣan |
+| 6.58.3d, 4d *kā́mena kr̥tá* | `העשוי בחשק` | as 6.49.8b |
+| 6.59.1c | `הרוגים אבותיכם, שהָאֵלִים אויביהם` | bahuvrīhi by its accent; who they are stays open |
+| 6.59.4cd | `את המדבר … אף לא תלעסו` | √*bhas* as a verb (Oldenberg, Renou, Jamison); Geldner: a noun |
+| **6.59.6** | the riddle keeps `זאת`; 6cd masculine | the participles are masculine; no Dawn, Agni or Sun in the line |
+| 6.60.6ab | `את מחסומי הָאָרְיָה … את (אלה) של הדָּאסָה` | as 7.83.1c, 6.22.10c |
+| 6.60.11c | `(יעשה לו)` | an accusative without a verb; as 7.97.8d (all) |
+| **6.61.1a** *r̥ṇacyút* | `*מזיז־החובות (?)*` | the parts, literally (√*cyu* `הזיז`, 2.12.9d); both readings in the note |
+| 6.61.1c *ācakhā́da* | `נגסה את מזונו של כל פַּנִי ופַּנִי` | double accusative (cf. 1.93.4, Jamison); Grassmann: ate him and his goods |
+| 6.61.2c *pārāvataghnī́* | `*בהורגת־המרחק (?)*` | MW, Grassmann; Griffith, Renou: the people Pārāvata |
+| 6.61.3b | `כל בְּרִסַיָה` | *víśvasya* with a name: kept |
+| 6.61.9 | one verb for the stanza | `פרשה` (9c); Geldner, Renou supply a verb in 9a |
+| 6.61.14d | `אַל נלך ממך אל שדות זרים!` | *kṣétra* `שדה` as everywhere |
+
+### Open decisions for the user
+- None new.
+
+### Progress log
+- Corrected after rank 3: 6.54.6b (`הזובח`, as the older books), 6.54.7ab, 6.55.1b, 6.57.3ab (*sámbhr̥tā* `מצוידים`, as 7.73.4b), 6.59.1a, 4cd, 10a, 6.60.11c, 6.61.1c. Changed in the reading aloud: 6.53.5a, 6.53.9a and 6.58.2c (`הַמַּלְמַד` vocalized: bare "the teacher"), 6.60.7ab, 6.61.2c, 8c.
+- **Copies:** 6.53.8d = 7a; 6.57.1b = 4.31.11b; 6.59.8b = 6.48.16c; 6.59.10d = 4.49.5c; 6.60.5b = 5.86.4b; 6.60.8ab = 4.47.4ab; 6.60.14d = 5.86.2d; 6.60.15b = 6.54.6b; 6.60.15d = 7.74.2d. **6.61.9a = 5.25.9c with `היא` for `הוא`** (the goddess; `verify` lists it).
+  Near: 6.59.8c (3.16.5d), 6.60.5c (4.57.1d), 6.61.3a (2.23.8c), 6.61.7a (7.95.4a).
+- `verify RV6.53-61 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- The Pūṣan hymns speak with tools and food: awl, goad, wheel, chariot box, porridge, reins (6.53–57).
+- The poet asks the god to pierce the hearts of those who do not give (6.53.5–8); the same awl "impels the formulation" (8a).
+- Finding: someone who knows and says "this is it!" (6.54.1–2); none lost, none hurt, none broken in a pit (7).
+- The god's kin: mother, sister, brother, "my friend" (6.55.4–5). Two friends with two tastes (6.57.2).
+- Day and night belong to Pūṣan; his golden ships go in the sea and the mid-air on the Sun's errand; the gods give *him* to Sūryā (6.58).
+- Three riddles in a row (6.59.4–6), one asked aloud: "what mortal will perceive this?" (5ab).
+- Fire "embraces all the forests" and blackens them with its tongue (6.60.10).
+- One river finds channels for the settlements and poison for "them" (6.61.3); she is asked, like a cow, not to kick and not to withhold milk (14b).
+
+### Key parallels
+Shared motifs of cultures that never met: a god tears the heart, Hos 13:8 (6.53.7b); the lost and the broken of the flock, Ezek 34:16 (6.54.7a); he who knows where the lost asses are, 1 Sam 9:20 (6.54.1c); rivers cleave the land, Hab 3:9 (6.61.2b);
+poisoned water from a god, Jer 8:14 (6.61.3d). Divergences: the awl and the ear, Exod 21:6 (6.53.5b); the sister, Lev 18:9 (6.55.4c); foreign ground, Ps 137:4 (6.61.14d).
+
+### Proposals for the shared renderings
+- **The refrain 6.53.5–7c:** `athem asmabhyam randhaya` → `ואז הכנע אותו לנו` (a formula row for §8).
+- **New words, 6.53:** *práyatadakṣiṇa* `שהושיט את שכר־הכוהנים`; *áditsant* `שאינו רוצה לתת`; √*mrad* `ריכך`; *ā́rā* `מרצע` (as SVU 5.8); √*tud* `ניקר` (as 10.16.6a); √*rikh* `שרט`; *kikirā́* `קרעים`; *brahmacódana* `מדרבן־הנוסח`; *góopaśa* `שגדילו (עור) פרה (?)`; *paśusā́dhana* `מביא־הבהמות־להצלחה`; *goṣáṇi* `זוכה־פרות`; *aśvasā́* `זוכה־סוסים`; *vājasā́* `זוכה־פרסים`.
+- **6.54–6.55:** *mā́kīm* `אַל … אף אחת`; *kévaṭa* `בור`; *ánaṣṭavedas* `שרכושו אינו אובד`; *kádā caná* `אף פעם`; *ajā́śva* `שסוסיו תישים`; *didhiṣú* `המבקש (לאישה)`; *niśr̥mbhá* `בטוח־הצעד (?)`; *janaśrī́* `תפארת־האנשים (?)`.
+- **6.56–6.58:** *karambhā́d* `אוכל דייסת־השעורה`; *mantumant* `רב־העצה`; *úpāvasu* `שהטוב קרוב אליו`; *rít* `זורם`; *vā́japastya* `שהפרס בביתו`; *árpita* `קבוע`; *dūtī́* `שליחות`; *úd* √*vr̥j* int. `הניף מעלה שוב ושוב`; *Sūryā* `סוּרְיָא` (by hand).
+- **6.59–6.60:** *deváśatru* `שהָאֵלִים אויביו`; *ihéhamātar* `שאימותיו כאן וכאן`; *okivás* `מורגל`; *ádana* `אכילה`; *joṣavāká* `דברי־עונג (?)`; *pajrahoṣín* `דשן־הנסך (?)`; *párā* √*vr̥j* `הרחיק הלאה`; *viśvā́yupoṣas* `ששגשוגו לכל אורך החיים`; *ukthávāhas* `נישא־האמירות`; *sáhastama* `בעל־העוז ביותר`; √*irajy* `משל`; *vighanín* `ההורג לכל עבר`; *vā́javant* `בעל־פרסים`; √*svaj* `חיבק`.
+- **6.61:** *r̥ṇacyút* `מזיז־החובות (?)`; √*khād* `נגס`; *avasá* `מזון`; *bisakhā́* `חופר שורשי־לוטוס`; *pārāvataghnī́* `הורגת־המרחק (?)`; *áhruta* `בלתי־נעקם`; *saptásvasar* `ששבע אחיות לה`; *sújuṣṭa* `שהתענגו עליו היטב`; *stómya* `ראוי־לשבח`; *upastútya* `ראוי לשבח־הקריאה`; *apástama* `רב־העשייה ביותר`; *vibhván* `להקיף (?)`; *veśyà* `שכנות (?)` (4.26.3c `חווה`).
+- **Recorded splits:** *evá* `ממש` (6.54.1c, 2c); *parástāt* (6.54.10a); *jātá* n. pl. `הילודים` (6.61.12b); √*yu* 1 `משך` (6.57.6a, 6.60.2d); *padá* `מדרך` (6.59.6d); √*brū* with *úpa* `פנה אל` (6.61.5b, as 2.30.11b). **Collisions:** *áṣṭrā* and *todá* `מלמד`; *avasá* and *ánna* `מזון`; *rít* and √*sr̥* `זורם`; *kévaṭa* and *vavrá* `בור`; *paśupā́* and *paśurákṣi* `שומר־הבהמות`.
+
+### Lessons for the guidelines
+- None new. (`מסביב ל־` + a possessive dative says "around": found only in the reading aloud.)
+
 ## Parallels index
