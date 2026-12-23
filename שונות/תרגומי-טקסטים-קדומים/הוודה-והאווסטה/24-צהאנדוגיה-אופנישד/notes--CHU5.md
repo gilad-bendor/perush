@@ -31,7 +31,7 @@ Drafted after reading BAU 6.1–6.3 (annotated, notes) whole; then compared with
 - **5.10.7, 5.24.4a** the caste words stand: `רחם־ברהמין … רחם־כלב, או רחם־חזיר, או רחם־צַ'אנְדָאלָה`; *kapūya* `מסריח`. One plain sentence in the note; a footnote at 5.10.7b.
 - **5.10.8a** parsed "those who go by neither road become these small creatures" (BAU 6.2.16p has the same shape).
 - **5.10.9** *brahmahan* `הורג ברהמין`; *patanti* `נופלים`; "he who consorts" `המתהלך איתם`, repeated in 5.10.10a. 5.10.10b *śuddhaḥ pūtaḥ* `נקי, מטוהר` (BAU 5.14.8f).
-- ***ātman vaiśvānara*: one solution.** `הנפש וַאישְׁוָנָרָה`, the epithet as a name after the noun, without an article; `הזאת` after it when *imam / etam* stands. The Sanskrit names of 5.12–5.17 are masculine; since `נפש` is feminine they are feminine or neutral nouns, in single quotation marks, and return so in 5.18.2: `'טובת־הזוהר'` (*sutejas*), `'בעלת כל הצורות'` (*viśvarūpa*, RV), `'נפרדת־הדרכים'` (*pṛthagvartman*), `'הרחבה'` (*bahula*), `'העושר'` (*rayi*, RV), `'הבסיס'` (*pratiṣṭhā*). Said in the note and a footnote at 5.11.2b.
+- ***ātman vaiśvānara*: one solution.** `הנפש וַאישְׁוָנָרָה`, the epithet as a name after the noun, without an article; `הזאת` after it when *imam / etam* stands. The Sanskrit names of 5.12–5.17 are masculine (*pratiṣṭhā* is a feminine noun); since `נפש` is feminine they are feminine adjectives or nouns of either gender, in single quotation marks, and return so in 5.18.2: `'טובת־הזוהר'` (*sutejas*), `'בעלת כל הצורות'` (*viśvarūpa*, RV), `'נפרדת־הדרכים'` (*pṛthagvartman*), `'הרחבה'` (*bahula*), `'העושר'` (*rayi*, RV), `'הבסיס'` (*pratiṣṭhā*). Said in the note and a footnote at 5.11.2b.
 - ***cakṣus* `העין`** in 5.13.2d and 5.18.2a only: there it is a limb between head and feet. Everywhere else `הראייה`.
 - ***saṃdeha*** `הגֵּו` (the trunk). ***adhi-√i*** `לומד`. ***upa-√ās* with two accusatives** `סוגד ל־X כנפש`.
 - **5.18.1c *abhivimāna*** `*הנודעת כ'אני' (?)*`, after the commentary and MW; marked uncertain. *prādeśa* `זרת` (AB).
@@ -81,7 +81,7 @@ Drafted after reading BAU 6.1–6.3 (annotated, notes) whole; then compared with
 - Man is made of what is poured: faith, Soma, rain, food, seed (5.4–5.9). He goes back to the fire he came from (5.9.2).
 - The dead on the second road pass through every form of water and grain; the hardest stage is to be eaten by the right man (5.10.6).
 - Conduct chooses the next womb, and the text ranks the wombs without shame (5.10.7).
-- A third place, with no road: "Be born! And die!" (5.10.8).
+- A third place, with no road: "Be born! Die!" (5.10.8).
 - Six learned men each worship a part and prosper; each would have lost that very part of his own body (5.12–5.17).
 - Eating is sacrifice, the mouth is the altar fire, and one man's meal feeds the sun, the moon and the winds (5.18–5.23).
 - The world waits for the knower's meal like hungry children around their mother (5.24.5).
