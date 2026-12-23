@@ -850,7 +850,7 @@ RESERVED = [
     (W + alt("שבת", "השבת", "שבתו", "שביתה", "וישבות", "שבתה", "שבות") + E, None, "the root שבת never (Gen 2:2–3): ḥtp = נָח (Ex 20:11 `וַיָּנַח`)"),
     (W + alt("נשמה", "נשמת", "נשמתו", "נשמות") + E, None, "ṯꜣw = רוּחַ (the dossier's E130); נְשָׁמָה never (Gen 2:7 in the apparatus)"),
     (W + alt("נחם", "ניחם", "נחמתי", "וינחם", "נחמה", "התנחם", "נחמו") + E, None, "the root נחם never (Gen 6:6–7): no Egyptian word for 'regret' in the Cow"),
-    (W + alt("התעצב", "ויתעצב", "עצב", "עצבון", "עיצבון") + E, None, "עצב never (Gen 6:6, 3:16–17)"),
+    (W + alt("התעצב", "ויתעצב", "עצב", "עצבון", "עיצבון", "תתעצב", "יתעצב", "מתעצב", "נעצב", "עצוב") + E, None, "עצב never (Gen 6:6, 3:16–17)"),
     (W + alt("מחה", "אמחה", "ימחה", "נמחה", "מחו", "מחית") + E, r"\bMḥy,t|tla852587", "the root מחה never (Gen 6:7, 7:4, 23): render the Egyptian verb by its own sense"),
     (W + alt("שחת", "השחית", "השחיתו", "נשחת", "נשחתה", "משחית", "המשחית", "להשחית", "אשחית", "ישחית", "שחתה", "שחיתות", "השחתה", "שחתו") + E + r"(?<!משחת)", None, "the root שחת never (Gen 6:11–13, 17, 9:11, 15): render the Cow's verbs of killing by their own sense (smꜣ = הָרַג …)"),
     (W + alt("יצר", "יצרו", "יצרה", "יצרי", "וייצר", "יוצר", "יוצרו", "יוצרם", "ייצר", "יצרתי") + E, r"qmꜣ", "the root יצר only for qmꜣ 'create' [equivalent Gen 2:7] (the noun יֵצֶר of Gen 6:5 never; qd 'build' = בָּנָה)"),
