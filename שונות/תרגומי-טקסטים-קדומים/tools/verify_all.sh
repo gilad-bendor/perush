@@ -17,12 +17,16 @@ wisdom	ספרות-החכמה-והצדיק-הסובל/wisdom_tools.py verify --st
 lam-LU	קינות-על-ערים/lament_tools.py verify LU --strict
 lam-CA	קינות-על-ערים/lament_tools.py verify CA --strict
 lam-LSU	קינות-על-ערים/lament_tools.py verify LSU --strict
+lam-LNI	קינות-על-ערים/lament_tools.py verify LNI --strict
+lam-LER	קינות-על-ערים/lament_tools.py verify LER --strict
 temple	בניין-המקדש/temple_tools.py verify GU --strict
 neth-IS	העולם-התחתון/netherworld_tools.py verify IS --strict
 neth-IN	העולם-התחתון/netherworld_tools.py verify IN --strict
 neth-NE	העולם-התחתון/netherworld_tools.py verify NE --strict
 neth-GEN	העולם-התחתון/netherworld_tools.py verify GEN --strict
 neth-DD	העולם-התחתון/netherworld_tools.py verify DD --strict
+neth-DGA	העולם-התחתון/netherworld_tools.py verify DGA --strict
+neth-IBL	העולם-התחתון/netherworld_tools.py verify IBL --strict
 neth-ER*	העולם-התחתון/netherworld_tools.py verify ER --strict
 kings-EA	אגדות-מלכים/kings_tools.py verify EA --strict
 kings-SB	אגדות-מלכים/kings_tools.py verify SB --strict
@@ -36,7 +40,7 @@ kings-AK	אגדות-מלכים/kings_tools.py verify AK --strict
 kings-RE	אגדות-מלכים/kings_tools.py verify RE --strict
 kings-ID	אגדות-מלכים/kings_tools.py verify ID --strict
 ur3	אגדות-מלכים/ur3_tools.py verify all --strict
-kol	קולות-היום-יום/kol_tools.py verify LOVE PROV LET --strict
+kol	קולות-היום-יום/kol_tools.py verify LOVE PROV LET ELE --strict
 prophecy	נבואה-ומלכות/prophecy_tools.py verify --strict
 maqlu*	כשפים-ולחשים/maqlu_tools.py verify --strict
 canon	קנון-בית-הטבלה/canon_tools.py verify all

@@ -144,3 +144,16 @@ The project's `3-הקינה-על-שומר-ואור/renderings.md` binds its own 
 ## 11. 2026-12-23 harmonization (after Round 11)
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *maš₂-anše* `בהמות` (was `חיות`, *u₂-ma-am*'s in LSU 21; the Curse of Agade 159): LSU 47, 131, 421; *nitalam* `בת־זוג` (was `רעיה`): LSU 125; `מִצֵּאת` vocalized: CA 195. Confirmed: *nesaĝ* `ביכורים`, *ni₂ te-en* `צינן את עצמו` (now every corpus).
+
+## 12. Round 12 run 2 (2026-12-23): projects 4 and 5, the Laments for Nibru (LNI) and Eridug (LER)
+The fixed strings of each text stand in its `project.md` ("Repeated strings"). The corpus rules from them:
+- **Names:** Nibru `נִיפּוּר` (then `ניפור`), Eridug `אֶרִידוּ`, Isin `אִיסִין`, Išme-Dagan `אִישְׁמֶה־דָּגָן`, Aruru `אֲרוּרוּ`, Iri-saĝrig `אִירִי־סַגְרִיג`. Rubrics as in the older laments.
+- **"How long?":** *me-na* `מתי`; *en(₃)-še₃* `עד מתי`; *en-na-me-še₃* `עד אימתי`. "Now": *i₃-ne-eš₂* `עתה`; *a₂-še* `הנה עתה`.
+- **Return:** *ki-bi … gi₄* `למקומו השיב / שב`; *ki-bi-še₃ … ĝar* `במקומו שָׂם`. *gi₄-gi₄*, *še₈-še₈*, *kiĝ₂-kiĝ₂*, *naĝ-naĝ* are *marû* stems: the Hebrew verb is not doubled.
+- **Mercy:** *arḫuš* `רחמים`; *šag₄-ne-ša₄* `תחינה` (the letters, proverbs and A Man and his God: `תחנונים`). *ib₂-si* `די!`; *muš₃-am₃* `רַב!`.
+- **Split by sense:** *niĝ₂-gig* done, or of a god, `תועבה`; the Emesal *aĝ₂-gig* `מרירות`.
+- **Body:** *ur₅* `כבד` (*ur₅ sag₉* `כבד נאה`, *ur₅ uš₂* `כבד מת`); *šag₄ sag₃* `לב נכה`; *ni₂ sun₅-sun₅* "humble oneself".
+- **Harm:** *šu ḫul dug₄* `יד רעה שלח ב־`; *šu pe-el-la dug₄* `יד טמאה`; *suḫ₃* `נבוך` / `בלבל`; *gir₅* `זר`.
+- *suḫ* "tear out, pull": `נעקר` of a building's ornament (LER A44, starred), `נבחר` in *me-bi me-ta suḫ* "chosen from among the *me*" (LNI 220).
+- *kud* `גדע` (`כרת` is kept for a covenant); *sud* of years `ארך`, of place `רחק`; *sed₄* `צָנַן` / `צינן` (`הצטנן` reads "caught a cold"); *ki-ulutim₂* `מקום ההולדת`.
+- **Grammar:** a line-final *-a-am₃* is a plain past. *ba-ra-* with a verb of motion is "out of", before *zu* and *pad₃* the emphatic negation `בַּל`. *ḫe₂-* + *ḫamṭu* affirms (`אכן`), *ḫe₂-* + *marû* wishes, unless a negative twin shows a statement (LER C8 / C33). *-b-* is the people, the house or the enemy, never the lord.

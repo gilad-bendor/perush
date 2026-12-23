@@ -30,7 +30,7 @@ BOOKS = ['שיר השירים', 'משלי', 'קהלת', 'בראשית', 'שמו�
 BOOK_RX = '|'.join(sorted(map(re.escape, BOOKS), key=len, reverse=True))
 REF = re.compile(r'\((?:[^()]*?[;,]\s*)?(' + BOOK_RX + r') ([א-ת"]+):([א-ת"]+)(?:[–-][א-ת"]+)?[^()]*\)')
 TAG = re.compile(r'\[(cognate|equivalent|divergence|absent)[^\]]*\]')
-PROJ_NAME = {'LOVE': '1 love', 'PROV': '2 proverbs', 'LET': '3 letters'}
+PROJ_NAME = {'LOVE': '1 love', 'PROV': '2 proverbs', 'LET': '3 letters', 'ELE': '4 elegies'}
 
 
 def bullets(path):

@@ -607,3 +607,10 @@ The project's `6-חלומו-של-דומוזיד/renderings.md` (names, ~60 terms
 ## 14. 2026-12-23 harmonization (after Round 11)
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *mu-ud-na* (= *nitalam*) `בן־זוג` (was `בעל`, which stays *dam*'s): Inana's Descent 384.
+
+## 15. Round 12 run 2 (2026-12-23): projects 7 and 8, Dumuzid and Ĝeštin-ana (DGA), Inana and Bilulu (IBL)
+Fixed strings: each `project.md`. What Inana's Descent and Dumuzid's Dream already had is copied wherever the Sumerian agrees (DGA 1, 2, 22, 30, 32, 33, 51, 65, 66). New rules:
+- *ki-ĝar(-ra)* `תמורה` "substitute"; *ni₂-te-na* (DGA 13) `במקום עצמה` (starred: also "in her fear"); *a šeš-ĝu₁₀* `הוֹי אחי`; *ud … si* `ימיו מלאו`; *du₈* (feet) `התיר`, *bur₂* (a person) `שחרר`.
+- *-da- sa₂* `השתווה עם`, one verb at both ends of IBL; *i-lu za-ra* `נהי לך`; *edin-lil₂* `ערבת־המשב`; *ummud* `נאד`; *šu ĝar gi₄* `גמול השיב`; *ki-ulutim₂* `מקום ההולדת`.
+- *udug* and *lamma* as a pair `רוּחַ־הַמָּגֵן`, `אֵלַת־הַמָּגֵן` (as Nergal's canon hymn, NG 87); a *udug* alone stays `רוֹבֵץ` (GEN).
+- *suḫ* of branches `נסח` (GEN 30, 73, 117, 144), beside *bur₁₂* of roots `עקר`: confirmed. Lugalbanda in the Mountain Cave has `קטף` in the same formula; the change is proposed to the lead (`../reports/round-12/run-2.md`).
