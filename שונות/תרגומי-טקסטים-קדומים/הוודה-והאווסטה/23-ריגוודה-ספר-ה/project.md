@@ -774,5 +774,91 @@ name against its source, every cross-reference to a translated line, and the lem
 **For the coordinator:** (1) formula for §8 as proposed: `אחרי הנוסעים אל הנוי התגלגלו המרכבות.` (2) *rudrá* in the plural is `הרוּדְרָה`, in an address too (for 5.57–5.61, 5.87).
 (3) *kávandha* returns in 5.85.3: `חבית`, as here, unless a separate word is wanted for both places.
 
+## RV5.57–5.64 (part 8: the end of the Marut cycle – the double refrain 57.8 = 58.8, "none eldest" 5.59–60, the generous woman and Night the messenger 5.61; Mitra and Varuṇa – the throne 5.62, the rain 5.63, Mitra's road 5.64; translator 3, Round 11 run 1)
+
+### Scope
+RV 5.57–5.64, 280 pādas (32 + 32 + 32 + 32 + 59 + 36 + 28 + 29), all drafted, three passes, built.
+
+### Sources consulted
+Zurich text and morphology, Grassmann's dictionary. **All 280 lines were formed from the Sanskrit and saved before `tr` (Griffith, Geldner, Grassmann, Renou) and Jamison's commentary V.57–V.64 were opened;** about 45 were then revised.
+The comparison changed the sense in 5.58.4d, 5a; 5.59.3b; 5.60.1b, 6cd; 5.61.2c–3a, 6a, 8b; 5.62.5a; 5.64.2cd, 4d, 5d, 6a, 7b–c. Elizarenkova was not read (so the file headers do not name her).
+Quotations with an author's name were checked by script against that author's stanza in `tr`, or Jamison's file.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| **5.57.8 = 5.58.8** | `הוי, גברים, מַרוּטִים, רַחֲמוּ עלינו, / עצומי־השפע, בני־אלמוות, יודעי הסדר, / שומעי־האמת, משוררים, צעירים, / שהריהם רמים, פורחים ברום!` | *ukṣámāṇāḥ* is √*vakṣ* "grow" (Zurich, Geldner, Renou, Jamison), `פרח` as in part 7; `יודעי הסדר` without a maqaf as 10.15.1c, 4.19.7b |
+| 5.57.4b *yamā́ḥ* | `תאומים` | the noun, not Yama (name licence); so *yā́man* 5.58.7a, *yáma* "bit" 5.61.2c |
+| 5.57.5d *arkā́ḥ* | `זִמְרֵי השמים` | "songs", with Renou; "choirs / singers" Geldner, Griffith (note) |
+| 5.57.7c | `קילוס עֲשׂוּ לנו` | literal; that gods are asked for praise puzzles Jamison (note) |
+| 5.58.1b | `את להקת המַרוּטִים, של החדשות יותר (?)` | as 5.53.10b: feminine, nothing supplied |
+| 5.58.4b *vibhvataṣṭá* | `שחושל בידי וִיבְּהְוַן` | as 3.49, 4.36, 5.42 |
+| 5.58.4d *sádaśva* | `שסוסיו אמיתיים` | "having true horses" (Jamison); "good horses" is *sváśva* |
+| 5.58.5a | `אין בהם אחרון; כמו ימים / עוד ועוד הם נולדים` | the break inside the pāda (Jamison) |
+| 5.58.5d *mimikṣuḥ* | `*נדבקו יחד (?)*` | √*myakṣ*; "joined together" Geldner, "equipped themselves" Jamison |
+| 5.59.1a *akran* | `שאג המרגל` | √*krand* (Zurich, Geldner, Renou); √*kram* Jamison. Who the spy is stays open |
+| 5.59.3b | `כמו השמש – העין` | *sū́ryaḥ* is a nominative: not "the sun's eye", which is 5d |
+| 5.59.6a–b, **5.60.5a** | `אין בהם בכיר, אין בהם קטן ביותר … אין בהם אמצעי` | the same two words in both hymns |
+| 5.60.1b *ví cayat kr̥tám* | `ימיין לנו את (ההטלה) הזוכה` | dice language (Geldner, Renou, Jamison); *kr̥tá* as 10.34.6d |
+| 5.60.5d | `טובת־חליבה פְּרִשְׁנִי – ימים בהירים למַרוּטִים` | no verb, none supplied |
+| 5.60.6c | `משם, … או עתה, על זו שלנו` | *asya* taken with *havíṣaḥ* |
+| 5.61.2c–3a | `על הגב – המושב? …` | the questions go on; "where" is not written, so not added |
+| **5.61.3c** *putrakr̥thé* | `כמו בנות־זוג בעשיית בן` | literal; childbirth (Griffith, Grassmann) or the bed (Geldner, Renou) in the note |
+| 5.61.5a *sánat* | `תזכה היא` | "gain" (Griffith, Grassmann, Jamison), not "gave" (Geldner, Renou) |
+| **5.61.6a** *śáśīyasī* | `מתמידה יותר` | a word: the queen Śaśīyasī belongs to the later legend (note). 4.32.3a has `הרב יותר`: a split by sense |
+| 5.61.8b *bruve* | `כך הוא נקרא` | passive 3 sg. (Geldner, Renou), **against Zurich's** 1 sg.: the subject is in the nominative |
+| 5.61.8c *vaíradeya* | `תשלום־הדמים` | blood money; Hebrew idiom, footnote |
+| 5.61.9c, 10bc | `פּוּרוּמִילְהָה`, `בן וִידַדַשְׁוָה`, `טַרַנְטָה` | names (Geldner, Renou); Jamison takes the first and third as words (note), and hears an erotic pun in the stanza (note) |
+| 5.61.18c | `"החשק שלי אינו סר."` | only the words; the marriage legend in the note |
+| 5.61.19b *gómatīḥ* | `לאורך בעלות־הפרות` | not a river's name; note |
+| **5.62.1a** *ápihita* | `בסדר סגור הסדר היציב שלכם` | *ápihita* `סגור` as 1.32.11c; "hidden / covered" in the note |
+| 5.62.5a | `על המראה המפורסם, *הגדל (?)*, הרחב` | object of "guard" (Jamison); *várdhat* does not agree; *ánu* left untranslated |
+| 5.62.8d | `את אַדִיטִי ואת דִּיטִי` | the names, as 4.2.11d |
+| 5.63.3a–b | `… אדוני השמים, / (ואדוני) הארץ, (הם) מִיטְרָה וְוַרוּנָה` | nominatives, not an address |
+| 5.63.5d, 6d | `הַזּוּ`, `הַמְטִירוּ` | imperatives (Zurich, the translators); Jamison: perhaps indicative |
+| 5.64.2d *jóguve* | `הוא משמיע שוב ושוב` | 3 sg. (Zurich, Geldner); 1 sg. Grassmann, Jamison; passive Griffith, Renou |
+| 5.64.3b | `בדרך מִיטְרָה` | the name; the "friend" is in the note and the intro |
+| 5.64.6a | `לנו, אשר בתוכנו` | *yéṣu* refers to *naḥ* (Renou, Jamison) |
+| 5.64.7b | `שפרותיו זוהרות, בשלטון־הָאֵלִים` | words (Jamison), not the patron "Devakṣatra Ruśadgu" (Geldner, Renou) |
+| 5.64.7cd | `כמו (ששוטפים) … ברגליים רוּצוּ הנה` | √*dhāv* "rinse" and "run"; the bracket makes the pun readable |
+| 5.64.7e | `אַרְצַ'נָאנַס` | a name |
+
+### Open decisions for the user
+- 5.61.3c, 5.61.9: how plainly the notes should say what the similes mean (now: both readings, one sentence each).
+- 5.64.7b: words, as here, or a name.
+
+### The text on its own terms
+- The gods come to the thirsty as springs (5.57.1), and make rain of their own sweat (5.58.7).
+- Equality is a praise: spokes without a last one, twins, brothers without an eldest (5.57.4, 5.58.5, 5.59.6, 5.60.5).
+- From them come the king, the boxer and the owner of true horses (5.58.4).
+- The poet does not know in which heaven they are, and says so (5.60.6).
+- Generosity decides who is "a man": a generous woman is better than a male who gives nothing (5.61.6–8).
+- Order lies behind order, and the throne is named only at the end of its riddle (5.62.1, 5–8).
+- The sun that rain hides (5.63.4) is the chariot that the hymn ends with (5.63.7).
+
+### Key parallels
+Shared motifs of cultures that never met: "who are you and where do you come from", Josh 9:8 (5.61.1a); Abigail and Nabal, 1 Sam 25:3 (5.61.6b); a hand to the poor, Prov 31:20 (5.61.7a); the arm under the head, Song 2:6 (5.61.5d);
+rain that makes the earth give birth, Isa 55:10 (5.58.7b); the wings of the wind, Ps 18:11 (5.58.7c); heavens that dripped, Judg 5:4 (5.58.7d); who are these that fly, Isa 60:8 (5.59.7a); the bridegroom, Isa 61:10 (5.60.4a); brothers, Ps 133:1 (5.60.5b);
+mountains that quake, Isa 63:19, Hab 3:10 (5.57.3b, 5.60.3a); the myriads that stand, Dan 7:10 (5.62.1c); the throne's foundation, Ps 89:15 (5.62.5c); he looks down, Ps 113:6 (5.62.8d); the thundering voice, Ps 77:18, 29:3 (5.63.3c, 6a);
+arms that gather, Isa 40:11 (5.64.1c); the wide place, Ps 18:20 (5.64.6c).
+Divergences: the thirsty hart, Ps 42:2 (5.57.1d); the army with no straggler, Isa 5:27, Joel 2:8 (5.58.5a, 5.59.6a); reeling at sea, Ps 107:27 (5.59.2b); night to night, Ps 19:3 (5.61.17a); seven pillars, Prov 9:1 (5.62.6d);
+the sun covered with a cloud, Ezek 32:7 (5.63.4c); the chariots of the sun, 2 Kgs 23:11 (5.63.7d).
+
+### Proposals for the shared renderings
+- **Formula for §8:** 5.57.8 = 5.58.8, the four lines above.
+- **Names (by hand):** Śyāva `שְׁיָאוָה` (short for the poet's name), Vaidadaśvi `בן וִידַדַשְׁוָה`, Taranta `טַרַנְטָה`, Dārbhya `בן דַּרְבְּהָה`, Rathavīti `רַתְהַוִיטִי`, Arcanānas `אַרְצַ'נָאנַס`; Purumīḷha as §3.1.
+- **New words, Maruts:** *vā́śīmant* `בעל־גרזן`; *pŕ̥śnimātar* `שאימו פְּרִשְׁנִי`; *súsadr̥ś* `דומה מאוד`; *piśáṅgāśva* `שסוסיו אדמונים`; *aruṇā́śva* `שסוסיו אדומים`; *prátvakṣas* `רב־החיל`; *purudrapsá* `רב־הטיפות`; *añjimánt* `בעל־הקישוטים`;
+  *tveṣásaṃdr̥ś* `סוער־המראה`; *satyaśrút* `שומע־האמת`; *br̥hádgiri* `שהריו רמים`; *āśvàśva* `מהיר־סוסים`; *khā́dihasta* `שצמידים בידיו`; *dhúnivrata* `שתקנתו שאגה`; *udavāhá* `מוביל־המים`; *muṣṭihán* `המכה באגרוף`; *bāhújūta* `מומרץ־הזרועות`;
+  *rábhiṣṭha* `הפראי ביותר`; *vīḷupaví* `קשה־החישוק`; *ajyeṣṭhá*, *ákaniṣṭha*, *ámadhyama* `שאין בו בכיר / קטן ביותר / אמצעי`; *ácarama* `שאין בו אחרון`; *nabhanú* `מבוע`; √*mā* 2 `המה`; *vará* `חתן`; *raivatá* `בן־עשירים`.
+- **New words, 5.61:** *códa* `דורבן`; *kathám* `כיצד` (*kathā́* `איך`); *putrakr̥thá* `עשיית בן`; *ádevatra* `שאין פניו אל הָאֵלִים`; *arādhás* `חסר־המתת`; *vaíradeya* `תשלום־הדמים`; √*rap* `מלמל`; *yā́mahūti* `קריאת־המסע`.
+- **New words, Mitra and Varuṇa:** *yatáraśmi* `מרוסן־המיתרים`; *dhr̥tádakṣa* `מחזיק־הכישרון`; *ákravihasta* `שידו בלי דם`; *híraṇyanirṇij* `לבוש־זהב`; *áyasthūṇa* `שעמודו מתכת`; *sahásrasthūṇa* `בעל אלף העמודים`; *aśvā́janī* `שוט־סוסים`;
+  *tílvila* `פורה`; *báṃhiṣṭha* `הצפוף ביותר`; *ádhigartya* `אשר על הכס`; *tanyú* `רועם`; *jāryà* `חיבה (?)`; *áhiṃsāna* `שאינו פוגע`; *devákṣatra* `שלטון־הָאֵלִים`; *rúśadgav* `שפרותיו זוהרות`.
+- **Collisions:** *syandrá* (part 7) and *tū́rṇi* (3.3.5c) `שועט`; *vr̥ṣṭí* and *varṣá* `גשם`; *aruṇá* and *róhita* `אדום`; √*śrī* `להתפאר` beside *śrī́* `תפארת`; `שמש` is masculine in 5.63 (`נודד`, `אותו`), as *sū́rya*.
+
+### Progress log
+- Drafted 5.57 → 5.64, own lines first. The word notes were generated from the Zurich tags and **re-read one by one**: seven glosses corrected; every departure from a tag is stated at the word (5.59.6d, 5.61.8b), and case names were supplied where Zurich gives none (5.57.6b, 5.57.8, 5.58.8).
+- Pass (a): nominatives that read as addresses (5.59.6d, 8a; 5.63.3b; 5.64.7a). Pass (b), by script both ways: the splits and collisions above. Pass (c): `לזה ששיבחוֹ` 5.61.5c (whom the poet praised, not who praised him); imperatives vocalized.
+- `verify RV5.57-64 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
 ## Parallels index
 (generated by `../build_parallels_index.py` at the end of the run)
