@@ -76,7 +76,7 @@ The reviewer scans notes and intros for the reserved words too: a note may *quot
 | LÚ-*natar* "manly deed"; LÚ-*nili* | `גַּבְרוּת` (vocalized); `כדרך גבר` | `גבורה` (gated) | |
 | UR.MAḪ-*aš iwar*, GIM-*an*, *māḫḫan* | `כאריה` | | |
 | **The god and the king** | | | |
-| ***parā ḫandandatar*** (AH's key word: the deity's just disposing, which goes before one and sets things right) | `הַנְהָגָה יְשָׁרָה` (F66) | `השגחה`, `צדק`, `נס` | *ḫandant-* is `ישר` in the prayers, *ḫandandatar* alone `יושר` (AH 46); *parā* "forth" is the leading. HPM leaves it untranslated; the literature says "divine justice", "providence", "miraculous power": the note at AH 2 lists them. PP 2:176 has `היושר החוצה`: a split for the lead |
+| ***parā ḫandandatar*** (AH's key word: the deity's just disposing, which goes before one and sets things right) | `הַנְהָגָה יְשָׁרָה` (F66) | `השגחה`, `צדק`, `נס` | *ḫandant-* is `ישר` in the prayers, *ḫandandatar* alone `יושר` (AH 46); *parā* "forth" is the leading. HPM leaves it untranslated; the literature says "divine justice", "providence", "miraculous power": the note at AH 2 lists them. PP 2:176 and PD 1:126 too since 2026-12-23 |
 | *parā ḫandant-* (of a man, AH 48–49); *parā ḫandāi-* (AH 20) | the same words (`מונהג ביושר`; `הנהיגה אותי ביושר`) | | |
 | *kanešš-*; *kaneššuwar* "(show of) recognition, favour" | `הכיר ב־`; `ההכרה (של אִשְׁתַּר בי)` | `חסד`, `חן` | HL1 354, HE 4:16 have `הכיר`: ↔ Ruth 2:10 |
 | *āššul* ; *āššu ḫark-* | `טובה`; `החזיק … בטוב` | `חסד` | |
@@ -139,7 +139,7 @@ gives the Akkadian with a Hebrew gloss.
 **Words for HT, PC, TP, AH:** *takkešš-* `עשה`; *pangarit* `בהמון`; *ḫullanza-* `תבוסה`; *ḫulla-* of a tablet or a word `התנגד ל־`; *ḫink-* `הגיש`, *ḫenkur* `שי`; *dāla-*, *dāliya-* `הניח`; *parā pai-* `מסר`; *aniya-* (seed) `זרע`;
 *ḫazziya-* `חבט`; *ḫuittiya-* `משך`; *ḫališšiya-* `ציפה`; *ṢIMDU* `צמד`; *iyanniya-* `יצא לדרך`; *tunnakkeššar*, É.ŠÀ `החדר הפנימי`; *ašandul(atar)* `חיל־מצב`; *šunna-* `מילא`; ARAD-*natar* `עבדוּת`; *šardiya-* `עוזר`, *šardiyatar* `עזרה`; *zai-* `עבר`;
 *kuer-* `חתך`; *tiya-* `צעד`; *turiya-* `רתם`; KIN `מלאכה`; *lā-* `התיר`; *arawaḫḫ-* `פטר`; *āšš-* "remain" `נותר`; IMITTU `חנית`, *māri-* `רומח`; {GIŠ}*tūri-* `כידון`; TĀPAL `זוג`; *ḫark-* + participle: a state (`היה … ` / the perfect by sense).
-IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Akkadian version's words stand in `{אכדית: …}`: the gates now read them, licensed by the Akkadian line.
+IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s); *uppa-* "send over" = `העביר` (2026-12-23; the prayers, the vows). The Akkadian version's words stand in `{אכדית: …}`: the gates now read them, licensed by the Akkadian line.
 **Traps:** `יְיַשֵּׁב` (*ašeš-*), `גָּבַרְתִּי` (*tarḫ-*), `יְדֵי`, `אֲמָהוֹת`.
 
 ## G3. Merged from translator 1 (HT, PC; 2026-12-23; accepted by the coordinator; the full tables: `2-…/project.md`, Proposals)
@@ -150,7 +150,7 @@ IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s). The Ak
 *appezziyan* `לאחר מכן` / `ולבסוף`; *maniyaḫḫ-* `הפקיד`, iterative `ניהל`.
 **Trap:** `עירום` "naked", never `ערום` ("cunning").
 
-**Superseded by reviewer 2 (2026-12-23):** *duddu-* `*חומל*` (not `רחמן`: `רחם` is *genzu-*'s); *šart-* `*מרח*`; *iškunaḫḫ-* `*סימן*` (`ייעד` is *lamniya-*'s, AH); *nāwi* + present `טרם` + past ("had not yet"); *šaggaḫḫi* `איני יודע`; *uppa-* `שיגר`; *artari* / *arta* `עומד`.
+**Superseded by reviewer 2 (2026-12-23):** *duddu-* `*חומל*` (not `רחמן`: `רחם` is *genzu-*'s); *šart-* `*מרח*`; *iškunaḫḫ-* `*סימן*` (`ייעד` is *lamniya-*'s, AH); *nāwi* + present `טרם` + past ("had not yet"); *šaggaḫḫi* `איני יודע`; *uppa-* `העביר` (2026-12-23, was `שיגר`); *artari* / *arta* `עומד`.
 
 ## G4. Merged from translator 1 (TP; 2026-12-23; accepted by the coordinator; the refrain's and the other tables: `3-…/project.md`, Proposals)
 **Words for AH and part II:** *waggariya-* `מרד`, act. `המריד`; *išduwa-* `נודע`; *munnai-* `הסתיר`; *weḫ-* `הסתובב`; *mārša-* / *maršatar* `רמאי` / `מרמה`; *pangariya-* `התפשט`; *makkešš-* `רב`, *maknu-* `הרבה`; *ḫantezzi-* `ראשון`, EGIR-*izzi-* `אחרון`; *ḫatkišnu-* `לחץ`; *karši* `בגלוי`;
@@ -483,3 +483,8 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | AH 105 | err | `ואִשְׁתַּר, גבירתי, הייתה עמי,` |
 | AH 21 | ok | `וכאשר אבי, מוּרְשִׁילִי, נעשה אֵל,` |
 | AH 21 | err | `וכאשר אבי, מוּרְשִׁילִי, שכב עם אבותיו,` |
+
+## G6. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *uppa-* "send over" `העביר` (was `שיגר`, which is *uiya-*'s, *piya-*'s and IŠPUR's; the prayers, the vows): AH 208, 309, 330, 331, 332, PC 19.5.
+- Kept by sense: *šarā dā-* of booty, gods and the dead `נטל`, of a person or a field `לקח אליו`; *ḫaḫḫal-* `שיחים`; GAL `ראש`; *karāp-* `זלל`; *parā ḫandandatar* `ההנהגה הישרה`, now the prayers' too.

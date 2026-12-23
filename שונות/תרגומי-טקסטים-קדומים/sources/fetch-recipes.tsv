@@ -363,3 +363,8 @@ Archive-org--PD-translations/Reichelt-1911--Avesta-Reader_djvu.txt	url	work	http
 Avesta-org/vendidad_transcription.pdf	url	work	https://www.avesta.org/vendidad/vd_tr.pdf	Peterson, the Vendidad after Geldner 1896 (CC BY 4.0); control of Vd 2
 Avesta-org/vendidad_transcription.txt	pdftotext	work	Avesta-org/vendidad_transcription.pdf	pdftotext -layout
 TITUS/avest/avest096.htm	url	work	https://titus.uni-frankfurt.de/texte/etcs/iran/airan/avesta/avest096.htm	TITUS Avesta, Videvdad 2 (local only)
+# Round 12 run 6 (the pre-canonical incantations): 92 SEAL nodes by the built-in rule; the 92 base files at once
+SEAL/Incantations--pre-canonical/base/BR1/base.tsv	adhoc	work		regenerate: python3 -I -B כשפים-ולחשים/incant_tools.py base (Round 12 run 6; 92 files)
+# Round 12.5 (the Great Prayers to Nabû and Ištar)
+Rozzi-2024--Akkadian-Great-Hymns/Rozzi-2024.pdf	url	work	https://edizionicafoscari.unive.it/media/pdf/books/978-88-6969-753-1/978-88-6969-753-1_pYbqMf6.pdf	CC BY 4.0; curl gets no answer from the cloud (2026-12-23): fetch it with WebFetch (the web-fetch agent) and copy the saved file here
+Rozzi-2024--Akkadian-Great-Hymns/Rozzi-2024--layout.txt	pdftotext	work	Rozzi-2024--Akkadian-Great-Hymns/Rozzi-2024.pdf	pdftotext -layout

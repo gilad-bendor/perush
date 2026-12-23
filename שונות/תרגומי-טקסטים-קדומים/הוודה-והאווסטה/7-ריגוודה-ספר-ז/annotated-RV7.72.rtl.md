@@ -90,8 +90,8 @@
 
 ### 4a
 `ví céd uchánty aśvinā uṣā́saḥ`
-> כאשר מפציעים, אַשְׁוִינִים, השחרים,
-- **פירוק:** `ví` – ví "–", תחילית ("–"); `cét` – céd "כאשר" ("כאשר"); `uchánti` – √vas 1 "הפציע", הווה 3 רבים ("מפציעים"); `aśvinau` – aśvín- "אשוינים", זוגי קריאה ("אַשְׁוִינִים"); `uṣā́saḥ` – uṣás- "שחר", נקבה רבים נושא ("השחרים").
+> כאשר מפציעות, אַשְׁוִינִים, השחרים,
+- **פירוק:** `ví` – ví "–", תחילית ("–"); `cét` – céd "כאשר" ("כאשר"); `uchánti` – √vas 1 "הפציע", הווה 3 רבים ("מפציעות"); `aśvinau` – aśvín- "אשוינים", זוגי קריאה ("אַשְׁוִינִים"); `uṣā́saḥ` – uṣás- "שחר", נקבה רבים נושא ("השחרים").
 - **תרגומים:** גריפית': "What time the Dawns break forth in light, O Aṣvins, to you the poets offer their devotions. God Savitar hath sent aloft his splendour, and fires sing praises with the kindled fuel."; גלדנר: "Gott Savitr̥ hat sein Licht emporgerichtet; die Feuer wachen hoch auf durch das Brennholz."
 - **הערות:** *ví* √*vas* `הפציע` (ז 5.5d); *céd* `כאשר`.
 

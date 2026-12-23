@@ -1,4 +1,5 @@
-"""The Akkadian hymns and prayers corpus (Round 10 run 5, 2026-12-22): Old Babylonian texts from SEAL.
+"""The Akkadian hymns and prayers corpus: Old Babylonian texts from SEAL (Round 10 run 5, 2026-12-22) and Standard
+Babylonian texts from eBL (Round 12 run 5, 2026-12-23).
 
 Built on ../אגדות-מלכים/kings_tools.py (imported: its `base.tsv` machinery – `verify`, `build`, `fill`, `pars` – and its
 Akkadian gates RESERVED_R8, traps and proclitic regexes). Labels in the annotated files: `<TEXT>.<label>` (`AGA.v35'`);
@@ -10,6 +11,10 @@ the clean translation prints the label only, under the text's heading.
   SF   3-תפילות-הסובל             MG Man and his God · IB Ištar Baghdad · AN Anuna · MD the prayer to Marduk · MM Mama
   RH   4-הימנונות-לאל-ולמלך       PG Papulegara · HM the hymn of Hammurabi CT 21 40–42
   DV   5-תפילות-הבוחן             DA YOS 11 22 · DB YOS 11 23
+  From eBL (`_E`; codes S<god><eBL number> for the šuʾilas): UI 6-נשיאת-יד-לאשתר · UG 7-נשיאת-יד-לאלים ·
+  GU 8-ההימנונות-לגולה (BG, SYG) · GP 9-התפילות-הגדולות (GPN, GPI) · TH 10-ההימנונות-התאולוגיים (NS NM SYI ESM QN) ·
+  EL 11-רוממות-בבל (EB). Their `base.tsv` is made here from eBL's `_raw/chapter-display.json` (`base`, or by itself when it
+  is missing); stretches that are almost wholly lost are left out by the rule in `omitted()`.
 
 Usage (python3 -I -B, from any directory):
   hymn_tools.py verify KEY|all [--strict]   coverage, transliteration = base, reserved / gated words (RESERVED_H), traps,
@@ -19,6 +24,10 @@ Usage (python3 -I -B, from any directory):
   hymn_tools.py skel TEXT                   write annotated-<TEXT>.rtl.md with every label (once, never over a file).
   hymn_tools.py data TEXT FROM TO OUT       the translator's data: line, SEAL lemmas, SEAL's English (rank 3), related
         lines of this corpus with their Hebrew; at the top, the PRECEDENTS of every lemma of the range.
+        For an eBL text: OUT--source.txt (line, lemmas, related lines of every Akkadian corpus with their Hebrew, precedents)
+        and, apart, OUT--english.txt (rank 3: eBL's English and notes; Rozzi 2024 for GPN and GPI).
+  hymn_tools.py base TEXT|all               (eBL) write base.tsv again, and print what the damage rule leaves out.
+  hymn_tools.py formulas                    count every copy of every fixed formula of the eBL texts, and list the deviants.
   hymn_tools.py prec '<lemma regex>'        the Hebrew that earlier Akkadian corpora gave a lemma (from the פירוק bullets).
   hymn_tools.py pars KEY FROM TO            near-identical lines inside the corpus.
   hymn_tools.py grep KEY|all '<regex>'      `>` lines (niqqud stripped).
@@ -27,8 +36,10 @@ Usage (python3 -I -B, from any directory):
   hymn_tools.py selftest                    the gates on sample lines.
 """
 import collections
+import difflib
 import glob
 import importlib.util
+import json
 import os
 import re
 import sys
@@ -56,13 +67,101 @@ _T = {
     'DV': ('5-תפילות-הבוחן', [('DA', 'YOS-11-22--node-26600', 'The diviner\'s prayer YOS 11 22'),
                              ('DB', 'YOS-11-23--node-26977', 'The diviner\'s prayer YOS 11 23 (with AO 7031, 7032)')]),
 }
+_E = {   # eBL chapters: (text, folder under sources/eBL, title)
+    'UI': ('6-נשיאת-יד-לאשתר', [(f'SI{n}', f'Shuila-Ishtar-{n}', f'šuʾila to Ištar {n}') for n in (1, 2, 3, 4, 5, 8, 10, 11, 12, 13, 23, 31)]),
+    'UG': ('7-נשיאת-יד-לאלים', [(c, f'Shuila-{g}-{n}', f'šuʾila to {g} {n}') for c, g, n in (
+        ('SN1', 'Anu', '1'), ('SL1a', 'Enlil', '1a'), ('SL1b', 'Enlil', '1b'), ('SE1a', 'Ea', '1a'), ('SE2', 'Ea', '2'),
+        ('SD1', 'Damkina', '1'), ('SB1', 'Belet-ili', '1'), ('SB2', 'Belet-ili', '2'), ('SG1a', 'Gula', '1a'), ('SG1b', 'Gula', '1b'),
+        ('SA1a', 'Adad', '1a'), ('SA1b', 'Adad', '1b'), ('SA2', 'Adad', '2'), ('SA4', 'Adad', '4'),
+        ('SS1', 'Shamash', '1'), ('SS2', 'Shamash', '2'), ('SS3', 'Shamash', '3'), ('SS5', 'Shamash', '5'), ('SS6', 'Shamash', '6'),
+        ('SK1', 'Kakkabu', '1'), ('SK5', 'Kakkabu', '5'))]),
+    'GU': ('8-ההימנונות-לגולה', [('BG', 'Bullussa-rabi-Gula-SB', 'Bullussa-rabi\'s hymn to Gula'),
+                                 ('SYG', 'Syncretistic-Gula-SB', 'Syncretistic hymn to Gula')]),
+    'GP': ('9-התפילות-הגדולות', [('GPN', 'Great-Prayer-Nabu-SB', 'Great Prayer to Nabû'),
+                                 ('GPI', 'Great-Prayer-Ishtar-SB', 'Great Prayer to Ištar')]),
+    'TH': ('10-ההימנונות-התאולוגיים', [('NS', 'Ninurta-as-Savior-SB', 'Ninurta as Savior'), ('NM', 'Macranthropic-Ninurta-SB', 'Macranthropic hymn to Ninurta'),
+                                       ('SYI', 'Syncretistic-Ishtar-SB', 'Syncretistic hymn to Ištar'), ('ESM', 'Eris-summi-Marduk-SB', 'Syncretistic hymn to Marduk (Eriš šummi)'),
+                                       ('QN', 'Queen-of-Nippur-SB', 'Hymn to the Queen of Nippur')]),
+    'EL': ('11-רוממות-בבל', [('EB', 'Elevation-of-Babylon-SB', 'The Elevation of Babylon')]),
+}
+EBL = {c: f for _, t in _E.values() for c, f, _ in t}   # text -> eBL folder
+_T.update(_E)
 KEYS = list(_T)
 kt.HERE = HERE
 kt.PROJECTS.clear()
 for _k, (_d, _t) in _T.items():
     kt.PROJECTS[_k] = dict(dir=_d, annotated=[f'annotated-{c}.rtl.md' for c, _, _ in _t], base='tsv',
-                           texts=[(c, 'SEAL/' + f, t) for c, f, t in _t])
+                           texts=[(c, ('eBL/' if c in EBL else 'SEAL/') + f, t) for c, f, t in _t])
 KEY_OF = {c: k for k, (_, t) in _T.items() for c, _, _ in t}
+
+
+# ---- the eBL base: chapter-display.json -> base.tsv (label, normalization, `form = lemma "gloss"`, eBL's English)
+SKIPTOK = {'LanguageShift', 'BrokenAway', 'PerhapsBrokenAway'}
+
+
+def ebl_label(n):
+    if 'start' in n:
+        return ebl_label(n['start']) + '-' + ebl_label(n['end'])
+    s = str(n['number']) + ("'" if n.get('hasPrime') else '') + (n.get('suffixModifier') or '')
+    return (n['prefixModifier'] + '+' if n.get('prefixModifier') else '') + s
+
+
+def readable(line):
+    """>= 60 % of the line's words outside brackets and gaps, and at least two of them."""
+    ws = [t for t in (line['variants'][0]['reconstruction'] if line['variants'] else [])
+          if t['type'] not in SKIPTOK | {'MetricalFootSeparator', 'Caesura'} and t['value'] not in ('[', ']', '(', ')')]
+    ok = [t for t in ws if 'BROKEN_AWAY' not in t['enclosureType'] and t['type'] not in ('UnknownNumberOfSigns', 'UnidentifiedSign', 'UnclearSign')
+          and t['value'] not in ('...', 'x') and not re.fullmatch(r'\[[^\[\]]*\]', t['value'])]
+    return len(ok) >= 2 and len(ok) >= 0.6 * len(ws)
+
+
+def omitted(lines):
+    """Indexes left out: stretches of 5+ lines that begin and end unreadable, < 1/3 readable, never two readable in a row."""
+    r, out, i = [readable(x) for x in lines], set(), 0
+    while i < len(r):
+        end = None
+        if not r[i]:
+            for j in range(i, len(r)):
+                if j > i and r[j] and r[j - 1]:
+                    break
+                if not r[j] and j - i >= 4 and sum(r[i:j + 1]) < (j - i + 1) / 3:
+                    end = j
+        if end is not None:
+            out |= set(range(i, end + 1))
+        i = (end if end is not None else i) + 1
+    return out
+
+
+def ebl_base(text, say=False):
+    d = os.path.join(kt.SRC, 'eBL', EBL[text])
+    raw = os.path.join(d, '_raw')
+    lines = json.load(open(os.path.join(raw, 'chapter-display.json'), encoding='utf-8'))['lines']
+    out, gone = [], omitted(lines)
+
+    def gloss(w):
+        p = os.path.join(raw, 'words', re.sub(r'[^\w.\-]+', '_', w) + '.json')
+        if not os.path.exists(p):
+            return ''
+        g = re.sub(r'\s*\\?\[[^\]]*\\?\]', '', json.load(open(p, encoding='utf-8')).get('meaning') or '')
+        return re.sub(r'["\s]+', ' ', g.split(';')[0]).strip()[:60]
+    for i, ln in enumerate(lines):
+        if i in gone:
+            continue
+        toks = ln['variants'][0]['reconstruction'] if ln['variants'] else []
+        n = re.sub(r'\s+', ' ', ' '.join(t['value'] for t in toks if t['type'] != 'LanguageShift')).strip()
+        lem = '; '.join(f'{t["cleanValue"]} = {w} "{gloss(w)}"' for t in toks for w in t.get('uniqueLemma') or [] if w[0] != '-')
+        eng = ' '.join(''.join(p.get('text', '') for p in t['parts']) for t in ln.get('translation') or [] if t.get('language') == 'en')
+        out.append('\t'.join(re.sub(r'\s+', ' ', x) for x in (ebl_label(ln['number']), n, lem, eng)))
+    open(os.path.join(d, 'base.tsv'), 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+    if say:
+        lab, g = [ebl_label(x['number']) for x in lines], sorted(gone)
+        runs = [f'{lab[a]}–{lab[b]}' for a, b in ((a, next(b for b in range(a, len(lines)) if b + 1 not in gone)) for a in g if a - 1 not in gone)]
+        print(f'{text}: {len(lines)} lines on eBL, {sum(map(readable, lines))} readable; left out {len(g)}: {", ".join(runs) or "–"}; base {len(out)}')
+
+
+for _c, _f in EBL.items():
+    if not os.path.exists(os.path.join(kt.SRC, 'eBL', _f, 'base.tsv')) and os.path.exists(os.path.join(kt.SRC, 'eBL', _f, '_raw', 'chapter-display.json')):
+        ebl_base(_c)
 
 # ---- gates (renderings.md §4): kings_tools' Akkadian gates (licensed by the transliteration, the folded transliteration
 # and SEAL's lemmas), then the Psalms', Job's, Lamentations', Leviticus's and the Song of Songs' own words.
@@ -142,7 +241,18 @@ for _f, _l in _ADD.items():
         if RESERVED_H[_k] or _l:   # (a "never" row with a licence here becomes a gate: `שרף` "resin", *zāʾu*)
             RESERVED_H[_k] = RESERVED_H[_k] + _l
 for _k in [k for k in RESERVED_H if '(קדוש|' in k]:      # the cognate itself: *qadištu* (wisdom, everyday voices)
-    RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš']
+    RESERVED_H[_k] = [r'qá-di-iš|qadišt|qa-di-iš|qudduš|qašd|qadd?iš']   # and *quddušu* "holy" (SI2 28)
+# gates tested on eBL's normalized spelling (Round 12 run 5): the row (by a fragment of its regex), its further licences
+for _f, _l in {'(ישר|ישרה': [r'ušteš|šutēš|ešēru|līšir|iššir|ušeššer'], '(רחם|רחמים': [r'tayy[aā]r|rēm\b|\brē|t[iī]rān'], '(אוב|אובות': [r'kašš[aā]p'], '(שוחה|': [r'atm[uû]|atw'], '(רשת|': [r'sapār|pasu[nt]t|alluhapp'], '(גבול|': [r'puluk'], '(ברך|': [r'kar[uū]b'], '(דמות|דמותה|': [r'ug[aā]r'], 'שנער|': [r'b[aā]bil'], 'אהב|אוהב': [r'ru.?ūm|r[uûū]mt'], '(צלם|': [r'\bṣill'], '(לוח|': [r'lēʾu'], '(בור|': [r'kišubb'], 'עבד|עבוד': [r'\babd[uū]'], '(תפילה|': [r'atn[uū]'],
+               '(תחינה|': [r'tesp[iī]t'], '(שואלת|': [r'ens[uû]'], '(קורבן|': [r'satt?ukk'], '(פקד|': [r'p[aā]qid'], '(גבור|': [r'ursa[gĝ]|ur-sa[gĝ]'], 'גומא|': [r'urb[aā]t'],
+               '(נוצה|': [r'gapp'], '(גן|': [r'kid[iī]n|tukš'],
+               '(מחה|': [r'pas[aā]s|pusus'], '(ארך|': [r'ar[aā]k|urrik'], '(דוד|דודי|': [r'habt'], 'שוב' + E: [r'gur-gur']}.items():
+    for _k in [k for k in RESERVED_H if _f in k]:
+        RESERVED_H[_k] = RESERVED_H[_k] + _l
+for _k in [k for k in RESERVED_H if '(שושנה|' in k]:        # *ḫinzūru* is the apple tree itself (GPN 176); `תפוח` "swollen" (SYI 11)
+    RESERVED_H[_k] = [r'hinz[uū]r|ṣem[eēr]']
+for _k in [k for k in RESERVED_H if '(אוב|אובות' in k]:      # `כאוב` "in pain" is not כ + אוב
+    RESERVED_H[B + r'(?!ו?ה?כאוב)' + _k[len(B):]] = RESERVED_H.pop(_k)
 for _k in KEYS:
     kt.RESERVED[_k] = RESERVED_H
 
@@ -155,20 +265,82 @@ kt.TRAPS.update({
     'אנונה': ('Anuna (אֲנוּנָה)', r'(?!x)x'), 'רע': ('*ibru* "friend" (רֵעַ; unvocalized "evil")', r'\bib-r|ibru'),
     'אדד': ('Adad', r'(?!x)x'), 'אמי': ('"my mother"', r'(?!x)x'),
 })
+for _t, _rx in {'שמש': r'šamaš|šamš', 'אנו': r'\b[āa]n[uim]+\b', 'סין': r'sîn', 'אלי': r'il[iī](ya)?\b|\bilū\b', 'גירה': r'\bg[iī]r', 'דגן': r'dagān',
+                'שכן': r'šakkan', 'ממי': r'm[aā]m[iêī]', 'אלה': r'\bil[at]|ilāt'}.items():      # the same traps on eBL's normalized spelling
+    kt.TRAPS[_t] = (kt.TRAPS[_t][0], kt.TRAPS[_t][1] + '|' + _rx)
+kt.TRAPS.update({
+    'נבו': ('Nabû (נָבוּ)', r'nabû'), 'גולה': ('Gula (גּוּלָה; "exile")', r'gula\b'), 'איה': ('Aya (אַיָּה; "where")', r'\bay+a\b'),
+    'באו': ('Bau (בָּאוּ; "they came")', r'\bba[bu]a?\b'), 'ארה': ('Erra (אֶרָּה)', r'\berra\b'), 'כיש': ('Kiš (כִּישׁ)', r'\bkiš\b'),
+    'אור': ('Ur (אוּר; "light")', r'urim|uri₂|\buri\b'), 'שלה': ('Šala (שָׁלָה; "hers")', r'šāla\b'),
+})
 FORMULAS_H = [
     ('ISL', r'\bkuma ištar', r'שלך הוא, אשתר', 'the refrain *kūm-ma Ištar*'),
     ('AGA AGB', r'^kirugu', r'קירוגו', 'the rubric *ki-ru-gú*'),
     ('AGA AGB ISA', r'^gišgigalbi', r'גישגיגל שלו', 'the rubric *giš-gi₄-gál-bi*'),
     ('DA DB', r'šamaš bel dinim adad bel ikribi', r'אדון הדין; אדד, אדון התפילות', 'the diviner\'s address'),
 ]  #   # (keys or '*', regex on the folded transliteration, required Hebrew regex, what): renderings.md §3
+# the šuʾilas and the great hymns (renderings.md §7.2): regex on fold() – eBL writes h for ḫ, fold() drops macrons, brackets, |
+SU = ' '.join(c for c in EBL if c[0] == 'S' and c != 'SYG' and c != 'SYI')
+NEW = ' '.join(EBL)
+FORMULAS_S = [
+    (SU, r'^en (?!e )', r'^קסם\.', 'the opening EN₂'),
+    (SU, r'^kainimma ?šu', r'^נוסח: נשיאת־יד', 'the rubric *ka-inim-ma šu-il₂-la₂*'),
+    (SU, r'^(du|kid) ?\.?(du|kid) ?bi', r'^מעשהו:', 'the heading of the rite'),
+    (NEW, r'anaku annanna mar annanna', r'אני, פלוני בן פלוני', 'the self-presentation 1'),
+    (NEW, r'ša il[ui]?šu annanna,? ?(ša )?ištaršu annannitu', r'שאלו פלוני, (ש|ו)אלתו פלונית', 'the self-presentation 2'),
+    (NEW, r'lumun attali sin', r'מפני רוע ליקוי סין', 'the eclipse'),
+    (NEW, r'lumun idati ittati lemneti( la ṭabati)?', r'מפני רוע סימנים ואותות רעים', 'the evil of signs and omens'),
+    (NEW, r'ša ina ekalliya u matiya ibša', r'^אשר בהיכלי ובארצי היו', '"that were in my palace and my land"'),
+    (NEW, r'palhaku(ma)?,? adraku u? ?šutaduraku', r'פוחד אני, חרד אני ואחוז־חרדה אני', '"I am afraid …"'),
+    (NEW, r'narbik[ai] lušapi dalilik[ai] ludlul', r'את גדולתך אגלה, את תפארתך אפאר', 'the vow of praise'),
+    (NEW, r'aggu libbak[ai] linuha kabattak[ai] lippašra', r'לבך הקוצף ינוח, כבדך יתפייס', 'the calming of the heart'),
+    (NEW, r'šamu lihduk[ai] apsu lirišk', r'השמים ישמחו בך, האפסו יגיל בך', 'the closing blessing 1'),
+    (NEW, r'ilu ša kiššati likrubuk', r'אלי הכול יברכוך', 'the closing blessing 2'),
+    (NEW, r'ilu rabutu libbak[ai] liṭibbu', r'האלים הגדולים – את לבך ייטיבו', 'the closing blessing 3'),
+    (NEW, r'annik[aiu]n?u? kini ša la innennu', r'ו?בהן הנאמן של(ך|כם), אשר לא יוחלף', '"your sure yes"'),
+    (NEW, r'\bleq[ei] unnini?ya', r'קחי? את שוועותיי', '"accept my supplications"'),
+    (NEW, r'adi mati belti', r'עד מתי, גבירתי', '"how long, my lady"'),
+    (NEW, r'kiniš naplis[ai]nn?ima', r'בנאמנות הב(יטי|ט) בי', '"look on me faithfully"'),
+    (NEW, r'aššu eṭera gamala u? ?šuzuba tidi', r'כי לחלץ, לחמול ולהציל – את יודעת', '"for you know how to save"'),
+    (NEW, r'aššu bulluṭu u? ?šullumu bašu ittiki', r'כי להחיות ולהשלים – עמך', '"for to give life is with you"'),
+    (NEW, r'ibšak[ai] uznaya', r'לך אוזניי', '"my ears are yours"'),
+    (NEW, r'sissiktak[ai] aṣbat', r'בכנף בגדך אחזתי', 'the hem of the garment'),
+    (NEW, r'abbuti ṣabti qibi dameqti', r'אחזי באבהותי, אמרי את חסדי', 'the intercession'),
+    (NEW, r'^(ina )?ma?ʾ?duti kakkabi šamami', r'בין כוכבי השמים הרבים', '"among the many stars"'),
+    (NEW, r'lubluṭ lušlimma', r'אחיה, אשלם', '"may I live, may I be whole"'),
+    (NEW, r'(kišpu|kišpi) (ruhu|ruhe) (rusu|ruse) upšašu', r'כשפים, ריר, כבל, מזימות', 'the witchcraft list (Maqlû)'),
+    (NEW, r'ura tašabb[ai]ṭ me elluti tasallah', r'את הגג תטאטא, מים טהורים תזה', 'the rite 1'),
+    (NEW, r'šalašišu tamannu', r'שלוש פעמים תמנה', 'the rite 2'),
+    ('ESM', r'zikirka marutukma', r'זכרך – מרדוך\.', 'the refrain of the names'),
+    ('EB', r'ikarrabu ana marutuk', r'מברכים את מרדוך', 'the refrain of the blessing'),
+    ('QN', r'^mamman ul ile[ʾ]*i', r'^איש לא יוכל', 'the refrain "no one can"'),
+]
 for _k in KEYS:
     kt.FORMULAS[_k] = []
+
+
+def heb_plain(h):
+    return re.sub(r'[\[\]⟨⟩"*?]', '', strip(FN.sub('', h)))
+
+
+def formulas():
+    """Every copy of every fixed formula in the drafted eBL texts: copies, matches, deviants."""
+    H = {k: h for key in _E for k, h in kt.et_hebrew(key).items()}
+    src = {k: fold(t) for key in _E for k, t in kt.base_lines(key)}
+    bad = 0
+    for keys, rx, hrx, what in FORMULAS_S:
+        ks = [k for k in H if k.split('.')[0] in keys.split() and re.search(rx, src[k])]
+        dev = [k for k in ks if not re.search(hrx, heb_plain(H[k]))]
+        bad += len(dev)
+        allc = sum(1 for k in src if k.split('.')[0] in keys.split() and re.search(rx, src[k]))
+        print(f'{what}: {len(ks)} copies drafted of {allc}, {len(ks) - len(dev)} identical' + (f'; DEVIANT {dev}' if dev else ''))
+    return not bad
 
 
 def fold(t):
     """`li-nu-uḫ` → `linuḫ`: no hyphens, brackets or markup; doubled and accented vowels merged; NFC."""
     t = unicodedata.normalize('NFC', t)
-    t = re.sub(r"[_\[\]⌈⌉⸢⸣{}()<>?!°*⟨⟩'’ʾʼ]", '', t).replace('-', '')
+    t = re.sub(r"[_\[\]⌈⌉⸢⸣{}()<>?!°*⟨⟩'’ʾʼ|]", '', t).replace('-', '')
     t = t.translate(str.maketrans('áàéèíìúùâêîûāēīū₂₃₄', 'aaeeiiuuaeiuaeiu   ')).replace(' ₂', '')
     return re.sub(r'\s+', ' ', re.sub(r'([aeiu])\1+', r'\1', t)).strip().lower()
 
@@ -219,11 +391,12 @@ def form_checks(key):
                 bad.append(f'{k}: an empty lacuna is `[…]`, not `[ ]`')
             ws = [w for w in re.split(r'[\s־]+', re.sub(r'[\[\](),.;:!?–"…]', ' ', h)) if re.search(r'[א-ת]', w)]
             voc = [w for w in ws if NIQQUD.search(w)]
-            if len(ws) >= 5 and len(voc) > 0.6 * len(ws):
+            if len(ws) >= 5 and not (k.split('.')[0] in EBL and re.search(r'= [A-ZĒŠṢṬḪÂĀ]', kt.tsv_all(key)[1][k]['lem'])) and len(voc) > 0.6 * len(ws):
                 bad.append(f'{k}: {len(voc)} of {len(ws)} words vocalized: write plene, unvocalized (names, traps, ambiguous words only)')
             t = fold(srcd.get(k, ''))
             hs = re.sub(r'[\[\]⟨⟩"]', '', strip(FN.sub('', h)))
-            for keys, rx, hrx, what in FORMULAS_H:
+            hs = re.sub(r'[*?]', '', hs) if k.split('.')[0] in EBL else hs
+            for keys, rx, hrx, what in FORMULAS_H + FORMULAS_S:
                 if (keys == '*' or k.split('.')[0] in keys.split()) and re.search(rx, t) and not re.search(hrx, hs):
                     bad.append(f'{k}: formula {what}: expected /{hrx}/ in "{h}"')
     return bad
@@ -278,14 +451,14 @@ def parse_map(files):
 
 def precedents():
     if not _PREC:
-        fs = [f for c in AKK for f in glob.glob(os.path.join(ROOT, c, '**', 'annotated*.rtl.md'), recursive=True)]
+        fs = [f for c in AKK + [os.path.basename(HERE)] for f in glob.glob(os.path.join(ROOT, c, '**', 'annotated*.rtl.md'), recursive=True)]
         _PREC.update(parse_map(fs))
     return _PREC
 
 
 SHORT = {'סיפורי-המבול-המסופוטמיים': 'מבול', 'סיפורי-הבריאה-המסופוטמיים': 'בריאה', 'אפוס-גילגמש': 'גילגמש', 'חוקים-ובריתות': 'חוק',
          'ספרות-החכמה-והצדיק-הסובל': 'חכמה', 'העולם-התחתון': 'תחתון', 'אגדות-מלכים': 'מלכים', 'קולות-היום-יום': 'קולות',
-         'נבואה-ומלכות': 'נבואה', 'כשפים-ולחשים': 'כשפים'}
+         'נבואה-ומלכות': 'נבואה', 'כשפים-ולחשים': 'כשפים', os.path.basename(HERE): 'הימנון'}
 
 
 def prec_line(lem, n=7):
@@ -302,7 +475,66 @@ def prec_line(lem, n=7):
 STOP = {'ana', 'ina', 'u', 'ša', 'la', 'ul', 'ki', 'kima', 'eli', 'itti', 'šu', 'ši', 'ai', 'lu', 'anaku', 'atta', 'atti', 'inuma'}
 
 
+_POOL = []
+
+
+def akk_pool():
+    """[(place, transliteration, Hebrew, folded words)] of every drafted Akkadian line of the folder, this corpus included."""
+    if not _POOL:
+        for c in AKK + [os.path.basename(HERE)]:
+            for f in sorted(glob.glob(os.path.join(ROOT, c, '**', 'annotated*.rtl.md'), recursive=True)):
+                order, ent = kt.parse_annotated([f], [])
+                for k in order:
+                    if ent[k]['tr'] and ent[k]['heb'] and 'טרם תורגם' not in ent[k]['heb'][0]:
+                        t = re.sub(r'^N: ', '', ent[k]['tr'][0])
+                        _POOL.append((f'{SHORT.get(c, "הימנון")} {k}', t, ent[k]['heb'][0], fold(t).replace('ḫ', 'h').replace('...', '').split()))
+    return _POOL
+
+
+def related(n, skip, best=3):
+    """Lines that share a run of the source line: by the longest common run of folded words, then by similarity."""
+    w = fold(n).replace('ḫ', 'h').replace('...', '').split()
+    out = []
+    for place, t, h, v in akk_pool():
+        if place.endswith(' ' + skip) or len(set(w) & set(v)) < min(3, max(2, len(w) - 1)):
+            continue
+        m = difflib.SequenceMatcher(None, w, v, autojunk=False)
+        run = m.find_longest_match(0, len(w), 0, len(v)).size
+        if m.ratio() >= (0.45 if run >= 3 else 0.6) or run >= 5:
+            out.append((m.ratio() + run / 10, place, t, h))
+    return sorted(out, reverse=True)[:best]
+
+
+def ebl_data(text, a, b, out):
+    order, res = kt.tsv_all(KEY_OF[text])
+    a, b = (x if '.' in x else f'{text}.{x}' for x in (a, b))
+    ks = order[order.index(a):order.index(b) + 1]
+    raw = json.load(open(os.path.join(kt.SRC, 'eBL', EBL[text], '_raw', 'chapter-display.json'), encoding='utf-8'))['lines']
+    raw = {f'{text}.{ebl_label(x["number"])}': x for x in raw}
+    rz = os.path.join(kt.SRC, 'Rozzi-2024--Akkadian-Great-Hymns', f'{text}--rozzi.tsv')
+    rz = {f'{text}.{x[0]}': x for x in (ln.rstrip('\n').split('\t') for ln in open(rz, encoding='utf-8'))} if os.path.exists(rz) else {}
+    lems, S, E3 = collections.Counter(), [], []
+    note = lambda x: ''.join(t.get('value', '') for v in x['variants'] for t in (v.get('note') or {}).get('content') or [])
+    for k in ks:
+        S += [f'## {k}', f'N: {res[k]["T"]}', 'L: ' + re.sub(r'(?:^|; )[^=;]+ = (?:ina|ana|u|ša|lā|ul|kīma|itti|anāku) I "[^"]*"', '', res[k]['lem']).lstrip('; ')]
+        for v in raw[k]['variants'][1:]:
+            S.append('variant (other copies): ' + ' '.join(t['value'] for t in v['reconstruction'] if t['type'] != 'LanguageShift'))
+        if k in rz and rz[k][1]:
+            S.append(f'Rozzi 2024: {rz[k][1]}')
+        S += [f'  = {p}: `{t}` → {h}' for _, p, t, h in related(res[k]['T'], k)] + ['']
+        E3.append(f'{k}  eBL: {res[k]["trn"]}' + (f'\n    Rozzi: {rz[k][2]}' if k in rz and rz[k][2] else '') + (f'\n    eBL note: {note(raw[k])}' if note(raw[k]) else ''))
+        lems.update((x, g) for x, g in re.findall(r'= ([^"]+?) "([^"]*)"', res[k]['lem']) if norm_lemma(x) not in STOP)
+    P1 = ['# PRECEDENTS: what the finished Akkadian corpora wrote for each lemma of this range (counts per corpus; "–" = new).', '']
+    P1 += [f'- {x} "{g}" ×{n}: {prec_line(x, 4) or "–"}' for (x, g), n in sorted(lems.items(), key=lambda z: norm_lemma(z[0][0]))]
+    open(out + '--source.txt', 'w', encoding='utf-8').write('\n'.join(S) + '\n')
+    open(out + '--precedents.txt', 'w', encoding='utf-8').write('\n'.join(P1) + '\n')
+    open(out + '--english.txt', 'w', encoding='utf-8').write('\n'.join(E3) + '\n')
+    print(f'{out}--source / --precedents / --english: {len(ks)} lines')
+
+
 def data(text, a, b, out):
+    if text in EBL:
+        return ebl_data(text, a, b, out)
     key = KEY_OF[text]
     a, b = (x if '.' in x else f'{text}.{x}' for x in (a, b))
     kt.tsv_data(key, a, b, out)
@@ -403,6 +635,10 @@ def main():
         sys.exit(0 if all([build(k) for k in ks]) else 1)
     if a[0] == 'fill':
         return [kt.fill(k) for k in ks]
+    if a[0] == 'base':
+        return [ebl_base(c, True) for c in (EBL if a[1] == 'all' else [a[1]])]
+    if a[0] == 'formulas':
+        return formulas()
     if a[0] == 'skel':
         return skel(a[1])
     if a[0] == 'data':

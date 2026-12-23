@@ -1039,3 +1039,11 @@ only; KL 353A Šumer unbracketed (*⸢ki⸣* survives). **Projects 12–14 compl
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *ni₂ te-en* `צינן את עצמו` (was `הצטנן`, which also reads "caught a cold"; the laments and Gudea had it): EA 343, 385, SHD 167, SHX 25 (the sign IM = *ni₂*); *te-en-te-en-bi* `לצננו` (was `צינונו`, "his cold"): SHB 236; *ud te-en* `צינת היום` (was `צינון היום`; LC, ES, Gudea): EA 98.
 - *nesaĝ* `ביכורים` (was `ראשית`, which alone reads "first of all" and is kept for Ug. *rišyt*): LC 376, LZ 23; *silim* as a greeting or farewell `שלום` (was `בריא`; praise, *silim-eš₂ dug₄*, keeps `"בריא!" אמר`): SHC A123, A126, SHX 90; *šen* "cauldron" `דּוּד` (was `קדרות`, *utul₂*'s): SHE 92.
+
+## 16. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *suḫ* of branches `נסח` (was `קטף`, *ur₄*'s and Akk. *qatāpu*'s; the same clause in Bilgameš, Enkidu and the Netherworld): LC 295, 310, 322.
+- Ĝeštin-ana `גֶּשְׁתִּין־אַנָּה` (was `גֶּשְׁתִּינַנָּה`): UN S.C55.
+- Confirmed: *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62). SHB 9, 350, SHD 170, SHE 15, 46, 242, SHX 151 stand; LZ 97–98 keep `כשלם … משבח`.
+
+**2026-12-23 harmonization (after Round 12):** Akkadian only: *šarāḫu* D `הידר`, *šurruḫu* `הדור` (was `פיאר`, `מפואר`): CH.8, AN I.b+184 (Št "boast" `התפאר` stays, CH.29, 30); *šitammuru* `העריץ` (was `שש`): GU.27′; *ḫegallu* `שִׁפְעָה` (was `שגשוג`), beside *nuḫšu* `שפע`: ZL.iv10; *šalbābu* `*מחוכם*`: AP.v10 (`reports/round-12/harmonization-batch-A.md`).

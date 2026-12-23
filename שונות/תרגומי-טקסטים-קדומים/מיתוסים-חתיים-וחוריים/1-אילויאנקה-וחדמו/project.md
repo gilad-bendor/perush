@@ -78,7 +78,7 @@ battle" = `אל הקרב`); *genzuwai-* `חס` (99); *epp-* … *anda* `תפס �
 `אחרון` (104–105); *ḫalkueššar* `אספקה` (106); *wattaru-* `מעיין` (115); *pul-* "lot" `פּוּל` (113, 118: transliterated
 and vocalized, since `גורל` is reserved; Esth 3:7 *pūr* in the note – an open question for the lead); NA₄ ŠU.U `אֶבֶן־הַשּׁוּ`
 (112; HPM "Basalt"; kept apart from *kunkunuzzi-* `בזלת`); *šašant-* `פילגש` (120); *kuera-* `חלקה` (122); *kapunu*
-`קַפּוּנוּ`, KISLAḪ `גורן`, SAG.GÉME.ARAD `עֲבָדִים וַאֲמָהוֹת` (123); DUMU.MEŠ `בנים` (as HL1 168); GAL DUB.SAR.MEŠ `שַׂר
+`קַפּוּנוּ`, KISLAḪ `גורן`, SAG.GÉME.ARAD `עֲבָדִים וַאֲמָהוֹת` (123); DUMU.MEŠ `בנים` (as HL1 168); GAL DUB.SAR.MEŠ `ראש
 הסופרים` (as HLPT col1); QATI `נשלם`. HE 1: DANNA `פרסה` (as HLPT 22); ZU₉ `שן`; *ḫuwant-* "wind" `רוח`, *tarma-* `יתד`
 (1:18); *paš-* "swallow" `בלע` (1:26, HPM; TLHdig "stick in"); EME `לשון`; *dannarant-* `ריק`; *kuitman* `בעוד`; *parā
 pai-* `יצא`; ***SISKUR* "offering" (given to the gods) `מנחה`** (1:46, 1:55 – a sense split from the rituals' SISKUR

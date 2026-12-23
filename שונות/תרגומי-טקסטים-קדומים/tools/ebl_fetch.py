@@ -164,9 +164,9 @@ def main(argv):
     raw = os.path.join(out_dir, "_raw")
     os.makedirs(raw, exist_ok=True)
 
-    text_url = f"{API}/texts/{genre}/{category}/{index}"
+    text_url = f"{API}/texts/{q(genre)}/{category}/{index}"  # `Šui` is not ASCII (2026-12-23)
     chap_url = f"{text_url}/chapters/{q(stage)}/{q(chapter)}/display"
-    web_url = f"{SITE}/corpus/{genre}/{category}/{index}/{q(stage)}/{q(chapter)}"
+    web_url = f"{SITE}/corpus/{q(genre)}/{category}/{index}/{q(stage)}/{q(chapter)}"
     print(f"text:    {text_url}\nchapter: {chap_url}")
     text = fetch_json(text_url, os.path.join(raw, "text.json"))
     chap = fetch_json(chap_url, os.path.join(raw, "chapter-display.json"))

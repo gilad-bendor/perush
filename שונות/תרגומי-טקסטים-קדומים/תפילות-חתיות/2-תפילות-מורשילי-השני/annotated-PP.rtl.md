@@ -1815,9 +1815,9 @@
 
 ### 2:176
 `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA parā ḫandandatar tikkušnuwandu`
-> והָאֵלִים, אֲדוֹנַי, את היושר החוצה יגלו!
-- **פירוק:** `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA` ("והָאֵלִים, אֲדוֹנַי": the 3rd person of *tikkušnuwandu*); `parā` ("החוצה"); `ḫandandatar` – ḫandandatar "divine justice, providence" ("את היושר", P2 `יֹשֶׁר`); `tikkušnuwandu` – tikkušnu- "show, reveal", imp. 3pl ("יגלו").
-- **הערות:** *ḫandandatar* – היושר של האל, הכוח שבו הוא מסדר את העולם ומגלה את האמת; המלך מבקש שיגלו לו את האמת על הסיבה למוות.
+> והָאֵלִים, אֲדוֹנַי, את ההנהגה הישרה יגלו!
+- **פירוק:** `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA` ("והָאֵלִים, אֲדוֹנַי": the 3rd person of *tikkušnuwandu*); `parā ḫandandatar` – parā "forth" + ḫandandatar "right ordering, divine guidance" ("את ההנהגה הישרה", as AH 2); `tikkušnuwandu` – tikkušnu- "show, reveal", imp. 3pl ("יגלו").
+- **הערות:** *parā ḫandandatar* – ההנהגה הישרה של האל, הכוח שבו הוא מסדר את העולם ומגלה את האמת; המלך מבקש שיגלו לו את האמת על הסיבה למוות.
 
 ### 2:177
 `n=at=z(a)=kan apiya kwiški tešḫit aušdu`

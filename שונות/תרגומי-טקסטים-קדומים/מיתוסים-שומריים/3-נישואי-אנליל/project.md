@@ -99,7 +99,7 @@ the refrain 45 = 47 = 49 `אכן בעל, אכן נשק!`.
   vocalized: `סואן` "noisy"), Suen-Ašimbabbar `סוּאֵן־אַשִׁימְבַּבַּר`; Nergal-Meslamta-ea `נֶרְגַּל־מֶסְלַמְתָּאֵאָה`; Ninazu
   `נִינַאזוּ`; Enbilulu `אֶנְבִּילוּלוּ`; SI.LU.IGI `סִילוּאִיגִי`; Ki-ur `קִי־אוּר` (always vocalized); the E-kur `הָאֵכּוּר`;
   Nibru `נִיפּוּר`; Dur-ĝišnimbar `דּוּר־גִּישְׁנִימְבַּר`; Id-sala `אִיד־סָלָא`; Id-nunbir-tum `אִיד־נוּנְבִּירְתּוּם`;
-  Kar-ĝeština `כָּר־גֶּשְׁתִּינָּה`; Kar-asar `כָּר־אָסָר`; Pu-lal `פּוּ־לָל`.
+  Kar-ĝeština `כָּר־גֶּשְׁתִּינָה`; Kar-asar `כָּר־אָסָר`; Pu-lal `פּוּ־לָל`.
 - **Enlil's epithets (fixed strings):** *kur gal a-a {d}en-lil₂* `ההר הגדול, האב אנליל` (canon); *sipad nam tar-tar-re*
   `הרועה הגוזר את הגורלות`; *u₃-mu-un / lugal kur-kur-ra* `אדון / מלך הארצות`; *en … za-e-me-en* `אדון – אתה הוא`;
   *en an-na … en ki-a* `אדון השמים … אדון הארץ`; *en ḫe₂-ĝal₂* `אדון השפע`; *en gu / še mu₂-mu₂* `אדון המצמיח פשתה /

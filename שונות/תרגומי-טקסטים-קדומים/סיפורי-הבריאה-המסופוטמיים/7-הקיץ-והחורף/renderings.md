@@ -96,7 +96,7 @@ The project's own terms (guidelines §6.6); the corpus `../renderings.md` (§0�
 | *nu-erim₂* | אויב | | | 111 |
 | *ninim*; *du₁₄ ĝar*; *du₁₄ mu₂* | קנאה; שָׂם ריב; ריב הצמיח | [equivalent] ↔ בראשית לז:יא; יג:ז | ORACC "envy" (ETCSL "anger"). | 112, 154, 301 |
 | *šeš*; *šeš šeš-da*; *nam-šeš*; *nam-dub₃-sa* | אח; אח עם אח; אחוה; ידידות | [equivalent] ↔ בראשית יג:ח; זכריה יא:יד; תהלים קלג:א | §9.4; *dub₃-sa* = `יָדִיד` (proverbs). | 113, 196, 200, 216, 225, 301, 307, 314 |
-| *silim-eš e* | אמר 'שלם' (= התפאר) | | | 113 |
+| *silim-eš e* | אמר 'בריא!' (= התפאר; 2026-12-23, was 'שלם') | | | 113 |
 | *ni₂ bur₂*; *ni₂ gur₄*; *ni₂ gid₂*; *ni₂ buluĝ₅* | פרש את עצמו; עיבה את עצמו; משך את עצמו; התנפחות | | four boasting idioms, four Hebrew | 115, 195, 293; 265; 205; 196 |
 | *du-lum*; *nam-engar*; *nam-ku₃-ĝal₂*; *ku₃-ĝal₂* | עמל; איכרות; פיקוח התעלות; המפקח (על התעלות) | | §5.2, §6.2. | 116, 255; 117; 118, 289; 305 |
 | *im-du₈ an-na* | טל השמים | [equivalent] ↔ בראשית כז:כח, לט | | 119 |

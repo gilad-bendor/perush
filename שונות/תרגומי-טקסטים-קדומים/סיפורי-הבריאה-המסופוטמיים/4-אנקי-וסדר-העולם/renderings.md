@@ -181,7 +181,7 @@ The ★ rows above were followed (the appointment formula in 239; *ĝar*, *gub*,
 ### Formulas
 | Sumerian | Hebrew | Tag | Notes | Lines |
 |---|---|---|---|---|
-| *{d}en-ki lugal abzu-ke₄ ni₂ gal na-kur-ku silim zid-de₃-eš na-e* | אנקי, מלך האפסו – באימה גדולה *מתהדר*, שלום כאמת אומר: | | The self-praise introduction. Decision 21. | 61, 87 |
+| *{d}en-ki lugal abzu-ke₄ ni₂ gal na-kur-ku silim zid-de₃-eš na-e* | אנקי, מלך האפסו – באימה גדולה *מתהדר*, "בריא!" כאמת אומר: | | The self-praise introduction. Decision 21. | 61, 87 |
 | *X-me-en* | X – אני / X אני! | | Self-praise predicates. | 68–80, 88, 101, 115–117, 125 |
 | *ga-* + verb | אֵלְכָה, אֵצְאָה, אֶתְפַּעֵל (cohortative) | | | 116–123 |
 | *X za₃-mi₂* | X – תהילה! | | As G&S 193 / 472. | 85, 139 |
@@ -226,7 +226,7 @@ The ★ rows above were followed (the appointment formula in 239; *ĝar*, *gub*,
 | *inim*; *ĝuruš*; *usu*; *ki-sikil*; *ḫi-li* | דבר (`הדבר שלך`, not "דברך"); בחור; עוז; עלמה; חן | | Decision 28. | 32–34, 93 |
 | *u₆ e/dug₄* | התפעל | | | 35, 120, 123 |
 | *barag*; *en-en*; *barag-barag* | דוכן; האדונים; בעלי הדוכנים | | | 38, 70, 74, 141, 199, 213 |
-| *silim di/e* | אמר שלום | | Decision 21. | 39, 61, 87 |
+| *silim di/e* | אמר שלום (to others, 39); אמר "בריא!" (of oneself, 61, 87) | | Decision 21; 2026-12-23. | 39, 61, 87 |
 | *ĝeštug₂*; *ĝizzal* | בינה; קשב | | | 41, 73 |
 | *dug₄-ga* (noun) | אמירה | | | 43, 88, 89 |
 | *saĝ gi₄*; *ed₃*; *sa₂ dug₄* | ראש השיב?; הוריד?; הגיע | | | 44, 45 |

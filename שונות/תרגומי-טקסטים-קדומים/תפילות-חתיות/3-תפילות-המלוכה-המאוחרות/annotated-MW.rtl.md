@@ -1081,8 +1081,8 @@
 
 ### 135
 `ḫandan=wa {d}10 piḫaššaššiš EN-YA nepišaš LUGAL-uš UN-an kaništa`
-> "באמת, אֵל הַסְּעָרָה שֶׁל הַבָּרָק, אדוני, מלך השמים, את האדם הכרת,
-- **פירוק:** `ḫandan=wa` – "truly" ("באמת"; P2); `{d}10 piḫaššaššiš EN-YA nepišaš LUGAL-uš` ("אֵל הַסְּעָרָה שֶׁל הַבָּרָק, אדוני, מלך השמים"); `UN-an` – antuḫša- "person", acc. ("אדם"); `kaništa` – kanešš- "recognize, acknowledge", pret. 2sg ("הכרת"; SH).
+> "באמת, אֵל הַסְּעָרָה שֶׁל הַבָּרָק, אדוני, מלך השמים, באדם הכרת,
+- **פירוק:** `ḫandan=wa` – "truly" ("באמת"; P2); `{d}10 piḫaššaššiš EN-YA nepišaš LUGAL-uš` ("אֵל הַסְּעָרָה שֶׁל הַבָּרָק, אדוני, מלך השמים"); `UN-an` – antuḫša- "person", acc. ("באדם"); `kaništa` – kanešš- "recognize, acknowledge", pret. 2sg ("הכרת"; of favour to a person `הכיר ב־`, as AH 28).
 
 ### 136
 `nu=war=an kulānitta`
@@ -1325,7 +1325,7 @@
 ### 157
 `IŠTU {d}10 piḫaššašši=wa=z(a) kanišša[nz(a) šall]anuwanz(a) mimmamešš=a`
 > "בידי אֵל הַסְּעָרָה שֶׁל הַבָּרָק מוכר, [מגודל] וגם *מוערך*,
-- **פירוק:** `IŠTU {d}10 piḫaššašši=wa=z(a)` ("בידי אֵל הַסְּעָרָה שֶׁל הַבָּרָק"); `kanišša[nz(a)` – kanešš- "recognize", part. ("מוכר": the stem preserved, only the ending restored); `šall]anuwanz(a)` – šallanu-, part. ("[מגודל]": the stem's first part restored); `mimmamešš=a` – an obscure participle + -a ("וגם *מוערך*"; HPM "geschätzt").
+- **פירוק:** `IŠTU {d}10 piḫaššašši=wa=z(a)` ("בידי אֵל הַסְּעָרָה שֶׁל הַבָּרָק"); `kanišša[nz(a)` – kanešš- "recognize", part. ("מוכר", the passive of `הכיר ב־`, 135: the stem preserved, only the ending restored); `šall]anuwanz(a)` – šallanu-, part. ("[מגודל]": the stem's first part restored); `mimmamešš=a` – an obscure participle + -a ("וגם *מוערך*"; HPM "geschätzt").
 
 ### 158
 `nu=wa=kan [ … ]-ešta`

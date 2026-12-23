@@ -626,8 +626,8 @@
 
 ### 19.5
 `a-ru-uš-šu-mu-uš-š[a? ]x-ni up-pí-er [ ] i-da-lu ḫé-en-kán taḫ-iš-ker!`
-> *…* […] שיגרו […] מוות רע היו *גורמים*.
-- **פירוק:** `a-ru-uš-šu-mu-uš-š[a?` – (broken word, meaning unclear) ("…"); `up-pí-er` – uppa- "send (on)", pret. 3pl ("שיגרו"); `i-da-lu` – idālu- "evil", acc. n. ("רע"); `ḫé-en-kán` – ḫinkan "death", acc. ("מוות"); `taḫ-iš-ker!` – taḫš-(?) "bring about(?)", iter. pret. 3pl ("גורמים").
+> *…* […] העבירו […] מוות רע היו *גורמים*.
+- **פירוק:** `a-ru-uš-šu-mu-uš-š[a?` – (broken word, meaning unclear) ("…"); `up-pí-er` – uppa- "send (on)", pret. 3pl ("העבירו"); `i-da-lu` – idālu- "evil", acc. n. ("רע"); `ḫé-en-kán` – ḫinkan "death", acc. ("מוות"); `taḫ-iš-ker!` – taḫš-(?) "bring about(?)", iter. pret. 3pl ("גורמים").
 
 
 ## § 20 – היושבים לפני המלך

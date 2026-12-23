@@ -420,3 +420,8 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 - *šuppariya-* "asleep" is vocalized, `יָשֵׁן` (plain `ישן` read "an old donkey"; the Journey of the Soul 1:1–1:2): HE 4:15 – in step with the fifth-day dossier's HD 4:15.
 - A trap row for unvocalized `ישן` with *šupp-* (H6) and two selftest lines (H9).
 - *malk-* "spin" `טווה` (was `שזר`, *taruppai-*'s; the palace-building ritual): SR 15.9.1; *šipant-* of liquids `ניסך` (was `הקריב`; the rituals): SG 1:169; *wellu-* / Ú.SAL `כַּר` (TE 28; was `אחו`, an Egyptian loanword, and `מרעה`): SI 2:82, 2:83, IL 58. Confirmed: TUDITTUM `סיכה`, *galgalturi-* `מצלתיים`.
+
+## H11. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *šarā dā-* "pick up" `הרים` (was `לקחו מעלה`, `למעלה לקחו`; the rites): SR 13.4.3, ZA 1.5.
+- GAL of an office `ראש` (was `שַׂר`; EL 1.2:58): IL 128.

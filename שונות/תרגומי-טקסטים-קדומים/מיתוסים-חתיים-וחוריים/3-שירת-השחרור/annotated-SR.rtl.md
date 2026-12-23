@@ -143,8 +143,8 @@
 
 ### 13.4.3
 `ša-ra-a da-a-er na-aš-kán {DUG}DÍLIM.GAL ku-uš-ku-uš-šu-ul-la-az [ ]`
-> לקחו מעלה; ואותם – באגנים, מן המכתש […]
-- **פירוק:** `ša-ra-a` – šarā "up" ("מעלה"); `da-a-er` – dā- "take", pret. 3pl ("לקחו"); `na-aš-kán` – n=aš=kan "and them" ("ואותם"); `{DUG}DÍLIM.GAL` – "bowl" ("באגנים"; AM 3); `ku-uš-ku-uš-šu-ul-la-az` – kuškuššulla- "mortar", abl. ("מן המכתש").
+> הרימו; ואותם – באגנים, מן המכתש […]
+- **פירוק:** `ša-ra-a da-a-er` – dā- "take" + šarā "up": "pick up", pret. 3pl ("הרימו"; RC 249); `na-aš-kán` – n=aš=kan "and them" ("ואותם"); `{DUG}DÍLIM.GAL` – "bowl" ("באגנים"; AM 3); `ku-uš-ku-uš-šu-ul-la-az` – kuškuššulla- "mortar", abl. ("מן המכתש").
 
 ### 13.4.4
 `an-da ú-te-er nu a-da-a-an-na-aš me-⸢e⸣-ḫur`

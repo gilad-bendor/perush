@@ -143,3 +143,7 @@ Group 16 of the *me* table (the *me* Enki had not given) and the unloading refra
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - *ni₂ te-en* `צינן את עצמו` (was `הצטנן`, which also reads "caught a cold"): ANG 174.
 - *nitalam* `בת־זוג` (was `אשה`, *dam*'s): LUG 187, ANG 184, 196, SUD A24, A149, V.8; *dam* `בעל` beside *mu-ud-na* `בן־זוג`: LUG 377; *nesaĝ* `ביכורים` (was `ראשית`): LUG 342, 672; *silim* (a greeting) `שלום` (was `בריא`): LUG 301, 308, IE C14, C26; *tuku* of a wife `נשא` (was `קנה`), *nam-dam-še₃* `לאשה`: SUD A32.
+
+## 7. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- Kar-ĝeština `כָּר־גֶּשְׁתִּינָה` (was `כָּר־גֶּשְׁתִּינָּה`; Šulgi D 376): ENL 5.

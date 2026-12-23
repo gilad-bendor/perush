@@ -128,7 +128,7 @@ The clean files are not rebuilt (no `build` in the brief): until then `verify` r
 249 in `edition.json`; the sentence is rightly translated at the end of 249, and the note and the introduction say so.
 **Cruxes, PB.** Changed: 37, 74 (order), 131. Confirmed: 40, 50, 51, 54, 55, 61, 65, 70, 79, 102, 111, 126, 132, 142, 143, 147, 180, 187, 203, 205, 210 (starred, `?` or in the note). Quotation marks confirmed; the speakers of 48–65 and 122–131 stay unnamed.
 
-**Tables and other texts.** *ḫaḫḫal-*: RC `זרד`, SG 1:16 `שיח` (accept as a split by sense, or harmonize). *karap-*: JS `בולע`, the Laws `יטרוף`. *ark-*: PB 36 `טיפס`, ZA 2.4 `עולה`. The fixed string of RC 145 (*uktūri* with a bread) and of PB 131 changed: see above.
+**Tables and other texts.** *ḫaḫḫal-*: RC `זרד`, SG 1:16 `שיח` (accept as a split by sense, or harmonize) [2026-12-23: RC `ענף־שיח`]. *karap-*: JS `בולע`, the Laws `יטרוף` [2026-12-23: `זלל` in every text]. *ark-*: PB 36 `טיפס`, ZA 2.4 `עולה`. The fixed string of RC 145 (*uktūri* with a bread) and of PB 131 changed: see above.
 **Open.** The CHD references in the notes (PB 147, 180, 210; RC 240) could not be checked: no CHD volume is on disk.
 
 **Second and third read-throughs, separately (after the merge and build).** The list above is the first reading; where a line is in both, this one holds.

@@ -74,3 +74,9 @@ Agušaya B (140), 7495 Ammī-ditāna's hymn (60), 7498 the Louvre hymn (198), 18
 witnesses), 7511 Papulegara (123), 7521 Hammurabi, CT 21 40–42 (67, bilingual), 26600 YOS 11 22 (66), 26977 YOS 11 23 (142,
 three witnesses, no English), 7523 Hammurabi, UET 1 146 // VS 24 41 (kept, not translated). © HUJI: git-ignored; html / md by
 `sources_sync.py`, `base.tsv` by its recipe. The lemmas slip in ≈ 80 places (listed in the five `project.md` files).
+
+### Added 2026-12-23 (Round 12 run 6: `כשפים-ולחשים/2-הקסמים-הקדומים/`)
+`Incantations--pre-canonical/`: the 92 selected pages of SEAL's "Incantations" (taxonomy term 74: 470 nodes on 24 list pages, `?page=0…23`), `node-<N>.html` / `.md`, and
+`base/<TEXT>/base.tsv` (`python3 -I -B כשפים-ולחשים/incant_tools.py base`; the text codes and nodes are in its `TEXTS`). © HUJI: git-ignored; html / md by `sources_sync.py`, the base files by
+their one recipe. Six pages have no English: 7112, 26467, 27568, 27569, 7179, 7169. **A page's "Vocabulary" (in the md: "Catalogue") lists words by line and sometimes glosses one that has no line lemma.** 28 pages of the three
+oldest periods have no transliteration (the Ebla texts; TIM 9 65 // 66a, the great snake incantation; CUSAS 32 56). SEAL's lemmas slip in ≈ 60 places (listed in the `project.md`).

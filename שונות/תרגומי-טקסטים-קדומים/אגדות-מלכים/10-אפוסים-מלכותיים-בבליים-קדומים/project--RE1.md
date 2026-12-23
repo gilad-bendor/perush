@@ -27,7 +27,7 @@
 | ZL.iii27–28 | *itti ilī īriš ana redîm … īpulū annam* | `[שאל ללכ]ת … מהרה ענו את המלך: "[הֵן]!"` | `וַיִּשְׁאַל דָּוִד בַּיהוָה לֵאמֹר הַאֵלֵךְ וְהִכֵּיתִי בַּפְּלִשְׁתִּים הָאֵלֶּה` (שמואל א כג:ב) | [equivalent] | asking the god before battle; the answer "yes" |
 | ZL.iii35 | *īmur-ma ittašu āpilam* | `ראה את אוֹתוֹ – העונה –` | `וְלֹא עָנָהוּ יְהוָה גַּם בַּחֲלֹמוֹת גַּם בָּאוּרִים גַּם בַּנְּבִיאִם` (שמואל א כח:ו) | [equivalent] | *āpilum*, Mari's prophet, "the answerer" – SEAL's "diviner" corrected |
 | ZL.iii43 | *ūmam annêm akammi nakrī* | `היום הזה – האם אאסור את אויבי?` | `אֶרְדֹּף אַחֲרֵי הַגְּדוּד הַזֶּה הַאַשִּׂגֶנּוּ` (שמואל א ל:ח) | [equivalent] | the yes/no question of the oracle |
-| ZL.iv10–11 | *balāṭam ḫegallam u danānam itti Dagan Zimrī-Lîm īriš* | `חיים, שגשוג ועוז – / מאת דָּגָן – שאל זמרי־לים.` | `חַיִּים שָׁאַל מִמְּךָ נָתַתָּה לּוֹ` (תהלים כא:ה) | [equivalent] | the victorious king asks life of his god; against Solomon (1 Kgs 3:11) [divergence] |
+| ZL.iv10–11 | *balāṭam ḫegallam u danānam itti Dagan Zimrī-Lîm īriš* | `חיים, שִׁפְעָה ועוז – / מאת דָּגָן – שאל זמרי־לים.` | `חַיִּים שָׁאַל מִמְּךָ נָתַתָּה לּוֹ` (תהלים כא:ה) | [equivalent] | the victorious king asks life of his god; against Solomon (1 Kgs 3:11) [divergence] |
 | BZ.3–4 | *ilum bāri tenēšētim / mūde libbim zawânim u išarim* | `האל הבוחן את האנושות, / היודע לב שונא וישר` | `וּבֹחֵן לִבּוֹת וּכְלָיוֹת אֱלֹהִים צַדִּיק` (תהלים ז:י) | [equivalent] | *barû* = `בָּחַן` (the diviner's verb) |
 | BZ.7 | *šīb* | `שֵׂב!` | `גַּם-שָׂב גַּם-יָשִׁישׁ בָּנוּ` (איוב טו:י) | [cognate] | old age as a blessing of kingship |
 | BZ.8 | *eliš u šapliš* | `מעלה ומטה` | `בַּשָּׁמַיִם מִמַּעַל וְעַל הָאָרֶץ מִתָּחַת` (דברים ד:לט) | [equivalent] | |

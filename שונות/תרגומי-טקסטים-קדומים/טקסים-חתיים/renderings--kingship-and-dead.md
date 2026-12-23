@@ -265,3 +265,10 @@ KUŠ₇ `רַכָּב`; *mān* in a dream `כאילו`; KI.LÁ.BI ZI-*za daḫ�
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - {MUNUS}ENSI `המגידה` (was `השואלת`; the five prayer lines, with their recorded reason at SH 154): DG 13.1, 17.3; TUDITTUM `סיכה` (was `כְּבֵנָה`; the Descents of Ištar and Inana, the Akkadian hymns, AZ, PD), its two trap rows removed: NG 4.1, 8.3, QV A1.10, A1.11.
 - *šarā dā-* "pick up" `הרים` (was `לקח מעלה`; D8, D10, D12): RC 249, BT 5 (D12 272, the preverb restored, keeps `לוקחים [*מעלה*?]`); *wellu-* vocalized, `הַכַּר` (plain `הכר` reads "recognize!"): NG 9.12, 24.4. Confirmed by sense: *karš-* `כרת` (a tree, a vine) / `חתך` (a meadow, a field, an animal).
+
+## K7. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *karāp-* "devour" `זלל` (was `בולע`, *pāš-*'s): JS 1:117.
+- *ḫaḫḫal-* `ענף־שיח` of a twig used as a tool (was `זרד`, *waršamma-*'s in the Telipinu myths; `שיח` of the bush itself, SG, TP): RC 253, 259, 262.
+- GAL of an office `ראש` (was `שַׂר`): QV D2.4.
+- Confirmed: *uppa-* `העביר`; *šarā dā-* of a thing on the ground `הרים`.

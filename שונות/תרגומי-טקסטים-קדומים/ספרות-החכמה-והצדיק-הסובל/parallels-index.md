@@ -567,7 +567,7 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | תהלים נו:ט | Fables B+9 | *dimtašu kīma mê nādi* | דמעתו כמי הנאד | `שִׂימָה דִמְעָתִי בְנֹאדֶךָ` (תהלים נו:ט) | [cognate] | *nādu* / `נֹאד` with *dimtu* / `דִּמְעָה`: tears and waterskin together. |
 | תהלים נח:ו | Šamaš Hymn 131 | lithuša | לחישה | `קוֹל מְלַחֲשִׁים` (תהלים נח:ו) | [cognate] | *laḫāšu* / `לחש`. |
 | תהלים נט:ז | Dialogue 20, 26 | *kalbu dayyālu* | הכלב הסובב | `יֶהֱמוּ כַכָּלֶב; וִיסוֹבְבוּ עִיר` (תהלים נט:ז) | [equivalent] | *dayyālu* < *dâlu* = `סובב` (Gilgameš): the dogs that go round the city. |
-| תהלים נט:טו | Theodicy 209 | *ana ḫur pî sulê aṣayyad* | לחור הפה – בשווקים אצוד | `וְיָשֻׁבוּ לָעֶרֶב יֶהֱמוּ כַכָּלֶב; וִיסוֹבְבוּ עִיר` (תהלים נט:טו) | [equivalent] | Hunger in the streets; the same image as Th1 141. |
+| תהלים נט:טו | Theodicy 209 | *ana ḫur pî sulê aṣayyad* | לחור הפה – בסמטאות אצוד | `וְיָשֻׁבוּ לָעֶרֶב יֶהֱמוּ כַכָּלֶב; וִיסוֹבְבוּ עִיר` (תהלים נט:טו) | [equivalent] | Hunger in the streets; the same image as Th1 141. |
 | תהלים סא:ז | Ludlul V 99 | *Nazi-Maruttaš … napišta balāṭa* | נָזִי־מָרוּתַּשׁ … נפש? חיים | `יָמִים עַל-יְמֵי-מֶלֶךְ תּוֹסִיף; שְׁנוֹתָיו כְּמוֹ-דֹר וָדֹר` (תהלים סא:ז) | equivalent | Prayer for the king's life (cf. II 27 `תפילת המלך`); Nazi-Maruttaš (c. 1307–1282 BCE) is the only king named in the poem. |
 | תהלים סב:ד | Ludlul II 68 | *lānī zaqra ībutū igāriš* | את גופי התמיר הרסו כקיר, | `כְּקִיר נָטוּי; גָּדֵר הַדְּחוּיָה` (תהלים סב:ד) | equivalent | The assaulted man like a leaning wall ↔ 'they toppled my lofty stature like a wall'; in Udug-ḫul the *alû* 'falls on a man like a wall' (Lenzi). |
 | תהלים סג:ט | Ludlul V 9 | *qātī iṣbat* | את ידי אחז | `בִּי תָּמְכָה יְמִינֶךָ` (תהלים סג:ט) | equivalent |  |
@@ -1070,7 +1070,7 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | איכה ד:ח | Ludlul II 91 | *ina lā mākālê zīmūʾa itta[k]rū* | באין סעודה – זיוי הִתְנַ[כֵּ]ר, | `חָשַׁךְ מִשְּׁחוֹר תָּאֳרָם לֹא נִכְּרוּ בַּחוּצוֹת` (איכה ד:ח) | cognate | *nakāru* / נכר: faces 'not recognized'. |
 | איכה ד:ח | Ludlul II 93 | *eṣettī ussuqat arimat maš[kī]* | עצמי חרוטה, עטויה עורי; | `צָפַד עוֹרָם עַל עַצְמָם` (איכה ד:ח) | equivalent | Skin shrivelled on the bones. |
 | איכה ד:ט | Ludlul II 92 | *šīrī ištahha dāmī izzū[ba]* | בשרי נשר, דמי זב, | `שֶׁהֵם יָזֻבוּ מְדֻקָּרִים מִתְּנוּבֹת שָׂדָי` (איכה ד:ט) | cognate | *zâbu* / זוב: wasting away from hunger. |
-| איכה ד:יח | Theodicy 141 | *bīriš … sulê luṣṣayyud* | בכפן … ובשווקים אצודה | `צָדוּ צְעָדֵינוּ מִלֶּכֶת בִּרְחֹבֹתֵינוּ` (איכה ד:יח) | [equivalent] | *ṣâdu* ~ `צוד` (perhaps [cognate]); also `וִיסוֹבְבוּ עִיר` (תהלים נט:טו). |
+| איכה ד:יח | Theodicy 141 | *bīriš … sulê luṣṣayyud* | בכפן … ובסמטאות אצודה | `צָדוּ צְעָדֵינוּ מִלֶּכֶת בִּרְחֹבֹתֵינוּ` (איכה ד:יח) | [equivalent] | *ṣâdu* ~ `צוד` (perhaps [cognate]); also `וִיסוֹבְבוּ עִיר` (תהלים נט:טו). |
 | איכה ה:ז | Šamaš Hymn 98 | tušazbal arna | תַּסְבִּילֶנּוּ עוון | `עֲוֹנֹתֵיהֶם סָבָלְנוּ` (איכה ה:ז) | [cognate] |  |
 | איכה ה:כא | Šamaš Hymn 198 | parakkaka līteddiš | דוכנך יתחדש ויתחדש | `חַדֵּשׁ יָמֵינוּ כְּקֶדֶם` (איכה ה:כא) | [divergence] | There the people renewed, here the god's dais. |
 
@@ -1096,7 +1096,6 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 | ישעיהו ו:ז | Ludlul III 88–89 | *šaptāya … ikpur* | שפתיי … כִּפֵּר | `וַיַּגַּע עַל פִּי וַיֹּאמֶר הִנֵּה נָגַע זֶה עַל שְׂפָתֶיךָ וְסָר עֲוֹנֶךָ וְחַטָּאתְךָ תְּכֻפָּר` (ישעיהו ו:ז) | cognate | **The lips "wiped" (*kapāru* = `כִּפֵּר`, the physical sense behind Heb. `כִּפֶּר`)**: in Isaiah the seraph's coal on the lips removes sin; in Ludlul Marduk wipes the sores of the lips – and in Ludlul sin and disease are one (58–61). |
 | ישעיהו ו:ח | Dialogue 1 etc. | *annû bēlī annû* | הֵן, אֲדוֹנִי, הֵן! | `וַיֹּאמֶר אֵלָיו אַבְרָהָם וַיֹּאמֶר הִנֵּנִי` (בראשית כב:א); `וָאֹמַר הִנְנִי שְׁלָחֵנִי` (ישעיהו ו:ח) | [equivalent] | Machinist: *annu* is "here I am, ready", best matched by `הִנֵּנִי`. The Akkadian word is "yes" (*annu*), not a deictic + pronoun: `הנני` kept out of the Hebrew (reserved). The servant's total readiness is the joke; Abraham's is the test. |
 | ישעיהו ו:י | Ludlul II 73 | *balṣā-ma ul inaṭṭalā īnāya* | נעוצות – ואינן מביטות, עיניי; | `הַשְׁמֵן לֵב הָעָם הַזֶּה וְאָזְנָיו הַכְבֵּד וְעֵינָיו הָשַׁע` (ישעיהו ו:י) | equivalent | Eyes and ears that do not function. |
-| ישעיהו ח:א | Theodicy 205 | *šukāmu* | *חרט* | `וּכְתֹב עָלָיו בְּחֶרֶט אֱנוֹשׁ` (ישעיהו ח:א) | [equivalent] | *šukāmu* "scribal art" or "stylus". |
 | ישעיהו ט:יח | Ludlul I 13 | *ina libbātīšu* | בעברתו | `בְּעֶבְרַת יְהוָה צְבָאוֹת נֶעְתַּם אָרֶץ` (ישעיהו ט:יח) | equivalent |  |
 | ישעיהו י:ב | Šamaš Hymn 97 | dayyāna ṣalpa | לדיין העיקש | `לְהַטּוֹת מִדִּין דַּלִּים` (ישעיהו י:ב) | [equivalent] |  |
 | ישעיהו י:לג | Fables 40 | *šapil nīnû* | שפל הנינו | `וְרָמֵי הַקּוֹמָה גְּדוּעִים וְהַגְּבֹהִים יִשְׁפָּלוּ` (ישעיהו י:לג) | [cognate] | *šapālu* / `שָׁפֵל`; high and low reversed. |

@@ -164,7 +164,7 @@ Each part below was written by its translator, each review by an independent rev
 | MD 157 | *bulliṭ … littaʾid* | החיה את עבדך, ישבח את גבורתך; | תהלים קיט:קעה | [equivalent] | let him live, so that he may praise |
 | MD 159 | *liqi pidêšu* | קבל את תשורתו, קח את פדיונו; | איוב לג:כד | [cognate] | *pidû* ~ פדעהו: ransom of a sick man, with a mediator |
 | MD 160 | *ina qaqqar šulmi maḫraka littallak* | בקרקע השלום לפניך יתהלך. | תהלים קטז:ט | [cognate] | *alāku* Gtn ~ אתהלך לפני … בארצות החיים |
-| MD 171 | *damqāti īnāka* | עיניך הנאות תהיינה עליו; | תהלים לג:יח | [equivalent] | the kind eye |
+| MD 171 | *damqāti īnāka* | עיני חסדך יהיו עליו; | תהלים לג:יח | [equivalent] | the kind eye |
 | MD 175 | *ulli rēšīšu* | הָרֵם את ראשו, קרא … […] | תהלים ג:ד | [equivalent] | raising the head |
 | MD 181 | *āmiršu ina sūqi* | רואהו ברחוב [ישבח] את אלוהותך: | תהלים מ:ד | [equivalent] | those who see him will revere |
 | MD 184 | *Marduk-ma mīta bulluṭa ileʾʾi* | "מרדוך הוא – את המת להחיות יכול!" יזכירו. | דברים לב:לט; שמואל א ב:ו | [equivalent] | "he and no other revives the dead", said of a healed man; *mītu* ~ מת [cognate] |

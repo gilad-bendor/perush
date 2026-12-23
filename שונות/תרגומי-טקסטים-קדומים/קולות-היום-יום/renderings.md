@@ -137,3 +137,8 @@ Fixed strings: each `project.md`. The corpus rules from them:
 - **Death (the elegies):** *gaba ri* `פגש`; *ki-lul-la* `מקום־הרצח`; *ug₅* `המית` / `הומת`; *kur* `הארץ`; *a-pap* `צינור־הנסך`; *ki-naĝ* `מקום־השתייה`; *šul-a-lum* `עונש`; *si-il* `פילח`; *dim₂-ma kur₂* `שינה את טעמו`.
 - **Unread stays unread:** *SIG₇-a* `ה…`; the *DU* that opens a speech `*עתה*`; *ur mu₂-da* `כלב *שוטה*` (the word is "to grow"; "rabid" is ETCSL's).
 - **Damage:** a proverb with fewer than two readable words, or under 60 % readable, is left out; the lists stand in the report and in `kol_tools.py` (`drop`).
+
+## 12. 2026-12-23 harmonization (after Round 12)
+2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
+- *ka silim šum₂* `נתן "בריא!" בפה` (was `התהלל`; Šulgi D 170 *ka silim dug₄-ga* `לאומרי "בריא!" בפה`): proverbs c3 A244. c1 A74 *silim-eš₂ gu₃ de₂*, a greeting called to another, keeps `לשלום`.
+- Read again after the undoubling of 2026-12-23, and confirmed: 4.B25, 5.B11, 5.D65, 8.B17.
