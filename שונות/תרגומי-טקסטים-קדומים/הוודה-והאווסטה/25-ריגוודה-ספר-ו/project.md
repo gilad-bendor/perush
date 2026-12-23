@@ -59,6 +59,7 @@ Part 6 (reviewer 2, a fresh reader: 39 lines): a vocative after a noun is heard 
 Part 7 (reviewer 2): a title that says more than the lines; a lost case or small word (*hí*); a second Hebrew where `lexmap` has one (*purūtáma*); a fixed word that says something else in its new line; a note that gives Jamison a view the commentary does not hold.
 Part 8 (reviewer 2): a phrase or lemma already in `lexmap` rendered anew; an epithet or a relative clause landing on the wrong noun; a supplied word where the text has its own.
 Part 9 (reviewer 2): imperatives without niqqud heard as a past; a vocative or a nominative next to the wrong noun; a judgement of tone told as a fact.
+Part 10 (reviewer 2): a bare spelling that is another word; a vocative or an adverb landing on the wrong noun; √*dhā* middle rendered "put". The word note of *ná* "like" says `כמו`, not `לא` (≈ 100 notes corrected by script).
 
 ### For the consistency pass (the coordinator's list)
 - `גדול־הָרֵעוּת` to be vocalized in 2.1.5b, 4.4.15d, 7.5.6b; transitive √*puṣ* `הביא לשגשוג` (3.55.19b) / `שגשג` (four lines); bare `מונעי־הרוח` in 4.33.1c.
@@ -68,6 +69,7 @@ Part 9 (reviewer 2): imperatives without niqqud heard as a past; a vocative or a
 - *prámati* `דאגה` (7.29.4d, 2.29.2a, 4.16.18c), heard as "worry"; *dādhāra* `החזיק` (6.44.24d, 6.47.4d) past, or present as in 3.59.1b.
 - 2.40.5c `עזרו` without niqqud (6.52.16a has `עִזְרוּ`); 2.41.6b *dā́nunas pátī* `אדוני המתן` against `נטף` in Books 5 and 6.
 - 3.42.6c, 6.53.9c `את חסד… אנו מתחננים` (hard Hebrew: both or neither); `ניזוק` / `אינזק` (10.18.13b) / `ינזק` (7.20.6a); `הַמַּלְמַד` vocalized in 4.57.4d?
+- 4.34.10b bare `עושר אתם שמים`; 6.52.4a the Dawns masculine (6.64–65 feminine); 6.64.6 = 1.124.12, for the later Book 1.
 
 <!-- The translators insert their sections here, above "## Parallels index". -->
 
@@ -1093,20 +1095,22 @@ Our lines of each hymn were on disk before `tr` or Jamison was opened for it, **
 | 6.62.1c *usrā́ḥ* | `בהפצעת הוורודה` | genitive (Oldenberg, Jamison); Zurich: a dual |
 | 6.62.3cd | `*כדי לשכב (?)*`, `*סביב (?)* תעייתו` | the infinitive and *pári* are open |
 | 6.62.6c, 10d | `*מתעקלים (?)*`, `*כּוֹפְפוּ (?)*` | the roots are disputed |
+| 6.62.8a *bhū́mā* | `*על האדמה (?)*` | *bhū́man* as in the older books (review), Jamison, Grassmann; Geldner: "abundantly" |
 | 6.62.9ab | `מי אשר, (מבין) שני המלכים …` | Mitra or Varuṇa |
 | 6.63.3c *vavanda* | `הוקרתי` | 1st person (the form allows both) |
 | 6.63.7d *iṣídh* | `*הגשות (?)*` | unknown |
 | 6.64.1d | `ונִהְיתה, טובה, שכר־הכוהנים, בעלת־השפע` | Dawn as Dakṣiṇā (Jamison); the epithet feminine, as 2.11.21b |
 | 6.64.4b *avāté* | `בלי רוח` | locative (Geldner, Jamison); Griffith reads *ávātā*, the word of 5a |
 | 6.65.2a *tád* | `אותו (את החושך)` | Geldner, Renou; "then" in the note |
+| 6.65.4c *járate* | `ניעור` | √*jar* as 6.62.1b, 4a (review); Geldner joins "wake" and "sing" |
 | 6.65.4d | `הובלתן … אף לפנים` | present with *purā́* |
 | 6.65.6b | `כמו (אל) בְּהַרַדְוָאגַ'ה` | Renou; Geldner: he who worships like Bharadvāja |
-| **6.66.1** | `האדון לשם המשותף, "פרה"; האחד … פעם אחת …` | the riddle stays: the second "one" is not supplied |
+| **6.66.1** | `מה שאדון הוא לשם המשותף, "פרה"; האחד … פעם אחת …` | the riddle stays: the second "one" is not supplied |
 | 6.66.3c *maháḥ* | `(כ)אם של הגדול` | genitive, the flock (Jamison); Geldner, Zurich: acc. pl. |
 | 6.66.3d *subhvè* | `*לטוב (?)*` | Pr̥śni plants the embryo (Jamison); Geldner, Renou supply Rudra |
-| 6.66.4d *ukṣámāṇa* | `מזים` | √*ukṣ* (Zurich, Grassmann); Geldner, Renou, Jamison: "growing" |
+| 6.66.4d *ukṣámāṇa* | `פורחים` | "growing" (Geldner, Renou, Jamison), as 2.2.4a (review); Zurich, Grassmann: "sprinkling" |
 | 6.66.5c *stauná* | `*עצלים (?)*` | hapax; the contrast with `הבלתי־נלאים` |
-| 6.66.7a *anená* | `בלי *צְבָיִים (?)*` | vocalized always: bare it reads "armies" |
+| 6.66.7a *anená* | `בלי *צְבָיִים (?)*` | vocalized always: bare it reads "armies"; not "without guilt": the stem ends in *-a* (review) |
 | **6.67.3c** *apnasthás* | `*כמו אנשי־מפעל את העומדים במעש (?)*` | Geldner, Renou; Jamison: of the people |
 | 6.67.3d *śrudhīyát* | `*האומרים "שְׁמַע" (?)*` | Oldenberg, Renou, Jamison; Grassmann: obedient |
 | 6.67.4d *ní dīdhaḥ* | `*החזיקה (אתכם) מטה (?)*` | as 4.2.12b |
@@ -1114,6 +1118,7 @@ Our lines of each hymn were on disk before `tr` or Jamison was opened for it, **
 | **6.67.10d** *nákis* | `*לעולם אינכם מתיישרים עם הָאֵלִים בגודלכם (?)*` | Geldner, Renou; Jamison: a broken sentence, "No one …" |
 | **6.67.11cd** | `*כאשר הפרות יקפצו אחרי ישר־המעוף (?)*` | literal; bowstring and arrow (Geldner, Renou) or milk and soma (Jamison) in the note |
 | 6.68.3cd | `האחד … הורג את וְרִטְרָה, / האחר, נלהב, מתלווה בחבורות` | no names in the line |
+| 6.68.7a *sutrātrá* | `שמחלציו טובים` | the wealth is protected (Geldner, Renou, Grassmann; review); of gods `מחלץ טוב` (5.70.3b, 6.51.11d) |
 | 6.68.4d | `(וכך גם) הייתם (אתם), השמים והארץ, הרחבים` | vocatives: Heaven and Earth are addressed |
 
 ### Open decisions for the user
@@ -1140,10 +1145,48 @@ Shared motifs of cultures that never met: drawn out of many waters, Ps 18:17 (6.
 - **6.64–6.65:** *avātá* 1 `בלי רוח`; *pr̥thuyāman* `רחב־המסע`; *pitubháj* `נוטל־המזון`; *divojā́* `יליד־השמים`; *aruṇayúj* `רתום, אדמדם`; *adrisānu* `(השוכן) ברכס הסלע`; *bharadvājavát* `כמו (אל) בְּהַרַדְוָאגַ'ה`.
 - **6.66:** *areṇú* `בלי אבק` (6.62.6b `שאין בו אבק`); *dā́dhr̥vi* `מחזיק איתן`; *stauná* `עצל (?)`; *sváśocis* `שבערתו משלו`; *róka* `נצנוץ`; *anená* `בלי צְבָיִים (?)`; *árathī* `מי שאינו רוכב־מרכבה`; *anavasá* `בלי עצירה`; *tarutár* `מכריע`; *dártar* `בוקע`; *tr̥ṣucyávas* `נע בצמא`; *arcátri* `מזמר`; *bhrā́jajjanman* `שלידתו מבזיקה`; *havás* `קריאה`.
 - **6.67:** *raśmán* `מושכה`; *yámiṣṭha* `המרסן ביותר`; *apnasthá* `עומד במעש (?)`; √*śrudhīy* `אמר "שְׁמַע" (?)`; *pūtábandhu* `טהור־הקרבה`; *vigrá* `רב־המרץ (?)`; *sábhr̥ti* `בן אותו הגידול (?)`; *viśvajinva* `מקדם־הכל`; *yuvádhita* `שקבעתם`; *óhas* `ערך (?)`; *áyajñasac* `שאינו נלווה לזבח`; *kīstá* `מרנן (?)`.
-- **6.68:** *dāśvàdhvara* `מגיש־הטקס`; √*bhañj* `שבר`; *máhivrata* `גדול־התקנה`.
+- **6.68:** *dāśvàdhvara* `מגיש־הטקס`; √*bhañj* `שבר`; *sutrātrá* of wealth `שמחלציו טובים`; *máhivrata* `גדול־התקנה`.
 - **Recorded splits:** √*yam* `ריסן` with *sám* (6.67.1c; as *yatáraśmi*), `הורם` with *úd* (6.68.1a); *juhū́* of Agni `לשון` (6.66.10b, as 7.3.4d); √*sphr̥̄* `קפץ` (6.67.11c); *nákis* with a 2nd person `לעולם אינכם` (6.67.10d); *gó* m. of Dawn's team `השוורים` (6.64.3b). **Collisions:** *juhū́* and *jihvā́* `לשון`; *tarutár* and *tárutra* `מכריע`; *havás* and *háva* `קריאה`; *dártar* and √*bhid* `בקע`; *arcátri* and √*r̥c* `זימר`.
 
 ### Lessons for the guidelines
 - None new. (A vocative before a relative takes it over: `מַרוּטִים, אשר לו …` → `אשר לו תעזרו, מַרוּטִים, …`.)
+
+### Review (reviewer 2)
+**Order.** Reading 0 was kept for all seven hymns: `blind-RV6.62-68.tsv` (265 lines) was written from the Zurich files, `gra` and `mw` alone, before the points, our files, this section, `tr` or Jamison were opened.
+**14 `>` lines changed:** 3 for fidelity, 5 for consistency, 6 for the Hebrew.
+
+| Label | Before | After | Why |
+|---|---|---|---|
+| **1. Fidelity** | | | |
+| 6.62.10d | `אף את ראשי החומסים` | `את ראשי החומסים` | *ápi* is the preverb of the verb, not "even" |
+| 6.66.4d | `מזים בתפארת` | `פורחים בתפארת` | see the ruling below |
+| 6.68.7a | `מחלץ טוב` | `שמחלציו טובים` | the wealth is the one protected (Geldner, Renou, Grassmann), parallel to `שהָאֵלִים שומריו` |
+| **2. Consistency** | | | |
+| 6.62.8a | `אשר ישנו, שתי המחצות, מימי קדם, *לרוב (?)*` | `שתי המחצות! אשר ישנו מימי קדם, *על האדמה (?)*` | Zurich's lemma is *bhū́man*, `אדמה` / `אזור` in all 17 older lines; and the vocative was heard as the subject |
+| 6.64.1a | `השחרים הנוצצים` | `השחרים הנוצצות` | the Dawns are feminine in 6.65 and in most older lines, and 1c goes on with `היא` |
+| 6.65.4c | `הוא מהלל` | `הוא ניעור` | √*jar* as 6.62.1b, 4a and all ten older lines; `הלל` is √*gr̥̄* |
+| 6.66.5b, 6.67.7a | `השמים עליהם את השם`; `תשימו לכם את` | `המקבלים עליהם את השם`; `תקבלו את` | √*dhā* middle "receive"; the first was also heard as "the sky" |
+| **3. Hebrew** | | | |
+| 6.64.3c | `כמו גיבור, יורה, את האויבים` | `כמו הגיבור היורה, את האויבים` | heard as "she shoots the enemies" |
+| 6.65.1a | `הבת ילידת־השמים; לנו,` | `לנו, הבת ילידת־השמים;` | a dangling word; the order of the text |
+| 6.65.3d | `למכבד היום` | `שִׂימוּ היום … למכבד` | "today" went to the worshipper |
+| 6.66.1b | `האדון לשם המשותף` | `מה שאדון הוא לשם המשותף` | a neuter: the riddle spoke of "the lord", a person |
+| 6.66.9d | `הקרביים` | `הַקְּרָבִיִּים` | bare: "the entrails" |
+| 6.68.6b | `עושר שמים` | `עושר שָׂמִים` | bare: "the wealth of heaven" |
+
+**Two rulings.**
+- **6.66.4d *ukṣámāṇāḥ* is "growing"** (`פורחים`), against Zurich's lemma: the same participle is `הפורח` in 2.2.4a, *ukṣitā́ḥ* of the Maruts' birth is `פרחו` in 5.55.3a, nothing is named that they would sprinkle, and Geldner, Renou and Jamison agree. "Sprinkling" (Grassmann) stays in the note.
+- **6.66.7a *anená* is "without deer", not "without guilt"**: from *an-énas* the nominative would be *anenā́ḥ* (it stands in 7.28.4c, 7.86.4d), and the text has *anenó vaḥ* (stem in *-a*); three more words of the stanza say what the drive does without (horse, rest, reins). `צְבָיִים (?)` stays, with its niqqud; the reason is now in the note.
+
+**The points weighed.** 6.62.3cd, 6c: kept, marked. 6.63.7d: kept, marked. **The gift list 6.63.9–10:** all numbers and things confirmed (two mares of Puraya; a hundred at Sumīḷha; cooked or ripe things at Peruka; Śāṇḍa's gold-decked ones, no number; ten cows; hundreds and thousands of horses of Purupanthan). 6.64.5–6 and 6.65.2a: kept.
+6.66.1: the riddle is kept, and the second "one" is not supplied. 6.66.3 (*maháḥ* the flock, *subhvè*), 4a, 5c: kept with their marks; in 2c the supplied `(המרכבות)` follows Geldner, and the note gives Jamison's reading.
+**6.67, read with extra care:** in stanzas 1–2, where the translator had seen Jamison's remarks first, the lines agree with my blind reading except that 2b supplies `(קוראת)`, which the note says and 3b supports. 3cd, 4d, 7b, 9cd, 10a, 10d, 11cd: the marks are right, and no line decides more than the Sanskrit. 6.68.4d: heaven and earth are vocatives, confirmed.
+**The duals:** the pair addressed is clear in every line; "they" and "you" alternate only where the Sanskrit does (6.62.2–4).
+**The copy** 6.68.8d = 7.65.3d holds. No other repeated line differs.
+**Intros:** 6.63 said "the stones are ready", which is not in the hymn; 6.64 had "a simple morning" and "the men eat": now the words of the lines.
+
+**The commonest slips:** a bare spelling that is another word (`שמים`, `השמים`, `הקרביים`); a vocative, an adverb or an adjective that lands on the wrong noun in the Sanskrit order; the middle of √*dhā* as "put"; a preverb taken for a particle (*ápi*).
+**Left to the coordinator:** 4.34.10b has the same bare `עושר אתם שמים` (its pronoun helps, 6.68.6b had none); 6.52.4a `השחרים, בהיוולדם` is masculine beside the feminine Dawns of 6.64–65 (older lines have both).
+`build` done; `verify RV6.62-68 --strict`: no problems; `check_bible_quotes.py`: 0.
 
 ## Parallels index
