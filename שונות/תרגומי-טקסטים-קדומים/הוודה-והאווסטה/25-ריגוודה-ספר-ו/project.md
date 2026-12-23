@@ -610,4 +610,78 @@ In the notes and intro the mating of 8 was told as a fact, and the intro had the
 **For the coordinator:** `אמותיו` "his mothers" has the same ambiguity in 3.1.7d and 7.3.9c.
 Checks: `build`, `verify RV6.25-34 --strict` no problems, `check_bible_quotes.py` 0; the rank-3 quotations of the notes matched by script against `tr` and Jamison's files.
 
+## RV6.35–6.44 (part 6: Indra – six times "when?" 6.35, rivers to the sea 6.36, the two kinds of bays 6.37, the months and days that make him grow 6.38, "this one", Soma, who lit the unlit nights 6.39, "for you it is pressed" 6.40, "without anger, come" 6.41, a call to the priests 6.42, the refrain "pressed for you: drink!" 6.43; eight tercets on Indra and Soma 6.44; translator 2, Round 12 run 1)
+
+### Scope
+RV 6.35–6.44, 264 pādas (7 × 20, 16, 12, 96), all drafted, built and verified.
+
+### Sources consulted
+Zurich text and morphology; Grassmann and MW for the new words; then `tr` (Griffith, Geldner, Grassmann; it has no Renou here, and Elizarenkova was filtered out unread) and Jamison VI.35–VI.44, printed one hymn at a time.
+**Our lines of each of the ten hymns were on disk before `tr` or Jamison was opened for it** (a script refuses otherwise). The rank-3 wordings in the notes were matched by script against `tr` and Jamison's file.
+
+### Decisions
+| Where | Hebrew | Why / rejected |
+|---|---|---|
+| 6.35.2b *nīḷáyāse* | `*תקבץ־לקן־אחד (?)*` | from *nīḷá* "nest" (Jamison); Geldner "entangle in battle" |
+| 6.35.5ab *gr̥ṇīṣé* | `אני מהלל` | 1st sg., as everywhere else in our books and Jamison; Zurich, Geldner, Griffith: "you are praised". The stanza stays dark |
+| 6.35.5b | `(פתחת)` | the doors have no verb |
+| 6.36.2b–d | `הֶעמידו עצמם אחר …`; `כופפים את הרצון` | *ánu dadhire* also governs 2c (Jamison); Geldner joins 2c to 2d |
+| 6.36.5b | `העושרים מעל (עושרי) הָאָרִי` | as 6.20.1ab |
+| 6.37.1c *svàrvān* | `הדל בעל־האור` | one caller, no commas (it was heard as an address); Jamison: two callers |
+| 6.37.4a *váriṣṭhaḥ* | `הרחב ביותר` | our Hebrew for both Zurich lemmas; "choicest" (Grassmann, Jamison) in the note |
+| 6.37.4d *sūrī́n* | `לנדבנים` | second accusative (Oldenberg, Jamison); Geldner genitive |
+| 6.38.1 | subject unnamed | Agni or Indra; left open |
+| 6.38.2b *ghóṣāt* | `יאזין!` | verb (Zurich, Geldner); Grassmann: "from the sound" |
+| 6.38.3d *ádhi vardhat* | `יגדל על אִינְדְּרָה` | Geldner; Jamison "puts strength in Indra" |
+| 6.39.2ab | no verb supplied | `ניפץ` of 2c serves it (Jamison) |
+| 6.39.2d *yodhat* | `יילחם` | subjunctive (Zurich, Jamison); Geldner preterite |
+| 6.40.3a | `בסוֹמָה הסחוט` | locative (padapāṭha) |
+| 6.40.5a *pā́rye diví* | `ביום המעביר` | the decisive day (Geldner); "highest heaven" (Grassmann) |
+| 6.42.4c *jényasya* | `מכל מולד המתגרה (בנו)` | a man of our own birth (Geldner); "high-born" (Griffith) |
+| 6.43.2b *mádhyam ántam* | `על האמצע ועל הקץ` | objects of *rákṣase*; the pressings only in the note |
+| 6.44.2b *dāmā́* | `נתינה` | the lemma's Hebrew; "giver" (Geldner, Grassmann) in the note |
+| 6.44.6c *vípaḥ* | `*המלהיבות (?)*` | as elsewhere, words (Jamison); "fingers(?)" (Geldner), "twigs" (Grassmann) |
+| 6.44.7b *papānáḥ* | `אחרי שנשתה` | passive with 8a: 7–8 are about Soma (Geldner, Jamison) |
+| **6.44.7c** | `*העבות המנערות (?)*` | two words only here; Geldner leaves a gap |
+| 6.44.12d *maghónaḥ* | `אותך, (וגם) את בעלי־השפע` | acc. pl. (Zurich); Geldner and Jamison: "cheat them of you" |
+| 6.44.17c *abhiṣeṇá* | `אשר צבאם עלינו` | *sénā* `צבא` (Geldner); missiles (Grassmann) |
+| 6.44.22b √*stabhāy* | `עצר` | elsewhere `תמך`; here an enemy is made immobile |
+| **6.44.23d** *tritéṣu* | `*השלישיים (?)*` | adjective to "realms of light" (Grassmann, Griffith, Jamison); Zurich and Geldner: Trita |
+| 6.44.24c | no verb supplied | `החזיק` of 24d serves it; Geldner supplies "laid" |
+
+### Open decisions for the user
+- 6.44.23d: "the third realms of light" or "among the Tritas"? 6.38.1a: name the one who drank?
+
+### Progress log
+- What rank 3 changed after the own lines: 6.35.4b, 5a, 5b; 6.36.2b–d, 5b; 6.38.1c, 1d; 6.39.2d, 3c; 6.40.5a; 6.44.6a, 7b, 12d, 18c, 23cd. Further own corrections: 6.36.4c, 5a; 6.37.1c; 6.41.2a, 4a; 6.42.1cd, 4cd; 6.43.2b.
+- Pass (b), by script both ways: no second Hebrew introduced except the splits below. Pass (c): bare nominatives between commas moved beside their verb (6.44.14b); `שָׁתָה`, `יוֹנוּ`, `תְּאָרִים`, `נְסוֹךְ` vocalized.
+- **Copies:** 6.35.2d = 6.19.9d; 6.36.4d = 3.46.2c; 6.37.5d = 6.29.5c; 6.40.4c = 7.29.2d; 6.40.5d = 4.34.7b; 6.44.15a = 6.23.3a; near: 6.36.3d (6.19.5d), 6.36.5b (6.20.1ab), 6.44.19a (6.29.2d), 6.44.21b (7.5.2b).
+- `verify RV6.35-44 --strict`: no problems; `build` done; `check_bible_quotes.py`: 0.
+
+### The text on its own terms
+- "When?" is asked of the god's gifts and of his coming alike (6.35.1–3).
+- One word, "the bays", is the god's horses and then the drops of Soma (6.37.1–2).
+- Praise, sacrifice and time itself make the god grow: months, autumns, days (6.38.4); in 6.24.7 they do not age him.
+- Soma is a poet and a speaker (6.39.1), and lights the nights (6.39.3).
+- Vigour goes from god to worshipper and back in the same formula (6.40.1d, 4d).
+- The god may come angry; the first request is that he should not (6.41.1).
+- The strength that looks like Indra's own is what Soma gave him (6.44.1–3, Jamison's reading of *ná*).
+- Soma does the deeds usually Indra's: holds the Paṇi fast, props heaven and earth, puts light *inside* the sun (6.44.22–24). The tercet names him only in its last line.
+
+### Key parallels
+Shared motifs of cultures that never met: "when shall I come?", Ps 42:3 (6.35.1a, divergence: here the god is to come); one king of all, Ps 47:8 (6.36.4d); the poor man who calls, Ps 34:7 (6.37.1c); night made bright, Ps 139:12 (6.39.3a, divergence);
+no helper among men, Ps 146:3 (6.44.10c); the light of the sky, Gen 1:17 (6.44.23b, divergence).
+
+### Proposals for the shared renderings
+- **Refrains, fixed at the first copy:** 6.43.1–4c `זה הסוֹמָה ההוא, אִינְדְּרָה, סחוט לך: שְׁתֵה!` (replaces the §5.13 draft); 6.44.1–3c `הסוֹמָה הסחוט ההוא, אִינְדְּרָה, שלך,`, 1–3d `הוא ההתבסמות, אדון־הכוח־העצמי.` (*svadhā́* `כוח עצמי`, not transcribed).
+- **New words, 6.35–6.40:** *ráthakṣaya* `שוכן־מרכבה`; *sahasrapoṣyà* `שגשוג של אלף`; *viśvápsu* `של כל הצורות`; *áśvaścandra* `שזוהרו סוסים`; *śukradúgha* `שחליבתו בוהקת`; *syūmagŕ̥bh* `תופס־המושכות`; *dúdhi* `משתולל`; *uktháśuṣma* `שסערו אמירות`; *sucakrá* `טוב־גלגלים`; *rathyà* `(סוס) המרכבה`;
+  *tuvikūrmítama* `עצום־המעש ביותר`; *vajrivant* `בעל־הוַגְ'רָה`; *hániṣṭha* `הורג ביותר`; *índrahūti* `קריאה לאִינְדְּרָה`; √*vas* 3 `שהה`; √*tan* `רעם`; *vípramanman* `שהרהוריו נלהבים`; *vacaná* `הדובר`; *sacaná* `המתלווה`; *árugṇa* `שלא נופץ`; *adyút* `חסר־ברק`; *arúc* `חסר־נצנוץ`; *aviṣá* `בלי רעל`.
+- **6.41–6.44:** *áheḷamāna* `בלי רוגז`; *kākúd* `חך`; *araṃgamá* `הבא־כראוי`; *ápaścāddaghvan* `שאינו מפגר מאחור`; *somapā́tama* `שותה־הסוֹמָה ביותר`; *tīvrasút* `חריף־הסחיטה`; *mā́ghona* `של בעל־השפע`; *rayíṃtama* `רב־העושר ביותר`; *dyumnávattama* `בעל־ההדר ביותר`; *svadhāpati* `אדון־הכוח־העצמי`;
+  *tuviśagma* `עצום־התועלת`; *áprahan* `שאינו הורג`; *sakṣít* `שוכן יחד`; *uruṣyā́* `בהרחבה`; *várṣīyaṃs* `גבוה יותר`; *martyatrā́* `בקרב בני־התמותה`; *radhracódana* `מדרבן־העלוב`; *jásvan* `המורעב`; *jeṣá* `כיבוש`; *vŕ̥ṣaraśmi* `שמיתריו פרים`; *asmatrā́ñc* `הפונה אלינו`; *vajraváh* `מוביל־הוַגְ'רָה`; *svādú* `מתוק`; *dáśayantra* `בעל־עשרת־הרסנים`.
+- **Recorded splits:** *śrútya* `ראוי־לשמיעה` beside √*śru* `מפורסם`; √*stabhāy* `עצר` (6.44.22b); *mitrá* `רֵעַ` (6.44.7a, common noun); *tritá* `שלישי (?)` (6.44.23d); *vr̥trá* `מחסום` (6.44.14b). **Collisions:** *svādú* and *mádhumant* `מתוק`; *vacaná* and √*brū* ptc. `הדובר`; *barháṇā* and *śávas* `עוצמה`.
+
+### Lessons for the guidelines
+- An epithet of the caller between two commas, in a line addressed to a god, is heard as the god's: write it without commas (6.37.1c).
+- Where stanzas do not name their subject (6.39.2–4 "this one", 6.44.7–8), say who it is in the notes and keep the line bare.
+
 ## Parallels index
