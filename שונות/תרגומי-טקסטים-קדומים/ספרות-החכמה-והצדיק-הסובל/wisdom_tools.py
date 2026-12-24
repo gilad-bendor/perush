@@ -47,7 +47,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wisdom_config import (HERE, ROOT, TEXTS, BY_KEY, PAR_L_RE, ebl_lines, read_annotated, annotated_path,
-                           translation_path, key_for, gilgamesh_hebrew, strip_marks, cat_of, ETCSL_KEYS, FILLED,
+                           translation_path, key_for, gilgamesh_hebrew, strip_marks, cat_of, ETCSL_KEYS, SEAL_KEYS, FILLED,
                            COPIES, sources_of, section_hebrew)
 
 W = r"(?<![א-ת])[ובלמהכש]{0,2}"
@@ -312,7 +312,7 @@ def verify(keys, strict=False):
                 if k in ent and k in other and strip_marks(ent[k]) != strip_marks(other[k]):
                     print(f"{key} {k}: differs from the copy in {os.path.relpath(cpath, ROOT)}\n   here:  {ent[k]}\n   there: {other[k]}")
                     bad += 1
-        print(f"{key}: {len(seq)} annotated entries ({'ETCSL' if key in ETCSL_KEYS else 'eBL'} {len(order)})" + ("" if tr is None else f", {len(tr[1])} translation lines"))
+        print(f"{key}: {len(seq)} annotated entries ({'ETCSL' if key in ETCSL_KEYS else 'SEAL' if key in SEAL_KEYS else 'eBL'} {len(order)})" + ("" if tr is None else f", {len(tr[1])} translation lines"))
     # repeated lines
     print("\nRepeated lines with different Hebrew (justify in the apparatus or fix):")
     seen, nd = set(), 0

@@ -23,8 +23,13 @@ SOURCES = [("Ludlul", os.path.join(A, "1-לודלול", "project.md")),
            ("Šuruppag", os.path.join(A, "6-הוראות-שורופך", "project.md")),
            ("Poor Man", os.path.join(A, "7-העני-מניפור", "project.md")),
            ("Fables", os.path.join(A, "8-משלי-המחלוקת", "project.md")),
-           ("Man and his God", os.path.join(A, "9-אדם-והאל-שלו", "project.md"))]
-GENERATED = [("MH", "9-אדם-והאל-שלו", ["annotated-MH.rtl.md"])]
+           ("Man and his God", os.path.join(A, "9-אדם-והאל-שלו", "project.md")),
+           ("Father and Son", os.path.join(A, "10-אב-ובנו", "project.md")),
+           ("Humour", os.path.join(A, "11-לעג-ושנינה", "project.md")),
+           ("Early Rulers / Namzitara", os.path.join(A, "12-מלכי-קדם-ונמזיתרה", "project.md"))]
+GENERATED = [("MH", "9-אדם-והאל-שלו", ["annotated-MH.rtl.md"])] + [
+    (k, d, [f"annotated-{k}.rtl.md"]) for k, d in (("FS", "10-אב-ובנו"), ("SK", "11-לעג-ושנינה"), ("CL", "11-לעג-ושנינה"),
+                                                   ("WK", "11-לעג-ושנינה"), ("BL", "12-מלכי-קדם-ונמזיתרה"), ("NZ", "12-מלכי-קדם-ונמזיתרה"))]
 OUT = os.path.join(A, "parallels-index.md")
 G = {'א': 1, 'ב': 2, 'ג': 3, 'ד': 4, 'ה': 5, 'ו': 6, 'ז': 7, 'ח': 8, 'ט': 9, 'י': 10, 'כ': 20, 'ל': 30, 'מ': 40, 'נ': 50,
      'ס': 60, 'ע': 70, 'פ': 80, 'צ': 90, 'ק': 100, 'ר': 200, 'ש': 300, 'ת': 400}
@@ -36,7 +41,7 @@ BOOKS = ['בראשית', 'שמות', 'ויקרא', 'במדבר', 'דברים', '
 SECTIONS = [("Job", ['איוב']), ("Psalms", ['תהלים']), ("Qohelet", ['קהלת']), ("Proverbs", ['משלי']),
             ("Lamentations", ['איכה']), ("Isaiah", ['ישעיהו']), ("Jeremiah", ['ירמיהו']),
             ("The Torah", ['בראשית', 'שמות', 'ויקרא', 'במדבר', 'דברים'])]
-ORDER = ['I', 'II', 'III', 'IV', 'V', 'Th1', 'Th2', 'SH', 'CW', 'DP', 'SU', 'PM', 'PV', 'PO', 'OH', 'SP', 'WR', 'MH']
+ORDER = ['I', 'II', 'III', 'IV', 'V', 'Th1', 'Th2', 'SH', 'CW', 'DP', 'SU', 'PM', 'PV', 'PO', 'OH', 'SP', 'WR', 'MH', 'FS', 'SK', 'CL', 'WK', 'BL', 'NZ']
 refre = re.compile(r'(%s)[\s\-]+([א-ת]{1,3}):([א-ת]{1,3})' % '|'.join(
     b.replace(' ', '[ \\-]') for b in sorted(BOOKS, key=len, reverse=True)))
 
@@ -79,9 +84,14 @@ def generate():
     sp = importlib.util.spec_from_file_location('nw_index', os.path.join(A, '..', 'העולם-התחתון', 'build_parallels_index.py'))
     nb = importlib.util.module_from_spec(sp)
     sp.loader.exec_module(nb)
+    done = {}                                      # a project of several texts: write_project keeps one table, so join them
     for key, d, files in GENERATED:
-        if os.path.exists(os.path.join(A, d, 'project.md')):
+        p = os.path.join(A, d, 'project.md')
+        if os.path.exists(p) and all(os.path.exists(os.path.join(A, d, f)) for f in files):
             nb.write_project(key, os.path.join(A, d), nb.project_rows(key, os.path.join(A, d), files))
+            head, table = open(p, encoding='utf-8').read().split('\n### Parallels index (', 1)
+            done.setdefault(p, []).append(table.rstrip('\n'))
+            open(p, 'w', encoding='utf-8').write('\n\n### Parallels index ('.join([head.rstrip('\n')] + done[p]) + '\n')
 
 
 def main():
@@ -103,7 +113,7 @@ def main():
             if sec is None:
                 sec, ref = len(SECTIONS) + 1, ('—', 0, 0, '', '')
             ln = line[len(key) + 1:] if line.startswith(key + ' ') else line
-            label = f'Ludlul {key} {ln}' if proj == 'Ludlul' else f'{proj} {ln}'
+            label = f'{proj} {key} {ln}' if proj in ('Ludlul', 'Humour', 'Early Rulers / Namzitara') else f'{proj} {ln}'
             sk = (sec, BOOKS.index(ref[0]) if ref[0] in BOOKS else 99, ref[1], ref[2])
             groups.setdefault(sk, []).append((ref, key, label, line, akk, heb, bible, tag, com))
     titles = [t for t, _ in SECTIONS] + ['The rest of the Bible', 'No specific verse']
