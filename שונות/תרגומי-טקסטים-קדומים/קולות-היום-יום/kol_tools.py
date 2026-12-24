@@ -150,7 +150,7 @@ RESERVED = {
     r'צחק|צחוק': [r'ṣīhtu|ṣīḫtu|ṣiāhu|ṣiāḫu|ṣâhu|ṣīḫ|ṣīh|ṣūhiš|ṣūḫiš|ṣuhhu'],
     r'תפוח': [r'hašhūru|ḫašḫūru|ḫašḫur|hašhur|hašhur'],
     B + r'(?!מגן)' + P + r'(גן|גנה|גנו|גני|גנים|גנת|גנך|גנם|גננו)' + E: [r'kirû|kiri₆|kirâ|kirî'],
-    B + P + r'(יונה|יונת|יונים|יונתי)' + E: [r'summatu|tu-gur₄|tu{mušen}|tu-gur4'],
+    B + P + r'(יונה|יונת|יונים|יונתי)' + E: [r'summatu|uršānu|a-mur-šá-nu|tu-gur₄|tu{mušen}|tu-gur4'],
     r'דבש': [r'dišpu|lal₃'],
     B + P + r'(יין|יינו|ייני|יינה)' + E: [r'karānu|kurunnu|ĝeštin|ŋeštin'],
     B + P + r'(שמן|שמנים|שמנך|שמני)' + E: [r'šamnu|(^|\s|-)i₃(-|\s|$)|i₃-|ia₂|ellu'],
@@ -178,6 +178,8 @@ RESERVED = {
     B + P + r'(עבד|עבדו|עבדי|עבדך|עבדים)' + E: [r'arad|wardu|ir₃|ARAD|IR₃'],
     B + P + r'(מבול)' + E: [r'amaru|a-ma-ru|abūbu'],
     r'אחז|אחוז': [r'ahāzu|aḫāzu|a-ha-az|ha-a-zu|a-hu-uz'],          # aḫāzu [cognate]; ṣabātu = תפס
+    B + P + r'(כרם|כרמי|כרמים|ערוגה|ערוגת|חידה|קדוש|קדושה)' + E: [],   # Round 13 run 2: the Song's vineyard and beds
+    B + r'ו?[הבלמכש]?[יתנ]?(קנאה|קנאת|קנאות|קינאה|קינא|קינאו)' + E: [r'qenû|qin|iq-nu-|qí-n|qi-n|ninim'],
     r'לזורית': [],                                                  # harmonization 2026-10-21: za-gin₃ / uqnû = ספיר
 }
 # name traps: stripped token (prefixes allowed) -> (name, licensing regex on the line)
