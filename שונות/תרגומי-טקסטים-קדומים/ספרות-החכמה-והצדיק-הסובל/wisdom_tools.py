@@ -63,7 +63,7 @@ RESERVED = [
     (W + r"(?:הבל|הבלים)" + E, None, "הֶבֶל (Qohelet) is not used; šāru 'wind' = רוּחַ, zaqīqu = מַשַּׁב"),
     (W + r"(?:גואלי?|גאל|גאלני)" + E, None, "no Akkadian go'el (Job 19:25): gamālu 'spare' = חָמַל, eṭēru 'save' = הִצִּיל"),
     (W + r"(?:מלאך|מלאכי|מלאכים)" + E, None, "no malʾak: mār šipri = שָׁלִיחַ"),
-    (W + r"(?:תם|תמים|תומתי|תומתו|בתומי)" + E, None, "תָּם / תֻּמָּה (Job 1:1; 2:3, 9; 27:5) have no Akkadian cognate here: keep them out"),
+    (W + r"(?:(?<!שמ)תם|תמים|תומתי|תומתו|בתומי)" + E, None, "תָּם / תֻּמָּה (Job 1:1; 2:3, 9; 27:5) have no Akkadian cognate here: keep them out"),
     (W + r"(?:עזב|עזבני|עזבתני|עזבוני|עזבה|עזבו|נעזב|נעזבתי|יעזוב|תעזוב|עזוב|עזבת|עזבתי|עזבוהו)" + E,
      ["ezēbu", "taka4[", "šu bar"], "עָזַב only for ezēbu [cognate; Ps 22:2]"),
     (W + r"(?:טוב|טובה|טובים|טובות|הטיב|היטיב|ייטב|יטב|טובו|טובי|טובתו|טובתי|מיטב)" + E,
