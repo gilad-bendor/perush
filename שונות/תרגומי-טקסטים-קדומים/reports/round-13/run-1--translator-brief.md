@@ -63,7 +63,8 @@ The introduction of the clean translation: `translation--intro.rtl.md` in the pr
 5. Report back in under 300 words: entries done, strongest findings, gate bugs (the word and the licence it needs), rows of renderings §11 you changed, open points.
 
 ## 5. Fixed in this run (merged by the coordinator after each part)
-(empty)
+After GS (renderings §11.2–§11.4 hold them; the table of strings with all its copies: `כתבי-לגש/2-פסלי-גודאה/project.md`, Decisions): `מַלְכּוֹ` always vocalized; the dative after the verb (`בנה לו`, never `לו בנה` / `לה בנה`); *niĝ₂-erim₂* `רֶשַׁע`; `גבירת הגבול` for Nanše's *nin in-dub-ba* (B.320) – **to be settled with EN's *im-dub-ba***: the same word, so the same Hebrew in both, whichever you choose; *zi-re* `שבר`, *la₂* `המעיט`, *us₂* of animals `אחריהם הוליך`; the offices *šagina* `מצביא`, *nu-banda₃* `ממונה`, *ugula* `מפקח`, *lu₂ zig₃-ga* `מגויס`.
 
 ## 6. The commonest slips so far (check your own part for each)
 From Round 12's reviews: the agent *-b-* given to a person; plene Hebrew that reads as another word; a *ḫamṭu* rendered as a participle; a second Hebrew for one lemma; unmarked additions, a lost locative; ETCSL's "when", "but", "me" added without a mark; an infinitive read as an imperative; notes that claim more than the line, that guess motive, realia or moral; a wholly restored word left unbracketed, or a bracket for one restored sign.
+From GS: `לה בנה` ("her son"), `הַשָּׂם` for a passive, a subject-less `הוא` at a joint; a stray dash beside a comma.

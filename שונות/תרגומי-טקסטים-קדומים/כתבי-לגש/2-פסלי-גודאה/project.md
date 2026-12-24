@@ -13,7 +13,7 @@ The table of repeated strings (fixed at the first copy; `=` as renderings §11.3
 | *lu₂ e₂-ninnu / {d}nin-ĝir₂-su-ka / in-du₃-a* | `האיש אשר את אנינו / של נינגירסו / בנה` | ≠ the genitive keeps its own case |
 | *mu gil-sa* | `אשר שמו אוצר,` | ≠ `בעל שֵׁם־האוצר` reads "the name of the treasury"; *gil-sa im-mi-ak* (B.206) has the same `אוצר` |
 | *{d}nin-ĝir₂-su / ur-saĝ kalag-ga / {d}en-lil₂-la₂ / lugal-a-ni* | `לנינגירסו, / הגיבור החזק / של אנליל, / מַלְכּוֹ,` | = (`מַלְכּוֹ` always vocalized) |
-| *sipad šag₄-ge pad₃-da* / DN and the epithets of B.28–44, D.14–25 | `הרועה אשר בלבו מצא / נינגירסו,` … | = active clauses, the god's name in its own case |
+| *sipad šag₄-ge pad₃-da* / DN and the epithets of B.28–44, D.11–22 | `הרועה אשר בלבו מצא / נינגירסו,` … | = active clauses, the god's name in its own case |
 | *mu-na-du₃*; *mu-na-dim₂*; *mu-na-us₂* … | `בנה לו` / `בנה לה`; `עיצב לו` / `לה` | ≠ the dative after the verb: `לה בנה` reads "her son" |
 | *kur ma₂-gan{ki}-ta / {na₄}esi im-ta-ed₃* | `מהר מָגָן / אבן־הָבְנִים הוריד,` | = |
 | *alan-na(-ni)-še₃ / mu-tud* | `לפסל אבן` / `לפסל האבן שלו / הוליד אותה.` | = |
@@ -38,18 +38,18 @@ Numbered decisions:
 4. The Ur-Namma formula (B.249–250) exactly, in the first person `לא שַׂמְתִּי`; the house without a son `בבית שיורש אין לו` as Cyl. B xviii 8.
 5. *lu₂ inim-ma sig₁₀-ga / {d}ba-u₂-ke₄* = `האיש אשר לִדְבָרָהּ הציבה אותו / בָּאוּ,` (not `המסור לדברהּ / של`): the goddess is the agent, as in every epithet of the list.
 6. *zi-re* "break" = `ישבור` (*gul* is `הרס`); *tak₄* `עזב`; *kur₂* `שינה`; *šu bala* `הפך`; *la₂ / lal* "diminish" `המעיט`; *laḫ₄* `הוביל`; *us₂* of herdsmen `אחריהם הוליך`; *si sa₂* of gifts and oxen `ערך` (`ישר` of a person).
-7. *ki aĝ₂* with an agent in *-e* and no *-e* on the verb is passive (`אשר גבירתו אוהבת אותו`, C.24, K.8); *ki aĝ₂-e* is active (`האוהב את עירו`, D.27, I.15).
-8. E.149–161: the *-a-da* forms are "with X having been …" (so ORACC's morphology and CDLI), not purposes: `כאשר בית באו / למקומו הוּשַׁב, …`.
+7. *ki aĝ₂* with an agent in *-e* and no *-e* on the verb is passive (`אשר גבירתו אוהבת אותו`, C.24, K.8); *ki aĝ₂-e* is active (`האוהב את עירו`, D.24, I.15).
+8. E.146–158: the *-a-da* forms are "with X having been …" (so ORACC's morphology and CDLI), not purposes: `כאשר בית באו / למקומו הוּשַׁב, …`.
 9. *{na₄}na lu-a* (B.191) = `אבנים רבות`; it explains the Cylinders' *ma₂ na-lu-a* (A.xvi.7, there transliterated with `?`).
 10. Realia nobody is sure of: starred (`*מחרוזות*`, `*עגורים*`, `*לפת*`, `*קנים*`, `*כשיל־הניתוץ*`, `*מנפצי־ראש*`) or transliterated (ti₈-uz, gambi in the notes, i-zi, giri₃-lam, suḫur-tun₃, ab₂-ri, ma-nu, šen-al-lu₅, ur-pad-da).
 11. B.265 *igi-zu* read "your eye" (ORACC: *igi-zu* "as if"); B.356 *mu* read "year" (ORACC: "name"). Both "ניתוח שלנו".
-12. **The units of D, E, F, N, O are cut by CDLI's order**, but the source line follows ORACC, which has the caption ("Gudea, ruler of Lagaš …") first: every cut falls 3 (D, E), 4 (F) or 6 (N, O) case lines too early. The entries were not touched. The cuts that fit the text (`units.tsv`), with the same number of units: D 1 4 8 16 22 26 31 35 39 44 49 55 60 68 72 78; E 1 4 9 14 21 24 28 32 37 44 46 50 54 56 61 68 73 77 81 84 89 94 101 104 107 115 120 124 131 139 142 149 153 155 162 167 172 177 180; F 1 5 7 12 16 22 26 32 36 40 45 47 51 55 59 63 67; N, O 1 7 12 17 19. The Hebrew has one segment per case, so it can be re-cut by script; the bullets must then be moved by hand.
+12. Withdrawn: the cuts of D, E, F, N, O were right. The base table had paired the two editions' case lines by position; it is repaired, these statues now stand in CDLI's order (the caption last), and the Hebrew was moved with its lines.
 
 ## Proposals
 - Strings for the later texts: the table above; `מלך הנשק`; `גבירת הגבול` (*in-dub-ba*; EN's *im-dub-ba* `תל־הגבול?` should be weighed with it); `על/אל הדבר … יד נאמנה שָׂם`; the curse formulas `את יסודו אַל תכונן`, `זרעו יִכְלֶה`, `תקופתו תיגדע`, `את ראשו באספה תָּאֹר`.
 - Offices as here: *šagina* `מצביא`, *nu-banda₃* `ממונה`, *ugula* `מפקח`, *lu₂ zig₃-ga* `מגויס`, *niĝir* `כרוז`, *agrig* `סוכן`.
 - *lu₂ ur₅-ra* `איש־החוב` (the creditor), *ki nam-erim₂* `מקום השבועה`, *ki-a-naĝ* `מקום־השתייה`, *zid₂-dub-dub* `קמח־ערימות`, *niĝ₂-ar₃-ra* `גריסים`, *biluda* `סדרי־הפולחן`.
-- **Gate bugs** (the plain word stands in the line): `למענהּ` caught by the gate of `ענה` (A.31, C.50, E.175, H.23, M.14, N.21; O.21 passes by *igi*) – licence `mu-na-še₂₁`; `המהוללת` for *gal-di* (E.77; Cyl. A.ii.11 has `מהולל`) – licence `gal-di`; `בַּסַּלָּה` (B.136) caught by the unanchored `סלה` – anchor it, or licence `sal-la`.
+- **Gate bugs** (all three are licensed now; the plain word stands in the line): `למענהּ` caught by the gate of `ענה` (A.31, C.50, E.172, H.23, M.14, N.15; O.15 passes by *igi*) – licence `mu-na-še₂₁`; `המהוללת` for *gal-di* (E.74; Cyl. A.ii.11 has `מהולל`) – licence `gal-di`; `בַּסַּלָּה` (B.136) caught by the unanchored `סלה` – anchor it, or licence `sal-la`.
 
 ## Key findings
 - **A statue is born, not made** (*tud*, against *dim₂* of tools): it gets a name that is a whole sentence, food and beer, a place to stand, and a message to carry (B.8–12, 217–232).
@@ -58,7 +58,7 @@ Numbered decisions:
 - **Loosing and changing:** the debt is "untied" (*duḫ*, B.236) with the verb of Suen's name that no one can "untie" (316); who "changes" Gudea's word (310) has his fate "changed" (340).
 - **The gift lists of E and G are an argument:** one ox in the old house, two in the new; "Gudea added".
 - **To a man not yet born:** "that man be my friend, may he call my name" (I.43–44).
-- **F.22–25** ↔ Ps 132:4–5: the builder without sleep. **B.83–84** ↔ Deut 24:10: the creditor who does not enter the house. **B.251–253** ↔ Num 27:8. **B.257–259** ↔ Ps 115:4–5: a statue that is not silver, and speaks.
+- **F.18–21** ↔ Ps 132:4–5: the builder without sleep. **B.83–84** ↔ Deut 24:10: the creditor who does not enter the house. **B.251–253** ↔ Num 27:8. **B.257–259** ↔ Ps 115:4–5: a statue that is not silver, and speaks.
 - False echoes of the English avoided: "sanctified" (*kug* `טיהר`), "sacred" / "holy" (`טהור`), "righteous" (*zid* `נאמן`, *si sa₂* `ישר`), "temple" (`בית`), "slave … beloved" by the grammar.
 
 ## Parallels index
@@ -86,6 +86,6 @@ Numbered decisions:
 | B.350–351 | *mu-ni … dub-ta ḫe₂-em-ta-ĝar* | `שמו … מן הלוח יוסר` | שמות לב:לג; דברים כט:יט | [equivalent] | the name blotted out |
 | B.354–355 | *im an-na ḫe₂-da-a-gi₄* | `גשם השמים ממנו יָשׁוּב` | דברים כח:כג; מלכים א ח:לה | [equivalent] | heaven and earth shut |
 | C.37–39 | *temen-be₂ i₃ ir nun-ka …* | `את מַסָּדוֹ בשמן ריח־הנסיכים קישט` | בראשית כח:יח | [equivalent] | oil on the foundation |
-| D.65–67 | *ma₂ ĝeš du₃-a-bi …* | `ספינות של כל עץ אל לגש הביאו לו` | מלכים א י:כב | [equivalent] | the ships of the sea lands |
-| F.20–21 | *mu-ni-tud-da-a* | `ילדה אותו` | תהלים ב:ז | [equivalent] | the ruler born of the god |
-| F.25 | *u₃ nu-ma-ši-kur₉* | `שֵׁנָה אליו לא נכנסה` | תהלים קלב:ד–ה | [equivalent] | no sleep until the house is found |
+| D.62–64 | *ma₂ ĝeš du₃-a-bi …* | `ספינות של כל עץ אל לגש הביאו לו` | מלכים א י:כב | [equivalent] | the ships of the sea lands |
+| F.16–17 | *mu-ni-tud-da-a* | `ילדה אותו` | תהלים ב:ז | [equivalent] | the ruler born of the god |
+| F.21 | *u₃ nu-ma-ši-kur₉* | `שֵׁנָה אליו לא נכנסה` | תהלים קלב:ד–ה | [equivalent] | no sleep until the house is found |

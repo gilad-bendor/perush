@@ -175,33 +175,33 @@ no comma where Hebrew has none. Where Hebrew cannot keep a word in its case, the
 | Lugal-Urub; Ama-ĝeštin; Ḫaya; Nisaba | לוּגַל־אוּרוּבּ; אַמַא־גֶּשְׁתִּין; חַיָה ★; נִיסַבָּה | |
 | Ĝirsu; Niĝin; Sirara; Iri-kug; Kinunir; Ki-eš; Sagub; Ḫenda | גִּירְסוּ; נִיגִין; סִירָרָה; אִירִי־כּוּג; כִּינוּנִיר; קִי־אֵשׁ; סַגוּבּ; חֶנְדָּה | Iri-kug "the pure city": never translated in the line |
 | E-ninnu; E-tar-sirsir; E-PA; E-ana; Eš-ninnu …; Tiraš; Bagara; E-babbar; the Abzu | אֵנִינּוּ; אֵתַרְסִירְסִיר; אֵפָּא; אֵאַנָּה; …; טִירַשׁ; בַּגַרָה; אֵבַּבַּר; הָאַפְסוּ (temple names *abzu-…*: אַבְּזוּ־) | §1 |
-| Magan ★; Meluḫḫa; Gubin; Dilmun; Amanus; Ebla ★; Uršu; Anšan; Elam; Kimaš; Madga; the Martu | מָגָן; מֶלוּחָה; גּוּבִּין; דִּלְמוּן; אֲמָנוֹן? (the first translator: *ama-a-num₂*); אֶבְּלָה; אוּרְשׁוּ; אַנְשָׁן; עֵילָם; כִּימַשׁ; מַדְגָּה; מַרְטוּ | **here the text itself names the Amanus** (Statue B v 28), as the Cylinders do not (§3); ↔ `אֲמָנָה` (שיר השירים ד:ח) is the apparatus's |
+| Magan ★; Meluḫḫa; Gubin; Dilmun; Amanus; Ebla ★; Uršu; Anšan; Elam; Kimaš; Madga; the Martu | מָגָן; מֶלוּחָה; גּוּבִּין; דִּלְמוּן; אֲמָנוּם (*ama-a-num₂* as written; not אמנון, which reads Amnon); אֶבְּלָה; אוּרְשׁוּ; אַנְשָׁן; עֵילָם; כִּימַשׁ; מַדְגָּה; מַרְטוּ | **here the text itself names the Amanus** (Statue B v 28), as the Cylinders do not (§3); ↔ `אֲמָנָה` (שיר השירים ד:ח) is the apparatus's |
 
 ### 11.3 Royal formulas (run 4 of this round takes them from here)
 | Sumerian | Hebrew | Note |
 |---|---|---|
 | *{d}X(-ra)* opening a dedication | `לX,` | the dative is often unwritten |
 | *ur-saĝ kalag-ga / {d}en-lil₂-la₂* | `הגיבור החזק / של אנליל,` | LI 497′ |
-| *lugal-a-ni*; *nin-a-ni*; *diĝir-ra-ni* | `מלכו`; `גבירתו`; `אֵלוֹ` ★ | the god is the king (§3) |
+| *lugal-a-ni*; *nin-a-ni*; *diĝir-ra-ni* | `מַלְכּוֹ` ★; `גבירתו`; `אֵלוֹ` ★ | the god is the king (§3); bare `מלכו` reads "they ruled" |
 | *ensi₂ / lagaš{ki}*; *lugal / lagaš{ki}* | `מושל / לגש`; `מלך / לגש` | |
-| *mu gil-sa* | `בעל שֵׁם־האוצר` | "a name that is a treasure"; the first translator may revise |
+| *mu gil-sa* | `אשר שמו אוצר,` | "whose name is a treasure" (`שם־האוצר` would be the name of the treasury) |
 | *sipad šag₄-ge pad₃-da / DN-ke₄* | `הרועה אשר בלבו מצא / DN,` | *pad₃* `מצא` (Cyl. A xxiii); the passive with its agent becomes an active clause, so that the god's name can keep its case line. So all the epithets of B 28–44 |
 | *igi zid bar-ra / DN-ke₄* | `אשר בעין נאמנה הביטה בו / DN,` | A.xvii.10; masculine `הביט` |
 | *a₂ šum₂-ma / DN* | `אשר כוח נתן לו / DN,` | EWO 244 |
-| *lu₂ inim-ma sig₁₀-ga / DN* | `האיש המסור לדברהּ / של DN,` | first translator |
+| *lu₂ inim-ma sig₁₀-ga / {d}ba-u₂-ke₄* | `האיש אשר לִדְבָרָהּ הציבה אותו / בָּאוּ,` | the goddess is the agent, as in the whole list |
 | *dumu tud-da / DN* | `הבן אשר ילדה / DN,` | |
 | *nam-nir-ĝal₂ ĝidru maḫ šum₂-ma / DN* | `אשר סמכות ושרביט נשגב נתן לו / DN,` | *ĝidru* `שרביט` |
 | *zi-šag₄-ĝal₂-la šu daĝal dug₄-ga / DN* | `אשר חיים־בלב ביד רחבה נתן לו / DN,` | A.xxiv.6; SHB 19 |
 | *mu pad₃-da / DN* | `אשר DN / נקב בשמו` in the order of the cases: `אשר בשמו נקב / DN,` | A.xiii.19 |
-| *lu₂ E₂ / DN-ka / in-du₃-a* | `האיש אשר את E / של DN / בנה` | |
-| *mu-na-du₃*; *mu-na-dim₂* | `לו / לה בנה`; `לו / לה עיצב` | the dative always shown |
+| *lu₂ E₂ / DN-ka / in-du₃-a* | `האיש אשר את E / של DN / בנה` | *lu₂ e₂ du₃-a* `האיש הבונה את הבית` |
+| *mu-na-du₃*; *mu-na-dim₂*; *mu-na-us₂* | `בנה לו / לה`; `עיצב לו / לה` | the dative always shown, **after the verb** (`לה בנה` reads "her son") |
 | *kur ma₂-gan{ki}-ta / {na₄}esi im-ta-ed₃* | `מהר מָגָן / אבן־הָבְנִים הוריד,` | §1; guidelines 2026-12-22 (*esi* `אבן־הָבְנִים`) |
 | *alan-na(-ni)-še₃ / mu-tud* | `לפסל האבן (שלו) / הוליד אותה.` | statues are born (*tud*), not made: a note once |
-| *X / mu-še₃ mu-na-še₂₁ (sa₄)* | `"X" – / לשם קרא לו,` | A.xxiii.18; the name of the statue in quotation marks |
-| *e₂-a / mu-na-ni-kur₉* | `ואל הבית / לו הכניס אותו.` | the statue |
-| *niĝ₂-ul-e (niĝ₂-du₇-e) pa mu-na-ed₂* | `את הדבר הראוי לו הופיע,` | GEN 4, LUG 664. ORACC reads *niĝ₂-ul* "the thing of old", CDLI *niĝ₂-du₇* "the fitting thing": the first copy notes it |
+| *X / mu-še₃ mu-na-še₂₁ (sa₄)* | `"X" – / לשם קרא לו,`; for a goddess `לשם קרא לו למענהּ,` | A.xxiii.18; the name is the statue's, the dative the goddess's (`קרא לה` would name her) |
+| *e₂-a / mu-na-ni-kur₉* | `ואל הבית הכניס לו (לה) אותו.` | the statue |
+| *niĝ₂-ul-e (niĝ₂-du₇-e) pa mu-na-ed₂* | `את הדבר הראוי לו הופיע,` | GEN 4, LUG 664. ORACC reads *niĝ₂-ul* "the thing of old", CDLI *niĝ₂-du₇* "the fitting thing" (noted at B.87); without the dative `את הדבר הראוי הופיע` |
 | *ki-bi (mu-na-)gi₄* | `למקומו (לו) השיב` | §6.7 "after Round 12" |
-| *iri mu-kug / izi im-ma-ta-la₂* | `את העיר טיהר, / אש עליה מתח;` | A.xiii.12–13 |
+| *iri mu-kug / izi im-ma-ta-la₂* | `את העיר טיהר, / אש עליה מתח,`; *uš-bi mu-kug* `את יסודו טיהר, / אש עליו מתח,` | A.xiii.12–13 |
 | *nu-siki lu₂ niĝ₂-tuku nu-na-ĝar; nu-mu-su lu₂ a₂-tuku …* | `את היתום לעשיר לא שָׂם / שַׂמְתִּי; את האלמנה לבעל הכוח לא …` | the Ur-Namma formula (§3), the person by the text |
 | *lu₂ …-a* opening a curse | `איש אשר …` | LI, UN |
 | *mu-sar-ra-bi šu … ur₃*; *mu-ni … ĝar / sar* | `את כתובתו … ימחה`; `את שמו … ישים / יכתוב` | |
@@ -210,6 +210,8 @@ no comma where Hebrew has none. Where Hebrew cannot keep a word in its case, the
 | *numun-a-ni ḫe₂-til*; *bala-a-ni ḫe₂-kud* | `את זרעו יְכַלֶּה!`; `את תקופתו יגדע!` | *bala* `תקופה` |
 | *nam … kud*; *nam-tar-ra-ni … kur₂* | `אָרַר`; `את גורלו הנגזר ישנו` | |
 | *lugal {ĝeš}tukul-ke₄* | `מלך הנשק` | |
+| *nam-til₃-la-ni mu-sud / ḫe₂-sud* | `את חייו האריכה` / `חייו ייארכו!` | B.xxiv.8 |
+| the curses of statues B, C and K | `את יסודו אַל תכונן`, `זרעו יִכְלֶה`, `תקופתו תיגדע`, `את ראשו באספה תָּאֹר`; `שמו מבית אֵלוֹ, מן הלוח יוסר!`; `כשור ביום הזה ייהרג` | the subject is the god named; the whole list: `2-פסלי-גודאה/project.md`, the table under Decisions |
 
 Machine-read (`lagash_tools.py`; a regex on the source line, a regex on the bare Hebrew):
 
@@ -236,7 +238,10 @@ Machine-read (`lagash_tools.py`; a regex on the source line, a regex on the bare
 | *inim-bi ka … keš₂* | `את הדבר ההוא בפה קשר עם` | the famous "covenant": `ברית` never (gated); the apparatus names it |
 | *niĝ₂-mussa*; *sa₂-dug₄*; *saĝ-e-eš rig₇* | `שי־הכלולות`; `המנחה הקבועה`; `העניק במתנה` | |
 | *kas / kaš*; *ninda*; *sila₃*; *ban₂*; *barig*; *gur*; *gu₂*; *giĝ₄*; *dug* | `שכר`; `לחם`; `קב`; `סאה`; `פַּרְסִיכְתּוּ`; `כור`; `כיכר`; `שקל`; `כד` | the law corpus. A numeral is written as a word up to ten, else as Hebrew writes it best |
-| *niĝ₂-erim₂*; *si sa₂*; *zid*; *lul* | `עוולה`; `יושר` / `ישר`; `נאמן` / `אמת`; `שקר` | *niĝ₂-erim₂* `רשע` in the older rows (§3): the first copy decides, one word in all seven texts |
+| *niĝ₂-erim₂*; *si sa₂*; *zid*; *lul* | `רֶשַׁע`; `ישר` (a person), `ערך` (gifts, oxen); `נאמן` / `אמת`; `שקר` | *niĝ₂-erim₂* `רֶשַׁע` as the Cylinders (B xviii 3–5), UN and LI: decided at the first copy (B.243), one word in all seven texts |
+| *zi-re*; *tak₄*; *kur₂*; *šu bala*; *la₂ / lal*; *laḫ₄*; *us₂* (of herdsmen) | `שבר`; `עזב`; `שינה`; `הפך`; `המעיט`; `הוביל`; `אחריהם הוליך` | statue B's curses; *gul* stays `הרס`; *bur₁₂* `עקר` |
+| *lu₂ ur₅-ra*; *ur₅ … duḫ*; *ki nam-erim₂*; *lu₂ zig₃-ga*; *biluda*; *ki-a-naĝ* | `איש־החוב`; `חוב … התיר`; `מקום השבועה`; `מגויס`; `סדרי־הפולחן`; `מקום־השתייה` | |
+| *zid₂-dub-dub*; *niĝ₂-ar₃-ra*; *na lu-a* | `קמח־ערימות`; `גריסים`; `אבנים רבות` | *{na₄}na lu-a* (B.191) explains the Cylinders' *ma₂ na-lu-a* (A.xvi.7) |
 | *za₃-mi₂-zu dug₃-ga-am₃* | `תהילתך מתוקה!` | every corpus |
 | *zag-mu*; *an-bar₇*; *ĝi₆* | `ראשית השנה`-type wording without `ראש השנה` (reserved): `תחילת השנה`; `צהריים`; `לילה` | |
 
