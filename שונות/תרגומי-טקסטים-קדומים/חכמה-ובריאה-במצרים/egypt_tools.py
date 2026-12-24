@@ -1136,7 +1136,7 @@ RESERVED = [
     (W + alt("מרכבה", "המרכבה", "מרכבות", "המרכבות", "מרכבת", "מרכבתך", "מרכבתו", "מרכבתי", "מרכבותיו", "מרכבותיהם") + E, r"mꜥ~jrʾ~kꜣ|m~r~k~b|wr~?\]?~?jrʾ~y,t", "מֶרְכָּבָה only for mrkbt (and wrry.t) 'chariot' [cognate: a Semitic loanword in Egyptian]; ḥtr = `צֶמֶד`, the chariotry = `חֵיל־הָרֶכֶב`", RUN13),
     (W + alt("שריון", "השריון", "שריונו", "שריוני", "שריונים", "שריונות", "שריונך") + E, r"ṯ~r~y|ṯꜣ~r~y|ṯ~\[?r", "שִׁרְיוֹן only for ṯryn 'coat of mail' [cognate: loanword, 1 Sam 17:5]", RUN13),
     (W + alt("מועד", "המועד", "מועדו", "מועדים") + E, r"mw~ꜥdw", "מוֹעֵד only for mwꜥdw 'assembly' (2,71) [cognate: loanword, Num 16:2]", {"WN1", "WN2"}),
-    (W + alt("ים", "הים") + E, r"y~mꜥ|yw~mꜥ|\bym\b", "יָם only for y~mꜥ [cognate: loanword]; wꜣḏ-wr = `הַיָּרֹק־הַגָּדוֹל`", RUN13),
+    (r"(?<![א-ת])(?!ו?(?:מבלים|ב?כבלים|ל?כבלים|והכבלים|הכבלים)(?![א-ת]))[ובלמהכש]{0,3}" + alt("ים", "הים") + E, r"y~mꜥ|yw~mꜥ|\bym\b", "יָם only for y~mꜥ [cognate: loanword]; wꜣḏ-wr = `הַיָּרֹק־הַגָּדוֹל`", RUN13),
     (W + alt("מהיר", "המהיר", "מהירים", "המהירים", "מהירי") + E, r"mꜥ~hꜣ~j", "מָהִיר only for mꜥhꜣjr 'the Maher' [cognate?]; quick (ꜣs, ḥnw) = `מְמַהֵר`, `זָרִיז`", RUN13),
     (W + alt("קמח", "הקמח") + E, r"kꜣ~mꜥ~ḥ", "קֶמַח only for kꜣmꜥḥw [cognate: loanword]", RUN13),
     (r"(?<![א-ת])(?:איש מלחמה|סוס ורוכבו|סוסו ורוכבו|רמה בים|אלי אלי|למה עזבתני|סוסי פרעה|מרכבות פרעה|מרכבת פרעה)" + E, None, "Exod 14–15's and Ps 22's own phrases never (§18.4)", RUN13),
