@@ -97,7 +97,9 @@ def lost(t):
 
 def align(a, b):
     """{i: [j …]}: the best monotone alignment of two line lists; one line of a may stand for two or three of b."""
-    if len(a) == len(b):
+    # line by line only when the two really run in step: Statues D, E, F, N, O have as many lines in both editions, but
+    # ORACC puts the caption first and CDLI last (2026-12-24)
+    if a and len(a) == len(b) and min(difflib.SequenceMatcher(None, x, y, autojunk=False).ratio() for x, y in zip(a[:6], b[:6])) > .6:
         return {i: [i] for i in range(len(a))}
 
     def best(ia, ib):
@@ -134,6 +136,11 @@ def align(a, b):
     out = dict(best(list(range(len(a))), list(range(len(b)))))
     used = {j for v in out.values() for j in v}   # a block that stands elsewhere in the other edition (Statue B 1-20)
     out.update(best([i for i in range(len(a)) if i not in out], [j for j in range(len(b)) if j not in used]))
+    if len(a) == len(b):   # a line whose two readings share no sign (E 102 *libir* / *sumun*), between two matched ones
+        for i in range(1, len(a) - 1):
+            j = out.get(i - 1, [-9])[-1] + 1
+            if i not in out and out.get(i + 1) == [j + 1] and j not in {y for v in out.values() for y in v}:
+                out[i] = [j]
     return out
 
 

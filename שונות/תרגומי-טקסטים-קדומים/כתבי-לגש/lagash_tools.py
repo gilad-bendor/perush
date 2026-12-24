@@ -140,7 +140,7 @@ RESERVED_L = {
 _MORE = {   # a word of these texts that licenses an inherited gate: (a string of the gate's pattern, the licence)
     '(שוב|שבה': r'gi₄', 'עוון|עוונ': r'nam-dag', '|עוון|עוונות': r'nam-dag', '|שיכור|': r'\bkas\b|kaš|BIxNIG₂|BI×GAR',
     'עזב|עוזב': r'tak₄|TAG₄', '(יסוד|יסודות': r'suḫuš|suḫ₅', '(תמר|תמרים': r'gešimmar|nimbar', '|קונן|מקוננ': r'gala|er₂|um-ma',
-    '(לקח|לקחה': r'de₆|tum₃|tum₂|\bDU\b|-DU', '(בוכה|': r'er₂', 'מצבה|מצבות': r'na-ru₂', '(גן|גנה': r'kiri₆',
+    '(לקח|לקחה': r'de₆|tum₃|tum₂|\bDU\b|-DU', '(בוכה|': r'er₂', '(נבלה|ענה': r'mu-na-še₂₁', '(הלל|הללו': r'gal-di', '|סלה': r'sal-la', 'מצבה|מצבות': r'na-ru₂', '(גן|גנה': r'kiri₆',
     '(שד|שדי': r'gal₅', 'עפר': r'SAḪAR|IŠ\.|sahar',
 }
 
@@ -291,6 +291,11 @@ def selftest():
         t(sum(len(u) for _, u in units(k)) == sum(len(rows(x)) for x in CASE[k]), f'{k} covers every case line')
         t(max(len(u) for _, u in units(k)) <= 10, f'{k}: a unit is too long')
         t(not any(' / ' in r['text'] for _, u in units(k) for r in u), f'{k}: the separator inside a case')
+    for k in CASE:   # the two editions' readings of a line must be readings of the same line (Statues D, E, F, N, O were not)
+        for x in CASE[k]:
+            far = [r['n'] for r in rows(x) if r['cdli'] not in ('', 'CDLI only')
+                   and cb.difflib.SequenceMatcher(None, cb.fold(r['text']), cb.fold(r['cdli']), autojunk=False).ratio() < .3]
+            t(len(far) <= 4, f'{x}: misaligned lines {far}')
     t(len(ct.source('NSA')) == 251 and len(ct.source('HSA')) == 200, 'hymn lines')
     print('selftest:', 'OK' if not bad else f'{bad} failures')
     return not bad
