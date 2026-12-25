@@ -227,8 +227,10 @@ Machine-read (`lagash_tools.py`; a regex on the source line, a regex on the bare
 ### 11.4 Words of these texts
 | Sumerian | Hebrew | Note |
 |---|---|---|
-| *ki-sur-ra*; *e / eg₂ ki-sur-ra*; *na-ru₂-a*; *im-dub-ba*; *ki … sur* | `גבול`; `סוללת הגבול`; `מצבה`; `תל־הגבול?`; `תחם` | the border war; *na-ru₂-a* gated |
-| *sa-šuš-gal* | `השבכה הגדולה` | the loanword's Hebrew: Akk. *šuškallu* `שְׂבָכָה` (2026-10-22) |
+| *ki-sur-ra*; *e / eg₂ ki-sur-ra*; *na-ru₂-a*; *im-dub-ba* = *in-dub-ba*; *ki … sur* | `גבול`; `סוללת הגבול` (*e* alone `סוללה`); `מצבה`; `תל־הגבול`; `את הארץ תחם` | the border war; *na-ru₂-a* gated; *dub* "heap" is a verb there (`צבר`), so a mound: Nanše is `גבירת תל־הגבול` (B.320). LI 14 has `התחום`: a split for the lead |
+| *pad*; *ḫa-lam*; *a₂-zi*; *kar*, *kar-kar*; *dib*; *bala*; *ḫuĝ*; *dam-ḫa-ra … ak* | `עקר`; `איבד`; `אלימות`; `נמלט`, `גזל`; `עבר`; `חצה`; `שָׂכַר`; `מערכה עשה` | EN; the folder's words |
+| *guru₇*; *su(g₆)* "repay"; *barag*; *nam-ensi₂*; *šu … ti*; *aga₃-kar₂ sig₁₀*; *gar₃ dar-ra-a* | `כרי`; `שילם`; `דוכן`; `משרת המושל`; `בידו לקח`; `תבוסה השית`; `*הדוף*` | U3 113′ repeats EN |
+| *sa-šuš-gal* | `השבכה הגדולה`; *… šuš* `בשבכה הגדולה כיסה` | the loanword's Hebrew: Akk. *šuškallu* `שְׂבָכָה` (2026-10-22) |
 | SAḪAR.DU₆.TAG₄ | `תל־עפר` | the mounds over the dead |
 | *izi … sum*; *šu … til / bad*; *kug za-gin₃-bi ba-ta-keš₂-keš₂*; *gul*; *pad* | `אש נתן ב־`; first translator (ORACC *til*, CDLI *bad*); `את כספו וסַפִּירוֹ צרר והוציא`; `הרס`; `עקר` | U5: one string for each, all twelve copies |
 | *nam-tag / nam-dag*; *gu₂-na … il₂* | `עוון`; `על צווארהּ תישא` | gated |

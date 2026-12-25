@@ -46,7 +46,7 @@ Numbered decisions:
 12. Withdrawn: the cuts of D, E, F, N, O were right. The base table had paired the two editions' case lines by position; it is repaired, these statues now stand in CDLI's order (the caption last), and the Hebrew was moved with its lines.
 
 ## Proposals
-- Strings for the later texts: the table above; `מלך הנשק`; `גבירת הגבול` (*in-dub-ba*; EN's *im-dub-ba* `תל־הגבול?` should be weighed with it); `על/אל הדבר … יד נאמנה שָׂם`; the curse formulas `את יסודו אַל תכונן`, `זרעו יִכְלֶה`, `תקופתו תיגדע`, `את ראשו באספה תָּאֹר`.
+- Strings for the later texts: the table above; `מלך הנשק`; `גבירת תל־הגבול` (*in-dub-ba* = EN's *im-dub-ba*, settled with EN; LI 14's `התחום` is a split for the lead); `על/אל הדבר … יד נאמנה שָׂם`; the curse formulas `את יסודו אַל תכונן`, `זרעו יִכְלֶה`, `תקופתו תיגדע`, `את ראשו באספה תָּאֹר`.
 - Offices as here: *šagina* `מצביא`, *nu-banda₃* `ממונה`, *ugula* `מפקח`, *lu₂ zig₃-ga* `מגויס`, *niĝir* `כרוז`, *agrig* `סוכן`.
 - *lu₂ ur₅-ra* `איש־החוב` (the creditor), *ki nam-erim₂* `מקום השבועה`, *ki-a-naĝ* `מקום־השתייה`, *zid₂-dub-dub* `קמח־ערימות`, *niĝ₂-ar₃-ra* `גריסים`, *biluda* `סדרי־הפולחן`.
 - **Gate bugs** (all three are licensed now; the plain word stands in the line): `למענהּ` caught by the gate of `ענה` (A.31, C.50, E.172, H.23, M.14, N.15; O.15 passes by *igi*) – licence `mu-na-še₂₁`; `המהוללת` for *gal-di* (E.74; Cyl. A.ii.11 has `מהולל`) – licence `gal-di`; `בַּסַּלָּה` (B.136) caught by the unanchored `סלה` – anchor it, or licence `sal-la`.
