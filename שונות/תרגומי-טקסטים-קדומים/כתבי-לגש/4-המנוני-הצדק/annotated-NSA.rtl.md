@@ -254,8 +254,8 @@
 
 ### 44
 `a₂ taraḫ nar gal-e šu mu-na-ab-tag-ge`
-> ב*זרוע היעל* הַזַּמָּר הגדול נוגע לה ביד.
-- **פירוק:** `a₂ taraḫ` – durah "goat": זרועו של כלי נגינה ("בזרוע היעל"); `nar gal-e` – nar "musician" ("הזמר הגדול"); `šu mu-na-ab-tag-ge` – tag "touch" ("נוגע לה ביד").
+> ב*זרוע היעל* הַזַּמָּר הגדול נוגע ביד למענהּ.
+- **פירוק:** `a₂ taraḫ` – durah "goat": זרועו של כלי נגינה ("בזרוע היעל"); `nar gal-e` – nar "musician" ("הזמר הגדול"); `šu mu-na-ab-tag-ge` – tag "touch", *-na-* "למענה" ("נוגע ביד למענה").
 
 ### 45
 `e₂ abzu-ta me nam-ta-ba`
@@ -316,8 +316,8 @@
 
 ### 56
 `kurun a₂-dam-ta u₃-um-de₆`
-> כאשר הַסּוֹבֶא מן הנוויות הובא,
-- **פירוק:** `kurun` – "beer" ("הסובא"); `a₂-dam-ta` – adam "habitation" ("מן הנוויות").
+> כאשר הַסּוֹבֶא מן הַנָּווֹת הובא,
+- **פירוק:** `kurun` – "beer" ("הסובא"); `a₂-dam-ta` – adam "habitation" ("מן הנוות").
 
 ### 57
 `gir₄ gal unu₂ gal-da sa₂-a-ni`

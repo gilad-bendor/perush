@@ -221,8 +221,8 @@
 
 ### 319
 `a {ĝiš}ma₂-saĝ-ĝa₂-ke₄ gu₃ nu-mu-un-gi₄-gi₄ asil₃-la₂ nu-mu-un-šub`
-> המים שליד חרטום הספינה – קול אינם משיבים; צהלה אינה נופלת.
-- **פירוק:** `a` – "מים"; `{ĝiš}ma₂-saĝ-ĝa₂-ke₄` – ma₂-saĝ "חרטום" + `-ak-e`; `gu₃ nu-mu-un-gi₄-gi₄` – *gu₃ gi₄* "להשיב קול" (marû) בשלילה; `asil₃-la₂` – "צהלה"; `nu-mu-un-šub` – šub "ליפול".
+> המים שליד חרטום הספינה – קול אינם משיבים; רינה אינה נופלת.
+- **פירוק:** `a` – "מים"; `{ĝiš}ma₂-saĝ-ĝa₂-ke₄` – ma₂-saĝ "חרטום" + `-ak-e`; `gu₃ nu-mu-un-gi₄-gi₄` – *gu₃ gi₄* "להשיב קול" (marû) בשלילה; `asil₃-la₂` – "רינה"; `nu-mu-un-šub` – šub "ליפול".
 - **תרגומים:** ETCSL: "The sound of water against the boat's prow ceased, there was no rejoicing" – כמונו.
 - **הערות:** *gu₃ gi₄* = "להשיב קול" (`השיב` ל־*gi₄*). *šub* עומד = `נפל`.
 

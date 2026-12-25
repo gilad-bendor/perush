@@ -163,3 +163,5 @@ The fixed strings of each text stand in its `project.md` ("Repeated strings"). T
 - *šu-bi … gi₄* "requite" `גמול השיב` (was `את ידה השיב`, `את ידו ישיב`, which read "drew back his hand"; Šulgi D): LNI 95, 153.
 - *ud-gin₇* beside "shine" `כאור־יום` (was `כיום`, "nowadays"; Lugal-e 514), and *kar₂-kar₂* once, `להבהיק`: LNI 165, 201.
 - Read again after the undoubling of 2026-12-23, and confirmed: LNI 110, 118, 214, 221, LER A7, A8.
+
+**2026-12-25 harmonization (after Round 13):** *asil₃-la₂* `רינה` (was `צהלה`): LSU 319. `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": LU 232, 254, 375, 378; CA 241; LSU 12, 96, 117, 141, 161; LNI 186; LER A15 (`reports/round-13/harmonization-batch-S.md`).

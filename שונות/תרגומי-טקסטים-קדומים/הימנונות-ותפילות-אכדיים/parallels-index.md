@@ -984,7 +984,7 @@ the Standard Babylonian texts, Round 12 run 5, 2026-12-23). The key findings of 
 | איכה ג:טו |  MG 29 | *tumarriram … dadaršu* | פה *מלא* המררת לי מאוד; … […] … היה ללענתו. | איכה ג:טו | [cognate] | *marāru* ~ מרר; *daddaru* = לענה [equivalent] (Ludlul II 88) |
 | איכה ג:טו |  SI10 17 | *lā ṭābam-ma aklu murrurāku kī marti* | לא טוב לי לחם, מומרר אני כמרה; | איכה ג:טו | [cognate] | *marāru* ~ מרר, *martu* ~ מרה: bitterness as food |
 | איכה ג:כז |  SI1 27 | *ubil abšānaki pašāha šuknī* | את המוטה שלך נשאתי: מרגוע שימי (לי); | איכה ג:כז | [equivalent] | bearing the yoke as loyalty that has its reward |
-| איכה ג:מ |  AN 69 | *iḫtīṭam alkātašu* | סקר את הליכותיו, ובוכה הוא [אלייך]; | איכה ג:מ | [equivalent] | searching one's ways |
+| איכה ג:מ |  AN 69 | *iḫtīṭam alkātašu* | חקר את הליכותיו, ובוכה הוא [אלייך]; | איכה ג:מ | [equivalent] | searching one's ways |
 | איכה ג:מד |  IB 31 | *upūki* | על גבי הלכו ענניך; | איכה ג:מד | [equivalent] | the deity's cloud |
 | איכה ג:נו |  GPN 187 | *tasanniq aradka nappaša šu[pte?]* | מרסן אתה את עבדך; פֶּתַח לְהִנָּפֵשׁ [פְּתַח?]! | איכה ג:נו | [equivalent] | room to breathe; *napāšu* ~ נפש |
 | איכה ד:כ |  EB 137 | *ina ṣillīšunu  akû  iballuṭ  enšu* | בְּצִלָּם התשוש יחיה, (וגם) החלש; | איכה ד:כ | [equivalent] | "in his shade we shall live": there the king's, here the citizens' own |

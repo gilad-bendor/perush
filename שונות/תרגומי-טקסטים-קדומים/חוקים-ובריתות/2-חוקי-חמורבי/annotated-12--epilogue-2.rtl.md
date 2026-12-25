@@ -700,7 +700,7 @@
 ### 3424'
 `_ama_ ra-bi2-tum`
 `N: ummum rabītum`
-> האם הגדולה,
+> הָאֵם הגדולה,
 - **פירוק:** `ummum` – *ummu* "אם"; `rabītum` – *rabû* "גדול", נקבה.
 - **תרגומים:** CDLI: "the great mother"; Streck: "the great mother".
 
@@ -2131,7 +2131,7 @@
 ### 3593'
 `_ama_ ba-ni-ti`
 `N: ummum bānītī`
-> האם בּוֹנָתִי,
+> הָאֵם בּוֹנָתִי,
 - **פירוק:** `ummum` – "אם"; `bānītī` – *bānītu* "בונה, יוצרת" (בינוני פועל נקבה של *banû*) + כינוי 1 יחיד.
 - **תרגומים:** CDLI: "the mother, my creator"; Streck: "the mother, my creator".
 - **הערות:** כ־3487' (`האל בּוֹנִי`); מנוקד.

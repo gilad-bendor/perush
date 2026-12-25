@@ -205,3 +205,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
 - *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62): DIP A27, B14, B16 (were `כשלם … משבח`).
 - Ĝeštin-ana `גֶּשְׁתִּין־אַנָּה` (was `גֶּשְׁטִינַנָּה`, the Akkadian hymns' form): DIC1 D12, DII 15, DIJ 7.
+
+**2026-12-25 harmonization (after Round 13):** `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": TH 45, 269, 369, 387, 500; DIO 11 (`reports/round-13/harmonization-batch-S.md`).

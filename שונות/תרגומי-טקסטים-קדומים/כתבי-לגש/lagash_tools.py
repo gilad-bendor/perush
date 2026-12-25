@@ -140,7 +140,7 @@ RESERVED_L = {
 _MORE = {   # a word of these texts that licenses an inherited gate: (a string of the gate's pattern, the licence)
     '(שוב|שבה': r'gi₄', 'עוון|עוונ': r'nam-dag', '|עוון|עוונות': r'nam-dag', '|שיכור|': r'\bkas\b|kaš|BIxNIG₂|BI×GAR|ḫu[nĝ]',
     'עזב|עוזב': r'tak₄|TAG₄', '(יסוד|יסודות': r'suḫuš|suḫ₅', '(תמר|תמרים': r'gešimmar|nimbar', '|קונן|מקוננ': r'gala|er₂|um-ma',
-    '(לקח|לקחה': r'de₆|tum₃|tum₂|\bDU\b|-DU', '(בוכה|': r'er₂|sa-šuš-gal', '(נבלה|ענה': r'mu-na-še₂₁', '(הלל|הללו': r'gal-di', '|סלה': r'sal-la', '(מקדש|': r'sanga|saĝĝa', 'עבד|עבוד': r'\bsaĝ|⸢saĝ', '(פרת|': r'\bab₂', '(דוד|': r'aĝ₂', 'פדיון|פדה': r'pad₃-da', 'מלאכה|מלאכת': r'kin-ti|kiĝ₂-ti', '(אהב|': r'an-na-aĝ₂', '(ה?תנכר|': r'lu₂-kur', 'מצבה|מצבות': r'na-ru₂', '(גן|גנה': r'kiri₆',
+    '(לקח|לקחה': r'de₆|tum₃|tum₂|\bDU\b|-DU', '(בוכה|': r'er₂|sa-šuš-gal', '(נבלה|ענה': r'mu-na-še₂₁|mu-na-ab-tag', '(הלל|הללו': r'gal-di', '|סלה': r'sal-la|ĝir₃-lam', '(מקדש|': r'sanga|saĝĝa', 'עבד|עבוד': r'\bsaĝ|⸢saĝ', '(פרת|': r'\bab₂', '(דוד|': r'aĝ₂', 'פדיון|פדה': r'pad₃-da', 'מלאכה|מלאכת': r'kin-ti|kiĝ₂-ti', '(אהב|': r'an-na-aĝ₂', '(ה?תנכר|': r'lu₂-kur', 'מצבה|מצבות': r'na-ru₂', '(גן|גנה': r'kiri₆',
     '(שד|שדי': r'gal₅', 'עפר': r'SAḪAR|IŠ\.|sahar',
 }
 

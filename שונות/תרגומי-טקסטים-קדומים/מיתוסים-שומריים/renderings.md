@@ -147,3 +147,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 ## 7. 2026-12-23 harmonization (after Round 12)
 2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
 - Kar-ĝeština `כָּר־גֶּשְׁתִּינָה` (was `כָּר־גֶּשְׁתִּינָּה`; Šulgi D 376): ENL 5.
+
+**2026-12-25 harmonization (after Round 13):** `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": ANG 108; LUG 671; ENL 13 (`reports/round-13/harmonization-batch-S.md`).

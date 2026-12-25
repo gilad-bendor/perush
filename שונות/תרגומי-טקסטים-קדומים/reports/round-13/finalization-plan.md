@@ -24,6 +24,7 @@ text of each item in the run's report.
 **Batch K – the kings** (`run-4.md`), when a slot is free. Corpus: `אגדות-מלכים/` only.
 - Reader: run 4's 86 entries (first the 17 changed in words, and the four it names), the 35 headings, the 20 footnotes and the sentence in each introduction; its key findings.
 - Its splits, the lead's ruling: as proposed – *rābiṣum* `נציב` (RB.7) and *šakkanakkum* `מצביא` (RB.5) in the legend, if the line bears them; *dunnum* `עוצמה`; the "keep" rows stand.
+- From batch S (`harmonization-batch-S.md`, "For the lead" 1: read it): three notes of Etana that quote Gilgameš I 19 in its old wording; seven lines with a bare `האם`.
 - From the other batches: Etana I.23 *ḫiāṭu* `חוקר` (and the renderings rows 383, 388); Šulgi C A7 *sud-sud*; the bare `האם` "the mother" at the head of a line; the index builder (batch E's list).
 
 **Batch J – the Jain text** (`run-6.md`), when it is merged: its unread lines and its splits.

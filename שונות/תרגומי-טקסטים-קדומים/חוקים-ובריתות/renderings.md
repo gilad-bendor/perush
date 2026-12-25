@@ -687,3 +687,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 - Hitt. GAL of an office `ראש` (was `שַׂר`; the prayers, the myths, the kings' texts): HLPT col1.
 
 **2026-12-23 harmonization (after Round 12):** *uzzatu* `זעם` (was `עברה`, *libbātu*'s word), singular in Hebrew: LH epilogue 3546′–3547′ `בזעמה / הגדול` (`reports/round-12/harmonization-batch-A.md`).
+
+**2026-12-25 harmonization (after Round 13):** *in-dub-ba* `תל־הגבול` (was `התחום`; as the texts of Lagaš): Lipit-Ištar 14. Kept by sense: *su* `יחליף` in LI and UN (= *riābu*). `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": LH 1767′, 3424′, 3593′ (`reports/round-13/harmonization-batch-S.md`).

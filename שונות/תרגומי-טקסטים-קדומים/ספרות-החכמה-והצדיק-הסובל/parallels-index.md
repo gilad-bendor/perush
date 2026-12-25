@@ -74,7 +74,7 @@ Written by the corpus coordinator (2026-10-19) from the seven per-file indexes a
 31. **"Let the father love the son"** (FS i60–62): the son asks why the reverse was not said in the destinies. The Torah's commandments about parents say honour and fear (שמות כ:יא; ויקרא יט:ג), not love.
 32. **Honour is weight, contempt is lightness** (FS iii13'–14', iv21'–25', base4; *kabātu* ~ `כבד`, *qalālu* ~ `קלל`) ↔ `כִּי מְכַבְּדַי אֲכַבֵּד וּבֹזַי יֵקָלּוּ` (שמואל א ב:ל), דברים כז:טז.
 33. **Whoever said "my guilt!" was released** (FS iii56'–58') ↔ תהלים לב:ה, משלי כח:יג. It is said of any man, not of the son.
-34. **House, wife, another man in the bedchamber** (FS base18–20, the last broken) ↔ דברים כח:ל.
+34. **House, wife, other men in the bedchamber** (FS base18–20, the last broken) ↔ דברים כח:ל.
 35. **120 years, mankind's *ikkibu*** (NZ 23) ↔ בראשית ו:ג, דברים לד:ז. In Genesis God sets the bound; here, if the speaker is still Namzitara, a man says it to the god.
 36. **"Where are the great kings?"** (BL 11–17) ↔ מלכים ב יט:יג; a life without *light* (BL 19) ↔ איוב ג:כ; one day's joy of heart against 36,000 years of silence (BL 22) ↔ תהלים פד:יא.
 37. **The ancient mind:** wisdom is "not precious" without luck (FS i8–20); a father goes to a death without lament (FS viii11'–15'); two scribes wish the days of quarrel away and the days of friendship back (SK 10–16); a cleaner hands a customer's own words back to him (CL 3, 35).

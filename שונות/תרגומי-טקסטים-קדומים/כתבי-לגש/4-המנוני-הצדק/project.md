@@ -109,7 +109,7 @@ From `lexmap GS EN U1 U3 U5 NSA HSA`, and from the clashes with other corpora no
 | B | *gana₂* | `שדה` (Cylinders, EN, U1, HSA A23, B17); `חלקה` (GS I.9–10, P.9–10, beside *ašag* `שדה`) | keep: `חלקה` only where both words stand together |
 | B | *ĝidru* | `שרביט` (a ruler's, a god's); `מקל` (HSA B38, 41, at the threshing) | keep: the harmonization of 2026-10-23 |
 | B | *du₁₂* | `זימר` (a song); `ניגן` (no object, an instrument) | keep, as the folder |
-| B | *ĝir₃-lam* | `סל־גִּירְלַם` (GS, HSA); `סלסלה` (the school disputes) | keep the first in this run; the lead decides for the folder |
+| B | *ĝir₃-lam* | `סלסלה` (GS, U1, HSA since 2026-12-25; until then `סל־גִּירְלַם`) | as Enmerkar and En-suḫgir-ana 35, 66, 110 |
 | B | *saĝ* of people | `ראש` (GS, NSA, HSA A9, 40, B3); `עבד` (HSA C43–62; laws) | keep: `עבד` only of a person bought |
 | B | *mi₂ … dug₄* | `טיפח` (HSA C69–70; Curse of Agade 3); `חיבב` (other hymns) | keep `טיפח` where a god supports; else `חיבב` |
 | B | *gal₅-la₂* | `גַּלָּה` (Cylinder B, HSA); `שֵׁד־גַּלָּה` (netherworld); `השוטר` (proverbs) | keep, with HSA A40's note |

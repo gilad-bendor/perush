@@ -698,7 +698,7 @@
 
 ### B.xxiii.19
 `diĝir-ama-zu {d}nin-sumun₂-na ama gan numun zid-da`
-> אִמְּךָ הָאֵלָה – נִינְסוּן – האם היולדת זרע־אמת,
+> אִמְּךָ הָאֵלָה – נִינְסוּן – הָאֵם היולדת זרע־אמת,
 - **פירוק:** `diĝir-ama-zu` – diĝir-ama "אם אלוהית" (ETCSL lemma "divine mother") + `-zu` ("שלך"); `{d}nin-sumun₂-na` – נינסון + `-ak` (ORACC `{~,ak}`); `ama gan` – ama "אם" + gan "יולדת" (ETCSL lemma "(child)bearing"); `numun zid-da` – numun "זרע" + zid "אמת, נאמן" + `-a`. **נקבע כאן:** *diĝir-ama* = `אמך האלה` (`הָאֵלָה` מנוקד: `האלה` = "these", "the oath"); *ama gan* = `האם היולדת`; *numun zid* = `זרע־אמת` (חלק 6, xiii 9: `האל של זרע־האמת`; קורפוס הבריאה: `זֶרַע אֱמֶת`, ירמיהו ב:כא); נִינְסוּן מנוקד (renderings §1; בקורפוס גלגמש `נִינְסוּן`).
 - **תרגומים:** ETCSL: "your divine mother is Ninsumun, the bearing mother of good offspring, who loves her offspring" (19–20); ETCSRI: "Your divine mother is Ninsumun, the bearing mother of healthy offsprings, adored by the offsprings." – "good", "healthy" ל"אמת"; ETCSRI "adored by" – הפוך (ראו 20); כמונו בעניין.
 - **הקבלה:** [equivalent] `וְאָנֹכִי נְטַעְתִּיךְ שׂוֹרֵק כֻּלֹּה זֶרַע אֱמֶת` (ירמיהו ב:כא) – **"זרע אמת"** – אותו צירוף. [absent] **אין לבחיר האל במקרא אם אלוהית**: `בְּנִי אַתָּה אֲנִי הַיּוֹם יְלִדְתִּיךָ` (תהלים ב:ז) – האל לבדו "יולד" את המלך; `מֵרֶחֶם מִשְׁחָר; לְךָ טַל יַלְדֻתֶיךָ` (תהלים קי:ג) – הרחם היא של השחר.

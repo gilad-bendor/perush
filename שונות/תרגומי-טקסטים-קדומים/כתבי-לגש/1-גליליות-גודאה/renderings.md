@@ -207,7 +207,7 @@ Words and formulas used in this text only (the shared ones are in `../renderings
 | *lal₃ i₃-nun i₃-ḫe-nun*; *al … tag* | `דבש, חמאה ושמן־השובע`; `במעדר … נגע` | divergence ↔ ויקרא ב:יא | *i₃-ḫe-nun* as creation project 2 (`שמן השובע`). | A.xviii.20; xxii.5 |
 | *šembulug*; *ŠIM×PI*; *ḫa-šu-ur₂*; *ĝiš ḫi-a*; *aḫ-še₃ ak* | `בּוּלוּג?`; `בושם?`; `חָשׁוּר`; `עצים מעורבים`; `לרוק עשה` | | *aḫ* = `רוק` (run 2). | A.xviii.21–22; xix.6; xxii.3 |
 | *i₃ … sud* | `זילף` (`מזלפות`, `זילפה`) | equivalent ↔ בראשית כח:יח | `יצק` kept free. | A.xviii.27–28; xx.20 |
-| *asilal* (*si₁₁-le₂*) | `צהלה` | equivalent ↔ עזרא ג:יא | *ḫul₂* = `שמח`. | A.xix.1 |
+| *asilal* (*si₁₁-le₂*) | `רינה` (`צהלה` until 2026-12-25) | equivalent ↔ עזרא ג:יא | *ḫul₂* = `שמח`. | A.xix.1 |
 | *u₃-šub … dub₂*; *ḫad₂-de₃*; *šub* (intr.) | `את המלבן – הרעיד`; `ליבוש`; `נפל` | | *dub₂* trans. `הרעיד` (also xx 27 `את קו הלבנה – הרעיד`). | A.xix.3; xx.27; xxi.17 |
 | *aĝarin* | `הרחם?` | | ORACC "matrix, mother-creator". Open decision 6. | A.xix.4, 10 |
 | *men kug (an-ne₂ il₂-la)* | `כתר טהור (שאַן נשא)` | equivalent ↔ זכריה ד:ז; ו:יא | No *-gin₇*: the brick / basket is the crown. | A.xix.14; xx.25 |
