@@ -56,7 +56,7 @@ None.
 ## Problems and skipped items
 - **Stops:** the weekly limit at ≈ 21:28 UTC on 23 December (nothing had been written yet), until the user's reset of 24 December, 06:59; the user's pause 24 December 07:20 – 25 December 07:18. No paid overage.
 - **A wrong credit, corrected:** I had given a comparison in Wenamun 1,38 to Noegel 2006 from a search result; his article does not have it. It is Nissinen 2003, p. 8, seen in the publisher's online preview.
-- **The index had lost verses:** 85 rows, most of them from earlier rounds, stood under "no verse" because the builder knew one spelling of Psalms and Joshua and not the loanword tag. Fixed; **other corpora's builders may have the same fault** (the Akkadian hymns' was reported in Round 11).
+- **The index had lost verses:** 85 rows, most of them from earlier rounds, stood under "no verse" because the builder knew one spelling of Psalms and Joshua and not the loanword tag. Fixed; **other corpora's builders may have the same fault** (the Inana corpus's had it in Round 11).
 - `sources_sync.py fetch` was cut off by a restart; nothing it lacked was needed here.
 - **Hard or not understood**, marked in the lines: Horus and Seth 7,3, 8,12, 10,2, 10,4; Joppa 1,1–2,3; Wenamun 1,23–1,35, 2,83; Kadesh S2,5, S9,10; Hori 5.1–5.3, 7.2–7.3, 15.3–15.5, 23.3–23.5, 26.6–26.8, 28.8.
 
