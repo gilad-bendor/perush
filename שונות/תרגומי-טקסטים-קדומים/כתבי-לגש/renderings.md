@@ -175,6 +175,7 @@ no comma where Hebrew has none. Where Hebrew cannot keep a word in its case, the
 | Lugal-Urub; Ama-ĝeštin; Ḫaya; Nisaba | לוּגַל־אוּרוּבּ; אַמַא־גֶּשְׁתִּין; חַיָה ★; נִיסַבָּה | |
 | Ĝirsu; Niĝin; Sirara; Iri-kug; Kinunir; Ki-eš; Sagub; Ḫenda | גִּירְסוּ; נִיגִין; סִירָרָה; אִירִי־כּוּג; כִּינוּנִיר; קִי־אֵשׁ; סַגוּבּ; חֶנְדָּה | Iri-kug "the pure city": never translated in the line |
 | E-ninnu; E-tar-sirsir; E-PA; E-ana; Eš-ninnu …; Tiraš; Bagara; E-babbar; the Abzu | אֵנִינּוּ; אֵתַרְסִירְסִיר; אֵפָּא; אֵאַנָּה; …; טִירַשׁ; בַּגַרָה; אֵבַּבַּר; הָאַפְסוּ (temple names *abzu-…*: אַבְּזוּ־) | §1 |
+| the shrines of U5: A-ḫuš; Abzu-banda; Abzu-ega; Dugru; Šag-pada; E-engura | אַחוּשׁ; אַבְּזוּ־בַּנְדָּה; אַבְּזוּ־אֶגָה; דּוּגְרוּ; שַׁגְפַּדָּה; אֵאֶנְגּוּרָה | the Cylinders have E-ḫuš אֵחוּשׁ |
 | Magan ★; Meluḫḫa; Gubin; Dilmun; Amanus; Ebla ★; Uršu; Anšan; Elam; Kimaš; Madga; the Martu | מָגָן; מֶלוּחָה; גּוּבִּין; דִּלְמוּן; אֲמָנוּם (*ama-a-num₂* as written; not אמנון, which reads Amnon); אֶבְּלָה; אוּרְשׁוּ; אַנְשָׁן; עֵילָם; כִּימַשׁ; מַדְגָּה; מַרְטוּ | **here the text itself names the Amanus** (Statue B v 28), as the Cylinders do not (§3); ↔ `אֲמָנָה` (שיר השירים ד:ח) is the apparatus's |
 
 ### 11.3 Royal formulas (run 4 of this round takes them from here)
@@ -232,8 +233,8 @@ Machine-read (`lagash_tools.py`; a regex on the source line, a regex on the bare
 | *guru₇*; *su(g₆)* "repay"; *barag*; *nam-ensi₂*; *šu … ti*; *aga₃-kar₂ sig₁₀*; *gar₃ dar-ra-a* | `כרי`; `שילם`; `דוכן`; `משרת המושל`; `בידו לקח`; `תבוסה השית`; `*הדוף*` | U3 113′ repeats EN |
 | *sa-šuš-gal* | `השבכה הגדולה`; *… šuš* `בשבכה הגדולה כיסה` | the loanword's Hebrew: Akk. *šuškallu* `שְׂבָכָה` (2026-10-22) |
 | SAḪAR.DU₆.TAG₄ | `תל־עפר` | the mounds over the dead |
-| *izi … sum*; *šu … til / bad*; *kug za-gin₃-bi ba-ta-keš₂-keš₂*; *gul*; *pad* | `אש נתן ב־`; first translator (ORACC *til*, CDLI *bad*); `את כספו וסַפִּירוֹ צרר והוציא`; `הרס`; `עקר` | U5: one string for each, all twelve copies |
-| *nam-tag / nam-dag*; *gu₂-na … il₂* | `עוון`; `על צווארהּ תישא` | gated |
+| *izi … sum*; *šu … til / bad*; *kug za-gin₃-bi ba-ta-keš₂-keš₂*; *gul*; *pad* | `אש נתן ב־`; `*יד שלח* ב־` (read *bad*, with CDLI: the shrine is in the locative in all twelve copies; ORACC *til* in the note); `את כספו וסַפִּירוֹ / צרר והוציא`; `הרס`; `עקר` | U5: one string for each act (7, 12 and 13 copies); *šub* of a thing `השליך` (`סילק` of an office) |
+| *nam-tag / nam-dag*; *nam-dag … -da ak*; *gu₂-na … il₂* | `עוון`; `עוון כלפי … עשה`; `על צווארהּ תישא` | gated |
 | *maškim*; *nu-banda₃*; *ugula*; *šagina*; *saĝĝa*; *aĝrig*; *sukkal-maḫ*; *niĝir*; *ensi*; *gudu₄*; *enkud*; *ka-guru₇* | `נציב`; `ממונה`; `מפקח`; `מצביא`; `מנהל־המקדש` (pl. `מנהלי־המקדשים`, CA 51); `סוכן`; `הווזיר הנשגב`; `כרוז`; `השואל`; `כוהן־הַגּוּדוּג`; `הַגּוֹבֶה`; `פקיד הכרי` | |
 | *gala*; *ama-er₂-(ke₄)*; *um-ma* | `המקונן`; `אם־הדמעות`; `הזקנה` | the proverbs' `מקונן` (an office on a pay-list), not the laments' transliteration `גָּלָה`: a split by sense, recorded |
 | *ama-ar-gi₄*; *ur₅*; *e₂-eš₂*; *šub-lugal (RU-lugal)*; *lu₂ gu-la*; *igi-nu-du₈* | `דרור` [cognate through Akk. *andurāru*: gated]; `חוב`; `בית־האסורים`; `כפוף־המלך`; `האיש הגדול`; `העיוור` (a class of workers) | |

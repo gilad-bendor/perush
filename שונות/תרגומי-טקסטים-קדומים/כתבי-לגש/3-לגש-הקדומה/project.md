@@ -1,7 +1,7 @@
 # Early Lagaš (EN, U1, U3, U5)
 
 ## Scope
-Four Pre-Sargonic inscriptions of Lagaš. Base: ORACC (`base/*.tsv`), CDLI's reading where it differs. U5: not begun.
+Four Pre-Sargonic inscriptions of Lagaš. Base: ORACC (`base/*.tsv`), CDLI's reading where it differs. All four are translated.
 
 ### EN
 Enmetena's border cone (RIME 1.9.5.1; 46 units, 223 case lines): `annotated-EN.rtl.md`, complete. The two editions agree in the order of the lines. The composite marks no breaks (CDLI's README: the brackets are only in the witnesses), so the Hebrew has none.
@@ -11,6 +11,9 @@ Uru-inimgina 1 (RIME 1.9.9.1; 76 units, 334 case lines): `annotated-U1.rtl.md`, 
 
 ### U3
 Uru-inimgina 3 (RIME 1.9.9.3; 30 units, 144 case lines): `annotated-U3.rtl.md`, complete. Broken before 1′ and at the ends of columns 1, 2 and 5; the restorations are the edition's.
+
+### U5
+Uru-inimgina 5 (RIME 1.9.9.5; 23 units, 105 case lines, a tablet): `annotated-U5.rtl.md`, complete. "The lament over Lagaš" is the literature's title; the text has no word of mourning, so the Hebrew headings do not use it.
 
 ## Decisions
 
@@ -105,7 +108,30 @@ Uru-inimgina 3 (RIME 1.9.9.3; 30 units, 144 case lines): `annotated-U3.rtl.md`, 
 7. **U3 100′–109′** Ur-lumma raises Umma, Ninĝirsu destroys it "risen" (*zig₃* twice).
 8. What was seen of CDLI's English before the Hebrew was complete: U3 113′; U1 1 and 96 (in a table of the measures). The rest was opened after the whole of each text stood.
 
+### U5
+All copies side by side, before the first line was drafted:
+
+| Act | Hebrew | Copies | Case of the shrine |
+|---|---|---|---|
+| *izi ba-sum* | `אש נתן` | 7: 3, 5, 34, 40, 46, 64, 68 | *-ke₄* "to" (2, 39, 45, 63, 67); unmarked 4, 33 |
+| *šu bi-til* / *be₂-bad* | `*יד שלח*` | 12: 9, 11, 14, 16, 20, 26, 30, 38, 52, 59, 73, 78 | *-a* "in", all twelve |
+| *ku₃ za-gin₃-bi / ba-ta-keš₂-keš₂* | `את כספו וסַפִּירוֹ / צרר והוציא` | 13: 6, 17, 21, 27, 31, 35, 41, 47, 53, 60, 65, 69, 74 | |
+| *{d}ama-geštin-ta / ku₃ za-gin₃-na-ni / ba-ta-keš₂-keš₂* | `מן אמא־גשתין / את כספהּ וסַפִּירָהּ / צרר והוציא` | 79–81 | the deviation: *-ani* "her", *-ta* "from" |
+| *alan-bi / i₃-gul-gul* | `את פסליו / הרס` | 43, 49 | two goddesses' houses |
+
+1. *šu* + the sign TIL = BAD: read *bad* "open" (CDLI; the canon's *šu bad* `פתח יד`), because every shrine with it stands in the locative, a hand put forth inside it; ORACC *til* "complete" in the note. Hebrew `פתח יד` is generosity, hence `שלח`, starred.
+2. **2** *e-ki-bir₃-ra-ke₄* = *e ki-sur-ra* `סוללת הגבול`, EN's string (ORACC: the name of a shrine).
+3. **56** CDLI's *sumur₃* `*את הגגות* הפך` (ORACC does not read the sign). **82** the object is unwritten: jewels, or the goddess's statue (CDLI).
+4. **88** active, with the *-ke₄* of 86 (ORACC intransitive). **90** *-da* `כלפי`.
+5. **95–97** the double genitive closes both `מלך גירסו` and `עוון של`. **105** `צווארהּ` (Nisaba, the marked subject); "his neck" in the note.
+6. The English was opened after the whole Hebrew; it changed 56 (`הסוכך` → `הגגות`) and the note at 82.
+
 ## Proposals
+
+### U5
+- **Gate bug** (licensed now): `שַׁגְפַּדָּה` (51), a shrine's name, by the gate of the root פדה – licence `pad₃-da`.
+- **For renderings §11.2:** the shrines A-ḫuš `אַחוּשׁ` (Cylinders: E-ḫuš `אֵחוּשׁ`), Abzu-banda `אַבְּזוּ־בַּנְדָּה`, Abzu-ega `אַבְּזוּ־אֶגָה`, Dugru `דּוּגְרוּ`, Šag-pada `שַׁגְפַּדָּה`. **§11.4:** *šu … bad* `יד שלח`; *nam-dag … -da ak* `עוון כלפי … עשה`.
+- **Split:** *šub* `השליך` (82, a thing into a well) / `סילק` (U1, an office, an offence).
 
 ### EN
 - For U1, U3, U5: the table above; *saĝĝa*, *guru₇*, *a₂-zi*, *šu … ti*, *barag*, *gul*, *izi … sum* recur there.
@@ -119,6 +145,14 @@ Uru-inimgina 3 (RIME 1.9.9.3; 30 units, 144 case lines): `annotated-U3.rtl.md`, 
 - **Splits for the lead:** *gala-maḫ* `המקונן הנשגב` (Curse of Agade: גָּלָה־מַח); *addir* `משכורת` / ferry.
 
 ## Key findings
+
+### U5
+- **Two acts, two cases:** fire is given "to" a shrine, the hand goes "in" it; only Dugru's entry has both, for two different shrines.
+- **The refrain breaks once** (79–82), where the jewels are the goddess's own.
+- **The list moves from the border to the field:** the fire starts at the levee of the border and the plunder ends with Ninĝirsu's barley, *pad* "uproot" as the steles in EN.
+- **Lagaš is ruined, the guilt is toward Ninĝirsu** (86–91). Then *nam-dag* three times: done; not Uru-inimgina's; on Nisaba's neck.
+- **"The Man of Umma" gets his name only in the last sentence,** and what is asked is that his goddess bear the guilt.
+- **94–105** ↔ 2 Sam 3:28–29: a king's innocence, then the guilt laid on the other's body. **104–105** ↔ Lam 1:14, Lev 5:1.
 
 ### EN
 - **The border belongs to gods.** Enlil draws it for two gods; field, levee and barley are Ninĝirsu's and Nanše's, so the debt and the trespass are against them. Il's "They are mine!" (156) is answered in one clause: Enlil and Ninḫursaĝa "did not give it to him".
@@ -179,3 +213,11 @@ Uru-inimgina 3 (RIME 1.9.9.3; 30 units, 144 case lines): `annotated-U3.rtl.md`, 
 | 37′–41′ | *i₃-{d}utu i₃-e* | `"הוֹי אוּתוּ!" אומר` | שמות כב:כב | [equivalent] | the wronged man cries to the god |
 | 70′–73′ | *niĝ₂ u₂-gu₃ de₂-a* | `הדבר שאבד בשער העיר תלה` | דברים כב:ג | [equivalent] | lost property |
 | 85′–86′ | *ensi / igi-du₈* | `השואל, הרואה` | שמואל א ט:ט | [equivalent] | the two titles |
+
+### Parallels index (U5)
+| Line | Sumerian | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| 8–11 | *šu bi-til* | `*יד שלח*` | עובדיה א:יג; אסתר ט:י | [equivalent] | the hand in the plunder |
+| 83–85 | *še-bi i₃-pad* | `את שעורתו עקר` | שופטים ו:ד | [equivalent] | the enemy ruins the crop |
+| 94–98 | *nam-dag iri-inim-gi-na … nu-ĝal₂* | `עוון של אורו־אינימגינה … אין` | שמואל ב ג:כח; שמואל ב ג:כט | [equivalent] | the king's innocence, the other's guilt |
+| 99–105 | *nam-dag-bi gu₂-na ḫe₂-il₂-il₂* | `את העוון ההוא על צווארהּ תישא` | איכה א:יד; ויקרא ה:א | [equivalent] | guilt carried on the neck |
