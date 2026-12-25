@@ -1,5 +1,7 @@
 # Notes – lecture A2 (part 2)
 
+> Changed by the first review since: see `review--R1.md`. The strings below are the draft's.
+
 ### Key findings
 - 2.1: a man's "mine" is told as a list (mother, father, brother … clothes), and the verse "to this the world is tied" is quoted over it. Family and man fail each other in turn: they blame, feed, shun, desert him first, or he them afterwards; and suddenly "thou": "they are not enough to be a rescue for you, nor you for them" (cf. Dhp 288).
 - 2.2.2: "he whose strength is in himself, in kinsmen, in the dead, in gods, in the king, in thieves, in guests …": for all of these the stick is taken up (Schubring hears *bali*, offerings).

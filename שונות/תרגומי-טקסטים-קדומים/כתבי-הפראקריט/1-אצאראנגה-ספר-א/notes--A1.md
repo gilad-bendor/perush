@@ -1,5 +1,7 @@
 # Notes – lecture A1 (part 1)
 
+> Changed by the first review since: see `review--R1.md`. The strings below are the draft's.
+
 ### Key findings
 - 1.1: the book opens with what most men do not know: from which side they came, whether they have a self (*āyā*) that comes again, who they were and will be. The answer of the few who know is "he who wanders in all the sides – he is I" (*so 'haṃ*, the very words of Īśā 16 in our Vedic corpus, where "he" is the person in the sun; here the wanderer).
 - 1.2–1.7: one litany, six times: whoever uses a "weapon" (*sattha*) against earth, water, fire, plants, moving beings, wind hurts other beings too. Among the motives stands also "release from birth and death" (1.1.7b).

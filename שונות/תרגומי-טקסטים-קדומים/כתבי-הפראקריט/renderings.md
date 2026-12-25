@@ -55,7 +55,7 @@ cousin-language rule: `../הבודהיזם-הקדום/renderings.md` §3 (the sh
 | *vera* / *daṇḍa* | `איבה` / `מקל` | = | *nihāya daṇḍaṃ*, *nikkhitta-daṇḍa* `הניח את המקל` |
 | *suddha* / *soya* (*śauca*) / *sucī* | `זך` / `טוהר` / `טהור` | = | *āmagandha* "the raw smell": literal |
 | *bambhacera* | `חיי הטוהר` | = | the book's own title: *Bambhacerāiṃ* |
-| *saddha*, *saḍḍhi* / *sacca* / *sammaṃ*, *sammatta* | `אמונה`, `מאמין` / `אמת` / `נכון`, `נכוֹנוּת` | = | *sammatta* also "wholeness" (*samatta*): the note |
+| *saddha*, *saḍḍhi* / *sacca* / *sammaṃ*, *sammatta* | `אמונה`, `מאמין` / `אמת` / `נכון`, `הנכון` | = | *sammatta* also "wholeness" (*samatta*): the note |
 | *uvasanta*, *uvasama* | `שקט` | = | |
 | *samāhi* / *jhāi* | `ריכוז` / `הגה` | = | |
 | *āhāra* / *sarīra*, *kāya*, *deha* | `מזון` / `גוף` | = | |
@@ -68,7 +68,7 @@ cousin-language rule: `../הבודהיזם-הקדום/renderings.md` §3 (the sh
 | *parinnā*; *parinnāya*, *parinnāya-kamme*, *aparinnāya* | the noun `הבנה שלמה`; the verb `הבין … עד תום`, `מובן … עד תום` (the Pali corpus's *pariññāta*) | `הכרה`, `ויתור` | to know a thing through and through, and by that to let it go: the first note says both |
 | *sattha* (*śastra*) | `נשק` | `כלי` | whatever harms a being; *asattha* `אי־נשק` |
 | *samārabhai*, *samārambhāvei* / *ārambha*, *samārambha* | `הפעיל`, `גרם … להפעיל` / `פעולה`; *kamma-samārambha* `הפעלת מעשים` | `אלימות`, `התחלה` | the undertaking that hurts; *ārambha-jīvī* `החי מפעולה` |
-| *haṇai* / *chaṇa*, *chaṇai* / *hiṃsai*, *vihiṃsai* / *uddavei* / *vahai* | `הרג` / `חבלה`, `חבל ב־` / `פגע ב־` / `המית` / `קטל` | the root רצח | one Hebrew verb each |
+| *haṇai* (of blows `היכה`) / *chaṇa*, *chaṇai* / *hiṃsai*, *vihiṃsai* / *uddavei* / *vahai* | `הרג` / `חבלה`, `חבל ב־` / `פגע ב־` / `המית` / `קטל` | the root רצח | one Hebrew verb each |
 | *ajjāvei* / *parigeṇhai* (*parighettavva*) / *pariyāvei* | `פקד על` / `לקח לקניין` / `ייסר` | | the refrain of 4.1–4.2 |
 | *pariggaha*, *apariggaha* | `קניין`, `חסר־קניין` | `רכוש` | grasping for oneself, and the thing grasped |
 | *guṇa* | `תכונה` | | the qualities of things as the senses meet them (sound, form, smell …) |
@@ -82,7 +82,7 @@ cousin-language rule: `../הבודהיזם-הקדום/renderings.md` §3 (the sh
 | *paliyanta-kara* / *nijjarā* | `המביא את הקץ` / `השרה` | | |
 | *paḍilehai*, *paḍilehāe* / *sāpehāe* / *uvehai* / *pāsai* | `בחן` / `התבונן` / `הביט מן הצד` / `ראה` | | |
 | *vigiñcai* / *jhosei* / *viosajjai* | `הפריד` / `כילה` / `השליך` | | |
-| *samie* / *sahie* / *jae* / *oe* / *davie* | `מדוקדק` / `מאוחד` / `מרוסן` / `יחיד` / `ראוי` | | the five little words of praise: drafts; look at each in the glossary |
+| *samie* / *sahie* / *jae* / *oe* / *davie* | `זהיר` / `שלם` / `מרוסן` / `יחיד` / `ראוי` | | the five little words of praise: drafts; look at each in the glossary |
 | *samaṇunna* / *asamaṇunna* | `בן דעתנו` / `מי שאינו בן דעתנו` | | 8.1–8.2 |
 | *veyāvaḍiya* / *kappai* / *phāsuya*, *esaṇijja* | `שירות` / `מותר ל־` / `ראוי לבקשה` | | the monk's rule |
 | *asaṇaṃ pāṇaṃ khāimaṃ sāimaṃ* | `מזון, משקה, מיני מאכל ומיני תיבול` | | the four; also for `4` |
@@ -135,7 +135,7 @@ The nearest Hebrew for this text is the sixth commandment, the purity laws of Le
 |---|---|---|
 | R | `רצח\|רוצח\|רצחו\|לרצוח\|תרצח\|ירצח\|רציחה` | Ex 20: *haṇ-* is `הרג` |
 | R | `טמא\|טמאה\|טומאה\|טמאים\|נידה\|תועבה\|שקץ\|נגעים\|מצורע\|צרעת\|כיפר\|חטאת\|קורבן\|קורבנות` | Leviticus |
-| R | `מכאוב\|מכאובים\|חבורה\|נגוע\|מדוכא\|מוכה\|נאלם\|נאלמה\|נענה\|נבזה\|צאן\|שה\|לטבח` | Isa 53: the beaten Mahāvīra |
+| R | `מכאוב\|מכאובים\|חבורה\|נגוע\|מדוכא\|מוכה\|נאלם\|נאלמה\|נענה\|נבזה\|צאן\|שה(?!ם)\|לטבח` | Isa 53: the beaten Mahāvīra |
 | R | `חטא\|חטאים\|חוטא\|חוטאים\|עוון\|עוונות\|פשע\|פשעים` | a deed sticks; there is no judge and no word for sin |
 | R | `תורה\|תורת\|מצווה\|מצוות\|חוקה\|ברית` | *āṇā* `הוראה` |
 | R | `צדיק\|צדיקים\|צדק\|צדקה\|רשע\|רשעים\|תמים\|חסד\|חסיד` | |
@@ -194,7 +194,7 @@ To be heard at the reading of the Hebrew alone: `עירום` / `ערום`; `כל
 | A1 | Sattha-parinnā | ההבנה השלמה של הנשק | |
 | A2 | Loga-vijao | הניצחון על העולם | |
 | A3 | Sīosaṇijjaṃ | הקר והחם | |
-| A4 | Sammattaṃ | הנכוֹנוּת | |
+| A4 | Sammattaṃ | הנכון | |
 | A5 | Loga-sāro (Āvantī) | עיקר העולם | |
 | A6 | Dhuyaṃ | הניעור | |
 | A8 | Vimoho | השחרור | |
@@ -222,7 +222,7 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 ### 10.1 A1 (translator; merged 2026-12-25; decisions in `1-אצאראנגה-ספר-א/notes--A1.md`)
 - **The coordinator:** the verb of *parinnā* is `הבין … עד תום` in every copy ("מובנות לו הבנה שלמה" is no Hebrew); *tasa* `המתנועעים` (`הנעים` is also "the pleasant").
 - *satthehiṃ* `נשקים`; *X-sattha* `נשק נגד X`; *uvavāiya* `שחוזרת ובאה` (the self) / `הבאים מאליהם` (a way of birth); *mucchai* `הסתחרר`, *saṃmucchima* `המתגבש`; *disā* / *aṇudisā* `צד` / `צד־ביניים`; *citta-manta* `בעל מחשבה`.
-- *āusaṃ*, *āusanto* `אֲרֶךְ־ימים`; *bho* `רבותיי`; *akkhāi* `הגיד`, *paveei* `הודיע`, *viyāhiya* `הוכרז`, *pavuccai* `נקרא`, *pavayai* `הצהיר`; *sannā* `הכרה`; *pannāṇa* `בינה`; *abhisameccā* `אחרי שתפס`; *abbhāikkhai* `כיחש ב־`.
+- *āusaṃ*, *āusanto* `אֲרֶךְ־ימים`; *bho* `רבותיי`; *akkhāi* `הגיד`, *paveei* `הודיע`, *viyāhiya* `הוכרז`, *pavuccai* `נקרא`, *pavayai* `הצהיר`; *sannā* `הכרה`; *pannāṇa* `בינה`; *abhisameccā* `אחרי שתפס בדעתו`; *aṇuvīi* `אחרי ששקל בדעתו`; *pakarei* `יוצר`; *abbhāikkhai* `כיחש ב־`.
 - *samuṭṭhai*, *uṭṭhiya* `קם`; *uvaraya* `חדל`; *viyahittu* `עזב`; *aṇupālei* `קיים`; *gutta* `שמור`; *samaṇujāṇai* `הסכים ל־`; *aṭṭa* `במצוקה`; *āura* `חולה`; *āyaṅka* `חולי`; *pavvahiya* `מעוּנה`; *pariyāvijjai* `התייסר`; *uddāi* `מת`; *parijuṇṇa* `בלוי`.
 - *joṇi* `מקום לידה`; *saṃdhei* `התחבר אֶל`; *paḍisaṃveei* `חש`; *nissiya*, *siya* `שוכן`; *antie* `אצל`; *aṇega-rūva* `מצורות רבות`, *virūva-rūva* `מצורות שונות`; *patteya* `כל אחד ואחד`, *puḍho* `כל אחד לעצמו`.
 - *āyāra* `אורח החיים`, *samāyāra* `אורחות`; *viṇaya* `משמעת`; *chanda* `רצון`; *santi* `שלווה`; *ajjhovavanna* `שקוע`; *satta* (*sakta*) `צמוד`; *vaṅka* `עקום`; *saṃjaya* `מאופק`, *jaya* `מרוסן`; *aṭṭhi*, *aṭṭhiya* `מבקש`; *avakaṅkhai* `מייחל ל־`; *duguñchai* `נרתע מן` (`סלד מן` is *nivvindai*); *vibhūsā* `קישוט`; *visottiyā* `הזרם הסוטה`; *ramai* `נהנה מ־`; *tasai* `רעד`.
@@ -233,7 +233,7 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 - **People and things:** *saṃjoga* `זיקה` (a split from the Pali `רתימה`: "seeks yokes" cannot be read); *uvagaraṇa* `חפצים`; *saṃnihi* / *saṃnicaya* `אוצר` / `מאגר`; *niyaga* `אנשיו`, *nāi* `קרובים`, *sayaṇa* `בני ביתי`; *thī*, *itthiyā* `נשים`; *bhoga* `רכוש`; *goya* `שושלת`; *mamāyai* / *mamāiya* `אומר 'שלי'` / `'שלי'`; *uddesa* `הדרכה`; *āyayaṇa* `משכן`; *āmagandha* `ריח נָא`.
 - **Life and time:** *āu*, *āuya* `ימי חיים`; *vaya* `גיל`; *jovvaṇa* `נעורים`; *khaṇa* `רגע`; *parinnāṇa* `ידיעה` (of a sense); *parihāyai* `נסוג`; *accei* `עבר`; *vihāra* `חיי הנדודים`; *parivvae* `ינדוד`; *paḍivūhaṇa* `להוסיף על`; *pāra* / *havva* `העבר שמנגד` / `העבר הזה`.
 - **The hearer is told:** *sāpehāe* `אחרי שהתבונן ב־`; *samaṇuvāsejjāsi* `תתמיד`; *āy'aṭṭha* `טובת עצמך`; *vigiñcai* `הפריד מ־`; *nivvindai* `סלד מן`; *parakkamai* `חתר`; *udāharai*, *uyāhu* `השמיע`; *kahei*, *parikahei* `סיפר`; *tāṇa* `הצלה`, *saraṇa* `מחסה`; *dama* `אילוף`, *niyama* `ריסון`; *moṇa* `שתיקה`; *kheyanna* `בקי`; *vipassi* `רואה בבהירות`; *savvaso* `מכול וכול`.
-- **Feeling and suffering:** *sahai* `מסכין עם`; *ahiyāsei* `נשא`; *kuppai* `רגז`, *kujjhai* `כעס`, *khiṃsai* `גער`; *soyai* `דאב`; *lālappai* `להג`; *kandai* `זעק`; *nandi* `עליצות`; *salla* `חץ`; *lippai* `נדבק`; *haovahaya* `חבוט ושוב חבוט`; *pāuḍa* `עטוף`; *niha* `נתון בצרה`, *aniha* `בלי צרה`; *asamiya-dukkha* `שסבלו לא שכך` (*samiya* `מדוקדק` is another word); *bala* `כוח`; *citta* `לב`, except *citta-manta*.
-- **Motion and violence:** *aṇupariyaṭṭai* `סובב ב־`; *niyaṭṭai* `חזר לאחור`; *aivāei* `הפיל`; *kūra* `אכזרי`; *daṇḍa-samāyāṇa* `נטילת המקל`, *daṇḍaṃ samārabhai* `הפעיל מקל`.
+- **Feeling and suffering:** *sahai* `מסכין עם`; *ahiyāsei* `נשא ב־`; *kuppai* `רגז`, *kujjhai* `כעס`, *khiṃsai* `גער`; *soyai* `דאב`; *lālappai* `להג`; *kandai* `זעק`; *nandi* `עליצות`; *salla* `חץ`; *lippai* `נדבק`; *haovahaya* `חבוט ושוב חבוט`; *pāuḍa* `עטוף`; *niha* `נתון בצרה`, *aniha* `בלי צרה`; *asamiya-dukkha* `שהסבל שלו לא שכך` (*samiya* `זהיר` is another word); *alaṃ* + instrumental `די ל־`, never `די ב־`; *mūḍha-bhāva* `מצב של תעייה`; *bala* `כוח`; *citta* `לב`, except *citta-manta*.
+- **Motion and violence:** *aṇupariyaṭṭai* `סובב ב־`; *niyaṭṭai* `חזר לאחור`; *aivāei* `הפיל`; *kūra* `אכזרי`; *daṇḍa-samāyāṇa* `נטילת המקל`, *daṇḍaṃ samārabhai* `הפעיל מקל`; *haṇai* `הרג`, of blows `היכה`; *sahasā-kāra* `פועל בכוח הזרוע`.
 - **Whole lines that recur:** 2.1.5a (5.2.2b), 2.3.2b (~ 3.2.Ib), 2.3.6g (3.4 *pāsaga*), 2.4.4c (6.1.4h), 2.4.4g (5.4.5j; ~ 5.2.5e), 2.5.3k (8, often), 2.5.5i (~ 3.2.IIIb), 2.6.2h (~ 3.1), 2.6.3e–g (5.3.5a–c), 2.6.5j (4.2, 8.1).
 - **Cruxes marked `*…*`:** 2.2.1a, 2.5.5g, 2.6.1e, 2.6.2a, 2.6.2c, 2.6.5m; open: 2.2.2e (*bala* / *bali*), 2.5.3o.

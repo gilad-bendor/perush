@@ -25,4 +25,6 @@ Fix what you find in place, the `>` line and its bullets together. Where you are
 - Report in under 300 words, with **the list of the commonest slips** you found (the next reviewer gets it), and every word whose change must be carried into other lectures.
 
 ## The commonest slips so far
-Those of the translator brief §6.
+Those of the translator brief §6, and:
+- (R1, A1 + A2; 49 of 511 lines changed: fidelity 18, the Hebrew 31) 1. Small words lost, in every copy: *vā*, *te*, *se*, *ca*, *ya*. 2. An absolutive made a finite verb, which bridges a break in the text. 3. Plene Hebrew misheard: `שסבלו` "who suffered", `הסבלות` "forced labour", `כבר־דעת` "already", `מגנים` "protect", `שחרות` "youth", `נכונות` "readiness".
+  4. `די ל… ב…` says the opposite of *alaṃ* "enough of". 5. Images, customs and uses of things in the notes without a source; a Bible parallel that only our Hebrew made.

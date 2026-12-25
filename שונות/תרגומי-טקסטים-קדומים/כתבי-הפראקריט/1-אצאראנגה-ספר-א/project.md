@@ -8,7 +8,7 @@
 ## Progress
 | Lecture | Drafted | Reviewed (blind) | Last reader |
 |---|---|---|---|
-| A1 | 2026-12-25, translator 1 | – | – |
-| A2 | 2026-12-25, translator 1 | – | – |
+| A1 | 2026-12-25, translator 1 | R1, 9 of 261 `>` lines changed | – |
+| A2 | 2026-12-25, translator 1 | R1, 41 of 250 `>` lines changed | – |
 
 ## Parallels index
