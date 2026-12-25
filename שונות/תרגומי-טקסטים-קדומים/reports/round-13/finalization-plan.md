@@ -21,7 +21,12 @@ text of each item in the run's report.
 - Run 3's fourteen splits from the Vedic corpus **stand** (the lead's ruling: the Buddhist sense differs, or the Vedic Hebrew would mislead there); nothing to change.
 - **The index builders:** in each corpus compare the number of `הקבלה` bullets with the index's rows, and look for rows whose verse was not recognized (`תהילים` beside `תהלים`, both spellings of Joshua, `[cognate: loanword]`, every tag): fix the builder, rebuild, give the counts before and after.
 
-**Batch K – the kings and the Jain text** (`run-4.md`, `run-6.md`), when they are merged; with Etana I.23, Šulgi C A7, and the bare `האם` of `אגדות-מלכים/`.
+**Batch K – the kings** (`run-4.md`), when a slot is free. Corpus: `אגדות-מלכים/` only.
+- Reader: run 4's 86 entries (first the 17 changed in words, and the four it names), the 35 headings, the 20 footnotes and the sentence in each introduction; its key findings.
+- Its splits, the lead's ruling: as proposed – *rābiṣum* `נציב` (RB.7) and *šakkanakkum* `מצביא` (RB.5) in the legend, if the line bears them; *dunnum* `עוצמה`; the "keep" rows stand.
+- From the other batches: Etana I.23 *ḫiāṭu* `חוקר` (and the renderings rows 383, 388); Šulgi C A7 *sud-sud*; the bare `האם` "the mother" at the head of a line; the index builder (batch E's list).
+
+**Batch J – the Jain text** (`run-6.md`), when it is merged: its unread lines and its splits.
 
 ## 2. Changes to the Round 9 brief
 - The model of the format is `harmonization--2026-12-23--round-12.md`; write `reports/round-13/harmonization-batch-<X>.md`; the renderings line opens "2026-12-25 harmonization (after Round 13): …".
