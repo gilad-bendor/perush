@@ -1121,3 +1121,5 @@ Coordinator's decisions: DU in the last curse is GUB `יעמוד`; SAG-GEŠ-RA b
 Coordinator's decision: ŠU-DU₈-A of the king's own city or officers is `*החזיק*` (*kullum*), of enemies `אסר`.
 
 **Part 3 (N9 N10 N13 N23 N25 N26, K2 K4 K5 K6, 2026-12-25).** *qiāšum* `נתן במתנה` beside *šarākum* `העניק` (both in N26); *šulputum* `החריב`; *râšum* `ריסק`; *nagbum* of a river `מקור`; *rīmum* `רְאֵם` [cognate]; *pušqum* `מֵצַר`; `אֵל` vocalized before a noun; *u₃* before *baʾūlāti* `ו(מלך) / נתיני`, after K4's Sumerian; *šū-ma* `הוא עצמו`. The recorded split by sense: the names Manium (N13) / Manum (RB.35), Rīd-Adad (N26) / Rīš-Adad (RB.31).
+
+**After the reviews (SR, N1; 2026-12-25).** *ištum-ma … -ni* "after" `*אחרי אשר*`; *garāšum* `התקדם` / *guāšum* `*מיהר*`; `מֵסֵב / חזה (לאחור)`; `אֲדוֹנֵי` "lords of", vocalized; *iš₁₁-ni-a-ma* `שָׁנוּ שניהם` also in N2.73. **In N3 `[אָבִי]`, `[שוללם]`, `[דרורם?]` are restorations in the legend's own words**: nothing may be built on them as "kept by the legend"; N2.19 `[אינם]` is a restored negation; the Euphrates (N6.168′) is filled "with them", the chiefs and captives just counted: no line says "the dead".

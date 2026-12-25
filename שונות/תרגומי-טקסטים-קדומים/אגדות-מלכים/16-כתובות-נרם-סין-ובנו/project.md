@@ -31,7 +31,7 @@ The Hebrew of each text stood on disk before its English was opened (N6; N2; N3 
 | *pašīšum* | Anum (15) | Anum (RB.5) |
 | *iššiakkum* ENSI₂ | **Enlil** (16–17; so Sargon, S2.10–11) | **Ilaba** (RB.6) |
 | *šakkanakkum* ŠAGINA / GÌR.NÍTA | **Ilaba** (18–19; again N3.114–115) | **Enlil** (RB.5) |
-| *rābiṣum* of the springs | the Irnina and the Euphrates (20–23) | the Irnina, **the Tigris** and the Euphrates (RB.7) |
+| *rābiṣum* of the springs | the Irnina [and the Euphrates] (20–23) | the Irnina, **the Tigris** and the Euphrates (RB.7) |
 | makes firm the foundations of Akkade | 24–26 | absent |
 | brings out strength to all the kings | *dunnim* "strength" (27–31) | *dunnissu* "**his** strength" (RB.8–9) |
 
@@ -39,26 +39,26 @@ The Hebrew of each text stood on disk before its English was opened (N6; N2; N3 
 | Source | Hebrew | Note |
 |---|---|---|
 | *u-ṣa-bi-am₃-ma* | `יצא לצבא` | the legend's (RA.r6′) |
-| *in ba-ri₂-ti / X / u₃ / Y … REC169 / u-qa₂-e* | `בין / X / ו־ / Y … ולמלחמה / חיכה` | |
-| REC169 / *is₂-ku₈-na-ma / i-ta₂-aḫ-za-ma* | `מלחמה / שָׂמוּ (שניהם) / ונאחזו (זה בזה)` | dual; with *iš₁₁-ni-a-ma* `שָׁנוּ שניהם / וְשָׂמוּ` (= S3) |
+| *in ba-ri₂-ti / X / u₃ / Y … REC169 / u-qa₂-e* | `בין / X / ו־ / Y … ולמלחמה / חיכה` | P227513 has *iš-du₂-ud-ma* `משך` in N6.210′–215′ too |
+| REC169 / *is₂-ku₈-na-ma / i-ta₂-aḫ-za-ma* | `מלחמה / שָׂמוּ (שניהם) / ונאחזו (זה בזה)` | dual; with *iš₁₁-ni-a-ma* `שָׁנוּ שניהם / וְשָׂמוּ` (= S3); N2.73 *is-[ku₈]-ni-a-ma* `*שָׁנוּ* שניהם` (the ending is *išniʾā*'s) |
 | *in* DI-KU₅ / {d}*inanna / an-nu-ni-tum* | `בדין / אִשְׁתַּר / אנוניתו` | one goddess |
 | *in* REC / *in* GN / *kiš{ki}-ši-am / iš₁₁-ar* | `במלחמה / בGN / את הכישי / ניצח` | |
 | PN / ENSI₂, NU-BANDA₃ / GN | `X, / מושל, ממונה / Y;` | the lists |
 | ŠU-NIGIN₂ *n* GURUŠ / *ra-bi₂-a-ni / u₃ / n šagax* / … / *i-ik-mi* | `סך הכול n גברים / נכבדים / ו־ / n שבויים / במלחמה / אסר` | ŠUNIGIN ŠUNIGIN `סך כל הסכומים` |
 | *u₃* / I₇ / *in qer-bi₂-su / u-su-ṣi₂* | `ואת / הנהר / בקרבהּ / הוציא` | |
 | *iš-ma₂-su₄-ma* | `שמע עליו` | N6, N2, N3 |
-| EN EN / *a-li₂-a-tim / u₃* / ENSI₂ ENSI₂ / *šubur{ki}* | `אדוני / (הארצות) העליונות / ו־ / מושלי / סוּבַּרְתּוּ` | |
+| EN EN / *a-li₂-a-tim / u₃* / ENSI₂ ENSI₂ / *šubur{ki}* | `אֲדוֹנֵי / (הארצות) העליונות / ו־ / מושלי / סוּבַּרְתּוּ` | vocalized: `אדוני` reads "my lord" |
 | *ba-sa-ar / SA-TU-i₃ / mar-tu{ki}* | `בַּשַׁר, / הר / המרטו` | |
 | *ma-la₂-su₄-nu* | `את כולם` | |
 | *in si-ip-ri₂* / {d}*inanna* | `במלאכת / אִשְׁתַּר` | N3 ×4 |
 
-1. ŠU-DU₈-A-*ma* with Akkade (N6.51′) and with "nine officers of Akkade" (N2.58) is `*החזיק*`, not `אסר`: the object is the king's own.
-2. N6.45′–62′ stays open: *E₂-ba-at*, *u-sa₂-ze₂*, *e-NI* are not translated; `*נעל אותה*` follows CDLI.
+1. ŠU-DU₈-A-*ma* with Akkade (N6.51′) and with "nine officers of Akkade" (N2.58) is `*החזיק*`, not `אסר`: the object is the king's own, and in N6 and N2 "bound" is always spelled *i-ik-mi*.
+2. N6.45′–62′ stays open: *E₂-ba-at*, *u-sa₂-ze₂*, *e-NI* are not translated; `*נעל* (אותה)` follows CDLI; `*בלוריתם*` is taken from the legend's *appatum* (here *bi₂-bi₂-in-na-at-*; eBL *bibēnu* "temple of the head"?).
 3. N6.162′: `100?` with CDLI, though the signs are "ten hundreds"; the total of the dignitaries in N2.200 is 1,210.
-4. N2.8 *u-ṣe-li-ma* `*והתחנן*` (ours, *ṣullûm*); N2.27 *e₃-ru-ur-ma* `*אָרַר*`; N2.34 *u-na-as₂* `*אחיה*` (MAD 3 *naʾāšum*; CDLI "dislodge"); N2.61 *ib-tu* `*יצא*` (CDLI).
-5. N2.217 *u-sa-bi-ir* `*העביר*`, not "broke": it is written as M1.12 *u-sa-bi₃-ir*, while *šebērum* has another sibilant (*li-iš-bir₅*).
-6. N3.34 *si-ki-ti* `הוּשְׂמוּ`: from *šakānum*. This changes the draft `היות` of renderings §17.3.
-7. N3.5 *šum-su* "its name": the jar's (CDLI "his (its)").
+4. N2.8 *u-ṣe-li-ma* `*והתחנן*` (ours, *ṣullûm*); N2.27 *e₃-ru-ur-ma* `*אָרַר*`; N2.34 *u-na-as₂* `*אֲחַיֶּה* (אותו)` (MAD 3 *naʾāšum*, D "let live"; CDLI "dislodge"); N2.61 *ib-tu* `*יצא*` (CDLI).
+5. N2.217 *u-sa-bi-ir* `*העביר*`, as M1.12 *u-sa-bi₃-ir*; "broke" (*šebērum* D) stays possible, the spelling does not decide.
+6. N3.34 *si-ki-ti* `[מאז הוּשְׂמוּ]`: from *šakānum*; only *-ti?* is on the tablet (whole in N26.3); a footnote gives the sense, "since they were created" (MAD 3, eBL). This changes the draft `היות` of renderings §17.3.
+7. N3.5 *šum-su* "its name": probably the jar's (CDLI "his (its)").
 8. N5.2 MU-*mi* `את שם` with CDLI (*da-nim* is a genitive), though 21 MU-*mi* is "my name".
 
 ### Part 3: repeated strings (first copy)
@@ -89,18 +89,18 @@ Part 3: *rīmtum* / *râmum* `אהבה` / `אהב`; *pušqum* `מֵצַר`; *kâ
 Names of part 3: Lipit-ilī `לִיפִּית־אִילִי`; Marda `מַרַדָּה` ★ ("rebellion"); Lugal-Marda `לוּגַל־מַרַדָּה`; Eanna `אֵאַנַּה`; Manium `מָנִיאוּם`; ḪAR-šamat `חַרְשַׁמַת`; Tibar `טִיבַר`; Rīd-Adad `רִיד־אֲדַד`; Ulišum `אוּלִישׁוּם`; Suen-irībam `סִין־אִירִיבַּם`; Ekur `אֵכּוּר`; Ḫašlaḫaš `חַשְׁלַחַשׁ`.
 Gate (part 3): the `מרד` gate stops the city's name; licence `mar₂-da`.
 
-Words: *illatum* `*סיעתו*` (`חבורתו` reads "his wound"); *redûm* `רדף אחריו`; *al lēti* `לצד`; *quʾʾûm* `חיכה`; *šadādum* `משך`; *gullubum* `גילח`; *malûm* D `מילא`; *kīma* "because" `כי`; *palāḫum* `ירא`; *tamāʾum* `נשבע`; *kašādum* `השיג`; *erābum* Š `הכניס`; *lū* (assertive) `אכן`; *ṣerretum* `רסן`; *nêʾ irtim* `מֵסֵב חזה`; *andurārum* `דרור`; *mušallilum* `שולל`; *tuqumtum* `תגרה`; *ubārum* `גֵר`; *nakrum* (a man) `נוכרי`; *šanûm* `אחר`; *arratum arārum* `מְאֵרָה … ארר`; *ḫaṭṭum* `שרביט`; *ṣabātum* `אחז`; *perʾum* `חוטר`; *šerʾum* `תלם`; *ešērum* Š `יישר`; *sakīkum* `טין`; *madādum* `מדד`; *uznum* `אוזן`; *rapāšum* D `הרחיב`; *balāṭum* `חיים`; *kânum* D part. `המכונן`; *dunnum* `חוזק`; ŠU.NIR `דגל`; *tappāʾum* `חבר`; *rabiānum* `נכבד`; UGULA `מפקח`.
+Words: *illatum* `*סיעתו*` (`חבורתו` reads "his wound"); *redûm* `רדף אחריו`; *al lēti* `לצד`; *quʾʾûm* `חיכה`; *šadādum* `משך`; *gullubum* `גילח`; *malûm* D `מילא`; *kīma* "because" `כי`; *palāḫum* `ירא`; *tamāʾum* `נשבע`; *kašādum* `השיג`; *erābum* Š `הכניס`; *lū* (assertive) `אכן`; *ṣerretum* `רסן`; *nêʾ irtim* `מֵסֵב חזה (לאחור)`; *garāšum* `התקדם` (eBL "move towards"), apart from *guāšum* `*מיהר*`; *andurārum* `דרור`; *mušallilum* `שולל`; *tuqumtum* `תגרה`; *ubārum* `גֵר`; *nakrum* (a man) `נוכרי`; *šanûm* `אחר`; *arratum arārum* `מְאֵרָה … ארר`; *ḫaṭṭum* `שרביט`; *ṣabātum* `אחז`; *perʾum* `חוטר`; *šerʾum* `תלם`; *ešērum* Š `יישר`; *sakīkum* `טין`; *madādum* `מדד`; *uznum* `אוזן`; *rapāšum* D `הרחיב`; *balāṭum* `חיים`; *kânum* D part. `המכונן`; *dunnum* `חוזק`; ŠU.NIR `דגל`; *tappāʾum* `חבר`; *rabiānum* `נכבד`; UGULA `מפקח`.
 Names: Ilī-rēṣi `אִילִי־רֵיצִי`; Ilum-muda `אִילוּם־מוּדָה`; Ibbi-Zababa `אִיבִּי־זַבַּבָּה`; Imtalik `אִמְתַּלִיךְ`; Puzur-Asar, -Ningal, -Numušda `פּוּזוּר־אַסַר`, `־נִינְגַּל`, `־נוּמוּשְׁדָּה`; Ilum-dan `אִילוּם־דַן`; Dada `דָּדָה`; Dannum `דַּנּוּם`; Lugal-nigzu `לוּגַל־נִיגְזוּ`; Ašimanum `אַשִׁימָנוּם`; Šišil `שִׁישִׁיל`; Ḫabšat `חַבְּשַׁת`; Uru `אוּרוּ`; Ašnak `אַשְׁנַכּ`; Irisagrig `אִירִיסַגְרִיג`; the rest in the lists.
 
 ## Key findings
 **The revolt.** It is told as a people's act: a city "lifts" a man "to his kingship", and the enemy is "the Kišite", "Uruk", not a crime of one man. Its size is the king's glory: no king among kings had seen its like "since the people were set".
 Battle is a verdict carried out: the goddess judges, two sides "set" a battle and "seize each other", one wins. The dual makes them equal until the last verb.
-The dead have no names: "them" the Euphrates is filled with; the captured dignitaries are listed one by one, and closed by sums and sums of sums. The totals do not follow from the parts that are left.
+"Them" the Euphrates is filled with has no noun: by the order, the chiefs and captives just counted. The captured dignitaries are listed one by one, and closed by sums and sums of sums. The great total of the men does not follow from the parts that are left.
 The city is slain, its wall destroyed, and a river let out in its midst.
-The enemy speaks: "either he shall die, or …". His allies are judged by whether they fear Ilaba.
+The enemy speaks: "either he shall die, or …". The lords he appeals to are judged by whether they fear Ilaba ("[do not] fear": the negation is restored).
 A jar carries it all, and its name is a sentence. The curse is a division of labour: each god withholds what is his: sceptre, kingship, son, name, field, river, understanding.
-**What the legend did (RA, RB).** Kept: the titles, "Sargon, my father", the list Kiš–Kutha–Tiwa and Kazallu–Giritab–Apiak in the same order, the field of Sîn between Tiwa and Urumu, the raising of Ipḫur-Kiš, "their despoiler", the freedom, the shaving. Exchanged: the offices of Enlil and Ilaba. Split: Ištar-Annunītum into two goddesses. Moved: the raising of the king to the battlefield (with a pun, *Kiš ipḫur-ma Ipḫur-Kiš*); the temple of Ninkarrak / Gula from the gate of Kiš to the field. Explained: the shaving and the freedom become one scene, and the despoiler gets a name, Lugalzagesi. The first person of one word (*abī*) becomes the voice of the whole.
-**The Bible.** `מְאֵרָה` with its verb (Mal 3:9); the river filled with the slain (Ezek 32:6); `דרור` (Lev 25:10); a cult object named by a sentence (Exod 17:15); `איש נוכרי` (Deut 17:15).
+**What the legend did (RA, RB).** Kept: the titles; Sargon at the king's side in the story of the revolt; the list Kiš–Kutha–Tiwa and Kazallu–Giritab–Apiak in the same order, the field of Sîn between Tiwa and Urumu, the raising of Ipḫur-Kiš, the shaving. **Not evidence:** "[my father]", "[their despoiler]" and "their freed[om]" in N3.56, 69, 71 are CDLI's restorations in the legend's own words (no tablet has *abī*; *mu-[…]-su-nu* and *[…]-ar-su-nu* are left). Exchanged: the offices of Enlil and Ilaba. Split: Ištar-Annunītum into two goddesses. Moved: the raising of the king to the battlefield (with a pun, *Kiš ipḫur-ma Ipḫur-Kiš*); the temple of Ninkarrak / Gula from the gate of Kiš to the field. Told otherwise: the shaving is Sargon's there, one scene with the freedom of Kiš (here the subject is lost); the despoiler has a name, Lugalzagesi; the king speaks as "I"; the king of Uruk is Lugal-anna in RB.36, Amar-gin in RA.
+**The Bible.** `מְאֵרָה` with its verb (Mal 3:9); the river filled with the beaten (Ezek 32:6); `דרור` (Lev 25:10; restored here, whole in the legend); an event without its like "since the people were set" (Deut 4:32); a cult object named by a sentence (Exod 17:15); `איש נוכרי` (Deut 17:15).
 
 **Narām-Sîn, the other texts.** A king becomes a god by request: his city asks eight gods, each in his own city, for him to be "the god of their city", because he "made its foundations firm in distress"; the people build the house. He does not proclaim it. In the curse Nergal is the king's own bailiff.
 Love wins as well as judgement: Ištar "loved him with a love" (N10), where N6 has her verdict. The god opens the path and gives; the king slays what was given.
@@ -111,27 +111,52 @@ The same events twice, "he" and then "I" ("Thus Narām-Sîn"); the image speaks 
 "Enlil showed" is in the Sumerian "Enlil said". The king is Enlil's cup-bearer. The curse quotes the offender ordering a stranger: "remove the name of Šar-kali-šarrī"; and "may they judge his case" is there a curse.
 **The legend.** RB.35 has Manum king of Magan: N13 Manium, "lord" of Magan. RB.31 has Rīš-Adad king of Apišal: N26 Rīd-Adad, king of Armānum (a similar name; no proof).
 
+## Review N1
+Independent review, 2026-12-25. **Pass 0:** all 159 entries of N6, N2, N3, N5 were on disk before the points file, renderings §17, this file, the annotated files or the English was opened. One slip in the order: a filter that failed showed the reviewer §5 of the translator brief (the coordinator's guesses about the lines) before pass 0; the reading was blind to our Hebrew and to the English, not to those guesses. The English was opened after our Hebrew.
+`>` lines changed: pass 1 (fidelity) 29; pass 2 (consistency) 2; pass 3 (the Hebrew) 7; 34 different lines in all (four in both 1 and 3).
+Notable changes:
+- N2.12–19: `אינם יראים` → `[אינם] יראים`: the negation is on no tablet; without it the sentence says the opposite.
+- N3.55–60 `אבי` → `[אָבִי]`; N3.65–70 `שוללם` → `[שוללם]`; N3.71–72 `דרורם?` → `[דרורם?]`: restorations in the legend's words; what the notes and "Key findings" built on them as "kept by the legend" is withdrawn.
+- N3.104–108 `[בניפור] / [למען חייו]`; N3.73–77 `[(והוא) שמע עליו]`; N3.20–23 `[והַפְּרָת]`; N3.165–169 `[אֲדַד]`; N2.218–223 `[אני נשבע:] / [לא שקרים הם,]`; N2.191–195; N6.194′ `[אֲמַר־גִּירִיד]`: on no copy.
+- N6.223′–226′: the hanging `בדין` → `[בדין …]`: on no copy.
+- N2.72–75: `שָׂמוּ (שניהם)` → `*שָׁנוּ* שניהם`: *-ni-a-* is the ending of *išniʾā*, and N6.223′–226′ told the first battle.
+- N2.29–34: `*אחיה*` → `*אֲחַיֶּה* (אותו)`: the prefix *u-* is not the G stem's; the parallel to 2 Kgs 7:4 stood on the old reading and was cut.
+- N2.177–180: `*שליח*` → `*כִּינְגִיאָ*`: {diš} stands before names, and the sum of 31 needs him.
+- N6.219′–222′: `מיהר` → `התקדם`: *garāšum*, not *guāšum* (N2.62).
+- N6.168′–171′ (note, intro, findings): "the dead" → the chiefs and captives just counted; the line does not say "dead".
+- N6.45′–51′ (note): it said that ŠU-DU₈-A is "bound" in the rest of N6; there "bound" is always *i-ik-mi*, which supports `*החזיק*`.
+- N3.32–43: `אשר … את התנכרות` → `(דבר) אשר … – / התנכרות … –`: the sentence did not parse. Gen 2:8, a parallel made by our `הוּשְׂמוּ`, → Deut 4:32.
+- N2.1–8, N2.12–19: `אדוני` → `אֲדוֹנֵי` ("my lord"); the sender named, `(אֲמַר־גִּירִיד) שלח`.
+- Title, notes, intro: Amar-girid "flees" → "goes up": no line says that he flees. Ps 2:2 cut at N6.11′ (kept at N3.49).
+
+Open points:
+- N6.45′–65′: *E₂-ba-at*, *e₃-di₃-il₃*, *u-sa₂-ze₂*, *bi₂-bi₂-in-na-at-*, *e-NI*, *sa₂-bi-a*. N2.27, 61, 225, 237.
+- N6.181′ *in qerbī-šu ušūṣi*: "into its midst" (CDLI) or "out of it", as *in … ušūṣi* in R2.29–35.
+- N6.162′: 1(u) ME is "ten hundreds"; `100?` follows CDLI.
+- N2.217: "brought over" or "broke". N3.163–164: "the gardens" or "the king" (SAR) "of his city".
+- N5.60–62: the sign A before *limdud*: CDLI deletes it, MAD 3 reads "water".
+- N3.55–86: whether Sargon or Narām-Sîn crosses to Magan is not said; "Narām-Sîn" is ours.
+- N6.91′ `אִילוּם־סִיפָּה` mixes an Akkadian and a Sumerian reading (CDLI Ilum-rēʾa).
+
 ## Parallels index
 
 ### Parallels index (N1)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
-| N6.11′–14′ | *šarrūssu iššiʾū* | `למלכותו נשאו` | תהלים ב:ב | [equivalent] | kings gather against the god's king; also N3.49–54 |
 | N6.19′–22′ | *uṣabbiʾam-ma* | `יצא לצבא` | במדבר א:ג | [cognate] | *ṣabāʾum* ~ צבא |
 | N6.23′–30′ | *Kutha* | `כותה` | מלכים ב יז:כד | [cognate] | the name |
 | N6.66′–68′ | *ītaḫzā-ma* | `ונאחזו (זה בזה)` | בראשית כב:יג | [cognate] | *aḫāzum* ~ אחז |
-| N6.168′–171′ | *Purattam umallī-šunu* | `אל הפרת מילא אותם` | יחזקאל לב:ו | [cognate] | the channels filled with the slain |
+| N6.168′–171′ | *Purattam umallī-šunu* | `אל הפרת מילא אותם` | יחזקאל לב:ו | [cognate] | the channels filled with a beaten king |
 | N6.168′–171′ | *Purattum* | `הפרת` | בראשית ב:יד | [cognate] | the name |
 | N6.179′–183′ | *nāram in qerbī-šu ušūṣi* | `ואת הנהר בקרבהּ הוציא` | נחום ב:ז | [equivalent] | water ends a conquered city |
 | N6.198′–205′ | *Ur* | `אור` | בראשית יא:כח | [cognate] | the name |
-| N2.29–34 | *ū lū limūt ū lū …* | `או ימות או *אחיה*` | מלכים ב ז:ד | [equivalent] | life and death weighed by one with nothing to lose |
 | N2.35–41 | *Idiglat* | `החידקל` | בראשית ב:יד | [cognate] | the name; *ebērum* ~ עבר |
 | N2.211–217 | *in bābī ilī-šu ušābir* | `ואת דגליהם … בשערי אֵלוֹ *העביר*` | שמואל א לא:י | [equivalent] | the emblems of the beaten in the house of the victor's god |
 | N3.1–5 | *in šipri Ištar šum-šu* | `"… במלאכת אשתר" – שְׁמוֹ` | שמות יז:טו | [equivalent] | a cult object named by a sentence |
-| N3.32–35 | *šikitti nišī* | `מאז הוּשְׂמוּ האנשים` | בראשית ב:ח | [equivalent] | man is "set" in the world |
+| N3.32–35 | *ištum dār šikitti nišī* | `(דבר) אשר מאז [דורות, מאז הוּשְׂמוּ] האנשים` | דברים ד:לב | [equivalent] | an event measured against all time since man was created |
 | N3.49–54 | *kibrātum arbaʾum ištēniš ikkirū-šu* | `כל הקצוות הארבע יחדיו התנכרו לו` | תהלים ב:ב | [equivalent] | all the earth together against the king |
-| N3.71–72 | *andurāršunu iškun* | `את דרורם? שָׂם` | ויקרא כה:י | [cognate] | freedom proclaimed by a king |
-| N3.100–103 | *nēʾ irtim lā iddinu-šum* | `מֵסֵב חזה לא נתן לו` | יהושע א:ה | [equivalent] | no one shall stand against him |
+| N3.71–72 | *andurāršunu iškun* | `את [דרורם?] שָׂם` | ויקרא כה:י | [cognate] | freedom proclaimed by a king |
+| N3.100–103 | *nēʾ irtim lā iddinu-šum* | `מֵסֵב חזה (לאחור) לא נתן לו` | יהושע א:ה | [equivalent] | no one shall stand against him |
 | N3.128–132 | *šumī šukun* | `ואת שמי שִׂים` | שמואל ב יד:ז | [equivalent] | to "set a name" |
 | N3.145–148 | *arratam lemuttam līrurū-šu* | `בִּמְאֵרָה רעה יָאוֹרוּ אותו` | מלאכי ג:ט | [cognate] | the same phrase |
 | N3.170–173 | *nāršu sakīkam limdud* | `את נהרו בטין ימדוד` | ישעיהו יט:ו | [equivalent] | a land that lives by canals struck in its canals |
