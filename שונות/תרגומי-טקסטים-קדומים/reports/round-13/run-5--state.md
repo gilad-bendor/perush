@@ -12,3 +12,4 @@
 - 25 Dec 09:20: HO1 HO2 merged (§18.5.5), pushed: ALL DRAFTED (934 lines). points files in data/. Next R1 (HS1 HS2 DP TF JP), R2 (WN1 WN2 KD1 KD2 KB), R3 (HO1 HO2), R4 last reader.
 - 25 Dec 10:00: R1 done (84/383 changed), merged, pushed. R2 launched (WN1 WN2 KD1 KD2 KB).
 - 25 Dec 11:00: R2 done (79/320 changed), merged, pushed. R3 launched (HO1 HO2).
+- 25 Dec 11:40: R3 done (99/231 changed), merged, pushed. R4 (last reader of the Hebrew) launched with run-5--last-reader-brief.md. Total reviews: 262 of 934.
