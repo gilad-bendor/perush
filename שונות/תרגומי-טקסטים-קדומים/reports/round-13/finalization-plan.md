@@ -27,7 +27,9 @@ text of each item in the run's report.
 - From batch S (`harmonization-batch-S.md`, "For the lead" 1: read it): three notes of Etana that quote Gilgameš I 19 in its old wording; seven lines with a bare `האם`.
 - From the other batches: Etana I.23 *ḫiāṭu* `חוקר` (and the renderings rows 383, 388); Šulgi C A7 *sud-sud*; the bare `האם` "the mother" at the head of a line; the index builder (batch E's list).
 
-**Batch J – the Jain text** (`run-6.md`), when it is merged: its unread lines and its splits.
+**Batch J – the Jain text** (`run-6.md`). Corpus: `כתבי-הפראקריט/` (and `הבודהיזם-הקדום/` only if a split is settled its way).
+- Reader: the 127 `>` lines (120 at the end of `1-אצאראנגה-ספר-א/review--L.md`, 7 in the report), the nine footnotes, the three headings, the introduction and the key findings (report and `parallels-index.md`) against the lines; the two choices the report names (`va` in 2.1.2g and copies; `(עליו)` in 1.2.4b and copies).
+- Splits: the report's rows above the line stand (the lead's ruling: each has a reason in the text). The five below it: weigh each over all the lines of both corpora; the Dhammapada's word where the sense agrees and no other word of the text already has it; else a recorded split.
 
 ## 2. Changes to the Round 9 brief
 - The model of the format is `harmonization--2026-12-23--round-12.md`; write `reports/round-13/harmonization-batch-<X>.md`; the renderings line opens "2026-12-25 harmonization (after Round 13): …".
