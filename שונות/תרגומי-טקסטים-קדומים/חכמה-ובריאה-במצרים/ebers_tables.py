@@ -96,8 +96,9 @@ def segments(words):
     if cur or meas:
         out.append((cur, meas))
     joined = []
-    for ws, ms in out:   # "flour" + its grain, "the fat of the second" + "day": one phrase each
-        if joined and not joined[-1][1] and string(joined[-1][0]) in ("qꜣw", "mrḥ,t 2,nw"):
+    for ws, ms in out:   # "flour" + its grain, "the fat of the second" + "day", "the milk of one who bore" + "a male": one phrase
+        if joined and not joined[-1][1] and string(joined[-1][0]) in ("qꜣw", "mrḥ,t 2,nw") \
+                or joined and not joined[-1][1] and string(ws) == "ṯꜣ,y" and string(joined[-1][0]).startswith("jrt,t n"):
             joined[-1] = (joined[-1][0] + ws, ms)
         else:
             joined.append((ws, ms))
@@ -113,6 +114,8 @@ def measure(ms):
     ms = [norm(m) for m in ms]
     if ms == ["gs", "1/64"]:
         r = "חצי של 1/64 (איפה)"
+    elif ms == ["1/64", "gs", "1/64"]:
+        r = "1/64 + חצי של 1/64 (איפה)"
     else:
         part, oipe = [], []
         for m in ms:
@@ -142,6 +145,8 @@ def drug_list(words):
     for ws, ms in segments(words):
         p = string(ws)
         h = table[p][0] if p in table else None
+        for w in ws:   # a homonym: `phrase#lemma id` overrules `phrase`
+            h = table.get(f"{p}#{w['lemma'].replace('tla', '')}", [h])[0]
         if h is None:
             bad.append(p)
             h = "…"
@@ -160,7 +165,7 @@ def drug_list(words):
         items.append([h, n])
     t = ", ".join(h + (": " + n if n else "") for h, n in items)
     t = t.replace("נוסח אחר:,", "נוסח אחר:")
-    return t + ".", bad
+    return t if t.endswith((":", '?"')) else t + ".", bad
 
 
 def compose(r):

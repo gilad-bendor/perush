@@ -46,3 +46,7 @@ Section by section: read → write your lines and פירוק into the file at on
 
 ## 5. Report (your last message; the coordinator reads only this)
 Under 600 words, English: entries done; **Proposals**: lemma (tla id) → Hebrew, the fixed strings you fixed (exact Hebrew); mistakes you see in composed entries or tables (label, now, better, why); gate bugs with the licence needed; places where you followed the edition; the doubtful places; the finds (Bible contacts and the text's own) with labels. Write the same, complete, to `<P>/proposals-<KEY>.md`.
+
+## 6. For the later translators
+- Translator 1 (EB1–EB3) fixed the frames and some 230 lemmas: read `<C>/renderings.md` §19.6 and `<P>/proposals-EB1.md`, `-EB2.md`, `-EB3.md` whole before your first line; they bind you. Read his running entries of the keys nearest yours in kind (EB3 188–207 for the cases, EB1 1–3 and EB2 131 for the incantations).
+- His one slip in the working order: for some recipes he opened the modern file before his own Hebrew was saved. Save first.
