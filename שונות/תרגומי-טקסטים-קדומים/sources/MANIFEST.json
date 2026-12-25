@@ -26855,6 +26855,19 @@
    }
   },
   {
+   "id": "Burchardt-1909--Altkanaanaeische-Fremdworte/burchardt-1909.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/diealtkanaanis0102burcuoft/diealtkanaanis0102burcuoft.pdf",
+   "note": "PD; the dictionary of Canaanite loanwords in Egyptian (Round 13 run 5)",
+   "files": {
+    "Burchardt-1909--Altkanaanaeische-Fremdworte/burchardt-1909.pdf": [
+     15745234,
+     "584ac2a06667aac416adee2935de2831a20d615163020bad869f30ef4ba000e2"
+    ]
+   }
+  },
+  {
    "id": "DPD/dpd_headwords_part_001.tsv",
    "kind": "url",
    "tier": "work",

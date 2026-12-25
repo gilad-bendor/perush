@@ -29,7 +29,9 @@ UNITS = [('MK', '2-בריאה-במצרים'), ('PT571', '2-בריאה-במצרי
     *[(f'BR{i}', '20-פפירוס-ברמנר-רינד') for i in range(1, 8)], ('PI', '21-אסטלת-הניצחון-של-פיי'),
     ('HK', '22-מכתבי-חקא-נחט'), ('LD', '23-מכתבים-אל-המתים'),   # Round 11 run 3
     ('LO1', '24-שירי-האהבה'), ('LO2', '24-שירי-האהבה'), ('LO3', '24-שירי-האהבה'), ('HR1', '25-שירי-הנוגנים-בנבל'), ('HR2', '25-שירי-הנוגנים-בנבל'),
-    ('CB1', '26-פפירוס-צסטר-ביטי-4'), ('CB2', '26-פפירוס-צסטר-ביטי-4'), ('AT1', '27-הימנוני-האטון'), ('AT2', '27-הימנוני-האטון')]   # Round 12 run 4
+    ('CB1', '26-פפירוס-צסטר-ביטי-4'), ('CB2', '26-פפירוס-צסטר-ביטי-4'), ('AT1', '27-הימנוני-האטון'), ('AT2', '27-הימנוני-האטון'),   # Round 12 run 4
+    ('HS1', '28-מריבת-חורוס-וסת'), ('HS2', '28-מריבת-חורוס-וסת'), ('DP', '29-סיפורי-הממלכה-החדשה'), ('TF', '29-סיפורי-הממלכה-החדשה'), ('JP', '29-סיפורי-הממלכה-החדשה'),
+    ('WN1', '30-מסע-ון-אמון'), ('WN2', '30-מסע-ון-אמון'), ('KD1', '31-קרב-קדש'), ('KD2', '31-קרב-קדש'), ('KB', '31-קרב-קדש'), ('HO1', '32-מכתבו-של-חורי'), ('HO2', '32-מכתבו-של-חורי')]   # Round 13 run 5
 PROJECTS = [(k, os.path.join(A, p), [f'annotated-{k}.rtl.md']) for k, p in UNITS
             if os.path.exists(os.path.join(A, p, f'annotated-{k}.rtl.md'))]
 OUT = os.path.join(A, 'parallels-index.md')
@@ -46,9 +48,9 @@ SECTIONS = [("Genesis", ['בראשית']), ("Exodus", ['שמות']), ("Leviticus
             ("Psalms", ['תהלים']),
             ("Wisdom and the Writings", ['משלי', 'איוב', 'קהלת', 'שיר השירים', 'רות', 'איכה', 'אסתר', 'דניאל', 'עזרא', 'נחמיה',
                                          'דברי הימים א', 'דברי הימים ב'])]
-BOOKRX = '|'.join(b.replace(' ', '[ \\-]') for b in sorted(BOOKS, key=len, reverse=True))
+BOOKRX = '|'.join(b.replace(' ', '[ \\-]') for b in sorted(BOOKS, key=len, reverse=True)) + '|תהילים|יהושוע'   # both spellings are written
 refre = re.compile(r'(%s)[\s\-]+([א-ת]{1,3}):([א-ת]{1,3})' % BOOKRX)
-TAG = re.compile(r'\[(cognate|equivalent|divergence|absent)\]')
+TAG = re.compile(r'\[(cognate|equivalent|divergence|absent)(?:: loanword)?\]')
 PAIR = re.compile(r'`([^`]*[֑-ׇ][^`]*)`\s*\(((?:%s)[\s\-]+[א-ת]{1,3}:[א-ת]{1,3}[^)]*)\)' % BOOKRX)
 NIQ = re.compile('[֑-ֽֿ-ׇ]')
 
@@ -61,6 +63,7 @@ def refs(cell):
     out = []
     for m in refre.finditer(re.sub(r'`[^`]*`', '', cell)):
         b = re.sub(r'\s+', ' ', m.group(1).replace('-', ' '))
+        b = {'תהילים': 'תהלים', 'יהושוע': 'יהושע'}.get(b, b)
         if b in BOOKS:
             out.append((b, gem(m.group(2)), gem(m.group(3)), m.group(2), m.group(3)))
     return out
