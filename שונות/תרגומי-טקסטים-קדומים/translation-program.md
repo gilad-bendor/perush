@@ -128,7 +128,7 @@ hosts (`domains.txt`).
 
 | Run | Content (whole texts) | Corpus / folder | Base text | Size | New language | Completes | May run beside (range B) | Candidates |
 |---|---|---|---|---|---|---|---|---|
-| 1 (EG7) | Papyrus Ebers whole (the remedies, the incantations, the treatise on the heart and its vessels) | `חכמה-ובריאה-במצרים/` (or a new corpus of medicine) | AED-TEI | 2,340 lines (25,733 words) |  |  | 2, 3, 4, 5, 6 | egypt-22 |
+| 1 (EG7) | Papyrus Ebers whole (the remedies, the incantations, the treatise on the heart and its vessels) – **done (first draft), 2026-12-25**: project 33, 3,413 entries (a sentence each); report `reports/round-14/run-1.md` | `חכמה-ובריאה-במצרים/` | AED-TEI | 2,340 lines (25,733 words) |  |  | 2, 3, 4, 5, 6 | egypt-22 |
 | 2 (NO1) | The Poetic Edda, the mythological poems whole (Völuspá, Hávamál, Vafþrúðnismál, Grímnismál, Hymiskviða, Þrymskviða, Lokasenna, Skírnismál …) | a new corpus of the Edda; the fifth-day dossier's HY excerpt kept identical by script | Bugge 1867 (PD) | 744 stanzas (≈ 2,530 long lines) | Old Norse | the fifth-day dossier's HY excerpt | 1, 3, 4, 5, 6 | europe-north-01 |
 | 3 (HI5) | Oaths and duties: the Military Oaths, the royal instructions (the border governor, the bodyguard, the mayor of Ḫattuša …) | `חוקים-ובריתות/` | HPM; TLHdig | ≈ 1,190 lines |  |  | 1, 2, 4, 5, 6 | anatolia-12, anatolia-13 |
 | 4 (SU7) | Sumerian myths II: Inana and Šu-kale-tuda, Nanna-Suen's Journey to Nibru, the Marriage of Martu, the Heron and the Turtle and the Home of the Fish | the Sumerian myths corpus of SU3 | ETCSL | 1,087 lines |  |  | 1, 2, 3, 5, 6 | sumer-20, sumer-21, sumer-24, sumer-23 |

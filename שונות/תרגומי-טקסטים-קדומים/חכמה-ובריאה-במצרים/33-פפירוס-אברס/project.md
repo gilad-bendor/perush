@@ -16,7 +16,7 @@ The whole papyrus: Eb 1–877 (with 272bis; label `272b`), six margin glosses *n
 | EB9 | 705–782 | 280 | 43 | skin, teeth, nose, ears |
 | EB10 | 783–853 | 250 | 59 | women, breasts, newborns; the house |
 | EB11 | 854–856 | 134 | 123 | the heart and its vessels |
-| EB12 | 857–877, K | 200 | 160 | swellings and tumours; the calendar |
+| EB12 | 857–877, K | 200 | 160 | swellings and growths; the calendar |
 
 ## Base text
 AED-TEI (the TLA's records by Lutz Popko, 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Ebers--pLeipzig/`. Rank 3 and 4: the current online edition of the Saxon Academy (SAE), German translation and commentary by Popko, English by Andrea Sinclair (CC BY-SA 4.0): `../../sources/SAE--Science-in-Ancient-Egypt/`. No other translation or commentary was on disk, and none is quoted at first hand.
@@ -24,7 +24,7 @@ A script compared the TLA's ingredient lists with SAE's, recipe by recipe: no se
 
 ## How it is built
 - **The unit is the sentence of a recipe** (`<Eb>.<k>`), not the papyrus line: 1,781 of the 4,152 sentences are copies of 186 strings, and the papyrus's line breaks cut them anywhere. `‹column,line›` in the source line keeps the papyrus's lines. (A deviation from guidelines §6.1, with its reason: `../renderings.md` §19.1.)
-- **Two thirds are composed** (2,624 entries, bullet `- **מן הטבלה.**`): titles and instructions from `tables/strings.tsv` (1,074 strings), drug lists from `tables/drugs.tsv` (997 phrases), single exceptions with their reason in `tables/exceptions.tsv`; `base.tsv` cuts the text, `sections.tsv` has the headings. **To change a composed line change the table**, then `python3 -I -B ../ebers_tables.py check` and `refill`; `egypt_tools.py verify EB…` recomputes every composed line.
+- **Three quarters are composed** (2,624 of the 3,413 entries, bullet `- **מן הטבלה.**`): titles and instructions from `tables/strings.tsv` (1,074 strings), drug lists from `tables/drugs.tsv` (997 phrases), single exceptions with their reason in `tables/exceptions.tsv`; `base.tsv` cuts the text, `sections.tsv` has the headings. **To change a composed line change the table**, then `python3 -I -B ../ebers_tables.py check` and `refill`; `egypt_tools.py verify EB…` recomputes every composed line.
 - **`tables/names.tsv`: the glossary** of all 559 drug nouns: lemma id, Egyptian, our Hebrew, kind (`name` / `compound` / `transcribed`), the edition's proposal, the doubt.
 - **The rule for names, key terms, frames, gates, rulings:** `../renderings.md` §19.
 
@@ -35,18 +35,18 @@ A script compared the TLA's ingredient lists with SAE's, recipe by recipe: no se
 4. Measures after the edition: `rʾ-8` = 1/8 of a dja; a bare 1/16, 1/32, 1/64 a fraction of the oipe, printed `(איפה)`.
 5. The definitions of 855: a noun `אשר ל"X": Y הוא.`, a clause `אשר ל"X": זהו ש…`.
 6. In 499–500 the papyrus does not name the speakers; the division is the edition's.
-7. The introductions say that these are historical remedies and not advice.
+7. The head of the book says that this is a record of ancient medicine and not advice (`translation--head.rtl.md`; the introductions of the keys do not repeat it).
 
 ## Key findings
 1. **The heart speaks.** Wherever the physician lays his fingers "it is the heart that he examines", because its vessels go to every limb and it "speaks" in them (855.4–855.6); "the heart is slack" is explained as its not speaking (855.47).
-2. **A book that explains books.** 855.20–855.101 quotes the words of cases and glosses them; five times 855 sets `נוסח אחר` beside the first reading without choosing (855.12, .18, .23, .31, .61).
-3. **Two lists of the vessels do not agree** (855.7–855.46; 856.2–856.27); the breath of life in the right ear and of death in the left stands in both.
-4. **The verdict is a fixed sentence:** "I will treat it", "I will fight it", "do nothing against it"; and in 205 it is turned round in the same words (`אל תיגש אליו!` … `גש אליו!`).
-5. **Magic and drug in one hand:** "strong is the magic because of the drug, and the reverse" (3.4); incantations are said over a drug or a sore place (131, 356, 360, 385, 499, 763, 811), and one stands where no hand may be laid (873).
-6. **The healer threatens the gods** (131): no cult until the sickness is gone.
-7. **The dialogue about the burning child** (499–500): "there is no water there"; the mother answers that the flood is in her body, and the drug is a mother's milk ↔ Gen 21:15.
-8. **The cold is addressed as a person** (763), with a father, deeds and an expulsion.
-9. **A chapter on one plant** (251), "as found in writings of old", for the good of mankind; and a herb described so that it can be found (294).
+2. **A book that explains books.** 855.20–855.101 quotes words, probably from other cases, and explains them; five times 855 sets `נוסח אחר` beside the first reading without choosing (855.12, .18, .23, .31, .61).
+3. **Two lists of the vessels do not agree** (855.7–855.46; 856.2–856.27); the breath of life in the right ear and of death in the left stands in both (855 adds a variant: the shoulders).
+4. **The verdict is a fixed sentence** in most of the cases of 857–877: "a pain that I will treat", "a pain that I will fight", "do nothing against it"; and in 205 the command is turned round in the same words (`אל תיגש אליו!` … `גש אליו!`).
+5. **Magic and drug in one hand:** "strong is the magic because of the drug, and the reverse" (3.4); incantations are said over a drug or a sore place (131, 356, 360, 385, 499, 763, 776, 811), and one stands where no hand may be laid (873).
+6. **An incantation with a threat** (131.8): no cult will be performed in Abydos until the working of god, goddess, *wḫd.w* and the dead is removed from the body.
+7. **The dialogue about the burning child** (499–500): "there is no water there"; in 499 the mother answers that the flood is between her thighs, in 500 it is she who says "I am not there"; the first thing the words are said over is the milk of a woman who has borne a boy. Compared, as a divergence, with Gen 21:15.
+8. **The cold is addressed as a person** (763): "son of a cold", its deeds, and "go out to the ground!".
+9. **A chapter on one plant** (251), "as found in writings of old", for the good of mankind; and a herb described by its look: how it grows, its flower, its leaves (294).
 10. **The papyrus's own judgement:** "do it, and you will see!", "a true remedy", "I have seen it", and "good" in the margin.
 
 ## Reviews

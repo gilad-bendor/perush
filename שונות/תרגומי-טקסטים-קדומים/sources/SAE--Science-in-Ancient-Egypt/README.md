@@ -11,5 +11,5 @@
   `ebers-by-recipe.md` (both translations by Eb number, cut by script; recipes that the edition counts as one: 778+779, 780+781,
   786+787; 854/855 are one stretch).
 - **Numbering:** the Eb numbers of the literature (Wreszinski 1913), with sub-letters in the long cases.
-- **Use:** rank 3 (the current German translation, by the author of the TLA's record of the text) and rank 4 (the only complete
+- **Use:** rank 3 (the current German translation, by the author of the TLA's record of the text) and rank 4 (a full
   current commentary). The transliteration is not on the page: the base is `../AED-TEI/Ebers--pLeipzig/` (the TLA, 2018).

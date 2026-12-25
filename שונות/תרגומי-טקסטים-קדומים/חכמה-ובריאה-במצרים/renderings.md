@@ -479,6 +479,14 @@ parallels table.
 | KD1 S1,1 | ok | `חַתִּי` |
 | HO2 19.8 | ok | `מרכבתך מונחת על כתפך` |
 | HS2 12,3 | err | `משפט חוֹרוּס` |
+| EB1 21.1 | err | `לטיפול בריאות` |
+| EB1 21.1 | ok | `לטיפול ברֵיאוֹת` |
+| EB3 189.1 | err | `ידך על פי־לבו` |
+| EB3 189.1 | ok | `ידך על גבי פי־לבו` |
+| EB10 811.2 | err | `השד הוא אשר סבלה` |
+| EB12 865.2 | err | `יוצאים מי בטנו` |
+| EB12 857.2 | err | `אבחנה של סרטן` |
+| EB1 66.1 | err | `נהיה מידי תולעת` |
 
 ## 10. Changes and proposals merged (by run and translator)
 
@@ -1813,7 +1821,7 @@ The gates of the tales (§11.4) and of the Instructions (§14.4) apply to every 
    **Kept, by sense:** ꜥq,w (41470) `פת` given to eat / `לחם` as provisions; wꜥwꜥ (44420) `קטל ב־`, shared with Merikare's sqr; jmw (25990) `ספינה` / `כלי־שיט` where bꜣ~jrʾ `ספינה` stands beside it. **The independent reading** of the 59 lines changed after the reviews: HS2 14,7 `הַצָּד` vocalized (bare: "the side"); KD1 O5 `אינו מכיר ארץ כלשהי` (`כל ארץ` was heard "does not know every land").
 
 ## 19. Papyrus Ebers, whole (Round 14 run 1, 2026-12-25; fixed by the coordinator before the first line)
-Project 33, `33-פפירוס-אברס/`. Everything in this corpus's earlier sections binds it, unless a row here says otherwise. The composed Hebrew (two thirds
+Project 33, `33-פפירוס-אברס/`. Everything in this corpus's earlier sections binds it, unless a row here says otherwise. The composed Hebrew (three quarters
 of the entries) stands in the tables of `33-…/tables/`; `ebers_tables.py` fills it, `verify` recomputes it. **To change a fixed string, change the table, never a line.**
 
 ### 19.1 The text, the keys, the labels
@@ -1898,3 +1906,5 @@ Never in an Ebers line, a heading, an intro (a note may name them to compare): L
 9. **The last reading of the Hebrew, reader 1 (EB1–EB5 and the tables they share with EB6–EB12; merged 2026-12-25; every row: `33-…/review-last-reading-1.md`).** *srf.t* `התחממות` ("bad cosiness"); `הונעם` is no longer used: `עד שינעם לו מיד`, `שינעם ל…` in titles; *sḫpr / ḫpr* "come to be" `להיווצר` in titles; *šs-mꜣꜥ* `בָּדוּק באמת`; *jm,j n* `תוכו של`; *ꜥqꜣ* (of urine) `תיקון`; *ḥdb.w* `עיכובים`; *sp, spp* "rest" `שארית`; *wr-mꜣ.w* `גדול־הרואים` (WE, NU7); *ꜥꜣm.w* `עַאמוּ` (SI, MR); "bandage X on it" `לחבוש את X מעל זה`.
    **Ruling (the coordinator):** 369.2 *šn.t=s* `לאחר *שכאבה* (העין)`, after the current edition: there is no spell in the recipe.
    **Always vocalized, too:** `רֵיאוֹת` with a prefix (`ברֵיאוֹת`: "health"), `מֵי` before a noun ("who"), `מֵימִי`, `הוּתַּר`, `חֳלִי` before a noun, `אוֹכֵל־הדם`, `יָדִי`, `הֲרָמוֹת`.
+10. **The last reading of the Hebrew, reader 2 (EB6–EB12; merged 2026-12-25; `33-…/review-last-reading-2.md`).** *sš* (144320) "spread" `התפשט` (205.8 `התפרש`); *ḫm* `יבש כאבק`; *ḏꜥr* `נחקר`; *šmꜣ* of the ear `*משונה*`; *nwd.w-šps.w* `מרקחת נכבדה`; *swꜣḏ* `לרענן`, *sꜥnḫ* `להחיות` (as verbs, in titles); *sḫpr* `יצר`; *jrr.t r=s* `הנעשה נגד זאת`; *ẖr* + a thing `בשל`; *mw.t-rmṯ* `שליה` (the edition leaves "or womb" open: a footnote at 789.1).
+   **Always vocalized, too:** `כְּעוֹר`, `כְּשַׁד`, `הַגָּדָה` (*wḏb*), `כָּבֵד` (the liver), `הָאוֹכֵל`, `בְּיָדִי`, `הֱיֵה`, `עוֹקֵץ`. **All the misheard words of the reviews are traps in `egypt_tools.py`** (TRAPS, scope EBERS); on their first run they found three more places that every reader had passed (198.2, 422.2, 855.88).
