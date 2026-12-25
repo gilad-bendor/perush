@@ -40,7 +40,8 @@ NODES = {
 # Songs. One line per composite line: references separated by `;`, a reference = SIGLUM label[+label] (`+` = the line is
 # written on two or more lines there). A reference in parentheses gives only the words that match (the line is quoted there
 # inside something else). A line `=text | references` gives the text itself, where two tablets keep the two halves of a line
-# (KIN 12, 13; HAR 7) or the rule's word match went wrong (EQU 1); `check` holds it to the same rule.
+# (KIN 12, 13; HAR 7) or where the word match went wrong, as the translator and the reviewer found
+# against the witnesses (EQU 1, KIN 14, SIN 10, TOW 7, BOA 13, BEA 9, HAR 3, WAL 6, PUR 5, GAR 5, DOV 1); `check` holds it to the same rule.
 SPEC = {
     'KIN': ('טקס הקינה', """
 B1 1; RT5 i1; A1 i1+i2; (RT5 i2)
@@ -56,7 +57,7 @@ B1 10; RT5 i10; A1 i19+i20; A11 i'7'; A6 i'4'; B17 i1'
 B1 11; RT5 i11; A1 i21+i22; A11 i'8'; A6 i'5'; B17 i2'
 =ku-um […] ep-ši bītu(é) a-na mu-ti-ki | B17 i3'; RT5 i12; A1 i23+i24; A6 i'6'; B1 12
 =a-šib-tu₄ […] sap-pa […] ma-li-ma ku luṭ-ṭú | A6 i'7'; B17 i4'; A1 i25+i26
-B17 i5'; A6 i'8'; RT5 i14; A1 i27+i28; (B1 le1)
+=e-muq-ti bīta(é?) ep?-ši? […] ú-da-ba-ab ṭe-ma-ni-ti-ia ú-šad-ba-ab-ki | B17 i5'; A6 i'8'; RT5 i14; A1 i27+i28; (B1 le1)
 B17 i6'; A6 i'9'; RT5 i15; A1 i29+i30; B1 r1
 B17 i7'; A6 i'10'; RT5 i16; A1 i31+i32; B1 r2; A16 i1'"""),
     'ZAB': ('שתי עיניי זאבות', """
@@ -113,7 +114,7 @@ A13 i'6'; RT5 ii38
 A13 i'7'; RT5 ii39
 A13 i'8'; RT5 ii33; A9 2'; (RT2 r.iii8)
 A13 i'9'; RT5 ii34; A9 3'
-A13 i'10'; RT5 ii35; A9 4'"""),
+=ki-i la kur-ri šá {lú}aškāpi(ašgab{meš}) ki-i la ri-is-ni šá {lú}ašlāki(azlag!{meš}) | A13 i'10'; RT5 ii35; A9 4'"""),
     'DOG': ('כלב ועורב', """
 A13 i'11'; RT5 ii28+ii29; A9 5'; A15 ii1; RT2 r.iii7
 A15 ii2; A9 6'; RT5 ii30; (A13 i'12')
@@ -143,7 +144,7 @@ A4 i'4'
 A4 i'5'; RT3 i7'
 A4 i'6'; (RT3 i7')
 A4 i'7'; RT3 i8'
-A4 i'8'; RT3 i9'
+=a-li ke-e-ma ina ka-ri-šú a-gil-li | A4 i'8'; RT3 i9'
 A4 i'9'; (RT3 i9')
 A4 i'10'; RT3 i10'
 A4 i'11'; RT3 i11'; RT8 r.iv2'
@@ -170,7 +171,7 @@ RT5 r.ii13'; A1 r.i'8'; B13 le1; A16 r.i'11'
 RT5 r.ii14'; A1 r.i'9'+r.i'10'; B13 r1'; A16 r.i'12'+r.i'13'
 RT5 r.ii15'; A1 r.i'11'+r.i'12'; B13 r2'; A16 r.i'14'+r.i'15'
 RT5 r.ii16'; A1 r.i'13'+r.i'14'; B13 r3'
-RT5 r.ii17'; A1 r.i'15'+r.i'16'; B13 r4'
+=bāb(ká) a-ram-mu/i-ia ma-lu u sa-par ṭa-bu-tú illaku(du-ku) šá na-pi-šú | RT5 r.ii17'; A1 r.i'15'+r.i'16'; B13 r4'
 RT5 r.ii18'; A1 r.i'17'+r.i'18'; B13 r5'
 RT5 r.ii19'; A1 r.i'19'+r.i'20'; B13 r6'
 RT5 r.ii20'; A1 r.i'21'; B13 r7'"""),
@@ -196,12 +197,12 @@ RT6 r.ii16'; RT5 r.i6'; B6 i10; B14 ii'2'; RT8 r.iii6'
 RT6 r.ii17'; (RT5 r.i6')
 RT6 r.ii18'+r.ii19'; RT5 r.i7'; B6 i11; B14 ii'4'; RT8 r.iii7'
 RT6 r.ii20'; B6 i12
-RT5 r.i8'
+=ana [ḫur?-ri?] ḫulmiṭṭu(muš.ḫul?) ubānu(šu.si) 3-šú | RT5 r.i8'
 RT8 r.iii10'"""),
     'HAR': ('בימי הקציר', """
 B5 i'12'; B4 2'
 B5 i'13'; B4 3'; A5 i'3'+i'4'
-B5 i'14'; B4 4'; A5 i'1'+i'2'; B9 r.i'3'
+=ultu(ta!) sa-ár-ri-i te-ba-ku e-ru-ú-a ul-tu maš-ka-ni ṣu-la-ka | B5 i'14'; B4 4'; A5 i'1'+i'2'; B9 r.i'3'
 B5 i'15'; B4 5'; B9 r.i'4'
 B5 i'16'; B4 6'; A5 i'5'+i'6'; B9 r.i'5'
 B5 i'17'; B4 7'; A5 i'7'+i'8'; B9 r.i'6'
@@ -212,7 +213,7 @@ B9 r.i'9'; A5 i'13'+i'14'; A14 2'; B5 i'20'
 A5 i'15'+i'16'; B9 r.i'10'; A14 3'; B5 i'21'
 B9 r.i'11'; A14 4'
 B9 r.i'12'; A14 5'
-B9 r.i'13'; A14 6'; A5 i'19'
+=al-kam-ma {d}bēl(en) ba-na-tu-ú-a ma/ba […] | B9 r.i'13'; A14 6'; A5 i'19'
 B9 r.i'14'; A14 7'
 B9 r.i'15'; A14 8'; B10 iii'1'
 B9 r.i'16'; A14 9'; B10 iii'2'
@@ -256,7 +257,7 @@ RT6 ii2
 RT6 ii3; (RT1 r1')
 RT6 ii4
 RT6 ii5
-RT6 ii6
+=ana išippi(išib) iz-zu-zu si-par-ru?-a | RT6 ii6
 RT6 ii7; (A5 i'25')"""),
     'SHE': ('רועה להם', """
 RT6 ii8; A14 r2'
@@ -295,11 +296,11 @@ B18 ii'4'; A2 ii'4'; B12 4; RT2 ii26; RT4 r.iii13'+r.iii14'; B10 ii'2'
 B10 ii'3'; B18 ii'5'; A2 ii'5'; RT2 ii29; RT3 r.iv1'
 B10 ii'4'; B18 ii'6'; A2 ii'7'; A3 ii'2'+ii'3'; RT2 ii30; RT3 r.iv2'
 B10 ii'5'; (RT2 ii32); (RT3 r.iv4'); (A7 iii4'); (B12 r1')
-B12 r2'; (RT2 ii32)
+=ul-li-il-ki […] | B12 r2'; (RT2 ii32)
 B10 ii'7'; (A7 iii6')
 B10 ii'8'; (A7 iii7')"""),
     'DOV': ('היכן שיוני הבר', """
-B18 ii'7'; A3 ii'4'+ii'5'; A2 ii'8'+ii'9'
+=šu-ri-da-a i-da-a šu-rid-[…] šá {d}bēl(en) bābili(ká.dingir.ra{ki}) […] | B18 ii'7'; A3 ii'4'+ii'5'; A2 ii'8'+ii'9'
 A3 ii'6'; B18 ii'8'; A2 ii'10'
 A3 ii'7'; (B18 ii'8'); (A2 ii'10')
 A3 ii'8'; B18 ii'9'; A2 ii'11'
@@ -360,6 +361,7 @@ RITUAL_FILL = {
     'iii12': "RT4 r.iv6'+r.iv7'+r.iv8'+r.iv9'", 'iii13': "RT4 r.iv10'+r.iv11'+r.iv12'", 'iii14': "RT4 r.iv13'+r.iv14'",
     'iii15': "RT4 r.iv15'+r.iv16'", 'iii18': "RT3 r.iii8'; RT4 r.iii8'", 'iii24': "RT5 r.iii5'", 'iii25': "RT5 r.iii6'",
 }
+RITUAL_TEXT = {'r.iv36': '[…] x.àm šumū(mu.šid.bi) qí-na-a-a-tú 2 […] 152?.àm šumū(mu.šid.bi)'}   # set by hand
 RITUAL2 = [f"RT3 ii{n}'" for n in range(5, 14)]      # the third day(?) on RT3, not on RT2
 
 # ---------------------------------------------------------------- the pages
@@ -539,7 +541,7 @@ def kept_words(toks):
 def compose(refs, lead, given=None):
     """(text, the reference it follows, [(word, kept?, siglum)]) of one composite line."""
     if given:
-        return given, refs[0], [(w, w != '…', None) for w, _ in tokens('_' + given + '_')]
+        return given, refs[0], [(w, w != '…' and k >= 0.5, None) for w, k in tokens('_' + given + '_')]
     full = [r for r in refs if not r.startswith('(')]
     best = max(full, key=lambda r: kept_words(ref_tokens(r)))
     mine = [r for r in full if r.split(' ')[0] == lead]
@@ -604,7 +606,7 @@ def ritual():
         if re.fullmatch(r"r\.iv([1-9]|[12]\d|3[0-4])", lab):       # col. iv 1–34: 11 of 34 lines keep two words or more
             continue
         refs = [f'RT2 {lab}'] + [r.strip() for r in RITUAL_FILL.get(lab.replace('r.', ''), '').split(';') if r.strip()]
-        t, base, words = compose(refs, 'RT2')
+        t, base, words = compose(refs, 'RT2', RITUAL_TEXT.get(lab))
         if sum(k is True for _, k, _ in words) >= 2:
             out.append((f'RIT.{lab.replace("r.", "")}', t, base, words, refs))
     return out + [(f'RIU.{i}', *compose([r], 'RT3'), [r]) for i, r in enumerate(RITUAL2, 1)]
@@ -655,17 +657,24 @@ def cmd_unused():
     print(f'{len(used)} manuscript lines used of {tot}')
 
 
+def bare(t):
+    """A line without the marks of doubt and erasure, its restored stretches cut out."""
+    return re.sub('-+', '-', re.sub(r'\(ras\.\)|[?!{}x_⌈⌉⸢⸣ ]', '', re.sub(r'\[[^\]]*\]', '…', t)))
+
+
 def cmd_check():
     bad = 0
     for lab, t, base, words, refs in all_lines():
         pool = [v for r in refs for v, q in ref_tokens(r) if abs(q) >= 0.5]
         for w, ok, _ in words:
-            if ok and w not in pool:
+            raw = '…'.join(bare(ms(parts(r)[0])[0][x]) for r in refs for x in parts(r)[1])
+            if ok and w not in pool and bare(w) not in raw:
                 print(f'{lab}: `{w}` is preserved on no named tablet')
                 bad += 1
             if not ok and w != '…' and any(alike(w, v) for v in pool):
                 print(f'{lab}: note: `[{w}]` looks like a preserved word')
     assert tokens('_[ab-ba] c[d-e]f_ x x')[0] == ('ab-ba', 0.0) and tokens('_[ab-ba] c[d]ef_ x x')[1][1] > 0.5
+    assert bare('[a] si-par-{x{(ras.)}}-⌈ru?⌉-a') == '…si-par-ru-a'
     assert alike('e-muq-ti', 'e-muq-tu₄') and not alike('kalbu', 'bābu')
     print(f'check: {bad} problem(s)')
     return bad
