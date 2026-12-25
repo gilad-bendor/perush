@@ -1865,9 +1865,9 @@ of the entries) stands in the tables of `33-…/tables/`; `ebers_tables.py` fill
 - **Tables:** titles and instructions `strings.tsv`, drugs `drugs.tsv`. Frames: *k.t* `עוד אחת:` (never `אחרת`), *k.t n.t X* `עוד אחת, ל…:`, *ḥꜣ.t-ꜥ-m* `ראשית`, *šs-mꜣꜥ* `בדוק באמת.`, *jri̯ m jḫ.t wꜥ.t* `לעשות לדבר אחד.`, *wt ḥr=s* `לחבוש מעל זה.`, *… jn s* `האיש ישתה / יאכל.`; the instructions are Hebrew infinitives, because the Egyptian forms are impersonal passives ("be it ground").
 - **Measures:** `1/8` (*rʾ-8*) is a part of a *dja*; a bare fraction of the papyrus (1/16, 1/32, 1/64) is a part of the oipe and gets `(איפה)`; *ḥsb* `רבע`, *gs* `חצי`; a bare number counts parts or portions.
 - **The cases** (188–207, 857–877; drafts, the translator fixes them at the first copy, then letter for letter):
-  *jr ḫꜣi̯=k s ḥr mn X* `אם תבדוק איש הסובל מ־X`; *… ẖr šnꜥ …* `אם תבדוק איש אשר תחת חסימה …`; *jr wpi̯=k X* `אם תבחין ב־X`; *gmm=k* `ותמצא`; *ḏd.ḫr=k r=f / r=s* `תאמר עליו / עליה:`; *ḏd.jn=k r=s* `אז תאמר עליה:`;
+  *jr ḫꜣi̯=k s ḥr mn X* `אם תבדוק איש הסובל מ־X`; *… ẖr šnꜥ …* `אם תבדוק איש אשר תחת חסימה …`; *jr wpi̯=k X* `אם תבחין ב־X`; *gmm=k* `ותמצא`; *ḏd.ḫr=k r=f* `תאמר עליו:`, *r=s* `תאמר על כך:` (the feminine is neuter); *ḏd.jn=k r=s* `אז תאמר על כך:`;
   *jri̯.ḫr=k n=f* `תעשה לו`; *jri̯.jn=k* `אז תעשה`; *mḥr jri̯.y=j* `כאב אשר אעשה בו.`; *mḥr jri̯.y=j m ḏw-ꜥ* `כאב אשר אעשה בו בסכין.`; *mḥr ꜥḥꜣ=j ḥnꜥ* `כאב אשר אֵלָחֵם בו.`; *jri̯ mꜣꜣ=k* `עשה, ותחזה!`; *jw ḏd=tw r=f* `אומרים עליו:`.
-- **Incantations:** *ḏd-mdw ḥr X* `דברים לאמר על X`; *ḏd-mdw sp 4* `דברים לאמר ארבע פעמים`; *ḥmw.t-rʾ* `וכן הלאה`; *ṯs-pẖr* `וחוזר חלילה`; the list of attackers one string in its copies.
+- **Incantations:** *ḏd-mdw ḥr X* `דברים לאמר על X`; *ḏd-mdw sp 4* `דברים לאמר ארבע פעמים`; *ḥmw.t-rʾ* `וכן הלאה`; *ṯs-pẖr* `ולהפך`; the list of attackers one string in its copies.
 - **The treatise:** *jw mt.w N n/m X* `N גידים ל־X / ב־X`; *jr X … Y pw* `אשר ל־"X …": …`; *ky-ḏd* `נוסח אחר:`.
 
 ### 19.5 Reserved and gated (added; `EBERS` in `egypt_tools.py`)
@@ -1876,3 +1876,6 @@ Never in an Ebers line, a heading, an intro (a note may name them to compare): L
 **Licensed:** `איפה` for the bare fractions; `פי־הטבעת`; `נתר` *ntr*; `חתם` in `אבן־חֶתֶם`; `טבעת` never elsewhere.
 
 ### 19.6 Proposals merged (filled by the coordinator after each translator)
+1. **EB1–EB3 (translator 1, merged 2026-12-25; the full lists: `33-…/proposals-EB1.md` … `EB3.md`, binding).** The case frames of EB3 hold for EB12 letter for letter (`אם תבדוק איש הסובל מ־X,`; `ותמצא`; `תאמר על כך:`; `X הוא.`; `מרשמים עזים`; `אשר טרם התקשר(ה)`; `גש אליו!` / `אל תנטוש אותו!`).
+   *ṯs-pẖr* `ולהפך`; *bjn* `רע` beside *ḏw* `מזיק` (*ḏw* alone `רע`); *sfḫ* (133780) `שחרר`, *wḥꜥ* (48760) `התיר`; *ꜣḫ* (253) `כוח מועיל`; the attackers' list one string; the margin gloss *nfr* `טוב.`; *ḫsd* (121080) `חָסָד` (`חֶסֶד` reads "grace"); *tꜣ* (854574) `חַם`; Eb 102 = Eb 296.
+   **Rulings (the coordinator):** *spḫꜣ* (of the belly, of the body) `לניקוי` (`שחרר` is *sfḫ*'s, `פתח` *pḫꜣ*'s): in the tables; the `טבעת` and `חם` gates licensed for *pḥ.t*, *tꜣ*.
