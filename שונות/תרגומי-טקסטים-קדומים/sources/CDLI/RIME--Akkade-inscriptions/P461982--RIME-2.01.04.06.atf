@@ -1,0 +1,938 @@
+&P461982 = RIME 2.01.04.06 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}en-lil2 
+#tr.en: Enlil 
+2. il-su 
+#tr.en: is his (personal) god, 
+3. il3-a-ba4 
+#tr.en: (and) Ilaba, 
+4. _kalag_ i3-li 
+#tr.en: the mighty one of the gods, 
+5. il-la-at-su2 
+#tr.en: is his clan (god). 
+6. na-ra-am-{d}suen 
+#tr.en: Narām-Sîn 
+7. da-num2 
+#tr.en: the mighty, 
+8. _lugal_ 
+#tr.en: king 
+9. ki-ib-ra-tim 
+#tr.en: of the world quarters 
+10. ar-ba-im 
+#tr.en: the four, 
+$ n lines broken 
+11'. ip-hur-kiszx(|KISZxKAR2|) 
+#tr.en: Ipḫur-Kiš 
+12'. sar-rux(URU18)-sum2 
+#tr.en: to kingship 
+13'. i-si11-u3 
+#tr.en: they elevated, 
+14'. u3 
+#tr.en: and 
+15'. in unu{ki} 
+#tr.en: in Uruk 
+16'. amar-giri16 
+#tr.en: Amar-Giri 
+17'. sar-rux(URU18)-sum2-ma 
+#tr.en: to kingship 
+18'. i-si11-u3 
+#tr.en: they elevated. 
+19'. ip-hur-kisz 
+#tr.en: Ipḫur-Kiš, 
+20'. _lugal_ 
+#tr.en: king 
+21'. kisz{ki} 
+#tr.en: of Kiš, 
+22'. u-s,a-bi-am3-ma 
+#tr.en: went out to war, and 
+23'. 1(asz) kisz{ki} 
+#tr.en: and (the cities of) Kiš, 
+24'. 1(asz) gu2-du8-a{ki} 
+#tr.en: Kutha, 
+25'. 1(asz) |A.HA|{ki} 
+#tr.en: Tiwa, 
+26'. 1(asz) zimbirx(|AN.UD.KIB.NUN|){ki} 
+#tr.en: Sippar, 
+27'. 1(asz) ka-zal-lu{ki} 
+#tr.en: Kazallu, 
+28'. 1(asz) gir13-tab{ki} 
+#tr.en: Girtab, 
+29'. 1(asz) a-pi5-ak{ki} 
+#tr.en: Apiak, 
+30'. 1(asz) [...]{ki} 
+#tr.en: and ..., 
+31'. [...] 
+#tr.en: ... 
+32'. [...] 
+#tr.en: ... 
+33'. [...] 
+#tr.en: ... 
+34'. _sa-tu_-i3 
+#tr.en: (and) highlanders 
+35'. mar-tu{ki} 
+#tr.en: of Amurru. 
+36'. in ba-ri2-ti 
+#tr.en: In between 
+37'. |A.HA|{ki} 
+#tr.en: the cities of Tiwa 
+38'. u3 
+#tr.en: and 
+39'. urum8{ki} 
+#tr.en: Urum, 
+40'. in _agar4_-ri2 
+#tr.en: in the field 
+41'. {d}suen 
+#tr.en: of the god Sîn, 
+42'. is2-du2-ud-ma 
+#tr.en: he drew up (battle lines) and 
+43'. _REC169_ 
+#tr.en: battle 
+44'. u-qa2-e 
+#tr.en: he awaited. 
+45'. na-ra-am-{d}suen 
+#tr.en: Narām-Sîn 
+46'. da-num2 
+#tr.en: the mighty, 
+47'. _gurusz-gurusz_-su 
+#tr.en: his young men 
+48'. _e2_-ba-at 
+#tr.en: he ..., 
+49'. ma  
+#tr.en: and 
+50'. a-ka3-de3{ki} 
+#tr.en: Agade 
+51'. _szu-du8-a_-ma 
+#tr.en: he held onto, and 
+52'. a-na {d}utu 
+#tr.en: for Šamaš 
+53'. e3-di3-il3 
+#tr.en: he locked it up. 
+54'. {d}utu-su 
+#tr.en: (Saying:) O Šamaš, 
+55'. kisz{ki}-szi-um 
+#tr.en: the Kišite ... 
+$ n lines broken 
+56'. [...]-su-nu 
+#tr.en: Their ... 
+57'. u-sa2-ze2 
+#tr.en: he did ..., 
+58'. u3 
+#tr.en: and 
+59'. bi2-bi2-in-na-at-su-nu 
+#tr.en: their heads 
+60'. u-gal-li-ib 
+#tr.en: he shaved. 
+61'. e-NI 
+#tr.en: ... 
+62'. i-ta2-kir9 
+#tr.en: became hostile 
+63'. sa2-bi-a 
+#tr.en: ... 
+64'. in _agar4_-ri2 
+#tr.en: In the field 
+65'. {d}suen 
+#tr.en: of Sîn 
+66'. _REC159_ 
+#tr.en: in battle 
+67'. is2-ku8-na-ma 
+#tr.en: they engaged and 
+68'. i-ta2-ah-za-ma 
+#tr.en: grappled with each other. 
+69'. in _di-ku5_ 
+#tr.en: By the verdict 
+70'. {d}inanna 
+#tr.en: of Ištar 
+71'. an-nu-ni-tum 
+#tr.en: Annunītum, 
+72'. na-ra-am-{d}suen 
+#tr.en: Narām-Sîn 
+73'. da-num2 
+#tr.en: the mighty 
+74'. in _REC159_ 
+#tr.en: in battle 
+75'. in |A.HA|{ki} 
+#tr.en: in Tiwa 
+76'. kisz{ki}-szi-am 
+#tr.en: over the Kišite 
+77'. isz11-ar 
+#tr.en: was victorious. 
+78'. u3 
+#tr.en: Further, 
+79'. 1(asz) i3-li2-re2-s,i2 
+#tr.en: Ilī-rēşī, 
+80'. _szagina_ 
+#tr.en: the general; 
+81'. 1(asz) dingir-mu-da 
+#tr.en: Ilum-muda, 
+82'. 1(asz) i-bi2-{d}za-ba4-ba4 
+#tr.en: Ibbi-Zababa, 
+83'. 1(asz) im6-ta2-lik 
+#tr.en: Imtalik, 
+84'. 1(asz) puzur4-{d}asar 
+#tr.en: Puzur-Asar, 
+85'. _nu-banda3_-u3 
+#tr.en: captains 
+86'. kisz{ki} 
+#tr.en: of Kiš; 
+87'. u3 
+#tr.en: and 
+88'. 1(asz) puzur4-{d}nin-gal 
+#tr.en: Puzur-Ningal, 
+89'. _ensi2_ 
+#tr.en: governor 
+90'. |A.HA|{ki} 
+#tr.en: of Tiwa; 
+91'. {d}dingir-sipa 
+#tr.en: Ilum-rē'a 
+92'. _nu-banda3_-su 
+#tr.en: his captain; 
+93'. 1(asz) ku8-li2-zum 
+#tr.en: Kullizum, 
+94'. _nu-banda3_ 
+#tr.en: captain 
+95'. eresz2{ki} 
+#tr.en: of Ereš; 
+96'. 1(asz) e-dam-u 
+#tr.en: Edam'u. 
+97'. _nu-banda3_ 
+#tr.en: captain 
+98'. gu2-du8-a{ki} 
+#tr.en: of Kutha, 
+$ n lines broken 
+99'. 1(asz) dingir-dan 
+#tr.en: Ilum-dan, 
+100'. _ensi2_ 
+#tr.en: governor 
+101'. bar{ki} 
+#tr.en: of Borsippa; 
+102'. 1(asz) da-da 
+#tr.en: Dada, 
+103'. _ensi2_ 
+#tr.en: governor 
+104'. a-pi5-ak{ki} 
+#tr.en: of Apiak - 
+105'. _szu-nigin2_ 5(gesz2) _gurusz_ 
+#tr.en: in total 300 men, 
+106'. ra-bi2-a-ni 
+#tr.en: headmen, 
+107'. u3 
+#tr.en: and 
+108'. 8(gesz'u) 2(gesz2) 1(u@c) 2(asz) szagax(|LU2xESZ2|) 
+#tr.en: 4,932 captives 
+109'. in _REC159_ 
+#tr.en: in battle 
+110'. i-ik-mi 
+#tr.en: he captured. 
+111'. u3 
+#tr.en: Further, 
+112'. a-di-ma 
+#tr.en: up to 
+113'. kisz{ki} 
+#tr.en: Kiš 
+114'. ir3-da-su4-ma 
+#tr.en: he pursued him (Ipḫur-Kiš), 
+115'. u3 
+#tr.en: and 
+116'. al le-ti 
+#tr.en: right beside 
+117'. kisz{ki} 
+#tr.en: Kiš, 
+118'. _ka2_ 
+#tr.en: at the gate 
+119'. {d}nin-kar2 
+#tr.en: of the goddess Ninkarak 
+120'. _REC169_ 
+#tr.en: in battle  
+121'. isz11-ni-a-ma 
+#tr.en: once again 
+122'. is2-ku8-na-ma 
+#tr.en: the two of them engaged, and 
+123'. i-ta2-ah-za-ma 
+#tr.en: they grappled with each other, and 
+124'. in _di-ku5_ 
+#tr.en: by the verdict 
+125'. an-nu-ni-tum 
+#tr.en: of Annunītum 
+126'. u3 
+#tr.en: and 
+127'. an-nim 
+#tr.en: the Anum 
+128'. na-ra-am-{d}suen 
+#tr.en: Narām-Sîn, 
+129'. da-num2 
+#tr.en: the mighty, 
+130'. in _REC159_ 
+#tr.en: in battle 
+131'. in kis{ki} 
+#tr.en: at Kiš 
+132'. kisz{ki}-szi-am 
+#tr.en: over the Kišite 
+133'. isz11-ar 
+#tr.en: was victorious. 
+134'. u3 
+#tr.en: Further, 
+135'. 1(asz) puzur4-{d}nu-musz-da 
+#tr.en: Puzur-Numušda, 
+136'. _ensi2_ 
+#tr.en: governor 
+137'. ka-zal-lu{ki} 
+#tr.en: of Kazallu; 
+138'. 1(asz) da-num2 
+#tr.en: Dannum, 
+139'. _nu-banda3_ 
+#tr.en: captain 
+140'. bar{ki} 
+#tr.en: of Borsippa; 
+141'. 1(asz) pu-bala 
+#tr.en: Pu-palîm 
+142'. _nu-banda3_ 
+#tr.en: captain 
+143'. a-pi5-ak{ki} 
+#tr.en: of Apiak, 
+$ n lines broken 
+144'. 1(asz) i-di3-dingir 
+#tr.en: Iddi-ilum, 
+145'. _ensi2_ 
+#tr.en: governor 
+146'. gu2-du8-a{ki} 
+#tr.en: of Kutha, 
+147'. 1(asz) i3-li2-isz-ta2-kal2 
+#tr.en: Iliš-takal, 
+148'. _ensi2_ 
+#tr.en: governor 
+149'. zimbirx(|AN.UD.KIB.NUN|){ki} 
+#tr.en: of Sippar, 
+150'. 1(asz) sa2-lim-be-li2 
+#tr.en: Salim-bēlī, 
+151'. _ensi_ 
+#tr.en: governor 
+152'. gir13-tab{ki} 
+#tr.en: of Giritab, 
+153'. 1(asz) ki2-sum6 
+#tr.en: Qīšum, 
+154'. _ensi2_ 
+#tr.en: governor 
+155'. eresz2{ki} 
+#tr.en: of Ereš, 
+156'. 1(asz) i-ta2-dingir 
+#tr.en: Ita-ilum, 
+157'. _ensi2_ 
+#tr.en: governor 
+158'. dal-ba-at{ki} 
+#tr.en: of Dilbat, 
+159'. 1(asz) im6-ta2-lik 
+#tr.en: Imtalik, 
+160'. _nu-banda3_ 
+#tr.en: captain 
+161'. |A.HA|{ki} 
+#tr.en: of Tiwa, 
+162'. _szu-nigin2_ 1(u@c) _me gurusz_ 
+#tr.en: in total 100 men, 
+163'. ra-bi2-a-ni 
+#tr.en: headmen, 
+164'. u3 
+#tr.en: and 
+165'. 3(gesz'u) 3(gesz2) 3(u@c) 5(asz) szagax(|LU2xESZ2|) 
+#tr.en: 2,015 captives 
+166'. in _REC169_ 
+#tr.en: in battle 
+167'. i-ik-mi 
+#tr.en: he captured. 
+168'. u3 
+#tr.en: Further, 
+169'. a-na 
+#tr.en: into 
+170'. _buranun{i7}_-tim 
+#tr.en: the Euphrates River 
+171'. u-ma-li-su-nu 
+#tr.en: he filled them (their bodies), 
+172'. u3 
+#tr.en: and 
+173'. _iri{ki}_-lam 
+#tr.en: the city of 
+174'. kisz{ki} 
+#tr.en: Kiš 
+175'. _sag-gesz-ra_ 
+#tr.en: he conquered, 
+176'. u3 
+#tr.en: and 
+177'. _bad3_-su 
+#tr.en: its walls 
+178'. _i3-gul-gul_ 
+#tr.en: he destroyed. 
+179'. u3 
+#tr.en: Further, 
+180'. _i7_ 
+#tr.en: the canal (waters) 
+181'. in qer-bi2-su 
+#tr.en: into the middle of it 
+182'. u-su-s,i2 
+#tr.en: he made go forth, 
+183'. u3 
+#tr.en: and 
+184'. qe3-re2-eb 
+#tr.en: within 
+185'. _iri{ki}_-lim 
+#tr.en: the city 
+186'. _4(gesz'u) 2(gesz2) 5(asz) gurusz-gurusz_ 
+#tr.en: 2,525 men 
+187'. u-sa-am-qi3-it 
+#tr.en: he struck down. 
+188'. u3 
+#tr.en: Further, 
+$ n lines broken 
+189'. [...] 
+#tr.en: ... 
+190'. da-x-x? 
+#tr.en: ... 
+191'. u3 
+#tr.en: and 
+192'. kisz{ki}-szi?-x 
+#tr.en: the Kišite, 
+193'. DU-[...] 
+#tr.en: ... 
+194'. 1(asz) amar-giri16 
+#tr.en: Amar-Girid, 
+195'. _lugal_ 
+#tr.en: king 
+196'. unu{ki} 
+#tr.en: of Uruk, 
+197'. u-s,a-bi2-am3-ma 
+#tr.en: went to war, and 
+198'. 1(asz) unu{ki} 
+#tr.en: (the cities of) Uruk, 
+199'. 1(asz) uri2{ki} 
+#tr.en: Ur, 
+200'. 1(asz) lagasz{ki}  
+#tr.en: Lagaš, 
+201'. 1(asz) umma{ki} 
+#tr.en: Umma, 
+202'. 1(asz) adab{ki} 
+#tr.en: Adab, 
+203'. 1(asz) szuruppak{ki} 
+#tr.en: Šuruppak, 
+204'. 1(asz) isin2{ki} 
+#tr.en: Isin, 
+205'. 1(asz) nibru{ki} 
+#tr.en: Nippur,  
+206'. isz-tum-ma 
+#tr.en: and (the settlements) from 
+207'. ti-a-am-tim 
+#tr.en: the Sea 
+208'. sa-pil-tim 
+#tr.en: the Lower 
+209'. id-ke2-asz2-su-nu-ma 
+#tr.en: he rallied them, and 
+210'. ba-ri2-ti 
+#tr.en: in between 
+211'. URU2{ki} 
+#tr.en: the cities of URU2 
+212'. u3 
+#tr.en: and 
+213'. asz2-na-ak{ki} 
+#tr.en: Ašnak 
+214'. _REC169_ 
+#tr.en: battle 
+215'. u-qa2-e 
+#tr.en: he awaited. 
+216'. na-ra-am-{d}suen 
+#tr.en: Narām-Sîn 
+217'. da-num2 
+#tr.en: the mighty 
+218'. isz-ma2-su4-ma 
+#tr.en: heard about him, and 
+219'. is2-tum 
+#tr.en: from 
+220'. kisz{ki} 
+#tr.en: Kiš 
+221'. da-isz-su 
+#tr.en: to his side(?) 
+222'. ig-ru-usz2-ma 
+#tr.en: he hurried, and 
+223'. _REC169_  
+#tr.en: in battle 
+224'. isz-ku8-na-ma 
+#tr.en: he engaged, and 
+225'. i-ta2-ah-za-ma 
+#tr.en: they grappled with each other. 
+226'. in _di-ku5_ 
+#tr.en: By the verdict of (Ištar-Annunītum) 
+$ n lines broken  
+227'. u-[...] 
+#tr.en: ... 
+228'. x-[...] 
+#tr.en: ... 
+229'. sza al-[...] x x 
+#tr.en: ... 
+230'. sza [...] 
+#tr.en: ... 
+231'. _i7_ x-[...] 
+#tr.en: the canal (waters) ... 
+232'. u-su-s,i2 
+#tr.en: he made go forth, 
+233'. u3 
+#tr.en: and 
+234'. ma-x-x 
+#tr.en: ... 
+235'. u3 
+#tr.en: and 
+236'. 1(asz) lugal-nig2-zu 
+#tr.en: Lugalnigzu, 
+237'. _ensi2_ 
+#tr.en: the governor 
+238'. nibru{ki} 
+#tr.en: of Nippur, 
+239'. x x x x 
+$ rest broken
+
+#### witness P227513 (CBS 02344 (+) CBS 14547 + N 3539)
+&P227513 = RIME 2.01.02.07, ex. 03 & 18, ex. 02; 2.01.04.03 & 06, ex. 02 
+@column 1 
+$ (RIME 2.01.04.06, ex. 02) 
+1. {d}en-lil2 
+2. il-su 
+3. il3-a-ba4 
+4. _kal_ i3-li 
+5. il-la-at-su2 
+6. [na]-ra-am-{d}suen 
+7. da#-num2
+8. _lugal_
+9. [ki-ib]-ra#-tim
+10. [ar-ba]-im#
+$ rest broken 
+@column 2 
+1. da-num2 
+2. _gurusz-gurusz_-su 
+3. _e2_-ba-at-ma 
+4. a-ga-de3{ki} 
+5. _szu du8-a_-ma 
+6. a-na {d}utu 
+7. e3#-di3#-il3# 
+$ rest broken 
+@column 3 
+1. {disz}puzur4-{d}asar 
+2. _nu-banda3_-[u3] 
+3. kisz{ki#} 
+4. u3 
+5. {disz}puzur4-{d}nin-[gal] 
+6. ensi2#
+$ rest broken
+@column 4
+$ beginning broken
+1'. an-nu#-[ni-tum]
+2'. u3#
+3'. an-nim
+4'. na#-ra-am-{d}suen#
+5'. da-num2
+6'. in _REC169_
+$ rest broken
+@column 5
+$ beginning broken
+1'. ra#?-bi2#?-[a-ni]
+2'. u3#
+3'. 3(gesz'u@c)#? 3(gesz2) 3(u@c)# 5(asz) szaga#  
+4'. in _REC169_
+5'. i-ik-mi
+6'. u3
+7'. a-na 
+8'. _buranun#{i7}_-tim
+9'. [u]-ma#-li-su#-nu#
+10'. u3#
+11'. _iri{ki}_-lam
+12'. [kisz]{ki#}
+13'. _[sag-gesz]-ra_
+14'. u3#
+15'. _bad3_-su
+16'. _[i3]-gul#-gul!_
+17'. u3
+18'. _i7#_
+19'. [in] qer#-bi2-su
+20'. [u]-su#-s,i2
+$ rest broken
+@column 6
+$ beginning broken
+1'. 1(asz)# [szuruppak{ki}]
+2'. 1(asz)# [isin2{ki}]
+3'. 1(asz) [nibru{ki}]
+4'. is2-tum#-[ma]
+5'. ti-a-am#-[tim]
+6'. sa-pil2-tim
+7'. id-ke2-as2#-su-nu-ma
+8'. ba-ri2-ti
+9'. _URU2{ki}_
+10'. u3
+11'. asz2-na-ak{ki}
+12'. isz-du2-ud-ma
+13'. _REC169_
+14'. u-qa2-e
+15'. na-ra-am-{d}suen
+16'. da-num2
+17'. isz-ma2-su4-ma#
+$ rest broken
+@column 7
+$ beginning broken 
+1'. u-[...]
+2'. x-[...]
+3'. sza al#-[...] x (x)
+4'. sza [...]
+5'. _i7_ x [...]
+6'. u-su-[s,i2]
+7'. u3
+8'. ma-x-[x]
+9'. u3#
+10'. 1(asz) lugal#-[nig2-zu]
+11'. _ensi2#_
+12'. nibru#{[ki]}
+13'. [x] x x (x)
+$ rest broken
+@reverse 
+@column 1'
+$ beginning broken
+
+#### witness P227520 (BT 01)
+&P227520 = RIME 2.01.04.06 & 11 & 20 & 23 & 47-48, ex. 01 
+#atf: lang akk 
+@obverse 
+@column 1 
+1. [{d}en-lil2] 
+2. [il-su] 
+3. [il3-a-ba4] 
+4. [_kalag_ i3-li] 
+5. [il-la-at-su2] 
+6. [na-ra-am-{d}suen] 
+7. [da-num2] 
+8. [_lugal_] 
+9. [ki-ib-ra-tim] 
+10. [ar-ba-im] 
+$ n lines broken 
+11'. [ip-hur]-kisz! 
+12'. sar-rux(URU18)-sum2 
+13'. i-si11-u3 
+14'. u3 
+15'. in unu{ki} 
+16'. amar#-giri16! 
+17'. sar-rux(URU18)-sum2-ma 
+18'. i-si11-u3 
+19'. ip-hur-kisz 
+20'. _lugal_ 
+21'. kisz{ki} 
+22'. u-s,a-bi-am3-ma 
+23'. 1(asz) kisz{ki} 
+24'. 1(asz) gu2-du8-a{ki} 
+25'. 1(asz) |A.HA|{ki} 
+26'. 1(asz) zimbirx(|AN.UD.KIB.NUN|){ki} 
+27'. 1(asz) ka-zal-lu{ki} 
+28'. 1(asz) gir13-tab{ki} 
+29'. [1(asz) a-pi5]-ak{ki} 
+30'. [1(asz) ...]{ki} 
+31'. [...] 
+32'. [...] 
+33'. [...] 
+34'. _[sa]-tu_-i3 
+35'. mar-tu{ki} 
+36'. in ba-ri2-ti 
+37'. |A.HA|{ki} 
+38'. u3 
+39'. urum8{ki} 
+40'. in _agar4_-ri2 
+41'. {d}suen 
+42'. is2-du2-ud-ma 
+43'. _REC169_ 
+44'. u-qa2-e 
+45'. na-ra-am-{d}suen 
+46'. da-num2 
+47'. _gurusz-gurusz_-su 
+48'. _e2_-ba-at 
+49'. ma  
+50'. a-ka3-de3{ki} 
+51'. _szu-du8-a_-ma 
+52'. a-na {d}utu 
+53'. e3-di3-il3 
+54'. {d}utu-su 
+55'. kisz{ki}-szi-um 
+@column 2 
+$ n lines broken 
+1'. [...]-su#-nu# 
+2'. u-sa2-ze2 
+3'. u3 
+4'. bi2-bi2-in-na-at-su-nu 
+5'. u-gal-li-ib 
+6'. e-NI 
+7'. i-ta2-kir9 
+8'. sa2-bi-a 
+9'. in _agar4_-ri2 
+10'. {d}suen 
+11'. _REC169_ 
+12'. is2-ku8-na-ma 
+13'. i-ta2-ah-za-ma 
+14'. in _di-ku5_ 
+15'. {d}inanna 
+16'. an-nu-ni-tum 
+17'. na-ra-am-{d}suen 
+18'. da-num2 
+19'. in _REC169_  
+20'. in |A.HA|{ki} 
+21'. kisz{ki}-szi#-am 
+22'. [isz11]-ar# 
+23'. [u3] 
+24'. 1(asz) i3-li2#-re2-s,i2 
+25'. _szagina_ 
+26'. 1(asz) dingir-mu-da 
+27'. 1(asz) i-bi2-{d}za-ba4-ba4 
+28'. 1(asz) im6-ta2-lik 
+29'. 1(asz) puzur4-{d}asar 
+30'. _nu-banda3_-u3 
+31'. kisz{ki} 
+32'. u3 
+33'. 1(asz) puzur4-{d}nin-gal 
+34'. _ensi2_ 
+35'. |A.HA|{ki} 
+36'. {d}dingir-sipa 
+37'. _nu-banda3_-su 
+38'. 1(asz) ku8-li2-zum 
+39'. _nu-banda3_ 
+40'. eresz2{ki} 
+41'. 1(asz) e-dam*-u 
+42'. _nu-banda3_ 
+43'. gu2-du8-a{ki} 
+@column 3 
+$ n lines broken 
+1'. 1(asz) dingir-dan 
+2'. _ensi2_ 
+3'. bar{ki} 
+4'. 1(asz) da-da 
+5'. _ensi2_ 
+6'. a-pi5-ak{ki} 
+7'. _szu-nigin2_ 5(gesz2) _gurusz_ 
+8'. ra-bi2-a-ni 
+9'. u3 
+10'. 8(gesz'u) 2(gesz2) 1(u@c) 2(asz) szagax(|LU2xESZ2|) 
+11'. in _REC169_ 
+12'. i-ik-mi 
+13'. u3 
+14'. a-di-ma 
+15'. kisz{ki} 
+16'. ir3-da-su4-ma 
+17'. u3 
+18'. al le-ti 
+19'. kisz{ki} 
+20'. _ka2_ 
+21'. {d}nin-kar2 
+22'. _REC169_ 
+23'. isz11-ni-a-ma 
+24'. is2-ku8-na-ma 
+25'. [i-ta2]-ah-za#-ma# 
+26'. in _di-[ku5]_ 
+27'. an-nu-ni-tum 
+28'. u3  
+29'. an-nim 
+30'. na-ra-am-{d}suen 
+31'. da-num2 
+32'. in _REC169_ 
+33'. in kis{ki} 
+34'. kisz{ki}-szi-am 
+35'. isz11-ar 
+36'. u3 
+37'. 1(asz) puzur4-{d}nu-musz-da 
+38'. _ensi2_ 
+39'. ka-zal-lu{ki} 
+40'. 1(asz) da-num2 
+41'. _nu-banda3_ 
+42'. bar{ki} 
+43'. 1(asz) pu-bala 
+44'. _nu-banda3_ 
+45'. a-pi5-ak{ki} 
+@column 4 
+$ n lines broken 
+1'. 1(asz) i-di3#-[dingir] 
+2'. _ensi2_ 
+3'. gu2-du8-a{ki} 
+4'. 1(asz) i3#-li2#-isz-ta2-kal2# 
+5'. _ensi2_ 
+6'. zimbirx(|AN.UD.KIB.NUN|){ki} 
+7'. 1(asz) sa2-lim-be-li2 
+8'. _ensi_ 
+9'. gir13-tab{ki} 
+10'. 1(asz) ki2-sum6 
+11'. _ensi2_ 
+12'. eresz2{ki} 
+13'. 1(asz) i-ta2-dingir 
+14'. _ensi2_  
+15'. dal-ba-at{ki} 
+16'. 1(asz) im6-ta2-lik 
+17'. _nu-banda3_ 
+18'. |A.HA|{ki} 
+19'. _szu-nigin2_ 1(u@c) _me gurusz_ 
+20'. ra-bi2-a-ni 
+21'. u3 
+22'. 3(gesz'u) 3(gesz2) 3(u@c) 5(asz) szagax(|LU2xESZ2|) 
+23'. in _REC169_ 
+24'. i-ik-mi 
+25'. u3 
+26'. a-na 
+27'. _buranun{i7}_-tim 
+28'. u-ma-li-su-nu# 
+29'. u3 
+30'. _iri{ki}_-lam 
+31'. kisz{ki} 
+32'. _sag-gesz-ra_ 
+33'. u3 
+34'. _bad3_-su 
+35'. _i3-gul-gul_ 
+36'. u3 
+37'. _i7_ 
+38'. in qer-bi2-su 
+39'. u-su-s,i2 
+40'. u3 
+41'. qe3-re2-eb 
+42'. _iri{ki}_-lim 
+43'. 4(gesz'u) 2(gesz2) 5(asz) _gurusz-gurusz_ 
+44'. u-sa-am-qi3-it 
+45'. u3 
+@column 5 
+$ beginning broken 
+1'. [...] 
+2'. da-[x-(x)] 
+3'. u3# 
+4'. kisz{[ki]}-szi#?-[x] 
+5'. DU-[...] 
+6'. [1(asz) amar-giri16] 
+7'. _lugal#_ 
+8'. unu{[ki]} 
+9'. u-s,a-bi2#-am3-ma 
+10'. 1(asz) unu{ki} 
+11'. 1(asz) uri2{[ki]} 
+12'. 1(asz) lagasz#{ki}  
+13'. 1(asz) umma{ki} 
+14'. 1(asz) adab{ki} 
+15'. 1(asz) szuruppak{ki} 
+16'. 1(asz) isin2{ki} 
+17'. 1(asz) nibru{[ki]} 
+18'. isz-tum-ma 
+19'. ti-a-am-tim 
+21'. sa-pil-tim 
+22'. id-ke2-asz2-su-nu-ma 
+23'. ba-ri2-ti 
+24'. uru2{ki} 
+25'. u3 
+26'. asz2-na-ak{ki#} 
+27'. _REC169#_ 
+28'. u-qa2-e 
+29'. na-ra-am-{d}suen 
+30'. da-num2# 
+31'. isz-ma2-su4#-ma# 
+32'. is2-tum# 
+33'. kisz{[ki]} 
+34'. DA-isz#-[su] 
+35'. ig-ru#-[usz2]-ma# 
+36'. _REC169#_ 
+37'. isz-ku8#-na-[ma] 
+38'. i-ta2#-[ah]-za-[ma] 
+#tr.en: they grappled with each other. 
+#tr.en: By the verdict of (Ištar-Annunītum) 
+@column 6 
+$ beginning broken 
+$ (following vi 1'-13' from N 03539++, BT 01 has only traces) 
+1'. u-[...] 
+2'. x-[...] 
+3'. sza al#-[...] x-x 
+4'. sza [...] 
+5'. _i7_ x-[...] 
+6'. u-su-[s,i2] 
+7'. u3 
+8'. ma-x-[x] 
+9'. u3# 
+10'. 1(asz) lugal#-[nig2-zu] 
+11'. _ensi2#_ 
+12'. nibru#{[ki]} 
+13'. [x] x x [x] 
+$ rest broken 
+@reverse 
+$ beginning broken 
+@column 1' 
+1. na-[...]  
+2. AN [...] 
+$ rest broken 
+@column 2' 
+1. {d}na-ra-am-{d}suen 
+2. da-num2# 
+3. _lugal_ 
+4. ki-ib#-ra#-tim# 
+5. [ar-ba-im] 
+6. [x]-x-[x] 
+$ rest traces 
+@column 3' 
+1. u3 
+2. _sze-numun_-su 
+3. li-il-qu3-ta2 
+$ single ruling 
+$ (colophon) 
+4. _[mu-sar]-ra# ki-gal-ba_  
+$ blank space 
+5. {d}[na]-ra-am-{d}suen 
+6. _lugal_ 
+7. ki-ib-ra-tim 
+8. ar-ba-im 
+9. tu-ta2-na-ap-sum6 
+10. _en# erisz-dingir#?_ 
+11. {d}en-lil2 <<ki>> 
+12. _dumu-munus_-su 
+$ rest broken  
+@column 4' 
+1. u3 
+2. _am_ 
+3. in qab2!(DA)-[la2]-NI# 
+4. ti-ba-ar# 
+5. _sa-tu_-im 
+6. su4-ma 
+7. u-sa-am-qi2-it-su  
+8. tam2-si4-il-su 
+9. ib-ni-ma 
+10. a-na 
+11. {d}en-lil2 
+12. a-bi2#-su 
+13. _a mu-ru_ 
+14. sza _dub#_ 
+15. su4-[a] 
+16. u-sa-sa3*-ku#-[ni] 
+17. {d}en-lil2 
+18. u3 
+19. {d}utu 
+20. _suhusz_-su 
+21. li-su2-ha 
+22. u3 
+$ n lines broken 
+23'. u-[...] 
+24'. {d}en#-[lil?] 
+25'. BAD-[...] 
+$ rest broken  
+@column 5' 
+1. {d}en-lil2 
+2. in nibru{ki} 
+3. _a mu-ru_ 
+$ single ruling 
+4. _mu-sar-ra za3-ga-na_ 
+5. _alam-bi_ 
+6. _geszimmar-e gub-gub_ 
+$ single ruling 
+7. na-ra-am-{d}suen# 
+8. [da-num2] 
+9. [_lugal_] 
+10. ki-ib-ra-[tim] 
+11. ar-ba-im 
+12. sza-ir 
+13. 1(u@c) la2 1(asz) _REC169_ 
+14. in _mu_ 1(asz) 
+15. a-na 
+16. {d}en-lil2 
+17. [_a mu-ru_] 
+18. [sza] _dub#_ 
+19. [su4]-a 
+20. [u-sa-sa3-ku]-ni# 
+21. [...]-x 
+$ n lines broken 
+22'. [...]-bi 
+23'. [...]-x 
+$ rest broken

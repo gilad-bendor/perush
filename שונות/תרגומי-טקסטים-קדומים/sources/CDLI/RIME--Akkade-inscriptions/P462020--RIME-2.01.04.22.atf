@@ -1,0 +1,34 @@
+&P462020 = RIME 2.01.04.22 composite 
+#atf: lang sux 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin
+
+#### witness P216620 (unknown)
+&P216620 = RIME 2.01.04.22, ex. 01
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d}suen
+
+#### witness P216622 (BM 126497)
+&P216622 = RIME 2.01.04.22, ex. 03
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-[am]-{d}suen#
+
+#### witness P216625 (NMSDeZ — ?)
+&P216625 = RIME 2.01.04.22, ex. 06 
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d}suen
+
+#### witness P216626 (NMSDeZ — ?)
+&P216626 = RIME 2.01.04.22, ex. 07 
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d}suen

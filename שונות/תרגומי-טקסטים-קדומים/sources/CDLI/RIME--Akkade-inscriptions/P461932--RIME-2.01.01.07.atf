@@ -1,0 +1,130 @@
+&P461932 = RIME 2.01.01.07 composite 
+#atf: lang akk 
+@object composite file 
+@surface a 
+1. sar-ru-GI 
+#tr.en: Sargon, 
+2. _lugal_ 
+#tr.en: king 
+3. a-ka3-de3{ki} 
+#tr.en: of Agade, 
+4. _[iri{ki}]_ 
+#tr.en: the city of 
+5. unu{ki} 
+#tr.en: Uruk 
+6. _sag-gesz-ra_ 
+#tr.en: he conquered, 
+7. [u3] 
+#tr.en: and 
+8. [in _REC169_] 
+#tr.en: in battle 
+9. [isz11-ar] 
+#tr.en: he was victorious. 
+10. [u3] 
+#tr.en: Further, 
+11. [5(u@c)] _ensi2#_ 
+#tr.en: fifty governors 
+12. u3 
+#tr.en: and 
+13. _lugal_ 
+#tr.en: the king (of Uruk) 
+14. su4-ma 
+#tr.en: he himself 
+15. _szu-du8-a_ 
+#tr.en: captured. 
+16. sza _dub_ su4-a 
+#tr.en: The one who this inscription 
+17. u-sa-sa3-ku-<ni> 
+#tr.en: shall remove, 
+18. {d}en-lil2 
+#tr.en: may Enlil 
+19. u3 
+#tr.en: and 
+20. {d}utu 
+#tr.en: Šamaš 
+21. _suhusz_-su 
+#tr.en: his foundation 
+22. li-su2-ha 
+#tr.en: tear out 
+23. u3 
+#tr.en: and 
+24. _sze-numun_-su 
+#tr.en: his seed  
+25. li-il-qu3-ta2 
+#tr.en: pluck up. 
+26. ma-ma-na 
+#tr.en: Anyone who 
+27. _dul3_ 
+#tr.en: the statue 
+28. su4-a 
+#tr.en: this one 
+29. u-a-ha-ru 
+#tr.en: shall set aside, 
+30. {d}en-lil2 
+#tr.en: may Enlil 
+31. _mu_-su 
+#tr.en: his name 
+32. li-a-hirx(|HA+SZU2|)? 
+#tr.en: set aside, 
+33. _{gesz}tukul_-su 
+#tr.en: and his weapon 
+34. li-isz-bir5 
+#tr.en: may he break. 
+35. mah-ri2-is2 
+#tr.en: Before 
+36. {d}en-lil2 
+#tr.en: Enlil 
+37. e# _du_ 
+#tr.en: may he not walk. 
+$ (Colophon) 
+38. _[mu-sar-ra] alan-na_ 
+#tr.en: Inscription on a statue. 
+39. [...] x 
+#tr.en: ...
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 10 
+$ (RIME 2.01.01.07) 
+60. sar-ru-GI 
+61. _lugal#_ 
+62. a-ka3#-de3{ki} 
+@column 11 
+1. _[iri{ki}]_ 
+2. unu#{ki} 
+3. _sag#?-[gesz-ra]_ 
+4. [u3] 
+5. [in _REC169_] 
+6. [isz11-ar] 
+7. [u3] 
+8. [5(u@c)] _ensi2#_ 
+9. u3# 
+10. _lugal#_ 
+11. su4#-ma 
+12. _szu-du8-a_ 
+13. sza _dub_ su4-a 
+14. u-sa-sa3-ku-<ni> 
+15. {d}en-lil2 
+16. u3 
+17. {d}utu 
+18. _suhusz_-su 
+19. li-su2-ha 
+20. u3 
+21. _sze-numun_-su 
+22. li-il-qu3-ta2 
+23. ma-ma-na 
+24. _dul3_ 
+25. su4-a 
+# 1 or 2 erased signs between SU4 and A 
+26. u#-a#-ha#-ru# 
+27. {d}en-lil2 
+28. _mu_-su 
+29. li-a-hirx(|HA+SZU2|)? 
+30. _{gesz}tukul_-su 
+31. li-isz-bir5 
+32. mah-ri2-is2 
+33. {d}en-lil2 
+34. e# _du_ 
+$ (Colophon) 
+35. _[mu-sar-ra] alan#-na_ 
+36. [...] x

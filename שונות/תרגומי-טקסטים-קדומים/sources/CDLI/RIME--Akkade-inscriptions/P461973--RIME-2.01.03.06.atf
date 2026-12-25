@@ -1,0 +1,64 @@
+&P461973 = RIME 2.01.03.06 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. ma-an-isz-tu-su 
+#tr.en: Maništušu, 
+2. _lugal_ 
+#tr.en: king 
+3. _kisz_ 
+#tr.en: of the world, 
+4. ba-dim2 
+#tr.en: the builder 
+5. _e2_ 
+#tr.en: of the temple 
+6. {d}nin-hur-sag 
+#tr.en: of the goddess Ninḫursag 
+7. in kuara{ki} 
+#tr.en: in Ku’ara. 
+8. sza _dub_ 
+#tr.en: The one who the inscription 
+9. su4-a 
+#tr.en: this one 
+10. u-sa-sa3-ku-ni 
+#tr.en: removes, 
+11. {d}nin-hur-sag 
+#tr.en: Ninḫursaga 
+12. u3 
+#tr.en: and 
+13. {d}utu 
+#tr.en: Šamaš 
+14. _suhusz_-su 
+#tr.en: his foundations 
+15. li-su2-ha 
+#tr.en: may they tear out, 
+16. u3 
+#tr.en: and 
+17. _sze-numun_-su 
+#tr.en: his seed 
+18. li-il-qu3-ta2 
+#tr.en: may they pluck up!
+
+#### witness P216555 (IM —)
+&P216555 = RIME 2.01.03.06, ex. 01
+#atf: lang akk 
+@object door socket 
+@surface a 
+1. ma-an-isz-tu-su 
+2. _lugal_ 
+3. _kisz_ 
+4. ba-dim2 
+5. _e2_ 
+6. {d}nin-hur-sag 
+7. in kuara{ki} 
+8. sza _dub_ 
+9. su4-a 
+10. u-sa-sa3-ku-ni 
+11. {d}nin-hur-sag 
+12. u3 
+13. {d}utu 
+14. _suhusz_-su 
+15. li-su2-ha 
+16. u3 
+17. _sze-numun_-su 
+18. li-il-qu3-ta2

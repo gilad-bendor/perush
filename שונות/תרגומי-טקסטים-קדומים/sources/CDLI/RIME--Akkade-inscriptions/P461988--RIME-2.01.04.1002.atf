@@ -1,0 +1,65 @@
+&P461988 = RIME 2.01.04.1002 composite 
+#atf: lang akk 
+@object composite text 
+$ beginning broken 
+1'. [a-li2]-tim# 
+#tr.en: the Upper   
+2'. u3 
+#tr.en: and 
+3'. sa-pil2-tim 
+#tr.en: Lower (Seas) 
+4'. u3 
+#tr.en: and 
+5'. ka3-la 
+#tr.en: all 
+6'. ni-se11 
+#tr.en: the people. 
+7'. sza _dub_ 
+#tr.en: The one who the inscription 
+8'. [su4-a] 
+#tr.en: this 
+9'. [u-sa-sa3-ku-ni] 
+#tr.en: shall remove, 
+10'. [{d}...] 
+#tr.en: the god ... 
+11'. [u3] 
+#tr.en: and 
+12'. [{d}...]
+#tr.en: the god ... 
+13'. [_suhusz_-su] 
+#tr.en: his foundation 
+14'. li-su2-ha 
+#tr.en: may they tear out, 
+15'. u3 
+#tr.en: and 
+16'. _sze-numun_-su 
+#tr.en: his seed 
+17'. li-il#-[qu3]-ta2# 
+#tr.en: may they pluck up. 
+$ rest broken
+
+#### witness P227521 (N 0202 + N 4007 + N 4930)
+&P227521 = RIME 2.01.04.12 & 50 & 1002-1003, ex. 01 
+@column 1 
+$ (RIME 2.01.04.1002) 
+# beginning broken 
+1'. [a-li2]-tim# 
+2'. u3 
+3'. sa-pil2-tim 
+4'. u3 
+5'. ka3-la 
+6'. ni-se11 
+7'. sza _dub_ 
+@column 2 
+1. [su4-a] 
+2. [u-sa-sa3-ku-ni] 
+3. [{d}...] 
+4. [u3] 
+5. [{d}...] 
+6. [_suhusz_-su] 
+7. li-su2-ha 
+8. u3 
+9. _sze-numun_-su 
+10. li-il#-[qu3]-ta2# 
+11. [...] x 
+@column 3

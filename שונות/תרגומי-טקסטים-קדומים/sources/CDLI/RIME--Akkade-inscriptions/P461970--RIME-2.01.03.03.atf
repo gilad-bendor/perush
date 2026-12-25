@@ -1,0 +1,127 @@
+&P461970 = RIME 2.01.03.03 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. ma-an-isz-tu-su 
+#tr.en: Maništušu, 
+>>Q000844a 001 
+2. _lugal_ 
+#tr.en: king 
+>>Q000844a 002 
+3. _kisz_ 
+#tr.en: of Kiš, 
+>>Q000844a 003 
+4. a-na 
+#tr.en: to 
+>>Q000844a 004 
+5. {d}en-lil2 
+#tr.en: Enlil 
+>>Q000844a 005 
+6. _a mu-ru_ 
+#tr.en: dedicated it. 
+ >>Q000844a 006
+
+#### witness P216546 (Sb 00051)
+&P216546 = RIME 2.01.03.01, ex. 01
+#atf: lang akk 
+# reconstruction 
+@object statue base 
+@surface a 
+1. ma-an-isz-tu-su 
+2. _lugal_ 
+3. _kisz_ 
+4. i3-nu 
+5. an-sza-an{ki} 
+6. u3 
+7. szi4-ri2-hu-um{ki} 
+8. _sag-gesz-ra_-ni 
+9. ti-a-am-tim 
+10. sza-pil-tim 
+11. _ma2-ma2 gesz-la_-e 
+12. u-sa-bi3-ir 
+13. _iri{ki}-iri{ki}_ 
+14. a-bar-ti 
+15. ti-a-am-tim 
+16. 3(u@c) 2(asz) a-na 
+17. REC169 
+18. ip-hu-ru-nim-ma 
+19. isz11-ar 
+20. u3 
+21. _iri{ki}-iri{ki}_-su-nu 
+22. _sag-gesz-ra_ 
+23. _en-en_-su-nu 
+24. [u]-sa#-am-qi2-it 
+25. u3 
+26. isz-tu4#-[ma] 
+27. id#-[ke2-as-su-nu-ni-ma] 
+28. a-di-ma# 
+29. hu-ri2 _ku3_ 
+30. il2-qu3-ut 
+31. sa-du2-e 
+32. a-bar-ti 
+33. ti-a-am-tim 
+34. sa-pil-tim 
+35. _na4-na4_-su#-nu _ge6_ 
+36. i-pu-lam#-ma# 
+37. in _ma2-ma2_ 
+38. i-s,a-[na-ma] 
+39. in kar-ri2-<im> 
+40. szi a-ga-de3{ki} 
+41. er3-ku8-us 
+42. _dul3_-su 
+43. ib-ni 
+44. a-na 
+45. [{d}en-lil2] 
+46. _a mu-ru_ 
+47. {d}utu 
+48. u3 
+49. dingir-a-ba4 
+50. u3-ma2 
+51. la su2-ra-tum 
+52. lu ki2-ni-isz-ma 
+53. sza _dub_ 
+54. su4-a 
+55. u-sa2-sa3-ku-ni 
+56. {[d]}en-lil2 
+57. u3 
+58. {d}utu 
+59. _suhusz_-su 
+60. li-su2-ha 
+61. u3 
+62. _sze-numun_-su 
+63. li-il-qu3-ta2 
+64-65. _mu-sar#-[ra ki-gal]-ba#_ 
+>>Q000844 colophon 
+@surface b 
+1. ma-an-isz-tu-su 
+>>Q000844a 001 
+2. _lugal_ 
+>>Q000844a 002 
+3. _kisz_ 
+>>Q000844a 003 
+4. a-na 
+>>Q000844a 004 
+5. {d}en-lil2 
+>>Q000844a 005 
+6. _a mu-ru_ 
+>>Q000844a 006 
+7. _mu-sar-ra ki-gal-ba_ 
+>>Q000844a colophon
+
+#### witness P216552 (CBS 09918)
+&P216552 = RIME 2.01.03.03, ex. 01 
+#atf: lang akk 
+@object mace head 
+@surface a 
+1. [ma-an-isz]-tu#-[su] 
+>>Q000844a 001 
+2. _lugal_ 
+>>Q000844a 002 
+3. _kisz_ 
+>>Q000844a 003 
+4. a-na 
+>>Q000844a 004 
+5. {d}en-lil2 
+>>Q000844a 005 
+6. _a# mu#-[ru_] 
+>>Q000844a 006

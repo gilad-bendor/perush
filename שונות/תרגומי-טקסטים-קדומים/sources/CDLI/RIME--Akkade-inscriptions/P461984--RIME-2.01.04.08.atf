@@ -1,0 +1,131 @@
+&P461984 = RIME 2.01.04.08 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+$ beginning broken 
+1'. isz-ti?-ni-isz 
+#tr.en: together 
+2'. im-hu-ru-ni-su4-ma 
+#tr.en: they confronted him, but 
+3'. isz-te4 
+#tr.en: with (the help of) 
+4'. {d}en-lil2 
+#tr.en: Enlil 
+$ n lines broken 
+5'. ka3-la-su-nu-ma 
+#tr.en: over them all 
+6'. isz11-ar 
+#tr.en: he was victorious. 
+7'. u3 
+#tr.en: Further, 
+8'. szar-ri2-si-in 
+#tr.en: their kings, 
+9'. szu-ut in ra-ma-...-at 
+#tr.en: those whom they in ... 
+10'. i-si11-u3-nim 
+#tr.en: had raised (against him), 
+11'. ik-mi-x 
+#tr.en: he captured. 
+12'. in _{gesz}si-gar_-im 
+#tr.en: In a neck stock 
+13'. mah-ri2-isz 
+#tr.en: before 
+14'. {d}en-lil2 
+#tr.en: the god Enlil 
+15'. a-bi2-su 
+#tr.en: his father 
+16'. u-sa2-ri2-ib 
+#tr.en: he had (them) brought in. 
+$ n lines broken 
+17'. _ma2-gur8-ma2-gur8_ 
+#tr.en: the boats 
+18'. a-ga-de3{ki} 
+#tr.en: of Agade, 
+19'. _iri{ki}_-li2-su 
+#tr.en: his city, 
+20'. u-ki-in-nu 
+#tr.en: he made fast, 
+21'. u3 
+#tr.en: and 
+22'. ki-ib-ra-tim 
+#tr.en: the quarters, 
+23'. ar-ba-um 
+#tr.en: the four, 
+$ rest broken
+
+#### witness P216655 (LB 0016a)
+&P216655 = RIME 2.01.04.08, ex. 01
+#atf: lang akk 
+@tablet 
+@obverse 
+@column 1 
+$ broken 
+@column 2 
+$ broken 
+@column 3 
+$ beginning broken 
+1'. [isz]-ti#?-[ni]-isz 
+2'. [im]-hu#-ru-ni-[su4]-ma 
+3'. [isz]-te4# 
+4'. [{d}en]-lil2# 
+$ rest broken 
+@column 4 
+$ beginning broken 
+1'. [ka3-la-su]-nu-ma 
+2'. isz11-ar 
+3'. u3 
+4'. szar-ri2-si-in 
+5'. szu-ut in ra-ma#-[...]-at 
+6'. i-[si11-u3-nim] 
+@reverse 
+@column 1 
+1. ik-mi-x 
+2. in _{gesz}si-gar_-im 
+3. mah-ri2-isz 
+4. {d}en-lil2 
+5. a-bi2-su 
+6. [u-sa2-ri2-ib] 
+$ rest broken 
+@column 2 
+1. [_ma2-gur8]-ma2#-gur8_ 
+2. [a-ga]-de3#{ki} 
+3. [_iri{ki}_]-li2#-su 
+4. [u-ki]-in#-nu 
+5. u3# 
+6. [ki-ib-ra]-tim# 
+7. [ar-ba-um] 
+$ rest broken
+
+#### witness P216656 (LB 0016b)
+&P216656 = RIME 2.01.04.08, ex. 02
+#atf: lang akk 
+@object foundation tablet 
+@obverse 
+$ beginning broken 
+@column 1' 
+$ beginning broken 
+1'. [isz-ti-ni]-isz# 
+2'. [i-kir-ni]-su4 
+3'. [in ri2]-ma#-ti# 
+4'. [...]-num2 
+@column 2' 
+$ beginning broken 
+1'. isz#-[ti]-ni-isz# 
+2'. im6-hu-ru#-ni-su4-ma 
+$ rest broken 
+@reverse 
+$ beginning broken 
+@column 1' 
+1. u-ki2-in-[nu] 
+2. u3 
+3. ki-ib#-[ra-tim] 
+4. ar#-[ba-im] 
+5. x-[...] 
+$ rest broken 
+@column 2' 
+1. [a]-ga-de3{ki} 
+2. _iri#{ki}_-li2-su 
+3. u3 
+4. [ki]-ib#-ra-tum 
+5. [ar]-ba#-um 
+$ rest broken

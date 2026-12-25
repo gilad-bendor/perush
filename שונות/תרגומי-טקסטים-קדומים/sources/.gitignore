@@ -137,3 +137,5 @@ DEAPS/*
 # Rozzi 2024 (CC BY 4.0): the PDF and its text extraction are re-obtained, our two tables are committed
 Rozzi-2024--Akkadian-Great-Hymns/*.pdf
 Rozzi-2024--Akkadian-Great-Hymns/*--layout.txt
+Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/*
+!Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/README.md

@@ -1,0 +1,120 @@
+&P461941 = RIME 2.01.01.13 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. sar-ru-[GI] 
+#tr.en: Sargon, 
+2. _lugal_ 
+#tr.en: king  
+3. _[kisz]_ 
+#tr.en: of the world, 
+$ n lines broken 
+4'. [mah]-ri2-[is2] 
+#tr.en: before 
+5'. {d}en-lil2 
+#tr.en: Enlil. 
+6'. sar-ru-GI 
+#tr.en: Sargon, 
+7'. _lugal kisz_ 
+#tr.en: the king of the world, 
+8'. i3-nu 
+#tr.en: when 
+9'. {d}en-lil2 
+#tr.en: Enlil  
+10'. _{gesz}gidri_ 
+#tr.en: the scepter 
+11'. i-di3-sum6-ma 
+#tr.en: did give to him, and 
+12'. _gesztu2_
+#tr.en: intellignce
+13'. u-wa-ti-ir-sum6 
+#tr.en: he made surpassing for him,  
+14'. [...] x x 
+#tr.en: ... 
+15'. u3-sa-zi-[iz] 
+#tr.en: he made stand  
+16'. DA-x 
+#tr.en: ... 
+17'. sar-ru-GI 
+#tr.en: Sargon:  
+18'. {d}en-lil2  
+#tr.en: Enlil 
+19'. u-kal2!-[lim] 
+#tr.en: instructed (him), 
+20'. ma-ma-na  
+#tr.en: and to anyone 
+21'. pa2-ni-su 
+#tr.en: mercy 
+22'. u3-la 
+#tr.en: he did not 
+23. u-ba-al 
+#tr.en: show. 
+24'. _suhusz_ x-[x] 
+#tr.en: The foundation ... 
+25'. _sa-tu_ i3-li 
+#tr.en: the mountain of the god 
+26'. ra-bi-um 
+#tr.en: the great one (Enlil). 
+$ (Colophon) 
+27'. mu-sar-ra alan-na 
+#tr.en: Inscription on a statue. 
+$ rest broken
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 1 
+$ (RIME 2.01.01.15) 
+1'. sar-ru#-[GI] 
+2'. _lugal#_ 
+3'. _[kisz]_ 
+$ n lines broken 
+4'. {d#}en#-[lil2] 
+5'. _{gesz#}gidri#_ 
+6'. i-di3-sum6#-[ma] 
+7'. _gesztu2_ 
+$ n lines broken 
+8'. u-kal2!-[lim] 
+9'. ma-ma-na  
+10'. pa2-ni-su 
+11'. u3-la 
+12'. u-ba-al 
+#tr.en: show. 
+13'. _suhusz_ x-[x] 
+$ rest broken 
+@column 2 
+1. [...] 
+2. [...]  
+3. [...] 
+4. [...] 
+5. [...]
+
+#### witness P227510 (Ist Ni 03200)
+&P227510 = RIME 2.01.01.01, ex. 02 & RIME 2.01.01.02, ex. 02 & RIME 2.01.01.03, ex. 02 & RIME 2.01.01.09, ex. 02 & RIME 2.01.01.11 & RIME 2.01.01.12 ex. 02 & RIME 2.01.01.13 ex. 02 & RIME 2.01.01.14 ex. 02 & RIME 2.01.01.15, ex. 02 & RIME 2.01.02.01, ex. 02 & RIME 2.01.02.02, ex. 02 & RIME 2.01.02.03, ex. 02 & RIME 2.01.02.04, ex. 02 & RIME 2.01.02.05, ex. 02 & RIME 2.01.02.06, ex. 02 & RIME 2.01.02.07, ex. 02 & RIME 2.01.02.09, ex. 02 & RIME 2.01.03.01, ex. 07 & RIME 2.01.03.02, ex. 02 & RIME 2.01.03.03, ex. 03 
+@column 3 
+$ (RIME 2.01.01.15) 
+$ beginning broken 
+1'. [mah]-ri2#-[is2] 
+2'. {d}en-lil2 
+3'. sar-ru-GI 
+4'. _lugal kisz_ 
+5'. i3-nu 
+6'. {d}en-lil2 
+7'. _{gesz}gidri_ 
+8'. i-di3-sum6-ma# 
+9'. _gesztu2_ 
+0'. u-wa-ti-ir-sum6 
+11'. [...] x x 
+12'. u2-sa#-zi#-[iz] 
+13'. DA-x 
+14'. sar-ru-GI 
+15'. {d}en-lil2 
+16'. u-kal2-lim 
+17'. ma-ma-na 
+18'. pa2-ni-su 
+19'. u3-la 
+20'. u-ba-al 
+21'. _suhusz_ x x x 
+22'. _sa-tu_ i3-li2 
+23'. ra-bi2-um 
+$ (Colophon) 
+24'. _mu-sar-ra alan#-na_

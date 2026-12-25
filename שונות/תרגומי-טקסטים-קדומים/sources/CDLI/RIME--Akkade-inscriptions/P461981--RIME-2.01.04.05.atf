@@ -1,0 +1,319 @@
+&P461981 = RIME 2.01.04.05 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. ma-na-ma 
+#tr.en: Whoever 
+2. _mu_-mi 
+#tr.en: the name 
+3. na-ra-am-{d}suen 
+#tr.en: of Naram-Sin 
+4. da-nim 
+#tr.en: the mighty, 
+5. _lugal_ 
+#tr.en: king 
+6. ki-ib-ra-tim 
+#tr.en: of the world quarters 
+7. ar-ba-im 
+#tr.en: the four, 
+8. u-sa-sa3-ku-ma 
+#tr.en: shall remove, and 
+9. al _dul3_ 
+#tr.en: upon the statue 
+10. na-ra-am-{d}suen 
+#tr.en: of Naram-Sin 
+11. da-nim 
+#tr.en: the mighty 
+12. _mu_-su 
+#tr.en: his (own) name 
+13. i-sa-ka3-nu-ma 
+#tr.en: shall put, and 
+14. _dul3_-mi-me 
+#tr.en: ‘It is my statue’ 
+15. i-qa2-bi-u3 
+#tr.en: shall say, 
+16. u3 _lu2_-lam 
+#tr.en: or a person 
+17. na-ka3-ra-am 
+#tr.en: a foreign one 
+18. u-kal2-la-mu-ma 
+#tr.en: he shall show it, and 
+19. _mu_-su-me 
+#tr.en: ‘His name 
+20. pi5-szix(SU4)-it,-ma 
+#tr.en: erase and 
+21. _mu_-mi 
+#tr.en: my name 
+22. su-ku8-un 
+#tr.en: put (on it)!’ 
+23. i-qa2-bi-u3 
+#tr.en: he shall say, 
+24. {d}suen 
+#tr.en: may Sin. 
+25. be-al 
+#tr.en: lord 
+26. _dul3_ su4-a 
+#tr.en: owner of this statue, 
+27. u3 {d}inanna 
+#tr.en: and Ištar- 
+28. an-nu-ni-tum 
+#tr.en: Annunitum, 
+29. an 
+#tr.en: An, 
+30. {d}en-lil2 
+#tr.en: Enlil, 
+31. il3-a-ba4 
+#tr.en: Ilaba, 
+32. {d}suen 
+#tr.en: Sîn, 
+33. {d}utu 
+#tr.en: Šamaš, 
+34. {d}nergal 
+#tr.en: Nergal, 
+35. {d}u-um 
+#tr.en: Ûm, 
+36. {d}nin-kar-ak 
+#tr.en: Ninkarak, 
+37. _dingir_ ra-bi2-u3-tum 
+#tr.en: the great gods 
+38. in _szunigin_-su4-nu 
+#tr.en: in their totality, 
+39. ar-ra-tam2 
+#tr.en: with a curse 
+40. la-mu-tam2 
+#tr.en: a terrible one 
+41. li-ru-ru-usz 
+#tr.en: curse him. 
+42. _gidri_ 
+#tr.en: The scepter 
+43. a-na {d}en-lil2 
+#tr.en: for Enlil 
+44. szar-ru-tam2 
+#tr.en: or the kingship 
+45. a-na {d}inanna 
+#tr.en: for Ištar 
+46. a u-ki2-il 
+#tr.en: may he not hold. 
+47. mah-ri2-isz 
+#tr.en: Before 
+48. i3-li2-su 
+#tr.en: his (personal) god 
+49. a _du_ 
+#tr.en: may he not walk. 
+50. {d}nin-hur-sag-ga2 
+#tr.en: May Ninḫursaga 
+51. u3 
+#tr.en: and 
+52. {d}nin-tu 
+#tr.en: Nintu 
+53. _nita_ u3 
+#tr.en: male (heir) or 
+54. _mu_ 
+#tr.en: fame 
+55. a i-di3-na-sum4 
+#tr.en: not give him. 
+56. {d}iszkur 
+#tr.en: May Adad 
+57. u3 {d}nisaba 
+#tr.en: and Nisaba 
+58. si-ri2-ih-su 
+#tr.en: his furrows 
+59. a u3-se-si-ra 
+#tr.en: not let flourish. 
+60. {d}en-ki 
+#tr.en: May Enki 
+61. _i7_-su 
+#tr.en: his canal 
+62. li-im-du2-ud 
+#tr.en: block up, 
+63. u3 _gesztu2_ 
+#tr.en: and wisdom 
+64. a u-ra-pi2-ISZ 
+#tr.en: not increase 
+65. u-ri2-ISZ 
+#tr.en: and ...
+
+#### witness P223659 (IM 085670)
+&P223659 = RIME 2.01.04.05, ex. 02 & 2.01.04.26, ex. 02 
+#atf: lang akk 
+@tablet 
+@obverse 
+@column 1' 
+1'. [a]-na# 
+>>Q005222 100 
+2'. {[d]}suen# 
+>>Q005222 101 
+3'. [as2-ru]-uk 
+>>Q005222 102 
+4'. [ma]-na#-ma 
+>>Q005222 103 
+5'. [_mu_]-mi 
+>>Q005222 104 
+6'. a# u-sa-si2-ik 
+>>Q005222 105 
+7'. _dul3#_-mi 
+>>Q005222 106 
+8'. [ma-ha-ar] 
+>>Q005222 107 
+9'. [{d}suen] 
+>>Q005222 108 
+10'. [li-zi-iz] 
+>>Q005222 109 
+$ rest broken 
+@column 2' 
+1'. [u-sa-sa3-ku]-ma 
+>>Q000846 008 
+2'. [al _dul3_] 
+>>Q000846 009 
+3'. [na-ra-am-{d}]suen# 
+>>Q000846 010 
+4'. [da-nim] 
+>>Q000846 011 
+5'. [_mu_-su] 
+>>Q000846 012 
+6'. i-sa#-ka3#-[nu]-ma 
+>>Q000846 013 
+7'. _dul3_-mi-me 
+>>Q000846 014 
+8'. i-qa2-bi-u3 
+>>Q000846 015 
+9'. u3 _lu2_-lam 
+>>Q000846 016 
+10'. na-ka3-ra-am 
+>>Q000846 017 
+11'. u-kal2-la-mu-ma 
+>>Q000846 018 
+12'. _mu_-su-me 
+>>Q000846 019 
+@reverse 
+@column 1 
+1. pi5-si4-it,-ma 
+>>Q000846 020 
+2. _mu_-mi 
+>>Q000846 021 
+3. su-ku8-un 
+>>Q000846 022 
+4. i-qa2-bi-u3 
+>>Q000846 023 
+5. {d}suen 
+>>Q000846 024 
+6. be-al 
+>>Q000846 025 
+7. _dul3_ su4#-a 
+>>Q000846 026 
+8-9. u3 {d}inanna 
+>>Q000846 027 
+10. an-nu-ni-tum 
+>>Q000846 028 
+11. an 
+>>Q000846 029 
+12. {d}en-lil2 
+>>Q000846 030 
+13. [dingir]-a-ba4 
+>>Q000846 031 
+14. {[d]}suen# 
+>>Q000846 032 
+15. {[d]}utu# 
+>>Q000846 033 
+$ rest broken 
+@column 2 
+1. [{d}nin-hur]-sag# 
+>>Q000846 050 
+2. u3# 
+>>Q000846 051 
+3. [{d}nin]-tu 
+>>Q000846 052 
+4-5. _nita_ u3# 
+>>Q000846 053 
+6. _mu#_ 
+>>Q000846 054 
+7. [a i-di3-na]-sum4# 
+>>Q000846 055 
+$ rest broken
+
+#### witness P227519 (IM 085457 (Dahok ?))
+&P227519 = RIME 2.01.04.05, ex. 01
+#atf: lang akk
+@tablet
+@obverse
+@column 1
+1. ma-na-ma
+2. _mu_-mi
+3. na-ra-am-{d}suen
+4. da-nim
+5. _lugal_
+6. ki-ib-ra-tim
+7. ar-ba-im
+8. u-sa-sa3-ku-ma
+9. al _dul3_
+10. na-ra-am-{d}suen 
+11. da-nim
+12. _mu_-su
+13. i-sa-ka3-nu-ma
+14. _dul3_-mi-me
+15. i-qa2-bi-u3
+16. u3 _lu2_-lam
+17. na-ka3-ra-am
+18. u-kal2-la-mu-ma
+19. _mu_-su-me
+20. pi5-szix(SU4)-it,-ma
+21. _mu_-mi
+22. su-ku8-un
+23. i-qa2-bi-u3
+24. {d}suen
+25. be-al
+26. _dul3_ su4#-a
+27. u3 {d}inanna
+28. an-nu-ni-tum
+29. an
+30. {d}en-lil2
+31. il3-a-ba4
+32. {d}suen#
+33. {[d]}utu
+@column 2
+1. {d}nergal
+2. {d}u-um
+3. {d}nin-kar-ak
+4. _dingir_ ra-bi2-u3-tum
+5. in _szu-nigin2_-su4-nu
+6. ar-ra-tam2
+7. la-mu-tam2
+8. li-ru-ru-usz
+9. _gidri_
+10. a-na {d}en-lil2
+11. szar-ru-tam2
+12. a-na {d}inanna
+13. a u-ki2-il
+14. mah-ri2-isz
+15. i3-li2-su
+16. a _du_
+17. {d}nin-hur-sag-ga2
+18. u3
+19. {d}nin-tu
+20. _nita_ u3
+21. _mu_
+22. [a] i-di3-na-sum4
+23. {[d]}iszkur
+24. u3 {d}nisaba
+25. si#-ri2-ih-su
+26. a u3#-se-si-ra#
+27. {[d]}en-ki#
+28. _i7_-su
+29. <<a>> li-im-du2-ud
+30. u3 _gesztu2_
+31. a u-ra-pi2-ISZ
+32. u-ri2-ISZ#
+@reverse 
+@column 1
+@m=division caption 1'
+1. [_an-ta x?] NE_
+2. im#-li#-ik
+@m=division caption 2'
+1. _ki-[ta] szagina_
+2. _ki-en-gi ki-uri_
+3. lugal-iri-si
+@m=division caption 3'
+$ traces 
+$ blank space 
+@column 2
+$ blank space

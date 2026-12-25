@@ -1,0 +1,52 @@
+&P461936 = RIME 2.01.01.10 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+$ beginning broken 
+1'. [...]{ki} 
+#tr.en: When the place ... 
+2'. in REC169 
+#tr.en: in battle 
+3'. _sag-gesz-ra_-ni 
+#tr.en: he defeated, 
+4'. [...] 
+#tr.en: ... 
+$ n lines broken 
+5'. _suhusz_-su 
+#tr.en: His foundation 
+6'. li-su2-ha 
+#tr.en: may they (the two gods) tear out, 
+7'. u3 
+#tr.en: and 
+8'. _sze-numun_-su2 
+#tr.en: his seed 
+9'. li-il-qu3-ta2 
+#tr.en: may they pluck up. 
+@surface b 
+1. szar-ru-gi 
+#tr.en: Sargon 
+2. _lugal_ 
+#tr.en: the king.
+
+#### witness P215559 (Sb 00001 + Sb 10482 (A 6392) + Sb 11388 (A 6393) + 1359 + Sb 11387)
+&P215559 = RIME 2.01.01.10, ex. 01
+#atf: lang akk 
+@object vase 
+@surface a 
+@column 1' 
+$ beginning broken 
+1'. [...]{ki} 
+2'. [in] REC169 
+3'. [_sag]-gesz-ra_-ni 
+4'. [...] 
+$ rest broken 
+@column 2' 
+$ beginning broken 
+1'. [_suhusz_-su] 
+2'. [li-su2]-ha# 
+3'. u3 
+4'. _sze-numun_-su2 
+5'. li#-il-qu3-ta2 
+@surface b 
+1. szar-ru-gi 
+2. _lugal_

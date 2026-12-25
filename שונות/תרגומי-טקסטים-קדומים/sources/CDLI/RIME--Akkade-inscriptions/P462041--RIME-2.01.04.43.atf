@@ -1,0 +1,27 @@
+&P462041 = RIME 2.01.04.43 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+2. da-num2 
+#tr.en: the mighty, 
+3. _lugal_ 
+#tr.en: king 
+4. ki-ib-ra-tim 
+#tr.en: of the world quarters 
+5. ar-ba-im 
+#tr.en: the four. 
+$ rest broken
+
+#### witness P217333 (BM — ?)
+&P217333 = RIME 2.01.04.43, ex. 01
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [na-ra-am-{d}suen] 
+2. [da]-num2 
+3. _lugal#_ 
+4. [ki-ib]-ra#-tim 
+5. [ar-ba-im] 
+$ rest broken

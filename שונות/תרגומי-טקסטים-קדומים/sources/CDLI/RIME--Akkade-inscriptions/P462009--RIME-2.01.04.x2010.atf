@@ -1,0 +1,30 @@
+&P462009 = RIME 2.01.04.2010 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. na-ra-am-{d}suen 
+#tr.en: Naram-Sin, 
+2. _lugal_ 
+#tr.en: king 
+3. a-ga-de3{ki} 
+#tr.en: of Agade: 
+4. ARAD2?-{d}en-lil2 
+#tr.en: Warad(?)-Enlil, 
+5. [...]-bu3 
+#tr.en: the ... 
+6. _lugal_ 
+#tr.en: of the king, 
+$ rest broken
+
+#### witness P216605 (OIM A01217)
+&P216605 = RIME 2.01.04.2010, ex. 01
+#atf: lang akk 
+@object gold leaf 
+@surface a 
+1. na-ra-am-{d}suen 
+2. _lugal_ 
+3. a-ga-de3{ki} 
+4. ARAD2#?-{d}en-lil2 
+5. [...]-bu3 
+6. _lugal_ 
+$ rest broken

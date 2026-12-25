@@ -1,0 +1,235 @@
+&P461986 = RIME 2.01.04.10 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+2. da-num2 
+#tr.en: the mighty, 
+3. _lugal_ 
+#tr.en: king 
+4. a-ga-de3{ki} 
+#tr.en: of Agade, 
+5. i3-nu 
+#tr.en: when 
+6. ki-ib-ra-tum 
+#tr.en: the world quarters 
+7. ar-ba-um 
+#tr.en: the four 
+8. isz-ti-ni-isz 
+#tr.en: together 
+9. i-kir-ni-su4 
+#tr.en: revolted against him, 
+10. in ri2-ma-ti 
+#tr.en: through the love 
+11. {d}inanna 
+#tr.en: which the goddess Ištar 
+12. dar-a-mu-su4 
+#tr.en: showed him, 
+13. 1(u@c) la2 1(asz@c) REC169 
+#tr.en: in nine battles 
+14. in _mu_ 1(asz@c) 
+#tr.en: during one year 
+15. isz11-ar-ma 
+#tr.en: he was victorious, 
+16. u3 
+#tr.en: and 
+17. _lugal_-ri2 
+#tr.en: the kings 
+18. szu-ut i-si11-<u3>-nim 
+#tr.en: which had risen (against him), 
+19. i-ik-mi 
+#tr.en: he captured. 
+20. al szi in pu-usz-qi2-im 
+#tr.en: Because from danger 
+21. _suhusz-suhusz_ 
+#tr.en: the foundations 
+22. _iri{ki}_-li2-su 
+#tr.en: of his city 
+23. u-ki2-nu 
+#tr.en: he preserved, 
+24. _iri{ki}_-su 
+#tr.en: (the people of) his city 
+25. isz-te4 
+#tr.en: from 
+26. {d}inanna 
+#tr.en: Ištar 
+27. in e2-an-na-ki-im 
+#tr.en: in the Eanna, 
+28. isz-te4 
+#tr.en: from 
+29. {d}en-lil2 
+#tr.en: Enlil 
+30. in nibru{ki} 
+#tr.en: in Nippur 
+31. isz-te4 
+#tr.en: from 
+32. {d}da-gan 
+#tr.en: Dagan 
+33. in tu-tu-li{ki} 
+#tr.en: in Tuttul, 
+34. isz-te4 
+#tr.en: from 
+35. {d}nin-hur-sag 
+#tr.en: Ninḫursag 
+36. in kesz3{ki} 
+#tr.en: in Keš, 
+37. isz-te4 
+#tr.en: from 
+38. {d}en-ki 
+#tr.en: Ea 
+39. in eridu{ki} 
+#tr.en: in Eridu, 
+40. isz-te4 
+#tr.en: from 
+41. {d}suen 
+#tr.en: Sin 
+42. in uri5{ki} 
+#tr.en: in Ur, 
+43. isz-te4 
+#tr.en: from 
+44. {d}utu 
+#tr.en: Šamaš 
+45. in zimbirx(|AN.UD.KIB.NUN|){ki} 
+#tr.en: in Sippar, 
+46. isz-te4 
+#tr.en: and from 
+47. {d}ne3-iri11-gal 
+#tr.en: Nergal 
+48. in gu2-du8-a{ki} 
+#tr.en: in Kutha, 
+49. i3-li2-isz _iri{ki}_-su-nu 
+#tr.en: into the god of their city 
+50. a-ga-de3{ki} 
+#tr.en: Agade 
+51. i-dar-su-ni-isz 
+#tr.en: requested, 
+52. ma 
+#tr.en: and 
+53. qab2-li 
+#tr.en: in the middle 
+54. a-ga-de3{ki} 
+#tr.en: of Agade 
+55. _e2_-su2 
+#tr.en: a temple to him 
+56. ib-ni-u3 
+#tr.en: they built. 
+57. sza _dub_ 
+#tr.en: The one who the inscription 
+58. su4-a 
+#tr.en: this one 
+59. u-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+60. {d}utu 
+#tr.en: Šamaš 
+61. u3 
+#tr.en: and 
+62. {d}inanna 
+#tr.en: Ištar, 
+63. u3 
+#tr.en: and 
+64. {d}ne3-iri11-gal 
+#tr.en: Nergal 
+65. _maszkim_ 
+#tr.en: the bailiff 
+66. _lugal_ 
+#tr.en: of the king 
+67. u3 
+#tr.en: and 
+68. _szu-nigin2_ i3-li 
+#tr.en: the totality of the gods 
+69. a2-ni-u3-ut 
+#tr.en: (namely) those (mentioned above), 
+70. _suhusz_-su 
+#tr.en: his foundations 
+71. li-su2-hu 
+#tr.en: may they tear out, 
+72. u3 
+#tr.en: and 
+73. _sze-numun_-su 
+#tr.en: his seed 
+74. li-il-qu3-tu 
+#tr.en: may they pluck up.
+
+#### witness P216558 (IM 077823)
+&P216558 = RIME 2.01.04.10, ex. 01 (Bassetki statue)
+#atf: lang akk 
+@object statue 
+@surface a 
+@column 1 
+1. na-ra-am-{d}suen 
+2. da-num2 
+3. _lugal_ 
+4. a-ga-de3{ki} 
+5. i3-nu 
+6. ki-ib-ra-tum 
+7. ar-ba-um 
+8. isz-ti-ni-isz 
+9. i-kir-ni-su4 
+10. in ri2-ma-ti 
+11. {d}inanna 
+12. dar-a-mu-su4 
+13. 1(u@c) la2 1(asz@c) REC169 
+14. in _mu_ 1(asz@c) 
+15. isz11-ar-ma 
+16. u3 
+17. _lugal_-ri2 
+18. szu-ut i-si11-<u3>-nim 
+19. i-ik-mi 
+20. al szi in pu-usz-qi2-im 
+21. _suhusz-suhusz_ 
+22. _iri{ki}_-li2-su 
+23. u-ki2-nu 
+24. _iri{ki}_-su 
+25. isz-te4 
+@column 2 
+1. {d}inanna 
+2. in e2-an-na-ki-im 
+3. isz-te4 
+4. {d}en-lil2 
+5. in nibru{ki} 
+6. isz-te4 
+7. {d}da-gan 
+8. in tu-tu-li{ki} 
+9. isz-te4 
+10. {d}nin-hur-sag 
+11. in kesz3{ki} 
+12. isz-te4 
+13. {d}en-ki 
+14. in eridu{ki} 
+15. isz-te4 
+16. {d}suen 
+17. in uri5{ki} 
+18. isz-te4 
+19. {d}utu 
+20. in zimbirx(|AN.UD.KIB.NUN|){ki} 
+21. isz-te4 
+22. {d}ne3-iri11-gal 
+23. in gu2-du8-a{ki} 
+24. i3-li2-isz _iri{ki}_-su-nu 
+@column 3 
+1. a-ga-de3{ki} 
+2. i-dar-su-ni-isz 
+3. ma 
+4. qab2-li 
+5. a-ga-de3{ki} 
+6. _e2_-su2 
+7. ib-ni-u3 
+8. sza _dub_ 
+9. su4-a 
+10. u-sa-sa3-ku-ni 
+11. {d}utu 
+12. u3 
+13. {d}inanna 
+14. u3 
+15. {d}ne3-iri11-gal 
+16. _maszkim_ 
+17. _lugal_ 
+18. u3 
+19. _szu-nigin2_ i3-li 
+20. a2-ni-u3-ut 
+21. _suhusz_-su 
+22. li-su2-hu 
+23. u3 
+24. _sze-numun_-su 
+25. li-il-qu3-tu

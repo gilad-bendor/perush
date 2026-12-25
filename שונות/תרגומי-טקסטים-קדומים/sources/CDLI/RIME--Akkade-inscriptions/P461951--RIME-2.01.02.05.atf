@@ -1,0 +1,129 @@
+&P461951 = RIME 2.01.02.05 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. ri2-mu-usz2 
+#tr.en: Rīmuš,
+2. _lugal_ 
+#tr.en: king 
+3. _kisz_ 
+#tr.en: of the world, 
+4. i3-nu 
+#tr.en: when 
+5. ka3-za-lu{ki} 
+#tr.en: Kazalu 
+6. _sag-gesz-ra_-ni  
+#tr.en: he conquered, 
+7. in _REC169_  
+#tr.en: in the battle 
+8. ka-za-lu{ki} 
+#tr.en: with Kazallu 
+9. 2(|GESZ'UxKASKAL|) 5(u@c)# [2(asz) _gurusz gurusz_] 
+#tr.en: 12,052 men 
+10. u-sa-am-qi2-it  
+#tr.en: he struck down, 
+11. 1(|GESZ'UxKASKAL|) la2 2(gesz2) 1(u) 6(asz) _szagax(|LU2xESZ2|)_ 
+#tr.en: and 5,864 captives 
+12. _szu-du8-a_ 
+#tr.en: he took. 
+13. u3 
+#tr.en: Further, 
+14. a-sza-re2-ed 
+#tr.en: Ašared, 
+15. _ensi2_ 
+#tr.en: governor 
+16. ka3-za-lu{ki} 
+#tr.en: of Kazallu, 
+17. _szu-du8-a_ 
+#tr.en: he captured, 
+18. u3 
+#tr.en: and 
+19. _bad3_-su 
+#tr.en: his walls 
+20. _i3-gul-gul_ 
+#tr.en: he destroyed. 
+21. sza _dub_ 
+#tr.en: The one who the inscription 
+22. su4-a 
+#tr.en: this one 
+23. u-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+24. {d}en-lil2 
+#tr.en: may the gods Enlil 
+25. u3 
+#tr.en: and 
+26. {d}utu 
+#tr.en: Šamaš 
+27. _suhusz_-su 
+#tr.en: his foundation 
+28. li-su2-ha 
+#tr.en: tear out 
+29. u3 
+#tr.en: and 
+30. _sze-numun_-su 
+#tr.en: his seed 
+31. li-il-qu3-ta2 
+#tr.en: pluck up. 
+$ (Colophon) 
+32. _musz3 ki-gal ki-ta a2 zi-da-na 
+#tr.en: The flat space(?) on the lower socle, on his right side.
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 6 
+$ (RIME 2.01.02.05) 
+1. [...] 
+2. [...] 
+3. [...] 
+4. [...] 
+5. [in] _REC169#_  
+6. ka-za-lu{ki} 
+7. 2(gesz'u@v) 5(u@c)# [2(asz) _gurusz gurusz_] 
+8. u-sa-[am]-qi2-it  
+9. 1(gesz'u@v) la2 2(gesz2) 1(u) 6(asz) _szagax(|LU2xESZ2|)_  
+10. _szu-du8-[a]_ 
+11. u3 
+12. a-sza-[re2-ed] 
+13. _ensi2#_ 
+14. [ka3-za]-lu{ki} 
+15. _[szu]-du8-a_ 
+16. u3 
+17. _bad3_-su 
+18. _i3-gul-gul_ 
+19. sza _dub_ 
+20. su4-[a] 
+21. u-sa-sa3-ku#-ni 
+22. {d}en-lil2 
+23. u3# 
+24. {d}utu# 
+25. _suhusz_-su 
+26. li-su2#-ha 
+27. u3# 
+28. _sze-numun_-su# 
+29. li-il#-qu3-ta2 
+$ (Colophon) 
+30. _musz3 ki-gal ki-ta a2 zi-da-na
+
+#### witness P227510 (Ist Ni 03200)
+&P227510 = RIME 2.01.01.01, ex. 02 & RIME 2.01.01.02, ex. 02 & RIME 2.01.01.03, ex. 02 & RIME 2.01.01.09, ex. 02 & RIME 2.01.01.11 & RIME 2.01.01.12 ex. 02 & RIME 2.01.01.13 ex. 02 & RIME 2.01.01.14 ex. 02 & RIME 2.01.01.15, ex. 02 & RIME 2.01.02.01, ex. 02 & RIME 2.01.02.02, ex. 02 & RIME 2.01.02.03, ex. 02 & RIME 2.01.02.04, ex. 02 & RIME 2.01.02.05, ex. 02 & RIME 2.01.02.06, ex. 02 & RIME 2.01.02.07, ex. 02 & RIME 2.01.02.09, ex. 02 & RIME 2.01.03.01, ex. 07 & RIME 2.01.03.02, ex. 02 & RIME 2.01.03.03, ex. 03 
+@column 6 
+$ (RIME 2.01.02.05) 
+27. ri2-mu-us2 _lugal kisz_ 
+28. i3-nu ka3-za-lu{ki} 
+29. _sag-gesz-ra_-ni 
+30. [in] _REC169#_ ka3-za-lu{ki} 
+31. n 5(u) 2(asz) _gurusz-gurusz_ 
+# RIME: 12,052 
+32. u-sa-am-qi2-it 
+33. n _szagax(|LU2xESZ2|)_ 
+# RIME: 5,864 
+34. _szu-du8-a_ 
+35. u3 a-sza-re2-ed 
+36. _ensi2_ ka3-za-lu{ki} 
+37. _szu#-du8#-a_ 
+38. u3 _bad3_-su# _i3-gul-gul_ 
+39. sza _dub_ su4-a 
+$ (curse omitted by scribe) 
+$ (Colophon) 
+41. _musz3 ki-gal ki-ta_ 
+42. _a2 zi-da-na_
