@@ -36,4 +36,4 @@ Fix what you find in place. Where you are not sure, leave the line, add `?` or a
 - Report back in under 400 words, with **the commonest slips** you found (they go to the next reviewer).
 
 ## The commonest slips so far
-(filled after each review)
+**R0a (the fixed strings; 124 of 1,074 rows):** unvocalized words heard as others (`לברך` "to bless", `לשד` "for a demon", `לבלילה` "for the night", `בדוד`, `השוק`, `לפי־`, `על פי`, `לצינון` "for a cold"); comic or modern phrases (`הקרבת מוגלה`, `ישתה ארבעה בקרים`); *n sḏm.n=f* as a past (it is "does not / cannot"); statives that describe the drug rendered as new instructions; passives rendered as commands; two lemmas swapped (*wšš* / *fgn*); a word the scribe left out without ⟨ ⟩.
