@@ -25,3 +25,4 @@ Fix what you find in place, the `>` line and its bullets together. Where you are
 
 ## The commonest slips so far
 (earlier rounds: translator brief §6)
+- (R1, FS; 20 of 311 lines changed, some 25 notes, 4 headings) 1. Notes, intro and key findings that claim more than the line (a question told as a ban; a general saying told as said of the son; a tone the line does not have). 2. A guess without a star; a doubtful *reading* marked `*…*` instead of `?`. 3. Preterite or perfect rendered as a present, and the reverse. 4. Hebrew that reads as something else: `מבין בנים` ("understanding sons") → `מתוך בנים`, `בהיותי בן` ("while I was a son"), `המשמש עליו`, `דבר`. 5. Small additions without `( )`; restored words stated as fact in headings.
