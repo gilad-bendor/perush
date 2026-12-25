@@ -137,6 +137,8 @@ DEAPS/*
 # Rozzi 2024 (CC BY 4.0): the PDF and its text extraction are re-obtained, our two tables are committed
 Rozzi-2024--Akkadian-Great-Hymns/*.pdf
 Rozzi-2024--Akkadian-Great-Hymns/*--layout.txt
+Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/*
+!Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/README.md
 # Early Buddhism (Round 13 run 3, 2026-12-25): SuttaCentral's bilara-data is CC0; the PTS 1995 e-text CC BY-SA, the Udānavarga CC BY-NC-SA
 !GRETIL/dhampdou.htm
 !GRETIL/sa_udAnavarga.xml

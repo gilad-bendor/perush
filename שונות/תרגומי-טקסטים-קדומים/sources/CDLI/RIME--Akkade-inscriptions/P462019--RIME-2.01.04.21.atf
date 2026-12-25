@@ -1,0 +1,67 @@
+&P462019 = RIME 2.01.04.21 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+$ beginning broken 
+1'. [...] 
+#tr.en: ... 
+2'. a-na ha-ra-bi2 _pa4_ 
+#tr.en: to the stream Ḫarabi, 
+3'. n _da-na_ n _esz2-gid2_ 
+#tr.en: ... double-miles and ... rope-lengths 
+4'. 1(asz) _u4 i3-gen_ 
+#tr.en: he went in 1 day. 
+5'. isz-tu4 
+#tr.en: From 
+6'. ha-ra-bi2 _pa4_ 
+#tr.en: the stream Ḫarabi 
+7'. a-na na-hur{ki} 
+#tr.en: to Nahur, 
+8'. n _da-na_ 1(asz) _esz2-gid2_ 
+#tr.en: ... double-miles and 1 rope-length 
+9'. 1(asz) _u4 i3-gen_ 
+#tr.en: he went in 1 day. 
+$ n lines broken 
+10'. 2(asz) _da-na_ 1(u@c) 2(asz) _esz2-gid2_ 
+#tr.en: 2 double-miles and 12 rope-lengths 
+11'. 1(asz) _u4 i3-gen_ 
+#tr.en: he went in 1 day. 
+12'. isz-tu4 
+#tr.en: From 
+13'. gur-da{ki} 
+#tr.en: Kurda 
+14'. a-na a-zu-hi-num2{ki} 
+#tr.en: to Azuhinnum 
+15'. 1(asz) 1/2(asz) _da-na_ 3(asz) _esz2-gid2_ 
+#tr.en: 1 and 1/2 double-miles and 1 rope-lengths 
+16'. 1(asz) _u4 i3-gen_ 
+#tr.en: he went in 1 day. 
+$ rest broken
+
+#### witness P216619 (NBC 11428)
+&P216619 = RIME 2.01.04.21, ex. 01
+#atf: lang akk 
+@object stele 
+@surface a 
+@column 1' 
+$ beginning broken 
+1'. [...] 
+2'. [a-na ha]-ra-bi2# _pa4_ 
+3'. [n] _da#-na_ [n _esz2]-gid2_ 
+4'. [1(asz) _u4] i3#-gen_ 
+5'. [isz]-tu4 
+6'. [ha-ra]-bi2 _pa4_ 
+7'. [a-na] na#-hur{ki} 
+8'. [n _da]-na_ 1(asz) [_esz2-gid2_] 
+9'. [1(asz) _u4 i3-gen_] 
+$ rest broken 
+@column 2' 
+$ beginning broken 
+1'. 2(asz) _da#-[na_] 1(u@c) 2(asz) [_esz2-gid2_] 
+2'. 1(asz) _u4 i3-[gen_] 
+3'. isz-tu4# 
+4'. gur-[da{ki}] 
+5'. a-na a-zu#-hi-num2{[ki]} 
+6'. 1(asz) 1/2(asz) _da-[na_] 3(asz) [_esz2-gid2_] 
+7'. 1(asz) _u4# [i3-gen_] 
+$ rest broken

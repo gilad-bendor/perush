@@ -1,0 +1,47 @@
+&P461989 = RIME 2.01.04.1003 composite 
+#atf: lang akk 
+@object composite text 
+1. [{d}na-ra-am-{d}suen]
+#tr.en: Naram-Sin,
+2. [_lugal_]
+#tr.en: king
+3. [ki-ib-ra-tim]
+#tr.en: of the world quarters
+4. [ar-ba-im]
+#tr.en: the four,
+5. [in]
+#tr.en: from
+6. [_nam-ra-ak_]
+#tr.en: the booty
+7. [x]{ki}
+#tr.en: of the place ...,
+8. [a]-na
+#tr.en: to
+9. [{d}en]-lil2#
+#tr.en: Enlil
+10. [in nibru{ki}]
+#tr.en: in the city Nippur
+11. _a mu#-[ru]_
+#tr.en: he dedicated it (this object).
+$ double ruling
+
+#### witness P227521 (N 0202 + N 4007 + N 4930)
+&P227521 = RIME 2.01.04.12 & 50 & 1002-1003, ex. 01 
+@column 3 
+$ (RIME 2.01.04.1003) 
+1. [{d}na-ra-am-{d}suen] 
+2. [_lugal_] 
+3. [ki-ib-ra-tim] 
+4. [ar-ba-im] 
+5. [in] 
+6. [_nam-ra-ak_] 
+7. [x]{ki} 
+8. [a]-na 
+9. [{d}en]-lil2# 
+10. [in nibru{ki}] 
+11. _a mu#-[ru]_ 
+$ double ruling 
+@column 4 
+$ beginning broken 
+1'. [...]-x-x 
+$ double ruling

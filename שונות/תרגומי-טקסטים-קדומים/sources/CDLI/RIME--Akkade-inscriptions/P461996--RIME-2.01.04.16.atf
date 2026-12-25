@@ -1,0 +1,59 @@
+&P461996 = RIME 2.01.04.16 composite 
+#atf: lang sux 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin, 
+2. ba-dim2 
+#tr.en: builder 
+3. e2 {d}inanna 
+#tr.en: of the house of Ištar.
+
+#### witness P216587 (OIM A00458)
+&P216587 = RIME 2.01.04.16, ex. 01
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+1. {d}na-ra-am#-{d}suen 
+2. ba-dim2 
+3. e2 {d}inanna
+
+#### witness P216588 (KVM 32.1198)
+&P216588 = RIME 2.01.04.16, ex. 02
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}inanna 
+@surface b 
+# mirror image
+
+#### witness P254174 (MS 5106)
+&P254174 = RIME 2.01.04.16, ex. add03
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+1. {d}na-ra-am#-{d}suen 
+2. ba-dim2 
+3. e2 {d}inanna
+
+#### witness P333339 (OIM A00456)
+&P333339 = RIME 2.01.04.16, ex. add05
+#atf: lang sux
+@object brick stamp
+@surface a
+1. {d#}na-ra-am-{d#}suen
+2. ba#-dim2#
+3. e2 {d}inanna#
+$ (mirror image)
+
+#### witness P333340 (OIM A00457)
+&P333340 = RIME 2.01.04.16, ex. add04
+#atf: lang sux
+@object brick stamp
+@surface a
+1. {d}na-ra-am-{d}suen
+2. ba-dim2
+3. e2 {d}inanna
+$ (mirror image)

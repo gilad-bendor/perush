@@ -1,0 +1,225 @@
+&P461931 = RIME 2.01.01.06 composite 
+#atf: lang akk 
+@object composite text 
+@surface a  
+1. sar-ru-GI 
+#tr.en: Sargon, 
+2. _lugal_ 
+#tr.en: king 
+3. a-ka3-de3{ki} 
+#tr.en: of Agade, 
+4. _maszkim-gi4_ 
+#tr.en: bailiff 
+5. {d}inanna 
+#tr.en: of Ištar, 
+6. _[lugal] kisz_ 
+#tr.en: king of the world, 
+7. _[pa4]-szesz an_ 
+#tr.en: pašeš-priest of An, 
+8. _ensi2_ 
+#tr.en: (chief) governor 
+9. {d}en-lil2 
+#tr.en: for Enlil: 
+10. i3-[nu] 
+#tr.en: When 
+11. {d}en-lil2 
+#tr.en: Enlil  
+12. _di-ku5_-su 
+#tr.en: a verdict for him 
+13. i-di3-nu-ma 
+#tr.en: rendered, 
+14. u3 
+#tr.en: and 
+15. unu{ki} 
+#tr.en: Uruk 
+16. __sag-gesz-ra_-[ni]  
+#tr.en: he conquered, 
+17. [...] 
+#tr.en: ... 
+18. [...] 
+#tr.en: ... 
+19. [...] 
+#tr.en: ... 
+20. x [...] 
+#tr.en: ... 
+21. x [...] 
+#tr.en: ... 
+22. a-[na] 
+#tr.en: to 
+23. {[d]}en-[lil2] 
+#tr.en: Enlil 
+24. _[a] mu-ru_ 
+#tr.en: he dedicated it (this object), 
+25. u3 
+#tr.en: and 
+26. nibru{ki} 
+#tr.en: Nippur 
+27. a-na 
+#tr.en: for 
+28. {d}en-lil2 
+#tr.en: Enlil 
+29. u-li-il 
+#tr.en: he purified. 
+$ (Caption 1) 
+30. sar-ru-GI 
+#tr.en: Sargon, 
+31. _lugal_ 
+#tr.en: king 
+32. _kalam-ma{ki}_ 
+#tr.en: of the nation, 
+33. szu {d}en-lil2 
+#tr.en: he to whom Enlil 
+34. ma-hi-ra 
+#tr.en: a rival 
+35. la i-di3-nu-sum6 
+#tr.en: did not give. 
+$ (Colophon 1)  
+36. _mu-[sar-ra]_ 
+#tr.en: Inscription 
+37. _ki-[gal]-la 
+#tr.en: which on the socle 
+38. _a-ab-sar_ 
+#tr.en: was written. 
+$ (Caption 2) 
+39. lugal-za3-ge-si 
+#tr.en: Lugalzagesi, 
+40. _en_ 
+#tr.en: lord 
+41. szu unu{ki} 
+#tr.en: of Uruk 
+42. _lugal_ 
+#tr.en: and king 
+43. szu uri2{ki} 
+#tr.en: of Ur. 
+$ (Curse formula) 
+44. sza _dub_ 
+#tr.en: The one who the inscription 
+45. su4-a 
+#tr.en: this one 
+46. u-sa-sa3-ku-[ni] 
+#tr.en: shall remove, 
+47. {d}en-lil2 
+#tr.en: may Enlil 
+4. u3 
+#tr.en: and 
+49. {d}utu 
+#tr.en: Šamaš 
+50. _suhusz_-su 
+#tr.en: his foundation 
+51. li-su2-ha 
+#tr.en: tear out, 
+52. u3 
+#tr.en: and 
+53. _sze-numun_-su 
+#tr.en: his seed 
+54. li-il-qu3-ta2 
+#tr.en: may they pluck up. 
+55. ma-ma-na 
+#tr.en: Anyone who 
+56. _dul3_ 
+#tr.en: the statue 
+57. su4-a 
+#tr.en: this one 
+58. u-a-ha-ru 
+#tr.en: shall set aside, 
+59. {d}en-lil2 
+#tr.en: may Enlil 
+60. _mu_-su 
+#tr.en: his name 
+61. li-a-hirx(|HA+SZU|) 
+#tr.en: set aside, 
+62. _{gesz}tukul_-su 
+#tr.en: and his weapon 
+63. li-isz-bir5 
+#tr.en: may he break. 
+64. mah-ri2-is2 
+#tr.en: Before 
+65. {d}en-lil2 
+#tr.en: Enlil 
+66. e# _du_ 
+#tr.en: may he not walk. 
+$ (Colophon 2) 
+67. _mu-sar-ra_ 
+#tr.en: Inscription 
+68. _murgu_ lugal-za3-ge-si 
+#tr.en: on the back of Lugalzagesi.
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 9 
+$ (RIME 2.01.01.06) 
+50. sar-ru-GI 
+51. _lugal_ 
+52. a-ka3-de3{ki} 
+53. _maszkim-gi4_ 
+54. {d#}inanna# 
+55. _[lugal] kisz#_ 
+56. _[pa4]-szesz# an_ 
+57. _ensi2_ 
+58. {d}en-lil2 
+@column 10 
+1. i3-[nu] 
+2. {d}en#-lil2 
+3. _di-ku5_-su 
+4. i-di3#-nu-ma# 
+5. u3 
+6. unu{ki} 
+7. __sag-gesz-[ra_-ni]  
+8. [...]  
+9. [...]  
+10. [...]  
+11. x [...]  
+12. x [...]   
+13. a-[na] 
+14. {[d]}en#-[lil2] 
+15. _[a] mu#-ru_ 
+16. u3 
+17. nibru{ki} 
+18. a-na 
+19. {d}en-lil2 
+20. u-li-il 
+$ (Caption 1) 
+21. sar-ru-GI 
+22. _lugal_ 
+23. _kalam-ma{ki}_ 
+24. szu {d}en-lil2 
+25. ma-hi-ra 
+26. la i-di3-nu-sum6 
+$ (Colophon 1) 
+27. _mu#-[sar-ra]_ 
+28. _ki#-[gal]-la 
+29. _a-ab-sar_ 
+$ (Caption 2) 
+30. lugal-za3-ge-si 
+31. _en_ 
+32. szu unu{ki} 
+33. _lugal_ 
+34. szu uri2{ki} 
+$ (Curse formula) 
+35. sza _dub_ 
+36. su4-a# 
+37. u-sa-sa3-ku-[ni] 
+38. {d}en-lil2# 
+39. u3  
+40. {d}utu 
+41. _suhusz_-su 
+42. li-su2-ha# 
+43. u3 
+44. _sze-numun_-su 
+45. li-il-qu3-ta2 
+46. ma-ma-na 
+#tr.en: Anyone who 
+47. _dul3_ 
+48. su4-a 
+49. u-a#-ha#-ru 
+50. {d}en-lil2 
+51. _mu_-su 
+52. li-a-hirx(|HA+SZU|) 
+53. _{gesz}tukul_-su 
+54. li-isz-bir5 
+55. mah-ri2-is2 
+56. {d}en-lil2 
+57. e# _du_ 
+$ (Colophon 2) 
+58. _mu-sar-ra_ 
+59. _murgu_ lugal-za3-ge-si

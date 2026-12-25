@@ -1,0 +1,73 @@
+&P461961 = RIME 2.01.02.15 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. a-na 
+#tr.en: To 
+2. {d}suen 
+#tr.en: Sin, 
+3. ri2-mu-usz 
+#tr.en: Rimuš, 
+4. _lugal_ 
+#tr.en: king 
+5. _kisz_ 
+#tr.en: of the world, 
+6. i3-nu 
+#tr.en: when 
+7. elam{ki} 
+#tr.en: Elam 
+8. u3 
+#tr.en: and 
+9. pa2-ra-ah-szum2{ki} 
+#tr.en: Paraḫšum 
+10. _sag-gesz-ra_-ni 
+#tr.en: he conquered, 
+11. in _nam-ra-ak_ 
+#tr.en: from the booty 
+12. elam{ki} 
+#tr.en: of Elam 
+13. _a mu-ru_ 
+#tr.en: he dedicated (this).
+
+#### witness P214853 (IM —)
+&P214853 = RIME 2.01.02.15, ex. 01
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. a-na# 
+2. {d}suen# 
+3. ri2#-[mu-usz] 
+4. _lugal#_ 
+5. _kisz#_ 
+6. i3#-[nu] 
+7. [elam{ki}] 
+8. [u3] 
+9. [pa2-ra-ah-szum2{ki}] 
+10. [_sag-gesz-ra_-ni] 
+11. [in _nam-ra-ak_] 
+12. [elam{ki}] 
+13. [_a mu-ru_] 
+@reverse 
+$ blank space
+
+#### witness P214854 (OIM A09040)
+&P214854 = RIME 2.01.02.15, ex. 02
+#atf: lang akk 
+# reconstruction 
+@object bowl 
+@surface a 
+1. a-na# 
+2. {d}suen# 
+3. ri2#-[mu-usz] 
+4. _lugal#_ 
+5. _kisz#_ 
+6. i3#-[nu] 
+7. [elam{ki}] 
+8. [u3] 
+9. [pa2-ra-ah-szum2{ki}] 
+10. [_sag-gesz-ra_-ni] 
+11. [in _nam-ra-ak_] 
+12. [elam{ki}] 
+13. [_a mu-ru_] 
+@reverse 
+$ blank space

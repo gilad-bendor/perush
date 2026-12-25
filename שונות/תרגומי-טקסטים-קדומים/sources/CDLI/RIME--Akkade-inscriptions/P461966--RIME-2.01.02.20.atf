@@ -1,0 +1,793 @@
+&P461966 = RIME 2.01.02.20 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. ri2-mu-usz 
+#tr.en: Rimuš, 
+>>Q000843 001 
+2. _lugal_ 
+#tr.en: king 
+>>Q000843 002 
+3. _kisz_ 
+#tr.en: of the world. 
+>>Q000843 003
+
+#### witness P212434 (Ashm 1937-0652)
+&P212434 = RIME 2.01.02.20, ex. 44
+#atf: lang akk 
+# reconstruction 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+2. _lugal_ 
+3. _kisz_
+
+#### witness P216439 (CBS 08840)
+&P216439 = RIME 2.01.02.20, ex. add53
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [ri2-mu]-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216444 (CBS 08847a)
+&P216444 = RIME 2.01.02.20, ex. add54
+#atf: lang akk
+@object vase
+@surface a 
+1. ri2-mu-usz#
+>>Q000843 001 
+2. _lugal#_
+>>Q000843 002 
+3. _kisz#_
+>>Q000843 003
+
+#### witness P216476 (CBS 10131)
+&P216476 = RIME 2.01.02.20, ex. add57
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2#-mu#-[usz] 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. [...] 
+>>Q000843 003
+
+#### witness P216478 (CBS 10139)
+&P216478 = RIME 2.01.02.20, ex. add58
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [ri2-mu]-usz# 
+>>Q000843 001 
+$ rest broken
+
+#### witness P216494 (AO 00184)
+&P216494 = RIME 2.01.02.20, ex. 01
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216498 (CBS 08878a)
+&P216498 = RIME 2.01.02.20, ex. 13
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [ri2]-mu#-usz 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. [...] 
+>>Q000843 003
+
+#### witness P216499 (CBS 08881a)
+&P216499 = RIME 2.01.02.20, ex. 14
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2#-[mu-usz] 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216500 (CBS 08882 + CBS 08901)
+&P216500 = RIME 2.01.02.20, ex. 15
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [ri2]-mu#-usz 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216501 (CBS 08883a)
+&P216501 = RIME 2.01.02.20, ex. 16
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [ri2-mu]-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216502 (CBS 08884a)
+&P216502 = RIME 2.01.02.20, ex. 17
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2#-mu-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. [...] 
+>>Q000843 003
+
+#### witness P216503 (CBS 08886a)
+&P216503 = RIME 2.01.02.20, ex. 18
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [ri2]-mu#-usz 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216504 (CBS 08887a)
+&P216504 = RIME 2.01.02.20, ex. 19
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [ri2-mu-usz] 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216505 (AO 03282)
+&P216505 = RIME 2.01.02.20, ex. 02
+#atf: lang akk 
+@object cone 
+@surface a 
+1. ri2#-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216506 (CBS 08898a)
+&P216506 = RIME 2.01.02.20, ex. 20
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. [...] 
+>>Q000843 003
+
+#### witness P216507 (CBS 08770a + CBS 08899a)
+&P216507 = RIME 2.01.02.20, ex. 21
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216508 (CBS 08900bis)
+&P216508 = RIME 2.01.02.20, ex. 22
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [ri2-mu]-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216509 (CBS 09285)
+&P216509 = RIME 2.01.02.20, ex. 23
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [ri2-mu]-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216510 (CBS 09286)
+&P216510 = RIME 2.01.02.20, ex. 24
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [...] 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. [...] 
+>>Q000843 003
+
+#### witness P216511 (CBS 09287)
+&P216511 = RIME 2.01.02.20, ex. 25
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [...] 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216512 (CBS 09289)
+&P216512 = RIME 2.01.02.20, ex. 26
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [...] 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216513 (CBS 09299)
+&P216513 = RIME 2.01.02.20, ex. 27
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216514 (CBS 10102)
+&P216514 = RIME 2.01.02.20, ex. 28
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. _kisz_ 
+>>Q000843 003
+
+#### witness P216515 (CBS 10110)
+&P216515 = RIME 2.01.02.20, ex. 29
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [ri2-mu]-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216516 (AO 00189)
+&P216516 = RIME 2.01.02.20, ex. 03
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216518 (unknown)
+&P216518 = RIME 2.01.02.20, ex. 31
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216519 (unknown)
+&P216519 = RIME 2.01.02.20, ex. 32
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216520 (OIM A31306)
+&P216520 = RIME 2.01.02.20, ex. 33
+#atf: lang akk 
+# reconstruction 
+@object vase 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216521 (IM 070541)
+&P216521 = RIME 2.01.02.20, ex. 34
+#atf: lang akk 
+# reconstruction 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216522 (BM 091019 (was BM 012161))
+&P216522 = RIME 2.01.02.20, ex. 35
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. ri2#-[mu-usz] 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216523 (CBS 14932)
+&P216523 = RIME 2.01.02.20, ex. 36
+#atf: lang akk 
+@object mace head 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216524 (BM 116435)
+&P216524 = RIME 2.01.02.20, ex. 37
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu-usz# 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216525 (IM 000113)
+&P216525 = RIME 2.01.02.20, ex. 38
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216526 (BM 117148)
+&P216526 = RIME 2.01.02.20, ex. 39
+#atf: lang akk 
+# reconstruction 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+2. _lugal_ 
+3. _kisz_
+
+#### witness P216527 (unknown)
+&P216527 = RIME 2.01.02.20, ex. 04
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216528 (IM 016702)
+&P216528 = RIME 2.01.02.20, ex. 40
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216529 (IM —)
+&P216529 = RIME 2.01.02.20, ex. 41
+#atf: lang akk 
+# reconstruction 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+2. _lugal_ 
+3. _kisz_
+
+#### witness P216530 (VA 05298 ?)
+&P216530 = RIME 2.01.02.20, ex. 42
+#atf: lang akk 
+@object mace head 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216531 (BM 127340)
+&P216531 = RIME 2.01.02.20, ex. 43
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [ri2]-mu-usz 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P216532 (YBC 02189)
+&P216532 = RIME 2.01.02.20, ex. 45
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216533 (YBC 02333)
+&P216533 = RIME 2.01.02.20, ex. 46
+#atf: lang akk 
+@object jar 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216534 (VA 03325)
+&P216534 = RIME 2.01.02.20, ex. 47
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216535 (AO 21404)
+&P216535 = RIME 2.01.02.20, ex. 48
+#atf: lang akk 
+@object shell 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216537 (CBS 08839)
+&P216537 = RIME 2.01.02.20, ex. 05
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216538 (IM 013679)
+&P216538 = RIME 2.01.02.20, ex. 50
+#atf: lang akk 
+# reconstruction 
+@object vase 
+@surface a 
+1. ri2-mu-usz 
+2. _lugal_ 
+3. _kisz_
+
+#### witness P216539 (PMLC)
+&P216539 = RIME 2.01.02.20, ex. 51
+#atf: lang akk 
+@object disk 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P216540 (BLMJ 0118)
+&P216540 = RIME 2.01.02.20, ex. 52
+#atf: lang akk 
+@object disk 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P227618 (Erm 14397)
+&P227618 = RIME 2.01.02.20, ex. 49
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P263662 (CBS 08848a)
+&P263662 = RIME 2.01.02.20, ex. add55
+#atf: lang akk
+@object vase
+@surface a 
+1. ri2-mu-usz#
+>>Q000843 001 
+2. _lugal#_
+>>Q000843 002 
+3. _kisz#_
+>>Q000843 003
+
+#### witness P263663 (CBS 08849a)
+&P263663 = RIME 2.01.02.20, ex. add56
+#atf: lang akk
+@object vase
+@surface a 
+1. [ri2-mu]-usz#
+>>Q000843 001 
+2. _lugal#_
+>>Q000843 002 
+3. [_kisz_]
+>>Q000843 003
+
+#### witness P263665 (CBS 08850a)
+&P263665 = RIME 2.01.02.20, ex. add59 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu#-[usz] 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. [...] 
+>>Q000843 003
+
+#### witness P263666 (CBS 08851 + CBS 09684)
+&P263666 = RIME 2.01.02.20, ex. add62 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2#-mu#-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P263685 (CBS 08870a)
+&P263685 = RIME 2.01.02.20, ex. 06 
+#atf: lang akk 
+@object goblet 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P263686 (CBS 08872a)
+&P263686 = RIME 2.01.02.20, ex. 07 
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [ri2-mu-usz] 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P263687 (CBS 08873a)
+&P263687 = RIME 2.01.02.20, ex. 08 
+#atf: lang akk 
+@object goblet 
+@surface a 
+1. [ri2]-mu#-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P263688 (CBS 08832 + CBS 08874a)
+&P263688 = RIME 2.01.02.20, ex. 09 
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [ri2-mu]-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P263689 (CBS 08875a)
+&P263689 = RIME 2.01.02.20, ex. 10 
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [ri2]-mu#-usz 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P263691 (CBS 08876a)
+&P263691 = RIME 2.01.02.20, ex. 11 
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [ri2-mu-usz] 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P263692 (CBS 08877a)
+&P263692 = RIME 2.01.02.20, ex. 12 
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. [ri2-mu-usz] 
+>>Q000843 001 
+2. [_lugal_] 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P263696 (CBS 08880a)
+&P263696 = RIME 2.01.02.20, ex. add60 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [ri2-mu]-usz# 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P263701 (CBS 08885a)
+&P263701 = RIME 2.01.02.20, ex. add63 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2-mu#-[usz] 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. _kisz#_ 
+>>Q000843 003
+
+#### witness P264982 (CBS 09664)
+&P264982 = RIME 2.01.02.20, ex. add64
+#atf: lang sux
+@object vessel
+@surface a
+1. ri2-mu#-[usz]
+>>Q000843 001
+2. _lugal#_
+>>Q000843 002
+3. _kisz#_
+>>Q000843 003
+
+#### witness P265381 (CBS 10126)
+&P265381 = RIME 2.01.02.20, ex. add65
+#atf: lang sux
+@object vessel
+@surface a
+1. [...]
+>>Q000843 001
+2. _lugal#_
+>>Q000843 002
+3. _kisz#_
+>>Q000843 003
+
+#### witness P265402 (CBS 10149)
+&P265402 = RIME 2.01.02.20, ex. add66
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. ri2-mu-usz 
+>>Q000843 001 
+2. _lugal#_ 
+>>Q000843 002 
+3. [...] 
+>>Q000843 003
+
+#### witness P269961 (CBS 19916)
+&P269961 = RIME 2.01.02.20, ex. add61 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. ri2#-mu-usz# 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_ 
+>>Q000843 003
+
+#### witness P405777 (SM 1893.05.043)
+&P405777 = RIME 2.01.02.20, ex. add67 
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. ri2-mu-usz# 
+>>Q000843 001 
+2. _lugal_ 
+>>Q000843 002 
+3. _kisz_  
+>>Q000843 003

@@ -1,0 +1,38 @@
+&P462044 = RIME 2.01.04.46 composite
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. na-ra-am-{d}suen 
+#tr.en: Naram-Sin, 
+2. _lugal_ ki-ib-ra-at 
+#tr.en: king of the world quarters 
+3. ar-ba-im 
+#tr.en: the four, 
+4. [...] x 
+#tr.en: ... 
+5. [...] x 
+#tr.en: ... 
+$ n lines broken 
+6'. i3-li-su 
+#tr.en: ...-ilišu, 
+7'. sza ku-ra-ri-di 
+#tr.en: ... . 
+8'. na-ru-u2 sza a-ku-s,i2{ki} 
+#tr.en: Stele of Akusum
+
+#### witness P227528 (NMSDeZ — ?)
+&P227528 = RIME 2.01.04.46, ex. 01
+#atf: lang akk
+@tablet
+@obverse
+1. na-ra-am-[{d}suen] 
+2. _lugal_ ki-ib-ra-at# 
+3. ar-ba-im# 
+4. [...] x 
+5. [...] x 
+$ rest broken 
+@reverse 
+$ beginning broken 
+1'. i3#-li-su 
+2'. sza ku-ra-ri-di 
+3'. na#-ru-u2 sza a#-[ku]-s,i2{ki}

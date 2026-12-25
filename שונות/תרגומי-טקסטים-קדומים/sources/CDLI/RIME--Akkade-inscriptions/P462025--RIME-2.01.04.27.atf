@@ -1,0 +1,52 @@
+&P462025 = RIME 2.01.04.27 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+2. da-num2 
+#tr.en: the mighty, 
+3. _lugal_ 
+#tr.en: king 
+4. ki-ib-ra-tim 
+#tr.en: of the world quarters 
+5. ar-ba-im 
+#tr.en: the four, 
+6. _sag-gesz-ra_ 
+#tr.en: conqueror 
+7. ar-ma-nim{ki} 
+#tr.en: of Armanum 
+8. u3 
+#tr.en: and 
+9. eb-la{ki} 
+#tr.en: Ebla.
+
+#### witness P216630 (IMJ 74.049.0099)
+&P216630 = RIME 2.01.04.27, ex. 03
+#atf: lang akk 
+@object macehead 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. da-num2 
+3. _lugal_ 
+4. ki-ib-ra-tim 
+5. ar-ba-im 
+6. _sag-gesz-ra_ 
+7. ar-ma-nim{ki} 
+8. u3 
+9. eb-la{ki}
+
+#### witness P222950 (MRAH O.0710)
+&P222950 = RIME 2.01.04.27, add04 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. da-num2 
+3. _lugal_ 
+4. ki-ib-ra-tim 
+5. ar-ba-im 
+6. _sag-gesz-ra_ 
+7. ar-ma-nim{ki} 
+8. u3 
+9. eb-la{ki}

@@ -1,0 +1,129 @@
+&P461955 = RIME 2.01.02.09 composite 
+#atf: lang akk 
+@object composite text 
+@surface a
+1. [ri2]-mu-usz 
+#tr.en: Rīmuš, 
+2. _lugal_ 
+#tr.en: king 
+3. _kisz_ 
+#tr.en: of the world, 
+4. [{d}en-lil2] 
+#tr.en: Enlil 
+5. [_kalam-ma{ki}] 
+#tr.en: the country, 
+9. ka3-la-ma
+#tr.en: all of it, 
+10. i-di3-sum6
+#tr.en: he gave to him. 
+11. ti-a-am-tam2
+#tr.en: The Sea
+12. a-li2-tam2
+#tr.en: the Upper
+13. u3
+#tr.en: and
+14. sa#-pil2-tam2
+#tr.en: the Lower
+15. u3
+#tr.en: and 
+16. _sa-tu_-e
+#tr.en: the mountain lands,
+17. ka3-la-su-nu-ma
+#tr.en: all of them,
+18. a-na
+#tr.en: for 
+19. {d}en-lil2
+#tr.en: Enlil
+20. u-ka3-al
+#tr.en: he holds.
+21. sza _dub_
+#tr.en: The one who the inscription
+22. su4-a
+#tr.en: this one
+23. u-sa-sa3-ku-ni
+#tr.en: shall remove,
+24. {d}en-lil2
+#tr.en: may Enlil
+25. u3
+#tr.en: and
+26. {d}utu
+#tr.en: Šamaš
+27. _suhusz_-su
+#tr.en: his foundation
+28. li-su2-ha
+#tr.en: tear out
+29. u3
+#tr.en: and
+30. _sze-numun_-su
+#tr.en: his seed
+31. li-il-qu3-ta2
+#tr.en: pluck up.
+$ (Colophon 1)
+32. mu-sar-ra ki-gal-ba
+#tr.en: Inscription on its socle.
+$ (Caption)
+33. ri2-mu-us2
+#tr.en: Rīmuš,
+34. _lugal_
+#tr.en: king
+35. _kisz_
+#tr.en: of the world,
+36. _sag-gesz-ra_
+#tr.en: conqueror
+37. elam{ki}
+#tr.en: of Elam
+38. [u3]
+#tr.en: and
+39. pa2-ra-[ah-sum{ki}]
+#tr.en: Paraḫšum.
+@m=division colophon 2
+40. za3-ga-[na a-ab-sar]
+#tr.en: It was written on his shoulder.
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 11 
+$ (RIME 2.01.02.09) 
+1. [...] 
+2. [...] 
+3. [...] 
+4. [...] 
+5. [...] 
+6. [...] 
+7. [...] 
+8. [...] 
+9. ka3#-la#-ma# 
+10. i-di3-sum6 
+11. ti-a-am-tam2 
+12. a-li2-tam2 
+13. u3 
+14. sa#-pil2-tam2 
+15. u3 
+16. _[sa]-tu_-e 
+17. ka3-la-su-nu-ma 
+18. a-na 
+19. {d}en-lil2 
+20. u-ka3-al 
+21. sza _dub_ 
+22. su4-a 
+23. u-sa-sa3-ku-ni 
+24. {d}en-lil2 
+25. u3 
+26. {d}utu 
+27. _suhusz_-su 
+28. li-su2-ha# 
+29. u3 
+30. _sze-numun#_-su 
+31. li-il-qu3-ta2 
+$ (Colophon 1) 
+32. mu-sar-ra ki#-gal-ba 
+$ (Caption) 
+33. ri2-mu-us2 
+34. _lugal_ 
+35. _kisz_ 
+36. _sag-gesz-ra#_ 
+37. elam#{ki} 
+38. [u3] 
+39. pa2#-ra#-[ah-sum{ki}] 
+$ (Colophon 2) 
+40. za3#-ga#-[na a-ab-sar]

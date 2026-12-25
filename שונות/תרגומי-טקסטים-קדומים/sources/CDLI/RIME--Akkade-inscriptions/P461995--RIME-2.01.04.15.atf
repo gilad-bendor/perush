@@ -1,0 +1,150 @@
+&P461995 = RIME 2.01.04.15 composite 
+#atf: lang sux 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin, 
+2. ba-dim2 
+#tr.en: builder 
+3. e2 {d}en-lil2 
+#tr.en: of the temple of the god Enlil.
+
+#### witness P216560 (HS 1990)
+&P216560 = RIME 2.01.04.15, ex. 01
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2
+
+#### witness P216564 (CBS 16204a)
+&P216564 = RIME 2.01.04.15, ex. 13 
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2
+
+#### witness P216565 (CBS 16204b)
+&P216565 = RIME 2.01.04.15, ex. 14 
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2
+
+#### witness P216566 (CBS 16204c)
+&P216566 = RIME 2.01.04.15, ex. 15 
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2
+
+#### witness P216567 (UM 84-26-021)
+&P216567 = RIME 2.01.04.15, ex. 16 
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2
+
+#### witness P216568 (UM 84-26-022)
+&P216568 = RIME 2.01.04.15, ex. 17 
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d#}suen# 
+2. ba#-dim2# 
+3. e2# {d#}en#-lil2#
+
+#### witness P216569 (UM 84-26-023)
+&P216569 = RIME 2.01.04.15, ex. 18 
+#atf: lang sux 
+@object brick 
+@surface a 
+$ (abraded) 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2
+
+#### witness P216570 (UM 84-26-024)
+&P216570 = RIME 2.01.04.15, ex. 19 
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2
+
+#### witness P216572 (UM 84-26-025)
+&P216572 = RIME 2.01.04.15, ex. 20 
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2
+
+#### witness P216580 (CBS 08755)
+&P216580 = RIME 2.01.04.15, ex. 03
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2
+
+#### witness P216581 (CBS 08764)
+&P216581 = RIME 2.01.04.15, ex. 04 
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+$ (mirrored) 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2
+
+#### witness P216582 (CBS 12210)
+&P216582 = RIME 2.01.04.15, ex. 05 
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+$ (mirrored) 
+1. {d}na-ra-am#-{d}suen 
+2. ba#-dim2 
+3. e2 {d}en-lil2#
+
+#### witness P216583 (CBS 15540)
+&P216583 = RIME 2.01.04.15, ex. 06 
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+$ (mirrored) 
+1. {d}na#-ra-am-{d}suen 
+2. ba#-dim2 
+3. e2# {d}en-lil2
+
+#### witness P216584 (UM 51-06-314)
+&P216584 = RIME 2.01.04.15, ex. 07 
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+$ (mirrored) 
+1. {d}na#-[ra-am-{d}suen] 
+2. ba-[dim2] 
+3. e2 [{d}en-lil2]
+
+#### witness P461454 (UM 84-26-091)
+&P461454 = RIME 2.01.04.15, ex. add28 
+#atf: lang sux 
+@object brick 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}en-lil2

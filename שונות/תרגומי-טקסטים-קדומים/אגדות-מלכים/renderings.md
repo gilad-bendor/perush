@@ -1047,3 +1047,81 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 - Confirmed: *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62). SHB 9, 350, SHD 170, SHE 15, 46, 242, SHX 151 stand; LZ 97–98 keep `כשלם … משבח`.
 
 **2026-12-23 harmonization (after Round 12):** Akkadian only: *šarāḫu* D `הידר`, *šurruḫu* `הדור` (was `פיאר`, `מפואר`): CH.8, AN I.b+184 (Št "boast" `התפאר` stays, CH.29, 30); *šitammuru* `העריץ` (was `שש`): GU.27′; *ḫegallu* `שִׁפְעָה` (was `שגשוג`), beside *nuḫšu* `שפע`: ZL.iv10; *šalbābu* `*מחוכם*`: AP.v10 (`reports/round-12/harmonization-batch-A.md`).
+
+## 17. The royal inscriptions of the kings of Akkade (projects 15–16; Round 13 run 4, 2026-12-25) – fixed before the first part
+Tool: `akkade_tools.py` (keys SR, NS). Bases: CDLI's composites of RIME 2.1.1–5 (`../sources/CDLI/RIME--Akkade-inscriptions/`). **Bind, in this order:** §13 here (the OB legends of the same kings), §11 (the Cuthaean Legend), the Lagaš corpus's royal formulas and offices (`../כתבי-לגש/renderings.md` §11.3–§11.4) where the Akkadian has the same phrase, the law corpus's Hammurabi (prologue and curses), guidelines §6.7.
+The rows are drafts for "look for", never "translate as": the translator reads the line first, may change a row at its first copy with the reason in `project.md`, and then changes every copy.
+
+### 17.1 How the case lines are cut
+As Lagaš §11.1: an entry is a sense unit (`units--akkade.tsv`), its cases joined by ` / `, one Hebrew segment per case, in their order, none empty. **A case that holds only *u₃* "and"** is `ואת` before a definite object, `ו־` before anything else (a subject, a preposition, a verb). A case with a preposition alone (*a-na*) is `אל` / `ל־` as the next case needs.
+
+### 17.2 Names (vocalized at the first occurrence in each text; ★ always)
+| Source | Hebrew | Note |
+|---|---|---|
+| Sargon (*sar-ru-GI*, *šar-ru-gi*); Rimuš; Maništušu; Narām-Sîn ★; Šar-kali-šarrī | סַרְגּוֹן; רִימוּשׁ; מַנִישְׁתּוּשׁוּ; נָרָם־סִין; שַׁר־כַּלִּי־שַׁרִּי | |
+| Akkade (*a-ka₃-de₃*, *a-ga-de₃{ki}*) | אַכַּד | [cognate], Gen 10:10 |
+| Lugal-zagesi; Enḫeduana; Amar-girid; Ipḫur-Kiš; Sidgaʾu; Abalgamaš | לוּגַל־זַגֵּסִי; אֶנְחֶדוּאַנָּה; אֲמַר־גִּירִיד; אִפְחוּר־כִּישׁ; סִידְגָאוּ; אַבַּלְגַּמַשׁ | the legends have `אֲמַר־גִּין` for the king of Uruk (RA.o5′): another spelling, *a-mar-gi-in* |
+| the gods in logograms, by their Akkadian reading: {d}INANNA ★; {d}UTU ★; {d}SUEN ★; {d}EN.KI; {d}IŠKUR; AN ★ | אִשְׁתַּר; שַׁמַשׁ; סִין; אֵאָה; אֲדַד; אָנוּ | in a Sumerian version `אִינַנָּה`, `אוּתוּ`, `אַן`, `אֶנְקִי` |
+| Enlil; Ilaba; Annunītum; Dagan; Nergal; Ninḫursaĝa; Nintu; Nisaba; Ūmum; Nin-karrak; Lugal-Marada; Ninĝublaga | אֶנְלִיל; אִילַבָּה; אֲנוּנִיתוּ; דָּגָן; נֵרְגַּל; נִין־חֻרְסַגָּה; נִינְתּוּ; נִיסַבָּה; אוּמוּם; נִינְכַּרַּכּ; לוּגַל־מַרַדָּה; נִינְגּוּבְּלַגָּה | |
+| Uruk; Ur ★; Umma ★; Lagaš; Adab; Zabalam; KI.AN; Kiš ★; Kazallu; Nippur; Sippar; Kutha ★; Eridu; Keš ★; Isin; Šuruppak; Dilbat | אוּרוּךְ; אוּר; אוּמָּה; לַגַשׁ; אֲדַבּ; זַבַּלַם; קִי־אַן; כִּישׁ; כַּזַלּוּ; נִיפּוּר; סִיפַּר; כּוּתָה; אֶרִידוּ; כֵּשׁ; אִיסִין; שׁוּרוּפַּךְ; דִּלְבַּת | |
+| A.ḪA{ki}; URUM{ki}; GIR₁₃.TAB{ki}; Apiak; Bar; Ereš; Ugār-Sîn | תִּיוָה; אוּרוּמוּ; גִּירִיתַבּ; אֲפִּיאַק; בַּר; אֵרֵשׁ ★; אוּגָר־סִין | the readings of the legend RB.12–13, 24–25 (*Ti-wa*, *Ú-ru-mu*, *Gíri-tab*): the same list |
+| Elam; Paraḫšum (= Marḫaši); Zaḫara; Awan; Susa; Anšan; Šeriḫum | עֵילָם; פָּרַחְשׁוּם; זַחַרָה; אַוַן; שׁוּשָׁן; אַנְשָׁן; שֶׁרִיחוּם | Elam, Susa [cognate]; Paraḫšum: the legends' and the canon's `מַרְחַשִׁי` in a note |
+| Magan ★; Meluḫḫa ★; Dilmun; Mari ★; Tuttul; Iarmuti; Ebla ★; Armānum; Subartu; Talḫadum; Bašar ★; Mount Amanum; the Amorites (*mar-tu{ki}*) | מָגָן; מֵלוּחָה; דִּלְמוּן; מָארִי; תּוּתּוּל; יַרְמוּתִי; אֶבְּלָה; אַרְמָנוּם; סוּבַּרְתּוּ; תַּלְחַדוּם; בַּשַׁר; אֲמָנוּם; מַרְטוּ | *a-ma-nam*: ↔ `אֲמָנָה` (Song 4:8), as Gudea's Statue B |
+| the Tigris; the Euphrates; Irnina; the Cedar Forest (TIR ERIN); the Silver Mountains (KUR KUR KU₃) | הַחִדֶּקֶל; הַפְּרָת; אִירְנִינָה; יער / הארזים; הרי / הכסף | |
+Other names: transcribed from the base, and recorded in `project.md`.
+
+### 17.3 Fixed strings (`akkade_tools.py count` counts them; a regex on the source line, a regex on the bare Hebrew)
+| No. | Source | Hebrew | What |
+|---|---|---|---|
+| FA1 | `ša DUB / su₄-a / u-sa₂?-sa₃-ku-ni` | `מי אשר את הלוח / הזה / יסלק` | *ša ṭuppam šuʾa ušassakūni*: the curse opens |
+| FA2 | `SUḪUŠ-su / li-su[₂₃]-ḫ[au]` | `את יסודו / ינסחו` | *išdīšu lissuḫā* [cognate, Deut 28:63]: two gods or more |
+| FA3 | `ŠE-NUMUN-su / li-il-qu₃-t` | `זרעו / ילקטו` | *zēršu lilqutā*; after a case *u₃*: `ואת / זרעו / ילקטו` |
+| FA4 | `LUGAL / KIŠ( \|$)` | `מלך / הכול` | *šar kiššatim*: KIŠ without {ki} is the title, *kiš{ki}* the city |
+| FA5 | `LUGAL / a-(ka₃\|ga)-de₃` | `מלך / אכד` | |
+| FA6 | `LUGAL / KALAM-MA` | `מלך / הארץ` | |
+| FA7 | `ki-ib-ra-t(im\|um\|um₈) / ar-ba-(im\|um)` | `הקצוות / הארבע` | as RB.3 |
+| FA8 | `iš₁₁-ar( \|$)` | `ניצח` | *išʾar*, with `במלחמה` for *in* REC169 / KASKAL (*tāḫāzum*); the one beaten is its object: `במלחמה / את אוּרוּךְ / ניצח`; RA.o11 |
+| FA9 | `SAG-GEŠ-RA( \|$\|-ni\|-su)` | `קטל\|קוטל\|לקטול` | *nêrum*, written out in N26 (*en-ar*); said of a city as of a man: RB.17 `את אוּרוּךְ קטל`; the city is slain |
+| FA10 | `I₃-GUL-GUL` | `הרס` | the walls |
+| FA11 | `ŠU-DU₈-A( \|$)` | `אסר` | *kamûm*, written out in N6, N9 (*i-ik-mi*): `אסר`, the word of the bound man |
+| FA12 | `u-sa-am-qi.?-it` | `הפיל` | *ušamqit*; its noun *mi-qi₄-tim* `הנופלים` |
+| FA13 | `ka₃?-ra-si₂?-im / is₂-kun₃` | `לכיליון / שׂ?ם` | *ana karāšim iškun*: MAD 3 "camp" or "destruction"; Hammurabi's *in karāšim* `בכיליון`; the other reading in a footnote |
+| FA14 | `A[ -]MU-RU` | `העניק` | *išruk*, written out in N26 (*as₂-ru-uk*) |
+| FA15 | `u-kal₂-lim` | `הראה` | Enlil "showed" |
+| FA16 | `la su₂?-ra-t(im\|um\|um₈) / lu ki₂-ni-iš` | `לא שקרים (הם)\|לא שקרים הם` | the oath over the numbers; before it `אני נשבע` (*u₂-ma*), after it `אך אמת (הם)` |
+| FA17 | `is?š?-ti-ni-iš / i-k(ir\|ar)-ni-su₄` | `יחדיו / התנכרו לו` | *ištēniš ikkirūšu* [cognate נכר]; RA.o10 |
+| FA18 | `1\(u\) la₂ 1\(aš\) REC169 / in MU 1` | `בתשע מלחמות / בשנה אחת` | *šāʾir* `המנצח` before it |
+| FA19 | `ma-ḫi-ra / la i-di₃?-nu` | `יריב / לא נתן לו` | Enlil gave him no rival |
+| FA20 | `DUL₃-su₄? / ib-ni` | `צלמו / בנה` | *ṣalamšu ibnī-ma* [cognate צלם, Gen 1:26–27; *banûm* is `בנה`, never `ברא`] |
+| FA21 | `DUL₃-mi-me / i-qa₂-bi` | `צלמי,? / יאמר` | the usurper's words; *-mi* marks quotation |
+
+Strings without a regex: {d}EN.LIL₂ / DI.KU₅-*su* / *i-di₃-nu-ma* `כאשר אנליל / את דינו / דן`; *in* DI.KU₅ / DN `בדין / אנוניתו`; {geš}TUKUL-*ki₂-su* / *in ti-a-am-tim* / I₃.LUḪ `את נשקיו / בים / רחץ`; the Upper Sea and the Lower `הים / העליון / … / התחתון`; *in* SI.GAR-*rim₃* / *a-na* KA₂ / {d}EN.LIL₂ / *u-ru-us₂* `בסוגר / אל שער / אנליל / הוביל אותו` (Ezek 19:9 `בַסּוּגַר` [cognate]); *maḫ-ri₂-iš* {d}EN.LIL₂ `לפני / אנליל`; *maḫ-ri₂-iš* / *i₃-li₂-su* / *e / a* DU `לפני / אֵלוֹ / אַל יעמוד` (DU read GUB, *izuzzum*, with MAD 3; the captions' `ההולך / לפניו` is written *a₂-li₂-ik*); NITA / *u₃* / MU / *a i-di₃-na-sum₆* `בן זכר / ו־ / שֵׁם / אַל יתנו לו`; *u-su-ṣi₂-am-ma* `הוציא`; *a-di₃-ma pu-ti / ti-a-am-tim* `עד / שולי / הים` (*pūtum* "front, edge"; `שפה` is reserved); *ša iš-tum da-ar / si-ki-ti ni-si₁₁* `אשר מאז ומעולם`-type wording without `עולם` (gated): `אשר מאז / דורות, / מאז הוּשְׂמוּ / האנשים`; *sar in sar-ri₂ / ma-na-ma* `מלך במלכים, / איש`.
+
+### 17.4 Titles, offices, words
+| Source | Hebrew | Note |
+|---|---|---|
+| MAŠKIM.GI₄ (*rābiṣ*) {d}INANNA; PA₄.ŠEŠ (*pašīš*) AN; ENSI₂ {d}EN.LIL₂ (*iššiak*); ŠAGINA {d}*il₃-a-ba₄* | `נציבהּ של / אִשְׁתַּר`; `משוחו של אָנוּ`; `מושלו של / אנליל`; `מצביאו של / אילבה` | Sum. *maškim* `נציב`; RB.5–7 has `מְשׁוּחַ אָנוּ, שַׂר אֶנְלִיל`, `רובץ בורות אירנינה`: the legend quotes the titles of N3 with Enlil's and Ilaba's offices exchanged: a finding; its Hebrew is a pair for the lead |
+| *da-num₂*; KAL-GA *i₃-li₂*; *il₃-su*; *il-la-at-su₂* | `החזק`; `חזק האלים`; `אֵלוֹ` ★; `*סיעתו*` (*illatum* "clan, troop"; `חבורתו` reads "his wound") | |
+| ENSI₂; NU.BANDA₃; ŠAGINA; SUKKAL, GAL.SUKKAL; DUB.SAR; ŠABRA E₂; ABBA₂ IRI; UGULA MAR.TU; DI.KU₅ (a man) | `מושל`; `ממונה`; `מצביא`; `וזיר`, `ראש הווזירים`; `סופר`; `שַׁבְּרַת הבית`; `זקן העיר`; `מפקח המרטו`; `דיין` | |
+| *ra-bi₂-a-ni*; EN EN; GURUŠ GURUŠ; ŠAGA / LU₂×EŠ₂; DUMU DUMU | `נכבדים`; `האדונים`; `גברים`; `שבויים`; `בני` | GURUŠ as counted troops, not the poems' `עלם` |
+| DUL₃, ALAM *ṣalmum*; *tam₂-si-il-su*; DUB *ṭuppum*; MU *šumum*; {geš}GIDRI; GEŠTU₂; I₇; *šerʾum* | `צלם`; `תבנית`; `לוח`; `שם`; `שרביט`; `אוזן`; `נהר`; `תלם` | the inscription calls itself a tablet |
+| ŠITA₂ of Ilaba; {geš}TUKUL; ŠU.NIR; NAM.RA.AK; NA₄ GE₆; *esi*; {geš}DUPSIK | `אַלָּה` ★; `נשק`; `דגל`; `שלל`; `אבן שחורה`; `אבן־הָבְנִים`; `סל` | |
+| *kullumum*; *nakārum*; *šâlum* / *erēšum*; *râmum*; *pašāṭum*; *šakānum*; *madādum*; *qabûm*; *dekûm*; *ebērum* | `הראה`; `התנכר`; `שאל`; `אהב`; `מחה`; `שׂם`; `מדד`; `אמר`; `העיר`; `עבר` | cognates first (§0.3, §13) |
+| *in si-ip-ri₂ {d}INANNA* | `במלאכת / אשתר` | *šipru* `מלאכה` (the user's rule) |
+| *andurārum … iškun*; *u-sa₂-ze₂*, *bi₂-bi₂-in-na-at-su-nu u-gal-li-ib*; *mu-ša-li₂-il-su-nu* | `דרור … שׂם`; the shaving: RB.19 `את בלוריתם גילח`; `שוללם` (RA.o8) | read N3 65–77 and N6 56′–62′ beside RB.16–23 |
+
+### 17.5 Reserved and gated (`akkade_tools.py`, RESERVED_A, beside §13.4)
+Never: `כבש` "conquer" (it would hide the slaying), `נחלה`, `גלות` / `הגלה`, `צדק`, `חסד`, `נגיד`, `שופט`, `נביא`, `בחר`, `תפילה`. Gated: `סוגר` SI.GAR; `צלם` DUL₃ / ALAM; `תבנית` *tamšīlu*; `שלל` NAM.RA; `זרע` NUMUN; `לוח` DUB; `מלאכה` *šipru*; `מרד` *nabalkutu*, *nakāru* (prefer `התנכר`).
+
+### 17.6 Merged from the parts
+**Part 1 (SR, 2026-12-25).** The table of strings and the names in `15-כתובות-סרגון-ובניו/project.md` ("Decisions", "Proposals") are accepted and bind parts 2 and 3. Above all: *mamman* / *manāma* … `איש אשר …`; *uḫḫurum* `יְאַחֵר` ★ (crime and punishment alike); *bêlum* `מָשַׁל` ★ / *bēlum* `בעל`; *kullum* `החזיק`; *paḫārum* `נאסף`; *šapākum* `שפך`, *birūtum* `גַּל`; *mitḫuṣum* `נאבק`; *abartum* `עֵבֶר` ★; *dekûm* `הֵעִיר` ★; *rakāsum* `קשר`, *kārum* `רציף`; *napālum* `חצב`; *inu* + noun `בעת`, + clause `כאשר`; *in* of a place left `מ־`; *a-na* alone after a verb in *-ma* `ו־` / `ול־`; the usurper: `איש אשר / את שם / … / יסלק, / ועל צלם / … / את שמו / ישׂים, / "צלמי," / יאמר –`; `אנליל, / בעל / הצלם הזה`; the oath `אני נשבע: / לא שקרים הם, / אך אמת`.
+Coordinator's decisions: DU in the last curse is GUB `יעמוד`; SAG-GEŠ-RA before its object is a participle, `קוטל`.
+
+**Part 2 (N6 N2 N3 N5, 2026-12-25).** The tables and proposals of `16-כתובות-נרם-סין-ובנו/project.md` are accepted and bind part 3. Above all: `יצא לצבא`; `בין / X / ו־ / Y … למלחמה / חיכה`; `מלחמה / שָׂמוּ (שניהם) / ונאחזו (זה בזה)`; `בדין / אִשְׁתַּר / אנוניתו`; `במלחמה / בGN / את הכישי / ניצח`; the lists `X, / מושל, ממונה / Y;`; `סך הכול n גברים / נכבדים / ו־ / n שבויים / במלחמה / אסר`, ŠUNIGIN ŠUNIGIN `סך כל הסכומים`; `שמע עליו`; `את כולם`; `במלאכת / אִשְׁתַּר`; the curse `כולם יחד / בִּמְאֵרָה / רעה / יָאוֹרוּ אותו!`, `אַל יחזיק! / יאחז! / יתנו לו! / יישרו!`, `בטין ימדוד!`; *redûm* `רדף אחריו`; *gullubum* `גילח`; *kašādum* `השיג`; *tamāʾum* `נשבע`; *lū* (assertive) `אכן`; *ṣerretum* `רסן`; *arratum* `מְאֵרָה`; *perʾum* `חוטר` / *šerʾum* `תלם`; *sakīkum* `טין`; *nakrum* (a man) `נוכרי`; *šanûm* `אחר`; *dunnum* `חוזק`.
+Coordinator's decision: ŠU-DU₈-A of the king's own city or officers is `*החזיק*` (*kullum*), of enemies `אסר`.
+
+**Part 3 (N9 N10 N13 N23 N25 N26, K2 K4 K5 K6, 2026-12-25).** *qiāšum* `נתן במתנה` beside *šarākum* `העניק` (both in N26); *šulputum* `החריב`; *râšum* `ריסק`; *nagbum* of a river `מקור`; *rīmum* `רְאֵם` [cognate]; *pušqum* `מֵצַר`; `אֵל` vocalized before a noun; *u₃* before *baʾūlāti* `ו(מלך) / נתיני`, after K4's Sumerian; *šū-ma* `הוא עצמו`. The names Manium (N13) / Manum (RB.35), and Rīd-Adad (N26, as written; MAD 3 p. 233 corrects the sign to *Rí-iš!-{d}IM*) / Rīš-Adad (RB.31).
+
+**After the reviews (SR, N1; 2026-12-25).** *ištum-ma … -ni* "after" `*אחרי אשר*`; *garāšum* `התקדם` / *guāšum* `*מיהר*`; `מֵסֵב / חזה (לאחור)`; `אֲדוֹנֵי` "lords of", vocalized; *iš₁₁-ni-a-ma* `שָׁנוּ שניהם` also in N2.73. **In N3 `[אָבִי]`, `[שוללם]`, `[דרורם?]` are restorations in the legend's own words**: nothing may be built on them as "kept by the legend"; N2.19 `[אינם]` is a restored negation; the Euphrates (N6.168′) is filled "with them", the chiefs and captives just counted: no line says "the dead". After N2K: `בן זכר משלו / ו־ / שֵׁם משלו / אַל יתנו לו!` (N25, with *-su*; N3 and N5 have no suffix); after `אחרי אשר … ניצח,` the main clause opens `גם את`; K5's *in* NAM-NIR and "god" in N13.45′ are restored: no finding may stand on them.
+
+**After the last reader (2026-12-25; the bare forms are traps in `akkade_tools.py`, MISHEARD).** Always vocalized: `יִנְסְחוּ`, `נָסַח` ("will draft"), `צַלְמִי` ("photograph!"), `צֶלֶם`, `גברים / הִפִּיל` ("the elephant"), `קָשַׁר`, `בְּנִשְׁקֵי`, `בְּסוּגַר`, `מְמוּנֵּי` ("financial"), `בּוֹרוֹת` ("ignorance"), `בְּתִגְרַת`, `עִירָם` ("naked"), `כּוֹנֵן`, `בְּטִין`; at its first place `המַרְטוּ`. Words: `אסיר` (never `אסורים`: "forbidden"), `תפוס` (never `אחוז`: "percent"), `הווזיר שלו`, `גַּל (עפר)`, `הערת הסופר` for a colophon (never `כתובת הסופר`: "the author's address").

@@ -1,0 +1,139 @@
+&P462051 = RIME 2.01.05.01 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}en-lil2 
+#tr.en: The god Enlil 
+>>Q000860 001 
+2. u-kal2-lim 
+#tr.en: instructed (him). 
+>>Q000860 002 
+3. szar-ka3-li2-szar3-ri2 
+#tr.en: Šar-kali-šarrī 
+>>Q000860 003 
+4. da-num2 
+#tr.en: the mighty, 
+>>Q000860 004 
+5. _lugal_ 
+#tr.en: king 
+>>Q000860 005 
+6. a-ga-de3{ki} 
+#tr.en: of Agade, 
+>>Q000860 006 
+7. ba-dim2 
+#tr.en: builder 
+>>Q000860 007 
+8. e2-kur 
+#tr.en: of the Ekur, 
+>>Q000860 008 
+9. _e2_ 
+#tr.en: the temple 
+>>Q000860 009 
+10. {d}en-lil2 
+#tr.en: of Enlil 
+>>Q000860 010 
+11. in nibru{ki} 
+#tr.en: in Nippur. 
+>>Q000860 011 
+12. sza _dub_ 
+#tr.en: The one who the inscription 
+>>Q000860 012 
+13. su4-a 
+#tr.en: this 
+>>Q000860 013 
+14. u-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+>>Q000860 014 
+15. {d}en-lil2 
+#tr.en: the gods Enlil 
+>>Q000860 015 
+16. u3 
+#tr.en: and 
+>>Q000860 016 
+17. {d}utu 
+#tr.en: Šamaš 
+>>Q000860 017 
+18. u3 
+#tr.en: and 
+>>Q000860 018 
+19. {d}inanna 
+#tr.en: Ištar, 
+>>Q000860 019 
+20. _suhusz_-su 
+#tr.en: his foundations 
+>>Q000860 020 
+21. li-su2-hu 
+#tr.en: may they tear out, 
+>>Q000860 021 
+22. u3 
+#tr.en: and 
+>>Q000860 022 
+23. _sze-numun_-su 
+#tr.en: his seed 
+>>Q000860 023 
+24. li-il-qu3-tu 
+#tr.en: may they pluck up. 
+>>Q000860 024
+
+#### witness P216659 (UM — (on display))
+&P216659 = RIME 1.14.14.03a, ex. add05 & RIME 2.01.05.01, ex. 01
+#atf: lang akk 
+@object door socket 
+@surface a 
+1. {d}en-lil2-la 
+>>Q001367 001 
+2. lugal-ki-gen-ne2-du7-du7-de3 
+>>Q001367 002 
+3. _a mu-na-ru_ 
+>>Q001367 003 
+@surface b 
+@column 1 
+1. {d}en-lil2 
+>>Q000860 001 
+2. u-kal2-lim 
+>>Q000860 002 
+3. szar-ka3-li2-szar3-ri2 
+>>Q000860 003 
+4. da-num2 
+>>Q000860 004 
+5. _lugal_ 
+>>Q000860 005 
+6. a-ga-de3{ki} 
+>>Q000860 006 
+7. ba-dim2 
+>>Q000860 007 
+8. e2-kur 
+>>Q000860 008 
+9. _e2_ 
+>>Q000860 009 
+10. {d}en-lil2 
+>>Q000860 010 
+11. in nibru{ki} 
+>>Q000860 011 
+12. sza _dub_ 
+>>Q000860 012 
+@column 2 
+1. su4-a 
+>>Q000860 013 
+2. u-sa-sa3-ku-ni 
+>>Q000860 014 
+3. {d}en-lil2 
+>>Q000860 015 
+4. u3 
+>>Q000860 016 
+5. {d}utu 
+>>Q000860 017 
+6. u3 
+>>Q000860 018 
+7. {d}inanna 
+>>Q000860 019 
+8. _suhusz_-su 
+>>Q000860 020 
+9. li-su2-hu 
+>>Q000860 021 
+10. u3 
+>>Q000860 022 
+11. _sze-numun_-su 
+>>Q000860 023 
+12. li-il-qu3-tu 
+>>Q000860 024

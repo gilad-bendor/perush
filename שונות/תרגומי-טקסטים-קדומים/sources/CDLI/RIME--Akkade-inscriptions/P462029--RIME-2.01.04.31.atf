@@ -1,0 +1,83 @@
+&P462029 = RIME 2.01.04.31 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+2. da-num2 
+#tr.en: the mighty, 
+$ n lines broken 
+3'. a-... 
+#tr.en: ... 
+4'. si-dur-... 
+#tr.en: Sidur-x 
+5'. sa-du2-i3 
+#tr.en: (and) the mountain (people) 
+6'. lu-lu-bi-im{ki} 
+#tr.en: of Lullubum 
+7'. ip-hu-ru-nim-ma 
+#tr.en: assembled together, and 
+8'. REC169 
+#tr.en: battle 
+9'. im-... x ... 
+#tr.en: they ... 
+10'. a-na 
+#tr.en: for(?) 
+$ n lines broken 
+11'. sa-du2-i3 
+#tr.en: the mountain (people) 
+$ n lines broken 
+12'. isz-pu-uk 
+#tr.en: (a burial mound) he heaped up. 
+13'. [...] x SZE3 ... zu 
+#tr.en: ... 
+14'. a-na 
+#tr.en: (and) to 
+15'. {d}x 
+#tr.en: the god ... 
+16'. _a mu-ru_ 
+#tr.en: he dedicated (this).
+
+#### witness P215544 (Sb 00004)
+&P215544 = RIME 2.01.04.31, ex. 01 (Victory Stele)
+#atf: lang akk 
+@object stele 
+@surface a 
+@column 1 
+1. {d}[na]-ra#-am-{d}suen 
+2. da-num2 
+$ n lines broken 
+3'. a-[...] 
+4'. si-dur#-[...] 
+5'. sa-du2-i3 
+6'. lu-lu-bi-im#{[ki]} 
+7'. ip-hu-ru-nim#-[ma] 
+@column 2 
+1. REC169# 
+2. im#-[...] x [...] 
+3. a#-na 
+$ n lines broken 
+4'. sa-[du2-i3] 
+$ rest broken 
+@column 3 
+1. [isz-pu]-uk# 
+2. [...] x SZE3 [...] zu 
+3. [a-na] 
+4. [{d}...] 
+5. _a mu#-ru#_ 
+@surface b 
+$ (Elamite inscription added following removal to Susa) 
+1. u2 {disz}szu-ut-ru-uk-{d}nah-hu-un-te sza-ak {disz}hal-lu-tu3-usz-{d}in-szu-szi-na-ak-ki2-ik 
+#tr.en: I, Šutruk-Naḫḫunte, son of Ḫallutuš-Inšušinak, 
+2. li-pa2-ak ha-ni-ik {d}in-szu-szi-na-ak-ki2-ik 
+#tr.en: beloved servant of Inšušinak, 
+3. su-un-ki-ik {asz}an-za-an {asz}szu-szu-un-ka4 li-ku-me ri-sza-ak-ka4 
+#tr.en: king of Anšan (and) Susa, enlarger of the kingdom(?), 
+4. ka4-at#-ru# ha-tamx(PIR2)-ti-ik hal-me-ni-ik ha-tamx(PIR2)-ti-ik 
+#tr.en: the one-of-the-throne(?) of Elam, governor(?) of Elam. 
+5. {d}in-szu-szi-na-ak# na#-pir2 u2-ri ur tah-ha-an-ra {asz}si-ip-pir2 hal-pu-uh 
+#tr.en: Inšušinak, my god, was helping me: I conquered Sippar, 
+6. zu-uh-mu-tu2 {disz}na-ra-am-{d}sin-ir-ra# [x?] hu-ma-ah a-ak ku-ut-hi a-ak 
+#tr.en: the stele of Naram-Sin I took away and brought (out) 
+7. hal ha-tamx(PIR2)-ti te-en-ki2-ih {d}in-szu-szi-na-ak na-pir2 u2-ri i si-ma ta-ah 
+#tr.en: and to Elam I sent. In front of Inšušinak, my god, I placed it.

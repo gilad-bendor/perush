@@ -1,0 +1,49 @@
+&P462006 = RIME 2.01.04.2006 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+2. da-num2 
+#tr.en: the mighty, 
+3. _lugal_ 
+#tr.en: king 
+4. ki-ib-ra-tim 
+#tr.en: of the world quarters 
+5. ar-ba-im 
+#tr.en: the four, 
+6. kar3-szum 
+#tr.en: Karšum, 
+7. szu _sukkal_-le 
+#tr.en: he (in charge) of the envoys, 
+8. _ensi2_ 
+#tr.en: the governor 
+9. ni-qum{ki} 
+#tr.en: of Niqqum, 
+10. _ARAD2_-su2 
+#tr.en: (is) his servant. 
+11. a-na x-x 
+#tr.en: To (...) 
+12. {d}ba-li2-hi-li2 
+#tr.en: the god Balihili 
+13. _a mu-ru_ 
+#tr.en: he dedicated (this).
+
+#### witness P216601 (Foroughi —)
+&P216601 = RIME 2.01.04.2006, ex. 01
+#atf: lang akk 
+@object mace head 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. da-num2 
+3. _lugal_ 
+4. ki-ib-ra-tim 
+5. ar-ba-im 
+6. kar3-szum 
+7. szu _sukkal_-le 
+8. _ensi2_ 
+9. ni-qum{ki} 
+10. _ARAD2_-su2 
+11. a-na# x-x 
+12. {d}ba-li2#-hi-li2 
+13. _a mu-ru_
