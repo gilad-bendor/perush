@@ -162,7 +162,7 @@ R5.update({
     r'קודש הקודשים|יום הכיפורים|כוהן גדול|הכוהן הגדול|האח הגדול|ראש השנה|מלך המשיח': [],
     B + P + r'(מסכן|אביון|אביונים)' + E: [r'muškēn|lapn|l[aā]pn'],
 })
-for _f, _l in {'(צלם|': [r'\bNU\b|NU-MEŠ|alan'], '(מלאכה|': [r'\bKIN\b|KIN-'], '(משפט|': [r'šip-ṭ|šipṭ'], '(מבול|': [r'ab[uū]b'], '(ברך|': [r'kārib|kar[aā]b'], '(קסם|': [r'en₂|EN₂|ÉN|šipt'], '(טיט|': [r'\bIM\b|IM\.GI₆|ṭi-i?-id|ṭiṭ|ṭīd'], 'תחנון': [r'tes₂-li|teslīt'], '(טוב|': [r'DUG₃|sag₉|sig₅|SIG₅'], '(חסד|': [r'sig₅|SIG₅|dam[qi]|dum'], '(גן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅'], '(מגן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅']}.items():
+for _f, _l in {'(צלם|': [r'\bNU\b|NU-MEŠ|alan'], '(מלאכה|': [r'\bKIN\b|KIN-'], '(משפט|': [r'šip-ṭ|šipṭ'], '|נהרה)': [r'zálag|namirt|nam[iā]r'], '|נהרה|': [r'zálag|namirt|nam[iā]r'], 'הפיץ': [r'sap[aā]ḫ|sa-pa-ḫ'], '(מרים|': [r'dek|naš|íl'], '(מבול|': [r'ab[uū]b'], '(ברך|': [r'kārib|kar[aā]b'], '(קסם|': [r'en₂|EN₂|ÉN|šipt'], '(טיט|': [r'\bIM\b|IM\.GI₆|ṭi-i?-id|ṭiṭ|ṭīd'], 'תחנון': [r'tes₂-li|teslīt|a-ra-zu|a-ra-'], '(טוב|': [r'DUG₃|sag₉|sig₅|SIG₅'], '(חסד|': [r'sig₅|SIG₅|dam[qi]|dum'], '(גן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅'], '(מגן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅']}.items():
     for _k in [k for k in R5 if _f in k]:                     # logograms of BM (translator 1's report)
         R5[_k] = R5[_k] + _l
 for _k in MORE:

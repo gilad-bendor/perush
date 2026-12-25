@@ -20,31 +20,45 @@ Editions named by SEAL: Hehn 1906, Thureau-Dangin 1921, Linssen 2004, Debourse 2
 
 ## Progress
 - 2026-12-25: base, renderings §13, brief, skeleton (coordinator).
-- 2026-12-25: AK.1–77 (56 entries) drafted, then compared with SEAL's English and Thureau-Dangin's French.
+- 2026-12-25: AK drafted whole (340 of 340), compared section by section with SEAL's English and Thureau-Dangin's French, three readings; head and introduction written.
 
 ## Decisions
 
 ### Part 1 (AK), 2026-12-25
-- The modern file was opened after our Hebrew of 1–77 was on disk. By a slip the same command also printed SEAL's English of 155–216, and a search in it that of 245–249, 280–288 and 360–382, before our Hebrew of those lines existed: their agreement with SEAL is not independent.
+- **What was read before our own Hebrew.** 1–77, 217–234, 250–279 and 285–359, 385–471: the modern files only after our Hebrew of the section was on disk. 155–216, and parts of 245–249, 280–288, 360–382: SEAL's English was seen earlier by a slip (one command printed it); the lines were parsed anew from the forms, and the bullets say where SEAL could be wrong. For these the blind review is the only independent check.
 - *N bēr mūši* `<N> בֵּרוּ של לילה`: the tablet does not say from which end of the night it counts; Thureau-Dangin takes it as before dawn.
-- 26 *qa-bu-u*: a plural participle, subject of 25 (as SEAL); the other reading (an epithet of the god) in the notes.
-- 33: the 21 lines are 5–32 with each Sumerian line counted together with its Akkadian.
-- *-ku* is read as *-ka* throughout; no Sumerian line is repaired from the Akkadian beside it.
+- *-ku* is read as *-ka*, *-šú* as *-ša* where the goddess is meant; case endings are not pressed (396 *šá ilānu* `שבאלים`). No Sumerian line is repaired from the Akkadian beside it.
+- 33: the 21 lines are 5–32 with each Sumerian line counted together with its Akkadian (so already Thureau-Dangin).
+- **Who does what on day 5.** 338–345: the *šešgallu* calls, the *mašmaššu* scours, sprinkles, carries the censer, and does not enter the two cellas; 346–359 the *mašmaššu* in Ezida, and with the carcass to the river; 353 the slaughterer cuts off the head; 360–363 both stay out. 385–406 the *šešgallu*; 407–413 the craftsmen; 413–414 plural, no subject written. 415–421: "when he arrives" the king; all the verbs after it the *šešgallu*, who takes the insignia in, comes out, strikes, places the king behind him, brings him in, pulls the ears, makes him kneel; 422 the king speaks. 447 "when he has said" the *šešgallu*; 452 "his downfall" the king's.
+- 374 *bīt ullalū* is read as the first line of the cry, its subjects the gods of 375–377 (as Thureau-Dangin; SEAL: an instruction).
+- 437 *ú-šar-bi* (a preterite form) in the future, after 438. 434–446: the speaker is not named on the tablet.
+- Followed the modern translations where we could not decide: 26 (a plural, as SEAL), 316 and 333 (Sumerian as questions), 396, 447 (*kabat appi*).
+- Left open: *karri* (214), the place KI.IGI.ŠÚ.ÉRIN.DÙ (407, 409), *ḫalālu* D (343), *nagbe* (458), *ki šuššān* (453), most Sumerian lines.
 
 ## Proposals
 
 ### Part 1 (AK)
-**Fixed strings (byte for byte, for the whole key):**
-- The opening of a day: `בניסן, ביום ה<n>, <N> בֵּרוּ של לילה,`; `הששגלו יקום, ובמי הנהר יטבול`; `לפני בֵּל ייכנס, ואת מסך הפשתן אשר לפני בֵּל (ובלתיה)` … `ירים`; `אל X את התפילה הזאת יאמר:`.
-- The end of a prayer and the doors: `אחרי אשר אמר את האמירה (הזאת),`; `את הדלתות יפתח; באי־הבתים (כולם)`; `ייכנסו` (38 only: `יקומו`); `את פולחניהם כפי הקבע`; `לפני בֵּל ובלתיה`; `יעשו`; `המקוננים והזמרים – כנ״ל.`
-- The secrecy note: `<n> שורות, נצורות אסגיל:` / `היָרֵא את X` … `לא יַרְאֶה`.
-- The hour of the day: `כאשר <N> בֵּרוּ גבה היום` (190, 338, 366–367).
-- The prayers: `קְנֵה רחמים`; `האוחז(ת) ביד המוטל`; `האומר את חסדיך`; `אנשי־החסות`; `אדון הארצות`; `היושב(ת) באאואול`.
-- The litanies: `{שומרית: אדוני, …}`; `{שומרית: אדוני, אדוני, נוּחַ!}` (301–315); `{שומרית: "גבירתי" שמה}` (324–332).
-**Lemma → Hebrew:** *ramāku* G `טבל`; *dekû* (a curtain) `הרים`; *nekelmû* `הזעפת פנים`; *lapātu* `נגיעה`; *zâzu* D `חילק`; *ûrtu* `צַו`; *saḫāru* D (the face) `הסב`; *alla* `זולת`; *aššu* `בשל`; *arratu*, *arāru* `מארה`, `ארר`; *lā napšuri* `שאין לה התרה`; *lā turri* `שאין להשיבו`; Sum. bára `דוכן`, za-pa-áĝ `שאון`.
-**Splits:** *zāmânû* `צורר` here (`יריב` in the hymns), because BM fixed *māḫiru* `יריב` and AK has both.
-**Changes to §13:** `באי־הבית` → `באי־הבתים` (É.MEŠ; so the love rituals); *ki.min* `כנ״ל` (the same); *kīma ša ginâ* `כסדר הקבוע` → `כפי הקבע` ("order" is not in the words; BM `של קבע`); `בּוֹרְסִפָּה` → `בּוֹרְסִיפָּה` (plene, as the hymns).
+**Fixed strings (byte for byte):**
+- The opening of a day: `בניסן, ביום ה<n>, <N> בֵּרוּ של לילה,`; `הששגלו יקום, ובמי הנהר יטבול`; `לפני בֵּל ייכנס, ואת מסך הפשתן אשר לפני בֵּל (ובלתיה) … ירים`; `אל X את התפילה הזאת יאמר:`.
+- The end of a prayer and the doors: `אחרי אשר אמר את האמירה (הזאת),`; `את הדלתות יפתח; באי־הבתים (כולם)`; `ייכנסו` (38 only: `יקומו`); `ואת פולחניהם כפי הקבע יעשו;`; `המקוננים והזמרים – כנ״ל.`
+- `<n> שורות, נצורות אסגיל:`; `היָרֵא את X`; `כאשר <N> בֵּרוּ גבה היום`; `ל<craftsman> יקרא`; `… עליו ישים`; `הששגלו של אאומושה`; `בני האומנים כולם`.
+- The prayers: `קְנֵה רחמים`; `האוחז(ת) ביד המוטל`; `האומר את חסדיך`; `אנשי־החסות`; `אדון הארצות`; `היושב(ת) באאואול`; `המאירה שבכוכבים` (as the treaty of Esarhaddon).
+- The litanies: `X, … – {שומרית: אדוני, אדוני, נוּחַ!}` (15 copies), `X, … – {שומרית: "גבירתי" שמה}` (9 copies).
+**Lemma → Hebrew:** *ramāku* `טבל`; *dekû* (a curtain) `הרים`; *nekelmû* `הזעפת פנים`; *zâzu* D `חילק`; *ûrtu* `צַו`; *saḫāru* D (the face) `הסב`; *alla* `זולת`; *aššu* `בשל`; *arratu*, *arāru* `מארה`, `ארר`; *šasû* (a craftsman) `קרא ל־`; *makkūru* `רכוש`; *imittu* (a cut) `הימין`; *iḫzu* `משבצת`; *eru* `כפה`; *tūru* `רמץ`; *ṣâtu* `ימים רחוקים?`; *qatû* `הסתיים`; *wabālu* Š `שיגר`; *erēšu* D, *mēreštu* `חרש`, `חריש`; *namru* `בהיר`; *šarû* Š, *lapānu* D `העשיר`, `רושש`; *pušqu* `מצוקה`, *dannatu* `צרה`; *papāḫu* `חדר פנימי`; *kisalmāḫu* `החצר הגדולה`; *ḫâbu*, *ḫūbu* `מירק`, `מירוק`; *batāqu* (a head) `התיז`; *arāmu* `עטף`; *ikkillu* `זעקה`; *uṣṣuru* `צייר`; *šumû* `צלי`; *kamāsu* Š `הכריע`; *qalālu* (noun) `קלון`; *salāmu* stative `משלים`; *ezēzu* `זועם`; *labānu appa* `ליטף אף`; Sum. bára `דוכן`, za-pa-áĝ `שאון`, alim `תאו`, a-ra-zu `תחנון`.
+**Splits by sense:** *kippatu* `חוג` (sky) / `חישוק` (the king's hoop, 302, 415, 448); *būrtu* `באר` (of the rivers) / `בור` (dug in the court); *paṭāru* "clear away" `פינה`, *piṭir paššūri* `פינוי השולחן`; *ginâ* `תמיד` (adverb) / `קבע`; *šarāku* `העניק` / `מנחיל` (304, the line of Enūma eliš VII 1); *zāmânû* `צורר` (accepted).
+**Names:** the planets as in the treaty (`שִׁחְטוּ`, `כַּיָּמָנוּ`, `צַלְבָּטָנוּ`, `דִּלְבַּת`); `העריץ` (*dāpinu*), `החץ`, `הקשת`, `העז`, `העגלה`, `חזה העקרב`; `דִּימֶּרַנְקִיאָה`, `מוּבּוּכֶּשְׁדָּה`, `שׁוּפָּה`, `נֶנֶגַר`, `נַמַּשּׁוּ`, `חֶגַלָה`, `בַּלְטֶשָׁה`, `אֵרוּ`, `אִיקוּ`, `אֲסַרֵּה`, `גִּיבִּיל`; `מַדָּאנוּ`, `אֵחוּרְסַגְתִּילָה`, `אֵסִיסְכּוּר`, `אִידַּחֵדוּ`, `כּוּנַּת־אֲמַסּוּ`.
+**Gate bugs (the plain word stands in the line; the licence needed):** 249 `נהרה` ← *namirtu*; 323, 377 `תחנון` ← Sum. `a-ra-(zu)`; 424 `להפיץ` ← *sapāḫ*. `notes` flags `מרים` "lifts" as Numbers 5's word.
+**Slips of the edition:** lemmas *nāru* "musician" for the river (2, 358, 408), *šumûm* "roast meat" for *šumātu*, *šumu* (33, 262), *samnum* "eighth" for *šamnu* (350, 457), *salāmu* for *šalāmu* (339, 346), *pānum* "basket"; the English of 327 "earth" for the tablet's heavens.
 
 ## Key findings
+
+### Part 1 (AK)
+- A god's inside is the sky: "the wide heavens are the whole of your liver" (18). His look fells, commands and pities (12, 21, 24).
+- The prayer itself is guarded: its lines are counted, and only the *šešgallu* may see it (33–35); the *šešgallu* in turn may not see the scouring (364–365).
+- The stars are one address: fifteen names, each called "my lord" and asked to rest; nine, each named "my lady" (301–332).
+- The king loses his insignia before he is struck, and gets them back before the second blow. He says that he struck no citizen's cheek, in the very words of the blow (419, 426).
+- The tears are an omen read in the stative: Bēl *is* at peace, Bēl *is* angry (450–451).
+- The tablet does not say why the two figures are thrown on the embers (216), why Anu's crown is covered (284), or anything of sins or blood at the sheep (354).
+- The Bible: *bīta ukappar* and `וְכִפַּרְתֶּם אֶת הַבָּיִת` (354; Ezek 45:20), the same verb and object, in the first month; the carcass and its carrier kept outside (359–363; Lev 16:22, 26), with the differences; measuring the sea (241; Isa 40:12); treading on the sea among the stars (313; Job 9:8); "ate the pieces of" (258; Dan 3:8); the ruler's cheek (419; Mic 4:14).
 
 ## Parallels index
