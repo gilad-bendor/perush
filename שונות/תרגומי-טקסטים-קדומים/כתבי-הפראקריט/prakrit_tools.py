@@ -215,7 +215,8 @@ def cmd_english(ref):
     t = t[a:a + 20 + m.start()] if m else t[a:a + 60000]
     if les:  # the lesson headings are lost in the OCR: cut by the running heads, with a page more on each side
         at = {n: m.start() for m in reversed(list(re.finditer(r"LESSON\s+(\w)\.", t))) for n in [m[1].replace("I", "1")]}
-        t = t[max(0, at.get(les, 0) - 3000):at.get(str(int(les) + 1), len(t)) + 2500]
+        lo = 0 if les == "1" else at.get(les, 0)
+        t = t[max(0, lo - 3000):min((v for n, v in at.items() if v > lo and n > les), default=len(t)) + 2500]
     print(re.sub(r"\n\s*\n+", "\n", t))
 
 
@@ -335,7 +336,7 @@ def clean():
     for key in ALL:
         es = [e for e in parse(key) if e["heb"] and UNDRAFTED not in e["heb"]]
         if not es: continue
-        if key == "A8": out += ["## 7. ההבחנה הגדולה (Mahā-parinnā)", "", "הפרק אבוד. נותר ממנו רק שמו.", ""]
+        if key == "A8": out += ["## 7. ההבנה השלמה הגדולה (Mahā-parinnā)", "", "הפרק אבוד. נותר ממנו רק שמו.", ""]
         out += [f"## {key[1:]}. {names()[key][1]}", ""]
         les, sec, notes = None, None, []
         for e in es:
