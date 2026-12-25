@@ -383,7 +383,7 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `ḫaḫarwa` | `חַחַרְוָה` |  | AH |
 | `nuḫašši` | `נוּחַשִּׁי` |  | AH |
 | `zalpua` | `זַלְפָּה` | ★ | AT (Zalpuwa) |
-| `\bgašga` | `קַשְׁקָה` | | AH (the people and their lands) |
+| `\bgašga(?!š)` | `קַשְׁקָה` | | AH (the people and their lands) |
 | `\{d\}istar` | `אִשְׁתַּר` | | AH 36, 285 (HPM's spelling) |
 | `\{uru\}uinta` | `אוּוִינְטָה` | | TP 37 |
 | `ḫadawa` | `חַדַוָה` | | TP 37 |
