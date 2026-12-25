@@ -372,3 +372,6 @@ Rozzi-2024--Akkadian-Great-Hymns/Rozzi-2024--layout.txt	pdftotext	work	Rozzi-202
 SEAL/Father-and-Son--node-1738/base-raw.tsv	adhoc	work		regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Father-and-Son--node-1738/node-1738.md sources/SEAL/Father-and-Son--node-1738, then rename base.tsv to base-raw.tsv (Round 13 run 2)
 SEAL/Father-and-Son--node-1738/base.tsv	adhoc	work		regenerate: python3 -I -B ספרות-החכמה-והצדיק-הסובל/seal_texts.py base (Round 13 run 2; 6 files; needs base-raw.tsv)
 SEAL/Divine-Love-Lyrics/base.tsv	adhoc	work		regenerate: python3 -I -B קולות-היום-יום/dll_base.py build (Round 13 run 2; 2 files)
+# Round 13 run 4 (the kings of Akkade)
+Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/mad3.pdf	url	work	https://isac-assets.s3.amazonaws.com/isac-publications/mad3.pdf	Gelb 1957, Glossary of Old Akkadian (free from ISAC, ©)
+Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/mad3.txt	pdftotext	work	Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/mad3.pdf	pdftotext -layout

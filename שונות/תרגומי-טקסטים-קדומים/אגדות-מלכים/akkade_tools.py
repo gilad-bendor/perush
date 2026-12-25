@@ -133,7 +133,7 @@ for _k in KEYS:
     kt.FORMULAS[_k] = [(s, h, f'{n} {w}') for n, s, h, w in FORM]
 
 # bare words that readers of the last rounds heard as other words; vocalized they pass
-MISHEARD = re.compile(r'(?<![א-ת])(האם|הבוקר|איבד|אשר שמו אוצר|מלכו|לשם קרא|מהר מ[ָ]?ג|יסחו|באלת|אותם את)(?![ְ-ׇא-ת])')
+MISHEARD = re.compile(r'(?<![א-ת])(האם|הבוקר|איבד|אשר שמו אוצר|מלכו|לשם קרא|מהר מ[ָ]?ג|יסחו|באלת|אותם את|ינסחו|נסח|צלמי|צלם|גברים / הפיל|קשר|בנשקי|ממוני|בורות|בתגרת|עירם|כונן|בטין|אסורים|בסוגר)(?![ְ-ׇא-ת])')
 
 
 def paths(key):

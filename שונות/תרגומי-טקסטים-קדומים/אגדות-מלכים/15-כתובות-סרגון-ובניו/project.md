@@ -37,7 +37,7 @@ The Hebrew of each text stood on disk before its English was opened (S whole, th
 5. S3.21–31: the verbs are dual (`שָׁנוּ שניהם / וְשָׂמוּ`; `*שִׁלְּשׁוּ* שניהם / ונאבקו`), "won" is singular. CDLI has a singular in 24–25.
 6. S8, S9: NIG₂-LA+IB `*ביזה*` and *uru₁₈{ki}* `אַרַוָה` follow CDLI.
 7. Numbers: CDLI's. R4: the four written numbers make 37,041 (43,336 by RIME), the total is 54,016 (RIME), the number of the captives is lost, so the sum cannot be tested. R5 has 5,864 captives, R4 5,862. R6: the total, 9,624, is smaller than the fallen alone (12,221?).
-8. R4.4 *su₂-ra-ma* `*אכן*` and R4.25 *a₂-ra-ab-su-nu* `*מיסם*` follow CDLI; R4.10 *ad ma-di₃-is₂* `*עד מאוד*` is ours.
+8. R4.4 *su₂-ra-ma* `*אכן*` and R4.25 *a₂-ra-ab-su-nu* `*מִסָּם*` follow CDLI; R4.10 *ad ma-di₃-is₂* `*עד מאוד*` is ours.
 9. R18: KU₃-AN `*מתכת־שמיים*` (CDLI "meteoric iron", Sumerian *an-na*); *u-sa-mi-id* `*העמיד*` (MAD 3 "set up"), against the Sumerian "counted himself".
 10. M1.9 *ti-a-am-tim* is not an accusative on P216546: `בים / התחתון / ספינות … / העביר` (P227509 has the accusative). GEŠ-LA-e is not understood. *iš-tu₄-ma … -ni-ma* `*אחרי אשר* / הֵעִיר אותם` (the reviewer: *-ni* marks a subordinate clause; CDLI "afterwards"). *ḫurrū kaspim* `חורי הכסף`.
 
@@ -52,9 +52,9 @@ The king is measured by what the god gives and withholds: no rival, the seas, th
 The two versions of S2 differ: Kiš "changed" in Akkadian, "restored to its place" in Sumerian. The curse answers in its own verb: who delays the image, his name will be delayed; in Sumerian, who destroys the inscription, his name will be destroyed.
 The copyists read a monument as a place: what is written on the base, the shoulder, "at his side", and what is not written.
 Bible: `סוגר` with a captive king (Ezek 19:9); the verbs "do a second, a third time" in one passage (1 Kgs 18:34); eating bread daily before the king (2 Kgs 25:29).
-**Rimuš.** Victory is a count, and the count is sworn to in the first person: "they are no lies". The parts do not add up to the totals we can read.
+**Rimuš.** Victory is a count, and the count is sworn to in the first person: "they are no lies". The sums cannot be checked: in R4 one number is lost, and in R6 the total (9,624) is smaller than the fallen alone (12,221?).
 The king does to a land what the curse asks the gods to do to a man: he tears out its foundation (R6.55–60 beside FA2). He "holds" sea and mountains for Enlil with the verb used of the citizens of Akkade who "hold" governorships.
-The crime is an exchange of names: the image says "I" for whoever is written on it; the thief is answered by the image's real owner, Enlil, and loses his son.
+The crime is an exchange of names: the image says "I" for whoever is written on it; the thief is answered by the image's real owner, Enlil, and is to be given no son.
 **Maništušu.** The sea, which was the end of Sargon's war, is crossed; the same three cases as Sargon's end the story, `ברציף / של אכד / קשר`, now of the king's own ships with black stone. *abarti tiʾāmtim* is `עֵבֶר הַיָּם` (Jer 25:22).
 
 ## Review SR
@@ -80,6 +80,17 @@ Open points:
 - S2.108, "the two"; R4.25; R4.72; S9.45–47: not understood.
 - S3.13–14 and R5.1–5 are marked "on no copy" in the source file but stand on P227510, written two cases to a line.
 
+## The last reader
+2026-12-25, the Hebrew alone first. Order kept: both clean files read whole and the list saved before any annotated file, project.md, renderings or English. A second, not blind, pass over the `>` lines added the words marked °.
+51 `>` lines changed (of 247), 21 headings, 10 new footnotes, one rewritten, the intro.
+- **In every copy:** `ינסחו` → `יִנְסְחוּ`, `נסח` → `נָסַח` (heard "will draft"); `צלמי` → `צַלְמִי` ("photograph!"), bare `צלם` → `צֶלֶם`° ("photographer"); `גברים / הפיל` → `הִפִּיל`° ("the elephant"); `קשר` → `קָשַׁר`°; `כתובת הסופר` in headings → `הערת הסופר` ("the author's address").
+- **Words:** R2.51, 56 `וזירו` → `הווזיר שלו`, R2.61 `ראש הווזירים שלו` (as NS `הממונה שלו`, `ראש הווזירים`); R4.24 `מיסם` → `מִסָּם`; S8.74 `האסורים` → `האסירים` ("the forbidden"); S9.45 `אחוז` → `תפוס` ("percent"); S8.49, R2.48 `אֲחִי`; S3.49 `חֲזַק`; R4.30 `שׁוּמֶר`° ("a guard").
+- **Added in ( ):** S3.15 `(סרגון) הוא עצמו`; R8.1 `(רימוש) ניצח`; R6.43, R8.19 `גַּל (עפר)` (after "the middle river" it was a wave; eBL *bērūtu* "mound"); S11.17 `(האל) דָּגָן`; S11.x40, S16.12 `(האל) אַן`; R8.42 `(הכתובת)`.
+- **Headings and intro:** `ומלכה בסוגר` ("a queen in brackets") → `ומַלְכָּהּ בְּסוּגַר`; the heap was "on the river" in the heading of R6, which the line does not say; "Enlil stands behind everything" → he gives and withholds (Dagan gives too, S11).
+- **Key findings:** two claims cut back (the sums of R4 and R6; "loses his son").
+
+Still not clear to a reader, and left: `אשר אנליל / יריב / לא נתן לו` (`יריב` can be heard as a verb; the intro explains it); `קטל` of a city; S2.106–108; S9.38–49; R4.71–72; R4.126; `דוכן` (the folder's word; today a stall).
+
 ## Parallels index
 
 ### Parallels index (S)
@@ -95,7 +106,7 @@ Open points:
 | S2.112–119 | *išdīšu lissuḫā* | `את יסודו ינסחו` | דברים כח:סג | [cognate] | the verb of uprooting in a curse |
 | S2.120–123 | *uʾaḫḫaru* | `יְאַחֵר` | שמות כב:כח | [cognate] | delaying what is the god's |
 | S2.124–128 | *kakkašu lišbir* | `את נשקו ישבור` | הושע א:ה | [cognate] | the god breaks the weapon |
-| S3.21–31 | *šanûm*, *šalāšum* | `שָׁנוּ`, `*שִׁלְּשׁוּ*` | מלכים א יח:לד | [cognate] | the same pair of verbs |
+| S3.21–26 | *šanûm*, *šalāšum* | `שָׁנוּ`, `*שִׁלְּשׁוּ*` | מלכים א יח:לד | [cognate] | the same pair of verbs |
 | S6.10–13 | *dīnšu idīnu* | `את דינו דן` | ירמיהו כב:טז | [cognate] | the same phrase |
 | S8.1–7 | *Elam* | `עילם` | בראשית י:כב | [cognate] | the name |
 | S8.72–73 | *Šušim* | `שושן` | אסתר א:ב | [cognate] | the name |
@@ -118,7 +129,8 @@ Open points:
 | R6.43–47 | *birūtam … išpuk* | `גַּל … עליהם שפך` | מלכים ב יט:לב | [cognate] | *šapākum* of earth |
 | R6.43–47 | *birūtam* | `גַּל` | יהושע ח:כט | [equivalent] | a heap over the dead at their city |
 | R6.61–65 | *ibêl* | `מָשַׁל` | ישעיהו כו:יג | [cognate] | *bêlum* ~ בעל |
-| R6.132–136 | *manûm*, *amtum*; the gift of the spoil | `מנה`, `אמות` | שמואל ב ח:יא | [equivalent] | the spoil of nations given to the god |
+| R6.132–136 | *manûm*, *amtum* | `מָנֶה`, `אמות` | – | [cognate] | the same words |
+| R6.132–136 | the gift of the spoil | `לאנליל העניק` | שמואל ב ח:יא | [equivalent] | the spoil of nations given to the god |
 
 ### Parallels index (M)
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |

@@ -165,6 +165,17 @@ Open points:
 - K4: CDLI links no copy, so its brackets could not be checked. K5.5–8, 45–57 and K6.26′–27′: words not read.
 - K5.35–40: "for the evil offences against Enlil" is CDLI's; the Akkadian has only "in".
 
+## The last reader
+2026-12-25, the Hebrew alone first. Order kept: both clean files read whole and the list saved before any annotated file, project.md, renderings or English. A second, not blind, pass over the `>` lines added the words marked °.
+35 `>` lines changed (of 278), 14 headings, 10 new footnotes, three rewritten, the intro (the legend now explains `⟨ ⟩`).
+- **In every copy:** `יִנְסְחוּ`, `צַלְמִי`, `צֶלֶם`°, `הִפִּיל`° as in SR; `בנשקי` → `בְּנִשְׁקֵי`; `המרטו` → `המַרְטוּ` at its first place in N6 and N2, with a footnote.
+- **Homographs:** N9.19, K6.1 `בְּנוֹ` against N10.53 `בָּנוּ` ("his son" / "they built"); N6.81′ `ממוני` → `מְמוּנֵּי` ("financial"); N3.20 `בורות` → `בּוֹרוֹת` ("ignorance"); N3.55 `בְּתִגְרַת`; N3.170 `בְּטִין`; N10.49 `עִירָם` ("naked"); N10.20 `כּוֹנֵן`°; N25.17 `אֶל`; N6.52′ `*נָעַל*`°; N2.117 `אֲמַר־גִּירִיד`° ("Girid said").
+- **K5.29** `כאסורים` → `כאסירים` ("as forbidden ones"). **N6.54′** the quotation is closed where the case ends (its true end is not known). **N3.71** ends in a full stop: Sargon's part is over, and a footnote at 73 says who acts from here.
+- **Headings:** `בהר בשר`, `בבשר` ("meat mountain", "in the flesh") → `בַּשַׁר`; `אל עירם אכד` → `אֵל עִירָם`; `מלכה לאל` → `מַלְכָּהּ לְאֵל`; `ואל תלחדום` ("and do not") → `וְאֶל`; `בשערה` → `בְּשַׁעֲרָהּ`°; `המשקה של אנליל, והמים` ("Enlil's drink, and the water") → `המלך כמַשְׁקֵה אנליל, ומקורות הנהרות`; N13's title says that Magan is a land.
+- **Intro:** `הקרב מוציא לפועל` (the debt office), `מונה אל אחר אל`, "corpus" reworded.
+
+Still not clear to a reader, and left: `המשׂוחח עם אשתר` (sounds like a chat; the legend's RB.4 has the same words); N6.45′–62′; N2.8–34; N3.163–164; N26.110–118; K5.35–40; K6.10′–12′, 26′; who `שניהם` are is clear only from the footnotes.
+
 ## Parallels index
 
 ### Parallels index (N1)
@@ -222,7 +233,7 @@ Open points:
 | K4.17–22 | *nagab Idiglat … Purattim* | `אל מקור החידקל … (ו)הפרת` | בראשית ב:יד | [cognate] | the two rivers |
 | K5.15–21 | *ištum-ma abarti tiʾāmtim … adi-ma tiʾāmtim* | `מן עֵבֶר הים התחתון עד הים העליון` | תהלים עב:ח | [equivalent] | from sea to sea |
 | K5.15–21 | *abarti tiʾāmtim* | `עֵבֶר הים` | ירמיהו כה:כב | [cognate] | the same phrase |
-| K5.29–34 | *in kamî … ušārib* | `כאסורים הכניס` | תהלים קמט:ח | [equivalent] | enemy kings bound, for the god |
+| K5.29–34 | *in kamî … ušārib* | `כאסירים הכניס` | תהלים קמט:ח | [equivalent] | enemy kings bound, for the god |
 | K5.41–44 | *pānī-šu ula ubbal* | `(של) איש את פניו לא [נשא]` | דברים כח:נ | [equivalent] | the idiom, both times denied |
 | K5.45–52 | *Purattum* | `הפרת` | בראשית ב:יד | [cognate] | the name |
 | K5.53–57 | *erēnī … ibtuqu* | `ארזים … כרת` | מלכים א ה:כ | [equivalent] | cedars cut on a mountain; there for a god's house, here "the house of Ištar" stands in a clause not understood |
