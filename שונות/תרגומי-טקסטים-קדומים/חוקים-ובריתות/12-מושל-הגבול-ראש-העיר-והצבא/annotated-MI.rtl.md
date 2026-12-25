@@ -6,9 +6,9 @@
 
 ### 1.1
 `[A-NA {LÚ}]BE-EL [MAD]-GAL₉-TI-⸢ma?⸣-aš-kán ku-e-da-ni an-da {LÚ}SIG₅ la-aḫ-ḫi-ma-aš Ú-UL pa-a-an-za {LÚ}BE-EL MA-AD-GAL₉-TUM-ma-[an]`
-> ואדון הַמִּצְפֶּה אשר אצלו (נמצא) קצין שלא הלך ל*סיור* – אדון הַמִּצְפֶּה,
+> ואדון הַמִּצְפֶּה אשר אצלו (נמצא) קצין שלא הלך *לסיור* – אדון הַמִּצְפֶּה,
 - **פירוק:** `[A-NA {LÚ}]BE-EL [MAD]-GAL₉-TI-⸢ma?⸣-aš-kán` – ANA "to" + BĒL MADGALTI "lord of the watch-post" ("אדון המצפה"); `ku-e-da-ni an-da` – kui- "which", d.-l. + anda "in, with" ("אשר אצלו"); `{LÚ}SIG₅` – SIG₅ "(low) officer" ("קצין"); `la-aḫ-ḫi-ma-aš` – laḫḫima- "patrol, errand"(?) ("לסיור"); `Ú-UL pa-a-an-za` – UL "not" + pai- "go", part. nom. sg. ("שלא הלך"); `{LÚ}BE-EL MA-AD-GAL₉-TUM-ma-[an]` – "lord of the watch-post" + =an "him" ("אדון המצפה").
-- **הערות:** "קצין" – בסימנים *LÚ.SIG₅*, "איש טוב": תואר של קצין נמוך, מתחת ל"נכבד" ול"ממונה האלף" שבשורה 1.4.
+- **הערות:** "קצין" – בסימנים *LÚ.SIG₅*, "איש טוב": תואר של קצין נמוך, מתחת ל"נכבד" ול"ממונה האלף" שבשורה 1.4. *laḫḫima-* – לפי TLHdig בלבד ("Kontrollgang").
 
 ### 1.2
 `[ ma-aḫ-ḫa]-an iš-ta-ma-aš-zi na-an e-ep-du na-an I-NA É.GAL-LIM up-pa-ú da-a-i-ma-az`
@@ -23,7 +23,7 @@
 
 ### 1.4
 `la-aḫ-ḫa-az KASKAL-az [EGI]R-pa ḫu-u-wa-a-i {LÚ}DUGUD-ŠU-ma-an UGULA LI-IM-ia le-e mu-un-na-⸢ez⸣-zi`
-> יברח בחזרה מן המערכה, מן הדרך, – הנכבד שלו וממונה האלף אַל יסתירו אותו!
+> יברח בחזרה מן המערכה, מן הדרך – הנכבד שלו וממונה האלף אַל יסתירו אותו!
 - **פירוק:** `la-aḫ-ḫa-az` – laḫḫa- "campaign", abl. ("מן המערכה"); `KASKAL-az` – KASKAL "road", abl. ("מן הדרך"); `[EGI]R-pa ḫu-u-wa-a-i` – EGIR-pa "back" + ḫuwai- "run, flee", pres. 3sg ("יברח בחזרה"); `{LÚ}DUGUD-ŠU-ma-an` – DUGUD "dignitary, officer" + -ŠU "his" + =an "him" ("הנכבד שלו"); `UGULA LI-IM-ia` – "overseer of the thousand" + =ya "and" ("וממונה האלף"); `le-e mu-un-na-⸢ez⸣-zi` – munnai- "hide", pres. 3sg + lē ("אל יסתירו").
 - **הקבלה:** [divergence] דברים כ:ח – `מִי הָאִישׁ הַיָּרֵא וְרַךְ הַלֵּבָב יֵלֵךְ וְיָשֹׁב לְבֵיתוֹ` (דברים כ:ח): שם הירא רשאי לשוב הביתה לפני הקרב; כאן מי שבורח מן הדרך נמסר להיכל.
 
@@ -36,14 +36,14 @@
 
 ### 2.1
 `ma-aḫ-ḫa-an-[ma tu-uz-z]i-iš ÉRIN{MEŠ} ANŠE.KUR.RA{ḪI.A} an-da a-ri nu ma-a-an {D}UTU-ŠI la-aḫ-*ḫi* a-pa-a-ši-la i-ia-at-ta`
-> וכאשר הצבא, אנשי הצבא (ו)הסוסים, מגיע, – אם שִׁמְשִׁי הולך בעצמו למערכה,
+> וכאשר הצבא, אנשי הצבא (ו)הסוסים, מגיע – אם שִׁמְשִׁי הולך בעצמו למערכה,
 - **פירוק:** `ma-aḫ-ḫa-an-[ma` – maḫḫan "when" ("כאשר"); `tu-uz-z]i-iš` – tuzzi- "army", nom. ("הצבא"); `ÉRIN{MEŠ} ANŠE.KUR.RA{ḪI.A}` – ÉRIN "troops" + ANŠE.KUR.RA "horse(s)": infantry and chariotry ("אנשי הצבא והסוסים"); `an-da a-ri` – anda ar- "arrive", pres. 3sg ("מגיע"); `ma-a-an` – mān "if" ("אם"); `{D}UTU-ŠI` – "My Sun" ("שמשי"); `la-aḫ-*ḫi*` – laḫḫa- "campaign", d.-l. ("למערכה"); `a-pa-a-ši-la` – apašila "himself" ("בעצמו"); `i-ia-at-ta` – iya- "go, march", mid. pres. 3sg ("הולך").
 - **הערות:** "שִׁמְשִׁי", "השמש שלי", הוא תואר המלך. כאן, ובהמשך, המלך מדבר על עצמו פעם בגוף שלישי ופעם בגוף ראשון.
 
 ### 2.2
 `nu ŠA ⸢LÚ?⸣ [ ] ḫu-u-ma-an-da-aš ḫu-u-da-aš e-eš-du nu {LÚ}KÚR kar-ši za-aḫ-ḫi-ia-ad-du-ma-at ma-a-an KIN-⸢ma⸣ ku-it-ki`
-> תהיה מוכנות של כל […]; והילחמו באויב *בנחרצות*! ואם (יש) מלאכה כלשהי,
-- **פירוק:** `ŠA ⸢LÚ?⸣ [ ] ḫu-u-ma-an-da-aš` – ŠA "of" + ḫumant- "all", gen. ("של כל"); `ḫu-u-da-aš e-eš-du` – ḫuda- "readiness" + eš- "be", imp. 3sg ("תהיה מוכנות"); `{LÚ}KÚR` – LÚ.KÚR "enemy" ("האויב"); `kar-ši` – karši "plainly, without holding back" ("בנחרצות"); `za-aḫ-ḫi-ia-ad-du-ma-at` – zaḫḫiya- "fight", mid. imp. 2pl ("הילחמו"); `KIN-⸢ma⸣ ku-it-ki` – KIN "work" + kuitki "some" ("מלאכה כלשהי").
+> תהיה מוכנות של כל איש? […]; והילחמו באויב *בנחרצות*! ואם (יש) מלאכה כלשהי,
+- **פירוק:** `ŠA ⸢LÚ?⸣ [ ] ḫu-u-ma-an-da-aš` – ŠA "of" + LÚ "man" (damaged) + ḫumant- "all", gen. ("של כל איש"); `ḫu-u-da-aš e-eš-du` – ḫuda- "readiness" + eš- "be", imp. 3sg ("תהיה מוכנות"); `{LÚ}KÚR` – LÚ.KÚR "enemy" ("האויב"); `kar-ši` – karši "plainly, without holding back" ("בנחרצות"); `za-aḫ-ḫi-ia-ad-du-ma-at` – zaḫḫiya- "fight", mid. imp. 2pl ("הילחמו"); `KIN-⸢ma⸣ ku-it-ki` – KIN "work" + kuitki "some" ("מלאכה כלשהי").
 
 ### 2.3
 `na-aš-ma ú-[e-tum-m]ar na-aš-ma ku-iš im-ma KIN-az nu-uš-ša-an an-da ar-du-ma-at na-an ša-a-ku-wa-aš-ša-ri-[it]`
@@ -60,8 +60,8 @@
 
 ### 3.1
 `ma-aḫ-ḫa-an-ma {LÚ}KÚR a-ki na-aš-ma-kán KIN aš-ša-nu-ud-da-a-ri nu ku-iš ÉRIN{MEŠ} a-ša-an-du-la-aš na-an-kán {D}UT[U-ŠI]`
-> וכאשר האויב מת, או שהמלאכה מוסדרת, – את אנשי הצבא אשר לחיל־המצב אני, שִׁמְשִׁי,
-- **פירוק:** `ma-aḫ-ḫa-an-ma` – maḫḫan "when" ("כאשר"); `{LÚ}KÚR` – LÚ.KÚR "enemy" ("האויב"); `a-ki` – akk- "die", pres. 3sg ("מת"); `na-aš-ma-kán` – našma "or" ("או"); `KIN aš-ša-nu-ud-da-a-ri` – KIN "work" + aššanu- "settle, finish", mid. pres. 3sg ("המלאכה מוסדרת"); `ku-iš ÉRIN{MEŠ}` – kui- "which" + ÉRIN "troops" ("אנשי הצבא אשר"); `a-ša-an-du-la-aš` – ašandula- "garrison", gen. ("לחיל־המצב"); `{D}UT[U-ŠI]` – "My Sun" ("אני, שמשי").
+> וכאשר ימות האויב, או שתוסדר המלאכה – את אנשי הצבא אשר לחיל־המצב אני, שִׁמְשִׁי,
+- **פירוק:** `ma-aḫ-ḫa-an-ma` – maḫḫan "when" ("כאשר"); `{LÚ}KÚR` – LÚ.KÚR "enemy" ("האויב"); `a-ki` – akk- "die", pres. 3sg ("ימות"); `na-aš-ma-kán` – našma "or" ("או"); `KIN aš-ša-nu-ud-da-a-ri` – KIN "work" + aššanu- "settle, finish", mid. pres. 3sg ("תוסדר המלאכה"); `ku-iš ÉRIN{MEŠ}` – kui- "which" + ÉRIN "troops" ("אנשי הצבא אשר"); `a-ša-an-du-la-aš` – ašandula- "garrison", gen. ("לחיל־המצב"); `{D}UT[U-ŠI]` – "My Sun" ("אני, שמשי").
 - **הערות:** הפועל שבשורה הבאה הוא בגוף ראשון, ולכן "אני, שִׁמְשִׁי".
 
 ### 3.2
@@ -71,7 +71,7 @@
 
 ### 3.3
 `ma-a-an {LÚ}KÚR-ma ku-wa-at-ka₄ za-lu-ga-nu-zi ku-u-ru-ur ku-iš *〈〈KI〉〉* ḫar-zi {D}UTU-ŠI-ma EGIR-pa A-NA DINGIR{MEŠ}-[ia DÙ-wa-an-zi(?)]`
-> ואם האויב מעכב בדרך כלשהי, זה אשר מחזיק באיבה, – ואני, שִׁמְשִׁי, [לעשות] (טקסים) לָאֵלִים בחזרה
+> ואם האויב מעכב בדרך כלשהי, זה אשר מחזיק באיבה – ואני, שִׁמְשִׁי, [לעשות] (טקסים) לָאֵלִים בחזרה
 - **פירוק:** `ma-a-an` – mān "if" ("אם"); `{LÚ}KÚR-ma` – LÚ.KÚR "enemy" ("האויב"); `ku-wa-at-ka₄` – kuwatka "somehow, perhaps" ("בדרך כלשהי"); `za-lu-ga-nu-zi` – zaluganu- "delay, prolong", pres. 3sg ("מעכב"); `ku-u-ru-ur ku-iš *〈〈KI〉〉* ḫar-zi` – kurur "hostility" + kui- "who" + ḫark- "hold", pres. 3sg ("אשר מחזיק באיבה"); `{D}UTU-ŠI-ma` – "My Sun" ("אני, שמשי"); `EGIR-pa` – EGIR-pa "back" ("בחזרה"); `A-NA DINGIR{MEŠ}-[ia DÙ-wa-an-zi(?)]` – ANA "to" + DINGIR "god", pl. + DÙ "do, make", inf., restored by TLHdig with a question mark ("לעשות … לאלים").
 
 ### 3.4
@@ -82,7 +82,7 @@
 
 ### 3.5
 `⸢na⸣-aš-ma BE-EL GAL ku-in-ki wa-a-tar-na-aḫ-mi nu ma-aḫ-ḫa-an ŠA {D}UTU-ŠI iš-ḫi-ú-ul a-pé-el-la QA-TAM-〈MA〉 ⸢e?⸣-[`
-> או על אדון גדול כלשהו אצווה, – כמו החובה של שִׁמְשִׁי, כך […] גם שלו,
+> או על אדון גדול כלשהו אצווה – כמו החובה של שִׁמְשִׁי, כך […] גם שלו,
 - **פירוק:** `⸢na⸣-aš-ma` – našma "or" ("או"); `BE-EL GAL ku-in-ki` – BĒLU "lord" + GAL "great" + kuiški "some" ("אדון גדול כלשהו"); `wa-a-tar-na-aḫ-mi` – watarnaḫḫ- "order", pres. 1sg ("אצווה"); `ma-aḫ-ḫa-an` – maḫḫan "as" ("כמו"); `ŠA {D}UTU-ŠI iš-ḫi-ú-ul` – ŠA "of" + "My Sun" + išḫiul "obligation" ("החובה של שמשי"); `a-pé-el-la QA-TAM-〈MA〉` – apā- "that one", gen. + =a "also" + QĀTAMMA "likewise" ("כך … גם שלו").
 
 ### 3.6
@@ -95,19 +95,19 @@
 
 ### 4.1
 `ma-a-an {D}UTU-ŠI-ma la-aḫ-ḫi ú-ki-la Ú-UL pa-a-i-mi nu tu-uz-zi-ia ku-in DUMU.LUGAL na-aš-ma *BE*-E[L GAL]`
-> ואם אני, שִׁמְשִׁי, איני הולך בעצמי למערכה, – בן המלך או אדון [גדול] אשר אותו על הצבא
+> ואם אני, שִׁמְשִׁי, איני הולך בעצמי למערכה – בן המלך או אדון [גדול] אשר אותו על הצבא
 - **פירוק:** `ma-a-an` – mān "if" ("אם"); `{D}UTU-ŠI-ma` – "My Sun" ("אני, שמשי"); `la-aḫ-ḫi` – laḫḫa- "campaign", d.-l. ("למערכה"); `ú-ki-la` – ukila "I myself" ("בעצמי"); `Ú-UL pa-a-i-mi` – UL "not" + pai- "go", pres. 1sg ("איני הולך"); `tu-uz-zi-ia` – tuzzi- "army", d.-l. ("על הצבא"); `ku-in` – kui- "whom" ("אשר אותו"); `DUMU.LUGAL` – "son of the king" ("בן המלך"); `na-aš-ma *BE*-E[L GAL]` – našma "or" + BĒLU "lord" + GAL "great" ("או אדון גדול").
 - **הקבלה:** [equivalent] שמואל ב יא:א – `וַיִּשְׁלַח דָּוִד אֶת יוֹאָב וְאֶת עֲבָדָיו עִמּוֹ וְאֶת כָּל יִשְׂרָאֵל` (שמואל ב יא:א): גם שם המלך נשאר, ואחר מוביל את הצבא.
 
 ### 4.2
 `wa-a-tar-na-aḫ-mi nu tu-uz-zi-in la-aḫ-ḫi a-pa-a-aš pé-e-ḫu-te-ez-zi nu-uš-ši-kán ku-it {D}UTU-ŠI ⸢ú?⸣-[`
-> אצווה, – הוא יוביל את הצבא למערכה; ומה שאני, שִׁמְשִׁי, …[…]
+> אצווה – הוא יוביל את הצבא למערכה; ומה שאני, שִׁמְשִׁי, …[…]
 - **פירוק:** `wa-a-tar-na-aḫ-mi` – watarnaḫḫ- "order", pres. 1sg ("אצווה"); `tu-uz-zi-in` – tuzzi- "army", acc. ("את הצבא"); `la-aḫ-ḫi` – laḫḫa- "campaign", d.-l. ("למערכה"); `a-pa-a-aš` – apā- "that one" ("הוא"); `pé-e-ḫu-te-ez-zi` – peḫute- "lead", pres. 3sg ("יוביל"); `nu-uš-ši-kán` – =šši "to him, his" ("בידו", בשורה הבאה); `ku-it` – kuit "what; because" ("מה ש־"); `{D}UTU-ŠI` – "My Sun" ("אני, שמשי").
 - **הערות:** אפשר גם: "ומפני שאני, שִׁמְשִׁי, …".
 
 ### 4.3
 `ki-iš-ša-ri te-eḫ-ḫi na-an tu-uz-zi-iš ḫu-u-ma-an-za iš-ta-ma-aš-ke-ed-du nu ŠA {D}UTU-ŠI [`
-> שָׂם בידו, – וכל הצבא יהיה שומע לו! ואת [החובה] של שִׁמְשִׁי
+> שָׂם בידו – וכל הצבא יהיה שומע לו! ואת [החובה] של שִׁמְשִׁי
 - **פירוק:** `ki-iš-ša-ri` – keššar "hand", d.-l. ("בידו"); `te-eḫ-ḫi` – dai- "put", pres. 1sg ("שם"); `na-an tu-uz-zi-iš ḫu-u-ma-an-za iš-ta-ma-aš-ke-ed-du` – as in 3.6 ("כל הצבא יהיה שומע לו"); `ŠA {D}UTU-ŠI` – ŠA "of" + "My Sun" ("של שמשי").
 - **נוסחים:** "חובה" לפי KBo 50.268+: `nu ŠA {D}UTU-ŠI i[š-ḫi-ú-ul`.
 
@@ -130,13 +130,13 @@
 
 ### 5.3
 `ma-aḫ-ḫa-an-ma {LÚ}KÚR a-ki na-aš-ma-kán KIN-az a-aš-ša-nu-ud-da-a-ri nu tu-uz-zi-iš MA-ḪA[R {D}UTU-ŠI]`
-> וכאשר האויב מת, או שהמלאכה מוסדרת, והצבא לפני [שִׁמְשִׁי]
-- **פירוק:** `ma-aḫ-ḫa-an-ma {LÚ}KÚR a-ki na-aš-ma-kán KIN-az a-aš-ša-nu-ud-da-a-ri` – as in 3.1 ("וכאשר האויב מת, או שהמלאכה מוסדרת"); `tu-uz-zi-iš` – tuzzi- "army", nom. ("הצבא"); `MA-ḪA[R {D}UTU-ŠI]` – MAḪAR "before" + "My Sun" ("לפני שמשי").
+> וכאשר ימות האויב, או שתוסדר המלאכה, והצבא לפני [שִׁמְשִׁי]
+- **פירוק:** `ma-aḫ-ḫa-an-ma {LÚ}KÚR a-ki na-aš-ma-kán KIN-az a-aš-ša-nu-ud-da-a-ri` – as in 3.1 ("וכאשר ימות האויב, או שתוסדר המלאכה"); `tu-uz-zi-iš` – tuzzi- "army", nom. ("הצבא"); `MA-ḪA[R {D}UTU-ŠI]` – MAḪAR "before" + "My Sun" ("לפני שמשי").
 
 ### 5.4
 `ú-ez-zi na-an {D}UTU-ŠI ar-ḫa a-ri-ia-mi nu ku-iš ar-ḫa tar-nu-ma-aš na-an {D}UTU-ŠI ar-[ḫa tar-na-aḫ-ḫi]`
-> בא, – אני, שִׁמְשִׁי, אשאל עליו באות; ומי אשר לשילוח הלאה – אותו אני, שִׁמְשִׁי, אשלח הלאה,
-- **פירוק:** `ú-ez-zi` – uwa- "come", pres. 3sg ("בא"); `na-an` – =an "it (the army)" ("עליו"); `{D}UTU-ŠI` – "My Sun" ("אני, שמשי"); `ar-ḫa a-ri-ia-mi` – arḫa ariya- "ask by oracle (to the end)", pres. 1sg ("אשאל באות"); `ku-iš ar-ḫa tar-nu-ma-aš` – kui- "who" + arḫa tarna-, verbal noun gen. ("מי אשר לשילוח הלאה"); `ar-[ḫa tar-na-aḫ-ḫi]` – arḫa tarna- "let go", pres. 1sg ("אשלח הלאה").
+> יבוא – אני, שִׁמְשִׁי, אשאל עליו באות; ומי אשר לשילוח הלאה – אותו אני, שִׁמְשִׁי, אשלח הלאה,
+- **פירוק:** `ú-ez-zi` – uwa- "come", pres. 3sg ("יבוא"); `na-an` – =an "it (the army)" ("עליו"); `{D}UTU-ŠI` – "My Sun" ("אני, שמשי"); `ar-ḫa a-ri-ia-mi` – arḫa ariya- "ask by oracle (to the end)", pres. 1sg ("אשאל באות"); `ku-iš ar-ḫa tar-nu-ma-aš` – kui- "who" + arḫa tarna-, verbal noun gen. ("מי אשר לשילוח הלאה"); `ar-[ḫa tar-na-aḫ-ḫi]` – arḫa tarna- "let go", pres. 1sg ("אשלח הלאה").
 
 ### 5.5
 `ku-iš-ša ÉRIN{MEŠ} a-ša-an-du-la-aš-ma na-an-kán {D}UTU-ŠI a-ša-an-du-la-an-ni da-a-la-aḫ-ḫi ma-a-a[n-ma]`
@@ -145,7 +145,7 @@
 
 ### 5.6
 `tu-uz-zi-iš MA-ḪAR {D}UTU-ŠI Ú-UL ú-ez-zi {D}UTU-ŠI tu-u-wa-*az* ma-aḫ-ḫa-an ḫa-at-ra-a-mi n[u QA-TAM-MA iš-ša-at-tén]`
-> אין הצבא בא לפני שִׁמְשִׁי, – כמו שאני, שִׁמְשִׁי, כותב מרחוק, [כך עֲשׂוּ]!
+> אין הצבא בא לפני שִׁמְשִׁי – כמו שאני, שִׁמְשִׁי, כותב מרחוק, [כך עֲשׂוּ]!
 - **פירוק:** `tu-uz-zi-iš` – tuzzi- "army", nom. ("הצבא"); `MA-ḪAR {D}UTU-ŠI` – MAḪAR "before" + "My Sun" ("לפני שמשי"); `Ú-UL ú-ez-zi` – UL "not" + uwa- "come", pres. 3sg ("אין … בא"); `tu-u-wa-*az*` – tuwaz "from afar" ("מרחוק"); `ma-aḫ-ḫa-an` – maḫḫan "as" ("כמו ש־"); `ḫa-at-ra-a-mi` – ḫatrai- "write, send word", pres. 1sg ("כותב"); `n[u QA-TAM-MA iš-ša-at-tén]` – QĀTAMMA "likewise" + ešša- "do", imp. 2pl ("כך עשו").
 
 ## § 6 – מפקד שמדבר רעה
@@ -157,9 +157,9 @@
 
 ### 6.2
 `na-aš-ta {D}UTU-ŠI za-am-mu-ra-a-ez-zi šu-ma-aš-ša-an e-ep-tén na-an MA-ḪAR {D}UTU-ŠI ú-wa-te-et-tén`
-> ופוגע בכבוד שִׁמְשִׁי, – תִּפְסוּ אותו אתם, והָבִיאוּ אותו לפני שִׁמְשִׁי!
+> *ופוגע בכבוד* שִׁמְשִׁי – תִּפְסוּ אותו אתם, והָבִיאוּ אותו לפני שִׁמְשִׁי!
 - **פירוק:** `{D}UTU-ŠI` – "My Sun" ("שמשי"); `za-am-mu-ra-a-ez-zi` – zammurai- "insult", pres. 3sg ("פוגע בכבוד"); `šu-ma-aš-ša-an` – šumaš "you", pl. + =an "him" ("אתם … אותו"); `e-ep-tén` – epp- "seize", imp. 2pl ("תפסו"); `MA-ḪAR {D}UTU-ŠI` – MAḪAR "before" + "My Sun" ("לפני שמשי"); `ú-wa-te-et-tén` – uwate- "bring", imp. 2pl ("הביאו").
-- **הערות:** הציווי פונה אל אנשים אחרים בצבא, ברבים.
+- **הערות:** הציווי פונה אל אנשים אחרים בצבא, ברבים. *zammurai-* – ב־IN 11.7 ו־18.19 תרגמנו "בזז(?)", של עיר ושל נפש האלים; כאן, של המלך ובעקבות "דבר רע", פגיעה בכבוד. הפירוש אינו ודאי בשום מקום.
 
 ### 6.3
 `nu ú-wa-mi {D}UTU-ŠI ut-tar ú-ki-la pu-nu-uš-mi BE-LU{MEŠ} ku-i-e-eš ÉRIN{MEŠ} ANŠE.KUR.RA{ḪI.A} a-ú-ri-uš`
@@ -168,8 +168,9 @@
 
 ### 6.4
 `ma-a-ni-ia-aḫ-ḫi-iš-ket₉-te-ni nu-uš-ša-an ša-ku-wa-aš-ša-ri-it ZI-it kat-ta-an ti-ia-an ḫar-tén`
-> אתם מנהלים – עִמְדוּ לצידם בנפש שלמה!
+> אתם מנהלים – *עִמְדוּ לצידם* בנפש שלמה!
 - **פירוק:** `ma-a-ni-ia-aḫ-ḫi-iš-ket₉-te-ni` – maniyaḫḫ- "administer", iterative pres. 2pl ("אתם מנהלים"); `ša-ku-wa-aš-ša-ri-it ZI-it` – šakuwaššar- "whole" + ZI "soul", instr. ("בנפש שלמה"); `kat-ta-an ti-ia-an ḫar-tén` – kattan tiya- "step beside, support", part. + ḫark- "have, keep", imp. 2pl ("עמדו לצידם").
+- **הערות:** *kattan tiyan ḫarten* – מילולית "החזיקו (את עצמכם) שׂוּמים מתחת" או "לצד"; הצירוף אינו נמצא בטקסטים החתיים האחרים שבידינו.
 
 ## § 7 – כמו שאתם מרחמים על גופכם
 
@@ -208,7 +209,7 @@
 > אַל תעשו תחתון, ודין תחתון אַל תעשו עליון!
 - **פירוק:** `le-e kat-te-er-ra-aḫ-te-e-ni` – lē "not!" + katterraḫḫ- "make lower", pres. 2pl ("אל תעשו תחתון"); `kat-te-er-ra-ma *ḫa-an-ne*-eš-šar` – katterra- "lower" + ḫanneššar "lawsuit" ("ודין תחתון"); `le-e ša-ra-a-⸢az⸣-zi-ia-aḫ-te-ni` – lē "not!" + šarazziyaḫḫ- "make upper", pres. 2pl ("אל תעשו עליון").
 - **הקבלה:** [equivalent] ויקרא יט:טו – `לֹא תַעֲשׂוּ עָוֶל בַּמִּשְׁפָּט לֹא תִשָּׂא פְנֵי דָל וְלֹא תֶהְדַּר פְּנֵי גָדוֹל` (ויקרא יט:טו): גם שם האיסור כפול, ושני צדדיו הפוכים זה לזה.
-- **הערות:** דין "עליון" הוא הדין המנצח, ו"תחתון" – המפסיד. אותו משפט בא ב־BG 38.2–38.3.
+- **הערות:** דין "עליון" הוא הדין המנצח, ו"תחתון" – המפסיד. אותו משפט בא ב־BG 38.3–38.4.
 
 ### 8.5
 `ku-it-ma DI-šar šu-me-el Ú-UL tar-uḫ-ḫu-u-wa-aš na-at LUGAL-ia ŠA BE-LÍ-KU-NU me-na-aḫ-ḫa-an-da`
@@ -225,8 +226,8 @@
 
 ### 9.1
 `x⸢{ḪI.A}-KU-NU⸣ *x* ḫ[u-u-ma-an-`
-> …יכם, כל …[…]
-- **פירוק:** `x⸢{ḪI.A}-KU-NU⸣` – the end of a noun, pl. + -KUNU "your" ("…יכם"); `ḫ[u-u-ma-an-` – ḫumant- "all" ("כל").
+> […]יכם, כל …[…]
+- **פירוק:** `x⸢{ḪI.A}-KU-NU⸣` – the end of a noun, pl. + -KUNU "your" ("[…]יכם"); `ḫ[u-u-ma-an-` – ḫumant- "all" ("כל").
 
 ### 9.2
 `ki-na-a-at-tén nu-k[án`

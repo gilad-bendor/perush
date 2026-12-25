@@ -12,7 +12,7 @@
 
 ### 1.2
 `[LUGAL] KUR {URU}ḪA-AT-TI zi-ik-za {LÚ}ḪA-ZA-AN-NU`
-> מלך ארץ חַתִּי: אתה, ראש העיר,
+> [מלך] ארץ חַתִּי: אתה, ראש העיר,
 - **פירוק:** `[LUGAL] KUR {URU}ḪA-AT-TI` – LUGAL "king" + KUR "land" + Ḫatti ("מלך ארץ חתי"); `zi-ik-za` – zik "you", sg. ("אתה"); `{LÚ}ḪA-ZA-AN-NU` – ḪAZANNU, Akkadian "mayor" ("ראש העיר").
 - **הערות:** *ḪAZANNU* היא מילה אכדית, "ראש העיר"; ממנה באה, דרך הארמית, המילה `חזן`.
 
@@ -76,13 +76,13 @@
 
 ### 5.1
 `ma-aḫ-ḫa-an-ma lu-u[k-kat-ta ]{ḪI.A}`
-> וכשעולה השחר, […]
+> וכשעולה השחר, […]…
 - **פירוק:** `ma-aḫ-ḫa-an-ma` – maḫḫan "when" ("כש־"); `lu-u[k-kat-ta` – lukkatta "(at) dawn, in the morning" ("עולה השחר").
 
 ### 5.2
 `{URUDU}za!-ak!-ki-uš kar-[ ]x-ia DUMU-KA`
-> המנעולים …[…]… את בנך
-- **פירוק:** `{URUDU}za!-ak!-ki-uš` – zakki- "lock, bar", acc. pl. ("המנעולים"); `DUMU-KA` – DUMU "son" + -KA "your" ("בנך").
+> את המנעולים …[…]… את בנך
+- **פירוק:** `{URUDU}za!-ak!-ki-uš` – zakki- "lock, bar", acc. pl. ("את המנעולים"); `DUMU-KA` – DUMU "son" + -KA "your" ("בנך").
 - **הערות:** לפני המילה "מנעולים" כתוב הסימן של כלי נחושת.
 
 ### 5.3
@@ -110,7 +110,7 @@
 
 ### 5.7
 `BE-LU ḫa-an-da-i-*it-ta-ri* na-aš-ta *{NA₄}KIŠIB*`
-> אדון (אחר) שנמצא מוכן –  את החותם
+> אדון (אחר) שנמצא מוכן – את החותם
 - **פירוק:** `BE-LU` – BĒLU "lord" ("אדון"); `ḫa-an-da-i-*it-ta-ri*` – ḫandai- "arrange, prepare", mid. pres. 3sg ("נמצא מוכן"); `*{NA₄}KIŠIB*` – KIŠIB "seal" ("החותם").
 
 ### 5.8
@@ -131,8 +131,9 @@
 
 ### 5.11
 `ú-da-an-du na-⸢aš-*ta⸣ AŠ-RI*-ŠU EGIR-pa i[š?-`
-> יביאו, ואותם בחזרה אל מקומם […]
-- **פירוק:** `ú-da-an-du` – uda- "bring", imp. 3pl ("יביאו"); `na-⸢aš-*ta⸣` – nu + =aš "them" ("אותם"); `AŠ-RI*-ŠU` – AŠRU "place" + -ŠU "its" ("מקומם"); `EGIR-pa` – EGIR-pa "back" ("בחזרה").
+> יביאו; ובחזרה אל מקומו …[…]
+- **פירוק:** `ú-da-an-du` – uda- "bring", imp. 3pl ("יביאו"); `na-⸢aš-*ta⸣` – nu + =ašta (particle) ("ו־"; or, with =aš, "them"); `AŠ-RI*-ŠU` – AŠRU "place" + -ŠU "its" ("מקומו"); `EGIR-pa` – EGIR-pa "back" ("בחזרה"); `i[š?-` – the beginning of a verb ("…").
+- **הערות:** "מקומו" – של מי או של מה, אבד עם הפועל.
 
 ## § 8 – נציב העיר והמת
 
@@ -144,7 +145,7 @@
 
 ### 8.2
 `{URU}*ḫa-at-tu-ša-an* Ú-UL ú-⸢e⸣-[ḫi-iš]-ke-ez-zi`
-> הוא אינו סובב בחַתּוּשָׁה,
+> (הנציב) אינו סובב בחַתּוּשָׁה,
 - **פירוק:** `{URU}*ḫa-at-tu-ša-an*` – Ḫattuša, acc. ("בחתושה"); `Ú-UL` – UL "not" ("אינו"); `ú-⸢e⸣-[ḫi-iš]-ke-ez-zi` – weḫ- "turn, go round", iterative pres. 3sg ("סובב").
 - **נוסחים:** ב־KBo 10.5 הנושא כתוב: `{LÚ}MAŠK[IM˽U]RU-LIM` – נציב העיר.
 
@@ -161,7 +162,7 @@
 
 ### 8.5
 `ki-it-ta-ri nu {LÚ}ḪA-ZA-AN-NU {LÚ}MAŠ[KIM!`
-> מונח", – ראש העיר את נציב [העיר]
+> מונח" – ראש העיר את נציב [העיר]
 - **פירוק:** `ki-it-ta-ri` – ki- "lie", mid. pres. 3sg ("מונח"); `{LÚ}ḪA-ZA-AN-NU` – ḪAZANNU "mayor" ("ראש העיר"); `{LÚ}MAŠ[KIM!` – LÚ.MAŠKIM.URU "commissioner of the city", completed after KBo 10.5 ("נציב העיר").
 - **הקבלה:** [equivalent] דברים כא:א – `כִּי יִמָּצֵא חָלָל בָּאֲדָמָה` (דברים כא:א): מת שנמצא הוא עניינם של ראשי העיר; שם זקני העיר הקרובה, וכאן הנציב שלא סבב בה.
 
@@ -174,8 +175,8 @@
 
 ### 9.1
 `an-da-ma-kán {LÚ}NIMGIR ku-iš {URU}ḫa-at-⸢tu⸣-ši ⸢še-er⸣`
-> ועוד: הכרוז אשר למעלה בחַתּוּשָׁה –
-- **פירוק:** `an-da-ma-kán` – anda=ma "furthermore" ("ועוד"); `{LÚ}NIMGIR` – NIMGIR "herald" ("הכרוז"); `ku-iš` – kui- "who" ("אשר"); `{URU}ḫa-at-⸢tu⸣-ši` – Ḫattuša, d.-l. ("בחתושה"); `⸢še-er⸣` – šēr "up, above" ("למעלה").
+> ונוסף על כך: הכרוז אשר למעלה בחַתּוּשָׁה –
+- **פירוק:** `an-da-ma-kán` – anda=ma "furthermore" ("ונוסף על כך"); `{LÚ}NIMGIR` – NIMGIR "herald" ("הכרוז"); `ku-iš` – kui- "who" ("אשר"); `{URU}ḫa-at-⸢tu⸣-ši` – Ḫattuša, d.-l. ("בחתושה"); `⸢še-er⸣` – šēr "up, above" ("למעלה").
 
 ### 9.2
 `ma-aḫ-ḫa-an {LÚ.MEŠ}EN.NU.UN a-ú-ri ḫal-za-a-i`
@@ -189,14 +190,15 @@
 
 ### 9.4
 `pa-aḫ-ḫur-wa ki-iš-*ta*-nu-ut-tén iš-tar-ni-ia-ia-⸢kán⸣`
-> "כַּבּוּ את האש!" וגם באמצעית,
-- **פירוק:** `pa-aḫ-ḫur-wa` – paḫḫur "fire" + -wa, direct speech ("האש"); `ki-iš-*ta*-nu-ut-tén` – kištanu- "extinguish", imp. 2pl ("כבו"); `iš-tar-ni-ia-ia-⸢kán⸣` – ištarniya- "middle", d.-l. + =ya "and" ("וגם באמצעית").
+> "כַּבּוּ את האש!" וגם במשמרת
+- **פירוק:** `pa-aḫ-ḫur-wa` – paḫḫur "fire" + -wa, direct speech ("האש"); `ki-iš-*ta*-nu-ut-tén` – kištanu- "extinguish", imp. 2pl ("כבו"); `iš-tar-ni-ia-ia-⸢kán⸣` – ištarniya- "middle", d.-l. + =ya "and" ("וגם … האמצעית").
 - **הקבלה:** [equivalent] שופטים ז:יט – `רֹאשׁ הָאַשְׁמֹרֶת הַתִּיכוֹנָה` (שופטים ז:יט): גם שם הלילה נחלק למשמרות, ואחת מהן היא האמצעית.
+- **הערות:** "במשמרת" (*ḫāli*) כתובה בראש השורה הבאה. [היתר שער: במשמרת]
 
 ### 9.5
 `ḫa-a-li an-da ḫal-za-a-i pa-ḫur-*wa-〈〈wa x x〉〉*`
-> (ב)משמרת (הזאת), הוא קורא: "האש
-- **פירוק:** `ḫa-a-li an-da` – ḫāli- "watch" + anda "in" ("(ב)משמרת"); `ḫal-za-a-i` – ḫalzai- "call", pres. 3sg ("קורא"); `pa-ḫur-*wa-〈〈wa x x〉〉*` – paḫḫur "fire" + -wa, direct speech ("האש").
+> האמצעית הוא קורא: "האש
+- **פירוק:** `ḫa-a-li an-da` – ḫāli- "watch" + anda "in" ("במשמרת", בשורה הקודמת); `ḫal-za-a-i` – ḫalzai- "call", pres. 3sg ("קורא"); `pa-ḫur-*wa-〈〈wa x x〉〉*` – paḫḫur "fire" + -wa, direct speech ("האש").
 
 ### 9.6
 `pa-aḫ-ša-nu-wa-an e-eš-du nam-ma ŠA DINGIR-LIM`
@@ -271,14 +273,15 @@
 
 ### 16.1
 `⸢ŠA⸣ É {URU}[ḫa]-⸢la⸣-a[p-ká]n ku-i-e-⸢eš BÀD⸣-eš-na-aš ⸢a⸣-ra-⸢aḫ⸣-z[é-na-aš]`
-> (הקירות) של בית חַלַבּ, אשר (הם) מן הביצור החיצוני –
-- **פירוק:** `⸢ŠA⸣ É {URU}[ḫa]-⸢la⸣-a[p-ká]n` – ŠA "of" + É "house" + Ḫalap ("של בית חלב"); `ku-i-e-⸢eš` – kui- "which", nom. pl. ("אשר"); `BÀD⸣-eš-na-aš` – "fortification", gen. ("הביצור"); `⸢a⸣-ra-⸢aḫ⸣-z[é-na-aš]` – araḫzena- "outer" ("החיצוני").
-- **הערות:** מה בדיוק שייך לביצור לא נאמר; "הקירות" הוא השלמה שלנו. חַלַבּ היא העיר חלב שבסוריה, ובשורה 16.4 "בית חַלַבּ" הוא מקום שנכנסים אליו מן השער.
+> (הקירות) של בית חַלַבּ, אשר (הם) מן החומה החיצונית –
+- **פירוק:** `⸢ŠA⸣ É {URU}[ḫa]-⸢la⸣-a[p-ká]n` – ŠA "of" + É "house" + Ḫalap ("של בית חלב"); `ku-i-e-⸢eš` – kui- "which", nom. pl. ("אשר"); `BÀD⸣-eš-na-aš` – BÀD-eššar "wall", gen. ("החומה"); `⸢a⸣-ra-⸢aḫ⸣-z[é-na-aš]` – araḫzena- "outer" ("החיצונית").
+- **הערות:** מה בדיוק שייך לחומה לא נאמר; "הקירות" הוא השלמה שלנו. חַלַבּ היא העיר חלב שבסוריה, ובשורה 16.4 "בית חַלַבּ" הוא מקום שנכנסים אליו מן השער.
 
 ### 16.2
 `nu-uš tal-⸢ḫa-u⸣-[w]a-[an-z]i zi-⸢in-ni nam-ma⸣ IŠ-⸢TU KÁ⸣.GAL-a[z?`
-> כַּלֵּה לרצף אותם באבן! ועוד: מן השער הגדול
-- **פירוק:** `nu-uš` – nu + =uš "them" ("אותם"); `tal-⸢ḫa-u⸣-[w]a-[an-z]i` – talḫai- "lay with stones, pave", inf. ("לרצף באבן"); `zi-⸢in-ni` – zinna- "finish", imp. 2sg ("כלה"); `nam-ma⸣` – namma "further" ("ועוד"); `IŠ-⸢TU KÁ⸣.GAL-a[z?` – IŠTU "from" + KÁ.GAL "great gate" ("מן השער הגדול").
+> סַיֵּם *לרצף* אותם! ועוד: מן השער הגדול
+- **פירוק:** `nu-uš` – nu + =uš "them" ("אותם"); `tal-⸢ḫa-u⸣-[w]a-[an-z]i` – talḫai- "lay with stones, pave", inf. ("לרצף"); `zi-⸢in-ni` – zinna- "finish", imp. 2sg ("סיים"); `nam-ma⸣` – namma "further" ("ועוד"); `IŠ-⸢TU KÁ⸣.GAL-a[z?` – IŠTU "from" + KÁ.GAL "great gate" ("מן השער הגדול").
+- **הערות:** *talḫai-* – לפי TLHdig בלבד ("לרצף באבן"; ב־BG 20.7 המילה "באבן" כתובה לידו).
 
 ### 16.3
 `[k]u-i-e-eš x[ ]x nu a-pu-u-uš-⸢ša⸣ ú-e-te nu-uš-kán x[`
@@ -292,21 +295,22 @@
 
 ### 16.5
 `[a-r]a-aḫ-zé-⸢na⸣-[aš BÀ]D?{MEŠ} ḫa-pal-li-ia-an-da na-an [`
-> החומות החיצוניות *הפגועות* – ואותן […]
-- **פירוק:** `[a-r]a-aḫ-zé-⸢na⸣-[aš` – araḫzena- "outer" ("החיצוניות"); `BÀ]D?{MEŠ}` – BÀD "wall", pl. ("החומות"); `ḫa-pal-li-ia-an-da` – ḫapalliya-, part. n. pl., "damaged"(?) ("הפגועות"); `na-an` – nu + =an "it" ("אותן").
+> החומות החיצוניות *הפגועות* – ואותו […]
+- **פירוק:** `[a-r]a-aḫ-zé-⸢na⸣-[aš` – araḫzena- "outer" ("החיצוניות"); `BÀ]D?{MEŠ}` – BÀD "wall", pl. ("החומות"); `ḫa-pal-li-ia-an-da` – ḫapalliya-, part. n. pl., "damaged"(?) ("הפגועות"); `na-an` – nu + =an "it" (sg.) ("אותו").
 - **הערות:** "*הפגועות*" לפי *ḫapallaš-* "לפגוע" שבחוקים (פגיעה בראש). אין כאן שם של ארץ, אלא צורת פועל.
 
 ### 16.6
 `[na-a]t ḫu-u-ma-⸢an⸣ zi-in-[ni]`
-> כַּלֵּה את הכול!
-- **פירוק:** `[na-a]t` – nu + =at "it" ("את"); `ḫu-u-ma-⸢an⸣` – ḫumant- "all", n. ("הכול"); `zi-in-[ni]` – zinna- "finish", imp. 2sg ("כלה").
+> סַיֵּם את הכול!
+- **פירוק:** `[na-a]t` – nu + =at "it" ("את"); `ḫu-u-ma-⸢an⸣` – ḫumant- "all", n. ("הכול"); `zi-in-[ni]` – zinna- "finish", imp. 2sg ("סיים").
 
 ## § 19 – היערות, הכרמים והמעיינות
 
 ### 19.1
 `[ ] ḫa-aḫ-ra-an-na-aš ŠA {GIŠ}TIR{ḪI.A} {GIŠ}KIRI₆.G[EŠTIN?{ḪI.A}`
-> […] של *הגריפה*, של היערות (ו)[הכרמים …]
-- **פירוק:** `ḫa-aḫ-ra-an-na-aš` – ḫaḫratar "raking, digging over"(?), gen. ("של הגריפה"); `ŠA {GIŠ}TIR{ḪI.A}` – ŠA "of" + TIR "wood", pl. ("של היערות"); `{GIŠ}KIRI₆.G[EŠTIN?{ḪI.A}` – KIRI₆.GEŠTIN "vineyard", pl. ("הכרמים").
+> […] של העידור(?), של היערות (ו)[הכרמים …]
+- **פירוק:** `ḫa-aḫ-ra-an-na-aš` – ḫaḫratar "raking, digging over"(?), gen. ("של העידור"); `ŠA {GIŠ}TIR{ḪI.A}` – ŠA "of" + TIR "wood", pl. ("של היערות"); `{GIŠ}KIRI₆.G[EŠTIN?{ḪI.A}` – KIRI₆.GEŠTIN "vineyard", pl. ("הכרמים").
+- **הערות:** *ḫaḫratar* – "עידור(?)", כמו ב־IN 4.6 וב־SR 14.20.6.
 
 ### 19.2
 `[ ] na-aš PÚ{ḪI.A}-aš ku-ut-ta-aš EGIR-an ša-ra-a x[`
@@ -332,9 +336,11 @@
 
 ### 20.1
 `[nu] ka-ma-ar-šu-wa-aš ud-da-ni-i me-ek-ki na-aḫ-⸢šar⸣-x[`
-> ובדבר עשיית הצרכים – *יראים* מאוד […]
-- **פירוק:** `ka-ma-ar-šu-wa-aš` – kamarš- "defecate", verbal noun gen. ("עשיית הצרכים"); `ud-da-ni-i` – uttar "matter", d.-l. ("בדבר"); `me-ek-ki` – mekki "very" ("מאוד"); `na-aḫ-⸢šar⸣-x[` – naḫšar- "fear, be careful", the form is lost ("יראים").
-- **הקבלה:** [equivalent] דברים כג:יג – `וְיָד תִּהְיֶה לְךָ מִחוּץ לַמַּחֲנֶה; וְיָצָאתָ שָּׁמָּה חוּץ` (דברים כג:יג): גם שם יש הוראה בדבר מקום הצרכים, במחנה ולא בעיר.
+> ובדבר *עשיית הצרכים* – יִרְאָה רבה […]
+- **פירוק:** `ka-ma-ar-šu-wa-aš` – kamarš- "defecate", verbal noun gen. ("עשיית הצרכים"); `ud-da-ni-i` – uttar "matter", d.-l. ("בדבר"); `me-ek-ki` – mekki "much" ("רבה"); `na-aḫ-⸢šar⸣-x[` – naḫšar[att-] "fear, reverence", the ending is lost ("יראה").
+- **נוסחים:** KBo 50.264+: `me-ek-ki na-a[ḫ-ḫa-an-z]a e-eš` – "הֱיֵה ירא מאוד", כמו ב־1.3.
+- **הקבלה:** [equivalent] דברים כג:יג – `וְיָד תִּהְיֶה לְךָ מִחוּץ לַמַּחֲנֶה; וְיָצָאתָ שָּׁמָּה חוּץ` (דברים כג:יג): גם שם יש הוראה בדבר הצרכים, במחנה ולא בעיר; שם היא על המקום, וכאן השורה שבורה.
+- **הערות:** גזע השם *naḫšaratt-* "יראה" נשמר; הפועל, כנראה "תהיה מונחת" (השוו BG 32.2), אבד. *kamarš-* – לפי TLHdig בלבד; המילה אינה נמצאת בטקסטים החתיים האחרים שבידינו.
 
 ### 20.2
 `[na]m-ma-kán {URU}ḫa-at-tu-ši še-er ḫa-aš-[š]u-uš le-e p[é?-`
@@ -343,8 +349,8 @@
 
 ### 20.3
 `⸢na⸣-aš-ta [ḫ]a-⸢aš⸣-šu-uš kat-ta šal-la-i ḫu-uš-ši-li-pá[t`
-> ואת האפר – למטה, דווקא אל *בור הטיט* הגדול […]
-- **פירוק:** `[ḫ]a-⸢aš⸣-šu-uš` – ḫašš- "ashes", acc. pl. ("האפר"); `kat-ta` – katta "down" ("למטה"); `šal-la-i` – šalli- "great", d.-l. ("הגדול"); `ḫu-uš-ši-li-pá[t` – ḫuššil(i)- "clay-pit(?)", d.-l. + =pat "just, only" ("דווקא אל בור הטיט").
+> ואת האפר – למטה, רק אל *בור הטיט* הגדול […]
+- **פירוק:** `[ḫ]a-⸢aš⸣-šu-uš` – ḫašš- "ashes", acc. pl. ("האפר"); `kat-ta` – katta "down" ("למטה"); `šal-la-i` – šalli- "great", d.-l. ("הגדול"); `ḫu-uš-ši-li-pá[t` – ḫuššil(i)- "clay-pit(?)", d.-l. + =pat "just, only" ("רק אל בור הטיט").
 
 ## § 21 – החלקה
 
@@ -352,7 +358,7 @@
 `⸢nam-ma⸣ ku-i-e-eš ku-i-e-eš ku-e-lu-wa-né-eš še-er É(.)x[`
 > ועוד: כל קוּאֶלוּוָנָה(?) אשר למעלה, *בבית* […]
 - **פירוק:** `⸢nam-ma⸣` – namma "further" ("ועוד"); `ku-i-e-eš ku-i-e-eš` – kui- kui- "whichever", nom. pl. ("כל … אשר"); `ku-e-lu-wa-né-eš` – kueluwana-, nom. pl., not known ("קואלוונה"); `še-er` – šēr "above" ("למעלה"); `É(.)x[` – É "house"(?) ("בבית").
-- **הערות:** *kueluwana-* אינה ידועה.
+- **הערות:** *kueluwana-* – TLHdig מציע "אגן ניקוז" ("Abflussbecken"); אין לה מקום אחר בטקסטים שבידינו, ולכן תעתקנו.
 
 ### 21.2
 `⸢ku⸣-i-e-eš nam-ma ku-i-e-eš ku-⸢wa⸣-pí nu-uš ḫu-u-ma-an-du-[uš]`
@@ -361,8 +367,9 @@
 
 ### 21.3
 `wa-na-al-li-iš-kán-du iš-tal-ki-iš-kán-d[u]`
-> …? ויחליקו.
+> …? *ויחליקו*.
 - **פירוק:** `wa-na-al-li-iš-kán-du` – wanalliške-, imp. 3pl, not known ("…?"); `iš-tal-ki-iš-kán-d[u]` – ištalk- "smooth", iterative imp. 3pl ("ויחליקו").
+- **הערות:** *ištalk-* – לפי TLHdig בלבד; המילה אינה נמצאת בטקסטים החתיים האחרים שבידינו. (כך גם BG 21.5.)
 
 ## § 22 – הכרמים וההשקיה
 
@@ -386,15 +393,16 @@
 
 ### 22.4
 `x[ ] ši-iš!-šu-u-ri-ia-u-wa-an-zi`
-> …[…] להשקות.
+> …[…] *להשקות*.
 - **פירוק:** `ši-iš!-šu-u-ri-ia-u-wa-an-zi` – šiššuriya- "irrigate", inf. ("להשקות").
+- **הערות:** הפירוש לפי TLHdig; ב־HL2 183.3 תרגמנו "מושקה(?)", גם שם בספק.
 
 ## § 31 – אנשי המלאכה
 
 ### 31.1
 `an-da-ma-at-ta ÉRIN{MEŠ} KIN ku-i[š?`
-> ועוד: לך, אנשי המלאכה אשר […]
-- **פירוק:** `an-da-ma-at-ta` – anda=ma "furthermore" + =tta "you" ("ועוד: לך"); `ÉRIN{MEŠ} KIN` – ÉRIN "troops" + KIN "work" ("אנשי המלאכה"); `ku-i[š?` – kui- "who, which" ("אשר").
+> ונוסף על כך: לך, אנשי המלאכה אשר […]
+- **פירוק:** `an-da-ma-at-ta` – anda=ma "furthermore" + =tta "you" ("ונוסף על כך: לך"); `ÉRIN{MEŠ} KIN` – ÉRIN "troops" + KIN "work" ("אנשי המלאכה"); `ku-i[š?` – kui- "who, which" ("אשר").
 
 ### 31.2
 `ÉRIN{MEŠ}-az ku-e-da-ni KIN-ti [`
@@ -420,8 +428,8 @@
 
 ### 32.2
 `⸢{LÚ.MEŠ}A⸣ ŠA ⸢KUŠ⸣ le-e ti-it-t[a-nu-`
-> אנשי המים (עם) נאדות העור אַל *תעמיד* […]
-- **פירוק:** `⸢{LÚ.MEŠ}A⸣ ŠA ⸢KUŠ⸣` – "men of water, of the skin" ("אנשי המים עם נאדות העור"); `le-e` – lē "not!" ("אל"); `ti-it-t[a-nu-` – tittanu- "place, install", the person is lost ("תעמיד").
+> אנשי המים של (נאדות) העור אַל *תעמיד* […]
+- **פירוק:** `⸢{LÚ.MEŠ}A⸣ ŠA ⸢KUŠ⸣` – "men of water, of the skin" ("אנשי המים של … העור"); `le-e` – lē "not!" ("אל"); `ti-it-t[a-nu-` – tittanu- "place, install", the person is lost ("תעמיד").
 
 ### 32.3
 `{LÚ.⸢MEŠ}SIPA⸣.GU₄ {LÚ.⸢MEŠ}SIPA⸣.UDU l[e-e`
@@ -484,9 +492,10 @@
 
 ### 33.10
 `ša-me-nu-uš nu-uš-ši EGIR-an-⸢da⸣ [ḫu-u-da]-⸢a⸣-ak-pát ŠU-PUR na-an EGIR-pa`
-> תניח שיעבור! שַׁגֵּר אחריו מיד, ואותו בחזרה
+> *תניח שיעבור*! שַׁגֵּר אחריו מיד, ואותו בחזרה
 - **פירוק:** `ša-me-nu-uš` – šamenu- "let pass", pres. 2sg(?) ("תניח שיעבור"); `nu-uš-ši EGIR-an-⸢da⸣` – =šši "him" + EGIR-anda "after" ("אחריו"); `[ḫu-u-da]-⸢a⸣-ak-pát` – ḫūdāk "at once" + =pat ("מיד"); `ŠU-PUR` – ŠAPĀRU "send", imp. 2sg ("שגר"); `na-an EGIR-pa` – =an "him" + EGIR-pa "back" ("ואותו בחזרה").
 - **הקבלה:** [divergence] דברים כג:טז – `לֹא תַסְגִּיר עֶבֶד אֶל אֲדֹנָיו` (דברים כג:טז): כאן הבורח מוחזר, ובו ביום.
+- **הערות:** *šamenu-* – ב־HL2 176a.1 תרגמנו "יעלים(?)"; כאן "להניח לעבור", לפי TLHdig.
 
 ### 33.11
 `ú-wa-da-an-du *na-aš*-kán KIN-⸢ti⸣ [le-e wa]-ag-ga aš-ši-ia-an-za`
@@ -573,9 +582,9 @@
 
 ### 40.5
 `[-k]i?-ia pé-eš-ke-ed-du ma-a-na-aš SIG₅-⸢at⸣-t[a]-ri-ma`
-> […] ייתן. ואם הוא נעשה טוב,
-- **פירוק:** `pé-eš-ke-ed-du` – pai- "give", iterative imp. 3sg ("ייתן"); `ma-a-na-aš` – mān "if" + =aš "he" ("ואם הוא"); `SIG₅-⸢at⸣-t[a]-ri-ma` – SIG₅ "good", mid. pres. 3sg "becomes good" ("נעשה טוב").
-- **הערות:** "נעשה טוב" – מצליח במלאכתו, או מחלים. לא ברור.
+> […] ייתן. ואם הוא *יחלים*,
+- **פירוק:** `pé-eš-ke-ed-du` – pai- "give", iterative imp. 3sg ("ייתן"); `ma-a-na-aš` – mān "if" + =aš "he" ("ואם הוא"); `SIG₅-⸢at⸣-t[a]-ri-ma` – SIG₅ "good", mid. pres. 3sg "becomes good, recovers" ("יחלים").
+- **הערות:** "יחלים" – כך אותה צורה, *SIG₅-attari*, בחוקים (HL1 53–54). אפשר גם "נעשה טוב", כלומר מצליח במלאכתו.
 
 ### 40.6
 `[ ] ⸢{É}ḫi⸣-i-li an-da le-e *mi!*-ia-ḫu-un-te-eš-[zi]`
@@ -594,6 +603,7 @@
 `nu zi-ik {LÚ}ḪA-Z[A-A]N-NU ŠA {URU}ḪA-AT-TI [ ]`
 > ואתה, ראש העיר, את החובה של חַתִּי
 - **פירוק:** `zi-ik` – zik "you", sg. ("אתה"); `{LÚ}ḪA-Z[A-A]N-NU` – ḪAZANNU "mayor" ("ראש העיר"); `ŠA {URU}ḪA-AT-TI` – ŠA "of" + Ḫatti ("של חתי").
+- **הערות:** אפשר גם: "ואתה, ראש העיר של חַתִּי, את החובה / שְׁמֹר כך".
 
 ### 51.2
 `iš-ḫi-ú-ul kiš-an pa-aḫ-ši nu-ut-ták-kán ud-da-na-a[z]`
@@ -610,8 +620,8 @@
 
 ### col1
 `[DUB 1{KAM}] {LÚ}ḪA-ZA-AN-NI iš-ḫi-ú-la-aš`
-> [לוח ראשון]: החובות של ראש העיר –
-- **פירוק:** `[DUB 1{KAM}]` – DUB "tablet" + 1.KAM "first", restored ("לוח ראשון"); `{LÚ}ḪA-ZA-AN-NI` – ḪAZANNU "mayor" ("ראש העיר"); `iš-ḫi-ú-la-aš` – išḫiul "obligation", gen. ("החובות").
+> [לוח ראשון]: של החובה של ראש העיר –
+- **פירוק:** `[DUB 1{KAM}]` – DUB "tablet" + 1.KAM "first", restored ("לוח ראשון"); `{LÚ}ḪA-ZA-AN-NI` – ḪAZANNU "mayor" ("ראש העיר"); `iš-ḫi-ú-la-aš` – išḫiul "obligation", gen. ("של החובה").
 - **נוסחים:** קולופון אחר, KBo 10.4, הוא של "לוח שני", `DUB 2{KAM}`: החיבור מילא לפחות שני לוחות.
 
 ### col2

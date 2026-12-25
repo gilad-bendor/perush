@@ -52,3 +52,12 @@ Report in under 250 words: the numbers, what you decided, what is doubtful.
 3. Bare forms heard as other words: vocalize `יֹאבְדוּ`, `יִכְבּוּ`, `מִצֹּאנוֹ` and their like; read the lines alone for exactly this.
 4. Small additions without `( )`; `ואילו` where -*ma* only links; "!" only on an order or a wish.
 5. Reserved words in our own prose (`נביא`, "near" a king with the root קרב).
+
+## 6. What the reviewer of part 2 corrected
+67 of 401 lines (`review-BG.md`, `review-TM.md`, `review-MI.md` in project 12). New beside §5:
+1. **A rare word that rests on TLHdig's gloss alone gets its mark in the line** (`?` or `*…*`) and one word in the note; `lem.py` shows whether another of our texts supports it.
+2. **Check every clitic of the פירוק against the line** (-*ta*, -*an* / -*at* / -*aš*, -*ši*, -*šmaš*; number and person).
+3. Never a bracket inside a word; never a word that only the gloss has.
+4. Before you fix a Hebrew verb: `lexmap` and the word lists of projects 10–12 (*zinna-* `סיים`, *peššiya-* `השליך`, *anda=ma* `ונוסף על כך`, *namma* `ועוד`, BÀD-*eššar* `חומה`, "again, anew" `מחדש`, "back" `בחזרה`).
+5. Name every variant that changes the sense. The present-future of an order is a future.
+

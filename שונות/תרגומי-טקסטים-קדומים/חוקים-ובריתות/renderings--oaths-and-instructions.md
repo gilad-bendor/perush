@@ -100,6 +100,11 @@ brackets; **never a bracket inside a Hebrew word**. An empty lacuna is `[…]`. 
 *tamašš-* `לחץ`; *gullakkuwa-* `*דבר מאוס*`; *ḫazziya-* of a tablet `חָרַט` (shared with *gulš-* / GUL-*ašš-* `חרט`, `חקוק`: both scratch the clay, and Hebrew has no third word; the bullet names the verb); *piyanai-* `גמל`; *ḫenkuwar* `שי`; LÚ {GIŠ}TUKUL `איש־הכלי`; *zuppari-* `לפיד`; ANA … *menaḫḫanda* with a verb of pouring `אל`; X.TA.ÀM "X each"; *urki-* `עקבות`; *tekkušš-* `נראה`; *daššeš-* `כבד`; KI.MIN `וכמו כן`; the kitchen's offices in *-(a)la-* `איש־ה…(?)`.
 **Formulas:** `ונוסף על כך: אתם, אשר X (אתם)`; `ולאחר מכן ייוודע (הדבר)`; `כה (אומר) X:`; `אני, המלך`; `X היו יראים!` with *uddani* `בדבר X`; the pair `יטהר` / `ייטמא`.
 
+## D4. Merged from translator 1 and reviewer 1 (BG, TM, MI; 2026-12-26; accepted by the coordinator)
+The full word lists (objects of the town, the watch, the fields; the unknown words that stay transliterated) are in project 12's `project.md`, Proposals: they bind PG, OL, OC. They change D1: *kappuwai-* `ספר` and EGIR-*an kappuwai-* `בדק` are two verbs; {LÚ}SIG₅ `קצין`; *šekan* `שֶׁקַן`.
+Settled: EGIR-*pa iya-* / *wete-* "make / build anew" `עשה` / `בנה מחדש` (`בחזרה` only of a way back); *zinna-* `סיים`; *peššiya-* `השליך`; *anda=ma* `ונוסף על כך` / *namma* `ועוד`; the noun *naḫšaratt-* `יִרְאָה` ★; *tekkuš(ša)nu-* `הֶרְאָה` ★; `וכאשר ימות האויב, או שתוסדר המלאכה` (MI).
+Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד*` (MI, of a man); *karši* `בגלוי` (speech) / `*בנחרצות*` (fighting).
+
 ## H2. Names (machine-read; our keys only)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
