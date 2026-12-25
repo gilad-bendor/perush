@@ -162,7 +162,7 @@ R5.update({
     r'קודש הקודשים|יום הכיפורים|כוהן גדול|הכוהן הגדול|האח הגדול|ראש השנה|מלך המשיח': [],
     B + P + r'(מסכן|אביון|אביונים)' + E: [r'muškēn|lapn|l[aā]pn'],
 })
-for _f, _l in {'(צלם|': [r'\bNU\b|NU-MEŠ|alan'], '(מלאכה|': [r'\bKIN\b|KIN-'], '(משפט|': [r'šip-ṭ|šipṭ'], '(טיט|': [r'\bIM\b|IM\.GI₆|ṭi-i?-id|ṭiṭ|ṭīd'], 'תחנון': [r'tes₂-li|teslīt'], '(טוב|': [r'DUG₃|sag₉|sig₅|SIG₅'], '(חסד|': [r'sig₅|SIG₅|dam[qi]|dum'], '(גן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅'], '(מגן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅']}.items():
+for _f, _l in {'(צלם|': [r'\bNU\b|NU-MEŠ|alan'], '(מלאכה|': [r'\bKIN\b|KIN-'], '(משפט|': [r'šip-ṭ|šipṭ'], '(מבול|': [r'ab[uū]b'], '(ברך|': [r'kārib|kar[aā]b'], '(קסם|': [r'en₂|EN₂|ÉN|šipt'], '(טיט|': [r'\bIM\b|IM\.GI₆|ṭi-i?-id|ṭiṭ|ṭīd'], 'תחנון': [r'tes₂-li|teslīt'], '(טוב|': [r'DUG₃|sag₉|sig₅|SIG₅'], '(חסד|': [r'sig₅|SIG₅|dam[qi]|dum'], '(גן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅'], '(מגן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅']}.items():
     for _k in [k for k in R5 if _f in k]:                     # logograms of BM (translator 1's report)
         R5[_k] = R5[_k] + _l
 for _k in MORE:
@@ -190,7 +190,7 @@ kt.TRAPS.update({                        # Round 14 run 5: renderings.md §13.1,
 # ---- formulas (renderings.md §12.3): (key, regex on the folded base line, regex on the bare Hebrew, what)
 FORMULAS = [
     ('own', r'\b(ul|ula|la|ulnu) i+[aā]?at+[iu]', r'אינו שלי', '*šiptum ul yattum* `הקסם אינו שלי:`'),
-    ('conj', r'\but+am+ik', r'השבעתי(ך|כם|כן|ו)', '*utammīka* `השבעתיך`'),
+    ('conj', r'\but+am+ik', r'השבעתי(ך|כם|כן|ו| אתכם)', '*utammīka* `השבעתיך`'),
     ('sworn', r'\btamuati', r'מושבעת את', '*tamuʾāti* `מושבעת את`'),
     ('whom', r'\bman+am?e? ?:? ?l[ua] ?[uš]?š?pur', r'את מי אשלח', '*mannam lušpur* `את מי אשלח`'),
     ('seven', r'\b(sebe|sibi|sebet|sibit|siba|seba)t?+ (u )?(sebe|sibi|sebet|sibit|siba|seba)|7 (u )?7', r'שבע ושבע', '*sebe u sebe* `שבע ושבע`'),
