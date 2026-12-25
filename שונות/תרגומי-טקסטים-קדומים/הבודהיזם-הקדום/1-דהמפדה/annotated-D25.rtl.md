@@ -39,8 +39,8 @@
 
 ### 362b
 `Ajjhattarato samāhito, | Eko santusito tamāhu bhikkhuṁ.`
-> הנהנה בתוכו, המרוכז, לבדו, המסתפק – לו קוראים נזיר.
-- **פירוק:** `ajjhattarato` – *ajjhattarata*, *ajjhatta* "inside oneself" + *rata*, nom. sg. ("הנהנה בתוכו"); `samāhito` – *samāhita* nom. sg. ("המרוכז"); `eko` – *eka* nom. sg. ("לבדו"); `santusito` – *santusita* nom. sg. ("המסתפק"); `taṁ` – *ta* acc. sg. ("לו"); `āhu` – *āha* perf. 3 pl. ("קוראים"); `bhikkhuṁ` – *bhikkhu* acc. sg. ("נזיר").
+> שהנאתו בתוכו, המרוכז, לבדו, המסתפק – לו קוראים נזיר.
+- **פירוק:** `ajjhattarato` – *ajjhattarata*, *ajjhatta* "inside oneself" + *rata*, nom. sg. ("שהנאתו בתוכו"); `samāhito` – *samāhita* nom. sg. ("המרוכז"); `eko` – *eka* nom. sg. ("לבדו"); `santusito` – *santusita* nom. sg. ("המסתפק"); `taṁ` – *ta* acc. sg. ("לו"); `āhu` – *āha* perf. 3 pl. ("קוראים"); `bhikkhuṁ` – *bhikkhu* acc. sg. ("נזיר").
 
 ### 363a
 `Yo mukhasaṁyato bhikkhu, | mantabhāṇī anuddhato;`
@@ -105,13 +105,13 @@
 
 ### 368b
 `Adhigacche padaṁ santaṁ, | saṅkhārūpasamaṁ sukhaṁ.`
-> יגיע אל המקום השקט, אל השקט של הצירופים, אל הנחת.
-- **פירוק:** `adhigacche` – *adhigacchati* opt. 3 sg. ("יגיע"); `padaṁ` – *pada* acc. sg. ("אל המקום"); `santaṁ` – *santa* acc. sg. ("השקט"); `saṅkhārūpasamaṁ` – *saṅkhārūpasama*, *saṅkhāra* + *upasama*, acc. sg. ("אל השקט של הצירופים"); `sukhaṁ` – *sukha* acc. sg. ("אל הנחת").
+> יגיע אל המקום השקט, אל השקטת הצירופים, אל הנחת.
+- **פירוק:** `adhigacche` – *adhigacchati* opt. 3 sg. ("יגיע"); `padaṁ` – *pada* acc. sg. ("אל המקום"); `santaṁ` – *santa* acc. sg. ("השקט"); `saṅkhārūpasamaṁ` – *saṅkhārūpasama*, *saṅkhāra* + *upasama*, acc. sg. ("אל השקטת הצירופים"); `sukhaṁ` – *sukha* acc. sg. ("אל הנחת").
 
 ### 369a
 `Siñca bhikkhu imaṁ nāvaṁ, | sittā te lahumessati;`
-> הָרֵק, נזיר, את הסירה הזאת: כשתהיה מורקת, תלך לך בקלות;
-- **פירוק:** `siñca` – *siñcati* "to pour, bail out", imp. 2 sg. ("הָרֵק"); `bhikkhu` – *bhikkhu* voc. sg. ("נזיר"); `imaṁ` – *ima* acc. sg. fem. ("הזאת"); `nāvaṁ` – *nāvā* acc. sg. ("את הסירה"); `sittā` – *sitta* nom. sg. fem. ("מורקת"); `te` – *tvaṁ* gen. sg. ("לך"); `lahumessati` – *lahumeti*, *lahuṁ* "lightly" + *eti*, fut. 3 sg. ("תלך … בקלות").
+> הָרֵק, נזיר, את הסירה הזאת: כשתהיה מורקת בידך, היא תלך בקלות;
+- **פירוק:** `siñca` – *siñcati* "to pour, bail out", imp. 2 sg. ("הָרֵק"); `bhikkhu` – *bhikkhu* voc. sg. ("נזיר"); `imaṁ` – *ima* acc. sg. fem. ("הזאת"); `nāvaṁ` – *nāvā* acc. sg. ("את הסירה"); `sittā` – *sitta* nom. sg. fem. ("מורקת"); `te` – *tvaṁ* gen. sg., the agent ("בידך"); `lahumessati` – *lahumeti*, *lahuṁ* "lightly" + *eti*, fut. 3 sg. ("תלך … בקלות").
 - **הערות:** מריקים מן הסירה את המים שחדרו אליה. לפי הפירוש הקדום הסירה היא האדם עצמו.
 
 ### 369b
@@ -123,8 +123,8 @@
 `Pañca chinde pañca jahe, | pañca cuttari bhāvaye;`
 > חמישה יכרות, חמישה יעזוב, ועוד חמישה יטפח;
 - **פירוק:** `pañca` – *pañca* acc., three times ("חמישה"); `chinde` – *chindati* opt. 3 sg. ("יכרות"); `jahe` – *jahāti* opt. 3 sg. ("יעזוב"); `ca` – *ca* ("ו־"); `uttari` – *uttari* "further" ("עוד"); `bhāvaye` – *bhāveti* opt. 3 sg. ("יטפח").
-- **הערות:** השורה סופרת שלוש פעמים חמישה, ואינה אומרת מה הם: היא מניחה שהשומע יודע.
-- **הערת שוליים:** הבית אינו מפרט מה הם החמישה שיכרות, החמישה שיעזוב והחמישה שיטפח.
+- **הערות:** השורה סופרת שלוש פעמים חמישה, ואינה אומרת מה הם. לפי הפירוש הקדום: חמישה כבלים שמושכים מטה, חמישה כבלים שמוליכים אל העולמות העליונים, וחמישה כוחות, ובראשם האמונה.
+- **הערת שוליים:** הבית אינו מפרט. לפי הפירוש הקדום יכרות חמישה כבלים שמושכים מטה, יעזוב חמישה כבלים שמוליכים אל העולמות העליונים, ויטפח חמישה כוחות, ובראשם האמונה.
 
 ### 370b
 `Pañca saṅgātigo bhikkhu, | “oghatiṇṇo”ti vuccati.`
@@ -134,14 +134,14 @@
 
 ### 371a
 `Jhāya bhikkhu mā pamādo, | Mā te kāmaguṇe ramessu cittaṁ;`
-> הֲגֵה, נזיר, אַל תתרשל, אַל ייהנה ליבך בחוטי החשקים;
-- **פירוק:** `jhāya` – *jhāyati* imp. 2 sg. ("הֲגֵה"); `bhikkhu` – *bhikkhu* voc. sg. ("נזיר"); `mā` – *mā*, twice ("אַל"); `pamādo` – *pamāda* nom. sg. ("תתרשל"); `te` – *tvaṁ* gen. sg.; `kāmaguṇe` – *kāmaguṇa*, *kāma* + *guṇa* "string", loc. sg. ("בחוטי החשקים"); `ramessu` – *ramati* ("ייהנה"); `cittaṁ` – *citta* nom. sg. ("ליבך").
+> הֲגֵה, נזיר, אַל תתרשל, אַל תיתן לליבך ליהנות מחוטי החשקים;
+- **פירוק:** `jhāya` – *jhāyati* imp. 2 sg. ("הֲגֵה"); `bhikkhu` – *bhikkhu* voc. sg. ("נזיר"); `mā` – *mā*, twice ("אַל"); `pamādo` – *pamāda* nom. sg. ("תתרשל"); `te` – *tvaṁ* gen. sg.; `kāmaguṇe` – *kāmaguṇa*, *kāma* + *guṇa* "string", loc. sg. ("מחוטי החשקים"); `ramessu` – *rameti* "to make enjoy", imp. 2 sg. middle ("תיתן … ליהנות"); `cittaṁ` – *citta* acc. sg. ("לליבך").
 - **הערות:** נוסח ה־PTS: *bhamassu*, "אַל יסתובב ליבך".
 
 ### 371b
 `Mā lohaguḷaṁ gilī pamatto, | Mā kandi “dukkhamidan”ti dayhamāno.`
-> אַל תבלע, מתרשל, כדור של מתכת, אַל תזעק "זה סבל" כשאתה נשרף.
-- **פירוק:** `lohaguḷaṁ` – *lohaguḷa*, *loha* "metal, copper" + *guḷa* "ball", acc. sg. ("כדור של מתכת"); `gilī` – *gilati* aor. 2 sg. ("תבלע"); `pamatto` – *pamatta* nom. sg. ("מתרשל"); `kandi` – *kandati* aor. 2 sg. ("תזעק"); `dukkhaṁ` – *dukkha* nom. sg. ("סבל"); `idaṁ` – *ima* nom. sg. ("זה"); `dayhamāno` – *ḍahati* passive pres. part. nom. sg. ("כשאתה נשרף").
+> אַל תבלע, ברשלנותך, כדור של מתכת, אַל תזעק "זה סבל" כשאתה נשרף.
+- **פירוק:** `lohaguḷaṁ` – *lohaguḷa*, *loha* "metal, copper" + *guḷa* "ball", acc. sg. ("כדור של מתכת"); `gilī` – *gilati* aor. 2 sg. ("תבלע"); `pamatto` – *pamatta* nom. sg. ("ברשלנותך"); `kandi` – *kandati* aor. 2 sg. ("תזעק"); `dukkhaṁ` – *dukkha* nom. sg. ("סבל"); `idaṁ` – *ima* nom. sg. ("זה"); `dayhamāno` – *ḍahati* passive pres. part. nom. sg. ("כשאתה נשרף").
 - **הערות:** הכדור הלוהט של 308.
 
 ## 372–376: הגות ובינה
@@ -163,7 +163,7 @@
 
 ### 373b
 `Amānusī rati hoti, | sammā dhammaṁ vipassato.`
-> יש הנאה שאינה של בני אדם, כשהוא רואה בבהירות, נכון, את הדהרמה.
+> יש הנאה שאינה של בני אדם, כשהוא רואה נכון ובבהירות את הדהרמה.
 - **פירוק:** `amānusī` – *amānusa*, *a-* + *mānusa* "human", nom. sg. fem. ("שאינה של בני אדם"); `rati` – *rati* nom. sg. ("הנאה"); `hoti` – *hoti* pres. 3 sg. ("יש"); `sammā` – *sammā* ("נכון"); `dhammaṁ` – *dhamma* acc. sg. ("את הדהרמה"); `vipassato` – *vipassati* pres. part. gen. sg. ("כשהוא רואה בבהירות").
 
 ### 374a
@@ -257,7 +257,7 @@
 
 ### 381b
 `Adhigacche padaṁ santaṁ, | saṅkhārūpasamaṁ sukhaṁ.`
-> יגיע אל המקום השקט, אל השקט של הצירופים, אל הנחת.
+> יגיע אל המקום השקט, אל השקטת הצירופים, אל הנחת.
 - **פירוק:** כמו ב־368b.
 
 ### 382a

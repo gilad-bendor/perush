@@ -28,8 +28,8 @@
 
 ### 211a
 `Tasmā piyaṁ na kayirātha, | piyāpāyo hi pāpako;`
-> לכן לא יעשה (דבר) לאהוב, כי אובדן האהוב הוא רע;
-- **פירוק:** `tasmā` – *tasmā* ("לכן"); `piyaṁ` – *piya* acc. sg. ("לאהוב"); `na kayirātha` – *karoti* opt. 3 sg. middle ("לא יעשה"); `piyāpāyo` – *piyāpāya*, *piya* + *apāya* "going away, loss", nom. sg. ("אובדן האהוב"); `hi` – *hi* ("כי"); `pāpako` – *pāpaka* nom. sg. ("רע").
+> לכן לא יהפוך (דבר) לְאָהוּב עליו, כי אובדן האהוב הוא רע;
+- **פירוק:** `tasmā` – *tasmā* ("לכן"); `piyaṁ` – *piya* acc. sg. ("לְאָהוּב"); `na kayirātha` – *karoti* "to make", opt. 3 sg. middle ("לא יהפוך … עליו"); `piyāpāyo` – *piyāpāya*, *piya* + *apāya* "going away, loss", nom. sg. ("אובדן האהוב"); `hi` – *hi* ("כי"); `pāpako` – *pāpaka* nom. sg. ("רע").
 
 ### 211b
 `Ganthā tesaṁ na vijjanti, | yesaṁ natthi piyāppiyaṁ.`
@@ -42,7 +42,7 @@
 `Piyato jāyatī soko, | piyato jāyatī bhayaṁ;`
 > מן האהוב נולד צער, מן האהוב נולד פחד;
 - **פירוק:** `piyato` – *piya* abl. sg. ("מן האהוב"); `jāyatī` – *jāyati* pres. 3 sg. ("נולד"); `soko` – *soka* nom. sg. ("צער"); `bhayaṁ` – *bhaya* nom. sg. ("פחד").
-- **הערות:** חמישה בתים שנבדלים במילה אחת: האהוב, האהבה, ההנאה, החשק, הצָמָא. הסדר הולך מן האדם שבחוץ אל מה שבפנים.
+- **הערות:** חמישה בתים שנבדלים במילה אחת: האהוב, האהבה, ההנאה, החשק, הצָמָא.
 
 ### 212b
 `Piyato vippamuttassa, | natthi soko kuto bhayaṁ.`
@@ -99,9 +99,9 @@
 
 ### 217b
 `Attano kamma kubbānaṁ, | taṁ jano kurute piyaṁ.`
-> העושה את מעשהו שלו – אותו האנשים עושים לאהוב.
-- **פירוק:** `attano` – *attan* gen. sg. ("שלו"); `kamma` – *kamma* acc. sg. ("את מעשהו"); `kubbānaṁ` – *karoti* pres. part. middle acc. sg. ("העושה"); `taṁ` – *ta* acc. sg. ("אותו"); `jano` – *jana* nom. sg. ("האנשים"); `kurute` – *karoti* pres. 3 sg. middle ("עושים"); `piyaṁ` – *piya* acc. sg. ("לאהוב").
-- **הערות:** "עושים לאהוב" הוא הניב של 211: שם נאמר לא לעשות דבר לאהוב, וכאן אחרים עושים אותו כזה.
+> העושה את מעשהו שלו – אותו הופכים האנשים לְאָהוּב עליהם.
+- **פירוק:** `attano` – *attan* gen. sg. ("שלו"); `kamma` – *kamma* acc. sg. ("את מעשהו"); `kubbānaṁ` – *karoti* pres. part. middle acc. sg. ("העושה"); `taṁ` – *ta* acc. sg. ("אותו"); `jano` – *jana* nom. sg. ("האנשים"); `kurute` – *karoti* pres. 3 sg. middle ("הופכים … עליהם"); `piyaṁ` – *piya* acc. sg. ("לְאָהוּב").
+- **הערות:** "הופכים לאהוב" הוא הניב של 211, ובפאלי הוא הפועל של "עושה" (*karoti*): מי שעושה את מעשהו, האנשים עושים אותו אהוב.
 
 ### 218a
 `Chandajāto anakkhāte, | Manasā ca phuṭo siyā;`
@@ -116,8 +116,8 @@
 
 ### 219a
 `Cirappavāsiṁ purisaṁ, | dūrato sotthimāgataṁ;`
-> איש ששהה זמן רב בנכר, הבא מרחוק בשלום –
-- **פירוק:** `cirappavāsiṁ` – *cirappavāsī*, *cira* "long" + *pavāsī* "living abroad", acc. sg. ("ששהה זמן רב בנכר"); `purisaṁ` – *purisa* acc. sg. ("איש"); `dūrato` – *dūrato* ("מרחוק"); `sotthiṁ` – *sotthiṁ* "safely" ("בשלום"); `āgataṁ` – *āgata* acc. sg. ("הבא").
+> איש ששהה זמן רב בנכר, שבא מרחוק בשלום –
+- **פירוק:** `cirappavāsiṁ` – *cirappavāsī*, *cira* "long" + *pavāsī* "living abroad", acc. sg. ("ששהה זמן רב בנכר"); `purisaṁ` – *purisa* acc. sg. ("איש"); `dūrato` – *dūrato* ("מרחוק"); `sotthiṁ` – *sotthiṁ* "safely" ("בשלום"); `āgataṁ` – *āgata* acc. sg. ("שבא").
 
 ### 219b
 `Ñātimittā suhajjā ca, | abhinandanti āgataṁ.`
@@ -134,4 +134,4 @@
 > זכויותיו מקבלות אותו, כמו קרובים את האהוב שבא.
 - **פירוק:** `puññāni` – *puñña* nom. pl. ("זכויותיו"); `paṭigaṇhanti` – *paṭigaṇhāti* "to receive a guest", pres. 3 pl. ("מקבלות"); `piyaṁ` – *piya* acc. sg. ("את האהוב"); `ñātī` – *ñāti* nom. pl. ("קרובים"); `iva` – *iva* ("כמו"); `āgataṁ` – *āgata* acc. sg. ("שבא").
 - **הקבלה:** [equivalent] `וְהָלַךְ לְפָנֶיךָ צִדְקֶךָ` (ישעיהו נח:ח) – מוטיב משותף: המעשה הטוב כדמות שמלווה את עושהו. שם הוא הולך לפניו בעולם הזה; כאן הוא מקבל את פניו, בעולם האחר.
-- **הערות:** כל הפרק נזהר מן "האהוב", והוא נסגר בו.
+- **הערות:** הפרק נפתח באזהרה מן "האהוב", והוא נסגר בו.

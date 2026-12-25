@@ -39,8 +39,8 @@
 
 ### 276a
 `Tumhehi kiccamātappaṁ, | akkhātāro tathāgatā;`
-> עליכם מוטל הלהט; הטַתְהָאגַטוֹת הם האומרים.
-- **פירוק:** `tumhehi` – *tvaṁ* instr. pl. ("עליכם"); `kiccaṁ` – *kicca* "to be done", nom. sg. ("מוטל"); `ātappaṁ` – *ātappa* nom. sg. ("הלהט"); `akkhātāro` – *akkhātar* "one who tells", nom. pl. ("האומרים"); `tathāgatā` – *tathāgata* nom. pl. ("הטַתְהָאגַטוֹת").
+> עליכם מוטל להיות להוטים; הטַתְהָאגַטוֹת הם שאומרים (את הדרך).
+- **פירוק:** `tumhehi` – *tvaṁ* instr. pl. ("עליכם"); `kiccaṁ` – *kicca* "to be done", nom. sg. ("מוטל"); `ātappaṁ` – *ātappa* "heat, effort", nom. sg. ("להיות להוטים"); `akkhātāro` – *akkhātar* "one who tells", nom. pl. ("הם שאומרים"); `tathāgatā` – *tathāgata* nom. pl. ("הטַתְהָאגַטוֹת").
 - **הערות:** *akkhātar* הוא מן הפועל של "נאמרה" (275): הם אומרים את הדרך, ואינם הולכים בה במקום איש.
 
 ### 276b
@@ -142,14 +142,14 @@
 
 ### 284a
 `Yāva hi vanatho na chijjati, | Aṇumattopi narassa nārisu;`
-> כי כל עוד לא נכרת הסבך, ולו הדק ביותר, של איש אל נשים –
-- **פירוק:** `yāva` – *yāva* ("כל עוד"); `hi` – *hi* ("כי"); `vanatho` – *vanatha* nom. sg. ("הסבך"); `na chijjati` – *chijjati* "to be cut", pres. 3 sg. ("לא נכרת"); `aṇumatto` – *aṇumatta*, *aṇu* + *matta* "measure", nom. sg. ("הדק ביותר"); `api` – *api* ("ולו"); `narassa` – *nara* gen. sg. ("של איש"); `nārisu` – *nārī* loc. pl. ("אל נשים").
+> כי כל עוד לא נכרת הסבך שבין איש לנשים, ולו הדק ביותר –
+- **פירוק:** `yāva` – *yāva* ("כל עוד"); `hi` – *hi* ("כי"); `vanatho` – *vanatha* nom. sg. ("הסבך"); `na chijjati` – *chijjati* "to be cut", pres. 3 sg. ("לא נכרת"); `aṇumatto` – *aṇumatta*, *aṇu* + *matta* "measure", nom. sg. ("הדק ביותר"); `api` – *api* ("ולו"); `narassa` – *nara* gen. sg. ("איש"); `nārisu` – *nārī* loc. pl. ("לנשים").
 - **הערות:** *nara* ו־*nārī* הם זוג, כמו איש ואישה. בפאטנה: "אל קרובים" (*ñātisu*), וכך האודאנהוורגה.
 
 ### 284b
 `Paṭibaddhamanova tāva so, | Vaccho khīrapakova mātari.`
-> עד אז הוא קשור במחשבתו, כמו עגל יונק אל אימו.
-- **פירוק:** `paṭibaddhamano` – *paṭibaddhamana*, *paṭibaddha* + *mana*, bahuvrīhi nom. sg. ("קשור במחשבתו"); `tāva` – *tāva* ("עד אז"); `so` – *ta* nom. sg. ("הוא"); `vaccho` – *vaccha* nom. sg. ("עגל"); `khīrapako` – *khīrapaka*, *khīra* "milk" + *-paka* "drinking", nom. sg. ("יונק"); `iva` – *iva* ("כמו"); `mātari` – *mātar* loc. sg. ("אל אימו").
+> עד אז מחשבתו קשורה, כמו עגל יונק אל אימו.
+- **פירוק:** `paṭibaddhamano` – *paṭibaddhamana*, *paṭibaddha* + *mana*, bahuvrīhi nom. sg. ("מחשבתו קשורה"); `tāva` – *tāva* ("עד אז"); `so` – *ta* nom. sg.; `vaccho` – *vaccha* nom. sg. ("עגל"); `khīrapako` – *khīrapaka*, *khīra* "milk" + *-paka* "drinking", nom. sg. ("יונק"); `iva` – *iva* ("כמו"); `mātari` – *mātar* loc. sg. ("אל אימו").
 
 ### 285a
 `Ucchinda sinehamattano, | Kumudaṁ sāradikaṁva pāṇinā;`

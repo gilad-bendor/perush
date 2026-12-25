@@ -17,8 +17,8 @@
 
 ### 168a
 `Uttiṭṭhe nappamajjeyya, | dhammaṁ sucaritaṁ care;`
-> יקום, ולא יתרשל; ילך בדהרמה הליכה טובה.
-- **פירוק:** `uttiṭṭhe` – *uttiṭṭhati* "to stand up", opt. 3 sg. ("יקום"); `nappamajjeyya` – *nappamajjati*, *na* + *pamajjati*, opt. 3 sg. ("ולא יתרשל"); `dhammaṁ` – *dhamma* acc. sg. ("בדהרמה"); `sucaritaṁ` – *sucarita*, *su-* + *carita* "walked", acc. sg. ("הליכה טובה"); `care` – *carati* opt. 3 sg. ("ילך").
+> יקום, ולא יתרשל; ילך בדהרמה בהליכות טובות.
+- **פירוק:** `uttiṭṭhe` – *uttiṭṭhati* "to stand up", opt. 3 sg. ("יקום"); `nappamajjeyya` – *nappamajjati*, *na* + *pamajjati*, opt. 3 sg. ("ולא יתרשל"); `dhammaṁ` – *dhamma* acc. sg. ("בדהרמה"); `sucaritaṁ` – *sucarita*, *su-* + *carita* "walked", acc. sg. ("בהליכות טובות"); `care` – *carati* opt. 3 sg. ("ילך").
 - **הערות:** הפירוש הקדום קורא *uttiṭṭhe* כשם: המזון שנזיר מקבל בעומדו בפתחי הבתים.
 
 ### 168b
@@ -29,8 +29,8 @@
 
 ### 169a
 `Dhammaṁ care sucaritaṁ, | na naṁ duccaritaṁ care;`
-> ילך בדהרמה הליכה טובה, לא ילך בה הליכה רעה;
-- **פירוק:** כמו ב־168a, אלא `na` – *na* ("לא"); `naṁ` – *ta* acc. sg. ("בה"); `duccaritaṁ` – *duccarita*, *dur-* + *carita*, acc. sg. ("הליכה רעה").
+> ילך בדהרמה בהליכות טובות, לא ילך בה בהליכות רָעוֹת;
+- **פירוק:** כמו ב־168a, אלא `na` – *na* ("לא"); `naṁ` – *ta* acc. sg. ("בה"); `duccaritaṁ` – *duccarita*, *dur-* + *carita*, acc. sg. ("בהליכות רָעוֹת").
 
 ### 169b
 `Dhammacārī sukhaṁ seti, | asmiṁ loke paramhi ca.`

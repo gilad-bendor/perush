@@ -12,8 +12,8 @@
 
 ### 256b
 `Yo ca atthaṁ anatthañca, | ubho niccheyya paṇḍito.`
-> ומי שמברר את שני אלה, תועלת ונזק, נבון –
-- **פירוק:** `yo` – *ya* nom. sg. ("מי ש־"); `ca` – *ca* ("ו־"); `atthaṁ` – *attha* acc. sg. ("תועלת"); `anatthaṁ` – *anattha*, *an-* + *attha*, acc. sg. ("נזק"); `ubho` – *ubha* acc. ("את שני אלה"); `niccheyya` – *niccheyya* "having discerned", absol. ("מברר"); `paṇḍito` – *paṇḍita* nom. sg. ("נבון").
+> ומי שמברר את שני אלה, מה שלעניין ומה שלא לעניין, נבון –
+- **פירוק:** `yo` – *ya* nom. sg. ("מי ש־"); `ca` – *ca* ("ו־"); `atthaṁ` – *attha* acc. sg. ("מה שלעניין"); `anatthaṁ` – *anattha*, *an-* + *attha*, acc. sg. ("מה שלא לעניין"); `ubho` – *ubha* acc. ("את שני אלה"); `niccheyya` – *niccheyya* "having discerned", absol. ("מברר"); `paṇḍito` – *paṇḍita* nom. sg. ("נבון").
 - **הערות:** *attha* של 256a חוזר כאן עם שלילתו: *attha*, *an-attha*.
 
 ### 257a
@@ -25,6 +25,7 @@
 `Dhammassa gutto medhāvī, | “dhammaṭṭho”ti pavuccati.`
 > נצור בדהרמה, בעל־דעת – הוא נקרא "עומד בדהרמה".
 - **פירוק:** `dhammassa` – *dhamma* gen. sg. ("בדהרמה"); `gutto` – *gutta* "guarded", nom. sg. ("נצור"); `medhāvī` – *medhāvī* nom. sg. ("בעל־דעת"); `dhammaṭṭho` – *dhammaṭṭha* nom. sg. ("עומד בדהרמה"); `iti` – *iti*; `pavuccati` – *pavuccati* pres. 3 sg. ("הוא נקרא").
+- **הערות:** *dhammassa gutto* אפשר לשמוע גם "שומר הדהרמה"; הפירוש הקדום: "נצור בדהרמה".
 
 ### 258a
 `Na tena paṇḍito hoti, | yāvatā bahu bhāsati;`
@@ -45,8 +46,8 @@
 
 ### 259b
 `Yo ca appampi sutvāna, | dhammaṁ kāyena passati;`
-> ומי שגם אחרי ששמע מעט, רואה את הדהרמה בגופו –
-- **פירוק:** `yo` – *ya* nom. sg. ("מי ש־"); `ca` – *ca* ("ו־"); `appaṁ` – *appa* acc. sg. ("מעט"); `api` – *api* ("גם"); `sutvāna` – *suṇāti* absol. ("אחרי ששמע"); `dhammaṁ` – *dhamma* acc. sg. ("את הדהרמה"); `kāyena` – *kāya* instr. sg. ("בגופו"); `passati` – *passati* pres. 3 sg. ("רואה").
+> ומי שאחרי ששמע אפילו מעט, רואה את הדהרמה בגופו –
+- **פירוק:** `yo` – *ya* nom. sg. ("מי ש־"); `ca` – *ca* ("ו־"); `appaṁ` – *appa* acc. sg. ("מעט"); `api` – *api* ("אפילו"); `sutvāna` – *suṇāti* absol. ("אחרי ששמע"); `dhammaṁ` – *dhamma* acc. sg. ("את הדהרמה"); `kāyena` – *kāya* instr. sg. ("בגופו"); `passati` – *passati* pres. 3 sg. ("רואה").
 - **הערות:** בגנדהארי, בפאטנה ובאודאנהוורגה: "נוגע בדהרמה בגופו".
 
 ### 259c
@@ -80,8 +81,8 @@
 
 ### 262a
 `Na vākkaraṇamattena, | vaṇṇapokkharatāya vā;`
-> לא רק בדיבור יפה, ולא בזיו של לוטוס,
-- **פירוק:** `na` – *na* ("לא"); `vākkaraṇamattena` – *vākkaraṇamatta*, *vākkaraṇa* "way of speaking" + *matta* "mere", instr. sg. ("רק בדיבור יפה"); `vaṇṇapokkharatāya` – *vaṇṇapokkharatā*, *vaṇṇa* + *pokkhara* "lotus" + *-tā*, instr. sg. ("בזיו של לוטוס"); `vā` – *vā* ("ולא").
+> לא בדיבור יפה בלבד, ולא בזיו של לוטוס,
+- **פירוק:** `na` – *na* ("לא"); `vākkaraṇamattena` – *vākkaraṇamatta*, *vākkaraṇa* "way of speaking" + *matta* "mere", instr. sg. ("בדיבור יפה בלבד"); `vaṇṇapokkharatāya` – *vaṇṇapokkharatā*, *vaṇṇa* + *pokkhara* "lotus" + *-tā*, instr. sg. ("בזיו של לוטוס"); `vā` – *vā* ("ולא").
 
 ### 262b
 `Sādhurūpo naro hoti, | issukī maccharī saṭho.`
@@ -134,7 +135,7 @@
 `Vissaṁ dhammaṁ samādāya, | bhikkhu hoti na tāvatā.`
 > מי שלקח על עצמו *דהרמה שריחה רע* – לא בזה הוא נזיר.
 - **פירוק:** `vissaṁ` – *vissa* "ill-smelling" (?), acc. sg. ("שריחה רע"); `dhammaṁ` – *dhamma* acc. sg. ("דהרמה"); `samādāya` – *samādāya* "having taken on", absol. ("מי שלקח על עצמו"); `bhikkhu` – *bhikkhu* nom. sg. ("נזיר"); `hoti` – *hoti* ("הוא"); `na tāvatā` – *tāvatā* ("לא בזה").
-- **הערות:** *vissa* לא ברורה: "שריחו כבשר חי" (כך הפירוש הקדום והמילון הפאלי הדיגיטלי), או "כולו" (מילון ה־PTS, בספק). בגנדהארי ובאודאנהוורגה: *veśma*, "דהרמה של בית", מנהגיו של מי שלא יצא מביתו.
+- **הערות:** *vissa* לא ברורה: "לא ישרה" או "שריחה רע" (הפירוש הקדום), "כריח בשר חי" (המילון הפאלי הדיגיטלי), או "כולה" (מילון ה־PTS, בספק). בגנדהארי ובאודאנהוורגה: *veśma*, "דהרמה של בית", מנהגיו של מי שלא יצא מביתו.
 
 ### 267a
 `Yodha puññañca pāpañca, | bāhetvā brahmacariyavā;`
@@ -157,8 +158,8 @@
 
 ### 268b
 `Yo ca tulaṁva paggayha, | varamādāya paṇḍito.`
-> ומי שכמו אוחז במאזניים ולוקח את המובחר, הנבון,
-- **פירוק:** `yo` – *ya* nom. sg. ("מי ש־"); `ca` – *ca* ("ו־"); `tulaṁ` – *tulā* "scales", acc. sg. ("במאזניים"); `iva` – *iva* ("כמו"); `paggayha` – *paggaṇhāti* "to hold up", absol. ("אוחז"); `varaṁ` – *vara* acc. sg. ("את המובחר"); `ādāya` – *ādiyati* absol. ("לוקח"); `paṇḍito` – *paṇḍita* nom. sg. ("נבון").
+> והנבון, שכמי שמחזיק מאזניים לוקח את המובחר,
+- **פירוק:** `yo` – *ya* nom. sg. ("ש־"); `ca` – *ca* ("ו־"); `tulaṁ` – *tulā* "scales", acc. sg. ("מאזניים"); `iva` – *iva* ("כמי ש־"); `paggayha` – *paggaṇhāti* "to hold up", absol. ("מחזיק"); `varaṁ` – *vara* acc. sg. ("את המובחר"); `ādāya` – *ādiyati* absol. ("לוקח"); `paṇḍito` – *paṇḍita* nom. sg. ("הנבון").
 
 ### 269a
 `Pāpāni parivajjeti, | sa munī tena so muni;`
@@ -184,19 +185,19 @@
 
 ### 271a
 `Na sīlabbatamattena, | bāhusaccena vā pana;`
-> לא רק במידות ובנדרים, וגם לא בשמיעה מרובה,
-- **פירוק:** `sīlabbatamattena` – *sīlabbatamatta*, *sīla* + *vata* + *matta* "mere", instr. sg. ("רק במידות ובנדרים"); `bāhusaccena` – *bāhusacca* "having heard much", instr. sg. ("בשמיעה מרובה"); `vā pana` – *vā* + *pana* ("וגם לא").
+> לא במידות ובנדרים בלבד, וגם לא בשמיעה מרובה,
+- **פירוק:** `sīlabbatamattena` – *sīlabbatamatta*, *sīla* + *vata* + *matta* "mere", instr. sg. ("במידות ובנדרים בלבד"); `bāhusaccena` – *bāhusacca* "having heard much", instr. sg. ("בשמיעה מרובה"); `vā pana` – *vā* + *pana* ("וגם לא").
 
 ### 271b
 `Atha vā samādhilābhena, | vivittasayanena vā.`
-> או בזכייה בריכוז, או בשכיבה בהתבודדות,
-- **פירוק:** `atha vā` – *atha* + *vā* ("או"); `samādhilābhena` – *samādhilābha*, *samādhi* + *lābha* "obtaining", instr. sg. ("בזכייה בריכוז"); `vivittasayanena` – *vivittasayana*, *vivitta* "secluded" + *sayana* "lying", instr. sg. ("בשכיבה בהתבודדות"); `vā` – *vā* ("או").
+> ולא בזכייה בריכוז, ולא בשכיבה בהתבודדות,
+- **פירוק:** `atha vā` – *atha* + *vā* ("ולא"); `samādhilābhena` – *samādhilābha*, *samādhi* + *lābha* "obtaining", instr. sg. ("בזכייה בריכוז"); `vivittasayanena` – *vivittasayana*, *vivitta* "secluded" + *sayana* "lying", instr. sg. ("בשכיבה בהתבודדות"); `vā` – *vā* ("ולא").
 
 ### 272a
 `Phusāmi nekkhammasukhaṁ, | aputhujjanasevitaṁ;`
 > אני נוגע בנחת שבוויתור, שאין פשוטי העם מתחברים אליה.
 - **פירוק:** `phusāmi` – *phusati* pres. 1 sg. ("אני נוגע"); `nekkhammasukhaṁ` – *nekkhammasukha*, *nekkhamma* + *sukha*, acc. sg. ("בנחת שבוויתור"); `aputhujjanasevitaṁ` – *aputhujjanasevita*, *a-* + *puthujjana* + *sevita*, acc. sg. ("שאין פשוטי העם מתחברים אליה").
-- **הערות:** ה"לא רק" של 271 חל גם כאן: לא באלה לבדם נוגעים בנחת הזאת. אפשר גם לקרוא את השורה כמשפט שהנזיר אומר לעצמו.
+- **הערות:** ה"לא" של 271 חל גם כאן: לא באלה לבדם נוגעים בנחת הזאת. אפשר גם לקרוא את השורה כמשפט שהנזיר אומר לעצמו.
 
 ### 272b
 `Bhikkhu vissāsamāpādi, | appatto āsavakkhayaṁ.`

@@ -6,7 +6,7 @@
 
 ### 320a
 `Ahaṁ nāgova saṅgāme, | cāpato patitaṁ saraṁ;`
-> אני, כמו פיל בקרב – את החץ שנורה מן הקשת,
+> אני, כמו פיל בקרב (הנושא) את החץ שנורה מן הקשת,
 - **פירוק:** `ahaṁ` – *ahaṁ* ("אני"); `nāgo` – *nāga* "elephant", nom. sg. ("פיל"); `iva` – *iva* ("כמו"); `saṅgāme` – *saṅgāma* loc. sg. ("בקרב"); `cāpato` – *cāpa* abl. sg. ("מן הקשת"); `patitaṁ` – *patita* "fallen, shot", acc. sg. ("שנורה"); `saraṁ` – *sara* acc. sg. ("את החץ").
 
 ### 320b
@@ -41,8 +41,8 @@
 
 ### 323b
 `Yathāttanā sudantena, | danto dantena gacchati.`
-> כמו שהולך בעצמו המאולף היטב – מאולף (הרוכב) על מאולף.
-- **פירוק:** `yathā` – *yathā* ("כמו ש־"); `attanā` – *attan* instr. sg. ("בעצמו"); `sudantena` – *sudanta* instr. sg. ("המאולף היטב"); `danto` – *danta* nom. sg. ("מאולף"); `dantena` – *danta* instr. sg. ("על מאולף"); `gacchati` – *gacchati* pres. 3 sg. ("הולך").
+> כמו שהולך המאולף (הרוכב) על עצמו המאולף היטב, מאולף על מאולף.
+- **פירוק:** `yathā` – *yathā* ("כמו ש־"); `attanā` – *attan* instr. sg. ("על עצמו"); `sudantena` – *sudanta* instr. sg. ("המאולף היטב"); `danto` – *danta* nom. sg. ("מאולף"); `dantena` – *danta* instr. sg. ("על מאולף"); `gacchati` – *gacchati* pres. 3 sg. ("הולך").
 - **הערות:** האדם הוא גם הרוכב וגם הבהמה. ב־160 "עצמו המאולף היטב" הוא המגן; כאן הוא מה שרוכבים עליו.
 
 ## 324–327: הפיל ביער, הפיל ברפש
@@ -55,8 +55,8 @@
 
 ### 324b
 `Baddho kabaḷaṁ na bhuñjati, | Sumarati nāgavanassa kuñjaro.`
-> קשור – אינו אוכל פת: הפיל נזכר ביער הפילים.
-- **פירוק:** `baddho` – *baddha* "tied", nom. sg. ("קשור"); `kabaḷaṁ` – *kabaḷa* "mouthful", acc. sg. ("פת"); `na bhuñjati` – *bhuñjati* pres. 3 sg. ("אינו אוכל"); `sumarati` – *sumarati* pres. 3 sg. ("נזכר"); `nāgavanassa` – *nāgavana*, *nāga* + *vana*, gen. sg. ("ביער הפילים"); `kuñjaro` – *kuñjara* nom. sg. ("הפיל").
+> קשור – אינו אוכל נגיסה: הפיל נזכר ביער הפילים.
+- **פירוק:** `baddho` – *baddha* "tied", nom. sg. ("קשור"); `kabaḷaṁ` – *kabaḷa* "mouthful", acc. sg. ("נגיסה"); `na bhuñjati` – *bhuñjati* pres. 3 sg. ("אינו אוכל"); `sumarati` – *sumarati* pres. 3 sg. ("נזכר"); `nāgavanassa` – *nāgavana*, *nāga* + *vana*, gen. sg. ("ביער הפילים"); `kuñjaro` – *kuñjara* nom. sg. ("הפיל").
 - **הערות:** *sumarati* הוא מן השורש של *sati*, הקשב: בפאלי הקשב הוא גם זיכרון.
 
 ### 325a
@@ -71,7 +71,7 @@
 
 ### 326a
 `Idaṁ pure cittamacāri cārikaṁ, | Yenicchakaṁ yatthakāmaṁ yathāsukhaṁ;`
-> הלב הזה הלך לפנים והתהלך כרצונו, לאן שחשק, לפי הנחת שלו;
+> לפנים הלך הלב הזה והתהלך כרצונו, לאן שחשק, לפי הנחת שלו;
 - **פירוק:** `idaṁ` – *ima* nom. sg. ("הזה"); `pure` – *pure* ("לפנים"); `cittaṁ` – *citta* nom. sg. ("הלב"); `acāri` – *carati* aor. 3 sg. ("הלך"); `cārikaṁ` – *cārikā* "a wandering", acc. sg. ("התהלך"); `yenicchakaṁ` – *yenicchakaṁ*, *yena* + *icchā* ("כרצונו"); `yatthakāmaṁ` – *yatthakāmaṁ*, *yattha* + *kāma* ("לאן שחשק"); `yathāsukhaṁ` – *yathāsukhaṁ*, *yathā* + *sukha* ("לפי הנחת שלו").
 
 ### 326b
@@ -95,7 +95,7 @@
 
 ### 328a
 `Sace labhetha nipakaṁ sahāyaṁ, | Saddhiṁ caraṁ sādhuvihāridhīraṁ;`
-> אם יזכה בחבר לדרך, פיקח, שילך יחד איתו, שחייו טובים, חכם –
+> אם יזכה (אדם) בחבר לדרך, פיקח, שילך יחד איתו, שחייו טובים, חכם –
 - **פירוק:** `sace` – *sace* ("אם"); `labhetha` – *labhati* opt. 3 sg. middle ("יזכה"); `nipakaṁ` – *nipaka* "shrewd", acc. sg. ("פיקח"); `sahāyaṁ` – *sahāya* acc. sg. ("בחבר לדרך"); `saddhiṁ` – *saddhiṁ* ("יחד איתו"); `caraṁ` – *carati* pres. part. acc. sg. ("שילך"); `sādhuvihāridhīraṁ` – *sādhuvihāridhīra*, *sādhu* + *vihārī* "living" + *dhīra*, acc. sg. ("שחייו טובים, חכם").
 
 ### 328b
@@ -105,7 +105,7 @@
 
 ### 329a
 `No ce labhetha nipakaṁ sahāyaṁ, | Saddhiṁ caraṁ sādhuvihāridhīraṁ;`
-> אם לא יזכה בחבר לדרך, פיקח, שילך יחד איתו, שחייו טובים, חכם –
+> אם לא יזכה (אדם) בחבר לדרך, פיקח, שילך יחד איתו, שחייו טובים, חכם –
 - **פירוק:** כמו ב־328a, אלא `no ce` – *no* + *ce* ("אם לא").
 
 ### 329b
@@ -134,17 +134,17 @@
 
 ### 331b
 `Puññaṁ sukhaṁ jīvitasaṅkhayamhi, | Sabbassa dukkhassa sukhaṁ pahānaṁ.`
-> נחת היא הזכות בכיליון החיים, נחת היא עזיבת כל הסבל.
-- **פירוק:** `puññaṁ` – *puñña* nom. sg. ("הזכות"); `sukhaṁ` – *sukha* nom. sg. ("נחת היא"); `jīvitasaṅkhayamhi` – *jīvitasaṅkhaya*, *jīvita* + *saṅkhaya*, loc. sg. ("בכיליון החיים"); `sabbassa` – *sabba* gen. sg. ("כל"); `dukkhassa` – *dukkha* gen. sg. ("הסבל"); `pahānaṁ` – *pahāna* "leaving", nom. sg. ("עזיבת").
+> נחת היא הזכות כשהחיים כָּלִים, נחת היא עזיבת כל הסבל.
+- **פירוק:** `puññaṁ` – *puñña* nom. sg. ("הזכות"); `sukhaṁ` – *sukha* nom. sg. ("נחת היא"); `jīvitasaṅkhayamhi` – *jīvitasaṅkhaya*, *jīvita* + *saṅkhaya*, loc. sg. ("כשהחיים כָּלִים"); `sabbassa` – *sabba* gen. sg. ("כל"); `dukkhassa` – *dukkha* gen. sg. ("הסבל"); `pahānaṁ` – *pahāna* "leaving", nom. sg. ("עזיבת").
 
 ### 332a
 `Sukhā matteyyatā loke, | atho petteyyatā sukhā;`
-> נחת היא בעולם המסירות לאם, וגם המסירות לאב נחת היא;
+> נחת היא המסירות לאם בעולם, וגם המסירות לאב נחת היא;
 - **פירוק:** `sukhā` – *sukha* nom. sg. fem., twice ("נחת היא"); `matteyyatā` – *matteyyatā*, *mātar* + *-eyya* + *-tā*, nom. sg. ("המסירות לאם"); `loke` – *loka* loc. sg. ("בעולם"); `atho` – *atho* ("וגם"); `petteyyatā` – *petteyyatā*, *pitar* + *-eyya* + *-tā*, nom. sg. ("המסירות לאב").
 
 ### 332b
 `Sukhā sāmaññatā loke, | atho brahmaññatā sukhā.`
-> נחת היא בעולם המסירות לפרושים, וגם המסירות לברהמינים נחת היא.
+> נחת היא המסירות לפרושים בעולם, וגם המסירות לברהמינים נחת היא.
 - **פירוק:** כמו ב־332a, אלא `sāmaññatā` – *sāmaññatā*, *samaṇa* + *-ya* + *-tā*, nom. sg. ("המסירות לפרושים"); `brahmaññatā` – *brahmaññatā*, *brāhmaṇa* + *-ya* + *-tā*, nom. sg. ("המסירות לברהמינים").
 - **הערות:** אפשר גם: "להיות פָּרוּשׁ", "להיות ברהמין"; ארבע המילים בנויות אותו דבר.
 

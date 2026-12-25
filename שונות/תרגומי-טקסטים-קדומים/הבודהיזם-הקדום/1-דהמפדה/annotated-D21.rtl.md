@@ -6,7 +6,7 @@
 
 ### 290a
 `Mattāsukhapariccāgā, | passe ce vipulaṁ sukhaṁ;`
-> אם בוויתור על נחת קטנה יראה נחת רחבה,
+> אם בוויתור על נחת קטנה יראה (אדם) נחת רחבה,
 - **פירוק:** `mattāsukhapariccāgā` – *mattāsukhapariccāga*, *mattā* "a small measure" + *sukha* + *pariccāga* "giving up", abl. sg. ("בוויתור על נחת קטנה"); `passe` – *passati* opt. 3 sg. ("יראה"); `ce` – *ce* ("אם"); `vipulaṁ` – *vipula* "wide", acc. sg. ("רחבה"); `sukhaṁ` – *sukha* acc. sg. ("נחת").
 
 ### 290b
@@ -16,8 +16,8 @@
 
 ### 291a
 `Paradukkhūpadhānena, | attano sukhamicchati;`
-> בהטילו סבל על אחרים הוא רוצה נחת לעצמו –
-- **פירוק:** `paradukkhūpadhānena` – *paradukkhūpadhāna*, *para* + *dukkha* + *upadhāna* "laying on", instr. sg. ("בהטילו סבל על אחרים"); `attano` – *attan* gen. sg. ("לעצמו"); `sukhamicchati` – *sukhamicchati*, *sukhaṁ* + *icchati*, pres. 3 sg. ("הוא רוצה נחת").
+> בהטלת סבל על אחרים הוא רוצה נחת לעצמו –
+- **פירוק:** `paradukkhūpadhānena` – *paradukkhūpadhāna*, *para* + *dukkha* + *upadhāna* "laying on", instr. sg. ("בהטלת סבל על אחרים"); `attano` – *attan* gen. sg. ("לעצמו"); `sukhamicchati` – *sukhamicchati*, *sukhaṁ* + *icchati*, pres. 3 sg. ("הוא רוצה נחת").
 
 ### 291b
 `Verasaṁsaggasaṁsaṭṭho, | verā so na parimuccati.`
@@ -37,13 +37,13 @@
 
 ### 293a
 `Yesañca susamāraddhā, | niccaṁ kāyagatā sati;`
-> ואלה שנטלו עליהם היטב קשב, הנתון תמיד לגוף,
-- **פירוק:** `yesaṁ` – *ya* gen. pl. ("אלה ש־"); `ca` – *ca* ("ו־"); `susamāraddhā` – *susamāraddha*, *su-* "well" + *samāraddha* "undertaken", nom. sg. fem. ("נטלו עליהם היטב"); `niccaṁ` – *niccaṁ* ("תמיד"); `kāyagatā` – *kāyagata*, *kāya* + *gata* "gone to", nom. sg. fem. ("הנתון … לגוף"); `sati` – *sati* nom. sg. ("קשב").
+> ואלה שהיטיבו ליטול על עצמם קשב שנתון תמיד לגוף,
+- **פירוק:** `yesaṁ` – *ya* gen. pl. ("אלה ש־"); `ca` – *ca* ("ו־"); `susamāraddhā` – *susamāraddha*, *su-* "well" + *samāraddha* "undertaken", nom. sg. fem. ("היטיבו ליטול על עצמם"); `niccaṁ` – *niccaṁ* ("תמיד"); `kāyagatā` – *kāyagata*, *kāya* + *gata* "gone to", nom. sg. fem. ("שנתון … לגוף"); `sati` – *sati* nom. sg. ("קשב").
 
 ### 293b
 `Akiccaṁ te na sevanti, | kicce sātaccakārino;`
-> אינם מתחברים אל מה שאין לעשות, ומתמידים במה שיש לעשות –
-- **פירוק:** `akiccaṁ` – *akicca* acc. sg. ("אל מה שאין לעשות"); `te` – *ta* nom. pl.; `na sevanti` – *sevati* pres. 3 pl. ("אינם מתחברים"); `kicce` – *kicca* loc. sg. ("במה שיש לעשות"); `sātaccakārino` – *sātaccakārī*, *sātacca* "perseverance" + *kārī* "doing", nom. pl. ("מתמידים").
+> אינם עוסקים במה שאין לעשות, ומתמידים במה שיש לעשות –
+- **פירוק:** `akiccaṁ` – *akicca* acc. sg. ("במה שאין לעשות"); `te` – *ta* nom. pl.; `na sevanti` – *sevati* "to keep company with, to practise", pres. 3 pl. ("אינם עוסקים"); `kicce` – *kicca* loc. sg. ("במה שיש לעשות"); `sātaccakārino` – *sātaccakārī*, *sātacca* "perseverance" + *kārī* "doing", nom. pl. ("מתמידים").
 
 ### 293c
 `Satānaṁ sampajānānaṁ, | atthaṁ gacchanti āsavā.`
@@ -59,10 +59,10 @@
 
 ### 294b
 `Raṭṭhaṁ sānucaraṁ hantvā, | anīgho yāti brāhmaṇo.`
-> אחרי שהרג ממלכה עם מלוויה – בלי צרה הולך הברהמין.
-- **פירוק:** `raṭṭhaṁ` – *raṭṭha* acc. sg. ("ממלכה"); `sānucaraṁ` – *sānucara*, *sa-* "with" + *anucara* "follower", acc. sg. ("עם מלוויה"); `hantvā` – *hanti* absol. ("אחרי שהרג"); `anīgho` – *anīgha* "untroubled", nom. sg. ("בלי צרה"); `yāti` – *yāti* pres. 3 sg. ("הולך"); `brāhmaṇo` – *brāhmaṇa* nom. sg. ("הברהמין").
-- **הערות:** השורות אומרות הריגה, ואינן אומרות שהיא משל. לפי הפירוש הקדום ההרוגים אינם אנשים: האם היא הצָמָא, וכל אחד מן האחרים הוא דבר אחר שבאדם עצמו; הברהמין כילה אותם ולכן הוא הולך בלי צרה.
-- **הערת שוליים:** הפירוש הקדום קורא את ההרוגים כמשל לְמה שיש באדם עצמו: האם, למשל, היא הצָמָא.
+> אחרי שהרג ממלכה עם הנלווים אליה – בלי צרה הולך הברהמין.
+- **פירוק:** `raṭṭhaṁ` – *raṭṭha* acc. sg. ("ממלכה"); `sānucaraṁ` – *sānucara*, *sa-* "with" + *anucara* "follower", acc. sg. ("עם הנלווים אליה"); `hantvā` – *hanti* absol. ("אחרי שהרג"); `anīgho` – *anīgha* "untroubled", nom. sg. ("בלי צרה"); `yāti` – *yāti* pres. 3 sg. ("הולך"); `brāhmaṇo` – *brāhmaṇa* nom. sg. ("הברהמין").
+- **הערות:** השורות אומרות הריגה, ואינן אומרות שהיא משל. לפי הפירוש הקדום ההרוגים אינם אנשים: האם היא הצָמָא, שמוליד את האדם; האב הוא הגאווה, "אני הוא"; שני המלכים הם שתי השקפות, שהכול נצחי ושהכול נכרת; הממלכה היא שנים־עשר תחומי החושים (החושים ומה שהם קולטים); והנלווה אליה, שהפירוש מדמה לגובה המיסים, הוא התאווה הנהנית שנתלית בהם.
+- **הערת שוליים:** הפירוש הקדום קורא את ההרוגים כמשל: האם היא הצָמָא, האב הוא הגאווה, המלכים הם שתי השקפות מוטעות, והממלכה היא החושים ומה שהם קולטים.
 
 ### 295a
 `Mātaraṁ pitaraṁ hantvā, | rājāno dve ca sotthiye;`
@@ -73,7 +73,7 @@
 `Veyagghapañcamaṁ hantvā, | anīgho yāti brāhmaṇo.`
 > אחרי שהרג טיגריס, חמישי (להם) – בלי צרה הולך הברהמין.
 - **פירוק:** `veyagghapañcamaṁ` – *veyagghapañcama*, *veyaggha* "tiger" + *pañcama* "fifth", acc. sg. ("טיגריס, חמישי"). השאר כמו ב־294b.
-- **הערות:** אם, אב, שני מלכים, טיגריס: חמישה. לפי הפירוש הקדום שבמילון הפאלי הדיגיטלי החמישי הוא הספק, האחרון בחמישה מכשולים של הלב, הדומה לדרך שטיגריסים הולכים בה.
+- **הערות:** אם, אב, שני מלכים, טיגריס: חמישה. לפי הפירוש הקדום שני המלכים המלומדים הם אותן שתי השקפות (294), וה"טיגריס" הוא דרך מסוכנת שטיגריסים הולכים בה, משל לספק: הברהמין הרג את חמשת מכשולי הלב, והספק הוא החמישי.
 
 ## 296–301: תלמידי גוטמה
 
@@ -149,7 +149,7 @@
 
 ### 302b
 `Dukkhosamānasaṁvāso, | Dukkhānupatitaddhagū;`
-> סבל הוא לדור עם מי שאינם שווים, על ההולך בדרך נופל סבל;
+> סבל הוא לדור עם מי שאינם שווים (לו), על ההולך בדרך נופל סבל;
 - **פירוק:** `dukkho` – *dukkha* nom. sg. ("סבל הוא"); `asamānasaṁvāso` – *asamānasaṁvāsa*, *a-* + *samāna* "equal, like" + *saṁvāsa*, nom. sg. ("לדור עם מי שאינם שווים"); `dukkhānupatitaddhagū` – *dukkhānupatitaddhagū*, *dukkha* + *anupatita* "fallen upon" + *addhagū* "traveller", nom. sg. ("על ההולך בדרך נופל סבל").
 - **הערות:** הבית מקשה משני הצדדים: קשה לצאת מן הבית, וקשה לשבת בו.
 
@@ -157,6 +157,7 @@
 `Tasmā na caddhagū siyā, | Na ca dukkhānupatito siyā.`
 > לכן לא יהיה (אדם) הולך בדרך, ולא ייפול עליו סבל.
 - **פירוק:** `tasmā` – *tasmā* ("לכן"); `na` – *na* ("לא"); `ca` – *ca* ("ו־"); `addhagū` – *addhagū* nom. sg. ("הולך בדרך"); `siyā` – *atthi* opt. 3 sg. ("יהיה"); `dukkhānupatito` – *dukkhānupatita* nom. sg. ("ייפול עליו סבל").
+- **הערות:** *addhan*, הדרך של הנוסע, אינה *magga*, "הדרך" של פרק 20; הפירוש הקדום: המסע בסבב.
 
 ## 303–305: מרחוק ולבד
 

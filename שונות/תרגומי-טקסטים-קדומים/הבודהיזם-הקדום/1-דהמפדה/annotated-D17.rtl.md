@@ -24,7 +24,7 @@
 `Tamahaṁ sārathiṁ brūmi, | rasmiggāho itaro jano.`
 > לו אני קורא רַכָּב; שאר האנשים – אוחזי מושכות.
 - **פירוק:** `taṁ` – *ta* acc. sg. ("לו"); `ahaṁ` – *ahaṁ* ("אני"); `sārathiṁ` – *sārathi* acc. sg. ("רַכָּב"); `brūmi` – *brūti* pres. 1 sg. ("קורא"); `rasmiggāho` – *rasmiggāha*, *rasmi* "rein" + *gāha* "holding", nom. sg. ("אוחזי מושכות"); `itaro` – *itara* nom. sg. ("שאר"); `jano` – *jana* nom. sg. ("האנשים").
-- **הערות:** הניב "לו אני קורא" הוא של הפרק האחרון, ושם באה אחריה "ברהמין".
+- **הערות:** הניב "לו אני קורא" הוא של הפרק האחרון, ושם בא אחריו "ברהמין".
 
 ### 223a
 `Akkodhena jine kodhaṁ, | asādhuṁ sādhunā jine;`
@@ -33,8 +33,8 @@
 
 ### 223b
 `Jine kadariyaṁ dānena, | saccenālikavādinaṁ.`
-> בנתינה ינצח את הקמצן, באמת – את דובר השקר.
-- **פירוק:** `jine` – *jināti* opt. 3 sg. ("ינצח"); `kadariyaṁ` – *kadariya* acc. sg. ("את הקמצן"); `dānena` – *dāna* instr. sg. ("בנתינה"); `saccena` – *sacca* instr. sg. ("באמת"); `alikavādinaṁ` – *alikavādī*, *alika* "false" + *vādī* "speaking", acc. sg. ("את דובר השקר").
+> בנתינה ינצח את הקמצן, בָּאֱמֶת – את דובר השקר.
+- **פירוק:** `jine` – *jināti* opt. 3 sg. ("ינצח"); `kadariyaṁ` – *kadariya* acc. sg. ("את הקמצן"); `dānena` – *dāna* instr. sg. ("בנתינה"); `saccena` – *sacca* instr. sg. ("בָּאֱמֶת"); `alikavādinaṁ` – *alikavādī*, *alika* "false" + *vādī* "speaking", acc. sg. ("את דובר השקר").
 - **הקבלה:** [equivalent] `אִם רָעֵב שֹׂנַאֲךָ הַאֲכִלֵהוּ לָחֶם` (משלי כה:כא) – מוטיב משותף: עונים לאחר בהפך ממה שהוא נותן. במשלי זה יחס לאויב רעב; כאן זו דרך לנצח.
 
 ## 224–226: שלושה דברים
@@ -57,14 +57,14 @@
 
 ### 225b
 `Te yanti accutaṁ ṭhānaṁ, | yattha gantvā na socare.`
-> הולכים אל המקום שאין נופלים ממנו, שההולך אליו אינו דואב.
-- **פירוק:** `te` – *ta* nom. pl.; `yanti` – *yāti* pres. 3 pl. ("הולכים"); `accutaṁ` – *accuta*, *a-* + *cuta* "fallen", acc. sg. ("שאין נופלים ממנו"); `ṭhānaṁ` – *ṭhāna* acc. sg. ("אל המקום"); `yattha` – *yattha*; `gantvā` – *gacchati* absol. ("ההולך אליו"); `na socare` – *socati* pres. 3 pl. middle ("אינו דואב").
+> הולכים אל המקום שאין נופלים ממנו, ואחרי שהלכו אליו אינם דואבים.
+- **פירוק:** `te` – *ta* nom. pl.; `yanti` – *yāti* pres. 3 pl. ("הולכים"); `accutaṁ` – *accuta*, *a-* + *cuta* "fallen", acc. sg. ("שאין נופלים ממנו"); `ṭhānaṁ` – *ṭhāna* acc. sg. ("אל המקום"); `yattha` – *yattha* ("אליו"); `gantvā` – *gacchati* absol. ("אחרי שהלכו"); `na socare` – *socati* pres. 3 pl. middle ("אינם דואבים").
 - **הערות:** *accuta* הוא מה שאינו נופל; לפי המילונים זה כינוי לנירוונה.
 
 ### 226a
 `Sadā jāgaramānānaṁ, | ahorattānusikkhinaṁ;`
-> מי שהם ערים תמיד, הלומדים יום ולילה,
-- **פירוק:** `sadā` – *sadā* ("תמיד"); `jāgaramānānaṁ` – *jāgarati* pres. part. middle gen. pl. ("מי שהם ערים"); `ahorattānusikkhinaṁ` – *ahorattānusikkhī*, *ahoratta* "day and night" + *anusikkhī* "training", gen. pl. ("הלומדים יום ולילה").
+> מי שהם עֵרִים תמיד, הלומדים יום ולילה,
+- **פירוק:** `sadā` – *sadā* ("תמיד"); `jāgaramānānaṁ` – *jāgarati* pres. part. middle gen. pl. ("מי שהם עֵרִים"); `ahorattānusikkhinaṁ` – *ahorattānusikkhī*, *ahoratta* "day and night" + *anusikkhī* "training", gen. pl. ("הלומדים יום ולילה").
 
 ### 226b
 `Nibbānaṁ adhimuttānaṁ, | atthaṁ gacchanti āsavā.`
@@ -79,7 +79,7 @@
 > זה עתיק, אַטוּלָה, זה לא כמו דבר של היום:
 - **פירוק:** `porāṇaṁ` – *porāṇa* "ancient", nom. sg. ("עתיק"); `etaṁ` – *eta* nom. sg. ("זה"); `atula` – *atula* voc. sg. ("אַטוּלָה"); `na` – *na* ("לא"); `ajjatanaṁ` – *ajjatana* "of today", nom. sg. ("דבר של היום"); `iva` – *iva* ("כמו").
 - **הקבלה:** [equivalent] `יֵשׁ דָּבָר שֶׁיֹּאמַר רְאֵה זֶה חָדָשׁ הוּא כְּבָר הָיָה לְעֹלָמִים` (קהלת א:י) – מוטיב משותף: מה שנראה בן היום הוא עתיק. בקהלת זה דין כל דבר; כאן דין הגנאי.
-- **הערות:** *atula* הוא לפי הפירוש הקדום שמו של השומע; מילולית "שאין לו מידה". הבית מצטט משפט ישן כבר בזמנו.
+- **הערות:** *atula* הוא לפי הפירוש הקדום שמו של השומע; מילולית "שאין לו מידה". לפי השורה עצמה, הגנאי ישן כבר בזמנה.
 
 ### 227b
 `Nindanti tuṇhimāsīnaṁ, | nindanti bahubhāṇinaṁ;`
@@ -133,8 +133,8 @@
 
 ### 231b
 `Kāyaduccaritaṁ hitvā, | kāyena sucaritaṁ care.`
-> יעזוב את ההליכה הרעה של הגוף, ילך בגופו הליכה טובה.
-- **פירוק:** `kāyaduccaritaṁ` – *kāyaduccarita*, *kāya* + *duccarita*, acc. sg. ("את ההליכה הרעה של הגוף"); `hitvā` – *jahāti* absol. ("יעזוב"); `kāyena` – *kāya* instr. sg. ("בגופו"); `sucaritaṁ` – *sucarita* acc. sg. ("הליכה טובה"); `care` – *carati* opt. 3 sg. ("ילך").
+> יעזוב את ההליכות הָרָעוֹת של הגוף, ילך בגופו בהליכות טובות.
+- **פירוק:** `kāyaduccaritaṁ` – *kāyaduccarita*, *kāya* + *duccarita*, acc. sg. ("את ההליכות הָרָעוֹת של הגוף"); `hitvā` – *jahāti* absol. ("יעזוב"); `kāyena` – *kāya* instr. sg. ("בגופו"); `sucaritaṁ` – *sucarita* acc. sg. ("בהליכות טובות"); `care` – *carati* opt. 3 sg. ("ילך").
 
 ### 232a
 `Vacīpakopaṁ rakkheyya, | vācāya saṁvuto siyā;`
@@ -143,8 +143,8 @@
 
 ### 232b
 `Vacīduccaritaṁ hitvā, | vācāya sucaritaṁ care.`
-> יעזוב את ההליכה הרעה של הדיבור, ילך בדיבורו הליכה טובה.
-- **פירוק:** כמו ב־231b, אלא `vacīduccaritaṁ` – *vacīduccarita*, *vacī* + *duccarita*, acc. sg. ("את ההליכה הרעה של הדיבור").
+> יעזוב את ההליכות הָרָעוֹת של הדיבור, ילך בדיבורו בהליכות טובות.
+- **פירוק:** כמו ב־231b, אלא `vacīduccaritaṁ` – *vacīduccarita*, *vacī* + *duccarita*, acc. sg. ("את ההליכות הָרָעוֹת של הדיבור").
 
 ### 233a
 `Manopakopaṁ rakkheyya, | manasā saṁvuto siyā;`
@@ -153,8 +153,8 @@
 
 ### 233b
 `Manoduccaritaṁ hitvā, | manasā sucaritaṁ care.`
-> יעזוב את ההליכה הרעה של המחשבה, ילך במחשבתו הליכה טובה.
-- **פירוק:** כמו ב־231b, אלא `manoduccaritaṁ` – *manoduccarita*, *mano* + *duccarita*, acc. sg. ("את ההליכה הרעה של המחשבה").
+> יעזוב את ההליכות הָרָעוֹת של המחשבה, ילך במחשבתו בהליכות טובות.
+- **פירוק:** כמו ב־231b, אלא `manoduccaritaṁ` – *manoduccarita*, *mano* + *duccarita*, acc. sg. ("את ההליכות הָרָעוֹת של המחשבה").
 
 ### 234a
 `Kāyena saṁvutā dhīrā, | atho vācāya saṁvutā;`

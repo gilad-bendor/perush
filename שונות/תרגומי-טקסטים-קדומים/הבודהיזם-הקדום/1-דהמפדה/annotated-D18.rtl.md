@@ -19,8 +19,8 @@
 
 ### 236a
 `So karohi dīpamattano, | Khippaṁ vāyama paṇḍito bhava;`
-> אתה, עֲשֵׂה לעצמך אי, הִתְאַמֵּץ מהר, הֱיֵה נבון;
-- **פירוק:** `so` – *ta* nom. sg. ("אתה"); `karohi` – *karoti* imp. 2 sg. ("עֲשֵׂה"); `dīpaṁ` – *dīpa* "island", acc. sg. ("אי"); `attano` – *attan* gen. sg. ("לעצמך"); `khippaṁ` – *khippaṁ* ("מהר"); `vāyama` – *vāyamati* imp. 2 sg. ("הִתְאַמֵּץ"); `paṇḍito` – *paṇḍita* nom. sg. ("נבון"); `bhava` – *bhavati* imp. 2 sg. ("הֱיֵה").
+> אתה, עֲשֵׂה לעצמך אִי, הִתְאַמֵּץ מהר, הֱיֵה נבון;
+- **פירוק:** `so` – *ta* nom. sg. ("אתה"); `karohi` – *karoti* imp. 2 sg. ("עֲשֵׂה"); `dīpaṁ` – *dīpa* "island", acc. sg. ("אִי"); `attano` – *attan* gen. sg. ("לעצמך"); `khippaṁ` – *khippaṁ* ("מהר"); `vāyama` – *vāyamati* imp. 2 sg. ("הִתְאַמֵּץ"); `paṇḍito` – *paṇḍita* nom. sg. ("נבון"); `bhava` – *bhavati* imp. 2 sg. ("הֱיֵה").
 - **הערות:** *dīpa* הוא "אי" וגם "מנורה", כמו ב־25; האודאנהוורגה: *dvīpa*, אי.
 
 ### 236b
@@ -31,8 +31,8 @@
 
 ### 237a
 `Upanītavayo ca dānisi, | Sampayātosi yamassa santikaṁ;`
-> גילך בא עכשיו אל קצו, הגעת אל קרבת יָמָה;
-- **פירוק:** `upanītavayo` – *upanītavaya*, *upanīta* "brought to (the end)" + *vaya* "age", nom. sg. ("גילך בא … אל קצו"); `ca` – *ca*; `dāni` – *dāni* ("עכשיו"); `asi` – *atthi* pres. 2 sg.; `sampayāto` – *sampayāta* "gone to", nom. sg. ("הגעת"); `yamassa` – *yama* gen. sg. ("יָמָה"); `santikaṁ` – *santika* acc. sg. ("אל קרבת").
+> גילך בא עכשיו אל קצו, יצאת לדרך אל קרבת יָמָה;
+- **פירוק:** `upanītavayo` – *upanītavaya*, *upanīta* "brought to (the end)" + *vaya* "age", nom. sg. ("גילך בא … אל קצו"); `ca` – *ca*; `dāni` – *dāni* ("עכשיו"); `asi` – *atthi* pres. 2 sg.; `sampayāto` – *sampayāta* "set out to", nom. sg. ("יצאת לדרך"); `yamassa` – *yama* gen. sg. ("יָמָה"); `santikaṁ` – *santika* acc. sg. ("אל קרבת").
 
 ### 237b
 `Vāso te natthi antarā, | Pātheyyampi ca te na vijjati.`
@@ -41,7 +41,7 @@
 
 ### 238a
 `So karohi dīpamattano, | Khippaṁ vāyama paṇḍito bhava;`
-> אתה, עֲשֵׂה לעצמך אי, הִתְאַמֵּץ מהר, הֱיֵה נבון;
+> אתה, עֲשֵׂה לעצמך אִי, הִתְאַמֵּץ מהר, הֱיֵה נבון;
 - **פירוק:** כמו ב־236a.
 
 ### 238b
@@ -72,7 +72,7 @@
 `Evaṁ atidhonacārinaṁ, | Sāni kammāni nayanti duggatiṁ.`
 > כך *מי שעובר את גבול הטהור* – מעשיו שלו מוליכים אותו אל מקום רע.
 - **פירוק:** `evaṁ` – *evaṁ* ("כך"); `atidhonacārinaṁ` – *atidhonacārī*, *ati-* "beyond" + *dhona* "clean" (?) + *cārī* "walking", acc. sg. ("מי שעובר את גבול הטהור"); `sāni` – *sa* nom. pl. ("שלו"); `kammāni` – *kamma* nom. pl. ("מעשיו"); `nayanti` – *nayati* pres. 3 pl. ("מוליכים"); `duggatiṁ` – *duggati* acc. sg. ("אל מקום רע").
-- **הערות:** *dhona* מילה לא ברורה: לפי מילון ה־PTS "טהור"; הפירוש הקדום: ארבעת הצרכים של הנזיר, ומי שצורך אותם מעבר למידה. האודאנהוורגה: "מי שהולך בלי להשגיח".
+- **הערות:** *dhona* מילה לא ברורה: לפי מילון ה־PTS "טהור"; הפירוש הקדום: *dhonā* היא הבינה שבה הנזיר בוחן את ארבעת צרכיו לפני שהוא משתמש בהם, והשורה מדברת במי שמשתמש בהם בלי לבחון. האודאנהוורגה: "מי שהולך בלי להשגיח".
 
 ### 241a
 `Asajjhāyamalā mantā, | anuṭṭhānamalā gharā;`
@@ -88,8 +88,8 @@
 
 ### 242a
 `Malitthiyā duccaritaṁ, | maccheraṁ dadato malaṁ;`
-> הכתם של האישה – הליכה רעה, צרות־העין – הכתם של הנותן;
-- **פירוק:** `malaṁ` – *mala* nom. sg. ("הכתם"); `itthiyā` – *itthi* gen. sg. ("של האישה"); `duccaritaṁ` – *duccarita* nom. sg. ("הליכה רעה"); `maccheraṁ` – *macchera* "stinginess", nom. sg. ("צרות־העין"); `dadato` – *dadāti* pres. part. gen. sg. ("של הנותן").
+> הכתם של האישה – הליכות רָעוֹת, צרות־העין – הכתם של הנותן;
+- **פירוק:** `malaṁ` – *mala* nom. sg. ("הכתם"); `itthiyā` – *itthi* gen. sg. ("של האישה"); `duccaritaṁ` – *duccarita* nom. sg. ("הליכות רָעוֹת"); `maccheraṁ` – *macchera* "stinginess", nom. sg. ("צרות־העין"); `dadato` – *dadāti* pres. part. gen. sg. ("של הנותן").
 
 ### 242b
 `Malā ve pāpakā dhammā, | asmiṁ loke paramhi ca.`
@@ -98,8 +98,8 @@
 
 ### 243a
 `Tato malā malataraṁ, | avijjā paramaṁ malaṁ;`
-> וכתם מכתים מן הכתמים האלה – אי־הידיעה, הכתם העליון;
-- **פירוק:** `tato` – *tato* "than that" ("האלה"); `malā` – *mala* abl. sg. ("מן הכתמים"); `malataraṁ` – *malatara*, comparative of *mala*, nom. sg. ("כתם מכתים"); `avijjā` – *avijjā*, *a-* + *vijjā* "knowledge", nom. sg. ("אי־הידיעה"); `paramaṁ` – *parama* nom. sg. ("העליון"); `malaṁ` – *mala* nom. sg. ("הכתם").
+> ויותר כתם מן הכתמים האלה – אי־הידיעה, הכתם העליון;
+- **פירוק:** `tato` – *tato* "than that" ("האלה"); `malā` – *mala* abl. sg. ("מן הכתמים"); `malataraṁ` – *malatara*, comparative of *mala*, nom. sg. ("יותר כתם"); `avijjā` – *avijjā*, *a-* + *vijjā* "knowledge", nom. sg. ("אי־הידיעה"); `paramaṁ` – *parama* nom. sg. ("העליון"); `malaṁ` – *mala* nom. sg. ("הכתם").
 
 ### 243b
 `Etaṁ malaṁ pahantvāna, | nimmalā hotha bhikkhavo.`
@@ -107,7 +107,7 @@
 - **פירוק:** `etaṁ` – *eta* acc. sg. ("הזה"); `malaṁ` – *mala* acc. sg. ("את הכתם"); `pahantvāna` – *pajahati* absol. ("אחרי שעזבתם"); `nimmalā` – *nimmala*, *nī-* "without" + *mala*, nom. pl. ("בלי כתם"); `hotha` – *hoti* imp. 2 pl. ("הֱיוּ"); `bhikkhavo` – *bhikkhu* voc. pl. ("הנזירים").
 - **הערות:** *pahantvāna* לפי נוסח ה־PTS (*pahatvāna*, "אחרי שעזבו") ופאטנה; המילון הפאלי הדיגיטלי קורא "אחרי שהשמדתם".
 
-## 244–246: חיים קלים
+## 244–245: חיים קלים, חיים קשים
 
 ### 244a
 `Sujīvaṁ ahirikena, | kākasūrena dhaṁsinā;`
@@ -130,6 +130,8 @@
 > שאינו נרפה, שאינו חצוף, שפרנסתו זכה, הרואה.
 - **פירוק:** `alīnena` – *alīna*, *a-* + *līna* "sluggish", instr. sg. ("שאינו נרפה"); `appagabbhena` – *a-* + *pagabbha*, instr. sg. ("שאינו חצוף"); `suddhājīvena` – *suddhājīva*, *suddha* + *ājīva* "livelihood", instr. sg. ("שפרנסתו זכה"); `passatā` – *passati* pres. part. instr. sg. ("הרואה").
 
+## 246–248: השורש של עצמו
+
 ### 246a
 `Yo pāṇamatipāteti, | musāvādañca bhāsati;`
 > מי שקוטל יצור חי, ודובר שקר,
@@ -140,8 +142,6 @@
 `Loke adinnamādiyati, | paradārañca gacchati.`
 > נוטל בעולם מה שלא ניתן לו, והולך אל אשת אחר,
 - **פירוק:** `loke` – *loka* loc. sg. ("בעולם"); `adinnamādiyati` – *adinnamādiyati*, *a-* + *dinna* "given" + *ādiyati* "to take", pres. 3 sg. ("נוטל … מה שלא ניתן לו"); `paradāraṁ` – *paradāra*, *para* + *dāra* "wife", acc. sg. ("אל אשת אחר"); `ca` – *ca* ("ו־"); `gacchati` – *gacchati* pres. 3 sg. ("הולך").
-
-## 247–248: השורש של עצמו
 
 ### 247a
 `Surāmerayapānañca, | yo naro anuyuñjati;`
@@ -196,13 +196,13 @@
 `Natthi rāgasamo aggi, | natthi dosasamo gaho;`
 > אין אש כמו התאווה, אין לפיתה כמו השנאה;
 - **פירוק:** כמו ב־202a, אלא `gaho` – *gaha* "grip", nom. sg. ("לפיתה").
-- **הערות:** 251 חוזר על תבנית 202, ובמקום הקובייה באה הלפיתה. ארבעתם תופסים: אש, יד, רשת, נהר.
+- **הערות:** 251 חוזר על תבנית 202, ובמקום הקובייה באה הלפיתה. הפירוש הקדום שומע ב־*gaha* שד, נחש או תנין שתופס את האדם.
 
 ### 251b
 `Natthi mohasamaṁ jālaṁ, | natthi taṇhāsamā nadī.`
 > אין רשת כמו התעייה, אין נהר כמו הצָמָא.
 - **פירוק:** `mohasamaṁ` – *mohasama*, *moha* + *sama*, nom. sg. ("כמו התעייה"); `jālaṁ` – *jāla* nom. sg. ("רשת"); `taṇhāsamā` – *taṇhāsama*, *taṇhā* + *sama*, nom. sg. fem. ("כמו הצָמָא"); `nadī` – *nadī* nom. sg. ("נהר").
-- **הערות:** הצָמָא עצמו הוא הנהר: שותים ממנו והוא אינו כלה.
+- **הערות:** הפירוש הקדום: נהר מתמלא לפעמים, והצָמָא חסר תמיד.
 
 ### 252a
 `Sudassaṁ vajjamaññesaṁ, | attano pana duddasaṁ;`
@@ -219,7 +219,7 @@
 > אבל את של עצמו הוא מסתיר, כמו מהמר נוכל את הקובייה המפסידה.
 - **פירוק:** `attano` – *attan* gen. sg. ("של עצמו"); `pana` – *pana* ("אבל"); `chādeti` – *chādeti* pres. 3 sg. ("מסתיר"); `kaliṁ` – *kali* acc. sg. ("את הקובייה המפסידה"); `iva` – *iva* ("כמו"); `kitavā` – *kitava* nom. sg. ("מהמר"); `saṭho` – *saṭha* nom. sg. ("נוכל").
 - **הקבלה:** [equivalent] `אִם כִּסִּיתִי כְאָדָם פְּשָׁעָי` (איוב לא:לג) – מוטיב משותף: כך עושה האדם, מכסה את שלו. איוב נשבע שלא עשה כך; כאן נוסף הצד השני, מה הוא עושה בזה של אחרים.
-- **הערות:** שני דימויים של ידיים: זו מפזרת לכל רוח, וזו נסגרת. הפירוש הקדום קורא *kitava* "צייד עופות", שמסתתר מאחורי ענפים.
+- **הערות:** הפירוש הקדום שומע כאן צייד עופות (*saṭho*), שמסתיר את גופו (*kali*) בענפים (*kitavā*).
 
 ### 253a
 `Paravajjānupassissa, | niccaṁ ujjhānasaññino;`
@@ -241,7 +241,7 @@
 
 ### 254b
 `Papañcābhiratā pajā, | nippapañcā tathāgatā.`
-> ההמון נהנה בהסתעפות, בלי הסתעפות הם הטַתְהָאגַטוֹת.
+> ההמון נהנה בהסתעפות, הטַתְהָאגַטוֹת הם בלי הסתעפות.
 - **פירוק:** `papañcābhiratā` – *papañcābhirata*, *papañca* + *abhirata* "delighting in", nom. sg. fem. ("נהנה בהסתעפות"); `pajā` – *pajā* nom. sg. ("ההמון"); `nippapañcā` – *nippapañca*, *nī-* "without" + *papañca*, nom. pl. ("בלי הסתעפות"); `tathāgatā` – *tathāgata* nom. pl. ("הטַתְהָאגַטוֹת").
 - **הערות:** *tathāgata*: "שהלך כך" או "שבא כך", כינוי של בודהה.
 - **הערת שוליים:** טַתְהָאגַטָה: "שהלך כך" או "שבא כך", כינוי של בודהה. ההסתעפות: מחשבות שמולידות מחשבות (195).
@@ -255,4 +255,4 @@
 `Saṅkhārā sassatā natthi, | natthi buddhānamiñjitaṁ.`
 > אין צירופים נצחיים, אין בבודהות תנודה.
 - **פירוק:** `saṅkhārā` – *saṅkhāra* nom. pl. ("צירופים"); `sassatā` – *sassata* "everlasting", nom. pl. ("נצחיים"); `natthi` – *natthi*, twice ("אין"); `buddhānaṁ` – *buddha* gen. pl. ("בבודהות"); `iñjitaṁ` – *iñjita* "movement, wavering", nom. sg. ("תנודה").
-- **הערות:** כל מה שהורכב זז ועובר, והבודהות אינם זזים.
+- **הערות:** הצירופים אינם עומדים לעד, והבודהות אינם מתנודדים.

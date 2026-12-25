@@ -39,8 +39,8 @@
 
 ### 337a
 `Taṁ vo vadāmi bhaddaṁ vo, | yāvantettha samāgatā;`
-> זאת אני אומר לכם – טוב לכם, כל מי שנפגשתם כאן:
-- **פירוק:** `taṁ` – *ta* acc. sg. ("זאת"); `vo` – *tvaṁ* dat. pl. ("לכם"); `vadāmi` – *vadati* pres. 1 sg. ("אני אומר"); `bhaddaṁ` – *bhadda* nom. sg. ("טוב"); `yāvanto` – *yāvant* nom. pl. ("כל מי ש־"); `ettha` – *ettha* ("כאן"); `samāgatā` – *samāgata* nom. pl. ("נפגשתם").
+> זאת אני אומר לכם – יהי לכם טוב, כל מי שנפגשתם כאן:
+- **פירוק:** `taṁ` – *ta* acc. sg. ("זאת"); `vo` – *tvaṁ* dat. pl. ("לכם"); `vadāmi` – *vadati* pres. 1 sg. ("אני אומר"); `bhaddaṁ` – *bhadda* nom. sg. ("יהי … טוב"); `yāvanto` – *yāvant* nom. pl. ("כל מי ש־"); `ettha` – *ettha* ("כאן"); `samāgatā` – *samāgata* nom. pl. ("נפגשתם").
 
 ### 337b
 `Taṇhāya mūlaṁ khaṇatha, | usīratthova bīraṇaṁ;`
@@ -70,7 +70,7 @@
 `Yassa chattiṁsati sotā, | manāpasavanā bhusā;`
 > מי ששלושים ושישה זרמים לו, אדירים, הזורמים אל הנעים –
 - **פירוק:** `yassa` – *ya* gen. sg. ("מי ש … לו"); `chattiṁsati` – *chattiṁsati* ("שלושים ושישה"); `sotā` – *sota* nom. pl. ("זרמים"); `manāpasavanā` – *manāpasavana*, *manāpa* "pleasant" + *savana* "flowing", nom. pl. ("הזורמים אל הנעים"); `bhusā` – *bhusa* nom. pl. ("אדירים").
-- **הערות:** השורה אינה אומרת מה הם שלושים ושישה.
+- **הערות:** השורה אינה אומרת מה הם שלושים ושישה; לפי הפירוש הקדום אלה מהלכיו של הצָמָא, שמונה־עשר כלפי מה שבאדם ושמונה־עשר כלפי מה שמחוצה לו.
 
 ### 339b
 `Mahāvahanti duddiṭṭhiṁ, | saṅkappā rāganissitā.`
@@ -80,8 +80,8 @@
 
 ### 340a
 `Savanti sabbadhi sotā, | latā uppajja tiṭṭhati;`
-> מכל צד זורמים הזרמים, צמח מטפס עולה ועומד;
-- **פירוק:** `savanti` – *savati* pres. 3 pl. ("זורמים"); `sabbadhi` – *sabbadhi* ("מכל צד"); `sotā` – *sota* nom. pl. ("הזרמים"); `latā` – *latā* nom. sg. ("צמח מטפס"); `uppajja` – *uppajjati* absol. ("עולה"); `tiṭṭhati` – *tiṭṭhati* pres. 3 sg. ("עומד").
+> לכל צד זורמים הזרמים, צמח מטפס עולה ועומד;
+- **פירוק:** `savanti` – *savati* pres. 3 pl. ("זורמים"); `sabbadhi` – *sabbadhi* ("לכל צד"); `sotā` – *sota* nom. pl. ("הזרמים"); `latā` – *latā* nom. sg. ("צמח מטפס"); `uppajja` – *uppajjati* absol. ("עולה"); `tiṭṭhati` – *tiṭṭhati* pres. 3 sg. ("עומד").
 
 ### 340b
 `Tañca disvā lataṁ jātaṁ, | mūlaṁ paññāya chindatha.`
@@ -118,7 +118,7 @@
 
 ### 343b
 `Tasmā tasiṇaṁ vinodaye, | Ākaṅkhanta virāgamattano.`
-> לכן יגרש את הצָמָא, כשהוא מייחל לאי־התאווה של עצמו.
+> לכן יגרש (אדם) את הצָמָא, כשהוא מייחל לאי־התאווה של עצמו.
 - **פירוק:** `tasmā` – *tasmā* ("לכן"); `tasiṇaṁ` – *tasiṇā* acc. sg. ("את הצָמָא"); `vinodaye` – *vinodeti* "to drive out", opt. 3 sg. ("יגרש"); `ākaṅkhanta` – *ākaṅkhati* "to long for", pres. part. nom. sg. ("כשהוא מייחל"); `virāgaṁ` – *virāga* acc. sg. ("לאי־התאווה"); `attano` – *attan* gen. sg. ("של עצמו").
 - **הערות:** נוסח ה־PTS מוסיף כאן "הנזיר" (*bhikkhu*).
 
@@ -138,19 +138,20 @@
 
 ### 345a
 `Na taṁ daḷhaṁ bandhanamāhu dhīrā, | Yadāyasaṁ dārujapabbajañca;`
-> לא אלה מוסרות איתנות, אומרים החכמים, העשויות ברזל, עץ וקש;
-- **פירוק:** `na` – *na* ("לא"); `taṁ` – *ta* acc. sg. ("אלה"); `daḷhaṁ` – *daḷha* acc. sg. ("איתנות"); `bandhanaṁ` – *bandhana* acc. sg. ("מוסרות"); `āhu` – *āha* perf. 3 pl. ("אומרים"); `dhīrā` – *dhīra* nom. pl. ("החכמים"); `yaṁ` – *ya* nom. sg.; `āyasaṁ` – *āyasa* "of iron", nom. sg. ("העשויות ברזל"); `dārujapabbajaṁ` – *dārujapabbaja*, *dāruja* "of wood" + *pabbaja* "a coarse grass", nom. sg. ("עץ וקש"); `ca` – *ca*.
+> לא אלה מוֹסֵרוֹת איתנות, אומרים החכמים, העשויות ברזל, עץ וקש;
+- **פירוק:** `na` – *na* ("לא"); `taṁ` – *ta* acc. sg. ("אלה"); `daḷhaṁ` – *daḷha* acc. sg. ("איתנות"); `bandhanaṁ` – *bandhana* acc. sg. ("מוֹסֵרוֹת"); `āhu` – *āha* perf. 3 pl. ("אומרים"); `dhīrā` – *dhīra* nom. pl. ("החכמים"); `yaṁ` – *ya* nom. sg.; `āyasaṁ` – *āyasa* "of iron", nom. sg. ("העשויות ברזל"); `dārujapabbajaṁ` – *dārujapabbaja*, *dāruja* "of wood" + *pabbaja* "a coarse grass", nom. sg. ("עץ וקש"); `ca` – *ca*.
 
 ### 345b
 `Sārattarattā maṇikuṇḍalesu, | Puttesu dāresu ca yā apekkhā.`
 > ההשתוקקות העזה לאבני חן ולעגילים, הכמיהה לבנים ולנשים –
 - **פירוק:** `sārattarattā` – *sārattaratta*, *sāratta* "strongly dyed, impassioned" + *ratta*, nom. sg. fem. ("ההשתוקקות העזה"); `maṇikuṇḍalesu` – *maṇikuṇḍala*, *maṇi* + *kuṇḍala* "ear-ring", loc. pl. ("לאבני חן ולעגילים"); `puttesu` – *putta* loc. pl. ("לבנים"); `dāresu` – *dāra* loc. pl. ("לנשים"); `ca` – *ca* ("ו־"); `yā` – *ya* nom. sg. fem.; `apekkhā` – *apekkhā* "looking out for", nom. sg. ("הכמיהה").
+- **הערות:** *sārattarattā* אפשר לקרוא גם ברבים, "המשתוקקים בעוז", וכך הפירוש הקדום.
 
 ### 346a
 `Etaṁ daḷhaṁ bandhanamāhu dhīrā, | Ohārinaṁ sithilaṁ duppamuñcaṁ;`
 > אלה מוסרות איתנות, אומרים החכמים, מושכות מטה, רפויות, שקשה להתירן;
 - **פירוק:** `etaṁ` – *eta* acc. sg. ("אלה"); `daḷhaṁ` – *daḷha* acc. sg. ("איתנות"); `bandhanaṁ` – *bandhana* acc. sg. ("מוסרות"); `āhu` – *āha* perf. 3 pl. ("אומרים"); `dhīrā` – *dhīra* nom. pl. ("החכמים"); `ohārinaṁ` – *ohārī*, *o-* "down" + *hārī* "carrying", acc. sg. ("מושכות מטה"); `sithilaṁ` – *sithila* acc. sg. ("רפויות"); `duppamuñcaṁ` – *duppamuñca*, *dur-* + *pamuñca* "to release", acc. sg. ("שקשה להתירן").
-- **הערות:** איתנות ורפויות בשורה אחת: הן אינן לוחצות, ולכן אין מתירים אותן.
+- **הערות:** איתנות ורפויות בשורה אחת: לפי הפירוש הקדום הן אינן חותכות את העור, והקשור אינו יודע שהוא קשור.
 
 ### 346b
 `Etampi chetvāna paribbajanti, | Anapekkhino kāmasukhaṁ pahāya.`
@@ -171,8 +172,8 @@
 
 ### 348a
 `Muñca pure muñca pacchato, | Majjhe muñca bhavassa pāragū;`
-> שַׁחְרֵר מה שלפנים, שַׁחְרֵר מה שמאחור, שַׁחְרֵר מה שבאמצע, כשאתה הולך אל העבר שמנגד של הקיום;
-- **פירוק:** `muñca` – *muñcati* imp. 2 sg., three times ("שַׁחְרֵר"); `pure` – *pure* ("מה שלפנים"); `pacchato` – *pacchato* ("מה שמאחור"); `majjhe` – *majjhe* ("מה שבאמצע"); `bhavassa` – *bhava* "being, becoming", gen. sg. ("של הקיום"); `pāragū` – *pāragū*, *pāra* + *-gū* "going", nom. sg. ("הולך אל העבר שמנגד").
+> שַׁחְרֵר מה שלפנים, שַׁחְרֵר מה שמאחור, שַׁחְרֵר מה שבאמצע, כשהגעת אל העבר שמנגד של הקיום;
+- **פירוק:** `muñca` – *muñcati* imp. 2 sg., three times ("שַׁחְרֵר"); `pure` – *pure* ("מה שלפנים"); `pacchato` – *pacchato* ("מה שמאחור"); `majjhe` – *majjhe* ("מה שבאמצע"); `bhavassa` – *bhava* "being, becoming", gen. sg. ("של הקיום"); `pāragū` – *pāragū*, *pāra* + *-gū* "gone to", nom. sg. ("כשהגעת אל העבר שמנגד").
 - **הערות:** לפנים, מאחור, באמצע: במקום או בזמן; הפירוש הקדום שומע עבר, עתיד והווה (כך גם ב־421).
 
 ### 348b
@@ -182,8 +183,8 @@
 
 ### 349a
 `Vitakkamathitassa jantuno, | Tibbarāgassa subhānupassino;`
-> אדם שהרהוריו טורפים אותו, שתאוותו עזה, הצופה במה שיפה –
-- **פירוק:** `vitakkamathitassa` – *vitakkamathita*, *vitakka* "thought" + *mathita* "churned", gen. sg. ("שהרהוריו טורפים אותו"); `jantuno` – *jantu* gen. sg. ("אדם"); `tibbarāgassa` – *tibbarāga*, *tibba* "sharp" + *rāga*, bahuvrīhi gen. sg. ("שתאוותו עזה"); `subhānupassino` – *subhānupassī* gen. sg. ("הצופה במה שיפה").
+> אדם שהרהוריו מערבלים אותו, שתאוותו עזה, הצופה במה שיפה –
+- **פירוק:** `vitakkamathitassa` – *vitakkamathita*, *vitakka* "thought" + *mathita* "churned", gen. sg. ("שהרהוריו מערבלים אותו"); `jantuno` – *jantu* gen. sg. ("אדם"); `tibbarāgassa` – *tibbarāga*, *tibba* "sharp" + *rāga*, bahuvrīhi gen. sg. ("שתאוותו עזה"); `subhānupassino` – *subhānupassī* gen. sg. ("הצופה במה שיפה").
 - **הערות:** *mathita* נאמר על חלב שחובצים אותו.
 
 ### 349b
@@ -193,8 +194,8 @@
 
 ### 350a
 `Vitakkūpasame ca yo rato, | Asubhaṁ bhāvayate sadā sato;`
-> ומי שנהנה בשקט מן ההרהורים, מטפח (צפייה) במה שאינו יפה, קשוב תמיד –
-- **פירוק:** `vitakkūpasame` – *vitakkūpasama*, *vitakka* + *upasama*, loc. sg. ("בשקט מן ההרהורים"); `ca` – *ca* ("ו־"); `yo` – *ya* nom. sg. ("מי ש־"); `rato` – *rata* nom. sg. ("נהנה"); `asubhaṁ` – *asubha*, *a-* + *subha* "beautiful", acc. sg. ("במה שאינו יפה"); `bhāvayate` – *bhāveti* pres. 3 sg. middle ("מטפח"); `sadā` – *sadā* ("תמיד"); `sato` – *sata* nom. sg. ("קשוב").
+> ומי שנהנה מהשקטת ההרהורים, מטפח (צפייה) במה שאינו יפה, קשוב תמיד –
+- **פירוק:** `vitakkūpasame` – *vitakkūpasama*, *vitakka* + *upasama*, loc. sg. ("מהשקטת ההרהורים"); `ca` – *ca* ("ו־"); `yo` – *ya* nom. sg. ("מי ש־"); `rato` – *rata* nom. sg. ("נהנה"); `asubhaṁ` – *asubha*, *a-* + *subha* "beautiful", acc. sg. ("במה שאינו יפה"); `bhāvayate` – *bhāveti* pres. 3 sg. middle ("מטפח"); `sadā` – *sadā* ("תמיד"); `sato` – *sata* nom. sg. ("קשוב").
 
 ### 350b
 `Esa kho byanti kāhiti, | Esa checchati mārabandhanaṁ.`

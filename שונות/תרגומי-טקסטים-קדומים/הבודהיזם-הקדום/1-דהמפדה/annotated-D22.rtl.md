@@ -16,8 +16,8 @@
 
 ### 307a
 `Kāsāvakaṇṭhā bahavo, | pāpadhammā asaññatā;`
-> רבים שהבגד החום על צווארם הם מי שטבעם רע, אינם מרוסנים;
-- **פירוק:** `kāsāvakaṇṭhā` – *kāsāvakaṇṭha*, *kāsāva* + *kaṇṭha* "neck", bahuvrīhi nom. pl. ("שהבגד החום על צווארם"); `bahavo` – *bahu* nom. pl. ("רבים"); `pāpadhammā` – *pāpadhamma* nom. pl. ("מי שטבעם רע"); `asaññatā` – *asaññata* nom. pl. ("אינם מרוסנים").
+> רבים שהבגד החום על צווארם טבעם רע, אינם מרוסנים;
+- **פירוק:** `kāsāvakaṇṭhā` – *kāsāvakaṇṭha*, *kāsāva* + *kaṇṭha* "neck", bahuvrīhi nom. pl. ("שהבגד החום על צווארם"); `bahavo` – *bahu* nom. pl. ("רבים"); `pāpadhammā` – *pāpadhamma* nom. pl. ("טבעם רע"); `asaññatā` – *asaññata* nom. pl. ("אינם מרוסנים").
 - **הערות:** הבגד החום הוא בגדם של הנזירים (9–10).
 
 ### 307b
@@ -27,14 +27,14 @@
 
 ### 308a
 `Seyyo ayoguḷo bhutto, | tatto aggisikhūpamo;`
-> טוב לאכול כדור ברזל לוהט, כמו להבה של אש,
-- **פירוק:** `seyyo` – *seyya* ("טוב"); `ayoguḷo` – *ayoguḷa*, *ayas* "iron" + *guḷa* "ball", nom. sg. ("כדור ברזל"); `bhutto` – *bhutta* "eaten", nom. sg. ("לאכול"); `tatto` – *tatta* "heated", nom. sg. ("לוהט"); `aggisikhūpamo` – *aggisikhūpama*, *aggi* + *sikhā* "flame" + *upama* "like", nom. sg. ("כמו להבה של אש").
+> מוטב לאכול כדור ברזל לוהט, כמו להבה של אש,
+- **פירוק:** `seyyo` – *seyya* "better" ("מוטב"); `ayoguḷo` – *ayoguḷa*, *ayas* "iron" + *guḷa* "ball", nom. sg. ("כדור ברזל"); `bhutto` – *bhutta* "eaten", nom. sg. ("לאכול"); `tatto` – *tatta* "heated", nom. sg. ("לוהט"); `aggisikhūpamo` – *aggisikhūpama*, *aggi* + *sikhā* "flame" + *upama* "like", nom. sg. ("כמו להבה של אש").
 
 ### 308b
 `Yañce bhuñjeyya dussīlo, | raṭṭhapiṇḍamasaññato.`
 > משיאכל רע־מידות, לא מרוסן, את נדבת האוכל של הממלכה.
 - **פירוק:** `yañce` – *yañce* "than if" ("מש־"); `bhuñjeyya` – *bhuñjati* opt. 3 sg. ("יאכל"); `dussīlo` – *dussīla* nom. sg. ("רע־מידות"); `raṭṭhapiṇḍaṁ` – *raṭṭhapiṇḍa*, *raṭṭha* + *piṇḍa* "lump of food, alms", acc. sg. ("את נדבת האוכל של הממלכה"); `asaññato` – *asaññata* nom. sg. ("לא מרוסן").
-- **הערות:** *guḷa* הוא כדור ו־*piṇḍa* הוא גוש: שתי לגימות עגולות, של ברזל ושל אוכל.
+- **הערות:** *guḷa* הוא כדור, ו־*piṇḍa* גוש: גוש של ברזל מול גוש של אוכל.
 
 ## 309–310: אשת אחר
 
@@ -118,8 +118,8 @@
 
 ### 315c
 `Khaṇātītā hi socanti, | nirayamhi samappitā.`
-> כי מי שחלף להם הרגע דואבים, כשהם מסורים לַתֹּפֶת.
-- **פירוק:** `khaṇātītā` – *khaṇātīta*, *khaṇa* + *atīta* "passed", bahuvrīhi nom. pl. ("מי שחלף להם הרגע"); `hi` – *hi* ("כי"); `socanti` – *socati* pres. 3 pl. ("דואבים"); `nirayamhi` – *niraya* loc. sg. ("לַתֹּפֶת"); `samappitā` – *samappita* "delivered to", nom. pl. ("מסורים").
+> כי אלה שחלף להם הרגע דואבים, אחרי שנמסרו לַתֹּפֶת.
+- **פירוק:** `khaṇātītā` – *khaṇātīta*, *khaṇa* + *atīta* "passed", bahuvrīhi nom. pl. ("אלה שחלף להם הרגע"); `hi` – *hi* ("כי"); `socanti` – *socati* pres. 3 pl. ("דואבים"); `nirayamhi` – *niraya* loc. sg. ("לַתֹּפֶת"); `samappitā` – *samappita* "delivered to", nom. pl. ("אחרי שנמסרו").
 
 ## 316–319: דופי ואין־דופי
 
@@ -130,8 +130,8 @@
 
 ### 316b
 `Micchādiṭṭhisamādānā, | sattā gacchanti duggatiṁ.`
-> הלוקחים על עצמם השקפה מוטעית – הולכים היצורים אל מקום רע.
-- **פירוק:** `micchādiṭṭhisamādānā` – *micchādiṭṭhisamādāna*, *micchādiṭṭhi* + *samādāna* "taking up", bahuvrīhi nom. pl. ("הלוקחים על עצמם השקפה מוטעית"); `sattā` – *satta* nom. pl. ("היצורים"); `gacchanti` – *gacchati* pres. 3 pl. ("הולכים"); `duggatiṁ` – *duggati* acc. sg. ("אל מקום רע").
+> בהשקפה מוטעית שלקחו על עצמם הולכים היצורים אל מקום רע.
+- **פירוק:** `micchādiṭṭhisamādānā` – *micchādiṭṭhisamādāna*, *micchādiṭṭhi* + *samādāna* "taking up", bahuvrīhi nom. pl. ("בהשקפה מוטעית שלקחו על עצמם"); `sattā` – *satta* nom. pl. ("היצורים"); `gacchanti` – *gacchati* pres. 3 pl. ("הולכים"); `duggatiṁ` – *duggati* acc. sg. ("אל מקום רע").
 - **הערות:** ארבעת הבתים בונים היפוך: בושה, פחד ודופי במקום הלא נכון, ורק האחרון ישר.
 
 ### 317a
@@ -141,7 +141,7 @@
 
 ### 317b
 `Micchādiṭṭhisamādānā, | sattā gacchanti duggatiṁ.`
-> הלוקחים על עצמם השקפה מוטעית – הולכים היצורים אל מקום רע.
+> בהשקפה מוטעית שלקחו על עצמם הולכים היצורים אל מקום רע.
 - **פירוק:** כמו ב־316b.
 
 ### 318a
@@ -152,7 +152,7 @@
 
 ### 318b
 `Micchādiṭṭhisamādānā, | sattā gacchanti duggatiṁ.`
-> הלוקחים על עצמם השקפה מוטעית – הולכים היצורים אל מקום רע.
+> בהשקפה מוטעית שלקחו על עצמם הולכים היצורים אל מקום רע.
 - **פירוק:** כמו ב־316b.
 
 ### 319a
@@ -162,5 +162,5 @@
 
 ### 319b
 `Sammādiṭṭhisamādānā, | sattā gacchanti suggatiṁ.`
-> הלוקחים על עצמם השקפה נכונה – הולכים היצורים אל מקום טוב.
-- **פירוק:** כמו ב־316b, אלא `sammādiṭṭhisamādānā` – *sammādiṭṭhisamādāna*, *sammā* + *diṭṭhi* + *samādāna*, nom. pl. ("הלוקחים על עצמם השקפה נכונה"); `suggatiṁ` – *sugati* acc. sg. ("אל מקום טוב").
+> בהשקפה נכונה שלקחו על עצמם הולכים היצורים אל מקום טוב.
+- **פירוק:** כמו ב־316b, אלא `sammādiṭṭhisamādānā` – *sammādiṭṭhisamādāna*, *sammā* + *diṭṭhi* + *samādāna*, nom. pl. ("בהשקפה נכונה שלקחו על עצמם"); `suggatiṁ` – *sugati* acc. sg. ("אל מקום טוב").

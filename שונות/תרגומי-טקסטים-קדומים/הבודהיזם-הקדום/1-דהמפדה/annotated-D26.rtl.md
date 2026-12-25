@@ -2,7 +2,7 @@
 
 ---
 
-## 383–388: כרות את הזרם
+## 383–388: כְּרֹת את הזרם
 
 ### 383a
 `Chinda sotaṁ parakkamma, | kāme panuda brāhmaṇa;`
@@ -17,9 +17,9 @@
 
 ### 384a
 `Yadā dvayesu dhammesu, | pāragū hoti brāhmaṇo;`
-> כשברהמין הולך אל העבר שמנגד בשני הדברים,
-- **פירוק:** `yadā` – *yadā* ("כש־"); `dvayesu` – *dvaya* "pair", loc. pl. ("בשני"); `dhammesu` – *dhamma* loc. pl. ("הדברים"); `pāragū` – *pāragū* nom. sg. ("הולך אל העבר שמנגד"); `hoti` – *hoti*; `brāhmaṇo` – *brāhmaṇa* nom. sg. ("ברהמין").
-- **הערות:** השורה אינה אומרת מה הם שני הדברים.
+> כשהגיע ברהמין, בשני הדברים, אל העבר שמנגד,
+- **פירוק:** `yadā` – *yadā* ("כש־"); `dvayesu` – *dvaya* "pair", loc. pl. ("בשני"); `dhammesu` – *dhamma* loc. pl. ("הדברים"); `pāragū` – *pāragū* nom. sg. ("הגיע … אל העבר שמנגד"); `hoti` – *hoti*; `brāhmaṇo` – *brāhmaṇa* nom. sg. ("ברהמין").
+- **הערות:** השורה אינה אומרת מה הם שני הדברים; לפי הפירוש הקדום, השקטת הלב והראייה הבהירה.
 
 ### 384b
 `Athassa sabbe saṁyogā, | atthaṁ gacchanti jānato.`
@@ -28,9 +28,9 @@
 
 ### 385a
 `Yassa pāraṁ apāraṁ vā, | pārāpāraṁ na vijjati;`
-> מי שאין לו העבר שמנגד, או העבר הזה, או שניהם יחד,
-- **פירוק:** `yassa` – *ya* gen. sg. ("מי ש … לו"); `pāraṁ` – *pāra* nom. sg. ("העבר שמנגד"); `apāraṁ` – *apāra*, *a-* + *pāra*, nom. sg. ("העבר הזה"); `vā` – *vā* ("או"); `pārāpāraṁ` – *pārāpāra*, *pāra* + *apāra*, nom. sg. ("שניהם יחד"); `na vijjati` – *vijjati* pres. 3 sg. ("אין").
-- **הערות:** מי שחצה אינו עומד עוד על אף גדה.
+> מי שאין לו לא העבר שמנגד ולא העבר הזה, ולא שניהם יחד,
+- **פירוק:** `yassa` – *ya* gen. sg. ("מי ש … לו"); `pāraṁ` – *pāra* nom. sg. ("העבר שמנגד"); `apāraṁ` – *apāra*, *a-* + *pāra*, nom. sg. ("העבר הזה"); `vā` – *vā* ("ולא"); `pārāpāraṁ` – *pārāpāra*, *pāra* + *apāra*, nom. sg. ("שניהם יחד"); `na vijjati` – *vijjati* pres. 3 sg. ("אין").
+- **הערות:** לפי הפירוש הקדום "העבר שמנגד" הוא החושים, "העבר הזה" הוא מה שהם קולטים, והאיש אינו אומר עליהם "אני" או "שלי".
 
 ### 385b
 `Vītaddaraṁ visaṁyuttaṁ, | tamahaṁ brūmi brāhmaṇaṁ.`
@@ -93,8 +93,9 @@
 
 ### 390a
 `Na brāhmaṇassetadakiñci seyyo, | Yadā nisedho manaso piyehi;`
-> לא מעט טוב בזה לברהמין, כשהמחשבה נעצרת מן האהובים;
-- **פירוק:** `na` – *na* ("לא"); `brāhmaṇassa` – *brāhmaṇa* gen. sg. ("לברהמין"); `etad` – *eta* nom. sg. ("בזה"); `akiñci` – *akiñci* "nothing, a trifle" ("מעט"); `seyyo` – *seyya* ("טוב"); `yadā` – *yadā* ("כש־"); `nisedho` – *nisedha* "holding back", nom. sg. ("נעצרת"); `manaso` – *manas* gen. sg. ("המחשבה"); `piyehi` – *piya* abl. pl. ("מן האהובים").
+> לא מעט טוב בזה לברהמין, כשהמחשבה נמנעת מן האהובים;
+- **פירוק:** `na` – *na* ("לא"); `brāhmaṇassa` – *brāhmaṇa* gen. sg. ("לברהמין"); `etad` – *eta* nom. sg. ("בזה"); `akiñci` – *akiñci* "nothing, a trifle" ("מעט"); `seyyo` – *seyya* ("טוב"); `yadā` – *yadā* ("כש־"); `nisedho` – *nisedha* "holding back", nom. sg. ("נמנעת"); `manaso` – *manas* gen. sg. ("המחשבה"); `piyehi` – *piya* abl. pl. ("מן האהובים").
+- **הערות:** "האהובים": מה שאהוב על המחשבה; לפי הפירוש הקדום, אצל הכועס זה הכעס עצמו.
 
 ### 390b
 `Yato yato hiṁsamano nivattati, | Tato tato sammatimeva dukkhaṁ.`
@@ -147,8 +148,8 @@
 
 ### 395a
 `Paṁsukūladharaṁ jantuṁ, | kisaṁ dhamanisanthataṁ;`
-> מי שלובש סמרטוטי אשפה, אדם רזה, שגידיו בולטים,
-- **פירוק:** `paṁsukūladharaṁ` – *paṁsukūladhara*, *paṁsukūla* "rags from the dust-heap" + *dhara* "wearing", acc. sg. ("מי שלובש סמרטוטי אשפה"); `jantuṁ` – *jantu* acc. sg. ("אדם"); `kisaṁ` – *kisa* "thin", acc. sg. ("רזה"); `dhamanisanthataṁ` – *dhamanisanthata*, *dhamani* "vein" + *santhata* "spread over", acc. sg. ("שגידיו בולטים").
+> מי שלובש סמרטוטי אשפה, אדם רזה, שוורידיו בולטים,
+- **פירוק:** `paṁsukūladharaṁ` – *paṁsukūladhara*, *paṁsukūla* "rags from the dust-heap" + *dhara* "wearing", acc. sg. ("מי שלובש סמרטוטי אשפה"); `jantuṁ` – *jantu* acc. sg. ("אדם"); `kisaṁ` – *kisa* "thin", acc. sg. ("רזה"); `dhamanisanthataṁ` – *dhamanisanthata*, *dhamani* "vein" + *santhata* "spread over", acc. sg. ("שוורידיו בולטים").
 
 ### 395b
 `Ekaṁ vanasmiṁ jhāyantaṁ, | tamahaṁ brūmi brāhmaṇaṁ.`
@@ -163,8 +164,8 @@
 
 ### 396b
 `Bhovādi nāma so hoti, | sace hoti sakiñcano;`
-> בשמו הוא "אומר־הו", אם יש לו דבר;
-- **פירוק:** `bhovādī` – *bhovādī*, *bho* "sir!" + *vādī* "saying", nom. sg. ("אומר־הו"); `nāma` – *nāma* ("בשמו"); `so` – *ta* nom. sg. ("הוא"); `hoti` – *hoti*; `sace` – *sace* ("אם"); `hoti` – *hoti*; `sakiñcano` – *sakiñcana*, *sa-* "with" + *kiñcana*, nom. sg. ("יש לו דבר").
+> "אומר־הו" – זה שמו, אם יש לו דבר;
+- **פירוק:** `bhovādī` – *bhovādī*, *bho* "sir!" + *vādī* "saying", nom. sg. ("אומר־הו"); `nāma` – *nāma* "by name" ("שמו"); `so` – *ta* nom. sg. ("זה"); `hoti` – *hoti*; `sace` – *sace* ("אם"); `hoti` – *hoti*; `sakiñcano` – *sakiñcana*, *sa-* "with" + *kiñcana*, nom. sg. ("יש לו דבר").
 - **הערות:** *bho* היא קריאת פנייה, "הו" (248), שבה פנו ברהמינים זה אל זה; לפי המילון הפאלי הדיגיטלי *bhovādī* הוא כינוי לברהמין.
 - **הערת שוליים:** "אומר־הו": כינוי לברהמין מלידה, על שם מילת הפנייה *bho*.
 
@@ -197,8 +198,8 @@
 
 ### 399a
 `Akkosaṁ vadhabandhañca, | aduṭṭho yo titikkhati;`
-> מי שנושא עלבונות, מכות ומוסרות, בלי להרע,
-- **פירוק:** `akkosaṁ` – *akkosa* "insult", acc. sg. ("עלבונות"); `vadhabandhaṁ` – *vadhabandha*, *vadha* "blow" + *bandha* "binding", acc. sg. ("מכות ומוסרות"); `ca` – *ca* ("ו־"); `aduṭṭho` – *aduṭṭha*, *a-* + *duṭṭha* "corrupted, ill-willed", nom. sg. ("בלי להרע"); `yo` – *ya* nom. sg. ("מי ש־"); `titikkhati` – *titikkhati* pres. 3 sg. ("נושא").
+> מי שנושא עלבונות, מכות ומאסר, בלי לשנוא,
+- **פירוק:** `akkosaṁ` – *akkosa* "insult", acc. sg. ("עלבונות"); `vadhabandhaṁ` – *vadhabandha*, *vadha* "blow" + *bandha* "binding", acc. sg. ("מכות ומאסר"); `ca` – *ca* ("ו־"); `aduṭṭho` – *aduṭṭha*, *a-* + *duṭṭha* "ill-willed, hating" (√*dus*, as *dosa*), nom. sg. ("בלי לשנוא"); `yo` – *ya* nom. sg. ("מי ש־"); `titikkhati` – *titikkhati* pres. 3 sg. ("נושא").
 
 ### 399b
 `Khantībalaṁ balānīkaṁ, | tamahaṁ brūmi brāhmaṇaṁ.`
@@ -250,8 +251,8 @@
 
 ### 404a
 `Asaṁsaṭṭhaṁ gahaṭṭhehi, | anāgārehi cūbhayaṁ;`
-> מי שאינו מתערב עם שני אלה, יושבי בתים וחסרי בית,
-- **פירוק:** `asaṁsaṭṭhaṁ` – *asaṁsaṭṭha*, *a-* + *saṁsaṭṭha* "mixed", acc. sg. ("מי שאינו מתערב"); `gahaṭṭhehi` – *gahaṭṭha*, *gaha* "house" + *-ṭha* "staying", instr. pl. ("יושבי בתים"); `anāgārehi` – *anāgāra*, *an-* + *agāra* "house", instr. pl. ("חסרי בית"); `ca` – *ca* ("ו־"); `ubhayaṁ` – *ubhaya* acc. sg. ("עם שני אלה").
+> מי שאינו מתערב עם אלה ועם אלה, יושבי בתים וחסרי בית,
+- **פירוק:** `asaṁsaṭṭhaṁ` – *asaṁsaṭṭha*, *a-* + *saṁsaṭṭha* "mixed", acc. sg. ("מי שאינו מתערב"); `gahaṭṭhehi` – *gahaṭṭha*, *gaha* "house" + *-ṭha* "staying", instr. pl. ("יושבי בתים"); `anāgārehi` – *anāgāra*, *an-* + *agāra* "house", instr. pl. ("חסרי בית"); `ca` – *ca* ("ו־"); `ubhayaṁ` – *ubhaya* acc. sg. ("עם אלה ועם אלה").
 
 ### 404b
 `Anokasārimappicchaṁ, | tamahaṁ brūmi brāhmaṇaṁ.`
@@ -273,7 +274,7 @@
 `Aviruddhaṁ viruddhesu, | attadaṇḍesu nibbutaṁ;`
 > מי שאינו מתנגד בין מתנגדים, כבוי בין מרימי מקל,
 - **פירוק:** `aviruddhaṁ` – *aviruddha*, *a-* + *viruddha*, acc. sg. ("מי שאינו מתנגד"); `viruddhesu` – *viruddha* "opposed", loc. pl. ("בין מתנגדים"); `attadaṇḍesu` – *attadaṇḍa*, *atta* "taken up" + *daṇḍa*, bahuvrīhi loc. pl. ("בין מרימי מקל"); `nibbutaṁ` – *nibbuta* acc. sg. ("כבוי").
-- **הערות:** התבנית של 197–199: בלי איבה בין אויבים.
+- **הערות:** התבנית של 197–199: בין אויבים – בלי איבה.
 
 ### 406b
 `Sādānesu anādānaṁ, | tamahaṁ brūmi brāhmaṇaṁ.`
@@ -290,7 +291,7 @@
 > כמו גרגר חרדל מחוד המרצע – לו אני קורא ברהמין.
 - **פירוק:** `sāsapo` – *sāsapa* nom. sg. ("גרגר חרדל"); `iva` – *iva* ("כמו"); `āraggā` – *āragga* abl. sg. ("מחוד המרצע"). השאר כמו ב־385b.
 
-## 408–414: שחצה
+## 408–414: מי שחצה
 
 ### 408a
 `Akakkasaṁ viññāpaniṁ, | giraṁ saccamudīraye;`
@@ -369,7 +370,7 @@
 > כבוי, בלי אחיזה – לו אני קורא ברהמין.
 - **פירוק:** `anupādāya` – *anupādāya*, *an-* + *upādiyati* "to grasp", absol. ("בלי אחיזה"); `nibbuto` – *nibbuta* nom. sg. ("כבוי"). השאר כמו ב־385b.
 
-## 415–418: שעזב
+## 415–418: מי שעזב
 
 ### 415a
 `Yodha kāme pahantvāna, | anāgāro paribbaje;`
@@ -406,7 +407,7 @@
 `Hitvā ratiñca aratiñca, | sītibhūtaṁ nirūpadhiṁ;`
 > מי שעזב הנאה ואי־הנאה, צונן, בלי משען,
 - **פירוק:** `hitvā` – *jahāti* absol. ("מי שעזב"); `ratiṁ` – *rati* acc. sg. ("הנאה"); `aratiṁ` – *arati*, *a-* + *rati*, acc. sg. ("אי־הנאה"); `ca` – *ca*, twice ("ו־"); `sītibhūtaṁ` – *sītibhūta* "become cool", acc. sg. ("צונן"); `nirūpadhiṁ` – *nirūpadhi*, *ni-* "without" + *upadhi* "base, support", acc. sg. ("בלי משען").
-- **הערות:** *sītibhūta* הוא מי שהאש שבו כבתה והתקררה.
+- **הערות:** *sītibhūta* הוא מי שהאש שבו כבתה והתקררה. *upadhi* הוא מה שהקיום נשען עליו; הפירוש הקדום: "בלי משען" הוא בלי זוהמות.
 
 ### 418b
 `Sabbalokābhibhuṁ vīraṁ, | tamahaṁ brūmi brāhmaṇaṁ.`
@@ -467,7 +468,7 @@
 
 ### 423b
 `Atho jātikkhayaṁ patto, | abhiññāvosito muni;`
-> ומי שהשיג את כיליון הלידה, שותק שידיעתו הושלמה,
+> והשיג את כיליון הלידה, שותק שידיעתו הושלמה,
 - **פירוק:** `atho` – *atho* ("ו־"); `jātikkhayaṁ` – *jātikkhaya*, *jāti* + *khaya*, acc. sg. ("את כיליון הלידה"); `patto` – *patta* "reached", nom. sg. ("השיג"); `abhiññāvosito` – *abhiññāvosita*, *abhiññā* "full knowledge" + *vosita* "completed", nom. sg. ("שידיעתו הושלמה"); `muni` – *muni* nom. sg. ("שותק").
 
 ### 423c
