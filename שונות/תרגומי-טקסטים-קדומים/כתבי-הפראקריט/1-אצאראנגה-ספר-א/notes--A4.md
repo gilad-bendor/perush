@@ -1,5 +1,7 @@
 # Notes – lecture A4 (part 3)
 
+> Changed by the second review since: see `review--R2.md`. The strings below are the draft's.
+
 ### Key findings
 - 4.1.1: all the worthy, past, present and to come, "say" the same rule in the present tense: five verbs, from killing to owning, and the object is all that lives. 4.2 lets the other side say it without the "not", and both sides close with the same sentence ("in this there is no fault", 4.2.3j, 4.2.5c).
 - 4.2.6: the argument is a question: "is pain pleasant to you, or not?"

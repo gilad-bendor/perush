@@ -1,5 +1,7 @@
 # Notes – lecture A3 (part 3)
 
+> Changed by the second review since: see `review--R2.md`. The strings below are the draft's.
+
 ### Key findings
 - 3.1.1: the silent are always awake; Dhp 39 has "for one who is awake there is no fear", as 3.4.1e–f "for the vigilant no fear from anywhere".
 - 3.1.2a: who has laid the weapon down is *vedavant*, *brahmavant*, *dharmavant*: the Brahmins' words given to him (so again 4.4.3g *veyavī*).
