@@ -420,8 +420,8 @@
 
 ### 419a
 `Cutiṁ yo vedi sattānaṁ, | upapattiñca sabbaso;`
-> מי שיודע את נפילתם ואת בואם של היצורים כולם,
-- **פירוק:** `cutiṁ` – *cuti* "falling away", acc. sg. ("את נפילתם"); `yo` – *ya* nom. sg. ("מי ש־"); `vedi` – *vedi* perf. 3 sg. ("יודע"); `sattānaṁ` – *satta* gen. pl. ("של היצורים"); `upapattiṁ` – *upapatti* "coming to be", acc. sg. ("את בואם"); `ca` – *ca* ("ו־"); `sabbaso` – *sabbaso* ("כולם").
+> מי שיודע מכל צד את נפילתם ואת בואם של היצורים,
+- **פירוק:** `cutiṁ` – *cuti* "falling away", acc. sg. ("את נפילתם"); `yo` – *ya* nom. sg. ("מי ש־"); `vedi` – *vedi* perf. 3 sg. ("יודע"); `sattānaṁ` – *satta* gen. pl. ("של היצורים"); `upapattiṁ` – *upapatti* "coming to be", acc. sg. ("את בואם"); `ca` – *ca* ("ו־"); `sabbaso` – *sabbaso* "in every way" ("מכל צד").
 - **הערות:** הנפילה היא המוות, והבוא – הלידה שאחריו (140).
 
 ### 419b

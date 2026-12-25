@@ -1,0 +1,43 @@
+&P462031 = RIME 2.01.04.33 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin, 
+2. _lugal_ 
+#tr.en: king 
+3. ki-ib-ra-tim 
+#tr.en: of the world quarters 
+4. ar-ba-im 
+#tr.en: the four: 
+5. en-men-an-na 
+#tr.en: Enmenana, 
+6. _zirrux(|SAL.NUNUZ.ZI.AN.SZESZ.KI|)_ 
+#tr.en: the zirru priestess of Nanna, 
+7. _dam {d}nanna_ 
+#tr.en: the spouse of Nanna, 
+8. _en_ 
+#tr.en: and the entu-priestess 
+9. {d}suen 
+#tr.en: of Sin 
+10. in uri5{ki} 
+#tr.en: in Ur, 
+11. _dumu-munus_-su 
+#tr.en: (is) his daughter.
+
+#### witness P217357 (IM 085669)
+&P217357 = RIME 2.01.04.33, ex. 01
+#atf: lang akk 
+@tablet 
+@obverse 
+1. [{d}na-ra-am-{d}suen] 
+2. [_lugal_] 
+3. [ki-ib-ra-tim] 
+4. ar#-[ba-im] 
+5. en-men-an#-[na] 
+6. _zirrux(|SAL.NUNUZ.ZI.AN.SZESZ.KI|)#_ 
+7. _dam {d}nanna#_ 
+8. _en_ 
+9. {d}suen 
+10. in uri5{ki#} 
+11. _dumu-munus_-su

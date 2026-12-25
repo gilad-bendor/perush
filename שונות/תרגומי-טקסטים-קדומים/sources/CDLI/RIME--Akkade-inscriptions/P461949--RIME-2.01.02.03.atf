@@ -1,0 +1,153 @@
+&P461949 = RIME 2.01.02.03 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. ri2-mu-us2 
+#tr.en: Rīmuš, 
+2. _lugal_ 
+#tr.en: king 
+3. _kisz_ 
+#tr.en: of th world, 
+4. in _REC169_ 
+#tr.en: in battle 
+5. uri2{ki} 
+#tr.en: over Ur 
+6. u3 
+#tr.en: and 
+7. [lagaszx(|LA.SZIR.BUR|)]{ki} 
+#tr.en: Lagaš 
+8. isz11-ar 
+#tr.en: was victorious, 
+9. u3 
+#tr.en: and 
+10. 1(|GESZ'UxKASKAL|) 3(gesz'u) 4(gesz2@90) _gurusz_ 
+#tr.en: 8,040 (so RIME) men 
+11. u-sa-am-qi2-it 
+#tr.en: struck down, 
+12. 9(gesz'u) 1(gesz2) szagax(|LU2xESZ2|) 
+#tr.en: and 5,460 captives 
+13. _szu-du8-a_ 
+#tr.en: he took. 
+14. u3 
+#tr.en: Further, 
+15. KA-ku3 
+#tr.en: KA-ku, 
+16. _lugal_ 
+#tr.en: king 
+17. uri2{ki} 
+#tr.en: of Ur, 
+18. _szu-du8-a_ 
+#tr.en: he captured, 
+19. u3 
+#tr.en: and 
+20. [ki]-tusz-i7 
+#tr.en: Kituš-id, 
+21. _[ensi2]_ 
+#tr.en: governor 
+22. [lagaszx(|LA.SZIR.BUR|)]{ki} 
+#tr.en: of Lagaš 
+23. _szu-du8-a_ 
+#tr.en: he captured. 
+24. u3 
+#tr.en: Further, 
+25. _iri{ki}_-su-ni 
+#tr.en: their two cities 
+26. _sag-gesz-ra_ 
+#tr.en: he conquered, 
+27. u3 
+#tr.en: and 
+28. _bad3_-su-ni 
+#tr.en: their walls 
+29. _i3-gul-gul#_ 
+#tr.en: he destroyed. 
+30. u3 
+#tr.en: Further, 
+31. in _iri{ki}_-su-ni 
+#tr.en: from their two cities 
+32. 1(|GESZ'UxKASKAL|)#? la2 1(u) 5(asz) _gurusz#_  
+#tr.en: 5,985 (so RIME) men 
+33. u-su-s,i2#-am-ma 
+#tr.en: he expelled, and 
+34. a-na 
+#tr.en: to 
+35. ka3-ra-si-im 
+#tr.en: annihilation 
+36. is2-kun3 
+#tr.en: he consigned (them). 
+37. sza _dub_ 
+#tr.en: The one who inscription 
+38. su4-a 
+#tr.en: this 
+39. u-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+40. {d}en-lil2 
+#tr.en: may Enlil 
+41. u3 
+#tr.en: and 
+42. {d}utu 
+#tr.en: Šamaš 
+43. _suhusz_-su 
+#tr.en: his foundation 
+44. li-su2-ha 
+#tr.en: tear out 
+45. u3 
+#tr.en: and 
+46. _sze-numun_-su 
+#tr.en: his seed 
+47. li-il-qu3-ta2 
+#tr.en: pluck up. 
+$ (Colophon) 
+48. _mu-sar-ra gub3-ni-sze3 ab-sar_ 
+#tr.en: Inscription written at his left.
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 5 
+$ (RIME 2.01.02.03) 
+13. ri2-mu-us2 
+14. _lugal_ 
+15. _kisz_ 
+16. in _REC169_ 
+17. uri2#{ki} 
+18. u3 
+19. [lagaszx(|LA.SZIR.BUR|)]{ki} 
+20. isz11-ar 
+21. u3 
+22. 1(gesz'u@v) 3(gesz'u) 4(gesz2@90) _gurusz_ 
+23. u-sa#-am-qi2#-it 
+24. 9(gesz'u) 1(gesz2) szagax(|LU2xESZ2|) 
+25. _szu-du8-a_ 
+26. u3 
+27. KA-ku3 
+28. _lugal_ 
+29. uri2{ki} 
+30. _szu-du8-a_ 
+31. u3  
+32. [ki]-tusz#-i7 
+33. _[ensi2]_ 
+34. [lagaszx(|LA.SZIR.BUR|)]{ki#} 
+35. _[szu-du8]-a_ 
+36. u3# 
+37. [_iri{ki}_-su]-ni 
+38. _[sag-gesz]-ra_ 
+39. u3# 
+40. [_bad3_-su]-ni 
+41. _[i3-gul]-gul#_ 
+42. [u3] 
+43. [in _iri{ki}_-su]-ni 
+44. 1(gesz'u@v)#? [la2 1(u) 5(asz)] _gurusz#_ 
+45. u-su-s,i2#-[am-ma] 
+46. a-na 
+47. ka3-ra-si-im 
+48. is2-kun3 
+49. sza _dub_  
+50. su4-a  
+51. u-sa-sa3-ku-ni 
+52. {d}en-lil2 
+53. u3 
+54. {d}utu 
+55. _suhusz_-su 
+56. li-su2-ha 
+57. u3# 
+$ rest broken 
+@column 6

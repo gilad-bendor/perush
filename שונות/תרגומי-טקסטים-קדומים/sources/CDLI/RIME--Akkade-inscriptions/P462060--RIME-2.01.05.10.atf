@@ -1,0 +1,45 @@
+&P462060 = RIME 2.01.05.10 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}szar-ka3-li2-lugal-ri2 
+#tr.en: Šar-kali-šarri, 
+2. da-num2 
+#tr.en: the strong one, 
+3. _lugal_ 
+#tr.en: king 
+4. bu3-u2-la-ti 
+#tr.en: of the subjects 
+5. {d}en-lil 
+#tr.en: of Enlil. 
+6. zi-i-pa a-gur-ru _{na4}esi_ 
+#tr.en: Impression from a diorite brick(-stamp) 
+7. sza a-sa-ar-ru pa-li-su-tim 
+#tr.en: of the asarrus 
+8. sza i-na _e2-gal_ a-sa-ar-ru 
+#tr.en: which in the asarru palace 
+9. sza {d}na-ra-am-{d}suen _lugal_ 
+#tr.en: of Naram-Sin, the king, 
+10. i-na qe2-er-ba a-ga-de3{ki} 
+#tr.en: in the midst of Agade 
+11. {disz}ag-sze-numun-si-sa2 _dub-sar_ i-mu-ru 
+#tr.en: Nabû-z?ru-l?šir, the scribe, found.
+
+#### witness P227533 (CBS 16106)
+&P227533 = RIME 2.01.05.10, ex. 01 
+#atf: lang akk 
+@tablet 
+@obverse 
+1. {d}szar-ka3-li2-lugal-ri2
+2. da-num2
+3. _lugal_
+4. bu3-u2-la-ti
+5. {d}en-lil
+@reverse 
+1. zi#-i-pa a-gur-ru _{na4}esi_ 
+2. sza a-sa-ar-ru pa#-li-su-tim 
+3. sza i-na _e2-gal_ a#-sa-ar-ru 
+4. sza {d}na-ra-am-{d}suen _lugal_
+5. i-na qe2-er-ba a-ga-de3{ki}
+6. {disz}ag-sze-numun-si-sa2 _dub-sar_ i-mu-ru 
+$ blank space

@@ -88,7 +88,7 @@ AED-TEI (TLA 2018), `data`, and `tr` only after drafting; the Late Ramesside Let
 
 ### Proposals for the shared renderings
 - Frames: table (a). sḫn (142520) `התדיין`; wpi̯ (45640) with *ḥnꜥ* `נשפט עם`; btꜣ (58130) `פשע` (corpus); ṯḥr (176730) `עלבון`; ṯꜣy (174280) `נזף ב־`; smj (134820) `הגיד על`; ẖr-s.t-rʾ (852482) `כחפץ־פי־`.
-- znn (137560) `קצין־מרכבה`; (j)m.j-rʾ-zwn.w (852481) `הממונה על הרופאים`; tꜣ-n.t-ḥtr `אנשי־הצמדים` (TB 11,10); ꜥḥ.wtj (40490) `חוכר` (AM, KH; PI 9 has `עובדי־השדה`: for the finalization); wt (50980) `חבש` (LR2); šmꜥ (154720) `דק`; jwꜥ.y (22320) `שכונה` (IP; KH `רובע`).
+- znn (137560) `לוחם־רכב` (since 2026-12-25); (j)m.j-rʾ-zwn.w (852481) `הממונה על הרופאים`; tꜣ-n.t-ḥtr `חיל־הרכב` (TB 11,10; since 2026-12-25); ꜥḥ.wtj (40490) `חוכר` (AM, KH; PI 9 has `עובדי־השדה`: for the finalization); wt (50980) `חבש` (LR2); šmꜥ (154720) `דק`; jwꜥ.y (22320) `שכונה` (IP; KH `רובע`).
 - wy (44110) `אוי`; ꜥfd.t (37490) `ארון`; nb.w-nḥḥ (852707) `אדוני־הנצח`; ḥn (854531) `מיהר`; ḫꜣm (114010) `כופף`; mꜣwḏ (67040) `מוט־משא`; s.t-wꜣḥ (853030) `מקום־הנחה`; ꜥrq (39650) `נשבע`; shꜣ (858549) `תעה`; sḏd (150940 / 150950) `סיפר` / `סיפור`.
 - **Could collide:** the name `אִיחְתַּאי` replaces §16.2's `אָחְתָּאִי`; `חוכר` beside HK's `חכר` / `חכירה` (qdb): the same Hebrew root for two Egyptian ones, in different texts; sgnn (147240) `שמן` (TB 10,10 `משחה`) beside HK's mrḥ.t `שמן`.
 - **Gate false positive (1):** 1.1: the formula "ꜣḫ X r Y" (better … than) fires on the title *ꜣḫ-jqr* followed by *r* "against".

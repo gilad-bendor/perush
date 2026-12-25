@@ -1,0 +1,28 @@
+&P461997 = RIME 2.01.04.17 composite 
+#atf: lang sux 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin, 
+2. ba-dim2 
+#tr.en: builder 
+3. e2 {d}suen 
+#tr.en: of the temple of the god Sin.
+
+#### witness P216589 (BM 103040)
+&P216589 = RIME 2.01.04.17, ex. 01
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. ba-dim2 
+3. e2 {d}suen
+
+#### witness P216590 (BM 116454)
+&P216590 = RIME 2.01.04.17, ex. 02
+#atf: lang sux 
+@object brick stamp 
+@surface a 
+1. [{d}na-ra-am-{d}]suen# 
+2. [ba]-dim2# 
+3. [e2 {d}]suen#

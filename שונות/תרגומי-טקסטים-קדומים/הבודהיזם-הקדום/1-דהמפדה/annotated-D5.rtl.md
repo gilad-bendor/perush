@@ -86,8 +86,8 @@
 
 ### 67a
 `Na taṁ kammaṁ kataṁ sādhu, | yaṁ katvā anutappati;`
-> לא טוב שנעשה המעשה, שהעושה אותו מתחרט אחריו,
-- **פירוק:** `na` – *na* ("לא"); `taṁ` – *ta* nom. sg.; `kammaṁ` – *kamma* nom. sg. ("המעשה"); `kataṁ` – *kata* nom. sg. ("שנעשה"); `sādhu` – *sādhu* ("טוב"); `yaṁ` – *ya* acc. sg. ("ש־"); `katvā` – *karoti* absol. ("העושה אותו"); `anutappati` – *anutappati*, *anu* "after" + *tappati* "to burn", pres. 3 sg. ("מתחרט אחריו").
+> לא טוב שנעשה מעשה שהעושה אותו מתחרט אחריו,
+- **פירוק:** `na` – *na* ("לא"); `taṁ` – *ta* nom. sg.; `kammaṁ` – *kamma* nom. sg. ("מעשה"); `kataṁ` – *kata* nom. sg. ("שנעשה"); `sādhu` – *sādhu* ("טוב"); `yaṁ` – *ya* acc. sg. ("ש־"); `katvā` – *karoti* absol. ("העושה אותו"); `anutappati` – *anutappati*, *anu* "after" + *tappati* "to burn", pres. 3 sg. ("מתחרט אחריו").
 - **הערות:** *anutappati* "נשרף אחרי כן" הוא מן הפועל של 17, "נכווה".
 
 ### 67b
@@ -98,7 +98,7 @@
 
 ### 68a
 `Tañca kammaṁ kataṁ sādhu, | yaṁ katvā nānutappati;`
-> וטוב שנעשה המעשה, שהעושה אותו אינו מתחרט אחריו,
+> וטוב שנעשה מעשה שהעושה אותו אינו מתחרט אחריו,
 - **פירוק:** כמו ב־67a, אלא `ca` – *ca* ("ו־"); `nānutappati` – *nānutappati*, *na* + *anutappati*, pres. 3 sg. ("אינו מתחרט אחריו").
 
 ### 68b
@@ -122,8 +122,8 @@
 
 ### 70a
 `Māse māse kusaggena, | bālo bhuñjeyya bhojanaṁ;`
-> חודש אחר חודש יאכל הפתי את מזונו בקצה של עשב הַקּוּסָה –
-- **פירוק:** `māse māse` – *māsa* loc. sg., twice ("חודש אחר חודש"); `kusaggena` – *kusagga*, *kusa* + *agga* "tip", instr. sg. ("בקצה של עשב הקוסה"); `bālo` – *bāla* nom. sg. ("הפתי"); `bhuñjeyya` – *bhuñjati* opt. 3 sg. ("יאכל"); `bhojanaṁ` – *bhojana* acc. sg. ("את מזונו").
+> חודש אחר חודש יאכל הפתי את מזונו בקצה עלה של עשב הַקּוּסָה –
+- **פירוק:** `māse māse` – *māsa* loc. sg., twice ("חודש אחר חודש"); `kusaggena` – *kusagga*, *kusa* + *agga* "tip", instr. sg. ("בקצה עלה של עשב הקוסה"); `bālo` – *bāla* nom. sg. ("הפתי"); `bhuñjeyya` – *bhuñjati* opt. 3 sg. ("יאכל"); `bhojanaṁ` – *bhojana* acc. sg. ("את מזונו").
 - **הערות:** *kusa* הוא עשב צר־עלים; מה שנישא על קצהו הוא פירור. גם אם הפתי ימעיט באוכל עד כדי כך, הדבר אינו שקול להבנה.
 
 ### 70b

@@ -1,0 +1,108 @@
+&P462005 = RIME 2.01.04.2005 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. a-na 
+#tr.en: To 
+2. dingir-a-ba4 
+#tr.en: Ilaba, 
+3. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+4. da-num2 
+#tr.en: the mighty, 
+5. _lugal_ 
+#tr.en: king 
+6. ki-ib-ra-tim 
+#tr.en: of the world quarters 
+7. ar-ba-im 
+#tr.en: the four, 
+8. _sag-gesz-ra_ 
+#tr.en: conqueror 
+9. ar-ma-nim{ki} 
+#tr.en: of Armanim 
+10. u3 
+#tr.en: and 
+11. eb-la{ki} 
+#tr.en: Ebla 
+12. u3 
+#tr.en: and 
+13. elam{ki} 
+#tr.en: Elam, 
+14. _a mu-ru_ 
+#tr.en: dedicated (this). 
+15. kar3-szum 
+#tr.en: Karšum, 
+16. szu _sukkal_-le 
+#tr.en: he (in charge) of the envoys, 
+17. _ensi2_ 
+#tr.en: governor 
+18. ni-qum{ki} 
+#tr.en: of Niqqum, 
+19. _ARAD2_-su2 
+#tr.en: (is) his servant.
+
+#### witness P216597 (unknown)
+&P216597 = RIME 2.01.04.2005, ex. 01
+#atf: lang akk 
+@object mace head 
+@surface a 
+1. a-na 
+2. dingir-a-ba4 
+3. {d}na-ra-am-{d}suen 
+4. da-num2 
+5. _lugal_ 
+6. ki-ib-ra-tim 
+7. ar-ba-im 
+8. _sag-gesz-ra_ 
+9. ar-ma-nim{ki} 
+10. u3 
+11. eb-la{ki} 
+12. u3 
+13. elam{ki} 
+14. _a mu-ru_ 
+15. kar3-szum 
+16. szu _sukkal_-le 
+17. _ensi2_ 
+18. ni-qum{ki} 
+19. _ARAD2_-su2
+
+#### witness P216600 (IMJ 74.049.0095)
+&P216600 = RIME 2.01.04.x2005, ex. 04
+#atf: lang akk 
+@object macehead 
+@surface a 
+$ beginning broken 
+1'. da#-[num2] 
+2'. _lugal#_ 
+3'. ki-ib-ra-tim 
+4'. ar-ba-im 
+5'. _sag-gesz-ra_ 
+6'. ar-ma-nim{ki} 
+7'. u3 
+8'. eb#-la#{ki#} 
+$ rest broken
+
+#### witness P423679 (BM 134905)
+&P423679 = RIME 2.01.04.2005, ex. add05 
+#atf: lang akk 
+@object mace head 
+@surface a 
+1. a-na 
+2. dingir-a-ba4 
+3. {d}na-ra-am-{d}suen 
+4. da-num2 
+5. _lugal_ 
+6. ki-ib-ra-tim 
+7. ar-ba-im 
+8. _sag-gesz-ra_ 
+9. ar-ma-nim{ki} 
+10. u3 
+11. eb-la{ki} 
+12. u3 
+13. elam{ki} 
+14. _a mu-ru_ 
+15. kar3-szum 
+16. szu _sukkal_-le 
+17. _ensi2_ 
+18. ni-qum{ki} 
+19. _ARAD2_-su2

@@ -26996,6 +26996,32 @@
      "c8117298419c4e5d165eef7ed3c85ebeba38e0d1462ebe68f235b7ca3908a7a4"
     ]
    }
+  },
+  {
+   "id": "Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/mad3.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://isac-assets.s3.amazonaws.com/isac-publications/mad3.pdf",
+   "note": "Gelb 1957, Glossary of Old Akkadian (free from ISAC, ©)",
+   "files": {
+    "Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/mad3.pdf": [
+     11025124,
+     "6d361bfb3951b73b226f163ca2efca0ec0176cc1202e8e3fc5ab884b9f43892f"
+    ]
+   }
+  },
+  {
+   "id": "Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/mad3.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/mad3.pdf",
+   "note": "pdftotext -layout",
+   "files": {
+    "Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/mad3.txt": [
+     586713,
+     "630d692bcfc7cb807a2838433915aa98b045977b98781a0c857984b305e1fc5d"
+    ]
+   }
   }
  ]
 }

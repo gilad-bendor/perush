@@ -1,0 +1,51 @@
+&P461992 = RIME 2.01.04.12 composite 
+#atf: lang akk 
+@object composite text  
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+2. da-num2 
+#tr.en: the mighty, 
+3. _lugal#_ 
+#tr.en: king 
+4. [ki-ib]-ra#-tim# 
+#tr.en: of the world quarters 
+5. [ar-ba-im] 
+#tr.en: the four, 
+$ n lines broken 
+6. sza-[ir] 1(u@c) la2 1(asz) _REC169#_ 
+#tr.en: victor in 9 battles 
+7. in _mu_ 1(asz) 
+#tr.en: in one year, 
+8. a-na 
+#tr.en: to 
+9. {d}en-lil2 <_a mu-ru_> 
+#tr.en: Enlil he dedicated it. 
+10. sza# _dub_ 
+#tr.en: The one who the inscription 
+11. su4#-a 
+#tr.en: this one 
+12. [u]-sa#-sa3#-[ku-ni] 
+#tr.en: shall remove, 
+$ rest broken
+
+#### witness P227521 (N 0202 + N 4007 + N 4930)
+&P227521 = RIME 2.01.04.12 & 50 & 1002-1003, ex. 01 
+@column 1 
+$ (RIME 2.01.04.12) 
+1. {d}na-ra-am-{d}suen 
+2. da-num2 
+3. _lugal#_ 
+4. [ki-ib]-ra#-tim# 
+5. [ar-ba-im] 
+$ rest broken 
+@column 2 
+1. sza-[ir] 1(u@c) la2 1(asz)# _REC169#_ 
+2. in _mu_ 1(asz) 
+3. a-na 
+4. {d}en-lil2 <_a mu-ru_> 
+5. sza# _dub_ 
+6. su4#-a 
+7. [u]-sa#-sa3#-[ku-ni] 
+$ rest broken 
+@column 3

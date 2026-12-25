@@ -1,0 +1,37 @@
+&P462048 = RIME 2.01.04.51 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. na-ra-am-{d}suen 
+#tr.en: Naram-Sin, 
+2. _lugal_ 
+#tr.en: king 
+3. ki-ib-ra-tim 
+#tr.en: of the world quarters 
+4. ar-ba-im 
+#tr.en: the four: 
+5. szum-sa-ni 
+#tr.en: Šumšani, 
+6. _en_-na-at 
+#tr.en: the entu-priestess 
+7. {d}utu 
+#tr.en: of the god Šamaš 
+8. in zimbir{ki} 
+#tr.en: in Sippar, 
+9. _dumu-munus_-su 
+#tr.en: (is) his daughter.
+
+#### witness P216651 (NMSDeZ — ?)
+&P216651 = RIME 2.01.04.51, ex. 01
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. na-ra-am-{d}suen 
+2. _lugal_ 
+3. ki-ib-ra-tim 
+4. ar-ba-im 
+5. szum-sa-ni 
+6. _en_-na-at 
+7. {d}utu 
+8. in zimbir#{ki} 
+9. _dumu-munus_-su

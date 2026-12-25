@@ -230,7 +230,7 @@ Machine-read (`lagash_tools.py`; a regex on the source line, a regex on the bare
 ### 11.4 Words of these texts
 | Sumerian | Hebrew | Note |
 |---|---|---|
-| *ki-sur-ra*; *e / eg₂ ki-sur-ra*; *na-ru₂-a*; *im-dub-ba* = *in-dub-ba*; *ki … sur* | `גבול`; `סוללת הגבול` (*e* alone `סוללה`); `מצבה`; `תל־הגבול`; `את הארץ תחם` | the border war; *na-ru₂-a* gated; *dub* "heap" is a verb there (`צבר`), so a mound: Nanše is `גבירת תל־הגבול` (B.320). LI 14 has `התחום`: a split for the lead |
+| *ki-sur-ra*; *e / eg₂ ki-sur-ra*; *na-ru₂-a*; *im-dub-ba* = *in-dub-ba*; *ki … sur* | `גבול`; `סוללת הגבול` (*e* alone `סוללה`); `מצבה`; `תל־הגבול`; `את הארץ תחם` | the border war; *na-ru₂-a* gated; *dub* "heap" is a verb there (`צבר`), so a mound: Nanše is `גבירת תל־הגבול` (B.320). LI 14 too since 2026-12-25 |
 | *pad*; *ḫa-lam*; *a₂-zi*; *kar*, *kar-kar*; *dib*; *bala*; *ḫuĝ*; *dam-ḫa-ra … ak* | `עקר`; `יְאַבֵּד`, `הֶאֱבִיד` (never bare `איבד`: "lost"); `אלימות`; `נמלט`, `גזל`; `עבר`; `חצה`; `שָׂכַר`; `מערכה עשה` | EN; the folder's words |
 | *ĝeš … la₂*; *eb*; *gu* as goods; *tum₃* of fields, by force | `עץ מול עץ … התגושש`; `*עיגול*` (`מתחם` is *muš₃*'s); `פשתה`; `נטל` | EN 100; U5 45; U1 75–76; EN 208 |
 | *guru₇*; *su(g₆)* "repay"; *barag*; *nam-ensi₂*; *šu … ti*; *aga₃-kar₂ sig₁₀*; *gar₃ dar-ra-a* | `כרי`; `שילם`; `דוכן`; `משרת המושל`; `בידו לקח`; `תבוסה השית`; `*הדוף*` | U3 113′ repeats EN |
@@ -258,3 +258,5 @@ Machine-read (`lagash_tools.py`; a regex on the source line, a regex on the bare
 
 ### 11.5 Reserved and gated beside §4–§5 (`lagash_tools.py`)
 Never: `ברית`, `נביא`, `מלאך`, `איפה`, `נשך` / `תרבית`, `שמיטה`, `יובל`, `חמס`, `צדק` / `צדיק`, `חסד`, `תורה`, `גאל`, the root קדש. Gated: `יתום` *nu-siki*; `אלמנה` *nu-mu-su* / *nu-ma-kuš*; `דרור` *ama-(ar-)gi₄*; `עוון` *nam-tag* / *nam-dag*; `מצבה` *na-ru₂-a*; `ישר` *si sa₂*; `היכל` *e₂-gal*; and every inherited gate (the canon's Psalm words, the myths', the Cylinders').
+
+**2026-12-25 harmonization (after Round 13):** *ĝir₃-lam* / *gi-lam* `סלסלה` (was `סל־גִּירְלַם`; as Enmerkar and En-suḫgir-ana): GS E.86–90, E.121–127, G.48–52, G.83–89; U1 88–92; HSA B43, B46. *asil(al)* `רינה` (was `צהלה`): GU A.xix.1. *šu … tag* with a dative of the person `נגע ביד למענהּ` (`נגע לה ביד` is heard "touched her hand"): NSA 44. *a₂-dam*, plural `נָווֹת` (was `נוויות`, no Hebrew word; as Enmerkar and Aratta 286): NSA 56. By sense: GS B.190–194 `הקיף (בהן)`; U1 326–330 `"נינגירסו – בעל סמכות מִנִּיפּוּר"`. *su(g₆)* "repay" `שילם`, *in-dub-ba* `תל־הגבול`, *gar₃ dar* `הדף` now hold in every Sumerian corpus. `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": GU B.xxiii.19 (`reports/round-13/harmonization-batch-S.md`).

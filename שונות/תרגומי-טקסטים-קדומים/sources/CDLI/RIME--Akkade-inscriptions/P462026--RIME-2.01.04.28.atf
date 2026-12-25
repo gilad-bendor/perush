@@ -1,0 +1,142 @@
+&P462026 = RIME 2.01.04.28 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+2. da-num2 
+#tr.en: the mighty, 
+3. _lugal_ 
+#tr.en: king 
+4. a-ga-de3{ki} 
+#tr.en: of Agade, 
+5. _ki-sangax(REC170)-x-x_ 
+#tr.en: ... 
+6. ba-dim2 
+#tr.en: builder 
+7. _e2_ {d}inanna 
+#tr.en: of the temple of Ištar 
+8. in zabala{ki} 
+#tr.en: in Zabala. 
+9. i3-nu 
+#tr.en: When 
+10. ki-ib-ra-tum 
+#tr.en: the world quarters 
+11. ar-ba-um 
+#tr.en: the four 
+12. isz-ti-ni-isz 
+#tr.en: together 
+13. i-kar-ni-su4 
+#tr.en: grew hostile to him, 
+14. isz-tu4-ma 
+#tr.en: from 
+15. a-bar-ti 
+#tr.en: beyond 
+16. ti-a-am-tim 
+#tr.en: the Sea 
+17. sa-pil2-tim 
+#tr.en: Lower 
+18. a-di3-ma 
+#tr.en: as far as 
+19. ti-a-am-tim 
+#tr.en: the Sea 
+20. a-li2-tim 
+#tr.en: Upper 
+21. ni-se11 
+#tr.en: the people 
+22. u3 
+#tr.en: and 
+23. sa-du2-e 
+#tr.en: the mountain lands, 
+24. ka3-la-su-nu-ma 
+#tr.en: all of them, 
+25. a-na 
+#tr.en: for 
+26. {d}en-lil2 
+#tr.en: Enlil 
+27. u-ra-is2 
+#tr.en: he smote, 
+28. u3 
+#tr.en: and 
+29. szar-ri2-si-in 
+#tr.en: their kings 
+30. in ka3-mi-e 
+#tr.en: in fetters 
+31. u2-sa2-ri2-ib 
+#tr.en: he brought them 
+32. mah-ri2-isz 
+#tr.en: before 
+33. {d}en-lil2 
+#tr.en: Enlil. 
+34. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+35. da-num2 
+#tr.en: the mighty, 
+36. in _nam-nir_ x-x 
+#tr.en: by the ... authority 
+37. {d}en-lil2 
+#tr.en: of Enlil, 
+38. in REC169-REC169 
+#tr.en: in battles 
+39. su4-nu-ti 
+#tr.en: those 
+40. ma-na-ma 
+#tr.en: to anyone 
+41. pa2-ni-su 
+#tr.en: mercy 
+42. u3-la 
+#tr.en: he did not 
+43. u3-ba-al 
+#tr.en: show. 
+$ rest broken
+
+#### witness P216631 (BM 098906 + BM 098917 (+) BM 098918 (+) BM 098919 (+) BM 128215 + frags.)
+&P216631 = RIME 2.01.04.28, ex. 01
+#atf: lang akk 
+@tablet 
+@obverse 
+# reconstruction 
+1. [{d}na-ra-am-{d}]suen# 
+2. da#-num2 
+3. _lugal#_ 
+4. [a]-ga#-de3{[ki]} 
+5. [_ki-sangax(REC170)-x-x_] 
+6. [ba-dim2] 
+7. [_e2_ {d}inanna] 
+8. [in zabala{ki}] 
+9. [i3]-nu# 
+10. [ki]-ib#-ra-tum 
+11. ar-ba-um 
+12. isz-ti-ni-[isz] 
+13. [i-kar-ni-su4] 
+14. [isz-tu4-ma] 
+15. [a-bar-ti] 
+16. [ti-a-am-tim] 
+17. [sa-pil2-tim] 
+18. a#-[di3-ma] 
+19. ti#-a#-am-tim 
+20. a-li2-tim 
+21. ni#-se11# 
+22. [u3] 
+23. [sa-du2-e] 
+24. [ka3-la-su-nu-ma] 
+25. [a-na] 
+26. [{d}en-lil2] 
+27. [u-ra]-is2# 
+28. u3# 
+29. szar-ri2-si-in 
+30. in ka3-mi-e 
+31. u2-sa2-ri2-ib 
+32. mah#-ri2#-isz# 
+33. [{d}en-lil2] 
+34. [{d}na-ra-am-{d}suen] 
+35. [da-num2] 
+36. [in _nam-nir_ x-x] 
+37. {[d]}en#-lil2# 
+38. in# REC169-REC169 
+39. su4#-nu#-[ti] 
+40. ma-[na-ma] 
+41. pa2-ni#-[su] 
+42. [u3-la] 
+43. [u3-ba-al] 
+$ rest broken

@@ -81,7 +81,7 @@ Each part below was written by its translator, each review by an independent rev
 | AN 65 | *irmum* | נכנע, ונהם אל פני אשמתו; | תהלים לח:ט | [equivalent] | groaning over sin |
 | AN 67 | *ištum qadmi* | מונה הוא כל אשר מקדם [נאנח עליהם]; | תהלים עז:ו | [cognate] | *qadmu* ~ קדם: reckoning from of old |
 | AN 68 | *ša ḫassū u imšû* | אשר זוכר הוא ואשר שכח … […] | תהלים יט:יג | [equivalent] | sins remembered and forgotten |
-| AN 69 | *iḫtīṭam alkātašu* | סקר את הליכותיו, ובוכה הוא [אלייך]; | איכה ג:מ | [equivalent] | searching one's ways |
+| AN 69 | *iḫtīṭam alkātašu* | חקר את הליכותיו, ובוכה הוא [אלייך]; | איכה ג:מ | [equivalent] | searching one's ways |
 | AN 71 | *ugallil-mi* | "פשעתי פשע […]! | תהלים נא:ו | [equivalent] | first-person confession, quoted by the intercessor |
 | AN 93 | *ul ēzibam kittam* | לא שגשגתי; לא עזבתי את האמת; | משלי ג:ג; איוב לא:ה | [equivalent] | the list of "I did not"; *ezēbu* ~ עזב [cognate] |
 | AN 97 | *dīnī ul arši* | את דיני לא קניתי; *אסמי* … […] | איוב כז:ב | [equivalent] | no verdict given |

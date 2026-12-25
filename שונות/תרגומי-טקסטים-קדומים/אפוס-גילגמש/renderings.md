@@ -532,3 +532,5 @@ The Part 5–6 tables bind any later copy. **The excerpt:** 25 MT.F lines revise
 **2026-12-22 harmonization (after Round 10):** *asakku* `אַסַּכּוּ` (III 90, V 162; was `אֲסַכּוּ`): XII 52; *unnīnu* `שוועה` (was `תחנונים`): V 180 (*utnennu* keeps `תחינה`, VII 81).
 
 **2026-12-23 harmonization (after Round 12):** *šarḫu* `הדור` (was `מפואר`; `פאר` is *dalālu*'s): I 51, II 41, 164, VI 20, 173, 175; *šarāḫu* Št "boast" stays `התפאר` (I 219, VI 130). Kept: *ernittu* `משאלה` (OB III; the 2026-11-15 ruling), *šamāru* of animals `שורר` (V 20, 24), *šuruppû* the weather `קרה`, *šērtu* `אשמה`, *sūqu* `רחוב` (`reports/round-12/harmonization-batch-A.md`).
+
+**2026-12-25 harmonization (after Round 13):** *ḫiāṭu* `חקר` in every corpus (was `בחן`, *barû*'s): SB I 5, 19 (with the flood references), 41, XI 324. `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": BH A7, MT.A41; HB 158 (`reports/round-13/harmonization-batch-S.md`).

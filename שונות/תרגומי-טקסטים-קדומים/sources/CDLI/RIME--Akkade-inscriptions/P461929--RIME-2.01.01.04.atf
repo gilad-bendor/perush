@@ -1,0 +1,39 @@
+&P461929 = RIME 2.01.01.04 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. a-na 
+#tr.en: To 
+2. {d}x 
+#tr.en: the god ..., 
+3. szar-ru-gi 
+#tr.en: Sargon, 
+4. _lugal_ 
+#tr.en: king 
+5. a-ga-de3{ki} 
+#tr.en: of Agade, 
+6. _sag-gesz-ra_ 
+#tr.en: conqueror 
+7. _sag_ 
+#tr.en: ... 
+8. unu{ki} 
+#tr.en: of Uruk 
+9. u3 
+#tr.en: and 
+10. uri2{ki} 
+#tr.en: Ur, 
+11. _a mu-ru_ 
+#tr.en: dedicated (this).
+
+#### witness P217324 (CBS 14936)
+&P217324 = RIME 2.01.01.04, ex. 01
+#atf: lang akk 
+@object mace head 
+@surface a 
+$ beginning broken  
+1'. _sag-gesz-ra_ 
+2'. _sag_ 
+3'. unu#{[ki]} 
+4'. u3 
+5'. uri2{[ki]} 
+6'. _a mu-ru_

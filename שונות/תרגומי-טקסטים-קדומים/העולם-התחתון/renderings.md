@@ -621,3 +621,5 @@ Fixed strings: each `project.md`. What Inana's Descent and Dumuzid's Dream alrea
 - Confirmed: *suḫ* of branches `נסח`, now Lugalbanda's too; Ĝeštin-ana `גֶּשְׁתִּין־אַנָּה`, now in every Sumerian text (the note at Inana's Descent too).
 
 **2026-12-23 harmonization (after Round 12):** *mêsu* `מעך` (was `דרס`), as the hymns: Erra I 177 (`reports/round-12/harmonization-batch-A.md`).
+
+**2026-12-25 harmonization (after Round 13):** *ḫiāṭu* `חקר` in every corpus (was `*חפש*`): Erra I 36. `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": IN 230, 257; DD 83 (`reports/round-13/harmonization-batch-S.md`).

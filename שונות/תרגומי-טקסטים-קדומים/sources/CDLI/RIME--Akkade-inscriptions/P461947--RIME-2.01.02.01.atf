@@ -1,0 +1,173 @@
+&P461947 = RIME 2.01.02.01 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. ri2-mu-us2 
+#tr.en: Rimuš, 
+2. _lugal_ 
+#tr.en: king 
+3. _kisz_ 
+#tr.en: of the world, 
+4. in _REC169_ 
+#tr.en: in battle 
+5. adab{ki} 
+#tr.en: over Adab 
+6. u3 
+#tr.en: and 
+7. zabala3{ki} 
+#tr.en: Zabalam 
+8. isz11-ar 
+#tr.en: was victorious, 
+9. u3 
+#tr.en: and 
+10. 2(|GESZ'UxKASKAL|)# 1(szar2)# 2(gesz2)# la2 2(asz) _gurusz gurusz_ 
+#tr.en: 15,718 men   
+11. u-sa-am-qi2-it 
+#tr.en: he struck down, 
+12. 2(|GESZ'UxKASKAL|)# 4(gesz'u) 3(gesz2) la2 4(asz)#? szagax(|LU2xESZ2|) 
+#tr.en: and 14,576 captives  
+13. _szu-du8-a_ 
+#tr.en: he took. 
+14. u3 
+#tr.en: Further, 
+15. mes-ki-gal-la 
+#tr.en: Meskigala, 
+16. _ensi2_ 
+#tr.en: governor 
+17. adab{ki} 
+#tr.en: of Adab, 
+18. _szu-du8-a_ 
+#tr.en: he captured, 
+19. u3 
+#tr.en: and 
+20. lugal-gal-zu 
+#tr.en: Lugalgalzu, 
+21. _ensi2_ 
+#tr.en: governor 
+22. zabala3{ki} 
+#tr.en: of Zabalam, 
+23. _szu-du8-a_ 
+#tr.en: he captured. 
+24. _iri{ki}_-su-ni 
+#tr.en: Their cities 
+25. _sag-gesz-[ra]_ 
+#tr.en: he conquered, 
+26. [u3]
+#tr.en: and
+27. [_bad3_-su-nu] 
+#tr.en: their walls 
+28. [_i3-gul-gul_] 
+#tr.en: he destroyed. 
+29. [u3] 
+#tr.en: Further,   
+30. [in _iri{ki}_-su-ni] 
+#tr.en: from their two cities  
+31. [n(disz) _gurusz gurusz_] 
+#tr.en: n men 
+32. u-su-s,i2-am-ma 
+#tr.en: he expelled, and 
+33. a-na 
+#tr.en: to 
+34. ka-ra-si2-im 
+#tr.en: annihilation 
+35. is2-kun3 
+#tr.en: he consigned them. 
+36. sza _dub_ 
+#tr.en: The one who inscription 
+37. su4-a  
+#tr.en: this  
+38. u-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+39. {d}en-lil2 
+#tr.en: may Enlil 
+40. u3 
+#tr.en: and 
+41. {[d]}utu 
+#tr.en: Šamaš 
+42. [_suhusz_-su] 
+#tr.en: his foundation 
+43. [li-su2-ha] 
+#tr.en: tear out 
+44. u3 
+#tr.en: and 
+45. _sze-numun_-su 
+#tr.en: his seed 
+46. li-il-qu3-ta2 
+#tr.en: pluck up. 
+$ (Colophon) 
+47. _musz3 ki-gal ki-[ta]_ 
+#tr.en: The flat surface(?) (of) the socle, below, 
+48. _egir-ra-ni-sze3_ 
+#tr.en: to his rear.
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 6 
+$ (RIME 2.01.02.01) 
+31. ri2#-mu#-us2 
+32. _lugal#_ 
+33. _[kisz]_ 
+34. [in _REC169_] 
+35. [adab{ki}] 
+36. [u3] 
+37. [zabala3{ki}] 
+38. isz11-[ar] 
+39. [u3] 
+40. 2(gesz'u@v)# 1(szar2)# 2(gesz2)# la2 2(asz) _gurusz gurusz_ 
+41. u-sa-am-qi2-it 
+42. 2(gesz'u@v)# 4(gesz'u) 3(gesz2) la2 4(asz)#? szagax(|LU2xESZ2|) 
+43. _szu-du8-a_ 
+44. u3 
+45. mes-ki-gal-la 
+46. _ensi2_ 
+47. adab{ki} 
+48. _szu-du8-a_ 
+49. u3 
+50. lugal-gal-zu 
+51. _ensi2_ 
+52. zabala3{ki} 
+53. _szu-du8-a_ 
+54. _iri{ki}_-su-ni 
+55. _sag#-gesz#-[ra]_ 
+#tr.en: he conquered, 
+$ rest broken 
+@column 7 
+1. [...] 
+2. [n(disz) _gurusz gurusz_] 
+3. u-su#-s,i2#-am#-ma 
+4. a-na 
+5. ka-ra-si2-im 
+6. is2-kun3 
+7. sza _dub#_ 
+8. su4-a  
+9. u-sa-sa3-ku-ni 
+10. {d}en-lil2 
+11. u3 
+12. {[d]}utu 
+13. [_suhusz_-su] 
+14. [li-su2-ha] 
+15. u3 
+16. _sze-numun#_-su 
+17. li#-il-qu3#-ta2# 
+$ (Colophon) 
+18. _musz3 ki-gal ki-[ta]_ 
+19. _egir-ra-ni#-sze3#_
+
+#### witness P227510 (Ist Ni 03200)
+&P227510 = RIME 2.01.01.01, ex. 02 & RIME 2.01.01.02, ex. 02 & RIME 2.01.01.03, ex. 02 & RIME 2.01.01.09, ex. 02 & RIME 2.01.01.11 & RIME 2.01.01.12 ex. 02 & RIME 2.01.01.13 ex. 02 & RIME 2.01.01.14 ex. 02 & RIME 2.01.01.15, ex. 02 & RIME 2.01.02.01, ex. 02 & RIME 2.01.02.02, ex. 02 & RIME 2.01.02.03, ex. 02 & RIME 2.01.02.04, ex. 02 & RIME 2.01.02.05, ex. 02 & RIME 2.01.02.06, ex. 02 & RIME 2.01.02.07, ex. 02 & RIME 2.01.02.09, ex. 02 & RIME 2.01.03.01, ex. 07 & RIME 2.01.03.02, ex. 02 & RIME 2.01.03.03, ex. 03 
+@column 6 
+$ (RIME 2.01.02.01) 
+43. ri2-mu-us2 _lugal kisz_ 
+44. [in] _REC169_ adab{ki} 
+45. u3 zabala3#{ki} isz11-ar 
+46. [u3] 
+47. n la2 2(asz) _gurusz-gurusz_ 
+# RIME: 15,718, photo unclear 
+48. u-sa-am-qi2-it 
+49. n la2 4(asz) _szagax(|LU2xESZ2|)_ 
+# RIME: 14,576 
+50. _szu-du8-a_ 
+51. u3 mes-ki-gal-la 
+52. _ensi2_ adab{[ki]} 
+$ rest broken 
+@column 7

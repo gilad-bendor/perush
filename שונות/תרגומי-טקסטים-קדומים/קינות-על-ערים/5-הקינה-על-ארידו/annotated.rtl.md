@@ -69,7 +69,7 @@
 
 ### A15
 `ama e₂-maḫ-a kug {d}dam-gal-nun-na iri-ni ba-ra-e₃`
-> האם של אֵמַח, דַּמְגַּלְנוּנָּה הטהורה – מעירה יצאה.
+> הָאֵם של אֵמַח, דַּמְגַּלְנוּנָּה הטהורה – מעירה יצאה.
 - **פירוק:** `ama e₂-maḫ-a` – "mother", E-maḫ "exalted house" ("האם של אֵמַח"); `kug {d}dam-gal-nun-na` – "Great wife of the prince", אשת אנקי ("דַּמְגַּלְנוּנָּה הטהורה"); `iri-ni ba-ra-e₃` ("מעירה יצאה")
 
 ### A16

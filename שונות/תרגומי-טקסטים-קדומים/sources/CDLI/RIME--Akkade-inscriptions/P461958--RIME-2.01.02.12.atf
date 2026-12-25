@@ -1,0 +1,36 @@
+&P461958 = RIME 2.01.02.12 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. a-na 
+#tr.en: To 
+2. {d}en-lil2 
+#tr.en: Enlil, 
+3. ri2-mu-usz 
+#tr.en: Rimuš, 
+4. _lugal_ 
+#tr.en: king 
+5. _kisz_ 
+#tr.en: of the world, 
+6. i3-nu 
+#tr.en: when 
+7. elam{ki} 
+#tr.en: Elam 
+8. u3 
+#tr.en: and 
+9. pa2-ra-ah-szum2{ki} 
+#tr.en: Paraḫšum 
+10. _sag-gesz-ra_-ni 
+#tr.en: he conquered, 
+11. _a mu-ru_ 
+#tr.en: he dedicated (this).
+
+#### witness P216486 (CBS 08842bis + CBS 09321)
+&P216486 = RIME 2.01.02.12, ex. 01
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. [pa2-ra-ah]-szum2#{ki#} 
+2'. _sag-gesz-ra_-ni 
+3'. _a mu-ru_

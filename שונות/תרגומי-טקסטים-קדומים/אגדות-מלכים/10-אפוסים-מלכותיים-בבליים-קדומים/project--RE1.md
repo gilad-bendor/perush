@@ -17,7 +17,7 @@
 | ZL.i26 | *illak Annunītum ina imittišu* | `הולכת אֲנוּנִיתוּ – לימינו` | `אֲדֹנָי עַל-יְמִינְךָ; מָחַץ בְּיוֹם-אַפּוֹ מְלָכִים` (תהלים קי:ה) | [equivalent] | the deity at the king's right in battle (also iii37–38) |
 | ZL.i29 | *itbuk imassu ammātātim* | `יצק את חמתו על הארצות` | `שְׁפֹךְ חֲמָתְךָ אֶל הַגּוֹיִם` (תהלים עט:ו) | [cognate] | *imtu* "venom" = `חֵמָה` (also venom: Deut 32:24) |
 | ZL.i35 | *sikkūrū edlū daltu* | `אשר בריחיה [נעולים] – דלת נסרי אבן` | `דַּלְתוֹת נְחוּשָׁה אֲשַׁבֵּר וּבְרִיחֵי בַרְזֶל אֲגַדֵּעַ` (ישעיהו מה:ב) | [equivalent] | the conqueror opens bolted doors |
-| ZL.ii22–23 | *šassūrum ibnikunūti / ummum kīma kunūti uldanni* | `"רֶחֶם – בנה אתכם, / האם – כמוכם – ילדה אותי!` | `הֲלֹא-בַבֶּטֶן עֹשֵׂנִי עָשָׂהוּ; וַיְכֻנֶנּוּ בָּרֶחֶם אֶחָד` (איוב לא:טו) | [equivalent] | the king one-born with his soldiers |
+| ZL.ii22–23 | *šassūrum ibnikunūti / ummum kīma kunūti uldanni* | `"רֶחֶם – בנה אתכם, / הָאֵם – כמוכם – ילדה אותי!` | `הֲלֹא-בַבֶּטֶן עֹשֵׂנִי עָשָׂהוּ; וַיְכֻנֶנּוּ בָּרֶחֶם אֶחָד` (איוב לא:טו) | [equivalent] | the king one-born with his soldiers |
 | ZL.ii34 | *mārū nāqidī* | `בני הנוקדים` | `דִּבְרֵי עָמוֹס אֲשֶׁר הָיָה בַנֹּקְדִים מִתְּקוֹעַ` (עמוס א:א) | [cognate] | *nāqidu* = `נוֹקֵד` |
 | ZL.ii36 | *ina milkikunu anāku lūpuš* | `כעצתכם – אני אעשה!` | `וַיִּוָּעַץ דָּוִיד עִם שָׂרֵי הָאֲלָפִים וְהַמֵּאוֹת לְכָל נָגִיד` (דברי הימים א יג:א) | [equivalent] | the king takes counsel with the tribal heads |
 | ZL.ii43 | *saphat Šubartum kī immerī rītim* | `פזורה סוּבַּרְתּוּ ככבשי מרעה` | `רָאִיתִי אֶת כָּל יִשְׂרָאֵל נְפֹצִים אֶל הֶהָרִים כַּצֹּאן אֲשֶׁר אֵין לָהֶם רֹעֶה` (מלכים א כב:יז) | [equivalent] | scattered sheep: disaster there, easy prey here |

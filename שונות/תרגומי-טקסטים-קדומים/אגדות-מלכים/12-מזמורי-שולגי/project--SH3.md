@@ -54,7 +54,7 @@
 | SHX 124 | saĝ-za an-dul₃-eš₂ ḫe₂-em-ak | על ראשך סכך יעשה | תהלים קכא:ה | [equivalent] | The deity as shade over the protégé's head. |
 | SHX 136 | e₂-bi du₆-du₆-ra₂ mi-ni-ĝar-ĝar | את בתיה לתילים שַׂמְתָּ ושַׂמְתָּ | דברים יג:יז | [equivalent] | The cursed land reduced to tells. |
 | SHX 143–145 | di kalam-ma … a₂-tuku sig₉-ga | דין הארץ … בעל־הזרוע את החלש | תהלים עב:ד | [equivalent] | The king who judges and shields the weak from the strong; `דין`, not `משפט`. |
-| SHX 146–147 | ama dumu-ni-ir … dumu a-a-ni-ir niĝ₂-gen₆-na | האם – לבנה … הבן – לאביו – נכונה משיב | מלאכי ג:כד | [equivalent] | Peace between parents and children as the sign of a righted world. |
+| SHX 146–147 | ama dumu-ni-ir … dumu a-a-ni-ir niĝ₂-gen₆-na | הָאֵם – לבנה … הבן – לאביו – נכונה משיב | מלאכי ג:כד | [equivalent] | Peace between parents and children as the sign of a righted world. |
 
 ## Key findings
 **The ancient mind.**

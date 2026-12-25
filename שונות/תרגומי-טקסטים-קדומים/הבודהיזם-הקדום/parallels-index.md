@@ -5,7 +5,7 @@ India and Israel had no contact in these texts: every row is a **shared motif**,
 ## Key findings
 ### The ancient mind
 1. **A deed ripens; nobody judges it** (1–2, 66–71, 119–120, 127, 165, 240). It follows like a wheel, waits like an ember under ash, has not curdled yet, eats its maker like rust. No judge stands between the deed and its fruit; what is good waits for a man too, like relatives for a traveller (219–220).
-2. **The heart is an animal** (33–37, 326). It flaps like a fish on land, alights where it likes, lies in a cave; it is guarded, straightened, tamed like an elephant. Who conquers himself is a greater victor than one who beats a million in battle (103).
+2. **The heart is an animal** (33–37, 326). It flaps like a fish on land, alights where it likes, lies in a cave; it is guarded, made straight as a fletcher does his shaft (33), and tamed like an elephant. Who conquers himself is a greater victor than one who beats a million in battle (103).
 3. **The best words are negations.** Heedfulness is "non-neglect", peace is "non-enmity" (5), the free man is the one "who has nothing" (200, 421). "All things are not self" stands in the frame of "all composed things are not lasting" (277–279), with the wider word.
 4. **Thirst is the one great image of wanting** (334–359): a creeper, a stream, a trap. When the builder of the house is found and dismissed (153–154), the heart has come to the end of thirsts.
 5. **Titles are taken from birth and dress and given to conduct** (256–270, 383–423): who is an elder, a monk, a silent one, a brahmin. The definitions often play on the sound of the name.

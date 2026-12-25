@@ -1,0 +1,46 @@
+&P462047 = RIME 2.01.04.50 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. [{d}na-ra]-am#-{[d]}suen#
+#tr.en: Naram-Sin
+2. da-num2
+#tr.en: the mighty,
+3. _lugal_
+#tr.en: king
+4. a-ka3#-de#{[ki]}
+#tr.en: of Agade,
+$ n lines broken
+5'. tam2-si4#-[il]-su#
+#tr.en: an image of himself
+6'. ib-ni-ma
+#tr.en: he created, and
+7'. a-na
+#tr.en: to
+8'. {d}en-lil2
+#tr.en: Enlil
+9'. [a-bi2]-su#
+#tr.en: his father
+10'. [_a mu-ru_]
+#tr.en: he dedicated it.
+$ rest broken
+
+#### witness P227521 (N 0202 + N 4007 + N 4930)
+&P227521 = RIME 2.01.04.12 & 50 & 1002-1003, ex. 01 
+@column 3 
+$ (RIME 2.01.04.50) 
+1. [{d}na-ra]-am#-{[d]}suen# 
+2. da-num2 
+3. _lugal_ 
+4. a-ka3#-de#{[ki]} 
+$ rest broken 
+@column 4 
+1. tam2-si4#-[il]-su# 
+2. ib-ni-ma 
+3. a-na 
+4. {d}en-lil2 
+5. [a-bi2]-su# 
+6. [_a mu-ru_] 
+$ rest broken 
+@reverse 
+@column 1

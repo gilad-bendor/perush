@@ -41,7 +41,7 @@ SECTIONS = [("Genesis", ['בראשית']), ("Exodus", ['שמות']), ("Leviticus
 ALIAS = {'תהילים': 'תהלים', 'קוהלת': 'קהלת', 'יהושוע': 'יהושע', 'דנייאל': 'דניאל'}
 BOOKRX = '|'.join(b.replace(' ', '[ \\-]') for b in sorted(BOOKS + list(ALIAS), key=len, reverse=True))
 refre = re.compile(r'(%s)[\s\-]+([א-ת]{1,3}):([א-ת]{1,3})' % BOOKRX)
-TAG = re.compile(r'\[(cognate|equivalent|divergence|absent)\]')
+TAG = re.compile(r'\[((?:cognate|equivalent|divergence|absent|motif)[^\]]*)\]')   # with what a tag adds: `cognate?`, `cognate: loanword`
 PAIR = re.compile(r'`([^`]*[֑-ׇ][^`]*)`\s*\(((?:%s)[\s\-]+[א-ת]{1,3}:[א-ת]{1,3}[^)]*)\)' % BOOKRX)
 NIQ = re.compile('[֑-ֽֿ-ׇ]')
 
@@ -141,7 +141,7 @@ def write_project(tables):
             out += ['', f'### Parallels index ({key})', '| Line | Source | Hebrew rendering | Bible | Tag | Comment |',
                     '|---|---|---|---|---|---|']
             for lab, src, heb, bible, tag, com in rows:
-                out.append(f'| {lab} | {cell(src)} | {cell(heb)} | {cell(bible) or "—"} | {tag} | {cell(com)} |')
+                out.append(f'| {lab} | {cell(src)} | {cell(heb)} | {cell(bible) or "—"} | {cell(tag)} | {cell(com)} |')
         open(p, 'w', encoding='utf-8').write(head + '\n\n' + '\n'.join(out) + '\n')
 
 
@@ -177,7 +177,7 @@ def main():
                        f'|---|---|---|---|---|---|---|')
         for (ref, ko, i, label, src, heb, bible, tag, com) in sorted(groups[sk], key=lambda x: (x[1], x[2])):
             verse = f'{ref[0]} {ref[3]}:{ref[4]}' if ref[0] != '—' else '—'
-            out.append(f'| {verse} | {label} | {cell(src)} | {cell(heb)} | {cell(bible) or "—"} | {tag} | {cell(com)} |')
+            out.append(f'| {verse} | {label} | {cell(src)} | {cell(heb)} | {cell(bible) or "—"} | {cell(tag)} | {cell(com)} |')
             n += 1
     head = open(OUT, encoding='utf-8').read().split('\n## The table\n')[0] + '\n' if os.path.exists(OUT) else \
         '# Parallels index: the Vedic and Avestan corpus\n\n'

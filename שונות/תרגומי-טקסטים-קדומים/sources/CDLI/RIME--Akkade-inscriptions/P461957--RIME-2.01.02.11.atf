@@ -1,0 +1,562 @@
+&P461957 = RIME 2.01.02.11 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. a-na 
+#tr.en: To 
+2. {d}en-lil2 
+#tr.en: Enlil, 
+3. ri2-mu-usz 
+#tr.en: Rimuš, 
+4. _lugal_ 
+#tr.en: king 
+5. _kisz_ 
+#tr.en: of the world, 
+6. i3-nu 
+#tr.en: when 
+7. elam{ki} 
+#tr.en: Elam 
+8. u3 
+#tr.en: and 
+9. pa2-ra-ah-szum2{ki} 
+#tr.en: Paraḫšum 
+10. _sag-gesz-ra_-ni 
+#tr.en: he conquered, 
+11. in _nam-ra-ak_ 
+#tr.en: from the booty 
+12. elam{ki} 
+#tr.en: of Elam 
+13. _a mu-ru_ 
+#tr.en: he dedicated (this).
+
+#### witness P216440 (CBS 08842 + CBS 08891 + CBS 08892a + CBS 08892b)
+&P216440 = RIME 2.01.02.11, ex. 03 = ex. 29
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a-[na] 
+2. [{d}en-lil2] 
+3. [ri2-mu-usz] 
+4. _lugal#_ 
+5. _kisz_ 
+6. i3-[nu] 
+7. elam{[ki]} 
+8. u3# 
+9. pa2-ra-ah-szum2{[ki]} 
+10. _sag-gesz-ra_-ni 
+11. in _nam-ra#-ak#_ 
+12. elam{ki#} 
+13. [_a mu-ru_]
+
+#### witness P216441 (CBS 08843 + CBS 08890)
+&P216441 = RIME 2.01.02.11, ex. 04 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a-na# 
+2. {d}en-lil2# 
+3. ri2-mu#-[usz] 
+4. _lugal#_ 
+5. _kisz#_ 
+6. i3-[nu] 
+7. elam#[{ki}] 
+$ rest broken
+
+#### witness P216442 (CBS 08844a)
+&P216442 = RIME 2.01.02.11, ex. 05 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken  
+1'. [in _nam]-ra#-ak#_ 
+2'. elam#{ki#} 
+3'. [_a] mu#-[ru_]
+
+#### witness P216443 (CBS 08846a)
+&P216443 = RIME 2.01.02.11, ex. 06 
+#version: 0.2 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. elam#[{ki}]  
+2'. _a# [mu-ru_] 
+$ rest broken
+
+#### witness P216451 (CBS 08856a + CBS 08867a)
+&P216451 = RIME 2.01.02.11, ex. 14
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [a]-na 
+2. [{d}]en#-lil2 
+3. [ri2]-mu#-usz 
+4. _lugal#_ 
+5. _kisz#_ 
+6. [i3-nu] 
+7. [elam]{ki} 
+8. u3# 
+9. [pa2-ra-ah]-szum2#{ki} 
+10. [_sag-gesz]-ra#_-ni 
+11. [in] _nam#-ra-ak#_ 
+$ rest broken
+
+#### witness P216458 (CBS 08863a)
+&P216458 = RIME 2.01.02.11, ex. 21
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. [_sag-gesz-ra_]-ni 
+2'. [in _nam]-ra-ak#_ 
+3'. [elam]{ki@} 
+4'. [...]
+
+#### witness P216461 (CBS 08866)
+&P216461 = RIME 2.01.02.11, ex. 24
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a-na 
+2. {d}en-lil2 
+3. ri2-mu-usz 
+4. _lugal#_ 
+5. _kisz#_ 
+$ rest broken 
+@reverse 
+$ broken
+
+#### witness P216462 (CBS 08868a)
+&P216462 = RIME 2.01.02.11, ex. 25
+#atf: lang akk 
+@object vase 
+@surface a 
+$ (uncertain)
+$ beginning broken 
+1'. elam#?[{ki}] 
+2'. u3#? 
+$ rest broken
+
+#### witness P216464 (CBS 08871)
+&P216464 = RIME 2.01.02.11, ex. 27
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. [...] 
+2'. _a mu#-[ru_]
+
+#### witness P216470 (CBS 09288)
+&P216470 = RIME 2.01.02.11, ex. 33
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [a]-na# 
+2. [{d}en]-lil2# 
+3. [ri2-mu]-usz# 
+$ rest broken
+
+#### witness P216471 (CBS 09993)
+&P216471 = RIME 2.01.02.11, ex. 34
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. _sag#-[gesz-ra_-ni] 
+2'. in# [_nam-ra-ak_] 
+3'. elam#[{ki}] 
+4'. _a# mu#-[ru_]
+
+#### witness P216472 (CBS 09996)
+&P216472 = RIME 2.01.02.11, ex. 35
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. u3# 
+2'. pa2-ra-ah-szum2{ki} 
+3'. _sag#-[gesz-ra_-ni] 
+$ rest broken
+
+#### witness P216473 (CBS 10112 + CBS 10113)
+&P216473 = RIME 2.01.02.11, ex. 36
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [a]-na# 
+2. [{d}en]-lil2# 
+$ rest broken
+
+#### witness P216474 (CBS 10114)
+&P216474 = RIME 2.01.02.11, ex. 37
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. pa2-ra-ah#-[szum2{ki}] 
+2'. _sag-gesz#-[ra_-ni] 
+3'. in _nam#-[ra-ak_] 
+4'. [...] 
+5'. [...]
+
+#### witness P216475 (CBS 10121)
+&P216475 = RIME 2.01.02.11, ex. 38
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. elam#{ki#} 
+2'. u3# 
+3'. [pa2-ra-ah-szum2]{ki#} 
+$ rest broken
+
+#### witness P216477 (CBS 10135)
+&P216477 = RIME 2.01.02.11, ex. 40
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a#-[na] 
+2. {d#}[en-lil2] 
+$ rest broken
+
+#### witness P216479 (CBS 13149)
+&P216479 = RIME 2.01.02.11, ex. 42
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a#-[na] 
+2. {d}en#-[lil2] 
+3. ri2#-mu#-[usz] 
+4. [...] 
+$ rest broken
+
+#### witness P216480 (CBS 14548)
+&P216480 = RIME 2.01.02.11, ex. 43
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a-na 
+2. {d}en-lil2 
+3. ri2-mu-usz 
+4. _lugal_ 
+5. _kisz_ 
+6. i3-nu 
+7. elam{ki} 
+8. u3 
+9. pa2-ra-ah-szum2{ki} 
+10. _sag-gesz-ra_-ni 
+11. in _nam-ra-ak_ 
+12. elam#{ki} 
+13. [_a mu]-ru#_
+
+#### witness P216481 (Ist EŞEM 01261 (cast: CBS 09793 ?))
+&P216481 = RIME 2.01.02.11, ex. 44 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a-na 
+2. {d}en-lil2 
+3. ri2-mu-usz 
+4. _lugal_ 
+5. _kisz_
+6. i3-nu 
+7. elam{ki}
+8. u3# 
+$ rest broken
+
+#### witness P216482 (HS 1957)
+&P216482 = RIME 2.01.02.11, ex. 45
+#atf: lang akk 
+# reconstruction 
+@object vase 
+@surface a 
+1. a-na 
+2. {d}en-lil2 
+3. ri2-mu-usz 
+4. _lugal_ 
+5. _kisz_ 
+6. i3-nu 
+7. elam{ki} 
+8. u3 
+9. pa2-ra-ah-szum2{ki} 
+10. _sag-gesz-ra_-ni 
+11. in _nam-ra-ak_ 
+12. elam{ki} 
+13. _a mu-ru_ 
+@reverse 
+$ blank space
+
+#### witness P216483 (UM 55-21-072)
+&P216483 = RIME 2.01.02.11, ex. 46
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a-na# 
+2. {d}en-lil2# 
+3. ri2-mu-usz# 
+4. _lugal_ 
+5. _kisz_ 
+6. i3-nu# 
+$ rest broken 
+@reverse 
+$ broken
+
+#### witness P216484 (IM 070319)
+&P216484 = RIME 2.01.02.11, ex. 47
+#atf: lang akk 
+# reconstruction 
+@object vase 
+@surface a 
+1. a-na 
+2. {d}en-lil2 
+3. ri2-mu-usz 
+4. _lugal_ 
+5. _kisz_ 
+6. i3-nu 
+7. elam{ki} 
+8. u3 
+9. pa2-ra-ah-szum2{ki} 
+10. _sag-gesz-ra_-ni 
+11. in _nam-ra-ak_ 
+12. elam{ki} 
+13. _a mu-ru_ 
+@reverse 
+$ blank space
+
+#### witness P216485 (OIM A32678)
+&P216485 = RIME 2.01.02.11, ex. 48
+#atf: lang akk 
+# reconstruction 
+@object vase 
+@surface a 
+1. a-na 
+2. {d}en-lil2 
+3. ri2-mu-usz 
+4. _lugal_ 
+5. _kisz_ 
+6. i3-nu 
+7. elam{ki} 
+8. u3 
+9. pa2-ra-ah-szum2{ki} 
+10. _sag-gesz-ra_-ni 
+11. in _nam-ra-ak_ 
+12. elam{ki} 
+13. _a mu-ru_
+
+#### witness P263660 (CBS 08845a)
+&P263660 = RIME 2.01.02.11, ex. add49 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. [pa2-ra-ah]-szum2#{ki#} 
+2'. [_sag-gesz-ra_]-ni# 
+$ rest broken
+
+#### witness P263667 (CBS 08852a)
+&P263667 = RIME 2.01.02.11, ex. 07 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. i3-nu 
+2'. elam{ki} 
+3'. u3 
+4'. pa2-ra-ah-szum2{ki} 
+5'. _sag-gesz-ra_-ni 
+6'. in _nam-ra-ak_ 
+7'. elam{ki} 
+8'. _a# mu-ru_
+
+#### witness P263668 (CBS 08853a)
+&P263668 = RIME 2.01.02.11, ex. 11 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. in _nam#-[ra]-ak_ 
+2'. elam{ki} 
+3'. _a mu-ru_
+
+#### witness P263669 (CBS 08854a)
+&P263669 = RIME 2.01.02.11, ex. 12 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. [pa2-ra-ah]-szum2{ki}
+2'. _[sag-gesz]-ra#_-ni
+3'. [in] _nam#-ra-ak_ 
+4'. [elam]{ki} 
+5'. _[a] mu#-ru_
+
+#### witness P263670 (CBS 08855a)
+&P263670 = RIME 2.01.02.11, ex. 13 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. elam#{ki} 
+2'. [_a] mu#-ru_
+
+#### witness P263673 (CBS 08857a)
+&P263673 = RIME 2.01.02.11, ex. 15 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. _sag#-[gesz-ra_-ni] 
+2'. in _nam#-[ra-ak_] 
+3'. elam[{ki}] 
+4'. _a mu-[ru_]
+
+#### witness P263674 (CBS 08858a)
+&P263674 = RIME 2.01.02.11, ex. 16 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. u3# 
+2'. pa2-ra-ah-szum2#[{ki}] 
+3'. _sag-gesz-ra_-[ni] 
+4'. in _nam#-[ra-ak_] 
+5'. elam#[{ki}] 
+6'. _a mu#-[ru_]
+
+#### witness P263675 (CBS 08859a)
+&P263675 = RIME 2.01.02.11, ex. 17 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. i3#-[nu] 
+2'. elam{ki} 
+3'. u3 
+4'. pa2-ra-ah-szum2{ki} 
+$ rest broken
+
+#### witness P263676 (CBS 08860a)
+&P263676 = RIME 2.01.02.11, ex. 18 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+5. _kisz#_ 
+6. i3-nu 
+7. elam{ki} 
+8. u3# 
+$ rest broken
+
+#### witness P263677 (CBS 08861a)
+&P263677 = RIME 2.01.02.11, ex. 19 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. elam#[{ki}] 
+2'. _a [mu-ru_]
+
+#### witness P263678 (CBS 08862a)
+&P263678 = RIME 2.01.02.11, ex. 20 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+9. pa2-[ra-ah-szum2{ki}] 
+10. _sag-[gesz-ra_-ni] 
+11. in# [_nam-ra-ak_] 
+$ rest broken
+
+#### witness P263679 (CBS 08864a)
+&P263679 = RIME 2.01.02.11, ex. 22 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. _lugal#_ 
+2'. _kisz#_ 
+3'. i3-[nu] 
+4'. [...]
+
+#### witness P263680 (CBS 08865a)
+&P263680 = RIME 2.01.02.11, ex. 23 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [a]-na 
+2. {d}en-lil2 
+3. ri2-mu-usz 
+4. _lugal_ 
+5. _kisz#_ 
+$ rest broken
+
+#### witness P263681 (CBS 08866a)
+&P263681 = RIME 2.01.02.11, ex. 24 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a-na 
+2. {d}en-lil2 
+3. ri2-mu-usz 
+4. _lugal#_ 
+5. _kisz#_ 
+$ rest broken
+
+#### witness P263684 (CBS 08869a)
+&P263684 = RIME 2.01.02.11, ex. 26 
+#atf: lang akk 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. _a mu#-[ru_]
+
+#### witness P263706 (CBS 08889a)
+&P263706 = RIME 2.01.02.11, ex. 28 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a-na 
+2. {d}en-lil2 
+3. ri2#-mu-usz# 
+4. _lugal#_ 
+$ rest broken
+
+#### witness P263711 (CBS 08894a)
+&P263711 = RIME 2.01.02.11, ex. 30
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a-na 
+2. [...] 
+$ rest broken
+
+#### witness P263712 (CBS 08895a)
+&P263712 = RIME 2.01.02.11, ex. 31 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a#-[na] 
+$ rest broken
+
+#### witness P461621 (CBS 08893a)
+&P461621 = RIME 2.01.02.11, ex. add51 
+#atf: lang akk 
+@object vase 
+@surface a 
+1. a#-[na] 
+2. {d}en#-[lil2] 
+3. ri2-mu#-[usz] 
+4. _lugal#_ 
+5. _kisz#_ 
+$ rest broken
+
+#### witness P499226 ()
+&P499226 = RIME 2.01.02.11, ex. 08 (added)
+#atf: lang akk 
+# reconstruction 
+@object vase 
+@surface a 
+$ beginning broken 
+1'. [pa2-ra]-ah#-szum2{ki#} 
+2'. [_sag-gesz]-ra_-[ni] 
+$ rest broken
