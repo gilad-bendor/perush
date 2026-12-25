@@ -5,7 +5,7 @@ Never run git or `build`; never edit a tool, `renderings.md`, or a text that is 
 
 ## Pass 0: the blind reading (before you open any annotated file, project.md, intro or English)
 From `<DATA>/KEY--source.txt` alone write your own reading of **every** entry to `<DATA>/KEY--blind.txt`: `label | a literal rendering, case by case | who acts, on whom; tense, mood, person; anything doubtful`. Save it section by section. (A string that repeats word for word may be written once and pointed to.) Only then open our Hebrew and compare line by line: each difference is our mistake, yours, or an open point.
-Only after the comparison open `<DATA>/KEY--points.txt`, if there is one: points the coordinator wants weighed. **Say in the report whether the order was kept, and for which entries.**
+Only after the comparison open `reports/round-13/run-1--points-….txt` of your texts: points the coordinator wants weighed. **Say in the report whether the order was kept, and for which entries.**
 
 ## Pass 1: fidelity
 Every case line with its lemmas and morphology against its segment: every content word there, nothing added outside `( )`; person, number, tense, mood, negation; who acts and on whom; genitive or apposition; numerals and measures; the brackets by the rule with its examples; the segment under its own case; the **פירוק**'s Hebrew equal to the line's.

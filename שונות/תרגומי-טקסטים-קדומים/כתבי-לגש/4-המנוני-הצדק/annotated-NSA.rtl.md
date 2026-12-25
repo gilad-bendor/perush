@@ -311,8 +311,8 @@
 
 ### 55
 `niĝ₂ asil₃-la₂ lagaš{ki}-ta u₃-um-de₆`
-> כאשר דבר הצהלה מן לגש הובא,
-- **פירוק:** `niĝ₂ asil₃-la₂` – asilala "joy" ("דבר הצהלה").
+> כאשר דבר הרינה מן לגש הובא,
+- **פירוק:** `niĝ₂ asil₃-la₂` – asilala "joy" ("דבר הרינה").
 
 ### 56
 `kurun a₂-dam-ta u₃-um-de₆`

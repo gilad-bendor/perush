@@ -1,10 +1,13 @@
 # The hymns of justice (NSA, HSA)
 
 ## Scope
-Two Sumerian hymns of Lagaš: Nanše A and Ḫendursaĝa A. HSA: not begun.
+Two Sumerian hymns of Lagaš: Nanše A and Ḫendursaĝa A.
 
 ### NSA
 Nanše A (ETCSL 4.14.1; 256 lines, 251 translated): `annotated-NSA.rtl.md`. Base ETCSL; ORACC (Q000690) for the morphology. Lines 238–242 are left out by the damage rule.
+
+### HSA
+Ḫendursaĝa A (ETCSL 4.06.1; 200 entries, all translated): `annotated-HSA.rtl.md`. Three segments, each numbered for itself: A4–54, 74–105; B1–46; C1–70 (with 30a). Lost: A1–3, eleven lines within A55–73, about 51 after A105, an unknown number after B46. A55–73 are left out by the damage rule.
 
 ## Decisions
 
@@ -47,7 +50,37 @@ The strings that recur, fixed before the first line:
 7. **139, 223** *in dub-ba* = *in-dub-ba* `תל־הגבול`, the word of EN and of Statue B 320, where Nanše is its lady.
 
 ### HSA
-Not begun.
+The strings that recur, fixed before the first line:
+
+| Lines | Sumerian | Hebrew |
+|---|---|---|
+| A7, 14, 41, 90 | *{d}ḫendur-saĝ-ĝa₂ me-zu maḫ-am₃ lu₂ al nu-um-me* | `חנדורסגה, הַ־מֶה שלך נשגבים הם, איש לא ישאל אותם (לעצמו).` |
+| A93–105, B15–44 | *ša-ra-da-gub* | `הֲרֵי עומד(ת) עמך` |
+| B19, 24, 29, 34, 39, 44 | *N-kam-ma us₂-bi ša-ra-da-gub* | `השני (…השביעי), אשר אחריו, הֲרֵי עומד עמך.` |
+| B16, 21, 26, 31, 36, 41, 46 | *niĝ₂-kud ša-ra-ab-ak-e* | `מס הֲרֵי הוא עושה לך` |
+| A32, 36 | *niĝ₂-kud la-ba-ab-ak-e* | `מס לא יעשה` |
+| A15, B3 | *šid-du₃-bi za-e-me-en* | `המונה שלו / שלהם אתה` |
+| A40, B4 | *saĝ ug₅-ga kur-ra DU.DU-e-… gal₅-la₂ gal-bi-me-en* | `… הראשים המתים אל הָאָרֶץ, גַּלָּה גדול שלהם אתה` |
+| A9, 38; 86 | *saĝ šu … du₃; šu … du₃* | `ראש ביד אסר; יד אסר` |
+| A16, 17, 21, 30 | *in-nin ama {d}nanše* | `הגברת, האם ננשה` (NSA 164) |
+| A19, 38, 45 | *sila sig₉-ga* | `הרחוב הדומם` |
+| C3–14 / C15–28 | a man without his god / with his god | the same words, the negations exchanged |
+| C33–37, 38–42, 43–47, 48–55 | *tukum-bi lu₂ X in-sa₁₀-sa₁₀; {d}utu {d}ḫendur-saĝ-ĝa₂-… en₃ mu-na-tar-re; igi-ĝal₂-la-ni nu-mu-na-ab-be₂; tukum-bi … mu-na-ab-be₂; {d}utu … nam … tar-re* | `אם איש X קונה,`; `אוּתוּ דורש מעם חנדורסגה;`; `לאיש … את פקחותו אינו אומר.`; `אם חנדורסגה … אומר לו,`; `אותו … גורל גוזר` |
+| C29–30 = C56–57 | *i₃-ne-eš₂ lu₂ lu₂-ra a-na …-an-dug₄* | `עתה, איש לאיש מה אמר?` / `איש לאיש, לבדו, מה הוסיף?` |
+| C67, 68 | *ĝiri₃-ba / su-ba zi-zi-de₃* | `לקום לרגליהם / להסמיר את בשרם` |
+| C69, 70 | *a₂ maḫ X-ke₄ mi₂ dug₄-ga Y za₃-mi₂* | `ל־Y, אשר את הזרוע הנשגבה של X טיפח, תהילה!` |
+| A91–102, B14–43 | *…-da* before *ša-ra-da-gub* | `ב` + a verbal noun: `בהיווסד …, בהיפתח …, בהימלא …` |
+
+1. **The English was opened after the whole Hebrew stood** (200 lines). It changed: A9–10 (*-ene* "among"), 24 (*e-ri-ne* the cedar), 49–50 (the heralds, "for you"), 91–102 and B14–43 (*-da* with a verbal noun, was "at the place which"), B5 (roof), B10 (the seven are borne to Enki), B12–13, C5 (*nu-um-me* "does not say"), C8 / 19 (the head of the street), C13 / 24 (as a messenger), C37 / 42 (building, enclosing), C69–70 (the gods tended the herald's arm, not the reverse).
+2. **Second person** throughout; where the line drops into the third (A22, 37; B7; C36, 65–70) the Hebrew drops with it.
+3. **A30** *in-nin ama {d}nanše* has no case sign: read as the receiver, Nindara giving; "Nanše makes with you" is in the note.
+4. **C39, 44, 49** write *-ke₄* (agent) beside Ḫendursaĝa where C34 has *-ra*: all four `אוּתוּ דורש מעם חנדורסגה`, since he answers in C36, 41, 46, 51.
+5. **C35** the subject of "does not say" is not written: Utu to the buyer (as ETCSL).
+6. **A85** *nu-me-eš* from *me* "be" (ORACC: *e* "speak"); **C5** *nu-um-me* from *e* "speak" (as the refrain).
+7. **C67** `הכרוז, הדרקון` an apposition; ETCSL: he forces the dragons back.
+8. **saĝ** bought (C43–62) is `עבד`, as in the law corpus; elsewhere `ראש`.
+9. *gal₅-la₂ gal* `גַּלָּה גדול` (Cylinder B vi 21, no article), not the netherworld corpus's `שֵׁד־גַּלָּה`: the note names both.
+10. *ša-ra-da-gub* is rendered as a present (`עומד`): a state, and its partner line has a *marû* verb.
 
 ## Proposals
 
@@ -55,6 +88,53 @@ Not begun.
 - **Gate bugs** (licensed now): 40 `פרת־השובע` (*ab₂* "cow", by the Euphrates gate) – licence `ab₂`; 165 `למדוד` (*aĝ₂*, by the gate of דוד) – licence `aĝ₂`.
 - For HSA: *zid dug₄-ga / erim₂ dug₄-ga … zu*; *niĝir* `כרוז`; *zid-du* / *erim₂-du* `נאמן` / `רָשָׁע`; *niĝ₂-a₂-zig₃* `אלימות`; *a₂ zig₃* `זרוע רמה`; *a₂-ĝal₂* / *a₂-tuku* `בעל־הזרוע` / `בעל הכוח`; *kurum₇* `מִפְקָד`; *a₂ … aĝ₂* `ציווה`; *inim gen₆ / inim kur₂* `דבר נכון / דבר נכרי`.
 - For renderings: *agarin₄* `*מחמצת*`; *saĝ* of a servant `ראש`; *tukum-bi* `אם`.
+
+### HSA
+- **Gate bug** (licensed now): C43, 45, 46, 62 `עבד` (*saĝ* "a bought person") – licence `saĝ`.
+- For renderings: *en₃ … tar* with a dative `דרש מעם`; *igi-ĝal₂* `פיקח` / `פקחות`; *šid-du₃* `המונה`; *saĝ … sig₁₀* `טיפל היטב`; *na … de₅* `עצה נתן`.
+
+### Two Hebrews for one word across the seven keys
+From `lexmap GS EN U1 U3 U5 NSA HSA`, and from the clashes with other corpora noted while translating. **A** = to be made one; **B** = a split by sense, to be kept and recorded.
+
+| | Sumerian | Hebrews (where) | Recommendation |
+|---|---|---|---|
+| A | *asil(a)* | `צהלה` (NSA 55); `רינה` (HSA B28, 31; Temple Hymns 306) | `רינה`: done (NSA 55 `דבר הרינה`); LSU 319 `צהלה` for the lead |
+| A | *ki-gub* | `מקום עומדו` (GS E.177, K.14); `מקום עמידתו` (NSA 109, 118) | `מקום עמידתו`: done |
+| A | *dub* of *in / im-dub-ba* | `תל־הגבול` (GS, EN, NSA); `התחום` (Lipit-Ištar 14) | `תל־הגבול`; one line of the law corpus |
+| A | *su(g₆)* "repay" | `שילם` (EN); `החלף` (Šuruppag) | `שילם` |
+| A | *gar₃ dar* | `*הדוף*` (EN, U3); `המבקע` (Lipit-Ištar A 75) | look at both lines together; the word is uncertain |
+| A | *gala-maḫ* | `המקונן הנשגב` (U1, U3); `גָּלָה־מַח` (Curse of Agade) | follow the choice for *gala* (next row) |
+| B | *gala* | `המקונן` (offices, pay-lists); `גָּלָה` (laments) | keep: the office against the singer of the laments |
+| B | *gana₂* | `שדה` (Cylinders, EN, U1, HSA A23, B17); `חלקה` (GS I.9–10, P.9–10, beside *ašag* `שדה`) | keep: `חלקה` only where both words stand together |
+| B | *ĝir₃-lam* | `סל־גִּירְלַם` (GS, HSA); `סלסלה` (the school disputes) | keep the first in this run; the lead decides for the folder |
+| B | *saĝ* of people | `ראש` (GS, NSA, HSA A9, 40, B3); `עבד` (HSA C43–62; laws) | keep: `עבד` only of a person bought |
+| B | *mi₂ … dug₄* | `טיפח` (HSA C69–70; Curse of Agade 3); `חיבב` (other hymns) | keep `טיפח` where a god supports; else `חיבב` |
+| B | *gal₅-la₂* | `גַּלָּה` (Cylinder B, HSA); `שֵׁד־גַּלָּה` (netherworld); `השוטר` (proverbs) | keep, with HSA A40's note |
+| B | *udug* | `הָאוּדוּג` (NSA 177); `רוּחַ־מָגֵן` (elsewhere, with *sag₉*; HSA A54 *alad*) | keep: the bare *udug* at a gate against the good spirit |
+| B | *ama₅ / e₂-mi₂* | `חדר־הנשים` (NSA 12, HSA C55); `בית־הנשים` (U1, Cylinders) | keep: the room against the household |
+| B | *id₂* | `תעלה` (U1, U3, EN); `נהר` (GS, HSA) | keep: a canal that is dug against a river |
+| B | *lugal* | `מלך`; `אדון` (of a house, a slave, a field) | keep |
+| B | *dam* | `אשה`; `בעל` (NSA 30) | keep |
+| B | *nita(ḫ)* | `זכר` (against `אשה`; animals); `גבר` (HSA A37, C54) | keep |
+| B | *zid* | `נאמן`; `אמת` (what is said); `ימין` (the arm) | keep |
+| B | *si … sa₂* | `ישר`, `מיישר`; `ערך` (gifts, oxen, a line of people) | keep |
+| B | *gen₆ / gi(n)* | `נכון`; `כונן`, `יכון` | keep |
+| B | *gub* | `עמד`, `הועמד`; `הוצב` (on the tablet); `קצוב` (rations) | keep |
+| B | *de₆ / tum₃* | `הביא`; `נטל` (a fee); `נשא` (fields, by force); `התאים` (*tum₂*) | keep |
+| B | *us₂* | `נצמד`; `הוליך אחריהם` (herds); `ליווה` (NSA 192); `אשר אחריו` (HSA B19) | keep |
+| B | *kar* | `נמלט`, `גזל`; `רציף` | keep: homographs |
+| B | *ur₅* | `חוב`; `כבד` (HSA A98) | keep: homographs |
+| B | *kur* | `הר`; `ארצות`; `הָאָרֶץ` (the netherworld, HSA A40) | keep; the last always vocalized |
+| B | *dirig* | `יתר`; `עלה על`; of a boat `השיט` | keep |
+| B | *til₃* | `חי`; `שוכן`; `יושב` | keep the first two; `יושב` for *tuš* only: see NSA 120 |
+| B | *šub* | `סילק` (an office); `השליך`; `נפל` | keep |
+| B | *dab₅* | `אחז`; `תפס` (laments) | `אחז` in this run |
+| B | *barag* | `דוכן`; `בעלי הדוכנים` (HSA A10) | keep: the seat for the one who sits |
+| B | *tuku* | `היה לו`; `החזיק`; `נשא` (a wife) | keep |
+| B | *pad₃* | `מצא`; `נקב בשם` | keep |
+| B | *zig₃* | `קם`, `הקים`; `עקר` (GS); `הסמיר` (flesh, HSA C68) | keep |
+| B | *addir* | `משכורת` (U1, U3); the ferry (elsewhere) | keep |
+| B | *a₂-tuku / a₂-ĝal₂* | `בעל הכוח` / `בעל־הזרוע` | two words, two Hebrews: keep |
 
 ## Key findings
 
@@ -66,6 +146,15 @@ Not begun.
 - **Mother and child:** two cases, line against line with the negations exchanged (194–211, 212–222). The guilt may fall on the mother; she cannot carry it, and has no god to pray to (209–211).
 - **The measure returns:** the false stone (142) is answered by the true one, set up before all the gods (234–235).
 - **142–143** ↔ Deut 25:13–14: a stone and a measure, great and small, in the same order. **210** ↔ Gen 4:13. **112** ↔ Exod 32:33.
+
+### HSA
+- **Order is kept at night.** The herald gives counsel from the roofs, and opens the gate at daybreak (A8–13); who names him walks the silent street straight (A43–45).
+- **One officer for the living and the dead:** he counts the black-headed (B3) and leads the dead to the netherworld (A40, B4).
+- **The harsh ones are lawful:** the seven who bind man and woman "complete the *me* of the gods" (A86–89).
+- **Shares:** what no official may take from his house (A31–36), Enki's seven sons bring to him from water, fish, barley and orchard (B14–46).
+- **A man is what his god makes him:** two mirrored pictures (C3–14, 15–28): street, assembly, river, field, palace, errand. Without a god, nothing is caught.
+- **The judge asks the watchman:** Utu does not tell the buyer what he sees; Ḫendursaĝa's word decides (C33–55). Of the four, only the marriage has a blessing that goes on: wife, son, house, yard, good words.
+- **C3** ↔ Deut 31:17. **C54** ↔ 2 Kgs 25:28 `טובות`. **A50** ↔ Song 5:7.
 
 ## Parallels index
 
@@ -86,3 +175,16 @@ Not begun.
 | 191–192 | *di nu-siki-ka … di nu-mu-un-su-ka* | `את דין היתום … את דין האלמנה` | דברים י:יח | [equivalent] | their case is judged |
 | 209–210 | *nam-tag dugud-da nu-mu-un-da-il₂-i-da* | `את זרוע העוון הכבד לא תוכל לשאת` | בראשית ד:יג | [equivalent] | guilt too heavy to carry |
 | 234–235 | *na₄ gen₆-na … ba-an inim gen₆-na* | `באבן נכונה … סאה של דבר נכון` | דברים כה:טו; משלי יא:א | [equivalent] | the true stone |
+
+### Parallels index (HSA)
+| Line | Sumerian | Hebrew rendering | Bible | Tag | Comment |
+|---|---|---|---|---|---|
+| A45 | *sila sig₉-ga ĝi₆ u₃-na-ka* | `את הרחוב הדומם, באישון לילה` | משלי ז:ט | [equivalent] | the street at the dead of night |
+| A50 | *bad₃ kalam-ma-ka ma-ra-ši-niĝin₂* | `בחומת הארץ למענך סובבים` | שיר השירים ה:ז | [equivalent] | the watch that goes round, the walls |
+| A77 | *ud te-en-na* | `צינת היום` | בראשית ג:ח | [equivalent] | the cool of the day |
+| C3 | *lu₂-ulu₃ diĝir-da nu-me-a* | `אדם, בלעדי אֵל` | דברים לא:יז | [equivalent] | without his god, troubles find him |
+| C10–11 | *id₂-da … a-šag₄-ga …* | `אל הנהר … אל השדה` | דברים כח:ג | [equivalent] | blessing tested place by place |
+| C34 | *{d}utu {d}ḫendur-saĝ-ĝa₂-ra en₃ mu-na-tar-re* | `אותו דורש מעם חנדורסגה` | מלכים א יד:ה | [equivalent] | inquiring of one who knows |
+| C54 | *dug₃-bi mu-un-da-ab-be₂* | `עם אשתו טובות מדבר` | מלכים ב כה:כח | [equivalent] | the same phrase |
+| C62 | *gu₂ ĝiš ĝa₂-ĝa₂-de₃* | `לשום את צוואר העבד … לעץ` | ירמיהו כח:יד | [equivalent] | the neck and the yoke |
+| C68 | *su-ba zi-zi-de₃* | `להסמיר את בשרם` | איוב ד:טו | [equivalent] | flesh that rises with dread |
