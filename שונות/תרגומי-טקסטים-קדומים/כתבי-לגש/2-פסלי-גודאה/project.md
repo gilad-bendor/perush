@@ -22,14 +22,15 @@ The table of repeated strings (fixed at the first copy; `=` as renderings §11.3
 | *niĝ₂-ul-e / niĝ₂-du₇-e pa mu-na-ed₂*; *… pa bi₂-e₃* | `את הדבר הראוי לו הופיע,`; `את הדבר הראוי הופיע` | = |
 | *iri mu-kug / izi im-ma-ta-la₂*; *uš-bi mu-kug / izi im-ta-la₂* | `את העיר טיהר, / אש עליה מתח,`; `את יסודו טיהר, / אש עליו מתח,` | = |
 | *bisaĝ u₃-šub-ba-ka / ĝeš ba-ḫur / ka-al-ka / urin ba-mul* | `על טנא המלבן / שרטט, / בחפירה / נֵס הנציץ,` | A.xiii.20–23 |
-| *im-bi ki dadag-ga-a / im-mi-lu / šeg₁₂-bi / ki sikil-a / im-mi-du₈* | `את טיטו במקום בהיר / עירבב, / את לְבֵנָתוֹ / במקום זך / שטח,` | new |
+| *im-bi ki dadag-ga-a / im-mi-lu / šeg₁₂-bi / ki sikil-a / im-mi-du₈* | `את טיטו במקום בהיר / עירבב, / את לְבֵנָתוֹ / במקום זך / שָׁטַח,` | new |
 | *temen-be₂ / i₃ ir nun-ka / šu tag ba-ni-dug₄* | `את מַסָּדוֹ / בשמן ריח־הנסיכים / קישט.` | A.xxviii.2 |
 | *lu₂ e₂ du₃-a(-k, -ra)* | `האיש הבונה את הבית` | A.xv.13 |
 | *nam-til₃-la-ni mu-sud / ḫe₂-sud* | `את חייו האריכה` / `חייו ייארכו!` | B.xxiv.8 |
 | *e₂ iri-kug-ga-ka-ni*; *e₂ ĝir₂-su{ki}-ka-ni* | `את ביתהּ אשר באירי־כוג`; `את ביתו (ביתהּ) אשר בגירסו` | |
 | *{ĝeš}dur₂-ĝar maḫ nam-nin-ka-ni*; *dub-šen kug-ga-ni* | `את המושב הנשגב של גְּבִירוּתָהּ`; `את ארגז־האוצר הטהור שלה` | CA 130 |
 | *e₂-ĝidru e₂ ub imin(-na-ni)* | `את אֵפָּא, הבית (ביתו) בעל שבע הפינות,` | |
-| *niĝ₂-mussa {d}ba-u₂* | `שַׁי־הכלולות של באו` | = |
+| *niĝ₂-mussa {d}ba-u₂* | `שַׁי־הכלולות של באו`; *e₂ libir / gibil* (genitive) `של הבית הישן` / `של הבית החדש` | = |
+| *lu₂ …-a* of a man to come (curse or request) | `איש אשר …` (B.274, 280, 310; C.53; I.35; K.14) | = |
 
 Numbered decisions:
 1. **The Amanus** (*ama-a-num₂*, B.101) = `אֲמָנוּם`, the form the text writes (not `אֲמָנוֹן`, which reads Amnon; not the Greek `אמנוס`, in the note). So the other ranges: Umanum `אוּמָנוּם`, Tidanum `טִידָנוּם`. Ursu (*ur-su{ki}*, not *ur-šu*) `אוּרְסוּ`.
@@ -39,10 +40,10 @@ Numbered decisions:
 5. *lu₂ inim-ma sig₁₀-ga / {d}ba-u₂-ke₄* = `האיש אשר לִדְבָרָהּ הציבה אותו / בָּאוּ,` (not `המסור לדברהּ / של`): the goddess is the agent, as in every epithet of the list.
 6. *zi-re* "break" = `ישבור` (*gul* is `הרס`); *tak₄* `עזב`; *kur₂* `שינה`; *šu bala* `הפך`; *la₂ / lal* "diminish" `המעיט`; *laḫ₄* `הוביל`; *us₂* of herdsmen `אחריהם הוליך`; *si sa₂* of gifts and oxen `ערך` (`ישר` of a person).
 7. *ki aĝ₂* with an agent in *-e* and no *-e* on the verb is passive (`אשר גבירתו אוהבת אותו`, C.24, K.8); *ki aĝ₂-e* is active (`האוהב את עירו`, D.24, I.15).
-8. E.146–158: the *-a-da* forms are "with X having been …" (so ORACC's morphology and CDLI), not purposes: `כאשר בית באו / למקומו הוּשַׁב, …`.
+8. E.146–158: the *-a-da* forms are "with X having been …" (so ORACC's morphology and CDLI; *ak-da* in 149 is ambiguous, it is the form of E.80 `לעשות`), not purposes: `כאשר בית באו / למקומו הוּשַׁב, …`.
 9. *{na₄}na lu-a* (B.191) = `אבנים רבות`; it explains the Cylinders' *ma₂ na-lu-a* (A.xvi.7, there transliterated with `?`).
 10. Realia nobody is sure of: starred (`*מחרוזות*`, `*עגורים*`, `*לפת*`, `*קנים*`, `*כשיל־הניתוץ*`, `*מנפצי־ראש*`) or transliterated (ti₈-uz, gambi in the notes, i-zi, giri₃-lam, suḫur-tun₃, ab₂-ri, ma-nu, šen-al-lu₅, ur-pad-da).
-11. B.265 *igi-zu* read "your eye" (ORACC: *igi-zu* "as if"); B.356 *mu* read "year" (ORACC: "name"). Both "ניתוח שלנו".
+11. B.265 *igi-zu* read "your eye" (ORACC: *igi-zu* "as if"; CDLI "before you"; starred); B.356 *mu* read "year" (ORACC: "name"). Both "ניתוח שלנו".
 12. Withdrawn: the cuts of D, E, F, N, O were right. The base table had paired the two editions' case lines by position; it is repaired, these statues now stand in CDLI's order (the caption last), and the Hebrew was moved with its lines.
 
 ## Proposals
@@ -53,13 +54,39 @@ Numbered decisions:
 
 ## Key findings
 - **A statue is born, not made** (*tud*, against *dim₂* of tools): it gets a name that is a whole sentence, food and beer, a place to stand, and a message to carry (B.8–12, 217–232).
-- **The name's pun:** the future ruler is the one the god "calls among my people" (*gu₃ … de₂*, B.284, I.38) – the verb inside *gu₃-de₂-a*, "the called one".
+- **The name's pun:** the man to come (probably a ruler) is the one the god "calls among my people" (*gu₃ … de₂*, B.284, I.38) – the verb inside *gu₃-de₂-a*, "the called one".
 - **The overseers hold combed wool instead of the whip** (B.72–73).
 - **Loosing and changing:** the debt is "untied" (*duḫ*, B.236) with the verb of Suen's name that no one can "untie" (316); who "changes" Gudea's word (310) has his fate "changed" (340).
 - **The gift lists of E and G are an argument:** one ox in the old house, two in the new; "Gudea added".
 - **To a man not yet born:** "that man be my friend, may he call my name" (I.43–44).
 - **F.18–21** ↔ Ps 132:4–5: the builder without sleep. **B.83–84** ↔ Deut 24:10: the creditor who does not enter the house. **B.251–253** ↔ Num 27:8. **B.257–259** ↔ Ps 115:4–5: a statue that is not silver, and speaks.
 - False echoes of the English avoided: "sanctified" (*kug* `טיהר`), "sacred" / "holy" (`טהור`), "righteous" (*zid* `נאמן`, *si sa₂* `ישר`), "temple" (`בית`), "slave … beloved" by the grammar.
+
+## Review (GS)
+2026-12-25, an independent reviewer. **Pass 0 was blind for all 246 entries**: a reading of each from ORACC's lemmas and morphology alone was on disk before the annotated file, the English, the related lines, this file or the points were opened. Repeated strings (the titulary, the gift lists, M–Q's formulas, P = I) were checked in the source and pointed to. Then the comparison, together with the search for fidelity and consistency (one reading, not two), `lexmap` and `verify`; then the points; then the Hebrew alone for A–I (K, M–Q only inside the annotated file).
+
+**`>` lines changed: 28** (pass 1: 11; pass 2: 7; pass 3: 10; a line is counted once, by the kind of its slip). 63 bullets of the apparatus, the header and both intros were corrected as well.
+
+Notable changes:
+- E.101, G.63, E.139, G.101: `בבית הישן / החדש` → `של הבית הישן / החדש` (*libir*, *gibil* + *-ak*: a genitive, not a place).
+- I.17, P.17: `לנינגירסו … בנה לו.` → `אשר לנינגירסו … בנה לו –` (*-a* makes it a relative clause on Gudea; the draft left it hanging).
+- F.47 `נוהג־השוורים` → `… שלהם`; D.41 `אנשי ספינת־המגור` → `… ההיא` (*-bi* lost).
+- D.32 `ערך לה` → `ערך` (*ba-ni-* has no dative; = F.48).
+- A.18 `הכניס לה (אותם)` → `הכניס לה` (the plural is not written; = E.73).
+- B.265 `עֵינְךָ` → `*עֵינְךָ*` (three readings of *igi-zu*; the note gives them).
+- B.59 `לו בנה` → `בנה לו`; B.356 `לו ייצאו` → `ייצאו לו` (the dative after the verb).
+- C.53, I.35, P.35, B.307: `האיש אשר` → `איש אשר` (one string for the man to come).
+- I.39, P.39 `את שמו ינקוב` → `בִּשְׁמוֹ ינקוב` (*mu … pad₃* as in I.43).
+- B.303, 307, 339: `ישנה`, `ישנו` → `יְשַׁנֶּה`, `יְשַׁנּוּ` (read "old", "there is").
+- C.30, E.47, F.32 `שָׁטַח` (read "area"); I.22, P.22 `הָרָמָה` (read "lifting"); B.285 `ישיב (לעצמו)` (read "will give back").
+- D.36 `עגן (אותה) לו` → `עגן לו`.
+- Notes: claims that the lines do not carry were cut (the statue's "daily" ration, the "first" brick, Enlil sitting in the boat, a wedding procession told as fact, "stages" in the names of M–O, "citizenship" of Ninĝešzida); `(221)` → `(231)` in the note to B.228; Ezek 27:15 has "many", not "far", isles.
+
+Open points:
+- E.146–158 *-a-da*: "with X having been …" (kept) or purposes; 149 *ak-da* fits either.
+- `הופיע` with an object (*pa … e₃*, B.42, 87, 213 …) is the Cylinders' and binds, but it strains modern Hebrew; so do `לו הופיע`, `לו השיב` (B.87, 90; renderings §11.3) and `לו נתנו` (D.61 = A.xv.8) beside the rule "the dative after the verb".
+- G.34: to whom the greeting is said; I.41 / P.41, the unread sign; B.360; Q.11 *tum₂* "suit" or "bring".
+- E.24 *mu-zu-zu* `מודיע` (CDLI "proclaim") beside B.365 *ḫe₂-zu-zu* `יֵדַע`: by the construction, not by the form.
 
 ## Parallels index
 

@@ -24,4 +24,6 @@ Fix what you find in place, the `>` line and its bullets together. Where you are
 - Report back in under 300 words, with **the list of the commonest slips** you found (the coordinator gives it to the next translator and reviewer).
 
 ## The commonest slips so far
-(translator brief §6)
+Translator brief §6, and from the review of GS (28 of 246 entries' lines changed, 63 bullets):
+notes that add realia or motive ("daily", "the first brick", a procession told as a fact); *-bi* lost; a genitive read as a place (`בבית הישן` for "of the old house"); the dative before the verb (`לו בנה`); an object or dative supplied without `( )`; one formula in two wordings (`האיש אשר` / `איש אשר`);
+plene futures that read as other words (`ישנה` "asleep", `ישנו` "there is"): vocalize; `אלו` for `אֵלוֹ` in notes and intros; wrong label numbers and inexact English quotations in notes; a final *-a* (a relative clause) left untranslated, so that a sentence hangs.

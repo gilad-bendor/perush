@@ -193,6 +193,8 @@ no comma where Hebrew has none. Where Hebrew cannot keep a word in its case, the
 | *dumu tud-da / DN* | `הבן אשר ילדה / DN,` | |
 | *nam-nir-ĝal₂ ĝidru maḫ šum₂-ma / DN* | `אשר סמכות ושרביט נשגב נתן לו / DN,` | *ĝidru* `שרביט` |
 | *zi-šag₄-ĝal₂-la šu daĝal dug₄-ga / DN* | `אשר חיים־בלב ביד רחבה נתן לו / DN,` | A.xxiv.6; SHB 19 |
+| *mu … pad₃*, active | `בשמו ינקוב` | GS I.42, 44: the object is `בשמו`, as in the epithet |
+| *niĝ₂-mussa {d}ba-u₂ / e₂ libir (gibil)* | `שי־הכלולות של בָּאוּ, / של הבית הישן (החדש)` | a genitive, not a place |
 | *mu pad₃-da / DN* | `אשר DN / נקב בשמו` in the order of the cases: `אשר בשמו נקב / DN,` | A.xiii.19 |
 | *lu₂ E₂ / DN-ka / in-du₃-a* | `האיש אשר את E / של DN / בנה` | *lu₂ e₂ du₃-a* `האיש הבונה את הבית` |
 | *mu-na-du₃*; *mu-na-dim₂*; *mu-na-us₂* | `בנה לו / לה`; `עיצב לו / לה` | the dative always shown, **after the verb** (`לה בנה` reads "her son") |
@@ -201,7 +203,7 @@ no comma where Hebrew has none. Where Hebrew cannot keep a word in its case, the
 | *X / mu-še₃ mu-na-še₂₁ (sa₄)* | `"X" – / לשם קרא לו,`; for a goddess `לשם קרא לו למענהּ,` | A.xxiii.18; the name is the statue's, the dative the goddess's (`קרא לה` would name her) |
 | *e₂-a / mu-na-ni-kur₉* | `ואל הבית הכניס לו (לה) אותו.` | the statue |
 | *niĝ₂-ul-e (niĝ₂-du₇-e) pa mu-na-ed₂* | `את הדבר הראוי לו הופיע,` | GEN 4, LUG 664. ORACC reads *niĝ₂-ul* "the thing of old", CDLI *niĝ₂-du₇* "the fitting thing" (noted at B.87); without the dative `את הדבר הראוי הופיע` |
-| *ki-bi (mu-na-)gi₄* | `למקומו (לו) השיב` | §6.7 "after Round 12" |
+| *ki-bi (mu-na-)gi₄* | `למקומו השיב (לו)` | §6.7 "after Round 12" |
 | *iri mu-kug / izi im-ma-ta-la₂* | `את העיר טיהר, / אש עליה מתח,`; *uš-bi mu-kug* `את יסודו טיהר, / אש עליו מתח,` | A.xiii.12–13 |
 | *nu-siki lu₂ niĝ₂-tuku nu-na-ĝar; nu-mu-su lu₂ a₂-tuku …* | `את היתום לעשיר לא שָׂם / שַׂמְתִּי; את האלמנה לבעל הכוח לא …` | the Ur-Namma formula (§3), the person by the text |
 | *lu₂ …-a* opening a curse | `איש אשר …` | LI, UN |
