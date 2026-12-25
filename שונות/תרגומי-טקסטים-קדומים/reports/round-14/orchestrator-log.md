@@ -1,0 +1,20 @@
+# Round 14 – the orchestrator's log
+
+Parent session: `session_01UnH1L4BiVsRtc27HgRhsgi` (title `Round14: …`), branch `translation-round-14` (from `origin/main` b2c85096).
+Started by the Round 13 session. Plan: `translation-program.md`, "Round 14". The children's brief: `child-brief.md`.
+
+| Run | Texts | Child session | Branch | Started | State |
+|---|---|---|---|---|---|
+| 1 (EG7) | papyrus Ebers, whole | | `translation-round-14-run-1` | | first to launch |
+| 2 (NO1) | the Poetic Edda, the mythological poems | | | | **waits for the user's approval** |
+| 3 (HI5) | the Hittite oaths and instructions | | `translation-round-14-run-3` | | third |
+| 4 (SU7) | Sumerian myths II | | `translation-round-14-run-4` | | fourth |
+| 5 (AK7) | Bīt mēseri, Marduk's Address to the Demons, the akītu ritual | | `translation-round-14-run-5` | | second |
+| 6 (AK8) | the omens | | | | **waits for the user's approval** |
+
+**The schedule:** guidelines §5.1 in full (the waivers of 2026-12-22 ended on 2026-12-25). Range A: one agent over the whole tree, this session included. Range B: up to three.
+**The watchdog:** three tasks named "Round14 watchdog": `trig_01QmHVFw6sB94Y8noeoEFQBs` (Friday), `trig_01CYBDabj9hDEr3J8MM9tLKh` (Saturday), `trig_01TvuSD4xz77WrVCRRBhLTcU` (Monday). Delete them at the end.
+
+## Log
+- 2026-12-25 15:01 UTC: the round started in range A (until Saturday 26 December 11:23 UTC); quota `allowed` (five_hour, reset 17:10 UTC). Bases probed: ETCSL's site answers for all five texts of run 4, its bulk zip host does not; AED, TLHdig, eBL and SEAL answer; ORACC, CAB, web.archive.org, zora, sabaweb do not. HPM has no section with the oaths or the instructions.
+- Order of launch: 1 (the longest), 5, 3, 4: one at a time in range A, side by side in range B (four corpora that share no open renderings).
