@@ -6,7 +6,7 @@
 
 ### 197a
 `Susukhaṁ vata jīvāma, | verinesu averino;`
-> הו, בנחת גדולה אנחנו חיים, בלי איבה בין אויבים;
+> הו, בנחת גדולה אנחנו חיים, בין אויבים – בלי איבה;
 - **פירוק:** `susukhaṁ` – *susukhaṁ*, *su-* "very" + *sukhaṁ* ("בנחת גדולה"); `vata` – *vata* ("הו"); `jīvāma` – *jīvati* pres. 1 pl. ("אנחנו חיים"); `verinesu` – *verī* loc. pl. ("בין אויבים"); `averino` – *averī*, *a-* + *verī*, nom. pl. ("בלי איבה").
 - **הערות:** *verī* הוא "בעל־איבה", והשלילה *a-verī* היא אותה מילה. שלושת הבתים 197–199 נבדלים רק במילה הזאת.
 
@@ -17,7 +17,7 @@
 
 ### 198a
 `Susukhaṁ vata jīvāma, | āturesu anāturā;`
-> הו, בנחת גדולה אנחנו חיים, בלי חולי בין חולים;
+> הו, בנחת גדולה אנחנו חיים, בין חולים – בלי חולי;
 - **פירוק:** כמו ב־197a, אלא `āturesu` – *ātura* loc. pl. ("בין חולים"); `anāturā` – *anātura*, *an-* + *ātura*, nom. pl. ("בלי חולי").
 
 ### 198b
@@ -27,7 +27,7 @@
 
 ### 199a
 `Susukhaṁ vata jīvāma, | ussukesu anussukā;`
-> הו, בנחת גדולה אנחנו חיים, בלי טרדה בין טרודים;
+> הו, בנחת גדולה אנחנו חיים, בין טרודים – בלי טרדה;
 - **פירוק:** כמו ב־197a, אלא `ussukesu` – *ussuka* "anxiously busy, striving", loc. pl. ("בין טרודים"); `anussukā` – *anussuka*, *an-* + *ussuka*, nom. pl. ("בלי טרדה").
 
 ### 199b
@@ -43,8 +43,8 @@
 
 ### 200b
 `Pītibhakkhā bhavissāma, | devā ābhassarā yathā.`
-> אוכלי עונג נהיה, כמו הָאֵלִים המאירים.
-- **פירוק:** `pītibhakkhā` – *pītibhakkha*, *pīti* + *bhakkha* "eating", nom. pl. ("אוכלי עונג"); `bhavissāma` – *bhavati* fut. 1 pl. ("נהיה"); `devā` – *deva* nom. pl. ("הָאֵלִים"); `ābhassarā` – *ābhassara* "shining", nom. pl. ("המאירים"); `yathā` – *yathā* ("כמו").
+> אוכלי עונג נִהְיֶה, כמו הָאֵלִים המאירים.
+- **פירוק:** `pītibhakkhā` – *pītibhakkha*, *pīti* + *bhakkha* "eating", nom. pl. ("אוכלי עונג"); `bhavissāma` – *bhavati* fut. 1 pl. ("נִהְיֶה"); `devā` – *deva* nom. pl. ("הָאֵלִים"); `ābhassarā` – *ābhassara* "shining", nom. pl. ("המאירים"); `yathā` – *yathā* ("כמו").
 
 ## 201–204: השקט
 
@@ -89,8 +89,8 @@
 
 ### 204b
 `Vissāsaparamā ñāti, | Nibbānaṁ paramaṁ sukhaṁ.`
-> האמון – הקרוב העליון, הנירוונה היא הנחת העליונה.
-- **פירוק:** `vissāsaparamā` – *vissāsaparama*, *vissāsa* "trust" + *parama*, nom. sg. ("האמון … העליון"); `ñāti` – *ñāti* nom. sg. ("הקרוב"). השאר כמו ב־203b.
+> האמון – קרוב־המשפחה העליון, הנירוונה היא הנחת העליונה.
+- **פירוק:** `vissāsaparamā` – *vissāsaparama*, *vissāsa* "trust" + *parama*, nom. sg. ("האמון … העליון"); `ñāti` – *ñāti* nom. sg. ("קרוב־המשפחה"). השאר כמו ב־203b.
 
 ## 205–208: עם מי לדור
 
@@ -111,7 +111,7 @@
 
 ### 206b
 `Adassanena bālānaṁ, | niccameva sukhī siyā.`
-> אם לא יראה את הפתאים, תמיד יהיה (אדם) שרוי בנחת.
+> אם לא יראה (אדם) את הפתאים, תמיד יהיה שרוי בנחת.
 - **פירוק:** `adassanena` – *adassana*, *a-* + *dassana*, instr. sg. ("אם לא יראה"); `bālānaṁ` – *bāla* gen. pl. ("את הפתאים"); `niccaṁ` – *niccaṁ* ("תמיד"); `eva` – *eva*; `sukhī` – *sukhī* nom. sg. ("שרוי בנחת"); `siyā` – *atthi* opt. 3 sg. ("יהיה").
 
 ### 207a
@@ -131,11 +131,11 @@
 
 ### 208a
 `Tasmā hi— Dhīrañca paññañca bahussutañca, | Dhorayhasīlaṁ vatavantamariyaṁ;`
-> לכן, בחכם, בעל־בינה, ששמע הרבה, שדרכו לשאת בעול, איש נדרים, אציל,
+> לכן: בחכם, בעל־בינה, ששמע הרבה, שדרכו לשאת בעול, איש נדרים, אציל –
 - **פירוק:** `tasmā` – *tasmā* ("לכן"); `hi` – *hi*; `dhīraṁ` – *dhīra* acc. sg. ("בחכם"); `ca` – *ca*; `paññaṁ` – *pañña* acc. sg. ("בעל־בינה"); `bahussutaṁ` – *bahussuta*, *bahu* "much" + *suta* "heard", acc. sg. ("ששמע הרבה"); `dhorayhasīlaṁ` – *dhorayhasīla*, *dhorayha* "yoke-bearing" + *sīla* "habit", acc. sg. ("שדרכו לשאת בעול"); `vatavantaṁ` – *vatavant*, *vata* "vow" + *-vant*, acc. sg. ("איש נדרים"); `ariyaṁ` – *ariya* acc. sg. ("אציל").
 - **הערות:** *dhorayha* היא בהמת עול.
 
 ### 208b
 `Taṁ tādisaṁ sappurisaṁ sumedhaṁ, | Bhajetha nakkhattapathaṁva candimā.`
-> באיש טוב שכזה, טוב־דעת, ידבק, כמו הירח בנתיב הכוכבים.
+> באיש טוב שכזה, טוב־דעת, ידבק (אדם), כמו הירח בנתיב הכוכבים.
 - **פירוק:** `taṁ` – *ta* acc. sg.; `tādisaṁ` – *tādisa* acc. sg. ("שכזה"); `sappurisaṁ` – *sappurisa* acc. sg. ("באיש טוב"); `sumedhaṁ` – *sumedha* acc. sg. ("טוב־דעת"); `bhajetha` – *bhajati* opt. 3 sg. middle ("ידבק"); `nakkhattapathaṁ` – *nakkhattapatha*, *nakkhatta* "star, lunar mansion" + *patha*, acc. sg. ("בנתיב הכוכבים"); `iva` – *iva* ("כמו"); `candimā` – *candima* nom. sg. ("הירח").

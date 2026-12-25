@@ -19,8 +19,8 @@
 
 ### 180a
 `Yassa jālinī visattikā, | Taṇhā natthi kuhiñci netave;`
-> מי שאין לו הצָמָא, הלוכד ברשת והנצמד, שיוליך אותו לאן שהוא –
-- **פירוק:** `yassa` – *ya* gen. sg. ("מי ש־"); `jālinī` – *jālinī*, *jāla* "net", nom. sg. fem. ("הלוכד ברשת"); `visattikā` – *visattikā* "what sticks", nom. sg. ("הנצמד"); `taṇhā` – *taṇhā* nom. sg. ("הצָמָא"); `natthi` – *natthi* ("אין"); `kuhiñci` – *kuhiñci* ("לאן שהוא"); `netave` – *nayati* inf. ("שיוליך").
+> מי שאין בו צָמָא, לוכד ברשת ונצמד, שיוליך אותו לאן שהוא –
+- **פירוק:** `yassa` – *ya* gen. sg. ("מי ש… בו"); `jālinī` – *jālinī*, *jāla* "net", nom. sg. fem. ("לוכד ברשת"); `visattikā` – *visattikā* "what sticks", nom. sg. ("נצמד"); `taṇhā` – *taṇhā* nom. sg. ("צָמָא"); `natthi` – *natthi* ("אין"); `kuhiñci` – *kuhiñci* ("לאן שהוא"); `netave` – *nayati* inf. ("שיוליך").
 - **הערות:** *netave* ו־*nessatha* הם אותו פועל: אם הצָמָא כבר אינו מוליך אותו, איש לא יוליך.
 
 ### 180b
@@ -30,8 +30,8 @@
 
 ### 181a
 `Ye jhānapasutā dhīrā, | nekkhammūpasame ratā;`
-> החכמים המסורים להגות, הנהנים בשקט שבוויתור –
-- **פירוק:** `ye` – *ya* nom. pl.; `jhānapasutā` – *jhānapasuta*, *jhāna* + *pasuta* "intent on", nom. pl. ("המסורים להגות"); `dhīrā` – *dhīra* nom. pl. ("החכמים"); `nekkhammūpasame` – *nekkhammūpasama*, *nekkhamma* "giving up" + *upasama* "stilling", loc. sg. ("בשקט שבוויתור"); `ratā` – *rata*, pp. of *ramati*, nom. pl. ("הנהנים").
+> החכמים המסורים להגות, הנהנים מן השקט שבוויתור –
+- **פירוק:** `ye` – *ya* nom. pl.; `jhānapasutā` – *jhānapasuta*, *jhāna* + *pasuta* "intent on", nom. pl. ("המסורים להגות"); `dhīrā` – *dhīra* nom. pl. ("החכמים"); `nekkhammūpasame` – *nekkhammūpasama*, *nekkhamma* "giving up" + *upasama* "stilling", loc. sg. ("מן השקט שבוויתור"); `ratā` – *rata*, pp. of *ramati*, nom. pl. ("הנהנים").
 - **הערות:** *nekkhamma* היא בסנסקריט "יציאה החוצה" (*naiṣkramya*), ובפאלי הוויתור על הבית ועל החשקים (272).
 
 ### 181b
@@ -43,14 +43,14 @@
 
 ### 182a
 `Kiccho manussapaṭilābho, | kicchaṁ maccāna jīvitaṁ;`
-> בקושי זוכים להיות אדם, בקושי חיים בני־תמותה;
-- **פירוק:** `kiccho` – *kiccha* "difficult, hard to get", nom. sg. ("בקושי"); `manussapaṭilābho` – *manussapaṭilābha*, *manussa* + *paṭilābha* "obtaining", nom. sg. ("זוכים להיות אדם"); `maccāna` – *macca* gen. pl. ("בני־תמותה"); `jīvitaṁ` – *jīvita* nom. sg. ("חיים").
-- **הערות:** *kiccha* ארבע פעמים, כל פעם במעלה נדירה יותר: אדם, חיים, שמיעה, בודהה.
+> קשה לזכות להיות אדם, קשים חייהם של בני־תמותה;
+- **פירוק:** `kiccho`, `kicchaṁ` – *kiccha* "difficult, hard to get", nom. sg. ("קשה", "קשים"); `manussapaṭilābho` – *manussapaṭilābha*, *manussa* + *paṭilābha* "obtaining", nom. sg. ("לזכות להיות אדם"); `maccāna` – *macca* gen. pl. ("של בני־תמותה"); `jīvitaṁ` – *jīvita* nom. sg. ("חייהם").
+- **הערות:** *kiccha* ארבע פעמים בבית אחד: להיות אדם, לחיות, לשמוע, ושיופיע בודהה.
 
 ### 182b
 `Kicchaṁ saddhammassavanaṁ, | kiccho buddhānamuppādo.`
-> בקושי נשמעת הדהרמה הטובה, בקושי מופיעים בודהות.
-- **פירוק:** `kicchaṁ` – *kiccha* nom. sg. ("בקושי"); `saddhammassavanaṁ` – *saddhammassavana*, *saddhamma* + *savana* "hearing", nom. sg. ("נשמעת הדהרמה הטובה"); `buddhānamuppādo` – *buddhānamuppāda*, *buddhānaṁ* gen. pl. + *uppāda* "arising", nom. sg. ("מופיעים בודהות").
+> קשה לשמוע את הדהרמה הטובה, קשה היא הופעתם של בודהות.
+- **פירוק:** `kicchaṁ` – *kiccha* nom. sg. ("קשה"); `saddhammassavanaṁ` – *saddhammassavana*, *saddhamma* + *savana* "hearing", nom. sg. ("לשמוע את הדהרמה הטובה"); `buddhānamuppādo` – *buddhānamuppāda*, *buddhānaṁ* gen. pl. + *uppāda* "arising", nom. sg. ("הופעתם של בודהות").
 
 ### 183a
 `Sabbapāpassa akaraṇaṁ, | kusalassa upasampadā;`
@@ -107,8 +107,8 @@
 
 ### 187a
 `Api dibbesu kāmesu, | ratiṁ so nādhigacchati;`
-> גם בחשקים של אֵלִים אינו מגיע אל הנאה.
-- **פירוק:** `api` – *api* ("גם"); `dibbesu` – *dibba* "divine", loc. pl. ("של אֵלִים"); `kāmesu` – *kāma* loc. pl. ("בחשקים"); `ratiṁ` – *rati* acc. sg. ("אל הנאה"); `so` – *ta* nom. sg.; `nādhigacchati` – *nādhigacchati*, *na* + *adhigacchati* "to arrive at", pres. 3 sg. ("אינו מגיע").
+> גם בחשקים של אֵלִים הוא אינו מגיע אל הנאה.
+- **פירוק:** `api` – *api* ("גם"); `dibbesu` – *dibba* "divine", loc. pl. ("של אֵלִים"); `kāmesu` – *kāma* loc. pl. ("בחשקים"); `ratiṁ` – *rati* acc. sg. ("אל הנאה"); `so` – *ta* nom. sg. ("הוא"); `nādhigacchati` – *nādhigacchati*, *na* + *adhigacchati* "to arrive at", pres. 3 sg. ("אינו מגיע").
 
 ### 187b
 `Taṇhakkhayarato hoti, | sammāsambuddhasāvako.`
@@ -157,8 +157,8 @@
 
 ### 191b
 `Ariyaṁ caṭṭhaṅgikaṁ maggaṁ, | dukkhūpasamagāminaṁ.`
-> ואת הדרך האצילית, בת שמונה החלקים, המוליכה אל השקט מן הסבל.
-- **פירוק:** `ariyaṁ` – *ariya* acc. sg. ("האצילית"); `ca` – *ca* ("ו־"); `aṭṭhaṅgikaṁ` – *aṭṭhaṅgika*, *aṭṭha* "eight" + *aṅga* "limb", acc. sg. ("בת שמונה החלקים"); `maggaṁ` – *magga* acc. sg. ("את הדרך"); `dukkhūpasamagāminaṁ` – *dukkhūpasamagāmī*, *dukkha* + *upasama* + *gāmī* "going", acc. sg. ("המוליכה אל השקט מן הסבל").
+> ואת הדרך האצילית, בת שמונה החלקים, המוליכה אל השקטת הסבל.
+- **פירוק:** `ariyaṁ` – *ariya* acc. sg. ("האצילית"); `ca` – *ca* ("ו־"); `aṭṭhaṅgikaṁ` – *aṭṭhaṅgika*, *aṭṭha* "eight" + *aṅga* "limb", acc. sg. ("בת שמונה החלקים"); `maggaṁ` – *magga* acc. sg. ("את הדרך"); `dukkhūpasamagāminaṁ` – *dukkhūpasamagāmī*, *dukkha* + *upasama* + *gāmī* "going", acc. sg. ("המוליכה אל השקטת הסבל").
 - **הערות:** אלה ארבע האמיתות: הסבל, הופעתו, ההתגברות עליו, והדרך. *aṅga* הוא איבר של גוף; שמונת החלקים אינם נמנים בספר הזה.
 
 ### 192a
@@ -186,14 +186,14 @@
 
 ### 194a
 `Sukho buddhānamuppādo, | sukhā saddhammadesanā;`
-> נחת היא הופעתם של בודהות, נחת הוא הלימוד של הדהרמה הטובה;
-- **פירוק:** `sukho` – *sukha* nom. sg. ("נחת היא"); `buddhānamuppādo` – *buddhānamuppāda* nom. sg. ("הופעתם של בודהות"); `sukhā` – *sukha* nom. sg. fem. ("נחת הוא"); `saddhammadesanā` – *saddhammadesanā*, *saddhamma* + *desanā* "teaching", nom. sg. ("הלימוד של הדהרמה הטובה").
+> נחת היא הופעתם של בודהות, נחת היא שמלמדים את הדהרמה הטובה;
+- **פירוק:** `sukho` – *sukha* nom. sg. ("נחת היא"); `buddhānamuppādo` – *buddhānamuppāda* nom. sg. ("הופעתם של בודהות"); `sukhā` – *sukha* nom. sg. fem. ("נחת היא"); `saddhammadesanā` – *saddhammadesanā*, *saddhamma* + *desanā* "teaching", nom. sg. ("שמלמדים את הדהרמה הטובה").
 
 ### 194b
 `Sukhā saṅghassa sāmaggī, | samaggānaṁ tapo sukho.`
 > נחת היא האחדות של הקהילה, נחת הוא הלהט של המאוחדים.
 - **פירוק:** `sukhā` – *sukha* nom. sg. fem. ("נחת היא"); `saṅghassa` – *saṅgha* gen. sg. ("של הקהילה"); `sāmaggī` – *sāmaggī* "concord", nom. sg. ("האחדות"); `samaggānaṁ` – *samagga* gen. pl. ("של המאוחדים"); `tapo` – *tapas* nom. sg. ("הלהט"); `sukho` – *sukha* nom. sg. ("נחת הוא").
-- **הערות:** *tapo* הוא גם סיגוף: עם אחרים אפילו הוא נחת.
+- **הערות:** *tapo* הוא גם סיגוף: כשעושים אותו מאוחדים, גם הוא נחת.
 
 ## 195–196: אי אפשר למנות
 
@@ -207,14 +207,14 @@
 > שהתגברו על ההסתעפות, שחצו את הצער ואת הקינה –
 - **פירוק:** `papañcasamatikkante` – *papañcasamatikkanta*, *papañca* "spreading out" + *samatikkanta* "gone beyond", acc. pl. ("שהתגברו על ההסתעפות"); `tiṇṇasokapariddave` – *tiṇṇasokapariddava*, *tiṇṇa* "crossed" + *soka* + *pariddava* "lament", acc. pl. ("שחצו את הצער ואת הקינה").
 - **הערות:** *papañca*: מה שמתפשט ומתארך, ולכן גם עיכוב; המילון הפאלי הדיגיטלי: התרבות המחשבות. ראו 254.
-- **הערת שוליים:** ההסתעפות (*papañca*): המחשבות שמולידות מחשבות, בלי סוף.
+- **הערת שוליים:** ההסתעפות (*papañca*): לפי המילון, מחשבות שמולידות עוד מחשבות.
 
 ### 196a
 `Te tādise pūjayato, | nibbute akutobhaye;`
-> מי שחולק הוקרה לאנשים כאלה, הכבויים, שאין מניין יבוא להם פחד –
-- **פירוק:** `te` – *ta* acc. pl.; `tādise` – *tādisa* acc. pl. ("לאנשים כאלה"); `pūjayato` – *pūjayati* pres. part. gen. sg. ("מי שחולק הוקרה"); `nibbute` – *nibbuta* acc. pl. ("הכבויים"); `akutobhaye` – *akutobhaya*, *a-* + *kuto* "from where" + *bhaya*, acc. pl. ("שאין מניין יבוא להם פחד").
+> מי שחולק הוקרה לאנשים כאלה, הכבויים, שמשום מקום לא יבוא להם פחד –
+- **פירוק:** `te` – *ta* acc. pl.; `tādise` – *tādisa* acc. pl. ("לאנשים כאלה"); `pūjayato` – *pūjayati* pres. part. gen. sg. ("מי שחולק הוקרה"); `nibbute` – *nibbuta* acc. pl. ("הכבויים"); `akutobhaye` – *akutobhaya*, *a-* + *kuto* "from where" + *bhaya*, acc. pl. ("שמשום מקום לא יבוא להם פחד").
 
 ### 196b
 `Na sakkā puññaṁ saṅkhātuṁ, | imettamapi kenaci.`
-> איש אינו יכול למנות את הזכות, גם לא (לומר) "כך וכך היא".
-- **פירוק:** `na` – *na* ("אינו"); `sakkā` – *sakkā* "it is possible" ("יכול"); `puññaṁ` – *puñña* acc. sg. ("את הזכות"); `saṅkhātuṁ` – *saṅkhāti* inf. ("למנות"); `imettaṁ` – *ima* + *ettaṁ* "this much" ("כך וכך היא"); `api` – *api* ("גם"); `kenaci` – *kaci* instr. sg. ("איש").
+> איש אינו יכול למנות את זכותו, גם לא (לומר) "כך וכך היא".
+- **פירוק:** `na` – *na* ("אינו"); `sakkā` – *sakkā* "it is possible" ("יכול"); `puññaṁ` – *puñña* acc. sg. ("את זכותו"); `saṅkhātuṁ` – *saṅkhāti* inf. ("למנות"); `imettaṁ` – *ima* + *ettaṁ* "this much" ("כך וכך היא"); `api` – *api* ("גם"); `kenaci` – *kaci* instr. sg. ("איש").
