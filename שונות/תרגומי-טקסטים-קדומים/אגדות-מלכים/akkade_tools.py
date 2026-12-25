@@ -109,7 +109,7 @@ _LIC = {   # a string of an inherited gate's pattern: what licenses it here
     '(טוב|': r'damq|ṭāb', '(השליך|': r'nadû|id-di', 'קרא': r'še₂₁|sa₄|nabû', '(תועבה|': r'ikkib', '(גבול|': r'pāṭ|bala-ri',
     '(משיח|': r'PA₄-ŠEŠ|pašīš|gudu₄', '(סוף|': r'—', '(כבד|': r'DUGUD|kabt', '(צלם': r'DUL₃|ALAM|alan', 'ברך|': r'ik-ru-ub|karāb|šu₁₂',
     '(אבר|': r'—', 'עולם': r'—', '(נשבע': r'u[₂₃]-ma|tamû|it-ma₂', '(שבועה': r'māmīt|tamû', '(גן|': r'ma₂-gan|kiri₆',
-    '(עליון|': r'a-li₂|igi-nim', '(בור|': r'bu₂-ra-at', '(לבנה|': r'SIG₄|libn', '(היכל': r'E₂-GAL', '(נכרי|': r'na-ka₃?-r|nakr|LU₂-lam', '(ראם|': r'AM\b|rīm', '(גורל|': r'šīmt|NAM-TAR',
+    '(עליון|': r'a-li₂|igi-nim|an-ta', '(בור|': r'bu₂-ra-at', '(לבנה|': r'SIG₄|libn', '(היכל': r'E₂-GAL', '(נכרי|': r'na-ka₃?-r|nakr|LU₂-lam', '(ראם|': r'AM\b|rīm', '(גורל|': r'šīmt|NAM-TAR',
 }
 _G = {k: v + [lic for s, lic in _LIC.items() if s in k and lic != '—'] for k, v in kt.RESERVED_R8.items()}
 for _k in KEYS:

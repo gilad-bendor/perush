@@ -1081,7 +1081,7 @@ Other names: transcribed from the base, and recorded in `project.md`.
 | FA6 | `LUGAL / KALAM-MA` | `מלך / הארץ` | |
 | FA7 | `ki-ib-ra-t(im\|um\|um₈) / ar-ba-(im\|um)` | `הקצוות / הארבע` | as RB.3 |
 | FA8 | `iš₁₁-ar( \|$)` | `ניצח` | *išʾar*, with `במלחמה` for *in* REC169 / KASKAL (*tāḫāzum*); the one beaten is its object: `במלחמה / את אוּרוּךְ / ניצח`; RA.o11 |
-| FA9 | `SAG-GEŠ-RA( \|$\|-ni\|-su)` | `קטל\|לקטול` | *nêrum*, written out in N26 (*en-ar*); said of a city as of a man: RB.17 `את אוּרוּךְ קטל`; the city is slain |
+| FA9 | `SAG-GEŠ-RA( \|$\|-ni\|-su)` | `קטל\|קוטל\|לקטול` | *nêrum*, written out in N26 (*en-ar*); said of a city as of a man: RB.17 `את אוּרוּךְ קטל`; the city is slain |
 | FA10 | `I₃-GUL-GUL` | `הרס` | the walls |
 | FA11 | `ŠU-DU₈-A( \|$)` | `אסר` | *kamûm*, written out in N6, N9 (*i-ik-mi*): `אסר`, the word of the bound man |
 | FA12 | `u-sa-am-qi.?-it` | `הפיל` | *ušamqit*; its noun *mi-qi₄-tim* `הנופלים` |
@@ -1093,9 +1093,9 @@ Other names: transcribed from the base, and recorded in `project.md`.
 | FA18 | `1\(u\) la₂ 1\(aš\) REC169 / in MU 1` | `בתשע מלחמות / בשנה אחת` | *šāʾir* `המנצח` before it |
 | FA19 | `ma-ḫi-ra / la i-di₃?-nu` | `יריב / לא נתן לו` | Enlil gave him no rival |
 | FA20 | `DUL₃-su₄? / ib-ni` | `צלמו / בנה` | *ṣalamšu ibnī-ma* [cognate צלם, Gen 1:26–27; *banûm* is `בנה`, never `ברא`] |
-| FA21 | `DUL₃-mi-me / i-qa₂-bi` | `"צלמי(,)? / יאמר` | the usurper's words; *-mi* marks quotation |
+| FA21 | `DUL₃-mi-me / i-qa₂-bi` | `צלמי,? / יאמר` | the usurper's words; *-mi* marks quotation |
 
-Strings without a regex: {d}EN.LIL₂ / DI.KU₅-*su* / *i-di₃-nu-ma* `כאשר אנליל / את דינו / דן`; *in* DI.KU₅ / DN `בדין / אנוניתו`; {geš}TUKUL-*ki₂-su* / *in ti-a-am-tim* / I₃.LUḪ `את נשקיו / בים / רחץ`; the Upper Sea and the Lower `הים / העליון / … / התחתון`; *in* SI.GAR-*rim₃* / *a-na* KA₂ / {d}EN.LIL₂ / *u-ru-us₂* `בסוגר / אל שער / אנליל / הוביל אותו` (Ezek 19:9 `בַסּוּגַר` [cognate]); *maḫ-ri₂-iš* {d}EN.LIL₂ `לפני / אנליל`; *maḫ-ri₂-iš* / *i₃-li₂-su* / *e / a* DU `לפני / אֵלוֹ / אַל יתהלך` (caption R4 128 *a₂-li₂-ik maḫ-ri₂-su* `ההולך / לפניו` decides DU = *alākum*); NITA / *u₃* / MU / *a i-di₃-na-sum₆* `בן זכר / ו־ / שֵׁם / אַל יתנו לו`; *u-su-ṣi₂-am-ma* `הוציא`; *a-di₃-ma pu-ti / ti-a-am-tim* `עד / שולי / הים` (*pūtum* "front, edge"; `שפה` is reserved); *ša iš-tum da-ar / si-ki-ti ni-si₁₁* `אשר מאז ומעולם`-type wording without `עולם` (gated): `אשר מאז / דורות, / מאז היות / האנשים`; *sar in sar-ri₂ / ma-na-ma* `מלך במלכים, / איש`.
+Strings without a regex: {d}EN.LIL₂ / DI.KU₅-*su* / *i-di₃-nu-ma* `כאשר אנליל / את דינו / דן`; *in* DI.KU₅ / DN `בדין / אנוניתו`; {geš}TUKUL-*ki₂-su* / *in ti-a-am-tim* / I₃.LUḪ `את נשקיו / בים / רחץ`; the Upper Sea and the Lower `הים / העליון / … / התחתון`; *in* SI.GAR-*rim₃* / *a-na* KA₂ / {d}EN.LIL₂ / *u-ru-us₂* `בסוגר / אל שער / אנליל / הוביל אותו` (Ezek 19:9 `בַסּוּגַר` [cognate]); *maḫ-ri₂-iš* {d}EN.LIL₂ `לפני / אנליל`; *maḫ-ri₂-iš* / *i₃-li₂-su* / *e / a* DU `לפני / אֵלוֹ / אַל יעמוד` (DU read GUB, *izuzzum*, with MAD 3; the captions' `ההולך / לפניו` is written *a₂-li₂-ik*); NITA / *u₃* / MU / *a i-di₃-na-sum₆* `בן זכר / ו־ / שֵׁם / אַל יתנו לו`; *u-su-ṣi₂-am-ma* `הוציא`; *a-di₃-ma pu-ti / ti-a-am-tim* `עד / שולי / הים` (*pūtum* "front, edge"; `שפה` is reserved); *ša iš-tum da-ar / si-ki-ti ni-si₁₁* `אשר מאז ומעולם`-type wording without `עולם` (gated): `אשר מאז / דורות, / מאז היות / האנשים`; *sar in sar-ri₂ / ma-na-ma* `מלך במלכים, / איש`.
 
 ### 17.4 Titles, offices, words
 | Source | Hebrew | Note |
@@ -1112,3 +1112,7 @@ Strings without a regex: {d}EN.LIL₂ / DI.KU₅-*su* / *i-di₃-nu-ma* `כאש�
 
 ### 17.5 Reserved and gated (`akkade_tools.py`, RESERVED_A, beside §13.4)
 Never: `כבש` "conquer" (it would hide the slaying), `נחלה`, `גלות` / `הגלה`, `צדק`, `חסד`, `נגיד`, `שופט`, `נביא`, `בחר`, `תפילה`. Gated: `סוגר` SI.GAR; `צלם` DUL₃ / ALAM; `תבנית` *tamšīlu*; `שלל` NAM.RA; `זרע` NUMUN; `לוח` DUB; `מלאכה` *šipru*; `מרד` *nabalkutu*, *nakāru* (prefer `התנכר`).
+
+### 17.6 Merged from the parts
+**Part 1 (SR, 2026-12-25).** The table of strings and the names in `15-כתובות-סרגון-ובניו/project.md` ("Decisions", "Proposals") are accepted and bind parts 2 and 3. Above all: *mamman* / *manāma* … `איש אשר …`; *uḫḫurum* `יְאַחֵר` ★ (crime and punishment alike); *bêlum* `מָשַׁל` ★ / *bēlum* `בעל`; *kullum* `החזיק`; *paḫārum* `נאסף`; *šapākum* `שפך`, *birūtum* `גַּל`; *mitḫuṣum* `נאבק`; *abartum* `עֵבֶר` ★; *dekûm* `הֵעִיר` ★; *rakāsum* `קשר`, *kārum* `רציף`; *napālum* `חצב`; *inu* + noun `בעת`, + clause `כאשר`; *in* of a place left `מ־`; *a-na* alone after a verb in *-ma* `ו־` / `ול־`; the usurper: `איש אשר / את שם / … / יסלק, / ועל צלם / … / את שמו / ישׂים, / "צלמי," / יאמר –`; `אנליל, / בעל / הצלם הזה`; the oath `אני נשבע: / לא שקרים הם, / אך אמת`.
+Coordinator's decisions: DU in the last curse is GUB `יעמוד`; SAG-GEŠ-RA before its object is a participle, `קוטל`.
