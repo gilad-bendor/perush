@@ -39,7 +39,7 @@ Vocalize at the first occurrence in each file; **always** where marked ★ (they
 | Enlil; Ninlil | אֶנְלִיל; נִינְלִיל | |
 | Bēlet-ilī; Bēlet-ṣēri | בֵּלֶת־אִילִי; בֵּלֶת־צֵרִי | Bēlet-ṣēri "Lady of the steppe", scribe of the netherworld. |
 | Ištar; Dumuzi; Nanaya; Kanisurra | אִשְׁתַּר; דּוּמוּזִי; נַנָּיָה; כַּנִיסוּרָּה | Kanisurra *bēlet kaššāpāti* (V 56): note נחום ג:ד `בַּעֲלַת כְּשָׁפִים`. |
-| Nergal; Ereškigal; Lugalirra; Meslamtaea | נֶרְגַּל; אֶרֶשְׁכִּיגַל; לוּגַלִירָּה; מֶסְלַמְתַּאֵאָה | |
+| Nergal; Ereškigal; Lugalirra; Meslamtaea | נֵרְגַּל; אֶרֶשְׁכִּיגַל; לוּגַלִירָּה; מֶסְלַמְתַּאֵאָה | |
 | Ninurta; Gula | נִינוּרְתָּה; גּוּלָה ★ | `גולה` = "exile". Gula as a star (IV 55) the same. |
 | Ningirima; Ningišzida; Siris; Enbilulu; Nintinugga; Ninšiku | נִינְגִּירִימָה; נִינְגִּישְׁזִידָה; סִירִיס; אֶנְבִּילוּלוּ; נִינְתִּינוּגָּה; נִינְשִׁיכּוּ | |
 | Tišpak; Uraš; Lugaledinna; Latarak; Muḫra; Papsukkal; Pālil; Ningirsu; Uru | תִּשְׁפַּךְ; אוּרַשׁ; לוּגַלְאֶדִינָּה; לָטָרַק; מוּחְרָה; פַּפְּסוּכַּל; פָּלִיל; נִינְגִּירְסוּ; אוּרוּ | |
@@ -623,3 +623,69 @@ in **הקבלה**. **Traps:** `דָּמוּ`, `גּוּלָה`, `שַׁכַּן`
   *dakāšu* `דחק`. Splits by sense, recorded: *redû* `רדף` / `מלווה` / `נהג`; *nagāšu* `הלך אל`, Gtn `הולך והולך`; *ṣītu* `מוצא` / `*חום־השמש*`. A page's **vocabulary by line** in SEAL (`node-<N>.md`, "Catalogue") glosses words that have no line lemma: look there before calling a word opaque.
 
 **2026-12-23 harmonization (after Round 12):** *bāštu* / *bāltu* `הדר` (was `גאווה`): Maqlû VII 57, 64, 172, VIII B+9, AN2.8 (beside it *šurruḫu* keeps `פיאר`, VII 57, 65); *idāti ittāti* `סימנים, אותות`: VII 118; *hengallaša* `שִׁפְעָתָהּ`: VII 77e, 136; *qimmatu* of a person `תלתלים`: VI 97, 101 (of a tree `צמרת`, I 21); *šitammuru* `העריץ`: VI 125. Kept: *sūqu* `שוק` [cognate] beside *rebītu* `רחוב` (Maqlû) and *sulû* `מסילה` (Maqlû) / `רחוב` (the old incantations); *kapāru* `קינח` / `כיפר` by sense; *anzanuzû* transcribed (`reports/round-12/harmonization-batch-A.md`).
+
+## 13. Three ritual texts (Round 14 run 5, 2026-12-25; projects 3–5)
+
+`3-בית-מסרי/` (key BM, our composite of the tablets, 297 lines), `4-פניית-מרדוך-לשדים/` (MA, eBL, 245), `5-טקס-האכיתו/` (AK, SEAL's four tablets, 340). §1–§12 bind them; then
+`../הימנונות-ותפילות-אכדיים/renderings.md` (§2, §4, §7: Marduk, the prayers), `../סיפורי-הבריאה-המסופוטמיים/renderings.md` (Enūma eliš), `../ספרות-החכמה-והצדיק-הסובל/renderings.md`; guidelines §6.7 wins over all.
+Fixed by the coordinator **before the first line**. *(draft)* = "look for", never "translate as": the translator reads the transliteration first and may revise it at its first copy, with a reason.
+
+### 13.1 Names (★ = vocalized at every occurrence; the rest at the first occurrence in a key)
+| Source | Hebrew | Note |
+|---|---|---|
+| Asalluḫi; Marduk; Ea / {d}BE; Enki; Šamaš ★; Sîn ★; Nuska; Girra ★ ({d}GIŠ.BAR, BIL.GI); Nergal ({d}U.GUR, GIR₃.UNUG.GAL); Ereškigal; Ninurta; Gula ★; Ištar; Adad; Bēlet-ilī; Bēlet-ṣēri | אֲסַלּוּחִי; מַרְדּוּךְ; אֵאָה; אֶנְקִי; שַׁמַשׁ; סִין; נוּסְכּוּ; גִּירָה; נֵרְגַּל; אֶרֶשְׁכִּיגַל; נִינוּרְתָּה; גּוּלָה; אִשְׁתַּר; אֲדַד; בֵּלֶת־אִילִי; בֵּלֶת־צֵרִי | as §1 |
+| Lugalgirra; Meslamtaea; Narudu; Išum ★; Ningirim(a); Kusu ★; Ninagal; Ningublaga; Šulšagana; Ningišzida; Bidu / Nedu ★; Lulal; Latarak; Ḫendursaga; Usmû / Ara; Madānu; Namtar; Allatu; Laḫmu ★, Laḫāmu; Enkummaḫ | לוּגַלִירָּה; מֶסְלַמְתַּאֵאָה; נָרוּדוּ; אִישׁוּם; נִינְגִּירִימָה; כּוּסוּ ("his cup"); נִינַגַל; נִינְגּוּבְּלַגָּה; שׁוּלְשַׁגַּנָּה; נִינְגִּישְׁזִידָה; בִּידוּ ("in his hand") / נֵדוּ; לוּלַל; לָטָרַק; חֶנְדּוּרְסַגָּה; אוּסְמוּ / אָרָה; מַדָּאנוּ; נַמְתָּר; אַלָּתוּ; לַחְמוּ, לַחָמוּ; אֶנְכּוּמַּח | the Hebrew form is the tablet's: Bidu and Nedu are one doorkeeper, a note |
+| Bēl ★; Bēltīya; Zarpānītu; Nabû ★ | בֵּל; בֵּלְתִּיָּה; צַרְפָּנִיתוּ; נָבוּ | *Bēltīya* "my Lady" is Zarpānītu's name in this ritual: a footnote. *Bēl* as a name; *bēlu* the noun `אדון` |
+| Esagil; Ezida; Euʾul; Eumuša; Eḫursagtila; Eanna; Babylon; Borsippa; Eridu; Uruk; Nippur; Kiš ★; Adab; Šuruppak; Lagaš | אֵסַגִּיל; אֵזִידָה; אֵאוּאוּל; אֵאוּמוּשָׁה; אֵחוּרְסַגְתִּילָה; אֵאַנָּה; בָּבֶל; בּוֹרְסִפָּה; אֶרִידוּ; אוּרוּךְ; נִיפּוּר; כִּישׁ; אֲדַבּ; שׁוּרוּפַּךְ; לַגַשׁ | |
+| the sages: U-anna; U-anne-dugga; Enmedugga; Enmegalamma; Enmebulugga; An-Enlilda; Utuabzu | אוּאַנָּה; אוּאַנֶּדוּגָּה; אֶנְמֶדּוּגָּה; אֶנְמֶגַלָמָּה; אֶנְמֶבּוּלוּגָּה; אַנֶנְלִילְדָּה; אוּתוּאַבְּזוּ | **The Uruk list of kings and sages binds** (`../סיפורי-המבול-המסופוטמיים/6-אזכורי-המבול/annotated.rtl.md` §9, o 1–8; there U₄-{d}60 `אוּאַן`, the tablet's other spelling of U-anna, Berossus's `אואנס`: one note) |
+| Nungalpiriggaldim; Piriggalnungal; Piriggalabzu; Lu-Nanna; Enmekar (Enmerkar); Šulgi | נוּנְגַּלְפִּירִיגַּלְדִּים; פִּירִיגַּלְנוּנְגַּל; פִּירִיגַּלְאַבְּזוּ; לוּ־נַנָּה; אֶנְמֶרְכַּר; שׁוּלְגִּי | after the Uruk list's `נוּנְגַּלְפִּירִיגַּל` (o 8) |
+| the days (*ūmu* as a figure's name) | יוֹם + its epithet | `היום הטוב, …`: a day that is a being; one footnote |
+| the demons in the lists: *šēdu, utukku, alû* ★*, eṭemmu* ★*, gallû* ★*, ilu lemnu, rābiṣu, lamaštu, labāṣu, aḫḫāzu, lilû, lilītu, ardat lilî, namtaru, asakku* | שֵׁדוּ, אוּטוּכּוּ, אַלּוּ, אִט, גַּלּוּ, אֵל רע, רוֹבֵץ, לַמַשְׁתּוּ, לַבָּצוּ, אַחָּזוּ, לִילוּ, לִילִיתוּ, עַלְמַת־לִילוּ, נַמְתָּר, אַסַּכּוּ | §10.1, §12.1. The **good** *šēdu* / *lamassu* `רוּחַ־מָגֵן` / `אֵלַת־מָגֵן` |
+
+### 13.2 Words
+| Akkadian / Sumerian | Hebrew | Reason |
+|---|---|---|
+| *apkallu*, NUN.ME, abgal | חָכָם, החכמים | §1. "The seven sages" `שבעת החכמים` |
+| *bīt mēseri* (the title) | בֵּית מֵסֵרִי ★ | transcribed; "the house of enclosure" in the introduction |
+| *ṣalmu*, NU, alan (a figure) | צֶלֶם ★ | one word for every figure, drawn, of wood or of clay |
+| *urigallu*, {gi}uri₃-gal | אוּרִיגַלּוּ, pl. האוּרִיגַלּוּ | a reed standard; transcribed, a footnote |
+| *mašḫulduppû*, *nigkalagû*, *gizillû*, *nignakku*, *egubbû*, *til-le-e* | מַשְׁחוּלְדוּפּוּ; תוף־הארד *(draft)*; אבוקה; מקטרת; כלי מי הקודש is forbidden → כלי מי הטוהר *(draft)*; … | §3–§5 where they have the word |
+| *ḫurdû / mukīl rēš lemutti*, SAG.ḪUL.ḪA.ZA | המחזיק בראש לרעה *(draft)* | a demon's name whose sense is clear: translated |
+| *kullu, na-du-u₂ ši-ip-tu, tummu, tamû* D | §3 | *nīš DN* `בְּנֶפֶשׁ DN` |
+| *ina bīti / zumur bīti (SU E₂)* | מגוף הבית | the house has a body, as in the Akkadian: keep it |
+| *kuppuru* | כִּיפֵּר ★ (`יְכַפֵּר את הבית`, `תְּכַפֵּר`) | [cognate] ↔ Lev 16:16, 20; Ezek 45:20 `וְכִפַּרְתֶּם אֶת הַבָּיִת`. The act is wiping: say so in a footnote. (§12.5: `קינח` of a newborn) |
+| *pagru* of the sheep; *immeru*, UDU.NÍTA; *ṭābiḫu* | פֶּגֶר ★; כבש; הטבח | [cognate]s; the text has a sheep, not a ram and not a goat |
+| *ḫâbu*, *ḫuppu* (of a temple) | מירק, מירוק | "scour, cleanse"; `חיטא` (Lev 14:49) is the apparatus's; *ullulu* `טיהר`, *ubbubu* `ניקה` |
+| *ṣēru*, EDIN | השדה | never `מדבר` (Lev 16:21–22) |
+| *lētu*, *maḫāṣu* | לחי, מָחַץ | [cognate]s, as in the laws |
+| *dīmtu*; *salāmu*; *zenû / ezēzu* | דמעה; the hymns' word *(look it up)*; אנף / זעם | read who weeps, who is well disposed, in which tense |
+| *šešgallu* | הַשֶּׁשְׁגַּלּוּ | the priest's title, transcribed ("elder brother"): `האח הגדול` is a television programme, `הכוהן הגדול` is Lev 21's. A footnote |
+| *ērib bīti*; *kalû*; *nāru*; *mašmaššu*; *mārū ummâni*; *nagāru, kutimmu, qurqurru, išparu* | באי־הבית; המקוננים *(draft)*; הזמרים; המלחש; בני האומנים *(draft)*; נגר, צורף, חרש־המתכת *(draft)*, אורג | |
+| *ṣābī kidinni*; *šubarrû*; *kidinnu* | אנשי־החסות; פְּטוֹר; | §6.7 (2026-10-23) |
+| *parṣu*; *kīma ša ginâ*; *naqbītu*; *ikribu*; *šuʾillakku* | פולחן; כסדר הקבוע *(draft)*; אמירה; תפילה; נשיאת־יד | |
+| *gadalalû*; *agû*; *ḫaṭṭu*; *kippatu*; *miṭṭu*; *šubtu*; *paššūru* | מסך הפשתן *(draft)*; כתר; שרביט; חוג *(a ring: look)*; אַלָּה ★; מושב; שולחן | `פרוכת` never |
+| *bēru* (of time), *bēr mūši* | בֵּרוּ ★ | a double hour: a footnote |
+| *Enūma eliš* (the poem recited) | `"אֵנוּמָה אֵלִישׁ"` | the title, in quotation marks; a footnote with the creation corpus's Hebrew of its first line |
+| *šasû* "call (a craftsman)" | קרא ל־ | by sense, a recorded split from Maqlû's `צעק`; the gate has the licence |
+| the stars | §1 where they stand; a common noun in Hebrew, a name transcribed | the modern identification in the note only as SEAL gives it |
+
+### 13.3 Formulas (every copy counted at the end; `incant_tools.py formulas`)
+| Source | Hebrew |
+|---|---|
+| *anāku Asalluḫi* + a title / + *ša* … (MA 10–107) | `אני אסלוחי, …` / `אני אסלוחי, אשר …`; the line ends with a comma but at the end of a sense |
+| *lū ša kīma X tattana…ā* (MA 8'–63') *(draft)* | `או אתם אשר כ־X …ים ו…ים,`: the Gtn shown by doubling (§12.5), the plural "you" shown; one frame for all ninety lines |
+| *lū ša ana pān marṣi …* ; *lū ša marṣa annanna …* ; *lū ša ina rēš marṣi …* ; *lū ša … lā tīšâ* | one string each, with a slot |
+| *lissuḫkunūši Asalluḫi*; *utammīkunūši Asalluḫi*; *liddinkunūši …* | `יִנְסַח ★ אתכם אסלוחי, …`; `השבעתי אתכם באסלוחי, …` (the god is the accusative "by": §12.5 R3); `ייתן אתכם …` |
+| *lū X lū Y* | `בין X, בין Y` (Maqlû) |
+| GIM an-nam ŠID-u₂ ana IGI … ki-a-am ŠID-nu | `כאשר מנית את זה, לפני … כך תמנה:` *(draft; the first copy fixes it)* |
+| *ṭī-du-ma anāku lā īdû* (BM2.28–31) | `את … ידעת, ואני לא ידעתי` *(draft; the tense!)* |
+| al-gub-ba ‖ *iz-za-zu* (BM3) | `(ה)עומד …` one string with a slot |
+| umun-ĝu₁₀ umun-ĝu₁₀ ḫuĝ (AK 301–315); gašan-ĝu₁₀ mu-ne (324–332) | `אדוני, אדוני, נוּחַ!`; `"גבירתי" שמה` *(drafts)* |
+| the frame of a day (AK 1–4, 157–159, 217–221, 285–288); the opening of the gates (36–40, 184–187, 276–278, 334–337) | one string per clause, the same in every copy; a difference in the Akkadian shown |
+
+### 13.4 Reserved for the apparatus (never in a `>` line; checked)
+Besides §8 and §12.4: Leviticus 16 and 14's `שעיר`, `עזאזל`, `פרוכת`, `כפורת`, `קודש`, `חטאת`, `חיטא`, `מדבר`, `ארץ גזרה`, `איש עתי`, `מחנה`; `ראש השנה`, `יום הכיפורים`, `כוהן גדול`, `משיח`; Isaiah 6's `שרפים`, and `כרובים`, `מלאך`; Genesis 6's `נפילים`, `בני האלוהים`, `חנוך`;
+Exodus 12's `משקוף`, `פסח`. **Traps:** `יִנְסַח` ("will draft"), `כּוּסוּ`, `בִּידוּ`, `גַּלּוּ`, `אַלּוּ`, `בֵּל`, `נָבוּ`, `צֶלֶם` / `צלמי`, `יְכַפֵּר`, `פֶּגֶר`, `נוּחַ`, `חַכּוּ`, `הַזֶּה` / `הִזָּה`.
+
+### 13.5 Merged from the parts
+(The coordinator adds one record per part.)
