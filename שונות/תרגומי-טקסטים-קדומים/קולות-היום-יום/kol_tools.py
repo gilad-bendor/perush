@@ -222,7 +222,7 @@ FORMULAS = [
     (_br(r'en₃-du'), r'זמר', '*en₃-du* = `זִמְרָה` (harmonization 2026-10-21)'),
     (_br(r'šem-bi|šembi|šim-bi'), r'פו[ךכ]', '*šembi* = `פּוּךְ` (harmonization 2026-10-21)'),
     (_br(r'a-ra-zu'), r'תחנו[ןנ]', '*a-ra-zu* = `תַּחֲנוּן` (harmonization 2026-10-21)'),
-    (_br(r'su-uk-ka-al|sukkal|SUKKAL'), r'וזיר', '*sukkallu* / *sukkal* = `וְזִיר` (harmonization 2026-10-21)'),
+    (r'(?<!sal-)(?:' + _br(r'su-uk-ka-al|sukkal|SUKKAL') + ')', r'וזיר', '*sukkallu* / *sukkal* = `וְזִיר` (harmonization 2026-10-21)'),
 ]
 
 

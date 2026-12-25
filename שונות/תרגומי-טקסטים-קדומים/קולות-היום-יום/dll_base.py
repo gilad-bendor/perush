@@ -2,7 +2,7 @@
 
 SEAL's "DLL" project edits every tablet by itself and has no composite. The scribes rule a line between the songs, and a
 song has the same lines in the same order on every tablet that has it; but the order OF the songs differs (RT5 and Ass. 13
-give three of them in opposite orders). So the composite is made song by song, never as one text. SPEC names, for every
+give three of them in opposite orders). Two songs break the rule on RT5 alone: SIN 8–10 stand there before 4–7, KIN 9 before 7–8. So the composite is made song by song, never as one text. SPEC names, for every
 line of a song, the manuscript lines that carry it; the rest is rule:
   1. the lead of a song (its wording, spelling, line division) = the tablet with the most preserved words in that song;
      a line the lead lacks, or has with fewer than 80 % of the best tablet's preserved words, comes from the best one;
@@ -40,7 +40,7 @@ NODES = {
 # Songs. One line per composite line: references separated by `;`, a reference = SIGLUM label[+label] (`+` = the line is
 # written on two or more lines there). A reference in parentheses gives only the words that match (the line is quoted there
 # inside something else). A line `=text | references` gives the text itself, where two tablets keep the two halves of a line
-# (KIN 12, 13); `check` holds it to the same rule.
+# (KIN 12, 13; HAR 7) or the rule's word match went wrong (EQU 1); `check` holds it to the same rule.
 SPEC = {
     'KIN': ('טקס הקינה', """
 B1 1; RT5 i1; A1 i1+i2; (RT5 i2)
@@ -67,7 +67,7 @@ B17 i11'; RT5 i20; A1 i38+i39; A6 i'14'; A16 i7'+i8'
 B17 i12'; RT5 i21; A6 i'15'; A16 i9'+i10'
 B17 i13'; RT5 i22; A1 i40+i41; A6 i'16'; A16 i11'+i12'"""),
     'EQU': ('אל האֶקוּלוּ', """
-B17 i14'; RT5 i23; A1 i42+i43; A16 i13'
+=a-na e₄-qu-le-e {A} te-ba-a-ku! al-lak itti(ki)-iá al-ka […] | B17 i14'; RT5 i23; A1 i42+i43; A16 i13'
 B17 i15'; RT5 i24; A1 i44; A6 i'17'
 B17 i16'; RT5 i25; A1 i45+i46
 B17 i17'; RT5 i26; A1 i47+i48
@@ -205,7 +205,7 @@ B5 i'14'; B4 4'; A5 i'1'+i'2'; B9 r.i'3'
 B5 i'15'; B4 5'; B9 r.i'4'
 B5 i'16'; B4 6'; A5 i'5'+i'6'; B9 r.i'5'
 B5 i'17'; B4 7'; A5 i'7'+i'8'; B9 r.i'6'
-B5 i'18'; B4 8'; A5 i'9'+i'10'; B9 r.i7'"""),
+=šu-ú ra-ḫi-ṣu šá ki-ba-a-tú ba-tu-la-tu mar-ti muškēnu(maš.en.kak) | B4 8'; B5 i'18'; A5 i'9'+i'10'; B9 r.i7'"""),
     'WAL': ('כמו חומה', """
 A5 i'11'+i'12'; B5 i'19'; A14 1'; B9 r.i'8'
 B9 r.i'9'; A5 i'13'+i'14'; A14 2'; B5 i'20'
