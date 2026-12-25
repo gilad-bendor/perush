@@ -10,3 +10,7 @@ Until then they are skipped, and the round goes on without them. If you approve 
 
 ## For Round 15
 - **Run 3, ZH8:** the Zhuangzi, the seven Inner Chapters (some 2,970 lines): on the same list.
+
+## Matters of taste (nothing is blocked; each stays as it is unless you prefer otherwise)
+1. **Papyrus Ebers, the drugs:** a name that the Egyptian builds from plain words is translated even where a plant has been proposed (`פרי־שיער` "hair-fruit", for which the edition proposes juniper berries; `ההגנה־הגדולה`). The alternative: the proposed plant in the line, the Egyptian picture in the glossary.
+2. **Papyrus Ebers, the illnesses:** the four commonest evils, which nobody can identify, are transcribed (`וֶחֶדוּ`, `וֶחָאוּ`, `סֶתֶת`, `עָאַע`).
