@@ -612,7 +612,7 @@ byte (`verify WE` checks it); the dossier is **not** edited from here: a revisio
 | Rd-ḏd.t; Wsr-kꜣ=f, Sꜣḥ-Rꜥ, Kꜣkꜣj | `רוּדְגֶ׳דֶת`; `וֹסֶרְכָּאֶף`, `סָאחוּרַא`, `כָּאכָּאי` | the three kings' mother and the kings |
 | Zꜣ-nh.t (Sinuhe) | `סִינוּהֶה` | "son of the sycamore" (a note); the Hebrew usage |
 | Z-n-wsr.t, Jmn-m-ḥꜣ.t | `סֶנוּסֶרֶת`, `אַמֶנֶמְחַת` | `שְׂנֻסֶרֶת` rejected |
-| Rṯnw (Retjenu), Jꜣꜣ (Yaa), Qdm (Qedem), Kpnj (Byblos) | `רֶצֶ׳נוּ`, `יָאָא`, `קֶדֶם` ★, `כֶּפֶּנִי` | Qedem: the Bible's `קֶדֶם` (Gen 25:6, 29:1 `אֶרֶץ בְּנֵי קֶדֶם`) [equivalent], always vocalized ("east, before"); Byblos = `גְּבַל` (Ezek 27:9) in the note |
+| Rṯnw (Retjenu), Jꜣꜣ (Yaa), Qdm (Qedem), Kpnj (Byblos) | `רֶצֶ׳נוּ`, `יָאָא`, `קֶדֶם` ★, `גְּבַל` ★ (until 2026-12-25 `כֶּפֶּנִי`) | Qedem: the Bible's `קֶדֶם` (Gen 25:6, 29:1 `אֶרֶץ בְּנֵי קֶדֶם`) [equivalent], always vocalized ("east, before"); Byblos = `גְּבַל` (Ezek 27:9) in the note |
 | ꜥmw-nnšj (Ammunenshi) | `עַמּוּנֶנְשִׁי` | the West Semitic name in the note (*ʿAmmu-…*) |
 | ꜥꜣm.w (Asiatics) | `הָעַאמוּ` | transliterated (a people word; "Asiatics" a note); not `עַם`, not `כְּנַעֲנִים` |
 | ḥqꜣ (ruler) | `שַׁלִּיט` (§10.11.7) | `ḥqꜣ ḫꜣs.wt` "ruler of the foreign lands" = `שַׁלִּיט אַרְצוֹת־הַנֵּכָר` (the source of "Hyksos": a note) |
