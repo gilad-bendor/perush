@@ -137,3 +137,16 @@ DEAPS/*
 # Rozzi 2024 (CC BY 4.0): the PDF and its text extraction are re-obtained, our two tables are committed
 Rozzi-2024--Akkadian-Great-Hymns/*.pdf
 Rozzi-2024--Akkadian-Great-Hymns/*--layout.txt
+
+# The Prakrit corpus (Round 13 run 6, 2026-12-25): old printed books as scans and OCR (large; public domain in the US), and the GRETIL e-text ("for
+# reference purposes only", under GRETIL/* above). Recipes in fetch-recipes.tsv; `כתבי-הפראקריט/prakrit_tools.py base` makes the local tables.
+Schubring-1910--Acaranga-Sutra/*
+!Schubring-1910--Acaranga-Sutra/README.md
+Schubring-1926--Worte-Mahaviras/*
+!Schubring-1926--Worte-Mahaviras/README.md
+Jacobi-1884--Gaina-Sutras-I/*
+!Jacobi-1884--Gaina-Sutras-I/README.md
+Pischel-1900--Prakrit-Grammatik/*
+!Pischel-1900--Prakrit-Grammatik/README.md
+Sheth-1928--Paia-sadda-mahannavo/*
+!Sheth-1928--Paia-sadda-mahannavo/README.md
