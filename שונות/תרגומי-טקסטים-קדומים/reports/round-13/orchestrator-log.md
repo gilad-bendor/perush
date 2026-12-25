@@ -6,8 +6,8 @@ Started by the Round 12 session. Plan: `translation-program.md`, "Round 13".
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
 | 1 (SU6) | Lagaš: Nanše A, Ḫendursaĝa A, Gudea's statues, the Pre-Sargonic inscriptions | `session_01UnH1L4Jbz5PbXpZYn5UWFn` | `translation-round-13-run-1` | 2026-12-23 21:08 UTC | launched |
-| 2 (AK5) | Akkadian wisdom and humour, the Divine Love Lyrics | `session_01UnH1L3zEScme584tuVz62K` | `translation-round-13-run-2` | 2026-12-23 21:08 UTC | launched |
-| 3 (PA1) | the Dhammapada | | `translation-round-13-run-3` | | |
+| 2 (AK5) | Akkadian wisdom and humour, the Divine Love Lyrics | `session_01UnH1L3zEScme584tuVz62K` | `translation-round-13-run-2` | 2026-12-23 21:08 UTC | **done** 2026-12-25 09:05 UTC (875 lines: six wisdom and humour texts 537, the Divine Love Lyrics 338 in our own composite; every line reviewed from a blind reading – 163 changed – and a last reader, 27; report `run-2.md`, commit f6433311); archived |
+| 3 (PA1) | the Dhammapada | `session_01UnH1L1th1K9MchJfzLgbDK` | `translation-round-13-run-3` | 2026-12-25 09:07 UTC | launched |
 | 4 (AK6) | the royal inscriptions of the kings of Akkade | | `translation-round-13-run-4` | | |
 | 5 (EG6) | the Late Egyptian tales, Kadesh, the letter of Hori | `session_01UnH1L4PVAqGUzNwD41nWKs` | `translation-round-13-run-5` | 2026-12-23 21:08 UTC | launched |
 | 6 (PR1) | the Ācārāṅga, Book I | | `translation-round-13-run-6` | | |
@@ -29,3 +29,5 @@ No run of this round waits for the user's approval (`translation-program.md`, "T
 - 2026-12-24 07:20 UTC: **paused by the user**: "temporarily pause all sessions whenever convenient. I will tell you when to wake them up." The watchdog is disabled (`trig_01CdQ5qG1pPPXyKe5d1uAPCV`, not deleted); runs 1, 2, 5 told to save, push and stop. **To resume, only at the user's word:** enable the watchdog, send each run `RESUME`. State at the pause: run 1 Gudea's statues drafted; run 2 set-up, briefs and skeletons; run 5 the Doomed Prince, Truth and Falsehood, Joppa drafted.
 - 2026-12-24 07:23 UTC: all three runs paused, everything pushed (run 1 fb07475b, run 2 d398360f, run 5 b4cca56b).
 - 2026-12-25 07:18 UTC: **resumed at the user's word**: "OK: you can go ahead now, full steam." The watchdog is enabled again; runs 1, 2, 5 sent `RESUME`. Still at most three agents over the whole tree. Run 1 renamed the corpus `בניין-המקדש/` to `כתבי-לגש/`: run 4's prompt must say so.
+- 2026-12-25 09:05 UTC: run 2 done; no question for the user. Its *ḫiāṭu* `חקר` table (about ten lines in seven corpora) and its splits are for the finalization, with a reader for the last reader's 27 lines (listed in the report) and for the key findings of its two indexes. The plan's 2,520 lines counted every manuscript line of the Lyrics. Run 3 (PA1) launched in its slot, before run 4, which waits for run 1's royal formulas.
+- Verified here after run 2's merge: `verify_all.sh` 74 checks, 71 pass, the three known eBL editions fail; run 2's own two failures (`hymn` SK1.2, `egypt`) do not appear on this machine (its eBL copy was newer; its Egyptian table was missing). Quotes in its files: 0 problems.
