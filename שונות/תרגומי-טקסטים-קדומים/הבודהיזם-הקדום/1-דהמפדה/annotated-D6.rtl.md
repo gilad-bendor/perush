@@ -22,7 +22,7 @@
 
 ### 77a
 `Ovadeyyānusāseyya, | asabbhā ca nivāraye;`
-> ידריך ויורה, ויעצור מן המגונה;
+> ידריך ויורה, ויעצור (אחרים) מן המגונה;
 - **פירוק:** `ovadeyya` – *ovadati* opt. 3 sg. ("ידריך"); `anusāseyya` – *anusāsati* opt. 3 sg. ("ויורה"); `asabbhā` – *asabbha*, *a-* + *sabhā* "assembly", abl. sg. ("מן המגונה"); `ca` – *ca* ("ו־"); `nivāraye` – *nivārayati* opt. 3 sg. ("ויעצור").
 - **הערות:** *asabbha* הוא מילולית "מה שאינו לאספה", שאינו ראוי להיאמר בפני אנשים.
 
@@ -119,7 +119,7 @@
 
 ### 85b
 `Athāyaṁ itarā pajā, | tīramevānudhāvati.`
-> ואילו ההמון האחר הזה – רק לאורך הגדה הוא רץ.
+> ואילו ההמון האחר הזה – רק לאורך הַגָּדָה הוא רץ.
 - **פירוק:** `atha` – *atha* "but" ("ואילו"); `ayaṁ` – *ima* nom. sg. fem. ("הזה"); `itarā` – *itara* nom. sg. fem. ("האחר"); `pajā` – *pajā* nom. sg. ("ההמון"); `tīraṁ` – *tīra* acc. sg. ("הגדה"); `eva` – *eva* ("רק"); `anudhāvati` – *anudhāvati*, *anu* "along" + *dhāvati*, pres. 3 sg. ("לאורך … רץ").
 - **הערות:** רצים הרבה, הלוך ושוב, ותמיד על אותה גדה: *pāra* היא הגדה שמנגד, *tīra* זו שכאן.
 

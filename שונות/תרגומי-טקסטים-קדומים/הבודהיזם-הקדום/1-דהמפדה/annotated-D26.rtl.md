@@ -174,6 +174,8 @@
 > מי שאין לו דבר, בלי נטילה – לו אני קורא ברהמין.
 - **פירוק:** `akiñcanaṁ` – *akiñcana* acc. sg. ("מי שאין לו דבר"); `anādānaṁ` – *anādāna* acc. sg. ("בלי נטילה"). השאר כמו ב־385b.
 
+## 397–400: מי שכרת
+
 ### 397a
 `Sabbasaṁyojanaṁ chetvā, | yo ve na paritassati;`
 > מי שכרת כל כבל, ואכן אינו רועד,
@@ -418,8 +420,8 @@
 
 ### 419a
 `Cutiṁ yo vedi sattānaṁ, | upapattiñca sabbaso;`
-> מי שיודע על היצורים כולם את נפילתם ואת בואם,
-- **פירוק:** `cutiṁ` – *cuti* "falling away", acc. sg. ("את נפילתם"); `yo` – *ya* nom. sg. ("מי ש־"); `vedi` – *vedi* perf. 3 sg. ("יודע"); `sattānaṁ` – *satta* gen. pl. ("על היצורים"); `upapattiṁ` – *upapatti* "coming to be", acc. sg. ("את בואם"); `ca` – *ca* ("ו־"); `sabbaso` – *sabbaso* ("כולם").
+> מי שיודע את נפילתם ואת בואם של היצורים כולם,
+- **פירוק:** `cutiṁ` – *cuti* "falling away", acc. sg. ("את נפילתם"); `yo` – *ya* nom. sg. ("מי ש־"); `vedi` – *vedi* perf. 3 sg. ("יודע"); `sattānaṁ` – *satta* gen. pl. ("של היצורים"); `upapattiṁ` – *upapatti* "coming to be", acc. sg. ("את בואם"); `ca` – *ca* ("ו־"); `sabbaso` – *sabbaso* ("כולם").
 - **הערות:** הנפילה היא המוות, והבוא – הלידה שאחריו (140).
 
 ### 419b

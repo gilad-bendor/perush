@@ -9,7 +9,6 @@
 > עכשיו אתה כמו עלה שהצהיב, וגם אנשיו של יָמָה ניצבים לידך;
 - **פירוק:** `paṇḍupalāso` – *paṇḍupalāsa*, *paṇḍu* "pale yellow" + *palāsa* "leaf", nom. sg. ("עלה שהצהיב"); `iva` – *iva* ("כמו"); `dāni` – *dāni* ("עכשיו"); `asi` – *atthi* pres. 2 sg. ("אתה"); `yamapurisā` – *yamapurisa*, *yama* + *purisa* "man", nom. pl. ("אנשיו של יָמָה"); `api` – *api* ("גם"); `ca` – *ca* ("ו־"); `te` – *tvaṁ* gen. sg. ("לידך"); `upaṭṭhitā` – *upaṭṭhita* "standing by", nom. pl. ("ניצבים").
 - **הקבלה:** [equivalent] `וַנָּבֶל כֶּעָלֶה כֻּלָּנוּ` (ישעיהו סד:ה) – מוטיב משותף: האדם כעלה שנובל. שם העלה הוא העם כולו, והרוח נושאת אותו; כאן איש אחד, ובאים לקחת אותו.
-- **הערת שוליים:** יָמָה: מלך המתים.
 
 ### 235b
 `Uyyogamukhe ca tiṭṭhasi, | Pātheyyampi ca te na vijjati.`
@@ -98,8 +97,8 @@
 
 ### 243a
 `Tato malā malataraṁ, | avijjā paramaṁ malaṁ;`
-> ויותר כתם מן הכתמים האלה – אי־הידיעה, הכתם העליון;
-- **פירוק:** `tato` – *tato* "than that" ("האלה"); `malā` – *mala* abl. sg. ("מן הכתמים"); `malataraṁ` – *malatara*, comparative of *mala*, nom. sg. ("יותר כתם"); `avijjā` – *avijjā*, *a-* + *vijjā* "knowledge", nom. sg. ("אי־הידיעה"); `paramaṁ` – *parama* nom. sg. ("העליון"); `malaṁ` – *mala* nom. sg. ("הכתם").
+> וכתם גדול מן הכתמים האלה – אי־הידיעה, הכתם העליון;
+- **פירוק:** `tato` – *tato* "than that" ("האלה"); `malā` – *mala* abl. sg. ("מן הכתמים"); `malataraṁ` – *malatara*, comparative of *mala*, nom. sg. ("כתם גדול"); `avijjā` – *avijjā*, *a-* + *vijjā* "knowledge", nom. sg. ("אי־הידיעה"); `paramaṁ` – *parama* nom. sg. ("העליון"); `malaṁ` – *mala* nom. sg. ("הכתם").
 
 ### 243b
 `Etaṁ malaṁ pahantvāna, | nimmalā hotha bhikkhavo.`
@@ -238,6 +237,7 @@
 > כמו שבאוויר אין עקבות, אין פָּרוּשׁ בחוץ;
 - **פירוק:** `ākāse` – *ākāsa* loc. sg. ("באוויר"); `iva` – *iva* ("כמו ש־"); `padaṁ` – *pada* nom. sg. ("עקבות"); `natthi` – *natthi* ("אין"); `samaṇo` – *samaṇa* nom. sg. ("פָּרוּשׁ"); `bāhire` – *bāhire* "outside" ("בחוץ").
 - **הערות:** *ākāseva* אפשר לקרוא "כמו באוויר", ונוסח ה־PTS "ובאוויר" (*ca*). "בחוץ" הוא לפי הפירוש הקדום מחוץ להוראה הזאת; השורה אינה אומרת מחוץ למה.
+- **הערת שוליים:** "בחוץ": לפי הפירוש הקדום, מחוץ להוראה הזאת.
 
 ### 254b
 `Papañcābhiratā pajā, | nippapañcā tathāgatā.`

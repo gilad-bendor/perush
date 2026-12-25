@@ -310,3 +310,6 @@ New words
 - *tādī* `איש כזה` in every copy; *abhabba* `אינו יכול`; *kusala* in number `מעשים ראויים`; *samaṁ*, *sama* `במידה שווה`; *vara* `מובחר מ־`; *bhaya* as an adjective `מפחיד`; a past participle of going is past (`אחרי שהלך אל`); *mutto* `שהשתחרר`.
 ### 10.6 Review R2, D14–D26 (merged 2026-12-25; table in `1-דהמפדה/review--R2.md`)
 - *upasama* before a genitive `השקטת`; *pāragū* `הגיע אל העבר שמנגד`; *piyaṁ karoti* `הפך לְאָהוּב על`; *attha* / *anattha* (256) `לעניין` / `לא לעניין`; *sevati* with a deed `עסק ב־`; *aduṭṭha* `בלי לשנוא`; *ñāti* in the singular `קרוב־המשפחה`; *seyyo … yañce* `מוטב … מש־`; the causative *ramessu* `תיתן … ליהנות`.
+### 10.7 The last reader (merged 2026-12-25; `1-דהמפדה/review--R3.md`)
+- *dhammadhara* `נושא את הדהרמה` (`נושא הדהרמה` is "the topic"); *seyyo* before an infinitive `מוטב` (104, 308); *pāpiyo* / *seyyaso* `רע יותר` / `טוב יותר`; *mā* without a verb of its own `לא`; *abhivādanasīlī* `שהקידה היא דרכו`. Vocalized: `לִזְכוּת` ("to merit"), `לְמִרְעֵהוּ`, `הַגָּדָה`, `מִבָּנִים`, `אָגוּר`, `מוֹסֵרוֹת`.
+- 29b (the coordinator): the verb before the simile, against the Pali order: the other order had to be read twice.

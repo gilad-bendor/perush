@@ -122,8 +122,8 @@
 
 ### 42b
 `Micchāpaṇihitaṁ cittaṁ, | pāpiyo naṁ tato kare.`
-> לב שכיוונו מוטעה יעשה לו רע מזה.
-- **פירוק:** `micchāpaṇihitaṁ` – *micchāpaṇihita*, *micchā* "wrongly" + *paṇihita* "directed", nom. sg. ("שכיוונו מוטעה"); `cittaṁ` – *citta* nom. sg. ("לב"); `pāpiyo` – *pāpiya*, comparative of *pāpa* ("רע"); `naṁ` – *ta* acc. sg. ("לו"); `tato` – *tato* abl. ("מזה"); `kare` – *karoti* opt. 3 sg. ("יעשה").
+> לב שכיוונו מוטעה יעשה לו רע יותר מזה.
+- **פירוק:** `micchāpaṇihitaṁ` – *micchāpaṇihita*, *micchā* "wrongly" + *paṇihita* "directed", nom. sg. ("שכיוונו מוטעה"); `cittaṁ` – *citta* nom. sg. ("לב"); `pāpiyo` – *pāpiya*, comparative of *pāpa* ("רע יותר"); `naṁ` – *ta* acc. sg. ("לו"); `tato` – *tato* abl. ("מזה"); `kare` – *karoti* opt. 3 sg. ("יעשה").
 - **הערות:** "לו": לבעל הלב עצמו.
 
 ### 43a
@@ -133,6 +133,6 @@
 
 ### 43b
 `Sammāpaṇihitaṁ cittaṁ, | seyyaso naṁ tato kare.`
-> לב שכיוונו נכון יעשה לו טוב מזה.
-- **פירוק:** כמו ב־42b, אלא `sammāpaṇihitaṁ` – *sammāpaṇihita*, *sammā* "rightly" + *paṇihita*, nom. sg. ("שכיוונו נכון"); `seyyaso` – *seyyaso* "better" ("טוב").
+> לב שכיוונו נכון יעשה לו טוב יותר מזה.
+- **פירוק:** כמו ב־42b, אלא `sammāpaṇihitaṁ` – *sammāpaṇihita*, *sammā* "rightly" + *paṇihita*, nom. sg. ("שכיוונו נכון"); `seyyaso` – *seyyaso* "better" ("טוב יותר").
 - **הערות:** שני הלבבות נבדלים במילה אחת, *micchā* / *sammā* "במוטעה" / "בנכון": הלב עולה על האויב ברע ועל ההורים בטוב.

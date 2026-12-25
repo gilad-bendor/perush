@@ -41,7 +41,7 @@
 
 ### 323b
 `Yathāttanā sudantena, | danto dantena gacchati.`
-> כמו שהולך המאולף (הרוכב) על עצמו המאולף היטב, מאולף על מאולף.
+> כמו שהולך (הרוכב) על עצמו, המאולף היטב: מאולף על מאולף.
 - **פירוק:** `yathā` – *yathā* ("כמו ש־"); `attanā` – *attan* instr. sg. ("על עצמו"); `sudantena` – *sudanta* instr. sg. ("המאולף היטב"); `danto` – *danta* nom. sg. ("מאולף"); `dantena` – *danta* instr. sg. ("על מאולף"); `gacchati` – *gacchati* pres. 3 sg. ("הולך").
 - **הערות:** האדם הוא גם הרוכב וגם הבהמה. ב־160 "עצמו המאולף היטב" הוא המגן; כאן הוא מה שרוכבים עליו.
 
@@ -52,6 +52,7 @@
 > פיל ושמו דְהַנַפָּאלָה, נוטף נוזל חריף, שקשה לעצור אותו,
 - **פירוק:** `dhanapālo` – *dhanapāla* nom. sg. ("דְהַנַפָּאלָה"); `nāma` – *nāma* "by name" ("ושמו"); `kuñjaro` – *kuñjara* nom. sg. ("פיל"); `kaṭukabhedano` – *kaṭukabhedana*, *kaṭuka* "pungent" + *bhedana* "breaking open", nom. sg. ("נוטף נוזל חריף"); `dunnivārayo` – *dunnivāraya* nom. sg. ("שקשה לעצור אותו").
 - **הערות:** הנוזל החריף זולג מראשו של פיל זכר בעונת הייחום, כשהוא משתולל.
+- **הערת שוליים:** הנוזל זולג מראשו של פיל זכר בעונת הייחום, כשהוא משתולל; זה גם "הפיל הנוטף" של 326.
 
 ### 324b
 `Baddho kabaḷaṁ na bhuñjati, | Sumarati nāgavanassa kuñjaro.`

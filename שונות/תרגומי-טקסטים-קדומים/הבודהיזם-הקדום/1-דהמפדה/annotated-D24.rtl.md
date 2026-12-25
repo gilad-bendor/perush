@@ -236,9 +236,9 @@
 
 ### 353b
 `Sabbañjaho taṇhakkhaye vimutto, | Sayaṁ abhiññāya kamuddiseyyaṁ.`
-> עזבתי הכול, משוחרר בכיליון הצָמָא; אחרי שידעתי בעצמי, על מי אצביע?
+> עזבתי הכול, משוחרר בכיליון הצָמָא; אחרי שידעתי בעצמי, על מי אצביע (כמורה)?
 - **פירוק:** `sabbañjaho` – *sabbañjaha*, *sabba* + *jaha* "leaving", nom. sg. ("עזבתי הכול"); `taṇhakkhaye` – *taṇhakkhaya* loc. sg. ("בכיליון הצָמָא"); `vimutto` – *vimutta* nom. sg. ("משוחרר"); `sayaṁ` – *sayaṁ* ("בעצמי"); `abhiññāya` – *abhijānāti* absol. ("אחרי שידעתי"); `kaṁ` – *ka* acc. sg. ("על מי"); `uddiseyyaṁ` – *uddisati* "to point out", opt. 1 sg. ("אצביע").
-- **הערות:** "על מי אצביע": על מי אומר שהוא המורה שלי. הדובר ידע לבדו.
+- **הערות:** "על מי אצביע": לפי הפירוש הקדום, על מי אומר שהוא המורה שלי. הדובר ידע לבדו.
 
 ### 354a
 `Sabbadānaṁ dhammadānaṁ jināti, | Sabbarasaṁ dhammaraso jināti;`

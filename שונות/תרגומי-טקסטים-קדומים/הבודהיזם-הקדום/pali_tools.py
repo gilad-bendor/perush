@@ -3,6 +3,7 @@
 
 Usage (from any directory; KEY = D1 … D26, or `all`; REF = a verse number `103` or a range `103-105`):
     python3 -I -B pali_tools.py convert                 # rebuild the two committed tables from the raw sources (rarely needed)
+    python3 -I -B pali_tools.py sisters                 # fetch the Gāndhārī and Patna collections (local only; for `par`)
     python3 -I -B pali_tools.py units                   # keys, chapter names, verses, lines, how much is drafted
     python3 -I -B pali_tools.py skeleton KEY …          # a new annotated-KEY.rtl.md (never overwrites)
     python3 -I -B pali_tools.py lines REF|KEY           # each line, its variants, the PTS 1995 reading, every word in the dictionary, related lines + their Hebrew
@@ -30,6 +31,7 @@ import json
 import re
 import sys
 import unicodedata
+import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -159,8 +161,24 @@ def cmd_convert():
                 out.append(re.sub(r"\s+", " ", d))
             f.write(w + "\t" + " ¦ ".join(out) + "\n")
     print(f"lexicon: {len(more)} forms, {sum(1 for w in more if not more[w])} not in DPD: {' '.join(w for w in sorted(more) if not more[w])[:1500]}")
-    for name in ("gandhari", "patna"):
-        assert (SC / "other-dharmapadas" / f"{name}.tsv").exists()
+
+
+def cmd_sisters():
+    """The Gāndhārī and Patna collections from SuttaCentral's API → two local tables, one verse per line (editions under copyright: never committed)."""
+    def get(path):
+        return json.loads(urllib.request.urlopen(urllib.request.Request("https://suttacentral.net/api/" + path, headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read())
+    out = {"gandhari": {}, "patna": collections.defaultdict(list)}
+    for c in get("menu/gdhp")[0]["children"]:
+        for m in re.finditer(r"id='jb(\d+)'[^>]*>Brough[^<]*</a>(.*?)</p>", (get(f"suttas/{c['uid']}/brough?lang=en")["root_text"] or {}).get("text") or "", re.S):
+            out["gandhari"][int(m[1])] = [re.sub(r"\s*\n\s*", " / ", html.unescape(re.sub("<[^>]*>", "", m[2])).strip())]
+    for c in get("menu/pdhp")[0]["children"]:
+        for k, t in get(f"bilarasuttas/{c['uid']}/anandajoti")["root_text"].items():
+            m = re.match(r"pdhp(\d+):[1-9]\d*$", k)
+            if m: out["patna"][int(m[1])].append(re.sub("<[^>]*>", "", t).strip())
+    assert (len(out["gandhari"]), len(out["patna"])) == (344, 414), "the number of verses changed: look at the site before overwriting"
+    (SC / "other-dharmapadas").mkdir(exist_ok=True)
+    for n, d in out.items():
+        (SC / "other-dharmapadas" / f"{n}.tsv").write_text("".join(f"{k}\t{' '.join(d[k])}\n" for k in sorted(d)), encoding="utf-8")
 
 
 # ---- reading ------------------------------------------------------------------------------------------------------------
@@ -489,6 +507,7 @@ def main(a):
     cmd, rest = (a[0] if a else ""), [x for x in a[1:] if not x.startswith("--")]
     keys = ALL if rest[:1] in ([], ["all"]) else rest
     if cmd == "convert": cmd_convert()
+    elif cmd == "sisters": cmd_sisters()
     elif cmd == "units":
         for k in ALL: print(k, *chapters()[k], f"verses {rng(k)[0]}–{rng(k)[-1]}", f"{len(pick(k))} lines, drafted {sum(1 for r in pick(k) if r[0] in hebrew())}", sep=" · ")
     elif cmd == "skeleton": cmd_skeleton(keys)

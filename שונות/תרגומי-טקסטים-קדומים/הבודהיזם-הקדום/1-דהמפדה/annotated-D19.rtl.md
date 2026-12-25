@@ -2,7 +2,7 @@
 
 ---
 
-## 256–259: העומד בדהרמה, הנבון, נושא הדהרמה
+## 256–259: העומד בדהרמה, הנבון, הנושא את הדהרמה
 
 ### 256a
 `Na tena hoti dhammaṭṭho, | yenatthaṁ sāhasā naye;`
@@ -40,9 +40,9 @@
 
 ### 259a
 `Na tāvatā dhammadharo, | yāvatā bahu bhāsati;`
-> לא בזה הוא נושא הדהרמה, שהוא מרבה לדבר;
-- **פירוק:** `tāvatā` – *tāvatā* "by so much" ("בזה"); `dhammadharo` – *dhammadhara*, *dhamma* + *-dhara* "bearing", nom. sg. ("נושא הדהרמה"). השאר כמו ב־258a.
-- **הערות:** "נושא הדהרמה" הוא מי שזוכר אותה בעל פה. *dhara* "נושא" ו־*dhamma* באים משורש אחד, √*dhar*.
+> לא בזה הוא נושא את הדהרמה, שהוא מרבה לדבר;
+- **פירוק:** `tāvatā` – *tāvatā* "by so much" ("בזה"); `dhammadharo` – *dhammadhara*, *dhamma* + *-dhara* "bearing", nom. sg. ("נושא את הדהרמה"). השאר כמו ב־258a.
+- **הערות:** "נושא את הדהרמה" הוא מי שזוכר אותה בעל פה. *dhara* "נושא" ו־*dhamma* באים משורש אחד, √*dhar*.
 
 ### 259b
 `Yo ca appampi sutvāna, | dhammaṁ kāyena passati;`
@@ -52,8 +52,8 @@
 
 ### 259c
 `Sa ve dhammadharo hoti, | yo dhammaṁ nappamajjati.`
-> הוא אכן נושא הדהרמה, זה שאינו מתרשל בדהרמה.
-- **פירוק:** `sa` – *ta* nom. sg. ("הוא"); `ve` – *ve* ("אכן"); `dhammadharo` – *dhammadhara* nom. sg. ("נושא הדהרמה"); `yo` – *ya* nom. sg. ("זה ש־"); `dhammaṁ` – *dhamma* acc. sg. ("בדהרמה"); `nappamajjati` – *nappamajjati* pres. 3 sg. ("אינו מתרשל").
+> הוא אכן נושא את הדהרמה, זה שאינו מתרשל בדהרמה.
+- **פירוק:** `sa` – *ta* nom. sg. ("הוא"); `ve` – *ve* ("אכן"); `dhammadharo` – *dhammadhara* nom. sg. ("נושא את הדהרמה"); `yo` – *ya* nom. sg. ("זה ש־"); `dhammaṁ` – *dhamma* acc. sg. ("בדהרמה"); `nappamajjati` – *nappamajjati* pres. 3 sg. ("אינו מתרשל").
 
 ## 260–263: הַזָּקֵן, טוב־הצורה
 

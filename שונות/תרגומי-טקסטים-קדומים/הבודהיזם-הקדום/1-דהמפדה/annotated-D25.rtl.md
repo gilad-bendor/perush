@@ -110,8 +110,8 @@
 
 ### 369a
 `Siñca bhikkhu imaṁ nāvaṁ, | sittā te lahumessati;`
-> הָרֵק, נזיר, את הסירה הזאת: כשתהיה מורקת בידך, היא תלך בקלות;
-- **פירוק:** `siñca` – *siñcati* "to pour, bail out", imp. 2 sg. ("הָרֵק"); `bhikkhu` – *bhikkhu* voc. sg. ("נזיר"); `imaṁ` – *ima* acc. sg. fem. ("הזאת"); `nāvaṁ` – *nāvā* acc. sg. ("את הסירה"); `sittā` – *sitta* nom. sg. fem. ("מורקת"); `te` – *tvaṁ* gen. sg., the agent ("בידך"); `lahumessati` – *lahumeti*, *lahuṁ* "lightly" + *eti*, fut. 3 sg. ("תלך … בקלות").
+> הָרֵק, נזיר, את הסירה הזאת: כשתריק אותה, היא תלך בקלות;
+- **פירוק:** `siñca` – *siñcati* "to pour, bail out", imp. 2 sg. ("הָרֵק"); `bhikkhu` – *bhikkhu* voc. sg. ("נזיר"); `imaṁ` – *ima* acc. sg. fem. ("הזאת"); `nāvaṁ` – *nāvā* acc. sg. ("את הסירה"); `sittā` – *sitta* nom. sg. fem. "emptied" ("כשתריק אותה"); `te` – *tvaṁ* gen. sg., the agent: "emptied by you"; `lahumessati` – *lahumeti*, *lahuṁ* "lightly" + *eti*, fut. 3 sg. ("תלך … בקלות").
 - **הערות:** מריקים מן הסירה את המים שחדרו אליה. לפי הפירוש הקדום הסירה היא האדם עצמו.
 
 ### 369b

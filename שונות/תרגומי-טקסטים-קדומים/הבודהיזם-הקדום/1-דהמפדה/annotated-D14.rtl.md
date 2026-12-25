@@ -12,20 +12,20 @@
 
 ### 179b
 `Taṁ buddhamanantagocaraṁ, | Apadaṁ kena padena nessatha.`
-> את הַבּוּדְהָה הזה, שאין סוף למרעהו, שאין לו עקבות – באילו עקבות תוליכו אותו?
+> את הַבּוּדְהָה הזה, שאין סוף לְמִרְעֵהוּ, שאין לו עקבות – באילו עקבות תוליכו אותו?
 - **פירוק:** `taṁ` – *ta* acc. sg. ("הזה"); `buddhaṁ` – *buddha* acc. sg. ("את הבודהה"); `anantagocaraṁ` – *anantagocara*, *an-* + *anta* "end" + *gocara* "pasture", acc. sg. ("שאין סוף למרעהו"); `apadaṁ` – *apada*, *a-* + *pada* "footprint", acc. sg. ("שאין לו עקבות"); `kena` – *ka* instr. sg. ("באילו"); `padena` – *pada* instr. sg. ("עקבות"); `nessatha` – *nayati* "to lead", fut. 2 pl. ("תוליכו").
 - **הקבלה:** [equivalent] `וְעִקְּבוֹתֶיךָ לֹא נֹדָעוּ` (תהלים עז:כ) – מוטיב משותף: מי שעובר ואינו מותיר עקבות. בתהלים זה האל, ומעשהו; כאן אדם שהתעורר, ומי שרוצה להוליך אותו אינו מוצא במה לאחוז.
 - **הערות:** *apadaṁ … padena*: עקבות פעמיים, וגם "רגל", שהיא המובן הראשון של *pada*. המרעה והעקבות שייכים לחיה שמחפשים אותה (השוו 92–93).
 
 ### 180a
 `Yassa jālinī visattikā, | Taṇhā natthi kuhiñci netave;`
-> מי שאין בו צָמָא, לוכד ברשת ונצמד, שיוליך אותו לאן שהוא –
-- **פירוק:** `yassa` – *ya* gen. sg. ("מי ש… בו"); `jālinī` – *jālinī*, *jāla* "net", nom. sg. fem. ("לוכד ברשת"); `visattikā` – *visattikā* "what sticks", nom. sg. ("נצמד"); `taṇhā` – *taṇhā* nom. sg. ("צָמָא"); `natthi` – *natthi* ("אין"); `kuhiñci` – *kuhiñci* ("לאן שהוא"); `netave` – *nayati* inf. ("שיוליך").
+> מי שאין בו צָמָא הלוכד ברשת ונצמד, שיוליך אותו לאן שהוא –
+- **פירוק:** `yassa` – *ya* gen. sg. ("מי ש… בו"); `jālinī` – *jālinī*, *jāla* "net", nom. sg. fem. ("הלוכד ברשת"); `visattikā` – *visattikā* "what sticks", nom. sg. ("נצמד"); `taṇhā` – *taṇhā* nom. sg. ("צָמָא"); `natthi` – *natthi* ("אין"); `kuhiñci` – *kuhiñci* ("לאן שהוא"); `netave` – *nayati* inf. ("שיוליך").
 - **הערות:** *netave* ו־*nessatha* הם אותו פועל: אם הצָמָא כבר אינו מוליך אותו, איש לא יוליך.
 
 ### 180b
 `Taṁ buddhamanantagocaraṁ, | Apadaṁ kena padena nessatha.`
-> את הבודהה הזה, שאין סוף למרעהו, שאין לו עקבות – באילו עקבות תוליכו אותו?
+> את הבודהה הזה, שאין סוף לְמִרְעֵהוּ, שאין לו עקבות – באילו עקבות תוליכו אותו?
 - **פירוק:** כמו ב־179b.
 
 ### 181a

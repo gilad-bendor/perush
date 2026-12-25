@@ -51,8 +51,8 @@
 
 ### 104a
 `Attā have jitaṁ seyyo, | yā cāyaṁ itarā pajā;`
-> אכן טוב (לאדם) לנצח את עצמו מלנצח את ההמון האחר הזה;
-- **פירוק:** `attā` – *attan* nom. sg. ("את עצמו"); `have` – *have* ("אכן"); `jitaṁ` – *jita* "won", nom. sg. ("לנצח"); `seyyo` – *seyya* ("טוב"); `yā` – *ya* nom. sg. fem.; `ca` – *ca* "than"; `ayaṁ` – *ima* nom. sg. fem. ("הזה"); `itarā` – *itara* nom. sg. fem. ("האחר"); `pajā` – *pajā* nom. sg. ("ההמון").
+> אכן מוטב (לאדם) לנצח את עצמו מלנצח את ההמון האחר הזה;
+- **פירוק:** `attā` – *attan* nom. sg. ("את עצמו"); `have` – *have* ("אכן"); `jitaṁ` – *jita* "won", nom. sg. ("לנצח"); `seyyo` – *seyya* ("מוטב"); `yā` – *ya* nom. sg. fem.; `ca` – *ca* "than"; `ayaṁ` – *ima* nom. sg. fem. ("הזה"); `itarā` – *itara* nom. sg. fem. ("האחר"); `pajā` – *pajā* nom. sg. ("ההמון").
 
 ### 104b
 `Attadantassa posassa, | niccaṁ saññatacārino.`
@@ -64,6 +64,7 @@
 > לא אֵל ולא גַּנְדְהַבָּה, לא מָארָה ועמו בְּרַהְמָא
 - **פירוק:** `neva` – *na* + *eva* ("לא"); `devo` – *deva* nom. sg. ("אֵל"); `gandhabbo` – *gandhabba* nom. sg. ("גַּנְדְהַבָּה"); `māro` – *māra* nom. sg. ("מָארָה"); `saha` – *saha* "together with" ("ועמו"); `brahmunā` – *brahma* instr. sg. ("בְּרַהְמָא").
 - **הערות:** *gandhabba* הוא נגן של מעלה, *Brahmā* הוא ראש הָאֵלִים. גם הם וגם המוות אינם יכולים לניצחון הזה.
+- **הערת שוליים:** גַּנְדְהַבָּה: נגן של מעלה. בְּרַהְמָא: ראש הָאֵלִים.
 
 ### 105b
 `Jitaṁ apajitaṁ kayirā, | tathārūpassa jantuno.`
@@ -106,7 +107,7 @@
 
 ### 108a
 `Yaṁ kiñci yiṭṭhaṁ va hutaṁ va loke, | Saṁvaccharaṁ yajetha puññapekkho;`
-> כל זבח או נסך שבעולם, שהמצפה לזכות יזבח במשך שנה –
+> כל זבח או נסך שבעולם, שהמצפה לִזְכוּת יזבח במשך שנה –
 - **פירוק:** `yaṁ kiñci` – *kaci* "whatever" ("כל"); `yiṭṭhaṁ` – *yiṭṭha*, pp. of *yajati*, acc. sg. ("זבח"); `va` – *vā* ("או"); `hutaṁ` – *huta* acc. sg. ("נסך"); `loke` – *loka* loc. sg. ("שבעולם"); `saṁvaccharaṁ` – *saṁvacchara* acc. sg. ("במשך שנה"); `yajetha` – *yajati* opt. 3 sg. middle ("ש… יזבח"); `puññapekkho` – *puññapekkha*, *puñña* + *apekkhā* "expectation", bahuvrīhi nom. sg. ("המצפה לזכות").
 
 ### 108b
@@ -116,8 +117,8 @@
 
 ### 109a
 `Abhivādanasīlissa, | niccaṁ vuḍḍhāpacāyino;`
-> מי שדרכו לקוד, המכבד תמיד את הגדולים –
-- **פירוק:** `abhivādanasīlissa` – *abhivādanasīlī*, *abhivādana* + *sīla* "habit", gen. sg. ("מי שדרכו לקוד"); `niccaṁ` – *niccaṁ* ("תמיד"); `vuḍḍhāpacāyino` – *vuḍḍhāpacāyī*, *vuḍḍha* "grown, old" + *apacāyī* "honouring", gen. sg. ("המכבד … את הגדולים").
+> מי שהקידה היא דרכו, המכבד תמיד את הגדולים –
+- **פירוק:** `abhivādanasīlissa` – *abhivādanasīlī*, *abhivādana* + *sīla* "habit", gen. sg. ("מי שהקידה היא דרכו"); `niccaṁ` – *niccaṁ* ("תמיד"); `vuḍḍhāpacāyino` – *vuḍḍhāpacāyī*, *vuḍḍha* "grown, old" + *apacāyī* "honouring", gen. sg. ("המכבד … את הגדולים").
 - **הערות:** *vuḍḍha*, "שגדל, מבוגר", ו־*vaḍḍhanti*, "גדלים" (109b), הם מאותו פועל: מי שמכבד את הגדולים – גדל.
 
 ### 109b

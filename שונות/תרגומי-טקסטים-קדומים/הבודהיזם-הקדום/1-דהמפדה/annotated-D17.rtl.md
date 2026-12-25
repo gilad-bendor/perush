@@ -11,8 +11,8 @@
 
 ### 221b
 `Taṁ nāmarūpasmimasajjamānaṁ, | Akiñcanaṁ nānupatanti dukkhā.`
-> על זה שאינו נצמד לשם וצורה, שאין לו דבר, אין סבלות נופלים.
-- **פירוק:** `taṁ` – *ta* acc. sg. ("על זה"); `nāmarūpasmiṁ` – *nāmarūpa*, *nāma* "name" + *rūpa* "form", loc. sg. ("לשם וצורה"); `asajjamānaṁ` – *a-* + *sajjati* "to stick", pres. part. acc. sg. ("שאינו נצמד"); `akiñcanaṁ` – *akiñcana* acc. sg. ("שאין לו דבר"); `nānupatanti` – *nānupatati*, *na* + *anu-* + √*pat* "to fall", pres. 3 pl. ("אין … נופלים"); `dukkhā` – *dukkha* nom. pl. ("סבלות").
+> על זה שאינו נצמד לשם וצורה, שאין לו דבר, אין סבל נופל.
+- **פירוק:** `taṁ` – *ta* acc. sg. ("על זה"); `nāmarūpasmiṁ` – *nāmarūpa*, *nāma* "name" + *rūpa* "form", loc. sg. ("לשם וצורה"); `asajjamānaṁ` – *a-* + *sajjati* "to stick", pres. part. acc. sg. ("שאינו נצמד"); `akiñcanaṁ` – *akiñcana* acc. sg. ("שאין לו דבר"); `nānupatanti` – *nānupatati*, *na* + *anu-* + √*pat* "to fall", pres. 3 pl. ("אין … נופל"); `dukkhā` – *dukkha* nom. pl. ("סבל").
 - **הערות:** "שם וצורה": כל מה שיש לו שם ויש לו מראה, והאדם בכלל זה.
 
 ### 222a

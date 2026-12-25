@@ -129,8 +129,8 @@
 
 ### 283a
 `Vanaṁ chindatha mā rukkhaṁ, | vanato jāyate bhayaṁ;`
-> כִּרְתוּ את היער, אַל (תכרתו) את העץ: מן היער נולד פחד;
-- **פירוק:** `vanaṁ` – *vana* "forest"; "desire", acc. sg. ("את היער"); `chindatha` – *chindati* imp. 2 pl. ("כִּרְתוּ"); `mā` – *mā* ("אַל"); `rukkhaṁ` – *rukkha* acc. sg. ("את העץ"); `vanato` – *vana* abl. sg. ("מן היער"); `jāyate` – *jāyati* pres. 3 sg. middle ("נולד"); `bhayaṁ` – *bhaya* nom. sg. ("פחד").
+> כִּרְתוּ את היער, לא את העץ: מן היער נולד פחד;
+- **פירוק:** `vanaṁ` – *vana* "forest"; "desire", acc. sg. ("את היער"); `chindatha` – *chindati* imp. 2 pl. ("כִּרְתוּ"); `mā` – *mā* ("לא"); `rukkhaṁ` – *rukkha* acc. sg. ("את העץ"); `vanato` – *vana* abl. sg. ("מן היער"); `jāyate` – *jāyati* pres. 3 sg. middle ("נולד"); `bhayaṁ` – *bhaya* nom. sg. ("פחד").
 - **הערות:** *vana* היא שתי מילים שנשמעות אותו דבר: "יער" ו"תשוקה". לכן אפשר לכרות יער ולהשאיר את העץ.
 
 ### 283b
@@ -167,7 +167,7 @@
 
 ### 286a
 `Idha vassaṁ vasissāmi, | idha hemantagimhisu;`
-> "כאן אגור בעונת הגשמים, כאן בחורף ובקיץ" –
+> "כאן אָגוּר בעונת הגשמים, כאן בחורף ובקיץ" –
 - **פירוק:** `idha` – *idha* ("כאן"); `vassaṁ` – *vassa* "rains", acc. sg. ("בעונת הגשמים"); `vasissāmi` – *vasati* fut. 1 sg. ("אגור"); `hemantagimhisu` – *hemantagimha*, *hemanta* "winter" + *gimha* "summer", loc. pl. ("בחורף ובקיץ").
 
 ### 286b
@@ -178,7 +178,7 @@
 
 ### 287a
 `Taṁ puttapasusammattaṁ, | byāsattamanasaṁ naraṁ;`
-> את האדם הזה, השיכור מבנים ומבהמות, שמחשבתו נצמדת,
+> את האדם הזה, השיכור מִבָּנִים ומבהמות, שמחשבתו נצמדת,
 - **פירוק:** `taṁ` – *ta* acc. sg. ("הזה"); `puttapasusammattaṁ` – *puttapasusammatta*, *putta* + *pasu* "cattle" + *sammatta* "drunk", acc. sg. ("השיכור מבנים ומבהמות"); `byāsattamanasaṁ` – *byāsattamanasa* acc. sg. ("שמחשבתו נצמדת"); `naraṁ` – *nara* acc. sg. ("את האדם").
 
 ### 287b

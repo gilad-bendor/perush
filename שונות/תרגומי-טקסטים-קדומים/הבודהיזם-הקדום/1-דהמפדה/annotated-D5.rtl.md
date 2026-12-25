@@ -86,19 +86,19 @@
 
 ### 67a
 `Na taṁ kammaṁ kataṁ sādhu, | yaṁ katvā anutappati;`
-> לא טוב הוא המעשה שנעשה, שהעושה אותו מתחרט אחריו,
+> לא טוב שנעשה המעשה, שהעושה אותו מתחרט אחריו,
 - **פירוק:** `na` – *na* ("לא"); `taṁ` – *ta* nom. sg.; `kammaṁ` – *kamma* nom. sg. ("המעשה"); `kataṁ` – *kata* nom. sg. ("שנעשה"); `sādhu` – *sādhu* ("טוב"); `yaṁ` – *ya* acc. sg. ("ש־"); `katvā` – *karoti* absol. ("העושה אותו"); `anutappati` – *anutappati*, *anu* "after" + *tappati* "to burn", pres. 3 sg. ("מתחרט אחריו").
 - **הערות:** *anutappati* "נשרף אחרי כן" הוא מן הפועל של 17, "נכווה".
 
 ### 67b
 `Yassa assumukho rodaṁ, | vipākaṁ paṭisevati.`
-> ואת הבשלתו הוא מקבל בפנים דומעות, בוכה.
-- **פירוק:** `yassa` – *ya* gen. sg.; `assumukho` – *assumukha*, *assu* "tear" + *mukha* "face", bahuvrīhi nom. sg. ("בפנים דומעות"); `rodaṁ` – *rodati* pres. part. nom. sg. ("בוכה"); `vipākaṁ` – *vipāka*, *vi-* + √*pac* "to ripen, cook", acc. sg. ("הבשלתו"); `paṭisevati` – *paṭisevati* "to partake of", pres. 3 sg. ("מקבל").
+> ואת הבשלתו הוא מקבל בוכה, ופניו דומעות.
+- **פירוק:** `yassa` – *ya* gen. sg.; `assumukho` – *assumukha*, *assu* "tear" + *mukha* "face", bahuvrīhi nom. sg. ("ופניו דומעות"); `rodaṁ` – *rodati* pres. part. nom. sg. ("בוכה"); `vipākaṁ` – *vipāka*, *vi-* + √*pac* "to ripen, cook", acc. sg. ("הבשלתו"); `paṭisevati` – *paṭisevati* "to partake of", pres. 3 sg. ("מקבל").
 - **הערות:** המעשה מבשיל כפרי (66, 69): התוצאה צומחת ממנו עצמו.
 
 ### 68a
 `Tañca kammaṁ kataṁ sādhu, | yaṁ katvā nānutappati;`
-> וטוב הוא המעשה שנעשה, שהעושה אותו אינו מתחרט אחריו,
+> וטוב שנעשה המעשה, שהעושה אותו אינו מתחרט אחריו,
 - **פירוק:** כמו ב־67a, אלא `ca` – *ca* ("ו־"); `nānutappati` – *nānutappati*, *na* + *anutappati*, pres. 3 sg. ("אינו מתחרט אחריו").
 
 ### 68b
@@ -122,7 +122,7 @@
 
 ### 70a
 `Māse māse kusaggena, | bālo bhuñjeyya bhojanaṁ;`
-> חודש אחר חודש יאכל הפתי את מזונו בקצה של עשב הקוסה –
+> חודש אחר חודש יאכל הפתי את מזונו בקצה של עשב הַקּוּסָה –
 - **פירוק:** `māse māse` – *māsa* loc. sg., twice ("חודש אחר חודש"); `kusaggena` – *kusagga*, *kusa* + *agga* "tip", instr. sg. ("בקצה של עשב הקוסה"); `bālo` – *bāla* nom. sg. ("הפתי"); `bhuñjeyya` – *bhuñjati* opt. 3 sg. ("יאכל"); `bhojanaṁ` – *bhojana* acc. sg. ("את מזונו").
 - **הערות:** *kusa* הוא עשב צר־עלים; מה שנישא על קצהו הוא פירור. גם אם הפתי ימעיט באוכל עד כדי כך, הדבר אינו שקול להבנה.
 

@@ -82,7 +82,7 @@
 
 ### 27a
 `Mā pamādamanuyuñjetha, | mā kāmaratisanthavaṁ;`
-> אַל תתמסרו לרשלנות, אַל לקרבה אֶל הנאת החשקים;
+> אַל תתמסרו לרשלנות, ולא לקרבה אֶל הנאת החשקים;
 - **פירוק:** `mā` – *mā* ("אַל"); `pamādaṁ` – *pamāda* acc. sg. ("לרשלנות"); `anuyuñjetha` – *anuyuñjati* opt. 2 pl. ("תתמסרו"); `kāmaratisanthavaṁ` – *kāmaratisanthava*, *kāma* + *rati* "delight" + *santhava* "intimacy", acc. sg. ("לקרבה אל הנאת החשקים").
 
 ### 27b
@@ -116,7 +116,7 @@
 
 ### 29b
 `Abalassaṁva sīghasso, | hitvā yāti sumedhaso.`
-> כמו סוס מהיר את הסוס החלש – עוזב אותם טוב־הדעת והולך.
+> עוזב אותם טוב־הדעת והולך, כמו סוס מהיר את הסוס החלש.
 - **פירוק:** `abalassaṁ` – *abalassa*, *abala* "weak" + *assa* "horse", acc. sg. ("את הסוס החלש"); `iva` – *iva* ("כמו"); `sīghasso` – *sīghassa*, *sīgha* "swift" + *assa*, nom. sg. ("סוס מהיר"); `hitvā` – *jahāti* absol. ("עוזב"); `yāti` – *yāti* pres. 3 sg. ("והולך"); `sumedhaso` – *sumedhasa* nom. sg. ("טוב־הדעת").
 
 ### 30a
