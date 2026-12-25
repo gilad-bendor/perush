@@ -35,7 +35,7 @@ Briefs to copy from: `reports/round-13/run-*--translator-brief.md`, `…--review
 10. A corpus text finished by others changes only by exact strings, after its verifier; list every such line.
 
 ## A4. At the end
-- The verifiers of your corpus with `--strict`, the selftests, `tools/verify_all.sh` (82 checks; three known failures, not ours: eBL changed Etana, Erra I and Maqlû; never re-base), `tools/check_bible_quotes.py` on every file you touched. New keys go into `verify_all.sh`. The print stub.
+- The verifiers of your corpus with `--strict`, the selftests, `tools/verify_all.sh` (82 checks; known failures, not ours: eBL changed Etana, Erra I, Maqlû and, on a machine with a fresh copy, `hymn` SK1.2; never re-base), `tools/check_bible_quotes.py` on every file you touched. New keys go into `verify_all.sh`. The print stub.
 - The shared files once, in one commit: guidelines §5.2 (one block) and §6.7 (one row), `STATUS.md`, `history.md`, `sources-registry.md`, `tools.md`, the program row.
 - The report: the sections of the template, a table of the readers (entries, changed, per reading), **"Lines nobody read after their last change"** by label, the splits for the lead as a table, the rows without a verse.
 - `python3 -I tools/branches.py finish -m "Ancient-texts translations: Round 14 run <M> – <texts>" --trailer "<the attribution lines of your own session's system reminder>"`. A conflict in a shared file is two additions: keep both.
