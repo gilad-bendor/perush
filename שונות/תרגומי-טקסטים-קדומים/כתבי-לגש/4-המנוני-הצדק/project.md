@@ -18,7 +18,7 @@ The strings that recur, fixed before the first line:
 |---|---|---|
 | 1–4 | *… na-nam / me-bi na-pad₃-de₃* | `… אכן היא! הַ־מֶה שלה אכן *נגלים*!` (the first half in the words of Enlil and Ninlil 1) |
 | 6, 32 | *niĝ₂-du₇-e pa na-mu-un-ed₂-e* | `הדבר הראוי אכן מופיע` |
-| 7, 123 | *ĝarza ama {d}nanše-ke₄* | `(את) פולחן האם ננשה` |
+| 7, 123 | *ĝarza ama {d}nanše-ke₄* | `(את) פולחן הָאֵם ננשה` |
 | 8, 256 | *dumu eridug{ki}-ga tud-da* | `הילדה שנולדה באֶרִידוּ` |
 | 14, 246 | *dug a nu-silig-ge* | `כד שהמים בו אינם פוסקים` |
 | 34, 38 | *šag₄ kug-ge … pad₃* | `בלב הטהור … מצאה` |
@@ -63,7 +63,7 @@ The strings that recur, fixed before the first line:
 | A15, B3 | *šid-du₃-bi za-e-me-en* | `המונה שלו / שלהם אתה` |
 | A40, B4 | *saĝ ug₅-ga kur-ra DU.DU-e-… gal₅-la₂ gal-bi-me-en* | `… הראשים המתים אל הָאָרֶץ, גַּלָּה גדול שלהם אתה` |
 | A9, 38; 86 | *saĝ šu … du₃; šu … du₃* | `אסר ראש ביד; יד אסר` |
-| A16, 17, 21, 30 | *in-nin ama {d}nanše* | `הגברת, האם ננשה` (NSA 164) |
+| A16, 17, 21, 30 | *in-nin ama {d}nanše* | `הגברת, הָאֵם ננשה` (NSA 164) |
 | A19, 38, 45 | *sila sig₉-ga* | `הרחוב הדומם` |
 | C3–14 / C15–28 | a man without his god / with his god | the same words, the negations exchanged |
 | C33–37, 38–42, 43–47, 48–55 | *tukum-bi lu₂ X in-sa₁₀-sa₁₀; {d}utu {d}ḫendur-saĝ-ĝa₂-… en₃ mu-na-tar-re; igi-ĝal₂-la-ni nu-mu-na-ab-be₂; tukum-bi … mu-na-ab-be₂; {d}utu … nam … tar-re* | `אם איש X קונה,`; `אוּתוּ דורש מעם חנדורסגה;` (C39, 44, 49 with `*מעם*`); `לאיש … את פקחותו אינו אומר.`; `אם חנדורסגה אומר לו ל…,`; `אותו … גורל גוזר` |
@@ -209,6 +209,17 @@ Notable:
 54 bullets changed, 32 of them parses. In the notes the "smoke" of A12, the "liar" of B14, the lurkers of A45 and the ranking of the blessings (C55) cut; the header and the intro no longer say that the whole hymn is in the second person or that he leads the dead.
 
 Open: who asks whom in C39, 44, 49; the subject of C35; C58–59 AN.PA; A9 / 38 *saĝ šu … du₃*; A39 the lie; B9 the partner of Enki; B18 KA; C67 the dragon.
+
+## Last reading (NSA, HSA)
+2026-12-25. The Hebrew of both was read to the end alone, before any other file on the texts.
+
+**`>` lines changed: job A 13 (NSA 10, HSA 3); job B (the reviewers' 121 and 43 lines against the source) none beyond these.** Six of NSA's ten are lines the reviewer had changed.
+- `האם` → `הָאֵם` (NSA 7, 123, 164, 168, 203; HSA A17, A21): read "whether".
+- NSA 44 `הזמר` → `הַזַּמָּר` (read "the song"); 56 `הַסּוֹבֶא` (the drink, read "the drunkard"); 131 `בַּקָּשַׁת` (read "in the bow of"); 12 `כּוֹבֶד` (a noun, read "was honoured").
+- NSA 108 `ממנו נעלם` → `ממנו נעלם (האיש)`: who is missing was not heard.
+- HSA C69 `לָעֶלֶם` (read "forever").
+
+Open: HSA A31, whose tail; HSA C35 `את פקחותו אינו אומר` is stiff, as the Sumerian; `הגברת` (*in-nin*) sounds like "Madam"; NSA 121 `הופיע` with an object. The tables above still show `האם ננשה` unvocalized.
 
 ## Parallels index
 

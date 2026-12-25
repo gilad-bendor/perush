@@ -624,7 +624,7 @@
 
 ### B.xiii.7
 `ama {d}nanše šeg₁₂ ki lagaš{ki}-ka`
-> האם נַנְשֶׁה – בְּלִבְנֵי ארץ לגש –
+> הָאֵם נַנְשֶׁה – בְּלִבְנֵי ארץ לגש –
 - **פירוק:** `ama {d}nanše` – "האם ננשה"; `šeg₁₂ ki lagaš{ki}-ka` – šeg₁₂ "לבנה, לבנים" + "ארץ לגש" + `-ak-a` ("בלבני ארץ לגש"). *šeg₁₂* = `לְבֵנָה` (מגודר; renderings §3), כאן `לִבְנֵי` (מנוקד: `לבני` = "לבני־"/"לְבָנַי"); *ama* = `אם`. נַנְשֶׁה מנוקדת.
 - **תרגומים:** ETCSL: "Mother Nanše cared for it especially among the buildings of the land of Lagaš." (7–8) – "buildings" ל"לבנים"; כמונו בעניין.
 

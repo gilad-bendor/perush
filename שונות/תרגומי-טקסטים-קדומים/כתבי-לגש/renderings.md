@@ -108,7 +108,7 @@ Full list: `1-גליליות-גודאה/project.md` ("Proposals (A3)") and the p
 
 ### 9.4 Run 4 (A xxiii–xxx), 2026-10-20 – Cylinder A complete
 Full list: `1-גליליות-גודאה/project.md` ("Proposals (A4)") and the project `renderings.md` (Run 4). Binding for runs 5–7:
-- **Stelae:** *na* `אבן`, *na-du₃-a* `מַצֵּבָה`; the naming formula `לאבן ההיא – לשם קרא.`; openings `האבן ש(ב/מול) X הקים –`; *gu-za … gin* `את כסאו – כונן` (*gin* = Akk. *kânu* ~ `כון`); *pad₃* "choose" `מצא`.
+- **Stelae:** *na* `אבן`, *na-du₃-a* `מַצֵּבָה`; the naming formula `לאבן ההיא – לְשֵׁם קרא.`; openings `האבן ש(ב/מול) X הקים –`; *gu-za … gin* `את כסאו – כונן` (*gin* = Akk. *kânu* ~ `כון`); *pad₃* "choose" `מצא`.
 - **The house:** litany `X שלו – Y – הוא`; `אנינו – אימתו – את הארצות – כבגד כיסתה.`; `הר המטפטף יין`; `להתפעל – העמיד.`; the trophies `אוחז.`; `בשובו אל מקומו`; `נינגירסו – תהילה!`; *zid-de₃-eš₂* `באמת` (not "as he had been told": ETCSL's false echo of Exod 39:32).
 - **Colophon:** `"בית נינגירסו הבנוי" –` / `תוך התהילה שלו – הוא.`; for B's *eĝer* use `אחרית` (Agade *eĝer* = `אחרית`).
 - **Terms:** *tuku₄* `רעש` (*dub₂* `רעד`); *nu₁₁* "light" `אור` (vocalized `אוֹר` where Šar-ur/Urim could interfere) vs *nu₁₁* "alabaster" `שַׁיִשׁ`; *unu₆ gal* `האולם הגדול` (B&F 172, EWO 31), *unu₆* otherwise `מעון`; *šeg₉* `איל־בר` (*taraḫ* `יעל`); *šeg₁₂ gi₄* of birds `צפצוף משיבה ומשיבה` (EWO 99), of Anzud/hammers `שאג`; *na de₅* `נתן עצה`; *ne-ḫa* `נוח` [cognate via *nâḫu*].
@@ -185,7 +185,7 @@ no comma where Hebrew has none. Where Hebrew cannot keep a word in its case, the
 | *ur-saĝ kalag-ga / {d}en-lil₂-la₂* | `הגיבור החזק / של אנליל,` | LI 497′ |
 | *lugal-a-ni*; *nin-a-ni*; *diĝir-ra-ni* | `מַלְכּוֹ` ★; `גבירתו`; `אֵלוֹ` ★ | the god is the king (§3); bare `מלכו` reads "they ruled" |
 | *ensi₂ / lagaš{ki}*; *lugal / lagaš{ki}* | `מושל / לגש`; `מלך / לגש` | |
-| *mu gil-sa* | `אשר שמו אוצר,` | "whose name is a treasure" (`שם־האוצר` would be the name of the treasury) |
+| *mu gil-sa* | `אשר שְׁמוֹ אוצר,` | "whose name is a treasure" (`שם־האוצר` would be the name of the treasury) |
 | *sipad šag₄-ge pad₃-da / DN-ke₄* | `הרועה אשר בלבו מצא / DN,` | *pad₃* `מצא` (Cyl. A xxiii); the passive with its agent becomes an active clause, so that the god's name can keep its case line. So all the epithets of B 28–44 |
 | *igi zid bar-ra / DN-ke₄* | `אשר בעין נאמנה הביטה בו / DN,` | A.xvii.10; masculine `הביט` |
 | *a₂ šum₂-ma / DN* | `אשר כוח נתן לו / DN,` | EWO 244 |
@@ -198,9 +198,9 @@ no comma where Hebrew has none. Where Hebrew cannot keep a word in its case, the
 | *mu pad₃-da / DN* | `אשר DN / נקב בשמו` in the order of the cases: `אשר בשמו נקב / DN,` | A.xiii.19 |
 | *lu₂ E₂ / DN-ka / in-du₃-a* | `האיש אשר את E / של DN / בנה` | *lu₂ e₂ du₃-a* `האיש הבונה את הבית` |
 | *mu-na-du₃*; *mu-na-dim₂*; *mu-na-us₂* | `בנה לו / לה`; `עיצב לו / לה` | the dative always shown, **after the verb** (`לה בנה` reads "her son") |
-| *kur ma₂-gan{ki}-ta / {na₄}esi im-ta-ed₃* | `מהר מָגָן / אבן־הָבְנִים הוריד,` | §1; guidelines 2026-12-22 (*esi* `אבן־הָבְנִים`) |
+| *kur ma₂-gan{ki}-ta / {na₄}esi im-ta-ed₃* | `מֵהַר מָגָן / אבן־הָבְנִים הוריד,` | §1; guidelines 2026-12-22 (*esi* `אבן־הָבְנִים`) |
 | *alan-na(-ni)-še₃ / mu-tud* | `לפסל האבן (שלו) / הוליד אותה.` | statues are born (*tud*), not made: a note once |
-| *X / mu-še₃ mu-na-še₂₁ (sa₄)* | `"X" – / לשם קרא לו,`; for a goddess `לשם קרא לו למענהּ,` | A.xxiii.18; the name is the statue's, the dative the goddess's (`קרא לה` would name her) |
+| *X / mu-še₃ mu-na-še₂₁ (sa₄)* | `"X" – / לְשֵׁם קרא לו,`; for a goddess `לְשֵׁם קרא לו למענהּ,` | A.xxiii.18; the name is the statue's, the dative the goddess's (`קרא לה` would name her) |
 | *e₂-a / mu-na-ni-kur₉* | `ואל הבית הכניס לו (לה) אותו.` | the statue |
 | *niĝ₂-ul-e (niĝ₂-du₇-e) pa mu-na-ed₂* | `את הדבר הראוי לו הופיע,` | GEN 4, LUG 664. ORACC reads *niĝ₂-ul* "the thing of old", CDLI *niĝ₂-du₇* "the fitting thing" (noted at B.87); without the dative `את הדבר הראוי הופיע` |
 | *ki-bi (mu-na-)gi₄* | `למקומו השיב (לו)` | §6.7 "after Round 12" |

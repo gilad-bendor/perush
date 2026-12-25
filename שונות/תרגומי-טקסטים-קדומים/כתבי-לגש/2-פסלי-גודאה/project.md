@@ -11,13 +11,13 @@ The table of repeated strings (fixed at the first copy; `=` as renderings §11.3
 |---|---|---|
 | *gu₃-de₂-a / ensi₂ / lagaš{ki}* | `גודאה, / מושל / לגש,` | = |
 | *lu₂ e₂-ninnu / {d}nin-ĝir₂-su-ka / in-du₃-a* | `האיש אשר את אנינו / של נינגירסו / בנה` | ≠ the genitive keeps its own case |
-| *mu gil-sa* | `אשר שמו אוצר,` | ≠ `בעל שֵׁם־האוצר` reads "the name of the treasury"; *gil-sa im-mi-ak* (B.206) has the same `אוצר` |
+| *mu gil-sa* | `אשר שְׁמוֹ אוצר,` | ≠ `בעל שֵׁם־האוצר` reads "the name of the treasury"; *gil-sa im-mi-ak* (B.206) has the same `אוצר` |
 | *{d}nin-ĝir₂-su / ur-saĝ kalag-ga / {d}en-lil₂-la₂ / lugal-a-ni* | `לנינגירסו, / הגיבור החזק / של אנליל, / מַלְכּוֹ,` | = (`מַלְכּוֹ` always vocalized) |
 | *sipad šag₄-ge pad₃-da* / DN and the epithets of B.28–44, D.11–22 | `הרועה אשר בלבו מצא / נינגירסו,` … | = active clauses, the god's name in its own case |
 | *mu-na-du₃*; *mu-na-dim₂*; *mu-na-us₂* … | `בנה לו` / `בנה לה`; `עיצב לו` / `לה` | ≠ the dative after the verb: `לה בנה` reads "her son" |
-| *kur ma₂-gan{ki}-ta / {na₄}esi im-ta-ed₃* | `מהר מָגָן / אבן־הָבְנִים הוריד,` | = |
+| *kur ma₂-gan{ki}-ta / {na₄}esi im-ta-ed₃* | `מֵהַר מָגָן / אבן־הָבְנִים הוריד,` | = |
 | *alan-na(-ni)-še₃ / mu-tud* | `לפסל אבן` / `לפסל האבן שלו / הוליד אותה.` | = |
-| *X / mu-še₃ mu-na-še₂₁* | `"X" – / לשם קרא לו,`; for a goddess `לשם קרא לו למענהּ,` | ≠ the name is the statue's, the dative the goddess's: `קרא לה` would name her |
+| *X / mu-še₃ mu-na-še₂₁* | `"X" – / לְשֵׁם קרא לו,`; for a goddess `לְשֵׁם קרא לו למענהּ,` | ≠ the name is the statue's, the dative the goddess's: `קרא לה` would name her |
 | *e₂-a mu-na-ni-kur₉* | `ואל הבית הכניס לו (לה) אותו.` | = |
 | *niĝ₂-ul-e / niĝ₂-du₇-e pa mu-na-ed₂*; *… pa bi₂-e₃* | `את הדבר הראוי לו הופיע,`; `את הדבר הראוי הופיע` | = |
 | *iri mu-kug / izi im-ma-ta-la₂*; *uš-bi mu-kug / izi im-ta-la₂* | `את העיר טיהר, / אש עליה מתח,`; `את יסודו טיהר, / אש עליו מתח,` | = |
@@ -87,6 +87,23 @@ Open points:
 - `הופיע` with an object (*pa … e₃*, B.42, 87, 213 …) is the Cylinders' and binds, but it strains modern Hebrew; so do `לו הופיע`, `לו השיב` (B.87, 90; renderings §11.3) and `לו נתנו` (D.61 = A.xv.8) beside the rule "the dative after the verb".
 - G.34: to whom the greeting is said; I.41 / P.41, the unread sign; B.360; Q.11 *tum₂* "suit" or "bring".
 - E.24 *mu-zu-zu* `מודיע` (CDLI "proclaim") beside B.365 *ḫe₂-zu-zu* `יֵדַע`: by the construction, not by the form.
+
+## Last reading (GS)
+2026-12-25. The Hebrew was read to the end alone, before any other file on the texts; a few words (`מהר`, `שמו`, `מלכו`, `שנים`, `ישב`) were caught only on the second look, with the Sumerian open.
+
+**`>` lines changed: job A (the Hebrew alone) 38; job B (the reviewers' 29 lines against the source) 1.** Most are vowel signs on a repeated string, made in all its copies.
+- `לשם קרא` → `לְשֵׁם קרא` (13 copies): read "for the sake of" or "thither".
+- `מהר מגן`, `מהר מלוחה` → `מֵהַר …` (9): read "quickly".
+- `אשר שמו אוצר` → `אשר שְׁמוֹ אוצר` (3); `מלכו` → `מַלְכּוֹ` (D.44, K.8).
+- F.52, 56, 60 `הרבה לרבבות` → `הִרְבָּה לרבבות` (a verb, read "very many"); D.35, F.48 `עָרַךְ` (read "value").
+- B.151 `את הבית מילא (בהם)` → `מילא (בהם) את הבית`; B.191–193 `אבנים רבות בספינות גדולות מילא` → `באבנים רבות ספינות גדולות מילא` (one fills the ship, not the stones).
+- B.172 `לְאַשְׁפָּה` → `לְאַשְׁפַּת (חיצים)` (read "garbage").
+- E.174–176 `הפסל … בנה הוא` → `זהו הפסל … בנה` (the copula moved to the first case).
+- I.46, P.46 `(אותה)` → `(את האבן)`: the stone is not named there.
+- Job B: B.356 `שָׁנִים` (read "two"). No reviewer's line was restored.
+- Intros and headings: only eight of the fifteen inscriptions name Magan; the gift lists are "of" the old and the new house; `הסירה` → `הספינה`.
+
+Open: B.242 `בצדה שכב` can be heard "lay beside her" (the mistress), but it is Cylinder B's string; `הופיע` with an object; B.72–73 `הפיקוח`; G.34. The tables above and renderings §11.3 still show the three strings unvocalized.
 
 ## Parallels index
 

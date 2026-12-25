@@ -227,6 +227,18 @@ Same reviewer. **Pass 0 blind for all 23 entries** (`U5--blind.txt`).
 
 Open: *šu bi-til / bad* (one starred choice for all twelve); 2 (levee or shrine); 82 the object; 93 the agent; 105.
 
+## Last reading (EN, U1, U3, U5)
+2026-12-25. The Hebrew of the four was read to the end alone, before any other file on the texts.
+
+**`>` lines changed: job A 7 (U1 6, U3 1; EN and U5 none); job B (the reviewers' 30 lines against the source) none beyond these.** Two of the seven revise a reviewer's line (U1 63–66, U3 103′–109′).
+- U1 65 `למנהלי־המקדשים נרתמו` → `בעבור מנהלי־המקדשים נרתמו`: the oxen were heard as harnessed to the administrators.
+- U1 89, 270 `בגן אם העני`, `מגן אם העני` → `בְּגַן אֵם העני`, `מִגַּן אֵם העני`: read "if the poor man", "a shield".
+- U1 104, 214 `קְנֵי אנקי`; U1 328 `לְשֵׁם` (as GS).
+- U3 108′ `הַקָּמָה` → `אשר קמה`: read "the standing corn"; the play on *zig₃* with 101′ stays.
+- Intros: U5 the plunder is in almost every place, not in every one, and the tablet is no longer "small"; U1 `ערוגת השום`, and the repetition of the verbs is no longer called intended; U3 the blind man as in 27′–36′.
+
+Open: U3 101′ `הקים` can be heard "founded"; U3 140′ `*מחסום־עיניו*`; the open points of the four reviews.
+
 ## Parallels index
 
 ### Parallels index (EN)
