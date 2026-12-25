@@ -33,17 +33,17 @@ The reviewer scans notes, headings and introductions for the reserved words too:
 | *ḫurtai-*, *ḫurta-* | `קללה`, `קילל` | `ארר`, `אלה` | |
 | *apāt ēšdu* | `יהיה זה!` (F73) | `אמן`, `כן יהי` | TL 61 has it already |
 | *appāli dai-* | `מלכודת שָׂם (ל…)` (F75) | `ארב`, `בגד` | *appala-* "trap"; "set a trap for the king" |
-| {LÚ}KÚR-*li* IGI.ḪI.A-*wa dai-* | `עיני אויב שָׂם (אל …)` | | literally "sets (his) eyes as an enemy" |
-| ḪUL-*lu takkišš-* | `רע עשה (ל…)` | `זמם רע` | *takkešš-* `עשה` (Kings G2) |
+| {LÚ}KÚR-*li* IGI.ḪI.A-*wa dai-* | `כאויב את עיניו שָׂם (אל …)` | | KÚR-*li* is an adverb; the two words stand on two tablet lines at OS1 5.8–5.9 |
+| ḪUL-*lu takkišš-* | `רע עשה (ל…)` | `זמם רע` | *takkešš-* `עשה` (Kings G2); always with `ל…` |
 | *maḫḫan* / GIM-*an* … QĀTAMMA | `כמו ש…` … `כך` | `כאשר … כן` (Deut 28:63) | IN, the rituals; *iwar* `כמו` |
 | **The things in the hands** | | | |
 | *ḫarnammar*; *išnura-*; BAPPIR; DIM₄; *ḫarranu(šk)-* | `שאור`; `עריבת הבצק`; `לחם־השכר`; `לֶתֶת`; the translator | `חמץ` | the leaven: ↔ Exod 12:15 in the apparatus |
 | DUḪ.LÀL; {UZU}Ì.UDU; {UZU}SA; MUN | `שעווה`; `חֵלֶב`; `גיד`; `מֶלַח` | | |
 | {GIŠ}*ḫulāli-*; {GIŠ}*ḫueša-* | `כישור`; `פֶּלֶךְ` | | distaff, spindle; ↔ `יָדֶיהָ שִׁלְּחָה בַכִּישׁוֹר` (משלי לא:יט) and 2 Sam 3:29 in the apparatus |
-| {TÚG}*kureššar*; {TÚG}NÍG.LÁM | `צעיף`; `בגד הדר` | | |
+| {TÚG}*kureššar*; {TÚG}NÍG.LÁM | `מטפחת`; `בגדי פאר` | | |
 | {LÚ}IGI.NU.GÁL; {LÚ}Ú.ḪÚB; *tašuwaḫḫ-*; *duddumiyaḫḫ-* | `עיוור`; `חירש`; `עיוור` (verb); `החריש` (made deaf) | | ↔ Deut 28:28–29 in the apparatus |
 | ALAM; *šuu-*; *šarḫuwant-* | `פסל`; `מלא`; `כרס / בטן` by the line | `צלם` | ↔ Num 5:21–27 (the swelling belly) in the apparatus |
-| IM.ŠU.NÍG.RIN.NA; *zaḫḫeli-* | `תנור`; `זַחֶּלִי` (a weed; ZÀ.AḪ.LI in Anitta) | | |
+| IM.ŠU.NÍG.RIN.NA; *zaḫḫeli-* | `תנור`; `שחליים` (cress; ZÀ.AḪ.LI in AT 11.11, HA 6.5) | | |
 | **The king, the family, the offices** | | | |
 | {D}UTU-ŠI | `שִׁמְשִׁי` ★ | `השמש` | "My Sun", the king's title |
 | EN-*UTTI*, *AŠŠUM EN-UTTI pahš-* | `אדנות`; `לאדנות שמר` (F81) | `מלכות` | "protect My Sun for the lordship" |
@@ -87,13 +87,18 @@ The reviewer scans notes, headings and introductions for the reserved words too:
 ## D2. The military oaths: act, words, curse, answer (the plan of every paragraph of OS1)
 1. **The act**: "and he puts X into their hands", "and he says": `ובידיהם הוא שָׂם X` / `וכך הוא אומר:`. The subject "he" is not named: do not name him.
 2. **The words, and the likeness**: `כמו ש…`, quoted in inverted commas with -*wa*.
-3. **The guilty man** (one string): `ומי שיעבור על שבועות הָאֵל האלה` / `ולמלך ארץ חַתִּי מלכודת יָשִׂים` / `ואל ארץ חַתִּי עיני אויב יָשִׂים` / `אותו יתפסו שבועות הָאֵל האלה!`; in §§6–9 `ועל המלך, על המלכה … רע יעשה`. NĪŠ DINGIR-LIM / DINGIR.MEŠ as each line writes it.
+3. **The guilty man** (one string): `ומי שיעבור על שבועות הָאֵל האלה` / `ולמלך ארץ חַתִּי מלכודת יָשִׂים` / `ואל ארץ חַתִּי כאויב את עיניו יָשִׂים` / `אותו יתפסו שבועות הָאֵל האלה!`; in §§6–9 `ולמלך, למלכה … רע יעשה`. NĪŠ DINGIR-LIM / DINGIR.MEŠ as each line writes it.
 4. **The curse** takes up the words of the likeness: the same Hebrew verb in 2 and in 4, always (`יותך` … `יותך`).
 5. **The answer**: `והם אומרים: "יהיה זה!"` – and in which paragraphs it is missing.
 The translator writes the table (paragraph, act, likeness, curse, answer) into `10-…/project.md` **before** the first `>` line, and every copy follows it.
 
 **Partial restorations (binding; the rule of every Hittite corpus):** a restored sign or ending, the stem preserved → **no bracket**; a restored stem → the **whole** Hebrew word in
 brackets; **never a bracket inside a Hebrew word**. An empty lacuna is `[…]`. Words added for sense: `( )`. In our composites `[ ]` means *lost in every copy*; what another copy preserves stands without brackets (the `note` column names the copy).
+
+## D3. Merged from translator 1 (OS1, OS2, RD, KS; 2026-12-26; accepted by the coordinator; the full tables: the projects' `project.md`, Proposals)
+**Words for the later texts:** *ḫenkan* of a man `מוות` (`מגפה` of a land); `מוות רע ייתנו` (KS 2.6, 4.6, 7.3); *ištarna arḫa* `מן התווך הלאה`; *šannapileš-* `התרוקן`; *kišt-* `כבה`; *luluwai-* `סעד`; *paḫḫur* `אש`; *patalliya-* `כבל`; *išḫiya-* `אסר`; *šešariya-* `סינן`; *tetana-* `שַׂעֲרָה` ★; *maniyaḫḫ-* (to the river) `הפקיד`; *parḫ-* `רדף`;
+*tamašš-* `לחץ`; *gullakkuwa-* `*דבר מאוס*`; *ḫazziya-* of a tablet `חרט`; *piyanai-* `גמל`; *ḫenkuwar* `שי`; LÚ {GIŠ}TUKUL `איש־הכלי`; *zuppari-* `לפיד`; *urki-* `עקבות`; *tekkušš-* `נראה`; *daššeš-* `כבד`; KI.MIN `וכמו כן`; the kitchen's offices in *-(a)la-* `איש־ה…(?)`.
+**Formulas:** `ונוסף על כך: אתם, אשר X (אתם)`; `ולאחר מכן ייוודע (הדבר)`; `כה (אומר) X:`; `אני, המלך`; `X היו יראים!` with *uddani* `בדבר X`; the pair `יטהר` / `ייטמא`.
 
 ## H2. Names (machine-read; our keys only)
 | Source (regex) | Hebrew | ★ | Note |
@@ -127,7 +132,7 @@ brackets; **never a bracket inside a Hebrew word**. An empty lacuna is `[…]`. 
 | `kum-ma-ḫa` | `קוּמַּחָה` | | PG 36 |
 | `n[eé]-ši-li` | `נֶשִׁית` | | PG 41: "in Nešite", the Hittites' own name for their language |
 | `ḫa-at-ti-i?-?li` | `חַתִּית` | | PG 12: "in Hattic" |
-| `az-zi\b` | `אַזִּי` | ★ | OL 10 |
+| `\{uru\}az-zi\b` | `אַזִּי` | ★ | OL 10 |
 | `lu-uk-ka₄` | `לוּקָּה` | | OL 10 |
 
 ## H3. Reserved: never in these lines (machine-read)
@@ -157,7 +162,7 @@ brackets; **never a bracket inside a Hebrew word**. An empty lacuna is `[…]`. 
 | F71 | `n[iíeé]-[iìe]š dingir` | `שבוע(?:ת\|ות) ה?אל` | *NĪŠ DINGIR-LIM / DINGIR.MEŠ* = `שבועת הָאֵל / הָאֵלִים` [keys: OS1 OL OC] |
 | F72 | `(?:gam\|kat-ta-an)(?:-an)? n[eé]-eš dingir\|n[eé]-eš dingir-lim(?:-a?t?)? (?:gam-an )?(?:gar\|ki-it)` | `תחת שבועת האל` | "under the oath of the god" [keys: OL OC] |
 | F73 | `a-pa-a-at e-eš-du` | `יהיה זה` | the men's answer [keys: OS1] |
-| F74 | `šar-r[ae]-(?:e-)?(?:ez-zi\|ad-da)` | `יעבור\|יעברו` | *šarra-* an oath = `עבר על` [keys: OS1] |
+| F74 | `šar-r[ae]-(?:e-)?(?:ez-zi\|ad-da)` | `יעבור\|יעברו\|עבר` | *šarra-* an oath = `עבר על` [keys: OS1] |
 | F75 | `ap-pa-a-li` | `מלכודת` | *appāli dai-* [keys: OS1] |
 | F76 | `me-še-d` | `שומרי?[ ־]המלך` | *MEŠEDI* [keys: PG] |
 | F77 | `šukur kù\.si` | `חנית[ ־]הזהב` | the man (men) of the golden spear, and the spear [keys: PG] |
