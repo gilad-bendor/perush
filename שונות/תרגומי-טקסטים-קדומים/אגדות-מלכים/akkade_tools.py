@@ -101,7 +101,7 @@ RESERVED_A = {
     B + P + r'(סוגר|סוגרים)' + E: [r'SI-GAR|si-gar'],                          # [cognate] Ezek 19:9
     B + P + r'(תבנית|תבניתו|תבניתי)' + E: [r'tam₂-si'],                        # *tamšīlu*
     B + P + r'(שלל|שללו|השלל)' + E: [r'NAM-RA'],                               # *šallatu* [cognate]
-    B + P + r'(ירד|מרד|מרדו|מורד|מרדה)' + E: [r'nabalk|i-kir|i-ta₂-kir|warād'],
+    B + P + r'(ירד|מרד|מרדו|מורד|מרדה)' + E: [r'nabalk|i-kir|i-ta₂-kir|warād|mar₂-da'],
 }
 _LIC = {   # a string of an inherited gate's pattern: what licenses it here
     '(צלם|': r'DUL₃|ALAM|alan', '(זרע|': r'NUMUN|numun', 'מלאכה': r'si-ip-ri₂|si-pi₂-ir', '(מחה|': r'pi-ši₂|pi₅-šix|pašāṭ',
