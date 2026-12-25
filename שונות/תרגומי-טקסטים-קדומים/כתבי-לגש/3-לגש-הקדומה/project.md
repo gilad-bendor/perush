@@ -31,7 +31,8 @@ Uru-inimgina 5 (RIME 1.9.9.5; 23 units, 105 case lines, a tablet): `annotated-U5
 | *kuₓ* "enter": into a place; into a state | `נכנס`; `נעשה` | 21; 51, 74 |
 | *dib*; *bala* | `עבר`; `חצה` | Eanatum did not `עבר` (58), Ur-lumma `חצה` (94), the curse `יחצה` (210) |
 | *guru₇*; *ur₅*; *su* "repay"; *ku₅-ra₂* | `כרי`; `חוב`; `שילם`; `*הנתח*` | |
-| *ḫuĝ*; *kar(-kar)*; *a₂-zi*; *ḫa-lam*; *tum₃* "carry off" | `שָׂכַר`; `נמלט` / `גוזל`; `אלימות`; `איבד`; `נשא` | |
+| *ḫuĝ*; *kar(-kar)*; *a₂-zi*; *ḫa-lam*; *tum₃* "carry off" | `שָׂכַר`; `נמלט` / `גוזל`; `אלימות`; `איבד` (vocalized or Hiphil: EN 214 `יְאַבֵּד`, U3 109′ `הֶאֱבִיד`; bare `איבד` reads "lost"); `נטל` (209, as in U1) | |
+| *ĝeš teš₂-teš₂-še₃ … la₂* | `עץ מול עץ … התגושש` | 100; the folder's *ĝiš-ĝiš-la₂* `התגוששות`. `תלה` with `עץ` reads as an execution |
 | *eš₂-gana₂*; *aga₃-kar₂ sig₁₀* | `חבל־המידה`; `השית תבוסה` | the folder's (Descent 113; Šulgi B 28) |
 | *saĝĝa*; *nam-ensi₂*; *šu … ti* | `מנהל־המקדש`; `משרת המושל`; `לקח בידו` | |
 | *gidru / geštu₂ šum₂-ma DN*; *mu pad₃-da DN*; *šag₄ pad₃-da DN* | `אשר שרביט / בינה נתן לו / DN,`; `אשר בשמו נקב / DN,`; `אשר בלבה מצאה אותו / DN,` | GS |
@@ -82,14 +83,14 @@ Uru-inimgina 5 (RIME 1.9.9.5; 23 units, 105 case lines, a tablet): `annotated-U5
 | 117–119 | 266–268 | `לחם נשיאת־היד` … `היה` / `את הדבר השיב` |
 | 120–122 | 263–265 | `משכורת שער העיר` … `הייתה` / `את הדבר השיב` |
 | 123–129 | 186–200 | `בית המושל / ושדה המושל …` / `בבית המושל, / בשדה המושל / את נינגירסו / לאדון להם / העמיד` |
-| 130–134 *maškim di* | 201–204 *maškim lu₂ nu-e* | `האומר "נציב!" / היה` / `"נציב!" איש לא יאמר` |
+| 130–134 *maškim di* | 201–204 *maškim lu₂ nu-e* | `*האומר "נציב!"* / היה` / `*"נציב!" איש לא יאמר*` |
 | 135–143 | – | not undone here (cf. 272–301: other rights of the *ru-lugal*) |
 
 | Sumerian | Hebrew | |
 |---|---|---|
 | *dab₅* | `אחז ב־` | the boatman and the boat, the god and the king's hand (154), the king and the god's word (161): one verb |
 | *šub*, with *-ta-* or of an offence | `סילק` | new; the folder's `השליך`, `נפל` read here as "threw overboard" |
-| *de₆* / *tum₃* of a fee | `נטל` / `ייטול` | as Lipit-Ištar 254′; EN's `נשא` is "carry off" |
+| *de₆* / *tum₃* of a fee | `נטל` / `ייטול` | as Lipit-Ištar 254′; EN 209 (fields) too |
 | *gub-ba* "set" (barley, bread, *gur*) | `קצוב` | starred |
 | *gana₂* = *ašag* (one sign, GAN₂) | `שדה`; `חלקה` only in `חלקת אוּגִיגָה` | |
 | *kiri₆*; *ki-šum₂-ma*; *ki-ukuš₂*; *uku₂-ra₂* | `גן`; `ערוגת השום`; `ערוגת הקישואים`; `עני` | |
@@ -100,11 +101,11 @@ Uru-inimgina 5 (RIME 1.9.9.5; 23 units, 105 case lines, a tablet): `annotated-U5
 | *kar* (the poor man's fish); *a-bul₅-la … la₂* | `גזל`; `בשער העיר תלה` | |
 
 1. **55:** `של המושל` with CDLI and U3 24′, against the skeleton's *{d}en-ki-ka*. **245:** 370, both CDLI witnesses (ORACC 260; CDLI's English 250). **153:** `216,000?`, GS B.49's string (CDLI 36,000).
-2. **68** *erin₂* `לצמדי המושל` as in 63 (changed after CDLI's English; my draft: `צבא המושל`). **66** passive, the *saĝĝa*s as owners.
+2. **68** *erin₂* `לצמדי המושל` as in 63 (changed after CDLI's English; my draft: `צבא המושל`). **66** passive, *for* the *saĝĝa*s (review: *-ne-* "for them", as EN 7).
 3. **157, 325** *e-še₃-ĝar* `*אליו / אליה שָׂם*`: "restored" (CDLI) or "replaced"; both in the note.
-4. **133 / 204** *maškim di* / *maškim … e*: read as "say" in both, so the undoing answers the abuse; CDLI "serve as officers".
+4. **133 / 204** *maškim di* / *maškim … e*: read as "say" in both, so the undoing answers the abuse; CDLI "serve as officers": starred, with CDLI in the note (review).
 5. *u₃-na-dug₄* (276, 280, 289, 296): `יאמר לו` four times.
-6. **U3 38′** `חוב (על) *בריכת הדגים* שלו`; **U3 76′–78′** `פיה`, `*לבנה אפויה*`; **U3 81′** two men to each woman, by the order of the words (CDLI: two women to a man); **U3 71′, 84′** *zašda* `*העבירה ההיא*` (CDLI "indemnification").
+6. **U3 38′, 67′** `*חוב (על) בריכת הדגים שלו*`; **U3 76′–78′** `פיה`, `*לבנה אפויה*`; **U3 81′** two men to each woman, by the order of the words, starred (CDLI: two women to a man); **U3 71′, 84′** *zašda* `*העבירה ההיא*` (CDLI "indemnification").
 7. **U3 100′–109′** Ur-lumma raises Umma, Ninĝirsu destroys it "risen" (*zig₃* twice).
 8. What was seen of CDLI's English before the Hebrew was complete: U3 113′; U1 1 and 96 (in a table of the measures). The rest was opened after the whole of each text stood.
 
@@ -125,6 +126,7 @@ All copies side by side, before the first line was drafted:
 4. **88** active, with the *-ke₄* of 86 (ORACC intransitive). **90** *-da* `כלפי`.
 5. **95–97** the double genitive closes both `מלך גירסו` and `עוון של`. **105** `צווארהּ` (Nisaba, the marked subject); "his neck" in the note.
 6. The English was opened after the whole Hebrew; it changed 56 (`הסוכך` → `הגגות`) and the note at 82.
+7. **45** *eb* "oval" `*בעיגול*` (review; `מתחם` is *muš₃*'s). **23–25** *tir kug* a genitive, `של היער הטהור` (review).
 
 ## Proposals
 
@@ -151,7 +153,7 @@ All copies side by side, before the first line was drafted:
 - **The refrain breaks once** (79–82), where the jewels are the goddess's own.
 - **The list moves from the border to the field:** the fire starts at the levee of the border and the plunder ends with Ninĝirsu's barley, *pad* "uproot" as the steles in EN.
 - **Lagaš is ruined, the guilt is toward Ninĝirsu** (86–91). Then *nam-dag* three times: done; not Uru-inimgina's; on Nisaba's neck.
-- **"The Man of Umma" gets his name only in the last sentence,** and what is asked is that his goddess bear the guilt.
+- **The list says only "the Man of Umma";** the name Lugal-zagesi, ruler of Umma, comes in the last sentence (that he is the same man is our inference), and by our reading his goddess is to bear the guilt (`?`).
 - **94–105** ↔ 2 Sam 3:28–29: a king's innocence, then the guilt laid on the other's body. **104–105** ↔ Lam 1:14, Lev 5:1.
 
 ### EN
@@ -165,13 +167,65 @@ All copies side by side, before the first line was drafted:
 
 ### U1, U3
 - **One verb holds the inscription together:** *dab₅* "seize". Officials seize boats, flocks and the blind man; the god seizes the king by the hand (154); the king seizes the god's word (161).
-- **The undoing speaks the words of the abuse** (table above), but it does not undo everything: the ruler's garlic beds, the donkeys and the blind workers are not answered, and burial is made cheaper, not free.
+- **The undoing speaks the words of the abuse** (table above), but it does not undo everything: the ruler's garlic beds, the yoked teams and the blind workers are not answered, and burial is made cheaper, not free.
 - **The figures hide a halving:** barley "1" → "3" (102 / 212) is 1 *barig* → 3 *ban₂*, that is six → three *ban₂*.
-- **The strong man's anger is foreseen:** he may offer to buy, he may be refused, he may not touch (272–301).
+- **The strong man's anger is foreseen:** he may offer to buy, the owner may ask silver "pleasing to my heart", and if there is no sale he may not touch (272–301).
 - **The structure turns once,** at the appointment (147–161); the owner of the three households changes from the ruler, the Woman's House and the children to Ninĝirsu, Bau and Šul-šagana (186–200).
 - **U3 against U1:** the thirst of the blind worker and the donkey, the poor man's cry to Utu, the fees on divorce are only in U3; the canal, the great man's house and the vow for orphan and widow only in U1 as preserved.
 - **In U3 Enmetena's war is Ninĝirsu's:** the words of the border cone, without a ruler of Lagaš.
 - **284–301** ↔ 1 Kgs 21 (Naboth): nearness, offer, refusal, anger. **123–129** ↔ Isa 5:8. **303–312** ↔ Isa 61:1, Lev 25:10. **313–318** ↔ Num 30:3, Exod 22:21.
+
+## Review (EN)
+2026-12-25, an independent reviewer. **Pass 0 was blind for all 46 entries**: a reading of each, with the agent of every verb, was on disk (`<DATA>/EN--blind.txt`) before the annotated files, this file, the English or the points were opened. (The renderings table and the translator's brief, read first by order, show some fixed phrases.)
+
+**`>` lines changed: 6** (pass 1: 4; pass 2: 1; pass 3: 1).
+- 100 `עץ מול עץ עמו תלה` → `… עמו התגושש` (*ĝeš … la₂* "fight", the folder's `התגוששות`; the draft read as an execution).
+- 173 `את סוללתהּ` → `את הסוללה ההיא` (*-bi* "that", the levee of 152–156; "its" had no antecedent; 43 keeps "its").
+- 74 `144,000? כרי נעשה` → `ל־144,000? כרי נעשה` (as 50–51: "became").
+- 16 `מעשים` in `( )`; a note gives both readings ("beyond words" / "beyond what was said").
+- 209 `לשאת שדות` → `ליטול שדות` (*tum₃* as in U1). 214 `יְאַבֵּד` vocalized.
+- Notes: a "place of worship" whose violator hurts four gods, a burial by the victor, "with, not against" (*-da* is also the battle's) were cut or softened; the intro no longer says that Il tore out the stele.
+
+Open: 83, 138 *a-e i₃-mi-e₃*; 108 (who kills, and where); 109–114 (who leaves); 160.
+
+## Review (U1)
+Same reviewer. **Pass 0 blind for all 76 entries** (`U1--blind.txt`).
+
+**`>` lines changed: 11** (pass 1: 8; pass 2: 3; 63–66 was touched in both).
+- 65–66 `של מנהלי־המקדשים נרתמו (להן)` → `למנהלי־המקדשים נרתמו` (*-ne-* "for them", as EN 7). The parallel 1 Sam 8:16 rested on the old reading and is out, here and in the index. 64 `הַשְּׁלֵמִים` (*du₇*, renderings §3).
+- 6 `את ההיכל טירש` → `את היכל טירש` (= U5 8).
+- 68 `*לצמדי המושל*`, 133 and 204 *maškim di / e*: starred, the other reading in the note.
+- 305–308 `ב…` → `(על) …`: the preposition is ours, and `בראש` misread.
+- 328–330 `לשם קרא לו; … מתח לו` → `לשם קרא לה למענו; … מתח (אותה) לו` (the canal is named, for the god).
+- 75–76 `חוט` → `פשתה` (*gu*). 236, 240 `המקונן` → `המקוננים` (= 244).
+- 13 `מִנְחָתָהּ` vocalized; "for her" in 11–17 is now supported by Statue D 46–51.
+- Notes: the bed of the bier, Lev 19:14, "the climax", "vows", "anger is allowed", "the garden of the temple" were cut; the refusal in 281 and 297 is CDLI's reading and is named so. The last heading sent the canal "to the sea" (it goes to the Id-niĝin-dua).
+
+Open: 139, 143 who seizes the blind man (U3 27′–36′ supports the *ru-lugal*); 157, 325 *e-še₃-ĝar*; 305–306; 120 one pair or many.
+
+## Review (U3)
+Same reviewer. **Pass 0 blind for all 30 entries** (`U3--blind.txt`).
+
+**`>` lines changed: 9** (pass 1: 7; pass 3: 2).
+- 109′ `איבד` → `הֶאֱבִיד`: the line read "Ninĝirsu lost Umma"; 108′ `הַקָּמָה`.
+- 1′–4′ passives for unwritten agents (`לוקט`, `נקנו`); `נוטל ממנו` → `נוטל משם` (*-ta-*).
+- 8′ `שלהם` → `ההיא` (*-bi* of the barley). 96′ `אליו` → `עמו` (*-da-*).
+- 38′, 67′ the whole phrase starred (a debt on the pond, or a pond made); 81′ `*שני גברים (לכל אחת)*` starred (CDLI has the reverse).
+- 72′ `את` added; 142′ `הַטַּבָּח` (read "slaughter").
+- Notes: the buyer as "the poor man", divorce behind the ointment, why the lost thing hangs in the gate: cut. 115′ now gives both ways of who goes to meet whom.
+
+Open: 32′ *addir en-na ak*; 71′, 84′ *zašda*; 76′–77′; 115′.
+
+## Review (U5)
+Same reviewer. **Pass 0 blind for all 23 entries** (`U5--blind.txt`).
+
+**`>` lines changed: 4** (pass 1: 3; pass 2: 1).
+- 25 `אשר ביער הטהור` → `של היער הטהור` (a genitive read as a place).
+- 45 `במתחם` → `*בעיגול*` (*eb* "oval"; `מתחם` is *muš₃*'s).
+- 93 `!` → `.` (no wish form). 105 `צווארהּ?`: the other neck is Lugal-zagesi's, and the reader must see it.
+- Notes: Il did not claim the Antasura as his in EN 158; "the Man of Umma" = Lugal-zagesi is an inference, now said so.
+
+Open: *šu bi-til / bad* (one starred choice for all twelve); 2 (levee or shrine); 82 the object; 93 the agent; 105.
 
 ## Parallels index
 
@@ -192,7 +246,6 @@ All copies side by side, before the first line was drafted:
 | Line | Sumerian | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
 | 57–62 | *GANA₂ sag₉-ga dingir-re₂-ne-ka* | `בשדות הנאים של האלים … של המושל היו` | שמואל א ח:יד | [equivalent] | the ruler takes the good fields |
-| 63–66 | *anše erin₂-ra …* | `חמורי הצמד … נרתמו` | שמואל א ח:טז | [equivalent] | and the donkeys, for his work |
 | 85–87 | *IL₂-še₃ i₂-IL₂-am₆* | `כְּמַשְׂאֵת נשאו` | עמוס ה:יא; דברי הימים ב כד:ו | [equivalent] | the due named from "carry" |
 | 88–92 | *kiri₆ ama uku₂-ra₂ …* | `בגן אם העני עצים ליקט` | שמואל א ב:טז | [equivalent] | the temple's man takes for himself |
 | 93–95 | *kas-ni … ninda-ni* | `השכר שלו … הלחם שלו` | ירמיהו טז:ז | [equivalent] | bread and drink at a burial |
@@ -209,7 +262,7 @@ All copies side by side, before the first line was drafted:
 ### Parallels index (U3)
 | Line | Sumerian | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
-| 31′–36′ | *a-na₈-na₈ nu-na-šum₂-mu* | `מים לשתות לא היה נותן לו` | דברים כה:ד | [equivalent] | the worker kept from what he works at |
+| 31′–36′ | *a-na₈-na₈ nu-na-šum₂-mu* | `מים לשתות לא היה נותן לו` | דברים כה:ד | [equivalent] | there the working animal may not be kept from food; here man and donkey are kept from water |
 | 37′–41′ | *i₃-{d}utu i₃-e* | `"הוֹי אוּתוּ!" אומר` | שמות כב:כב | [equivalent] | the wronged man cries to the god |
 | 70′–73′ | *niĝ₂ u₂-gu₃ de₂-a* | `הדבר שאבד בשער העיר תלה` | דברים כב:ג | [equivalent] | lost property |
 | 85′–86′ | *ensi / igi-du₈* | `השואל, הרואה` | שמואל א ט:ט | [equivalent] | the two titles |
