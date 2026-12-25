@@ -1866,7 +1866,7 @@ of the entries) stands in the tables of `33-…/tables/`; `ebers_tables.py` fill
 - **Measures:** `1/8` (*rʾ-8*) is a part of a *dja*; a bare fraction of the papyrus (1/16, 1/32, 1/64) is a part of the oipe and gets `(איפה)`; *ḥsb* `רבע`, *gs* `חצי`; a bare number counts parts or portions.
 - **The cases** (188–207, 857–877; drafts, the translator fixes them at the first copy, then letter for letter):
   *jr ḫꜣi̯=k s ḥr mn X* `אם תבדוק איש הסובל מ־X`; *… ẖr šnꜥ …* `אם תבדוק איש אשר תחת חסימה …`; *jr wpi̯=k X* `אם תבחין ב־X`; *gmm=k* `ותמצא`; *ḏd.ḫr=k r=f* `תאמר עליו:`, *r=s* `תאמר על כך:` (the feminine is neuter); *ḏd.jn=k r=s* `אז תאמר על כך:`;
-  *jri̯.ḫr=k n=f* `תעשה לו`; *jri̯.jn=k* `אז תעשה`; *mḥr jri̯.y=j* `כאב אשר אעשה בו.`; *mḥr jri̯.y=j m ḏw-ꜥ* `כאב אשר אעשה בו בסכין.`; *mḥr ꜥḥꜣ=j ḥnꜥ* `כאב אשר אֵלָחֵם בו.`; *jri̯ mꜣꜣ=k* `עשה, ותחזה!`; *jw ḏd=tw r=f* `אומרים עליו:`.
+  *jri̯.ḫr=k n=f* `תעשה לו`; *jri̯.jn=k* `אז תעשה`; *mḥr jri̯.y=j* `כאב אשר אעשה בו.`; *mḥr jri̯.y=j m ḏw-ꜥ* `כאב אשר אעשה בו במעשה־סכין.`; *mḥr ꜥḥꜣ=j ḥnꜥ* `כאב אשר אֵלָחֵם בו.`; *jri̯ mꜣꜣ=k* `עשה, ותחזה!`; *jw ḏd=tw r=f* `אומרים עליו:`.
 - **Incantations:** *ḏd-mdw ḥr X* `דברים לאמר על X`; *ḏd-mdw sp 4* `דברים לאמר ארבע פעמים`; *ḥmw.t-rʾ* `וכן הלאה`; *ṯs-pẖr* `ולהפך`; the list of attackers one string in its copies.
 - **The treatise:** *jw mt.w N n/m X* `N גידים ל־X / ב־X`; *jr X … Y pw* `אשר ל־"X …": …`; *ky-ḏd* `נוסח אחר:`.
 
@@ -1893,3 +1893,5 @@ Never in an Ebers line, a heading, an intro (a note may name them to compare): L
    **Rulings (the coordinator):** *dšr.w* (180900, a product of milling) `דֶּשְׁרוּ` / *dšr* (180740) `דֶּשֶׁר`; 102.1 = 296.2 keep `תחתיה` for *ẖr=s* (`בשלה` reads "ripe").
 7. **EB4–EB10 reviewed (reviewer R2, merged 2026-12-25; `33-…/review-EB4-EB10.md`; it overrules the older words of `proposals-EB4-EB10.md`).** *wšꜥ* `כרסם`; *wꜣm* `*באש*`; *stf* `הגיר`; *ꜥwꜣ* `מותסס`; *wrḥ.t* `משחה`; *nꜥg.w* `מרוסק`; *kꜣp.t* `סם־עָשָׁן`, *kꜣp* (163310) `אפף בעשן`; *sšm* (144990) `הנהגה`; *dbn* `הקיף`; *sqb.w* `הצננה`; *qnj* `שמנוני`; *rwj* `סר`.
    **Always vocalized, too:** `הַשַּׁד`, `בְּנֵךְ` (to a mother), `אֵל־הַשַּׁחַר`, `שׁוֹק`, `פִּיהָ`. **Never:** `לעיסה` ("into a paste": `עיסה`), `זהו צינון`, `עישון`.
+8. **EB11, EB12 reviewed (reviewer R3, merged 2026-12-25; `33-…/review-EB11-EB12.md`; it overrules the older words of `proposals-EB11.md`, `-EB12.md`).** *ḏw-ꜥ* `מעשה־סכין` / *ds* (180620) `סכין` / *ḏw* `להב`; *wp.t* `קדקוד`; *šꜥ.t* (152300) `טֶבַח` ★; *mn* (69590) `קבוע`; *jmj=f* `אל`; *wjꜣwy.t* (44090) `זקנה`; *stj* (854553) `*נשפך*`; *ṯhn* (176560) `*נגע*`; *zmꜣ.w* (134680) `התחברות`; *nhd* `רטט`; *ẖr.j n ẖ.t* `תחתית הבטן`; a verb that is not understood `…?`; the calendar's dot `*כנ״ל*` (the scribe wrote it: no `( )`).
+   **Always vocalized:** `מִידֵי` (*m-ꜥ*; bare, "every, too much").
