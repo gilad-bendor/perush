@@ -75,4 +75,6 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Wenamun--pMoskau-120/`.
 
 **Gate bugs (the plain word kept):** 1. `בא` "he came" (2,39) fires because the name Ns-sw-**Bꜣ**-nb-Ḏd stands in the line: exempt `Bꜣ-nb-Ḏ`. 2. `שושן` (2,45) for srpt "lotus-leaf fan": licence `s~jrʾ~pw` / tla139370.
 
+**Re-check against the whole corpus (2026-12-25, `lexmap` of all shared lemmas):** changed: rḏi̯ + *sḏm=f* "caused that" `נתן ש…` (as 1,40, KB, WE), not `נתן ל…`, which reads "allowed": 2,26 `ונתן שאבוא`, 2,57 `נתתי שיגיעו`, 2,68 `ונתן שיצא`. Kept with a reason: šzp (157160) `תפס` (2,81, "seize", not "receive"); jmw `כלי־שיט` beside bꜣ~jrʾ `ספינה`; nꜥy (854518) of birds `נסע`; ḥḏn `התרגז` beside qnd `כעס`; smn tw `הישאר`.
+
 ## Parallels index

@@ -46,7 +46,7 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Doomed-Prince--pHarris-
 ## JP (the Taking of Joppa, 1,1–3,14; 41 lines, translator 1, 2026-12-24)
 **Decisions**
 1. pꜣ ḫr,y n Y~pw `הַצַּר של יָפוֹ`, one string, vocalized: he is never called king or chief.
-2. ḫpš tnr (3,5) `הזרוע העזה` (TLA „Armee"): the verb is "seized"; SI's `כתף` does not fit. **For Kadesh: a proposal, to be weighed against the king's formulas.**
+2. ḫpš tnr (3,5) `הכתף העזה` (TLA „Armee"): the verb is "seized"; `כתף` after the ruling at Kadesh (`../renderings.md` §18.5 item 4), where one line has both ḫpš and ꜥ "arm".
 3. ḫtm,w "closures" `מנעולים` (2,14; LO3's `מנעול` is another lemma), ḫtm `חותם`.
 4. tj~bw (175160) `סנדל` by the lemma (TLA: a strap?).
 5. rʾ of a basket `פתח`.

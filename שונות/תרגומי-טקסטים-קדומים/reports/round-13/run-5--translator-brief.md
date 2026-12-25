@@ -69,7 +69,7 @@ The introduction of the clean translation: `<project>/translation--intro-<KEY>.r
 - **HO1–HO2.** A scribe mocks a colleague: politeness, then acid. The arithmetic problems (13.5–17.2) to the last digit; the tour of Canaan (18.7–27.9): every town its Hebrew name where the dictionary has one; 23.5 holds a Canaanite sentence in Egyptian letters: give the Egyptian spelling, Burchardt's words one by one, and leave open what he leaves open. Rhetorical negatives ("you have not gone to …") are negatives.
 
 ## 6. Fixed in this run (merged by the coordinator after each part)
-- Tales, Horus and Seth: `renderings.md` §18.5 items 1–3 (read them whole), and the fixed strings in `29-…/project.md` and `28-…/project.md`. They bind you wherever the Egyptian is the same.
+- Tales, Horus and Seth: `renderings.md` §18.5 items 1–4 (read them whole), and the fixed strings in `29-…/project.md` and `28-…/project.md`. They bind you wherever the Egyptian is the same.
 
 ## 7. The commonest slips so far (check your own part for each)
 - (Translator 1.) Footnotes that explain with general knowledge ("Seth fights the serpent every night") instead of the line; reserved words in headings (`משפט`); `lexmap` run on half the shared words only: run it over all of them.
