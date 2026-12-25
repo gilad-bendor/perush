@@ -1028,7 +1028,7 @@ RESERVED = [
     (W + alt("אלמנה", "אלמנות", "אלמנת", "האלמנה", "אלמנתו") + E, r"ḫꜣr|ḫꜣrj|ḫꜣ\(rj\)|ḫꜣrt", "אַלְמָנָה only for ḫꜣr.t [equivalent Prov 23:10 (the emendation `גבול אלמנה`), Deut 24:19–21]"),
     (W + alt("יתום", "יתומים", "היתום", "יתומה", "יתומי") + E, r"\btfn|tfn,t|tfn\.t", "יָתוֹם only for the PT word tfn 'orphan' (Round 8 run 1; Ps 82:3); else never: nmḥ = דַּל (Late Egyptian 'poor man'; Prov 23:10 `יְתוֹמִים` in the apparatus)"),
     (W + alt("איפה", "האיפה", "איפות", "איפת", "ואיפה") + E, r"jp,t|jp\.t|\bjpt|jp\b|jpy-s,t|jpj-s,t", "אֵיפָה only for jp.t (the oipe) [cognate: an Egyptian loanword, Deut 25:14–15, Lev 19:36, Prov 20:10]"),
-    (W + alt("פלס", "הפלס", "פלסים") + E, r"jws|jwsw|jws,w|jwsꜣ", "פֶּלֶס only for jws(w) 'the hand-balance' [equivalent Prov 16:11, Isa 40:12]"),
+    (W + alt("פלס", "הפלס", "פלסים") + E, r"jws|jwsw|jws,w|jwsꜣ|ꜣwsw", "פֶּלֶס only for jws(w) 'the hand-balance' [equivalent Prov 16:11, Isa 40:12]"),
     (W + alt("מאזנים", "מאזני", "המאזנים", "מאזניו", "מאזניים") + E, r"mḫꜣ|mḫꜣy|mḫꜣ,t|mḫꜣ\(y\)|mꜥḫꜣ|tla74300", "מֹאזְנַיִם only for mḫꜣ.t 'the balance' [equivalent Lev 19:36, Prov 16:11, 11:1]"),
     (W + alt("שחד", "השחד", "שוחד") + E, None, "שֹׁחַד never: fqꜣ 'reward' = שָׂכָר (Ex 23:8, Deut 16:19 in the apparatus)"),
     (W + alt("עור", "עיוור", "עוור", "העור", "העיוור", "העוור", "עורים", "עיוורים", "עוורים") + E, r"kꜣmn|kꜣmꜣn|špw|šp\.w|\bšp\b|tla153620|bꜣk|jnm|dḥr|mskꜣ|tla123140|ḫꜥr|tla600161", "עִוֵּר (and `עוֹר` 'skin': jnm, dḥr) only for kꜣmn 'blind' [equivalent Lev 19:14, Deut 27:18]"),
@@ -1052,10 +1052,10 @@ RESERVED = [
     (W + alt("טבעת", "הטבעת", "טבעות", "טבעתו") + E, r"ḏbꜥ,t|ḏbꜥ\.t|ḏbꜥt|ḫtm", "טַבַּעַת only for ḏbꜥ.t 'seal' [cognate: loanword, Gen 41:42]; ḏbꜥ 'finger' = אֶצְבַּע"),
     (W + alt("חותם", "החותם", "חתם", "חתום", "חתומה", "נחתם", "חותמו") + E, r"ḫtm|ḫtm,w|ḫtm\.t|tla121690", "the root חתם only for ḫtm 'seal' [cognate: loanword, Gen 38:18]"),
     (W + alt("שיטה", "שיטים", "עצי שיטים") + E, r"šnḏ|šnḏ,t|tla156510\b", "שִׁטָּה only for šnḏ.t 'acacia' [cognate: loanword, Ex 25:5]"),
-    (W + alt("קוף", "קופים", "הקוף", "הקופים") + E, r"\bgf\b|gjf|gfn|gwf|gꜣf|gfw|ꜥnꜥn", "קוֹף only for gf [cognate: loanword, 1 Kgs 10:22]; the baboon jꜥnꜥ = בַּבּוּן"),
+    (W + alt("קוף", "קופים", "הקוף", "הקופים") + E, r"\bgf\b|gjf|gfj|gfn|gwf|gꜣf|gfw|ꜥnꜥn", "קוֹף only for gf [cognate: loanword, 1 Kgs 10:22]; the baboon jꜥnꜥ = בַּבּוּן"),
     (W + alt("כתם", "הכתם", "כתמים") + E, r"ktm|kꜣ~tj~mt", "כֶּתֶם 'fine gold' only for ktm.t [cognate: loanword, Job 28:16, Lam 4:1] (AM 18.12)"),
     (W + alt("שושן", "השושן", "שושנים", "שושנה", "השושנה", "שושנת", "שושני") + E, r"zšn|sšn|zššn|sššn|s~jrʾ~pw|tla139370\b", "שׁוֹשָׁן / שׁוֹשַׁנָּה only for zšn 'lotus' [cognate: loanword, Song 2:1–2, 1 Kgs 7:19] (NU5)"),
-    (W + alt("הין", "ההין", "הינים") + E, r"hnw|hn,w|hjn|tla98500", "הִין only for hnw 'the hin measure' [cognate: Egyptian loanword, Ex 29:40] (Round 10 run 3)"),
+    (W + alt("הין", "ההין", "הינים") + E, r"hnw|hn,w|hjn|hꜣn|tla98500", "הִין only for hnw 'the hin measure' [cognate: Egyptian loanword, Ex 29:40] (Round 10 run 3)"),
     (W + alt("זרת", "הזרת", "בזרת") + E, None, "זֶרֶת never: ḏr.t 'hand' = יָד"),
     # --- other corpora's reservations, carried over for safety ---
     (W + alt("צדק", "צדיק", "צדקה", "הצדיק", "הצדק", "צדקתו", "צדיקים") + E, None, "צֶדֶק / צַדִּיק never: mꜣꜥ.t = אֱמֶת, mꜣꜥ-ḫrw = אֲמִתִּי־קוֹל (renderings §4.1)"),
@@ -1077,7 +1077,7 @@ RESERVED = [
     (W + alt("בקע", "ויבקע", "נבקע", "נבקעו", "ויבקעו", "בוקע", "בקעה", "בקעו", "מבוקע") + E, None, "the root בקע never (Ex 14:16, 21): Westcar's verb by its own sense", TALES),
     (W + alt("חומה", "חומות", "החומה", "כחומה") + E, r"jnb|sbt[y]?|sbtj|jnb\.w", "חוֹמָה only for jnb / sbtj 'wall' (Ex 14:22, 29 `וְהַמַּיִם לָהֶם חֹמָה`)", TALES),
     (W + alt("נד", "כנד", "כמו נד") + E, None, "נֵד never (Ex 15:8, Ps 78:13)", TALES),
-    (W + alt("יבשה", "היבשה", "ביבשה", "חרבה", "החרבה", "בחרבה", "יבשת") + E, r"šwi̯|šwj|šw\.w|šwy|wšr|ḥḏi̯|ḥḏ\.w|ḥḏ\b", "יַבָּשָׁה / חָרָבָה only for šwi̯ 'dry' / wšr 'dry up' (Ex 14:21–22 `לֶחָרָבָה`, `בַּיַּבָּשָׁה`)", TALES),
+    (W + alt("יבשה", "היבשה", "ביבשה", "חרבה", "החרבה", "בחרבה", "יבשת") + E, r"šwi̯|šwj|šw\.w|šw\.yt|šwy|wšr|ḥḏi̯|ḥḏ\.w|ḥḏ\b", "יַבָּשָׁה / חָרָבָה only for šwi̯ 'dry' / wšr 'dry up' (Ex 14:21–22 `לֶחָרָבָה`, `בַּיַּבָּשָׁה`)", TALES),
     (W + alt("גזר", "גזרים", "לגזרים") + E, None, "the root גזר never in a tale (Ps 136:13 `לְגֹזֵר יַם סוּף לִגְזָרִים`)", TALES),
     # Deut 26:13–14, the Decalogue, Ps 15, Ps 24 (BD 125)
     (W + alt("רצח", "רצחתי", "תרצח", "ירצח", "רוצח", "רצחו") + E, None, "the root רצח never (Ex 20:13): smꜣ = הָרַג", TALES),
@@ -1090,7 +1090,7 @@ RESERVED = [
     (W + alt("בער", "ביער", "בערתי", "ביערתי", "תבער", "יבער", "בוער", "בוערת", "בערה", "הבערה") + E, None, "the root בער never (Deut 26:13–14 `בִּעַרְתִּי`): the fire / removal verbs by their own sense", TALES),
     # Deut 8:8 (Sinuhe's land of Yaa): the seven species only for their Egyptian words
     (W + alt("תאנה", "תאנים", "התאנים", "תאנתו", "תאני") + E, r"dꜣb|dꜣb\.w|nḥ,t|nh,t|tla177710", "תְּאֵנָה only for dꜣb 'fig' [equivalent Deut 8:8]", TALES),
-    (W + alt("גפן", "הגפן", "גפנים", "ענבים", "הענבים", "ענב", "ענבי") + E, r"jꜣrr|jꜣrr,t|jrp|jꜣ~jr", "גֶּפֶן / עֲנָבִים only for jꜣrr.t 'grapes, vine' [equivalent Deut 8:8]", TALES),
+    (W + alt("גפן", "הגפן", "גפנים", "ענבים", "הענבים", "ענב", "ענבי") + E, r"jꜣrr|jꜣrr,t|jrp|jꜣ~jr|ꜥn~bw", "גֶּפֶן / עֲנָבִים only for jꜣrr.t 'grapes, vine' [equivalent Deut 8:8]", TALES),
     (W + alt("דבש", "הדבש", "דבשה", "דבשו") + E, r"bj,t|bj\.t|bj\b|bjt|by,t|tla54210", "דְּבַשׁ only for bj.t 'honey' [equivalent Deut 8:8; Ex 3:8]", TALES),
     (W + alt("זית", "זיתים", "הזית", "הזיתים", "זיתי") + E, r"ḏd,t|ḏd\.t|ḏdt|bꜣq|bꜣq,t|\bbq\b|bq,t", "זַיִת only for ḏd.t / bꜣq 'olive' [equivalent Deut 8:8]", TALES),
     (r"(?<![א-ת])ו?" + alt("זבת", "זבה") + E, None, "`זָבַת חָלָב וּדְבָשׁ` never (Ex 3:8)", TALES),
@@ -1136,7 +1136,7 @@ RESERVED = [
     (W + alt("מרכבה", "המרכבה", "מרכבות", "המרכבות", "מרכבת", "מרכבתך", "מרכבתו", "מרכבתי", "מרכבותיו", "מרכבותיהם") + E, r"mꜥ~jrʾ~kꜣ|m~r~k~b|wr~?\]?~?jrʾ~y,t", "מֶרְכָּבָה only for mrkbt (and wrry.t) 'chariot' [cognate: a Semitic loanword in Egyptian]; ḥtr = `צֶמֶד`, the chariotry = `חֵיל־הָרֶכֶב`", RUN13),
     (W + alt("שריון", "השריון", "שריונו", "שריוני", "שריונים", "שריונות", "שריונך") + E, r"ṯ~r~y|ṯꜣ~r~y|ṯ~\[?r", "שִׁרְיוֹן only for ṯryn 'coat of mail' [cognate: loanword, 1 Sam 17:5]", RUN13),
     (W + alt("מועד", "המועד", "מועדו", "מועדים") + E, r"mw~ꜥdw", "מוֹעֵד only for mwꜥdw 'assembly' (2,71) [cognate: loanword, Num 16:2]", {"WN1", "WN2"}),
-    (r"(?<![א-ת])(?!ו?(?:מבלים|ב?כבלים|ל?כבלים|והכבלים|הכבלים|[בלכ]?ש?(?:ה?שמים|ה?מים))(?![א-ת]))[ובלמהכש]{0,3}" + alt("ים", "הים") + E, r"y~mꜥ|yw~mꜥ|\bym\b", "יָם only for y~mꜥ [cognate: loanword]; wꜣḏ-wr = `הַיָּרֹק־הַגָּדוֹל`", RUN13),
+    (r"(?<![א-ת])ו?(?:כשה|שה|שב|של|מה|[בלכה])?" + alt("ים", "הים") + E, r"y~mꜥ|yw~mꜥ|\bym\b", "יָם only for y~mꜥ [cognate: loanword]; wꜣḏ-wr = `הַיָּרֹק־הַגָּדוֹל`", RUN13),
     (W + alt("מהיר", "המהיר", "מהירים", "המהירים", "מהירי") + E, r"mꜥ~hꜣ~j", "מָהִיר only for mꜥhꜣjr 'the Maher' [cognate?]; quick (ꜣs, ḥnw) = `מְמַהֵר`, `זָרִיז`", RUN13),
     (W + alt("קמח", "הקמח") + E, r"kꜣ~mꜥ~ḥ|tla850683\b|nḏ,tj", "קֶמַח only for kꜣmꜥḥw [cognate: loanword]", RUN13),
     (r"(?<![א-ת])(?:איש מלחמה|סוס ורוכבו|סוסו ורוכבו|רמה בים|אלי אלי|למה עזבתני|סוסי פרעה|מרכבות פרעה|מרכבת פרעה)" + E, None, "Exod 14–15's and Ps 22's own phrases never (§18.4)", RUN13),
@@ -1236,7 +1236,7 @@ def check_line(key, lab, heb, body, fixed, out):
     bad = 0
     plain = strip_marks(heb)
     # whole words that a gate's prefix class misreads (TB 6,3 `לברוח` "to flee", 8,7 `מרוח` "smeared"): not the gated word
-    plain = re.sub(r"(?<![א-ת])[ובלכה]?(?:לברוח|מרוח|מרוחה|משקוף|המשקוף|משקופי|שמחה|שמחת|שמחתי|שמחתו|השמחה|משיט|משיטה|משיטים|המשיטים|להשיט|השיט|לוחם|לוחמים|הלוחמים|הלוחם|ללוחמים|מושבות|המושבות|במושבות|למושבות|כתיבה|הכתיבה|בכתיבה|לכתיבה|כתיבת|כתבת|למדוד|לבסוף|ולבסוף|הופרעה|הופרע|נפרעה|נפרע|מעולם|ומעולם|ממגר|ממגרים|מיגר|מיגרו|במעברים|מעברים)(?![א-ת])", " ", plain)   # + BD 90–91, 111; SI B70 (`שמחה` ≠ ש־מחה)
+    plain = re.sub(r"(?<![א-ת])[ובלכה]?(?:לברוח|מרוח|מרוחה|משקוף|המשקוף|משקופי|שמחה|שמחת|שמחתי|שמחתו|השמחה|משיט|משיטה|משיטים|המשיטים|להשיט|השיט|לוחם|לוחמים|הלוחמים|הלוחם|ללוחמים|מושבות|המושבות|במושבות|למושבות|כתיבה|הכתיבה|בכתיבה|לכתיבה|כתיבת|כתבת|למדוד|לבסוף|ולבסוף|הופרעה|הופרע|נפרעה|נפרע|מעולם|ומעולם|ממגר|ממגרים|המגר|השבת לי|מיגר|מיגרו|במעברים|מעברים)(?![א-ת])", " ", plain)   # + BD 90–91, 111; SI B70 (`שמחה` ≠ ש־מחה)
     if re.search(r"ḥmsi̯|ḥms\b|ḥmsj|ḥms\.|\btjs\b|tla177080", license_text(key, lab)):   # `לשבת` "to sit" (ḥmsj; tjs, BR1 4,11), not the root שבת (WE 3,8)
         plain = re.sub(r"(?<![א-ת])ו?לשבת(?![א-ת])", " ", plain)
     plain = re.sub(r"(?<![א-ת])[ובלמהכש]?רא־סטאו(?![א-ת])", " ", plain)
