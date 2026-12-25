@@ -36,7 +36,7 @@
 `Attā hi attano natthi, | kuto puttā kuto dhanaṁ.`
 > הרי הוא עצמו אינו של עצמו – מניין בנים? מניין הון?
 - **פירוק:** `attā` – *attan* nom. sg. ("הוא עצמו"); `hi` – *hi* ("הרי"); `attano` – *attan* gen. sg. ("של עצמו"); `natthi` – *natthi* pres. 3 sg. ("אינו"); `kuto` – *kuto* "whence" ("מניין"); `puttā` – *putta* nom. pl. ("בנים"); `dhanaṁ` – *dhana* nom. sg. ("הון").
-- **הערות:** *attā hi attano natthi* – מילה אחת פעמיים: האדם אינו שייך לעצמו. ב־160 יבוא משפט דומה מאוד ובכיוון אחר: "האדם עצמו הוא המגן של עצמו" (*attā hi attano nātho*).
+- **הערות:** *attā hi attano natthi* – מילה אחת פעמיים: האדם אינו שייך לעצמו. ב־160 יבוא משפט דומה מאוד ובכיוון אחר: "הרי האדם עצמו הוא המגן של עצמו" (*attā hi attano nātho*).
 
 ## 63–65: הכף והלשון
 
