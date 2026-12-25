@@ -368,6 +368,7 @@ SEAL/Incantations--pre-canonical/base/BR1/base.tsv	adhoc	work		regenerate: pytho
 # Round 12.5 (the Great Prayers to Nabû and Ištar)
 Rozzi-2024--Akkadian-Great-Hymns/Rozzi-2024.pdf	url	work	https://edizionicafoscari.unive.it/media/pdf/books/978-88-6969-753-1/978-88-6969-753-1_pYbqMf6.pdf	CC BY 4.0; curl gets no answer from the cloud (2026-12-23): fetch it with WebFetch (the web-fetch agent) and copy the saved file here
 Rozzi-2024--Akkadian-Great-Hymns/Rozzi-2024--layout.txt	pdftotext	work	Rozzi-2024--Akkadian-Great-Hymns/Rozzi-2024.pdf	pdftotext -layout
+Burchardt-1909--Altkanaanaeische-Fremdworte/burchardt-1909.pdf	url	work	https://archive.org/download/diealtkanaanis0102burcuoft/diealtkanaanis0102burcuoft.pdf	PD; the dictionary of Canaanite loanwords in Egyptian (Round 13 run 5)
 # Round 13 run 2 (Akkadian wisdom and humour, the Divine Love Lyrics): 52 SEAL nodes by the built-in rule, and the tables made from them
 SEAL/Father-and-Son--node-1738/base-raw.tsv	adhoc	work		regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Father-and-Son--node-1738/node-1738.md sources/SEAL/Father-and-Son--node-1738, then rename base.tsv to base-raw.tsv (Round 13 run 2)
 SEAL/Father-and-Son--node-1738/base.tsv	adhoc	work		regenerate: python3 -I -B ספרות-החכמה-והצדיק-הסובל/seal_texts.py base (Round 13 run 2; 6 files; needs base-raw.tsv)
