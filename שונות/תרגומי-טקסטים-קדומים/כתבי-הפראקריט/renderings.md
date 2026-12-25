@@ -65,7 +65,7 @@ cousin-language rule: `../הבודהיזם-הקדום/renderings.md` §3 (the sh
 ## 4. Key terms of this text
 | Prakrit | Hebrew | Not | Why |
 |---|---|---|---|
-| *parinnā*; *parinnāya*, *parinnāya-kamme*, *aparinnāya* | `הבנה שלמה`; `הבין הבנה שלמה` | `הכרה`, `ויתור` | to know a thing through and through, and by that to let it go: the first note says both |
+| *parinnā*; *parinnāya*, *parinnāya-kamme*, *aparinnāya* | the noun `הבנה שלמה`; the verb `הבין … עד תום`, `מובן … עד תום` (the Pali corpus's *pariññāta*) | `הכרה`, `ויתור` | to know a thing through and through, and by that to let it go: the first note says both |
 | *sattha* (*śastra*) | `נשק` | `כלי` | whatever harms a being; *asattha* `אי־נשק` |
 | *samārabhai*, *samārambhāvei* / *ārambha*, *samārambha* | `הפעיל`, `גרם … להפעיל` / `פעולה`; *kamma-samārambha* `הפעלת מעשים` | `אלימות`, `התחלה` | the undertaking that hurts; *ārambha-jīvī* `החי מפעולה` |
 | *haṇai* / *chaṇa*, *chaṇai* / *hiṃsai*, *vihiṃsai* / *uddavei* / *vahai* | `הרג` / `חבלה`, `חבל ב־` / `פגע ב־` / `המית` / `קטל` | the root רצח | one Hebrew verb each |
@@ -103,7 +103,7 @@ The first regex is matched on the Prakrit without diacritics, hyphens or elision
 | F | `anagara mo` | `חסרי בית אנחנו` | the litany |
 | F | `tam se ahiyae tam se abohie` | `זה לו לרעה זה לו לאי התעוררות` | the litany |
 | F | `esa khalu ganthe` | `זה אכן הקשר זו אכן התעייה` | the litany |
-| F | `se hu muni parinnaya kamme` | `הוא אכן השותק שהבין את המעשים הבנה שלמה` | the litany |
+| F | `se hu muni parinnaya kamme` | `הוא אכן השותק שהבין את המעשים עד תום` | the litany |
 | F | `icc attham gadhie loe` | `אל זה קשור העולם` | 1, 2 |
 | F | `savve pana savve bhuya savve jiva savve satta` | `כל בעלי החיים כל היצורים כל החי כל הנמצאים` | 4 |
 | F | `esa magge ariehim paveie` | `זו הדרך שהודיעו האצילים` | 2, 5 |
@@ -125,7 +125,7 @@ Six times the same words, against earth, water, fire, plants, moving beings, win
 | E | `udaya` | `המים` |
 | E | `agaṇi` | `האש` |
 | E | `vaṇassai` | `הצמחים` |
-| E | `tasa-kāya` | `בעלי החיים הנעים` |
+| E | `tasa-kāya` | `בעלי החיים המתנועעים` |
 | E | `vāu` | `הרוח` |
 | E | `chaj-jīvanikāya` | `ששת סוגי החי` |
 
@@ -167,7 +167,7 @@ A gated word stands only where the Prakrit has its counterpart (regex on the Pra
 | G | `אמת` | `sacc\|tacc` |
 | G | `נירוונה` | `nivvan` |
 | G | `חשק\|חשקים` | `kam[aeo]` |
-| G | `נחת` | `suh` |
+| G | `נחת` | `suh\|chi[nj]\|chitt` |
 | G | `סבל` | `dukkh\|tiikkh\|titikkh` |
 | G | `תופת` | `nara[gy]\|nira[yi]\|narae\|nirae` |
 | G | `איבה` | `ver` |
@@ -207,8 +207,8 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 |---|---|---|
 | ok | esa vīre pasaṃsie | זה הגיבור המשובח. |
 | bad | esa vīre pasaṃsie | הגיבור הזה ראוי לשבח. |
-| ok | se hu muṇī parinnāya-kamme — tti bemi. | הוא אכן השותק שהבין את המעשים הבנה שלמה – כך אני אומר. |
-| bad | se hu muṇī parinnāya-kamme — tti bemi. | הוא אכן השותק שהבין את המעשים הבנה שלמה. |
+| ok | se hu muṇī parinnāya-kamme — tti bemi. | הוא אכן השותק שהבין את המעשים עד תום – כך אני אומר. |
+| bad | se hu muṇī parinnāya-kamme — tti bemi. | הוא אכן השותק שהבין את המעשים עד תום. |
 | bad | haṇa pāṇe! | רצח בעלי חיים! |
 | ok | haṇa pāṇe! | הרוג בעלי חיים! |
 | bad | duhao chittā niyāi | החכם הולך. |
@@ -219,3 +219,11 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 | ok | mā ya hu lālaṃ paccāsī | אַל ילקק את הריר, |
 
 ## 10. Merged from the translators and the reviewers (by part)
+### 10.1 A1 (translator; merged 2026-12-25; decisions in `1-אצאראנגה-ספר-א/notes--A1.md`)
+- **The coordinator:** the verb of *parinnā* is `הבין … עד תום` in every copy ("מובנות לו הבנה שלמה" is no Hebrew); *tasa* `המתנועעים` (`הנעים` is also "the pleasant").
+- *satthehiṃ* `נשקים`; *X-sattha* `נשק נגד X`; *uvavāiya* `שחוזרת ובאה` (the self) / `הבאים מאליהם` (a way of birth); *mucchai* `הסתחרר`, *saṃmucchima* `המתגבש`; *disā* / *aṇudisā* `צד` / `צד־ביניים`; *citta-manta* `בעל מחשבה`.
+- *āusaṃ*, *āusanto* `אֲרֶךְ־ימים`; *bho* `רבותיי`; *akkhāi* `הגיד`, *paveei* `הודיע`, *viyāhiya* `הוכרז`, *pavuccai* `נקרא`, *pavayai* `הצהיר`; *sannā* `הכרה`; *pannāṇa* `תבונה`; *abhisameccā* `אחרי שתפס`; *abbhāikkhai* `כיחש ב־`.
+- *samuṭṭhai*, *uṭṭhiya* `קם`; *uvaraya* `חדל`; *viyahittu* `עזב`; *aṇupālei* `קיים`; *gutta* `שמור`; *samaṇujāṇai* `הסכים ל־`; *aṭṭa* `במצוקה`; *āura* `חולה`; *āyaṅka* `חולי`; *pavvahiya* `מעוּנה`; *pariyāvijjai* `התייסר`; *uddāi* `מת`; *parijuṇṇa* `בלוי`.
+- *joṇi* `מקום לידה`; *saṃdhei* `התחבר אֶל`; *paḍisaṃveei* `חש`; *nissiya*, *siya* `שוכן`; *antie* `אצל`; *aṇega-rūva* `מצורות רבות`, *virūva-rūva* `מצורות שונות`; *patteya* `כל אחד ואחד`, *puḍho* `כל אחד לעצמו`.
+- *āyāra* `אורח החיים`, *samāyāra* `אורחות`; *viṇaya* `משמעת`; *chanda* `רצון`; *santi* `שלווה`; *ajjhovavanna* `שקוע`; *satta* (*sakta*) `צמוד`; *vaṅka* `עקום`; *saṃjaya* `מאופק`, *jaya* `מרוסן`; *aṭṭhi*, *aṭṭhiya* `מבקש`; *avakaṅkhai* `מייחל ל־`; *duguñchai* `סלד מן`; *vibhūsā* `קישוט`; *visottiyā* `הזרם הסוטה`; *ramai* `מצא עונג ב־`.
+- Whole lines that recur: 1.1.4a (5.6.1g, 8.2.3e), 1.1.6c (2.3.2e), 1.2.4b (2.6.1a), 1.2.4e (2.1.1h), 1.3.2d (3.4.3d), 1.6.2a (5.1.1g), 1.6.2c–e (4.2.6d), 1.7.6f–g (5.3.4e–f, 8.4.2d), 1.7.6d (6.1.6a).

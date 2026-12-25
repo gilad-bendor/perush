@@ -8,5 +8,6 @@
 ## Progress
 | Lecture | Drafted | Reviewed (blind) | Last reader |
 |---|---|---|---|
+| A1 | 2026-12-25, translator 1 | – | – |
 
 ## Parallels index

@@ -213,8 +213,10 @@ def cmd_english(ref):
     nx = [n for n in names[int(lec):] if n]
     m = re.search(nx[0] + r"\s+LECTURE", t[a + 20:]) if nx else re.search(r"SECOND\s+BOOK|BOOK\s+II", t[a + 20:])
     t = t[a:a + 20 + m.start()] if m else t[a:a + 60000]
-    parts = re.split(r"(?i)(?=\n\s*(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH)\s+LESSON)", t)
-    print(re.sub(r"\n\s*\n+", "\n", parts[int(les)] if les and int(les) < len(parts) else t))
+    if les:  # the lesson headings are lost in the OCR: cut by the running heads, with a page more on each side
+        at = {n: m.start() for m in reversed(list(re.finditer(r"LESSON\s+(\w)\.", t))) for n in [m[1].replace("I", "1")]}
+        t = t[max(0, at.get(les, 0) - 3000):at.get(str(int(les) + 1), len(t)) + 2500]
+    print(re.sub(r"\n\s*\n+", "\n", t))
 
 
 def cmd_german(lec):
