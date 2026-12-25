@@ -1054,7 +1054,7 @@ RESERVED = [
     (W + alt("שיטה", "שיטים", "עצי שיטים") + E, r"šnḏ|šnḏ,t|tla156510\b", "שִׁטָּה only for šnḏ.t 'acacia' [cognate: loanword, Ex 25:5]"),
     (W + alt("קוף", "קופים", "הקוף", "הקופים") + E, r"\bgf\b|gjf|gfn|gwf|gꜣf|gfw|ꜥnꜥn", "קוֹף only for gf [cognate: loanword, 1 Kgs 10:22]; the baboon jꜥnꜥ = בַּבּוּן"),
     (W + alt("כתם", "הכתם", "כתמים") + E, r"ktm|kꜣ~tj~mt", "כֶּתֶם 'fine gold' only for ktm.t [cognate: loanword, Job 28:16, Lam 4:1] (AM 18.12)"),
-    (W + alt("שושן", "השושן", "שושנים", "שושנה", "השושנה", "שושנת", "שושני") + E, r"zšn|sšn|zššn|sššn", "שׁוֹשָׁן / שׁוֹשַׁנָּה only for zšn 'lotus' [cognate: loanword, Song 2:1–2, 1 Kgs 7:19] (NU5)"),
+    (W + alt("שושן", "השושן", "שושנים", "שושנה", "השושנה", "שושנת", "שושני") + E, r"zšn|sšn|zššn|sššn|s~jrʾ~pw|tla139370\b", "שׁוֹשָׁן / שׁוֹשַׁנָּה only for zšn 'lotus' [cognate: loanword, Song 2:1–2, 1 Kgs 7:19] (NU5)"),
     (W + alt("הין", "ההין", "הינים") + E, r"hnw|hn,w|hjn|tla98500", "הִין only for hnw 'the hin measure' [cognate: Egyptian loanword, Ex 29:40] (Round 10 run 3)"),
     (W + alt("זרת", "הזרת", "בזרת") + E, None, "זֶרֶת never: ḏr.t 'hand' = יָד"),
     # --- other corpora's reservations, carried over for safety ---
@@ -1170,7 +1170,7 @@ TRAPS = [
     (RW + r"(?:אלים|אלי|אלה|אלת|אלתו|אלתי)" + RE_, r"(?<![-\w])nṯr", "'gods' / 'god of' / 'goddess' must be vocalized אֵלִים / אֵלֵי / אֵלָה / אֵלַת"),
     (RW + r"(?:און)" + RE_, r"jwnw|jwn,w|ꜣwnw", "Heliopolis must be vocalized אוֹן ('strength', 'iniquity')"),
     (RW + r"(?:מף|נף)" + RE_, r"mn-nfr|ḥw,t-kꜣ-ptḥ|jnb-ḥḏ|jnb.w-ḥḏ", "Memphis must be vocalized מֹף"),
-    (RW + r"(?:בא)" + RE_, r"\bbꜣ\b(?!,)|bꜣ=|bꜣ\.", "the ba must be vocalized בָּא ('came')"),
+    (RW + r"(?:בא)" + RE_, r"\bbꜣ\b(?!,|-nb)|bꜣ=|bꜣ\.", "the ba must be vocalized בָּא ('came')"),
     (RW + r"(?:כא)" + RE_, r"\bkꜣ\b|kꜣ=|kꜣ\.", "the ka must be vocalized כָּא"),
     (RW + r"(?:נון)" + RE_, r"nwn|nw,w|nnw", "Nun must be vocalized נוּן (the primeval water; Joshua's father)"),
     (RW + r"(?:נות)" + RE_, r"nw,t|nwt", "Nut must be vocalized נוּת"),
@@ -1184,7 +1184,7 @@ TRAPS = [
 # (regex on the bracket-free source line, regex the bracket-free unvocalized Hebrew must match, what)
 FORMULAS = [
     (r"^ḥw,t mḥ-1?\d\.t$|^ḥw,t mḥ-2\d\.t$|^ḥw,t mḥ-30\.t$|ḥw,t tp\.t", r"(?:^|\s)הבית ה", "ḥw.t mḥ-N.t = `הַבַּיִת הָ…` (§6.1; the chapter heading, 'house')"),
-    (r"(?:^|\s)m-jri̯(?=\s|$)", r"(?:^|\s)[ו]?אל ", "m-jri̯ X = `אַל` + future (§6.2)"),
+    (r"(?:^|\s)m-jri̯(?=\s|$)", r"(?:^|\s)[ו]?אל(?: |$)", "m-jri̯ X = `אַל` + future (§6.2)"),
     (r"\bꜣḫ\b(?![,.\-]).*(?<![-\w])r(?![-\w])", r"(?:^|\s)[ו]?מוטב ", "ꜣḫ X r Y (better X than Y) = `מוּטָב X מִ־Y` (§6.3)", set(UNITS) - BOOK - UNAS),
     (r"\bpꜣ šmm\b|\bpꜣyw =k šmm\b", r"(?:^|\s)[ו]?[ל]?(?:ה)?חם(?:\s|$|[,.;:])", "pꜣ šmm = `הַחַם` (§6.4)"),
     (r"\bgr mꜣꜥ\b", r"(?:ה)?שותק (?:ה)?(?:אמיתי|באמת)", "gr mꜣꜥ = `הַשּׁוֹתֵק הָאֲמִתִּי` (§6.4)"),

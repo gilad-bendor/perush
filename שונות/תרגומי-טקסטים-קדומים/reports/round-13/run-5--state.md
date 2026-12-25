@@ -7,3 +7,4 @@
 - 24 Dec 07:20: T1 part A (DP TF JP) merged, pushed (§18.5.1). T1 resumed for HS1 HS2.
 - Paused 24 Dec 07:25 to 25 Dec 07:19 (the user, through the parent). RESUMED 25 Dec: T1 (a0925a66c1c766ea5) drafts HS1, HS2; next T2 (fresh) WN1 WN2 KD1 KD2 KB.
 - 25 Dec: HS1 HS2 merged (§18.5.2), pushed. T2 (fresh agent) launched: WN1 WN2, then KD1 KD2 KB.
+- 25 Dec: WN1 WN2 merged (§18.5.3), pushed. T2 (a8e4c2ad5a017761b) resumed for KD1 KD2 KB. T2 did only light closing readings of WN: tell R2.
