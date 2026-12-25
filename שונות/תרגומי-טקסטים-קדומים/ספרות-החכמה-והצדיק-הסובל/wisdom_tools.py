@@ -47,7 +47,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wisdom_config import (HERE, ROOT, TEXTS, BY_KEY, PAR_L_RE, ebl_lines, read_annotated, annotated_path,
-                           translation_path, key_for, gilgamesh_hebrew, strip_marks, cat_of, ETCSL_KEYS, FILLED,
+                           translation_path, key_for, gilgamesh_hebrew, strip_marks, cat_of, ETCSL_KEYS, SEAL_KEYS, FILLED,
                            COPIES, sources_of, section_hebrew)
 
 W = r"(?<![א-ת])[ובלמהכש]{0,2}"
@@ -63,17 +63,17 @@ RESERVED = [
     (W + r"(?:הבל|הבלים)" + E, None, "הֶבֶל (Qohelet) is not used; šāru 'wind' = רוּחַ, zaqīqu = מַשַּׁב"),
     (W + r"(?:גואלי?|גאל|גאלני)" + E, None, "no Akkadian go'el (Job 19:25): gamālu 'spare' = חָמַל, eṭēru 'save' = הִצִּיל"),
     (W + r"(?:מלאך|מלאכי|מלאכים)" + E, None, "no malʾak: mār šipri = שָׁלִיחַ"),
-    (W + r"(?:תם|תמים|תומתי|תומתו|בתומי)" + E, None, "תָּם / תֻּמָּה (Job 1:1; 2:3, 9; 27:5) have no Akkadian cognate here: keep them out"),
+    (W + r"(?:(?<!שמ)תם|תמים|תומתי|תומתו|בתומי)" + E, None, "תָּם / תֻּמָּה (Job 1:1; 2:3, 9; 27:5) have no Akkadian cognate here: keep them out"),
     (W + r"(?:עזב|עזבני|עזבתני|עזבוני|עזבה|עזבו|נעזב|נעזבתי|יעזוב|תעזוב|עזוב|עזבת|עזבתי|עזבוהו)" + E,
      ["ezēbu", "taka4[", "šu bar"], "עָזַב only for ezēbu [cognate; Ps 22:2]"),
     (W + r"(?:טוב|טובה|טובים|טובות|הטיב|היטיב|ייטב|יטב|טובו|טובי|טובתו|טובתי|מיטב)" + E,
-     ["ṭābu", "ṭiābu", "ṭūbu", "ṭābtu", "ṭūbtu", "ṭubbātu", "ṭūbātu", "dug3[", "du10", "dug₃", "du₁₀"], "טוֹב only for its cognate ṭābu / ṭiābu / ṭūbu (creation corpus)"),
-    (W + r"(?:ישר|ישרה|ישרים|מישרים|יישר|ישרו|יושר)" + E, ["išaru", "išartu", "išertu", "ešēru", "mīšaru", "išariš", "šūšuru", "mušēšir", "bussuru", "si sa2", "si-sa2", "si sa₂", "si-sa₂", "sa2[to equal"],
+     ["ṭābu", "ṭiābu", "ṭūbu", "ṭābtu", "ṭūbtu", "ṭubbātu", "ṭūbātu", "ti-ṭù-bi", "dug3[", "du10", "dug₃", "du₁₀"], "טוֹב only for its cognate ṭābu / ṭiābu / ṭūbu (creation corpus)"),
+    (W + r"(?:ישר|ישרה|ישרים|מישרים|יישר|ישרו|יושר)" + E, ["išaru", "išartu", "išertu", "ešēru", "mīšaru", "išariš", "[dMi-š]a-ru", "šūšuru", "mušēšir", "bussuru", "si sa2", "si-sa2", "si sa₂", "si-sa₂", "sa2[to equal"],
      "ישר only for its cognate išaru / ešēru / mīšaru (Job 1:1 `תָּם וְיָשָׁר`)"),
     (W + r"(?:רחם|רחמים|רחום|רחמיו|ירחם|ירחמו|רחמה|רחמי|רחמני|תרחם|ריחם|ריחמה|ריחמו|מרחם|רחמנות)" + E,
      ["rēmu", "rêmu", "rēmēnû", "rēmānû", "rīmu", "rēmūtu", "arhuc["], "רחם only for rēmu / rêmu / rēmēnû [cognate]"),
     (W + r"(?:ידע|ידעתי|ידעו|יודע|יודעת|יודעים|ידעה|יידע|ידוע|אדע|תדע|נדע|ידעת|דעת|ידיעה|יודעי|הודיע|יודיע)" + E,
-     ["edû", "mūdû", "idû", "wadû", "lāmādu", "mudû", "ṭēmu", "le'û", "leʾû", "lamādu", "ḫakāmu", "ḫasāsu", "nēmequ", "šūdû", "šudû", "mūdûtu", "lā mūdû", "pakku", "palkû", "gal-an-zu[", "zu[", "zu-", "zu", "nu-zu"],
+     ["edû", "mūdû", "idû", "wadû", "lāmādu", "mudû", "ṭēmu", "le'û", "leʾû", "lamādu", "ḫakāmu", "ḫasāsu", "nēmequ", "šūdû", "šudû", "mūdûtu", "lā mūdû", "LÚ.ZU", "pakku", "palkû", "gal-an-zu[", "zu[", "zu-", "zu", "nu-zu"],
      "ידע only for edû (Gilgameš corpus); דַּעַת for ṭēmu (flood corpus) is allowed"),
     (W + r"(?:עפר|העפר|עפרות)" + E, ["eperu", "epru", "eprū", "saḫar", "sahar["], "עָפָר reserved for eperu (Gen 3:19; Job 42:6)"),
     (W + r"(?:טיט|הטיט)" + E, ["ṭiṭṭu", "ṭīdu", "ṭiddu", "ṭīṭu", "im[clay", "im[mud"], "טִיט reserved for ṭiṭṭu / ṭīdu"),
@@ -84,7 +84,7 @@ RESERVED = [
     (W + r"(?:ארור|ארורה|ארר|מארה|מארת|מארות)" + E, ["arāru", "arratu", "erretu", "arru", "nam-kud", "nam ku5", "aš["], "ארר only for arāru / arratu"),
     (W + r"(?:חסד|חסדו|חסדי|חסדה|חסדיו|חסדים)" + E, ["dumqu", "damāqu", "dunqu", "damqu", "damiqtu", "sag9[", "saĝ9[", "sa₆"], "חֶסֶד only for dumqu (Gilgameš corpus)"),
     (W + r"(?:שלום|שלומי|שלומו|לשלום|השלים|שלם|שלמה|שלמים|ישלם|שילם|משלים|שלמות)" + E,
-     ["šulmu", "šalāmu", "šalmu", "salāmu", "salīmu", "šullumu", "šalmiš", "šalāmu", "šūlumu", "šullumu", "gamāru",
+     ["sulummû", "su-lu-ma", "šulmu", "šalāmu", "šalmu", "salāmu", "salīmu", "šullumu", "šalmiš", "šalāmu", "šūlumu", "šullumu", "gamāru",
       "šulmān", "ka-silim", "silim[", "silim", "sug6[", "su[replace", "su-su"],
      "שלם only for šulmu / šalāmu / salāmu [cognate]"),
     (W + r"(?:נקי|נקיה|נקיים|ניקה|נוקה|ינקה)" + E, ["ebbu", "zakû", "ullulu", "ellu", "zakāru", "kug[", "dadag[", "sikil["], "נָקִי only for zakû / ebbu (Job 4:7 `מִי הוּא נָקִי אָבָד`)"),
@@ -312,7 +312,7 @@ def verify(keys, strict=False):
                 if k in ent and k in other and strip_marks(ent[k]) != strip_marks(other[k]):
                     print(f"{key} {k}: differs from the copy in {os.path.relpath(cpath, ROOT)}\n   here:  {ent[k]}\n   there: {other[k]}")
                     bad += 1
-        print(f"{key}: {len(seq)} annotated entries ({'ETCSL' if key in ETCSL_KEYS else 'eBL'} {len(order)})" + ("" if tr is None else f", {len(tr[1])} translation lines"))
+        print(f"{key}: {len(seq)} annotated entries ({'ETCSL' if key in ETCSL_KEYS else 'SEAL' if key in SEAL_KEYS else 'eBL'} {len(order)})" + ("" if tr is None else f", {len(tr[1])} translation lines"))
     # repeated lines
     print("\nRepeated lines with different Hebrew (justify in the apparatus or fix):")
     seen, nd = set(), 0

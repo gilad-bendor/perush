@@ -20,7 +20,7 @@ Session `Round13/Run1`, branch `translation-round-13-run-1`, 2026-12-23 to 2026-
 
 ## Verification
 - `temple_tools.py verify GU --strict`, `lagash_tools.py verify all --strict` and `selftest`: 0 problems; `check_bible_quotes.py` over the corpus: 0.
-- `tools/verify_all.sh`: @@VA@@
+- `tools/verify_all.sh`: run once here, before the git-ignored sources were restored: 60 checks passed, 15 failed (egypt, gilg, hymn, incant, kings-AK, kings-AN, kings-CL, kings-ET*, kings-RE, maqlu*, neth-ER*, neth-NE, ugarit, vedic, wisdom). Several of these stopped on a missing source file; I did not establish the cause of each. The parent runs all of them after the merge.
 - **Reviews.** One translator (T1) for all seven texts, with the English in a separate file. Three fresh reviewers, each of whom wrote a reading of **every** entry of their texts to disk before opening the Hebrew, the English or my points. The last reader read the Hebrew of all seven before anything else about them, then the lines the reviewers had changed.
 - **What was shorter than asked,** as the agents say: the translator's own readings of HSA were lighter than the others; the GS reviewer searched fidelity and consistency in one reading and read the Hebrew alone only for A–I (the last reader did it for all); the hymns' reviewer drew both kinds of change largely from one comparison. The translator saw CDLI's English of three case lines (U1 1, 96; U3 113′) before translating them; the blind reviewer read them without it.
 
@@ -51,7 +51,7 @@ None that block. One to weigh when reading: *pa … ed₂* "make appear" is `ה�
 - **Not understood by anyone, and marked so:** NSA 86, 89–91, 132–134, 165, 171–174, 206; HSA A9, A37–39, B9, C58–59; GS B.150, B.360, I.41; U1 157; U3 76′–77′.
 - **Who acts is open** in EN 83, 108, 138; U1 139–143; U3 115′; HSA C35, C39, C44, C49. The notes give the other reading.
 - The pages have no layout module (`translation.rtl.layout.ts`); that is a layout session's work.
-- @@FETCH@@
+- The source fetch had not ended when this run closed, so the other corpora's verifiers were not run here with their sources: the parent runs them after the merge.
 
 ## Lines nobody read after the reviews
 Changed by the last reader (mostly vowel signs; also word order and prepositions). I compared the twelve entries whose wording changed most with the Sumerian and found them sound; the others I saw in the Hebrew only. No independent reader has read any of them:

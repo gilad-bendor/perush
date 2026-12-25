@@ -419,11 +419,16 @@ Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_o
 ### 4.4ag Sumerian companions II (four corpora; Round 12 run 2, 2026-12-23)
 - **`ETCSL/2.2.4--Lament-for-Nibru/`, `2.2.6--Lament-for-Eridug/`, `1.4.1.1--Dumuzid-and-Geshtin-ana/`, `1.4.4--Inana-and-Bilulu/`, `5.5.2--Elegy-on-the-death-of-Nannaya/`, `5.5.3--Elegy-on-the-death-of-Nawirtum/`, `5.2.4--Man-and-his-god/`, `6.1.04`, `6.1.05`, `6.1.08`, `6.1.13--Proverbs-Collection-…/`** (2026-12-23; CC BY-NC-SA, committed): c- and t-XML from the OTA 2518 zip, converted with `tools/etcsl2md.py`; base texts (rank 1), read by `tools/sux_companions.py`. No ORACC copy (unreachable): the gates are licensed by ETCSL's TEI lemmas. Records only (©, not consulted): Tinney 1996 (Nibru), Green 1978 (Eridug), Alster 1997 (the proverbs), Kramer 1955 and 1960 (A Man and his God, the elegies), Jacobsen and Kramer 1953 (Inana and Bilulu).
 
-### 4.4aj The writings of Lagaš (`כתבי-לגש/` projects 2–4; Round 13 run 1, 2026-12-23)
+### 4.4ak The writings of Lagaš (`כתבי-לגש/` projects 2–4; Round 13 run 1, 2026-12-23)
 - **`CDLI/RIME--Lagash-inscriptions/`** (committed; CDLI data, re-use with attribution): the composites with their witnesses of Gudea's statues A–I, K–U, W–AA (RIME 3/1.1.7), the Stele of the Vultures, Enmetena's cone, Uru-inimgina 1, 2, 3, 5 (RIME 1.9), from `https://cdli.earth/artifacts/<number>/json`; `base/*.tsv` = our alignment with ORACC. The brackets are only in the witnesses.
 - **`ORACC/epsd2-royal--Lagash-inscriptions/`** (CC0, committed): lemma and morphology of the same texts, from `epsd2-royal.zip` (the fetch restores it although ORACC's site is down). The survey's "no morphology for the inscriptions" was wrong.
 - **`ETCSL/4.14.1--Nanshe-A/`, `ETCSL/4.06.1--Hendursaga-A/`** (CC BY-NC-SA, committed; OTA zip) and **`ORACC/epsd2-literary--Q000690--Nanshe-A/`, `…--Q000621--Hendursaga-A/`** (CC0, committed).
 - Records only (©, not consulted): Edzard 1997 (RIME 3/1), Frayne 2008 (RIME 1), Heimpel 1981 (Nanše A), Edzard and Wilcke 1976 (Ḫendursaĝa A).
+
+### 4.4aj Akkadian wisdom and humour; the Divine Love Lyrics of Babylon (Round 13 run 2, 2026-12-25)
+- **SEAL** (© HUJI, ignored; `sources/SEAL/README.md`, "Added 2026-12-25"): nodes 1738, 1751, 1655, 1754, 1801, 1563 (**base texts**; 1738 has no translation), and the 46 pages of the "DLL" project (https://seal.huji.ac.il/taxonomy/term/11654; per manuscript, no composite: ours is made by `קולות-היום-יום/dll_base.py`).
+- **ETCSL 5.7.1** Enlil and Nam-zid-tara (`sources/ETCSL/5.7.1--Enlil-and-Namzidtara/`, committed), the Sumerian story; 5.2.5 (already here) for the Ballad.
+- Not consulted (©, not on disk): Streck/Wasserman 2014, Foster/George 2020 and Greenstein 2025 (A Father and his Son), George 2009, Wasserman 2013, Streck/Wasserman 2016, Cohen 2013, Alster 2005.
 
 ## 9. Paid sources
 

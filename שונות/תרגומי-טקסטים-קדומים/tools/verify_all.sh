@@ -42,7 +42,8 @@ kings-AK	אגדות-מלכים/kings_tools.py verify AK --strict
 kings-RE	אגדות-מלכים/kings_tools.py verify RE --strict
 kings-ID	אגדות-מלכים/kings_tools.py verify ID --strict
 ur3	אגדות-מלכים/ur3_tools.py verify all --strict
-kol	קולות-היום-יום/kol_tools.py verify LOVE PROV LET ELE --strict
+kol	קולות-היום-יום/kol_tools.py verify LOVE PROV LET ELE DLL --strict
+dll-base	קולות-היום-יום/dll_base.py check
 prophecy	נבואה-ומלכות/prophecy_tools.py verify --strict
 maqlu*	כשפים-ולחשים/maqlu_tools.py verify --strict
 canon	קנון-בית-הטבלה/canon_tools.py verify all
