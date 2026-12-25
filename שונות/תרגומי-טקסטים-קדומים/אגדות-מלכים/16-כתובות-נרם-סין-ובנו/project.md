@@ -65,8 +65,8 @@ The Hebrew of each text stood on disk before its English was opened (N6; N2; N3 
 | Source | Hebrew | Note |
 |---|---|---|
 | *ša-ir* / 9 REC169 / *in* MU 1 | `המנצח / בתשע מלחמות / בשנה אחת` | N9 = N13; N10 without *šāʾir* |
-| *iš-tu₄* / REC169-REC169 / *su₄-nu-ti / iš₁₁-ar-ru* | `אחרי אשר / את המלחמות / ההן / ניצח` | |
-| *u₃ / šar-ri₂-su-nu* 3 / *i-ik-mi-ma / maḫ-ri₂-iš* / Enlil / *u-sa-ri₂-ib* | `ואת / שלושת מלכיהם / אסר / ולפני / אנליל / הכניס` | *-ma* moves to the next case |
+| *iš-tu₄* / REC169-REC169 / *su₄-nu-ti / iš₁₁-ar-ru* | `אחרי אשר / את המלחמות / ההן / ניצח,` | a subordinate clause (*-u*) |
+| *u₃ / šar-ri₂-su-nu* 3 / *i-ik-mi-ma / maḫ-ri₂-iš* / Enlil / *u-sa-ri₂-ib* | `גם את / שלושת מלכיהם / אסר / ולפני / אנליל / הכניס` | *-ma* moves to the next case; *u₃* opens the main clause (the verbs have no *-u*), hence `גם את`, not `ואת`; in N13 cases 15–18 are lost |
 | *iš-te₄* / DN / *in* GN | `מאת / DN / בGN` | N10, eight gods |
 | *al ši*; *su₄-ma* | `על אשר`; `הוא עצמו` | |
 | {geš}TIR / {geš}ERIN; SA-TU / {geš}ERIN | `יער / הארזים`; `הר / הארזים` | |
@@ -77,12 +77,13 @@ The Hebrew of each text stood on disk before its English was opened (N6; N2; N3 
 9. *qiāšum* `נתן במתנה` (N26.28, 50), apart from *šarākum* `העניק` (N26.81, 102): both stand in one text. The folder has `העניק` for both.
 10. *šulputum* `החריב` (LH `הרס`; here `הרס` is the walls' I₃-GUL-GUL). *râšum* D `ריסק` (the legend EN.20 `המרסק`). *nagbum* of a river `מקור` (LH `מעמקים`): by sense.
 11. N10.51 *i-dar-su-ni-iš* `שאלו אותו` (*erēšum*, §17.4). N10.18 *šūt iššiʾūnim* `אשר נשאו (להם)`: the verb of N6.13′ (CDLI "had risen").
-12. N26.13–16: "the path **of** Narām-Sîn" (*da-nim₄* is a genitive); the opener is the god. CDLI has the king open it.
+12. N26.13–16: "the path **of** Narām-Sîn" (*da-nim₄* is a genitive); the opener is the god: `(האל) פתח`. Nergal (CDLI at 20) or Dagan (88–92): not decided.
 13. N23.15 `תבניתו`: the king's or the bull's; not decided.
-14. N13.45′ `אֵל? אַכַּד`, with N10.49–50: perhaps the king. `אֵל` always vocalized before a noun ("to").
-15. K5.41–44 *pānī-šu ula ubbal*: `(של) איש / את פניו / לא / נשא`, the idiom of נשא פנים.
+14. N13.45′ `[אֵל?] אַכַּד`: "god" is a restoration, only the end of "Akkade" stands on the base; nothing may be built on it. `אֵל` always vocalized before a noun ("to").
+15. K5.41–44 *pānī-šu ula ubbal*: `(של) איש / את פניו / לא / [נשא]`, the idiom of נשא פנים (only *u₂-* is left of the verb; whole in Sargon 13 and 15).
 16. Following CDLI, starred: N25.4 `*השולט*`, N26.49 `*מחדש*`, N26.60 `*תפס כולו*`, N26.74 `*מבואו*`, N26.113 `*ילך לו*`, K5.37–38 `*על העוונות הרעים* / *(כלפי) אנליל*`, K6.26′ `*במחסנו*`, K6.37′ `*מן הבסיס*`.
 17. N23: the unit is recut (5–7, 8–14), so that the wild bull stands in its own sentence.
+18. N25.37: KUR-KUR is not on the tablet (CDLI supplies it): `⟨הארצות⟩ העליונות`; N2.3, 13 `(הארצות) העליונות`, where CDLI supplies nothing.
 
 ## Proposals
 Part 3: *rīmtum* / *râmum* `אהבה` / `אהב`; *pušqum* `מֵצַר`; *kânum* D `כונן`; *rīmum* `רְאֵם`; *tamšīlum* `תבנית`; *wabālum* `הביא`; *šāpirum* `*השולט*`; *ḫarrānum* `דרך`, *padānum* `שביל`; *nindabûm* `מנחות־לחם`; *petāʾum* `פתח`; *tupšikkum* `סל`; *dādum* `אהוב`; *baʾūlātum* `נתינים`; *šāqûm* `מַשְׁקֵהוּ`; *šiṭirtum* `כתובת`; *šaṭārum* `כתב`; *batāqum* of trees `כרת`; *enma* `כך`; *inūšu* `אז`.
@@ -102,14 +103,14 @@ A jar carries it all, and its name is a sentence. The curse is a division of lab
 **What the legend did (RA, RB).** Kept: the titles; Sargon at the king's side in the story of the revolt; the list Kiš–Kutha–Tiwa and Kazallu–Giritab–Apiak in the same order, the field of Sîn between Tiwa and Urumu, the raising of Ipḫur-Kiš, the shaving. **Not evidence:** "[my father]", "[their despoiler]" and "their freed[om]" in N3.56, 69, 71 are CDLI's restorations in the legend's own words (no tablet has *abī*; *mu-[…]-su-nu* and *[…]-ar-su-nu* are left). Exchanged: the offices of Enlil and Ilaba. Split: Ištar-Annunītum into two goddesses. Moved: the raising of the king to the battlefield (with a pun, *Kiš ipḫur-ma Ipḫur-Kiš*); the temple of Ninkarrak / Gula from the gate of Kiš to the field. Told otherwise: the shaving is Sargon's there, one scene with the freedom of Kiš (here the subject is lost); the despoiler has a name, Lugalzagesi; the king speaks as "I"; the king of Uruk is Lugal-anna in RB.36, Amar-gin in RA.
 **The Bible.** `מְאֵרָה` with its verb (Mal 3:9); the river filled with the beaten (Ezek 32:6); `דרור` (Lev 25:10; restored here, whole in the legend); an event without its like "since the people were set" (Deut 4:32); a cult object named by a sentence (Exod 17:15); `איש נוכרי` (Deut 17:15).
 
-**Narām-Sîn, the other texts.** A king becomes a god by request: his city asks eight gods, each in his own city, for him to be "the god of their city", because he "made its foundations firm in distress"; the people build the house. He does not proclaim it. In the curse Nergal is the king's own bailiff.
-Love wins as well as judgement: Ištar "loved him with a love" (N10), where N6 has her verdict. The god opens the path and gives; the king slays what was given.
-"He himself": he fells the wild bull and binds the king in the gateway with his own hand (*šū-ma*).
+**Narām-Sîn, the other texts.** A king becomes a god by request: his city asks eight gods, each in his own city, for him to be "the god of their city", because he "made its foundations firm in distress"; the people build the house. What the gods answer is not said. In the curse Nergal is the king's own bailiff.
+Love wins as well as judgement: Ištar "loved him with a love" (N10), where N6 has her verdict. The god opens the path and gives; the king slays what was given (which god opens the path, Nergal or Dagan, is not clear).
+"He himself" (*šū-ma*): so he fells the wild bull, and so he binds the king of Armānum in the entrance.
 A road can be the glory: no king had gone it. So can speed: nine battles in one year.
-The same events twice, "he" and then "I" ("Thus Narām-Sîn"); the image speaks in the formula of a letter, blesses, and asks to stand before Sîn. After it, a picture is measured: hill and wall in cubits. The totals do not agree with the parts (384 / 404).
-**Šar-kali-šarrī.** He tells his father's revolt in his father's words (K5 beside N28), and adds what is his: the sources of the two rivers and the cedars. Where the father has the "authority of Enlil", the son has "evil offences".
-"Enlil showed" is in the Sumerian "Enlil said". The king is Enlil's cup-bearer. The curse quotes the offender ordering a stranger: "remove the name of Šar-kali-šarrī"; and "may they judge his case" is there a curse.
-**The legend.** RB.35 has Manum king of Magan: N13 Manium, "lord" of Magan. RB.31 has Rīš-Adad king of Apišal: N26 Rīd-Adad, king of Armānum (a similar name; no proof).
+The same events twice, "he" and then "I" ("Thus Narām-Sîn"); no one is to remove the name, and the image is to stand before Sîn. After it, hill and wall are measured in cubits; whether the place or its picture, no line says. The total does not agree with the parts (384 / 404).
+**Šar-kali-šarrī.** He tells his father's revolt in his father's words (K5 beside N28), and goes on to the sources of the two rivers and the cedars. **Not evidence:** N28 breaks off after case 43, so whether the father told of the sources is unknown; its "authority of Enlil" (36, against the son's "evil offences") is on no tablet.
+"Enlil showed" is in the Sumerian "Enlil said". The king is Enlil's cup-bearer. The curse quotes the offender's order: "remove [the name of] Šar-kali-šarrī, write my name"; "to a stranger" and "may they judge his case" are restored.
+**The legend.** RB.35 has Manum king of Magan: N13 Manium, "lord" of Magan. RB.31 has Rīš-Adad king of Apišal: N26 Rīd-Adad, king of Armānum. MAD 3 writes *Rí-iš!-{d}IM* in N26 too, the legend's name, but its "!" marks a corrected sign (CDLI *ri₂-da-*, *ri₂-id-*), and the city is another: no proof that he is the same king.
 
 ## Review N1
 Independent review, 2026-12-25. **Pass 0:** all 159 entries of N6, N2, N3, N5 were on disk before the points file, renderings §17, this file, the annotated files or the English was opened. One slip in the order: a filter that failed showed the reviewer §5 of the translator brief (the coordinator's guesses about the lines) before pass 0; the reading was blind to our Hebrew and to the English, not to those guesses. The English was opened after our Hebrew.
@@ -137,6 +138,32 @@ Open points:
 - N5.60–62: the sign A before *limdud*: CDLI deletes it, MAD 3 reads "water".
 - N3.55–86: whether Sargon or Narām-Sîn crosses to Magan is not said; "Narām-Sîn" is ours.
 - N6.91′ `אִילוּם־סִיפָּה` mixes an Akkadian and a Sumerian reading (CDLI Ilum-rēʾa).
+
+## Review N2K
+Independent review, 2026-12-25. **Pass 0:** all 119 entries of N9 N10 N13 N23 N25 N26 K2 K4 K5 K6 (and K4's Sumerian) were on disk before our Hebrew, renderings §17, the points file, this file, the witnesses or the English was opened. **The order was broken once, for all ten texts:** the reviewer's own filter failed and printed §5 of the translator brief (the coordinator's guesses on N10 N13 N23 N25 N26 K4 K5 K6) before the reading was written. The reading was blind to our Hebrew and to the English, not to those guesses. All the texts' sources were read before the first line was written, and the ten readings were saved in one file at once, not text by text.
+`>` lines changed: pass 1 (fidelity) 20; pass 2 (consistency) 1; pass 3 (the Hebrew) 12; 33 different lines in all.
+Notable changes:
+- N13.13–18, 35–39, 40–42, 43–50: `אסר / ולפני / אֶנְלִיל / הכניס`, `ל־ / … / העניק`, `הזה / יסלק`, `שַׁמַשׁ`, `אֵל?` → in `[ ]`: lost on the only base. The note that the god of Akkade may be the king himself stood on a restored "god", and is cut.
+- K6.6′–7′, 16′, 18′–20′, 33′–35′: `[לפני] / [אנליל,]`, `[יסלק,]`, `[ישׂים,]`, `[לאיש נוכרי:] / "[את שם]`, `[את דינו] / [ידונו,] / [את זרעו]`. The parallel to Deut 17:15 is cut here (it stands at N5.16–18, on the tablet).
+- K5.35–40 (note, findings): "the father has the authority of Enlil, the son evil offences": *in NAM-NIR* is on no tablet; withdrawn.
+- K5.45–52 (note, findings): "the sources are the son's part; the father has none": N28's tablet breaks off before that place; withdrawn. `חַשְׁלַחַשׁ?` → `חַשְׁלַחַשׁ`: the second tablet has the sign clear.
+- N9.13–18, N13.13–18: `ואת` → `גם את`: the verbs have no subjunctive *-u*, so the main clause starts here; before, "after …" had no main clause.
+- N25.33–39: `הארצות העליונות` → `⟨הארצות⟩ העליונות`; the note said that "lands" is written here, and the tablet lacks it.
+- N26.11–16: `פתח` → `(האל) פתח`: the king was heard as the opener.
+- N26.72–75: `הוא עצמו` → `(נָרָם־סִין) הוא עצמו`: Dagan is the subject of the lines before.
+- N10.24–52: `עירו … שאלו` → `(אנשי) עירו … בכוּתָה – … אַכַּד, / שאלו אותו`.
+- N25.63–66: `את בנו הזכר / ואת / שְׁמוֹ` → `בן זכר משלו / ו־ / שֵׁם משלו`: the line withholds a son, it does not take one away.
+- N26.1–6: → `(דבר) אשר מאז … האנשים –`, with the footnote, as N3.32–35.
+- N26.110–113: `את אשר` → `אשר`: it is the subject of `ילך`; the note called it a blessing for every man.
+- K5.26–28: `ל־ / אֶנְלִיל / ריסק` → `למען / …`, as N6.52′. K5.41–44 `[נשא]`.
+- N26.67–71 (note): MAD 3 has *Rí-iš!-{d}IM* here too, the name of RB.31, by correcting the sign ("!", p. 233).
+- Heading K5.35–57 "בלי משוא פנים" ("impartially") → the line's own words. N23.5–7 (note): "only here written out" was false (N26.39).
+Open points:
+- N26.11–20: Nergal or Dagan opens the path and gives. N26.72–75: whose entrance. N26.110–118: hardly understood.
+- N26.119–162: the parts give 384, the total is 404; the same stretch (quay wall to strong wall) has a hill of 180 cubits in case 130 and of 156 in case 156.
+- N10.16–19: "whom they raised" (N6.13′) or "who had risen" (CDLI).
+- K4: CDLI links no copy, so its brackets could not be checked. K5.5–8, 45–57 and K6.26′–27′: words not read.
+- K5.35–40: "for the evil offences against Enlil" is CDLI's; the Akkadian has only "in".
 
 ## Parallels index
 
@@ -192,11 +219,10 @@ Open points:
 | K2.1–5 | *dādum* | `האהוב` | שיר השירים א:יג | [cognate] | ~ דוד |
 | K2.16–23 | *išdīšu lissuḫā* | `את יסודו ינסחו` | דברים כח:סג | [cognate] | the verb of uprooting |
 | K4.3–7 | SAGI Enlil | `מַשְׁקֵהוּ של אנליל` | בראשית מ:א | [equivalent] | the cup-bearer's office, here the king's before a god |
-| K4.17–22 | *nagab Idiglat … Purattim* | `אל מקור החידקל … והפרת` | בראשית ב:יד | [cognate] | the two rivers |
+| K4.17–22 | *nagab Idiglat … Purattim* | `אל מקור החידקל … (ו)הפרת` | בראשית ב:יד | [cognate] | the two rivers |
 | K5.15–21 | *ištum-ma abarti tiʾāmtim … adi-ma tiʾāmtim* | `מן עֵבֶר הים התחתון עד הים העליון` | תהלים עב:ח | [equivalent] | from sea to sea |
 | K5.15–21 | *abarti tiʾāmtim* | `עֵבֶר הים` | ירמיהו כה:כב | [cognate] | the same phrase |
 | K5.29–34 | *in kamî … ušārib* | `כאסורים הכניס` | תהלים קמט:ח | [equivalent] | enemy kings bound, for the god |
-| K5.41–44 | *pānī-šu ula ubbal* | `(של) איש את פניו לא נשא` | דברים כח:נ | [equivalent] | the idiom, both times denied |
+| K5.41–44 | *pānī-šu ula ubbal* | `(של) איש את פניו לא [נשא]` | דברים כח:נ | [equivalent] | the idiom, both times denied |
 | K5.45–52 | *Purattum* | `הפרת` | בראשית ב:יד | [cognate] | the name |
-| K5.53–57 | *erēnī … ibtuqu* | `ארזים … כרת` | מלכים א ה:כ | [equivalent] | cedars cut on a mountain for a god's house |
-| K6.19′–25′ | *ana awīlim nakrim* | `לאיש נוכרי` | דברים יז:טו | [cognate] | the same two words |
+| K5.53–57 | *erēnī … ibtuqu* | `ארזים … כרת` | מלכים א ה:כ | [equivalent] | cedars cut on a mountain; there for a god's house, here "the house of Ištar" stands in a clause not understood |
