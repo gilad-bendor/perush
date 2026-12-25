@@ -5,7 +5,7 @@ Started by the Round 13 session. Plan: `translation-program.md`, "Round 14". The
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (EG7) | papyrus Ebers, whole | | `translation-round-14-run-1` | | first to launch |
+| 1 (EG7) | papyrus Ebers, whole | `session_01UnH1L1hPrUwJ2nFmu7qukP` | `translation-round-14-run-1` | 2026-12-25 15:04 UTC | running |
 | 2 (NO1) | the Poetic Edda, the mythological poems | | | | **waits for the user's approval** |
 | 3 (HI5) | the Hittite oaths and instructions | | `translation-round-14-run-3` | | third |
 | 4 (SU7) | Sumerian myths II | | `translation-round-14-run-4` | | fourth |
@@ -18,3 +18,4 @@ Started by the Round 13 session. Plan: `translation-program.md`, "Round 14". The
 ## Log
 - 2026-12-25 15:01 UTC: the round started in range A (until Saturday 26 December 11:23 UTC); quota `allowed` (five_hour, reset 17:10 UTC). Bases probed: ETCSL's site answers for all five texts of run 4, its bulk zip host does not; AED, TLHdig, eBL and SEAL answer; ORACC, CAB, web.archive.org, zora, sabaweb do not. HPM has no section with the oaths or the instructions.
 - Order of launch: 1 (the longest), 5, 3, 4: one at a time in range A, side by side in range B (four corpora that share no open renderings).
+- 2026-12-25 15:04 UTC: run 1 launched (one agent). Next: run 5, when run 1 is done; its branch is made then (`new-child`), its prompt is run 1's with the number, the texts and the section changed.
