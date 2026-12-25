@@ -1,0 +1,278 @@
+&P461933 = RIME 2.01.01.08 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. sar-ru-gi 
+#tr.en: Sargon, 
+2. _lugal_ 
+#tr.en: king 
+3. _kisz_ 
+#tr.en: of the world, 
+4. _sag-gesz-ra_ 
+#tr.en: conqueror 
+5. elam{ki} 
+#tr.en: of Elam 
+6. u3 
+#tr.en: and 
+7. pa2-ra-ah-sum{ki} 
+#tr.en: Paraḫšum. 
+8. sza _dub_ 
+#tr.en: The one who the inscription 
+9. su4-a 
+#tr.en: this one 
+10. u-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+11. {d}en-lil2 
+#tr.en: may the gods Enlil, 
+12. {d}utu 
+#tr.en: Šamaš, 
+13. u3 
+#tr.en: and 
+14. {d}inanna 
+#tr.en: Ištar 
+15. _suhusz_-su 
+#tr.en: his foundation 
+16. li-su2-ha 
+#tr.en: tear out 
+17. u3 
+#tr.en: and 
+18. _sze-numun_-su 
+#tr.en: his seed 
+19. li-il-qu3-ta2 
+#tr.en: pluck up. 
+$ (colophon 1)  
+20. _mu-sar-ra ki-gal-ba_ 
+#tr.en: Inscription on its socle. 
+$ (caption 1) 
+21. _a2 gub3_ ... 
+#tr.en: (On the) left arm... 
+22. nim{ki} ... 
+#tr.en: Elam ... 
+23. x [...] 
+#tr.en: ... 
+24. [...] 
+$ (caption 2) 
+25. sar-ru-gi 
+#tr.en: Sargon, 
+26. _lugal_ 
+#tr.en: king 
+27. _kisz_ 
+#tr.en: of the world, 
+28. _sag-gesz-ra_ 
+#tr.en: conqueror 
+29. elam{ki} 
+#tr.en: of Elam 
+30. u3 
+#tr.en: and 
+31. pa2-ra-ah-sum{ki} 
+#tr.en: Paraḫšum. 
+$ (colophon 2) 
+32. _za3-ga-na gub-ba_ 
+#tr.en: Standing at his (right) side. 
+$ (caption 3) 
+33. _nig2-|LA+IB|_ 
+#tr.en: Booty 
+34. uru18{ki} 
+#tr.en: of Arawa. 
+$ (caption 4) 
+35. sa-NAM-si-mu-ut 
+#tr.en: SaNAM-šimut, 
+36. _ensi2_ 
+#tr.en: governor 
+37. elam{ki} 
+#tr.en: of Elam. 
+$ (caption 5) 
+38. lu-uh-isz-an 
+#tr.en: Luḫ'iš'an 
+39. _dumu_ hi-si-ib-ra-si-ni  
+#tr.en: son of Ḫišibrasini, 
+40. _lugal_ 
+#tr.en: king 
+41. elam{ki} 
+#tr.en: of Elam. 
+$ (caption 6) 
+42. _nig2-|LA+IB|_ 
+#tr.en: Booty 
+43. sa-li-a-mu{ki} 
+#tr.en: of Sali'amu. 
+$ (caption 7) 
+44. _nig2-|LA+IB|_ 
+#tr.en: Booty 
+45. kar3-de3-de3{ki} 
+#tr.en: of Kardede. 
+$ (caption 8) 
+46. ul-ul 
+#tr.en: Ulul, 
+47. _szagina_ 
+#tr.en: general 
+48. pa2-ra-ah-sum{ki} 
+#tr.en: of Paraḫšum. 
+$ (caption 9) 
+49. da-gu 
+#tr.en: Dagu, 
+50. _szesz lugal_ 
+#tr.en: brother of the king 
+51. pa2-ra-ah-sum{ki} 
+#tr.en: of Paraḫšum. 
+$ (caption 10) 
+52. _nig2-|LA+IB|_ 
+#tr.en: Booty 
+53. HE2-ni{ki} 
+#tr.en: of ḪEni. 
+$ (caption 11) 
+54. _nig2-|LA+IB|#_ 
+#tr.en: Booty 
+55. bu-un-ba-an{ki} 
+#tr.en: of Bunban. 
+$ (caption 12) 
+56. zi-na 
+#tr.en: Zina, 
+57. _ensi2_ 
+#tr.en: governor 
+58. hu-zi-x-x{ki} 
+#tr.en: of Ḫuzi-... 
+$ (caption 13) 
+59. hi-da-ri2-da-x 
+#tr.en: Ḫidarida-x, 
+60. _ensi2_ 
+#tr.en: governor 
+61. gu-ni-la-ha{ki} 
+#tr.en: of Gunilaḫa. 
+$ (caption 14) 
+62. _nig2-|LA+IB|_ 
+#tr.en: Booty 
+63. sa-bum{ki} 
+#tr.en: of Sabum. 
+$ (caption 15) 
+64. _nig2-|LA+IB|_ 
+#tr.en: Booty 
+65. a-wa-an{ki} 
+#tr.en: of Awan. 
+$ (caption 16) 
+66. si-id-ga-u3 
+#tr.en: Sidga'u, 
+67. _szagina_ 
+#tr.en: general 
+68. pa2-ra-ah-sum{ki} 
+#tr.en: of Paraḫšum. 
+$ (caption 17) 
+69. kun3-du-pum 
+#tr.en: Kundupum, 
+70. _di-ku5_ 
+#tr.en: judge 
+71. pa2-ra-ah-sum{ki} 
+#tr.en: of Paraḫšum. 
+$ (caption 18) 
+72. _nig2-|LA+IB|_ 
+#tr.en: Booty 
+73. su-si-im{ki} 
+#tr.en: of Susa. 
+$ (colophon 3) 
+74. _ki-gal-ba szu du3-a_ 
+#tr.en: The ones with bound hands, on its socle.
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 11 
+$ (RIME 2.01.01.08) 
+37. sar-ru-GI 
+38. _lugal_ 
+39. _kisz_ 
+40. _sag#-gesz-ra_ 
+41. elam#{ki} 
+42. u3 
+43. pa2-ra-ah-sum{ki} 
+44. sza _dub_ 
+45. su4-a 
+46. u-sa-sa3-ku-ni 
+47. {d}en-lil2 
+48. {d}utu 
+49. u3 
+50. {d}inanna 
+51. _suhusz_-su 
+52. li-su2-ha 
+53. u3 
+54. _sze-numun_-su 
+55. li-il-qu3-ta2 
+$ (Colophon 1) 
+56. _mu-sar-ra ki-gal-ba#_ 
+$ (Caption 1) 
+57. _a2# gub3!_ [...] 
+58. nim#[{ki} ...] 
+59. x [...] 
+60. [...] 
+@column 12 
+$ (Caption 2) 
+1. [sar-ru-GI] 
+2. _[lugal]_ 
+3. _[kisz]_ 
+4. _[sag-gesz-ra]_ 
+5. [elam]{ki} 
+6. u3 
+7. pa2-ra-ah-sum{ki} 
+$ (Colophon 2) 
+8. _za3-ga-na gub-ba_ 
+$ double ruling 
+$ (Caption 3) 
+9. _nig2-|LA+IB|_ 
+10. uru18{ki} 
+$ (Caption 4) 
+11. sa-NAM-si-mu-ut 
+12. _ensi2_ 
+13. elam{ki} 
+$ (Caption 5) 
+14. lu-uh-isz-an 
+15. _dumu_ hi-si-ib-ra-si-ni  
+16. _lugal_ 
+17. elam{ki} 
+$ double ruling 
+$ (Caption 6) 
+18. _nig2-|LA+IB|_ 
+19. sa-li-a-mu{ki} 
+$ double ruling 
+$ (Caption 7) 
+20. _nig2-|LA+IB|_ 
+21. kar3-de3-de3#{ki#} 
+$ double ruling 
+$ (Caption 8) 
+22. ul-ul# 
+23. _szagina#_ 
+24. pa2-ra-ah-sum#{[ki]} 
+$ (Caption 9) 
+25. da-gu 
+26. _szesz lugal_ 
+27. pa2-ra-ah-sum{ki} 
+$ (Caption 10) 
+28. _nig2-|LA+IB|_ 
+29. HE2-ni{ki} 
+$ (Caption 11) 
+30. _nig2-|LA+IB|#_ 
+31. bu-un-ba-an{ki} 
+$ (Caption 12) 
+32. zi-na 
+33. _ensi2_ 
+34. hu-zi#-[x-x{ki}] 
+$ (Caption 13) 
+35. hi-da-ri2-da-[x] 
+36. _ensi2#_ 
+37. gu-ni-la-ha{ki#} 
+$ (Caption 14) 
+38. _nig2-|LA+IB|_ 
+39. sa-bum#{ki#} 
+$ (Caption 15) 
+40. _nig2-|LA+IB|_ 
+41. a-wa-an{ki#} 
+$ (Caption 16) 
+42. si-id#-ga-u3 
+43. _szagina_ 
+44. pa2-ra#-ah#-sum#{ki#} 
+$ (Caption 17) 
+45. kun3-du-pum 
+46. _di-ku5_ 
+47. pa2-ra-ah-sum{ki} 
+$ (Caption 18) 
+48. _nig2-|LA+IB|_ 
+49. su-si-im{ki} 
+$ (Colophon 3) 
+50. _ki-gal-ba szu du3#-a_ 
+$ double ruling

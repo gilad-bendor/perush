@@ -1,0 +1,44 @@
+&P461980 = RIME 2.01.04.04 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. na-ra-am-{d}suen 
+#tr.en: Naram-Sin, 
+2. _lugal_ ki-ib-ra-tim ar-ba-im _bur nam!-ra-ak_ ma2-gan{ki} 
+#tr.en: king of the four world quarters, a bowl, booty of Magan.
+
+#### witness P216638 (Anonymous 216638)
+&P216638 = RIME 2.01.04.04, ex. 01
+#atf: lang akk 
+# reconstruction 
+@object vase 
+@surface a 
+1. na-ra-am-{d}suen 
+2. _lugal_ ki-ib-ra-tim ar-ba-im _bur nam!-ra-ak_ ma2-gan{ki}
+
+#### witness P216639 (NBC 02527)
+&P216639 = RIME 2.01.04.04, ex. 02
+#atf: lang akk 
+@object vase 
+@surface a 
+1. na-ra-am-{d}suen 
+2. _lugal_ ki-ib-ra-tim ar-ba-im _bur nam!-ra-ak_ ma2-gan{ki}
+
+#### witness P216640 (BLMJ 0929)
+&P216640 = RIME 2.01.04.04, ex. 03
+#atf: lang akk 
+# reconstruction 
+@object vase 
+@surface a 
+1. na-ra-am-{d}suen 
+2. _lugal_ ki-ib-ra-tim ar-ba-im _bur nam!-ra-ak_ ma2-gan{ki}
+
+#### witness P216641 (CBS 14951 + CBS 14952)
+&P216641 = RIME 2.01.04.04, ex. 04
+#atf: lang akk 
+@object vase 
+@surface a 
+1. na#-ra-am-{d#}suen# 
+2. _lugal#_ ki-ib#-[...] x [...] 
+3. _bur# [nam-ra-ak_] 
+4. ma2-gan{ki}

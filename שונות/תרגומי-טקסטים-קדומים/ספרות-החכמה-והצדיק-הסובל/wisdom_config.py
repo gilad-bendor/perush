@@ -29,6 +29,10 @@ SHU = "6-הוראות-שורופך"
 PMN = "7-העני-מניפור"
 FAB = "8-משלי-המחלוקת"
 MHG = "9-אדם-והאל-שלו"
+FSN = "10-אב-ובנו"
+HUM = "11-לעג-ושנינה"
+ERL = "12-מלכי-קדם-ונמזיתרה"
+SEAL = os.path.join(ROOT, "sources", "SEAL")
 ETCSL = os.path.join(ROOT, "sources", "ETCSL")
 
 TEXTS = [
@@ -54,12 +58,20 @@ TEXTS = [
     ("WR", FAB, "Fable-Wren", "13", "-", None, None, "מעשה בגִּדְרוֹן העני והעזוב"),
     # Round 12, run 2 (2026-12-23): A Man and his God, the Sumerian righteous sufferer
     ("MH", MHG, "5.2.4--Man-and-his-god", "5.2.4", "-", None, None, "אדם והאל שלו"),
+    # Round 13, run 2 (2026-12-23): Old and Middle Babylonian wisdom and humour, from SEAL (base.tsv: seal_texts.py)
+    ("FS", FSN, "Father-and-Son--node-1738", "SEAL 1738", "-", None, None, "אב ובנו"),
+    ("SK", HUM, "Scholars-of-Uruk--node-1751", "SEAL 1751", "-", None, None, "חכמי אוּרוּךְ"),
+    ("CL", HUM, "At-the-Cleaners--node-1655", "SEAL 1655", "-", None, None, "אצל הכובס"),
+    ("WK", HUM, "Wolves-and-Kings--node-1754", "SEAL 1754", "-", None, None, "על זאבים ומלכים"),
+    ("BL", ERL, "Ballad-of-Early-Rulers--node-1801", "SEAL 1801", "-", None, None, "שיר מלכי קדם"),
+    ("NZ", ERL, "Enlil-and-Namzitara--node-1563", "SEAL 1563", "-", None, None, "אֶנְלִיל ונַמְזִיתַרָּה"),
 ]
 CAT = {"SH": "III", "PM": "I"}                 # eBL category (L II = wisdom, L III = hymns and prayers); default "II"
+SEAL_KEYS = {"FS", "SK", "CL", "WK", "BL", "NZ"}   # files whose base text is a table made by seal_texts.py
 ETCSL_KEYS = {"SU", "MH"}                 # files whose base text is an ETCSL composite (Sumerian)
 # Files whose backticked source line must equal the base text exactly (written as `@` and filled by
 # `wisdom_tools.py fill KEY`; ★ rule, guidelines §5.2). The files of runs 1–6 copied eBL's N by hand and are not checked.
-FILLED = {"SH", "CW", "DP", "SU", "PM", "PV", "PO", "OH", "SP", "WR", "MH"}
+FILLED = {"SH", "CW", "DP", "SU", "PM", "PV", "PO", "OH", "SP", "WR", "MH"} | SEAL_KEYS
 # Stretches of an ETCSL composite left out by the measured rule (tools/sux_companions.py damage)
 SKIP = {"MH": [str(i) for i in (*range(20, 28), *range(82, 98))]}
 # Lines another corpus translated first: (key, labels, path of that annotated file, the `## ` heading that starts its
@@ -75,6 +87,8 @@ PAR_L_RE = re.compile(r'^\s*(cf\.\s*)?L (I+)\.(\d+) (\w+) "([^"]+)" (\S+)\s*$')
 
 
 def ebl_path(key):
+    if key in SEAL_KEYS:
+        return os.path.join(SEAL, BY_KEY[key][2], "base.tsv")
     if key in ETCSL_KEYS:
         return os.path.join(ETCSL, BY_KEY[key][2], "transliteration.md")
     return os.path.join(EBL, BY_KEY[key][2], "reading-edition.md")
@@ -127,11 +141,32 @@ def etcsl_lines(key):
     return order, norm, trans, lem, {}, {}
 
 
+def seal_lines(key):
+    """The same tuple as ebl_lines() for a SEAL text: (order, transliteration, English, lemma names, {}, {}); the lines
+    S1–S27 of NZ are Sumerian and take the lemmas of ETCSL 5.7.1."""
+    order, norm, trans, lem = [], {}, {}, {}
+    path = ebl_path(key)
+    if not os.path.exists(path):
+        return order, norm, trans, lem, {}, {}
+    for l in open(path, encoding="utf-8"):
+        c = l.rstrip("\n").split("\t")
+        order.append(c[0])
+        norm[c[0]], trans[c[0]] = c[1], c[3]
+        lem[c[0]] = re.findall(r'= ([^"=;]+?) ?"', c[2])
+    if key == "NZ":
+        raw = open(os.path.join(ETCSL, "5.7.1--Enlil-and-Namzidtara", "c.5.7.1.xml"), encoding="utf-8").read()
+        for m in re.finditer(r'<l n="([^"]+)"[^>]*>(.*?)</l>', raw, re.S):
+            lem["S" + m.group(1)] = [f"{a}[{b}]" for a, b in re.findall(r'<w [^>]*?lemma="([^"]*)"[^>]*?label="([^"]*)"', m.group(2))]
+    return order, norm, trans, lem, {}, {}
+
+
 def ebl_lines(key):
     """(order, norm, trans, lemmas, parallels, atf) for one file, from its reading-edition.md.
     parallels[label] = list of raw parallel strings (split at ';'). Lines outside first..last are dropped."""
     if key in ETCSL_KEYS:
         return etcsl_lines(key)
+    if key in SEAL_KEYS:
+        return seal_lines(key)
     _, _, folder, _, _, first, last, _ = BY_KEY[key]
     path = os.path.join(EBL, folder, "reading-edition.md")
     order, norm, trans, lem, par, atf = [], {}, {}, {}, {}, {}
@@ -214,7 +249,7 @@ def translation_path(key):
 def key_for(textno, ch, line, cat="II"):
     """The file key that holds eBL line (L <cat>.<textno> SB "<ch>" <line>), or None."""
     for t in TEXTS:
-        if t[0] in ETCSL_KEYS:
+        if t[0] in ETCSL_KEYS | SEAL_KEYS:
             continue
         if t[3] == textno and t[4] == ch and cat_of(t[0]) == cat:
             order = ebl_lines(t[0])[0]

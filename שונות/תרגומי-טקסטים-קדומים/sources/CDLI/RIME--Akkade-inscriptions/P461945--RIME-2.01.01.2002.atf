@@ -1,0 +1,24 @@
+&P461945 = RIME 2.01.01.2002 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. a-na 
+#tr.en: For 
+2. szar-ru-gi 
+#tr.en: Sargon, 
+3. _lugal_ 
+#tr.en: king 
+4. _kisz_ 
+#tr.en: of the world.
+
+#### witness P217356 (BM 123122)
+&P217356 = RIME 2.01.01.2002, ex. 01
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [a]-na 
+2. [szar]-ru#-gi 
+3. _lugal#_ 
+4. _kisz_ 
+@reverse 
+$ blank space

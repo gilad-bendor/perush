@@ -103,7 +103,7 @@
    reasonable match; the *ḫa-zi-in* `גרזן` stays).
 6. **Assembly:** *unken* `כינוס` (223) beside *puḫrum* `אספה` (226, = Lugalbanda, Enmerkar), both in one passage.
 7. **Collisions kept from the canon:** *ra* and *sag₃* both `הכה` (canon *gu₃ ra* `הכה קול`; KL *sag₃* `הכה`); *tud*
-   and *ugu* both `ילד` (canon NG 67 *ama ugu* `האם אשר ילדה אותי`); *ud ul* `ימים רחוקים` vs *ud su₃-ra₂* `ימים ארוכים`
+   and *ugu* both `ילד` (canon NG 67 *ama ugu* `הָאֵם אשר ילדה אותי`); *ud ul* `ימים רחוקים` vs *ud su₃-ra₂* `ימים ארוכים`
    (Gudea) – kept apart here; EL's *su₃-ra₂* `רחוק` is the canon's adjective.
 8. **Splits by sense (for the review):** *gaz* `שבר` of a lute's neck (159) beside `הרג` (68, 343; canon R1); *gid₂*
    `ימשוך` (289) beside `האריך`; *la₂* `תלה` / `שקל` (gifts, 111, 237) / `חסר` (183, 193); *tar* `שבר` (47) beside

@@ -60,7 +60,7 @@ Words (first occurrence; all checked against the drafted lines at the end, ★):
 | *saĝ* (a slave as a "head") | `ראש (עבד)` | 30 | the counting word kept, the sense in parentheses. |
 | *dab₅* | `תפס` | 19, 30, 118 | `לקח` only 9 (and its identical copies 79, 149) until the 2026-10-23 harmonization; since then the formula has `אחז` (`עצתי תיאחז`). |
 | *šu du₈* | `אחיזת־יד` | 19, 20 | not `ערבות`: the gesture-idiom is the finding (↔ `תָּקַעְתָּ … כַּפֶּיךָ`). |
-| *sug₆* | `החליף` | 21, 41, 59, 92 | law corpus (Sum. *ib₂-su-su* = `יחליף`; = Akk. *riābu*); `שלם` (Ex 21:37 `יְשַׁלֵּם`) reserved for *silim*. |
+| *sug₆* | `שילם` (repay: 21, 59, 92); `החליף` (one thing for another: 41) | 21, 41, 59, 92 | since 2026-12-25; until then `החליף` in all four. The law corpus keeps `יחליף` (*ib₂-su-su*; = Akk. *riābu*); Ex 21:37 `יְשַׁלֵּם` in the apparatus. |
 | *igi du₈* | `פקח עין` | 21 | literal "open the eye". |
 | *uru₂* | `מבול?` | 21 | ETCSL lemma "flood"; elsewhere "city": open. |
 | *kaskal*; *ka-ĝiri₃*; *sila*; *sila daĝal* | `דרך`; `שביל`; `רחוב`; `הרחוב הרחב` | 15, 16, 18, 27, 46, 47 | letters / proverbs corpora; CW *kibsu* `שביל`. |

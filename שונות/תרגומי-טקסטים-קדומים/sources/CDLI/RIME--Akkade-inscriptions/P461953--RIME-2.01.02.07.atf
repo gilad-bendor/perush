@@ -1,0 +1,368 @@
+&P461953 = RIME 2.01.02.07 composite  
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. ri2-mu#-usz# 
+#tr.en: Rimuš, 
+2. _lugal_ 
+#tr.en: king 
+3. _kisz#_ 
+#tr.en: of the world, 
+4. in _REC169_ 
+#tr.en: in battle 
+5. a-ba-al-ga-masz 
+#tr.en: with Abalgamaš, 
+6. _lugal_ 
+#tr.en: king 
+7. pa2-ra-ah-szum{ki} 
+#tr.en: of Parahšum, 
+8. isz11-ar 
+#tr.en: was victorious, 
+9. u3 
+#tr.en: and  
+10. si-id-ga-u3 
+#tr.en: Sidga'u, 
+11. _szagina_-su 
+#tr.en: his general, 
+12. _szu-du8-a_
+#tr.en: he captured 
+13. in ba-ri2-ti 
+#tr.en: in between 
+14. a-wa-an{ki} 
+#tr.en: (the cities) Awan 
+15. u3 
+#tr.en: and 
+16. su-si-im 
+#tr.en: Susa 
+17. in _i7_ 
+#tr.en: by the  
+18. qab2-li2-tim 
+#tr.en: Middle River, 
+19. u3 
+#tr.en: and 
+20. bi2-ru-tam2 
+#tr.en: a burial mound 
+21. in a-sza-ar _iri_ 
+#tr.en: at the site of the town 
+22. al-su 
+#tr.en: over him  
+23. isz-pu-uk 
+#tr.en: he heaped up. 
+24. u3 
+#tr.en: Furthermore, 
+25. _suhusz_ 
+#tr.en: the foundations 
+26. pa2-ra-ah-szum2{ki} 
+#tr.en: of Parahšum 
+27. in _kalam_ 
+#tr.en: in the country 
+28. elam{ki} 
+#tr.en: of Elam 
+29. i-su2-uh-ma 
+#tr.en: he tore out, and so 
+30.. ri2-mu-usz 
+#tr.en: Rimuš, 
+31. _lugal_ 
+#tr.en: king 
+32. _kisz_ 
+#tr.en: of the world, 
+33. elam{ki} 
+#tr.en: Elam 
+34. i-be-al 
+#tr.en: rules 
+35. {d}en-lil2 
+#tr.en: (as) the god Enlil 
+36. u-kal2-lim 
+#tr.en: had dislosed (in an omen). 
+37. {d}utu 
+#tr.en: By the gods Šamaš 
+38. u3 
+#tr.en: and 
+39. il3-a-ba4 
+#tr.en: Ilaba 
+40. u2-ma2 
+#tr.en: I swear that 
+41. la su2-ra-tum8 
+#tr.en: (these) are not falsehoods 
+42. lu ki2-ni-isz-ma 
+#tr.en: but are indeed true! 
+43. sza _dub_ 
+#tr.en: Whoever the inscription    
+44. su4-a 
+#tr.en: this one 
+45. [u]-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+46. {d}en-lil2 
+#tr.en: Enlil  
+47. u3 
+#tr.en: and 
+48. {d}utu 
+#tr.en: Šamaš 
+49. _suhusz_-su 
+#tr.en: his foundation 
+50. li-su2-ha 
+#tr.en: may they both tear out, 
+51. u3 
+#tr.en: and 
+52. _sze-numun_-su 
+#tr.en: his seed 
+53. li-il-qu3-ta2 
+#tr.en: may they both pluck up! 
+$ (Colophon) 
+54. _mu-sar-ra_ 
+#tr.en: Inscription 
+55. _szen_ za-hum
+#tr.en: on a šāḫu cauldron.
+
+#### witness P220618 (AO 05476)
+&P220618 = RIME 2.01.02.07, ex. 04 
+#atf: lang akk 
+@obverse 
+@column 1 
+1. [ri2-mu]-usz# 
+2. _lugal#_ 
+3. _kisz#_ 
+4. in _REC169_ 
+5. a-ba-al-ga-masz 
+6. _lugal_ 
+7. pa2-ra-ah-szum{ki} 
+8. isz11-ar 
+9. u3 
+10. si-id-ga-u3 
+11. _szagina_-su 
+12. _szu-du8-a_
+13. in ba-ri2-ti 
+14. a-wa-an{ki} 
+15. u3 
+@column 2 
+1. su-si-im 
+2. in _i7_ 
+3. qab2-li2-tim 
+4. u3 
+5. bi2-ru-tam2 
+6. in a-sza-ar _iri_ 
+7. al-su 
+8. isz-pu-uk 
+9. u3 
+10. _suhusz_ 
+11. pa2-ra-ah-szum2{ki} 
+12. in _kalam_ 
+13. elam{ki} 
+14. i-su2-uh-ma 
+15. ri2-mu-usz 
+@reverse 
+@column 1 
+1. _lugal_ 
+2. _kisz_ 
+3. elam{ki} 
+4. i-be-al 
+5. {d}en-lil2 
+6. u-kal2-lim 
+7. {d}utu 
+8. u3 
+9. il3-a-ba4 
+10. u2-ma2 
+11. la su2-ra-tum8 
+12. lu ki2-ni-isz-ma 
+13. sza# _dub_ 
+14. su4#-a 
+15. [u]-sa#-sa3-ku-[ni] 
+@column 2 
+1. {d}en-lil2 
+2. u3 
+3. {d}utu 
+4. _suhusz_-su 
+5. li-su2-ha 
+6. u3 
+7. _sze-numun_-su 
+8. li-il-qu3-ta2 
+$ double ruling 
+$ rest blank
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 11 
+$ (RIME 2.01.02.07) 
+41. ri2-mu#-[us2] 
+42. _lugal#_ 
+43. _kisz#_ 
+44. in _[REC169]_
+45. a-ba-[al-ga-masz] 
+46. _lugal#_ 
+47. pa2-ra-ah-sum{ki} 
+48. isz11-ar 
+49. u3 
+50. si-id-ga-u3 
+51. _szagina_-su 
+52. _szu-du8-a_ 
+53. in ba-ri2#-[ti] 
+54. [a]-wa-an{ki} 
+55. u3 
+56. su-si#-im#{ki} 
+57. in _i7#_ 
+58. qab3-li3-[tim] 
+59. [u3] 
+60. bi2-ru#-[tam2] 
+61. in a-sza#-[ar _iri_] 
+$ rest broken 
+@column 12 
+1. [...]  
+2. [...] 
+3. [...] 
+4. [...] 
+5. [...] 
+6. [...] 
+7. [...] 
+8. [...] 
+9. [...] 
+10. [...] 
+11. {d}utu 
+12. u3 
+13. il3-a-ba4 
+14. u2-ma2 
+15. la su2-ra-tum8 
+16. lu ki2-ni-is2-ma 
+17. sza _dub_ 
+18. su4-a 
+19. u-sa-sa3-ku-ni 
+20. {d}en-lil2 
+21. u3 
+22. {d}utu 
+23. _suhusz_-su 
+24. li-su2-ha 
+25. u3 
+26. _sze-numun_-su 
+27. li-il-qu3-ta2 
+$ (Colophon) 
+28. _mu-sar-ra szen za-hum_
+
+#### witness P227510 (Ist Ni 03200)
+&P227510 = RIME 2.01.01.01, ex. 02 & RIME 2.01.01.02, ex. 02 & RIME 2.01.01.03, ex. 02 & RIME 2.01.01.09, ex. 02 & RIME 2.01.01.11 & RIME 2.01.01.12 ex. 02 & RIME 2.01.01.13 ex. 02 & RIME 2.01.01.14 ex. 02 & RIME 2.01.01.15, ex. 02 & RIME 2.01.02.01, ex. 02 & RIME 2.01.02.02, ex. 02 & RIME 2.01.02.03, ex. 02 & RIME 2.01.02.04, ex. 02 & RIME 2.01.02.05, ex. 02 & RIME 2.01.02.06, ex. 02 & RIME 2.01.02.07, ex. 02 & RIME 2.01.02.09, ex. 02 & RIME 2.01.03.01, ex. 07 & RIME 2.01.03.02, ex. 02 & RIME 2.01.03.03, ex. 03 
+@column 8 
+$ (RIME 2.01.02.07) 
+38. [ri2-mu-usz _lugal kisz_] 
+$ rest broken 
+@column 9 
+1. [ri2-mu-us2 _lugal kisz_] 
+2. in _REC169_ a-ba-al-ga-masz 
+3. _lugal_ pa2-ra-ah-szum{ki} isz11-ar 
+4. u3 si-id-ga-u3 
+5. _szagina_-su _szu-du8-a_ 
+6. in ba-ri2-ti 
+7. a-wa-an{ki} u3 su-si-im{ki} 
+8. in _i7_ qabx(DA)-li2-tim 
+9. u3 bi2-ru-tam2 
+10. in a-sza-ar _iri{ki}_ 
+11. al-su 
+12. is-pu-uk 
+13. u3 _suhusz_ 
+14. pa2-ra-ah-szum{ki} 
+15. in _kalam_ elam{ki} 
+16. i-su2-uh-ma 
+17. ri2-mu-us2 
+18. _lugal kisz_ 
+19. elam{ki} i-be-al 
+20. {d}en-lil2 u-kal2-lim 
+21. {d}utu u3 il3-a-ba4 
+22. u2-ma2 la su2-ra-tum8 
+23. lu ki2-ni-is2-ma 
+24. sza _dub_ su4-a 
+25. u-sa-sa3-ku-ni 
+26. {d}en-lil2 u3 {d}utu 
+27. _suhusz_-su li-su2-ha 
+28. u3 _sze-numun_-su 
+29. li-il-qu3-ta2 
+$ (Colophon) 
+30. _mu-sar-ra {uruda}szen_ za-hum# 
+31. ma-an-is2-tu-su 
+>>Q000844 001 
+32.a. _lugal_ 
+>>Q000844 002 
+32.b. _kisz_ 
+>>Q000844 003 
+33.a. i3-nu 
+>>Q000844 004 
+33.b. an-sza-an{ki} 
+>>Q000844 005 
+34. [u3] 
+>>Q000844 006 
+$ rest broken 
+@column 10 
+1. [la su2-ra-tum] 
+>>Q000844 051 
+2. [lu ki2-ni-is-ma] 
+>>Q000844 052 
+3.a. sza _dub_ 
+>>Q000844 053 
+3.b. su4-a 
+>>Q000844 054 
+4. u-sa-sa3-ku-ni 
+>>Q000844 055 
+5.a. {d}en-lil2 
+>>Q000844 056 
+5.b. u3 
+>>Q000844 057 
+5.c. {d}utu 
+>>Q000844 058 
+6.a. _suhusz_-su 
+>>Q000844 059 
+6.b. li-su2-ha 
+>>Q000844 060 
+7.a. u3 
+>>Q000844 061 
+7.b. _sze-numun_-su 
+>>Q000844 062 
+8. li-il-qu3-ta2 
+>>Q000844 063 
+9. _mu-sar#-[ra ki-gal]-ba_ 
+>>Q000844 colophon 
+10. ma-an-is2-tu-su 
+>>Q000844a 001 
+11.a. _lugal_ 
+>>Q000844a 002 
+11.b. _kisz_ 
+>>Q000844a 003 
+12.a. a-na 
+>>Q000844a 004 
+12.b. {d}en-lil2 
+>>Q000844a 005 
+13. _a-mu-ru_ 
+>>Q000844a 006 
+14. _mu-sar-ra ki-gal-ba_ 
+>>Q000844a colophon
+
+#### witness P227513 (CBS 02344 (+) CBS 14547 + N 3539)
+&P227513 = RIME 2.01.02.07, ex. 03 & 18, ex. 02; 2.01.04.03 & 06, ex. 02 
+@column 5'
+$ (RIME 2.01.02.07, ex. 03) 
+$ beginning broken
+1'. [ri2-mu]-usz#
+2'. _lugal#_
+3'. _kisz#_
+4'. [in] _REC169#_
+5'. [a-ba-al-ga]-masz#
+6'. _[lugal]_
+7'. [pa2-ra]-ah#-sum#{ki#}
+8'. [isz11]-ar
+9'. u3
+10'. si#-id-ga-u3
+11'. _szagina_-su
+12'. _[szu]-du8-a_
+13'. [in ba]-ri2#-ti#
+14'. [a-wa-an{ki}]
+15'. [u3]
+16'. [su-si-im{ki}]
+17'. [in _i7_] 
+18'. [qab2-li2]-tim#
+19'. u3#
+20'. [bi2-ru]-tam2#
+21'. [in a-sza-ar _iri_]
+22'. [al-su]
+23'. [isz-pu-uk]
+24'. [u3]
+25'. [_suhusz_]
+26'. pa2-ra#-[ah-szum2{ki}]
+27'. in# [_kalam_]
+28'. elam{ki}
+29'. i-su2-uh#-ma
+@column 6'

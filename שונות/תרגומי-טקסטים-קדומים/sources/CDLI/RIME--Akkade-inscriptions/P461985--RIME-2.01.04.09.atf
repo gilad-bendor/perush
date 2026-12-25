@@ -1,0 +1,172 @@
+&P461985 = RIME 2.01.04.09 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+2. da-num2 
+#tr.en: the mighty, 
+3. _lugal_ 
+#tr.en: king 
+4. ki-ib-ra-tim 
+#tr.en: of the quarters 
+5. ar-ba-im 
+#tr.en: the four, 
+6. sza-ir 
+#tr.en: victor 
+7. 1(u@c) la2 1(asz@c) REC169 
+#tr.en: in nine battles 
+8. in _mu_ 1(asz@c) 
+#tr.en: during one year, 
+9. isz-tu4 
+#tr.en: after 
+10. REC169-REC169 
+#tr.en: in the battles 
+11. su4-nu-ti 
+#tr.en: those ones 
+12. isz11-ar-ru 
+#tr.en: he was victorious, 
+13. u3 
+#tr.en: then 
+14. szar-ri2-su-nu 3(asz) 
+#tr.en: their three kings 
+15. i-ik-mi-ma 
+#tr.en: he captured, and 
+16. mah-ri2-isz 
+#tr.en: before 
+17. {d}en-lil2 
+#tr.en: the god Enlil 
+18. u-sa-ri2-ib 
+#tr.en: he had them brought. 
+19. in u-mi-su 
+#tr.en: At that time 
+20. li-pi5-it-i3-li 
+#tr.en: Lipit-ilī, 
+21. _dumu_-su 
+#tr.en: his son, 
+22. _ensi2_ 
+#tr.en: the governor 
+23. mar2-da{ki} 
+#tr.en: of Marad, 
+24. _e2_ 
+#tr.en: the temple 
+25. {d}lugal-mar2-da 
+#tr.en: of the god Lugal-marda 
+26. in mar2-da{ki} 
+#tr.en: in Marad 
+27. ib-ni 
+#tr.en: he built. 
+28. sza _dub_ 
+#tr.en: The one who the inscription 
+29. su4-a 
+#tr.en: this one 
+30. u-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+31. {d}utu 
+#tr.en: the gods Šamaš 
+32. u3 
+#tr.en: and 
+33. {d}lugal-mar2-da 
+#tr.en: Lugal-marda 
+34. _suhusz_-su 
+#tr.en: his foundations 
+35. li-su2-ha 
+#tr.en: may they tear out, 
+36. u3 
+#tr.en: and 
+37. _sze-numun_-su 
+#tr.en: his seed 
+38. li-il-qu3-ta2 
+#tr.en: may they pluck up.
+
+#### witness P216658 (AO 06782)
+&P216658 = RIME 2.01.04.09, ex. 03
+#atf: lang akk 
+@object door socket 
+@surface a 
+@column 1 
+1. na-ra-am-{d}suen 
+2. da-num2 
+3. _lugal_ 
+4. ki-ib-ra-tim 
+5. ar-ba-im 
+6. sza-ir 
+7. 1(u@c) la2 1(asz@c) REC169 
+8. in _mu_ 1(asz@c) 
+9. isz-tu4 
+10. REC169-REC169 
+11. su4-nu-ti 
+12. isz11-ar-ru 
+13. u3 
+14. szar-ri2-su-nu 3(asz) 
+15. i-ik-mi-ma 
+16. mah-ri2-isz 
+17. {d}en-lil2 
+18. u-sa-ri2-ib 
+@column 2 
+1. in u-mi-su 
+2. li-pi5-it-i3-li 
+3. _dumu_-su 
+4. _ensi2_ 
+5. mar2-da{ki} 
+6. _e2_ 
+7. {d}lugal-mar2-da 
+8. in mar2-da{ki} 
+9. ib-ni 
+10. sza _dub_ 
+11. su4-a 
+12. u-sa-sa3-ku-ni 
+13. {d}utu 
+14. u3 
+15. {d}lugal-mar2-da 
+16. _suhusz_-su 
+17. li-su2-ha 
+18. u3 
+19. _sze-numun_-su 
+20. li-il-qu3-ta2
+
+#### witness P217643 (YBC 02164)
+&P217643 = RIME 2.01.04.09, ex. 01
+#atf: lang akk 
+@object door socket 
+@surface a 
+@column 1 
+1. na-ra-am-{d}suen 
+2. da-num2 
+3. _lugal_ 
+4. ki-ib-ra-tim 
+5. ar-ba-im 
+6. sza-ir 
+7. 1(u@c) la2 1(asz@c) REC169 
+8. in _mu_ 1(asz@c) 
+9. isz-tu4 
+10. REC169-REC169 
+11. su4-nu-ti 
+12. isz11-ar-ru 
+13. u3 
+14. szar-ri2-su-nu 3(asz) 
+15. i-ik-mi-ma 
+16. mah-ri2-isz 
+17. {d}en-lil2 
+18. u-sa-ri2-ib 
+@column 2 
+1. in u-mi-su 
+2. li-pi5-it-i3-li 
+3. _dumu_-su 
+4. _ensi2_ 
+5. mar2-da{ki} 
+6. _e2_ 
+7. {d}lugal-mar2-da 
+8. in mar2-da{ki} 
+9. ib-ni 
+10. sza _dub_ 
+11. su4-a 
+12. u-sa-sa3-ku-ni 
+13. {d}utu 
+14. u3 
+15. {d}lugal-mar2-da 
+16. _suhusz_-su 
+17. li#-su2-ha 
+18. u3 
+19. _sze-numun_-su 
+20. li-il-qu3-ta2#

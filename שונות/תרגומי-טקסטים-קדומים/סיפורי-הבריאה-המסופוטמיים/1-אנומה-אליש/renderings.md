@@ -31,7 +31,7 @@ Drafted by the coordinator before Tablet I (2026-10-16). **Every copy uses exact
 | 130 | 16 | 20 | 78 | ezzū kapdū lā sākipū mūša u imma | זועמים, זוממים, אינם שוכבים לילה ויום, |
 | 131 | 17 | 21 | 79 | našû tamḫāra nazarbubū labbū | נושאים מערכה, רותחים, זועפים; |
 | 132 | 18 | 22 | 80 | ukkinna šitkunū-ma ibannû ṣūlāti | הקימו מועצה, ובונים מהומות. |
-| 133 | 19 | 23 | 81 | ummu ḫubūr pātiqat kalāma | האם חֻבּוּר, המעצבת כל, |
+| 133 | 19 | 23 | 81 | ummu ḫubūr pātiqat kalāma | הָאֵם חֻבּוּר, המעצבת כל, |
 | 134 | 20 | 24 | 82 | ušraddi kakka lā maḫra ittalad mušmaḫḫī | הוסיפה נשק שאין לעמוד בפניו, ילדה נחשים אדירים, |
 | 135 | 21 | 25 | 83 | zaqtū-ma šinnī lā pādû attāʾī | חדי שיניים, לא חסים …, |
 | 136 | 22 | 26 | 84 | imta kīma dāmi zumuršunu ušmalli | בְּחֵמָה כְּדָם מילאה את גופם. |
@@ -156,7 +156,7 @@ Rows added by the tablet translators (lemma | Hebrew | first line | note).
 | *ālittu* (+ suffix) | יוֹלֶדֶת (יוֹלַדְתֵּנוּ) | II 11 | Flood corpus row. |
 | *redû* Št | שָׂם פְּעָמָיו (going); הִנְהִיג (driving) | II 8; II 151 | [cognate?] `רדה` (בראשית א:כו, כח): note it, never render it רדה. |
 | *ḫarrānu*; *urḫu*; *mālaku* | נָתִיב; אֹרַח [cognate]; מַהֲלָךְ | II 80; II 86 | `דֶּרֶךְ` stays for *alaktu*. |
-| *šibqū*; *šeʾû* | תַּחְבּוּלוֹת; חָקַר | II 81 | |
+| *šibqū*; *šeʾû* | תַּחְבּוּלוֹת; בִּקֵּשׁ | II 81 | |
 | *unnīnu*; *inimmû* | שַׁוְעָה (until 2026-12-22 תַּחֲנוּנִים); מִלָּה | II 84; II 65 | *inimmû* kept apart from *amātu* `דָּבָר`, *zikru* `מַאֲמָר`, *kataduggû* `אִמְרָה`. |
 | *âru*; *ṭeḫû*; *maḫāriš*; *māḫiru* | נִגַּשׁ (אֶל); קָרַב; נֶגֶד; הָעוֹמֵד מוּל | II 55; II 133; II 124; II 56 | *maḫāriš* ≠ `לִקְרַאת` (letters of `קרא`, reserved for *nabû*). |
 | *emūqu*; *tēbû*; *adīru*; *tukku* | כּוֹחוֹת; קִימָה; מוֹרָא; תְּרוּעָה | II 87; II 77; II 87; II 89 | *gapšu* stays `עָצוּם`; *puluḫtu* `אֵימָה`. |
@@ -179,7 +179,7 @@ Rows added by the tablet translators (lemma | Hebrew | first line | note).
 | *mitḫāriš*; *ḫadîš* | יַחְדָּיו; בְּשִׂמְחָה | II 159 | |
 | *(w)âru* D; *têrtu* | צִוָּה; צַו | III 13; III 14 | *têrtu* is from *wâru*: the Hebrew keeps the root link. *âru* G stays `נִגַּשׁ`. |
 | *ṣabāru* Gt (*tiṣburu*) / Š | מִלֵּל / נָתַן לְ־ לְמַלֵּל | III 5; III 14 | Kept apart from *zakāru* `דִּבֵּר` and *atmû* `שָׂח`. |
-| *šeʾû* Gtn; *leʾû* (verb) | חָקַר; יָכֹל | III 5 | *lēʾû* (adj.) stays `מוּכְשָׁר` (I 80). |
+| *šeʾû* Gtn; *leʾû* (verb) | בִּקֵּשׁ (דרך); יָכֹל | III 5 | *lēʾû* (adj.) stays `מוּכְשָׁר` (I 80). |
 | *abāku* G / Š | הֵבִיא / הָבֵא (imper.) | III 7 / III 6 | |
 | *nagbu* "totality" (+ suffix) | כֻּלָּם | III 7 | Homonym of *nagbu* "underground water" (`מַעֲמַקִּים`): note it. |
 | *ašriš* + name | אֶל מְקוֹם | III 4, 68 | |
@@ -232,7 +232,7 @@ Rows added by the tablet translators (lemma | Hebrew | first line | note).
 | *nizmatu*; *ṣibittu*; *letû* D; *ušultu* | חֵפֶץ; תְּפִיסָה; רִסֵּק; עוֹרֵק | IV 126; 127; 130; 131 | |
 | *riāšu*; *igisû*; *šulmānu* | שָׂשׂ; תְּשׁוּרָה; שַׁלְמֹנִים [cognate] | IV 133–134 | |
 | *šerkuppu*; *nikiltu*; *nūnu*; *mašṭû* | *מְצוּלָה*; מְחֻכָּמוֹת; דָּג; מִשְׁטָח | IV 136–137 | *šerkuppu* open decision; *nikiltu* keeps the link with *nakālu* D `חִכֵּם`. |
-| *ašratu*; *ḫiāṭu*; *meḫretu*; *maḫāru* Št | זְבוּל; בָּדַק; לְעֻמַּת; הִשְׁוָה | IV 141–142 | *ašratu* is not "firmament" (eBL's English). |
+| *ašratu*; *ḫiāṭu*; *meḫretu*; *maḫāru* Št | זְבוּל; חָקַר; לְעֻמַּת; הִשְׁוָה | IV 141–142 | *ašratu* is not "firmament" (eBL's English). |
 | *mašāḫu*; Ešgalla; Ešarra | מָדַד; אֵשְׁגַלָּה; אֵשַׁרָּה | IV 143–145 | Corpus §1 names. |
 | *rašādu* Š; *riksu*; *rakāsu* (bind) | יִסֵּד; מוֹסֵרָה; רָכַס [cognate] | V 6; V 6; V 59 | `קֶשֶׁר` stays for *kaṣāru* (II 2, V 49). *rakāsu* = `חָגַר` in IV 85 (Gt "harnessed"): open decision. |
 | *arnu*; *egû* | עָוֹן; שַׁאֲנַן | V 7 | *egû* as III 137. |

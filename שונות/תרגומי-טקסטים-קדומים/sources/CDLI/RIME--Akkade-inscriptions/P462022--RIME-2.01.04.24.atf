@@ -1,0 +1,65 @@
+&P462022 = RIME 2.01.04.24 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin 
+2. da-num2 
+#tr.en: the mighty, 
+$ n lines broken 
+3'. {d}en-ki 
+#tr.en: The god Ea 
+4'. in ki-ib-ra-tim 
+#tr.en: in the world quarters 
+5'. ar-ba-im 
+#tr.en: four 
+6'. na-e 
+#tr.en: anyone to 
+7'. ir-tim 
+#tr.en: repulse (him) 
+8'. ul i-di3?-szum2 
+#tr.en: did not give him. 
+$ n lines broken 
+9'. isz-ku-un 
+#tr.en: He brought about (annihilation), 
+10'. u3 
+#tr.en: and 
+11'. _ki-gal_ 
+#tr.en: a burial mound 
+12'. isz-pu-uk 
+#tr.en: he heaped up. 
+13'. sza _dub_ 
+#tr.en: The one who the inscription 
+14'. su4-a 
+#tr.en: this 
+15'. u-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+16'. {d}inanna 
+#tr.en: may Ištar (... tear out his foundations.)
+
+#### witness P215545 (Ist EŞEM 01027)
+&P215545 = RIME 2.01.04.24, ex. 01
+#atf: lang akk 
+@object stele 
+@surface a 
+@column 1 
+1. [{d}na]-ra#-am-{[d]}suen# 
+2. [da]-num2# 
+$ rest broken 
+@column 2 
+1. {d}en-ki 
+2. in ki-ib-ra-tim 
+3. ar-ba-im 
+4. na-e 
+5. ir#-tim 
+6. [ul i]-di3#?-[szum2] 
+$ rest broken 
+@column 3 
+1. isz-ku-un 
+2. u3 
+3. _ki-gal_ 
+4. isz-pu-uk 
+5. sza _dub_ 
+6. su4-a 
+7. u#-sa-sa3-ku-ni 
+8. {[d]}inanna

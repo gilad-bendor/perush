@@ -1,0 +1,47 @@
+&P462043 = RIME 2.01.04.45 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. zi-me ... 
+#tr.en: ... 
+2. da-num2 
+#tr.en: the mighty, 
+3. _lugal_ a-ga-de3{ki} 
+#tr.en: king of Agade, 
+4. _lugal_ ... 
+#tr.en: king 
+$ n lines broken 
+5'. ki-ib-ra-tim 
+#tr.en: of the world quarters 
+6'. ar-ba-im 
+#tr.en: the four, 
+7'. {d}asznan 
+#tr.en: the goddess Ašnan ... 
+@surface b 
+1. na-ra-am-{d}suen x ... 
+#tr.en: Naram-Sin, 
+2. [...] ib? ... 
+#tr.en: ... 
+$ rest broken
+
+#### witness P212459 (OIM A—)
+&P212459 = RIME 2.01.04.45, ex. 01
+#atf: lang akk 
+@tablet 
+@obverse 
+1. zi#-me# [...] 
+2. da-num2# 
+3. _lugal_ a-ga#-a-de3#{[ki]} 
+# sic a-ga-a-de3
+4. _lugal#_ [...] 
+$ rest broken 
+@reverse 
+@surface a 
+$ beginning broken 
+1'. ki#-[ib-ra-tim] 
+2'. ar#-ba#-[im] 
+3'. {d}asznan# 
+@surface b 
+1'. [na-ra]-am#-{d}suen# x [...] 
+2'. [...] ib#? [...] 
+$ rest broken

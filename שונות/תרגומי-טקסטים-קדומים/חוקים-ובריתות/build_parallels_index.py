@@ -31,8 +31,11 @@ def gem(s):
 REF = re.compile(r'\((' + '|'.join(sorted(map(re.escape, BOOKS), key=len, reverse=True)) + r') ([א-ת"״׳\']+):([א-ת"״׳\']+)')
 
 
+REFTEXT = re.compile(REF.pattern[2:])   # a verse named only in the comment, without the bracket
+
+
 def key(row):
-    m = REF.search(row[3])
+    m = REF.search(row[3]) or REFTEXT.search(re.sub(r'`[^`]*`', '', row[5]))
     if not m:
         return (999, 0, 0)
     return (BOOKS.index(m.group(1)), gem(m.group(2)), gem(m.group(3)))

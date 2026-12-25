@@ -19,7 +19,9 @@ lam-CA	קינות-על-ערים/lament_tools.py verify CA --strict
 lam-LSU	קינות-על-ערים/lament_tools.py verify LSU --strict
 lam-LNI	קינות-על-ערים/lament_tools.py verify LNI --strict
 lam-LER	קינות-על-ערים/lament_tools.py verify LER --strict
-temple	בניין-המקדש/temple_tools.py verify GU --strict
+temple	כתבי-לגש/temple_tools.py verify GU --strict
+lagash	כתבי-לגש/lagash_tools.py verify all --strict
+lagash-self	כתבי-לגש/lagash_tools.py selftest
 neth-IS	העולם-התחתון/netherworld_tools.py verify IS --strict
 neth-IN	העולם-התחתון/netherworld_tools.py verify IN --strict
 neth-NE	העולם-התחתון/netherworld_tools.py verify NE --strict
@@ -40,7 +42,10 @@ kings-AK	אגדות-מלכים/kings_tools.py verify AK --strict
 kings-RE	אגדות-מלכים/kings_tools.py verify RE --strict
 kings-ID	אגדות-מלכים/kings_tools.py verify ID --strict
 ur3	אגדות-מלכים/ur3_tools.py verify all --strict
-kol	קולות-היום-יום/kol_tools.py verify LOVE PROV LET ELE --strict
+akkade	אגדות-מלכים/akkade_tools.py verify all --strict
+akkade-self	אגדות-מלכים/akkade_tools.py selftest
+kol	קולות-היום-יום/kol_tools.py verify LOVE PROV LET ELE DLL --strict
+dll-base	קולות-היום-יום/dll_base.py check
 prophecy	נבואה-ומלכות/prophecy_tools.py verify --strict
 maqlu*	כשפים-ולחשים/maqlu_tools.py verify --strict
 canon	קנון-בית-הטבלה/canon_tools.py verify all
@@ -54,6 +59,10 @@ inana	הימנוני-אינאנה-ושיריה/inana_tools.py verify all --stric
 inana-self	הימנוני-אינאנה-ושיריה/inana_tools.py selftest
 zhou	סין-של-תקופת-הברונזה/zhou_tools.py verify all --strict
 zhou-self	סין-של-תקופת-הברונזה/zhou_tools.py selftest
+pali	הבודהיזם-הקדום/pali_tools.py verify all --strict
+pali-self	הבודהיזם-הקדום/pali_tools.py selftest
+prakrit	כתבי-הפראקריט/prakrit_tools.py verify all --strict
+prakrit-self	כתבי-הפראקריט/prakrit_tools.py selftest
 egypt	חכמה-ובריאה-במצרים/egypt_tools.py verify --strict
 egypt-self	חכמה-ובריאה-במצרים/egypt_tools.py selftest
 hesiod	הסיודוס/hesiod_tools.py verify --strict

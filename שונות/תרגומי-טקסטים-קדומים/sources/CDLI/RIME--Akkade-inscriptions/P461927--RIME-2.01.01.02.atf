@@ -1,0 +1,491 @@
+&P461927 = RIME 2.01.02.02 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. sar-ru-GI 
+#tr.en: Sargon,  
+2. _lugal_ 
+#tr.en: king 
+3. a-ka3-de3{ki} 
+#tr.en: of Agade, 
+4. _maszkim-gi4_ 
+#tr.en: bailiff 
+5. {d}inanna 
+#tr.en: of Ištar, 
+6. _lugal kisz_ 
+#tr.en: king of the world, 
+7. _pa4-szesz an_ 
+#tr.en: pašeš-priest of An, 
+8. _lugal_ 
+#tr.en: king 
+9. _kalam-ma{ki}_ 
+#tr.en: of the nation, 
+10. _ensi2_ 
+#tr.en: (chief) governor 
+11. {d}en-lil2 
+#tr.en: for the god Enlil, 
+12. in _REC169_ 
+#tr.en: in battle 
+13. unu{ki} 
+#tr.en: with Uruk 
+14. isz11-ar 
+#tr.en: he was victorious, 
+15. u3 
+#tr.en: and 
+16. 5(u@c) _ensi2_ 
+#tr.en: fifty governors 
+17. in _szita2_ 
+#tr.en: by the weapon 
+18. il3-a-ba4 
+#tr.en: of Ilaba 
+19. u3 
+#tr.en: and 
+20. _iri{ki}_ 
+#tr.en: the city (Uruk) 
+21. _sag-gesz-[ra]_ 
+#tr.en: he conquered, 
+22. [u3] 
+#tr.en: and 
+23. _bad3_-[su] 
+#tr.en: its walls 
+24. _i3-gul-gul_ 
+#tr.en: he destroyed. 
+25. u3 
+#tr.en: Further, 
+26. lugal-za3-ge-si 
+#tr.en: Lugalzagesi, 
+27. _lugal_ 
+#tr.en: the king 
+28. unu{ki} 
+#tr.en: of Uruk, 
+29. in _REC169_ 
+#tr.en: in battle 
+30. _szu-du8-a_ 
+#tr.en: he captured, 
+31. in _si-gar_-im 
+#tr.en: and in a (neck) stock 
+32. a-na _ka2_ 
+#tr.en: to the gate 
+33. {d}en-lil2 
+#tr.en: of the god Enlil 
+34. u-ru-us2 
+#tr.en: he led him. 
+35. sar-ru-GI 
+#tr.en: Sargon, 
+36. _lugal_ 
+#tr.en: king 
+37. a-ka3-de3{ki} 
+#tr.en: of Agade, 
+38. in# _REC169_ 
+#tr.en: in battle 
+39. uri2{ki} 
+#tr.en: over Ur 
+40. isz11-ar 
+#tr.en: was victorious, 
+41. u3# 
+#tr.en: and 
+42. _iri{ki}_ 
+#tr.en: the city 
+43. _sag-gesz-ra_ 
+#tr.en: he conquered, 
+44. u3 
+#tr.en: and 
+45. _bad3_-[su] 
+#tr.en: its walls 
+46. _i3-gul-[gul]_ 
+#tr.en: he destroyed. 
+47. [e2-nin-mar{ki}] 
+#tr.en: The city Eninmar 
+48. _[sag-gesz-ra]_ 
+#tr.en: he conquered, 
+49. [u3] 
+#tr.en: and 
+50. _bad3_-su 
+#tr.en: its wlls 
+51. _i3-gul-gul_ 
+#tr.en: he destroyed, 
+52. u3 
+#tr.en: and 
+53. _kalam-ma#{ki}_-su  
+#tr.en: its countryside 
+54. u3 
+#tr.en: and 
+55. lagaszx(|LA.BUR.SZIR|)#{ki} 
+#tr.en: Lagaš 
+56. a-di3-ma 
+#tr.en: as far as 
+57. ti-a-am-tim 
+#tr.en: the sea 
+58. _sag-gesz-ra_ 
+#tr.en: he conquered, 
+59. _{gesz}tukul_-ki2-su 
+#tr.en: and his weapons 
+60. in ti-a-am-tim 
+#tr.en: in the sea 
+61. _i3-luh_ 
+#tr.en: he washed. 
+62. ummax(|UB.ME|){ki} 
+#tr.en: Over Umma 
+63. in _REC169_ 
+#tr.en: in battle 
+64. isz11-ar 
+#tr.en: he was victorious, 
+65. u3 
+#tr.en: and 
+66. _iri{ki}_ 
+#tr.en: the city 
+67. _sag-gesz-ra_ 
+#tr.en: he conquered, 
+68. u3 
+#tr.en: and 
+69. _bad3_-su 
+#tr.en: its walls 
+70. _i3-gul-[gul]_ 
+#tr.en: he destroyed. 
+71. sar-[ru]-GI 
+#tr.en: Sargon, 
+72. _lugal_ 
+#tr.en: king 
+73. _[kalam-ma]{ki}_ 
+#tr.en: of the nation, 
+74. [szu {d}en]-lil2 
+#tr.en: to whom Enlil 
+75. ma-[hi]-ra 
+#tr.en: a rival 
+76. la i-di-nu-sum6 
+#tr.en: did not give, 
+77. ti-a-am-tam2 
+#tr.en: the Seas, 
+78. a-li2-tam2 
+#tr.en: Upper 
+79. u3 
+#tr.en: and 
+80. sa-pil2#-[tam2] 
+#tr.en: Lower 
+81. [i-di3-sum6] 
+#tr.en: he (Enlil) gave to him. 
+82. [isz-tum-ma] 
+#tr.en: And from 
+83. [ti-a-am-tim] 
+#tr.en: the Sea 
+84. [sa-pil2-tim] 
+#tr.en: the Lower 
+85. [a-di3-ma] 
+#tr.en: as far as 
+86. [ti-a-am]-tim 
+#tr.en: the Sea 
+87. [a-li2-tim] 
+#tr.en: the Upper 
+88. _[dumu] dumu_ 
+#tr.en: (only) citizens 
+89. a-ka3-de3{ki} 
+#tr.en: of Agade 
+90. _ensi2_-ku8-a-a-tim 
+#tr.en: the governorships 
+91. u-ka3-lu2 
+#tr.en: held. 
+92. ma-ri2{ki} 
+#tr.en: Mari 
+93. u3 
+#tr.en: and 
+94. elam{ki} 
+#tr.en: Elam 
+95. mah-ri2-is2 
+#tr.en: before 
+96. sar-ru-GI 
+#tr.en: Sargon, 
+97. _lugal_ 
+#tr.en: the king 
+98. _kalam-ma{ki}_ 
+#tr.en: of the nation, 
+99. i-za-zu-ni 
+#tr.en: stood (to serve). 
+100. sar-ru-GI 
+#tr.en: Sargon, 
+101. _lugal_ 
+#tr.en: king 
+102. _kalam-ma{ki}_ 
+#tr.en: of the nation, 
+103. kisz{ki} 
+#tr.en: Kiš's 
+104. [a]-sza-ri2-su 
+#tr.en: its places 
+105. i-ni 
+#tr.en: he changed, 
+106. u3 
+#tr.en: and 
+107. _iri{ki}_-lam 
+#tr.en: a (single) city 
+108. u-sa2-hi-su-ni 
+#tr.en: he made them occupy(?). 
+109. [sza] _dub_ 
+#tr.en: The one who the inscription 
+110. su4-a 
+#tr.en: this one 
+111. u-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+112. {d}en-lil2 
+#tr.en: may the gods Enlil 
+113. u3 
+#tr.en: and 
+114. {d}utu 
+#tr.en: Šamas 
+115. _suhusz_-su 
+#tr.en: his foundation 
+116. li-su2-ha 
+#tr.en: tear out 
+117. u3 
+#tr.en: and 
+118. _sze-numun_-su 
+#tr.en: his seed 
+119. li-il-qu3-ta2 
+#tr.en: may they pluck up. 
+120. ma-ma-na 
+#tr.en: Anyone who 
+121. _dul3_ 
+#tr.en: the statue 
+122. su4-a 
+#tr.en: this one 
+123. u-a-ha-ru 
+#tr.en: sets aside, 
+124. {d}en-lil2 
+#tr.en: may the god Enlil 
+125. _mu_-su 
+#tr.en: his name 
+126. li-a-hirx(|HA+SZU2|) 
+#tr.en: set aside, 
+127. _{gesz}tukul_-su 
+#tr.en: and his weapon 
+128. li-isz-bir5 
+#tr.en: may he break. 
+129. mah-ri-is2 
+#tr.en: Before 
+130. {d}en-lil 
+#tr.en: Enlil 
+131. e _du_ 
+#tr.en: may he not walk. 
+$ (Colophon) 
+132. _mu-sar-ra ki-gal-ba_ 
+#tr.en: Inscription on its socle. 
+133. _igi lugal-za3-ge-si-sze3 a-ab-sar_ 
+#tr.en: It is written in front of Lugalzagesi.
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 7 
+$ (RIME 2.01.01.02) 
+41. [sar-ru]-GI# 
+42. _lugal_ 
+43. a-ka3-de3{ki} 
+44. _maszkim-gi4_ 
+45. {d}inanna 
+46. _lugal kisz_ 
+47. _pa4-szesz an_ 
+48. _lugal_ 
+49. _kalam-ma{ki}_ 
+50. _ensi2_ 
+51. {d}en-lil2 
+52. in _REC169#_ 
+53. unu{ki} 
+54. isz11-ar 
+55. u3 
+56. 5(u@c) _ensi2_ 
+57. in _szita2_ 
+58. il3-a-ba4 
+59. u3 
+60. _iri{ki}_ 
+61. _sag#-gesz-[ra]_ 
+62. [u3] 
+@column 8 
+1. _bad3#_-[su] 
+2. _i3-gul#-gul#_ 
+3. u3 
+4. lugal-za3-ge-si 
+5. _lugal_ 
+6. unu{ki} 
+7. in _REC169_ 
+8. _szu-du8-a_ 
+9. in _si-gar_-im 
+10. a-na _ka2_ 
+11. {d}en-lil2 
+12. u-ru-us2 
+13. sar-ru-GI 
+14. _lugal_ 
+15. a-ka3-de3{ki} 
+16. in# _REC169_  
+17. uri2{ki} 
+18. isz11-ar 
+19. u3# 
+20. _iri{ki}_ 
+21. _sag-gesz-ra_ 
+22. u3# 
+23. _bad3#_-[su] 
+24. _i3-gul#-[gul]_ 
+25. [e2-nin-mar{ki}] 
+26. _[sag-gesz-ra]_ 
+27. [u3] 
+28. _bad3_-su# 
+29. _[i3]-gul-gul_ 
+30. u3 
+31. _[kalam]-ma#{ki}_-su  
+32. u3 
+33. lagaszx(|LA.BUR.SZIR|)#{ki} 
+34. [a]-di3-ma 
+35. [ti-a]-am-tim 
+36. _[sag]-gesz-ra_ 
+37. _[{gesz}tukul]_-ki2-su 
+38. [in] ti#-a-am-tim# 
+39. _i3-[luh]_ 
+40. ummax(|UB.ME|){ki} 
+41. in _REC169#_ 
+42. isz11-ar 
+43. u3 
+44. _iri{ki}_ 
+45. _sag-gesz-ra_ 
+46. u3 
+47. _bad3_-su# 
+48. _i3-gul#-[gul]_ 
+49. sar#-[ru]-GI# 
+50. _lugal_ 
+51. _[kalam-ma]{ki}_ 
+52. [szu {d}en]-lil2 
+53. [ma-hi]-ra 
+54. la i#-di#-nu#-sum6 
+55. ti-a-am#-tam2# 
+56. a-li2-tam2# 
+57. u3# 
+58. sa-pil2#-[tam2] 
+59. [i-di3-sum6] 
+60. [isz-tum-ma] 
+61. [ti-a-am-tim] 
+62. [sa-pil2-tim] 
+@column 9 
+1. [a-di3-ma] 
+2. [ti-a-am]-tim# 
+3. [a-li2]-tim 
+4. _[dumu] dumu_ 
+5. a-ka3-de3{ki} 
+6. _ensi2_-ku8-a-a-tim 
+7. u-ka3-lu2 
+8. ma-ri2{ki} 
+9. u3 
+10. elam{ki} 
+11. mah-ri2-is2 
+12. sar-ru-GI 
+13. _lugal_ 
+14. _kalam-ma{ki}_ 
+15. i-za-zu-ni 
+16. sar-ru-GI 
+17. _lugal_ 
+18. _kalam-ma{ki}_ 
+19. kisz#{ki} 
+20. [a]-sza-ri2-su 
+21. i-ni 
+22. u3 
+23. _iri{ki}_-lam 
+24. u-sa2-hi-su-ni 
+25. [sza] _dub#_ 
+26. su4-a 
+27. u-sa-sa3-ku-ni 
+28. {d}en-lil2 
+29. u3 
+30. {d}utu 
+31. _suhusz_-su 
+32. li-su2-ha 
+33. u3 
+34. _sze-numun_-su 
+35. li-il-qu3-ta2 
+36. ma-ma-na 
+37. _dul3_ 
+38. su4-a# 
+39. u-a-ha#-ru# 
+40. {d}en#-lil2 
+41. _mu_-su 
+42. li-a-hirx(|HA+SZU2|)# 
+43. _{gesz}tukul_-su 
+44. li-isz-bir5 
+45. mah-ri-is2 
+46. {d}en#-lil# 
+47. e _du_ 
+$ (Colophon) 
+48. _mu-sar-ra ki-gal-ba_ 
+49. _igi lugal-za3-ge-si-sze3 a-ab-sar_
+
+#### witness P227510 (Ist Ni 03200)
+&P227510 = RIME 2.01.01.01, ex. 02 & RIME 2.01.01.02, ex. 02 & RIME 2.01.01.03, ex. 02 & RIME 2.01.01.09, ex. 02 & RIME 2.01.01.11 & RIME 2.01.01.12 ex. 02 & RIME 2.01.01.13 ex. 02 & RIME 2.01.01.14 ex. 02 & RIME 2.01.01.15, ex. 02 & RIME 2.01.02.01, ex. 02 & RIME 2.01.02.02, ex. 02 & RIME 2.01.02.03, ex. 02 & RIME 2.01.02.04, ex. 02 & RIME 2.01.02.05, ex. 02 & RIME 2.01.02.06, ex. 02 & RIME 2.01.02.07, ex. 02 & RIME 2.01.02.09, ex. 02 & RIME 2.01.03.01, ex. 07 & RIME 2.01.03.02, ex. 02 & RIME 2.01.03.03, ex. 03 
+@column 8 
+$ (RIME 2.01.01.02) 
+7. sar-ru-GI 
+8. _lugal_ 
+9. a-ga-de3{ki} 
+10. _maszkim-gi4_ 
+11. {d}inanna 
+12. _lugal kisz_ 
+13. _pa4-szesz an_ 
+14. _lugal_ 
+15. _kalam-ma{ki}_ 
+16. _ensi2#_ 
+17. {d}en-lil2# 
+18. in _REC169#_ 
+19. _unu{ki}_ 
+20. isz11-ar 
+21. u3 5(u) 
+22. _ensi2_ 
+23. x x x x 
+24. in _szita2_ 
+25. il3#-a-ba4# 
+$ rest broken 
+@column 9 
+1. [_i3-gul-gul_] 
+2. [e2-nin-mar{ki}] 
+3. [_sag-gesz-ra_] 
+4. [u3] 
+5. _bad3_-su 
+6. _i3-gul-gul_ 
+7. u3 
+8. _kalam{ki}_-su 
+9. u3 
+10. lagaszx(|LA.BUR.SZIR|){ki} 
+11. a-di3-ma# 
+12. ti-a-am#-[tim] 
+13. _sag?-gesz?-[ra]_ 
+14. _{gesz}tukul_-ki2-su 
+15. in ti-a-[am-tim] 
+16. _i3-luh_ 
+17. ummax(|UB.ME|)#{ki#} 
+18. in# _REC169_ 
+19. isz11-ar# 
+20. u3# 
+21. _iri{ki}_ 
+22. _sag#-gesz#-ra#_ 
+23. u3 
+24. _bad3_-su# 
+25. _i3-gul#-[gul]_ 
+26. sar#-[ru-GI] 
+$ rest broken 
+@column 10 
+$ beginning broken 
+1'. _iri#?{[ki]} 
+2'. u-sa2-hi#-[su-ni] 
+3'. sza _dub#_ 
+4'. su4-a# 
+5'. u-sa-[sa3-ku-ni] 
+7'. [{d}en-lil2] 
+8'. [u3] 
+9'. [{d}utu] 
+10'. [_suhusz_-su] 
+11'. [li-su2-ha] 
+12'. [u3] 
+13'. [_sze-numun_-su] 
+14'. li#-[il-qu3-ta2] 
+15'. ma#-[ma-na] 
+16'. _dul3#_ 
+17'. su4-[a] 
+18'. u-[a-ha-ru] 
+19'. {d}[en-lil2] 
+20'. _mu#?-[su] 
+21'. li#-[a-hirx(|HA+SZU2|)] 
+$ rest broken 
+@reverse 
+$ (photos of reverse are of poor quality) 
+@column 1

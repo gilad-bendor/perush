@@ -1,0 +1,173 @@
+&P461969 = RIME 2.01.03.02 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}en-lil2 
+#tr.en: Enlil — 
+2. ma-an-is2-tu-su 
+#tr.en: Man-ištušu, 
+3. _lugal_ 
+#tr.en: king  
+4. _kisz_ 
+#tr.en: of the world: 
+5. {d}en-lil2 
+#tr.en: the god Enlil 
+6. u-sa-ar-bi2-su 
+#tr.en: made him great, 
+7. _mu_-su 
+#tr.en: his name 
+8. i-bi2 
+#tr.en: he called, 
+9. u3 
+#tr.en: and 
+10. _{gesz}gidri_ 
+#tr.en: the scepter 
+11. sar-ru-tim 
+#tr.en: of kingship 
+12. i-di3-sum6 
+#tr.en: he gave to him. 
+13. sza _dub_ 
+#tr.en: The one who the inscription 
+14. su4-a 
+#tr.en: this one 
+15. u-sa-sa3-ku-ni 
+#tr.en: shall remove, 
+16. {d}en-lil2 
+#tr.en: may Enlil 
+17. u3 
+#tr.en: and 
+18. {d}utu 
+#tr.en: Šamaš 
+19. _suhusz_-su 
+#tr.en: his foundation 
+20. li-su2-ha 
+#tr.en: tear out 
+21. [u3] 
+#tr.en: and 
+22. [_sze-numun_]-su 
+#tr.en: his seed 
+23. [li-il-qu3-ta2] 
+#tr.en: pluck up. 
+24. [...] 
+#tr.en: ... 
+25. [...] x x 
+#tr.en: ... 
+26. [...] x 
+#tr.en: ... 
+27. [...] x 
+#tr.en: ... 
+28. [...] 
+#tr.en: ... 
+$ rest broken
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 14 
+$ (RIME 2.01.03.02) 
+30. {d}en-lil2 
+31. ma-an-is2-tu-su 
+32. _lugal_ 
+33. _kisz_ 
+34. {d}en-lil2 
+35. u-sa-ar-bi2-su 
+36. _mu_-su 
+37. i-bi2 
+38. u3 
+39. _[{gesz}gidri]_ 
+40. [sar-ru-tim] 
+41. [i-di3]-sum6#  
+42. sza _dub_ 
+43. su4-a 
+44. u-sa-sa3-ku-ni 
+45. {d}en-lil2 
+46. u3 
+47. {d}utu 
+48. _suhusz#_-su 
+49. [li-su2]-ha# 
+50. [u3] 
+51. [_sze-numun_-su] 
+52. [li-il-qu3-ta2] 
+53. [...] 
+54. [...] x x 
+55. [...] x 
+56. [...] x 
+57. [...] 
+@left 
+@column 1 
+1. [...] sar-ru-GI 
+2. [...] x ri2-mu-us2 
+3. [...] x ma-an-is2-[tu]-su# 
+4. [...]-na# 
+@column 2 
+1. _sza3 e2-kur-ra_ 
+2. _a-na me-a-bi_ 
+3. [(...)]
+
+#### witness P227510 (Ist Ni 03200)
+&P227510 = RIME 2.01.01.01, ex. 02 & RIME 2.01.01.02, ex. 02 & RIME 2.01.01.03, ex. 02 & RIME 2.01.01.09, ex. 02 & RIME 2.01.01.11 & RIME 2.01.01.12 ex. 02 & RIME 2.01.01.13 ex. 02 & RIME 2.01.01.14 ex. 02 & RIME 2.01.01.15, ex. 02 & RIME 2.01.02.01, ex. 02 & RIME 2.01.02.02, ex. 02 & RIME 2.01.02.03, ex. 02 & RIME 2.01.02.04, ex. 02 & RIME 2.01.02.05, ex. 02 & RIME 2.01.02.06, ex. 02 & RIME 2.01.02.07, ex. 02 & RIME 2.01.02.09, ex. 02 & RIME 2.01.03.01, ex. 07 & RIME 2.01.03.02, ex. 02 & RIME 2.01.03.03, ex. 03 
+@column 10 
+$ (RIME 2.01.03.02) 
+15. {d}en-lil2 
+16. ma-an-is2-tu-su 
+17. _lugal kisz_ 
+18. {d}en-lil2 
+19. u-sza-ar-bi2-su 
+20. _mu_-su i-bi2 
+21. u3 _{gesz#}gidri_ sar-ru-tim 
+22. [i-di3]-sum6 
+23. sza _dub_ su4-a 
+24. [u]-sa-sa3-ku-ni 
+25. {d}en-lil2 u3 {d}utu 
+26. _suhusz#_-su# 
+27. li#-su2-ha 
+28. [u3] 
+29. _[sze-numun]_-su 
+30. [li-il-qu3-ta2] 
+$ rest broken
+
+#### witness P227511 (N 6266)
+&P227511 = RIME 2.01.01.05, ex. 01 & 2.01.03.02, ex. 03 & 2.00.00.1011-1012, ex. 01
+#atf: lang akk
+@obverse
+@column 1'
+1'. [u-sa-za]-ku#-[ni]
+#tr.en: (As for the one) who removes (this inscription),
+2'. {[d]}en#-lil2
+#tr.en: the gods Enlil
+3'. [u3] {d}utu
+#tr.en: and Šamaš
+4'. [_suhusz_]-su
+#tr.en: his foundations
+5'. [li-su2]-ha
+#tr.en: may they both tear out,
+6'. _[sze]-numun#_-su
+#tr.en: (and) his seed
+7'. [li-il-qu3]-ta2#
+#tr.en: may they pluck out!
+$ rest broken
+@column 2'
+1'. _sze-numun#_-[su] li-il#-[qu3-ta2]
+#tr.en: his seed may they pluck out! 
+2'. _mu-sar-ra dug_
+#tr.en: Inscription of a vessel.
+3'. sar-ru-gi
+#tr.en: Sargon,
+4'. _lugal_ a-ga-de3{ki}
+#tr.en: king of Agade,
+5'. _sag-gesz-ra_
+#tr.en: conquerer
+6'. _sag_ unu{ki#}
+#tr.en: of Uruk
+$ rest broken
+@column 3'
+1'. u-sa-ar#-[bi-su]
+#tr.en: (The god Enlil) made him great,
+2'. szum-[su]
+#tr.en: his name
+3'. i-bi2#
+#tr.en: called,
+4'. u3#
+#tr.en: and
+5'. _{[gesz]}gidri_ [...]-x
+#tr.en: the scepter of kingship
+$ rest broken

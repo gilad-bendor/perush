@@ -1,0 +1,89 @@
+&P462039 = RIME 2.01.04.41 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+#tr.en: Naram-Sin, 
+2. _lugal_ 
+#tr.en: king 
+3. ki-ib-ra-tim 
+#tr.en: of the quarters 
+4. ar-ba-im 
+#tr.en: four.
+
+#### witness P216643 (AO 00074)
+&P216643 = RIME 2.01.04.41, ex. 01 
+#atf: lang akk 
+@object cone 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. _lugal_ 
+3. ki-ib-ra-tim 
+4. ar-ba-im
+
+#### witness P216645 (YBC 02386)
+&P216645 = RIME 2.01.04.41, ex. 03
+#atf: lang akk 
+@object dish 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. _lugal_ 
+3. ki-ib-ra-tim 
+4. ar-ba-im
+
+#### witness P216646 (BM 118553)
+&P216646 = RIME 2.01.04.41, ex. 04 & RIME 3/2.01.02.89, ex. 01
+#atf: lang sux
+@object vessel
+@surface a
+1. {d}szul-gi
+2. nita kal-ga
+3. lugal uri5{ki}-ma
+4. lugal an-ub-da limmu2-ba
+5. me-{d}en-lil2
+6. dumu-munus-a-ni
+@surface b
+1. {d}na-ra-am-{d}suen
+2. lugal
+3. _ki-ib-ra-tim_
+4. _ar-ba-im_
+
+#### witness P216648 (BM 104418)
+&P216648 = RIME 2.01.04.41, ex. 06
+#atf: lang akk 
+@object vase 
+@surface a 
+1. [na]-ra#-am-{[d]}suen# 
+2. _lugal#_ 
+3. [ki-ib]-ra#-tim# 
+4. [ar-ba-im]
+
+#### witness P249248 (Anonymous 249248)
+&P249248 = RIME 2.01.04.41, ex. add 
+#atf: lang akk 
+@object mace head 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. _lugal_ 
+3. ki-ib-ra-tim 
+4. ar-ba-im
+
+#### witness P423566 (SMUI 1900.53.0154)
+&P423566 = RIME 2.01.04.41, ex. add10
+#atf: lang akk 
+@object bowl 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. _lugal_ 
+3. ki-ib-ra-tim 
+4. ar-ba-im
+
+#### witness P427637 (FMB 36)
+&P427637 = RIME 2.01.04.41, ex. add09 
+#atf: lang akk 
+#object vase 
+@surface a 
+1. {d}na-ra-am-{d}suen 
+2. _lugal_ 
+3. ki-ib-ra-tim 
+4. ar-ba-im

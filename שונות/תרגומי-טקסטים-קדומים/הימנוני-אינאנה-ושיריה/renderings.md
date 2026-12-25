@@ -3,7 +3,7 @@
 > The corpus-level glossary (guidelines §6.6). **The school canon binds this corpus whole**
 > (`../קנון-בית-הטבלה/renderings.md`: §1 names, §2 key terms, §3 formulas, §5 the merged proposals – Inana B, Inana and
 > Ebiḫ, Iddin-Dagan B, the Keš hymn above all), and with it the Sumerian myths (`../מיתוסים-שומריים/renderings.md`), Gudea
-> for temples (`../בניין-המקדש/renderings.md`: one name table), Inana's Descent and Dumuzid's Dream
+> for temples (`../כתבי-לגש/renderings.md`: one name table), Inana's Descent and Dumuzid's Dream
 > (`../העולם-התחתון/`), the Emesal rule of the laments (`../קינות-על-ערים/renderings.md` §2), and, for the love
 > vocabulary, `../קולות-היום-יום/renderings.md` §3.1–§5. Harmonization of 2026-12-22 included. **Look a Sumerian word up
 > before fixing its Hebrew**: `inana_tools.py src '<word>'` (the whole folder), `rel` (near-identical lines), `grep`.
@@ -205,3 +205,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
 - *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62): DIP A27, B14, B16 (were `כשלם … משבח`).
 - Ĝeštin-ana `גֶּשְׁתִּין־אַנָּה` (was `גֶּשְׁטִינַנָּה`, the Akkadian hymns' form): DIC1 D12, DII 15, DIJ 7.
+
+**2026-12-25 harmonization (after Round 13):** `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": TH 45, 269, 369, 387, 500; DIO 11 (`reports/round-13/harmonization-batch-S.md`).

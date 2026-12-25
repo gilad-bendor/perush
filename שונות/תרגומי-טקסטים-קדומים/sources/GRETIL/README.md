@@ -40,3 +40,10 @@
   daṇḍa; 2,529 clauses; the words column from DCS). **Its defects:** 3.15.5, 4.7.1, 4.7.2, 6.2.4 and 8.3.5 stand without a number, in the commentary's
   run-on spelling (restored in the table: `CHU_ADD`); a misplaced daṇḍa at 7.2.1b (repaired); a few words missing (5.10.5a *yathetam*, 7.8.2a *brahmety*,
   8.4.1b *na duṣkṛtam*) and many copying slips, noted at their lines (`CHU_NOTES`, the annotated files, `notes--CHU<n>.md`).
+
+- **2026-12-25 (Round 13 run 3):** the **Dhammapada**: `dhampdou.htm`, the Pali Text Society's edition of 1995 (O. von Hinüber, K. R. Norman) with its critical notes and lists of parallels (© the PTS and the Dhammakaya Foundation 2015, **CC BY-SA 4.0**, committed), from https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/dhampdou.htm ;
+  `dhamma1u.htm`, the Sri Lankan edition (reference only, git-ignored; it counts otherwise). The **Udānavarga** (TEI `sa_udAnavarga.xml`, after Bernhard 1965, input Tokunaga; CC BY-NC-SA 4.0, committed), from `gretil/corpustei/`. Used by `../../הבודהיזם-הקדום/pali_tools.py`.
+
+- **2026-12-25 (Round 13 run 6):** the **Ācārāṅga, Book I** (`ayarangu.htm`, input by Y. Ousaka and M. Yamazaki from Schubring's edition of 1910), from https://gretil.sub.uni-goettingen.de/gretil/2_prakrt/ayarangu.htm .
+  Its header says "for reference purposes only; copyright and terms of usage as for source file" → **git-ignored**. **Its defects:** every `ṭṭ` is missing, many `ṇ` and `ṇṭ`, and the ends of 8.8.20, 8.8.23 and 9.4.11; lecture 9 is headed "Vimoho". `../../כתבי-הפראקריט/prakrit_tools.py base` makes `ayaranga-base.tsv` (local):
+  lecture.lesson.section + a letter per clause, verse or prose, the edition's page.line, the repaired text, the refrains spelled out.

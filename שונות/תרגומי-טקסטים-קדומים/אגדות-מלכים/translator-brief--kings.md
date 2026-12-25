@@ -2,7 +2,7 @@
 
 A common brief for the sequential translators of `1-אנמרכר-ואדון-ארטה/` (ETCSL 1.8.2.3 / ORACC Q000369) and
 `2-אגדת-הולדת-סרגון/` (King 1907). Reusable for any later Sumerian epic of the Uruk cycle (Enmerkar and Ensuḫkešdana,
-Lugalbanda I–II) and any Akkadian *narû*-style royal legend. Adapted from `../בניין-המקדש/translator-brief--temple.md`.
+Lugalbanda I–II) and any Akkadian *narû*-style royal legend. Adapted from `../כתבי-לגש/translator-brief--temple.md`.
 The coordinator's per-part prompt says which lines are yours.
 
 ## Pace (the user, 2026-10-22)
@@ -17,7 +17,7 @@ every drafted section to disk at once, and on a restart continues from the first
    and gated words, §6 the vocalization traps, §9 what the earlier parts fixed).
 3. The inherited renderings (`renderings.md` §0): the temple, lament and creation corpora for Sumerian; the flood,
    Gilgameš and law corpora for Akkadian. Skim the most recent model for format and depth:
-   `../בניין-המקדש/1-גליליות-גודאה/annotated-B3.rtl.md`.
+   `../כתבי-לגש/1-גליליות-גודאה/annotated-B3.rtl.md`.
 4. The project's `project.md` (the parts so far, open decisions, proposals) and **the earlier annotated files of your
    project in full** (at least the `>` lines; `python3 -I kings_tools.py grep EA '<regex>'`).
 

@@ -1,6 +1,6 @@
 """Tools of the everyday-voices corpus (`קולות-היום-יום/`): the OB love lyrics (ORACC AkkLove), the Sumerian proverbs
 (ETCSL 6.1) and the letters (ETCSL 5.5.1, 3.3.x). Written 2026-10-21 (Round 2, run 7), adapted from
-../קינות-על-ערים/lament_tools.py and ../בניין-המקדש/temple_tools.py. A text is a UNITS entry (one base text, one or more
+../קינות-על-ערים/lament_tools.py and ../כתבי-לגש/temple_tools.py. A text is a UNITS entry (one base text, one or more
 annotated files); a project is a group of units that builds one translation.rtl.md.
 
 Usage (from any directory; always `python3 -I`):
@@ -27,7 +27,7 @@ Usage (from any directory; always `python3 -I`):
                                               this corpus + every earlier corpus
   kol_tools.py lookup '<regex>'               earlier corpora: the Hebrew of every line whose transliteration matches
                                               (how a word was rendered before: grep by lemma/form, guidelines §5.2 ★)
-PROJECTS: LOVE (1-שירי-אהבה), PROV (2-משלים-שומריים), LET (3-מכתבים), ELE (4-קינותיו-של-לו-דינגירה).
+PROJECTS: LOVE (1-שירי-אהבה), PROV (2-משלים-שומריים), LET (3-מכתבים), ELE (4-קינותיו-של-לו-דינגירה), DLL (5-שירי-האהבה-האלוהית).
 """
 import glob
 import html
@@ -40,7 +40,8 @@ ROOT = os.path.normpath(os.path.join(HERE, '..'))
 SRC = os.path.join(ROOT, 'sources')
 AKK = os.path.join(SRC, 'ORACC', 'akklove--Akkadian-Love-Literature')
 
-PROJ_DIRS = {'LOVE': '1-שירי-אהבה', 'PROV': '2-משלים-שומריים', 'LET': '3-מכתבים', 'ELE': '4-קינותיו-של-לו-דינגירה'}
+PROJ_DIRS = {'LOVE': '1-שירי-אהבה', 'PROV': '2-משלים-שומריים', 'LET': '3-מכתבים', 'ELE': '4-קינותיו-של-לו-דינגירה',
+             'DLL': '5-שירי-האהבה-האלוהית'}
 
 
 def _akk(n, ident, title, files):
@@ -119,6 +120,10 @@ UNITS = {
                 skip='42 43 44 45 46 58 59 60 61 62'),
     'NAW': dict(proj='ELE', kind='sux', etcsl='5.5.3--Elegy-on-the-death-of-Nawirtum',
                 title='על מות נַוִּירְתּוּם, אשתו של לוּ־דִּינְגִּירָה (ETCSL 5.5.3)', files=['annotated-NAW.rtl.md']),
+    # --- project 5: the Divine Love Lyrics of Babylon (Round 13 run 2); the base is dll_base.py's composite
+    'DLR': dict(proj='DLL', kind='tsv', pick=r'RI[TU]\.', title='לוחות הטקס', files=['annotated-ritual.rtl.md']),
+    'DLS': dict(proj='DLL', kind='tsv', pick=r'(?!RI[TU]\.)', title='השירים',
+                files=['annotated-songs-1.rtl.md', 'annotated-songs-2.rtl.md']),
 }
 
 NIQQUD = re.compile('[֑-ֽֿ-ׇ]')  # keeps the maqaf U+05BE
@@ -145,7 +150,7 @@ RESERVED = {
     r'צחק|צחוק': [r'ṣīhtu|ṣīḫtu|ṣiāhu|ṣiāḫu|ṣâhu|ṣīḫ|ṣīh|ṣūhiš|ṣūḫiš|ṣuhhu'],
     r'תפוח': [r'hašhūru|ḫašḫūru|ḫašḫur|hašhur|hašhur'],
     B + r'(?!מגן)' + P + r'(גן|גנה|גנו|גני|גנים|גנת|גנך|גנם|גננו)' + E: [r'kirû|kiri₆|kirâ|kirî'],
-    B + P + r'(יונה|יונת|יונים|יונתי)' + E: [r'summatu|tu-gur₄|tu{mušen}|tu-gur4'],
+    B + P + r'(יונה|יונת|יונים|יונתי)' + E: [r'summatu|uršānu|a-mur-šá-nu|tu-gur₄|tu{mušen}|tu-gur4'],
     r'דבש': [r'dišpu|lal₃'],
     B + P + r'(יין|יינו|ייני|יינה)' + E: [r'karānu|kurunnu|ĝeštin|ŋeštin'],
     B + P + r'(שמן|שמנים|שמנך|שמני)' + E: [r'šamnu|(^|\s|-)i₃(-|\s|$)|i₃-|ia₂|ellu'],
@@ -173,6 +178,8 @@ RESERVED = {
     B + P + r'(עבד|עבדו|עבדי|עבדך|עבדים)' + E: [r'arad|wardu|ir₃|ARAD|IR₃'],
     B + P + r'(מבול)' + E: [r'amaru|a-ma-ru|abūbu'],
     r'אחז|אחוז': [r'ahāzu|aḫāzu|a-ha-az|ha-a-zu|a-hu-uz'],          # aḫāzu [cognate]; ṣabātu = תפס
+    B + P + r'(כרם|כרמי|כרמים|ערוגה|ערוגת|חידה|קדוש|קדושה)' + E: [],   # Round 13 run 2: the Song's vineyard and beds
+    B + r'ו?[הבלמכש]?[יתנ]?(קנאה|קנאת|קנאות|קינאה|קינא|קינאו)' + E: [r'qenû|qin|iq-nu-|qí-n|qi-n|ninim'],
     r'לזורית': [],                                                  # harmonization 2026-10-21: za-gin₃ / uqnû = ספיר
 }
 # name traps: stripped token (prefixes allowed) -> (name, licensing regex on the line)
@@ -215,7 +222,7 @@ FORMULAS = [
     (_br(r'en₃-du'), r'זמר', '*en₃-du* = `זִמְרָה` (harmonization 2026-10-21)'),
     (_br(r'šem-bi|šembi|šim-bi'), r'פו[ךכ]', '*šembi* = `פּוּךְ` (harmonization 2026-10-21)'),
     (_br(r'a-ra-zu'), r'תחנו[ןנ]', '*a-ra-zu* = `תַּחֲנוּן` (harmonization 2026-10-21)'),
-    (_br(r'su-uk-ka-al|sukkal|SUKKAL'), r'וזיר', '*sukkallu* / *sukkal* = `וְזִיר` (harmonization 2026-10-21)'),
+    (r'(?<!sal-)(?:' + _br(r'su-uk-ka-al|sukkal|SUKKAL') + ')', r'וזיר', '*sukkallu* / *sukkal* = `וְזִיר` (harmonization 2026-10-21)'),
 ]
 
 
@@ -374,12 +381,22 @@ def read_sux(unit):
     return [(k, ws(t), '', lem.get(k, '')) for k, t in md], tr, prov
 
 
+def read_tsv(unit):
+    """The composite of the Divine Love Lyrics (dll_base.py build): [(label, transliteration, '', '')], rank-3 {label: text}."""
+    p = os.path.join(SRC, 'SEAL', 'Divine-Love-Lyrics', 'base.tsv')
+    rows = [ln.rstrip('\n').split('\t') for ln in open(p, encoding='utf-8')] if os.path.exists(p) else []
+    rows = [r for r in rows if re.match(UNITS[unit]['pick'], r[0])]
+    return [(r[0], ws(r[1]), '', '') for r in rows], {r[0]: r[3] for r in rows}
+
+
 def base_lines(unit):
     """[(label, translit, norm, lem)], rank3, proverb map; restricted to a selection."""
     U = UNITS[unit]
     if U['kind'] == 'akk':
         lines, tr = read_akk(unit)
         return lines, tr, {}
+    if U['kind'] == 'tsv':
+        return (*read_tsv(unit), {})
     lines, tr, prov = read_sux(unit)
     if U.get('select'):
         sel = set(U['select'].split())
@@ -440,6 +457,8 @@ def parse_annotated(path, problems=None):
             e['tr'].append(ln.strip()[1:-1].strip() if ln.strip().endswith('`') else ln.strip().strip('`'))
         elif ln.startswith('- **הערת שוליים:**'):
             e['fn'] = ln[len('- **הערת שוליים:**'):].strip()
+        elif ln.startswith('- **פירוק:**'):
+            e['lem'] = ' '.join(re.findall(r'(?<!\*)\*([^*]+)\*(?!\*)', ln))
     return res
 
 
@@ -561,6 +580,8 @@ def verify_units(units, strict=False, quiet=False):
                 pending += 1
                 continue
             lic = license_text(unit, k, tr, base)
+            if U['kind'] == 'tsv':          # SEAL gives this text no lemmas: our own פירוק licenses the gates
+                lic += ' ' + e.get('lem', '')
             check_reserved(unit, k, heb, lic, problems)
             check_traps(unit, k, heb, lic, problems)
             check_formulas(unit, k, heb, tr, problems)

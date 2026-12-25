@@ -1,0 +1,108 @@
+&P461939 = RIME 2.01.01.13 composite 
+#atf: lang akk 
+@object composite text 
+@surface a 
+1. sar#?-[ru-GI] 
+#tr.en: Sargon, 
+$ n lines broken 
+2'. x [...] x [...] 
+#tr.en: ... 
+3'. DA AN 
+#tr.en: ... 
+4'. {d}en-lil2 
+#tr.en: Enlil 
+5'. u-kal2-lim 
+#tr.en: instructed (him), 
+6'. ma-ma-na 
+#tr.en: (and) to anyone 
+7'. pa2-ni-su 
+#tr.en: mercy 
+8'. u3-la 
+#tr.en: he did not 
+9'. u-ba-al 
+#tr.en: show. 
+10'. ti-a-am-tam2 
+#tr.en: The Sea, 
+11'. a-li2-tam2 
+#tr.en: the Upper 
+12'. u3 
+#tr.en: and 
+13'. sa-pil2-[tam2] 
+#tr.en: Lower, 
+14'. i-di3-sum6 
+#tr.en: he (the god) gave to him. 
+15'. sar-ru-GI 
+#tr.en: Sargon, 
+16'. _lugal_ 
+#tr.en: king 
+17'. _kisz_ 
+#tr.en: of the world, 
+18'. ra#?-x [x x] 
+#tr.en: Ra-[...] 
+19'. _szagina_-su 
+#tr.en: (is) his general. 
+$ (Colophon) 
+20'. mu-sar-ra ki-gal-ba 
+#tr.en: Inscription on its socle.
+
+#### witness P227509 (CBS 13972 + CBS 14545)
+&P227509 = RIME 2.01.01.01-03 & 06-09 & 11-13 & 15, ex. 01; RIME 2.01.02.01-07 & 09 & 18, ex.01; RIME 2.01.03.01, ex. 6; RIME 2.01.03.02, ex. 01 
+@column 12 
+$ (RIME 2.01.01.13) 
+51. sar#?-[ru-GI] 
+52. [...] 
+53. [...] 
+54. [...] 
+55. [...] 
+@column 13 
+1. [...] 
+2. [...] 
+3. [...] 
+4. [...] 
+5. x [...] x [...] 
+6. DA AN 
+7. {d}en-lil2 
+8. u-kal2-lim 
+9. ma-ma-na 
+10. pa2-ni-su 
+11. u3-la 
+12. u-ba-al 
+13. ti-a-am-tam2 
+14. a-li2-tam2 
+15. u3 
+16. sa-pil2-[tam2] 
+17. i-di3-sum6 
+18. sar-ru-GI 
+19. _lugal_ 
+20. _kisz_ 
+21. ra#?-x [x x] 
+22. [_szagina_-su] 
+$ (Colophon) 
+23. [mu-sar-ra ki-gal-ba] 
+$ n lines broken 
+$ 2 lines traces
+$ n lines broken
+
+#### witness P227510 (Ist Ni 03200)
+&P227510 = RIME 2.01.01.01, ex. 02 & RIME 2.01.01.02, ex. 02 & RIME 2.01.01.03, ex. 02 & RIME 2.01.01.09, ex. 02 & RIME 2.01.01.11 & RIME 2.01.01.12 ex. 02 & RIME 2.01.01.13 ex. 02 & RIME 2.01.01.14 ex. 02 & RIME 2.01.01.15, ex. 02 & RIME 2.01.02.01, ex. 02 & RIME 2.01.02.02, ex. 02 & RIME 2.01.02.03, ex. 02 & RIME 2.01.02.04, ex. 02 & RIME 2.01.02.05, ex. 02 & RIME 2.01.02.06, ex. 02 & RIME 2.01.02.07, ex. 02 & RIME 2.01.02.09, ex. 02 & RIME 2.01.03.01, ex. 07 & RIME 2.01.03.02, ex. 02 & RIME 2.01.03.03, ex. 03 
+@column 1 
+$ (RIME 2.01.01.13) 
+$ beginning broken 
+1'. ma#-[ma-na] 
+2'. pa2#-ni#-[su] 
+3'. u3?-la#? 
+4'. u-ba-[al] 
+5'. ti-a-am#-[tam2] 
+6'. a-li2#-[tam2] 
+7'. [u3] 
+8'. sa-pil-[tam2] 
+9'. i#-di3-[sum6] 
+10'. [sar]-ru#-GI# 
+11'. _lugal#_ 
+12'. _kisz#_ 
+13'. ra#-x [x x] 
+14'. _szagina#_-su# 
+$ blank space 
+$ (Colophon) 
+15'. mu-sar#-ra ki-gal#-ba# 
+$ blank space

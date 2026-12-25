@@ -20,7 +20,7 @@ header paragraphs written for both.
 | Line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|
 | II.10 | *tulul qašta šukudu imta libilšu* | דְּרֹךְ קשת, החצים – חֵמָה יביאו לו! | `קַשְׁתּוֹ דָרַךְ וַיְכוֹנְנֶהָ` (תהלים ז:יג); `כִּי חִצֵּי שַׁדַּי עִמָּדִי אֲשֶׁר חֲמָתָם שֹׁתָה רוּחִי` (איוב ו:ד) | [cognate] / [equivalent] | *qaštu* ~ קשת, *imtu* ~ חֵמָה: the god's poisoned arrows. |
-| II.12 | *zīmīka* | זיווך | `זִיוֹהִי שְׁנוֹהִי` (Dan 5:6, in a note) | [cognate] | *zīmu* ~ Aram. זיו. |
+| II.12 | *zīmīka* | זיווך | `זִיוֹהִי שְׁנוֹהִי` (דניאל ה:ו; in a note) | [cognate] | *zīmu* ~ Aram. זיו. |
 | II.15–16 | *ai ippuha šamšu … ūmu namru ana daʾummati litūršu* | אל תזרח השֶּׁמֶשׁ עליו, / היום הבהיר – לאפלה ישוב לו! | `וְהֵבֵאתִי הַשֶּׁמֶשׁ בַּצָּהֳרָיִם וְהַחֲשַׁכְתִּי לָאָרֶץ בְּיוֹם אוֹר` (עמוס ח:ט); `שֶׁמֶשׁ וְיָרֵחַ קָדָרוּ` (יואל ב:י) | [equivalent] | Darkening the day as a war weapon. |
 | II.18 | *ana busrati* | לבשורה | `אִישׁ טוֹב זֶה וְאֶל בְּשׂוֹרָה טוֹבָה יָבוֹא` (שמואל ב יח:כז) | [cognate] | Feathers as the victory message (fulfilled III.22). |
 | II.30 | *uštaṣbit sebet qablī* | רתם שבעה קרבות | `וַיִּשְׁלַח חִצָּיו וַיְפִיצֵם וּבְרָקִים רָב וַיְהֻמֵּם` (תהלים יח:טו) | [equivalent] | The storm-warrior god. |

@@ -3,7 +3,7 @@
 > The corpus-level glossary (guidelines §6.6). It binds `1-העשירייה/` (the Decad) and `2-הרביעייה/` (the Tetrad).
 > The Sumerian precedents of the other corpora bind it too: the creation corpus (`../סיפורי-הבריאה-המסופוטמיים/renderings.md`
 > §6–§8: *me* `הַ־מֶה`, *ĝarza₂* `פֻּלְחָן`, *ĝiš-ḫur* `צוּרָה`, *za-gin₃* `סַפִּיר`, *mušen* `צִפּוֹר` …), the laments
-> (`../קינות-על-ערים/renderings.md`), the temple corpus (`../בניין-המקדש/renderings.md`: royal and building words), the
+> (`../קינות-על-ערים/renderings.md`), the temple corpus (`../כתבי-לגש/renderings.md`: royal and building words), the
 > netherworld corpus and the Bilgameš poems (`../אפוס-גילגמש/renderings.md` §23). **Grep before fixing any new word**
 > (guidelines §5.2 ★): `python3 -I -B ../העולם-התחתון/netherworld_tools.py grep all '<Hebrew>'`, and
 > `canon_tools.py rel KEY FROM TO` for whole lines already translated.
@@ -346,3 +346,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 ## 7. 2026-12-23 harmonization (after Round 12)
 2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
 - *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62): NG 63 (was `את עצמה, כשלמה, משבחת`), EB 166 (was `"שלום!"`: it opens a self-praise, as Enki and the World Order 61, 87).
+
+**2026-12-25 harmonization (after Round 13):** *gar₃ dar* `הדף` (was `המבקע`; as Enmetena's cone 122 and Uru-inimgina 3, 113′): LA 75. `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": KH 39, 79; NG 67; EN 26 (`reports/round-13/harmonization-batch-S.md`).
