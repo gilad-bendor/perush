@@ -27022,6 +27022,136 @@
      "630d692bcfc7cb807a2838433915aa98b045977b98781a0c857984b305e1fc5d"
     ]
    }
+  },
+  {
+   "id": "GRETIL/ayaranga-base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "made by כתבי-הפראקריט/prakrit_tools.py base",
+   "files": {
+    "GRETIL/ayaranga-base.tsv": [
+     110986,
+     "4cb4b25277cb455f9040a2149929a858ac814f4575eef12705c7e114e3f64d0a"
+    ]
+   }
+  },
+  {
+   "id": "GRETIL/ayarangu.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/2_prakrt/ayarangu.htm",
+   "note": "the Ācārāṅga I, Schubring 1910 as e-text (reference only)",
+   "files": {
+    "GRETIL/ayarangu.htm": [
+     107185,
+     "0800daacf18d2f71c98bd4f52c648ab95cd3610ea95ae5719e82e759cd87b215"
+    ]
+   }
+  },
+  {
+   "id": "Jacobi-1884--Gaina-Sutras-I/gainasutras01jacouoft_djvu.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/gainasutras01jacouoft/gainasutras01jacouoft_djvu.txt",
+   "note": "Jacobi 1884 (SBE 22), OCR",
+   "files": {
+    "Jacobi-1884--Gaina-Sutras-I/gainasutras01jacouoft_djvu.txt": [
+     811965,
+     "95657aaee50d685e05dc95842a687f388b329889ce7102568e80195f7ccf05a1"
+    ]
+   }
+  },
+  {
+   "id": "Pischel-1900--Prakrit-Grammatik/grammatikderprak00pisc_djvu.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/grammatikderprak00pisc/grammatikderprak00pisc_djvu.txt",
+   "note": "Pischel 1900, OCR",
+   "files": {
+    "Pischel-1900--Prakrit-Grammatik/grammatikderprak00pisc_djvu.txt": [
+     2007024,
+     "3b9a890c19f774a8f9c17f346406a2db1de7df67482a08d9118cd2849853f59e"
+    ]
+   }
+  },
+  {
+   "id": "Schubring-1910--Acaranga-Sutra/112141.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/india.history.resource.112141/112141.pdf",
+   "note": "Schubring 1910, the scan (the control of every repaired word)",
+   "files": {
+    "Schubring-1910--Acaranga-Sutra/112141.pdf": [
+     5968961,
+     "cfb8c2580f4a8e342341e85100384a615b2fff3679a9ce2e3c3be59a1dedc0ba"
+    ]
+   }
+  },
+  {
+   "id": "Schubring-1910--Acaranga-Sutra/112141_djvu.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/india.history.resource.112141/112141_djvu.txt",
+   "note": "Schubring 1910, OCR",
+   "files": {
+    "Schubring-1910--Acaranga-Sutra/112141_djvu.txt": [
+     326005,
+     "431146a300aa6e5145784fe495dec7153980123f842456f3375ba3c1c4325f57"
+    ]
+   }
+  },
+  {
+   "id": "Schubring-1910--Acaranga-Sutra/glossar.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "our transcription of the glossary from the page images (Round 13 run 6); no command remakes it: without it prakrit_tools.py works, but `lines` and `word` show no glossary",
+   "files": {
+    "Schubring-1910--Acaranga-Sutra/glossar.tsv": [
+     167586,
+     "4818d1db69dd653900d9c262d26977e52337279cb1aee210b3a6393e70eb02ae"
+    ]
+   }
+  },
+  {
+   "id": "Schubring-1926--Worte-Mahaviras/wortemahvraskrit00unse.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/wortemahvraskrit00unse/wortemahvraskrit00unse.pdf",
+   "note": "Schubring 1926, the scan",
+   "files": {
+    "Schubring-1926--Worte-Mahaviras/wortemahvraskrit00unse.pdf": [
+     13451755,
+     "d34a4c8364be32dab964e768ff3a40b7f2381ba188b93177c8ee839fe1a0bcf8"
+    ]
+   }
+  },
+  {
+   "id": "Schubring-1926--Worte-Mahaviras/wortemahvraskrit00unse_djvu.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/wortemahvraskrit00unse/wortemahvraskrit00unse_djvu.txt",
+   "note": "Schubring 1926, OCR",
+   "files": {
+    "Schubring-1926--Worte-Mahaviras/wortemahvraskrit00unse_djvu.txt": [
+     473081,
+     "d25ec06abac488e086ff15ab9727dee1753bbf012767006394feea8495f0edf6"
+    ]
+   }
+  },
+  {
+   "id": "Sheth-1928--Paia-sadda-mahannavo/2015.348701_djvu.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/in.ernet.dli.2015.348701/2015.348701.Paia-sadda-mahannavoa-Comprehensive_djvu.txt",
+   "note": "Sheth, Prakrit–Hindi dictionary, OCR",
+   "files": {
+    "Sheth-1928--Paia-sadda-mahannavo/2015.348701_djvu.txt": [
+     9648028,
+     "4b7f3b4b47eb2125209118ab846d8b4bd61bd04062b16160c151de38f70daadb"
+    ]
+   }
   }
  ]
 }

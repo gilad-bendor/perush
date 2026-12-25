@@ -61,6 +61,8 @@ zhou	סין-של-תקופת-הברונזה/zhou_tools.py verify all --strict
 zhou-self	סין-של-תקופת-הברונזה/zhou_tools.py selftest
 pali	הבודהיזם-הקדום/pali_tools.py verify all --strict
 pali-self	הבודהיזם-הקדום/pali_tools.py selftest
+prakrit	כתבי-הפראקריט/prakrit_tools.py verify all --strict
+prakrit-self	כתבי-הפראקריט/prakrit_tools.py selftest
 egypt	חכמה-ובריאה-במצרים/egypt_tools.py verify --strict
 egypt-self	חכמה-ובריאה-במצרים/egypt_tools.py selftest
 hesiod	הסיודוס/hesiod_tools.py verify --strict
