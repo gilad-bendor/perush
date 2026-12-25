@@ -104,3 +104,5 @@ www.avesta.org
 titus.uni-frankfurt.de
 # Added 2026-12-25 (Round 13 run 3, the Dhammapada): SuttaCentral's API (the sister collections; the rest comes from raw.githubusercontent.com).
 suttacentral.net
+# Added 2026-12-25 (Round 14 run 1, papyrus Ebers): Science in Ancient Egypt, the Saxon Academy's edition (CC BY-SA 4.0).
+sae.saw-leipzig.de
