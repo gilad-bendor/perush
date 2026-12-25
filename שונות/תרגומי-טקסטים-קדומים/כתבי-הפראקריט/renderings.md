@@ -60,7 +60,7 @@ cousin-language rule: `../הבודהיזם-הקדום/renderings.md` §3 (the sh
 | *samāhi* / *jhāi* | `ריכוז` / `הגה` | = | |
 | *āhāra* / *sarīra*, *kāya*, *deha* | `מזון` / `גוף` | = | |
 | *parīsaha* / *uvasagga* / *phāsa* | `תלאות` / `פגעים` / `מגע`, pl. `מגעים` | *parissaya* `פגעים` | *phāsa*: every touch of the world on the body: grass, cold, blows |
-| *ahiyāsei* / *tiikkhai* / *sahai* | `נשא` / `סבל` / `עמד ב־` | *titikkhati* ≠ | three verbs of bearing, one Hebrew each |
+| *ahiyāsei* / *tiikkhai* / *sahai* | `נשא ב־` / `היה סבלן` / `מסכין עם` | *titikkhati* ≠ | three verbs of bearing, one Hebrew each |
 
 ## 4. Key terms of this text
 | Prakrit | Hebrew | Not | Why |
@@ -241,7 +241,7 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 ### 10.3 A3 + A4 (translator; merged 2026-12-25; decisions in `notes--A3.md`, `notes--A4.md`)
 - **The five verbs of violence** (4.1–4.2, everywhere): *haṇ-* `להרוג`, *ajjāvei* `לפקוד על`, *parigeṇhai* `לקחת לקניין`, *pariyāvei* `לייסר`, *uddavei* `להמית`; the gerundive `אין ל…` / `יש ל…`.
 - **The teaching:** *āikkhai* `הגיד`, *bhāsai* `דיבר`, *pannavei* `לימד`, *parūvei* `הציג`; *pāvāuya* / *pāvāiya* `מצהיר`; *samaya* `משנה`; *esaṇā* `בקשה`; *uvaṭṭhiya* `התייצב`; *paḍivanna* `נכנס` (*saṃsāra*) / `קיבל עליו` (*samiyā*, *niyāga*); *pavuccai* `נאמר` where no name is given (4.1.2f), else `נקרא`; *nitiya* `קבוע`, *sāsaya* `נצחי`; *ahā-taha* `כמו שהוא`; *nāī* `ידיעה` (4.1.3c), else `קרובים`; *dosa* `פגם` (*doṣa*, 4.2) / `שנאה` (*dveṣa*, 3.4).
-- **The man:** *sahiya* `שלם` (not `מאוחד`); *mahesi* `החוזה הגדול`; *vivitta* `בהתבודדות`; *cāi* `מוותר`; *kaṅkhi* `מייחל ל־`; *sovahiya* `בעל משען`; *aṇujāṇai* `התיר`; *puriso* in address `אדם!`; *uvehai* `הביט מן הצד` (3.3.1f `הביט`); *uju*, *añju* `ישר`; *saṃghaḍa-daṃsi* `רואה ברציפות`.
+- **The man:** *sahiya* `שלם` (not `מאוחד`); *mahesi* `החוזה הגדול`, plural `הגדולים החוזים`; *vivitta* `בהתבודדות`; *cāi* `מוותר`; *kaṅkhi* `מייחל ל־`; *sovahiya* `בעל משען`; *aṇujāṇai* `התיר`; *puriso* in address `אדם!`; *uvehai* `הביט מן הצד` (3.3.1f `הביט`); *uju*, *añju* `ישר`; *saṃghaḍa-daṃsi* `רואה ברציפות`.
 - **Deed and birth:** *nikkamma* `אין־מעשה`; *paliyanta-kara* `המביא את הקץ`; *vigiñca* `הַפְרֵד מעליך`; *jhosei* `כילה`, *khavei* `יְמַצֶּה`; *āgai* / *gai* `ביאה` / `הליכה`; *uvavāya* / *cavaṇa* `הבוא` / `הנפילה`; *pakappei jāiṃ* `הכין לידה`; *āsava* / *parissava* `מה שזורם פנימה` / `מה שזורם החוצה`; *nivveya* `סלידה`; *samussaya*, *sarīraga* `הגוף`; *kasei* `הרזה`.
 - **Things:** *vavahāra* `שיח ושיג`; *agga* `צמרת`; *pāsa* (*pāśa*) `חבל` (*chaṇai* is the verb `חבל ב־`); *dhii* + *kuvvai* `נאחז ב־`; *pavañca* `הסתעפות`; *macciya* `בני התמותה`.
 - **Lines that recur:** 3.1.3d = 4.3.1f; 3.1.4f = 3.3.2c; 3.2.1c = 4.4.1e; 3.2.IVd = 4.4.3f; 3.4.4k = 4.4.4f; 4.2.2f (6, *jāiṃ pakappenti*); 4.3.3a (8.1.4f); 4.4.1c (6.2.1c); 4.4.3c (5.5.1f).
@@ -251,8 +251,9 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 ### 10.4 A5 + A6 (translator; merged 2026-12-25; decisions in `notes--A5.md`, `notes--A6.md`)
 - **Fixed strings changed:** *paḍilehāe āgamettā āṇavejjā aṇāsevaṇāe* `אחרי שבחן, אחרי שהבין, יורה שלא לעסוק (בזה)`; *hiccā uvasamaṃ* `אחרי *שעזב את השקט*` in 4.4.1c, 6.2.1c, 6.4.1b ("having come to" only in the note).
 - **The opening of 5.1–5.3:** `כל מי שבעולם, כל כמה שהם, …` / `באלה ממש הם …`.
-- **The wanderer:** *dūijjai* `הילך`; *gāmāṇugāmaṃ* `מכפר לכפר`; *parivusiya* `שרוי`; *vattha* `בגד`; *jāyai* `ביקש`; *cayai* `ויתר על`; *goyara* `תחום`; *samaya*, *āgama* `משנה`, `מסורת`; *niddesa* `הנחיה`; *satthār* `מורה`, *sissa* `תלמיד`, *vāei* `לימד`; *kiṭṭai* `פירט`, *vibhayai* `ביאר` (property: `חילק`); *vibbhanta* `שסטה`; *kula* `משפחה`; *jaṇaga* `הורים`.
+- **The wanderer:** *dūijjai* `הילך`; *gāmāṇugāmaṃ* `מכפר לכפר`; *parivusiya* `שרוי`; *vattha* `בגד`; *jāyai* `ביקש`; *cayai* `ויתר על`, of persons `עזב`; *goyara* `תחום`; *samaya*, *āgama* `משנה`, `מסורת`; *niddesa* `הנחיה`; *satthār* `מורה`, *sissa* `תלמיד`, *vāei* `לימד`; *kiṭṭai* `פירט`, *vibhayai* `ביאר` (property: `חילק`); *vibbhanta* `שסטה`; *kula* `משפחה`; *jaṇaga* `הורים`.
 - **Qualities:** *oya* `עז־כוח`; *lāghava* `קלות`; *tava* `להט`; *dayā* `חמלה`; *sīla* `מידות`; *samāhi* `ריכוז`; *saṃkappa* `כוונה`; *maṇa* `מחשבה`; *takka* `עיון`; *dhuva* `יציב`; *vipariṇāma-dhamma* `מטבעו להשתנות`; *dīva* `אי`; *āgāsa* `אוויר`.
-- **Doing and suffering:** *kilesai* `הציק ל־`; *lūs-* `הזיק`; *hiṃs-*, *āsāei* `פגע`; *jujjhai* `נלחם`; *pagabbhai* `התחצף`; *saṃjamai* `התאפק`; *vocchindai* `חתך`; *saṃbāha*, *ubbāhei* `לחץ`; *viggaha* `פירוד`, *vivega* `הפרדה`; *sussūsai* `הקשיב`; *daṃsa*, *masaga* `עוקצים`, `יתושים`; *gāma-dhamma* `'מנהגי הכפר'`; *paya* `מילה`; *āi* `וכן הלאה`.
+- **Doing and suffering:** *kilesai* `הציק ל־`; *lūs-* `הזיק`; *hiṃs-*, *āsāei* `פגע`; *jujjhai* `נלחם`; *pagabbhai* `התחצף`; *saṃjamai* `התאפק`; *vocchindai* `חתך`, of food `הפסיק`; *saṃbāha*, *ubbāhei* `לחץ`; *viggaha* `פירוד`, *vivega* `הפרדה`; *sussūsai* `הקשיב`; *daṃsa*, *masaga* `עוקצים`, `יתושים`; *gāma-dhamma* `'מנהגי הכפר'`; *paya* `מילה`; *āi* `וכן הלאה`.
 - **Whole lines that recur:** 5.1.2i = 6.2.3e; 5.2.1c = 6.2.3c; 5.3.1d (8.3.1c); 5.3.4e (8.4.2d); 5.6.1g (8.2.3e); 5.6.1k = 6.4.3k; 6.3.1c–g, 6.3.2a–g (8, often); 6.2.2h (8); 6.5.6d (8).
-- **Cruxes marked:** 17 lines in A5, 10 in A6 (listed in the notes).
+- **From review R3:** *saṃgāma* `קרב`, *saṃgāma-sīsa* `ראש הקרב` (*jujjhai* `נלחם`); *viovāya* `התמוטטות`; *tiuṭṭai* `ניתק`; *abhiseya* `זילוף`; *namai* `השתחווה`; *jantu* `הנולדים`; *lukkha* beside *niddha* `יבש`, else `גס`; *saṃkhāe* + a verb of going `מתוך מחשבה`, else `אחרי שחישב`; *asamañjasa* `שאין בו סדר`; *aṇuvayai* `אמר אחרי`; *esaṇāe* `מתוך בקשה` (`בבקשה` is "please"); *mā hou* `אַל יהיה`; *tiikkhai* `היה סבלן` (`סבל` is heard "suffered").
+- **Cruxes marked:** 21 lines in A5, 14 in A6.

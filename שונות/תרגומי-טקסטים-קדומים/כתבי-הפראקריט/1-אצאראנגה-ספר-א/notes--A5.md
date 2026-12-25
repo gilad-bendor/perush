@@ -1,5 +1,7 @@
 # Notes – lecture A5 (part 4)
 
+> Changed by the third review since: see `review--R3.md`. The strings below are the draft's.
+
 ### Key findings
 - 5.5.4c–g: "you are indeed he whom you think: he is to be killed", with the five verbs of 4.1–4.2. The words *tumaṃ si … taṃ* are those of Chāndogya 6.8.7 (*tat tvam asi*): there of the ground of all, here of the one about to be killed.
 - 5.6.3–5.6.4: what is not reached by sound, thought or word: twenty-two negated qualities; each has a neighbour on disk: Taittirīya 2.4.1 (the words turn back), Kaṭha 2.9 (*tarka*, *mati*), 3.15 (no sound, touch, form), BAU 3.8.8 (not long, not short), Śvetāśvatara 5.10 (not woman, not man), Dhp 179 (*apada*).

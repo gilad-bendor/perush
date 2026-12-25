@@ -1,5 +1,7 @@
 # Notes – lecture A6 (part 4)
 
+> Changed by the third review since: see `review--R3.md`. The strings below are the draft's.
+
 ### Key findings
 - 6.1.5–6.1.6: "do not give us up!", the parents cry; the one who has set out "does not go there for shelter". The words "led by their own will, sunk" (1.7.6d) are now said of the parents.
 - 6.1.I–III: sixteen diseases, counted in the text. 6.1.4b "beings vex beings: see great fear in the world" (quoted again in 6.2.3i).
