@@ -26855,6 +26855,149 @@
    }
   },
   {
+   "id": "Burchardt-1909--Altkanaanaeische-Fremdworte/burchardt-1909.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/diealtkanaanis0102burcuoft/diealtkanaanis0102burcuoft.pdf",
+   "note": "PD; the dictionary of Canaanite loanwords in Egyptian (Round 13 run 5)",
+   "files": {
+    "Burchardt-1909--Altkanaanaeische-Fremdworte/burchardt-1909.pdf": [
+     15745234,
+     "584ac2a06667aac416adee2935de2831a20d615163020bad869f30ef4ba000e2"
+    ]
+   }
+  },
+  {
+   "id": "DPD/dpd_headwords_part_001.tsv",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://raw.githubusercontent.com/digitalpalidictionary/dpd-db/main/db/backup_tsv/dpd_headwords_part_001.tsv",
+   "note": "Digital Pali Dictionary, headwords (as above)",
+   "files": {
+    "DPD/dpd_headwords_part_001.tsv": [
+     38762053,
+     "910fdffa43296083b9048924fa1716483c8d4df6fc2d85cdeb493e503e45e181"
+    ]
+   }
+  },
+  {
+   "id": "DPD/dpd_headwords_part_002.tsv",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://raw.githubusercontent.com/digitalpalidictionary/dpd-db/main/db/backup_tsv/dpd_headwords_part_002.tsv",
+   "note": "Digital Pali Dictionary, headwords (as above)",
+   "files": {
+    "DPD/dpd_headwords_part_002.tsv": [
+     39490375,
+     "60f916f8b3e55110183b439431f816dc1bd8b4fbe8ecf989f7108a3daec05542"
+    ]
+   }
+  },
+  {
+   "id": "DPD/dpd_headwords_part_003.tsv",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://raw.githubusercontent.com/digitalpalidictionary/dpd-db/main/db/backup_tsv/dpd_headwords_part_003.tsv",
+   "note": "Digital Pali Dictionary, headwords (as above)",
+   "files": {
+    "DPD/dpd_headwords_part_003.tsv": [
+     38378456,
+     "5022807038076a87abbeef69af66a8f25a03542c96711d34b5a0a652c1bea990"
+    ]
+   }
+  },
+  {
+   "id": "DPD/pli2en_dpd.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://raw.githubusercontent.com/suttacentral/sc-data/main/dictionaries/simple/en/pli2en_dpd.json",
+   "note": "Digital Pali Dictionary, inflected forms (CC BY-NC-SA; needed only for pali_tools.py convert)",
+   "files": {
+    "DPD/pli2en_dpd.json": [
+     28955381,
+     "874f298abfd9ced50f89e75a74f5d1b3cb3f126e0a5759ff6e2ad7d58d9885e3"
+    ]
+   }
+  },
+  {
+   "id": "GRETIL/dhamma1u.htm",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/dhamma1u.htm",
+   "note": "the Dhammapada, Sri Lankan edition (reference only)",
+   "files": {
+    "GRETIL/dhamma1u.htm": [
+     94407,
+     "b526f15856b749e7ad5aa293c1b5a576d0187b72ca0851c331abd15d19c120e7"
+    ]
+   }
+  },
+  {
+   "id": "PTS-Pali-Dictionary/pli2en_pts.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://raw.githubusercontent.com/suttacentral/sc-data/main/dictionaries/complex/en/pli2en_pts.json",
+   "note": "the PTS Pali-English Dictionary",
+   "files": {
+    "PTS-Pali-Dictionary/pli2en_pts.json": [
+     16814112,
+     "d668e695464977952d5135a530b4a6a7d7ad21c900252c4eb7ea9fcf3dacbc45"
+    ]
+   }
+  },
+  {
+   "id": "SuttaCentral/other-dharmapadas/gandhari.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I -B הבודהיזם-הקדום/pali_tools.py sisters (Round 13 run 3; both files)",
+   "files": {
+    "SuttaCentral/other-dharmapadas/gandhari.tsv": [
+     36670,
+     "13db478173ee3b1304fab32ad51d14293976587502f57235a3dc8d4bf4476308"
+    ]
+   }
+  },
+  {
+   "id": "SuttaCentral/other-dharmapadas/patna.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "as gandhari.tsv",
+   "files": {
+    "SuttaCentral/other-dharmapadas/patna.tsv": [
+     55828,
+     "77e3bccade9830ffeb4ab3b97755c0e252bea9d5c5429c84207d76d47fa874a3"
+    ]
+   }
+  },
+  {
+   "id": "SuttaCentral/parallels.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://raw.githubusercontent.com/suttacentral/sc-data/main/relationship/parallels.json",
+   "note": "which verse stands in which collection",
+   "files": {
+    "SuttaCentral/parallels.json": [
+     1511037,
+     "915b37da20bd9c80473d8b6aad2376c2c32ea77215cb2c31fe9b4857f04a20e0"
+    ]
+   }
+  },
+  {
+   "id": "VRI--Dhammapada-commentary/s0502a.att.xml",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://raw.githubusercontent.com/vipassanatech/tipitaka-xml/main/romn/s0502a.att.xml",
+   "note": "the Dhammapada commentary, Pali (UTF-16)",
+   "files": {
+    "VRI--Dhammapada-commentary/s0502a.att.xml": [
+     3733500,
+     "c8117298419c4e5d165eef7ed3c85ebeba38e0d1462ebe68f235b7ca3908a7a4"
+    ]
+   }
+  },
+  {
    "id": "Gelb-1957--Glossary-of-Old-Akkadian--MAD-3/mad3.pdf",
    "kind": "url",
    "tier": "work",

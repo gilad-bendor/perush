@@ -335,3 +335,7 @@ project's `project.md` and in `renderings.md` §16.7.
 ## 15. The love songs, the harpers' songs, papyrus Chester Beatty IV, the Aten hymns (Round 12 run 4, 2026-12-23)
 Keys LO1–LO3, HR1, HR2, CB1, CB2, AT1, AT2: **`renderings.md` §17**, and the run's own brief, `../reports/round-12/run-4--translator-brief.md` (it replaces §1 and §7 above for these keys: the TLA's German stands in a separate file,
 opened only after the section is on disk; its §5 says what to look for in each text).
+
+## 16. Horus and Seth, the Late Egyptian tales, Wenamun, Kadesh, the letter of Hori (Round 13 run 5, 2026-12-23/25)
+Keys HS1, HS2, DP, TF, JP, WN1, WN2, KD1, KD2, KB, HO1, HO2: **`renderings.md` §18** (§18.5: every word the run fixed, with lemma ids), and the run's own briefs in `../reports/round-13/`: `run-5--translator-brief.md` (§5 what to look for in each text, §7 the slips of all three reviews), `run-5--reviewer-brief.md`,
+`run-5--last-reader-brief.md` (the reader of the Hebrew alone). For Canaanite loanwords: `../sources/Burchardt-1909--Altkanaanaeische-Fremdworte/README.md` says how to find a page.
