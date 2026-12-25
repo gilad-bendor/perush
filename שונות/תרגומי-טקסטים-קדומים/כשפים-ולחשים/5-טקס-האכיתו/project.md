@@ -21,6 +21,7 @@ Editions named by SEAL: Hehn 1906, Thureau-Dangin 1921, Linssen 2004, Debourse 2
 ## Progress
 - 2026-12-25: base, renderings §13, brief, skeleton (coordinator).
 - 2026-12-25: AK drafted whole (340 of 340), compared section by section with SEAL's English and Thureau-Dangin's French, three readings; head and introduction written.
+- 2026-12-25: independent review 2 (`review-AK.md`).
 
 ## Decisions
 
@@ -32,22 +33,22 @@ Editions named by SEAL: Hehn 1906, Thureau-Dangin 1921, Linssen 2004, Debourse 2
 - **Who does what on day 5.** 338–345: the *šešgallu* calls, the *mašmaššu* scours, sprinkles, carries the censer, and does not enter the two cellas; 346–359 the *mašmaššu* in Ezida, and with the carcass to the river; 353 the slaughterer cuts off the head; 360–363 both stay out. 385–406 the *šešgallu*; 407–413 the craftsmen; 413–414 plural, no subject written. 415–421: "when he arrives" the king; all the verbs after it the *šešgallu*, who takes the insignia in, comes out, strikes, places the king behind him, brings him in, pulls the ears, makes him kneel; 422 the king speaks. 447 "when he has said" the *šešgallu*; 452 "his downfall" the king's.
 - 374 *bīt ullalū* is read as the first line of the cry, its subjects the gods of 375–377 (as Thureau-Dangin; SEAL: an instruction).
 - 437 *ú-šar-bi* (a preterite form) in the future, after 438. 434–446: the speaker is not named on the tablet.
-- Followed the modern translations where we could not decide: 26 (a plural, as SEAL), 316 and 333 (Sumerian as questions), 396, 447 (*kabat appi*).
+- Followed the modern translations where we could not decide: 301–319 (*ḫuĝ* as an imperative), 316 and 333 (Sumerian as questions), 396, 447 (*kabat appi*). 26 is read as the tablet has it, without the edition's ⟨*ku*⟩: a third epithet of the god (review).
 - Left open: *karri* (214), the place KI.IGI.ŠÚ.ÉRIN.DÙ (407, 409), *ḫalālu* D (343), *nagbe* (458), *ki šuššān* (453), most Sumerian lines.
 
 ## Proposals
 
 ### Part 1 (AK)
 **Fixed strings (byte for byte):**
-- The opening of a day: `בניסן, ביום ה<n>, <N> בֵּרוּ של לילה,`; `הששגלו יקום, ובמי הנהר יטבול`; `לפני בֵּל ייכנס, ואת מסך הפשתן אשר לפני בֵּל (ובלתיה) … ירים`; `אל X את התפילה הזאת יאמר:`.
+- The opening of a day: `בניסן, ביום ה<n>, <N> בֵּרוּ של לילה,`; `הששגלו יקום, ובמי הנהר יטבול`; `לפני בֵּל ייכנס, ואת מסך הפשתן לפני בֵּל (ובלתיה) … ירים`; `אל X את התפילה הזאת יאמר:`.
 - The end of a prayer and the doors: `אחרי אשר אמר את האמירה (הזאת),`; `את הדלתות יפתח; באי־הבתים (כולם)`; `ייכנסו` (38 only: `יקומו`); `ואת פולחניהם כפי הקבע יעשו;`; `המקוננים והזמרים – כנ״ל.`
 - `<n> שורות, נצורות אסגיל:`; `היָרֵא את X`; `כאשר <N> בֵּרוּ גבה היום`; `ל<craftsman> יקרא`; `… עליו ישים`; `הששגלו של אאומושה`; `בני האומנים כולם`.
 - The prayers: `קְנֵה רחמים`; `האוחז(ת) ביד המוטל`; `האומר את חסדיך`; `אנשי־החסות`; `אדון הארצות`; `היושב(ת) באאואול`; `המאירה שבכוכבים` (as the treaty of Esarhaddon).
 - The litanies: `X, … – {שומרית: אדוני, אדוני, נוּחַ!}` (15 copies), `X, … – {שומרית: "גבירתי" שמה}` (9 copies).
-**Lemma → Hebrew:** *ramāku* `טבל`; *dekû* (a curtain) `הרים`; *nekelmû* `הזעפת פנים`; *zâzu* D `חילק`; *ûrtu* `צַו`; *saḫāru* D (the face) `הסב`; *alla* `זולת`; *aššu* `בשל`; *arratu*, *arāru* `מארה`, `ארר`; *šasû* (a craftsman) `קרא ל־`; *makkūru* `רכוש`; *imittu* (a cut) `הימין`; *iḫzu* `משבצת`; *eru* `כפה`; *tūru* `רמץ`; *ṣâtu* `ימים רחוקים?`; *qatû* `הסתיים`; *wabālu* Š `שיגר`; *erēšu* D, *mēreštu* `חרש`, `חריש`; *namru* `בהיר`; *šarû* Š, *lapānu* D `העשיר`, `רושש`; *pušqu* `מצוקה`, *dannatu* `צרה`; *papāḫu* `חדר פנימי`; *kisalmāḫu* `החצר הגדולה`; *ḫâbu*, *ḫūbu* `מירק`, `מירוק`; *batāqu* (a head) `התיז`; *arāmu* `עטף`; *ikkillu* `זעקה`; *uṣṣuru* `צייר`; *šumû* `צלי`; *kamāsu* Š `הכריע`; *qalālu* (noun) `קלון`; *salāmu* stative `משלים`; *ezēzu* `זועם`; *labānu appa* `ליטף אף`; Sum. bára `דוכן`, za-pa-áĝ `שאון`, alim `תאו`, a-ra-zu `תחנון`.
-**Splits by sense:** *kippatu* `חוג` (sky) / `חישוק` (the king's hoop, 302, 415, 448); *būrtu* `באר` (of the rivers) / `בור` (dug in the court); *paṭāru* "clear away" `פינה`, *piṭir paššūri* `פינוי השולחן`; *ginâ* `תמיד` (adverb) / `קבע`; *šarāku* `העניק` / `מנחיל` (304, the line of Enūma eliš VII 1); *zāmânû* `צורר` (accepted).
+**Lemma → Hebrew:** *ramāku* `טבל`; *dekû* (a curtain) `הרים`; *nekelmû* `הזעפת פנים`; *zâzu* D `חילק`; *ûrtu* `צַו`; *saḫāru* D (the face) `הסב`; *alla* `זולת`; *aššu* `בשל`; *arratu*, *arāru* `מארה`, `ארר`; *šasû* (a craftsman) `קרא ל־`; *makkūru* `רכוש`; *imittu* (a cut) `הימין`; *iḫzu* `משבצת`; *eru* (of a palm) `ענף` (`כפה` was heard as a skullcap or a dome); *tūru* `רמץ`; *ṣâtu* `ימים רחוקים?`; *qatû* `הסתיים`; *wabālu* Š `שיגר`; *erēšu* D, *mēreštu* `חרש`, `חריש`; *namru* `זוהר`; *šarû* Š, *lapānu* D `העשיר`, `רושש`; *pušqu* `מצוקה`, *dannatu* `צרה`; *papāḫu* `חדר פנימי`; *kisalmāḫu* `החצר הגדולה`; *ḫâbu*, *ḫūbu* `מירק`, `מירוק`; *batāqu* (a head) `התיז`; *arāmu* `עטף`; *ikkillu* `זעקה`; *uṣṣuru* `צִיֵּר` (past, 379); *šumû* `צלי`; *kamāsu* Š `הכריע`; *qalālu* (noun) `קלון`; *salāmu* stative `מפויס` (`משלים` was heard as "completes"; *pašāru* N is `התפייס`, 246); *alāku* of tears `זלג` (as Gilgameš; "הלכו" was heard as "are gone"); *sapāḫu* `פיזר` (as BM; `הפיץ` is Genesis 11's word, and the line is about Babylon); *ezēzu* `זועם`; *labānu appa* `ליטף אף`; Sum. bára `דוכן`, za-pa-áĝ `שאון`, alim `תאו`, a-ra-zu `תחנון`.
+**Splits by sense:** *kippatu* `חוג` (sky) / `חישוק` (the king's hoop, 302, 415, 448); *būrtu* `באר` (of the rivers) / `בור` (dug in the court); *paṭāru* "clear away" `פינה`, *piṭir paššūri* `שארית השולחן` (what is cleared away; `פינוי` was heard as "evacuation"); *appu* `אף` (468) / `פנים` (447, *kabat appi* `כובד פניו`); *ginâ* `תמיד` (adverb) / `קבע`; *šarāku* `העניק` / `מנחיל` (304, the line of Enūma eliš VII 1); *zāmânû* `צורר` (accepted).
 **Names:** the planets as in the treaty (`שִׁחְטוּ`, `כַּיָּמָנוּ`, `צַלְבָּטָנוּ`, `דִּלְבַּת`); `העריץ` (*dāpinu*), `החץ`, `הקשת`, `העז`, `העגלה`, `חזה העקרב`; `דִּימֶּרַנְקִיאָה`, `מוּבּוּכֶּשְׁדָּה`, `שׁוּפָּה`, `נֶנֶגַר`, `נַמַּשּׁוּ`, `חֶגַלָה`, `בַּלְטֶשָׁה`, `אֵרוּ`, `אִיקוּ`, `אֲסַרֵּה`, `גִּיבִּיל`; `מַדָּאנוּ`, `אֵחוּרְסַגְתִּילָה`, `אֵסִיסְכּוּר`, `אִידַּחֵדוּ`, `כּוּנַּת־אֲמַסּוּ`.
-**Gate bugs (the plain word stands in the line; the licence needed):** 249 `נהרה` ← *namirtu*; 323, 377 `תחנון` ← Sum. `a-ra-(zu)`; 424 `להפיץ` ← *sapāḫ*. `notes` flags `מרים` "lifts" as Numbers 5's word.
+**Gate bugs (the plain word stands in the line; the licence needed):** 249 `נהרה` ← *namirtu*; 323, 377 `תחנון` ← Sum. `a-ra-(zu)`. `notes` flags `מרים` "lifts" as Numbers 5's word.
 **Slips of the edition:** lemmas *nāru* "musician" for the river (2, 358, 408), *šumûm* "roast meat" for *šumātu*, *šumu* (33, 262), *samnum* "eighth" for *šamnu* (350, 457), *salāmu* for *šalāmu* (339, 346), *pānum* "basket"; the English of 327 "earth" for the tablet's heavens.
 
 ## Key findings
