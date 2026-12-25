@@ -135,7 +135,7 @@ def measure(ms):
     return (f"⟨{r}⟩" if omitted else r) + doubt
 
 
-VESSEL = {"hnw": "הין", "hn": "הין", "hj~nw": "הין", "ꜥrq": "מידת־עָרֶק"}
+VESSEL = {"hnw": "הין", "hn": "הין", "hj~nw": "הין", "ꜥrq": "מידת־עֶרֶק"}
 
 
 def drug_list(words):
@@ -155,7 +155,7 @@ def drug_list(words):
             h = f"⟨{h}⟩"
         elif len(core) == 2 and re.match(r"^⟨[^⟩]*⟩\??$", core[1]) and " " in h:
             h = re.sub(r" (\S+)$", r" ⟨\1⟩", h)
-        if any(w["surf"].endswith("?") for w in ws) and not h.endswith("?"):
+        if any(w["surf"].endswith("?") and norm(w["surf"]) != "ꜣpd" for w in ws) and not h.endswith("?"):   # ꜣpd: 41 copies, one sign
             h += "?"
         n = measure(ms)
         if p in VESSEL and items and not items[-1][1]:
