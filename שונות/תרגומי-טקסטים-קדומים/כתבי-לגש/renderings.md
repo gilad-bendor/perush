@@ -236,11 +236,13 @@ Machine-read (`lagash_tools.py`; a regex on the source line, a regex on the bare
 | *nam-tag / nam-dag*; *gu₂-na … il₂* | `עוון`; `על צווארהּ תישא` | gated |
 | *maškim*; *nu-banda₃*; *ugula*; *šagina*; *saĝĝa*; *aĝrig*; *sukkal-maḫ*; *niĝir*; *ensi*; *gudu₄*; *enkud*; *ka-guru₇* | `נציב`; `ממונה`; `מפקח`; `מצביא`; `מנהל־המקדש` (pl. `מנהלי־המקדשים`, CA 51); `סוכן`; `הווזיר הנשגב`; `כרוז`; `השואל`; `כוהן־הַגּוּדוּג`; `הַגּוֹבֶה`; `פקיד הכרי` | |
 | *gala*; *ama-er₂-(ke₄)*; *um-ma* | `המקונן`; `אם־הדמעות`; `הזקנה` | the proverbs' `מקונן` (an office on a pay-list), not the laments' transliteration `גָּלָה`: a split by sense, recorded |
-| *ama-ar-gi₄*; *ur₅*; *e₂-eš₂*; *šub-lugal (RU-lugal)*; *lu₂-gu-la*; *igi-nu-du₈* | `דרור` [cognate through Akk. *andurāru*: gated]; `חוב`; `בית־האסורים`; `כפוף־המלך`; `הגדול`; `העיוור` (a class of workers) | |
+| *ama-ar-gi₄*; *ur₅*; *e₂-eš₂*; *šub-lugal (RU-lugal)*; *lu₂ gu-la*; *igi-nu-du₈* | `דרור` [cognate through Akk. *andurāru*: gated]; `חוב`; `בית־האסורים`; `כפוף־המלך`; `האיש הגדול`; `העיוור` (a class of workers) | |
 | *inim-bi ka … keš₂* | `את הדבר ההוא בפה קשר עם` | the famous "covenant": `ברית` never (gated); the apparatus names it |
 | *niĝ₂-mussa*; *sa₂-dug₄*; *saĝ-e-eš rig₇* | `שי־הכלולות`; `המנחה הקבועה`; `העניק במתנה` | |
 | *kas / kaš*; *ninda*; *sila₃*; *ban₂*; *barig*; *gur*; *gu₂*; *giĝ₄*; *dug* | `שכר`; `לחם`; `קב`; `סאה`; `פַּרְסִיכְתּוּ`; `כור`; `כיכר`; `שקל`; `כד` | the law corpus. A numeral is written as a word up to ten, else as Hebrew writes it best |
 | *niĝ₂-erim₂*; *si sa₂*; *zid*; *lul* | `רֶשַׁע`; `ישר` (a person), `ערך` (gifts, oxen); `נאמן` / `אמת`; `שקר` | *niĝ₂-erim₂* `רֶשַׁע` as the Cylinders (B xviii 3–5), UN and LI: decided at the first copy (B.243), one word in all seven texts |
+| *dab₅*; *šub* (with *-ta-*, or of an offence); *de₆ / tum₃* of a fee; *kar* | `אחז ב־`; `סילק`; `נטל`; `גזל` | the abuse and its undoing in U1: tables in `3-לגש-הקדומה/project.md` |
+| *gub-ba* "set"; *uruḫ*; *lu₂-umum-ma*; *nin-dingir*; *mud₃*; *e₂-mi₂*; *addir*; *lu₂ kin-ti*; *zu₂ gub* | `קצוב`; `כוהן־הָאוּרוּח`; `איש־*הָאוּמוּם*`; `כוהנת־הנִינְדִּינְגִּר`; `חבית`; `בית־הנשים`; `משכורת`; `בעלי־המלאכה`; `נשיכה` | *gala-maḫ* `המקונן הנשגב` (Curse of Agade `גָּלָה־מַח`) and *addir* (elsewhere the ferry): splits for the lead |
 | *zi-re*; *tak₄*; *kur₂*; *šu bala*; *la₂ / lal*; *laḫ₄*; *us₂* (of herdsmen) | `שבר`; `עזב`; `שינה`; `הפך`; `המעיט`; `הוביל`; `אחריהם הוליך` | statue B's curses; *gul* stays `הרס`; *bur₁₂* `עקר` |
 | *lu₂ ur₅-ra*; *ur₅ … duḫ*; *ki nam-erim₂*; *lu₂ zig₃-ga*; *biluda*; *ki-a-naĝ* | `איש־החוב`; `חוב … התיר`; `מקום השבועה`; `מגויס`; `סדרי־הפולחן`; `מקום־השתייה` | |
 | *zid₂-dub-dub*; *niĝ₂-ar₃-ra*; *na lu-a* | `קמח־ערימות`; `גריסים`; `אבנים רבות` | *{na₄}na lu-a* (B.191) explains the Cylinders' *ma₂ na-lu-a* (A.xvi.7) |
