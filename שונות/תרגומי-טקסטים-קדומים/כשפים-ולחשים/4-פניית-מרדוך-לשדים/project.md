@@ -11,6 +11,7 @@ Manuscripts: Nineveh, Neo-Assyrian; Babylonia, Nippur and Sippar, Neo-Babylonian
 ## Progress
 - 2026-12-25: base, renderings §13, brief, skeleton (coordinator).
 - 2026-12-25: MA drafted whole (245 of 245), compared with eBL's English after our own Hebrew, three readings; head and introduction written.
+- 2026-12-25: review 3 (`review-MA.md`): 25 `>` lines changed.
 
 ## Decisions
 
@@ -18,7 +19,7 @@ Manuscripts: Nineveh, Neo-Assyrian; Babylonia, Nippur and Sippar, Neo-Babylonian
 - The base is eBL's normalized text as it stands. The modern file was opened only after our Hebrew was on disk (MA.1–107, then MA.108–128').
 - *lū ša* + 2nd plural (90 lines): `או אתם אשר …`, not BM's `בין אשר …`, because `בין אתם` reads "between you". MA.7 (*lū X lū Y*) keeps `בין X, בין Y`.
 - Gtn, Ntn and Dtn are shown by doubling (`מתהלכים ומתהלכים`); G, D, Dt, Š are not doubled. The Akkadian plays on the difference (41' *tattakkipā*, 42' *tugdaššarā*).
-- 105'–109', 118', 121' *utammīkunūši DN*: first person, the god as the accusative "by" (renderings §12.5 R3; 118' and 121' have no subject). eBL has "Asalluḫi has exorcised you".
+- 105'–109' *utammīkunūši Asalluḫi (nīš DN)*: third person, Asalluḫi is the subject, as in *lissuḫkunūši Asalluḫi* just before; the oath is *nīš DN* (changed by review 3; so eBL). 118' and 121' have no subject and an accusative: first person, "by" (renderings §12.5 R3).
 - 120' *lā tallakāni* has the ventive: `לא תבואו`.
 - Followed eBL where we could not decide: 9 (*ukkiš* as "make off"), 29–30 (Sirsir, Laguda as subjects), 31 (*atû* "discoverer"), 95 (*šummu* "omens"), 79' (*raḫāṣu* "bathe"), 126' (*ḫultuppû* as "by").
 - Left open: 18', 73' *šeʾēru*, 65 *ḫalḫallu*, 71' *šuršarāta*. Marked unsure: 67, 85, 95, 11', 40', 58', 61', 126'. 128' has no English in eBL; the reading of its verbs is ours.
@@ -27,26 +28,26 @@ Manuscripts: Nineveh, Neo-Assyrian; Babylonia, Nippur and Sippar, Neo-Babylonian
 ## Proposals
 
 ### Part 1 (MA)
-**Fixed strings (byte for byte, copies counted against the Akkadian):** `אני אסלוחי, …` (98); `או אתם אשר …` (90); `או אתם אשר לפני החולה …` (31), `… אצל ראש החולה …` (3); `… אין לכם,` (6); `יִנְסַח אתכם אסלוחי, …` (5); `השבעתי אתכם ב…` (7, five of them `באסלוחי`); `ייתן אתכם …` (3); `או X רעים אתם,` (2); `הלשון הרעה הצידה תעמוד` (as BM11.12).
+**Fixed strings (byte for byte, copies counted against the Akkadian):** `אני אסלוחי, …` (98); `או אתם אשר …` (90); `או אתם אשר לפני החולה …` (31), `… אצל ראש החולה …` (3); `… אין לכם,` (6); `יִנְסַח אתכם אסלוחי, …` (5); `השביע אתכם אסלוחי, …` (5); `השבעתי אתכם ב…` (2); `ייתן אתכם …` (3); `או X רעים אתם,` (2); `הלשון הרעה הצידה תעמוד` (as BM11.12).
 
 **Lemma → Hebrew.** The god: *āšipu* `אַשַּׁף`, *nagbu* `מעמקים`, *ūmu* `סערה`, *ušumgallu* `דרקון־הענק`, *ḫasīsu* `תבונה`, *šūturu* `יָתֵר`, *kikiṭṭû* `טקס`, *lēʾû* `רב־יכולת`, *namrīru* `נגהות`, *ḫurbāšu* `צמרמורת`, *malku* `נסיך`, *dapīnu* `עריץ`, *atmanu* `דביר`, *ḫatānu* `סוכך`, *epēru* `הזין`, *sattukku* `מנות־התמיד`, *šarūru* `קרני־אור`, *birbirrū* `שביבים`, *ašāru* `סקר`, *ḫiāṭu* `חקר`, *barû* `בחן`, *kippatu* `חוג`, *ṣerretu* `רסן`, *isqu* `חלק`, *gišḫurru*, *uṣurtu* `צורה`, *karṣu* `קְרָצִים`, *uršānu* `לוחם`, *šupêlu* `המיר`, *simmu marṣu* `פצע קשה`; *aplu rēštû* `היורש הבכור`, *aplu ašarēdu* `היורש הראשון`.
-The demons: *nabalkutu* `דילג`, *šaḫāṭu* Gtn `זינק`, *ekēku* `התגרד`, *nabāṭu* `הבהיק`, *ḫiāru* `בחר`, *šalālu* "slither" `זחל`, *ganāṣu* `עיקם (אף)`, *ḫanāṣu* `חשף (שיניים)`, *gaṣāṣu* `חרק`, *naḫāru* `נחר`, *nabāḫu* `נבח`, *napalsuḫu* `השתטח`, *ṣâdu* `שוטט`, *ḫesû* `הסתתר`, *ḫalāpu* `חמק`; *asurrû* `ביב`, *tubkinnu* `ערמת הזבל`, *kibsu* `שביל`, *naʾīlu* `נחל`, *kizzu* `צפיר`, *bašmu* `פתן`, *ṣurārû* `לטאה`, *amirānu* `מי־עמידה`.
+The demons: *nabalkutu* `דילג`, *šaḫāṭu* Gtn `זינק`, *ekēku* `גירד`, *nabāṭu* `הבהיק`, *ḫiāru* `בחר`, *šalālu* "slither" `זחל`, *ganāṣu* `עיקם (אף)`, *ḫanāṣu* `חשף (שיניים)`, *gaṣāṣu* `חרק`, *naḫāru* `נחר`, *nabāḫu* `נבח`, *napalsuḫu* `השתטח`, *ṣâdu* `שוטט`, *ḫesû* `הסתתר`, *šamāmu* `*קפא*`, *ḫalāpu* `חמק`; *asurrû* `ביב`, *tubkinnu* `ערמת הזבל`, *kibsu* `שביל`, *naʾīlu* `נחל`, *kizzu* `צפיר`, *bašmu* `פתן`, *ṣurārû* `לטאה`, *amirānu* `מי־עמידה`.
 The dead: *pāqidu* `פוקד`, *nāq mê* `מנסך מים`, *dâku* `הרג`, *nêru* `קטל`, *ṭabāḫu* `טבח`, *maḫāṣu* `מחץ`, *diāšu* `דש`, *patāḫu* `דקר`, *tarkullu* `עמוד־קשירה`, *gašīšu* `כלונס`, *šagaštu* `רצח`; *kimtu, nišūtu, salātu* `משפחה, קרובים, שְׁאֵר`.
 
 **Names:** `אֲסַלּוּחִי`, `לוּגַלְאוּרָה`, `שׁוּלְפַּאֵאָה`, `סִירְסִיר`, `לָגוּדָה`, `אֵאוּנִיר`, `אַנְדוּרוּנָה`, `לַלְגַר`, `אֶשֶּׁבּוּ`, `אַנְתַּשׁוּבּוּ`, `אוּבַּנוּאִילָה`, `חֶנְדּוּרְסַגָּה`, `שָׁרוּר`, `שַׁרְגַּז`, `מֶסְלַמְתַּאֵאָה`, `אַלָּתוּ`, `דוּרִי`, `דָרִי`, `אֶנְגַּרָה`, `נִינְגַּרָה`, `אַלַלָה`, `בֵּלִילִי`, `חוּלְתוּפּוּ`; the animals `נִירָחוּ`, `כוּזָזוּ`.
 
-**Splits:** *ḫiāṭu* and *ḫayyāṭu* `חקר`, `חוקר` for the god (27, 86) and for the demon (5', 7', 23') alike, as in the Akkadian; *parāsu* `גזר` (a decision, a road) / D `מגוזרים` (78'); *kullu* `החזיק`, *ṣabātu*, *aḫāzu* `אחז`; *itpēšu* `בקיא` beside *eršu* `נבון` (the hymns have *itpēšu* `נבון`); *nišū rapšātu* `האנשים הפרושים לרוחב` (hymns), *erṣetu rapaštu* `הארץ הרחבה`.
+**Splits:** *ḫiāṭu* `חקר` of the god (27, 86), *ḫayyāṭu* / *ḫāʾiṭu* the demon `מְרַגֵּל` (5', 7', 23', 24'; so Maqlû's *ḫayyāṭītu* `מְרַגֶּלֶת`; `חוקר` sounded like a detective); *parāsu* `גזר` (a decision, a road) / D `מגוזרים` (78'); *kullu* `החזיק`, *ṣabātu*, *aḫāzu* `אחז`; *itpēšu* `בקיא` beside *eršu* `נבון` (the hymns have *itpēšu* `נבון`); *nišū rapšātu* `האנשים הפרושים לרוחב` (hymns), *erṣetu rapaštu* `הארץ הרחבה`.
 
-**Gate bugs** (the plain word stands in the line): `מבול` needs the licence `abūb` (43, *abūbiš*); `מברך` needs `kārib` (50); `קסם` needs `en₂` with the subscript digit (128'); the formula *utammīka* accepts only the suffix (`השבעתיכם`), and should accept `השבעתי אתכם`, the string of §13.3 and BM13 (105'–109', 118', 121').
+**Gate bugs** (the plain word stands in the line): `מבול` needs the licence `abūb` (43, *abūbiš*); `מברך` needs `kārib` (50); `קסם` needs `en₂` with the subscript digit (128'); the formula *utammīka* accepts only the first person, and should accept `השביע אתכם אסלוחי` where the god is the subject (105'–109').
 
 **Slips of the edition:** 31 lemma *atû* "doorkeeper" against the English "discoverer"; 66 lemma *sattukku* against the English "wedges" (*sattakku*, the Babylonian tablets); 15' lemma *nakāmu* for a form of *katāmu*; 79' lemma *raḫāṣu* "flood" against the English "bathe"; 61' the English "like a naked man" rests on another reading than the text of the line; 45' see Decisions.
 
 ## Key findings
 
 ### Part 1 (MA)
-- The litany asks "who are you?" by exhausting the answers: a name, a likeness, a place, an hour, a way of dying. One verb, held back for ninety lines, falls on all of them (100').
+- The litany asks "who are you?" by exhausting the answers: a name, a likeness, a place, an hour, a way of dying. After the broken 118 ("scatter") no verb of expulsion comes until 100', and then it falls on all of them.
 - The demon mostly *repeats*: nearly every verb is iterative. It does what people do (sits, walks, eats with the sick man), only without end.
-- Before the sick man it makes faces: nose, teeth, tongue, mouth (34'–40').
+- Before the sick man it makes faces: nose, teeth, tongue, mouth (34'–35', 37'–39').
 - Some demons are the dead who have nobody: no one to look after them (85'), no kin, and at the end of the list the reason kin matter: "no heir who pours water" (94'–98'). The violent deaths stand between (86'–93').
 - The expulsion is an administration: vizier, seven doorkeepers, chief doorkeeper, chair-bearer, and the *gallû* demons themselves as jailers (110'–119'; the same *gallû* are driven off in 15).
 - The god is storm, flood and dragon as well as healer; two of his verbs are the demons' own: he butts (93, 41') and frightens (43, 30').

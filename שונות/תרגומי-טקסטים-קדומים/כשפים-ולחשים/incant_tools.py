@@ -190,7 +190,7 @@ kt.TRAPS.update({                        # Round 14 run 5: renderings.md §13.1,
 # ---- formulas (renderings.md §12.3): (key, regex on the folded base line, regex on the bare Hebrew, what)
 FORMULAS = [
     ('own', r'\b(ul|ula|la|ulnu) i+[aā]?at+[iu]', r'אינו שלי', '*šiptum ul yattum* `הקסם אינו שלי:`'),
-    ('conj', r'\but+am+ik', r'השבעתי(ך|כם|כן|ו| אתכם)', '*utammīka* `השבעתיך`'),
+    ('conj', r'\but+am+ik', r'השבעתי(ך|כם|כן|ו| אתכם)|השביע אתכם', '*utammīka* `השבעתיך`'),
     ('sworn', r'\btamuati', r'מושבעת את', '*tamuʾāti* `מושבעת את`'),
     ('whom', r'\bman+am?e? ?:? ?l[ua] ?[uš]?š?pur', r'את מי אשלח', '*mannam lušpur* `את מי אשלח`'),
     ('seven', r'\b(sebe|sibi|sebet|sibit|siba|seba)t?+ (u )?(sebe|sibi|sebet|sibit|siba|seba)|7 (u )?7', r'שבע ושבע', '*sebe u sebe* `שבע ושבע`'),
@@ -484,7 +484,7 @@ def build(d=None):
             for ln in open(p, encoding='utf-8'):
                 ln = ln.rstrip('\n')
                 if ln.startswith('## '):
-                    out.append('\n' + ln + '\n')          # with the text's code: the intros refer to it
+                    out.append('\n' + re.sub(r'^## (MA|AK): ', '## ', ln) + '\n')          # with the text's code: the intros refer to it
                 elif ln.startswith('<!-- תת־כותרת: '):
                     out.append('*' + ln[len('<!-- תת־כותרת: '):-4].strip() + '*\n')
                 elif re.match(r'^### (\S+)\s*$', ln) and ln[4:].strip() in ent:

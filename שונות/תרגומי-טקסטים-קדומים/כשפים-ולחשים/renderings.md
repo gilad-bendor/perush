@@ -675,7 +675,7 @@ Fixed by the coordinator **before the first line**. *(draft)* = "look for", neve
 | *anāku Asalluḫi* + a title / + *ša* … (MA 10–107) | `אני אסלוחי, …` / `אני אסלוחי, אשר …`; the line ends with a comma but at the end of a sense |
 | *lū ša kīma X tattana…ā* (MA 8'–63') | `או אתם אשר כ־X …ים ו…ים,`: the Gtn shown by doubling (§12.5), the plural "you" shown; one frame for all ninety lines |
 | *lū ša ana pān marṣi …* ; *lū ša marṣa annanna …* ; *lū ša ina rēš marṣi …* ; *lū ša … lā tīšâ* | one string each, with a slot |
-| *lissuḫkunūši Asalluḫi*; *utammīkunūši Asalluḫi*; *liddinkunūši …* | `יִנְסַח ★ אתכם אסלוחי, …`; `השבעתי אתכם באסלוחי, …` (the god is the accusative "by": §12.5 R3); `ייתן אתכם …` |
+| *lissuḫkunūši Asalluḫi*; *utammīkunūši Asalluḫi*; *liddinkunūši …* | `יִנְסַח ★ אתכם אסלוחי, …`; `השביע אתכם אסלוחי, …`; `השבעתי אתכם ב…` where no subject stands; `ייתן אתכם …` |
 | *lū X lū Y* | `בין X, בין Y` (Maqlû) |
 | GIM an-nam ŠID-u₂ ana IGI … ki-a-am ŠID-nu | `כאשר מנית את זה, לפני … כך תמנה:` |
 | *ṭī-du-ma anāku lā īdû* (BM2.28–31) | `את … אתה יודע, ואני אינני יודע` |
@@ -718,7 +718,9 @@ The voices: *lebû* `יילל?`, *nabāzu* `פעה`, *nagāgu* `נהק`, *nabā�
 The demons: *nabalkutu* `דילג`, *šaḫāṭu* Gtn `זינק`, *ekēku* `התגרד`, *nabāṭu* `הבהיק`, *ḫiāru* `בחר`, *šalālu* "slither" `זחל`, *ganāṣu* `עיקם (אף)`, *ḫanāṣu* `חשף (שיניים)`, *gaṣāṣu* `חרק`, *naḫāru* `נחר`, *nabāḫu* `נבח`, *napalsuḫu* `השתטח`, *ṣâdu* `שוטט`, *ḫesû* `הסתתר`, *ḫalāpu* `חמק`; *asurrû* `ביב`, *tubkinnu* `ערמת הזבל`, *kibsu* `שביל`, *naʾīlu* `נחל`, *kizzu* `צפיר`, *bašmu* `פתן`, *ṣurārû* `לטאה`, *amirānu* `מי־עמידה`.
 The dead: *pāqidu* `פוקד`, *nāq mê* `מנסך מים`, *dâku* `הרג`, *nêru* `קטל`, *ṭabāḫu* `טבח`, *maḫāṣu* `מחץ`, *diāšu* `דש`, *patāḫu* `דקר`, *tarkullu* `עמוד־קשירה`, *gašīšu* `כלונס`, *šagaštu* `רצח`; *kimtu, nišūtu, salātu* `משפחה, קרובים, שְׁאֵר`.
 **Names:** `אֲסַלּוּחִי`, `לוּגַלְאוּרָה`, `שׁוּלְפַּאֵאָה`, `סִירְסִיר`, `לָגוּדָה`, `אֵאוּנִיר`, `אַנְדוּרוּנָה`, `לַלְגַר`, `אֶשֶּׁבּוּ`, `אַנְתַּשׁוּבּוּ`, `אוּבַּנוּאִילָה`, `חֶנְדּוּרְסַגָּה`, `שָׁרוּר`, `שַׁרְגַּז`, `מֶסְלַמְתַּאֵאָה`, `אַלָּתוּ`, `דוּרִי`, `דָרִי`, `אֶנְגַּרָה`, `נִינְגַּרָה`, `אַלַלָה`, `בֵּלִילִי`, `חוּלְתוּפּוּ`; the animals `נִירָחוּ`, `כוּזָזוּ`.
-**Splits:** *ḫiāṭu* and *ḫayyāṭu* `חקר`, `חוקר` for the god (27, 86) and for the demon (5', 7', 23') alike, as in the Akkadian; *parāsu* `גזר` (a decision, a road) / D `מגוזרים` (78'); *kullu* `החזיק`, *ṣabātu*, *aḫāzu* `אחז`; *itpēšu* `בקיא` beside *eršu* `נבון` (the hymns have *itpēšu* `נבון`); *nišū rapšātu* `האנשים הפרושים לרוחב` (hymns), *erṣetu rapaštu* `הארץ הרחבה`.
+**Splits:** *ḫiāṭu* `חקר` of the god (27, 86), *ḫayyāṭu* / *ḫāʾiṭu* the demon `מְרַגֵּל` (5', 7', 23', 24'; so Maqlû's *ḫayyāṭītu* `מְרַגֶּלֶת`; `חוקר` sounded like a detective); *parāsu* `גזר` (a decision, a road) / D `מגוזרים` (78'); *kullu* `החזיק`, *ṣabātu*, *aḫāzu* `אחז`; *itpēšu* `בקיא` beside *eršu* `נבון` (the hymns have *itpēšu* `נבון`); *nišū rapšātu* `האנשים הפרושים לרוחב` (hymns), *erṣetu rapaštu* `הארץ הרחבה`.
+
+**After review 3:** *utammīkunūši Asalluḫi* `השביע אתכם אסלוחי, …` (105'–109': the god is the subject, as in *lissuḫkunūši*), without a subject `השבעתי אתכם ב…` (118', 121'); *ekēku* `גירד`; *šamāmu* `*קפא*`; *asurrû* `ביב` (Maqlû; the pre-canonical DG, AN `תחתית הקיר`); *ukkiš* `סוּר` said to the evil one (9) / `גָּרֵשׁ` with an object (BM1.7).
 
 #### AK
 **Fixed strings (byte for byte):**
