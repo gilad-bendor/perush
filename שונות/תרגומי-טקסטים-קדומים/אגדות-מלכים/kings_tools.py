@@ -5,7 +5,7 @@ Akkadian; added 2026-10-21/22: labels `<chapter>.<eBL label>`, reserved words li
 (eBL L/1/12, five chapters OBI OBII MBA MBB SB, key CL; added 2026-10-31, Round 5 run 5: the same eBL machinery, eBL's
 parallels of any L I.<n> text, ranges "31-33" linked line by line; `fill KEY` writes eBL's N into every `@` line).
 
-Written 2026-10-21 (Round 2, run 6), adapted from ../קינות-על-ערים/lament_tools.py and ../בניין-המקדש/temple_tools.py.
+Written 2026-10-21 (Round 2, run 6), adapted from ../קינות-על-ערים/lament_tools.py and ../כתבי-לגש/temple_tools.py.
 Add a project as a PROJECTS entry.
 
 Usage (from any directory; run with python3 -I):
@@ -130,10 +130,10 @@ EXTRA_GREP = [os.path.join(ROOT, x) for x in (
     'קינות-על-ערים/1-הקינה-על-אור/annotated-1.rtl.md', 'קינות-על-ערים/1-הקינה-על-אור/annotated-2.rtl.md',
     'קינות-על-ערים/1-הקינה-על-אור/annotated-3.rtl.md', 'קינות-על-ערים/2-קללת-אכד/annotated-1.rtl.md',
     'קינות-על-ערים/2-קללת-אכד/annotated-2.rtl.md',
-    'בניין-המקדש/1-גליליות-גודאה/annotated-A1.rtl.md', 'בניין-המקדש/1-גליליות-גודאה/annotated-A2.rtl.md',
-    'בניין-המקדש/1-גליליות-גודאה/annotated-A3.rtl.md', 'בניין-המקדש/1-גליליות-גודאה/annotated-A4.rtl.md',
-    'בניין-המקדש/1-גליליות-גודאה/annotated-B1.rtl.md', 'בניין-המקדש/1-גליליות-גודאה/annotated-B2.rtl.md',
-    'בניין-המקדש/1-גליליות-גודאה/annotated-B3.rtl.md',
+    'כתבי-לגש/1-גליליות-גודאה/annotated-A1.rtl.md', 'כתבי-לגש/1-גליליות-גודאה/annotated-A2.rtl.md',
+    'כתבי-לגש/1-גליליות-גודאה/annotated-A3.rtl.md', 'כתבי-לגש/1-גליליות-גודאה/annotated-A4.rtl.md',
+    'כתבי-לגש/1-גליליות-גודאה/annotated-B1.rtl.md', 'כתבי-לגש/1-גליליות-גודאה/annotated-B2.rtl.md',
+    'כתבי-לגש/1-גליליות-גודאה/annotated-B3.rtl.md',
     'סיפורי-הבריאה-המסופוטמיים/2-טקסטי-בריאה-ועדן/annotated-2-Enki-Ninhursag.rtl.md',
     'סיפורי-הבריאה-המסופוטמיים/2-טקסטי-בריאה-ועדן/annotated-3-Enki-Ninmah.rtl.md',
     'סיפורי-הבריאה-המסופוטמיים/2-טקסטי-בריאה-ועדן/annotated-4-Hoe.rtl.md',

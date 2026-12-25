@@ -19,7 +19,9 @@ lam-CA	קינות-על-ערים/lament_tools.py verify CA --strict
 lam-LSU	קינות-על-ערים/lament_tools.py verify LSU --strict
 lam-LNI	קינות-על-ערים/lament_tools.py verify LNI --strict
 lam-LER	קינות-על-ערים/lament_tools.py verify LER --strict
-temple	בניין-המקדש/temple_tools.py verify GU --strict
+temple	כתבי-לגש/temple_tools.py verify GU --strict
+lagash	כתבי-לגש/lagash_tools.py verify all --strict
+lagash-self	כתבי-לגש/lagash_tools.py selftest
 neth-IS	העולם-התחתון/netherworld_tools.py verify IS --strict
 neth-IN	העולם-התחתון/netherworld_tools.py verify IN --strict
 neth-NE	העולם-התחתון/netherworld_tools.py verify NE --strict

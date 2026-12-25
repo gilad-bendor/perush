@@ -3,7 +3,7 @@
 > The corpus-level glossary (guidelines §6.6). **The school canon binds this corpus whole**
 > (`../קנון-בית-הטבלה/renderings.md`: §1 names, §2 key terms, §3 formulas, §5 the merged proposals – Inana B, Inana and
 > Ebiḫ, Iddin-Dagan B, the Keš hymn above all), and with it the Sumerian myths (`../מיתוסים-שומריים/renderings.md`), Gudea
-> for temples (`../בניין-המקדש/renderings.md`: one name table), Inana's Descent and Dumuzid's Dream
+> for temples (`../כתבי-לגש/renderings.md`: one name table), Inana's Descent and Dumuzid's Dream
 > (`../העולם-התחתון/`), the Emesal rule of the laments (`../קינות-על-ערים/renderings.md` §2), and, for the love
 > vocabulary, `../קולות-היום-יום/renderings.md` §3.1–§5. Harmonization of 2026-12-22 included. **Look a Sumerian word up
 > before fixing its Hebrew**: `inana_tools.py src '<word>'` (the whole folder), `rel` (near-identical lines), `grep`.

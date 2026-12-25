@@ -1,0 +1,78 @@
+&P431902 = RIME 3/1.01.07 St U composite
+#atf: lang sux 
+@object composite text 
+@surface a 
+$ beginning broken 
+1'. [...] 
+#tr.en: ... 
+2'. nin-a-ni 
+#tr.en: for his mistress, 
+3'. gu3-de2-a 
+#tr.en: Gudea, 
+4'. ensi2 
+#tr.en: the ruler 
+5'. lagasz{ki} 
+#tr.en: of Lagash, 
+6. [...] x 
+#tr.en: ... 
+7'. [...]-mu 
+#tr.en: ... 
+8'. x [...] 
+#tr.en: ... 
+9'. gi-gun4 ki-ag2-ni 
+#tr.en: her beloved high terrace 
+10'. szim erin-na 
+#tr.en: with aromatic cedar 
+11'. mu-na-ni-du3 
+#tr.en: he built for her. 
+$ n lines broken 
+12'. x [...] 
+#tr.en: ... 
+13'. sag? [...] KA x [...] 
+#tr.en: ... 
+$ n lines broken 
+14'. gu3-de2-a 
+#tr.en: (This is the statue of) Gudea, 
+15'. ensi2 
+#tr.en: the ruler 
+16'. lagasz{ki} 
+#tr.en: of Lagash, 
+17'. lu2 e2 sirara6 
+#tr.en: the man by whom the Sirara Temple, 
+18'. e2 {d}nansze 
+#tr.en: the temple of Nanše, 
+19'. mu-du3-a 
+#tr.en: was built.
+
+&P232293 = RIME 3/1.01.07, St U witness
+#atf: lang sux 
+@object statue 
+@surface a 
+@column 1 
+$ beginning broken 
+1'. [...] 
+2'. nin-[a-ni] 
+3'. gu3-de2-[a] 
+4'. ensi2 
+5'. lagasz{ki} 
+6. [...] x 
+7'. [...]-mu 
+@column 2 
+1. x [...] 
+2'. gi-[gun4] ki-ag2-ni 
+3'. szim erin-na 
+4'. mu-na-ni-du3 
+@column 3 
+$ beginning broken 
+1'. x [...] 
+2'. sag? [...] KA x [...] 
+$ rest broken 
+@column 4 
+$ broken 
+@column 5 
+1. [gu3-de2-a] 
+2. [ensi2] 
+3. [lagasz{ki}] 
+4. lu2 [e2 sirara6] 
+5. e2 {d}nansze 
+6. mu-du3-a
