@@ -1,5 +1,7 @@
 # Notes – lecture A8 (part 5)
 
+> Changed by the fourth review since: see `review--R4.md`. The strings below are the draft's; the Isa 50:6 bullet was dropped.
+
 ### Key findings
 - 8.5–8.8: the end is told in plain verbs: he makes the food less, asks for grass, goes to a place apart, spreads it, lies down. Hunger is hardly named; "he should not long for life, nor ask for death" (8.8.4a).
 - 8.8.7–8.8.10: the ground is searched for creatures first; those that then eat "flesh and blood" are neither hurt nor wiped away.

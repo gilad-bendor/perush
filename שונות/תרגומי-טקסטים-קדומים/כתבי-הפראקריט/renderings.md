@@ -88,7 +88,7 @@ cousin-language rule: `../הבודהיזם-הקדום/renderings.md` §3 (the sh
 | *asaṇaṃ pāṇaṃ khāimaṃ sāimaṃ* | `מזון, משקה, מיני מאכל ומיני תיבול` | | the four; also for `4` |
 | *vatthaṃ paḍiggahaṃ kambalaṃ pāya-puñchaṇaṃ* | `בגד, קערה, שמיכה ומטאטא לרגליים` | | the four; also for `4` |
 | *acela* / *oma-celiya* | `בלי בגד` / `דל־בגד` | `ערום` alone (Gen 2:25: the note) | *nagiṇa* `עירום` |
-| *paḍinna*, *apaḍinna* | `תוכנית`, `בלי תוכנית` | `נדר` | who binds himself to no aim; 8.5.3: a promise |
+| *paḍinna*, *apaḍinna* | `תוכנית`, `בלי תוכנית` | `נדר` | who binds himself to no aim (*paḍinnatta* 8.5.3 is `שנתבקש?`) |
 
 ## 5. Fixed strings (`verify` and `refrains` check them; drafts until the first copy is translated)
 The first regex is matched on the Prakrit without diacritics, hyphens or elision marks, the second on the unvocalized Hebrew without punctuation.
@@ -135,7 +135,7 @@ The nearest Hebrew for this text is the sixth commandment, the purity laws of Le
 |---|---|---|
 | R | `רצח\|רוצח\|רצחו\|לרצוח\|תרצח\|ירצח\|רציחה` | Ex 20: *haṇ-* is `הרג` |
 | R | `טמא\|טמאה\|טומאה\|טמאים\|נידה\|תועבה\|שקץ\|נגעים\|מצורע\|צרעת\|כיפר\|חטאת\|קורבן\|קורבנות` | Leviticus |
-| R | `מכאוב\|מכאובים\|חבורה\|נגוע\|מדוכא\|מוכה\|נאלם\|נאלמה\|נענה\|נבזה\|צאן\|שה(?![םה])\|לטבח` | Isa 53: the beaten Mahāvīra |
+| R | `מכאוב\|מכאובים\|חבורה\|נגוע\|מדוכא\|מוכה\|נאלם\|נאלמה\|נענה\|נבזה\|צאן\|שה(?![םהו])\|לטבח` | Isa 53: the beaten Mahāvīra |
 | R | `חטא\|חטאים\|חוטא\|חוטאים\|עוון\|עוונות\|פשע\|פשעים` | a deed sticks; there is no judge and no word for sin |
 | R | `תורה\|תורת\|מצווה\|מצוות\|חוקה\|ברית` | *āṇā* `הוראה` |
 | R | `צדיק\|צדיקים\|צדק\|צדקה\|רשע\|רשעים\|תמים\|חסד\|חסיד` | |
@@ -263,4 +263,5 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 - **The end:** *viyanta-kāraya* `המביא את הקץ`; *kasāya* `חלאות`; *accā* `גוף`; *nijjarā* `הַשָּׁרָה`; *vosirai*, *viosajjai* `השליך`; *tuyaṭṭai* `שכב`, *nivajjai* `השתרע`; *saṃlehaṇā* and the like are not in the text: no term for this death in lines or notes.
 - **The wandering (A9):** presents and optatives are pasts; *sayaṇa* `מקום לינה`, *sejjā* `משכב`, *āsaṇa* `מושב`, *vāsa* `מגורים`; *sevai* by its object `עסק ב־` / `נזקק ל־` / `שהה ב־`; *parakkamai* `צעד` (walking), else `חתר`; *vihi* `נוהג`; *jāvei* `התקיים`; *ghāsa* `מאכל`, *bhatta* `ארוחה`, *piṇḍa* `מנה`; *bhīma* `מפחיד`; *uttama* `נעלה`; *parivajjei* `נמנע`; *āvakahā* `לכל ימיו`; *pavvaiya* `יצא לנדודים`; *sisira* `העונה הקרירה`; *egatta* `בדידות`.
 - **The close of 9.1–9.4:** `זה הנוהג שהלך בו הברהמין בר־הדעת` / `פעמים רבות, בלי תוכנית, הנערץ; כך הולכים – כך אני אומר.`
-- **Cruxes marked:** 13 in A8, 12 in A9 (lists in the notes).
+- **From review R4:** *viharai* `שהה`, of wandering `נדד`; *anisaṭṭha* `שלא נמסר`; *āyaya* `מתוח` (of the eye `מרחיק`, 2.5.4); *pāraya*, *pāraga* `העבר שמנגד`; *āu-kāla* `עת ימי חייו`; *bherava* `אימה`; *uvakkama* `אמצעי?`; *khaṇai* `חפר`; *uttiṅga* `קן נמלים`; *karaṇāe* `לשם העשייה`; *paraṃ āḍhāyamīṇe* `ברוב כבוד`; *aivattai* `חרג`; *aivāya* `הרס` (*aivāei* `הפיל`, of a man `הפיל איש`); *samīrei* `כיוון`; *kasāyai* `הצליף?`.
+- **Cruxes marked:** 24 lines in A8 (with the copies), 18 in A9.

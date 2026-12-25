@@ -1,5 +1,7 @@
 # Notes – lecture A9 (part 5)
 
+> Changed by the fourth review since: see `review--R4.md`. The strings below are the draft's; the Isa 50:6 bullet was dropped.
+
 ### Key findings
 - 9.1.3: animals climb on him for four months; he does nothing. 9.1.12–14: he knows that earth, water, fire and wind "are" and "have thought", and avoids them; the still are born as moving, the moving as still.
 - 9.1.9–10: he passes story-tellers, dances, stick fights and people deep in talk, and sees them "without sorrow".
