@@ -113,7 +113,7 @@ P_OATH = os.path.join(LAWS, "10-השבועות-הצבאיות")  # Round 14 run 
 P_WORD = os.path.join(LAWS, "11-דברי-המלך-למשרתיו")
 P_GOV = os.path.join(LAWS, "12-מושל-הגבול-ראש-העיר-והצבא")
 P_GUARD = os.path.join(LAWS, "13-שומרי-המלך")
-P_LORD = os.path.join(LAWS, "14-שבועות-האדונים-ואנשי-החצר")
+P_LORD = os.path.join(LAWS, "14-שבועות-האדונים-והסריסים")
 
 
 def _hpm_myth(cth, parts=None):
@@ -207,8 +207,8 @@ UNITS = {
     "TM": (P_GOV, "החובות של ראש העיר חַתּוּשָׁה (CTH 257)", "comp", "composite-TM.tsv", "CTH-257"),
     "MI": (P_GOV, "דברי תּוּדְחַלִיָּה אל הצבא (CTH 259)", "comp", "composite-MI.tsv", "CTH-259"),
     "PG": (P_GUARD, "החובות של שומרי המלך (CTH 262)", "comp", "composite-PG.tsv", "CTH-262"),
-    "OL": (P_LORD, "שבועת האדונים, בני המלך ואנשי החצר (CTH 255.2)", "comp", "composite-OL.tsv", "CTH-255"),
-    "OC": (P_LORD, "שבועת אנשי החצר (CTH 255.1)", "comp", "composite-OC.tsv", "CTH-255"),
+    "OL": (P_LORD, "שבועת האדונים, בני המלך והסריסים (CTH 255.2)", "comp", "composite-OL.tsv", "CTH-255"),
+    "OC": (P_LORD, "שבועת הסריסים (CTH 255.1)", "comp", "composite-OC.tsv", "CTH-255"),
 }
 # Sections of an HPM edition left out by a measured rule (Round 11 run 4; the user's rule on damaged texts, guidelines §1):
 # fewer than a quarter of the section's clauses keep two whole words (or are whole). {KEY: section ids, with the part prefix}
