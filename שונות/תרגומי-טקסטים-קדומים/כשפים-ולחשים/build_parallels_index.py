@@ -11,7 +11,7 @@ Usage (from any directory):  python3 -I -B build_parallels_index.py
    row filed under its highest-priority Bible reference (Genesis, Exodus, the rest of the Torah, the Former Prophets,
    Isaiah–Jeremiah–Ezekiel, the Twelve, Psalms, Wisdom and the Writings, rows without a verse); labels "<KEY> <line>".
 Adapted (2026-10-23) from ../העולם-התחתון/build_parallels_index.py: one project, one table per tablet. 2026-12-23: the same
-for 2-הקסמים-הקדומים/ (one table per theme; its labels, `DG1.4`, already name the text).
+for 2-הקסמים-הקדומים/ (one table per theme; its labels, `DG1.4`, already name the text). 2026-12-25: the three ritual texts, projects 3–5.
 """
 import os
 import re
@@ -24,6 +24,7 @@ PROJECTS = [(k, P, [f'annotated-{k}.rtl.md']) for k in KEYS if os.path.exists(os
 P2 = os.path.join(A, '2-הקסמים-הקדומים')
 PROJECTS += [(k, P2, [f'annotated-{k}.rtl.md']) for k in ('BR', 'BB', 'LM', 'EE', 'DG', 'SC', 'SN', 'WM', 'GA', 'DS', 'FH', 'AN')
              if os.path.exists(os.path.join(P2, f'annotated-{k}.rtl.md'))]
+PROJECTS += [(k, os.path.join(A, d), [f'annotated-{k}.rtl.md']) for k, d in (('BM', '3-בית-מסרי'), ('MA', '4-פניית-מרדוך-לשדים'), ('AK', '5-טקס-האכיתו'))]
 OUT = os.path.join(A, 'parallels-index.md')
 G = {'א': 1, 'ב': 2, 'ג': 3, 'ד': 4, 'ה': 5, 'ו': 6, 'ז': 7, 'ח': 8, 'ט': 9, 'י': 10, 'כ': 20, 'ל': 30, 'מ': 40, 'נ': 50,
      'ס': 60, 'ע': 70, 'פ': 80, 'צ': 90, 'ק': 100, 'ר': 200, 'ש': 300, 'ת': 400}
@@ -164,8 +165,8 @@ def main():
             if sec is None:
                 sec, ref = len(SECTIONS) + 1, ('—', 0, 0, '', '')
             sk = (sec, BOOKS.index(ref[0]) if ref[0] in BOOKS else 99, ref[1], ref[2])
-            groups.setdefault(sk, []).append((ref, order[key], i, lab if d == P2 else f'{key} {lab}', src, heb, bible, tag, com))
-    for d in (P, P2):
+            groups.setdefault(sk, []).append((ref, order[key], i, lab if d != P else f'{key} {lab}', src, heb, bible, tag, com))
+    for d in dict.fromkeys(x[1] for x in PROJECTS):
         write_project(d, [(k, r) for d1, k, r in tables if d1 == d])
     titles = [t for t, _ in SECTIONS] + ['The rest of the Bible', 'No specific verse']
     out, cur = [], None

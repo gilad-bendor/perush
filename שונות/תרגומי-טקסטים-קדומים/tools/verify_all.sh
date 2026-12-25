@@ -51,6 +51,7 @@ maqlu*	כשפים-ולחשים/maqlu_tools.py verify --strict
 canon	קנון-בית-הטבלה/canon_tools.py verify all
 incant	כשפים-ולחשים/incant_tools.py verify all --strict
 incant-self	כשפים-ולחשים/incant_tools.py selftest
+rites-base	כשפים-ולחשים/rites_base.py check
 hymn	הימנונות-ותפילות-אכדיים/hymn_tools.py verify all --strict
 hymn-self	הימנונות-ותפילות-אכדיים/hymn_tools.py selftest
 myth	מיתוסים-שומריים/myth_tools.py verify all --strict

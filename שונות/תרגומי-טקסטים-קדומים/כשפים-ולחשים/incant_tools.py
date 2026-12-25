@@ -1,9 +1,12 @@
-"""The pre-canonical Akkadian incantations (Round 12 run 6, 2026-12-23): 92 texts from SEAL, beside Maqlû.
+"""The pre-canonical Akkadian incantations (Round 12 run 6, 2026-12-23): 92 texts from SEAL, beside Maqlû; and three ritual
+texts (Round 14 run 5, 2026-12-25; keys BM MA AK, each its own project): Bīt mēseri, Marduk's Address to the Demons, the akītu.
 
 Built on ../הימנונות-ותפילות-אכדיים/hymn_tools.py (imported: its `verify`, `fill`, `lexmap`, `prec`, `notes`, and the
 Akkadian gates it inherits from kings_tools.py), with Maqlû's incantation gates added (renderings.md §8, §12).
 One project (2-הקסמים-הקדומים/), one key per theme, one file annotated-<KEY>.rtl.md per key; labels `<TEXT>.<label>`
-(`DG1.4`); the clean translation (one file for all the keys) prints the label only, under the text's heading.
+(`DG1.4`); the clean translation (one file per project) prints the label only, under the text's heading.
+The bases of BM, MA and AK are made by rites_base.py; for them `data` writes four files: --source (lines, lemmas, related lines with
+their Hebrew), --precedents, --modern (the modern translations: opened last) and --for-blind (the reviewer's: no Hebrew at all).
 
 Usage (python3 -I -B, from any directory):
   incant_tools.py select [NODES-DIR]        measure every pre-canonical incantation on SEAL and print the selection (the rule: SELECT).
@@ -64,13 +67,33 @@ NODE = {c: n for n, c in CODE.items()}
 WITNESSED = {'7210', '7117', '7191', '7116'}     # pages with several witnesses: seal_base.py joins them
 LEAD = {'7117': 'B'}
 
+# key: (project folder, theme, [(text, base folder under sources/, English title)]) – Round 14 run 5
+BMT = ['the watches of the night', 'Lugalgirra, firmly founded', 'the fourteen standards', 'the lifted arms', 'the seven sages', 'the seven days',
+       'the seven of tamarisk', 'the seven standards of gypsum', 'the figures of clay', 'the dogs', 'the goat', 'the watch of day and night',
+       'Nuska in the night', 'the slaughter of the evil', 'the ritual']
+MORE = {
+    'BM': ('3-בית-מסרי', 'בית מסרי', [(f'BM{i}', f'eBL-fragmentarium/Bit-meseri/base/BM{i}', t) for i, t in enumerate(BMT, 1)]),
+    'MA': ('4-פניית-מרדוך-לשדים', 'פניית מרדוך לשדים', [('MA', 'eBL/Marduks-Address-SB', "Marduk's Address to the Demons")]),
+    'AK': ('5-טקס-האכיתו', 'טקס האכיתו', [('AK', 'SEAL/Akitu-Ritual/base', 'the akītu ritual of Babylon')]),
+}
+OLD = list(TEXTS)                        # the keys of project 2
+KEYS += list(MORE)
+
 ht.HERE = kt.HERE = HERE
+ht.AKK = [c for c in ht.AKK if c != os.path.basename(HERE)] + ['הימנונות-ותפילות-אכדיים']   # `prec`, related lines: this corpus is added by HERE
 ht._T.clear()
 kt.PROJECTS.clear()
 for _k, (_h, _ns) in TEXTS.items():
     _t = [(CODE[n], f'SEAL/{FOLDER}/base/{CODE[n]}', f'SEAL {n}') for n in _ns.split()]
     ht._T[_k] = (PROJ, _t)
     kt.PROJECTS[_k] = dict(dir=PROJ, annotated=[f'annotated-{_k}.rtl.md'], base='tsv', texts=_t)
+for _k, (_d, _h, _t) in MORE.items():
+    ht._T[_k] = (_d, _t)
+    kt.PROJECTS[_k] = dict(dir=_d, annotated=[f'annotated-{_k}.rtl.md'], base='tsv', texts=_t)
+ht.EBL.clear()
+ht.EBL['MA'] = 'Marduks-Address-SB'
+if not os.path.exists(os.path.join(kt.SRC, 'eBL', ht.EBL['MA'], 'base.tsv')) and os.path.exists(os.path.join(kt.SRC, 'eBL', ht.EBL['MA'], '_raw', 'chapter-display.json')):
+    ht.ebl_base('MA')
 ht.KEYS[:] = KEYS
 ht.KEY_OF.clear()
 ht.KEY_OF.update({c: k for k, (_, t) in ht._T.items() for c, _, _ in t})
@@ -133,6 +156,17 @@ for _k in [k for k in R if 'שוב' + E in k and 'ישובו' in k]:   # Sumeria
 for _k in KEYS:
     kt.RESERVED[_k] = R
     kt.FORMULAS[_k] = []
+R5 = dict(R)                             # Round 14 run 5: renderings.md §13.4
+R5.update({
+    B + P + r'(כפורת|פרוכת|(?<!מ)קודש|קדושים|מקטרת הסמים|איש עתי|ארץ גזרה|מחנה)' + E: [],                     # Lev 16
+    r'קודש הקודשים|יום הכיפורים|כוהן גדול|הכוהן הגדול|האח הגדול|ראש השנה|מלך המשיח': [],
+    B + P + r'(מסכן|אביון|אביונים)' + E: [r'muškēn|lapn|l[aā]pn'],
+})
+for _f, _l in {'(צלם|': [r'\bNU\b|NU-MEŠ|alan'], '(מלאכה|': [r'\bKIN\b|KIN-'], '(משפט|': [r'šip-ṭ|šipṭ'], '|נהרה)': [r'zálag|namirt|nam[iā]r'], '|נהרה|': [r'zálag|namirt|nam[iā]r'], 'הפיץ': [r'sap[aā]ḫ|sa-pa-ḫ'], '(מרים|': [r'dek|naš|íl'], '(מבול|': [r'ab[uū]b'], '(ברך|': [r'kārib|kar[aā]b'], '(קסם|': [r'en₂|EN₂|ÉN|šipt'], '(טיט|': [r'\bIM\b|IM\.GI₆|ṭi-i?-id|ṭiṭ|ṭīd'], 'תחנון': [r'tes₂-li|teslīt|a-ra-zu|a-ra-'], '(טוב|': [r'DUG₃|sag₉|sig₅|SIG₅'], '(חסד|': [r'sig₅|SIG₅|dam[qi]|dum'], '(גן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅'], '(מגן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅']}.items():
+    for _k in [k for k in R5 if _f in k]:                     # logograms of BM (translator 1's report)
+        R5[_k] = R5[_k] + _l
+for _k in MORE:
+    kt.RESERVED[_k] = R5
 ht.RESERVED_H.clear()
 ht.RESERVED_H.update(R)      # `notes` reads it
 
@@ -146,11 +180,17 @@ kt.TRAPS.update({
     'אשו': ('the disease *ašû* (אַשּׁוּ; "his fire")', r'a-šu-|a-ša-'),
     'ציר': ('*ṣerru* "door pivot" (צִיר)', r'ṣ[eé]-e?r'), 'ארה': ('Erra (אֶרָּה)', r'Èr-ra|Er-ra'),
 })
+kt.TRAPS.update({                        # Round 14 run 5: renderings.md §13.1, §13.4
+    'בל': ('Bēl (בֵּל; "not")', r'[Bb]ēl|\{d\}EN\b|\{d\}en\b'), 'נבו': ('Nabû (נָבוּ; "they prophesied")', r'[Nn]ab[uû]|\{d\}AG|\{d\}ag|\{d\}na-bi'),
+    'כוסו': ('Kusu (כּוּסוּ; "his cup")', r'[Kk]u₃?-su₁?₃|[Kk][uù]su'), 'בידו': ('Bidu (בִּידוּ; "in his hand")', r'[Bb]i-du|[Bb]idu|NE\.DU|ne-du'),
+    'אישום': ('Išum (אִישׁוּם; "indictment")', r'[Ii]-šum|[Ii]šum'), 'כיש': ('Kiš (כִּישׁ)', r'ki-ši|kiš\{ki\}'), 'ינסח': ('*nasāḫu* (יִנְסַח; "will draft")', r'is-?s[uû][hḫ]|issu[hḫ]|zi-zi'),
+    'ינסחו': ('*nasāḫu* (יִנְסְחוּ; "will draft it")', r'is-?s[uû][hḫ]|issu[hḫ]|zi-zi'), 'צלמי': ('*ṣalmu* (צַלְמֵי; "photograph!")', r'NU|ṣa-?lam|alan'),
+})
 
 # ---- formulas (renderings.md §12.3): (key, regex on the folded base line, regex on the bare Hebrew, what)
 FORMULAS = [
     ('own', r'\b(ul|ula|la|ulnu) i+[aā]?at+[iu]', r'אינו שלי', '*šiptum ul yattum* `הקסם אינו שלי:`'),
-    ('conj', r'\but+am+ik', r'השבעתי(ך|כם|כן|ו)', '*utammīka* `השבעתיך`'),
+    ('conj', r'\but+am+ik', r'השבעתי(ך|כם|כן|ו| אתכם)|השביע אתכם', '*utammīka* `השבעתיך`'),
     ('sworn', r'\btamuati', r'מושבעת את', '*tamuʾāti* `מושבעת את`'),
     ('whom', r'\bman+am?e? ?:? ?l[ua] ?[uš]?š?pur', r'את מי אשלח', '*mannam lušpur* `את מי אשלח`'),
     ('seven', r'\b(sebe|sibi|sebet|sibit|siba|seba)t?+ (u )?(sebe|sibi|sebet|sibit|siba|seba)|7 (u )?7', r'שבע ושבע', '*sebe u sebe* `שבע ושבע`'),
@@ -272,7 +312,60 @@ def select(d):
 
 
 # ---- the translator's files
+def modern(key):
+    """The modern translations of a key of MORE: opened only after one's own Hebrew."""
+    src = kt.SRC
+    if key == 'BM':        # eBL has English for two tablets only (IM 77046; the colophons)
+        d = json.load(open(os.path.join(src, 'eBL-fragmentarium', 'Bit-meseri', 'IM.77046.json'), encoding='utf-8'))
+        return "eBL's English of the Uruk tablet IM 77046 (BM5, BM7-BM9, BM13, BM14); the other tablets have no modern translation here.\n\n" + d['atf']
+    if key == 'AK':
+        out = ["SEAL's English of the four tablets (by tablet and column), then Thureau-Dangin's French of 1921 (OCR, transliteration and translation mixed; his numbers are ours)."]
+        rb = _load('rites_base', os.path.basename(HERE), 'rites_base.py')
+        sm = rb._seal2md()
+        for t, n in rb.NODES.items():
+            s = open(os.path.join(rb.SEAL, f'node-{n}.html'), encoding='utf-8').read()
+            a = s.index('field--name-field-translation')
+            out.append(f'\n## {t}\n' + (sm.block_text(re.sub(r'\s+', ' ', s[a:a + 60000]).split('<table', 1)[0]) if t != 'D114' else '(SEAL has none)'))
+        o = open(rb.RACC, encoding='utf-8').read().splitlines()
+        out.append('\n## Thureau-Dangin 1921\n' + '\n'.join(x for x in o[6540:8420] if x.strip()))
+        return '\n'.join(out)
+
+
+def data_more(key, outdir):
+    os.makedirs(outdir, exist_ok=True)
+    p = os.path.join(outdir, key)
+    order, res = kt.tsv_all(key)
+    if key == 'MA':
+        ht.ebl_data('MA', order[0], order[-1], p)
+        os.replace(p + '--english.txt', p + '--modern.txt')
+    wit = {}
+    if key == 'BM':
+        cur = None
+        for ln in open(os.path.join(kt.SRC, 'eBL-fragmentarium', 'Bit-meseri', 'witnesses.txt'), encoding='utf-8'):
+            if ln.startswith('## '):
+                cur = ln[3:].split()[0]
+                wit[cur] = [ln[3 + len(cur):].strip()]
+            elif ln.startswith('  '):
+                wit[cur].append('  ' + ln.strip())
+    lems, S, L = collections.Counter(), [], []
+    for k in order:
+        lem = re.sub(r'(?:^|; )[^=;]+ = (?:ina|ana|u|ša|lā|ul|kīma|itti|anāku) I "[^"]*"', '', res[k]['lem']).lstrip('; ').replace(' ""', '')
+        head = [f'## {k}' + (f'  ({res[k]["trn"]})' if key == 'AK' else ''), res[k]['T']] + (['lemmas: ' + lem] if lem else []) + [w for w in wit.get(k, []) if w]
+        L += head + ['']
+        S += head + [f'  = {pl}: `{t}` → {h}' for _, pl, t, h in ht.related(res[k]['T'], k)] + ['']
+        lems.update((x, g) for x, g in re.findall(r'= ([^"]+?) "([^"]*)"', res[k]['lem']) if ht.norm_lemma(x) not in ht.STOP)
+    open(p + '--for-blind.txt', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+    if key != 'MA':
+        open(p + '--source.txt', 'w', encoding='utf-8').write('\n'.join(S) + '\n')
+        open(p + '--precedents.txt', 'w', encoding='utf-8').write('# PRECEDENTS: what the finished Akkadian corpora wrote for each lemma (counts per corpus; "–" = new)\n\n' + '\n'.join(
+            f'- {x} "{g}" ×{n}: {ht.prec_line(x, 5) or "–"}' for (x, g), n in sorted(lems.items(), key=lambda z: ht.norm_lemma(z[0][0]))) + '\n')
+        open(p + '--modern.txt', 'w', encoding='utf-8').write(modern(key) + '\n')
+    print(f'{p}: {len(order)} lines, {len(lems)} lemmas')
+
+
 def data(key, outdir):
+    if key in MORE:
+        return data_more(key, outdir)
     os.makedirs(outdir, exist_ok=True)
     p = os.path.join(outdir, f'{key}--source.txt')
     order, _ = kt.tsv_all(key)
@@ -301,25 +394,29 @@ def data(key, outdir):
 
 
 def skel(key):
-    p = os.path.join(HERE, PROJ, f'annotated-{key}.rtl.md')
+    p = os.path.join(HERE, dir_of(key), f'annotated-{key}.rtl.md')
     if os.path.exists(p):
         sys.exit(f'{p} exists')
     order, res = kt.tsv_all(key)
     with open(p, 'w', encoding='utf-8') as f:
-        f.write(f'# {TEXTS[key][0]} – תרגום מוער\n\n---\n')
+        f.write(f'# {TEXTS[key][0] if key in TEXTS else MORE[key][1]} – תרגום מוער\n\n---\n')
         cur = None
         for k in order:
             c = k.split('.')[0]
             if c != cur:
-                f.write(f'\n## {c}: [כותרת] ({title(NODE[c])})\n<!-- תת־כותרת: … -->\n\n')
+                f.write(f'\n## {c}: [כותרת] ({title(NODE[c])})\n<!-- תת־כותרת: … -->\n\n' if c in NODE else f'\n## {c}: [כותרת]\n<!-- תת־כותרת: … -->\n\n')
                 cur = c
             f.write(f'### {k}\n`@`\n> טרם תורגם\n\n')
     print(p)
 
 
 # ---- verify and build (one clean file for all the keys)
+def dir_of(key):
+    return MORE[key][0] if key in MORE else PROJ
+
+
 def present():
-    return [k for k in KEYS if os.path.exists(os.path.join(HERE, PROJ, f'annotated-{k}.rtl.md'))]
+    return [k for k in KEYS if os.path.exists(os.path.join(HERE, dir_of(k), f'annotated-{k}.rtl.md'))]
 
 
 def _marker(k):
@@ -352,38 +449,51 @@ def check_formulas(key):
     return bad
 
 
+# words that the reviewers and the last reader of Round 14 run 5 heard as other words when bare: vocalize them, or take another word
+MISHEARD = re.compile(r'(?<![א-ת֑-ׇ])(ו?נוצר|ו?בכירה|ישנו|ישנם|[והל]?טבח(?! אותם)|והטבח|תומר|השביע|פיה|שערכם|בצל|בשביל|במהלך|הכפות|מחוצים|ש?באלות|קרצים|כובס|גורש|ו?בשמים(?= ו?ברוש)|לבנה|המדבר|איבדתי|גזרתם|'
+                      r'דמעותי[א-ת]* (?:לא )?הלכו|[בה]קשר|שום(?! דבר)|בדבר|מוסרת|משונה|תשקיע|מי (?:הים|הנהר|באר|ידי)|אף [ית]לטף|כאחד הלילות|מלווה ומלווה)(?![֑-ׇא-ת])')
+
+
 def verify(key, strict=False):
     _cur[0] = key
     ok = kt.verify(key, strict)
     bad = [b for b in ht.form_checks(key)             # a line that is a list of gods: its names are vocalized (DS6, DS7)
-           if not (m := re.search(r'(\d+) of (\d+) words vocalized', b)) or int(m.group(1)) > 0.85 * int(m.group(2))] + check_formulas(key)
+           if not (m := re.search(r'(\d+) of (\d+) words vocalized', b)) or int(m.group(1)) > 0.85 * int(m.group(2))
+           and dict(kt.base_lines(key))[b.split(':')[0]].count('{d}') < 3] + check_formulas(key)
     for p in ht.paths(key):
         s = open(p, encoding='utf-8').read()
         if strict and re.search(r'\[כותרת\]|<!-- תת־כותרת: … -->', s):
             bad.append(f'{key}: a text without its heading or sub-heading')
+    _, ent = kt.parse_annotated(ht.paths(key), [])
+    for k, e in ent.items():
+        for m in MISHEARD.finditer((e['heb'] or [''])[0].replace('[', '').replace(']', '')):
+            bad.append(f'{k}: "{m.group(1)}" is heard as another word (MISHEARD): vocalize it or take another word')
     for b in bad:
         print('  - ' + b)
     print(f'{key}: form and formula checks ' + ('OK' if not bad else f'{len(bad)} problem(s)'))
     return ok and not bad
 
 
-def build():
-    d = os.path.join(HERE, PROJ)
+def build(d=None):
+    if d is None:
+        return all([build(x) for x in dict.fromkeys(dir_of(k) for k in present())])
+    keys = [k for k in present() if dir_of(k) == d]
+    d = os.path.join(HERE, d)
     out = ['<!--\nGENERATED FILE. Do not edit by hand.\nBuilt by ../incant_tools.py build from translation--head.rtl.md, translation--intro-<KEY>.rtl.md and the\n'
            'annotated-<KEY>.rtl.md `>` lines (headings = the `## ` lines; footnotes = the `הערת שוליים` bullets).\n-->\n',
            open(os.path.join(d, 'translation--head.rtl.md'), encoding='utf-8').read().rstrip('\n')]
     notes, n = [], 0
-    for key in present():
+    for key in keys:
         _, ent = kt.parse_annotated(ht.paths(key), [])
         intro = os.path.join(d, f'translation--intro-{key}.rtl.md')
-        out.append(f'\n{_marker(key)}\n\n# {TEXTS[key][0]}\n')
+        out.append(f'\n{_marker(key)}\n' + (f'\n# {TEXTS[key][0]}\n' if key in TEXTS else ''))
         if os.path.exists(intro):
             out.append(open(intro, encoding='utf-8').read().strip('\n'))
         for p in ht.paths(key):
             for ln in open(p, encoding='utf-8'):
                 ln = ln.rstrip('\n')
                 if ln.startswith('## '):
-                    out.append('\n' + ln + '\n')          # with the text's code: the intros refer to it
+                    out.append('\n' + re.sub(r'^## (MA|AK): ', '## ', ln) + '\n')          # with the text's code: the intros refer to it
                 elif ln.startswith('<!-- תת־כותרת: '):
                     out.append('*' + ln[len('<!-- תת־כותרת: '):-4].strip() + '*\n')
                 elif re.match(r'^### (\S+)\s*$', ln) and ln[4:].strip() in ent:
@@ -396,8 +506,8 @@ def build():
                     out.append(f'**{k.split(".", 1)[1]}** {ent[k]["heb"][0]}{ref}  ')
     text = '\n'.join(out) + '\n' + ('\n---\n\n' + '\n\n'.join(notes) + '\n' if notes else '')
     open(os.path.join(d, 'translation.rtl.md'), 'w', encoding='utf-8').write(text)
-    print(f'translation.rtl.md: {len(present())} themes, {n} footnotes')
-    return all([verify(k) for k in present()])
+    print(f'{os.path.basename(d)}/translation.rtl.md: {len(keys)} key(s), {n} footnotes')
+    return all([verify(k) for k in keys])
 
 
 def formulas():

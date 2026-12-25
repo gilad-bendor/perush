@@ -161,3 +161,6 @@ DPD/dpd_headwords_part_*.tsv
 DPD/pli2en_dpd.json
 PTS-Pali-Dictionary/pli2en_pts.json
 VRI--Dhammapada-commentary/s0502a.att.xml
+# Round 14 run 5 (2026-12-25): the akītu ritual, an OCR of a public-domain book
+Thureau-Dangin-1921--Rituels-accadiens/*
+!Thureau-Dangin-1921--Rituels-accadiens/README.md
