@@ -1,13 +1,27 @@
 # Project 10: A Father and his Son (SEAL 1738)
 
 ## Scope and base
-Old Babylonian dialogue, 311 entries (key FS), from SEAL node 1738. Lead tablet b, second tablet a (`ai…`, `aii…`, `aiii…`, `aiv…`). No translation is on disk in any language: every line is our own reading. Brief: `../../reports/round-13/run-2--translator-brief.md`.
+Old Babylonian dialogue, 311 entries (key FS), from SEAL node 1738. Brief: `../../reports/round-13/run-2--translator-brief.md`.
+- b (lead) = YBC 2394, a prism from Larsa (Foster/George 2020, ZA 110). a = BM 79111+80065, unknown provenance (Streck/Wasserman 2014, JCS 66): `ai…`, `aii…`, `aiii…`, `aiv…` are its own lines. i6 is empty on the tablet.
+- SEAL gives no translation, and none is on disk: every line is our own reading.
+- Left out by the damage rule: see the head of `annotated-FS.rtl.md`.
+- Sources read: SEAL's transliteration, lemmas and vocabulary (from the prepared data files). The translator also printed the first 40 lines of the SEAL page (catalogue only), against the brief.
 
 ## Status
-**Paused by the coordinator (2026-12-24).** Drafted and saved: i1–viii45'. **Next: base3–base25 (23 lines).**
-Not done: the head paragraphs of `annotated-FS.rtl.md` (נוסח הבסיס, סימנים, על הטקסט), `translation--intro-FS.rtl.md`, `translation--head.rtl.md`, the three readings of §7, `### Key findings`.
+First translation complete (2026-12-25): 311 lines, both intro files, three readings by the translator. **Next: the independent review**; `build` is the coordinator's.
 
 ## FS
+
+### Key findings
+1. **i60–62: the son argues from the destinies.** Enlil said "let the father love the son"; "let the son love the father" was not said. The Torah's commandments about parents say honour and fear (Exod 20:11; Lev 19:3), not love.
+2. **Honour is weight, contempt is lightness** (*kabātu* ~ `כבד`, *qalālu* ~ `קלל`): iii13'–14', iv21'–25' "what a father says, a son makes light"; base4 turns it on the son. Cf. 1 Sam 2:30, Exod 21:17, Deut 27:16.
+3. **iii48'–58': a trial or an admission.** The son wants Šamaš to judge between them; the father answers that the god gave mankind the *šigû*, and whoever said "my guilt!" was released (Ps 32:5; Prov 28:13).
+4. **Wisdom against luck** (i8–20, ai2–5, iii22'–25'): without a guardian spirit wisdom is worth nothing (Qoh 9:11).
+5. **Etana serves both sides** (ii38–51), and the father means to go up like him (viii19').
+6. **viii11'–15': the bad death is the unlamented one**, "woe, my brother!" unsaid (Jer 22:18; 1 Kgs 13:30).
+7. **viii30'–33':** "before his son he went up to heaven, went down": Prov 30:4 asks who did, and for his son's name.
+8. **base18–20: house, wife, other men in the bedchamber:** the three stand together in Deut 28:30 (base20 is broken).
+9. viii43'–44' undoes ii22–23 with the same two words, *zēru* and *ḫalāqu*.
 
 ### Decisions
 - **Speakers.** From the two refrains; i1–i5 is the father (i7 "his son answers"), iii6'–9' too (iii10'). viii8'–45' is the father ("my lord" Narām-Sîn, the curse of the son). aii is open.
@@ -20,15 +34,14 @@ Not done: the head paragraphs of `annotated-FS.rtl.md` (נוסח הבסיס, ס�
 - ii9–11 *-āt* = short 2nd masc. stative. ii31: the tablet has 70, SEAL's lemma 50. ii39 read as a question. ii49 *akāšu* kept, starred (alternative *kâšu* "help").
 - iii35' *dumqa* is the object of *iddinu*. iii51'–52' Šamaš brings the guilty one; *arnam našû* `נשא עוון`.
 - viii18' the house without a gate = probably the grave. viii21' *apsîšu* = "to the Apsû", no suffix. viii23' a question. viii30' and viii36' *-mi*: the people's words. viii37' unsolved.
+- base7–8: the subject of *līrub* is *lā ṭābtum* (alternative: the son). base14 *li-di-šu* = *nadû*, our reading. base3, second half, is a guess.
+- Splits by sense: *damāqu* D `עשה חסד` (ii54) / `שיפר` (base4, LH); *maḫāru* `קיבל` (viii39') / `קידם פנים` (base8); *epēšu* `עשה` / `בנה`; *alāku* `הלך` / `בא`; *rašû* `קנה` / `בעל` (iii28'); *itti* `עם` / `אצל` (ii35).
 
 ### Proposals
 - *ašāru* `סקר`, *aširtu* `סקירה`; *šerru* `ילד` (not `תינוק`: any age, also unborn); *ammīni* `למה`; *anumma* `כעת`, *inanna* `עתה`.
 - *namrāṣu* `קושי`, never bare `בקושי` ("hardly"): `בעת קושי`, `בתוך קושי`. *ina damqātim* `בעת חסד`.
 - *ḫaṣānu* `גונן`; *ḫaṣābu* `גדע`; *akāšu* D `גירש`; *ṭarādu* `שילח`; *duppuru* `הסתלק`; *sapāḫu* `פיזר`; *paḫāru* D `קיבץ`; *ṭapālu* `הכפיש`; *maṭû* `נפחת` / `הפחית`; *nazāru* / *ezēru* `גידף`.
 - *qalālu* `קל` / `הקל`, *kabātu* `כבד` / `כיבד`: the text's key pair (iii13'–14', iv21'–25', base4).
-- *pagru* `גוף`, *zumru* `גו`, *lānu* `קומה`; *zakāru* `דיבר`; *riābu* `גמל`; *rašû* `קנה`; *kīšama* `סלח לי`; *gegunnû* `גִּיגוּנָה`; *šigû* `שִׁיגּוּ`; *dešû* (people) `שופע`; *târu ana ṭiṭṭi* `נהפך לטיט` (Gilgameš).
+- *nēmequ* `חכמה` (as the corpus spells it); *pagru* `גוף`, *zumru* `גו`, *lānu* `קומה`; *zakāru* `דיבר`; *riābu* `גמל`; *rašû* `קנה`; *kīšama* `סלח לי`; *gegunnû* `גִּיגוּנָה`; *šigû* `שִׁיגּוּ`; *dešû* (people) `שופע`; *târu ana ṭiṭṭi* `נהפך לטיט` (Gilgameš).
 - *ipru, piššatu, lubūšu* `מזונות, מְשָׁחָה ולבוש` (law corpus).
-- For base3–25, planned, not in the file: *mudammiqat* `המשפרת` and *išītam u saḫmaštam* `מבוכה ומרידה` (LH's epilogue); *eṭēru* "take away" `שלל` (LH); *sakāpu* `הדף`; *mazzāzu* `המשמש`; *aḫāzu* "marry" `בעל`; *urubātu* `אבני־מפתח`; compare base18–20 with Deut 28:30, base12 with Num 14:9, base16 with Gen 9:25 (all printed); base14 *li-di-šu* probably *nadû*.
-
-### Gate bug
-- i24 `שַׂמְתֶּם` ("you put", *šakānu*): the `תם` gate takes `שמ` for prefixes. It needs *šakānu* as a licence, or the string excluded.
+- base3–25: *mudammiqat* `המשפרת` and *išītam u saḫmaštam* `מבוכה ומרידה` (LH's epilogue); *eṭēru* "take away" `שלל` (LH); *sakāpu* `הדף`; *mazzāzu* `המשמש`; *aḫāzu* "marry" `בעל`; *urubātu* `אבני־מפתח`.
