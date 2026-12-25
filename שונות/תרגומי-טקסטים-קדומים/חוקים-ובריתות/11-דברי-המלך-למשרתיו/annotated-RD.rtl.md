@@ -6,23 +6,23 @@
 
 ### 3
 `šumeš LÚ{MEŠ} {GIŠ}TUKUL tamešketteni`
-> אתם את אנשי־הכלי לוחצים,
+> אתם לוחצים את אנשי־הכלי,
 - **פירוק:** `šumeš` – šumeš "you" (pl.), nom. ("אתם"); `LÚ{MEŠ} {GIŠ}TUKUL` – LÚ "man", pl. + TUKUL "tool": "men of the tool" ("אנשי־הכלי"); `tamešketteni` – tamašš- "press, oppress", iterative pres. 2pl ("לוחצים").
 - **הקבלה:** [equivalent] שמות כב:כ – `וְגֵר לֹא תוֹנֶה וְלֹא תִלְחָצֶנּוּ` (שמות כב:כ): ללחוץ אדם חלש ממך, באותה תמונה של כובד גוף. בתורה הנלחץ הוא מי שבא מחוץ; כאן הוא בעל מלאכה או חייל שמחזיק אדמה מן המלך.
 - **הערות:** "איש־הכלי" מוכר מן החוקים החתיים: אדם שעובד או לוחם בכליו ומחזיק תמורתם שדות (HL1 203–219). המדבר הוא המלך, והוא פונה אל נכבדיו (22).
 
 ### 4
 `apē⸢=ya katt⸣a[n] dameškiwan dāir`
-> וגם הם – מתחתם – החלו ללחוץ.
-- **פירוק:** `apē⸢=ya` – apa- "that one", nom. pl. + =ya "too" ("וגם הם"); `katt⸣a[n]` – kattan "below, under" ("מתחתם"); `dameškiwan dāir` – tamašš- "press", iterative supine + dai- "begin", pret. 3pl ("החלו ללחוץ").
-- **הערות:** "הם" יכולים להיות אנשי הכלי, שלמדו ללחוץ את מי שמתחתם. *kattan* הוא "למטה, מתחת", וגם "בחשאי": הקריאה אינה ודאית.
+> וגם הם, למטה, החלו ללחוץ.
+- **פירוק:** `apē⸢=ya` – apa- "that one", nom. pl. + =ya "too" ("וגם הם"); `katt⸣a[n]` – kattan "below, under" ("למטה"); `dameškiwan dāir` – tamašš- "press", iterative supine + dai- "begin", pret. 3pl ("החלו ללחוץ").
+- **הערות:** "הם" הם כנראה אנשי הכלי, והנלחצים אינם נזכרים. *kattan* הוא "למטה, מתחת", וגם "בחשאי": הקריאה אינה ודאית. HPM משלים "את מי שמתחתם".
 
 ### 5
 `kiššan *AWĀT* ABI⸢=YA⸣ paḫšanutten`
-> כך את דבר אבי שמרתם?
+> כך שמרתם את דבר אבי?
 - **פירוק:** `kiššan` – kiššan "thus" ("כך"); `*AWĀT* ABI⸢=YA⸣` – AWĀTU "word" + ABU "father" + -YA "my" ("דבר אבי"); `paḫšanutten` – paḫšanu- "guard, keep", pret. 2pl (or imp. 2pl) ("שמרתם").
 - **תרגומים:** HPM: "Habt ihr so das Wort meines Vater bewahrt?" – כמונו, עבר ובשאלה.
-- **הערות:** הצורה יכולה להיות גם ציווי ("כך את דבר אבי שִׁמְרוּ!"). קראנו עבר, בשאלה של תוכחה, כי בסוף (34) חוזר משפט דומה אחרי רשימת המעשים הרעים.
+- **הערות:** הצורה יכולה להיות גם ציווי ("כך שִׁמְרוּ את דבר אבי!"). קראנו עבר, בשאלה של תוכחה, כי בסוף (34) חוזר משפט דומה אחרי רשימת המעשים הרעים.
 
 ### 6
 `tákku šumeš natta šaktēni`
@@ -41,25 +41,25 @@
 > והוא יאמר לכם את דבר אבי?
 - **פירוק:** `nu=šmaš` – nu + =šmaš "to you" ("ו… לכם"); `me-ma-i` – mema- "say", pres. 3sg ("יאמר"); `A-WA-AT A-BI-YA` – AWĀTU "word" + ABU "father" + -YA "my" ("דבר אבי").
 - **תרגומים:** HPM: "Für euch gilt das Wort meines Vaters!".
-- **הערות:** המלך אינו מצטט את דבר אביו: הוא אומר היכן אפשר למצוא אותו, בפי זקן אחד. מי שלא יודע – לא שאל.
+- **הערות:** המלך אינו מצטט את דבר אביו: הוא אומר היכן אפשר למצוא אותו, בפי זקן אחד.
 
 ## § 3′ – מה שלקח תָּשׁ
 
 ### 9
 `{m}Tāš LÚ-iš {URU}Kūluppa ŠŪT {m}Šar-ka {m}Nunnu {m}Mūwa {m}Ḫurmel {m}Kūk-ku {m}Zūru V {LÚ.MEŠ}NAŠI ṢIDITI=ŠU I UDU I TÚG I {TÚG}ḫištani III KABALLUM III puššaleš III TAPAL {KUŠ}E.SIR I zipáttanni Ì.ŠAḪ DÙG.GA V GA.KIN.AG V EMṢÚ VI PA ZÌ.DA ZÍZ ANA NINDA.KASKAL da-aš-ki-iz-zi`
-> תָּשׁ, איש קוּלוּפָּה, (מן) האנשים של שַׁרְקָה – נוּנּוּ, מוּוָה, חוּרְמֶל, קוּקּוּ, זוּרוּ, חמישה נושאי הצידה שלו – שה אחד, בגד אחד, חִישְׁתָּנִי אחד, שלושה קַבַּלִּי, שלוש חותלות, שלושה זוגות נעליים, זִיפַּטַּנִּי אחד של שומן־חזיר טוב, חמש גבינות, חמש קיבות, שישה פָּרִיס קמח כוסמת ללחם־הדרך – הוא לוקח.
-- **פירוק:** `{m}Tāš` – Tāš, personal name ("תש"); `LÚ-iš {URU}Kūluppa` – LÚ "man" + Kuluppa ("איש קולופה"); `ŠŪT {m}Šar-ka` – ŠŪT "those of" + Šarka, personal name ("האנשים של שרקה"); `{m}Nunnu … {m}Zūru` – five personal names ("נונו … זורו"); `V {LÚ.MEŠ}NAŠI ṢIDITI=ŠU` – NĀŠI ṢIDĪTI "carrier of provisions", pl. + -ŠU "his" ("חמישה נושאי הצידה שלו"); `UDU` – UDU "sheep" ("שה"); `TÚG` – TÚG "garment" ("בגד"); `{TÚG}ḫištani` – ḫištani-, a garment ("חישתני"); `KABALLUM` – KABALLU, a garment, perhaps leggings ("קבלי"); `puššaleš` – puššali- "leg wrapping" ("חותלות"); `III TAPAL {KUŠ}E.SIR` – TĀPAL "pair" + E.SIR "shoe" ("שלושה זוגות נעליים"); `zipáttanni` – zipattani-, a small measure ("זיפטני"); `Ì.ŠAḪ DÙG.GA` – "good lard" ("שומן־חזיר טוב"); `GA.KIN.AG` – "cheese" ("גבינות"); `EMṢÚ` – EMṢU "rennet" ("קיבות"); `VI PA ZÌ.DA ZÍZ` – PARĪSU + ZÌ.DA "flour" + ZÍZ "emmer" ("שישה פריס קמח כוסמת"); `ANA NINDA.KASKAL` – "for bread of the road" ("ללחם־הדרך"); `da-aš-ki-iz-zi` – dā- "take", iterative pres. 3sg ("הוא לוקח").
+> תָּשׁ, איש קוּלוּפָּה, (מן) האנשים של שַׁרְקָה – נוּנּוּ, מוּוָה, חוּרְמֶל, קוּקּוּ, זוּרוּ, חמישה נושאי הצידה שלו – שה אחד, בגד אחד, חִישְׁתָּנִי אחד, שלושה קַבַּלִּי, שלוש חותלות, שלושה זוגות נעליים, זִיפַּטַּנִּי אחד של שומן־חזיר טוב, חמש גבינות, חמש קיבות(?), שישה פָּרִיס קמח כוסמת ללחם־הדרך – הוא לוקח.
+- **פירוק:** `{m}Tāš` – Tāš, personal name ("תש"); `LÚ-iš {URU}Kūluppa` – LÚ "man" + Kuluppa ("איש קולופה"); `ŠŪT {m}Šar-ka` – ŠŪT "those of" + Šarka, personal name ("האנשים של שרקה"); `{m}Nunnu … {m}Zūru` – five personal names ("נונו … זורו"); `V {LÚ.MEŠ}NAŠI ṢIDITI=ŠU` – NĀŠI ṢIDĪTI "carrier of provisions", pl. + -ŠU "his" ("חמישה נושאי הצידה שלו"); `UDU` – UDU "sheep" ("שה"); `TÚG` – TÚG "garment" ("בגד"); `{TÚG}ḫištani` – ḫištani-, a garment ("חישתני"); `KABALLUM` – KABALLU, a garment, perhaps leggings ("קבלי"); `puššaleš` – puššali- "leg wrapping" ("חותלות"); `III TAPAL {KUŠ}E.SIR` – TĀPAL "pair" + E.SIR "shoe" ("שלושה זוגות נעליים"); `zipáttanni` – zipattani-, a small measure ("זיפטני"); `Ì.ŠAḪ DÙG.GA` – "good lard" ("שומן־חזיר טוב"); `GA.KIN.AG` – "cheese" ("גבינות"); `EMṢÚ` – EMṢU "rennet(?)" ("קיבות"); `VI PA ZÌ.DA ZÍZ` – PARĪSU + ZÌ.DA "flour" + ZÍZ "emmer" ("שישה פריס קמח כוסמת"); `ANA NINDA.KASKAL` – "for bread of the road" ("ללחם־הדרך"); `da-aš-ki-iz-zi` – dā- "take", iterative pres. 3sg ("הוא לוקח").
 - **תרגומים:** HPM: "Von denen, (die unter der Aufsicht) von Šarka (sind) - nämlich Nunnu, Muwa, Ḫurmel, Kukku und Zuru, seine … Verpflegungslieferanten - nimmt Taš". לפי HPM תיקנו: *ŠŪT* הוא "האנשים של שַׁרְקָה", ואז השמות הם בדיוק חמישה, כמספר נושאי הצידה. *EMṢU* – HPM: "Sauerteig"; אנו "קיבות" (להעמדת הגבינה), כמו PB 202.
-- **הערות:** שַׁרְקָה הוא כנראה אדונם של החמישה, ותָּשׁ בא מן החוץ ולוקח מהם. הפועל (*-šk-*) אומר שזה דרכו: שוב ושוב, בכל יציאה לדרך. המלך מונה הכול, עד הקיבה והחותלות: כך נראה לחץ כשסופרים אותו.
+- **הערות:** שַׁרְקָה הוא כנראה אדונם של החמישה, ותָּשׁ בא מן החוץ ולוקח מהם. הפועל (*-šk-*) אומר שזה דרכו, לא פעם אחת.
 - **הערת שוליים:** רשימת הצידה שתָּשׁ לוקח לדרך מחמישה נושאי צידה, אנשיו של אדם אחר.
 
 ## § 4′ – השי והשדה
 
 ### 10
 `ki=ma ḫénkuwaš=šaš L NINDA{ḪI.A} X.TA.ÀM`
-> ואילו זה – של השי שלו: חמישים לחמים, של עשרה כל אחד,
-- **פירוק:** `ki=ma` – ka- "this" + =ma ("ואילו זה"); `ḫénkuwaš=šaš` – ḫenk- "offer, present", verbal noun gen. + =šaš "his" ("של השי שלו"); `L NINDA{ḪI.A}` – 50 + NINDA "bread", pl. ("חמישים לחמים"); `X.TA.ÀM` – "ten each" ("של עשרה כל אחד").
-- **הערות:** "של עשרה": כנראה עשרה לחמים ממידת קמח אחת, או במשקל עשרה; המידה אינה נאמרת.
+> וזה – של השי שלו: חמישים לחמים, עשרה־עשרה,
+- **פירוק:** `ki=ma` – ka- "this" + =ma ("וזה"); `ḫénkuwaš=šaš` – ḫenk- "offer, present", verbal noun gen. + =šaš "his" ("של השי שלו"); `L NINDA{ḪI.A}` – 50 + NINDA "bread", pl. ("חמישים לחמים"); `X.TA.ÀM` – "ten each" ("עשרה־עשרה").
+- **הערות:** "עשרה־עשרה": חמישים הם חמש פעמים עשרה, כמספר נושאי הצידה שב־9; כנראה עשרה מכל אחד (כך HPM). אפשר גם לחמים של עשרה (מידה שאינה נאמרת).
 
 ### 11
 `É-az I LÚ I MUNUS katti=šši iēnta`
@@ -68,8 +68,8 @@
 
 ### 12
 `Ù I kapunu A.ŠÀ parā dāš`
-> וקַפּוּנוּ אחד של שדה הוא לקח לו.
-- **פירוק:** `Ù` – U "and" ("ו־"); `I kapunu` – kapunu-, a measure of land ("קפונו אחד"); `A.ŠÀ` – A.ŠÀ "field" ("שדה"); `parā dāš` – parā dā- "take out, take for oneself", pret. 3sg ("הוא לקח לו").
+> וקַפּוּנוּ אחד של שדה הוא לקח (לו).
+- **פירוק:** `Ù` – U "and" ("ו־"); `I kapunu` – kapunu-, a measure of land ("קפונו אחד"); `A.ŠÀ` – A.ŠÀ "field" ("שדה"); `parā dāš` – parā dā- "take out, pick out", pret. 3sg ("הוא לקח").
 - **הערות:** הרשימה עולה: תחילה צידה ובגדים, אחר כך שי, אחר כך אנשים מן הבית, ולבסוף אדמה.
 
 ## § 5′ – כאשר אבי קורא לאספה
@@ -79,14 +79,14 @@
 > כאשר אבי קורא לאספה,
 - **פירוק:** `mān` – mān "when" ("כאשר"); `ABI` – ABU "father", "my father" ("אבי"); `tuliyaš` – tuliya- "assembly", d.-l. pl. ("לאספה"); `halzai` – ḫalzai- "call", pres. 3sg ("קורא").
 - **תרגומים:** HPM: "(Jedes Mal,) wenn mein Vater die tuliya einberief" – בעבר; הפעלים בחתית בהווה, ושמרנו עליו.
-- **הערות:** *tuliyaš* ברבים: "לאספות". הבן מדבר על אביו בהווה: דבר האב עומד בתוקפו.
+- **הערות:** *tuliyaš* ברבים: "לאספות". הבן מדבר על אביו בהווה.
 
 ### 14
 `nu=šmaš gullakkuwan šaḫzi`
 > והוא דורש בכם אחר *דבר מאוס* –
 - **פירוק:** `nu=šmaš` – nu + =šmaš "you, among you" ("ו… בכם"); `gullakkuwan` – gullakkuwa- "loathsome thing" ("דבר מאוס"); `šaḫzi` – šanḫ- "seek", pres. 3sg ("דורש").
 - **תרגומים:** HPM: "Verfehlungen bei euch untersuchte" – עבירות.
-- **הערות:** *gullakkuwan* נמצא כאן בלבד; TLHdig: "Scheußlichkeit". האב בודק את הנכבדים עצמם, ובפומבי, באספה.
+- **הערות:** *gullakkuwan* נמצא רק כאן וב־KS 8.7, על שערה באגן המלך; TLHdig: "Scheußlichkeit". האב בודק את הנכבדים עצמם, ובפומבי, באספה.
 
 ### 15
 `natta {LÚ.MEŠ}NAŠI ṢIDITI=KUNŪ`
@@ -106,9 +106,9 @@
 
 ### 18
 `ta LUGAL-i kardimiyatuš píšketteni`
-> ולמלך זעם אתם נותנים."
+> ולמלך אתם נותנים זעם."
 - **פירוק:** `ta` – ta "and" (Old Hittite) ("ו־"); `LUGAL-i` – LUGAL "king", d.-l. sg. ("למלך"); `kardimiyatuš` – kartimmiyatt- "anger", acc. pl. ("זעם"); `píšketteni` – pai- "give", iterative pres. 2pl ("אתם נותנים").
-- **הערות:** "זעם" כתוב ברבים: "זעמים" שוב ושוב. מי שלוחץ את הקטן נותן משהו למלך – כמו מס; רק שזה כעס.
+- **הערות:** "זעם" כתוב ברבים ("זעמים"), והפועל בצורה של פעולה חוזרת. "לתת זעם" הוא להכעיס.
 
 ## § 6′ – גם אתה כלי, גם הוא כלי
 
@@ -133,7 +133,7 @@
 
 ### 22
 `natta=šamaš {LÚ.MEŠ}DUGUD-aš tuppí ḫazzian ḫarzi`
-> הלוא לכם, לנכבדים, לוח חרט:
+> הלוא לכם, לנכבדים, לוח חָרַט:
 - **פירוק:** `natta=šamaš` – natta "not", in a rhetorical question + =šmaš "for you" ("הלוא לכם"); `{LÚ.MEŠ}DUGUD-aš` – LÚ.DUGUD "dignitary", d.-l. pl. ("לנכבדים"); `tuppí` – tuppi- "tablet" ("לוח"); `ḫazzian ḫarzi` – ḫazziya- "prick, incise", part. + ḫar(k)- "have", pres. 3sg ("חרט").
 - **הערות:** *ḫazziya-* הוא לדקור או לחבוט; כתב יתדות הוא נעיצות של קנה בטיט. "יש לכם את זה בכתב".
 
@@ -153,7 +153,6 @@
 - **פירוק:** `nu ŠA {LÚ}MÁŠDA` – nu + ŠA "of" + LÚ.MÁŠ.DA "poor man" ("ו… של המסכן"); `ēšḫar=šet` – ēšḫar "blood" + =šet "his" ("דמו"); `natta` – natta "not" ("אינכם"); `šanhišketteni` – šanḫ- "seek, demand", iterative pres. 2pl ("דורשים").
 - **תרגומים:** HPM: "den Amen lasst ihr keine Gerechtigkeit widerfahren" – לפי העניין; בחתית "דמו".
 - **הקבלה:** [equivalent] תהילים ט:יג – `כִּי-דֹרֵשׁ דָּמִים אוֹתָם זָכָר; לֹא-שָׁכַח צַעֲקַת עֲנָיִים` (תהילים ט:יג): "לדרוש דם" של עני, אותו צירוף. בתהילים אלוהים הוא הדורש; כאן זה חוב של פקידים, והמלך דורש אותו מהם. [cognate] קוהלת ט:טו – `אִישׁ מִסְכֵּן חָכָם` (קוהלת ט:טו): הסימנים *MÁŠ.DA* כותבים את האכדית *muškēnu*, אחותה של המילה העברית.
-- **הערות:** לשם כך נשלחו: לעבור בארץ ולחקור את דמו של מי שאין לו מי שידבר בעדו.
 - **הערת שוליים:** "לדרוש דם" פירושו לחקור מוות ולתבוע את מי שגרם לו; השוו `כִּי-דֹרֵשׁ דָּמִים אוֹתָם זָכָר` (תהילים ט:יג).
 
 ## § 7′ – העשיר והעני
@@ -208,14 +207,14 @@
 
 ### 34
 `nu kiššan AWĀT ABI=YA arḫān ḫartenī`
-> כך את דבר אבי *קיימתם*?
+> כך *קיימתם* את דבר אבי?
 - **פירוק:** `nu kiššan` – nu + kiššan "thus" ("כך"); `AWĀT ABI=YA` – AWĀTU "word" + ABU "father" + -YA "my" ("דבר אבי"); `arḫān ḫartenī` – arḫān, unclear, perhaps a participle + ḫar(k)- "have", pres. 2pl ("קיימתם").
 - **תרגומים:** HPM: "So habt ihr das Wort meines Vaters erfüllt?". לפי HPM תרגמנו.
 - **הערות:** *arḫān* אינו ברור; "קיימתם" הוא לפי HPM וההקשר. אפשר גם "סבבתם" (מן *arḫai-* "לעבור סביב"), או "אתם מחזיקים את דבר אבי הלאה מכם" (מן *arḫa* "הלאה"). כך או כך המשפט מקביל ל־5, והוא האשמה.
 
 ### 35
 `kinun ⸢kā⸣š kiššan īššai`
-> עתה זה כך עושה:
+> עתה זה עושה כך:
 - **פירוק:** `kinun` – kinun "now" ("עתה"); `⸢kā⸣š` – ka- "this one", nom. sg. c. ("זה"); `kiššan` – kiššan "thus" ("כך"); `īššai` – išša- "do", pres. 3sg ("עושה").
 - **תרגומים:** HPM: "Jetzt wird hier folgendermaßen verfahren" – סתמי.
 

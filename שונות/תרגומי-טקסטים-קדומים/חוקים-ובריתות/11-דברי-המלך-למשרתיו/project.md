@@ -15,7 +15,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 ## Proposals
 
 ### Translator, RD (2026-12-26; 34 clauses; the German was opened after all 34 lines were saved)
-**Fixed strings:** `נושאי הצידה שלו / שלכם` ({LÚ}*NAŠI ṢIDITI*) 9, 15, 17, 26, 36; `כך את דבר אבי …?` 5, 34; `"הנה,` (*kāšatta=wa*) 16, 23; the root `לחץ` (*tamašš-*) 3, 4, 17.
+**Fixed strings:** `נושאי הצידה שלו / שלכם` ({LÚ}*NAŠI ṢIDITI*) 9, 15, 17, 26, 36; `כך שמרתם / *קיימתם* את דבר אבי?` 5, 34; `"הנה,` (*kāšatta=wa*) 16, 23; the root `לחץ` (*tamašš-*) 3, 4, 17.
 **New renderings:** LÚ {GIŠ}TUKUL `איש־הכלי` (HL1), TUKUL alone, as his standing, `כלי` (19); ŠŪT `האנשים של`; *gullakkuwa-* `*דבר מאוס*` (14; KS 8.7 too); *ḫazziya-* of a tablet `חרט`; *puššali-* `חותלות`; KABALLU `קַבַּלִּי` (HL2 176b.3); *ḫištani-* transliterated; EMṢU `קיבה` (PB 202); *piyanai-* `גמל` (HL1 253, NG 18.3); *ḫenkuwar* `שי`; *ēšḫar šanḫ-* `דרש דם`; *tarna-* `שילח`.
 **Where the line follows HPM's German** (said in the bullet): 9 (Šarka is the master of the five carriers: ours had six names in a row), 15 `הלוא` (ours: "not"), 34 `*קיימתם*` (ours: "went round"). **Where it does not:** 7 (HPM "there will be no old age for you here"; we read "is there no old man here either", who can "say" it in 8), 13–14 (HPM past; the verbs are present), 25 (HPM paraphrases "his blood"), 26 (HPM "his" = the rich man's).
 **Cruxes:** 4 *kattan*; 5 *paḫšanutten* (past or imperative); 14 *gullakkuwan*; 34 *arḫān*.
@@ -46,7 +46,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 | Line | Tag | Bible | Note |
 |---|---|---|---|
 | 1.3 | [equivalent] | תהילים צד:ז; ישעיהו כט:טו | `וַיֹּאמְרוּ לֹא יִרְאֶה-יָּהּ; וְלֹא-יָבִין אֱלֹהֵי יַעֲקֹב` (תהילים צד:ז) … `וַיֹּאמְרוּ מִי רֹאֵנוּ וּמִי יֹדְעֵנוּ` (ישעיהו כט:טו) – אותו משפט בפי מי שעושה רע בסתר. בתהילים הוא נאמר על אלוהים; כאן על המלך, והאלים הם התשובה (1.4). |
-| 1.7 | [equivalent] | שמואל א כו:כ | `כַּאֲשֶׁר יִרְדֹּף הַקֹּרֵא בֶּהָרִים` (שמואל א כו:כ) – אדם נרדף כעוף־סלע בהרים, ובשני המקומות מלך הוא העניין: שם המלך רודף, כאן אליו. |
+| 1.7 | [equivalent] | שמואל א כו:כ | `כַּאֲשֶׁר יִרְדֹּף הַקֹּרֵא בֶּהָרִים` (שמואל א כו:כ) – אדם נרדף כעוף־סלע בהרים, שם המלך הוא הרודף; כאן – אלי המלך. |
 | 2.3 | [divergence] | במדבר ה:כח | `וְאִם לֹא נִטְמְאָה הָאִשָּׁה וּטְהֹרָה הִוא` (במדבר ה:כח) – מים שמבחינים בין טהור לטמא במקום שאין עדים. שם האשה שותה את המים; כאן האיש יורד אל הנהר, והנהר מחליט. |
 | 3.2 | [cognate] | בראשית מ:א | `מַשְׁקֵה מֶלֶךְ מִצְרַיִם וְהָאֹפֶה` (בראשית מ:א) – אותם שני משרתים של מלך, וגם שם הם נשפטים על חטא כלפיו; "משקה" ו"אופה" הם המילים האכדיות *šāqû* ו־*ēpû* שהסימנים כותבים. |
 | 3.9 | [equivalent] | שמואל א ז:ו | `וַיִּשְׁאֲבוּ מַיִם וַיִּשְׁפְּכוּ לִפְנֵי יְהוָה` (שמואל א ז:ו) – מים שנשפכים לפני אל בשעה שמדברים על חטא. שם הפירוש לא נאמר; כאן הוא נאמר בפירוש: כך תישפך הנפש. |

@@ -44,3 +44,11 @@ For OS2 and RD the German stands in `<S>/data/<KEY>--german.txt`: **open it only
 In the project's `project.md`, under `## Proposals`, `### Translator, <KEY>`: the fixed strings with their counts; new renderings (Hittite → Hebrew, lines); pre-set rows you changed, and why; gate or name bugs; cruxes. A **parallels index** in `project.md`: `## Parallels index (<KEY>)`, a table `| Line | Tag | Bible | Note |`, one row per tagged parallel.
 `<folder>/translation--intro-<KEY>.rtl.md`: a `# ` title, then a short Hebrew introduction (what the text is, its tablets, the base, what is left out, how to read the signs); no paragraph opens with bold.
 Report in under 250 words: the numbers, what you decided, what is doubtful.
+
+## 5. What the reviewer of part 1 corrected (do not repeat it)
+44 of 282 lines. Read the "Notable changes" of `review-OS1.md`, `review-OS2.md` (project 10), `review-RD.md`, `review-KS.md` (project 11). In order of frequency:
+1. **The Hittite verb-final order kept in Hebrew** (some twenty lines): inside a tablet line put the verb where Hebrew has it (`אִמְרוּ זאת למלך`, not `למלך זאת אמרו`; `ומי שייקח אחר`, not `ומי שאחר ייקח`).
+2. **Notes that draw a moral or explain a motive**, or say more than the lines, or contradict them: count again before you write "three", "only here", "for one hair". Fewer and shorter notes.
+3. Bare forms heard as other words: vocalize `יֹאבְדוּ`, `יִכְבּוּ`, `מִצֹּאנוֹ` and their like; read the lines alone for exactly this.
+4. Small additions without `( )`; `ואילו` where -*ma* only links; "!" only on an order or a wish.
+5. Reserved words in our own prose (`נביא`, "near" a king with the root קרב).

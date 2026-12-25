@@ -97,7 +97,7 @@ brackets; **never a bracket inside a Hebrew word**. An empty lacuna is `[…]`. 
 
 ## D3. Merged from translator 1 (OS1, OS2, RD, KS; 2026-12-26; accepted by the coordinator; the full tables: the projects' `project.md`, Proposals)
 **Words for the later texts:** *ḫenkan* of a man `מוות` (`מגפה` of a land); `מוות רע ייתנו` (KS 2.6, 4.6, 7.3); *ištarna arḫa* `מן התווך הלאה`; *šannapileš-* `התרוקן`; *kišt-* `כבה`; *luluwai-* `סעד`; *paḫḫur* `אש`; *patalliya-* `כבל`; *išḫiya-* `אסר`; *šešariya-* `סינן`; *tetana-* `שַׂעֲרָה` ★; *maniyaḫḫ-* (to the river) `הפקיד`; *parḫ-* `רדף`;
-*tamašš-* `לחץ`; *gullakkuwa-* `*דבר מאוס*`; *ḫazziya-* of a tablet `חרט`; *piyanai-* `גמל`; *ḫenkuwar* `שי`; LÚ {GIŠ}TUKUL `איש־הכלי`; *zuppari-* `לפיד`; *urki-* `עקבות`; *tekkušš-* `נראה`; *daššeš-* `כבד`; KI.MIN `וכמו כן`; the kitchen's offices in *-(a)la-* `איש־ה…(?)`.
+*tamašš-* `לחץ`; *gullakkuwa-* `*דבר מאוס*`; *ḫazziya-* of a tablet `חָרַט` (shared with *gulš-* / GUL-*ašš-* `חרט`, `חקוק`: both scratch the clay, and Hebrew has no third word; the bullet names the verb); *piyanai-* `גמל`; *ḫenkuwar* `שי`; LÚ {GIŠ}TUKUL `איש־הכלי`; *zuppari-* `לפיד`; ANA … *menaḫḫanda* with a verb of pouring `אל`; X.TA.ÀM "X each"; *urki-* `עקבות`; *tekkušš-* `נראה`; *daššeš-* `כבד`; KI.MIN `וכמו כן`; the kitchen's offices in *-(a)la-* `איש־ה…(?)`.
 **Formulas:** `ונוסף על כך: אתם, אשר X (אתם)`; `ולאחר מכן ייוודע (הדבר)`; `כה (אומר) X:`; `אני, המלך`; `X היו יראים!` with *uddani* `בדבר X`; the pair `יטהר` / `ייטמא`.
 
 ## H2. Names (machine-read; our keys only)
