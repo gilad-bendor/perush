@@ -196,11 +196,17 @@ def segments(key):
     return problems, notes, out
 
 
+# bare words that the reviewers heard as other words (thither, quickly, whether, the morning, lost, asleep); vocalized they pass
+MISHEARD = re.compile(r'(?<![א-ת])(לשם קרא|מהר מ[ָ]?ג|מהר מ[ֶ]?לוח|האם|הבוקר|איבד|ישנה|אשר שמו אוצר|מלכו)(?![ְ-ׇא-ת])')
 _verify = ct.verify
 
 
 def verify(key, strict=False):
     ok = _verify(key, strict)
+    for lab, e in entries(key)[1].items():
+        for m in MISHEARD.finditer((e['heb'] or [''])[0]):
+            ok = False
+            print(f'  - {lab}: heard as another word, vocalize: {m.group()}')
     if key in CASE:
         p, n, _ = segments(key)
         for x in p:
@@ -286,6 +292,7 @@ def selftest():
     t(not gate('NSA', 'הנביא אמר', 'niĝir'), 'prophet reserved')
     t(gate('U1', 'חמישה כדי שכר לו', 'kas-ni 7 dug'), 'kas')
     t(gate('EN', 'את המצבה עקר', 'na-ru₂-a-bi i₃-pad'), 'stele')
+    t(MISHEARD.search('לשם קרא לו') and MISHEARD.search('האם ננשה') and not MISHEARD.search('לְשֵׁם קרא לו, הָאֵם, מַלְכּוֹ'), 'misheard words')
     for k in CASE:
         t(all(x[1] for x in ct.source(k)) and len({x[0] for x in ct.source(k)}) == len(ct.source(k)), f'{k} units')
         t(sum(len(u) for _, u in units(k)) == sum(len(rows(x)) for x in CASE[k]), f'{k} covers every case line')
