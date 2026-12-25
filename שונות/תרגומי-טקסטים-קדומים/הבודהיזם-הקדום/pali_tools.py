@@ -381,8 +381,9 @@ def check_line(label, text, heb):
     for he, _ in T["R"]:
         m = re.search(W0 + f"(?:{he})" + W1, h)
         if m: out.append(f"reserved: `{m[0].strip()}` never stands in a line")
+    if re.search(r"\bma\b|^ma[a-z]*(etha|ittha)", t) and " אל " in " " + re.sub(r"[^א-ת֑-ׇ ]", " ", raw) + " ": out.append("trap: is `אל` here the prohibition `אַל` (Pali mā)? write `אַל`, or `אֶל`")
     for he, src in T["G"]:
-        m = re.search(W0 + f"(?:{he})" + W1, h)
+        m = re.search(W0 + f"(?:{he})" + W1, re.sub(r"\([^)]*\)", "", h))  # an added word needs no licence
         if m and not re.search(src, t): out.append(f"gated: `{m[0].strip()}` only for /{src}/")
     for he, _ in T["T"]:
         if re.search(rf"(?<![א-ת֑-ׇ])(?:{he})(?![א-ת֑-ׇ])", raw): out.append(f"trap: vocalize `{he}`")

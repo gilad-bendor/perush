@@ -58,7 +58,7 @@ Hebrew already has three of these words, in their Sanskrit shape; a transcriptio
 | *rāga* / *dosa* (*dveṣa*) / *moha* | `תאווה` / `שנאה` / `תעייה` | *moha* ≠ `מבוכה` | the three fires; `מבוכה` is "embarrassment" today; *mūḷha* `תועה`. *dosa* (*doṣa*) "fault" `פגם` (356–359: a pun, for the note) |
 | *lobha*, *icchā*, *nandī*, *rati*, *pema*, *piya* | `חמדנות`, `רצייה`, `עליצות`, `הנאה` (*ramati* `נהנה`), `אהבה`, `אהוב` | *priya* = | |
 | *kodha* / *vera* / *verī* | `כעס` / `איבה` / `אויב` | | *avera* `אי־איבה` |
-| *soka* / *bhaya* | `צער` (verb `שרוי בצער`; never `מצטער`, "sorry") / `פחד` | = | |
+| *soka* / *bhaya* | `צער` (*asoka* `חסר־צער`, *sokī* `השרוי בצער`; the verb *socati* `דאב`; never `מצטער`, "sorry") / `פחד` | = | |
 | *māna* / *makkha* | `גאווה` / `זלזול` | | |
 | *pāpa* / *puñña* (*puṇya*) | `רע` / `זכות`, pl. `זכויות` | *puṇya* ≠ `כשר` | in the Upaniṣads the fit act; here a store that a man gathers and that waits for him after death (118, 220) |
 | *kusala* | `הראוי` | = (TU) | 44: `המיומן` |
@@ -93,12 +93,12 @@ Hebrew already has three of these words, in their Sanskrit shape; a transcriptio
 | *appamāda*, *appamatta*, *na-ppamajjati* | `שקידה`, `שוקד`, `שקד` | `ערנות` (*jāgara* is `ער`), `זהירות` | literally "non-neglect": the note says that the Pali word is a negation. `שקד` is both "wakes" and "persists" |
 | *pamāda*, *pamatta*, *pamajjati* | `רשלנות`, `מתרשל`, `התרשל` | | the Taittirīya Upaniṣad's `תתרשל` |
 | *sati*, *satimā*, *sata* | `קשב`, `קשוב` | `זיכרון` | the word also means memory |
-| *viriya*, *āraddhaviriya* / *uṭṭhāna* | `מאמץ`, `נחוש במאמץ` / `התעוררות לפעולה` | | |
+| *viriya*, *āraddhaviriya* / *uṭṭhāna* | `מאמץ`, `נחוש במאמץ` / `קימה לפעולה`, `הקם לפעולה` | | |
 | *kusīta*, *alasa* | `עצל`, `עצלן` | | |
 | *āsava*, *khīṇāsava*, *anāsava* | `זליגות`, `שזליגותיו כלו`, `חסר־זליגות` | "taints" | what oozes, as from a sore |
 | *sota* / *ogha* | `זרם` / `שטף` | | |
 | *upādāna*, *anupādāya* / *ādāna* | `אחיזה`, `בלי אחיזה` / `נטילה` | | |
-| *saṁyojana* / *gantha* / *bandhana* / *saṅga* | `כבל` / `קשר` / `כבלי־…`, `מוסרות` / `היצמדות` | | |
+| *saṁyojana* / *gantha* / *bandhana* / *saṅga* | `כבל` / `קשר` / `מוסרות` / `היצמדות` | | |
 | *akiñcana* | `שאין לו דבר` | | |
 | *saṅkhāra* / *visaṅkhāra*, *visaṅkhata* / *khandha* | `צירוף`, pl. `צירופים` / `פירוק הצירופים`, `פורק` / `צֶבֶר` | `הרכבות` ("trains") | what is put together |
 | *anicca* | `לא קבוע` | | |
@@ -191,7 +191,7 @@ A gated word stands only where the Pali has its counterpart (regex on the Pali w
 | G | `פרוש\|פרושים\|פרישות` | `saman\|samann` |
 | G | `שקידה\|שוקד\|שוקדים\|שקד\|שקוד` | `appam\|pam[ajd]` |
 | G | `רשלנות\|מתרשל\|מתרשלים\|התרשל\|יתרשל\|תתרשל` | `pama[djt]\|pamaj` |
-| G | `לב\|לבבות` | `citt\|cet[aeo]\|suhajj` |
+| G | `לב\|ליב\|לבבות` | `citt\|cet[aeo]\|suhajj` |
 | G | `מחשבה\|מחשבת` | `man[aeo]` |
 | G | `אלמוות` | `amat` |
 | G | `אמת\|אמיתות` | `sacc` |
@@ -216,7 +216,6 @@ A gated word stands only where the Pali has its counterpart (regex on the Pali w
 | T | `פרוש\|הפרוש\|לפרוש\|ופרוש` | "spread out, sliced" |
 | T | `כבו` | "extinguish!" |
 | T | `צמא\|הצמא\|בצמא\|לצמא\|והצמא\|וצמא` | "thirsty": the noun is `צָמָא` |
-| T | `אל\|ואל` | "to": `אֶל`, `אַל`, `אֵל` |
 | T | `הזקן` | "the beard" |
 | T | `צבר` | "cactus, native-born": `צֶבֶר` |
 
@@ -271,3 +270,11 @@ Also to be heard at the reading of the Hebrew alone: `מצטער` "sorry"; `מט
 | ok | tamahaṁ brūmi brāhmaṇaṁ | לו אני קורא ברהמין. |
 
 ## 10. Merged from the translators and the reviewers (by part)
+The prohibition is always `אַל`, the god `אֵל`; "to" is a bare `אל` (since 2026-12-25), unless one of the others stands in the line.
+### 10.1 D1–D6 (translator; merged 2026-12-25; decisions in `1-דהמפדה/notes--D1.md`)
+- **Four verbs of pain, kept apart:** *socati* `דאב`, *vihaññati* `התייסר`, *tappati* `נכווה`, *anutappati* `התחרט`. **Of joy:** *modati* `שמח`, *pamodati* `צהל`, *nandati*, *abhinandati* `עלץ`, *ramati* `נהנה`; *pīti* `עונג`.
+- *viharati* `חי` of a way of living, `שכן` of a place (98; 197–199 beside *jīvati* `חי`); *carati* `הלך`, `נהג`; *sukhaṁ seti* `שוכב בנחת`; *bhajati* `דבק ב־`; *cajati* `ויתר`; *anuyuñjati* `התמסר ל־`; *avekkhati* `הביט`; *adhigacchati* `הגיע אל`, *pappoti* `השיג`, *vindati* `מצא`, *nigacchati* `ירד אל`; *pasahati* `הכריע`; *phusati* `נגע`; *paccati* `הבשיל`, *vipāka* `הבשלה`.
+- *paduṭṭha* `מושחת`; *pajā* `ההמון`, *jana* `אנשים`, *manussa* `בני אדם`, *puthujjana* `פשוטי העם`, *macca* `בן־תמותה`, *nara* `אדם`; *pathavī* `ארץ`, *raṭṭha* `ממלכה`, *-dheyya* `תחום`; *pāra* `העבר שמנגד`, *tīra* `גדה`; *sāra* `עיקר`, *asāra* `לא־עיקר`; *saṅkappa* `כוונה`; *gocara* `מרעה`; *sammā* / *micchā* `נכון` / `מוטעה`;
+  *vajja* `דופי`; *kasāva* `חלאה`, *kāsāva* `הבגד החום`; *yasa* `כבוד` (the Upaniṣads' *yaśas*); *pūjā* `הוקרה`, *sakkāra* `כיבודים`, *issariya* `שררה`; *nindā* / *pasaṁsā* `גנאי` / `שבח`; *viveka* `התבודדות`; *kaṇha* / *sukka* `אפל` / `בהיר`; *vasa* `מרות`; *sambodhi* `ההתעוררות`; *daḷha* `איתן`; *parakkama* `חתירה`; *yojana* `פרסה`;
+  *dhammika* `איש דהרמה`; *saddhamma* `הדהרמה הטובה`; *parinibbuta* `כבוי כליל`.
+- **Strings that come back:** 47b = 287b; 61b, second pāda = 330a (`אין חֲבֵרוּת לדרך עם פתי`); 80 = 145 but for the last word; 69a, second pāda = 119a (`כל עוד אין הרע מבשיל`); 68a = 314b (`שהעושה אותו אינו מתחרט אחריו`); 37b = 276b (`ממוסרות מָארָה`); 59b = 187b (`תלמידו של הבודהה השלם`).
