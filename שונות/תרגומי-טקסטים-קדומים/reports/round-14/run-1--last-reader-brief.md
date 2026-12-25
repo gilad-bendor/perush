@@ -24,3 +24,6 @@ Read the changed lines again in their context, for new misreadings. Then `build 
 
 ## Deliver
 `<P>/review-last-reading-<n>.md`: per KEY how many places noted, how many `>` lines (running) and table rows changed; the notable ones (at most fifteen, before → after, why); what was left and why; every changed label or row; **a list of the misheard words, bare form → what it was heard as** (they become traps in the verifier). Report in under 350 words.
+
+## What the first last reader found (EB1–EB5; for the second)
+His report: `<P>/review-last-reading-1.md` ("Notable changes", "For reader 2", "Misheard words"); **open it only after your step 1**. The kinds of faults, to listen for: a noun with a glued `ב`, `ל`, `כ` heard as another word (`לטיפול בריאות` "health care"); a construct pair heard as a pronoun or a preposition (`מי חרוב` "who", `תוך צדפה` "within"); `להביא ל…` and other translated grammar; an "it" without an owner; a passive that nobody says.
