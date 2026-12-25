@@ -28,6 +28,7 @@ BOOKS = ['בראשית', 'שמות', 'ויקרא', 'במדבר', 'דברים', '
          'עזרא', 'נחמיה', 'דברי הימים א', 'דברי הימים ב']
 VAL = dict(zip('אבגדהוזחטיכלמנסעפצקרשת', [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300, 400]))
 REF = re.compile(r'\((' + '|'.join(sorted(map(re.escape, BOOKS), key=len, reverse=True)) + r') ([א-ת"״׳\']+):([א-ת"״׳\']+)')
+REFTEXT = re.compile(REF.pattern[2:])
 TAG = re.compile(r'\[(equivalent|divergence|absent|cognate)[^\]]*\]')
 
 
@@ -65,6 +66,8 @@ def rows(key):
             t = TAG.match(seg)
             tag = t.group(0) if t else ""
             refs = ["%s %s:%s" % m.groups() for m in REF.finditer(seg)]
+            if not refs:  # a verse named only in the running text, not as "(reference)"
+                refs = ["%s %s:%s" % m.groups() for m in REFTEXT.finditer(re.sub(r"`[^`]*`", "", seg))]
             out.append([lab, f"`{cell(src, 120)}`", cell(heb, 120), "; ".join(dict.fromkeys(refs)) or "–", tag,
                         cell(seg[len(tag):] if tag else seg)])
     return out

@@ -97,8 +97,8 @@
 
 ### 243a
 `Tato malā malataraṁ, | avijjā paramaṁ malaṁ;`
-> וכתם גדול מן הכתמים האלה – אי־הידיעה, הכתם העליון;
-- **פירוק:** `tato` – *tato* "than that" ("האלה"); `malā` – *mala* abl. sg. ("מן הכתמים"); `malataraṁ` – *malatara*, comparative of *mala*, nom. sg. ("כתם גדול"); `avijjā` – *avijjā*, *a-* + *vijjā* "knowledge", nom. sg. ("אי־הידיעה"); `paramaṁ` – *parama* nom. sg. ("העליון"); `malaṁ` – *mala* nom. sg. ("הכתם").
+> וכתם גדול יותר מן הכתמים האלה – אי־הידיעה, הכתם העליון;
+- **פירוק:** `tato` – *tato* "than that" ("האלה"); `malā` – *mala* abl. sg. ("מן הכתמים"); `malataraṁ` – *malatara*, comparative of *mala*, nom. sg. ("כתם גדול יותר"); `avijjā` – *avijjā*, *a-* + *vijjā* "knowledge", nom. sg. ("אי־הידיעה"); `paramaṁ` – *parama* nom. sg. ("העליון"); `malaṁ` – *mala* nom. sg. ("הכתם").
 
 ### 243b
 `Etaṁ malaṁ pahantvāna, | nimmalā hotha bhikkhavo.`

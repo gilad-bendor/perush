@@ -385,6 +385,7 @@ the Standard Babylonian texts, Round 12 run 5, 2026-12-23). The key findings of 
 | ישעיהו מג:כה |  SS5 10 | *lumnu šū šupṭir eṭir napišta pusus ina zumrīya* | את הרוע ההוא הַפְטֵר, חַלֵּץ את הנפש, מְחֵה (אותו) מגופי! | ישעיהו מג:כה | [equivalent] | to wipe away |
 | ישעיהו מג:כה |  SS5 10 | *lumnu šū šupṭir eṭir napišta pusus ina zumrīya* | את הרוע ההוא הַפְטֵר, חַלֵּץ את הנפש, מְחֵה (אותו) מגופי! | ישעיהו מג:כה | [divergence] | there sin, from memory; here evil, from the body |
 | ישעיהו מד:ו |  ESM 26 | *ninšīku mummu bān kal šumīšu ša ullânuššu naphar mimmāma lā ippatqu* | נִנְשִׁיכּוּ, מוּמּוּ, בונה כל אשר לו שם, אשר מבלעדיו לא עוצב דבר מן הכול; | ישעיהו מד:ו | [equivalent] | "apart from him": no god there, nothing made here |
+| ישעיהו מה:א |  EB 42 | *[ ...  š]arra  migir () ilī  tanabbi* | […] למלך, הרצוי לאלים, אתה קורא בשם, | – | [equivalent] | `לִמְשִׁיחוֹ לְכוֹרֶשׁ` … `וָאֶקְרָא לְךָ בִּשְׁמֶךָ` (ישעיהו מה:א, ד). |
 | ישעיהו מה:ג |  SL1a 13 | *ša šarri u šakkanakki šumīšunu tazakkar* | של המלך והמושל – את שמותיהם אתה מזכיר; | ישעיהו מה:ג | [equivalent] | a god who utters the name of a king makes him king |
 | ישעיהו מה:ג |  SL1b 17 | *ša šarri u šakkanakki šumīšunu tanambi* | של המלך והמושל – את שמותיהם אתה קורא. | ישעיהו מה:ג | [equivalent] | the king called by name |
 | ישעיהו מה:ג |  SL1b 17 | *ša šarri u šakkanakki šumīšunu tanambi* | של המלך והמושל – את שמותיהם אתה קורא. | ישעיהו מה:ג | [cognate] | *šumu* ~ שם |
@@ -1270,7 +1271,6 @@ the Standard Babylonian texts, Round 12 run 5, 2026-12-23). The key findings of 
 | — |  EB 24 | *[marū]tuk  ilu  mušēzibu  bēl () usāti* | מַרְדּוּךְ, האל המציל, בעל עזרה, | – | [cognate] | *ezēbu* Š, *šūzubu* "להציל" ~ `שֵׁיזִב` הארמית; |
 | — |  EB 29 | *[ ... ]  ...  mudeššû () nišī () kibrāti* | […] … המדשיא את אנשי הקצוות, | – | [cognate] | the word: *dešû* ~ דשא |
 | — |  EB 39 | *[tattanašši  lā lēʾâm]-ma  tereʾʾi  ulāla* | [את הלא־מסוגל אתה נושא], ורועה את הַדָּךְ. | – | [cognate] | the words: *našû* ~ נשא; *reʾû* ~ רעה |
-| — |  EB 42 | *[ ...  š]arra  migir () ilī  tanabbi* | […] למלך, הרצוי לאלים, אתה קורא בשם, | – | [equivalent] | `לִמְשִׁיחוֹ לְכוֹרֶשׁ` … `וָאֶקְרָא לְךָ בִּשְׁמֶךָ` (ישעיהו מה:א, ד). |
 | — |  EB 45 | *[ ... ]  tušarši  rēma* | […] אתה מַקְנֶה רחמים. | – | [cognate] | the word: *rēmu* ~ רחמים |
 | — |  EB 47 | *[ ... ]  ...  zenî  tusallam  ilšu* | […] … את אֵלוֹ המתאנף אתה משלים (עמו). | – | [cognate] | the word: *salāmu* ~ השלים |
 | — |  EB 49 | *[p]īšu  kīma lallāri  tuṭāb  eli gabbī* | את פיו, כמו דבש, אתה מיטיב על הכול. | – | [cognate] | the word: *ṭiābu* ~ טוב |

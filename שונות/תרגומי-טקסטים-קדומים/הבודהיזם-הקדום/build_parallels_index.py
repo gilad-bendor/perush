@@ -28,9 +28,12 @@ SECTIONS = [("Genesis", ['בראשית']), ("Exodus", ['שמות']), ("Leviticus
             ("Psalms", ['תהלים']),
             ("Wisdom and the Writings", ['משלי', 'איוב', 'קהלת', 'שיר השירים', 'רות', 'איכה', 'אסתר', 'דניאל', 'עזרא', 'נחמיה',
                                          'דברי הימים א', 'דברי הימים ב'])]
-BOOKRX = '|'.join(b.replace(' ', '[ \\-]') for b in sorted(BOOKS, key=len, reverse=True))
+# plene spellings used in the notes; without them their rows were filed under "no verse"
+ALIAS = {'תהילים': 'תהלים', 'קוהלת': 'קהלת', 'יהושוע': 'יהושע', 'דנייאל': 'דניאל',
+         'ישעיה': 'ישעיהו', 'ירמיה': 'ירמיהו'}
+BOOKRX = '|'.join(b.replace(' ', '[ \\-]') for b in sorted(BOOKS + list(ALIAS), key=len, reverse=True))
 refre = re.compile(r'(%s)[\s\-]+([א-ת]{1,3}):([א-ת]{1,3})' % BOOKRX)
-TAG = re.compile(r'\[(cognate|equivalent|divergence|absent)\]')
+TAG = re.compile(r'\[((?:cognate|equivalent|divergence|absent|motif)[^\]]*)\]')   # with what a tag adds: `cognate?`, `cognate: loanword`
 PAIR = re.compile(r'`([^`]*[֑-ׇ][^`]*)`\s*\(((?:%s)[\s\-]+[א-ת]{1,3}:[א-ת]{1,3}[^)]*)\)' % BOOKRX)
 NIQ = re.compile('[֑-ֽֿ-ׇ]')
 
@@ -41,9 +44,9 @@ def gem(s):
 
 def refs(cell):
     out = []
-    cell = cell.replace('תהילים', 'תהלים')
     for m in refre.finditer(re.sub(r'`[^`]*`', '', cell)):
         b = re.sub(r'\s+', ' ', m.group(1).replace('-', ' '))
+        b = ALIAS.get(b, b)
         if b in BOOKS:
             out.append((b, gem(m.group(2)), gem(m.group(3)), m.group(2), m.group(3)))
     return out
@@ -84,8 +87,8 @@ def segments(bullet):
     comment; a tag segment with no quotation of its own (e.g. "[divergence]: …" after the verses) takes the previous
     segment's verses."""
     marks = list(TAG.finditer(bullet))
-    if not marks:
-        return [('—', '', bullet)]
+    if not marks:  # no tag: keep the verses it quotes
+        return [('—', '; '.join(f'`{q}` ({r})' for q, r in PAIR.findall(bullet)), bullet)]
     out = []
     for i, m in enumerate(marks):
         seg = bullet[m.end(): marks[i + 1].start() if i + 1 < len(marks) else len(bullet)]
@@ -102,7 +105,8 @@ def segments(bullet):
         rest = re.sub(r'\s*;\s*(;\s*)+', '; ', rest)
         rest = re.sub(r'^(ובפסוק [^–]*|ושם)?\s*[–—]\s*', '', rest)
         out.append((m.group(1), bible, rest))
-    return out
+    # a verse named in the segment's own running text, not as "`quotation` (reference)" (after the loop: never inherited)
+    return [(t, b or '; '.join(m.group(0) for m in refre.finditer(re.sub(r'`[^`]*`', '', c))), c) for t, b, c in out]
 
 
 def project_rows(key, d, files):
@@ -124,7 +128,7 @@ def write_project(d, tables):
         out += ['', f'### Parallels index ({key})', '| Line | Source | Hebrew rendering | Bible | Tag | Comment |',
                 '|---|---|---|---|---|---|']
         for lab, src, heb, bible, tag, com in rows:
-            out.append(f'| {lab} | {cell(src)} | {cell(heb)} | {cell(bible) or "—"} | {tag} | {cell(com)} |')
+            out.append(f'| {lab} | {cell(src)} | {cell(heb)} | {cell(bible) or "—"} | {cell(tag)} | {cell(com)} |')
     open(p, 'w', encoding='utf-8').write(head + '\n\n' + '\n'.join(out) + '\n')
 
 
@@ -163,7 +167,7 @@ def main():
                        f'|---|---|---|---|---|---|---|')
         for (ref, ko, i, label, src, heb, bible, tag, com) in sorted(groups[sk], key=lambda x: (x[1], x[2])):
             verse = f'{ref[0]} {ref[3]}:{ref[4]}' if ref[0] != '—' else '—'
-            out.append(f'| {verse} | {label} | {cell(src)} | {cell(heb)} | {cell(bible) or "—"} | {tag} | {cell(com)} |')
+            out.append(f'| {verse} | {label} | {cell(src)} | {cell(heb)} | {cell(bible) or "—"} | {cell(tag)} | {cell(com)} |')
             n += 1
     head = open(OUT, encoding='utf-8').read().split('\n## The table\n')[0] + '\n' if os.path.exists(OUT) else \
         '# Parallels index: early Buddhism\n\n'

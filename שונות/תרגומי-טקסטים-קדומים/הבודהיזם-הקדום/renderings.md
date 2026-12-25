@@ -313,3 +313,6 @@ New words
 ### 10.7 The last reader (merged 2026-12-25; `1-דהמפדה/review--R3.md`)
 - *dhammadhara* `נושא את הדהרמה` (`נושא הדהרמה` is "the topic"); *seyyo* before an infinitive `מוטב` (104, 308); *pāpiyo* / *seyyaso* `רע יותר` / `טוב יותר`; *mā* without a verb of its own `לא`; *abhivādanasīlī* `שהקידה היא דרכו`. Vocalized: `לִזְכוּת` ("to merit"), `לְמִרְעֵהוּ`, `הַגָּדָה`, `מִבָּנִים`, `אָגוּר`, `מוֹסֵרוֹת`.
 - 29b (the coordinator): the verb before the simile, against the Pali order: the other order had to be read twice.
+### 10.8 2026-12-25 harmonization (after Round 13)
+- The fourteen splits of §3 from the Vedic corpus stand (the lead): the Buddhist sense differs, or the Vedic Hebrew would mislead here. Nothing changed for them.
+- The independent reading of the 33 lines changed after the reviews, 5 changed: 67a, 68a `לא / וטוב שנעשה מעשה ש…` (*taṁ kammaṁ … yaṁ* "a deed that"; `המעשה, ש…` was heard as a second "that"); 70a *kusagga* `קצה עלה של עשב הַקּוּסָה` (`בקצה של עשב` was heard "at the edge of the grass"); 243a *malatara* `כתם גדול יותר מן`; 419a *sabbaso* with a verb of knowing `מכל צד` (the old commentary: *sabbākārena*), not "all the beings".

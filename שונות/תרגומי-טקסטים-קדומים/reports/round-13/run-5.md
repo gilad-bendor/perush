@@ -40,7 +40,7 @@ With the verses: `חכמה-ובריאה-במצרים/parallels-index.md`, "Round
 - **Learning as a duel.** Hori takes a colleague apart with sums he cannot do and a Canaan he has not seen. Against seven scribes he is "alone, no other with me", the words of the king at Kadesh. The ramp, the obelisk and the sand cannot be worked out from the figures the papyrus gives.
 
 **The Bible** (shared motifs, unless a word is marked)
-- The judge who condemns himself: 2 Sam 12:5–7, 1 Kgs 20:40. The great cry of the brother: Gen 27:34.
+- The judge who condemns himself: 2 Sam 12:5–7, 1 Kgs 20:40. A great cry (Isis's, in joy) beside Esau's bitter one: Gen 27:34 (corrected by batch E).
 - Words with a dictionary's equation (Burchardt 1909): `חֶבֶר` of a partnership in ships (2 Chr 20:36), `עֲלִיָּה`, `הֲדֹם` (Ps 110:1), `שִׁרְיוֹן`, `מֶרְכָּבָה`, and some twenty in Hori. **Two famous ones are not in him** and are tagged [equivalent]: `סופר מָהִיר` (Ps 45:2, Ezra 7:6) and the `מוֹעֵד` of Byblos.
 - The prayer at Kadesh beside Ps 22, 44, 50 and Isa 41:10; "to tell my name to the ends of the lands" beside Exod 9:16, where God says it to a pharaoh. No miracle of the water.
 - Ṭebaḥ and Taḥash, two lands in Hori, are brothers in Gen 22:24; Sidon and Zarephath stand in one line and in one verse (1 Kgs 17:9). Jerusalem and Israel are absent.
@@ -70,6 +70,6 @@ Every `>` line changed after its last independent reading:
 ## Cross-corpus splits left for the lead
 - *ꜥq,w* `פת` (bread given to eat, in a story) / `לחם` (provisions in a list): the older Egyptian texts have both too. Suggested: keep.
 - *wꜥwꜥ* `קטל ב־` at Kadesh shares its Hebrew with Merikare's *sqr*.
-- Chariot words: `חיל־הרכב`, `לוחם־רכב` here; `אנשי־הצמדים` in the Late Ramesside Letters, `קציני־מרכבה` in the letters to the dead.
+- Chariot words: `חיל־הרכב`, `לוחם־רכב` here; `אנשי־הצמדים` in the Two Brothers, Piye and the letters to the dead (not in the Late Ramesside Letters: batch E), `קציני־מרכבה` in the letters to the dead.
 - *jmw* `ספינה` (Horus and Seth) / `כלי־שיט` (Wenamun, where *br* is `ספינה`).
 - *mhw,t* and the rest of the splits by sense: `renderings.md` §18.5.
