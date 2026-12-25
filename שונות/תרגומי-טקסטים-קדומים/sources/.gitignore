@@ -137,3 +137,12 @@ DEAPS/*
 # Rozzi 2024 (CC BY 4.0): the PDF and its text extraction are re-obtained, our two tables are committed
 Rozzi-2024--Akkadian-Great-Hymns/*.pdf
 Rozzi-2024--Akkadian-Great-Hymns/*--layout.txt
+# Early Buddhism (Round 13 run 3, 2026-12-25): SuttaCentral's bilara-data is CC0; the PTS 1995 e-text CC BY-SA, the Udānavarga CC BY-NC-SA
+!GRETIL/dhampdou.htm
+!GRETIL/sa_udAnavarga.xml
+SuttaCentral/parallels.json
+SuttaCentral/other-dharmapadas/
+DPD/dpd_headwords_part_*.tsv
+DPD/pli2en_dpd.json
+PTS-Pali-Dictionary/pli2en_pts.json
+VRI--Dhammapada-commentary/s0502a.att.xml
