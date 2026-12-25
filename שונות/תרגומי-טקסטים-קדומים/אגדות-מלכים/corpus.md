@@ -122,6 +122,12 @@ renderings bind the hymns); brief `translator-brief--ur3.md`, reviewer brief `re
 `ur3_tools.py` (keys SHB SHC SHD SHE SHX UN KL RL; built on `../קנון-בית-הטבלה/canon_tools.py`). Reading order: KL, RL →
 UN → SHB, SHC, SHD, SHE, SHX.
 
+**The royal inscriptions of the kings of Akkade (projects 15–16, added 2026-12-25, Round 13 run 4):** what the kings of
+the legends (projects 2, 4, 9) had written of themselves, in Old Akkadian. Project 15: Sargon (7 inscriptions, one of his daughter Enḫeduana), Rimuš
+(7), Maništušu (2). Project 16: Narām-Sîn (10: N6, N2 and N3 tell the Great Revolt, which the legends RA and RB of project 9 retell) and
+Šar-kali-šarrī (4). An entry is a sense unit of several case lines, joined by ` / `; labels are RIME's numbers (S2 = RIME 2.1.1.2, N10 = 2.1.4.10).
+Renderings §17; briefs `../reports/round-13/run-4--*.md`; tool `akkade_tools.py`. Reading order: S2, S3, S11; R4, R6; M1; N6, N2, N3 (then RA, RB); N10, N26; K5.
+
 ## Tools (in this folder)
 | Script | What |
 |---|---|
@@ -134,6 +140,7 @@ UN → SHB, SHC, SHD, SHE, SHX.
 | `kings_tools.py data\|pars\|fill\|verify\|build AN` | Anzû: the Etana / Cuthaean eBL machinery (six chapters, textno 10). |
 | `kings_tools.py data\|pars\|fill\|verify\|build AK\|RE\|ID` | Projects 9–11: base `base.tsv` per text (SEAL transliteration + SEAL lemmas + SEAL's English line, or CDLI ATF), labels `<text>.<label>`; related lines across all twelve texts; gates RESERVED_R8 licensed by SEAL's lemmas or the folded ATF (renderings §13.4). |
 | `ur3_tools.py verify\|build\|lines\|tr\|skel\|rel\|excerpt\|grep\|lexmap` | Projects 12–14 (keys SHB SHC SHD SHE SHX, UN, KL, RL): the school canon's ETCSL / ORACC machinery (imported), the hymns' Psalm gates, RESERVED_U (renderings §14.4), the flood-references excerpt check for KL / RL. |
+| `akkade_tools.py verify\|build\|data\|cases\|count\|damage\|lexmap\|grep\|selftest`; `akkade_base.py` | Projects 15–16 (keys SR, NS); see `../tools.md`. |
 | `build_parallels_index.py` | `parallels-index.md` from the per-file tables (projects 8–11: the parts' `project--<part>.md`). |
 
 ## Status
@@ -149,6 +156,8 @@ UN → SHB, SHC, SHD, SHE, SHX.
 | 9 | The OB Akkade legends | **complete (first draft)** (2026-11-14): 532 entries (AK1, AK2), independent review (14 lines); `verify AK --strict` OK; built |
 | 10 | The OB royal epics | **complete (first draft)** (2026-11-14): 321 entries (RE1), independent review (4 lines); built |
 | 11 | Idrimi | **complete (first draft) on the CDLI ATF** (2026-11-14): 104 entries (ID1), independent review (14 lines); built; **to be checked against ORACC's edition** |
+| 15 | Inscriptions of Sargon, Rimuš, Maništušu | **complete** (2026-12-25): 247 entries, blind review (19 entries), a last reader (51); `akkade_tools.py verify SR --strict` OK; built |
+| 16 | Inscriptions of Narām-Sîn, Šar-kali-šarrī | **complete** (2026-12-25): 278 entries, blind reviews (67 entries), a last reader (35); `akkade_tools.py verify NS --strict` OK; built |
 | 2 | The Sargon Birth Legend | **complete on King 1907** (2026-10-21): 49 entries, three review passes; `translation.rtl.md` built; **to be checked against Westenholz 1997 and K 7249** (not reachable) |
 
 Print stubs: one per project 1–11, e.g. `../הדפסה/אגדות-מלכים/1-אנמרכר-ואדון-ארטה.rtl.md`, `../הדפסה/אגדות-מלכים/2-אגדת-הולדת-סרגון.rtl.md`, `../הדפסה/אגדות-מלכים/3-אגדת-אתנה.rtl.md`, and one per project 4–7. Hand-off: `handoff--round2-run6.md`.
