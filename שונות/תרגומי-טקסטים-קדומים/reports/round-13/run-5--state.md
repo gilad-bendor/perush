@@ -5,4 +5,4 @@
 - End: SI B29 Kpny -> גְּבַל (align); allen-convert; build_parallels_index; corpus.md rows; STATUS, plan row, registry, tools.md, history, guidelines §5.2/§6.7; MANIFEST item for Burchardt PDF; report run-5.md; branches.py finish; title Done; message RUN DONE.
 - quota stop of 23 Dec: weekly limit at ~21:28 UTC, resumed 24 Dec 06:59 after the user's reset (for the report).
 - 24 Dec 07:20: T1 part A (DP TF JP) merged, pushed (§18.5.1). T1 resumed for HS1 HS2.
-- 24 Dec 07:25: PAUSED by the user through the parent; wait for RESUME. HS1/HS2 read, strings fixed in 28-*/project.md, no line drafted; T1 = a0925a66c1c766ea5 (or a fresh translator from that file).
+- Paused 24 Dec 07:25 to 25 Dec 07:19 (the user, through the parent). RESUMED 25 Dec: T1 (a0925a66c1c766ea5) drafts HS1, HS2; next T2 (fresh) WN1 WN2 KD1 KD2 KB.
