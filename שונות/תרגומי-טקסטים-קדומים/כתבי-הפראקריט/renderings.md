@@ -237,3 +237,12 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 - **Motion and violence:** *aṇupariyaṭṭai* `סובב ב־`; *niyaṭṭai* `חזר לאחור`; *aivāei* `הפיל`; *kūra* `אכזרי`; *daṇḍa-samāyāṇa* `נטילת המקל`, *daṇḍaṃ samārabhai* `הפעיל מקל`; *haṇai* `הרג`, of blows `היכה`; *sahasā-kāra* `פועל בכוח הזרוע`.
 - **Whole lines that recur:** 2.1.5a (5.2.2b), 2.3.2b (~ 3.2.Ib), 2.3.6g (3.4 *pāsaga*), 2.4.4c (6.1.4h), 2.4.4g (5.4.5j; ~ 5.2.5e), 2.5.3k (8, often), 2.5.5i (~ 3.2.IIIb), 2.6.2h (~ 3.1), 2.6.3e–g (5.3.5a–c), 2.6.5j (4.2, 8.1).
 - **Cruxes marked `*…*`:** 2.2.1a, 2.5.5g, 2.6.1e, 2.6.2a, 2.6.2c, 2.6.5m; open: 2.2.2e (*bala* / *bali*), 2.5.3o.
+
+### 10.3 A3 + A4 (translator; merged 2026-12-25; decisions in `notes--A3.md`, `notes--A4.md`)
+- **The five verbs of violence** (4.1–4.2, everywhere): *haṇ-* `להרוג`, *ajjāvei* `לפקוד על`, *parigeṇhai* `לקחת לקניין`, *pariyāvei* `לייסר`, *uddavei* `להמית`; the gerundive `אין ל…` / `יש ל…`.
+- **The teaching:** *āikkhai* `הגיד`, *bhāsai* `דיבר`, *pannavei* `לימד`, *parūvei* `הציג`; *pāvāuya* / *pāvāiya* `מצהיר`; *samaya* `משנה`; *esaṇā* `בקשה`; *uvaṭṭhiya* `התייצב`; *paḍivanna* `נכנס`; *pavuccai* `נאמר` where no name is given (4.1.2f), else `נקרא`; *nitiya* `קבוע`, *sāsaya* `נצחי`; *ahā-taha* `כמו שהוא`; *nāī* `ידיעה` (4.1.3c), else `קרובים`; *dosa* `פגם` (*doṣa*, 4.2) / `שנאה` (*dveṣa*, 3.4).
+- **The man:** *sahiya* `שלם` (not `מאוחד`); *mahesi* `החוזה הגדול`; *vivitta* `בהתבודדות`; *cāi* `מוותר`; *kaṅkhi* `מייחל ל־`; *sovahiya* `בעל משען`; *aṇujāṇai* `התיר`; *puriso* in address `אדם!`; *uvehai* `הביט מן הצד` (3.3.1f `הביט`); *uju*, *añju* `ישר`; *saṃghaḍa-daṃsi* `רואה ברציפות`.
+- **Deed and birth:** *nikkamma* `אין־מעשה`; *paliyanta-kara* `המביא את הקץ`; *vigiñca* `הַפְרֵד מעליך`; *jhosei* `כילה`, *khavei* `מיצה`; *āgai* / *gai* `ביאה` / `הליכה`; *uvavāya* / *cavaṇa* `הבוא` / `הנפילה`; *pakappei jāiṃ* `התקין לידה`; *āsava* / *parissava* `מה שזורם פנימה` / `מה שזורם החוצה`; *nivveya* `סלידה`; *samussaya*, *sarīraga* `הגוף`; *kasei* `הרזה`.
+- **Things:** *vavahāra* `עסקים`; *agga* `צמרת`; *pāsa* (*pāśa*) `חבל` (*chaṇai* is the verb `חבל ב־`); *dhii* `אחיזה`; *pavañca* `הסתעפות`; *macciya* `בני התמותה`.
+- **Lines that recur:** 3.1.3d = 4.3.1f; 3.1.4f = 3.3.2c; 3.2.1c = 4.4.1e; 3.2.IVd = 4.4.3f; 3.4.4k = 4.4.4f; 4.2.2f (6, *jāiṃ pakappenti*); 4.3.3a (8.1.4f); 4.4.1c (6.2.1c); 4.4.3c (5.5.1f).
+- **Cruxes marked:** *keyaṇa* 3.2.2b, *niyacchanti* 3.3.3g, *kappa* 3.3.3h, *paliya* 4.3.1d; open: *hiccā uvasamaṃ* 4.4.1c.
