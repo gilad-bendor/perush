@@ -6,24 +6,62 @@ Papyrus Chester Beatty I, recto, whole (the love songs of the same papyrus are p
 ## Base text
 AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Horus-and-Seth--pChester-Beatty-I/`. Labels, names, key terms, gates: `../renderings.md` §18.
 
-## HS1 (1,1–8,1; translator 1) – not yet drafted: the strings fixed after reading HS1 and HS2 whole in the Egyptian (2026-12-24)
-No line is written and the German files are unopened. These strings bind both keys; where a gate or a precedent was not yet checked, it says so.
+## HS1 (1,1–8,1; 94 lines, translator 1, 2026-12-25)
+**Decisions** (they bind HS2 too)
+1. wpj (45640) between two parties `פסק בין` (2,7, 5,4, 10,11; TF 10,5), its noun in 1,1 `הפסיקה בין`; of one person `שפט את` (6,14, 7,11; LD). `משפט` is reserved.
+2. jꜣw,t "office" (20430) `משרה`, "herd" (35870) `עדר`, "old woman" `זקנה`: three words of one sound, and no Hebrew word carries two of them. A footnote at 6,9, notes at 5,7, 6,12, 7,9; at 7,9 Seth says jḥ.pl `בקר` and the line keeps the change.
+3. sr wr `השר הגדול` in the singular and the plural (1,1), not "the greatest of the nobles".
+4. The article nꜣ gets no `האלה` (3,3, 4,9, 5,1); only nꜣj does (4,12).
+5. mnš (1,8) `חרטוש־השם`; wḏꜣ,t `הַוּגָ׳את` (AM); jꜣd,t ꜥꜣ,t `רגע ארוך` (1,9, 4,1); 30,yt `השלושים` (3,9).
+6. sbj m (4,3; HS2 12,4) `צחק ל־`; the gate reads a rebel here (gate bug 3).
+7. nmꜥ (84220) of the offended Sun on his back `שכב` (3,11, 4,1); DP 8,2 `ישנה`, where the wife is awake: one lemma, two senses, also in the TLA's gloss.
+8. dwn=f `הזדקף` (3,9, 4,3, 6,6); JP 1,11 ꜥḥꜥ m dwn=f `עמד במלוא קומתו` is another construction.
+9. ꜥrq (39650) `התנזר מן` gold (8,1); DP 6,12 `נשבע`: the same verb, "swear" and "swear off".
+10. nms,t (84460) `נֶמְסֶת`, a weight of metal (5,2); JP 2,3 corrected after it.
+11. 6,12 nḫt,ṱ `חזק` (not "protector" in the line; the note says it); 5,9 `גביע הקמח`; 5,13 wḫꜣ,t `עוגה`; 6,13 ḏrj,t `דיה`; 6,14 sšsꜣ `בקיאות`.
 
-**Fixed strings**
-- ꜥš sgꜣ~bw ꜥꜣ `צעק צעקה גדולה` (Gen 27:34, Esth 4:1 in the apparatus); r-ḥr-n X `אל מול X`.
-- qnd r-jqr zp-2 `כעס מאוד מאוד`; r ḏww ꜥꜣ wr `עד רעה גדולה מאוד` (6,5–6,6 of love, 8,5 of anger; Jonah 4:1 in the apparatus); jb=f ḏww ꜥꜣ wr `ולבו רע עד מאוד` (3,11, 4,1); m ḥḥ n sp `אלפי אלפים פעמים`.
-- r pꜣ n,tj X jm `אל המקום אשר X שם`.
-- The verdict: mꜣꜥj.ṱ X `האמת עם X`, ꜥḏꜣ,w Y `השקר עם Y` (4,6, 13,1, 13,2); bare mꜣꜥj.ṱ `אמת!` (1,5, 14,5, 15,10 zp-2 `אמת, אמת`); mꜣꜥj.ṱ m j:ḏd=f nb `אמת בכל אשר אמר` (14,4, 15,10); dd=tw mꜣꜥ=j r=f `והאמת ניתנה לי נגדו` (14,2–14,4); ḏi̯.t mꜣꜥj Ḥr,w r=f `ונתנו את האמת לחורוס נגדו` (15,11).
-- Oaths: jri̯ ꜥnḫ n nṯr `נשבע שבועת אל`; ꜥnḫ X `חי X` / `חיה X` (4,11), against wꜣḥ X `יתמיד X`.
-- jḫ pꜣ n,tj jw=nn (r) jri̯=f `מה הוא אשר נעשה?`; jḫ hꜣb n=n pꜣ n,tj … `כתוב / כתבי לנו אפוא את אשר נעשה` (3,1, 14,9); sḫr.pl m-ḫm=nn `עצות בלי ידיעתנו` (2,5, 14,9); 80 n rnp,t r tꜣj `שמונים שנה עד עתה` (2,13, 13,12); bn tw=tw (ḥr) rḫ wḏꜥ `אין יודעים לשפוט` (3,1, 14,1).
-- jry=j m=kj jry=j zp-2 `אעשה, הנה אעשה, אעשה!` (2,9, 11,2, 12,1); jḫ r=k ꜥn `מה לך שוב?` (7,1, 7,2, 7,12); j:ḏd r-rʾ=tn `אמרו אפוא!` (4,3, 12,2).
-- jw zꜣ n ẖ,t / šrjw n pꜣ ꜥḥꜣ,wtj ꜥḥꜥ `כשבן הבטן / בן הגבר עומד`; sn n mw,t `אח מן האם` (the uncle in 4,7, the brother in 9,5–9,7: both in one phrase).
-- jri̯.t ḫpr,pl=st m X `עשתה לה צורה של X` (= NU's `לעשות צורה של`); jmi̯ ḫꜣꜥ=tw X r-bw~n~rʾ `הטיל החוצה`; m pꜣ s 2 `שניהם`; mꜥ~j r-bw~n~rʾ tꜣ mtw,t n X `צא החוצה, זרעו של X!`; m jwn=f / =k `בצבעו / בצבעך` (1,3, 2,10, 16,3); sfḫ jm=j `הרפי ממני`.
+**Fixed strings (HS1 and HS2)**
+- ꜥš sgꜣ~bw ꜥꜣ `צעק צעקה גדולה`; r-ḥr-n X `אל מול X`; qnd r-jqr zp-2 `כעס מאוד מאוד`; r ḏww ꜥꜣ wr `עד רעה גדולה מאוד` (6,5, 8,5); jb=f ḏww ꜥꜣ wr `ולבו רע עד מאוד`; m ḥḥ n sp `אלפי אלפים פעמים`; zp-2 zp-2 = the word three times (9,5, 11,1, 14,11, 15,6).
+- r pꜣ n,tj X jm `אל המקום אשר X שם`; ḫꜣꜥ r-bw~n~rʾ `הטיל החוצה`; m pꜣ s 2 `שניהם`; jri̯.t ḫpr,pl m X `עשתה לה צורה של X`; m jwn=f `בצבעו`; sfḫ jm=j `הרפי ממני`; mꜥ~j r-bw~n~rʾ tꜣ mtw,t n X `צא החוצה, זרעו של X!`.
+- The verdict: mꜣꜥj.ṱ X `האמת עם X`, ꜥḏꜣ,w Y `השקר עם Y` (4,6, 13,1, 13,2); bare mꜣꜥj.ṱ `אמת`; mꜣꜥj.ṱ m j:ḏd=f nb `אמת בכל אשר אמר`; dd=tw mꜣꜥ=j r=f `והאמת ניתנה לי נגדו` (14,2–14,4); 15,11 `ונתנו את האמת לחורוס נגדו`.
+- Oaths: jri̯ ꜥnḫ n nṯr `נשבע שבועת אל`; ꜥnḫ X `חי X` / `חיה X` (4,11), against wꜣḥ X `יתמיד X` (DP).
+- jḫ pꜣ n,tj jw=nn (r) jri̯=f `מה הוא אשר נעשה?`; jḫ hꜣb n=n … `שלח(י) לנו אפוא את אשר נעשה` (3,1, 14,9); sḫr.pl m-ḫm=nn `עצות בלי ידיעתנו`; 80 n rnp,t r tꜣj `שמונים שנה עד עתה`; bn tw=tw (ḥr) rḫ wḏꜥ `אין יודעים לשפוט`; jry=j m=kj jry=j zp-2 `אעשה, הנה אעשה, אעשה!`; jḫ r=k ꜥn `מה לך שוב?`; j:ḏd r-rʾ=tn `אמרו אפוא!`.
+- jw zꜣ n ẖ,t / šrjw n pꜣ ꜥḥꜣ,wtj ꜥḥꜥ `כשבן הבטן / בן הגבר עומד`; sn n mw,t `אח מן האם`.
+- Epithets: Nb-r-ḏr `אדון הכל`, kꜣ ḥr,j-jb Jwn,w `השור השוכן באוֹן`; Tm,w sr-wr-jm,j-Jwn,w `אתום, השר הגדול אשר באוֹן`; Tm,w nb-tꜣ,du-Jwn,w `אתום, אדון שתי הארצות, הָאוֹנִי`; N,t / ꜣs,t wr,t mw,t-nṯr `נית / איסיס הגדולה, אֵם האל`; Stẖ ꜥꜣ-pḥ,tj zꜣ-Nw,t `סֵת גדול־הכוח, בן נוּת`; Bꜣ-nb-Ḏd,t nṯr-ꜥꜣ-ꜥnḫ `בָּא־נֶבּ־גֶ׳דֶת, האל הגדול החי`; Ptḥ ꜥꜣ rs,j-jnb=f nb-ꜥnḫ-tꜣ,du `פְּתָח הגדול, אשר־מדרום־לחומתו, אדון־ענח־תאוי`; ꜥꜣ ṯtf nb ḏfꜣ `גדול השפע, אדון המזון`; Ḥ,t-ḥr,t nb,t-nhꜣ,t-rs,jt `חַתְחוֹר, גבירת השקמה הדרומית`; Nmt,j pꜣ mꜥẖn,tj `נֶמְתִי המעבורתן`; Bꜣ~bꜣ pꜣ nṯr `בָּבִּי האל`; Ḥr,w-ḫnt,j-ꜥb,pl `חורוס העומד בראש הקרניים`.
 
-**Epithets:** Nb-r-ḏr `אדון הכל`, + kꜣ ḥr,j-jb Jwn,w `השור השוכן באוֹן`; Tm,w sr-wr-jm,j-Jwn,w `אָתוּם, השר הגדול אשר באוֹן`; Tm,w nb-tꜣ,du-Jwn,w `אתום, אדון שתי הארצות, הָאוֹנִי`; N,t / ꜣs,t wr,t mw,t-nṯr `נִית / אִיסִיס הגדולה, אֵם האל`; Stẖ ꜥꜣ-pḥ,tj zꜣ-Nw,t `סֵת גדול־הכוח, בן נוּת`; Šw zꜣ-Rꜥ `שׁוּ, בן רַא`; Bꜣ-nb-Ḏd,t nṯr-ꜥꜣ-ꜥnḫ `בָּא־נֶבּ־גֶ׳דֶת, האל הגדול החי`; Ptḥ ꜥꜣ rs,j-jnb=f nb-ꜥnḫ-tꜣ,du `פְּתָח הגדול, אשר־מדרום־לחומתו, אדון־ענח־תאוי` (HK, BR4, WE); Osiris ꜥꜣ ṯtf nb ḏfꜣ `גדול השפע, אדון המזון`; Ḥ,t-ḥr,t nb,t-nhꜣ,t-rs,jt `חַתְחוֹר, גבירת השקמה הדרומית`; Nmt,j pꜣ mꜥẖn,tj `נֶמְתִי המעבורתן` (AM, UN); Bꜣ~bꜣ pꜣ nṯr `בָּבִּי האל`; Ḏḥw,tj nb-mdw-nṯr `אדון דברי האל`.
-**Words:** jꜣw,t "office" `משרה`, "herd" `עדר` (a footnote at 6,10–6,12: the two sound the same, and so does jꜣw,t "old woman", 5,7; at 7,9 Seth retells his words with jḥ.pl `בקר`, not jꜣw,t); qnb,t `מועצת־השופטים`; sḫn `התדיין`; wḏꜥ `שפט`; wpi̯ of two parties `פסק בין`, of a person `שפט את` (LD: 6,14, 7,11); wḫꜣ `איגרת`; jw ḥr,j-jb `האי האמצעי`; kꜣ,t `ערווה`, ḥnw `איבר־מין`, mtw,t `זרע` (masculine: "he" answers), ꜥb,t `חסה`; gꜣ~bwj `קיפח`; ḥḏn `התרגז`; rwj `הסיר`; ṯtṯt `התקוטט`; dwnj=f `הזדקף`; db `סוס־נהר` (AM 7.3); jmw (boat) `ספינה`, ꜥḥꜥ,w `אונייה`; qꜣjꜣ / qꜣj,w `פלש` / `הפולש`; mḏḥ `פיסל`; tj~jrʾ~rʾ `התחרה`.
-**Scenes:** 1,1–2,2; 2,3–3,5; 3,5–4,3; 4,4–5,3; 5,4–6,2; 6,3–7,1; 7,2–8,1.
-**To correct in project 29 (seen from these keys):** JP 2,3 nms,t (84460) is a unit of weight (HS1 5,2: a sceptre of 4,500 nms,t): `של ארבע נֶמְסֶת`, not `ארבעה כבלי־רגל?`; DP 7,13 m pꜣ zj 2 is the idiom `שניהם`, not `שני האנשים`, and its note goes.
-**Loanwords seen in Burchardt 1909:** ꜥntj,t no. 271 (`עֲנָת`), ꜥstjrtj no. 285 (`עַשְׁתֹּרֶת`); sgꜣb has no entry there (no. 820 sgp "schreien", Wenamun 2,13). Hebrew forms of the two names in the other corpora: still to grep.
+**Proposals** (new words that may recur): qnb,t (161350) `מועצת־השופטים`; sḫn (142520) `התדיין`; wḏꜥ (52360) `שפט`; wḫꜣ `איגרת`; jw ḥr,j-jb `האי האמצעי`; ḥḏn `התרגז / רוגז`; ṯtṯt `התקוטט`; rwj (93540) `הסיר`; ḫꜣꜥ (113560) `הטיל`, ḥwi̯ (854530) "throw" `השליך`, "strike" `הכה`; nḥm (86430) `לקח`; ṯꜣy (174260) `נטל`; jṯꜣ (33530) `לקח`; gꜣ~bwj `קיפח`; qꜣjꜣ `פלש`; jmw `ספינה`, ꜥḥꜥ,w `אונייה`; ḥkꜣ `קסם`; ḫtm `חותם`.
+
+**Key findings (HS1 and HS2)**
+1. Isis's trap stands on jꜣw,t "herd" / "office". Seth judges the herds; retelling it to the Sun he says "cattle" (7,9), and the word that condemned him is gone from his report. He also adds what she never said (7,6, 7,10).
+2. The judge who judges himself (6,14, 7,11) ↔ 1 Kgs 20:40, 2 Sam 12:7, 14:5: a shared motif; there a prophet or a sent woman, here the claimant's own mother.
+3. "Brother of the mother" is said against Seth (4,7) and by Seth for himself (9,5): one phrase, two sides.
+4. "While a son of the body stands" (4,7) comes back as "Horus stands as ruler" (16,5, 16,6): the plea and the verdict share the verb.
+5. "Found the Ennead as a deed" / "found falsehood as a deed" (15,4, 15,7): Osiris turns the court's praise into the charge.
+6. The great cry ↔ Gen 27:34: two brothers, a father's inheritance, the same phrase (cry a great cry).
+7. "To a very great evil" of love (6,5) and of anger (8,5) ↔ Jonah 4:1.
+8. Anat and Astarte, the Sun's daughters, are offered to Seth (3,4): the two names have dictionary equations (Burchardt 1909, nos. 271, 285).
+9. Seth ends as the voice in the sky (16,4) ↔ 2 Sam 22:14; he loses the office, and is not punished.
+10. Absent: no law is cited, and the only witness called is the seed (12,5–12,12); the case ends by a letter from the dead king's world and the threat of his messengers (15,5).
+
+**Open points:** *bꜣ~gꜣj* (7,3) `צווחה?`; 5,6 *spr*; the restorations of 1,7–1,8.
+
+**Gate bugs (the plain word kept)**
+1. `ים` (*ym*) fires inside `השמים` / `בשמים` (HS1 3,3; HS2 15,7, 16,4, 16,6) and `המים` / `במים` (HS2 8,8, 8,13, 9,4, 11,7, 12,8, 13,6, 13,9, 13,11): exempt p,t (sky) and mw 69000.
+2. `שכב` for nmꜥ 84220 (HS1 3,11, 4,1). 3. `צחק` for sbjꜣ 132270 (HS1 4,3; HS2 12,4). 4. `קמח` for nḏ,tj 850683 (HS1 5,9). 5. `שיטה` for š(n)tj 156510 (HS1 6,14). 6. `שלושים` inside 138 (HS2 13,8).
+
+## HS2 (8,2–16,8; 105 lines, translator 1, 2026-12-25)
+**Decisions** (the strings, proposals and findings: under HS1)
+1. ḥm n X (104690) of a god struck by the harpoon `גופו של` (9,1, 9,4, 13,10); the TLA has "Majestät". The corpus's `הוד מלכותו` cannot be bitten by copper.
+2. ḥmt (450114) `נחושת`, the harpoon named by its metal; TF's `להב` is the blade of a knife there.
+3. ẖdb Stẖ Ḥr,w (8,11) a past, `המית סת את חורוס`; the TLA takes a future.
+4. 9,10 rpy,t `פסל־אשה`; 9,7–9,9 as written: he takes off her head.
+5. 11,3–12,3 said plainly: ḥnw `איבר־מין`, mtw,t `זרע` (masculine: "he" answers), kꜣ,t (n) ꜥḥꜣ,tj `מלאכת גבר`; 12,4 bši̯ pgꜣs `ירקו רוק` (Deut 25:9 in the apparatus).
+6. šrjw (156650) `בן` by itself (8,12, 9,12, 16,4), `ילד` beside zꜣ (9,3), `קטן` with sn (8,7).
+7. jtn of gold on Thoth's head `אָטוֹן` (12,11), the word of 2,10.
+8. ḫꜥ,w `כלי־נשק` of the water (8,12, 13,11), another word `כתר` (13,1).
+9. mꜥ~ḫꜣ,w (74240) `חבל` (8,12); JP 2,5 `כבלים`, on prisoners: one lemma by use.
+10. jwi̯=s-pw nfr `בא הוא, בטוב` (16,8), the scribe's closing.
+
+**Open points:** *ḥꜣ~pw~tj* (8,12) `פקעת?`; *šn-wšꜥ* (10,2), a tree, transcribed; *sẖrr,t* (10,4) `פקעות?`; *bꜣ~n,t* (12,8) `קישואים`, `ערוגת?`; who quotes whom in 14,4 (the narrator, or Horus before Neith); 16,2 whether "life, health" belongs to `האדון הטוב` (the TLA separates them); 16,6 `אל הארץ` (the TLA: "to the ground").
 
 ## Parallels index

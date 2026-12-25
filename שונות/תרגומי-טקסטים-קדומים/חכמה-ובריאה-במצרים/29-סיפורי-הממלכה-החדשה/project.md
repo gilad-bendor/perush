@@ -62,6 +62,8 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Doomed-Prince--pHarris-
 
 **Gate bug (for the coordinator):** the `ים` gate (RUN13) takes up to three prefix letters, so מ־ב־ל־ים and כ־ב־ל־ים fire: DP 5,14 `מבלים` "we spend", JP 2,5 `כבלים` "fetters". Exempt the whole words `מבלים`, `כבלים`.
 
+**Corrected 2026-12-25, after reading Horus and Seth:** JP 2,3 nms,t (84460) is a unit of weight, `נֶמְסֶת`; DP 7,13 m pꜣ zj 2 is the idiom `שניהם`.
+
 ## TF: the two parallel speeches (fixed before the first line)
 | Clause | The claims about the blade: 1,8–2,1 (what is left of Falsehood's claim) and 10,3–10,4 (the youth's question) | The ox: 9,1–9,5 (the youth), 9,5, 10,2 (the answers) | Hebrew |
 |---|---|---|---|

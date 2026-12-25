@@ -69,7 +69,9 @@ The introduction of the clean translation: `<project>/translation--intro-<KEY>.r
 - **HO1–HO2.** A scribe mocks a colleague: politeness, then acid. The arithmetic problems (13.5–17.2) to the last digit; the tour of Canaan (18.7–27.9): every town its Hebrew name where the dictionary has one; 23.5 holds a Canaanite sentence in Egyptian letters: give the Egyptian spelling, Burchardt's words one by one, and leave open what he leaves open. Rhetorical negatives ("you have not gone to …") are negatives.
 
 ## 6. Fixed in this run (merged by the coordinator after each part)
+- Tales, Horus and Seth: `renderings.md` §18.5 items 1 and 2 (read both whole), and the fixed strings in `29-…/project.md` and `28-…/project.md`. They bind you wherever the Egyptian is the same.
 
 ## 7. The commonest slips so far (check your own part for each)
+- (Translator 1.) Footnotes that explain with general knowledge ("Seth fights the serpent every night") instead of the line; reserved words in headings (`משפט`); `lexmap` run on half the shared words only: run it over all of them.
 - (Round 12 run 4, three reviews, 203 of 739 lines changed.) 1. Relative forms and participles rendered as futures or imperatives. 2. Subject or object misassigned across a line break or a gap. 3. Small words lost: *wj* "me", *m-jm* "there", *gr* "also". 4. Hebrew that reads as another word. 5. *m* of identity ("is") read as "in" or "like". 6. Words added without `( )`, realia added. 7. The TLA's sentence division or passive taken over.
   8. Statives and negatives in the wrong tense. 9. Genitives and clauses cut at the line end; a suffix given to the wrong noun. 10. A second Hebrew for one lemma. 11. `הוא` / `היא` as a needless copula. 12. Notes, headings and intros that guess a motive, bring a fact from memory, or say more than the line. 13. A bracket for one restored sign, or a wholly restored word unbracketed.
