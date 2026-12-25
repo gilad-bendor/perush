@@ -30,13 +30,14 @@ the tablets' (IM.77046 carries BM5–BM14 one after another); where BM1, BM3 and
 | BM11 | 12 | the goat | |
 | BM12 | 14 | the watch of day and night | |
 | BM13 | 18 | Nuska in the night | K.7664 |
-| BM14 | 27 | the slaughter of the evil | |
+| BM14 | 27 | the evil one is sent down to the land of the dead | |
 | BM15 | 35 | a ritual tablet | Sm.2004 |
 
 **Tablets:** Nineveh and Aššur (Neo-Assyrian), Babylon, Sippar and Uruk (Neo-Babylonian; IM.77046, the largest, from Uruk, is catalogued as Persian). Sources: `../../sources/eBL-fragmentarium/Bit-meseri/`
 (git-ignored; `rites_base.py fetch`). **Modern translations on disk:** almost none (`data/BM--modern.txt` of `incant_tools.py data BM`): the reading is ours.
 
 ## Progress
+- 2026-12-25: independent review 1 (blind for all 297 lines): 34 lines changed, `review-BM.md`.
 - 2026-12-25: BM1–BM15 drafted (297), three readings, head and intro (translator 1).
 - 2026-12-25: composite, tool, renderings §13, brief, skeleton (coordinator).
 
@@ -46,12 +47,14 @@ the tablets' (IM.77046 carries BM5–BM14 one after another); where BM1, BM3 and
 - The modern file was not opened: it covers BM5, 7–9, 13, 14 only. BM1–BM2 rest on our own reading.
 - *šasû*: "I called" `צעק`, stative of the one invoked `קרוא` (1.4, 1.6): a split by sense. *idû* is present: `יודע`.
 - *lū ša* + place, movement, voice (2.34–45) is singular, `בין אשר …`; the attackers of 2.24–31 are plural (the suffixes *-šunūti*, *-šunu*).
+- 2.54–2.60: the subject follows its verb, as K.9424 divides the lines (Ningirima draws the flour, Šulšagana holds the back of the house, Ninagal walks before the exorcist; reviewer 1).
 - 2.25 *arki bīti* read as a noun (three parallel clauses, 25–26); 1.14 *ūtakkiš* read as Dt because *ayyābu* is nominative; 1.15 KEŠ₂-*su* read *rikissu*.
 
 ### Part 2 (BM3–BM15), 2026-12-25
 - The modern file (eBL's English of IM.77046) was compared with BM5, 9, 13, 14 after our Hebrew was on disk. **BM7 and BM8: a too wide search printed its English (to line 114 of the file) before our lines were saved**; the lines were already worked out, but they are not blind. The opening of BM13 (its first lines) was seen in the same way.
-- Followed eBL: 5.17 (*uznu rapaštu* as an accusative: "perfected them in broad understanding"). Agreed independently: 14.21 "bring him down". Against eBL: 9.1–4 first person (*ēpuš*, not *īpuš*); 14.7 "mounted", not "grabbed"; 14.9 "rest", not "sighs"; UN.GAL `מלכה`.
+- 5.17: *bēl uzni rapašti* `אדון האוזן הרחבה`, with the Sumerian, against eBL (reviewer 1: the case endings of IM.77046 decide nothing, cf. 5.2). Agreed independently: 14.21 "bring him down". Against eBL: 9.1–4 first person (*ēpuš*, not *īpuš*); 14.7 "mounted", not "grabbed"; 14.9 "rest", not "sighs"; UN.GAL `מלכה`.
 - MIN / {d}MIN in the Akkadian is a ditto for the Sumerian name: the name is written out, unbracketed when the ditto stands.
+- 14.1 *aṭbuḫ-kunūši* `טבחתי לכם`: "you" is the helpers who are armed in 14.7–10, not the evil ones (reviewer 1).
 - 5.12 leaves the subject open, as the Akkadian does. 8.5 too.
 
 ## Proposals
@@ -71,7 +74,7 @@ The voices: *lebû* `יילל?`, *nabāzu* `פעה`, *nagāgu* `נהק`, *nabā�
 **Changes to renderings §13:**
 - *ṭī-du-ma anāku lā īdû*: the past of the draft → present (*idû* has a preterite form with a present sense).
 - *nigkalagû* `תוף־הארד` → `נִיגְכַּלַגּוּ`, transcribed with a footnote: URUDU is copper (`נחושת`), and nothing on the tablets says "drum".
-- *sarāqu*, *sirqu* of flour `זרק`, `זריקה` (Maqlû) → `זרה`, `זרייה`: `זורק לכם זריקה` reads "throws you an injection".
+- *sarāqu*, *sirqu* of flour `זרק`, `זריקה` (Maqlû) → `זרה`, `זרייה`: `זורק לכם זריקה` reads "throws you an injection". Both verbs of 2.48 are statives: `זרויה לכם זרייה, סולת מנוסכת לכם` (reviewer 1).
 
 **Gate bugs** (the plain word stands in the line): `צֶלֶם` needs the licence `NU\b|\bnu\b` (1.15, 1.16, and later NU-MEŠ); `מלאכה` needs `KIN` (2.9); `משפט` needs `šip-ṭ` (2.13; 13.3); `מגן` needs `LAMA₃|LAMMA|ALAD` (2.69). "Words vocalized" stops 2.16, a line of names only.
 
@@ -80,9 +83,9 @@ The voices: *lebû* `יילל?`, *nabāzu* `פעה`, *nagāgu* `נהק`, *nabā�
 ### Part 2 (BM3–BM15)
 **Fixed strings:** `אשר לימין / לשמאל / לפניו / מאחוריו … עומד`; `המשיב לאחור את חזה …`; `כאשר מנית את זה, לפני …`; `לבל ישובו, לבל ייגשו`; `בנפש DN, … השבעתי אתכם`; `צורות השמים והארץ`; `אצל ראש החולה / הערש`; Sumerian *an-gin₇ he₂-en-ku₃-ga …* `כשמים יִטְהַר, / כארץ יִזַּךְ, / כְּלֵב השמים יִזְהַר,` (as the Founding of Eridu) and *eme-hul-gal₂ bar-še₃ he₂-em-ta-gub* `הלשון הרעה הצידה תעמוד` (it returns at the end of MA).
 
-**Lemma → Hebrew:** *māḫiru* `יריב`; *tubqu* `זווית`; *miḫirtu* `מול`; *ṣulūlu* `צל`; *tanēḫtu* `מנוחה`; *tuduqqû* `תּוּדוּקּוּ` (Maqlû); *šiāmu šīmta* `גזר גורל` (hymns); *zaqāpu* `זקף`; *ṣubātu* `שמלה`; *lawû* `הקיף`; *purādu* `קרפיון`; *ušallu* `אחו`; *išippu* `כוהן־הטיהור`; *banû* N `נבנה`, D `ייפה`; *kummu* `חדר`; *eršu* "wise" `נבון` (*apkallu* `חכם`); *šagšu* `רצוח`; *uqqû* `מרוח`; *kappu* `כנף`; *urīṣu* `תיש`; *ūmakkal* `יום אחד`; *aḫennâ* `כל אחד לבדו`; *lêmu* `בלע`; *emēdu* G `נצמד`; *tarû* Gtn `יַנְחוּ ויַנְחוּ`; *šāt urri* `שעת השחר`; *ginâ* `של קבע`; *tillû* `אבזרים`; *agubbû* `אגן מי הטהרה`; *dikmennu* `אפר`; *kutimmu* `צורף`; *gugallû* `עור השור הגדול`; *timbuttu* `נֵבֶל`; *pīt pî* `פתיחת הפה`; UN.GAL *šarratu* `מלכה`; *kurnugi* `כּוּרְנוּגִי`.
+**Lemma → Hebrew:** *māḫiru* `יריב`; *tubqu* `זווית`; *miḫirtu* `מול`; *ṣulūlu* `צל`; *tanēḫtu* `מנוחה`; *tuduqqû* `תּוּדוּקּוּ` (Maqlû); *šiāmu šīmta* `גזר גורל` (hymns); *zaqāpu* `זקף`; *ṣubātu* `שמלה`; *lawû* `הקיף`; *purādu* `קרפיון`; *ušallu* `אחו`; *išippu* `כוהן־הטיהור`; *banû* N `נבנה`, D `ייפה`; *kummu* `חדר`; *eršu* "wise" `נבון` (*apkallu* `חכם`); *šagšu* `נרצח`; *uqqû* `מרוח`; *kappu* `כנף`; *urīṣu* `תיש`; *ūmakkal* `יום אחד`; *aḫennâ* `כל אחד לבדו`; *lêmu* `בלע`; *emēdu* G `נצמד`; *tarû* Gtn `יַנְחוּ ויַנְחוּ`; *šāt urri* `שעת השחר`; *ginâ* `של קבע`; *tillû* `אבזרים`; *agubbû* `אגן מי הטהרה`; *dikmennu* `אפר`; *kutimmu* `צורף`; *gugallû* `עור השור הגדול`; *timbuttu* `נֵבֶל`; *pīt pî* `פתיחת הפה`; UN.GAL *šarratu* `מלכה`; *kurnugi* `כּוּרְנוּגִי`.
 
-**Splits by sense:** *riksu* `קשר` (of a figure, of the house) / `מערכה` (the offering set up, BM15; Maqlû's split); *damqu* `של חסד` (the good spirits) / `נאה` (a day); *lētu* of a room `צד` (the tablet: "cheek"); *šēdu* `רוח־מגן` / `שֵׁדוּ` (13.4, and 13.10, where the same word guards); *rabû* "to sink" D `השקיע` (a torch, figures wiped off).
+**Splits by sense:** *riksu* `קשר` (of a figure, of the house) / `מערכה` (the offering set up, BM15; Maqlû's split); *damqu* `של חסד` (the good spirits) / `נאה` (a day); *lētu* of a room `צד` (the tablet: "cheek"); *šēdu* `רוח־מגן` / `שֵׁדוּ` (13.4, and 13.10, where the same word guards); *rabû* "to sink" D `כיבה` (a torch) / `מחה` (figures wiped off); `השקיע` reads "invested" (reviewer 1).
 
 **Changes to §13:** `כלי מי הטוהר` (draft) → `אגן מי הטהרה` (Maqlû and Enūma eliš have `אגן`). *mašḫuldubbû*: MAŠ₂ is *urīṣu* `תיש` here, so the notes of BM2.58 say `תיש`.
 

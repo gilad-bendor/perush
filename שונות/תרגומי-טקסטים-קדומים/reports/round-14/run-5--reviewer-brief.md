@@ -36,4 +36,5 @@ Fix what you find in place. Where you are not sure, leave the line, add `?` or a
 - Report in under 400 words, with **the commonest slips** you found (they go to the next reviewer).
 
 ## The commonest slips so far
-(The coordinator adds them after each review.)
+**R1 (BM; 34 of 297 lines: fidelity 27, consistency 0, the Hebrew alone 7):** a verb given to the wrong subject where a sentence runs over the line's end; statives read as participles or adverbs, a present read as a past; a modern translation followed on case endings that a late scribe does not keep; "you" taken for the evil ones where it is the helpers;
+small additions without `( )`, or a lost *ša*; plene words heard as others (`המדבר` "the desert", `ובלילה` "at night", `לבנה` "white", `לרצוח` "to murder", `תשקיע` "invest", `משונה` "strange"); notes that stated facts the line does not carry.
