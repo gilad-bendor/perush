@@ -1,12 +1,37 @@
 # Parallels index: the Prakrit writings
 
+India and Israel had no contact in this text: every row is a **shared motif**, none a source. 25 rows: 13 [equivalent], 12 [divergence]. One more was dropped by a reviewer: Isa 50:6 at 9.3.11b (the torn hair) stood only on two words that nobody can explain.
+
+## Key findings
+### The ancient mind
+1. **The book opens with what people do not know** (1.1.2–1.1.4): from which side they came, whether they have a self that comes again, who they were and who they will be. Whoever learns it says of the one who wanders through all the sides: "he is I".
+2. **Earth, water, fire, plants and wind are among the living** (lecture 1). To use anything against them is to use a "weapon". There is not only life in water: water itself is living beings (1.3.7). Man and plant are set side by side nine times: "this too is born … this too withers when it is cut" (1.5.6).
+3. **The ground for not killing is likeness, not a command.** The opponents are asked one question: "is pain pleasant to you, or not?" (4.2.6). And then: "you are indeed he of whom you think: he is to be killed" (5.5.4), with nearly the words that Chāndogya 6.8.7 has for the ground of all things.
+4. **A deed is a stuff**: it sticks, is gathered, shaken off, worn thin (2.6.3, 4.3.2). What flows in is what flows out (4.2.1).
+5. **Where words turn back** (5.6.3–5.6.4): a long row of negations, not long, not short, not black, not woman, not man; "for the wordless there is no word".
+6. **"Mine" is told as a list** (2.1.1), and so is its end: heirs, thieves, kings and fire share out the hoard, "for another's sake" (2.3.5). Family and man fail each other in turn: "they are not enough to be a rescue for you, nor you for them" (2.1).
+7. **The price is told too.** The parents weep, "do not leave us!", and he does not turn to them (6.1.5–6.1.6). Pupils turn back, speak harshly to their teacher, "fly up and fall" (6.4).
+8. **Dying is told in small plain acts** (8.6–8.8): he eats less, asks for grass, spreads it where nothing lives, lies down; "he should not long for life, nor ask for death" (8.8.4).
+9. **The wanderer of lecture 9 does very little.** He is climbed on, stared at, beaten, bitten by dogs that people set on him; to "who is here?" he answers "a monk" and is silent. He walks slowly past hungry crows, a beggar, a dog, so as not to cut off their living (9.4.10–9.4.12).
+10. **It is not a smooth teaching but broken pieces of one**: verses out of their place, a preacher's glosses, older prose. The breaks are left visible.
+
+### The Bible
+1. **Prov 16:32 // 5.3.2:** the war within is the greater one. **Ps 34:14 // 5.4.5:** guard the tongue from evil.
+2. **Ps 39:7 // 2.3.5:** a man hoards, others take. **Ps 146:3 // 2.1.2:** no man rescues a man.
+3. **Qoh 12:3 // 2.1.2:** old age as the senses failing one by one. **Qoh 9:12 // 2.3.4:** the hour that does not fail to come.
+4. **Qoh 3:19 // 1.5.6** and **Job 14:7 // 1.5.6** [divergence]: one lot for man and beast there, for man and plant here; Job's felled tree sprouts again, here both wither.
+5. **Job 31:38 // 1.2.2** [divergence]: the soil that cries out against its owner; here a being that is hurt.
+6. **Lev 19:18 // 3.3.1** and **Exod 20:12 // 4.1.1** [divergence]: oneself as the measure of the other, and the ban on killing; here not commandments to a people, and the ban covers all that lives.
+7. **Gen 2:24, 2:25 // 6.4.3, 6.2.3** [divergence]: a man leaves father and mother, naked and not ashamed; here he leaves in order to have no one.
+8. **Lev 21:18 // 2.3.2** [divergence]: nearly the same list of blemishes; there they bar a priest from the altar, here they are what a careless man may be born into.
+
 ## The table
 
 ### Genesis
 
 | Verse | Text, line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|---|
-| בראשית א:כד | A1 1.6.1b | aṇḍayā poyayā jarāuyā rasayā saṃseyayā saṃmucchimā ubbhiyā uvavāiyā. | הנולדים מביצה, הנולדים גורים, הנולדים משליה, הנולדים מנוזלים, הנולדים מזיעה, המתגבשים, הבוקעים והבאים מאליהם. | `תּוֹצֵא הָאָרֶץ נֶפֶשׁ חַיָּה לְמִינָהּ בְּהֵמָה וָרֶמֶשׂ וְחַיְתוֹ אֶרֶץ לְמִינָהּ` (בראשית א:כד) | divergence | מוטיב משותף: מיון בעלי החיים. שם לפי מקום ומין, כאן לפי דרך הלידה. |
+| בראשית א:כד | A1 1.6.1b | aṇḍayā poyayā jarāuyā rasayā saṃseyayā saṃmucchimā ubbhiyā uvavāiyā. | הנולדים מביצה, הנולדים כגורים, הנולדים משליה, הנולדים מנוזלים, הנולדים מזיעה, המתגבשים, הבוקעים והבאים מאליהם. | `תּוֹצֵא הָאָרֶץ נֶפֶשׁ חַיָּה לְמִינָהּ בְּהֵמָה וָרֶמֶשׂ וְחַיְתוֹ אֶרֶץ לְמִינָהּ` (בראשית א:כד) | divergence | מוטיב משותף: מיון בעלי החיים. שם לפי מקום ומין, כאן לפי דרך הלידה. |
 | בראשית ב:כד | A6 6.4.3c | māyaraṃ piyaraṃ heccā nāyao ya pariggahaṃ | אחרי שעזבו אם, אב, וקרובים וקניין, | `עַל כֵּן יַעֲזָב אִישׁ אֶת אָבִיו וְאֶת אִמּוֹ` (בראשית ב:כד) | divergence | מוטיב משותף: עזיבת אב ואם. שם כדי לדבוק באישה; כאן יחד עם הקרובים והקניין. |
 | בראשית ב:כה | A6 6.2.3a | ee bho nagiṇā vuttā, je logaṃsi aṇāgamaṇa-dhammiṇo | אלה, רבותיי, נקראו 'עירומים': אלה שבעולם מטבעם לא לחזור. | `וַיִּהְיוּ שְׁנֵיהֶם עֲרוּמִּים הָאָדָם וְאִשְׁתּוֹ וְלֹא יִתְבֹּשָׁשׁוּ` (בראשית ב:כה) | divergence | מוטיב משותף: עירום ובושה. שם העירום קודם לבושה; כאן מי שבלי בגד נושא גם במגעים "שהם בושה" (6.2.2m). |
 | בראשית ג:ז | A8 8.7.1g | evaṃ se kappai kaḍibandhaṇaṃ dhārettae. | כך מותר לו ללבוש חגורת מותניים. | `וַיִּתְפְּרוּ עֲלֵה תְאֵנָה וַיַּעֲשׂוּ לָהֶם חֲגֹרֹת` (בראשית ג:ז) | equivalent | מוטיב משותף: חגורה למותניים מפני הבושה. בבראשית הבושה באה עם הידיעה; כאן היא הדבר היחיד שהנזיר אינו יכול לשאת בו. |
@@ -60,4 +85,4 @@
 | קהלת א:ט | A3 3.3.3e | jam ass' aīyaṃ taṃ āgamissaṃ. | 'מה שחלף ממנו – זה העתיד לו'. | `מַה שֶּׁהָיָה הוּא שֶׁיִּהְיֶה` (קוהלת א:ט) | equivalent | מוטיב משותף: העתיד הוא העבר. בקהלת זהו פסק הדובר; כאן זה דברם של "אחדים", והשורות הבאות מעמידות מולם אחרים. |
 | קהלת ג:יט | A1 1.5.6a | se bemi: imaṃ pi jāi-dhammayaṃ, eyaṃ pi jāi-dhammayaṃ; | ואני אומר: גם זה מטבעו להיוולד, גם זה מטבעו להיוולד; | `וּמִקְרֶה אֶחָד לָהֶם כְּמוֹת זֶה כֵּן מוֹת זֶה` (קוהלת ג:יט) | equivalent | מוטיב משותף: "זה" ו"זה" תחת דין אחד. בקהלת האדם והבהמה; כאן, לפי מקום השורות, האדם והצמח. |
 | קהלת ט:יב | A2 2.3.4c | n' atthi kālass' aṇāgamo — savve pāṇā piy' āuyā | השעה – אי־אפשר שלא תבוא – כל בעלי החיים, ימי חייהם אהובים עליהם, | `כִּי גַּם לֹא יֵדַע הָאָדָם אֶת עִתּוֹ` (קוהלת ט:יב) | equivalent | מוטיב משותף: העת היא המוות. |
-| קהלת יב:ג | A2 2.1.2b | taṃ-jahā: soya-parinnāṇehiṃ parihāyamāṇehiṃ, cakkhu-parinnāṇehiṃ parihāyamāṇehiṃ, | כלומר: כשידיעות האוזן נסוגות, כשידיעות העין נסוגות, | `וּבָטְלוּ הַטֹּחֲנוֹת כִּי מִעֵטוּ וְחָשְׁכוּ הָרֹאוֹת בָּאֲרֻבּוֹת` (קוהלת יב:ג) | equivalent | מוטיב משותף: הזקנה כחושים ואיברים שכבים בזה אחר זה. |
+| קהלת יב:ג | A2 2.1.2b | taṃ-jahā: soya-parinnāṇehiṃ parihāyamāṇehiṃ, cakkhu-parinnāṇehiṃ parihāyamāṇehiṃ, | כלומר: כשידיעת האוזן נסוגה, כשידיעת העין נסוגה, | `וּבָטְלוּ הַטֹּחֲנוֹת כִּי מִעֵטוּ וְחָשְׁכוּ הָרֹאוֹת בָּאֲרֻבּוֹת` (קוהלת יב:ג) | equivalent | מוטיב משותף: הזקנה כחושים ואיברים שכבים בזה אחר זה. |
