@@ -222,10 +222,10 @@ def cmd_english(ref):
 
 def cmd_german(lec):
     t = (SRC / "Schubring-1926--Worte-Mahaviras" / "wortemahvraskrit00unse_djvu.txt").read_text(encoding="utf-8")
-    t = t[t.index("1. Absage an das Werkzeug"):]
-    heads = [m.start() for m in re.finditer(r"(?m)^\s*(\d)\. [A-ZÄÖÜ][^\n]{3,60}\.\s*$", t)]
-    n = {"1": 0, "2": 1, "3": 2, "4": 3, "5": 4, "6": 5, "8": 6}[lec]
-    print(re.sub(r"\n\s*\n+", "\n", t[heads[n]:heads[n + 1] if n + 1 < len(heads) else heads[n] + 60000]))
+    heads = ["1. Absage an das Werkzeug", "2. Welt-Besiegung", "3. Kalt und hei", "4. Rechtheit", "5. Welt-Erinnern", "6. Vom Fallenlassen", "8. Befreiung", "9. Die Überlieferung", "4, Verständigung"]
+    n = "12345689".index(lec)
+    a = t.index("\n" + heads[n]) if n else t.index(heads[0])
+    print(re.sub(r"\n\s*\n+", "\n", t[a:t.index("\n" + heads[n + 1], a)]))
 
 
 # ---- renderings.md: names, tables ---------------------------------------------------------------------------------------

@@ -82,7 +82,7 @@ cousin-language rule: `../הבודהיזם-הקדום/renderings.md` §3 (the sh
 | *paliyanta-kara* / *nijjarā* | `המביא את הקץ` / `השרה` | | |
 | *paḍilehai*, *paḍilehāe* / *sāpehāe* / *uvehai* / *pāsai* | `בחן` / `התבונן` / `הביט מן הצד` / `ראה` | | |
 | *vigiñcai* / *jhosei* / *viosajjai* | `הפריד` / `כילה` / `השליך` | | |
-| *samie* / *sahie* / *jae* / *oe* / *davie* | `זהיר` / `שלם` / `מרוסן` / `יחיד` / `ראוי` | | the five little words of praise: drafts; look at each in the glossary |
+| *samie* / *sahie* / *jae* / *oe* / *davie* | `זהיר` / `שלם` / `מרוסן` / `עז־כוח` (*ojas*) / `ראוי` | | the five little words of praise: drafts; look at each in the glossary |
 | *samaṇunna* / *asamaṇunna* | `בן דעתנו` / `מי שאינו בן דעתנו` | | 8.1–8.2 |
 | *veyāvaḍiya* / *kappai* / *phāsuya*, *esaṇijja* | `שירות` / `מותר ל־` / `ראוי לבקשה` | | the monk's rule |
 | *asaṇaṃ pāṇaṃ khāimaṃ sāimaṃ* | `מזון, משקה, מיני מאכל ומיני תיבול` | | the four; also for `4` |
@@ -112,7 +112,7 @@ The first regex is matched on the Prakrit without diacritics, hyphens or elision
 | F | `sayayam mudhe dhammam nabhijanai` | `התועה תמיד אינו מכיר את הדהרמה` | 2, 3, 5 |
 | F | `kim atthi uvahi pasagassa` | `היש משען לרואה` | 3.4, 4.4 |
 | F | `avanti key avanti logamsi` | `כל מי ש` | 4.2, 5 |
-| F | `padilehae agametta anavejja anasevanae` | `יבחן יבין ויורה לעצמו שלא לנהוג כך` | 5, 8 |
+| F | `padilehae agametta anavejja anasevanae` | `אחרי שבחן אחרי שהבין יורה שלא לעסוק` | 5, 8 |
 | F | `jassa nam bhikkhussa evam bhavai` | `נזיר שעולה בליבו כך` | 8 |
 | F | `esa vihi anukkanto` | `זה הנוהג שהלך בו הברהמין בר הדעת` | the close of 9 |
 | F | `bahuso apadinnenam` | `פעמים רבות בלי תוכנית הנערץ` | the close of 9 |
@@ -247,3 +247,12 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 - **Lines that recur:** 3.1.3d = 4.3.1f; 3.1.4f = 3.3.2c; 3.2.1c = 4.4.1e; 3.2.IVd = 4.4.3f; 3.4.4k = 4.4.4f; 4.2.2f (6, *jāiṃ pakappenti*); 4.3.3a (8.1.4f); 4.4.1c (6.2.1c); 4.4.3c (5.5.1f).
 - **Cruxes marked:** *keyaṇa* 3.2.2b, *niyacchanti* 3.3.3g, *kappa* 3.3.3h, *paliya* 4.3.1d, *hiccā uvasamaṃ* 4.4.1c, *sāraya* 4.4.1e.
 - **From review R2:** *parama* `עליון`, `מה שעליון` (never the noun `העליון`, the Most High); *nivvuḍa* `נרגע`; *āṇanda* `עונג` (*nandi* `עליצות`); *pharusiya* `קשיחות`; *sāhei* `מסר` (Sheth: "to say"); *sāraya* `זוכר?`; *nihei* `אגר` (food) / `הטמין` (the teaching); *arihai* `מסוגל`; *seya* `מוטב`, never `המוטב`; *ummugga* `עלייה מן המים`; `לא נעים, אי־רגיעה, פחד גדול הוא הסבל` (1.6.2, 4.2.6).
+
+### 10.4 A5 + A6 (translator; merged 2026-12-25; decisions in `notes--A5.md`, `notes--A6.md`)
+- **Fixed strings changed:** *paḍilehāe āgamettā āṇavejjā aṇāsevaṇāe* `אחרי שבחן, אחרי שהבין, יורה שלא לעסוק (בזה)`; *hiccā uvasamaṃ* `אחרי *שעזב את השקט*` in 4.4.1c, 6.2.1c, 6.4.1b ("having come to" only in the note).
+- **The opening of 5.1–5.3:** `כל מי שבעולם, כל כמה שהם, …` / `באלה ממש הם …`.
+- **The wanderer:** *dūijjai* `הילך`; *gāmāṇugāmaṃ* `מכפר לכפר`; *parivusiya* `שרוי`; *vattha* `בגד`; *jāyai* `ביקש`; *cayai* `ויתר על`; *goyara* `תחום`; *samaya*, *āgama* `משנה`, `מסורת`; *niddesa* `הנחיה`; *satthār* `מורה`, *sissa* `תלמיד`, *vāei* `לימד`; *kiṭṭai* `פירט`, *vibhayai* `ביאר` (property: `חילק`); *vibbhanta* `שסטה`; *kula* `משפחה`; *jaṇaga* `הורים`.
+- **Qualities:** *oya* `עז־כוח`; *lāghava* `קלות`; *tava* `להט`; *dayā* `חמלה`; *sīla* `מידות`; *samāhi* `ריכוז`; *saṃkappa* `כוונה`; *maṇa* `מחשבה`; *takka* `עיון`; *dhuva* `יציב`; *vipariṇāma-dhamma* `מטבעו להשתנות`; *dīva* `אי`; *āgāsa* `אוויר`.
+- **Doing and suffering:** *kilesai* `הציק ל־`; *lūs-* `הזיק`; *hiṃs-*, *āsāei* `פגע`; *jujjhai* `נלחם`; *pagabbhai* `התחצף`; *saṃjamai* `התאפק`; *vocchindai* `חתך`; *saṃbāha*, *ubbāhei* `לחץ`; *viggaha* `פירוד`, *vivega* `הפרדה`; *sussūsai* `הקשיב`; *daṃsa*, *masaga* `עוקצים`, `יתושים`; *gāma-dhamma* `'מנהגי הכפר'`; *paya* `מילה`; *āi* `וכן הלאה`.
+- **Whole lines that recur:** 5.1.2i = 6.2.3e; 5.2.1c = 6.2.3c; 5.3.1d (8.3.1c); 5.3.4e (8.4.2d); 5.6.1g (8.2.3e); 5.6.1k = 6.4.3k; 6.3.1c–g, 6.3.2a–g (8, often); 6.2.2h (8); 6.5.6d (8).
+- **Cruxes marked:** 17 lines in A5, 10 in A6 (listed in the notes).

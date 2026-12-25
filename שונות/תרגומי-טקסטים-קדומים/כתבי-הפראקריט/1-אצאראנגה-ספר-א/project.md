@@ -12,5 +12,7 @@
 | A2 | 2026-12-25, translator 1 | R1, 41 of 250 `>` lines changed | – |
 | A3 | 2026-12-25, translator 1 | R2, 36 of 127 `>` lines changed | – |
 | A4 | 2026-12-25, translator 1 | R2, 24 of 105 `>` lines changed | – |
+| A5 | 2026-12-25, translator 1 | – | – |
+| A6 | 2026-12-25, translator 1 | – | – |
 
 ## Parallels index
