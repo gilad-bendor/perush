@@ -373,3 +373,13 @@ Burchardt-1909--Altkanaanaeische-Fremdworte/burchardt-1909.pdf	url	work	https://
 SEAL/Father-and-Son--node-1738/base-raw.tsv	adhoc	work		regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Father-and-Son--node-1738/node-1738.md sources/SEAL/Father-and-Son--node-1738, then rename base.tsv to base-raw.tsv (Round 13 run 2)
 SEAL/Father-and-Son--node-1738/base.tsv	adhoc	work		regenerate: python3 -I -B ספרות-החכמה-והצדיק-הסובל/seal_texts.py base (Round 13 run 2; 6 files; needs base-raw.tsv)
 SEAL/Divine-Love-Lyrics/base.tsv	adhoc	work		regenerate: python3 -I -B קולות-היום-יום/dll_base.py build (Round 13 run 2; 2 files)
+GRETIL/dhamma1u.htm	url	work	https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/dhamma1u.htm	the Dhammapada, Sri Lankan edition (reference only)
+SuttaCentral/parallels.json	url	work	https://raw.githubusercontent.com/suttacentral/sc-data/main/relationship/parallels.json	which verse stands in which collection
+SuttaCentral/other-dharmapadas/gandhari.tsv	adhoc	work		regenerate: python3 -I -B הבודהיזם-הקדום/pali_tools.py sisters (Round 13 run 3; both files)
+SuttaCentral/other-dharmapadas/patna.tsv	adhoc	work		as gandhari.tsv
+DPD/pli2en_dpd.json	url	work	https://raw.githubusercontent.com/suttacentral/sc-data/main/dictionaries/simple/en/pli2en_dpd.json	Digital Pali Dictionary, inflected forms (CC BY-NC-SA; needed only for pali_tools.py convert)
+DPD/dpd_headwords_part_001.tsv	url	work	https://raw.githubusercontent.com/digitalpalidictionary/dpd-db/main/db/backup_tsv/dpd_headwords_part_001.tsv	Digital Pali Dictionary, headwords (as above)
+DPD/dpd_headwords_part_002.tsv	url	work	https://raw.githubusercontent.com/digitalpalidictionary/dpd-db/main/db/backup_tsv/dpd_headwords_part_002.tsv	Digital Pali Dictionary, headwords (as above)
+DPD/dpd_headwords_part_003.tsv	url	work	https://raw.githubusercontent.com/digitalpalidictionary/dpd-db/main/db/backup_tsv/dpd_headwords_part_003.tsv	Digital Pali Dictionary, headwords (as above)
+PTS-Pali-Dictionary/pli2en_pts.json	url	work	https://raw.githubusercontent.com/suttacentral/sc-data/main/dictionaries/complex/en/pli2en_pts.json	the PTS Pali-English Dictionary
+VRI--Dhammapada-commentary/s0502a.att.xml	url	work	https://raw.githubusercontent.com/vipassanatech/tipitaka-xml/main/romn/s0502a.att.xml	the Dhammapada commentary, Pali (UTF-16)

@@ -1,0 +1,8 @@
+# SuttaCentral – the Dhammapada (bilara-data) and its sister collections
+- **What:** the Pali Dhammapada of the Mahāsaṅgīti edition, segmented by pāda (`dhp/root/`), its table of variants (`dhp/variant/`), and two modern English translations: Bhikkhu Sujato's (`dhp/en-sujato/`) and Bhante Suddhāso's (`dhp/en-suddhaso/`).
+- **URL:** https://raw.githubusercontent.com/suttacentral/bilara-data/published/ (`root/pli/ms/sutta/kn/dhp/dhp1-20_root-pli-ms.json` and its sisters). Retrieved 2026-12-25 (Round 13 run 3).
+- **Licence:** CC0 for what is made in Bilara (the repository's LICENSE.md): the root, the variants and both translations are committed.
+- `dhp-base.tsv` (committed): our line table – label (verse + half-verse), chapter key, the two pādas, the edition's variants, the readings of the PTS edition of 1995 (`../GRETIL/dhampdou.htm`) that are more than spelling. Made by `../../הבודהיזם-הקדום/pali_tools.py convert`; the lines left out are listed in `../../הבודהיזם-הקדום/corpus.md`.
+- `parallels.json` (git-ignored; `suttacentral/sc-data`, `relationship/parallels.json`): which verse stands in which other collection.
+- `other-dharmapadas/` (git-ignored: editions under copyright): `gandhari.tsv` (Brough's edition of 1962) and `patna.tsv` (Cone's edition of 1989), one verse per line, taken from the site's API (`https://suttacentral.net/api/suttas/gdhp1-50/brough?lang=en`, `https://suttacentral.net/api/bilarasuttas/pdhp1-13/anandajoti`, one call per chapter; the chapter ids are in `api/menu/gdhp` and `api/menu/pdhp`).
+- **Usefulness:** high. For a later Pali text (the Sutta Nipāta, the Therīgāthā) the same folders exist under `sutta/kn/`.

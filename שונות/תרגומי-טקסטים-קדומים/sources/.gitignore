@@ -150,3 +150,12 @@ Pischel-1900--Prakrit-Grammatik/*
 !Pischel-1900--Prakrit-Grammatik/README.md
 Sheth-1928--Paia-sadda-mahannavo/*
 !Sheth-1928--Paia-sadda-mahannavo/README.md
+# Early Buddhism (Round 13 run 3, 2026-12-25): SuttaCentral's bilara-data is CC0; the PTS 1995 e-text CC BY-SA, the Udānavarga CC BY-NC-SA
+!GRETIL/dhampdou.htm
+!GRETIL/sa_udAnavarga.xml
+SuttaCentral/parallels.json
+SuttaCentral/other-dharmapadas/
+DPD/dpd_headwords_part_*.tsv
+DPD/pli2en_dpd.json
+PTS-Pali-Dictionary/pli2en_pts.json
+VRI--Dhammapada-commentary/s0502a.att.xml
