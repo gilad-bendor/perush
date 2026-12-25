@@ -28,9 +28,9 @@
 ## Key findings
 **The ancient mind**
 1. **The book opens with what people do not know** (1.1): from which side they came, whether they have a self that comes again. Whoever learns it says of the one who wanders through all the sides: "he is I".
-2. **Earth, water, fire, plants and wind are among the living** (lecture 1); whatever is used against them is a "weapon". Man and plant stand side by side nine times: "this too is born … this too withers when it is cut" (1.5.6).
+2. **Earth, water, fire, plants and wind are among the living** (lecture 1); whatever is used against them is a "weapon". Nine times two things stand side by side, "this too is born … this too withers when it is cut" (1.5.6): the text says only "this" and "this"; by the place of the lines they are man and plant.
 3. **The ground for not killing is likeness.** The opponents are asked: "is pain pleasant to you, or not?" (4.2.6); and "you are indeed he of whom you think: he is to be killed" (5.5.4), nearly in the words of the Chāndogya's *tat tvam asi*.
-4. **A deed is a stuff** that sticks to a man and can be shaken off like a body (2.6.3).
+4. **A deed is a stuff**: it is a "body of deeds" that a man can shake off (2.6.3).
 5. **Where words turn back** (5.6.3–4): not long, not short, not black, not woman, not man; "for the wordless there is no word".
 6. **The price is told too:** the parents weep, "do not leave us!" (6.1.5–6); pupils turn back and speak harshly to their teacher (6.4).
 7. **Dying is told in small plain acts** (8.6–8.8): he eats less, asks for grass, spreads it where nothing lives, lies down; "he should not long for life, nor ask for death" (8.8.4).
@@ -42,7 +42,7 @@
 3. Qoh 12:3 // 2.1.2: old age as the senses failing.
 4. Job 14:7 // 1.5.6, a divergence: Job's felled tree sprouts again; here man and plant both wither.
 5. Lev 19:18 // 3.3.1 and Exod 20:12 // 4.1.1, divergences: here the ban on killing covers all that lives.
-6. Lev 21:18 // 2.3.2, a divergence: nearly the same list of blemishes, there a bar from the altar, here what a careless man may be born into.
+6. Lev 21:18 // 2.3.2, a divergence: a list of blemishes like it (three agree), there a bar from the altar, here what a careless man may be born into.
 7. **Dropped in review:** Num 19:17 (`מים חיים`), which only our Hebrew had made, and Isa 50:6 (the torn hair), which stood on two uncertain words.
 
 ## Decisions taken

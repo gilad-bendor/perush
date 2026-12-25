@@ -61,6 +61,11 @@ cousin-language rule: `../הבודהיזם-הקדום/renderings.md` §3 (the sh
 | *āhāra* / *sarīra*, *kāya*, *deha* | `מזון` / `גוף` | = | |
 | *parīsaha* / *uvasagga* / *phāsa* | `תלאות` / `פגעים` / `מגע`, pl. `מגעים` | *parissaya* `פגעים` | *phāsa*: every touch of the world on the body: grass, cold, blows |
 | *ahiyāsei* / *tiikkhai* / *sahai* | `נשא את` / `היה סבלן` / `מסכין עם` | *titikkhati* ≠ | three verbs of bearing, one Hebrew each |
+| *bandhaṇa* / *bandha*, *baddha* | `מוֹסֵרוֹת` (4.4.2f) / `כבלים`, `כבול` | *bandhana* = | *bandha* keeps the root of *baddha*: 2.6.5i–n turns on the pair; *niyāṇa* is `כבל` too |
+| *pavvaiya* (*pravrajita*) | `יצא מן הבית` | = | 9.1.1b |
+| *santi* (*śānti*) | `שלווה` | ≠ `שקט` | `שקט` is *uvasama*, which stands beside *santi* in one list (6.5.3a) |
+| *vinnāṇa* (*vijñāna*) | `הבנה` | ≠ `הכרה` | 4.2.1e: understanding that men reach, of the family of *vinnāya* `הבין`; there what leaves the body at death. `הכרה` is *sannā* here |
+| *savvaso* | `מכול וכול` | ≠ `מכל צד`, `בכל`, `את כולן` | "wholly", of knowing and giving up; `צד` is *disā* here, and `מכל עבר` is *savvao* |
 
 ## 4. Key terms of this text
 | Prakrit | Hebrew | Not | Why |
@@ -224,7 +229,7 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 - *satthehiṃ* `נשקים`; *X-sattha* `נשק נגד X`; *uvavāiya* `שחוזרת ובאה` (the self) / `הבאים מאליהם` (a way of birth); *mucchai* `הסתחרר`, *saṃmucchima* `המתגבש`; *disā* / *aṇudisā* `צד` / `צד־ביניים`; *citta-manta* `בעל מחשבה`.
 - *āusaṃ*, *āusanto* `אֲרֶךְ־ימים`; *bho* `רבותיי`; *akkhāi* `הגיד`, *paveei* `הודיע`, *viyāhiya* `הוכרז`, *pavuccai* `נקרא`, *pavayai* `הצהיר`; *sannā* `הכרה`; *pannāṇa* `בינה`; *abhisameccā* `אחרי שתפס בדעתו`; *aṇuvīi* `אחרי ששקל בדעתו`; *pakarei* `יוצר`; *abbhāikkhai* `כיחש ב־`.
 - *samuṭṭhai*, *uṭṭhiya* `קם`; *uvaraya* `חדל`; *viyahittu* `עזב`; *aṇupālei* `קיים`; *gutta* `שמור`; *samaṇujāṇai* `הסכים ל־`; *aṭṭa* `במצוקה`; *āura* `חולה`; *āyaṅka* `חולי`; *pavvahiya* `מעוּנה`; *pariyāvijjai* `התייסר`; *uddāi* `מת`; *parijuṇṇa* `בלוי`.
-- *joṇi* `מקום לידה`; *saṃdhei* `התחבר אֶל`; *paḍisaṃveei* `חש`; *nissiya*, *siya* `שוכן`; *antie* `אצל`; *aṇega-rūva* `מצורות רבות`, *virūva-rūva* `מצורות שונות`; *patteya* `כל אחד ואחד`, *puḍho* `כל אחד לעצמו`.
+- *joṇi* `מקום לידה`; *saṃdhei* `התחבר אֶל`; *paḍisaṃveei* `חש`; *nissiya*, *siya* `שוכן`; *antie* `אצל`; *aṇega-rūva* `מצורות רבות`, *virūva-rūva* `מצורות שונות`; *patteya* `כל אחד ואחד` (*patteya-sāya* `הנועם של כל אחד ואחד`), *puḍho* `כל אחד לעצמו`.
 - *āyāra* `אורח החיים`, *samāyāra* `אורחות`; *viṇaya* `משמעת`; *chanda* `רצון`; *santi* `שלווה`; *ajjhovavanna* `שקוע`; *satta* (*sakta*) `צמוד`; *vaṅka* `עקום`; *saṃjaya* `מאופק`, *jaya* `מרוסן`; *aṭṭhi*, *aṭṭhiya* `מבקש`; *avakaṅkhai* `מייחל ל־`; *duguñchai* `נרתע מן` (`סלד מן` is *nivvindai*); *vibhūsā* `קישוט`; *visottiyā* `הזרם הסוטה`; *ramai* `נהנה מ־`; *tasai* `רעד`.
 - Whole lines that recur: 1.1.4a (5.6.1g, 8.2.3e), 1.1.6c (2.3.2e), 1.2.4b (2.6.1a), 1.2.4e (2.1.1h), 1.3.2d (3.4.3d), 1.6.2a (5.1.1g), 1.6.2c–e (4.2.6d), 1.7.6f–g (5.3.4e–f, 8.4.2d), 1.7.6d (6.1.6a).
 
@@ -234,7 +239,7 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 - **Life and time:** *āu*, *āuya* `ימי חיים`; *vaya* `גיל`; *jovvaṇa* `נעורים`; *khaṇa* `רגע`; *parinnāṇa* `ידיעה` (of a sense, in the singular); *parihāyai* `נסוג`; *accei* `עבר`; *vihāra* `חיי הנדודים`; *parivvae* `ינדוד`; *paḍivūhaṇa* `להוסיף על`; *pāra* / *havva* `העבר שמנגד` / `העבר הזה`.
 - **The hearer is told:** *sāpehāe* `אחרי שהתבונן ב־`; *samaṇuvāsejjāsi* `תתמיד`; *āy'aṭṭha* `טובת עצמך`; *vigiñcai* `הפריד מ־`; *nivvindai* `סלד מן`; *parakkamai* `חתר`; *udāharai*, *uyāhu* `השמיע`; *kahei*, *parikahei* `סיפר`; *tāṇa* `הצלה`, *saraṇa* `מחסה`; *dama* `אילוף`, *niyama* `ריסון`; *moṇa* `שתיקה`; *kheyanna* `בקי`; *vipassi* `רואה בבהירות`; *savvaso* `מכול וכול`.
 - **Feeling and suffering:** *sahai* `מסכין עם`; *ahiyāsei* `נשא את`; *kuppai* `רגז`, *kujjhai* `כעס`, *khiṃsai* `גער`; *soyai* `דאב`; *lālappai* `להג`; *kandai* `זעק`; *nandi* `עליצות`; *salla* `חץ`; *lippai* `נדבק`; *haovahaya* `חבוט ושוב חבוט`; *pāuḍa* `עטוף`; *niha* `נתון בצרה`, *aniha* `בלי צרה`; *asamiya-dukkha* `שהסבל שלו לא שכך` (*samiya* `זהיר` is another word); *alaṃ* + instrumental `די ל־`, never `די ב־`; *mūḍha-bhāva* `מצב של תעייה`; *bala* `כוח`; *citta* `לב`, except *citta-manta*.
-- **Motion and violence:** *aṇupariyaṭṭai* `סובב ב־`; *niyaṭṭai* `חזר לאחור`; *aivāei* `הפיל`; *kūra* `אכזרי`; *daṇḍa-samāyāṇa* `נטילת המקל`, *daṇḍaṃ samārabhai* `הניף מקל`; *haṇai* `הרג`, of blows `היכה`; *sahasā-kāra* `פועל בכוח הזרוע`.
+- **Motion and violence:** *aṇupariyaṭṭai* `סובב ב־`; *niyaṭṭai* `חזר לאחור`; *aivāei* `הפיל`; *kūra* `אכזרי`; *daṇḍa-samāyāṇa* `נטילת המקל` (with *kajjai*, 2.2.3a, active: `נוטל מקל`; `ניטל` is heard "was taken away"), *daṇḍaṃ samārabhai* `הניף מקל`; *haṇai* `הרג`, of blows `היכה`; *sahasā-kāra* `פועל בכוח הזרוע`.
 - **Whole lines that recur:** 2.1.5a (5.2.2b), 2.3.2b (~ 3.2.Ib), 2.3.6g (3.4 *pāsaga*), 2.4.4c (6.1.4h), 2.4.4g (5.4.5j; ~ 5.2.5e), 2.5.3k (8, often), 2.5.5i (~ 3.2.IIIb), 2.6.2h (~ 3.1), 2.6.3e–g (5.3.5a–c), 2.6.5j (4.2, 8.1).
 - **Cruxes marked `*…*`:** 2.2.1a, 2.5.5g, 2.6.1e, 2.6.2a, 2.6.2c, 2.6.5m; open: 2.2.2e (*bala* / *bali*), 2.5.3o.
 
@@ -261,11 +266,14 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 ### 10.5 A8 + A9 (translator; merged 2026-12-25; decisions in `notes--A8.md`, `notes--A9.md`)
 - **The rule in prose (A8):** *kappai* `מותר ל־`; *gāhāvai* `בעל־בית`; *sāijjai* `קיבל בנועם`; *paccakkhāi* `דחה`; *lāghaviya* `קלות`; *sāmaggiya* `הציוד השלם`; *thaṇḍila* `קרקע חשופה`; *vajja* `דופי`; the abbreviation "4" written out with `או`; *sāhammiya* `בן הדהרמה שלי`; *samattam* `במלואה` (Schubring's text and glossary: *samasta*; both translators read *sammattam* "the right": the note).
 - **The end:** *viyanta-kāraya* `המביא את הקץ`; *kasāya* `חלאות`; *accā* `גוף`; *nijjarā* `הַשָּׁרָה`; *vosirai*, *viosajjai* `השליך`; *tuyaṭṭai* `שכב`, *nivajjai* `השתרע`; *saṃlehaṇā* and the like are not in the text: no term for this death in lines or notes.
-- **The wandering (A9):** presents and optatives are pasts; *sayaṇa* `מקום לינה`, *sejjā* `משכב`, *āsaṇa* `מושב`, *vāsa* `מגורים`; *sevai* by its object `עסק ב־` / `נזקק ל־` / `שהה ב־`; *parakkamai* `צעד` (walking), else `חתר`; *vihi* `נוהג`; *jāvei* `התקיים`; *ghāsa* `מאכל`, *bhatta* `ארוחה`, *piṇḍa* `מנה`; *bhīma* `מפחיד`; *uttama* `נעלה`; *parivajjei* `נמנע`; *āvakahā* `לכל ימיו`; *pavvaiya* `יצא לנדודים`; *sisira* `העונה הקרירה`; *egatta* `בדידות`.
+- **The wandering (A9):** presents and optatives are pasts; *sayaṇa* `מקום לינה`, *sejjā* `משכב`, *āsaṇa* `מושב`, *vāsa* `מגורים`; *sevai* by its object `עסק ב־` / `נזקק ל־` / `שהה ב־`; *parakkamai* `צעד` (walking), else `חתר`; *vihi* `נוהג`; *jāvei* `התקיים`; *ghāsa* `מאכל`, *bhatta* `ארוחה`, *piṇḍa* `מנה`; *bhīma* `מפחיד`; *uttama* `נעלה`; *parivajjei* `נמנע`; *āvakahā* `לכל ימיו`; *pavvaiya* `יצא מן הבית`; *sisira* `העונה הקרירה`; *egatta* `בדידות`.
 - **The close of 9.1–9.4:** `זה הנוהג שהלך בו הברהמין בר־הדעת` / `פעמים רבות, בלי תוכנית, הנערץ; כך הולכים – כך אני אומר.`
 - **From review R4:** *viharai* `שהה`, of wandering `נדד`; *anisaṭṭha* `שלא נמסר`; *āyaya* `מתוח` (of the eye `מרחיק`, 2.5.4); *pāraya*, *pāraga* `העבר שמנגד`; *āu-kāla* `עת ימי חייו`; *bherava* `אימה`; *uvakkama* `אמצעי?`; *khaṇai* `חפר`; *uttiṅga* `קן נמלים`; *karaṇāe* `לשם העשייה`; *paraṃ āḍhāyamīṇe* `ברוב כבוד`; *aivattai* `חרג`; *aivāya* `הרס` (*aivāei* `הפיל`, of a man `הפיל איש`); *samīrei* `כיוון`; *kasāyai* `הצליף?`.
 - **Cruxes marked:** 24 lines in A8 (with the copies), 18 in A9.
 
 ### 10.6 From the last reader of the Hebrew alone (2026-12-25; `review--L.md`)
-- *icc-atthaṃ gaḍhie* `לזה קשור`; *ahiyāsei* always with its object (`נשא את`, `יישא (אותם)`: alone it is "will marry"); *āyāṇīya* 1.2.4b and copies `שיש ליטול (עליו)`; *lābha* `הושג!`; *samei* (4.1.3e, 8.1.2d) `התקרב`; *samaya* 8.3.2e `המשנות`; *aṇaivattiya* `בלי חריגה`; *egayara*, *annayara* of touches `האלה והאחרים`; *vihāri* 5.4.2e `נודד`.
+- *icc-atthaṃ gaḍhie* `לזה קשור`; *ahiyāsei* always with its object (`נשא את`, `יישא (אותם)`: alone it is "will marry"); *āyāṇīya* 1.2.4b and copies `שיש ליטול (על עצמו)`; *lābha* `הושג!`; *samei* (4.1.3e, 8.1.2d) `התקרב`; *samaya* 8.3.2e `המשנות`; *aṇaivattiya* `בלי חריגה`; *egayara*, *annayara* of touches `האלה והאחרים`; *vihāri* 5.4.2e `נודד`.
 - Footnoted instead of changed: `המפגש`, `בלי תוכנית`, `משען`. Left, a little off to the ear: `רבותיי`, `חבלה`, `מתוח`, `מאולף`.
+
+### 10.7 Harmonization
+- 2026-12-25 harmonization (after Round 13): the reading of the 127 lines changed after the reviews: `שיש ליטול (על עצמו)` (1.2.4b and its six copies), `הנועם של כל אחד ואחד` (2.1.5a, 2.4.2a, 5.2.2b, 5.3.4a), `הוא נוטל מקל` (2.2.3a), `אי־תאווה לצורות` (3.3.2a; `בצורות` alone is also "droughts"), `מי שהשליך את גופו` (9.3.12b). Splits settled by the Pali corpus: *bandhaṇa* `מוֹסֵרוֹת` (4.4.2f), *pavvaiya* `יצא מן הבית` (9.1.1b); kept, with reasons in §3: *santi*, *vinnāṇa*, *savvaso*, *bandha*. *lābha* `הושג!` (2.5.3l) stands beside the Pali corpus's `רווח`: here it is what the monk says when he has been given food.

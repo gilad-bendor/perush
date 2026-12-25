@@ -519,8 +519,8 @@
 
 ### 4.4.2f
 `avvocchinna-bandhaṇe aṇabhikkanta-saṃjoe,`
-> שכבליו לא נחתכו, שזיקותיו לא חלפו,
-- **פירוק:** `avvocchinna-bandhaṇe` – *bandhaṇa* (Skt *bandhana*) ("שכבליו"); `avvocchinna` – *vocchinna* (Skt *vyavacchinna*) בשלילה ("לא נחתכו"); `aṇabhikkanta-saṃjoe` – *saṃjoga* ("שזיקותיו"); `aṇabhikkanta` – *abhikkanta* (Skt *abhikrānta*) בשלילה ("לא חלפו").
+> שמוֹסֵרוֹתָיו לא נחתכו, שזיקותיו לא חלפו,
+- **פירוק:** `avvocchinna-bandhaṇe` – *bandhaṇa* (Skt *bandhana*) ("שמוֹסֵרוֹתָיו"); `avvocchinna` – *vocchinna* (Skt *vyavacchinna*) בשלילה ("לא נחתכו"); `aṇabhikkanta-saṃjoe` – *saṃjoga* ("שזיקותיו"); `aṇabhikkanta` – *abhikkanta* (Skt *abhikrānta*) בשלילה ("לא חלפו").
 
 ### 4.4.2g
 `tamaṃsi avijāṇao`
