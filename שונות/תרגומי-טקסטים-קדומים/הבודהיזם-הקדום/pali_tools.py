@@ -422,6 +422,7 @@ def cmd_verify(keys, strict):
         texts = {r[0]: r[2] for r in rows}
         for e in es:
             lab, heb = e["label"], e["heb"]
+            probs += [f"{lab}: trap in the heading: vocalize `{he}`" for hd in e["heads"] for he, _ in tables()["T"] if re.search(rf"(?<![א-ת֑-ׇ])(?:{he})(?![א-ת֑-ׇ])", hd)]
             if e["src"] != texts.get(lab): probs.append(f"{lab}: the source line is not the base's")
             if not heb or UNDRAFTED in heb:
                 todo += 1

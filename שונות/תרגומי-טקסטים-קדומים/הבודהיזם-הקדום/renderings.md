@@ -100,7 +100,7 @@ Hebrew already has three of these words, in their Sanskrit shape; a transcriptio
 | *upādāna*, *anupādāya* / *ādāna* | `אחיזה`, `בלי אחיזה` / `נטילה` | | |
 | *saṁyojana* / *gantha* / *bandhana* / *saṅga* | `כבל` / `קשר` / `מוסרות` / `היצמדות` | | |
 | *akiñcana* | `שאין לו דבר` | | |
-| *saṅkhāra* / *visaṅkhāra*, *visaṅkhata* / *khandha* | `צירוף`, pl. `צירופים` / `פירוק הצירופים`, `פורק` / `צֶבֶר` | `הרכבות` ("trains") | what is put together |
+| *saṅkhāra* / *visaṅkhāra*, *visaṅkhata* / *khandha* | `צירוף`, pl. `צירופים` / `פירוק הצירופים`, `פורק` / `צביר`, pl. `צבירים` | `הרכבות` ("trains") | what is put together |
 | *anicca* | `לא קבוע` | | |
 | *udayabbaya* | `ההתהוות והכיליון` | `ההופעה` ("the show") | |
 | *saṁvara*, *saṁvuta* / *gutta*, *rakkhati* | `שמירה`, `שמור` / `נצור`, `נצר` | | |
@@ -152,7 +152,7 @@ The natural Hebrew of sayings is the Hebrew of Proverbs, Psalms and Qohelet. The
 | R | `תורה\|תורת\|מצווה\|מצוות\|חוקה` | *dhamma*, *sāsana* have their own words |
 | R | `צדיק\|צדיקים\|צדק\|צדקה\|צדקות` | *santo*, *sappurisa* are "the good" |
 | R | `רשע\|רשעים\|רשעה` | *pāpa* is `רע` |
-| R | `חסד\|חסדים\|חסיד\|חסידים\|תמים\|תמימים` | |
+| R | `חסד\|חסדים\|חסיד\|חסידים\|(?<!כ)תמים\|תמימים` | |
 | R | `חטא\|חטאים\|חוטא\|חוטאים\|חטאת\|עוון\|עוונות\|פשע\|פשעים` | a deed ripens; there is no judge, and no word for sin |
 | R | `סליחה\|מחילה\|כפרה\|תשובה\|וידוי` | |
 | R | `ישועה\|גאולה\|גואל\|מושיע\|פדות` | *vimokkha*, *mutta* are `שחרור`, `משוחרר` |
@@ -180,7 +180,7 @@ A gated word stands only where the Pali has its counterpart (regex on the Pali w
 | G | `נבון\|נבונים` | `pandit` |
 | G | `פתי\|פתאים\|פתיות` | `bal[aeoiy]` |
 | G | `בינה\|בינת` | `pann` |
-| G | `דעת` | `medh` |
+| G | `דעת` | `medh\|nnut\|natv` |
 | G | `צמא` | `tanh\|tasin` |
 | G | `חשק\|חשקים` | `kam[aeio]` |
 | G | `תאווה\|תאוות` | `rag` |
@@ -217,7 +217,6 @@ A gated word stands only where the Pali has its counterpart (regex on the Pali w
 | T | `כבו` | "extinguish!" |
 | T | `צמא\|הצמא\|בצמא\|לצמא\|והצמא\|וצמא` | "thirsty": the noun is `צָמָא` |
 | T | `הזקן` | "the beard" |
-| T | `צבר` | "cactus, native-born": `צֶבֶר` |
 
 Also to be heard at the reading of the Hebrew alone: `מצטער` "sorry"; `מטופח` "well groomed"; `הרכבות` "trains"; `האלפים` "the Alps"; `שכבו` "that went out" / "they lay"; `אישם` ; `מוסר`; `לבם` / `לבן`; `חברה`; `מקום רע`.
 
@@ -285,3 +284,13 @@ The prohibition is always `אַל`, the god `אֵל`; "to" is a bare `אל` (sin
 - *vītarāga* `חסר־תאווה`; *ramaṇīya* `מהנה`; *āsā* `תקווה`; *visoka* `בלי צער`; *gāthā* `שיר`; *yajati* `זבח`, *huta* `נסך`; *pūjeti* `חלק הוקרה ל־`; *bhāvitatta* `שטיפח את נפשו`; *abhivādana* `קידה`; *vuḍḍha* `גדול`; *āyu* `חיים`; *bala* `כוח`; *chanda* `חפץ`; *uccaya*, *ācināti* `הצטברות`, `צבר`; *kumbha* `כד`; *visa* `רעל`; *vaṇa* `פצע`.
 - *dussati* `הרע ל־`; *pacceti* `חזר אל`; *upapajjati*, *uppajjati* `בא אל`; *tasati* `רעד`, *bhāyati* `פחד`; *bhūta* `יצורים`, *pāṇī* `בעלי חיים`; *hiṁsati* `פגע ב־`; *labhati* `זכה ב־`; *pharusa* `קשה`; *sārambha* `זעם`; *bujjhati* `התעורר ל־`; *ābādha* `חולי`; *ñāti* `קרובים`; *pabhaṅgura* `התפוררות`, `מתפורר`; *khaya* `כיליון`; *jaṭā* `שיער סבוך`; *kaṅkhā* `ספק`; *niyata* `מיושב`; *hirī* `בושה`; *ātāpī* `להוט`; *saṁvegī* `נסער`; *vinicchaya* `בירור`; *vijjācaraṇa* `ידיעה והתנהגות`.
 - *ānanda* `עליצות`; *andhakāra* `חושך`; *ātura* `חולה`; *dhuva* `יציב`; *jīrati* `הזקין`; *bhijjati* `נשבר`; *koñca* `אנפה`; *patirūpa* `נאות`; *kilissati*, *saṅkilissati* `הזדהם`, *visujjhati* `הזדכך`; *anusāsati* `הורה`; *kira* `אומרים`; *diṭṭhi* `השקפה`; *paṭikkosati* `דחה`; *sevati* `התחבר אל` (293, 310); *sucarita* / *duccarita* `הליכה טובה` / `רעה` (231–233); *visīdati* `שקע`; *kadariya* `קמצן` (223); *dāna* `נתינה`; *anumodati* `שמח ב־`; *iddhi* `כוח פלא`; *vara* `מובחר`; *paraloka* `העולם האחר`; *yāma* `אשמורת`.
+### 10.3 D14–D20 (translator; merged 2026-12-25; decisions in `1-דהמפדה/notes--D14.md`)
+- *khandha* `צביר`, pl. `צבירים` (`צברים` are cactuses). The doctrinal lines say only their words: *sabbe dhammā anattā* `כל הדברים לא עצמי`.
+Strings that recur
+- 183b = 185c `זאת הוראת הבודהות`; 185a, second pāda = 375b `שמור לפי הכללים`; 202a = 251a, first pāda; 203b = 204b `הנירוונה היא הנחת העליונה`; 226b = 293c `זליגותיהם הולכות אל סופן`; 238b = 348b `לא תבוא שוב אל לידה וזקנה`; 248a = 307a `מי שטבעם רע אינם מרוסנים`; 250a = 263a; 254a = 255a; 267b = 367b `הוא אכן נקרא "נזיר"`; 261a, first pāda = 393b; 267a, first pāda ~ 412a `מי שכאן … גם זכות וגם רע`; 189b, 192b, second pāda = 361c.
+- Ch. 19's frame: `לא בזה הוא …, ש…`; `הוא נקרא "…"`.
+New words
+- *kiccha* `בקושי`; *nekkhamma* `ויתור`; *pasuta* `מסור ל־`; *upasampadā* `לקח על עצמו`; *pariyodapeti* `מירק`; *upavāda* `השמיץ`, *upaghāta* `הזיק`, *viheṭheti* `הציק`; *panta* `מבודד`; *āyoga* `להירתם ל־`; *titti* `שובע`; *dibba* `של אֵלִים`; *cetiya* `מקום פולחן`; *khema* `בטוח`; *samuppāda*, *uppāda* `הופעה`; *atikkamati* `התגבר על`; *aṭṭhaṅgika* `בת שמונה החלקים`; *kula* `משפחה`; *edhati* `שגשג`; *sāmaggī* `אחדות`; *papañca* `הסתעפות`; *pariddava* `קינה`.
+- *ussuka* `טרוד`; *kiñcana* `דבר`; *ābhassara* `מאיר`; *pasavati* `הוליד`; *parājita* `מובס`; *jighacchā* `רעב`; *ārogya* `בריאות`; *santuṭṭhi* `הסתפקות` (375); *lābha* `רווח`; *vissāsa* `אמון`; *niddara* `בלי חרדה`; *saṁvāsa* `לדור עם`; *dhorayha* `שנושא בעול`; *samāgacchati* `נפגש`; *phuṭa* `ספוג`; *paṭibaddha* `קשור אל`; *sotthi* `בשלום`; *suhajja* `ידיד־לב`; *paṭigaṇhāti* `קיבל`.
+- *kadariya* `קמצן`, *macchera*, *maccharī* `צרות־עין`, `צר־עין`; *issukī* `מקנא`; *saṭha* `נוכל`; *kitava* `מהמר`; *pakopa* `התפרצות`; *accuta* `שאין נופלים ממנו`; *adhimutta* `פונה אל`; *porāṇa* `עתיק`; *sārathi* `רַכָּב`; *pātheyya* `צידה לדרך`; *niddhamati* `נשף`; *vāyamati* `התאמץ`; *kammāra* `צורף`; *manta* `מַנְתְּרָה`; *kosajja* `עצלות`, *ālasiya* `עצלנות`; *avijjā* `אי־ידיעה`; *pagabbha* `חצוף`; *līna* `נרפה`; *ājīva* `פרנסה`; *pāṇa* `יצור חי`, *pāṇī* `בעלי חיים`; *surā*, *meraya* `משקה חריף`, `שיכר`; *maṅku* `עגום`; *samucchinna* `נכרת`, *samūhata* `נעקר`; *gaha* `לפיתה` (326); *opunāti* `זרה`; *sassata* `נצחי`; *iñjita* `תנודה`.
+- *sāhasa* `כפייה`; *niccheyya* `מברר`; *yāvatā*, *tāvatā* `בזה … ש`; *vanta* `שהקיא`; *sādhurūpa* `טוב־צורה`; *bhikkhati* `קיבץ נדבות`; *bāheti* `הרחיק`; *tulā* `מאזניים`; *virāga* `אי־תאווה`; *cakkhumant* `בעל העיניים`; *dvipada* `ההולך על שתיים`; *paṭipajjati* `הלך ב־`; *akkhāti* `אמר`; *nibbindati* `סלד מן`; *bhūri* `תבונה`; *vanatha* `סבך` (344); *sineha* `חיבה`; *kumuda* `נופר`; *brūheti* `קידם`; *sugata* `מי שהליכתו טובה`; *antarāya* `סכנה`; *bandhava* `בני משפחה`.
