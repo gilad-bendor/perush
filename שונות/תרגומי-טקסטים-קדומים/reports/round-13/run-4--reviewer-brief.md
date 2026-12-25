@@ -33,3 +33,5 @@ Fix what you find in place, the `>` line and its bullets together. A string that
 ## The commonest slips so far
 From the last runs: translator brief §6. This run:
 - (the coordinator, reading the draft) a guess that lost its star when it was repeated; an entry that ends in the middle of a phrase; a word whose bare form reads as another (`הושמו` "were laid waste").
+- (SR; 19 of 247 entries changed, many notes) 1. A variant in a note taken from the source file without opening the tablet (the script had matched another inscription on the same tablet; it is mended, but check each **נוסחים** bullet against the witness part of `sources/CDLI/RIME--Akkade-inscriptions/…atf`; after pass 0 only: the English stands there too). 2. Brackets not checked against the copies, both ways. 3. The subject unheard: who slew, who gave (`(סרגון) קטל`). 4. Small words added without `( )`. 5. *-ni* after a suffix (*…-su-nu-ni*) not seen as the mark of a subordinate clause. 6. Notes that guess a motive or an object ("a relief", "in war").
+- Decided at SR and binding: *enûm* `שִׁינָּה` with a note that MAD 3 reads "restored to its place" (also N26.141); *uḫḫurum* `יְאַחֵר`.

@@ -33,13 +33,13 @@ The Hebrew of each text stood on disk before its English was opened (S whole, th
 1. **DU in the curse.** *alākum* "walk" (CDLI) or GUB *izuzzum* "stand" (MAD 3, `*izuzzum`). For "walk": R4.128 *a₂-li₂-ik maḫ-ri₂-su*. For "stand": S2.95–99 *maḫriš Sargon … izzazū-ni*, the same construction in the same inscription, and R18.14–15 *IGI-me Enlil izzaz* (Sumerian *i₃-gub*). **Decided by the coordinator after part 1: `יעמוד`**, with `יתהלך` in a footnote at the first copy of each file (MAD 3 reads GUB in every copy; the captions write *alākum* in syllables). Gen 17:1 fell with the other reading.
 2. *karāšum*: `לכיליון`, the other reading ("camp") in a footnote. The totals of R4 list these men beside the fallen and beside the captives.
 3. S2.16: the fifty governors are slain here (`קטל`); in S3 and S7 they are bound.
-4. S2.100–108: `את מקומותיה / שִׁינָּה` (*enûm*); "restored" stands only in the Sumerian, in the bullet and a footnote. *-šunī* "the two" is not explained by the text.
+4. S2.100–108: `את מקומותיה / שִׁינָּה` (*enûm*); "restored" is said by the Sumerian (and by MAD 3 of the Akkadian): in the bullets and a footnote. *-šunī* "the two" is not explained by the text.
 5. S3.21–31: the verbs are dual (`שָׁנוּ שניהם / וְשָׂמוּ`; `*שִׁלְּשׁוּ* שניהם / ונאבקו`), "won" is singular. CDLI has a singular in 24–25.
 6. S8, S9: NIG₂-LA+IB `*ביזה*` and *uru₁₈{ki}* `אַרַוָה` follow CDLI.
-7. Numbers: CDLI's. R4: the four written numbers make 37,041 (43,336 by RIME), the total is 54,016, one number is lost. R5 has 5,864 captives, R4 5,862. R6: the total, 9,624, is smaller than the fallen alone (12,221?).
+7. Numbers: CDLI's. R4: the four written numbers make 37,041 (43,336 by RIME), the total is 54,016 (RIME), the number of the captives is lost, so the sum cannot be tested. R5 has 5,864 captives, R4 5,862. R6: the total, 9,624, is smaller than the fallen alone (12,221?).
 8. R4.4 *su₂-ra-ma* `*אכן*` and R4.25 *a₂-ra-ab-su-nu* `*מיסם*` follow CDLI; R4.10 *ad ma-di₃-is₂* `*עד מאוד*` is ours.
 9. R18: KU₃-AN `*מתכת־שמיים*` (CDLI "meteoric iron", Sumerian *an-na*); *u-sa-mi-id* `*העמיד*` (MAD 3 "set up"), against the Sumerian "counted himself".
-10. M1.9 *ti-a-am-tim* is not an accusative: `בים / התחתון / ספינות … / העביר`. GEŠ-LA-e is not understood. *iš-tu₄-ma* `*משם*` (CDLI "afterwards"). *ḫurrū kaspim* `חורי הכסף`.
+10. M1.9 *ti-a-am-tim* is not an accusative on P216546: `בים / התחתון / ספינות … / העביר` (P227509 has the accusative). GEŠ-LA-e is not understood. *iš-tu₄-ma … -ni-ma* `*אחרי אשר* / הֵעִיר אותם` (the reviewer: *-ni* marks a subordinate clause; CDLI "afterwards"). *ḫurrū kaspim* `חורי הכסף`.
 
 ## Proposals
 Words that will recur (parts 2, 3): *mamman* / *manāma* `איש (אשר)`; *uḫḫurum* `יְאַחֵר`; *šebērum* `שבר`; *enûm* `שִׁינָּה`; *šūḫuzum* `האחיז`; *warûm* `הוביל`; *šūṣûm* `הוציא`; *šapākum* `שפך`; *birūtum* `גַּל`; *nasāḫum* `נסח`; *laqātum* `לקט`; *bêlum* `מָשַׁל`, *bēlum* `בעל`; *kullum* `החזיק`; *paḫārum* `נאסף`; *mitḫuṣum* `נאבק`; *abartum* `עֵבֶר`; *šūburum* `העביר`; *dekûm* `הֵעִיר` (vocalized: "the city"); *ḫurrum* `חור`; *napālum* in a mountain `חצב`; *ṣênum* `טען`; *rakāsum* `קשר`; *kārum* `רציף`; *elippum* `ספינה`; *kiṣrum* `גדוד`; *karābum* `בירך`; *šukênum* `השתחווה`; *ullulum* `טיהר`; *diānum* `דן`; *šalāšum* `שִׁלֵּשׁ`; *šanûm* `שָׁנָה` "do again"; *emēdum* Š `העמיד`; *kalāma* `כל`, `כולה`; *manûm* `מנה`; *wardum*, *amtum* `עבדים ואמות`; *zikarum* (NITA) `בן זכר`.
@@ -56,6 +56,29 @@ Bible: `סוגר` with a captive king (Ezek 19:9); the verbs "do a second, a thi
 The king does to a land what the curse asks the gods to do to a man: he tears out its foundation (R6.55–60 beside FA2). He "holds" sea and mountains for Enlil with the verb used of the citizens of Akkade who "hold" governorships.
 The crime is an exchange of names: the image says "I" for whoever is written on it; the thief is answered by the image's real owner, Enlil, and loses his son.
 **Maništušu.** The sea, which was the end of Sargon's war, is crossed; the same three cases as Sargon's end the story, `ברציף / של אכד / קשר`, now of the king's own ships with black stone. *abarti tiʾāmtim* is `עֵבֶר הַיָּם` (Jer 25:22).
+
+## Review SR
+Independent review, 2026-12-25. **Pass 0 was blind for all sixteen texts**: 247 of 247 entries on disk before the points file, renderings §17, this file, the annotated files or the English was opened; the English last.
+`>` lines changed: pass 1 (fidelity) 10; pass 2 (consistency) 3; pass 3 (the Hebrew) 7; 19 different lines in all (S11.11–16 twice).
+Notable changes:
+- M1.25–30: `*משם* / הֵעִיר אותם / ועד` → `*אחרי אשר* / הֵעִיר אותם, / עד`: *-ni* after the suffix marks a subordinate clause, and *ištum* "after" is in MAD 3.
+- R9.1–10: `רימוש, / מלך / הכול` → all three in `[ ]`: the first eight cases are lost on the only tablet.
+- R4.14–15: `אסר` → `[אסר]`; R4.71: `*המסע*` → `[*המסע*]`; S9.20: `כתובת` → `[כתובת]`: on no copy.
+- R6.28: `[ואת]` → `ואת`; R18.16: `לצד [האלים]` → `*לצד* האלים`: they stand on a copy; the sense of *DA-iš* is a guess (MAD 3 "very doubtful").
+- R4.48: `וקטל אותה` → `וקטל (אותה)`; S11.13: `וספינות` → `ספינות`: not in the Akkadian.
+- S9.45: `*…הם אחוז*` → `*… שלהם אחוז*`; S9.49: the `?` after `אִינַנָּה` removed (clear on Ist Ni 3200).
+- S6.16 `(סרגון) קטל`; S11.26 `(דָּגָן) נתן לו`: the Hebrew made Enlil the slayer of Uruk, and Sargon the giver to Dagan.
+- S3.15–20 `המלך – / הוא עצמו – / אסר`: it read "the king himself"; R18.6 `(אף) איש`: it read `איש צלם`.
+- **Notes: four variants were false** (S3.46 "I₃-GUL-GUL", S3.47 "at his side", S3.49 "only Šamaš and Ilaba", R4.126): `akkade_tools.py data` had matched lines of other inscriptions on P227510 (R3, R2, R6). Removed. Two claims "on no copy" (S3.49–54, S11.x48) were false too: both stand on P227510.
+- New variants from the tablets: S3.9 "the cities"; R2 and R5 without the curse on Ist Ni 3200 ("its curse: the same"); R6.136 240 slaves, not 300; M1.9 accusative; M1.29 *ḫu-ri₂{ki}*; the scribes' notes after R18.
+- Notes cut: a "relief" (S8, S9), motives for the oath, "in war" (R4.127); intro: "most monuments are lost", Enḫeduana "signs" the disc.
+
+Open points:
+- S2.105 *īni* "changed" (the line) or "restored to its place" (MAD 3): the same words in N26.141.
+- *uḫḫurum* `יְאַחֵר`: MAD 3 "changes?", CDLI "sets aside"; a footnote at S2.120.
+- *sa-li₂-mi-su* `*לשלומו*` may be an epithet of Enlil (a genitive in apposition).
+- S2.108, "the two"; R4.25; R4.72; S9.45–47: not understood.
+- S3.13–14 and R5.1–5 are marked "on no copy" in the source file but stand on P227510, written two cases to a line.
 
 ## Parallels index
 

@@ -124,7 +124,10 @@ def divisions(path):
     comp, *wits = re.split(r'\n#### witness ', txt)
     W = []
     for w in wits:
-        W.append((w.split('\n')[0].split(' ')[0], lines(w)[0]))
+        # a collective tablet on which CDLI does not mark where this composite begins stands here whole (S3, S11, N6 …)
+        num = re.search(r'--RIME-([\d.x]+)\.atf$', path)[1].replace('.0', '.')
+        whole = num not in [m.replace('.0', '.') for m in re.findall(r'^\$ \(RIME ([\d.x]+)', w, re.M)] and '&' in w.split('\n')[1][1:]
+        W.append((w.split('\n')[0].split(' ')[0], lines(w)[0], whole))
     parts = re.split(r'(?=@m=division (?:Sumerian|Akkadian))', comp)
     out = {}
     for p in parts:
@@ -145,9 +148,13 @@ def table(path):
     for d, (L, br) in div.items():
         a = [cb.fold(x[4].replace('_', '')) for x in L]
         best = [None] * len(L)
-        for name, wl in W:
+        for name, wl, whole in W:
             b = [cb.fold(x[4].replace('_', '')) for x in wl]
             pairs = []
+            if whole:                                    # look only around the longest common stretch: another inscription's lines are no variants
+                m = difflib.SequenceMatcher(None, a, b, autojunk=False).find_longest_match()
+                lo = max(0, m.b - m.a - 5)
+                wl, b = wl[lo:lo + len(a) + 10], b[lo:lo + len(a) + 10]
             sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
             for op, i1, i2, j1, j2 in sm.get_opcodes():
                 if op == 'equal':
