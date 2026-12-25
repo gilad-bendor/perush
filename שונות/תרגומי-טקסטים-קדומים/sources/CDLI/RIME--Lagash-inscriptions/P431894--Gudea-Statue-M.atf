@@ -1,0 +1,80 @@
+&P431894 = RIME 3/1.01.07 St M composite
+#atf: lang sux 
+@object composite text 
+@surface a 
+1. {d}gesztin-an-na 
+#tr.en: For Geštinana, 
+2. nin a-izi mu2-a 
+#tr.en: the lady grown up ..., 
+3. dam ki-ag2 
+#tr.en: the beloved wife 
+4. {d}nin-gesz-zi-da-ka 
+#tr.en: of Ningešzida, 
+5. nin-a-ni 
+#tr.en: his mistress, 
+6. gu3-de2-a 
+#tr.en: Gudea 
+7. ensi2 
+#tr.en: ruler 
+8. lagasz{ki}-ke4 
+#tr.en: of Lagash, 
+9. e2 gir2-su{ki}-ka-ni 
+#tr.en: her temple of Girsu 
+10. mu-na-du3 
+#tr.en: he built for her. 
+11. alan-na-ni 
+#tr.en: (This) stone figure of him 
+12. mu-du2 
+#tr.en: he formed. 
+13. nam-szita-e ba-gub 
+#tr.en: It Has Been Set Up for Prayer 
+14. mu-sze3 mu-na-sa4 
+#tr.en: he named it for her, 
+15. e2-a-ni-a 
+#tr.en: and into her temple 
+16. mu-na-ni-kux(KWU634) 
+#tr.en: he had it brought to her. 
+17. gu3-de2-a 
+#tr.en: Gudea, 
+18. ensi2 
+#tr.en: the ruler 
+19. lagasz{ki} 
+#tr.en: of Lagash, 
+20. lu2 e2 {d}nin-gesz-zi-da 
+#tr.en: the man by whom the temple of Ningešzida 
+21. u3 e2 {d}gesztin-an-na-ka 
+#tr.en: and the temple of Geštinana 
+22. mu-du3-a 
+#tr.en: were built.
+
+&P232285 = RIME 3/1.01.07, St M witness 
+#atf: lang sux 
+@object statue 
+
+@surface a 
+@column 1 
+1. {d}gesztin-an-na 
+2. nin a-izi mu2-a 
+3. dam ki-ag2 
+4. {d}nin-gesz-zi-da-ka 
+@column 2 
+1. nin-a-ni 
+2. gu3-de2-a 
+3. ensi2 
+4. lagasz{ki}-ke4 
+5. e2 gir2-su{ki}-ka-ni 
+6. mu-na-du3 
+7. alan-na-ni 
+@column 3 
+1. mu-du2 
+2. nam-szita-e ba-gub 
+3. mu-sze3 mu-na-sa4 
+4. e2-a-ni-a 
+5. mu-na-ni-kux(KWU634) 
+@surface b 
+1. gu3-de2-a 
+2. ensi2 
+3. lagasz{ki} 
+4. lu2 e2 {d}nin-gesz-zi-da 
+5. u3 e2 {d}gesztin-an-na-ka 
+6. mu-du3-a

@@ -13,7 +13,7 @@ Gudea, ruler (*ensi₂*) of Lagaš (c. 2125 BCE), builds the E-ninnu, the temple
 - `transliteration.md` (1,300 lines; each line `N. *A1.1* …`, N = ETCSL's running composite number, `A1.1` = cylinder A column 1 line 1), `translation.md` (prose paragraphs labelled with composite ranges) — conversions by `../../../tools/etcsl2md.py`.
 
 ## Line numbering
-ETCSL's `*A<col>.<line>*` = **Edzard 1997 (RIME 3/1)** column and line = ORACC `A i 1` – verified line by line by `../../../בניין-המקדש/temple_tools.py conc GU` (1,300 = 1,300, all labels equal; concordance in `../../../בניין-המקדש/1-גליליות-גודאה/concordance.md`). The running composite numbers 1–1363 skip lost lines: 387–389 (A xv 1–3), 457 (A xvii 4), 1248–1253 (B xix 6–11), 1264–1275 (B xx 1–12), 1285–1300 (B xxi 1–16), 1306–1319 (B xxii 2–15), 1326–1336 (B xxiii 2–12). The literature cites the cylinders by column and line (e.g. "Cyl. A ix 10"); so do we (`A.ix.10`).
+ETCSL's `*A<col>.<line>*` = **Edzard 1997 (RIME 3/1)** column and line = ORACC `A i 1` – verified line by line by `../../../כתבי-לגש/temple_tools.py conc GU` (1,300 = 1,300, all labels equal; concordance in `../../../כתבי-לגש/1-גליליות-גודאה/concordance.md`). The running composite numbers 1–1363 skip lost lines: 387–389 (A xv 1–3), 457 (A xvii 4), 1248–1253 (B xix 6–11), 1264–1275 (B xx 1–12), 1285–1300 (B xxi 1–16), 1306–1319 (B xxii 2–15), 1326–1336 (B xxiii 2–12). The literature cites the cylinders by column and line (e.g. "Cyl. A ix 10"); so do we (`A.ix.10`).
 
 ## Usefulness
-**Base text** (rank 1) for `בניין-המקדש/1-גליליות-גודאה/`. ETCSL's English is rank 3 (complete); ETCSRI's English (rank 3; after Edzard 1997, partial) is in the ORACC folder.
+**Base text** (rank 1) for `כתבי-לגש/1-גליליות-גודאה/`. ETCSL's English is rank 3 (complete); ETCSRI's English (rank 3; after Edzard 1997, partial) is in the ORACC folder.

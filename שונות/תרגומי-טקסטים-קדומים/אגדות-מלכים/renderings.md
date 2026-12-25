@@ -9,7 +9,7 @@ pre-set rendering of §3 with the reason in `project.md`; after that it binds ev
 
 ## 0. Inheritance
 1. **Sumerian (EA):** the temple, lament and creation corpora bind, most recent first:
-   `../בניין-המקדש/renderings.md` (all of it, with §9), `../קינות-על-ערים/renderings.md`,
+   `../כתבי-לגש/renderings.md` (all of it, with §9), `../קינות-על-ערים/renderings.md`,
    `../סיפורי-הבריאה-המסופוטמיים/renderings.md` §5–§8 and their project files. Look a word up before fixing it:
    `python3 -I kings_tools.py grep all '<regex>'` searches the `>` lines of all of them.
 2. **Akkadian (SB):** the flood corpus's shared renderings (`../סיפורי-המבול-המסופוטמיים/renderings.md`), the

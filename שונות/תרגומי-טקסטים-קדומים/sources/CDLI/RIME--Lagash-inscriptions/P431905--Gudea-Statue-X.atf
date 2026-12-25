@@ -1,0 +1,23 @@
+&P431905 = RIME 3/1.01.07 St X composite
+#atf: lang sux 
+@object composite text 
+@surface a 
+1. {d}mes-lam-ta-e3-a 
+#tr.en: For Meslamta'ea, 
+2. lugal-a-ni 
+#tr.en: his master, 
+3. gu3-de2-a 
+#tr.en: Gudea, 
+4. ensi2 
+#tr.en: the ruler 
+$ rest broken
+
+&P232296 = RIME 3/1.01.07, St X witness
+#atf: lang sux 
+@object statue 
+@surface a 
+1. [{d}mes-lam]-ta-[e3]-a 
+2. [lugal-a]-ni 
+3. [gu3]-de2-a 
+4. [ensi2] 
+$ rest broken

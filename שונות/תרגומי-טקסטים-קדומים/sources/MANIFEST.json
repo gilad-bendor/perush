@@ -26090,6 +26090,769 @@
     ]
    },
    "raw_files": 211
+  },
+  {
+   "id": "SEAL/Father-and-Son--node-1738/node-1738.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1738",
+   "note": "",
+   "files": {
+    "SEAL/Father-and-Son--node-1738/node-1738.html": [
+     751830,
+     "9a09a0b31b00a47d4883150ae2477c3ee4ad7b402238f50f49c36671a4b2bcbc"
+    ],
+    "SEAL/Father-and-Son--node-1738/node-1738.md": [
+     83750,
+     "83833b3a0e08d5a9d7a7a747b375c41c5082e7e8ef63eb0482505fd8d01e449c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Scholars-of-Uruk--node-1751/node-1751.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1751",
+   "note": "",
+   "files": {
+    "SEAL/Scholars-of-Uruk--node-1751/node-1751.html": [
+     296054,
+     "e5a94c0c5d98ae70f87bedc3dd43c409c45e3c21c665dc75548cffe417e5057f"
+    ],
+    "SEAL/Scholars-of-Uruk--node-1751/node-1751.md": [
+     32673,
+     "c8370eb367ff24246d8eb4083e6265d8878da5fb98a1eee03968de4f6d63478c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/At-the-Cleaners--node-1655/node-1655.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1655",
+   "note": "",
+   "files": {
+    "SEAL/At-the-Cleaners--node-1655/node-1655.html": [
+     193918,
+     "1759b8ddd455f65ac4c4d7ba1e234bd8be442c46a17255df1ea0ca17870c3fc1"
+    ],
+    "SEAL/At-the-Cleaners--node-1655/node-1655.md": [
+     15863,
+     "20585a587a4b012eb7f6bad206d12796a27b9e4c7ab2adc6391cc58936ea386e"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Wolves-and-Kings--node-1754/node-1754.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1754",
+   "note": "",
+   "files": {
+    "SEAL/Wolves-and-Kings--node-1754/node-1754.html": [
+     121652,
+     "7f7b52a548dacc41dd38ca18b8e0c42c8f4bb522e2fd6ba67cd8406d137d3fb5"
+    ],
+    "SEAL/Wolves-and-Kings--node-1754/node-1754.md": [
+     10308,
+     "e28cadc84f3cc5eb21887de8769d875f7470163b5068c00c50ced348954dde4b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Ballad-of-Early-Rulers--node-1801/node-1801.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1801",
+   "note": "",
+   "files": {
+    "SEAL/Ballad-of-Early-Rulers--node-1801/node-1801.html": [
+     145481,
+     "93e3ec23c2697ac89da0954a45b073ca5d1f0349f1f7d1b63f02ca8e06a70a74"
+    ],
+    "SEAL/Ballad-of-Early-Rulers--node-1801/node-1801.md": [
+     16877,
+     "2de84bc66575ccc3f454bf57abc659ecb80fbf6e3e22cbc2973247b427c2f3c9"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Enlil-and-Namzitara--node-1563/node-1563.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "1563",
+   "note": "",
+   "files": {
+    "SEAL/Enlil-and-Namzitara--node-1563/node-1563.html": [
+     157337,
+     "5e2ef823f4fc33aefcdc87526c1f2e8af6fa0bad2d63971896b99ef8b424767c"
+    ],
+    "SEAL/Enlil-and-Namzitara--node-1563/node-1563.md": [
+     15131,
+     "ea88d576c82057107e6e9f9d8789f3c7eb6242e6f62da64e11997573109e54cf"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-31667.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "31667",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-31667.html": [
+     108040,
+     "5a7d06d3e34d966daf98139f7f7399c60d1e6d77b7299598cfdf20b74d38062e"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-31687.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "31687",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-31687.html": [
+     105505,
+     "06d93ad22a0fc122cc905364533591afe8257ae8bf273ef3e4b7802edeade94b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-31697.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "31697",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-31697.html": [
+     108570,
+     "35d793097d6dfe77777f69aa47a0e09f058129d0f68e7786e4ccf86b70f862cf"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-31713.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "31713",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-31713.html": [
+     109517,
+     "da3ac7fc58e0d5f839fbfe68ab3e1936483a183f2a1465ca7fdb367ffa62094f"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-31727.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "31727",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-31727.html": [
+     108443,
+     "84d2527b0d0c92ba514f98a0ab18fb3d39a95132626683736dbe3b917766683f"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-31774.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "31774",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-31774.html": [
+     358138,
+     "268ca5ad1d97eb3587457a448962d95f214633cb027d102928cbfc5089cd74f8"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-31976.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "31976",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-31976.html": [
+     248210,
+     "63ed0c66ab99a3d508082ca11f4bffb3769a3d8d611c1c294bd15bd913af6c7a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-32157.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "32157",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-32157.html": [
+     203676,
+     "f3d250b114ce2ae5639abcd385839bbf7dd7b8fcde40d7a0646837ee28bb86d1"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-32264.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "32264",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-32264.html": [
+     515415,
+     "1387ab09452aeda983443ff82c51b8737fc0f3952ac171bc0f8896438920163f"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-32592.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "32592",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-32592.html": [
+     246718,
+     "6ae043375d65e53c6ef203f0dfbbf8404c8caaabe815f19573e420cfec696bfa"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-32711.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "32711",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-32711.html": [
+     153279,
+     "360d90786b52859fef59c5bafe55c864579ffa516ded2d08363d9144de1b27de"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-32774.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "32774",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-32774.html": [
+     130847,
+     "220216d7f013ee1c5f72c55f9d6a2bf97735e14ca046265019fc8180b2a09acc"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-32813.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "32813",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-32813.html": [
+     141457,
+     "2e7a798cdb9265d8bf518307ac33709b15293f11affc76700c2fa36f4d644e0b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-32857.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "32857",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-32857.html": [
+     151976,
+     "479e4182696291608f287a415f641cf24f11a77e0dd12e2e511f8505f5b7417a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-32919.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "32919",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-32919.html": [
+     157396,
+     "1587ce8583d6bce366b5913b908fae6127dd15b2c6f0ed9737e7f2cc852fbec4"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-32978.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "32978",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-32978.html": [
+     119208,
+     "71893f2912546a5492ef250edd7115a770ae15e2a04af1f847fa3883bd3926f2"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33003.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33003",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33003.html": [
+     152359,
+     "d485f7db946122bd25232b71cc4668e21275d1d4009078e827b3ce7220466962"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33065.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33065",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33065.html": [
+     176372,
+     "631cde2d6afb5ade3cb4b36801fc31d0568aafcf1f4b1dac2f2e077e4e8abb0b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33100.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33100",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33100.html": [
+     122267,
+     "77e5fbb57f582437e5c05bfa2f32ceeb94f56a69abbe5f0fb4c78e0a7a9d1337"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33123.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33123",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33123.html": [
+     100727,
+     "4822cca90b9d6e0d3f0143b9b47479a01c41d465029e4ef69592877528ee37db"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33124.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33124",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33124.html": [
+     224307,
+     "f412f65035817ad59f7ad96d308b4cbb0bb2db18bda72a944310aaeb66e3b2d9"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33208.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33208",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33208.html": [
+     199208,
+     "c432e8ba14eca7924e587c6746158d79f86aed1d3f1a07d6c14c20e1c0f682ab"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33292.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33292",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33292.html": [
+     138171,
+     "804845919915cbca5ef86aa42196bd0c38555dc63cc38c09d0d73fc5443a60db"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33322.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33322",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33322.html": [
+     119131,
+     "e43b070a10fd291ff35c69e748ecfcb36c4638473bc9c8c2aa6d291ade115b16"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33353.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33353",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33353.html": [
+     134322,
+     "12f476f584f66533e030e7120bfbbba1a2dfbdf0b9a646e9edee55d984e7c1cb"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33385.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33385",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33385.html": [
+     154170,
+     "da714626529609367cc0c01a6389b1201d6ad8eaac6bdd23ca598f054d640b83"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33429.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33429",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33429.html": [
+     162639,
+     "0c69f89825c798eb8937f69fc58aafe30eff6c074705290f4e0b4c8862ebc0bc"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33489.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33489",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33489.html": [
+     143108,
+     "c61b6f228a2746f3e99be1e59f9d63624a091d5c30aca4de45692dddb6f6e1d9"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33520.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33520",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33520.html": [
+     103032,
+     "6e3e4b292617f98fdd6c4c9968f7bdf2deded205a01f57b7740f90f9ab8e18eb"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33543.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33543",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33543.html": [
+     106337,
+     "0661f5f4eccde6f87280dae7447713462d1af0ca1fc3dcfc30cbf2be00979934"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33549.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33549",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33549.html": [
+     123862,
+     "755ee88ac6cda36c94d4e0d1d6af6421921f41d76e527496b3550d8ab436f1b7"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33562.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33562",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33562.html": [
+     108061,
+     "85a3035c8a0c611f141041e92458e088891456faae1b5113d387071bbd6c121c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33570.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33570",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33570.html": [
+     138258,
+     "4337dd83973d5fc1a65f187b21ea9cbca035f152deaadba8f203dcd049f634ba"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33611.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33611",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33611.html": [
+     106619,
+     "16c34b01671de15c464dfeccb68a601a5dc220841e62793fc5ac6e61bc67a4e6"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33621.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33621",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33621.html": [
+     246164,
+     "05a0a2f00850a5e99bf534e2d3e071ebf6446ec3dd94b49cbb65981e0fe443d8"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33745.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33745",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33745.html": [
+     156217,
+     "dbe3b67a40e5bc8d13a2347718e7f6eaded9cac3a586ad983759e6fc837df132"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33746.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33746",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33746.html": [
+     164920,
+     "aaf267243e4073443d84b85a6d842bbc81ec434da57e79a72dfd8f164d664686"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33837.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33837",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33837.html": [
+     201726,
+     "7453739dcc4a86580b58340cd42cef0a916c7c405d9a39e97dff99749ee0b186"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-33936.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "33936",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-33936.html": [
+     268582,
+     "0415969754115a63444e103a37fe9cf7940e85c0707ba8a94dd426112d4ac23e"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-34006.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "34006",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-34006.html": [
+     167733,
+     "d452e4570ee35630b6c91ccf128f431b23b0e66c3eb5c08382228c174a0e8d48"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-34065.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "34065",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-34065.html": [
+     122991,
+     "7f105ff5159b9fc54824f0348cd555e74b7512f76e303c8fd573868c3bd1a141"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-34082.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "34082",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-34082.html": [
+     106524,
+     "c1ae0a6a90da115d1c497e59be07154b1b8bee7e705ea4504b0b3ce2654b3e65"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-34139.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "34139",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-34139.html": [
+     140385,
+     "7d5b917d3ed072747f9c12adf3cb39df4087ff689ee47dde0527ac58ec571798"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-34164.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "34164",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-34164.html": [
+     148834,
+     "41a1f97be69816f517b49fab8598b2f24d32efb793bc672cdcc700fdb6229a45"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-34229.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "34229",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-34229.html": [
+     146573,
+     "e94ef725fc3cd0c4f14abd1fc0fca39af21184365868d517d888ba475bb977aa"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/node-34297.html",
+   "kind": "seal",
+   "tier": "work",
+   "source": "34297",
+   "note": "",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/node-34297.html": [
+     181723,
+     "5f149c31d61907fa6b0601273b0e77d0a849d69b001526b7e4b2665f89801156"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Father-and-Son--node-1738/base-raw.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I tools/seal_base.py seal sources/SEAL/Father-and-Son--node-1738/node-1738.md sources/SEAL/Father-and-Son--node-1738, then rename base.tsv to base-raw.tsv (Round 13 run 2)",
+   "files": {
+    "SEAL/Father-and-Son--node-1738/base-raw.tsv": [
+     61928,
+     "abc7ca8cc69773b6ec0b899e5b19d486bac5efb282925e3d919cb609ad83d927"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Father-and-Son--node-1738/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I -B ספרות-החכמה-והצדיק-הסובל/seal_texts.py base (Round 13 run 2; 6 files; needs base-raw.tsv)",
+   "files": {
+    "SEAL/Father-and-Son--node-1738/base.tsv": [
+     54906,
+     "3f9c328267810cb5abeebb06492042576055788e4d22645ec781f8302376b939"
+    ],
+    "SEAL/Scholars-of-Uruk--node-1751/base.tsv": [
+     28006,
+     "70de7b8b67417808510111c427e19cb8b15d915f423834c4084fa5cc3737c6a9"
+    ],
+    "SEAL/At-the-Cleaners--node-1655/base.tsv": [
+     12409,
+     "30a6b781c8d50066d97c883a4794e88f9312045d2998be5e3200b773c1aa6c6f"
+    ],
+    "SEAL/Wolves-and-Kings--node-1754/base.tsv": [
+     7818,
+     "c2e51a0c16fb7e894d03a594a4fe3283be57c66d482f6f75cfa13c6a1b2536f0"
+    ],
+    "SEAL/Ballad-of-Early-Rulers--node-1801/base.tsv": [
+     13047,
+     "dc8182e6c1a9fc0f02ffe652994dbe5e42b234c10c99a14d1dcb48886e3103c6"
+    ],
+    "SEAL/Enlil-and-Namzitara--node-1563/base.tsv": [
+     8588,
+     "0da51dd93516eb39ab44942b3ae113a0f46ec5bbe7fbac6fc5d10c2e5707830b"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Divine-Love-Lyrics/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I -B קולות-היום-יום/dll_base.py build (Round 13 run 2; 2 files)",
+   "files": {
+    "SEAL/Divine-Love-Lyrics/base.tsv": [
+     60356,
+     "af15e3e53f0eb4e37f554723ee7879e0f02ce7ca555e782e8487a27c84ed5491"
+    ],
+    "SEAL/Divine-Love-Lyrics/witnesses.txt": [
+     82121,
+     "9c8ccc4602c9c25adef385117908a81727de6d3bc65092744631954f8deb87cb"
+    ]
+   }
   }
  ]
 }

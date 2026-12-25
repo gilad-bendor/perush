@@ -9,7 +9,7 @@ row under its highest-priority Bible reference (outside backticks): Genesis firs
 everything after the line `## The table` in parallels-index.md (the key findings above it are kept). Rows are
 labelled "EA <line>" (Enmerkar, ETCSL line), "SB <line>" (Sargon, King's column.line) and "ET <chapter>.<line>"
 (Etana, eBL chapter key and label; added 2026-10-21, Round 3 run 2).
-Adapted (2026-10-21) from ../בניין-המקדש/build_parallels_index.py.
+Adapted (2026-10-21) from ../כתבי-לגש/build_parallels_index.py.
 """
 import os
 import re

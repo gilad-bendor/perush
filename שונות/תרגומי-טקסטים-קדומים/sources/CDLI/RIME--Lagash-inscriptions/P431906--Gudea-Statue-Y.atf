@@ -1,0 +1,36 @@
+&P431906 = RIME 3/1.01.07 St Y composite
+#atf: lang sux 
+@object composite text 
+@surface a 
+1. {d}nin-gir2-su 
+#tr.en: For Ningirsu, 
+2. ur-sag kal-ga 
+#tr.en: the mighty warrior 
+3. {d}en-lil2-la2-ra 
+#tr.en: of Enlil, 
+4. gu3-de2-a 
+#tr.en: Gudea, 
+5. ensi2 
+#tr.en: ruler 
+$ n lines broken 
+6'. e2 [...] 
+#tr.en: the temple ... 
+7'. [...] 
+#tr.en: ... 
+$ rest broken
+
+&P232297 = RIME 3/1.01.07, St Y witness
+#atf: lang sux 
+@object statue 
+@surface a 
+@column 1 
+1. [{d}nin-gir2-su] 
+2. [ur-sag kal]-ga 
+3. [{d}en]-lil2-la2-ra 
+4. gu3-de2-a 
+5. [ensi2] 
+$ rest broken 
+@column 2 
+1. e2 [...] 
+2. [...] 
+$ rest broken
