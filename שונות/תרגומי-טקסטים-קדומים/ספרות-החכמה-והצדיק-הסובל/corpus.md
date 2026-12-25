@@ -67,3 +67,12 @@ Rank 3–4 for Ludlul: **Lenzi 2023** (OBO 300, open access; `../sources/Lenzi-2
 Round 3 run 4: six translators, one at a time after the quota stop of 2026-10-21 (guidelines §5.1), each with the run brief; renderings merged after each (§11.10–§11.15). `verify --strict` on all eleven files: 1,642 entries, 0 problems; `check_bible_quotes.py`: 0.
 
 `parallels-index.md` (since 2026-10-22): 1,581 rows from eleven file indexes, key findings 14–21 for the new texts. Before: 1,012 rows from seven file indexes (Job 1st), with the coordinator's key findings at the top. Six sequential translators (I; II; III; IV+V; Th 1–143; Th 144–297), the renderings merged after each run (`renderings.md` §10).
+
+## Round 13, run 2 (2026-12-25): Akkadian wisdom and humour from SEAL (projects 10–12)
+| # | Project folder | Text | Base text | Lines | Files |
+|---|---|---|---|---|---|
+| 10 | `10-אב-ובנו/` | *A Father and his Son* (Old Babylonian dialogue; no translation of it on disk) | SEAL 1738 | 311 | `annotated-FS.rtl.md` |
+| 11 | `11-לעג-ושנינה/` | *The Scholars of Uruk*, *At the Cleaner's*, *On Wolves and Kings* (Old Babylonian) | SEAL 1751, 1655, 1754 | 63 + 43 + 35 | `annotated-SK`, `-CL`, `-WK` |
+| 12 | `12-מלכי-קדם-ונמזיתרה/` | *The Ballad of Early Rulers*, *Enlil and Namzitara* (Emar and Ugarit; the Sumerian story of Namzitara) | SEAL 1801, 1563; ETCSL 5.7.1 | 28 + 57 | `annotated-BL`, `-NZ` |
+
+The base tables are made by `seal_texts.py base` (its docstring: the measured damage rule and what it leaves out). Two translators; two independent reviewers, each with a blind reading of every line (20 and 77 lines changed); a last reader of the Hebrew. Terms: `renderings.md` §15; findings and decisions: each `project.md`; status: **complete (first draft)**.
