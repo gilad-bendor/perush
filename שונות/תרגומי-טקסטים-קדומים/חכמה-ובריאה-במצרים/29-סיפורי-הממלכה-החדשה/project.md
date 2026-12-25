@@ -95,4 +95,19 @@ The question (*jstw wn … mj ꜥꜣ n*) and the answer (*pꜣ ḏd =k*) are the
 
 **`renderings.md` §18:** §18.3 `בא הוא (אל קצו) בטוב` is `בא הוא, בטוב`; šrj also `הצעיר`. 18.5.1: add nkt n (600036) `מעט`, dj (177830) `כאן` (DP 5,14). **For projects 30–32:** the run has two words for ꜥq,w (41470): `פת` in Horus and Seth and the tales, `לחם` in WN1 1,9, HO2 17.5, 17.8 (the older corpus has both too: one ruling is wanted); wnm,t (46740) is `אוכל` here and in SI B104 and BD 32, `מזון` in KD2 S8,8 (`מזון` is ḏfꜣ's in Horus and Seth).
 
+## The last reading (the Hebrew alone)
+(Reviewer 4, 2026-12-25: each clean translation read whole before its annotated file, source or German was opened.)
+
+**Places noted:** DP 7, TF 7, JP 4. **Lines changed:** DP 6 (4,12, 4,13, 5,6, 5,9, 6,1, 7,15), TF 2 (6,1, 6,2), JP 1 (1,5). Footnotes: TF 2,2 (`כבית דין` → `כמועצת שופטים`), 11,2 (new: `מוסרו` = his punishment). Intros: TF `רועהו` ("his fellow") → `הרועה`; JP `הָרַכָּב` vocalized.
+
+**Notable**
+1. DP 4,12 ḫꜣꜥ: `תן [שיעזבו] אותי` → `תן [שיניחו] לי` (it read "let them abandon me"); the note at 8,12 follows.
+2. DP 4,13: `כִּלְבָבִי` vocalized (a story of dogs; 7,7 has `כלבי`).
+3. DP 5,9, JP 1,5: `צמד` → `צמד (הסוסים)`, `הצמדים (של הסוסים)` (it read "his couple").
+4. DP 6,1: `[הוא] (המושל)` (it read as if the youth who arrives gives the bride).
+5. DP 7,15: `קץ רוח הלילה` → `לקץ` (`קץ` read "awoke").
+6. TF 6,1–6,2: `משפחתך, / (משפחה) של בני האדם` (the genitive over the line end could not be parsed).
+
+**Left:** DP 4,10 `(גור) רוטט` (the word is odd in the papyrus); TF 2,5 `תכונתו`, 8,3 `לא אדע לתת` (rḫ, the corpus), 11,4 (broken); JP 2,5.
+
 ## Parallels index

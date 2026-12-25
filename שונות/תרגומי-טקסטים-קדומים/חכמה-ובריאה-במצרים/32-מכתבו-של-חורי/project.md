@@ -98,4 +98,21 @@ stp (854554) `מובחר`; tp,tj (170980) `בכיר` / `ראשון`; spd-ḥr `�
 **`renderings.md` rows to change:** §18.2: Hori's `Ḏꜣ~[m]ꜥ~jrʾ` `צְמָר`, `Jw~dꜣ~mj~mj` `אֲדֻמִּים`, Tyre `צוֹר` ★ in Hori too. §18.5 item 5: add the rows of 12–13 above, `mtr r` `הדריך על`; tnr (176050) `עז` (HO2 28.4; AN 15.17 has `חרוץ`).
 **Other files of the run (not edited):** KD1 O6 ḥsꜣ (109520) of the lion `פרא`, but JP `האריה הזועף` and of the face `זועף` (AM, HS2, HO2): align or record; ḫꜥm (122780) KD1 S2,5 and KD2 S9,5 `קרב`, HO1 8.3 `ניגש`; sḫsḫ DP 8,9 `נחפז`, HO1 9.5 `רץ`; sdbḥ (above).
 
+## The last reading (the Hebrew alone)
+(Reviewer 4, 2026-12-25: each clean translation read whole before its annotated file, source or German was opened.)
+
+**Places noted:** HO1 13, HO2 9. **Lines changed:** HO1 9 (1.2, 2.8, 5.8, 6.6, 8.4, 12.2, 13.2, 15.7, 16.1), HO2 4 (20.1, 25.9, 26.5, 28.3). Footnotes: 25.1 (new) and 28.5: what `גילח` means there, after the TLA.
+
+**Notable**
+1. 6.6: `לא אניח שישים חותם` → `לא אניח לו לשים חותם` (it read "sixty").
+2. 28.3 pḫꜣ: `פילחת דברים` → `הפרדת דברים` (slang, "you pinched things"; the corpus has `מפריד`).
+3. 13.2 ꜥnꜥn: `הדחיות` → `הסירובים` ("the postponements").
+4. 15.7 wḥm: `שישנו וישלחו` → `שישלחו שוב` ("that they sleep and send").
+5. 12.2: `לְחוּרְשָׁה` → `ל(איש) חוּרְשָׁה` (flowers "to a grove").
+6. 1.2: `מְשָׁרֵת` vocalized ("the office of"); `בתוקף` → `תקיף` ("in force").
+7. 2.8: `יצא לך` → `ייצא אליך` (slang, "you happened to"; a wish).
+8. 20.1: `בלילה המקופח` → `בלילה החסר` ("the underprivileged night"); 25.9 `תפס מהירות` → `נטל מהירות`.
+
+**Left:** 10.7–10.8, 14.6–14.7, 16.7, 19.5, 24.7: strange in Hebrew because the line itself is not understood; 27.8 `עושה`.
+
 ## Parallels index

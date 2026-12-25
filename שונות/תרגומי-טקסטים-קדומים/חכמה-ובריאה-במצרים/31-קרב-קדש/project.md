@@ -85,11 +85,11 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Kadesh/` (the other cop
 1. S9,1 qn joined to ḫpš=f of S8,10 (`בכתפו / התקיפה`), after the TLA. S10,4–S10,5 `nꜣy=f bꜣk.w` over the line end, after the TLA; the stone has "your servants".
 2. S8,9 nꜣ mtr.y `המעידים`; the TLA „die (ich) … unterwiesen hatte“: in the bullet.
 3. S9,1–S9,7: the papyrus passes from "he" to "you" to "I"; the stone is all the king's speech: kept, with a footnote.
-4. S11,1 hꜣy `הידד־לבבות`; the stone has hr,t "peace, content". S10,6 nꜣ nfr is a question.
+4. S11,1 hꜣy `צהלת־לבבות`; the stone has hr,t "peace, content". S10,6 nꜣ nfr is a question.
 5. stp-sꜣ (S9,10) `בית־המלך` (MT 64); the last three words there are not understood (nor by the TLA).
 6. The colophon: jn kꜣ n `לכָּא של`, as SI, TB, JP; jri̯.n sẖꜣ,w `עשה (זאת) הסופר`: the note says "copyist, not necessarily the author".
 
-**Fixed strings, Proposals, Key findings:** with KD1. Also: swꜣš 129900 `הוקיר`; hsh 99260 `להט`; bꜣ,w `עוצמה`; jwꜥ `יורש`; twt 170500 `מכונס`; nꜥy `רכות`; ḏri̯ 850133 `התקשה`; hꜣy 97780 `הידד`; Tꜣ-mrj 169110 `תָּא־מֶרִי`.
+**Fixed strings, Proposals, Key findings:** with KD1. Also: swꜣš 129900 `הוקיר`; hsh 99260 `להט`; bꜣ,w `עוצמה`; jwꜥ `יורש`; twt 170500 `מכונס`; nꜥy `רכות`; ḏri̯ 850133 `התקשה`; hꜣy 97780 `צהלה`; Tꜣ-mrj 169110 `תָּא־מֶרִי`.
 
 **Open points:** S7,9 `ꜥnws?`; S9,6 what they lie before (the stone: "my horses"); S9,10; S10,10 the end.
 
@@ -121,5 +121,22 @@ wꜥwꜥ `ממגר בהם` (no Hebrew construction, and it reads גר) → `קו
 **Notes:** all of them read as a text by themselves. Corrected: S9,1 (the stone's bull has sharp horns, it is no "unicorn"), S1,1, S1,6, S7,9, S9,4 (facts from memory), R9 (the count of the refrain), the heading of S10,9 (it quoted the stone). The entries of Burchardt 1909 that the files cite were opened.
 **Open points:** O5 *bw ḫm.tn=f*; S1,3 šꜥf "cut" or "fight"; S5,5 nḥm "save" or "take"; S8,9 mtr.y; S9,10; S11,1 hꜣy; "a thick heart" (O3, S3,7: a footnote now).
 **`renderings.md` §18.5 item 4, rows to change:** wꜥwꜥ (44420) `קטל ב־` (not `מיגר`); add pḥ (61370) in battle `תקף`; ꜥḥꜣ,wtj (40060) in battle `לוחם` (HS, TF `גבר`); *mḥ* + object `מילא`; ḏꜥr (854589) `נתן את דעתו על`. **For project 32:** HO1 6.3 `היו ארוכי־לב` is a command: `הֱיוּ`.
+
+## The last reading (the Hebrew alone)
+(Reviewer 4, 2026-12-25: each clean translation read whole before its annotated file, source or German was opened.)
+
+**Places noted:** KD1 12, KD2 5, KB 3. **Lines changed:** KD1 5 (O3, O5, R7, S4,7, S4,8), KD2 4 (S7,9, S9,3, S10,1, S11,1), KB 4 (12, 19, 24, 31). The footnote on the thick heart moved from S3,7 to its first copy, O3. Head and intro of KD1: `צמדי הסוסים`, `הַצָּרִים`, and one sentence on what a `צמד` is.
+
+**Notable**
+1. S9,3 ḫrwy: `בפני צריך` → `בפני צָרֶיךָ` (it read "needs", or "a hut").
+2. S4,7: `אחי (איש) חתי` → `אֲחֵי` ("my brother, man of Hatti").
+3. S11,1 hꜣy: `הידד־לבבות` → `צהלת־לבבות` ("a hurray of hearts"; `צהלה` is the corpus's, NU7 133.14).
+4. S4,8: `הורג (אותם) במקומם` → `על מקומם` ("instead of them").
+5. O5: `מתמוטטים לראותו` → `בראותם אותו` ("collapse in order to see him"); O3: `בחזות את יופיו` → `לחזות ביופיו`.
+6. R7 fḫ: `פירק הוא את עצמו מכל רכושו` → `התפרק הוא` ("took himself to pieces").
+7. KB 12, 19 nḫt.w: `כחזקים` → `(לוחמים) חזקים`; KB 31 smtj: `שיחקרו להם את הצר` → `אחר הצר` ("interrogate him": he is not there).
+8. KB 24 sḫr: `את העניין אשר בו` → `את המנהג אשר (נוהגים) בו` (the corpus's `מנהג`, DP 5,7).
+
+**Left:** `מחוברים במקום אחד` (a fixed string, seven copies); `אצן` (NU7); `בתוקף` (O6, S8,10); S5,5–S5,6 (the papyrus's own slip, with its footnote).
 
 ## Parallels index

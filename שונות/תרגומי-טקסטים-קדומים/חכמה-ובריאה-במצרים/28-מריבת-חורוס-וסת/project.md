@@ -92,4 +92,21 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Horus-and-Seth--pCheste
 
 **`renderings.md` §18:** 18.5.2: qꜣjꜣ `פלש` → `נקלע`; add ꜥš n X (40890) `קרא ל־`, dj (177830) `כאן`, mjnꜣ (68400) "so" `כך`, mkj (77020) `נצר` as in item 4. §18.3: wpj `הכריע בין?` is `פסק בין`. **For projects 30–32:** HO1 10.2 dj `פה` → `כאן`.
 
+## The last reading (the Hebrew alone)
+(Reviewer 4, 2026-12-25: each clean translation read whole before its annotated file, source or German was opened.)
+
+**Places noted:** HS1 13, HS2 13. **Lines changed:** HS1 4 (1,11, 6,4, 6,11, 6,14), HS2 12 (9,6, 10,3, 10,10, 11,3, 11,8, 13,3, 13,5, 13,8, 14,7, 14,12, 15,4, 15,12). New footnotes: 1,3 (what the Udjat is), 6,14, 7,12 (`מוסר` = punishment), 15,4. Head: `מַרְעִים`; intro: the nine gods are named `התשיעייה`.
+
+**Notable**
+1. 13,3, 13,5, 13,8 mḏḥ: `ונפסול / פסל לו` → `ונחצוב / חצב לו` (it read "we shall disqualify ships").
+2. 6,14 ṯm: `היכלם לך!` → `הִכָּלֵם לך!` (it read "their palace is yours").
+3. 10,10: `קיפח אותו בעיניו` → `מעיניו` ("in his own opinion"; *m* here goes with gbj, "of his eyes").
+4. 11,3, 11,8: `הקשה / והקשתה` → `הקשיח / והקשיחה` ("posed a question").
+5. 6,11–6,12: `רוצה אני לתת / שתהיה` → `רוצה אני / שתהיה` (the causative *rḏi̯.t* + sḏm=f is the Hebrew "that").
+6. 14,12: `ולא מצא את עצמו אל` → `ולא מצא בעצמו אל` (today's slang, "felt out of place").
+7. 14,7: `האריה הצד לו` → `האריה הצד לו (ציד)` ("the side is his").
+8. 15,4: `ונתנו לאמת לשקוע` → `ונתנו שתשקע האמת` ("they allowed": the fixed `נתן ש…`).
+
+**Left:** 8,8 who is thrown into the water (the crown or Horus: the papyrus's own ambiguity); a lone `ו` at a line end (the corpus's practice, TB, AN, LR); 3,13 `בילה` and 7,1 `מה לך שוב` (the corpus's words, clear in context); 2,5; 14,7 `למלא איגרת` (mḥ is what the line says).
+
 ## Parallels index

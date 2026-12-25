@@ -61,13 +61,13 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Wenamun--pMoskau-120/`.
 **Decisions**
 1. mw~ꜥdw (853912) `מוֹעֵד`, always vocalized (finding 10). 2. jꜣ~yw~rʾ (21420) `איל`, unvocalized on purpose: Burchardt 1909, no. 12, leaves `אַיִל` or `אַיָּל` open; a footnote.
 3. 2,12 mꜥ~rʾ~kꜣ `מתנות`: the TLA files it with *brk* "gift" (Burchardt no. 360, `בְּרָכָה`); Burchardt himself keeps this line's word apart (no. 481, *mrk*, "unclear"): the note says both.
-4. 2,18 tpy (171490) `הקורות הגדולות`. 5. 2,20–2,21 "from it" = Egypt (feminine in Hebrew, masculine in Egyptian; Amun is possible: the note).
+4. 2,18 tpy (171490) `קורות־העץ הגדולות`. 5. 2,20–2,21 "from it" = Egypt (feminine in Hebrew, masculine in Egyptian; Amun is possible: the note).
 6. 2,25 rwd,t (93830) `גדה?` after the base; "grow" in the note. 7. 2,26 j:wḏi̯ (w)j an imperative, Amun's words (the base's morphology); the TLA's German has indirect speech.
 8. 2,27–2,28 ⟨dj⟩ goes with `wn=f` ("who was here"): follows TLA. 9. 2,48 jry=j sw a past ("I have done it"); the TLA prefers a future.
 10. 2,46 the shadow: no explanation in the line, none in the note. (r-)jwd=j "between" (as 2,75), the TLA „an mich heran“.
 11. 2,53–2,54 mntk "yours" (as 1,16), not "you". 12. 2,60 mtr,t (77700) `עדות`; the TLA „Belehrung“ (AM, AN `הדרכה`).
 13. 2,81 šzp n ḥꜣ,t `תפס … מלפנים` (not `קיבל את פניי`, "welcomed me"). 14. 2,83 the last word `…?`.
-15. ḫꜣꜥ (113560): `הטיל` (into the sea, 1,56), `מוטל` (timber), `עזב` (2,47, 2,66), by sense.
+15. ḫꜣꜥ (113560): `הטיל` (into the sea, 1,56), `מוטל` (timber), `עזב` (2,47, 2,66), `הניח` (his back, 1,48), by sense.
 
 **Fixed strings:** `להגיע אל המקום אשר אני שם` (2,21, 2,22); `אל תניח(י) ללבבו / ללבבך ליטול עצות` (2,69, 2,70); `חיים, שלום, בריאות` also as three verbs (2,33).
 
@@ -90,5 +90,20 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Wenamun--pMoskau-120/`.
 **Notes:** all of them read as a text by themselves; some twenty-five corrected. All the entries of Burchardt 1909 that the two files cite were opened: no. 499 (msḫ) has the root `משח`, which the note denied; no. 481 (mrk) has no "gift". A footnote now says that `עלם גדול` (1,38) splits what the TLA takes for one word.
 **Open points:** ꜥḏd-ꜥꜣ (1,38–1,39); 1,51 a statement or a question; 2,2 what the ships "haul"; 2,19 m-rk=f; 2,25 rwd,t; 2,72 m; the literature's equation of 1,38 is Nissinen 2003, p. 8 (checked by the coordinator in the publisher's online preview; an earlier credit to Noegel 2006 was wrong).
 **`renderings.md` §18.5 item 3, rows to change:** add jṯꜣ (33530) of a theft `גנב`; mḥr (71790) of words `מכאיב`; ḫpr + infinitive (858535) `החל ל…`; gr after a negation `מצידך`; dj (177830) of the West `שם`.
+
+## The last reading (the Hebrew alone)
+(Reviewer 4, 2026-12-25: each clean translation read whole before its annotated file, source or German was opened.)
+
+**Places noted:** WN1 4, WN2 6. **Lines changed:** WN1 3 (1,48, 1,57, 1,58), WN2 4 (2,18, 2,28, 2,52, 2,83).
+
+**Notable**
+1. 1,57–1,58 ẖnj: `הם החותרים / תחת סמנדס` → `הם החותרים (במשוטים) / תחת (פקודת) סמנדס` (`חותר תחת` is "undermines": the crew became traitors).
+2. 1,48 ḫꜣꜥ: `הטיל את גבו אל חלון` → `הניח` (he hurled his back at a window).
+3. 2,52: `במקומם מתו` → `על מקומם מתו` ("died instead of them").
+4. 2,28: `אתה עומד לעשות` → `אתה עומד (כאן), לעשות` ("you are about to").
+5. 2,18 tpy: `הקורות הגדולות` → `קורות־העץ הגדולות` ("the great events").
+6. 2,83: `שְׁכַב` vocalized.
+
+**Left:** `עשיתי תשעה ימים` and its fellows (1,21, 1,37, 2,27, 2,43, 2,51: jri̯ of time, one word through the report); 1,12 `והזדקפתי` (dwn, as in HS); 2,72 `המוכות, המוכות`; 2,81 `מלפנים` (what the phrase means is open).
 
 ## Parallels index

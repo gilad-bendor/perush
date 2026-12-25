@@ -13,3 +13,4 @@
 - 25 Dec 10:00: R1 done (84/383 changed), merged, pushed. R2 launched (WN1 WN2 KD1 KD2 KB).
 - 25 Dec 11:00: R2 done (79/320 changed), merged, pushed. R3 launched (HO1 HO2).
 - 25 Dec 11:40: R3 done (99/231 changed), merged, pushed. R4 (last reader of the Hebrew) launched with run-5--last-reader-brief.md. Total reviews: 262 of 934.
+- 25 Dec 12:10: R4 done (58/934 changed; coordinator reread them), merged. END MATTERS in progress: SI B29, index rebuild, corpus.md, brief §16, shared files, report, finish.
