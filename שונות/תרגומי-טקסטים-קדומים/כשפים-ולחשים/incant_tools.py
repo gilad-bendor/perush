@@ -162,6 +162,9 @@ R5.update({
     r'קודש הקודשים|יום הכיפורים|כוהן גדול|הכוהן הגדול|האח הגדול|ראש השנה|מלך המשיח': [],
     B + P + r'(מסכן|אביון|אביונים)' + E: [r'muškēn|lapn|l[aā]pn'],
 })
+for _f, _l in {'(צלם|': [r'\bNU\b|NU-MEŠ|alan'], '(מלאכה|': [r'\bKIN\b|KIN-'], '(משפט|': [r'šip-ṭ|šipṭ'], '(גן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass'], '(מגן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass']}.items():
+    for _k in [k for k in R5 if _f in k]:                     # logograms of BM (translator 1's report)
+        R5[_k] = R5[_k] + _l
 for _k in MORE:
     kt.RESERVED[_k] = R5
 ht.RESERVED_H.clear()
@@ -450,7 +453,8 @@ def verify(key, strict=False):
     _cur[0] = key
     ok = kt.verify(key, strict)
     bad = [b for b in ht.form_checks(key)             # a line that is a list of gods: its names are vocalized (DS6, DS7)
-           if not (m := re.search(r'(\d+) of (\d+) words vocalized', b)) or int(m.group(1)) > 0.85 * int(m.group(2))] + check_formulas(key)
+           if not (m := re.search(r'(\d+) of (\d+) words vocalized', b)) or int(m.group(1)) > 0.85 * int(m.group(2))
+           and dict(kt.base_lines(key))[b.split(':')[0]].count('{d}') < 3] + check_formulas(key)
     for p in ht.paths(key):
         s = open(p, encoding='utf-8').read()
         if strict and re.search(r'\[כותרת\]|<!-- תת־כותרת: … -->', s):
