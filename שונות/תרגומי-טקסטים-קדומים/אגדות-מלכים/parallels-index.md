@@ -102,6 +102,7 @@
 | בראשית א:כז | SR R4.79–82 | *ṣalamšu ibnī-ma* | `את צלמו בנה` | בראשית א:כז | [cognate] | there God makes man in his image, here a man makes his own |
 | בראשית א:כז | NS N13.35′–39′ | *ṣalamšu ibnī* | `את צלמו בנה` | בראשית א:כז | [cognate] | צלם |
 | בראשית א:ל | ET II.34 | ukulta | אָכְלָה | `אֶת כָּל יֶרֶק עֵשֶׂב לְאָכְלָה` (בראשית א:ל) | cognate | *ukultu* (from *akālu*) / `אָכְלָה`. |
+| בראשית ב:ב | CL SB.68 | *šipir enlil* | מלאכת אֶנְלִיל | `מְלַאכְתּוֹ` (בראשית ב:ב), the corpus rule for *šipru* | [equivalent] | The host is a god's "work". |
 | בראשית ב:ד | ET I.13 | ina ūmīšū-ma | ביום ההוא | `בְּיוֹם עֲשׂוֹת יְהוָה אֱלֹהִים אֶרֶץ וְשָׁמָיִם` (בראשית ב:ד) | divergence | The "on the day when" opening before the description of what is lacking (Gen 2:5) – but with no "not yet". |
 | בראשית ב:ה | EA 12 | kur dilmun{ki} … in-nu | ארץ דִּלְמוּן – … – לא הייתה | `וְכֹל שִׂיחַ הַשָּׂדֶה טֶרֶם יִהְיֶה בָאָרֶץ` (בראשית ב:ה) | divergence | ETCSL's "Before … yet existed" imports the creation "not yet"; the Sumerian has a plain negation. Corrected reading = finding. |
 | בראשית ב:ה | ET OBM.7 | ina šiātim lā kaṣrat kubšum meānum | בָּהּ – לא קשורה מצנפת, עטרה | `וְכֹל שִׂיחַ הַשָּׂדֶה טֶרֶם יִהְיֶה בָאָרֶץ` (בראשית ב:ה) | divergence | **Statives, not "not yet"**: Foster's "Then no headdress had been …" / "Nor yet" (8) manufacture `טֶרֶם` (reserved). The shared structure is real: a world lacking one office, filled from above. |
@@ -433,7 +434,7 @@
 | ויקרא ג:ג | ET II.83 | kutum libbi | מִכְסֵה הַלֵּב | `אֶת הַחֵלֶב הַמְכַסֶּה אֶת הַקֶּרֶב` (ויקרא ג:ג) | equivalent | *kutum libbi* (eBL: "stomach tissue of animal") is the caul fat that Leviticus reserves for God; the eagle goes for the god's portion. Also II.110. |
 | ויקרא ג:ד | LC 381 | ur₅ niĝ₂ gig₂ izi im-mi-ni-in-si | את הכָּבֵד – הדבר השחור – באש מילא | `וְאֶת הַיֹּתֶרֶת עַל הַכָּבֵד` (ויקרא ג:ד) | equivalent | Liver as a special part of the offering, and as a tool of divination (strict-verify gate, see open decisions). |
 | ויקרא ג:טז | LC 352 | i₃-udu-bi ĝa₂-a-ra a-ba-a ma-ra-ab-zal-X-e | את חֶלְבּוֹ – לי – מי *יתיך* לי? | `כָּל חֵלֶב לַיהוָה` (ויקרא ג:טז) | equivalent | Fat as the god's portion (cf. 385). |
-| ויקרא ד:ג | AK RB.5 | *pašīš Anim* | `מְשׁוּחַ אָנוּ, שַׂר אֶנְלִיל,` | `אִם הַכֹּהֵן הַמָּשִׁיחַ יֶחֱטָא לְאַשְׁמַת הָעָם` (ויקרא ד:ג) | [cognate] | *pašīšu* < *pašāšu* "anoint": a priestly title of the king; `מָשִׁיחַ` stays gated |
+| ויקרא ד:ג | AK RB.5 | *pašīš Anim* | `מְשׁוּחַ אָנוּ, מצביא אֶנְלִיל,` | `אִם הַכֹּהֵן הַמָּשִׁיחַ יֶחֱטָא לְאַשְׁמַת הָעָם` (ויקרא ד:ג) | [cognate] | *pašīšu* < *pašāšu* "anoint": a priestly title of the king; `מָשִׁיחַ` stays gated |
 | ויקרא י:ג | AN I.b+81 | *šuharrur ellil* | דומם – אנליל | `וַיִּדֹּם אַהֲרֹן` (ויקרא י:ג) | [equivalent] | Silence after disaster (our proposal). |
 | ויקרא יז:יג | LC 358 | uš₂-bi si-dug₄-ga um-ma-ni-in-de₂-de₂ | את דמם – אל החלל – כשישפוך | `וְשָׁפַךְ אֶת דָּמוֹ וְכִסָּהוּ בֶּעָפָר` (ויקרא יז:יג) | equivalent | Blood of game poured out – covered in Lev, poured into a pit as an offering here. |
 | ויקרא כ:כו | EA 566 | lu₂-be₂-ne lu₂-lu₂-ta dar-a | אנשיה – מכל האנשים הובדלו | `וָאַבְדִּל אֶתְכֶם מִן הָעַמִּים לִהְיוֹת לִי` (ויקרא כ:כו) | equivalent | A people separated for a god. |
@@ -976,7 +977,7 @@
 | זכריה יא:יד | AK RB.23 | *lā nakar aḫḫūtum ayyâši* | `כִּישׁ לא התנכרה – אחווה (היא) לי.` | `לְהָפֵר אֶת הָאַחֲוָה בֵּין יְהוּדָה וּבֵין יִשְׂרָאֵל` (זכריה יא:יד) | [cognate] | *aḫḫūtu* / `אַחְוָה`: brotherhood between cities |
 | מלאכי א:ב | LZ 311 | ud-da iri-ni ki ḫa-ba-an-aĝ₂ ĝa₂-a-ra ḫul ḫa-ba-an-gig | אם את עירה אכן אהבה, ואותי אכן שנאה | `וָאֹהַב אֶת יַעֲקֹב` (מלאכי א:ב); `וְאֶת עֵשָׂו שָׂנֵאתִי` (מלאכי א:ג) | equivalent | A deity's love and hate as a pair (311–314 = 377–380). |
 | מלאכי ג:ט | NS N3.145–148 | *arratam lemuttam līrurū-šu* | `בִּמְאֵרָה רעה יָאוֹרוּ אותו` | מלאכי ג:ט | [cognate] | the same phrase |
-| מלאכי ג:כד | SH SHX 146–147 | ama dumu-ni-ir … dumu a-a-ni-ir niĝ₂-gen₆-na | האם – לבנה … הבן – לאביו – נכונה משיב | מלאכי ג:כד | [equivalent] | Peace between parents and children as the sign of a righted world. |
+| מלאכי ג:כד | SH SHX 146–147 | ama dumu-ni-ir … dumu a-a-ni-ir niĝ₂-gen₆-na | הָאֵם – לבנה … הבן – לאביו – נכונה משיב | מלאכי ג:כד | [equivalent] | Peace between parents and children as the sign of a righted world. |
 
 ### Psalms
 
@@ -998,7 +999,7 @@
 | תהלים ח:ג | ET II.45 | (the wise child) | יתיר־התבונה | `מִפִּי עוֹלְלִים וְיֹנְקִים יִסַּדְתָּ עֹז` (תהלים ח:ג) | equivalent | Wisdom in the mouth of the smallest. |
 | תהלים ח:ח | ET MA.e+8 | attā-ma etana šar būli | אתה הוא אֵתָנָה, מלך הבהמה | `וְגַם בַּהֲמוֹת שָׂדָי` (תהלים ח:ח) | equivalent | The ruler of the animals; Foster's "wild beasts" narrows *būlu*. |
 | תהלים י:ח | ET II.78 | šubta idi ina karšīšu | הַנַּח משכן במעיו | `יֵשֵׁב בְּמַאְרַב חֲצֵרִים` (תהלים י:ח) | equivalent | The lurker "sits" in ambush; *šubtu* (from *wašābu*) is "dwelling" and (jB) "trap". Foster's "ambush" is the sense, not the word. Also II.92. |
-| תהלים יא:ד | ET I.23 | enlil ihâṭ parakki šamê | אֶנְלִיל בוחן את דוכן השמים | `יְהוָה בַּשָּׁמַיִם כִּסְאוֹ עֵינָיו יֶחֱזוּ עַפְעַפָּיו יִבְחֲנוּ בְּנֵי אָדָם` (תהלים יא:ד) | equivalent | A throne in heaven and a god who "examines". |
+| תהלים יא:ד | ET I.23 | enlil ihâṭ parakki šamê | אֶנְלִיל חוקר את דוכן השמים | `יְהוָה בַּשָּׁמַיִם כִּסְאוֹ עֵינָיו יֶחֱזוּ עַפְעַפָּיו יִבְחֲנוּ בְּנֵי אָדָם` (תהלים יא:ד) | equivalent | A throne in heaven and a god who "examines". |
 | תהלים יג:ב | EA 478 | en₃-tukum-še₃ | עד מתי | `עַד-אָנָה יְהוָה תִּשְׁכָּחֵנִי נֶצַח` (תהלים יג:ב) | equivalent | "How long" of a state that does not end. |
 | תהלים טו:ד | ET OBS.a+13 | ādur-ma nīška ukabbit | חרדתי, ואת חַיֶּיךָ כיבדתי | `וְאֶת-יִרְאֵי יְהוָה יְכַבֵּד; נִשְׁבַּע לְהָרַע וְלֹא יָמִר` (תהלים טו:ד) | equivalent | Honouring the oath by the god's life; *kabātu* D / `כִּבֵּד` [cognate]. Foster's "you" hides the oath (*nīšu*). |
 | תהלים יז:ב | ET II.139 | bēlī ina pîka liṣâm-ma | אדוני – מפיך יֵצֵא | `מִלְּפָנֶיךָ מִשְׁפָּטִי יֵצֵא` (תהלים יז:ב) | equivalent | The verdict "going out" from the god. |
@@ -1098,6 +1099,7 @@
 | תהלים קכא:ה | SH SHX 124 | saĝ-za an-dul₃-eš₂ ḫe₂-em-ak | על ראשך סכך יעשה | תהלים קכא:ה | [equivalent] | The deity as shade over the protégé's head. |
 | תהלים קכב:א | RE BZ.59 | *illû izzammarū* | `עולים – מזמרים (אותו)` | `שִׁיר הַמַּעֲלוֹת לְדָוִד` (תהלים קכב:א) | [equivalent] | a song sung while going up to the mountain (our proposal) |
 | תהלים קכד:ז | ET II.71 | ina šētīka ai uṣ[i erû] | מרשתך אל יצא [הנשר] | `נַפְשֵׁנוּ כְּצִפּוֹר נִמְלְטָה מִפַּח יוֹקְשִׁים` (תהלים קכד:ז) | divergence | There the righteous bird escapes the trap; here the wronged one prays that the wicked bird will not. Also OBS.a+22. |
+| תהלים קכד:ז | ET II.111 | (the eagle caught) | — | `נַפְשֵׁנוּ כְּצִפּוֹר נִמְלְטָה מִפַּח יוֹקְשִׁים` (תהלים קכד:ז) | divergence | The psalm's bird escapes; this bird is caught, and escapes only months later, by a man's hand. |
 | תהלים קכה:ב | EA 565 | a maḫ e₃-a-gin₇ mu-un-na-niĝin₂-niĝin₂ | כמים גדולים הפורצים – לו מקיפה | `וַיהוָה סָבִיב לְעַמּוֹ` (תהלים קכה:ב) | equivalent | The deity surrounding her city. |
 | תהלים קכז:ב | UN 163 | `⸢ĝi₆⸣-da gub-ba u₃ nu-ku-ĝa₂-a ud im-ma-ni-til` | העמידה בלילה, בלא שינה – את ימי כִּלְּתָה. | תהלים קכז:ב | [equivalent] | העבודה בלילות |
 | תהלים קכז:ה | SH SHD 179 | e₂-mar-uru₅-ĝu₁₀-u₃ niĝ₂ ga-am₃-ta-si | את אשפתי – דבר אמלא. | תהלים קכז:ה | [equivalent] | A filled quiver: *e₂-mar-uru₅* = Akk. *išpatu* = `אַשְׁפָּה` (cognate through Akkadian); tag kept [equivalent] for the image. |
@@ -1108,6 +1110,7 @@
 | תהלים קלט:ח | ET III.42 | ibrī ul elli ana šamê | רֵעִי, לא אֶעֱלֶה לשמים! | `אִם אֶסַּק שָׁמַיִם שָׁם אָתָּה` (תהלים קלט:ח) | equivalent | Heaven as the limit of a human ascent (with `אֶשָּׂא כַנְפֵי-שָׁחַר`, 139:9). |
 | תהלים קמב:א | LC 102 | ḫur-ru-um kur-ra-ka | במערת ההר | `מַשְׂכִּיל לְדָוִד; בִּהְיוֹתוֹ בַמְּעָרָה תְפִלָּה` (תהלים קמב:א) | equivalent | A prayer of a lonely man in a cave. |
 | תהלים קמב:ה | LC 156 | zu-a nu-gub-ba kal-la nu-gub-ba | מכר אינו עומד בו, יקיר אינו עומד בו | `וְאֵין-לִי מַכִּיר: אָבַד מָנוֹס מִמֶּנִּי` (תהלים קמב:ה) | equivalent | The psalm "in the cave": no acquaintance. |
+| תהלים קמב:ח | ET II.127 | (the vow) | — | `הוֹצִיאָה מִמַּסְגֵּר נַפְשִׁי לְהוֹדוֹת אֶת-שְׁמֶךָ` (תהלים קמב:ח) | equivalent | Rescue in exchange for praise of the name. |
 | תהלים קמד:ו | AN I.b+93 | *šubriq anzâ* | הַבְרֵק את אנזו | `בְּרוֹק בָּרָק וּתְפִיצֵם` (תהלים קמד:ו) | [cognate] | *barāqu* ~ ברק. |
 | תהלים קמח:ג | LC 253 | a-ar₃ ud ul-le₂-a-aš ši-im-dug₃-dug₃-ge-ne | בשבח – לימים רחוקים – הֲרֵי ממתיקות | `הַלְלוּהוּ שֶׁמֶשׁ וְיָרֵחַ` (תהלים קמח:ג); `זְקֵנִים עִם-נְעָרִים` (תהלים קמח:יב) | divergence | The old praise the sun; in the psalm sun and old men praise together. |
 | תהלים קמט:ח | NS K5.29–34 | *in kamî … ušārib* | `כאסירים הכניס` | תהלים קמט:ח | [equivalent] | enemy kings bound, for the god |
@@ -1156,7 +1159,7 @@
 | איוב יט:כג | SH SHE 246 | mul-an kug-gin₇ bi₂-sar | ככוכבי שמים טהורים – כתבתי | איוב יט:כג; דניאל יב:ג | [equivalent] / [divergence] | Writing to defeat oblivion (Job); stars and permanence – for Šulgi the script is the stars, in Daniel the people. |
 | איוב כ:כד | ET II.21 | kakku murtappidu elīšu [līšir] | הנשק המשוטט – עליו [יִישַׁר] | `יִבְרַח מִנֵּשֶׁק בַּרְזֶל` (איוב כ:כד) | equivalent | The weapon that finds the fugitive; identical in OBS.3, MA.b+4. *ešēru* / `ישר` [cognate]. |
 | איוב ל:לא | UN 187 | `tigi a-⸢da⸣-ab gi-gid₂ za-am-za-am-ĝu₁₀ a-⸢nir?⸣-ra mu-da-an-kur₉` | התִּיגִי, האַדַבּ, החליל, הזַמְזַם שלי – באנחה עמי נכנסו; | איוב ל:לא | [equivalent] | כלי השמחה שהפכו לאבל |
-| איוב לא:טו | RE ZL.ii22–23 | *šassūrum ibnikunūti / ummum kīma kunūti uldanni* | `"רֶחֶם – בנה אתכם, / האם – כמוכם – ילדה אותי!` | `הֲלֹא-בַבֶּטֶן עֹשֵׂנִי עָשָׂהוּ; וַיְכֻנֶנּוּ בָּרֶחֶם אֶחָד` (איוב לא:טו) | [equivalent] | the king one-born with his soldiers |
+| איוב לא:טו | RE ZL.ii22–23 | *šassūrum ibnikunūti / ummum kīma kunūti uldanni* | `"רֶחֶם – בנה אתכם, / הָאֵם – כמוכם – ילדה אותי!` | `הֲלֹא-בַבֶּטֶן עֹשֵׂנִי עָשָׂהוּ; וַיְכֻנֶנּוּ בָּרֶחֶם אֶחָד` (איוב לא:טו) | [equivalent] | the king one-born with his soldiers |
 | איוב לא:לח | NS N5.56–59 | *šerʾišu* | `את תלמו` | איוב לא:לח | [equivalent] | the furrow as the place of the penalty |
 | איוב לא:מ | UN 28 | `edin-edin-e u₂ ⸢sag₉?⸣-[ga] nu-mu-⸢un-mu₂⸣ u₂-a-nir ba-an-mu₂` | בערבות – עשב נאה לא צמח; עשב־האנחה צמח. | איוב לא:מ | [equivalent] | צמח רע במקום הטוב; "עשב־האנחה" |
 | איוב לג:טו | LC 327 | lugal-ra u₃-sa₂-ge sa₂ nam-ga-mu-ni-ib-dug₄ | את המלך – השינה – אכן גם השיגה | `בַּחֲלוֹם חֶזְיוֹן לַיְלָה בִּנְפֹל תַּרְדֵּמָה עַל-אֲנָשִׁים; בִּתְנוּמוֹת עֲלֵי מִשְׁכָּב` (איוב לג:טו) | equivalent | Sleep that falls on a man, and in it the god's dream. |
@@ -1204,7 +1207,10 @@
 | אסתר ה:ו | LZ 12 | ĝišbun-na um-ma-ni-in-dur₂-ru-un | כשאושיבם במשתה | `בְּמִשְׁתֵּה הַיַּיִן מַה שְּׁאֵלָתֵךְ וְיִנָּתֵן לָךְ` (אסתר ה:ו) | equivalent | The banquet that wins a request. |
 | אסתר ו:א | UN 20 | `nam-lu₂-ulu₃ X li-bi […] X X u₃ dug₃ nu-mu-un-ku-ku` | האנושות – … שמחתה? […] … … – שינה טובה אינם ישנים. | אסתר ו:א | [equivalent] | השינה הנודדת |
 | דניאל א:ד | SH SHB 13–17 | tur-ra-ĝu₁₀-ne e₂-dub-ba-a-a-am₃ … nam-dub-sar-ra mi-ni-zu | בקטנותי – בבית הטבלה הייתי … את הסופרוּת ידעתי | דניאל א:ד | [equivalent] | A royal youth taught the script and tongue of Babylonia; the earliest account of a king at school. |
+| דניאל ג:ח | LZ 293 | eme sig {d}inana ba-ni-in-gu₇ | על אִינַנָּה – לשון שפלה אכל | `וַאֲכַלוּ קַרְצֵיהוֹן דִּי יְהוּדָיֵא` (דנייאל ג:ח) | equivalent | "To eat" slander: Sumerian idiom, Akk. *karṣī akālu*, Aramaic. |
 | דניאל ד:ח | EA 520 | ĝiš-bi an ki-da mu₂-a | העץ ההוא – עם שמים וארץ – צמח | `רְבָה אִילָנָא וּתְקִף; וְרוּמֵהּ יִמְטֵא לִשְׁמַיָּא` (דניאל ד:ח) | equivalent | The king as cosmic tree. |
+| דניאל ד:ל | LZ 47 | umbin kušu₂{ku₆}-e ḫu-ri₂-in{mušen}-na-kam | טפרי הכּוּשׁוּ – של נשר הם | `וְטִפְרוֹהִי כְצִפְּרִין` (דנייאל ד:ל) | equivalent | Bird's talons on a creature that is not a bird; ETCSL's "shark's teeth" not in the text. |
+| דניאל ה:ו | AN II.12 | *zīmīka* | זיווך | `זִיוֹהִי שְׁנוֹהִי` (דניאל ה:ו; in a note) | [cognate] | *zīmu* ~ Aram. זיו. |
 | דניאל ח:טז | ET MA.h+4 | [erû šutta] ušamḫir | [הנשר – את החלום] *הִקְבִּיל* | `גַּבְרִיאֵל הָבֵן לְהַלָּז אֶת הַמַּרְאֶה` (דניאל ח:טז) | equivalent | If Foster's "made understand" is right: the eagle as the dream's explainer. Literally Š of "receive, face". |
 | עזרא ה:טז | ET I.2 | [uššīšu] iddû | [את אֻשֶּׁיהָ] הניחו | `יְהַב אֻשַּׁיָּא דִּי בֵית אֱלָהָא דִּי בִירוּשְׁלֶם` (עזרא ה:טז) | cognate | *uššu* → Aramaic `אֻשַּׁיָּא`; the same idiom "lay the foundations". Also I.4 (Ezra 4:12 `וְאֻשַּׁיָּא יַחִיטוּ`). |
 | נחמיה א:א | EA 75 | šušin{ki}-e kur an-ša₄-an{ki} | שׁוּשַׁן – עד ארץ אַנְשָׁן | `וַאֲנִי הָיִיתִי בְּשׁוּשַׁן הַבִּירָה` (נחמיה א:א) | equivalent | Susa in its biblical form. |
@@ -1224,16 +1230,12 @@
 | Verse | Text, line | Source | Hebrew rendering | Bible | Tag | Comment |
 |---|---|---|---|---|---|---|
 | — | CL SB.16, 74 | *guḫšî ellūti* | מתקני־קנה טהורים | `מִזְבֵּחַ` (reserved) | [divergence] | A reed stand loaded with bread, not an altar of slaughter: `מִזְבֵּחַ` would manufacture a parallel. |
-| — | CL SB.68 | *šipir enlil* | מלאכת אֶנְלִיל | (Gen 2:2–3 `מְלַאכְתּוֹ`, the corpus rule for *šipru*) | [equivalent] | The host is a god's "work". |
 | — | CL MBA.b+16 | *aššum lā ḫulluqi awīlūti* | לבלתי אַבֵּד את האנושות | (SB 102 the positive) | [divergence] | The same phrase as SB 102 with the opposite sense. |
 | — | LC 14 | me₃ ešemen {d}inana | הקרב, חבל־הקפיצה של אִינַנָּה | — | absent | War as a goddess's game has no biblical counterpart. |
 | — | LC 95 | lal₃ zu₂-lum-ma-ta šar₂-ra | מעורב בדבש־תמרים | — | equivalent | *lal₃* = `דבש`, mostly fruit syrup in the Bible too. |
 | — | LC 115 | ti-ni-ta im-da-ab-sur-ru-ne | אל צלעו – לוחצים | — | absent | *ti* "rib / life" pun of Enki and Ninḫursaĝa absent here; not Gen 2:21. |
-| — | LZ 47 | umbin kušu₂{ku₆}-e ḫu-ri₂-in{mušen}-na-kam | טפרי הכּוּשׁוּ – של נשר הם | `וְטִפְרוֹהִי כְצִפְּרִין` (דנייאל ד:ל) | equivalent | Bird's talons on a creature that is not a bird; ETCSL's "shark's teeth" not in the text. |
 | — | LZ 232 | lu₂-bi lu₂-ra nu-gi₄-gi₄-da … | אשר איש מהם אל האנשים אינו שב – איך באת משם? | — | absent | The mountains described as the land of no return (the netherworld's epithet). |
-| — | LZ 293 | eme sig {d}inana ba-ni-in-gu₇ | על אִינַנָּה – לשון שפלה אכל | `וַאֲכַלוּ קַרְצֵיהוֹן דִּי יְהוּדָיֵא` (דנייאל ג:ח) | equivalent | "To eat" slander: Sumerian idiom, Akk. *karṣī akālu*, Aramaic. |
 | — | ES 170 | maš-maš engar numun saĝ-ĝa₂-ke₄ | המלחש – אִכָּר הזרע המובחר | — | cognate | *engar* > Akk. *ikkaru* > `אִכָּר` (§6.7). |
-| — | AN II.12 | *zīmīka* | זיווך | `זִיוֹהִי שְׁנוֹהִי` (Dan 5:6, in a note) | [cognate] | *zīmu* ~ Aram. זיו. |
 | — | AN NA.a+35 | *gulgullātēšunu* | גולגולותיהם | — | [cognate] | *gulgullu* ~ גֻּלְגֹּלֶת. |
 | — | AN NA.a+59 | *ana bussur tanadātīšu* | [ל]בשר את תהילותיו | — | [cognate] | *bussuru* ~ בִּשֵּׂר; *bussurtu* `בשורה` (a+41; SB II.18). |
 | — | AN NA.a+63 | *ana mārīšu iktarab* | [את בנו ב]ירך | — | [cognate] | *karābu* ~ ברך: the father blesses the victorious son. |

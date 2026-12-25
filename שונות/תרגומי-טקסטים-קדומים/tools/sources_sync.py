@@ -442,6 +442,8 @@ def run_item(it, dest, dry):
         need_tool('pdftotext')
         pdf = os.path.join(os.path.dirname(target(missing[0])), src)
         if not os.path.exists(pdf):
+            pdf = target(src)       # recipes name the PDF beside the text, or by its path under sources/
+        if not os.path.exists(pdf):
             raise FetchError('the PDF %s is not there yet' % src)
         p = subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True)
         if p.returncode:

@@ -117,7 +117,7 @@ Translator: one sub-agent (to be resumed for CL2–CL4). File: `annotated-SB.rtl
 | SB.59 | *ittadû ana nāri* | השליכו אל הנהר | `כָּל הַבֵּן הַיִּלּוֹד הַיְאֹרָה תַּשְׁלִיכֻהוּ` (שמות א:כב) | [equivalent] | Casting into the river as killing (*nadû* = `הִשְׁלִיךְ`; `יְאֹר` reserved). |
 | SB.66 | *šumma dāmū uṣûni … amēlūtu šunu* | אם דם יצא – כמונו, אנושות הם | `כִּי הַדָּם הוּא הַנָּפֶשׁ` (דברים יב:כג) | [equivalent] | Blood as the mark of (human) life (our proposal). |
 | SB.68 | *rābiṣu* | רוֹבֵץ | `לַפֶּתַח חַטָּאת רֹבֵץ` (בראשית ד:ז) | [cognate] | The lurking demon (wisdom corpus precedent). |
-| SB.68 | *šipir enlil* | מלאכת אֶנְלִיל | (Gen 2:2–3 `מְלַאכְתּוֹ`, the corpus rule for *šipru*) | [equivalent] | The host is a god's "work". |
+| SB.68 | *šipir enlil* | מלאכת אֶנְלִיל | `מְלַאכְתּוֹ` (בראשית ב:ב), the corpus rule for *šipru* | [equivalent] | The host is a god's "work". |
 | SB.67 | *šēdu* | שֵׁדוּ | `יִזְבְּחוּ לַשֵּׁדִים לֹא אֱלֹהַ` (דברים לב:יז) | [divergence] | Transliterated in a demon list: `שֵׁד` is not produced. |
 | SB.69 | *ṭēnšu utirram* | השיב אליי את טַעְמוֹ | `וַהֲשִׁבֵנִי דָּבָר` (בראשית לז:יד); `וַיָּשִׁיבוּ אֹתָם דָּבָר` (במדבר יג:כו) | [cognate] / [equivalent] | *târu* / `שׁוּב`; "bring back word" from a reconnaissance, as the spies. |
 | SB.73 | *sebet … puḫādī alput* | שבעה אל פני שבעה טלאים נגעתי | `שָׁאַל בַּתְּרָפִים רָאָה בַּכָּבֵד` (יחזקאל כא:כו) | [equivalent] | The king of Babylon inspecting the liver before war – the Bible's only mention of extispicy. |

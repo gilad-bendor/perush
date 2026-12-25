@@ -55,7 +55,7 @@ Bible: `סוגר` with a captive king (Ezek 19:9); the verbs "do a second, a thi
 **Rimuš.** Victory is a count, and the count is sworn to in the first person: "they are no lies". The sums cannot be checked: in R4 one number is lost, and in R6 the total (9,624) is smaller than the fallen alone (12,221?).
 The king does to a land what the curse asks the gods to do to a man: he tears out its foundation (R6.55–60 beside FA2). He "holds" sea and mountains for Enlil with the verb used of the citizens of Akkade who "hold" governorships.
 The crime is an exchange of names: the image says "I" for whoever is written on it; the thief is answered by the image's real owner, Enlil, and is to be given no son.
-**Maništušu.** The sea, which was the end of Sargon's war, is crossed; the same three cases as Sargon's end the story, `ברציף / של אכד / קשר`, now of the king's own ships with black stone. *abarti tiʾāmtim* is `עֵבֶר הַיָּם` (Jer 25:22).
+**Maništušu.** The sea, which was the end of Sargon's war, is crossed; the same three cases as Sargon's close the voyage, `ברציף / של אכד / קשר`, now of the king's own ships with black stone. *abarti tiʾāmtim* is `עֵבֶר הַיָּם` (Jer 25:22).
 
 ## Review SR
 Independent review, 2026-12-25. **Pass 0 was blind for all sixteen texts**: 247 of 247 entries on disk before the points file, renderings §17, this file, the annotated files or the English was opened; the English last.

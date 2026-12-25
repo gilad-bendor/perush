@@ -57,7 +57,7 @@ touch other corpora, which other Round 3 sessions were editing; listed in `../..
 5. *palgu* `תעלה` (here) vs the cognate `פֶּלֶג` (Enūma eliš): proposal `פֶּלֶג` everywhere. **Settled 2026-10-23** (`../../harmonization--2026-10-23.md` row 7): `פֶּלֶג` (MA.i+10 `[כ]מי פלג`).
 6. *buginnu* `שוקת` (here; = Sum. *buniĝ*, Gudea) vs Gilgameš *mašqû* `שוקת`: proposal *mašqû* `מַשְׁקֶה`.
 7. Smaller splits recorded by the parts: *šērtu* `עֹנֶשׁ` (Atra-ḫasīs, here) vs `אַשְׁמָה` (Gilgameš, Ludlul); *ērišu*
-   `חתן` vs Gilgameš *ḫāmiru*; *nāʾeru* `שואג` vs `צורח`; *ṣapāru* / *raʾzu* `*משובץ*`; *ḫiāṭu* `בחן` vs *barû* `בוחן`;
+   `חתן` vs Gilgameš *ḫāmiru*; *nāʾeru* `שואג` vs `צורח`; *ṣapāru* / *raʾzu* `*משובץ*`; *ḫiāṭu* `חקר` vs *barû* `בוחן` (settled 2026-12-25);
    *ina ūmīšu* `ביום ההוא` vs `בעת ההיא`; *galātu* `התפלץ` vs Sum. *ḫuluḫ* `נבהל`; *qarānu* `ערם` beside Sum. *dub*.
 
 ## Parts
@@ -138,7 +138,7 @@ tablet: header + 1–29, a+1–a+11). **69 entries.** Not committed.
 | I.13 | ina ūmīšū-ma | ביום ההוא | `בַּיָּמִים הָהֵם אֵין מֶלֶךְ בְּיִשְׂרָאֵל אִישׁ הַיָּשָׁר בְּעֵינָיו יַעֲשֶׂה` (שופטים יז:ו) | equivalent | "In those days" + "no king". OB has *ina šiātim* `בָּהּ` (OBM.7). |
 | I.13 | ina ūmīšū-ma | ביום ההוא | `בְּיוֹם עֲשׂוֹת יְהוָה אֱלֹהִים אֶרֶץ וְשָׁמָיִם` (בראשית ב:ד) | divergence | The "on the day when" opening before the description of what is lacking (Gen 2:5) – but with no "not yet". |
 | I.19 | ištar rēʾâ … (I.20) u šarra išeʾʾi | אִשְׁתַּר – רועה … ומלך – מבקשת | `בִּקֵּשׁ יְהוָה לוֹ אִישׁ כִּלְבָבוֹ וַיְצַוֵּהוּ יְהוָה לְנָגִיד עַל עַמּוֹ` (שמואל א יג:יד); `וְהִנֵּה רֹעֶה בַּצֹּאן` (שמואל א טז:יא); `וַיִּבְחַר בְּדָוִד עַבְדּוֹ וַיִּקָּחֵהוּ מִמִּכְלְאֹת צֹאן` (תהלים עח:ע) | equivalent | The deity "seeks" a shepherd who will be king (*šeʾû* = `בִּקֵּשׁ`). **Foster's "came down from heaven to seek" (I.19, 21) is a restoration resting on the abandoned reading *bēltum* in OBM 14.** Also I.21–22. |
-| I.23 | enlil ihâṭ parakki šamê | אֶנְלִיל בוחן את דוכן השמים | `יְהוָה בַּשָּׁמַיִם כִּסְאוֹ עֵינָיו יֶחֱזוּ עַפְעַפָּיו יִבְחֲנוּ בְּנֵי אָדָם` (תהלים יא:ד) | equivalent | A throne in heaven and a god who "examines". |
+| I.23 | enlil ihâṭ parakki šamê | אֶנְלִיל חוקר את דוכן השמים | `יְהוָה בַּשָּׁמַיִם כִּסְאוֹ עֵינָיו יֶחֱזוּ עַפְעַפָּיו יִבְחֲנוּ בְּנֵי אָדָם` (תהלים יא:ד) | equivalent | A throne in heaven and a god who "examines". |
 | I.28 | ilū māt[āti?] | אֵלֵי הָאֲרָ[צוֹת?] | `מִי בְּכָל אֱלֹהֵי הָאֲרָצוֹת אֲשֶׁר הִצִּילוּ אֶת אַרְצָם מִיָּדִי` (מלכים ב יח:לה) | equivalent | The same phrase (`אֱלֹהִים` reserved: `אֵלֵי`). |
 | I.a+2 | [mar]hīssu ana šâšū-m[a] | [רעי]יתו אליו | `וַתָּבֹא הָאִשָּׁה וַתֹּאמֶר לְאִישָׁהּ` (שופטים יג:ו) | divergence | The (barren, 13:2) wife of Manoah tells her husband of a revelation that ends in a son; here the wife of a sonless king tells a dream. [absent]: no woman dreams in the Hebrew Bible. |
 | I.a+3 | [š]utta yâši ušab[rânni] | [ח]לום – לי – הֶרְ[אַנִי] | `כֹּה הִרְאַנִי אֲדֹנָי יְהוִה וְהִנֵּה` (עמוס ז:א); `אֲשֶׁר הָאֱלֹהִים עֹשֶׂה הֶרְאָה אֶת פַּרְעֹה` (בראשית מא:כח) | equivalent | The dream is "shown" (*barû* Š), as the prophet's vision and Pharaoh's dream. |
@@ -205,7 +205,7 @@ tablet: header + 1–29, a+1–a+11). **69 entries.** Not committed.
    tried and rejected: `קבוע` (EA *us₂*; reads "permanent"), `מוטבע` (LH/EST *ṭebû* = `טבע`), `משוקע` (*šabāḫu*).
 6. ***barû* Š and *kullumu* both `הֶרְאָה`** (renderings §10.3 sets both; flood: XI 197 `הראיתי חלום`; Gilgameš OB
    `הַרְאֵנִי`): a pre-set double mapping. Left (natural Hebrew for both); ET4 should note it where both occur (coordinator).
-7. ***ḫiāṭu* `בָּחַן`** (Gilgameš I 19, 41) vs Enūma eliš *barû* `בוחן` (IV 65, 135; VII 35) and the wisdom corpus
+7. **Settled 2026-12-25: *ḫiāṭu* `חָקַר` in every corpus.** Was: ***ḫiāṭu* `בָּחַן`** (Gilgameš I 19, 41) vs Enūma eliš *barû* `בוחן` (IV 65, 135; VII 35) and the wisdom corpus
    *bārû* `הַבּוֹחֵן`: an existing collision; I followed Gilgameš (lead).
 8. ***ina ūmīšū-ma* `ביום ההוא`** (Gilgameš III 95, VIII 41) vs `בעת ההיא` (Enūma eliš IV 63, Adapa, the Founding of
    Eridu): I followed Gilgameš (lead may harmonize).
@@ -243,7 +243,7 @@ tablet: header + 1–29, a+1–a+11). **69 entries.** Not committed.
 | *zikru* (command) | `מַאֲמָר` (`(ב)מאמר כולם`) | – | as §10.3 | I.11 |
 | *saḫāru* | `סָבַב` (`*סובבים*`) | – | Enūma eliš | I.18 |
 | *šeʾû* G; Gtn | `בִּקֵּשׁ` (`מבקשת`); `מבקשת ומבקשת` | equivalent (1 Sam 13:14) | `אִשְׁתַּר – רועה […]` / `ומלך – מבקשת […]` | I.19–24 |
-| *ḫiāṭu* | `בָּחַן` (`בוחן`) | equivalent (Ps 11:4) | open decision 7 | I.23 |
+| *ḫiāṭu* | `חָקַר` (`חוקר`) | equivalent (Ps 11:4) | open decision 7 | I.23 |
 | *wabālu* (ventive) | `הֵבִיא` | – | | I.27 |
 | *ilū mātāti* | `אֵלֵי הָאֲרָצוֹת` (vocalized) | equivalent (2 Kgs 18:35) | `אֱלֹהִים` reserved | I.28 |
 | *marḫītu*; *X ana šâšū-ma ana Y izzakaršu* | `רַעְיָה` (`רעייתו`); `X אליו, אל Y, דיבר:` | – | for III b+15, b+26, b+32, b+36: `הנשר אליו, אל אֵתָנָה, דיבר:` | OBM.a+2; I.a+2 |
@@ -583,7 +583,7 @@ d+1–f+18). **153 entries.** Not committed.
 | II.101 | itti libbīšu amāta iqabbi | עם לבו? – דבר אומר | `דִּבַּרְתִּי אֲנִי עִם לִבִּי` (קהלת א:טז) | equivalent | Speaking "with" one's heart – the same preposition. |
 | II.108 | išniʾ | שָׁנָה | `וַיֹּאמֶר שְׁנוּ וַיִּשְׁנוּ` (מלכים א יח:לד) | cognate | As ET2 at MA c+16. |
 | II.111 | ṣerru iṣṣabassu ina kappīšu | הנחש תפס אותו – בכנפיו | `מִשָּׁם אֲצַוֶּה אֶת הַנָּחָשׁ וּנְשָׁכָם` (עמוס ט:ג) | equivalent | The serpent as the god's executioner (II.76 "I have bound for you"). |
-| II.111 | (the eagle caught) | | `נַפְשֵׁנוּ כְּצִפּוֹר נִמְלְטָה מִפַּח יוֹקְשִׁים` (תהלים קכד:ז) | divergence | The psalm's bird escapes; this bird is caught, and escapes only months later, by a man's hand. |
+| II.111 | (the eagle caught) | — | `נַפְשֵׁנוּ כְּצִפּוֹר נִמְלְטָה מִפַּח יוֹקְשִׁים` (תהלים קכד:ז) | divergence | The psalm's bird escapes; this bird is caught, and escapes only months later, by a man's hand. |
 | II.114 | kīma ēriši nudunnâ luddinka | כְּחָתָן – מַתָּן אֶתְּנָה לְךָ | `הַרְבּוּ עָלַי מְאֹד מֹהַר וּמַתָּן וְאֶתְּנָה כַּאֲשֶׁר תֹּאמְרוּ אֵלָי` (בראשית לד:יב) | equivalent | A bridegroom, a marriage gift, and the cohortative "I will give" – the eagle bids for his life in the language of a bride-price. *ērišu* ("the requester") ~ `אָרַשׂ` noted, not used (guidelines §6.7). |
 | II.116 | umaššarkā-ma šamaš elēnu kī appal | (אם) אֲשַׁלֵּחֲךָ – את שַׁמַשׁ, מלמעלה, איך אענה | `יַעַן שִׁלַּחְתָּ אֶת אִישׁ חֶרְמִי מִיָּד וְהָיְתָה נַפְשְׁךָ תַּחַת נַפְשׁוֹ` (מלכים א כ:מב) | equivalent | Releasing the man the god condemned makes the releaser die in his place – exactly the serpent's fear (II.117); *wuššuru* = `שִׁלַּח`. |
 | II.116 | kī appal | איך אענה | `וְאֵיךְ אֶעֱשֶׂה הָרָעָה הַגְּדֹלָה הַזֹּאת וְחָטָאתִי לֵאלֹהִים` (בראשית לט:ט) | equivalent | Refusal out of fear of God. |
@@ -592,7 +592,7 @@ d+1–f+18). **153 entries.** Not committed.
 | II.124 | ina šuttati amât(am)-ma | [ב]שוחה – אמות | `נֶחְשַׁבְתִּי עִם-יוֹרְדֵי בוֹר` (תהלים פח:ה); `קָרָאתִי שִׁמְךָ יְהוָה מִבּוֹר תַּחְתִּיּוֹת` (איכה ג:נה) | equivalent | The prayer from the pit; the hunter's pitfall becomes the pit of the lament psalms. |
 | II.126 | bulliṭannī | הַחֲיֵנִי | `דָּבְקָה לֶעָפָר נַפְשִׁי; חַיֵּנִי כִּדְבָרֶךָ` (תהלים קיט:כה) | equivalent | Also Ps 30:4 (`הֶעֱלִיתָ מִן-שְׁאוֹל נַפְשִׁי; חִיִּיתַנִי`, quoted in the entry). |
 | II.127 | ana ūmī dārûti zikirka luštešmi | לִימֵי נֶצַח – את זִכְרְךָ אַשְׁמִיעָה | `כִּי אֵין בַּמָּוֶת זִכְרֶךָ; בִּשְׁאוֹל מִי יוֹדֶה-לָּךְ` (תהלים ו:ו); `וְזֶה זִכְרִי לְדֹר דֹּר` (שמות ג:טו) | cognate | *zikru* / `זֵכֶר`; the vow of praise of the lament psalms – the dead cannot remember the god, so save me. |
-| II.127 | (the vow) | | `הוֹצִיאָה מִמַּסְגֵּר נַפְשִׁי לְהוֹדוֹת אֶת-שְׁמֶךָ` (תהלים קמב:ח) | equivalent | Rescue in exchange for praise of the name. |
+| II.127 | (the vow) | — | `הוֹצִיאָה מִמַּסְגֵּר נַפְשִׁי לְהוֹדוֹת אֶת-שְׁמֶךָ` (תהלים קמב:ח) | equivalent | Rescue in exchange for praise of the name. |
 | II.129 | lemnētā-ma kabtatī tušamriṣ | רַע אַתָּה – ואת כְּבֵדִי הֶחֱלֵיתָ | `אִם תַּעֲשֵׂה עִמָּנוּ רָעָה` (בראשית כו:כט) | equivalent | The peace-oath's condition (II.12) is now the indictment, in the god's mouth. II.130 = II.13 (`לֹא תֹאכַל כָּל תּוֹעֵבָה`, Deut 14:3). |
 | II.132 | amēlu ša ašapparakku | אדם אשר אשלח לְךָ | `שָׁלַח לִפְנֵיהֶם אִישׁ; לְעֶבֶד נִמְכַּר יוֹסֵף` (תהלים קה:יז); `כִּי לְמִחְיָה שְׁלָחַנִי אֱלֹהִים לִפְנֵיכֶם` (בראשית מה:ה) | equivalent | The man God sends to keep life – Joseph, who came up from the pit. |
 | II.132 | qātka liṣbat | את ידך יתפוס | `וְהַחֲזִיקִי אֶת יָדֵךְ בּוֹ` (בראשית כא:יח) | equivalent | Taking the hand of one dying of thirst; fulfilled in OBM c+1 (`את ידו תפס`). |

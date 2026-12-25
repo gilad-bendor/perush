@@ -380,13 +380,13 @@ Full list: `3-אגדת-אתנה/project.md` ("Part ET1"). Binding for ET3–ET4:
   planning sense, ישעיהו לז:כו); *uššu* = `אֻשִּׁים` [cognate, Aram. `אֻשַּׁיָּא`, עזרא ה:טז]; *libittu* `לְבֵנָה`;
   *šibirru* = `מקל־רועים` (= Sum. *šibir*, EWO 436); *ḫaṭṭu* `שרביט`; *kubšu* `מצנפת`, *meānu* `עטרה`; *parakku* `דוכן`
   (pl. `הדוכנים`; 2026-10-23 harmonization, was `כֵּס`, `הַכֵּסִים`); *ṣapāru* `*משובץ*`; *malāku* G `יעץ`, Gt `נמלך`; *mitluku* `נִמְלָךְ`; *isinnu* `חג`; *šiāmu*
-  `גזר`; *rēʾû* `רוֹעֶה`; *itinnu* `בַּנַּאי`; *ḫiāṭu* `בחן`; *ina ūmīšū-ma* `ביום ההוא` (Gilgameš); *ina šiātim*
+  `גזר`; *rēʾû* `רוֹעֶה`; *itinnu* `בַּנַּאי`; *ḫiāṭu* `חקר` (2026-12-25; was `בחן`); *ina ūmīšū-ma* `ביום ההוא` (Gilgameš); *ina šiātim*
   `בָּהּ`; *eṭemmu* `אִט` (`אִטּוֹ`); *šutta šubrû* `חלום הֶרְאָה`; *marḫītu* `רַעְיָה`; *dadmū* `יישובים`; *ummānu*
   `הָמוֹן`; *dapnu* `עריץ`.
 - **Left for the end-of-run harmonization:** *ḫaṭṭu* `שרביט` here and in EA vs `שבט` in Enūma eliš IV 29 and LH
   (proposal: `שרביט` for *ḫaṭṭu* everywhere, `שבט` only for *šabbiṭu*); *parakku* `כֵּס` vs `דוכן` (Enūma eliš) [both settled 2026-10-23: `שרביט`, `דוכן`]; Sum.
   *aga* `עטרת` (EWO 264) vs *agû* `כתר` (Gilgameš); *ṣapāru* `*משובץ*` vs Gilgameš VIII *raʾzu*; *ḫiāṭu* `בחן` vs
-  *barû* `בוחן` (Enūma eliš); *ina ūmīšu* `ביום ההוא` vs `בעת ההיא` (Enūma eliš, Adapa); *barû* Š and *kullumu* both
+  *barû* `בוחן` (Enūma eliš) [settled 2026-12-25: *ḫiāṭu* `חקר`]; *ina ūmīšu* `ביום ההוא` vs `בעת ההיא` (Enūma eliš, Adapa); *barû* Š and *kullumu* both
   `הראה` (one Hebrew for two verbs, as set in §10.3).
 
 #### 10.6.3 Part ET3 (SB II 73–152; OBM b+1–c+9; MA d+1–f+18), 2026-10-22
@@ -805,7 +805,7 @@ Anzû's *mēlulu* moves to `שִׂחֵק` (2 Sam 6:21 [equivalent]) – applied 
 #### 13.7.5 Part AK2 (RA, RB, AP, EN), 2026-11-14
 `project--AK2.md` accepted: RA copies RB; `X פתח את פיו,` / `ודיבר אל Y:` (no *iqabbi*); `מלך ארבע הקצוות`; *andurāru*
 `דְּרוֹר` [cognate]; *aḫḫūtu* `אַחֲוָה`; *pašīšu* `מָשׁוּחַ`. Decisions: *nabalkutu* "rebel" `מָרַד` (split by sense from
-"cross" `חָצָה`); *dannūtu* `חוֹזֶק`, *malku* `נָסִיךְ` by sense; **_qerēbu_ keeps `קָרַב`** (the cognate rule): Anzû's
+"cross" `חָצָה`); *dunnu* `עוצמה` (RB.8; 2026-12-25, was *dannūtu* `חוֹזֶק`), *malku* `נָסִיךְ` by sense; **_qerēbu_ keeps `קָרַב`** (the cognate rule): Anzû's
 *ṭeḫû* moves to `נִגַּשׁ` – applied by the Anzû reviewer; FL i7′ `[נצחונו]?` (*ernittu* `נִצָּחוֹן`) – applied by the
 reviewer. Tool: G5–G8 (Ibrat licenses `אבר`; `Má-gan`; *ṭūbu*; `אשבע`).
 #### 13.7.6 Part RE1 (ZL, BZ, GU), 2026-11-14
@@ -1100,7 +1100,7 @@ Strings without a regex: {d}EN.LIL₂ / DI.KU₅-*su* / *i-di₃-nu-ma* `כאש�
 ### 17.4 Titles, offices, words
 | Source | Hebrew | Note |
 |---|---|---|
-| MAŠKIM.GI₄ (*rābiṣ*) {d}INANNA; PA₄.ŠEŠ (*pašīš*) AN; ENSI₂ {d}EN.LIL₂ (*iššiak*); ŠAGINA {d}*il₃-a-ba₄* | `נציבהּ של / אִשְׁתַּר`; `משוחו של אָנוּ`; `מושלו של / אנליל`; `מצביאו של / אילבה` | Sum. *maškim* `נציב`; RB.5–7 has `מְשׁוּחַ אָנוּ, שַׂר אֶנְלִיל`, `רובץ בורות אירנינה`: the legend quotes the titles of N3 with Enlil's and Ilaba's offices exchanged: a finding; its Hebrew is a pair for the lead |
+| MAŠKIM.GI₄ (*rābiṣ*) {d}INANNA; PA₄.ŠEŠ (*pašīš*) AN; ENSI₂ {d}EN.LIL₂ (*iššiak*); ŠAGINA {d}*il₃-a-ba₄* | `נציבהּ של / אִשְׁתַּר`; `משוחו של אָנוּ`; `מושלו של / אנליל`; `מצביאו של / אילבה` | Sum. *maškim* `נציב`; RB.5–7 `מְשׁוּחַ אָנוּ, מצביא אֶנְלִיל`, `נציב בּוֹרוֹת אִירְנִינָה` (2026-12-25): the legend quotes the titles of N3 with Enlil's and Ilaba's offices exchanged: a finding |
 | *da-num₂*; KAL-GA *i₃-li₂*; *il₃-su*; *il-la-at-su₂* | `החזק`; `חזק האלים`; `אֵלוֹ` ★; `*סיעתו*` (*illatum* "clan, troop"; `חבורתו` reads "his wound") | |
 | ENSI₂; NU.BANDA₃; ŠAGINA; SUKKAL, GAL.SUKKAL; DUB.SAR; ŠABRA E₂; ABBA₂ IRI; UGULA MAR.TU; DI.KU₅ (a man) | `מושל`; `ממונה`; `מצביא`; `וזיר`, `ראש הווזירים`; `סופר`; `שַׁבְּרַת הבית`; `זקן העיר`; `מפקח המרטו`; `דיין` | |
 | *ra-bi₂-a-ni*; EN EN; GURUŠ GURUŠ; ŠAGA / LU₂×EŠ₂; DUMU DUMU | `נכבדים`; `האדונים`; `גברים`; `שבויים`; `בני` | GURUŠ as counted troops, not the poems' `עלם` |
@@ -1117,7 +1117,7 @@ Never: `כבש` "conquer" (it would hide the slaying), `נחלה`, `גלות` / 
 **Part 1 (SR, 2026-12-25).** The table of strings and the names in `15-כתובות-סרגון-ובניו/project.md` ("Decisions", "Proposals") are accepted and bind parts 2 and 3. Above all: *mamman* / *manāma* … `איש אשר …`; *uḫḫurum* `יְאַחֵר` ★ (crime and punishment alike); *bêlum* `מָשַׁל` ★ / *bēlum* `בעל`; *kullum* `החזיק`; *paḫārum* `נאסף`; *šapākum* `שפך`, *birūtum* `גַּל`; *mitḫuṣum* `נאבק`; *abartum* `עֵבֶר` ★; *dekûm* `הֵעִיר` ★; *rakāsum* `קשר`, *kārum* `רציף`; *napālum* `חצב`; *inu* + noun `בעת`, + clause `כאשר`; *in* of a place left `מ־`; *a-na* alone after a verb in *-ma* `ו־` / `ול־`; the usurper: `איש אשר / את שם / … / יסלק, / ועל צלם / … / את שמו / ישׂים, / "צלמי," / יאמר –`; `אנליל, / בעל / הצלם הזה`; the oath `אני נשבע: / לא שקרים הם, / אך אמת`.
 Coordinator's decisions: DU in the last curse is GUB `יעמוד`; SAG-GEŠ-RA before its object is a participle, `קוטל`.
 
-**Part 2 (N6 N2 N3 N5, 2026-12-25).** The tables and proposals of `16-כתובות-נרם-סין-ובנו/project.md` are accepted and bind part 3. Above all: `יצא לצבא`; `בין / X / ו־ / Y … למלחמה / חיכה`; `מלחמה / שָׂמוּ (שניהם) / ונאחזו (זה בזה)`; `בדין / אִשְׁתַּר / אנוניתו`; `במלחמה / בGN / את הכישי / ניצח`; the lists `X, / מושל, ממונה / Y;`; `סך הכול n גברים / נכבדים / ו־ / n שבויים / במלחמה / אסר`, ŠUNIGIN ŠUNIGIN `סך כל הסכומים`; `שמע עליו`; `את כולם`; `במלאכת / אִשְׁתַּר`; the curse `כולם יחד / בִּמְאֵרָה / רעה / יָאוֹרוּ אותו!`, `אַל יחזיק! / יאחז! / יתנו לו! / יישרו!`, `בטין ימדוד!`; *redûm* `רדף אחריו`; *gullubum* `גילח`; *kašādum* `השיג`; *tamāʾum* `נשבע`; *lū* (assertive) `אכן`; *ṣerretum* `רסן`; *arratum* `מְאֵרָה`; *perʾum* `חוטר` / *šerʾum* `תלם`; *sakīkum* `טין`; *nakrum* (a man) `נוכרי`; *šanûm* `אחר`; *dunnum* `חוזק`.
+**Part 2 (N6 N2 N3 N5, 2026-12-25).** The tables and proposals of `16-כתובות-נרם-סין-ובנו/project.md` are accepted and bind part 3. Above all: `יצא לצבא`; `בין / X / ו־ / Y … למלחמה / חיכה`; `מלחמה / שָׂמוּ (שניהם) / ונאחזו (זה בזה)`; `בדין / אִשְׁתַּר / אנוניתו`; `במלחמה / בGN / את הכישי / ניצח`; the lists `X, / מושל, ממונה / Y;`; `סך הכול n גברים / נכבדים / ו־ / n שבויים / במלחמה / אסר`, ŠUNIGIN ŠUNIGIN `סך כל הסכומים`; `שמע עליו`; `את כולם`; `במלאכת / אִשְׁתַּר`; the curse `כולם יחד / בִּמְאֵרָה / רעה / יָאוֹרוּ אותו!`, `אַל יחזיק! / יאחז! / יתנו לו! / יישרו!`, `בטין ימדוד!`; *redûm* `רדף אחריו`; *gullubum* `גילח`; *kašādum* `השיג`; *tamāʾum* `נשבע`; *lū* (assertive) `אכן`; *ṣerretum* `רסן`; *arratum* `מְאֵרָה`; *perʾum* `חוטר` / *šerʾum* `תלם`; *sakīkum* `טין`; *nakrum* (a man) `נוכרי`; *šanûm* `אחר`; *dunnum* `עוצמה` (2026-12-25).
 Coordinator's decision: ŠU-DU₈-A of the king's own city or officers is `*החזיק*` (*kullum*), of enemies `אסר`.
 
 **Part 3 (N9 N10 N13 N23 N25 N26, K2 K4 K5 K6, 2026-12-25).** *qiāšum* `נתן במתנה` beside *šarākum* `העניק` (both in N26); *šulputum* `החריב`; *râšum* `ריסק`; *nagbum* of a river `מקור`; *rīmum* `רְאֵם` [cognate]; *pušqum* `מֵצַר`; `אֵל` vocalized before a noun; *u₃* before *baʾūlāti* `ו(מלך) / נתיני`, after K4's Sumerian; *šū-ma* `הוא עצמו`. The names Manium (N13) / Manum (RB.35), and Rīd-Adad (N26, as written; MAD 3 p. 233 corrects the sign to *Rí-iš!-{d}IM*) / Rīš-Adad (RB.31).
@@ -1125,3 +1125,11 @@ Coordinator's decision: ŠU-DU₈-A of the king's own city or officers is `*הח
 **After the reviews (SR, N1; 2026-12-25).** *ištum-ma … -ni* "after" `*אחרי אשר*`; *garāšum* `התקדם` / *guāšum* `*מיהר*`; `מֵסֵב / חזה (לאחור)`; `אֲדוֹנֵי` "lords of", vocalized; *iš₁₁-ni-a-ma* `שָׁנוּ שניהם` also in N2.73. **In N3 `[אָבִי]`, `[שוללם]`, `[דרורם?]` are restorations in the legend's own words**: nothing may be built on them as "kept by the legend"; N2.19 `[אינם]` is a restored negation; the Euphrates (N6.168′) is filled "with them", the chiefs and captives just counted: no line says "the dead". After N2K: `בן זכר משלו / ו־ / שֵׁם משלו / אַל יתנו לו!` (N25, with *-su*; N3 and N5 have no suffix); after `אחרי אשר … ניצח,` the main clause opens `גם את`; K5's *in* NAM-NIR and "god" in N13.45′ are restored: no finding may stand on them.
 
 **After the last reader (2026-12-25; the bare forms are traps in `akkade_tools.py`, MISHEARD).** Always vocalized: `יִנְסְחוּ`, `נָסַח` ("will draft"), `צַלְמִי` ("photograph!"), `צֶלֶם`, `גברים / הִפִּיל` ("the elephant"), `קָשַׁר`, `בְּנִשְׁקֵי`, `בְּסוּגַר`, `מְמוּנֵּי` ("financial"), `בּוֹרוֹת` ("ignorance"), `בְּתִגְרַת`, `עִירָם` ("naked"), `כּוֹנֵן`, `בְּטִין`; at its first place `המַרְטוּ`. Words: `אסיר` (never `אסורים`: "forbidden"), `תפוס` (never `אחוז`: "percent"), `הווזיר שלו`, `גַּל (עפר)`, `הערת הסופר` for a colophon (never `כתובת הסופר`: "the author's address").
+
+## 18. 2026-12-25 harmonization (after Round 13)
+2026-12-25 harmonization (after Round 13): by batch agent K (`../reports/round-13/harmonization-batch-K.md`), with the lead's rulings; one Hebrew per source word across the corpora. Changed lines:
+- *rābiṣum* as an office `נציב` (was `רובץ`): RB.7, ST.13′; the demon, and the god or guardian so called, stays `רוֹבֵץ` [cognate]: CL SB.68, AN III (*rābiṣ kussî*), EN.15, 21.
+- *šakkanakkum* `מצביא` (was `שַׂר`): RB.5. *dunnum* `עוצמה` (was `חוזק`, `עוז`): N3.27–31, RB.8 (one word: the legend quotes the title), ZL.i39, BZ.43.
+- *ḫiāṭu* `חקר` (was `בחן`, which is *barû*'s): ET I.23.
+- *u₃-luḫ-ḫa sud-sud* `המושיט את הַנֵּצֶר` (was `מושיט ומושיט`; a doubled *marû* stem is one Hebrew verb; as Nanše A 181): SHC A7.
+- `הָאֵם` "the mother" vocalized where it opens a line (heard as "whether"): ZL.ii23, SHC B94, SHD 41, 43, SHX 146, UN 15, S.A5.

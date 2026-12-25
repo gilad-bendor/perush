@@ -46,8 +46,9 @@ SECTIONS = [("Genesis", ['בראשית']), ("Exodus", ['שמות']), ("Leviticus
 ORDER = ['EA1', 'EA2', 'EA3', 'EA4', 'SB', 'ET1', 'ET2', 'ET3', 'ET4', 'CL1', 'CL2', 'CL3', 'CL4', 'LC1', 'LC2', 'LZ1', 'LZ2', 'ES', 'AN1', 'AN2', 'AN3', 'AK1', 'AK2', 'RE1', 'ID1', 'SH1', 'SH2', 'SH3', 'UN1', 'KL1', 'RL1', 'S', 'R', 'M', 'N1', 'N2', 'K']
 CL_CH = ['OBI', 'OBII', 'MBA', 'MBB', 'SB']  # the Cuthaean Legend: eBL chapter keys in reading order
 ET_CH = ['OBM', 'OBS', 'MA', 'I', 'II', 'III']  # Etana: eBL chapter keys in reading order
+ALIAS = {'תהילים': 'תהלים', 'קוהלת': 'קהלת', 'יהושוע': 'יהושע', 'דנייאל': 'דניאל'}   # plene spellings used in the notes
 refre = re.compile(r'(%s)[\s\-]+([א-ת]{1,3}):([א-ת]{1,3})' % '|'.join(
-    b.replace(' ', '[ \\-]') for b in sorted(BOOKS, key=len, reverse=True)))
+    b.replace(' ', '[ \\-]') for b in sorted(BOOKS + list(ALIAS), key=len, reverse=True)))
 
 
 def nat(line):
@@ -72,6 +73,7 @@ def refs(cell):
     out = []
     for m in refre.finditer(re.sub(r'`[^`]*`', '', cell)):
         b = re.sub(r'\s+', ' ', m.group(1).replace('-', ' '))
+        b = ALIAS.get(b, b)
         if b in BOOKS:
             out.append((b, gem(m.group(2)), gem(m.group(3)), m.group(2), m.group(3)))
     return out
@@ -101,7 +103,7 @@ def main():
     for proj, path in SOURCES:
         for key, c in tables(path):
             line, sux, heb, bible, tag, com = c[:6]
-            rs = refs(bible)
+            rs = refs(bible) or refs(com)   # a verse named only in the comment
             sec, ref = None, None
             for si, (title, books) in enumerate(SECTIONS):
                 hit = [r for r in rs if r[0] in books]
