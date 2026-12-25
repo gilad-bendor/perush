@@ -1,0 +1,180 @@
+# CTH 255.1, the oath of the courtiers: our composite from the transliterations of TLHdig 0.3 (CC BY 4.0), Round 14 run 3.
+# A row = one line of the lead tablet; label = <paragraph>.<line>, the paragraphs by the tablets' rulings.
+# [ ] = lost in every copy; a sign that another copy preserves stands without brackets, and the note names the copy.
+# Left out by the measured rule (fewer than half of the paragraph's lines are readable): §§4, 5, 7, 8, 9 and the lost lines between them.
+# Lead: KUB 26.1+; copies KUB 26.8, KBo 50.258+, KUB 31.97, KUB 23.67, KUB 22.46.
+label	sec	ms	ms_lines	text	witnesses	note
+1.1	1	KUB 26.1+	{1+2} Vs. I 1	[U]M-MA {m}tu-ud-ḫa-⸢li⸣-ia ⸢LUGAL⸣ GAL LUGAL-iz-zi-aḫ-ḫa-at-wa		
+1.2	1	KUB 26.1+	{1+2} Vs. I 2	[nu]-wa šu-um-me-iš {LÚ.MEŠ}SAG A-NA SAG.DU {D}UTU-ŠI		
+1.3	1	KUB 26.1+	{1+2} Vs. I 3	[še]-er kiš-an li-in-ik-〈tén〉 {D}UTU-ŠI-⸢wa AŠ-ŠUM⸣ EN-UT-TI		
+1.4	1	KUB 26.1+	{1+2} Vs. I 4	[p]a-aḫ-šu-u-e-ni kat-ta-ma-wa DUMU{MEŠ} {D}UTU-ŠI		
+1.5	1	KUB 26.1+	{1+2} Vs. I 5	ḫa-aš-ša ḫa-an-za-aš-ša AŠ-ŠUM EN-ut-ti ⸢pa⸣-aḫ-šu-u-e-ni		
+2.1	2	KUB 26.1+	{1+2} Vs. I 6	šu-um-me-eš-ma-aš ku-i-e-eš {LÚ.MEŠ}SAG nu-uš-ma-⸢aš AN? KI? LU?⸣ x[		
+2.2	2	KUB 26.1+	{1} Vs. I 7	UN{MEŠ}-uš {D}UTU-ŠI-kán šu-um-ma-aš ŠU-aš		
+2.3	2	KUB 26.1+	{1} Vs. I 8	⸢nu⸣ {D}UTU-ŠI pa-aḫ-ḫa-aš-tén kat-ta-ma NUMUN {D}UTU-ŠI pa-aḫ-ḫa-aš-tén		
+2.4	2	KUB 26.1+	{1} Vs. I 9	A-NA {D}UTU-ŠI ŠEŠ{MEŠ} ⸢me-ek-ka₄-uš? A⸣-BI{MEŠ}-ŠU-ia-aš-ši		
+2.5	2	KUB 26.1+	{1} Vs. I 10	me-ek-ka₄-e-eš KUR {URU}ḪA-A[T-TI-kán IŠ-T]U *NUMUN* LUGAL-UT-TI	KBo 50.258+:{3+2} Vs. I 2′!/1′	
+2.6	2	KUB 26.1+	{1} Vs. I 11	šu-wa-an ŠÀ ⸢{URU}ḪA⸣-[AT-TI-kán NUMUN {m}š]u-up-pí-lu-li-u-ma	KUB 26.8:Vs. I 1′	
+2.7	2	KUB 26.1+	{1} Vs. I 12	NUMUN {m}⸢mur-ši⸣-li NUMUN {m}⸢NIR.GÁL NUMUN {m}⸣ḫa-at-tu-ši-li	KUB 26.8:Vs. I 2′	ḫa-at: KUB 26.8 Vs. I 2′
+2.8	2	KUB 26.1+	{1} Vs. I 13	me-ek-ki nu-uš-ma-aš AŠ-ŠUM E[N-U]T-TI ta-ma-a-⸢in⸣	KUB 26.8:Vs. I 3′	
+2.9	2	KUB 26.1+	{1} Vs. I 14	⸢UN⸣-an le-e ku-in-ki še-ek-[t]e-ni	KUB 26.8:Vs. I 4′	
+2.10	2	KUB 26.1+	{1} Vs. I 15	[A]Š-ŠUM EN-UT-TI kat-ta ḫa-aš-š[a] ḫa-⸢an-za-aš⸣-ša	KUB 26.8:Vs. I 5′	ḫa-ša: KUB 26.8 Vs. I 5′
+2.11	2	KUB 26.1+	{1} Vs. I 16	NUMUN {m}tu-ud-ḫa-li-ia-pát pa-aḫ-aš-tén	KUB 26.8:Vs. I 6′	ten: KUB 26.8 Vs. I 6′
+3.1	3	KUB 26.1+	{1} Vs. I 17	⸢ma⸣-a-an-na-za ŠA {D}UTU-ŠI ḪUL-lu k[u-wa-pí] ki-ša-[ri]	KUB 26.8:Vs. I 7′	ki-ša: KUB 26.8 Vs. I 7′
+3.2	3	KUB 26.1+	{1} Vs. I 18	⸢A⸣-NA {D}UTU-ŠI-ma ŠEŠ{MEŠ} me-ek-ka₄-e-eš	KUB 26.8:Vs. I 8′	eš: KUB 26.8 Vs. I 8′
+3.3	3	KUB 26.1+	{1} Vs. I 19	nu a-pa-a-at ku-wa-at-ka₄ i-ia-at-te-ni [nu-kán?] ta-me-e-da-ni	KUB 26.8:Vs. I 9′; KUB 26.8:Vs. I 10′; KUB 31.97:Vs. I 1′	nu: KUB 31.97 Vs. I 1′; restored signs: KUB 26.8 Vs. I 9′, Vs. I 10′
+3.4	3	KUB 26.1+	{1} Vs. I 20	ku-e-da-ni-ik-ki an-da-an pa-it-te-ni	KBo 50.258+:{3+2} Vs. I 4′!/3′; KUB 26.8:Vs. I 10′; KUB 26.8:Vs. I 11′; KUB 31.97:Vs. I 2′	ku: KBo 50.258+ {3+2} Vs. I 4′!/3′; te-ni: KUB 26.8 Vs. I 11′
+3.5	3	KUB 26.1+	{1} Vs. I 21	nu kiš-an me-ma-at-te-ni ku-in-wa-an-na-aš im-ma	KBo 50.258+:{3+2} Vs. I 6′!/5′; KUB 26.8:Vs. I 11′; KUB 26.8:Vs. I 12′	restored signs: KUB 26.8 Vs. I 11′, Vs. I 12′
+3.6	3	KUB 26.1+	{1} Vs. I 22	ša-ra-a du-um-me-e-ni nu-wa-an-na-aš a-pa-a-aš	KUB 26.8:Vs. I 12′; KUB 26.8:Vs. I 13′; KUB 31.97:Vs. I 2′	restored signs: KUB 26.8 Vs. I 13′
+3.7	3	KUB 26.1+	{1} Vs. I 23	Ú-UL im-ma DUMU EN-E-NI nu a-pa-a-aš me-mi-aš	KUB 26.8:Vs. I 13′; KUB 26.8:Vs. I 14′; KUB 31.97:Vs. I 4′	restored signs: KUB 26.8 Vs. I 14′
+3.8	3	KUB 26.1+	{1} Vs. I 24	le-e e-eš-zi AŠ-ŠUM EN-UT-TI kat-ta NUMUN {D}[UTU-ŠI]-pát	KUB 26.8:Vs. I 14′; KUB 26.8:Vs. I 15′	restored signs: KUB 26.8 Vs. I 15′
+3.9	3	KUB 26.1+	{1} Vs. I 25	pa-aḫ-ḫa-aš-tén an-da-kán ta-me-e-d[a]-ni le-e ku-e-da-ni-ik-ki	KBo 50.258+:{3+2} Vs. I 7′!/6′; KUB 26.8:Vs. I 15′; KUB 26.8:Vs. I 16′	restored signs: KUB 26.8 Vs. I 15′, Vs. I 16′; restored signs: KBo 50.258+ {3+2} Vs. I 7′!/6′
+3.10	3	KUB 26.1+	{1} Vs. I 26	[pa]-it-te-ni AŠ-ŠUM EN-UT-TI {D}U[TU-ŠI NUMUN] {D}UTU-ŠI-ia	KBo 50.258+:{3+2+1} Vs. I 9′!/8′/1′; KUB 26.8:Vs. I 17′	restored signs: KUB 26.8 Vs. I 17′
+3.11	3	KUB 26.1+	{1} Vs. I 27	[PAB-aš-té]n ḫu-u-ma-an-da-*az-zi*-ia [	KUB 26.8:Vs. I 18′	
+3.12	3	KUB 26.1+	{1} Vs. I 28	ta-me-e-da-ni-kán UN-ši *an*-d[a-an le-e]	KUB 26.8:Vs. I 23′; KUB 26.8:Vs. II 1′	restored signs: KUB 26.8 Vs. I 23′
+3.13	3	KUB 26.1+	{1} Vs. I 29	[ku-e-da-ni-i]k-ki pa-⸢it-te-ni⸣ [ ]	KUB 26.8:Vs. II 2′	
+6.1	6	KUB 26.1+	{1} Vs. II 10	[ NÍ].TE-ŠU ḫu-u-ma-an GIM-an	KUB 26.8:Vs. II 3′	restored signs: KUB 26.8 Vs. II 3′
+6.2	6	KUB 26.1+	{1} Vs. II 11	[ šu]-um-ma-aš A-NA {LÚ.MEŠ}SAG ŠU-i	KBo 50.258+:{3+2+1} Vs. I 9′!/8′/1′; KUB 26.8:Vs. II 4′	restored signs: KUB 26.8 Vs. II 4′
+6.3	6	KUB 26.1+	{1} Vs. II 12	[ ] ku-it GIM-an uš-ket₉-te-ni	KUB 26.8:Vs. II 5′	restored signs: KUB 26.8 Vs. II 5′
+6.4	6	KUB 26.1+	{1} Vs. II 13	[nu]-za me-mi-an pa-ra-a le-e ku-e-da-ni-ik-⸢ki⸣	KUB 26.8:Vs. II 6′; KUB 31.97:Vs. I 5′	za-me: KUB 31.97 Vs. I 5′; restored signs: KUB 26.8 Vs. II 6′
+6.5	6	KUB 26.1+	{1} Vs. II 14	[me-ma]-at-te-ni zi-la-du-wa ku-it-ma-an	KBo 50.258+:{3+2+1} Vs. I 9′!/8′/1′; KUB 26.8:Vs. II 7′	restored signs: KUB 26.8 Vs. II 7′
+6.6	6	KUB 26.1+	{1} Vs. II 15	[šu-me]-el UD-za GAM NÉ-EŠ DINGIR-LIM-at GAR-⸢ru⸣	KUB 26.1+:{1} Vs. II 47′; KUB 26.8:Vs. II 8′	restored signs: KUB 26.8 Vs. II 8′
+10.1	10	KUB 26.1+	{1} Vs. II 48′	[nu šu-um-ma-aš] {LÚ.MEŠ}SAG ku-it nu-kán {D}UTU-ŠI	KUB 26.8:Vs. II 9′	
+10.2	10	KUB 26.1+	{1} Vs. II 49′	[ku-in-ki ku]-⸢e⸣-da-ni-ik-ki A-NA INIM{MEŠ}		
+10.3	10	KUB 26.1+	{1} Vs. II 50′	[u-i-iš-ke-m]i nu-kán INIM{MEŠ} {D}UTU-ŠI wa!-aḫ-nu-ši		
+10.4	10	KUB 26.1+	{1} Vs. II 51′	[na-aš-ma-ká]n a-pé-e-el INIM{MEŠ} wa-aḫ-nu-ši		
+10.5	10	KUB 26.1+	{1} Vs. II 52′	[na-at ta]-me-um-ma-an i-ia-ši	KBo 50.258+:{3+1} Vs. I 11′!/3′	
+10.6	10	KUB 26.1+	{1} Vs. II 53′	[nu-uš-ši a-pa]-⸢a⸣-aš me-mi-aš GAM NÉ-EŠ DINGIR-LIM [GAR-r]u	KBo 50.258+:{3+1} Vs. I 11′!/3′; KUB 31.97:Vs. I 6′	
+11.1	11	KUB 26.1+	{1} Vs. II 54′	na-aš-m[a k]i-i ku-it INIM MUD [ki-ša-ri?		
+11.2	11	KUB 26.1+	{1} Vs. II 55′	ARAD{MEŠ}-mu-⸢kán⸣ ku-i-e-eš GAM-an ne-[ia-an-ta-at]		
+11.3	11	KUB 26.1+	{1} Vs. II 56′	na-at ma-a-an ka-ru-ú ku-i[š-ki iš-dam-ma-aš-ta]		
+11.4	11	KUB 26.1+	{1} Vs. II 57′	A-NA {D}UTU-ŠI-ma-at Ú-UL m[e-ma-i]	KBo 50.258+:{3+1} Vs. I 12′!/4′	
+11.5	11	KUB 26.1+	{1} Vs. II 58′	GAM NÉ-EŠ DINGIR-LIM-at ki-i[t-ta-ru]		
+12.1	12	KUB 26.1+	{1} Vs. II 59′	e-ni-ia ku-it ut-tar ma[r?-		
+12.2	12	KUB 26.1+	{1} Vs. II 60′	ku-it lu-ut-ti-ia-za an-da [	KBo 50.258+:{1} Vs. I 10′	
+12.3	12	KUB 26.1+	{1} Vs. II 61′	na-an ku-iš ša-ak-ta n[a-		
+12.4	12	KUB 26.1+	{1} Vs. II 62′	ki-nu-un ku-iš-ki EGIR-an-da [		
+12.5	12	KUB 26.1+	{1} Vs. II 63′	me-ma-i-ma-an Ú-UL na-[at GAM NÉ-EŠ DINGIR-LIM]		
+12.6	12	KUB 26.1+	{1} Vs. II 64′	ki-it-ta-r[u]		
+13.1	13	KUB 26.1+	{1} Rs. III 1	ku-u-uš-ša ku-i-e-eš UNsic{ME[Š}?		
+13.2	13	KUB 26.1+	{1} Rs. III 2	na-aš {D}UTU-ŠI EGIR-pa pí-x[		
+13.3	13	KUB 26.1+	{1} Rs. III 3	a-aš-šu-u-wa-an-za ku-e-da-ni-[	KBo 50.258+:{1} Vs. I 10′; KUB 26.8:Vs. II 10′	
+13.4	13	KUB 26.1+	{1} Rs. III 4	{LÚ}a-ra-aš e-eš-ta n[a-		
+13.5	13	KUB 26.1+	{1} Rs. III 5	EGIR *GAM kar!?*-aš-du nu-za-kán [		
+13.6	13	KUB 26.1+	{1} Rs. III 6	GIM-an GÍR ZABAR a[r-	KUB 26.8:Vs. II 11′	
+13.7	13	KUB 26.1+	{1} Rs. III 7	a-pa-a-aš-ma-za-kán ⸢A⸣-[		
+13.8	13	KUB 26.1+	{1} Rs. III 8	ar-ḫa ⸢uš-ke⸣-e[t?		
+13.9	13	KUB 26.1+	{1} Rs. III 9	a-ša-an-du n[u-		
+13.10	13	KUB 26.1+	{1} Rs. III 10	le-e ku-iš-[ki		
+14.1	14	KUB 26.1+	{1} Rs. III 11	šu-me-eš-ma ku-i-e-[eš k]u-⸢i-e-eš(?)⸣ x[		
+14.2	14	KUB 26.1+	{1} Rs. III 12	nu-uš-ma-aš ḫu-u-ma-a[n- ]-⸢e-eš⸣		
+14.3	14	KUB 26.1+	{1} Rs. III 13	nu A-NA {D}UTU-ŠI ḫ[u]-⸢u-ma-an-te⸣-eš-pát pé-ra-an		
+14.4	14	KUB 26.1+	{1} Rs. III 14	ḫu-u-i-⸢ia-an⸣-te-eš ⸢e⸣-eš-tén ma-a-an UD{KAM}	KBo 50.258+:{1} Vs. I 13′	
+14.5	14	KUB 26.1+	{1} Rs. III 15	A-BI-ŠU AMA-⸢ŠU⸣ ku-e-da-ni-ik-ki GÍD.DA-aš		
+14.6	14	KUB 26.1+	{1} Rs. III 16	nu-za ku-it GIM-an ki-ša-ri nu a-pa-a-at		
+14.7	14	KUB 26.1+	{1} Rs. III 17	ku-iš-ki me-ma-i le-en-ga-nu-ut-wa-mu ku-iš		
+14.8	14	KUB 26.1+	{1} Rs. III 18	nu-wa ka-ru-ú 𒑱ḫal-li-ia ú-e-eḫ-ta-at		
+14.9	14	KUB 26.1+	{1} Rs. III 19	nu-wa-ra-at Ú-UL nam-ma ku-it-ki		
+14.10	14	KUB 26.1+	{1} Rs. III 20	nu-wa-za ke-e INIM{MEŠ} ke-e-da-ni me-e-ḫu-ni		
+14.11	14	KUB 26.1+	{1} Rs. III 21	pa-ra-a nam-ma me-ma-aḫ-ḫi nu ku-it-ma-an	KUB 31.97:Vs. I 7′	
+14.12	14	KUB 26.1+	{1} Rs. III 22	a-pé-e-el UD{KAM}-za ku-it-ma-na-aš a-ki		
+14.13	14	KUB 26.1+	{1} Rs. III 23	ŠA {D}UTU-ŠI-ma ku-it NÍ.TE-ŠU ZI {D}UTU-ŠI-ia		
+14.14	14	KUB 26.1+	{1} Rs. III 24	na-at-za pa-ra-a le-e ku-iš-ki		
+14.15	14	KUB 26.1+	{1} Rs. III 25	ku-e-da-ni-ik-ki me-ma-i		
+15.1	15	KUB 26.1+	{1} Rs. III 26	na-aš-ma-at ku-it im-⸢ma⸣ ku-i[t] ḪUL-lu		
+15.2	15	KUB 26.1+	{1} Rs. III 27	ŠA ZI {D}UTU-ŠI zi-ik-ma-at ša-ak-ti	KUB 26.8:Rs. III 1′	
+15.3	15	KUB 26.1+	{1} Rs. III 28	na-at pa-ra-a ar-mi-iz-zi-ia-ši nu kiš-an me-ma-at-ti		
+15.4	15	KUB 26.1+	{1} Rs. III 29	ke-e-da-ni-wa UD{KAM} ú-uk ku-e-da-ni ša-ak-la-a-i		
+15.5	15	KUB 26.1+	{1} Rs. III 30	Ú-UL! ar-ḫa-ḫa-at nu-wa-ra-at-mu Ú-UL		
+15.6	15	KUB 26.1+	{1} Rs. III 31	wa-aš-túl na-at GAM NÉ-EŠ DINGIR-LIM GAR-ru		
+16.1	16	KUB 26.1+	{1} Rs. III 32	⸢na⸣-aš-ma šu-⸢um⸣-ma-aš ku-it {LÚ.MEŠ}SAG x[ ]	KUB 26.8:Rs. III 2′; KUB 31.97:Vs. I 8′	
+16.2	16	KUB 26.1+	{1} Rs. III 33	⸢IT⸣-TI DUMU{MEŠ}.LUGAL BE-LU{ḪI.A} A-NA INIM a-ra-aḫ-zé-na-aš		
+16.3	16	KUB 26.1+	{1} Rs. III 34	⸢ta⸣-pár-ri-ia GAM-an u-i-iš-ke-mi		
+16.4	16	KUB 26.1+	{1} Rs. III 35	nu-kán INIM LUGAL le-e wa-aḫ-nu-ut-te-ni		
+16.5	16	KUB 26.1+	{1} Rs. III 36	GAM NÉ-EŠ DINGIR-LIM-at GAR-ru		
+17.1	17	KUB 26.1+	{1} Rs. III 37	na-aš-ma-*kán A-NA* {D}UTU-ŠI a-aš-šu-wa-an-ni ku-iš-ki		
+17.2	17	KUB 26.1+	{1} Rs. III 38	⸢an-da-an⸣ ne-an-za tu-⸢uk⸣-ma-kán ŠA {D}UTU-ŠI {LÚ}KÚR-aš		
+17.3	17	KUB 26.1+	{1} Rs. III 39	EGIR-pa ⸢UGU da⸣-a-i a-ši-wa-kán PA-AN *{D}UTU*-ši		
+17.4	17	KUB 26.1+	{1} Rs. III 40	la-ak-nu-ut zi-ik-⸢ma⸣-a[t? i?-i]a?-ši		
+17.5	17	KUB 26.1+	{1} Rs. III 41	na-an-kán la-ak-nu-š[i] na-aš-m[a] ⸢tu-uk⸣ ku-iš-ki ḪUL-lu-uš		
+17.6	17	KUB 26.1+	{1} Rs. III 42	PA-NI {D}UTU-ŠI-ma-aš *SI×SÁ*-[a]n-za zi-⸢ik⸣-ma-an-⸢kán⸣	KUB 26.8:Rs. III 3′; KUB 26.8:Rs. III 4′	
+17.7	17	KUB 26.1+	{1} Rs. III 43	in-na-ra-a *la*-ak-nu-ši nu-uš-ši-kán ḫu-wa-ap-ti ku-it-ki	KUB 26.8:Rs. III 4′; KUB 26.8:Rs. III 5′	
+17.8	17	KUB 26.1+	{1} Rs. III 44	nu-ut-ták-kán ku-u-uš DINGIR{MEŠ} ḫar-ni-in-kán-du	KUB 26.8:Rs. III 6′	
+18.1	18	KUB 26.1+	{1} Rs. III 45	šu-um-ma-aš-ma-aš ku-i-e-eš {LÚ.MEŠ}SAG ḫu-u-da-ak	KUB 26.8:Rs. III 7′	
+18.2	18	KUB 26.1+	{1} Rs. III 46	ka-a e-eš-tén nu-uš-ma-aš {D}UTU-ŠI ku-it	KUB 26.8:Rs. III 8′	
+18.3	18	KUB 26.1+	{1} Rs. III 47	le-en-ga-nu-nu-un ma-a-an-wa-kán ŠA {D}UTU-ŠI	KUB 26.8:Rs. III 9′	
+18.4	18	KUB 26.1+	{1} Rs. III 48	⸢ḪUL-lu⸣-un me-mi-⸢an⸣ na-aš-ma GÙB-tar ku-e-da-ni-ik-ki	KBo 50.258+:{1} Vs. I 14′; KUB 26.8:Rs. III 10′	
+18.5	18	KUB 26.1+	{1} Rs. III 49	an-da [i]š-⸢dam⸣-ma-aš-⸢*te⸣-ni 〈〈NI〉〉* nu-wa-*ra*-an A-NA {D}UTU-ŠI	KUB 26.8:Rs. III 11′	an-da: KUB 26.8 Rs. III 11′
+18.6	18	KUB 26.1+	{1} Rs. III 50	me-m[i-iš-tén] šu-um-ma-aš-ma ku-it GIM-an	KUB 26.8:Rs. III 12′	šu: KUB 26.8 Rs. III 12′
+18.7	18	KUB 26.1+	{1} Rs. III 51	iš-dam-ma-aš-tén na-at A-NA {D}UTU-ŠI Ú-UL	KUB 26.8:Rs. III 13′	
+18.8	18	KUB 26.1+	{1} Rs. III 52	me-ma-at-te-ni ⸢na⸣-at GAM NÉ-EŠ DINGIR-LIM GAR-ru	KUB 26.8:Rs. III 14′	
+19.1	19	KUB 26.1+	{1} Rs. III 53	ki-nu-na-aš-ma-aš Ú-UL ku-i-e-eš ka-a ⸢e⸣-eš-tén	KBo 50.258+:{4} Rs. III 2′; KBo 50.258+:{3} Rs. IV 1′; KUB 26.8:Rs. III 15′	
+19.2	19	KUB 26.1+	{1} Rs. III 54	nu-kán 1-e-da le-*en*-⸢ik⸣-tén nu-kán ma-a-an	KUB 26.8:Rs. III 16′	
+19.3	19	KUB 26.1+	{1} Rs. III 55	ŠA {D}UTU-ŠI ku-e-da-ni-ik-ki ḪUL-lu an-da	KUB 26.8:Rs. III 17′	
+19.4	19	KUB 26.1+	{1} Rs. III 56	iš-dam-ma-aš-te-ni na-at le-e mu-⸢un-na⸣-et-te-ni		
+19.5	19	KUB 26.1+	{1} Rs. III 57	GAM NÉ-EŠ DINGIR-LIM-at GAR-ru		
+20.1	20	KUB 26.1+	{1} Rs. III 58	A-NA {D}UTU-ŠI-ia ŠEŠ{MEŠ}-ŠU me!-ek-ka₄-uš		
+20.2	20	KUB 26.1+	{1} Rs. III 59	pa-ra-a ŠEŠ{MEŠ}-uš-ša-mu me-ek-ka₄-e-eš		
+20.3	20	KUB 26.1+	{1} Rs. III 60	LUGAL{MEŠ} a-ra-aḫ-zé-nu-uš-ša me-ek-ka₄-uš		
+20.4	20	KUB 26.1+	{1} Rs. III 61	šu-⸢um-ma⸣-aš-ma ku-i-e-eš {LÚ.MEŠ}SAG		
+20.5	20	KUB 26.1+	{1} Rs. III 62	nu-za pa-⸢ra⸣-a ku-⸢in⸣-ki ku-e-da-ni-ik-ki		
+20.6	20	KUB 26.1+	{1} Rs. III 63	u-i-ia-mi a-pa-a-aš-ma-an SIG₅-aḫ-ḫi		
+20.7	20	KUB 26.1+	{1} Rs. III 64	a-pa-a-*aš*-ma 〈〈*AŠ*〉〉 KA×U-iš du-wa-ar-na-a-i		
+20.8	20	KUB 26.1+	{1} Rs. III 65	nu-uš-ši INIM{MEŠ} *LUGAL pa-ra-a* me-⸢ma-i⸣		
+20.9	20	KUB 26.1+	{1} Rs. III 66	na-at GAM NÉ-EŠ DINGIR-LIM [GAR-ru]		
+20.10	20	KUB 26.1+	{1} Rs. IV 1	[n]a-aš-ma a-⸢pé⸣-el ku-⸢it⸣-ki GÙB-tar ⸢a-uš-zi⸣		
+20.11	20	KUB 26.1+	{1} Rs. IV 2	na-at mu-un-na-a-zi GAM NÉ-EŠ DINGIR-LIM-at GAR-ru		
+21.1	21	KUB 26.1+	{1} Rs. IV 3	na-aš-ma ki-i ku-it LÚ{MEŠ} {URU}ḪA-AT-⸢TI⸣ e-eš-ša-an-zi		
+21.2	21	KUB 26.1+	{1} Rs. IV 4	[nu]-za ŠA {D}UTU-ŠI EN-ma-an-ni EGIR-an ar-ḫa		
+21.3	21	KUB 26.1+	{1} Rs. IV 5	[t]a-me-⸢el⸣ UN-aš EN-UT-TA i-la-li-ia-zi		
+21.4	21	KUB 26.1+	{1} Rs. IV 6	na-at GAM NÉ-EŠ DINGIR-LIM ki-it-ta-ru		
+22.1	22	KUB 26.1+	{1} Rs. IV 7	na-aš-ma-kán {LÚ}a-ra-aš {LÚ}a-ri an-da Š[A] {D}UTU-ŠI	KUB 31.97:Rs. IV 1′	
+22.2	22	KUB 26.1+	{1} Rs. IV 8	[k]u-in-ki ḪUL-lu-un me-mi-an iš-dam-ma-aš-zi	KUB 31.97:Rs. IV 2′	
+22.3	22	KUB 26.1+	{1} Rs. IV 9	[n]a-an-kán ḫa-an-ti-i Ú-UL ti-ia-zi	KUB 31.97:Rs. IV 3′	
+22.4	22	KUB 26.1+	{1} Rs. IV 10	GAM NÉ-EŠ DINGIR-LIM GAR-ru	KUB 31.97:Rs. IV 4′	gam: KUB 31.97 Rs. IV 4′
+23.1	23	KUB 26.1+	{1} Rs. IV 11	[n]a-aš-ma ma-a-an me-mi-aš ku-iš-ki e-eš-zi	KUB 31.97:Rs. IV 5′	
+23.2	23	KUB 26.1+	{1} Rs. IV 12	na-aš-ma-aš 𒑱ku-ni-iš-*ta*-ia-al-li-iš-pát ku-iš-ki	KBo 50.258+:{3} Rs. IV 2′; KUB 26.8:Rs. IV 1′; KUB 31.97:Rs. IV 6′	na-aš: KUB 26.8 Rs. IV 1′
+23.3	23	KUB 26.1+	{1} Rs. IV 13	na-[a]š-ma-aš ŠA MUNUS-ti {D}UTU-ŠI-ma-at-ta pu-nu-uš-mi	KBo 50.258+:{3} Rs. IV 3′; KUB 31.97:Rs. IV 7′	na: KBo 50.258+ {3} Rs. IV 3′
+23.4	23	KUB 26.1+	{1} Rs. IV 14	na-an ⸢le⸣-e ša-an-na-at-ti me-mi-an	KBo 50.258+:{3} Rs. IV 4′; KUB 26.8:Rs. IV 2′; KUB 31.97:Rs. IV 8′	na-an: KUB 26.8 Rs. IV 2′
+23.5	23	KUB 26.1+	{1} Rs. IV 15	nu-za-kán {D}UTU-ŠI pé-ra-an ku-ut-ru-wa-aḫ	KBo 50.258+:{3} Rs. IV 5′; KUB 26.8:Rs. IV 3′; KUB 31.97:Rs. IV 9′	nu-za-kan: KUB 26.8 Rs. IV 3′
+23.6	23	KUB 26.1+	{1} Rs. IV 16	me-mi-ia-ni-ia-mu ku-e-da-ni pu-nu-uš-šer	KBo 50.258+:{3} Rs. IV 6′; KUB 26.8:Rs. IV 4′; KUB 31.97:Rs. IV 10′	restored signs: KUB 26.8 Rs. IV 4′
+23.7	23	KUB 26.1+	{1} Rs. IV 17	[nu-wa-ra-a]š me-mi-aš-pát 𒑱ku-ni-iš-ta-ia-al-li-iš	KUB 26.8:Rs. IV 5′; KUB 31.97:Rs. IV 11′	
+23.8	23	KUB 26.1+	{1} Rs. IV 18	am-mu-uk-[m]a-wa pu-nu-uš-šer ku-it nu-wa-ra-an	KBo 50.258+:{3} Rs. IV 7′; KUB 26.8:Rs. IV 6′; KUB 31.97:Rs. IV 12′; KUB 31.97:Rs. IV 13′	am-mu: KBo 50.258+ {3} Rs. IV 7′; uk: KUB 26.8 Rs. IV 6′
+23.9	23	KUB 26.1+	{1} Rs. IV 19	me-ma-aḫ-ḫi [Z]I-aš-ma ša-an-nu-um-mar le-e e-eš-zi	KBo 50.258+:{3} Rs. IV 8′; KUB 26.8:Rs. IV 7′; KUB 31.97:Rs. IV 13′; KUB 31.97:Rs. IV 14′	me: KUB 31.97 Rs. IV 13′; ma-aḫ-ḫi: KUB 26.8 Rs. IV 7′
+24.1	24	KUB 26.1+	{1} Rs. IV 20	ma-a-an-na-ad-du-za {D}UTU-ŠI ku-e-da-ni-ik-〈ki〉 me-mi-ia-ni	KBo 50.258+:{3} Rs. IV 9′; KUB 23.67:1′; KUB 23.67:2′; KUB 26.8:Rs. IV 8′	ma-a-an: KBo 50.258+ {3} Rs. IV 9′; na-ad: KUB 26.8 Rs. IV 8′
+24.2	24	KUB 26.1+	{1} Rs. IV 21	pa-ra-a u-i-ia-mi na-aš-ma-at-ta tu-e-el	KBo 50.258+:{3} Rs. IV 10′; KUB 23.67:2′; KUB 26.8:Rs. IV 9′	restored signs: KUB 23.67 2′
+24.3	24	KUB 26.1+	{1} Rs. IV 22	ku-e-da-ni-ik-ki *me-mi-ni* pu-nu-uš-mi	KBo 50.258+:{3+4} Rs. IV 11′/Rs. IV 1′; KUB 23.67:3′; KUB 26.8:Rs. IV 10′	ku-e-da: KUB 26.8 Rs. IV 10′; ni-ik: KUB 23.67 3′
+24.4	24	KUB 26.1+	{1} Rs. IV 23	na-an le-⸢e⸣ ša-an-na-at-ti na-aš-*ma-kán ut-tar*	KBo 50.258+:{3+4} Rs. IV 11′/Rs. IV 1′; KBo 50.258+:{3+4} Rs. IV 12′/Rs. IV 2′; KUB 23.67:4′; KUB 23.67:5′; KUB 26.8:Rs. IV 11′	na-an-le: KUB 26.8 Rs. IV 11′
+24.5	24	KUB 26.1+	{1} Rs. IV 24	ku-e-da-ni-[i]k-ki *mar*-ki-ia-mi nu-uš-ši me-ma-aḫ-ḫi	KBo 50.258+:{3+4} Rs. IV 12′/Rs. IV 2′; KBo 50.258+:{3+4} Rs. IV 13′/Rs. IV 3′; KUB 23.67:5′; KUB 23.67:6′; KUB 26.8:Rs. IV 12′	restored signs: KUB 26.8 Rs. IV 12′
+24.6	24	KUB 26.1+	{1} Rs. IV 25	le-e-wa-ra-[a]t nam-ma ku-wa-pí-ik-ki i-ia-ši	KBo 50.258+:{3+4} Rs. IV 13′/Rs. IV 3′; KUB 23.67:6′; KUB 23.67:7′; KUB 26.8:Rs. IV 13′	restored signs: KUB 26.8 Rs. IV 13′
+24.7	24	KUB 26.1+	{1} Rs. IV 26	a-pa-a-aš [P]A-NI {D}UTU-ŠI me-ma-i Ú-UL-wa-ra-at	KBo 50.258+:{3+4} Rs. IV 14′/Rs. IV 4′; KUB 26.8:Rs. IV 14′	restored signs: KUB 26.8 Rs. IV 14′
+24.8	24	KUB 26.1+	{1} Rs. IV 27	[i-ia-mi E]GIR-az-ma-at i-ia-zi	KBo 50.258+:{4} Rs. IV 5′; KUB 26.8:Rs. IV 15′	
+24.9	24	KUB 26.1+	{1} Rs. IV 28	GAM NÉ-EŠ DINGIR-LIM GAR-ru	KBo 50.258+:{4} Rs. IV 5′	restored signs: KBo 50.258+ {4} Rs. IV 5′
+25.1	25	KUB 26.1+	{1} Rs. IV 29	[I-NA] É{MEŠ}-KU-[NU?-m]a-*aš-ma-aš* ku-it MUNUS{MEŠ} tar-na-an e-eš-*du*	KBo 50.258+:{4} Rs. IV 6′; KUB 26.8:Rs. IV 16′	e-meš-ku: KUB 26.8 Rs. IV 16′
+25.2	25	KUB 26.1+	{1} Rs. IV 30	ki-i-ma ku-[it] É LUGAL na-*aš* ma-a-an ku-iš im-ma ku-iš	KBo 50.258+:{4} Rs. IV 7′; KUB 26.8:Rs. IV 17′	restored signs: KUB 26.8 Rs. IV 17′
+25.3	25	KUB 26.1+	{1} Rs. IV 31	[MUNUS-TUM ŠA É] LUGAL ma-a-na-aš {MUNUS}SUḪUR.LA₅ ma-a-na-aš	KUB 26.8:Rs. IV 18′	
+25.4	25	KUB 26.1+	{1} Rs. IV 32	EL-LU nu-za [ma?-a?-a]n ša-ak-ta ku-iš-ki ku-in-ki	KUB 26.8:Rs. IV 19′	restored signs: KUB 26.8 Rs. IV 19′
+25.5	25	KUB 26.1+	{1} Rs. IV 33	ki-nu-un-[ma-an-za-a]n-kán Ú-UL EGIR GAM kar-aš-zi	KUB 26.8:Rs. IV 20′	ki-nu-un: KUB 26.8 Rs. IV 20′
+25.6	25	KUB 26.1+	{1} Rs. IV 34	[ ]x *ar*-ḫa iš-dam-ma-aš-ša-an-zi		
+25.7	25	KUB 26.1+	{1} Rs. IV 35	[ ]x ke-e-ez-za-kán *UD*{KAM}-za ar-ḫa ta-me-e-[d]a-ni		
+25.8	25	KUB 26.1+	{1} Rs. IV 36	[A-NA MUNUS-TIM(?) ŠA? É L]UGAL ma-ni-in-ku-wa-an	KUB 26.8:Rs. IV 23′	
+25.9	25	KUB 26.1+	{1} Rs. IV 37	[ pa-iz-z]i GAM NÉ-EŠ DINGIR-LIM GAR-ru	KUB 26.8:Rs. IV 24′	
+26.1	26	KUB 26.1+	{1} Rs. IV 38	[ma-a-an-na-kán {L]Ú}⸢a⸣-ra-an-ma ku-iš Ú-UL ḫa-an-⸢ti-i⸣	KUB 26.8:Rs. IV 25′	
+26.2	26	KUB 26.1+	{1} Rs. IV 39	[ti-ia-zi] {D}UTU-ŠI-ma-at iš-dam-ma-aš-mi	KUB 26.8:Rs. IV 26′	
+26.3	26	KUB 26.1+	{1} Rs. IV 40	[na-an pu-nu-u]š-mi na-at-mu-kán le-e ša-an-na-a-i	KUB 26.8:Rs. IV 27′	
+26.4	26	KUB 26.1+	{1} Rs. IV 41	[ma-a-an-n]a-at ša-an-na-a-i-ma GAM NÉ-EŠ DINGIR-LIM GAR-ru	KUB 26.8:Rs. IV 28′	
+27.1	27	KUB 26.1+	{1} Rs. IV 42	[ma-a-an-m]a ma-ni-in-ku-wa-an-ma ku-iš-ki	KUB 26.8:Rs. IV 29′	
+27.2	27	KUB 26.1+	{1} Rs. IV 43	[ku-e-da-n]i-ik-ki pa-iz-zi {LÚ}a-ra-aš-ma-an-kán	KUB 26.8:Rs. IV 30′	
+27.3	27	KUB 26.1+	{1} Rs. IV 44	[EGIR-an]-da a-uš-zi na-an-kán ḫa-an-ti-i	KUB 26.8:Rs. IV 31′	
+27.4	27	KUB 26.1+	{1} Rs. IV 45	[Ú-UL] ti-ia-zi na-at GAM NÉ-EŠ DINGIR-LIM GAR-ru	KUB 26.8:Rs. IV 32′	
+28.1	28	KUB 26.1+	{1} Rs. IV 46	na-aš-ma-za ki-i MA-MÌ-TUM še-ek-nu-uš pí-ip-pu-wa-ar	KUB 26.8:Rs. IV 33′	restored signs: KUB 26.8 Rs. IV 33′
+28.2	28	KUB 26.1+	{1} Rs. IV 47	ku-iš-ki i-ia-zi na-aš-ma-za-at ar-ḫa	KBo 22.46:1′; KUB 26.8:Rs. IV 34′	restored signs: KUB 26.8 Rs. IV 34′
+28.3	28	KUB 26.1+	{1} Rs. IV 48	⸢a-ni-ia-zi⸣ *GAM* NÉ-EŠ DINGIR-LIM GAR-ru	KUB 26.8:Rs. IV 35′	
+29.1	29	KUB 26.1+	{1} Rs. IV 49	na-aš-ma ki-i ku-iš-ki me-ma-i ke-e-⸢da⸣-ni-wa-⸢kán⸣ tup-pí	KBo 22.46:2′; KUB 26.8:Rs. IV 36′	
+29.2	29	KUB 26.1+	{1} Rs. IV 50	ke-e INIM{MEŠ} Ú-UL GAR-ri nu-wa-ra-at-mu-kán	KBo 22.46:3′; KUB 26.8:Rs. IV 37′	
+29.3	29	KUB 26.1+	{1} Rs. IV 51	pa-ra-a tar-na-an e-eš-du nu a-pa-a-aš me-mi-aš	KBo 22.46:4′; KUB 26.8:Rs. IV 38′	
+29.4	29	KUB 26.1+	{1} Rs. IV 52	le-e e-eš-zi ku-it im-ma ku-it *𒀹*ku-ku-pa-la-tar	KBo 22.46:5′; KUB 26.8:Rs. IV 39′	
+29.5	29	KUB 26.1+	{1} Rs. IV 53	GAM NÉ-EŠ DINGIR-LIM GAR-ru	KBo 22.46:5′; KUB 26.8:Rs. IV 40′	
+col1	col	KUB 26.1+	{1} Rs. IV 54	DUB.1-PU ŠA MA-MÌ-TI	KBo 22.46:6′; KUB 26.8:Rs. IV 41′	
+col2	col	KUB 26.1+	{1} Rs. IV 55	I-NA {URU}u-uš-ša	KUB 26.8:Rs. IV 41′	
+col3	col	KUB 26.1+	{1} Rs. IV 56	ŠA {LÚ.MEŠ}SAG	KUB 26.8:Rs. IV 42′	

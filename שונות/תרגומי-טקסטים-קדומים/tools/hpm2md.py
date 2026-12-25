@@ -12,6 +12,7 @@ Two kinds are read:
              format as BESRIT (ED = "E. Rieken et al.", LG = DE).
   - GEBET  : the "Hymnen und Gebete" editions (Rieken et al., txhet_gebet; 2026-12-21, Round 10 run 4): the same format.
   - HIST   : the "Historische Texte" editions (Stivala, Miller, txhet_hist; 2026-12-23, Round 12 run 3): the same format.
+  - KE     : the "Königserlässe" editions (no editor named, txhet_ke; 2026-12-25, Round 14 run 3): the same format.
   - HDIVT  : the divination editions (txhet_hdivt; 2026-12-23, Round 11 run 4): one partitur page, CHIL's format.
 
 Usage (run with python3 -I):
@@ -21,6 +22,7 @@ Usage (run with python3 -I):
   hpm2md.py fetch GEBET "CTH 378.1" OUTDIR "E. Rieken et al." DE
   hpm2md.py fetch HIST "CTH 81" OUTDIR "G. Stivala" DE
   hpm2md.py fetch HDIVT "CTH 566" OUTDIR
+  hpm2md.py fetch KE "CTH 272" OUTDIR "" DE
   hpm2md.py parse OUTDIR                              # OUTDIR/edition.json + reading-edition.md + translation-rank3.md
 
 edition.json: {"kind", "cth", "citation", "sections": [{"id","title","hl"}], "clauses": [{"n","sec","master",
@@ -76,7 +78,7 @@ def fetch(kind, cth, out, ed="", lg="DE"):
         for page in ("partitur", "intro"):
             get(f"{BASE}txhet_hdivt/{page}.php?xst={x}&lang=DE", os.path.join(raw, page + ".html"))
     else:
-        proj = {"BESRIT": "txhet_besrit", "MYTH": "txhet_myth", "GEBET": "txhet_gebet", "HIST": "txhet_hist"}[kind]
+        proj = {"BESRIT": "txhet_besrit", "MYTH": "txhet_myth", "GEBET": "txhet_gebet", "HIST": "txhet_hist", "KE": "txhet_ke"}[kind]
         e = urllib.parse.quote(ed)
         x = urllib.parse.quote(cth)
         intro = get(f"{BASE}{proj}/intro.php?xst={x}&prgr=&lg={lg}&ed={e}", os.path.join(raw, "intro.html"))

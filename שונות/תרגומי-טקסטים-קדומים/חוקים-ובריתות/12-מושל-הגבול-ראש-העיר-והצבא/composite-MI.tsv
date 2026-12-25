@@ -1,0 +1,51 @@
+# CTH 259, Tudḫaliya's instructions to the army: our composite from the transliterations of TLHdig 0.3 (CC BY 4.0), Round 14 run 3.
+# A row = one line of the lead tablet; label = <paragraph>.<line>, the paragraphs by the tablets' rulings.
+# [ ] = lost in every copy; a sign that another copy preserves stands without brackets, and the note names the copy.
+# Left out by the measured rule (fewer than half of the paragraph's lines are readable): the lost columns ii and iii.
+# Lead: KUB 13.20, the only copy that keeps connected text. The paragraph on fugitives in KUB 26.17+ is another text.
+label	sec	ms	ms_lines	text	witnesses	note
+1.1	1	KUB 13.20	Vs. I 1	[A-NA {LÚ}]BE-EL [MAD]-GAL₉-TI-⸢ma?⸣-aš-kán ku-e-da-ni an-da {LÚ}SIG₅ la-aḫ-ḫi-ma-aš Ú-UL pa-a-an-za {LÚ}BE-EL MA-AD-GAL₉-TUM-ma-[an]	KBo 50.268+:{1} Vs. I 8″; KBo 50.268+:{2} Vs. 4′; KBo 50.268+:{2} Vs. 5′; KUB 26.11:Vs. I 3′; KUB 26.11:Rs. IV 6′; KUB 26.11:Rs. IV 7′	restored signs: KUB 26.11 Rs. IV 6′, Rs. IV 7′; gal-tum-ma: KBo 50.268+ {2} Vs. 5′
+1.2	1	KUB 13.20	Vs. I 2	[ ma-aḫ-ḫa]-an iš-ta-ma-aš-zi na-an e-ep-du na-an I-NA É.GAL-LIM up-pa-ú da-a-i-ma-az	KBo 50.268+:{2} Vs. 6′; KBo 50.268+:{2} Vs. 7′; KUB 26.11:Rs. IV 8′; KUB 26.11:Rs. IV 9′	an: KUB 26.11 Rs. IV 8′
+1.3	1	KUB 13.20	Vs. I 3	[le-e na-an ar-ḫ]a le-e tar-na-a-i ma-a-an-kán {LÚ}SIG₅ na-aš-ma ap-pé-ez-zi-iš an-tu-wa-aḫ-ḫa-aš	KBo 50.268+:{2} Vs. 8′; KBo 50.268+:{2} Vs. 9′; KUB 26.11:Rs. IV 9′; KUB 26.11:Rs. IV 10′	
+1.4	1	KUB 13.20	Vs. I 4	la-aḫ-ḫa-az KASKAL-az [EGI]R-pa ḫu-u-wa-a-i {LÚ}DUGUD-ŠU-ma-an UGULA LI-IM-ia le-e mu-un-na-⸢ez⸣-zi	KBo 50.268+:{2} Vs. 9′; KBo 50.268+:{2} Vs. 10′; KUB 26.11:Rs. IV 11′; KUB 26.11:Rs. IV 12′	restored signs: KBo 50.268+ {2} Vs. 9′
+1.5	1	KUB 13.20	Vs. I 5	I-NA É.GAL-LIM-ia-an [ḫu]-u-da-a-ak te-ek-ku-uš-ša-nu-ud-du	KBo 50.268+:{1+2} Vs. II 11′/Vs. 11′; KBo 50.268+:{1+2} Vs. II 12′/Vs. 12′; KUB 26.11:Rs. IV 13′	restored signs: KBo 50.268+ {1+2} Vs. II 11′/Vs. 11′
+2.1	2	KUB 13.20	Vs. I 6	ma-aḫ-ḫa-an-[ma tu-uz-z]i-iš ÉRIN{MEŠ} ANŠE.KUR.RA{ḪI.A} an-da a-ri nu ma-a-an {D}UTU-ŠI la-aḫ-*ḫi* a-pa-a-ši-la i-ia-at-ta	KBo 50.268+:{1} Vs. II 13′; KBo 50.268+:{1} Vs. II 14′	
+2.2	2	KUB 13.20	Vs. I 7	nu ŠA ⸢LÚ?⸣ [ ] ḫu-u-ma-an-da-aš ḫu-u-da-aš e-eš-du nu {LÚ}KÚR kar-ši za-aḫ-ḫi-ia-ad-du-ma-at ma-a-an KIN-⸢ma⸣ ku-it-ki	KBo 50.268+:{1} Vs. II 15′; KBo 50.268+:{1} Vs. II 16′	ki: KBo 50.268+ {1} Vs. II 16′
+2.3	2	KUB 13.20	Vs. I 8	na-aš-ma ú-[e-tum-m]ar na-aš-ma ku-iš im-ma KIN-az nu-uš-ša-an an-da ar-du-ma-at na-an ša-a-ku-wa-aš-ša-ri-[it]	KBo 50.268+:{1} Vs. II 17′; KBo 50.268+:{1} Vs. II 18′	ša-ri: KBo 50.268+ {1} Vs. II 18′
+2.4	2	KUB 13.20	Vs. I 9	⸢ZI-it⸣ an-ni-⸢iš⸣-ke-et-tén na-at ŠA EGIR!.UD-MI pa-aḫ-ḫa-aš-ša-nu-wa-an KIN e-eš-[du]	KBo 50.268+:{1} Vs. II 19′; KBo 50.268+:{1} Vs. II 20′	
+3.1	3	KUB 13.20	Vs. I 10	ma-aḫ-ḫa-an-ma {LÚ}KÚR a-ki na-aš-ma-kán KIN aš-ša-nu-ud-da-a-ri nu ku-iš ÉRIN{MEŠ} a-ša-an-du-la-aš na-an-kán {D}UT[U-ŠI]		
+3.2	3	KUB 13.20	Vs. I 11	a-ša-an-du-li an-da ta-la-aḫ-ḫi ku-iš ar-ḫa tar-nu-um-ma-aš-ma ÉRIN{MEŠ}-az na-an {D}UTU-ŠI ar-ḫa tar-n[a-aḫ-ḫi]	KBo 50.268+:{1} Vs. II 22′; KBo 50.268+:{1} Vs. II 23′	
+3.3	3	KUB 13.20	Vs. I 12	ma-a-an {LÚ}KÚR-ma ku-wa-at-ka₄ za-lu-ga-nu-zi ku-u-ru-ur ku-iš *〈〈KI〉〉* ḫar-zi {D}UTU-ŠI-ma EGIR-pa A-NA DINGIR{MEŠ}-[ia DÙ-wa-an-zi(?)]	KBo 50.268+:{1} Vs. II 24′	
+3.4	3	KUB 13.20	Vs. I 13	ú-wa-mi na-aš-ma ku-wa-pí A-NA {D}UTU-ŠI a-aš-šu nu {D}UTU-ŠI a-pád-da pa-iz-*zi* tu-uz-zi-ia-⸢ma⸣ pé-ra-an ma-a-an DUMU.LUGAL	KBo 50.265+:{1} Vs. II 4″; KBo 50.265+:{1} Vs. II 5″; KBo 50.265+:{2+1} 1′/Vs. II 6″	an-dumu-lugal: KBo 50.265+ {2+1} 1′/Vs. II 6″
+3.5	3	KUB 13.20	Vs. I 14	⸢na⸣-aš-ma BE-EL GAL ku-in-ki wa-a-tar-na-aḫ-mi nu ma-aḫ-ḫa-an ŠA {D}UTU-ŠI iš-ḫi-ú-ul a-pé-el-la QA-TAM-〈MA〉 ⸢e?⸣-[	KBo 50.265+:{2+1} 2′/Vs. II 7″; KBo 50.265+:{2+1} 3′/Vs. II 8″; KBo 50.268+:{1} Vs. II 29″; KBo 50.268+:{1} Vs. II 30″	
+3.6	3	KUB 13.20	Vs. I 15	[na-a]n tu-uz-zi-iš ḫu-u-ma-an-za iš-ta-ma-aš-ke-ed-du [ ]	KBo 50.265+:{2+1} 4′/Vs. II 9″; KBo 50.265+:{2+1} 5′/Vs. II 10″; KBo 50.268+:{1} Vs. II 31″	
+4.1	4	KUB 13.20	Vs. I 16	ma-a-an {D}UTU-ŠI-ma la-aḫ-ḫi ú-ki-la Ú-UL pa-a-i-mi nu tu-uz-zi-ia ku-in DUMU.LUGAL na-aš-ma *BE*-E[L GAL]	KBo 50.265+:{2+1} 6′/Vs. II 11″; KBo 50.265+:{2+1} 7′/Vs. II 12″; KBo 50.268+:{1} Vs. II 32″; KBo 50.268+:{1} Vs. II 33″; KBo 68.269:3′; KBo 68.269:4′	ma: KBo 50.268+ {1} Vs. II 32″
+4.2	4	KUB 13.20	Vs. I 17	wa-a-tar-na-aḫ-mi nu tu-uz-zi-in la-aḫ-ḫi a-pa-a-aš pé-e-ḫu-te-ez-zi nu-uš-ši-kán ku-it {D}UTU-ŠI ⸢ú?⸣-[	KBo 50.265+:{2} 8′; KBo 50.265+:{2} 9′; KBo 50.268+:{1} Vs. II 34″; KBo 50.268+:{1} Vs. II 35″; KBo 68.269:5′	
+4.3	4	KUB 13.20	Vs. I 18	ki-iš-ša-ri te-eḫ-ḫi na-an tu-uz-zi-iš ḫu-u-ma-an-za iš-ta-ma-aš-ke-ed-du nu ŠA {D}UTU-ŠI [	KBo 50.265+:{2} 10′; KBo 50.268+:{1} Vs. II 36″; KBo 50.268+:{1} Vs. II 37″	
+4.4	4	KUB 13.20	Vs. I 19	iš-ša-at-tén nu ḫu-u-ma-an-za ḫu-u-da ḫar-du nu {LÚ}KÚR kar-ši za-aḫ-ḫi-ia-ad-du-ma-[at]	KBo 50.268+:{1} Vs. II 38″	
+5.1	5	KUB 13.20	Vs. I 20	ma-a-an ú-e-tum-mar-ma ku-it-ki na-aš-ma ku-iš im-ma ku-iš a-ni-ia-az nu-uš-ša-an an-da ar-d[u-ma-at]	KBo 50.268+:{1} Vs. II 39″; KBo 50.268+:{1} Rs. III 5′	
+5.2	5	KUB 13.20	Vs. I 21	na-an ša-ku-wa-aš-ša-ri-it ZI-it KIN-eš-ke-tén na-at ŠA EGIR.UD-MI pa-aḫ-ḫa-aš-nu-an KIN e-eš-d[u]		
+5.3	5	KUB 13.20	Vs. I 22	ma-aḫ-ḫa-an-ma {LÚ}KÚR a-ki na-aš-ma-kán KIN-az a-aš-ša-nu-ud-da-a-ri nu tu-uz-zi-iš MA-ḪA[R {D}UTU-ŠI]		
+5.4	5	KUB 13.20	Vs. I 23	ú-ez-zi na-an {D}UTU-ŠI ar-ḫa a-ri-ia-mi nu ku-iš ar-ḫa tar-nu-ma-aš na-an {D}UTU-ŠI ar-[ḫa tar-na-aḫ-ḫi]		
+5.5	5	KUB 13.20	Vs. I 24	ku-iš-ša ÉRIN{MEŠ} a-ša-an-du-la-aš-ma na-an-kán {D}UTU-ŠI a-ša-an-du-la-an-ni da-a-la-aḫ-ḫi ma-a-a[n-ma]		
+5.6	5	KUB 13.20	Vs. I 25	tu-uz-zi-iš MA-ḪAR {D}UTU-ŠI Ú-UL ú-ez-zi {D}UTU-ŠI tu-u-wa-*az* ma-aḫ-ḫa-an ḫa-at-ra-a-mi n[u QA-TAM-MA iš-ša-at-tén]	KBo 50.265+:{2} 11′	
+6.1	6	KUB 13.20	Vs. I 26	ma-a-an-kán a-pa-a-aš-ma DUMU.LUGAL na-aš-ma BE-LUM tu-uz-zi-ia pé-ra-an ar-ḫa i-da-a-lu ut-tar pé-e-ḫu-te-[ez-zi]		
+6.2	6	KUB 13.20	Vs. I 27	na-aš-ta {D}UTU-ŠI za-am-mu-ra-a-ez-zi šu-ma-aš-ša-an e-ep-tén na-an MA-ḪAR {D}UTU-ŠI ú-wa-te-et-tén		
+6.3	6	KUB 13.20	Vs. I 28	nu ú-wa-mi {D}UTU-ŠI ut-tar ú-ki-la pu-nu-uš-mi BE-LU{MEŠ} ku-i-e-eš ÉRIN{MEŠ} ANŠE.KUR.RA{ḪI.A} a-ú-ri-uš	KBo 50.265+:{3} 1′; KBo 50.265+:{3} 2′	
+6.4	6	KUB 13.20	Vs. I 29	ma-a-ni-ia-aḫ-ḫi-iš-ket₉-te-ni nu-uš-ša-an ša-ku-wa-aš-ša-ri-it ZI-it kat-ta-an ti-ia-an ḫar-tén	KBo 50.265+:{3} 3′	
+7.1	7	KUB 13.20	Vs. I 30	nu-za šu-um-me-eš ma-aḫ-ḫa-an tu-ek-ka₄-aš-ša A-NA DAM{MEŠ}-KU-NU DUMU{MEŠ}-KU-NU É{MEŠ}-KU-NU ge-en-zu ḫar-te-ni	KBo 50.265+:{3} 4′; KBo 50.265+:{3} 5′; KBo 50.265+:{3} 6′	
+7.2	7	KUB 13.20	Vs. I 31	LUGAL-u-wa-aš ša-ak-li-ia ge-en-zu QA-TAM-MA ḫar-tén na-at SIG₅-in ma-a-ni-ia-aḫ-ḫi-iš-ke-et-tén	KBo 50.265+:{3} 7′	
+8.1	8	KUB 13.20	Vs. I 32	DI-NA₇{ḪI.A} KUR-ti ku-e ḫa-an-ne-iš-ket₉-te-e-ni na-at SIG₅-in ḫa-an-ni-iš-ke-et-tén na-at-za-kán a-pé-e-el	KBo 50.265+:{1} Rs. III 1′	
+8.2	8	KUB 13.20	Vs. I 33	ŠA É-ŠU ŠA ŠEŠ-ŠU DAM-ŠU ḫa-aš-ša-an-na-aš-ši pa-an-ku-na-aš-ši {LÚ}ka-e-na-an-ti {LÚ}a-re-eš-ši		
+8.3	8	KUB 13.20	Vs. I 34	*ŠA* NINDA! KAŠ ma-a-ni-ia-aḫ-ḫi-ia-at-ti *le*-e ku-iš-ki i-ia-zi nu ša-ra-a-az-zi DI-šar		
+8.4	8	KUB 13.20	Vs. I 35	le-e kat-te-er-ra-aḫ-te-e-ni kat-te-er-ra-ma *ḫa-an-ne*-eš-šar le-e ša-ra-a-⸢az⸣-zi-ia-aḫ-te-ni	KBo 50.265+:{1} Rs. III 2′	
+8.5	8	KUB 13.20	Vs. I 36	ku-it-ma DI-šar šu-me-el Ú-UL tar-uḫ-ḫu-u-wa-aš na-at LUGAL-ia ŠA BE-LÍ-KU-NU me-na-aḫ-ḫa-an-da		
+8.6	8	KUB 13.20	Vs. I 37	ú-da-at-tén na-at LUGAL-uš a-pa-a-ši-la pu-nu-uš-zi		
+9.1	9	KUB 13.20	Rs. IV 1′	x⸢{ḪI.A}-KU-NU⸣ *x* ḫ[u-u-ma-an-		
+9.2	9	KUB 13.20	Rs. IV 2′	ki-na-a-at-tén nu-k[án		
+9.3	9	KUB 13.20	Rs. IV 3′	zi-ia-du ŠA an-tu-wa-aḫ-ḫa-aš(?)	KBo 50.265+:{1} Rs. III 5′; KBo 50.268+:{1} Rs. III 5′	tu-wa-aḫ: KBo 50.268+ {1} Rs. III 5′; ḫa-aš: KBo 50.265+ {1} Rs. III 5′
+9.4	9	KUB 13.20	Rs. IV 4′	ke-e-el tup-pí-aš ud-da-a-ar p[a-aḫ-ša-ri		
+9.5	9	KUB 13.20	Rs. IV 5′	ku-i-ša ke-e-el tup-pí-ia-aš ud-⸢da-a⸣-[ar] ⸢Ú-UL⸣ pa-aḫ-ša-r[i na-an ke-e]	KBo 50.268+:{1+2} Rs. III 12′/Rs. 3′!; KBo 50.268+:{1} Rs. IV 4′	
+9.6	9	KUB 13.20	Rs. IV 6′	NÉ-EŠ DINGIR{MEŠ} ḫar-ni-in-kán-*〈〈du〉〉*-du	KBo 50.265+:{1} Rs. III 7′	
+col1	col	KUB 13.20	Rs. IV 7′	DUB 2{KAM} QA-TI ŠA {m}du-ut-ḫa-li-ia iš-ḫi-ú-la		
+col2	col	KUB 13.20	Rs. IV 8′	UN{MEŠ}-an-na-aš ḫu-u-ma-an-da-aš		

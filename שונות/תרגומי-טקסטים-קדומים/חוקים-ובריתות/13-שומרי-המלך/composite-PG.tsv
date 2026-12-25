@@ -1,0 +1,268 @@
+# CTH 262, the bodyguard: our composite from the transliterations of TLHdig 0.3 (CC BY 4.0), Round 14 run 3.
+# A row = one line of the lead tablet; label = <paragraph>.<line>, the paragraphs by the tablets' rulings.
+# [ ] = lost in every copy; a sign that another copy preserves stands without brackets, and the note names the copy.
+# Left out by the measured rule (fewer than half of the paragraph's lines are readable): §§5, 14, 15, 54, 56, 57, and lines 1-8 of §29 (the broken foot of col. ii; its lines 9-13, at the head of col. iii, are kept).
+# Lead: IBoT 1.36, in effect a single tablet; KBo 30.187 has a few signs of §45. The colophon says the text is not finished: the second tablet is lost.
+label	sec	ms	ms_lines	text	witnesses	note
+1.1	1	IBoT 1.36	Vs. I 1	[ ]x x x x[ -i]a?-an-⸢zi⸣		
+1.2	1	IBoT 1.36	Vs. I 2	[ ]x x-⸢an?-zi? {LÚ.MEŠ⸣}ME-ŠE-⸢DU⸣-T[I?]-[m]a? [ -r]a-a		
+1.3	1	IBoT 1.36	Vs. I 3	[ -an-z]i na-⸢at?⸣ {LÚ.MEŠ}⸢Ì.DU₈⸣-aš {LÚ.MEŠ}KISAL.⸢LUḪ⸣-aš ⸢pé-ra⸣-a[n -a]n?-zi		
+1.4	1	IBoT 1.36	Vs. I 4	[na-a]t-kán an-da pa-⸢a⸣-an-zi na-⸢at-ša-an⸣ {É}⸢ḫi-i-la⸣-aš ⸢KÁ⸣-[aš] ⸢ti-en⸣-zi		
+1.5	1	IBoT 1.36	Vs. I 5	[I]GI{ḪI.A}-ŠU-ma-at-kán pa-ra-a ne-i[a-an-t]e-eš nu-za-⸢kán {É}⸣ḫa-l[e-en-t]u-wa-aš		
+1.6	1	IBoT 1.36	Vs. I 6	1 {É}ḫi-i-la-an EGIR-pa ta-me-eš-⸢ša-an-zi⸣ na-aš-ta ša-an-ḫa-an-z[i? ]*x x x x-ta?*		
+1.7	1	IBoT 1.36	Vs. I 7	*x x x x x x x x x x x x kar-pa-an-zi(?) x x x x x x x x {LÚ}?{.MEŠ}?ME-ŠE-DI* pé-ra-an [ ]-zi		
+1.8	1	IBoT 1.36	Vs. I 8	*na-at? x x-ni?-it? kar-pa-an-zi {É}ga?-aš-ga?*-aš-te-pa-aš [{UR]UDU}za-⸢ak-ki-in Ú?-UL kar-pa⸣-an-zi na-aš-t[a {LÚ.MEŠ}ME-ŠE-D]I {LÚ.MEŠ́}Ì.DU₈		
+1.9	1	IBoT 1.36	Vs. I 8a	{LÚ.MEŠ}KISAL.LUḪ pa-ra-a ú?-wa-an-zi		
+2.1	2	IBoT 1.36	Vs. I 9	nu-za {LÚ.MEŠ}ME-ŠE-DI ŠA {LÚ}ME-ŠE-DI {É}ḫi-i-li pé-e-ta-an ap-pa-an-zi		
+2.2	2	IBoT 1.36	Vs. I 10	nu {É}ḫa-le-en-tu-u-wa-za ku-iš an-dur-za ku-uz-za nu 12 {LÚ.MEŠ}ME-ŠE-DI		
+2.3	2	IBoT 1.36	Vs. I 11	a-ra-an-ta {GIŠ}ŠUKUR{ḪI.A}-ia ḫar-kán-zi ma-a-an 12 {LÚ.MEŠ}ME-ŠE-DI-ma		
+2.4	2	IBoT 1.36	Vs. I 12	ša-⸢ra⸣-a Ú-UL ar-ta na-aš-šu KASKAL-an ku-iš-ki pé-e-ia-an-za		
+2.5	2	IBoT 1.36	Vs. I 13	na-aš-ma I-NA É-ŠU ku-iš-ki tar-na-an-za {GIŠ}ŠUKUR{ḪI.A}-ma ma-ak-ke-eš-zi		
+2.6	2	IBoT 1.36	Vs. I 14	nu-kán ku-e {GIŠ}ŠUKUR{ḪI.A} a-aš-zi na-at-kán pa-ra-a pé-e-da-an-zi		
+2.7	2	IBoT 1.36	Vs. I 15	na-at IT-TI {LÚ.MEŠ}Ì.DU₈ ti-an-zi		
+3.1	3	IBoT 1.36	Vs. I 16	a-aš-ka-az-ma ku-iš ku-uz-za nu-uš-ša-an LÚ{MEŠ}˽ŠUKUR KÙ.SI₂₂ an-da a-ra-⸢an-ta⸣ I-⸢NA⸣ É-ma		
+3.2	3	IBoT 1.36	Vs. I 17	1 {LÚ}ME-ŠE-DI-ma ke-e-ez IŠ-TU {LÚ}ME-ŠE-DI ku-ut-ta-az KÁ-aš ma-an-ni-ku-wa-an		
+3.3	3	IBoT 1.36	Vs. I 18	ar-ta ke-e-ez-ma IŠ-TU LÚ{MEŠ}˽ŠUKUR KÙ.SI₂₂ ku-ut-ta-az 1 LÚ˽⸢ŠUKUR KÙ.SI₂₂⸣-ma 〈〈1-za(?)〉〉		
+3.4	3	IBoT 1.36	Vs. I 19	KÁ-aš ma-an-ni-in-ku-wa-an ar-ta nu UD-az ḫa-a-li uš-kán-zi ma-⸢a⸣-an an-dur-za ku-iš-⸢ki⸣		
+3.5	3	IBoT 1.36	Vs. I 20	⸢{URUDU}za⸣-ak-ki-eš Ú-UL kar-pa-an-za na-aš-ma É {NA₄}KIŠIB ku-it-ki ḫa-aš-ša-an-zi nu GI wa-ak-aš-ši?-zi na-aš-ta ma-a-an GI		
+3.6	3	IBoT 1.36	Vs. I 21	⸢ap⸣-pé-ez-zi-iš DUMU.É.GAL pa-ra?-a ú-ez-zi na-an-ši LÚ˽ŠUKUR ⸢KÙ.SI₂₂⸣ Ú-UL ⸢pa!?-a-i!?⸣ na-aš-ta ku-wa-pí pa-ra?-a GAL-i[š?] DUMU.⸢É.GAL ú-ez?-zi⸣ na-⸢aš?-šu?⸣ UGULA 10 na-aš-ma		
+3.7	3	IBoT 1.36	Vs. I 21A	*NIMGIR.ÉRIN*{MEŠ} M[E-Š]E-⸢DI ú?-ez-zi?⸣ nu GI a-⸢pé⸣-e-da-ni pí-an-zi ma-a-na-aš-t[a] x x[		
+3.8	3	IBoT 1.36	Vs. I 21B	p[a-r]a?-a ⸢ú?⸣-ez-⸢zi?⸣ nu ú?-ez-zi na-aš-šu(?) {LÚ}ME-ŠE-DI *na-aš?-ma?* LÚ˽ŠU[KUR? KÙ.SI₂₂(?)		
+3.9	3	IBoT 1.36	Vs. I 21C	{LÚ}]ME-⸢ŠE-DI⸣-ma {É}ḫi-i-li UGULA 10 ŠUKUR KÙ.SI₂₂-pát du-ud-du-uš-ke-ez-zi		
+3.10	3	IBoT 1.36	Vs. I 21D 1′	ma-a-an i-da-a-lu ku-iš ar-ta na-[ ]x [ ]x[		
+3.11	3	IBoT 1.36	Vs. I 21D 2′	nu-uš UGULA 10 ŠUKUR KÙ.SI₂₂-pát du-ud-[du-uš-ke-e]z-zi na-x[ ]x(-)ki(-)[ ]x 1 DUMU.[É.GAL]		
+3.12	3	IBoT 1.36	Vs. I 21D 3′	ma-a-an {LÚ}ME-ŠE-DI-ma [ a-r]a-aš a-ri m[e]-ma-⸢i⸣ [m]a?-⸢a?⸣-n[a- ]x		
+3.13	3	IBoT 1.36	Vs. I 21D 4′	⸢ne-e?-a?⸣-[ri? n]a-⸢aš-za⸣-kán(?) [ k]u-ut-ti an-da EGIR-pa *a?-x x*[ ]x x[		
+3.14	3	IBoT 1.36	Vs. I 21D 5′	⸢na-at?⸣-k[án?] me-ma-i [ ]		
+4.1	4	IBoT 1.36	Vs. I 22	ma-a-aḫ-ḫa-an-na-kán GAL ME-ŠE-DI UGULA 10 ME-ŠE-DI-ia ša-ra-a ú-wa-an-zi nu ⸢GAL⸣ ME-ŠE-DI		
+4.2	4	IBoT 1.36	Vs. I 23	ku-it {GIŠ}GIDRU ḫar-zi na-aš ma-a-aḫ-ḫa-an A-NA {D}KAL {GIŠ}ŠUKUR UŠ-KÉ-EN ⸢nu⸣ ku-iš		
+4.3	4	IBoT 1.36	Vs. I 24	{LÚ}ME-ŠE-DI GAL nu-uš-ši-kán {GIŠ}GIDRU ar-ḫa da-a-i na-⸢an-ša-an⸣ iš-ta-⸢na⸣-a-ni EGIR-pa		
+4.4	4	IBoT 1.36	Vs. I 25	da-a-i UGULA 10 ME-ŠE-DI-ma ku-in {GIŠ}GIDRU-an ḫar-zi na-⸢an⸣ [pa-ra-a(?)] ⸢A-NA⸣ ⸢{LÚ}⸣ME-ŠE-DI pa-a-i		
+4.5	4	IBoT 1.36	Vs. I 26	na-an-š[i] {LÚ}ME-ŠE-DI ḫar-z[i ]	IBoT 1.36:Vs. I 32	
+6.1	6	IBoT 1.36	Vs. I 33	{LÚ}ME-ŠE-DI-ia-kán ZI-it a-aš-⸢ka⸣ [pa-ra-a Ú-UL pa-iz-z]i ⸢ma⸣-a-na-an-za-kán		
+6.2	6	IBoT 1.36	Vs. I 34	še-e-ḫu-na-an-za-pát ta-ma-a-aš-zi na-a[š A-NA] {L[Ú].M[EŠ}M]E-ŠE-DU-⸢TIM⸣ ḫu-u-ma-an-da-a-aš		
+6.3	6	IBoT 1.36	Vs. I 35	EGIR-an ḫu-wa-a-i nu-uš-ši ku-iš {LÚ}M[E-Š]E-⸢DI⸣ pé-ra-aš-ši-it ar-ta-ri		
+6.4	6	IBoT 1.36	Vs. I 36	nu-uš-ši te-ez-zi {DUG}kal-ti-ia-wa kat-⸢ta⸣-an pa-i-mi a-pa-⸢a⸣-ša pa-ra-a da-me-ta-ni		
+6.5	6	IBoT 1.36	Vs. I 37	{LÚ}ME-ŠE-DI te-ez-zi a-pa-ša pa-ra-a {LÚ}tar-ri-ia-na-al-li te-ez-zi		
+6.6	6	IBoT 1.36	Vs. I 38	{LÚ}tar-ri-ia-na-al-li-iš-ma {LÚ}du-ia-na-al-li te-ez-zi		
+7.1	7	IBoT 1.36	Vs. I 39	{LÚ}du-ia-na-al-li-⸢iš⸣-ma A-NA UGULA 10 ⸢ME-ŠE-DI⸣ te-ez-zi ⸢ma-a-an GAL ME⸣-[ŠE]-⸢DI-ia⸣		
+7.2	7	IBoT 1.36	Vs. I 40	ḫa-an-da-et-ta-ri ŠA {LÚ}ME-ŠE-DI-aš ⸢{É}⸣[ḫi-i]-⸢li⸣ e-eš-zi na-a[t]-k[án U]GU[LA 10 ME-ŠE-D]I		
+7.3	7	IBoT 1.36	Vs. I 41	A-NA GAL ME-ŠE-DI-ia ar-nu-uz-zi {DUG}⸢kal-ti⸣-ia-wa-ra-aš kat-⸢ta⸣-an p[a-i]z-⸢zi⸣		
+7.4	7	IBoT 1.36	Vs. I 42	nu GAL ME-ŠE-DI te-ez-zi pa-id-du-wa-ra-aš		
+8.1	8	IBoT 1.36	Vs. I 43	ma-a-an-za-kán ga-ma-ar-šu-wa-an-za-ma ku-in ta-ma-aš-⸢zi⸣ nu a-ra-aš a-⸢ri te⸣-ez-zi		
+8.2	8	IBoT 1.36	Vs. I 44	nu-uš-ša-an a-pa-at-ta A-NA GAL ME-ŠE-DI a-ri še-⸢e⸣-ḫu-na-wa-ra-aš pa-iz-zi	KBo 30.187:Vs. I 2′; KBo 30.187:Vs. II 1′	
+8.3	8	IBoT 1.36	Vs. I 45	nu GAL ME-ŠE-DI te-ez-zi pa-⸢id⸣-du-wa-ra-aš {LÚ}ME-ŠE-D[I-m]a ku-iš še-ḫu-na pa-iz-zi		
+8.4	8	IBoT 1.36	Vs. I 46	{D}UTU-ŠI-ša-an-za kap-pu-u-ez-zi nu-uš-ša-an še-⸢e-ḫu⸣-na-aš-ša ut-⸢tar⸣ I-NA É.GAL-LIM a-⸢ri⸣		
+8.5	8	IBoT 1.36	Vs. I 47	ZI-it-ma-aš-kán pa-ra-a Ú-UL pa-iz-zi		
+9.1	9	IBoT 1.36	Vs. I 48	{LÚ}ME-ŠE-⸢DI⸣-ma {É}ḫi-lam-ni ⸢an-da⸣ in-na-ra-⸢a Ú-UL⸣ ti-i-e-ez-zi ⸢ma⸣-a-na-aš in-na-ra-ma		
+9.2	9	IBoT 1.36	Vs. I 49	ti-i-e-⸢ez-zi⸣ nu-uš-ši-kán {LÚ}Ì.DU₈ ka[r-di-mi]-ia-it-ta na-aš-šu-wa-kán ⸢ša⸣-ra-a i-it		
+9.3	9	IBoT 1.36	Vs. I 50	na-aš-ma-wa-kán kat-ta-ma i-it ma-a-an-k[án {L]Ú}ME-ŠE-DI-ma {É}ḫi-lam-na-⸢az pa-ra⸣-a pa-iz-zi		
+9.4	9	IBoT 1.36	Vs. I 51	na-aš-⸢ta {É}ḫi⸣-lam-mar iš-tar-na ar-ḫa {GIŠ}ŠU[KUR-p]át ḫar-zi lu-uš-ta-ni-ia-ma-aš a-ri nu {GIŠ}*ŠUKUR*		
+9.5	9	IBoT 1.36	Vs. I 52	IT-TI ⸢{LÚ}⸣Ì.DU₈ da-a-i a-pa-ša-kán ka[t-t]a pa-iz-zi		
+10.1	10	IBoT 1.36	Vs. I 53	ma-a-an-⸢kán⸣ {LÚ}ME-ŠE-DI-ma ar-ḫa mi-ir-⸢zi⸣ na-aš-ta {GIŠ}ŠUKUR lu-uš-ta-ni-ia-az kat-ta! pé-da-i		
+10.2	10	IBoT 1.36	Vs. I 54	na-an ⸢{LÚ}Ì⸣.DU₈ wa-aš-du-li e-ep-zi nu-uš-ši-kán {KUŠ}E.SIR ar-ḫa la-a-i ma-a-an {LÚ}ME-ŠE-DI-ma		
+10.3	10	IBoT 1.36	Vs. I 55	⸢{LÚ}⸣Ì.DU₈ ⸢ap⸣-pa-la-a-ez-zi na-aš-ta {GIŠ}ŠUKUR kat-ta pé-e-da-i {LÚ}Ì.DU₈-ma-an Ú-UL *a*-uš-zi		
+10.4	10	IBoT 1.36	Vs. I 56	nu {LÚ}ME-ŠE-⸢DI⸣ {LÚ}Ì.DU₈ wa-aš-du-li e-⸢ep⸣-zi {GIŠ}ŠUKUR-wa Ú-UL ku-it a-uš-ta		
+10.5	10	IBoT 1.36	Vs. I 57	ma-a-an-wa-[ká]n ⸢ša⸣-ra-a-ma ku-iš an-tu-u-wa-aḫ-ḫa-aš ḫa-an-da-a-ez-zi nu-wa-ra-an ku-wa-pí a-ut-ti		
+10.6	10	IBoT 1.36	Vs. I 58	na-an ⸢A-NA É⸣.GAL-LIM tar-kum-mi-ia-an-⸢zi⸣ nu {LÚ}Ì.DU₈ pu-nu-uš-ša-an-zi nu {GIŠ}ŠUKUR{ḪI.A}		
+10.7	10	IBoT 1.36	Vs. I 59	a-pa-aš ⸢na-aḫ-ša⸣-ra-az uš-ke-ez-zi		
+11.1	11	IBoT 1.36	Vs. I 60	{LÚ.MEŠ}ME-ŠE-DU-⸢TI⸣-ma-kán DUMU⸢{MEŠ}.É⸣.GAL-TIM G[A]L-ia-az KÁ.GAL-az kat-ta Ú-UL pa-iš-kán-da		
+11.2	11	IBoT 1.36	Vs. I 61	na-at-kán lu-uš-da-ni-ia-az kat-ta pa-iš-[kán-d]a nu 1 {LÚ}ME-ŠE-DI ku-iš šar-kán-ti-in		
+11.3	11	IBoT 1.36	Vs. I 62	ú-i-da-a-ez-zi UGULA DUMU{MEŠ}˽KIN-*za* ku-in pa-r[a-a pí]-⸢i⸣-e-eš-ke-ez-zi nu-kán *GAL*-ia-az kat-ta		
+11.4	11	IBoT 1.36	Vs. I 63	⸢a-pa⸣-aš pa-iš-ke-et-ta BE-LU-TIM-ia-kán UGULA LI-⸢IM⸣-TI-ia GAL-ia-⸢az⸣ kat-ta pa-iš-kán-ta		
+12.1	12	IBoT 1.36	Vs. I 64	⸢*ma-a-aḫ⸣-ḫa-an-ma* LUGAL-uš a-ra-aḫ-za pa-iz-zi na-aš-ta 1 ⸢DUMU.É⸣.GAL ⸢{É}⸣ḫa-le-en-tu-u-az		
+12.2	12	IBoT 1.36	Vs. I 65	pa-ra-a ⸢ú⸣-ez-zi nu ḫa-at-ti-i-li ta-ḫa-ia ḫal-⸢za⸣-i ta-ḫa-⸢ia⸣-an-ma-za ḫa-⸢at-ti⸣-li		
+12.3	12	IBoT 1.36	Vs. I 66	{LÚ}ŠU.I ḫal-zi-iš-ša-an-zi *nu* {LÚ}ME-ŠE-DI LÚ˽{GIŠ}ŠUKUR KÙ.SI₂₂ {LÚ}Ì.DU₈-ia		
+12.4	12	IBoT 1.36	Vs. I 67	{É}ka-a-aš-ka-a-aš-ti-pa pa-a-an-zi nu GAL-ia-az KÁ.GAL-az {URUDU}za-⸢ak⸣-ki-in kar-pa-⸢an-zi⸣		
+12.5	12	IBoT 1.36	Vs. I 68	nu {GIŠ}IG-TIM EGIR-pa ḫa-aš-ša-an-zi na?-x LÚ˽ŠUKUR [KÙ.S]I₂₂ x x ⸢IGI?⸣ NI? x ⸢za?-ak?⸣(-)x x[ ]x-a?-i? {LÚ}ŠU.I-ma {GIŠ}ga-la-a-⸢ma⸣ ḫ[ar-z]i na-aš-ta		
+12.6	12	IBoT 1.36	Vs. I 69	KÁ-uš ar-ḫa wa-ar-ši 𒀹{LÚ.[M]EŠ}ša-a-la-aš-ḫe-eš {GIŠ}ḫu-*lu-ga-an*-ni-i[n w]a-aḫ-nu-an-⸢zi {LÚ.MEŠ}ME-ŠE-DI-ma⸣		
+12.7	12	IBoT 1.36	Vs. I 70	{É}ar-ki-ú-i ta-pu-uš-za ZAG-za ti-en-zi ma-a-an ku-e-da-ni-⸢ma!⸣ URU-r[i ZA]G-az ti-ia-u-an-⸢zi⸣		
+13.1	13	IBoT 1.36	Vs. I 71	⸢*Ú-UL(?) tar?-ḫa⸣-an na-at GÙB-la-za ti-e[n]-zi uk-tu-u-⸢ri-ma⸣-aš-⸢ma-aš⸣ ti-⸢ia⸣-u-wa-a[r ZAG?-a]z?-pát [{É}]⸢ar-ki-ú-i*⸣		
+13.2	13	IBoT 1.36	Vs. I 72	*⸢ta⸣-pu-uš-za 〈〈ZAG-az ti-en-zi〉〉* nu {LÚ}ME-ŠE-DI ku-iš {GIŠ}G[U.Z]A {GIŠ}ḫu-lu-ga-an-⸢ni {GIŠ}UMBIN(?) ḫar-zi(?)⸣		
+13.3	13	IBoT 1.36	Vs. I 73	na-aš-ta an-da-ia Ú-⸢UL⸣ ku-in-ki tar-*na*-i pa-ra-a-ia-kán Ú-UL ku-in-⸢ki tar-na⸣-[i]		
+13.4	13	IBoT 1.36	Vs. I 74	n[a-a]t-kán pa-ra-a ŠA {LÚ}M[E-Š]E-DI {É}ḫi-i-la-az ú-iš-kán-da-ri		
+16.1	16	IBoT 1.36	Vs. II 5	EGIR-pa-ma-kán nam-ma iš-tar-na 1 IKU n[u		
+16.2	16	IBoT 1.36	Vs. II 6	a-ra-an-ta {GIŠ}ŠUKUR{ḪI.A}-ia ḫar-kán-zi nu-uš-m[a-aš		
+16.3	16	IBoT 1.36	Vs. II 7	NIMGIR.ÉRIN{MEŠ}-ia kat-ti-〈〈mi〉〉-iš-mi a-ra-an-ta {GIŠ}〈GIDRU〉{ḪI.A} ḫa[r-kán-zi]		
+16.4	16	IBoT 1.36	Vs. II 8	na-at LUGAL-i pé-ra-an ḫu-ia-an-te-eš [		
+17.1	17	IBoT 1.36	Vs. II 9	⸢2?⸣ LÚ{MEŠ}˽ŠUKUR DUGUD-ma-kán LUGAL-i me-na-aḫ-ḫa-an-da ZAG-az a-ra-[an-ta]		
+17.2	17	IBoT 1.36	Vs. II 10	[{GIŠ}Š]UKUR{ḪI.A} Ú-UL ḫar-kán-zi nu-uš-ma-aš LÚ˽ŠUKUR KÙ.SI₂₂ ka[t-ti-iš-mi ar-ta]		
+17.3	17	IBoT 1.36	Vs. II 11	[{GIŠ}ŠUK]UR KÙ.SI₂₂ GAR.RA-ia ḫar-zi ŠA {GIŠ}ŠUKUR-ma DUMU.É.GAL [		
+17.4	17	IBoT 1.36	Vs. II 12	{GIŠ⸢}IŠ-TU⸣-UḪ-ḪU {GIŠ}ḫu-lu-ga-an-na-aš-ša {GIŠ}mu-kar ḫar-zi ⸢na-aš(?)⸣ [LUGAL-i]		
+17.5	17	IBoT 1.36	Vs. II 13	pé-ra-an ḫu-ia-an-za na-aš pa-iz-zi {GIŠ}ḫu-lu-ga-an-ni ⸢GÙB⸣-l[a-az(?)]		
+17.6	17	IBoT 1.36	Vs. II 14	{GIŠ}UMBIN ⸢kat⸣-ta-an ti-ia-az-zi		
+18.1	18	IBoT 1.36	Vs. II 15	{LÚ}ME-ŠE-DI-ma {GIŠ}GU.ZA ti-it-ta-nu-zi LUGAL-uš-kán pa-ra-a ⸢ú-ez-zi(?)⸣ [ ]		
+18.2	18	IBoT 1.36	Vs. II 16	GAL DUMU{MEŠ}.É.GAL-ma-an QA-AS-SÚ ḫar-zi LUGAL-uš-ša-an {GIŠ}⸢ḫu-lu⸣-g[a-an-ni]		
+18.3	18	IBoT 1.36	Vs. II 17	e-ša LÚ{MEŠ}˽ŠUKUR DUGUD-ma ḫi-in-kán-ta nam-ma-at pít-⸢ti-an-zi⸣ [ ]		
+18.4	18	IBoT 1.36	Vs. II 18	na-at pé-ra-an ḫu-ia-an-zi na-at-za ⸢LÚ?˽ŠUKUR⸣ [ ]		
+18.5	18	IBoT 1.36	Vs. II 19	kat-ta-an i-ia-an-ni-an-zi		
+19.1	19	IBoT 1.36	Vs. II 20	LÚ˽ŠUKUR KÙ.SI₂₂-ma-aš-ma-aš ku-iš kat-ta-an ar-⸢ta⸣-at ⸢ti-ia-az-zi(?)⸣		
+19.2	19	IBoT 1.36	Vs. II 21	ŠA {GIŠ}ŠUKUR DUMU.É.GAL-ma {GIŠ}*IŠ*-⸢TU⸣-UḪ-ḪA A-NA GAL DUMU⸢{MEŠ}.É.GAL pa-a-i⸣		
+19.3	19	IBoT 1.36	Vs. II 22	GAL DUMU{MEŠ}.É.GAL-ma-at LUGAL-i ⸢pa⸣-a-⸢i⸣ nu {GIŠ}ḫu-lu-⸢ga⸣-an-ni-⸢ia pé-ra-an⸣		
+19.4	19	IBoT 1.36	Vs. II 23	GAL {LÚ.MEŠ}ša-a-la-aš-ḫa-⸢aš ḫu⸣-ia-⸢an⸣-za {GIŠ}GIDRU-ia ḫar-zi ma-a-⸢aḫ-ḫa-an-ma⸣-a[š?-ká]n?		
+19.5	19	IBoT 1.36	Vs. II 24	{GIŠ}ḫu-lu-ga-an-ni-iš pa-ra-a i-ia-an-na-i ⸢GAL⸣ DUMU{MEŠ}.⸢É.GAL-ma EGIR⸣-[an(?)]		
+19.6	19	IBoT 1.36	Vs. II 25	ḫi-in-ga-ri nu LUGAL E[GI]R-pa A-NA GAL ME-ŠE-⸢DI⸣ ḫi-ik-zi		
+20.1	20	IBoT 1.36	Vs. II 26	{LÚ}ME-ŠE-DI-ma ku-iš {GI[Š}G]U.ZA [ḫ]ar?-⸢zi⸣ na-aš {GIŠ}ḫu-lu-ga-an-ni {GIŠ}⸢UMBIN GÙB⸣-l[a-az]		
+20.2	20	IBoT 1.36	Vs. II 27	ŠA {GIŠ}ŠUKUR DUMU.⸢É⸣.[GAL kat]-⸢ta⸣-an i-ia-an-na-i ma-a-aḫ-ḫa-⸢an-ma-aš kat⸣-t[a]		
+20.3	20	IBoT 1.36	Vs. II 28	{É}ka-a-aš-⸢ka⸣-t[e-p]a a-ri na-aš {GIŠ}ú-i-du-ú-li-ia EGIR-an [ti-i]a-⸢zi⸣		
+20.4	20	IBoT 1.36	Vs. II 29	nu-⸢uš⸣-ši-kán ma-a-aḫ-[ḫa-a]n {LÚ.MEŠ}ME-ŠE-DI DUMU{MEŠ}.É.GAL-ia ḫa-an-da-a-an-⸢ta⸣		
+20.5	20	IBoT 1.36	Vs. II 30	nu {GIŠ}GU.ZA A-NA L[Ú˽{GIŠ}GU].ZA *〈〈pa-ra-a〉〉* pa-ra-a pa-a-i a-pa-ša-az {GIŠ}ŠUKUR		
+20.6	20	IBoT 1.36	Vs. II 31	⸢da⸣-a-i na-aš-kán A-N[A {L]Ú.MEŠ}ME-ŠE-DI an-⸢da i-ia-an-na-i⸣		
+21.1	21	IBoT 1.36	Vs. II 32	{LÚ.⸢MEŠ⸣}ME-ŠE-DI-ma ku-w[a-p]í i-ia-an-ta ⸢nu⸣ 2 {LÚ.MEŠ}ME-ŠE-⸢DI⸣ pé-⸢ra-an⸣ ḫu-⸢ia-an-te⸣-[eš]		
+21.2	21	IBoT 1.36	Vs. II 33	{GIŠ}ŠUKUR{ḪI.A}-ia ḫar-ká[n-*z]i* na-at-kán ⸢ḫa⸣-an-da-a-an-te-eš ⸢GÙB-la⸣-[az] ⸢DUMU.É.GAL⸣		
+21.3	21	IBoT 1.36	Vs. II 34	⸢i-ia⸣-at-ta nu {GI[Š}ka]l-mu-uš ḫar-⸢zi⸣ na-aš-ta a-pa-aš-ša ⸢A-NA 2 {LÚ⸣.M[EŠ}ME-ŠE-D]I		
+21.4	21	IBoT 1.36	Vs. II 35	[ḫa-a]n-da-a-an-za ⸢na⸣-a[t-k]án 3-e-eš ták-⸢ša⸣-an ⸢ḫa⸣-an-da-a-an-te-eš ⸢EGIR-pa-ma-aš⸣-[ma-aš(?)]		
+21.5	21	IBoT 1.36	Vs. II 36	{⸢LÚ⸣.M[EŠ}ME]-⸢ŠE-DI DUMU.É?⸣.[GAL-T]IM 3 ša-a-ri-i-e-eš i-ia-an-ta		
+21.6	21	IBoT 1.36	Vs. II 37	ŠA {LÚ.MEŠ⸢}ME-ŠE-DI 2⸣ ša-a-ri-i-e-eš ŠA DUMU{MEŠ}.É.GAL-ia ⸢1 ša⸣-a-ri-⸢ia⸣-aš		
+21.7	21	IBoT 1.36	Vs. II 38	A-NA {GIŠ}ḫu-⸢lu⸣-ga-an-ni-ma-at EGIR-pa 1 IKU ⸢i-ia⸣-an-ta		
+22.1	22	IBoT 1.36	Vs. II 39	1 ⸢DUMU⸣.É.GAL-ma pa-iz-zi nu-uš-ši {LÚ}ŠÀ.TAM {GIŠ}⸢PAN ḫu⸣-it-ti-an ⸢an⸣-d[a-m]a-⸢at-kán⸣		
+22.2	22	IBoT 1.36	Vs. II 40	{KUŠ}pár-du-ug-⸢ga⸣-an-ni tar-na-an 1 {KUŠ}É.MÁ.URU₅.URU-šisic ŠA? LÚ?˽ŠUKUR? IŠ-TU ⸢{GI}?GAG.Ú.TAG.GA⸣		
+22.3	22	IBoT 1.36	Vs. II 41	⸢šu⸣-u-un-ta-an pa-a-i na-aš EGIR-an-da pa-iz-zi ⸢na⸣-aš-kán {⸢LÚ⸣.MEŠ}ME-⸢ŠE-DU-TIM⸣		
+22.4	22	IBoT 1.36	Vs. II 42	DUMU{MEŠ}.É.GAL-ia a-wa-an ar-ḫa pa-iz-zi na-aš pa-iz-zi		
+22.5	22	IBoT 1.36	Vs. II 43	ŠA! ⸢{GIŠ}ḫu⸣-lu-ga-an-ni {GIŠ}UMBIN GÙB-la-az ti-ia-az-zi		
+23.1	23	IBoT 1.36	Vs. II 44	EGIR-pa-ma-kán iš-tar-na 1 IKU nu LÚ˽ŠUKUR KÙ.SI₂₂ {GIŠ}ŠUKUR G[AR.R]A ḫ[ar?-z]i		
+23.2	23	IBoT 1.36	Vs. II 45	{LÚ}A.ZU-ia {GI[Š}m]u-ú-kar ḫar-zi na-at ták-ša-an i-ia-⸢an-ta⸣		
+23.3	23	IBoT 1.36	Vs. II 46	nu {LÚ}A.ZU ḫu-⸢uk⸣-ki-iš-ke-ez-zi		
+24.1	24	IBoT 1.36	Vs. II 47	⸢EGIR⸣-pa-ma-kán iš-tar-na 1 IKU nu 2 LÚ{MEŠ}˽ŠUKUR ⸢i-ia-an-ta-ri⸣		
+24.2	24	IBoT 1.36	Vs. II 48	ma-a-na-at {LÚ.⸢MEŠ⸣}DUGUD-TIM ma-a-na-at pé-ra-an ti-in-ti-eš {LÚ.⸢MEŠ}SIG₅-TIM⸣		
+24.3	24	IBoT 1.36	Vs. II 49	{TÚG}NÍG.⸢LÁM⸣{ḪI.A}-⸢ma⸣-aš-ma-aš {KUŠ}E.SIR SIG₅-TIM ḫi-lam-mi-li ú-⸢e-eš-ša-an-ta⸣		
+24.4	24	IBoT 1.36	Vs. II 50	*GAL LÚ{MEŠ}˽ŠUKUR-〈〈RI〉〉*-ia-aš-ma-aš NIMGIR.ÉRIN{MEŠ}-ia kat-ti-iš-mi i-ia-an-⸢ta {GIŠ}GIDRU{ḪI.A} ḫar-kán-zi⸣		
+25.1	25	IBoT 1.36	Vs. II 51	⸢*EGIR-pa-ma-kán*⸣ nam-ma iš-tar-na 1 IKU *〈〈nu nam-ma〉〉* 2 {LÚ.MEŠ}L[I-I]M˽ṢE-RI ⸢kat-ta(?)⸣		
+25.2	25	IBoT 1.36	Vs. II 52	i-ia-an-ta {GIŠ}ŠUKUR{ḪI.A} ḫar-kán-zi ma-a-na-at {LÚ.MEŠ}DUGUD-TIM ma-a-na-at		
+25.3	25	IBoT 1.36	Vs. II 53	pé-ra-an ti-ia-an-te-eš {LÚ.MEŠ}SIG₅-TIM {TÚG}NÍG.LÁM{ḪI.A}-ma-aš-ma-aš {KUŠ}E.SIR SIG₅-TIM ḫi-lam-me-li ⸢ú-e⸣-eš-ša-an-ta		
+25.4	25	IBoT 1.36	Vs. II 54	UGULA LI-IM˽ṢE-RI-ia-aš-ma-aš NIMGIR.ÉRIN{MEŠ}-ia kat-ti-iš-mi-〈〈ia〉〉 i-ia-an-ta		
+25.5	25	IBoT 1.36	Vs. II 55	{GIŠ}GIDRU{ḪI.A} ḫar-kán-zi		
+26.1	26	IBoT 1.36	Vs. II 56	EGIR-pa-ma-kán nam-ma iš-tar-na 1 IKU nu nam-ma 2 {LÚ.MEŠ}LI-IM˽ṢE-RI		
+26.2	26	IBoT 1.36	Vs. II 57	i-ia-an-ta {GIŠ}ŠUKUR{ḪI.A} ḫar-kán-zi {TÚG}NÍG.LÁM{ḪI.A}-ma-aš-〈ma-aš〉 {KUŠ}E.SIR SIG₅-TIM ḫi-lam-mi-li		
+26.3	26	IBoT 1.36	Vs. II 58	ú-e-eš-ša-an-ta UGULA LI-IM˽ṢE-RI-ia-aš-ma-aš NIMGIR.ÉRIN{MEŠ} kat-ti-iš-mi i-ia-an-ta		
+26.4	26	IBoT 1.36	Vs. II 59	{GIŠ}〈GIDRU〉{ḪI.A} ⸢ḫar-kán-zi⸣		
+27.1	27	IBoT 1.36	Vs. II 60	ŠA ⸢LI-IM⸣˽ṢE-RI-ma ku-iš ⸢ÉRIN{MEŠ}⸣-az nu ták-šu-la-a-an ta-pu-ú-ša		
+27.2	27	IBoT 1.36	Vs. II 61	⸢iš-ga-ra⸣-a-an ḫar-zi GÙB-la-aš GÙB-la-az iš-ka-ra-a-an ḫar-⸢zi⸣ n[a-a]t(?)		
+27.3	27	IBoT 1.36	Vs. II 62	⸢ZAG-ša ZAG⸣-az iš-ka-ra-a-an ḫar-zi ar-ḫa-ma-aš 3 IKU ⸢i-ia-at-ta⸣		
+27.4	27	IBoT 1.36	Vs. II 63	⸢ma-a-an⸣-ši pé-ra-an-ma ku-wa-pí KASKAL-iš ḫa-at-ku-uš na-aš an-da ⸢pa-iz-zi⸣		
+28.1	28	IBoT 1.36	Vs. II 64	⸢nam-ma⸣ ma-a-an ḫa-an-te-ez-zi-aš ku-iš ku-it tar-na-i		
+28.2	28	IBoT 1.36	Vs. II 65	na-aš-šu ⸢ANŠE.KUR.RA{ḪI⸣.A} na-aš-ma ta-at-ra-an-ta-an GU₄ na-at ⸢ḫa⸣-an-te-⸢ez⸣-zi-aš		
+28.3	28	IBoT 1.36	Vs. II 66	⸢wa⸣-aš-túl ⸢ma⸣-a-⸢an ap⸣-pé-ez-⸢zi⸣-aš-ma ku-iš ku-it tar-na-i		
+28.4	28	IBoT 1.36	Vs. II 67	n[a-a]t ⸢ap-pé⸣-ez-⸢zi⸣-[aš] wa-aš-túl		
+29.9	29	IBoT 1.36	Rs. III 1	[{LÚ}ME]-⸢ŠE-DI ku⸣-iš šar-kán-⸢du⸣-uš [ú-i-da-a-ez-zi		
+29.10	29	IBoT 1.36	Rs. III 2	na-aš A-NA LÚ˽ŠUKUR KÙ.SI₂₂ ⸢EGIR-an?⸣ [ti-i-e-ez-zi ma-a-aḫ-ḫa-an-ma]		
+29.11	29	IBoT 1.36	Rs. III 3	LUGAL-uš DI-NAM ú-e-ek-zi na-at {LÚ}ME-ŠE-D[I		
+29.12	29	IBoT 1.36	Rs. III 4	na-at-kán A-NA GAL ME-ŠE-DI ki-iš-ša-ri-i d[a-a-i(?)		
+29.13	29	IBoT 1.36	Rs. III 5	DI-NU na-at A-NA GAL ME-ŠE-DI *me*-ma-i GAL ME-ŠE-DI-ma [		
+30.1	30	IBoT 1.36	Rs. III 6	nam-ma GAL ME-ŠE-DI pa-iz-zi EGIR-an-na-aš-ši 2 {LÚ.⸢MEŠ⸣}BE-L[U-TI pa-a-an-zi]		
+30.2	30	IBoT 1.36	Rs. III 7	ma-a-an GAL {LÚ.MEŠ}KUŠ₇ na-aš-ma UGULA 10 na-at A-NA GAL ME-ŠE-⸢DI⸣ [EGIR-an]		
+30.3	30	IBoT 1.36	Rs. III 8	a-ra-an-ta a-ra-aḫ-zé-ia-az 1-aš ḫar-zi ma-a-na-aš ⸢{LÚ}ME⸣-[ŠE-DI ma-a-na-aš]		
+30.4	30	IBoT 1.36	Rs. III 9	BE-LU ku-iš-ki nu šar-kán-ti-i-uš ku-iš {LÚ}ME-ŠE-DI ú-⸢i-da-a⸣-ez-z[i]		
+30.5	30	IBoT 1.36	Rs. III 10	na-aš EGIR-pa-pát píd-da-a-i na-aš pa-iz-zi A-NA LÚ˽ŠUKUR KÙ.SI₂₂	KBo 30.187:Vs. II 2′	
+30.6	30	IBoT 1.36	Rs. III 11	ti-i-e-ez-zi na-aš-ta nam-ma 1 DI-NAM pa-ra-a ⸢kar⸣-pa-an-zi		
+31.1	31	IBoT 1.36	Rs. III 12	IŠ-TU DUMU{MEŠ}.É.GAL-TIM-ma GAL DUMU{MEŠ}.É.GAL ar-ta EGIR-an-na-aš-ši		
+31.2	31	IBoT 1.36	Rs. III 13	2 DUMU{MEŠ}.É.GAL a-ra-an-ta na-at 3-e-eš ma-a-aḫ-ḫa-an-ma šar-kán-ti-in		
+31.3	31	IBoT 1.36	Rs. III 14	ar-ḫa tar-na-an-zi nu-za GAL ME-ŠE-DI pé-e-ta-an-pát ḫar-zi 2 BE-LU-TI-ma-aš-ši		
+31.4	31	IBoT 1.36	Rs. III 15	ku-i-e-eš EGIR-an a-ra-an-ta ma-a-⸢na?-at?⸣ LÚ?˽ŠUKUR?⸣ ma-[a-na-at {LÚ}]ME-[ŠE]-DI na-at EGIR-pa pa-a-an-zi nu EGIR-pa	KBo 30.187:Vs. II 4′	
+31.5	31	IBoT 1.36	Rs. III 16	{LÚ.MEŠ}ME-ŠE-DI ú-e-mi-an-zi a-ra-aḫ-zi-ia-az ku-iš {LÚ}ME-ŠE-DI ḫar-zi		
+31.6	31	IBoT 1.36	Rs. III 17	ma-a-aḫ-ḫa-an-ma šar-kán-ti-in ta-ma-in ú-wa-te-ez-zi		
+32.1	32	IBoT 1.36	Rs. III 18	nu A-NA GAL ME-ŠE-DI ku-i-e-eš 2 BE-LU-TI EGIR-an a-ra-an-ta na-at šar-kán-ti		
+32.2	32	IBoT 1.36	Rs. III 19	an-dur-za ta-pu-ša i-ia-an-ta a-ra-aḫ-za-ma-az ku-iš {LÚ}ME-ŠE-DI ḫar-zi		
+32.3	32	IBoT 1.36	Rs. III 20	na-aš-ta ma-a-aḫ-ḫa-an šar-kán-ti-in A-NA {LÚ.MEŠ}ME-ŠE-DU-TIM ḫa-an-da-a-an-zi		
+32.4	32	IBoT 1.36	Rs. III 21	a-pa-ša-kán šar-kán-ti-in *〈〈EGIR-an ar-ḫa〉〉* EGIR-an ar-ḫa pa-iz-zi		
+32.5	32	IBoT 1.36	Rs. III 22	⸢na⸣-aš šar-⸢kán⸣-ti-i a-ra-aḫ-za ZAG-az i-ia-an-na-i		
+33.1	33	IBoT 1.36	Rs. III 23	ma-a-an DUMU.É.GAL-ma EGIR-an-da me-[mi]-an ú-da-i na-aš GÙB-la-az-pát		
+33.2	33	IBoT 1.36	Rs. III 24	IŠ-TU DUMU{MEŠ}.É.GAL EGIR-an-da ú-ez-zi EGIR-pa-ma-aš ku-wa-pí ú-ez-zi		
+33.3	33	IBoT 1.36	Rs. III 25	na-aš a-ap-pa-ia-pát a-pu-u-un KASKAL-an ú-ez-zi A-NA {LÚ.MEŠ}ME-ŠE-DU-TI-ma-aš-kán		
+33.4	33	IBoT 1.36	Rs. III 26	pé-ra-⸢an⸣ ar-ḫa ú-ez-zi		
+34.1	34	IBoT 1.36	Rs. III 27	{LÚ}ME-⸢ŠE-DU⸣-ia ku-iš EGIR-an-da pa-iz-zi na-aš ZAG-az IŠ-⸢TU⸣ {LÚ}ME-ŠE-DI		
+34.2	34	IBoT 1.36	Rs. III 28	EGIR-an-⸢da⸣ pa-iz-zi EGIR-pa-ia-aš ZAG-az ⸢a⸣-pu-u-un-pát KASKAL-an pa-iz-zi		
+34.3	34	IBoT 1.36	Rs. III 29	{LÚ.MEŠ}ME-⸢ŠE⸣-DU-TI-ma-aš-kán pé-ra-an ar-ḫa Ú-⸢UL⸣ pa-iz-zi na-aš IŠ-TU		
+34.4	34	IBoT 1.36	Rs. III 30	DUMU.É.[G]AL pa-iz-zi		
+35.1	35	IBoT 1.36	Rs. III 31	ma-⸢a⸣-[a]n šar-kán-ti-iš-ma ar-ta A-NA {LÚ}ME-ŠE-DI-ma na-aš-ma A-NA DUMU.É.GAL		
+35.2	35	IBoT 1.36	Rs. III 32	[DI]-NU na-aš-kán ⸢šar⸣-kán-ti-in pé-ra-an ar-ḫa Ú-UL pa-iz-zi		
+35.3	35	IBoT 1.36	Rs. III 33	⸢EGIR⸣-an ar-ḫa-aš-kán pa-iz-zi nu-za a-ra-aḫ-za ku-iš ḫar-zi		
+35.4	35	IBoT 1.36	Rs. III 34	na-aš pa-iz-zi a-pé-e-da-ni kat-ta-an ti-ia-az-zi		
+36.1	36	IBoT 1.36	Rs. III 35	ma-a-⸢an⸣ a-ra-aḫ-ze-na-an-ma ku-in-ki ÉRIN{MEŠ}-an na-aš-šu ÉRIN{MEŠ} {URU}ka₄-a-aš-ga ku-u-ru-ra-aš		
+36.2	36	IBoT 1.36	Rs. III 36	na-aš-ma ÉRIN{MEŠ} {URU}kum-ma-ḫa ku-i-na-an im-ma ku-in ÉRIN{MEŠ} LUGAL-*uš* ḫal-za-a-*i*		
+36.3	36	IBoT 1.36	Rs. III 37	nu {LÚ.MEŠ}ME-ŠE-DU-TIM EGIR-an-da ḫu-u-ma-an-te-eš pa-a-an-zi *ma*-a-[an-š]a-ma-aš		
+36.4	36	IBoT 1.36	Rs. III 38	{GIŠ}ŠUKUR{ḪI.A}-ma te-pa-u-e-eš-zi na-aš-ta A-NA LÚ{MEŠ}˽ŠUKUR{ḪI.A} {GIŠ}ŠU[KUR{ḪI.A}]		
+36.5	36	IBoT 1.36	Rs. III 39	⸢ar⸣-ḫa ta-an-zi na-at EGIR-an-da pa-a-an-zi na-at-za ḫu-u-la-li-⸢ia-u⸣-wa-ar		
+36.6	36	IBoT 1.36	Rs. III 40	ḫal-⸢zi-iš⸣-ša-an-zi		
+37.1	37	IBoT 1.36	Rs. III 41	⸢{GIŠ}⸣GIDRU{ḪI.A}-u-wa-an-te-eš-ma-at EGIR-an-da Ú-UL pa-a-an-zi Ú-UL-aš-ma-aš a-⸢a⸣-r[a]		
+37.2	37	IBoT 1.36	Rs. III 42	[{LÚ.M]EŠ}ME-ŠE-DU-TI-ma-kán ku-i-e-eš a-aš-ša-an-zi nu ma-a-an {GIŠ}ŠUKUR ku-iš		
+37.3	37	IBoT 1.36	Rs. III 43	⸢Ú⸣-UL ḫar-⸢zi⸣ nu-za {GIŠ}GIDRU{ḪI.A} ku-⸢it⸣ ta-an-zi na-at-kán ŠA {GIŠ}kal-mu-ša-aš		
+37.4	37	IBoT 1.36	Rs. III 44	D[UMU].⸢É⸣.[GAL] Ú-UL ḫa-an-da-⸢a⸣-[et]-t[a-r]i pa-ra-a da-ma-a-e-eš 2 DUMU.É.GAL		
+37.5	37	IBoT 1.36	Rs. III 45	ti-⸢en⸣-zi ⸢nu-uš⸣-ši-⸢kán⸣ a-pé-e ḫa-a[n-da-a-a]n-zi {LÚ.MEŠ}ME-ŠE-DI-ma ku-i-e-eš		
+37.6	37	IBoT 1.36	Rs. III 46	{GIŠ}GIDRU{ḪI.A} ḫar-kán-zi na-at-ša-ma-aš [EGIR-an i-ia-a]n-ta		
+38.1	38	IBoT 1.36	Rs. III 47	⸢ma⸣-a-an {LÚ}ḪA-ZA-AN-NU-ma na-aš-ma UGULA NIMGIR.ÉRIN{ME[Š} ḫa-an-da-et-t]a-ri nu-uš-ma-aš-kán		
+38.2	38	IBoT 1.36	Rs. III 48	a-pé-e ḫa-an-da-a-an-zi a-pé-e-da-aš a-a-r[a ma-a-an-kán {GI]Š}ḫu-lu-⸢ga-an-ni-ma⸣		
+38.3	38	IBoT 1.36	Rs. III 49	EGIR-an-da pa-a-an-zi na-at {GIŠ}GIDRU-u-wa-an-⸢te-eš EGIR-an-da⸣ Ú-UL pa-⸢a⸣-[an-zi]		
+38.4	38	IBoT 1.36	Rs. III 50	{GIŠ}ŠUKUR{ḪI.A}-za ta-an-zi		
+39.1	39	IBoT 1.36	Rs. III 51	ma-a-an šar-kán-te-eš-ma zi-in-na-an-ta-ri nu ap-pé-ez-zi-an ku-⸢in⸣		
+39.2	39	IBoT 1.36	Rs. III 52	šar-kán-ti-in pé-ḫu-ta-an-zi na-aš ma-a-aḫ-ḫa-an pé-ra-an ar-ḫa pa-iz-zi		
+39.3	39	IBoT 1.36	Rs. III 53	nu {LÚ}ME-ŠE-DI ku-iš šar-kán-ti-uš ú-i-da-a-ez-zi nu A-NA GAL ME-ŠE-DI *na-aš-⸢ma*⸣ A-⸢NA GAL!? DUMU{MEŠ}.É⸣.[GAL(?)] ⸢na-aš-ma(?)⸣ [A-N]A(?) ku⸣-iš ⸢{LÚ⸣}ME-ŠE-D[I a]n-dur-za ḫar-zi nu a-pé-⸢e⸣-[d]a-ni te-ez-zi		
+39.4	39	IBoT 1.36	Rs. III 54	ḫu-u-la-li-it-ta-at-wa GAL ME-ŠE-DI-ma na-aš-ma UGULA 10 ME-ŠE-DI na-aš-ma ⸢NIMGIR⸣.ÉRIN⸢{MEŠ}⸣ LUGAL-i te-ez-zi ta-ru-up-ta-at-wa		
+40.1	40	IBoT 1.36	Rs. III 55	nu LUGAL-uš ma-a-an {GIŠ}GIGIR ú-e-ek-zi {LÚ}ME-ŠE-DI-ma {GIŠ}GU.ZA pé-e-da-i		
+40.2	40	IBoT 1.36	Rs. III 56	na-at da-a-i nu-za LUGAL-uš {GIŠ}GIGIR e-ep-zi kar-šu-wa-ša ku-iš {LÚ}ME-ŠE-⸢DU⸣		
+40.3	40	IBoT 1.36	Rs. III 57	nu {GIŠ}GIDRU ḫar-zi nu ZAG-an ANŠE.KUR.RA ZAG-az ki-iš-ša-ra-az {ZABAR}šu-u-ur-⸢zi⸣		
+40.4	40	IBoT 1.36	Rs. III 58	e-⸢ep⸣-zi GÙB-la-az-ma {GIŠ}ka-a-pu-úr ḫar-zi {GIŠ}GIDRU-za-an an-da ḫar-zi		
+40.5	40	IBoT 1.36	Rs. III 59	nu {GIŠ}GIGIR me-na-aḫ-ḫa-an-da ta-me-eš-ša-an ḫar-zi na-⸢at⸣ Ú-UL ak-kur-ri-ia-i		
+41.1	41	IBoT 1.36	Rs. III 60	{LÚ.MEŠ}ME-ŠE-DI-ma ku-e {GIŠ}ŠUKUR{ḪI.A} ḫar-kán-zi na-at A-NA {LÚ}ša-la-aš-ḫa ⸢{GIŠ}ŠUKUR!?{ḪI}!?{⸣.[A}?]		
+41.2	41	IBoT 1.36	Rs. III 61	pí-an-zi ma-a-aḫ-ḫa-an {GIŠ}ḫu-lu-ga-an-ni-iš pár-na-aš-ša pa-iz-zi {LÚ}ša-la-aš-ḫa-aš-⸢ma⸣		
+41.3	41	IBoT 1.36	Rs. III 62	{GIŠ}ŠUKUR{ḪI.A} A-NA {LÚ}Ì.DU₈ pa-a-i ⸢na⸣-at-kán {É}ḫi-lam-ni ša-ra-a pé-e-da-⸢i⸣		
+41.4	41	IBoT 1.36	Rs. III 63	ma-a-an {GIŠ}ḫu-lu-ga-a-an-na-za-ma ne-e-a-ri nu 1 {LÚ}ME-ŠE-DI IŠ-TU {GIŠ}⸢ŠUKUR⸣		
+41.5	41	IBoT 1.36	Rs. III 64	A-NA {LÚ.MEŠ}ME-ŠE-DU-TIM A-NA DUMU{MEŠ}.É.GAL-ia iš-ki-da-a-aḫ-ḫi nu {URU}né-ši-li ki-iš-ša-an t[e-e]z-[zi]		
+41.6	41	IBoT 1.36	Rs. III 65	ta-pu-ú-ša		
+42.1	42	IBoT 1.36	Rs. III 66	nu {LÚ.MEŠ}ME-ŠE-DU-TI DUMU{MEŠ}.É.GAL-ia EGIR-an ar-ḫa pít-ti-ia-an-zi		
+42.2	42	IBoT 1.36	Rs. III 67	{LÚ.MEŠ}ša-a-la-aš-ḫi-iš-ma-aš-ša-an GÙB-li A-NA ANŠE.GÌR.NUN.NA še-er ar-ḫa x[		
+42.3	42	IBoT 1.36	Rs. III 68	na-aš-ta {GIŠ}ḫu-lu-ga-an-ni-in EGIR-pa ne-ia-an-zi {GIŠ}ŠUKUR{ḪI.A}-ma [		
+42.4	42	IBoT 1.36	Rs. III 69	ŠA LÚ{MEŠ}˽ŠUKUR *Ù ŠA* {LÚ.MEŠ}LI-IM˽ṢE-RI ú-e-eḫ-zi nu ḫa-a[n?-te-ez-zi]		
+42.5	42	IBoT 1.36	Rs. III 70	ap-pé-ez-zi ki-ša-ri [		
+43.1	43	IBoT 1.36	Rs. III 71	nu {GIŠ}ḫu-lu-ka-a-an-na-az {É}ḫa-le-tu-u-wa-aš pa-iz-zi nu [ma-a-aḫ-ḫa-an]		
+43.2	43	IBoT 1.36	Rs. III 72	KÁ.GAL-aš ma-an-ni-in-ku-wa-aḫ-ḫi nu {LÚ.MEŠ}ALAM.ZU₉-TIM {LÚ}[ki-i-ta-aš-ša]		
+43.3	43	IBoT 1.36	Rs. III 73	ŠA LÚ{MEŠ}˽ŠUKUR A-NA {GIŠ}ŠUKUR{ḪI.A} *〈〈ḫa-an-te-ez-zi〉〉 EGIR!?-an x* [ḫu-ia-an-te-eš]		
+43.4	43	IBoT 1.36	Rs. III 74	na-aš-ta ma-a-aḫ-ḫa-an {LÚ.MEŠ}ALAM.ZU₉ KÁ.GAL-aš an-da [a-ra-an-zi]		
+43.5	43	IBoT 1.36	Rs. III 75	nu a-ḫa-a ḫal-zi-ia-an-zi {LÚ}ki-i-ta-aš-ma Ú-UL [ḫal-za-a-i		
+44.1	44	IBoT 1.36	Rs. III 76	ma-a-aḫ-ḫa-an-ma-kán {GIŠ}ḫu-lu-ga-an-⸢ni-ia⸣(-)[	KBo 30.187:Vs. II 5′	
+44.2	44	IBoT 1.36	Rs. III 77	pa-ra-a ap-pa-an-zi nu {LÚ.MEŠ}⸢ALAM⸣.Z[U₉ {LÚ}ki-i-ta-aš-ša		
+44.3	44	IBoT 1.36	Rs. III 78	ḫal-zi-⸢an⸣-[zi		
+44.4	44	IBoT 1.36	Rs. IV 1	[LÚ{MEŠ} {UR]U}ḫa-aḫ-ḫa-ma ⸢EGIR⸣-an ḫu-ia-an-te-eš ŠA ⸢LÚ{MEŠ}˽ŠUKUR⸣-ma-aš-〈ma-aš〉 {GIŠ}ŠUK[UR{ḪI.A}]		
+44.5	44	IBoT 1.36	Rs. IV 2	[LÚ{MEŠ}˽Š]UKUR KÙ.SI₂₂-ia pé-ra-an KI.MIN ḫu-ia-an-te-eš LÚ{MEŠ} {URU}ḫa-⸢aḫ⸣-ḫa-ma EGIR-an [ ]		
+44.6	44	IBoT 1.36	Rs. IV 3	[i-ia-a]n-ta nu SÌR-RU ma-a-aḫ-ḫa-an-ma-aš-ta {LÚ.MEŠ}ALAM.ZU₉ ⸢{É}⸣ḫi-lam-⸢na-aš⸣		
+44.7	44	IBoT 1.36	Rs. IV 4	[KÁ.GA]L-aš an-da a-ra-an-zi nu a-ḫa-a ḫal-zi-an-zi {LÚ}ki-i-ta-aš-ma		
+44.8	44	IBoT 1.36	Rs. IV 5	[nam]-ma Ú-UL ḫal-za-a-i ma-a-aḫ-ḫa-an-ma ANŠE.GÌR.NUN.NA{ḪI.A} KÁ.GAL-aš pa-ra-a		
+44.9	44	IBoT 1.36	Rs. IV 6	[kar?]-pa-an-zi nu {LÚ.MEŠ}ALAM.ZU₉ {LÚ}ki-i-ta-aš-ša ḫal-za-a-i nam-ma-⸢at⸣-kán		
+44.10	44	IBoT 1.36	Rs. IV 7	[lu-u]š-ta-ni-ia-az kat-ta pa-a-an-zi		
+45.1	45	IBoT 1.36	Rs. IV 8	[nu?] LÚ{MEŠ}˽ŠUKUR ma-a-aḫ-ḫa-an {É}ḫi-lam-mar ar-ḫa ták-ša-an ša-a-⸢ar?-ri⸣		
+45.2	45	IBoT 1.36	Rs. IV 9	[nu?] *ku-wa-pí* LÚ{MEŠ}˽ŠUKUR *{GIŠ}ŠUKUR{ḪI.A} ti-ia-an-te-eš ku-wa-pí pa-a-an?-zi? a-pé*-⸢e?-ta?-az?-pát?⸣ pa-iz-zi GAL ŠU[KUR{ḪI.A}(?)]		
+45.3	45	IBoT 1.36	Rs. IV 10	[kat?-t]a?-an *ti?-ia?-zi* {LÚ}ME-ŠE-DI-ma {GIŠ}GU.⸢ZA⸣ da-a-i na-aš-kán A-NA DUMU[{MEŠ}].⸢É⸣.[GA]L-TIM	KBo 30.187:Vs. II 6′	na-dumu: KBo 30.187 Vs. II 6′
+45.4	45	IBoT 1.36	Rs. IV 11	[GÙ]B-la-az a-wa-an ar-ḫa pa-iz-zi na-aš pa-iz-zi {GIŠ}UM[BI]N GÙB-la-az	KBo 30.187:Vs. II 7′	
+45.5	45	IBoT 1.36	Rs. IV 12	⸢i⸣-ia-at-ta ma-a-aḫ-ḫa-an-ma {GIŠ}ḫu-lu-⸢ga-an-ni-in⸣ wa-aḫ-nu-⸢wa-an⸣-zi		
+45.6	45	IBoT 1.36	Rs. IV 13	nu {GIŠ}GU.ZA ti-it-ta-nu-zi		
+46.1	46	IBoT 1.36	Rs. IV 14	LÚ{MEŠ} {URU}ḫa-aḫ-ḫa-ma ka-ru-uš-⸢ši⸣-an-zi [ ] ⸢ŠA?⸣(-)[ ]x x-ma-kán É?.G]AL-LIM-*〈〈ma-at?-kán〉〉* [ŠA? KÁ.⸢GAL⸣		
+46.2	46	IBoT 1.36	Rs. IV 15	ša-ra-a Ú-UL ú-wa-an-zi ma-a-an 2 {É}ḫi-l[am-mar] na-at-kán kat-te-ra		
+46.3	46	IBoT 1.36	Rs. IV 16	KÁ.GAL-TIM ša-ra-a ú-wa-an-zi ša-ra-a-⸢az-zi-ma⸣-at-kán KÁ.GAL		
+46.4	46	IBoT 1.36	Rs. IV 17	ša-ra-a Ú-UL ú-wa-an-zi		
+47.1	47	IBoT 1.36	Rs. IV 18	ma-a-*aḫ-ḫa-an-ma-kán* LUGAL-uš {GIŠ}ḫu-lu-ga-na-az ⸢kat-ta⸣ ti-ie-ez-zi nu ma-a-an		
+47.2	47	IBoT 1.36	Rs. IV 19	GAL ME-ŠE-DI ar-ta nu GAL ME-ŠE-DI EGIR-a[n]-ta UŠ-KÉ-EN nu *LUGAL-un* EGIR-pa	KBo 30.187:Vs. II 7′	
+47.3	47	IBoT 1.36	Rs. IV 20	A-NA GAL DUMU{MEŠ}.É.GAL ḫi-ik-zi ma-a-an ta-⸢ma⸣-iš-*ma* ku-iš-ki BE-LU-〈〈LUM〉〉		
+47.4	47	IBoT 1.36	Rs. IV 21	ḫa-an-da-a-et-ta ku-iš ḫa-an-te-ez-zi-[a]n-ni ar-ta nu a-pa-aš UŠ-KÉ-EN		
+47.5	47	IBoT 1.36	Rs. IV 22	ma-a-an BE-LU GAL-ma Ú-UL ku-iš-ki ḫa-⸢an⸣-da-a-et-ta-ri nu ku-iš		
+47.6	47	IBoT 1.36	Rs. IV 23	{LÚ}ME-ŠE-DI-ma ar-ta nu a-pa-aš UŠ-⸢KÉ-EN⸣ ma-a-na-aš-ta {GIŠ}GIGIR-za-ma ku-wa-pí an-da pa-iz-zi		
+47.7	47	IBoT 1.36	Rs. IV 24	na-aš-ta ma-a-aḫ-ḫa-an LUGAL-uš {GIŠ}GIGIR-za kat-ta ti-ia-[zi GAL ME-Š]E-DI LUGAL-⸢i EGIR⸣-an-da IT-TI {LÚ.MEŠ}ME-ŠE-DI UŠ-KÉ-EN-[NU ka]r-šu-wa-ša ku-⸢iš⸣ {LÚ}ME-ŠE-DI na-aš ŠA {GIŠ}GIGIR ZAG-aš {GIŠ}UMBIN me-na-aḫ-ḫa-an-da UŠ-KÉ-EN ⸢{LÚ}sicKAR⸣-TAP-PU-ma GÙB-la-aš {GIŠ}UMBIN me-na-a[ḫ-ḫa-an-da] UŠ-KÉ-EN		
+48.1	48	IBoT 1.36	Rs. IV 25	LUGAL-uš-kán {É}ḫa-le-en-tu-u-wa-aš [an-da p]a-iz-zi ⸢na⸣-aš-ta {LÚ}ME-ŠE-DI		
+48.2	48	IBoT 1.36	Rs. IV 26	LÚ˽ŠUKUR KÙ.SI₂₂ {LÚ}Ì.DU₈ an-da ⸢ú⸣-[wa-an-z]i ⸢nu⸣-uš-ša-an GAL-az		
+48.3	48	IBoT 1.36	Rs. IV 27	{É}ka-a-aš-ka-aš-te-pa-az ša-ra-⸢a⸣ [ú-wa-a]n-⸢zi⸣ nu {URUDU}za-ak-ki-in pé-eš-ši-an-zi	KBo 30.187:Vs. II 8′	
+48.4	48	IBoT 1.36	Rs. IV 28	LÚ˽ŠUKUR ⸢KÙ.SI₂₂⸣ {GIŠ}ŠUKUR GAR.RA ku-it ḫar-zi n[a-at {É}ḫ]i-i-⸢li kat-ta da⸣-a-⸢i⸣		
+49.1	49	IBoT 1.36	Rs. IV 29	nu LÚ˽ŠUKUR KÙ.SI₂₂ {GIŠ}ŠUKUR GAR.RA k[u-it ḫa]r-zi na-at {É}ḫi-i-li kat-ta		
+49.2	49	IBoT 1.36	Rs. IV 30	da-a-i {LÚ.MEŠ}ME-ŠE-DI ku-wa-pí *du*-u[n-na-ke-e]š-ni *ti*-iš-ša-kán-zi		
+50.1	50	IBoT 1.36	Rs. IV 31	{LÚ.MEŠ}ME-ŠE-DI-ma ku-e {GIŠ}⸢ŠUKUR⸣[{ḪI.A} ḫar-kán]-zi na-at-kán pa-ra-a ŠA {LÚ}ME-ŠE-DI		
+50.2	50	IBoT 1.36	Rs. IV 32	{É}ḫi-i-li pa-a-a[n-z]i nu-[za pé-e-ta-an] ap-pa-an-zi na-at a-ra-an-ta-ri	KBo 30.187:Vs. II 9′	
+50.3	50	IBoT 1.36	Rs. IV 33	{GIŠ}ŠUKUR{⸢ḪI⸣.A}-ia ḫa[r-kán-zi kat-ta-ma-at(?)] Ú-UL ti-an-zi		
+51.1	51	IBoT 1.36	Rs. IV 34	ku-⸢in⸣-ma {LÚ}ME-ŠE-DI x[ ](-)*x-an?-zi? na-aš-kán pa-ra?-a? pa-iz-zi {GIŠ}ŠUKUR-ia ḫar-zi		
+51.2	51	IBoT 1.36	Rs. IV 35	na-*aš?-⸢kán⸣ É.GAL-LIM(?)(-)x*[ ]x-ma-aš {É}lu-uš-*ta*-ni-ia a-ri! nu {GIŠ}ŠUKUR		
+51.3	51	IBoT 1.36	Rs. IV 36	IT-TI {LÚ}Ì.DU₈ É(.)[ ]-ma? ⸢KI⸣.MIN		
+52.1	52	IBoT 1.36	Rs. IV 37	nu ku-it-⸢ma-an⸣ x[ ] SIG₅-*at-ta* nu {LÚ}ḫa-ag-ga-zu-wa-aš-ši-eš		
+52.2	52	IBoT 1.36	Rs. IV 38	IŠ-TU ⸢É⸣(.)x[ ]x 1 {UZU}ÚR za-nu-wa-an IŠ-TU É GA-ia		
+52.3	52	IBoT 1.36	Rs. IV 39	1 NA-MA-AN-⸢DU⸣ [GA KU₇ ] {⸢LÚ⸣.MEŠ}ME-ŠE-DI-TIM pa-a-i na-at-za a-ta-an-zi		
+53.1	53	IBoT 1.36	Rs. IV 40	A-NA DUMU{MEŠ}.É.GAL-⸢ia⸣[ 1 {UZU}Ú]R ⸢za-nu-wa-an⸣ 1 ⸢NA-MA⸣-AN-DU GA *KU₇*		
+53.2	53	IBoT 1.36	Rs. IV 41	pí-an-zi na-at-za [a-ta-an-zi		
+55.1	55	IBoT 1.36	Rs. IV 45	LÚ˽ŠUKUR KÙ.SI₂₂-m[a ]x ⸢A-NA⸣ LÚ{MEŠ}˽⸢ŠUKUR lu⸣-ú-i-li [	KBo 30.187:Vs. II 9′; KBo 30.187:Vs. II 10′	
+55.2	55	IBoT 1.36	Rs. IV 46	ki-iš-ša-an ḫal-za-⸢a⸣-[i ]x [	KBo 30.187:Rs. III 1	
+col1	col	IBoT 1.36	Rs. IV 53	DUB 1{KAM} ŠA {LÚ}ME-ŠE-DI iš-ḫi-ú-l[a-a]š Ú-UL ⸢QA⸣-TI		

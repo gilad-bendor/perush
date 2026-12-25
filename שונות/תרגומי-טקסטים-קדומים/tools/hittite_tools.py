@@ -109,6 +109,11 @@ P_ANI = os.path.join(KINGS, "1-אניתה")
 P_HAT = os.path.join(KINGS, "2-ימי-חתושילי-הראשון")
 P_TEL = os.path.join(KINGS, "3-הצהרת-תליפינו")
 P_APO = os.path.join(KINGS, "4-האפולוגיה-של-חתושילי-השלישי")
+P_OATH = os.path.join(LAWS, "10-השבועות-הצבאיות")  # Round 14 run 3 (2026-12-26): the military oaths, the king's instructions
+P_WORD = os.path.join(LAWS, "11-דברי-המלך-למשרתיו")
+P_GOV = os.path.join(LAWS, "12-מושל-הגבול-ראש-העיר-והצבא")
+P_GUARD = os.path.join(LAWS, "13-שומרי-המלך")
+P_LORD = os.path.join(LAWS, "14-שבועות-האדונים-ואנשי-החצר")
 
 
 def _hpm_myth(cth, parts=None):
@@ -193,6 +198,17 @@ UNITS = {
     "PC": (P_HAT, "סיפורי ההיכל (CTH 8)", "comp", "composite-PC.tsv", "CTH-8"),
     "TP": (P_TEL, "הצהרת תֶּלִיפִּינוּ (CTH 19)", "comp", "composite-TP.tsv", "CTH-19"),
     "AH": (P_APO, "האפולוגיה של חַתּוּשִׁילִי השלישי (CTH 81)", "hist", "HPM/HIST--CTH-81", "CTH-81"),
+    # Round 14 run 3 (2026-12-26): the military oaths and the royal instructions – HPM for OS2 and RD, else our composites
+    "OS1": (P_OATH, "השבועה הצבאית הראשונה (CTH 427)", "comp", "composite-OS1.tsv", "CTH-427"),
+    "OS2": (P_OATH, "השבועה הצבאית השנייה (CTH 493)", "besrit", "HPM/BESRIT--CTH-493", "CTH-493"),
+    "RD": (P_WORD, "תוכחת המלך לעבדיו (CTH 272)", "besrit", "HPM/KE--CTH-272", "CTH-272"),
+    "KS": (P_WORD, "אל משרתי ההיכל: טוהרת המלך (CTH 265)", "comp", "composite-KS.tsv", "CTH-265"),
+    "BG": (P_GOV, "החובות של מושל הגבול (CTH 261)", "comp", "composite-BG.tsv", "CTH-261"),
+    "TM": (P_GOV, "החובות של ראש העיר חַתּוּשָׁה (CTH 257)", "comp", "composite-TM.tsv", "CTH-257"),
+    "MI": (P_GOV, "דברי תּוּדְחַלִיָּה אל הצבא (CTH 259)", "comp", "composite-MI.tsv", "CTH-259"),
+    "PG": (P_GUARD, "החובות של שומרי המלך (CTH 262)", "comp", "composite-PG.tsv", "CTH-262"),
+    "OL": (P_LORD, "שבועת האדונים, בני המלך ואנשי החצר (CTH 255.2)", "comp", "composite-OL.tsv", "CTH-255"),
+    "OC": (P_LORD, "שבועת אנשי החצר (CTH 255.1)", "comp", "composite-OC.tsv", "CTH-255"),
 }
 # Sections of an HPM edition left out by a measured rule (Round 11 run 4; the user's rule on damaged texts, guidelines §1):
 # fewer than a quarter of the section's clauses keep two whole words (or are whole). {KEY: section ids, with the part prefix}
@@ -204,6 +220,9 @@ OMIT = {
     "D10": ["§ 6''", "§ 9'''"],
     "D12": ["§ 18", "§ 28"],
     "JS": ["1 § 4'", "1 § 6''", "2 § 1", "2 § 3", "2 § 4'"],
+    # Round 14 run 3: fewer than half of the paragraph's clauses are readable
+    "OS2": ["§ 1", "§ 2", "§ 5", "§ 6", "§ 7", "§ 8", "§ 9", "§ 10", "§ 16", "§ 17"],
+    "RD": ["§ 1'"],
 }
 PROJECT_ORDER = {P_HL: ["HL1", "HL2", "HLPT"], P_IN: ["IN"], P_RIT: ["AS", "UH", "PU", "AM", "AM2"],
                  P_SER: ["IL", "HE"], P_KUM: ["KU", "UL", "LA", "SI"], P_SR: ["SR"], P_TALE: ["ZA", "AP", "EL"],
@@ -211,14 +230,17 @@ PROJECT_ORDER = {P_HL: ["HL1", "HL2", "HLPT"], P_IN: ["IN"], P_RIT: ["AS", "UH",
                  P_SUN: ["ST", "SH", "KZ", "KP", "AA"], P_MUR: ["AR", "TL", "PP", "MP", "GA"],
                  P_LATE: ["MW", "MK", "HP", "PD", "UT"],
                  P_KING: ["RC", "PB"], P_DEAD: ["D1", "D8", "D10", "D12", "BT", "JS"], P_DEEP: ["DG", "NG"],
-                 P_VOW: ["OA", "QV"], P_ANI: ["AT"], P_HAT: ["HA", "HT", "PC"], P_TEL: ["TP"], P_APO: ["AH"]}
+                 P_VOW: ["OA", "QV"], P_ANI: ["AT"], P_HAT: ["HA", "HT", "PC"], P_TEL: ["TP"], P_APO: ["AH"],
+                 P_OATH: ["OS1", "OS2"], P_WORD: ["RD", "KS"], P_GOV: ["BG", "TM", "MI"], P_GUARD: ["PG"],
+                 P_LORD: ["OL", "OC"]}
 WITNESSES_HL1 = {"291.1": "HPM/CHiL--CTH-291.1", "291.3": "HPM/CHiL--CTH-291.3", "291.4": "HPM/CHiL--CTH-291.4",
                  "291.5": "HPM/CHiL--CTH-291.5"}
 NIQ = "֑-ֽֿ-ׇ"
 RITUAL_GLOSS_FOLDERS = ["CTH-394", "CTH-410", "CTH-407", "CTH-391", "CTH-757"]
 REND = [os.path.join(ROOT, LAWS, "renderings.md"), os.path.join(ROOT, RIT, "renderings.md"),
         os.path.join(ROOT, MYTH, "renderings.md"), os.path.join(ROOT, PRAY, "renderings.md"),
-        os.path.join(ROOT, RIT, "renderings--kingship-and-dead.md"), os.path.join(ROOT, KINGS, "renderings.md")]
+        os.path.join(ROOT, RIT, "renderings--kingship-and-dead.md"), os.path.join(ROOT, KINGS, "renderings.md"),
+        os.path.join(ROOT, LAWS, "renderings--oaths-and-instructions.md")]
 MYTH_KEYS = ("IL", "HE", "KU", "UL", "SR", "ZA", "AP", "EL", "TE", "SG", "LI", "AZ", "MU", "LA", "SI", "GI")  # the myth renderings' H-tables apply to these only;
 # the law and ritual files' H-tables apply to every Hittite text (2026-10-30, Round 5 run 2)
 PRAYER_KEYS = ("ST", "SH", "KZ", "KP", "AA", "AR", "TL", "PP", "MP", "GA", "MW", "MK", "HP", "PD", "UT")
@@ -228,6 +250,8 @@ RITE_KEYS = tuple(k for p in (P_KING, P_DEAD, P_DEEP, P_VOW) for k in PROJECT_OR
 # the rites of kingship and the dead (Round 11 run 4) read the law, ritual and myth tables and their own (the fifth file)
 KINGS_KEYS = tuple(k for p in (P_ANI, P_HAT, P_TEL, P_APO) for k in PROJECT_ORDER[p])
 # the historical texts (Round 12 run 3) read the first four files and their own (the sixth); part II adds its projects here
+DUTY_KEYS = tuple(k for p in (P_OATH, P_WORD, P_GOV, P_GUARD, P_LORD) for k in PROJECT_ORDER[p])
+# the oaths and instructions (Round 14 run 3) read the law and ritual tables, the kings' and their own (the seventh file)
 NAME_ALIAS = [  # names written with logograms, whose parts would fire the gods' and cities' rows (KINGS_KEYS only)
     (r"\{m\} ?(?:\{d\} ?(?:sîn|xxx|30)|arma)-\{d\} ?(?:[iị]škur|u)\b", "{m}armatarḫunta"),
     (r"\{uru\} ?\{d\} ?u-", "{uru}tarḫuntašša-"), (r"\{m\}urḫi-\{d\} ?u\b", "{m}urḫiteššup"),
@@ -406,6 +430,8 @@ def _hpm_rows(key, kind, pre, base, idx, done):
     for c in d["clauses"]:
         if (f"{pre} {c['sec']}" if pre else c["sec"]) in OMIT.get(key, ()):
             continue
+        if key == "RD" and not c["master"].strip():
+            continue  # HPM's closing "the text breaks off", printed as a second clause 35
         if kind == "hist" and not c["master"].strip() and out:
             out[-1]["mss"] = out[-1]["mss"] + c["mss"]  # HPM misnumbered one copy's line of CTH 81 [27] as [7]
             continue
@@ -548,7 +574,9 @@ def _rend_for(key):
     if key in RITE_KEYS:
         return REND[:3] + REND[4:5]  # not the prayers' tables
     if key in KINGS_KEYS:
-        return REND[:4] + REND[5:]
+        return REND[:4] + REND[5:6]
+    if key in DUTY_KEYS:
+        return REND[:2] + REND[5:7]
     if key in PRAYER_KEYS:
         return REND[:4]
     return REND[:3] if key in MYTH_KEYS else REND[:2]
@@ -1184,7 +1212,8 @@ def cmd_selftest():
 
 
 # ---------------------------------------------------------------- composites
-NOT_WITNESS = {"HA": ("KBo 50.198",)}  # filed under the same CTH number, another text (Akkadian versions are skipped by lg="Akk")
+_OL, _OC = ("KUB 26.13+", "KUB 40.24", "KBo 50.108+"), ("KUB 26.1+", "KUB 26.8", "KBo 50.258+", "KUB 31.97", "KUB 23.67", "KUB 22.46")
+NOT_WITNESS = {"HA": ("KBo 50.198",), "OL": _OC + ("KBo 50.122",), "OC": _OL + ("KBo 50.122",), "BG": ("KUB 26.17+",)}  # filed under the same CTH number, another text (Akkadian versions are skipped by lg="Akk")
 
 
 def cmd_comp_init(key, ms, a, b, sec):
