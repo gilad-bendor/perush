@@ -122,7 +122,7 @@ hosts (`domains.txt`).
 | 3 (PA1) | The Dhammapada whole – **done (first draft), 2026-12-25**: 885 half-verse lines (report `reports/round-13/run-3.md`) | `הבודהיזם-הקדום/` | SuttaCentral (CC0; GitHub); GRETIL | 423 verses (≈ 1,700 pādas) | Pali |  | 1, 2, 4, 5, 6 | iran-india-20 |
 | 4 (AK6) | The royal inscriptions of the kings of Akkade (Sargon, Rimuš, Maništušu, Narām-Sîn: the Old Akkadian originals and the OB copies) – **done (first draft), 2026-12-25**: projects 15–16, 30 inscriptions, 2,327 case lines in 525 units; near-copies and broken texts left out by a measured rule (the plan counted every copy) (report `reports/round-13/run-4.md`) | `אגדות-מלכים/` (beside the legends of AK1) | CDLI (with English line by line) | 4,546 short case lines, 6,065 words |  |  | 1, 2, 3, 5, 6 | akkad-13 |
 | 5 (EG6) | Tales and letters of the New Kingdom: the Contendings of Horus and Seth, the Report of Wenamun, the Doomed Prince and the other Late Egyptian tales, the Kadesh Poem, the Satirical Letter of Hori – **done (first draft), 2026-12-25**: projects 28–32, 934 lines, ≈ 19,600 words, with the Taking of Joppa, Truth and Falsehood and the Bulletin of Kadesh; the scraps of Truth and Falsehood left out by a measured rule (report `reports/round-13/run-5.md`) | `חכמה-ובריאה-במצרים/` | AED-TEI | ≈ 900 lines (≈ 19,000 words) |  |  | 1, 2, 3, 4, 6 | egypt-09, egypt-10, egypt-21, egypt-15, egypt-19 |
-| 6 (PR1) | The Ācārāṅga, Book I whole (the Jain 'Bambhacera') | a new corpus (Jain Ardhamāgadhī; the coordinator names it) | GRETIL / TITUS | ≈ 9,600 words | Ardhamāgadhī Prakrit |  | 1, 2, 3, 4, 5 | iran-india-23 |
+| 6 (PR1) | The Ācārāṅga, Book I whole (the Jain 'Bambhacera') – **done (first draft), 2026-12-25**: 1,554 entries, eight lectures (the seventh is lost); report `reports/round-13/run-6.md` | `כתבי-הפראקריט/` | Schubring 1910 (GRETIL's e-text, repaired from the scan) | ≈ 9,600 words | Ardhamāgadhī Prakrit |  | 1, 2, 3, 4, 5 | iran-india-23 |
 
 ### Round 14
 
@@ -172,7 +172,7 @@ hosts (`domains.txt`).
 
 | Run | Content (whole texts) | Corpus / folder | Base text | Size | New language | Completes | May run beside (range B) | Candidates |
 |---|---|---|---|---|---|---|---|---|
-| 1 (PR3) | Hāla's Sattasaī, the 700 (village love lyrics) | the Prakrit corpus of PR1 | Weber (PD) | 1,400 lines |  |  | 2, 3, 4, 5, 6 | iran-india-32 |
+| 1 (PR3) | Hāla's Sattasaī, the 700 (village love lyrics) | `כתבי-הפראקריט/` (PR1's) | Weber (PD) | 1,400 lines |  |  | 2, 3, 4, 5, 6 | iran-india-32 |
 | 2 (JA1) | The Norito: Engishiki book 8, all 27 prayers | a new corpus of ancient Japan (the coordinator names it) | zh.wikisource (PD text); ONCOJ (CC BY 4.0) for the Old Japanese | 11,065 characters | Old Japanese (kanbun and senmyō) |  | 1, 3, 4, 5, 6 | east-asia-03 |
 | 3 (LE5) | Arabia before Islam: the Muʿallaqāt (the seven odes) and the Cairn of Hāniʾ (Safaitic laments of one kin group) | a new corpus (the coordinator names it) | Lyall 1894 (PD); OCIANA (Zenodo, CC BY 4.0) | 829 verses + 197 inscriptions | Classical Arabic; Safaitic |  | 1, 2, 4, 5, 6 | levant-arabia-02, levant-arabia-08 |
 | 4 (RV9.2) | The Rigveda, Book 9 whole – part 2 of 2 | `הוודה-והאווסטה/`, a new project per book | VedaWeb (CC BY 4.0) | ≈ 1,880 pādas (Book 9: 3,760) |  | the Rigveda | 1, 2, 3, 5, 6 | iran-india-17 |

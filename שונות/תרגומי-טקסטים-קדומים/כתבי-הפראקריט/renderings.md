@@ -186,7 +186,7 @@ A gated word stands only where the Prakrit has its counterpart (regex on the Pra
 | T | `הבן` | "the son" / `הָבֵן` |
 | T | `שב\|ישב` | "returned" / `שֵׁב`, `יָשֵׁב` |
 
-To be heard at the reading of the Hebrew alone: `עירום` / `ערום`; `כלים`; `אחדים`; `מגע`; `נשא` "carried / married"; `סבל` the verb and the noun; `משען`; `נטילה` (of hands).
+To be heard at the reading of the Hebrew alone: `עירום` / `ערום`; `כלים`; `אחדים`; `מגע`; `נשא` "carried / married"; `סבל` the verb and the noun; `משען`; `נטילה` (of hands); `העליון` as a noun (God: write `מה שעליון`); `יישא` without its object ("will marry"); `לא` + a *nifal* (`לא נחתך`: write `אינו נחתך`).
 
 ## 8. The lectures
 | KEY | Prakrit | Hebrew | |

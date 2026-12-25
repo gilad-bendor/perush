@@ -386,3 +386,13 @@ DPD/dpd_headwords_part_002.tsv	url	work	https://raw.githubusercontent.com/digita
 DPD/dpd_headwords_part_003.tsv	url	work	https://raw.githubusercontent.com/digitalpalidictionary/dpd-db/main/db/backup_tsv/dpd_headwords_part_003.tsv	Digital Pali Dictionary, headwords (as above)
 PTS-Pali-Dictionary/pli2en_pts.json	url	work	https://raw.githubusercontent.com/suttacentral/sc-data/main/dictionaries/complex/en/pli2en_pts.json	the PTS Pali-English Dictionary
 VRI--Dhammapada-commentary/s0502a.att.xml	url	work	https://raw.githubusercontent.com/vipassanatech/tipitaka-xml/main/romn/s0502a.att.xml	the Dhammapada commentary, Pali (UTF-16)
+GRETIL/ayarangu.htm	url	work	https://gretil.sub.uni-goettingen.de/gretil/2_prakrt/ayarangu.htm	the Ācārāṅga I, Schubring 1910 as e-text (reference only)
+GRETIL/ayaranga-base.tsv	adhoc	work		made by כתבי-הפראקריט/prakrit_tools.py base
+Schubring-1910--Acaranga-Sutra/112141.pdf	url	work	https://archive.org/download/india.history.resource.112141/112141.pdf	Schubring 1910, the scan (the control of every repaired word)
+Schubring-1910--Acaranga-Sutra/112141_djvu.txt	url	work	https://archive.org/download/india.history.resource.112141/112141_djvu.txt	Schubring 1910, OCR
+Schubring-1910--Acaranga-Sutra/glossar.tsv	adhoc	work		our transcription of the glossary from the page images (Round 13 run 6); no command remakes it: without it prakrit_tools.py works, but `lines` and `word` show no glossary
+Schubring-1926--Worte-Mahaviras/wortemahvraskrit00unse.pdf	url	work	https://archive.org/download/wortemahvraskrit00unse/wortemahvraskrit00unse.pdf	Schubring 1926, the scan
+Schubring-1926--Worte-Mahaviras/wortemahvraskrit00unse_djvu.txt	url	work	https://archive.org/download/wortemahvraskrit00unse/wortemahvraskrit00unse_djvu.txt	Schubring 1926, OCR
+Jacobi-1884--Gaina-Sutras-I/gainasutras01jacouoft_djvu.txt	url	work	https://archive.org/download/gainasutras01jacouoft/gainasutras01jacouoft_djvu.txt	Jacobi 1884 (SBE 22), OCR
+Pischel-1900--Prakrit-Grammatik/grammatikderprak00pisc_djvu.txt	url	work	https://archive.org/download/grammatikderprak00pisc/grammatikderprak00pisc_djvu.txt	Pischel 1900, OCR
+Sheth-1928--Paia-sadda-mahannavo/2015.348701_djvu.txt	url	work	https://archive.org/download/in.ernet.dli.2015.348701/2015.348701.Paia-sadda-mahannavoa-Comprehensive_djvu.txt	Sheth, Prakrit–Hindi dictionary, OCR
