@@ -11,3 +11,4 @@
 - 25 Dec 08:40: KD1 KD2 KB merged (§18.5.4), pushed. T3 (fresh) launched for HO1 HO2. For R2: O8-R11 drafted after seeing the German; the Kadesh and Wenamun notes had no separate reading.
 - 25 Dec 09:20: HO1 HO2 merged (§18.5.5), pushed: ALL DRAFTED (934 lines). points files in data/. Next R1 (HS1 HS2 DP TF JP), R2 (WN1 WN2 KD1 KD2 KB), R3 (HO1 HO2), R4 last reader.
 - 25 Dec 10:00: R1 done (84/383 changed), merged, pushed. R2 launched (WN1 WN2 KD1 KD2 KB).
+- 25 Dec 11:00: R2 done (79/320 changed), merged, pushed. R3 launched (HO1 HO2).

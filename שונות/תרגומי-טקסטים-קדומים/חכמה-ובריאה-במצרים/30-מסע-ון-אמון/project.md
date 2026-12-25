@@ -28,7 +28,7 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Wenamun--pMoskau-120/`.
 2. ḥr,j-mnš (852653) `רב־חובל`: the natural title, though the Egyptian names the kind of ship.
 3. mr,t (72540) `נמל` (elsewhere `גדה`, `מזח`, `רציף`, by sense), dmj `עיר`.
 4. wḏj (52300) "send off" `שילח`, "depart" `יצא`; hꜣb (97580) `שלח`; two verbs kept apart.
-5. ṯꜣj (174470) `גנב` / jṯꜣ (33530) `לקח` / ṯꜣj (174260) `נטל`; so the god "takes" the youth with the verb of "take me to Egypt" (1,36–1,38).
+5. ṯꜣj (174470) `גנב` / jṯꜣ (33530) `לקח`, of a theft `גנב` (1,32) / ṯꜣj (174260) `נטל`; so the god "takes" the youth with the verb of "take me to Egypt" (1,36–1,38).
 6. ḫꜣwt (113800) `טירוף`, ḫꜣwt(j) (853908) `המטורף`: not the root נבא, and not `משוגע` (2 Kgs 9:11), which would build the parallel. ꜥḏd-ꜥꜣ (42310) `עלם גדול`, literally; the TLA's „Ekstatiker“ in the note.
 7. rwj tw (93540) `הסתלק` (TB 5,9), in its four copies one string; HS `הסיר` is the transitive.
 8. 1,41–1,42 nw r "look toward" (as the TLA translates, against its own lemma "time"): follows TLA, said in the note.
@@ -76,5 +76,19 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Wenamun--pMoskau-120/`.
 **Gate bugs (the plain word kept):** 1. `בא` "he came" (2,39) fires because the name Ns-sw-**Bꜣ**-nb-Ḏd stands in the line: exempt `Bꜣ-nb-Ḏ`. 2. `שושן` (2,45) for srpt "lotus-leaf fan": licence `s~jrʾ~pw` / tla139370.
 
 **Re-check against the whole corpus (2026-12-25, `lexmap` of all shared lemmas):** changed: rḏi̯ + *sḏm=f* "caused that" `נתן ש…` (as 1,40, KB, WE), not `נתן ל…`, which reads "allowed": 2,26 `ונתן שאבוא`, 2,57 `נתתי שיגיעו`, 2,68 `ונתן שיצא`. Kept with a reason: šzp (157160) `תפס` (2,81, "seize", not "receive"); jmw `כלי־שיט` beside bꜣ~jrʾ `ספינה`; nꜥy (854518) of birds `נסע`; ḥḏn `התרגז` beside qnd `כעס`; smn tw `הישאר`.
+
+## Review: WN1, WN2 (second reviewer, 2026-12-25)
+**Pass 0** was blind for all 144 lines (`KEY--blind.txt`, saved column by column, before the Hebrew, the German, the points file, `renderings.md` §18.5 and this file were opened). One proviso: the source file carries the TLA's word glosses, so the reading was not blind to those.
+**`>` lines changed:** pass 1 (fidelity) 14; pass 2 (consistency) 1; pass 3 (the Hebrew) 4: 19 of 144.
+**Notable changes**
+1. 2,36–2,37: "they will send everything. I shall send him to them …" → `את כל אשר אשלח אליהם (עליו) לאמור: 'תנו שיביאו אותו!' – עד אשר אלך לדרום`: `pꜣ n,tj-nb jw=j r hꜣb=f` is a relative clause, built as 2,70 `pꜣ n,tj-nb jw=j r ḏd=f`; the line had followed the TLA without saying so. The inner quotation now ends at once, so the "you" of 2,37 is the ruler, as it should be.
+2. 1,32 `לא לקחתם` → `לא גנבתם` (jṯꜣ, the root of "thief" in 1,18); the lost *wj* "me" restored to the line.
+3. 1,3, 1,34, 1,35: brackets on the words that the base restores (`[ומושל]`, `[הסתלק] [מן]`, `[שלי]`, `[היאור]`).
+4. 2,27 `נתת לאל … לעשות` ("allowed") → `נתת שיעשה האל`. 5. 2,58 `אחרי` → `בימים אחרים` (the base deletes *-sꜣ*). 6. 2,59 `מים במערב` → `מים של המערב` (a genitive).
+7. 2,60 d(j) `כאן` → `שם` (of the West). 8. 2,67 `בכה` → `החל לבכות` (ḫpr). 9. 2,2 `נמשכות` → `מושכות` (active). 10. 2,48 gr mntk `גם אתה` → `אתה מצידך`. 11. 2,32 "for Amun" belongs to the quoted words.
+12. 2,68 `כואבים` → `מכאיבים` (AM 25.21, SS 124). 13. 1,42 `יֵרֵד`, 2,18 `וְיִכְבְּדוּ`, 1,17 `האם כבד אתה`: words that read as other words.
+**Notes:** all of them read as a text by themselves; some twenty-five corrected. All the entries of Burchardt 1909 that the two files cite were opened: no. 499 (msḫ) has the root `משח`, which the note denied; no. 481 (mrk) has no "gift". A footnote now says that `עלם גדול` (1,38) splits what the TLA takes for one word.
+**Open points:** ꜥḏd-ꜥꜣ (1,38–1,39); 1,51 a statement or a question; 2,2 what the ships "haul"; 2,19 m-rk=f; 2,25 rwd,t; 2,72 m; the literature's equation of 1,38 is Nissinen 2003, p. 8 (checked by the coordinator in the publisher's online preview; an earlier credit to Noegel 2006 was wrong).
+**`renderings.md` §18.5 item 3, rows to change:** add jṯꜣ (33530) of a theft `גנב`; mḥr (71790) of words `מכאיב`; ḫpr + infinitive (858535) `החל ל…`; gr after a negation `מצידך`; dj (177830) of the West `שם`.
 
 ## Parallels index

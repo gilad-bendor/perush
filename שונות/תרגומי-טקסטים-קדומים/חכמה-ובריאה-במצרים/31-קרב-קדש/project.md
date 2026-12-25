@@ -21,8 +21,8 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Kadesh/` (the other cop
 | Stẖ / Swtḫ ꜥꜣ-pḥ,tj, Bꜥr m-ḥꜥ,w=f | `סֵת גדול־הכוח, בַּעַל עצמו` | S4,9–10, S9,8–9 |
 | mj ḥwi̯ bjk | `כמכת הבז` | S5,7, S9,2 |
 | dmḏ m bw wꜥ | `מחוברים במקום אחד` | S3,4, S3,7, S4,7, S6,6, S8,3, S8,10, S10,4 |
-| nn smn wꜥ / r di.t ḏr,t=f ḥnꜥ=j | `לתת את ידו עמי` | S3,5–6, S6,6, S8,6 |
-| smn tw / tn, smn jb | `היה איתן / היו איתנים, איתן לבך / לבכם` | S5,1, S5,6–7 |
+| nn smn wꜥ / r di.t ḏr,t=f ḥnꜥ=j | `לתת את ידו / ידם עמי` | S3,5–6, S6,6, S8,6 |
+| smn tw / tn, smn jb | `הֱיֵה איתן / הֱיוּ איתנים, יהי איתן לבך / לבכם` | S5,1, S5,6–7 |
 | jḫ tr (ḥr) jb=k nn ꜥꜣm.pl Jmn ẖs … ḫm nṯr | `מה הם אפוא ללבך הָעַאמוּ הָאֵלֶּה, אמון, עלובים שאינם יודעים את האל` | S2,5–6, S5,7–8 |
 | rʾ-ꜥ-ꜥḥꜣ, ḫꜥ,w; m 3 rmṯ ḥr ḥtr | `מלחמה`, `כלי־נשק`; `שלושה אנשים על צמד` | S1,1, S2,1 |
 | wꜥ ḥr ꜥš m-j:m=sn n sn,nw=f | `ואחד מהם קורא אל משנהו` | S4,8–9, S9,4 |
@@ -41,9 +41,9 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Kadesh/` (the other cop
 | ꜥḥꜥ ḥr(.w) … Qdš | `עומדים מוכנים` | R8, S1,2 | 12–13, 21 |
 | (pꜣ) mšꜥ … ḥr bdš r-/ẖr-ḥꜣ,t=sn | `התמוטט לפניהם` | S1,4 | 36–37 |
 | jnḥ | `הקיף` | S1,9, S5,3 | 37 |
-| jw=f wꜥwꜥ ḥr smꜣ jm=sn | `ממגר בהם, הורג` | S4,8 | 41 |
+| jw=f wꜥwꜥ ḥr smꜣ jm=sn | `קוטל בהם, הורג` | S4,8 | 41 |
 | hꜣi̯=sn … mw … wꜥ ḥr wꜥ | `ירדו אל המים … אחד על אחד` | S4,1–2 | 41 |
-| hd=j ḫꜣs,t nb; jw=j wꜥi̯.kw | `פושט אני על כל ארצות־הנכר, ואני לבדי` | S8,6–7 | 41–42 |
+| hd=j ḫꜣs,t nb; jw=j wꜥi̯.kw | `פשטתי על כל ארצות־הנכר, ואני לבדי` | S8,6–7 | 41–42 |
 | jw ḫꜣꜥ wj pꜣy=j mšꜥ tꜣy=j n,ṯ-ḥtr | `ועזבו אותי הצבא שלי (ו)חיל־הרכב שלי` | S2,2, S3,2 | 42 |
 
 ## KD1 (O1–S5,11; 73 lines, translator 2, 2026-12-25)
@@ -54,7 +54,7 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Kadesh/` (the other cop
 4. The ranks as §18.3: snn `לוחם־רכב` (LD 1,15 `קציני־מרכבה`: a split), kṯn `רַכָּב` ★, qrꜥ,w `נושא־המגן`, wꜥ,w `חייל`, sr `שר`, mnfy,t `חיל־רגלים`, šms,w `מלווה`. jwpw,tj `שליח`.
 5. The Poem moves between "he" and "I", and between "his" and "my", without a mark; the Hebrew follows each `=f` / `=j` of the papyrus except where the TLA emends (`{ }`, `⟨ ⟩`).
 6. whꜣ (48330) `נכשל` of the king (S5,10), `נמלט` of the enemy (S5,1, S9,6): a split by sense. wḥꜥ (48760) `שב`. bdš (58470) `התמוטט`, of an army and of a heart.
-7. S1,4 st mḥ Qdš: `אחזו בקדש`; the TLA „füllten“; the stone has another sentence, about the king (in the note).
+7. S1,4 st mḥ Qdš: `מילאו את קדש`, as the TLA (review 2; the draft had `אחזו`); the stone has another sentence, about the king (in the note).
 8. S2,3 js ptr: `האם – רְאֵה! –`; never the words of Ps 22:2 in the line. S2,5 `sḫr ꜥꜣ-w sj …` read as a cry about the king himself ("too great to let strangers near his road").
 9. S3,1 divided as the TLA (a bad thing to him who yields to your plan? Good is he who tests you): said in the bullet. S5,5 the breath "for our mouth" after the TLA and the stone.
 10. S5,11: the papyrus gives the reproach to the army ("they said to his majesty"); the king must be the speaker: kept with `אל?` and a note.
@@ -62,7 +62,7 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Kadesh/` (the other cop
 
 **Fixed strings:** table (a) and table (b) above.
 
-**Proposals** (lemma ids): ḫpš 116430 `כתף`; ḫr,w 119960 `צַר` ★; ḫrw,y 119910 `מערכה`; sky,w `שורות הקרב`; qn `תקיף`, qn,t `תוקף`; nḫt,w 87620 `ניצחון`; hd 854527 `פשט על`; wꜥwꜥ 44420 `מיגר`; ẖdb 124950 `המית`; smꜣ 134370 `הרג`; jnḥ 27710 `הקיף`; bdš 58470 `התמוטט`; gꜣbgꜣb 167090 `תִּלֵּי־גופות`; mšd,t 76620 `מעברה`; ṯs,t 176960 `רכס`; nḫ,w `מחסה`; nby,t `סוכך`; šdi̯ 854561 `חילץ`; mki̯ 77020 `נצר`; wꜥf 44640 `כופף`; smn 851677 `(עמד) איתן`; ẖkr.w 124740 `עדיי הקרב`; šsp of dress and gear 157160 `קיבל` (as the corpus); ṯryn 176290 `שריון` [cognate]; ḫmt 116910 `ידיעה`; tꜣ-ꜥꜣm.w `הָעַאמוּ`.
+**Proposals** (lemma ids): ḫpš 116430 `כתף`; ḫr,w 119960 `צַר` ★; ḫrw,y 119910 `מערכה`; sky,w `שורות הקרב`; qn `תקיף`, qn,t `תוקף`; nḫt,w 87620 `ניצחון`; hd 854527 `פשט על`; wꜥwꜥ 44420 `קטל ב־` (review 2); ẖdb 124950 `המית`; smꜣ 134370 `הרג`; jnḥ 27710 `הקיף`; bdš 58470 `התמוטט`; gꜣbgꜣb 167090 `תִּלֵּי־גופות`; mšd,t 76620 `מעברה`; ṯs,t 176960 `רכס`; nḫ,w `מחסה`; nby,t `סוכך`; šdi̯ 854561 `חילץ`; mki̯ 77020 `נצר`; wꜥf 44640 `כופף`; smn 851677 `(עמד) איתן`; ẖkr.w 124740 `עדיי הקרב`; šsp of dress and gear 157160 `קיבל` (as the corpus); ṯryn 176290 `שריון` [cognate]; ḫmt 116910 `ידיעה`; tꜣ-ꜥꜣm.w `הָעַאמוּ`.
 
 **Key findings (KD1, KD2, KB)**
 1. The prayer argues from a contract: what the son did for the father (S2,4–S2,10), then "is a father a stranger to his son?". The answer is "I am your father" and a hand (S3,6), and the Poem ends with the gods saying "our son, our beloved" (S11,7).
@@ -78,7 +78,7 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Kadesh/` (the other cop
 
 **Open points:** S1,4 mḥ; S2,5; S3,1; S5,11's speaker; R5–R7 the broken list of lands.
 
-**Gate bugs (the plain word kept):** O10 `במעברים הצרים` read as עִבְרִי: exempt the forms of `מעבר`; S3,3 the formula ꜣḫ X r Y fires on the verb `ꜣḫ n =j` "be useful to me": licence `ꜣḫ n =`; S4,8, S5,7 `ממגר` read as גֵּר: exempt the root מגר.
+**Gate bugs (the plain word kept):** O10 `במעברים הצרים` read as עִבְרִי: exempt the forms of `מעבר`; S3,3 the formula ꜣḫ X r Y fires on the verb `ꜣḫ n =j` "be useful to me": licence `ꜣḫ n =`; S4,8, S5,7 `ממגר` read as גֵּר (no longer in the lines).
 
 ## KD2 (S6,1–S11,11; 58 lines, translator 2, 2026-12-25)
 **Decisions**
@@ -106,6 +106,20 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Kadesh/` (the other cop
 
 **Open points:** 16 "we are (of) the foe of Hatti"; 40 the end (the other copies: "Seth, great of strength").
 
-**Gate bugs:** 41 `ממגר` (as KD1).
+**Gate bugs:** none left.
+
+## Review: KD1, KD2, KB (second reviewer, 2026-12-25)
+**Pass 0** was blind for all 176 lines (`KEY--blind.txt`, saved in stretches before the Hebrew, the German, the points files, `renderings.md` §18.5 and this file were opened). O8–R11, drafted after the German had been seen, were read from the Egyptian alone like the rest. One proviso: the source file carries the TLA's word glosses.
+**`>` lines changed:** pass 1 (fidelity) 44; pass 2 (consistency) 4; pass 3 (the Hebrew) 15; 60 different lines of 176.
+**A finding that changes twelve lines: the base's `[…]` is not always damage.** In the Bulletin all five, and in the papyrus R10 (the second), R11 (the second), S1,1, S6,7, S8,5, S8,6, S10,9, stand where the edition numbers a passage (§5, §17 …) that this copy does not have: the TLA's German has the bare number there, against `...` for real breaks, and the Ramesseum copy R1 has the five marks at the same five places. The marks are gone from the `>` lines, with a note at each and in the header. The share of lost words in `../renderings.md` §18.1 counts them as losses.
+**Notable changes**
+1. O3 `כוחו כשל מונתו` ("his strength failed") → `כוחו כמונתו`. 2. S1,4 `אחזו בקדש` → `מילאו את קדש`: *mḥ* with a direct object is "fill" (S2,6); "seize" is *mḥ m*.
+3. O6 `מוצאים בו` → `מוצאים ב… שלו` (the noun is lost). 4. O8 `הפליג` → `נסע` (a march by land). 5. S5,3 "he" grows weak, and his heart is wretched. 6. S5,1, S5,6 the commands `הֱיוּ`, `הֱיֵה`, and *smn jb* `יהי איתן לבכם`. 7. S2,5 `מתת` ("gift") → `מכדי לתת`; S2,9 `אבני עד` ("stones of witness") → `אבנים לעד`.
+8. S6,6 `אין עומד מכם (איש) … ידו` → `לא עמדו הם … ידם`: the papyrus, not the stone. 9. S7,3 pḥ "attack" `כאשר תקפתי`. 10. S7,8 *m* "namely": the slain are the good warriors, not "with" them. 11. S8,3 `לא חקרת` → `לא נתת את דעתך`; O5 with it. 12. S8,5 a past (`האם לא עשיתי טוב`). 13. S8,6 = KB 41 hd=j `פשטתי`; S3,1 ꜥš `קראתי`.
+14. S11,7 "he drove away the Two Lands" → `הארצות`. 15. KB 31–33 one sentence, `הוטל על הווזיר`; KB 2 `הרכס הדרומי של`; KB 42 `לפנות לאחור` (not "to me").
+wꜥwꜥ `ממגר בהם` (no Hebrew construction, and it reads גר) → `קוטל בהם`, in its three places.
+**Notes:** all of them read as a text by themselves. Corrected: S9,1 (the stone's bull has sharp horns, it is no "unicorn"), S1,1, S1,6, S7,9, S9,4 (facts from memory), R9 (the count of the refrain), the heading of S10,9 (it quoted the stone). The entries of Burchardt 1909 that the files cite were opened.
+**Open points:** O5 *bw ḫm.tn=f*; S1,3 šꜥf "cut" or "fight"; S5,5 nḥm "save" or "take"; S8,9 mtr.y; S9,10; S11,1 hꜣy; "a thick heart" (O3, S3,7: a footnote now).
+**`renderings.md` §18.5 item 4, rows to change:** wꜥwꜥ (44420) `קטל ב־` (not `מיגר`); add pḥ (61370) in battle `תקף`; ꜥḥꜣ,wtj (40060) in battle `לוחם` (HS, TF `גבר`); *mḥ* + object `מילא`; ḏꜥr (854589) `נתן את דעתו על`. **For project 32:** HO1 6.3 `היו ארוכי־לב` is a command: `הֱיוּ`.
 
 ## Parallels index
