@@ -157,7 +157,7 @@ A gated word stands only where the Prakrit has its counterpart (regex on the Pra
 | G | `גיבור\|גיבורים` | `vir[aeo]\|viriy\|sur[eo]` |
 | G | `נזיר\|נזירים` | `bhikkh` |
 | G | `פרוש\|פרושים` | `saman` |
-| G | `אציל\|אצילים` | `ariy` |
+| G | `אציל\|אצילים` | `ariy\|arie` |
 | G | `פתי\|פתאים` | `bal[aei]` |
 | G | `נבון\|נבונים` | `pandi` |
 | G | `חכם\|חכמים` | `dhir` |
@@ -222,8 +222,18 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 ### 10.1 A1 (translator; merged 2026-12-25; decisions in `1-אצאראנגה-ספר-א/notes--A1.md`)
 - **The coordinator:** the verb of *parinnā* is `הבין … עד תום` in every copy ("מובנות לו הבנה שלמה" is no Hebrew); *tasa* `המתנועעים` (`הנעים` is also "the pleasant").
 - *satthehiṃ* `נשקים`; *X-sattha* `נשק נגד X`; *uvavāiya* `שחוזרת ובאה` (the self) / `הבאים מאליהם` (a way of birth); *mucchai* `הסתחרר`, *saṃmucchima* `המתגבש`; *disā* / *aṇudisā* `צד` / `צד־ביניים`; *citta-manta* `בעל מחשבה`.
-- *āusaṃ*, *āusanto* `אֲרֶךְ־ימים`; *bho* `רבותיי`; *akkhāi* `הגיד`, *paveei* `הודיע`, *viyāhiya* `הוכרז`, *pavuccai* `נקרא`, *pavayai* `הצהיר`; *sannā* `הכרה`; *pannāṇa* `תבונה`; *abhisameccā* `אחרי שתפס`; *abbhāikkhai* `כיחש ב־`.
+- *āusaṃ*, *āusanto* `אֲרֶךְ־ימים`; *bho* `רבותיי`; *akkhāi* `הגיד`, *paveei* `הודיע`, *viyāhiya* `הוכרז`, *pavuccai* `נקרא`, *pavayai* `הצהיר`; *sannā* `הכרה`; *pannāṇa* `בינה`; *abhisameccā* `אחרי שתפס`; *abbhāikkhai* `כיחש ב־`.
 - *samuṭṭhai*, *uṭṭhiya* `קם`; *uvaraya* `חדל`; *viyahittu* `עזב`; *aṇupālei* `קיים`; *gutta* `שמור`; *samaṇujāṇai* `הסכים ל־`; *aṭṭa* `במצוקה`; *āura* `חולה`; *āyaṅka* `חולי`; *pavvahiya* `מעוּנה`; *pariyāvijjai* `התייסר`; *uddāi* `מת`; *parijuṇṇa* `בלוי`.
 - *joṇi* `מקום לידה`; *saṃdhei* `התחבר אֶל`; *paḍisaṃveei* `חש`; *nissiya*, *siya* `שוכן`; *antie* `אצל`; *aṇega-rūva* `מצורות רבות`, *virūva-rūva* `מצורות שונות`; *patteya* `כל אחד ואחד`, *puḍho* `כל אחד לעצמו`.
-- *āyāra* `אורח החיים`, *samāyāra* `אורחות`; *viṇaya* `משמעת`; *chanda* `רצון`; *santi* `שלווה`; *ajjhovavanna* `שקוע`; *satta* (*sakta*) `צמוד`; *vaṅka* `עקום`; *saṃjaya* `מאופק`, *jaya* `מרוסן`; *aṭṭhi*, *aṭṭhiya* `מבקש`; *avakaṅkhai* `מייחל ל־`; *duguñchai* `סלד מן`; *vibhūsā* `קישוט`; *visottiyā* `הזרם הסוטה`; *ramai* `מצא עונג ב־`.
+- *āyāra* `אורח החיים`, *samāyāra* `אורחות`; *viṇaya* `משמעת`; *chanda* `רצון`; *santi* `שלווה`; *ajjhovavanna* `שקוע`; *satta* (*sakta*) `צמוד`; *vaṅka* `עקום`; *saṃjaya* `מאופק`, *jaya* `מרוסן`; *aṭṭhi*, *aṭṭhiya* `מבקש`; *avakaṅkhai* `מייחל ל־`; *duguñchai* `נרתע מן` (`סלד מן` is *nivvindai*); *vibhūsā* `קישוט`; *visottiyā* `הזרם הסוטה`; *ramai* `נהנה מ־`; *tasai* `רעד`.
 - Whole lines that recur: 1.1.4a (5.6.1g, 8.2.3e), 1.1.6c (2.3.2e), 1.2.4b (2.6.1a), 1.2.4e (2.1.1h), 1.3.2d (3.4.3d), 1.6.2a (5.1.1g), 1.6.2c–e (4.2.6d), 1.7.6f–g (5.3.4e–f, 8.4.2d), 1.7.6d (6.1.6a).
+
+### 10.2 A2 (translator; merged 2026-12-25; decisions in `1-אצאראנגה-ספר-א/notes--A2.md`)
+- **Changed in A1 at this merge** (the Pali corpus's Hebrew): *pannāṇa* `בינה`, *ramai* `נהנה`, *duguñchai* `נרתע מן`, *tasai* `רעד` (corrected in §10.1).
+- **People and things:** *saṃjoga* `זיקה` (a split from the Pali `רתימה`: "seeks yokes" cannot be read); *uvagaraṇa* `חפצים`; *saṃnihi* / *saṃnicaya* `אוצר` / `מאגר`; *niyaga* `אנשיו`, *nāi* `קרובים`, *sayaṇa* `בני ביתי`; *thī*, *itthiyā* `נשים`; *bhoga* `רכוש`; *goya* `שושלת`; *mamāyai* / *mamāiya* `אומר 'שלי'` / `'שלי'`; *uddesa* `הדרכה`; *āyayaṇa* `משכן`; *āmagandha* `ריח נָא`.
+- **Life and time:** *āu*, *āuya* `ימי חיים`; *vaya* `גיל`; *jovvaṇa* `נעורים`; *khaṇa* `רגע`; *parinnāṇa* `ידיעה` (of a sense); *parihāyai* `נסוג`; *accei* `עבר`; *vihāra* `חיי הנדודים`; *parivvae* `ינדוד`; *paḍivūhaṇa* `להוסיף על`; *pāra* / *havva* `העבר שמנגד` / `העבר הזה`.
+- **The hearer is told:** *sāpehāe* `אחרי שהתבונן ב־`; *samaṇuvāsejjāsi* `תתמיד`; *āy'aṭṭha* `טובת עצמך`; *vigiñcai* `הפריד מ־`; *nivvindai* `סלד מן`; *parakkamai* `חתר`; *udāharai*, *uyāhu* `השמיע`; *kahei*, *parikahei* `סיפר`; *tāṇa* `הצלה`, *saraṇa* `מחסה`; *dama* `אילוף`, *niyama* `ריסון`; *moṇa* `שתיקה`; *kheyanna* `בקי`; *vipassi* `רואה בבהירות`; *savvaso* `מכול וכול`.
+- **Feeling and suffering:** *sahai* `מסכין עם`; *ahiyāsei* `נשא`; *kuppai* `רגז`, *kujjhai* `כעס`, *khiṃsai* `גער`; *soyai* `דאב`; *lālappai* `להג`; *kandai* `זעק`; *nandi* `עליצות`; *salla* `חץ`; *lippai* `נדבק`; *haovahaya* `חבוט ושוב חבוט`; *pāuḍa* `עטוף`; *niha* `נתון בצרה`, *aniha* `בלי צרה`; *asamiya-dukkha* `שסבלו לא שכך` (*samiya* `מדוקדק` is another word); *bala* `כוח`; *citta* `לב`, except *citta-manta*.
+- **Motion and violence:** *aṇupariyaṭṭai* `סובב ב־`; *niyaṭṭai* `חזר לאחור`; *aivāei* `הפיל`; *kūra* `אכזרי`; *daṇḍa-samāyāṇa* `נטילת המקל`, *daṇḍaṃ samārabhai* `הפעיל מקל`.
+- **Whole lines that recur:** 2.1.5a (5.2.2b), 2.3.2b (~ 3.2.Ib), 2.3.6g (3.4 *pāsaga*), 2.4.4c (6.1.4h), 2.4.4g (5.4.5j; ~ 5.2.5e), 2.5.3k (8, often), 2.5.5i (~ 3.2.IIIb), 2.6.2h (~ 3.1), 2.6.3e–g (5.3.5a–c), 2.6.5j (4.2, 8.1).
+- **Cruxes marked `*…*`:** 2.2.1a, 2.5.5g, 2.6.1e, 2.6.2a, 2.6.2c, 2.6.5m; open: 2.2.2e (*bala* / *bali*), 2.5.3o.
