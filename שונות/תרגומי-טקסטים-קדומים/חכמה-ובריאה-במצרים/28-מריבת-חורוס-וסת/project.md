@@ -18,18 +18,18 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Horus-and-Seth--pCheste
 8. dwn=f `הזדקף` (3,9, 4,3, 6,6); JP 1,11 ꜥḥꜥ m dwn=f `עמד במלוא קומתו` is another construction.
 9. ꜥrq (39650) `התנזר מן` gold (8,1); DP 6,12 `נשבע`: the same verb, "swear" and "swear off".
 10. nms,t (84460) `נֶמְסֶת`, a weight of metal (5,2); JP 2,3 corrected after it.
-11. 6,12 nḫt,ṱ `חזק` (not "protector" in the line; the note says it); 5,9 `גביע הקמח`; 5,13 wḫꜣ,t `עוגה`; 6,13 ḏrj,t `דיה`; 6,14 sšsꜣ `בקיאות`.
+11. 6,12 nḫt,ṱ `(איש) חזק` (not "protector" in the line; the note says it); 5,9 `גביע הקמח`; 5,13 wḫꜣ,t `עוגה`; 6,13 ḏrj,t `דיה`; 6,14 sšsꜣ `בקיאות`.
 
 **Fixed strings (HS1 and HS2)**
 - ꜥš sgꜣ~bw ꜥꜣ `צעק צעקה גדולה`; r-ḥr-n X `אל מול X`; qnd r-jqr zp-2 `כעס מאוד מאוד`; r ḏww ꜥꜣ wr `עד רעה גדולה מאוד` (6,5, 8,5); jb=f ḏww ꜥꜣ wr `ולבו רע עד מאוד`; m ḥḥ n sp `אלפי אלפים פעמים`; zp-2 zp-2 = the word three times (9,5, 11,1, 14,11, 15,6).
 - r pꜣ n,tj X jm `אל המקום אשר X שם`; ḫꜣꜥ r-bw~n~rʾ `הטיל החוצה`; m pꜣ s 2 `שניהם`; jri̯.t ḫpr,pl m X `עשתה לה צורה של X`; m jwn=f `בצבעו`; sfḫ jm=j `הרפי ממני`; mꜥ~j r-bw~n~rʾ tꜣ mtw,t n X `צא החוצה, זרעו של X!`.
 - The verdict: mꜣꜥj.ṱ X `האמת עם X`, ꜥḏꜣ,w Y `השקר עם Y` (4,6, 13,1, 13,2); bare mꜣꜥj.ṱ `אמת`; mꜣꜥj.ṱ m j:ḏd=f nb `אמת בכל אשר אמר`; dd=tw mꜣꜥ=j r=f `והאמת ניתנה לי נגדו` (14,2–14,4); 15,11 `ונתנו את האמת לחורוס נגדו`.
 - Oaths: jri̯ ꜥnḫ n nṯr `נשבע שבועת אל`; ꜥnḫ X `חי X` / `חיה X` (4,11), against wꜣḥ X `יתמיד X` (DP).
-- jḫ pꜣ n,tj jw=nn (r) jri̯=f `מה הוא אשר נעשה?`; jḫ hꜣb n=n … `שלח(י) לנו אפוא את אשר נעשה` (3,1, 14,9); sḫr.pl m-ḫm=nn `עצות בלי ידיעתנו`; 80 n rnp,t r tꜣj `שמונים שנה עד עתה`; bn tw=tw (ḥr) rḫ wḏꜥ `אין יודעים לשפוט`; jry=j m=kj jry=j zp-2 `אעשה, הנה אעשה, אעשה!`; jḫ r=k ꜥn `מה לך שוב?`; j:ḏd r-rʾ=tn `אמרו אפוא!`.
+- jḫ pꜣ n,tj jw=nn (r) jri̯=f `מה הוא אשר נַעֲשֶׂה?`; jḫ hꜣb n=n … `שלח(י) לנו אפוא את אשר נַעֲשֶׂה` (3,1, 14,9); sḫr.pl m-ḫm=nn `עצות בלי שנדע`; 80 n rnp,t r tꜣj `שמונים שנה עד עתה`; bn tw=tw (ḥr) rḫ wḏꜥ `אין יודעים לשפוט`; jry=j m=kj jry=j zp-2 `אעשה, הנה אעשה, אעשה!`; jḫ r=k ꜥn `מה לך שוב?`; j:ḏd r-rʾ=tn `אִמְרוּ אפוא!`; ꜥš n X `קרא ל־ / אל`.
 - jw zꜣ n ẖ,t / šrjw n pꜣ ꜥḥꜣ,wtj ꜥḥꜥ `כשבן הבטן / בן הגבר עומד`; sn n mw,t `אח מן האם`.
 - Epithets: Nb-r-ḏr `אדון הכל`, kꜣ ḥr,j-jb Jwn,w `השור השוכן באוֹן`; Tm,w sr-wr-jm,j-Jwn,w `אתום, השר הגדול אשר באוֹן`; Tm,w nb-tꜣ,du-Jwn,w `אתום, אדון שתי הארצות, הָאוֹנִי`; N,t / ꜣs,t wr,t mw,t-nṯr `נית / איסיס הגדולה, אֵם האל`; Stẖ ꜥꜣ-pḥ,tj zꜣ-Nw,t `סֵת גדול־הכוח, בן נוּת`; Bꜣ-nb-Ḏd,t nṯr-ꜥꜣ-ꜥnḫ `בָּא־נֶבּ־גֶ׳דֶת, האל הגדול החי`; Ptḥ ꜥꜣ rs,j-jnb=f nb-ꜥnḫ-tꜣ,du `פְּתָח הגדול, אשר־מדרום־לחומתו, אדון־ענח־תאוי`; ꜥꜣ ṯtf nb ḏfꜣ `גדול השפע, אדון המזון`; Ḥ,t-ḥr,t nb,t-nhꜣ,t-rs,jt `חַתְחוֹר, גבירת השקמה הדרומית`; Nmt,j pꜣ mꜥẖn,tj `נֶמְתִי המעבורתן`; Bꜣ~bꜣ pꜣ nṯr `בָּבִּי האל`; Ḥr,w-ḫnt,j-ꜥb,pl `חורוס העומד בראש הקרניים`.
 
-**Proposals** (new words that may recur): qnb,t (161350) `מועצת־השופטים`; sḫn (142520) `התדיין`; wḏꜥ (52360) `שפט`; wḫꜣ `איגרת`; jw ḥr,j-jb `האי האמצעי`; ḥḏn `התרגז / רוגז`; ṯtṯt `התקוטט`; rwj (93540) `הסיר`; ḫꜣꜥ (113560) `הטיל`, ḥwi̯ (854530) "throw" `השליך`, "strike" `הכה`; nḥm (86430) `לקח`; ṯꜣy (174260) `נטל`; jṯꜣ (33530) `לקח`; gꜣ~bwj `קיפח`; qꜣjꜣ `פלש`; jmw `ספינה`, ꜥḥꜥ,w `אונייה`; ḥkꜣ `קסם`; ḫtm `חותם`.
+**Proposals** (new words that may recur): qnb,t (161350) `מועצת־השופטים`; sḫn (142520) `התדיין`; wḏꜥ (52360) `שפט`; wḫꜣ `איגרת`; jw ḥr,j-jb `האי האמצעי`; ḥḏn `התרגז / רוגז`; ṯtṯt `התקוטט`; rwj (93540) `הסיר`; ḫꜣꜥ (113560) `הטיל`, ḥwi̯ (854530) "throw" `השליך`, "strike" `הכה`; nḥm (86430) `לקח`; ṯꜣy (174260) `נטל`; jṯꜣ (33530) `לקח`; gꜣ~bwj `קיפח`; qꜣjꜣ `נקלע`; jmw `ספינה`, ꜥḥꜥ,w `אונייה`; ḥkꜣ `קסם`; ḫtm `חותם`.
 
 **Key findings (HS1 and HS2)**
 1. Isis's trap stands on jꜣw,t "herd" / "office". Seth judges the herds; retelling it to the Sun he says "cattle" (7,9), and the word that condemned him is gone from his report. He also adds what she never said (7,6, 7,10).
@@ -43,7 +43,7 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Horus-and-Seth--pCheste
 9. Seth ends as the voice in the sky (16,4) ↔ 2 Sam 22:14; he loses the office, and is not punished.
 10. Absent: no law is cited, and the only witness called is the seed (12,5–12,12); the case ends by a letter from the dead king's world and the threat of his messengers (15,5).
 
-**Open points:** *bꜣ~gꜣj* (7,3) `צווחה?`; 5,6 *spr*; the restorations of 1,7–1,8.
+**Open points:** *bꜣ~gꜣj* (7,3) `צווחה?`; 5,6 *spr* `קרוב? אל`; the restorations of 1,7–1,8.
 
 **Gate bugs (the plain word kept)**
 1. `ים` (*ym*) fires inside `השמים` / `בשמים` (HS1 3,3; HS2 15,7, 16,4, 16,6) and `המים` / `במים` (HS2 8,8, 8,13, 9,4, 11,7, 12,8, 13,6, 13,9, 13,11): exempt p,t (sky) and mw 69000.
@@ -63,5 +63,33 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Horus-and-Seth--pCheste
 10. jwi̯=s-pw nfr `בא הוא, בטוב` (16,8), the scribe's closing.
 
 **Open points:** *ḥꜣ~pw~tj* (8,12) `פקעת?`; *šn-wšꜥ* (10,2), a tree, transcribed; *sẖrr,t* (10,4) `פקעות?`; *bꜣ~n,t* (12,8) `קישואים`, `ערוגת?`; who quotes whom in 14,4 (the narrator, or Horus before Neith); 16,2 whether "life, health" belongs to `האדון הטוב` (the TLA separates them); 16,6 `אל הארץ` (the TLA: "to the ground").
+
+## Review: HS1, HS2 (reviewer 1, 2026-12-25)
+**Pass 0 was blind for all 199 lines:** the readings were on disk before the Hebrew, the German, the points, `project.md` or `renderings.md` §18 was opened. **`>` lines changed:** pass 1: 38 (HS1 21, HS2 17); pass 2: 17 (6, 11); pass 3: 17 (8, 9); 61 different lines (32, 29).
+
+**Notable changes**
+1. 2,2, 2,13, 3,1, 14,9: `נעשה` → `נַעֲשֶׂה` (Third Future; the bare word reads "was done").
+2. 6,14–7,1: `פיך הוא שאמר זאת בעצמו, בקיאותך / שלך (היא) ששפטה אותך` → `פיך שלך הוא שאמר זאת, בקיאות / פניך היא ששפטה אותך עצמך` (ḥr and the second ḏs were lost).
+3. 1,8: `למען חורוס` → `של חורוס` (the TLA parses a genitive); 1,7: the "?" is not a bracket: ḫrp is written.
+4. 5,6: `(ליד)` → `קרוב? אל`: *spr* is written; it was untranslated and its note named another verb's gloss.
+5. 7,5, 7,6, 7,10: `פלש / הפולש` → `נקלע / הנקלע` ("to come along, join"; the Hebrew "invade" sharpened it).
+6. 6,7, 6,14, 9,6: ꜥš n X `צעק אל` → `קרא ל־ / אל`, as in 2,2, 9,2, 12,5; `צעק` stays with sgb.
+7. 2,4, 11,1, 14,12: mjnꜣ `פה / כאן / וכמו כן` → `כך`; dj `פה` → `כאן` (the corpus, 38 of 49).
+8. 2,5, 14,9: `בלי ידיעתנו` → `בלי שנדע` (it read "behind our backs").
+9. 5,8: `טבעת־חותם` → `חותם`: the same seal as 6,1.
+10. 6,12: `לחזק` → `(איש) חזק` (it read "to strengthen"); a footnote at 6,12 now says that Seth repeats 4,6–4,7.
+11. 8,3: a statement ("you will let them …!") → the reproachful question it is.
+12. 14,1 `אומרת` → `אמרה`; 16,6–16,8 `נוטלים הם … כשהם רואים` → `נטלו … כאשר ראו` (relative form; *m-ḏr* + past).
+13. 12,10 `נוזל` → `מים`; 12,4 `מול פניו` → `אל פניו`; 12,12 `ושלח … נטל` → `והושיט … לקח`.
+14. 14,7 `מוצא בני האדם` ("the origin of mankind") → `אשר מצא את בני האדם`; `המגן על` → `הנוצר את` (mkj, the corpus).
+15. 14,11–14,12, 14,1, 3,8, 15,7: `והרי` for ḫr and `ואכן / האכן` for jstw put where the Egyptian has them.
+
+**Notes:** cut or tied to the line: 1,6, 3,4, 3,10, 4,5, 5,5, 7,10, 12,3 (general knowledge, motives), the Exodus verse at 3,7, a double at 8,1. Head and intro: `שוחד` out; the date is the TLA's (20th dynasty, probably Ramesses V; its limit is *ante*, not *post*). New T notes where our line leaves the TLA: 9,6, 15,4, 16,2. Burchardt 271 and 285 seen on the page.
+
+**On the points:** 8,11 stays a past (a transitive sḏm=f in a main clause). ḥm n X stays `גופו של`: the copper bites into it, and the bullet gives „die Majestät". The pun is heard only through the notes, and the two footnotes suffice.
+
+**Open:** 1,7–1,8; 5,6 *spr*; 6,14 ṯm "be ashamed" (the TLA doubts); 7,3 *bꜣ~gꜣj*; 8,9 and 13,3 *mtw=tn* (written "you", taken as "we" with the TLA); 9,6 *ḏrḏr* "stranger" or "be hostile"; 11,3 the second *ḥnw*; 15,4 who found whom.
+
+**`renderings.md` §18:** 18.5.2: qꜣjꜣ `פלש` → `נקלע`; add ꜥš n X (40890) `קרא ל־`, dj (177830) `כאן`, mjnꜣ (68400) "so" `כך`, mkj (77020) `נצר` as in item 4. §18.3: wpj `הכריע בין?` is `פסק בין`. **For projects 30–32:** HO1 10.2 dj `פה` → `כאן`.
 
 ## Parallels index

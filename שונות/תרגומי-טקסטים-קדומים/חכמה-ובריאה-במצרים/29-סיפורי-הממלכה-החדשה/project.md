@@ -75,4 +75,24 @@ AED-TEI (TLA 2018, CC BY-SA 4.0): `../../sources/AED-TEI/Doomed-Prince--pHarris-
 
 The question (*jstw wn … mj ꜥꜣ n*) and the answer (*pꜣ ḏd =k*) are the same words for ox and blade; the four parts are not the same words, only the same build (four circumstantial clauses with *jw*).
 
+## Review: DP, TF, JP (reviewer 1, 2026-12-25)
+**Pass 0 was blind for all 184 lines:** the readings were on disk before the Hebrew, the German, the points, this file or `renderings.md` §18 was opened. **`>` lines changed:** pass 1: 16 (DP 3, TF 10, JP 3); pass 2: 1 (DP); pass 3: 7 (DP 3, TF 4); 23 different lines (7, 13, 3).
+
+**Notable changes**
+1. DP 5,2: `[…]` cut from the line: the base's mark stands inside a sentence that the TLA renders without a break (TF 8,1 the same: the line was right, the note now says why). Every other `[…]` of DP, TF and JP answers a gap or a restoration in the German.
+2. DP 6,13 `לא אוכל` ("I cannot") → `לא אֹכַל`; TF 8,2 `ואֹכַל אותו`; DP 8,3 `לנחש` ("to guess") → `לַנָּחָשׁ`; TF 5,1 `וגבר` ("and a man") → `וְגָבַר`; TF 10,5 `פִּסְקוּ`.
+3. DP 8,13: the inner quotation marks were a guess at a broken line. DP 8,4 `חתיכות חתיכות` → `לחתיכות` (one word in the papyrus).
+4. TF 6,1–6,2 `את משפחתך, את האנשים` → `את משפחתך של בני האדם` (a genitive).
+5. TF 2,8 `תחתיו` → `נושאים אותו` (ẖr "carrying", as in Horus and Seth); 3,3 a second gap → `[הוא]`; 11,2 `[של]` → `[לכָּזָב]`.
+6. TF 3,1 `דבר־מה –` → `מעט` (nkt n, as in Horus and Seth 11,7 and LR1 3.11); 4,5 `ההוא` → `הזה` (pꜣj); 6,3 `ונתן לו לשבת` → `והושיב אותו`; 7,6 `אשוב` → `אבוא`.
+7. JP 1,2 `גְּ׳חוּתִי:` → `[ל]גְּ׳חוּתִי:` (it made him the speaker); 2,2 `אל` → `של` (genitive); 1,4 `(אל)`: the word is the base's, not an addition.
+
+**Notes and intros:** DP 5,3 and the intro: Naharin is "on the Euphrates (Mitanni)", as the TLA has it, not "in Syria"; DP 7,9, TF 6,2, 6,5, JP 1,12: inference cut; the intro of TF no longer says that Falsehood "accuses" (that part is lost). The Burchardt numbers of the three texts (215, 216, 252, 379, 470, 669, 1044, 1126) were seen on their pages.
+
+**On the points:** `עף` stays, with its footnote. The ox and the blade agree word for word in the question and the answer. `הכתף העזה` stays.
+
+**Open:** as listed under each key; TF 6,2 what the crocodile is called for; TF 4,4 the unread word.
+
+**`renderings.md` §18:** §18.3 `בא הוא (אל קצו) בטוב` is `בא הוא, בטוב`; šrj also `הצעיר`. 18.5.1: add nkt n (600036) `מעט`, dj (177830) `כאן` (DP 5,14). **For projects 30–32:** the run has two words for ꜥq,w (41470): `פת` in Horus and Seth and the tales, `לחם` in WN1 1,9, HO2 17.5, 17.8 (the older corpus has both too: one ruling is wanted); wnm,t (46740) is `אוכל` here and in SI B104 and BD 32, `מזון` in KD2 S8,8 (`מזון` is ḏfꜣ's in Horus and Seth).
+
 ## Parallels index
