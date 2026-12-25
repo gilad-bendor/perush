@@ -20,10 +20,30 @@ Editions named by SEAL: Hehn 1906, Thureau-Dangin 1921, Linssen 2004, Debourse 2
 
 ## Progress
 - 2026-12-25: base, renderings §13, brief, skeleton (coordinator).
+- 2026-12-25: AK.1–77 (56 entries) drafted, then compared with SEAL's English and Thureau-Dangin's French.
 
 ## Decisions
 
+### Part 1 (AK), 2026-12-25
+- The modern file was opened after our Hebrew of 1–77 was on disk. By a slip the same command also printed SEAL's English of 155–216, and a search in it that of 245–249, 280–288 and 360–382, before our Hebrew of those lines existed: their agreement with SEAL is not independent.
+- *N bēr mūši* `<N> בֵּרוּ של לילה`: the tablet does not say from which end of the night it counts; Thureau-Dangin takes it as before dawn.
+- 26 *qa-bu-u*: a plural participle, subject of 25 (as SEAL); the other reading (an epithet of the god) in the notes.
+- 33: the 21 lines are 5–32 with each Sumerian line counted together with its Akkadian.
+- *-ku* is read as *-ka* throughout; no Sumerian line is repaired from the Akkadian beside it.
+
 ## Proposals
+
+### Part 1 (AK)
+**Fixed strings (byte for byte, for the whole key):**
+- The opening of a day: `בניסן, ביום ה<n>, <N> בֵּרוּ של לילה,`; `הששגלו יקום, ובמי הנהר יטבול`; `לפני בֵּל ייכנס, ואת מסך הפשתן אשר לפני בֵּל (ובלתיה)` … `ירים`; `אל X את התפילה הזאת יאמר:`.
+- The end of a prayer and the doors: `אחרי אשר אמר את האמירה (הזאת),`; `את הדלתות יפתח; באי־הבתים (כולם)`; `ייכנסו` (38 only: `יקומו`); `את פולחניהם כפי הקבע`; `לפני בֵּל ובלתיה`; `יעשו`; `המקוננים והזמרים – כנ״ל.`
+- The secrecy note: `<n> שורות, נצורות אסגיל:` / `היָרֵא את X` … `לא יַרְאֶה`.
+- The hour of the day: `כאשר <N> בֵּרוּ גבה היום` (190, 338, 366–367).
+- The prayers: `קְנֵה רחמים`; `האוחז(ת) ביד המוטל`; `האומר את חסדיך`; `אנשי־החסות`; `אדון הארצות`; `היושב(ת) באאואול`.
+- The litanies: `{שומרית: אדוני, …}`; `{שומרית: אדוני, אדוני, נוּחַ!}` (301–315); `{שומרית: "גבירתי" שמה}` (324–332).
+**Lemma → Hebrew:** *ramāku* G `טבל`; *dekû* (a curtain) `הרים`; *nekelmû* `הזעפת פנים`; *lapātu* `נגיעה`; *zâzu* D `חילק`; *ûrtu* `צַו`; *saḫāru* D (the face) `הסב`; *alla* `זולת`; *aššu* `בשל`; *arratu*, *arāru* `מארה`, `ארר`; *lā napšuri* `שאין לה התרה`; *lā turri* `שאין להשיבו`; Sum. bára `דוכן`, za-pa-áĝ `שאון`.
+**Splits:** *zāmânû* `צורר` here (`יריב` in the hymns), because BM fixed *māḫiru* `יריב` and AK has both.
+**Changes to §13:** `באי־הבית` → `באי־הבתים` (É.MEŠ; so the love rituals); *ki.min* `כנ״ל` (the same); *kīma ša ginâ* `כסדר הקבוע` → `כפי הקבע` ("order" is not in the words; BM `של קבע`); `בּוֹרְסִפָּה` → `בּוֹרְסִיפָּה` (plene, as the hymns).
 
 ## Key findings
 
