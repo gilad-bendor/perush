@@ -6,8 +6,8 @@ Session `Round13/Run4`, branch `translation-round-13-run-4`, 2026-12-25.
 | Project | Texts | Entries / case lines | Changed by the blind reviewer | by the last reader |
 |---|---|---|---|---|
 | `אגדות-מלכים/15-כתובות-סרגון-ובניו/` | Sargon S2 S3 S6 S8 S9 S11 S16 (Enḫeduana's disc); Rimuš R2 R4 R5 R6 R8 R9 R18; Maništušu M1 M6 | 247 entries | 19 | 51 |
-| `אגדות-מלכים/16-כתובות-נרם-סין-ובנו/` | Narām-Sîn N6 N2 N3 N5 (the Great Revolt) | 159 | 34 | 15 |
-| | N9 N10 N13 N23 N25 N26; Šar-kali-šarrī K2 K4 K5 K6 | 119 | 33 | 20 |
+| `אגדות-מלכים/16-כתובות-נרם-סין-ובנו/` | Narām-Sîn N6 N2 N3 N5 (the Great Revolt) | 159 | 34 | 17 |
+| | N9 N10 N13 N23 N25 N26; Šar-kali-šarrī K2 K4 K5 K6 | 119 | 33 | 18 |
 
 30 inscriptions, 525 entries, 2,327 case lines. Labels are RIME's numbers (N10 = RIME 2.1.4.10, the Bassetki statue). Clean translations, introductions, print stubs, 81 new rows in the parallels index.
 - **The rule (by script, `akkade_tools.py damage`):** a king's own inscription (RIME numbers below 1000) of 12 case lines or more; at least 5/6 of its words on the monument or a copy, or, when it is broken inside, 9/10 and one piece of 20 case lines; less than two thirds identical to a longer text already taken. Of 58 such inscriptions 30 were taken, 17 are too damaged, 10 are near-copies (what differs is in the notes), and Narām-Sîn 30 is a list of towns.
