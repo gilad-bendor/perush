@@ -55,6 +55,8 @@ inana	הימנוני-אינאנה-ושיריה/inana_tools.py verify all --stric
 inana-self	הימנוני-אינאנה-ושיריה/inana_tools.py selftest
 zhou	סין-של-תקופת-הברונזה/zhou_tools.py verify all --strict
 zhou-self	סין-של-תקופת-הברונזה/zhou_tools.py selftest
+pali	הבודהיזם-הקדום/pali_tools.py verify all --strict
+pali-self	הבודהיזם-הקדום/pali_tools.py selftest
 egypt	חכמה-ובריאה-במצרים/egypt_tools.py verify --strict
 egypt-self	חכמה-ובריאה-במצרים/egypt_tools.py selftest
 hesiod	הסיודוס/hesiod_tools.py verify --strict

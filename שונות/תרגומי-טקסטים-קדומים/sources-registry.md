@@ -280,6 +280,9 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 - **The Chāndogya Upaniṣad** (2026-12-23, Round 11 run 5): GRETIL's TEI (`sa_chAndogyopaniSad-comm.xml`, the root text bold inside the commentary ascribed to Śaṅkara; CC BY-NC-SA, committed) is the base,
   with DCS's lemma and morphology per word (`gretil_chu.tsv`). GRETIL prints 3.15.5, 4.7.1, 4.7.2, 6.2.4 and 8.3.5 without a number; DCS lacks the first four, and has no analysis of 2.13, 2.14, 7.16.
   TITUS (Limaye–Vadekar with Senart's variants) was read locally as the control, in both directions.
+- **Pali, early Buddhism** (2026-12-25, Round 13 run 3): **SuttaCentral's bilara-data** (`sources/SuttaCentral/`, CC0; raw.githubusercontent.com, branch `published`): the Dhammapada's Pali by pāda, its variants, Sujato's and Suddhāso's English; the same folders hold the Sutta Nipāta (`snp`) and the Therīgāthā (`thig`). Control: **the PTS edition of 1995**
+  in GRETIL (`sources/GRETIL/dhampdou.htm`, CC BY-SA 4.0). Dictionaries: **the Digital Pali Dictionary** (`sources/DPD/`, CC BY-NC-SA 4.0; inflected forms), the PTS dictionary (`sources/PTS-Pali-Dictionary/`, local). The old commentary: VRI's text (`sources/VRI--Dhammapada-commentary/`, local; the same repository, `vipassanatech/tipitaka-xml`, holds the commentaries of the other texts).
+  Sister collections: the Udānavarga (GRETIL TEI, CC BY-NC-SA), the Gāndhārī and Patna Dharmapadas (SuttaCentral's API; local). Müller 1881 (`sources/Mueller-1881--Dhammapada/`, PD).
 - **CAB** (`sources/CAB/`): the Avestan linguistic corpus (Vd 2 complete, Geldner's numbering; licence "CC" without a
   version → ignored) and the online dictionary API (`dictionary-data.xql`, op `word|search|glossary|lemma-words`: per-form
   analyses with Bartholomae's lemmas).
