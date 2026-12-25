@@ -14,6 +14,7 @@ You write only those files and `1-דהמפדה/notes--D<n>.md` (your part's note
 - **The dictionary carries a tradition**: a gloss marked (comm), or a doctrinal paraphrase, is the later commentary's opinion. The line says what its words say; the commentary's reading goes into a note, named as such. Parse every form yourself: case, number, tense, voice, who acts.
 - `<T> par 21`: the same verse in the Gāndhārī, Patna and Sanskrit collections. Look there for a hard word or a doubtful reading (the note then names the collection).
 - ★ **`<T> english 21-32` only after your own Hebrew of those verses is on disk.** Then compare verse by verse. English translations of this book are famous, and they smooth: check their "should", their capital letters, their doctrine, their added "like". Where you then follow one against your own reading, say so in the line's bullet (`לפי סוג'אטו`). Say in your report whether the order was kept.
+- `<T> comm 294`: the old commentary itself, word by word, in Pali (rank 4). It settles what a riddle was taken to mean, and nothing more.
 - **The commentary's stories** (to whom each verse was said) are not in our text and not in our notes. Never quote a translation or a scholar from memory.
 
 ## 3. The rules that cost earlier runs the most

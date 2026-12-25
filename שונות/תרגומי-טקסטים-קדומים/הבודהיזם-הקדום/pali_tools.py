@@ -6,6 +6,8 @@ Usage (from any directory; KEY = D1 … D26, or `all`; REF = a verse number `103
     python3 -I -B pali_tools.py units                   # keys, chapter names, verses, lines, how much is drafted
     python3 -I -B pali_tools.py skeleton KEY …          # a new annotated-KEY.rtl.md (never overwrites)
     python3 -I -B pali_tools.py lines REF|KEY           # each line, its variants, the PTS 1995 reading, every word in the dictionary, related lines + their Hebrew
+    python3 -I -B pali_tools.py lines REF|KEY --blind   # the same without any Hebrew: for a reviewer's first reading
+    python3 -I -B pali_tools.py comm REF|KEY            # the old Pali commentary's word glosses on each verse (rank 4; its stories left out)
     python3 -I -B pali_tools.py par REF|KEY             # the same verse in the Gāndhārī, Patna and Sanskrit collections
     python3 -I -B pali_tools.py word appamāda …         # DPD (form or lemma), then the PTS dictionary's article
     python3 -I -B pali_tools.py conc 'brāhmaṇ'          # every line with that Pali string (diacritics may be left out), with our Hebrew
@@ -230,8 +232,8 @@ def related(label, text, heb):
     return [f"{'=' if s == 2 else '½' if s else '~'} {r[0]} {r[2]}" + (f"  > {heb[r[0]]}" if r[0] in heb else "") for s, r in sorted(out, key=lambda x: -x[0])[:8]]
 
 
-def cmd_lines(ref):
-    heb, lex, seen = hebrew(), lexicon(), set()
+def cmd_lines(ref, blind):
+    heb, lex, seen = {} if blind else hebrew(), lexicon(), set()
     for lab, key, text, var, pts in pick(ref):
         print(f"\n### {lab}  {text}")
         if var: print(f"    var. {var}")
@@ -268,6 +270,34 @@ def cmd_par(ref):
                     t = tab[m[1]]
                     print(f"  {'~' if x[0] == '~' else ''}{name} {m[1]}: {' '.join(t) if isinstance(t, list) else t}")
         print("  also: " + ", ".join(x for x in sorted(ids) if re.match(r"~?(snp|sn|an|mn|dn|ud|iti|thag|thig|ja|cp|mil)\d", x)))
+
+
+def commentary():
+    """verse → the commentary's paragraphs between the verse (or its group of verses) and the end of the lesson."""
+    t = (SRC / "VRI--Dhammapada-commentary" / "s0502a.att.xml").read_text(encoding="utf-16")
+    out, group, state = {}, [], "story"
+    for rend, n, body in re.findall(r'<p rend="(\w+)"(?: n="([\d-]+)")?>(.*?)</p>', t, re.S):
+        body = re.sub(r"\s+", " ", re.sub("<[^>]*>", "", re.sub(r'</?hi rend="bold">|(?<=.)</hi>', "", body))).strip()
+        if rend == "hangnum":
+            nums = [int(x) for x in re.findall(r"\d+", n or body)]
+            group = (group if state == "verse" else []) + list(range(nums[0], nums[-1] + 1))
+            state = "verse"
+        elif rend == "bodytext" and state in ("verse", "gloss"):
+            if re.search(r"^Desanā|^Gāthāpariyosāne", body):
+                state = "story"
+                continue
+            state = "gloss"
+            for g in group: out.setdefault(g, []).append(body)
+        elif rend in ("centre", "subhead", "chapter"): state = "story"
+    return out
+
+
+def cmd_comm(ref):
+    c, last = commentary(), None
+    for n in dict.fromkeys(vnum(r[0]) for r in pick(ref)):
+        g = c.get(n)
+        print(f"\n== {n}  " + ("(with the verse before)" if g and g == last else "\n".join(x[:3000] for x in g or ["(nothing found)"])))
+        last = g
 
 
 def cmd_word(ws):
@@ -462,8 +492,9 @@ def main(a):
     elif cmd == "units":
         for k in ALL: print(k, *chapters()[k], f"verses {rng(k)[0]}–{rng(k)[-1]}", f"{len(pick(k))} lines, drafted {sum(1 for r in pick(k) if r[0] in hebrew())}", sep=" · ")
     elif cmd == "skeleton": cmd_skeleton(keys)
-    elif cmd == "lines": cmd_lines(rest[0])
+    elif cmd == "lines": cmd_lines(rest[0], "--blind" in a)
     elif cmd == "par": cmd_par(rest[0])
+    elif cmd == "comm": cmd_comm(rest[0])
     elif cmd == "word": cmd_word(rest)
     elif cmd == "conc": cmd_conc(rest[0])
     elif cmd == "english": cmd_english(rest[0])

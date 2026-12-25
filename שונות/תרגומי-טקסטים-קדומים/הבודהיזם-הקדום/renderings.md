@@ -246,7 +246,7 @@ Also to be heard at the reading of the Hebrew alone: `מצטער` "sorry"; `מט
 | D21 | Pakiṇṇakavagga | דברים מפוזרים | |
 | D22 | Nirayavagga | התופת | |
 | D23 | Nāgavagga | הפיל | |
-| D24 | Taṇhāvagga | הצמא | |
+| D24 | Taṇhāvagga | הצָמָא | |
 | D25 | Bhikkhuvagga | הנזיר | |
 | D26 | Brāhmaṇavagga | הברהמין | |
 
@@ -294,3 +294,14 @@ New words
 - *ussuka* `טרוד`; *kiñcana* `דבר`; *ābhassara* `מאיר`; *pasavati* `הוליד`; *parājita* `מובס`; *jighacchā* `רעב`; *ārogya* `בריאות`; *santuṭṭhi* `הסתפקות` (375); *lābha* `רווח`; *vissāsa* `אמון`; *niddara* `בלי חרדה`; *saṁvāsa* `לדור עם`; *dhorayha* `שנושא בעול`; *samāgacchati* `נפגש`; *phuṭa* `ספוג`; *paṭibaddha* `קשור אל`; *sotthi* `בשלום`; *suhajja* `ידיד־לב`; *paṭigaṇhāti* `קיבל`.
 - *kadariya* `קמצן`, *macchera*, *maccharī* `צרות־עין`, `צר־עין`; *issukī* `מקנא`; *saṭha* `נוכל`; *kitava* `מהמר`; *pakopa* `התפרצות`; *accuta* `שאין נופלים ממנו`; *adhimutta* `פונה אל`; *porāṇa* `עתיק`; *sārathi* `רַכָּב`; *pātheyya* `צידה לדרך`; *niddhamati* `נשף`; *vāyamati* `התאמץ`; *kammāra* `צורף`; *manta* `מַנְתְּרָה`; *kosajja* `עצלות`, *ālasiya* `עצלנות`; *avijjā* `אי־ידיעה`; *pagabbha* `חצוף`; *līna* `נרפה`; *ājīva* `פרנסה`; *pāṇa* `יצור חי`, *pāṇī* `בעלי חיים`; *surā*, *meraya* `משקה חריף`, `שיכר`; *maṅku* `עגום`; *samucchinna* `נכרת`, *samūhata* `נעקר`; *gaha* `לפיתה` (326); *opunāti* `זרה`; *sassata* `נצחי`; *iñjita* `תנודה`.
 - *sāhasa* `כפייה`; *niccheyya* `מברר`; *yāvatā*, *tāvatā* `בזה … ש`; *vanta* `שהקיא`; *sādhurūpa* `טוב־צורה`; *bhikkhati* `קיבץ נדבות`; *bāheti* `הרחיק`; *tulā* `מאזניים`; *virāga* `אי־תאווה`; *cakkhumant* `בעל העיניים`; *dvipada* `ההולך על שתיים`; *paṭipajjati* `הלך ב־`; *akkhāti* `אמר`; *nibbindati* `סלד מן`; *bhūri* `תבונה`; *vanatha* `סבך` (344); *sineha* `חיבה`; *kumuda* `נופר`; *brūheti* `קידם`; *sugata* `מי שהליכתו טובה`; *antarāya* `סכנה`; *bandhava* `בני משפחה`.
+### 10.4 D21–D26 (translator; merged 2026-12-25; decisions in `1-דהמפדה/notes--D21.md`)
+- `עֵרִים` vocalized (bare: "cities"). Riddling verses (97, 294–295, 398, 421) say what the words say; the commentary's key stands in the note, named.
+Strings that recur inside the part
+- 368b = 381b; 342a = 343a; 386b = 403b; 396c = 421b; 346b ~ 347b; 361c = 192b, second pāda; 360–361 `להיות שמור ב… – טוב, טוב להיות שמור ב…`; 415a ~ 416a `מי שכאן, אחרי שעזב את …, ינדוד חסר־בית`.
+New words
+- *pariccāga* `ויתור`; *vipula* `רחב`; *kicca* / *akicca* `מה שיש / אין לעשות`; *unnaḷa* `יהיר`; *sampajāna* `יודע היטב`; *khattiya* `לוחם`; *sotthiya* `מלומד`; *anīgha* `בלי צרה`; *addhagū* `ההולך בדרך`; *atandita* `אינו נלאה`; *nihīna* `נחות`; *sithila* `רפוי`; *saṅkassara* `שיש בו חשד`; *dukkaṭa* / *sukata* `מעשה רע` / `טוב`; *khaṇa* `רגע`; *lajjati* `התבייש`; *samādāna* `לקח על עצמו`.
+- *ativākya* `דברי גידוף`; *seṭṭha* `הטוב מכול`; *assatara* `פרד`; *disā* `כיוון`; *yoniso* `מן השורש`; *niggaṇhāti* `אחז`; *dugga* `קשה למעבר`; *nipaka* `פיקח`; *abhibhavati* `גבר על`; *parissaya* `פגעים`; *matteyyatā* and its like `המסירות ל־`.
+- *plavati* `קפץ`; *sahati* `הכריע`; *jammī* `נבזה`; *khaṇati* `חפר תחת`; *anusaya* `רדום`; *vāha* `נחשול`; *latā* `צמח מטפס`; *somanassa* `שמחות`; *sāta* `מתוק`; *purakkhata* `סוגר עליו`; *apekkhā* `כמיהה`; *bhava* `קיום`; *vitakka* `הרהור`; *byanti* `קץ`; *anupalitta* `לא דבק`.
+- *mettā* `ידידות`; *siñcati* `הריק`; *saṅgātiga* `שהתגבר על ההיצמדויות`; *loha* `מתכת`; *suñña* `ריק`; *vipassati* `רואה בבהירות`; *pāmojja* `צהלה`; *paṭisanthāra* `מסביר פנים`; *pamuñcati* `השיר` (377); *lokāmisa* `פיתיון העולם`; *codeti* `המריץ`; *yuñjati* `נרתם`.
+- *saṁyoga* `רתימה`, *visaṁyutta* `לא רתום`; *dara* `חרדה`; *viraja* `בלי אבק`; *uttamattha* `התכלית העליונה`; *tapati* `לוהט`; *tejas* `זוהר`; *dhī* `חרפה`; *namassati* `השתחווה`; *gotta* `שושלת`; *gahana* `סבך`; *paṁsukūla* `סמרטוטי אשפה`; *bhovādī* `אומר־הו`; *akkosa* `עלבון`; *anussada* `לא מתנפח`.
+- *ālaya* `היאחזות`; *akathaṅkathī* `אינו שואל "איך"`; *amatogadha* `עומק האלמוות`; *aneja* `בלי רטט`; *upadhi* `משען`; *sītibhūta* `צונן`; *cuti* / *upapatti* `נפילה` / `בוא`; *apāya* `אובדן`; *nhātaka* `רחוץ`; *usabha* `פר`; *pubbenivāsa* `משכנות קודמים`; *vosita* `הושלם`.
