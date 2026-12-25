@@ -180,7 +180,7 @@ wife" in a woman's prayer, 235, 248 *šuppa-*, 257; AM2 17 *arḫa arai-*.
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
 | `ašḫell` | `אַשְׁחֶלָּה` | | Ašḫella, "man of Ḫapalla" (Arzawa). |
-| `ḫapall(?!aš)` | `חַפַּלָּה` | | (anchored 2026-10-25 by Round 4 run 6 sub 1: the verb *ḫapallašai-* "injure", HLPT 42) |
+| `ḫapall(?!aš\|i)` | `חַפַּלָּה` | | (anchored 2026-10-25 by Round 4 run 6 sub 1: the verb *ḫapallašai-* "injure", HLPT 42; `i`: *ḫapalliya-*, TM 16.5) |
 | `uḫḫam[uū]w\|uḫḫamm[uū]w` | `אוּחַמּוּוָה` | | Uḫḫamuwa, "man of Arzawa". |
 | `puliš` | `פּוּלִישָׁה` | | Puliša. |
 | `ambazz` | `אַמְבַּזִּי` | | Ambazzi (a woman ritual expert). |
