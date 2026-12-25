@@ -1301,7 +1301,7 @@ def check_line(key, lab, heb, body, fixed, out):
             bad += 1
     for ent in FORMULAS:
         srx, hrx, what = ent[:3]
-        if len(ent) > 3 and key not in ent[3]:
+        if len(ent) > 3 and key not in ent[3] or key in EBERS and what.startswith("ꜣḫ X r Y"):   # Ebers: ꜣḫ "effective" + r + infinitive
             continue
         if re.search(srx, src) and not re.search(hrx, nopunct(plain)):
             if "[סטייה מן הנוסחה" in body:
@@ -1449,7 +1449,7 @@ def verify(keys, strict=False):
         if [x for x in seq if x in ordr] != [x for x in ordr if x in heb]:
             print(f"{key}: entries out of the base's order")
             bad += 1
-        msgs = []
+        msgs, undrafted = [], []
         for k in seq:
             if not heb[k].strip():
                 print(f"{key} {k}: empty '>' line")
@@ -1466,6 +1466,8 @@ def verify(keys, strict=False):
                 print(f"{key} {k}: source line differs from the base\n    A: {s}\n    B: `{r['text']}`")
                 bad += 1
             bad += check_line(key, k, heb[k], body.get(k, ""), fixed, msgs)
+            if key in EBERS and heb[k] == "…" and not body.get(k, "").count("- **"):
+                undrafted.append(k)
             if key in EBERS and r and ebers_tables.MARK in body.get(k, ""):   # composed: the tables decide the Hebrew
                 want = ebers_tables.compose(r)
                 if want != heb[k]:
@@ -1474,6 +1476,9 @@ def verify(keys, strict=False):
                     bad += 1
         for m in msgs:
             print(m)
+        if undrafted:   # Ebers: running entries still `> …`
+            print(f"{key}: {'' if strict else 'note: '}{len(undrafted)} running entries not yet drafted: {undrafted[0]} … {undrafted[-1]}")
+            bad += strict
         if key == "WE":
             bad += check_dossier_wc(heb, body)
         if key == "MK":   # Merikare E 130–136: the fifth-day dossier's excerpt (MK), identical to project 2's

@@ -1,9 +1,10 @@
 """Papyrus Ebers (project 33): the base table, and the entries whose Hebrew is composed from fixed tables.
 Imported by egypt_tools.py (`rows` kind "aed-EB", `verify`); run alone with python3 -I -B:
 
-    python3 -I -B ebers_tables.py skeleton KEY    print annotated-KEY's `##`/`###` skeleton: composed entries filled
+    python3 -I -B ebers_tables.py skeleton KEY    print annotated-KEY's `##` / `###` skeleton (the headings: sections.tsv): composed entries filled
                                                   (marked by the bullet `- **מן הטבלה.**`), running ones left as `> …`
     python3 -I -B ebers_tables.py compose LABEL…  the Hebrew the tables give an entry
+    python3 -I -B ebers_tables.py refill          after a change in the tables: the composed lines of all files again
     python3 -I -B ebers_tables.py check           every title, instruction and drug phrase of the papyrus is in a table
     python3 -I -B ebers_tables.py selftest
 
@@ -190,18 +191,46 @@ def _all_rows():
     return {k: egypt_tools.rows(k) for k in dict.fromkeys(v[0] for v in tsv("base").values())}
 
 
+def headings():
+    """{first label of a section: `<Eb numbers>: <heading>`}."""
+    labs, out = list(tsv("base")), {}
+    starts = [labs.index(x) for x in tsv("sections")] + [len(labs)]
+    for (lab, (h,)), i, j in zip(tsv("sections").items(), starts, starts[1:]):
+        nums = [re.match(r"\d+", x) for x in labs[i:j]]
+        nums = [int(m.group()) for m in nums if m]
+        span = "" if not nums else f"{min(nums)}–{max(nums)}: " if min(nums) != max(nums) else f"{nums[0]}: "
+        out[lab] = span + h
+    return out
+
+
 def skeleton(key):
-    rows, eb = _all_rows()[key], None
-    for r in rows:
-        n = r["label"].split(".")[0]
-        if n != eb:
-            eb = n
-            print(f"## {n}\n")
+    head = headings()
+    for r in _all_rows()[key]:
+        if r["label"] in head:
+            print(f"## {head[r['label']]}\n")
         h = compose(r)
         print(f"### {r['label']}\n`{r['text']}`\n> {h or '…'}")
         if h:
             print(MARK)
         print()
+
+
+def refill():
+    """After a change in the tables: write the composed Hebrew again into every marked entry."""
+    sys.path.insert(0, HERE)
+    import egypt_tools
+    for k, rows in _all_rows().items():
+        p, n = egypt_tools.annotated_path(k), 0
+        want = {r["label"]: compose(r) for r in rows}
+        parts = re.split(r"(?m)^(?=### )", open(p, encoding="utf-8").read())
+        for i, e in enumerate(parts):
+            m = re.match(r"### (\S+)\n", e)
+            if m and MARK in e and want.get(m.group(1)):
+                new = re.sub(r"(?m)^> .*$", lambda _: "> " + want[m.group(1)], e, count=1)
+                n += new != e
+                parts[i] = new
+        open(p, "w", encoding="utf-8").write("".join(parts))
+        print(f"{k}: {n} composed lines changed")
 
 
 def check():
@@ -234,6 +263,8 @@ if __name__ == "__main__":
             for r in rs:
                 if r["label"] in a[1:]:
                     print(f"{r['label']}: `{r['text']}`\n    {compose(r) or '(not in the tables)'}")
+    elif a == ["refill"]:
+        refill()
     elif a == ["check"]:
         sys.exit(0 if check() else 1)
     elif a == ["selftest"]:

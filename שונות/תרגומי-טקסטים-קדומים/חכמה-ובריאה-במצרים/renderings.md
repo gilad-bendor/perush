@@ -1811,3 +1811,68 @@ The gates of the tales (§11.4) and of the Instructions (§14.4) apply to every 
 6. **After the last reading of the Hebrew alone (2026-12-25).** mḏḥ (854517) of a ship `חצב` (`פסל` reads "disqualified"); hꜣy (97780) `צהלה` (KD2 S11,1); ḫꜣꜥ (113560) also `הניח`; pḫꜣ (61730) of words `הפריד`; ꜥnꜥn (38290) `סירוב`; nḫt.w (87580) `(לוחמים) חזקים`; ḥtr `צמד` with `(הסוסים)` at its first place in a text (bare: "a couple"); your foes `צָרֶיךָ`, vocalized (`צריך`: "needs").
 7. **2026-12-25 harmonization (after Round 13):** the chariot words, one Hebrew per word: tꜣ-n,t-ḥtr (850297) `חיל־הרכב` in every text (TB 11,10, PI 10, LD 1.15: were `אנשי־הצמדים`; the Late Ramesside Letters do not have the word); snn, znn (137560) `לוחם־רכב` (LD 1.15: was `קציני־מרכבה`); wrr.t (47970) `מרכבה` (PI 30, 89: were `רכב`, today "a car"), shared with the loanword mrkbt, which alone is [cognate]; ḥtr `צמד`, kṯn `רַכָּב` ★, unchanged.
    **Kept, by sense:** ꜥq,w (41470) `פת` given to eat / `לחם` as provisions; wꜥwꜥ (44420) `קטל ב־`, shared with Merikare's sqr; jmw (25990) `ספינה` / `כלי־שיט` where bꜣ~jrʾ `ספינה` stands beside it. **The independent reading** of the 59 lines changed after the reviews: HS2 14,7 `הַצָּד` vocalized (bare: "the side"); KD1 O5 `אינו מכיר ארץ כלשהי` (`כל ארץ` was heard "does not know every land").
+
+## 19. Papyrus Ebers, whole (Round 14 run 1, 2026-12-25; fixed by the coordinator before the first line)
+Project 33, `33-פפירוס-אברס/`. Everything in this corpus's earlier sections binds it, unless a row here says otherwise. The composed Hebrew (two thirds
+of the entries) stands in the tables of `33-…/tables/`; `ebers_tables.py` fills it, `verify` recomputes it. **To change a fixed string, change the table, never a line.**
+
+### 19.1 The text, the keys, the labels
+- **Base:** the TLA's records of the papyrus (ed. L. Popko; `sources/AED-TEI/Ebers--pLeipzig/`): 41 records of the text, 6 margin glosses (`nfr`), the calendar on the back; 5 records of page numbers hold no text.
+  All 877 recipe numbers of the literature (Eb; with 272bis: 878) are there; the order is the papyrus's (Eb 236–237 stand in the margin after 226).
+- **The unit is the sentence of a recipe, not the papyrus line** – a deviation from guidelines §6.1, for a measured reason: 1,781 of the 4,152 sentences (43 %) are copies of 186 strings, which the
+  line breaks of the papyrus cut at every possible place; and the literature cites the papyrus by recipe. Labels: `<Eb>.<k>`; `185.g` a margin gloss; `K.<n>` the calendar.
+  The papyrus's lines are not lost: `‹29,8›` in the source line marks where column 29, line 8 begins. Neighbouring short instructions are one entry; a sentence of more than 26 words is cut at a clause.
+- **Types** (`base.tsv`): T title, L drug list, I instructions (T, L and I come from the tables), R running text (translated by hand).
+- **Keys:** EB1 Eb 1–103; EB2 104–187; EB3 188–241; EB4 242–335; EB5 336–436; EB6 437–555; EB7 556–626; EB8 627–704; EB9 705–782; EB10 783–853; EB11 854–856; EB12 857–877 and the calendar.
+
+### 19.2 The rule for names (one rule, before the first line; the same in every copy)
+0. A precedent of this corpus wins.
+1. A drug gets a Hebrew name where the current edition (SAE, Popko) names it without "(?)": *bj.t* `דבש`, *wꜥn* `ערער`.
+2. A transparent compound is translated word by word: *sꜣ-wr* `ההגנה־הגדולה`, *ns-š* `לשון־האגם`, *dr-nkn* `מרחיק־החבלה`.
+3. Whatever is opaque or disputed is transcribed, always vocalized (ḥ, ḫ `ח`, ẖ `ח`, ꜥ `ע`, ꜣ `א`, j `אִי`, ṯ `צ׳`, ḏ `ג׳`, q `ק`, k `כ`, t `ת`): *ꜥꜣꜥ* `עָאַע`, *šnf.t* `שֶׁנְפֶת`. The proposed identifications stand in the project's glossary, with their doubt.
+4. The same for illnesses. **No modern diagnosis** in a line, a heading, a note or an intro; a note may say that the literature proposes one, once, at the word's first place, only from a source on disk.
+
+### 19.3 Key terms
+| Egyptian | Hebrew | Note |
+|---|---|---|
+| *s* | `איש` | with *s.t* `אישה`; *rmṯ* `אדם` |
+| *ẖ.t* / *ḥꜥ.w* / *jwf* / *ꜥ.t* | `בטן` / `גוף` / `בשר` / `איבר` | *ḥꜥ.w* that grows in a wound or a gum: `בשר`; *ẖr.j-ẖ.t* `תחתית הבטן`; *kns* `שיפולי הבטן` |
+| *mt.w* | `גידים` | one word for every *mt* (vessel, sinew, muscle: the papyrus has one word); *mt* "suppository" (77320) `פתילה` |
+| *jb* / *ḥꜣ.tj* / *rʾ-jb* | `לב` / `לבב` / `פי־הלב` | §5; *rʾ-jb* is not decided as "stomach" |
+| *pḥ.wyt* / *pḥ.wj* | `פי־הטבעת` / `אחוריים` | the `טבעת` gate is licensed for it |
+| *mjs.t, zmꜣ, nnšm, špt.yt* | `כבד, ריאות, טחול, שלפוחית השתן` | |
+| *dp, ḏꜣḏꜣ* / *mꜣꜥ* / *smꜣ* | `ראש` / `רקה` / `צד הראש` | |
+| *šnb.t* / *mnḏ* / *qꜣb.t* | `חזה` / `שד` / `חיק` | |
+| *jd.t* / *kꜣ.t* / *šd* | `רחם` / `ערווה` / `פּוֹת` ★ | plain words, as in §18.3; *jwf=s* `בשרה` where a drug is poured |
+| *mḥr* / *mḥr.t* / *ḫꜣ.yt* / *mn.t* / *mn* (vb.) | `כאב` / `חולי` / `מחלה` / `מכאוב` / `סבל מ־` | |
+| *wḫd.w* / *ꜥꜣꜥ* / *wḥꜣ.w* / *st.t* | `וֶחֶדוּ` ★ / `עָאַע` ★ / `וֶחָאוּ` ★ / `סֶתֶת` ★ | *wḫd.w* takes a plural or masculine verb |
+| *ꜥꜣ.t* / *ḥnḥn.t* / *šf.wt* | `גידול` / `תפיחה` / `נפיחות` | |
+| *ry.t* / *sṯꜣ* / *snf* | `מוגלה` / `נֶזֶל` / `דם` | *ry.t* "ink" `דיו` |
+| *wbn.w* / *wbd.t* | `פצע` / `כוויה` | |
+| *tꜣ.w* / *srf* / *srf.t* / *šmm.t* | `חום` / `חום` / `חמימות` / `להט` | |
+| *šnꜥ* | `חסימה` | |
+| *s.t-ꜥ nṯr, nṯr.t, mwt, mwt.t* | `פעולת אל, אֵלָה, מת, מתה` | never `נגע` (Leviticus 13); BR1 stands |
+| *ḥkꜣ.w* / *rʾ* / *šn.t* | `קסמים` / `לחש` / `הלחש` | |
+| *dr* / *srwjj* / *šdi̯* / *ḫsf* / *smꜣ* / *smꜣm* | `הרחיק` / `סילק` / `הוציא` / `הדף` / `הרג` / `המית` | |
+| *srwḫ* / *ssnb* / *snb* / *snḏm* / *nḏm* | `טיפל ב־` / `הבריא` (tr.) / `הבריא` / `הנעים` / `נָעֵם, הונעם` | |
+| *sqbb* / *smn* / *srwd* / *sgnn* / *wḥꜥ* | `צינן` / `ייצב` / `חיזק` / `ריכך` / `התיר` | |
+| *wt* / *sṯꜣm* / *gs* / *wrḥ* / *ḏi̯, rḏi̯* | `חבש` / `עטף` / `סך` / `משח` / `שׂם` | *rḏi̯* + verb `הביא לכך ש־`, `נתן ל־`, `הניח ל־` |
+| *mꜣꜣ* "sight" (66280) | `הראייה` | deviation from `חזה` (the verb stays `חזה`): the noun of the eye's power |
+| *swn.w* / *wꜥb-Sḫm.t* / *zꜣ.w* | `רופא` / `כוהן סֶחְמֶת` / `לוחש־מגן` | |
+| *šsꜣ.w* | `בקיאות ב־` | the heading of the diagnostic cases; HS1 6,14 |
+
+### 19.4 Fixed strings
+- **Tables:** titles and instructions `strings.tsv`, drugs `drugs.tsv`. Frames: *k.t* `עוד אחת:` (never `אחרת`), *k.t n.t X* `עוד אחת, ל…:`, *ḥꜣ.t-ꜥ-m* `ראשית`, *šs-mꜣꜥ* `בדוק באמת.`, *jri̯ m jḫ.t wꜥ.t* `לעשות לדבר אחד.`, *wt ḥr=s* `לחבוש מעל זה.`, *… jn s* `האיש ישתה / יאכל.`; the instructions are Hebrew infinitives, because the Egyptian forms are impersonal passives ("be it ground").
+- **Measures:** `1/8` (*rʾ-8*) is a part of a *dja*; a bare fraction of the papyrus (1/16, 1/32, 1/64) is a part of the oipe and gets `(איפה)`; *ḥsb* `רבע`, *gs* `חצי`; a bare number counts parts or portions.
+- **The cases** (188–207, 857–877; drafts, the translator fixes them at the first copy, then letter for letter):
+  *jr ḫꜣi̯=k s ḥr mn X* `אם תבדוק איש הסובל מ־X`; *… ẖr šnꜥ …* `אם תבדוק איש אשר תחת חסימה …`; *jr wpi̯=k X* `אם תבחין ב־X`; *gmm=k* `ותמצא`; *ḏd.ḫr=k r=f / r=s* `תאמר עליו / עליה:`; *ḏd.jn=k r=s* `אז תאמר עליה:`;
+  *jri̯.ḫr=k n=f* `תעשה לו`; *jri̯.jn=k* `אז תעשה`; *mḥr jri̯.y=j* `כאב אשר אעשה בו.`; *mḥr jri̯.y=j m ḏw-ꜥ* `כאב אשר אעשה בו בסכין.`; *mḥr ꜥḥꜣ=j ḥnꜥ* `כאב אשר אֵלָחֵם בו.`; *jri̯ mꜣꜣ=k* `עשה, ותחזה!`; *jw ḏd=tw r=f* `אומרים עליו:`.
+- **Incantations:** *ḏd-mdw ḥr X* `דברים לאמר על X`; *ḏd-mdw sp 4* `דברים לאמר ארבע פעמים`; *ḥmw.t-rʾ* `וכן הלאה`; *ṯs-pẖr* `וחוזר חלילה`; the list of attackers one string in its copies.
+- **The treatise:** *jw mt.w N n/m X* `N גידים ל־X / ב־X`; *jr X … Y pw* `אשר ל־"X …": …`; *ky-ḏd* `נוסח אחר:`.
+
+### 19.5 Reserved and gated (added; `EBERS` in `egypt_tools.py`)
+Never in an Ebers line, a heading, an intro (a note may name them to compare): Leviticus 13–15's words (`צרעת`, `נגע`, `שאת`, `ספחת`, `בהרת`, `שחין`, `מכווה`, `נתק`, `בוהק`, `זוב`, `נידה`, `קרחת`), Deuteronomy 28's (`שחפת`, `קדחת`, `דלקת`, `שידפון`, `ירקון`, `עפולים`), `מגפה`, `מכות`, `קללה`, `כפר`; modern diagnoses and medical terms (`זיהום`, `סוכרת`, `אסתמה`, `סרטן`, `אבחנה`, `תסמין` …). `טמא` only for *ꜥmꜥm*.
+**Always vocalized:** `בַּטַּל` / `טַל` ("null"), `חֵלֶב` (*ꜥd*; "milk"), `שֵׁכָר` ("wages"), `שֵׂיבָה` ("return"), `לִכְחֹל` ("to the blue"), `סֶתֶת`, `עָאַע`, every transcribed name.
+**Licensed:** `איפה` for the bare fractions; `פי־הטבעת`; `נתר` *ntr*; `חתם` in `אבן־חֶתֶם`; `טבעת` never elsewhere.
+
+### 19.6 Proposals merged (filled by the coordinator after each translator)
