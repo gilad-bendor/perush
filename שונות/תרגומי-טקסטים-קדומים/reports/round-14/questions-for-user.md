@@ -14,3 +14,4 @@ Until then they are skipped, and the round goes on without them. If you approve 
 ## Matters of taste (nothing is blocked; each stays as it is unless you prefer otherwise)
 1. **Papyrus Ebers, the drugs:** a name that the Egyptian builds from plain words is translated even where a plant has been proposed (`פרי־שיער` "hair-fruit", for which the edition proposes juniper berries; `ההגנה־הגדולה`). The alternative: the proposed plant in the line, the Egyptian picture in the glossary.
 2. **Papyrus Ebers, the illnesses:** the four commonest evils, which nobody can identify, are transcribed (`וֶחֶדוּ`, `וֶחָאוּ`, `סֶתֶת`, `עָאַע`).
+3. **The akītu ritual, the litany to Bēl:** `אדוני, אדוני, נוּחַ!` ("my lord, be at rest") may sound like the army's "at ease". Nothing better was found; a footnote explains it.
