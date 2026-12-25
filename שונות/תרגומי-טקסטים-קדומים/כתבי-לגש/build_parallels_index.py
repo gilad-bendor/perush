@@ -1,13 +1,13 @@
-"""Regenerate the table of parallels-index.md from the per-file parallels indexes of the temple-building corpus.
+"""Regenerate the table of parallels-index.md from the per-text parallels indexes of the writings of Lagaš.
 
 Usage (from any directory):  python3 -I build_parallels_index.py
 
-Reads every table under a heading `### Parallels index (<KEY>)` (KEY = A1 … A4, B1 … B3) in
-1-גליליות-גודאה/project.md (columns: Line | Sumerian | Hebrew rendering | Bible | Tag | Comment), files each row under
+Reads every table under a heading `### Parallels index (<KEY>)` (KEY = A1 … A4, B1 … B3: the Cylinders; GS, EN, U1, U3,
+U5, NSA, HSA) in the four project.md files (columns: Line | Sumerian | Hebrew rendering | Bible | Tag | Comment), files each row under
 its highest-priority Bible reference (outside backticks): Exodus first (the Tabernacle), then Kings, Chronicles,
 Ezekiel, Genesis, the rest of the Torah, Haggai and Zechariah, Ezra–Nehemiah, Daniel, Psalms, the other Prophets, the
 rest of the Bible, rows without a verse; and rewrites everything after the line `## The table` in parallels-index.md
-(the key findings above it are kept). Rows are labelled "Gud <line>" (RIME label, e.g. A.ix.10).
+(the key findings above it are kept). Rows are labelled "Gud <line>" (the Cylinders: RIME label, e.g. A.ix.10) or "<KEY> <line>".
 Adapted (2026-10-20) from ../קינות-על-ערים/build_parallels_index.py.
 """
 import os
@@ -15,7 +15,8 @@ import re
 import sys
 
 A = os.path.dirname(os.path.abspath(__file__))
-SOURCES = [("Gud", os.path.join(A, "1-גליליות-גודאה", "project.md"))]
+SOURCES = [("Gud", os.path.join(A, "1-גליליות-גודאה", "project.md"))] + [
+    (None, os.path.join(A, d, "project.md")) for d in ("2-פסלי-גודאה", "3-לגש-הקדומה", "4-המנוני-הצדק")]   # None: the key
 OUT = os.path.join(A, "parallels-index.md")
 G = {'א': 1, 'ב': 2, 'ג': 3, 'ד': 4, 'ה': 5, 'ו': 6, 'ז': 7, 'ח': 8, 'ט': 9, 'י': 10, 'כ': 20, 'ל': 30, 'מ': 40, 'נ': 50,
      'ס': 60, 'ע': 70, 'פ': 80, 'צ': 90, 'ק': 100, 'ר': 200, 'ש': 300, 'ת': 400}
@@ -30,7 +31,7 @@ SECTIONS = [("Exodus (the Tabernacle)", ['שמות']), ("Kings (Solomon's temple
             ("Ezra and Nehemiah", ['עזרא', 'נחמיה']), ("Daniel", ['דניאל']), ("Psalms", ['תהלים']),
             ("The other Prophets", ['ישעיהו', 'ירמיהו', 'הושע', 'יואל', 'עמוס', 'עובדיה', 'יונה', 'מיכה', 'נחום', 'חבקוק',
                                     'צפניה', 'מלאכי'])]
-ORDER = ['A1', 'A2', 'A3', 'A4', 'B1', 'B2', 'B3']
+ORDER = ['A1', 'A2', 'A3', 'A4', 'B1', 'B2', 'B3', 'GS', 'EN', 'U1', 'U3', 'U5', 'NSA', 'HSA']
 ROM = {r: i for i, r in enumerate('i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi xvii xviii xix xx xxi xxii xxiii xxiv xxv xxvi xxvii xxviii xxix xxx'.split(), 1)}
 refre = re.compile(r'(%s)[\s\-]+([א-ת]{1,3}):([א-ת]{1,3})' % '|'.join(
     b.replace(' ', '[ \\-]') for b in sorted(BOOKS, key=len, reverse=True)))
@@ -38,7 +39,7 @@ refre = re.compile(r'(%s)[\s\-]+([א-ת]{1,3}):([א-ת]{1,3})' % '|'.join(
 
 def nat(line):
     m = re.match(r'([AB])\.([ivx]+)\.(\d+)', line)
-    return (m.group(1), ROM.get(m.group(2), 0), int(m.group(3)), line) if m else ('~', 0, 0, line)
+    return (m.group(1), ROM.get(m.group(2), 0), int(m.group(3)), line) if m else (re.match(r'[A-Z]?', line).group(), 0, int((re.findall(r'\d+', line) or [0])[0]), line)
 
 
 def gem(s):
@@ -90,7 +91,7 @@ def main():
             if sec is None:
                 sec, ref = len(SECTIONS) + 1, ('—', 0, 0, '', '')
             ln = line
-            label = f'{proj} {ln}'
+            label = f'{proj or key} {ln}'
             sk = (sec, BOOKS.index(ref[0]) if ref[0] in BOOKS else 99, ref[1], ref[2])
             groups.setdefault(sk, []).append((ref, key, label, line, sux, heb, bible, tag, com))
     titles = [t for t, _ in SECTIONS] + ['The rest of the Bible', 'No specific verse']
