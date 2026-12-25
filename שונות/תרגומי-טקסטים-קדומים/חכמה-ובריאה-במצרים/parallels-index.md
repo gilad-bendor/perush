@@ -75,6 +75,21 @@ All of them shared motifs, but for the words marked as loans; no line proves tha
 - **Isa 40:12 ↔ AT2 A18–A19:** the sea measured by the handful, then the mountains weighed in a balance, in the same order: there only God can, here a figure for numberless jubilees.
 - **Ps 23 ↔ CB1 11,12:** the shepherd, the pasture and the water, with a single speaker who says "my lord".
 
+## Key findings (Round 13 run 5, 2026-12-25: Horus and Seth, the tales, Wenamun, Kadesh, the letter of Hori)
+Loanwords and names are marked with the number in Burchardt 1909; the rest are shared motifs, and no line proves that one text knew another.
+- **The judge who judges himself.** Seth condemns the stranger who takes a son's herd, and hears that his own mouth has said it (HS1 6,14, 7,11 ↔ 1 Kgs 20:40; 2 Sam 12:7; 2 Sam 1:16); Falsehood swears the sentence that is carried out on him (TF 10,3–10,7 ↔ 2 Sam 12:5–7). In the Bible a prophet or a sent woman tells the case; here a mother and a son who are parties to it.
+- **Two brothers and a father's inheritance:** "cried a great cry" (HS1 1,5 ↔ Gen 27:34). **Absent** in the lawsuit: any law that is cited, and any punishment of the loser; he becomes the voice in the sky (HS2 16,4 ↔ 2 Sam 22:14).
+- **Wenamun ↔ Solomon and Hiram, Jonah, the Psalms.** Cedars of Lebanon asked for from a Canaanite ruler, with goods in return (WN2 2,6, 2,16, 2,43 ↔ 1 Kgs 5:20–28); the partnership of ships in the very word, `חֶבֶר` (WN1 1,59, WN2 2,2 ↔ 2 Chr 20:36; Burchardt 714 cites the line); the day-books read before a ruler (WN2 2,8 ↔ Esth 6:1); the ship's captain, the storm, the throwing into the sea (↔ Jonah 1), each with its difference;
+  "his is the sea" (WN2 2,24 ↔ Ps 95:5). The youth seized by the god (WN1 1,38–1,40) stands beside 1 Sam 10:6, 19:24 as a [divergence]: the Egyptian names neither a spirit nor a prophet.
+- **`מוֹעֵד` for the assembly of Byblos (WN2 2,71)** is the literature's equation; Burchardt 1909 does not list the word, and the tag is [equivalent].
+- **The king's prayer at Kadesh ↔ the Psalms.** "Is a father a stranger to his son?" (KD1 S2,3 ↔ Ps 22:2 [divergence]); we did not betray, why then (S2,4 ↔ Ps 44:18); the account of the bulls, which Ps 50:9 refuses (S2,6 [divergence]); the god who outweighs chariots and an army (S3,3–S3,4 ↔ Ps 20:8, Judg 7:2); "I am with you, my hand is with you" (S3,6 ↔ Isa 41:10, 13).
+- **Exodus 14–15 ↔ Kadesh:** the enemy names a god in the battle (KD1 S4,9 ↔ 14:25); they go down into the water like crocodiles, not like a stone (S4,1 ↔ 15:5 [divergence]); "to tell my name to the ends of the lands", there God's word to a pharaoh (KD2 S7,2 ↔ 9:16). **Absent:** any act of the sea or the river.
+- **The Bulletin ↔ Gen 42:9, Josh 9:** men who come "to see the place where his majesty is", the same words for the liars and for the true spies (KB 10, 16).
+- **Canaan in the letter of Hori:** a tour of towns and rivers in Egyptian letters: Byblos (HO2 20.7), Sidon and Zarephath in one line as in one verse (20.8 ↔ 1 Kgs 17:9), Tyre in the sea with its fish (21.1–21.2 ↔ Ezek 26:5, 27:32; Neh 13:16), Shechem, Hazor, Megiddo, the Jordan, Joppa, Gaza; Ṭebaḥ and Taḥash, two lands here, are two brothers in Gen 22:24. **Absent:** Jerusalem and Israel.
+- **`סופר מָהִיר` (HO2 18.4 ↔ Ps 45:2, Ezra 7:6)** is only [equivalent]: Burchardt does not adduce the Hebrew adjective. His equations stand for some twenty Canaanite words in the letter, among them `נערים`, `קמח`, `תנור`, `מרכבה`, `אשפה`, `חלקה`, `סוֹפֵר יוֹדֵעַ`.
+- **"Your ba lies on your hand"** (HO2 24.2) ↔ "I put my life in my palm" (1 Sam 28:21; Judg 12:3).
+- **`הֲדֹם רַגְלַיִם`** (TF 6,3) ↔ Ps 110:1, the same word (Burchardt 669).
+
 ## The table
 
 ### Genesis
