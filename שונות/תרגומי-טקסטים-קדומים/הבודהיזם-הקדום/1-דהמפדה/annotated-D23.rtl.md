@@ -122,7 +122,7 @@
 
 ### 330b
 `Eko care na ca pāpāni kayirā, | Appossukko mātaṅgaraññeva nāgo.`
-> ילך לבדו ולא יעשה רעות, ממעט בטרדות, כמו פיל המָאטַנְגָה ביער.
+> ילך לבדו ולא יעשה רָעוֹת, ממעט בטרדות, כמו פיל המָאטַנְגָה ביער.
 - **פירוק:** `eko` – *eka* nom. sg. ("לבדו"); `care` – *carati* opt. 3 sg. ("ילך"); `na` – *na* ("לא"); `ca` – *ca* ("ו־"); `pāpāni` – *pāpa* acc. pl. ("רעות"); `kayirā` – *karoti* opt. 3 sg. ("יעשה"); `appossukko` – *appossukka*, *appa* + *ussuka*, bahuvrīhi nom. sg. ("ממעט בטרדות"). השאר כמו ב־329b.
 
 ## 331–333: נחת היא
@@ -155,5 +155,5 @@
 
 ### 333b
 `Sukho paññāya paṭilābho, | pāpānaṁ akaraṇaṁ sukhaṁ.`
-> נחת היא זכייה בבינה, נחת היא לא לעשות רעות.
+> נחת היא זכייה בבינה, נחת היא לא לעשות רָעוֹת.
 - **פירוק:** `sukho` – *sukha* nom. sg. ("נחת היא"); `paññāya` – *paññā* gen. sg. ("בבינה"); `paṭilābho` – *paṭilābha* nom. sg. ("זכייה"); `pāpānaṁ` – *pāpa* gen. pl. ("רעות"); `akaraṇaṁ` – *akaraṇa* nom. sg. ("לא לעשות").

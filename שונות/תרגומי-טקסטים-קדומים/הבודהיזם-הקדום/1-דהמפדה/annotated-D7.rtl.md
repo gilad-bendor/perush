@@ -31,8 +31,8 @@
 
 ### 92a
 `Yesaṁ sannicayo natthi, | ye pariññātabhojanā;`
-> מי שאין להם אגירה, שהבינו עד תום את מזונם,
-- **פירוק:** `yesaṁ` – *ya* gen. pl. ("מי ש־"); `sannicayo` – *sannicaya* "piling up", nom. sg. ("אגירה"); `natthi` – *natthi* pres. 3 sg. ("אין"); `pariññātabhojanā` – *pariññātabhojana*, *pariññāta* "fully understood" + *bhojana*, bahuvrīhi nom. pl. ("שהבינו עד תום את מזונם").
+> מי שאין להם מאגר, שהבינו עד תום את מזונם,
+- **פירוק:** `yesaṁ` – *ya* gen. pl. ("מי ש־"); `sannicayo` – *sannicaya* "piling up", nom. sg. ("מאגר"); `natthi` – *natthi* pres. 3 sg. ("אין"); `pariññātabhojanā` – *pariññātabhojana*, *pariññāta* "fully understood" + *bhojana*, bahuvrīhi nom. pl. ("שהבינו עד תום את מזונם").
 
 ### 92b
 `Suññato animitto ca, | vimokkho yesaṁ gocaro;`
@@ -62,7 +62,7 @@
 - **פירוק:** כמו ב־92c, אלא `padaṁ` – *pada* "footprint", nom. sg. ("עקבותיו"); `tassa` – *ta* gen. sg.; `durannayaṁ` – *durannaya* nom. sg. nt. ("קשה לעקוב אחרי").
 - **הערות:** 92 ו־93 נבדלים ברבים וביחיד, ובמילה אחת: *gati* "מהלך", *pada* "עקבות".
 
-## 94–96: האיש הזה
+## 94–96: איש כזה
 
 ### 94a
 `Yassindriyāni samathaṅgatāni, | Assā yathā sārathinā sudantā;`
@@ -78,33 +78,33 @@
 
 ### 95a
 `Pathavisamo no virujjhati, | Indakhilupamo tādi subbato;`
-> כמו הארץ אינו מתנגד, כמו עמוד השער, האיש הזה, שנדריו טובים;
-- **פירוק:** `pathavisamo` – *pathavisama*, *pathavī* + *sama* "equal", nom. sg. ("כמו הארץ"); `no virujjhati` – *virujjhati*, *vi-* "against" + √*rudh* "to block", pres. 3 sg. ("אינו מתנגד"); `indakhilupamo` – *indakhilupama*, *inda* + *khīla* "post" + *upama* "like", nom. sg. ("כמו עמוד השער"); `tādi` – *tādī* nom. sg. ("האיש הזה"); `subbato` – *subbata*, *su-* + *vata* "vow, observance", bahuvrīhi nom. sg. ("שנדריו טובים").
+> הוא כארץ – אינו מתנגד; כעמוד השער – איש כזה, שנדריו טובים;
+- **פירוק:** `pathavisamo` – *pathavisama*, *pathavī* + *sama* "equal", nom. sg. ("כארץ"); `no virujjhati` – *virujjhati*, *vi-* "against" + √*rudh* "to block", pres. 3 sg. ("אינו מתנגד"); `indakhilupamo` – *indakhilupama*, *inda* + *khīla* "post" + *upama* "like", nom. sg. ("כעמוד השער"); `tādi` – *tādī* nom. sg. ("איש כזה"); `subbato` – *subbata*, *su-* + *vata* "vow, observance", bahuvrīhi nom. sg. ("שנדריו טובים").
 - **הערות:** *indakhīla*, מילולית "יתד אינדרה", הוא העמוד הנטוע בשער העיר.
 
 ### 95b
 `Rahadova apetakaddamo, | Saṁsārā na bhavanti tādino.`
-> כמו אגם שהבוץ סר ממנו. אין סבבים לאיש כזה.
-- **פירוק:** `rahado` – *rahada* nom. sg. ("אגם"); `iva` – *iva* ("כמו"); `apetakaddamo` – *apetakaddama*, *apeta* "gone away" + *kaddama* "mud", bahuvrīhi nom. sg. ("שהבוץ סר ממנו"); `saṁsārā` – *saṁsāra* nom. pl. ("סבבים"); `na bhavanti` – *bhavati* pres. 3 pl. ("אין"); `tādino` – *tādī* gen. sg. ("לאיש כזה").
+> כאגם שהבוץ סר ממנו. אין סבבים לאיש כזה.
+- **פירוק:** `rahado` – *rahada* nom. sg. ("אגם"); `iva` – *iva* ("כ־"); `apetakaddamo` – *apetakaddama*, *apeta* "gone away" + *kaddama* "mud", bahuvrīhi nom. sg. ("שהבוץ סר ממנו"); `saṁsārā` – *saṁsāra* nom. pl. ("סבבים"); `na bhavanti` – *bhavati* pres. 3 pl. ("אין"); `tādino` – *tādī* gen. sg. ("לאיש כזה").
 - **הערות:** שלושה דימויים: ארץ, עמוד, אגם. *saṁsāra* עומד כאן ברבים: סבב אחר סבב.
 
 ### 96a
 `Santaṁ tassa manaṁ hoti, | santā vācā ca kamma ca;`
-> מחשבתו שקטה, שקטים דיבורו ומעשהו,
+> מחשבתו שקטה, שקטים דיבורו ומעשהו –
 - **פירוק:** `santaṁ` – *santa*, pp. of *sammati* "to grow still", nom. sg. nt. ("שקטה"); `tassa` – *ta* gen. sg.; `manaṁ` – *manas* nom. sg. ("מחשבתו"); `hoti` – *hoti* pres. 3 sg.; `santā` – *santa* nom. sg. fem. ("שקטים"); `vācā` – *vācā* nom. sg. ("דיבורו"); `ca` – *ca* ("ו־"); `kamma` – *kamma* nom. sg. ("ומעשהו").
 
 ### 96b
 `Sammadaññāvimuttassa, | upasantassa tādino.`
-> של המשוחרר בידיעה נכונה, השקט, של איש כזה.
-- **פירוק:** `sammadaññāvimuttassa` – *sammadaññāvimutta*, *sammā* + *aññā* "knowledge" + *vimutta*, gen. sg. ("המשוחרר בידיעה נכונה"); `upasantassa` – *upasanta*, pp. of *upasammati*, gen. sg. ("השקט"); `tādino` – *tādī* gen. sg. ("של איש כזה").
+> הוא המשוחרר בידיעה נכונה, השקט, איש כזה.
+- **פירוק:** `sammadaññāvimuttassa` – *sammadaññāvimutta*, *sammā* + *aññā* "knowledge" + *vimutta*, gen. sg. ("המשוחרר בידיעה נכונה"); `upasantassa` – *upasanta*, pp. of *upasammati*, gen. sg. ("השקט"); `tādino` – *tādī* gen. sg. ("איש כזה").
 
-## 97: העליון שבאנשים
+## 97: הנעלה שבאנשים
 
 ### 97a
 `Assaddho akataññū ca, | sandhicchedo ca yo naro;`
-> חסר־אמונה, כפוי־טובה, פורץ קירות – אדם
-- **פירוק:** `assaddho` – *assaddha*, *a-* + *saddhā* "trust", nom. sg. ("חסר־אמונה"); `akataññū` – *akataññū*, *a-* + *kata* "what was done" + *-ññū* "knowing", nom. sg. ("כפוי־טובה"); `ca` – *ca* "and"; `sandhicchedo` – *sandhiccheda*, *sandhi* "joint; breach in a wall" + *cheda* "cutting", nom. sg. ("פורץ קירות"); `yo` – *ya* nom. sg.; `naro` – *nara* nom. sg. ("אדם").
-- **הערות:** כל מילה בבית היא גנאי, וכל מילה ניתנת לקריאה שנייה. *assaddha*: "שאינו מאמין", או "שאינו נזקק לאמונה של אחרים". *akataññū*: "שאינו יודע מה עשו למענו", או "היודע את הלא־עשוי". *sandhiccheda*: פורץ בתים, או "החותך את החיבור" אל הסבב. הקריאות השניות הן של הפירוש הקדום ושל המילונים.
+> חסר־אמונה, כפוי־טובה, פורץ בתים – אדם
+- **פירוק:** `assaddho` – *assaddha*, *a-* + *saddhā* "trust", nom. sg. ("חסר־אמונה"); `akataññū` – *akataññū*, *a-* + *kata* "what was done" + *-ññū* "knowing", nom. sg. ("כפוי־טובה"); `ca` – *ca* "and"; `sandhicchedo` – *sandhiccheda*, *sandhi* "joint; breach in a wall" + *cheda* "cutting", nom. sg. ("פורץ בתים"); `yo` – *ya* nom. sg.; `naro` – *nara* nom. sg. ("אדם").
+- **הערות:** כל מילה בבית היא גנאי, וכל מילה ניתנת לקריאה שנייה. *assaddha*: "שאינו מאמין", או "שאינו מאמין על פי אחרים". *akataññū*: "שאינו יודע מה עשו למענו", או "היודע את הלא־עשוי", הנירוונה. *sandhiccheda*: פורץ בתים, או "החותך את החיבור" אל הסבב. הקריאות השניות הן של הפירוש הקדום ושל המילונים.
 - **הערת שוליים:** בפאלי נשמעת בכל מילה גם קריאה שנייה: "שאינו מאמין על פי אחרים, שיודע את הלא־עשוי, שחתך את החיבור (אל הסבב), שהרס את האפשרות (להיוולד שוב), שהקיא את התקוות".
 
 ### 97b

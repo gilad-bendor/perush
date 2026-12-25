@@ -30,8 +30,8 @@
 
 ### 35a
 `Dunniggahassa lahuno, | yatthakāmanipātino;`
-> קשה ללכידה, קליל, צונח באשר יחשוק –
-- **פירוק:** `dunniggahassa` – *dunniggaha*, *dur-* + *niggaha* "holding down", gen. sg. ("קשה ללכידה"); `lahuno` – *lahu* gen. sg. ("קליל"); `yatthakāmanipātino` – *yatthakāmanipātī*, *yattha* "where" + *kāma* "wish" + *nipātī* "falling, alighting", gen. sg. ("צונח באשר יחשוק").
+> קשה ללכידה, קליל, צונח במקום שיחשוק –
+- **פירוק:** `dunniggahassa` – *dunniggaha*, *dur-* + *niggaha* "holding down", gen. sg. ("קשה ללכידה"); `lahuno` – *lahu* gen. sg. ("קליל"); `yatthakāmanipātino` – *yatthakāmanipātī*, *yattha* "where" + *kāma* "wish" + *nipātī* "falling, alighting", gen. sg. ("צונח במקום שיחשוק").
 - **הערות:** התארים מוסבים על "הלב" של 35b. *nipātī* הוא "נופל, נוחת".
 
 ### 35b
@@ -41,8 +41,8 @@
 
 ### 36a
 `Sududdasaṁ sunipuṇaṁ, | yatthakāmanipātinaṁ;`
-> קשה מאוד לראייה, דק מאוד, צונח באשר יחשוק –
-- **פירוק:** `sududdasaṁ` – *sududdasa*, *su-* "very" + *dur-* + √*dis* "to see", acc. sg. ("קשה מאוד לראייה"); `sunipuṇaṁ` – *sunipuṇa*, *su-* + *nipuṇa* "fine, subtle", acc. sg. ("דק מאוד"); `yatthakāmanipātinaṁ` – *yatthakāmanipātī* acc. sg. ("צונח באשר יחשוק").
+> קשה מאוד לראייה, דק מאוד, צונח במקום שיחשוק –
+- **פירוק:** `sududdasaṁ` – *sududdasa*, *su-* "very" + *dur-* + √*dis* "to see", acc. sg. ("קשה מאוד לראייה"); `sunipuṇaṁ` – *sunipuṇa*, *su-* + *nipuṇa* "fine, subtle", acc. sg. ("דק מאוד"); `yatthakāmanipātinaṁ` – *yatthakāmanipātī* acc. sg. ("צונח במקום שיחשוק").
 
 ### 36b
 `Cittaṁ rakkhetha medhāvī, | cittaṁ guttaṁ sukhāvahaṁ.`
@@ -54,8 +54,8 @@
 
 ### 37a
 `Dūraṅgamaṁ ekacaraṁ, | asarīraṁ guhāsayaṁ;`
-> מרחיק לכת, מהלך לבדו, חסר־גוף, שוכן במערה –
-- **פירוק:** `dūraṅgamaṁ` – *dūraṅgama*, *dūraṁ* "far" + *-gama* "going", acc. sg. ("מרחיק לכת"); `ekacaraṁ` – *ekacara*, *eka* "one" + *-cara* "walking", acc. sg. ("מהלך לבדו"); `asarīraṁ` – *asarīra*, *a-* + *sarīra* "body", acc. sg. ("חסר־גוף"); `guhāsayaṁ` – *guhāsaya*, *guhā* "cave, hiding place" + *āsaya* "dwelling", acc. sg. ("שוכן במערה").
+> הולך למרחקים, מהלך לבדו, חסר־גוף, שוכן במערה –
+- **פירוק:** `dūraṅgamaṁ` – *dūraṅgama*, *dūraṁ* "far" + *-gama* "going", acc. sg. ("הולך למרחקים"); `ekacaraṁ` – *ekacara*, *eka* "one" + *-cara* "walking", acc. sg. ("מהלך לבדו"); `asarīraṁ` – *asarīra*, *a-* + *sarīra* "body", acc. sg. ("חסר־גוף"); `guhāsayaṁ` – *guhāsaya*, *guhā* "cave, hiding place" + *āsaya* "dwelling", acc. sg. ("שוכן במערה").
 - **הערות:** ארבעה תארים כשל חיה המהלכת לבדה, והפתרון, "הלב", בא רק ב־37b. הפירוש הקדום: המערה היא הגוף, שהלב שוכן בו.
 - **הערת שוליים:** "המערה" היא הגוף, לפי הפירוש הקדום.
 
@@ -100,7 +100,7 @@
 `Yodhetha māraṁ paññāvudhena, | Jitañca rakkhe anivesano siyā.`
 > יילחם במָארָה בנשק הבינה, וינצור את ניצחונו, ולא ישתקע.
 - **פירוק:** `yodhetha` – *yodheti* opt. 3 sg. middle ("יילחם"); `māraṁ` – *māra* acc. sg. ("במָארָה"); `paññāvudhena` – *paññāvudha*, *paññā* + *āvudha* "weapon", instr. sg. ("בנשק הבינה"); `jitaṁ` – *jita* "what is won", pp. of *jināti*, acc. sg. ("את ניצחונו"); `ca` – *ca* ("ו־"); `rakkhe` – *rakkhati* opt. 3 sg. ("וינצור"); `anivesano` – *anivesana*, *a-* + *nivesana* "settling down, home", nom. sg.; `siyā` – *atthi* opt. 3 sg. ("ולא ישתקע").
-- **הערות:** *anivesana* הוא "בלי מקום להשתקע בו": המנצח שומר על העיר שלקח, ואינו מתיישב בה.
+- **הערות:** *anivesana* הוא "בלי מקום להשתקע בו": הוא שומר על מה שניצח, ואינו משתקע גם בו.
 
 ### 41a
 `Aciraṁ vatayaṁ kāyo, | pathaviṁ adhisessati;`

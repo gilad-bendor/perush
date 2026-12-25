@@ -16,7 +16,7 @@
 
 ### 117a
 `Pāpañce puriso kayirā, | Na naṁ kayirā punappunaṁ;`
-> אם יעשה איש רע, לא יעשה אותו שוב ושוב;
+> אם רע יעשה איש, לא יעשה אותו שוב ושוב;
 - **פירוק:** `pāpaṁ` – *pāpa* acc. sg. ("רע"); `ce` – *ce* ("אם"); `puriso` – *purisa* nom. sg. ("איש"); `kayirā` – *karoti* opt. 3 sg. ("יעשה"); `na` – *na* ("לא"); `naṁ` – *ta* acc. sg. ("אותו"); `punappunaṁ` – *punappunaṁ* ("שוב ושוב").
 
 ### 117b
@@ -26,7 +26,7 @@
 
 ### 118a
 `Puññañce puriso kayirā, | kayirā naṁ punappunaṁ;`
-> אם יעשה איש זכות, יעשה אותה שוב ושוב;
+> אם זכות יעשה איש, יעשה אותה שוב ושוב;
 - **פירוק:** כמו ב־117a, אלא `puññaṁ` – *puñña* acc. sg. ("זכות"), ובלי *na*.
 
 ### 118b
@@ -45,7 +45,7 @@
 
 ### 119b
 `Yadā ca paccati pāpaṁ, | Atha pāpo pāpāni passati.`
-> וכשהרע מבשיל – אז (האיש) הרע רואה רעות.
+> וכשהרע מבשיל – אז (האיש) הרע רואה רָעוֹת.
 - **פירוק:** `yadā` – *yadā* ("כש־"); `ca` – *ca* ("ו־"); `paccati` – *paccati* pres. 3 sg. ("מבשיל"); `pāpaṁ` – *pāpa* nom. sg. nt. ("הרע"); `atha` – *atha* ("אז"); `pāpo` – *pāpa* nom. sg. masc. ("הרע"); `pāpāni` – *pāpa* acc. pl. ("רעות"); `passati` – *passati* pres. 3 sg. ("רואה").
 
 ### 120a
@@ -94,23 +94,23 @@
 
 ### 123a
 `Vāṇijova bhayaṁ maggaṁ, | appasattho mahaddhano;`
-> כמו מדרך של פחד סוחר ששיירתו קטנה והונו רב,
-- **פירוק:** `vāṇijo` – *vāṇija* nom. sg. ("סוחר"); `iva` – *iva* ("כמו"); `bhayaṁ` – *bhaya* acc. sg. ("של פחד"); `maggaṁ` – *magga* acc. sg. ("מדרך"); `appasattho` – *appasattha*, *appa* "small" + *sattha* "caravan", bahuvrīhi nom. sg. ("ששיירתו קטנה"); `mahaddhano` – *mahaddhana*, *mahā* "great" + *dhana*, bahuvrīhi nom. sg. ("והונו רב").
+> כמו סוחר, ששיירתו קטנה והונו רב, מן הדרך המפחידה,
+- **פירוק:** `vāṇijo` – *vāṇija* nom. sg. ("סוחר"); `iva` – *iva* ("כמו"); `bhayaṁ` – *bhaya* adj. "fearful, dangerous", acc. sg. ("המפחידה"); `maggaṁ` – *magga* acc. sg. ("מן הדרך"); `appasattho` – *appasattha*, *appa* "small" + *sattha* "caravan", bahuvrīhi nom. sg. ("ששיירתו קטנה"); `mahaddhano` – *mahaddhana*, *mahā* "great" + *dhana*, bahuvrīhi nom. sg. ("והונו רב").
 
 ### 123b
 `Visaṁ jīvitukāmova, | pāpāni parivajjaye.`
-> כמו מן הרעל מי שרוצה לחיות – יתרחק מן הרעות.
+> כמו מי שרוצה לחיות, מן הרעל – יתרחק מן הָרָעוֹת.
 - **פירוק:** `visaṁ` – *visa* acc. sg. ("מן הרעל"); `jīvitukāmo` – *jīvitukāma*, *jīvituṁ* "to live" + *kāma* "wishing", nom. sg. ("מי שרוצה לחיות"); `iva` – *iva* ("כמו"); `pāpāni` – *pāpa* acc. pl. ("מן הרעות"); `parivajjaye` – *parivajjayati* opt. 3 sg. ("יתרחק").
 
 ### 124a
 `Pāṇimhi ce vaṇo nāssa, | hareyya pāṇinā visaṁ;`
-> אם אין פצע בידו, יישא רעל בידו:
-- **פירוק:** `pāṇimhi` – *pāṇi* loc. sg. ("בידו"); `ce` – *ce* ("אם"); `vaṇo` – *vaṇa* nom. sg. ("פצע"); `na assa` – *atthi* opt. 3 sg. ("אין"); `hareyya` – *harati* "to carry", opt. 3 sg. ("יישא"); `pāṇinā` – *pāṇi* instr. sg. ("בידו"); `visaṁ` – *visa* acc. sg. ("רעל").
+> אם אין פצע בידו, יוכל לשאת רעל בידו:
+- **פירוק:** `pāṇimhi` – *pāṇi* loc. sg. ("בידו"); `ce` – *ce* ("אם"); `vaṇo` – *vaṇa* nom. sg. ("פצע"); `na assa` – *atthi* opt. 3 sg. ("אין"); `hareyya` – *harati* "to carry", opt. 3 sg. ("יוכל לשאת"); `pāṇinā` – *pāṇi* instr. sg. ("בידו"); `visaṁ` – *visa* acc. sg. ("רעל").
 
 ### 124b
 `Nābbaṇaṁ visamanveti, | natthi pāpaṁ akubbato.`
-> הרעל אינו נכנס במקום שאין פצע; אין רע למי שאינו עושה.
-- **פירוק:** `na anveti` – *anveti* pres. 3 sg. ("אינו נכנס"); `abbaṇaṁ` – *abbaṇa*, *a-* + *vaṇa*, acc. sg. ("במקום שאין פצע"); `visaṁ` – *visa* nom. sg. ("הרעל"); `natthi` – *natthi* pres. 3 sg. ("אין"); `pāpaṁ` – *pāpa* nom. sg. ("רע"); `akubbato` – *akubbanta* gen. sg. ("למי שאינו עושה").
+> הרעל אינו נכנס במי שאין בו פצע; אין רע למי שאינו עושה.
+- **פירוק:** `na anveti` – *anveti* pres. 3 sg. ("אינו נכנס"); `abbaṇaṁ` – *abbaṇa*, *a-* + *vaṇa*, acc. sg. ("במי שאין בו פצע"); `visaṁ` – *visa* nom. sg. ("הרעל"); `natthi` – *natthi* pres. 3 sg. ("אין"); `pāpaṁ` – *pāpa* nom. sg. ("רע"); `akubbato` – *akubbanta* gen. sg. ("למי שאינו עושה").
 - **הערות:** *anveti* הוא הפועל של הגלגל ושל הצל (1–2): הרע הולך אחרי עושהו, ואינו נכנס במי שלא עשה.
 
 ### 125a

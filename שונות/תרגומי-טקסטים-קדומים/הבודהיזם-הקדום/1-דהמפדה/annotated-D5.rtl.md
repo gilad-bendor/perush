@@ -92,8 +92,8 @@
 
 ### 67b
 `Yassa assumukho rodaṁ, | vipākaṁ paṭisevati.`
-> ואת הבשלתו הוא מקבל בוכה, ופניו דמעה.
-- **פירוק:** `yassa` – *ya* gen. sg.; `assumukho` – *assumukha*, *assu* "tear" + *mukha* "face", bahuvrīhi nom. sg. ("ופניו דמעה"); `rodaṁ` – *rodati* pres. part. nom. sg. ("בוכה"); `vipākaṁ` – *vipāka*, *vi-* + √*pac* "to ripen, cook", acc. sg. ("הבשלתו"); `paṭisevati` – *paṭisevati* "to partake of", pres. 3 sg. ("מקבל").
+> ואת הבשלתו הוא מקבל בפנים דומעות, בוכה.
+- **פירוק:** `yassa` – *ya* gen. sg.; `assumukho` – *assumukha*, *assu* "tear" + *mukha* "face", bahuvrīhi nom. sg. ("בפנים דומעות"); `rodaṁ` – *rodati* pres. part. nom. sg. ("בוכה"); `vipākaṁ` – *vipāka*, *vi-* + √*pac* "to ripen, cook", acc. sg. ("הבשלתו"); `paṭisevati` – *paṭisevati* "to partake of", pres. 3 sg. ("מקבל").
 - **הערות:** המעשה מבשיל כפרי (66, 69): התוצאה צומחת ממנו עצמו.
 
 ### 68a
@@ -194,8 +194,8 @@
 
 ### 75b
 `Evametaṁ abhiññāya, | bhikkhu buddhassa sāvako;`
-> משידע היטב שכן הוא, נזיר, תלמידו של הבודהה,
-- **פירוק:** `evaṁ` – *evaṁ* ("שכן"); `etaṁ` – *eta* acc. sg. ("הוא"); `abhiññāya` – *abhijānāti* absol. ("משידע היטב"); `bhikkhu` – *bhikkhu* nom. sg. ("נזיר"); `buddhassa` – *buddha* gen. sg. ("של הבודהה"); `sāvako` – *sāvaka* nom. sg. ("תלמידו").
+> משידע היטב שכך הדבר, הנזיר, תלמידו של הבודהה,
+- **פירוק:** `evaṁ` – *evaṁ* ("שכך"); `etaṁ` – *eta* acc. sg. ("הדבר"); `abhiññāya` – *abhijānāti* absol. ("משידע היטב"); `bhikkhu` – *bhikkhu* nom. sg. ("הנזיר"); `buddhassa` – *buddha* gen. sg. ("של הבודהה"); `sāvako` – *sāvaka* nom. sg. ("תלמידו").
 
 ### 75c
 `Sakkāraṁ nābhinandeyya, | vivekamanubrūhaye.`

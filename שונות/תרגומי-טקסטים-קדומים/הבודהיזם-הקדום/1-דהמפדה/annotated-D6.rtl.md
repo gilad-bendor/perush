@@ -6,7 +6,7 @@
 
 ### 76a
 `Nidhīnaṁva pavattāraṁ, | yaṁ passe vajjadassinaṁ;`
-> אם יראה רואה־דופי, כמי שמראה מקומם של אוצרות,
+> אם יִרְאֶה רואה־דופי, כמי שמראה מקומם של אוצרות,
 - **פירוק:** `nidhīnaṁ` – *nidhi*, *ni-* + √*dhā* "to lay down", gen. pl. ("אוצרות"); `iva` – *iva* ("כ־"); `pavattāraṁ` – *pavattar* "one who tells", acc. sg. ("מי שמראה מקומם"); `yaṁ` – *ya* acc. sg.; `passe` – *passati* opt. 3 sg. ("אם יראה"); `vajjadassinaṁ` – *vajjadassī*, *vajja* "fault" + *dassī* "seeing", acc. sg. ("רואה־דופי").
 - **הקבלה:** [equivalent] `נֶזֶם זָהָב וַחֲלִי-כָתֶם מוֹכִיחַ חָכָם עַל-אֹזֶן שֹׁמָעַת` (משלי כה:יב) – מוטיב משותף: התוכחה כזהב. במשלי היא עדיה; כאן היא הדרך אל אוצר טמון.
 

@@ -61,8 +61,8 @@
 
 ### 48b
 `Atittaññeva kāmesu, | antako kurute vasaṁ.`
-> בעודו לא שָׂבֵעַ בחשקיו – כופה עליו הַמְּסַיֵּם את מרותו.
-- **פירוק:** `atittaṁ` – *atitta*, *a-* + *titta* "sated", acc. sg. ("לא שָׂבֵעַ"); `eva` – *eva* ("בעודו"); `kāmesu` – *kāma* loc. pl. ("בחשקיו"); `antako` – *antaka*, *anta* "end" + *-ka*, nom. sg. ("הַמְּסַיֵּם"); `kurute` – *karoti* pres. 3 sg. middle ("כופה"); `vasaṁ` – *vasa* "will, power", acc. sg. ("את מרותו").
+> בעודו אינו שָׂבֵעַ מחשקיו – כופה עליו הַמְּסַיֵּם את מרותו.
+- **פירוק:** `atittaṁ` – *atitta*, *a-* + *titta* "sated", acc. sg. ("אינו שָׂבֵעַ"); `eva` – *eva* ("בעודו"); `kāmesu` – *kāma* loc. pl. ("מחשקיו"); `antako` – *antaka*, *anta* "end" + *-ka*, nom. sg. ("הַמְּסַיֵּם"); `kurute` – *karoti* pres. 3 sg. middle ("כופה"); `vasaṁ` – *vasa* "will, power", acc. sg. ("את מרותו").
 - **הקבלה:** [equivalent] `שְׁאוֹל וַאֲבַדֹּה לֹא תִשְׂבַּעְנָה וְעֵינֵי הָאָדָם לֹא תִשְׂבַּעְנָה` (משלי כז:כ) – מוטיב משותף: האדם שאינו שבע, והמוות לצידו. במשלי גם המוות אינו שבע.
 - **הערות:** *antaka*, "מי שעושה סוף", הוא כינוי של המוות.
 
@@ -82,14 +82,14 @@
 
 ### 50a
 `Na paresaṁ vilomāni, | na paresaṁ katākataṁ;`
-> לא בָּעקום של אחרים, לא במה שאחרים עשו ולא עשו –
-- **פירוק:** `na` – *na* ("לא"); `paresaṁ` – *para* gen. pl. ("של אחרים"); `vilomāni` – *viloma*, *vi-* "against" + *loma* "hair", acc. pl. ("בָּעקום"); `katākataṁ` – *katākata*, *kata* "done" + *akata* "not done", acc. sg. ("במה שאחרים עשו ולא עשו").
+> לא במה שעקום אצל אחרים, לא במה שאחרים עשו ולא עשו –
+- **פירוק:** `na` – *na* ("לא"); `paresaṁ` – *para* gen. pl. ("אצל אחרים"); `vilomāni` – *viloma*, *vi-* "against" + *loma* "hair", acc. pl. ("במה שעקום"); `katākataṁ` – *katākata*, *kata* "done" + *akata* "not done", acc. sg. ("במה שאחרים עשו ולא עשו").
 - **הערות:** *viloma* הוא מילולית "נגד כיוון השיער". לפי הפירוש הקדום הכוונה לדברים קשים שאחרים אומרים.
 
 ### 50b
 `Attanova avekkheyya, | katāni akatāni ca.`
-> רק בשל עצמו יביט, במה שעשה ובמה שלא עשה.
-- **פירוק:** `attano` – *attan* gen. sg. ("בשל עצמו"); `eva` – *eva* ("רק"); `avekkheyya` – *avekkhati* opt. 3 sg. ("יביט"); `katāni` – *kata* acc. pl. ("במה שעשה"); `akatāni` – *akata* acc. pl. ("במה שלא עשה"); `ca` – *ca* ("ו־").
+> רק במה ששלו יביט, במה שעשה ובמה שלא עשה.
+- **פירוק:** `attano` – *attan* gen. sg. ("במה ששלו"); `eva` – *eva* ("רק"); `avekkheyya` – *avekkhati* opt. 3 sg. ("יביט"); `katāni` – *kata* acc. pl. ("במה שעשה"); `akatāni` – *akata* acc. pl. ("במה שלא עשה"); `ca` – *ca* ("ו־").
 
 ## 51–53: צבע וריח
 
@@ -120,8 +120,8 @@
 
 ### 53b
 `Evaṁ jātena maccena, | kattabbaṁ kusalaṁ bahuṁ.`
-> כך יש לבן־תמותה שנולד לעשות הרבה מן הראוי.
-- **פירוק:** `evaṁ` – *evaṁ* ("כך"); `jātena` – *jāta*, pp. of *jāyati*, instr. sg. ("שנולד"); `maccena` – *macca* instr. sg. ("לבן־תמותה"); `kattabbaṁ` – *karoti* gerundive ("יש … לעשות"); `kusalaṁ` – *kusala* nom. sg. ("מן הראוי"); `bahuṁ` – *bahu* nom. sg. ("הרבה").
+> כך, משנולד בן־תמותה, עליו לעשות מעשים ראויים רבים.
+- **פירוק:** `evaṁ` – *evaṁ* ("כך"); `jātena` – *jāta*, pp. of *jāyati*, instr. sg. ("משנולד"); `maccena` – *macca* instr. sg. ("בן־תמותה"); `kattabbaṁ` – *karoti* gerundive ("עליו לעשות"); `kusalaṁ` – *kusala* nom. sg. ("מעשים ראויים"); `bahuṁ` – *bahu* nom. sg. ("רבים").
 - **הערות:** *macca* "מי שעומד למות" ליד *jāta* "שנולד": שני קצות החיים במילים סמוכות.
 
 ## 54–57: ריח נגד הרוח
@@ -162,8 +162,8 @@
 
 ### 57a
 `Tesaṁ sampannasīlānaṁ, | appamādavihārinaṁ;`
-> של אלה שמידותיהם שלמות, החיים בשקידה,
-- **פירוק:** `tesaṁ` – *ta* gen. pl. ("של אלה"); `sampannasīlānaṁ` – *sampannasīla*, *sampanna* "complete" + *sīla*, bahuvrīhi gen. pl. ("שמידותיהם שלמות"); `appamādavihārinaṁ` – *appamādavihārī*, *appamāda* + *vihārī* "living", gen. pl. ("החיים בשקידה").
+> אלה שמידותיהם שלמות, החיים בשקידה,
+- **פירוק:** `tesaṁ` – *ta* gen. pl. ("אלה"); `sampannasīlānaṁ` – *sampannasīla*, *sampanna* "complete" + *sīla*, bahuvrīhi gen. pl. ("שמידותיהם שלמות"); `appamādavihārinaṁ` – *appamādavihārī*, *appamāda* + *vihārī* "living", gen. pl. ("החיים בשקידה").
 
 ### 57b
 `Sammadaññāvimuttānaṁ, | māro maggaṁ na vindati.`

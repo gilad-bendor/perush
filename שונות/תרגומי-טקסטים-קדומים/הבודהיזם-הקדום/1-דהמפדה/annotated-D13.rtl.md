@@ -70,8 +70,8 @@
 
 ### 172b
 `Somaṁ lokaṁ pabhāseti, | abbhā muttova candimā.`
-> הוא מאיר את העולם הזה, כירח המשתחרר מענן.
-- **פירוק:** `so` – *ta* nom. sg. ("הוא"); `imaṁ` – *ima* acc. sg. ("הזה"); `lokaṁ` – *loka* acc. sg. ("את העולם"); `pabhāseti` – *pabhāseti* "to light up", pres. 3 sg. ("מאיר"); `abbhā` – *abbha* abl. sg. ("מענן"); `mutto` – *mutta*, pp. of *muñcati*, nom. sg. ("המשתחרר"); `iva` – *iva* ("כ־"); `candimā` – *candima* nom. sg. ("ירח").
+> הוא מאיר את העולם הזה, כירח שהשתחרר מענן.
+- **פירוק:** `so` – *ta* nom. sg. ("הוא"); `imaṁ` – *ima* acc. sg. ("הזה"); `lokaṁ` – *loka* acc. sg. ("את העולם"); `pabhāseti` – *pabhāseti* "to light up", pres. 3 sg. ("מאיר"); `abbhā` – *abbha* abl. sg. ("מענן"); `mutto` – *mutta*, pp. of *muñcati*, nom. sg. ("שהשתחרר"); `iva` – *iva* ("כ־"); `candimā` – *candima* nom. sg. ("ירח").
 
 ### 173a
 `Yassa pāpaṁ kataṁ kammaṁ, | kusalena pidhīyati;`
@@ -82,7 +82,7 @@
 
 ### 173b
 `Somaṁ lokaṁ pabhāseti, | abbhā muttova candimā.`
-> הוא מאיר את העולם הזה, כירח המשתחרר מענן.
+> הוא מאיר את העולם הזה, כירח שהשתחרר מענן.
 - **פירוק:** כמו ב־172b.
 
 ### 174a
@@ -103,8 +103,8 @@
 
 ### 175b
 `Nīyanti dhīrā lokamhā, | jetvā māraṁ savāhiniṁ.`
-> יוצאים החכמים מן העולם, אחרי שניצחו את מָארָה ואת צבאו.
-- **פירוק:** `nīyanti` – *nīyati*, *nī* "out" + √*yā* "to go", pres. 3 pl. ("יוצאים"); `dhīrā` – *dhīra* nom. pl. ("החכמים"); `lokamhā` – *loka* abl. sg. ("מן העולם"); `jetvā` – *jināti* absol. ("אחרי שניצחו"); `māraṁ` – *māra* acc. sg. ("את מָארָה"); `savāhiniṁ` – *savāhinī*, *sa-* "with" + *vāhinī* "army", acc. sg. ("ואת צבאו").
+> יוצאים החכמים אל מחוץ לעולם, אחרי שניצחו את מָארָה ואת צבאו.
+- **פירוק:** `nīyanti` – *nīyati*, *nī* "out" + √*yā* "to go", pres. 3 pl. ("יוצאים"); `dhīrā` – *dhīra* nom. pl. ("החכמים"); `lokamhā` – *loka* abl. sg. ("אל מחוץ לעולם"); `jetvā` – *jināti* absol. ("אחרי שניצחו"); `māraṁ` – *māra* acc. sg. ("את מָארָה"); `savāhiniṁ` – *savāhinī*, *sa-* "with" + *vāhinī* "army", acc. sg. ("ואת צבאו").
 - **הערות:** שלוש יציאות זו מעל זו: העוף אל השמש, בעל הכוח אל האוויר, והחכם אל מחוץ לעולם.
 
 ## 176–178: העולם האחר
@@ -133,12 +133,12 @@
 
 ### 178a
 `Pathabyā ekarajjena, | saggassa gamanena vā;`
-> ממלכות יחיד על הארץ, או מהליכה אל עולם האור,
-- **פירוק:** `pathabyā` – *pathavī* gen. sg. ("על הארץ"); `ekarajjena` – *ekarajja*, *eka* + *rajja* "kingship", instr. sg. ("ממלכות יחיד"); `saggassa` – *sagga* gen. sg. ("אל עולם האור"); `gamanena` – *gamana* instr. sg. ("מהליכה"); `vā` – *vā* ("או").
+> משלטון של מלך יחיד על הארץ, או מהליכה אל עולם האור,
+- **פירוק:** `pathabyā` – *pathavī* gen. sg. ("על הארץ"); `ekarajjena` – *ekarajja*, *eka* + *rajja* "kingship", instr. sg. ("משלטון של מלך יחיד"); `saggassa` – *sagga* gen. sg. ("אל עולם האור"); `gamanena` – *gamana* instr. sg. ("מהליכה"); `vā` – *vā* ("או").
 
 ### 178b
 `Sabbalokādhipaccena, | sotāpattiphalaṁ varaṁ.`
-> מאדנות על כל העולם – מובחר פרי הכניסה אל הזרם.
-- **פירוק:** `sabbalokādhipaccena` – *sabbalokādhipacca*, *sabba* + *loka* + *ādhipacca* "lordship", instr. sg. ("מאדנות על כל העולם"); `sotāpattiphalaṁ` – *sotāpattiphala*, *sota* "stream" + *āpatti* "entering" + *phala*, nom. sg. ("פרי הכניסה אל הזרם"); `varaṁ` – *vara* "choice, better", nom. sg. ("מובחר").
+> מאדנות על כל העולם – מובחר מהם פרי הכניסה אל הזרם.
+- **פירוק:** `sabbalokādhipaccena` – *sabbalokādhipacca*, *sabba* + *loka* + *ādhipacca* "lordship", instr. sg. ("מאדנות על כל העולם"); `sotāpattiphalaṁ` – *sotāpattiphala*, *sota* "stream" + *āpatti* "entering" + *phala*, nom. sg. ("פרי הכניסה אל הזרם"); `varaṁ` – *vara* "choice, better", nom. sg. ("מובחר מהם").
 - **הערות:** "הכניסה אל הזרם" היא תחילתה של הדרך: טוב להתחיל בה מלמלוך על הכול.
 - **הערת שוליים:** "הכניסה אל הזרם" (*sotāpatti*): השלב הראשון של הדרך, שהארהנט עומד בסופה.

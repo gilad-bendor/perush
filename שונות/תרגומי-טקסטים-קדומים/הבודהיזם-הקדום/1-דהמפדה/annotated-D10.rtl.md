@@ -29,8 +29,8 @@
 
 ### 131a
 `Sukhakāmāni bhūtāni, | yo daṇḍena vihiṁsati;`
-> מי שפוגע במקל ביצורים שרוצים נחת,
-- **פירוק:** `sukhakāmāni` – *sukhakāma*, *sukha* + *kāma* "wishing", bahuvrīhi acc. pl. ("שרוצים נחת"); `bhūtāni` – *bhūta* "what has become, a living being", acc. pl. ("ביצורים"); `yo` – *ya* nom. sg. ("מי ש־"); `daṇḍena` – *daṇḍa* instr. sg. ("במקל"); `vihiṁsati` – *vihiṁsati* pres. 3 sg. ("פוגע").
+> מי שבמקל פוגע ביצורים הרוצים נחת,
+- **פירוק:** `sukhakāmāni` – *sukhakāma*, *sukha* + *kāma* "wishing", bahuvrīhi acc. pl. ("הרוצים נחת"); `bhūtāni` – *bhūta* "what has become, a living being", acc. pl. ("ביצורים"); `yo` – *ya* nom. sg. ("מי ש־"); `daṇḍena` – *daṇḍa* instr. sg. ("במקל"); `vihiṁsati` – *vihiṁsati* pres. 3 sg. ("פוגע").
 
 ### 131b
 `Attano sukhamesāno, | pecca so na labhate sukhaṁ.`
@@ -40,7 +40,7 @@
 
 ### 132a
 `Sukhakāmāni bhūtāni, | yo daṇḍena na hiṁsati;`
-> מי שאינו פוגע במקל ביצורים שרוצים נחת,
+> מי שבמקל אינו פוגע ביצורים הרוצים נחת,
 - **פירוק:** כמו ב־131a, אלא `na hiṁsati` – *hiṁsati* pres. 3 sg. ("אינו פוגע").
 
 ### 132b
@@ -151,9 +151,9 @@
 
 ### 142a
 `Alaṅkato cepi samaṁ careyya, | Santo danto niyato brahmacārī;`
-> גם מקושט, אם ינהג במידה שווה, שקט, מאולף, מיושב, חי את חיי הטוהר,
-- **פירוק:** `alaṅkato` – *alaṅkata* "adorned", nom. sg. ("מקושט"); `cepi` – *ce* + *api* ("גם … אם"); `samaṁ` – *samaṁ* "evenly" ("במידה שווה"); `careyya` – *carati* opt. 3 sg. ("ינהג"); `santo` – *santa* nom. sg. ("שקט"); `danto` – *danta* nom. sg. ("מאולף"); `niyato` – *niyata* "settled, controlled", nom. sg. ("מיושב"); `brahmacārī` – *brahmacārī*, *brahma* + *cārī* "walking", nom. sg. ("חי את חיי הטוהר").
-- **הערות:** *brahmacariya* היא "הליכה בברהמן", ובוודות דרכו של התלמיד; כאן – חיים בלי אישה, בטוהר. מי שמקושט עומד כאן מול כל המנהגים של 141.
+> גם מי שמקושט, אם ינהג במידה שווה, שקט, מאולף, מיושב, חי את חיי הטוהר,
+- **פירוק:** `alaṅkato` – *alaṅkata* "adorned", nom. sg. ("מי שמקושט"); `cepi` – *ce* + *api* ("גם … אם"); `samaṁ` – *samaṁ* "evenly" ("במידה שווה"); `careyya` – *carati* opt. 3 sg. ("ינהג"); `santo` – *santa* nom. sg. ("שקט"); `danto` – *danta* nom. sg. ("מאולף"); `niyato` – *niyata* "settled, controlled", nom. sg. ("מיושב"); `brahmacārī` – *brahmacārī*, *brahma* + *cārī* "walking", nom. sg. ("חי את חיי הטוהר").
+- **הערות:** *brahmacariya* היא "הליכה בברהמן", ובוודות דרכו של התלמיד; כאן – חיים בלי אישה, בטוהר. מי שמקושט עומד כאן מול כל המנהגים של 141. "במידה שווה" (*samaṁ*) חוזר ב־388, ושם הוא מסביר את השם *samaṇa*, פָּרוּשׁ.
 
 ### 142b
 `Sabbesu bhūtesu nidhāya daṇḍaṁ, | So brāhmaṇo so samaṇo sa bhikkhu.`
@@ -165,8 +165,8 @@
 
 ### 143a
 `Hirīnisedho puriso, | koci lokasmi vijjati;`
-> יש אי־מי בעולם, איש שהבושה עוצרת אותו,
-- **פירוק:** `hirīnisedho` – *hirīnisedha*, *hirī* "shame, modesty" + *nisedha* "holding back", bahuvrīhi nom. sg. ("שהבושה עוצרת אותו"); `puriso` – *purisa* nom. sg. ("איש"); `koci` – *kaci* "someone" ("אי־מי"); `lokasmi` – *loka* loc. sg. ("בעולם"); `vijjati` – *vijjati* pres. 3 sg. ("יש").
+> יש בעולם איש, שהבושה עוצרת אותו,
+- **פירוק:** `hirīnisedho` – *hirīnisedha*, *hirī* "shame, modesty" + *nisedha* "holding back", bahuvrīhi nom. sg. ("שהבושה עוצרת אותו"); `puriso` – *purisa* nom. sg. ("איש"); `koci` – *kaci* "some" (with `puriso`); `lokasmi` – *loka* loc. sg. ("בעולם"); `vijjati` – *vijjati* pres. 3 sg. ("יש").
 - **הערות:** אפשר גם כשאלה: "היש בעולם איש כזה?".
 
 ### 143b

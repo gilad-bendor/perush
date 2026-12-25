@@ -54,7 +54,7 @@
 > ומי שנוטרים זאת – איבתם אינה שוקטת.
 - **פירוק:** `ye` – *ya* nom. pl. ("ומי"); `taṁ` – *ta* acc. sg. ("זאת"); `upanayhanti` – *upanayhati*, *upa* + √*nah* "to tie onto", pres. 3 pl. ("שנוטרים"); `veraṁ` – *vera* nom. sg. ("איבתם"); `tesaṁ` – *ta* gen. pl.; `na sammati` – *sammati* pres. 3 sg. ("אינה שוקטת").
 - **הקבלה:** [equivalent] `לֹא תִקֹּם וְלֹא תִטֹּר` (ויקרא יט:יח) – מוטיב משותף: שמירת העלבון. שם היא נאסרת; כאן נאמר רק מה היא עושה לאיבה.
-- **הערות:** *upanayhati* הוא מילולית "קושר אל", כמי שצורר את העלבון ונושא אותו עמו.
+- **הערות:** *upanayhati* הוא מילולית "קושר אל", כלומר, אל עצמו.
 
 ### 4a
 `Akkocchi maṁ avadhi maṁ, | ajini maṁ ahāsi me;`
@@ -229,8 +229,8 @@
 
 ### 17b
 `“Pāpaṁ me katan”ti tappati, | Bhiyyo tappati duggatiṁ gato.`
-> "עשיתי רע" – הוא נכווה; ועוד יותר הוא נכווה, בלכתו אל מקום רע.
-- **פירוק:** `pāpaṁ` – *pāpa* nom. sg. ("רע"); `me` – *ahaṁ* instr. sg. "by me"; `kataṁ` – *kata*, pp. of *karoti* ("עשיתי"); `tappati` – *tappati* pres. 3 sg. ("נכווה"); `bhiyyo` – *bhiyyo* "more" ("ועוד יותר"); `duggatiṁ` – *duggati*, *dur-* "bad" + *gati* "going", acc. sg. ("אל מקום רע"); `gato` – *gata*, pp. of *gacchati*, nom. sg. ("בלכתו").
+> "עשיתי רע" – הוא נכווה; ועוד יותר הוא נכווה, אחרי שהלך אל מקום רע.
+- **פירוק:** `pāpaṁ` – *pāpa* nom. sg. ("רע"); `me` – *ahaṁ* instr. sg. "by me"; `kataṁ` – *kata*, pp. of *karoti* ("עשיתי"); `tappati` – *tappati* pres. 3 sg. ("נכווה"); `bhiyyo` – *bhiyyo* "more" ("ועוד יותר"); `duggatiṁ` – *duggati*, *dur-* "bad" + *gati* "going", acc. sg. ("אל מקום רע"); `gato` – *gata*, pp. of *gacchati*, nom. sg. ("אחרי שהלך").
 - **הערות:** *duggati* ו־*suggati* (18b) הם מילולית "הליכה רעה" ו"הליכה טובה": המקום שהאדם הולך אליו אחרי מותו.
 
 ### 18a
@@ -240,7 +240,7 @@
 
 ### 18b
 `“Puññaṁ me katan”ti nandati, | Bhiyyo nandati suggatiṁ gato.`
-> "עשיתי זכות" – הוא עולץ; ועוד יותר הוא עולץ, בלכתו אל מקום טוב.
+> "עשיתי זכות" – הוא עולץ; ועוד יותר הוא עולץ, אחרי שהלך אל מקום טוב.
 - **פירוק:** כמו ב־17b, אלא `puññaṁ` – *puñña* nom. sg. ("זכות"); `nandati` – *nandati* pres. 3 sg. ("עולץ"); `suggatiṁ` – *suggati*, *su-* + *gati*, acc. sg. ("אל מקום טוב").
 
 ## 19–20: הרועה המונה פרות של אחרים

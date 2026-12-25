@@ -139,7 +139,7 @@ The first column's regex is matched on the Pali without diacritics, the second o
 | F | `esa maggo visuddhiya` | `זו הדרך אל ההזדככות` | 277–279 |
 | F | `tinadosani khettani` | `העשבים הם פגם השדות` | 356–359 |
 | F | `dinnam hoti mahapphalam` | `המתנה נושאת פרי רב` | 356–359 |
-| F | `somam lokam pabhaseti abbha muttova candima` | `הוא מאיר את העולם הזה כירח המשתחרר מענן` | 172, 173, 382 |
+| F | `somam lokam pabhaseti abbha muttova candima` | `הוא מאיר את העולם הזה כירח שהשתחרר מענן` | 172, 173, 382 |
 | F | `satta gacchanti duggatim` | `הולכים היצורים אל מקום רע` | 316–318 |
 
 ## 6. Reserved words
@@ -217,6 +217,7 @@ A gated word stands only where the Pali has its counterpart (regex on the Pali w
 | T | `כבו` | "extinguish!" |
 | T | `צמא\|הצמא\|בצמא\|לצמא\|והצמא\|וצמא` | "thirsty": the noun is `צָמָא` |
 | T | `הזקן` | "the beard" |
+| T | `רעות\|הרעות\|ורעות` | "friendship": `רָעוֹת` |
 
 Also to be heard at the reading of the Hebrew alone: `מצטער` "sorry"; `מטופח` "well groomed"; `הרכבות` "trains"; `האלפים` "the Alps"; `שכבו` "that went out" / "they lay"; `אישם` ; `מוסר`; `לבם` / `לבן`; `חברה`; `מקום רע`.
 
@@ -279,8 +280,8 @@ The prohibition is always `אַל`, the god `אֵל`; "to" is a bare `אל` (sin
 - **Strings that come back:** 47b = 287b; 61b, second pāda = 330a (`אין חֲבֵרוּת לדרך עם פתי`); 80 = 145 but for the last word; 69a, second pāda = 119a (`כל עוד אין הרע מבשיל`); 68a = 314b (`שהעושה אותו אינו מתחרט אחריו`); 37b = 276b (`ממוסרות מָארָה`); 59b = 187b (`תלמידו של הבודהה השלם`).
 ### 10.2 D7–D13 (translator; merged 2026-12-25; decisions in `1-דהמפדה/notes--D7.md`)
 - **The coordinator:** *ākāsa* `אוויר` (`באוויר`), not the Vedic row's `חלל`, which is "outer space" today (92, 93, 175, 254, 255); *antalikkha* keeps `חלל האוויר`.
-- 160a = 380 `הרי האדם עצמו הוא המגן של עצמו`; 172b = 382b; 94b ~ 181 `גם הָאֵלִים מקנאים`; *paṭijaggati* `עמד על המשמר`; *uttama* of persons `נעלה`, else `עליון`; *citta* "painted" `מצויר`.
-- *pariḷāha* `יקידה`; *uyyuñjati* `נרתם ויוצא`; *pallala* `אגמון`, *rahada* `אגם`; *niketa* `מקום מגורים`; *sannicaya* `אגירה`; *pariññāta* `הבין עד תום`; *āhāra* `מחיה`; *antalikkha* `חלל האוויר`; *gati* `מהלך`; *suññata* `ריק`, *animitta* `חסר־סימן`, *vimokkha* `שחרור`; *tādī* `איש כזה`; *vata* `נדר`, *subbata* `שנדריו טובים`; *kaddama* `בוץ`, *paṅka* `רפש`.
+- 160a = 380 `הרי האדם עצמו הוא המגן של עצמו`; 172b = 382b; 94b ~ 181 `גם הָאֵלִים מקנאים`; *paṭijaggati* `היה על המשמר`; *uttama* of persons `נעלה`, else `עליון`; *citta* "painted" `מצויר`.
+- *pariḷāha* `יקידה`; *uyyuñjati* `נרתם ויוצא`; *pallala* `אגמון`, *rahada* `אגם`; *niketa* `מקום מגורים`; *sannicaya* `מאגר`; *pariññāta* `הבין עד תום`; *āhāra* `מחיה`; *antalikkha* `חלל האוויר`; *gati* `מהלך`; *suññata* `ריק`, *animitta* `חסר־סימן`, *vimokkha* `שחרור`; *tādī* `איש כזה`; *vata* `נדר`, *subbata* `שנדריו טובים`; *kaddama* `בוץ`, *paṅka* `רפש`.
 - *vītarāga* `חסר־תאווה`; *ramaṇīya* `מהנה`; *āsā* `תקווה`; *visoka* `בלי צער`; *gāthā* `שיר`; *yajati* `זבח`, *huta* `נסך`; *pūjeti* `חלק הוקרה ל־`; *bhāvitatta* `שטיפח את נפשו`; *abhivādana* `קידה`; *vuḍḍha* `גדול`; *āyu* `חיים`; *bala* `כוח`; *chanda* `חפץ`; *uccaya*, *ācināti* `הצטברות`, `צבר`; *kumbha* `כד`; *visa* `רעל`; *vaṇa* `פצע`.
 - *dussati* `הרע ל־`; *pacceti* `חזר אל`; *upapajjati*, *uppajjati* `בא אל`; *tasati* `רעד`, *bhāyati* `פחד`; *bhūta* `יצורים`, *pāṇī* `בעלי חיים`; *hiṁsati* `פגע ב־`; *labhati* `זכה ב־`; *pharusa* `קשה`; *sārambha* `זעם`; *bujjhati* `התעורר ל־`; *ābādha* `חולי`; *ñāti* `קרובים`; *pabhaṅgura* `התפוררות`, `מתפורר`; *khaya* `כיליון`; *jaṭā* `שיער סבוך`; *kaṅkhā* `ספק`; *niyata* `מיושב`; *hirī* `בושה`; *ātāpī* `להוט`; *saṁvegī* `נסער`; *vinicchaya* `בירור`; *vijjācaraṇa* `ידיעה והתנהגות`.
 - *ānanda* `עליצות`; *andhakāra* `חושך`; *ātura* `חולה`; *dhuva* `יציב`; *jīrati* `הזקין`; *bhijjati* `נשבר`; *koñca* `אנפה`; *patirūpa* `נאות`; *kilissati*, *saṅkilissati* `הזדהם`, *visujjhati* `הזדכך`; *anusāsati* `הורה`; *kira* `אומרים`; *diṭṭhi* `השקפה`; *paṭikkosati* `דחה`; *sevati* `התחבר אל` (293, 310); *sucarita* / *duccarita* `הליכה טובה` / `רעה` (231–233); *visīdati* `שקע`; *kadariya* `קמצן` (223); *dāna* `נתינה`; *anumodati* `שמח ב־`; *iddhi* `כוח פלא`; *vara* `מובחר`; *paraloka* `העולם האחר`; *yāma* `אשמורת`.
@@ -305,3 +306,5 @@ New words
 - *mettā* `ידידות`; *siñcati* `הריק`; *saṅgātiga* `שהתגבר על ההיצמדויות`; *loha* `מתכת`; *suñña* `ריק`; *vipassati* `רואה בבהירות`; *pāmojja* `צהלה`; *paṭisanthāra* `מסביר פנים`; *pamuñcati* `השיר` (377); *lokāmisa* `פיתיון העולם`; *codeti* `המריץ`; *yuñjati* `נרתם`.
 - *saṁyoga* `רתימה`, *visaṁyutta* `לא רתום`; *dara* `חרדה`; *viraja* `בלי אבק`; *uttamattha* `התכלית העליונה`; *tapati* `לוהט`; *tejas* `זוהר`; *dhī* `חרפה`; *namassati* `השתחווה`; *gotta* `שושלת`; *gahana* `סבך`; *paṁsukūla* `סמרטוטי אשפה`; *bhovādī* `אומר־הו`; *akkosa* `עלבון`; *anussada* `לא מתנפח`.
 - *ālaya* `היאחזות`; *akathaṅkathī* `אינו שואל "איך"`; *amatogadha* `עומק האלמוות`; *aneja* `בלי רטט`; *upadhi* `משען`; *sītibhūta* `צונן`; *cuti* / *upapatti* `נפילה` / `בוא`; *apāya* `אובדן`; *nhātaka* `רחוץ`; *usabha* `פר`; *pubbenivāsa* `משכנות קודמים`; *vosita* `הושלם`.
+### 10.5 Review R1, D1–D13 (merged 2026-12-25; table in `1-דהמפדה/review--R1.md`)
+- *tādī* `איש כזה` in every copy; *abhabba* `אינו יכול`; *kusala* in number `מעשים ראויים`; *samaṁ*, *sama* `במידה שווה`; *vara* `מובחר מ־`; *bhaya* as an adjective `מפחיד`; a past participle of going is past (`אחרי שהלך אל`); *mutto* `שהשתחרר`.

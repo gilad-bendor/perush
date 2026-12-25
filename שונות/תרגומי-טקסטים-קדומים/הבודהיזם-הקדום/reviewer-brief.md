@@ -25,4 +25,6 @@ Fix what you find in place, the `>` line and its bullets together. Where you are
 - Report in under 300 words, with **the list of the commonest slips** you found (the next reviewer gets it), and every word whose change must be carried into other chapters.
 
 ## The commonest slips so far
-As in the translator brief §6.
+As in the translator brief §6, and:
+- (R1, D1–D13; 38 of 376 lines changed: fidelity 7, consistency 3, the Hebrew 28; no verb wrongly parsed) 1. A word heard as another: `ממלכות` "kingdoms", `מדרך`, `רעות` "friendship", `שוחק` "laughs". 2. An idiom hijacks the line: `יצא מן העולם` "died", `מרחיק לכת`, `הרבה מן הראוי`, `בשל עצמו`. 3. An adjective or an object lands on the wrong noun: `אם יעשה איש רע`, `ינצח אחד`.
+  4. A half-verse hangs without its verb or noun. 5. A past participle in *-ta* put as going on. 6. Notes that explain a "therefore" the line lacks, or credit a dictionary with the commentary's key.

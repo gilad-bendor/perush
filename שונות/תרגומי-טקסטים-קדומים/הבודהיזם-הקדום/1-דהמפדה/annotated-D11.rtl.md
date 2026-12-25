@@ -72,7 +72,7 @@
 `Satañca dhammo na jaraṁ upeti, | Santo have sabbhi pavedayanti.`
 > אבל הדהרמה של הטובים אינה באה אל הזקנה: הטובים אכן מודיעים אותה לטובים.
 - **פירוק:** `sataṁ` – *santo* gen. pl. ("של הטובים"); `ca` – *ca* ("אבל"); `dhammo` – *dhamma* nom. sg. ("הדהרמה"); `na upeti` – *upeti* pres. 3 sg. ("אינה באה"); `jaraṁ` – *jarā* acc. sg. ("אל הזקנה"); `santo` – *santo* nom. pl. ("הטובים"); `have` – *have* ("אכן"); `sabbhi` – *santo* instr. pl. ("לטובים"); `pavedayanti` – *pavedayati* "to make known", pres. 3 pl. ("מודיעים").
-- **הערות:** *santo … sabbhi*: הטובים מכאן והטובים מכאן, והדהרמה עוברת ביניהם; לכן אינה מזקינה.
+- **הערות:** *santo … sabbhi*: הטובים מכאן והטובים מכאן, והדהרמה עוברת ביניהם.
 
 ### 152a
 `Appassutāyaṁ puriso, | balībaddhova jīrati;`
@@ -102,14 +102,14 @@
 `Gahakāraka diṭṭhosi, | puna gehaṁ na kāhasi;`
 > בונה הבית, נִרְאֵיתָ! שוב לא תבנה בית.
 - **פירוק:** `gahakāraka` – *gahakāraka* voc. sg. ("בונה הבית"); `diṭṭho` – *diṭṭha*, pp. of *passati*, nom. sg.; `asi` – *atthi* pres. 2 sg. ("נִרְאֵיתָ"); `puna` – *puna* ("שוב"); `gehaṁ` – *geha* acc. sg. ("בית"); `na kāhasi` – *karoti* fut. 2 sg. ("לא תבנה").
-- **הערות:** לפי מילון ה־PTS הבית הוא הגוף, והבונה הוא הצָמָא (*taṇhā*); הפירוש הקדום קורא "בית" לקיומו של אדם, קורות הן הזוהמות, וקורת הגג – אי־הידיעה. השורה הבאה והאחרונה אומרות מה נהרס ומה כלה.
-- **הערת שוליים:** לפי מילון ה־PTS הבית הוא הגוף, והבונה הוא הצָמָא של 154c.
+- **הערות:** לפי הפירוש הקדום הבונה הוא הצָמָא (*taṇhā*), הבית הוא קיומו של אדם (במילון ה־PTS: הגוף), הצלעות הן הזוהמות, וקורת הגג – אי־הידיעה. השורה הבאה והאחרונה אומרות מה נהרס ומה כלה.
+- **הערת שוליים:** לפי הפירוש הקדום הבית הוא קיומו של אדם, והבונה הוא הצָמָא של 154c.
 
 ### 154b
 `Sabbā te phāsukā bhaggā, | gahakūṭaṁ visaṅkhataṁ;`
 > כל צלעותיך שבורות, קורת הגג פורקה;
 - **פירוק:** `sabbā` – *sabba* nom. pl. fem. ("כל"); `te` – *tvaṁ* gen. sg.; `phāsukā` – *phāsukā* "rib; rafter", nom. pl. ("צלעותיך"); `bhaggā` – *bhagga* "broken", nom. pl. ("שבורות"); `gahakūṭaṁ` – *gahakūṭa*, *gaha* + *kūṭa* "peak", nom. sg. ("קורת הגג"); `visaṅkhataṁ` – *visaṅkhata*, *vi-* "apart" + *saṅkhata* "put together", nom. sg. ("פורקה").
-- **הערות:** *phāsukā* היא צלע של גוף וגם קורה של גג, כמו צלע בעברית: הבית והגוף הם אחד.
+- **הערות:** *phāsukā* היא צלע של גוף וגם קורה של גג, כמו "צלע" בעברית.
 
 ### 154c
 `Visaṅkhāragataṁ cittaṁ, | taṇhānaṁ khayamajjhagā.`
@@ -129,7 +129,7 @@
 `Jiṇṇakoñcāva jhāyanti, | khīṇamaccheva pallale.`
 > הוגים כמו אנפות זקנות באגמון שדגיו כלו.
 - **פירוק:** `jiṇṇakoñcā` – *jiṇṇakoñca*, *jiṇṇa* "aged" + *koñca* "heron", nom. pl. ("אנפות זקנות"); `iva` – *iva* ("כמו"); `jhāyanti` – *jhāyati* pres. 3 pl. ("הוגים"); `khīṇamacche` – *khīṇamaccha*, *khīṇa* "exhausted" + *maccha* "fish", bahuvrīhi loc. sg. ("שדגיו כלו"); `eva` – *eva* "only"; `pallale` – *pallala* loc. sg. ("באגמון").
-- **הערות:** *jhāyanti* הוא הפועל של ההוגים (23, 27, 110), וכאן הוא הרהור של מי שלא נותר לו דבר. האגמון הוא זה שהאווזים עזבו ב־91.
+- **הערות:** *jhāyanti* הוא הפועל של ההוגים (23, 27, 110), וכאן הוא הרהור של מי שלא נותר לו דבר. *pallala* הוא גם האגמון שהאווזים עוזבים ב־91.
 
 ### 156a
 `Acaritvā brahmacariyaṁ, | aladdhā yobbane dhanaṁ;`

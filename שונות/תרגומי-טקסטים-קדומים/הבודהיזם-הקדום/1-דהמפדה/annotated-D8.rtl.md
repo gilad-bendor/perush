@@ -45,13 +45,13 @@
 
 ### 103b
 `Ekañca jeyyamattānaṁ, | sa ve saṅgāmajuttamo.`
-> ואם ינצח אחד, את עצמו – הוא אכן הנעלה שבמנצחי הקרב.
+> ומי שינצח (אדם) אחד, את עצמו – הוא אכן הנעלה שבמנצחי הקרב.
 - **פירוק:** `ekaṁ` – *eka* acc. sg. ("אחד"); `ca` – *ca* ("ו־"); `jeyyaṁ` – *jināti* opt. 3 sg. ("ינצח"); `attānaṁ` – *attan* acc. sg. ("את עצמו"); `sa` – *ta* nom. sg. ("הוא"); `ve` – *ve* ("אכן"); `saṅgāmajuttamo` – *saṅgāmajuttama*, *saṅgāmaji* "winner of battles" + *uttama*, nom. sg. ("הנעלה שבמנצחי הקרב").
 - **הקבלה:** [equivalent] `טוֹב אֶרֶךְ אַפַּיִם מִגִּבּוֹר וּמֹשֵׁל בְּרוּחוֹ מִלֹּכֵד עִיר` (משלי טז:לב) – מוטיב משותף: מי ששולט בעצמו גדול ממי שמנצח אחרים. במשלי זהו כובש עיר; כאן נמנים המנוצחים, מיליון מול אחד.
 
 ### 104a
 `Attā have jitaṁ seyyo, | yā cāyaṁ itarā pajā;`
-> אכן טוב לנצח את עצמו מלנצח את ההמון האחר הזה;
+> אכן טוב (לאדם) לנצח את עצמו מלנצח את ההמון האחר הזה;
 - **פירוק:** `attā` – *attan* nom. sg. ("את עצמו"); `have` – *have* ("אכן"); `jitaṁ` – *jita* "won", nom. sg. ("לנצח"); `seyyo` – *seyya* ("טוב"); `yā` – *ya* nom. sg. fem.; `ca` – *ca* "than"; `ayaṁ` – *ima* nom. sg. fem. ("הזה"); `itarā` – *itara* nom. sg. fem. ("האחר"); `pajā` – *pajā* nom. sg. ("ההמון").
 
 ### 104b
@@ -63,7 +63,7 @@
 `Neva devo na gandhabbo, | na māro saha brahmunā;`
 > לא אֵל ולא גַּנְדְהַבָּה, לא מָארָה ועמו בְּרַהְמָא
 - **פירוק:** `neva` – *na* + *eva* ("לא"); `devo` – *deva* nom. sg. ("אֵל"); `gandhabbo` – *gandhabba* nom. sg. ("גַּנְדְהַבָּה"); `māro` – *māra* nom. sg. ("מָארָה"); `saha` – *saha* "together with" ("ועמו"); `brahmunā` – *brahma* instr. sg. ("בְּרַהְמָא").
-- **הערות:** *gandhabba* הוא נגן של מעלה, *Brahmā* הוא האל העליון. גם הם וגם המוות אינם יכולים לניצחון הזה.
+- **הערות:** *gandhabba* הוא נגן של מעלה, *Brahmā* הוא ראש הָאֵלִים. גם הם וגם המוות אינם יכולים לניצחון הזה.
 
 ### 105b
 `Jitaṁ apajitaṁ kayirā, | tathārūpassa jantuno.`

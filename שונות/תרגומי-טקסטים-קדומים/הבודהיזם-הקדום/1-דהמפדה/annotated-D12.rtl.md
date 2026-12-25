@@ -56,9 +56,9 @@
 
 ### 161b
 `Abhimatthati dummedhaṁ, | Vajiraṁvasmamayaṁ maṇiṁ.`
-> שוחק הוא את חסר־הדעת, כמו היהלום את אבן החן העשויה סלע.
-- **פירוק:** `abhimatthati` – *abhimatthati* "to crush, grind", pres. 3 sg. ("שוחק"); `dummedhaṁ` – *dummedha* acc. sg. ("את חסר־הדעת"); `vajiraṁ` – *vajira* "diamond", nom. sg. ("היהלום"); `iva` – *iva* ("כמו"); `asmamayaṁ` – *asmamaya*, *asma* "stone" + *-maya* "made of", acc. sg. ("העשויה סלע"); `maṇiṁ` – *maṇi* acc. sg. ("את אבן החן").
-- **הערות:** *vajira* הוא יהלום, וגם נשק הברק של אינדרה. שניהם אבן: הדומה שוחק את הדומה לו, כמו הרע שבא מן האדם עצמו.
+> כותש הוא את חסר־הדעת, כמו היהלום את אבן החן העשויה סלע.
+- **פירוק:** `abhimatthati` – *abhimatthati* "to crush, grind", pres. 3 sg. ("כותש"); `dummedhaṁ` – *dummedha* acc. sg. ("את חסר־הדעת"); `vajiraṁ` – *vajira* "diamond", nom. sg. ("היהלום"); `iva` – *iva* ("כמו"); `asmamayaṁ` – *asmamaya*, *asma* "stone" + *-maya* "made of", acc. sg. ("העשויה סלע"); `maṇiṁ` – *maṇi* acc. sg. ("את אבן החן").
+- **הערות:** *vajira* הוא יהלום, וגם נשק הברק של אינדרה. הפירוש הקדום: היהלום נולד מן האבן וכותש אבן, כמו הרע שנולד מן האדם עצמו.
 
 ### 162a
 `Yassa accantadussilyaṁ, | māluvā sālamivotthataṁ;`

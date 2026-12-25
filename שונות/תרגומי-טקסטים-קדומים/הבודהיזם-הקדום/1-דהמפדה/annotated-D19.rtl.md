@@ -113,12 +113,12 @@
 
 ### 265a
 `Yo ca sameti pāpāni, | aṇuṁthūlāni sabbaso;`
-> ומי שמשקיט את הרעות, הדקות והגסות, את כולן –
+> ומי שמשקיט את הָרָעוֹת, הדקות והגסות, את כולן –
 - **פירוק:** `yo` – *ya* nom. sg. ("מי ש־"); `ca` – *ca* ("ו־"); `sameti` – *sameti* "to still", pres. 3 sg. ("משקיט"); `pāpāni` – *pāpa* acc. pl. ("את הרעות"); `aṇuṁthūlāni` – *aṇuṁthūla*, *aṇu* "fine" + *thūla* "coarse", acc. pl. ("הדקות והגסות"); `sabbaso` – *sabbaso* ("את כולן").
 
 ### 265b
 `Samitattā hi pāpānaṁ, | “samaṇo”ti pavuccati.`
-> מפני שהרעות שקטו, הוא נקרא "פָּרוּשׁ".
+> מפני שהָרָעוֹת שקטו, הוא נקרא "פָּרוּשׁ".
 - **פירוק:** `samitattā` – *samitatta*, *samita* "stilled" + *-tta*, abl. sg. ("מפני ש … שקטו"); `hi` – *hi*; `pāpānaṁ` – *pāpa* gen. pl. ("הרעות"); `samaṇo` – *samaṇa* nom. sg. ("פָּרוּשׁ"); `pavuccati` – *pavuccati* pres. 3 sg. ("הוא נקרא").
 - **הערות:** *sameti*, *samita*, *samaṇa*: הבית גוזר את "פרוש" מן "שקט". הגזירה היא משחק: *samaṇa* בא מ־√*śram*, "להתייגע", ו"שקט" מ־√*śam*.
 - **הערת שוליים:** בפאלי זה משחק: *samaṇa*, "פרוש", נשמע כמו *samita*, "ששקט".
@@ -162,7 +162,7 @@
 
 ### 269a
 `Pāpāni parivajjeti, | sa munī tena so muni;`
-> ומתרחק מן הרעות – הוא השותק, בזה הוא שותק;
+> ומתרחק מן הָרָעוֹת – הוא השותק, בזה הוא שותק;
 - **פירוק:** `pāpāni` – *pāpa* acc. pl. ("מן הרעות"); `parivajjeti` – *parivajjeti* pres. 3 sg. ("מתרחק"); `sa` – *ta* nom. sg. ("הוא"); `munī` – *muni* nom. sg. ("השותק"); `tena` – *ta* instr. sg. ("בזה"); `so` – *ta* nom. sg. ("הוא"); `muni` – *muni* nom. sg. ("שותק").
 
 ### 269b

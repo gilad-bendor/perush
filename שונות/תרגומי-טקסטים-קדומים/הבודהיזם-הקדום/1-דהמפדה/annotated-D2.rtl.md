@@ -97,8 +97,8 @@
 
 ### 28b
 `Paññāpāsādamāruyha, | asoko sokiniṁ pajaṁ;`
-> ועולה אל ארמון הבינה, חסר־צער – בהמון השרוי בצער,
-- **פירוק:** `paññāpāsādaṁ` – *paññāpāsāda*, *paññā* + *pāsāda* "palace, tower", acc. sg. ("אל ארמון הבינה"); `āruyha` – *āruhati* absol. ("ועולה"); `asoko` – *asoka*, *a-* + *soka*, nom. sg. ("חסר־צער"); `sokiniṁ` – *sokī* acc. sg. fem. ("השרוי בצער"); `pajaṁ` – *pajā* "offspring; the people", acc. sg. ("בהמון").
+> ועולה אל ארמון הבינה – חסר־צער (הוא מביט) בהמון השרוי בצער,
+- **פירוק:** `paññāpāsādaṁ` – *paññāpāsāda*, *paññā* + *pāsāda* "palace, tower", acc. sg. ("אל ארמון הבינה"); `āruyha` – *āruhati* absol. ("ועולה"); `asoko` – *asoka*, *a-* + *soka*, nom. sg. ("חסר־צער"); `sokiniṁ` – *sokī* acc. sg. fem. ("השרוי בצער"); `pajaṁ` – *pajā* "offspring; the people", acc. sg., object of *avekkhati* in 28c ("בהמון").
 - **הערות:** *asoko sokiniṁ*: שתי מילים צמודות, זה בלי צער וזה בצער. *pajā* היא מילולית "הנולדים", כלל בני האדם.
 
 ### 28c
@@ -150,6 +150,6 @@
 
 ### 32b
 `Abhabbo parihānāya, | nibbānasseva santike.`
-> אינו עשוי לסגת: הוא סמוך ממש לנירוונה.
-- **פירוק:** `abhabbo` – *abhabba*, *a-* + *bhabba* "able", nom. sg. ("אינו עשוי"); `parihānāya` – *parihāna* "falling back, loss", dat. sg. ("לסגת"); `nibbānassa` – *nibbāna* gen. sg. ("לנירוונה"); `eva` – *eva* ("ממש"); `santike` – *santike* "near" ("סמוך").
+> אינו יכול לסגת: הוא סמוך ממש לנירוונה.
+- **פירוק:** `abhabbo` – *abhabba*, *a-* + *bhabba* "able", nom. sg. ("אינו יכול"); `parihānāya` – *parihāna* "falling back, loss", dat. sg. ("לסגת"); `nibbānassa` – *nibbāna* gen. sg. ("לנירוונה"); `eva` – *eva* ("ממש"); `santike` – *santike* "near" ("סמוך").
 - **הערות:** המילון הפאלי הדיגיטלי מפרק *nibbānassa* + *iva* "כאילו"; קראנו *eva*, כמו האודאנהוורגה (*nirvāṇasyaiva*).
