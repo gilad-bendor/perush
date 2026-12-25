@@ -449,6 +449,11 @@ def check_formulas(key):
     return bad
 
 
+# words that the reviewers and the last reader of Round 14 run 5 heard as other words when bare: vocalize them, or take another word
+MISHEARD = re.compile(r'(?<![א-ת֑-ׇ])(ו?נוצר|ו?בכירה|ישנו|ישנם|[והל]?טבח(?! אותם)|והטבח|תומר|השביע|פיה|שערכם|בצל|בשביל|במהלך|הכפות|מחוצים|ש?באלות|קרצים|כובס|גורש|ו?בשמים(?= ו?ברוש)|לבנה|המדבר|איבדתי|גזרתם|'
+                      r'דמעותי[א-ת]* (?:לא )?הלכו|[בה]קשר|שום(?! דבר)|בדבר|מוסרת|משונה|תשקיע|מי (?:הים|הנהר|באר|ידי)|אף [ית]לטף|כאחד הלילות|מלווה ומלווה)(?![֑-ׇא-ת])')
+
+
 def verify(key, strict=False):
     _cur[0] = key
     ok = kt.verify(key, strict)
@@ -459,6 +464,10 @@ def verify(key, strict=False):
         s = open(p, encoding='utf-8').read()
         if strict and re.search(r'\[כותרת\]|<!-- תת־כותרת: … -->', s):
             bad.append(f'{key}: a text without its heading or sub-heading')
+    _, ent = kt.parse_annotated(ht.paths(key), [])
+    for k, e in ent.items():
+        for m in MISHEARD.finditer((e['heb'] or [''])[0].replace('[', '').replace(']', '')):
+            bad.append(f'{k}: "{m.group(1)}" is heard as another word (MISHEARD): vocalize it or take another word')
     for b in bad:
         print('  - ' + b)
     print(f'{key}: form and formula checks ' + ('OK' if not bad else f'{len(bad)} problem(s)'))

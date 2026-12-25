@@ -675,7 +675,7 @@ Fixed by the coordinator **before the first line**. *(draft)* = "look for", neve
 | *anāku Asalluḫi* + a title / + *ša* … (MA 10–107) | `אני אסלוחי, …` / `אני אסלוחי, אשר …`; the line ends with a comma but at the end of a sense |
 | *lū ša kīma X tattana…ā* (MA 8'–63') | `או אתם אשר כ־X …ים ו…ים,`: the Gtn shown by doubling (§12.5), the plural "you" shown; one frame for all ninety lines |
 | *lū ša ana pān marṣi …* ; *lū ša marṣa annanna …* ; *lū ša ina rēš marṣi …* ; *lū ša … lā tīšâ* | one string each, with a slot |
-| *lissuḫkunūši Asalluḫi*; *utammīkunūši Asalluḫi*; *liddinkunūši …* | `יִנְסַח ★ אתכם אסלוחי, …`; `השביע אתכם אסלוחי, …`; `השבעתי אתכם ב…` where no subject stands; `ייתן אתכם …` |
+| *lissuḫkunūši Asalluḫi*; *utammīkunūši Asalluḫi*; *liddinkunūši …* | `יִנְסַח ★ אתכם אסלוחי, …`; `הִשְׁבִּיעַ אתכם אסלוחי, …`; `השבעתי אתכם ב…` where no subject stands; `ייתן אתכם …` |
 | *lū X lū Y* | `בין X, בין Y` (Maqlû) |
 | GIM an-nam ŠID-u₂ ana IGI … ki-a-am ŠID-nu | `כאשר מנית את זה, לפני … כך תמנה:` |
 | *ṭī-du-ma anāku lā īdû* (BM2.28–31) | `את … אתה יודע, ואני אינני יודע` |
@@ -694,7 +694,7 @@ The fixed strings, words and names of the finished parts (copied from the `proje
 **Fixed strings for the whole key (byte for byte):**
 - GIM *an-nam* ŠID-*u₂*, *ana* IGI X … *ki-a-am* ŠID-*nu*: `כאשר מנית את זה, לפני X … כך תמנה:`; with the first *ana* IGI before the verb: `כאשר מנית את זה לפני X, / לפני Y כך תמנה:` (*tamnû* past, *tamannu* future).
 - `פלוני בן פלוני, / שֶׁאֵלוֹ פלוני וְאֵלָתוֹ פלונית`; *ina* SAG of a person or a bed `אצל ראש`, of the wall `בראש הקיר`; *eṣru* `מצויר`.
-- `את X אתה יודע, ואני אינני יודע`; `כל רע אשר בגוף הבית הזה ישנו`; `בין X, בין Y`, `בין אשר …`; `רוח־מגן של חסד, אֵלַת־מגן של חסד`; `באמירתך הנשגבת, אשר לא תומר, ובהֵן הנאמן שלך, אשר לא יוחלף`.
+- `את X אתה יודע, ואני אינני יודע`; `כל רע אשר בגוף הבית הזה יֶשְׁנוֹ`; `בין X, בין Y`, `בין אשר …`; `רוח־מגן של חסד, אֵלַת־מגן של חסד`; `באמירתך הנשגבת, אשר לא תוּמַר, ובהֵן הנאמן שלך, אשר לא יוחלף`.
 - For the later texts: *ša ina X izzazzu* `אשר ב/לX עומד`; *ulziz* `העמדתי`; MIN "ditto" for a name: the name itself; *urigallu ša gaṣṣi* `האוּרִיגַלּוּ של גיר`.
 **Lemma → Hebrew:** *ṭarādu* `הבריח`, *akāšu* D `גירש`, *sakāpu* `הדף`, *kašādu* D `הֵנִיס`, *duppuru* `הסתלק`, *nasāḫu* `נסח`; *qerû* `הזמין`; *bābu* `פתח`, *abullu* `שער`, *nērebu* `מבוא`; *puzru* `סתר`, *šaḫātu* `פינה`, *ḫurru* `חור`, *nigiṣṣu* `סדק`, *musâtu* `מקום הרחיצה`, *uršu* `חדר המשכב`, *arkatu* / *arku* `אחורי הבית`; *zumru* `גוף`; *šubtu* `מושב`; *manzāzu* `מעמד`; *ekkēmu* `חוטף`, *šagāšu* `רצח`, *ḫabbilu* `מְחַבֵּל` ★; *purussû parāsu* `גזרה, גזר` (Maqlû; the hymns have `הכריע הכרעה`); *mūdû* `יודע`, *mār ummâni* `בן האומנים`; *kamûtu* `לכודים`; *guzalû* `נושא הכס`; *idugallu* `השוער הגדול`; *telītu* `המיומנת`; *šagapūrtu* `הַגֵּאָה`.
 The voices: *lebû* `יילל?`, *nabāzu* `פעה`, *nagāgu* `נהק`, *nabāḫu* `נבח`, *nazāzu* `חרחר` (so *naḫāru* keeps `נחר` for MA.43'); *i-ša₂-an-na-a* of the ox unidentified.
@@ -720,7 +720,7 @@ The dead: *pāqidu* `פוקד`, *nāq mê* `מנסך מים`, *dâku* `הרג`, 
 **Names:** `אֲסַלּוּחִי`, `לוּגַלְאוּרָה`, `שׁוּלְפַּאֵאָה`, `סִירְסִיר`, `לָגוּדָה`, `אֵאוּנִיר`, `אַנְדוּרוּנָה`, `לַלְגַר`, `אֶשֶּׁבּוּ`, `אַנְתַּשׁוּבּוּ`, `אוּבַּנוּאִילָה`, `חֶנְדּוּרְסַגָּה`, `שָׁרוּר`, `שַׁרְגַּז`, `מֶסְלַמְתַּאֵאָה`, `אַלָּתוּ`, `דוּרִי`, `דָרִי`, `אֶנְגַּרָה`, `נִינְגַּרָה`, `אַלַלָה`, `בֵּלִילִי`, `חוּלְתוּפּוּ`; the animals `נִירָחוּ`, `כוּזָזוּ`.
 **Splits:** *ḫiāṭu* `חקר` of the god (27, 86), *ḫayyāṭu* / *ḫāʾiṭu* the demon `מְרַגֵּל` (5', 7', 23', 24'; so Maqlû's *ḫayyāṭītu* `מְרַגֶּלֶת`; `חוקר` sounded like a detective); *parāsu* `גזר` (a decision, a road) / D `מגוזרים` (78'); *kullu* `החזיק`, *ṣabātu*, *aḫāzu* `אחז`; *itpēšu* `בקיא` beside *eršu* `נבון` (the hymns have *itpēšu* `נבון`); *nišū rapšātu* `האנשים הפרושים לרוחב` (hymns), *erṣetu rapaštu* `הארץ הרחבה`.
 
-**After review 3:** *utammīkunūši Asalluḫi* `השביע אתכם אסלוחי, …` (105'–109': the god is the subject, as in *lissuḫkunūši*), without a subject `השבעתי אתכם ב…` (118', 121'); *ekēku* `גירד`; *šamāmu* `*קפא*`; *asurrû* `ביב` (Maqlû; the pre-canonical DG, AN `תחתית הקיר`); *ukkiš* `סוּר` said to the evil one (9) / `גָּרֵשׁ` with an object (BM1.7).
+**After review 3:** *utammīkunūši Asalluḫi* `הִשְׁבִּיעַ אתכם אסלוחי, …` (105'–109': the god is the subject, as in *lissuḫkunūši*), without a subject `השבעתי אתכם ב…` (118', 121'); *ekēku* `גירד`; *šamāmu* `*קפא*`; *asurrû* `ביב` (Maqlû; the pre-canonical DG, AN `תחתית הקיר`); *ukkiš* `סוּר` said to the evil one (9) / `גָּרֵשׁ` with an object (BM1.7).
 
 #### AK
 **Fixed strings (byte for byte):**
@@ -733,3 +733,9 @@ The dead: *pāqidu* `פוקד`, *nāq mê* `מנסך מים`, *dâku* `הרג`, 
 **Splits by sense:** *kippatu* `חוג` (sky) / `חישוק` (the king's hoop, 302, 415, 448); *būrtu* `באר` (of the rivers) / `בור` (dug in the court); *paṭāru* "clear away" `פינה`, *piṭir paššūri* `שארית השולחן` (what is cleared away; `פינוי` was heard as "evacuation"); *appu* `אף` (468) / `פנים` (447, *kabat appi* `כובד פניו`); *ginâ* `תמיד` (adverb) / `קבע`; *šarāku* `העניק` / `מנחיל` (304, the line of Enūma eliš VII 1); *zāmânû* `צורר` (accepted).
 **Names:** the planets as in the treaty (`שִׁחְטוּ`, `כַּיָּמָנוּ`, `צַלְבָּטָנוּ`, `דִּלְבַּת`); `העריץ` (*dāpinu*), `החץ`, `הקשת`, `העז`, `העגלה`, `חזה העקרב`; `דִּימֶּרַנְקִיאָה`, `מוּבּוּכֶּשְׁדָּה`, `שׁוּפָּה`, `נֶנֶגַר`, `נַמַּשּׁוּ`, `חֶגַלָה`, `בַּלְטֶשָׁה`, `אֵרוּ`, `אִיקוּ`, `אֲסַרֵּה`, `גִּיבִּיל`; `מַדָּאנוּ`, `אֵחוּרְסַגְתִּילָה`, `אֵסִיסְכּוּר`, `אִידַּחֵדוּ`, `כּוּנַּת־אֲמַסּוּ`.
 **Between the keys:** *namru* `זוהר` in all three; *paṭāru* `פטר` (a set-up of offerings, a knot; Maqlû) / `פינה` (a table, a censer: AK); *salāmu* stative `מפויס`; *alāku* of tears `זלג` (Gilgameš).
+
+#### After the last reader (2026-12-25)
+- An epithet stands after the name: `אשתר המיומנת`, `אשתר הַגֵּאָה`. *lānu* of a figure's height `קומה` (Maqlû's `גזרה` is a person's figure). *ḫalāqu* D `איבד`, but `הֶאֱבַדְתִּי` at AK.424 (`איבדתי` is "mislaid"). *nakāru* Dt `לא תוּמַר`.
+- **Always vocalized, checked by `verify` in the whole corpus** (`MISHEARD` in `incant_tools.py`): `נוֹצֵר`, `בַּכִּירָה`, `יֶשְׁנוֹ`, `הַטַּבָּח`, `תוּמַר`, `הִשְׁבִּיעַ`, `פִּיהָ`, `שַׁעַרְכֶם`, `בַּצֵּל`, `בַּשְּׁבִיל`, `בַּמַּהֲלָךְ`, `הַכָּפוּת`, `מְחוּצִים`, `שבאֵלוֹת`, `קְרָצִים`, `כּוֹבֵס`, `גוֹרַשׁ`, `בְּשָׂמִים`, `לְבֵנָה`, `הַמְּדַבֵּר`, `הַקֶּשֶׁר`, `מוּשָׂם`, `בִּדְבַר`, `מוֹסֵרַת`, `מֵי` before a noun.
+  Never of tears: `הלכו` (`זלגו`); `תשקיע`, `משונה`, `כאחד הלילות`, `אף ילטף` are heard as something else.
+- Heard, and left because fixed: `מקטרת` (a pipe), `בין … בין`, `קנה רחמים`, `דוכן`, `נוּחַ!` ("at ease"): a footnote at the first place in each text.

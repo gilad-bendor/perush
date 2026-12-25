@@ -27760,11 +27760,11 @@
    "files": {
     "eBL-fragmentarium/Bit-meseri/base/BM1/base.tsv": [
      2395,
-     "44417f1024b2e86e013b0c8c3bd7b0c7d9a865d1497261e426492e18bbf4ec3c"
+     "bc6784eb35e66a1b4a08aaa64463f6e059e55126c2c40ed40bd69f8df5b24e8b"
     ],
     "eBL-fragmentarium/Bit-meseri/base/BM10/base.tsv": [
-     1014,
-     "332b955517307b43d8211aae7c20cc3e69d5dbe700400842d62090f836fce249"
+     994,
+     "5db27ebe01fe4a0021a69d7e11154d6ddcc93d6cfe718a820dea52de75796a1e"
     ],
     "eBL-fragmentarium/Bit-meseri/base/BM11/base.tsv": [
      2134,
@@ -27775,16 +27775,16 @@
      "29e94bc350296e8d81338f5f889082407cad0e9f373f00684d786fb3241de4bc"
     ],
     "eBL-fragmentarium/Bit-meseri/base/BM13/base.tsv": [
-     3856,
-     "5e8a951f0ce90cc717dfedb6c6c9fa63863bfde1a0ca675a407689477e2defda"
+     3854,
+     "86f8eda3545daf287ce91439970b173e2146504cd6bd740c127ff4feee50daa9"
     ],
     "eBL-fragmentarium/Bit-meseri/base/BM14/base.tsv": [
-     5238,
-     "bb541b22c24aa0d214fd04fc3f7f60bcd52269e96dc5d823f5873b081f2a6b3d"
+     5241,
+     "7f425516b5b51ee9465d73b18d80f9b3010e15586f66fd002f48a3a85312adbc"
     ],
     "eBL-fragmentarium/Bit-meseri/base/BM15/base.tsv": [
-     5501,
-     "e2feedbc092138407faf4480c5a5fa0359e4e24ef94d7e71aa06a04a509bdbc5"
+     5542,
+     "67209768bd4e996a80087c66a01d199bae2ffc56b8f45b61c925af4b0f3899b8"
     ],
     "eBL-fragmentarium/Bit-meseri/base/BM2/base.tsv": [
      9519,
@@ -27828,8 +27828,8 @@
    "note": "regenerate: python3 -I -B כשפים-ולחשים/rites_base.py build (Round 14 run 5)",
    "files": {
     "eBL-fragmentarium/Bit-meseri/witnesses.txt": [
-     84274,
-     "50da494390749604d114de02ca67e59d8dbbcdd5afb8d1061a73d777a200bc7b"
+     84303,
+     "3516d350719ad3c4c57b46f5219ba59cf542b4ffce344f8d00e4bc9d5662e2c4"
     ]
    }
   },

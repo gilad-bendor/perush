@@ -426,6 +426,13 @@ Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_o
 - **SEAL** (© HUJI, ignored; `sources/SEAL/Incantations--pre-canonical/`): 92 pages, **base text**; selection by `incant_tools.py select` out of 215 Archaic / Old Akkadian / Old Assyrian / Old Babylonian nodes. Not on SEAL as a transliteration: TIM 9 65 // 66a, CUSAS 32 56–58, the Ebla incantations
   (CDLI has no ATF for TIM 9 65). Not consulted (©): Wasserman's and Zomer's studies, George 2016 (CUSAS 32), Farber 2014 (Lamaštu).
 
+### 4.4an Three ritual texts (`כשפים-ולחשים/` projects 3–5; Round 14 run 5, 2026-12-25)
+- **eBL Fragmentarium, the tablets of Bīt mēseri** (ignored; `sources/eBL-fragmentarium/Bit-meseri/`, 40 tablets): **base text** of our composite. The edition (`Mag/4/1`), which had 727 lines on 2026-11-02, was withdrawn (no chapters, 404) by 2026-12-25; nine of the tablets were found only by a search of the transliteration, not by the genre.
+- **eBL `L/3/3`** (ignored; `sources/eBL/Marduks-Address-SB/`): **base text** of Marduk's Address to the Demons (Peterson; Lambert's English).
+- **SEAL, "Late Babylonian Priestly Literature"** (© HUJI, ignored; `sources/SEAL/Akitu-Ritual/`): **base text** of the akītu ritual, four tablets; no English for DT 114. The project has 42 texts (other temple rituals of Babylon and Uruk among them).
+- **`Thureau-Dangin-1921--Rituels-accadiens/`** (public domain; the OCR ignored): the line numbers of the akītu that the literature quotes, and an old French translation of all four tablets.
+- Records only (©, not consulted): Geller 2016 (Marduk's Address, Udug-ḫul), Linssen 2004 and Debourse 2020 (the akītu).
+
 ### 4.4ag Sumerian companions II (four corpora; Round 12 run 2, 2026-12-23)
 - **`ETCSL/2.2.4--Lament-for-Nibru/`, `2.2.6--Lament-for-Eridug/`, `1.4.1.1--Dumuzid-and-Geshtin-ana/`, `1.4.4--Inana-and-Bilulu/`, `5.5.2--Elegy-on-the-death-of-Nannaya/`, `5.5.3--Elegy-on-the-death-of-Nawirtum/`, `5.2.4--Man-and-his-god/`, `6.1.04`, `6.1.05`, `6.1.08`, `6.1.13--Proverbs-Collection-…/`** (2026-12-23; CC BY-NC-SA, committed): c- and t-XML from the OTA 2518 zip, converted with `tools/etcsl2md.py`; base texts (rank 1), read by `tools/sux_companions.py`. No ORACC copy (unreachable): the gates are licensed by ETCSL's TEI lemmas. Records only (©, not consulted): Tinney 1996 (Nibru), Green 1978 (Eridug), Alster 1997 (the proverbs), Kramer 1955 and 1960 (A Man and his God, the elegies), Jacobsen and Kramer 1953 (Inana and Bilulu).
 
