@@ -158,11 +158,11 @@ for _k in KEYS:
     kt.FORMULAS[_k] = []
 R5 = dict(R)                             # Round 14 run 5: renderings.md §13.4
 R5.update({
-    B + P + r'(כפורת|פרוכת|קודש|קדושים|מקטרת הסמים|איש עתי|ארץ גזרה|מחנה)' + E: [],                     # Lev 16
+    B + P + r'(כפורת|פרוכת|(?<!מ)קודש|קדושים|מקטרת הסמים|איש עתי|ארץ גזרה|מחנה)' + E: [],                     # Lev 16
     r'קודש הקודשים|יום הכיפורים|כוהן גדול|הכוהן הגדול|האח הגדול|ראש השנה|מלך המשיח': [],
     B + P + r'(מסכן|אביון|אביונים)' + E: [r'muškēn|lapn|l[aā]pn'],
 })
-for _f, _l in {'(צלם|': [r'\bNU\b|NU-MEŠ|alan'], '(מלאכה|': [r'\bKIN\b|KIN-'], '(משפט|': [r'šip-ṭ|šipṭ'], '(גן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass'], '(מגן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass']}.items():
+for _f, _l in {'(צלם|': [r'\bNU\b|NU-MEŠ|alan'], '(מלאכה|': [r'\bKIN\b|KIN-'], '(משפט|': [r'šip-ṭ|šipṭ'], '(טיט|': [r'\bIM\b|IM\.GI₆|ṭi-i?-id|ṭiṭ|ṭīd'], 'תחנון': [r'tes₂-li|teslīt'], '(טוב|': [r'DUG₃|sag₉|sig₅|SIG₅'], '(חסד|': [r'sig₅|SIG₅|dam[qi]|dum'], '(גן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅'], '(מגן|': [r'LAMA₃|LAMMA|ALAD|lama[₂₃]?|lamass|udug sig₅']}.items():
     for _k in [k for k in R5 if _f in k]:                     # logograms of BM (translator 1's report)
         R5[_k] = R5[_k] + _l
 for _k in MORE:

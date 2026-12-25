@@ -37,6 +37,7 @@ the tablets' (IM.77046 carries BM5–BM14 one after another); where BM1, BM3 and
 (git-ignored; `rites_base.py fetch`). **Modern translations on disk:** almost none (`data/BM--modern.txt` of `incant_tools.py data BM`): the reading is ours.
 
 ## Progress
+- 2026-12-25: BM1–BM15 drafted (297), three readings, head and intro (translator 1).
 - 2026-12-25: composite, tool, renderings §13, brief, skeleton (coordinator).
 
 ## Decisions
@@ -46,6 +47,12 @@ the tablets' (IM.77046 carries BM5–BM14 one after another); where BM1, BM3 and
 - *šasû*: "I called" `צעק`, stative of the one invoked `קרוא` (1.4, 1.6): a split by sense. *idû* is present: `יודע`.
 - *lū ša* + place, movement, voice (2.34–45) is singular, `בין אשר …`; the attackers of 2.24–31 are plural (the suffixes *-šunūti*, *-šunu*).
 - 2.25 *arki bīti* read as a noun (three parallel clauses, 25–26); 1.14 *ūtakkiš* read as Dt because *ayyābu* is nominative; 1.15 KEŠ₂-*su* read *rikissu*.
+
+### Part 2 (BM3–BM15), 2026-12-25
+- The modern file (eBL's English of IM.77046) was compared with BM5, 9, 13, 14 after our Hebrew was on disk. **BM7 and BM8: a too wide search printed its English (to line 114 of the file) before our lines were saved**; the lines were already worked out, but they are not blind. The opening of BM13 (its first lines) was seen in the same way.
+- Followed eBL: 5.17 (*uznu rapaštu* as an accusative: "perfected them in broad understanding"). Agreed independently: 14.21 "bring him down". Against eBL: 9.1–4 first person (*ēpuš*, not *īpuš*); 14.7 "mounted", not "grabbed"; 14.9 "rest", not "sighs"; UN.GAL `מלכה`.
+- MIN / {d}MIN in the Akkadian is a ditto for the Sumerian name: the name is written out, unbracketed when the ditto stands.
+- 5.12 leaves the subject open, as the Akkadian does. 8.5 too.
 
 ## Proposals
 
@@ -70,11 +77,33 @@ The voices: *lebû* `יילל?`, *nabāzu* `פעה`, *nagāgu* `נהק`, *nabā�
 
 **Composite against the tablets:** 1.12 `[{d}lugal-gir₃-ra]` is not wholly lost (Sm.1956 4' `{d}lu[gal`); 1.16 `nu` is the logogram NU; 2.40 Sm.648 has *u* before *nigiṣṣi*; 2.9 stands on no preserved sign at all.
 
+### Part 2 (BM3–BM15)
+**Fixed strings:** `אשר לימין / לשמאל / לפניו / מאחוריו … עומד`; `המשיב לאחור את חזה …`; `כאשר מנית את זה, לפני …`; `לבל ישובו, לבל ייגשו`; `בנפש DN, … השבעתי אתכם`; `צורות השמים והארץ`; `אצל ראש החולה / הערש`; Sumerian *an-gin₇ he₂-en-ku₃-ga …* `כשמים יִטְהַר, / כארץ יִזַּךְ, / כְּלֵב השמים יִזְהַר,` (as the Founding of Eridu) and *eme-hul-gal₂ bar-še₃ he₂-em-ta-gub* `הלשון הרעה הצידה תעמוד` (it returns at the end of MA).
+
+**Lemma → Hebrew:** *māḫiru* `יריב`; *tubqu* `זווית`; *miḫirtu* `מול`; *ṣulūlu* `צל`; *tanēḫtu* `מנוחה`; *tuduqqû* `תּוּדוּקּוּ` (Maqlû); *šiāmu šīmta* `גזר גורל` (hymns); *zaqāpu* `זקף`; *ṣubātu* `שמלה`; *lawû* `הקיף`; *purādu* `קרפיון`; *ušallu* `אחו`; *išippu* `כוהן־הטיהור`; *banû* N `נבנה`, D `ייפה`; *kummu* `חדר`; *eršu* "wise" `נבון` (*apkallu* `חכם`); *šagšu* `רצוח`; *uqqû* `מרוח`; *kappu* `כנף`; *urīṣu* `תיש`; *ūmakkal* `יום אחד`; *aḫennâ* `כל אחד לבדו`; *lêmu* `בלע`; *emēdu* G `נצמד`; *tarû* Gtn `יַנְחוּ ויַנְחוּ`; *šāt urri* `שעת השחר`; *ginâ* `של קבע`; *tillû* `אבזרים`; *agubbû* `אגן מי הטהרה`; *dikmennu* `אפר`; *kutimmu* `צורף`; *gugallû* `עור השור הגדול`; *timbuttu* `נֵבֶל`; *pīt pî* `פתיחת הפה`; UN.GAL *šarratu* `מלכה`; *kurnugi* `כּוּרְנוּגִי`.
+
+**Splits by sense:** *riksu* `קשר` (of a figure, of the house) / `מערכה` (the offering set up, BM15; Maqlû's split); *damqu* `של חסד` (the good spirits) / `נאה` (a day); *lētu* of a room `צד` (the tablet: "cheek"); *šēdu* `רוח־מגן` / `שֵׁדוּ` (13.4, and 13.10, where the same word guards); *rabû* "to sink" D `השקיע` (a torch, figures wiped off).
+
+**Changes to §13:** `כלי מי הטוהר` (draft) → `אגן מי הטהרה` (Maqlû and Enūma eliš have `אגן`). *mašḫuldubbû*: MAŠ₂ is *urīṣu* `תיש` here, so the notes of BM2.58 say `תיש`.
+
+**Gate bugs** (the plain word stands): `טיט` needs `\bIM\b|IM\.GI₆` (5.18); `קודש` catches `מקודש` (5.19, *quddušu*); `תחנון` needs `tes₂-li` (6.9); `טוב` needs `DUG₃` and Sumerian `sag₉` (7.1, 12.7); `מגן`, `חסד` need Sumerian `udug sig₅` (12.4).
+
+**Composite against the tablets:** 10.5 `HI ID lu-u₂` is one word, *hi-iṭ-lu-u₂* (K.19957 `[hi-it-lu`); 15.8 `TUL₂.LA₂` is syllabic *tul-la₂* = *tullal* (15.18 `tul₂-lal`); 15.27 `x-ME-MEŠ … BU-SU-tu` is, by 6.12, ABGAL-MEŠ … *kamsūtu*; 14.24 joins BM.45623's *-ku-nu lud-lul* to IM.77046, which has *-ka lid-lul*. The lemmas of our base are machine proposals: 14.17 *šeʾû* (not *ṭêmu*), 15.13 *šīpātu* (not *sissiktu*), 7.10 and 13.17 *rabû* "sink" (not *rabāṣu*), 7.9 *nâḫu* (not *nehû*), {d}MIN is not Nammu.
+
 ## Key findings
 
 ### Part 1 (BM1–BM2)
 - The house is a body and a person: it has a *zumru* (2.49, 61, 63), a counsel and a mind that are altered (2.25–26), and it is the party in the lawsuit (2.18).
 - The exorcist says that he does not know who the attackers are; the god does (2.28–31). The lists of names, places and voices follow from that.
 - Evil has a seat in the house and is carried off with it (2.49); the gods then sit down themselves, in the bedroom, the window, the doorway, on the threshold (2.50–53).
+
+### Part 2 (BM3–BM15)
+- What is made must also be released: "Ea built you, Ea released you" (7.11); at the end the figures go into the river and the drawings are wiped off with a rag and oil (14.26).
+- The figures are guests: they are made beautiful, called like gods, fed bread and water, and then sent to their watch (BM9).
+- The four sages of human birth are not models of piety: one angered Adad, one angered Ea and was struck by a fuller with his own seal, and still "Ea perfected them" (5.10–17).
+- Of the seventh sage the line says only that he went up to heaven (5.7); nothing about how, why or a return.
+- One word, *šēdu*, opens the list of evil ones and guards the bed (13.4, 13.10); evil has many names, and one of them is "god" (2.21, 9.5).
+- The evil one is sent where the things of the living are missing: the light above, water, the street, the pasture with the herds (14.17–20).
+- *kuppuru* is done with bread on a sick man's body (13.18; 15.17): the verb of Lev 16:33, there of the sanctuary.
 
 ## Parallels index
