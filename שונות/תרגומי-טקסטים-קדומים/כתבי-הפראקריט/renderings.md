@@ -83,7 +83,7 @@ cousin-language rule: `../הבודהיזם-הקדום/renderings.md` §3 (the sh
 | *paḍilehai*, *paḍilehāe* / *sāpehāe* / *uvehai* / *pāsai* | `בחן` / `התבונן` / `הביט מן הצד` / `ראה` | | |
 | *vigiñcai* / *jhosei* / *viosajjai* | `הפריד` / `כילה` / `השליך` | | |
 | *samie* / *sahie* / *jae* / *oe* / *davie* | `זהיר` / `שלם` / `מרוסן` / `עז־כוח` (*ojas*) / `ראוי` | | the five little words of praise: drafts; look at each in the glossary |
-| *samaṇunna* / *asamaṇunna* | `בן דעתנו` / `מי שאינו בן דעתנו` | | 8.1–8.2 |
+| *samaṇunna* / *asamaṇunna* | `בן דעתו`, `בן הדעה הזאת` / `מי שאינו בן דעתו` | | 8.1–8.2 |
 | *veyāvaḍiya* / *kappai* / *phāsuya*, *esaṇijja* | `שירות` / `מותר ל־` / `ראוי לבקשה` | | the monk's rule |
 | *asaṇaṃ pāṇaṃ khāimaṃ sāimaṃ* | `מזון, משקה, מיני מאכל ומיני תיבול` | | the four; also for `4` |
 | *vatthaṃ paḍiggahaṃ kambalaṃ pāya-puñchaṇaṃ* | `בגד, קערה, שמיכה ומטאטא לרגליים` | | the four; also for `4` |
@@ -135,7 +135,7 @@ The nearest Hebrew for this text is the sixth commandment, the purity laws of Le
 |---|---|---|
 | R | `רצח\|רוצח\|רצחו\|לרצוח\|תרצח\|ירצח\|רציחה` | Ex 20: *haṇ-* is `הרג` |
 | R | `טמא\|טמאה\|טומאה\|טמאים\|נידה\|תועבה\|שקץ\|נגעים\|מצורע\|צרעת\|כיפר\|חטאת\|קורבן\|קורבנות` | Leviticus |
-| R | `מכאוב\|מכאובים\|חבורה\|נגוע\|מדוכא\|מוכה\|נאלם\|נאלמה\|נענה\|נבזה\|צאן\|שה(?!ם)\|לטבח` | Isa 53: the beaten Mahāvīra |
+| R | `מכאוב\|מכאובים\|חבורה\|נגוע\|מדוכא\|מוכה\|נאלם\|נאלמה\|נענה\|נבזה\|צאן\|שה(?![םה])\|לטבח` | Isa 53: the beaten Mahāvīra |
 | R | `חטא\|חטאים\|חוטא\|חוטאים\|עוון\|עוונות\|פשע\|פשעים` | a deed sticks; there is no judge and no word for sin |
 | R | `תורה\|תורת\|מצווה\|מצוות\|חוקה\|ברית` | *āṇā* `הוראה` |
 | R | `צדיק\|צדיקים\|צדק\|צדקה\|רשע\|רשעים\|תמים\|חסד\|חסיד` | |
@@ -151,7 +151,7 @@ The nearest Hebrew for this text is the sixth commandment, the purity laws of Le
 A gated word stands only where the Prakrit has its counterpart (regex on the Prakrit without diacritics).
 | G | Hebrew | Licence |
 |---|---|---|
-| G | `דהרמה` | `dhamm` |
+| G | `דהרמה` | `dhamm\|sahamm` |
 | G | `ברהמין` | `mahan\|bambhan` |
 | G | `השותק\|שותק\|שותקים\|השותקים\|שתיקה` | `muni\|mona\|tusini` |
 | G | `גיבור\|גיבורים` | `vir[aeo]\|viriy\|sur[eo]` |
@@ -257,3 +257,10 @@ The seventh, *Mahā-parinnā* (`ההבנה השלמה הגדולה`), is lost: o
 - **Whole lines that recur:** 5.1.2i = 6.2.3e; 5.2.1c = 6.2.3c; 5.3.1d (8.3.1c); 5.3.4e (8.4.2d); 5.6.1g (8.2.3e); 5.6.1k = 6.4.3k; 6.3.1c–g, 6.3.2a–g (8, often); 6.2.2h (8); 6.5.6d (8).
 - **From review R3:** *saṃgāma* `קרב`, *saṃgāma-sīsa* `ראש הקרב` (*jujjhai* `נלחם`); *viovāya* `התמוטטות`; *tiuṭṭai* `ניתק`; *abhiseya* `זילוף`; *namai* `השתחווה`; *jantu* `הנולדים`; *lukkha* beside *niddha* `יבש`, else `גס`; *saṃkhāe* + a verb of going `מתוך מחשבה`, else `אחרי שחישב`; *asamañjasa* `שאין בו סדר`; *aṇuvayai* `אמר אחרי`; *esaṇāe* `מתוך בקשה` (`בבקשה` is "please"); *mā hou* `אַל יהיה`; *tiikkhai* `היה סבלן` (`סבל` is heard "suffered").
 - **Cruxes marked:** 21 lines in A5, 14 in A6.
+
+### 10.5 A8 + A9 (translator; merged 2026-12-25; decisions in `notes--A8.md`, `notes--A9.md`)
+- **The rule in prose (A8):** *kappai* `מותר ל־`; *gāhāvai* `בעל־בית`; *sāijjai* `קיבל בנועם`; *paccakkhāi* `דחה`; *lāghaviya* `קלות`; *sāmaggiya* `הציוד השלם`; *thaṇḍila* `קרקע חשופה`; *vajja* `דופי`; the abbreviation "4" written out with `או`; *sāhammiya* `בן הדהרמה שלי`; *samattam* `במלואה` (Schubring's text and glossary: *samasta*; both translators read *sammattam* "the right": the note).
+- **The end:** *viyanta-kāraya* `המביא את הקץ`; *kasāya* `חלאות`; *accā* `גוף`; *nijjarā* `הַשָּׁרָה`; *vosirai*, *viosajjai* `השליך`; *tuyaṭṭai* `שכב`, *nivajjai* `השתרע`; *saṃlehaṇā* and the like are not in the text: no term for this death in lines or notes.
+- **The wandering (A9):** presents and optatives are pasts; *sayaṇa* `מקום לינה`, *sejjā* `משכב`, *āsaṇa* `מושב`, *vāsa* `מגורים`; *sevai* by its object `עסק ב־` / `נזקק ל־` / `שהה ב־`; *parakkamai* `צעד` (walking), else `חתר`; *vihi* `נוהג`; *jāvei* `התקיים`; *ghāsa* `מאכל`, *bhatta* `ארוחה`, *piṇḍa* `מנה`; *bhīma* `מפחיד`; *uttama* `נעלה`; *parivajjei* `נמנע`; *āvakahā* `לכל ימיו`; *pavvaiya* `יצא לנדודים`; *sisira* `העונה הקרירה`; *egatta* `בדידות`.
+- **The close of 9.1–9.4:** `זה הנוהג שהלך בו הברהמין בר־הדעת` / `פעמים רבות, בלי תוכנית, הנערץ; כך הולכים – כך אני אומר.`
+- **Cruxes marked:** 13 in A8, 12 in A9 (lists in the notes).
