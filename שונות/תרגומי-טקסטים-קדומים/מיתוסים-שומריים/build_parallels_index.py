@@ -14,7 +14,10 @@ import sys
 A = os.path.dirname(os.path.abspath(__file__))
 D1, D2, D3 = (os.path.join(A, d) for d in ('1-מעשי-נינורתה', '2-אינאנה-ואנקי', '3-נישואי-אנליל'))
 PROJECTS = [(k, D3, [f'annotated-{k}.rtl.md']) for k in ('ENL', 'SUD')] + \
-           [(k, D1, [f'annotated-{k}.rtl.md']) for k in ('LUG', 'ANG')] + [('IE', D2, ['annotated-IE.rtl.md'])]
+           [(k, D1, [f'annotated-{k}.rtl.md']) for k in ('LUG', 'ANG')] + [('IE', D2, ['annotated-IE.rtl.md'])] + \
+           [(k, os.path.join(A, d), [f'annotated-{k}.rtl.md']) for k, d in (
+               ('SKT', '4-אינאנה-ושוכלטודה'), ('NSJ', '5-מסע-ננה-לניפור'), ('MTU', '6-נישואי-מרטו'),
+               ('HRT', '7-סיפורי-הביצה'), ('FSH', '7-סיפורי-הביצה'))]
 OUT = os.path.join(A, 'parallels-index.md')
 G = {'א': 1, 'ב': 2, 'ג': 3, 'ד': 4, 'ה': 5, 'ו': 6, 'ז': 7, 'ח': 8, 'ט': 9, 'י': 10, 'כ': 20, 'ל': 30, 'מ': 40, 'נ': 50,
      'ס': 60, 'ע': 70, 'פ': 80, 'צ': 90, 'ק': 100, 'ר': 200, 'ש': 300, 'ת': 400}
