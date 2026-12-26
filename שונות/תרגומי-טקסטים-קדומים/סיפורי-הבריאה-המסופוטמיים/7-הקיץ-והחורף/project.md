@@ -197,7 +197,7 @@ New terms that a later text of any corpus may need: *nam-ḫe₂* = `שגשוג`
 | 253 | *niĝ₂ ma-ab-si-si* | דבר לי ממלא וממלא | `וּמִלְאוּ אֶת הַמַּיִם בַּיַּמִּים` (בראשית א:כב) | [equivalent] | *si* = `מִלֵּא` (tagged): Winter fills the fish-hook. |
 | 256 | *im 2 šeĝ₃* | גשם – פעמיים? המטיר | `כִּי לֹא הִמְטִיר יְהוָה אֱלֹהִים עַל הָאָרֶץ` (בראשית ב:ה) | [equivalent] | *šeĝ₃* = `הִמְטִיר`. |
 | 258 | *ur₃ ki-nu₂-zu kiĝ₂-ĝa₂* | המבקש גג למשכבך | `כְּעֶבֶד יִשְׁאַף צֵל וּכְשָׂכִיר יְקַוֶּה פָעֳלוֹ` (איוב ז:ב) | [equivalent] | The summer worker looking for shade and shelter. |
-| 263 | *i-gi₄-in-zu mi₂-am₃* | כמו טיפוח הן | `וְאַתָּה תִּמְשָׁל בּוֹ` (בראשית ד:ז) | [divergence] | The insulted brother masters himself and takes the insults as kindness. |
+| 263 | *i-gi₄-in-zu mi₂-am₃* | כמו דברי חיבה הן | `וְאַתָּה תִּמְשָׁל בּוֹ` (בראשית ד:ז) | [divergence] | The insulted brother masters himself and takes the insults as kindness. |
 | 269 | *na-gada sipad* | נוקד, רועה | `וַיְהִי הֶבֶל רֹעֵה צֹאן` (בראשית ד:ב) | [equivalent] | *na-gada* = Akk. *nāqidu* = `נוֹקֵד` [cognate]. |
 | 277 | *a-šag₄ en-te-en-e kiĝ₂ nu-ak-e* | השדה – שחורף עבודה בו אינו עושה | `מֵחֹרֶף עָצֵל לֹא יַחֲרֹשׁ` (משלי כ:ד) | [equivalent] | Summer charges Winter with the sluggard's sin: not working the field in winter. ETCSL makes Winter a time ("in winter"); in Sumerian he is the agent. Our proposal. |
 | 279 | *buru₄{mušen}-dugud* | להקת עורבים כבדה | `וַיְשַׁלַּח אֶת הָעֹרֵב` (בראשית ח:ז) | [cognate] | *buru₄* = Akk. *āribu* ~ `עֹרֵב`; the crows carry off the badly sown grain. |

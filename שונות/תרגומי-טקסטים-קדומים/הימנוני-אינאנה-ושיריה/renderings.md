@@ -181,7 +181,7 @@ a genitive after *-da* / *-ra* is `(איש) הפשתה …`, not a clause; a cop
 
 ### 5.9 Review R2 (DIZ BAL DIO DIF DIJ DIP DIR DIC1 DIB1 DID1; merged 2026-12-23)
 42 of 607 lines changed; details in `3-שירי-דומוזי-ואינאנה/project.md` "Review R2". Binding from it: *-dam* / *-e-dam* = what is about to be done (a future), not `הוא`;
-*mi₂ zid … i-i* `טיפוח נאמן יעלה` (IDA 190); *sig₉* `הניח` (DID1 11, IDA 196); *ĝiš₃ … du₃* `נטע` (never `תקע`); *mi₂ … dug₄* by sense: `בטיפוח דיבר / אמר` of speech, `טיפח` of food.
+*mi₂ zid … i-i* `טיפוח נאמן יעלה` (IDA 190); *sig₉* `הניח` (DID1 11, IDA 196); *ĝiš₃ … du₃* `נטע` (never `תקע`); *mi₂ … dug₄* by sense: `בחיבה דיבר / אמר` of speech (2026-12-26; was `בטיפוח`), `טיפח` of food.
 Vocalized against a misreading (the first three are traps now): `מַזֶּה` (*su₃*), `בְּחֵן` (*ḫi-li*), `מִצֵּאת` (*e₃-ta*); `סָכָה`, `הִכְנִיסָה`, `כְּבֵדָהּ`, `הַשְּׂמֵחָה`, `בְּקוּמָהּ`.
 
 ### 5.10 Review R3 (IDA, INC; merged 2026-12-23)
@@ -207,3 +207,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 - Ĝeštin-ana `גֶּשְׁתִּין־אַנָּה` (was `גֶּשְׁטִינַנָּה`, the Akkadian hymns' form): DIC1 D12, DII 15, DIJ 7.
 
 **2026-12-25 harmonization (after Round 13):** `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": TH 45, 269, 369, 387, 500; DIO 11 (`reports/round-13/harmonization-batch-S.md`).
+
+**2026-12-26 harmonization (after Round 14):** *mi₂ (zid) … dug₄ / e* of speech `בחיבה (נאמנה)` (was `בטיפוח (נאמן)`; the canon's and the myths' word): DIA 1, 2, 3; DIF 4, 35; DIW 43. Kept: `טיפוח נאמן יעלה` (*mi₂ zid i-i*, an act): IDA 190, DID1 15; `טיפח` of food: DIC1 (`reports/round-14/harmonization-batch-S.md`).

@@ -1133,3 +1133,5 @@ Coordinator's decision: ŠU-DU₈-A of the king's own city or officers is `*הח
 - *ḫiāṭu* `חקר` (was `בחן`, which is *barû*'s): ET I.23.
 - *u₃-luḫ-ḫa sud-sud* `המושיט את הַנֵּצֶר` (was `מושיט ומושיט`; a doubled *marû* stem is one Hebrew verb; as Nanše A 181): SHC A7.
 - `הָאֵם` "the mother" vocalized where it opens a line (heard as "whether"): ZL.ii23, SHC B94, SHD 41, 43, SHX 146, UN 15, S.A5.
+
+**2026-12-26 harmonization (after Round 14):** *ĝešnimbar* `דקל` (was `תמר`): EA 402 and its variant B, SHD 34, 56. *mi₂ zid … dug₄* of speech `בחיבה נאמנה` (was `טיפוח של אמת`; as SHD 358): UN 239. *purussû* `הכרעה` (was `גזרה`): the Cuthaean Legend SB.24. Kept: *men* `כתר` where *aga* does not stand beside it (EA 59, 90, 542; LC 207, 472); Lugalbanda and the Anzud Bird 393 already has `קִיגְטוּר` (`reports/round-14/harmonization-batch-S.md`).

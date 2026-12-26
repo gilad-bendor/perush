@@ -240,10 +240,10 @@
 
 ### 34
 `ĝišnimbar dilmun kug-gin₇ {d}nin-e₂-gal-ke₄ mi₂ zid dug₄-ga-me-en₃`
-> כתמר דילמון הטהור – אשר נִין־אֵגַלָּה בנאמנות חיבבה – אתה.
-- **פירוק:** `ĝišnimbar dilmun kug-gin₇` – ĝišnimbar "תמר" + Dilmun + kug + -gin₇ ("כתמר דילמון הטהור"); `{d}nin-e₂-gal-ke₄ mi₂ zid dug₄-ga-me-en₃` – Nin-egala + -e + mi₂ zid dug₄ "חיבב בנאמנות" + -a + -me-en ("אשר נִין־אֵגַלָּה בנאמנות חיבבה – אתה")
+> כדקל דילמון הטהור – אשר נִין־אֵגַלָּה בנאמנות חיבבה – אתה.
+- **פירוק:** `ĝišnimbar dilmun kug-gin₇` – ĝišnimbar "דקל" + Dilmun + kug + -gin₇ ("כדקל דילמון הטהור"); `{d}nin-e₂-gal-ke₄ mi₂ zid dug₄-ga-me-en₃` – Nin-egala + -e + mi₂ zid dug₄ "חיבב בנאמנות" + -a + -me-en ("אשר נִין־אֵגַלָּה בנאמנות חיבבה – אתה")
 - **תרגומים:** ETCSL "You are cherished by Ninegala, like a date palm of holy Dilmun" – "holy" – *kug* `טהור`.
-- **הערות:** *ĝišnimbar* `תמר` (הקנון); דילמון (בחריין), ארץ התמרים והטוהר במיתוס. *mi₂ zid dug₄* `המחובב בנאמנות` (שולגי A 11). נין־אגלה – "גבירת ההיכל" (אינַנָּה).
+- **הערות:** *ĝišnimbar* `דקל` (גודאה, אנקי וסדר העולם); דילמון (בחריין), ארץ התמרים והטוהר במיתוס. *mi₂ zid dug₄* `המחובב בנאמנות` (שולגי A 11). נין־אגלה – "גבירת ההיכל" (אינַנָּה).
 
 ### 35
 `{ĝiš}erin duru₅ ḫa-šu-ur₂-re mu₂-a-gin₇ ĝissu dug₃-ga-me-en₃`
@@ -394,8 +394,8 @@
 
 ### 56
 `{ĝiš}meš₃ {ĝiš}[ĝišnimbar-gin₇] mi₂ zid mu-[ni-in-dug₄]`
-> כעץ־מס, [כתמר] – בנאמנות [חיבב אותך].
-- **פירוק:** `{ĝiš}meš₃ {ĝiš}[ĝišnimbar-gin₇]` ("כעץ־מס, [כתמר]"); `mi₂ zid mu-[ni-in-dug₄]` ("בנאמנות [חיבב אותך]")
+> כעץ־מס, [כדקל] – בנאמנות [חיבב אותך].
+- **פירוק:** `{ĝiš}meš₃ {ĝiš}[ĝišnimbar-gin₇]` ("כעץ־מס, [כדקל]"); `mi₂ zid mu-[ni-in-dug₄]` ("בנאמנות [חיבב אותך]")
 - **תרגומים:** ETCSL "He cherished you like … a *meš* tree or a palm-tree" – מסכים.
 - **הערות:** כ־33–34.
 

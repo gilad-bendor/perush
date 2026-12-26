@@ -306,7 +306,7 @@ All four parts drafted and reviewed (three passes each) on 2026-10-21; `translat
   `מַלְת`; *lidga* `מידת־הלִידְגָּה`; *šag₄-ĝar* `רעב`; *šag₄-tam* `שַׁגְתָּם`; *ra₂-gaba* `צִיר` (was `רַכָּב`; harmonization 2026-10-21, always vocalized); *aĝrig*
   `נאמן־הבית`; *itima* `החדר הפנימי`; *ab-ba-ab-ba* `הזקנים`; *ušumgal* `דרקון`; *edin* `ערבה`; *kaskal* `דרך`;
   *ḫar-ra-an* `דרך` (both!); *gug* `אודם`; *na₄-gug-ĝiš-dili* `מחרוזת אודם`; the trees `צפצפה`, `עץ־השִׁים־גִּיג`,
-  `ארז`, `שׁוּרְבִּין` (was `שׁוּרְמֵן`; harmonization 2026-10-21), `חַשׁוּר`, `תמר`, `הָבְנִים`, `ערער`, `צפצפת־הפרת`; *nam-me* `לא יהיה`; colours *gig₂* `שחור`,
+  `ארז`, `שׁוּרְבִּין` (was `שׁוּרְמֵן`; harmonization 2026-10-21), `חַשׁוּר`, `דקל`, `הָבְנִים`, `ערער`, `צפצפת־הפרת`; *nam-me* `לא יהיה`; colours *gig₂* `שחור`,
   *babbar* `לבן`, *su₄* `אדום`, *dara₄* `חום`, *sig₇-sig₇* `ירוק־צהוב`, *gun₃-gun₃* `מנומר`.
 - *i₃-ne-eš₂* `ועתה`; *lu₂ lu₂-ra* `איש לאיש`; *ur₅ ḫe₂-en-na-nam-ma-am₃* `כך אכן היה` (confirmed).
 

@@ -135,7 +135,7 @@ The project's own terms (guidelines §6.6); the corpus `../renderings.md` (§0�
 | *taḫ* | הוסיף | | §8. | 222 |
 | *igi tab* | עין כפל | | | 223 |
 | *mu pad₃* | נקב שם | | G&S. | 229 |
-| *mur₁₀*; *mi₂ dug₄* | הלביש; טיפח | | G&S; Gudea. | 230, 231, 263 |
+| *mur₁₀*; *mi₂ dug₄* | הלביש; טיפח (of speech, 263: `דברי חיבה`) | | G&S; Gudea. | 230, 231, 263 |
 | *ur₅* "liver, mood" | כבד | | laments. | 235 |
 | *šem₃*, *a₂-la₂*, *si-EZEN*, *ĝiš-gu₃-di*, *tigi*, *za-am-za-am* | תוף־השם, תוף־האלה, סי־אזן, כלי־הקול, תיגי, זמזם | | transliterated. | 236, 237 |
 | *kum₂* | חום | [equivalent] ↔ בראשית ח:כב | §9.2 licence. | 241 |

@@ -361,7 +361,7 @@ Lemmas: ePSD2 citation forms (ORACC Q000778) or ETCSL forms. "Lines" lists the c
 | *giri₁₇ … šu ĝal₂* | יְדֵיהֶם – אֶל אַפָּם | [equivalent] ↔ `שֹׁלְחִים אֶת הַזְּמוֹרָה אֶל אַפָּם` (יחזקאל ח:יז) | Gesture of prayer; not `הִשְׁתַּחֲוָה, אַפּוֹ אַרְצָה` (= *giri₁₇ ki su-ub*). | 23 |
 | *a-ra-zu*; *ḫuĝ* | תַּחֲנוּן; פִּיֵּס | | ORACC "pacify"; ETCSL lemma "hire" (open decision). | 24 |
 | *šukur₂*; *dab₅* | מָנוֹת הַמָּזוֹן; תָּפַס | [divergence] ↔ ב:טו; א:כט | | 31 |
-| *eš-bar*; *ki-sikil* | גְּזֵרָה; עַלְמָה | | *eš-bar* = Akk. *purussû* (corpus `גְּזֵרָה`). | 33 |
+| *eš-bar*; *ki-sikil* | הַכְרָעָה; עַלְמָה | | *eš-bar* = Akk. *purussû* (corpus `הַכְרָעָה`; was `גְּזֵרָה`, 2026-12-26). | 33 |
 | *nesaĝ*; *maš₂ gig₂*; *sa₂-dug₄* | בִּכּוּרִים; גְּדָיִים שְׁחֹרִים; הַמִּנְחוֹת הַקְּבוּעוֹת | [equivalent] ↔ ד:ג–ד | | 39, 41 |
 | *me*; *piriĝ*; *ama₅* / *e₂-mi(₂)* | הַ־מֶה; לָבִיא; בֵּית הַנָּשִׁים | | `אַרְיֵה` stays for *ur-maḫ*. | 37, 39, 43 |
 | *ud* | אוֹר הַיּוֹם (8, 47); יוֹם (36, 59); סְעָרָה (62); 81 untranslated | [divergence] ↔ א:ג–ה (8) | By sense; ETCSL/ORACC lemmatize 36 as "storm", but *ĝi₆* "night" decides "day". | 8, 36, 47, 59, 62, 81 |

@@ -95,7 +95,7 @@ Vocalized at the first occurrence in each annotated file; afterwards plain spell
 
 **Project 2 (all 500 proverb lines, 2026-10-21):**
 - The formula of 1.152–1.153, 3.9 is *giri₁₇-zal-še₃ nu-il₂* = `לששון – לא נשא` (§3.2 corrected); *niĝ₂-gig DN* = `תּוֹעֲבַת DN` confirmed (3.118, 3.170, 3.171, 3.175), and without a god (1.23) `תּוֹעֵבָה הִיא`.
-- *gu₂* = `צַוָּאר` (runs 5–6); *kal* = `יָקָר`; *lu₂-kur₂* = `אִישׁ נָכְרִי`; *dim₂* = `עִצֵּב`; *uru₃* = `נָצַר`, *en-nu-uĝ₃* = `נְצִירָה`; *zid* (of persons) = `אִישׁ אֱמֶת`; *si sa₂* = `יֹשֶׁר`; *zeb* = `עָרֵב`, *ku₇* = `מָתוֹק`, *zil₂* = `נָעִים`; *mu-ud-na* = `בֶּן־זוּג` / `בַּת־זוּג`; *gi₄-in* = `שִׁפְחָה`; *ḫu-ru-um* = `נִבְעָר`; *lu₂-ki-inim-ma* = `עֵד`; *ḫi-li* = `חֵן` (= Akk. *kuzbu*, which project 1 renders `עֲגָבִים`: the Sumerian word is broader); *e₂-dub-ba-a* = `בֵּית הַלּוּחוֹת`.
+- *gu₂* = `צַוָּאר` (runs 5–6); *kal* = `יָקָר`; *lu₂-kur₂* = `אִישׁ נָכְרִי`; *dim₂* = `עִצֵּב`; *uru₃* = `נָצַר`, *en-nu-uĝ₃* = `נְצִירָה`; *zid* (of persons) = `אִישׁ אֱמֶת`; *si sa₂* = `יֹשֶׁר`; *zeb* = `עָרֵב`, *ku₇* = `מָתוֹק`, *zil₂* = `נָעִים`; *mu-ud-na* = `בֶּן־זוּג` / `בַּת־זוּג`; *gi₄-in* = `אָמָה` (was `שִׁפְחָה`, 2026-12-26); *ḫu-ru-um* = `נִבְעָר`; *lu₂-ki-inim-ma* = `עֵד`; *ḫi-li* = `חֵן` (= Akk. *kuzbu*, which project 1 renders `עֲגָבִים`: the Sumerian word is broader); *e₂-dub-ba-a* = `בֵּית הַלּוּחוֹת`.
 - The words `עוֹלָם`, `צֶדֶק` / `צַדִּיק`, `כְּסִיל` (without *lil₂*), `מָשָׁל` do not occur in the 500 lines. The project's own words: `2-משלים-שומריים/renderings.md`.
 
 **Project 3 (all 178 letter lines, 2026-10-21):**
@@ -125,7 +125,7 @@ The project's `2-משלים-שומריים/renderings.md` (21 rows added) binds.
 
 ## 10. 2026-12-23 harmonization (after Round 11)
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
-- *nitalam* `בת־זוג` (was `אשה`; = *mu-ud-na* B81, C5, C13): proverbs c1 A75. Kept: *dam tuku* `לקח אשה` (in D13 `נשא` would repeat *il₂*).
+- *nitalam* `בת־זוג` (was `אשה`; = *mu-ud-na* B81, C5, C13): proverbs c1 A75. *dam tuku*, kept then as `לקח אשה`, is `נשא אשה` since 2026-12-26.
 
 ## 11. Round 12 run 2 (2026-12-23): the proverb collections 4, 5, 8 and 13; project 4, Lu-diĝira's elegies (NAN, NAW)
 Fixed strings: each `project.md`. The corpus rules from them:
@@ -154,3 +154,5 @@ Fixed strings: each `project.md`. The corpus rules from them:
 - **Never in a line, beside §5:** `כרם`, `ערוגה`, `השומרים`, `קינאה` / `קנאות` but for the *qenû* family, `חידה`, `קדוש`.
 
 **2026-12-25 harmonization (after Round 13):** Sum. *su(g₆)* of a debt `שילם` (was `פָּרַע`): PROV A53 (B79 stays `יוחלף`). *asil(-la₂)* `רינה` (was `חדווה`, which is *giri₁₇-zal*'s): LUD 41. `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": PROV B18 (`reports/round-13/harmonization-batch-S.md`).
+
+**2026-12-26 harmonization (after Round 14):** Sum. *tuku* of a spouse `נשא` / `נישאה` (was `לקח`): proverbs c1 D13, D24, D43, c2 A141, A203; of sons `לקח` stays (D14, D44). *gi₄-in* `אָמָה` (was `שִׁפְחָה`; the dialect word of *geme₂*, as in the laments and the Marriage of Martu): c1 D101, c3 A92, c4 B21. *ĝešnimbar* `דקל` (was `תמר`, the fruit *zu₂-lum* and Akk. *gišimmaru*): LUD 48 (`reports/round-14/harmonization-batch-S.md`).

@@ -280,8 +280,8 @@
 <!-- proverb 4.51 -->
 ### B21
 `[ta]-⸢am₃⸣ ma-mu₂ gi₄-in-na-kam`
-> מה הוא חלומה של השפחה?
-- **פירוק:** `[ta]-⸢am₃⸣` ("מה הוא"); `ma-mu₂` "dream" ("חלומה"); `gi₄-in-na-kam` – *gi₄-in* "female slave" ("של השפחה").
+> מה הוא חלומה של הָאָמָה?
+- **פירוק:** `[ta]-⸢am₃⸣` ("מה הוא"); `ma-mu₂` "dream" ("חלומה"); `gi₄-in-na-kam` – *gi₄-in* "female slave" ("של האמה").
 
 ### B22
 `ta-am₃ sizkur₂ e-re sig₁₀ ki-in-na-kam`

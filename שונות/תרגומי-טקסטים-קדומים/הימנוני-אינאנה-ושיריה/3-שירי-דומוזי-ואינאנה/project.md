@@ -36,7 +36,7 @@ lines (fidelity, consistency, Hebrew), the quote checker (0 problems). `verify`:
 **Proposals for the corpus renderings**
 - *Flax cycle (DIA):* *gu sar-ra* `פשתת הערוגה`; *a-ma-i-ra-ta* `אחרי שתביא לי`; *ga-mu-ra-de₆* `אביא (אותה) לך` (= ENK 84–87); *ri* `*ישרה*` / `*שרויה*`,
   *NU-NU* `יטווה` / `טוויה`, *tab* `ישזור` / `שזורה`, *ze₂-ze₂* (= *dun*) `ימתח לשתי` / `מתוחה לשתי`, *tuku₅* `יארוג` / `ארוגה`, *dan₃* `ינקה` / `מנוקה`;
-  *gu* `פשתה` / *gada* `פשתן`; *gu-bi ma-a-ra a-ba-a …* `הפשתה ההיא – לי – מי …?`; *ḫe₂-da-an-nu₂* `ישכב עמך!`; *mi₂ (zid) na-mu-e* `בטיפוח (נאמן)
+  *gu* `פשתה` / *gada* `פשתן`; *gu-bi ma-a-ra a-ba-a …* `הפשתה ההיא – לי – מי …?`; *ḫe₂-da-an-nu₂* `ישכב עמך!`; *mi₂ (zid) na-mu-e* `בחיבה (נאמנה)
   אכן אומר` (= Angim 109).
 - *Address:* *šeš i-bi₂ sag₉-sag₉-ĝu₁₀* `אח, נאה־העין שלי`; *ĝen nin₉ ki aĝ₂-ĝu₁₀* `לכי, אחותי האהובה`; *ka lal₃ ama-na-ĝu₁₀* `פי־הדבש של אִמָּהּ – שלי`;
   *sag₉-ga ama-na-ĝu₁₀* `הַנָּאֶה של אמו – שלי` (vocalize: unvocalized `הנאה` is "pleasure"); *lal₃ ama ugu-na-ĝu₁₀* `דבש אִמָּהּ יולדתה – שלי`; *ze₂-ba
@@ -270,7 +270,7 @@ By kind: person / gender 9; copula, mood 5; brackets 5; omission 1; case, syntax
 - 13: indicative in DIF 14–16. 15: C7 `היכנס אליי`; C12 `אשכיבך`, the same chain as C11 (*mu-e-…-en*). 16: *la-ba-ni-ib-gu₇* ḫamṭu (D7, D9 and D13 have the *marû* ending), D21 stays open.
 - 17: DIP B31, the copula *-kam*: a statement, not a command. 18: `שדה השמים`, beside `ספינת השמים` (B20), and C9 "she", marked in the note. 19: "you" in DIR 7–8 (above).
 - 22: "she spreads for him": *mu-un-na-* is "to him" in 30–32 too. 21, first half: `אִילוּ … משמיעה` in DIB1: the subject is the ewe, as ETCSL has it. IDA's decision 8: the note of DID1 11 corrected (the rushes, not the bed, are purified with cedar).
-- *mi₂ … dug₄* is a split by sense: `בטיפוח דיבר / אמר` of speech (DIA, DIF 4, 35), `טיפח` where the gloss has *likanniam* and the object is food (DIC1).
+- *mi₂ … dug₄* is a split by sense: `בחיבה דיבר / אמר` of speech (DIA, DIF 4, 35), `טיפח` where the gloss has *likanniam* and the object is food (DIC1).
 
 **Open points**
 - 12: DIO 11 ("womb", "mother", to a man?): the signs are clear, the addressee is not. 14: DIJ: what joins the mourning, the en-ship and the singers is our reading; *nu-u₆-di* as before. 20: *ga-ga-ĝu₁₀*: no second occurrence in the folder.

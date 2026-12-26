@@ -46,7 +46,7 @@ Round 14 run 4 (2026-12-26). Corpus rules: `../corpus.md`, `../renderings.md` (�
 | *ku₆-da* | *דגי־קוּדָה* | NSJ only | NSJ 334, 343 |
 | *igira₂* | אנפה (f.) | §8.3 | HRT |
 | *niĝ₂-bun₂-na* | צב | §8.3 | HRT |
-| *kiĝ₂-tur* | הַקִּיגְטוּר | opaque (Lugalbanda 393; NSA 43 has `הַקִּינְטוּר`); "toad" is ORACC's proposal | HRT 29, 77 |
+| *kiĝ₂-tur* | הַקִּיגְטוּר | opaque (as Lugalbanda 393; the copper instrument of NSA 43 is spelled alike); "toad" is ORACC's proposal | HRT 29, 77 |
 | *akan-ne₂*; *ubur-re*; *kiši₆-bar* | ציפור־הָאַכַּנִּי; ציפור־הָאוּבּוּרִי; ציפור־הַכִּישִׁיבַּר | opaque; they take the fish | FSH C2, C4, C7 |
 | *ki-ib* | ציפור־הַקִּיבּ | canon (Lugalbanda 159) | FSH C10 |
 | *tum₁₂* | יונה | plain | FSH 43 |

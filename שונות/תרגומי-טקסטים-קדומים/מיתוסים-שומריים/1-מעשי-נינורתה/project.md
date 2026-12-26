@@ -30,7 +30,7 @@ occurrence only).
 ### Refrains, speech formulas, epithets (LUG 1–376)
 | Sumerian | Hebrew (fixed string) | Lines |
 |---|---|---|
-| *šar₂-ur₃-e an-ta lugal-bi-ir gu₃ mu-na-de₂-e* | `שָׁרוּר – מן השמים – פונה אל מלכו:` | 23 (309 with *mi₂ zid-de₃-eš … dug₄*: `שרור – מן השמים – אל מלכו בטיפוח נאמן אומר:`) |
+| *šar₂-ur₃-e an-ta lugal-bi-ir gu₃ mu-na-de₂-e* | `שָׁרוּר – מן השמים – פונה אל מלכו:` | 23 (309 with *mi₂ zid-de₃-eš … dug₄*: `שרור – מן השמים – אל מלכו בחיבה נאמנה אומר:`) |
 | *šar₂-ur₃-e en {d}nin-urta-ra gu₃ mu-na-de₂-e* | `שרור פונה אל האדון נינורתה:` | 121 (192 the subject only) |
 | *X Y-ra gu₃ mu-na-de₂-e* (any speaker) | `X פונה אל Y:` (the canon formula, the verb before `אל`) | 186, 196 |
 | *{d}nin-urta en dumu {d}en-lil₂-la₂* | `נינורתה, האדון, בן אנליל` | 59, 153, 267, 299 |

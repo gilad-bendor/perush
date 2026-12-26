@@ -12,7 +12,7 @@ Words used only in this project (the corpus `../renderings.md` binds first). Tab
 | *en₃ tar* | `שָׁאַל (לשלום)` | ↔ בראשית לז:יד | | LUD 6; ABA 6; INA 8, 16 |
 | *ušbar* (wife's side) | `חָם` | ↔ בראשית לח:יג | decision 5 | LUD 14 |
 | *gug*; *du₈-ši-a*; *nagga*; *an-ta-sur-ra*; *za-gin₃*; *ĝiš-nu₁₁-gal* | `אֹדֶם`; `דּוּשִׁיָּה`; `בְּדִיל`; `אַנְטַסוּרָה`; `סַפִּיר`; `בַּהַט` | *za-gin₃* [equivalent] ↔ שמות כד:י; יחזקאל א:כו; איוב כח:ו | *za-gin₃* = `סַפִּיר` (harmonization 2026-10-21; was `לָזוּרִית`) | LUD 24–30; SAM 14–15 |
-| *lu-lim*; *ĝišnimbar*; *zu₂-lum*; *li*; *u₃-suḫ₅*; *taškarin* | `יַחְמוּר`; `תָּמָר`; `תְּמָרָה`; `בְּרוֹשׁ`; `אֹרֶן`; `תְּאַשּׁוּר` | *li* [cognate via *burāšu*] | decision 3 | LUD 22, 36, 39, 48, 49 |
+| *lu-lim*; *ĝišnimbar*; *zu₂-lum*; *li*; *u₃-suḫ₅*; *taškarin* | `יַחְמוּר`; `דקל` (was `תָּמָר`, 2026-12-26); `תְּמָרָה`; `בְּרוֹשׁ`; `אֹרֶן`; `תְּאַשּׁוּר` | *li* [cognate via *burāšu*] | decision 3 | LUD 22, 36, 39, 48, 49 |
 | *ḫi-li*; *ku₇*; *la-la*; *i-si-iš*; *asil* | `חֵן`; `מָתוֹק`; `עֹנֶג`; `רִנָּה`; `רִנָּה` (2026-12-25; was `חֶדְוָה`) | *la-la* = *lalû* | decision 2 | LUD |
 | *arḫuš* | `רַחֲמִים` / `רֶחֶם` | [cognate via *rēmu*] ↔ ישעיהו מט:טו | | LUD 52B |
 | *tukum-bi X an-na-kam* | `אִם רְצוֹן X הוּא` | ↔ אסתר ה:ד | decision 4 | URS 11; INA 19 |

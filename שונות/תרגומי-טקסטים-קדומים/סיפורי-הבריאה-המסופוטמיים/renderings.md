@@ -113,7 +113,7 @@ These are the decisions that matter most for the comparison. Each has its tag; i
 | *ṣalmu* | צֶלֶם | [cognate] ↔ `בְּצַלְמֵנוּ` (א:כו–כז) | V 75: the images of the eleven monsters set at the Apsû gate as a "sign". |
 | *ittu* | אוֹת | [cognate] ↔ `לְאֹתֹת` (א:יד); `אוֹת הַבְּרִית` (ט:יב–יג) | |
 | *ḫepû* "to split, break" | בִּקַּע | [equivalent] | IV 101, 137. Cf. תהלים עד:יג–טו; ז:יא `נִבְקְעוּ`. |
-| *parāsu* "to separate, cut off; decide"; *purussû* | הִפְרִיד; גָּזַר; גְּזֵרָה | [equivalent] ↔ `וַיַּבְדֵּל` (א:ד, ז) | Not `הִבְדִּיל`, which would pre-empt the comparison; Akkadian has no cognate of בדל. |
+| *parāsu* "to separate, cut off; decide"; *purussû* | הִפְרִיד; גָּזַר; of a decision הִכְרִיעַ; הַכְרָעָה (= Sum. *eš-bar*; were `גָּזַר`, `גְּזֵרָה` until 2026-12-26) | [equivalent] ↔ `וַיַּבְדֵּל` (א:ד, ז) | Not `הִבְדִּיל`, which would pre-empt the comparison; Akkadian has no cognate of בדל. |
 | *zâzu* "to divide, apportion" (D *uzaʾʾiz*) | חִלֵּק | [equivalent] ↔ `בְּהַנְחֵל עֶלְיוֹן גּוֹיִם` (דברים לב:ח) | VI 39–46: Marduk divides the Anunnakkū between heaven and earth. |
 | *mišlu* "half" | מַחֲצִית | | IV 138, V 62: half of Tiāmat. |
 | *šamû* / *šamāmū* | שָׁמַיִם | [cognate] | *šamāmū* is poetic; the apparatus says which. |
@@ -400,3 +400,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 - *silim-eš₂ dug₄ / e / di* (and *silim* without *-eš₂* where no one is addressed) `"בריא!" אמר`: praise, a fixed cry, not inflected for gender; bare *silim(-ma)* said to someone is a greeting, `שלום`; `שיבח` is only *iri … me*'s (Anzud 97–98, NG 62): Enki and the World Order 61, 87 (were `שלום כאמת אומר`; 39 is a greeting and keeps `שלום`), Summer and Winter 113 (was `'שלם'`).
 
 **2026-12-25 harmonization (after Round 13):** *ḫiāṭu* `חקר` in every corpus (was `בדק`): Enūma eliš IV 141. So *šeʾû*, which had `חקר` in this poem alone, takes `ביקש`, the word of every other corpus (and of IV 83): I 60 (was `תר אחר`), II 81, 86, 105, 110, III 5 (`לבקש (דרך)`), IV 66. `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": I 133, II 19, III 23, 81, V 81 (and the fixed passage of the project's §2); Enki and Ninmaḫ 17. *a₂-dam*, plural `נָווֹת` (was `נוויות`): Grain and Sheep 15 (`reports/round-13/harmonization-batch-S.md`).
+
+**2026-12-26 harmonization (after Round 14):** *purussû* / *parāsu* of a decision and Sum. *eš-bar* `הכרעה` / `הכריע` (was `גזרה` / `גזר`; as Maqlû, the hymns and the laments): EE V 125, 127, VI 81, VII 100 (= Maqlû II 82); the Song of the Hoe 33; EWO 18, 19, 43, 85. *parāsu* "cut off, separate" and *nam tar* `גזר גורל` stay. *mi₂ zid … e* of speech `בחיבה נאמנה` (was `בטיפוח של אמת`): EWO 134, 186; `דברי חיבה` (was `טיפוח`): Summer and Winter 263. Of an act, `טיפח` / `טיפוח של אמת` stays: EWO 3, 77; Farmer 84; H&P 129; S&W 231 (`reports/round-14/harmonization-batch-S.md`).
