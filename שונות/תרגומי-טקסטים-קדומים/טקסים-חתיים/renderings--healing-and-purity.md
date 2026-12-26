@@ -302,6 +302,62 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 ### From the review of TU, PK, AL (R3, 2026-12-26)
 - DUMU-*latar* `לידת ילדים`; *anda kiššan memai* `ועל כך … אומרת כך:`; *neku-* `הערב ירד`; *namma=pat* `ועוד פעם`; *uddananza* `על ידי דבר` (the forms in *-anza* are "by, from", not a subject); TI-*nuan ḫark-* `החזיק חי`.
 
+## L6. Merged from translator 4 (ZR, AB, TA, UR; 2026-12-26; accepted; counted strings: `9-…/proposals-ZR.md` §3)
+
+### Rulings
+| Hittite | Hebrew | First copy | Note |
+|---|---|---|---|
+| {D}AMAR.UTU, {D}*Šantaš* | `שַׁנְתָּא` | ZR 33, 99 | |
+| {D}*Innarawant-*; Luw. {D}*Annarummienzi* | `הָאִינַּרַוַנְתָּשׁ`; `האַנַּרוּמִּינְזִי` | ZR 37; 99 | the first is a plural in Hebrew in every copy |
+| *kēlu-*, pl. | `קֵילוּ`, `הקֵילוּאִים` | ZR 6, 25 | AS 103 has `הַקִּילָאוּוָה(?)` for *kilāuwaš*: the same word (gen. pl.), to be aligned |
+| *ḫarrant-* of a year; *akkiškittari* | `מקולקלת`; `(אנשים) מתים` | ZR 2, 3 | AS 102, UH 2. *mān* opens the rite: `כאשר` (AS 102 `אם`) |
+| *walḫ-* + peg | `מכה` | ZR 18, 20 | AL 127 |
+| *zanuwant-* of a flour dish | `מבושלת` | ZR 19 | one lemma, though HPM "gebacken" |
+| *ḫuišu-* of liver and heart | `חי` | ZR 53, 61 | SG 1:174 |
+| *wāk-*; *paš-*; *puri-* "lip"; {GIŠ}*puri-* "tray" | `נשך`; `בלע`; `שפה`; `הפּוּרִי` | ZR 55, 58, 57, 29 | two words *puri-* |
+| *ḫimma-* of an act | `*חיקוי*` | ZR 56 | of an object `דגם` (D8, D12): by sense |
+| *tiya-* + gate; Luw. *ta-* | `פסע` | ZR 63, 97; 101 | the Luwian line repeats the Hittite request |
+| *arḫa ad-* | `אכל עד תום` | ZR 90, 93 | AM 259 |
+| *arḫa parš-* | `פורר` | ZR 81 | L1 |
+| *parā ištapp-*; *kurk-* | `סגר בחוץ`; `שמר` | ZR 114–115 | |
+| AWĀT {m}X | `דְּבַר X` | ZR 117 | vocalized: a bare `דבר` in a plague text is heard "pestilence" |
+| *ḫatta-*, mp. 3pl | `דוקרים` | ZR 48 | |
+| EME | `לשון` | AB 2 | a footnote at AB 2; never "slander" |
+| TUKU.TUKU-*aš* / SIG₅-*ui* {GIŠ}*paddur* | `פדור הזַּעַם` / `הפדור הטוב` | AB 49 / 51 | `כעס` is reserved |
+| *tuḫšanna-*, *ḫuittiyanna-* | plain present | AB 29, 35 | the iterative stem is in the פירוק |
+| *kaliliyant-*; *tarašganiyauwant-*; *šēḫuganiyauwant-* | `*קשור*`; `*מלא ריר*`; `*רטובים משתן*` | AB 62–63 | HPM; the last two have question marks there |
+| *immiyul*; ŠÀ.GAL; *mudan-*; *etri-* | `בליל`; `מספוא`; `*פסולת*`; `מאכל` | AB 78 | TP 38.8 has `המספוא` for *imiul*: here both words stand in one line |
+| *waḫnu-* "turn (evil into good)" | `הפך` | AB 156 | elsewhere `סובב`; by sense |
+| *lē daranza* | `אַל *ייאמר*` | AB 150–153 | crux |
+| *šamešiya-* | `*עישן*` | AB 168 | UL 2:86 has the reserved `הקטירה` |
+| *nink-* "drink one's fill" | `רווה` | TA 16 | the same Hebrew as *ḫaššikk-* (MA1 37); IN 12.3 has `ישתכר` for drunkenness |
+| *palwai-* | `הריע` | TA 38, 53 | UL 3.1:259; HPM "schreit" |
+| *menaḫḫanda* + strewing | `מנגד` | TA 33–34, 48–49 | ZR 14, 83 `כנגד` |
+| *nekuz meḫur* | `עת הערב` | TA 35, 50 | L4 `בעת הערב` |
+| *taruppiya-*; *kuwakuwark-*; *parai-* + fire | `שזר`; `חתך לחתיכות`; `נפח` | UR 3, 7, 16' | |
+
+### Things
+| Hittite | Hebrew | Line |
+|---|---|---|
+| *ḫuppali-*, *ḫazziul*, *šišai-*, *šāša-*, *alēšša*, *ḫariyanti-*, *kuggulla-* | `חוּפַּלִּי`, `חַזִּיּוּל`, `שִׁישַׁי`, `שָׁאשָׁה`, `אַלֶשָּׁה`, `חַרִיַּנְתִּי`, `קוּגוּלָּה` | ZR 7–19 |
+| *kariulli-*; {GIŠ}GÌR.GUB; {NA₄}*kunkunuzzi-* | `ברדס`; `מדרס־רגליים`; `אבן־בזלת` | ZR 8–9 |
+| {GIŠ}ŠENNUR; {GIŠ}MA.NU; {GIŠ}*ḫaḫḫal-* | `עוזרר` (HL2); `עץ־מָנוּ` (the Sumerian texts); `ענף־שיח` | ZR 16, 17, 22 |
+| {GIŠ}*ašara-*; *ḫuwallari-*; *wašši-* | `(כלי־עץ) אַשַׁרָה`; `חוּוַלַּרִי`; `תרופה` | ZR 23–24 |
+| *ateš(ša)-*, PĀŠU | `גרזן` | ZR 27, 47 |
+| DUG.KA.GAG(.NAG); {GI}A.DA.GUR | `כַד־קָגָג`; `קנה־שתייה` | ZR 30–31 |
+| *ḫupra-*, Luw. *ḫuppar-*; *lulaḫi-* | `*גלימות*`; `לוּלַחִי` | ZR 39, 100 |
+| {GIŠ}*šuruḫḫa-*; UR.BAR.RA-*ili* | `שׁוּרוּחָּה`; `כזאב` | ZR 96, 88 |
+| Luw. *zaganin dūinin*, *ḫūinaimman* | `זַגַנִין דּוּוִינִין`, `חוּאִינַאימַן` | ZR 103, 107 |
+| {GIŠ}*pattar*; {GIŠ}*paddur* | `סל`; `פַּדּוּר` | AB 19, 25 |
+| *ašara-*; *ištagga-*; *ḫanzana-*; *ḫāš-* | `צמר־אַשַׁרָה`; `מיתר`; `חַנְזַנָה`; `אֵפֶר` | AB 36–46 |
+| {A.ŠÀ}*mariyana-* | `שדה־מָרִיַּנָה` | AB 74 |
+| *gullanti-*; *šuḫmili-*; *ḫurla-* | `*חלול*`; `*איתן*`; `*גרון*` | AB 120, 96, 145 |
+| *gapart-*; {TU₇}*mari-* | `גַּפַּרְטָה`; `תבשיל־מָארִי` | AB 170, 112 |
+| MÁŠ.TAR-ŠU | `גְּדִי שלו` | TA 4 |
+| {GIŠ}*irḫuit-*; IN.NU.DA | `(סל) אִירְחוּאִיט`; `תבן` | TA 36, 33 |
+| *šimmallu* | `שִׁימַּלּוּ` | UR 18' |
+
+
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
