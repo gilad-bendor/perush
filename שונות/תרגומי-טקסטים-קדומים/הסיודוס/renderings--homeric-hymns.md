@@ -412,3 +412,7 @@ Names: דְּרָקָנוֹן, אִיקָרוֹס, תִיאוֹנָה, הטִּ�
 ### 11.6 From the four reviewers (they override 11.1–11.5)
 κέδνʼ εἰδυῖα יודעת־ההגון (DM, AP, AF); διαμπερές, of time, בלי הפסק (AP 485, AF 209, 248); ἐπιείκελος ἀθανάτοισι דמוי בני־האלמוות; ἐννεσίη הדרכה; ἐπηετανός שבשפע; νοέω, of seeing, הבחין; ὀνοτάζω זלזל; ἀναλύω שחרר (HR 258); κατόπτης עד־ראייה; νεοθηλής רענן;
 τεκμαίρομαι + infinitive קבע (AP 285); πυνθάνομαι נודע ל־; κυλίνδομαι התגלגל; ἀοιδαί, plural, שירים; ἀχέω השמיע; τελεσφόρον εἰς ἐνιαυτόν עד מלאת השנה המשלימה; ἐσσυμένως בחיפזון; ἀγακλειτός נודע לתהילה; γενεή "birth, descent" מוצא (HR 59), else דור.
+
+### 11.7 From the last reader (they override 11.1–11.6)
+ἄγε, ἄγετε אבל הָבָה; the two parts of the year ואת השניים; μογοστόκος מביאת־צירי־הלידה; φρονέω + infinitive בדעתי; παλαιγενής רב־ימים; ἀνάγκῃ תחת הכרח; ἔολπα "I suppose" אני משערת; μῆνις חרון; μινύθω of a person נמק; πῖσος כרים לחים; κύντερος אכזרי ככלב; ἀντί + genitive "instead of" במקום; χλωρός of honey טרי.
+Always vocalized: הַזִּקְנָה (old age), מְרַצֶּה, מַטֶּה, מַפְרֵט, שְׁלֵמִים (of hecatombs), מַשְׂאֵת, הַמַּשְׂאוֹת, מֵי סְטִיקְס. The whole list of misheard words: `review-last-reading--hymns.md`; the bare forms are traps in `hesiod_tools.py` (`MISHEARD`).
