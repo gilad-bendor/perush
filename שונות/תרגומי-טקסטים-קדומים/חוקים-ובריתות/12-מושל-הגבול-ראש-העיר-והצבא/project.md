@@ -19,7 +19,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 - **BG 39: the governor goes to the towns to judge**, and the slave, the slave woman and the woman alone(?) are named among those whose case he must hear.
 - **BG 34: an old standing stone that nobody has looked after is to be checked and set up**, and its old offering made; Exod 23:24 orders such stones broken.
 - **BG 30–35**: the king's officer counts priests, repairs houses of gods, lists cult vessels, and sees that the springs, mountains and rivers that have an offering get it; a spring without one is visited too (35.3–35.4).
-- **TM**: the city's seal on the great gate is examined every morning, and the keys go back to the mayor's house (§5); a dead man found in the town is the fault of the commissioner who did not go round (§8; cf. Deut 21).
+- **TM**: the city's seal on the great gate is examined every morning, and the locks go back to the mayor's house (§5); a dead man found in the town is the fault of the commissioner who did not go round (§8; cf. Deut 21).
 - **MI**: the army is to obey the man the king appoints as it obeys the king (3.6, 4.3; Josh 1:17); a man who runs away on the road is handed over to the palace (1.4), where Deut 20:8 sends the fearful home.
 
 ## Proposals
@@ -67,7 +67,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 | 33.10 | [divergence] | דברים כג:טז | `לֹא תַסְגִּיר עֶבֶד אֶל אֲדֹנָיו` (דברים כג:טז) – כאן הבורח מוחזר, ובו ביום. |
 
 ### Translator, MI (2026-12-26; 45 lines)
-**Fixed strings:** `וכאשר ימות האויב, או שתוסדר המלאכה` (3.1, 5.3); `(ו)הילחמו באויב *בנחרצות*!` (2.2, 4.4); `עִמְדוּ בה!` (2.3, 5.1); `והיא תהיה מלאכה שמורה לעתיד!` (2.4, 5.2); `וכל הצבא יהיה שומע לו!` (3.6, 4.3); `אני, שִׁמְשִׁי` with a verb in the 1st person, `שִׁמְשִׁי` alone with the 3rd; `בנפש שלמה` (5.2, 6.4; divided over 2.3–2.4); `אשלח הלאה` (3.2, 5.4), `אשאיר בחיל־המצב` (3.2, 5.5).
+**Fixed strings:** `וכאשר ימות האויב, או שתוסדר המלאכה` (3.1, 5.3); `(ו)הילחמו באויב *בנחרצות*!` (2.2, 4.4); `עִמְדוּ בה!` (2.3, 5.1); `והיא תהיה מלאכה שתישמר לעתיד!` (2.4, 5.2); `וכל הצבא יהיה שומע לו!` (3.6, 4.3); `אני, שִׁמְשִׁי` with a verb in the 1st person, `שִׁמְשִׁי` alone with the 3rd; `בנפש שלמה` (5.2, 6.4; divided over 2.3–2.4); `אשלח הלאה` (3.2, 5.4), `אשאיר בחיל־המצב` (3.2, 5.5).
 **New (Hittite → Hebrew):** {LÚ}SIG₅ `קצין` (1.1, 1.3; D1 left it open); *laḫḫima-* `*סיור*`; *appezzi- antuwaḫḫa-* `אדם פשוט`; *munnai-* `הסתיר`; ÉRIN.MEŠ ANŠE.KUR.RA `אנשי הצבא (ו)הסוסים` (as PP); *ḫuda-* `מוכנות`; *karši* with fighting `*בנחרצות*` (`בגלוי` of speech); *wetummar* `בנייה`; *zaluganu-* `עיכב`; *kurur ḫark-* `החזיק באיבה`; *arḫa ariya-* `שאל באות`; *zammurai-* `פגע בכבוד`; *kattan tiya-* `עמד לצד`; *genzu ḫark-* `יש ל… רחמים`; *ḫaššannašši-* `בן משפחתו`; *pankunašši-* `בן שבטו`; *kaenant-* `מחותן` (HL); *maniyaḫḫiyatt-* `מנה`; *kinai-* `*בירר*`.
 **Same as BG:** `דין עליון` / `תחתון` (8.3–8.4 = BG 38.3–38.4), `חבר`, `הסדיר`, `העביר`, `אדון הַמִּצְפֶּה`.
 **Cruxes:** 1.1 *laḫḫimaš*; 1.2–1.3 (what he must not take); 3.3–3.4 (TLHdig's restoration "to do … for the gods"); 4.2 *kuit* ("what" or "because"); 5.4 *arḫa ariyami*; 6.1 *peran arḫa peḫutezzi* ("brings out", of a word; or leads away); 8.1–8.3 (all these datives and genitives depend on "let no one do it"); 9.3 *zi-ia-du*.

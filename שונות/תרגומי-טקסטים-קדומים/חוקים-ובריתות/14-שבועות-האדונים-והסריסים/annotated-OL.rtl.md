@@ -19,7 +19,7 @@
 `ku-iš-ma-at Ú-UL me-ma-⸢i⸣ GAM-an NÉ-EŠ DINGIR-LIM GAR-ru`
 > ומי שלא יאמר זאת – תחת שבועת הָאֵל יונח!
 - **פירוק:** `ku-iš-ma-at` – kui- "who" + =at "it" ("ומי ש… זאת"); `Ú-UL me-ma-⸢i⸣` – UL "not" + memai- "say", pres. 3sg ("לא יאמר"); `GAM-an NÉ-EŠ DINGIR-LIM GAR-ru` – katta(n) "under" + NĪŠ DINGIR-LIM "oath of the god" + ki- "be placed", imp. 3sg ("תחת שבועת האל יונח").
-- **הערות:** "תחת שבועת הָאֵל יונח" הוא הפזמון של החיבור.
+- **הערת שוליים:** הפזמון של החיבור: המעשה מונח תחת השבועה, והאלים שנשבעו בהם מענישים עליו (השוו 9.10, 10.11, 11.6).
 
 ## § 2 – מי שאינו בא לעזרת המלך
 
@@ -75,8 +75,8 @@
 
 ### 3.3
 `IŠ-TU MUNUS.LUGAL ḫa-aš-ša-an-te-eš nu šu-um-ma-aš BE-LU{ḪI.A} a-pa-⸢a-at⸣`
-> נולדו מן המלכה, – (אם) לכם, האדונים, את (הדבר) ההוא
-- **פירוק:** `IŠ-TU MUNUS.LUGAL ḫa-aš-ša-an-te-eš` – IŠTU "from" + MUNUS.LUGAL "queen" + ḫaš- "bear", part. nom. pl. ("נולדו מן המלכה"); `šu-um-ma-aš BE-LU{ḪI.A}` – šumaš "to you" + BĒLU "lord", pl. ("לכם, האדונים"); `a-pa-⸢a-at⸣` – apā- "that", n. ("את ההוא").
+> נולדו מן המלכה, – (אם) לכם, האדונים, דבר כזה
+- **פירוק:** `IŠ-TU MUNUS.LUGAL ḫa-aš-ša-an-te-eš` – IŠTU "from" + MUNUS.LUGAL "queen" + ḫaš- "bear", part. nom. pl. ("נולדו מן המלכה"); `šu-um-ma-aš BE-LU{ḪI.A}` – šumaš "to you" + BĒLU "lord", pl. ("לכם, האדונים"); `a-pa-⸢a-at⸣` – apā- "that", n. ("דבר כזה").
 
 ### 3.4
 `[k]u-wa-at-ka₄ ku-iš-ki me-ma-i DUMU{MEŠ} EN{MEŠ}-ia-wa-an-n[a-aš]`
@@ -128,8 +128,8 @@
 
 ### 4.2
 `⸢na-aš-ma DUMU⸣ {*MUNUS*}NAP-TAR-TI ku-iš-ki a-pa-a-at me-ma-i`
-> או בן כלשהו של אשת־משנה, יאמר את (הדבר) ההוא:
-- **פירוק:** `⸢na-aš-ma DUMU⸣ {*MUNUS*}NAP-TAR-TI ku-iš-ki` – našma "or" + DUMU "son" + NAPTARTU "secondary wife" + kuiški "some" ("או בן כלשהו של אשת־משנה"); `a-pa-a-at me-ma-i` – apā- "that", n. + memai- "say", pres. 3sg ("יאמר את ההוא").
+> או בן כלשהו של אשת־משנה, יאמר דבר כזה:
+- **פירוק:** `⸢na-aš-ma DUMU⸣ {*MUNUS*}NAP-TAR-TI ku-iš-ki` – našma "or" + DUMU "son" + NAPTARTU "secondary wife" + kuiški "some" ("או בן כלשהו של אשת־משנה"); `a-pa-a-at me-ma-i` – apā- "that", n. + memai- "say", pres. 3sg ("יאמר דבר כזה").
 
 ### 4.3
 `am-mu-uk-⸢ka₄⸣-wa-za Ú-UL DUMU EN-KA nu-wa am-mu-uk`
@@ -152,9 +152,9 @@
 
 ### 5.1
 `[na-aš]-⸢ma⸣-kán ŠA {D}UTU-ŠI ḪUL-lu ŠEŠ {D}UTU-ŠI ku-iš-ki`
-> או אם את רעת שִׁמְשִׁי אח כלשהו של שִׁמְשִׁי,
-- **פירוק:** `[na-aš]-⸢ma⸣-kán` – našma "or" ("או"); `ŠA {D}UTU-ŠI ḪUL-lu` – ŠA "of" + "My Sun" + idalu- "evil, harm" ("רעת שמשי"); `ŠEŠ {D}UTU-ŠI ku-iš-ki` – ŠEŠ "brother" + "My Sun" + kuiški "some" ("אח כלשהו של שמשי").
-- **הערות:** "רעת שִׁמְשִׁי" – רעה המכוונת נגדו.
+> או אם ברעת שִׁמְשִׁי אח כלשהו של שִׁמְשִׁי,
+- **פירוק:** `[na-aš]-⸢ma⸣-kán` – našma "or" ("או"); `ŠA {D}UTU-ŠI ḪUL-lu` – ŠA "of" + "My Sun" + idalu- "evil, harm" ("ברעת שמשי"); `ŠEŠ {D}UTU-ŠI ku-iš-ki` – ŠEŠ "brother" + "My Sun" + kuiški "some" ("אח כלשהו של שמשי").
+- **הערת שוליים:** "רעת שִׁמְשִׁי" – רעה המכוונת נגדו. כך גם דבר "רע" או "פסול" "של המלך" (22, 23, 26).
 
 ### 5.2
 `[MUNUS.LUGA]L ḫa-aš-ša-an-za na-aš-ma ŠEŠ DUMU{MEŠ} {MUNUS}NAP-TAR-TI`
@@ -168,7 +168,7 @@
 
 ### 5.4
 `GAM-an ḫar-zi na-at ša-ak-ki! ke-e-da-ni-ma-za-kán`
-> יחזיק, וההוא יידע זאת, אך *מול*
+> יחזיק, וההוא, (האחר), יידע זאת, אך *מול*
 - **פירוק:** `GAM-an ḫar-zi` – katta ḫark- "hold with", pres. 3sg ("עם … יחזיק"); `na-at ša-ak-ki!` – =at "it" + šak- "know", pres. 3sg ("יידע זאת"); `ke-e-da-ni-ma-za-kán` – ka- "this", d.-l. + =ma "but" ("אך"; "הזאת", בשורה הבאה).
 - **הערות:** "ההוא" – מי ששיתפו אותו ברעה, ושתק.
 
@@ -249,12 +249,12 @@
 `nu ki-i me-ma-i EGIR-an-wa-mu ti-[ia(-)`
 > ואת זה הוא יאמר: "*עֲמֹד* מאחוריי […]
 - **פירוק:** `ki-i me-ma-i` – ka- "this", n. + memai- "say", pres. 3sg ("ואת זה יאמר"); `EGIR-an-wa-mu ti-[ia(-)` – EGIR-an "behind" + =mu "me" + tiya- "step, stand", the form is lost ("עמוד מאחוריי").
-- **הערות:** "לעמוד מאחורי" אדם – לתמוך בו.
+- **הערת שוליים:** "לעמוד מאחורי" אדם – לתמוך בו. כך גם ב־12.6–12.7.
 
 ### 9.5
 `a-pa-a-aš-ma a-pa-a-at me-ma-i EGIR-a[n-wa`
-> וההוא יאמר את (הדבר) ההוא: "*מאחוריך* […]
-- **פירוק:** `a-pa-a-aš-ma` – apā- "that one", nom. ("וההוא"); `a-pa-a-at me-ma-i` – apā- "that", n. + memai- "say", pres. 3sg ("יאמר את ההוא"); `EGIR-a[n-wa` – EGIR-an "behind" + -wa ("מאחוריך").
+> וההוא יאמר דבר כזה: "*מאחוריך* […]
+- **פירוק:** `a-pa-a-aš-ma` – apā- "that one", nom. ("וההוא"); `a-pa-a-at me-ma-i` – apā- "that", n. + memai- "say", pres. 3sg ("יאמר דבר כזה"); `EGIR-a[n-wa` – EGIR-an "behind" + -wa ("מאחוריך").
 
 ### 9.6
 `Ú-UL ti-ia-mi ḫa-an-ti-ia-wa-aš-ši-[kán]`
@@ -301,7 +301,7 @@
 
 ### 10.4
 `IŠ-TU KUR {URU}lu-uk-ka₄-a nu ZAG še-ek-kán-te-et`
-> מצד ארץ לוּקָּה: את הגבול – בנפש יודעת,
+> מצד ארץ לוּקָּה: את הגבול, בנפש יודעת,
 - **פירוק:** `IŠ-TU KUR {URU}lu-uk-ka₄-a` – IŠTU + KUR "land" + Lukka ("מצד ארץ לוקה"); `ZAG` – ZAG "border" ("את הגבול"); `še-ek-kán-te-et` – šak- "know", part. instr. ("יודעת").
 
 ### 10.5
@@ -340,7 +340,7 @@
 `na-an-kán ku-u-uš DINGIR{MEŠ} ar-ḫa ḫar-ni-in-kán-du`
 > הָאֵלִים האלה ישמידו אותו כליל!
 - **פירוק:** `na-an-kán` – =an "him" ("אותו"); `ku-u-uš DINGIR{MEŠ}` – ka- "this", nom. pl. + DINGIR "god", pl. ("האלים האלה"); `ar-ḫa ḫar-ni-in-kán-du` – arḫa ḫarnink- "destroy utterly", imp. 3pl ("ישמידו … כליל").
-- **הערות:** "אותו" – כנראה האדון שהניח לאיש לעבור, אף שלפני כן נאמר לו "אתה".
+- **הערת שוליים:** "אותו" – כנראה האדון שהניח לאיש לעבור, אף שלפני כן נאמר לו "אתה".
 
 ## § 11 – מי שנמלט מן המלך
 
@@ -370,6 +370,7 @@
 > וישים את ההוא לימין, ואת שִׁמְשִׁי ישים לשמאל, –
 - **פירוק:** `⸢a⸣-pa-a-an` – apā- "that one", acc. ("את ההוא"); `ZAG-na da-a-i` – ZAG "right", all. + dai- "put", pres. 3sg ("ישים לימין"); `{D}UTU-ŠI-ma` – "My Sun" ("ואת שמשי"); `GÙB-⸢la da-a-i⸣` – GÙB "left", all. + dai- "put" ("ישים לשמאל").
 - **הקבלה:** [equivalent] קהלת י:ב – `לֵב חָכָם לִימִינוֹ וְלֵב כְּסִיל לִשְׂמֹאלוֹ` (קהלת י:ב): בשתי הלשונות הימין הוא הצד הטוב, והשמאל – הרע.
+- **הערת שוליים:** הימין הוא הצד הטוב, והשמאל – הרע; "פסול" (22, 23) הוא בחתית "שמאלי".
 
 ### 11.6
 `na-an-kán ku-u-uš DINGIR{MEŠ} ḫar-ni-in-kán-du!`
@@ -380,8 +381,8 @@
 
 ### 12.1
 `nam-⸢ma⸣ a-pa-a-at ku-it e-eš-ša-at-te-⸢in⸣ nu KUR.KUR{ḪI.A}`
-> ועוד, (הדבר) ההוא אשר הייתם עושים: את ארצות
-- **פירוק:** `nam-⸢ma⸣` – namma "further" ("ועוד"); `a-pa-a-at ku-it e-eš-ša-at-te-⸢in⸣` – apā- "that", n. + kui- "which" + ešša- "do", iterative, pret. 2pl ("ההוא אשר הייתם עושים"); `KUR.KUR{ḪI.A}` – KUR "land", pl. ("ארצות").
+> ועוד: דבר כזה אשר הייתם עושים – את ארצות
+- **פירוק:** `nam-⸢ma⸣` – namma "further" ("ועוד"); `a-pa-a-at ku-it e-eš-ša-at-te-⸢in⸣` – apā- "that", n. + kui- "which" + ešša- "do", iterative, pret. 2pl ("דבר כזה אשר הייתם עושים"); `KUR.KUR{ḪI.A}` – KUR "land", pl. ("ארצות").
 
 ### 12.2
 `BA[L d]a-pí-an-da 1-e-et!-ta na-iš-ke-et-tén`
@@ -401,8 +402,8 @@
 
 ### 12.5
 `nu a-pa-a-at me-mi-iš-ket₉-te-ni ma-a-an-wa-an-na-aš`
-> ואתם אומרים את (הדבר) ההוא: "אם
-- **פירוק:** `a-pa-a-at me-mi-iš-ket₉-te-ni` – apā- "that", n. + memai- "say", iterative pres. 2pl ("ואתם אומרים את ההוא"); `ma-a-an-wa-an-na-aš` – mān "if" + -wa + =naš "for us" ("אם … לנו").
+> ואתם אומרים דבר כזה: "אם
+- **פירוק:** `a-pa-a-at me-mi-iš-ket₉-te-ni` – apā- "that", n. + memai- "say", iterative pres. 2pl ("ואתם אומרים דבר כזה"); `ma-a-an-wa-an-na-aš` – mān "if" + -wa + =naš "for us" ("אם … לנו").
 
 ### 12.6
 `na-ak-ke-eš-zi nu-wa-kán a-pé-e-da-ni EGIR-⸢an-da⸣`
@@ -426,7 +427,8 @@
 `na[m?-ma-i]a-za UN-an ŠA *MA*-ME-TI le-e x[ ]-⸢tu?⸣-[`
 > [ועוד]: איש של שבועה אַל …[…]
 - **פירוק:** `na[m?-ma-i]a-za` – namma "further", restored ("ועוד"); `UN-an ŠA *MA*-ME-TI` – UN "man", acc. + ŠA "of" + MĀMĪTU "oath" ("איש של שבועה"); `le-e` – lē "not!" ("אל").
-- **הערות:** "איש של שבועה" – מי שקשור לאדם אחר בשבועה פרטית; ראו סעיף 14. הוא כתוב ביחס המושא, והפועל אבוד.
+- **הערות:** הוא כתוב ביחס המושא, והפועל אבוד.
+- **הערת שוליים:** "איש של שבועה" – מי שקשור לאדם אחר בשבועה פרטית; ראו סעיף 14.
 
 ### 13.2
 `⸢AN?⸣(-)[ n]am-ma PA-NI A-BI {D}UTU-ŠI ku-it x[`
@@ -490,9 +492,9 @@
 
 ### 15.3
 `ku-iš-ki EME-an BAL-nu-zi ḪUL-u-e-eš-ta-⸢wa?sic⸣-rasic-⸢aš?sic⸣`
-> כלשהו, *ימריד לשון*: "הוא *נעשה רע*;
-- **פירוק:** `ku-iš-ki` – kuiški "some" ("כלשהו"); `EME-an BAL-nu-zi` – EME "tongue", acc. + BAL-nu- "make rebel"(?), pres. 3sg ("ימריד לשון"); `ḪUL-u-e-eš-ta-⸢wa?sic⸣-rasic-⸢aš?sic⸣` – idalawešš- "become bad", pret. 3sg + -wa + =aš "he" ("הוא נעשה רע").
-- **הערות:** "ימריד לשון" – ידבר דברי מרד. הסופר כתב את סוף השורה בשיבוש.
+> כלשהו, *ימריד (את) לשונו*: "הוא *נעשה רע*;
+- **פירוק:** `ku-iš-ki` – kuiški "some" ("כלשהו"); `EME-an BAL-nu-zi` – EME "tongue", acc. + BAL-nu- "make rebel"(?), pres. 3sg ("ימריד את לשונו"); `ḪUL-u-e-eš-ta-⸢wa?sic⸣-rasic-⸢aš?sic⸣` – idalawešš- "become bad", pret. 3sg + -wa + =aš "he" ("הוא נעשה רע").
+- **הערות:** "ימריד את לשונו" – ידבר דברי מרד. הסופר כתב את סוף השורה בשיבוש.
 
 ### 15.4
 `nu-wa-⸢kán⸣ e-ḫu ta-me-e-da-ni an-da ti-ia-u-⸢e⸣-ni`
@@ -527,12 +529,13 @@
 `ku-e-el-ka₄ ša-aḫ-ḫa-na-za ḪUL-⸢lu⸣-u-e-⸢eš-zi⸣`
 > יהיה רע בשל הַשַּׁחְחַן של מישהו,
 - **פירוק:** `ku-e-el-ka₄` – kuiški "someone", gen. ("של מישהו"); `ša-aḫ-ḫa-na-za` – šaḫḫan "land-duty", abl. ("בשל השחחן"); `ḪUL-⸢lu⸣-u-e-⸢eš-zi⸣` – idalawešš- "become bad", pres. 3sg ("יהיה רע").
-- **הערות:** "שַׁחְחַן" – החובה המוטלת על מי שמחזיק באדמה, כמו בחוקים. מי בדיוק נפגע ממנה כאן אינו ברור.
+- **הערות:** מי בדיוק נפגע מן השחחן כאן אינו ברור.
+- **הערת שוליים:** שַׁחְחַן: החובה המוטלת על מי שמחזיק באדמה, כמו בחוקים החתיים.
 
 ### 16.4
 `a-pa-a-aš-ma a-pa-a-⸢at⸣ me-ma-i A-NA {D}UTU-ŠI-wa`
-> וההוא יאמר את (הדבר) ההוא: "לשִׁמְשִׁי
-- **פירוק:** `a-pa-a-aš-ma a-pa-a-⸢at⸣ me-ma-i` – apā- "that one", nom. + apā- "that", n. + memai- "say", pres. 3sg ("וההוא יאמר את ההוא"); `A-NA {D}UTU-ŠI-wa` – ANA "to" + "My Sun" + -wa ("לשמשי").
+> וההוא יאמר דבר כזה: "לשִׁמְשִׁי
+- **פירוק:** `a-pa-a-aš-ma a-pa-a-⸢at⸣ me-ma-i` – apā- "that one", nom. + apā- "that", n. + memai- "say", pres. 3sg ("וההוא יאמר דבר כזה"); `A-NA {D}UTU-ŠI-wa` – ANA "to" + "My Sun" + -wa ("לשמשי").
 
 ### 16.5
 `me-mi-eš-ke-mi nu-wa-mu Ú-⸢UL⸣ iš-dam-ma-aš-zi`
@@ -546,7 +549,7 @@
 
 ### 16.7
 `⸢{D⸣}UTU-ŠI-ma-wa-kán ⸢ḪUL⸣-u-an-ni *GAM* ma-ni-ia-aḫ-*zisic*`
-> אך שִׁמְשִׁי *מפקיד מטה*, לרעה!" –
+> אך שִׁמְשִׁי *מפקיד מַטָּה*, לרעה!" –
 - **פירוק:** `⸢{D⸣}UTU-ŠI-ma-wa-kán` – "My Sun" + =ma "but" + -wa ("אך שמשי"); `⸢ḪUL⸣-u-an-ni` – idalawatar "evil", d.-l. ("לרעה"); `*GAM* ma-ni-ia-aḫ-*zisic*` – katta maniyaḫḫ- "hand down"(?), pres. 3sg ("מפקיד מטה").
 - **הערות:** את מי מפקידים "מטה, לרעה" לא נאמר. הסימן האחרון של הפועל כתוב בשיבוש על מחק.
 
@@ -704,7 +707,7 @@
 
 ### 22.12
 `na-aš-ma-za ŠA LUGAL NÍ.TE pa-ra-a me-mi-ia-u-an-zi`
-> או אם (דבר) גופו של המלך, כדי לאומרו הלאה,
+> או אם (מישהו), כדי לאומרו הלאה, את (דבר) גופו של המלך
 - **פירוק:** `na-aš-ma-za` – našma "or" ("או"); `ŠA LUGAL NÍ.TE` – ŠA "of" + LUGAL + NÍ.TE "body, person" ("גופו של המלך"); `pa-ra-a me-mi-ia-u-an-zi` – parā memai- "say on, disclose", inf. ("לאומרו הלאה").
 - **נוסחים:** KUB 40.24: "יתחיל לומר הלאה" (`me-mi-ia-wa-an-z[i!?] ⸢e⸣-ep-z[i]`).
 
@@ -792,7 +795,7 @@
 
 ### 23.15
 `[{LÚ}a-r]a-an DÙ-zi! nu-uš-ši ŠA LUGAL ku-it-ki ḪUL-lu`
-> יעשה לו לחבר, ולו (דבר) רע כלשהו של המלך,
+> יעשה לו לחבר, וְלוֹ (דבר) רע כלשהו של המלך,
 - **פירוק:** `[{LÚ}a-r]a-an DÙ-zi!` – ara- "comrade", acc. + iya- "make", pres. 3sg ("יעשה לו לחבר"); `nu-uš-ši` – =ši "to him" ("ולו"); `ŠA LUGAL ku-it-ki ḪUL-lu` – ŠA "of" + LUGAL + kuitki "some" + idalu- "evil" ("רע כלשהו של המלך").
 
 ### 23.16

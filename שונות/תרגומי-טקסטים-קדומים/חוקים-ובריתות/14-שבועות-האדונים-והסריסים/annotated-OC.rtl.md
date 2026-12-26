@@ -52,7 +52,7 @@
 `A-NA {D}UTU-ŠI ŠEŠ{MEŠ} ⸢me-ek-ka₄-uš? A⸣-BI{MEŠ}-ŠU-ia-aš-ši`
 > לשִׁמְשִׁי אחים רבים, וגם אבותיו
 - **פירוק:** `A-NA {D}UTU-ŠI` – ANA "to" + "My Sun" ("לשמשי"); `ŠEŠ{MEŠ} ⸢me-ek-ka₄-uš?` – ŠEŠ "brother", pl. + mekki- "many" ("אחים רבים"); `A⸣-BI{MEŠ}-ŠU-ia-aš-ši` – ABU "father", pl. + -ŠU "his" + =ya "also" + =ši "to him" ("וגם אבותיו").
-- **הערות:** "אבותיו" – כנראה אחי אביו.
+- **הערת שוליים:** "אבותיו" הרבים – כנראה אחי אביו.
 
 ### 2.5
 `me-ek-ka₄-e-eš KUR {URU}ḪA-A[T-TI-kán IŠ-T]U *NUMUN* LUGAL-UT-TI`
@@ -95,7 +95,7 @@
 `⸢ma⸣-a-an-na-za ŠA {D}UTU-ŠI ḪUL-lu k[u-wa-pí] ki-ša-[ri]`
 > וגם אם [אי־פעם] תקרה רעת שִׁמְשִׁי,
 - **פירוק:** `⸢ma⸣-a-an-na-za` – mān "if" + =a "also" ("וגם אם"); `ŠA {D}UTU-ŠI ḪUL-lu` – ŠA "of" + "My Sun" + idalu- "evil, harm" ("רעת שמשי"); `k[u-wa-pí]` – kuwapi "sometime", restored ("אי־פעם"); `ki-ša-[ri]` – kiš- "happen, become", mid. pres. 3sg ("תקרה").
-- **הערות:** "רעת שִׁמְשִׁי" – רעה שתקרה לו; אולי מותו.
+- **הערת שוליים:** "רעת שִׁמְשִׁי" – רעה שתקרה לו; אולי מותו.
 
 ### 3.2
 `⸢A⸣-NA {D}UTU-ŠI-ma ŠEŠ{MEŠ} me-ek-ka₄-e-eš`
@@ -104,8 +104,8 @@
 
 ### 3.3
 `nu a-pa-a-at ku-wa-at-ka₄ i-ia-at-te-ni [nu-kán?] ta-me-e-da-ni`
-> ותעשו את (הדבר) ההוא בדרך כלשהי:
-- **פירוק:** `a-pa-a-at … i-ia-at-te-ni` – apā- "that", n. + iya- "do", pres. 2pl ("ותעשו את ההוא"); `ku-wa-at-ka₄` – kuwatka "somehow, perhaps" ("בדרך כלשהי"); `ta-me-e-da-ni` – tamai- "other", d.-l. ("אל אחר", בשורה הבאה).
+> ותעשו דבר כזה בדרך כלשהי:
+- **פירוק:** `a-pa-a-at … i-ia-at-te-ni` – apā- "that", n. + iya- "do", pres. 2pl ("ותעשו דבר כזה"); `ku-wa-at-ka₄` – kuwatka "somehow, perhaps" ("בדרך כלשהי"); `ta-me-e-da-ni` – tamai- "other", d.-l. ("אל אחר", בשורה הבאה).
 
 ### 3.4
 `ku-e-da-ni-ik-ki an-da-an pa-it-te-ni`
@@ -189,6 +189,7 @@
 `[šu-me]-el UD-za GAM NÉ-EŠ DINGIR-LIM-at GAR-⸢ru⸣`
 > ימיכם (נמשכים), – תחת שבועת הָאֵל יונח זה!
 - **פירוק:** `[šu-me]-el UD-za` – šumeš "you", gen. + UD "day", nom. ("ימיכם"); `GAM NÉ-EŠ DINGIR-LIM-at GAR-⸢ru⸣` – katta(n) "under" + NĪŠ DINGIR-LIM "oath of the god" + =at "it" + ki- "be placed", imp. 3sg ("תחת שבועת האל יונח זה").
+- **הערת שוליים:** הפזמון של החיבור: המעשה מונח תחת השבועה, והאלים שנשבעו בהם מענישים עליו (השוו 17.8).
 
 ## § 10 – השליח שהופך דברים
 
@@ -306,9 +307,9 @@
 
 ### 13.5
 `EGIR *GAM kar!?*-aš-du nu-za-kán [`
-> *יתנתק* ממנו! ו…[…]
-- **פירוק:** `EGIR *GAM kar!?*-aš-du` – EGIR katta karš- "cut (oneself) off from", imp. 3sg ("יתנתק ממנו"); `nu-za-kán` – nu "and" ("ו…").
-- **הערות:** אותו צירוף, *āppan katta karš-*, בא ב־25.5: להתנתק מאדם.
+> *יינתק* ממנו! ו…[…]
+- **פירוק:** `EGIR *GAM kar!?*-aš-du` – EGIR katta karš- "cut (oneself) off from", imp. 3sg ("יינתק ממנו"); `nu-za-kán` – nu "and" ("ו…").
+- **הערות:** אותו צירוף, *āppan katta karš-*, בא ב־25.5: להינתק מאדם.
 
 ### 13.6
 `GIM-an GÍR ZABAR a[r-`
@@ -366,8 +367,8 @@
 
 ### 14.6
 `nu-za ku-it GIM-an ki-ša-ri nu a-pa-a-at`
-> ומה ואיך שיקרה, – ואת (הדבר) ההוא
-- **פירוק:** `ku-it GIM-an ki-ša-ri` – kuit "what" + maḫḫan "how" + kiš- "happen, become", mid. pres. 3sg ("ומה ואיך שיקרה"); `a-pa-a-at` – apā- "that", n. ("ואת ההוא").
+> ומה ואיך שיקרה, – ודבר כזה
+- **פירוק:** `ku-it GIM-an ki-ša-ri` – kuit "what" + maḫḫan "how" + kiš- "happen, become", mid. pres. 3sg ("ומה ואיך שיקרה"); `a-pa-a-at` – apā- "that", n. ("ודבר כזה").
 
 ### 14.7
 `ku-iš-ki me-ma-i le-en-ga-nu-ut-wa-mu ku-iš`
@@ -378,7 +379,8 @@
 `nu-wa ka-ru-ú 𒑱ḫal-li-ia ú-e-eḫ-ta-at`
 > *יומו* כבר סָבַב,
 - **פירוק:** `ka-ru-ú` – karū "already" ("כבר"); `𒑱ḫal-li-ia` – ḫalli-, "day"(?) ("יומו"); `ú-e-eḫ-ta-at` – weḫ- "turn, go round", mid. pret. 3sg ("סבב").
-- **הערות:** "יומו" – לפי המילון של TLHdig. המשפט אומר כנראה: מי שהשביע אותי כבר מת, והשבועה בטלה.
+- **הערות:** "יומו" – לפי המילון של TLHdig.
+- **הערת שוליים:** כנראה הוא טוען: מי שהשביע אותי כבר מת, והשבועה בטלה.
 
 ### 14.9
 `nu-wa-ra-at Ú-UL nam-ma ku-it-ki`
@@ -437,7 +439,7 @@
 `ke-e-da-ni-wa UD{KAM} ú-uk ku-e-da-ni ša-ak-la-a-i`
 > "ביום הזה, במנהג אשר בו אני
 - **פירוק:** `ke-e-da-ni-wa UD{KAM}` – ka- "this", d.-l. + -wa + UD "day" ("ביום הזה"); `ú-uk` – uk "I" ("אני"); `ku-e-da-ni ša-ak-la-a-i` – kui- "which" + šaklai- "custom, duty", d.-l. ("במנהג אשר בו").
-- **הערות:** "במנהג" – כנראה בתורנות: באותו יום לא הייתי בתפקיד.
+- **הערת שוליים:** "במנהג" – כנראה בתורנות: באותו יום לא הייתי בתפקיד.
 
 ### 15.5
 `Ú-UL! ar-ḫa-ḫa-at nu-wa-ra-at-mu Ú-UL`
@@ -463,8 +465,8 @@
 
 ### 16.3
 `⸢ta⸣-pár-ri-ia GAM-an u-i-iš-ke-mi`
-> *בהחלטה* אני משגר, –
-- **פירוק:** `⸢ta⸣-pár-ri-ia` – tapariya- "decision, command", d.-l. ("בהחלטה"); `GAM-an u-i-iš-ke-mi` – kattan uiya- "send down, send along", iterative pres. 1sg ("אני משגר").
+> *לפי החלטה* אני משגר, –
+- **פירוק:** `⸢ta⸣-pár-ri-ia` – tapariya- "decision, command", d.-l. ("לפי החלטה"); `GAM-an u-i-iš-ke-mi` – kattan uiya- "send down, send along", iterative pres. 1sg ("אני משגר").
 
 ### 16.4
 `nu-kán INIM LUGAL le-e wa-aḫ-nu-ut-te-ni`
@@ -535,6 +537,7 @@
 `le-en-ga-nu-nu-un ma-a-an-wa-kán ŠA {D}UTU-ŠI`
 > השבעתי אתכם: "אם תשמעו (דבר) של שִׁמְשִׁי,
 - **פירוק:** `le-en-ga-nu-nu-un` – linganu- "make swear", pret. 1sg ("השבעתי"); `ma-a-an-wa-kán` – mān "if" + -wa ("אם"); `ŠA {D}UTU-ŠI` – ŠA "of" + "My Sun" ("של שמשי").
+- **הערת שוליים:** "(דבר) של שִׁמְשִׁי", "(דבר) רע של שִׁמְשִׁי" – דבר רע הנוגע לו, המכוון נגדו.
 
 ### 18.4
 `⸢ḪUL-lu⸣-un me-mi-⸢an⸣ na-aš-ma GÙB-tar ku-e-da-ni-ik-ki`
@@ -626,7 +629,7 @@
 `a-pa-a-*aš*-ma 〈〈*AŠ*〉〉 KA×U-iš du-wa-ar-na-a-i`
 > וזה *ישבור את הפה*,
 - **פירוק:** `a-pa-a-*aš*-ma` – apā- "that one", nom. ("וזה"); `KA×U-iš du-wa-ar-na-a-i` – KA×U "mouth" + duwarnai- "break", pres. 3sg ("ישבור את הפה").
-- **הערות:** "וזה" – כנראה השליח. "לשבור את הפה" – כנראה לפתוח אותו: לומר מה שאסור.
+- **הערת שוליים:** "וזה" – כנראה השליח; "ישבור את הפה" – כנראה יפתח אותו, ויאמר מה שאסור.
 
 ### 20.8
 `nu-uš-ši INIM{MEŠ} *LUGAL pa-ra-a* me-⸢ma-i⸣`
@@ -742,7 +745,7 @@
 
 ### 23.9
 `me-ma-aḫ-ḫi [Z]I-aš-ma ša-an-nu-um-mar le-e e-eš-zi`
-> אֹמַר אותו." והעלמה של הנפש אַל תהיה!
+> אֹמַר אותו." וְהַעֲלָמָה של הנפש אַל תהיה!
 - **פירוק:** `me-ma-aḫ-ḫi` – memai- "say", pres. 1sg ("אומר"); `[Z]I-aš-ma ša-an-nu-um-mar` – ZI "soul", gen. + šannā- "conceal", verbal noun ("והעלמה של הנפש"); `le-e e-eš-zi` – lē "not!" + eš- "be", pres. 3sg ("אל תהיה").
 
 ## § 24 – "אַל תעשה זאת עוד"
@@ -812,14 +815,14 @@
 
 ### 25.4
 `EL-LU nu-za [ma?-a?-a]n ša-ak-ta ku-iš-ki ku-in-ki`
-> בת חורין, – אם ידע מישהו מישהי,
+> בת חורין, – אם מישהו ידע מישהי,
 - **פירוק:** `EL-LU` – ELLU "free" ("בת חורין"); `ma?-a?-a]n` – mān "if" ("אם"); `ša-ak-ta` – šak- "know", pret. 3sg ("ידע"); `ku-iš-ki ku-in-ki` – kuiški "someone", nom. + acc. ("מישהו מישהי").
 - **הקבלה:** [equivalent] בראשית ד:א – `וְהָאָדָם יָדַע אֶת חַוָּה אִשְׁתּוֹ` (בראשית ד:א): גם בחתית הפועל "ידע" (*šak-*) משמש ליחסי איש ואשה.
 
 ### 25.5
 `ki-nu-un-[ma-an-za-a]n-kán Ú-UL EGIR GAM kar-aš-zi`
-> ועתה *לא יתנתק* ממנה,
-- **פירוק:** `ki-nu-un-[ma-an-za-a]n-kán` – kinun "now" + =an "her" ("ועתה … ממנה"); `Ú-UL EGIR GAM kar-aš-zi` – UL "not" + EGIR katta karš- "cut (oneself) off from", pres. 3sg ("לא יתנתק").
+> ועתה *לא יינתק* ממנה,
+- **פירוק:** `ki-nu-un-[ma-an-za-a]n-kán` – kinun "now" + =an "her" ("ועתה … ממנה"); `Ú-UL EGIR GAM kar-aš-zi` – UL "not" + EGIR katta karš- "cut (oneself) off from", pres. 3sg ("לא יינתק").
 
 ### 25.6
 `[ ]x *ar*-ḫa iš-dam-ma-aš-ša-an-zi`
@@ -895,7 +898,7 @@
 > או אם מישהו יעשה את השבועה הזאת *להיפוך מעיל*,
 - **פירוק:** `na-aš-ma-za` – našma "or" ("או"); `ki-i MA-MÌ-TUM` – ka- "this", n. + MĀMĪTU "oath" ("את השבועה הזאת"); `še-ek-nu-uš` – šeknu- "cloak"(?), gen. ("מעיל"); `pí-ip-pu-wa-ar` – pipp- "overturn", verbal noun ("להיפוך").
 - **הקבלה:** [equivalent] נחמיה ה:יג – `גַּם חָצְנִי נָעַרְתִּי` (נחמיה ה:יג): גם שם מעשה בבגד נלווה לשבועה; שם הוא מאיים על מי שלא יקיים אותה, וכאן כנראה מזלזלים בה.
-- **הערות:** מה עושים במעיל, ומה זה אומר, איננו יודעים בוודאות: תנועה של זלזול, או מעשה שמבטל את השבועה.
+- **הערת שוליים:** מה עושים במעיל, ומה זה אומר, איננו יודעים: אולי תנועה של זלזול בשבועה, או מעשה שמבטל אותה.
 
 ### 28.2
 `ku-iš-ki i-ia-zi na-aš-ma-za-at ar-ḫa`

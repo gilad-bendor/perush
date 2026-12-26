@@ -33,3 +33,43 @@ Footnotes: new at 1.1 (My Sun), 16.2, 27.3, 30.2, 32.4, 46.1, 56.2; 12.2 no long
 
 ### Misheard words (bare form → heard as)
 `פשפש` → bedbug; `השליך` of a bolt → throw away; `שמשי` → a man's name; `בערמה` → by cunning; `קרח` → bald, Korah; `לקוח` → customer; `שומים` / `שומה` → garlics / assessment; `חלק` (share) → smooth; `מקדם` (from of old) → promotes, coefficient; `במקומם` → instead of them; `בפעם הראשונה` → for the first time; `מוצאות` → find; `בר` → a bar; `שכר` (beer) → wages; `יניעו` → motivate; `חומר` (clay) → material.
+
+## TM
+
+**Order.** The Hebrew of all five texts of the second share was read first, and the notes on TM and MI were on disk before their annotated files were opened. 21 notes; 15 of 109 `>` lines changed; 8 footnotes (there were none).
+
+### Notable changes
+- 1.6 `בעליונה וגם בתחתונה` → `(בעיר) העליונה וגם (בעיר) התחתונה`. 1.8 `אותו / אַל ישלחו` → `את (השומר) / אַל ישלחו`: "him" had nobody to point to, and was heard as the mayor.
+- 5.5 `אחריו איזה אדון חַתִּי (שהוא)` → `אחר כך איזה אדון חַתִּי (שיהיה)`: heard "a lord turns after the seal". EGIR-ŠU is "afterwards".
+- 8.3–8.4 `בחזרה אל ראש העיר … אומר` → `חוזר אל ראש העיר … (ו)אומר`.
+- 12.3 `יהיה מחודש` → `יחודש`. The heading of § 12 has one door, as the line.
+- 16.1 `(הקירות)` → `(החלקים)`: walls were being paved.
+- 31.1 `לך` → `לְךָ` ("go!"); 33.4 `לאחר` → `לְאַחֵר` ("after"); 31.3 `ולאשר` → `ולזה אשר`; 34.3 `(את הנגר)`: a plural turned into "him".
+- Footnotes: 1.1, 1.3, 5.5, 9.11, 16.1, 33.4, 40.6, 51.3.
+
+Key findings: the *locks*, not the "keys", go back to the mayor's house (5.10).
+
+### Left
+5.4 the seal that turns, 9.7 *kungali-*, 20.1, 21, 22, 32, 35: broken or not understood, and marked. `בחזרה` at 5.10–5.11 and 33.10 is a way back.
+
+Changed: 1.5 1.6 1.8 5.5 5.7 8.3 8.4 12.3 16.1 31.1 31.3 33.4 33.6 34.3 35.1. New escape: 1.8 `השומר` (the noun is ours, in brackets; the watchmen stand in 1.7).
+
+## MI
+
+16 notes; 11 of 45 `>` lines changed; 3 footnotes (1.2, 5.4, 8.4).
+
+### Notable changes
+- 2.4, 5.2 `מלאכה שמורה לעתיד` → `מלאכה שתישמר לעתיד`: heard "work reserved for later". Both copies.
+- 2.3–2.4 `בשלמות / נפש` → `בנפש / שלמה`: heard "with serenity"; it is the phrase of 5.2 and 6.4. The two words change places over the line end; the note says so.
+- 2.2 `תהיה מוכנות של כל איש?` → `מוכנות תהיה לכל *איש*`: the sign of doubt was heard as a question.
+- 3.3 the clause "who holds hostility" stands beside "the enemy"; `בחזרה / אבוא` → `אשוב / ואבוא`. 3.4–3.5, 4.1 `(לעמוד)`: whom the king orders, and to do what.
+- 8.1–8.2 `ואותם, לאיש מביתו, לאחיו …` → `ואותם, (לטובת) איש מביתו, אחיו …`.
+- 1.4 `הנכבד שלו, (מפקדו)`.
+
+### Left
+`תוסדר המלאכה`, `*בנחרצות*`, `מוכנות`: somewhat modern, but settled strings. 6.4 `לצידם`; 7.2 mercy "on the king's custom": the text's own.
+
+Changed: 1.4 2.2 2.3 2.4 3.3 3.4 3.5 4.1 5.2 8.1 8.2.
+
+### Misheard words, TM and MI (bare form → heard as)
+`לך` (to you) → go!; `לאחר` (to another) → after; `ולאשר` → and to approve / to Asher; `תפס` → a command; `שמורה` → reserved; `בשלמות נפש` → serenely; `חלקי` → my portion.

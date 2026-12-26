@@ -14,7 +14,7 @@
 `[ ma-aḫ-ḫa]-an iš-ta-ma-aš-zi na-an e-ep-du na-an I-NA É.GAL-LIM up-pa-ú da-a-i-ma-az`
 > כאשר ישמע עליו, יתפוס אותו ויעביר אותו אל ההיכל; ולקחת לעצמו (דבר) –
 - **פירוק:** `ma-aḫ-ḫa]-an` – maḫḫan "when" ("כאשר"); `iš-ta-ma-aš-zi` – ištamašš- "hear", pres. 3sg ("ישמע"); `na-an e-ep-du` – =an "him" + epp- "seize", imp. 3sg ("יתפוס אותו"); `I-NA É.GAL-LIM` – INA "to" + É.GAL "palace" ("אל ההיכל"); `up-pa-ú` – uppa- "send over", imp. 3sg ("יעביר"); `da-a-i-ma-az` – dā- "take", pres. 3sg + -z "for himself" ("ולקחת לעצמו").
-- **הערות:** מה אסור לו לקחת לא נאמר: תשלום תמורת שתיקה, או את האיש עצמו לשירותו. הקריאה היא קריאתנו.
+- **הערת שוליים:** מה אסור לו לקחת לא נאמר: תשלום תמורת שתיקה, או את האיש עצמו לשירותו.
 
 ### 1.3
 `[le-e na-an ar-ḫ]a le-e tar-na-a-i ma-a-an-kán {LÚ}SIG₅ na-aš-ma ap-pé-ez-zi-iš an-tu-wa-aḫ-ḫa-aš`
@@ -23,7 +23,7 @@
 
 ### 1.4
 `la-aḫ-ḫa-az KASKAL-az [EGI]R-pa ḫu-u-wa-a-i {LÚ}DUGUD-ŠU-ma-an UGULA LI-IM-ia le-e mu-un-na-⸢ez⸣-zi`
-> יברח בחזרה מן המערכה, מן הדרך – הנכבד שלו וממונה האלף אַל יסתירו אותו!
+> יברח בחזרה מן המערכה, מן הדרך – הנכבד שלו, (מפקדו), וממונה האלף אַל יסתירו אותו!
 - **פירוק:** `la-aḫ-ḫa-az` – laḫḫa- "campaign", abl. ("מן המערכה"); `KASKAL-az` – KASKAL "road", abl. ("מן הדרך"); `[EGI]R-pa ḫu-u-wa-a-i` – EGIR-pa "back" + ḫuwai- "run, flee", pres. 3sg ("יברח בחזרה"); `{LÚ}DUGUD-ŠU-ma-an` – DUGUD "dignitary, officer" + -ŠU "his" + =an "him" ("הנכבד שלו"); `UGULA LI-IM-ia` – "overseer of the thousand" + =ya "and" ("וממונה האלף"); `le-e mu-un-na-⸢ez⸣-zi` – munnai- "hide", pres. 3sg + lē ("אל יסתירו").
 - **הקבלה:** [divergence] דברים כ:ח – `מִי הָאִישׁ הַיָּרֵא וְרַךְ הַלֵּבָב יֵלֵךְ וְיָשֹׁב לְבֵיתוֹ` (דברים כ:ח): שם הירא רשאי לשוב הביתה לפני הקרב; כאן מי שבורח מן הדרך נמסר להיכל.
 
@@ -42,19 +42,19 @@
 
 ### 2.2
 `nu ŠA ⸢LÚ?⸣ [ ] ḫu-u-ma-an-da-aš ḫu-u-da-aš e-eš-du nu {LÚ}KÚR kar-ši za-aḫ-ḫi-ia-ad-du-ma-at ma-a-an KIN-⸢ma⸣ ku-it-ki`
-> תהיה מוכנות של כל איש? […]; והילחמו באויב *בנחרצות*! ואם (יש) מלאכה כלשהי,
-- **פירוק:** `ŠA ⸢LÚ?⸣ [ ] ḫu-u-ma-an-da-aš` – ŠA "of" + LÚ "man" (damaged) + ḫumant- "all", gen. ("של כל איש"); `ḫu-u-da-aš e-eš-du` – ḫuda- "readiness" + eš- "be", imp. 3sg ("תהיה מוכנות"); `{LÚ}KÚR` – LÚ.KÚR "enemy" ("האויב"); `kar-ši` – karši "plainly, without holding back" ("בנחרצות"); `za-aḫ-ḫi-ia-ad-du-ma-at` – zaḫḫiya- "fight", mid. imp. 2pl ("הילחמו"); `KIN-⸢ma⸣ ku-it-ki` – KIN "work" + kuitki "some" ("מלאכה כלשהי").
+> מוכנות תהיה לכל *איש* […]; והילחמו באויב *בנחרצות*! ואם (יש) מלאכה כלשהי,
+- **פירוק:** `ŠA ⸢LÚ?⸣ [ ] ḫu-u-ma-an-da-aš` – ŠA "of" + LÚ "man" (damaged) + ḫumant- "all", gen. ("לכל איש"); `ḫu-u-da-aš e-eš-du` – ḫuda- "readiness" + eš- "be", imp. 3sg ("תהיה מוכנות"); `{LÚ}KÚR` – LÚ.KÚR "enemy" ("האויב"); `kar-ši` – karši "plainly, without holding back" ("בנחרצות"); `za-aḫ-ḫi-ia-ad-du-ma-at` – zaḫḫiya- "fight", mid. imp. 2pl ("הילחמו"); `KIN-⸢ma⸣ ku-it-ki` – KIN "work" + kuitki "some" ("מלאכה כלשהי").
 
 ### 2.3
 `na-aš-ma ú-[e-tum-m]ar na-aš-ma ku-iš im-ma KIN-az nu-uš-ša-an an-da ar-du-ma-at na-an ša-a-ku-wa-aš-ša-ri-[it]`
-> או בנייה, או איזו מלאכה שהיא – עִמְדוּ בה! ואותה, בשלמות
-- **פירוק:** `na-aš-ma` – našma "or" ("או"); `ú-[e-tum-m]ar` – wetummar "building" ("בנייה"); `ku-iš im-ma KIN-az` – kuiš imma "whichever" + KIN "work" ("איזו מלאכה שהיא"); `nu-uš-ša-an an-da ar-du-ma-at` – anda ar- "stand in, stand by", mid. imp. 2pl ("עמדו בה"); `na-an` – =an "it" ("ואותה"); `ša-a-ku-wa-aš-ša-ri-[it]` – šakuwaššar- "whole", instr. ("בשלמות").
+> או בנייה, או איזו מלאכה שהיא – עִמְדוּ בה! ואותה, בנפש
+- **פירוק:** `na-aš-ma` – našma "or" ("או"); `ú-[e-tum-m]ar` – wetummar "building" ("בנייה"); `ku-iš im-ma KIN-az` – kuiš imma "whichever" + KIN "work" ("איזו מלאכה שהיא"); `nu-uš-ša-an an-da ar-du-ma-at` – anda ar- "stand in, stand by", mid. imp. 2pl ("עמדו בה"); `na-an` – =an "it" ("ואותה"); `ša-a-ku-wa-aš-ša-ri-[it]` – šakuwaššar- "whole", instr. ("שלמה", בשורה הבאה).
 
 ### 2.4
 `⸢ZI-it⸣ an-ni-⸢iš⸣-ke-et-tén na-at ŠA EGIR!.UD-MI pa-aḫ-ḫa-aš-ša-nu-wa-an KIN e-eš-[du]`
-> נפש עֲשׂוּ, והיא תהיה מלאכה שמורה לעתיד!
-- **פירוק:** `⸢ZI-it⸣` – ZI "soul", instr. ("נפש"); `an-ni-⸢iš⸣-ke-et-tén` – aniya- "do, work", iterative imp. 2pl ("עשו"); `na-at` – =at "it" ("והיא"); `ŠA EGIR!.UD-MI` – ŠA "of" + EGIR.UD-MI "future" ("לעתיד"); `pa-aḫ-ḫa-aš-ša-nu-wa-an KIN` – paḫšanu- "guard", part. n. + KIN "work" ("מלאכה שמורה"); `e-eš-[du]` – eš- "be", imp. 3sg ("תהיה").
-- **הערות:** "שלמות" ו"נפש" הן צירוף אחד, "בנפש שלמה" (5.2, 6.4), שנחלק כאן בין שתי שורות.
+> שלמה עֲשׂוּ, והיא תהיה מלאכה שתישמר לעתיד!
+- **פירוק:** `⸢ZI-it⸣` – ZI "soul", instr. ("בנפש", בשורה הקודמת); `an-ni-⸢iš⸣-ke-et-tén` – aniya- "do, work", iterative imp. 2pl ("עשו"); `na-at` – =at "it" ("והיא"); `ŠA EGIR!.UD-MI` – ŠA "of" + EGIR.UD-MI "future" ("לעתיד"); `pa-aḫ-ḫa-aš-ša-nu-wa-an KIN` – paḫšanu- "guard", part. n. + KIN "work" ("מלאכה שתישמר"); `e-eš-[du]` – eš- "be", imp. 3sg ("תהיה").
+- **הערות:** "בנפש שלמה" (5.2, 6.4): בחתית "שלמה" בא לפני "נפש", והצירוף נחלק בין שתי השורות.
 
 ## § 3 – מי נשאר, מי משולח, ומי מפקד
 
@@ -71,18 +71,18 @@
 
 ### 3.3
 `ma-a-an {LÚ}KÚR-ma ku-wa-at-ka₄ za-lu-ga-nu-zi ku-u-ru-ur ku-iš *〈〈KI〉〉* ḫar-zi {D}UTU-ŠI-ma EGIR-pa A-NA DINGIR{MEŠ}-[ia DÙ-wa-an-zi(?)]`
-> ואם האויב מעכב בדרך כלשהי, זה אשר מחזיק באיבה – ואני, שִׁמְשִׁי, [לעשות] (טקסים) לָאֵלִים בחזרה
-- **פירוק:** `ma-a-an` – mān "if" ("אם"); `{LÚ}KÚR-ma` – LÚ.KÚR "enemy" ("האויב"); `ku-wa-at-ka₄` – kuwatka "somehow, perhaps" ("בדרך כלשהי"); `za-lu-ga-nu-zi` – zaluganu- "delay, prolong", pres. 3sg ("מעכב"); `ku-u-ru-ur ku-iš *〈〈KI〉〉* ḫar-zi` – kurur "hostility" + kui- "who" + ḫark- "hold", pres. 3sg ("אשר מחזיק באיבה"); `{D}UTU-ŠI-ma` – "My Sun" ("אני, שמשי"); `EGIR-pa` – EGIR-pa "back" ("בחזרה"); `A-NA DINGIR{MEŠ}-[ia DÙ-wa-an-zi(?)]` – ANA "to" + DINGIR "god", pl. + DÙ "do, make", inf., restored by TLHdig with a question mark ("לעשות … לאלים").
+> ואם האויב, זה אשר מחזיק באיבה, מעכב בדרך כלשהי (את הסוף) – ואני, שִׁמְשִׁי, [לעשות] (טקסים) לָאֵלִים אשוב
+- **פירוק:** `ma-a-an` – mān "if" ("אם"); `{LÚ}KÚR-ma` – LÚ.KÚR "enemy" ("האויב"); `ku-wa-at-ka₄` – kuwatka "somehow, perhaps" ("בדרך כלשהי"); `za-lu-ga-nu-zi` – zaluganu- "delay, prolong", pres. 3sg ("מעכב (את הסוף)"); `ku-u-ru-ur ku-iš *〈〈KI〉〉* ḫar-zi` – kurur "hostility" + kui- "who" + ḫark- "hold", pres. 3sg ("אשר מחזיק באיבה"); `{D}UTU-ŠI-ma` – "My Sun" ("אני, שמשי"); `EGIR-pa` – EGIR-pa "back" ("אשוב"); `A-NA DINGIR{MEŠ}-[ia DÙ-wa-an-zi(?)]` – ANA "to" + DINGIR "god", pl. + DÙ "do, make", inf., restored by TLHdig with a question mark ("לעשות … לאלים").
 
 ### 3.4
 `ú-wa-mi na-aš-ma ku-wa-pí A-NA {D}UTU-ŠI a-aš-šu nu {D}UTU-ŠI a-pád-da pa-iz-*zi* tu-uz-zi-ia-⸢ma⸣ pé-ra-an ma-a-an DUMU.LUGAL`
-> אבוא, או למקום אשר טוב לשִׁמְשִׁי – לשם ילך שִׁמְשִׁי; ולפני הצבא, אם על בן המלך
-- **פירוק:** `ú-wa-mi` – uwa- "come", pres. 1sg ("אבוא"); `na-aš-ma` – našma "or" ("או"); `ku-wa-pí` – kuwapi "where" ("למקום"); `A-NA {D}UTU-ŠI a-aš-šu` – ANA "to" + "My Sun" + aššu- "good" ("אשר טוב לשמשי"); `a-pád-da` – apadda "there" ("לשם"); `pa-iz-*zi*` – pai- "go", pres. 3sg ("ילך"); `tu-uz-zi-ia-⸢ma⸣ pé-ra-an` – tuzzi- "army", d.-l. + peran "before" ("לפני הצבא"); `ma-a-an` – mān "if" ("אם"); `DUMU.LUGAL` – "son of the king" ("בן המלך").
-- **הערות:** "לפני הצבא" – בראשו.
+> ואבוא, או למקום אשר טוב לשִׁמְשִׁי – לשם ילך שִׁמְשִׁי; ואם לפני הצבא (לעמוד) את בן המלך
+- **פירוק:** `ú-wa-mi` – uwa- "come", pres. 1sg ("ואבוא"); `na-aš-ma` – našma "or" ("או"); `ku-wa-pí` – kuwapi "where" ("למקום"); `A-NA {D}UTU-ŠI a-aš-šu` – ANA "to" + "My Sun" + aššu- "good" ("אשר טוב לשמשי"); `a-pád-da` – apadda "there" ("לשם"); `pa-iz-*zi*` – pai- "go", pres. 3sg ("ילך"); `tu-uz-zi-ia-⸢ma⸣ pé-ra-an` – tuzzi- "army", d.-l. + peran "before" ("לפני הצבא"); `ma-a-an` – mān "if" ("אם"); `DUMU.LUGAL` – "son of the king" ("בן המלך").
+- **הערות:** "לפני הצבא" – בראשו; "לעמוד" הוא השלמה שלנו.
 
 ### 3.5
 `⸢na⸣-aš-ma BE-EL GAL ku-in-ki wa-a-tar-na-aḫ-mi nu ma-aḫ-ḫa-an ŠA {D}UTU-ŠI iš-ḫi-ú-ul a-pé-el-la QA-TAM-〈MA〉 ⸢e?⸣-[`
-> או על אדון גדול כלשהו אצווה – כמו החובה של שִׁמְשִׁי, כך […] גם שלו,
+> או את אדון גדול כלשהו אצווה – כמו החובה של שִׁמְשִׁי, כך […] גם (החובה) שלו,
 - **פירוק:** `⸢na⸣-aš-ma` – našma "or" ("או"); `BE-EL GAL ku-in-ki` – BĒLU "lord" + GAL "great" + kuiški "some" ("אדון גדול כלשהו"); `wa-a-tar-na-aḫ-mi` – watarnaḫḫ- "order", pres. 1sg ("אצווה"); `ma-aḫ-ḫa-an` – maḫḫan "as" ("כמו"); `ŠA {D}UTU-ŠI iš-ḫi-ú-ul` – ŠA "of" + "My Sun" + išḫiul "obligation" ("החובה של שמשי"); `a-pé-el-la QA-TAM-〈MA〉` – apā- "that one", gen. + =a "also" + QĀTAMMA "likewise" ("כך … גם שלו").
 
 ### 3.6
@@ -95,7 +95,7 @@
 
 ### 4.1
 `ma-a-an {D}UTU-ŠI-ma la-aḫ-ḫi ú-ki-la Ú-UL pa-a-i-mi nu tu-uz-zi-ia ku-in DUMU.LUGAL na-aš-ma *BE*-E[L GAL]`
-> ואם אני, שִׁמְשִׁי, איני הולך בעצמי למערכה – בן המלך או אדון [גדול] אשר אותו על הצבא
+> ואם אני, שִׁמְשִׁי, איני הולך בעצמי למערכה – בן המלך או אדון [גדול] אשר אותו (לעמוד) על הצבא
 - **פירוק:** `ma-a-an` – mān "if" ("אם"); `{D}UTU-ŠI-ma` – "My Sun" ("אני, שמשי"); `la-aḫ-ḫi` – laḫḫa- "campaign", d.-l. ("למערכה"); `ú-ki-la` – ukila "I myself" ("בעצמי"); `Ú-UL pa-a-i-mi` – UL "not" + pai- "go", pres. 1sg ("איני הולך"); `tu-uz-zi-ia` – tuzzi- "army", d.-l. ("על הצבא"); `ku-in` – kui- "whom" ("אשר אותו"); `DUMU.LUGAL` – "son of the king" ("בן המלך"); `na-aš-ma *BE*-E[L GAL]` – našma "or" + BĒLU "lord" + GAL "great" ("או אדון גדול").
 - **הקבלה:** [equivalent] שמואל ב יא:א – `וַיִּשְׁלַח דָּוִד אֶת יוֹאָב וְאֶת עֲבָדָיו עִמּוֹ וְאֶת כָּל יִשְׂרָאֵל` (שמואל ב יא:א): גם שם המלך נשאר, ואחר מוביל את הצבא.
 
@@ -125,8 +125,8 @@
 
 ### 5.2
 `na-an ša-ku-wa-aš-ša-ri-it ZI-it KIN-eš-ke-tén na-at ŠA EGIR.UD-MI pa-aḫ-ḫa-aš-nu-an KIN e-eš-d[u]`
-> ועֲשׂוּ אותה בנפש שלמה, והיא תהיה מלאכה שמורה לעתיד!
-- **פירוק:** `na-an` – =an "it" ("אותה"); `ša-ku-wa-aš-ša-ri-it ZI-it` – šakuwaššar- "whole" + ZI "soul", instr. ("בנפש שלמה"); `KIN-eš-ke-tén` – KIN "work", iterative imp. 2pl ("עשו"); `na-at ŠA EGIR.UD-MI pa-aḫ-ḫa-aš-nu-an KIN e-eš-d[u]` – as in 2.4 ("והיא תהיה מלאכה שמורה לעתיד").
+> ועֲשׂוּ אותה בנפש שלמה, והיא תהיה מלאכה שתישמר לעתיד!
+- **פירוק:** `na-an` – =an "it" ("אותה"); `ša-ku-wa-aš-ša-ri-it ZI-it` – šakuwaššar- "whole" + ZI "soul", instr. ("בנפש שלמה"); `KIN-eš-ke-tén` – KIN "work", iterative imp. 2pl ("עשו"); `na-at ŠA EGIR.UD-MI pa-aḫ-ḫa-aš-nu-an KIN e-eš-d[u]` – as in 2.4 ("והיא תהיה מלאכה שתישמר לעתיד").
 
 ### 5.3
 `ma-aḫ-ḫa-an-ma {LÚ}KÚR a-ki na-aš-ma-kán KIN-az a-aš-ša-nu-ud-da-a-ri nu tu-uz-zi-iš MA-ḪA[R {D}UTU-ŠI]`
@@ -137,6 +137,7 @@
 `ú-ez-zi na-an {D}UTU-ŠI ar-ḫa a-ri-ia-mi nu ku-iš ar-ḫa tar-nu-ma-aš na-an {D}UTU-ŠI ar-[ḫa tar-na-aḫ-ḫi]`
 > יבוא – אני, שִׁמְשִׁי, אשאל עליו באות; ומי אשר לשילוח הלאה – אותו אני, שִׁמְשִׁי, אשלח הלאה,
 - **פירוק:** `ú-ez-zi` – uwa- "come", pres. 3sg ("יבוא"); `na-an` – =an "it (the army)" ("עליו"); `{D}UTU-ŠI` – "My Sun" ("אני, שמשי"); `ar-ḫa a-ri-ia-mi` – arḫa ariya- "ask by oracle (to the end)", pres. 1sg ("אשאל באות"); `ku-iš ar-ḫa tar-nu-ma-aš` – kui- "who" + arḫa tarna-, verbal noun gen. ("מי אשר לשילוח הלאה"); `ar-[ḫa tar-na-aḫ-ḫi]` – arḫa tarna- "let go", pres. 1sg ("אשלח הלאה").
+- **הערת שוליים:** לשאול באות: לברר אצל האלים, בשאלת אותות, מה לעשות בו.
 
 ### 5.5
 `ku-iš-ša ÉRIN{MEŠ} a-ša-an-du-la-aš-ma na-an-kán {D}UTU-ŠI a-ša-an-du-la-an-ni da-a-la-aḫ-ḫi ma-a-a[n-ma]`
@@ -190,13 +191,13 @@
 
 ### 8.1
 `DI-NA₇{ḪI.A} KUR-ti ku-e ḫa-an-ne-iš-ket₉-te-e-ni na-at SIG₅-in ḫa-an-ni-iš-ke-et-tén na-at-za-kán a-pé-e-el`
-> ואת הדינים אשר אתם דנים בארץ – דּוּנוּ אותם היטב! ואותם, לאיש
-- **פירוק:** `DI-NA₇{ḪI.A}` – DĪNU "lawsuit", pl. ("הדינים"); `KUR-ti` – KUR "land", d.-l. ("בארץ"); `ku-e` – kui- "which", n. pl. ("אשר"); `ḫa-an-ne-iš-ket₉-te-e-ni` – ḫanna- "judge", iterative pres. 2pl ("אתם דנים"); `na-at SIG₅-in` – =at "them" + SIG₅-in "well" ("אותם היטב"); `ḫa-an-ni-iš-ke-et-tén` – ḫanna- "judge", iterative imp. 2pl ("דונו"); `na-at-za-kán` – =at "them" ("ואותם"); `a-pé-e-el` – apā- "that one", gen. ("לאיש").
+> ואת הדינים אשר אתם דנים בארץ – דּוּנוּ אותם היטב! ואותם, (לטובת) איש
+- **פירוק:** `DI-NA₇{ḪI.A}` – DĪNU "lawsuit", pl. ("הדינים"); `KUR-ti` – KUR "land", d.-l. ("בארץ"); `ku-e` – kui- "which", n. pl. ("אשר"); `ḫa-an-ne-iš-ket₉-te-e-ni` – ḫanna- "judge", iterative pres. 2pl ("אתם דנים"); `na-at SIG₅-in` – =at "them" + SIG₅-in "well" ("אותם היטב"); `ḫa-an-ni-iš-ke-et-tén` – ḫanna- "judge", iterative imp. 2pl ("דונו"); `na-at-za-kán` – =at "them" ("ואותם"); `a-pé-e-el` – apā- "that one", gen. ("(לטובת) איש").
 
 ### 8.2
 `ŠA É-ŠU ŠA ŠEŠ-ŠU DAM-ŠU ḫa-aš-ša-an-na-aš-ši pa-an-ku-na-aš-ši {LÚ}ka-e-na-an-ti {LÚ}a-re-eš-ši`
-> מביתו, לאחיו, לאשתו, לבן משפחתו, לבן שבטו, למחותנו, לחברו,
-- **פירוק:** `ŠA É-ŠU` – ŠA "of" + É "house" + -ŠU "his" ("מביתו"); `ŠA ŠEŠ-ŠU` – ŠA "of" + ŠEŠ "brother" ("לאחיו"); `DAM-ŠU` – DAM "wife" ("לאשתו"); `ḫa-aš-ša-an-na-aš-ši` – ḫaššannašši- "of the family" ("לבן משפחתו"); `pa-an-ku-na-aš-ši` – pankunašši- "of the clan" ("לבן שבטו"); `{LÚ}ka-e-na-an-ti` – kaenant- "in-law", d.-l. ("למחותנו"); `{LÚ}a-re-eš-ši` – ara- "friend", d.-l. + =šši "his" ("לחברו").
+> מביתו, אחיו, אשתו, בן משפחתו, בן שבטו, מחותנו, חברו,
+- **פירוק:** `ŠA É-ŠU` – ŠA "of" + É "house" + -ŠU "his" ("מביתו"); `ŠA ŠEŠ-ŠU` – ŠA "of" + ŠEŠ "brother" ("אחיו"); `DAM-ŠU` – DAM "wife" ("אשתו"); `ḫa-aš-ša-an-na-aš-ši` – ḫaššannašši- "of the family" ("בן משפחתו"); `pa-an-ku-na-aš-ši` – pankunašši- "of the clan" ("בן שבטו"); `{LÚ}ka-e-na-an-ti` – kaenant- "in-law", d.-l. ("מחותנו"); `{LÚ}a-re-eš-ši` – ara- "friend", d.-l. + =šši "his" ("חברו").
 
 ### 8.3
 `*ŠA* NINDA! KAŠ ma-a-ni-ia-aḫ-ḫi-ia-at-ti *le*-e ku-iš-ki i-ia-zi nu ša-ra-a-az-zi DI-šar`
@@ -209,7 +210,8 @@
 > אַל תעשו תחתון, ודין תחתון אַל תעשו עליון!
 - **פירוק:** `le-e kat-te-er-ra-aḫ-te-e-ni` – lē "not!" + katterraḫḫ- "make lower", pres. 2pl ("אל תעשו תחתון"); `kat-te-er-ra-ma *ḫa-an-ne*-eš-šar` – katterra- "lower" + ḫanneššar "lawsuit" ("ודין תחתון"); `le-e ša-ra-a-⸢az⸣-zi-ia-aḫ-te-ni` – lē "not!" + šarazziyaḫḫ- "make upper", pres. 2pl ("אל תעשו עליון").
 - **הקבלה:** [equivalent] ויקרא יט:טו – `לֹא תַעֲשׂוּ עָוֶל בַּמִּשְׁפָּט לֹא תִשָּׂא פְנֵי דָל וְלֹא תֶהְדַּר פְּנֵי גָדוֹל` (ויקרא יט:טו): גם שם האיסור כפול, ושני צדדיו הפוכים זה לזה.
-- **הערות:** דין "עליון" הוא הדין המנצח, ו"תחתון" – המפסיד. אותו משפט בא ב־BG 38.3–38.4.
+- **הערות:** אותו משפט בא ב־BG 38.3–38.4.
+- **הערת שוליים:** דין "עליון" הוא הדין המנצח, ו"תחתון" – המפסיד.
 
 ### 8.5
 `ku-it-ma DI-šar šu-me-el Ú-UL tar-uḫ-ḫu-u-wa-aš na-at LUGAL-ia ŠA BE-LÍ-KU-NU me-na-aḫ-ḫa-an-da`

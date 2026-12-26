@@ -40,6 +40,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 | INIM LUGAL *waḫnu-*; *parā memai-*; *awan katta memai-* | `הפך את דבר(י) המלך`; `אמר הלאה`; `אמר *בסוד*` |
 | ḪUL-*lu*; GÙB-*an uttar*, GÙB-*tar* | `רעה`, `דבר רע`; `דבר *פסול*`, `*פסלות*` (literally "left") |
 | *kuwatka* | `בדרך כלשהי` (MI) |
+| *apāt memai-* / *iya-* (pointing forward) | `יאמר / יעשה דבר כזה:` (OL 9.9, pointing back, keeps `את (הדבר) ההוא`) |
 
 ### Translator, OL (2026-12-26; 167 lines)
 **Counts:** the refrain in 20 lines: with *n=at* `זה תחת שבועת הָאֵל יונח!` 3.11, 14.4, 16.8, 17.3, 18.5, 20.4 (and 13.6, broken); with *=ši* `… יונח לו!` 3.8, 4.5, 12.8 (and 19.3, broken); 1.3, 2.7, 5.6, 6.3, 7.5, 15.6, 25.5, 26.8, 40.5 by their own words. `תחת השבועה!` 3 (22.13, 23.17, 24.5). `הָאֵלִים האלה … !` 3 (9.10 `יַאֲבִידוּ` for *ḫarganu-*, 10.11 `כליל` for *arḫa*, 11.6). `שִׁמְרוּ` 7. `זאת למלך` 3, `זאת בהיכל` 2.
@@ -67,7 +68,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 ### Translator, OC (2026-12-26; 174 lines)
 The clauses: the table above. **Counts:** the refrain in 18 lines: `זה תחת שבועת הָאֵל יונח!` 15.6, 18.8, 20.9, 21.4, 27.4 (in 20.9 `יונח` is restored) and, over two lines, 12.5–12.6; `תחת שבועת הָאֵל יונח זה!` 6.6, 11.5, 16.5, 19.5, 20.11; without a clitic 22.4, 24.9, 25.9, 26.4, 28.3, 29.5; `הדבר ההוא תחת … לו!` 10.6. `הָאֵלִים האלה ישמידו אותך!` 1 (17.8). `שִׁמְרוּ` 5, `הִשָּׁבְעוּ` 2, `אחים רבים` 2, `אַל תעלים אותו` 2 (23.4, 24.4).
 **Same as OL, letter for letter:** `חבר ישמע מפי חבר` (22.1 = OL 22.3), `ולא יסגיר` (22.3, 27.4; OL 15.6), `הפך את דברי` (10.3–10.4 = OL 22.11), `אמר הלאה` (20.8 = OL 23.16), `אחריו / ואחריו … זרע שִׁמְשִׁי`, `אדנות של אדם אחר` (21.3; OL has `אדנות אחרת`, *tamai* for *tamel* UN-*aš*), `דבר רע`, `*פסלות*`.
-**New:** LUGAL-*izziya-* `נעשה מלך`; SAG.DU `ראש`; *ḫašša ḫanzašša* `נכדים (ו)נינים`; *andan pai-* + d.-l. `עבר אל`; *šarā dā-* of a lord `הֵרִים`; *šak-* of a lord `הִכִּיר`, of a woman `יָדַע`; *šannā-* `העלים` (*munnāi-* `הסתיר`); *kutruwaḫḫ-* `הֵעִיד`; *laknu-* `הִפִּיל`; *ḫuwapp-* `התאכזר`; *tapariya-* `*החלטה*` (HP); *markiya-* `*גינה*` (UT); EGIR *katta karš-* `*התנתק*`; *para tarna-* (part.) `מותר`; {MUNUS}SUḪUR.LA₅ `משרתת`; ELLU of a woman `בת חורין` (HL); *armizziya-* `*העביר כעל גשר*`.
+**New:** LUGAL-*izziya-* `נעשה מלך`; SAG.DU `ראש`; *ḫašša ḫanzašša* `נכדים (ו)נינים`; *andan pai-* + d.-l. `עבר אל`; *šarā dā-* of a lord `הֵרִים`; *šak-* of a lord `הִכִּיר`, of a woman `יָדַע`; *šannā-* `העלים` (*munnāi-* `הסתיר`); *kutruwaḫḫ-* `הֵעִיד`; *laknu-* `הִפִּיל`; *ḫuwapp-* `התאכזר`; *tapariya-* `*לפי החלטה*` (HP `החלטה`); *markiya-* `*גינה*` (UT); EGIR *katta karš-* `*יינתק*`; *para tarna-* (part.) `מותר`; {MUNUS}SUḪUR.LA₅ `משרתת`; ELLU of a woman `בת חורין` (HL); *armizziya-* `*העביר כעל גשר*`.
 **On TLHdig's gloss alone, marked:** *ḫalli-* 14.8, *kuništayalli-* 23.2, 23.7, *šeknu-* 28.1, *kukupalatar* 29.4.
 **Cruxes:** 10.1–10.2 *kuit*; 11.2; 12–13 (half-lost lines); 14.4–14.5 (the "long day"); 14.6–14.15 (the oath and the death of the one who took it, or of the king); 15.3–15.5; 17.2–17.4 (who takes whom); 20.1–20.8 (who is sent, who treats whom well, who "breaks the mouth"); 23.6–23.8 (whose words); 25; 28; 29.4.
 **Escape:** 20.9 (the repeated line of the refrain, `יונח` restored here). **Gate bugs:** none.

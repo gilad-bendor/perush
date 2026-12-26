@@ -109,6 +109,8 @@ Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד
 
 **OL, OC (translator 1, reviewer 3):** the table of the repeated clauses stands in project 14, Proposals, first section; the refrain weighed and kept (38 copies). GÙB-*an uttar* `דבר *פסול*`, GÙB-*tar* `*פסלות*`; *šannā-* `העלים` / *munnāi-* `הסתיר`; *kuit* at the head of a clause `מפני ש…`; -*za* / =*šmaš* with *ilaliya-*, *šak-* `לעצמו`, `לכם`.
 
+**The last readers (2026-12-26):** *apāt* that points forward to a speech or an act `דבר כזה` (`את (הדבר) ההוא` only when it points back); `שתישמר לעתיד`; `בנפש שלמה`; `כמו ש… – מי שיעבור` (no `ו־` after an open "as"); LÍL `שדה הַבָּר`; *anda peššiya-* of a bolt `הטיל`; {LÚ}*šalašḫa-* `איש הַשַּׁלַשְׁחָה`. The lists: `review-last-reading.md` in every project.
+
 ## H2. Names (machine-read; our keys only)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
@@ -205,6 +207,10 @@ Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:ערמה)(?![֑-ׇא-ת])` | `.` | the heap of grain `עֲרֵמָה` ("cunning") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:במקומם)(?![֑-ׇא-ת])` | `.` | each `במקומו` ("instead of them") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אסורים)(?![֑-ׇא-ת])` | `.` | bound `כבולים` ("forbidden") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:העלמה)(?![֑-ׇא-ת])` | `.` | concealment `הַעֲלָמָה` ("the maiden") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:יתנתק\|ינתק)(?![֑-ׇא-ת])` | `.` | `יינתק` ("hangs up") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:ולאשר\|לאשר)(?![֑-ׇא-ת])` | `.` | to the one who `לזה אשר` ("to approve") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:מפקיד מטה)(?![֑-ׇא-ת])` | `.` | downwards `מַטָּה` ("headquarters") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אחי\|אדוני)(?![֑-ׇא-ת])` | `.` | the construct "brothers / lords of" `אֲחֵי`, `אֲדוֹנֵי` ("my brother / lord", which take their vowels too); `אבי` only by eye: it is mostly "my father" |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:הכרוז)(?![֑-ׇא-ת])` | `.` | the herald `הַכָּרוֹז` ("the leaflet") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:נכרך\|נאסף)(?![֑-ׇא-ת])` | `.` | the calls of PG 39.4, a past: `נִכְרַךְ`, `נֶאֱסַף` ("we will wrap / gather") |

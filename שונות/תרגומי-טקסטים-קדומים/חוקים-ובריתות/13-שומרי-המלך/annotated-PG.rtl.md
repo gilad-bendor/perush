@@ -32,8 +32,8 @@
 
 ### 1.6
 `1 {É}ḫi-i-la-an EGIR-pa ta-me-eš-⸢ša-an-zi⸣ na-aš-ta ša-an-ḫa-an-z[i? ]*x x x x-ta?*`
-> הם *דוחקים לאחור* חצר אחת, ומנקים […]…
-- **פירוק:** `1 {É}ḫi-i-la-an` – "one" + ḫila- "courtyard", acc. ("חצר אחת"); `EGIR-pa ta-me-eš-⸢ša-an-zi⸣` – EGIR-pa damašš- "press back", pres. 3pl ("דוחקים לאחור"); `ša-an-ḫa-an-z[i?` – šanḫ- "seek; sweep", pres. 3pl ("מנקים").
+> הם *דוחקים לאחור* (את מי שנמצא) בחצר אחת, ומנקים […]…
+- **פירוק:** `1 {É}ḫi-i-la-an` – "one" + ḫila- "courtyard", acc. ("(בְּ)חצר אחת"); `EGIR-pa ta-me-eš-⸢ša-an-zi⸣` – EGIR-pa damašš- "press back", pres. 3pl ("דוחקים לאחור"); `ša-an-ḫa-an-z[i?` – šanḫ- "seek; sweep", pres. 3pl ("מנקים").
 - **הערות:** מילולית "לוחצים לאחור חצר אחת". אולי הם מפנים אותה מאנשים; השורה אינה אומרת. אפשר גם "חצר אחת של הארמון".
 
 ### 1.7
@@ -45,7 +45,7 @@
 `*na-at? x x-ni?-it? kar-pa-an-zi {É}ga?-aš-ga?*-aš-te-pa-aš [{UR]UDU}za-⸢ak-ki-in Ú?-UL kar-pa⸣-an-zi na-aš-t[a {LÚ.MEŠ}ME-ŠE-D]I {LÚ.MEŠ́}Ì.DU₈`
 > … מרימים; את המנעול של הַכַּשְׁכַּשְׁתִּפָּה אינם מרימים; [ושומרי־המלך], השוערים
 - **פירוק:** `kar-pa-an-zi` – karp- "lift", pres. 3pl ("מרימים"); `{É}ga?-aš-ga?*-aš-te-pa-aš` – kaškaštipa-, a part of the gatehouse, gen. ("של הכשכשתפה"); `[{UR]UDU}za-⸢ak-ki-in` – zakki- "bar, lock", acc. sg. ("את המנעול"); `Ú?-UL kar-pa⸣-an-zi` – UL "not" + karp- ("אינם מרימים"); `[{LÚ.MEŠ}ME-ŠE-D]I` – MEŠĒDU "(royal) guard", pl. ("שומרי־המלך"); `{LÚ.MEŠ́}Ì.DU₈` – Ì.DU₈ "gatekeeper", pl. ("השוערים").
-- **הערות:** הַכַּשְׁכַּשְׁתִּפָּה היא חלק של בית־השער, ובו השער הגדול (12.4, 48.3). "מרימים את המנעול" – פותחים.
+- **הערת שוליים:** הַכַּשְׁכַּשְׁתִּפָּה היא חלק של בית־השער, ובו השער הגדול (12.4, 48.3). "מרימים את המנעול" – פותחים; "מטילים את המנעול" (48.3) – נועלים.
 
 ### 1.9
 `{LÚ.MEŠ}KISAL.LUḪ pa-ra-a ú?-wa-an-zi`
@@ -76,7 +76,7 @@
 
 ### 2.5
 `na-aš-ma I-NA É-ŠU ku-iš-ki tar-na-an-za {GIŠ}ŠUKUR{ḪI.A}-ma ma-ak-ke-eš-zi`
-> או שמישהו משולח לביתו, – והחניתות רבות (מהם),
+> או שמישהו משולח לביתו, – והחניתות רבות (מן העומדים),
 - **פירוק:** `na-aš-ma` – našma "or" ("או"); `I-NA É-ŠU` – INA "to" + É "house" + -ŠU "his" ("לביתו"); `ku-iš-ki` – kuiški "someone" ("מישהו"); `tar-na-an-za` – tarna- "let go", part. nom. sg. ("משולח"); `{GIŠ}ŠUKUR{ḪI.A}-ma` – ŠUKUR "spear", pl. ("החניתות"); `ma-ak-ke-eš-zi` – makkešš- "become numerous", pres. 3sg ("רבות").
 
 ### 2.6
@@ -117,7 +117,7 @@
 `⸢{URUDU}za⸣-ak-ki-eš Ú-UL kar-pa-an-za na-aš-ma É {NA₄}KIŠIB ku-it-ki ḫa-aš-ša-an-zi nu GI wa-ak-aš-ši?-zi na-aš-ta ma-a-an GI`
 > מנעול אינו מורם, או שפותחים איזה בית חותם, וְהַקָּנֶה *חסר*, – אם (בשביל) הַקָּנֶה
 - **פירוק:** `⸢{URUDU}za⸣-ak-ki-eš` – zakki- "bar, lock", nom. ("מנעול"); `Ú-UL kar-pa-an-za` – UL "not" + karp- "lift", part. nom. sg. ("אינו מורם"); `na-aš-ma` – našma "or" ("או"); `É {NA₄}KIŠIB ku-it-ki` – "house of the seal" + kuitki "some" ("איזה בית חותם"); `ḫa-aš-ša-an-zi` – ḫašš- "open", pres. 3pl ("פותחים"); `GI` – GI "reed" ("הקנה"); `wa-ak-aš-ši?-zi` – waggaš(iya)-(?) "be lacking", pres. 3sg ("חסר"); `ma-a-an GI` – mān "if" + GI "reed" ("אם … הקנה").
-- **הערות:** מהו "הַקָּנֶה" לא נאמר: מן השורות עולה שבלעדיו אי־אפשר לפתוח, ושלא כל אחד רשאי לקבל אותו.
+- **הערת שוליים:** מהו "הַקָּנֶה" לא נאמר: מן השורות עולה שבלעדיו אי־אפשר לפתוח, ושלא כל אחד רשאי לקבל אותו.
 
 ### 3.6
 `⸢ap⸣-pé-ez-zi-iš DUMU.É.GAL pa-ra?-a ú-ez-zi na-an-ši LÚ˽ŠUKUR ⸢KÙ.SI₂₂⸣ Ú-UL ⸢pa!?-a-i!?⸣ na-aš-ta ku-wa-pí pa-ra?-a GAL-i[š?] DUMU.⸢É.GAL ú-ez?-zi⸣ na-⸢aš?-šu?⸣ UGULA 10 na-aš-ma`
@@ -213,7 +213,7 @@
 
 ### 6.4
 `nu-uš-ši te-ez-zi {DUG}kal-ti-ia-wa kat-⸢ta⸣-an pa-i-mi a-pa-⸢a⸣-ša pa-ra-a da-me-ta-ni`
-> לו הוא אומר: "אני הולך למטה, אל *הכד*". וההוא, הלאה, לאחר
+> לו הוא אומר: "אני הולך למטה, אל *הכד*". וההוא, הלאה, לְאַחֵר
 - **פירוק:** `nu-uš-ši te-ez-zi` – =ši "to him" + te- "say", pres. 3sg ("לו הוא אומר"); `{DUG}kal-ti-ia-wa` – kalti-, a vessel, d.-l. + -wa, direct speech ("אל הכד"); `kat-⸢ta⸣-an pa-i-mi` – kattan "down" + pai- "go", pres. 1sg ("אני הולך למטה"); `a-pa-⸢a⸣-ša` – apā- "that one" + =a ("וההוא"); `pa-ra-a` – parā "forth, on" ("הלאה"); `da-me-ta-ni` – tamai- "other", d.-l. ("לאחר").
 - **הערות:** *kalti-* הוא כלי כלשהו, לפי הסימן שלפניו; אינו מוכר לנו ממקום אחר.
 
@@ -254,8 +254,8 @@
 
 ### 8.1
 `ma-a-an-za-kán ga-ma-ar-šu-wa-an-za-ma ku-in ta-ma-aš-⸢zi⸣ nu a-ra-aš a-⸢ri te⸣-ez-zi`
-> ואם מישהו – *הצואה* לוחצת עליו, חבר אומר לחבר,
-- **פירוק:** `ma-a-an-za-kán` – mān "if" ("אם"); `ga-ma-ar-šu-wa-an-za-ma` – kamaršuwant- "defecation, excrement", ergative ("הצואה"); `ku-in` – kui- "someone", acc. ("מישהו … עליו"); `ta-ma-aš-⸢zi⸣` – damašš- "press", pres. 3sg ("לוחצת"); `a-ra-aš a-⸢ri` – ara- "comrade", nom. + d.-l. ("חבר … לחבר"); `te⸣-ez-zi` – te- "say", pres. 3sg ("אומר").
+> ואם על מישהו לוחצת *הצואה*, חבר אומר לחבר,
+- **פירוק:** `ma-a-an-za-kán` – mān "if" ("אם"); `ga-ma-ar-šu-wa-an-za-ma` – kamaršuwant- "defecation, excrement", ergative ("הצואה"); `ku-in` – kui- "someone", acc. ("על מישהו"); `ta-ma-aš-⸢zi⸣` – damašš- "press", pres. 3sg ("לוחצת"); `a-ra-aš a-⸢ri` – ara- "comrade", nom. + d.-l. ("חבר … לחבר"); `te⸣-ez-zi` – te- "say", pres. 3sg ("אומר").
 
 ### 8.2
 `nu-uš-ša-an a-pa-at-ta A-NA GAL ME-ŠE-DI a-ri še-⸢e⸣-ḫu-na-wa-ra-aš pa-iz-zi`
@@ -342,7 +342,7 @@
 `a-pa-aš ⸢na-aḫ-ša⸣-ra-az uš-ke-ez-zi`
 > הוא רואה בְּיִרְאָה.
 - **פירוק:** `a-pa-aš` – apā- "that one" ("הוא"); `⸢na-aḫ-ša⸣-ra-az` – naḫšaratt- "fear" ("ביראה"); `uš-ke-ez-zi` – au(š)- "see", iterative pres. 3sg ("רואה").
-- **הערות:** "רואה את החניתות" – משגיח עליהן; "הוא" – השוער.
+- **הערת שוליים:** "רואה את החניתות" – משגיח עליהן, כמו "רואים את המשמרת" ב־3.4; "הוא" – השוער.
 
 ## § 11 – מי יורד בשער הגדול ומי בשער הקטן
 
@@ -406,6 +406,7 @@
 `{É}ar-ki-ú-i ta-pu-uš-za ZAG-za ti-en-zi ma-a-an ku-e-da-ni-⸢ma!⸣ URU-r[i ZA]G-az ti-ia-u-an-⸢zi⸣`
 > נעמדים לצד הָאַרְכִּיוּ, מימין. ואם בעיר כלשהי להיעמד מימין
 - **פירוק:** `{É}ar-ki-ú-i ta-pu-uš-za` – arkiu-, a part of the entrance, d.-l. + tapušza "beside" ("לצד הארכיו"); `ZAG-za` – ZAG "right", abl. ("מימין"); `ti-en-zi` – tiya- "take one's stand", pres. 3pl ("נעמדים"); `ma-a-an` – mān "if" ("אם"); `ku-e-da-ni-⸢ma!⸣ URU-r[i` – kui- "some", d.-l. + URU "town", d.-l. ("בעיר כלשהי"); `ZA]G-az` – ZAG "right", abl. ("מימין"); `ti-ia-u-an-⸢zi⸣` – tiya- "take one's stand", inf. ("להיעמד").
+- **הערת שוליים:** הָאַרְכִּיוּ הוא חלק של הכניסה. אנשי הַשַּׁלַשְׁחָה מטפלים בָּעֲגָלָה ובפרדים. פירוש שני השמות אינו ידוע.
 
 ## § 13 – מקום העמידה
 
@@ -428,7 +429,7 @@
 
 ### 13.4
 `n[a-a]t-kán pa-ra-a ŠA {LÚ}M[E-Š]E-DI {É}ḫi-i-la-az ú-iš-kán-da-ri`
-> הם יוצאים מחצר שומרי־המלך.
+> הם, (השומרים), יוצאים מחצר שומרי־המלך.
 - **פירוק:** `n[a-a]t-kán` – =at "they" ("הם"); `pa-ra-a … ú-iš-kán-da-ri` – parā uwa- "come out", iterative mid. pres. 3pl ("יוצאים"); `ŠA {LÚ}M[E-Š]E-DI {É}ḫi-i-la-az` – "of the guard(s)" + ḫila- "courtyard", abl. ("מחצר שומרי־המלך").
 - **הערות:** "הם" – כנראה שומרי־המלך; השורה אינה אומרת מי.
 
@@ -625,8 +626,8 @@
 
 ### 22.1
 `1 ⸢DUMU⸣.É.GAL-ma pa-iz-zi nu-uš-ši {LÚ}ŠÀ.TAM {GIŠ}⸢PAN ḫu⸣-it-ti-an ⸢an⸣-d[a-m]a-⸢at-kán⸣`
-> ואחד מנערי ההיכל הולך; והגזבר – קשת מתוחה, והיא
-- **פירוק:** `1 ⸢DUMU⸣.É.GAL-ma` – "one" + DUMU.É.GAL ("ואחד מנערי ההיכל"); `pa-iz-zi` – pai- "go", pres. 3sg ("הולך"); `nu-uš-ši` – =ši "to him" ("לו", 22.3); `{LÚ}ŠÀ.TAM` – ŠÀ.TAM "steward, treasurer" ("הגזבר"); `{GIŠ}⸢PAN` – PAN "bow" ("קשת"); `ḫu⸣-it-ti-an` – ḫuittiya- "draw", part. n. ("מתוחה"); `⸢an⸣-d[a-m]a-⸢at-kán⸣` – anda "in" + =at "it" ("והיא … בתוך").
+> ואחד מנערי ההיכל הולך; ולו הגזבר – קשת מתוחה, והיא
+- **פירוק:** `1 ⸢DUMU⸣.É.GAL-ma` – "one" + DUMU.É.GAL ("ואחד מנערי ההיכל"); `pa-iz-zi` – pai- "go", pres. 3sg ("הולך"); `nu-uš-ši` – =ši "to him" ("ולו"); `{LÚ}ŠÀ.TAM` – ŠÀ.TAM "steward, treasurer" ("הגזבר"); `{GIŠ}⸢PAN` – PAN "bow" ("קשת"); `ḫu⸣-it-ti-an` – ḫuittiya- "draw", part. n. ("מתוחה"); `⸢an⸣-d[a-m]a-⸢at-kán⸣` – anda "in" + =at "it" ("והיא … בתוך").
 
 ### 22.2
 `{KUŠ}pár-du-ug-⸢ga⸣-an-ni tar-na-an 1 {KUŠ}É.MÁ.URU₅.URU-šisic ŠA? LÚ?˽ŠUKUR? IŠ-TU ⸢{GI}?GAG.Ú.TAG.GA⸣`
@@ -636,9 +637,9 @@
 
 ### 22.3
 `⸢šu⸣-u-un-ta-an pa-a-i na-aš EGIR-an-da pa-iz-zi ⸢na⸣-aš-kán {⸢LÚ⸣.MEŠ}ME-⸢ŠE-DU-TIM⸣`
-> מלא, – (הגזבר) נותן לו; וזה הולך מאחור, ועל פני שומרי־המלך
-- **פירוק:** `⸢šu⸣-u-un-ta-an` – šunna- "fill", part. ("מלא"); `pa-a-i` – pai- "give", pres. 3sg ("נותן"); `na-aš EGIR-an-da pa-iz-zi` – =aš "he" + EGIR-anda "after" + pai- "go", pres. 3sg ("וזה הולך מאחור"); `{⸢LÚ⸣.MEŠ}ME-⸢ŠE-DU-TIM⸣` – MEŠĒDU "(royal) guard", pl. ("שומרי־המלך").
-- **הערות:** "לו" – לנער ההיכל.
+> מלא, – נותן (את שניהם); וזה, (הנער), הולך מאחור, ועל פני שומרי־המלך
+- **פירוק:** `⸢šu⸣-u-un-ta-an` – šunna- "fill", part. ("מלא"); `pa-a-i` – pai- "give", pres. 3sg ("נותן"); `na-aš EGIR-an-da pa-iz-zi` – =aš "he" + EGIR-anda "after" + pai- "go", pres. 3sg ("וזה … הולך מאחור"); `{⸢LÚ⸣.MEŠ}ME-⸢ŠE-DU-TIM⸣` – MEŠĒDU "(royal) guard", pl. ("שומרי־המלך").
+- **הערות:** "לו" (22.1) – לנער ההיכל.
 
 ### 22.4
 `DUMU{MEŠ}.É.GAL-ia a-wa-an ar-ḫa pa-iz-zi na-aš pa-iz-zi`
@@ -697,6 +698,7 @@
 > ועוד מאחור, ברווח של איקו אחד, שניים מאנשי אלף השדה
 - **פירוק:** `EGIR-pa-ma-kán nam-ma` – EGIR-pa "behind" + namma "further" ("ועוד מאחור"); `iš-tar-na 1 IKU` – ištarna "between" + "one" + IKU, a measure ("ברווח של איקו אחד"); `2 {LÚ.MEŠ}L[I-I]M˽ṢE-RI` – "two" + LĪM ṢĒRI "(men of) the thousand of the field" ("שניים מאנשי אלף השדה"); `⸢kat-ta(?)⸣` – katta "along"(?) ("הולכים", בשורה הבאה).
 - **נוסחים:** הסופר כתב פעם נוספת "ועוד" ומחק.
+- **הערת שוליים:** "אלף השדה": יחידה בצבא. אנשיה הולכים גם מן הצד, משמאל ומימין (27).
 
 ### 25.2
 `i-ia-an-ta {GIŠ}ŠUKUR{ḪI.A} ḫar-kán-zi ma-a-na-at {LÚ.MEŠ}DUGUD-TIM ma-a-na-at`
@@ -744,8 +746,8 @@
 
 ### 27.1
 `ŠA ⸢LI-IM⸣˽ṢE-RI-ma ku-iš ⸢ÉRIN{MEŠ}⸣-az nu ták-šu-la-a-an ta-pu-ú-ša`
-> ואנשי הצבא אשר לאלף השדה – *בהסדר*, מן הצד,
-- **פירוק:** `ŠA ⸢LI-IM⸣˽ṢE-RI-ma` – ŠA "of" + LĪM ṢĒRI "the thousand of the field" ("לאלף השדה"); `ku-iš ⸢ÉRIN{MEŠ}⸣-az` – kui- "which" + ÉRIN "troops" ("אנשי הצבא אשר"); `ták-šu-la-a-an` – takšul(a)-, "in agreement, in order"(?) ("בהסדר"); `ta-pu-ú-ša` – tapuša "at the side" ("מן הצד").
+> ואנשי הצבא אשר לאלף השדה – *בסדר אחד*, מן הצד,
+- **פירוק:** `ŠA ⸢LI-IM⸣˽ṢE-RI-ma` – ŠA "of" + LĪM ṢĒRI "the thousand of the field" ("לאלף השדה"); `ku-iš ⸢ÉRIN{MEŠ}⸣-az` – kui- "which" + ÉRIN "troops" ("אנשי הצבא אשר"); `ták-šu-la-a-an` – takšul(a)-, "in agreement, in order"(?) ("בסדר אחד"); `ta-pu-ú-ša` – tapuša "at the side" ("מן הצד").
 
 ### 27.2
 `⸢iš-ga-ra⸣-a-an ḫar-zi GÙB-la-aš GÙB-la-az iš-ka-ra-a-an ḫar-⸢zi⸣ n[a-a]t(?)`
@@ -766,7 +768,7 @@
 
 ### 28.1
 `⸢nam-ma⸣ ma-a-an ḫa-an-te-ez-zi-aš ku-iš ku-it tar-na-i`
-> ועוד: אם מישהו מן הראשונים מניח לדבר־מה לעבור,
+> ועוד: אם מישהו מן הראשונים (בשיירה) מניח לדבר־מה לעבור,
 - **פירוק:** `⸢nam-ma⸣` – namma "further" ("ועוד"); `ma-a-an` – mān "if" ("אם"); `ḫa-an-te-ez-zi-aš ku-iš` – ḫantezzi- "first, front" + kui- "someone" ("מישהו מן הראשונים"); `ku-it tar-na-i` – kui- "something" + tarna- "let", pres. 3sg ("מניח לדבר־מה לעבור").
 
 ### 28.2
@@ -807,7 +809,7 @@
 `na-at-kán A-NA GAL ME-ŠE-DI ki-iš-ša-ri-i d[a-a-i(?)`
 > *ושָׂם* אותו ביד ראש שומרי־המלך […]
 - **פירוק:** `na-at-kán` – =at "it" ("אותו"); `A-NA GAL ME-ŠE-DI ki-iš-ša-ri-i` – ANA "to" + GAL "chief" + MEŠĒDU ("ראש שומרי־המלך") + keššar "hand", d.-l. ("ביד"); `d[a-a-i(?)` – dai- "put", pres. 3sg ("שם").
-- **הערות:** "דין" שאפשר לשים ביד – כנראה הלוח שהתביעה כתובה עליו.
+- **הערת שוליים:** "דין" שאפשר לשים ביד – כנראה הלוח שהתביעה כתובה עליו.
 
 ### 29.13
 `DI-NU na-at A-NA GAL ME-ŠE-DI *me*-ma-i GAL ME-ŠE-DI-ma [`
@@ -844,7 +846,7 @@
 
 ### 30.6
 `ti-i-e-ez-zi na-aš-ta nam-ma 1 DI-NAM pa-ra-a ⸢kar⸣-pa-an-zi`
-> נעמד. ושוב *מוציאים* דין אחד.
+> נעמד. ושוב *מוציאים* (אל המלך) דין אחד.
 - **פירוק:** `ti-i-e-ez-zi` – tiya- "take one's stand", pres. 3sg ("נעמד"); `na-aš-ta nam-ma` – namma "again" ("ושוב"); `1 DI-NAM` – "one" + DĪNU "lawsuit", acc. ("דין אחד"); `pa-ra-a ⸢kar⸣-pa-an-zi` – parā karp- "lift out", pres. 3pl ("מוציאים").
 
 ## § 31 – בין תובע לתובע
@@ -861,8 +863,8 @@
 
 ### 31.3
 `ar-ḫa tar-na-an-zi nu-za GAL ME-ŠE-DI pé-e-ta-an-pát ḫar-zi 2 BE-LU-TI-ma-aš-ši`
-> משלחים הלאה, ראש שומרי־המלך מחזיק במקומו עצמו; ושני האדונים
-- **פירוק:** `ar-ḫa tar-na-an-zi` – arḫa tarna- "let go", pres. 3pl ("משלחים הלאה"); `GAL ME-ŠE-DI` – GAL "chief" + MEŠĒDU ("ראש שומרי־המלך"); `pé-e-ta-an-pát ḫar-zi` – peda- "place" + =pat "same" + ḫark- "hold", pres. 3sg ("מחזיק במקומו עצמו"); `2 BE-LU-TI-ma-aš-ši` – "two" + BĒLU "lord", pl. + =ši ("ושני האדונים").
+> משלחים הלאה, ראש שומרי־המלך מחזיק באותו מקום; ושני האדונים
+- **פירוק:** `ar-ḫa tar-na-an-zi` – arḫa tarna- "let go", pres. 3pl ("משלחים הלאה"); `GAL ME-ŠE-DI` – GAL "chief" + MEŠĒDU ("ראש שומרי־המלך"); `pé-e-ta-an-pát ḫar-zi` – peda- "place" + =pat "same" + ḫark- "hold", pres. 3sg ("מחזיק באותו מקום"); `2 BE-LU-TI-ma-aš-ši` – "two" + BĒLU "lord", pl. + =ši ("ושני האדונים").
 
 ### 31.4
 `ku-i-e-eš EGIR-an a-ra-an-ta ma-a-⸢na?-at?⸣ LÚ?˽ŠUKUR?⸣ ma-[a-na-at {LÚ}]ME-[ŠE]-DI na-at EGIR-pa pa-a-an-zi nu EGIR-pa`
@@ -871,8 +873,8 @@
 
 ### 31.5
 `{LÚ.MEŠ}ME-ŠE-DI ú-e-mi-an-zi a-ra-aḫ-zi-ia-az ku-iš {LÚ}ME-ŠE-DI ḫar-zi`
-> מוצאים את שומרי־המלך, (ואת) שומר־המלך אשר מחזיק (מקום) מבחוץ.
-- **פירוק:** `{LÚ.MEŠ}ME-ŠE-DI` – MEŠĒDU "(royal) guard", pl. ("שומרי־המלך"); `ú-e-mi-an-zi` – wemiya- "find", pres. 3pl ("מוצאים"); `a-ra-aḫ-zi-ia-az` – araḫz(iy)a- "outside", abl. ("מבחוץ"); `ku-iš {LÚ}ME-ŠE-DI ḫar-zi` – kui- "who" + MEŠĒDU "(royal) guard" ("שומר־המלך") + ḫark- "hold", pres. 3sg ("אשר מחזיק").
+> פוגשים את שומרי־המלך, (ואת) שומר־המלך אשר מחזיק (מקום) מבחוץ.
+- **פירוק:** `{LÚ.MEŠ}ME-ŠE-DI` – MEŠĒDU "(royal) guard", pl. ("שומרי־המלך"); `ú-e-mi-an-zi` – wemiya- "find, meet", pres. 3pl ("פוגשים"); `a-ra-aḫ-zi-ia-az` – araḫz(iy)a- "outside", abl. ("מבחוץ"); `ku-iš {LÚ}ME-ŠE-DI ḫar-zi` – kui- "who" + MEŠĒDU "(royal) guard" ("שומר־המלך") + ḫark- "hold", pres. 3sg ("אשר מחזיק").
 
 ### 31.6
 `ma-a-aḫ-ḫa-an-ma šar-kán-ti-in ta-ma-in ú-wa-te-ez-zi`
@@ -912,9 +914,8 @@
 
 ### 33.1
 `ma-a-an DUMU.É.GAL-ma EGIR-an-da me-[mi]-an ú-da-i na-aš GÙB-la-az-pát`
-> ואם נער ההיכל מביא אחר כך דבר, הוא, משמאל דווקא,
-- **פירוק:** `ma-a-an` – mān "if" ("אם"); `DUMU.É.GAL-ma` – DUMU.É.GAL "palace servant" ("נער ההיכל"); `EGIR-an-da` – EGIR-anda "afterwards" ("אחר כך"); `me-[mi]-an ú-da-i` – memiya- "word, message", acc. + uda- "bring", pres. 3sg ("מביא … דבר"); `na-aš` – =aš "he" ("הוא"); `GÙB-la-az-pát` – GÙB "left", abl. + =pat ("משמאל דווקא").
-- **הערות:** "דבר" – הודעה, *memiya-*.
+> ואם נער ההיכל מביא אחר כך הודעה, הוא, משמאל דווקא,
+- **פירוק:** `ma-a-an` – mān "if" ("אם"); `DUMU.É.GAL-ma` – DUMU.É.GAL "palace servant" ("נער ההיכל"); `EGIR-an-da` – EGIR-anda "afterwards" ("אחר כך"); `me-[mi]-an ú-da-i` – memiya- "word, message", acc. + uda- "bring", pres. 3sg ("מביא … הודעה"); `na-aš` – =aš "he" ("הוא"); `GÙB-la-az-pát` – GÙB "left", abl. + =pat ("משמאל דווקא").
 
 ### 33.2
 `IŠ-TU DUMU{MEŠ}.É.GAL EGIR-an-da ú-ez-zi EGIR-pa-ma-aš ku-wa-pí ú-ez-zi`
@@ -1009,7 +1010,7 @@
 `ḫal-⸢zi-iš⸣-ša-an-zi`
 > הם קוראים.
 - **פירוק:** `ḫal-⸢zi-iš⸣-ša-an-zi` – ḫalzai- "call", iterative pres. 3pl ("קוראים").
-- **הערות:** "כריכה" הוא מונח של שומרי־המלך: *ḫulaliya-* "לכרוך (חוט)". נראה שהם מקיפים את הזרים. הפועל חוזר ב־39.4.
+- **הערת שוליים:** "כריכה" הוא מונח של שומרי־המלך, מן הפועל "לכרוך (חוט)": נראה שהם מקיפים את הזרים. הפועל חוזר ב־39.4.
 
 ## § 37 – מי שמחזיק שרביט
 
@@ -1020,7 +1021,7 @@
 
 ### 37.2
 `[{LÚ.M]EŠ}ME-ŠE-DU-TI-ma-kán ku-i-e-eš a-aš-ša-an-zi nu ma-a-an {GIŠ}ŠUKUR ku-iš`
-> ושומרי־המלך אשר נשארים, – אם מישהו חנית
+> ושומרי־המלך אשר נשארים, – אם מישהו (מהם) חנית
 - **פירוק:** `[{LÚ.M]EŠ}ME-ŠE-DU-TI-ma-kán ku-i-e-eš` – MEŠĒDU "(royal) guard", pl. ("שומרי־המלך") + kui- "who", pl. ("אשר"); `a-aš-ša-an-zi` – āšš- "remain", pres. 3pl ("נשארים"); `ma-a-an` – mān "if" ("אם"); `{GIŠ}ŠUKUR` – ŠUKUR "spear" ("חנית"); `ku-iš` – kui- "someone" ("מישהו").
 
 ### 37.3
@@ -1059,12 +1060,12 @@
 
 ### 38.3
 `EGIR-an-da pa-a-an-zi na-at {GIŠ}GIDRU-u-wa-an-⸢te-eš EGIR-an-da⸣ Ú-UL pa-⸢a⸣-[an-zi]`
-> הולכים מאחור, – הם, בעלי השרביטים, אינם הולכים מאחור;
-- **פירוק:** `EGIR-an-da pa-a-an-zi` – EGIR-anda "behind" + pai- "go", pres. 3pl ("הולכים מאחור"); `na-at` – =at "they" ("הם"); `{GIŠ}GIDRU-u-wa-an-⸢te-eš` – GIDRU "staff" + -want- "having", nom. pl. ("בעלי השרביטים"); `EGIR-an-da⸣ Ú-UL pa-⸢a⸣-[an-zi]` – the same with UL "not" ("אינם הולכים מאחור").
+> הולכים (כולם), – הם, בעלי השרביטים, אינם הולכים מאחור;
+- **פירוק:** `EGIR-an-da pa-a-an-zi` – EGIR-anda "behind" + pai- "go", pres. 3pl ("אחרי", בשורה הקודמת; "הולכים"); `na-at` – =at "they" ("הם"); `{GIŠ}GIDRU-u-wa-an-⸢te-eš` – GIDRU "staff" + -want- "having", nom. pl. ("בעלי השרביטים"); `EGIR-an-da⸣ Ú-UL pa-⸢a⸣-[an-zi]` – the same with UL "not" ("אינם הולכים מאחור").
 
 ### 38.4
 `{GIŠ}ŠUKUR{ḪI.A}-za ta-an-zi`
-> הם לוקחים חניתות.
+> (אלא) הם לוקחים חניתות.
 - **פירוק:** `{GIŠ}ŠUKUR{ḪI.A}-za` – ŠUKUR "spear", pl. ("החניתות"); `ta-an-zi` – dā- "take", pres. 3pl ("לוקחים").
 
 ## § 39 – התובע האחרון
@@ -1089,7 +1090,7 @@
 `ḫu-u-la-li-it-ta-at-wa GAL ME-ŠE-DI-ma na-aš-ma UGULA 10 ME-ŠE-DI na-aš-ma ⸢NIMGIR⸣.ÉRIN⸢{MEŠ}⸣ LUGAL-i te-ez-zi ta-ru-up-ta-at-wa`
 > "נִכְרַךְ!" וראש שומרי־המלך או ממונה העשרה של שומרי־המלך או כרוז הצבא אומר למלך: "נֶאֱסַף!"
 - **פירוק:** `ḫu-u-la-li-it-ta-at-wa` – ḫulaliya- "wind, wrap", mid. pret. 3sg + -wa, direct speech ("נכרך"); `GAL ME-ŠE-DI-ma` – GAL "chief" + MEŠĒDU ("ראש שומרי־המלך"); `UGULA 10 ME-ŠE-DI` – UGULA "overseer" + "ten" + MEŠĒDU ("ממונה העשרה של שומרי־המלך"); `⸢NIMGIR⸣.ÉRIN⸢{MEŠ}⸣` – NIMGIR.ÉRIN.MEŠ "herald of the troops" ("כרוז הצבא"); `LUGAL-i te-ez-zi` – LUGAL "king", d.-l. + te- "say", pres. 3sg ("אומר למלך"); `ta-ru-up-ta-at-wa` – tarupp- "gather", mid. pret. 3sg + -wa ("נאסף").
-- **הערות:** שני הפעלים בעבר, בלי נושא: כך מודיעים שהכול הסתיים. למלך אומרים מילה אחרת מזו שהשומרים אומרים ביניהם.
+- **הערת שוליים:** כך מודיעים, כנראה, שהכול הסתיים. למלך אומרים מילה אחרת מזו שהשומרים אומרים ביניהם.
 
 ## § 40 – כשהמלך מבקש מרכבה
 
@@ -1118,20 +1119,20 @@
 
 ### 40.5
 `nu {GIŠ}GIGIR me-na-aḫ-ḫa-an-da ta-me-eš-ša-an ḫar-zi na-⸢at⸣ Ú-UL ak-kur-ri-ia-i`
-> והוא מחזיק את המרכבה לחוצה ממול, והיא אינה …?
-- **פירוק:** `{GIŠ}GIGIR` – GIGIR "chariot", acc. ("את המרכבה"); `me-na-aḫ-ḫa-an-da` – menaḫḫanda "opposite" ("ממול"); `ta-me-eš-ša-an ḫar-zi` – damašš- "press", part. + ḫark- "hold", pres. 3sg ("מחזיק … לחוצה"); `na-⸢at⸣` – =at "it" ("והיא"); `Ú-UL ak-kur-ri-ia-i` – UL "not" + akkurriya-, pres. 3sg, not known ("אינה …?").
+> והוא מחזיק את המרכבה ממול ולוחץ (עליה), והיא אינה …?
+- **פירוק:** `{GIŠ}GIGIR` – GIGIR "chariot", acc. ("את המרכבה"); `me-na-aḫ-ḫa-an-da` – menaḫḫanda "opposite" ("ממול"); `ta-me-eš-ša-an ḫar-zi` – damašš- "press", part. + ḫark- "hold", pres. 3sg ("מחזיק … ולוחץ"); `na-⸢at⸣` – =at "it" ("והיא"); `Ú-UL ak-kur-ri-ia-i` – UL "not" + akkurriya-, pres. 3sg, not known ("אינה …?").
 
 ## § 41 – "הַצִּדָּה!"
 
 ### 41.1
 `{LÚ.MEŠ}ME-ŠE-DI-ma ku-e {GIŠ}ŠUKUR{ḪI.A} ḫar-kán-zi na-at A-NA {LÚ}ša-la-aš-ḫa ⸢{GIŠ}ŠUKUR!?{ḪI}!?{⸣.[A}?]`
-> ואת החניתות אשר מחזיקים שומרי־המלך, – אותן, לַשַּׁלַשְׁחָה, *את החניתות*
-- **פירוק:** `{LÚ.MEŠ}ME-ŠE-DI-ma` – MEŠĒDU "(royal) guard", pl. ("שומרי־המלך"); `ku-e {GIŠ}ŠUKUR{ḪI.A} ḫar-kán-zi` – kui- "which" + ŠUKUR "spear", pl. ("החניתות") + ḫark- "hold", pres. 3pl ("מחזיקים"); `na-at` – =at "them" ("אותן"); `A-NA {LÚ}ša-la-aš-ḫa` – ANA "to" + šalašḫa- ("לשלשחה"); `⸢{GIŠ}ŠUKUR!?{ḪI}!?{⸣.[A}?]` – ŠUKUR "spear", pl. ("החניתות").
+> ואת החניתות אשר מחזיקים שומרי־המלך, – את *החניתות* ההן, לאיש הַשַּׁלַשְׁחָה,
+- **פירוק:** `{LÚ.MEŠ}ME-ŠE-DI-ma` – MEŠĒDU "(royal) guard", pl. ("שומרי־המלך"); `ku-e {GIŠ}ŠUKUR{ḪI.A} ḫar-kán-zi` – kui- "which" + ŠUKUR "spear", pl. ("החניתות") + ḫark- "hold", pres. 3pl ("מחזיקים"); `na-at` – =at "them" ("ההן"); `A-NA {LÚ}ša-la-aš-ḫa` – ANA "to" + šalašḫa- ("לאיש השלשחה"); `⸢{GIŠ}ŠUKUR!?{ḪI}!?{⸣.[A}?]` – ŠUKUR "spear", pl. ("החניתות").
 
 ### 41.2
 `pí-an-zi ma-a-aḫ-ḫa-an {GIŠ}ḫu-lu-ga-an-ni-iš pár-na-aš-ša pa-iz-zi {LÚ}ša-la-aš-ḫa-aš-⸢ma⸣`
-> הם נותנים. כאשר הָעֲגָלָה הולכת לביתה, הַשַּׁלַשְׁחָה
-- **פירוק:** `pí-an-zi` – pai- "give", pres. 3pl ("נותנים"); `ma-a-aḫ-ḫa-an` – maḫḫan "when" ("כאשר"); `{GIŠ}ḫu-lu-ga-an-ni-iš pár-na-aš-ša pa-iz-zi` – ḫuluganni- "coach", nom. + parna- "house", all. + =šša "its" + pai- "go", pres. 3sg ("העגלה הולכת לביתה"); `{LÚ}ša-la-aš-ḫa-aš-⸢ma⸣` – šalašḫa-, nom. sg. ("השלשחה").
+> הם נותנים. כאשר הָעֲגָלָה הולכת לביתה, איש הַשַּׁלַשְׁחָה
+- **פירוק:** `pí-an-zi` – pai- "give", pres. 3pl ("נותנים"); `ma-a-aḫ-ḫa-an` – maḫḫan "when" ("כאשר"); `{GIŠ}ḫu-lu-ga-an-ni-iš pár-na-aš-ša pa-iz-zi` – ḫuluganni- "coach", nom. + parna- "house", all. + =šša "its" + pai- "go", pres. 3sg ("העגלה הולכת לביתה"); `{LÚ}ša-la-aš-ḫa-aš-⸢ma⸣` – šalašḫa-, nom. sg. ("איש השלשחה").
 
 ### 41.3
 `{GIŠ}ŠUKUR{ḪI.A} A-NA {LÚ}Ì.DU₈ pa-a-i ⸢na⸣-at-kán {É}ḫi-lam-ni ša-ra-a pé-e-da-⸢i⸣`
@@ -1193,6 +1194,7 @@
 `KÁ.GAL-aš ma-an-ni-in-ku-wa-aḫ-ḫi nu {LÚ.MEŠ}ALAM.ZU₉-TIM {LÚ}[ki-i-ta-aš-ša]`
 > הוא מגיע סמוך לשער הגדול, השחקנים [ואיש־הַקִּיתָה],
 - **פירוק:** `KÁ.GAL-aš` – KÁ.GAL "main gate", d.-l. ("לשער הגדול"); `ma-an-ni-in-ku-wa-aḫ-ḫi` – maninkuwaḫḫ- "come near", pres. 3sg ("מגיע סמוך"); `{LÚ.MEŠ}ALAM.ZU₉-TIM` – ALAM.ZU₉ "performer", pl. ("השחקנים"); `{LÚ}[ki-i-ta-aš-ša]` – kīta-, a cultic crier + =a "and" ("ואיש־הקיתה").
+- **הערת שוליים:** איש־הַקִּיתָה: קורא קריאות בטקסים. פירוש התואר אינו ידוע.
 
 ### 43.3
 `ŠA LÚ{MEŠ}˽ŠUKUR A-NA {GIŠ}ŠUKUR{ḪI.A} *〈〈ḫa-an-te-ez-zi〉〉 EGIR!?-an x* [ḫu-ia-an-te-eš]`
@@ -1230,13 +1232,13 @@
 
 ### 44.4
 `[LÚ{MEŠ} {UR]U}ḫa-aḫ-ḫa-ma ⸢EGIR⸣-an ḫu-ia-an-te-eš ŠA ⸢LÚ{MEŠ}˽ŠUKUR⸣-ma-aš-〈ma-aš〉 {GIŠ}ŠUK[UR{ḪI.A}]`
-> ואנשי חַחְחָה רצים מאחור; והחניתות של אנשי החנית
+> ואנשי (העיר) חַחְחָה רצים מאחור; והחניתות של אנשי החנית
 - **פירוק:** `[LÚ{MEŠ} {UR]U}ḫa-aḫ-ḫa-ma` – LÚ "man", pl. + the town Ḫaḫḫa ("ואנשי חחחה"); `⸢EGIR⸣-an ḫu-ia-an-te-eš` – EGIR-an "behind" + ḫuwai- "run", part. nom. pl. ("רצים מאחור"); `ŠA ⸢LÚ{MEŠ}˽ŠUKUR⸣-ma-aš-〈ma-aš〉` – ŠA "of" + LÚ ŠUKUR "spear-man", pl. ("של אנשי החנית"); `{GIŠ}ŠUK[UR{ḪI.A}]` – ŠUKUR "spear", pl. ("החניתות").
 
 ### 44.5
 `[LÚ{MEŠ}˽Š]UKUR KÙ.SI₂₂-ia pé-ra-an KI.MIN ḫu-ia-an-te-eš LÚ{MEŠ} {URU}ḫa-⸢aḫ⸣-ḫa-ma EGIR-an [ ]`
-> ואנשי חנית־הזהב – כמו כן, רצים לפניהם; ואנשי חַחְחָה, מאחור, […]
-- **פירוק:** `[LÚ{MEŠ}˽Š]UKUR KÙ.SI₂₂-ia` – LÚ ŠUKUR KÙ.SI₂₂ "man of the golden spear", pl. ("אנשי חנית־הזהב") + =ya "and"; `pé-ra-an KI.MIN ḫu-ia-an-te-eš` – peran "before" + KI.MIN "ditto" + ḫuwai- "run", part. nom. pl. ("כמו כן, רצים לפניהם"); `LÚ{MEŠ} {URU}ḫa-⸢aḫ⸣-ḫa-ma EGIR-an` – as in 44.4 ("ואנשי חחחה, מאחור").
+> ואנשי חנית־הזהב רצים לפניהם כמו כן; ואנשי חַחְחָה, מאחור, […]
+- **פירוק:** `[LÚ{MEŠ}˽Š]UKUR KÙ.SI₂₂-ia` – LÚ ŠUKUR KÙ.SI₂₂ "man of the golden spear", pl. ("אנשי חנית־הזהב") + =ya "and"; `pé-ra-an KI.MIN ḫu-ia-an-te-eš` – peran "before" + KI.MIN "ditto" + ḫuwai- "run", part. nom. pl. ("רצים לפניהם כמו כן"); `LÚ{MEŠ} {URU}ḫa-⸢aḫ⸣-ḫa-ma EGIR-an` – as in 44.4 ("ואנשי חחחה, מאחור").
 
 ### 44.6
 `[i-ia-a]n-ta nu SÌR-RU ma-a-aḫ-ḫa-an-ma-aš-ta {LÚ.MEŠ}ALAM.ZU₉ ⸢{É}⸣ḫi-lam-⸢na-aš⸣`
@@ -1274,8 +1276,8 @@
 
 ### 45.2
 `[nu?] *ku-wa-pí* LÚ{MEŠ}˽ŠUKUR *{GIŠ}ŠUKUR{ḪI.A} ti-ia-an-te-eš ku-wa-pí pa-a-an?-zi? a-pé*-⸢e?-ta?-az?-pát?⸣ pa-iz-zi GAL ŠU[KUR{ḪI.A}(?)]`
-> במקום שאנשי החנית עומדים, (עם) החניתות, – כשהם *הולכים*, מן המקום ההוא *עצמו* הולך ראש *אנשי החנית*
-- **פירוק:** `*ku-wa-pí*` – kuwapi "where" ("במקום ש־"); `LÚ{MEŠ}˽ŠUKUR *{GIŠ}ŠUKUR{ḪI.A} ti-ia-an-te-eš` – LÚ ŠUKUR, pl. ("אנשי החנית") + ŠUKUR "spear", pl. ("החניתות") + tiya- "take one's stand", part. nom. pl. c. ("עומדים"), as in 25.3; `ku-wa-pí pa-a-an?-zi?` – kuwapi "when" + pai- "go", pres. 3pl ("כשהם הולכים"); `a-pé*-⸢e?-ta?-az?-pát?⸣` – apā- "that", abl. + =pat ("מן המקום ההוא עצמו"); `pa-iz-zi` – pai- "go", pres. 3sg ("הולך"); `GAL ŠU[KUR{ḪI.A}(?)]` – GAL "chief" + ŠUKUR "spear", pl. ("ראש אנשי החנית").
+> מן המקום שאנשי החנית עומדים (בו), (עם) החניתות, – כשהם *הולכים*, מן המקום ההוא *עצמו* הולך ראש *אנשי החנית*
+- **פירוק:** `*ku-wa-pí*` – kuwapi "where" ("המקום ש־"); `LÚ{MEŠ}˽ŠUKUR *{GIŠ}ŠUKUR{ḪI.A} ti-ia-an-te-eš` – LÚ ŠUKUR, pl. ("אנשי החנית") + ŠUKUR "spear", pl. ("החניתות") + tiya- "take one's stand", part. nom. pl. c. ("עומדים"), as in 25.3; `ku-wa-pí pa-a-an?-zi?` – kuwapi "when" + pai- "go", pres. 3pl ("כשהם הולכים"); `a-pé*-⸢e?-ta?-az?-pát?⸣` – apā- "that", abl. + =pat ("מן המקום ההוא עצמו"); `pa-iz-zi` – pai- "go", pres. 3sg ("הולך"); `GAL ŠU[KUR{ḪI.A}(?)]` – GAL "chief" + ŠUKUR "spear", pl. ("ראש אנשי החנית").
 
 ### 45.3
 `[kat?-t]a?-an *ti?-ia?-zi* {LÚ}ME-ŠE-DI-ma {GIŠ}GU.⸢ZA⸣ da-a-i na-aš-kán A-NA DUMU[{MEŠ}].⸢É⸣.[GA]L-TIM`
@@ -1284,13 +1286,13 @@
 
 ### 45.4
 `[GÙ]B-la-az a-wa-an ar-ḫa pa-iz-zi na-aš pa-iz-zi {GIŠ}UM[BI]N GÙB-la-az`
-> משמאל, הוא חולף; והוא הולך, (ליד) הגלגל, משמאל,
+> משמאל, הוא חולף; והוא הולך; (ליד) הגלגל, משמאל,
 - **פירוק:** `[GÙ]B-la-az` – GÙB "left", abl. ("משמאל"); `a-wa-an ar-ḫa pa-iz-zi` – awan arḫa "away past" + pai- "go", pres. 3sg ("חולף על פני"); `na-aš pa-iz-zi` – =aš "he" + pai- "go", pres. 3sg ("והוא הולך"); `{GIŠ}UM[BI]N` – UMBIN "wheel" ("הגלגל"); `GÙB-la-az` – GÙB "left", abl. ("משמאל").
 
 ### 45.5
 `⸢i⸣-ia-at-ta ma-a-aḫ-ḫa-an-ma {GIŠ}ḫu-lu-⸢ga-an-ni-in⸣ wa-aḫ-nu-⸢wa-an⸣-zi`
-> (הוא) צועד. וכאשר מסובבים את הָעֲגָלָה,
-- **פירוק:** `⸢i⸣-ia-at-ta` – iya- "go", mid. pres. 3sg ("צועד"); `ma-a-aḫ-ḫa-an-ma` – maḫḫan "when" ("וכאשר"); `{GIŠ}ḫu-lu-⸢ga-an-ni-in⸣` – ḫuluganni- "coach", acc. ("את העגלה"); `wa-aḫ-nu-⸢wa-an⸣-zi` – waḫnu- "turn", pres. 3pl ("מסובבים").
+> הוא צועד. וכאשר מסובבים את הָעֲגָלָה,
+- **פירוק:** `⸢i⸣-ia-at-ta` – iya- "go", mid. pres. 3sg ("הוא צועד"); `ma-a-aḫ-ḫa-an-ma` – maḫḫan "when" ("וכאשר"); `{GIŠ}ḫu-lu-⸢ga-an-ni-in⸣` – ḫuluganni- "coach", acc. ("את העגלה"); `wa-aḫ-nu-⸢wa-an⸣-zi` – waḫnu- "turn", pres. 3pl ("מסובבים").
 
 ### 45.6
 `nu {GIŠ}GU.ZA ti-it-ta-nu-zi`
@@ -1348,8 +1350,8 @@
 
 ### 47.6
 `{LÚ}ME-ŠE-DI-ma ar-ta nu a-pa-aš UŠ-⸢KÉ-EN⸣ ma-a-na-aš-ta {GIŠ}GIGIR-za-ma ku-wa-pí an-da pa-iz-zi`
-> איזה שומר־המלך שעומד (שם), הוא משתחווה. ואם (המלך) נכנס לאן שהוא במרכבה,
-- **פירוק:** `{LÚ}ME-ŠE-DI-ma ar-ta` – MEŠĒDU "(royal) guard" ("שומר־המלך") + ar- "stand", mid. pres. 3sg ("עומד"); `a-pa-aš UŠ-⸢KÉ-EN⸣` – as in 47.4 ("הוא משתחווה"); `ma-a-na-aš-ta` – mān "if" ("ואם"); `{GIŠ}GIGIR-za-ma` – GIGIR "chariot", abl. ("במרכבה"); `ku-wa-pí an-da pa-iz-zi` – kuwapi "somewhere" + anda pai- "go in", pres. 3sg ("נכנס לאן שהוא").
+> איזה שומר־המלך שעומד (שם), הוא משתחווה. ואם (המלך) נכנס במרכבה אל מקום כלשהו,
+- **פירוק:** `{LÚ}ME-ŠE-DI-ma ar-ta` – MEŠĒDU "(royal) guard" ("שומר־המלך") + ar- "stand", mid. pres. 3sg ("עומד"); `a-pa-aš UŠ-⸢KÉ-EN⸣` – as in 47.4 ("הוא משתחווה"); `ma-a-na-aš-ta` – mān "if" ("ואם"); `{GIŠ}GIGIR-za-ma` – GIGIR "chariot", abl. ("במרכבה"); `ku-wa-pí an-da pa-iz-zi` – kuwapi "somewhere" + anda pai- "go in", pres. 3sg ("נכנס … אל מקום כלשהו").
 
 ### 47.7
 `na-aš-ta ma-a-aḫ-ḫa-an LUGAL-uš {GIŠ}GIGIR-za kat-ta ti-ia-[zi GAL ME-Š]E-DI LUGAL-⸢i EGIR⸣-an-da IT-TI {LÚ.MEŠ}ME-ŠE-DI UŠ-KÉ-EN-[NU ka]r-šu-wa-ša ku-⸢iš⸣ {LÚ}ME-ŠE-DI na-aš ŠA {GIŠ}GIGIR ZAG-aš {GIŠ}UMBIN me-na-aḫ-ḫa-an-da UŠ-KÉ-EN ⸢{LÚ}sicKAR⸣-TAP-PU-ma GÙB-la-aš {GIŠ}UMBIN me-na-a[ḫ-ḫa-an-da] UŠ-KÉ-EN`
@@ -1422,9 +1424,9 @@
 
 ### 51.3
 `IT-TI {LÚ}Ì.DU₈ É(.)[ ]-ma? ⸢KI⸣.MIN`
-> אצל השוער …[…]… – כמו כן.
+> אצל השוער …[…]… – כמו כן, (הוא שָׂם אותה).
 - **פירוק:** `IT-TI {LÚ}Ì.DU₈` – ITTI "with" + Ì.DU₈ "gatekeeper" ("אצל השוער"); `⸢KI⸣.MIN` – KI.MIN "ditto" ("כמו כן").
-- **הערות:** "כמו כן" – כנראה כמו ב־9.4–9.5: הוא שָׂם את החנית אצל השוער.
+- **הערות:** כנראה כמו ב־9.4–9.5.
 
 ## § 52 – מה אוכלים שומרי המלך
 
