@@ -46,3 +46,23 @@ Its English was read only after the review above. **Changed lines: 37, all disti
 
 **Kept against it:** *zag tag* "push aside", not "crush" (the finished texts); A49–59 in the third person (no verb of speech; ETCSL: "I am going to pick a quarrel"); A14; A64 / 104 (ETCSL too gives "dark-eyed" to the bird); A81–89 the verb has no "I"; A110 the cord *zippatum*, not something filtered (Dumuzid's Dream 158); A111 bronze, not copper; A116 "neighbour", starred.
 **Open:** who the unnamed one is. ETCSL names the Turtle, in a note at 72–78; our lines do not.
+
+## Second blind reading (another reviewer, 2026-12-26)
+Read from `HRT--for-blind.txt` and `conc.py s` alone (`data/HRT--blind2.txt`: A1–142, A159–177, the later lines that hold a verb), then our Hebrew, then this file, then ETCSL. **Two lines changed: A80, A112.** Nothing turned round a third time.
+
+| Scene | Blind reading | Decision |
+|---|---|---|
+| A22–23 | someone unnamed asks; he wants the eggs (*ga-*), so he is not the Heron | as ours |
+| A24–25, 72–73 | "the bird, giver of gifts, **indeed makes** a gift" (*na-* affirmative) | **mine was the mistake**: the *ga-* of 23, its lost *-eš₂*, and the deed that follows ask for the prohibition. The form alone allows both; the note says so |
+| A26–31, 74–78 | actor unwritten; I leaned to the bird up to 30, and to an enemy in 31 | as ours: one unnamed actor. The Heron then asks for a new place *because* the eggs are smashed; Bird and Fish 108 has the same deed done to the bird |
+| A32–47 | the Heron pleads, Enki gives, she lays | as ours |
+| A48–59 | the Turtle, a quarrel with the Heron | as ours. The verb writes no agent ("a quarrel grew with her" is possible: note); ETCSL's "I" fails on *igi-ni*, *ka-ga₁₄-ni* "his" |
+| A60–66, 100–106 | the Turtle tears, wrecks, strikes the children into the water, claws her forehead | as ours; "dark-eyed" stays with the bird |
+| A107–128 | Enki orders, Isimud does | as ours; 110–112 are in the third person inside the order: footnote |
+| A129 | "I", perhaps Isimud before the prince | as ours, starred; the other reading in the note |
+
+- A80: `פונה` → `(היא) פונה` – after five lines with an unnamed "he" the speaker of 81–106 was lost.
+- A112: `אל החוט *כיסה*` → `בחוט *כיסה*` – *gu-a* is a locative, and the Hebrew had no sense.
+- One footnote at A22 now says that the actor of 22–31 and 72–78 is not named; the one at A27 is gone (its second reading stands in the note).
+
+**Stays open:** the unnamed one of 22–31 and 72–79 (ETCSL's note names the Turtle; the lines do not); A110–128, what is made; A131–138, who *e-ne* is.

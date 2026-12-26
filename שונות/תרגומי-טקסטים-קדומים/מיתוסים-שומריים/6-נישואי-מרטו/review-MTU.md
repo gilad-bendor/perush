@@ -40,3 +40,18 @@
 
 ## Words heard as other words
 `לבחור` → to choose; `בקרב` → among, soon; `רבו` → quarrelled; `ברציף` → continuously.
+
+## ETCSL
+Its English was read after everything above. **No line changed.** Nearly all of it is the English that CDLI prints for this tablet, already weighed line by line in the first review; it shows no new plant, object or subject.
+
+**Kept against it**
+- 1–6 "already", "not yet"; 65 "many": not written.
+- 7–8: it has the same "I" and does not say who speaks.
+- 18: it too has "as one kills humans"; the verb "strike" is ours. 32–33: it keeps "exceeds" beside "half", the same contradiction.
+- 49: "a companion", ours `*עוזרת*` from *šu … tab*: both guesses.
+- 63–64 "for Numušda": the name is not written (note added). 73: its "destructive ..." has lost the same noun. 74 "bandaged", with the Lament for Ur 220.
+- 91, 98, 105: "the wife" as the object of the lost verb: possible, note added at 91.
+- 96: "thus and only thus", as ours. 126: "decision", ours `דין`.
+- 127–138: it moves between "their" and "he"; the Sumerian does too (*-bi*, then *lu₂*): note added at 127.
+
+**Stays open:** 7–8, 32–33, 45, 49, 51, 63–64, 67, 73–75, 142.

@@ -29,11 +29,11 @@ Pass 2 changed no line: all copies agree by `verify`; a sample of lemmas was com
 ## Open points
 - 38–39: who grew tired, who speaks, "he" or "she".
 - 67, 72 *nu-erim₂*: "a strange thing" is ours; perhaps a part of the plant.
-- 70–71: the bird strikes clods, or the clods rise and fall.
+- 70–71: see "ETCSL".
 - 98, 146: the wind struck his eyes with dust (ours), or the dust struck them.
 - 107: places, or a distance. 110: *sig* "weak" or "low".
 - 129–130: exclamation (ours), or "this is what she destroyed".
-- 179: *šeš-zu-ne* "your brothers" (ours); ORACC "your (pl.) brother".
+- 179: see "ETCSL".
 - 216–218: the *umbin …*; nothing says what it does.
 - 273–276: his own speech in third-person forms; 276 keeps "his eye".
 
@@ -47,3 +47,21 @@ Pass 2 changed no line: all copies agree by `verify`; a sample of lemmas was com
 
 ## Words heard as other words
 `מעצמה` → a power; `המשלים` → the proverbs; `צילה` → the name Zillah; `מאימה` → from her mother; `כעדי` → as my witness; `מכה` → a blow; `עקר` → barren; `חזה` → foresaw; `ראש קשר` → head of liaison; `חדרי` → rooms of; `מלכו העורב` → his king the raven.
+
+## ETCSL
+Its English was read after everything above (its site came back on 2026-12-26). **Changed lines: 18 (11 distinct):** 69 70 71 73 81 84 85 86 87 97 145 179 182 208 211 233 236 267. Where this section differs from the review above, this one stands.
+- **70–71 = 86–87, withdrawn and turned round:** `רגבים למעלה היא מכה, למטה יושבת` → `רגב – למעלה מוכה, למטה יושב`. The clod goes up and down, as in my own blind reading; I had made the bird strike it. ETCSL sees the counterweight of a water-lift: that is in the note and a footnote, since the line has only *lag*.
+- **179, 182 and copies:** `בעיר אַחֶיךָ` → `בעיר, באַחֶיךָ`. The city *is* the brothers: the variant *šeš-zu-um* says so, no genitive is written, and 180 has the same apposition.
+- **81, 84:** `נמצא` → `נמצאים`: the subjects are the shoots (80) and the dates (83). Lugalbanda and the Anzud Bird 200 keeps the singular of its own sentence.
+- 69 = 85: `*מבקשת*` → `*עושה*` (*a₂ … kiĝ₂*, "do work"). 73: `אל השמים` → `למעלה` (the tablet's *an-še₃*, the word of 70–71). 97 = 145, 267: a question, answered in the next line.
+
+**Kept against it, each with a sentence in the note where a reader would stumble**
+- 74: the kohl "stuffed" in the beak – possible for *du₈*; *ka … du₈* is elsewhere "open the mouth". Ours stays starred.
+- 106: "someone whose destiny was decided" – no "someone". 107: "times" he had not approached; a third possibility.
+- 110: "not diminished" – the negation stands only in 111.
+- 122: "got her to lie down" – *ba-nu₂* is restored and has no causative.
+- 129–130: "was considering" – no such verb. 218: "because of her" – not written.
+- 253: "she let the wind pass" – possible; the agent is not written.
+- 78–79 "surround", "serve as weaving material"; 247 "someone should pay" (the verb has *-e-*, "you").
+
+**Of my open points it settles:** 39 (alone, to the speaker's room), 67 (its "oddity" is our `דבר זר`), 246 (she prostrates herself). **It leaves open:** 38 (who), 54–55 (it too marks "chop up"), 68, 76, 187 *gaba*, 190, 216–218 (it leaves the *umbin …* blank), 291–293, 302–306. At 273–276 it keeps "I" throughout, as we do but for "his eye".
