@@ -556,7 +556,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | Hebrew (regex) | Licence (regex on the licence text: composite + lemmas + glosses, lower case) | Why |
 |---|---|---|
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תועבה\|תועבות)(?![א-ת])` | `ḫurkel\|ḫurk[ei]l\b\|ḫurkil` | `תועבה` only for *ḫurkel* (`ḫurkil` added by Sub4: AM2 11 *ḫurkilaza*) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כשפים\|מכשף\|מכשפה\|כישוף\|כשף)(?![א-ת])` | `alwanz\|uḫ7` | `כשפים` only for *alwanzatar* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כשפים\|מכשף\|מכשפה\|כישוף\|כשף)(?![א-ת])` | `alwan?z\|alwā?a?n?z\|al-wa-an-z\|al-wa-a-z\|al-wa-z\|uḫ7` | `כשפים` only for *alwanzatar* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טהר\|טיהר\|יטהר\|יטהרו\|טהור\|טהורה\|טהורים\|טהרה\|לטהר\|מטהר\|מטהרים\|טוהר)(?![א-ת])` | `parku\|parkun\|parkue\|par-ku\|parkw\|pár-ku\|še-?ḫ[ei]-?[il]?l?\|š[eē]ḫ[ei]l\|šiḫ[ei]l\|gangad` | `טהר` only for *parkui-* / *parkunu-* (*parkwi* added 2026-12-21, the prayers) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טמא\|טמאה\|טומאה\|נטמא\|יטמא\|ייטמא\|טמאים\|יטמאו)(?![א-ת])` | `papr` | `טמא` only for *papr-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:קדוש\|קדושה\|קדושים\|קודש\|קדש\|הקדיש\|קדשים\|קודשים)(?![א-ת])` | `šuppi\|šuppa(?!ti\|la)\|šuppeš\|šuppiy\|šuppay` | `קדש` only for *šuppi-* |
@@ -569,7 +569,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נסך\|נסכים\|ניסך\|ינסך\|נוסך\|נסכו)(?![א-ת])` | `išpant\|išpand\|šipant\|šipand\|iš-pa-an\|ši-pa-an\|ši-ip-pa-an\|šippan\|šipanz\|\bbal\b` | `נסך` only for *(i)špant-* "libate" and its vessel |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כהן\|כוהן\|כהנים\|כוהנים\|כהונה)(?![א-ת])` | `sanga\|šankunn` | `כהן` only for *LÚ SANGA* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:הקריב\|יקריב\|מקריב\|הקריבו\|מקריבים\|קרבן\|קורבן\|קרבנות)(?![א-ת])` | `šipant\|šipand\|siskur\|sískur\|šipanz\|šippan\|šippaz\|\bbal\b` | `הקריב` only for *šipant-* (SISKUR = `טקס`) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שחט\|ישחט\|שוחט\|שחטו\|ישחטו\|שוחטים)(?![א-ת])` | `ḫukk\|ḫuek\|ḫuk-\|ḫukan[tz]\|ḫuekzi` | `שחט` only for *ḫuek-* "slaughter" |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שחט\|ישחט\|שוחט\|שחטו\|ישחטו\|שוחטים)(?![א-ת])` | `ḫ[uū]kk?\|ḫuek\|ḫuk-\|ḫukan[tz]\|ḫuekzi` | `שחט` only for *ḫuek-* "slaughter" |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מגפה\|מגפות)(?![א-ת])` | `úš\|ḫenkan\|ḫink\|ḫin` | `מגפה` only for *ÚŠ* (*ḫenkan*) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:עכבר\|עכברים)(?![א-ת])` | `péš` | `עכבר` only for *PÉŠ* (1 Sam 6:4) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תיש\|תישים)(?![א-ת])` | `máš\.gal\|máš\.šir` | `תיש` only for *MÁŠ.GAL* (and AM 232 *MÁŠ.ŠIR*, Sub4) |

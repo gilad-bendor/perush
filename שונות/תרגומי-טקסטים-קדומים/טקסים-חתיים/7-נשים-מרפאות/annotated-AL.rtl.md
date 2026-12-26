@@ -53,8 +53,8 @@
 
 ### 9
 `1 kurtali IM-aš`
-> סל אחד של טיט,
-- **פירוק:** `1 kurtali` – "1" + kurtali- "basket" ("סל אחד"); `IM-aš` – IM "clay", gen. sg. ("טיט").
+> סלסלה אחת של טיט,
+- **פירוק:** `1 kurtali` – "1" + kurtali- "basket" ("סלסלה אחת"); `IM-aš` – IM "clay", gen. sg. ("טיט").
 
 ### 10
 `n=at IŠTU EME IM šū`
@@ -504,10 +504,10 @@
 
 ### 89
 `kuiš=war=an harganušket […]-ket`
-> "מי שהיה משמיד אותו […] –
-- **פירוק:** `kuiš=war=an` – kui- "who", nom. sg. c. + quotative + =an "him", acc. sg. c. ("מי … אותו"); `harganušket […]-ket` – ḫarganuške- "ruin, destroy" (iterative), pret. 3sg + (broken verb, iterative, pret. 3sg) ("שהיה משמיד").
+> "מי שהיה *מלבין* אותו […] –
+- **פירוק:** `kuiš=war=an` – kui- "who", nom. sg. c. + quotative + =an "him", acc. sg. c. ("מי … אותו"); `harganušket […]-ket` – ḫarganuške- "whiten" (from ḫarki- "white"; the usual ḫarganu- is "ruin"), pret. 3sg + (broken verb, iterative, pret. 3sg) ("שהיה *מלבין*").
 - **נוסחים:** כתב יד I שונה כאן: "אל השמש, הנה את בן האדם הזה […] אני מקנחת".
-- **תרגומים:** HPM: "Celui qui l'a rendu blanc". הפועל *ḫarganu-* הוא "להשמיד, להרוס" (TLHdig), וקריאתנו כך; ייתכן גם "להלבין", מן *ḫarki-* "לבן", כצבע הפשתן.
+- **תרגומים:** HPM: "Celui qui l'a rendu blanc". הפועל *ḫarganu-* הוא בדרך כלל "להשמיד" (כך TLHdig); כאן, בסדרת הצבעים וליד הפשתן, קריאתנו כמו HPM: "להלבין", מן *ḫarki-* "לבן".
 
 ### 90
 `kinun=(n)a=(š)ši=kan HUL-uwa da-[… daške]mi`
@@ -575,7 +575,7 @@
 `kuiš kūn [DUMU.LÚ.U]19.LU uiyanišket alwazahhišket`
 > "מי שהיה *משכר ביין* את בן האדם הזה (ו)מכשף (אותו) –
 - **פירוק:** `kuiš` – kui- "which", nom. sg. c. ("מי"); `kūn [DUMU.LÚ.U]19.LU` – kā- "this", acc. sg. c. + DUMU.LÚ.U₁₉.LU "human being" ("את בן האדם הזה"); `uiyanišket` – uiyaniške- "treat with wine, make drunk"(?), pret. 3sg ("שהיה משכר ביין"); `alwazahhišket` – alwanzaḫḫiške- "bewitch" (iterative), pret. 3sg ("ומכשף").
-- **הערות:** [היתר שער: ומכשף] בלוח הכתיב הוא *alwazahhišket*, בלי *n*.
+- **הערות:** בלוח הכתיב הוא *alwazahhišket*, בלי *n*.
 - **תרגומים:** HPM: "Celui qui a enivré". הפועל *uiyaniške-* נגזר מן *uiyana-* "יין" ובא רק כאן; תרגומו לפי ההקשר.
 
 ### 102
@@ -663,7 +663,7 @@
 `n=at alwazeni UN-ši pāu`
 > וייתן אותו לאיש הכשפים,
 - **פירוק:** `n=at` – nu "and" + =at "it, them", n. ("אותו"); `alwazeni UN-ši` – alwanzina- "sorcerous", dat.-loc. sg. + UN "person", dat.-loc. sg. ("לאיש הכשפים"); `pāu` – pai- "give", imp. 3sg ("וייתן").
-- **הערות:** [היתר שער: הכשפים] בלוח הכתיב הוא *alwazeni*, בלי *n*.
+- **הערות:** בלוח הכתיב הוא *alwazeni*, בלי *n*.
 
 ### 119
 `kāš UN-aš peran parkuiš ēšdu`
@@ -938,14 +938,14 @@
 > והם באים אל תוך העיר.
 - **פירוק:** `n=at anda URU-ya uwanzi` – nu "and" + =at "they", nom. pl. + anda "in" + URU "city", all. + uwa- "come", pres. 3pl ("והם באים אל תוך העיר").
 
-## § 24 – הפדני מתחת למיטה
+## § 24 – הסל מתחת למיטה
 
 ### 170
 `nu=(š)šan karaš halkin tepu {NINDA}paššuš {GIŠ}PAN 3 {GIŠ}GI{H[}Á] paddani anda dāi`
-> ועל הפַּדַּנִי היא שָׂמָה כוסמת, מעט תבואה, לחם־פַּשּׁוּ, קשת (ו)שלושה חִצים,
-- **פירוק:** `nu=(š)šan karaš` – nu "and" + local particle + karaš, a kind of grain ("כוסמת"); `halkin` – ḫalki- "grain, barley", acc. sg. c. ("תבואה"); `tepu` – tepu- "little", nom.-acc. sg. n. ("מעט"); `{NINDA}paššuš` – {NINDA}paššu-, a bread ("לחם־פשו"); `{GIŠ}PAN` – {GIŠ}PAN "bow" ("קשת"); `3 {GIŠ}GI{H[}Á]` – "3" + {GIŠ}GI "arrow", pl. ("ושלושה חצים"); `paddani anda` – pattar / paddan- "tray, basket", dat.-loc. sg. + anda "in, into, on that occasion" ("ועל הפדני"); `dāi` – dai- "put", pres. 3sg ("היא שמה").
-- **הערות:** גם באמבזי (AM 10–14, 58–60) שמים על הפדני תבואה, כוסמת, קשת וחִצים.
-- **הערת שוליים:** פַּדַּנִי (*pattar*): מגש או סל קלוע.
+> ועל הסל היא שָׂמָה כוסמת, מעט תבואה, לחם־פַּשּׁוּ, קשת (ו)שלושה חִצים,
+- **פירוק:** `nu=(š)šan karaš` – nu "and" + local particle + karaš, a kind of grain ("כוסמת"); `halkin` – ḫalki- "grain, barley", acc. sg. c. ("תבואה"); `tepu` – tepu- "little", nom.-acc. sg. n. ("מעט"); `{NINDA}paššuš` – {NINDA}paššu-, a bread ("לחם־פשו"); `{GIŠ}PAN` – {GIŠ}PAN "bow" ("קשת"); `3 {GIŠ}GI{H[}Á]` – "3" + {GIŠ}GI "arrow", pl. ("ושלושה חצים"); `paddani anda` – pattar / paddan- "tray, basket", dat.-loc. sg. + anda "in, into, on that occasion" ("ועל הסל"); `dāi` – dai- "put", pres. 3sg ("היא שמה").
+- **הערות:** גם באמבזי (AM 10–14, 58–60) שמים על הסל תבואה, כוסמת, קשת וחִצים.
+- **הערת שוליים:** סל (*pattar*): מגש או סל קלוע.
 
 ### 171
 `n=at {GIŠ}NÁ-aš kattan dāi`
@@ -978,7 +978,7 @@
 - **פירוק:** כמו 173.
 - **נוסחים:** גם כאן הנוסח המשולב ריק: זה נוסח כתב היד E ל־173: *{GIŠ}NÁ-šaš=š[an …] INA RAPŠI ḫaman[ki]*.
 
-## § 25 – היום השני: הפדני מעל האדם
+## § 25 – היום השני: הסל מעל האדם
 
 ### 174
 `INA U4.2.KAM mān lukkatta`
@@ -987,8 +987,8 @@
 
 ### 175
 `nu pattar {GIŠ}NÁ-az kattan arha dāi`
-> היא לוקחת את הפַּדַּנִי מתחת למיטה,
-- **פירוק:** `nu pattar` – nu "and" + pattar "tray, basket", acc. sg. n. ("את הפדני"); `{GIŠ}NÁ-az` – {GIŠ}NÁ "bed", abl. ("למיטה"); `kattan arha` – kattan "under, down; with" + arḫa "away, off" ("מתחת"); `dāi` – dā- "take", pres. 3sg ("לוקחת").
+> היא לוקחת את הסל מתחת למיטה,
+- **פירוק:** `nu pattar` – nu "and" + pattar "tray, basket", acc. sg. n. ("את הסל"); `{GIŠ}NÁ-az` – {GIŠ}NÁ "bed", abl. ("למיטה"); `kattan arha` – kattan "under, down; with" + arḫa "away, off" ("מתחת"); `dāi` – dā- "take", pres. 3sg ("לוקחת").
 
 ### 176
 `n=at=kan UN-ši šer arha wahnuzzi`
@@ -1018,8 +1018,8 @@
 
 ### 181
 `n=an=šan paddāni dāi`
-> ושָׂמָה אותו על הפַּדַּנִי.
-- **פירוק:** `n=an=šan` – nu "and" + =an "it", acc. sg. c. + local particle ("אותו"); `paddāni` – pattar / paddan- "tray, basket", dat.-loc. sg. ("על הפדני"); `dāi` – dai- "put", pres. 3sg ("ושמה").
+> ושָׂמָה אותו על הסל.
+- **פירוק:** `n=an=šan` – nu "and" + =an "it", acc. sg. c. + local particle ("אותו"); `paddāni` – pattar / paddan- "tray, basket", dat.-loc. sg. ("על הסל"); `dāi` – dai- "put", pres. 3sg ("ושמה").
 
 ## § 26 – היום השני: שוב מול אל השמש
 
@@ -1700,8 +1700,8 @@
 
 ### 313
 `[… DUH.L]ÀL 1 kurtāl 1 pattar x[…]`
-> […] שעווה, סל אחד, פַּדַּנִי אחד […]
-- **פירוק:** `DUH.L]ÀL` – DUḪ.LÀL "wax" ("שעווה"); `1 kurtāl` – "1" + kurtali- "basket" ("סל אחד"); `1 pattar` – "1" + pattar "tray, basket", acc. sg. n. ("פדני אחד").
+> […] שעווה, סלסלה אחת, סל אחד […]
+- **פירוק:** `DUH.L]ÀL` – DUḪ.LÀL "wax" ("שעווה"); `1 kurtāl` – "1" + kurtali- "basket" ("סלסלה אחת"); `1 pattar` – "1" + pattar "tray, basket", acc. sg. n. ("סל אחד").
 
 ### 314
 `[…]x-ta 1 UPNI 2 UPNI memal […]`

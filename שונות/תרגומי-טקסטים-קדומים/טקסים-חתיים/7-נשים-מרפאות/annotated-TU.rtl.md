@@ -246,7 +246,7 @@
 > (ו)[המחרשה] לא מגיעה – שם עשוי האוהל.
 - **פירוק:** `[GIŠAPI]N Ú-*UL* a-ra-an-za` – {GIŠ}APIN "plough" + UL (Akk.) "not" + ār- "arrive, reach", ptcp., nom. sg. c. ("והמחרשה לא מגיעה"); `nu {GIŠ}ZA.LAM.GAR` – nu "and" + {GIŠ}ZA.LAM.GAR "tent" ("האוהל"); `a-pí-ia` – apiya "there" ("שם"); `i-ia-an-za` – iya- "make", ptcp., nom. sg. c. ("עשוי").
 
-## § 9 – הטיט והחומרים על הפדני
+## § 9 – הטיט והחומרים על הסל
 
 ### 9.1
 `[ {MUNUS}ŠU.G]I wa-ap-pu-wa-aš IM-an ša-ku-ni-ia-aš-ša IM-an a-pí-ia pé-e-da-i`
@@ -292,8 +292,8 @@
 
 ### 9.9
 `⸢nu⸣-uš-ša-an ki-i ḫu-u-ma-an {GI}pád-da-ni-i kat-ta ḫa-an-da-⸢ez⸣-zi`
-> ואת כל אלה היא מכינה למטה על הפַּדַּנִי.
-- **פירוק:** `⸢nu⸣-uš-ša-an ki-i` – nu "and" + local particle + kā- "this", nom.-acc. n. ("אלה"); `ḫu-u-ma-an` – ḫumant- "all", nom.-acc. sg. n. ("כל"); `{GI}pád-da-ni-i` – {GI}pattar "tray, basket", dat.-loc. sg. ("על הפדני"); `kat-ta` – katta "down, below" ("למטה"); `ḫa-an-da-⸢ez⸣-zi` – ḫandai- "prepare, arrange", pres. 3sg ("היא מכינה").
+> ואת כל אלה היא מכינה למטה על הסל.
+- **פירוק:** `⸢nu⸣-uš-ša-an ki-i` – nu "and" + local particle + kā- "this", nom.-acc. n. ("אלה"); `ḫu-u-ma-an` – ḫumant- "all", nom.-acc. sg. n. ("כל"); `{GI}pád-da-ni-i` – {GI}pattar "tray, basket", dat.-loc. sg. ("על הסל"); `kat-ta` – katta "down, below" ("למטה"); `ḫa-an-da-⸢ez⸣-zi` – ḫandai- "prepare, arrange", pres. 3sg ("היא מכינה").
 
 ## § 10 – אדון הטקס לובש שחורים
 
@@ -432,7 +432,7 @@
 `pa-ap-ra-an-na-aš al-wa-zé-na-aš ALAM-ŠU ḫa-aš-ta-i mi-i-lu-ú-li`
 > של (איש) הטומאה, של איש הכשפים, את תוארו, את עצמותיו (ו)את *בשרו*
 - **פירוק:** `pa-ap-ra-an-na-aš` – papratar "impurity", gen. sg. ("של איש הטומאה"); `al-wa-zé-na-aš` – alwanzena- "sorcerous, sorcerer", gen. sg. ("של איש הכשפים"); `ALAM-ŠU` – ALAM "figure, form" + -ŠU (Akk.) "his" ("את תוארו"); `ḫa-aš-ta-i` – ḫaštai- "bone(s)", nom.-acc. n. ("את עצמותיו"); `mi-i-lu-ú-li` – mieli- / miluli- "soft parts, flesh"(?), nom.-acc. n. ("ואת בשרו").
-- **הערות:** [היתר שער: הכשפים] הכתיב כאן הוא *alwazenaš*, בלי *n*.
+- **הערות:** הכתיב כאן הוא *alwazenaš*, בלי *n*.
 
 ### 14.5
 `ka-a-ša EGIR-pa ti-ia-né-eš-šu-*i* e-la-ni-eš-ke-mi`
@@ -441,8 +441,8 @@
 
 ### 14.6
 `nu-uš-ša-an TI-IA-DU pád-da-ni da-a-i`
-> ושָׂמָה את התִּיַּדוּ על הפַּדַּנִי.
-- **פירוק:** `nu-uš-ša-an TI-IA-DU` – nu "and" + local particle + TIYADU (Akk. tiyatu), a plant substance ("את התידו"); `pád-da-ni` – {GI}pattar "tray, basket", dat.-loc. sg. ("על הפדני"); `da-a-i` – dai- "put", pres. 3sg ("ושמה").
+> ושָׂמָה את התִּיַּדוּ על הסל.
+- **פירוק:** `nu-uš-ša-an TI-IA-DU` – nu "and" + local particle + TIYADU (Akk. tiyatu), a plant substance ("את התידו"); `pád-da-ni` – {GI}pattar "tray, basket", dat.-loc. sg. ("על הסל"); `da-a-i` – dai- "put", pres. 3sg ("ושמה").
 
 ## § 15 – פסלוני השעווה והחלב נמסים
 
@@ -460,7 +460,7 @@
 `pa-ap-ra-aḫ-ḫi-iš-ker ki-nu-na ka-a-ša al-wa-zé-nu-uš 2 še-e-nu-uš`
 > היו מטמאים – עתה, הנה, שני פסלונים של אנשי כשפים
 - **פירוק:** `pa-ap-ra-aḫ-ḫi-iš-ker` – papraḫḫiške- "make impure" (iterative), pret. 3pl ("היו מטמאים"); `ki-nu-na` – kinun "now" + =a "but" ("עתה"); `ka-a-ša` – kāša "here, behold" ("הנה"); `al-wa-zé-nu-uš 2 še-e-nu-uš` – alwanzena- "sorcerous, sorcerer", acc. pl. c. + "2" + šena- "figurine", acc. pl. c. ("שני פסלונים של אנשי כשפים").
-- **הערות:** [היתר שער: כשפים] הכתיב כאן הוא *alwazenuš*, בלי *n*.
+- **הערות:** הכתיב כאן הוא *alwazenuš*, בלי *n*.
 
 ### 15.4
 `ḫar-mi nu ka-a-⸢ša⸣ ku-u-un ti-ia-né-eš-ke-mi e-la-ni-eš-ke-mi`
@@ -596,8 +596,8 @@
 
 ### 19.6
 `nam-ma-aš-ša-an SÍG ZA.[GÌ]N SÍG SA₅ pád-da-ni kat-ta da-a-i`
-> ועוד: היא שָׂמָה את הצמר הכחול (ו)את הצמר הָאָדֹם למטה על הפַּדַּנִי.
-- **פירוק:** `nam-ma-aš-ša-an` – namma "then, further" + local particle ("ועוד"); `SÍG ZA.[GÌ]N` – SÍG "wool" + ZA.GÌN "blue" ("את הצמר הכחול"); `SÍG SA₅` – SÍG "wool" + SA₅ "red" ("ואת הצמר האדם"); `pád-da-ni` – {GI}pattar "tray, basket", dat.-loc. sg. ("על הפדני"); `kat-ta da-a-i` – katta "down" + dai- "put", pres. 3sg ("היא שמה למטה").
+> ועוד: היא שָׂמָה את הצמר הכחול (ו)את הצמר הָאָדֹם למטה על הסל.
+- **פירוק:** `nam-ma-aš-ša-an` – namma "then, further" + local particle ("ועוד"); `SÍG ZA.[GÌ]N` – SÍG "wool" + ZA.GÌN "blue" ("את הצמר הכחול"); `SÍG SA₅` – SÍG "wool" + SA₅ "red" ("ואת הצמר האדם"); `pád-da-ni` – {GI}pattar "tray, basket", dat.-loc. sg. ("על הסל"); `kat-ta da-a-i` – katta "down" + dai- "put", pres. 3sg ("היא שמה למטה").
 
 ## § 20 – קורעים את הבגד השחור
 
@@ -699,7 +699,7 @@
 `tar-⸢na⸣ i-da-lu pa-ap-ra-tar al-wa-za-a-tar a-aš-ta-ia-ra-tar`
 > שַׁלַּח! את הרע, את הטומאה, את הכשפים, את האשתירתר,
 - **פירוק:** `tar-⸢na⸣` – tarna- "let go", imp. 2sg ("שלח"); `i-da-lu` – idalu- "evil", nom.-acc. sg. n. ("את הרע"); `pa-ap-ra-tar` – papratar "impurity", nom.-acc. sg. n. ("את הטומאה"); `al-wa-za-a-tar` – alwanzatar "sorcery", nom.-acc. sg. n. ("את הכשפים"); `a-aš-ta-ia-ra-tar` – aštayaratar, a kind of sorcery, nom.-acc. sg. n. ("את האשתירתר").
-- **הערות:** [היתר שער: הכשפים] בלוח הכתיב כאן הוא *alwazatar*, בלי *n*.
+- **הערות:** בלוח הכתיב כאן הוא *alwazatar*, בלי *n*.
 
 ### 22.8
 `DINGIR{MEŠ}-a[š] kar-pí-in ag-ga-an-ta-aš ḫa-tu-ga-tar`
@@ -774,7 +774,7 @@
 `pa-ap-ra-tar al-wa-za-tar a-aš-ta-ia-ra-tar DINGIR{MEŠ}-aš`
 > הטומאה, הכשפים, האשתירתר, של הָאֵלִים
 - **פירוק:** `pa-ap-ra-tar` – papratar "impurity", nom.-acc. sg. n. ("הטומאה"); `al-wa-za-tar` – alwanzatar "sorcery", nom.-acc. sg. n. ("הכשפים"); `a-aš-ta-ia-ra-tar` – aštayaratar, a kind of sorcery, nom.-acc. sg. n. ("האשתירתר"); `DINGIR{MEŠ}-aš` – DINGIR "god", gen. pl. ("של האלים").
-- **הערות:** [היתר שער: הכשפים] בלוח הכתיב כאן הוא *alwazatar*, בלי *n*.
+- **הערות:** בלוח הכתיב כאן הוא *alwazatar*, בלי *n*.
 
 ### 24.5
 `kar-pí-iš 𒀹 ag-ga-an-ta-*aš* ḫa-tu-ga-tar`
@@ -802,7 +802,7 @@
 `⸢pa⸣-ap-ra-tar al-wa-za-tar a-aš-ta-ia-ra-tar DINGIR{MEŠ}-aš kar-pí-in`
 > את הטומאה, את הכשפים, את האשתירתר, את חרון הָאֵלִים,
 - **פירוק:** `⸢pa⸣-ap-ra-tar` – papratar "impurity", nom.-acc. sg. n. ("את הטומאה"); `al-wa-za-tar` – alwanzatar "sorcery", nom.-acc. sg. n. ("את הכשפים"); `a-aš-ta-ia-ra-tar` – aštayaratar, a kind of sorcery, nom.-acc. sg. n. ("את האשתירתר"); `DINGIR{MEŠ}-aš kar-pí-in` – DINGIR "god", gen. pl. + karpi- "anger", acc. sg. c. ("את חרון האלים").
-- **הערות:** [היתר שער: הכשפים] בלוח הכתיב כאן הוא *alwazatar*, בלי *n*.
+- **הערות:** בלוח הכתיב כאן הוא *alwazatar*, בלי *n*.
 
 ### 25.5
 `⸢ag⸣-ga-an-da-aš ḫa-tu-ga-tar a-wa-an ar-ḫa šar-ri-iš-⸢ke⸣-mi`
@@ -954,7 +954,7 @@
 `pa-ap-ra-tar al-wa-za-tar a-aš-ta-ia-ra-tar`
 > את הטומאה, את הכשפים, את האשתירתר,
 - **פירוק:** `pa-ap-ra-tar` – papratar "impurity", nom.-acc. sg. n. ("את הטומאה"); `al-wa-za-tar` – alwanzatar "sorcery", nom.-acc. sg. n. ("את הכשפים"); `a-aš-ta-ia-ra-tar` – aštayaratar, a kind of sorcery, nom.-acc. sg. n. ("את האשתירתר").
-- **הערות:** [היתר שער: הכשפים] בלוח הכתיב כאן הוא *alwazatar*, בלי *n*.
+- **הערות:** בלוח הכתיב כאן הוא *alwazatar*, בלי *n*.
 
 ### 31.3
 `DINGIR{MEŠ}-aš kar-pí-in NI-IŠ DINGIR-LIM pa-an-ga-u-wa-aš EME-an`
@@ -1009,7 +1009,7 @@
 `i-da-lu pa-ap-ra-tar al-wa-a-za-tar a-aš-ta-ia-ra-tar`
 > את הרע, את הטומאה, את הכשפים, את האשתירתר,
 - **פירוק:** `i-da-lu` – idalu- "evil", nom.-acc. sg. n. ("את הרע"); `pa-ap-ra-tar` – papratar "impurity", nom.-acc. sg. n. ("את הטומאה"); `al-wa-a-za-tar` – alwanzatar "sorcery", nom.-acc. sg. n. ("את הכשפים"); `a-aš-ta-ia-ra-tar` – aštayaratar, a kind of sorcery, nom.-acc. sg. n. ("את האשתירתר").
-- **הערות:** [היתר שער: הכשפים] בלוח הכתיב כאן הוא *alwazatar*, בלי *n*.
+- **הערות:** בלוח הכתיב כאן הוא *alwazatar*, בלי *n*.
 
 ### 32.6
 `NI-〈IŠ〉 DINGIR-LIM i-da-la-mu-uš za-aš-ḫi-mu-uš DINGIR{MEŠ}-aš`

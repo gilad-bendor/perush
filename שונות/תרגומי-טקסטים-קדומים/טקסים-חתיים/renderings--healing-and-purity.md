@@ -249,6 +249,56 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 ### From the review of PN, BI, AI1, AI2 (R2, 2026-12-26)
 - *gangatai-* `טיפל ב־ … בגַנְגַּתִי` (NG 11.3); GADA (ŠA) QĀTI `בד־פשתן של יד` (DG); a Hurrian or title word gets a footnote at its first place, not only a note.
 
+## L5. Merged from translator 3 (PK, AL, TU; 2026-12-26; accepted; counted strings: `7-…/proposals-PK.md` §3)
+**Coordinator:** *pattar* / *paddani-* `סל` (RC, NG), not `הפַּדַּנִי` (AM: a split for the lead); *kurtali-* `סלסלה`; *ḫarganu-* in Alli's colours `הלבין`, elsewhere `השמיד` / `החריב`.
+
+### Rulings
+| Hittite | Hebrew | First copy | Note |
+|---|---|---|---|
+| *ḫaššatar* NU.GÁL; *LÚ-aš MUNUS-ni menaḫḫanda* | `אין הולדה`; `איש מול אשה` | PK 3, 4 | the tablet's words only; the two readings of the literature stand in one note and one sentence of the introduction |
+| MUNUS-*tar*; LÚ-*tar*; *šaklai-* | `נשיות`; `גבריות` (HE, KU); `מנהג` | PK 25–28 | |
+| {D}Uliliyašši, DINGIR-LUM in PK | feminine (`הָאֵלָה`) | PK 5 | from PK 57 "his wife", not from HPM |
+| *mugai-*; *talliya-* (*talleške-*) | `הפציר ב־`; `שידל` | PK 6, 52 | |
+| *šanḫ-* (EGIR-*an*) of a god; DINGIR-LIM-*tar* | `דרש`; `אלוהות` | PK 39, 68 | |
+| *maniyaḫḫ-* | `הפקיד בידו` | PK 61, 118 | |
+| *maltieššanala-* | `לְאֵלָה שנודרים לה` | PK 51, 126 | |
+| ŠA SAG.DU=ŠU DINGIR | `לָאֵלָה של ראשו` | PK 75, 125 | footnote: his own |
+| *šuppeššara-* girl | `נערה *בתולה*` | PK 11, 34 | the form ("holy" + feminine) in the note |
+| *mugeššar* | `הפצרה` | PK 145 | BT 8 |
+| *tezzi* / *memai* alone, of a woman | `והיא אומרת:` / `ואומרת:` | AL 64 / 177 | beside L3's `וכך היא אומרת:` / `וכך אומרת:` |
+| the coloured threads | see §3 | AL 56–92 | |
+| *dankunu-*, *antar-*, *ḫaḫlaḫḫ-*, *ašareške-*, *ḫarganu-*, *išḫarnu-* (iterative past) | `היה משחיר`, `מכחיל`, `מוֹרִיק`, `מלבין`, `משמיד`, `מכתים בדם` | AL 59–96, TU 18.1 | *ašareške-* and *ḫarganu-* are cruxes (§5) |
+| *išḫa-* "its owner" (of sorcery); BĒLU | `אדונם` | AL 39, 61 | `בעל` is gated |
+| *alwanzena-* (UN, or alone) | `אנשי / איש הכשפים` | AL 22, 118; TU 14.4, 15.3 | **changed from L1** (`בעל כשפים`: the Baal gate, and one form with AL) |
+| *kapina-*; *ḫulaliya-* + ITTI | `חוט`; `כרך … עם` | AL 62 | |
+| *kattan arḫa*, *parā*, *arḫa* with *dā-* | `מתחת`; `הסיר`; `לקח הלאה` | AL 175; TU 20.3, 20.5 | |
+| *anda app(išk)-*; *parā app(išk)-* | `הצמיד בכל פעם`; `הושיט בכל פעם` | AL 206, 217 | |
+| *idālu papratar* | two nouns: `הרע, הטומאה` | TU 8.3 | the tablet line parts them (24.3–4, 25.3–4, 31.1–2) |
+| *arḫa šarra-* of limbs and evils | `הפריד` | TU 1.6, 25 | of property `חילק` |
+| *ḫukmain ḫuk-*; *ḫukkiške-* | `לחש את הלחש`; `לחש בזה אחר זה` | TU 11.2; 13.8 | |
+| *watarnaḫḫ-* of the goddess | `ציווה` | TU 5.5 | K5 |
+| *aniyan* / *iyan* of the spells | `נעשו` / `עשויים` | TU 16.4 / 13.9 | the participle of L3's `טיפל` is a reserved word |
+| *šapiya-*; *mutai-*; *šallanu-*; *šaḫḫiške-* | `*שפשף*`; `*הרחיק*`; `המיס`; `*ניקה*` | TU 7.3; 8.3; 15.5; 24.2 | |
+
+### Things
+| Hittite | Hebrew | Line |
+|---|---|---|
+| {GIŠ}*ḫueša-*, {GIŠ}*ḫulali-*; {GIŠ}*iuga-*, ŠÚ.ŠÙDUN | `פלך`, `כישור` (OS1 8); `עול` | PK 19; 62, 119 |
+| *kallaktar*; *parḫuena-*; {TÚG}BAR.TE; {SÍG}*ḫuttulli-* | `קַלַּקְתַּר`; `פַּרְחוּאֵנָה` (TE, DG); `בגדי־בַּרְתָּה` (OA); `ציצת צמר` | PK 9 |
+| {DUG}*ḫaršiyalli-*; {NA₄}*ḫuwaši-*; ALAM | `כד־אגירה`; `מצבה`; `פסל` | PK 140–144 |
+| {KUŠ}*kurša-*; *kurtali-*; *pattar* / *paddan-* | `ילקוט`; `סל`; `הפַּדַּנִי` (AM) | AL 5; 9; 170, TU 9.9 |
+| {GIŠ}*intaluzzi-*; {GIŠ}*ḫaḫḫar(a)-*; NAKTAMMU | `יעה`; `מגרפה`; `מכסה` | AL 13–14 |
+| {SÍG}*ēšri-*; {SÍG}*ašara-* / *ešara-*; *mariḫšiwali-* | `גיזה`; `צמר־אַשַׁרָה` (AM); `מָרִיחְשִׁוַלִי` | AL 93; 173; 233 |
+| *tariyattariya-*, *warduli-*, *ašḫaiul*, *irḫai-*; *weluila-*; *kudur* | `תַּרִיַּתַּרִיַּן`, `וַרְדּוּלִי`, `אַשְׁחַיוּל`, `אִירְחַאי`; `וֶלוּאִילָה`; `קוּדוּר` | AL 238; 290; 278 |
+| DÍLIM.GAL MUŠEN; {GIŠ}LAM.ḪAL; {GIŠ}*karšaniya-*; {LÚ}GALA | `קערת־ציפור גדולה`; `עץ *בטנה*`; `עץ־קַרְשַׁנִיָּה`; `אנשי־הגָלָה` | AL 193; 205; 121; 167 |
+| *šakuni(ya)-*; *purut*, IM | `השָׁקוּנִי`; `חומר`, `טיט` | TU 7.4 |
+| {GIŠ}*šarra-*; TIYADU; {DUG}*paḫḫunali-*; {DUG}*ḫanešša-* | `שַׁרָּה`; `תִּיַּדוּ`; `כלי־אש` (SG); `כלי־שאיבה` | TU 4.3–4; 5.2 |
+| *ušantari-*; {GIŠ}*alanza(n)-*; {GIŠ}*ḫattalkešna-* | `אוּשַׁנְתַּרִי`; `אַלַנְזָה`; `עוזרד` (TE) | TU 10.1, 35; 28.3, 32; 27.4 |
+| *iššarašila-*, *zinakki-*, *leši-*, {NINDA}*wakkeššar* | `אִישַּׁרַשִׁילָה`, `זִינַקִּי`, `לֶשִׁי`, `לחם־וַכֶּשַּׁר` | TU 9.5–6 |
+| *puttar*; *šukšukka-* | `*פלומה*`; `שׂיער־שׁוּקְשׁוּקָה` | TU 30 |
+| {MUNUS}SUḪUR.LÁ; *aštayaratar* | `המשרתת`; `אַשְׁתַּיַרַתַר` | TU 23.5; 19.2 |
+
+
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|

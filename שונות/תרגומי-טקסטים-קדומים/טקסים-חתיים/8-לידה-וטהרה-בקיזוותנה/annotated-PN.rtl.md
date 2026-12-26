@@ -505,9 +505,9 @@
 
 ### 81
 `nu=(š)šan ANA 1 {GI}kurtāli ½ PA ZÍZ išḫūwan`
-> ואל תוך סל אחד זרוי חצי פָּרִיס של כוסמת,
-- **פירוק:** `ANA 1 {GI}kurtāli` – ANA (Akk.) "to, for, on" + "1" + {GI}kurtali-, a container of reed ("ואל תוך סל אחד"); `½ PA ZÍZ` – "½" + PA (PARĪSU), a measure + ZÍZ "emmer" ("חצי פריס של כוסמת"); `išḫūwan` – išḫuwa- "pour, strew", ptcp., nom.-acc. sg. n. ("זרוי").
-- **הערות:** הסל (*kurtali-*) עשוי קנה (הסימן GI); TLHdig: "Kiste", ארגז.
+> ואל תוך סלסלה אחת זרוי חצי פָּרִיס של כוסמת,
+- **פירוק:** `ANA 1 {GI}kurtāli` – ANA (Akk.) "to, for, on" + "1" + {GI}kurtali-, a container of reed ("ואל תוך סלסלה אחת"); `½ PA ZÍZ` – "½" + PA (PARĪSU), a measure + ZÍZ "emmer" ("חצי פריס של כוסמת"); `išḫūwan` – išḫuwa- "pour, strew", ptcp., nom.-acc. sg. n. ("זרוי").
+- **הערות:** הסלסלה (*kurtali-*) עשויה קנה (הסימן GI); TLHdig: "Kiste", ארגז.
 
 ### 82
 `šer=ma=(š)šan 1 GA.KIN.AG TUR {GIŠ}PÈŠ tanḫareš=?(š)a 1 {SÍG}kišreš 1 tarpālaš SÍG ZA.GÌN 1 tarpālaš SÍG SA5 1 TUTITTUM KÙ.BABBAR ŠA ½ GÍN 1 {TÚG}ku[r]eššar kittari`

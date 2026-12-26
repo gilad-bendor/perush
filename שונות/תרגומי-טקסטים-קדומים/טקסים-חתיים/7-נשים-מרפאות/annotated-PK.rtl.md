@@ -554,7 +554,7 @@
 `n=an {GIŠ}BANŠUR-i [p]eran katta ḫūkanzi`
 > ושוחטים אותו למטה לפני השולחן,
 - **פירוק:** `n=an` – nu "and" + =an "him, her, it", acc. sg. c. ("אותו"); `{GIŠ}BANŠUR-i` – {GIŠ}BANŠUR "table", dat.-loc. sg. ("השולחן"); `[p]eran katta` – peran "before" + katta "down" ("למטה לפני"); `ḫūkanzi` – ḫuek- "slaughter", pres. 3pl ("ושוחטים").
-- **הערות:** [היתר שער: ושוחטים] הכתיב *ḫūkanzi* הוא של *ḫuek-* "שחט". השה נשחט לפני השולחן שעליו לחם־הצבא (80).
+- **הערות:** הכתיב *ḫūkanzi* הוא של *ḫuek-* "שחט". השה נשחט לפני השולחן שעליו לחם־הצבא (80).
 
 ### 101
 `n=a[š]ta UDU parā pēdanzi`
