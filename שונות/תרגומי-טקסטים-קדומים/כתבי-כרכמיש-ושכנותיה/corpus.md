@@ -3,7 +3,8 @@
 The folder's first Luwian: Iron Age inscriptions in the Hieroglyphic Luwian language, about 1000–700 BCE, from Karkamiš on the Euphrates, Tell Ahmar (Masuwari) beside it, Karatepe and Çineköy in Cilicia, and seven letters on lead strips found at Assur. After the fall of the Hittite empire its writing lived on in these small kingdoms, the Bible's own neighbours (Karkamiš, Hamath, Que).
 Begun in Round 15 run 1 (HI7), 2026-12-26.
 
-**Status: set up; the draft has begun** (see each project).
+**Status (2026-12-26):** KT, CN, KA, KB, KC drafted and reviewed once after a blind reading (182 §§); KD, KE, SU drafted, not reviewed (73 §§); the rest (405 §§) not begun.
+**SU's speaker** is not named in what is left of it. That he is Suhi rests on its § 23, "my dear wife Wasti", beside Karkamiš A1b § 1, where Wasti calls herself the dear wife of Suhi, lord of the country (eDiAna, document 5; too short to be taken).
 
 | Project | KEYs | Who speaks | §§ |
 |---|---|---|---|
