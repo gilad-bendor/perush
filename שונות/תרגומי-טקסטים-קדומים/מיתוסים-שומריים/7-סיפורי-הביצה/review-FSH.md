@@ -37,3 +37,15 @@ A16: one person or two ("your father, your grandfather").
 
 ## Words heard as other words
 `לך בנה` → "go build"; `במקום שמחת` → "instead of the joy of"; `מי רינה` → "who is Rina"; `נאה הזקן` → "the old man is handsome"; `הכמר` → "the priest"; `הקינג` → "the king"; `בביצת` → "in the egg of"; `בילית` → "you had fun"; `לך מושלם` → "perfect for you".
+
+## ETCSL
+Its English was read only after the review above. **Changed lines: 20, all distinct:** A4 A24 A40 A41 A42 A43 A44 A88 A90 A92 A93 A96 A99 A112 B3 C3 C5 C6 C9 C11. Against the draft, 49 of 128 lines now differ. Notes only: A1, A5, A81, A95, A97, A108, C8, C12.
+- **C3:** the net does not circle the fish: the bird of C4 circles the net, looking for it (the line describes the bird named after it; a tablet has *sa-par₄-ra*). The introduction was mended.
+- C11: `[בעל] ארבע הרגליים … האוחז` → `האוחז את [בעלי] ארבע הרגליים`: *dab₅* had no object.
+- A88, A90: `עור *המאכל*` → `עור *אכול*`; `האוכל את עור עצמו` → `עורו *מעצמו אכול*`: a bare hide; ORACC's gloss "food" had misled.
+- A92: `האוחז את אבריו של העומד מולו` → `מפני העומד מולו אוחז פינה`: "to hold a corner" is to hide (Angim 127).
+- A93: {kuš} is a determinative: "its thorn", not "the skin of its thorns". The fish of 85–95 is the sting-ray (the note).
+- A40–44: `אַל תלך` → `אַל תוכל ללכת` (*-da-*). A4: "as" was not there. A24: *nam-me-eš* "whoever they are".
+- A96, C9: "the foot of a fish"; A99: "a hand-mill"; A112, B3: who brings, not who is brought (starred); C5: "laughing" (*zu₂ bir₉*); C6: *kaš₄* belongs to "run".
+
+**Kept against it:** A1–3 "he has built" (*-n-*); A5 (its reading in the note); A9; A30–31; A41 "where you eat fodder", not "lair"; A108; C2–C12 without "would". C12: ETCSL "crocodile", CDLI "otter": the name stays transcribed.

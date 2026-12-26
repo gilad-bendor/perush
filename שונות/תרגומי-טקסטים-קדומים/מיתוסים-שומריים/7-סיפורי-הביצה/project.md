@@ -42,7 +42,7 @@ Round 14 run 4 (2026-12-26). Corpus rules: `../corpus.md`, `../renderings.md` (�
 | *muš*{ku₆} | דג־הנחש | "snake" | FSH 117 |
 | *sal-sal* | דג־הדק־הדק | "thin, thin" | FSH B4 |
 | ŠE.SUḪUR-*gal*, -*sig₁₀*; NUN.BAR-*gid₂*; GIR₂.U₂ | דג־… (with its readable part) | the signs are not read | FSH 82, 84, 113, B2 |
-| *kud-da* (*kušu₂*) | *הַכּוּשׁוּ* | HSA A84, Lugale 39 (its tooth) | FSH C12 |
+| *kud-da* (*kušu₂*) | *הַכּוּשׁוּ* | HSA A84, Lugale 39 (its tooth); ETCSL "crocodile", CDLI "otter?" | FSH C12; NSJ 170, 278 |
 | *ku₆-da* | *דגי־קוּדָה* | NSJ only | NSJ 334, 343 |
 | *igira₂* | אנפה (f.) | §8.3 | HRT |
 | *niĝ₂-bun₂-na* | צב | §8.3 | HRT |
@@ -51,26 +51,26 @@ Round 14 run 4 (2026-12-26). Corpus rules: `../corpus.md`, `../renderings.md` (�
 | *ki-ib* | ציפור־הַקִּיבּ | canon (Lugalbanda 159) | FSH C10 |
 | *tum₁₂* | יונה | plain | FSH 43 |
 | *niĝ₂-ur₂-limmu₂* | בעל ארבע הרגליים | canon (proverbs c2) | FSH C11 |
-| *kud-da* (birds); *u₅-bi₂*; *a-zag-gun₃* | ציפורי־הַכּוּדָּה; ציפורי־אוּבִּי; ציפורי־אַזַגּוּן | opaque | NSJ 170, 278; 172, 280; 174, 282 |
+| *u₅-bi₂*; *a-zag-gun₃* | ציפורי־אוּבִּי; ציפורי־אַזַגּוּן | opaque | NSJ 172, 280; 174, 282 |
 | *peš₂-ĝiš-gi*; *ze₂-da* | עכבר־סוף; חזרזיר | canon | NSJ 167, 275; 165, 273 |
 
 ## Proposals
 
 ### Translator, HRT
-**Fixed strings.** *mu₂-a-bi dug₃-ga-am₃* `צמיחתו / צמיחתה / צמיחתם טובה` (1–9); *X dug₃-ga-am₃* `: X טוב/ה` (12–21, "a good X"; "X is good" is possible); *nunuz ki ba-ni-in-tag* `ביצים לארץ הטילה` (39–47), *… ḫa-ba-ni-ib-tag* `ביצים לארץ אכן הוטלו` (81–89), *ḫa-ba-ni-in-tag* after an imperative `יוטלו` (34); the nine places, one string each (1–9 = 39–47 = 81–89); *zag im-ma-ni-in/ib-tag* `דחפה / דחף / דחפו הצידה` (26–30 = 74–78); *du₁₄ ga-nam mu-da-mu₂* `אכן צמח (עמו) ריב` (49–59); *lu₂ ḫar-ra-an gig-ga-ke₄* `איש הדרך המרה` (48, 90–99); the epithets of the turtle 51–59 = 91–99; the assault 60–66 = 100–106 with "my"; *nun ḫe₂-me-en* `נסיך אתה, אכן` (131–140); *X-zu 1-am₃* `…ך אחד הוא` (159–163).
+**Fixed strings.** *mu₂-a-bi dug₃-ga-am₃* `צמיחתו / צמיחתה / צמיחתם טובה` (1–9); *X dug₃-ga-am₃* `: X טוב/ה` (12–21, "a good X"; "X is good" is possible); *nunuz ki ba-ni-in-tag* `ביצים לארץ הטילה` (39–47), *… ḫa-ba-ni-ib-tag* `ביצים לארץ אכן הוטלו` (81–89), *ḫa-ba-ni-in-tag* after an imperative `יוטלו` (34); the nine places, one string each (1–9 = 39–47 = 81–89); *zag im-ma-ni-in/ib-tag* `דחף הצידה` (26–30 = 74–78); *kadra na-ak-e* `תשורה אַל תעשה` (24–25 = 72–73); *du₁₄ ga-nam mu-da-mu₂* `אכן הצמיח (עִמָּהּ) ריב` (49–59); *lu₂ ḫar-ra-an gig-ga-ke₄* `איש הדרך המרה` (48, 90–99); the epithets of the turtle 51–59 = 91–99; the assault 60–66 = 100–106 with "my"; *nun ḫe₂-me-en* `נסיך אתה, אכן` (131–140); *X-zu 1-am₃* `…ך אחד הוא` (159–163).
 
-**New renderings.** *nam-di₄-di₄-la₂* `יַלְדוּת`, *nam-ki-sikil* `עַלְמוּת`, *nam-ĝuruš* `בַּחֲרוּת`, *nam-ab-ba* `זקנה`, *nam-um-ma* `זקנת אשה`; *lu₂ kadra* `בעלת התשורה`; *lu₂ igi ku₁₀-ku₁₀-ga* `בעלת העין האפלה`; *lu₂-ĝišḫar-mušen-na* `איש כלוב־הציפורים`; *lu₂-dub₃-ĝar-ra* `הצייד?`; *šeg₁₂ udun-na* `לבנת הכבשן`; *zu₂ keše₂-da* of a marsh `*החגור*`; *sal* `פרש` (seed 11, net 195); *gu* `פשתה` where it grows (173, 176), else `חוט`; *zi-pa-tum* `זִיפַּתּוּם` (Dumuzid's Dream 158). Names: `כִּירִיטַבּ`, `טוּטוּבּ`, `אַכְּשַׁךְ`.
+**New renderings.** *nam-di₄-di₄-la₂* `יַלְדוּת`, *nam-ki-sikil* `עַלְמוּת`, *nam-ĝuruš* `בַּחֲרוּת`, *nam-ab-ba* `זקנה`, *nam-um-ma* `זקנת אשה`; *lu₂ kadra* `בעלת התשורה`; *lu₂ igi ku₁₀-ku₁₀-ga* `בעלת העין האפלה`; *lu₂-ĝišḫar-mušen-na* `איש כלוב־הציפורים`; *lu₂-dub₃-ĝar-ra* `הצייד?`; *šeg₁₂ udun-na* `לבנת הכבשן`; *zu₂ keše₂-da* of a marsh `*החגור*`; *sal* `פרש` (seed 11, net 195); *gu* `פשתה` where it grows (173, 176) and in the same *gu-zu* (159), else `חוט`; *zi-pa-tum* `זִיפַּתּוּם` (Dumuzid's Dream 158). Names: `כִּירִיטַבּ`, `טוּטוּבּ`, `אַכְּשַׁךְ`.
 
-**Decided.** *ambar-ra* Kiritab is `בְּבִצַּת` (as in the Bird and the Fish), not `בביצת`: eggs are laid there in the same line. The Heron is "she", the Turtle "he" (Hebrew nouns; the note at 22 says so). The Heron is the subject of 26 and 74 (unnamed there) and of 31 (doubtful: the eggs could be hers and the killer unnamed); the fish are the subjects of 27–30 and 75–78 (changed at review, after EJ 78–79 and Enki and the World Order 97–98, 163–165).
+**Decided.** *ambar-ra* Kiritab is `בְּבִצַּת` (as in the Bird and the Fish), not `בביצת`: eggs are laid there in the same line. The Heron is "she", the Turtle "he" (Hebrew nouns; the note at 22 says so). 22–31 and 72–78 (reread at review, with ETCSL): someone unnamed speaks (*ga-*, 23) and forbids (*na-* + *marû*, 24–25, 72–73), and he is the one who seizes, gathers, pushes aside and smashes the Heron's eggs. In 27–30 the fish could be the pushers (EJ 78–79). The Turtle is the agent of 49–59 (*-e*).
 
 **Gate bug.** None left: `קרפדה` (the gate `פדה`) gave way at review to the transcription.
 
-**Cruxes.** 5 *zu₂ keše₂-da*; 10; 14 *nam-da-DI* (read *sa₂*); 18; 19 (Gudea, or "one called"); 21 *mul-mul*; 23 (speaker); 26–31; 30 *niĝ₂ zig₃-ga-ni*; 60 *lu₂-dub₃-ĝar-ra*; 68B; 79; 110–128 (who acts; *kal*; *šu₂*; 118 *šu-gur*); 129; 140–141; 168 *ga-na*; 171–173; B5–B8.
+**Cruxes.** 5 *zu₂ keše₂-da*; 10; 14 *nam-da-DI* (read *sa₂*); 18; 19 (Gudea, or "one called"); 21 *mul-mul*; 22–31 and 72–78 (who speaks and acts; the Turtle?); 30 *niĝ₂ zig₃-ga-ni*; 60 *lu₂-dub₃-ĝar-ra*; 68B; 79; 110–128 (who acts; *kal*; *šu₂*; 118 *šu-gur*); 129; 140–141; 168 *ga-na*; 171–173; B5–B8.
 
 **No English was found**; nothing outside the source file was compared.
 
 ### Translator, FSH
-**Fixed strings.** *ku₆-ĝu₁₀ X-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄* `דָּגִי, דג־X שלי אף ייכנס עמך!` (71–117, B2, B4: 18 names, 109 in the plural; 69 `דגים מכל מין`); *šu-še₃ ba-e-la₂-e* `*אל היד תתלה אותך*` (C2–C12, five times); *na-an-ga-ba-e-da-du-e igi-zu ki-ĝu₁₀-uš-še₃* `אף אַל תלך! עינך אל מקומי!` (40–44); *kur₉-ra-ma-ni(-ib)* `הִיכָּנֵס אליי` (25–26 = 34–35, 46, 48); *ḫe₂-em-du* `יבוא / יבואו / תבוא` (14–22); *ḫe₂-en-da-ḫul₂-ḫul₂* `בך ישמח`; *ma-ra-an-du₃* `בנה לך`. `דָּגִי` is always vocalized (bare: "the fishes of"). The descriptions are read with the fish named after them.
+**Fixed strings.** *ku₆-ĝu₁₀ X-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄* `דָּגִי, דג־X שלי אף ייכנס עמך!` (71–117, B2, B4: 18 names, 109 in the plural; 69 `דגים מכל מין`); *šu-še₃ ba-e-la₂-e* `*אל היד תתלה אותך*` (C2–C12, five times); *na-an-ga-ba-e-da-du-e igi-zu ki-ĝu₁₀-uš-še₃* `אף אַל תוכל ללכת! עינך אל מקומי!` (40–44; *-da-* "be able"); *kur₉-ra-ma-ni(-ib)* `הִיכָּנֵס אליי` (25–26 = 34–35, 46, 48); *ḫe₂-em-du* `יבוא / יבואו / תבוא` (14–22); *ḫe₂-en-da-ḫul₂-ḫul₂* `בך ישמח`; *ma-ra-an-du₃* `בנה לך`. `דָּגִי` is always vocalized (bare: "the fishes of"). The descriptions are read with the fish named after them.
 
 **New renderings.** *niĝ₂-na* `מחתה`; *ir-si(m)* `בושם`; *sag₁₀* of beer `מעולה` (as NSJ 323, ENK 49); *araḫ₄* `מחסן`; *imĝaĝa* `כוסמת`; *ildum₂* `חבורה`; *murum₅*, *ušbar* `גיס`, `חותן`; *zu-a* `מיודע`; *pap-bil₂-ga* `*סָב*`; *ĝiš u₃-suḫ₅* `עץ־הָאוּסוּחַ`; *še-er-tab* `גדר`; *ze₂* `מָרָה`; *šag₄-niĝin* `מעיים`; *ubi* (CDLI's reading of ŠE.SUḪUR) `דג־הָאוּבִּי`; *nun-bar* `דג־הַנּוּנְבַּר`.
 

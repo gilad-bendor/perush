@@ -180,7 +180,7 @@ Drafts of the coordinator, from the finished Sumerian texts; a translator overru
 | *X-ra gu₃ mu-na-de₂-e*; *mu-na-ni-ib-gi₄-gi₄* | `פונה אל X:`; `משיב ל־X:` | canon §3 |
 | *ĝeštug₂-ga-ni na-an-gub* | `את אוזנו הציב` | the Descent 3 |
 | *e₂ ĝal₂-lu i₃-du₈ e₂ ĝal₂-lu* | `פתח את הבית, שוער, פתח את הבית!` | the Descent 76 |
-| *e₂-ta nam-ta-ab-e₃* | `מן הבית יצא` (a goddess: `יצאה`) | the Keš hymn 1 |
+| *e₂-ta nam-ta-ab-e₃* | `מן הבית יצא` in the Keš hymn 1; here the goddess is the agent (*-ke₄*, *-b-*): `מן הבית הוציאה` | corrected after the reviews |
 | *e₂-gal-la zi su₃-ud-ĝal₂* | `בהיכל – חיים ארוכים` | DID1 59 |
 | *igi il₂-la-zu dam tuku-ba-ni-ib* / *šag₄-ge guru₇-zu …* | `כנשיאת עינך – אשה קח!` / `כמלוא כְּרִי לבך – …` | proverbs 1; but *tuku* of a wife is `נשא` since the harmonization of 2026-12-23, so `אשה שְׂאִי` / `שָׂא` here (decided; the proverbs' `קח` is a split for the lead) |
 | *na ga-de₅ na de₅-ĝu₁₀ ḫe₂-dab₅* | `עצה אתן – עצתי תיאחז!` | GEN 182 |

@@ -12,10 +12,10 @@
 Notes only: A12, A19, A48, A49, A53, A64, A159. Headings of 22 and 167, the introduction and the table of names in `project.md` were changed too.
 
 ## Notable changes
-- **A27–30, A75–78: who pushes whom.** `את דג־הסוחור … הצידה דחפה` (the Heron pushes the fish) → `דג־הסוחור – בין צמחי־הדבש – דחף הצידה`. *suḫur-e u₂-lal₃-e* and *eštub-e gi-zi di₄-di₄-la₂* are formulas of the Enki hymns (Enki's Journey 78–79; Enki and the World Order 97–98, 163, 165), where the fish acts; and the second copy has *-b-*, a non-person. The other reading stands in note and footnote.
-- A31: starred; the note says that the eggs may be the Heron's own and the killer unnamed.
+- **A27–30, A75–78: who pushes whom** (withdrawn, see "ETCSL")**.** `את דג־הסוחור … הצידה דחפה` (the Heron pushes the fish) → `דג־הסוחור – בין צמחי־הדבש – דחף הצידה`. *suḫur-e u₂-lal₃-e* and *eštub-e gi-zi di₄-di₄-la₂* are formulas of the Enki hymns (Enki's Journey 78–79; Enki and the World Order 97–98, 163, 165), where the fish acts; and the second copy has *-b-*, a non-person. The other reading stands in note and footnote.
+- A31 (superseded, see "ETCSL"): starred; the note says that the eggs may be the Heron's own and the killer unnamed.
 - A9 = 47 = 89: `זו המלאה פרות רבות ועגלים רבים` → `זו רבת הפרות ורבת העגלים` ("full" is not there).
-- A176, A173: `החוט גדל` → `הפשתה גדלה`, `*פשתתך*`: *gu* that is watered, grows and becomes tall is flax, as in the finished texts; `חוט` stays in A112–125, A159.
+- A176, A173: `החוט גדל` → `הפשתה גדלה`, `*פשתתך*`: *gu* that is watered, grows and becomes tall is flax, as in the finished texts; `חוט` stays in A112–125 (A159: see "ETCSL").
 - A29, A77: `הקרפדה?` → `הַקִּיגְטוּר`: the project's own rule (an opaque name is transcribed), and the finished texts; the gate bug `פדה` is gone.
 - A21: `ענף *נוצץ ונוצץ*` → `ענפים מנצנצים` (*pa mul-mul*, four finished lines).
 - A17, A18: `זקנה טובה` → `זִקְנָה טובה`. A58 = 98: `את היום מבלה` → `מעביר את היום`. A79: `*ניקבה*` → `*נָקְבָה*`.
@@ -35,3 +35,14 @@ A10; A14 *nam-da-DI*; A22–23 (who sits and speaks); A26 / 74 (the agent is not
 
 ## Words heard as other words
 `זקנה טובה` → "a good old woman"; `ניקבה` → "female"; `סיבך` → "your cause"; `מבלה` → "having a good time"; `ביצים אוספת` → "swamps"; `הדביקה` → "glued".
+
+## ETCSL
+Its English was read only after the review above. **Changed lines: 37, all distinct:** A22–31 A49–59 A68B A72–79 A116 A127 A129 A159 A171 A173 A196. Against the draft, 65 of 198 lines now differ. Headings of 22, 32, 67, 129 and the introduction were rewritten. **Where this section differs from the review above, this one stands.**
+- **A22–31, A72–78: the scene was read the wrong way round.** The Heron did not bring a gift, gather eggs and smash them. Someone unnamed asks to take the Heron's eggs (*ga-*, 23) and forbids her gift: *na-ak-e* is *na-* + *marû*, "shall not make", as in Šuruppag 20–31 and the Farmer's Instructions 79. The same unnamed one seizes, gathers, pushes aside and smashes the Heron's eggs. `תשורה עושה` → `תשורה אַל תעשה!`; `בֵּיצִים שחטה` → `את בֵּיצֵי האנפה שחט`.
+- **A27–30, A75–78: my first change is withdrawn.** The fish are pushed (`את דג־הסוחור … דחף הצידה`), now by the unnamed one, not by the Heron. The note keeps the fish as subjects (the Enki hymns).
+- A49–59: `צמח עמו ריב` → `הצמיח עִמָּהּ ריב`: the turtle's epithets have the agent's *-e*, and 48 calls him `המצמיח ריב`.
+- A129: `אל הנסיך אני עומד` → `אני, הנסיך, דבר אעמיד`: Enki speaks (*ĝe₂₆-e nun-e*).
+- A159 with 173: `*פשתתך*`; A173 "came out"; A171 "made it into"; A196 "caught in the net"; A68B "let me bring up my case".
+
+**Kept against it:** *zag tag* "push aside", not "crush" (the finished texts); A49–59 in the third person (no verb of speech; ETCSL: "I am going to pick a quarrel"); A14; A64 / 104 (ETCSL too gives "dark-eyed" to the bird); A81–89 the verb has no "I"; A110 the cord *zippatum*, not something filtered (Dumuzid's Dream 158); A111 bronze, not copper; A116 "neighbour", starred.
+**Open:** who the unnamed one is. ETCSL names the Turtle, in a note at 72–78; our lines do not.

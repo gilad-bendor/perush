@@ -33,3 +33,14 @@ The eleven orders and their fulfilment (39–58 / 59–78): the same materials, 
 
 ## Words heard as other words
 `הולידו` → "they begot"; `הולדתי` → "my birth"; `צמח הדקל` → "the palm plant"; `לאוכל` → "for the food"; `הקין` → "Cain"; `נישא` → "we shall carry"; `קשר` → "a knot"; `משכיב` before its object → "puts to bed".
+
+## ETCSL
+Its English was read only after the review above. **Changed lines: 21 (11 distinct):** 35 36 170 180 199 200 204 210 211 215 221 222 226 232 233 237 243 244 248 278 288. Against the draft, 45 of 328 lines now differ. Notes only: 28, 165, 198, 204A, 208, 349, 350; the introduction.
+- **199–200 and the four other towns:** `אשר מן הבית אינה יוצאת … יצאה` (the goddess comes out) → `את אשר מן הבית אינו יוצא … הוציאה` (she brings out what does not come out). The Sumerian decides: *-b-* in *nam-ta-ab-e₃* is the thing, and the goddess has the agent's *-ke₄* in 222 and 233. The blind reading had missed it too.
+- 204 and copies: `*ברגלה*` → `*לרגליה*`.
+- 170, 278: `ציפורי־הַכּוּדָּה הקטנות` → `הַכּוּשׁוּ (ו)ציפורים קטנות`: *mušen* is a word here, not a determinative, and *kud-da* is the creature of FSH C12. The note keeps the tablet that has one bird's name.
+- 180, 288: `שמן *לחלפת־המים*` → `*שמן חלפת־מים אל המים*`: *a* "water" had been dropped.
+- 36: the star removed; the line joins Nanna's speech.
+
+**Kept against it:** 34–35 "when Dilmun was not" (no "before" in *nu-me-a*); 157–196 participles, not futures; 198 the offering's own head and end (its reading in the note); 208 "neck", not "cargo": the Bird and the Fish 55 has the same words of one who does not listen; 325 "flowers" (*gi-rin*, corpus); 350, 352 who bears whom.
+**For the renderings (§8.2):** *e₂-ta nam-ta-ab-e₃* of the goddesses is `מן הבית הוציאה`.
