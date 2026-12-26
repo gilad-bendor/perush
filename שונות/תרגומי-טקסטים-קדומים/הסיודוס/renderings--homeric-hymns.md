@@ -378,7 +378,7 @@ Epithets: πολυπίδακος, πολυπῖδαξ רבת־המעיינות; 
 
 #### New words
 σατίνη כרכרה; ὀλολυγή תרועה; παρθενική בתולה; τιμάοχος בעלת־כבוד; πρέσβειρα בכירה; κλισία בקתה; πάρδαλις נמר, λύκος זאב, προκάς איילה; σύνδυο שניים שניים; ταρβέω נבהל (δείδω פחד); σιγαλόεις מבריק; ἕλιξ סליל, κάλυξ עדי־ניצן, πόρπη סיכה (the jewels: guesses); πῖσος כרי־מים; εὔφρων אוהד; νυός אשת־בן; ἄποινα תמורה (140 dowry, 210 compensation); ἀμενηνός רפה; ἄφρων חסר דעת; ἔλδωρ משאלה; κραίνω הגשים here (TH הכריז); ἔθειρα שערות; κῖκυς מרץ; ἀτιτάλλω טיפל ב־; ἐξονομαίνω הזכיר; δρῦς אלון, ἐλάτη אשוח; φλοιός קליפה; ἰαύω ישן.
-Splits by sense: ἔργον מעשה / מלאכה (11, 15, 122 fields), told in a note at 1; νύμφη נשים צעירות (119); γναμπτός כפוף (jewels) / גמיש (limbs); ὁμοίιος *השווה לכול*; διαμπερές בלי הפסק (TH 402 מן הקצה אל הקצה); νημερτές נכונה (186, a negated clause).
+Splits by sense: ἔργον מעשה / מלאכה (11, 15, 122 fields), told in a note at 1; νύμφη נשים צעירות (119); γναμπτός כפוף (jewels) / גמיש (limbs); ὁμοίιος *השווה לכול*; διαμπερές בלי הפסק (TH 402 עד תום); νημερτές נכונה (186, a negated clause).
 Names: טְרוֹס, הטרויאנים, בֶּן־דַּרְדָּנוֹס. Pre-set rows changed: none.
 
 ### 11.5 HY (translator 4)
@@ -416,3 +416,6 @@ Names: דְּרָקָנוֹן, אִיקָרוֹס, תִיאוֹנָה, הטִּ�
 ### 11.7 From the last reader (they override 11.1–11.6)
 ἄγε, ἄγετε אבל הָבָה; the two parts of the year ואת השניים; μογοστόκος מביאת־צירי־הלידה; φρονέω + infinitive בדעתי; παλαιγενής רב־ימים; ἀνάγκῃ תחת הכרח; ἔολπα "I suppose" אני משערת; μῆνις חרון; μινύθω of a person נמק; πῖσος כרים לחים; κύντερος אכזרי ככלב; ἀντί + genitive "instead of" במקום; χλωρός of honey טרי.
 Always vocalized: הַזִּקְנָה (old age), מְרַצֶּה, מַטֶּה, מַפְרֵט, שְׁלֵמִים (of hecatombs), מַשְׂאֵת, הַמַּשְׂאוֹת, מֵי סְטִיקְס. The whole list of misheard words: `review-last-reading--hymns.md`; the bare forms are traps in `hesiod_tools.py` (`MISHEARD`).
+
+### 11.8 The finalization of Round 15 (batch G, 2026-12-26)
+πῖαρ of a sacrifice השומן (AF 30; `נטל את הדשן` is heard as taking the ashes off the altar, Lev 6:3); "I will say" always vocalized אוֹמַר (ἐρέω, εἴπω, ἀγορεύσω); הָעֲרֵבָה (ἐρατός, ἐρατεινός) vocalized after ה; שָׂם (τίθημι) vocalized; οὐδέ τι וכלל לא. διαμπερές by sense: בלי הפסק beside ἤματα πάντα or αἰεί and of generations, תמיד alone (HR 167, 508; WD 236), מן הקצה אל הקצה of a report (DM 162), עד תום of a promise kept (TH 402).

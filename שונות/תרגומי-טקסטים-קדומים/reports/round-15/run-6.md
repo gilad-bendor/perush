@@ -53,7 +53,7 @@ With the lines: `הסיודוס/parallels-index.md`.
 
 **The Bible** (no contact; motifs and words)
 - ἁρπάζω, the verb of the snatching, is the Septuagint's for the daughters of Shiloh (Judg 21:21). κίθαρις is the `קַיתְרֹס` of Dan 3:5. The Ionians bear the name `יָוָן` (Gen 10).
-- The stranger at the well (Gen 24:13); the land that gives no crop (Lev 26:20); stolen cattle, an oath and no witness, brought before the god (Exod 22:8–10).
+- The stranger at the well (Gen 24:13); the land that gives no crop (Lev 26:20); stolen cattle and an oath, brought before the god (Exod 22:8–10).
 - Aphrodite and the short hymns carry no parallel: none was found that the lines justify.
 
 ## Decisions taken (minor; `renderings--homeric-hymns.md`)

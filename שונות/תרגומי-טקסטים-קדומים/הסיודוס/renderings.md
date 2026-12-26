@@ -527,7 +527,8 @@ occur in Hesiod, the Bible word never appears in a line.
 ### 7.3 Always vocalized (traps)
 `אֵל`, `אֵלִים`, `אֵלָה`, `אֵלוֹת` (θεός, θεά: "to", "these") · `הֵרָה` (Hera: "pregnant") · `אַתֵנָה` (Athena: "I will
 give") · `רֵאָה` (Rhea: "saw", "lung") · `אָרֵס` (Ares: "poison") · `אֶרוֹס` (Eros: "betrothed") · `אֶתֶר` (Aither:
-"site") · `הֵבָּה` (Hebe: "let us", Gen 11:3–4) · `הַהוֹרוֹת` (the Horai: "parenthood") · `כְּסִיל` (Orion: "fool"). (`מָוֶת`, `יָם`, `אֶרֶץ`, `לַיְלָה` as names need no niqqud: the noun and the name are one.)
+"site") · `הֵבָּה` (Hebe: "let us", Gen 11:3–4) · `הַהוֹרוֹת` (the Horai: "parenthood") · `כְּסִיל` (Orion: "fool") · since 2026-12-26 also `שָׂם` (τίθημι: "there"), `אוֹמַר` ("I will say": "he says"),
+`הָעֲרֵבָה` (ἐρατός: "the steppe"). (`מָוֶת`, `יָם`, `אֶרֶץ`, `לַיְלָה` as names need no niqqud: the noun and the name are one.)
 
 ## 8. Formulas and epithets (fixed; checked by script)
 
@@ -615,6 +616,9 @@ lines with their Hebrew).
 | WD 397 | ok | וְלֹא אוֹסִיף לְךָ מִדָּה; עֲבֹד, פֶּרְסֵס הַפֶּתִי, |
 | WD 397 | err | ולא אוסיף לך מידה; עמול, פרסס הפתי, |
 | WD 770 | ok | רִאשׁוֹן – רֹאשׁ הַחֹדֶשׁ, הָרְבִיעִי וְהַשְּׁבִיעִי – יוֹם קָדוֹשׁ: |
+| WD 80 | err | שם כָּרוֹז הָאֵלִים, וקרא לאשה הזאת |
+| WD 202 | err | ועתה משל אומר למלכים, אף שהם עצמם משכילים: |
+| TH 909 | err | את אַגְלָאִיָּה ואת אֶוּפְרוֹסִינָה ואת תָּלִיָּה הערבה; |
 | WD 770 | err | ראשון – ראש החודש, הרביעי והשביעי – שבת קודש: |
 
 ## 11. Merged from the translators (numbered by run; the coordinator)
@@ -1023,3 +1027,10 @@ formulas, the repeated lines). What is particular to it:
   (WD 691, 755): SH 426 `כאריה שנקרה אל גוויה` → `כאריה שנתקל בגוויה`, so `נִקְרָה` stays ἀντιβολέω's (SH 439; WD 784
   `לבוא לידי` by sense). Left: ἐνοπή (TH 708) and ἀυτή (SH) share
   `צְעָקָה` (ἀυτή as `צַעֲקַת־הַקְּרָב`): a near-synonym pair for a later pass.
+
+2026-12-26 harmonization (after Round 15): ἄγε `אבל הָבָה` (SH 108, 449, from `קדימה`; SH 108 also `לְבַשׁ`); μῆνις `חָרוֹן` (SH 21, from `קֶצֶף`);
+  ἔπεα πτερόεντα `במילים מכונפות`, plene (SH 117, 326, 445); διαμπερές in TH 402 `עד תום` (from `מן הקצה אל הקצה`).
+  The reader: πῖαρ `השומן` (AF 30); `וכלל לא` (DM 282); the address φέριστε set apart from the noun beside it (HR 208, 533); `בַּמַּרְאֶה הגדול` (TH 153). Vocalized only: `שָׂם` (TH 400, 450, 601, 732, 886,
+  937, 953, 974, WD 18, 80, 169c, 581, SH 123, 128, 136, AP 462); `אוֹמַר` (TH 645, WD 202, DM 406, AP 261, 486, 534, HR 459, 550);
+  `הָעֲרֵבָה`, `עֲרֵבָה` (TH 259, 909, AP 179, 422, 477, HR 186, 421). Kept by sense: ὕμνος, χλωρός, μινύθω, νηός.
+  Report: `../reports/round-15/harmonization-batch-G.md`.
