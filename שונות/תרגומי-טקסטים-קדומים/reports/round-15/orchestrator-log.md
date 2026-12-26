@@ -9,7 +9,7 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 | 2 (ZH7) | the Chuci core | | | | |
 | 3 (ZH8) | the Zhuangzi, the Inner Chapters | | | | **waits for the user's approval** |
 | 4 (GR1) | Greek sacred law and the afterlife | | | | |
-| 5 (HI6) | Hittite healing and purification rituals | | | | |
+| 5 (HI6) | Hittite healing and purification rituals | `session_01UnH1L3zoupuUhvSd86bqmJ` | `translation-round-15-run-5` | 2026-12-26 04:29 UTC | running |
 | 6 (HH1) | the Homeric Hymns | | | | |
 
 **The schedule:** guidelines §5.1 in full. Range A: one agent over the whole tree, this session included. Range B: up to three.
@@ -20,3 +20,8 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 - 2026-12-26 04:23 UTC: the round started in range A (until 11:23 UTC); quota `allowed` (five_hour).
 - Every base of the round answered: HPM, eDiAna, Kanripo's raw files (403 only for its pages), Perseus, First1KGreek, IGCyr, CHS, the three Gortyn scans on archive.org, eBL's omens. Saved by script to this machine (scratchpad `bases/`), the waiting runs' too.
 - Order of launch: 5 (the longest, in a known corpus), then 6, one at a time in range A; 1, 2 and 4 side by side in range B.
+- 2026-12-26 04:29 UTC: run 5 launched (one agent). Next: run 6, when run 5 is done; its prompt is run 5's with the number, the texts and the title changed.
+- The open bases of two waiting runs are committed: the Zhuangzi (`sources/Kanripo/KR5c0051--Zhuangzi/`) and all of Bugge's Edda. The omens (eBL, copyrighted) stand only on this machine.
+- 2026-12-26 05:25–07:30 UTC: eBL has no lines for eight of the 33 chapters of Šumma ālu that it lists (T. 96–101, 108, 109); the waiting run AK8 would work on the other 25.
+- **A lesson:** this machine stops when the orchestrator's turn ends, and a detached script (`nohup`) dies with it: the source fetch was cut off twice. Start a long script with the Bash tool's `run_in_background`, which keeps the machine up.
+- The sources are restored here (28 files failed: the dead hosts and what is cut from their files) and the generated tables rebuilt. **The baseline before any change:** `verify_all.sh` 85 checks, 81 pass; the four known eBL failures (Etana, Erra I, Maqlû, `hymn`).

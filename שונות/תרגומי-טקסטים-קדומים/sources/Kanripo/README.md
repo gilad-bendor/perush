@@ -9,6 +9,7 @@
 | `KR1a0006--Wang-Bi/` | 周易, Wang Bi's text and commentary (3rd c.), Sibu congkan print | SBCK | variants; rank 4 |
 | `KR1a0008--Jijie/` | 周易集解, Li Dingzuo's collection of Han–Tang commentaries (8th c.) | WYG | variants; rank 4 |
 | `KR1a0032--Benyi/` | 周易本義, Zhu Xi (12th c.) | WYG | variants; rank 4 |
+| `KR5c0051--Zhuangzi/` | 莊子, with Guo Xiang's notes in parentheses, Sibu congkan print | SBCK | saved on 2026-12-26 as the base of the waiting run ZH8 (the seven Inner Chapters); not yet used |
 - `zhouyi-base.tsv` (label, text, variants): made by `zhou_tools.py convert`. **Traps in the TLS text:** the hexagram glyph in the headers of 18, 29 and 39 is wrong; hexagram 31 has a piece of the *Xiang* wing (君子以虛受人) after its statement; `&KRnnnn;` stands for a graph that Unicode lacked.
 - **Numbering:** ours: `<hexagram>.<line><clause>`.
 - **Other Chinese texts wait there** (the Shijing KR1c0001, the Shangshu KR1b0001, the Chuci KR4a0001, the Daodejing KR5c0057 …). The Shuowen (KR1j0018) lacks its head characters: of no use as a dictionary.
