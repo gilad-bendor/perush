@@ -32,15 +32,15 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 | *ḫalentu-*; *ḫila-*; *ḫilammar*; KÁ.GAL (GAL); KÁ; *luštani-*; *kaškaštipa-*; *arkiu-*; *aška-*; *tunnakkeššar*; É.GAL | `ארמון`; `חצר`; `בית־השער`; `השער הגדול`; `פתח`; `פשפש`; `כַּשְׁכַּשְׁתִּפָּה`; `אַרְכִּיוּ`; `שער`; `החדר הפנימי`; `היכל` |
 | ZAG-*az*; GÙB-*laz*; EGIR-*an*, EGIR-*pa*, EGIR-*anda*; *peran*; *peran ḫuwai-* with no object; *menaḫḫanda*; *tapuš(z)a*; *andurza* / *araḫza*; *kattan*; *manninkuwan* | `מימין`; `משמאל`; `מאחור(י)`; `לפני`; `רץ בראש`; `מול`; `מן הצד`, `לצד`; `מבפנים` / `מבחוץ`; `ליד`, `עם`; `סמוך ל` |
 | *ištarna 1* IKU; *šāriya-*; *ḫandant-*, *ḫandai-* of place; *ḫandaittari* of a person | `ברווח של איקו אחד`; `שורה`; `בקו אחד (עם)`; `נוכח` |
-| *peran arḫa pai-* / EGIR-*an arḫa pai-* / *awan arḫa pai-* | `עבר לפני` / `עבר מאחורי` / `עבר הלאה` |
+| *peran arḫa pai-* / EGIR-*an arḫa pai-* / *awan arḫa pai-* | `עבר לפני` / `עבר מאחורי` / `חלף על פני` |
 | *ar-*; *tiya-*; *iya-*, *pai-*; *iyannai-*; *ḫuwai-*, *pittai-* | `עמד`; `נעמד`; `הלך`; `צעד`; `רץ` |
 | *ḫink-* mid.; *ḫink-* act.; *UŠKĒN* | `הרכין ראש`; `מסר` (the king, from one chief to the other); `השתחווה` |
 | *karp-* / *peššiya-* + *zakki-* | `הרים` / `השליך` + `מנעול` |
 | GU.ZA; *ḫuluganni-*; GIGIR; UMBIN; ŠUKUR (GAR.RA); GIDRU; *kalmuš*; *IŠTUḪḪU* | `כיסא`; `עֲגָלָה`; `מרכבה`; `גלגל`; `חנית (מצופה)`; `שרביט`; `קַלְמוּשׁ`; `שוט` |
 
-**Counts of fixed strings:** `ברווח של איקו אחד` 5 (16.1, 23–26; 21.7 has no *ištarna*); `בקו אחד` 8; `מחזיק (מקום) מבחוץ` 4 and `מבפנים` 1; `שרביטים הם מחזיקים` 4; `חניתות הם מחזיקים` 6; `הולכים איתם` 3.
+**Counts of fixed strings:** `ברווח של איקו אחד` 5 (16.1, 23–26; 21.7 has no *ištarna*); `בקו אחד` 8; `מחזיק (מקום) מבחוץ` 4 and `מבפנים` 1; `הם מחזיקים שרביטים` 4; `(ו)מחזיקים חניתות` 7; `הולכים איתם` 3.
 **Unknown, transliterated:** *galāma-* 12.5, *mukar* 17.4, 23.2, *parduganni-* 22.2, *kāpur* 40.4, *ḫaggazuwašši-* 52.1. **Not translated:** *akkurriya-* 40.5. **On TLHdig's gloss or our guess alone, marked in the line:** *kalti-* 6.4, *innarā* 9.1, *widuli-* 20.3, *takšulān* 27.1, *tatrant-* 28.2, *šurzi-* 40.3, *iškidaḫḫ-* 41.5, *duddu-* 3.9, *waggaššizzi* 3.5, *ḫilammili* 24–26, *karšuwaš* 40.2, 47.7.
-**Subjects added in ( ) or fixed by a note:** 10.2 (the gatekeeper takes off the shoe), 13.4, 18.2 (the king is held), 22.3 (the treasurer gives), 31.6 (someone brings), 35.4, 38.2 (the staff-holders), 43.1, 47.6 (the king).
+**Subjects added in ( ) or fixed by a note:** 13.4 (the guards?), 18.2 (the king is held), 22.3 (the treasurer gives), 31.6 (someone brings), 35.4, 38.2 (the staff-holders), 39.2 (the king, before whom the petitioner passes), 43.1, 47.6 (the king).
 **Cruxes:** 1.6 *tameššanzi*; 2.4 *šarā arta*; 3.5–3.14 (the reed; the broken end); 9.1; 10.5 *ḫandāizzi*; 11.3 *parā piyeškezzi* (give / send); 13.1; 27; 30.3 and the like (*ḫarzi* "holds": his place, or the petitioner); 30.6 *parā karpanzi*; 31.4–31.6 (where the sentence ends); 34.3–34.4; 36.5, 39.4 *ḫulaliya-*; 37.3–38.4 (who is in line with whom); 40.2–40.5; 44.9; 45.1–45.2; 50.1.
 **Echo gates that changed a word:** 28.2 (`נגחן` is reserved for Exod 21), 44.6 (`שרים` → `מזמרים`), 4.3 (`מזבח` → `כַּן`).
 
@@ -51,7 +51,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 | 2.7 | [equivalent] | מלכים א יד:כח | `יִשָּׂאוּם הָרָצִים וֶהֱשִׁיבוּם אֶל תָּא הָרָצִים` (מלכים א יד:כח) – גם שם לשומרי המלך יש מקום קבוע לכלי הנשק, ומחזירים אותם אליו. |
 | 4.1 | [equivalent] | שמות יח:כא | `וְשַׂמְתָּ עֲלֵהֶם שָׂרֵי אֲלָפִים שָׂרֵי מֵאוֹת שָׂרֵי חֲמִשִּׁים וְשָׂרֵי עֲשָׂרֹת` (שמות יח:כא) – גם כאן יש ממונה על עשרה, ובהמשך (11.4) ממונים על אלף. |
 | 10.2 | [equivalent] | דברים כה:ט | `וְחָלְצָה נַעֲלוֹ מֵעַל רַגְלוֹ` (דברים כה:ט) – גם שם אדם אחר מסיר את נעלו של מי שלא עשה את חובתו. |
-| 16.4 | [equivalent] | שמואל ב טו:א | `וַחֲמִשִּׁים אִישׁ רָצִים לְפָנָיו` (שמואל ב טו:א) – גם שם אנשים רצים לפני הרכב. |
+| 16.4 | [equivalent] | שמואל ב טו:א | `וַחֲמִשִּׁים אִישׁ רָצִים לְפָנָיו` (שמואל ב טו:א) – גם שם אנשים רצים לפני מי שנוסע במרכבה. |
 | 21.7 | [equivalent] | מלכים ב יא:ח | `וְהִקַּפְתֶּם עַל הַמֶּלֶךְ סָבִיב אִישׁ וְכֵלָיו בְּיָדוֹ` (מלכים ב יא:ח) – גם שם ניתנת לשומרי המלך הוראה איפה לעמוד ומה להחזיק. שם הם סביבו, וכאן לפניו ומאחוריו. |
 | 29.11 | [equivalent] | שמואל ב טו:ב | `כָּל הָאִישׁ אֲשֶׁר יִהְיֶה לּוֹ רִיב לָבוֹא אֶל הַמֶּלֶךְ לַמִּשְׁפָּט` (שמואל ב טו:ב) – גם שם אנשים באים אל המלך עצמו להישפט. כאן כתוב מי מביא אותם, באיזה צד ובאיזה סדר. |
 | 34.2 | [divergence] | יחזקאל מו:ט | `לֹא יָשׁוּב דֶּרֶךְ הַשַּׁעַר אֲשֶׁר בָּא בוֹ` (יחזקאל מו:ט) – שתי הוראות על תנועה מסודרת בחצר, והן הפוכות: שם אין חוזרים בדרך שבאו בה, וכאן חוזרים דווקא בה. |

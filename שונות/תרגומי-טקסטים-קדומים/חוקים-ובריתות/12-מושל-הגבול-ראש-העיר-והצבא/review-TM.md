@@ -30,3 +30,17 @@ No shared row needs a change. `project.md`: *ḫaḫratar*, *šamenu-* and the i
 
 ## Words heard as other words
 `יראה` (reverence) → "will see", vocalized; `הוא` (8.2) → the wrong man.
+
+## Second reviewer
+**Order.** A new reading of all 109 lines, `<S>/data/TM--blind.txt`, was written from `TM--for-blind.txt` alone, before the first reviewer's blind file, this review, any annotated or `translation--*` file, a `project.md`, the renderings file or the points were opened. It was blind for every line. It agrees with ours on the hard lines (1.6–1.9 the pronoun "him" and "behind your back"; 5.4–5.8 "look over"; 8.1–8.6 the commissioner; 16.1; 33.8–33.11; 34).
+
+**Lines changed: 9** (fidelity 8, the Hebrew 1): 8.1, 9.1, 12.2, 21.2, 33.5, 33.6, 34.5, 51.1, 51.2.
+- 51.1–51.2: `ואתה, ראש העיר, את החובה של חַתִּי / שְׁמֹר כך` → `ואתה, ראש העיר של חַתִּי, […] / את החובה שְׁמֹר כך`: both blind readings have "mayor of Ḫatti"; *išḫiul* returns to its own line; the gap was not shown. The other reading is in the note.
+- 8.1: `ואם שלושה ימים או […]` → `אם בשלושה ימים או ב־[…]`: *INA* twice, and no *nu*.
+- 12.2: a gap `[…]` where the tablet has none. 21.2: the relative *kuieš* was lost ("these, and also these").
+- 33.5 `(אל)` → `[אל?]`, 33.6 `(ו)איתו` → `ואיתו`, 34.5 `(אותם)` → `[אותו?]`: restored words stood in ( ).
+- 9.1: `הַכָּרוֹז` vocalized (heard as "the leaflet").
+
+**Headings, note, introduction:** 9 (`הברכה`, heard as "the blessing"), 21 (`החלקה`, heard as "the plot"), 40 ("the old man": the line says he shall *not* grow old). Introduction: "all in one city" (woods and Mount Taḫa stand in 19), `בית אל` (heard as Bethel; the text has the house of Ḫalab), "a wise servant" (the word goes with the son too), "only then".
+
+**Open:** 5.5 the seal that "turns"; 9.7 *kungali-*; 16.1, 16.4; 32; 33.4; 33.10–33.11; 34.4–34.5; 40; 51.3.

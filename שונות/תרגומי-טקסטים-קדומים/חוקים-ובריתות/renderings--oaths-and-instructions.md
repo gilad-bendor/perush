@@ -105,6 +105,8 @@ The full word lists (objects of the town, the watch, the fields; the unknown wor
 Settled: EGIR-*pa iya-* / *wete-* "make / build anew" `עשה` / `בנה מחדש` (`בחזרה` only of a way back); *zinna-* `סיים`; *peššiya-* `השליך`; *anda=ma* `ונוסף על כך` / *namma* `ועוד`; the noun *naḫšaratt-* `יִרְאָה` ★; *tekkuš(ša)nu-* `הֶרְאָה` ★; `וכאשר ימות האויב, או שתוסדר המלאכה` (MI).
 Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד*` (MI, of a man); *karši* `בגלוי` (speech) / `*בנחרצות*` (fighting).
 
+**PG (reviewer 2):** `מחזיקים חניתות` / `מחזיקים שרביטים` (the object after the verb); *awan arḫa pai-* `חלף על פני`; *araš ari memai* `חבר לחבר אומר`; ŠUKUR (KÙ.SI₂₂) GAR.RA `חנית מצופה (זהב)`; *parā* `קדימה` / *peran* `בראש`. The table of offices, places and positions: project 13, Proposals (binds OL, OC).
+
 ## H2. Names (machine-read; our keys only)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
@@ -170,7 +172,7 @@ Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד
 | F74 | `šar-r[ae]-(?:e-)?(?:ez-zi\|ad-da)` | `יעבור\|יעברו\|עבר` | *šarra-* an oath = `עבר על` [keys: OS1] |
 | F75 | `ap-pa-a-li` | `מלכודת` | *appāli dai-* [keys: OS1] |
 | F76 | `me-še-d` | `שומרי?[ ־]המלך` | *MEŠEDI* [keys: PG] |
-| F77 | `šukur kù\.si` | `חנית[ ־]הזהב` | the man (men) of the golden spear, and the spear [keys: PG] |
+| F77 | `šukur kù\.si` | `חנית[ ־]הזהב\|חנית מצופ[הת] זהב` | the man (men) of the golden spear, and the spear [keys: PG] |
 | F78 | `dumu(?:\{meš\})?\.é\.gal` | `נערי? ההיכל` | [keys: PG] |
 | F79 | `a-ú-(?:wa-)?(?:a-)?ri-(?:ia-)?(?:i-)?a?š\S* (?:en\b\|iš-ḫ)` | `אדון ה?מצפה` | *auriyaš išḫāš* [keys: BG TM] |
 | F80 | `\{lú(?:\.meš)?\}sag\b` | `סריס` | [keys: OL OC] |
@@ -193,6 +195,9 @@ Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:יכבו)(?![֑-ׇא-ת])` | `.` | go out `יִכְבּוּ` ("will put out") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:יכבדו)(?![֑-ׇא-ת])` | `dugud\|daš-?šu\|da-aš-šu` | grow heavy `יִכְבְּדוּ` ("will honour") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:חרט)(?![֑-ׇא-ת])` | `.` | scratched `חָרַט` ("a stylus"; "regretted") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:הכרוז)(?![֑-ׇא-ת])` | `.` | the herald `הַכָּרוֹז` ("the leaflet") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:נכרך\|נאסף)(?![֑-ׇא-ת])` | `.` | the calls of PG 39.4, a past: `נִכְרַךְ`, `נֶאֱסַף` ("we will wrap / gather") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:הצידה)(?![֑-ׇא-ת])` | `tapuš\|ta-pu-u?š` | "aside!" `הַצִּדָּה` ("provisions") |
 
 ## H9. Selftest
 | Line | Expect | Hebrew |

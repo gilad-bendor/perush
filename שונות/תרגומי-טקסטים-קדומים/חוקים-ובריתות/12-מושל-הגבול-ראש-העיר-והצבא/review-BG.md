@@ -31,3 +31,10 @@ No shared row needs a change. `project.md`: EGIR-*pa iya-* / *wete-* now `עשה
 
 ## Words heard as other words
 `נשמרים` → "taking care"; `ינהג` → "will behave"; `בחזרה` after `יעשו` → "on the way back". Left: `יביאו דבר` (14.2), "bring something".
+
+## Second reviewer
+The `>` lines read once alone, without the source; then the headings, notes, footnotes and the introduction, as a separate reading. (The lines were not read again against the Hittite.)
+**Changed `>` lines: none.** Heard, and left: `יביאו דבר` 14.2 ("bring something"; *memiyan* "word"); `אותם` 36.4 has no owner before it (now in the note at 36.5); `קיבה(?)` 40.3.
+**Headings changed:** 3 ("before the change of the watch": the lines say only "before the guards"), 8 (`לפנות ערב` is before dusk; the line is "when it grows dark"), 17, 27 ("the store" is not in the lines), 38 (`משוא פנים`, a biblical idiom), 40 ("who settled": he lodges).
+**Notes changed:** 7.1, 9.3, 18.7, 26.2, 36.5, and the footnote 53.6 (guesses told as facts); 34.1 and the index ("set up *again*": *šarā tittanu-* is "set up"); 36.6 and the index ("a washing that removes": the line says only that the town washes).
+**Introduction and head:** the list of leading manuscripts did not match the composite (§§ 48–50, 14–54, 34); the parallel of 38 said "almost the same order", the note "the same order".

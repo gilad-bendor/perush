@@ -61,3 +61,5 @@ Report in under 250 words: the numbers, what you decided, what is doubtful.
 4. Before you fix a Hebrew verb: `lexmap` and the word lists of projects 10–12 (*zinna-* `סיים`, *peššiya-* `השליך`, *anda=ma* `ונוסף על כך`, *namma* `ועוד`, BÀD-*eššar* `חומה`, "again, anew" `מחדש`, "back" `בחזרה`).
 5. Name every variant that changes the sense. The present-future of an order is a future.
 
+## 7. What the reviewer of part 3 corrected
+77 of 371 lines (TM read a second time, PG): `review-PG.md`, `review-TM.md`. New beside §§5–6: a restored word stands in `[ ]`, never in `( )`; a dative is not the subject; no addition that tells where from, why or that someone comes; the relative *kui-* is shown; every gap is shown and none invented; a fixed string is read aloud before it is copied; a heading says no more than its lines.

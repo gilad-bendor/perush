@@ -139,8 +139,8 @@
 
 ### 8.1
 `ma-a-an I-NA UD 3{KAM} n[a-a]š-ma I-N[A`
-> ואם שלושה ימים או […]
-- **פירוק:** `ma-a-an` – mān "if" ("אם"); `I-NA UD 3{KAM}` – INA "in" + UD "day", 3 ("שלושה ימים"); `n[a-a]š-ma` – našma "or" ("או").
+> אם בשלושה ימים או ב־[…]
+- **פירוק:** `ma-a-an` – mān "if" ("אם"); `I-NA UD 3{KAM}` – INA "in" + UD "day", 3 ("בשלושה ימים"); `n[a-a]š-ma` – našma "or" ("או"); `I-N[A` – INA "in", the number is lost ("ב־").
 - **נוסחים:** ב־KBo 10.5: "חמישה ימים", `UD 5{KAM}`.
 
 ### 8.2
@@ -171,11 +171,11 @@
 > יתפוס בחטא. […]
 - **פירוק:** `wa-aš-du-li` – waštul "sin, offence", d.-l. ("בחטא"); `e-ep-zi` – epp- "seize", pres. 3sg ("יתפוס").
 
-## § 9 – הכרוז, האש והברכה
+## § 9 – הַכָּרוֹז, האש והבריכה
 
 ### 9.1
 `an-da-ma-kán {LÚ}NIMGIR ku-iš {URU}ḫa-at-⸢tu⸣-ši ⸢še-er⸣`
-> ונוסף על כך: הכרוז אשר למעלה בחַתּוּשָׁה –
+> ונוסף על כך: הַכָּרוֹז אשר למעלה בחַתּוּשָׁה –
 - **פירוק:** `an-da-ma-kán` – anda=ma "furthermore" ("ונוסף על כך"); `{LÚ}NIMGIR` – NIMGIR "herald" ("הכרוז"); `ku-iš` – kui- "who" ("אשר"); `{URU}ḫa-at-⸢tu⸣-ši` – Ḫattuša, d.-l. ("בחתושה"); `⸢še-er⸣` – šēr "up, above" ("למעלה").
 
 ### 9.2
@@ -207,7 +207,7 @@
 
 ### 9.7
 `⸢ku⸣-iš lu-li-iš ku-un-ga-li-ia-aš nu-⸢kán⸣ {LÚ}NIMGIR`
-> אשר (היא) של קוּנְגַּלִּי(?) – הכרוז
+> אשר (היא) של קוּנְגַּלִּי(?) – הַכָּרוֹז
 - **פירוק:** `⸢ku⸣-iš` – kui- "which" ("אשר"); `lu-li-iš` – luli- "pond", nom. sg. ("בריכת", בשורה הקודמת); `ku-un-ga-li-ia-aš` – kungali-, gen., not known ("של קונגלי"); `{LÚ}NIMGIR` – NIMGIR "herald" ("הכרוז").
 - **הערות:** *kungali-* אינה ידועה: אולי צמח, אולי שם הבריכה.
 
@@ -251,8 +251,8 @@
 
 ### 12.2
 `ku-⸢i-e⸣-eš nu {GIŠ}IG-an-na k[i?-`
-> אלה אשר […], ואת הדלת …[…]
-- **פירוק:** `ku-⸢i-e⸣-eš` – kui- "which", nom. pl. ("אלה אשר"); `{GIŠ}IG-an-na` – IG "door", acc. sg. + =a "and" ("ואת הדלת").
+> אשר (ישנם), ואת הדלת …[…]
+- **פירוק:** `ku-⸢i-e⸣-eš` – kui- "which", nom. pl. ("אשר (ישנם)"); `{GIŠ}IG-an-na` – IG "door", acc. sg. + =a "and" ("ואת הדלת").
 
 ### 12.3
 `EGIR-pa ne-u-wa-aḫ-ḫa-an e-eš-⸢tu⸣ [`
@@ -352,7 +352,7 @@
 > ואת האפר – למטה, רק אל *בור הטיט* הגדול […]
 - **פירוק:** `[ḫ]a-⸢aš⸣-šu-uš` – ḫašš- "ashes", acc. pl. ("האפר"); `kat-ta` – katta "down" ("למטה"); `šal-la-i` – šalli- "great", d.-l. ("הגדול"); `ḫu-uš-ši-li-pá[t` – ḫuššil(i)- "clay-pit(?)", d.-l. + =pat "just, only" ("רק אל בור הטיט").
 
-## § 21 – החלקה
+## § 21 – מה שיש להחליק
 
 ### 21.1
 `⸢nam-ma⸣ ku-i-e-eš ku-i-e-eš ku-e-lu-wa-né-eš še-er É(.)x[`
@@ -362,8 +362,8 @@
 
 ### 21.2
 `⸢ku⸣-i-e-eš nam-ma ku-i-e-eš ku-⸢wa⸣-pí nu-uš ḫu-u-ma-an-du-[uš]`
-> ואלה, ועוד אלה, בכל מקום שהם – את כולם
-- **פירוק:** `⸢ku⸣-i-e-eš nam-ma ku-i-e-eš` – kui- "which", nom. pl. + namma "further" ("אלה, ועוד אלה"); `ku-⸢wa⸣-pí` – kuwapi "where, wherever" ("בכל מקום שהם"); `nu-uš ḫu-u-ma-an-du-[uš]` – nu + =uš "them" + ḫumant- "all", acc. pl. ("את כולם").
+> ואשר (ישנם) עוד, בכל מקום (שהם) – את כולם
+- **פירוק:** `⸢ku⸣-i-e-eš nam-ma ku-i-e-eš` – kui- "which", nom. pl. + namma "further" ("אשר (ישנם) עוד"); `ku-⸢wa⸣-pí` – kuwapi "where, wherever" ("בכל מקום (שהם)"); `nu-uš ḫu-u-ma-an-du-[uš]` – nu + =uš "them" + ḫumant- "all", acc. pl. ("את כולם").
 
 ### 21.3
 `wa-na-al-li-iš-kán-du iš-tal-ki-iš-kán-d[u]`
@@ -467,12 +467,12 @@
 
 ### 33.5
 `le-e pí-iš-ke-ši ma-a-na-an [I-NA(?)] É-KA-ma ⸢ku-wa-pí(?)⸣ [`
-> אַל תיתן (אותו)! ואם אותו, *אי־פעם*, (אל) ביתך […]
-- **פירוק:** `le-e pí-iš-ke-ši` – lē "not!" + pai- "give", iterative pres. 2sg ("אל תיתן"); `ma-a-na-an` – mān "if" + =an "him" ("אם אותו"); `[I-NA(?)] É-KA-ma` – É "house" + -KA "your" ("ביתך"); `⸢ku-wa-pí(?)⸣` – kuwapi "ever, somewhere"(?) ("אי־פעם").
+> אַל תיתן (אותו)! ואם אותו, *אי־פעם*, [אל?] ביתך […]
+- **פירוק:** `le-e pí-iš-ke-ši` – lē "not!" + pai- "give", iterative pres. 2sg ("אל תיתן"); `ma-a-na-an` – mān "if" + =an "him" ("אם אותו"); `[I-NA(?)] É-KA-ma` – É "house" + -KA "your" ("אל ביתך"); `⸢ku-wa-pí(?)⸣` – kuwapi "ever, somewhere"(?) ("אי־פעם").
 
 ### 33.6
 `nu-uš-ši *ku*-it lam-ni-ia-ši [nu-uš-š]i kat-ta-an x[`
-> ומה שתנקוב לו, (ו)איתו …[…]
+> ומה שתנקוב לו, ואיתו …[…]
 - **פירוק:** `nu-uš-ši` – nu + =šši "to him" ("לו"); `*ku*-it` – kui- "what" ("מה ש־"); `lam-ni-ia-ši` – lamniya- "name, appoint", pres. 2sg ("תנקוב"); `[nu-uš-š]i kat-ta-an` – =šši "him" + kattan "with" ("ואיתו").
 
 ### 33.7
@@ -532,8 +532,9 @@
 
 ### 34.5
 `le-e pí-iš-ke-ši nu-[kán a]n-ni-iš-kán-z[i]`
-> אַל תיתן (אותם), (ששם) יעשו (מלאכה).
+> אַל תיתן [אותו?], (ששם) יעשו (מלאכה).
 - **פירוק:** `le-e pí-iš-ke-ši` – lē "not!" + pai- "give", iterative pres. 2sg ("אל תיתן"); `a]n-ni-iš-kán-z[i]` – aniya- "do, work", iterative pres. 3pl ("יעשו").
+- **הערות:** "אותו" – לפי ההשלמה של TLHdig בשורה הקודמת, `[É-ri-an-kán(?)]`; כמו ב־34.3, היחיד בא לצד "יעשו" ברבים.
 
 ## § 35 – העצים
 
@@ -557,7 +558,7 @@
 > אַל תיקח! …[…]… […]
 - **פירוק:** `l]e?-⸢e` – lē "not!" ("אל"); `da⸣-aš-⸢ke⸣-ši` – dā- "take", iterative pres. 2sg ("תיקח").
 
-## § 40 – הזקן בחצר
+## § 40 – החצר ומלאכות המלך
 
 ### 40.1
 `-z]a-an {LÚ}u-ra-la-an-⸢ni le⸣-e pé-i-e-ez-z[i]`
@@ -601,14 +602,14 @@
 
 ### 51.1
 `nu zi-ik {LÚ}ḪA-Z[A-A]N-NU ŠA {URU}ḪA-AT-TI [ ]`
-> ואתה, ראש העיר, את החובה של חַתִּי
+> ואתה, ראש העיר של חַתִּי, […]
 - **פירוק:** `zi-ik` – zik "you", sg. ("אתה"); `{LÚ}ḪA-Z[A-A]N-NU` – ḪAZANNU "mayor" ("ראש העיר"); `ŠA {URU}ḪA-AT-TI` – ŠA "of" + Ḫatti ("של חתי").
-- **הערות:** אפשר גם: "ואתה, ראש העיר של חַתִּי, את החובה / שְׁמֹר כך".
+- **הערות:** אפשר גם: "ואתה, ראש העיר, את החובה של חַתִּי / שְׁמֹר כך".
 
 ### 51.2
 `iš-ḫi-ú-ul kiš-an pa-aḫ-ši nu-ut-ták-kán ud-da-na-a[z]`
-> שְׁמֹר כך! ומן הדבר
-- **פירוק:** `iš-ḫi-ú-ul` – išḫiul "obligation" ("החובה", בשורה הקודמת); `kiš-an` – kiššan "thus" ("כך"); `pa-aḫ-ši` – paḫš- "guard, keep", imp. 2sg ("שמור"); `nu-ut-ták-kán` – nu + =tta "you" ("אותך", בשורה הבאה); `ud-da-na-a[z]` – uttar "word, matter", abl. ("מן הדבר").
+> את החובה שְׁמֹר כך! ומן הדבר
+- **פירוק:** `iš-ḫi-ú-ul` – išḫiul "obligation" ("את החובה"); `kiš-an` – kiššan "thus" ("כך"); `pa-aḫ-ši` – paḫš- "guard, keep", imp. 2sg ("שמור"); `nu-ut-ták-kán` – nu + =tta "you" ("אותך", בשורה הבאה); `ud-da-na-a[z]` – uttar "word, matter", abl. ("מן הדבר").
 
 ### 51.3
 `le-e ku-iš-ki kar-*ap-zi* [ ]`
