@@ -51,6 +51,7 @@
 - **פירוק:** `nu=šši` – nu "and" + =ši "to him, to her", dat. ("ולו"); `ḫuppali` – ḫuppali-, unknown (HPM "Netz", ḫupala- "net"), nom.-acc. or dat.-loc. sg. ("חופלי"); `ZABAR` – ZABAR "bronze" ("של ארד").
 - **הערות:** *ḫuppali-* לא ידוע.
 - **תרגומים:** HPM: "In seinem Netz (ist) Bronze", מן המילה *ḫupala-* "רשת". השארנו בתעתיק, וקראנו כמו השורות הבאות: דבר, והחומר שהוא עשוי ממנו.
+- **הערת שוליים:** חוּפַּלִּי, חַזִּיּוּל ואַלֶשָּׁה (7, 10, 13): מילים שפירושן אינו ידוע. שִׁישַׁי (11): חלק מגוף של חיה; שָׁאשָׁה (12): חיה.
 
 ### 8
 `[kariu]lli=ššit ŠA KUŠ UR.MAḪ warḫuwayaš`
@@ -130,6 +131,7 @@
 > ותולה קוּגוּלָּה מבושלת של קמח שעורים, וגם קוגולה של קמח [שעורים] חַרִיַּנְתִּי (ו)קנקן יין אחד.
 - **פירוק:** `n=ašta ŠA ZÌ.DA` – nu "and" + local particle + ŠA (Akk.) "of" + ZÌ.DA "flour" ("של קמח"); `ŠE` – ŠE "barley" ("שעורים"); `ku[gg]ullan zanuwandan` – kuggulla-, a kind of bread or cake, acc. sg. c. + zanu- "cook", ptcp., acc. sg. c. ("קוגולה מבושלת"); `ḫariyanteiyašš=a` – ḫariyanti-, unknown, gen. sg. + =a "and" ("חרינתי"); `[ZÌ.]DA` – ZÌ.DA "flour" ("קמח"); `[ŠE` – ŠE "barley" ("שעורים"); `ku]ggullan` – kuggulla-, a kind of bread or cake, acc. sg. c. ("וגם קוגולה"); `1` – "1" ("אחד"); `{DUG}KUKUB` – {DUG}KUKUBU (Akk.) "jug" ("וקנקן"); `GEŠTIN` – GEŠTIN "wine" ("יין"); `ganki` – gank- "hang", pres. 3sg ("ותולה").
 - **הערות:** *kuggulla-* הוא מאפה או תבשיל של קמח; *ḫariyanti-* לא ידוע. הפועל *zanu-* הוא "לבשל", ו־HPM: "gebackenes".
+- **הערת שוליים:** קוּגוּלָּה: מאפה או תבשיל של קמח; חַרִיַּנְתִּי: מילה לא ידועה.
 
 ### 20
 `kēz=ma KÁ-az [{GIŠ}GAG {GI]}ŠMA.NU walaḫzi`
@@ -193,12 +195,14 @@
 - **פירוק:** `peran katta=ma` – peran "before" + katta "down" + =ma "and, but" ("ולפני … למטה"); `ANA {GIŠ}BANŠUR` – ANA (Akk.) "to, for, on" + {GIŠ}BANŠUR "table" ("שולחן"); `AD.KID` – AD.KID "wickerwork, reeds" ("הנצרים"); `1` – "1" ("אחת"); `{DUG}ḫūppar` – {DUG}ḫuppar "bowl" ("קערת"); `GEŠTIN` – GEŠTIN "wine" ("יין"); `{GIŠ}pūriaz` – {GIŠ}puri- "tray, stand" (HPM "Tablett"), abl. ("מן הפורי"); `dāi` – dai- "put", pres. 3sg ("שם").
 - **הערות:** {GIŠ}*puri-* הוא מגש או כן. ב־57 *puri-* היא מילה אחרת, "שפה".
 - **תרגומים:** HPM: "stellt er auf den Tisch"; אנחנו קוראים כמו ב־26: לפני השולחן, למטה.
+- **הערת שוליים:** הפּוּרִי: מגש או כן.
 
 ### 30
 `U 1 DUG.KA.GAG NAG {GIŠ}puriaz dāi`
 > וגם כַד־קָגָג אחד לשתייה הוא שָׂם מן הפורי,
 - **פירוק:** `U 1` – U (Akk.) "and" + "1" ("אחד"); `DUG.KA.GAG NAG` – DUG.KA.GAG.NAG, a jar of kagag-beer for drinking ("כד־קגג … לשתייה"); `{GIŠ}puriaz` – {GIŠ}puri- "tray, stand" (HPM "Tablett"), abl. ("מן הפורי"); `dāi` – dai- "put", pres. 3sg ("שם").
 - **הערות:** KA.GAG הוא סוג של שכר, ושמו נשאר בתעתיק (DG 34–42). NAG הוא "לשתייה"; הוא כתוב גם ב־31, ואינו ב־51 וב־95.
+- **הערת שוליים:** כַד־קָגָג: כד של שכר מסוג קָגָג.
 
 ### 31
 `nu ANA DUG.KA.GA NAG ištarna 1 {GI}A.DA.GUR tarnai`
@@ -556,8 +560,8 @@
 
 ### 92
 `nu QĀTAMMA udai`
-> והוא מביא כמו כן,
-- **פירוק:** `nu QĀTAMMA` – nu "and" + QĀTAMMA (Akk.) "likewise, so" ("כמו כן"); `udai` – uda- "bring", pres. 3sg ("מביא").
+> וכך הוא מביא,
+- **פירוק:** `nu QĀTAMMA` – nu "and" + QĀTAMMA (Akk.) "likewise, so" ("וכך"); `udai` – uda- "bring", pres. 3sg ("מביא").
 
 ### 93
 `nu {UZU}[NÍG.GIG {UZU}ŠÀ a]rḫa adanzi`
@@ -655,6 +659,7 @@
 > {לווית} בבתים אשר אל תוכם לוקחים חוּאִינַאימַן –
 - **פירוק:** `parnanza=ta` – (Luw.) parna- "house", dat.-loc. pl. + particle ("בבתים"); `kuwatti` – (Luw.) kuwatti "where, into which" ("אשר"); `anda ḫūinaimman` – (Luw.) anda "in, into" + ḫuinaim(a)-, perhaps "a kind of food" (eDiAna), nom.-acc. sg. ("אל תוכם … חואינאימן"); `lalanti` – (Luw.) lala- "take" (eDiAna), pres. 3pl ("לוקחים").
 - **הערות:** *ḫūinaimman* לא ידוע; eDiAna משער, לפי 102, שהוא סוג של מאכל.
+- **הערת שוליים:** חוּאִינַאימַן: מילה לא ידועה, אולי סוג של מאכל.
 
 ### 108
 `pā uzaš adaritan`

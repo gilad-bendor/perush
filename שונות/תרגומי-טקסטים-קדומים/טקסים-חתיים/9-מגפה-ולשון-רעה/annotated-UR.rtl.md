@@ -41,8 +41,8 @@
 
 ### 7
 `namma=an arḫa kuwakuwarkimi`
-> ועוד: חותכת אותו הלאה לחתיכות,
-- **פירוק:** `namma=an` – namma "then, further" + =an "it", acc. sg. c. ("ועוד … אותו"); `arḫa kuwakuwarkimi` – arḫa "away, off" + kuwakuwark- "cut up" (a reduplicated form of kuer- "cut"), pres. 1sg ("חותכת … הלאה לחתיכות").
+> ועוד: חותכת אותו כליל לחתיכות,
+- **פירוק:** `namma=an` – namma "then, further" + =an "it", acc. sg. c. ("ועוד … אותו"); `arḫa kuwakuwarkimi` – arḫa "away, off" + kuwakuwark- "cut up" (a reduplicated form of kuer- "cut"), pres. 1sg ("חותכת … כליל לחתיכות").
 - **נוסחים:** בשבר אחד: "חותכת" (*kuraškimi*) מן הפועל הפשוט.
 - **הערות:** *kuwakuwark-* הוא צורה מוכפלת של "לחתוך". "אותו": מה שנשזר, שב־4–6 נזכר ברבים.
 
@@ -82,9 +82,10 @@
 
 ### 13'
 `alwanzenaš idaluš idāluš EGIR-pa paltānaš paḫḫašnuddu`
-> איש הכשפים הָרָע *ישמור את הרעות מאחורי הכתפיים*!"
+> איש הכשפים הָרָע *ישמור את הָרָעוֹת מאחורי הכתפיים*!"
 - **פירוק:** `alwanzenaš idaluš` – alwanzena- "sorcerer", nom. sg. c. + idalu- "evil", nom. sg. c. ("איש הכשפים הרע"); `idāluš` – idalu- "evil", acc. pl. c. ("את הרעות"); `EGIR-pa paltānaš` – EGIR-pa "back, behind" + paltana- "shoulder", gen. or dat.-loc. pl. ("מאחורי הכתפיים"); `paḫḫašnuddu` – paḫḫašnu- "guard, protect", imp. 3sg ("ישמור").
 - **תרגומים:** HPM: "Der böse Beschwörer soll die Bösen hinter den Schultern schützen"; ההערה שם אומרת שהמשפט אינו ברור.
+- **הערת שוליים:** המשפט אינו ברור.
 
 ### 14'
 `nu kī INA U4 3.KAM annieškimi`
@@ -116,6 +117,7 @@
 > שני לחמים, ועליהם מונחים גבינה וגם שִׁימַּלּוּ,
 - **פירוק:** `2 NINDA{ḪI.A}` – "2" + NINDA "bread", pl. ("שני לחמים"); `šerr=a=ššan` – šer "above, on" + =a "and, but" + local particle ("ועליהם"); `GA.KIN.AG` – GA.KIN.AG "cheese" ("גבינה"); `šimmallu=ya` – šimmallu, unknown + =ya "and, also" ("וגם שימלו"); `[ki]tta` – ki- "lie, be placed", pres. 3sg mp. ("מונחים").
 - **הערות:** *šimmallu* לא ידוע; HPM משאיר בתעתיק.
+- **הערת שוליים:** שִׁימַּלּוּ: מילה לא ידועה.
 
 ### 19'
 `{D}UTU-i parā kuitta ēpmi`

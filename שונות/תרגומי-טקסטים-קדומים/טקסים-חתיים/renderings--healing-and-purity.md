@@ -309,7 +309,7 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 |---|---|---|---|
 | {D}AMAR.UTU, {D}*Šantaš* | `שַׁנְתָּא` | ZR 33, 99 | |
 | {D}*Innarawant-*; Luw. {D}*Annarummienzi* | `הָאִינַּרַוַנְתָּשׁ`; `האַנַּרוּמִּינְזִי` | ZR 37; 99 | the first is a plural in Hebrew in every copy |
-| *kēlu-*, pl. | `קֵילוּ`, `הקֵילוּאִים` | ZR 6, 25 | AS 103 has `הַקִּילָאוּוָה(?)` for *kilāuwaš*: the same word (gen. pl.), to be aligned |
+| *kēlu-*, pl. | `קֵילוּ`, `הקֵילוּאִים` | ZR 6, 25 | AS 103 *kilāuwaš*, the same word (gen. pl.): aligned 2026-12-26, was `הַקִּילָאוּוָה(?)` |
 | *ḫarrant-* of a year; *akkiškittari* | `מקולקלת`; `(אנשים) מתים` | ZR 2, 3 | AS 102, UH 2. *mān* opens the rite: `כאשר` (AS 102 `אם`) |
 | *walḫ-* + peg | `מכה` | ZR 18, 20 | AL 127 |
 | *zanuwant-* of a flour dish | `מבושלת` | ZR 19 | one lemma, though HPM "gebacken" |
@@ -368,6 +368,20 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | *pariyan* | `אל העבר השני` (`אל מעבר`: "to a passage") | TA 39, 54 |
 | *kittari* of an hour | `שוכנת` (`חלה`: "is ill") | TA 50 |
 | Luw. *adari-* | `*האכיל*` (`סעדו לכם` is heard as Gen 18:5) | ZR 108 |
+
+
+### From the last readers (projects 6 and 8; 7 and 9; 2026-12-26)
+| Hittite | Hebrew | First copy |
+|---|---|---|
+| EGIR-*an* KA×U-*i* EME-*i* | `מאחורי הפה (ו)הלשון` | MA1 112 |
+| *kalutiya-* | `עובר מאֵל לאֵל לפי הסדר` (was `לפי הסדר על הָאֵלִים`) | PN 35 |
+| EGIR-*an tiya-* + a rite | `פונה לטפל ב־` | PN 136 |
+| *penna-*, *unna-* of an animal | `נוהג` (both; AS, UH, D10 have `מסיע` for *penna-*: a split for the lead) | BI 92, TU 35.8 |
+| {DUG}*paḫḫunali-* | `כלי־אש (של חרס)` (bare, "firearm") | TU 4.4 |
+| *lamniya-* + gods + ŠUM-*an* | `נוקבת בשמות הָאֵלִים` | AB 171 |
+| *arḫa kuwakuwark-* | `חותך כליל לחתיכות` | UR 7 |
+| QĀTAMMA | `כך`, never `כמו כן` | ZR 92, BI 69 |
+| GUNNI, *ḫašša-* | `הָאָח`; the vowels do not part it from "the brother": a footnote at its first place | MA1 39 |
 
 
 ## H2. Names (machine-read)
@@ -474,6 +488,23 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אדמה\|האדמה)(?![֑-ׇא-ת])` | `adamma` | the goddess `אֲדַמָּה` ("earth") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:לתת)(?![֑-ׇא-ת])` | `dim₄\|dim4` | malt |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:מחה\|מחו)(?![֑-ׇא-ת])` | `warš` | *warš-* `מָחָה` ("protested") |
+| `(?<!כף )(?<![֑-ׇא-ת])[ובלמ]?(?:הרגל)(?![֑-ׇא-ת])` | `gìr\|pat` | `הָרֶגֶל` "the foot" ("habit") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:בשלה)(?![֑-ׇא-ת])` | `.` | "because of it" (`בגללה`): heard "it was cooked" |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:השלכת)(?![֑-ׇא-ת])` | `pešš` | `הִשְׁלַכְתָּ` ("falling leaves") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:לאלה)(?![֑-ׇא-ת])` | `.` | `לָאֵלֶּה` / `לָאֵלָה` |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:בטנה)(?![֑-ׇא-ת])` | `lam` | `בָּטְנָה` pistachio ("her belly") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:משכר)(?![֑-ׇא-ת])` | `uiyani\|wiyani` | `מְשַׁכֵּר` ("rents out") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:נוקבת את)(?![֑-ׇא-ת])` | `lamni` | names, with `ב־` ("pierces") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:וירייה)(?![֑-ׇא-ת])` | `.` | "and shooting" (gunfire) |
+| `(?<!ות )(?<![֑-ׇא-ת])[ובלמ]?(?:הרעות)(?![֑-ׇא-ת])` | `ḫul\|idāl` | `הָרָעוֹת` ("friendship") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:לבנים)(?![֑-ׇא-ת])` | `babbar\|ḫarg\|ḫarki` | `לְבָנִים` ("bricks") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:נתנו)(?![֑-ׇא-ת])` | `uen\|weni?\b\|wēn` | `נָתַנּוּ` "we gave" ("they gave") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:עגלו)(?![֑-ׇא-ת])` | `amar` | `עֶגְלוֹ` ("they rolled") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:מסיע\|מסיעים\|מסיעה)(?![֑-ׇא-ת])` | `penn` | animals are `נוהג` ("drives a car") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:פוצה)(?![֑-ׇא-ת])` | `.` | "was compensated" ("opens his mouth") |
+| `אל מעבר(?![֑-ׇא-ת])(?! ל)` | `pariyan` | `אל העבר השני` ("to a passage") |
+| `ישלחו הלאה` | `tarn` | `יְשַׁלְּחוּ` ("send away") |
+| `מתייצב(?:ים\|ת)? מאחורי` | `tiya` | `פונה לטפל ב־` ("supports") |
 
 ## H9. Selftest
 | Line | Expect | Hebrew |

@@ -67,11 +67,11 @@ Nineveh) and Akkadian loanwords (*ŠĀTU* `סְאָה`, D8 79; *aganni-* `אַג
 ## Key findings (healing and purity, projects 6–9)
 All the parallels are **typological**; the one [cognate] is the loanword *nitri-* `נֶתֶר` (MA1 243, AI2 43).
 **What the texts show of the ancient mind**
-- **A spoken word is a thing.** It is made of dough and wax, pegged down, burned, spat into an animal's mouth (MA1 56–65, 77–85, 99); cut from a child with a thread (AB 29–40); plaited, cut and thrown to the flame (UR 3–8).
+- **A spoken word is a thing.** It is made of dough and wax, pegged down, burned, spat into an animal's mouth (MA1 56–65, 77–85, 99); cut from a child with a thread (AB 29–40); drawn down and plaited by the rope, like the sinew that is plaited, cut and thrown to the flame (UR 3–11).
 - **A quarrel is treated, not judged.** Father and son, husband and wife, brother and sister stand together as "the two ritual lords" (MA1 1–3, 18); the tablet does not ask who was right.
 - **Evil has an owner, and goes back to him.** Alli gives the sorcery back "to its lord", colour by colour (AL 59–91); the curse turns to the one who spoke it (AB 203–214).
 - **A state is put into the hand.** The man of Paškuwatti gets a spindle and a distaff, passes under the gates of reeds, and comes out to a bow: "I have taken womanhood from you, and given manhood back to you" (PK 19–26). What ailed him the tablet says in two lines (PK 3–4), and no more.
-- **A god has a body, a house and a will.** He is told to eat, drink and go to the enemy's land (TA 14–19); invited to eat and bound by an oath (ZR 33–63); he flees his house when something impure comes into it, and is drawn back (AI2 2–24). A goddess is offered a husband's worship, a house and vows, if she comes (PK 44–51).
+- **A god has a body, a house and a will.** He is told to eat, drink and go to the enemy's land (TA 14–19); invited to eat, while the people of the house swear and ask him to come no more to the gate (ZR 33–63); he flees his house when something impure comes into it, and is drawn back (AI2 2–24). A goddess is offered a place, a house, servants and vows, if she comes (PK 44–51).
 - **What breaks at a birth asks a question.** The birth-stool is damaged, and the woman must ask whether a god is angry; her mother, her father or she herself, perhaps in a dream, may have sinned (PN 2–21, 48–55).
 - **Three versions of one ritual** (`6-…/table-MA.md`): many clauses are the same word for word; the third, whose beginning is lost, treats one person instead of two.
 **Where they meet the Bible**

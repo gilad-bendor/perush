@@ -44,7 +44,7 @@ TLHdig 0.3 (`../../sources/TLHdig/CTH-<n>/`).
 
 **New renderings (lemma → Hebrew, lines):** UMMA `כֹּה (אמר)` (MW 1, UT 32); *tabarna* `טַבַּרְנָה`; LUGAL.GAL `המלך הגדול`;
 *nakkiyaḫḫ-* (a matter) `מכביד` (MW 2); AD.KID `נצרים`; *kariyant-* `עטוי`; ZÌ.DA DUR5 `קמח לח`; *tarna-* (the dry measure)
-`טַרְנָה` (MW 6, 164, 184; not the verb); DÍLIM.GAL `אגן` (AM); NINDA.Ì.E.DÉ.A `עוגת־שמן` (SG); *memal* `גריסים` (UL);
+`תַּרְנָה` (MW 6, 164, 184; not the verb); DÍLIM.GAL `אגן` (AM); NINDA.Ì.E.DÉ.A `עוגת־שמן` (SG); *memal* `גריסים` (UL);
 {DUG}KUKUB `קנקן` (AS); Ì.DÙG.GA `שמן טוב`; *paršiya-* `פרס`; *šunna(i)-* / *šunniya-* `מילא` (AS; also "fill the words
 before the gods", MW 117, 125, and "fill their inside with honey", MW 165 …); *šuḫḫai-* `פיזר` (AM); *išḫuwai-* `זרה`;
 *laḫuwai-* `שפך` (HE); BAL = *šipant-* `הקריב`; *peran* alone `קדימה` (MW 92, 173: `לפנים` is F2's) / `בראש` (MW 28,

@@ -172,6 +172,7 @@
 `[mā]n=ma=at gimraz EGIR-pa uw[a- … ]`
 > וכאשר הם באים בחזרה מן הבָּר,
 - **פירוק:** `[mā]n=ma=at` – mān "if, when" + =ma "and, but" + =at "they", nom. pl. (or "it") ("וכאשר הם"); `gimraz` – gimra- "open country", abl. ("מן הבר"); `EGIR-pa uw[a-` – EGIR-pa "back, again" + uwa- "come", broken ("באים בחזרה").
+- **הערת שוליים:** הַבָּר: האדמה שמחוץ ליישוב.
 
 ### 30
 `[ … ] ḫenkan EGIR-an kišan`

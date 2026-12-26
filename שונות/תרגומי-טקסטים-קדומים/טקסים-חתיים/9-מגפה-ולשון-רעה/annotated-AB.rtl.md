@@ -42,6 +42,7 @@
 - **פירוק:** `namma=ššan` – namma "then, further" + local particle ("ועוד"); `ANA EN.SISKUR` – ANA (Akk.) "to, for, on" + EN SISKUR "lord of the ritual" ("אל אדון הטקס"); `[šu]il` – šuil "thread", nom.-acc. sg. n. ("חוטים"); `4` – "4" ("ארבעה"); `išgarā[n]ta` – iškar- "fasten, stick", ptcp., nom.-acc. pl. n. ("קבועים"); `appiškizzi` – ēpp- "hold, take", iter. appiške-, pres. 3sg ("היא מחזיקה בכל פעם").
 - **הערות:** "אדון הטקס" הוא כנראה הילד. *išgaranta* הוא "קבועים, נעוצים"; מילולית: "חוט – ארבעה קבועים", ונראה שהארבעה הם החוטים.
 - **תרגומים:** HPM: "Da(nn) ergreift sie jeweils (über dem Kind) Fäden – vier (an der Zahl) sind festgesteckt/gespannt".
+- **הערת שוליים:** אדון הטקס: כנראה הילד. "קבועים": מהודקים במקומם.
 
 ### 21
 `[ … ] … šer SAG.KI=ši peran DIB-zi`
@@ -50,7 +51,7 @@
 
 ### 22
 `kattan=ma=at GÌR{MEŠ} arnuzzi`
-> ומעבירה אותו למטה אל הרגליים,
+> ומעבירה אותו (את החוט) למטה אל הרגליים,
 - **פירוק:** `kattan=ma=at` – kattan "down" + =ma "and, but" + =at "it, them", nom.-acc. n. ("אותו למטה"); `GÌR{MEŠ}` – GÌR "foot", pl. ("אל הרגליים"); `arnuzzi` – arnu- "bring, move", pres. 3sg ("ומעבירה").
 - **הערות:** החוט, מן המצח ועד הרגליים. [היתר שער: ומעבירה]
 
@@ -138,6 +139,7 @@
 - **פירוק:** `n=ašta ašaran` – nu "and" + local particle + ašara-, a kind of wool or thread, nom.-acc. sg. n. ("וצמר־אשרה"); `āštaggaš=šan` – ištagga- "bowstring", nom. sg. c. + =šan "his, its" or local particle ("המיתר שלו").
 - **הערות:** {SÍG}*ašara-* הוא סוג של צמר או חוט (AM); המילה *āštagga-* נקראת כאן כמו *ištagga-* "מיתר" (41). הדמיון לאשרה שבמקרא הוא של הצליל בלבד. [היתר שער: אשרה]
 - **תרגומים:** HPM: "Und dann sein/ihr weißes āstagga".
+- **הערת שוליים:** צמר־אַשַׁרָה: סוג של צמר או חוט. המשפט אינו ברור.
 
 ### 37
 `GIM-an ḫanzanaš [ … TÚ]G-az arḫa tuḫšanza`
@@ -283,8 +285,8 @@
 
 ### 62
 `kāš kaliliyanza [DUMU-aš aiš=mit tarašg]aniyawanza`
-> זה *קשור* הוא, [הילד, פיו *מלא ריר*],
-- **פירוק:** `kāš` – kā- "this", nom. sg. c. ("זה"); `kaliliyanza` – kalili- "bind" (?), ptcp., nom. sg. c. ("קשור הוא"); `[DUMU-aš` – DUMU "child, son", nom. or gen. sg. ("הילד"); `aiš=mit` – aiš "mouth", nom.-acc. sg. n. + =mit, a possessive ("פיו"); `tarašg]aniyawanza` – tarašganiyauwant- "soiled with spittle" (?) (HPM: "Schleim(?)/schaumiger Speichel(?)"), nom. sg. c. ("מלא ריר").
+> (הילד) הזה *קשור* הוא, [הילד, פיו *מלא ריר*],
+- **פירוק:** `kāš` – kā- "this", nom. sg. c. ("הזה"); `kaliliyanza` – kalili- "bind" (?), ptcp., nom. sg. c. ("קשור הוא"); `[DUMU-aš` – DUMU "child, son", nom. or gen. sg. ("הילד"); `aiš=mit` – aiš "mouth", nom.-acc. sg. n. + =mit, a possessive ("פיו"); `tarašg]aniyawanza` – tarašganiyauwant- "soiled with spittle" (?) (HPM: "Schleim(?)/schaumiger Speichel(?)"), nom. sg. c. ("מלא ריר").
 - **הערות:** *kaliliyanza* הוא כנראה "קשור"; המילה באה רק כאן וב־162. *tarašganiyauwant-* הוא כנראה "מלוכלך ברוק".
 - **תרגומים:** HPM: "Dieses ist gebunden, [der Mund des Kindes ist mit Schleim(?)/schaumigem Speichel(?)] behaftet".
 
@@ -351,8 +353,8 @@
 
 ### 73
 `awān arḫa paraḫten EME{MEŠ} ḪU[L-lamuš] šammenanduš`
-> גרשו הלאה את הלשונות הרעות, *אשר ייעלמו*!
-- **פירוק:** `awān arḫa paraḫten` – awan arḫa "away from" + parḫ- "chase, drive", imp. 2pl ("גרשו הלאה"); `EME{MEŠ} ḪU[L-lamuš]` – EME "tongue", pl. + ḪUL = idalu- "evil", acc. pl. c. ("את הלשונות הרעות"); `šammenanduš` – šammena-, unclear (HPM: "geschaffen?/die verschwinden sollen"), ptcp., acc. pl. c. ("אשר ייעלמו").
+> גרשו הלאה את הלשונות הרעות, *שייעלמו*!
+- **פירוק:** `awān arḫa paraḫten` – awan arḫa "away from" + parḫ- "chase, drive", imp. 2pl ("גרשו הלאה"); `EME{MEŠ} ḪU[L-lamuš]` – EME "tongue", pl. + ḪUL = idalu- "evil", acc. pl. c. ("את הלשונות הרעות"); `šammenanduš` – šammena-, unclear (HPM: "geschaffen?/die verschwinden sollen"), ptcp., acc. pl. c. ("שייעלמו").
 - **תרגומים:** HPM: "die geschaffen? wurden/die verschwinden sollen!"; הצורה *šammenanduš* אינה ברורה.
 
 ### 74
@@ -360,6 +362,7 @@
 > ואנחנו נושאים אותן אל שדה־מָרִיַּנָה […],
 - **פירוק:** `n=u[š]` – nu "and" + =uš "them", acc. pl. c. ("אותן"); `{A.ŠÀ}mariya-` – {A.ŠÀ}mariyana-, a kind of field ("אל שדה־מרינה"); `pētummēni` – peda- "carry", pres. 1pl ("ואנחנו נושאים").
 - **הערות:** *mariyana-* הוא סוג של שדה. אל השדה הזה נקברות הלשונות (75), ואליו מפזרים את הפדור ואת הלשונות (129, 135, 138).
+- **הערת שוליים:** שדה־מָרִיַּנָה: סוג של שדה.
 
 ### 75
 `n=uš apiya ḫariyawe[ni]`
@@ -478,8 +481,8 @@
 
 ### 95
 `nu=šši išḫunauwa[r] šiyauwar pešten`
-> ותנו לו זרוע *וירייה*!
-- **פירוק:** `nu=šši` – nu "and" + =ši "to him, to her", dat. ("לו"); `išḫunauwa[r]` – išḫunau(wa)r "(upper) arm", nom.-acc. sg. n. ("זרוע"); `šiyauwar` – šiya- "shoot; press", verbal noun, nom.-acc. sg. n. ("וירייה"); `pešten` – pai- "give", imp. 2pl ("ותנו").
+> ותנו לו זרוע *ויריית* (חץ)!
+- **פירוק:** `nu=šši` – nu "and" + =ši "to him, to her", dat. ("לו"); `išḫunauwa[r]` – išḫunau(wa)r "(upper) arm", nom.-acc. sg. n. ("זרוע"); `šiyauwar` – šiya- "shoot; press", verbal noun, nom.-acc. sg. n. ("ויריית"); `pešten` – pai- "give", imp. 2pl ("ותנו").
 - **תרגומים:** HPM: "Arm(kraft)(?) und Spannkraft(?)"; *šiyauwar* הוא שם הפעולה של "לירות" או "ללחוץ".
 
 ### 96
@@ -594,6 +597,7 @@
 > "*האיתן* […], החזיקו בפנים את התַּגַּנִי, את הגוף, את הלשונות הרעות!
 - **פירוק:** `šuḫmiliš` – šuḫmili- "firm", nom. sg. c. ("האיתן"); `tagganiyamuš` – taggani(ya)-, unclear (HPM: "die Brüste?"), acc. pl. c. ("את התגני"); `NÍ.TE[{MEŠ}` – NÍ.TE "body, limb", pl. ("את הגוף"); `ḪUL-l]amuš EME{MEŠ}` – ḪUL = idalu- "evil", acc. pl. c. + EME "tongue", pl. ("את הלשונות הרעות"); `anda ēpten` – anda "in, into" + ēpp- "hold, take", imp. 2pl ("החזיקו בפנים").
 - **הערות:** המילה *tagganiyamuš* אינה ברורה, ונשארה בתעתיק (HPM: "die Brüste?"). הפונים כאן הם אל האלים של האדמה או אל האדמה (125).
+- **הערת שוליים:** התַּגַּנִי: מילה לא ברורה, אולי חלק של הגוף.
 
 ### 116
 `ḪUL-lun U4.KAM [anda ēpten]`
@@ -691,6 +695,7 @@
 > לחם עבה [אחד] היא פורסת לְמַמַּאי,
 - **פירוק:** `[1` – "1" ("אחד"); `NINDA.GU]R4.RA` – NINDA.GUR₄.RA "thick bread" ("לחם עבה"); `ANA {D}Mamma` – ANA (Akk.) "to, for, on" + Mammai, a goddess, dat.-loc. ("לממאי"); `paršiya` – paršiya- "break (bread)", pres. 3sg mp. ("פורסת").
 - **הערות:** ממאי היא אלה; אותו שם ב־AM.
+- **הערת שוליים:** מַמַּאי: אלה.
 
 ### 133
 `[n]=an [ … ] dāi`
@@ -715,6 +720,7 @@
 > [והרעה אשר] האדם הָרָע היה אומר עליי לפני הָאֵל,
 - **פירוק:** `nu=mu` – nu "and" + =mu "me", dat. ("עליי"); `[ḪUL-lu kuit]` – ḪUL-lu = idalu- "evil", nom.-acc. sg. n. + kui- "which", nom.-acc. sg. n. ("והרעה אשר"); `ANA PĀNI DINGIR-LIM` – ANA (Akk.) "to" + PĀNI (Akk.) "before" + DINGIR-LIM (Akk. ILIM) "deity" ("לפני האל"); `ḪUL-uš UN-aš` – ḪUL = idalu- "evil", nom. sg. c. + UN = antuḫša- "man, person", nom. sg. c. ("האדם הרע"); `memieški[t]` – memai- "speak, say", iter. memiške-, pret. 3sg ("היה אומר").
 - **הערות:** "עליי": המדברת אומרת את הדברים בשם הילד או בשם עצמה; הלוח אינו מפרש.
+- **הערת שוליים:** "עליי": בשם הילד, או בשם המדברת עצמה; הלוח אינו מפרש.
 
 ### 137
 `mān [{D}UTU-i m]ān {D}10-ni mān ANA {D}LAMMA`
@@ -797,6 +803,7 @@
 - **פירוק:** `kāša` – kāša "here, behold" ("הנה"); `lē=ma` – lē "do not!" + =ma "and, but" ("אל"); `{D}UTU-uš` – {D}UTU "Sun-god", nom. sg. (as a call) ("אל השמש"); `daranza` – te-/tar- "say, name", ptcp., nom. sg. c. ("ייאמר").
 - **הערות:** מילולית: "אל אל השמש (יהיה) נאמר".
 - **תרגומים:** HPM: "Fortan nun [ … ] soll nicht mehr die Sonnengottheit genannt sein".
+- **הערת שוליים:** משפט קשה (150–153); אולי: "אל ייקרא עוד שמו של אל השמש".
 
 ### 151
 `lē=ma {D}10-aš dar[anza]`
@@ -913,8 +920,8 @@
 
 ### 171
 `nu=kan DINGIR{MEŠ} ŠUM-an lamniyazz[i]`
-> ונוקבת את הָאֵלִים בשם.
-- **פירוק:** `nu=kan DINGIR{MEŠ}` – nu "and" + local particle + DINGIR "god", pl. ("האלים"); `ŠUM-an` – ŠUM = lāman "name", nom.-acc. sg. n. ("בשם"); `lamniyazz[i]` – lamniya- "name, call", pres. 3sg ("ונוקבת").
+> ונוקבת בשמות הָאֵלִים.
+- **פירוק:** `nu=kan DINGIR{MEŠ}` – nu "and" + local particle + DINGIR "god", pl. ("האלים"); `ŠUM-an` – ŠUM = lāman "name", nom.-acc. sg. n. ("בשמות"); `lamniyazz[i]` – lamniya- "name, call", pres. 3sg ("ונוקבת").
 
 ### 172
 `[ … ] … PĀNI DINGIR{MEŠ} ḫattanzi`
@@ -1177,7 +1184,7 @@
 - **פירוק:** `n=uš` – nu "and" + =uš "them", acc. pl. c. ("ואותם"); `āššawi` – āššu- "good", dat.-loc. sg. ("בטוב"); `S]IG5-wimaš pedi` – SIG₅ = āššu- "good", dat.-loc. sg. + =ma "and, but" + =aš "them", acc. pl. c. + peda- "place", dat.-loc. sg. ("אותם אל מקום טוב"); `šarā karp[anzi]` – šarā "up" + karp- "lift", pres. 3pl ("ומרימים").
 - **הערות:** שני הביטויים, "בטוב" ו"מקום טוב", מאותה מילה.
 
-## § Kolophon – כתובת הסיום
+## כתובת הסיום
 
 ### 230
 `DUB 1 KAM QĀTĪ`

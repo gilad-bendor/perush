@@ -6,8 +6,8 @@
 
 ### 1.1
 `UM-MA {f}tu₄-un-na-ú-i {MUNUS}ŠU.GI ma-a-an-kán an-〈〈aḫ〉〉-tu-uḫ-〈ša-aš〉 na-aš-šu`
-> כֹּה (אומרת) טוּנַּוִויָה, הזקנה: כאשר אדם, או
-- **פירוק:** `UM-MA` – UMMA (Akk.) "thus (says)" ("כה אומרת"); `{f}tu₄-un-na-ú-i` – Tunnawi(ya), woman's name ("טונוויה"); `{MUNUS}ŠU.GI` – {MUNUS}ŠU.GI "old woman" ("הזקנה"); `ma-a-an-kán` – mān "if, when" + local particle ("כאשר"); `an-〈〈aḫ〉〉-tu-uḫ-〈ša-aš〉` – antuḫša- "person", nom. sg. c. ("אדם"); `na-aš-šu` – naššu "or, either" ("או").
+> כֹּה (אומרת) טוּנַּוִויָה, הזקנה: כאשר אדם,
+- **פירוק:** `UM-MA` – UMMA (Akk.) "thus (says)" ("כה אומרת"); `{f}tu₄-un-na-ú-i` – Tunnawi(ya), woman's name ("טונוויה"); `{MUNUS}ŠU.GI` – {MUNUS}ŠU.GI "old woman" ("הזקנה"); `ma-a-an-kán` – mān "if, when" + local particle ("כאשר"); `an-〈〈aḫ〉〉-tu-uḫ-〈ša-aš〉` – antuḫša- "person", nom. sg. c. ("אדם"); `na-aš-šu` – naššu "or, either" ("(בין)", כמו 2.2).
 - **הערות:** טונוויה היא "הזקנה" של הטקס; בגוף הלוח היא נזכרת לרוב רק כ"הזקנה".
 
 ### 1.2
@@ -34,7 +34,7 @@
 
 ### 1.6
 `pa-ap-ra-an-na-aš ud-da-na-an-za {UZU}ÚR{ḪI.A}-ša ar-ḫa šar-ra-an`
-> על ידי דבר הטומאה מופרדים האיברים –
+> על ידי דְּבַר הטומאה מופרדים האיברים –
 - **פירוק:** `pa-ap-ra-an-na-aš` – papratar "impurity", gen. sg. ("הטומאה"); `ud-da-na-an-za` – uttar "word, matter", abl./instr. sg. in -anza (or erg.) ("על ידי דבר"); `{UZU}ÚR{ḪI.A}-ša` – {UZU}ÚR "limb", pl. ("האיברים"); `ar-ḫa šar-ra-an` – arḫa "apart, away" + šarra- "divide, part", ptcp., nom.-acc. sg. n. ("מופרדים").
 - **הערות:** *{UZU}ÚR*, האיברים, הם גוף האדם כולו; בהמשך הם שנים־עשר (7.3). "מופרדים": אותו פועל שבו הזקנה מפרידה את הרע מן האיברים (25). הצורה *uddananza* נקראת כאן "על ידי", כמו ב־37.4, שגם שם היא עומדת ליד בינוני סביל; כצורת נושא: "דבר הטומאה הפריד את האיברים".
 
@@ -42,8 +42,8 @@
 
 ### 2.1
 `nu-za-kán a-pa-a-aš an-tu-uḫ-ša-⸢aš⸣ pa-ap-ra-tar uš-ke-ez-zi ⸢nu-za⸣ a-pa-a-aš`
-> והאדם ההוא רואה טומאה, וההוא,
-- **פירוק:** `nu-za-kán a-pa-a-aš an-tu-uḫ-ša-⸢aš⸣` – nu "and" + =za (reflexive) + local particle + apā- "that", nom. sg. c. + antuḫša- "person", nom. sg. c. ("והאדם ההוא"); `pa-ap-ra-tar` – papratar "impurity", nom.-acc. sg. n. ("טומאה"); `uš-ke-ez-zi` – uške- "see" (iterative), pres. 3sg ("רואה"); `⸢nu-za⸣ a-pa-a-aš` – nu "and" + =za (reflexive) + apā- "that", nom. sg. c. ("וההוא").
+> והאדם ההוא רואה טומאה, ואותו
+- **פירוק:** `nu-za-kán a-pa-a-aš an-tu-uḫ-ša-⸢aš⸣` – nu "and" + =za (reflexive) + local particle + apā- "that", nom. sg. c. + antuḫša- "person", nom. sg. c. ("והאדם ההוא"); `pa-ap-ra-tar` – papratar "impurity", nom.-acc. sg. n. ("טומאה"); `uš-ke-ez-zi` – uške- "see" (iterative), pres. 3sg ("רואה"); `⸢nu-za⸣ a-pa-a-aš` – nu "and" + =za (reflexive) + apā- "that", nom. sg. c. ("ואותו").
 
 ### 2.2
 `an-tu-uḫ-ša-aš na-aš-šu LÚ-aš na-aš-ma MUNUS-za pa-ap-ra-na-aš SÍSKUR`
@@ -83,14 +83,13 @@
 `1 {TÚG}ka-ri-ul-li GE₆ 1-NU-TIM {TÚG}GADA.DAM GE₆ da-an-na-ri-iš`
 > ברדס שחור אחד, מערכת אחת של חותלות שחורות *ריקות*,
 - **פירוק:** `1 {TÚG}ka-ri-ul-li` – "1" + {TÚG}kariulli- "hood" ("ברדס … אחד"); `GE₆` – GE₆ "black, dark" ("שחור"); `1-NU-TIM` – 1-NŪTU (Akk.) "one set" ("מערכת אחת"); `{TÚG}GADA.DAM` – {TÚG}GADA.DAM "leggings" ("חותלות"); `GE₆` – GE₆ "black, dark" ("שחורות"); `da-an-na-ri-iš` – dannara- "empty" (here perhaps "plain") ("ריקות").
-- **הערת שוליים:** "ריקות": כך המילה; בבגד אולי "בלי קישוט".
+- **הערת שוליים:** "ריקות": כך המילה; בבגד אולי "בלי קישוט". תַּחַפְּשׁוּ (בשורה הבאה): מין אריג.
 - **הערות:** *dannara-* הוא "ריק" (וכך הסיר, 22.1); בבגד אולי "בלי קישוט".
 
 ### 3.5
 `1-NU-TIM {KUŠ}E.SIR GE₆ 〈〈MUNUS-TIM E.ÍB〉〉 *1-NU-TUM E.ÍB TA-ḪAP-ŠI GE₆ MUNUS-za-ma-kán*`
 > מערכת אחת של נעליים שחורות, מערכת אחת של אֵזוֹר תַּחַפְּשׁוּ שחור. והאשה,
 - **פירוק:** `1-NU-TIM` – 1-NŪTU (Akk.) "one set" ("מערכת אחת"); `{KUŠ}E.SIR GE₆ 〈〈MUNUS-TIM E.ÍB〉〉` – {KUŠ}E.SIR "shoe" + GE₆ "black, dark" + (deleted by the scribe: "of a woman, belt") ("נעליים שחורות"); `*1-NU-TUM` – 1-NŪTU (Akk.) "one set" ("מערכת אחת"); `E.ÍB TA-ḪAP-ŠI GE₆` – {TÚG}E.ÍB "belt" + TAḪAPŠU (Akk.), a cloth, gen. + GE₆ "black" ("אזור תחפשו שחור"); `MUNUS-za-ma-kán*` – MUNUS "woman", nom. sg. + =ma "but, and" + local particle ("והאשה").
-- **הערת שוליים:** תַּחַפְּשׁוּ: מין אריג.
 - **נוסחים:** לפני "אזור תחפשו" כתב הסופר "אזור של אשה" ומחק.
 
 ### 3.6
@@ -119,7 +118,7 @@
 
 ### 4.4
 `[ ]x-ŠU 6 Ú-NU-UT GIR₄ TUR-TIM GE₆ 2 {DUG}pa-aḫ-ḫu-na-li GE₆ 4 {DUG}ÚTUL TUR GE₆`
-> […], שישה כלי חרס קטנים שחורים, שני כלי־אש שחורים, ארבעה סירים קטנים שחורים,
+> […], שישה כלי חרס קטנים שחורים, שני כלי־אש (של חרס) שחורים, ארבעה סירים קטנים שחורים,
 - **פירוק:** `]x-ŠU 6 Ú-NU-UT` – (broken) + -ŠU (Akk.) "his" + "6" + UNŪTU (Akk.) "utensil, vessel" ("שישה כלי"); `GIR₄` – GIR₄ "fired clay" ("חרס"); `TUR-TIM` – TUR "small" (Akk. complement) ("קטנים"); `GE₆` – GE₆ "black, dark" ("שחורים"); `2 {DUG}pa-aḫ-ḫu-na-li` – "2" + {DUG}paḫḫunali- "fire-vessel, brazier" ("שני כלי־אש"); `GE₆` – GE₆ "black, dark" ("שחורים"); `4 {DUG}ÚTUL` – "4" + {DUG}ÚTUL "pot" ("ארבעה סירים"); `TUR` – TUR "small" ("קטנים"); `GE₆` – GE₆ "black, dark" ("שחורים").
 
 ### 4.5
@@ -131,9 +130,8 @@
 
 ### 5.1
 `1 UDU 1 SILA₄ 3 {NINDA}a-a-an ḫa-az-zi-la-aš 1 GA.KIN.AG 1 EM-ṢA 1 ḫu-u-up-pár KAŠ`
-> שֶׂה אחד, טלה אחד, שלושה לחמים חמים של חַזִּילָה, גבינה אחת, *חמוץ* אחד, קערת שֵׁכָר אחת,
+> שֶׂה אחד, טלה אחד, שלושה לחמים חמים של (מידת) חַזִּילָה, גבינה אחת, *חמוץ* אחד, קערת שֵׁכָר אחת,
 - **פירוק:** `1 UDU` – "1" + UDU "sheep" ("שה אחד"); `1 SILA₄` – "1" + SILA₄ "lamb" ("טלה אחד"); `3 {NINDA}a-a-an` – "3" + {NINDA}ān "warm bread" ("שלושה לחמים חמים"); `ḫa-az-zi-la-aš` – ḫazzila-, a measure, gen. ("של חזילה"); `1 GA.KIN.AG` – "1" + GA.KIN.AG "cheese" ("גבינה אחת"); `1 EM-ṢA` – "1" + EMṢU (Akk.) "sour (thing), rennet", acc. ("חמוץ אחד"); `1 ḫu-u-up-pár KAŠ` – "1" + ḫuppar "bowl" + KAŠ "beer" ("קערת שכר אחת").
-- **הערת שוליים:** חַזִּילָה: מידה.
 
 ### 5.2
 `NINDA.Ì.E.DÉ.A me-ma-al 1 {DUG}ḫa-ni-iš-ša-aš GEŠTIN ši-pa-an-du-wa-an-zi`
@@ -214,7 +212,7 @@
 
 ### 8.1
 `⸢zi-ik⸣-kán ma-aḫ-ḫa-an ša-ku-〈ni〉-iš GE₆-az KI-az pu-u-ru-ut EGIR *ša*-ra-a`
-> "כשם שאתה, השָׁקוּנִי, מן האדמה האפלה חומר בחזרה למעלה
+> "כשם שאתה, השָׁקוּנִי, מן האדמה האפלה בחזרה למעלה חומר
 - **פירוק:** `⸢zi-ik⸣-kán` – zik "you", nom. sg. + local particle ("שאתה"); `ma-aḫ-ḫa-an` – maḫḫan "when, as" ("כשם"); `ša-ku-〈ni〉-iš` – šakuni(ya)- "spring (of mud)", nom. sg. c. ("השקוני"); `GE₆-az KI-az` – GE₆ (dankui-) "dark", abl. + KI "earth", abl. ("מן האדמה האפלה"); `pu-u-ru-ut` – purut- "mud, plaster", nom.-acc. sg. n. ("חומר"); `EGIR` – EGIR (āppa) "back, again" ("בחזרה"); `*ša*-ra-a` – šarā "up" ("למעלה").
 
 ### 8.2
@@ -412,6 +410,7 @@
 `ka-ru-ú i-ia-an`
 > כבר עשויים.
 - **פירוק:** `ka-ru-ú` – karū "already, earlier" ("כבר"); `i-ia-an` – iya- "make", ptcp., nom.-acc. sg. n. ("עשויים").
+- **הערת שוליים:** כנראה: הלחשים כבר כתובים על לוח. כך גם "כבר נעשו", 16.4 ו־17.3.
 
 ## § 14 – התידו
 
@@ -501,7 +500,7 @@
 
 ### 16.3
 `{DUG}pa-aḫ-ḫu-na-li-az ḫar-kán-zi nu ḫu-uk-ki-iš-ke-ez-zi`
-> (הם) מחזיקים בכלי־אש, והיא לוחשת בזה אחר זה,
+> (הם) מחזיקים בכלי־אש (של חרס), והיא לוחשת בזה אחר זה,
 - **פירוק:** `{DUG}pa-aḫ-ḫu-na-li-az` – {DUG}paḫḫunali- "fire-vessel, brazier", abl. ("בכלי־אש"); `ḫar-kán-zi` – ḫark- "hold", pres. 3pl ("מחזיקים"); `nu ḫu-uk-ki-iš-ke-ez-zi` – nu "and" + ḫukkiške- "conjure" (iterative), pres. 3sg ("לוחשת בזה אחר זה").
 
 ### 16.4
@@ -519,10 +518,9 @@
 
 ### 17.2
 `ḫu-u-wa-al-li-iš {DUG}pa-aḫ-ḫu-na-li-az ḫar-kán-zi`
-> מחזיקים חוּוַלִּי בכלי־אש,
+> מחזיקים (עץ) חוּוַלִּי בכלי־אש (של חרס),
 - **פירוק:** `ḫu-u-wa-al-li-iš` – ḫuwalli(š)-, a conifer (juniper?) ("חוולי"); `{DUG}pa-aḫ-ḫu-na-li-az` – {DUG}paḫḫunali- "fire-vessel, brazier", abl. ("בכלי־אש"); `ḫar-kán-zi` – ḫark- "hold", pres. 3pl ("מחזיקים").
 - **הערות:** חוּוַלִּי הוא עץ מחט; TLHdig: ערער. גם באמבזי (AM 3–6) שורפים אותו.
-- **הערת שוליים:** חוּוַלִּי: עץ מחט, כנראה ערער.
 
 ### 17.3
 `nu ḫu-uk-ki-iš-ke-ez-zi na-at ka-ru-ú a-ni-ia-an`
@@ -579,7 +577,7 @@
 > את הרע, את הטומאה, את הכשפים, את האַשְׁתַּיַרַתַר;
 - **פירוק:** `i-da-lu` – idalu- "evil", nom.-acc. sg. n. ("את הרע"); `pa-ap-ra-tar` – papratar "impurity", nom.-acc. sg. n. ("את הטומאה"); `al-wa-an-za-⸢tar⸣` – alwanzatar "sorcery", nom.-acc. sg. n. ("את הכשפים"); `a-aš-ta-ia-ra-tar` – aštayaratar, a kind of sorcery, nom.-acc. sg. n. ("את האשתירתר").
 - **הערות:** רשימת הרעות חוזרת בכל הלוח באותן מילים (22, 24, 25, 31, 32): הרע, הטומאה, הכשפים, האשתירתר, חרון האל, אימת המתים. "הרע, הטומאה" יכול להיקרא גם "הטומאה הרעה"; קראנו שני שמות, כי שורת הלוח מפרידה ביניהם (24.3–4, 25.3–4, 31.1–2). אַשְׁתַּיַרַתַר הוא מין של כישוף (TLHdig: כישוף בלחשים), ואין לו מילה עברית משלו.
-- **הערת שוליים:** אַשְׁתַּיַרַתַר: מין של כישוף; TLHdig: כישוף בלחשים.
+- **הערת שוליים:** אַשְׁתַּיַרַתַר: מין של כישוף.
 
 ### 19.3
 `ŠA DINGIR-LIM kar-pí-in da-aš-⸢ke⸣-mi ag-ga-an-*ta-aš-ši-kán*`
@@ -617,7 +615,7 @@
 
 ### 20.3
 `{TÚG}GADA.DAM GE₆-ia-š[i]-ša-an GÌR-az pa-ra-a da-a-i`
-> וגם את החותלות השחורות היא מסירה לו מן הרגל,
+> וגם את החותלות השחורות היא מסירה לו מן הָרֶגֶל,
 - **פירוק:** `{TÚG}GADA.DAM` – {TÚG}GADA.DAM "leggings" ("את החותלות"); `GE₆-ia-š[i]-ša-an` – GE₆ "black" + =ya "also" + =ši "from him", dat. + local particle ("השחורות … לו"); `GÌR-az` – GÌR "foot, leg", abl. ("מן הרגל"); `pa-ra-a da-a-i` – parā "forth, out" + dā- "take", pres. 3sg ("היא מסירה").
 
 ### 20.4
@@ -634,23 +632,23 @@
 
 ### 21.1
 `ka-a-ša-wa-aš-ši-[ká]n da-aš-ke-mi pa-ap-ra-an-na-aš`
-> "הנה אני לוקחת ממנו, של הטומאה
-- **פירוק:** `ka-a-ša-wa-aš-ši-[ká]n` – kāša "here, behold" + quotative + =ši "from him", dat. + local particle ("הנה … ממנו"); `da-aš-ke-mi` – daške- "take" (iterative), pres. 1sg ("אני לוקחת"); `pa-ap-ra-an-na-aš` – papratar "impurity", gen. sg. ("של הטומאה").
+> "הנה אני לוקחת ממנו, מן הטומאה,
+- **פירוק:** `ka-a-ša-wa-aš-ši-[ká]n` – kāša "here, behold" + quotative + =ši "from him", dat. + local particle ("הנה … ממנו"); `da-aš-ke-mi` – daške- "take" (iterative), pres. 1sg ("אני לוקחת"); `pa-ap-ra-an-na-aš` – papratar "impurity", gen. sg. ("הטומאה").
 
 ### 21.2
 `ud-da-na-az da-an-ku-i ḫa-aḫ-la-u-wa-an-da pa-ap-ra-an-na-aš-ša-aš`
-> מן הדבר, את השחור (ו)את הירוק; ושל הטומאה,
+> מן הַדָּבָר (שלה), את השחור (ו)את הירוק; ושל הטומאה,
 - **פירוק:** `ud-da-na-az` – uttar "word, matter", abl. ("מן הדבר"); `da-an-ku-i` – dankui- "dark, black", acc. sg. n. ("את השחור"); `ḫa-aḫ-la-u-wa-an-da` – ḫaḫlawant- "green, yellow-green", acc. pl. n. ("ואת הירוק"); `pa-ap-ra-an-na-aš-ša-aš` – papratar "impurity", gen. sg. + =ši / =aš (a doubled ending) ("ושל הטומאה").
 - **הערות:** המשפט 21.1–4 קשה. קריאתנו: הזקנה לוקחת את השחור והירוק שבאו מ"דבר הטומאה" (כמו ב־1.6), ואת האשתירתר.
 
 ### 21.3
 `*ud-da-ni-i ku-e-da-ni pé-ra-an da-an-ku-iš-ke-et* ḫa-aḫ-ḫa-le-eš-ke-et`
-> הדבר אשר לפניו היה משחיר (ו)מוֹרִיק –
+> הַדָּבָר אשר לפניו היה משחיר (ו)מוֹרִיק –
 - **פירוק:** `*ud-da-ni-i ku-e-da-ni pé-ra-an` – uttar "word, matter", dat.-loc. sg. + kui- "which", dat.-loc. sg. + peran "before" ("הדבר אשר לפניו"); `da-an-ku-iš-ke-et*` – dankuiške- "make (or become) dark" (iterative), pret. 3sg ("היה משחיר"); `ḫa-aḫ-ḫa-le-eš-ke-et` – ḫaḫḫaleške- "make (or become) green" (iterative), pret. 3sg ("ומוריק").
 
 ### 21.4
 `⸢a-aš-ta-ia⸣-ra-tar da-aš-ke-mi nam-ma da-an-ku-wa ku-e`
-> את האשתירתר אני לוקחת." ועוד: את השחורים אשר
+> את האשתירתר אני לוקחת." ועוד: את (הבגדים) השחורים אשר
 - **פירוק:** `⸢a-aš-ta-ia⸣-ra-tar` – aštayaratar, a kind of sorcery, nom.-acc. sg. n. ("את האשתירתר"); `da-aš-ke-mi` – daške- "take" (iterative), pres. 1sg ("אני לוקחת"); `nam-ma` – namma "then, further" ("ועוד"); `da-an-ku-wa ku-e` – dankui- "dark, black", acc. pl. n. + kui- "which", acc. pl. n. ("את השחורים אשר").
 - **הערות:** [היתר שם: אנקווה] *dankuwa* הוא "השחורים", ואין כאן שם מקום.
 
@@ -747,12 +745,12 @@
 
 ### 23.6
 `na-⸢an⸣ {MUNUS}SUḪUR.LÁ ku-e-ez-zi-ia IŠ-TU {GIŠ}GA.ZUM`
-> ואותו המשרתת, בכל מסרק,
-- **פירוק:** `na-⸢an⸣` – nu "and" + =an "him", acc. sg. c. ("ואותו"); `{MUNUS}SUḪUR.LÁ` – {MUNUS}SUḪUR.LÁ "female attendant" ("המשרתת"); `ku-e-ez-zi-ia IŠ-TU {GIŠ}GA.ZUM` – kuišša "each", abl. + IŠTU (Akk.) "with" + {GIŠ}GA.ZUM "comb" ("בכל מסרק").
+> והמשרתת, בכל מסרק,
+- **פירוק:** `na-⸢an⸣` – nu "and" + =an "him", acc. sg. c. ("אותו", בשורה הבאה); `{MUNUS}SUḪUR.LÁ` – {MUNUS}SUḪUR.LÁ "female attendant" ("והמשרתת"); `ku-e-ez-zi-ia IŠ-TU {GIŠ}GA.ZUM` – kuišša "each", abl. + IŠTU (Akk.) "with" + {GIŠ}GA.ZUM "comb" ("בכל מסרק").
 
 ### 23.7
 `𒀹 kat-ta 1-ŠU ki-ša-a-ez-zi`
-> סורקת למטה פעם אחת.
+> סורקת אותו למטה פעם אחת.
 - **פירוק:** `𒀹 kat-ta` – (a sign of the scribe, a gloss wedge) + katta "down, below" ("למטה"); `1-ŠU` – 1-ŠU (Akk.) "once" ("פעם אחת"); `ki-ša-a-ez-zi` – kišai- "comb", pres. 3sg ("סורקת").
 
 ## § 24 – "ויהיה סרוק ממנו למטה"
@@ -930,6 +928,7 @@
 > "הַשֶּׂה הולך מתחתיך הלאה,
 - **פירוק:** `⸢UDU?⸣-uš-ták-kán` – UDU "sheep", nom. sg. c. + =ta "you", dat. + local particle ("השה"); `kat-ta-an ar-ḫa pa-iz-zi` – kattan arḫa "from under, away" + pai- "go", pres. 3sg ("הולך מתחתיך הלאה").
 - **הערות:** אל מי הדיבור? קריאתנו: אל השער (כנראה שער העוזרד, 27.4). השה והשור העוברים תחתיו משאירים שערות על הקוצים, וכך ימשוך השער את הרע מאדון הטקס.
+- **הערת שוליים:** הלוח אינו אומר אל מי הדיבור; כנראה אל שער שהשה, השור והאדם עוברים תחתיו.
 
 ### 30.2
 `nu-uš-〈ši〉-kán {SÍG}pu-u-ut-tar ḫu-it-〈ti〉-ia-ši GU₄-u[š-ták-kán]`
@@ -969,6 +968,7 @@
 > (ו)את השנה הקצרה, משוך כך הלאה!"
 - **פירוק:** `ma-ni-in-ku-u-wa-an-da-an MU-an` – maninkuwant- "short", acc. sg. c. + MU "year", acc. sg. c. ("ואת השנה הקצרה"); `ar-ḫa QA-TAM-MA ḫu-it-ti-ia` – arḫa "away" + QĀTAMMA (Akk.) "likewise" + ḫuittiya- "pull, draw", imp. 2sg ("משוך כך הלאה").
 - **הערות:** "השנה הקצרה" היא שנה של חיים קצרים; היפוכה "שנים ארוכות", שמבקשים בטקסים אחרים (AM 23).
+- **הערת שוליים:** "השנה הקצרה": כנראה שנה של חיים קצרים.
 
 ### 31.5
 `nam-ma-za-kán NINDA.SIG ⸢EGIR⸣-pa ši-i-e-ez-zi nu {MUNUS}ŠU.GI`
@@ -990,7 +990,7 @@
 
 ### 32.1
 `pa-ra-a-ma-aš-kán {GIŠ}a-la-an-za-aš KÁ.GAL kat-ta-an ar-ḫa`
-> והוא, החוצה, מתחת לשער האַלַנְזָה הלאה
+> והוא, מתחת לשער האַלַנְזָה, החוצה (ו)הלאה
 - **פירוק:** `pa-ra-a-ma-aš-kán` – parā "forth, out" + =ma "and" + =aš "he", nom. sg. c. + local particle ("והוא החוצה"); `{GIŠ}a-la-an-za-aš KÁ.GAL kat-ta-an ar-ḫa` – {GIŠ}alanza-, a tree, gen. sg. + KÁ.GAL "gate" + kattan arḫa "from under, away" ("מתחת לשער האלנזה הלאה").
 
 ### 32.2
@@ -1131,8 +1131,8 @@
 
 ### 35.8
 `EGIR-pa ḫa-a-li-ia pé-en-ni-an-zi`
-> בחזרה אל המכלאה מסיעים (אותו).
-- **פירוק:** `EGIR-pa` – EGIR-pa (āppa) "back, again" ("בחזרה"); `ḫa-a-li-ia` – ḫali- "pen, fold", dat.-loc. sg. ("אל המכלאה"); `pé-en-ni-an-zi` – penna- "drive (away)", pres. 3pl ("מסיעים").
+> בחזרה אל המכלאה נוהגים (אותו).
+- **פירוק:** `EGIR-pa` – EGIR-pa (āppa) "back, again" ("בחזרה"); `ḫa-a-li-ia` – ḫali- "pen, fold", dat.-loc. sg. ("אל המכלאה"); `pé-en-ni-an-zi` – penna- "drive (away)", pres. 3pl ("נוהגים").
 
 ## § 36 – העץ הלבוש פרי
 
@@ -1202,7 +1202,7 @@
 
 ### 37.4
 `{D}UTU-aš ud-da-na-an-za ša-a-pí-ia-[a]n-za [`
-> על ידי דבר אֵל הַשֶּׁמֶשׁ *משופשפים* […]
+> על ידי דְּבַר אֵל הַשֶּׁמֶשׁ *משופשפים* […]
 - **פירוק:** `{D}UTU-aš ud-da-na-an-za` – {D}UTU "Sun-god", gen. sg. + uttar "word, matter", abl./instr. sg. in -anza (or erg.) ("על ידי דבר אל השמש"); `ša-a-pí-ia-[a]n-za` – šapiya- "scrub, clean", ptcp. ("משופשפים").
 - **הערות:** "דבר אל השמש" הוא כאן מה שמשפשף, כמו "יד" ו"טיט" ב־34.3 וב־34.6; על הצורה ראו 1.6.
 
@@ -1281,6 +1281,7 @@
 > ואת הנהר הוא שותה שלוש פעמים; ואחר כך [את אלת־האם] של גדת הנהר
 - **פירוק:** `nu ÍD-an` – nu "and" + ÍD "river", acc. sg. ("ואת הנהר"); `3-ŠU` – 3-ŠU (Akk.) "three times" ("שלוש פעמים"); `e-ku-zi` – eku- "drink", pres. 3sg ("הוא שותה"); `EGIR-⸢an-da⸣` – EGIR-anda "afterwards" ("ואחר כך"); `w[a-ap-pu-wa-aš` – wappu- "river bank", gen. sg. ("של גדת הנהר").
 - **הערות:** "שותה את הנהר": כמו "שותה את האל" (PK 86).
+- **הערת שוליים:** "לשתות את הנהר": לשון הפולחן החתי לשתייה לאל; האל הוא מושא הפועל.
 
 ### 39.5
 `3-ŠU e-ku-zi nam-ma-kán ša-ra-a URU-ia ⸢pé-en-na-i⸣`

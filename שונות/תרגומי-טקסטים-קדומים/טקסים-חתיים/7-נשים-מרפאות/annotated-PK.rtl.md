@@ -66,7 +66,7 @@
 > והם מונחים על לחם־הצבא.
 - **פירוק:** `n=at=šan` – nu "and" + =at "it", n. + local particle ("והם"); `[AN]A NINDA.ERÍN.MEŠ` – ANA (Akk.) "to, for, on" + NINDA.ERÍN{MEŠ} "soldier-bread" ("על לחם־הצבא"); `[ki]tta` – ki- "lie, be placed", pres. 3sg mp. ("מונחים").
 
-## § 3 – אל הבר, והשערים של קנים
+## § 3 – אל מקום לא מעובד, והשערים של קנים
 
 ### 11
 `[n=a]t DUMU.MUNUS šuppeššaraš karapzi`
@@ -97,6 +97,7 @@
 - **פירוק:** `n=at` – nu "and" + =at "it", n. ("אותם"); `gimri` – gimra- "open country", dat.-loc. sg. ("אל הבר"); `dammeli` – dammeli- "uncultivated, untouched", dat.-loc. sg. ("לא מעובד"); `[ped]i` – peda- "place", dat.-loc. sg. ("מקום"); `pētummēni` – peda- "carry", pres. 1pl ("ואנחנו נושאים"); `nu tiyaueni` – nu "and" + tiya- "step, take one's stand" (or dai- "put"), pres. 1pl ("ומתייצבים").
 - **תרגומים:** HPM: "nous l'emmenons et (le) plaçons dans un lieu non cultivé, dans un autre [lie]u". *dammeli-* הוא "לא מעובד" (PN 16), וקראנו *tiyaueni* "אנחנו מתייצבים"; ייתכן גם "אנחנו שמים".
 - **הערות:** המקום הוא מחוץ ליישוב, באדמה שלא נעבדה.
+- **הערת שוליים:** הַבָּר: האדמה שמחוץ ליישוב.
 
 ### 16
 `NINDA.ERÍN.MEŠ=[m]a [DUMU.MUNUS=pa]t karpan ḫarzi`
@@ -162,13 +163,13 @@
 
 ### 27
 `nu=wa=[za MUNUS-aš] šaklin arḫa [n]amma pešši[yat]`
-> ועוד: את מנהג [האשה] השלכת הלאה,
+> ועוד: את מנהג [האשה] הִשְׁלַכְתָּ הלאה,
 - **פירוק:** `nu=wa=[za MUNUS-aš]` – nu "and" + quotative + =za (reflexive) + MUNUS "woman", gen. sg. ("האשה"); `šaklin` – šaklai- "custom", acc. sg. c. ("את מנהג"); `arḫa [n]amma pešši[yat]` – arḫa "away" + namma "then, further" + peššiya- "throw", pret. 2sg ("ועוד השלכת הלאה").
 - **הערות:** מילת *namma* היא "ועוד" או "שוב"; HPM: "à nouveau".
 
 ### 28
 `nu=wa=za šarā LÚ-aš š[ak]lin [datta]`
-> ואת מנהג האיש [הרמת] לעצמך."
+> ואת מנהג האיש [הֵרַמְתָּ] לעצמך."
 - **פירוק:** `nu=wa=za šarā … [datta]` – nu "and" + quotative + =za (reflexive) + šarā "up" + dā- "take", pret. 2sg ("הרמת לעצמך"); `LÚ-aš` – LÚ "man", nom. sg. c. ("האיש"); `š[ak]lin` – šaklai- "custom", acc. sg. c. ("ואת מנהג").
 - **הערות:** הפועל אבד; נשארה התחילית "למעלה", והמהדורה משלימה "לקחת".
 
@@ -207,7 +208,7 @@
 
 ### 38
 `kinun=a=šta kāša kattan EGIR-pa kinuwaš=šaš uit`
-> ועתה, הנה, הוא בא בחזרה למטה על ברכיו,
+> ועתה, הנה, הוא בא בחזרה, למטה, על ברכיו,
 - **פירוק:** `kinun=a=šta` – kinun "now" + =a "and, but" + local particle ("ועתה"); `kāša` – kāša "here, behold" ("הנה"); `kattan EGIR-pa … uit` – kattan "down" + EGIR-pa "back" + uwa- "come", pret. 3sg ("הוא בא בחזרה למטה"); `kinuwaš=šaš` – genu- "knee", dat.-loc. pl. + =ši "his" ("על ברכיו").
 - **תרגומים:** HPM: "il est venu à toi à genoux pour rechercher ta protection"; "לבקש את חסותך" אינו בחתית.
 
@@ -315,7 +316,7 @@
 
 ### 57
 `DUMU-annaš=ši DAM=ZU zik`
-> אשתו ללידת ילדים – את היא,
+> אַתְּ היא אשתו, ללידת ילדים,
 - **פירוק:** `DUMU-annaš=ši` – DUMU-(a)tar "childhood, having children", gen. sg. + =ši "to him", dat. ("ללידת ילדים"); `DAM=ZU` – DAM "wife" + -ŠU (Akk.) "his" ("אשתו"); `zik` – zik "you", nom. sg. ("את היא").
 - **תרגומים:** HPM: "Toi (tu es) son épouse (pour qu'il fasse) des enfants". המילה *DUMU-annaš* יכולה לומר גם "של ילדות"; הלכנו עם ההמשך (64).
 - **הערות:** האלה נקראת כאן אשתו של אדון הטקס; ב־63 הוא עתיד לקחת "את אשתו". הלוח אינו מסביר איך השתיים מתיישבות.
@@ -345,6 +346,7 @@
 > והוא ייעשה לְעוֹל,
 - **פירוק:** `n=aš=za` – nu "and" + =aš "he, she, it", nom. sg. c. + =za (reflexive) ("והוא"); `{GIŠ}iugan` – {GIŠ}iuga- "yoke", nom. sg. n. ("לעול"); `kišari` – kiš- "become", pres. 3sg mp. ("ייעשה").
 - **הערות:** בחתית אין מין, וגם "והיא תיעשה לעול" אפשרי (השפחה). הלכנו עם 63, שבו הנושא הוא האיש. HPM: "il deviendra (ainsi) un joug (pour elle)".
+- **הערת שוליים:** לְעוֹל: כעולו של שור. מי השפחה, ומה הדימוי אומר, הלוח אינו מסביר.
 
 ### 63
 `nu=za DAM=ZU dāu`
@@ -475,6 +477,7 @@
 > ושלוש פעמים הוא שותה את אולילישי.
 - **פירוק:** `ekuzi=ya` – eku- "drink", pres. 3sg + =ya "and" ("הוא שותה"); `3=ŠU` – 3-ŠU (Akk.) "three times" ("ושלוש פעמים"); `{D}Uliliyaššin` – Uliliyašši, deity, acc. sg. c. ("את אולילישי").
 - **הערות:** "שותה את אולילישי": ביטוי חתי קבוע לשתייה לאל, והאל הוא המושא של הפועל.
+- **הערת שוליים:** "לשתות אל": לשון הפולחן החתי לשתייה לאל; האל הוא מושא הפועל.
 
 ### 87
 `m[a]ḫḫan nekuzzi`
@@ -775,12 +778,12 @@
 
 ### 145
 `[{G]}IŠBANŠUR GIBIL=ma kuiš mukešni arta`
-> והשולחן החדש אשר עומד בהפצרה –
+> והשולחן החדש אשר עומד (שם) בהפצרה –
 - **פירוק:** `[{G]}IŠBANŠUR` – {GIŠ}BANŠUR "table" ("והשולחן"); `GIBIL=ma` – GIBIL "new" + =ma "and" ("החדש"); `kuiš` – kui- "which", nom. sg. c. ("אשר"); `mukešni` – mukeššar "entreaty (rite)", dat.-loc. sg. ("בהפצרה"); `arta` – ar- "stand", pres. 3sg mp. ("עומד").
 
 ### 146
 `[n=a]t ŠA DINGIR-LIM=pat kišari`
-> נעשה של הָאֵלָה עצמה.
+> נעשה (שולחן) של הָאֵלָה עצמה.
 - **פירוק:** `[n=a]t ŠA DINGIR-LIM=pat` – nu "and" + =at "it", n. + ŠA (Akk.) "of" + DINGIR-LIM "deity", gen. + =pat "herself" ("של האלה עצמה"); `kišari` – kiš- "become", pres. 3sg mp. ("נעשה").
 - **הערות:** השולחן הוא זה שהוצב בבית (79).
 

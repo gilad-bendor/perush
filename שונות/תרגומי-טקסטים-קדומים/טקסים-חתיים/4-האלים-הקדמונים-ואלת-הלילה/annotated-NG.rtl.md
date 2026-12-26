@@ -721,7 +721,7 @@
 `ŠA ½ UP-NI 10 NINDA.SIG{MEŠ} 3 {NINDA}ḫar-aš-pa-u-wa-an-te-eš ZÌ.DA.MA.AD.⸢GÁ?⸣`
 > של חצי חופן, עשרה לחמים דקים, שלושה לחמי־חַרַשְׁפָּוַנְט של קמח־מַדְגָּה,
 - **פירוק:** `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן"); `10 NINDA.SIG{MEŠ}` – NINDA.SIG "thin bread", pl. ("עשרה לחמים דקים"); `{NINDA}ḫar-aš-pa-u-wa-an-te-eš` – {NINDA}ḫarašpawant-, a bread, nom. pl. ("לחמי־חרשפונט"); `ZÌ.DA.MA.AD.⸢GÁ?⸣` – ZÌ.DA.MA.AD.GÁ, a kind of flour ("קמח־מדגה").
-- **הערות:** המידה באה בלוח לפני קמח שעומד לעצמו ("חופן אחד קמח שעורה", 11.10), ואחרי לחם שהיא גודלו; לכן קמח־מַדְגָּה הוא קמחם של לחמי־חַרַשְׁפָּוַנְט, כמו "קמחם טַרְנָה" ב־28.2–3.
+- **הערות:** המידה באה בלוח לפני קמח שעומד לעצמו ("חופן אחד קמח שעורה", 11.10), ואחרי לחם שהיא גודלו; לכן קמח־מַדְגָּה הוא קמחם של לחמי־חַרַשְׁפָּוַנְט, כמו "קמחם תַּרְנָה" ב־28.2–3.
 
 ### 15.11
 `½ UP-NI TU₇ ga-an-ga-ti{SAR} TU₇˽BA.BA.ZA TU₇˽GÚ.GAL TU₇˽GÚ.GAL.GAL`
@@ -1155,7 +1155,7 @@
 
 ### 26.1
 `nu SISKUR zu-ur-ki-⸢ia⸣-aš IŠ-TU MÁŠ.TUR ši-pa-an-da-an-zi`
-> ואת טקס הזוּרְקִי בגדי הם מקריבים,
+> ואת טקס הזוּרְקִי בִּגְדִי הם מקריבים,
 - **פירוק:** `SISKUR` – SÍSKUR "ritual" ("טקס"); `zu-ur-ki-⸢ia⸣-aš` – zurki- "blood(-rite)" (Hurr.), gen. ("הזורקי"); `IŠ-TU MÁŠ.TUR` – IŠTU "with" + MÁŠ.TUR "kid" ("בגדי"); `ši-pa-an-da-an-zi` – šipant- "libate, offer", pres. 3pl ("מקריבים").
 
 ### 26.2
@@ -1302,8 +1302,8 @@
 
 ### 28.3
 `tar-na-aš TU₇˽BA.BA.ZA TU₇ ga-an-ga-ti{SAR} TU₇ e-u-wa-an`
-> טַרְנָה; דייסה, תבשיל־גַּנְגַּתִי, תבשיל־אֶוַן,
-- **פירוק:** `tar-na-aš` – tarna-, a measure ("טרנה"); `TU₇˽BA.BA.ZA` – TU₇ BA.BA.ZA "porridge" ("דייסה"); `TU₇ ga-an-ga-ti{SAR}` – TU₇ gangati-, a stew with the gangati-plant ("תבשיל־גנגתי"); `TU₇ e-u-wa-an` – TU₇ "stew" + euwan-, a cereal ("תבשיל־און").
+> תַּרְנָה; דייסה, תבשיל־גַּנְגַּתִי, תבשיל־אֶוַן,
+- **פירוק:** `tar-na-aš` – tarna-, a measure ("תרנה"); `TU₇˽BA.BA.ZA` – TU₇ BA.BA.ZA "porridge" ("דייסה"); `TU₇ ga-an-ga-ti{SAR}` – TU₇ gangati-, a stew with the gangati-plant ("תבשיל־גנגתי"); `TU₇ e-u-wa-an` – TU₇ "stew" + euwan-, a cereal ("תבשיל־און").
 
 ### 28.4
 `TU₇˽GÚ.GAL TU₇˽GÚ.GAL.GAL TU₇ AR-SÀ-AN-NI ku-it-ta ½ UP-NI`

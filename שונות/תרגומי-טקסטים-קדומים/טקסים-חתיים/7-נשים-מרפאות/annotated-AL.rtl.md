@@ -79,8 +79,8 @@
 
 ### 14
 `nu=(š)šan 3 {DUG}NAKDAM{HÁ} kuwapitta katta QĀTAMMA handāizzi`
-> ועל שלושה מכסים, על כל אחד מהם, היא מכינה כך למטה.
-- **פירוק:** `nu=(š)šan 3 {DUG}NAKDAM{HÁ}` – nu "and" + local particle + "3" + {DUG}NAKTAMMU (Akk.) "cover, lid" ("שלושה מכסים"); `kuwapitta` – kuwapitta "everywhere, on each" ("על כל אחד מהם"); `katta` – katta "down, below" ("למטה"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `handāizzi` – ḫandai- "prepare, arrange", pres. 3sg ("היא מכינה").
+> וכך מכינה (הזקנה) למטה, על כל אחד משלושה מכסים.
+- **פירוק:** `nu=(š)šan 3 {DUG}NAKDAM{HÁ}` – nu "and" + local particle + "3" + {DUG}NAKTAMMU (Akk.) "cover, lid" ("משלושה מכסים"); `kuwapitta` – kuwapitta "everywhere, on each" ("על כל אחד"); `katta` – katta "down, below" ("למטה"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("וכך"); `handāizzi` – ḫandai- "prepare, arrange", pres. 3sg ("מכינה").
 - **הערות:** כל קבוצה של פסלים מסודרת עם מכסה; במכסה הראשון מטפלים ב־19 ואילך, ובשניים הנותרים ב־40.
 
 ## § 3 – האדם המכושף מול אל השמש
@@ -228,8 +228,8 @@
 
 ### 40
 `[nu] 2 {DUG}NAKDAMMA QĀTAMMA iyazi`
-> ושני מכסים היא עושה כך.
-- **פירוק:** `[nu] 2 {DUG}NAKDAMMA` – nu "and" + "2" + {DUG}NAKTAMMU (Akk.) "cover, lid" ("ושני מכסים"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `iyazi` – iya- "make, do", pres. 3sg ("היא עושה").
+> ובשני המכסים (האחרים) היא עושה כך.
+- **פירוק:** `[nu] 2 {DUG}NAKDAMMA` – nu "and" + "2" + {DUG}NAKTAMMU (Akk.) "cover, lid" ("ובשני המכסים"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `iyazi` – iya- "make, do", pres. 3sg ("היא עושה").
 
 ## § 7 – הזקנה, הפסלים ובן האדם
 
@@ -299,6 +299,7 @@
 `nu=(š)ši ANA UR.GI7=ŠU 4 UR.GI7=ŠU ēšz[i]`
 > ויש לו, לכלבו, ארבעה כלבים שלו;
 - **פירוק:** `nu=(š)ši` – nu "and" + =ši "to him", dat. ("לו"); `ANA UR.GI7=ŠU` – ANA (Akk.) "to, for" + UR.GI₇ "dog" + -ŠU (Akk.) "his" ("לכלבו"); `4 UR.GI7=ŠU` – "4" + UR.GI₇ "dog" + -ŠU (Akk.) "his" ("ארבעה כלבים שלו"); `ēšz[i]` – eš- "be", pres. 3sg ("ויש").
+- **הערות:** כך בלוח: "לכלבו ארבעה כלבים שלו". HPM: "Il a quatre de ses chiens".
 
 ### 53
 `[ANA A]NŠE.KUR.RA{MEŠ} imiūl ēšdu`
@@ -511,8 +512,8 @@
 
 ### 90
 `kinun=(n)a=(š)ši=kan HUL-uwa da-[… daške]mi`
-> עתה [אני לוקחת] ממנו את הרעות, ה[…],
-- **פירוק:** `kinun=(n)a=(š)ši=kan` – kinun "now" + =a "but, and" + =ši "from him", dat. + local particle ("עתה … ממנו"); `HUL-uwa da-[…` – ḪUL (idalu-) "evil", acc. pl. n. + (broken) ("את הרעות"); `daške]mi` – daške- "take" (iterative), pres. 1sg ("אני לוקחת").
+> עתה [אני לוקחת] ממנו את (הדברים) הרעים, ה[…],
+- **פירוק:** `kinun=(n)a=(š)ši=kan` – kinun "now" + =a "but, and" + =ši "from him", dat. + local particle ("עתה … ממנו"); `HUL-uwa da-[…` – ḪUL (idalu-) "evil", acc. pl. n. + (broken) ("את הרעים"); `daške]mi` – daške- "take" (iterative), pres. 1sg ("אני לוקחת").
 
 ### 91
 `n=at EGIR-pa išhe=(š)ši pi[škemi]`
@@ -553,7 +554,7 @@
 
 ### 98
 `n=at=šan katta kēdani [dank]ūiyan ēštu`
-> ויהיו למטה, על זה, מושחרים!"
+> ויהיו מושחרים למטה, על זה!"
 - **פירוק:** `n=at=šan` – nu "and" + =at "they", nom. pl. n. + local particle ("ויהיו"); `katta` – katta "down, below" ("למטה"); `kēdani` – kā- "this", dat.-loc. sg. ("על זה"); `[dank]ūiyan ēštu` – dankui(ya)- "make or be dark", ptcp., nom.-acc. n. + eš- "be", imp. 3sg ("מושחרים").
 - **נוסחים:** כתב יד D3 שונה: "ואני נותנת אותם לפסלים".
 - **תרגומים:** HPM: "Que cela soit [no]irci chez lui". "זה" – כנראה הפסל שהצמר ניתן עליו.
@@ -573,7 +574,7 @@
 
 ### 101
 `kuiš kūn [DUMU.LÚ.U]19.LU uiyanišket alwazahhišket`
-> "מי שהיה *משכר ביין* את בן האדם הזה (ו)מכשף (אותו) –
+> "מי שהיה *מְשַׁכֵּר ביין* את בן האדם הזה (ו)מכשף (אותו) –
 - **פירוק:** `kuiš` – kui- "which", nom. sg. c. ("מי"); `kūn [DUMU.LÚ.U]19.LU` – kā- "this", acc. sg. c. + DUMU.LÚ.U₁₉.LU "human being" ("את בן האדם הזה"); `uiyanišket` – uiyaniške- "treat with wine, make drunk"(?), pret. 3sg ("שהיה משכר ביין"); `alwazahhišket` – alwanzaḫḫiške- "bewitch" (iterative), pret. 3sg ("ומכשף").
 - **הערות:** בלוח הכתיב הוא *alwazahhišket*, בלי *n*.
 - **תרגומים:** HPM: "Celui qui a enivré". הפועל *uiyaniške-* נגזר מן *uiyana-* "יין" ובא רק כאן; תרגומו לפי ההקשר.
@@ -722,8 +723,8 @@
 
 ### 129
 `kuiš kūn alwanzahhišket`
-> "מי שהיה מכשף את זה –
-- **פירוק:** `kuiš` – kui- "which", nom. sg. c. ("מי"); `kūn` – kā- "this", acc. sg. c. ("את זה"); `alwanzahhišket` – alwanzaḫḫiške- "bewitch" (iterative), pret. 3sg ("שהיה מכשף").
+> "מי שהיה מכשף את (האדם) הזה –
+- **פירוק:** `kuiš` – kui- "which", nom. sg. c. ("מי"); `kūn` – kā- "this", acc. sg. c. ("את הזה"); `alwanzahhišket` – alwanzaḫḫiške- "bewitch" (iterative), pret. 3sg ("שהיה מכשף").
 
 ### 130
 `kinun=a apēl alwanzata EGIR-pa dahhun`
@@ -769,7 +770,7 @@
 
 ### 138
 `{LÚ}UR.GI7-aš LÚ-aš kuiē[š] peran uehanda 1 NINDA.SIG miyanit EME paršiya`
-> לאלה של איש־הכלבים הסובבים לפני (כולם) היא פורסת לחם דק אחד עם לשון־מִיַּנַשׁ,
+> לָאֵלֶּה של איש־הכלבים, הסובבים לפני (כולם), היא פורסת לחם דק אחד עם לשון־מִיַּנַשׁ,
 - **פירוק:** `{LÚ}UR.GI7-aš LÚ-aš` – {LÚ}UR.GI₇ "dog-man" (hunter), gen. + LÚ "man", gen. sg. ("של איש־הכלבים"); `kuiē[š] peran uehanda` – kui- "who", nom. pl. c. + peran "before" + weḫ- "turn, go round", pres. 3pl mp. ("לאלה הסובבים לפני"); `1 NINDA.SIG` – "1" + NINDA.SIG "thin bread" ("לחם דק אחד"); `miyanit EME` – miyana-(?), an unclear word, instr. + EME "tongue" ("עם לשון־מינש"); `paršiya` – paršiya- "break", pres. 3sg mp. ("פורסת").
 - **הערת שוליים:** לשון־מִיַּנַשׁ: מילה לא ברורה.
 - **תרגומים:** HPM: "L'homme chasseur rompt un pain plat avec la 'langue miyanit' (pour) ceux qui (sont) tournés vers lui". אצלנו הזקנה היא הפורסת, כבשורות שסביב, ו"איש־הכלבים" הוא סומך.
@@ -818,7 +819,7 @@
 
 ### 147
 `kī HUL-lu alwanzata šumeš tarman harten`
-> "את הרַע הזה, את הכשפים, אתם החזיקו תקועים ביתדות!"
+> "את הרַע הזה, את הכשפים, אתם הַחֲזִיקוּ תקועים ביתדות!"
 - **פירוק:** `kī HUL-lu` – kā- "this", acc. sg. n. + ḪUL (idalu) "evil", acc. sg. n. ("את הרע הזה"); `alwanzata` – alwanzatar "sorcery", nom.-acc. pl. n. ("הכשפים"); `šumeš` – šumeš "you", nom. pl. ("אתם"); `tarman harten` – tarmai- "fasten with pegs", ptcp. + ḫark- "hold", imp. 2pl ("החזיקו תקועים ביתדות").
 - **הערות:** "אתם" – האלים שלפניהם נוסך השכר (145).
 
@@ -947,7 +948,6 @@
 > ועל הסל היא שָׂמָה כוסמת, מעט תבואה, לחם־פַּשּׁוּ, קשת (ו)שלושה חִצים,
 - **פירוק:** `nu=(š)šan karaš` – nu "and" + local particle + karaš, a kind of grain ("כוסמת"); `halkin` – ḫalki- "grain, barley", acc. sg. c. ("תבואה"); `tepu` – tepu- "little", nom.-acc. sg. n. ("מעט"); `{NINDA}paššuš` – {NINDA}paššu-, a bread ("לחם־פשו"); `{GIŠ}PAN` – {GIŠ}PAN "bow" ("קשת"); `3 {GIŠ}GI{H[}Á]` – "3" + {GIŠ}GI "arrow", pl. ("ושלושה חצים"); `paddani anda` – pattar / paddan- "tray, basket", dat.-loc. sg. + anda "in, into, on that occasion" ("ועל הסל"); `dāi` – dai- "put", pres. 3sg ("היא שמה").
 - **הערות:** גם באמבזי (AM 10–14, 58–60) שמים על הסל תבואה, כוסמת, קשת וחִצים.
-- **הערת שוליים:** סל (*pattar*): מגש או סל קלוע.
 
 ### 171
 `n=at {GIŠ}NÁ-aš kattan dāi`
@@ -956,8 +956,8 @@
 
 ### 172
 `n=at=ši kattan šešzi`
-> והוא (הסל) שוכב תחתיו,
-- **פירוק:** `n=at=ši` – nu "and" + =at "it", nom. sg. n. + =ši "him", dat. ("והוא"); `kattan` – kattan "under, down; with" ("תחתיו"); `šešzi` – šeš- "lie, spend the night", pres. 3sg ("שוכב").
+> והוא (הסל) שוכב מתחת (לאדם),
+- **פירוק:** `n=at=ši` – nu "and" + =at "it", nom. sg. n. + =ši "him", dat. ("והוא"); `kattan` – kattan "under, down; with" ("מתחת"); `šešzi` – šeš- "lie, spend the night", pres. 3sg ("שוכב").
 
 ### 173
 `{GIŠ}NÁ-ša=(š)šan {SÍG}ešaran kitkarza : padummazzi=ya hamanki`
@@ -1150,13 +1150,13 @@
 
 ### 205
 `nu=za ŠA {GIŠ}LAM.HAL SAHAR{HÁ}-aš dāluppan [dāi?]`
-> [ולוקחת?] לעצמה גוש עפר של עץ *בטנה*,
+> [ולוקחת?] לעצמה גוש עפר של עץ *בָּטְנָה*,
 - **פירוק:** `nu=za ŠA {GIŠ}LAM.HAL` – nu "and" + =za (reflexive) + ŠA (Akk.) "of" + {GIŠ}LAM.ḪAL, a kind of pistachio tree ("של עץ בטנה"); `SAHAR{HÁ}-aš` – SAḪAR "dust, soil", gen. or nom. ("עפר"); `dāluppan` – taluppi- / daluppa- "lump", acc. sg. c. ("גוש"); `[dāi?]` – dā- "take", pres. 3sg ("ולוקחת").
 
 ### 206
 `n=at=ši=pa anda appiškezzi`
-> ומצמידה אותו אליו בכל פעם,
-- **פירוק:** `n=at=ši=pa anda` – nu "and" + =at "it", acc. n. + =ši "to him", dat. + =apa (local particle) + anda "in, on" ("אותו אליו"); `appiškezzi` – appiške- "hold, attach" (iterative), pres. 3sg ("ומצמידה … בכל פעם").
+> ומצמידה אותו אל (האדם) בכל פעם,
+- **פירוק:** `n=at=ši=pa anda` – nu "and" + =at "it", acc. n. + =ši "to him", dat. + =apa (local particle) + anda "in, on" ("אותו אל"); `appiškezzi` – appiške- "hold, attach" (iterative), pres. 3sg ("ומצמידה … בכל פעם").
 - **תרגומים:** HPM: "elle l'enroule autour de lui", כאילו מדובר בפס בד. *daluppa-* / *taluppi-* הוא "גוש" (TLHdig: "Kloß").
 
 ### 207
@@ -1176,9 +1176,10 @@
 
 ### 210
 `nu=(š)ši É=ZU ištananan GUNNI QADU DAM=Š[U] {LÚ}MUDI=ŠU DUMU{MEŠ}=ŠU QĀTAMMA parkunuddu`
-> וכך יטהר לו את ביתו, את הכַּן, את הָאָח, עם אשתו, אִישָׁהּ (ו)ילדיו!"
+> וכך יטהר לו את ביתו, את הכַּן, את הָאָח, עם אשתו (או) אִישָׁהּ (ו)ילדיו!"
 - **פירוק:** `nu=(š)ši` – nu "and" + =ši "for him", dat. ("לו"); `É=ZU` – É "house" + -ŠU (Akk.) "his" ("את ביתו"); `ištananan` – ištanana- "altar, stand", acc. sg. c. ("את הכן"); `GUNNI` – GUNNI "hearth" ("את האח"); `QADU DAM=Š[U]` – QADU (Akk.) "together with" + DAM "wife" + -ŠU (Akk.) "his" ("עם אשתו"); `{LÚ}MUDI=ŠU` – {LÚ}MUTU (Akk.) "husband" + -ŠU "her" ("אישה"); `DUMU{MEŠ}=ŠU` – DUMU "child", pl. + -ŠU (Akk.) "his" ("וילדיו"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("וכך"); `parkunuddu` – parkunu- "purify", imp. 3sg ("יטהר").
 - **הערות:** "אשתו, אישה": הנוסח מתאים לאיש ולאשה.
+- **הערת שוליים:** הַכַּן: המקום שעליו שמים את המנחות; הָאָח: מקום האש בבית.
 
 ## § 30 – הבצק
 
@@ -1189,8 +1190,8 @@
 
 ### 212
 `n=an=š[i=kan] anda appiškezzi`
-> ומצמידה אותו אליו בכל פעם,
-- **פירוק:** `n=an=š[i=kan] anda` – nu "and" + =an "it", acc. sg. c. + =ši "to him", dat. + local particle + anda "in, on" ("אותו אליו"); `appiškezzi` – appiške- "hold, attach" (iterative), pres. 3sg ("ומצמידה … בכל פעם").
+> ומצמידה אותו אל (האדם) בכל פעם,
+- **פירוק:** `n=an=š[i=kan] anda` – nu "and" + =an "it", acc. sg. c. + =ši "to him", dat. + local particle + anda "in, on" ("אותו אל"); `appiškezzi` – appiške- "hold, attach" (iterative), pres. 3sg ("ומצמידה … בכל פעם").
 
 ### 213
 `nu tezzi`
@@ -1298,7 +1299,7 @@
 
 ### 232
 `[{GIŠ}]intaluzit EGIR-anda šuwāiddu`
-> ביעה ידחף אחריו,
+> ביעה ידחף (אותם) אחריו,
 - **פירוק:** `[{GIŠ}]intaluzit` – {GIŠ}intaluzzi- "shovel", instr. ("ביעה"); `EGIR-anda` – EGIR-anda "afterwards; behind" ("אחריו"); `šuwāiddu` – šuwai- "push" (or šuwa- "fill"), imp. 3sg ("ידחף").
 - **תרגומים:** HPM: "qu'il remplisse", מן *šuwa-* "למלא"; קראנו *šuwai-* "לדחוף", שמתאים ליעה.
 
@@ -1339,8 +1340,8 @@
 
 ### 239
 `nu kuitta arhaya šarranzi`
-> ואת כל אחד מחלקים לבדו,
-- **פירוק:** `nu kuitta` – nu "and" + kuišša "each", nom.-acc. sg. n. ("ואת כל אחד"); `arhaya` – arḫaya(n) "separately" ("לבדו"); `šarranzi` – šarra- "divide", pres. 3pl ("מחלקים").
+> ומחלקים כל אחד (מהם) לבדו,
+- **פירוק:** `nu kuitta` – nu "and" + kuišša "each", nom.-acc. sg. n. ("וכל אחד"); `arhaya` – arḫaya(n) "separately" ("לבדו"); `šarranzi` – šarra- "divide", pres. 3pl ("מחלקים").
 
 ### 240
 `n=at=šan ANA 5 GAL GIR4 lāhuwan`
@@ -1496,7 +1497,7 @@
 
 ### 274
 `nu arahza kuēš ešešir`
-> ואלה אשר *הושיבו* בחוץ –
+> ואלה אשר *הושיבו* (אותם) בחוץ –
 - **פירוק:** `nu arahza` – nu "and" + araḫza "outside" ("בחוץ"); `kuēš` – kui- "who, which", acc. (or nom.) pl. c. ("ואלה אשר"); `ešešir` – ašaš- / ašeš- "seat, set" (as in 182, 216), pret. 3pl ("הושיבו").
 - **הערות:** קראנו את *ešešir* כעבר של *ašaš-* "להושיב"; ייתכן גם "אלה אשר ישבו". מי ישב בחוץ – אינו נאמר.
 - **תרגומים:** HPM אינה מתרגמת את 274–275.
@@ -1658,7 +1659,7 @@
 
 ### 304
 `1 UDU {MUNUS}ŠU.G[I n]ēianzi`
-> שֶׂה אחד מַפְנִים (אל) הזקנה,
+> שֶׂה אחד מַפְנִים אל (עבר) הזקנה,
 - **פירוק:** `1 UDU` – "1" + UDU "sheep" ("שה אחד"); `{MUNUS}ŠU.G[I` – {MUNUS}ŠU.GI "old woman" ("הזקנה"); `n]ēianzi` – nai- "turn, send", pres. 3pl ("מפנים").
 
 ### 305
@@ -1670,6 +1671,7 @@
 `n=at andan URU-ya uit`
 > והם באו אל תוך העיר.
 - **פירוק:** `n=at andan URU-ya uit` – nu "and" + =at "they", nom. pl. n. + andan "into" + URU "city", all. + uwa- "come", pret. 3sg ("והם באו אל תוך העיר").
+- **הערות:** הפועל כאן בלשון עבר, כך בלוח.
 
 ### 307
 `[…]x ueteni IGI-anda lāhuwanzi`
