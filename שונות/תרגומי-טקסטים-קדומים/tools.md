@@ -7,7 +7,7 @@
 | Script | What | Usage |
 |---|---|---|
 | `ebl_fetch.py` | Downloads an eBL corpus chapter and builds `reading-edition.md`, `glossary.md`, `manuscripts.md`, `bibliography.md`, `chapter.atf`. Caches in `_raw/`. | `python3 -I tools/ebl_fetch.py --list`  ·  `python3 -I tools/ebl_fetch.py L 1 4 "Standard Babylonian" XI sources/eBL/Gilgamesh-SB-XI` |
-| `verify_all.sh` | Every corpus's verifier and selftest, four at a time (69 checks, about 70 seconds; 2026-12-23). A name with `*` fails since eBL changed its edition. Needs `sources_sync.py fetch` and the SEAL `base.tsv` files. A new corpus adds its lines to the list inside. | `tools/verify_all.sh [REGEX of names]` |
+| `verify_all.sh` | Every corpus's verifier and selftest, four at a time (85 checks, about 80 seconds; 2026-12-26; `hymn` SK1.2 fails too where the eBL copy is new). A name with `*` fails since eBL changed its edition. Needs `sources_sync.py fetch` and the SEAL `base.tsv` files. A new corpus adds its lines to the list inside. | `tools/verify_all.sh [REGEX of names]` |
 | `etcsl2md.py` | ETCSL TEI XML → Markdown (Unicode transliteration, subscript indices). | `python3 -I tools/etcsl2md.py <c-or-t.xml> <out.md> [url]` |
 | `cdl2md.py` | ORACC CDL JSON (from a project zip) → Markdown with lemmatization. | `python3 -I tools/cdl2md.py <zip> <member> <out.md> <title> <url>` |
 | `dfhg2md.py` | DFHG API JSON (Greek fragments) → Markdown. | `python3 -I tools/dfhg2md.py <in.json> <out.md> <title> <api-url> [frags]` |
