@@ -441,7 +441,7 @@ Egyptian loanword's); *parā ēpp-* "present" `הושיט`; *gulš-* `חקוק`;
 `נכנס`); *uwai-* (mid.) `כאב`; EGIR.UD-MI `בעתיד`; *idālawatar* `רעה`; *ar-* (mid.) `עמד`; *wātar* `מים`; *nekuz meḫur* `זמן
 הערב`; *ḫūdāk* `מיד`; *katta pai-* `לכו מטה`; *šarā šešuwanzi* `לשכב למעלה` (1 Sam 3:3); *karš-* (mid.) `ייחתך`; GE₆ `לילה`;
 *weḫ(ešk)-* `סבב` (*weḫtari* `יִסֹּב`, trap); *araḫza* / *andurza* `בחוץ` / `בפנים`; Ù = *tešḫa-* `שינה`; SANGA GAL.GAL / TUR.TUR
-`הכוהנים הגדולים / הקטנים`; *peran ḫuwai-* `רץ בראש` (HL1 *ḫuwai-* "flee" `ברח`: split by sense); *zammurai-* `בזז(?)`; BÀD
+`הכוהנים הגדולים / הקטנים`; *peran ḫuwai-* `רץ בראש` (HL1 *ḫuwai-* "flee" `ברח`: split by sense); *zammurai-* `פגע(?) ב־` (`בזז(?)` until 2026-12-26); BÀD
 `חומה`; *luriyaḫḫ-* `השפיל`, *luri-* `השפלה`; *nekumant-* `עירום`; NÍG.BA `מַתָּת` (HL1); *labarna-* `לַבַּרְנָה` (H2 row added);
 DINGIR-LÌ-ŠU `הָאֵל שלו` (`אלוהיו` reserved). **Tables (coordinator):** traps `אֹמֵן`, `יִסֹּב`; H2 *labarna*; the selftest IN 11.4
 ok-line replaced by the drafted line.
@@ -561,11 +561,11 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טמא\|טמאה\|טומאה\|נטמא\|יטמא\|ייטמא\|טמאים\|יטמאו)(?![א-ת])` | `papr` | `טמא` only for *papr-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:קדוש\|קדושה\|קדושים\|קודש\|קדש\|הקדיש\|קדשים\|קודשים)(?![א-ת])` | `šuppi\|šuppa(?!ti\|la)\|šuppeš\|šuppiy\|šuppay` | `קדש` only for *šuppi-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שלח\|שילח\|ישלח\|ישלחו\|שולח\|שלחו\|שלחה\|משלח\|משלחים\|שלחנו\|אשלח)(?![א-ת])` | `(?<!\w)tarn` | `שִׁלַּח` only for *tarna-* "let go, release" (Lev 14:7, 16:10, 21–22) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נשא\|ישא\|יישא\|תישא\|נושא\|נושאת\|נשאו\|ישאו\|יישאו\|נשאה\|אשא)(?![א-ת])` | `hinschaff\|wegschaff\|forttrag\|\bpedai\b\|\bpēdai\b\|pedanzi\|pēdanzi\|pedaḫḫi\|pedaš\b\|\bp[eē]d[aā]u\b\|\bped[aā]tt\|\bp[eē]t(?:a\|ā\|um)\|\bpitaḫ\|\bpid[aā]i\b` | `נשא` only for *peda-* "carry (off)" (Lev 16:22) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נשא\|ישא\|יישא\|תישא\|נושא\|נושאת\|נשאו\|ישאו\|יישאו\|נשאה\|אשא)(?![א-ת])` | `íl\.lá\|na-š[iu]\b\|\bnaš[iu]\b\|hinschaff\|wegschaff\|forttrag\|\bpedai\b\|\bpēdai\b\|pedanzi\|pēdanzi\|pedaḫḫi\|pedaš\b\|\bp[eē]d[aā]u\b\|\bped[aā]tt\|\bp[eē]t(?:a\|ā\|um)\|\bpitaḫ\|\bpid[aā]i\b` | `נשא` only for *peda-* "carry (off)" (Lev 16:22) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:צפור\|ציפור\|צפורים\|ציפורים\|צפרים)(?![א-ת])` | `mušen` | `צפור` only for *MUŠEN* (never `עוף`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ארז\|ארזים)(?![א-ת])` | `\berin\b\|\beren\b\|giš\.erin` | `ארז` only for *GIŠ.ERIN* (Lev 14:4) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שמר\|ישמור\|ישמרו\|שומר\|שומרים\|שמרו\|משמרת\|משמרות\|משמר\|לשמור\|ושמרו)(?![א-ת])` | `paḫš\|paḫḫaš\|paḫḫš\|pa-aḫ-ḫa-aš\|pa-aḫ-ša\|ḫaliy\|ḫali-\|ḫa-a-li\b\|ḫa-li-ia\|\bḫali\b\|en\.nun\|ḫaliyatall\|ḫāli\|en\.nu\.un` | `שמר` only for *paḫš-* / *ḫaliya-* / *EN.NUN* (Num 18; LH reserves it) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ירא\|יראים\|יראה\|יראות\|ייראו\|תיראו\|יראת)(?![א-ת])` | `naḫḫ\|naḫš\|na-aḫ-ḫ\|na-aḫ-š\|(?<![\w=])auš\|(?<![\w=])a-ú-uš\|(?<![\w=])a-uš-\|(?<![\w=])uš(?:k\|ten\|tin)` | `ירא` only for *naḫḫ-* (= Akk. *palāḫu*); Lev 19:30 (IN F12) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שמר\|ישמור\|ישמרו\|שומר\|שומרים\|שמרו\|משמרת\|משמרות\|משמר\|לשמור\|ושמרו)(?![א-ת])` | `paḫš\|paḫḫaš\|paḫḫš\|pa-aḫ-ḫa-aš\|pa-aḫ-ša\|ḫaliy\|ḫali-\|ḫa-a-li\b\|ḫa-li-ia\|\bḫali\b\|en\.nun\|ḫaliyatall\|ḫāli\|en\.nu\.un\|me-?še-?d\|\bpab\b` | `שמר` only for *paḫš-* / *ḫaliya-* / *EN.NUN* (Num 18; LH reserves it) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ירא\|יראים\|יראה\|יראות\|ייראו\|תיראו\|יראת)(?![א-ת])` | `tekkušš?a?nu\|te-ek-ku-uš\|naḫḫ\|naḫš\|na-aḫ-ḫ\|na-aḫ-š\|(?<![\w=])auš\|(?<![\w=])a-ú-uš\|(?<![\w=])a-uš-\|(?<![\w=])uš(?:k\|ten\|tin)` | `ירא` only for *naḫḫ-* (= Akk. *palāḫu*); Lev 19:30 (IN F12) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נסך\|נסכים\|ניסך\|ינסך\|נוסך\|נסכו)(?![א-ת])` | `išpant\|išpand\|šipant\|šipand\|iš-pa-an\|ši-pa-an\|ši-ip-pa-an\|šippan\|šipanz\|\bbal\b` | `נסך` only for *(i)špant-* "libate" and its vessel |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כהן\|כוהן\|כהנים\|כוהנים\|כהונה)(?![א-ת])` | `sanga\|šankunn` | `כהן` only for *LÚ SANGA* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:הקריב\|יקריב\|מקריב\|הקריבו\|מקריבים\|קרבן\|קורבן\|קרבנות)(?![א-ת])` | `šipant\|šipand\|siskur\|sískur\|šipanz\|šippan\|šippaz\|\bbal\b` | `הקריב` only for *šipant-* (SISKUR = `טקס`) |
@@ -584,7 +584,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:בן חורין\|בת חורין\|בני חורין\|בנות חורין)(?![א-ת])` | `ellu\|elletu\|el-lum\|el-li\|el-le\|araw\|arauw\|\bfrei\b` | `בן חורין` only for *ELLUM* / *arawanni-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:חטא\|חוטא\|חוטאת\|יחטא\|חטאו\|חטאת)(?![א-ת])` | `wašt\|wašt=\|ušt[uú]l\|freveln\|sünde\|wašd\|ušd[uú]l\|wa-aš-du` | `חטא` only for *wašta-* / *waštul* |
 | `(?<![א-ת])(?!ו?העבירה(?![א-ת]))ו?(?:ש\|כש)?[בלהמכ]?(?:עברה\|עבירה\|עברות)(?![א-ת])` | `ḫar[aā]t\|ḫaratar` | `עברה` only for *ḫaratar* (*ḫarātar* with ā: 2026-12-22) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שבועה\|שבועות\|נשבע\|ישבע\|יישבע\|נשבעו)(?![א-ת])` | `ling[aā]\|linki\|link\|nīš\|\bniš\b\|ni-iš\|ni-eš\|mam[iī]t\|\beid\b\|nam\.érin\|ḫaš+i[gk]` | `שבועה` only for *lingai-* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שבועה\|שבועות\|נשבע\|ישבע\|יישבע\|נשבעו)(?![א-ת])` | `ling[aā]\|linki\|link\|nīš\|\bniš\b\|ni-iš\|ni-eš\|mam[iī]t\|\beid\b\|nam\.érin\|ḫaš+i[gk]\|n[eé]-eš\|ni-ìš\|ma-m[iìe]\|\ble-?e?n-?[kg]` | `שבועה` only for *lingai-* |
 
 ### H5. Formulas (machine-read; both corpora)
 | F | Composite (regex, flat) | Hebrew (regex on the unvocalized line without punctuation) | Note |
@@ -689,3 +689,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 **2026-12-23 harmonization (after Round 12):** *uzzatu* `זעם` (was `עברה`, *libbātu*'s word), singular in Hebrew: LH epilogue 3546′–3547′ `בזעמה / הגדול` (`reports/round-12/harmonization-batch-A.md`).
 
 **2026-12-25 harmonization (after Round 13):** *in-dub-ba* `תל־הגבול` (was `התחום`; as the texts of Lagaš): Lipit-Ištar 14. Kept by sense: *su* `יחליף` in LI and UN (= *riābu*). `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": LH 1767′, 3424′, 3593′ (`reports/round-13/harmonization-batch-S.md`).
+
+**2026-12-26 harmonization (after Round 14):** *zammurai-* `פגע(?) ב־` (was `בזז(?)`): IN 11.7, 18.19, as MI 6.2 (`../reports/round-14/harmonization-batch-H.md`).

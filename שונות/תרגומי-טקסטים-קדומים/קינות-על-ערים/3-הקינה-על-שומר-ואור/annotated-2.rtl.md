@@ -921,15 +921,15 @@
 
 ### 412A
 `{ĝiš}ĝišnimbar-gin₇ gu₂-gur₅-ru ba-ab-dug₄ teš₂-bi ba-ra-an-kad₄`
-> כתמר – נגזם; יחד נאגד.
+> כדקל – נגזם; יחד נאגד.
 - **פירוק:** כשורה 195 (`gu₂-gur₅-ru` במקום `gu₂-guru₅`).
 - **תרגומים:** ETCSL: "They were cut down as date palms and were tied together" (תוספת של כתב יד אחד) – כמונו.
 - **הערות:** זהה ל־195 (הדוכן של ננה).
 
 ### 413
 `{ĝiš}ĝišnimbar urud niĝ₂ kalag-ga a₂ nam-ur-saĝ-ĝa₂`
-> התמרים – נחושת, דבר חזק, זרוע הגבורה –
-- **פירוק:** `{ĝiš}ĝišnimbar` – "תמר"; `urud` – "נחושת"; `niĝ₂ kalag-ga` – "דבר חזק"; `a₂ nam-ur-saĝ-ĝa₂` – "זרוע הגבורה" (ORACC `{~,ŋu.ak}`).
+> הדקלים – נחושת, דבר חזק, זרוע הגבורה –
+- **פירוק:** `{ĝiš}ĝišnimbar` – "דקל"; `urud` – "נחושת"; `niĝ₂ kalag-ga` – "דבר חזק"; `a₂ nam-ur-saĝ-ĝa₂` – "זרוע הגבורה" (ORACC `{~,ŋu.ak}`).
 - **תרגומים:** ETCSL: "The palm-trees, strong as mighty copper, the heroic strength" – כמונו.
 - **הערות:** *urud* = `נְחֹשֶׁת` (ההכרעה הכללית).
 

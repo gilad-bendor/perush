@@ -249,8 +249,8 @@
 
 ### 43
 `{urud}kiĝ₂-tur-re e₂ im-mi-i-i`
-> הַקִּינְטוּר *מעלה (בשבח) את הבית*,
-- **פירוק:** `{urud}kiĝ₂-tur-re` – kiĝtur "instrument", כלי נחושת ("הקינטור"); `e₂ im-mi-i-i` – i "להוציא, להעלות", כמו "שבח יעלה" ב־93: ניתוח שלנו ("מעלה את הבית"); ETCSL: "praised the temple".
+> הַקִּיגְטוּר *מעלה (בשבח) את הבית*,
+- **פירוק:** `{urud}kiĝ₂-tur-re` – kiĝtur "instrument", כלי נחושת ("הקיגטור"); `e₂ im-mi-i-i` – i "להוציא, להעלות", כמו "שבח יעלה" ב־93: ניתוח שלנו ("מעלה את הבית"); ETCSL: "praised the temple".
 
 ### 44
 `a₂ taraḫ nar gal-e šu mu-na-ab-tag-ge`

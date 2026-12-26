@@ -43,6 +43,7 @@ verify checks, per file:
 Exit code 1 on any error of 1–7.
 """
 import difflib
+import functools
 import glob
 import os
 import re
@@ -52,6 +53,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import aed2md  # noqa: E402
+sys.path.insert(0, HERE)
+import ebers_tables  # noqa: E402
 
 AED = os.path.join(ROOT, "sources", "AED-TEI")
 MT_TSV = os.path.join(ROOT, "sources", "El-Hawary-2010--Wortschoepfung--OBO-243", "memphite-transliteration.tsv")
@@ -97,7 +100,10 @@ P29 = "29-סיפורי-הממלכה-החדשה"
 P30 = "30-מסע-ון-אמון"
 P31 = "31-קרב-קדש"
 P32 = "32-מכתבו-של-חורי"
-PROJECTS = (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31, P32)
+# Round 14 run 1: papyrus Ebers (renderings §19); its base table and composed entries: ebers_tables.py
+P33 = ebers_tables.P33
+PROJECTS = (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31, P32, P33)
+EBERS = {f"EB{i}" for i in range(1, 13)}   # Round 14 run 1: papyrus Ebers (renderings §19)
 INSTR = {"KG", "PH", "AH", "KH", "NH", "AD", "AN", "NF", "KP"}   # Round 9 run 4: the Instructions (renderings §14)
 DISC = {"PE", "BA", "IP"}   # Round 10 run 3: the discourses (renderings §15)
 LETTERS = {"LR1", "LR2", "LR3"}   # Round 10 run 3: the Late Ramesside Letters (renderings §15)
@@ -592,6 +598,14 @@ UNITS.update({
     "HO1": (P32, "מכתבו של חורי, חלק א", "aed-MX", None, None),
     "HO2": (P32, "מכתבו של חורי, חלק ב", "aed-MX", None, None),
 })
+for _k, _t in {
+        "EB1": "מתכונים 1–103: לחשי הפתיחה, הבטן", "EB2": "מתכונים 104–187: משחות, האחוריים, הבטן והחזה",
+        "EB3": "מתכונים 188–241: פי־הלב, הלבב והעָאַע", "EB4": "מתכונים 242–335: תרופות האלים, הראש, השתן, הלב, השיעול",
+        "EB5": "מתכונים 336–436: העיניים, הנשיכות", "EB6": "מתכונים 437–555: השיער, הכבד, הכוויות, הפצעים",
+        "EB7": "מתכונים 556–626: הנפיחויות, הברך, הרגל והאצבעות", "EB8": "מתכונים 627–704: הגידים, הלשון",
+        "EB9": "מתכונים 705–782: העור, השיניים, האוזן והאף", "EB10": "מתכונים 783–853: הנשים, הבית",
+        "EB11": "מתכונים 854–856: סוד הרופא: הלבב והגידים", "EB12": "מתכונים 857–877: הגידולים; לוח השנה"}.items():
+    UNITS[_k] = (P33, _t, "aed-EB", None, None)
 PROJECT_TITLES = {P1: "מוסר אמנמופה", P2: "בריאת העולם במצרים: מריכרע, התאולוגיה של מֹף, טקסטי הפירמידות",
                   P3: "ספר הפרה השמימית", P4: "מעשה בשני האחים", P5: "סיפורי פפירוס וסטקר",
                   P6: "ספר המתים של נוּ", P9: "המוסר למריכרע", P7: "סיפור סינוהה", P8: "סיפור המלח הנטרף",
@@ -604,7 +618,7 @@ PROJECT_TITLES = {P1: "מוסר אמנמופה", P2: "בריאת העולם במ
                   P24: "שירי האהבה של מצרים", P25: "שירי הנוגנים בנבל", P26: "פפירוס צ׳סטר ביטי 4",
                   P27: "הימנוני האטון",
                   P28: "מריבת חורוס וסת", P29: "סיפורים מן הממלכה החדשה", P30: "מסע ון־אמון",
-                  P31: "קרב קדש", P32: "מכתבו של חורי"}
+                  P31: "קרב קדש", P32: "מכתבו של חורי", P33: "פפירוס אֶבֶּרְס"}
 # the variant witnesses a translator consults (printed by `data KEY --wit`)
 WITNESSES = {
     "AM": ["Amenemope--tLouvre-E-17173/J54RCGRIM5CYLB5T27RUS5G7D4.xml", "Amenemope--oKairo-SR-1840/WWBWAINUHFAXBCPM4JT7CR4EZA.xml",
@@ -678,7 +692,9 @@ def rows(key):
         return _DATA[key]
     proj, title, kind, f, sel = UNITS[key]
     out = []
-    if kind == "tsv":
+    if kind == "aed-EB":
+        out = ebers_tables.eb_rows(key, functools.cache(lambda f: _aed_flat(os.path.join(AED, f))))
+    elif kind == "tsv":
         if not os.path.exists(MT_TSV):
             sys.exit(f"missing {MT_TSV}")
         for l in open(MT_TSV, encoding="utf-8"):
@@ -890,7 +906,7 @@ def row(key, lab):
 
 def plain_src(t):
     """A base line without bracket marks: for comparisons and licences."""
-    t = re.sub(r"\{[^}]*\}", "", t or "")
+    t = re.sub(r"\{[^}]*\}|‹[^›]*›", "", t or "")   # ‹n,m›: the papyrus line that begins here (Ebers)
     t = re.sub(r"[\[\]⸢⸣⟨⟩()?]", "", t)
     t = t.replace("…", " ").replace(" / ", " ").replace(" | ", " ")
     return re.sub(r"\s+", " ", t).strip()
@@ -1007,7 +1023,7 @@ RESERVED = [
     (W + alt("רקיע", "הרקיע", "רקיעים") + E, None, "p.t = שָׁמַיִם; רָקִיעַ never"),
     (W + alt("שאול", "שאולה") + E, None, "dwꜣ.t = הַדּוּאַת (transliterated); שְׁאוֹל never"),
     (W + alt("מבול", "המבול") + E, None, "no flood in these texts: מַבּוּל never"),
-    (W + alt("שבת", "השבת", "שבתו", "שביתה", "וישבות", "שבתה", "שבות") + E, None, "the root שבת never (Gen 2:2–3): ḥtp = נָח (Ex 20:11 `וַיָּנַח`)"),
+    (W + alt("שבת", "השבת", "שבתו", "שביתה", "וישבות", "שבתה", "שבות") + E, r"\bšb,t|\bšbb,t|wꜣ?~?šb,t", "the root שבת never (Gen 2:2–3): ḥtp = נָח (Ex 20:11 `וַיָּנַח`)"),
     (W + alt("נשמה", "נשמת", "נשמתו", "נשמות") + E, r"nšm,t|nšm\.t", "ṯꜣw = רוּחַ (the dossier's E130); נְשָׁמָה never (Gen 2:7 in the apparatus)"),
     (W + alt("נחם", "ניחם", "נחמתי", "וינחם", "נחמה", "התנחם", "נחמו") + E, None, "the root נחם never (Gen 6:6–7): no Egyptian word for 'regret' in the Cow"),
     (W + alt("התעצב", "ויתעצב", "עצב", "עצבון", "עיצבון", "תתעצב", "יתעצב", "מתעצב", "נעצב", "עצוב") + E, None, "עצב never (Gen 6:6, 3:16–17)"),
@@ -1027,18 +1043,18 @@ RESERVED = [
     (W + alt("השיג", "תשיג", "ישיג", "אשיג", "השיגו", "משיג") + E, r"pḥ", "השיג (נשג 'reach') only for pḥ 'reach' (MK E138, HC 29); it shares the letters of the reserved הִסִּיג"),
     (W + alt("אלמנה", "אלמנות", "אלמנת", "האלמנה", "אלמנתו") + E, r"ḫꜣr|ḫꜣrj|ḫꜣ\(rj\)|ḫꜣrt", "אַלְמָנָה only for ḫꜣr.t [equivalent Prov 23:10 (the emendation `גבול אלמנה`), Deut 24:19–21]"),
     (W + alt("יתום", "יתומים", "היתום", "יתומה", "יתומי") + E, r"\btfn|tfn,t|tfn\.t", "יָתוֹם only for the PT word tfn 'orphan' (Round 8 run 1; Ps 82:3); else never: nmḥ = דַּל (Late Egyptian 'poor man'; Prov 23:10 `יְתוֹמִים` in the apparatus)"),
-    (W + alt("איפה", "האיפה", "איפות", "איפת", "ואיפה") + E, r"jp,t|jp\.t|\bjpt|jp\b|jpy-s,t|jpj-s,t", "אֵיפָה only for jp.t (the oipe) [cognate: an Egyptian loanword, Deut 25:14–15, Lev 19:36, Prov 20:10]"),
+    (W + alt("איפה", "האיפה", "איפות", "איפת", "ואיפה") + E, r"jp,t|jp\.t|\bjpt|jp\b|jpy-s,t|jpj-s,t|\b1/(?:4|8|16|32|64)\b", "אֵיפָה only for jp.t (the oipe) [cognate: an Egyptian loanword, Deut 25:14–15, Lev 19:36, Prov 20:10]"),
     (W + alt("פלס", "הפלס", "פלסים") + E, r"jws|jwsw|jws,w|jwsꜣ|ꜣwsw", "פֶּלֶס only for jws(w) 'the hand-balance' [equivalent Prov 16:11, Isa 40:12]"),
     (W + alt("מאזנים", "מאזני", "המאזנים", "מאזניו", "מאזניים") + E, r"mḫꜣ|mḫꜣy|mḫꜣ,t|mḫꜣ\(y\)|mꜥḫꜣ|tla74300", "מֹאזְנַיִם only for mḫꜣ.t 'the balance' [equivalent Lev 19:36, Prov 16:11, 11:1]"),
     (W + alt("שחד", "השחד", "שוחד") + E, None, "שֹׁחַד never: fqꜣ 'reward' = שָׂכָר (Ex 23:8, Deut 16:19 in the apparatus)"),
-    (W + alt("עור", "עיוור", "עוור", "העור", "העיוור", "העוור", "עורים", "עיוורים", "עוורים") + E, r"kꜣmn|kꜣmꜣn|špw|šp\.w|\bšp\b|tla153620|bꜣk|jnm|dḥr|mskꜣ|tla123140|ḫꜥr|tla600161", "עִוֵּר (and `עוֹר` 'skin': jnm, dḥr) only for kꜣmn 'blind' [equivalent Lev 19:14, Deut 27:18]"),
+    (W + alt("עור", "עיוור", "עוור", "העור", "העיוור", "העוור", "עורים", "עיוורים", "עוורים") + E, r"kꜣmn|kꜣmꜣn|špw|šp\.w|\bšp\b|tla153620|bꜣk|jnm|dḥr|msq|ḏḥꜥ|mskꜣ|tla123140|ḫꜥr|tla600161", "עִוֵּר (and `עוֹר` 'skin': jnm, dḥr) only for kꜣmn 'blind' [equivalent Lev 19:14, Deut 27:18]"),
     (W + alt("פסח", "הפסח", "פסחים", "פיסח") + E, r"qbqb", "פִּסֵּחַ only for qbqb 'lame' [equivalent Lev 21:18]"),
     (W + alt("גר", "הגר", "גרים", "לגר", "גרך") + E, None, "גֵּר never (Amenemope's stranger ḏrjḏrj = נָכְרִי; Deut 24:19 in the apparatus)"),
     (W + alt("גואל", "גאל", "גואלו", "גואלם", "הגואל", "גואלי", "גאלם") + E, None, "גֹּאֵל never (the wisdom corpus's reservation; Prov 23:11 in the apparatus)"),
     (W + alt("מוסר", "המוסר", "מוסרי", "מוסרו") + E, r"sbꜣ|sbꜣ,yt|sbꜣyt|sbꜣ,y\(t\)|sbꜣ\.yt|sbꜣ,tj|tla854525", "מוּסָר only for sbꜣ.yt [equivalent Prov 1:8, 23:12]"),
-    (W + alt("שלושים", "שלשים", "שלישים", "השלושים", "השלשים") + E, r"\b\d?3\d\b|mꜥbꜣ|mꜥbꜣ,yt", "שְׁלֹשִׁים only for the number 30 / the Thirty (Prov 22:20)"),
+    (W + alt("שלושים", "שלשים", "שלישים", "השלושים", "השלשים") + E, r"\b\d?3\d\b|mꜥbꜣ|mꜥbꜣ,yt|rʾ,wj", "שְׁלֹשִׁים only for the number 30 / the Thirty (Prov 22:20)"),
     (W + r"(?<!ל)" + alt("חם", "החם", "חמים", "החמים", "חמם") + E,  # (?<!ל): `לחם` "bread" (+ prefixes) is not the hot man (AM 5.5)
-     r"šmm|šmw|\bšm\b|šmmt|srf|(?<![\w,.-])ḫm(?![\w,-])|-ḫm\b", "the hot man (and the place name Ḫm, Letopolis `חֶם`: BD): pꜣ šmm = הַחַם (always vocalized: Ham, Gen 9:18)"),
+     r"šmm|šmw|\bšm\b|šmmt|srf|\bḥmm|tla854574|šmꜣ~m|tla154890|(?<![\w,.-])ḫm(?![\w,-])|-ḫm\b", "the hot man (and the place name Ḫm, Letopolis `חֶם`: BD): pꜣ šmm = הַחַם (always vocalized: Ham, Gen 9:18)"),
     (W + alt("כסיל", "הכסיל", "כסילים", "אויל", "האויל", "אוילים", "נבל", "הנבל") + E, r"wḫꜣ|\bḫm\b|ḫm,w|\bbn,t\b|\bbn\(,t\)|bn,\(t\)|tla54650", "the fool words of Proverbs only for the Egyptian fool words: wḫꜣ = כְּסִיל, ḫm 'the ignorant' = הַבּוּר? (renderings §4.3)"),
     # --- Egyptian loanwords in Hebrew (renderings §4.2): only for their Egyptian source ---
     (W + alt("תבה", "תיבה", "התבה", "התיבה", "תבת", "תיבת", "תבתו", "תיבתו", "תבתך", "תיבתך") + E, r"ḏbꜣ|ḏb\(ꜣ\)|ḏbꜣ,t|ṯbt|db\.t|\btbhꜣ?\b|tla170740", "תֵּבָה only for ḏbꜣ.t 'chest, coffin' [cognate: Egyptian loanword, Gen 6:14, Ex 2:3]"),
@@ -1047,15 +1063,15 @@ RESERVED = [
     (W + alt("אחו", "האחו", "באחו") + E, r"ꜣḫ\b|ꜣḫ,w|ꜣḫ-w|ꜣḫw|bꜣẖ|bꜣḫ", "אָחוּ only (the place Bꜣẖ.w `בָּאחוּ` licensed: BD 108, 125) for ꜣḫ(w) 'reed meadow' [cognate: loanword, Gen 41:2]"),
     (W + alt("פרעה", "פרעו", "לפרעה", "הפרעה") + E, r"pr-ꜥꜣ|pr-ꜥꜣ", "פַּרְעֹה only for pr-ꜥꜣ 'the Great House' [cognate]; nsw = מֶלֶךְ, ḥm=f = הוֹד מַלְכוּתוֹ"),
     (W + alt("חרטם", "חרטמים", "החרטם", "החרטמים", "חרטמי") + E, r"ḥr,j-tp|ḥry-tp|ḥr\(,j\)-tp|ḥrj-tp", "חַרְטֹם only for ḥry-tp [cognate: loanword, Gen 41:8, Ex 7:11]"),
-    (W + alt("שש", "השש", "בשש") + E, r"gmgm|šs\b|šs,w|\bšsr|\bsšr|šsꜣ|(?<![\w,.])1?6(?![\w,.])|\bsjs\b|sjsw", "שֵׁשׁ 'linen' only for šs [cognate] (always vocalized: 'six'); the number six licensed by `6` / sjs (Round 10 run 3)"),
+    (W + alt("שש", "השש", "בשש") + E, r"\bšš\b|gmgm|šs\b|šs,w|\bšsr|\bsšr|šsꜣ|(?<![\w,.])1?6(?![\w,.])|\bsjs\b|sjsw", "שֵׁשׁ 'linen' only for šs [cognate] (always vocalized: 'six'); the number six licensed by `6` / sjs (Round 10 run 3)"),
     (W + alt("קסת", "הקסת") + E, r"gstj|gst", "קֶסֶת only for gstj 'the scribe's palette' [cognate: loanword, Ezek 9:2]"),
-    (W + alt("טבעת", "הטבעת", "טבעות", "טבעתו") + E, r"ḏbꜥ,t|ḏbꜥ\.t|ḏbꜥt|ḫtm", "טַבַּעַת only for ḏbꜥ.t 'seal' [cognate: loanword, Gen 41:42]; ḏbꜥ 'finger' = אֶצְבַּע"),
-    (W + alt("חותם", "החותם", "חתם", "חתום", "חתומה", "נחתם", "חותמו") + E, r"ḫtm|ḫtm,w|ḫtm\.t|tla121690", "the root חתם only for ḫtm 'seal' [cognate: loanword, Gen 38:18]"),
-    (W + alt("שיטה", "שיטים", "עצי שיטים") + E, r"šnḏ|šnḏ,t|tla156510\b", "שִׁטָּה only for šnḏ.t 'acacia' [cognate: loanword, Ex 25:5]"),
+    (W + alt("טבעת", "הטבעת", "טבעות", "טבעתו") + E, r"ḏbꜥ,t|ḏbꜥ\.t|ḏbꜥt|ḫtm|pḥ,wyt|pḥ,yt|pḥ,tj|tla61520", "טַבַּעַת only for ḏbꜥ.t 'seal' [cognate: loanword, Gen 41:42]; ḏbꜥ 'finger' = אֶצְבַּע"),
+    (W + alt("חותם", "החותם", "חתם", "חתום", "חתומה", "נחתם", "חותמו") + E, r"ḫtm|ḫtm,w|ḫtm\.t|tla121690|\bḥtm", "the root חתם only for ḫtm 'seal' [cognate: loanword, Gen 38:18]"),
+    (W + alt("שיטה", "שיטים", "עצי שיטים") + E, r"šnḏ|šnḏ,t|šnd,t|tla156510\b", "שִׁטָּה only for šnḏ.t 'acacia' [cognate: loanword, Ex 25:5]"),
     (W + alt("קוף", "קופים", "הקוף", "הקופים") + E, r"\bgf\b|gjf|gfj|gfn|gwf|gꜣf|gfw|ꜥnꜥn", "קוֹף only for gf [cognate: loanword, 1 Kgs 10:22]; the baboon jꜥnꜥ = בַּבּוּן"),
     (W + alt("כתם", "הכתם", "כתמים") + E, r"ktm|kꜣ~tj~mt", "כֶּתֶם 'fine gold' only for ktm.t [cognate: loanword, Job 28:16, Lam 4:1] (AM 18.12)"),
     (W + alt("שושן", "השושן", "שושנים", "שושנה", "השושנה", "שושנת", "שושני") + E, r"zšn|sšn|zššn|sššn|s~jrʾ~pw|tla139370\b", "שׁוֹשָׁן / שׁוֹשַׁנָּה only for zšn 'lotus' [cognate: loanword, Song 2:1–2, 1 Kgs 7:19] (NU5)"),
-    (W + alt("הין", "ההין", "הינים") + E, r"hnw|hn,w|hjn|hꜣn|tla98500", "הִין only for hnw 'the hin measure' [cognate: Egyptian loanword, Ex 29:40] (Round 10 run 3)"),
+    (W + alt("הין", "ההין", "הינים") + E, r"hnw|hn,w|hjn|hꜣn|hj~nw|\bhn\b|tla98500", "הִין only for hnw 'the hin measure' [cognate: Egyptian loanword, Ex 29:40] (Round 10 run 3)"),
     (W + alt("זרת", "הזרת", "בזרת") + E, None, "זֶרֶת never: ḏr.t 'hand' = יָד"),
     # --- other corpora's reservations, carried over for safety ---
     (W + alt("צדק", "צדיק", "צדקה", "הצדיק", "הצדק", "צדקתו", "צדיקים") + E, None, "צֶדֶק / צַדִּיק never: mꜣꜥ.t = אֱמֶת, mꜣꜥ-ḫrw = אֲמִתִּי־קוֹל (renderings §4.1)"),
@@ -1097,7 +1113,7 @@ RESERVED = [
     # the serpent (the dossier rule: `נָחָשׁ` the comparison word for every culture's serpent)
     # the Pyramid Texts of Unas (renderings §13.5; Round 8 run 1): the ladder of Gen 28:12 only for mꜣq.t; the
     # seraphim / the bronze serpent never; the angels never (the netherworld corpus's reservation)
-    (W + alt("נתר", "הנתר", "בנתר") + E, r"nṯr,j|nṯr\(,j\)|nṯrj|tla90510", "נֶתֶר only for nṯr.j 'natron' [cognate: loanword, Jer 2:22]; the whole corpus since the 2026-11-15 harmonization (bd = בֹּרִית, ḥzmn = נתרון)"),
+    (W + alt("נתר", "הנתר", "בנתר") + E, r"\bntr\b|nṯr,j|nṯr\(,j\)|nṯrj|tla90510", "נֶתֶר only for nṯr.j 'natron' [cognate: loanword, Jer 2:22]; the whole corpus since the 2026-11-15 harmonization (bd = בֹּרִית, ḥzmn = נתרון)"),
     (W + alt("סולם", "הסולם", "סולמות", "בסולם", "סולמו") + E, r"mꜣq,t|mꜣq\.t|mꜣqt|tla67390", "סֻלָּם only for mꜣq.t 'ladder' [equivalent Gen 28:12]", UNAS),
     # --- the Instructions (renderings §14; Round 9 run 4): Proverbs', Qohelet's and the prophets' own words ---
     (W + alt("זר", "זרה", "זרים", "זרות", "הזר", "הזרה", "הזרים", "מזרה") + E, r"mꜣḥ|ḫpp", "זָר / זָרָה never (Prov 2:16, 5:3, 7:5 `אִשָּׁה זָרָה`): ḏrḏr = `נָכְרִי` (corpus), rwtj = `חוּץ` (§14.3)", WISE),
@@ -1144,6 +1160,17 @@ RESERVED = [
     (W + alt("שרף", "שרפים", "השרף", "השרפים", "שרפי") + E, None, "שָׂרָף never (Num 21:6–8, Isa 6:2, 14:29, 30:6): the serpent words by their own sense", UNAS),
     (W + alt("מלאך", "מלאכים", "המלאך", "המלאכים", "מלאכי", "מלאכיו") + E, None, "מַלְאָךְ never (Gen 28:12; the netherworld corpus's reservation): wpw.tj = שָׁלִיחַ", UNAS),
     (W + alt("נחש", "נחשים", "הנחש", "הנחשים", "נחשי", "נחשה") + E, r"ḥfꜣ|ḥfꜣw|ḥfꜣ,w|ḥfy|ḥfj|ꜥꜣpp|ḏdf|nḥꜣ|nꜣw|ꜥpp|sꜣ-tꜣ|zꜣ-tꜣ|ḏd\b|ḏd,t|ꜥrꜥr|tla104390", "נָחָשׁ only for a serpent word (ḥfꜣw …) [equivalent Gen 3:1, Ex 7:9–12]", TALES),
+    # --- papyrus Ebers (Round 14 run 1, §19.5): Leviticus 13–15's and the Torah's own words for sickness, and every modern
+    # diagnosis: never; an Egyptian illness is translated where its name is transparent, transcribed where it is not ---
+    (W + alt("צרעת", "מצורע", "מצורעת", "נגע", "הנגע", "נגעים", "שאת", "ספחת", "מספחת", "בהרת", "שחין", "מכוה", "מכווה", "נתק", "בוהק", "זוב", "זב", "זבה", "נידה",
+              "נדה", "קרחת", "גבחת", "צרבת", "ילפת", "גרב", "יבלת", "מרוח אשך") + E, None, "Leviticus 13–15, 21's words of impurity never (§19.5): the note compares", EBERS),
+    (W + alt("טמא", "טמאה", "טומאה", "טמאים", "טהרה") + E, r"ꜥmꜥm|ꜥb\b|ꜥb,w", "טמא only for ꜥmꜥm (Piye's word) and ꜥb.w (§16.6, §19.5)", EBERS),
+    (W + alt("שחפת", "קדחת", "דלקת", "חרחור", "שדפון", "שידפון", "ירקון", "עפולים", "טחורים", "אבעבועות", "דבר כבד", "מגפה", "מכה", "מכות") + E, None,
+     "the sicknesses of Deut 28 and the plagues never (§19.5)", EBERS),
+    (W + alt("סרטן", "סוכרת", "סכרת", "אסתמה", "זיהום", "חיידק", "חיידקים", "גלאוקומה", "ברקית", "קטרקט", "ירוד", "כיב", "אקזמה", "שיגרון", "דיזנטריה", "בילהרציה", "גרענת",
+              "טרכומה", "התקף לב", "שבץ", "אבחנה", "אבחון", "תסמין", "תסמינים", "סימפטום", "גנגרנה", "נמק", "דיכאון", "וירוס", "אנטיביוטיקה") + E, None,
+     "no modern diagnosis or medical term in a line (§19.5)", EBERS),
+    (W + alt("ארור", "ארורה", "מארה", "קללה", "כפר", "כיפר", "כפרה") + E, None, "the Torah's curse and atonement never (§19.5)", EBERS),
 ]
 
 V = NIQ
@@ -1152,6 +1179,23 @@ RE_ = rf"(?![{V}א-ת])"
 # (regex on the RAW line; condition regex on the licence text: if it matches, the unvocalized string is an error;
 # None = always), why. Renderings §5.3 "Always vocalized".
 TRAPS = [
+    (RW + r"(?:בטל|טל)" + RE_, r"jꜣd,t", "the dew must be vocalized בַּטַּל / טַל ('null': §19.5)", EBERS),
+    (RW + r"(?:חלב)" + RE_, r"^(?!.*(?:jrt,t|smj)).*\bꜥ[dḏ]\b", "fat ꜥd must be vocalized חֵלֶב ('milk': §19.5)", EBERS),
+    (RW + r"(?:שכר|השכר)" + RE_, r"ḥnq,t", "beer must be vocalized שֵׁכָר ('wages': §19.5)", EBERS),
+    (RW + r"(?:שיבה|השיבה)" + RE_, r"skm", "greying must be vocalized שֵׂיבָה ('return': §19.5)", EBERS),
+    (RW + r"(?:לכחול|כחול)" + RE_, r"sdm", "painting the eyes: לִכְחֹל ('to the blue': §19.5)", EBERS),
+    # what the reviewers and the last readers of Ebers heard wrongly (§19.6 items 4–10), each in the bare form
+    (RW + r"(?:בריאות)" + RE_, r"zmꜣ", "the lungs must be vocalized רֵיאוֹת (ברֵיאוֹת: 'health')", EBERS),
+    (rf"(?<![{V}א-ת])[בכ]?מי (?!ש)", r"\bmw\b", "water before a noun must be vocalized מֵי ('who')", EBERS),
+    (rf"(?<![{V}א-ת])(?:בדוק|מימי|הותר|הותרת)" + RE_, r"šs-mꜣꜥ|nḏꜣḏꜣ|wḥꜥ", "vocalize בָּדוּק, מֵימִי, הוּתַּר ('check!', 'since', 'was permitted')", EBERS),
+    (RW + r"(?:השד|שד)" + RE_, r"mnḏ|mnd", "the breast must be vocalized שַׁד ('demon')", EBERS),
+    (RW + r"(?:עובר)" + RE_, r"wn,?\.?w", "the foetus must be vocalized עוּבָּר ('passer-by')", EBERS),
+    (rf"(?<![{V}א-ת])(?:על פי־|לפי־הלב|חולי ה)", None, "heard as 'according to' / 'the patients of': מעל פי־, חֳלִי", EBERS),
+    (RW + r"(?:מידי|אוכל־הדם|האוכל|ביצה|הביצה|אנסת|שוק|השוק|דוד|הגדה|כעור|הלשד|עוקץ)" + RE_, None,
+     "always vocalized in Ebers: מִידֵי, אוֹכֵל־הדם, הָאוֹכֵל, בִּיצָּה, אִנְסֶת, שׁוֹק, דּוּד, הַגָּדָה, כְּעוֹר, הַלְּשַׁד, עוֹקֵץ", EBERS),
+    (RW + r"(?:התקשר|התקשרה|לברך|לבלילה|חמימות|הונעם|יונעם|שיונעם|החוזים|עישון|העוקצן|חקור|המהווה|להוות|נהדרת|החיאת|נוהל|הנוהל|מדרבנים)" + RE_, None,
+     "heard as something else in Ebers ('phoned', 'to bless', 'for the night' …): §19.6", EBERS),
+    (rf"(?<![{V}א-ת])(?:[ובלמהכש][{V}]*)?(?:דֶּגֶם|מוּת|חֶרוּת|חֶנוּת|כָּאכָּא|עָרֶק|עץ־אִימָא)(?![{V}א-ת־])", None, "a transcription heard as a Hebrew word: §19.6 item 5", EBERS),
     (RW + r"(?:נבל)" + RE_, r"\bbn,t\b|bn,\(t\)|tla54650", "the harp bn.t must be vocalized נֵבֶל ('scoundrel', 'withered': §17.7)"),
     (RW + r"(?:שר)" + RE_, r"\bḥs\b|\bḥsi̯|\bḥsj|tla109390|tla109430", "'sings' (ḥs) / 'official' (sr): vocalize שָׁר / שַׂר (§17.3)", RUN12),
     (RW + r"(?:חתי)" + RE_, r"ḫt\b|ḫt\]|ḫtꜣ", "Hatti must be vocalized חַתִּי (§18.2)", RUN13),
@@ -1269,7 +1313,7 @@ def check_line(key, lab, heb, body, fixed, out):
             bad += 1
     for ent in FORMULAS:
         srx, hrx, what = ent[:3]
-        if len(ent) > 3 and key not in ent[3]:
+        if len(ent) > 3 and key not in ent[3] or key in EBERS and what.startswith("ꜣḫ X r Y"):   # Ebers: ꜣḫ "effective" + r + infinitive
             continue
         if re.search(srx, src) and not re.search(hrx, nopunct(plain)):
             if "[סטייה מן הנוסחה" in body:
@@ -1417,7 +1461,7 @@ def verify(keys, strict=False):
         if [x for x in seq if x in ordr] != [x for x in ordr if x in heb]:
             print(f"{key}: entries out of the base's order")
             bad += 1
-        msgs = []
+        msgs, undrafted = [], []
         for k in seq:
             if not heb[k].strip():
                 print(f"{key} {k}: empty '>' line")
@@ -1434,8 +1478,19 @@ def verify(keys, strict=False):
                 print(f"{key} {k}: source line differs from the base\n    A: {s}\n    B: `{r['text']}`")
                 bad += 1
             bad += check_line(key, k, heb[k], body.get(k, ""), fixed, msgs)
+            if key in EBERS and heb[k] == "…" and not body.get(k, "").count("- **"):
+                undrafted.append(k)
+            if key in EBERS and r and ebers_tables.MARK in body.get(k, ""):   # composed: the tables decide the Hebrew
+                want = ebers_tables.compose(r)
+                if want != heb[k]:
+                    print(f"{key} {k}: the tables give another Hebrew (change the table, or add the entry to exceptions.tsv)\n"
+                          f"    A: {heb[k]}\n    T: {want}")
+                    bad += 1
         for m in msgs:
             print(m)
+        if undrafted:   # Ebers: running entries still `> …`
+            print(f"{key}: {'' if strict else 'note: '}{len(undrafted)} running entries not yet drafted: {undrafted[0]} … {undrafted[-1]}")
+            bad += strict
         if key == "WE":
             bad += check_dossier_wc(heb, body)
         if key == "MK":   # Merikare E 130–136: the fifth-day dossier's excerpt (MK), identical to project 2's
@@ -1638,6 +1693,8 @@ def cmd_tr(key, a=None, b=None):
         fs = tuple(dict.fromkeys(f"{LR_DIR}/{r['tid']}.xml" for r in _span(key, a, b)))
     elif UNITS[key][2] == "aed-PI":
         fs = tuple(dict.fromkeys(f"{PI_DIR}/{r['tid']}.xml" for r in _span(key, a, b)))
+    elif UNITS[key][2] == "aed-EB":
+        fs = tuple(dict.fromkeys(f"{ebers_tables.EBERS_DIR}/{r['tid']}.xml" for r in _span(key, a, b)))
     elif UNITS[key][2] in ("aed-HK", "aed-MX"):
         fs = tuple(dict.fromkeys(r["tid"] + ".xml" for r in _span(key, a, b)))
     else:
@@ -1888,7 +1945,7 @@ def build_one(key):
     pdir = os.path.join(HERE, UNITS[key][0])
     ip = os.path.join(pdir, f"translation--intro-{key}.rtl.md")
     intro = open(ip, encoding="utf-8").read().rstrip("\n") if os.path.exists(ip) else f"# {UNITS[key][1]}"
-    out, notes, n = [], [], 0
+    out, notes, n, eb = [], [], 0, None
     secs = sections(key)
     for s in secs:
         if s[0] == "h":
@@ -1899,6 +1956,9 @@ def build_one(key):
                 n += 1
                 ref = f"[^{n}]"
                 notes.append(f"[^{n}]: {s[3]}")
+            if key in EBERS and out and s[1].split(".")[0] != eb:   # every recipe a paragraph
+                out.append("")
+            eb = s[1].split(".")[0]
             out.append(f"**{s[1]}** {s[2]}{ref}  ")
     head = GENERATED.format(src=f"translation--intro-{key}.rtl.md and the `## ` headings, `>` lines and `הערת שוליים` bullets of annotated-{key}.rtl.md")
     text = head + intro + "\n" + "\n".join(out) + "\n" + ("\n---\n\n" + "\n\n".join(notes) + "\n" if notes else "")
@@ -1945,7 +2005,8 @@ def build(keys=None):
         build_project(proj, ks)
         p = os.path.join(HERE, proj, "translation.rtl.md")
         comb = [l for l in open(p, encoding="utf-8").read().split("\n") if re.match(r"^\*\*[^*]+\*\* ", l)]
-        srcl = []
+        head = os.path.join(HERE, proj, "translation--head.rtl.md")   # its bold paragraphs look like numbered lines
+        srcl = [l for l in open(head, encoding="utf-8").read().split("\n") if re.match(r"^\*\*[^*]+\*\* ", l)] if os.path.exists(head) else []
         for k in ks:
             srcl += [re.sub(r"\[\^([^\]]+)\]", lambda m, k=k: f"[^{k}-{m.group(1)}]", l)
                      for l in open(translation_path(k), encoding="utf-8").read().split("\n") if re.match(r"^\*\*[^*]+\*\* ", l)]

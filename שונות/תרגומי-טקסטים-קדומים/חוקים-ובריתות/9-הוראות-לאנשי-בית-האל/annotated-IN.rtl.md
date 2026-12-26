@@ -1335,11 +1335,11 @@
 
 ### 11.7
 `{URU}ḫa-at-tu-ša-an-za-kán za-am-mu-ra-u-wa-an-zi ku-iš-ki ti-iš-ke-ez-zi`
-> (ש)מישהו בא לבזוז(?) את חתושה,
-- **פירוק:** `{URU}ḫa-at-tu-ša-an-za-kán` – Ḫattuša, acc. ("את חתושה") + =za + =kan; `za-am-mu-ra-u-wa-an-zi` – zammurai- "harm, plunder (?), insult", infinitive ("לבזוז(?)"); `ku-iš-ki` – kuiški "someone" ("(ש)מישהו"); `ti-iš-ke-ez-zi` – tiya- "step; (with infinitive) set out to", iterative pres. 3sg ("בא").
+> (ש)מישהו בא לפגוע(?) בחתושה,
+- **פירוק:** `{URU}ḫa-at-tu-ša-an-za-kán` – Ḫattuša, acc. ("בחתושה") + =za + =kan; `za-am-mu-ra-u-wa-an-zi` – zammurai- "harm, insult, plunder(?)", infinitive ("לפגוע(?)"); `ku-iš-ki` – kuiški "someone" ("(ש)מישהו"); `ti-iš-ke-ez-zi` – tiya- "step; (with infinitive) set out to", iterative pres. 3sg ("בא").
 - **נוסחים:** D {2} iv 10′ – זהה.
 - **תרגומים:** S&B 1935: «(if) anyone is about to sack (?) Hattusas».
-- **הערות:** *zammurai-* – משמעות לא ודאית ("לפגוע, לחלל, לבזוז"); לכן `(?)`. *tiya-* עם שם פועל: "לפסוע אל־, לצאת ל־" – `בא ל־` (צירוף כבול). איום האויב (הכשכים בצפון) על הבירה היה ממשי.
+- **הערות:** *zammurai-* – משמעות לא ודאית ("לפגוע, לחלל, לבזוז"); לכן `(?)`. אותו פועל נאמר על נפש האלים (18.19) ועל המלך (MI 6.2), ו"פגע ב־" מתאים לשלושתם. *tiya-* עם שם פועל: "לפסוע אל־, לצאת ל־" – `בא ל־` (צירוף כבול). איום האויב (הכשכים בצפון) על הבירה היה ממשי.
 
 ### 11.8
 `na-an a-ra-aḫ-zé-na-aš BÀD-aš UL ú-wa-an-zi nu a-pu-u-uš LÚ{MEŠ}˽É DINGIR-LIM`
@@ -2124,10 +2124,10 @@
 
 ### 18.19
 `DINGIR{MEŠ}-aš-ma-wa-kán ZI-an za-am-mu-ra-a-u-e-en na-aš-ta BI-IB-RU DINGIR-LIM`
-> ואילו את נפש הָאֵלִים בזזנו(?)" – ואת בִּיבְרוּ הָאֵל
-- **פירוק:** `DINGIR{MEŠ}-aš-ma-wa-kán` – DINGIR, gen. pl. ("הָאֵלִים") + =ma ("ואילו") + =wa + =kan; `ZI-an` – ZI, acc. ("את נפש"); `za-am-mu-ra-a-u-e-en` – zammurai- "harm, plunder(?), offend", pret. 1pl ("בזזנו(?)"); `na-aš-ta` – nu + =ašta ("ו־"); `BI-IB-RU` – BIBRU "rhyton" ("את בִּיבְרוּ"); `DINGIR-LIM` – ("הָאֵל").
+> ואילו בנפש הָאֵלִים פגענו(?)" – ואת בִּיבְרוּ הָאֵל
+- **פירוק:** `DINGIR{MEŠ}-aš-ma-wa-kán` – DINGIR, gen. pl. ("הָאֵלִים") + =ma ("ואילו") + =wa + =kan; `ZI-an` – ZI, acc. ("בנפש"); `za-am-mu-ra-a-u-e-en` – zammurai- "harm, offend, plunder(?)", pret. 1pl ("פגענו(?)"); `na-aš-ta` – nu + =ašta ("ו־"); `BI-IB-RU` – BIBRU "rhyton" ("את בִּיבְרוּ"); `DINGIR-LIM` – ("הָאֵל").
 - **נוסחים:** B {2} iv 14′: `… BI-IB-RU DINGIR-LIM ZI-aš ar-ḫa e-ku-ut-te-ni` – B שומר את סוף המבחן בשורה זו.
-- **הערות:** *zammurai-* (11.7) – "לפגוע, לבזוז(?)". אחרי השבועה בא **המבחן**: שתיית הביבְּרוּ של האל (4.4).
+- **הערות:** *zammurai-* – כמו ב־11.7. אחרי השבועה בא **המבחן**: שתיית הביבְּרוּ של האל (4.4).
 
 ### 18.20
 `ZI-aš ar-ḫa e-ku-ut-te-ni nu-za ma-a-an pár-ku-wa-e-eš`

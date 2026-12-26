@@ -27152,6 +27152,739 @@
      "4b7f3b4b47eb2125209118ab846d8b4bd61bd04062b16160c151de38f70daadb"
     ]
    }
+  },
+  {
+   "id": "SEAL/Akitu-Ritual/base/",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I -B כשפים-ולחשים/rites_base.py build (Round 14 run 5)",
+   "files": {
+    "SEAL/Akitu-Ritual/base/base.tsv": [
+     84072,
+     "1093b7c0c8382b66509e89475e5dcb1df1ba98c2400a78ff41a09120c102e49a"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Akitu-Ritual/node-37757.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://seal.huji.ac.il/node/37757",
+   "note": "the akītu ritual (Round 14 run 5)",
+   "files": {
+    "SEAL/Akitu-Ritual/node-37757.html": [
+     430646,
+     "15eb2c01081fd86f22fb3eab7577c64dd3f749b883b5135505d858f3a6894c94"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Akitu-Ritual/node-37964.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://seal.huji.ac.il/node/37964",
+   "note": "the akītu ritual (Round 14 run 5)",
+   "files": {
+    "SEAL/Akitu-Ritual/node-37964.html": [
+     352764,
+     "8aae2133f269501049de1103a19848ba3fb1c2271e693081a3480eb4c79e8d9c"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Akitu-Ritual/node-38079.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://seal.huji.ac.il/node/38079",
+   "note": "the akītu ritual (Round 14 run 5)",
+   "files": {
+    "SEAL/Akitu-Ritual/node-38079.html": [
+     498231,
+     "010c2c67e05136be45cdc8b434b9a0edd7eea28df74404a148d82a359227e4d3"
+    ]
+   }
+  },
+  {
+   "id": "SEAL/Akitu-Ritual/node-39359.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://seal.huji.ac.il/node/39359",
+   "note": "the akītu ritual (Round 14 run 5)",
+   "files": {
+    "SEAL/Akitu-Ritual/node-39359.html": [
+     673246,
+     "9d71d87cab7e0278baba4124eb8837077e78ccf6f6aa5f7e0dfd26a736bf9f5d"
+    ]
+   }
+  },
+  {
+   "id": "Thureau-Dangin-1921--Rituels-accadiens/rituelsaccadiens00thuruoft_djvu.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/rituelsaccadiens00thuruoft/rituelsaccadiens00thuruoft_djvu.txt",
+   "note": "public domain, OCR (Round 14 run 5)",
+   "files": {
+    "Thureau-Dangin-1921--Rituels-accadiens/rituelsaccadiens00thuruoft_djvu.txt": [
+     324792,
+     "7af0ae837dd666cb7299836a337d50b6e1e2a4b1f3854cd23a70f400bb4ed844"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/1882_0522.559.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/1882,0522.559",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/1882_0522.559.json": [
+     215575,
+     "8a5b648eea70ce95b45976c41719de487594a70c3252c7c7c6e134d3fb27cb79"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/BM.128017.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/BM.128017",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/BM.128017.json": [
+     132907,
+     "adab18b18c58078b377c3721fde52ab3c73e609a1f73d193c4c597c1087054e0"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/BM.128119.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/BM.128119",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/BM.128119.json": [
+     36652,
+     "00ee04edc109da61b3c66a18f51125d78b890b7c75dbc39d8803f2bb1b240f1e"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/BM.134513.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/BM.134513",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/BM.134513.json": [
+     212551,
+     "cba6fd66d649023fe7cc932dbd726b9db489db61de2791e8cdd5626cf478a9f8"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/BM.36755.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/BM.36755",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/BM.36755.json": [
+     280930,
+     "c4205f01ba6f60dbbbfb698779f2209dc03da4a8fe5cdbb4415936a471363800"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/BM.37766.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/BM.37766",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/BM.37766.json": [
+     100270,
+     "c15ec96899eeb9bd2d3774b71659579dcca9f4f63a98194dd96a30d253fb4725"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/BM.38847.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/BM.38847",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/BM.38847.json": [
+     125395,
+     "bae287a6b02f24c74e305603855f42c9072a6b62bf15810191df3327f4c9ac1b"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/BM.42725.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/BM.42725",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/BM.42725.json": [
+     160089,
+     "8996b79818005be49dd633c998caa31cb741fae7066c89f2b943f60f8b20c357"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/BM.45623.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/BM.45623",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/BM.45623.json": [
+     144543,
+     "b1586360e5014ac7b059a6e638102acdafd270903d88dfe4df8b123159b5da27"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/BM.68061.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/BM.68061",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/BM.68061.json": [
+     257771,
+     "87e140b122161edefae424dd68714d0f7a67f7d743966fc7e0ba51379f2e780e"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/BM.72464.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/BM.72464",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/BM.72464.json": [
+     79804,
+     "70fe766ac4e16084fe318027578555b0dbc1ac4648ccd1cc93bc4ca1ce11f98c"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/F.176.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/F.176",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/F.176.json": [
+     18097,
+     "e0285fa021359401fee35f0bc13b7671ed4cbf82080a54f49b639348e6ff6f79"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/IM.77046.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/IM.77046",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/IM.77046.json": [
+     1049997,
+     "5c1258f6c6f4aa51f1ba9635cb9577ed6e130d8f470cd91a8b80bdf73d184785"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.10403.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.10403",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.10403.json": [
+     127469,
+     "e09524b8e694828c11e80149714e957671d4d3d9c818a5470fc10e8976ef92ca"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.11198.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.11198",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.11198.json": [
+     108714,
+     "9eff006e680b25812edee53ffc21825aa89e6e189d96af72525b480e57c27246"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.11706.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.11706",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.11706.json": [
+     140473,
+     "d076f694dbe99fc2b33b9b9e8c4f76292d87818873c6a3c2ab2bca54a393230f"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.12828.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.12828",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.12828.json": [
+     49590,
+     "d1e39a5e6d39e09c4ae2fef5a5fa5c08599a191585ff83064a22715a84b87f93"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.14089.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.14089",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.14089.json": [
+     131821,
+     "b3653027d755d93d6700a4fafd5c7d5effb5fe2f18e9f768e6f19d87615c86dc"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.17086.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.17086",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.17086.json": [
+     61495,
+     "88ff66487f358223a59998141ffa0e5f6c3f1c3d87712a333f275ca0aef108db"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.19957.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.19957",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.19957.json": [
+     219472,
+     "643c37dc2e5a04b3301c048413e0513963097ae156d992835766c9cb8a4afebe"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.20850.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.20850",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.20850.json": [
+     103119,
+     "9966859d4d89868221572b36a97a77680d7d8d41a746edbfd0920b0ab5d5a400"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.21105.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.21105",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.21105.json": [
+     53392,
+     "ca461d4d03e69c50b08942a53de6ee85f92303ec960ed7c4237d31962891a7b4"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.2407.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.2407",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.2407.json": [
+     569449,
+     "43ae913f57c4ae26920655fce338f27da64b640fbf9902e66e2db5b837df53fb"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.2447.A.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.2447.A",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.2447.A.json": [
+     50396,
+     "9910fb6f54cecd71c7a3aa9a06bc1af4ebc6828c77f534e93df47f6e814e2a4f"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.2447.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.2447",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.2447.json": [
+     276797,
+     "9e5cf9107e41cc6dfa9ee053ba75426bb001e7842c7c8434a0d21f8b998318f6"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.3054.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.3054",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.3054.json": [
+     358125,
+     "1540748fd454dc1e74f9d23419feb76344eeeb296ec0dfa78562238f06340ccb"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.5106.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.5106",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.5106.json": [
+     129064,
+     "d57483f0832a70a83c0aba9ae74ffc1e6e337550ed929bcf0fefdcc45525e92c"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.5128.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.5128",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.5128.json": [
+     131898,
+     "3d974ff80e0d5c5d2d8e56e05291b40f615845358ff0d6d7b12ec240615cecd5"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.5247.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.5247",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.5247.json": [
+     135313,
+     "28da4410e6171fe526971ed704c1fb92df75c4a080b36d4a3dbbf6f9f0658d69"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.5930.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.5930",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.5930.json": [
+     97017,
+     "3603d115ef3e1962662d3a7107c78c6b083492c36ef913e2dd0707f0e27a7960"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.6922.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.6922",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.6922.json": [
+     202871,
+     "30f1487f48aa1b1518607aa7fc4d21d9469b9dec073fc3a2743912622e0f86bd"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.7664.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.7664",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.7664.json": [
+     355690,
+     "131daa4b16623a8ee435a2b3398321345b26a0b5caf8c182c0fb9fd273920af3"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.9424.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.9424",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.9424.json": [
+     117974,
+     "fbe4d48b3d9f1e49ffbe34802c662856e7e8fd030f53ce94e8b127f6f0433118"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/K.9738.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/K.9738",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/K.9738.json": [
+     86186,
+     "49a0fc46d7a563fcf96b31155d42334f42ad65489545b00a537bb6b1c8868a98"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/Sm.172.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/Sm.172",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/Sm.172.json": [
+     81763,
+     "eb4f4f5870d8d2150049fe24cb9729d07bc298d3bb6adcbc801f9a4c61c5f97b"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/Sm.1733.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/Sm.1733",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/Sm.1733.json": [
+     45600,
+     "96fe4d45d3cc2f39d9238f67c055595de266f6171b127bcc5531af9a1b9657c0"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/Sm.1956.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/Sm.1956",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/Sm.1956.json": [
+     121072,
+     "4090dc753c4507f5e11222f182c8510581c329122a7226b1bcbcf7a238730ca5"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/Sm.2004.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/Sm.2004",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/Sm.2004.json": [
+     442640,
+     "97433dd1bf96b6da682d443cae1ed72e12e396bb0fc982ce4bacdb04d4ade9b6"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/Sm.648.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/Sm.648",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/Sm.648.json": [
+     83715,
+     "9f4b8165f10914fb956bae31ec45d10e001ed42ba21ed95ceea492463216b9bb"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/VAT.13839.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ebl.lmu.de/api/fragments/VAT.13839",
+   "note": "Bīt mēseri (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/VAT.13839.json": [
+     486062,
+     "4e9d7f031a707e86a2ac6fe3766093de8fb0432fb47845c705ba2a14ff91ed62"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/base/",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I -B כשפים-ולחשים/rites_base.py build (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/base/BM1/base.tsv": [
+     2395,
+     "bc6784eb35e66a1b4a08aaa64463f6e059e55126c2c40ed40bd69f8df5b24e8b"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM10/base.tsv": [
+     994,
+     "5db27ebe01fe4a0021a69d7e11154d6ddcc93d6cfe718a820dea52de75796a1e"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM11/base.tsv": [
+     2134,
+     "e43aca8438a61a03b3e1f7777261fd8eb8e2a7b162c01222c689d4ba94673b45"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM12/base.tsv": [
+     2251,
+     "29e94bc350296e8d81338f5f889082407cad0e9f373f00684d786fb3241de4bc"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM13/base.tsv": [
+     3854,
+     "86f8eda3545daf287ce91439970b173e2146504cd6bd740c127ff4feee50daa9"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM14/base.tsv": [
+     5241,
+     "7f425516b5b51ee9465d73b18d80f9b3010e15586f66fd002f48a3a85312adbc"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM15/base.tsv": [
+     5542,
+     "67209768bd4e996a80087c66a01d199bae2ffc56b8f45b61c925af4b0f3899b8"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM2/base.tsv": [
+     9519,
+     "ad5975d1ee2f0cbab22d3825bcb74443109baf29fb607328ec1d7523d797e5d0"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM3/base.tsv": [
+     5718,
+     "6c9553082dce4f15d43501beca8dc749b823b9ea9d02234bd50657de3f146aab"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM4/base.tsv": [
+     3868,
+     "a40524cf9e8bcda8c005ac084594ef76038e0b322237841227503f193733c735"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM5/base.tsv": [
+     6867,
+     "26161ac8c0fda56113b2c69304c46f199d27ede99f6287517c6abf881daf83e7"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM6/base.tsv": [
+     2431,
+     "213fe9bf1278485b0c2c6400999e2ec67844ec6f9eae16288ef7ce19f67b59ec"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM7/base.tsv": [
+     2760,
+     "0ef4cda997d944e6f746e26174f5a11d4caf7b1d950f5717d28f4c421155b137"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM8/base.tsv": [
+     1926,
+     "2b5922c0af95df2388a8941ae956f5c28f5130a27b62caedbb014735d96a2a68"
+    ],
+    "eBL-fragmentarium/Bit-meseri/base/BM9/base.tsv": [
+     3269,
+     "1255bdd3174421b51ba95823b993845e698ae7ca8a04522cd79a6c5e450887af"
+    ]
+   }
+  },
+  {
+   "id": "eBL-fragmentarium/Bit-meseri/witnesses.txt",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "regenerate: python3 -I -B כשפים-ולחשים/rites_base.py build (Round 14 run 5)",
+   "files": {
+    "eBL-fragmentarium/Bit-meseri/witnesses.txt": [
+     84303,
+     "3516d350719ad3c4c57b46f5219ba59cf542b4ffce344f8d00e4bc9d5662e2c4"
+    ]
+   }
+  },
+  {
+   "id": "eBL/Marduks-Address-SB/",
+   "kind": "ebl-chapter",
+   "tier": "work",
+   "source": [
+    "L",
+    "3",
+    "3",
+    "Standard Babylonian",
+    "-"
+   ],
+   "note": "",
+   "files": {
+    "eBL/Marduks-Address-SB/_raw/chapter-display.json": [
+     14381901,
+     "9f6331cea0c2e4163b98ffc67ed166d1549791dc0ae14fa74702dd756cd2eb56"
+    ],
+    "eBL/Marduks-Address-SB/bibliography.md": [
+     4207,
+     "31c342670ac7a4c838a8a3352ba3d66b94089d8d83c743d9eace9af2f138f69e"
+    ],
+    "eBL/Marduks-Address-SB/chapter.atf": [
+     149767,
+     "7c84ab754de3597a74691eee77235e7381b5a74835cafe8f2cd335e0cc5c08e1"
+    ],
+    "eBL/Marduks-Address-SB/glossary.md": [
+     158548,
+     "8dd73e24a36dcd9c54f32cfa3f6a8dd7a226fd4ecb6238a95cdb83cf9860fa9e"
+    ],
+    "eBL/Marduks-Address-SB/manuscripts.md": [
+     7043,
+     "519f873c35fa60c46ccb6c14e09fc9c823b3068f9b832997d7b3915a1997c1b9"
+    ],
+    "eBL/Marduks-Address-SB/reading-edition.md": [
+     234363,
+     "9e1e6eeaf329f829f176a1974c740d82bfba7a959946a5e3af1ed2a97ec19af5"
+    ]
+   },
+   "raw_files": 523
+  },
+  {
+   "id": "eBL/Marduks-Address-SB/base.tsv",
+   "kind": "adhoc",
+   "tier": "work",
+   "source": "",
+   "note": "made by any run of כשפים-ולחשים/incant_tools.py (Round 14 run 5)",
+   "files": {
+    "eBL/Marduks-Address-SB/base.tsv": [
+     93219,
+     "8df73fcd6e964bc2fa65fa2d52df3fa68b479cf39d6db44699ae866e83a146c5"
+    ]
+   }
   }
  ]
 }

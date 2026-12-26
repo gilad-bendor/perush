@@ -233,7 +233,7 @@ Translator: one sub-agent (to be resumed for CL2–CL4). File: `annotated-SB.rtl
 | *pagru*; *pūtu* | `גְּוִיָּה`; `מֵצַח` | – | `פֶּגֶר` = *pagru*'s cognate, only in a note | 21, 29, 31, 93 |
 | *šalamtu* | `גּוּפָה` | – | `נבלה` blocked by the `בלל` gate | 23 |
 | *eṭemmu*; *kimtu*; *perʾu* | `אִט`; `מִשְׁפָּחָה`; `צֶאֱצָא` | – | **`זֶרַע` kept for *zēru*** (CL2: Ea's "seed of mankind") | 24–26 |
-| *purussû*; *dīnu*; *marṣu* (verdict) | `גְּזֵרָה`; `דִּין`; `קָשֶׁה` | – | | 23–24 |
+| *purussû*; *dīnu*; *marṣu* (verdict) | `הַכְרָעָה`; `דִּין`; `קָשֶׁה` | – | | 23–24 |
 | *dalḫu*; *zakû* | `דָּלוּחַ`; `זַךְ` | [cognate] | Ištar's Descent, Gilgameš XII | 27 |
 | *igigallu* | `שֵׂכֶל` | – | `תְּבוּנָה` = *ḫasīsu* (Etana), `בִּינָה` = *uznu* | 28 |
 | *kakku*; *kamû*; *kašādu* | `נֶשֶׁק`; `אָסַר`; `הִגִּיעַ` / `הִשִּׂיג` (conquer) | – | | 28, 58, 84–87 |

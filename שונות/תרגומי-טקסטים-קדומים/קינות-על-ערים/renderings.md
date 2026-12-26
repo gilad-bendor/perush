@@ -165,3 +165,5 @@ The fixed strings of each text stand in its `project.md` ("Repeated strings"). T
 - Read again after the undoubling of 2026-12-23, and confirmed: LNI 110, 118, 214, 221, LER A7, A8.
 
 **2026-12-25 harmonization (after Round 13):** *asil₃-la₂* `רינה` (was `צהלה`): LSU 319. `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": LU 232, 254, 375, 378; CA 241; LSU 12, 96, 117, 141, 161; LNI 186; LER A15 (`reports/round-13/harmonization-batch-S.md`).
+
+**2026-12-26 harmonization (after Round 14):** *ĝešnimbar* `דקל` (was `תמר`): LSU 195, 241, 412A, 413. *aga men* side by side `הכתר והעטרה` (was `הכתר והנזר`; *suḫ₁₀* is `נזר`): LSU 100. Kept: *na-aĝ₂-gi₄-in* `שִׁפְחוּת` (LSU 275–276): `אמהות` is read "motherhood" (`reports/round-14/harmonization-batch-S.md`).

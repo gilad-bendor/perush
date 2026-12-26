@@ -234,7 +234,7 @@ Translator T2, Round 8 run 2, 2026-11-13.
   `חלב`; *ab-sin₂* `תלם`; *gu* `פשתה` (and `חוט` in "tangled thread": EL 132); *u₆ di* `התפעל`; *namnir* `שררה`; *ne-saĝ*
   `ראשית`; *kurun* `סובא`; *en* (priest) `אֵן`; *su-ub* `שפשף`; *mur₁₀* `לבש`; *tug₂-ba₁₃* `גלימה?`; *i₃-ḫe-nun* `שמן־השובע`,
   *ḫe-nun* `שובע` (≠ *ḫe₂-ĝal₂* `שפע`); *saĝ-tun₃* `רושם`; *nam-galam* `תחכום`; *ni₂ gur₃* `טעון־אימה`; *nagar* `נגר`;
-  *taškarin* `תאשור`; *tun₃ bar* `בקרדום פילח`; *abgal* `אַבְּגַּל`; *sila* `רחוב`; *unu₂* `מעון`; *ĝišnimbar* `תמר`; *šita*
+  *taškarin* `תאשור`; *tun₃ bar* `בקרדום פילח`; *abgal* `אַבְּגַּל`; *sila* `רחוב`; *unu₂* `מעון`; *ĝišnimbar* `דקל`; *šita*
   (weapon) `אַלָּה` – but *šita* (prayer) `עתירה` (EL 59, 108; = the Ur lament, Gudea); *um-me* `מינקת`; *tur₃* `רפת`, *amaš*
   `דיר`, *gara₂* `שמנת`; *kišib-ĝal₂* `נושא החותם`; *niĝ₂-gur₁₁* `רכוש`; *aĝrig* `סוכן` (= Gudea; Akk. *abarakku*, Gilg. VIII
   `סוכנת`); *guru₇-du₆ guru₇-maš* `תילי־הכרי וערמות־הכרי`, *gu₂ gur* `אגר`.

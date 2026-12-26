@@ -1954,7 +1954,7 @@
 
 ### 296
 `šu-gal-an-zu-bi ne-mur-ra-gin₇-nam zid₂-de₃-eš mu-un-dub-⸢dub⸣`
-> כקַדָּר – כרמץ – כקמח צבר;
+> כקַדָּר – כרמץ – כקמח צָבַר;
 - **פירוק:** `šu-gal-an-zu-bi` – "קדר" + *-bi* ("כקַדָּר"); `ne-mur-ra-gin₇-nam` – ne-mur "רמץ, גחלים" + *-gin₇* + הקופולה ("כרמץ"); `zid₂-de₃-eš` – zid₂ "קמח" + *-eš* ("כקמח"); `mu-un-dub-⸢dub⸣` – dub "צבר", מוכפל ("צבר").
 - **תרגומים:** ETCSL: "he heaped it up like flour, as a potter does with coals" – כמונו.
 - **הערות:** *ne-mur* `רמץ`, *dub* `צבר` (הקנון). `קַדָּר` – ולא `יוצר` (`יצר` שמור).
@@ -2043,10 +2043,10 @@
 
 ### 309
 `šar₂-ur₃-e an-ta lugal-bi-ir (*1 ms. has instead:* en {d}nin-urta-ra) mi₂ zid-de₃-eš mu-un-ne`
-> שרור – מן השמים – אל מלכו בטיפוח נאמן אומר:
-- **פירוק:** `šar₂-ur₃-e an-ta lugal-bi-ir` – = 23 ("שָׁרוּר – מן השמים – אל מלכו"); `mi₂ zid-de₃-eš` – mi₂ "טיפוח, חיבה" + zid "נאמן" + *-eš* ("בטיפוח נאמן"); `mu-un-ne` – dug₄ / e, marû ("אומר").
+> שרור – מן השמים – אל מלכו בחיבה נאמנה אומר:
+- **פירוק:** `šar₂-ur₃-e an-ta lugal-bi-ir` – = 23 ("שָׁרוּר – מן השמים – אל מלכו"); `mi₂ zid-de₃-eš` – mi₂ "טיפוח, חיבה" + zid "נאמן" + *-eš* ("בחיבה נאמנה"); `mu-un-ne` – dug₄ / e, marû ("אומר").
 - **תרגומים:** ETCSL: "The Šar-ur addressed these flattering words aloud to its master" – כמונו; כתב יד אחד: `en {d}nin-urta-ra` ("אל האדון נינורתה").
-- **הערות:** *mi₂ zid dug₄* = `טיפוח נאמן` (הקנון, *mi₂ zid dug₄*). פתיחת הנאום כ־23 (`project.md`).
+- **הערות:** *mi₂ zid … e* של דיבור = `בחיבה נאמנה … אמר` (מסע ננה 319; הקנון: `בחיבה טובה`). פתיחת הנאום כ־23 (`project.md`).
 
 ### 310
 `en meš₃ maḫ gan₂-e a dug₄-ga ur-saĝ a-ba za-gin₇`
@@ -2496,7 +2496,7 @@
 
 ### 380
 `šul zid munus zid-de₃ ba-an-dug₄`
-> "העלם הנאמן!" – האשה הנאמנה אמרה,
+> "הָעֶלֶם הנאמן!" – האשה הנאמנה אמרה,
 - **פירוק:** `šul zid` – "העלם הנאמן" ("העלם הנאמן"); `munus zid-de₃` – munus "אשה" + zid + ארגטיב ("האשה הנאמנה"); `ba-an-dug₄` – dug₄ ("אמרה").
 - **תרגומים:** ETCSL: "For the good youth -- thus the good lady said" – כמונו.
 
@@ -2536,8 +2536,8 @@
 
 ### 386
 `ur-saĝ gal aĝ₂ sag₉-ga a-a-na ḫe₂-em-da-ri-am₃`
-> הגיבור הגדול, אשר הנאה של אביו אכן מוטל עליו!"
-- **פירוק:** `ur-saĝ gal` ("הגיבור הגדול"); `aĝ₂ sag₉-ga` – niĝ₂ "דבר" + sag₉ "נאה" ("הנאה"); `a-a-na` ("של אביו"); `ḫe₂-em-da-ri-am₃` – *ḫe₂-* + ri "הטיל" ("אכן מוטל עליו").
+> הגיבור הגדול, אשר הדבר הַנָּאֶה של אביו אכן מוטל עליו!"
+- **פירוק:** `ur-saĝ gal` ("הגיבור הגדול"); `aĝ₂ sag₉-ga` – niĝ₂ "דבר" + sag₉ "נאה" ("הדבר הנאה"); `a-a-na` ("של אביו"); `ḫe₂-em-da-ri-am₃` – *ḫe₂-* + ri "הטיל" ("אכן מוטל עליו").
 - **תרגומים:** ETCSL: "the great hero, favoured by his father" – כמונו בתוכן.
 
 ### 387
@@ -4066,7 +4066,7 @@
 
 ### 617
 `kur-kur-re nar-gin₇ gi-di-da ḫe₂-em-mu-e-sar-re-ne`
-> הארצות – כזמר בחליל – ירדפוך!"
+> הארצות – כְּזַמָּר בחליל – ירדפוך!"
 - **פירוק:** `kur-kur-re` ("הארצות"); `nar-gin₇` – nar "זמר" + *-gin₇* ("כזמר"); `gi-di-da` – gi-di "חליל" + קומיטטיב ("בחליל"); `ḫe₂-em-mu-e-sar-re-ne` – sar "רדף" + *ḫe₂-* ("ירדפוך").
 - **תרגומים:** ETCSL: "so the foreign nations, like musicians playing the reed-pipe, shall pursue you" – כמונו.
 - **הערות:** *nar* = `זמר` (הקנון).
@@ -4204,7 +4204,7 @@
 
 ### 639
 `us₂ zid-ba mu-e-ši-in-dub-bu-na`
-> בצד הנאמן? – אליך צבר –
+> בצד הנאמן? – אליך צָבַר –
 - **פירוק:** `us₂ zid-ba` – us₂ "צד, צמוד" + zid + *-bi* + לוקטיב ("בצד הנאמן?"); `mu-e-ši-in-dub-bu-na` – dub "צבר" + *-a* ("אליך צבר").
 - **תרגומים:** ETCSL: "(1 line unclear)".
 
@@ -4217,8 +4217,8 @@
 
 ### 641
 `gašam tur-ra mi₂ ḫu-mu-ne-e`
-> הבקיא הצעיר – בטיפוח ידבר עליך!
-- **פירוק:** `gašam tur-ra` – gašam "בקיא, אומן" + tur ("הבקיא הצעיר"); `mi₂ ḫu-mu-ne-e` – mi₂ dug₄ "טיפח, שיבח" + *ḫe₂-* ("בטיפוח ידבר עליך").
+> הבקיא הצעיר – בחיבה ידבר עליך!
+- **פירוק:** `gašam tur-ra` – gašam "בקיא, אומן" + tur ("הבקיא הצעיר"); `mi₂ ḫu-mu-ne-e` – mi₂ dug₄ "טיפח, שיבח" + *ḫe₂-* ("בחיבה ידבר עליך").
 - **תרגומים:** ETCSL: "the young artisan shall sing your praise" – כמונו בתוכן.
 
 ### 642
@@ -4278,8 +4278,8 @@
 
 ### 650
 `en-[ra mi₂] ⸢zid⸣-de₃-eš₂ mu-un-ne-ne`
-> לאדון – [בטיפוח] נאמן – אומרים;
-- **פירוק:** `en-[ra` ("לאדון"); `mi₂] ⸢zid⸣-de₃-eš₂` – mi₂ (משוחזר) + zid + *-eš* ("[בטיפוח] נאמן"); `mu-un-ne-ne` ("אומרים").
+> לאדון – [בחיבה] נאמנה – אומרים;
+- **פירוק:** `en-[ra` ("לאדון"); `mi₂] ⸢zid⸣-de₃-eš₂` – mi₂ (משוחזר) + zid + *-eš* ("[בחיבה] נאמנה"); `mu-un-ne-ne` ("אומרים").
 - **תרגומים:** ETCSL: "for the lord they sang his praise" – כמונו בתוכן; = 309.
 
 ### 651
@@ -4427,7 +4427,7 @@
 
 ### 673
 `ma₂ ni₂-bi dirig-ga-e gu₂ im-mar-mar-[(X)]`
-> הספינה, הצפה מעצמה – ערמות נצברו בה;
+> הספינה, הצפה מֵעַצְמָהּ – ערמות נצברו בה;
 - **פירוק:** `ma₂ ni₂-bi dirig-ga-e` – ma₂ + ni₂-bi "מעצמה" + dirig "צף" + *-a* ("הספינה, הצפה מעצמה"); `gu₂ im-mar-mar-[(X)]` – gu₂ mar "ערם, צבר", מוכפל ("ערמות נצברו בה").
 - **תרגומים:** ETCSL: "The boat, floating of its own accord, was piled up with riches" – כמונו.
 

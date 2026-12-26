@@ -37,3 +37,8 @@ Best free machine-readable source for the **Neo-Assyrian / late** Atra-ḫasīs 
 | **BM.93014** (+ 82-3-23,101) | 72 | The bilingual **"Creation of the World by Marduk" / "Founding of Eridu"** (CT 13 35–38; King 1902 I 130–139; Lambert 2013 361–365; Ambos 2004 199–212, "II.E.2 MS A"): obv. 1–40 (Sumerian and Akkadian half-lines interleaved, `%sux … %sb …`), rev. 1′–27′ (the incantation's ritual part; rev. 27′ = incipit of the šuʾila *Ereqqu* 2). eBL genre "Magic: Varia: Building Rituals". Not lemmatised. A transliteration search of eBL (2026-10-16) found **no duplicate** of the obverse. |
 | **VAT.9307** | 126 | **KAR 4**, ms. A (Assur), the bilingual creation of man from the Alla gods, with a syllable alphabet in the left column (`ME-ME PAP-PAP & %sux … & %akk …`). Reference header has Borger's bibliography (Pettinato 1971 74ff.; Lambert 2013 350–360). |
 | **K.4175** (+ Sm 57 + 80-7-19,184 (+) 82-3-23,146) | 41 | **KAR 4 ms. B** (Nineveh, Ashurbanipal library; eBL catalogues it as "lists" because of the syllable-alphabet column). Lambert 2013 pl. 65–66. |
+
+## Added 2026-12-25: `Bit-meseri/` (Round 14 run 5, `כשפים-ולחשים/3-בית-מסרי/`)
+The single tablets of the exorcist's series Bīt mēseri: `<museum number>.json` (a comma is written `_`), from `https://www.ebl.lmu.de/api/fragments/<number>` (licence as above; git-ignored; `rites_base.py fetch`).
+**eBL's own edition was withdrawn** between 2026-11-02 (`Mag/4/1`: three chapters, 727 lines) and 2026-12-25 (no chapters, 404); its text can no longer be had. Our composite of 297 lines is `composite.tsv` in the project.
+Most tablets were found by the genre `CANONICAL ➝ Magic ➝ Exorcistic ➝ Bīt mēseri`, nine by a search of the transliteration. `base/` and `witnesses.txt` are made by `rites_base.py build`.

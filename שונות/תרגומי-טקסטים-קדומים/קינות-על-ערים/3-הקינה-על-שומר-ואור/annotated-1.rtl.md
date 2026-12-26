@@ -754,8 +754,8 @@
 
 ### 100
 `aga men saĝ-ĝa₂ ĝal₂-la-bi teš₂-bi ba-ra-an-[kur₂]`
-> הכתר והנזר אשר היו על הראש – יחד [שונו].
-- **פירוק:** `aga` – "כתר" (ORACC aga "tiara"); `men` – "נזר"; `saĝ-ĝa₂` – saĝ "ראש" + לוקטיב (ORACC `{~,ŋu.a}`: "על ראשי"); `ĝal₂-la-bi` – ĝal₂ "להיות" + `-a-bi`; `teš₂-bi` – "יחד"; `ba-ra-an-[kur₂]` – ORACC `{bara.V.n:~;kur₂}`: kur₂ "לשנות" (משוחזר).
+> הכתר והעטרה אשר היו על הראש – יחד [שונו].
+- **פירוק:** `aga` – "כתר" (ORACC aga "tiara"); `men` – "עטרה"; `saĝ-ĝa₂` – saĝ "ראש" + לוקטיב (ORACC `{~,ŋu.a}`: "על ראשי"); `ĝal₂-la-bi` – ĝal₂ "להיות" + `-a-bi`; `teš₂-bi` – "יחד"; `ba-ra-an-[kur₂]` – ORACC `{bara.V.n:~;kur₂}`: kur₂ "לשנות" (משוחזר).
 - **תרגומים:** ETCSL: "The tiara and crown that had been on the king's head were both spoiled" – "the king's" פירוש; ORACC קורא "על ראשי".
 - **הקבלה:** [divergence] `נָפְלָה עֲטֶרֶת רֹאשֵׁנוּ אוֹי נָא לָנוּ כִּי חָטָאנוּ` (איכה ה:טז) – אותו דימוי, אבל באיכה הנפילה היא בגלל החטא; כאן אין חטא, רק "שינוי".
 
@@ -1397,8 +1397,8 @@
 
 ### 195
 `{ĝiš}ĝišnimbar-gin₇ gu₂-guru₅ ba-ab-dug₄ teš₂-bi ba-ra-an-kad₄`
-> כתמר – נגזם; יחד נאגד.
-- **פירוק:** `{ĝiš}ĝišnimbar-gin₇` – "כתמר"; `gu₂-guru₅ ba-ab-dug₄` – "נגזם" (ORACC guguru "trim"); `teš₂-bi` – "יחד"; `ba-ra-an-kad₄` – kad₄ "לאגוד, לקשור".
+> כדקל – נגזם; יחד נאגד.
+- **פירוק:** `{ĝiš}ĝišnimbar-gin₇` – "כדקל"; `gu₂-guru₅ ba-ab-dug₄` – "נגזם" (ORACC guguru "trim"); `teš₂-bi` – "יחד"; `ba-ra-an-kad₄` – kad₄ "לאגוד, לקשור".
 - **תרגומים:** ETCSL: "It was cut down as if it were a date palm and tied together" – כמונו.
 
 ### 196
@@ -1708,8 +1708,8 @@
 
 ### 241
 `{ĝiš}ĝišnimbar-gin₇ šu nu-dug₄-ga-me-a a-na-aš mu-e-gul-gul-lu-ne`
-> כתמרים שבידיים לא טופלו – למה הורסים והורסים אותנו?
-- **פירוק:** `{ĝiš}ĝišnimbar-gin₇` – "כתמרים"; `šu nu-dug₄-ga-me-a` – *šu dug₄* "לטפל ביד" + *nu-* + *-me-a* "שלא … אנו"; `a-na-aš` – "למה"; `mu-e-gul-gul-lu-ne` – gul מוכפל, marû רבים.
+> כדקלים שבידיים לא טופלו – למה הורסים והורסים אותנו?
+- **פירוק:** `{ĝiš}ĝišnimbar-gin₇` – "כדקלים"; `šu nu-dug₄-ga-me-a` – *šu dug₄* "לטפל ביד" + *nu-* + *-me-a* "שלא … אנו"; `a-na-aš` – "למה"; `mu-e-gul-gul-lu-ne` – gul מוכפל, marû רבים.
 - **תרגומים:** ETCSL: "Why do they destroy us like palm trees which we have not tended?" – כמונו בעיקר.
 
 ### 242

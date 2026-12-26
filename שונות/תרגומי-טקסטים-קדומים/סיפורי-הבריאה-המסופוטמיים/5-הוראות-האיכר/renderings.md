@@ -108,7 +108,7 @@ The project's own terms (guidelines §6.6); the corpus `../renderings.md` (§0�
 | *ud tur* | יום קטן | | ETCSL "daybreak". Check: `כביום קטן` | 81 |
 | *usu di₄-di₄-la₂* | קטני־האון | [equivalent] ↔ ישעיהו מ:כט | Ur lament *di₄-di₄-la₂* `הקטנים`. Check: `קטני־האון` | 82 |
 | *šid*; *dul*; *nu₂* | מניין; כיסה; השכיב | [equivalent] ↔ רות ב:טו; ג:ז | "ירידת אינאנה" *dul*; H&P *nu₂*. Check: `מניינם`, `כסה`, `השכב` | 83, 107 |
-| *mi₂ zid dug₄* | טיפוח של אמת טיפח | | EWO 134, 186. Check: `טיפוח של אמת` | 84 |
+| *mi₂ zid dug₄* | טיפוח של אמת טיפח | | of an act (of speech: `בחיבה נאמנה`, EWO 134, 186). Check: `טיפוח של אמת` | 84 |
 | *dabin*; *ka-gu₇* | סולת; מאכל פיך | [equivalent] ↔ ויקרא כג:יד | Proverbs *dabin* `סולת`. Check: `סולת`, `למאכל פיך` | 85, 86 |
 | *še-zar* | אלומות־השעורה | | Check: `אלומות־השעורה` | 87, 88 |
 | *ne-ḫa* | הָנַח; נח | [cognate] (Akk. *nēḫu* ~ `נוח`) ↔ שמות כ:י; כג:יב | §9.6 (gated). Check: `הנח`, `תנוח` | 87, 96 |

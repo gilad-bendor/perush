@@ -26,7 +26,7 @@ ETCSL composite lines with the segment letter (`A1` … `D138`, `E1`, `F1`, `G1`
 5. *sig₁₀* "put" by sense: `הונח` (1.38, 1.159), `שולם` (1.28, a purchase "put down"), `נבדק` (1.196, "put to the test"), `כבוש` (1.96).
 6. *dirig* = `עוֹלֶה עַל` in comparisons (1.57, 1.154, 1.193, 2.60), but "float downstream" in 1.83–1.84 (`שטה במורד`) and "overflow" in 1.96, 1.101.
 7. *zeb* "sweet, pleasant" = `עָרֵב` (1.126, 1.190), keeping `טוֹב` for *dug₃* and `מָתוֹק` for *ku₇* (5.5.1); *zil₂* = `נָעִים`; *sag₉* = `נָאֶה`; *ḫi-li* = `חֵן` (1.197; changed at the letters from `עֲגָבִים`, because 5.5.1 uses it of the mother).
-8. *buru₅* = `דְּרוֹר` (1.18); *ḫu-ru-um* = `נִבְעָר` (3.103; ETCSL "fool"; `כְּסִיל` stays for *lil₂*); *gi₄-in* = `שִׁפְחָה`, *geme₂* = `אָמָה` ★.
+8. *buru₅* = `דְּרוֹר` (1.18); *ḫu-ru-um* = `נִבְעָר` (3.103; ETCSL "fool"; `כְּסִיל` stays for *lil₂*); *gi₄-in*, *geme₂* = `אָמָה` ★ (*gi₄-in* was `שִׁפְחָה` until 2026-12-26).
 9. **Settled 2026-10-21 (the lead's cross-corpus harmonization, `../renderings.md` §9):** *ra-gaba* = `צִיר` (always vocalized; [equivalent] ↔ Prov 13:17, 25:13), was `רוכב (שליח)` (2.72, A129); *guru₇* = `כְּרִי` [cognate via *karû*], was `אסם` (1.146, D14); *en₃-du* = `זִמְרָה`, number kept (`זִמְרָתָהּ … בּוֹחֲנָהּ`, was `זמירותיה הן בוחניה`, 1.70, B19); *šembi* = `פּוּךְ` (always vocalized), was `כחל` (1.150, D22); *šudu₃* = `בְּרָכָה` (B64) as before.
 
 ## Progress
@@ -121,7 +121,7 @@ Translator: a Round 6 run-4 sub-agent (range A), working from `reports/round-6/r
 5. *me-te* "what befits, ornament" = `עֲדִי` (as the temple corpus), against ETCSL "glory" (`כבוד` reserved).
 6. *niĝ₂-gig* without a god = `תועבה היא` (3.161, as 1.23); with a non-divine possessor `תועבת X` (the plough, the necromancer).
 7. *umuš* = `תְּבוּנָה` (wisdom corpus) at 2.64; Round 2's `שיקול דעת` at 2.124 renders *ĝalga*, a different word – both kept.
-8. *piriĝ* = `לָבִיא`, *ur-maḫ* = `אַרְיֵה`; *peš₂* = `עכבר`, *niĝ₂-gilim* = `חולדה`; *geme₂* `אָמָה` ★, *gi₄-in* `שִׁפְחָה` (kept apart, 3.36–3.45 vs 3.41).
+8. *piriĝ* = `לָבִיא`, *ur-maḫ* = `אַרְיֵה`; *peš₂* = `עכבר`, *niĝ₂-gilim* = `חולדה`; *geme₂*, *gi₄-in* `אָמָה` ★ (kept apart until 2026-12-26, 3.36–3.45 vs 3.41).
 9. *eme sig gu₇* = `אכל קֻרְצֵי` (the corpus's *karṣī akālu*): the Sumerian idiom takes the Hebrew of its Akkadian calque.
 10. *mar-tu* transliterated `המַרְתּוּ` (not `האמורי`): the cognate is noted in the apparatus, not built into the line.
 11. *nam … kud* (3.59, spelled *kud*, not *ku₅*) = `גורל חָתַךְ (=קילל)`: `ארר` would be the corpus word, but the gate licenses it only for the spelling *ku₅*. Ruling: literal rendering; **proposal**: let the gate accept *kud* as well, and then 3.59 becomes `ארר`. **Done by the coordinator (2026-11-07):** the gate accepts *nam … kud* (and `שמאל` accepts *gab₂-bu*); 3.59 = `האדון – את אוּנוּג – אורר; …` (as LSU 26, 239).

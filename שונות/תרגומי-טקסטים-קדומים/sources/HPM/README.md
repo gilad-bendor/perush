@@ -19,6 +19,8 @@
   - `HIST--CTH-81` (added 2026-12-23, Round 12 run 3): **"Historische Texte"** (`txhet_hist`): the Apology of Ḫattušili III (G. Stivala, TX 06.01.2016, German; the notes Italian). The survey of 2026-11 had
     recorded that HPM has no historical section (a 404); its index is `https://hethport.net/txhet_hist/textindex.php`, and on 2026-12-23 it lists **CTH 63, 72, 81–86, 90, 101**. Fetch: `python3 -I tools/hpm2md.py
     fetch HIST "CTH 81" sources/HPM/HIST--CTH-81 "G. Stivala" DE`, then `parse`. Not there: CTH 1, 4, 6, 8, 19 (composites ours, from TLHdig).
+  - Added 2026-12-25 (Round 14 run 3): `BESRIT--CTH-493` (the Second Military Oath, S. Görke, German); `KE--CTH-272`, from "Königserlässe" (`txhet_ke`, index `https://hethport.net/txhet_ke/textindex.php`; no editor named; German):
+    `python3 -I tools/hpm2md.py fetch KE "CTH 272" sources/HPM/KE--CTH-272 "" DE`, then `parse`.
   - The Instructions for Temple Personnel (CTH 264) have **no HPM edition** (2026-10-24): composite ours, from TLHdig.
   - `MYTH--CTH-<n>` (added 2026-10-30, Round 5 run 2): **"Mythen der Hethiter"** (E. Rieken et al., Marburg, 2009–;
     `txhet_myth`, German), the same page format as BESRIT: CTH 321 (Illuyanka), 324.1–9 (Telipinu), 342.1.1–2.5

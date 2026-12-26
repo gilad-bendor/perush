@@ -1054,7 +1054,7 @@
 | תהלים סא:ז | KL KL 365 (variant of L1+N1, P2) | mu ḫe₂-ĝal₂-la bal sag₉-ga til₃ niĝ₂ dug₃-ga | (in the note) | תהלים סא:ז | [equivalent] | A blessing on the living king's years inside a list of years. |
 | תהלים סג:יא | CL SB.118 | *ušardâ qulmû* | יגירו הקרדומות | `יַגִּירֻהוּ עַל-יְדֵי-חָרֶב` (תהלים סג:יא) | [equivalent] | Our proposal. |
 | תהלים עב:ב | SH SHC A8 | sipad zid niĝ₂-si-sa₂-da ḫul₂-la | רועה נאמן, השמח במישרים, | תהלים עב:ב | [equivalent] | The shepherd-king who rejoices in *niĝ₂-si-sa₂* (Akk. *mīšarum*, Heb. `מישרים`); the reserved `צדק`/`משפט` stay in the verse only. |
-| תהלים עב:ב | UN 239 | `iri-zu-ta mi₂ ⸢zid⸣ dug₄-ga di si sa₂ kud-kud` | מעירך – טיפוח של אמת נאמר?; דין של יושר דן. | תהלים עב:ב | [equivalent] | המלך השופט ביושר; `צדק`, `משפט` לא נכתבו |
+| תהלים עב:ב | UN 239 | `iri-zu-ta mi₂ ⸢zid⸣ dug₄-ga di si sa₂ kud-kud` | מעירך – בחיבה נאמנה נאמר?; דין של יושר דן. | תהלים עב:ב | [equivalent] | המלך השופט ביושר; `צדק`, `משפט` לא נכתבו |
 | תהלים עב:ד | SH SHX 143–145 | di kalam-ma … a₂-tuku sig₉-ga | דין הארץ … בעל־הזרוע את החלש | תהלים עב:ד | [equivalent] | The king who judges and shields the weak from the strong; `דין`, not `משפט`. |
 | תהלים עב:ח | SR S2.82–87 | *ištum-ma tiʾāmtim …* | `מן הים התחתון עד הים העליון` | תהלים עב:ח | [equivalent] | rule from sea to sea |
 | תהלים עב:ח | NS K5.15–21 | *ištum-ma abarti tiʾāmtim … adi-ma tiʾāmtim* | `מן עֵבֶר הים התחתון עד הים העליון` | תהלים עב:ח | [equivalent] | from sea to sea |

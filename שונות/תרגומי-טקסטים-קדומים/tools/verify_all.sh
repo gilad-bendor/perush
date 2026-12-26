@@ -51,6 +51,7 @@ maqlu*	כשפים-ולחשים/maqlu_tools.py verify --strict
 canon	קנון-בית-הטבלה/canon_tools.py verify all
 incant	כשפים-ולחשים/incant_tools.py verify all --strict
 incant-self	כשפים-ולחשים/incant_tools.py selftest
+rites-base	כשפים-ולחשים/rites_base.py check
 hymn	הימנונות-ותפילות-אכדיים/hymn_tools.py verify all --strict
 hymn-self	הימנונות-ותפילות-אכדיים/hymn_tools.py selftest
 myth	מיתוסים-שומריים/myth_tools.py verify all --strict
@@ -65,6 +66,8 @@ prakrit	כתבי-הפראקריט/prakrit_tools.py verify all --strict
 prakrit-self	כתבי-הפראקריט/prakrit_tools.py selftest
 egypt	חכמה-ובריאה-במצרים/egypt_tools.py verify --strict
 egypt-self	חכמה-ובריאה-במצרים/egypt_tools.py selftest
+ebers-check	חכמה-ובריאה-במצרים/ebers_tables.py check
+ebers-self	חכמה-ובריאה-במצרים/ebers_tables.py selftest
 hesiod	הסיודוס/hesiod_tools.py verify --strict
 hesiod-self	הסיודוס/hesiod_tools.py selftest
 ugarit	מיתוסים-אוגריתיים/ugarit_tools.py verify --strict

@@ -71,6 +71,7 @@
 | `Wenamun--pMoskau-120/` | pMoskau 120: Wenamun | HSPTIJABEREHFI6HCEUABYSFGE | 144 | project 30 (WN1, WN2) |
 | `Kadesh/` | the Poem (pRaifé – pSallier III KAMEJLADXBCYBBJS7452FPF4BM, its colophon 6TVRZUM4J5DGXF22RUHAXEJFYA, Luxor L2 ZGA6QTAVA5FJTPJEJFFDNROTFY) and the Bulletin (Abu Simbel M6LKX7RT3NHBLNMKBKRJOOTZTI); the other copies | the list: `egypt_tools.py`, `MX` and `WITNESSES` | 131, 45 | project 31 (KD1, KD2, KB) |
 | `Hori--pAnastasi-I/`, `Hori--ostraca/` | the letter of Hori; 24 ostraca | YSMXWV2H3NBALAHHT6CK3FNKGE; the ostraca: `WITNESSES` | 231 | project 32 (HO1, HO2) |
+| `Ebers--pLeipzig/` | Papyrus Ebers (ed. L. Popko): 41 records of the text, 6 `nfr` glosses, 5 page numbers, the calendar on the back; retrieved 2026-12-25 (Round 14 run 1) | see `concordance_name_text_id.csv` ("Papyrus Ebers") | 2,340 | project 33 (EB1–EB12) |
 - **The order of pNu's chapters** (not in AED: each chapter is its own text): the Bonn Totenbuch-Projekt's object record
   TM 134299 (`https://totenbuch.awk.nrw.de/objekt/tm134299`, field "Inhalt"; retrieved 2026-11-06 with curl – the site's
   lists load by JavaScript, but an object page is plain HTML), matched to AED in `egypt_tools.py` `NU_ORDER`.

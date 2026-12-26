@@ -185,7 +185,7 @@ The ★ rows above were followed (the appointment formula in 239; *ĝar*, *gub*,
 | *X-me-en* | X – אני / X אני! | | Self-praise predicates. | 68–80, 88, 101, 115–117, 125 |
 | *ga-* + verb | אֵלְכָה, אֵצְאָה, אֶתְפַּעֵל (cohortative) | | | 116–123 |
 | *X za₃-mi₂* | X – תהילה! | | As G&S 193 / 472. | 85, 139 |
-| *mi₂ zid e* / *mi₂ (zid) dug₄* | בטיפוח של אמת אומרים / טיפח(ה) (באמת) | | | 3, 77, 134, 186 |
+| *mi₂ zid e* / *mi₂ (zid) dug₄* | בחיבה נאמנה אומרים / טיפח(ה) (באמת) | | | 3, 77, 134, 186 |
 | *me-te-aš (ḫe₂-)im-mi-ib-ĝal₂* | לעדי הם נתונים / לעדי יהיו נתונים | | | 23, 25, 31, 222, 230 |
 | *{d}en-ki (lugal abzu-ke₄) nam (n)im-mi-ib-tar-re* | אנקי (, מלך האפסו,) את גורלה/גורלו גוזר: | [divergence] ↔ `וַיְבָרֶךְ` (א:כב) | The fates. | 191, 211, 220 |
 | *X(-e) nam-mi-ib-dib* | אל X עבר | | | 210, 219 |
@@ -214,7 +214,7 @@ The ★ rows above were followed (the appointment formula in 239; *ĝar*, *gub*,
 | *šag₄-tum₂*; *si-dug₄*; *ḫur-saĝ*; *sig₇* | כרי המרעה; נקיקים; הר; רענן | | | 14, 15, 92, 123 |
 | *šid* (verb / noun); *itid*; *ud*; *mu* (year) | מנה / מניין; ירח; יום; שנה | [equivalent] ↔ א:יד | Corpus §6.2. | 17, 18, 44, 45 |
 | *šu du₇* | השלים (`המושלם`) | | | 17, 18, 48, 71, 111, 215, 227 |
-| *eš-bar*; *eš-bar kiĝ₂*; *unken* | גזירה; בקשת הגזירה; מועצה | | *purussû*. | 18, 19, 43, 85 |
+| *eš-bar*; *eš-bar kiĝ₂*; *unken* | הכרעה; בקשת ההכרעה; מועצה | | *purussû*. | 18, 19, 43, 85 |
 | *saĝ si* | במלוא (מניין) ראשים | [divergence] ↔ א:כח | *si* = `מלא`, tagged. | 20 |
 | *ka ba*; *niĝ₂ … lu-lu*; *ki us₂* | פה נפתח?; דבר מתרבה ומתרבה; אל הארץ הדביק | [equivalent] ↔ א:ג; א:כב | *lu* tagged. | 21 |
 | *pa* (branch); *gurun*; *gada*; *ḫa-ad* | ענף; פרי; פשתן; בוהק? | | *pa* "branch" is not `כנף`. | 22, 143 |

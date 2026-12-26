@@ -83,7 +83,7 @@ The Cairo vase (K, 29 lines) and papyrus Turin 1966 (T, 30 lines), drafted 2026-
 - ḥꜣ~n~rʾ n=j `הלוואי ואהיה` / `והיה לי` / `והייתה לי` / `ותבוא`; jr.j-rd.du / jr.j-ḏbꜥ `הנלווה אל`; `m-mn,t mj wꜣḏwꜣḏ mꜣḥ` `בכל יום, כשם שמוריק זר` (K22, K24); j:dd rdw=j `הוא העושה … איתן` (K2, K13); wdi̯ rʾ `נתן את פיו` (T1,11, T2,1); jri̯ (pꜣ) hrw m nfr `בילה את היום בטוב` (T1,9, T2,11).
 
 ### Proposals
-- ꜥḏꜥḏ `רינן`, ršrš / wnf / ršw `שמח`, ṯḥḥ.wt `גילה`, ḫntš `חדה`, nhm `הריע`; jmm.t `חביבות`; mnḫ.t `לבוש`, mnḫ `מצוין`; mss `כותונת`; pꜣq.t `מלמל`; sšr-nsw `שֵׁשׁ־המלך`; tjšps `תִּישֶׁפֶס`; jbr `אִיבִּי`; jwn `צבע`; wn.t-ḥr `ראי`; ḥnw.t "mistress" `גבירה`; ẖꜥm `ניגש`, tkn `קרב`; sšwꜣ `הוקיר`; smj `הגיד`; ḫnms `רֵעַ`; swnwn `חילה את פני`; sn "kiss" `נשק`; prḫ (verb) `פרח`, (noun) `פריחה`; ṯr.t `ערבה`; kꜣṯꜣ `קורטם`; nh.t `שקמה`; kꜣ.w `פירות־שקמה`, nq.w `בלוסים`; rnp.t `צמחים רעננים`; ḫnm.t `יָשְׁפֵה`; mfkꜣ.t `טורקיז`; ḥꜣp-ẖ.t `סתום־בטן`.
+- ꜥḏꜥḏ `רינן`, ršrš / wnf / ršw `שמח`, ṯḥḥ.wt `גילה`, ḫntš `חדה`, nhm `הריע`; jmm.t `חביבות`; mnḫ.t `לבוש`, mnḫ `מצוין`; mss `כותונת`; pꜣq.t `מלמל`; sšr-nsw `שֵׁשׁ־המלך`; tjšps `תִּישֶׁפֶס`; jbr `אִיבִּי`; jwn `צבע`; wn.t-ḥr `ראי`; ḥnw.t "mistress" `גבירה`; ẖꜥm `ניגש`, tkn `קרב`; sšwꜣ `הוקיר`; smj `הגיד`; ḫnms `רֵעַ`; swnwn `חילה את פני`; sn "kiss" `נשק`; prḫ (verb) `פרח`, (noun) `פריחה`; ṯr.t `ערבה`; kꜣṯꜣ `קורטם`; nh.t `שקמה`; kꜣ.w `פגי־שקמה`, nq.w `בלוסים`; rnp.t `צמחים רעננים`; ḫnm.t `יָשְׁפֵה`; mfkꜣ.t `טורקיז`; ḥꜣp-ẖ.t `סתום־בטן`.
 
 ### Key findings
 - The wishes of group B are for service, not possession: her maid, her washerman, her ring; to be what touches her.

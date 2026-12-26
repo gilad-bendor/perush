@@ -93,7 +93,7 @@ Words (first occurrence; all checked against the drafted lines at the end, ★):
 | *u₂*; *kiĝ₂*; *sag₂* | `עשב`; `ביקש`; `פיזר` | 44, 93, 105, 138 | |
 | *uš*; *sig₁₀* | `יסוד`; `הונח` / `מונח` | 45–46 | |
 | *ḫuĝ*; *lu₂ ḫuĝ-ĝa₂* | `שכר` (`תשכור`); `שכיר` | 45; 119 | not to be read `שֵׁכָר` (*kaš*, vocalized). |
-| *geme₂*; *gi₄-in*; *egir₂* | `אָמָה` (always vocalized); `שפחה`; `נסיכה` | 49, 132–133; 55; 132–133 | proverbs corpus (`אָמָה` ★ / `שפחה`); *nin* = `גבירה` elsewhere. |
+| *geme₂*; *gi₄-in*; *egir₂* | `אָמָה` (always vocalized); `אָמָה` (was `שפחה`, 2026-12-26); `נסיכה` | 49, 132–133; 55; 132–133 | proverbs corpus (`אָמָה` ★); *nin* = `גבירה` elsewhere. |
 | *ĝiš₃* | `איבר` | 49, 62 | plain, not euphemistic. |
 | *aš₂*; *aš₂ bal*; *aš₂ dug₄ / di* | `קללה`; `קלל`; `האומר קללה` | 50, 134, 137, 142 | lament / proverbs; `ארר` = *nam … ku₅*. |
 | *a₂ zig₃* | `בזרוע רמה` | 50, 62 | ↔ `בְּיָד רָמָה` (Num 15:30). |
@@ -198,7 +198,7 @@ Words (first occurrence; all checked against the drafted lines at the end, ★):
 
 ### Proposals for the shared renderings
 - §11.5: ***ša-*** (and *ši-*, *šu-*, *še₃-*) = `הֲרֵי`, always vocalized, before the verb; *bara-* = `בַּל` (vocalized); *na-nam* (affirmative) = nominal sentence.
-- *sug₆* = `החליף` (law corpus) in this corpus too; *du₇* = `נגף` (= *nakāpu*); *du₁₄* = `ריב` (= *ṣāltu*); *šu du₈* = `אחיזת־יד`; *igi-tum₃* = `משא־העין` (= *nīš īni*; 2026-10-23 harmonization: `חמדה`); *inim dirig* = `דבר יתר`; *inim sig-ga* = `הדבר השפל`; *geme₂* `אָמָה` / *gi₄-in* `שפחה` / *egir₂* `נסיכה`; *pu₂* = `בור`; *dur₃* = `עַיִר` (always vocalized); *e₂ kaš* = `בית השֵּׁכָר` (vocalized); *ka tar* = `התהלל`; *a₂ zig₃* = `בזרוע רמה`; *giri₁₇ šu ĝal₂* = `יד על אף הניח` (literal, against another corpus's `השתחווה`).
+- *sug₆* = `החליף` (law corpus) in this corpus too; *du₇* = `נגף` (= *nakāpu*); *du₁₄* = `ריב` (= *ṣāltu*); *šu du₈* = `אחיזת־יד`; *igi-tum₃* = `משא־העין` (= *nīš īni*; 2026-10-23 harmonization: `חמדה`); *inim dirig* = `דבר יתר`; *inim sig-ga* = `הדבר השפל`; *geme₂* `אָמָה` / *gi₄-in* `אָמָה` (was `שפחה`) / *egir₂* `נסיכה`; *pu₂* = `בור`; *dur₃* = `עַיִר` (always vocalized); *e₂ kaš* = `בית השֵּׁכָר` (vocalized); *ka tar* = `התהלל`; *a₂ zig₃* = `בזרוע רמה`; *giri₁₇ šu ĝal₂* = `יד על אף הניח` (literal, against another corpus's `השתחווה`).
 - Always vocalize (add to §8): `הֲרֵי`, `עַיִר`, `השֵּׁכָר`, `שֵׁנָה` (sleep), `אֶחְיֶה`, `אוֹכְלָה`.
 - `wisdom_tools.py`: the `שלם` allow-list entries `su[replace`, `su-su` never match ETCSL's lemma `sug6[to replace]` nor its forms (`ša-ba-ri-ib-su-su`); if `שלם` is ever wanted for *sug₆*, the entry should be `sug6[`. Not needed while *sug₆* = `החליף`.
 
@@ -248,7 +248,7 @@ Words (first occurrence in 143–280):
 | *me* | `הַ־מֶה` (always vocalized) | 204 | every corpus. |
 | *nir-ĝal₂*; *gaba-ĝal₂*; *nun* | `בעל־סמכות`; `בעל־חזה`; `נסיך` (`נסיכות`) | 204–205 | *egir₂* = `נסיכה`. |
 | *ezen* | `חג` | 208 | proverbs. |
-| *dam tuku* (marry) | `השיג אשה` | 208 | `לקח אשה` (proverbs) is reserved here; `נשא` = *il₂*. Open decision 11. |
+| *dam tuku* (marry) | `נשא אשה` | 208 | was `השיג` (2026-12-26 harmonization). |
 | *ḫuĝ* (209–211) | `שָׂכוּר` (vocalized: `שכור` reads "drunk") | 209–211 | ETCSL's lemma "to hire"; the temple corpus's *ḫuĝ* "rest" = `נח` is a homonym. |
 | *kug*; *za-gin₃*; *gada* | `כסף`; `ספיר`; `פשתן` | 210–211 | the 2026-10-21 harmonization (*za-gin₃* = `סַפִּיר`, Ex 24:10 noted). |
 | *lul* (of animals) | `שקרן` | 214, 218 | *lul* = `שקר`. |
@@ -287,7 +287,7 @@ Words (first occurrence in 143–280):
 | *nin*; *dub*; *za₃-mi₂*; *Nisaba* | `גבירה`; `לוח`; `תהילה`; `נִיסָבָּה` | 279–280 | §11.1. |
 
 ### Open decisions for the user
-11. ***dam tuku*** "take a wife" (208) is rendered `אשה אל תשיג (לך)`: `לקח` is reserved (*dab₅* / *leqû*) and `נשא` is *il₂*. The proverbs corpus has `לָקַח אִשָּׁה` for *dam tuku*, so this is a cross-corpus split.
+11. ***dam tuku*** "take a wife" (208) was rendered `אשה אל תשיג (לך)`; since the harmonization of 2026-12-26 it is `אשה אל תשא (לך)`, as in every Sumerian text.
 12. ***ur*** in 60 (ETCSL lemma "man") against *ur* "dog" in 266: if 60 is "dog", it reads `כלב אל תאכיל`.
 13. ***ab-ba* = `הזקן` in 258–259** ("the father is a god"), against ETCSL's "father". The binding formula word is kept so that 260 `עצת הזקן` = 13. The alternative `האב` would merge it with *a-a* (172).
 14. **190 *ba-ra-an-bal-e***: ORACC parses *bara-* (a strong negation: "he will not cross the river"). We follow ETCSL (*ba-* + *-ra-*): `(ו)את הנהר יעבור`.
@@ -317,7 +317,7 @@ Words (first occurrence in 143–280):
 - 143–152A ↔ 73–82A / 1–13 (see Pass (b)).
 - 155b = 138b; 224 shares the verb phrase of 103; 232 shares the verb phrase of 130; 249b = 15b.
 - CW: *kurunnu* `סובא` (221), *kadrû* `מתנה` (274–276). The ETCSL text has no parallel to CW's "honour father and mother" in these lines. 172–174 and 255–260 are the Sumerian counterpart, with `הטה אוזן` / `צוואר ייכנע` and no `כבד`.
-- Proverbs corpus: *dam tuku* (`לקח אשה` there, `השיג אשה` here: open decision 11).
+- Proverbs corpus: *dam tuku* `נשא אשה` in both (2026-12-26; decision 11).
 
 ### Proposals for the shared renderings
 - *ḫe₂-* + marû in a consequence clause = `אָכֵן` (192, 207), as in the legends-of-kings corpus.
@@ -426,7 +426,7 @@ Words (first occurrence in 143–280):
 | 201 | *an-edin-na {kuš}ummud ḫe₂-en-da-dar* | בערבה העליונה – נאד־המים עמו ייסדק! | `וַיִּקַּח לֶחֶם וְחֵמַת מַיִם` (בראשית כא:יד) | [equivalent] | the waterskin in the desert, the traveller's life (Hagar's runs out). |
 | 202 | *šag₄ ki aĝ₂ niĝ₂ e₂ du₃-du₃-u₃-dam* | לב אוהב – דבר בונה בית הוא | `חַכְמוֹת נָשִׁים בָּנְתָה בֵיתָהּ` (משלי יד:א) | [equivalent] | "building the house"; [divergence] `אִם-יְהוָה לֹא-יִבְנֶה בַיִת` (תהלים קכז:א). |
 | 203 | *šag₄ ḫul gig niĝ₂ e₂ gul-gul-lu-dam* | לב שונא – דבר הורס בית הוא | `שִׂנְאָה תְּעֹרֵר מְדָנִים;    וְעַל כָּל-פְּשָׁעִים תְּכַסֶּה אַהֲבָה` (משלי י:יב) | [equivalent] | the love / hate pair (202–203). |
-| 208 | *ezem-ma-ka dam na-an-tuku-tuku-e* | בחג – אשה אל תשיג (לך) | `וַחֲטַפְתֶּם לָכֶם אִישׁ אִשְׁתּוֹ מִבְּנוֹת שִׁילוֹ` (שופטים כא:כא) | [divergence] | a wife taken at a festival: the elders' advice in Judges, the father's warning here; also 248 (*kar* "abduct" = `חטף`). |
+| 208 | *ezem-ma-ka dam na-an-tuku-tuku-e* | בחג – אשה אל תשא (לך) | `וַחֲטַפְתֶּם לָכֶם אִישׁ אִשְׁתּוֹ מִבְּנוֹת שִׁילוֹ` (שופטים כא:כא) | [divergence] | a wife taken at a festival: the elders' advice in Judges, the father's warning here; also 248 (*kar* "abduct" = `חטף`). |
 | 209 | *šag₄-ga ḫuĝ-ĝa₂-am₃ bar-ra ḫuĝ-ĝa₂-am₃* | התוך – שָׂכוּר הוא; החוץ – שָׂכוּר הוא | `שֶׁקֶר הַחֵן וְהֶבֶל הַיֹּפִי` (משלי לא:ל) | [equivalent] | finery as a disguise. |
 | 210 | *za-gin₃* | ספיר | `כְּמַעֲשֵׂה לִבְנַת הַסַּפִּיר` (שמות כד:י) | [equivalent] | lapis lazuli = biblical `סַפִּיר` (the 2026-10-21 harmonization). |
 | 211 | *tug₂ … gada* | הבגד … הפשתן | `וְהַגִּלְיֹנִים וְהַסְּדִינִים וְהַצְּנִיפוֹת וְהָרְדִידִים` (ישעיהו ג:כג) | [equivalent] | the list of borrowed / proud finery. |

@@ -82,7 +82,7 @@ RESERVED_C = {
     # the vocabulary of the Psalms, the genre's biblical counterpart: reserved, or gated to its real counterpart
     B + P + r'(תהילה|תהילת|תהילתו|תהילתה|תהילתך|תהילתם|תהלה|תהלת|תהלות|תהילות)' + E: [r'za₃-mi₂|za₃-mim|zami\['],
     B + P + r'(הלל|הללו|הללויה|יהלל|יהללו|מהלל|מהולל|מהוללת|אהלל|נהלל|הילל|הללה|תהלל|תהללי)' + E: [],
-    B + P + r'(מזמור|מזמורי|מזמורים)' + E + r'|סלה': [],
+    B + P + r'(מזמור|מזמורי|מזמורים)' + E + r'|(?<![א-ת])סלה(?![א-ת])': [],
     B + P + r'(זמרה|זמרת|זימרה|זמר|זמרים|זמרו|יזמר|אזמרה|מזמר|מזמרת)' + E: [r'en₃-du|\bnar\b|nar-|\bnar\[|tigi|šir₃|šir\['],
     # `מבחר` "the choicest" (*niĝ₂ saĝ*, NG 113–114) is a noun, not מ + `בחר` (2026-11-15 harmonization)
     B + r'(?!ו?[הבלכש]{0,2}מבחר)' + P + r'(בחר|בחרה|בחרו|בחרני|יבחר|נבחר|נבחרת|בחיר|בחירו|בחירה|הנבחר|בוחר)' + E: [r'pa₃|pad₃|pad\['],
@@ -423,10 +423,14 @@ def rel(key, a, b, minr=0.6):
         if len(f) < 8:
             continue
         hits = []
+        sm = difflib.SequenceMatcher(None, '', f, autojunk=False)
         for f2, l2, t2, h2 in pool:
             if f2 == mine and l2 == lab:
                 continue
             if abs(len(t2) - len(f)) > max(len(f), 10):
+                continue
+            sm.set_seq1(t2)   # difflib's two cheap upper bounds first: the same hits, four times faster (2026-12-26)
+            if sm.real_quick_ratio() < minr or sm.quick_ratio() < minr:
                 continue
             r = difflib.SequenceMatcher(None, f, t2, autojunk=False).ratio()
             if r >= minr:
