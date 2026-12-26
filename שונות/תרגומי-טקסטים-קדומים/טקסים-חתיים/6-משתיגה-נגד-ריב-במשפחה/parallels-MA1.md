@@ -13,7 +13,7 @@ All typological; no historical link is argued. MA2 and MA3 repeat the lines (the
 | 152 (MA2 109, MA3 27) | [equivalent] | Lev 16:22 | an animal carries the evil on its back (the verb is *karp-* "lift") |
 | 181 (MA2 138, MA3 55) | [equivalent] | Jer 19:11 | a vessel broken with a spoken comparison |
 | 194 (MA2 151, MA3 67) | [divergence] | Lev 16:10 | the living animal before the god; here the old woman keeps it |
-| 212 (MA2 169, MA3 85) | [divergence] | Exod 23:24 | standing stones set up in order to be pushed over |
+| 212 (MA2 169, MA3 85) | [divergence] | Exod 23:24 | standing stones set up, then pushed over |
 | 223 (MA2 180, MA3 96) | [divergence] | Deut 18:10 | adults walk between fires |
 | 243 (MA2 201, MA3 106) | [cognate] | Jer 2:22 | *nitri-* = `נֶתֶר`, a loanword |
 | 245 (MA2 203, MA3 108) | [divergence] | Deut 21:6 | hands (and eyes) washed at the end of a rite |

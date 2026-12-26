@@ -171,6 +171,10 @@ These rituals do what those chapters do: a woman after birth, a house, a man who
 | *lammar* (of time) | `שעה` | MA3 2 |
 
 
+### From the review of MA (R1, 2026-12-26)
+- *=za* + *dā-* "takes for herself" `לוקחת לעצמה`; *paršiyanna-* (iterative) `פורס אחד אחד`; a past iterative of any verb `היה` + participle (`הייתם מקללים`).
+- After an open "as X –", "what you used to say –", "whoever –" the second half opens with `עתה`, not `ועתה` / `והנה` (F3 allows both).
+
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|

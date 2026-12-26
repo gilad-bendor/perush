@@ -52,7 +52,7 @@
 ### 8
 `NINDA EMṢU paraššulli 3 GA.KIN.AK TUR SÍG ZA.GÌN SÍG SA5 tepu`
 > פירורי לחם *חמוץ*, שלוש גבינות קטנות, מעט צמר כחול (ו)צמר אָדֹם,
-- **פירוק:** `NINDA EMṢU paraššulli` – NINDA "bread" + EMṢU (Akk.) "sour" + paršulli- "crumb, piece" (paršiya- "break") ("פירורי לחם חמוץ"); `3 GA.KIN.AK TUR` – GA.KIN.AK "cheese" + TUR "small"; "three" ("שלוש גבינות קטנות"); `SÍG ZA.GÌN` – SÍG "wool" + ZA.GÌN "blue" ("צמר כחול"); `SÍG SA5 tepu` – SÍG "wool" + SA₅ "red" + tepu- "a little" ("צמר אדם").
+- **פירוק:** `NINDA EMṢU paraššulli` – NINDA "bread" + EMṢU (Akk.) "sour" + paršulli- "crumb, piece" (paršiya- "break") ("פירורי לחם חמוץ"); `3 GA.KIN.AK TUR` – GA.KIN.AK "cheese" + TUR "small"; "three" ("שלוש גבינות קטנות"); `SÍG ZA.GÌN` – SÍG "wool" + ZA.GÌN "blue" ("צמר כחול"); `SÍG SA5 tepu` – SÍG "wool" + SA₅ "red" + tepu- "a little" ("מעט … צמר אדם").
 - **הערות:** החומר ל"חמוץ" הוא המילה האכדית *EMṢU*; אותו שורש כמו בעברית `חמץ`.
 
 ### 9
@@ -165,15 +165,16 @@
 ### 26
 `kāša=wa=(t)ta parā tittanunun mantallīēš EME{ḪÁ}-eš`
 > הנה, העמדתי לפניך את לשונות המַנְטַלִי,
-- **פירוק:** `kāša=wa=(t)ta` – kāša "behold" + =wa (quotative) + =tta "(to) you", sg. ("הנה"); `parā tittanunun` – parā "forth" + tittanu- "set up", pret. 1sg ("העמדתי"); `mantallīēš` – mantalli-, a kind of tongue, nom.-acc. pl. c. ("המנטלי"); `EME{ḪÁ}-eš` – EME "tongue", pl. c. ("את לשונות").
+- **פירוק:** `kāša=wa=(t)ta` – kāša "behold" + =wa (quotative) + =tta "(to) you", sg. ("הנה … לפניך"); `parā tittanunun` – parā "forth" + tittanu- "set up", pret. 1sg ("העמדתי"); `mantallīēš` – mantalli-, a kind of tongue, nom.-acc. pl. c. ("המנטלי"); `EME{ḪÁ}-eš` – EME "tongue", pl. c. ("את לשונות").
 - **תרגומים:** HPM: "les langues mantalli-".
 - **הערות:** *mantalli-* – מין של לשונות; משמעה המדויק אינו ידוע, ולכן בתעתיק.
 
 ### 27
 `nu=wa=šmaš kāša kēdani U4-ti {D}UTU-i kattan EME{ḪÁ} aniyanzi`
 > והנה, ביום הזה, אצל אֵל השמש, מטפלים בלשונות שלהם."
-- **פירוק:** `nu=wa=šmaš kāša` – nu "and" + =wa (quotative) + =šmaš "them; you", dat. pl. + kāša "behold" ("והנה"); `kēdani U4-ti` – kā- "this" + U₄ (šiwatt-) "day", d.-l. sg. ("ביום הזה"); `{D}UTU-i kattan` – {D}UTU "Sun-god", d.-l. + kattan "by, with" ("אצל אל השמש"); `EME{ḪÁ} aniyanzi` – EME "tongue", acc. pl. + aniya- "work on, treat", pres. 3pl ("מטפלים בלשונות").
+- **פירוק:** `nu=wa=šmaš kāša` – nu "and" + =wa (quotative) + =šmaš "them; you", dat. pl. + kāša "behold" ("והנה"); `kēdani U4-ti` – kā- "this" + U₄ (šiwatt-) "day", d.-l. sg. ("ביום הזה"); `{D}UTU-i kattan` – {D}UTU "Sun-god", d.-l. + kattan "by, with" ("אצל אל השמש"); `EME{ḪÁ} aniyanzi` – EME "tongue", acc. pl. + aniya- "work on, treat", pres. 3pl ("מטפלים בלשונות"; =šmaš: "שלהם").
 - **תרגומים:** HPM: "avec (ton aide), dieu Soleil"; אנו: "אצל אֵל השמש" (*kattan* "אצל, עם"), כך גם ב־203.
+- **הערות:** "שלהם" – של שני אדוני הטקס: הדיבור פונה אל אֵל השמש ומדבר עליהם. מי הם ה"מטפלים" אינו נאמר.
 
 ## § 8 – פסלי הבצק והעץ
 
@@ -186,7 +187,7 @@
 ### 29
 `n=at=kan SAG.DU{ḪÁ}=ŠUNU kariyanteš`
 > וראשיהם מכוסים,
-- **פירוק:** `n=at=kan` – nu "and" + =at "it; them", acc. n. + =kan; `SAG.DU{ḪÁ}=ŠUNU` – SAG.DU "head", pl. + =ŠUNU (Akk.) "their" ("ראשיהם"); `kariyanteš` – kariya- "cover", ptcp. nom. pl. c. ("מכוסים").
+- **פירוק:** `n=at=kan` – nu "and" + =at "they", nom. + =kan; `SAG.DU{ḪÁ}=ŠUNU` – SAG.DU "head", pl. + =ŠUNU (Akk.) "their" ("ראשיהם"); `kariyanteš` – kariya- "cover", ptcp. nom. pl. c. ("מכוסים").
 
 ### 30
 `n=uš ANA 2 BĒL SÍSKUR GÌR{ḪÁ}-aš peran katta dāi`
@@ -218,7 +219,7 @@
 `nu SÍG mittan dāi`
 > ולוקחת את הצמר האָדֹם,
 - **פירוק:** `nu` – nu "and" ("ו־"); `SÍG mittan` – SÍG "wool" + mitti- / mitta- "red", acc. sg. c. ("את הצמר האדם"); `dāi` – dā- "take", pres. 3sg ("לוקחת").
-- **הערות:** *mitti-* הוא המילה החיתית לצמר הָאָדֹם, במקום הסימן SA₅ (8, 32).
+- **הערות:** *mitti-* הוא המילה החיתית לצמר אָדֹם, במקום הסימן SA₅ (8, 32).
 
 ### 35
 `n=at=šamaš=kan IŠTU GÍR šer arḫa kuerzi`
@@ -240,10 +241,11 @@
 
 ### 38
 `kinun=a=wa=šmaš=kan kāša apedaš U4-aš EME{ḪÁ} {D}Āndāliyaš IŠTU GÍR karašta`
-> ועתה, הנה, אַנְדָּלִיָּה כרת מכם בסכין את לשונות הימים ההם."
-- **פירוק:** `kinun=a=wa=šmaš=kan kāša` – kinuna "but now" + =wa (quotative) + =šmaš "you", pl. + =kan + kāša "behold" ("ועתה, הנה"); `apedaš U4-aš` – apa- "that" + U₄ (šiwatt-) "day", gen.-d.-l. pl. ("הימים ההם"); `EME{ḪÁ}` – EME "tongue", pl. ("לשונות"); `{D}Āndāliyaš` – Andaliya, a deity, nom. ("אנדליה"); `IŠTU GÍR` – IŠTU (Akk.) "with" + GÍR "knife" ("בסכין"); `karašta` – karš- "cut off", pret. 3sg ("כרת").
+> עתה, הנה, אַנְדָּלִיָּה כרת מכם בסכין את לשונות הימים ההם."
+- **פירוק:** `kinun=a=wa=šmaš=kan kāša` – kinuna "but now" + =wa (quotative) + =šmaš "you", pl. + =kan + kāša "behold" ("עתה, הנה"); `apedaš U4-aš` – apa- "that" + U₄ (šiwatt-) "day", gen.-d.-l. pl. ("הימים ההם"); `EME{ḪÁ}` – EME "tongue", pl. ("לשונות"); `{D}Āndāliyaš` – Andaliya, a deity, nom. ("אנדליה"); `IŠTU GÍR` – IŠTU (Akk.) "with" + GÍR "knife" ("בסכין"); `karašta` – karš- "cut off", pret. 3sg ("כרת").
 - **תרגומים:** HPM: "a séparer pour vous les langues de ces jours".
 - **הערות:** אַנְדָּלִיָּה – אלוהות שאינה נזכרת בטקס עוד. הדיבור אומר בעבר מה שהזקנה עשתה זה עתה בסכין (35).
+- **הערות:** "עתה" בלי ו־: כאן נסגר המשפט שנפתח בשורה הקודמת. [סטייה מן הנוסחה: סיום המשפט הפתוח]
 
 ### 39
 `n=an=kan ḫaššī [pe]ššiyazzi`
@@ -271,7 +273,7 @@
 `kāš=wa KU6-uš arunaš GU4.MAḪ-aš`
 > "הדג הזה הוא פר הים.
 - **פירוק:** `kāš=wa KU6-uš` – kā- "this", nom. sg. c. + =wa (quotative) + KU₆ "fish", nom. sg. c. ("הדג הזה"); `arunaš GU4.MAḪ-aš` – aruna- "sea", gen. + GU₄.MAḪ "bull", nom. sg. c. ("פר הים").
-- **הערות:** הדג נקרא "פר הים": הגדול בחיות הים, כפר בבהמות היבשה. בשל כך הוא יכול לשאת את המשל: הוא נותק מן הים, וכך יינתקו הלשונות. המשל בנוי על פועל אחד, *tuḫš-* "לנתק" (44, 45, ואחריהם 54, 70, 74, 75).
+- **הערות:** הדג נקרא "פר הים"; למה – אינו נאמר. המשל שאחריו (44–45) בנוי על פועל אחד, *tuḫš-* "לנתק" (44, 45, ואחריהם 54, 70, 74, 75).
 - **הערת שוליים:** הסימנים GU₄.MAḪ, "פר" (מילולית "שור גדול").
 
 ### 44
@@ -281,9 +283,10 @@
 
 ### 45
 `kinun=a tuḫšandu [ap]edaš U4-aš EME[{Ḫ]}Á ḫūrtāuš`
-> ועתה יינתקו לשונות הימים ההם (ו)הקללות!"
-- **פירוק:** `kinun=a` – kinuna "but now" ("ועתה"); `tuḫšandu` – tuḫš- "cut off, detach", imper. 3pl ("יינתקו"); `[ap]edaš U4-aš` – apa- "that" + U₄ (šiwatt-) "day", gen.-d.-l. pl. ("הימים ההם"); `EME[{Ḫ]}Á` – EME "tongue", pl. ("לשונות"); `ḫūrtāuš` – ḫurtai- "curse", nom.-acc. pl. c. ("הקללות").
+> עתה יינתקו לשונות הימים ההם (ו)הקללות!"
+- **פירוק:** `kinun=a` – kinuna "but now" ("עתה"); `tuḫšandu` – tuḫš- "cut off, detach", imper. 3pl ("יינתקו"); `[ap]edaš U4-aš` – apa- "that" + U₄ (šiwatt-) "day", gen.-d.-l. pl. ("הימים ההם"); `EME[{Ḫ]}Á` – EME "tongue", pl. ("לשונות"); `ḫūrtāuš` – ḫurtai- "curse", nom.-acc. pl. c. ("הקללות").
 - **תרגומים:** HPM: "se séparent de ces jours"; אנו: "לשונות הימים ההם", כמו 38 ו־54.
+- **הערות:** "עתה" בלי ו־, כי כאן נסגר המשל "כשם ש־" של 44. [סטייה מן הנוסחה: סיום המשל]
 
 ### 46
 `nu=kan KU6-un [ḫaš]šī peššiyazzi`
@@ -308,7 +311,7 @@
 `[n]=at=za tiššatwa ḫalzāi`
 > וקוראת לו תִּישַּׁתְוָה,
 - **פירוק:** `[n]=at=za` – nu "and" + =at "it; them", acc. n. + =za (reflexive) ("לו"); `tiššatwa` – tiššatwa, the name of a ritual thing ("תישתוה"); `ḫalzāi` – ḫalzai- "call", pres. 3sg ("וקוראת").
-- **נוסחים:** MA2 7: "וקוראים לו תִּישַּׁתְוָה". גם בכתב יד C של הנוסח הזה כתוב "וקוראים" (*ḫalziššanzi*), כמו MA2 7.
+- **נוסחים:** MA2 7: "וקוראים לו תִּישַּׁתְוָה". גם בכתב יד C של הנוסח הזה כתוב "וקוראים" (*ḫalziššanzi*), כמו MA2 7. MA3 6: "[…] את התישתוה היא שָׂמָה".
 - **הערות:** *tiššatwa* – מילה שמשמעה אינו ידוע; היא השם של הצמר הכרוך בחֵלֶב. HPM משאירה אותה בתעתיק.
 - **הערת שוליים:** תִּישַּׁתְוָה: מילה שמשמעה אינו ידוע, השם של הצמר הכרוך בחֵלֶב.
 
@@ -316,7 +319,7 @@
 `n=at ANA 2 BĒL SÍSKUR [šer] ēpzi`
 > ומחזיקה אותו [מעל] שני אדוני הטקס,
 - **פירוק:** `n=at` – nu "and" + =at "it; them", acc. n. ("אותו"); `ANA 2 BĒL SÍSKUR` – ANA (Akk.) "to; of" + "two" + BĒLU (Akk.) / EN "lord" + SÍSKUR "ritual" ("שני אדוני הטקס"); `[šer] ēpzi` – šer "above" + ēpp- "hold", pres. 3sg ("מחזיקה").
-- **נוסחים:** MA2 8: "ומחזיקה אותו מעל אדוני הטקס".
+- **נוסחים:** MA2 8: "ומחזיקה אותו מעל אדוני הטקס"; MA3 7: "[והזקנה] מסובבת אותו [סביב] אדון הטקס".
 
 ### 51
 `nu kiššan memai`
@@ -331,8 +334,9 @@
 
 ### 53
 `kinun=a=wa kāša tiššatwa`
-> ועתה, הנה התִּישַּׁתְוָה,
-- **פירוק:** `kinun=a=wa kāša tiššatwa` – kinuna "but now" + =wa (quotative) + kāša "behold" + tiššatwa, the name of a ritual thing ("ועתה, הנה התישתוה").
+> עתה, הנה התִּישַּׁתְוָה,
+- **פירוק:** `kinun=a=wa kāša tiššatwa` – kinuna "but now" + =wa (quotative) + kāša "behold" + tiššatwa, the name of a ritual thing ("עתה, הנה התישתוה").
+- **הערות:** "עתה" בלי ו־: כאן נסגר המשפט שנפתח בשורה הקודמת. [סטייה מן הנוסחה: סיום המשפט הפתוח]
 
 ### 54
 `[nu=wa=šm]aš=kan tuḫšan ēštu tueggaš apedaš [U4-aš] EME{ḪÁ}`
@@ -356,7 +360,7 @@
 
 ### 57
 `nu DUḪ.LÀL EME{ḪÁ} iy[azzi]`
-> [ועושה] מן השעווה לשונות,
+> ועושה מן השעווה לשונות,
 - **פירוק:** `nu` – nu "and" ("ו־"); `DUḪ.LÀL` – DUḪ.LÀL "wax" ("השעווה"); `EME{ḪÁ}` – EME "tongue", pl. ("לשונות"); `iy[azzi]` – iya- "make, do", pres. 3sg ("עושה").
 
 ### 58
@@ -392,14 +396,15 @@
 
 ### 63
 `kuit=[wa=za=kan] kuit ištarna ḫūrzaketten`
-> "כל מה שקיללתם זה את זה –
-- **פירוק:** `kuit=[wa=za=kan] kuit` – kuit kuit "whatever", acc. sg. n. + =wa (quotative) + =za (reflexive) + =kan ("כל מה ש"); `ištarna` – ištarna "between, in the middle" ("זה את זה"); `ḫūrzaketten` – ḫurt- "curse", iter., pret. 2pl ("קיללתם").
+> "כל מה שהייתם מקללים זה את זה –
+- **פירוק:** `kuit=[wa=za=kan] kuit` – kuit kuit "whatever", acc. sg. n. + =wa (quotative) + =za (reflexive) + =kan ("כל מה ש"); `ištarna` – ištarna "between, in the middle" ("זה את זה"); `ḫūrzaketten` – ḫurt- "curse", iter., pret. 2pl ("הייתם מקללים").
 
 ### 64
 `kin[un=a=wa] apuš ḫūrtauš EME{ḪÁ} {D}UTU-uš GÙB-la w[aḫnuddu]`
-> [ועתה], את הקללות ההן, את הלשונות, [יסובב] אֵל השמש שמאלה!"
-- **פירוק:** `kin[un=a=wa]` – kinuna "but now" + =wa (quotative) ("ועתה"); `apuš` – apa- "that", acc. pl. c. ("ההן"); `ḫūrtauš` – ḫurtai- "curse", acc. pl. c. ("את הקללות"); `EME{ḪÁ}` – EME "tongue", pl. ("את הלשונות"); `{D}UTU-uš` – {D}UTU "Sun-god", nom. ("אל השמש"); `GÙB-la` – GÙB-la- "left", all. / adv. ("שמאלה"); `w[aḫnuddu]` – waḫnu- "turn", imper. 3sg ("יסובב").
+> [עתה], את הקללות ההן, את הלשונות, [יסובב] אֵל השמש שמאלה!"
+- **פירוק:** `kin[un=a=wa]` – kinuna "but now" + =wa (quotative) ("עתה"); `apuš` – apa- "that", acc. pl. c. ("ההן"); `ḫūrtauš` – ḫurtai- "curse", acc. pl. c. ("את הקללות"); `EME{ḪÁ}` – EME "tongue", pl. ("את הלשונות"); `{D}UTU-uš` – {D}UTU "Sun-god", nom. ("אל השמש"); `GÙB-la` – GÙB-la- "left", all. / adv. ("שמאלה"); `w[aḫnuddu]` – waḫnu- "turn", imper. 3sg ("יסובב").
 - **הערות:** "שמאלה" – הכיוון ההפוך; אֵל השמש, ולא הזקנה, מתבקש לסובב.
+- **הערות:** "עתה" בלי ו־: כאן נסגר המשפט שנפתח בשורה הקודמת. [סטייה מן הנוסחה: סיום המשפט הפתוח]
 
 ### 65
 `n=at=kan ḫaššī peššiyazzi`
@@ -411,18 +416,18 @@
 ### 66
 `nu=kan ANA 2 BĒL SÍSKUR kuit SÍG [ZA.GÌ]N SÍG SA5 šūil tueggaš kitta`
 > והצמר [הכחול], הצמר האָדֹם, החוט, אשר מונח על גופם של שני אדוני הטקס,
-- **פירוק:** `nu=kan` – nu "and" + =kan ("ו־"); `ANA 2 BĒL SÍSKUR` – ANA (Akk.) "to; of" + "two" + BĒLU (Akk.) / EN "lord" + SÍSKUR "ritual" ("שני אדוני הטקס"); `kuit` – kui- "which, what", nom.-acc. sg. n. ("אשר"); `SÍG [ZA.GÌ]N` – SÍG "wool" + ZA.GÌN "blue" ("הצמר הכחול"); `SÍG SA5` – SÍG "wool" + SA₅ "red" ("הצמר האדם"); `šūil` – šuil- "thread", acc. n. ("החוט"); `tueggaš` – tuekka- "body", gen.-d.-l. pl. ("גופם"); `kitta` – ki- "lie, be laid", pres. 3sg / 3pl ("מונח").
+- **פירוק:** `nu=kan` – nu "and" + =kan ("ו־"); `ANA 2 BĒL SÍSKUR` – ANA (Akk.) "to; of" + "two" + BĒLU (Akk.) / EN "lord" + SÍSKUR "ritual" ("שני אדוני הטקס"); `kuit` – kui- "which, what", nom.-acc. sg. n. ("אשר"); `SÍG [ZA.GÌ]N` – SÍG "wool" + ZA.GÌN "blue" ("הצמר הכחול"); `SÍG SA5` – SÍG "wool" + SA₅ "red" ("הצמר האדם"); `šūil` – šuil- "thread", nom. n. ("החוט"); `tueggaš` – tuekka- "body", gen.-d.-l. pl. ("גופם"); `kitta` – ki- "lie, be laid", mp., pres. 3sg ("מונח").
 - **נוסחים:** MA2 24: "והצמר האָדֹם, הצמר הכחול, אשר מונח על גופם של אדוני הטקס".
 
 ### 67
 `išnaš=ašm[aš k]uiēš 2 ALAM peran katta kianta`
 > ושני פסלי הבצק אשר מונחים לפניהם למטה,
-- **פירוק:** `išnaš=ašm[aš` – išna- "dough", gen. (+ =ma) + =šmaš "them", dat. pl. ("הבצק"); `k]uiēš 2 ALAM` – kui- "which", nom. pl. + "two" + ALAM "figure" ("ושני פסלי הבצק אשר"); `peran katta` – peran "before" + katta "down" ("לפניהם למטה"); `kianta` – ki- "lie, be laid", pres. 3sg / 3pl ("מונחים").
+- **פירוק:** `išnaš=ašm[aš` – išna- "dough", gen. + =šmaš "them", dat. pl. ("הבצק"); `k]uiēš 2 ALAM` – kui- "which", nom. pl. + "two" + ALAM "figure" ("ושני פסלי הבצק אשר"); `peran katta` – peran "before" + katta "down" ("לפניהם למטה"); `kianta` – ki- "lie, be laid", mp., pres. 3pl ("מונחים").
 
 ### 68
 `ŠU{ḪÁ} išnaš=ma=(š)šan EME{ḪÁ} išnaš kue INA SAG.DU{ḪÁ}=ŠUNU kianda`
 > וִידֵי הבצק (ו)לשונות הבצק אשר מונחות על ראשיהם –
-- **פירוק:** `ŠU{ḪÁ}` – ŠU "hand", pl. ("וידי"); `išnaš=ma=(š)šan` – išna- "dough", gen. + =ma + =ššan ("הבצק"); `EME{ḪÁ}` – EME "tongue", pl. ("לשונות"); `išnaš kue` – išna- "dough", gen. + kui- "which", nom. pl. n. ("הבצק אשר"); `INA SAG.DU{ḪÁ}=ŠUNU` – INA (Akk.) "on" + SAG.DU "head" + =ŠUNU (Akk.) "their" ("על ראשיהם"); `kianda` – ki- "lie, be laid", pres. 3sg / 3pl ("מונחות").
+- **פירוק:** `ŠU{ḪÁ}` – ŠU "hand", pl. ("וידי"); `išnaš=ma=(š)šan` – išna- "dough", gen. + =ma + =ššan ("הבצק"); `EME{ḪÁ}` – EME "tongue", pl. ("לשונות"); `išnaš kue` – išna- "dough", gen. + kui- "which", nom. pl. n. ("הבצק אשר"); `INA SAG.DU{ḪÁ}=ŠUNU` – INA (Akk.) "on" + SAG.DU "head" + =ŠUNU (Akk.) "their" ("על ראשיהם"); `kianda` – ki- "lie, be laid", mp., pres. 3pl ("מונחות").
 - **נוסחים:** MA2 26: "והידיים והלשונות של הבצק אשר מונחות על ראשיהם".
 
 ## § 16 – הסרת הפסלים והחוט
@@ -510,9 +515,9 @@
 
 ### 83
 `[nu=wa kāša] apel U4-aš EME{ḪÁ}-eš`
-> [והנה] לשונות היום ההוא,
-- **פירוק:** `[nu=wa kāša]` – nu "and" + =wa (quotative) + kāša "behold" ("והנה"); `apel U4-aš` – apa- "that", gen. sg. + U₄ (šiwatt-) "day", gen. sg. ("היום ההוא"); `EME{ḪÁ}-eš` – EME "tongue", pl. c. ("לשונות").
-- **נוסחים:** MA2 40: "והנה לשונות [היום ההוא], שלכם".
+> [הנה] לשונות היום ההוא,
+- **פירוק:** `[nu=wa kāša]` – nu "and" + =wa (quotative) + kāša "behold" ("הנה"); `apel U4-aš` – apa- "that", gen. sg. + U₄ (šiwatt-) "day", gen. sg. ("היום ההוא"); `EME{ḪÁ}-eš` – EME "tongue", pl. c. ("לשונות").
+- **נוסחים:** MA2 40: "הנה לשונות [היום ההוא], שלכם".
 
 ### 84
 `kinun=a=war=aš k[āša addāš] {D}UTU-uš tarmait`
@@ -568,7 +573,6 @@
 `nu=kan išnan ḫaššī dāi`
 > ושָׂמָה את הבצק על הָאָח.
 - **פירוק:** `nu=kan` – nu "and" + =kan ("ו־"); `išnan` – išna- "dough", acc. sg. c. ("את הבצק"); `ḫaššī dāi` – ḫašša- "hearth", d.-l. sg. + dai- "put", pres. 3sg ("ושמה … על האח").
-- **נוסחים:** MA3 6: "[…] את התישתוה היא שָׂמָה".
 
 ## § 20 – הַשֶּׂה: "הנה התחליף שלכם"
 
@@ -581,7 +585,6 @@
 `n=an=kan {MUNUS}ŠU.GI ANA 2 BĒL SÍSKUR šer ēpzi`
 > והזקנה מחזיקה אותו מעל שני אדוני הטקס,
 - **פירוק:** `n=an=kan` – nu "and" + =an "it, him", acc. sg. c. + =kan ("אותו"); `{MUNUS}ŠU.GI` – {MUNUS}ŠU.GI "old woman", nom. ("הזקנה"); `ANA 2 BĒL SÍSKUR` – ANA (Akk.) "to; of" + "two" + BĒLU (Akk.) / EN "lord" + SÍSKUR "ritual" ("שני אדוני הטקס"); `šer ēpzi` – šer "above" + ēpp- "hold", pres. 3sg ("מחזיקה").
-- **נוסחים:** MA3 7: "[והזקנה] מסובבת אותו [סביב] אדון הטקס".
 
 ### 95
 `nu kiššan tezzi`
@@ -595,7 +598,7 @@
 - **פירוק:** `kāša=wa=šmaš` – kāša "behold" + =wa (quotative) + =šmaš "you", dat. pl. ("הנה"); `tarpalliš` – tarpalli- "substitute", nom. sg. c. ("התחליף").
 - **הקבלה:** [equivalent] `וַיִּקַּח אֶת הָאַיִל וַיַּעֲלֵהוּ לְעֹלָה תַּחַת בְּנוֹ` (בראשית כב:יג) – בהמה אחת במקום אדם. כאן התחליף מקבל את הקללות ביריקה (99); שם אין העברה כזו.
 - **הערות:** *tarpalli-* "תחליף": הַשֶּׂה בא במקום אדוני הטקס. הוא תחליף של "הגוף" (97), אחריו שֶׂה שחור לראשים ולגוף (111), גור כלבים לכל הגוף (157), וסיר לראש (230).
-- **הערת שוליים:** תחליף (*tarpalli-*): דבר שבא במקום אדוני הטקס ומקבל את מה שהיה עליהם.
+- **הערת שוליים:** תחליף (*tarpalli-*): דבר שבא במקום אדוני הטקס; לתוך פיו של הַשֶּׂה הזה הם יורקים (99).
 
 ### 97
 `nu=wa=šmaš tueggaš tarpalliš ēštu`
@@ -681,7 +684,7 @@
 ### 111
 `SAG{ḪÁ}=ašmaš tueggaš ḫūmandāš tarpalliš UDU GE6`
 > "לראשיכם, לכל הגוף – תחליף הוא הַשֶּׂה השחור,
-- **פירוק:** `SAG{ḪÁ}=ašmaš` – SAG(.DU) "head", pl. (+ =wa, quotative) + =šmaš "your" ("לראשיכם"); `tueggaš` – tuekka- "body", gen.-d.-l. pl. ("הגוף"); `ḫūmandāš` – ḫumant- "all, whole", gen.-d.-l. ("כל"); `tarpalliš` – tarpalli- "substitute", nom. sg. c. ("תחליף"); `UDU GE6` – UDU "sheep" + GE₆ "black" ("השה השחור").
+- **פירוק:** `SAG{ḪÁ}=ašmaš` – SAG(.DU) "head", pl. + =šmaš "your" ("לראשיכם"); `tueggaš` – tuekka- "body", gen.-d.-l. pl. ("הגוף"); `ḫūmandāš` – ḫumant- "all, whole", gen.-d.-l. ("כל"); `tarpalliš` – tarpalli- "substitute", nom. sg. c. ("תחליף"); `UDU GE6` – UDU "sheep" + GE₆ "black" ("השה השחור").
 
 ### 112
 `KA×U-i EME-i ḫūrtauš=(š)a EGIR-an`
@@ -886,7 +889,7 @@
 `kēdaš=a=wa=(š)šan idāluš lālaš QĀTAMMA tuēkki lē paizzi`
 > כך אַל תלך הלשון הרעה אל גופם של אלה!"
 - **פירוק:** `kēdaš=a=wa=(š)šan` – kā- "this", d.-l. pl. + =a + =wa (quotative) + local particle ("אלה"); `idāluš lālaš` – idālu- "evil", nom. sg. c. + lala- (EME) "tongue", nom. sg. c. ("הלשון הרעה"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `tuēkki` – tuekka- "body", d.-l. sg. ("אל גופם"); `lē paizzi` – lē "not!" + pai- "go", pres. 3sg ("אל תלך").
-- **נוסחים:** MA2 103: "כך אַל תלך הלשון הרעה אל גופם של שני אדוני הטקס האלה"; MA3 21: "[כך] גם אַל תלך [הלשון] הרעה אל [גופו] של אדון הטקס [הזה]".
+- **נוסחים:** MA2 103: "כך אַל תלך הלשון הרעה אל גופם של שני אדוני הטקס האלה"; MA3 21: "[כך] אַל תלך [הלשון] הרעה גם אל [גופו] של אדון הטקס [הזה]".
 - **הערות:** "אלה" – שני אדוני הטקס; הטקסט אינו כותב כאן את השם, MA2 103 כותב אותו.
 
 ## § 28 – הלטאה והצמר
@@ -919,7 +922,7 @@
 `[karapdu=wa pidd]alliš GÌR-aš idālun EME-an`
 > "[תרים] הרגל *המהירה* את הלשון הרעה!
 - **פירוק:** `[karapdu=wa` – karp- "lift, carry", imper. 3sg + =wa (quotative) ("תרים"); `pidd]alliš GÌR-aš` – pittalli- "swift"? (pittai- "run") + GÌR (pata-) "foot", nom. sg. c. ("הרגל המהירה"); `idālun EME-an` – idālu- "evil" + EME (lala-) "tongue", acc. sg. c. ("הלשון הרעה").
-- **הערות:** "מהירה": *pittalli-* קרוב לפועל *pittai-* "לרוץ". התכונות של בעל החיים הן הכלי: רגל, גב ושן נושאים את הלשון הרעה הלאה.
+- **הערות:** "מהירה": *pittalli-* קרוב לפועל *pittai-* "לרוץ". התכונות של בעל החיים הן הכלי: הרגל, הגב והשן מתבקשים להרים את הלשון הרעה (151–153).
 
 ### 152
 `[nu=war=an iškiša]z karapdu`
@@ -1086,7 +1089,7 @@
 `{GIŠ}PÈŠ {GIŠ}GEŠTIN ḪÁD.DU.A {UZU}SA MUN appuzzi anda dāi`
 > תאנים, צימוקים, גיד, מֶלַח (ו)חֵלֶב היא שָׂמָה לתוכם,
 - **פירוק:** `{GIŠ}PÈŠ` – PÈŠ "fig" ("תאנים"); `{GIŠ}GEŠTIN ḪÁD.DU.A` – GEŠTIN "wine, grape" + ḪÁD.DU.A "dried" ("צימוקים"); `{UZU}SA` – {UZU}SA "sinew" ("גיד"); `MUN` – MUN "salt" ("מלח"); `appuzzi` – appuzzi- "tallow", acc. ("חלב"); `anda dāi` – anda "in" + dai- "put", pres. 3sg ("שמה לתוכם").
-- **נוסחים:** MA2 134: "וגם תנובת־עץ – תאנים, צימוקים –, גיד, מֶלַח (ו)חֵלֶב היא שָׂמָה לתוכם"; MA3 52: "ועוד: תאנים, צימוקים, גיד, מֶלַח (ו)חֵלֶב היא [שָׂמָה לתוכם]".
+- **נוסחים:** MA2 134: "וגם תנובת־עץ, תאנים, צימוקים, גיד, מֶלַח (ו)חֵלֶב היא שָׂמָה לתוכם"; MA3 52: "ועוד: תאנים, צימוקים, גיד, מֶלַח (ו)חֵלֶב היא [שָׂמָה לתוכם]".
 
 ### 178
 `nu=kan {MUNUS}ŠU.GI {DUG}ḫupuwaya ḫaššī anda laḫuškezzi`
@@ -1112,7 +1115,7 @@
 `tuwarnattaru=war=at {DUG}ḫupuwaya KA×U-it EME-it`
 > "יישברו כלי החופוואי, בפה, בלשון!"
 - **פירוק:** `tuwarnattaru=war=at` – duwarna- "break", mp., imper. 3sg + =wa(r) (quotative) + =at "it, they", nom. n. ("יישברו"); `{DUG}ḫupuwaya` – {DUG}ḫupuwai-, a vessel, nom.-acc. ("כלי החופוואי"); `KA×U-it EME-it` – KAxU (aiš) "mouth", instr. + EME (lala-) "tongue", instr. ("בפה, בלשון").
-- **נוסחים:** MA2 138: "ישברו אותם כלי החופוואי, בפה, בלשון".
+- **נוסחים:** MA2 138: "כלי החופוואי יִשְׁבְּרוּ אותם, בפה, בלשון".
 - **הקבלה:** [equivalent] `כָּכָה אֶשְׁבֹּר אֶת הָעָם הַזֶּה וְאֶת הָעִיר הַזֹּאת כַּאֲשֶׁר יִשְׁבֹּר אֶת כְּלִי הַיּוֹצֵר` (ירמיהו יט:יא) – שבירת כלי עם דיבור שאומר מה עוד יישבר. שם העם והעיר נשברים, כאן הדברים והקללות.
 
 ### 182
@@ -1123,10 +1126,11 @@
 
 ### 183
 `7 NINDA.SIG=ya paršiyannai`
-> גם שבעה לחמים דקים היא פורסת,
-- **פירוק:** `7 NINDA.SIG=ya` – NINDA.SIG "thin bread" + =ya "also"; "seven" ("גם שבעה לחמים דקים"); `paršiyannai` – paršiya- "break", pres. 3sg ("פורסת").
-- **נוסחים:** MA2 140: "גם שישה לחמים דקים היא פורסת"; MA3 57: "גם שישה לחמים דקים היא פורסת".
+> גם שבעה לחמים דקים היא פורסת אחד אחד,
+- **פירוק:** `7 NINDA.SIG=ya` – NINDA.SIG "thin bread" + =ya "also"; "seven" ("גם שבעה לחמים דקים"); `paršiyannai` – paršiyanna- (paršiya- "break"), iter., pres. 3sg ("פורסת אחד אחד").
+- **נוסחים:** MA2 140: "גם שישה לחמים דקים היא פורסת אחד אחד"; MA3 57: "גם שישה לחמים דקים היא פורסת אחד אחד".
 - **הערות:** גם הלחם "נפרס" באותו רגע שבו הכלי נשבר.
+- **תרגומים:** HPM: "rompt"; *paršiyanna-* היא צורת החזרה של "לפרוס", ולכן "אחד אחד", כמו 182 ו־184.
 
 ### 184
 `n=aš=kan ḫaššī and[a p]eššiškezzi`
@@ -1143,10 +1147,10 @@
 ### 186
 `[n=an=za n]akkuššin ḫalziššai`
 > וקוראת [לו] נַקּוּשִׁי,
-- **פירוק:** `[n=an=za` – nu "and" + =an "it, him", acc. sg. c. + =za (reflexive) ("לו"); `n]akkuššin` – nakkušši- (Hurrian loanword) "one let go", acc. sg. c. ("נקושי"); `ḫalziššai` – ḫalzai- "call", pres. 3sg ("וקוראת").
+- **פירוק:** `[n=an=za` – nu "and" + =an "it, him", acc. sg. c. + =za (reflexive) ("לו"); `n]akkuššin` – nakkušši- (Hurrian loanword) "one let go", acc. sg. c. ("נקושי"); `ḫalziššai` – ḫalzai- "call", iter., pres. 3sg ("וקוראת").
 - **תרגומים:** HPM: "bouc émissaire"; מונח של המתרגמת מויקרא טז; אנו מתעתקים. זהו שֶׂה (UDU).
-- **הערות:** *nakkušši-* – מילה חורית השאולה לחיתית, "המשולח". הַשֶּׂה מוקדש לשמש אך אינו נהרג (194), והזקנה לוקחת אותו לה (195). מה היא עושה בו אינו נאמר.
-- **הערת שוליים:** נַקּוּשִׁי: מילה חורית לבהמה "משולחת". השֶּׂה הזה אינו נהרג; הזקנה לוקחת אותו לה.
+- **הערות:** *nakkušši-* – מילה חורית השאולה לחיתית, "המשולח". הַשֶּׂה מוקדש לשמש אך אינו נהרג (194), והזקנה לוקחת אותו לעצמה (195). מה היא עושה בו אינו נאמר.
+- **הערת שוליים:** נַקּוּשִׁי: מילה חורית לבהמה "משולחת". השֶּׂה הזה אינו נהרג; הזקנה לוקחת אותו לעצמה.
 
 ### 187
 `nu=za {MUNUS}ŠU.GI NINDA.GUR4.R[A] KU7 tar[n]aš {DUG}KUKU GEŠTIN=ya dāi`
@@ -1196,8 +1200,8 @@
 
 ### 195
 `n=an=za {MUNUS}ŠU.G[I=pat dāi]`
-> הזקנה [עצמה לוקחת] אותו לה.
-- **פירוק:** `n=an=za` – nu "and" + =an "it, him", acc. sg. c. + =za (reflexive) ("אותו לה"); `{MUNUS}ŠU.G[I=pat` – {MUNUS}ŠU.GI "old woman", nom. + =pat "herself" ("הזקנה עצמה"); `dāi]` – dā- "take", pres. 3sg ("לוקחת").
+> הזקנה [היא הלוקחת] אותו לעצמה.
+- **פירוק:** `n=an=za` – nu "and" + =an "it, him", acc. sg. c. + =za (reflexive) ("אותו לעצמה"); `{MUNUS}ŠU.G[I=pat` – {MUNUS}ŠU.GI "old woman", nom. + =pat "precisely, she" ("הזקנה היא ה…"); `dāi]` – dā- "take", pres. 3sg ("לוקחת").
 
 ## § 37 – שבע היתדות
 
@@ -1302,8 +1306,8 @@
 `[n]u=kan ištarna 7 {NA4}ḫuwaši išgaranzi`
 > ובתווך קובעים שבע מצבות,
 - **פירוק:** `[n]u=kan` – nu "and" + =kan ("ו־"); `ištarna` – ištarna "between, in the middle" ("ובתווך"); `7 {NA4}ḫuwaši` – {NA₄}ḫuwaši- "standing stone"; "seven" ("שבע מצבות"); `išgaranzi` – iškar- "stick in, set in a row", pres. 3pl ("קובעים").
-- **הקבלה:** [divergence] `וְשַׁבֵּר תְּשַׁבֵּר מַצֵּבֹתֵיהֶם` (שמות כג:כד) – שם מצבות של פולחן זר נשברות; כאן אדוני הטקס מקימים, ואחר כך דוחפים אותן ברגליהם, והן הדברים שנאמרו (220–221).
-- **הערות:** *ḫuwaši-* היא אבן זקופה. הן נקבעות לזמן הטקס כדי ליפול.
+- **הקבלה:** [divergence] `וְשַׁבֵּר תְּשַׁבֵּר מַצֵּבֹתֵיהֶם` (שמות כג:כד) – שם מצבות של פולחן זר נשברות; כאן מקימים אותן (מי – אינו נאמר), ואדוני הטקס דוחפים אותן ברגליהם; נפילתן היא משל לדברים שבאו מן הפה (220–221).
+- **הערות:** *ḫuwaši-* היא אבן זקופה. הן נקבעות כאן ונדחפות ב־222.
 - **הערת שוליים:** מצבות (*ḫuwaši-*): אבנים זקופות, שאדוני הטקס דוחפים ברגליהם (222).
 
 ### 213
@@ -1338,15 +1342,16 @@
 
 ### 218
 `[kuiš=war=at uetešket {NA4}ḫuwāši{ḪÁ} tānita]`
-> "[מי שבנה אותן, *הציב* את המצבות] –
-- **פירוק:** `[kuiš=war=at uetešket` – kui- "who", nom. sg. c. + =wa(r) (quotative) + =at "them", acc. n. + wete- "build", iter., pret. 3sg ("מי שבנה אותן"); `{NA4}ḫuwāši{ḪÁ}` – {NA₄}ḫuwaši- "standing stone", acc. pl. ("את המצבות"); `tānita]` – tānit- "set up"? (cf. Luwian taniti- "stele"), pret. 3sg ("הציב").
-- **נוסחים:** MA3 91: "מי שבנה אותן – [הוא] *הציב* אותן".
+> "[מי שהיה בונה אותן, *הציב* את המצבות] –
+- **פירוק:** `[kuiš=war=at uetešket` – kui- "who", nom. sg. c. + =wa(r) (quotative) + =at "them", acc. n. + wete- "build", iter., pret. 3sg ("מי שהיה בונה אותן"); `{NA4}ḫuwāši{ḪÁ}` – {NA₄}ḫuwaši- "standing stone", acc. pl. ("את המצבות"); `tānita]` – tānit- "set up"? (cf. Luwian taniti- "stele"), pret. 3sg ("הציב").
+- **נוסחים:** MA3 91: "מי שהיה בונה אותן – [הוא] *הציב* אותן".
 - **הערות:** *tānita* – פועל נדיר, כאן "הציב"? (לפי הלוּוִית *taniti-* "אסטלה"). HPM: "érigé et installé".
 
 ### 219
 `[kinun=a=war=at=kan kāša lagāri]`
-> [ועתה, הנה, הן נוטות ונופלות].
-- **פירוק:** `[kinun=a=war=at=kan kāša` – kinuna "but now" + =wa(r) (quotative) + =at "they", nom. n. + =kan + kāša "behold" ("ועתה, הנה, הן"); `lagāri]` – lag- "lean, fall over", mp., pres. 3sg ("נוטות ונופלות").
+> [עתה, הנה, הן נוטות ונופלות].
+- **פירוק:** `[kinun=a=war=at=kan kāša` – kinuna "but now" + =wa(r) (quotative) + =at "they", nom. n. + =kan + kāša "behold" ("עתה, הנה, הן"); `lagāri]` – lag- "lean, fall over", mp., pres. 3sg ("נוטות ונופלות").
+- **הערות:** "עתה" בלי ו־: כאן נסגר המשפט שנפתח בשורה הקודמת. [סטייה מן הנוסחה: סיום המשפט הפתוח]
 
 ### 220
 `[nu=wa=kan ANA 2 BĒL SÍSKUR apēdani U4-ti kuit KA×U-az EME-az uit]`
@@ -1391,7 +1396,7 @@
 
 ### 226
 `[n]=at=za {MUNUS}ŠU.GI dāi`
-> והזקנה לוקחת אותם לה.
+> והזקנה לוקחת אותם לעצמה.
 - **פירוק:** `[n]=at=za` – nu "and" + =at "it; them", acc. n. + =za (reflexive) ("אותם"); `{MUNUS}ŠU.GI` – {MUNUS}ŠU.GI "old woman", nom. ("הזקנה"); `dāi` – dā- "take", pres. 3sg ("לוקחת").
 
 ## § 42 – הסיר והקערה הגדולה
@@ -1425,8 +1430,8 @@
 
 ### 232
 `nu=wa=šmaš ḫūmanda uddār IŠTU GÌR{ḪÁ}=KUNU ar[teni]`
-> ואל כל הדברים ברגליכם [אתם *מגיעים*]!"
-- **פירוק:** `nu=wa=šmaš` – nu "and" + =wa (quotative) + =šmaš "you", pl. ("אל"); `ḫūmanda uddār` – ḫumant- "all" + uttar "word, thing", nom.-acc. pl. n. ("כל הדברים"); `IŠTU GÌR{ḪÁ}=KUNU` – IŠTU (Akk.) "with" + GÌR "foot", pl. + =KUNU (Akk.) "your" (pl.) ("ברגליכם"); `ar[teni]` – ar- "arrive, reach"?, pres. 2pl ("אתם מגיעים").
+> ואתם *מגיעים* ברגליכם אל כל הדברים."
+- **פירוק:** `nu=wa=šmaš` – nu "and" + =wa (quotative) + =šmaš "you", pl. ("ואתם"); `ḫūmanda uddār` – ḫumant- "all" + uttar "word, thing", nom.-acc. pl. n. ("כל הדברים"); `IŠTU GÌR{ḪÁ}=KUNU` – IŠTU (Akk.) "with" + GÌR "foot", pl. + =KUNU (Akk.) "your" (pl.) ("ברגליכם"); `ar[teni]` – ar- "arrive, reach"?, pres. 2pl ("ואתם מגיעים … אל").
 - **תרגומים:** HPM: "Vous allez briser toutes les (mauvaises) paroles avec vos pieds" – לפי 234; אנו לפי הפועל *ar-*, "להגיע".
 - **הערות:** *arteni* – "אתם מגיעים, דורכים"? או "אתם רוחצים" (*arra-*, 245). הכתיב אינו מכריע.
 
@@ -1463,7 +1468,7 @@
 ### 238
 `n=at=za tiwariya ḫalziššai`
 > וקוראת לו טִיוַרִיָה,
-- **פירוק:** `n=at=za` – nu "and" + =at "it; them", acc. n. + =za (reflexive) ("לו"); `tiwariya` – tiwariya, a plant-name (Luwian Tiwat- "Sun-god") ("טיוריה"); `ḫalziššai` – ḫalzai- "call", pres. 3sg ("וקוראת").
+- **פירוק:** `n=at=za` – nu "and" + =at "it; them", acc. n. + =za (reflexive) ("לו"); `tiwariya` – tiwariya, a plant-name (Luwian Tiwat- "Sun-god") ("טיוריה"); `ḫalziššai` – ḫalzai- "call", iter., pres. 3sg ("וקוראת").
 - **נוסחים:** MA3 100: "וקוראים [לו טִיוַרִיָה]".
 - **הערות:** *tiwariya* – השם קרוב אולי ל־*Tiwat-*, שמו של אֵל השמש בלוּוִית; העשב הוא "של אֵל השמש" (237).
 

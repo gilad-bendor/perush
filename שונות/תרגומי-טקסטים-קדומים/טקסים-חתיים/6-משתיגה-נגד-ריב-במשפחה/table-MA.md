@@ -45,6 +45,8 @@ Clause numbers of HPM (MA1 = CTH 404.1.I, MA2 = .II, MA3 = .III). Every small di
 - The curses stand behind the mouth and tongue MA1 112; (it stands) behind the mouth, the tongue and the curses MA2 69.
 - "The tooth, let it lift" MA1 153, MA3 28: "with the tooth" MA2 110.
 - "Let the vessels be broken" MA1 181, MA3 55: active "let the vessels break them" MA2 138.
+- MA1 242 "holds out water from a cup or a bowl": two clauses, "takes water" and "holds it out", MA2 199–200, MA3 104–105. The word "water" is written at the ox horn in MA1 246 only.
+- MA1 187 the sweet loaf "of a *tarna*": without the measure MA2 144, MA3 61.
 - "They do not kill the sheep" MA1 194, MA3 67: "no longer / not again" (*namma*) MA2 151.
 - "Look after the land and the custom" MA1 250: "the custom of the land" MA2 208, MA3 113.
 - The seal "be moved" MA1 251, MA3 114: "be opened" MA2 209 (its manuscript E: "be moved").

@@ -112,12 +112,12 @@ One file for the three texts. Same Hittite, same Hebrew: checked by script; brac
 | `nu UDU {D}UTU-i ḫikzi` | `ומגישה את הַשֶּׂה לאֵל השמש` | 3: MA1 188; MA2 145; MA3 62 |
 | `nu=kan UDU šipanti` | `ומקריבה את הַשֶּׂה` | 3: MA1 191; MA2 148; MA3 65 |
 | `NINDA.GUR4.RA=ya paršiya` | `וגם לחם עבה היא פורסת` | 3: MA1 192; MA2 149; MA3 66 |
-| `n=an=za {MUNUS}ŠU.GI=pat dāi` | `הזקנה עצמה לוקחת אותו לה` | 3: MA1 195; MA2 152; MA3 68 |
+| `n=an=za {MUNUS}ŠU.GI=pat dāi` | `הזקנה היא הלוקחת אותו לעצמה` | 3: MA1 195; MA2 152; MA3 68 |
 | `nu NINDA.GUR4.RA GA.KIN.AK=ya {D}UTU-i paršiya` | `ופורסת את הלחם העבה ואת הגבינה לאֵל השמש` | 3: MA1 198; MA2 155; MA3 71 |
 | `tarmān=war=at ēštu KAxU-it EME-it {D}UTU-i kattan` | `יהיה זה תקוע ביתדות, בפה, בלשון, אצל אֵל השמש` | 3: MA1 203; MA2 160; MA3 76 |
 | `nu paḫḫur ZAG-az GÙB-laz=ziya warnuwanzi` | `ומבעירים אש מימין ומשמאל` | 3: MA1 211; MA2 168; MA3 84 |
 | `nu=kan ištarna 7 {NA4}ḫuwaši išgaranzi` | `ובתווך קובעים שבע מצבות` | 3: MA1 212; MA2 169; MA3 85 |
-| `kinun=a=war=at=kan kāša lagāri` | `ועתה, הנה, הן נוטות ונופלות` | 3: MA1 219; MA2 176; MA3 92 |
+| `kinun=a=war=at=kan kāša lagāri` | `עתה, הנה, הן נוטות ונופלות` | 3: MA1 219; MA2 176; MA3 92 |
 | `nu {MUNUS}ŠU.GI {D}UTU-aš uelku dāi` | `והזקנה לוקחת את עשב אֵל השמש` | 3: MA1 237; MA2 194; MA3 99 |
 | `kuwapi=wa karūilēš LUGAL{MEŠ} EGIR-pa uwanzi` | `כאשר המלכים הקדמונים יבואו בחזרה` | 3: MA1 249; MA2 207; MA3 112 |
 | `n=uš takšan kuwāpi anda tittanumi` | `וכאשר אני מעמידה אותם יחד` | 3: MA1 254; MA2 3, 212 |

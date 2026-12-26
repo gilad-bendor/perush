@@ -591,7 +591,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 |---|---|---|---|
 | F1 | `^(?:\[?\s*)?takku` | `(?:^\| )ו?אם(?: \|$)` | *takku* = `אִם` (a clause opening with *takku*) |
 | F2 | `\bkarū\b\|\bkaru(?:pat)?\b` | `לפנים` | the former tariff; elsewhere *karū* is also "already" `כבר` [keys: HL1 HL2 HLPT IN] |
-| F3 | `\bkinun=a\b\|\bkinuna\b` | `ועתה` | "but now" |
+| F3 | `\bkinun=a\b\|\bkinuna\b` | `(?<![א-ת])ו?עתה` | "but now" |
 | F4 | `parna=šš[eē]=a šuw\|parnašš?[eēi][iy]?a šuw` | `ואל ביתו יביט` | "and he looks to his house" |
 | F5 | `^n=aš aki$\|^naš aki$` | `וימות` | "and he dies" (the case's second clause) |
 | F6 | `(?:qa-as-sú\|qāssu\|šu-aš=ššet\|šu-aš\|kešš?[ai]r\S*) waštai` | `ידו חוטאת` | "his hand errs" (the unintended killing) |

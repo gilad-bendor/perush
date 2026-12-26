@@ -15,6 +15,7 @@
 > "את [לשונות] השעה ההיא, הנה, אֵל השמש האב תקע ביתדות,
 - **פירוק:** `apēl=wa lamnaš` – apa- "that", gen. sg. + =wa (quotative) + lammar "hour, moment", gen. sg. ("השעה ההיא"); `[EME{ḪÁ}` – EME "tongue", pl. ("לשונות"); `k]āša` – kāša "behold" ("הנה"); `attaš` – atta- "father", nom. sg. ("האב"); `{D}UTU-uš` – {D}UTU "Sun-god", nom. ("אל השמש"); `tarmāit` – tarmai- "nail, fasten with pegs", pret. 3sg ("תקע … ביתדות").
 - **נוסחים:** MA1 84: "ועתה, [הנה], אֵל השמש [האב] תקע אותן ביתדות". "השעה ההיא" (*lamnaš*) במקום "היום ההוא" של MA1 83–84 ו־MA2 40–41; אין "אותן".
+- **הערות:** *lamnaš* יכול להיות גם "של (ה)שם" (*lāman*), "לשונות שמו"; "השעה ההיא" (*lammar*) לפי "היום ההוא" שבשני הנוסחים האחרים, וכך גם HPM.
 
 ### 3
 `[n=at=kan] INA {ḪUR.SAG}Amanakkipalu tarmāit`
@@ -41,14 +42,14 @@
 `[…=ka]n? tiššaduwa dāi`
 > […] את התישתוה היא שָׂמָה.
 - **פירוק:** `[…=ka]n?` – (broken) + =kan; `tiššaduwa` – tiššatwa, the name of a ritual thing ("התישתוה"); `dāi` – dai- "put", pres. 3sg ("שמה").
-- **נוסחים:** MA1 92: "ושָׂמָה את הבצק על הָאָח".
+- **נוסחים:** MA1 49: "וקוראת לו תִּישַּׁתְוָה".
 - **הערות:** *tiššaduwa* הוא כתיב אחר של *tiššatwa* (MA1 49). הפועל *dāi* יכול להיות גם "לוקחת" (כך HPM: "elle prend le tiššaduwa").
 
 ### 7
 `n=at=kan {M[}UNUSŠU.GI ANA] EN SISKUR [wa]ḫnuzi`
 > [והזקנה] מסובבת אותו [סביב] אדון הטקס,
 - **פירוק:** `n=at=kan` – nu "and" + =at "it; them", acc. n. + =kan ("אותו"); `{M[}UNUSŠU.GI` – {MUNUS}ŠU.GI "old woman", nom. ("הזקנה"); `ANA] EN SISKUR` – ANA (Akk.) "to; of" + EN "lord" + SISKUR "ritual" (no number, no gender) ("אדון הטקס"); `[wa]ḫnuzi` – waḫnu- "turn, make circle", pres. 3sg ("מסובבת").
-- **נוסחים:** MA1 94: "והזקנה מחזיקה אותו מעל שני אדוני הטקס". בלי *šer* "מעל": "סביב", לא "מעל".
+- **נוסחים:** MA1 50: "ומחזיקה אותו [מעל] שני אדוני הטקס". בלי *šer* "מעל": "סביב", לא "מעל".
 
 ### 8
 `nu kiššan memai`
@@ -64,13 +65,14 @@
 ### 10
 `[… kāš]a? UDU BABBAR UDU GE6 aniyanun`
 > […] [הנה?], בשֶׂה לָבָן (ו)בשֶׂה שחור טיפלתי."
-- **פירוק:** `[…` – (broken); `kāš]a?` – kāša "behold" ("הנה"); `UDU BABBAR` – UDU "sheep" + BABBAR "white", acc. ("בשה לבן"); `UDU GE6` – UDU "sheep" + GE₆ "black" ("שה שחור"); `aniyanun` – aniya- "work on, treat", pret. 1sg ("טיפלתי").
+- **פירוק:** `[…` – (broken); `kāš]a?` – kāša "behold" ("הנה"); `UDU BABBAR` – UDU "sheep" + BABBAR "white", acc. ("בשה לבן"); `UDU GE6` – UDU "sheep" + GE₆ "black" ("בשה שחור"); `aniyanun` – aniya- "work on, treat", pret. 1sg ("טיפלתי").
 - **נוסחים:** שֶׂה לָבָן ושֶׂה שחור נזכרים רק כאן יחד, ובעבר: בנוסח הזה אין הסצנות של השיות והחזרזיר (MA1 93–136).
 
 ### 11
 `[n=at=kan ḫaššī] anda dāi`
 > ושָׂמָה [אותם] פנימה [אל הָאָח].
 - **פירוק:** `[n=at=kan` – nu "and" + =at "it; them", acc. n. + =kan ("אותם"); `ḫaššī] anda dāi` – ḫašša- "hearth", d.-l. sg. + anda "in" + dai- "put", pres. 3sg ("ושמה … פנימה אל האח").
+- **הערות:** "אותם" ו"הָאָח" משוחזרים, ומה היא שָׂמָה אינו נאמר; ב־MA1 55 ו־MA2 13 הלשונות הן המושלכות אל הָאָח.
 
 ## § 3 – הטיט, הבצק והכמון
 
@@ -125,7 +127,7 @@
 
 ### 21
 `[kēdani=ya=wa=kan ANA] EN SISKUR idāluš [EME-aš NÍ.TE QĀTAMM]A lē paizzi`
-> [כך] גם אַל תלך [הלשון] הרעה אל [גופו] של אדון הטקס [הזה]!"
+> [כך] אַל תלך [הלשון] הרעה גם אל [גופו] של אדון הטקס [הזה]!"
 - **פירוק:** `[kēdani=ya=wa=kan` – kā- "this", d.-l. sg. + =ya "also" + =wa (quotative) + =kan ("הזה"); `ANA] EN SISKUR` – ANA (Akk.) "to; of" + EN "lord" + SISKUR "ritual" (no number, no gender) ("אדון הטקס"); `idāluš [EME-aš` – idālu- "evil", nom. sg. c. + lala- (EME) "tongue", nom. sg. c. ("הלשון הרעה"); `NÍ.TE` – NÍ.TE "body" (= tuekka-) ("גופו"); `QĀTAMM]A` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `lē paizzi` – lē "not!" + pai- "go", pres. 3sg ("אל תלך").
 - **נוסחים:** MA1 146: "כך אַל תלך הלשון הרעה אל גופם של אלה". "גם" (*=ya*), ו"הזה" ביחיד.
 
@@ -330,9 +332,9 @@
 
 ### 57
 `6 NINDA.SIG{MEŠ}=ya paršiyannai`
-> גם שישה לחמים דקים היא פורסת,
-- **פירוק:** `6 NINDA.SIG{MEŠ}=ya` – NINDA.SIG "thin bread", pl. + =ya "also"; "six" ("גם שישה לחמים דקים"); `paršiyannai` – paršiya- "break", pres. 3sg ("פורסת").
-- **נוסחים:** MA1 183: "גם שבעה לחמים דקים היא פורסת". שישה, כמו MA2 140.
+> גם שישה לחמים דקים היא פורסת אחד אחד,
+- **פירוק:** `6 NINDA.SIG{MEŠ}=ya` – NINDA.SIG "thin bread", pl. + =ya "also"; "six" ("גם שישה לחמים דקים"); `paršiyannai` – paršiyanna- (paršiya- "break"), iter., pres. 3sg ("פורסת אחד אחד").
+- **נוסחים:** MA1 183: "גם שבעה לחמים דקים היא פורסת אחד אחד". שישה, כמו MA2 140.
 
 ### 58
 `[n=aš=kan] ḫaššī anda peššiškezzi`
@@ -350,7 +352,7 @@
 `n=an=zan nakkuššin [ḫalziššai]`
 > [וקוראת] לו נַקּוּשִׁי,
 - **פירוק:** כמו MA1 186. `n=an=zan` – nu "and" + =an "it, him", acc. sg. c. + =za (reflexive) ("לו").
-- **הערת שוליים:** נַקּוּשִׁי: מילה חורית לבהמה "משולחת". השֶּׂה הזה אינו נהרג; הזקנה לוקחת אותו לה.
+- **הערת שוליים:** נַקּוּשִׁי: מילה חורית לבהמה "משולחת". השֶּׂה הזה אינו נהרג; הזקנה לוקחת אותו לעצמה.
 
 ### 61
 `[nu=za] {MUNUS}ŠU.GI 1 NINDA.GUR4.RA KU7 1 {DUG}KUKUB GEŠTIN=ya [dāi]`
@@ -392,8 +394,8 @@
 
 ### 68
 `n=an=zan {MUNUS}ŠU.GI=pat dāi`
-> הזקנה עצמה לוקחת אותו לה.
-- **פירוק:** כמו MA1 195. `n=an=zan` – nu "and" + =an "it, him", acc. sg. c. + =za (reflexive) ("אותו לה").
+> הזקנה היא הלוקחת אותו לעצמה.
+- **פירוק:** כמו MA1 195. `n=an=zan` – nu "and" + =an "it, him", acc. sg. c. + =za (reflexive) ("אותו לעצמה").
 
 ## § 11 – יתדות הארד
 
@@ -483,7 +485,7 @@
 ### 83
 `[šarlā]nza=war=aš {D}UTU-uš KA×U-i EM[E-i] EGIR-an`
 > "מרומם הוא, אֵל השמש, מאחורי הפה, הלשון!"
-- **פירוק:** `[šarlā]nza=war=aš` – šarlai- "exalt", ptcp. nom. sg. c. + =wa(r) (quotative) + =aš "he", nom. ("מרומם הוא"); `{D}UTU-uš` – {D}UTU "Sun-god", nom. ("אל השמש"); `KA×U-i EM[E-i]` – KAxU (aiš) "mouth", d.-l. sg. + EME (lala-) "tongue", d.-l. sg. ("מאחורי הפה, הלשון"); `EGIR-an` – EGIR(-an) "again, afterwards".
+- **פירוק:** `[šarlā]nza=war=aš` – šarlai- "exalt", ptcp. nom. sg. c. + =wa(r) (quotative) + =aš "he", nom. ("מרומם הוא"); `{D}UTU-uš` – {D}UTU "Sun-god", nom. ("אל השמש"); `KA×U-i EM[E-i]` – KAxU (aiš) "mouth", d.-l. sg. + EME (lala-) "tongue", d.-l. sg. ("מאחורי הפה, הלשון"); `EGIR-an` – EGIR-an "behind" ("מאחורי").
 - **נוסחים:** MA1 210: "מרומם אֵל השמש, מאחורי הפה, הלשון". "הוא" (*=aš*) נוסף.
 
 ## § 14 – האש מימין ומשמאל ושבע המצבות
@@ -531,14 +533,15 @@
 
 ### 91
 `[kui]š=war=at uet[ešket nu=war]=at tānita`
-> "מי שבנה אותן – [הוא] *הציב* אותן,
-- **פירוק:** `[kui]š=war=at uet[ešket` – kui- "who", nom. sg. c. + =wa(r) (quotative) + =at "them", acc. n. + wete- "build", iter., pret. 3sg ("מי שבנה אותן"); `nu=war]=at` – nu "and" + =wa(r) (quotative) + =at "them", acc. n. ("אותן"); `tānita` – tānit- "set up"? (cf. Luwian taniti- "stele"), pret. 3sg ("הציב").
-- **נוסחים:** MA1 218: "[מי שבנה אותן, *הציב* את המצבות]". "הוא הציב אותן" הוא משפט לעצמו (*nu=war=at*); ב־MA1 218 "המצבות" כתובות.
+> "מי שהיה בונה אותן – [הוא] *הציב* אותן,
+- **פירוק:** `[kui]š=war=at uet[ešket` – kui- "who", nom. sg. c. + =wa(r) (quotative) + =at "them", acc. n. + wete- "build", iter., pret. 3sg ("מי שהיה בונה אותן"); `nu=war]=at` – nu "and" + =wa(r) (quotative) + =at "them", acc. n. ("אותן"); `tānita` – tānit- "set up"? (cf. Luwian taniti- "stele"), pret. 3sg ("הציב").
+- **נוסחים:** MA1 218: "[מי שהיה בונה אותן, *הציב* את המצבות]". "הוא הציב אותן" הוא משפט לעצמו (*nu=war=at*); ב־MA1 218 "המצבות" כתובות.
 
 ### 92
 `k[inun=a=war=at=kan kā]ša [lag]āri`
-> [ועתה], הנה, הן [נוטות ונופלות].
+> [עתה], הנה, הן [נוטות ונופלות].
 - **פירוק:** כמו MA1 219.
+- **הערות:** "עתה" בלי ו־: כאן נסגר המשפט שנפתח בשורה הקודמת. [סטייה מן הנוסחה: סיום המשפט הפתוח]
 
 ### 93
 `nu=wa=kan ANA [EN SISKUR apēdani] U4-ti kuit [KA×U-a]z EME-az uit`
@@ -576,7 +579,7 @@
 `n=[at=za arḫa pe]ššiyazi`
 > משליך [אותם] מעליו.
 - **פירוק:** `n=[at=za` – nu "and" + =at "it; them", acc. n. + =za (reflexive) ("אותם"); `arḫa pe]ššiyazi` – arḫa "off, away" + peššiya- "throw", pres. 3sg ("משליך אותם מעליו").
-- **נוסחים:** MA1 225: "משליכים אותם מעליהם". אין אחריו "והזקנה לוקחת אותם לה" (MA1 226, MA2 183), ואין הסיר והקערה הגדולה (MA1 227–236).
+- **נוסחים:** MA1 225: "משליכים אותם מעליהם". אין אחריו "והזקנה לוקחת אותם לעצמה" (MA1 226, MA2 183), ואין הסיר והקערה הגדולה (MA1 227–236).
 
 ## § 17' – עשב אֵל השמש
 
@@ -646,6 +649,7 @@
 > [ועוד]: הוא שופך לתוך קרן שור,
 - **פירוק:** `[namma=kan]` – namma "further" + =kan ("ועוד"); `ANA SI.GU4` – ANA (Akk.) "to" + SI "horn" + GU₄ "ox" ("קרן שור"); `anda lāḫui` – anda "in" + laḫuwa- "pour", pres. 3sg ("שופך לתוך").
 - **נוסחים:** MA1 246: "ועוד: שופכים מים לתוך קרן שור".
+- **תרגומים:** HPM: "elle verse", הזקנה; הפועל ביחיד בלי נושא. אנו: אדון הטקס, כי הוא הנושא ב־107–108 וב־110.
 
 ### 110
 `[n=at EN SISKUR š]er šīēzzi`
@@ -662,7 +666,7 @@
 ### 112
 `[kuwapi=wa] karūiliuš LUGAL{MEŠ} [EGIR-pa uwanz]i`
 > "[כאשר] המלכים הקדמונים [יבואו בחזרה],
-- **פירוק:** כמו MA1 249. `karūiliuš LUGAL{MEŠ}` – karuili- "ancient, former", nom. pl. c. + LUGAL "king", pl. ("המלכים הקדמונים").
+- **פירוק:** כמו MA1 249. `karūiliuš LUGAL{MEŠ}` – karuili- "ancient, former", nom. pl. c. (in the form of the acc.) + LUGAL "king", pl. ("המלכים הקדמונים").
 
 ### 113
 `nu=wa=za KUR-e-aš šaklain [EGIR-an kappuw]ānzi`
