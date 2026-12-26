@@ -1212,7 +1212,7 @@ def cmd_selftest():
 
 
 # ---------------------------------------------------------------- composites
-_OL, _OC = ("KUB 26.13+", "KUB 40.24", "KBo 50.108+"), ("KUB 26.1+", "KUB 26.8", "KBo 50.258+", "KUB 31.97", "KUB 23.67", "KUB 22.46")
+_OL, _OC = ("KUB 26.13+", "KUB 40.24", "KBo 50.108+"), ("KUB 26.1+", "KUB 26.8", "KBo 50.258+", "KUB 31.97", "KUB 23.67", "KBo 22.46")
 NOT_WITNESS = {"HA": ("KBo 50.198",), "OL": _OC + ("KBo 50.122",), "OC": _OL + ("KBo 50.122",), "BG": ("KUB 26.17+",)}  # filed under the same CTH number, another text (Akkadian versions are skipped by lg="Akk")
 
 

@@ -2,7 +2,7 @@
 # A row = one line of the lead tablet; label = <paragraph>.<line>, the paragraphs by the tablets' rulings.
 # [ ] = lost in every copy; a sign that another copy preserves stands without brackets, and the note names the copy.
 # Left out by the measured rule (fewer than half of the paragraph's lines are readable): §§4, 5, 7, 8, 9 and the lost lines between them.
-# Lead: KUB 26.1+; copies KUB 26.8, KBo 50.258+, KUB 31.97, KUB 23.67, KUB 22.46.
+# Lead: KUB 26.1+; copies KUB 26.8, KBo 50.258+, KUB 31.97, KUB 23.67, KBo 22.46.
 label	sec	ms	ms_lines	text	witnesses	note
 1.1	1	KUB 26.1+	{1+2} Vs. I 1	[U]M-MA {m}tu-ud-ḫa-⸢li⸣-ia ⸢LUGAL⸣ GAL LUGAL-iz-zi-aḫ-ḫa-at-wa		
 1.2	1	KUB 26.1+	{1+2} Vs. I 2	[nu]-wa šu-um-me-iš {LÚ.MEŠ}SAG A-NA SAG.DU {D}UTU-ŠI		
@@ -27,9 +27,9 @@ label	sec	ms	ms_lines	text	witnesses	note
 3.5	3	KUB 26.1+	{1} Vs. I 21	nu kiš-an me-ma-at-te-ni ku-in-wa-an-na-aš im-ma	KBo 50.258+:{3+2} Vs. I 6′!/5′; KUB 26.8:Vs. I 11′; KUB 26.8:Vs. I 12′	restored signs: KUB 26.8 Vs. I 11′, Vs. I 12′
 3.6	3	KUB 26.1+	{1} Vs. I 22	ša-ra-a du-um-me-e-ni nu-wa-an-na-aš a-pa-a-aš	KUB 26.8:Vs. I 12′; KUB 26.8:Vs. I 13′; KUB 31.97:Vs. I 2′	restored signs: KUB 26.8 Vs. I 13′
 3.7	3	KUB 26.1+	{1} Vs. I 23	Ú-UL im-ma DUMU EN-E-NI nu a-pa-a-aš me-mi-aš	KUB 26.8:Vs. I 13′; KUB 26.8:Vs. I 14′; KUB 31.97:Vs. I 4′	restored signs: KUB 26.8 Vs. I 14′
-3.8	3	KUB 26.1+	{1} Vs. I 24	le-e e-eš-zi AŠ-ŠUM EN-UT-TI kat-ta NUMUN {D}[UTU-ŠI]-pát	KUB 26.8:Vs. I 14′; KUB 26.8:Vs. I 15′	restored signs: KUB 26.8 Vs. I 15′
+3.8	3	KUB 26.1+	{1} Vs. I 24	le-e e-eš-zi AŠ-ŠUM EN-UT-TI kat-ta NUMUN {D}UTU-[ŠI]-pát	KUB 26.8:Vs. I 14′; KUB 26.8:Vs. I 15′	restored signs: KUB 26.8 Vs. I 15′
 3.9	3	KUB 26.1+	{1} Vs. I 25	pa-aḫ-ḫa-aš-tén an-da-kán ta-me-e-d[a]-ni le-e ku-e-da-ni-ik-ki	KBo 50.258+:{3+2} Vs. I 7′!/6′; KUB 26.8:Vs. I 15′; KUB 26.8:Vs. I 16′	restored signs: KUB 26.8 Vs. I 15′, Vs. I 16′; restored signs: KBo 50.258+ {3+2} Vs. I 7′!/6′
-3.10	3	KUB 26.1+	{1} Vs. I 26	[pa]-it-te-ni AŠ-ŠUM EN-UT-TI {D}U[TU-ŠI NUMUN] {D}UTU-ŠI-ia	KBo 50.258+:{3+2+1} Vs. I 9′!/8′/1′; KUB 26.8:Vs. I 17′	restored signs: KUB 26.8 Vs. I 17′
+3.10	3	KUB 26.1+	{1} Vs. I 26	[pa]-it-te-ni AŠ-ŠUM EN-UT-TI {D}UTU-[ŠI] NUMUN {D}UTU-ŠI-ia	KBo 50.258+:{3+2+1} Vs. I 9′!/8′/1′; KUB 26.8:Vs. I 17′	restored signs: KUB 26.8 Vs. I 17′
 3.11	3	KUB 26.1+	{1} Vs. I 27	[PAB-aš-té]n ḫu-u-ma-an-da-*az-zi*-ia [	KUB 26.8:Vs. I 18′	
 3.12	3	KUB 26.1+	{1} Vs. I 28	ta-me-e-da-ni-kán UN-ši *an*-d[a-an le-e]	KUB 26.8:Vs. I 23′; KUB 26.8:Vs. II 1′	restored signs: KUB 26.8 Vs. I 23′
 3.13	3	KUB 26.1+	{1} Vs. I 29	[ku-e-da-ni-i]k-ki pa-⸢it-te-ni⸣ [ ]	KUB 26.8:Vs. II 2′	
@@ -152,13 +152,13 @@ label	sec	ms	ms_lines	text	witnesses	note
 24.9	24	KUB 26.1+	{1} Rs. IV 28	GAM NÉ-EŠ DINGIR-LIM GAR-ru	KBo 50.258+:{4} Rs. IV 5′	restored signs: KBo 50.258+ {4} Rs. IV 5′
 25.1	25	KUB 26.1+	{1} Rs. IV 29	[I-NA] É{MEŠ}-KU-[NU?-m]a-*aš-ma-aš* ku-it MUNUS{MEŠ} tar-na-an e-eš-*du*	KBo 50.258+:{4} Rs. IV 6′; KUB 26.8:Rs. IV 16′	e-meš-ku: KUB 26.8 Rs. IV 16′
 25.2	25	KUB 26.1+	{1} Rs. IV 30	ki-i-ma ku-[it] É LUGAL na-*aš* ma-a-an ku-iš im-ma ku-iš	KBo 50.258+:{4} Rs. IV 7′; KUB 26.8:Rs. IV 17′	restored signs: KUB 26.8 Rs. IV 17′
-25.3	25	KUB 26.1+	{1} Rs. IV 31	[MUNUS-TUM ŠA É] LUGAL ma-a-na-aš {MUNUS}SUḪUR.LA₅ ma-a-na-aš	KUB 26.8:Rs. IV 18′	
+25.3	25	KUB 26.1+	{1} Rs. IV 31	MUNUS-TUM ŠA [É] LUGAL ma-a-na-aš {MUNUS}SUḪUR.LA₅ ma-a-na-aš	KUB 26.8:Rs. IV 18′	restored signs: KUB 26.8 Rs. IV 18′
 25.4	25	KUB 26.1+	{1} Rs. IV 32	EL-LU nu-za [ma?-a?-a]n ša-ak-ta ku-iš-ki ku-in-ki	KUB 26.8:Rs. IV 19′	restored signs: KUB 26.8 Rs. IV 19′
 25.5	25	KUB 26.1+	{1} Rs. IV 33	ki-nu-un-[ma-an-za-a]n-kán Ú-UL EGIR GAM kar-aš-zi	KUB 26.8:Rs. IV 20′	ki-nu-un: KUB 26.8 Rs. IV 20′
 25.6	25	KUB 26.1+	{1} Rs. IV 34	[ ]x *ar*-ḫa iš-dam-ma-aš-ša-an-zi		
 25.7	25	KUB 26.1+	{1} Rs. IV 35	[ ]x ke-e-ez-za-kán *UD*{KAM}-za ar-ḫa ta-me-e-[d]a-ni		
-25.8	25	KUB 26.1+	{1} Rs. IV 36	[A-NA MUNUS-TIM(?) ŠA? É L]UGAL ma-ni-in-ku-wa-an	KUB 26.8:Rs. IV 23′	
-25.9	25	KUB 26.1+	{1} Rs. IV 37	[ pa-iz-z]i GAM NÉ-EŠ DINGIR-LIM GAR-ru	KUB 26.8:Rs. IV 24′	
+25.8	25	KUB 26.1+	{1} Rs. IV 36	A-NA [MUNUS-TIM(?) ŠA? É L]UGAL ma-ni-in-ku-wa-an	KUB 26.8:Rs. IV 23′	restored signs: KUB 26.8 Rs. IV 23′
+25.9	25	KUB 26.1+	{1} Rs. IV 37	ku-i[š-ki pa-iz-z]i GAM NÉ-EŠ DINGIR-LIM GAR-ru	KUB 26.8:Rs. IV 24′	restored signs: KUB 26.8 Rs. IV 24′
 26.1	26	KUB 26.1+	{1} Rs. IV 38	[ma-a-an-na-kán {L]Ú}⸢a⸣-ra-an-ma ku-iš Ú-UL ḫa-an-⸢ti-i⸣	KUB 26.8:Rs. IV 25′	
 26.2	26	KUB 26.1+	{1} Rs. IV 39	[ti-ia-zi] {D}UTU-ŠI-ma-at iš-dam-ma-aš-mi	KUB 26.8:Rs. IV 26′	
 26.3	26	KUB 26.1+	{1} Rs. IV 40	[na-an pu-nu-u]š-mi na-at-mu-kán le-e ša-an-na-a-i	KUB 26.8:Rs. IV 27′	

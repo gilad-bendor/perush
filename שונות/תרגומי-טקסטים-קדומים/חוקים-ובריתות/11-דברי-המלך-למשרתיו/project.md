@@ -12,6 +12,14 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 ## Progress
 - 2026-12-26: bases built and checked (`comp-check` 0 problems, `comp-score`), renderings fixed (`../renderings--oaths-and-instructions.md`).
 
+## Key findings
+- **RD lays down no rule.** The king asks and lists: who took what from whom, down to the cheeses and the leggings (9). His one argument is that before him both are servants: "you too are a tool, he too is a tool" (19).
+- **"The blood of the poor man you do not seek" (RD 25)** has the verb and the object of Ps 9:13; there God seeks it, here officials owe it to the king. MÁŠ.DA writes the Akkadian word that Hebrew has as `מִסְכֵּן`.
+- **RD 28–33**: from "you" (pl.) to "you" (sg.), in clauses of one or two words: the visit to the rich man's house, and the poor man's case left unexamined.
+- **KS: the one who says "the king does not see us" is answered by the king's gods, who see** (1.3–1.4); the biblical speaker of the same words speaks of God (Ps 94:7).
+- **The river decides (KS §§2, 8–9)**: clean or unclean, where there are no witnesses, as the water of Num 5; there the woman drinks, here the man goes to the river.
+- **KS 3.7–3.13**: the act and the curse share one verb: the cup is poured out, and so the soul.
+
 ## Proposals
 
 ### Translator, RD (2026-12-26; 34 clauses; the German was opened after all 34 lines were saved)

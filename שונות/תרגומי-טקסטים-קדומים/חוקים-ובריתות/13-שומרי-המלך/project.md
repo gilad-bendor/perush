@@ -11,6 +11,14 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 ## Progress
 - 2026-12-26: bases built and checked (`comp-check` 0 problems, `comp-score`), renderings fixed (`../renderings--oaths-and-instructions.md`).
 
+## Key findings
+- **Almost no reasons and no threats:** the text says who stands where, with what in his hand, who speaks to whom. Its order is of places (right, left, before, behind, one IKU apart), not of ranks alone.
+- **Leave to go out passes from mouth to ear up to the chief of the guard, and comes back as "let him go!"** (§§6–8); the king himself counts the man (8.4).
+- **The king is handed over**: from the chief of the palace servants to the chief of the guard when the coach sets out (19.6), and back when he steps down (47.2–47.3).
+- **Petitioners are brought to the king on the road, one by one** (§§29–39), and each man who stands there has his side and his way back.
+- **34.2 and Ezek 46:9** are two orders for movement in a court, opposite to each other: back by the same way, never by the same gate.
+- **Three languages by name**: the barber is called in Hattic (12.2), "aside!" is said in Nesite (41.5), one lost call is in Luwian (55.1).
+
 ## Proposals
 
 ### Translator, PG (2026-12-26; 262 lines)

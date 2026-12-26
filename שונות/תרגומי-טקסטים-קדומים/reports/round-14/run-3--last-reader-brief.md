@@ -1,10 +1,10 @@
 # The last reader of the Hebrew: Round 14 run 3 (the Hittite oaths and the king's instructions), 2026-12-26
 
-You read ten Hittite texts as a Hebrew reader meets them, without the source: two oaths sworn by an army, two addresses of a king to his servants, instructions to a governor of the border, a mayor, an army and a bodyguard, two oaths of lords and eunuchs. Each was reviewed once against the Hittite; nobody has yet read them as Hebrew from end to end.
+You read ten Hittite texts as a Hebrew reader meets them, without the source: two oaths sworn by an army, two addresses of a king to his servants, instructions to a governor of the border, a mayor, an army and a bodyguard, two oaths of lords and eunuchs. Each was reviewed against the Hittite (TM twice); nobody has yet read them as Hebrew from end to end. **Two readers, one after the other:** the first has OS1, OS2, RD, KS, BG; the second TM, MI, PG, OL, OC, and the misheard words of the first. A fixed string that also stands in the other reader's texts is changed in every copy, or in none.
 `<R>` = `/home/user/perush/שונות/תרגומי-טקסטים-קדומים`, `<L>` = `<R>/חוקים-ובריתות`, `<S>` = `/tmp/claude-0/s/233353952536/scratchpad`. Scripts from `<R>`: `python3 -I -B tools/hittite_tools.py …`; absolute paths; no command over a minute. **Never** git, sub-agents, questions, tools, `renderings*.md`, composites, the guidelines.
 
 ## Step 1: the Hebrew alone
-First only: `<R>/translation-guidelines.md` §1, §6.2, §6.8 (the signs). Then, one after another, `translation-<KEY>.rtl.md` (introduction, headings, lines, footnotes) in the order OS1, OS2, RD, KS, BG, TM, MI, PG, OL, OC, and **write to `<S>/data/<KEY>--ear.txt` every place where you stumble**, before opening anything else:
+First only: `<R>/translation-guidelines.md` §1, §6.2, §6.8 (the signs). Then, one after another, `translation-<KEY>.rtl.md` (introduction, headings, lines, footnotes) in the order of your share, and **write to `<S>/data/<KEY>--ear.txt` every place where you stumble**, before opening anything else:
 - a word that reads as another word (a noun as a verb, a command as a past, "to me" / "my god"), whatever the context later says; also where `ב`, `ל`, `מ`, `כ`, `ה`, `ש` is glued to a word;
 - a sentence you cannot parse at the first reading, over the line ends too, or whose "he", "it", "them", "you" you cannot assign;
 - a phrase that means something else today, sounds comic, bureaucratic, slangy; translated grammar rather than Hebrew;
@@ -19,7 +19,10 @@ The `>` line and its פירוק together; a fixed string in every copy, in all t
 Introductions: `translation--intro-<KEY>.rtl.md`; the project's head: `translation--intro.rtl.md`. Check every sentence of them, of the headings and of the **Key findings** in `project.md` against the lines: they may not say more than the lines do.
 
 ## Step 3
-Read the changed lines again in their context, for new misreadings. Then `build <KEYs>` (it is yours this time), `verify <KEYs> --strict` (0 problems), `python3 -I tools/check_bible_quotes.py <files>` (0).
+Read the changed lines again in their context, for new misreadings. Then `build <KEYs>` (it is yours this time; the lines after "Repeated lines …" concern older texts, not you), `verify <KEYs> --strict` (0 problems), `python3 -I tools/check_bible_quotes.py <files>` (0).
 
 ## Deliver
 `<folder>/review-last-reading.md` for each project: per text how many places noted, how many `>` lines changed; the notable ones (at most twelve, before → after, why); what was left and why; every changed label; **a list of the misheard words, bare form → what it was heard as** (they become traps in the verifier). Report in under 400 words.
+
+**Already traps in the verifier** (they need not be reported again): `עגלה`, `מצפה`, `פלך`, `לתת`, `חלב`, `מלח`, `מסכן`, `גלב`, `מצאנו`, `יאבדו`, `יכבו`, `יכבדו`, `חרט`, `הכרוז`, `נכרך`, `נאסף`, `הצידה`, `אחי`, `אדוני`.
+**The apparatus may give a reader too little:** RD, TM, MI, PG, OL and OC have few footnotes or none. Where a line cannot be understood without knowing a thing (what `איקו` is, why the guard's going out is told up the chain, what "the oath seizes" means), one short footnote at the first place; not more than six or eight in a long text.

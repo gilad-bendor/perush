@@ -35,6 +35,15 @@ Fixed by the translator on 2026-12-26, before the first line. "He" / "you" is as
 
 **The guilty man**, the strings: `ומי שיעבור על שבועות הָאֵל האלה` (split: `מי שעל שבועות … האלה / יעבור`; `מי / שיעבור על …`) – `ולמלך ארץ חַתִּי מלכודת יָשִׂים` – `ואל ארץ חַתִּי כאויב את עיניו / יָשִׂים` – `אותו יתפסו שבועות הָאֵל האלה!`; §§ 6–9 `ולמלך, למלכה, לבני המלך(, לארץ חַתִּי) רע יעשה`. The answer: `והם אומרים: "יהיה זה!"`, written in §§ 3, 4 and 6 only.
 
+## Key findings
+- **The curse takes its verb from the thing that is shown.** Wax melts, salt bursts, malt has no offspring, the fire goes out: the same verb stands in the comparison and in the curse, and the Hebrew keeps it. Where the tablet itself changes the verb (3.10, 6.9) the note says so.
+- **The men's answer, `יהיה זה!`, is written in three paragraphs only** (OS1 §§3, 4, 6). It is a wish, not an affirmation, and stands where Deut 27:15–26 and Num 5:22 have `אָמֵן`; on Ebal the people answer after every curse.
+- **The oaths themselves act**: they seize the man (OS1 2.6 and on), turn the army into women, and in the second text "the oath of the god and the illness" mingle in the body (OS2 52, 61).
+- **The figure full of water (OS1 §10)** meets Num 5:27: an oath, water inside the body, a belly that rises. There the woman drinks; here the figure only shows what will happen.
+- **Distaff and spindle in the soldiers' hands (OS1 §8)**: the spindle is in David's curse on Joab's house (2 Sam 3:29), the pair in the praise of Prov 31:19.
+- **Salt has no seed (OS1 5.12–5.14)**: the reverse of the "covenant of salt" for Aaron's seed (Num 18:19), near the salted land of Deut 29:22.
+- **OS2 46 says "is", not "like"**: "this is not wine, it is your blood"; the other acts of both texts are comparisons.
+
 ## Proposals
 
 ### Translator, OS1 (2026-12-26; 155 lines)

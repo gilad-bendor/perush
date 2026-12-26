@@ -13,6 +13,15 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 ## Progress
 - 2026-12-26: bases built and checked (`comp-check` 0 problems, `comp-score`), renderings fixed (`../renderings--oaths-and-instructions.md`).
 
+## Key findings
+- **BG 36: the same offence, two penalties, by the custom of each town**: where they used to kill, let them kill; where they used to banish, let them banish.
+- **BG 38: no judgement for a master, a brother, a sister or a friend, and no gift**; the two warnings of Deut 16:19 in the same order.
+- **BG 39: the governor goes to the towns to judge**, and the slave, the slave woman and the woman alone(?) are named among those whose case he must hear.
+- **BG 34: an old standing stone that nobody has looked after is set up**, with its offering; Exod 23:24 orders such stones broken.
+- **BG 30–35**: the king's officer counts priests, repairs houses of gods, lists cult vessels, and sees that every spring, mountain and river gets its offering.
+- **TM**: the city's seal on the great gate is examined every morning, and the keys go back to the mayor's house (§5); a dead man found in the town is the fault of the commissioner who did not go round (§8; cf. Deut 21).
+- **MI**: the army is to obey the man the king appoints as it obeys the king (3.6, 4.3; Josh 1:17); a man who runs away on the road is handed over to the palace (1.4), where Deut 20:8 sends the fearful home.
+
 ## Proposals
 
 ### Translator, BG (2026-12-26; 247 lines)

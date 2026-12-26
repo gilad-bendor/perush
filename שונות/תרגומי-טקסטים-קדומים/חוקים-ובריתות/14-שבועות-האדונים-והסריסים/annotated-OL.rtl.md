@@ -25,12 +25,12 @@
 
 ### 2.1
 `nam-ma-aš-ma-aš šu-me-eš ⸢ku⸣-i-e-eš BE-LU{ḪI.A} KARAŠ{ḪI.A}`
-> ועוד: אתם, אשר אדוני המחנות (אתם),
+> ועוד: אתם, אשר אֲדוֹנֵי המחנות (אתם),
 - **פירוק:** `nam-ma-aš-ma-aš` – namma "further" + =šmaš "(to) you" ("ועוד"); `šu-me-eš` – šumeš "you", pl. ("אתם"); `⸢ku⸣-i-e-eš` – kui- "who", nom. pl. ("אשר"); `BE-LU{ḪI.A} KARAŠ{ḪI.A}` – BĒLU "lord", pl. + KARAŠ "camp, army", pl. ("אדוני המחנות").
 
 ### 2.2
 `Ú-UL-ia ku-i-e-eš BE-LU[{ḪI.A} K]ARAŠ{ḪI.A} ku-⸢iš-ša⸣ GAL-iš`
-> ואשר אינכם אדוני המחנות, – גם מי שגדול
+> ואשר אינכם אֲדוֹנֵי המחנות, – גם מי שגדול
 - **פירוק:** `Ú-UL-ia ku-i-e-eš` – UL "not" + =ya "and" + kui- "who", nom. pl. ("ואשר אינכם"); `BE-LU[{ḪI.A} K]ARAŠ{ḪI.A}` – BĒLU + KARAŠ, pl. ("אדוני המחנות"); `ku-⸢iš-ša⸣ GAL-iš` – kui- "who" + =a "and" + šalli- "great", nom. ("גם מי שגדול").
 
 ### 2.3
@@ -53,7 +53,7 @@
 `Ú-UL e-er-te-n[i] nu-uš-ši-kán pa-ra-a a-ut-te-ni`
 > לא תגיעו אליו, ותביטו בו *מרחוק*, –
 - **פירוק:** `Ú-UL e-er-te-n[i]` – UL "not" + ar- "arrive", pres. 2pl ("לא תגיעו"); `nu-uš-ši-kán` – =ši "at him" ("בו"); `pa-ra-a a-ut-te-ni` – parā au(š)- "look on, look away"(?), pres. 2pl ("ותביטו מרחוק").
-- **הקבלה:** [equivalent] עובדיה א:יא – `בְּיוֹם עֲמָדְךָ מִנֶּגֶד` (עובדיה א:יא): מי שהיה חייב לעזור, ועמד והביט.
+- **הקבלה:** [equivalent] עובדיה א:יא – `בְּיוֹם עֲמָדְךָ מִנֶּגֶד` (עובדיה א:יא): מי שהיה חייב לעזור עמד והביט – אם *parā au(š)-* הוא אכן "להביט מן הצד".
 - **הערות:** *parā au(š)-* אינו ודאי: "להביט הלאה ממנו" או "לצפות מן הצד".
 
 ### 2.7
@@ -61,7 +61,7 @@
 > הדבר ההוא תחת שבועת הָאֵל יונח לכם!
 - **פירוק:** `nu-uš-ma-aš` – =šmaš "for you", pl. ("לכם"); `a-pa-a-aš me-m[i]-aš` – apā- "that" + memiya- "word, matter", nom. ("הדבר ההוא"); `GAM NÉ-EŠ DINGIR-LIM GAR-ru` – katta(n) "under" + NĪŠ DINGIR-LIM "oath of the god" + ki- "be placed", imp. 3sg ("תחת שבועת האל יונח").
 
-## § 3 – זרע המלוכה ואחי שִׁמְשִׁי
+## § 3 – זרע המלוכה וַאֲחֵי שִׁמְשִׁי
 
 ### 3.1
 `nam-ma-ia ku-i-e-eš NUMUN LUGAL-UT-[TI] NUMUN {m}mur-ši-DINGIR-LIM NUMUN {m}NIR.GÁL`
@@ -70,7 +70,7 @@
 
 ### 3.2
 `NUMUN {m}ḫa-at-⸢tu⸣-DINGIR-LIM ŠEŠ{MEŠ} {D}UTU-ŠI-ia ku-i-e-eš`
-> זרע חַתּוּשִׁילִי, ואחי שִׁמְשִׁי אשר
+> זרע חַתּוּשִׁילִי, וַאֲחֵי שִׁמְשִׁי אשר
 - **פירוק:** `NUMUN {m}ḫa-at-⸢tu⸣-DINGIR-LIM` – "seed of Ḫattušili" ("זרע חתושילי"); `ŠEŠ{MEŠ} {D}UTU-ŠI-ia` – ŠEŠ "brother", pl. + "My Sun" + =ya "and" ("ואחי שמשי"); `ku-i-e-eš` – kui- "who", nom. pl. ("אשר").
 
 ### 3.3
@@ -85,19 +85,19 @@
 
 ### 3.5
 `[a]n-⸢da⸣ Ú-UL im-ma NUMUN EN-IA nu-wa-an-na-aš ke-e-da-n[i]`
-> *בעניין זה*, האין הם זרע אדוני? וכמו שהיו משביעים אותנו
-- **פירוק:** `[a]n-⸢da⸣` – anda "in (this)"(?) ("בעניין זה"); `Ú-UL im-ma` – UL "not" + imma "indeed", in a question ("האין הם"); `NUMUN EN-IA` – NUMUN "seed" + EN "lord" + -YA "my" ("זרע אדוני"); `nu-wa-an-na-aš` – -wa + =naš "us" ("אותנו"); `ke-e-da-n[i]` – ka- "this", d.-l. ("לזה", בשורה הבאה).
+> *בעניין זה*, האם אינם זרע אֲדוֹנִי? וכמו שהיו משביעים אותנו
+- **פירוק:** `[a]n-⸢da⸣` – anda "in (this)"(?) ("בעניין זה"); `Ú-UL im-ma` – UL "not" + imma "indeed", in a question ("האם אינם"); `NUMUN EN-IA` – NUMUN "seed" + EN "lord" + -YA "my" ("זרע אדוני"); `nu-wa-an-na-aš` – -wa + =naš "us" ("אותנו"); `ke-e-da-n[i]` – ka- "this", d.-l. ("לזה", בשורה הבאה).
 
 ### 3.6
 `GIM-an še-er li-in-ga-nu-uš-ke-er ke-e-da-ni-ia-wa-an-na-[aš]`
-> בעד האחד, כך בעד האחר
-- **פירוק:** `GIM-an` – maḫḫan "as" ("כמו ש־", בשורה הקודמת); `še-er` – šēr "for, on behalf of" ("בעד"); `li-in-ga-nu-uš-ke-er` – linganu- "make swear", iterative pret. 3pl ("היו משביעים", בשורה הקודמת); `ke-e-da-ni-ia-wa-an-na-[aš]` – ka- "this", d.-l. + =ya "also" + =naš "us" ("האחר").
-- **הערות:** מילולית: "כמו שבעד זה היו משביעים אותנו, כך גם בעד זה ישביעו אותנו". הדובר טוען שכל בני המלכים שווים.
+> בעד האחד, כך גם בעד האחר
+- **פירוק:** `GIM-an` – maḫḫan "as" ("כמו ש־", בשורה הקודמת); `še-er` – šēr "for, on behalf of" ("בעד"); `li-in-ga-nu-uš-ke-er` – linganu- "make swear", iterative pret. 3pl ("היו משביעים", בשורה הקודמת); `ke-e-da-ni-ia-wa-an-na-[aš]` – ka- "this", d.-l. + =ya "also" + =naš "us" ("גם … האחר").
+- **הערות:** מילולית: "כמו שבעד זה היו משביעים אותנו, כך גם בעד זה משביעים אותנו". כנראה טוען הדובר שכל בני המלכים שווים.
 
 ### 3.7
 `[QA-T]AM-MA še-er li-in-⸢ga⸣-nu-uš-kán-zi nu-wa-an-na-aš ka-⸢a⸣-aš`
-> ישביעו אותנו; ובשבילנו, הזה
-- **פירוק:** `[QA-T]AM-MA` – QĀTAMMA "likewise" ("כך", בשורה הקודמת); `še-er` – šēr "for" ("בעד"); `li-in-⸢ga⸣-nu-uš-kán-zi` – linganu- "make swear", iterative pres. 3pl ("ישביעו"); `nu-wa-an-na-aš` – =naš "us, for us" ("ובשבילנו"); `ka-⸢a⸣-aš` – ka- "this one", nom. ("הזה").
+> משביעים אותנו; ובשבילנו, הזה
+- **פירוק:** `[QA-T]AM-MA` – QĀTAMMA "likewise" ("כך", בשורה הקודמת); `še-er` – šēr "for" ("בעד"); `li-in-⸢ga⸣-nu-uš-kán-zi` – linganu- "make swear", iterative pres. 3pl ("משביעים אותנו"); `nu-wa-an-na-aš` – =naš "us, for us" ("ובשבילנו"); `ka-⸢a⸣-aš` – ka- "this one", nom. ("הזה").
 
 ### 3.8
 `[EN]-aš-pát na-at-ši GAM ⸢NÉ-EŠ⸣ DINGIR-LIM GAR-ru {D}UTU-ŠI PAB-aš-tén`
@@ -152,8 +152,9 @@
 
 ### 5.1
 `[na-aš]-⸢ma⸣-kán ŠA {D}UTU-ŠI ḪUL-lu ŠEŠ {D}UTU-ŠI ku-iš-ki`
-> או אם אח כלשהו של שִׁמְשִׁי, את רעת שִׁמְשִׁי –
+> או אם את רעת שִׁמְשִׁי אח כלשהו של שִׁמְשִׁי,
 - **פירוק:** `[na-aš]-⸢ma⸣-kán` – našma "or" ("או"); `ŠA {D}UTU-ŠI ḪUL-lu` – ŠA "of" + "My Sun" + idalu- "evil, harm" ("רעת שמשי"); `ŠEŠ {D}UTU-ŠI ku-iš-ki` – ŠEŠ "brother" + "My Sun" + kuiški "some" ("אח כלשהו של שמשי").
+- **הערות:** "רעת שִׁמְשִׁי" – רעה המכוונת נגדו.
 
 ### 5.2
 `[MUNUS.LUGA]L ḫa-aš-ša-an-za na-aš-ma ŠEŠ DUMU{MEŠ} {MUNUS}NAP-TAR-TI`
@@ -167,14 +168,14 @@
 
 ### 5.4
 `GAM-an ḫar-zi na-at ša-ak-ki! ke-e-da-ni-ma-za-kán`
-> יחזיק, וההוא יידע זאת, *ומול* זו,
-- **פירוק:** `GAM-an ḫar-zi` – katta ḫark- "hold with", pres. 3sg ("עם … יחזיק"); `na-at ša-ak-ki!` – =at "it" + šak- "know", pres. 3sg ("יידע זאת"); `ke-e-da-ni-ma-za-kán` – ka- "this", d.-l. ("זו").
+> יחזיק, וההוא יידע זאת, אך *מול*
+- **פירוק:** `GAM-an ḫar-zi` – katta ḫark- "hold with", pres. 3sg ("עם … יחזיק"); `na-at ša-ak-ki!` – =at "it" + šak- "know", pres. 3sg ("יידע זאת"); `ke-e-da-ni-ma-za-kán` – ka- "this", d.-l. + =ma "but" ("אך"; "הזאת", בשורה הבאה).
 - **הערות:** "ההוא" – מי ששיתפו אותו ברעה, ושתק.
 
 ### 5.5
 `⸢A-NA⸣ NÉ-EŠ DINGIR-LIM pa-ri-ia-an Ú-UL me-ma-i`
-> שבועת הָאֵל, לא יאמר (זאת), –
-- **פירוק:** `⸢A-NA⸣ NÉ-EŠ DINGIR-LIM pa-ri-ia-an` – ANA "to" + NĪŠ DINGIR-LIM "oath of the god" + pariyan "over, facing" ("מול … שבועת האל"); `Ú-UL me-ma-i` – UL "not" + memai- "say", pres. 3sg ("לא יאמר").
+> שבועת הָאֵל הזאת לא יאמר (זאת), –
+- **פירוק:** `⸢A-NA⸣ NÉ-EŠ DINGIR-LIM pa-ri-ia-an` – ANA "to" + NĪŠ DINGIR-LIM "oath of the god" + pariyan "over, facing" ("מול", בשורה הקודמת, "שבועת האל"); `Ú-UL me-ma-i` – UL "not" + memai- "say", pres. 3sg ("לא יאמר").
 
 ### 5.6
 `[na-at-š]i a-pád-da-ia GAM NÉ-EŠ DINGIR-LIM GAR-ru`
@@ -219,8 +220,8 @@
 
 ### 7.4
 `[k]u-⸢iš⸣-ma-⸢za⸣ i-la-li-ia-zi na-aš-ši kat-ta-an`
-> ומי שיחמוד – לו
-- **פירוק:** `[k]u-⸢iš⸣-ma-⸢za⸣ i-la-li-ia-zi` – kui- "who" + ilaliya- "desire", pres. 3sg ("ומי שיחמוד"); `na-aš-ši` – =ši "for him" ("לו"); `kat-ta-an` – kattan "under" ("תחת", בשורה הבאה).
+> ומי שיחמוד לעצמו – לו
+- **פירוק:** `[k]u-⸢iš⸣-ma-⸢za⸣ i-la-li-ia-zi` – kui- "who" + =z "for himself" + ilaliya- "desire", pres. 3sg ("ומי שיחמוד לעצמו"); `na-aš-ši` – =ši "for him" ("לו"); `kat-ta-an` – kattan "under" ("תחת", בשורה הבאה).
 
 ### 7.5
 `NÉ-EŠ DINGIR-LIM ki-it-ta-ru`
@@ -257,18 +258,18 @@
 
 ### 9.6
 `Ú-UL ti-ia-mi ḫa-an-ti-ia-wa-aš-ši-[kán]`
-> לא אעמוד; ואותו גם
-- **פירוק:** `Ú-UL ti-ia-mi` – UL "not" + tiya- "step, stand", pres. 1sg ("לא אעמוד"); `ḫa-an-ti-ia-wa-aš-ši-[kán]` – ḫantī "apart" + =ya "also" + =ši "(against) him" ("ואותו גם").
+> לא אעמוד; וגם אותו
+- **פירוק:** `Ú-UL ti-ia-mi` – UL "not" + tiya- "step, stand", pres. 1sg ("לא אעמוד"); `ḫa-an-ti-ia-wa-aš-ši-[kán]` – ḫantī "apart" + =ya "also" + =ši "(against) him" ("וגם אותו").
 
 ### 9.7
 `Ú-UL ti-ia-mi 𒑱ḫu-uḫ-ḫu-pa-aš-ša-[wa-aš-ši Ú-U]L`
-> לא אסגיר; וחוּחּוּפָּה(?) לו לא
-- **פירוק:** `Ú-UL ti-ia-mi` – with ḫantī: "step apart, inform against", pres. 1sg + UL "not" ("לא אסגיר"); `𒑱ḫu-uḫ-ḫu-pa-aš-ša-[wa-aš-ši Ú-U]L` – ḫuḫḫupa-, nom. + =a "and" + =ši "to him" + UL "not" ("וחוחופה לו לא").
+> לא אסגיר; וחוּחּוּפָּה(?) לו
+- **פירוק:** `Ú-UL ti-ia-mi` – with ḫantī: "step apart, inform against", pres. 1sg + UL "not" ("לא אסגיר"); `𒑱ḫu-uḫ-ḫu-pa-aš-ša-[wa-aš-ši Ú-U]L` – ḫuḫḫupa-, nom. + =a "and" + =ši "to him" + UL "not" ("וחוחופה לו"; "לא", בשורה הבאה).
 - **הערות:** *ḫuḫḫupa-*, מילה בסימן של מילים זרות, אינה ידועה; לפי ההקשר: מי שמזיק לאדם. *ḫantī tiya-*, "לצעוד הצידה", הוא כאן הצירוף ל"הסגיר".
 
 ### 9.8
 `kiš-ḫa-ḫa-ri nu ku-iš I-NA É.G[AL-LIM Ú-UL me-m]a-i`
-> אהיה!" – ומי שלא יאמר (זאת) בהיכל,
+> לא אהיה!" – ומי שלא יאמר (זאת) בהיכל,
 - **פירוק:** `kiš-ḫa-ḫa-ri` – kiš- "become", mid. pres. 1sg ("אהיה"); `ku-iš I-NA É.G[AL-LIM Ú-UL me-m]a-i` – kui- "who" + INA "in" + É.GAL "palace" + UL "not" + memai- "say", pres. 3sg ("ומי שלא יאמר בהיכל").
 
 ### 9.9
@@ -305,7 +306,7 @@
 
 ### 10.5
 `ZI-it an-da le-e ku-iš-ki za-a-ḫi a-ru-⸢ša⸣`
-> אַל *יפרוץ* איש פְּנִימָה; ואל אַרוּשָׁה(?)
+> אַל *יפרוץ* איש פְּנִימָה; וְאֶל אַרוּשָׁה(?)
 - **פירוק:** `ZI-it` – ZI "soul, mind", instr. ("בנפש", בשורה הקודמת); `an-da … za-a-ḫi` – anda zāḫ- "strike in"(?), pres. 3sg ("יפרוץ … פנימה"); `le-e ku-iš-ki` – lē "not!" + kuiški "anyone" ("אל … איש"); `a-ru-⸢ša⸣` – aruša, an adverb of direction(?), not known ("ארושה").
 - **הערות:** "בנפש יודעת" – ביודעין. *aruša pai-* הוא "ללכת" למקום או לצד שאיננו יודעים; לפי ההמשך (10.7–10.10), לעבור אל האויב.
 
@@ -316,13 +317,13 @@
 
 ### 10.7
 `na-aš-ma-kán wa-aš-du-la-aš UN-aš EGIR-pa an-da`
-> או אם איש החטא בחזרה פְּנִימָה
-- **פירוק:** `na-aš-ma-kán` – našma "or" ("או"); `wa-aš-du-la-aš UN-aš` – waštul "sin, offence", gen. + UN "man", nom. ("איש החטא"); `EGIR-pa an-da` – EGIR-pa "back" + anda "in" ("בחזרה פנימה").
+> או אם יבוא איש של חטא בחזרה פְּנִימָה,
+- **פירוק:** `na-aš-ma-kán` – našma "or" ("או"); `wa-aš-du-la-aš UN-aš` – waštul "sin, offence", gen. + UN "man", nom. ("איש של חטא"); `EGIR-pa an-da` – EGIR-pa "back" + anda "in" ("בחזרה פנימה").
 
 ### 10.8
 `ú-ez-zi na-an-za-an-kán an-da tar-na-ti`
-> יבוא, ואתה תניח לו להיכנס,
-- **פירוק:** `ú-ez-zi` – uwa- "come", pres. 3sg ("יבוא"); `na-an-za-an-kán an-da tar-na-ti` – =an "him" + anda tarna- "let in", pres. 2sg ("ואתה תניח לו להיכנס").
+> ואתה תניח לו להיכנס,
+- **פירוק:** `ú-ez-zi` – uwa- "come", pres. 3sg ("יבוא", בשורה הקודמת); `na-an-za-an-kán an-da tar-na-ti` – =an "him" + anda tarna- "let in", pres. 2sg ("ואתה תניח לו להיכנס").
 - **הערות:** הפנייה עוברת כאן מ"אתם" ל"אתה".
 
 ### 10.9
@@ -339,7 +340,7 @@
 `na-an-kán ku-u-uš DINGIR{MEŠ} ar-ḫa ḫar-ni-in-kán-du`
 > הָאֵלִים האלה ישמידו אותו כליל!
 - **פירוק:** `na-an-kán` – =an "him" ("אותו"); `ku-u-uš DINGIR{MEŠ}` – ka- "this", nom. pl. + DINGIR "god", pl. ("האלים האלה"); `ar-ḫa ḫar-ni-in-kán-du` – arḫa ḫarnink- "destroy utterly", imp. 3pl ("ישמידו … כליל").
-- **הערות:** "אותו" – גם אם לפני כן נאמר "אתה": האדון שהניח לאיש לעבור.
+- **הערות:** "אותו" – כנראה האדון שהניח לאיש לעבור, אף שלפני כן נאמר לו "אתה".
 
 ## § 11 – מי שנמלט מן המלך
 
@@ -355,13 +356,14 @@
 
 ### 11.3
 `⸢šu⸣-me-e-eš-ša-aš a-aš-šu-⸢uš⸣ ku-e-⸢da⸣-ni-ik-ki`
-> אהוב על מישהו מכם,
-- **פירוק:** `⸢šu⸣-me-e-eš-ša-aš` – šumeš "you", pl. (of you) ("מכם"); `a-aš-šu-⸢uš⸣` – aššu- "good, dear", nom. ("אהוב"); `ku-e-⸢da⸣-ni-ik-ki` – kuiški "someone", d.-l. ("על מישהו").
+> והוא אהוב על מישהו מכם,
+- **פירוק:** `⸢šu⸣-me-e-eš-ša-aš` – šumeš "you", pl. (of you) + =a "and" + =aš "he" ("והוא … מכם"); `a-aš-šu-⸢uš⸣` – aššu- "good, dear", nom. ("אהוב"); `ku-e-⸢da⸣-ni-ik-ki` – kuiški "someone", d.-l. ("על מישהו").
 
 ### 11.4
 `nu-⸢uš-ši-kán me-mi-an⸣ GAM-an ar-ḫa wa-⸢tar-na⸣-aḫ-zi`
-> וזה יצווה אליו דבר *בסתר*,
-- **פירוק:** `nu-⸢uš-ši-kán` – =ši "to him" ("אליו"); `me-mi-an⸣` – memiya- "word", acc. ("דבר"); `GAM-an ar-ḫa` – kattan arḫa "from beneath" ("בסתר"); `wa-⸢tar-na⸣-aḫ-zi` – watarnaḫḫ- "order, send word", pres. 3sg ("יצווה").
+> (וזה) יצווה לו דבר *בסתר*,
+- **פירוק:** `nu-⸢uš-ši-kán` – =ši "to him" ("לו"); `me-mi-an⸣` – memiya- "word", acc. ("דבר"); `GAM-an ar-ḫa` – kattan arḫa "from beneath" ("בסתר"); `wa-⸢tar-na⸣-aḫ-zi` – watarnaḫḫ- "order, send word", pres. 3sg ("יצווה").
+- **הערות:** מי מצווה למי לא נאמר: קראנו שהאוהב שולח דבר אל הנמלט, ואפשר גם להפך.
 
 ### 11.5
 `nu ⸢a⸣-pa-a-an ZAG-na da-a-i {D}UTU-ŠI-ma GÙB-⸢la da-a-i⸣`
@@ -378,12 +380,12 @@
 
 ### 12.1
 `nam-⸢ma⸣ a-pa-a-at ku-it e-eš-ša-at-te-⸢in⸣ nu KUR.KUR{ḪI.A}`
-> ועוד, את (הדבר) ההוא אשר עשיתם: את ארצות
-- **פירוק:** `nam-⸢ma⸣` – namma "further" ("ועוד"); `a-pa-a-at ku-it e-eš-ša-at-te-⸢in⸣` – apā- "that", n. + kui- "which" + ešša- "do", pret. 2pl ("את ההוא אשר עשיתם"); `KUR.KUR{ḪI.A}` – KUR "land", pl. ("ארצות").
+> ועוד, (הדבר) ההוא אשר הייתם עושים: את ארצות
+- **פירוק:** `nam-⸢ma⸣` – namma "further" ("ועוד"); `a-pa-a-at ku-it e-eš-ša-at-te-⸢in⸣` – apā- "that", n. + kui- "which" + ešša- "do", iterative, pret. 2pl ("ההוא אשר הייתם עושים"); `KUR.KUR{ḪI.A}` – KUR "land", pl. ("ארצות").
 
 ### 12.2
 `BA[L d]a-pí-an-da 1-e-et!-ta na-iš-ke-et-tén`
-> המרד, כולן, הייתם מפנים אל (צד) אחד,
+> המרד, כולן, הייתם מַפְנִים אל (צד) אחד,
 - **פירוק:** `BA[L` – BAL "revolt" ("המרד"); `d]a-pí-an-da` – dapiya- "all", n. pl. ("כולן"); `1-e-et!-ta` – "to one (place)" ("אל אחד"); `na-iš-ke-et-tén` – nai- "turn", iterative pret. 2pl ("הייתם מפנים").
 
 ### 12.3
@@ -393,19 +395,20 @@
 
 ### 12.4
 `KUR.KUR ⸢{URU⸣}ḪA-AT-TI-ma ma-li-iš-ku-nu-ut-tén`
-> והחלשתם את ארצות חַתִּי;
-- **פירוק:** `KUR.KUR ⸢{URU⸣}ḪA-AT-TI-ma` – KUR "land", pl. + Ḫatti ("ארצות חתי"); `ma-li-iš-ku-nu-ut-tén` – mališkunu- "make weak", pret. 2pl ("והחלשתם").
+> ואת ארצות חַתִּי החלשתם;
+- **פירוק:** `KUR.KUR ⸢{URU⸣}ḪA-AT-TI-ma` – KUR "land", pl. + Ḫatti ("ואת ארצות חתי"); `ma-li-iš-ku-nu-ut-tén` – mališkunu- "make weak", pret. 2pl ("החלשתם").
 - **הערות:** הצורות בשורות 12.1–12.4 יכולות להיות גם ציווי ("עֲשׂוּ!"), אבל אין זה מתיישב עם התוכן.
 
 ### 12.5
 `nu a-pa-a-at me-mi-iš-ket₉-te-ni ma-a-an-wa-an-na-aš`
-> והייתם אומרים את (הדבר) ההוא: "אם
-- **פירוק:** `a-pa-a-at me-mi-iš-ket₉-te-ni` – apā- "that", n. + memai- "say", iterative pres. 2pl ("אומרים את ההוא"); `ma-a-an-wa-an-na-aš` – mān "if" + -wa + =naš "for us" ("אם … לנו").
+> ואתם אומרים את (הדבר) ההוא: "אם
+- **פירוק:** `a-pa-a-at me-mi-iš-ket₉-te-ni` – apā- "that", n. + memai- "say", iterative pres. 2pl ("ואתם אומרים את ההוא"); `ma-a-an-wa-an-na-aš` – mān "if" + -wa + =naš "for us" ("אם … לנו").
 
 ### 12.6
 `na-ak-ke-eš-zi nu-wa-kán a-pé-e-da-ni EGIR-⸢an-da⸣`
-> יהיה לנו קשה, אחרי ההוא
-- **פירוק:** `na-ak-ke-eš-zi` – nakkešš- "become heavy, difficult", pres. 3sg ("יהיה קשה"); `nu-wa-kán a-pé-e-da-ni EGIR-⸢an-da⸣` – apā- "that one", d.-l. + EGIR-anda "after" ("אחרי ההוא").
+> יהיה לנו קשה, מאחורי ההוא
+- **פירוק:** `na-ak-ke-eš-zi` – nakkešš- "become heavy, difficult", pres. 3sg ("יהיה קשה"); `nu-wa-kán a-pé-e-da-ni EGIR-⸢an-da⸣` – apā- "that one", d.-l. + EGIR-anda "after, behind" ("מאחורי ההוא").
+- **הערות:** "לעמוד מאחורי" אדם – לתמוך בו, כמו בסעיף 9.
 
 ### 12.7
 `ti-ia-u-e-ni na-at ku-iš i-ia-zi`
@@ -423,11 +426,11 @@
 `na[m?-ma-i]a-za UN-an ŠA *MA*-ME-TI le-e x[ ]-⸢tu?⸣-[`
 > [ועוד]: איש של שבועה אַל …[…]
 - **פירוק:** `na[m?-ma-i]a-za` – namma "further", restored ("ועוד"); `UN-an ŠA *MA*-ME-TI` – UN "man", acc. + ŠA "of" + MĀMĪTU "oath" ("איש של שבועה"); `le-e` – lē "not!" ("אל").
-- **הערות:** "איש של שבועה" – מי שקשור לאדם אחר בשבועה פרטית; ראו סעיף 14.
+- **הערות:** "איש של שבועה" – מי שקשור לאדם אחר בשבועה פרטית; ראו סעיף 14. הוא כתוב ביחס המושא, והפועל אבוד.
 
 ### 13.2
 `⸢AN?⸣(-)[ n]am-ma PA-NI A-BI {D}UTU-ŠI ku-it x[`
-> …[…] ועוד: מה שלפני אבי שִׁמְשִׁי …[…]
+> …[…] ועוד: מה שלפני אֲבִי שִׁמְשִׁי …[…]
 - **פירוק:** `n]am-ma` – namma "further" ("ועוד"); `PA-NI A-BI {D}UTU-ŠI` – PĀNI "before" + ABU "father" + "My Sun" ("לפני אבי שמשי"); `ku-it` – kui- "what" ("מה ש־").
 
 ### 13.3
@@ -455,8 +458,8 @@
 
 ### 14.1
 `na-aš-ma-za ku-i-e-eš EN{MEŠ} DUMU{MEŠ}.LUGAL-ia nu-za`
-> או: אלה אשר אדונים וגם בני המלך (הם), –
-- **פירוק:** `na-aš-ma-za` – našma "or" ("או"); `ku-i-e-eš` – kui- "who", nom. pl. ("אלה אשר"); `EN{MEŠ}` – EN "lord", pl. ("אדונים"); `DUMU{MEŠ}.LUGAL-ia` – "son of the king", pl. + =ya "and" ("וגם בני המלך").
+> או: אלה אשר אדונים ובני המלך (הם), –
+- **פירוק:** `na-aš-ma-za` – našma "or" ("או"); `ku-i-e-eš` – kui- "who", nom. pl. ("אלה אשר"); `EN{MEŠ}` – EN "lord", pl. ("אדונים"); `DUMU{MEŠ}.LUGAL-ia` – "son of the king", pl. + =ya "and" ("ובני המלך").
 
 ### 14.2
 `ŠA MA-MÌ-TI le-e ku-iš-ki ku-e-da-ni-ik-k[i]`
@@ -465,13 +468,13 @@
 
 ### 14.3
 `ki-ša-ri [k]u-iš-ma-za ŠA MA-MÌ-TI ku-e-⸢da-ni-ik?⸣-[ki?]`
-> למישהו! ומי אשר (איש) של שבועה למישהו
+> למישהו! ומי שיהיה (איש) של שבועה למישהו, –
 - **פירוק:** `ki-ša-ri` – kiš- "become", mid. pres. 3sg ("יהיה", בשורה הקודמת); `[k]u-iš-ma-za` – kui- "who" ("ומי ש־"); `ŠA MA-MÌ-TI` – ŠA "of" + MĀMĪTU ("של שבועה"); `ku-e-⸢da-ni-ik?⸣-[ki?]` – kuiški "someone", d.-l. ("למישהו").
 
 ### 14.4
 `ki-ša-ri na-at GAM-an NÉ-EŠ DINGIR-LIM GAR-ru`
-> יהיה, – זה תחת שבועת הָאֵל יונח!
-- **פירוק:** `ki-ša-ri` – kiš- "become", mid. pres. 3sg ("יהיה"); `na-at GAM-an NÉ-EŠ DINGIR-LIM GAR-ru` – nu + =at "it" + katta(n) "under" + NĪŠ DINGIR-LIM "oath of the god" + ki- "be placed", imp. 3sg ("זה תחת שבועת האל יונח").
+> זה תחת שבועת הָאֵל יונח!
+- **פירוק:** `ki-ša-ri` – kiš- "become", mid. pres. 3sg ("יהיה", בשורה הקודמת); `na-at GAM-an NÉ-EŠ DINGIR-LIM GAR-ru` – nu + =at "it" + katta(n) "under" + NĪŠ DINGIR-LIM "oath of the god" + ki- "be placed", imp. 3sg ("זה תחת שבועת האל יונח").
 
 ## § 15 – "בוא, ונעמוד אצל אחר"
 
@@ -482,8 +485,8 @@
 
 ### 15.2
 `na-aš-ma DUMU.LUGAL na-aš-ma ŠÀ.MÁŠ na-aš-ma ŠÀ x[ ]x{ḪI}{.A}?`
-> או בן המלך, או (איש) משפחת המלך, או (איש) *פנים* …[…]…
-- **פירוק:** `na-aš-ma DUMU.LUGAL` – našma "or" + "son of the king" ("או בן המלך"); `na-aš-ma ŠÀ.MÁŠ` – našma "or" + ŠÀ.MÁŠ "kin, family" ("או משפחת המלך"); `na-aš-ma ŠÀ x[` – našma "or" + ŠÀ "inside" ("או פנים").
+> או בן המלך, או (איש) משפחת (המלך), או *בתוך* …[…]…
+- **פירוק:** `na-aš-ma DUMU.LUGAL` – našma "or" + "son of the king" ("או בן המלך"); `na-aš-ma ŠÀ.MÁŠ` – našma "or" + ŠÀ.MÁŠ "kin, family" ("או משפחת …"); `na-aš-ma ŠÀ x[` – našma "or" + ŠÀ "inside" ("או בתוך").
 
 ### 15.3
 `ku-iš-ki EME-an BAL-nu-zi ḪUL-u-e-eš-ta-⸢wa?sic⸣-rasic-⸢aš?sic⸣`
@@ -499,12 +502,13 @@
 
 ### 15.5
 `me-ma-i-ma-at [k]u-⸢e-da⸣-ni na-an-kán ḫa-an-ti-i`
-> ומי שיאמר לו זאת, וההוא אותו
-- **פירוק:** `me-ma-i-ma-at [k]u-⸢e-da⸣-ni` – memai- "say", pres. 3sg + =at "it" + kui- "to whom" ("לו זאת"); `na-an-kán ḫa-an-ti-i` – =an "him" + ḫantī "apart" ("אותו").
+> ומי אשר לו יאמר (ההוא) זאת, והוא
+- **פירוק:** `me-ma-i-ma-at [k]u-⸢e-da⸣-ni` – memai- "say", pres. 3sg + =at "it" + kui- "to whom" ("ומי אשר לו יאמר … זאת"); `na-an-kán ḫa-an-ti-i` – =an "him" + ḫantī "apart" ("אותו", בשורה הבאה).
+- **הערות:** "והוא" – השומע, שאינו מסגיר את האומר.
 
 ### 15.6
 `Ú-UL ti-ia-⸢zi⸣ [GAM NÉ-E]Š [DIN]GIR-LIM GAR-ru`
-> לא יסגיר, – [תחת] שבועת הָאֵל יונח!
+> לא יסגיר אותו, – [תחת] שבועת הָאֵל יונח!
 - **פירוק:** `Ú-UL ti-ia-⸢zi⸣` – UL "not" + ḫantī tiya- "inform against", pres. 3sg ("לא יסגיר"); `[GAM NÉ-E]Š [DIN]GIR-LIM GAR-ru` – katta(n) "under" + NĪŠ DINGIR-LIM "oath of the god" + ki- "be placed", imp. 3sg ("תחת שבועת האל יונח").
 
 ## § 16 – "ואתה נקרא אהוב"
@@ -542,9 +546,9 @@
 
 ### 16.7
 `⸢{D⸣}UTU-ŠI-ma-wa-kán ⸢ḪUL⸣-u-an-ni *GAM* ma-ni-ia-aḫ-*zisic*`
-> ואת שִׁמְשִׁי *הַפְקֵד מטה*, לרעה!" –
-- **פירוק:** `⸢{D⸣}UTU-ŠI-ma-wa-kán` – "My Sun" + -wa ("ואת שמשי"); `⸢ḪUL⸣-u-an-ni` – idalawatar "evil", d.-l. ("לרעה"); `*GAM* ma-ni-ia-aḫ-*zisic*` – katta maniyaḫḫ- "hand down"(?), written as pres. 3sg, read as an imperative ("הפקד מטה").
-- **הערות:** הסופר כתב סיום של גוף שלישי: "הוא *מפקיד מטה*". הקריאה היא קריאתנו.
+> אך שִׁמְשִׁי *מפקיד מטה*, לרעה!" –
+- **פירוק:** `⸢{D⸣}UTU-ŠI-ma-wa-kán` – "My Sun" + =ma "but" + -wa ("אך שמשי"); `⸢ḪUL⸣-u-an-ni` – idalawatar "evil", d.-l. ("לרעה"); `*GAM* ma-ni-ia-aḫ-*zisic*` – katta maniyaḫḫ- "hand down"(?), pres. 3sg ("מפקיד מטה").
+- **הערות:** את מי מפקידים "מטה, לרעה" לא נאמר. הסימן האחרון של הפועל כתוב בשיבוש על מחק.
 
 ### 16.8
 `⸢na-at⸣ GAM-an NÉ-EŠ DINGIR-LIM GAR-ru`
@@ -560,8 +564,8 @@
 
 ### 17.2
 `z[i-i]k-ka₄-an-za-an tu-e-el aš-šu-la-an`
-> ואתה תקרא לו: טובה
-- **פירוק:** `z[i-i]k-ka₄-an-za-an` – zik "you", sg. + =a "and" + =an "it, him" ("ואתה … לו"); `tu-e-el aš-šu-la-an` – zik "your", gen. + aššul- "favour, goodness", acc. ("טובה … שלך").
+> ואתה תקרא לזה: טובה
+- **פירוק:** `z[i-i]k-ka₄-an-za-an` – zik "you", sg. + =a "and" + =an "it, him" ("ואתה … לזה"); `tu-e-el aš-šu-la-an` – zik "your", gen. + aššul- "favour, goodness", acc. ("טובה … שלך").
 
 ### 17.3
 `[ḫal]-⸢zi-ia⸣-ši na-at GAM-an NÉ-EŠ DINGIR-LIM GAR-ru`
@@ -605,8 +609,8 @@
 
 ### 19.2
 `GI[M-an ]x-li ku-iš-ki ti-ia-zi`
-> …[…]… יעמוד מישהו, –
-- **פירוק:** `ku-iš-ki` – kuiški "someone" ("מישהו"); `ti-ia-zi` – tiya- "step, stand", pres. 3sg ("יעמוד").
+> *כאשר* […]… יעמוד מישהו, –
+- **פירוק:** `GI[M-an` – maḫḫan "when, as", mostly lost ("כאשר"); `ku-iš-ki` – kuiški "someone" ("מישהו"); `ti-ia-zi` – tiya- "step, stand", pres. 3sg ("יעמוד").
 
 ### 19.3
 `na-[at-ši GAM-an NÉ]-EŠ DINGIR-LIM GAR-ru`
@@ -627,8 +631,8 @@
 
 ### 20.3
 `[ ]x na-aš-ma-za-*at* ar-ḫa`
-> […]…, או שאת זה, הלאה,
-- **פירוק:** `na-aš-ma-za-*at*` – našma "or" + =at "it" ("או … את זה"); `ar-ḫa` – arḫa "away" ("הלאה").
+> […]…, או זאת הלאה
+- **פירוק:** `na-aš-ma-za-*at*` – našma "or" + =at "it" ("או זאת"); `ar-ḫa` – arḫa "away" ("הלאה").
 
 ### 20.4
 `[ na-a]t GAM NÉ-EŠ DINGIR-LIM GAR-ru`
@@ -641,7 +645,7 @@
 `n[a-aš-m]a-kán ŠÀ É.ŠÀ ŠA LUGAL GÙB-an ut-tar ku-it-ki`
 > או אם דבר *פסול* כלשהו בתוך החדר הפנימי של המלך
 - **פירוק:** `n[a-aš-m]a-kán` – našma "or" ("או"); `ŠÀ É.ŠÀ ŠA LUGAL` – ŠÀ "inside" + É.ŠÀ "inner room" + ŠA "of" + LUGAL "king" ("בתוך החדר הפנימי של המלך"); `GÙB-an ut-tar ku-it-ki` – GÙB "left; wrong" + uttar "word, matter" + kuitki "some" ("דבר פסול כלשהו").
-- **הקבלה:** [equivalent] מלכים ב ו:יב – `הַדְּבָרִים אֲשֶׁר תְּדַבֵּר בַּחֲדַר מִשְׁכָּבֶךָ` (מלכים ב ו:יב): גם שם החדר הפנימי הוא המקום שממנו אסור שדבר יֵצא.
+- **הקבלה:** [equivalent] מלכים ב ו:יב – `הַדְּבָרִים אֲשֶׁר תְּדַבֵּר בַּחֲדַר מִשְׁכָּבֶךָ` (מלכים ב ו:יב): גם שם יוצאים החוצה דברים מחדרו הפנימי של מלך.
 - **הערות:** "פסול" – מילולית "שמאלי". כך בכל החיבור.
 
 ### 22.2
@@ -662,12 +666,12 @@
 
 ### 22.5
 `A-NA LUGAL-ma-at Ú-UL me-ma-i na-aš-ma!-kán LUGAL pa-ra-a`
-> ולא יאמר זאת למלך; או אם המלך, הלאה,
-- **פירוק:** `A-NA LUGAL-ma-at Ú-UL me-ma-i` – ANA "to" + LUGAL "king" + =at "it" + UL "not" + memai- "say", pres. 3sg ("ולא יאמר זאת למלך"); `na-aš-ma!-kán LUGAL` – našma "or" + LUGAL "king" ("או … המלך"); `pa-ra-a` – parā "forth" ("הלאה").
+> ולא יאמר זאת למלך; או אם המלך
+- **פירוק:** `A-NA LUGAL-ma-at Ú-UL me-ma-i` – ANA "to" + LUGAL "king" + =at "it" + UL "not" + memai- "say", pres. 3sg ("ולא יאמר זאת למלך"); `na-aš-ma!-kán LUGAL` – našma "or" + LUGAL "king" ("או … המלך"); `pa-ra-a` – parā "forth" ("הלאה", בשורה הבאה).
 
 ### 22.6
 `ku-e-da-ni-ik-ki wa-tar-na-aḫ-zi ŠA LUGAL ut-tar`
-> יצווה למישהו, (וזה) את דבר המלך
+> יצווה הלאה למישהו, (וזה) את דבר המלך
 - **פירוק:** `ku-e-da-ni-ik-ki` – kuiški "someone", d.-l. ("למישהו"); `wa-tar-na-aḫ-zi` – watarnaḫḫ- "order, send word", pres. 3sg ("יצווה"); `ŠA LUGAL ut-tar` – ŠA "of" + LUGAL + uttar "word" ("דבר המלך").
 
 ### 22.7
@@ -682,9 +686,9 @@
 
 ### 22.9
 `a-wa-an GAM me-ma-i ma-a-an-na LUGAL {LÚ*}SAG* ku-in-ki`
-> *בסוד*; וגם אם את סריס כלשהו המלך
+> *בסוד*; וגם אם המלך את סריס כלשהו
 - **פירוק:** `a-wa-an GAM me-ma-i` – awan katta memai- "say down to, confide"(?), pres. 3sg ("בסוד … יאמר"); `ma-a-an-na LUGAL` – mān "if" + =a "and, also" + LUGAL "king" ("וגם אם … המלך"); `{LÚ*}SAG* ku-in-ki` – LÚ.SAG "eunuch" + kuiški "some", acc. ("את סריס כלשהו").
-- **הערות:** *LÚ.SAG*, "איש הראש", הוא הכתיב של "סריס"; המילה העברית באה מן המקבילה האכדית שלו, *ša rēši*.
+- **הערות:** *LÚ.SAG*, "איש הראש", הוא הכתיב של "סריס"; המילה העברית באה מן המקבילה האכדית שלו, *ša rēši*. אם האנשים האלה היו סריסים ממש או אנשי חצר, על כך חלוקים החוקרים.
 
 ### 22.10
 `A-NA ZAG KUR a-ra-aḫ-zé-na-〈aš〉 LUGAL-i u-i-ia-zi`
@@ -693,8 +697,9 @@
 
 ### 22.11
 `a-pa-a-aš-ma-kán INIM{MEŠ} LUGAL wa-aḫ-nu-zi na-〈aš-ma〉-*at!* ta-me-*da* 〈me-ma-i〉`
-> וההוא יהפוך את דברי המלך, או [יאמר] אותם אחרת;
-- **פירוק:** `a-pa-a-aš-ma-kán` – apā- "that one", nom. ("וההוא"); `INIM{MEŠ} LUGAL wa-aḫ-nu-zi` – INIM "word", pl. + LUGAL + waḫnu- "turn, twist", pres. 3sg ("יהפוך את דברי המלך"); `na-〈aš-ma〉-*at!*` – našma "or" + =at "them" ("או … אותם"); `ta-me-*da* 〈me-ma-i〉` – tamēda "elsewhere, otherwise" + memai- "say", left out by the scribe ("יאמר … אחרת").
+> וההוא יהפוך את דברי המלך, או יאמר אותם במקום אחר;
+- **פירוק:** `a-pa-a-aš-ma-kán` – apā- "that one", nom. ("וההוא"); `INIM{MEŠ} LUGAL wa-aḫ-nu-zi` – INIM "word", pl. + LUGAL + waḫnu- "turn, twist", pres. 3sg ("יהפוך את דברי המלך"); `na-〈aš-ma〉-*at!*` – našma "or" + =at "them" ("או … אותם"); `ta-me-*da* 〈me-ma-i〉` – tamēda "elsewhere" (or "otherwise") + memai- "say", left out by the scribe ("יאמר … במקום אחר").
+- **נוסחים:** "יאמר" נשמט בכתב היד המוביל, והוא בא ב־KUB 40.24 (`me-⸢ma-a-i⸣`).
 - **הקבלה:** [equivalent] משלי כה:יג – `צִיר נֶאֱמָן לְשֹׁלְחָיו` (משלי כה:יג): גם שם נמדד השליח בנאמנותו לשולח.
 
 ### 22.12
@@ -710,23 +715,23 @@
 - **הערות:** כאן, וב־23.17 ו־24.5, הפזמון כתוב כולו באכדית, בקיצור ובלי פועל.
 - **נוסחים:** הסופר כתב `ME-ME-TUM`, שיבוש של MĀMĪTUM. [היתר שער: השבועה]
 
-## § 23 – אחי המלך, בניהם והסריס
+## § 23 – אֲחֵי המלך, בני המלך והסריס
 
 ### 23.1
 `ŠEŠ{MEŠ} {D}UTU-ŠI-ia ku-i-e-eš ša-ku-wa-aš-ša-ra ŠA MUNUS.LUGAL`
-> ואחי שִׁמְשִׁי, אשר (הם אחים) מלאים, מן המלכה,
+> וַאֲחֵי שִׁמְשִׁי, אשר (הם אחים) מלאים, מן המלכה,
 - **פירוק:** `ŠEŠ{MEŠ} {D}UTU-ŠI-ia` – ŠEŠ "brother", pl. + "My Sun" + =ya "and" ("ואחי שמשי"); `ku-i-e-eš` – kui- "who", nom. pl. ("אשר"); `ša-ku-wa-aš-ša-ra` – šakuwaššar(a)- "whole, full" ("מלאים"); `ŠA MUNUS.LUGAL` – ŠA "of" + MUNUS.LUGAL "queen" ("מן המלכה").
 - **הערות:** "אחים מלאים" – מאותו אב ומאותה אם; לעומתם "בני אשת־משנה" (23.3).
 
 ### 23.2
 `a-wa-an GAM ḫa-aš-ša-an-te-eš ŠA A-BI {D}UTU-ŠI-ia ku-i-e-eš`
-> שנולדו *אחריי*, ואשר, (בניו) של אבי שִׁמְשִׁי,
-- **פירוק:** `a-wa-an GAM ḫa-aš-ša-an-te-eš` – awan katta "down, after"(?) + ḫaš- "bear", part. nom. pl. ("שנולדו אחריי"); `ŠA A-BI {D}UTU-ŠI-ia ku-i-e-eš` – ŠA "of" + ABU "father" + "My Sun" + =ya "and" + kui- "who", nom. pl. ("ואשר של אבי שמשי").
+> שנולדו *אחר כך*, ואלה אשר לַאֲבִי שִׁמְשִׁי
+- **פירוק:** `a-wa-an GAM ḫa-aš-ša-an-te-eš` – awan katta "down, after"(?) + ḫaš- "bear", part. nom. pl. ("שנולדו אחר כך"); `ŠA A-BI {D}UTU-ŠI-ia ku-i-e-eš` – ŠA "of" + ABU "father" + "My Sun" + =ya "and" + kui- "who", nom. pl. ("ואלה אשר לאבי שמשי").
 
 ### 23.3
 `DUMU*{MEŠ} {MUNUS*}NAP-TAR-TI nu-uš-ma-ša-aš le-e še-ek-te-ni *〈〈UTU-ŠI x〉〉*`
-> בני אשת־משנה (הם), – אַל תכירו אותם!
-- **פירוק:** `DUMU*{MEŠ} {MUNUS*}NAP-TAR-TI` – DUMU "son", pl. + NAPTARTU "secondary wife" ("בני אשת־משנה"); `nu-uš-ma-ša-aš` – =šmaš "for you" + =aš "them" ("אותם"); `le-e še-ek-te-ni` – lē "not!" + šak- "know, acknowledge", pres. 2pl ("אל תכירו").
+> בני אשת־משנה (הם), – אַל תכירו לכם אותם!
+- **פירוק:** `DUMU*{MEŠ} {MUNUS*}NAP-TAR-TI` – DUMU "son", pl. + NAPTARTU "secondary wife" ("בני אשת־משנה"); `nu-uš-ma-ša-aš` – =šmaš "for you" + =aš "them" ("לכם אותם"); `le-e še-ek-te-ni` – lē "not!" + šak- "know, acknowledge", pres. 2pl ("אל תכירו").
 - **הערות:** "אַל תכירו" – כאדונים.
 
 ### 23.4
@@ -736,7 +741,7 @@
 
 ### 23.5
 `A-NA ŠEŠ{MEŠ} {D}UTU-ŠI-ia-aš-ma-aš ku-e-el še-er ⸢li⸣-in-⸢ga⸣-nu-zi`
-> ואם ישביע אתכם (מישהו) בעד אחד מאחי שִׁמְשִׁי, –
+> ואם ישביע אתכם (מישהו) בעד אחד מֵאֲחֵי שִׁמְשִׁי, –
 - **פירוק:** `A-NA ŠEŠ{MEŠ} {D}UTU-ŠI-ia-aš-ma-aš` – ANA "to" + ŠEŠ "brother", pl. + "My Sun" + =ya "and" + =šmaš "you" ("ואם … אתכם … מאחי שמשי"); `ku-e-el še-er` – kui- "of whom" + šēr "for, on behalf of" ("בעד אחד"); `⸢li⸣-in-⸢ga⸣-nu-zi` – linganu- "make swear", pres. 3sg ("ישביע").
 
 ### 23.6
@@ -751,13 +756,13 @@
 
 ### 23.8
 `ŠA ŠEŠ{MEŠ} {D}UTU-ŠI ḫa-aš-ša-an-te-eš na-aš-ma DUMU {MUNUS}⸢NAP-TAR-TI⸣`
-> (אחד) מאחי שִׁמְשִׁי שנולדו (מן המלכה), או בן אשת־משנה, –
+> (אחד) מֵאֲחֵי שִׁמְשִׁי שנולדו (מן המלכה), או בן אשת־משנה, –
 - **פירוק:** `ŠA ŠEŠ{MEŠ} {D}UTU-ŠI` – ŠA "of" + ŠEŠ "brother", pl. + "My Sun" ("מאחי שמשי"); `ḫa-aš-ša-an-te-eš` – ḫaš- "bear", part. nom. pl. ("שנולדו"); `na-aš-ma DUMU {MUNUS}⸢NAP-TAR-TI⸣` – našma "or" + DUMU "son" + NAPTARTU ("או בן אשת־משנה").
 - **הערות:** התחביר של 23.7–23.9 אינו חלק; קראנו: אם אחד מאלה עשה דבר פסול.
 
 ### 23.9
 `m[e]-mi-an GÙB-an! ku-in!-ki DÙ-an 〈ḫar-zi〉 MUD na-aš-ma BAL`
-> דבר *פסול* כלשהו עשה, דם או מרד,
+> עשה דבר *פסול* כלשהו, דם או מרד,
 - **פירוק:** `m[e]-mi-an GÙB-an! ku-in!-ki` – memiya- "word, matter" + GÙB "left; wrong" + kuiški "some", acc. ("דבר פסול כלשהו"); `DÙ-an 〈ḫar-zi〉` – iya- "do", part. + ḫark- "have", left out by the scribe ("עשה"); `MUD na-aš-ma BAL` – MUD "blood" + našma "or" + BAL "revolt" ("דם או מרד").
 
 ### 23.10
@@ -767,17 +772,17 @@
 
 ### 23.11
 `[na-a]š-ma-za DUMU.LUGAL ku-iš-ki GÙB-an ut-tar A-NA {LÚ}SAG`
-> או אם בן מלך כלשהו דבר *פסול* לסריס
+> או אם בן מלך כלשהו יאמר דבר *פסול* לסריס
 - **פירוק:** `[na-a]š-ma-za` – našma "or" ("או"); `DUMU.LUGAL ku-iš-ki` – "son of the king" + kuiški "some" ("בן מלך כלשהו"); `GÙB-an ut-tar` – GÙB "left; wrong" + uttar "matter" ("דבר פסול"); `A-NA {LÚ}SAG` – ANA "to" + LÚ.SAG "eunuch" ("לסריס").
 
 ### 23.12
 `[a-w]a-an GAM me-ma-i na-aš-ma-at-ta ka-ru-ú-ia`
-> יאמר *בסוד*, או שכבר קודם לכן לך
-- **פירוק:** `[a-w]a-an GAM me-ma-i` – as in 22.9 ("יאמר בסוד"); `na-aš-ma-at-ta` – našma "or" + =ta "to you", sg. ("או … לך"); `ka-ru-ú-ia` – karū "earlier, already" + =ya "also" ("כבר קודם לכן").
+> *בסוד*, או שכבר קודם לכן
+- **פירוק:** `[a-w]a-an GAM me-ma-i` – as in 22.9 ("יאמר", בשורה הקודמת, "בסוד"); `na-aš-ma-at-ta` – našma "or" + =ta "to you", sg. ("או"; "לך", בשורה הבאה); `ka-ru-ú-ia` – karū "earlier, already" + =ya "also" ("כבר קודם לכן").
 
 ### 23.13
 `[me-m]a-an ḫar-zi A-NA LUGAL-ma-at Ú-UL me-ma-at-te-ni`
-> אמר (זאת), ולא תאמרו זאת למלך;
+> אמר לך (זאת), ולא תאמרו זאת למלך;
 - **פירוק:** `[me-m]a-an ḫar-zi` – memai- "say", part. + ḫark- "have", pres. 3sg ("אמר"); `A-NA LUGAL-ma-at Ú-UL me-ma-at-te-ni` – ANA "to" + LUGAL "king" + =at "it" + UL "not" + memai- "say", pres. 2pl ("ולא תאמרו זאת למלך").
 
 ### 23.14
@@ -792,26 +797,26 @@
 
 ### 23.16
 `[ut-tar GÙ]B-tar pa-ra-a me-ma-i A-NA LUGAL-ma-⸢at⸣ Ú-UL`
-> [דבר] *פסלות*, יאמר הלאה, (וזה) למלך לא
-- **פירוק:** `[ut-tar GÙ]B-tar` – uttar "matter" + GÙB-tar "leftness, wrong" ("דבר פסלות"); `pa-ra-a me-ma-i` – parā memai- "say on, disclose", pres. 3sg ("יאמר הלאה"); `A-NA LUGAL-ma-⸢at⸣ Ú-UL` – ANA "to" + LUGAL "king" + =at "it" + UL "not" ("למלך לא … זאת").
+> [דבר] *פסלות*, יאמר הלאה, (וזה) למלך
+- **פירוק:** `[ut-tar GÙ]B-tar` – uttar "matter" + GÙB-tar "leftness, wrong" ("דבר פסלות"); `pa-ra-a me-ma-i` – parā memai- "say on, disclose", pres. 3sg ("יאמר הלאה"); `A-NA LUGAL-ma-⸢at⸣ Ú-UL` – ANA "to" + LUGAL "king" + =at "it" + UL "not" ("למלך"; "לא … זאת", בשורה הבאה).
 - **הערות:** "וזה" – הסריס.
 
 ### 23.17
 `[me-ma]-⸢i⸣ ŠA-PAL MA-MI-TUM`
-> יאמר זאת, – תחת השבועה!
+> לא יאמר זאת, – תחת השבועה!
 - **פירוק:** `[me-ma]-⸢i⸣` – memai- "say", pres. 3sg ("יאמר"); `ŠA-PAL MA-MI-TUM` – ŠAPAL "under" + MĀMĪTU "oath" ("תחת השבועה").
 
 ## § 24 – הסריסים וגוף המלך
 
 ### 24.1
 `[na-aš-m]a-aš-ma-aš šu-me-eš ku-i-e-eš {LÚ.MEŠ}SAG A-NA LUGAL-kán`
-> או: אתם, אשר סריסים (אתם), במלך,
+> או: אתם, אשר סריסים (אתם), נוגעים במלך,
 - **פירוק:** `[na-aš-m]a-aš-ma-aš` – našma "or" + =šmaš "(to) you" ("או"); `šu-me-eš ku-i-e-eš` – šumeš "you" + kui- "who", nom. pl. ("אתם, אשר"); `{LÚ.MEŠ}SAG` – LÚ.SAG "eunuch", pl. ("סריסים"); `A-NA LUGAL-kán` – ANA "to" + LUGAL "king" ("במלך").
 
 ### 24.2
 `[NÍ.TE-Š]U?-i šu-up-pa-i ša-⸢li-kiš⸣-ket₉-te-ni nu-uš-ma-aš šu-up-pé-eš-ni`
-> [בגופו] הקדוש, נוגעים, – ולכם, בדבר הקדושה,
-- **פירוק:** `[NÍ.TE-Š]U?-i šu-up-pa-i` – NÍ.TE "body" + -ŠU "his" + šuppi- "holy, pure", d.-l. ("בגופו הקדוש"); `ša-⸢li-kiš⸣-ket₉-te-ni` – šalik- "touch, approach", iterative pres. 2pl ("אתם נוגעים"); `nu-uš-ma-aš` – =šmaš "for you" ("ולכם"); `šu-up-pé-eš-ni` – šuppeššar "holiness, purity", d.-l. ("הקדושה").
+> [בגופו] הקדוש, – ולכם, בדבר הקדושה,
+- **פירוק:** `[NÍ.TE-Š]U?-i šu-up-pa-i` – NÍ.TE "body" + -ŠU "his" + šuppi- "holy, pure", d.-l. ("בגופו הקדוש"); `ša-⸢li-kiš⸣-ket₉-te-ni` – šalik- "touch, approach", iterative pres. 2pl ("נוגעים", בשורה הקודמת); `nu-uš-ma-aš` – =šmaš "for you" ("ולכם"); `šu-up-pé-eš-ni` – šuppeššar "holiness, purity", d.-l. ("הקדושה").
 
 ### 24.3
 `[ ]-da ti-iš-ḫa-⸢an-te⸣-eš e-eš-tén ma-a-an-na-kán A-NA {LÚ}SAG`
@@ -839,29 +844,29 @@
 
 ### 25.2
 `SUM-an-tanₓ ku-iš-ki TI-tar i-la-li-ia-⸢zi⸣ [n]a-aš-ma-an-za-an`
-> מישהו יחמוד חיים למי שנמסר *בחזרה*, או שלו
-- **פירוק:** `SUM-an-tanₓ` – pai- "give", part. acc. ("מי שנמסר"); `ku-iš-ki` – kuiški "someone" ("מישהו"); `TI-tar i-la-li-ia-⸢zi⸣` – TI-tar "life" + ilaliya- "desire", pres. 3sg ("יחמוד חיים"); `[n]a-aš-ma-an-za-an` – našma "or" + =an "him" ("או … לו").
+> מישהו יחמוד חיים למי שנמסר *בחזרה*, או
+- **פירוק:** `SUM-an-tanₓ` – pai- "give", part. acc. ("מי שנמסר"); `ku-iš-ki` – kuiški "someone" ("מישהו"); `TI-tar i-la-li-ia-⸢zi⸣` – TI-tar "life" + ilaliya- "desire", pres. 3sg ("יחמוד חיים"); `[n]a-aš-ma-an-za-an` – našma "or" + =an "him" ("או"; "לו", בשורה הבאה).
 
 ### 25.3
 `ar-ḫa wa-at-ku-wa-ar i-la-li-ia-zi na-[aš-ma]-aš-ši ⸢{LÚ}ṬE-MU⸣`
-> יחמוד בריחה, או *שליח* אליו
-- **פירוק:** `ar-ḫa wa-at-ku-wa-ar` – arḫa watku- "leap away, escape", verbal noun ("בריחה"); `i-la-li-ia-zi` – ilaliya- "desire", pres. 3sg ("יחמוד"); `na-[aš-ma]-aš-ši` – našma "or" + =ši "to him" ("או … אליו"); `⸢{LÚ}ṬE-MU⸣` – LÚ ṬĒMU "(man of the) message" ("שליח").
+> יחמוד לו בריחה, או *שליח*
+- **פירוק:** `ar-ḫa wa-at-ku-wa-ar` – arḫa watku- "leap away, escape", verbal noun ("בריחה"); `i-la-li-ia-zi` – ilaliya- "desire", pres. 3sg ("יחמוד"); `na-[aš-ma]-aš-ši` – našma "or" + =ši "to him" ("או"; "אליו", בשורה הבאה); `⸢{LÚ}ṬE-MU⸣` – LÚ ṬĒMU "(man of the) message" ("שליח").
 
 ### 25.4
 `ku-iš-ki u-i-ia-zi a-pa-a-aš-ma-a[n] an-da [mu]-un-na-ez-zi`
-> מישהו ישגר, וההוא יסתיר אותו,
-- **פירוק:** `ku-iš-ki u-i-ia-zi` – kuiški "someone" + uiya- "send", pres. 3sg ("מישהו ישגר"); `a-pa-a-aš-ma-a[n]` – apā- "that one", nom. + =an "him" ("וההוא … אותו"); `an-da [mu]-un-na-ez-zi` – anda munnai- "hide", pres. 3sg ("יסתיר").
+> ישגר אליו מישהו, וההוא יסתיר אותו,
+- **פירוק:** `ku-iš-ki u-i-ia-zi` – kuiški "someone" + uiya- "send", pres. 3sg ("ישגר … מישהו"); `a-pa-a-aš-ma-a[n]` – apā- "that one", nom. + =an "him" ("וההוא … אותו"); `an-da [mu]-un-na-ez-zi` – anda munnai- "hide", pres. 3sg ("יסתיר").
 
 ### 25.5
 `A-NA LUGAL-ma-an Ú-UL me-ma-i GAM-an NÉ-EŠ DINGIR-LIM GAR-ru`
 > ולא יאמר עליו למלך, – תחת שבועת הָאֵל יונח!
 - **פירוק:** `A-NA LUGAL-ma-an` – ANA "to" + LUGAL "king" + =an "him" ("עליו למלך"); `Ú-UL me-ma-i` – UL "not" + memai- "say", pres. 3sg ("ולא יאמר"); `GAM-an NÉ-EŠ DINGIR-LIM GAR-ru` – katta(n) "under" + NĪŠ DINGIR-LIM "oath of the god" + ki- "be placed", imp. 3sg ("תחת שבועת האל יונח").
 
-## § 26 – מי ששומע ומתחמק
+## § 26 – "לא הצטרפתי"
 
 ### 26.1
 `ma-a-an-na ŠEŠ LUGAL ku-i-e-eš EN DUMU.LUGAL {LÚ}SAG`
-> וגם אם אחד מאחי המלך, אדון, בן המלך (או) סריס
+> וגם אם אחד מֵאֲחֵי המלך, אדון, בן המלך (או) סריס
 - **פירוק:** `ma-a-an-na` – mān "if" + =a "also" ("וגם אם"); `ŠEŠ LUGAL ku-i-e-eš` – ŠEŠ "brother" + LUGAL "king" + kui- "who", pl. ("אחד מאחי המלך"); `EN` – EN "lord" ("אדון"); `DUMU.LUGAL` – "son of the king" ("בן המלך"); `{LÚ}SAG` – LÚ.SAG "eunuch" ("סריס").
 
 ### 26.2
@@ -887,17 +892,17 @@
 
 ### 26.6
 `[ŠA?] ut-tar ú-e-mi-ia-an-du-wa-ra-[at] ma-a-an-ma-wa[-]`
-> דבר [של …], שימצאו אותו! ואם […]
-- **פירוק:** `[ŠA?] ut-tar` – uttar "matter" ("דבר"); `ú-e-mi-ia-an-du-wa-ra-[at]` – wemiya- "find", imp. 3pl + =at "it" ("שימצאו אותו"); `ma-a-an-ma-wa[-` – mān "if" + -wa ("ואם").
+> דבר [של …], – ימצאו אותו! ואם […]
+- **פירוק:** `[ŠA?] ut-tar` – uttar "matter" ("דבר"); `ú-e-mi-ia-an-du-wa-ra-[at]` – wemiya- "find", imp. 3pl + =at "it" ("ימצאו אותו"); `ma-a-an-ma-wa[-` – mān "if" + -wa ("ואם").
 
 ### 26.7
 `[ -i]a?-zi am-mu-⸢uk⸣-ma-wa-aš-š[i] 𒑱ḫu-ḫu-pa-[aš Ú-UL]`
-> […]…, אני לו חוּחּוּפָּה(?) [לא]
-- **פירוק:** `am-mu-⸢uk⸣-ma-wa-aš-š[i]` – ammuk "I" + -wa + =ši "to him" ("אני לו"); `𒑱ḫu-ḫu-pa-[aš Ú-UL]` – ḫuḫḫupa-, as in 9.7 ("חוחופה לא").
+> […]…, אני לו חוּחּוּפָּה(?)
+- **פירוק:** `am-mu-⸢uk⸣-ma-wa-aš-š[i]` – ammuk "I" + -wa + =ši "to him" ("אני לו"); `𒑱ḫu-ḫu-pa-[aš Ú-UL]` – ḫuḫḫupa-, as in 9.7 ("חוחופה"; "לא", בשורה הבאה).
 
 ### 26.8
 `[kiš-ḫa-ḫa-r]i GAM-an NÉ-EŠ DINGIR-LIM [GAR-ru]`
-> אהיה!" – תחת שבועת הָאֵל [יונח]!
+> [לא] אהיה!" – תחת שבועת הָאֵל [יונח]!
 - **פירוק:** `[kiš-ḫa-ḫa-r]i` – kiš- "become", mid. pres. 1sg ("אהיה"); `GAM-an NÉ-EŠ DINGIR-LIM [GAR-ru]` – katta(n) "under" + NĪŠ DINGIR-LIM "oath of the god" + ki- "be placed", imp. 3sg ("תחת שבועת האל יונח").
 
 ## § 40 – דבר אשה
@@ -915,13 +920,14 @@
 
 ### 40.3
 `nu ma-a-an {LÚ}a-ra-aš {LÚ}a-ra-an A-NA INIM MUNUS-T[I]`
-> ואם חבר את חברו, בדבר אשה,
+> ואם חבר יראה את חברו בדבר אשה
 - **פירוק:** `ma-a-an` – mān "if" ("אם"); `{LÚ}a-ra-aš {LÚ}a-ra-an` – ara- "comrade", nom. + acc. ("חבר את חברו"); `A-NA INIM MUNUS-T[I]` – as in 40.2 ("בדבר אשה").
+- **הערות:** "יראה" הוא *au(š)-* שבשורה הבאה. [היתר שער: יראה]
 
 ### 40.4
 `𒑱ma-za-al-la a-uš-zi A-NA LUGAL-ma UL me-ma-[i]`
-> יראה מַזַּלָּה(?), ולא יאמר (זאת) למלך,
-- **פירוק:** `𒑱ma-za-al-la` – mazalla, not known ("מזלה"); `a-uš-zi` – au(š)- "see", pres. 3sg ("יראה"); `A-NA LUGAL-ma UL me-ma-[i]` – ANA "to" + LUGAL "king" + UL "not" + memai- "say", pres. 3sg ("ולא יאמר למלך").
+> מַזַּלָּה(?), ולא יאמר (זאת) למלך,
+- **פירוק:** `𒑱ma-za-al-la` – mazalla, not known ("מזלה"); `a-uš-zi` – au(š)- "see", pres. 3sg ("יראה", בשורה הקודמת); `A-NA LUGAL-ma UL me-ma-[i]` – ANA "to" + LUGAL "king" + UL "not" + memai- "say", pres. 3sg ("ולא יאמר למלך").
 
 ### 40.5
 `na-an an-da mu-un-na-ez-zi GAM NÉ-EŠ DINGIR-LIM G[AR-ru]`

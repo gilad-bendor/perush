@@ -29,7 +29,7 @@ The reviewer scans notes, headings and introductions for the reserved words too:
 | *lingai-*; *link-*; *linganu-*; *MĀMĪTU* | `שבועה`; `נשבע`; `השביע`; `שבועה` | `אלה` | MĀMĪTU writes *lingai-*; the note at its first occurrence says it is the other word |
 | *linkiyaš DINGIR.MEŠ*; *linkiyanteš* | `אֵלֵי השבועה`; the translator (the oaths as living beings; mark it) | | |
 | *šarra-* (an oath) "cross, transgress" | `עבר על` | `הפר`, `חילל` | *šarra-* elsewhere: `חצה` (a threshold, a word), `חילק`; the split is by sense |
-| *GAM(-an) NĒŠ DINGIR-LIM GAR-ru / kittaru* | `תחת שבועת הָאֵל יונח!` (F72) | `יושבע` | "let it be placed under the oath": the refrain of OL and OC, and *ki-* is `מונח`; with *-at-ši* "it, for him": `והוא תחת שבועת הָאֵל יונח לו!` |
+| *GAM(-an) NĒŠ DINGIR-LIM GAR-ru / kittaru* | `תחת שבועת הָאֵל יונח!` (F72) | `יושבע` | "let it be placed under the oath": the refrain of OL and OC, and *ki-* is `מונח`; with *-at-ši* "it, for him": `זה תחת שבועת הָאֵל יונח לו!` (`והוא` was heard as "and he", the man) |
 | *ḫurtai-*, *ḫurta-* | `קללה`, `קילל` | `ארר`, `אלה` | |
 | *apāt ēšdu* | `יהיה זה!` (F73) | `אמן`, `כן יהי` | TL 61 has it already |
 | *appāli dai-* | `מלכודת שָׂם (ל…)` (F75) | `ארב`, `בגד` | *appala-* "trap"; "set a trap for the king" |
@@ -48,7 +48,7 @@ The reviewer scans notes, headings and introductions for the reserved words too:
 | {D}UTU-ŠI | `שִׁמְשִׁי` ★ | `השמש` | "My Sun", the king's title |
 | EN-*UTTI*, *AŠŠUM EN-UTTI pahš-* | `אדנות`; `לאדנות שמר` (F81) | `מלכות` | "protect My Sun for the lordship" |
 | {LÚ}SAG | `סריס` (F80) | `איש חצר` | NG 32, QV; Sumerogram of Akk. *ša rēši*, from which the Hebrew word comes: say so once |
-| *BĒLU*, EN.MEŠ; DUMU.LUGAL; MÁŠ LUGAL, ŠÀ.MÁŠ | `אדון`, `אדונים`; `בן המלך`; `משפחת המלך` | `שר`, `נסיך` | |
+| *BĒLU*, EN.MEŠ; DUMU.LUGAL; MÁŠ LUGAL, ŠÀ.MÁŠ | `אדון`, `אדונים`; `בן המלך`; `משפחת המלך` / `משפחת (המלך)` | `שר`, `נסיך` | |
 | {MUNUS}*NAPTARTU* | `אשת־משנה` | `פילגש` (*EŠERTU*, AH) | "secondary wife" |
 | NUMUN; *katta(-ma)* NUMUN | `זרע`; `ואחריו את זרע …` | | |
 | {LÚ}*MEŠEDI*; GAL *MEŠEDI*; UGULA 10 (*MEŠEDI*) | `שומר־המלך`, pl. `שומרי־המלך` (F76); `ראש שומרי־המלך`; `ממונה העשרה` | `סוכן`, `טבח` | |
@@ -106,6 +106,8 @@ Settled: EGIR-*pa iya-* / *wete-* "make / build anew" `עשה` / `בנה מחד�
 Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד*` (MI, of a man); *karši* `בגלוי` (speech) / `*בנחרצות*` (fighting).
 
 **PG (reviewer 2):** `מחזיקים חניתות` / `מחזיקים שרביטים` (the object after the verb); *awan arḫa pai-* `חלף על פני`; *araš ari memai* `חבר לחבר אומר`; ŠUKUR (KÙ.SI₂₂) GAR.RA `חנית מצופה (זהב)`; *parā* `קדימה` / *peran* `בראש`. The table of offices, places and positions: project 13, Proposals (binds OL, OC).
+
+**OL, OC (translator 1, reviewer 3):** the table of the repeated clauses stands in project 14, Proposals, first section; the refrain weighed and kept (38 copies). GÙB-*an uttar* `דבר *פסול*`, GÙB-*tar* `*פסלות*`; *šannā-* `העלים` / *munnāi-* `הסתיר`; *kuit* at the head of a clause `מפני ש…`; -*za* / =*šmaš* with *ilaliya-*, *šak-* `לעצמו`, `לכם`.
 
 ## H2. Names (machine-read; our keys only)
 | Source (regex) | Hebrew | ★ | Note |
@@ -195,6 +197,7 @@ Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:יכבו)(?![֑-ׇא-ת])` | `.` | go out `יִכְבּוּ` ("will put out") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:יכבדו)(?![֑-ׇא-ת])` | `dugud\|daš-?šu\|da-aš-šu` | grow heavy `יִכְבְּדוּ` ("will honour") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:חרט)(?![֑-ׇא-ת])` | `.` | scratched `חָרַט` ("a stylus"; "regretted") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אחי\|אדוני)(?![֑-ׇא-ת])` | `.` | the construct "brothers / lords of" `אֲחֵי`, `אֲדוֹנֵי` ("my brother / lord", which take their vowels too); `אבי` only by eye: it is mostly "my father" |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:הכרוז)(?![֑-ׇא-ת])` | `.` | the herald `הַכָּרוֹז` ("the leaflet") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:נכרך\|נאסף)(?![֑-ׇא-ת])` | `.` | the calls of PG 39.4, a past: `נִכְרַךְ`, `נֶאֱסַף` ("we will wrap / gather") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:הצידה)(?![֑-ׇא-ת])` | `tapuš\|ta-pu-u?š` | "aside!" `הַצִּדָּה` ("provisions") |
