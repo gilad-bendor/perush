@@ -1,0 +1,210 @@
+# Renderings – healing and purity (`טקסים-חתיים/`, projects 6–9)
+
+Fixed 2026-12-26 by the Round 15 run 5 coordinator, **before the first line**. Binding for the keys MA1 MA2 MA3 (project 6), PK AL TU (7), PN BI AI1 AI2 (8), ZR AB TA UR (9) of `../tools/hittite_tools.py` (`HEAL_KEYS`), on top of:
+- `../translation-guidelines.md` (§5.2 the ★ rules; §6.7: the Hittite rows and the harmonizations);
+- `renderings.md` here, §R1–§R7 (Ambazzi's other rituals are our closest relatives) and §H2–§H9; `renderings--kingship-and-dead.md` K0–K7 and its H-tables; `../חוקים-ובריתות/renderings.md` §7 and §H2–§H9; `../מיתוסים-חתיים-וחוריים/renderings.md` M1–M4. The tool applies all four and this file to these keys.
+- For the grammar: `../חוקים-ובריתות/translator-brief--hittite.md` §2.
+
+**The H-tables of this file apply to these keys only.** The words below are drafts: read the transliteration first; a translator who disagrees says why in Proposals.
+
+## L0. Echo control: Leviticus 12–16, Numbers 5 and 19
+These rituals do what those chapters do: a woman after birth, a house, a man who ate something spoiled, blood, washing, birds, wool, cedar and tamarisk, an animal let go. The Torah's own words for it would write the comparison into the lines. So:
+- **never in a line, a heading, a note or an introduction as our own word:** the words of §H3 (nidda and the flow, the sin- and guilt-offering, the burnt offering, "leper", "plague-spot", living water, the red cow and its ashes, the bitter water, the suspected wife, the jealousy offering, "sprinkle" with the root נזה, "wave" with the root נוף, "until evening", "outside the camp", the root כפר, Azazel, the goat, the root גזר, the scapegoat `שעיר לעזאזל` and its modern form `שעיר המשתלח`);
+- **gated to their Hittite word:** `קדוש` *šuppi-*, `טהור` *parkui-*, `טמא` *papra-*, `שילח` *tarna-*, `נשא` *peda-*, `חטא` *wašta-*, `שבועה` *lingai-*, `שחט` *ḫuek-*, `ארז` ERIN, `ציפור` MUŠEN, `מגפה` ÚŠ / *ḫenkan*, `כשפים` *alwanz-* (the older tables), and `אודם`, `כתנור` as they come;
+- **"scapegoat", "bouc émissaire", "Sündenträger"** are the modern translators' words for *nakkušši-*, a Hurrian word for one that is let go. The line has `נַקּוּשִׁי`, the note says what the text does with it (it is not killed; the old woman keeps it).
+- Hebrew that a reader hears as Num 5 or Lev 14–16 by itself is an [equivalent] or a [divergence] in the apparatus, with the verse.
+
+## L1. Key terms (pre-set drafts)
+| Hittite | Hebrew | Rejected | Note |
+|---|---|---|---|
+| **The people** | | | |
+| {MUNUS}ŠU.GI | `הזקנה` | `המכשפה`, `המרפאה` | AM2 18; the 3sg without a subject is hers: feminine (`לוקחת`), never the masculine |
+| EN / BĒL SÍSKUR (SISKUR); 2 BĒL SÍSKUR | `אדון הטקס`; `שני אדוני הטקס` | `הפציינט`, `המטופלים` | K4. In PN it is a woman: the ideogram has no gender; `אדונית הטקס`, with a note at the first place |
+| {LÚ}*patili-*; {LÚ}*purapši-*; {MUNUS}*katra-* | `הַפָּטִילִי`; `פּוּרַפְּשִׁי` (pl. `פּוּרַפְּשִׁים`); `נשות הקַטְרָה` | `כוהן` (= SANGA) | transliterated; the note says what they do |
+| {LÚ}AZU; {LÚ}A.ZU; {LÚ}SANGA | `הבוחן`; `הרופא`; `הכוהן` | | K1, K2 |
+| *antuwaḫḫa-* / UN; DUMU.LÚ.U₁₉.LU; *dandukišnaš* DUMU | `אדם`; `בן האדם`; `בן התמותה` | `אנוש` | |
+| *alwanzena-*, *alwanzinieš antuḫšeš* | `בעל כשפים`, `אנשי כשפים` | `מכשף` only where the noun stands alone (then `מכשף`) | gated to *alwanz-* |
+| {LÚ}UR.GI₇ | `איש־הכלבים` | `הצייד` | literal; the note: usually "hunter" |
+| **The acts** | | | |
+| *šer arḫa waḫnu-*; *šer ēpp-*; *parā ēpp-* | `סובב מעל` (`מסובבת אותו מעל`); `החזיק מעל`; `הושיט ל־` | `הניף` | K2 |
+| *waḫnu-* + IŠTU MUŠEN / with an instrumental | `סובב סביב … ב־` (the thing or person is circled with the bird) | | AI2 51, PN 113 |
+| *iššī anda allapaḫḫ-*; *parā allapaḫḫ-* | `ירק לתוך פיו`; `ירק החוצה` | | RC |
+| *ḫatta-* of an animal; *kuen-*; *ḫuek-* "slaughter" / "conjure" | `דקר`; `הרג`; `שחט` / `לחש לחש` | | three verbs in the source: three here |
+| *warnu-*; *arḫa warnu-* | `שרף`; `שרף כליל` | `הקטיר`, `העלה עולה` | |
+| *padda-*, *tēkan padda-*; *ḫariya-*; *šer anda ēpp-* | `חפר`, `חפר באדמה`; `קבר`; `כיסה מלמעלה` | | |
+| *šipant-* of a libation / of an animal | `ניסך` / `הקריב` | | K2 |
+| *paršiya-* of bread; *arḫa paršāi-* | `פרס`; `פורר` | | K3 |
+| *papparš-*; *šarā papparš-* | `זילף` ; `זילף על` | `היזה` | TE 147 |
+| *šuppiyaḫḫ-*; *parkunu-* | `קידש`; `טיהר` | | two verbs: MA1 88 and 164 |
+| *ārr-*; *warp-*; *katta ānš-* / *warš-*; *iški-* | `שטף`; `רחץ`; `ניגב`; `מרח` (`סך` of a person?) | `משח` | *warš-* (MA1 239): `מחה`: one word each, fixed at the first copy |
+| *ḫūlaliya-*; *išḫiya-*; *ḫamank-* | `כרך`; `אסר` (tie up a bundle: `קשר יחד`); `קשר` | | |
+| *tuḫš-*, *tuḫšanna-*; *kuer-*; *karš-* | `ניתק` / `נותק`; `חתך`; `כרת` | `גזר` | *tuḫšari* "she takes off" by sense |
+| *duwarnai-*; *tarmāi-* | `שבר`; `תקע ביתדות` (of tongues, sorcery: `נעץ ביתדות`: fix one) | | |
+| *lāk-* / *lag-* "fall over, lean" | `נטה ונפל`: fix one word | | MA1 219–221 |
+| *arḫa dā-*; *šarā dā-*; *parā tarna-*; *munnāi-* | `הסיר`; `הרים`; `שילח הלאה`; `הסתיר` | | |
+| UŠKEN; *ḫink-* / *ḫaink-* of an offering | `השתחווה`; `הגיש` | | |
+| *kalutiya-*; *mark-*; *zanu-*, *zeyant-* | `עבר לפי הסדר על האלים`: propose; `פירק`; `בישל`, `מבושל` | | "to go round the gods as a group" |
+| *ariya-*; *šagāi-* | `שאל באות`; `סימן` | `אות` | K |
+| *mugāi-*; *talliya-* | `הפציר`; the translator | `התפלל` | |
+| *aniya-*; *aniur*; KIN | `טיפל ב־` (a person, tongues), by sense `עשה`; `המעשה`; `כלי המעשה`? | | MA1 3: `אני מטפלת בהם`: say in the note that the verb is "to work, to treat" |
+| **The evil and its carriers** | | | |
+| EME{ḪI.A}, *lāla-*; *mantalli-*; EN EME | `לשונות`; `מַנְטַלִי`; `אדון הלשון` | `לשון הרע`, `לשון רעה` as a term | clay, wax and dough tongues; "the tongue(s) of that day" = the quarrel's words |
+| *idālu-*; *ḫurtai-*; *uddar* / INIM{MEŠ} | `רע`; `קללה`; `דברים` | | |
+| *tarpalli-* / *tarpašša-* | `תחליף` | `תמורה` (reserved), `כפרה` | GA 1:34 |
+| *nakkušši-* | `נַקּוּשִׁי` ★ | `שעיר` | L0 |
+| *papratar*; *alwanzatar*; *aštayaratar*; *karpi-*; *ḫatugatar* of the dead; NĪŠ DINGIR-LIM; *pangauwaš* EME; *maninkuwant-* MU | `טומאה`; `כשפים`; `אַסְטַיַרַתַר`: transliterate (`אַשְׁתַיַרַתַר`), a kind of sorcery; `חרון`; `אימת המתים`; `שבועת הָאֵל`; `לשון הקהל`; `שנה קצרה` | | TU's list: one string per item, in every copy |
+| *maršant-*; *marša-*; *maršaštarri-* | `מקולקל` ; `דבר מקולקל`; `קלקול` | `טמא`, `חילול`, `רמאי` (of men) | AI1, AI2: neither *šuppi-* nor *papra-*; a word of its own |
+| *šuppi-* of a man, a place, water; *šuppešarant-* girl | `קדוש`; `נערה בתולה`? (the form: "of the holy sort") | | say what the word is |
+| **Birth (PN, BI)** | | | |
+| *ḫarnau-* | `המשבר`: PD 1:62 | `כיסא הלידה`, `אובניים` | the note at the first place: the birth-stool, a chair with bowl and pegs. `משבר` in the Bible (הושע יג:יג; מלכים ב יט:ג) is the mouth of the womb or the stool: [equivalent] in the note |
+| *ḫarnāi-* (a liquid, BI) | `הַרְנָאִי` | | not *ḫarnau-* |
+| *ḫāš-* "give birth" / *ḫāš-* "open" | `ילד` / `פתח` | | PN 5, 7, 17 |
+| {É}*šinapši-*; {É}*karimmi-*; É DINGIR-LIM | `השִׁינַפְּשִׁי`; `הקַרִימִי`; `בית האל` | `מקדש` | |
+| *uzi* (*ūzziya*), *zurki*, *keldi*, *ambašši*, *gangati*, *šeḫelliški*, *enumašši*, *tuḫalzi*, *kunzagašši*, *itkalzi*, *itkaḫi*, *ḫurnišši*, *tuwandiḫi*, *parli*, *arni*, *kupti*, *ḫubrušḫi*, *irmuši* | one transliteration each, vocalized, in every copy: `אוּזִי`, `זוּרְקִי`, `קֶלְדִי`, `אַמְבַּשִּׁי`, `גַּנְגַּתִי` (NG), `שֶׁחֶלִּישְׁקִי`, `אֶנוּמַשִּׁי`, `תּוּחַלְזִי`, `קוּנְזַגַשִּׁי`, `אִיתְּקַלְזִי`, `אִיתְּקַחִי`, `חוּרְנִישִׁי`, `תּוּוַנְדִיחִי`, `פַּרְלִי`, `אַרְנִי`, `קוּפְּתִי`, `חוּבְּרוּשְׁחִי`, `אִירְמוּשִׁי` | | Hurrian words: *uzi* "flesh", *zurki* "blood", *keldi* "well-being", *itkalzi* "purity" and the like stand in the note, from the edition or TLHdig, never in the line |
+| *šeḫelliyaš wātar* | `מי הטוהר` (licensed) | `מי נידה`, `מים חיים` | NG |
+| *watku-* of a star | `מזנק` | | NG 13.8 |
+| **Things** | | | |
+| UDU; SILA₄; MÁŠ.TUR; MÁŠ.GAL; ŠAḪ.TUR; UR.TUR; MUŠEN.GAL; MUŠEN ḪURRI | `שה` (pl. `צאן`); `טלה`; `גדי`; `תיש`; `חזרזיר`; `גור כלבים`; `אווז`; `ציפור־חורים` | | HL1, NG, K3 |
+| MÁŠ.TAR-ŠU beside a ram (TA) | the translator (HPM: "Zicklein"; "the one crossed with it"?) | | |
+| NINDA.GUR₄.RA; KU₇; EMṢU; NINDA.SIG; NINDA.ERÍN{MEŠ}; NINDA *ān*; NINDA.Ì.E.DÉ.A; *memal* | `לחם עבה`; `מתוק`; `*חמוץ*`; `לחם דק`; `לחם־הצבא`; `לחם חם`; `עוגת־שמן`; `גריסים` | | |
+| the other breads (*mulati-*, *ḫarašpawant-*, *zippinni-*, *iduri-*, *naḫḫiti-* …) | transliterated, vocalized, `לחם־X` | | |
+| *išna-* / *iššana-*; DUḪ.LÀL; IM (clay); *purut-*; MUN; *appuzzi-* = Ì.UDU; {UZU}SA; *tarpatarpa-* = ŠE.LÚ; *kappani-* GE₆ | `בצק`; `שעווה`; `טיט`; `חומר`; `מלח`; `חֵלֶב` ★; `גיד`; `כוסברה`; `כמון שחור` | | MA1 has the Hittite word where MA2 has the Sumerogram: one Hebrew |
+| {NA₄}*nitri*; *ḫušti-*; *ḫarziyalla-* | `נתר` [cognate: a loanword, Jer 2:22]; `חוּשְׁתִּי` (a mineral; "sulphur"?); `*לטאה*` or `סלמנדרה`: the translator, marked | | |
+| SÍG SA₅ / *mitti-*; SÍG ZA.GÌN / *antara-*; SÍG GE₆; BABBAR; SIG₇.SIG₇ / *ḫaḫlawant-* | `צמר אָדֹם` ★; `כחול`; `שחור`; `לָבָן` ★; `ירוק` | `תכלת`, `ארגמן`, `שני` | the Hittite words and the Sumerograms are the same colours |
+| *šūil*; *tarpala-*; *kišri-*; *ali-*; *kureššar*; {GADA}*kazzarnul* | `חוט`; `תַּרְפַּלָה`; `קִישְׁרִי`; `צמר־אָלִי`; `מטפחת`; `קַזַּרְנוּל` | | NG |
+| {DUG}ÚTUL; DÍLIM.GAL; KUKUB; GAL; *ḫupuwai-*; *išnūri-*; *ḫūppar*; NAKTAMMU; {DUG}ÁB×A | `סיר`; `קערה גדולה`; `קנקן`; `כוס`; `חוּפּוּוַאי`; `אִישְׁנוּרִי`; `קערה`; `מכסה`; `קנקן־יציקה`: the translator | | |
+| GUNNI / *ḫašša-*; IZI, *paḫḫur*; *ḫappina-* | `הָאָח` ★; `אש`; `להבה` | | K |
+| GAG; GÍR; {GIŠ}BANŠUR (AD.KID); {GIŠ}GANNUM; {GIŠ}NÁ; *kitkarza* | `יתד` (of copper: `מסמר`: AM 249; fix one in MA); `סכין`; `שולחן (נצרים)`; `כן־כד`; `מיטה`; `למראשות־` | | |
+| {NA₄}*ḫuwaši-*; {NA₄}KIŠIB | `מצבה` (MK, BG); `חותם` | | MA1 212: seven of them, set up and kicked over: ↔ שמות כג:כד |
+| *wappu-*; *wappuwaš* DINGIR.MAḪ; ÍD; *šakuni-*; *aršarša-* | `גדת הנהר`; `אֵלַת־הָאֵם של גדת הנהר`; `הנהר`; `השָׁקוּנִי` (a spring of mud?): the translator | | DG 11–12 |
+| {GIŠ}ERIN; {GIŠ}*paini-*; {GIŠ}ZERTUM; {GIŠ}*irimpi-* | `ארז`; `אשל`; `זית`; `אִירִימְפִּי` | | {GIŠ}ŠINIG `אשל` (IL?) |
+| KÁ, KÁ.GAL (of reeds, of hawthorn) | `שער` | | the patient passes through it |
+| {D}UTU *kiššeraš* (AL) | `אֵל הַשֶּׁמֶשׁ של היד` | | the text's own title: a note |
+| *tarna-* (a measure); UPNU; *wakšur*; PARĪSU | `תַּרְנָה`; `חופן`; `וַקְשׁוּר`; `פָּרִיס` | | |
+
+## L2. Fixed strings, for every text (to be confirmed at the first copy)
+| Hittite | Hebrew |
+|---|---|
+| *UMMA {f}X MUNUS {URU}Y* | `כֹּה (אוֹמֶרֶת) X, אשה מY:` (F10) |
+| *nu kiššan memai* / *nu kiššan tezzi* (of a woman; of a man) | `וכך אומרת:` / `וכך היא אומרת:` ; `וכך אומר:` / `וכך הוא אומר:` |
+| *n=ašta anda kiššan memaḫḫi* | `ועל כך כך אני אומרת:`: the translator fixes one that can be read |
+| *GEŠTIN=ya šipanti* | `ויין מנסכת.` / `ויין הוא מנסך.` |
+| *n=at=kan ḫaššī peššiyazzi* | `ואותן אל הָאָח משליכה.` (the pronoun by its noun) |
+| *n=an=kan ANA 2 BĒL SÍSKUR šer arḫa waḫnuzi* | `ומעל שני אדוני הטקס מסובבת אותו,` |
+| *nu tēkan paddanzi* | `וחופרים באדמה,` |
+| DUB.1.KAM QATI | `לוח אחד, תַּם.` |
+
+## H2. Names (machine-read)
+| Source (regex) | Hebrew | ★ | Note |
+|---|---|---|---|
+| `maštigg` | `מַשְׁתִּיגָה` |  |  |
+| `paškuwatt` | `פַּשְׁקוּוַתִּי` |  |  |
+| `\{f\}āllī` | `אַלִּי` | ★ | (אלי "to me") |
+| `un-na-ú-i` | `טוּנַּוִויָה` |  | TU |
+| `p[aā]panikri` | `פַּפַּנִיקְרִי` |  |  |
+| `ammi[ḫ]atna` | `אַמִּיחַתְנָה` |  |  |
+| `tulb[iī]\b` | `טוּלְבִּי` |  |  |
+| `\{m\}mātī` | `מָתִי` | ★ | ("when") |
+| `tarušiya` | `תַּרוּשִׁיָּה` |  |  |
+| `amar\.mušen-annaš` | `אֲמַר־צִיפָּר` |  | the scribe {m}AMAR.MUŠEN-anna-: the reading of the name is not known |
+| `kuparapi` | `קוּפַּרַפִּי` |  |  |
+| `\{i\}ḫanikku` | `חַנִיקּוּאִילִי` |  | as HLPT's scribe |
+| `\{i\}nu\.` | `נוּ־גִּישְׁקִירִי` |  | {I}NU.{GIŠ}KIRI₆: read by its signs |
+| `pí-ik-ku` | `פִּיקּוּ` |  | as PB 224 |
+| `tapalazu` | `תַּפַּלַזוּנַאוּלִי` |  |  |
+| `uruwanda` | `אוּרוּוַנְדָה` |  |  |
+| `zarpia` | `זַרְפִּיָּה` |  |  |
+| `kizzuwatn` | `קִיזּוּוַתְנָה` |  |  |
+| `paraššā?\b` | `פַּרַשָּׁה` | ★ | ("affair") |
+| `ḫarnuwašil` | `חַרְנוּוַשִׁילָה` |  |  |
+| `amanakkipalu` | `אַמַנַקִּיפַּלוּ` |  |  |
+| `āndāliya` | `אַנְדָּלִיָּה` |  |  |
+| `uliliyašš` | `אוּלִילִיַּשִּׁי` |  | a goddess in this text (HPM: "déesse"): see the project |
+| `marwaya` | `מַרְוַיָּה` |  |  |
+| `\{d\}ariya\b` | `אַרִיָּה` | ★ | ("a lioness") |
+| `šalawana` | `שַׁלַוַנָה` |  |  |
+| `alitapara` | `אַלִיטַפַּרָה` |  |  |
+| `\{d\}išḫ[aā]ra` | `אִישְׁחָרָה` |  |  |
+| `all[aā]ni\b` | `אַלָּנִי` |  |  |
+| `aštābi` | `אַשְׁתַּבִּי` |  |  |
+| `nupatik` | `נוּפַּתִּיק` |  |  |
+| `pīšaišapḫi` | `פִּישַׁישַׁפְחִי` |  |  |
+| `nikkalu` | `נִיקַּל` |  |  |
+| `n[aā]barbi` | `נַבַּרְבִּי` |  |  |
+| `šuwala` | `שׁוּוַלָה` |  |  |
+| `aiyūn` | `אַיּוּן` |  |  |
+| `ekaldu` | `אֶקַלְדוּ` |  |  |
+| `šāluš` | `שָׁלוּשׁ` | ★ | ("three") |
+| `p[iī]tinḫi` | `פִּיתִינְחִי` |  |  |
+| `adamma` | `אֲדַמָּה` | ★ | ("earth", Admah) |
+| `kubaba` | `קוּבַּבָּה` |  |  |
+| `ḫašuntarḫi` | `חַשׁוּנְתַּרְחִי` |  |  |
+| `šārimmati` | `שָׁרִימַתִּי` |  |  |
+| `tupkiyā` | `תּוּפְּקִיָּה` |  |  |
+| `šīlal` | `שִׁילַלּוּחִי` |  | the Hurrian spell, AI1 74 |
+| `\{d\}éa` | `אֵאָה` |  |  |
+| `\{d\}amar\.utu\|\{d\}šantaš` | `שַׁנְתָּא` |  | ZR: the Sumerogram of Marduk writes the Luwian Šanta |
+| `inn?ara[u]?w[aā]nt\|annarumm` | `אִינַּרַוַנְתָּשׁ` \| `אַנַּרוּמִּינְזִי` |  | the "strong ones", in Hittite and in Luwian form |
+| `\{lú\.meš\}lūla[ḫ]ia\|lūla[ḫ]inza` | `לוּלַחִי` |  | mountain people; gods of theirs |
+| `\{d\}ma[ḫ]\b` | `אֵלַת־הָאֵם` \| `אֵלוֹת־הָאֵם` |  | DINGIR.MAḪ |
+| `dingir\.ma[ḫ]` | `אֵלַת־הָאֵם` |  |  |
+
+## H3. Reserved: never in these lines (machine-read)
+| Hebrew (regex on the unvocalized, bracket-free line) | Licence | Why |
+|---|---|---|
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נידה\|נדה\|נידתה\|נדתה\|זבה\|זב\|הזב\|הזבה\|זובה\|דווה\|דוותה\|מקור דמיה\|דמי טהרה\|ימי טהרה\|דם טהרה\|שכבת זרע)(?![א-ת])` | NEVER | Lev 12:2–7, 15:2–33 (the woman after birth and the flows) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:עולה תמימה\|לעולה\|עולות\|עולתו\|אשמו\|מנחת קנאות\|מנחת זיכרון\|מזכרת)(?![א-ת])` | NEVER | Lev 12:6–8, 14:19–31; Num 5:15 |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:צרעת\|מצורע\|מצורעת\|מצורעים\|נגע\|נגעים\|נגעי)(?![א-ת])` | NEVER | Lev 13–14 (the verb *šalik-* is `יִגַּע`, vocalized; write no bare `נגע`) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מים חיים\|אפר הפרה\|פרה אדומה\|מי המרים\|המים המרים\|המאררים\|צבתה\|צבה בטנה\|סוטה\|שטתה)(?![א-ת])` | NEVER | Lev 14:5, 50; Num 5:17–27, 19:2–17 |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:היזה\|היזו\|יזה\|הזה על\|מזה על\|מזה מים\|מזה את\|מזה מן\|מזים\|הזאה\|הניף\|הניפו\|מניף\|מניפה\|מניפים\|תנופה\|הוניפו)(?![א-ת])` | NEVER | Lev 14:7, 12, 16:14, Num 19:4 (*papparš-* `זילף`, *waḫnu-* `סובב`) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טמא עד הערב\|עד הערב\|מחוץ למחנה\|על פני השדה\|אל מול פני)(?![א-ת])` | NEVER | Lev 14:7–8, 15; Num 19:7–9 |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שעיר המשתלח\|שעיר לעזאזל\|השתלח\|משתלח)(?![א-ת])` | NEVER | the modern name of Lev 16's goat (*nakkušši-*) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:אובניים\|אבניים\|המיילדת\|מיילדת\|מיילדות)(?![א-ת])` | NEVER | Exod 1:15–16 (*ḫarnau-* `המשבר`) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:הקטיר\|מקטיר\|מקטירה\|מקטירים\|קטורת\|אישה ריח)(?![א-ת])` | NEVER | Lev 1:9 (*warnu-* `שרף`) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כיבס\|יכבס\|כיבסו\|בגדי קודש\|חליצת\|שילוח הקן)(?![א-ת])` | NEVER | Lev 14:8–9, 16:26–28 |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:פציינט\|פציינטית\|מטופל\|מטופלת\|תרפיה\|אימפוטנציה\|אין אונות\|מיניות\|הומוסקסואל\|פסיכולוגי\|היסטריה)(?![א-ת])` | NEVER | modern diagnoses and jargon |
+
+## H4. Gated: allowed only where the source word is in the line (machine-read)
+| Hebrew (regex) | Licence (regex on the licence text) | Why |
+|---|---|---|
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:חטאת\|חטאתו\|חטאתה)(?![א-ת])` | `wašt\|wašd` | "you sinned" (*waštanu-*), never the offering of Lev 4 |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נתר)(?![א-ת])` | `nitri` | {NA₄}*nitri* only (Jer 2:22) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תחליף\|תחליפים\|תחליפה\|תחליפו\|תחליפכם)(?![א-ת])` | `tarp` | *tarpalli-* only |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נקושי\|הנקושי)(?![א-ת])` | `nakku` | *nakkušši-* only |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:משבר\|המשבר)(?![א-ת])` | `ḫarn` | *ḫarnau-* only (Hos 13:13) |
+
+## H5. Formulas (machine-read)
+| F | Composite (regex, flat) | Hebrew (regex on the unvocalized line without punctuation) | Note |
+|---|---|---|---|
+| F80 | `tarpalli` | `תחליף` | *tarpalli-* |
+| F81 | `nakku[sš]+[iu]` | `נקושי` | *nakkušši-* |
+| F82 | `ḫašš[iī]\b.*pešš\|gunni-i pešš` | `אל האח` | "throws into the hearth" |
+| F83 | `ḫarn[aā][uū](?!ma)` | `משבר` | *ḫarnau-*, not *ḫarnāi-* |
+| F84 | `ḫūrt[aā]\|ḫurt[aā]\|ḫūrtiy\|ḫurtiy\|ḫurd[aā]` | `קלל` | *ḫurtai-* "curse" |
+
+## H6. Traps (machine-read)
+| Unvocalized (regex on the raw line) | Condition (regex on the licence text) | Why |
+|---|---|---|
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אלי)(?![֑-ׇא-ת])` | `āllī` | the woman Alli `אַלִּי` ("to me", "my god") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:חלב)(?![֑-ׇא-ת])` | `appuzz\|ì\.udu\|ga\.ku` | tallow `חֵלֶב` / milk `חָלָב` |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:מלח)(?![֑-ׇא-ת])` | `mun\b\|mun=\|mun-` | salt `מֶלַח` (sailor) |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:שה)(?![֑-ׇא-ת])` | `\budu` | `שֶׂה` (relative + "her") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:הגיד\|הגידים)(?![֑-ׇא-ת])` | `\bsa\b\|\{uzu\}sa` | sinew `הַגִּיד` ("he told") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:גדי)(?![֑-ׇא-ת])` | `máš\.tur` | `גְּדִי` ("my luck") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:כד\|כדי)(?![֑-ׇא-ת])` | `\bdug\b` | `כַּד`, `כַּדֵּי` ("in order to") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:משבר)(?![֑-ׇא-ת])` | `ḫarn` | `מַשְׁבֵּר` ("crisis", "breaking") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:מתי)(?![֑-ׇא-ת])` | `mātī` | the man Mati `מָתִי` ("when") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:שלוש)(?![֑-ׇא-ת])` | `šāluš` | the goddess `שָׁלוּשׁ` ("three") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אדמה\|האדמה)(?![֑-ׇא-ת])` | `adamma` | the goddess `אֲדַמָּה` ("earth") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:לתת)(?![֑-ׇא-ת])` | `dim₄\|dim4` | malt |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:מחה\|מחו)(?![֑-ׇא-ת])` | `warš` | *warš-* `מָחָה` ("protested") |
+
+## H9. Selftest
+| Line | Expect | Hebrew |
+|---|---|---|
+| MA1 1 | ok | `כֹּה (אוֹמֶרֶת) מַשְׁתִּיגָה, אשה מקִיזּוּוַתְנָה:` |
+| MA1 96 | err | `"הנה שעיר לעזאזל שלכם,` |
+| MA1 96 | ok | `"הנה התחליף שלכם,` |
+| MA1 65 | ok | `ואותן אל הָאָח משליכה.` |
+| MA1 163 | err | `והזקנה מזה מים על שני אדוני הטקס` |
+| PN 2 | err | `אם אשה על אובניים יושבת` |

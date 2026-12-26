@@ -662,6 +662,8 @@ def names(key=None):
         heb = alts[0]
         hp = strip_marks(heb) if len(alts) == 1 else tuple(strip_marks(a) for a in alts)
         out.append((_bt(cells[0]), heb, hp, "★" in cells[2] or "★" in cells[1]))
+    if key in HEAL_KEYS:  # Zarpiya: the Sumerogram of Marduk writes Šanta (this file's own row)
+        out = [n for n in out if n[1] != "מַרְדּוּךְ"]
     return out
 
 
@@ -1012,7 +1014,10 @@ def _similar(key, lab, nk, corpus, allh, thr=0.82):
         if n2 == nk:
             rr = 1.0
         elif len(nk.split()) >= 4 and abs(len(n2) - len(nk)) < 0.35 * len(nk):
-            rr = difflib.SequenceMatcher(None, nk, n2).ratio()
+            sm = difflib.SequenceMatcher(None, nk, n2)
+            if sm.real_quick_ratio() < thr or sm.quick_ratio() < thr:  # cheap upper bounds first
+                continue
+            rr = sm.ratio()
             if rr < thr:
                 continue
         else:
