@@ -1,0 +1,579 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 411",
+"citation": "S. Görke (ed.), hethiter.net/: CTH 411 (TX 02.05.2012, TRde 20.10.2011)",
+"sections": [
+{
+"id": "§1",
+"title": "§1",
+"hl": ""
+},
+{
+"id": "§2",
+"title": "§2",
+"hl": ""
+},
+{
+"id": "§3'",
+"title": "§3'",
+"hl": ""
+},
+{
+"id": "§4'",
+"title": "§4'",
+"hl": ""
+},
+{
+"id": "§5'",
+"title": "§5'",
+"hl": ""
+},
+{
+"id": "§6''",
+"title": "§6''",
+"hl": ""
+},
+{
+"id": "§7''",
+"title": "§7''",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§1",
+"hl": "",
+"master": "UMMA {MUNUS}Uruwanda=ma",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 1",
+"UM-MA {MUNUS}U-ru-wa-an-da-a-ma"
+],
+[
+"?",
+"Vs. I 1",
+"[UM-MA {MUNUS}U-]ru-wa-an-da-ma"
+]
+],
+"tr": "Folgendermaßen aber (spricht) Uruwanda:",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§1",
+"hl": "",
+"master": "mān lalāš aniyami",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 1",
+"ma-a-an la-la-a-aš a-ni-ia-mi"
+],
+[
+"?",
+"Vs. I 1",
+"ma-a-a[n … ]"
+]
+],
+"tr": "Wenn ich (jemanden wegen Auswirkungen) von Verleumdung behandle,",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§1",
+"hl": "",
+"master": "ta {UZU}SA šumanzanaš=šta anda tarupiyami",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 2",
+"ta {UZU}SA šu-ma-an-za-na-aš-ta an-da ta-ru-pí-ia-mi"
+],
+[
+"?",
+"Vs. I 2",
+"[ …] šu-ma-an-za-na-aš-ša [ … ]"
+]
+],
+"tr": "dann flechte ich die Sehne in Bänder ein",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§1",
+"hl": "",
+"master": "n=at kiššarta ḫarmi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 3",
+"na-at ki-iš-šar-ta ḫar-mi"
+],
+[
+"?",
+"Vs. I 3",
+"[ … k]i-šar-ta-az ḫar-m[i?]"
+]
+],
+"tr": "und halte es (d.h. das aus Sehne und Bändern geflochtene Produkt) in der Hand.",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§1",
+"hl": "",
+"master": "n=ašta {UZU}SA ANA GI anda ḫuittaḫḫari",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 3",
+"na-aš-ta {UZU}SA A-NA GI an-da ḫu-it-taḫ-ḫa-ri"
+],
+[
+"?",
+"Vs. I 4",
+"[ … a]n-da ḫu-it-taḫ-ḫ[a-ri]"
+]
+],
+"tr": "Und ich ziehe die Sehne zu einem Schilfrohr heran",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§1",
+"hl": "",
+"master": "n=uš=šan ḫaminkeškimi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 4",
+"nu-uš-ša-an ḫa-me-in-ke-eš-ki-mi"
+],
+[
+"?",
+"Vs. I 5",
+"[ … ]"
+]
+],
+"tr": "und verbinde sie.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§1",
+"hl": "",
+"master": "namma=an arḫa kuwakuwarkimi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 5",
+"nam-ma-an ar-ḫa ku-wa-ku-wa-ar-ki-mi"
+],
+[
+"?",
+"Vs. I 5",
+"[ … a]r-ḫa ku-ra-aš-k[i-mi]"
+]
+],
+"tr": "Dann schneide ich es durch",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§1",
+"hl": "",
+"master": "n=an=šan ḫappini peššieškimi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 6",
+"na-an-ša-an ḫa-ap-pí-ni pé-eš-ši-eš-ki-mi"
+],
+[
+"?",
+"Vs. I 6",
+"[ … -m]i"
+]
+],
+"tr": "und werfe es in die offene Flamme.",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§1",
+"hl": "",
+"master": "šēr=a=ššan kiššan memiškimi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 7",
+"še-e-ra-aš-ša-an ki-iš-ša-an me-mi-iš-ki-mi ¬¬¬"
+],
+[
+"?",
+"Vs. I 6",
+"še-er-r[a- … ]"
+]
+],
+"tr": "Darüber spreche ich immer wieder folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§2",
+"hl": "",
+"master": "kāš=ašta katta ḫuittaḫḫat idalawaš lalān alwanzinaš EME-an",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 8",
+"ka-a-ša-aš-ta kat-ta ḫu-it-taḫ-ḫa-at i-da-la-wa-aš la-la-a-an al-wa-an-zi-na-aš EME-an"
+]
+],
+"tr": "„Ich habe jetzt die Zunge des Bösen (und) die Zunge der Behexung hinunter gezogen.",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§2",
+"hl": "",
+"master": "šumanza EME!-an tarupišta",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 9",
+"šu-ma-an-za EME!-an ta!-ru-piš-ta"
+]
+],
+"tr": "Das Band zog die Zunge zusammen.",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§2",
+"hl": "",
+"master": "x-ātta {D}UTU-uš [ … ] ēšdu",
+"words": [],
+"mss": [
+[
+"?",
+"",
+"⸢x-x-a-at-ta {D}UTU-uš⸣ [ _ _ _ _ _ ] e-eš-du"
+]
+],
+"tr": "… der Sonnengott soll … sein!“",
+"trlang": "DE"
+},
+{
+"n": "13'",
+"sec": "§3'",
+"hl": "",
+"master": "alwanzenaš idaluš idāluš EGIR-pa paltānaš paḫḫašnuddu",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 1",
+"al-wa-an-zé-na-aš i-da-lu-uš i-da-a-lu-uš EGIR-pa pal-ta-a-na-aš pa-aḫ-ḫa-aš-nu-ud-du"
+]
+],
+"tr": "„Der böse Beschwörer soll die Bösen hinter den Schultern schützen.“",
+"trlang": "DE"
+},
+{
+"n": "14'",
+"sec": "§3'",
+"hl": "",
+"master": "nu kī INA U4 3.KAM annieškimi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 2",
+"nu ki-i I-NA U4 3.KAM an-ni-eš-⸢ki⸣-mi"
+]
+],
+"tr": "Dies führe ich 3 Tage lang aus.",
+"trlang": "DE"
+},
+{
+"n": "15'",
+"sec": "§3'",
+"hl": "",
+"master": "{NINDA}ḫaršin KAŠ GEŠTIN {DUG}išpanduzzi ḫarmi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 3",
+"{NINDA}ḫar-ši-in KAŠ GEŠTIN {DUG}iš-pa-an-du-uz-zi ḫar-mi ¬¬¬"
+]
+],
+"tr": "Dickbrot, Bier, Wein (und) ein Libationsgefäß halte ich.",
+"trlang": "DE"
+},
+{
+"n": "16'",
+"sec": "§4'",
+"hl": "",
+"master": "INA U4 3.KAM=ma kēz 7-an paḫḫur kēzz=iya 7-an paḫḫur pariḫḫi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 5",
+"I-NA U4 3.KAM-ma ke-e-ez 7-an pa-aḫ-ḫur ke-e-ez-zi-ia 7-an pa-aḫ-ḫur pa-ri-iḫ-ḫi"
+],
+[
+"?",
+"Vs. II 1",
+"[I-]⸢NA⸣ U4 4.KAM-m[a … ] ⸢ke⸣-e-ez-zi-i[a … ]"
+]
+],
+"tr": "Am 3. Tag aber fache ich auf der einen Seite 7 Feuer und auf der anderen Seite 7 Feuer an.",
+"trlang": "DE"
+},
+{
+"n": "17'",
+"sec": "§4'",
+"hl": "",
+"master": "{NINDA}ḫaršin KAŠ GEŠTIN išpanduzzi=ya kēz kēzz=iya teḫḫi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 6",
+"{NINDA}ḫar-ši-in KAŠ GEŠTIN iš-pa-an-du-uz-zi-ia ke-e-ez ke-e-ez-zi-ia te-eḫ-ḫi"
+],
+[
+"?",
+"Vs. II 3",
+"{NINDA}ḫar-ši-in KA[Š … ] ke-e-ez-za ke-⸢e?⸣[- … ]"
+]
+],
+"tr": "Dickbrot, Bier, Wein und das Libationsgefäß lege ich auf die eine Seite und auf die andere Seite hin.",
+"trlang": "DE"
+},
+{
+"n": "18'",
+"sec": "§4'",
+"hl": "",
+"master": "2 NINDA{ḪI.A} šerr=a=ššan GA.KIN.AG šimmallu=ya [ki]tta",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 8",
+"2 NINDA{ḪI.A} še-er-ra-aš-ša-an GA.KIN.AG ši-im-ma-al-lu-ia [ki]-it-ta"
+],
+[
+"?",
+"Vs. II 5",
+"2 NINDA{ḪI.A} še-er-r[a- … ] [k]i-it-ta"
+]
+],
+"tr": "Auf 2 Broten liegen Käse und šimmallu-.",
+"trlang": "DE"
+},
+{
+"n": "19'",
+"sec": "§4'",
+"hl": "",
+"master": "{D}UTU-i parā kuitta ēpmi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 9",
+"{D}UTU-i pa-ra-a ku-it-ta e-ep-mi"
+],
+[
+"?",
+"Vs. II 6",
+"⸢{D}?⸣[ … ]"
+]
+],
+"tr": "Und ich halte alles dem Sonnengott hin.",
+"trlang": "DE"
+},
+{
+"n": "20'",
+"sec": "§4'",
+"hl": "",
+"master": "[GAL.G]IR4 tannaranza kitta",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 10",
+"[GAL.G]IR4 ta-an-na-ra-an-za ki-it-ta ¬¬¬"
+],
+[
+"?",
+"Vs. II 6",
+"[ … ] [k]i-it-ta"
+]
+],
+"tr": "Ein leerer [Becher aus gebranntem T]on steht (dort).",
+"trlang": "DE"
+},
+{
+"n": "21'",
+"sec": "§5'",
+"hl": "",
+"master": "[ … p]aḫhuena ištarna",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 11",
+"[ … pa-a]ḫ-hu-e-na iš-tar-⸢na⸣"
+],
+[
+"?",
+"Vs. II 7",
+"x [ … ] [ _ ] x x [ … ]"
+]
+],
+"tr": "… mitten im Feuer …",
+"trlang": "DE"
+},
+{
+"n": "22''",
+"sec": "§5'",
+"hl": "",
+"master": "[ … ]x-meššan",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 12",
+"[ … ]x-mi-eš-ša-an"
+]
+],
+"tr": "xx",
+"trlang": "DE"
+},
+{
+"n": "23''",
+"sec": "§5'",
+"hl": "",
+"master": "[ … ]x-an duwarn[aḫḫun]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 13",
+"[ … ]x-an du-wa-ar-n[a?-aḫ-ḫu-un]"
+]
+],
+"tr": "[…] zerbra[ch ich.]",
+"trlang": "DE"
+},
+{
+"n": "24''",
+"sec": "§5'",
+"hl": "",
+"master": "[ … ]xx[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 14",
+"[ … ]xx[ … ]"
+]
+],
+"tr": "[…]",
+"trlang": "DE"
+},
+{
+"n": "25'''",
+"sec": "§6''",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. III 1'",
+"xxx ¬¬¬"
+],
+[
+"--",
+"",
+"UDU.SÍG+MUNUS 2 {DUG}DÍLIM.GAL Ì.GIŠ 2 DUG 1 KAŠ [1 GEŠTIN] 1 GÍN AN.NA 1 GÍN lullūri 2 {LÚ}SIMUG.A-x 1-NUTIM {TUG}GÚ.È.A 1-NUTIM {KUŠ}E.SIR 1-NUTIM {KUŠ}NÍG.BÀR 1 GÍR.URUDU TUR 4 {DUG}ḫaniššanni RIQQŪTU 14 {UZU}ZI.IN.GI 14 {NA4}AJARTU 1 {TÚG}kureššar taluppan"
+],
+[
+"?",
+"Rs. III 2'",
+"UDU.SÍG+MUNUS {DUG}DÍLIM.GAL Ì.GIŠ ⸢2⸣ DUG ⸢1 KAŠ⸣ [1 GEŠTIN] 1 GÍN AN.NA 1 GÍN lu-ul-lu-u-ri 2 {LÚ}⸢SIMUG.A-x⸣ 1- NU-TIM {TUG}GÚ.È.A 1-NU-TIM {KUŠ}E.SIR 1-NU-TIM {KUŠ}NÍG.BÀR 1 GÍR.URUDU TUR 4 {DUG}ḫa-ni-iš-ša-an-ni RI-IQ-QÚ-TÙ 14 {UZU}ZI.IN.GI 14 {NA4}A-JA-AR-TU4 1 {TÚG}ku-re-eš-šar ta-lu-up-pa-an"
+]
+],
+"tr": "[…]",
+"trlang": "DE"
+},
+{
+"n": "27'''",
+"sec": "§7''",
+"hl": "",
+"master": "LUGAL-uš=za=kan SAG.DU=SU artari",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. III 8'",
+"LUGAL-uš-za-kán SAG.DU-SÚ ar-ta-ri ==="
+]
+],
+"tr": "Der König stellt sich selbst hin.",
+"trlang": "DE"
+}
+],
+"notes": {
+"§1:T1": "Siehe CHD L-N 24b: „whenever I treat (someone for ill effects) of slander/blasphemy“. Haas 2003, 667: „Wenn ich (in der Angelegenheit) der Zungen ritualisiere:“.",
+"§1:T2": "Siehe dazu Neu 1993, 144.",
+"§1:T3": "Haas 2003, 667 übersetzt: „Dann ziehe ich die Sehne in ein Schilfrohr hinein.“",
+"§2:1": "Lesung nach Haas 2003, 668.",
+"§2:2": "Lesung nach Haas 2003, 668.",
+"§2:T4": "Übersetzung nach HED 3, 347. Haas 2003, 667 add.: „(von dem Verfluchten)“.",
+"§2:T5": "Übersetzung nach Haas 2003, 667.",
+"§3':T6": "Unklar nach CHD P 79b. paltānaš wird in CHD P 79a als Lok.Pl. analysiert.",
+"§4':3": "So die Lesung in CHD P 133 und HEG II, 438; in HEG II, 1039: pariaḫḫi.",
+"§4':4": "Vgl. zur Anordnung des Fragments die Introseite.",
+"§4':T7": "Text C: „am 4. Tag aber“; vgl. dazu die Introseite.",
+"§4':T8": "Zu einer leicht abweichenden Übersetzung siehe HEG II, 1039.",
+"§5':5": "Siehe zu der Lesung CHD P, 12b.",
+"§5':6": "Es folgt eine Rasur.",
+"§7'':7": "Vergleiche für den Paragraphen #tmpltx#Polvani 1988#tmplty#, 122f.",
+"§7'':8": "Siehe dazu HED 3, 77.",
+"§7'':9": "Siehe zur Lesung AHw II, 988a.",
+"§7'':10": "Siehe zu dieser Zeile Haas 2003, 503 mit Verweis auf AHw I 24; CAD A/1 228.",
+"§7'':T9": "Polvani 1988, 122: „un siclo die lulluri (per) due fabbri“.",
+"§7'':T10": "Nach Haas 2003, 503: „vierzehn aj(j)artu-Muscheln?“; vgl. Polvani 1988, 122f. mit Kommentar.",
+"§7'':T11": "Polvani 1988, 122: „il re sulla sua teste si mette.“",
+"T1": "Siehe CHD L-N 24b: „whenever I treat (someone for ill effects) of slander/blasphemy“. Haas 2003, 667: „Wenn ich (in der Angelegenheit) der Zungen ritualisiere:“.",
+"T2": "Siehe dazu Neu 1993, 144.",
+"T3": "Haas 2003, 667 übersetzt: „Dann ziehe ich die Sehne in ein Schilfrohr hinein.“",
+"T4": "Übersetzung nach HED 3, 347. Haas 2003, 667 add.: „(von dem Verfluchten)“.",
+"T5": "Übersetzung nach Haas 2003, 667.",
+"T6": "Unklar nach CHD P 79b. paltānaš wird in CHD P 79a als Lok.Pl. analysiert.",
+"T7": "Text C: „am 4. Tag aber“; vgl. dazu die Introseite.",
+"T8": "Zu einer leicht abweichenden Übersetzung siehe HEG II, 1039.",
+"T9": "Polvani 1988, 122: „un siclo die lulluri (per) due fabbri“.",
+"T10": "Nach Haas 2003, 503: „vierzehn aj(j)artu-Muscheln?“; vgl. Polvani 1988, 122f. mit Kommentar.",
+"T11": "Polvani 1988, 122: „il re sulla sua teste si mette.“"
+}
+}

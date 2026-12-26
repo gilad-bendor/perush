@@ -1,0 +1,515 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 474.2",
+"citation": "S. Görke (ed.), hethiter.net/: CTH 474.2 (TX 11.08.2015, TRde 14.08.2015)",
+"sections": [
+{
+"id": "§1",
+"title": "§1",
+"hl": ""
+},
+{
+"id": "§2",
+"title": "§2",
+"hl": ""
+},
+{
+"id": "§3'",
+"title": "§3'",
+"hl": ""
+},
+{
+"id": "§4'",
+"title": "§4'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§1",
+"hl": "",
+"master": "[ … AD.]KID? [ … ]x-alḫi [ … ] … [ … w]a-ak-šur LÀL [ … {GIŠ}PÈ]Š {GIŠ}GEŠTIN ḪÁD.DU.A [ … E]MṢU? 4 UDU{ḪI.A} [ … ] INBĪ{ḪI.A} [ … GUŠ]KIN {GI}kurdal [ … ]x-anza 2 {GIŠ}GIDRU KÙ.BABBAR GAR.RA [ … ] ḫūman [ … ]GE6-aš UD-ašš=a [ … ] ¬¬¬",
+"words": [],
+"mss": [
+[
+"?",
+"lk.Kol. x+1",
+"[ … ] [ … AD.]KID? [ … ] [ … ]x-⸢al⸣-ḫi [ … ] [ … ]x [ … ] [ … ]x[ … ] [ … ] x [ … ] [ … ]ga-x[ (x) ] [ … w]a-ak-šur LÀL [ … {GIŠ}PÈ]Š {GIŠ}⸢GEŠTIN⸣ ḪÁD.DU.A [ … E]M?-ṢÚ 4 ⸢UDU⸣⸢{ḪI⸣.A} [ … ] IN-BI{ḪI.A} [ … GUŠ]KIN {GI}kur-da-al [ … ]x-an-za 2 {GIŠ}GIDRU KÙ.BABBAR GAR.RA [ … ] ḫu-u-ma-an [ … ]GE6-aš UD-aš-ša [ … ] ¬¬¬"
+]
+],
+"tr": "[ … Rohr]geflecht?, [ … ] … [ … ] … [ … w]akšur-Maß Honig, [ … Fei]ge, Rosine [ …L]ab?, 4 Schafe [ … ] Früchte, [ … (aus) Go]ld, kurdal-Behälter, [ … ] … 2 Szepter, (mit) Silber überzogen, [ … ] alles [ … ] des Nachts und des Tages [ … ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§2",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"lk.Kol. 20'",
+"[ … ]x"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§2",
+"hl": "",
+"master": "[ … ki]ššan [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"lk.Kol. 21'",
+"[ … ki-i]š-ša-an [ … ]"
+]
+],
+"tr": "[ … fol]gendermaßen [ … ]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§2",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"lk.Kol. 22'",
+"[ … ]x (Text bricht ab.)"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§3'",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. x+1",
+"[ x ] x [ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§3'",
+"hl": "",
+"master": "nu=kan? [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 2",
+"⸢nu?-kán?⸣ [ … ] ¬¬¬"
+]
+],
+"tr": "Und? [ … ]",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§4'",
+"hl": "",
+"master": "nu [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 3",
+"nu [ … ] [ … ] [ … ] xxx bi [ … ]"
+]
+],
+"tr": "Und [ … ]",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§4'",
+"hl": "",
+"master": "… tianzi",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 6",
+"x x x x x x ⸢ti-an⸣-zi"
+]
+],
+"tr": "[ … ] stellt man hin.",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§4'",
+"hl": "",
+"master": "kuitt=[a? … ] nawi uizzi",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 6",
+"ku-it-t[a? … ] na-ú-i ú-iz-zi"
+]
+],
+"tr": "Und was? [ … ] noch nicht kommt,",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§4'",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI TU7{ḪI.A} ku-x[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 7",
+"nu {MUNUS}ŠU.GI TU7{ḪI.A} ku-x[ … ]"
+]
+],
+"tr": "[ … ] die Beschwörerin die Suppen [ … ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§4'",
+"hl": "",
+"master": "TU7{ḪI.A} kue ŠA {LÚ}MUḪALDIM U LÚ{MEŠ} {GIŠ}BANŠUR[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 8",
+"TU7{ḪI.A} ku-e ŠA {LÚ}MUḪALDIM Ù LÚ{MEŠ} {GIŠ}BANŠUR[ … ]"
+]
+],
+"tr": "Die Suppen, die des Koches und der? „Tischleute“ [ …, ]",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§4'",
+"hl": "",
+"master": "n=at udanzi",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 9",
+"na-at ú-da-an-zi"
+]
+],
+"tr": "bringt man",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§4'",
+"hl": "",
+"master": "n=at PĀNI DINGIR{MEŠ} tianz[i ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 9",
+"na-at PA-NI DINGIR{MEŠ} ti-an-z[i (x) ]"
+]
+],
+"tr": "und stellt sie vor die Götter.",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§4'",
+"hl": "",
+"master": "2 NINDA EMṢU karšeyaš ŠA 3 UPNĪ 2 NINDA.Ì.[E.DÈ.A ] 2 NINDA.GUR4.RA ŠE ŠA 1/2 UPNI 2 {NINDA}ḫaršupanniš ud[anzi ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 10",
+"2 NINDA EM-ṢÚ kar-še-ia-aš ŠA 3 UP-NI 2 NINDA.Ì.[E.DÈ.A ] 2 NINDA.GUR4.RA ŠE ŠA 1/2 UP-NI 2 {NINDA}ḫar-šu-pa-an-ni-iš ú-d[a-an-zi ]"
+]
+],
+"tr": "2 ungebackene? saure Brote von 3 Handvoll, 2 [Fett]brote, 2 Dickbrote (aus) Gerste einer halben Handvoll (und) 2 ḫaršupanni-Brote bri[ngt man]",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§4'",
+"hl": "",
+"master": "n=aš ANA DINGIR{MEŠ} paršiyanzi",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 12",
+"na-aš A-NA DINGIR{MEŠ} pár-ši-ia-an-zi"
+]
+],
+"tr": "und bricht sie für die Götter.",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§4'",
+"hl": "",
+"master": "nu 2 UDU{ḪI.A} u-x[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 12",
+"nu 2 UDU{ḪI.A} u-x[ … ]"
+]
+],
+"tr": "2 Schafe [ … ]",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§4'",
+"hl": "",
+"master": "n=aš=kan {MUNUS}ŠU.GI kēdaš=pat ANA DINGIR{MEŠ} x[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 13",
+"na-aš-kán {MUNUS}ŠU.GI ke-e-da-aš-pát A-NA DINGIR{MEŠ} x[ … ]"
+]
+],
+"tr": "und die Beschwörerin [ … ] sie für diese Götter [ … ]",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§4'",
+"hl": "",
+"master": "nu {UZU}NÍG.GIG zanuwanzi",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 14",
+"nu {UZU}NÍG.⸢GIG⸣ za-nu-wa-an-zi"
+]
+],
+"tr": "Die Leber kocht man.",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§4'",
+"hl": "",
+"master": "n=at EGIR-pa[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 14",
+"na-at EGIR-pa[ … ]"
+]
+],
+"tr": "Und [ … ] sie dann/hinter.",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§4'",
+"hl": "",
+"master": "nu=kan GAL{ḪI.A} āššanuwanzi",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 15",
+"nu-kán GAL{ḪI.A} a-aš-ša-nu-wa-an-zi"
+]
+],
+"tr": "Becher richtet man her.",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§4'",
+"hl": "",
+"master": "ḫantez-x[ … ] {URU}šikaltizzan {D}ḫepaddun 2=ŠU [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 15",
+"ḫa-an-te-ez-x[ … ] {URU}ši-kal-ti-iz-za-an {D}ḫé-pát-du-un 2-ŠU [ … ]"
+]
+],
+"tr": "Zunäch[st? … ] die Hebat von/nach/in Šikaltizza [ … ] zweifach.",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§4'",
+"hl": "",
+"master": "{D}zulgappi GAL LÚ {GIŠ}GIDRU x [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 17",
+"{D}zu-ul-ga-ap-pí GAL LÚ {GIŠ}GIDRU x [ … ]"
+]
+],
+"tr": "Zulgappi, der Große der Herolde [ … ]",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§4'",
+"hl": "",
+"master": "EGIR=ŠU=ma {D}tēmu {D}tet[i?- … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 18",
+"EGIR-ŠU-ma {D}te-e-mu {D}te-t[i?- … ]"
+]
+],
+"tr": "Anschließend Tēmu (und) Tet[i- … ]",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§4'",
+"hl": "",
+"master": "maḫḫan=ma=kan GAL{ḪI.A} aššanu-[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 19",
+"ma-aḫ-ḫa-an-ma-kán GAL{ḪI.A} aš-ša-⸢nu⸣-[ … ]"
+]
+],
+"tr": "Sobald [man] aber die Becher herrich[tet?, ]",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§4'",
+"hl": "",
+"master": "[ … ] QĀTAMMA uizzi",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 19",
+"[ … ] QA-TAM-MA ⸢ú⸣-iz-zi"
+]
+],
+"tr": "kommt ebenso [ … ]",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§4'",
+"hl": "",
+"master": "nu … [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 20",
+"nu ⸢x x ⸣ x[ … ]"
+]
+],
+"tr": "Und … [ … ]",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§4'",
+"hl": "",
+"master": "n=aš apeya e-[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 21",
+"na-aš a-pé-ia e-[ … ]"
+]
+],
+"tr": "Und [ … ] sie dort/dann.",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§4'",
+"hl": "",
+"master": "namma=aš šara=pat? x[ … ] paizzi",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 22",
+"nam-ma-aš ša-ra-⸢pát?⸣ x[ … ] ⸢pa⸣-iz-zi"
+],
+[
+"--",
+"",
+"n=aš [ … ]"
+],
+[
+"?",
+"r.Kol. 23",
+"na-aš x[ … ]"
+]
+],
+"tr": "Außerdem geht sie genau zu [ … ] hinauf",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§4'",
+"hl": "",
+"master": "[ n=a]n=kan? [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"r.Kol. 24",
+"[ na?-a]n?-kán a-x[ … ] (Text bricht ab.)"
+]
+],
+"tr": "[Ih]n? [ … ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§1:1": "IN-BI über älteren Zeichen.",
+"§1:2": "-al ist ins Interkolumnium geschrieben.",
+"§1:3": "KÙ.BABBAR GAR.RA ins Interkolumnium geschrieben, dabei verläuft GAR.RA vertikal nach oben.",
+"§4':4": "RA über Rasur.",
+"§4':5": "-kán über Rasur, Reste eines älteren Zeichen auch rechts davon noch zu erkennen.",
+"§4':6": "GAL über älterem Zeichen, dessen Reste noch zu erkennen sind.",
+"§4':T1": "So nach HED K 108; Hagenbuchner A. 2002a, 163: „4 saure Brote nach karš(i)-Art“; vgl. Hoffner H.A. 1974a, 168 (from the verb karš- „to cut down, cut off“, or the adjective karši- „true, honest, frank“?).",
+"§4':T2": "Zu den Möglichkeiten der Wiedergabe des doppelten Akkusativs vgl. Hoffner H.A. – Melchert H.C. 2008a, 246-250.",
+"T1": "So nach HED K 108; Hagenbuchner A. 2002a, 163: „4 saure Brote nach karš(i)-Art“; vgl. Hoffner H.A. 1974a, 168 (from the verb karš- „to cut down, cut off“, or the adjective karši- „true, honest, frank“?).",
+"T2": "Zu den Möglichkeiten der Wiedergabe des doppelten Akkusativs vgl. Hoffner H.A. – Melchert H.C. 2008a, 246-250."
+}
+}

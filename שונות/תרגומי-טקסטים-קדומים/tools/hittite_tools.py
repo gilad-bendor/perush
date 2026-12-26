@@ -45,6 +45,8 @@ KEYs and bases:
        `טקסים-חתיים/` projects 2–5 (Round 11 run 4); OMIT = the sections left out as too damaged
   AT (Anitta), HA HT PC (Ḫattušili I), TP (Telipinu), AH (Ḫattušili III): `כתבי-המלכים-החתיים/` (Round 12 run 3), KINGS_KEYS; they read the
        law, ritual, myth and prayer tables and `כתבי-המלכים-החתיים/renderings.md`; NAME_ALIAS = names written with logograms
+  MA1 MA2 MA3 (Maštigga), PK AL TU (Paškuwatti, Alli, Tunnawiya), PN BI AI1 AI2 (Kizzuwatna), ZR AB TA UR (plague, slander): `טקסים-חתיים/`
+       projects 6–9 (Round 15 run 5), HEAL_KEYS; they read the law, ritual, myth and kingship tables and `renderings--healing-and-purity.md`
   AS   Ašḫella (HPM CTH 394)  UH Uḫḫamuwa (CTH 410)  PU Puliša (CTH 407)  AM Ambazzi (CTH 391.1)  AM2 (CTH 391.2)
 Annotated file: <project>/annotated-<KEY>.rtl.md. The machine-read tables (names H2, reserved H3, gated H4, formulas H5,
 traps H6, selftest H9) are read from BOTH corpus renderings files (`חוקים-ובריתות/renderings.md` §H…,
@@ -114,6 +116,10 @@ P_WORD = os.path.join(LAWS, "11-דברי-המלך-למשרתיו")
 P_GOV = os.path.join(LAWS, "12-מושל-הגבול-ראש-העיר-והצבא")
 P_GUARD = os.path.join(LAWS, "13-שומרי-המלך")
 P_LORD = os.path.join(LAWS, "14-שבועות-האדונים-והסריסים")
+P_MAS = os.path.join(RIT, "6-משתיגה-נגד-ריב-במשפחה")  # Round 15 run 5 (2026-12-26): healing and purification
+P_OLD = os.path.join(RIT, "7-נשים-מרפאות")
+P_KIZ = os.path.join(RIT, "8-לידה-וטהרה-בקיזוותנה")
+P_AWAY = os.path.join(RIT, "9-מגפה-ולשון-רעה")
 
 
 def _hpm_myth(cth, parts=None):
@@ -208,6 +214,21 @@ UNITS = {
     "MI": (P_GOV, "דברי תּוּדְחַלִיָּה אל הצבא (CTH 259)", "comp", "composite-MI.tsv", "CTH-259"),
     "PG": (P_GUARD, "החובות של שומרי המלך (CTH 262)", "comp", "composite-PG.tsv", "CTH-262"),
     "OL": (P_LORD, "שבועת האדונים, בני המלך והסריסים (CTH 255.2)", "comp", "composite-OL.tsv", "CTH-255"),
+    # Round 15 run 5 (2026-12-26): healing and purification – HPM's editions, and our composite of CTH 409
+    "MA1": (P_MAS, "טקס מַשְׁתִּיגָה נגד ריב במשפחה, הנוסח הראשון (CTH 404.1.I)", "besrit", "HPM/BESRIT--CTH-404.1.I", "CTH-404"),
+    "MA2": (P_MAS, "טקס מַשְׁתִּיגָה נגד ריב במשפחה, הנוסח השני (CTH 404.1.II)", "besrit", "HPM/BESRIT--CTH-404.1.II", "CTH-404"),
+    "MA3": (P_MAS, "טקס מַשְׁתִּיגָה, הנוסח לאדם אחד (CTH 404.1.III)", "besrit", "HPM/BESRIT--CTH-404.1.III", "CTH-404"),
+    "PK": (P_OLD, "טקס פַּשְׁקוּוַתִּי (CTH 406)", "besrit", "HPM/BESRIT--CTH-406", "CTH-406"),
+    "AL": (P_OLD, "טקס אַלִּי נגד כישוף (CTH 402)", "besrit", "HPM/BESRIT--CTH-402", "CTH-402"),
+    "TU": (P_OLD, "טקס הנהר של טוּנַּוִויָה (CTH 409.I)", "comp", "composite-TU.tsv", "CTH-409"),
+    "PN": (P_KIZ, "טקס פַּפַּנִיקְרִי: כיסא הלידה שנשבר (CTH 476)", "besrit", "HPM/BESRIT--CTH-476", "CTH-476"),
+    "BI": (P_KIZ, "טקס לידה (CTH 477)", "besrit", "HPM/BESRIT--CTH-477", "CTH-477"),
+    "AI1": (P_KIZ, "טקס אַמִּיחַתְנָה לאדם שאכל דבר מקולקל (CTH 471)", "besrit", "HPM/BESRIT--CTH-471", "CTH-471"),
+    "AI2": (P_KIZ, "טקס אַמִּיחַתְנָה, טוּלְבִּי ומָתִי לבית האל (CTH 472)", "besrit", "HPM/BESRIT--CTH-472", "CTH-472"),
+    "ZR": (P_AWAY, "טקס זַרְפִּיָּה נגד מגפה (CTH 757)", "besrit", "HPM/BESRIT--CTH-757", "CTH-757"),
+    "AB": (P_AWAY, "טקס אַמְבַּזִּי נגד לשון רעה (CTH 429.1)", "besrit", "HPM/BESRIT--CTH-429.1", "CTH-429"),
+    "TA": (P_AWAY, "טקס תַּפַּלַזוּנַאוּלִי נגד מגפה (CTH 424.1)", "besrit", "HPM/BESRIT--CTH-424.1", "CTH-424"),
+    "UR": (P_AWAY, "טקס אוּרוּוַנְדָה נגד לשון רעה (CTH 411)", "besrit", "HPM/BESRIT--CTH-411", "CTH-411"),
     "OC": (P_LORD, "שבועת הסריסים (CTH 255.1)", "comp", "composite-OC.tsv", "CTH-255"),
 }
 # Sections of an HPM edition left out by a measured rule (Round 11 run 4; the user's rule on damaged texts, guidelines §1):
@@ -223,6 +244,14 @@ OMIT = {
     # Round 14 run 3: fewer than half of the paragraph's clauses are readable
     "OS2": ["§ 1", "§ 2", "§ 5", "§ 6", "§ 7", "§ 8", "§ 9", "§ 10", "§ 16", "§ 17"],
     "RD": ["§ 1'"],
+    # Round 15 run 5: a clause is readable when it has no gap, or at least two words for each gap; a paragraph with fewer than half
+    # readable clauses is left out (titles and colophons stay). Kuwanni, CTH 474.1 (55 % of its clauses readable), is not taken at all.
+    "PK": ["§ 5", "§ 15"],
+    "AL": ["§ 17", "§ 36", "§ 37'", "§ 39'"],
+    "BI": ["§ 1", "§ 2", "§ 3", "§ 4", "§ 5", "§ 6", "§ 7", "§ 8", "§ 30", "§ 31", "§ 32"],
+    "AB": ["§ 2'", "§ 3'", "§ 4'", "§ 26'", "§ 29'", "§ 31'"],
+    "TA": ["§ 7'", "§ 8'"],
+    "UR": ["§6''"],
 }
 PROJECT_ORDER = {P_HL: ["HL1", "HL2", "HLPT"], P_IN: ["IN"], P_RIT: ["AS", "UH", "PU", "AM", "AM2"],
                  P_SER: ["IL", "HE"], P_KUM: ["KU", "UL", "LA", "SI"], P_SR: ["SR"], P_TALE: ["ZA", "AP", "EL"],
@@ -232,7 +261,9 @@ PROJECT_ORDER = {P_HL: ["HL1", "HL2", "HLPT"], P_IN: ["IN"], P_RIT: ["AS", "UH",
                  P_KING: ["RC", "PB"], P_DEAD: ["D1", "D8", "D10", "D12", "BT", "JS"], P_DEEP: ["DG", "NG"],
                  P_VOW: ["OA", "QV"], P_ANI: ["AT"], P_HAT: ["HA", "HT", "PC"], P_TEL: ["TP"], P_APO: ["AH"],
                  P_OATH: ["OS1", "OS2"], P_WORD: ["RD", "KS"], P_GOV: ["BG", "TM", "MI"], P_GUARD: ["PG"],
-                 P_LORD: ["OL", "OC"]}
+                 P_LORD: ["OL", "OC"],
+                 P_MAS: ["MA1", "MA2", "MA3"], P_OLD: ["PK", "AL", "TU"], P_KIZ: ["PN", "BI", "AI1", "AI2"],
+                 P_AWAY: ["ZR", "AB", "TA", "UR"]}
 WITNESSES_HL1 = {"291.1": "HPM/CHiL--CTH-291.1", "291.3": "HPM/CHiL--CTH-291.3", "291.4": "HPM/CHiL--CTH-291.4",
                  "291.5": "HPM/CHiL--CTH-291.5"}
 NIQ = "֑-ֽֿ-ׇ"
@@ -240,7 +271,8 @@ RITUAL_GLOSS_FOLDERS = ["CTH-394", "CTH-410", "CTH-407", "CTH-391", "CTH-757"]
 REND = [os.path.join(ROOT, LAWS, "renderings.md"), os.path.join(ROOT, RIT, "renderings.md"),
         os.path.join(ROOT, MYTH, "renderings.md"), os.path.join(ROOT, PRAY, "renderings.md"),
         os.path.join(ROOT, RIT, "renderings--kingship-and-dead.md"), os.path.join(ROOT, KINGS, "renderings.md"),
-        os.path.join(ROOT, LAWS, "renderings--oaths-and-instructions.md")]
+        os.path.join(ROOT, LAWS, "renderings--oaths-and-instructions.md"),
+        os.path.join(ROOT, RIT, "renderings--healing-and-purity.md")]
 MYTH_KEYS = ("IL", "HE", "KU", "UL", "SR", "ZA", "AP", "EL", "TE", "SG", "LI", "AZ", "MU", "LA", "SI", "GI")  # the myth renderings' H-tables apply to these only;
 # the law and ritual files' H-tables apply to every Hittite text (2026-10-30, Round 5 run 2)
 PRAYER_KEYS = ("ST", "SH", "KZ", "KP", "AA", "AR", "TL", "PP", "MP", "GA", "MW", "MK", "HP", "PD", "UT")
@@ -252,6 +284,8 @@ KINGS_KEYS = tuple(k for p in (P_ANI, P_HAT, P_TEL, P_APO) for k in PROJECT_ORDE
 # the historical texts (Round 12 run 3) read the first four files and their own (the sixth); part II adds its projects here
 DUTY_KEYS = tuple(k for p in (P_OATH, P_WORD, P_GOV, P_GUARD, P_LORD) for k in PROJECT_ORDER[p])
 # the oaths and instructions (Round 14 run 3) read the law and ritual tables, the kings' and their own (the seventh file)
+HEAL_KEYS = tuple(k for p in (P_MAS, P_OLD, P_KIZ, P_AWAY) for k in PROJECT_ORDER[p])
+# healing and purification (Round 15 run 5) read the law, ritual and myth tables, the kingship rites' and their own (the eighth file)
 NAME_ALIAS = [  # names written with logograms, whose parts would fire the gods' and cities' rows (KINGS_KEYS only)
     (r"\{m\} ?(?:\{d\} ?(?:sîn|xxx|30)|arma)-\{d\} ?(?:[iị]škur|u)\b", "{m}armatarḫunta"),
     (r"\{uru\} ?\{d\} ?u-", "{uru}tarḫuntašša-"), (r"\{m\}urḫi-\{d\} ?u\b", "{m}urḫiteššup"),
@@ -277,7 +311,8 @@ def flat(s):
     s = unicodedata.normalize("NFC", s)
     s = re.sub(r"[\[\]⸢⸣⟨⟩〈〉«»?!*()<>]", "", s)
     s = s.replace("…", " ").replace("‑", "-")
-    return re.sub(r"\s+", " ", s).strip().lower()
+    s = re.sub(r"\s+", " ", s).strip().lower()
+    return s.replace("h", "ḫ")  # some HPM editions (CTH 402, 477) print ḫ as h; Hittite has no other h
 
 
 _FOLD = str.maketrans("áàéèíìúùÁÀÉÈÍÌÚÙ", "aaeeiiuuaaeeiiuu", "₀₁₂₃₄₅₆₇₈₉")
@@ -573,6 +608,8 @@ def _rend_for(key):
         return REND
     if key in RITE_KEYS:
         return REND[:3] + REND[4:5]  # not the prayers' tables
+    if key in HEAL_KEYS:
+        return REND[:3] + REND[4:5] + REND[7:8]
     if key in KINGS_KEYS:
         return REND[:4] + REND[5:6]
     if key in DUTY_KEYS:

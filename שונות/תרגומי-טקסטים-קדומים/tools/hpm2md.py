@@ -104,7 +104,7 @@ def clean_frag(s, kind):
     s = re.sub(r"<span style='alpha.*?</span>;color:white;'>[␣\s]*</span>", "", s, flags=re.S)
     s = s.replace("␣", "")
     s = re.sub(r"<span class=['\"](?:ttp3text|ttp3grau)['\"]>.*?</span>", "", s, flags=re.S)
-    s = re.sub(r"<A NAME=[^>]*>.*?</A>", "", s, flags=re.S | re.I)  # footnote anchors
+    s = re.sub(r"<A\s+NAME=[^>]*>.*?</A>", "", s, flags=re.S | re.I)  # footnote anchors
     s = re.sub(r"<span class=['\"](?:AO-LineNrExpl|AOLineNrExpl)['\"][^>]*>.*?</span>", "", s, flags=re.S)
     s = re.sub(r"<span class=['\"](?:det|AODeterm)['\"]>(.*?)</span>", r"{\1}", s, flags=re.S)
     s = re.sub(r"<span class=['\"]AO--index['\"]>(.*?)</span>", r"\1", s, flags=re.S)
@@ -187,7 +187,7 @@ def parse_besrit(out):
             kn = re.search(r'<div\s+class="AOKolonNr">\s*([^<]*?)\s*</div>', row)
             # HPM leaves the siglum's class empty in some rows and calls the text cell "STD" in others (378.3 [28], 374 [1])
             ex = re.search(r'<div\s+class="(?:AOExemplar)?">(.*?)</div>', row, re.S)
-            tl = re.search(r'<div\s+(?:id=\'master\'\s+)?class="(?:AOTextline-Hit|STD)">(.*?)</div>', row, re.S)
+            tl = re.search(r'<div\s+(?:id=\'master\'\s+)?class="(?:AOTextline-\w+|STD)">(.*?)</div>', row, re.S)
             if not ex or not tl:
                 continue
             new = kn and kn.group(1).strip() and not (clauses and clauses[-1]["n"] == kn.group(1).strip()
@@ -215,6 +215,16 @@ def parse_besrit(out):
         for c in clauses:
             if c["n"] in trs:
                 c["tr"], c["trlang"] = trs[c["n"]]
+        # HPM numbers some translations wrongly (757 § 13: 78, 78, 79, 81 for 78-81): then pair them by their order
+        for prg in {c["sec"] for c in clauses}:
+            i = [s["id"] for s in sections].index(prg)
+            own = open(os.path.join(raw, files[i]), encoding="utf-8").read()
+            tl = [(m.group(1), clean_frag(m.group(3), "B"), m.group(2)) for m in re.finditer(
+                r'<span class="AOKolonNr">\s*([^<]*?)\s*</span>.*?<span class="AOTranslat-(\w+)">(.*?)</span>\s*</div>', own, re.S)]
+            cs = [c for c in clauses if c["sec"] == prg]
+            if len(tl) == len(cs) and [x[0] for x in tl] != [c["n"] for c in cs]:
+                for c, x in zip(cs, tl):
+                    c["tr"], c["trlang"] = x[1], x[2]
         for fn in re.finditer(r"<span class='FnSymT'>(\d+)</span>.*?<div class=\"FNO\">(.*?)</div>", t, re.S):
             notes["T" + fn.group(1)] = clean_frag(fn.group(2), "B")
     return {"kind": meta["kind"], "cth": meta["cth"], "citation": cit, "sections": sections, "clauses": clauses, "notes": notes}

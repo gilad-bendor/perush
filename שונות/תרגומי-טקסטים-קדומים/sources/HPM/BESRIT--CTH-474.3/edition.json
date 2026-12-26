@@ -1,0 +1,450 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 474.3",
+"citation": "S. Görke (ed.), hethiter.net/: CTH 474.3 (TX 11.08.2015, TRde 14.08.2015)",
+"sections": [
+{
+"id": "§1",
+"title": "§1",
+"hl": ""
+},
+{
+"id": "§2",
+"title": "§2",
+"hl": ""
+},
+{
+"id": "§3",
+"title": "§3",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§1",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. x+1",
+"[ … ]x-a[l- … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§1",
+"hl": "",
+"master": "[ … ] … [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 2'",
+"[ … -a]n-ma-⸢wa⸣-at?[ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§1",
+"hl": "",
+"master": "[ … K]Ù.BABBAR {GIŠ}GIDRU{ḪI.A} i-x[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 3'",
+"[ … K]Ù.BABBAR {GIŠ}GIDRU{ḪI.A} i-x[ … ]"
+]
+],
+"tr": "[ … (aus) S]ilber, Szepter [sind gemacht?.]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§1",
+"hl": "",
+"master": "[ … AN]A? PĀNI {D}ḫepat {D}šiki[bi … ]x-immuš? {D}tetim[u (-x) … ] IŠTU {GIŠ}GIDRU 7=ŠU walḫ[i … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 4'",
+"[ … A-N]A? PA-NI {D}ḫé-pát {D}ši-ki[(- x) ] [ … ]x-im?-mu-uš {D}te-ti-m[u (-x) ] [ … ] ⸢IŠ⸣-TU {GIŠ}GIDRU 7-ŠÚ wa-al-ḫ[i] [ … ]"
+]
+],
+"tr": "[ … v]or Hebat, Šiki[bi … ]…, Tetim[u, … ] aus dem Szepter 7-mal walḫ[i-Getränk … ]",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§1",
+"hl": "",
+"master": "[ … RI]TTUM KÙ.BABBAR U {GIŠ}GIDRU{ḪI.A} [ … ]ANA PĀNI DINGIR-LIM teḫḫi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 7'",
+"[ … RI-I]T-TUM KÙ.BABBAR Ù ⸢{GIŠ}⸣GIDRU{ḪI.A} [ … ]⸢A⸣-NA PA-NI DINGIR-LIM te-eḫ-ḫi ¬¬¬"
+]
+],
+"tr": "[ … Ha]nd (aus) Silber und Szepter [ … ] stelle ich vor die Gottheit.",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§2",
+"hl": "",
+"master": "[ … K]Ù.BABBAR dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 9'",
+"[ … K]Ù.BABBAR da-a-i"
+]
+],
+"tr": "[ … (aus) S]ilber nimmt sie",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§2",
+"hl": "",
+"master": "n=at ANA EN SISKUR [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 9'",
+"na-at A-NA EN SISKUR [ … ]"
+]
+],
+"tr": "und [ … ] es dem Ritualherrn.",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§2",
+"hl": "",
+"master": "[n]u memai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 10'",
+"[n]u me-ma-i"
+]
+],
+"tr": "Sie spricht.",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§2",
+"hl": "",
+"master": "kī ŠA DINGIR-LIM [ … p]iyanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 10'",
+"ki-i ŠA DINGIR-LIM (Rasur) [ … p]í-ia-an-zi"
+]
+],
+"tr": "Dieses [ … ] der Gottheit [ … g]ibt man.",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§2",
+"hl": "",
+"master": "DINGIR-LIM TA kuēzza [ … ]x-uš kitta=ia",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 11'",
+"DINGIR-LIM TA ku-e-ez-za [ … ]x-uš ki-it-ta-ia"
+]
+],
+"tr": "Und von/aus welchem [ … ] der Gottheit [ … ] und liegt,",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§2",
+"hl": "",
+"master": "nu kī apē",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 12'",
+"nu ki-i a-pé-e (Kolumnenende) ¬¬¬"
+]
+],
+"tr": "dieses (ist) jenes.",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§3",
+"hl": "",
+"master": "[ … ] 1 {TÚG}kureššar BABBAR [ … -]i ḫamanki",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 1",
+"[ … ] 1 {TÚG}ku-re-eš-šar BABBAR [ … -]i ḫa-ma-an-ki"
+]
+],
+"tr": "[ … ] 1 weißen kureššar-Stoff [ … ] bindet er.",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§3",
+"hl": "",
+"master": "namma ŠU-an [ … ḫ]uittiyami",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 2",
+"nam-ma ŠU-an [ … ḫ]u-it-ti-ia-mi"
+]
+],
+"tr": "Außerdem ziehe ich die Hand [ … ]",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§3",
+"hl": "",
+"master": "n=aš šarā tiyazi",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 3",
+"na-aš ša-ra-a ti-⸢ia⸣-zi"
+]
+],
+"tr": "Er steht auf",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§3",
+"hl": "",
+"master": "[ … ]x uizzi",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 4",
+"[ … ]x ú-iz-zi"
+]
+],
+"tr": "und kommt [ … ]",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§3",
+"hl": "",
+"master": "nu ŠU-an šarā [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 4",
+"nu ŠU-an ša-ra-a [ … ]"
+]
+],
+"tr": "Die Hand [ … ] hinauf.",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§3",
+"hl": "",
+"master": "[nu ] memaḫḫi",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 5",
+"[nu ] me-ma-aḫ-ḫi"
+]
+],
+"tr": "Ich spreche [ … ]",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§3",
+"hl": "",
+"master": "kūn=wa maḫḫan [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 5",
+"ku-u-un-wa ma-aḫ-ḫa-an [ … ]"
+]
+],
+"tr": "„Wie diesen [ … ],",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§3",
+"hl": "",
+"master": "[ … U]L?=wa=kan {LÚ}araš",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 6",
+"[ … Ú-U]L?-wa-kán {LÚ}a-ra-aš"
+]
+],
+"tr": "[ … ist er ni]cht? ein Gefährte?",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§3",
+"hl": "",
+"master": "[ … ]x QĀTAMMA ēp",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 7",
+"[ … ]x QA-TAM-MA e-ep"
+]
+],
+"tr": "Ergreife [ … ] ebenso!“",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§3",
+"hl": "",
+"master": "[ … -]ta ēpzi",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 8",
+"[ … -]ta e-ep-zi"
+]
+],
+"tr": "Er ergreift [ … ]",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§3",
+"hl": "",
+"master": "[ … mem]aḫḫi",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 9",
+"[ … me-m]a-aḫ-ḫi"
+]
+],
+"tr": "[ … sa]ge ich.",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§3",
+"hl": "",
+"master": "mān TA ZI-az [ … p]eran našma antuḫšaš [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 9",
+"ma-a-an TA ZI-az [ … p]é-ra-an ⸢na⸣-aš-ma an-tu-uḫ-ša-aš [ … ]"
+]
+],
+"tr": "Wenn aus der Seele [ … v]orn oder des Menschen [ … ]",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§3",
+"hl": "",
+"master": "[ … ]x GÉŠPU katta [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 11",
+"[ … ]x GÉŠPU kat-ta [ … -d]u?"
+]
+],
+"tr": "[ … soll?] die Faust unten [ … ]",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§3",
+"hl": "",
+"master": "GÌR{MEŠ}=KA=ma=war=an [ … ]x tiyand[u]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 12",
+"GÌR{MEŠ}-KA-ma-wa-ra-⸢an⸣ [ … ]x ti-ia-an-d[u]"
+]
+],
+"tr": "„Deine Füße aber sollen ihn [ … ] stellen.",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§3",
+"hl": "",
+"master": "[ … ] x [ … -]idd[u? ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 14",
+"[ … ] x [ … -]⸢id?⸣-d[u? ] (Text bricht ab.)"
+]
+],
+"tr": "[ … s]ol[l? … ]“",
+"trlang": "DE"
+}
+],
+"notes": {
+"§1:1": "Akdoğan R. 2010b, 42, liest -a[n. Nach Foto ist diese Lesung nicht überzeugend.",
+"§1:2": "Vgl. Anmerkung Übersetzung.",
+"§1:3": "{D} über älterem Zeichen. Lesung nach Akdoğan R. 2010b, 43. Nach Foto eher me statt ši, allerdings ist kein weiterer Gott mit Anfangslautung me-ki-[ belegt. Zu {D}Ši-ki-pi siehe Gessel A.H.L. van 1998a, 400 mit einem Beleg in KBo 14.142 i 10.",
+"§1:4": "Akdoğan R. 2010b, 43, liest 1/2.",
+"§1:T1": "Evtl. ist zu überlegen, ob das Wort zu wa-al-ḫe-[er] oder sogar wa-al-a[ḫ-mi] zu ergänzen sein könnte. Eine entsprechende Ergänzung lautete: „mit dem Sezpter schlag[e ich]/schl[ug man] siebenfach“.",
+"§3:5": "-ia-zi ist auf Rand geschrieben.",
+"§3:6": "Ab -uḫ- auf Rand geschrieben.",
+"T1": "Evtl. ist zu überlegen, ob das Wort zu wa-al-ḫe-[er] oder sogar wa-al-a[ḫ-mi] zu ergänzen sein könnte. Eine entsprechende Ergänzung lautete: „mit dem Sezpter schlag[e ich]/schl[ug man] siebenfach“."
+}
+}

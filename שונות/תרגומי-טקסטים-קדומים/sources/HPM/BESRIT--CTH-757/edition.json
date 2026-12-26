@@ -1,0 +1,2939 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 757",
+"citation": "S. Görke (ed.), hethiter.net/: CTH 757 (TX 05.06.2014, TRde 05.06.2014)",
+"sections": [
+{
+"id": "§1",
+"title": "§1",
+"hl": ""
+},
+{
+"id": "§2",
+"title": "§2",
+"hl": ""
+},
+{
+"id": "§3",
+"title": "§3",
+"hl": ""
+},
+{
+"id": "§4",
+"title": "§4",
+"hl": ""
+},
+{
+"id": "§5",
+"title": "§5",
+"hl": ""
+},
+{
+"id": "§6",
+"title": "§6",
+"hl": ""
+},
+{
+"id": "§7",
+"title": "§7",
+"hl": ""
+},
+{
+"id": "§8",
+"title": "§8",
+"hl": ""
+},
+{
+"id": "§9",
+"title": "§9",
+"hl": ""
+},
+{
+"id": "§10",
+"title": "§10",
+"hl": ""
+},
+{
+"id": "§11",
+"title": "§11",
+"hl": ""
+},
+{
+"id": "§12",
+"title": "§12",
+"hl": ""
+},
+{
+"id": "§13",
+"title": "§13",
+"hl": ""
+},
+{
+"id": "§14",
+"title": "§14",
+"hl": ""
+},
+{
+"id": "§15",
+"title": "§15",
+"hl": ""
+},
+{
+"id": "§16",
+"title": "§16",
+"hl": ""
+},
+{
+"id": "§17",
+"title": "§17",
+"hl": ""
+},
+{
+"id": "§18",
+"title": "§18",
+"hl": ""
+},
+{
+"id": "§19",
+"title": "§19",
+"hl": ""
+},
+{
+"id": "§20",
+"title": "§20",
+"hl": ""
+},
+{
+"id": "§21",
+"title": "§21",
+"hl": ""
+},
+{
+"id": "§22",
+"title": "§22",
+"hl": ""
+},
+{
+"id": "§23",
+"title": "§23",
+"hl": ""
+},
+{
+"id": "§24",
+"title": "§24",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§1",
+"hl": "",
+"master": "[UMMA {m}Zarp]ia {LÚ}A.ZU {URU}Kizzuwa[tna]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 1",
+"[UM-MA {m}Za-ar-p]í-ia {LÚ}A.ZU {URU}Ki-iz-zu-wa-a[t-na]"
+]
+],
+"tr": "[Folgendermaßen (spricht) Zarp]iya, Arzt aus Kizzuwa[tna:]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§1",
+"hl": "",
+"master": "[mān MU{KA]}M-za ḫarrānza",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 2",
+"[ma-a-an MU{KAM}-z]a ḫar-ra-a-an-za"
+],
+[
+"?",
+"Rs. IV 1",
+"[ma-a-an MU{KA]}M-za ḫar-ra-an-za"
+]
+],
+"tr": "[Wenn] ein Jahr schlecht (ist)",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§1",
+"hl": "",
+"master": "KUR-e=kan anda akkiškitta[ri]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 2",
+"KUR-e-kán an-da ⸢ak-ki-iš-ki-it-ta⸣-[ri]"
+],
+[
+"?",
+"Rs. IV 2",
+"[ … ]"
+]
+],
+"tr": "und innerhalb des Landes immer wieder gestorben wird,",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§1",
+"hl": "",
+"master": "[ḫenk]an kuedani URU-ri EGIR-an ḫarrān",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 3",
+"[ḫé-en-k]án ku-e-⸢da⸣-ni URU-ri EGIR-an ḫar-ra-a-an"
+],
+[
+"?",
+"Rs. IV 2",
+"[ … k]u-e-da-ni URU-ri [ … ]"
+]
+],
+"tr": "in welcher Stadt eine [Seuch]e hinterher schlecht geworden ist,",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§1",
+"hl": "",
+"master": "[nu EN] É-TIM kiššan iyazi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 4",
+"[nu EN] ⸢É⸣-TIM ki-iš-ša-an i-ia-zi ¬¬¬"
+],
+[
+"?",
+"Rs. IV 3",
+"[ … ] i-ia-zi ¬¬¬"
+]
+],
+"tr": "dann handelt der [Herr] des Hauses folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§2",
+"hl": "",
+"master": "[nu EN SÍSKU]R kēlun gangaḫḫi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 5",
+"[nu EN SÍSKU]R ke-e-lu-un ga-an-ga-aḫ-ḫi"
+],
+[
+"?",
+"Rs. IV 4",
+"[ … ]"
+]
+],
+"tr": "[Und des Ritualhe]rrn kelu- hänge ich auf.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§2",
+"hl": "",
+"master": "nu=šši ḫuppali ZABAR",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 5",
+"nu-uš-ši ḫu-up-pa-li ZABAR"
+],
+[
+"?",
+"Rs. IV 4",
+"[ … ḫu-up-p]a-li ZABAR"
+]
+],
+"tr": "In seinem Netz (ist) Bronze,",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§2",
+"hl": "",
+"master": "[kariu]lli=ššit ŠA KUŠ UR.MAḪ warḫuwayaš",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 6",
+"[ka-ri-u]l?-li-iš-ši-it ŠA KUŠ UR.MAḪ? wa-ar-ḫu-wa-ia-aš"
+],
+[
+"?",
+"Rs. IV 5",
+"[ … wa-ar-ḫu-wa]-ia-aš"
+]
+],
+"tr": "seine [Kapp]e (ist) aus ungeschorenem Fell eines Löwen.",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§2",
+"hl": "",
+"master": "{GIŠ}GÌR.GUB=ŠU=ma {NA4}kunkunuzziaš",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 7",
+"[ {GIŠ}GÌR.GUB]-⸢ŠU⸣-ma {NA4}ku-un-ku-nu-uz-zi-ia-aš"
+],
+[
+"?",
+"Rs. IV 5",
+"{GIŠ}GÌR.GUB-ŠU [ … ]"
+]
+],
+"tr": "Und sein Schemel (ist) aus Basalt",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§2",
+"hl": "",
+"master": "ḫazziul=šett=[a] ŠA {NA4}ZA.GÌN",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 7",
+"ḫa-az-zi-⸢ul-še-et⸣-t[a] [ŠA {NA4}ZA.GÌ]N"
+],
+[
+"?",
+"Rs. IV 6",
+"[ … -t]a ŠA {NA4}ZA.GÌN"
+]
+],
+"tr": "[und] sein ḫazziul- (ist) aus Lapislazuli.",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§2",
+"hl": "",
+"master": "šišai daššu ḫartaggaš šišai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 8",
+"ši-ša-i da-aš-šu ḫar-tág-ga-aš ši-ša-i"
+],
+[
+"?",
+"Rs. IV 6",
+"ši-ša-i [ … ]"
+]
+],
+"tr": "Das starke šišai- (ist) das šišai- eines Bären.",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§2",
+"hl": "",
+"master": "[gan]ki=ma šāšaš [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 9",
+"[ga-an]-ki-ma ⸢ša⸣-a-⸢ša⸣-aš ¬¬¬"
+],
+[
+"?",
+"Vs. I 2'",
+"[ga-an-k]i-m[a …] ¬¬¬"
+],
+[
+"?",
+"Rs. IV 7",
+"[ … ]"
+]
+],
+"tr": "Und er hängt das [ … ] des šaša- auf.",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§3",
+"hl": "",
+"master": "alēšša ŠA SÍG.GE6 SÍG.SA5 {URU}ḫarnuwašilaš SÍG.SI[G7S.SIG7]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 10",
+"⸢a?-le⸣-e-eš-ša ŠA SÍG.GE6 SÍG.SA5 {uru}ḫar-nu-wa-ši-la-aš SÍG.SI[G7.SIG7]"
+],
+[
+"?",
+"Vs. I 3'",
+"[ … SÍG.S]A5 iš-ḫar-n[u?- … ]"
+],
+[
+"?",
+"Rs. IV 7",
+"[ … ḫ]a?-le-e-eš-ša [ … ]"
+]
+],
+"tr": "aleššar (ist) aus schwarzer (und) roter Wolle (und) grüner Wolle der Stadt Ḫarnuwašila.",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§3",
+"hl": "",
+"master": "nu {UZU}SA UR.GI7 menaḫḫanda šakaltān",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 11",
+"nu {uzu}SA UR.GI7 me-na-aḫ-ḫa-an-da ša-kal-ta!-a-an"
+],
+[
+"?",
+"Vs. I 4'",
+"[ … me]-na-aḫ-ḫa-an-da[ … ]"
+],
+[
+"?",
+"Rs. IV 8",
+"[ … {U]}ZUSA UR.GI7 [ … ]"
+]
+],
+"tr": "Und gegenüber ist die Sehne eines Hundes zerrissen?",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§3",
+"hl": "",
+"master": "n=aš x[ … ]x 3-iš",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 11",
+"na-aš x[ … ]x 3-iš"
+]
+],
+"tr": "Und er [ … ] dreifach.",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§3",
+"hl": "",
+"master": "kēzz=a 1-an INA {GIŠ}GAG ŠENNUR",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 12",
+"ke-e-ez-za 1-an I-NA {GIŠ}GAG ŠENNUR"
+],
+[
+"?",
+"Vs. I 5'",
+"ke-e-ez-za[ … ]"
+],
+[
+"?",
+"Rs. IV 9",
+"[ … ] 1-an I-NA {GIŠ}GAG ŠENNUR"
+]
+],
+"tr": "Und ein (Opfer) hängt er hier an einen Pflock aus Mispel",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§3",
+"hl": "",
+"master": "1-an kēzz=a=ma INA {GIŠ}GAG {GIŠ}MA.NU ganki",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 12",
+"1-an ke-e-ez-za-ma I-N[A {GIŠ}GAG {GIŠ}]⸢MA.⸣NU ga-an-ki ¬¬¬"
+],
+[
+"?",
+"Vs. I 6'",
+"[ … ke-e-ez-za-m]a I-NA {GIŠ}GAG {GIŠ}MA.⸢NU⸣ [ … ] ¬¬¬"
+],
+[
+"?",
+"Vs. I 1'",
+"[ … ]x [ … ] ¬¬¬"
+],
+[
+"?",
+"Rs. IV 10",
+"[ … ] ga-an-ki ¬¬¬"
+]
+],
+"tr": "und ein (Opfer) aber dort an einen Pflock aus Kornellkirsche.",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§4",
+"hl": "",
+"master": "perann=a ḫantezziaz INA KÁ {GIŠ}GAG ŠENNUR šīēz walaḫzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 14",
+"pe-ra-an-na ḫa-an-te-ez-zi-ia-az I-N[A K]Á {GIŠ}GAG ŠENNUR ši-i-e-ez wa-al-aḫ-zi"
+],
+[
+"?",
+"Vs. I 7'",
+"[ … ḫa-an-te-ez-zi-ia]-az I-NA KÁ {GIŠ}GAG ŠENNUR [ … ]"
+],
+[
+"?",
+"Vs. I 2'",
+"[pé-ra-an-n]a ḫa-an-te-ez-z[i-ia-az … ]"
+],
+[
+"?",
+"Rs. IV 11",
+"[ … ši-i]-e-ez wa-al-aḫ-zi"
+]
+],
+"tr": "Zuerst schlägt er den Pflock aus Mispelholz auf dieser Seite ins Tor.",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§4",
+"hl": "",
+"master": "n=ašta ŠA ZÌ.DA ŠE ku[gg]ullan zanuwandan ḫariyanteiyašš=a [ZÌ.]DA [ŠE ku]ggullan 1 {DUG}KUKUB GEŠTIN ganki",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 15",
+"na-aš-ta ŠA ⸢ZÌ⸣.DA ŠE [ku-ug-g]ul-la-an za-nu-wa-an-da-an ḫa-ri-ia-an-te-ia-aš-ša [ZÌ].⸢DA⸣ [ŠE ku-u]g-⸢gul⸣-la-an 1 {DUG}⸢KU-KU⸣-UB GEŠTIN ga-an-ki"
+],
+[
+"?",
+"Vs. I 8'",
+"[n]a-aš-ta ŠA ZÌ.DA ŠE [ … ] [za-nu-wa-an]-ta-an ha-ri-ia-an-te-ia-aš-š[a … ] [ … ] {DUG}KU-KU-UB GEŠTIN ga-an-ki"
+],
+[
+"?",
+"Vs. I 3'",
+"[na-aš-t]a ŠA ZÌ.DA ŠE ku-[ug-gul-la-an … ] [ … ku-ug-g]ul-la-an 1 {DUG}KU-KU-UB![ … ]"
+],
+[
+"?",
+"Rs. IV 12",
+"[ … -a]n?-ti-ia-aš-ša [ … ]"
+]
+],
+"tr": "Daran hängt er ein gebackenes ku[g]ulla- aus Gerstenmehl und ein [ku]gulla- aus ḫariyanti-[Gestenme]hl (sowie) eine Kanne Wein.",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§4",
+"hl": "",
+"master": "kēz=ma KÁ-az [{GIŠ}GAG {GI]}ŠMA.NU walaḫzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 17",
+"ke-e-ez-ma K[Á {GIŠ}GAG {G]}IšMA.NU wa-al-⸢aḫ⸣-zi"
+],
+[
+"?",
+"Vs. I 11'",
+"[ … {G]}IŠMA.NU wa-al-aḫ-zi"
+],
+[
+"?",
+"Vs. I 5'",
+"[ … wa-al]-aḫ-zi"
+],
+[
+"?",
+"Rs. IV 13",
+"[ke-e-e]z-ma KÁ-az [ … ]"
+]
+],
+"tr": "Auf der anderen Seite schlägt er [den Pflock aus K]ornellkirsche in das Tor.",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§4",
+"hl": "",
+"master": "n=ašta ŠA ZÌ.DA ŠE kukkullan zanuwantan ḫarriyantiyašš=a kukkulan U 1 {DUG}KUKUB GEŠTIN ganki",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 18",
+"na-aš-ta ŠA ZÌ.DA ŠE ku-u[g-gul-la-an] ⸢za⸣-nu-wa-an-⸢ta⸣-an ḫa-ri-ia-an-ti-ia-aš-š[a k]u-uk-ku-la-an ⸢Ù 1⸣ {DUG}KU-KU-UB GEŠTIN ga-an-ki ¬¬¬"
+],
+[
+"?",
+"Vs. I 12'",
+"[ … k]u-uk-ku-ul-la-an za-nu-wa-an-ta-an [ … ] ku-uk-ku-la-an Ù 1 {DUG}KU-KU-UB GEŠTIN g[a-an-ki] ¬¬¬"
+],
+[
+"?",
+"Vs. I 5'",
+"na-aš-ta ŠA ZÌ.[DA … ] [ … -a]n?-ti-ia-aš-ša ku-ug-gul-l[a-an … ] ¬¬¬"
+],
+[
+"?",
+"Rs. IV 14",
+"[ … ku-uk-ku-ul-la-a]n za-nu-wa-an-da-an [ … GEŠ]TIN ga-an-ki ¬¬¬"
+]
+],
+"tr": "Daran hängt er ein gebackenes kugulla- aus Gerstenmehl und ein kugulla- aus ḫariyanti- sowie eine Kanne Wein.",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§5",
+"hl": "",
+"master": "{GIŠ}GAG{ḪI.A}=ma kattan ḫarga {GIŠ}ḫaḫḫal paškan",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 21",
+"{GIŠ}GAG{ḪI.A}-ma kat-ta-[an ḫar]-ga {GIŠ}ḫa-[aḫ-ḫal] pa-aš-kán"
+],
+[
+"?",
+"Vs. I 14'",
+"[ … ]ḫar-ga {GIŠ}ḫa-aḫ-ḫal pa-aš-kán"
+],
+[
+"?",
+"Vs. I 7'",
+"[GA]G{ḪI.A}-⸢ma⸣ kat-ta-an ḫar-ga {GIŠ}ḫa-aḫ-[ḫal … ]"
+]
+],
+"tr": "Unter den Pflöcken aber ist weißes Gestrüpp aufgerichtet.",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§5",
+"hl": "",
+"master": "kattan=a takna[z … ] {GIŠ}ašaraš kattan",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 22",
+"kat-ta-na ták-na-a[z {GIŠ}a-]⸢ša-r[a-aš ] kat-ta-an"
+],
+[
+"?",
+"Vs. I 14'",
+"kat-ta-an-na [ … -r]a-aš kat-ta-an"
+],
+[
+"?",
+"Vs. I 8'",
+"[ … -š]a-ra-aš kat-ta-an"
+],
+[
+"?",
+"Rs. IV 16",
+"[ … ]x ⸢{GIŠ}?⸣a-ša-ra-aš [ … ]"
+]
+],
+"tr": "Und unten aus der Erde unter dem ašara-Tisch? [ … ],",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§5",
+"hl": "",
+"master": "ḫantezziaz kēzz=a kēzzia wašši ḫuwallari ŠUM ḫariazzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 22",
+"ḫa-an-te-ez-zi-ia-az ke-e-ez-za ke-[e-ez-zi-ia w]a-aš-ši ḫu-wa-al-la-ri ŠUM ḫa-ri-ia-az-[zi]"
+],
+[
+"?",
+"Vs. I 15'",
+"ḫa-an-te-ez-zi-ia-az [ … ke]-ez-zi-ia wa-aš-ši ḫu-wa-al-la-ri-i ŠUM-ŠU [ ḫa-re-]⸢e⸣-ez-zi"
+],
+[
+"?",
+"Vs. I 8'",
+"ḫa-an-te-ez-zi-i[a-az … ] [ … ḫu-w]a-al-la-ri-in ḫa-re-e-ez-z[i]"
+],
+[
+"?",
+"Rs. IV 17",
+"[ … ŠU]M? [ … ] x x"
+]
+],
+"tr": "vergräbt er davor auf dieser und auf jener Seite wašši-Heilkraut, ḫuwallari (ist sein) Name.",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§5",
+"hl": "",
+"master": "namma kēlamuš kuedani INA KÁ EGIR {GIŠ}IG {É}ḫīlaš ganki",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 24",
+"[nam-ma] ke-e-la-⸢mu⸣-uš ku-e-da-ni I-NA KÁ EG[IR … ] {⸢É⸣}ḫi-i-la-aš ga-an-ki"
+],
+[
+"?",
+"Vs. I 17'",
+"nam-ma ke-e-la-mu-uš ku-e-da-ni I-NA KÁ [EG]IR {GIŠ}IG {É}ḫi-e-la-aš ga-an-ki"
+],
+[
+"?",
+"Vs. I 10'",
+"[ … ] ⸢I-NA KÁ EGIR x x x⸣ [ … ]"
+]
+],
+"tr": "Wo er ferner die kelu- in das Tor hinter die Tür zum Hof hängt,",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§5",
+"hl": "",
+"master": "peran katta=ma kīlauwaš 1 {GIŠ}BANŠUR AD.KID dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 25",
+"pé-ra-an kat-ta-ma ki-i-la-u-wa-aš 1 {GIŠ}BANŠUR AD.KID da-a-i"
+],
+[
+"?",
+"Vs. I 18'",
+"pé-ra-an kat-ta-ma ke-e-la-u-wa-aš 1 {GIŠ}BANŠUR AD.KID da-a-i"
+],
+[
+"?",
+"Vs. 2'",
+"[pé-ra]-an kat-ta-⸢ma⸣ [ … ]"
+]
+],
+"tr": "stellt er unten vor die kelu- aber einen Tisch aus Rohr.",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§5",
+"hl": "",
+"master": "šer=aš=šan ateššan ZABAR 1 NINDA ān 1 NINDA.GUR4.RA GA.KIN.AG dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 27",
+"še-ra-aš-ša-an a-te-eš-ša-na-aš ZABAR 1 NINDA a-a-an 1 NINDA.GUR4.RA ⸢GA.KIN⸣.AG da-a-i"
+],
+[
+"?",
+"Vs. I 19'",
+"še-ra-aš-ša-an a-te-eš-ša-an ZABAR 1 NINDA a-a-an 1 NINDA.GUR4.RA GA.KIN.AG da-a-i"
+],
+[
+"?",
+"Vs. 3'",
+"[še-ra]-aš-ša-an 1? [ … ]"
+]
+],
+"tr": "Darauf aber legt er eine Axt aus Bronze, ein warmes Brot, ein dickes Brot (und) Käse.",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§5",
+"hl": "",
+"master": "šer=aš=šan ateššan ZABAR GÍR ZABAR {GIŠ}BAN ḫuittian 1 {GI}GAG.Ú.TAG.GA dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 28",
+"še-ra-aš-ša-an a-te-eš-ša-an ZABAR GÍR ⸢ZABAR {GIŠ}⸣BAN ḫu-it-ti-ia-an 1 {GI}GAG.⸢Ú.TAG⸣.GA da-a-i ¬¬¬"
+],
+[
+"?",
+"Vs. I 21'",
+"še-er-aš-ša-an a-te-eš17-ša-an ZABAR GÍR ZABAR {GIŠ}BAN ḫu-it-ti-ia-an {GI}GAG.Ú.TAG.GA da-a-i ¬¬¬"
+],
+[
+"?",
+"Vs. 4'",
+"[še-ra]-aš-ša-an a-t[e-eš-ša-an … ] [ … 1 {GI}]GAG.Ú.TAG.G[A … ] ¬¬¬"
+]
+],
+"tr": "Darauf legt er eine Axt aus Bronze, einen Dolch aus Bronze, einen gespannten Bogen (und) einen Pfeil.",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§6",
+"hl": "",
+"master": "peran katta=ma ANA {GIŠ}BANŠUR AD.KID 1 {DUG}ḫūppar GEŠTIN {GIŠ}pūriaz dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 30",
+"pé-ra-[an kat-t]a-ma A-NA {GIŠ}BANŠUR AD.KID 1 {DUG}ḫu-u-up-pár GEŠTIN {⸢GIŠ⸣}[ … d]a-a-i"
+],
+[
+"?",
+"Vs. I 23'",
+"pé-ra-an kat-ta-ma A-NA {GIŠ}BANŠUR 1 {DUG}ḫu-u-up-pár GEŠTIN {GIŠ}pu-u-ri-ia-az da-a-i"
+],
+[
+"?",
+"Vs. I 1'",
+"{GI}?⸢pu-u-ri-ia-az⸣ d[a-a-i]"
+],
+[
+"?",
+"Vs. 6'",
+"[pé-ra-a]n kat-ta-ma [ … ]"
+]
+],
+"tr": "Unten vorn aber stellt er auf den Tisch aus Rohr aber eine ḫuppar-Kanne mit Wein vom Tablett.",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§6",
+"hl": "",
+"master": "U 1 DUG.KA.GAG NAG {GIŠ}puriaz dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 31",
+"Ù 1 DUG.KA.GAG NAG {GIŠ}pu-ri-ia-az da-a-i"
+],
+[
+"?",
+"Vs. I 24'",
+"Ù 1 DUG.KA.GAG NAG {GIŠ}pu-u-ri-ia-az da-a-i"
+],
+[
+"?",
+"Vs. 7'",
+"[ … ] DUG.KA.GAG [ … ]"
+]
+],
+"tr": "Und er stellt ein Trinkgefäß mit geringer Bierart vom Tablett hin.",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§6",
+"hl": "",
+"master": "nu ANA DUG.KA.GA NAG ištarna 1 {GI}A.DA.GUR tarnai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 32",
+"[A-N]A ⸢DUG.KA.GA NAG⸣ iš-tar-na 1 {GI}A.DA.GUR tar-na-i ¬¬¬"
+],
+[
+"?",
+"Vs. I 25'",
+"nu A-NA DUG.KA.GAG NAG iš-tar-ni 1 {GI}A.DA.GUR tar-na-i ¬¬¬"
+],
+[
+"?",
+"Vs. I 2'",
+"nu A-NA DUG.KA.GAG [ … tar-na]-i ¬¬¬"
+],
+[
+"?",
+"Vs. 8'",
+"[ … iš-tar-n]i 1 {GI}<A.>D[A.GUR … ] ¬¬¬"
+]
+],
+"tr": "Und inmitten des Trinkgefäßes steckt er einen Trinkhalm hinein.",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§7",
+"hl": "",
+"master": "nu 1 MÁŠ.GAL ūnnianzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 33",
+"[ nu 1] MÁŠ.GAL u-un-n[i-ia-an-]zi"
+],
+[
+"?",
+"Vs. I 26'",
+"nu 1 MÁŠ.GAL u-un-ni-ia-an-zi"
+],
+[
+"?",
+"Vs. 9'",
+"[ … ] x x [ … ]"
+]
+],
+"tr": "Man treibt einen Ziegenbock herein.",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§7",
+"hl": "",
+"master": "n=an=kan EN É-TIM PĀNĪ {GIŠ}BANŠUR IŠTU GEŠTIN ANA {D}AMAR.UTU šipanti",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 33",
+"na-an-kán EN É-TIM [PA-N]I {GIŠ}BANŠUR I[Š-TU G]EŠTIN A-NA {D}AMAR.UTU ši-pa-an-ti"
+],
+[
+"?",
+"Vs. I 26'",
+"na-an-kán EN É-TIM PA-NI {GIŠ}BANŠUR IŠ-TU GEŠTI[N] A-NA {D}AMAR.UTU ši-pa-an-ti"
+],
+[
+"?",
+"Vs. I 4'",
+"[ … BE-E]L É-TIM [ … ] ši-pa-an-ti"
+]
+],
+"tr": "Vor dem Tisch weiht der Herr des Hauses ihn dem Gott Šanta mit (einer Libation von) Wein.",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§7",
+"hl": "",
+"master": "nu atišša ZABAR parā ēpzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 35",
+"[nu] ⸢a⸣-ti-iš-ša ZA[BAR p]a-ra-a e-ep-zi"
+],
+[
+"?",
+"Vs. I 28'",
+"nu a-ti-iš-ša ZABAR pa-ra-a e-ep-zi"
+],
+[
+"?",
+"Vs. I 6'",
+"[ … ]"
+]
+],
+"tr": "Er (i.e. der Herr des Hauses) hält (ihm, i.e. Šanta) die bronzenen Äxte hin",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§7",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 35",
+"nu ki-iš-ša-an me-ma-i"
+],
+[
+"?",
+"Vs. I 28'",
+"nu ki-iš-ša-an me-ma-i"
+],
+[
+"?",
+"Vs. I 6'",
+"[n]u ki-iš-ša-an [me-ma-i ]"
+]
+],
+"tr": "und spricht folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§7",
+"hl": "",
+"master": "eḫu {D}AMAR.UTU",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 36",
+"[e]-ḫu {D}AMAR.UTU"
+],
+[
+"?",
+"Vs. I 29'",
+"e-ḫu {D}AMAR.UTU"
+]
+],
+"tr": "„Komm, Šanta!",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§7",
+"hl": "",
+"master": "katti=ti=ma=tta {D}Innarawantaš uwadu",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 36",
+"k[at-ti-ti-m]a-at-ta {D}In-na-ra-u-wa-an-ta-aš [ú]-wa-du"
+],
+[
+"?",
+"Vs. I 29'",
+"kat-ti-ti-ma-at-ta {D}In-na-ra-wa-an-ta-aš ú-wa-du"
+],
+[
+"?",
+"Vs. I 7'",
+"[ … {D}In-na-]ra-u-wa-an-t[e-e]š [ … ]"
+]
+],
+"tr": "Und zusammen mit dir mögen die Innarawanteš-Dämonen kommen,",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§7",
+"hl": "",
+"master": "ēšḫanuwanta kuiēš wēššanta",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 37",
+"e-eš-ḫa-[nu-wa-an]-ta ku-e-eš ú-e-eš-ša-an-ta"
+],
+[
+"?",
+"Vs. I 30'",
+"e-eš-ḫa-nu-wa-an-ta ku-i-e-eš ú-e-eš-ta-ta"
+],
+[
+"?",
+"Vs. I 8'",
+"[ … wa-aš-ša]-an ḫar-ká[n-zi]"
+]
+],
+"tr": "welche blutrote (Sachen) tragen,",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§7",
+"hl": "",
+"master": "{LÚ.MEŠ}lūlaḫiaš=šan ḫupruš kuiēš išḫiantiš",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 38",
+"[{LÚ.]}MEŠlu-u-la-ḫi-ia-a[š-ša-a]n ḫu-up-ru-uš ku-i-e-eš iš-ḫi-ia-an-ti-iš ¬¬¬"
+],
+[
+"?",
+"Vs. I 31'",
+"{LÚ.MEŠ}lu-u-la-ḫi-ia-aš-ša-an ḫu-up-ru-uš ku-i-e-eš iš-ḫi-ia-an-ti-iš ¬¬¬"
+],
+[
+"?",
+"Vs. I 9'",
+"[ … ku-i-e-e]š i[š-ḫi-ia-an-ti-iš ]"
+]
+],
+"tr": "welche umwunden sind mit Mänteln der Bergbewohner.“",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§8",
+"hl": "",
+"master": "IŠTU GÍR-iaš=šan kuiēš išḫuzziateš",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 39",
+"IŠ-TU GÍR-ia-aš-ša-an [ku-i-]⸢e⸣-eš iš-ḫu-uz-zi-ia-te-eš17"
+],
+[
+"?",
+"Vs. I 32'",
+"IŠ-TU GÍR-ia-aš-ša-an ku-i-e-eš iš-ḫu-uz-zi-ia-an-te-eš"
+]
+],
+"tr": "„Welche mit einem Dolch umgürtet sind,",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§8",
+"hl": "",
+"master": "{GIŠ}BAN{ḪI.A}-aš=šan kuiēš ḫūittiyanta",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 40",
+"{GIŠ}BAN{ḪI.A}-aš-ša-an ku-⸢i⸣-[e-eš] ḫu-u-it-ti-ia-an-ta"
+],
+[
+"?",
+"Vs. I 33'",
+"{GIŠ}BAN{ḪI.A}-aš-ša-an ku-i-e-eš ḫu-it-ti-ia-an-ta"
+]
+],
+"tr": "welche Bögen gespannt haben",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§8",
+"hl": "",
+"master": "{GIŠ}GAG.Ú.TAG.GA{ḪI.A}=ia ḫarkanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 41",
+"{GIŠ}GAG.Ú.TAG{ḪI.A}-ia [ḫar-ká]n-zi"
+],
+[
+"?",
+"Vs. I 33'",
+"{GIŠ}GAG.Ú.TAG.GA{ḪI.A}-ia ḫar-kán-zi"
+]
+],
+"tr": "und Pfeile halten,",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§8",
+"hl": "",
+"master": "nu uwatten",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 41",
+"nu ú-wa-at-tén"
+],
+[
+"?",
+"Vs. I 34'",
+"nu ú-wa-at-tén"
+]
+],
+"tr": "kommt",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§8",
+"hl": "",
+"master": "nu ēzzatten",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 41",
+"nu e-ez-za-⸢at⸣-tén"
+],
+[
+"?",
+"Vs. I 34'",
+"nu e-ez-za-at-tén"
+]
+],
+"tr": "und esst!",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§8",
+"hl": "",
+"master": "nu likuwanni",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 42",
+"nu li-ku-wa-an-ni"
+],
+[
+"?",
+"Vs. I 34'",
+"nu li-ku-wa-an-ni"
+]
+],
+"tr": "Nun werden wir schwören.“",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§8",
+"hl": "",
+"master": "mān memiyauwanzi zinizzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 42",
+"m[a-a-an me-m]i-ia-u-wa-an-zi zi-ni-iz-zi"
+],
+[
+"?",
+"Vs. I 35'",
+"ma-a-an me-mi-ia-u-wa-zi zi-ni!-iz-zi"
+]
+],
+"tr": "Wenn er zu sprechen aufhört,",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§8",
+"hl": "",
+"master": "n=uš=šan PAŠŠU ZABAR ANA {GIŠ}BANŠUR katta dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 43",
+"nu-uš-ša-an PA-A-AŠ-Š[U … ] {GIŠ}BANŠUR kat-ta da-a-i"
+],
+[
+"?",
+"Vs. I 35'",
+"nu-uš-ša-an PA-AŠ-ŠU ZABAR A-NA {GIŠ}BANŠUR kat-ta da-a-i"
+]
+],
+"tr": "legt er die bronzenen Äxte auf den Tisch nieder.",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§8",
+"hl": "",
+"master": "nu MÁŠ.GAL ḫattanta",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 44",
+"nu MÁŠ.GAL [ḫa-at-ta-an]-ta ¬¬¬"
+],
+[
+"?",
+"Vs. I 36'",
+"nu MÁŠ.GAL ḫa-at-ta-an-ta ¬¬¬"
+],
+[
+"?",
+"x+1",
+"[ … ] ¬¬¬"
+]
+],
+"tr": "Man sticht den Ziegenbock ab.",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§9",
+"hl": "",
+"master": "nu ēšḫar dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 45",
+"nu e-eš-ḫar da-a-i"
+],
+[
+"?",
+"Vs. I 37'",
+"nu iš-ḫar da-a-i"
+]
+],
+"tr": "Er nimmt das Blut.",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§9",
+"hl": "",
+"master": "nu {GI}A.DA.GUR",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 45",
+"[ … ]"
+],
+[
+"?",
+"Vs. I 37'",
+"nu {GI}A.DA.GUR"
+],
+[
+"?",
+"2'",
+"nu {GI}TA.GUR"
+]
+],
+"tr": "Den Trinkhalm,",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§9",
+"hl": "",
+"master": "kuiš ANA {DUG}KA.GAG tarnanza",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 45",
+"[ … {DUG}K]A.GAG tar-na-an-za"
+],
+[
+"?",
+"Vs. I 37'",
+"ku-iš A-NA {DUG}KA.GAG tar-na-an-za"
+],
+[
+"?",
+"2'",
+"k[u-iš … ]"
+]
+],
+"tr": "welcher in das Trinkgefäß hineingelassen ist,",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§9",
+"hl": "",
+"master": "n=an ēšḫanta iškiaizzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 46",
+"na-a[n … ]"
+],
+[
+"?",
+"Vs. I 38'",
+"na-an e-eš-ḫa-an-ta iš-ki-ia-iz-zi"
+],
+[
+"?",
+"3'",
+"[ … ḫ]a-an-ti-it i-iš-ki-iz-[zi ]"
+]
+],
+"tr": "bestreicht er mit dem Blut.",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§9",
+"hl": "",
+"master": "nu {UZU}NÍG.GIG {UZU}ŠÀ ḫūišu udanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 47",
+"nu {UZU}NÍG.GIG [ … ú-da-an]-zi"
+],
+[
+"?",
+"Vs. I 38'",
+"{UZU}NÍG.GIG {UZU}ŠÀ ḫu-u-i-šu ú-da-an-zi"
+],
+[
+"?",
+"4'",
+"[ … ú-da-an-z]i"
+]
+],
+"tr": "Man bringt die Leber und das rohe Herz.",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§9",
+"hl": "",
+"master": "n=at EN É-TIM ANA DINGIR-LIM parā ēpzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 48",
+"na-at EN [ … e-ep-z]i"
+],
+[
+"?",
+"Vs. I 39'",
+"na-at A-NA EN É-TIM A-NA DINGIR-LIM pa-ra-a e-ep-zi"
+],
+[
+"?",
+"4'",
+"na-at BE-EL [É-TIM … ]"
+]
+],
+"tr": "Und der Herr des Hauses hält es dem Gott hin.",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§9",
+"hl": "",
+"master": "namma=kan wāki",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 49",
+"nam-ma-kán[ … ]"
+],
+[
+"?",
+"Vs. I 40'",
+"nam-ma-kán wa-a-ki"
+],
+[
+"?",
+"5'",
+"nam-ma-kán w[a-a-ki]"
+]
+],
+"tr": "Dann nimmt er davon einen Bissen.",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§9",
+"hl": "",
+"master": "ḫimman īyanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 49",
+"[ … ]"
+],
+[
+"?",
+"Vs. I 40'",
+"ḫi-im-ma-an i-ia-an-zi"
+]
+],
+"tr": "Man macht eine Nachbildung (d.h. man imitiert ihn).",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§9",
+"hl": "",
+"master": "ANA {GI}A.DA.GUR-iaš=šan pūrin dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 50",
+"A-NA {GI}[ … ]"
+],
+[
+"?",
+"Vs. I 41'",
+"A-NA {GI}A.DA.GUR-ia-aš-ša-an pu-u-ri-in da-a-i"
+],
+[
+"?",
+"6'",
+"[ … {GI}]TA.GUR-ia-aš-ša-a[n … ]"
+]
+],
+"tr": "Er setzt die Lippe an den Trinkhalm,",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§9",
+"hl": "",
+"master": "nu pāši",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 51",
+"nu ⸢pa-a⸣-[ši]"
+],
+[
+"?",
+"Vs. I 42'",
+"nu pa-a-ši"
+]
+],
+"tr": "nimmt einen Schluck",
+"trlang": "DE"
+},
+{
+"n": "59",
+"sec": "§9",
+"hl": "",
+"master": "nu kiššan memāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 51",
+"[ … ] ¬¬¬"
+],
+[
+"?",
+"Vs. I 42'",
+"nu ki-iš-ša-an me-ma-a-i ¬¬¬"
+],
+[
+"?",
+"7'",
+"[ … ]ki-iš-ša-an me-[ma-i]"
+]
+],
+"tr": "und spricht folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "60",
+"sec": "§10",
+"hl": "",
+"master": "kāša {D}AMAR.UTU {D}Innarauwantešš=a lengauen",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 43'",
+"ka-a-ša {D}AMAR.UTU {D}In-na-ra-u-wa-an-te-eš-ša le-en-ga-u-en ¬¬¬"
+],
+[
+"?",
+"8'",
+"[ … {D}I]n-na-ra-u-wa-an-t[i-eš-ša … ]"
+],
+[
+"?",
+"Rs. IV 1'",
+"[ … ]x i? x[ … ] ¬¬¬ [ … li-i]n-ku-u-en"
+]
+],
+"tr": "„Seht, Šanta und Innarawanteš-Dämonen: wir haben geschworen!“",
+"trlang": "DE"
+},
+{
+"n": "61",
+"sec": "§11",
+"hl": "",
+"master": "n=ašta IŠTU {UZU}NÍG.GIG ḫūišawaz wākuēn",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 44'",
+"na-aš-ta IŠ-TU {UZU}NÍG.GIG ḫu-u-i-ša-wa-az wa-a-ku-e-en"
+],
+[
+"?",
+"Rs. IV 2'",
+"n[a?-aš-t]a [ … ]"
+]
+],
+"tr": "„Wir haben von der rohen Leber abgebissen,",
+"trlang": "DE"
+},
+{
+"n": "62",
+"sec": "§11",
+"hl": "",
+"master": "1-za=ma=kan {GI}A.DA.GUR-az ekuēn",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 45'",
+"1-za-ma-kán {GI}A.DA.GUR-az e-ku-e-en"
+],
+[
+"?",
+"Rs. IV 3'",
+"[ … -a]z e-ku-u-en"
+]
+],
+"tr": "von einem einzigen Trinkhalm getrunken!",
+"trlang": "DE"
+},
+{
+"n": "63",
+"sec": "§11",
+"hl": "",
+"master": "nu=mu=ššan namma {D}AMAR.UTU {D}Innarauwantešš=a KÁ=IA lē tiyatteni",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 45'",
+"nu-mu-uš-ša-an nam-ma {D}AMAR.UTU {D}In-na-ra-u-wa-an-te-eš-ša KÁ-IA le-e ti-ia-⸢at⸣-te- ni"
+],
+[
+"?",
+"Rs. IV 3'",
+"nu-mu-uš-ša-an [ … ]-IA le-e ti-ia-at-te-ni"
+]
+],
+"tr": "Oh Šanta und Innarawanteš-Dämonen: ihr sollt nicht mehr in meine Tür eintreten!“",
+"trlang": "DE"
+},
+{
+"n": "64",
+"sec": "§11",
+"hl": "",
+"master": "nu {UZU}NÍG.GIG {UZU}ŠÀ IŠTU IZI zanuwanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 47'",
+"nu {UZU}NÍG.GIG {UZU}ŠÀ IŠ-TU IZI za-nu-wa-an-zi"
+],
+[
+"?",
+"Rs. IV 5'",
+"[ … -z]i"
+]
+],
+"tr": "Dann kocht man Leber und Herz auf dem Feuer,",
+"trlang": "DE"
+},
+{
+"n": "65",
+"sec": "§11",
+"hl": "",
+"master": "MÁŠ.GAL=ma=kan ḫūmantan pittalwan markanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 48'",
+"MÁŠ.GA[L-k]án ḫu-u-ma-an-ta-an pít-tal-wa-an mar-kán-zi ¬¬¬"
+],
+[
+"?",
+"Rs. IV 5'",
+"MÁŠ.GAL-ma-kán ḫu-u-ma-an-⸢ta-an⸣ [ … ]"
+]
+],
+"tr": "den ganzen (und) ausgenommenen Ziegenbock aber zerschneidet man.",
+"trlang": "DE"
+},
+{
+"n": "66",
+"sec": "§12",
+"hl": "",
+"master": "nu=ššan maḫḫan {UZU}Ì ari",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 49'",
+"nu-uš-ša-an ma-aḫ-ḫa-an {UZU}Ì a-ri"
+],
+[
+"?",
+"Rs. IV 6'",
+"[ … {UZ]}UÌ a-ri"
+]
+],
+"tr": "Und wenn das Fett austritt,",
+"trlang": "DE"
+},
+{
+"n": "67",
+"sec": "§12",
+"hl": "",
+"master": "nu {UZU}NÍG.GIG {UZU}ŠÀ UZU=ia ḫūman ANA DINGIR-LIM parā udanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 49'",
+"nu {UZU}NÍG.GIG {UZU}ŠÀ UZU-ia ḫu-u-ma-an A-NA DINGIR-LIM pa-ra-a ú-da-an-zi"
+],
+[
+"?",
+"Rs. IV 6'",
+"nu {UZU}NÍG.GIG ⸢{UZU}ŠÀ⸣ [ … ú-da-a]n-zi"
+]
+],
+"tr": "dann bringt man Leber, Herz und das ganze Fleisch zum Gott hinaus.",
+"trlang": "DE"
+},
+{
+"n": "68",
+"sec": "§12",
+"hl": "",
+"master": "katti=šši=ma=šši 2-ŠU 9 NINDA.GUR4.RA ŠA ZÌ.DA ZÍZ ½ UPNI udanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 51'",
+"kat-⸢ti⸣-iš-<ši>-ma-aš-ši 2-ŠU 9 NINDA.GUR4.RA ŠA ZÌ.DA ZÍZ ½ UP-NI ú-da-an-zi"
+],
+[
+"?",
+"Rs. IV 7'",
+"kat-ti-iš-ši-ma-aš-ši [ … 1/]2 UP-NI ú-da-an-zi ¬¬¬"
+]
+],
+"tr": "Mit diesem bringt man ihm zweimal 9 Dickbrote von einer halben Handvoll Gerstenmehl.",
+"trlang": "DE"
+},
+{
+"n": "69",
+"sec": "§12",
+"hl": "",
+"master": "nu 9 NINDA.GUR4.RA paršia",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 52'",
+"nu 9 NINDA.GUR4.RA pár-ši-ia"
+]
+],
+"tr": "Er zerbricht die 9 Dickbrote.",
+"trlang": "DE"
+},
+{
+"n": "70",
+"sec": "§12",
+"hl": "",
+"master": "šer=a=ššan {UZU}NÍG.GIG {UZU}ŠÀ zikkanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 52'",
+"še-er-aš-ša-an {UZU}NÍG.GIG {UZU}ŠÀ zi-ik-kán-zi"
+],
+[
+"?",
+"Rs. IV 9'",
+"[ … {UZ]}UNÍG.⸢GIG⸣{ḪI.A} {UZU}⸢ŠÀ⸣ [z]i-ik-ki-iz-z[i]"
+]
+],
+"tr": "Darauf verteilt man Leber (und) Herz.",
+"trlang": "DE"
+},
+{
+"n": "71",
+"sec": "§12",
+"hl": "",
+"master": "n=at=šan ANA {GIŠ}BANŠUR EGIR-pa dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 53'",
+"na-at-ša-an A-NA {GIŠ}BANŠUR EGIR-pa da-a-i"
+],
+[
+"?",
+"Rs. IV 10'",
+"[ … -]⸢i⸣"
+]
+],
+"tr": "Er legt sie auf den Tisch zurück",
+"trlang": "DE"
+},
+{
+"n": "72",
+"sec": "§12",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. I 54'",
+"nu ki-iš-ša-an me-ma-i"
+],
+[
+"?",
+"Rs. IV 10'",
+"⸢nu⸣ ki-iš-⸢ša⸣-an me-⸢ma-i⸣"
+]
+],
+"tr": "und spricht folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "73",
+"sec": "§12",
+"hl": "",
+"master": "šer katta nepišaš {D}UTU-uš azziki",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 1",
+"[ … {D}UTU]-uš a[z-zi-i]k-ki"
+],
+[
+"?",
+"Vs. I 54'",
+"še-er kat-ta ne-pí-ša-aš {D}UTU-uš az-zi-ki"
+],
+[
+"?",
+"Rs. IV 10'",
+"še-er kat-⸢ta⸣ [ … ]"
+]
+],
+"tr": "„Oh Sonnengott des Himmels! Oben (und) unten iss!",
+"trlang": "DE"
+},
+{
+"n": "74",
+"sec": "§12",
+"hl": "",
+"master": "É-aš addaš DINGIR{MEŠ} azzikandu",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 2",
+"É-aš ad-da-aš DINGIR{MEŠ} az-zi-kán-du"
+],
+[
+"?",
+"Vs. I 55'",
+"É-aš at-ta-aš DINGIR{MEŠ} az-zi-kán-du"
+],
+[
+"?",
+"Rs. IV 11'",
+"[ … a]t-ta-aš DINGIR!{MEŠ}! ⸢az⸣-[zi]-kán-du"
+]
+],
+"tr": "Mögen die Götter des Vaters d(ies)es Hauses essen!",
+"trlang": "DE"
+},
+{
+"n": "75",
+"sec": "§12",
+"hl": "",
+"master": "LIM DINGIR{MEŠ} azzikandu",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 2",
+"LI-IM DINGIR{MEŠ} az-zi-kán-du ¬¬¬"
+],
+[
+"?",
+"Vs. I 56'",
+"LI-IM DINGIR{MEŠ} az-zi-ik-kán-du ¬¬¬"
+],
+[
+"?",
+"Rs. IV 12'",
+"[ … az-z]i-kán-du ¬¬¬"
+]
+],
+"tr": "Mögen die tausend Götter essen!“",
+"trlang": "DE"
+},
+{
+"n": "78",
+"sec": "§13",
+"hl": "",
+"master": "nu=za kēdani lingai kutruēš ēšten",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 4",
+"nu-za ke-e-da-ni li-in-ga-i ku-ut-ru-e-eš e-eš-tén"
+],
+[
+"?",
+"Vs. I 57'",
+"nu-za ke-e-da-ni le-en-ga-i ku-ut-ru-e-ni-eš e-eš-tén"
+],
+[
+"?",
+"Rs. IV 13'",
+"[ … ]-eš e-eš-tén"
+]
+],
+"tr": "„Seid ihr die Zeugen für diesen Eid!“",
+"trlang": "DE"
+},
+{
+"n": "79",
+"sec": "§13",
+"hl": "",
+"master": "nu EGIR-anda GEŠTIN 9=ŠU šipanti PĀNĪ {GIŠ}BANŠUR {D}Innarauwandaš",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 5",
+"nu EGIR-an-da GEŠTIN 9-ŠU ši-pa-an-ti PA-NI {GIŠ}BANŠUR {D}In-na-ra-ú-wa-an-da-aš"
+],
+[
+"?",
+"Vs. I 58'",
+"nu EGIR-an-da GEŠTIN 9-ŠU ši-pa-an-ti PA-NI {GIŠ}BANŠUR {D}In-na-ra-u-wa-an-da-aš"
+],
+[
+"?",
+"Rs. IV 13'",
+"nu ⸢EGIR⸣-a[n … ] x [ … ] [ … {GIŠ}BAN]ŠUR {D}⸢in-na-ra-ú⸣-[wa-an-da-aš]"
+]
+],
+"tr": "Anschließend libiert er neunmal Wein vor dem Tisch der Innarawanteš-Dämonen.",
+"trlang": "DE"
+},
+{
+"n": "80",
+"sec": "§13",
+"hl": "",
+"master": "n=uš=šan {UZU}ZAG.UDU {UZU}GABA=ia dāi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 6",
+"nu-uš-ša-an {UZU}ZAG.UDU {UZU}GABA-ia da-a-i"
+],
+[
+"?",
+"Vs. I 59'",
+"nu-uš-ša-an {UZU}ZAG.UDU {UZU}GABA-ia [d]a-a-i"
+],
+[
+"?",
+"Rs. IV 14'",
+"[ … ] [ … ]"
+]
+],
+"tr": "Und Schulter und Brust nimmt er",
+"trlang": "DE"
+},
+{
+"n": "81",
+"sec": "§13",
+"hl": "",
+"master": "nu 9-at NINDA.GUR4.RA arḫa parši",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 7",
+"nu 9-at NINDA.GUR4.RA{ḪI.A} ar-ḫa pa-ar-ši ¬¬¬"
+],
+[
+"?",
+"Vs. I 60'",
+"nu 9-at NINDA.GUR4.RA ar-ḫa pa-ar-ši ¬¬¬"
+],
+[
+"?",
+"Rs. IV 15'",
+"[ … ] ⸢9?⸣ NINDA.GUR4.[RA … ] ¬¬¬"
+]
+],
+"tr": "und 9 Dickbrote zerbröckelt er.",
+"trlang": "DE"
+},
+{
+"n": "82",
+"sec": "§14",
+"hl": "",
+"master": "n=at=šan {GIŠ}laḫḫuri šuḫḫai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 8",
+"na-at-ša-an {GIŠ}la-aḫ-ḫu-ri šu-uḫ-ḫa-i"
+],
+[
+"?",
+"Rs. IV 16'",
+"[ … ]-an {G[}IŠ … ]"
+]
+],
+"tr": "Auf den Opfertisch schüttet er sie.",
+"trlang": "DE"
+},
+{
+"n": "83",
+"sec": "§14",
+"hl": "",
+"master": "nu menaḫḫanda GEŠTIN laḫḫūwai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 8",
+"nu me-na-aḫ-ḫa-an-da GEŠTIN la-aḫ-ḫu-u-wa-i"
+]
+],
+"tr": "Und gegenüber schüttet er Wein aus.",
+"trlang": "DE"
+},
+{
+"n": "84",
+"sec": "§14",
+"hl": "",
+"master": "nu 8 DUMU{MEŠ}.NITA uwadanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 9",
+"nu 8 DUMU{MEŠ}.NITA ú-wa-da-an-zi"
+]
+],
+"tr": "8 Knaben bringt man,",
+"trlang": "DE"
+},
+{
+"n": "85",
+"sec": "§14",
+"hl": "",
+"master": "MUNUS-niš=šan kuiēš nāui pānzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 10",
+"MUNUS-ni-iš-ša-an ku-i-e-eš na-a-ú-i pa-a-an-zi"
+]
+],
+"tr": "welche noch nicht zu einer Frau gegangen sind.",
+"trlang": "DE"
+},
+{
+"n": "86",
+"sec": "§14",
+"hl": "",
+"master": "nu ANA 1 DUMU.NITA KUŠ MÁŠ.GAL waššianzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 11",
+"nu A-NA 1 DUMU.NITA KUŠ MÁŠ.GAL wa-aš-ši-ia-an-zi"
+]
+],
+"tr": "Einen Knaben bekleidet man mit dem Fell eines Ziegenbockes.",
+"trlang": "DE"
+},
+{
+"n": "87",
+"sec": "§14",
+"hl": "",
+"master": "nu peran apāš īatta",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 11",
+"nu pé-ra-an a-pa-a-aš i-ia-[a]t-⸢ta⸣"
+]
+],
+"tr": "Jener schreitet voran",
+"trlang": "DE"
+},
+{
+"n": "88",
+"sec": "§14",
+"hl": "",
+"master": "nu UR.BAR.RA-ili ḫalziššai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 12",
+"nu UR.BAR.RA-i-li ḫal-zi-iš-ša-i"
+]
+],
+"tr": "und ruft wie ein Wolf immer wieder.",
+"trlang": "DE"
+},
+{
+"n": "89",
+"sec": "§14",
+"hl": "",
+"master": "nu {GIŠ}B[ANŠUR{ḪI.]}A-uš waḫnuanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 13",
+"nu {GIŠ}B[ANŠUR{ḪI.]}⸢A⸣-uš wa-aḫ-nu-an-zi"
+]
+],
+"tr": "Dann wendet man die T[isch]e",
+"trlang": "DE"
+},
+{
+"n": "90",
+"sec": "§14",
+"hl": "",
+"master": "nu {UZU}ZAG.UDU {UZU}GABA arḫa ad[an]zi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 13",
+"nu {UZU}ZAG.UDU {UZU}GABA ar-ḫa ⸢a⸣-d[a-an]-zi ¬¬¬"
+]
+],
+"tr": "und is[s]t Schulter (und) Brust auf.",
+"trlang": "DE"
+},
+{
+"n": "91",
+"sec": "§15",
+"hl": "",
+"master": "adanna=ma [ … ] āššu",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 15",
+"a-da-an-na-ma x[ … ]x a-aš-su"
+]
+],
+"tr": "Zum Essen [ sind …-Stücke] gut.",
+"trlang": "DE"
+},
+{
+"n": "92",
+"sec": "§15",
+"hl": "",
+"master": "nu QĀTAMMA udai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 15",
+"nu QA-TAM-MA ú-da-i"
+]
+],
+"tr": "Und ebenso bringt er.",
+"trlang": "DE"
+},
+{
+"n": "93",
+"sec": "§15",
+"hl": "",
+"master": "nu {UZU}[NÍG.GIG {UZU}ŠÀ a]rḫa adanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 16",
+"nu {UZU}[NÍG.GIG {UZU}ŠÀ a]r-⸢ḫa⸣ a-da-an-zi"
+]
+],
+"tr": "Und [Leber und Herz] isst man",
+"trlang": "DE"
+},
+{
+"n": "94",
+"sec": "§15",
+"hl": "",
+"master": "akuwanzi=ia [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 17",
+"a-ku-wa-an-zi-ia x x x x [ … ]"
+]
+],
+"tr": "und man trinkt [ … ].",
+"trlang": "DE"
+},
+{
+"n": "95",
+"sec": "§15",
+"hl": "",
+"master": "nu {DUG}KA.GAG=ia akuw[anzi ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 18",
+"nu {DUG}KA.GAG-ia a-ku-w[a-an-zi ] ¬¬¬"
+]
+],
+"tr": "Und das (Getränk des) Biergefäß(es) trin[kt man.]",
+"trlang": "DE"
+},
+{
+"n": "96",
+"sec": "§16",
+"hl": "",
+"master": "nu=za BĒL É-TIM {GIŠ}šuruḫḫaš {GIŠ}GIDRU-an [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 19",
+"nu-za BE-EL É-TIM {GIŠ}šu-ru-uḫ-ḫa-aš {GIŠ}GIDRU-an [ … ]"
+]
+],
+"tr": "Und der Herr des Hauses [hält?] einen Stab aus šuruḫḫa-Holz.",
+"trlang": "DE"
+},
+{
+"n": "97",
+"sec": "§16",
+"hl": "",
+"master": "n=aš=kan ANA KÁ anda tiazi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 20",
+"na-aš-kán A-NA KÁ an-da ti-ia-zi"
+]
+],
+"tr": "Und er tritt in das Tor hinein",
+"trlang": "DE"
+},
+{
+"n": "98",
+"sec": "§16",
+"hl": "",
+"master": "nu luwili kiššan ḫukkiškizzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 20",
+"nu lu-ú-i-⸢li⸣ ki-iš-ša-an ḫu-uk-ki-iš-ki-iz-zi ¬¬¬"
+]
+],
+"tr": "und beschwört auf Luwisch folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "99",
+"sec": "§17",
+"hl": "",
+"master": "{D}Šantaš LUGAL-uš {D}Annarummienzi ašḫanuwanta kuinzi waššantari",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 22",
+"{D}Ša-an-ta-aš LUGAL-uš {D}An-na-ru-um-mi-en-zi aš-ḫa-nu-wa-an-ta ku-in-zi wa-aš-ša-an-ta-ri"
+],
+[
+"?",
+"Rs. IV 1'",
+"[ … -t]a?-ri"
+]
+],
+"tr": "„König Šanta, Annarumenzi-Götter, welche Blutrotes (als Kleidung) tragen,",
+"trlang": "DE"
+},
+{
+"n": "100",
+"sec": "§17",
+"hl": "",
+"master": "{D}Lūlaḫinzaštar ḫūpparaza kuinzi ḫišḫiyanti",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 24",
+"{D}Lu-u-la-ḫi-in-za-aš-tar ḫu-u-up-pa-ra<-an>-za ku-in-zi ḫi-iš-ḫi-ia-an-ti ¬¬¬"
+]
+],
+"tr": "Lūlaḫi-Gottheiten, welche Mäntel umbinden.“",
+"trlang": "DE"
+},
+{
+"n": "101",
+"sec": "§18",
+"hl": "",
+"master": "pā=tar āppa zaštanza aštummantanza=ta attuwalaḫiti niš dādduwar",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 25",
+"pa-a-tar a-ap-pa za-aš-ta-an-za aš-tu-um-ma-an-ta-an-za-ta at-tu-wa-la-ḫi-ti ni-iš da-a-ad-du-wa-ar"
+],
+[
+"?",
+"Vs. II 1'",
+"⸢pa-a⸣-[tar … ] at-tu-wa-l[a-ḫi-ti … ]"
+]
+],
+"tr": "„Ihr sollt nicht wieder im Bösen zu diesem Tor hintreten.",
+"trlang": "DE"
+},
+{
+"n": "102",
+"sec": "§18",
+"hl": "",
+"master": "āzzaštan UDU-inza GU4-inza",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 26",
+"a-az-za-aš-ta-an UDU-in-za GU4-in-za"
+],
+[
+"?",
+"Vs. II 2'",
+"[ … ] UDU-in-za GU4-in-za"
+]
+],
+"tr": "Esst Schafe, Rinder!",
+"trlang": "DE"
+},
+{
+"n": "103",
+"sec": "§18",
+"hl": "",
+"master": "DUMU.NAM.LÚ.U19.LU-in zaganin dūinin niš aztūwari",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 27",
+"DUMU.NAM.<LÚ>.U19.LU-in za-ga-ni-in du-ú-i-ni-in ni-iš az-tu-u-wa-ri ¬¬¬"
+],
+[
+"?",
+"Vs. II 3'",
+"D[UMU.NAM.LÚ.U19.LU-in … ] ni-iš az-tu-u-wa-[ … ] ¬¬¬"
+],
+[
+"?",
+"Rs. IV 1'",
+"[ … ] x x [ … ] [ … -r]i ¬¬¬"
+]
+],
+"tr": "Einen Menschen, zaganin(,) der zur Erde gehört, esst ihr nicht.“",
+"trlang": "DE"
+},
+{
+"n": "104",
+"sec": "§19",
+"hl": "",
+"master": "NINDA.GUR4.RA paršia",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 29",
+"NINDA.GUR4.RA pár-ši-ia"
+],
+[
+"?",
+"Vs. II 5'",
+"NINDA.GUR4.RA pár-ši-ia"
+],
+[
+"?",
+"Vs. II 1'",
+"[NINDA.GUR4.R]A [ … ]"
+]
+],
+"tr": "Ein Dickbrot zerbricht er",
+"trlang": "DE"
+},
+{
+"n": "105",
+"sec": "§19",
+"hl": "",
+"master": "n=ašta luwili anda kiššan memai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 29",
+"na-aš-ta lu-ú-i-li an-da ki-iš-ša-an me-ma-i ¬¬¬"
+],
+[
+"?",
+"Vs. II 5'",
+"na-aš-ta lu-⸢ú⸣-[i-li … ] ¬¬¬"
+],
+[
+"?",
+"Vs. II 1'",
+"[ … ] ⸢an⸣-⸢da⸣ ki-[iš-ša-an … ] ¬¬¬"
+],
+[
+"?",
+"Rs. IV 3'",
+"[ … me-]ma-i ¬¬¬"
+]
+],
+"tr": "und spricht dabei folgendermaßen auf Luwisch:",
+"trlang": "DE"
+},
+{
+"n": "106",
+"sec": "§20",
+"hl": "",
+"master": "urazzaš {D}UTU-az tatinzi DINGIR{MEŠ}-inzi {D}É.A-aš=ḫa",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 30",
+"u-ra-az {D}UTU-az ta-ti-in-zi DINGIR{MEŠ}-in-zi {D}É.A-aš-ḫa"
+],
+[
+"?",
+"Vs. II 6'",
+"u-ra-az {D}UTU-az ta-ti-in-zi DINGIR{MEŠ}-[in-zi … ]"
+],
+[
+"?",
+"Vs. II 3'",
+"⸢ú⸣-[ra]-za-aš {⸢D⸣}[ … ] {⸢D}É⸣.A-aš-ḫa"
+]
+],
+"tr": "„Großer Sonnengott, Väter-Götter und Ea!",
+"trlang": "DE"
+},
+{
+"n": "107",
+"sec": "§20",
+"hl": "",
+"master": "parnanza=ta kuwatti anda ḫūinaimman lalanti",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 31",
+"pár-na-an-za-ta ku-wa-at-ti an-da ḫu-u-i-na-i-<im->ma-an la-la-an-ti"
+],
+[
+"?",
+"Vs. II 7'",
+"⸢pár?⸣-na-an-za-aš-ta ku-wa-at-ti an-da ḫu-u-⸢i-na⸣-[im]- m[a-a]n la-la-an-ti"
+],
+[
+"?",
+"Vs. II 4'",
+"[ … ] ḫu-u-i-na-[im-ma-an … ]"
+],
+[
+"?",
+"Rs. IV 4'",
+"[ … -n]a-an-za-at-t[a] [ … ]"
+]
+],
+"tr": "In den Häusern,von denen sie drinnen ḫuinaman nehmen,",
+"trlang": "DE"
+},
+{
+"n": "108",
+"sec": "§20",
+"hl": "",
+"master": "pā uzaš adaritan",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 32",
+"pa-a u-za-aš a-da-ri-ta-an ¬¬¬"
+],
+[
+"?",
+"Vs. II 8'",
+"pa-a u-za-aš a-ta-ri-ta-an ¬¬¬"
+],
+[
+"?",
+"Vs. II 6'",
+"x x [ … ]"
+],
+[
+"?",
+"Rs. IV 5'",
+"[ … ] ⸢ú?⸣-za-a-aš a-da-ri-da-a[n] ¬¬¬"
+]
+],
+"tr": "sollt ihr euch speisen!“",
+"trlang": "DE"
+},
+{
+"n": "109",
+"sec": "§21",
+"hl": "",
+"master": "{D}É.A-aš=wa ḫūpalziyatiyaza ḫaršanza apan šātta",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 33",
+"{D}É.A-aš-wa ḫu-u-pal-zi-ia-ti-ia-za ḫar-ša-an-za a-pa-an ša-a-at-ta ¬¬¬"
+],
+[
+"?",
+"Vs. II 9'",
+"{D}A.A-aš-wa ḫu-u-pal-zi-ia-ti-ia-za ḫar-ša-an-za a-pa-an-⸢ša-at-ta⸣ ¬¬¬"
+],
+[
+"?",
+"Rs. IV 6'",
+"[ … -]x-an ša-at-ta ¬¬¬"
+]
+],
+"tr": "„Ea ließ ḫūpalziatiyaza ḫaršanza wieder los.“",
+"trlang": "DE"
+},
+{
+"n": "110",
+"sec": "§22",
+"hl": "",
+"master": "nu SÍSKUR UNŪTE{MEŠ} šarā danzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 35",
+"nu SÍSKUR Ú-NU-TE{MEŠ} ša-ra-a da-an-zi"
+],
+[
+"?",
+"Vs. II 10'",
+"nu SÍSKUR Ú-NU-TE{MEŠ} ša-ra-a da-an-zi"
+],
+[
+"?",
+"Rs. IV 7'",
+"[ … ]"
+]
+],
+"tr": "Und die Opfergerätschaften nimmt man auf.",
+"trlang": "DE"
+},
+{
+"n": "111",
+"sec": "§22",
+"hl": "",
+"master": "{GIŠ}IG-ann=a ḫatki",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 35",
+"{GIŠ}IG-an-na ḫa-at-ki"
+],
+[
+"?",
+"Vs. II 10'",
+"{GIŠ}IG-an-na ḫa-at-ki!"
+],
+[
+"?",
+"Rs. IV 7'",
+"[ … ] ḫa-at-ki"
+]
+],
+"tr": "Die Tür schließt er",
+"trlang": "DE"
+},
+{
+"n": "112",
+"sec": "§22",
+"hl": "",
+"master": "n=at IŠTU Ì.DÙG.GA iškiaizzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 36",
+"na-at IŠ-TU Ì.DÙG.GA iš-ki-ia-iz-zi"
+],
+[
+"?",
+"Vs. II 11'",
+"na-at IŠ-TU Ì.DÙG.GA iš-ki-iz-zi"
+],
+[
+"?",
+"Rs. IV 8'",
+"[ … ]"
+]
+],
+"tr": "und bestreicht sie mit Feinöl.",
+"trlang": "DE"
+},
+{
+"n": "113",
+"sec": "§22",
+"hl": "",
+"master": "nu memai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 37",
+"nu me-ma-i ¬¬¬"
+],
+[
+"?",
+"Vs. II 11'",
+"nu me-ma-i ¬¬¬"
+],
+[
+"?",
+"Rs. IV 8'",
+"[ … m]e-ma-i ¬¬¬"
+]
+],
+"tr": "Er spricht:",
+"trlang": "DE"
+},
+{
+"n": "114",
+"sec": "§23",
+"hl": "",
+"master": "idalu=kan parā ištapdu",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 38",
+"i-da-lu-kán pa-ra-a iš-tap-du"
+],
+[
+"?",
+"Vs. II 12'",
+"i!-lu-kán ša-ra-a iš-tap-du"
+],
+[
+"?",
+"Rs. IV 9'",
+"[ … ]"
+]
+],
+"tr": "„Das Böse soll sie aussperren –",
+"trlang": "DE"
+},
+{
+"n": "115",
+"sec": "§23",
+"hl": "",
+"master": "āššu=wa=kan anda kurakdu",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 38",
+"a-aš-šu-wa-kán an-da kur-ak-du ¬¬¬"
+],
+[
+"?",
+"Vs. II 12'",
+"a-aš-šu-wa-kán an-da kur-ak-du ==="
+],
+[
+"?",
+"Rs. IV 9'",
+"[ … -ká]n an-da kur-ak-du ==="
+]
+],
+"tr": "das Gute soll sie darinnen bewahren!“",
+"trlang": "DE"
+},
+{
+"n": "116",
+"sec": "§24",
+"hl": "",
+"master": "1 IM.GÍD.DA QATI",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 39",
+"1 IM.GÍD.DA QA-TI"
+],
+[
+"?",
+"Vs. II 13'",
+"1 IM.GÍD.DA QA-TI"
+],
+[
+"?",
+"Rs. IV 10'",
+"[ … ] QA-TI (Tafelende)"
+]
+],
+"tr": "1 „Langtafel“; fertig:",
+"trlang": "DE"
+},
+{
+"n": "117",
+"sec": "§24",
+"hl": "",
+"master": "AWĀT {m}Zarpia {LÚ}A.ZU KUR {URU}Kizzuwatna",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 39",
+"⸢A⸣-WA-AT {m}Za-ar-pí-ia {LÚ}A.ZU KUR {URU}Ki-iz-zu-wa-at-na"
+],
+[
+"?",
+"Vs. II 13'",
+"A-WA-AT {m}Za-ar-pí-ia {LÚ}A.ZU KUR {URU}Ki-iz-zu!-wa-at-na"
+]
+],
+"tr": "Wort des Zarpiya, Arzt aus Kizzuwatna.",
+"trlang": "DE"
+},
+{
+"n": "118",
+"sec": "§24",
+"hl": "",
+"master": "mān MU{KAM}-za ḫarranza",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 40",
+"ma-a-an MU{KAM}-za ḫar-ra-an-za"
+],
+[
+"?",
+"Vs. II 14'",
+"ma-a-an MU-za ḫar-ra-a-an-za"
+]
+],
+"tr": "Wenn ein Jahr schlecht (ist),",
+"trlang": "DE"
+},
+{
+"n": "119",
+"sec": "§24",
+"hl": "",
+"master": "KUR-e anda akkiškittari",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 41",
+"KUR-e an-da ak-ki-iš-ki-it-ta-ri"
+],
+[
+"?",
+"Vs. II 14'",
+"KUR-e-kán an-da ak-ki-iš-ki!-it-ta-ri"
+]
+],
+"tr": "im Lande immer wieder Sterben herrscht,",
+"trlang": "DE"
+},
+{
+"n": "120",
+"sec": "§24",
+"hl": "",
+"master": "nu SÍSKUR kīluš kiššan šipanti",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 42",
+"nu SÍSKUR ki-i-lu-uš ki-iš-ša-an ši-pa-an-ti ==="
+],
+[
+"?",
+"Vs. II 15'",
+"nu SÍSKUR ki-i-lu-uš kiš-ša-an ši-pa-an-ti ==="
+]
+],
+"tr": "dann opfert er die kelu-Opfer folgendermaßen.",
+"trlang": "DE"
+}
+],
+"notes": {
+"§1:1": "Vgl. dazu zuletzt Hutter 2007, 400 mit Anm. 5 und Hinweisen auf weitere Literatur.",
+"§1:T1": "Vgl. zur Übersetzung Hutter 2007, 400, und HW2 Ḫ 265a.",
+"§2:2": "Vgl. dazu aber Hutter 2007, 401 Anm. 8.",
+"§2:3": "Ergänzung nach HED 4, 143: kariu]lli-ssit [?].",
+"§2:4": "Die Autographie zeigt EN.",
+"§2:5": "CHD Š 302a ergänzt: [SAG?].KI=ma ša-a-ša-aš.",
+"§2:6": "Über Rasur geschrieben. Es folgt vermutlich kein weiteres Wort.",
+"§2:T2": "Siehe zu dem Paragraphen Hutter 2007, 401. Vergleiche zu den Zeilen A Vs. I 5-8 HED 4, 143. CHD Š, 302a übersetzt weder ḫuppali, [...-u]lli noch ḫazziul.",
+"§2:T3": "Starke 1990, 323: „Fangnetz?“; Rieken 1999, 464, erwägt ein Kleidungsstück und übersetzt: „Es hat ein ḫ. aus Bronze.“",
+"§2:T4": "Aufgrund einer möglichen Ableitung von ḫat(t)-, ḫatta-, ḫazziya- „schlagen“ erwägt Rieken 1999, 464f. den Bedeutungsansatz einer Schlagwaffe oder eines behauenen Steins (mit Diskussion älterer Vorschläge), lässt es aber unübersetzt.",
+"§2:T5": "Zu šišai-/šešai- n. „Pranke, Tatze?“ siehe Rieken 1999, 74f.; cf. 464: „Seine Tatze? ist stark. Es ist die Tatze? eines Bären.“ Ebenso Hutter 2007, 401.",
+"§2:T6": "CHD Š, 302a ergänzt [SAG?.]KI=ma ša-a-ša-aš und übersetzt: „(Its) fore[head(?)], however, is (that) of a š.“ Rieken 1999, 464, beruft sich auf die Deutung von Collins 1990, 39-48, und übersetzt: „Es hängt dort aber eine Wildziege.“ Ebenso Hutter 2007, 401.",
+"§3:7": "Neben einer Verschreibung für {URU}ḫarnuwašilaš könnte auch eine Ableitung von išḫarwant- „blutrot“ oder išḫarnuwant- „blutig“ in Betracht gezogen werden; vgl. HED 2, 308-311; Haas 2003, 641.",
+"§3:8": "§-Strich om.",
+"§3:9": "Nach Kollation von U. Lorenz (11.6.02) eindeutig ein Wort. Zu luw. šakalda- „beschädigen, zerstören“ siehe Starke 1990, 276f.",
+"§3:T7": "HED 1, 34. F zeigt deutlich vor dem -li- einen Winkelhaken. Zu der Lesung vgl. ḫališša- „Hülle, Überzug“ siehe HED 3, 33.",
+"§4:10": "Oder als {DUG}KU-KU<-UB> GEŠ[TIN zu lesen.",
+"§4:T8": "peran hier verstärkend zu ḫantezziaz „vorn, vorher“. šiez kēzma wird anstelle von kēzza kēzziya verwendet.",
+"§4:T9": "Vgl. HED 3, 144.",
+"§5:11": "Lesung nach Hutter 2007, 401.",
+"§5:12": "Über Rasur.",
+"§5:13": "Hutter 2007, 401, liest: ki-e-<lu>-un. Das Zeichen UN wird jedoch in Vs. I 7 und 33 jeweils mit eingeschriebenem ersten Senkrechten geschrieben, so dass der hier vorgelegten Lesung eine größere Wahrscheinlichkeit zugesprochen wird.",
+"§5:14": "Über Rasur.",
+"§5:T10": "Siehe zu einer abweichenden Übersetzung Hutter 2007, 402.",
+"§6:T11": "Vgl. CHD P 387a.",
+"§7:T12": "Vgl. HED 1 227.",
+"§7:T13": "So nach HW2 E 79b.",
+"§7:T14": "Siehe dazu Starke 1990, 323-326.",
+"§8:15": "Nach AHW 846 pāšu.",
+"§9:16": "Diese Schreibung ist ansonsten nicht belegt.",
+"§9:17": "-ti-it i- ist über Rasur geschrieben.",
+"§9:18": "§-Strich om.",
+"§10:19": "In Autographie als Vs. I angegeben. Vgl. aber auch die Joinskizze der Konkordanz.",
+"§11:20": "§-Strich om.",
+"§11:T15": "Vgl. dazu CHD P, 359.",
+"§12:21": "Lesung nach Foto.",
+"§12:22": "Lesung nach Foto.",
+"§12:23": "Lesung nach Foto.",
+"§12:24": "Die Zeichen sehen eher aus wie qa oder pa und eš.",
+"§12:T16": "Nach HW2 A, 211: „ankommt“; siehe dort auch die Diskussion dazu.",
+"§13:25": "Diese Schreibung ist ansonsten nicht belegt.",
+"§13:26": "Kolumnenende.",
+"§16:27": "Eventuell ist ḫar-zi zu ergänzen.",
+"§17:28": "Vor der Zeile verläuft ein §-Strich. Positionierung der Zeichen unsicher.",
+"§17:29": "Vgl. Starke 1985, 53.",
+"§17:T17": "Diese entsprechen den heth. Innarawanteš-Göttern; Melchert 1993, 15.",
+"§17:T18": "Starke 1990, 557.",
+"§17:T19": "Starke 1990, 326.",
+"§18:30": "Anders Starke 1985, 53; siehe die Diskussion mit Verweis auf Carruba 1968 und weitere Literatur dort und in Melchert 1993, 274.",
+"§18:T20": "Anders Carruba 1968, 17 („Ihr sollte nicht die astummantanza dieser (oder: „die hiesigen a.“) wieder zum Bösen legen (?).“).",
+"§18:T21": "Anders Carruba 1968, 15 („Eßt! den Schafen, den Rindern, den Menschen die knappe(? oder sa!nin „gute“?) Speise sollt ihr nicht (weg) essen.“).",
+"§20:31": "Starke 1985, 53 emendiert zu u-ra-az<-za-aš> mit Verweis auf Text C.",
+"§20:32": "Siehe zur Emendation Melchert 1993, 82.",
+"§20:33": "Siehe zur Schreibung Carruba 1968, 13.",
+"§20:T22": "Anders Carruba 1968, 14 („O großer Sonnengott! O Väter-Götter und Ea! Sobald (wörtlich: wie) wir ins Haus hineingegangen sind, da sollte ihr für den 'Besprochenen' (eine -ant-Bildung zur lali „Zunge“?) essen/speisen.“). Die Übersetzung wurde hier anhand der Analyse von Melchert 1993 versucht.",
+"§21:34": "Starke 1985, 53 ergänzt vor -za zu -ia<-an>-za. Nach Melchert 1993, 74 ist dies nicht nötig.",
+"§21:35": "Melchert 1993, 21 ergänzt am Beginn des Wortes a<-ap>-.",
+"§21:T23": "Vgl. dazu Melchert 1989, 34f. und Hutter 2007, 404.",
+"§22:36": "Text: -di.",
+"§23:37": "Statt i- findet sich ḫé-.",
+"§24:38": "Statt -zu- findet sich -iš-.",
+"§24:39": "Statt -ki- findet sich -di-.",
+"T1": "Vgl. zur Übersetzung Hutter 2007, 400, und HW2 Ḫ 265a.",
+"T2": "Siehe zu dem Paragraphen Hutter 2007, 401. Vergleiche zu den Zeilen A Vs. I 5-8 HED 4, 143. CHD Š, 302a übersetzt weder ḫuppali, [...-u]lli noch ḫazziul.",
+"T3": "Starke 1990, 323: „Fangnetz?“; Rieken 1999, 464, erwägt ein Kleidungsstück und übersetzt: „Es hat ein ḫ. aus Bronze.“",
+"T4": "Aufgrund einer möglichen Ableitung von ḫat(t)-, ḫatta-, ḫazziya- „schlagen“ erwägt Rieken 1999, 464f. den Bedeutungsansatz einer Schlagwaffe oder eines behauenen Steins (mit Diskussion älterer Vorschläge), lässt es aber unübersetzt.",
+"T5": "Zu šišai-/šešai- n. „Pranke, Tatze?“ siehe Rieken 1999, 74f.; cf. 464: „Seine Tatze? ist stark. Es ist die Tatze? eines Bären.“ Ebenso Hutter 2007, 401.",
+"T6": "CHD Š, 302a ergänzt [SAG?.]KI=ma ša-a-ša-aš und übersetzt: „(Its) fore[head(?)], however, is (that) of a š.“ Rieken 1999, 464, beruft sich auf die Deutung von Collins 1990, 39-48, und übersetzt: „Es hängt dort aber eine Wildziege.“ Ebenso Hutter 2007, 401.",
+"T7": "HED 1, 34. F zeigt deutlich vor dem -li- einen Winkelhaken. Zu der Lesung vgl. ḫališša- „Hülle, Überzug“ siehe HED 3, 33.",
+"T8": "peran hier verstärkend zu ḫantezziaz „vorn, vorher“. šiez kēzma wird anstelle von kēzza kēzziya verwendet.",
+"T9": "Vgl. HED 3, 144.",
+"T10": "Siehe zu einer abweichenden Übersetzung Hutter 2007, 402.",
+"T11": "Vgl. CHD P 387a.",
+"T12": "Vgl. HED 1 227.",
+"T13": "So nach HW2 E 79b.",
+"T14": "Siehe dazu Starke 1990, 323-326.",
+"T15": "Vgl. dazu CHD P, 359.",
+"T16": "Nach HW2 A, 211: „ankommt“; siehe dort auch die Diskussion dazu.",
+"T17": "Diese entsprechen den heth. Innarawanteš-Göttern; Melchert 1993, 15.",
+"T18": "Starke 1990, 557.",
+"T19": "Starke 1990, 326.",
+"T20": "Anders Carruba 1968, 17 („Ihr sollte nicht die astummantanza dieser (oder: „die hiesigen a.“) wieder zum Bösen legen (?).“).",
+"T21": "Anders Carruba 1968, 15 („Eßt! den Schafen, den Rindern, den Menschen die knappe(? oder sa!nin „gute“?) Speise sollt ihr nicht (weg) essen.“).",
+"T22": "Anders Carruba 1968, 14 („O großer Sonnengott! O Väter-Götter und Ea! Sobald (wörtlich: wie) wir ins Haus hineingegangen sind, da sollte ihr für den 'Besprochenen' (eine -ant-Bildung zur lali „Zunge“?) essen/speisen.“). Die Übersetzung wurde hier anhand der Analyse von Melchert 1993 versucht.",
+"T23": "Vgl. dazu Melchert 1989, 34f. und Hutter 2007, 404."
+}
+}
