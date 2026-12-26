@@ -1,0 +1,1248 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 493",
+"citation": "S. Görke (ed.), hethiter.net/: CTH 493 (TX 05.12.2012, TRde 06.12.2012)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4",
+"title": "§ 4",
+"hl": ""
+},
+{
+"id": "§ 5",
+"title": "§ 5",
+"hl": ""
+},
+{
+"id": "§ 6",
+"title": "§ 6",
+"hl": ""
+},
+{
+"id": "§ 7",
+"title": "§ 7",
+"hl": ""
+},
+{
+"id": "§ 8",
+"title": "§ 8",
+"hl": ""
+},
+{
+"id": "§ 9",
+"title": "§ 9",
+"hl": ""
+},
+{
+"id": "§ 10",
+"title": "§ 10",
+"hl": ""
+},
+{
+"id": "§ 11",
+"title": "§ 11",
+"hl": ""
+},
+{
+"id": "§ 12",
+"title": "§ 12",
+"hl": ""
+},
+{
+"id": "§ 13",
+"title": "§ 13",
+"hl": ""
+},
+{
+"id": "§ 14",
+"title": "§ 14",
+"hl": ""
+},
+{
+"id": "§ 15 ",
+"title": "§ 15 ",
+"hl": ""
+},
+{
+"id": "§ 16",
+"title": "§ 16",
+"hl": ""
+},
+{
+"id": "§ 17",
+"title": "§ 17",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] … [ … -a]ndar[u]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. x+1",
+"[ … -š/t]a-nu[ … ] [ … -a]n-da-r[u]"
+]
+],
+"tr": "[ … ] sollen si[e … !]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … -a]ndu",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 2'",
+"[ … ] [ … -a]n-du"
+]
+],
+"tr": "[ … ] sollen sie [ … !]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 3'",
+"x x [ … ] ¬¬¬"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … ]=ma",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 4'",
+"[ …1 ]-ma"
+]
+],
+"tr": "[„Wenn ihr sie (i.e. die Worte)] aber [schützt],",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 2",
+"hl": "",
+"master": "nu=wa=šma[š … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 4'",
+"nu-wa-aš-ma-a[š … ]"
+]
+],
+"tr": "[wird/soll es] euch [ …“1 ]",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … ] memai",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 5'",
+"[ … ] me-ma-i [( … )] ¬¬¬"
+]
+],
+"tr": "[ … ] spricht er/sie.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 3",
+"hl": "",
+"master": "[ … {GIŠ}z]uppari{ḪI.A} parā ē[pzi]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 6'",
+"[ … {GIŠ}z]u-up-pa-ri{ḪI.A} pa-ra-a e-[ep-zi]"
+]
+],
+"tr": "[ … ] h[ält F]ackeln hin.",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 3",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 7'",
+"[ … ] x [ …]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 3",
+"hl": "",
+"master": "kī=wa {GIŠ}zuppari{ḪI.A} [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 7'",
+"ki-i-wa {GIŠ}zu-up-pa-ri{ḪI.⸢A⸣}[ … ] [ … ] x [ … ]"
+]
+],
+"tr": "„Diese Fackeln [ … ]",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 3",
+"hl": "",
+"master": "nu=wa mān kē [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 8'",
+"nu-wa ma-a-an ke-e [ …2 ]"
+]
+],
+"tr": "Und wenn diese [ Worte … ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 3",
+"hl": "",
+"master": "[ … ] {D}Umpaš {D}Šarrumašš=a [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 9'",
+"[ …3 ] {D}!⸢um-pa⸣-aš {D}šar-ru-ma-aš-ša [ … ] [ …4 ]x-d[u] ¬¬¬"
+]
+],
+"tr": "[so]ll[en euch] Umpa und Šarruma [ … vernichten!“]",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 4",
+"hl": "",
+"master": "[ … ]=ia=wa maḫḫan [ … ] warnuzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 11'",
+"[ …5 ]-ia-wa ma-aḫ-ḫa-⸢an⸣[ … ] [ … ] wa-ar-nu-zi"
+]
+],
+"tr": "„Und wie [ … die Fackeln … ] verbrennt,",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 4",
+"hl": "",
+"master": "[ … ] namm[a …]x-zi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 12'",
+"[ … ] nam-m[a … ] [ … ]x-zi"
+]
+],
+"tr": "fern[er … ]x-t,",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=wa kuiš kē udd[ār … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 13'",
+"nu-wa ku-⸢iš⸣ ⸢ke-e⸣ ud-d[a-a-ar … ]"
+]
+],
+"tr": "und wer diese Wor[te …, ]",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 4",
+"hl": "",
+"master": "[ … dap]ian dankuwayaz [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 14'",
+"[ … da-p]í-an da-an-⸢ku⸣-wa-⸢ia⸣-az [ … ] [ … ]"
+]
+],
+"tr": "[ … gä]nzlich von der dunklen [Erde …!]",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 4",
+"hl": "",
+"master": "namma dankui takn[i … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 15'",
+"nam-ma da-an-ku-i ták-n[i … ] ¬¬¬"
+]
+],
+"tr": "Ferner [ … ] auf der dunklen Erd[e … ]“.",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 5",
+"hl": "",
+"master": "[ …-t]eni=ma",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 16'",
+"[ …6 -t]e-ni-ma"
+]
+],
+"tr": "[Wenn] ihr [sie] aber [schützt],",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 5",
+"hl": "",
+"master": "nu=wa=šmaš ašš[uli… ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs 16'",
+"nu-⸢wa⸣-aš-ma-aš aš-š[u- …7 ] ¬¬¬"
+]
+],
+"tr": "[wird/soll es] Euch [zum] Guten [sein!“]",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 6",
+"hl": "",
+"master": "[ … ] kištanuanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 17'",
+"[ …8 ] ki-iš-ta-nu-an-zi"
+]
+],
+"tr": "[Anschließend] löschen sie [die Fackeln],",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 6",
+"hl": "",
+"master": "[ … {GIŠ}zu]ppari{ḪI.A}=ma=šša[n … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 17'",
+"[ … ] [ … {GIŠ}zu-u]p-pa-ri{ḪI.A}-ma-aš-ša-[an … ] [ … ]"
+]
+],
+"tr": "[ … die Fa]ckeln aber [ … ]",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 6",
+"hl": "",
+"master": "[n]=an UL kuišk[i … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 19'",
+"[n]a-an Ú-UL ku-iš-k[i … ] [ … ]"
+]
+],
+"tr": "Und ihn nieman[d … ]",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 6",
+"hl": "",
+"master": "[n=an=š]an UL kui[ši … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 20'",
+"[na-an-š]a-an Ú-UL ku-i[š-ki … ] ¬¬¬"
+]
+],
+"tr": "[Ihn … ] niema[nd … ]",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 7",
+"hl": "",
+"master": "[ … š]umeš kištan[utten]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 21'",
+"[ …9 š]u-me-eš ki-iš-ta-n[u-ut-ten]"
+]
+],
+"tr": "[Die Fackeln habt i]hr gelöscht.",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 7",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 21'",
+"[ … ] [ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 7",
+"hl": "",
+"master": "[kuiš]=a=wa kē udd[ār … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 22'",
+"[ku-i-š]a-wa ke-e ud-d[a-a-ar … ]"
+]
+],
+"tr": "[Wer] aber diese Wor[te übertritt,]",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 7",
+"hl": "",
+"master": "[ … =Š]U É=ŠU DAM=ŠU [ … QĀTAMMA k]ištar[u]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. 23'",
+"[ …10 -Š]U É-ŠU DAM-ŠU [ … ] [ … k]i-iš-ta-r[u] ¬¬¬11"
+],
+[
+"?",
+"",
+"(Ca. zwei unbeschriebene Zeilen bis zum Tafelende.)"
+]
+],
+"tr": "soll [mit …, sei]nem [ … ], seinem Haus, seiner Frau [ … ebenso] ausgelöscht werden!",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 8",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"u.Rd. 27'",
+"[ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 8",
+"hl": "",
+"master": "nu=wa=šmaš [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"u.Rd. 27'",
+"nu-wa-aš-⸢ma-aš⸣ [ … ] [ … -š/t]a ¬¬¬"
+]
+],
+"tr": "Und euch [ … ]",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 9",
+"hl": "",
+"master": "[ … a]rḫa duwarnan[zi]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 1",
+"[ … a]r-ḫa du-wa-ar-na-an[-zi]"
+]
+],
+"tr": "[ … ] zerschlagen s[ie.]2",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 9",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 1",
+"[ … ] [ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 9",
+"hl": "",
+"master": "[ … ]-uš=ma=kan kiššan [memai]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 2",
+"[ … ]x-uš-⸢ma⸣-kán12 ⸢ki-iš⸣-ša-an[ … ]"
+]
+],
+"tr": "[ … spricht] er/sie folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 9",
+"hl": "",
+"master": "[ … ]xx-enzan=wa SAG.DU{MEŠ}=KUNU",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 3",
+"[ … ]x-x-en-za-⸢an-wa⸣13 SAG.DU{MEŠ}-KU-NU"
+]
+],
+"tr": "[ … ] eure Köpfe.3",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 9",
+"hl": "",
+"master": "nu=w[ar=at … ] paḫḫašteni",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 3",
+"nu-w[a- … ] [ …14 ] pa-aḫ-ḫa-aš-te-ni"
+]
+],
+"tr": "[ … ] ihr [ sie … ] bewahrt,4",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 9",
+"hl": "",
+"master": "nu=wa=šmaš DINGIR{MEŠ} Q[ĀTAMMA … duw]arnandu",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 4",
+"nu-wa-aš-ma-aš ⸢DINGIR{MEŠ}⸣ Q[A-TAM-MA … ] [ …15 du-w]a-ar-na-an-du"
+]
+],
+"tr": "sollen euch die Götter e[benso … zer]schlagen!",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 9",
+"hl": "",
+"master": "nu=wa=šmaš=š[an] QĀ[TAMMA … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 5",
+"nu-wa-aš-ma-aš-š[a-an] QA[-TAM-MA … ] ¬¬¬"
+]
+],
+"tr": "[Sie sollen] euch eb[enso …!“]",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 10",
+"hl": "",
+"master": "[ … ]x=war=at paḫḫašteni=ma",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 6",
+"[ …16 ]x-wa-ra-at pa-aḫ-ḫa-aš-te-ni-ma"
+]
+],
+"tr": "[Wenn] ihr sie aber bewahrt,",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 10",
+"hl": "",
+"master": "nu=wa=[šm]aš=k[an … ] arḫa QĀTAM[M]A duwarni[š]kand[u]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 6",
+"nu-wa-[aš-m]a-aš-k[án … ] [ … ] ar-ḫa QA-TAM-[M]A du-wa-ar-ni-i[š]-kán-d[u] ¬¬¬"
+]
+],
+"tr": "sollen [eu]ch [die Götter … ] eben[s]o zerschlagen!",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 11",
+"hl": "",
+"master": "[EGIR-a]nda=ma=kan wātar arḫa laḫūwanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 8",
+"[ … -a]n-da-ma-kán wa-a-⸢tar⸣ ar-ḫa la-ḫu-u-⸢an⸣-zi"
+]
+],
+"tr": "[Anschließ]end aber gießt man Wasser aus.",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 11",
+"hl": "",
+"master": "nu [ … mema]i",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 8",
+"nu [ …17 ] [ …18 ]-i"
+]
+],
+"tr": "[Er sprich]t [folgendermaßen:]",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 11",
+"hl": "",
+"master": "kī=wa wātar maḫḫan taganzipa[š … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 9",
+"ki!-i-wa wa-a-tar ma-aḫ-ḫa-an ta-ga-an-zi-pa[-aš …19 ]"
+]
+],
+"tr": "„Wie [die] Erde dieses Wasser [hinunter schluckte,]5",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§ 11",
+"hl": "",
+"master": "[ … ]=šši ūrkiš EGIR-an UL tekkušši[zzi]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 10",
+"[ …20 ]-aš-ši u-ur-ki-⸢iš⸣ EGIR-an Ú-UL te-ek-ku-uš-ši[-iz-zi]"
+]
+],
+"tr": "und sich danach keine Spur von ihm zeig[t],",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§ 11",
+"hl": "",
+"master": "[ … dag]anzipaš katta QĀTAMMA pāšu",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 11",
+"[ … da-g]a-an-zi-pa-aš kat-ta QA-TAM-MA pa-a-šu"
+]
+],
+"tr": "soll die Erde (euch) ebenso hinab schlucken,",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§ 11",
+"hl": "",
+"master": "nu=wa=šmaš [ … wet]enaš iwar EGIR-an lē tekkušši[zzi]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 11",
+"nu-wa-⸢aš21⸣-ma-aš [ …22 ] [ ú-e-t]e-na-aš i-wa-ar EGIR-an le-e te-ek-ku-uš-ši-i[z-zi] ¬¬¬"
+]
+],
+"tr": "und von euch soll sich wie beim [Wa]sser danach keine [Spur] zeigen.“",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§ 12",
+"hl": "",
+"master": "[EGIR-a]nda=ma=kan GEŠTIN arḫa lāḫui",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 13",
+"[ … -a]n-da-⸢ma-kán⸣ ⸢GEŠTIN⸣ ar-ḫa la-a-ḫu-i"
+]
+],
+"tr": "[Anschließ]end aber gießt er Wein aus.",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§ 12",
+"hl": "",
+"master": "nu=kan anda x[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 13",
+"nu-kán an-da x[ …23 ]"
+]
+],
+"tr": "Dabei [spricht er folgendermaßen:]",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§ 12",
+"hl": "",
+"master": "[ kī=w]a UL G[EŠTIN] šumenzan=wa ēšḫar",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 14",
+"[ … -w]a Ú-⸢UL⸣ G[EŠTIN] šu-me-en-za-an-⸢wa⸣ ⸢e-eš-ḫar⸣"
+]
+],
+"tr": "[„Dies] (ist) kein W[ein], (es ist) euer Blut.",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§ 12",
+"hl": "",
+"master": "nu=wa kī [ maḫḫan dag]anzipaš ka[tta] pāšta",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 14",
+"nu-wa ki-i [ … ] [ da-g]a-an-zi-pa-aš ka[t-ta] pa-a-aš-ta"
+]
+],
+"tr": "Und [wie] die Erde dies hinunterschluckte,",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§ 12",
+"hl": "",
+"master": "[šumenz]ann=[a … ]x=ia taganzipaš katt[a QĀTA]MMA pā[š]u",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 15",
+"(Rasur) [šu-me-en-z]a-an-n[a …24 ] [ … ]x-ia ta-ga-an-zi-pa-aš kat-t[a QA-TA]M-⸢MA⸣ ⸢pa-a-[š]u ¬¬¬"
+]
+],
+"tr": "soll die Erde [auch eu]er [ Blut ] und [ … eben]so hinunt[er] schlu[ck]en!“",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§ 13",
+"hl": "",
+"master": "[EGIR-and]a=ma ANA GEŠTIN wātar menaḫḫanda lāḫui",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 17",
+"[ … -d]a-ma A-NA GEŠTIN wa-a-tar ⸢me-na-aḫ⸣-ḫa-an-da la-a-ḫu-⸢i⸣"
+]
+],
+"tr": "[Anschließen]d aber gießt er vor den Wein Wasser",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§ 13",
+"hl": "",
+"master": "nu[ … kišša]n memai",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 17",
+"nu[ … ] [ … -a]n me-ma-i"
+]
+],
+"tr": "und spricht [dazu folgendermaßen:]",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§ 13",
+"hl": "",
+"master": "kī=wa wātar GEŠTIN=ia maḫḫan [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 18",
+"ki!-i-wa wa-a-⸢tar⸣ ⸢GEŠTIN⸣-ia ma-aḫ-ḫa-⸢an⸣ [ …25 ]"
+]
+],
+"tr": "„Wie dieses Wasser und Wein [ sich vermischten6 ],",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§ 13",
+"hl": "",
+"master": "[ … ]x-da=wa kī NĪŠ DINGIR-LIM ina[nn=a] RAMANI{MEŠ}=[KU]N[U QĀTAMM]A immeyattaru",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 19",
+"[ … ]x-⸢da⸣-wa ki-i NI-IŠ DINGIR-LIM i-na[-an-na] RA-MA-NI{MEŠ}-[KU]-N[U] [QA-TAM-M]A im-me-at-ta-ru ¬¬¬"
+]
+],
+"tr": "sollen sich [danac]h dieser Eid7 und die Krankheit <in>8 [eu]r[er] Selbst [ebens]o vermischen!“9",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§ 14",
+"hl": "",
+"master": "[ … -]it SAG.DU-az nu=wa=šmaš {D}XXX walḫannau",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 21",
+"[ …26 -]it SAG.DU-az nu-wa-aš-ma-aš {D}XXX wa-al-ḫa-an-na-ú"
+]
+],
+"tr": "[ … ] vom Kopf soll euch der Mondgott schlagen.10",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§ 14",
+"hl": "",
+"master": "n[u … ]-za ŠÀ-az ḫūwāu",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 21",
+"n[u … ] [ … ]-za ŠÀ-az ḫu-u-wa-a-ú"
+]
+],
+"tr": "Es? soll aus [ … ] (und) dem Leibesinnern laufen.",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§ 14",
+"hl": "",
+"master": "nu=wa=šmaš andūriyaš [ (_) ] x [ … ]-za {D}XXX ūrtuš iaddu",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 22",
+"nu-wa-aš-ma-aš an-du-u-ri-ia-aš [ (_) ] x [ … ] [ … ]-za {D}XXX u-ur-tu-uš27 i-ad-du"
+]
+],
+"tr": "Der Mondgott soll euch in den inneren [ … ] urtuš machen.",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§ 14",
+"hl": "",
+"master": "nu=wa=šmaš=za ki[n]u-[ _ _ ] x [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 23",
+"nu-wa-aš-ma-aš-za ki-[n]u-[ _ _ ] x [ … ]"
+]
+],
+"tr": "Ihr (seid) jetzt? [ … ]",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§ 14",
+"hl": "",
+"master": "[ … ]-aš KUR.KUR{MEŠ} anda uwanna iattari",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 24",
+"[ … ]-aš KUR.KUR{MEŠ} an-da ú-wa-an-na i-at-ta-ri ¬¬¬"
+]
+],
+"tr": "er geht, um die Länder [ … ] anzusehen.11",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§ 15 ",
+"hl": "",
+"master": "[EGIR-an]=ma=ššan NA4 ŠU-it katta appanzi",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 25",
+"[ … ]-ma-aš-ša-an28 NA4 ŠU-it kat-ta ap-pa-an-zi"
+]
+],
+"tr": "[Anschließend ] aber nehmen sie den Stein mit der Hand herunter12",
+"trlang": "DE"
+},
+{
+"n": "59",
+"sec": "§ 15 ",
+"hl": "",
+"master": "nu [ … kišš]an memianzi",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 25",
+"nu [ … ] [ … ]x-an me-mi-an-zi29"
+]
+],
+"tr": "und sprechen [dabei folgendermaß]en:",
+"trlang": "DE"
+},
+{
+"n": "60",
+"sec": "§ 15 ",
+"hl": "",
+"master": "kāš=wa NA4 maḫḫan d[aššuš ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 26",
+"ka-a-aš-wa NA4 ma!-aḫ-ḫa-an d[a- … ]"
+]
+],
+"tr": "„Wie dieser Stein s[chwer (ist)],",
+"trlang": "DE"
+},
+{
+"n": "61",
+"sec": "§ 15 ",
+"hl": "",
+"master": "[EGIR-and]a=wa=ššan NĪŠ DINGIR-LIM inann=a INA [ … ] daššišdu",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 27",
+"[ … ]x-wa-aš-ša-an NI-IŠ DINGIR-LIM i-na-an-na I-NA [ … ] [ …30 ] da-aš-ši-iš-du ¬¬¬"
+]
+],
+"tr": "sollen [später] der Eid und die Krankheit in [ … ebenso ] schwer werden.“13",
+"trlang": "DE"
+},
+{
+"n": "62",
+"sec": "§ 16",
+"hl": "",
+"master": "[ … ]x kī=ma NĪŠ DINGIR-LIM paḫḫašteni",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 29",
+"[ …31 ]x ki-i-ma NI-IŠ DINGIR-LIM pa-aḫ-ḫa-aš-te-ni"
+]
+],
+"tr": "[Wenn] ihr diesen Eid aber bewahrt,",
+"trlang": "DE"
+},
+{
+"n": "63",
+"sec": "§ 16",
+"hl": "",
+"master": "nu=wa [ … uktū]rieš",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 29",
+"nu-wa-x[ … ] [ …32 ]-ri-eš"
+]
+],
+"tr": "und sie [für euch ewig (sind)],",
+"trlang": "DE"
+},
+{
+"n": "64",
+"sec": "§ 16",
+"hl": "",
+"master": "šumešš=a=wa=az [Q]ĀTAMMA uk[t]ūr[ieš … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 30",
+"šu-me-eš-ša-wa-az [Q]A-TAM-MA uk-[t]u-u-r[i-eš … ] ¬¬¬"
+]
+],
+"tr": "[sollt] ihr [e]benso e[w]i[g sein!“]",
+"trlang": "DE"
+},
+{
+"n": "65",
+"sec": "§ 17",
+"hl": "",
+"master": "[ … m]ān {LÚ}patiliš",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 31",
+"[ … m]a-a-an {LÚ}⸢pa⸣-ti-li-iš"
+]
+],
+"tr": "[ … w]enn (es) ein patili-Priester (ist),",
+"trlang": "DE"
+},
+{
+"n": "66",
+"sec": "§ 17",
+"hl": "",
+"master": "n=an=kan and[a … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 31",
+"na-an-kán an-d[a … ]"
+]
+],
+"tr": "[ … ] ihn i[n … ].",
+"trlang": "DE"
+},
+{
+"n": "67",
+"sec": "§ 17",
+"hl": "",
+"master": "[ … P]ĀNI KÁ KI[SLAḪ? … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 32",
+"[ … P]A-NI KÁ KI[SLAḪ?33 … ]"
+]
+],
+"tr": "[ … v]or dem/das Tor der Sch[eune?.]",
+"trlang": "DE"
+},
+{
+"n": "68",
+"sec": "§ 17",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"Rs. 33",
+"[ … ] x x x [ … ]"
+]
+],
+"tr": "…",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 2:1": "Oettinger 1976, 18, ergänzt: [ma-a-an-wa-ra-at pa-aḫ-ḫa-aš-te-ni]-ma.",
+"§ 2:T1": "Oettinger 1976, 19, ergänzt: „so soll (es) euch [zum Heil sein!“]. Vgl. dazu § 5 Kolon 18.",
+"§ 3:2": "Oettinger 1976, 18, ergänzt: [ud-da-a-ar šar-ra- ].",
+"§ 3:3": "Oettinger 1976, 18, ergänzt: [nu-wa-aš-ma-aš].",
+"§ 3:4": "Oettinger 1976, 18, ergänzt: [ḫar-ni-in-ká]n-du.",
+"§ 4:5": "Oettinger 1976, 18, ergäntz: [{GIŠ}zu-up-pa-ri{ḪI.A}]-ia-wa.",
+"§ 5:6": "Oettinger 1976, 18, ergänzt: [ma-a-an-wa-ra-at pa-aḫ-ḫa-aš-t]e-ni-ma.",
+"§ 5:7": "Oettinger 1976, 18, ergänzt: aš-š[u-li e-eš-du].",
+"§ 6:8": "Oettinger 1976, 18, ergänzt: [EGIR-an-da {GIŠ}zu-up-pa-ri{ḪI.A}].",
+"§ 7:9": "Oettinger 1976, 18, ergänzt: [ … {GIŠ}zu-up-pa-ri{ḪI.A} .",
+"§ 7:10": "Oettinger 1976, 18, ergänzt: [na-aš QA-DU NUMUN(?)-Š]U.",
+"§ 7:11": "Paragraphenstrich unsicher. Oettinger 1976, 18, gibt ihn nicht an, in der Autographie erscheint er gestrichelt. Nach Foto möglich.",
+"§ 9:12": "Oettinger 1976, 18, liest: a]n-⸢da⸣-ma-kán.",
+"§ 9:13": "Oettinger 1976, 18, liest: Rs. 2 [ki-i-wa] Rs. 3 [Ú-UL š]u-⸢me⸣-en-za-an-wa.",
+"§ 9:14": "Oettinger 1976, 18, ergänzt: [ma-a-an Ú-UL-ma].",
+"§ 9:15": "Oettinger 1976, 18, ergänzt: Rs. 4 [SAG.DU{MEŠ}-KU-NU] Rs. 5 [ar-ḫa].",
+"§ 9:T2": "Zu einer möglichen Ergänzung siehe Oettinger 1976, 19.",
+"§ 9:T3": "Vgl. zu einer Ergänzung „[Dies sind keine Töpfe,] (es sind) eure Schädel.“ Oettinger 1976, 19.",
+"§ 9:T4": "Siehe zu einer Ergänzung „und [wenn ihr die Worte nicht] einhaltet“ Oettinger 1976, 19.",
+"§ 10:16": "Oettinger 1976, 20, ergänzt: [ma-a-an-m]a-wa-ra-at.",
+"§ 11:17": "Oettinger 1976, 20, ergänzt: nu-[kán an-da ki-iš-ša-an].",
+"§ 11:18": "Oettinger 1976, 20, ergänzt: [me-ma]-i.",
+"§ 11:19": "Oettinger 1976, 20, ergänzt: [kat-ta pa-a-aš-ta].",
+"§ 11:20": "Oettinger 1976, 20, ergänzt: [nu-wa]-aš-ši.",
+"§ 11:21": "Oettinger 1976, 20, emendiert das Zeichen. Auf dem Foto ist es evtl. unter einer Zerstörung wegen mangelnder Reinigung nur zu erahnen.",
+"§ 11:22": "Oettinger 1976, 20, ergänzt: [u-ur-ki-iš].",
+"§ 11:T5": "Ergänzung analog zu Kolon 42; siehe auch Oettinger 1976, 20f. und HEG III, 303.",
+"§ 12:23": "Oettinger 1976, 20, ergänzt: k[i-iš-ša-an me-ma-i].",
+"§ 12:24": "Oettinger 1976, 20, ergänzt: [e-eš-ḫar].",
+"§ 13:25": "Oettinger 1976, 20, ergänzt: [im-me-at-ta-ti].",
+"§ 13:T6": "Ergänzung analog zu Kolon 52; siehe auch Oettinger 1976, 20f. und HED 2, 363.",
+"§ 13:T7": "Zu personifizierten Eiden siehe Reichardt 1998, 42-53.",
+"§ 13:T8": "Die Ergänzung folgt Oettinger 1976, 20, der sie wohl analog zu Kolon 61 unternahm.",
+"§ 13:T9": "Anders Collins 1997, 167: „may these oath deities mix sick[ness] within your bodies in the same way.“ Vgl. aber Kolon 61.",
+"§ 14:26": "Oettinger 1976, 20, ergänzt: [ki-i-wa ku-]it.",
+"§ 14:27": "Unter u Reste eines getilgten Zeichens.",
+"§ 14:T10": "Siehe zu einer Übersetzung „[Mit diesem, wa]s auf dem Kopf (ist), soll euch der Mondgott behämmern.“ Oettinger 1976, 21. Collins 1997, 167f.: „(Concerning) t[his wh]ich is from the head, may the Moon God continually strike you.“ Siehe auch HEG IV 103.",
+"§ 14:T11": "Anders Oettinger 1976, 21: „und er soll sich euch ..[. und er] soll e[uch nicht] in die Länder kommen, um sich sehen zu lassen!“ oder HEG IV 103: „und er soll jetzt euch [ … ] kommen, um die Länder zu sehen.“ Vgl. zur Möglichkeit einen Nominalsatzes Hoffner – Melchert 2008, 362-364, sowie hier Kolon 64.",
+"§ 15 :28": "-ša-an über Rasur.",
+"§ 15 :29": "me-mi- über Rasur.",
+"§ 15 :30": "Oettinger 1976, 20, ergänzt: Rs. 27 [ŠÀ-KU-NU] Rs. 28 [QA-TAM-MA].",
+"§ 15 :T12": "Collins 1997, 168: „[Afterwards] they hold a rock with their hands underneath (it),“.",
+"§ 15 :T13": "Zu einer Ergänzung „in [eurem Innern]“ siehe Oettinger 1976, 21, und HEG III, 259f.",
+"§ 16:31": "Oettinger 1976, 20, ergänzt: [ma-a-an-wa].",
+"§ 16:32": "Oettinger 1976, 20, ergänzt: Rs. 29 nu-wa-a[š-ma-aš] Rs. 30 [uk-tu-u]-ri-eš.",
+"§ 17:33": "Lesung nach Oettinger 1976, 20.",
+"T1": "Oettinger 1976, 19, ergänzt: „so soll (es) euch [zum Heil sein!“]. Vgl. dazu § 5 Kolon 18.",
+"T2": "Zu einer möglichen Ergänzung siehe Oettinger 1976, 19.",
+"T3": "Vgl. zu einer Ergänzung „[Dies sind keine Töpfe,] (es sind) eure Schädel.“ Oettinger 1976, 19.",
+"T4": "Siehe zu einer Ergänzung „und [wenn ihr die Worte nicht] einhaltet“ Oettinger 1976, 19.",
+"T5": "Ergänzung analog zu Kolon 42; siehe auch Oettinger 1976, 20f. und HEG III, 303.",
+"T6": "Ergänzung analog zu Kolon 52; siehe auch Oettinger 1976, 20f. und HED 2, 363.",
+"T7": "Zu personifizierten Eiden siehe Reichardt 1998, 42-53.",
+"T8": "Die Ergänzung folgt Oettinger 1976, 20, der sie wohl analog zu Kolon 61 unternahm.",
+"T9": "Anders Collins 1997, 167: „may these oath deities mix sick[ness] within your bodies in the same way.“ Vgl. aber Kolon 61.",
+"T10": "Siehe zu einer Übersetzung „[Mit diesem, wa]s auf dem Kopf (ist), soll euch der Mondgott behämmern.“ Oettinger 1976, 21. Collins 1997, 167f.: „(Concerning) t[his wh]ich is from the head, may the Moon God continually strike you.“ Siehe auch HEG IV 103.",
+"T11": "Anders Oettinger 1976, 21: „und er soll sich euch ..[. und er] soll e[uch nicht] in die Länder kommen, um sich sehen zu lassen!“ oder HEG IV 103: „und er soll jetzt euch [ … ] kommen, um die Länder zu sehen.“ Vgl. zur Möglichkeit einen Nominalsatzes Hoffner – Melchert 2008, 362-364, sowie hier Kolon 64.",
+"T12": "Collins 1997, 168: „[Afterwards] they hold a rock with their hands underneath (it),“.",
+"T13": "Zu einer Ergänzung „in [eurem Innern]“ siehe Oettinger 1976, 21, und HEG III, 259f."
+}
+}
