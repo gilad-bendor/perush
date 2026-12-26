@@ -22,7 +22,13 @@
                                                           traps, the formulas and the names
     python3 -I -B hesiod_tools.py selftest                 run the checks on the test lines of renderings.md §10
 
-KEYs: TH (the Theogony, 1-תולדות-האלים/), WD (the Works and Days, 2-מעשים-וימים/), SH (the Shield of Heracles,
+    python3 -I -B hesiod_tools.py brief KEY [FROM [TO]] [--blind]   the hymns' compact line data: numbered words with lemma and
+                                                          parse; what is fixed; similar lines with their Hebrew (--blind: Greek only)
+    python3 -I -B hesiod_tools.py compile KEY DRAFT         a compact draft → full entries in the annotated file (cmd_compile)
+
+KEYs: DM, AP, HR, AF (the Homeric Hymns to Demeter, Apollo, Hermes, Aphrodite) and HY (the short ones, labels "7.12"),
+Round 15 run 6: their base ../sources/{Perseus,Perseus-Treebank,GLAUx}--Homeric-Hymns/, their own tables
+renderings--homeric-hymns.md (names §3.1, §3.2, formulas §8, self-test §10), which bind them only. TH (the Theogony, 1-תולדות-האלים/), WD (the Works and Days, 2-מעשים-וימים/), SH (the Shield of Heracles,
 3-מגן-הרקלס/, Round 6 run 5); labels are the base's line numbers
 ("116", "929a", "169b"). Annotated file: <project>/annotated-<KEY>.rtl.md.
 
@@ -47,6 +53,7 @@ Escapes, written in the entry: `[סטייה מן הנוסחה: <reason>]` (6, 9)
 Exit code 1 on any error of 1–9.
 """
 import difflib
+import functools
 import glob
 import html
 import json
@@ -67,6 +74,18 @@ SRC = os.path.join(ROOT, "sources")
 P1 = "1-תולדות-האלים"
 P2 = "2-מעשים-וימים"
 P3 = "3-מגן-הרקלס"
+P4, P5, P6, P7, P8 = "4-ההימנון-לדמטר", "5-ההימנון-לאפולון", "6-ההימנון-להרמס", "7-ההימנון-לאפרודיטה", "8-ההימנונות-הקצרים"
+
+
+def _hymn(n):
+    tb = {2: "Perseus-Treebank--Homeric-Hymns/tlg0013.tlg002.perseus-grc1.tb.xml",
+          8: "GLAUx--Homeric-Hymns/ours--0013-008.xml"}.get(n, f"GLAUx--Homeric-Hymns/0013-{n:03d}.xml")
+    return f"Perseus--Homeric-Hymns/tlg0013.tlg{n:03d}.perseus-grc2.xml", tb
+
+
+# the Homeric Hymns (Round 15 run 6); HY holds hymns 1 and 6-33, its labels are "<hymn>.<line>"
+HYMN_KEYS = ("DM", "AP", "HR", "AF", "HY")
+SHORT = [1] + list(range(6, 34))
 UNITS = {
     "TH": (P1, "הסיודוס, תולדות האלים (Θεογονία)", "Perseus--Hesiod/tlg0020.tlg001.perseus-grc2.xml",
            "Perseus-Treebank--Hesiod/tlg0020.tlg001.perseus-grc1.tb.xml"),
@@ -74,12 +93,17 @@ UNITS = {
            "Perseus-Treebank--Hesiod/tlg0020.tlg002.perseus-grc1.tb.xml"),
     "SH": (P3, "הסיודוס (המיוחס), מגן הרקלס (Ἀσπὶς Ἡρακλέους)", "Perseus--Hesiod/tlg0020.tlg003.perseus-grc2.xml",
            "Perseus-Treebank--Hesiod/tlg0020.tlg003.perseus-grc1.tb.xml"),
+    "DM": (P4, "ההימנון ההומרי לדמטר (Εἰς Δήμητραν)", *_hymn(2)),
+    "AP": (P5, "ההימנון ההומרי לאפולון (Εἰς Ἀπόλλωνα)", *_hymn(3)),
+    "HR": (P6, "ההימנון ההומרי להרמס (Εἰς Ἑρμῆν)", *_hymn(4)),
+    "AF": (P7, "ההימנון ההומרי לאפרודיטה (Εἰς Ἀφροδίτην)", *_hymn(5)),
+    "HY": (P8, "ההימנונות ההומריים הקצרים (1, 6–33)", None, None),
 }
 PROJECT_TITLES = {P1: "הסיודוס, תולדות האלים", P2: "הסיודוס, מעשים וימים", P3: "הסיודוס (המיוחס), מגן הרקלס"}
 MARK_TAG = {"del": "{חשודה}", "add": "{גלנוס}", "part": "{פפירוס}"}
 # In the Shield, Evelyn-White's square brackets inside a line mark suspected words (not a papyrus): the Hebrew line
 # opens with {חשודה בחלקה} and the suspected words stand in ⟦ ⟧ (renderings §14, 2026-11-07).
-MARK_TAG_KEY = {"SH": {"part": "{חשודה בחלקה}"}}
+MARK_TAG_KEY = {"SH": {"part": "{חשודה בחלקה}"}, **{k: {"supp": "{השלמה}"} for k in HYMN_KEYS}}
 
 
 def mark_tag(key, mark):
@@ -101,13 +125,28 @@ def flat(s):
 _DATA = {}
 
 
+LEMMA_FIX = {"Ἀιδωνεὺς": "Ἀιδωνεύς", "Ἀιδωνεύς": "Ἀιδωνεύς", "Ποσειδάωνα": "Ποσειδῶν", "Τηϋγέτου": "Ταύγετον"}  # slips of the treebanks
+
+
 def rows(key):
     if key in _DATA:
         return _DATA[key]
     proj, title, tei, tb = UNITS[key]
-    lines = P.parse_tei(os.path.join(SRC, tei))
-    words = P.parse_tb(os.path.join(SRC, tb))
-    P.align(lines, words)
+    if key == "HY":
+        lines = []
+        for n in SHORT:
+            part = P.parse_tei(os.path.join(SRC, _hymn(n)[0]))
+            P.align(part, P.parse_tb(os.path.join(SRC, _hymn(n)[1])))
+            for x in part:
+                x["label"] = f"{n}.{x['label']}"
+            lines += part
+    else:
+        lines = P.parse_tei(os.path.join(SRC, tei))
+        words = P.parse_tb(os.path.join(SRC, tb))
+        P.align(lines, words)
+    for r in lines:
+        for w in r["words"]:
+            w["lemma"] = LEMMA_FIX.get(w["form"], w["lemma"])
     _DATA[key] = lines
     return lines
 
@@ -288,13 +327,13 @@ RESERVED = [
     (W + alt("דור", "דורות", "הדור", "דורו", "בדורו", "דורם", "הדורות", "לדור", "דורי") + E, r"γενε|γενεη|γενεα|φαιδιμ", "דּוֹר only (φαίδιμος `הָדוּר`: §11.5) for γενεή (Gen 6:9 LXX γενεᾷ): γένος = גֶּזַע"),
     (W + alt("מזבח", "המזבח", "מזבחות", "מזבחו", "מזבחות") + E, r"βωμ", "מִזְבֵּחַ only for βωμός"),
     (W + alt("קדוש", "קדושה", "קדושים", "קדושות", "הקדוש", "הקדושה", "הקדושים", "הקדושות", "מקודש", "מקודשת", "המקודש", "המקודשת", "קודש", "הקודש", "קדש", "קידש", "מקדש", "המקדש", "מקודשים", "מקודשות") + E,
-     r"ιερ|ζαθε|ηγαθε|αγνο|αγνη|αγνω", "the root קדש only for ἱερός, ζάθεος (Gen 2:3: the LXX has ἁγιάζω, never ἱερός – a note)"),
+     r"ιερ|ζαθε|ηγαθε|αγνο|αγνη|αγνω|\bνη(?:οσ|ον|ω|οι|οισ|οισι|οισιν|ουσ|οιο|ου|ων)\b|\bναοσ\b", "the root קדש only for ἱερός, ζάθεος (Gen 2:3: the LXX has ἁγιάζω, never ἱερός – a note)"),
     (W + alt("שביעי", "השביעי", "שביעית", "השביעית", "בשביעי") + E, r"εβδομ", "שְׁבִיעִי only for ἕβδομος"),
     (W + alt("כימה") + E, r"πληια|πλειαδ|πληιαδ", "כִּימָה only for the Pleiades (Job 9:9, 38:31 LXX Πλειάς)"),
     (W + alt("כסיל", "כסילים") + E, r"ωαριων|ωριων", "כְּסִיל only for Orion (Job 38:31 LXX Ὠρίων); the fool is אֱוִיל / פֶּתִי"),
     (W + alt("דרקון", "הדרקון", "דרקונים") + E, r"δρακ", "דְּרָקוֹן only for δράκων"),
     (W + alt("גזע", "הגזע", "גזעים", "בגזע", "לגזע") + E, r"γενοσ|γενεα|γενει|γενεσσι|γενη|γενευ", "גֶּזַע only for γένος"),
-    (W + alt("זרע", "הזרע", "זורע", "זרעו", "לזרוע", "זרוע", "זרעה", "יזרע", "זרעים") + E, r"σπερμ|σπειρ|σπορ|σπαρ", "זֶרַע / זָרַע only for σπέρμα / σπείρω (Gen 8:22) – `זרוע` 'arm' is vocalized זְרוֹעַ"),
+    (W + alt("זרע", "הזרע", "זורע", "זרעו", "לזרוע", "זרוע", "זרעה", "יזרע", "זרעים") + E, r"σπερμ|σπειρ|σπορ|σπαρ|ωλεν|πηχ|βραχι|αγκοιν", "זֶרַע / זָרַע only for σπέρμα / σπείρω (Gen 8:22) – `זרוע` 'arm' is vocalized זְרוֹעַ"),
     (W + alt("קציר", "הקציר", "קצר", "קוצר", "לקצור", "קצרו", "יקצר", "קצירה") + E, r"αμα|αμη|αμητ|αμω|θερισ", "קָצִיר / קָצַר only for ἀμάω, ἄμητος (Gen 8:22)"),
     (W + alt("קיץ", "הקיץ", "בקיץ") + E, r"θερ", "קַיִץ only for θέρος (Gen 8:22)"),
     (W + alt("חורף", "החורף", "בחורף", "חרף") + E, r"χειμ", "חֹרֶף only for χειμών (Gen 8:22)"),
@@ -304,6 +343,17 @@ RESERVED = [
     (W + alt("אוקיינוס", "אוקיאנוס", "האוקיינוס") + E, None, "the modern 'ocean': Ὠκεανός = אוֹקֵאָנוֹס"),
     (W + alt("כאוס", "הכאוס") + E, None, "Χάος = פַּעַר (modern 'chaos' = disorder: a false reading)"),
 ]
+
+# the hymns' own reservations (renderings--homeric-hymns.md §7); HYMN_KEYS only
+RESERVED_HYMN = [
+    (W + alt("הללויה", "תהילים", "תהלים", "מזמור", "מזמורים", "סלה", "אמן", "משיח", "תורה", "תורת", "מצווה", "מצוות", "מצוה"), None, "the Psalms' and the Torah's words never"),
+    (W + alt("ישועה", "ישועות", "הושיע", "הושיעה", "הושיעו", "מושיע", "מושיעה", "מושיעים", "תשועה", "חסד", "חסדים", "חסדי", "חסדך"), None, "the root ישע and חסד never: σώζω = הִצִּיל, σωτήρ = מַצִּיל, χάρις = חֵן"),
+    (W + alt("נביא", "נביאה", "נבואה", "נבואות", "נבואת", "קסם", "קסמים", "קוסם", "קוסמים"), None, "μάντις = חוזה־עתידות, μαντεία = ניבוי"),
+    (W + alt("מלאך", "מלאכי", "מלאכים"), None, "ἄγγελος = שליח"),
+    (W + alt("כפרה", "כיפר", "כיפרה", "לכפר", "יכפר", "גאולה", "גואל", "גאל", "תחייה", "תחיית", "תמוז"), None, "never: ἱλάσκομαι = ריצה"),
+    (W + alt("אונס", "אנס", "אנסה", "נאנסה", "כלולות"), None, "ἁρπάζω = חטף: neither softened nor enlarged"),
+]
+RESERVED_HYMN = [(rx + E, a, w) for rx, a, w in RESERVED_HYMN]
 
 # (lemma regex on the flattened lemmas of the line, Hebrew regex the bracket-free unvocalized line must match, what)
 REQUIRED = [
@@ -322,7 +372,7 @@ REQUIRED = [
     (r"^δικαιοσ$", r"צדיק|צדק", "δίκαιος = צַדִּיק (§5, LXX Gen 6:9)"),
     (r"^υβρισ$", r"זדון|זד(?![א-ת])|זדים", "ὕβρις = זָדוֹן (§5, LXX Prov 11:2)"),
     (r"^(?:βωμοσ)$", r"מזבח", "βωμός = מִזְבֵּחַ (§5)"),
-    (r"^ιεροσ$", r"קדוש|קודש|קדש|מקודש", "ἱερός = קָדוֹשׁ (§5)"),
+    (r"^ιεροσ$", r"קדוש|קודש|קדש|מקודש|קו?רבנ", "ἱερός = קָדוֹשׁ (§5)"),
     (r"^ψυχη$", r"נפש", "ψυχή = נֶפֶשׁ (§5)"),
     (r"^αρτοσ$", r"לחם", "ἄρτος = לֶחֶם (§5)"),
     (r"^γενοσ$", r"גזע", "γένος = גֶּזַע (§5)"),
@@ -352,9 +402,15 @@ TRAPS = [
 ]
 
 
+# bare words that a reader heard as another word (hymn keys; filled by the reviewers and the last reader)
+MISHEARD = [
+]
+
+
 # ---------------------------------------------------------------- renderings tables
-def _table(section_prefix):
-    p = os.path.join(HERE, "renderings.md")
+@functools.lru_cache(None)
+def _table(section_prefix, fname="renderings.md"):
+    p = os.path.join(HERE, fname)
     out = []
     if not os.path.exists(p):
         return out
@@ -369,10 +425,15 @@ def _table(section_prefix):
     return out
 
 
-def names():
+HYMNS_MD = "renderings--homeric-hymns.md"  # the hymns' own tables; they bind the hymn keys only
+
+
+@functools.lru_cache(None)
+def names(key=None):
     """[(lemma_flat, hebrew_vocalized, hebrew_plain, star, translated)] from renderings §3.1 and the T rows of §3.2."""
     out = []
-    for cells in _table("3.1"):
+    own = key in HYMN_KEYS
+    for cells in _table("3.1") + (_table("3.1", HYMNS_MD) if own else []):
         if len(cells) < 4 or cells[0] in ("Lemma",):
             continue
         lems = [x.strip() for x in cells[0].split(" / ")]
@@ -389,7 +450,7 @@ def names():
             if not lm:
                 continue
             out.append((fl(lm), h, strip_marks(h), cells[2] == "★", transl))
-    for cells in _table("3.2"):
+    for cells in _table("3.2") + (_table("3.2", HYMNS_MD) if own else []):
         if len(cells) < 3 or cells[0].startswith("Greek"):
             continue
         lems = [x.strip() for x in cells[0].split(" / ")]
@@ -403,10 +464,11 @@ def names():
     return out
 
 
-def formulas():
+@functools.lru_cache(None)
+def formulas(key=None):
     out = []
-    for cells in _table("8."):
-        if len(cells) < 4 or not re.match(r"^F\d+$", cells[0]):
+    for cells in _table("8.") + (_table("8.", HYMNS_MD) if key in HYMN_KEYS else []):
+        if len(cells) < 4 or not re.match(r"^[FH]\d+$", cells[0]):
             continue
         out.append((cells[0], cells[1].strip("`"), cells[2].strip("`"), cells[3]))
     return out
@@ -455,11 +517,28 @@ def check_line(key, lab, heb, body, out, first_seen=None):
     if tag and not heb.lstrip().startswith(tag) and not (r["mark"] == "del" and lab == "929s" and "{חשודה}" in heb):
         out.append(f"MARK {key} {lab}: the base marks this line ({r['mark']}): the Hebrew opens with {tag}\n    {heb}")
         bad += 1
-    if not tag and re.match(r"^\{(?:חשודה|חשודה בחלקה|גלנוס|פפירוס)\}", heb.strip()):
+    if not tag and re.match(r"^\{(?:חשודה|חשודה בחלקה|גלנוס|פפירוס|השלמה)\}", heb.strip()):
         out.append(f"MARK {key} {lab}: a tag on a line the base does not mark\n    {heb}")
         bad += 1
+    # 3b. brackets and gaps of the hymns' base: [ ] only where the base has them; a gap mark where it has one
+    if key in HYMN_KEYS:
+        hb = heb.replace("[…]", "")
+        if ("[" in src.replace("[…]", "")) != ("[" in hb) or hb.count("[") != hb.count("]"):
+            out.append(f"BRACKETS {key} {lab}: base and Hebrew differ in [ ]\n    {heb}\n    src: {src}")
+            bad += 1
+        if r.get("mark") == "supp" and not re.fullmatch(r"\{השלמה\} \[[^\[\]]+\][.,;:!?–\"״ ]*", heb.strip()):
+            out.append(f"BRACKETS {key} {lab}: an editor's whole line stands whole in one pair of [ ]\n    {heb}")
+            bad += 1
+        if ("[…]" in src) != ("[…]" in heb):
+            out.append(f"GAP {key} {lab}: the base's […] and the Hebrew's differ\n    {heb}\n    src: {src}")
+            bad += 1
+        for rx in MISHEARD:
+            m = re.search(RW + rx + RE_, heb)
+            if m and f"[היתר מלכודת: {strip_marks(m.group(0))}" not in body:
+                out.append(f"MISHEARD {key} {lab}: «{m.group(0)}» is heard as another word: vocalize or change\n    {heb}")
+                bad += 1
     # 5. reserved
-    for rx, allow, why in RESERVED:
+    for rx, allow, why in RESERVED + (RESERVED_HYMN if key in HYMN_KEYS else []):
         m = re.search(rx, plain)
         if m and not lic(allow, key, lab):
             if re.search(r"\[היתר שער: [^\]]*" + re.escape(m.group(0).strip()), body):
@@ -474,7 +553,7 @@ def check_line(key, lab, heb, body, out, first_seen=None):
             bad += 1
     # 7. names
     caps = caps_of(r) if r.get("words") else {}
-    for lm, hv, hp, star, transl in names():
+    for lm, hv, hp, star, transl in names(key):
         if lm not in lems or not caps.get(lm, False):
             continue
         if not _heb_has(plain, hp) and f"[היתר שם: " not in body:
@@ -491,7 +570,7 @@ def check_line(key, lab, heb, body, out, first_seen=None):
             out.append(f"UNVOCALIZED {key} {lab}: {why}\n    {heb}")
             bad += 1
     # 9. formulas
-    for fid, grx, hrx, _ in formulas():
+    for fid, grx, hrx, _ in formulas(key):
         if re.search(grx, srcf) and not re.search(nopunct(hrx), nopunct(plain)) and "[סטייה מן הנוסחה" not in body:
             out.append(f"FORMULA {key} {lab}: {fid} `{grx}` → `{hrx}` (renderings §8)\n    {heb}\n    src: {src}")
             bad += 1
@@ -626,7 +705,10 @@ def _similar(key, lab, nk, corpus, allh, thr=0.8):
         if n2 == nk:
             rr = 1.0
         elif len(nk.split()) >= 4 and abs(len(n2) - len(nk)) < 0.4 * len(nk):
-            rr = difflib.SequenceMatcher(None, nk, n2).ratio()
+            sm = difflib.SequenceMatcher(None, nk, n2)
+            if sm.real_quick_ratio() < thr or sm.quick_ratio() < thr:
+                continue
+            rr = sm.ratio()
             if rr < thr:
                 continue
         else:
@@ -652,8 +734,8 @@ def _span(key, a=None, b=None):
 def cmd_data(key, a=None, b=None):
     corpus = _corpus()
     allh = all_hebrew()
-    nm = names()
-    fs = formulas()
+    nm = names(key)
+    fs = formulas(key)
     sp = _span(key, a, b)
     print(f"# {key} ({UNITS[key][1]}): line data {sp[0]['label']}–{sp[-1]['label']}\n")
     print("Words: form – treebank lemma (the parse decoded; the relation) – a machine-checked annotation, not a reading: "
@@ -682,6 +764,116 @@ def cmd_data(key, a=None, b=None):
             for rr, k2, l2, n2, h in _similar(key, r["label"], nk, corpus, allh)[:5]:
                 print(f"- {'identical' if rr == 1.0 else f'similar {rr:.2f}'}: {k2} {l2} → {h}")
         print()
+
+
+def token_words(r):
+    """[(token of the base line, [its treebank words])]: a token the treebank splits (οὐδέ) keeps all its parts."""
+    ws, out, j = r["words"], [], 0
+    for t in P.tokens(r["text"]):
+        n, got, acc = P.norm(t), [], ""
+        while j < len(ws) and len(acc) < len(n):
+            w = P.norm(ws[j]["form"])
+            if not n.startswith(acc + w) and ws[j].get("note") != f"text {t}" and ws[j].get("note") != "unaligned":
+                break
+            got.append(ws[j])
+            acc += w
+            j += 1
+        out.append((t.strip("[]†"), got))
+    return out
+
+
+_HM = {"n": "", "a": "תואר", "v": "", "p": "כינוי", "m": "מספר"}
+_HT = {"p": "הווה", "i": "אימפרפקט", "r": "פרפקט", "l": "פלוסקוומפרפקט", "t": "עתיד מושלם", "f": "עתיד", "a": "אאוריסט"}
+_HO = {"i": "", "s": "קוניונקטיב", "o": "אופטטיב", "n": "שם הפועל", "m": "ציווי", "p": "בינוני"}
+_HV = {"a": "", "p": "סביל", "m": "מדיום", "e": "מדיום־סביל"}
+_HC = {"n": "נושא", "g": "קניין", "d": "דאטיב", "a": "מושא", "v": "פנייה", "l": "מקום"}
+
+
+def heb_parse(tag):
+    """The postag in Hebrew, short: 'v3saia---' → 'אאוריסט 3 יחיד'."""
+    if len(tag) < 9 or tag[0] not in _HM:
+        return ""
+    num = {"s": "יחיד", "p": "רבים", "d": "זוגי"}.get(tag[1 if tag[0] != "v" else 2] if tag[0] == "v" else tag[2], "")
+    out = [_HM[tag[0]]]
+    if tag[0] == "v":
+        out += [_HT.get(tag[3], ""), _HO.get(tag[4], ""), _HV.get(tag[5], "")]
+        if tag[1] in "123":
+            out.append(tag[1])
+    if tag[6] == "f" and tag[0] in "vap":
+        out.append("נקבה")
+    out += [num, _HC.get(tag[7], "")]
+    if tag[8] in "cs":
+        out.append({"c": "יתרון", "s": "הפלגה"}[tag[8]])
+    return " ".join(x for x in out if x)
+
+
+def cmd_brief(key, a=None, b=None, blind=False):
+    """The compact line data of the hymns: the numbered words of the base line (= the items of a draft's `=` line)."""
+    corpus, allh = _corpus(), all_hebrew()
+    for r in _span(key, a, b):
+        tag = mark_tag(key, r["mark"])
+        print(f"### {r['label']}" + (f"  [the Hebrew opens with {tag}]" if tag and not blind else ""))
+        print(r["text"])
+        print(" | ".join(f"{i} {t}: " + (" + ".join(f"{w['lemma']} {w['parse']}" for w in ws) or "(no analysis)")
+                         for i, (t, ws) in enumerate(token_words(r), 1)))
+        srcf = flat(r["text"])
+        sim = _similar(key, r["label"], srcf, corpus, allh)[:4] if len(srcf.split()) >= 3 else []
+        if blind:
+            if sim:
+                print("  like: " + ", ".join(f"{k2} {l2}" for _, k2, l2, _, _ in sim))
+            continue
+        lems, caps = [fl(w["lemma"]) for w in r["words"]], caps_of(r)
+        x = [f"{hv}" for lm, hv, hp, st, t in names(key) if lm in lems and caps.get(lm)]
+        x += [f"{fid} `{hrx}`" for fid, grx, hrx, _ in formulas(key) if re.search(grx, srcf)]
+        x += [what for lrx, hrx, what in REQUIRED if any(re.search(lrx, y) for y in lems)]
+        if x:
+            print("  fixed: " + " ; ".join(x))
+        for rr, k2, l2, n2, h in sim:
+            print(f"  {'=' if rr == 1.0 else '~'} {k2} {l2} {n2 if rr < 1 else ''} → {h}")
+
+
+def cmd_compile(key, path, force=False):
+    """A draft (see run-6--translator-brief.md) → entries of the annotated file, in the base's order.
+    Draft: `## heading`, `### label`, `> Hebrew`, `= item | item | …` (one item per word of the base line: the Hebrew,
+    `-` for a word without one; `Hebrew :: gloss`; `Hebrew // a corrected parse`), then the bullets as they are."""
+    ap = annotated_path(key)
+    old = open(ap, encoding="utf-8").read().rstrip("\n") if os.path.exists(ap) else f"# {UNITS[key][1]} – תרגום מוער"
+    have = set(re.findall(r"^### (\S+)$", old, re.M))
+    out, bad, n, cur = [], 0, 0, None
+    for l in open(path, encoding="utf-8"):
+        l = l.rstrip("\n")
+        m = re.match(r"^### (\S+)\s*$", l)
+        if m:
+            cur = m.group(1)
+            if not row(key, cur) or (cur in have and not force):
+                print(f"{cur}: {'already in the annotated file' if row(key, cur) else 'no such base line'}")
+                bad += 1
+            n += 1
+            out += ["", l, "`" + (row(key, cur) or {"text": ""})["text"] + "`"]
+        elif l.startswith("= ") and cur and row(key, cur):
+            items, tw = [x.strip() for x in l[2:].split("|")], token_words(row(key, cur))
+            if len(items) != len(tw):
+                print(f"{cur}: {len(items)} items for {len(tw)} words: " + " | ".join(t for t, _ in tw))
+                bad += 1
+                continue
+            seg = []
+            for it, (t, ws) in zip(items, tw):
+                it, _, corr = (x.strip() for x in it.partition("//"))
+                hb, _, gloss = (x.strip() for x in it.partition("::"))
+                lem = " + ".join(w["lemma"] for w in ws)
+                par = corr or ", ".join(x for x in (heb_parse(w["postag"]) for w in ws) if x)
+                hb = hb.replace('"', "״")
+                seg.append(f"`{t}` – {lem or '?'}" + (f' "{gloss}"' if gloss else "") + (f", {par}" if par else "") +
+                           (" (–)" if hb in ("-", "–", "") else f' ("{hb}")'))
+            out.append("- **פירוק:** " + "; ".join(seg) + ".")
+        elif l.startswith("## "):
+            out += ["", l]
+        elif l.strip():
+            out.append(l)
+    if bad:
+        sys.exit(f"{bad} problem(s): nothing written")
+    open(ap, "w", encoding="utf-8").write(old + "\n" + "\n".join(out) + "\n")
+    print(f"{n} entries added to {os.path.basename(ap)}")
 
 
 def cmd_fill(path):
@@ -809,16 +1001,16 @@ def cmd_gates():
     for rx, cond, why in TRAPS:
         print(f"  {rx}  [{cond}]  {why}")
     print("\nFORMULAS:")
-    for fid, g, h, lines in formulas():
+    for fid, g, h, lines in formulas("DM"):
         print(f"  {fid}: {g}  →  {h}   ({lines})")
     print("\nNAMES:")
-    for lm, hv, hp, st, t in names():
+    for lm, hv, hp, st, t in names("DM"):
         print(f"  {lm} = {hv}{' ★' if st else ''}{' (T)' if t else ''}")
 
 
 def cmd_selftest():
     n, fails = 0, 0
-    for cells in _table("10."):
+    for cells in _table("10.") + _table("10.", HYMNS_MD):
         if len(cells) < 3:
             continue
         m = re.match(r"^([A-Z]+) (\S+)$", cells[0])
@@ -901,6 +1093,10 @@ def main():
         return cmd_units()
     if cmd == "data" and rest:
         return cmd_data(*rest[:3])
+    if cmd == "brief" and rest:
+        return cmd_brief(*rest[:3], blind="--blind" in a)
+    if cmd == "compile" and len(rest) == 2:
+        return cmd_compile(rest[0], rest[1])
     if cmd == "fill" and rest:
         for p in rest:
             cmd_fill(p)
