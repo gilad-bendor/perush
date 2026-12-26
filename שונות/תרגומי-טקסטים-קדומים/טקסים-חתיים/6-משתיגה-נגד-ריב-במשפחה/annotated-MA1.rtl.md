@@ -168,6 +168,7 @@
 - **פירוק:** `kāša=wa=(t)ta` – kāša "behold" + =wa (quotative) + =tta "(to) you", sg. ("הנה … לפניך"); `parā tittanunun` – parā "forth" + tittanu- "set up", pret. 1sg ("העמדתי"); `mantallīēš` – mantalli-, a kind of tongue, nom.-acc. pl. c. ("המנטלי"); `EME{ḪÁ}-eš` – EME "tongue", pl. c. ("את לשונות").
 - **תרגומים:** HPM: "les langues mantalli-".
 - **הערות:** *mantalli-* – מין של לשונות; משמעה המדויק אינו ידוע, ולכן בתעתיק.
+- **הערת שוליים:** מַנְטַלִי: מין של לשונות; משמעו המדויק אינו ידוע.
 
 ### 27
 `nu=wa=šmaš kāša kēdani U4-ti {D}UTU-i kattan EME{ḪÁ} aniyanzi`
@@ -203,8 +204,8 @@
 
 ### 32
 `tueggaš=ašmaš=kan SÍG ZA.GÌN SÍG SA5 šūil anda iyazzi`
-> לגופם היא עושה צמר כחול (ו)צמר אָדֹם לחוט,
-- **פירוק:** `tueggaš=ašmaš=kan` – tuekka- "body", d.-l. pl. + =šmaš "their, to them" + =kan ("לגופם"); `SÍG ZA.GÌN` – SÍG "wool" + ZA.GÌN "blue" ("צמר כחול"); `SÍG SA5` – SÍG "wool" + SA₅ "red" ("צמר אדם"); `šūil` – šuil- "thread", acc. n. ("לחוט"); `anda iyazzi` – anda "in" + iya- "make", pres. 3sg ("עושה").
+> היא עושה חוט לגופם מצמר כחול (ו)מצמר אָדֹם,
+- **פירוק:** `tueggaš=ašmaš=kan` – tuekka- "body", d.-l. pl. + =šmaš "their, to them" + =kan ("לגופם"); `SÍG ZA.GÌN` – SÍG "wool" + ZA.GÌN "blue" ("מצמר כחול"); `SÍG SA5` – SÍG "wool" + SA₅ "red" ("מצמר אדם"); `šūil` – šuil- "thread", acc. n. ("חוט"); `anda iyazzi` – anda "in" + iya- "make", pres. 3sg ("עושה").
 - **תרגומים:** HPM: "Elle confectionne un fil de laine bleue et de laine rouge" – כך גם אנו.
 - **הערות:** החוט הוא של שני הצבעים יחד; ב־70 הוא מנותק מהם.
 
@@ -246,11 +247,13 @@
 - **תרגומים:** HPM: "a séparer pour vous les langues de ces jours".
 - **הערות:** אַנְדָּלִיָּה – אלוהות שאינה נזכרת בטקס עוד. הדיבור אומר בעבר מה שהזקנה עשתה זה עתה בסכין (35).
 - **הערות:** "עתה" בלי ו־: כאן נסגר המשפט שנפתח בשורה הקודמת. [סטייה מן הנוסחה: סיום המשפט הפתוח]
+- **הערת שוליים:** אַנְדָּלִיָּה: אלוהות; בטקס הזה היא נזכרת רק כאן.
 
 ### 39
 `n=an=kan ḫaššī [pe]ššiyazzi`
 > ומשליכה אותו אל הָאָח.
 - **פירוק:** `n=an=kan` – nu "and" + =an "it, him", acc. sg. c. + =kan ("אותו"); `ḫaššī [pe]ššiyazzi` – ḫašša- (GUNNI) "hearth", d.-l. sg. + peššiya- "throw", pres. 3sg ("ומשליכה … אל האח").
+- **הערת שוליים:** הָאָח: מקום האש בבית.
 
 ## § 11 – הדג, פר הים
 
@@ -274,7 +277,7 @@
 > "הדג הזה הוא פר הים.
 - **פירוק:** `kāš=wa KU6-uš` – kā- "this", nom. sg. c. + =wa (quotative) + KU₆ "fish", nom. sg. c. ("הדג הזה"); `arunaš GU4.MAḪ-aš` – aruna- "sea", gen. + GU₄.MAḪ "bull", nom. sg. c. ("פר הים").
 - **הערות:** הדג נקרא "פר הים"; למה – אינו נאמר. המשל שאחריו (44–45) בנוי על פועל אחד, *tuḫš-* "לנתק" (44, 45, ואחריהם 54, 70, 74, 75).
-- **הערת שוליים:** הסימנים GU₄.MAḪ, "פר" (מילולית "שור גדול").
+- **הערת שוליים:** "פר" כתוב כאן בסימנים GU₄.MAḪ, מילולית "שור גדול"; למה הדג נקרא כך – אינו נאמר.
 
 ### 44
 `nu=wa=kan kāš KU6 māḫḫan arunaz tuḫḫuštat`
@@ -607,7 +610,7 @@
 
 ### 98
 `KA×U-i EME-i ḫūrtāuš`
-> אל הפה, אל הלשון – הקללות."
+> הקללות – אל הפה, אל הלשון."
 - **פירוק:** `KA×U-i EME-i` – KAxU (aiš) "mouth", d.-l. sg. + EME (lala-) "tongue", d.-l. sg. ("אל הפה, אל הלשון"); `ḫūrtāuš` – ḫurtai- "curse", nom.-acc. pl. c. ("הקללות").
 - **תרגומים:** HPM: "(Que) les malédictions (soient) dans (sa) bouche (et sa) langue" – פיו ולשונו של הַשֶּׂה; אנו משאירים פתוח: "אל הפה, אל הלשון".
 
@@ -688,9 +691,9 @@
 
 ### 112
 `KA×U-i EME-i ḫūrtauš=(š)a EGIR-an`
-> וגם הקללות – מאחורי הפה, הלשון."
-- **פירוק:** `KA×U-i EME-i` – KAxU (aiš) "mouth", d.-l. sg. + EME (lala-) "tongue", d.-l. sg. ("מאחורי הפה, הלשון"); `ḫūrtauš=(š)a EGIR-an` – ḫurtai- "curse", nom. pl. c. + =a "and, also" + EGIR-an "behind" ("וגם הקללות – מאחורי").
-- **נוסחים:** MA2 69: "מאחורי הפה, הלשון וגם הקללות".
+> וגם הקללות – מאחורי הפה (ו)הלשון."
+- **פירוק:** `KA×U-i EME-i` – KAxU (aiš) "mouth", d.-l. sg. + EME (lala-) "tongue", d.-l. sg. ("מאחורי הפה (ו)הלשון"); `ḫūrtauš=(š)a EGIR-an` – ḫurtai- "curse", nom. pl. c. + =a "and, also" + EGIR-an "behind" ("וגם הקללות – מאחורי").
+- **נוסחים:** MA2 69: "מאחורי הפה (ו)הלשון וגם הקללות".
 - **תרגומים:** HPM: "Les malédictions aussi (sont) derrière (sa) bouche (et sa) langue"; כך גם אנו, בלי לומר של מי הפה.
 
 ## § 23 – הַשֶּׂה השחור נשרף
@@ -916,11 +919,11 @@
 > וכך אומרת:
 - **פירוק:** כמו 36.
 
-## § 29 – הרגל, הגב והשן
+## § 29 – הָרֶגֶל, הגב והשן
 
 ### 151
 `[karapdu=wa pidd]alliš GÌR-aš idālun EME-an`
-> "[תרים] הרגל *המהירה* את הלשון הרעה!
+> "[תרים] הָרֶגֶל *המהירה* את הלשון הרעה!
 - **פירוק:** `[karapdu=wa` – karp- "lift, carry", imper. 3sg + =wa (quotative) ("תרים"); `pidd]alliš GÌR-aš` – pittalli- "swift"? (pittai- "run") + GÌR (pata-) "foot", nom. sg. c. ("הרגל המהירה"); `idālun EME-an` – idālu- "evil" + EME (lala-) "tongue", acc. sg. c. ("הלשון הרעה").
 - **הערות:** "מהירה": *pittalli-* קרוב לפועל *pittai-* "לרוץ". התכונות של בעל החיים הן הכלי: הרגל, הגב והשן מתבקשים להרים את הלשון הרעה (151–153).
 
@@ -1019,6 +1022,7 @@
 > ואחר כך היא עושה אִישְׁנוּרִי של טיט,
 - **פירוק:** `EGIR-anda=ma` – EGIR-anda "afterwards" + =ma ("ואחר כך"); `IM-aš` – IM "clay", gen. sg. ("של טיט"); `išnūrin` – {DUG}išnuri- / išnura-, a (dough-)vessel, acc. sg. c. ("אישנורי"); `iyazzi` – iya- "make, do", pres. 3sg ("עושה").
 - **הערות:** *išnūri-*: השם קרוב ל־*išna-* "בצק" (קערת לישה?); הוא כלי של אִשְׁתַּר (172).
+- **הערת שוליים:** אִישְׁנוּרִי: כלי; שמו קרוב למילה החיתית לבצק.
 
 ### 167
 `n=ašta Ì-an anda lāḫui`
@@ -1150,7 +1154,7 @@
 - **פירוק:** `[n=an=za` – nu "and" + =an "it, him", acc. sg. c. + =za (reflexive) ("לו"); `n]akkuššin` – nakkušši- (Hurrian loanword) "one let go", acc. sg. c. ("נקושי"); `ḫalziššai` – ḫalzai- "call", iter., pres. 3sg ("וקוראת").
 - **תרגומים:** HPM: "bouc émissaire"; מונח של המתרגמת מויקרא טז; אנו מתעתקים. זהו שֶׂה (UDU).
 - **הערות:** *nakkušši-* – מילה חורית השאולה לחיתית, "המשולח". הַשֶּׂה מוקדש לשמש אך אינו נהרג (194), והזקנה לוקחת אותו לעצמה (195). מה היא עושה בו אינו נאמר.
-- **הערת שוליים:** נַקּוּשִׁי: מילה חורית לבהמה "משולחת". השֶּׂה הזה אינו נהרג; הזקנה לוקחת אותו לעצמה.
+- **הערת שוליים:** נַקּוּשִׁי: מילה חורית לבהמה "משולחת". השֶּׂה הזה אינו נהרג; הזקנה לוקחת אותו לעצמה. "לכם" (190) – אדוני הטקס.
 
 ### 187
 `nu=za {MUNUS}ŠU.GI NINDA.GUR4.R[A] KU7 tar[n]aš {DUG}KUKU GEŠTIN=ya dāi`
@@ -1289,9 +1293,9 @@
 
 ### 210
 `šarlānza=wa {D}UTU-uš KA×U-i EME-i EGIR-ŠU`
-> "מרומם אֵל השמש, מאחורי הפה, הלשון!"
-- **פירוק:** `šarlānza=wa` – šarlai- "exalt", ptcp. nom. sg. c. + =wa (quotative) ("מרומם"); `{D}UTU-uš` – {D}UTU "Sun-god", nom. ("אל השמש"); `KA×U-i EME-i` – KAxU (aiš) "mouth", d.-l. sg. + EME (lala-) "tongue", d.-l. sg. ("מאחורי הפה, הלשון"); `EGIR-ŠU` – EGIR(-ŠU) "behind (it)" ("מאחורי").
-- **נוסחים:** MA3 83: "מרומם הוא, אֵל השמש, מאחורי הפה, הלשון".
+> "מרומם אֵל השמש, מאחורי הפה (ו)הלשון!"
+- **פירוק:** `šarlānza=wa` – šarlai- "exalt", ptcp. nom. sg. c. + =wa (quotative) ("מרומם"); `{D}UTU-uš` – {D}UTU "Sun-god", nom. ("אל השמש"); `KA×U-i EME-i` – KAxU (aiš) "mouth", d.-l. sg. + EME (lala-) "tongue", d.-l. sg. ("מאחורי הפה (ו)הלשון"); `EGIR-ŠU` – EGIR(-ŠU) "behind (it)" ("מאחורי").
+- **נוסחים:** MA3 83: "מרומם הוא, אֵל השמש, מאחורי הפה (ו)הלשון".
 - **תרגומים:** HPM: "Le grandiose dieu Soleil (est) derrière la bouche (et) la langue" – כך גם אנו; *šarlant-* מן *šarlai-* "לרומם".
 
 ## § 39 – האש מימין ומשמאל ושבע המצבות

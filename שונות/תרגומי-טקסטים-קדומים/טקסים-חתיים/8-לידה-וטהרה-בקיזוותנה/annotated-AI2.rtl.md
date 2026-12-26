@@ -16,7 +16,7 @@
 > כאשר מישהו שָׂם אִידְחִי בבית הָאֵל, במקום קדוש,
 - **פירוק:** `mān` – mān "if, when" ("כאשר"); `INA É.DINGIR-LIM` – INA (Akk.) "in, to" + É.DINGIR-LIM "house of the god, temple" ("בבית האל"); `šuppai pedi` – šuppi- "holy", dat.-loc. sg. + peda- "place", dat.-loc. sg. ("במקום קדוש"); `idḫiuš` – itḫi- (Hurr.), an impurity(?), acc. pl. c. ("אידחי"); `kuiški` – kuiški "some, any", nom. sg. c. ("מישהו"); `anda dāi` – anda "in, inside" + dai- "put", pres. 3sg ("שם").
 - **תרגומים:** HPM: "idḫi-Unreinheiten bringt".
-- **הערת שוליים:** אִידְחִי (*itḫi-*, *idḫi-*) היא מילה חורית; TLHdig: "(Unreinheit)", דבר טמא. מהו הדבר, אינו נאמר.
+- **הערת שוליים:** אִידְחִי (*itḫi-*, *idḫi-*) היא מילה חורית לדבר טמא (TLHdig). מהו הדבר, אינו נאמר.
 
 ## § 2 – קלקול בבית האל
 
@@ -112,7 +112,7 @@
 > ואומר:
 - **פירוק:** `memai` – memai- "speak, say", pres. 3sg ("ואומר").
 
-## § 9 – "אם בשלה אל השמים הלכת"
+## § 9 – "אם בגללה אל השמים הלכת"
 
 ### 18
 `DINGIR-LUM kuedani kuedani papranni peran arḫa piddaitta`
@@ -123,8 +123,8 @@
 
 ### 19
 `nu=šši mān nepiši paitta`
-> אם בשלה אל השמים הָלַכְתָּ,
-- **פירוק:** `nu=šši` – nu "and" + =ši "to him, to her", dat. ("בשלה"); `mān` – mān "if, when" ("אם"); `nepiši` – nepiš- "sky, heaven", dat.-loc. sg. ("אל השמים"); `paitta` – pai- "go", pret. 2sg ("הלכת").
+> אם בגללה אל השמים הָלַכְתָּ,
+- **פירוק:** `nu=šši` – nu "and" + =ši "to him, to her", dat. ("בגללה"); `mān` – mān "if, when" ("אם"); `nepiši` – nepiš- "sky, heaven", dat.-loc. sg. ("אל השמים"); `paitta` – pai- "go", pret. 2sg ("הלכת").
 
 ### 20
 `mān=kan ḪUR.SAG-i paitta`
@@ -336,7 +336,7 @@
 > ושורף אותו לָאֵל, לחַארִי (ו)לאַמְבַּשִּׁי, לפני הנהר.
 - **פירוק:** `n=an` – nu "and" + =an "him, her, it", acc. sg. c. ("אותו"); `ANA DI[NGIR-LIM` – ANA (Akk.) "to, for, on" + DINGIR-LIM "god", gen. (Akk.) ("לאל"); `ḫariya` – ḫari- (Hurr.) "road"(?), an offering term, dat.-loc. sg. ("לחארי"); `ambašši` – ambašši- (Hurr.) "burnt offering", dat.-loc. sg. ("לאמבשי"); `ÍD-i=ššan peran` – ÍD "river", dat.-loc. sg. + local particle + peran "before, in front" ("לפני הנהר"); `warnu[zi` – warnu- "burn", pres. 3sg ("ושורף").
 - **תרגומים:** HPM: "für die Gottheit „für den Weg“ als ambašši-Opfer", ובהערה: ההקרבה "לדרך" מחזקת את המשיכה שלפניה (16).
-- **הערת שוליים:** חַארִי ואַמְבַּשִּׁי (*ḫari*, *ambašši*) הן מילים חוריות של ההקרבה. לראשונה נותנת HPM "Weg", דרך; לשנייה TLHdig: "Brandopfer", קרבן נשרף.
+- **הערת שוליים:** חַארִי ואַמְבַּשִּׁי (*ḫari*, *ambašši*) הן מילים חוריות של ההקרבה. הראשונה היא "דרך" (HPM), השנייה – קרבן נשרף (TLHdig).
 
 ## § 21 – הריטונים חוזרים; שני הקופתי
 
@@ -355,7 +355,7 @@
 > ובשער מכים שני קוּפְּתִי:
 - **פירוק:** `āškaz` – āška- "gate", abl. ("ובשער"); `2 kuptiuš` – "2" + kupti- (Hurr.), a cult object, acc. pl. c. ("שני קופתי"); `walḫanzi` – walḫ- "strike", pres. 3pl ("מכים").
 - **תרגומים:** HPM: "schlägt/errichtet man 2 kupti(-Herdaltäre)".
-- **הערת שוליים:** קוּפְּתִי (*kupti*) הוא חפץ פולחן ששמו חורי. HPM: "Herdaltar", מזבח־אח; TLHdig: יתד בפתח של מקום קדוש. "מכים" הוא הפועל שבו תוקעים גם יתדות (BI 43).
+- **הערת שוליים:** קוּפְּתִי (*kupti*) הוא חפץ פולחן ששמו חורי. לפי HPM הוא מזבח־אח, לפי TLHdig יתד בפתח של מקום קדוש. הפועל "מכים" משמש בטקס הלידה גם לתקיעת יתדות.
 
 ## § 22 – לאלים הזכרים ולאלות של השינפשי
 
@@ -363,7 +363,7 @@
 `ŠÀ.BA 1 kuptin ANA DINGIR{MEŠ} LÚ{MEŠ} {É}šinapšiyaš`
 > מהם קוּפְּתִי אחד לָאֵלִים הזכרים של השִׁינַפְּשִׁי,
 - **פירוק:** `ŠÀ.BA` – ŠÀ.BA "of them, therein" ("מהם"); `1 kuptin` – "1" + kupti- (Hurr.), a cult object, acc. sg. c. ("קופתי אחד"); `ANA DINGIR{MEŠ} LÚ{MEŠ}` – ANA (Akk.) "to, for, on" + DINGIR "god", pl. + LÚ "man; male", pl. ("לאלים הזכרים"); `{É}šinapšiyaš` – {É}šinapši-, a sacred building, gen. sg. ("של השינפשי").
-- **הערת שוליים:** השִׁינַפְּשִׁי (*šinapši-*) הוא מבנה קדוש שצורתו אינה ידועה; TLHdig: "(Tempelgebäude)".
+- **הערת שוליים:** השִׁינַפְּשִׁי (*šinapši-*) הוא מבנה קדוש שצורתו אינה ידועה.
 
 ### 58
 `1 kuptin=ma ANA DINGIR{MEŠ} MUNUS{MEŠ} {É}šinapšiyaš`
@@ -377,7 +377,7 @@
 > וביום השני מקריבים לאוּזִי ולזוּרְקִי,
 - **פירוק:** `INA UD 2{KAM}=ma` – INA (Akk.) "on" + UD "day" + 2.KAM "second" + =ma "and, but" ("וביום השני"); `uziya` – uzi- (Hurr.) "flesh"(?), an offering, dat.-loc. sg. ("לאוזי"); `zurgiya` – zurki- (Hurr.) "blood", an offering, dat.-loc. sg. ("ולזורקי"); `šipandanzi` – šipant- "offer, libate", pres. 3pl ("מקריבים").
 - **תרגומים:** HPM: "vollzieht man Fleisch(opfer) und Blut(ritus)".
-- **הערת שוליים:** אוּזִי וזוּרְקִי (*uzi*, *zurki*) הן מילים חוריות; TLHdig: "Fleisch(?); Fleischopfer(?)", "Blut; Blutopfer" – בשר ודם. שֶׁחֶלִּישְׁקִי (*šeḫelliški*, 60): "(Reinigungsritual)", טקס טיהור.
+- **הערת שוליים:** אוּזִי וזוּרְקִי (*uzi*, *zurki*) הן מילים חוריות: אולי "בשר", ו"דם". שֶׁחֶלִּישְׁקִי (*šeḫelliški*, 60): טקס טיהור (TLHdig).
 
 ### 60
 `išpanti=ma šeḫiliškin pian[z]i`
@@ -404,7 +404,7 @@
 `INA UD 3{KAM} ANA DINGIR-LIM gangati [p]ianzi`
 > ביום השלישי נותנים לָאֵל גַּנְגַּתִי.
 - **פירוק:** `INA UD 3{KAM}` – INA (Akk.) "in, to" + UD "day" + 3.KAM "third" ("ביום השלישי"); `ANA DINGIR-LIM` – ANA (Akk.) "to, for, on" + DINGIR-LIM "god", gen. (Akk.) ("לאל"); `gangati` – gangati-, a plant and the rite done with it, acc. sg. n. ("גנגתי"); `p]ianzi` – pai- "give", pres. 3pl ("נותנים").
-- **הערת שוליים:** גַּנְגַּתִי (*gangati*) הוא צמח ששמו נקרא גם על הטקס שנעשה בו; HPM: "den gangati-Ritus".
+- **הערת שוליים:** גַּנְגַּתִי (*gangati*) הוא צמח ששמו נקרא גם על הטקס שנעשה בו.
 
 ## § 26 – הנשר, הבז ובעלי החיים סביב האל
 
@@ -437,7 +437,7 @@
 - **פירוק:** `EGIR-anda=ma` – EGIR-anda "afterwards" + =ma "and, but" ("ואחר כך"); `2 MUŠEN.GAL` – "2" + MUŠEN.GAL "goose" ("שני אווזים"); `ŠA É.DINGIR-LIM KÁ-aš peran` – ŠA (Akk.) "of" + É.DINGIR-LIM "temple" + KÁ "gate", gen. + peran "before, in front" ("לפני שער בית האל"); `parliya` – parli- (Hurr.), an offence(?), dat.-loc. sg. ("לפרלי"); `arniya` – arni- (Hurr.) "guilt"(?), dat.-loc. sg. ("לארני"); `warnuwanzi` – warnu- "burn", pres. 3pl ("שורפים").
 - **נוסחים:** כתב יד אחר כותב *wa-aḫ-nu-wa-a[n-zi]* "מסובבים" במקום "שורפים".
 - **תרגומים:** HPM: "für (die Beseitigung von) „Ärgernis“ (und) „Schuld“".
-- **הערת שוליים:** פַּרְלִי, אַרְנִי, תּוּוַנְדִיחִי ואֶנוּמַשִּׁי (*parli*, *arni*, *tuwantiḫi*, *enumašši*) הן מילים חוריות. HPM לשתי הראשונות: "Ärgernis", "Schuld" – רוגז ואשמה; TLHdig ל־*arni*: "Sünde", ל־*enumašši*: "Besänftigung(?)", פיוס. ל־*tuwantiḫi* אין פירוש.
+- **הערת שוליים:** פַּרְלִי, אַרְנִי, תּוּוַנְדִיחִי ואֶנוּמַשִּׁי (*parli*, *arni*, *tuwantiḫi*, *enumašši*) הן מילים חוריות. פרלי היא "רוגז" וארני "אשמה" (HPM); אנומשי – אולי "פיוס" (TLHdig); לתוונדיחי אין פירוש.
 
 ## § 30 – שני אווזים בפנים
 
@@ -453,7 +453,7 @@
 `1 SILA4=ma INA É.DINGIR-LIM=kan anda keldiya ambašši warnuwanzi`
 > וטלה אחד שורפים בתוך בית הָאֵל, לקֶלְדִי (ו)לאַמְבַּשִּׁי.
 - **פירוק:** `1 SILA4=ma` – "1" + SILA₄ "lamb" + =ma "and, but" ("וטלה אחד"); `INA É.DINGIR-LIM=kan anda` – INA (Akk.) "in, to" + É.DINGIR-LIM "house of the god, temple" + local particle + anda "in, inside" ("בתוך בית האל"); `keldiya` – keldi- (Hurr.) "well-being", dat.-loc. sg. ("לקלדי"); `ambašši` – ambašši- (Hurr.) "burnt offering", dat.-loc. sg. ("לאמבשי"); `warnuwanzi` – warnu- "burn", pres. 3pl ("שורפים").
-- **הערת שוליים:** קֶלְדִי (*keldi*) היא מילה חורית; TLHdig: "Wohlbefinden", רווחה; HPM: "Heil".
+- **הערת שוליים:** קֶלְדִי (*keldi*) היא מילה חורית: "רווחה, בריאות" (TLHdig, HPM).
 
 ## § 32 – השה לקלדי
 
@@ -466,15 +466,15 @@
 
 ### 71
 `IŠTU É {D}Ḫepat=ia=kan tapūša MUŠEN{ḪI.A} SILA4 QĀT[AMM]A warnuwanzi`
-> וגם בצד בית חֶבַּת שורפים ציפורים (ו)טלה, כמו כן,
-- **פירוק:** `IŠTU É {D}Ḫepat=ia=kan tapūša` – IŠTU (Akk.) "from" + É "house" + Ḫepat, goddess + =ya "and, also" + local particle + tapuša "beside" ("וגם בצד בית חבת"); `MUŠEN{ḪI.A}` – MUŠEN "bird", pl. ("ציפורים"); `SILA4` – SILA₄ "lamb" ("טלה"); `QĀT[AMM]A` – QĀTAMMA (Akk.) "likewise, so" ("כמו כן"); `warnuwanzi` – warnu- "burn", pres. 3pl ("שורפים").
+> וגם בצד בית חֶבַּת שורפים כך ציפורים (ו)טלה,
+- **פירוק:** `IŠTU É {D}Ḫepat=ia=kan tapūša` – IŠTU (Akk.) "from" + É "house" + Ḫepat, goddess + =ya "and, also" + local particle + tapuša "beside" ("וגם בצד בית חבת"); `MUŠEN{ḪI.A}` – MUŠEN "bird", pl. ("ציפורים"); `SILA4` – SILA₄ "lamb" ("טלה"); `QĀT[AMM]A` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `warnuwanzi` – warnu- "burn", pres. 3pl ("שורפים").
 
 ## § 34 – עוד לקלדי
 
 ### 72
 `keldiya=ia QĀTAMMA šipandanzi`
-> וגם לקֶלְדִי מקריבים, כמו כן.
-- **פירוק:** `keldiya=ia` – keldi- (Hurr.) "well-being", dat.-loc. sg. + =ya "and, also" ("וגם לקלדי"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כמו כן"); `šipandanzi` – šipant- "offer, libate", pres. 3pl ("מקריבים").
+> וגם לקֶלְדִי מקריבים כך.
+- **פירוק:** `keldiya=ia` – keldi- (Hurr.) "well-being", dat.-loc. sg. + =ya "and, also" ("וגם לקלדי"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `šipandanzi` – šipant- "offer, libate", pres. 3pl ("מקריבים").
 
 ## § 35 – סוף הלוח
 

@@ -23,7 +23,7 @@
 - **פירוק:** `harnāiš` – ḫarnāi-, a liquid, nom. sg. c. ("והרנאי"); `kui[š` – kui- "which", nom. sg. c. ("אשר").
 - **תרגומים:** HPM משאירה *harnāi-* בתעתיק.
 - **הערות:** ההַרְנָאִי שפוך בתוך כלי (68), נלקח מקערה גדולה (58) וסוגרים עליו (61). הוא אינו המשבר (*harnau-*), אף ששני השמות דומים מאוד, והטקסט עצמו מתבלבל ביניהם פעם אחת (68).
-- **הערת שוליים:** הַרְנָאִי (*ḫarnāi-*) הוא נוזל שזהותו אינה ידועה; TLHdig: "Süßmilch(?)", חלב מתוק, בסימן שאלה. הוא נבדל מן הַמַּשְׁבֵּר (*ḫarnau-*), כיסא הלידה.
+- **הערת שוליים:** הַרְנָאִי (*ḫarnāi-*) הוא נוזל שזהותו אינה ידועה, אולי חלב מתוק (TLHdig). הוא נבדל מן הַמַּשְׁבֵּר (*ḫarnau-*), כיסא הלידה.
 
 ### 36
 `n=ašta apēl [ … kēz] kēzziya {GIŠ}GAG[ ... ]`
@@ -91,6 +91,7 @@
 > וגם שׁוּרִיתָה עושים? לפניו.
 - **פירוק:** `{SÍG}šurita=ya=kan` – {SÍG}šurita-, a woollen thing, acc. pl. n. + =ya "and, also" + local particle ("וגם שוריתה"); `peran arha` – peran "before, in front" + arḫa "away, off" ("לפניו"); `i[ya]nzi` – iya- "make", pres. 3pl ("עושים").
 - **הערות:** שׁוּרִיתָה היא דבר של צמר שצורתו אינה ידועה.
+- **הערת שוליים:** שׁוּרִיתָה: דבר של צמר שצורתו אינה ידועה.
 
 ## § 13 – ציפור־החורים סביב כלי האשה
 
@@ -109,7 +110,7 @@
 > והאשה מקריבה בחדר הפנימי לזוּרְקִי,
 - **פירוק:** `MUNUS` – MUNUS "woman" ("והאשה"); `É.[ŠÀ] anda` – É.ŠÀ "inner room" + anda "in, inside" ("בחדר הפנימי"); `zurkiya` – zurki- (Hurr.) "blood", an offering, dat.-loc. sg. ("לזורקי"); `šipanti` – šipant- "offer, libate", pres. 3sg ("מקריבה").
 - **הערות:** מה היא מקריבה, הכתוב אינו אומר.
-- **הערת שוליים:** זוּרְקִי (*zurki*) היא מילה חורית; TLHdig: "Blut; Blutopfer", דם או קרבן דם.
+- **הערת שוליים:** זוּרְקִי (*zurki*) היא מילה חורית: דם, או קרבן דם (TLHdig).
 
 ### 49
 `nu=za=[ka]n ŠU{MEŠ}=ŠU ārri`
@@ -121,7 +122,7 @@
 > ומוליכים אותה פנימה, לפני הַמַּשְׁבֵּר.
 - **פירוק:** `n=an` – nu "and" + =an "him, her, it", acc. sg. c. ("אותה"); `harnaui peran` – ḫarnau- "birth-stool", dat.-loc. sg. + peran "before, in front" ("לפני המשבר"); `anda pehudanzi` – anda "in, inside" + peḫute- "lead", pres. 3pl ("ומוליכים … פנימה").
 - **נוסחים:** B II 12: *n=an {LÚ}patiliš …* – "והפטילי מוליך אותה".
-- **הערת שוליים:** הַמַּשְׁבֵּר (*ḫarnau-*) הוא כיסא הלידה. TLHdig: "Gebärgestell".
+- **הערת שוליים:** הַמַּשְׁבֵּר (*ḫarnau-*) הוא כיסא הלידה.
 
 ## § 15 – שני האווזים
 
@@ -130,7 +131,7 @@
 > והוא מקריב אווז אחד לחַארִי,
 - **פירוק:** `1 MUŠEN.GAL` – "1" + MUŠEN.GAL "goose" ("אווז אחד"); `hāriya` – ḫari- (Hurr.) "road"(?), an offering term, dat.-loc. sg. ("לחארי"); `šipanti` – šipant- "offer, libate", pres. 3sg ("והוא מקריב").
 - **תרגומים:** HPM: "pour le chemin" – *ḫari* כמילה החורית ל"דרך". TLHdig אינו נותן לה פירוש.
-- **הערת שוליים:** חַארִי, חַאבִּי, אִיתְּקַלְזִי וקוּלַמוּשִׁי (*ḫari*, *ḫabi*, *itkalzi*, *kulamu(r)ši*) הן מילים חוריות שאומרות למה הקרבן נעשה. TLHdig ל־*itkalzi*: "Reinheit", טוהר; ל־*ḫabi*: מונח של ברכה; HPM ל־*ḫari*: "דרך". ל־*kulamurši* אין פירוש.
+- **הערת שוליים:** חַארִי, חַאבִּי, אִיתְּקַלְזִי וקוּלַמוּשִׁי (*ḫari*, *ḫabi*, *itkalzi*, *kulamu(r)ši*) הן מילים חוריות שאומרות למה הקרבן נעשה. איתקלזי היא "טוהר", חאבי – מונח של ברכה (TLHdig), חארי – "דרך" (HPM); לקולמושי אין פירוש.
 
 ### 52
 `1 MUŠEN.GAL=ma hābiya itkalzi[i]a kulamušiya šipanti`
@@ -231,7 +232,7 @@
 > ואִישָׁהּ, הפטילים ונשות הקַתְרָה הולכים,
 - **פירוק:** `{LÚ}MUZA=ŠU` – {LÚ}MUTU (Akk.) "husband" + -ŠU (Akk.) "his, her" ("ואישה"); `{LÚ.MEŠ}patilēš` – {LÚ}patili-, a cult official, nom. pl. ("הפטילים"); `{MUNUS.MEŠ}katreš=(š)a` – {MUNUS}katra-, a woman in the cult, nom. pl. + =a "and, but" ("ונשות הקתרה"); `pānzi` – pai- "go", pres. 3pl ("הולכים").
 - **תרגומים:** HPM: "s'en vont"; הפועל הוא "הולכים", והוא מכין את "ומשתחווים" (66), כמו ב־62.
-- **הערת שוליים:** נשות הקַתְרָה (*{MUNUS}katra-*) הן בעלות תפקיד בפולחן; TLHdig: "(Tempelfunktionärin)".
+- **הערת שוליים:** נשות הקַתְרָה (*{MUNUS}katra-*) הן בעלות תפקיד בפולחן.
 
 ### 66
 `n=at ANA MUNUS UŠKENNU`
@@ -255,14 +256,14 @@
 
 ### 69
 `nu ŠA É.ŠÀ KÁ-aš kuiuš arahza peran 2 {GIŠ}GAG walahzi`
-> ושתי היתדות אשר הוא תוקע בחוץ, לפני שער החדר הפנימי –
-- **פירוק:** `ŠA É.ŠÀ KÁ-aš` – ŠA (Akk.) "of" + É.ŠÀ "inner room" + KÁ "gate", gen. ("שער החדר הפנימי"); `peran` – peran "before, in front" ("לפני"); `kuiuš` – kui- "which", acc. pl. c. ("אשר"); `arahza` – araḫza "outside" ("בחוץ"); `2 {GIŠ}GAG` – "2" + GAG "peg" ("ושתי היתדות"); `walahzi` – walḫ- "strike", pres. 3sg ("הוא תוקע").
+> (על) שתי היתדות אשר הוא תוקע בחוץ, לפני שער החדר הפנימי,
+- **פירוק:** `ŠA É.ŠÀ KÁ-aš` – ŠA (Akk.) "of" + É.ŠÀ "inner room" + KÁ "gate", gen. ("שער החדר הפנימי"); `peran` – peran "before, in front" ("לפני"); `kuiuš` – kui- "which", acc. pl. c. ("אשר"); `arahza` – araḫza "outside" ("בחוץ"); `2 {GIŠ}GAG` – "2" + GAG "peg" ("שתי היתדות"); `walahzi` – walḫ- "strike", pres. 3sg ("הוא תוקע").
 
 ### 70
 `nu=(š)šan {DUG}kappin šarā dāi`
-> (עליהן) הוא שָׂם למעלה את כלי־הקפי,
+> הוא שָׂם למעלה את כלי־הקפי,
 - **פירוק:** `{DUG}kappin` – {DUG}kappi-, a vessel, acc. sg. c. ("את כלי־הקפי"); `šarā dāi` – šarā "up" + dai- "put", pres. 3sg ("הוא שם למעלה").
-- **הערות:** אפשר גם "הוא מרים את כלי־הקפי"; "עליהן" אינו כתוב, והוא בא מן היתדות שב־69.
+- **הערות:** אפשר גם "הוא מרים את כלי־הקפי"; "(על)" שב־69 אינו כתוב.
 
 ### 71
 `[š]er=ma=an=kan išdāpi`
@@ -287,6 +288,7 @@
 - **פירוק:** `mahhan=[m]a` – maḫḫan "when, as" + =ma "and, but" ("וכאשר"); `nekuz mehur` – nekut- "evening", gen. + meḫur "time" ("עת הערב"); `kišari` – kiš- "become", pres. 3sg mp. ("מגיעה"); `MUL` – MUL "star" ("כוכב"); `watkuzi` – watku- "leap", pres. 3sg ("מזנק").
 - **תרגומים:** HPM: "une étoile scintille".
 - **הערות:** *watku-* הוא "לזנק, לקפוץ": הכוכב "קופץ" ונראה. אותו ביטוי בא בטקס אלת הלילה (NG 13.8).
+- **הערת שוליים:** "מזנק": הפועל החיתי הוא "לזנק, לקפוץ"; כך נאמר על כוכב שנראה בערב.
 
 ### 75
 `n=ašta {LÚ}patiliš anda paizzi`
@@ -317,8 +319,8 @@
 
 ### 80
 `n[ašta] IŠTU É.ŠÀ parā uizzi`
-> ובאה מן החדר הפנימי החוצה,
-- **פירוק:** `n[ašta` – nu "and" + local particle ("ו"); `IŠTU É.ŠÀ` – IŠTU (Akk.) "from, with" + É.ŠÀ "inner room" ("מן החדר הפנימי"); `parā uizzi` – parā "out, forth" + uwa- "come", pres. 3sg ("ובאה … החוצה").
+> ויוצאת מן החדר הפנימי החוצה,
+- **פירוק:** `n[ašta` – nu "and" + local particle ("ו"); `IŠTU É.ŠÀ` – IŠTU (Akk.) "from, with" + É.ŠÀ "inner room" ("מן החדר הפנימי"); `parā uizzi` – parā "out, forth" + uwa- "come", pres. 3sg ("ויוצאת … החוצה").
 
 ### 81
 `nu {LÚ}[patil]iš É.ŠÀ peran šiyai[z]zi`
@@ -387,8 +389,8 @@
 
 ### 92
 `[n]=aš=kan {LÚ}patiliš parā pennai`
-> והפטילי מסיע אותם החוצה.
-- **פירוק:** `n]=aš=kan` – nu "and" + =aš "them", acc. pl. c. + local particle ("אותם"); `{LÚ}patiliš` – {LÚ}patili-, a cult official, nom. sg. ("והפטילי"); `parā pennai` – parā "out, forth" + penna- "drive", pres. 3sg ("מסיע … החוצה").
+> והפטילי נוהג אותם החוצה.
+- **פירוק:** `n]=aš=kan` – nu "and" + =aš "them", acc. pl. c. + local particle ("אותם"); `{LÚ}patiliš` – {LÚ}patili-, a cult official, nom. sg. ("והפטילי"); `parā pennai` – parā "out, forth" + penna- "drive", pres. 3sg ("נוהג … החוצה").
 
 ## § 25 – פרשת הדרכים
 
@@ -401,7 +403,7 @@
 `nu 1 MÁŠ.TUR ANA [DINGIR].LÚ{MEŠ} šinapšiyaš [šipa]nti`
 > הוא מקריב גְּדִי אחד לָאֵלִים הזכרים של השִׁינַפְּשִׁי,
 - **פירוק:** `1 MÁŠ.TUR` – "1" + MÁŠ.TUR "kid" ("גדי אחד"); `ANA [DINGIR].LÚ{MEŠ}` – ANA (Akk.) "to, for, on" + DINGIR.LÚ "male god", pl. ("לאלים הזכרים"); `šinapšiyaš` – {É}šinapši-, a sacred building, gen. sg. ("של השינפשי"); `šipa]nti` – šipant- "offer, libate", pres. 3sg ("הוא מקריב").
-- **הערת שוליים:** השִׁינַפְּשִׁי (*šinapši-*) הוא מבנה קדוש שצורתו אינה ידועה; TLHdig: "(Tempelgebäude)".
+- **הערת שוליים:** השִׁינַפְּשִׁי (*šinapši-*) הוא מבנה קדוש שצורתו אינה ידועה.
 
 ### 95
 `1 MÁŠ.TUR=ma ANA DINGIR.LÚ{MEŠ} URU-LIM [šipa]nti`
@@ -429,7 +431,7 @@
 `nu keldi halzāi`
 > וקורא "קֶלְדִי",
 - **פירוק:** `keldi` – keldi- (Hurr.) "well-being" ("קלדי"); `halzāi` – ḫalzai- "call", pres. 3sg ("וקורא").
-- **הערת שוליים:** קֶלְדִי (*keldi*) היא מילה חורית; TLHdig: "Wohlbefinden", רווחה. HPM: "Santé!".
+- **הערת שוליים:** קֶלְדִי (*keldi*) היא מילה חורית: "רווחה, בריאות" (TLHdig, HPM).
 
 ### 100
 `nu=(š)ši akuwanna piyanzi`
@@ -512,8 +514,8 @@
 
 ### 114
 `n=aš=kan parā uizzi`
-> ובאה החוצה.
-- **פירוק:** `n=aš=kan` – nu "and" + =aš "she", nom. sg. c. + local particle ("ו"); `parā uizzi` – parā "out, forth" + uwa- "come", pres. 3sg ("ובאה החוצה").
+> ויוצאת החוצה.
+- **פירוק:** `n=aš=kan` – nu "and" + =aš "she", nom. sg. c. + local particle ("ו"); `parā uizzi` – parā "out, forth" + uwa- "come", pres. 3sg ("ויוצאת החוצה").
 
 ## § 29 – השורות האחרונות
 

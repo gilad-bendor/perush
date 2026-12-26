@@ -18,7 +18,7 @@
 - **תרגומים:** HPM: "si une femme est (destinée) à la chaise à accoucher"; "(destinée)" הוא תוספת, והלוח אומר רק שהיא "על" הכיסא או "אצלו".
 - **הקבלה:** [equivalent] `כִּי בָאוּ בָנִים עַד מַשְׁבֵּר וְכֹחַ אַיִן לְלֵדָה` (מלכים ב יט:ג) ו־`כִּי עֵת לֹא יַעֲמֹד בְּמִשְׁבַּר בָּנִים` (הושע יג:יג) – המשבר של התנ"ך הוא המקום שהוולד יוצא בו, פי הרחם או כיסא הלידה; *ḫarnau-* הוא הכיסא עצמו. המילה שלנו נבחרה לפי הדבר, ואין קשר בין הלשונות.
 - **הערות:** ל־*ḫarnau-* בטקסט הזה יש קערה גדולה (3) ויתדות (4), אפשר להרים אותו ולשאת אותו (9, 15), והאשה "עליו".
-- **הערת שוליים:** הַמַּשְׁבֵּר (*ḫarnau-*) הוא כיסא הלידה. בטקס הזה יש לו קערה גדולה ויתדות, והוא נישא ממקום למקום. TLHdig: "Gebärgestell".
+- **הערת שוליים:** הַמַּשְׁבֵּר (*ḫarnau-*) הוא כיסא הלידה. בטקס הזה יש לו קערה גדולה ויתדות, והוא נישא ממקום למקום.
 
 ### 3
 `nu {DUG}DÍLIM.GAL ḫarnāuwaš ḫuniktari`
@@ -52,9 +52,9 @@
 
 ### 8
 `nu namma UL šuppi`
-> והוא אינו קדוש עוד.
+> והוא, (הַמַּשְׁבֵּר), אינו קדוש עוד.
 - **פירוק:** `namma` – namma "then, further, again" ("עוד"); `UL` – UL (Akk.) "not" ("אינו"); `šuppi` – šuppi- "holy", nom.-acc. sg. n. ("קדוש").
-- **הערות:** הנושא אינו כתוב. הצורה *šuppi* היא סתמי (מין שאינו זכר ונקבה), ולכן היא יכולה לומר "המשבר" (כך HPM), שגם צורתו סתמית ב־9.
+- **הערות:** הנושא אינו כתוב. הצורה *šuppi* היא סתמי (מין שאינו זכר ונקבה), ולכן היא יכולה לומר "המשבר" (כך HPM), שגם צורתו סתמית ב־9; לכן השם בסוגריים. [היתר שער: המשבר]
 
 ## § 2 – נושאים החוצה את המשבר, וציפור לפני השער
 
@@ -96,7 +96,7 @@
 > ועוד: את הַמַּשְׁבֵּר ואת הכלים הוא נושא אל השִׁינַפְּשִׁי,
 - **פירוק:** `namma` – namma "then, further, again" ("ועוד"); `ḫarnāu` – ḫarnau- "birth-stool", acc. sg. n. ("את המשבר"); `UNŪTĒ{MEŠ}=ya` – UNŪTU (Akk.) "implement", pl. + =ya "and, also" ("ואת הכלים"); `šinapšiya` – {É}šinapši-, a sacred building, dat.-loc. sg. ("אל השינפשי"); `pēdāi` – peda- "carry", pres. 3sg ("הוא נושא").
 - **הערות:** הפועל הוא *peda-* "לשאת", בכתיב *pēdāi*. השִׁינַפְּשִׁי הוא מבנה קדוש; בטקס הזה מקדשים אותו (67), מקריבים בו (40) והולכים אליו (62, 195).
-- **הערת שוליים:** השִׁינַפְּשִׁי (*šinapši-*) הוא מבנה קדוש; TLHdig: "(Tempelgebäude)", "(Sakralraum)". צורתו ותפקידו המדויק אינם ידועים מן הטקסט.
+- **הערת שוליים:** השִׁינַפְּשִׁי (*šinapši-*) הוא מבנה קדוש. צורתו ותפקידו המדויק אינם ידועים מן הטקסט.
 
 ### 16
 `n=at araḫza dammili pedi dāi`
@@ -106,8 +106,8 @@
 
 ### 17
 `nu=za=kan MUNUS-TUM andan=pat ḫāši`
-> והאשה יולדת בפנים דווקא.
-- **פירוק:** `MUNUS-TUM` – MUNUS-TUM (Akk. SINNIŠTU) "woman" ("והאשה"); `andan=pat` – andan "inside" + =pat "precisely" ("בפנים דווקא"); `ḫāši` – ḫāš- "give birth", pres. 3sg ("יולדת").
+> והאשה יולדת בפנים ממש.
+- **פירוק:** `MUNUS-TUM` – MUNUS-TUM (Akk. SINNIŠTU) "woman" ("והאשה"); `andan=pat` – andan "inside" + =pat "precisely" ("בפנים ממש"); `ḫāši` – ḫāš- "give birth", pres. 3sg ("יולדת").
 - **הערות:** המשבר יוצא, והאשה אינה יוצאת אחריו.
 
 ### 18
@@ -128,7 +128,7 @@
 - **תרגומים:** HPM: "sur le présage qui s'est produit pour toi dans le temple" – *kuit* כמילת זיקה. *šagāiš* הוא שם במין המשותף ו־*kuit* סתמי, ולכן קראנו "מפני ש־".
 - **הערות:** הסימן הוא הדבר שקרה: הקערה נפגעה או היתד נשברה. הקַרִימִי הוא בית קדוש (TLHdig: "Tempel"); אולי שם עמד המשבר.
 
-## § 4 – האשה שואלת באות; כלים חדשים
+## § 4 – האשה שואלת באות; קערות, מכסה ויתדות
 
 ### 21
 `nu=za arḫa ariyazi`
@@ -196,7 +196,7 @@
 `ūzziya=ya ḫarnāu peran 2=ŠU IŠTU 2 UDU 4 MUŠEN=ya šipanti`
 > וגם לאוּזִי הוא מקריב, לפני הַמַּשְׁבֵּר, פעמיים, בשני (ראשי) צאן וארבע ציפורים.
 - **פירוק:** `ūzziya=ya` – uzi- (Hurr.) "flesh"(?), an offering, dat.-loc. sg. + =ya "and, also" ("וגם לאוזי"); `ḫarnāu peran` – ḫarnau- "birth-stool", acc. sg. n. + peran "before, in front" ("לפני המשבר"); `2=ŠU` – 2-ŠU (Akk.) "twice" ("פעמיים"); `IŠTU 2 UDU` – IŠTU (Akk.) "from, with" + "2" + UDU "sheep" ("בשני (ראשי) צאן"); `4 MUŠEN=ya` – "4" + MUŠEN "bird" + =ya "and, also" ("וארבע ציפורים"); `šipanti` – šipant- "offer, libate", pres. 3sg ("הוא מקריב").
-- **הערת שוליים:** אוּזִי (*uzi*) היא מילה חורית; TLHdig: "Fleisch(?); Fleischopfer(?)", בשר או קרבן בשר, בסימן שאלה.
+- **הערת שוליים:** אוּזִי (*uzi*) היא מילה חורית: אולי "בשר" או "קרבן בשר" (TLHdig).
 
 ## § 7 – השומן מתבשל, והאלים לפי הסדר
 
@@ -217,7 +217,7 @@
 
 ### 35
 `nu DINGIR{MEŠ} 2-TA.ÀM kalutezzi`
-> ועובר לפי הסדר על הָאֵלִים, שתי פעמים.
+> ועובר מאֵל לאֵל לפי הסדר, שתי פעמים.
 - **פירוק:** `DINGIR{MEŠ}` – DINGIR "god", pl. ("על האלים"); `2-TA.ÀM` – 2-TA.ÀM (Akk.) "twice, two each" ("שתי פעמים"); `kalutezzi` – kalutiya- "make the round of", pres. 3sg ("ועובר לפי הסדר").
 - **הערות:** *kalutiya-* הוא פועל מן השם *kaluti-* "שורה": האלים מקבלים את חלקם זה אחר זה, כל אחד במקומו ברשימה.
 
@@ -243,7 +243,7 @@
 `n=aš ḫūprušḫiya ZAG-az dapuša dāi`
 > ושָׂם אותם לצד החוּבְּרוּשְׁחִי, מימין.
 - **פירוק:** `n=aš` – nu "and" + =aš "them", acc. pl. c. ("אותם"); `ḫūprušḫiya` – ḫubrušḫi- (Hurr.), a vessel for fire and offerings, dat.-loc. sg. ("החוברושחי"); `dapuša` – tapuša "beside" ("לצד"); `ZAG-az` – ZAG "right", abl. "on the right" ("מימין"); `dāi` – dai- "put", pres. 3sg ("ושם").
-- **הערת שוליים:** חוּבְּרוּשְׁחִי (*ḫubrušḫi*) היא מילה חורית לכלי או למתקן שמקריבים בו; TLHdig: "Räucheraltar(?)", HPM: "récipient". כאן שמים בו ולידו חלקי קרבנות (39, 120).
+- **הערת שוליים:** חוּבְּרוּשְׁחִי (*ḫubrušḫi*) היא מילה חורית לכלי או למתקן שמקריבים בו: אולי מזבח קטורת (TLHdig), או כלי (HPM). כאן שמים בו ולידו חלקי קרבנות (39, 120).
 
 ## § 9 – ההקרבה בשינפשי
 
@@ -269,7 +269,7 @@
 
 ### 44
 `nu DINGIR{MEŠ} 2-TA.ÀM kalutezzi`
-> ועובר לפי הסדר על הָאֵלִים, שתי פעמים.
+> ועובר מאֵל לאֵל לפי הסדר, שתי פעמים.
 - **פירוק:** כמו 35.
 
 ## § 10 – "ואדונית הטקס תהיה טהורה מחדש"
@@ -305,10 +305,11 @@
 
 ### 50
 `našma=wa zik kā parā ḫandanni našma zašḫit kuitki waštanuwan ḫarta`
-> או אם אַתְּ חטאת כאן בדבר מה, ב*הנהגה הישרה* או בחלום,
+> או אם אַתְּ חטאת כאן בדבר מה, ב*הנהגה הישרה* (של הָאֵל) או בחלום,
 - **פירוק:** `našma=wa` – našma "or" + quotative ("או אם"); `zik` – zik "you", nom. sg. ("את"); `kā` – kā "here" ("כאן"); `parā ḫandanni` – parā "out, forth" + parā ḫandandatar "(divine) guidance", dat.-loc. sg. ("בהנהגה הישרה"); `našma` – našma "or" ("או"); `zašḫit` – zašḫai- "dream", instr. ("בחלום"); `kuitki` – kuitki "something", acc. sg. n. ("בדבר מה"); `waštanuwan ḫarta` – waštanu- "do (something) sinful", ptcp., acc. sg. n. + ḫark- "have" (perfect), pret. 2sg ("חטאת").
 - **תרגומים:** HPM: "toi, ici, dans la providence ou en rêve".
 - **הערות:** *parā ḫandandatar* הוא בטקסטים אחרים ההנהגה הישרה של האל; כאן הוא עומד מול "חלום", ואולי הוא אומר "בהקיץ, במה שהאל מזמן". לא ודאי.
+- **הערת שוליים:** ההנהגה הישרה: כך נקראת בטקסטים חתיים אחרים הדרך שאֵל מנחה בה אדם. כאן היא עומדת מול "חלום", ומשמעה לא ודאי.
 
 ### 51
 `nu ḫarnāuš ḫūniktat`
@@ -337,11 +338,11 @@
 
 ### 55
 `nekuz meḫur=ma šinapšiyaš šer 2 šeḫelliškiuš pāi`
-> ובעת הערב (היא) נותנת, בעניין השִׁינַפְּשִׁי, שני שֶׁחֶלִּישְׁקִי,
-- **פירוק:** `nekuz meḫur=ma` – nekut- "evening", gen. + meḫur "time" + =ma "and, but" ("ובעת הערב"); `šinapšiyaš šer` – {É}šinapši-, a sacred building, gen. sg. + šer "above, on" ("בעניין השינפשי"); `2 šeḫelliškiuš` – "2" + šeḫelliški- (Hurr.), a purification rite, acc. pl. c. ("שני שחלישקי"); `pāi` – pai- "give", pres. 3sg ("נותנת").
+> ובעת הערב (היא) נותנת שני שֶׁחֶלִּישְׁקִי למען השִׁינַפְּשִׁי,
+- **פירוק:** `nekuz meḫur=ma` – nekut- "evening", gen. + meḫur "time" + =ma "and, but" ("ובעת הערב"); `šinapšiyaš šer` – {É}šinapši-, a sacred building, gen. sg. + šer "above, on" ("למען השינפשי"); `2 šeḫelliškiuš` – "2" + šeḫelliški- (Hurr.), a purification rite, acc. pl. c. ("שני שחלישקי"); `pāi` – pai- "give", pres. 3sg ("נותנת").
 - **תרגומים:** HPM: "elle donne deux šehelliški- au sujet du šinapši-".
 - **הערות:** הנושא אינו כתוב. ב־58 אדונית הטקס היא שמחזיקה את החומרים חתומים, ולכן הבנו שהיא הנותנת. *šer* הוא גם "מעל".
-- **הערת שוליים:** שֶׁחֶלִּישְׁקִי (*šeḫelliški*) היא מילה חורית; TLHdig: "(Reinigungsritual)", טקס טיהור. כאן זה דבר ש"נותנים", ויש לו חומרים משלו (57).
+- **הערת שוליים:** שֶׁחֶלִּישְׁקִי (*šeḫelliški*) היא מילה חורית לטקס טיהור (TLHdig). כאן זה דבר ש"נותנים", ויש לו חומרים משלו (57).
 
 ### 56
 `ŠA šeḫelliški=ma MELQĒZU kiššan`
@@ -364,7 +365,7 @@
 > שתי קערות גדולות של שמן טוב, שתי כוסות של שמן צמחים, שתי כוסות של דבש, ארבעים לחמים דקים, שני לחמים חמים, שתי קערות של יין, שני סירים של תבשיל; וביום השני מקריבים שני טוּחַלְזִי,
 - **פירוק:** `2 {DUG}DÍLIM.GAL Ì.DÙG.GA` – "2" + DÍLIM.GAL "large bowl" + Ì.DÙG.GA "fine oil" ("שתי קערות גדולות של שמן טוב"); `2 {DUG}GAL Ì.GIŠ` – "2" + GAL "cup" + Ì.GIŠ "vegetable oil" ("שתי כוסות של שמן צמחים"); `2 {DUG}GAL LÀL` – "2" + GAL "cup" + LÀL "honey" ("שתי כוסות של דבש"); `40 NINDA.SIG{ḪÁ}` – "40" + NINDA.SIG "thin bread", pl. ("ארבעים לחמים דקים"); `2 NINDA ān` – "2" + NINDA "bread" + ā- "be warm", ptcp., n. "warm" ("שני לחמים חמים"); `2 {DUG}ḫūppar GEŠTIN` – "2" + {DUG}ḫuppar "bowl" + GEŠTIN "wine" ("שתי קערות של יין"); `2 {DUG}ÚTUL paršūr` – "2" + ÚTUL "pot" + paršur- "stew, dish" ("שני סירים של תבשיל"); `INA U4.2.KAM=ma` – INA (Akk.) "in, to" + U₄.2.KAM "second day" + =ma "and, but" ("וביום השני"); `2 tuḫalzi` – "2" + tuḫalzi- (Hurr.), an offering ("שני טוחלזי"); `šipandanzi` – šipant- "offer, libate", pres. 3pl ("מקריבים").
 - **תרגומים:** HPM מצרף את כל הרשימה לפועל שבסופה: "On sacrifie deux grands récipients … et, le deuxième jour, deux tuhalzi-". אפשר גם שהרשימה ממשיכה את החומרים של 57.
-- **הערת שוליים:** טוּחַלְזִי (*tuḫalzi*) היא מילה חורית; TLHdig: "(Opfergegenstand)", דבר שמקריבים אותו.
+- **הערת שוליים:** טוּחַלְזִי (*tuḫalzi*) היא מילה חורית לדבר שמקריבים אותו. כמוה, בהמשך, גם שמות אחרים של ההקרבה: אֶנוּמַשִּׁי (64), אולי "פיוס"; פּוּרִי (72) ואוּרְנַזְחִי (196), שפירושם לא ודאי או אינו ידוע.
 
 ### 60
 `n=ašta apāš U4-az ištarna paizzi`
@@ -377,7 +378,7 @@
 `INA U4.3.KAM=ma gangati pianzi`
 > וביום השלישי נותנים גַּנְגַּתִי.
 - **פירוק:** `INA U4.3.KAM=ma` – INA (Akk.) "in, to" + U₄.3.KAM "third day" + =ma "and, but" ("וביום השלישי"); `gangati` – gangati-, a plant and the rite done with it, acc. sg. n. ("גנגתי"); `pianzi` – pai- "give", pres. 3pl ("נותנים").
-- **הערת שוליים:** גַּנְגַּתִי (*gangati*) הוא צמח ששמו נקרא גם על הטקס שנעשה בו; TLHdig: "(Kulturpflanze)", HPM: "légumes".
+- **הערת שוליים:** גַּנְגַּתִי (*gangati*) הוא צמח ששמו נקרא גם על הטקס שנעשה בו. איזה צמח – אינו ידוע.
 
 ## § 13 – העבירה והחטא
 
@@ -397,7 +398,7 @@
 `1 SILA4=ma enumašši warnuwanzi`
 > וטלה אחד שורפים לאֶנוּמַשִּׁי.
 - **פירוק:** `1 SILA4=ma` – "1" + SILA₄ "lamb" + =ma "and, but" ("וטלה אחד"); `enumašši` – enumašši- (Hurr.), an offering, dat.-loc. sg. ("לאנומשי"); `warnuwanzi` – warnu- "burn", pres. 3pl ("שורפים").
-- **הערת שוליים:** אֶנוּמַשִּׁי (*enumašši*) היא מילה חורית; TLHdig: "Besänftigung(?)", פיוס, בסימן שאלה.
+- **הערות:** אֶנוּמַשִּׁי (*enumašši*) היא מילה חורית; TLHdig: "Besänftigung(?)", פיוס, בסימן שאלה.
 
 ## § 14 – הערב: הלחם והילד
 
@@ -448,11 +449,11 @@
 `nu ANA DINGIR-LIM menaḫḫanda pūriya šipanti`
 > ומקריב לפּוּרִי מול הָאֵל,
 - **פירוק:** `ANA DINGIR-LIM menaḫḫanda` – ANA (Akk.) "to, for, on" + DINGIR-LIM "god", gen. (Akk.) + menaḫḫanda "facing, opposite" ("מול האל"); `pūriya` – puri- (Hurr.), an offering term, dat.-loc. sg. ("לפורי"); `šipanti` – šipant- "offer, libate", pres. 3sg ("ומקריב").
-- **הערת שוליים:** פּוּרִי (*puri*) היא מילה חורית של ההקרבה, ופירושה לא ודאי; TLHdig מונה "(Opferterminus)" ולידו "Lippe" ו"Tablett".
+- **הערות:** פּוּרִי (*puri*) היא מילה חורית של ההקרבה, ופירושה לא ודאי; TLHdig מונה "(Opferterminus)" ולידו "Lippe" ו"Tablett".
 
 ### 73
 `nu=(š)ši=kan DINGIR-LAM arḫa dāi`
-> ולוקח ממנו את הָאֵל,
+> ולוקח ממנו, (מן המביא), את הָאֵל,
 - **פירוק:** `nu=(š)ši=kan` – nu "and" + =ši "to him, to her", dat. + local particle ("ממנו"); `DINGIR-LAM` – DINGIR-LAM "god", acc. (Akk.) ("את האל"); `arḫa dāi` – arḫa "away, off" + dā- "take", pres. 3sg ("ולוקח").
 - **הערות:** "ממנו" – מי שנשא את האל עד השער; הכתוב אינו אומר מי הוא.
 
@@ -505,8 +506,8 @@
 
 ### 81
 `nu=(š)šan ANA 1 {GI}kurtāli ½ PA ZÍZ išḫūwan`
-> ואל תוך סלסלה אחת זרוי חצי פָּרִיס של כוסמת,
-- **פירוק:** `ANA 1 {GI}kurtāli` – ANA (Akk.) "to, for, on" + "1" + {GI}kurtali-, a container of reed ("ואל תוך סלסלה אחת"); `½ PA ZÍZ` – "½" + PA (PARĪSU), a measure + ZÍZ "emmer" ("חצי פריס של כוסמת"); `išḫūwan` – išḫuwa- "pour, strew", ptcp., nom.-acc. sg. n. ("זרוי").
+> ובתוך סלסלה אחת זרוי חצי פָּרִיס של כוסמת,
+- **פירוק:** `ANA 1 {GI}kurtāli` – ANA (Akk.) "to, for, on" + "1" + {GI}kurtali-, a container of reed ("ובתוך סלסלה אחת"); `½ PA ZÍZ` – "½" + PA (PARĪSU), a measure + ZÍZ "emmer" ("חצי פריס של כוסמת"); `išḫūwan` – išḫuwa- "pour, strew", ptcp., nom.-acc. sg. n. ("זרוי").
 - **הערות:** הסלסלה (*kurtali-*) עשויה קנה (הסימן GI); TLHdig: "Kiste", ארגז.
 
 ### 82
@@ -723,7 +724,7 @@
 > ומקריב שתי ציפורים לאֵל הסערה, לאַמְבַּשִּׁי, לקֶלְדִי ולקוּנְזַגַשִּׁי,
 - **פירוק:** `2 MUŠEN` – "2" + MUŠEN "bird" ("שתי ציפורים"); `ANA {D}IM` – ANA (Akk.) "to, for, on" + {D}IM "Storm-god" ("לאל הסערה"); `ambašši` – ambašši- (Hurr.) "burnt offering", dat.-loc. sg. ("לאמבשי"); `keldiya` – keldi- (Hurr.) "well-being", dat.-loc. sg. ("לקלדי"); `kunzagaššiya` – kunzagašši- (Hurr.), an offering term, dat.-loc. sg. ("ולקונזגשי"); `šipanti` – šipant- "offer, libate", pres. 3sg ("ומקריב").
 - **הערות:** שלוש המילים החוריות הן שמות של הדבר שהקרבן נעשה למענו. כאן ההקרבה "לאל הסערה" ו"לאמבשי" באות יחד, זו לצד זו.
-- **הערת שוליים:** אַמְבַּשִּׁי (*ambašši*), קֶלְדִי (*keldi*) וקוּנְזַגַשִּׁי (*kunzagašši*) הן מילים חוריות של ההקרבה. לראשונה נותן TLHdig "Brandopfer", קרבן נשרף; לשנייה "Wohlbefinden", רווחה (HPM: "santé"). לשלישית אין פירוש.
+- **הערת שוליים:** אַמְבַּשִּׁי (*ambašši*), קֶלְדִי (*keldi*) וקוּנְזַגַשִּׁי (*kunzagašši*) הן מילים חוריות של ההקרבה. הראשונה היא קרבן נשרף, השנייה "רווחה, בריאות" (TLHdig, HPM); לשלישית אין פירוש.
 
 ### 119
 `n=ašta 2 {UZU}ÚR arḫa dāi`
@@ -781,7 +782,7 @@
 > ומסיר (מהם) אַנַחִי,
 - **פירוק:** `anāḫi` – anaḫi- (Hurr.) "sample, taste", acc. sg. n. ("אנחי"); `peran arḫa dāi` – peran "before, in front" + arḫa "away, off" + dā- "take", pres. 3sg ("ומסיר").
 - **הערות:** *peran arḫa* הוא מילולית "מלפנים, הלאה": את הטעימה לוקחים מן הצד הקדמי של הלחם.
-- **הערת שוליים:** אַנַחִי (*anaḫi*) היא מילה חורית; TLHdig: "Kostprobe (einer Opfergabe)", טעימה מן הקרבן. HPM: "un morceau".
+- **הערת שוליים:** אַנַחִי (*anaḫi*) היא מילה חורית: טעימה מן הקרבן (TLHdig).
 
 ### 129
 `IŠTU {DUG}DÍLIM.GAL=ya {TU7}šampukki anāḫi dāi`
@@ -800,7 +801,7 @@
 
 ### 132
 `nu DINGIR{MEŠ} IŠTU NINDA.SIG kalutizzi`
-> ועובר לפי הסדר על הָאֵלִים בלחם דק,
+> ועובר מאֵל לאֵל לפי הסדר, בלחם דק,
 - **פירוק:** `DINGIR{MEŠ}` – DINGIR "god", pl. ("על האלים"); `IŠTU NINDA.SIG` – IŠTU (Akk.) "from, with" + NINDA.SIG "thin bread" ("בלחם דק"); `kalutizzi` – kalutiya- "make the round of", pres. 3sg ("ועובר לפי הסדר").
 
 ### 133
@@ -823,9 +824,9 @@
 
 ### 136
 `n=at ŠA {D}Ḫepat ANA SÍSKUR EGIR-an tienzi`
-> והם מתייצבים מאחורי הטקס של חֶבַּת,
-- **פירוק:** `n=at` – nu "and" + =at "them, they", n. ("והם"); `ŠA {D}Ḫepat` – ŠA (Akk.) "of" + Ḫepat, goddess ("של חבת"); `ANA SÍSKUR EGIR-an` – ANA (Akk.) "to, for, on" + SÍSKUR "ritual" + EGIR-an "behind" ("מאחורי הטקס"); `tienzi` – tiya- "step, take one's stand", pres. 3pl ("מתייצבים").
-- **תרגומים:** HPM: "On se charge (ensuite) des offrandes de Hepat". *EGIR-an tiya-* הוא מילולית "להתייצב מאחורי"; HPM מבינה "לטפל ב־".
+> והם פונים לטפל בטקס של חֶבַּת,
+- **פירוק:** `n=at` – nu "and" + =at "them, they", n. ("והם"); `ŠA {D}Ḫepat` – ŠA (Akk.) "of" + Ḫepat, goddess ("של חבת"); `ANA SÍSKUR EGIR-an` – ANA (Akk.) "to, for, on" + SÍSKUR "ritual" + EGIR-an "behind" ("לטפל בטקס"); `tienzi` – tiya- "step, take one's stand", pres. 3pl ("פונים").
+- **תרגומים:** HPM: "On se charge (ensuite) des offrandes de Hepat". *EGIR-an tiya-* הוא מילולית "להתייצב מאחורי"; אנו, כמו HPM: "לטפל ב־".
 
 ### 137
 `nu MUŠEN.GAL ANA keldiya kunzagaššiya šipanti`
@@ -887,7 +888,7 @@
 
 ### 148
 `nu EGIR-anda NINDA.SIG{ḪÁ} DINGIR{MEŠ}-aš MUNUS{MEŠ} kalutezzi`
-> ואחר כך עובר לפי הסדר על הָאֵלוֹת בלחמים דקים,
+> ואחר כך עובר מאֵלָה לאֵלָה לפי הסדר, בלחמים דקים,
 - **פירוק:** `EGIR-anda` – EGIR-anda "afterwards" ("ואחר כך"); `NINDA.SIG{ḪÁ}` – NINDA.SIG "thin bread", pl. ("בלחמים דקים"); `DINGIR{MEŠ}-aš MUNUS{MEŠ}` – DINGIR "god", pl. + MUNUS "woman; female", pl. ("על האלות"); `kalutezzi` – kalutiya- "make the round of", pres. 3sg ("עובר לפי הסדר").
 - **הערות:** ב־132 היו אלה "האלים"; כאן, אחרי הקרבן לחבת, "האלות".
 
@@ -927,12 +928,12 @@
 
 ### 155
 `šer=(r)a=(š)šan {GIŠ}ERIN Ì INBĪ=ya dāi n=ašta parā`
-> ועליו הוא שָׂם (גם) ארז, שמן ותנובת־עץ, והחוצה,
+> ועליו הוא שָׂם (גם) ארז, שמן ותנובת־עץ, והחוצה
 - **פירוק:** `šer=(r)a=(š)šan` – šer "above, on" + =a / =ya "and" + local particle ("ועליו"); `{GIŠ}ERIN` – {GIŠ}ERIN "cedar" ("ארז"); `Ì` – Ì "oil" ("שמן"); `INBĪ=ya` – INBU (Akk.) "fruit" + =ya "and, also" ("ותנובת־עץ"); `dāi` – dai- "put", pres. 3sg ("הוא שם"); `n=ašta parā` – nu "and" + local particle + parā "out, forth" ("והחוצה").
 
 ### 156
 `DINGIR LÚ{MEŠ}-aš pēdai`
-> לָאֵלִים הזכרים, הוא נושא (אותו),
+> הוא נושא (אותו), לָאֵלִים הזכרים,
 - **פירוק:** `DINGIR LÚ{MEŠ}-aš` – DINGIR "god" + LÚ "man; male", dat.-loc. pl. ("לאלים הזכרים"); `pēdai` – peda- "carry", pres. 3sg ("הוא נושא").
 
 ### 157
@@ -954,7 +955,7 @@
 > ואשת הקַתְרָה לוקחת לעצמה תוף,
 - **פירוק:** `nu=za` – nu "and" + =za (reflexive) ("לעצמה"); `{MUNUS}katraš` – {MUNUS}katra-, a woman in the cult, nom. sg. ("ואשת הקתרה"); `{GIŠ}BALAG` – {GIŠ}BALAG "drum" ("תוף"); `dāi` – dā- "take", pres. 3sg ("לוקחת").
 - **הערות:** בטקס הזה הנשים קוראות לאלים בכלי נגינה, אורגות (164) ואחת מהן מחזיקה את הטלה על ברכיה (178).
-- **הערת שוליים:** אשת הקַתְרָה (*{MUNUS}katra-*) היא בעלת תפקיד בפולחן; TLHdig: "(Tempelfunktionärin)".
+- **הערת שוליים:** אשת הקַתְרָה (*{MUNUS}katra-*) היא בעלת תפקיד בפולחן.
 
 ### 160
 `n=ašta DINGIR{MEŠ} anda ḫalzāi`
@@ -1178,7 +1179,7 @@
 
 ### 200
 `n=ašta DUMU/TUR šanḫanzi`
-> *מנקים* את הילד?,
+> *מנקים את הילד*,
 - **פירוק:** `DUMU/TUR` – DUMU "child" or TUR "small" ("את הילד"); `šanḫanzi` – šanḫ- "clean" (or "seek"), pres. 3pl ("מנקים").
 - **תרגומים:** HPM: "on nettoie l'enfant/le petit".
 - **הערות:** *šanḫ-* הוא גם "לחפש" וגם "לנקות, לטאטא". הסימן האחד DUMU / TUR הוא "ילד" או "קטן".
