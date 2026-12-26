@@ -4,7 +4,7 @@
 (the elimination rituals, project 1). Run with python3 -I -B from any folder.
 
   hittite_tools.py units                      the texts (KEYs), their folder, base and line counts
-  hittite_tools.py data KEY [FROM [TO]] [--blind]  (--blind: without a word of our Hebrew – no similar lines, names or gates –, for a reviewer) a translator's line data: each base line (the composite), its words with
+  hittite_tools.py data KEY [FROM [TO]] [--blind]  (--blind: without a word of our Hebrew – no similar lines, names, formulas or gates –, for a reviewer) a translator's line data: each base line (the composite), its words with
                                               lemma and German gloss (CHiL; else TLHdig, by manuscript line or by form),
                                               every manuscript's line, the names / formulas / gates that apply, the
                                               Old Hittite or variant version of the same § (HL1), and the lines of the
@@ -1052,7 +1052,7 @@ def cmd_data(key, a=None, b=None):
         if nn and "--blind" not in sys.argv:
             print("- NAMES (renderings §H2): " + "; ".join(h for h, st in nn))
         for fid, grx, hrx, note in fs:
-            if any(re.search(grx, f) for f in sfs):
+            if "--blind" not in sys.argv and any(re.search(grx, f) for f in sfs):
                 print(f"- FORMULA {fid}: `{hrx}` ({note})")
         lt = license_text(key, r["label"])
         gated = [why for hx, lx, why in rs_ if lx and re.search(lx, lt)]
