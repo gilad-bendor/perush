@@ -12,6 +12,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 
 ## Progress
 - 2026-12-26: bases built and checked (`comp-check` 0 problems, `comp-score`), renderings fixed (`../renderings--oaths-and-instructions.md`).
+- 2026-12-26: **complete (first draft)**: every line translated, reviewed after a blind reading (`review-<KEY>.md`), read once more as Hebrew alone (`review-last-reading.md`), built; `verify --strict` 0 problems.
 
 ## Key findings
 - **BG 36: the same offence, two penalties, by the custom of each town**: where they used to kill, let them kill; where they used to banish, let them banish.

@@ -11,6 +11,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 
 ## Progress
 - 2026-12-26: bases built and checked (`comp-check` 0 problems, `comp-score`), renderings fixed (`../renderings--oaths-and-instructions.md`).
+- 2026-12-26: **complete (first draft)**: every line translated, reviewed after a blind reading (`review-<KEY>.md`), read once more as Hebrew alone (`review-last-reading.md`), built; `verify --strict` 0 problems.
 
 ## Key findings
 - **RD lays down no rule.** The king asks and lists: who took what from whom, down to the cheeses and the leggings (9). One of his arguments is that before him both are servants: "you too are a tool, he too is a tool" (19).

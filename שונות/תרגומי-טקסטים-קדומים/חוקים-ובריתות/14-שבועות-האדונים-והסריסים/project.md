@@ -11,6 +11,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 
 ## Progress
 - 2026-12-26: bases built and checked (`comp-check` 0 problems, `comp-score`), renderings fixed (`../renderings--oaths-and-instructions.md`).
+- 2026-12-26: **complete (first draft)**: every line translated, reviewed after a blind reading (`review-<KEY>.md`), read once more as Hebrew alone (`review-last-reading.md`), built; `verify --strict` 0 problems.
 
 ## Key findings
 - **The offence is silence.** In paragraph after paragraph the one who heard and did not tell the king comes under the same oath as the one who spoke (OL 4–6, 9, 15, 22–23, 26, 40; OC 11–12, 18–20, 22, 26–27); so Deut 13:9 on the one who is tempted "to other gods".
