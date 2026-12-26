@@ -27885,6 +27885,58 @@
      "8df73fcd6e964bc2fa65fa2d52df3fa68b479cf39d6db44699ae866e83a146c5"
     ]
    }
+  },
+  {
+   "id": "CHS--Homeric-Hymns--Nagy/demeter.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/",
+   "note": "Nagy, Hymn to Demeter (Round 15 run 6)",
+   "files": {
+    "CHS--Homeric-Hymns--Nagy/demeter.html": [
+     157424,
+     "32098c98252d653459be4f931cf906771c34060a60202f5df7281d21dce3f1c7"
+    ]
+   }
+  },
+  {
+   "id": "CHS--Homeric-Hymns--Nagy/aphrodite.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://chs.harvard.edu/primary-source/homeric-hymn-to-aphrodite-sb/",
+   "note": "Nagy, Hymn to Aphrodite (Round 15 run 6)",
+   "files": {
+    "CHS--Homeric-Hymns--Nagy/aphrodite.html": [
+     116350,
+     "852ef4274f3d9504c3b00ba32dbd93996e75dca0ea3ab30eb71a15638c7c55ad"
+    ]
+   }
+  },
+  {
+   "id": "CHS--Homeric-Hymns--Nagy/dionysus.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://chs.harvard.edu/primary-source/homeric-hymn-to-dionysus-sb/",
+   "note": "Nagy, Hymn to Dionysus (Round 15 run 6)",
+   "files": {
+    "CHS--Homeric-Hymns--Nagy/dionysus.html": [
+     70655,
+     "902e0f06799799bd12b4d54e45f2369ce01728fe824fd4a4019ba92186c5aeea"
+    ]
+   }
+  },
+  {
+   "id": "Allen-Sikes-1904--Homeric-Hymns/homerichymnsedit00homeuoft_djvu.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/homerichymnsedit00homeuoft/homerichymnsedit00homeuoft_djvu.txt",
+   "note": "public domain, OCR (Round 15 run 6)",
+   "files": {
+    "Allen-Sikes-1904--Homeric-Hymns/homerichymnsedit00homeuoft_djvu.txt": [
+     1397223,
+     "1aa9fbc73e0683210495e8e1c3590c183f0ecbfee761df2f0c363b6a8e3de443"
+    ]
+   }
   }
  ]
 }

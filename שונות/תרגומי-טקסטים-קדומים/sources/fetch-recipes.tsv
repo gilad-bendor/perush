@@ -445,3 +445,7 @@ eBL-fragmentarium/Bit-meseri/VAT.13839.json	url	work	https://www.ebl.lmu.de/api/
 eBL-fragmentarium/Bit-meseri/base/	adhoc	work		regenerate: python3 -I -B כשפים-ולחשים/rites_base.py build (Round 14 run 5)
 eBL-fragmentarium/Bit-meseri/witnesses.txt	adhoc	work		regenerate: python3 -I -B כשפים-ולחשים/rites_base.py build (Round 14 run 5)
 eBL/Marduks-Address-SB/base.tsv	adhoc	work		made by any run of כשפים-ולחשים/incant_tools.py (Round 14 run 5)
+CHS--Homeric-Hymns--Nagy/demeter.html	url	work	https://chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/	Nagy, Hymn to Demeter (Round 15 run 6)
+CHS--Homeric-Hymns--Nagy/aphrodite.html	url	work	https://chs.harvard.edu/primary-source/homeric-hymn-to-aphrodite-sb/	Nagy, Hymn to Aphrodite (Round 15 run 6)
+CHS--Homeric-Hymns--Nagy/dionysus.html	url	work	https://chs.harvard.edu/primary-source/homeric-hymn-to-dionysus-sb/	Nagy, Hymn to Dionysus (Round 15 run 6)
+Allen-Sikes-1904--Homeric-Hymns/homerichymnsedit00homeuoft_djvu.txt	url	work	https://archive.org/download/homerichymnsedit00homeuoft/homerichymnsedit00homeuoft_djvu.txt	public domain, OCR (Round 15 run 6)
