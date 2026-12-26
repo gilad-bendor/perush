@@ -148,6 +148,8 @@ for _k in list(nw.RESERVED):
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'bur₃']
     if _k == r'עפר':   # *ḫa-šum* "ore" (`עפרות`, SUD A124)
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'ḫa-šum']
+    if '(טוב|טובה|' in _k:   # Emesal *ze₂-ba* = *dug₃* (SKT 249; as in inana_tools)
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'(^|[\s-])ze₂-b']
     if '(חתן|חתני' in _k:   # *ušbar* "relative by marriage" = son-in-law `חתן` (SUD A68, A97; the canon's `חותן/חותנת`)
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'ušbar']
 

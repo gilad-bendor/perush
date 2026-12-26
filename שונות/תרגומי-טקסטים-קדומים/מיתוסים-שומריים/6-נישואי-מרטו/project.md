@@ -13,4 +13,17 @@ Round 14 run 4 (2026-12-26). Corpus rules: `../corpus.md`, `../renderings.md` (�
 
 ## Proposals
 
+### Translator, MTU
+**Who acts.** 1–8 someone says "I" (the city?); 11–14 the ruler's family, not heard of again; 15–25 = 34–40 the hunt and the shares; 26–33, 41–43 Martu to his mother; 44–52 she; 53–56 the festival, Martu to his friends; 57–66 Numušda, his wife and daughter, the wrestlers; 67–75 Martu wrestles; 76–83 Numušda offers, Martu refuses and asks; 91–111 Numušda's terms (three equal stanzas); 112–125 Martu's (?) gifts; 126–139 the girl friend; 140–142 Adĝar-kidug.
+
+**Fixed strings (checked by script: identical Sumerian lines differ only in brackets).** 19–27 = 34–42 (19 *ten-na*, 34 *te-en-na*); 15–17; 28–29 `נשים הם נשאו`; 53–54; 55–56 `שם נלכה!`; 65 = 66; 69 = 72 (*maḫ-a* / *maḫ*); 77–78 `הוא אינו מושיט יד.`; 82–83; 96 = 103 = 110 `*כך, כך ממש*, דבר תשים –`; 97 = 104, 111 (without KA); 91–95 / 98–102 / 105–109; 116–125 *mi₂ … dug₄* `טיפח`.
+
+**New renderings.** *tuku* of marriage `נשא` / `נישא` in every line, the imperatives too (43, 47, 48: the harmonization of 2026-12-23 over §8.2's `קח`; the proverbs 1 D13–14 still have `קח` – for the lead); *niĝ₂-ba* `מנה`; *aga* `עטרה` beside *men* `כתר`; *naĝa* `בורית`; *gu la₂* `מתח רשת`; *iri-da-e-ne* `בני העיר`; *niĝ₂-mussa* `שי־כלולות` (the finished texts; `מתנות־הכלולות` is *niĝ₂-de₂-a*'s); *ab₂-ga*, *u₈-ga*, *ud₅-ga* `הפרה / הרחל / העז החולבת`; *dub₃ bad* `פתח ברכיים`; *šu gid₂* `הושיט יד`; *an-zil*, *niĝ₂-gig* both `תועבה` (as the finished texts); *uzu-dirig* `*כמהין*`; *ki … tum₂* `הוביל אל הארץ` (138, as the Lament for Sumer and Ur 182; `יוּבַל` vocalized: "jubilee"); names `תִּיגִי־שֶׁם־אָלָה`, `שַׁגֶּה־גוּר`; the god EŠ₂.LIL.DU `האל …?`.
+
+**Gate.** `פרת` "cow of" is read as the Euphrates (*ab₂* should license it); no line needs it now.
+
+**Cruxes.** 7 *bil₂-ga*; 13–14; 18; 21 the god's name; 32–33; 49; 52; 64–67; 70–74; 96; 116, 118 the ornaments; 131; 142.
+
+**The English (CDLI, every line) read after all lines were saved.** Lines changed by it, each with a **תרגומים** bullet: 67, 74, 96 (= 103, 110), 131 (its last words). It differs at 51 ("will dig") and 65 ("many coming").
+
 ## Parallels index
