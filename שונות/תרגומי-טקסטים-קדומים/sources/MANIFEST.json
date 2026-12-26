@@ -27937,6 +27937,357 @@
      "1aa9fbc73e0683210495e8e1c3590c183f0ecbfee761df2f0c363b6a8e3de443"
     ]
    }
+  },
+  {
+   "id": "eDiAna/documents/4.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/4",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/4.json": [
+     49466,
+     "702bd365131bd2053b33bf0afff2a6353074fcdb91f06e030deb326a0b1af4bc"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/7.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/7",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/7.json": [
+     50756,
+     "8a3efae7506351d4689e3c7851704f6e6b2b3665ea177899fb8d4b8b6f22e761"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/9.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/9",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/9.json": [
+     73238,
+     "5ba249f94db8501a3153120db2bc0511b9626e931bb31e0f203ae04687daa358"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/10.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/10",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/10.json": [
+     55111,
+     "47825c3b3601bbd8eda14fb16f1c16dad216951813b561dc9877f2329a00ad42"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/11.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/11",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/11.json": [
+     21403,
+     "3862df68f3f6257edbd0faeb94c1f666718b6729f5f4d8ce376cde57ca800f03"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/13.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/13",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/13.json": [
+     23023,
+     "a6ed8c7510216230ab0df1b9834633d6505615e9d0fa496506aff42b6c2267be"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/16.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/16",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/16.json": [
+     54961,
+     "3f4eb5d8d1add09fd09618d8cd8f61a6bd8fec6e29d0a91e87405b5b11c8ea3e"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/17.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/17",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/17.json": [
+     15494,
+     "e9f5c839f53d5089db93200a2206dc9aa989aafcf6f2dd3aadffffcfdd56eb39"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/18.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/18",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/18.json": [
+     42725,
+     "7964145086295e6ce1b0c16b900f54c430f0cb75d3af2cedb31eab5f75760357"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/21.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/21",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/21.json": [
+     22649,
+     "0c55d938209cf9b4ae0412efedb716f5b2f0b98b750e53b9186875b799a6cd4d"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/22.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/22",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/22.json": [
+     76306,
+     "e72be3b7cc4d8543838a36a14d0ad7577180c0416864ad84ff2bdd3ee34ad6ae"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/23.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/23",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/23.json": [
+     20831,
+     "15520f46f02893ace575e0a74813a122eac0861f856a436f63119eca0a1e3c49"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/34.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/34",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/34.json": [
+     23600,
+     "f3236739cbe2aa689aab7206e0a0cd34f45c2ac56dc4d469f053a094ae3f3452"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/39.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/39",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/39.json": [
+     23334,
+     "3024b4e5feb1aea3553e3e2e3f1f2720265bcaecfa577ba572d714ceb2810545"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/99.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/99",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/99.json": [
+     19529,
+     "ebe1da1e0a4ecbeb36e4b61a265f29bd0510b698e344b36a180f98142612295e"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/100.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/100",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/100.json": [
+     13340,
+     "f9a845049b5da19c50c4447b17af422d6c6149a799d0797da0f09acd1600a91c"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/101.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/101",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/101.json": [
+     16142,
+     "95bc269b096247d18a50410cfb4f9a747f2c57c9df47b7e87e61acb229e6c2d7"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/102.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/102",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/102.json": [
+     13452,
+     "5144f51c615c482179e72ca5a1609cab1b2d99343f1351894209562964134c0d"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/103.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/103",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/103.json": [
+     44754,
+     "7761ef129144d8cff09add91083b905beaf1a992ead3e4ce8b7d92328c35aa4a"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/104.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/104",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/104.json": [
+     71800,
+     "57daa52d8d7f141aabea52fabf04812d3b3c6f188c8cedb1b4df0d19032ff3e9"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/105.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/105",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/105.json": [
+     125704,
+     "5ecb85a8bcb37fc16d8ac3fa7aa0d7cdcbfac7f743a0f55bb58f1834c80951a4"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/106.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/106",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/106.json": [
+     81770,
+     "3842a51b04889a1a98f83467464d8ec8a1715de5730e4eedb64d3ae20a3bbbbd"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/111.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/111",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/111.json": [
+     18050,
+     "c0f062daf050cae79f88bf45e91f23743829bcf14b74884b6b9543d0abae15ba"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/114.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/114",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/114.json": [
+     41574,
+     "5469bcffd19ce873a09224fec1d2be765e4f185abca0b6e939150aec1a52a6e3"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/115.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/115",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/115.json": [
+     50846,
+     "31e9d7d8c5f0fddac435f7e7a50226b9e5499d84c3ccd1bb2174dbe36fe2488b"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/250.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/250",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/250.json": [
+     20912,
+     "a12dd271a7817b0d9a401fc58ead2ac6e0c2ebc8bdff0086f47b45b286a06796"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/255.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/255",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/255.json": [
+     62727,
+     "bb54febd32a075bb2b496d8ae43caebfac01d59a7a41f5f41bddf650572e650c"
+    ]
+   }
   }
  ]
 }
