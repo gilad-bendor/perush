@@ -556,20 +556,20 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | Hebrew (regex) | Licence (regex on the licence text: composite + lemmas + glosses, lower case) | Why |
 |---|---|---|
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תועבה\|תועבות)(?![א-ת])` | `ḫurkel\|ḫurk[ei]l\b\|ḫurkil` | `תועבה` only for *ḫurkel* (`ḫurkil` added by Sub4: AM2 11 *ḫurkilaza*) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כשפים\|מכשף\|מכשפה\|כישוף\|כשף)(?![א-ת])` | `alwanz\|uḫ7` | `כשפים` only for *alwanzatar* |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טהר\|טיהר\|יטהר\|יטהרו\|טהור\|טהורה\|טהורים\|טהרה\|לטהר\|מטהר\|מטהרים\|טוהר)(?![א-ת])` | `parku\|parkun\|parkue\|par-ku\|parkw\|pár-ku\|še-?ḫ[ei]-?[il]?l?` | `טהר` only for *parkui-* / *parkunu-* (*parkwi* added 2026-12-21, the prayers) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כשפים\|מכשף\|מכשפה\|כישוף\|כשף)(?![א-ת])` | `alwan?z\|alwā?a?n?z\|al-wa-an-z\|al-wa-a-z\|al-wa-z\|uḫ7` | `כשפים` only for *alwanzatar* |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טהר\|טיהר\|יטהר\|יטהרו\|טהור\|טהורה\|טהורים\|טהרה\|לטהר\|מטהר\|מטהרים\|טוהר)(?![א-ת])` | `parku\|parkun\|parkue\|par-ku\|parkw\|pár-ku\|še-?ḫ[ei]-?[il]?l?\|š[eē]ḫ[ei]l\|šiḫ[ei]l\|gangad` | `טהר` only for *parkui-* / *parkunu-* (*parkwi* added 2026-12-21, the prayers) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טמא\|טמאה\|טומאה\|נטמא\|יטמא\|ייטמא\|טמאים\|יטמאו)(?![א-ת])` | `papr` | `טמא` only for *papr-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:קדוש\|קדושה\|קדושים\|קודש\|קדש\|הקדיש\|קדשים\|קודשים)(?![א-ת])` | `šuppi\|šuppa(?!ti\|la)\|šuppeš\|šuppiy\|šuppay` | `קדש` only for *šuppi-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שלח\|שילח\|ישלח\|ישלחו\|שולח\|שלחו\|שלחה\|משלח\|משלחים\|שלחנו\|אשלח)(?![א-ת])` | `(?<!\w)tarn` | `שִׁלַּח` only for *tarna-* "let go, release" (Lev 14:7, 16:10, 21–22) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נשא\|ישא\|יישא\|תישא\|נושא\|נושאת\|נשאו\|ישאו\|יישאו\|נשאה\|אשא)(?![א-ת])` | `íl\.lá\|na-š[iu]\b\|\bnaš[iu]\b\|hinschaff\|wegschaff\|forttrag\|\bpedai\b\|\bpēdai\b\|pedanzi\|pēdanzi\|pedaḫḫi\|pedaš\b\|\bp[eē]d[aā]u\b\|\bped[aā]tt\|\bp[eē]t(?:a\|ā\|um)\|\bpitaḫ\|\bpid[aā]i\b` | `נשא` only for *peda-* "carry (off)" (Lev 16:22) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נשא\|ישא\|יישא\|תישא\|נושא\|נושאת\|נשאו\|ישאו\|יישאו\|נשאה\|אשא)(?![א-ת])` | `íl\.lá\|na-š[iu]\b\|\bnaš[iu]\b\|hinschaff\|wegschaff\|forttrag\|\bp[eē]d[aā]i\b\|pedanzi\|pēdanzi\|pedaḫḫi\|pedaš\b\|\bp[eē]d[aā]u\b\|\bped[aā]tt\|\bp[eē]t(?:a\|ā\|um)\|\bpitaḫ\|\bpid[aā]i\b` | `נשא` only for *peda-* "carry (off)" (Lev 16:22) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:צפור\|ציפור\|צפורים\|ציפורים\|צפרים)(?![א-ת])` | `mušen` | `צפור` only for *MUŠEN* (never `עוף`) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ארז\|ארזים)(?![א-ת])` | `\berin\b\|\beren\b\|giš\.erin` | `ארז` only for *GIŠ.ERIN* (Lev 14:4) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ארז\|ארזים)(?![א-ת])` | `\berin\b\|šerin\b\|\beren\b\|giš\.erin` | `ארז` only for *GIŠ.ERIN* (Lev 14:4) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שמר\|ישמור\|ישמרו\|שומר\|שומרים\|שמרו\|משמרת\|משמרות\|משמר\|לשמור\|ושמרו)(?![א-ת])` | `paḫš\|paḫḫaš\|paḫḫš\|pa-aḫ-ḫa-aš\|pa-aḫ-ša\|ḫaliy\|ḫali-\|ḫa-a-li\b\|ḫa-li-ia\|\bḫali\b\|en\.nun\|ḫaliyatall\|ḫāli\|en\.nu\.un\|me-?še-?d\|\bpab\b` | `שמר` only for *paḫš-* / *ḫaliya-* / *EN.NUN* (Num 18; LH reserves it) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ירא\|יראים\|יראה\|יראות\|ייראו\|תיראו\|יראת)(?![א-ת])` | `tekkušš?a?nu\|te-ek-ku-uš\|naḫḫ\|naḫš\|na-aḫ-ḫ\|na-aḫ-š\|(?<![\w=])auš\|(?<![\w=])a-ú-uš\|(?<![\w=])a-uš-\|(?<![\w=])uš(?:k\|ten\|tin)` | `ירא` only for *naḫḫ-* (= Akk. *palāḫu*); Lev 19:30 (IN F12) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נסך\|נסכים\|ניסך\|ינסך\|נוסך\|נסכו)(?![א-ת])` | `išpant\|išpand\|šipant\|šipand\|iš-pa-an\|ši-pa-an\|ši-ip-pa-an\|šippan\|šipanz\|\bbal\b` | `נסך` only for *(i)špant-* "libate" and its vessel |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כהן\|כוהן\|כהנים\|כוהנים\|כהונה)(?![א-ת])` | `sanga\|šankunn` | `כהן` only for *LÚ SANGA* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:הקריב\|יקריב\|מקריב\|הקריבו\|מקריבים\|קרבן\|קורבן\|קרבנות)(?![א-ת])` | `šipant\|šipand\|siskur\|sískur\|šipanz\|šippan\|šippaz\|\bbal\b` | `הקריב` only for *šipant-* (SISKUR = `טקס`) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שחט\|ישחט\|שוחט\|שחטו\|ישחטו\|שוחטים)(?![א-ת])` | `ḫukk\|ḫuek\|ḫuk-\|ḫukan[tz]\|ḫuekzi` | `שחט` only for *ḫuek-* "slaughter" |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שחט\|ישחט\|שוחט\|שחטו\|ישחטו\|שוחטים)(?![א-ת])` | `ḫ[uū]kk?\|ḫuek\|ḫuk-\|ḫukan[tz]\|ḫuekzi` | `שחט` only for *ḫuek-* "slaughter" |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:מגפה\|מגפות)(?![א-ת])` | `úš\|ḫenkan\|ḫink\|ḫin` | `מגפה` only for *ÚŠ* (*ḫenkan*) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:עכבר\|עכברים)(?![א-ת])` | `péš` | `עכבר` only for *PÉŠ* (1 Sam 6:4) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:תיש\|תישים)(?![א-ת])` | `máš\.gal\|máš\.šir` | `תיש` only for *MÁŠ.GAL* (and AM 232 *MÁŠ.ŠIR*, Sub4) |
@@ -591,7 +591,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 |---|---|---|---|
 | F1 | `^(?:\[?\s*)?takku` | `(?:^\| )ו?אם(?: \|$)` | *takku* = `אִם` (a clause opening with *takku*) |
 | F2 | `\bkarū\b\|\bkaru(?:pat)?\b` | `לפנים` | the former tariff; elsewhere *karū* is also "already" `כבר` [keys: HL1 HL2 HLPT IN] |
-| F3 | `\bkinun=a\b\|\bkinuna\b` | `ועתה` | "but now" |
+| F3 | `\bkinun=a\b\|\bkinuna\b` | `(?<![א-ת])ו?עתה` | "but now" |
 | F4 | `parna=šš[eē]=a šuw\|parnašš?[eēi][iy]?a šuw` | `ואל ביתו יביט` | "and he looks to his house" |
 | F5 | `^n=aš aki$\|^naš aki$` | `וימות` | "and he dies" (the case's second clause) |
 | F6 | `(?:qa-as-sú\|qāssu\|šu-aš=ššet\|šu-aš\|kešš?[ai]r\S*) waštai` | `ידו חוטאת` | "his hand errs" (the unintended killing) |

@@ -436,7 +436,7 @@
 
 ### 54
 `kinuna=wa kāša t[uk(?) ANA DINGIR]-LIM zeiantaz namma IŠTU UZU NINDA KAŠ [ … ]-edani piyawēn`
-> ועתה – הנה, ל[ך?, לָאֵל], מן המבושל, ועוד מן הבשר, הלחם והשכר […] נתנו;
+> ועתה – הנה, ל[ך?, לָאֵל], מן המבושל, ועוד מן הבשר, הלחם והשכר […] נָתַנּוּ;
 - **פירוק:** `kinuna=wa` – kinun "now" + =wa(r) ("ועתה", F3); `kāša` – kāša "here, behold" ("הנה", F21); `t[uk(?)` – tuk "to you", dat. (restored; the edition's `?` kept: "ל[ך?]"); `ANA DINGIR]-LIM` – ANA "to" + DINGIR-LIM "god" (restored; "[לָאֵל]"); `zeiantaz` – zeyant- "cooked", ptcp., abl. ("מן המבושל"); `namma` – namma "further" ("ועוד"); `IŠTU UZU NINDA KAŠ` – IŠTU "from, with" + UZU "meat" + NINDA "bread" + KAŠ "beer" ("מן הבשר, הלחם והשכר"); `[ … ]-edani` – the end of a d.-l. ("[…]"); `piyawēn` – pai- "give", pret. 1pl ("נתנו").
 - **נוסחים:** C1 שונה: `ḫūišawaz` ("מן החי"? "מן הנא"?) לצד המבושל, ו־`SUM-en` (הסימן של *pai-*); הקריאה קשה.
 - **תרגומים:** Chrzanowska (HPM): "Jetzt haben wir d[ir, Gottheit,] hier vom Gegarten (und) außerdem Fleisch, Brot (und) Bier [ … ] … gegeben." – כמונו.
@@ -820,10 +820,10 @@
 
 ### 103
 `nu SISKUR kilāuwaš GIM-an DÙ-anzi`
-> וכיצד עושים את טקס הַקִּילָאוּוָה(?);
-- **פירוק:** `nu` – nu "and" ("ו־"); `SISKUR` – "ritual" ("טקס"); `kilāuwaš` – kilauwa-?, gen. (unclear; "הַקִּילָאוּוָה(?)"); `GIM-an` – maḫḫan (GIM-an) "how, as" ("כיצד"); `DÙ-anzi` – iya- (DÙ) "do", pres. 3pl ("עושים").
+> וכיצד עושים את טקס הקֵילוּאִים(?);
+- **פירוק:** `nu` – nu "and" ("ו־"); `SISKUR` – "ritual" ("טקס"); `kilāuwaš` – kelu-? (so HPM), gen. pl. ("הקֵילוּאִים(?)"); `GIM-an` – maḫḫan (GIM-an) "how, as" ("כיצד"); `DÙ-anzi` – iya- (DÙ) "do", pres. 3pl ("עושים").
 - **תרגומים:** Chrzanowska (HPM): "führen sie das Ritual des kelu durch“." – *kilāuwaš* מזוהה עם *kelu-*; אנו בתעתיק, עם סימן שאלה.
-- **הערות:** המילה *kilāuwaš* אינה ברורה (שם של טקס? של מקום?): היא נשארת בתעתיק.
+- **הערות:** אם *kilāuwaš* הוא *kēlu-*, זה הדבר שתולים בראשית הטקס של זרפייה (ZR 6, 25), הכתוב גם הוא בלוח של אשחלה; מהו – אינו נאמר.
 
 ### 104
 `1 SISKUR INIM {I}Uḫḫamūwa`

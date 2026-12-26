@@ -1,0 +1,49 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 474.4",
+"citation": "S. Görke (ed.), hethiter.net/: CTH 474.4 (TX 07.08.2015, TRde 28.07.2015)",
+"sections": [
+{
+"id": "§1",
+"title": "§1",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§1",
+"hl": "",
+"master": "[ … ] …[ … par]šiyami",
+"words": [],
+"mss": [
+[
+"?",
+"x+1",
+"[ … ] x x ⸢na?⸣ x[ … ] [ … pár-]ši-ia-mi"
+]
+],
+"tr": "[ … bre]che ich.",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§1",
+"hl": "",
+"master": "GEŠTIN-ia š[ipantaḫḫi … ]⸢{D}⸣ḫepat {URU}šikaltiz[- … ]xx-azziya[- … ] x[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"2'",
+"GEŠTIN-ia š[i- … ] [ … ]⸢{D}⸣ḫé-pát {URU}ši-kal-ti-iz[- … ] [ … ]xx-az-zi-ia[- … ] [ … ] (Rasur) u-u[š-? … ] ==="
+]
+],
+"tr": "Und Wein l[ibiere ich … ] Hebat von Šikaltiz[za … ] … [ … ] … [ … ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§1:1": "Lesung nach Inhaltsübersicht KBo 55 VIII: {URU}Ši-KAL-ti-iz-za – so auch die Schreibung in CTH 474.2 §4' Kolon 21 – vgl. Monte G.F. del 1992a, 144."
+}
+}

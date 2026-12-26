@@ -1,0 +1,209 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 474.5",
+"citation": "S. Görke (ed.), hethiter.net/: CTH 474.5 (TX 14.08.2015, TRde 07.08.2015)",
+"sections": [
+{
+"id": "§1",
+"title": "§1",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§1",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"1'",
+"[ … ] x x [ (x) ] [ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§1",
+"hl": "",
+"master": "[n]=at [ … QĀ]TAMMA=pat še?-x[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"2'",
+"[n]a-at [ (x) ] [ … QA-]⸢TAM⸣-MA-pát še?-x[ … ]"
+]
+],
+"tr": "[und ] es [ … ] genau ebenso [ … ]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§1",
+"hl": "",
+"master": "[ … Q]ĀTAMMA?=pat ti[anzi ]",
+"words": [],
+"mss": [
+[
+"?",
+"4'",
+"[ … Q]A?-TAM-MA-pát ti[-an-zi ]"
+]
+],
+"tr": "[ … ] st[ellt man ]genau [e]benso",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§1",
+"hl": "",
+"master": "[ … ] x {GIŠ}ḪAL?(-)x[ … ]kitkarza ti-x[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"5'",
+"[ … ] x {GIŠ}ḪAL?(-)x[ … ] [ … ]⸢ki⸣-it-kar-za ti-x[ … ]"
+]
+],
+"tr": "[ … ] … am Kopfteil [ … ]",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§1",
+"hl": "",
+"master": "[ … EN] SÍSKUR GÉŠPU KÙ.BABBAR x[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"7'",
+"[ … EN] SÍSKUR GÉŠPU KÙ.BABBAR t[i?- … ]"
+]
+],
+"tr": "[ … der ] Ritual[herr … ] eine Faust (aus) Silber.",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§1",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"8'",
+"[ … ]x-an-zi"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§1",
+"hl": "",
+"master": "nu=kan {D}x[ … ]IŠTU GÉŠPU kuiš [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"8'",
+"nu-kán {D}x[ … ] [ … ]IŠ-TU GÉŠPU ku-iš [ … ]"
+]
+],
+"tr": "Und Gott[ … ], der mittels der Faust [ … ]",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§1",
+"hl": "",
+"master": "[ … ] … [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"10'",
+"[ … ]x-at [ x ]x-an-wa-ra-a[n?(-) ] [ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§1",
+"hl": "",
+"master": "[ … ]x-iddu",
+"words": [],
+"mss": [
+[
+"?",
+"11'",
+"[ … ]-ra-x[ x (x) ]x-id-du"
+]
+],
+"tr": "[ … ] soll [ … ]!",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§1",
+"hl": "",
+"master": "[ … ] wala[ḫ?- … ]",
+"words": [],
+"mss": [
+[
+"?",
+"12'",
+"[ … ]x x[ x (x) ] wa-al?-a[ḫ?- … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§1",
+"hl": "",
+"master": "[ … ] x x[ … ]x-waran [ … ] x x [ … {U]}RUši-kal-t[i- … ]",
+"words": [],
+"mss": [
+[
+"?",
+"13'",
+"[ … ] x x[ … ]x-wa-ra-an [ … ] x x [ … {U]}RUši-kal-t[i- … ] [ … ]"
+]
+],
+"tr": "[ … ] Šikalt[izza … ]",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§1",
+"hl": "",
+"master": "[ … ] … [ … ] x [ … IŠT]U? {GIŠ}GIDRU [ … ]",
+"words": [],
+"mss": [
+[
+"?",
+"15'",
+"[ … ] -mu-uš {D}[ … ] [ … ] x [ … IŠ-T]U? {GIŠ}GIDRU [ … ] [ … ] x x x [ … ] (Text bricht ab.)"
+]
+],
+"tr": "[ … mitt]els? eines Zepters [ … ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§1:1": "Lesung nach HZL 89 Nr. 2. Eventuell {GIŠ}PAN zu lesen? Vgl. aber auch CTH 474.1 §8' Kolon 38."
+}
+}

@@ -1249,7 +1249,7 @@
 
 ### 38.6
 `NI-ÌŠ DINGIR-LIM ḪUL-lu-un GÌR-an pa-an-ga-wa-aš EME-an`
-> את שבועת הָאֵל, את הרגל הרעה, את לשון הקהל
+> את שבועת הָאֵל, את הָרֶגֶל הרעה, את לשון הקהל
 - **פירוק:** `NI-ÌŠ DINGIR-LIM` – NĪŠ DINGIR-LIM "oath of the god" (= lingai-) ("שבועת הָאֵל"); `ḪUL-lu-un GÌR-an` – idālu- "evil" + GÌR "foot", acc. ("הרגל הרעה"); `pa-an-ga-wa-aš EME-an` – pangawaš EME "the tongue of the community", acc. ("לשון הקהל").
 - **הערות:** "הרגל הרעה": כנראה מי שנכנס לבית ומביא אתו אסון. הרגל והלשון – הבא והמדבר.
 

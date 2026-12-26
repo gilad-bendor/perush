@@ -2076,7 +2076,7 @@
 
 ### 18.12
 `na-aš-ma-at A-NA MAḪ-RI-⸢KU⸣-NU ⸢up-pa-at-te⸣-ni EGIR-⸢ez-zi-an-ma-at⸣`
-> או שאותו לאלה שלפניכם תמסרו – ואילו לאחר מכן
+> או שאותו לָאֵלֶּה שלפניכם תמסרו – ואילו לאחר מכן
 - **פירוק:** `na-aš-ma-at` – našma "or" + =at "it" ("או שאותו"); `A-NA MAḪ-RI-⸢KU⸣-NU` – ANA "to" + MAḪRI (Akk.) "before" + -KUNU ("לאלה שלפניכם"); `⸢up-pa-at-te⸣-ni` – upp(a)- "send (to)", pres. 2pl ("תמסרו"); `EGIR-⸢ez-zi-an-ma-at⸣` – appezziyan "afterwards" ("ואילו לאחר מכן") + =ma + =at.
 - **נוסחים:** B {2} iv 7′–8′ – זהה.
 - **תרגומים:** S&B 1935: «or send them to your superiors».
@@ -2112,13 +2112,13 @@
 
 ### 18.17
 `pí-ia-u-e-en na-aš-ma-wa-ra-aš A-NA MAḪ-RI-NI na-aš-ma A-NA DAM{MEŠ}-NI`
-> נתנו, או לאלה שלפנינו, או לנשינו,
+> נָתַנּוּ, או לָאֵלֶּה שלפנינו, או לנשינו,
 - **פירוק:** `pí-ia-u-e-en` – pai- "give", pret. 1pl ("נתנו"); `na-aš-ma-wa-ra-aš` – našma "or" + =war + =aš ("או"); `A-NA MAḪ-RI-NI` – ANA + MAḪRI + -NI "our" ("לאלה שלפנינו"); `na-aš-ma` – "or" ("או"); `A-NA DAM{MEŠ}-NI` – ANA + DAM "wife", pl. + -NI ("לנשינו").
 - **נוסחים:** B {2} iv 12′: `na-aš-ma-wa-ra-at …` (*=at* במקום *=aš*) – זהה בתוכן.
 
 ### 18.18
 `DUMU{MEŠ}-NI na-aš-ma ta-me-e-da-ni UN-ši pí-ia-u-e-en`
-> לבנינו, או לאדם אחר נתנו,
+> לבנינו, או לאדם אחר נָתַנּוּ,
 - **פירוק:** `DUMU{MEŠ}-NI` – DUMU "child", pl. + -NI ("לבנינו"); `na-aš-ma` – "or" ("או"); `ta-me-e-da-ni` – tamai- "other", d.-l. ("אחר"); `UN-ši` – UN, d.-l. ("לאדם"); `pí-ia-u-e-en` – pai-, pret. 1pl ("נתנו").
 - **נוסחים:** B {2} iv 13′: `… ta-a-me-ta-ni …` (כתיב אחר); Dispersa 17 6′.
 
@@ -2268,7 +2268,7 @@
 
 ### 19.18
 `ZI-ni pí-ia-u-e-en na-aš-ma-wa-an-na-ša-an uš-ša-ni-ia-u-e-en`
-> לנפשנו נתנו, או שאותו הצענו למכירה,
+> לנפשנו נָתַנּוּ, או שאותו הצענו למכירה,
 - **פירוק:** `ZI-ni` – ZI, d.-l. ("לנפשנו" with anzel 19.17); `pí-ia-u-e-en` – pai- "give", pret. 1pl ("נתנו"); `na-aš-ma-wa-an-na-ša-an` – našma "or" + =wa + =an "it" ("או שאותו") + =naš + =šan; `uš-ša-ni-ia-u-e-en` – uššaniya- "offer for sale" (`הציע למכירה`), pret. 1pl ("הצענו למכירה").
 - **נוסחים:** B {2} iv 31′–32′ – זהה.
 - **הערות:** *anzel ZI-ni piyawen* "לנפשנו נתנו" – אותם מילים כבשבועה של 18.16–18.17 (`לנפשנו מיד / נתנו`).
