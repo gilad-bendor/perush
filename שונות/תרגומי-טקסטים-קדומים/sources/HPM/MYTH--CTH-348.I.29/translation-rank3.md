@@ -12,7 +12,7 @@ Licence: CC BY-SA 4.0.
 **4** [ ... ] gin[g ... ]
 **5** [ ... ]
 **6** [ ... ] spr[ach] zum Wettergott [ ... ]
-**7** [ ... ] Uraš1 [ ... ]
+**7** [ ... ] Uraš [ ... ]
 **8** [ ... ] wegen der Knechtschaft [ ... ]
 **9** [ ... ] vom Kopf [ ... ]
 **10** [ ... ] schwer [ ... ]
@@ -27,4 +27,5 @@ Licence: CC BY-SA 4.0.
 
 ## Notes
 
+- § 1':T1: Vgl. van Gessel 1998, 641f., und HZL Z. 44; wird auch {d}URAŠ gelesen, und so bei Haas 1994, 324 passim genannt. Siehe auch Kümmel, StBoT 3, 1967, 86f.
 - T1: Vgl. van Gessel 1998, 641f., und HZL Z. 44; wird auch {d}URAŠ gelesen, und so bei Haas 1994, 324 passim genannt. Siehe auch Kümmel, StBoT 3, 1967, 86f.

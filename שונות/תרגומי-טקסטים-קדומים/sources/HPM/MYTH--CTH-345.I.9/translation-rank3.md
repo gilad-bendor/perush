@@ -10,7 +10,7 @@ Licence: CC BY-SA 4.0.
 **2** Welche [ ... ]
 **3** [ ... ] Berg [ ... ]
 **4** Recht[- ... ]
-**5** Spin[deln1 ... ]
+**5** Spin[deln ... ]
 **6** Himmel[ ... ]
 **7** und [ ... ] Him[mel? ... ]
 **8** [ ... ]
@@ -20,4 +20,5 @@ Licence: CC BY-SA 4.0.
 ## Notes
 
 - § 1':1: Am Foto sind Reste einer weiteren Zeile zu sehen.
+- § 1':T1: Siehe dazu die Anmerkung zu CTH 345.I.3.1 Kolon 265.
 - T1: Siehe dazu die Anmerkung zu CTH 345.I.3.1 Kolon 265.

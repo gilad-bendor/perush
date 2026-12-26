@@ -157,7 +157,7 @@
 "[ ... š]i-i-ya-a"
 ]
 ],
-"tr": "[st]ich [ihn (in) seine Hände (und) seine Füße],1",
+"tr": "[st]ich [ihn (in) seine Hände (und) seine Füße],",
 "trlang": "DE"
 },
 {
@@ -173,7 +173,7 @@
 "na-aš ša-r[a-a] [ ... ]"
 ]
 ],
-"tr": "und [lass] sie au[fstehen].2",
+"tr": "und [lass] sie au[fstehen].",
 "trlang": "DE"
 },
 {
@@ -221,7 +221,7 @@
 "[ ... pár-k]u-nu-ut"
 ]
 ],
-"tr": "[rein]ige [ihn],3",
+"tr": "[rein]ige [ihn],",
 "trlang": "DE"
 },
 {
@@ -271,7 +271,7 @@
 [
 "A",
 "Vs. II 7'",
-"[pár-ga-mu-u]š ḪUR.SAG{MEŠ}-uš ša1-a-an-aḫ-t[a]"
+"[pár-ga-mu-u]š ḪUR.SAG{MEŠ}-uš ša-a-an-aḫ-t[a]"
 ],
 [
 "B",
@@ -321,7 +321,7 @@
 "ḫu-wa-an-ḫu-e[š-šar-kán ... ] [ ... ]"
 ]
 ],
-"tr": "[Sie durchsuchte die ruhigen] Flut[en].4",
+"tr": "[Sie durchsuchte die ruhigen] Flut[en].",
 "trlang": "DE"
 },
 {
@@ -339,17 +339,17 @@
 [
 "B",
 "Vs. II 3",
-"[ _ ]-it-za-ta2 LÀL-it zi-in-né-e[t]"
+"[ _ ]-it-za-ta LÀL-it zi-in-né-e[t]"
 ]
 ],
-"tr": "[ ... ] der Honig gin[g] zu Ende.5",
+"tr": "[ ... ] der Honig gin[g] zu Ende.",
 "trlang": "DE"
 },
 {
 "n": "16",
 "sec": "§ 3'",
 "hl": "",
-"master": "[DUḪ.LÀL?3 z]innet",
+"master": "[DUḪ.LÀL? z]innet",
 "words": [],
 "mss": [
 [
@@ -426,7 +426,7 @@
 "[ ... ] ¬¬¬"
 ]
 ],
-"tr": "und er erhob sich.6",
+"tr": "und er erhob sich.",
 "trlang": "DE"
 },
 {
@@ -447,7 +447,7 @@
 "[ ... ] ⸢{d}⸣te-li-pí-nu-MA"
 ]
 ],
-"tr": "Telipinu (sprach) [folgendermaßen]:7",
+"tr": "Telipinu (sprach) [folgendermaßen]:",
 "trlang": "DE"
 },
 {
@@ -468,7 +468,7 @@
 "ú-uk-wa-az-za-an [ša-a-nu-un]"
 ]
 ],
-"tr": "„Ich wa[r] zornig.8",
+"tr": "„Ich wa[r] zornig.",
 "trlang": "DE"
 },
 {
@@ -523,7 +523,7 @@
 [
 "B",
 "Vs. II 8",
-"[ ... ] ⸢ša⸣-a-an4-ta-an ku!-wa-at me-ma-nu-ut-te!-⸢en⸣"
+"[ ... ] ⸢ša⸣-a-an-ta-an ku!-wa-at me-ma-nu-ut-te!-⸢en⸣"
 ]
 ],
 "tr": "[Und] warum habt ihr [mich], den Zornigen, veranlasst zu sprechen?“",
@@ -539,7 +539,7 @@
 [
 "B",
 "Vs. II 8",
-"[ ... ] [le-e-la]-ni-e-⸢et⸣-ta-at5"
+"[ ... ] [le-e-la]-ni-e-⸢et⸣-ta-at"
 ]
 ],
 "tr": "[Telipinu] war [wüte]nd",
@@ -555,7 +555,7 @@
 [
 "B",
 "Vs. II 9",
-"na-aš-ta PÚ-ru6 ši-⸢il⸣-ma-[ ... ] [ ... -t]a?"
+"na-aš-ta PÚ-ru ši-⸢il⸣-ma-[ ... ] [ ... -t]a?"
 ]
 ],
 "tr": "und [ ...]te? die Quelle.",
@@ -574,7 +574,7 @@
 "ÍD{ḪI.A} ar-šar-šu-u-ru-uš ḫu-it-ti-y[a-at]"
 ]
 ],
-"tr": "Er leite[te] die strömenden Flüsse (um).9",
+"tr": "Er leite[te] die strömenden Flüsse (um).",
 "trlang": "DE"
 },
 {
@@ -603,10 +603,10 @@
 [
 "B",
 "Vs. II 11",
-"nu-uš wa-⸢at-ga⸣-nu-ut7 wa-ap-pa-mu-uš x8[ ... ]"
+"nu-uš wa-⸢at-ga⸣-nu-ut wa-ap-pa-mu-uš x[ ... ]"
 ]
 ],
-"tr": "riss? sie nieder, die Ufer [ ... ],10",
+"tr": "riss? sie nieder, die Ufer [ ... ],",
 "trlang": "DE"
 },
 {
@@ -619,7 +619,7 @@
 [
 "B",
 "Vs. II 12",
-"[URU{DIDLI.ḪI]}.⸢A⸣-uš9 pí-ip-pa-aš"
+"[URU{DIDLI.ḪI]}.⸢A⸣-uš pí-ip-pa-aš"
 ]
 ],
 "tr": "zerstörte [die Städt]e,",
@@ -638,7 +638,7 @@
 "É{ḪI.A}-⸢TIM⸣ pí-i[p-pa-aš] ¬¬¬"
 ]
 ],
-"tr": "zerst[örte] die Häuser.11",
+"tr": "zerst[örte] die Häuser.",
 "trlang": "DE"
 },
 {
@@ -667,7 +667,7 @@
 [
 "B",
 "Vs. II 13",
-"⸢GU4{ḪI⸣}.A UDU{ḪI.A} ḫar10-ni-i[k-ta]"
+"⸢GU4{ḪI⸣}.A UDU{ḪI.A} ḫar-ni-i[k-ta]"
 ]
 ],
 "tr": "vernich[tete] die Rinder (und) Schafe.",
@@ -699,7 +699,7 @@
 [
 "B",
 "Vs. II 14",
-"DINGIR{M[}EŠ ... -l]e?11-e-er"
+"DINGIR{M[}EŠ ... -l]e?-e-er"
 ]
 ],
 "tr": "Die Götte[r … ]ten [ihm ... ]",
@@ -715,7 +715,7 @@
 [
 "B",
 "Vs. II 14",
-"nu ku?12-x[ ... ]"
+"nu ku?-x[ ... ]"
 ]
 ],
 "tr": "[ ... ]",
@@ -795,10 +795,10 @@
 [
 "B",
 "Vs. II 17",
-"[nu-wa-aš-ši] a-pa-a-a[š13 … ] [{GIŠ}ḫ]a-at-ta-ra-an [ ... d]a?-a-⸢ú⸣"
+"[nu-wa-aš-ši] a-pa-a-a[š … ] [{GIŠ}ḫ]a-at-ta-ra-an [ ... d]a?-a-⸢ú⸣"
 ]
 ],
-"tr": "De[r] soll [ihm auf dem Berg Ammuna] den Stachel12 (der Biene) [und ... ne]hmen?.",
+"tr": "De[r] soll [ihm auf dem Berg Ammuna] den Stachel (der Biene) [und ... ne]hmen?.",
 "trlang": "DE"
 },
 {
@@ -811,7 +811,7 @@
 [
 "B",
 "Vs. II 18",
-"nu14[ ... ]"
+"nu[ ... ]"
 ]
 ],
 "tr": "[ ... ]",
@@ -827,7 +827,7 @@
 [
 "B",
 "Vs. II 19",
-"[ḫa-a]-ra-aš{MUŠEN} ti-⸢e⸣15-[ … ]"
+"[ḫa-a]-ra-aš{MUŠEN} ti-⸢e⸣-[ … ]"
 ]
 ],
 "tr": "Der [Ad]ler s[oll] vortreten",
@@ -843,10 +843,10 @@
 [
 "B",
 "Vs. II 19",
-"[na-an wa-a]r-nu-u[d-du]16"
+"[na-an wa-a]r-nu-u[d-du]"
 ]
 ],
-"tr": "[und soll ihn]13 v[e]rbrennen.“",
+"tr": "[und soll ihn] v[e]rbrennen.“",
 "trlang": "DE"
 },
 {
@@ -859,7 +859,7 @@
 [
 "B",
 "Vs. II 19",
-"[ ...17 ] [wa-a]r-nu-ut18"
+"[ ... ] [wa-a]r-nu-ut"
 ]
 ],
 "tr": "[ ... ve]rbrannte [ ... ]",
@@ -891,7 +891,7 @@
 [
 "B",
 "Vs. II 21",
-"[ša-an] ⸢ki-iš-nu-er19⸣"
+"[ša-an] ⸢ki-iš-nu-er⸣"
 ]
 ],
 "tr": "Sie ließen [ihn] erlöschen,",
@@ -960,7 +960,7 @@
 [
 "A",
 "Rs. III 2'",
-"[ ... ]x-an pa20-i[t]"
+"[ ... ]x-an pa-i[t]"
 ]
 ],
 "tr": "[ ... ] gin[g? ... ]",
@@ -1018,7 +1018,7 @@
 [
 "E",
 "Rs. III 2'",
-"[ ... ]x-ka-a[z ... ]21"
+"[ ... ]x-ka-a[z ... ]"
 ]
 ],
 "tr": "[ ... ] trieb [ ... for]t.",
@@ -1042,7 +1042,7 @@
 "[ ... ] [kar-di-mi-ya-at-ta]-an wa-aš-du-ul ⸢i?⸣-[da-lu-un?] [ ... i-da-a-lu]-un pa-ta-al-ḫa-an x[ ... ] [ ... a]r-ša-na-an-da-an k[a?- ... ]"
 ]
 ],
-"tr": "Die Wu[t, den Zor]n, den Frevel, die b[öse? Zun]ge, die böse Fußsohle14, [ ... ] die neidischen Augen, [ ... ]",
+"tr": "Die Wu[t, den Zor]n, den Frevel, die b[öse? Zun]ge, die böse Fußsohle, [ ... ] die neidischen Augen, [ ... ]",
 "trlang": "DE"
 },
 {
@@ -1126,7 +1126,7 @@
 "[ḫal-k]i-in {d}mi-y[a-ta-a]n-zi-pa-an {d}te-li-[pí-nu-un] [ ... -p]a-aš a-aš-ša-mu-u[š ḫe]-⸢e⸣-a-mu-uš a-aš-ša-mu-[uš ... ] [ḫu-w]a-an-du-uš KUR-ni-aš [ ... ]x ta-me-e-ta[ ... ]"
 ]
 ],
-"tr": "Das Getreide, Fruchtbarkeit15, Miy[ata]nzipa, Teli[pinu ... ], die guten Regen, die guten Winde, [ ... ] des Landes [ ... ] Überfluss[ ... ],",
+"tr": "Das Getreide, Fruchtbarkeit, Miy[ata]nzipa, Teli[pinu ... ], die guten Regen, die guten Winde, [ ... ] des Landes [ ... ] Überfluss[ ... ],",
 "trlang": "DE"
 },
 {
@@ -1168,7 +1168,7 @@
 "[ ... ]x tar-ra-nu-ud-du"
 ]
 ],
-"tr": "[ ... ] soll mächtig machen!16",
+"tr": "[ ... ] soll mächtig machen!",
 "trlang": "DE"
 },
 {
@@ -1200,7 +1200,7 @@
 "[ ... ]x-⸢an {GIŠ}⸣ma-a-ar-ši-ig-ga-aš Š[A ... ]"
 ]
 ],
-"tr": "[ ... ] maršigga-Früchte17 de[s ... ]",
+"tr": "[ ... ] maršigga-Früchte de[s ... ]",
 "trlang": "DE"
 },
 {
@@ -1244,7 +1244,7 @@
 "n": "66",
 "sec": "§ 11'''",
 "hl": "",
-"master": "[{GIŠ}luttai kammaraš tarnaš]22",
+"master": "[{GIŠ}luttai kammaraš tarnaš]",
 "words": [],
 "mss": [
 [
@@ -1301,7 +1301,7 @@
 "I-NA ŠÀ É.GU4-k[án ... ]"
 ]
 ],
-"tr": "",
+"tr": "Im Rinderstall [kamen die Rinder wieder in Ordnung].",
 "trlang": "DE"
 },
 {
@@ -1333,7 +1333,7 @@
 "nu-za GU4{ḪI.A} AMAR-[ŠU ... ]"
 ]
 ],
-"tr": "Das Rind18 [erkannte sein] Kalb [an],",
+"tr": "Das Rind [erkannte sein] Kalb [an],",
 "trlang": "DE"
 },
 {
@@ -1349,7 +1349,7 @@
 "UDU{ḪI.A}-ma-za SILA4-[SÚ ... ] ¬¬¬"
 ]
 ],
-"tr": "das Schaf19 aber [erkannte sein] Lamm [an].",
+"tr": "das Schaf aber [erkannte sein] Lamm [an].",
 "trlang": "DE"
 },
 {
@@ -1394,7 +1394,7 @@
 [
 "C",
 "Rs. IV 12'",
-"{d!}23te-li-pí-nu-uš-za [ ... ]"
+"{d!}te-li-pí-nu-uš-za [ ... ]"
 ]
 ],
 "tr": "Telipinu [kümmerte sich um den König].",
@@ -1484,7 +1484,7 @@
 "n": "81",
 "sec": "§ 13'''",
 "hl": "",
-"master": "[n=ašta anda] LÚ-natar tarḫuwil[a!tar24 ... kitta]",
+"master": "[n=ašta anda] LÚ-natar tarḫuwil[a!tar ... kitta]",
 "words": [],
 "mss": [
 [
@@ -1493,7 +1493,7 @@
 "[ ... ] LÚ-na-tar tar-ḫu-u-i-l[i- ... ]"
 ]
 ],
-"tr": "[Darin liegen] Männlichkeit (und) Mut[ ... ]20",
+"tr": "[Darin liegen] Männlichkeit (und) Mut[ ... ]",
 "trlang": "DE"
 },
 {
@@ -1516,13 +1516,13 @@
 "n": "83",
 "sec": "§ 13'''",
 "hl": "",
-"master": "n=ašta anda šalḫitti[š mannittiš kitta]25",
+"master": "n=ašta anda šalḫitti[š mannittiš kitta]",
 "words": [],
 "mss": [
 [
 "C",
 "Rs. IV 22'",
-"na-aš-ta an-da26 šal-ḫi-it-ti-i[š ... ]"
+"na-aš-ta an-da šal-ḫi-it-ti-i[š ... ]"
 ]
 ],
 "tr": "Darin [liegen] Wachstu[m? (und) Gedeihen?].",
@@ -1621,7 +1621,7 @@
 "words": [],
 "mss": [
 [
-"E27",
+"E",
 "Vs. II 1",
 "[ ... ]DUḪ.LÀL [ ... ]"
 ]
@@ -1668,15 +1668,26 @@
 }
 ],
 "notes": {
+"§ 2':T1": "Vgl. CHD Š 18b und zu dem Abschnitt IBoT 3.141 Vs. I 6'ff. (CTH 324.2).",
+"§ 2':T2": "Vgl. dazu CHD Š 220a und Fußnote zur Übersetzung von CTH 324.2 Kolon 32.",
+"§ 2':T3": "Vgl. CHD Š 70a: „Wipe off his eyes (and) his hand(s) and purify him.“",
 "§ 3':1": "ša über Rasur.",
 "§ 3':2": "CHD L-N 251b liest hier: [ŠÀ]-itza‹š›ta LÀL-it zinni[t]; vgl. die Anmerkung in der Übersetzung.",
 "§ 3':3": "Vgl. Mazoyer 2003, 61; Trabazo 2002, 118f.: „[term]inó [la cera en (su) interior]“.",
+"§ 3':T4": "So nach HED 4, 303; EHS 196 schlägt „dunkel, blau?“ vor; vgl. dazu die Anmerkung zu KUB 17.10 Vs. I 26' (CTH 324.1).",
+"§ 3':T5": "CHD L-N 251b: „(in his search for the missing deity the bee) used up the honey in his [bel]ly.“ Vgl. auch Pecchioli Daddi – Polvani 1990, 86: „nel (suo) [inter]no il miele finì.“; Hoffner, Myths2,1998, 20: „The honey was exhausted in its interior,...“",
+"§ 3':T6": "Vgl. CHD Š 18b: „stung [him] on his hands (and) feet and made him get up.“ Hoffner, Myths2,1998, 20: „It stung [him] on his hands and feet, so that he got up.“ Pecchioli Daddi – Polvani 1990, 86f.: „[lo] punse sulle mani e su i piedi ed egli si al[zò].“",
 "§ 4':4": "an über Rasur.",
 "§ 4':5": "Vgl. CHD Š 13b.",
 "§ 4':6": "Zum Problem der hethitischen Lesung des Sumerograms vgl. CHD Š 78a.",
 "§ 4':7": "Lesung als walganut nach Neu, StBoT 5, 1968, 187 mit Anm. 7. Tischler: „watganu- lies walganu- ‚niederreißen‘“.",
 "§ 4':8": "Mazoyer 2003, 61: w[a?- . Diese Lesung ist nach Kollation am Foto möglich.",
 "§ 4':9": "Trabazo 2002, 120: [lu-ut-ta]-⸢a⸣-uš?.",
+"§ 4':T7": "Vgl. CHD Š 13b (teilweise auch CHD L-N 268a, 59a): „Telipinu [speaks as follows]: 'I have become [ ... ] sullen. [Why did] you [make] me [get up] (when I was) sleeping? Why did you make me talk (when I was) sullen/sulking? [Telipinu] was [fur]ious.“",
+"§ 4':T8": "Vgl. CHD Š 13b und Hoffner – Melchert 2008, 238.",
+"§ 4':T9": "Wörtl. „zog“. Vgl. HED 1, 172; Hoffner, Myths2,1998, 20: „He drew the rivers and brooks.?“ Pecchioli Daddi – Polvani 1990, 87: „... de[viò] i fiumi scorrenti.“",
+"§ 4':T10": "Nach Oettinger 1979, 234 mit Verweis auf Neu StBoT 5, 1968, 187. Vgl. auch Kloekhorst 2008, 949f.",
+"§ 4':T11": "Vgl. CHD P 369b: „He overthrew cities?, he overthrew houses.“",
 "§ 5':10": "ḫar über Rasur.",
 "§ 5':11": "Die Lesung nach Kollation am Foto wahrscheinlich.",
 "§ 5':12": "Oder ma-?",
@@ -1687,13 +1698,22 @@
 "§ 6':17": "Trabazo 2002, 122: da-an-? .",
 "§ 6':18": "Trabazo 2002, 122, Mazoyer 2002, 62: [na-an a]r-nu-ut.",
 "§ 6':19": "Mazoyer 2002, 62: [ḫa-at-k]i-iš-nu-ir; Trabazo 2002, 122: [ḫa-at-k]iš-nu-ir.",
+"§ 6':T12": "Vgl. HED 3, 263f.; EHS 291, 501. HW2 497 „Hacke?“.",
+"§ 6':T13": "I.e. den Stachel.",
 "§ 7'':20": "pa nach Kollation am Foto eindeutig.",
 "§ 8'':21": "Zuordnung zu diesem Kolon unsicher.",
+"§ 8'':T14": "Vgl. zu einer übertragenen Bedeutung „Handlungsweise, Verhalten“ CHD P 239.",
+"§ 9'':T15": "Hier mit Gottesdeterminativ geschrieben; vgl. Otten RlA s.v. („Heth. Gottheit oder deifizierter Begriff der Fruchtbarkeit“); vgl. Anmerkung zu KUB 17.10 Vs. I 10'ff. (CTH 324.1).",
+"§ 10'':T16": "Vgl. HEG III 149f., sowie die Anmerkung zu HKM 116 35' (CTH 335.24).",
+"§ 10'':T17": "Vgl. CHD L-N 200a: „tree or its fruits“.",
 "§ 11''':22": "Vgl. für die folgenden Zeilen KUB 17.10 Rs. IV 21ff. (CTH 324.1).",
+"§ 11''':T18": "Wörtlich: „die Rinder“.",
+"§ 11''':T19": "Wörtlich: „die Schafe“.",
 "§ 13''':23": "Auf dem Foto ist ein zusätzlicher Waagrechter zu erkennen.",
 "§ 13''':24": "Lesung nach CHD P 328b.",
 "§ 13''':25": "Vgl. zur Ergänzung CHD Š 92a.",
 "§ 13''':26": "na-aš-ta an-da über Rasur.",
+"§ 13''':T20": "Vgl. CHD P 328b: „Into it, virility and brave[ry ... are placed].“",
 "§ 15'''':27": "Dieser Abschnitt lässt sich nicht in den restlichen Text einfügen; die Position ist demnach ungewiss.",
 "T1": "Vgl. CHD Š 18b und zu dem Abschnitt IBoT 3.141 Vs. I 6'ff. (CTH 324.2).",
 "T2": "Vgl. dazu CHD Š 220a und Fußnote zur Übersetzung von CTH 324.2 Kolon 32.",

@@ -10,13 +10,13 @@ Licence: CC BY-SA 4.0.
 
 ## § 2
 
-**2** Du, Sonnengöttin von Arinna, meine Herrin, (bist) Königin über alle Länder.1
-**3** Du gab[st]2 dir im Lande Ḫatti den Namen 'Sonnengöttin von Arinna'.
-**4** Welches Land du ferner zum (Land) der Zeder machtest,3
-**5** (dort) gabst4 du dir den Namen 'Ḫepat' .
-**6** ICH5 aber, Puduḫepa, (bin) [d]eine langjährige Dienerin,
-**7** ein Kälbchen deines6 Rinderstalls bin ich,
-**8** ein [S]tein aber deines7 Fundaments bin ich.8
+**2** Du, Sonnengöttin von Arinna, meine Herrin, (bist) Königin über alle Länder.
+**3** Du gab[st] dir im Lande Ḫatti den Namen 'Sonnengöttin von Arinna'.
+**4** Welches Land du ferner zum (Land) der Zeder machtest,
+**5** (dort) gabst du dir den Namen 'Ḫepat' .
+**6** ICH aber, Puduḫepa, (bin) [d]eine langjährige Dienerin,
+**7** ein Kälbchen deines Rinderstalls bin ich,
+**8** ein [S]tein aber deines Fundaments bin ich.
 **9** Du, meine Herrin, nahmst mich auf.
 **10** Und Ḫattušili, dein Diener, welchem du mich beigesellt hast,
 **11** auch jener war du[rch] das Los dem Wettergott von Nerik, deinem geliebten Sohn, (als Priester) zugeteilt.
@@ -27,81 +27,81 @@ Licence: CC BY-SA 4.0.
 **16** Welche die frühen Könige waren,
 **17** denen du, Sonnengöttin von Arinna, meine Herrin, Waffen gegeben hattest,
 **18** die pflegten die [benachbart]en Feindesländer zu besiegen.
-**19** Die Stadt [Ne]rik aber [(ver)suc]hte ni[ema]nd einzunehmen.9
-**20** Dein Diener aber, Ḫatt[ušili,] der [ ... ]10
-**21** den du, [Sonnengöttin von] Arinna, meine Herrin, jetzt [(heim)suchst],11
+**19** Die Stadt [Ne]rik aber [(ver)suc]hte ni[ema]nd einzunehmen.
+**20** Dein Diener aber, Ḫatt[ušili,] der [ ... ]
+**21** den du, [Sonnengöttin von] Arinna, meine Herrin, jetzt [(heim)suchst],
 **22** [er] war (damals) nicht König:
 **23** Er w[ar] (nur) Königssohn.
-**24** Es war ihm (möglich), die Stadt Nerik einzunehmen.12
+**24** Es war ihm (möglich), die Stadt Nerik einzunehmen.
 **25** Wenn er nicht vermocht hätte, die Sta[dt] Nerik [einzunehmen],
-**26** hätte ihm [sein] Brud[er a]ndere Länder gegeben:13
+**26** hätte ihm [sein] Brud[er a]ndere Länder gegeben:
 **27** Sowohl Ḫattuša [ ... er] ihm [ ... ]
-**28** als auch Katapa wollte er (ihm) ge[ben. ...].14
-**29** [Sonnengö]ttin von Arinna, meine Herrin, das [weißt du]:15
+**28** als auch Katapa wollte er (ihm) ge[ben. ...].
+**29** [Sonnengö]ttin von Arinna, meine Herrin, das [weißt du]:
 **30** [ ... ] der Wettergott von N[e]r[ik ... ]
 **31** [ ... ]
 
 ## § 3'
 
 **32** [Für da]s Land N[er]ik und das Land [Ḫakmiš se]tzte er [se]inen Leib und sein [Leben] ein,
-**33** bis16 er [ge]gen den Kö[nig von Ägypten] den Feldzug unternahm.17
+**33** bis er [ge]gen den Kö[nig von Ägypten] den Feldzug unternahm.
 
 ## § 4'
 
-**34** Als aber Muwatalli, [se]i[n Bruder], Gott wurde18,
+**34** Als aber Muwatalli, [se]i[n Bruder], Gott wurde,
 **35** [n]ahm er Urḫi-Teššob, [den Soh]n [seines] Br[uders],
 **36** und se[tzte] ihn in die Königsherrschaft [ein].
-**37** Wie (er) den Ḫattušili, deinen Diener, i[n] der/die Stadt Nerik [ ... ],19
+**37** Wie (er) den Ḫattušili, deinen Diener, i[n] der/die Stadt Nerik [ ... ],
 **38** das weißt du, Sonnengöttin von Arinna, meine Herrin:
-**39** Sein [H]err hetzte ihn.20
-**40** Auch die Königssöhne [r]iefen ihn [ ... ]:21
-**41** „[Wegen] Nerik [wirst du noch umkommen]“,22
+**39** Sein [H]err hetzte ihn.
+**40** Auch die Königssöhne [r]iefen ihn [ ... ]:
+**41** „[Wegen] Nerik [wirst du noch umkommen]“,
 **42** [das we]ißt [du, Gottheit, meine Herrin].
-**43** Jener aber kümm[erte] sich nicht um seinen To[d] noch [se]in Verderben.23
-**44** Er n[ahm] den Tod für Nerik (in Kauf):24
-**45** „[Ich gehe] vorwär[ts,] Nerik einzu[nehmen].“25
+**43** Jener aber kümm[erte] sich nicht um seinen To[d] noch [se]in Verderben.
+**44** Er n[ahm] den Tod für Nerik (in Kauf):
+**45** „[Ich gehe] vorwär[ts,] Nerik einzu[nehmen].“
 **46** Bezüglich wessen auch immer [ ... ] ihn schlecht behandel[ ... ].
-**47** [ ... en]dete.26
+**47** [ ... en]dete.
 **48** [ .. N]eri[k] weg [ ... ]
 **49** [ ... sch]wie[g] ni[cht ... ]
 **50** [ ... den Göt]tern si[ch ... ]
 
 ## § 5''
 
-**51** [ … ] wir reinigen uns.27
-**52** [Ferner kümm]ern wir uns um [eu]ch, die Götter, ebenso28.
+**51** [ … ] wir reinigen uns.
+**52** [Ferner kümm]ern wir uns um [eu]ch, die Götter, ebenso.
 **53** Wir behalten EUREN, der Götter, Vertrag (und) [Kultha]ndlung(en) im Auge.
-**54** Was das betrifft, dass man [die Städte]29 aber euch, den Göttern, blockiert [hatt]e,
-**55** man begeht für die Götter jeweils die alten Feste [des Jahres] und [des Mo]nats.30
-**56** Götter, meine Herren, eure [Städte]31 sollen [ni]cht mehr blockiert (sein),32
+**54** Was das betrifft, dass man [die Städte] aber euch, den Göttern, blockiert [hatt]e,
+**55** man begeht für die Götter jeweils die alten Feste [des Jahres] und [des Mo]nats.
+**56** Götter, meine Herren, eure [Städte] sollen [ni]cht mehr blockiert (sein),
 **57** w[ähren]d wir aber, euer Diener (und) eure Dienerin, uns um euch kümmern!
 
 ## § 6''
 
-**58** Diese Worte33 machte ICH, Puduḫepa, deine Dienerin, als Falldarlegung für die Sonnengöttin von Arinna, meine Herrin, Herrin der Länder von Ḫatti, Königin über Himmel und Erde.34
-**59** Gib mir nach, Sonnengöttin von Arinna, meine Herrin!35
+**58** Diese Worte machte ICH, Puduḫepa, deine Dienerin, als Falldarlegung für die Sonnengöttin von Arinna, meine Herrin, Herrin der Länder von Ḫatti, Königin über Himmel und Erde.
+**59** Gib mir nach, Sonnengöttin von Arinna, meine Herrin!
 **60** Höre mich!
-**61** Unter den Menschenkindern36 haben sie folgendermaßen ein Sprichwort37:
-**62** „Der Frau des Gebärstuhls38 gi[b]t die Gottheit nach.“
+**61** Unter den Menschenkindern haben sie folgendermaßen ein Sprichwort:
+**62** „Der Frau des Gebärstuhls gi[b]t die Gottheit nach.“
 **63** Auch ICH, Puduḫepa, habe mich (wie eine) Frau des Gebärstuhls für deinen Sohn mit meiner (ganzen) Person hingegeben.
 **64** Gib mir nach, Sonnengöttin von Arinna, meine Herrin!
 **65** Was [ich] von dir [wünsche],
 **66** das gib mir!
 **67** Gib dem [Ḫattušili,] deinem [Die]ner, Leben!
-**68** [Und von den Schicksalsgottheiten] (und) den Muttergottheiten39 [sollen ihm] lange Jahre (und) Tage, Rüstigkeit [gege]ben [sein]!
-**69** [ ... als ... ]-e Gottheit [ ... h]ältst du.40
-**70** [Wenn] all[e] Götter [die Versammlu]ng (ab)halte[n],41
-**71** [und ... ] irgendeiner ruft,42
+**68** [Und von den Schicksalsgottheiten] (und) den Muttergottheiten [sollen ihm] lange Jahre (und) Tage, Rüstigkeit [gege]ben [sein]!
+**69** [ ... als ... ]-e Gottheit [ ... h]ältst du.
+**70** [Wenn] all[e] Götter [die Versammlu]ng (ab)halte[n],
+**71** [und ... ] irgendeiner ruft,
 **72** erbitte [das Leb]en [des Ḫattušili aber am O]rt [der Versammlung] all[er] Götter.
 **73** [Deine] Bitte soll (die) einer [aufricht]igen Gesinnung sein!
 **74** Weil du [Sonnengöttin von A]rinna, me[ine Her]rin, [ ... ] anerkanntest,
-**75** [ ... ] und der rechte43 [ ... ]44
-**76** dem Willen des [ ... ] fürcht[- ... ].45
+**75** [ ... ] und der rechte [ ... ]
+**76** dem Willen des [ ... ] fürcht[- ... ].
 **77** W[ie] ich den Willen [der Sonnengött]in von Arinna, meiner Herrin, [ ... ]-e,
-**78** das weißt du, Sonnengöttin von Arinna, [meine] Her[rin].46
+**78** das weißt du, Sonnengöttin von Arinna, [meine] Her[rin].
 **79** [ ... ]
 **80** Und in dieser Angelegenhei[t ... ]
-**81** [ ... ] die Bitte wieder [ ... ]47
+**81** [ ... ] die Bitte wieder [ ... ]
 
 ## § 7''
 
@@ -122,21 +122,21 @@ Licence: CC BY-SA 4.0.
 **93** [ ... ]
 **94** [ ... ]
 **95** [ ... ]
-**96** [Lelw]ani48, meine H[errin,] d[en Göttern] übermittelst du [Gutes].
-**97** Sie gebe[n ... ].49
-**98** Ste[h] mir [ ... bei]!50
+**96** [Lelw]ani, meine H[errin,] d[en Göttern] übermittelst du [Gutes].
+**97** Sie gebe[n ... ].
+**98** Ste[h] mir [ ... bei]!
 **99** Di[ese]s Wort, welches ich bei den Mensche[n] hörte,
-**100** vor mir [ ... ].51
-**101** Ḫattušili, welcher (als) dein Diener [ … ],52
+**100** vor mir [ ... ].
+**101** Ḫattušili, welcher (als) dein Diener [ … ],
 **102** was das betrifft, dass man über ihn unter Urḫi-Teššob bei den Me[nschen] sagte:
-**103** „Eines kurzen [Lebens ...“],53
-**104** falls Ḫattušili, de[in] Diener, vor EUCH, den Göttern, durch die Hand54 eines Menschen behandel[t] (worden ist),
-**105** oder (falls) irgendeiner hinter ihm55 die Oberen Götter (oder) die Unteren Götter in böse Gesinnung versetzt hat,56
-**106** oder irgendeiner fü[r] eine böse Gesinnung gegen Ḫattušili den Göttern eine Gabe gegeben hat,57
-**107** du, Gottheit, [me]ine [Herr]in, sollst je[n]e bösen Worte nicht [hö]ren!58
+**103** „Eines kurzen [Lebens ...“],
+**104** falls Ḫattušili, de[in] Diener, vor EUCH, den Göttern, durch die Hand eines Menschen behandel[t] (worden ist),
+**105** oder (falls) irgendeiner hinter ihm die Oberen Götter (oder) die Unteren Götter in böse Gesinnung versetzt hat,
+**106** oder irgendeiner fü[r] eine böse Gesinnung gegen Ḫattušili den Göttern eine Gabe gegeben hat,
+**107** du, Gottheit, [me]ine [Herr]in, sollst je[n]e bösen Worte nicht [hö]ren!
 **108** Du sollst dem Ḫattušili, dein[em] Diener, (gegenüber) [eine böse Gesinnung] nicht zulassen!
-**109** Ihr, Götter, Herr[en des Rechtsstreits, sollt] euch [n]icht (gegen) uns den Neidern, den b[ösen ...]-n, zuwend[en]!59
-**110** Du, Gottheit, mei[ne] Herrin, hältst ihn am Leben.60
+**109** Ihr, Götter, Herr[en des Rechtsstreits, sollt] euch [n]icht (gegen) uns den Neidern, den b[ösen ...]-n, zuwend[en]!
+**110** Du, Gottheit, mei[ne] Herrin, hältst ihn am Leben.
 **111** Fü[r] die Götter [ü]bermittelst du [Gutes].
 **112** Diese böse[n Worte] trittst du [mit den F]üßen nieder.
 **113** Du [ ... ]-st sie fo[rt].
@@ -153,56 +153,56 @@ Licence: CC BY-SA 4.0.
 
 ## § 10'''
 
-**121** Zintuḫi61, meine Herrin, geliebte Enkelin des Wettergottes und der Sonnengöttin von Arinna,
+**121** Zintuḫi, meine Herrin, geliebte Enkelin des Wettergottes und der Sonnengöttin von Arinna,
 **122** für den Wettergott und die Sonnengöttin von Arinna (bist) du die (Schmuck-)Nadel an der Brust.
 **123** Stunde um Stunde geben sie auf dich acht.
 
 ## § 11''''
 
-**124** [Du üb]er[mittelst Gutes an die Götter].62
+**124** [Du üb]er[mittelst Gutes an die Götter].
 **125** [ ... ]
-**126** Zintuḫi, meine Herrin, [zeige in dieser Angelegenheit dein] göttliches Walten!63
+**126** Zintuḫi, meine Herrin, [zeige in dieser Angelegenheit dein] göttliches Walten!
 **127** Zum Wettergott, deinem Großvater, [und zur] Sonnengöttin von Arinna, deiner Großmutter, [be]fördere (die Bitte um) das Leben und die langen Jahre [des Ḫa]ttušili, deines Dieners, [weit]er!
-**128** Es soll aus ihrem64 Mund kommen!
+**128** Es soll aus ihrem Mund kommen!
 
 ## § 12''''
 
-**129** [F]alls du, Zintuḫ[i,] meine [Her]rin, diese [meine65] Worte [hö]rst
+**129** [F]alls du, Zintuḫ[i,] meine [Her]rin, diese [meine] Worte [hö]rst
 **130** und sie weiter zum Wettergott, deinem Großvater, [und] zur Sonnengöttin von Arinna, deiner Großmutter, beförderst,
 **131** werde ich der Zintuḫi, meiner Herrin, ein [gro]ßes Schmuckstück herstellen (lassen).
 
 ## § 13''''
 
-**132** [DU66,] Mezzulla67, mei[ne Her]rin, (bist) [für den] Wettergott [und] die Sonnengöttin von Arinna die geliebte Tochter.
+**132** [DU,] Mezzulla, mei[ne Her]rin, (bist) [für den] Wettergott [und] die Sonnengöttin von Arinna die geliebte Tochter.
 **133** [Wa]s DU, Mezzulla, meine Herrin, [dem] Wettergott, deinem Vater, und der Sonnengöttin von Arinna, deiner Mutter, sagst,
-**134** [d]as hören68 sie:
-**135** Sie weisen es nicht (zurück).69
-**136** Auch diese Worte, die [IC]H, Puduḫepa, deine Dienerin, [dem] Wettergott, deinem Vater, und der Sonnengöttin von Arinna, deiner Mutter, als meine70 [Fall]darlegung gemacht habe,
+**134** [d]as hören sie:
+**135** Sie weisen es nicht (zurück).
+**136** Auch diese Worte, die [IC]H, Puduḫepa, deine Dienerin, [dem] Wettergott, deinem Vater, und der Sonnengöttin von Arinna, deiner Mutter, als meine [Fall]darlegung gemacht habe,
 **137** [übermit]tle sie für mich, Mezzulla, meine Herrin,
 **138** und [b]efördere sie weiter zum Wettergott, deinem Vater, [und] zur Sonnengöttin von A[rinn]a, dei[ner] Mutter,
-**139** [und mache mich] bemitleidenswert!71
+**139** [und mache mich] bemitleidenswert!
 
 ## § 14''''
 
 **140** [Und f]alls du, Mezzu[lla, meine Herrin], die[se] Wort[e dem] Wetter[gott], deinem Vater, und [der] Sonnengöttin von A[rinna], deiner Mutter, weiter beförderst
 **141** [u]nd (mich) bemitle[idenswert machst],
-**142** werde ich der Mezzulla, meiner Herrin, irgend-[ ... ] zusammen mit Deportierten geben.72
+**142** werde ich der Mezzulla, meiner Herrin, irgend-[ ... ] zusammen mit Deportierten geben.
 
 ## § 15''''
 
 **143** [DU, Wettergott von Zip]palanda, mein Herr, (bist) [für den Wettergott und di]e Sonnengöttin von Arinna der geliebte Sohn.
-**144** [Was du dem Wettergott,] deinem [Vat]er, und der Sonnengöttin von Arinna, deiner Mutter, übermitt[elst],73
+**144** [Was du dem Wettergott,] deinem [Vat]er, und der Sonnengöttin von Arinna, deiner Mutter, übermitt[elst],
 **145** dein Wor[t w]eisen [der Wettergott,] dein Vater, (und) die Sonnengöttin, deine Mutter, [nicht (zurück)],
 **146** (sondern) sie hören dich.
-**147** Dieses [Wort, d]as ICH, Puduḫepa, deine Dienerin, als meine74 Falldarlegung m[ache],
+**147** Dieses [Wort, d]as ICH, Puduḫepa, deine Dienerin, als meine Falldarlegung m[ache],
 **148** das übermittle DU, Wettergott von Zippalanda, mein Herr, für mich
 **149** und befördere e[s w]eiter!
-**150** Gott, mein Herr, gib mir in dieser Angelegenheit nach!75
+**150** Gott, mein Herr, gib mir in dieser Angelegenheit nach!
 **151** Was das betrifft, dass ich (als) Frau des Gebärstuhls dem Gott, meinem Herrn, per[sön]lich (scil. für diese Angelegenheit) Entschädigung geleistet habe:
-**152** Gott, mein Herr, mache mich beim [Wettergott], deinem Vater, und bei der Sonnengöttin von Arinna, deiner Mutter, bemitleidenswert!76
+**152** Gott, mein Herr, mache mich beim [Wettergott], deinem Vater, und bei der Sonnengöttin von Arinna, deiner Mutter, bemitleidenswert!
 **153** Auch Ḫattušili, dein Diener, bemühte sich um den Sinn der Gottheit:
 **154** Er setzte sich, sein[en Ko]pf und sein Leben ein,
-**155** bis77 er Nerik, die gelieb[te Sta]dt [des Gott]es, meines Herren, wieder aufgebaut hatte.
+**155** bis er Nerik, die gelieb[te Sta]dt [des Gott]es, meines Herren, wieder aufgebaut hatte.
 **156** Auch DU, Gott, [me]in [Herr], s[t]ehe dem Ḫattušili, deinem Diener, zum Wohle bei!
 **157** Diese Worte, die ich dem Wettergott, deinem Vater, und der Sonnengöttin von Arinna, deiner Mutter, (gerade) als Falldarlegung mache,
 **158** befördere sie für mich weiter, Wettergott von Zippalanda, mein Herr!
@@ -210,13 +210,13 @@ Licence: CC BY-SA 4.0.
 ## § 16''''
 
 **159** Falls du diese Worte, Wettergott von Zippalanda, mein Herr, dem Wettergott, deinem Vater, und der Sonnengöttin von Arinna, deiner Mutter, weiter beförderst,
-**160** dem Ḫattušili, deinem Diener, aus dem Bösen [ ... ].78
+**160** dem Ḫattušili, deinem Diener, aus dem Bösen [ ... ].
 
 ## § 17''''
 
 **161** werde ich [ ... ] einen Schild aus Gold mit zwei Minen (Gewicht) machen (lassen).
 **162** [ ... ] werde ich ma[chen (lassen)].
-**163** [ ... ] die Stadt Puputana aber der Gottheit (Dat.) [ ... ].79
+**163** [ ... ] die Stadt Puputana aber der Gottheit (Dat.) [ ... ].
 
 ## Notes
 

@@ -278,7 +278,7 @@
 ## §12 – ספלי ה"דם" ביד המלך והמלכה
 
 ### 54
-`anda=kan ḫalīnaš teššummiuš tarlipit šūwamuš 2-TAM3 pētumini`
+`anda=kan ḫalīnaš teššummiuš tarlipit šūwamuš 2-TAM pētumini`
 > ופנימה אנו נושאים שני ספלי חרסית מלאים טַרְלִיפָּה,
 - **פירוק:** `anda=kan` – anda "in" ("פנימה"); `ḫalīnaš` – ḫalina- "clay" (another word than wilan-), gen. ("חרסית"); `teššummiuš` – teššummi- "cup", acc. pl. ("ספלי"); `tarlipit` – tarlipa- (a liquid), instr. ("טַרְלִיפָּה"); `šūwamuš` – šūwa- "full", acc. pl. ("מלאים"); `2-TAM` – "two" ("שני"); `pētumini` – peda- "carry", pres. 1pl ("אנו נושאים").
 - **תרגומים:** HPM: "due volte" (2-TAM) – "פעמיים"; אצלנו "שני", ספל לכל אחד מן השניים (57–58).
@@ -1375,10 +1375,17 @@
 
 ### 249
 `nu {LÚ}Ú.ḪÚB-za ug=a anda paiwani`
-> נכנסים אנו, החירש ואני, ואותם אנו מרימים.
-- **פירוק:** `{LÚ}Ú.ḪÚB-za` – {LÚ}Ú.ḪÚB "deaf man", nom. ("החירש"); `ug=a` – uk "I" + =a ("ואני"); `anda paiwani` – pai- + anda, pres. 1pl ("נכנסים אנו"); `tu-uš-ta` – ta + =uš "them" + -šta ("ואותם"); `šarā tumēni` – dā- "take" + šarā "up", pres. 1pl ("אנו מרימים").
-- **נוסחים:** המשפט "ואותם אנו מרימים" (A1: tu-uš-ta [ša]-ra-a tu-me-e-ni; B2: tu-uš-ta ša-ra-a tu-me-e-ni) כתוב בשני הלוחות וחסר בנוסח המשולב שבבסיס שלנו: הוא משפט 250 של HPM, שאינו רשום בו לעצמו (גם לא בתרגום).
+> נכנסים אנו, החירש ואני,
+- **פירוק:** `{LÚ}Ú.ḪÚB-za` – {LÚ}Ú.ḪÚB "deaf man", nom. ("החירש"); `ug=a` – uk "I" + =a ("ואני"); `anda paiwani` – pai- + anda, pres. 1pl ("נכנסים אנו").
 - **הערות:** החירש אינו שומע את המלים הנאמרות על הרע: אולי לכן נבחר, אבל הטקסט אינו אומר זאת.
+
+### 250
+`t(a)=uš=(š)ta šarā tumēni`
+> ואותם אנו מרימים.
+- **פירוק:** `t(a)=uš=(š)ta` – ta "and" + =uš "them" (common gender, acc. pl.) + -šta ("ואותם"); `šarā tumēni` – dā- "take" + šarā "up", pres. 1pl ("אנו מרימים").
+- **נוסחים:** שלם בשני הלוחות: A1 Vo. IV 25 `tu-uš-ta [ša]-ra-a tu-me-e-ni`; B2 Vo. IV 22 `tu-uš-ta ša-ra-a tu-me-e-ni`.
+- **תרגומים:** HPM: "e li portiamo sopra" – "ונושאים אותם למעלה".
+- **הערות:** הטקסט אינו אומר מי הם "אותם". אולי הדברים שהונחו בלילה למראשות המלך והמלכה (243–246), או המלך והמלכה עצמם, היושבים במשפט הבא.
 
 ### 251
 `LUGAL-uš MUNUS.LUGAL-(a)š=a ašanzi`
@@ -1569,5 +1576,12 @@
 
 ### 284
 `[(mān LUGAL-uš tēzzi ta DUMU{MEŠ}-an parna paimi) mā]n natta=ma [taranzi(?)]`
-> [אם המלך אומר, אני הולך אל בית הבנים;] ואם אינם [אומרים] […]
+> [אם המלך אומר, אני הולך אל בית הבנים;] ואם אינם [אומרים],
 - **פירוק:** `[(mān LUGAL-uš tēzzi` – "if the king says" ("אם המלך אומר"); `ta DUMU{MEŠ}-an parna paimi)` – "I go to the house of the children" ("אני הולך אל בית הבנים"); `mā]n natta=ma` – "but if not" ("ואם אינם"); `[taranzi(?)]` – tar- "say", pres. 3pl ("אומרים").
+
+### 285
+`[(nu natta) pa]imi`
+> [איני] הולך.
+- **פירוק:** `[(nu natta)` – "not", restored from the parallel clauses 172 and 232 ("[איני]"); `pa]imi` – pai- "go", pres. 1sg ("הולך").
+- **נוסחים:** B9 Vo. IV 13': `[… pa]-i-mi`, ואחריו קו סוף סעיף ושבר שאורכו אינו ידוע.
+- **הערות:** אותו משפט סוגר את הטקס השני (172) ועומד גם ב־232.

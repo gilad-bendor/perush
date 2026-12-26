@@ -31,7 +31,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **9** `[ ... ] {GIŠ}patalḫa[z ... ]`
   - A re. Kol. 6': `[ ... ] {GIŠ}pa-tal-ḫa-a[z ... ]`
 **10** `n=an INA [ ... ]`
-  - A re. Kol. 8': `na1-an I-NA [ ... ]`
+  - A re. Kol. 8': `na-an I-NA [ ... ]`
 **11** `[ ... ] {d}10-ni n[a- ... ]`
   - A re. Kol. 8': `[ ... ] {d}10-ni n[a- ... ]`
 **12** `[ ... me]mišk[iuwan dāiš]`

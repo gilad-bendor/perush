@@ -14,3 +14,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 2: `nu-uš-ša-an tu-uk A-NA [ … ]`
 **3** `[ … ] {NINDA}ḫaršiya-[ … ]`
   - A Vs. 3: `[ … ]-x-x-x ⸢{NINDA}ḫar-ši-ya⸣-[ … ]`
+  - ? : `Text bricht ab.`

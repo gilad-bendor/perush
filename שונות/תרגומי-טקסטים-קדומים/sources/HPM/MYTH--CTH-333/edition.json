@@ -371,7 +371,7 @@
 "n": "18",
 "sec": "§ 4'",
 "hl": "",
-"master": "[ ... ] ḫamankan2",
+"master": "[ ... ] ḫamankan",
 "words": [],
 "mss": [
 [
@@ -521,7 +521,7 @@
 [
 "A",
 "Vs. I 22'",
-"nu-uš-ša-an ša-ne-ez-zi k[i-na-an-ta? 3... ]"
+"nu-uš-ša-an ša-ne-ez-zi k[i-na-an-ta? ... ]"
 ]
 ],
 "tr": "Aus[gesuchtes?] Erstklassiges [ ... ] auf [ ... ]",
@@ -691,13 +691,13 @@
 "n": "38",
 "sec": "§ 7'",
 "hl": "",
-"master": "⸢TÚG⸣ DINGIR-LIM4=wa=za=kan TŪDITTĪ{ḪI.A} EGIR-pa pašket",
+"master": "⸢TÚG⸣ DINGIR-LIM=wa=za=kan TŪDITTĪ{ḪI.A} EGIR-pa pašket",
 "words": [],
 "mss": [
 [
 "A",
 "Vs. I 29'",
-"⸢TÚG⸣ DINGIR-LIM-wa-«aš»5-za-kán6 TU-DI-IT-TI{ḪI.A} EGIR-[pa ... ]"
+"⸢TÚG⸣ DINGIR-LIM-wa-«aš»-za-kán TU-DI-IT-TI{ḪI.A} EGIR-[pa ... ]"
 ],
 [
 "B",
@@ -705,7 +705,7 @@
 "[ ... E]GIR-⸢pa pa⸣-aš-⸢ke-et⸣"
 ]
 ],
-"tr": "Das Gewand der Gottheit, (nämlich) die Nadeln, befestigte sie hinten1",
+"tr": "Das Gewand der Gottheit, (nämlich) die Nadeln, befestigte sie hinten",
 "trlang": "DE"
 },
 {
@@ -810,7 +810,7 @@
 "[ ... IṢ]-BAT"
 ]
 ],
-"tr": "[Der Dunst er]griff [das Haus].2",
+"tr": "[Der Dunst er]griff [das Haus].",
 "trlang": "DE"
 },
 {
@@ -897,7 +897,7 @@
 "n": "49",
 "sec": "§ 8'",
 "hl": "",
-"master": "[AMA-ŠU DUMU-ŠU=ya wišuria]ndat7",
+"master": "[AMA-ŠU DUMU-ŠU=ya wišuria]ndat",
 "words": [],
 "mss": [
 [
@@ -922,7 +922,7 @@
 "DAM-⸢SÚ⸣-kán [ ... ú-i-šu-ri-ya-an-d]a-at ¬¬¬"
 ]
 ],
-"tr": "Ehefrau3 [und Ehemann erstickt]en.",
+"tr": "Ehefrau [und Ehemann erstickt]en.",
 "trlang": "DE"
 },
 {
@@ -1020,7 +1020,7 @@
 [
 "A",
 "Rs. IV 2",
-"{GIŠ}ša-ḫi-iš wa8-ra-n[i]"
+"{GIŠ}ša-ḫi-iš wa-ra-n[i]"
 ]
 ],
 "tr": "šaḫi-Holz verbrenn[t].",
@@ -1158,7 +1158,7 @@
 [
 "B",
 "Rs. III 2'",
-"[ ... ]x x[ ... ]9 ¬¬¬"
+"[ ... ]x x[ ... ] ¬¬¬"
 ]
 ],
 "tr": "Danach [ ... ] parnulli-Holz [ ... ]",
@@ -1182,7 +1182,7 @@
 "[ ... {d}an-z]i-li-iš {d}⸢zu⸣-uk-⸢ki-iš⸣"
 ]
 ],
-"tr": "Sie tra[ten4] aber ein, [Anz]ili (und) Zukki.",
+"tr": "Sie tra[ten] aber ein, [Anz]ili (und) Zukki.",
 "trlang": "DE"
 },
 {
@@ -1195,7 +1195,7 @@
 [
 "A",
 "Rs. IV 8",
-"ŠA EN SÍSKUR É-ri g[a-ka-eš-ni ... ] kam-ma-ra-aš!10 tar-na-aš!11"
+"ŠA EN SÍSKUR É-ri g[a-ka-eš-ni ... ] kam-ma-ra-aš! tar-na-aš!"
 ],
 [
 "B",
@@ -1203,7 +1203,7 @@
 "[ ... g]a-ka!-eš-ni {GIŠ}ḫu-in-pa-an [ ... ]"
 ]
 ],
-"tr": "Im Haus des Ritualherr im gakaeššar verließ der Dunst den ḫuinpa-Gebäudeteil.5",
+"tr": "Im Haus des Ritualherr im gakaeššar verließ der Dunst den ḫuinpa-Gebäudeteil.",
 "trlang": "DE"
 },
 {
@@ -1258,7 +1258,7 @@
 [
 "A",
 "Rs. IV 11",
-"A-NA GU[NNI]-iš?-ša!?-an!?12⸣ [ ... ] ¬¬¬"
+"A-NA GU[NNI]-iš?-ša!?-an!?⸣ [ ... ] ¬¬¬"
 ],
 [
 "B",
@@ -1319,7 +1319,7 @@
 "AMA-ŠU DUMU-ŠU-ya SIG5-an-ta-[at]"
 ]
 ],
-"tr": "Mutter und Sohn6 kame[n] wieder in Ordnung.",
+"tr": "Mutter und Sohn kame[n] wieder in Ordnung.",
 "trlang": "DE"
 },
 {
@@ -1412,7 +1412,7 @@
 [
 "A",
 "Rs. IV 17",
-"ki-nu-un-za e-ed!13-mi e-ku-mi"
+"ki-nu-un-za e-ed!-mi e-ku-mi"
 ]
 ],
 "tr": "„Jetzt werde ich essen (und) trinken.",
@@ -1481,7 +1481,7 @@
 [
 "C",
 "Vs. I 3'",
-"14 [{d}an]-zi-li-iš [ ... ]"
+"[{d}an]-zi-li-iš [ ... ]"
 ]
 ],
 "tr": "Anzili wandte sich um",
@@ -1589,7 +1589,7 @@
 "NINDA.ZU9 ka-du-pa-et"
 ]
 ],
-"tr": "verschlang?7 Zahnbrot.",
+"tr": "verschlang? Zahnbrot.",
 "trlang": "DE"
 },
 {
@@ -1759,7 +1759,7 @@
 [
 "C",
 "Vs. 15'",
-"[t]i-ya-wa-la15 KUR-az le-e zi-i[n-na-at-ta-ri]"
+"[t]i-ya-wa-la KUR-az le-e zi-i[n-na-at-ta-ri]"
 ]
 ],
 "tr": "[t]iyawala [soll] aus dem Land nicht zu E[nde gehen].",
@@ -1823,7 +1823,7 @@
 [
 "C",
 "Vs. 20'",
-"[nu]-za BAPPIR Š[A16 _ ]-x(-)in-ti-x[ ... ]"
+"[nu]-za BAPPIR Š[A _ ]-x(-)in-ti-x[ ... ]"
 ]
 ],
 "tr": "[ ... ] sich die Bierwürze [ ... ]",
@@ -1926,14 +1926,21 @@
 "§ 7':4": "CHD (P, 207) schlägt neben dieser auch eine alternative Lesung vor, die bei einer versehentlichen Vertauschung der Partikeln möglich wäre: TUG-an=ši=wa=za=kan.",
 "§ 7':5": "CHD (P, 207) tilgt kommentarlos, Zeichen wird als Überbleibsel der Rasur gewertet.",
 "§ 7':6": "-LIM-wa-aš-za-kán über Rasur und teilweise oberhalb der Zeile geschrieben.",
+"§ 7':T1": "Vgl. CHD P 207b; HED 3, 392f.",
 "§ 8':7": "Vgl. zur Ergänzung Text A Rs. IV 13.",
+"§ 8':T2": "Vgl. zur Ergänzung z.B. KUB 17.10 Vs. I 5'ff. (CTH 324.1).",
+"§ 8':T3": "Die Possessivpronomen bleiben hier unübersetzt, weil sie für das Deutsche nicht nachahmbare Reziprozität ausdrücken; ebenso im nächsten Kolon.",
 "§ 10'':8": "Über Rasur",
 "§ 10'':9": "Möglicherweise danach noch eine Zeile.",
 "§ 11'':10": "Text: -an.",
 "§ 11'':11": "Text: -an.",
 "§ 11'':12": "Lesung der drei vorangegangenen Zeichen sehr unsicher. Kollation am Foto bringt keine Klarheit.",
+"§ 11'':T4": "Form Sg.",
+"§ 11'':T5": "Zu ḫuimpa- c. „Fußboden“ (EHS 184) zu stellen?",
+"§ 12'':T6": "Die Possessivpronomen bleiben hier unübersetzt, weil sie für das Deutsche nicht nachahmbare Reziprozität ausdrücken; ebenso im nächsten Kolon.",
 "§ 13'':13": "Die Autographie, bestätigt durch das Foto, hat in etwa: e-eš-ul-mi, wobei -ul-mi offenbar nachträglich eingefügt worden ist und teilweise oberhalb der Zeile steht.",
 "§ 14'':14": "Hiervor sind noch zwei Zeilen zu erkennen, die sich nicht in den Textzusammenhang einfügen lassen: Vs. 1' [ _ _? ]x x[ ... ] Vs. 2' [ _ _? ]-ḫa-ti x x[ ... ] ¬¬¬ .",
+"§ 14'':T7": "Siehe für diesen Bedeutungsvorschlag HED 4, 140.",
 "§ 15'':15": "Alternativ wäre eine Lesung [T]I-ya-wa-at! \"Im Leben (soll) es ... \" zu erwägen.",
 "§ 16'':16": "Beckman: ⸢ša⸣-[.",
 "T1": "Vgl. CHD P 207b; HED 3, 392f.",

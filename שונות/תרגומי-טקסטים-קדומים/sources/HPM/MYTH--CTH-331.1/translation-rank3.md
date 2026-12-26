@@ -13,12 +13,12 @@ Licence: CC BY-SA 4.0.
 
 ## § 2'
 
-**5** [tarpi-] soll er [ihm ne]hmen.1
+**5** [tarpi-] soll er [ihm ne]hmen.
 **6** parninka- ihm [desgleichen].
 **7** [Blut ihm] desgleichen.
 **8** ḫapanzi- ihm desgleichen.
 **9** [Das Rote ihm desgleichen.]
-**10** Den [Tränenstro]m soll er ihm nehmen.2
+**10** Den [Tränenstro]m soll er ihm nehmen.
 **11** [Die Krankheit] der Augen [(soll er) ihm (nehmen)].
 **12** Den [E]iter soll er nehmen.
 **13** Die Trübun[g] (der Augen) [soll er nehmen].
@@ -36,7 +36,7 @@ Licence: CC BY-SA 4.0.
 **19** [ ... ]
 **20** [Di]e [ ... ] darauf [ ... ]
 **21** [ ... ] Berge desgleichen,
-**22** [u]nd die Götter stellten [ ... auf] die Tische [ ... ].3
+**22** [u]nd die Götter stellten [ ... auf] die Tische [ ... ].
 
 ## § 5'
 
@@ -54,7 +54,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 7''
 
-**31** Die Handflächen?4 [gaben] es [den] Finge[rn].
+**31** Die Handflächen? [gaben] es [den] Finge[rn].
 **32** Die Finger [gaben] es [den] Fingernägeln.
 **33** Die Fingernägel gaben es der dunklen E[rde].
 
@@ -85,11 +85,11 @@ Licence: CC BY-SA 4.0.
 
 ## § 11''
 
-**50** [A]m Körper des Menschen aber wurde es hell5.
+**50** [A]m Körper des Menschen aber wurde es hell.
 **51** An seinem Kopf desgleichen.
 **52** An seinen Augen desgleichen.
-**53** An seinen Pupillen?6 desgleichen.
-**54** Am Weiß[en] (und) Dunklen7 der Augen desgleichen.
+**53** An seinen Pupillen? desgleichen.
+**54** Am Weiß[en] (und) Dunklen der Augen desgleichen.
 **55** An seiner Stirn desgleichen.
 **56** An seinen Augenbrauen desgleichen.
 **57** An seinen Wimpern desgleichen.
@@ -100,7 +100,7 @@ Licence: CC BY-SA 4.0.
 
 **60** Der Wettergott ging
 **61** und schlägt die [Stadt Li]ḫzina immer wieder.
-**62** Er ist n[ich]t in der Lage, sie zu töten.8
+**62** Er ist n[ich]t in der Lage, sie zu töten.
 **63** Er war acht Jahre in Liḫzina,
 **64** arbeitete
 **65** und erntete sie ab.
@@ -108,7 +108,7 @@ Licence: CC BY-SA 4.0.
 ## § 13''
 
 **66** Er legte eine Baumpflanzung an,
-**67** und fällte [s]ie.9
+**67** und fällte [s]ie.
 **68** Er kehrt aus Liḫzina zurück.
 
 ## § 14''
@@ -147,9 +147,18 @@ Licence: CC BY-SA 4.0.
 
 - § 2':1: Ergänzung nach HED II 1054.
 - § 2':2: Vgl. zu den verschiedenen Schreibung auch HED II 1054. Nach Kollation am Original zusätzlicher Waagrechter und damit korrektes š]i.
+- § 2':T1: Vgl. zur Ergänzung Text A Vs. II 11' ff. Vgl. auch HEG II 488.
+- § 2':T2: Vgl. hierzu HEG II 1054.
+- § 4':T3: Anders Groddek ZA 89, 1999, 39::“Und die Götter auf die Tische [ ... ] stellte man.“
 - § 5':3: Ligatur: {URUDU}ŠÚ+A. Vgl. dazu auch Groddek ZA 89, 1999, 42.
+- § 7'':T4: So nach Groddek ZA 89, 1999, 39.
+- § 11'':T5: Wörtl.: Dem Menschen aber wurde es an seinem Körper hell.
+- § 11'':T6: Vgl. dazu Kloekhorst 2008, 952f.
+- § 11'':T7: Formen sind Pl.
 - § 12'':4: Lesung nach Kollation am Original wahrscheinlich.
 - § 12'':5: Zeichen: zi.
+- § 12'':T8: Vgl. eine andere Übersetzung bei Groddek, ZA 89, 1999, 40; vgl. allerdings auch den Kommentar auf S. 45.
+- § 13'':T9: Zur Bedeutung von ḫašp- vgl. Melchert, 'PIE *h2esp- ‘to cut’,' in Verba Docenti. Studies in historical and Indo-European linguistics presented to Jay H. Jasanoff by students, colleagues, and friends (ed. A. Nussbaum) (2007) 253-258
 - § 14'':6: Vgl. zu dieser Assimilation Hoffner – Melchert 2008, 41.
 - § 14'':7: Nach Kollation am Original paßt der Zeichenrest gut zu e.
 - § 14'':8: Nach Kollation am Original nu-wa-ra-at-kán über Rasur.

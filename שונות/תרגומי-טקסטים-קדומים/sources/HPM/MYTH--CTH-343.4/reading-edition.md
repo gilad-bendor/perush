@@ -23,5 +23,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **7** `[ ... ]`
   - A 6': `[ ... ]`
 **8** `[ ... ]-a? UL n[i?- ... ]`
-  - A 7': `[ ... ]x-a? (Rasur) Ú1-UL n[i?- ... ] ¬¬¬`
+  - A 7': `[ ... ]x-a? (Rasur) Ú-UL n[i?- ... ] ¬¬¬`
   - A : `Der Text bricht ab.`

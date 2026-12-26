@@ -9,26 +9,26 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## §1
 
 **1** `[ … ]`
-  - ? 1': `[ … ] x x [ (x) ] [ … ]`
+  - A 1': `[ … ] x x [ (x) ] [ … ]`
 **2** `[n]=at [ … QĀ]TAMMA=pat še?-x[ … ]`
-  - ? 2': `[n]a-at [ (x) ] [ … QA-]⸢TAM⸣-MA-pát še?-x[ … ]`
+  - A 2': `[n]a-at [ (x) ] [ … QA-]⸢TAM⸣-MA-pát še?-x[ … ]`
 **3** `[ … Q]ĀTAMMA?=pat ti[anzi ]`
-  - ? 4': `[ … Q]A?-TAM-MA-pát ti[-an-zi ]`
+  - A 4': `[ … Q]A?-TAM-MA-pát ti[-an-zi ]`
 **4** `[ … ] x {GIŠ}ḪAL?(-)x[ … ]kitkarza ti-x[ … ]`
-  - ? 5': `[ … ] x {GIŠ}ḪAL?(-)x[ … ] [ … ]⸢ki⸣-it-kar-za ti-x[ … ]`
+  - A 5': `[ … ] x {GIŠ}ḪAL?(-)x[ … ] [ … ]⸢ki⸣-it-kar-za ti-x[ … ]`
 **5** `[ … EN] SÍSKUR GÉŠPU KÙ.BABBAR x[ … ]`
-  - ? 7': `[ … EN] SÍSKUR GÉŠPU KÙ.BABBAR t[i?- … ]`
+  - A 7': `[ … EN] SÍSKUR GÉŠPU KÙ.BABBAR t[i?- … ]`
 **6** `[ … ]`
-  - ? 8': `[ … ]x-an-zi`
+  - A 8': `[ … ]x-an-zi`
 **7** `nu=kan {D}x[ … ]IŠTU GÉŠPU kuiš [ … ]`
-  - ? 8': `nu-kán {D}x[ … ] [ … ]IŠ-TU GÉŠPU ku-iš [ … ]`
+  - A 8': `nu-kán {D}x[ … ] [ … ]IŠ-TU GÉŠPU ku-iš [ … ]`
 **8** `[ … ] … [ … ]`
-  - ? 10': `[ … ]x-at [ x ]x-an-wa-ra-a[n?(-) ] [ … ]`
+  - A 10': `[ … ]x-at [ x ]x-an-wa-ra-a[n?(-) ] [ … ]`
 **9** `[ … ]x-iddu`
-  - ? 11': `[ … ]-ra-x[ x (x) ]x-id-du`
+  - A 11': `[ … ]-ra-x[ x (x) ]x-id-du`
 **10** `[ … ] wala[ḫ?- … ]`
-  - ? 12': `[ … ]x x[ x (x) ] wa-al?-a[ḫ?- … ]`
+  - A 12': `[ … ]x x[ x (x) ] wa-al?-a[ḫ?- … ]`
 **11** `[ … ] x x[ … ]x-waran [ … ] x x [ … {U]}RUši-kal-t[i- … ]`
-  - ? 13': `[ … ] x x[ … ]x-wa-ra-an [ … ] x x [ … {U]}RUši-kal-t[i- … ] [ … ]`
+  - A 13': `[ … ] x x[ … ]x-wa-ra-an [ … ] x x [ … {U]}RUši-kal-t[i- … ] [ … ]`
 **12** `[ … ] … [ … ] x [ … IŠT]U? {GIŠ}GIDRU [ … ]`
-  - ? 15': `[ … ] -mu-uš {D}[ … ] [ … ] x [ … IŠ-T]U? {GIŠ}GIDRU [ … ] [ … ] x x x [ … ] (Text bricht ab.)`
+  - A 15': `[ … ] -mu-uš {D}[ … ] [ … ] x [ … IŠ-T]U? {GIŠ}GIDRU [ … ] [ … ] x x x [ … ] (Text bricht ab.)`

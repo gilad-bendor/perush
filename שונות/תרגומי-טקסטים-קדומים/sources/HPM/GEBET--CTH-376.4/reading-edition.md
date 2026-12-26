@@ -39,6 +39,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. I 16': `EZEN4{ḪI.A}-ya-at-ta [ … m]i-i-ya-na-aš zé-e-na-an-⸢da-aš⸣ [ … ḫa-mi-i]š-ḫa-an-da-aš a-ú-⸢li⸣-u[š m]u-⸢ki⸣-iš-ša-na-aš [ _ _ I-NA KUR {URU}ḫa-at]-ti-pát e-eš-š[a-an-zi]`
 **14** `[ … UL kuwap]ikki ē[ššanzi]`
   - A Vs. I 19': `[ … ] [ … Ú-UL ku-wa-p]í-⸢ik-ki e⸣-[eš-ša-an-zi]`
+  - ? : `Vorderseite I bricht ab.`
 
 ## § 3''
 
@@ -52,6 +53,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. II 4': `{d}UTU {UR[}Ua-ri-in-na ... ] ki-nu-x-[ ... ]`
 **19** `ar[u- ... ]`
   - A Vs. II 6': `a-r[u- ... ]`
+  - ? : `Vorderseite II bricht ab.`
 
 ## § 4'''
 
@@ -93,3 +95,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. IV 14': `[ ... {Ḫ]}I.A NÍ.TE-š[i ... ]`
 **38** `[ ... ḫuī]šnu[t ]`
   - A Rs. IV 15': `[ ... ḫu-i-i]š-nu-u[t ]`
+  - ? : `Rückseite IV bricht ab.`

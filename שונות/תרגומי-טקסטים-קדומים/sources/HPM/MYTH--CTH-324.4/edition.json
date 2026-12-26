@@ -86,7 +86,7 @@
 [
 "A",
 "Vs. II 1'",
-"[ ... i-ya-aḫ-ḫ]u-[ut]1 ¬¬¬"
+"[ ... i-ya-aḫ-ḫ]u-[ut] ¬¬¬"
 ]
 ],
 "tr": "[G]e[h darauf!]",
@@ -240,7 +240,7 @@
 "n": "12",
 "sec": "§ 4'",
 "hl": "",
-"master": "[nu=za ēt šanezzi]2",
+"master": "[nu=za ēt šanezzi]",
 "words": [],
 "mss": [
 [
@@ -317,6 +317,22 @@
 "trlang": "DE"
 },
 {
+"n": "17",
+"sec": "§ 4'",
+"hl": "",
+"master": "[wišuri]yanza=ma [ ... ]",
+"words": [],
+"mss": [
+[
+"?",
+"Vs. II 13'",
+"[ú-i-šu-ri]-ya-an-za-ma"
+]
+],
+"tr": "[Der Bedrü]kte aber [ ... ]",
+"trlang": "DE"
+},
+{
 "n": "18",
 "sec": "§ 4'",
 "hl": "",
@@ -326,7 +342,7 @@
 [
 "A",
 "Vs. II 14'",
-"[ ... ] ḫa-an-da-aḫ-ḫu-ut ¬¬¬ 4"
+"[ ... ] ḫa-an-da-aḫ-ḫu-ut ¬¬¬"
 ]
 ],
 "tr": "[ ... ] komm [wieder] in Ordnung!",
@@ -352,7 +368,7 @@
 "n": "20",
 "sec": "§ 5'",
 "hl": "",
-"master": "šanezziš [ ...5 kal]lešdu",
+"master": "šanezziš [ ... kal]lešdu",
 "words": [],
 "mss": [
 [
@@ -590,7 +606,7 @@
 "[ ... kar-p]í-iš kar-di-mi-ya-⸢az⸣ [ ... QA-TAM-M]A te-e-ep-ša-u-e-eš-du ¬¬¬"
 ]
 ],
-"tr": "[ebens]o sollen1 [auch des Telipinu Wu]t, Zorn, [Frevel (und) Ärger] vertrocknen!",
+"tr": "[ebens]o sollen [auch des Telipinu Wu]t, Zorn, [Frevel (und) Ärger] vertrocknen!",
 "trlang": "DE"
 },
 {
@@ -606,7 +622,7 @@
 "[ ... kar-di-m]i-ya-u-an-da-aš ⸢ZI⸣-ŠU [ ... {GIŠ}wa-a]r-ša<-ma>-aš ú-e-šu-ri-ya-at-ta-ti"
 ]
 ],
-"tr": "[ ... ] des [Zorn]igen Seele [ ... ] erstickte [im Feuer]holz.2",
+"tr": "[ ... ] des [Zorn]igen Seele [ ... ] erstickte [im Feuer]holz.",
 "trlang": "DE"
 },
 {
@@ -686,7 +702,7 @@
 "[ ... kar-p]í-iš-ša [ ... ša-a-u-a]r [ ... w]a-ra-a-nu ¬¬¬"
 ]
 ],
-"tr": "[Ebenso] sollen3 auch [Wu]t, [Zorn, Frevel (und) Ärg]er [verb]rennen.",
+"tr": "[Ebenso] sollen auch [Wu]t, [Zorn, Frevel (und) Ärg]er [verb]rennen.",
 "trlang": "DE"
 },
 {
@@ -747,7 +763,7 @@
 [
 "A",
 "Rs. III 23'",
-"[ ... ]-at ¬¬¬6"
+"[ ... ]-at ¬¬¬"
 ],
 [
 "A",
@@ -765,6 +781,9 @@
 "§ 4':3": "Vgl. zu den Ergänzungen KUB 33.77+ Vs. I 9ff. (CTH 334.2).",
 "§ 4':4": "Das könnte zum vorigen Kolon gehören. Platz ist allerdings vorhanden für wesentlich mehr.",
 "§ 5':5": "Mazoyer 2003, 65: [wa-ar-šu-la-aš? ...",
+"§ 9'':T1": "Form ist Sg.",
+"§ 10'':T2": "Vgl. hierzu KBo 26.124+ Rs. III 7'f. (CTH 325).",
+"§ 10'':T3": "Form ist Sg.",
 "§ 11'':6": "Auch nach Kollation am Foto läßt sich nicht entscheiden, ob am Paragraphenstrich noch ein Zeichenrest oder nur ein Kratzer zu sehen ist.",
 "T1": "Form ist Sg.",
 "T2": "Vgl. hierzu KBo 26.124+ Rs. III 7'f. (CTH 325).",

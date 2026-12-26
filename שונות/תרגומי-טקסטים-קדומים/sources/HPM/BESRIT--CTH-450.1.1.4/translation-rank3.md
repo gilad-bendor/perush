@@ -205,7 +205,7 @@ Licence: CC BY-SA 4.0.
 **125** Lahanza-du[c]ks [ … ].
 **126** They take silver (and) gold into the stone-house.
 **127** [ … lahanza-duc]ks and living lahanza-du[c]ks [ ... ] they burn [ … next] to the statue.
-**128** [ ... they a]ttach lahanza-ducks to the o[a]k1 [ … ].
+**128** [ ... they a]ttach lahanza-ducks to the o[a]k [ … ].
 **129** They burn them there.
 
 ## § 26

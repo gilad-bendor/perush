@@ -67,7 +67,7 @@
 - **הערות:** אללו – שם שמקורו כנראה בעולם השמי (אולי מן ה"אלים הקדמונים" של מסופוטמיה, *alala*). "בשנים הקדמוניות" – הזמן שלפני הזמן. המלכות בשמים היא שושלת, ומלכיה יורשים זה את זה בכוח.
 
 ### 10
-`{d}alaluš=šan ⸢{GIŠ}ŠÚ.A-ki1⸣ ēšzi`
+`{d}alaluš=šan ⸢{GIŠ}ŠÚ.A-ki⸣ ēšzi`
 > ואללו יושב על הכסא,
 - **פירוק:** `{d}alaluš=šan` – Alalu + =šan ("ואללו"); `{GIŠ}ŠÚ.A-ki` – ŠÚ.A "chair, throne", d.-l. ("על הכסא"); `ēšzi` – eš- "sit", pres. 3sg ("יושב").
 - **הערות:** המעבר מן העבר (9) אל ההווה הסיפורי (10–13): התמונה נפתחת לעיני השומעים.
@@ -79,7 +79,7 @@
 - **הערות:** אנו, אל השמים הגדול של מסופוטמיה, הוא כאן משרתו של אללו: הוא "עומד לפניו" כמו שר בחצר המלך.
 
 ### 12
-`GÌR{MEŠ}-aš[š]=a2 ⸢GAM-an⸣ ḫinkišketta`
+`GÌR{MEŠ}-aš[š]=a ⸢GAM-an⸣ ḫinkišketta`
 > ולרגליו מטה מרכין (ראש),
 - **פירוק:** `GÌR{MEŠ}-aš[š]=a` – GÌR "foot", d.-l. pl. + =a ("ולרגליו"); `GAM-an` – katta(n) "down" ("מטה"); `ḫinkišketta` – ḫink- "bow", iter. pres. 3sg mid. ("מרכין (ראש)").
 - **הערות:** `מרכין (ראש)` – כמו *ḫink-* בטקס אשחלה (AS 31).
@@ -117,7 +117,7 @@
 - **פירוק:** `n=aš=ši` – nu + =aš "he" + =šši "him" ("והוא … -ו"); `peran arḫa` – "from before, away" ("מפני"); `piddāiš` – piddai- "run, flee", pret. 3sg ("נס").
 
 ### 18
-`n=an5=kan GAM-tanda dankuwai taknī ⸢pait⸣`
+`n=an=kan GAM-tanda dankuwai taknī ⸢pait⸣`
 > והלך מטה אל האדמה האפלה;
 - **פירוק:** `n=an=kan` – nu + =an? (for =aš) + =kan ("ו־"); `GAM-tanda` – kattanda "down into" ("מטה"); `dankuwai taknī` – dankui- "dark" + tekan "earth", d.-l. ("אל האדמה האפלה", F37); `pait` – pai- "go", pret. 3sg ("הלך").
 - **הקבלה:** [divergence] הסיודוס, תולדות האלים 729–731 – הטיטאנים המובסים כלואים "מתחת לאופל הערפילי" בטרטרוס; כאן המלך המודח יורד בעצמו אל העולם התחתון, ושם יושבים "האלים הקדמונים" (2–3). [equivalent] השאול המקראית – המלה אינה באה בשורה (שמורה).
@@ -152,7 +152,7 @@
 - **הערות:** אותה תמונה כ־12: השירות חוזר בכל דור.
 
 ### 24
-`NAG-naš=ši=⸢kan⸣7 GAL{ḪI.A}-uš ŠU-i=šši zikkezzi`
+`NAG-naš=ši=⸢kan⸣ GAL{ḪI.A}-uš ŠU-i=šši zikkezzi`
 > ואת גביעי המשקה – בידו שם.
 - **פירוק:** `NAG-naš=ši=kan` – "of drinking" + =šši ("המשקה … בידו"); `GAL{ḪI.A}-uš` ("גביעי"); `ŠU-i=šši` ("בידו"); `zikkezzi` ("שם").
 - **הערות:** כמו 13 מלה במלה (אלא שכאן חסר =a).
@@ -184,7 +184,7 @@
 - **הערות:** *maz(z)-* "לעמוד בפני, לשאת" (ובהוראות למקדש: "להעז", IN 14.22). אנו אינו יכול עוד לשאת את מבטו של קומרבי – הקרב מוכרע בעיניים.
 
 ### 29
-`{d}kumarbiya kiššarazza9=šit=ašta arḫa ḫwiellāet`
+`{d}kumarbiya kiššarazza=šit=ašta arḫa ḫwiellāet`
 > מידי קומרבי נשמט (אָנוּ),
 - **פירוק:** `{d}kumarbiya` – Kumarbi, d.-l. ("קומרבי"); `kiššarazza=šit=ašta` – keššar- "hand", abl. + poss. 3sg + =ašta ("מידי"); `arḫa ḫwiellāet` – arḫa "away" + ḫuwiyalla(i)- "escape, slip away?", pret. 3sg ("נשמט").
 - **תרגומים:** HPM: "entschlüpfte er aus seiner Hand" – כמונו.
@@ -364,7 +364,7 @@
 - **הערות:** נפור – העיר הקדושה של אנליל בבבל: קומרבי (שזוהה עם אנליל) הולך אל עירו, כנראה לשבת שם על כסאו.
 
 ### 59
-`išḫaššarwanti=ya=an=z=šan20 i[š- ... ] ešat`
+`išḫaššarwanti=ya=an=z=šan i[š- ... ] ešat`
 > וגם על [ה]… של אדנות ישב.
 - **פירוק:** `išḫaššarwanti=ya=an=z=šan` – išḫaššarwant- "lordly", d.-l. + =ya ("וגם על … של אדנות"); `i[š- ... ]` – a broken word; `ešat` – eš- "sit (down)", pret. 3sg ("ישב").
 
@@ -578,7 +578,7 @@
 - **פירוק:** `eḫu` ("בוא"); `AN` ("שמים").
 
 ### 98
-`MUNUS-an=war=an GIM-an [ ... ]-ašša [ ... ]-ain [ ... ]-anzi parā [ ... ]-it 24`
+`MUNUS-an=war=an GIM-an [ ... ]-ašša [ ... ]-ain [ ... ]-anzi parā [ ... ]-it`
 > כמו אשה […] החוצה […]
 - **פירוק:** `MUNUS-an=war=an` – MUNUS "woman", acc. + =wa + =an ("אשה"); `GIM-an` – "like" ("כמו"); `parā` ("החוצה").
 
@@ -642,7 +642,7 @@
 - **פירוק:** `mā[n]=war=a[š]ta` ("אם"); `āššuwaza ped[az?]` ("מן המקום הטוב"); `[p]arā uwami?` – parā + uwa- "come", pres. 1sg ("אצא החוצה").
 
 ### 110
-`nu=wa=mu apadda=ya26 anda papraḫḫi`
+`nu=wa=mu apadda=ya anda papraḫḫi`
 > גם בזה יטמא אותי;
 - **פירוק:** `nu=wa=mu` ("… אותי"); `apadda=ya` – apadda "thereby, there" + =ya ("גם בזה"); `anda papraḫḫi` – papraḫḫ- "make impure", pres. 3sg ("יטמא").
 - **הערות:** *papraḫḫ-* "לטמא" – המלה הטכנית של הטקסים (`טמא`, בשער). הלידה דרך "המקום הטוב" – דרך אשה – תטמא את האל: האל הזכר אינו רוצה לצאת כתינוק אנושי.
@@ -923,7 +923,7 @@
 - **פירוק:** `{d}kumarbin=za=kan` – acc. ("את קומרבי"); `kwit` – "because" ("כי"); `KAxU-az` – KAxU "mouth", abl. ("מן הפה").
 
 ### 161
-`[ ... ]-muwašitta34 EGIR-pa UL kwiški [ ... ]`
+`[ ... ]-muwašitta EGIR-pa UL kwiški [ ... ]`
 > […] … בחזרה אף אחד לא […]
 - **פירוק:** `EGIR-pa` ("בחזרה"); `UL kwiški` ("אף אחד לא").
 
@@ -933,7 +933,7 @@
 - **פירוק:** `memišta` – memai- "say", pret. 3sg ("אמר"); `{d}kumarbiš` ("קומרבי").
 
 ### 163
-`[ ... ]x tekkui=šši35 kišat`
+`[ ... ]x tekkui=šši kišat`
 > […] … בגופו? נעשה.
 - **פירוק:** `tekkui=šši` – tekku- "body"?, d.-l. + =šši ("בגופו?"); `kišat` – kiš- "become, happen", pret. 3sg mid. ("נעשה").
 - **תרגומים:** HPM: "entstand in seinem Körper!" – קיבלנו.
@@ -1274,7 +1274,7 @@
 - **הערות:** אנקי – השם השומרי של אאה.
 
 ### 226
-`[ ... ] ištamašketta39`
+`[ ... ] ištamašketta`
 > […] היה שומע.
 - **פירוק:** `ištamašketta` – ištamašš- "hear", iter. pret. 3sg mid. ("היה שומע").
 
@@ -1593,7 +1593,7 @@
 - **פירוק:** `TÚG.GÚ.È.A=a=šši=ka[n` – TÚG.GÚ.È.A "shirt, robe" + =a + =šši ("וגלימה לו"); `{U]}ZUGAB-i=šši` – GAB "chest", d.-l. + =šši ("על [ח]זהו"); `a[n-da` ("פנ[ימה").
 
 ### 284
-`KÙ.BABBAR-aš I-PA-AN-TU41 AN[A {LÚ}Ṭ]ĒMI`
+`KÙ.BABBAR-aš I-PA-AN-TU AN[A {LÚ}Ṭ]ĒMI`
 > *אִיפַּנְטוּ* של כסף [לש]ליח.
 - **פירוק:** `KÙ.BABBAR-aš` – "of silver" ("של כסף"); `I-PA-AN-TU` – an Akkadographic object (unknown) ("*אִיפַּנְטוּ*"); `AN[A {LÚ}Ṭ]ĒMI` ("[לש]ליח").
 
@@ -1605,7 +1605,7 @@
 ## §29⁗ – הקולופון
 
 ### 286
-`DUB 1{KAM} ŠÁ SÌR GÁxÈ.A ⸢NU.TIL⸣42`
+`DUB 1{KAM} ŠÁ SÌR GÁxÈ.A ⸢NU.TIL⸣`
 > לוח ראשון של שירת ההתהוות?, לא נשלם.
 - **פירוק:** `DUB 1{KAM}` – "first tablet" ("לוח ראשון"); `ŠÁ SÌR` – "of the song" ("של שירת"); `GÁxÈ.A` – a Sumerogram, "coming forth, emergence?" ("ההתהוות?"); `NU.TIL` – "not finished" ("לא נשלם").
 - **הערות:** זה שמו העתיק של השיר. GÁxÈ.A – כנראה "יציאה, התהוות" (מן È "לצאת"): שירת היציאה – יציאת האלים מגופו של קומרבי. השם המודרני "המלכות בשמים" נתן לו Güterbock. "לא נשלם" – הסיפור ממשיך בלוח הבא, שלא נמצא.

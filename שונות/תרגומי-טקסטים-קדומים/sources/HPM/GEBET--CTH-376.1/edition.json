@@ -103,7 +103,7 @@
 "[ ... ]-x"
 ]
 ],
-"tr": "[ ... ]1",
+"tr": "[ ... ]",
 "trlang": "DE"
 },
 {
@@ -135,7 +135,7 @@
 "[ ... ]-x"
 ]
 ],
-"tr": "[ ... ]:2",
+"tr": "[ ... ]:",
 "trlang": "DE"
 },
 {
@@ -151,7 +151,7 @@
 "⸢i⸣-it-wa am-me-el A-NA BE?-[EL-TI-YA ... ] [A-NA {d}UTU {UR]}Ua-ri-in-na me-mi"
 ]
 ],
-"tr": "„Geh (und) sprich zu meiner Her[rin, meiner persönlichen Gottheit3, der Sonnengöttin von] Arinna.",
+"tr": "„Geh (und) sprich zu meiner Her[rin, meiner persönlichen Gottheit, der Sonnengöttin von] Arinna.",
 "trlang": "DE"
 },
 {
@@ -167,7 +167,7 @@
 "nu-wa {d}UTU {UR[}Ua-ri-in-na ... ] [ ... ŠA S]AG.DU-YA mu-ga-a-mi"
 ]
 ],
-"tr": "Ich werde (nämlich) die Sonnengöttin von [Arinna, meine Herrin,] meine [pe]rsönliche4 [Gottheit], herbeirufen5.“6",
+"tr": "Ich werde (nämlich) die Sonnengöttin von [Arinna, meine Herrin,] meine [pe]rsönliche [Gottheit], herbeirufen.“",
 "trlang": "DE"
 },
 {
@@ -183,7 +183,7 @@
 "nu-za-ká[n ... ] [na-ak-k]i-iš {d}UTU {URU}a-ri-in-na ne-pí-š[i ... ] [ _ _ _ ] še-er"
 ]
 ],
-"tr": "[Falls] (du)7, die [gewich]tige Sonnengöttin von Arinna, oben im Himme[l ... ] auf [der Erde] (bist),8",
+"tr": "[Falls] (du), die [gewich]tige Sonnengöttin von Arinna, oben im Himme[l ... ] auf [der Erde] (bist),",
 "trlang": "DE"
 },
 {
@@ -215,7 +215,7 @@
 "⸢ma⸣-a-an-za A-N[A ḪUR.SAG{MEŠ}?] [ ... ]-x-qa ⸢wa-aḫ-ḫa⸣-an-⸢na⸣ p[a]-a-⸢an⸣-[za]"
 ]
 ],
-"tr": "falls (du) in d[ie Berge ... ] zum Durchstreifen gega[ngen] (bist),9",
+"tr": "falls (du) in d[ie Berge ... ] zum Durchstreifen gega[ngen] (bist),",
 "trlang": "DE"
 },
 {
@@ -231,7 +231,7 @@
 "[ki-nu-na]-⸢at-ta {GIŠ}ERIN⸣-an-za Ì-x-[ ... ] [ ... ]-x [ ... ]-du"
 ]
 ],
-"tr": "sollen dich [jetz]t aber Zeder, Öl [ ... rufen]!10",
+"tr": "sollen dich [jetz]t aber Zeder, Öl [ ... rufen]!",
 "trlang": "DE"
 },
 {
@@ -294,7 +294,7 @@
 "[ ... ka-a-š]a m[u-ki-iš-ki-mi]"
 ]
 ],
-"tr": "Ich [hie]r r[ufe dich (jetzt)11] mit Dickbrot [(und) Gussopfern herbei].",
+"tr": "Ich [hie]r r[ufe dich (jetzt)] mit Dickbrot [(und) Gussopfern herbei].",
 "trlang": "DE"
 },
 {
@@ -313,9 +313,14 @@
 "B",
 "Vs. I 13",
 "[ ... ] x [ ... ]"
+],
+[
+"?",
+"",
+"Vorderseite in Exemplar B bricht ab."
 ]
 ],
-"tr": "Sei du [damit bes]änftigt!12",
+"tr": "Sei du [damit bes]änftigt!",
 "trlang": "DE"
 },
 {
@@ -347,7 +352,7 @@
 "[ … na-ak-ki-i]š DINGIR-LIM-iš"
 ]
 ],
-"tr": "[DU13, Sonnengöttin von Arinna (bist) eine gewicht]ige Gottheit.",
+"tr": "[DU, Sonnengöttin von Arinna (bist) eine gewicht]ige Gottheit.",
 "trlang": "DE"
 },
 {
@@ -363,7 +368,7 @@
 "[ … I-NA KU]R {URU}KÙ.BABBAR-ti ta-aš-ša-nu-wa-an"
 ]
 ],
-"tr": "Gestärkt14 (sind) [für dich, meine (persönliche) Gottheit, auch die Tempel im Land]e Ḫatti.",
+"tr": "Gestärkt (sind) [für dich, meine (persönliche) Gottheit, auch die Tempel im Land]e Ḫatti.",
 "trlang": "DE"
 },
 {
@@ -395,7 +400,7 @@
 "[nu-u]t-[t]a EZEN4{ḪI.A} SÍSKUR{ḪI.A}-ya [ … pár-ku]-⸢i⸣ pé-eš-kán-zi"
 ]
 ],
-"tr": "Feste und Opferrituale gibt man d[i]r [im Land Ḫatti rein (und) heili]g.15",
+"tr": "Feste und Opferrituale gibt man d[i]r [im Land Ḫatti rein (und) heili]g.",
 "trlang": "DE"
 },
 {
@@ -450,7 +455,7 @@
 "n": "22",
 "sec": "§ 2'",
 "hl": "",
-"master": "[ … KÙ.BABBAR.G]I41 NA4{ḪI.A} INA KUR {URU}KÙ.BABBAR-ti=pat [ … ]",
+"master": "[ … KÙ.BABBAR.G]I4 NA4{ḪI.A} INA KUR {URU}KÙ.BABBAR-ti=pat [ … ]",
 "words": [],
 "mss": [
 [
@@ -475,7 +480,7 @@
 "[ … IT]U{ḪI.A} MU-ti mi-i-ya-na-aš [ … gi-im-ma-an-t]a-aš ḫa-me-⸢eš-ḫa-an⸣-da-aš ⸢a-ú-li-uš⸣ m[u-ki-iš-na-aš-ša EZ]EN4{ḪI.A} I-N[A KUR {U]}RU⸢KÙ⸣.BABBAR-ti-pát e-eš-ša-an-zi"
 ]
 ],
-"tr": "[Feste, (nämlich) Fest(e) des Mon]ats (und Feste) des Jahresverlaufs16, für [Herbst, Wint]er (und) Frühling (also), Schlachtopfer?17 und Herbei[rufungsfes]te führt man nur im [Land] Ḫatti durch.",
+"tr": "[Feste, (nämlich) Fest(e) des Mon]ats (und Feste) des Jahresverlaufs, für [Herbst, Wint]er (und) Frühling (also), Schlachtopfer? und Herbei[rufungsfes]te führt man nur im [Land] Ḫatti durch.",
 "trlang": "DE"
 },
 {
@@ -520,7 +525,7 @@
 [
 "A1",
 "Vs. I 22'",
-"nu-ut-ták-kán {m}mur-ši-DINGIR-LIM-iš (Rasur) LUGAL-uš ARAD-⸢KA⸣ I-NA KUR {URU}KÙ.BABBAR-ti-pát2 ⸢na-aḫ⸣-ḫa-an-za"
+"nu-ut-ták-kán {m}mur-ši-DINGIR-LIM-iš (Rasur) LUGAL-uš ARAD-⸢KA⸣ I-NA KUR {URU}KÙ.BABBAR-ti-pát ⸢na-aḫ⸣-ḫa-an-za"
 ]
 ],
 "tr": "Muršili, der König, dein Diener, (ist) dir (gegenüber) ehrerbietig eben im Land Ḫatti.",
@@ -539,7 +544,7 @@
 "nu tu-el ŠA {d}UTU {URU}a-⸢ri⸣-in-na ḫi-im-mu-uš ⸢SÍSKUR⸣{ḪI.A} ⸢EZEN4⸣{ḪI.A} i-ya-u-wa-an-zi ša-ra-a ti-it-ta-nu-uš-kán-zi"
 ]
 ],
-"tr": "Deine, der Sonnengöttin von Arinna, Götterbilder stellt man auf, um Feste (und) Opfer durchzuführen.18",
+"tr": "Deine, der Sonnengöttin von Arinna, Götterbilder stellt man auf, um Feste (und) Opfer durchzuführen.",
 "trlang": "DE"
 },
 {
@@ -571,7 +576,7 @@
 "nam-ma-aš-ša-an É.DINGIR-LIM-KA A-NA KÙ.BABBAR GUŠKIN na-aḫ-ša-ra-az ti-ya-an-za"
 ]
 ],
-"tr": "Ferner (wird) deinem Tempel, dem Silber (und) Gold Ehrfurcht (entgegen) gebracht.19",
+"tr": "Ferner (wird) deinem Tempel, dem Silber (und) Gold Ehrfurcht (entgegen) gebracht.",
 "trlang": "DE"
 },
 {
@@ -619,7 +624,7 @@
 "⸢nu⸣-ut-ták-kán ŠUM-an lam-na-aš iš-tar-⸢na na⸣-ak-ki-i"
 ]
 ],
-"tr": "Dein20 Name (ist) der gewichtigste unter den Namen.",
+"tr": "Dein Name (ist) der gewichtigste unter den Namen.",
 "trlang": "DE"
 },
 {
@@ -635,7 +640,7 @@
 "DINGIR-LIM-ya-tar-ma-ták-⸢kán⸣ DINGIR{MEŠ}-aš iš-tar-na na-ak-ki-i"
 ]
 ],
-"tr": "Deine21 Göttlichkeit aber (ist) die gewichtigste unter den Göttern.",
+"tr": "Deine Göttlichkeit aber (ist) die gewichtigste unter den Göttern.",
 "trlang": "DE"
 },
 {
@@ -680,7 +685,7 @@
 [
 "A1",
 "Vs. I 33'",
-"nam-ma-ták-kán ⸢da⸣-ma-a-iš ⸢DINGIR⸣-LUM ⸢na-ak⸣-ki-iš šal-li-iš-ša Ú-UL3 e-eš-zi"
+"nam-ma-ták-kán ⸢da⸣-ma-a-iš ⸢DINGIR⸣-LUM ⸢na-ak⸣-ki-iš šal-li-iš-ša Ú-UL e-eš-zi"
 ]
 ],
 "tr": "Ferner ist (im Vergleich zu) dir keine andere Gottheit gewichtig und groß.",
@@ -699,7 +704,7 @@
 "ḫa-an-ta-an-da-ša-⸢az⸣ [ḫa-a]n-né-eš-na-aš EN-aš zi-ik-pát"
 ]
 ],
-"tr": "Der Herr22 des gerechten [Ge]richtsverfahrens aber (bist) DU.",
+"tr": "Der Herr des gerechten [Ge]richtsverfahrens aber (bist) DU.",
 "trlang": "DE"
 },
 {
@@ -715,7 +720,7 @@
 "ne-pí-ša-aš-ša [ták-n]a-⸢aš-ša⸣ LUGAL-u-ez-na-tar zi-ik-pát du-ud-du-uš-ke-ši"
 ]
 ],
-"tr": "Die Königsherrschaft sowohl über den Himmel als auch über die [Erd]e übst DU gnädig aus.23",
+"tr": "Die Königsherrschaft sowohl über den Himmel als auch über die [Erd]e übst DU gnädig aus.",
 "trlang": "DE"
 },
 {
@@ -731,7 +736,7 @@
 "[ _ _ ]-x-x-kán ZAG{ḪI.A}-uš zi-ik-pát zi-ik-ke-ši"
 ]
 ],
-"tr": "[ … ] Grenzen setzt DU.24",
+"tr": "[ … ] Grenzen setzt DU.",
 "trlang": "DE"
 },
 {
@@ -763,7 +768,7 @@
 "[zi-i]k-pát-za {d}UTU {URU}a-ri-in-na gi-i[n]-zu-wa-la-aš DINGIR-LUM zi-i[k]"
 ]
 ],
-"tr": "[D]U, Sonnengöttin von Arinna, (bist) eine gü[t]ige Gottheit, D[U]25.",
+"tr": "[D]U, Sonnengöttin von Arinna, (bist) eine gü[t]ige Gottheit, D[U].",
 "trlang": "DE"
 },
 {
@@ -795,7 +800,7 @@
 "pa-ra-a ḫa-an-da-an-za-ša-⸢kán⸣ ⸢an-tu⸣-{uḫ-}wa-aḫ-ḫa-aš tu-uk-pát A-NA {d}UTU [{UR]}Ua-ri-in-na a-ši-ya-an-za"
 ]
 ],
-"tr": "Der gerecht waltende26 Mensch aber (ist) DIR, der Sonnengöttin von Arinna, lieb.",
+"tr": "Der gerecht waltende Mensch aber (ist) DIR, der Sonnengöttin von Arinna, lieb.",
 "trlang": "DE"
 },
 {
@@ -827,7 +832,7 @@
 "ne-pí-ša-aš-ša-az ták-na-aš-ša ḫu-u-⸢la⸣-le-e-eš-ni zi-ik-pát {d}UTU {URU}a-ri-in-na la-lu-uk-k[i-m]a-aš"
 ]
 ],
-"tr": "Im Umlauf von Himmel und Erde27 (bist) DU, Sonnengöttin von Arinna, die Lic[h]t(quelle).",
+"tr": "Im Umlauf von Himmel und Erde (bist) DU, Sonnengöttin von Arinna, die Lic[h]t(quelle).",
 "trlang": "DE"
 },
 {
@@ -840,7 +845,7 @@
 [
 "A1",
 "Vs. I 45'",
-"KUR.KUR{ḪI.A}-ša-za-kán iš-tar-na zi-ik-pát aš-š[a-nu-w]a-an4-za ⸢DINGIR-LIM⸣-iš"
+"KUR.KUR{ḪI.A}-ša-za-kán iš-tar-na zi-ik-pát aš-š[a-nu-w]a-an-za ⸢DINGIR-LIM⸣-iš"
 ]
 ],
 "tr": "In den Ländern aber (bist) DU eine gut gest[ell]te Gottheit.",
@@ -875,7 +880,7 @@
 "ḫa-an-né-eš-na-ša-az pa-ra-a ḫa-an-da-an-za EN-aš zi-ik"
 ]
 ],
-"tr": "Der gerecht waltende28 Herr des Gerichts aber (bist) DU.",
+"tr": "Der gerecht waltende Herr des Gerichts aber (bist) DU.",
 "trlang": "DE"
 },
 {
@@ -955,7 +960,7 @@
 "⸢ne⸣-[p]í-ša-aš-ša{-aš} {GIŠ}IG EGIR-pa tu-uk-pát ḫa-aš-kán-zi"
 ]
 ],
-"tr": "Auch die Tür zum Hi[m]mel öffnet29 man DIR.",
+"tr": "Auch die Tür zum Hi[m]mel öffnet man DIR.",
 "trlang": "DE"
 },
 {
@@ -987,7 +992,7 @@
 "ne-pí-ša-aš-ša [ ... tu-u]k-pát A-NA {d}UTU {URU}a-ri-in-na [ ... ]"
 ]
 ],
-"tr": "Und [die Götter] des Himmels [beugen sich vor DI]R, der Sonnengöttin von Arinna, [nieder].30",
+"tr": "Und [die Götter] des Himmels [beugen sich vor DI]R, der Sonnengöttin von Arinna, [nieder].",
 "trlang": "DE"
 },
 {
@@ -1017,9 +1022,14 @@
 "A1",
 "Vs. I 58'",
 "[ ... {URU}a-ri-i]n-⸢na⸣ a-⸢ru-ú-i-iš⸣-k[án-zi]"
+],
+[
+"?",
+"",
+"Vorderseite I in Exemplar A bricht ab."
 ]
 ],
-"tr": "[die Götter] vernei[gen sich vor DIR, der Sonnengöttin von Ari]nna.31",
+"tr": "[die Götter] vernei[gen sich vor DIR, der Sonnengöttin von Ari]nna.",
 "trlang": "DE"
 },
 {
@@ -1112,10 +1122,10 @@
 [
 "A3 + 1",
 "Vs. II 7",
-"⸢nu⸣-ut-ta {m}mur-ši-DINGIR-LIM-iš!5 LUGAL-uš ud-da-a-ar ⸢ku-e me⸣-mi-eš-ke-ez-zi"
+"⸢nu⸣-ut-ta {m}mur-ši-DINGIR-LIM-iš! LUGAL-uš ud-da-a-ar ⸢ku-e me⸣-mi-eš-ke-ez-zi"
 ]
 ],
-"tr": "Welche Worte Muršili, der König, (gerade)32 zu dir spricht,",
+"tr": "Welche Worte Muršili, der König, (gerade) zu dir spricht,",
 "trlang": "DE"
 },
 {
@@ -1131,7 +1141,7 @@
 "nu ⸢{d}UTU {URU}⸣a-ri-in-na GEŠTU-[an] pa-ra-a l[a-ga]-⸢a⸣-an ḫar-ak"
 ]
 ],
-"tr": "halte du, Sonnengöttin von Arinna, das Oh[r] hin[ge]neigt33",
+"tr": "halte du, Sonnengöttin von Arinna, das Oh[r] hin[ge]neigt",
 "trlang": "DE"
 },
 {
@@ -1163,7 +1173,7 @@
 "⸢ki⸣-i DINGIR{ME[}Š ku-it] ⸢i?⸣-[y]a-at-tén"
 ]
 ],
-"tr": "Dies, (ihr) Götte[r], (ist), [was] ihr ge[t]an habt:34",
+"tr": "Dies, (ihr) Götte[r], (ist), [was] ihr ge[t]an habt:",
 "trlang": "DE"
 },
 {
@@ -1195,7 +1205,7 @@
 "⸢nu⸣ KUR {URU}⸢KÙ.BABBAR⸣-t[i ḫu-u-m]a-an-pát BA.ÚŠ"
 ]
 ],
-"tr": "und das [gan]ze35 Land Ḫatt[i] ist gestorben.",
+"tr": "und das [gan]ze Land Ḫatt[i] ist gestorben.",
 "trlang": "DE"
 },
 {
@@ -1229,7 +1239,7 @@
 [
 "A1 + 3",
 "Vs. II 6'/12",
-"{LÚ.M[}EŠAPIN.L]Á A.ŠÀ A.GÀR{ḪI.A} DINGIR-LIM6 ku-⸢i-e⸣-[eš] -an-né-eš-ker"
+"{LÚ.M[}EŠAPIN.L]Á A.ŠÀ A.GÀR{ḪI.A} DINGIR-LIM ku-⸢i-e⸣-[eš] -an-né-eš-ker"
 ]
 ],
 "tr": "Welch[e] P[flüg]er auf Feld (und) Flur der Gottheit auszusäen pflegten,",
@@ -1305,7 +1315,7 @@
 "[ … ] ku-iš-ki ¬¬¬"
 ]
 ],
-"tr": "niemand e[r]ntet mehr.36",
+"tr": "niemand e[r]ntet mehr.",
 "trlang": "DE"
 },
 {
@@ -1406,6 +1416,11 @@
 "F",
 "2'",
 "[ … ] ⸢Ú⸣-UL ⸢ku-iš⸣-[ki _ _ _ ] ¬¬¬"
+],
+[
+"?",
+"",
+"Text in Exemplar D bricht ab."
 ]
 ],
 "tr": "Niemand mahlt mehr (für) das Dickbrot.",
@@ -1444,7 +1459,7 @@
 "[ … ] x [ … ]"
 ]
 ],
-"tr": "Die Schlachtopfertiere, (also) Rinder (und) Schafe, von welchen Hürden (und) Gehegen man sie abzusondern pflegte,37",
+"tr": "Die Schlachtopfertiere, (also) Rinder (und) Schafe, von welchen Hürden (und) Gehegen man sie abzusondern pflegte,",
 "trlang": "DE"
 },
 {
@@ -1493,7 +1508,7 @@
 [
 "A1 + 4",
 "Vs. II 13'/20",
-"⸢ḫa⸣-a-li-ya a-ša-a-u8-wa-x[ ... ]"
+"⸢ḫa⸣-a-li-ya a-ša-a-u-wa-x[ ... ]"
 ],
 [
 "C",
@@ -1516,7 +1531,7 @@
 "[ … -p]át ¬¬¬"
 ]
 ],
-"tr": "Auch Hürde (und) Geheg[e38 ... ].",
+"tr": "Auch Hürde (und) Geheg[e ... ].",
 "trlang": "DE"
 },
 {
@@ -1539,7 +1554,7 @@
 [
 "E1",
 "Vs. 5'",
-"[ … A-N]A DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} {DÚG}!9iš-pa-an-d[u-uz-zi … ] [ … ]"
+"[ … A-N]A DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} {DÚG}!iš-pa-an-d[u-uz-zi … ] [ … ]"
 ],
 [
 "F",
@@ -1552,7 +1567,7 @@
 "[ … {DUG}iš-pa-an-du-u]z-zi"
 ]
 ],
-"tr": "Später39 werden für die Götter Dickbrot, Guss[opf]er (und) Schlachtopfer unterbleiben.",
+"tr": "Später werden für die Götter Dickbrot, Guss[opf]er (und) Schlachtopfer unterbleiben.",
 "trlang": "DE"
 },
 {
@@ -1591,9 +1606,14 @@
 "N",
 "5'",
 "[ ... ] ⸢ú⸣-wa-at-te-[ni] [ ... ḫar-t]e-e-ni ¬¬¬"
+],
+[
+"?",
+"",
+"Text in Exemplar F bricht ab."
 ]
 ],
-"tr": "Uns werdet ihr, Götter, später in jener Angelegenheit für ein Vergehen (fest)halten.40",
+"tr": "Uns werdet ihr, Götter, später in jener Angelegenheit für ein Vergehen (fest)halten.",
 "trlang": "DE"
 },
 {
@@ -1622,6 +1642,11 @@
 "G",
 "2'",
 "[ _ _ _ A-NA DUMU].⸢LÚ⸣.U19.LU ḫa-at-[ta-tar-šum-mi-it … ]"
+],
+[
+"?",
+"",
+"Vorderseite in Exemplar C bricht ab."
 ]
 ],
 "tr": "(Uns,) den Menschenkindern, ist unsere Weisheit verl[or]en gegangen.",
@@ -1676,7 +1701,7 @@
 "[ ... ] ¬¬¬"
 ]
 ],
-"tr": "das ist nicht vorhanden.41",
+"tr": "das ist nicht vorhanden.",
 "trlang": "DE"
 },
 {
@@ -1824,6 +1849,11 @@
 "M",
 "17''",
 "[ … ] ¬¬¬"
+],
+[
+"?",
+"",
+"Text in Exemplar G bricht ab."
 ]
 ],
 "tr": "oder ein Menschenkind soll es durch einen Traum sehen!",
@@ -1855,9 +1885,14 @@
 "M",
 "18''",
 "[ … ku-u]n-ku-⸢e⸣-ni"
+],
+[
+"?",
+"",
+"Text in Exemplar M bricht ab."
 ]
 ],
-"tr": "Wir baumelten von der Spitze einer Nadel.42",
+"tr": "Wir baumelten von der Spitze einer Nadel.",
 "trlang": "DE"
 },
 {
@@ -1875,7 +1910,7 @@
 [
 "E1",
 "Vs. 14'",
-"nu DINGIR[{M]}EŠ ⸢A⸣-NA10 KUR {URU}ḫa-at-ti ge-en-zu nam-ma d[a-at-tén] ¬¬¬"
+"nu DINGIR[{M]}EŠ ⸢A⸣-NA KUR {URU}ḫa-at-ti ge-en-zu nam-ma d[a-at-tén] ¬¬¬"
 ],
 [
 "H",
@@ -1935,7 +1970,7 @@
 "[ … ] ku-ru-ra-an-⸢za⸣ t[a-ma-aš-ta]"
 ]
 ],
-"tr": "von der anderen Seite aber bedrängte es der Feind.43",
+"tr": "von der anderen Seite aber bedrängte es der Feind.",
 "trlang": "DE"
 },
 {
@@ -1948,12 +1983,12 @@
 [
 "A1 + 4",
 "Vs. II 26'/33",
-"nu ku-ri-wa-na-aš KUR.KUR{MEŠ} ku-e a-ra-aḫ-za!11-an-da"
+"nu ku-ri-wa-na-aš KUR.KUR{MEŠ} ku-e a-ra-aḫ-za!-an-da"
 ],
 [
 "E1 + 2",
 "Vs. 16'",
-"nu ku-ri-wa-na-aš KUR.KUR-TIM ⸢ku-e⸣ a-ra-aḫ-za-an12-d[a] ¬¬¬"
+"nu ku-ri-wa-na-aš KUR.KUR-TIM ⸢ku-e⸣ a-ra-aḫ-za-an-d[a] ¬¬¬"
 ],
 [
 "H",
@@ -1961,7 +1996,7 @@
 "[ … ] ¬¬¬"
 ]
 ],
-"tr": "Autonome44 Länder, die (sich) ringsum (befinden),",
+"tr": "Autonome Länder, die (sich) ringsum (befinden),",
 "trlang": "DE"
 },
 {
@@ -1990,6 +2025,11 @@
 "I",
 "Vs. 1'",
 "[ ... KUR {URU}a]r-za-u-w[a]"
+],
+[
+"?",
+"",
+"Vorderseite in Exemplar I bricht ab."
 ]
 ],
 "tr": "das Land Mittanni (und) das Land Arzawa,",
@@ -2042,9 +2082,14 @@
 "H",
 "6'",
 "[ … ] [U]L [ … ]"
+],
+[
+"?",
+"",
+"Text in Exemplar H bricht ab."
 ]
 ],
-"tr": "Sie feiern (euch) Götter nicht,45",
+"tr": "Sie feiern (euch) Götter nicht,",
 "trlang": "DE"
 },
 {
@@ -2078,10 +2123,10 @@
 [
 "E1 + 2",
 "Vs. 19'",
-"[n]u KUR {URU}ḫa-at-ti i-da-a-la-u-wa-an-ni ša-an-ḫi-iš-[k]án13-zi"
+"[n]u KUR {URU}ḫa-at-ti i-da-a-la-u-wa-an-ni ša-an-ḫi-iš-[k]án-zi"
 ]
 ],
-"tr": "sie suchen das Land Ḫatti zu schädi[g]en46,",
+"tr": "sie suchen das Land Ḫatti zu schädi[g]en,",
 "trlang": "DE"
 },
 {
@@ -2123,7 +2168,7 @@
 "na-at DINGIR{MEŠ}-aš kat-⸢ta⸣-wa-⸢tar⸣ n[am-m]a ki-i-ša-ru ¬¬¬"
 ]
 ],
-"tr": "Das soll (euch) Göttern ein Gegenstand der Anklage47 werden!",
+"tr": "Das soll (euch) Göttern ein Gegenstand der Anklage werden!",
 "trlang": "DE"
 },
 {
@@ -2136,7 +2181,7 @@
 [
 "A1",
 "Vs. II 32'",
-"nu-uš-ša-an ḫi-⸢in⸣-kán ku-ru-ur ga-aš-ta-an i-da-a-lu-un ta-pa-aš-ša-an A-NA KUR {URU}mi-it-ta-an-ni Ù14 A-NA KUR {URU}ar-za-u-wa tar-na-at-tén"
+"nu-uš-ša-an ḫi-⸢in⸣-kán ku-ru-ur ga-aš-ta-an i-da-a-lu-un ta-pa-aš-ša-an A-NA KUR {URU}mi-it-ta-an-ni Ù A-NA KUR {URU}ar-za-u-wa tar-na-at-tén"
 ],
 [
 "E1 + 2",
@@ -2186,7 +2231,7 @@
 "KUR {URU}ḫa-at-ti-ma [t]a-ri-e-a[n] [ _ _ ]"
 ]
 ],
-"tr": "das Land Ḫatti aber hat ein erschöpftes Land.48",
+"tr": "das Land Ḫatti aber hat ein erschöpftes Land.",
 "trlang": "DE"
 },
 {
@@ -2254,7 +2299,7 @@
 "[ … ] ⸢KUR {URU}ka⸣-aš-k[a]"
 ]
 ],
-"tr": "[Di]ese aber (waren) ferner Länder des Landes Ḫatti49: das Land Kaška",
+"tr": "[Di]ese aber (waren) ferner Länder des Landes Ḫatti: das Land Kaška",
 "trlang": "DE"
 },
 {
@@ -2342,7 +2387,7 @@
 "[ … K]UR.KUR-TIM A-NA {d}UTU ⸢{URU}⸣a-ri-in-na [ … ] ¬¬¬"
 ]
 ],
-"tr": "Und auch diese Länder entledigten50 sich der Sonnengöttin von Arinna.",
+"tr": "Und auch diese Länder entledigten sich der Sonnengöttin von Arinna.",
 "trlang": "DE"
 },
 {
@@ -2363,7 +2408,7 @@
 "nu ar-ga-mu-uš [ar-ḫa pé-e-eš-šer]"
 ],
 [
-"E115",
+"E1",
 "Rs. 1",
 "[ _ ar-ga-mu-u]š ar-ḫa pé-e-eš-ši-i-e-er"
 ],
@@ -2409,12 +2454,17 @@
 "nu E[GIR-pa] [ ... -a]n? ⸢da?-an?-zi⸣"
 ],
 [
+"?",
+"",
+"Text in Exemplar I bricht ab."
+],
+[
 "J",
 "2'",
 "[ ... ]-x-ni-l[i ... ]"
 ]
 ],
-"tr": "Sei[t]her51 haben sie das Land Ḫatti wieder bekämpft.",
+"tr": "Sei[t]her haben sie das Land Ḫatti wieder bekämpft.",
 "trlang": "DE"
 },
 {
@@ -2497,6 +2547,11 @@
 "[ … ḫu-u-ma-a]n-⸢da-aš⸣ [ ... ]"
 ],
 [
+"?",
+"",
+"Text in Exemplar C bricht ab."
+],
+[
 "E1 + 2",
 "Rs. 5",
 "[ … ḫ]u-u-ma-an-da-a-aš a-aš-šu-mi-it KÙ.BABBAR GUŠKIN DINGIR{MEŠ} da-x-[ _ ]-x [ ... ]"
@@ -2531,6 +2586,11 @@
 "J",
 "7'",
 "[ ... ] x x x x [ ... ]"
+],
+[
+"?",
+"",
+"Text in Exemplar J bricht ab."
 ]
 ],
 "tr": "und man [legt]e sie vor der Sonnengöttin von Arinna (nieder).",
@@ -2554,7 +2614,7 @@
 "[ki]-⸢nu⸣-n[a a-ra-aḫ-z]é-ni-e-eš ud-ne-e-an-te-eš17 [ḫ]u-u-ma-an-te-eš KUR.KUR{MEŠ} KUR {URU}ḫ[a-at-ti] [w]a-al-ḫ[a]-⸢an⸣-ni-u-wa-an da-a-i-er"
 ]
 ],
-"tr": "Jetzt aber52 haben seither53 alle umliegenden Länder das Land Ḫatti [b]ek[ä]mpft.",
+"tr": "Jetzt aber haben seither alle umliegenden Länder das Land Ḫatti [b]ek[ä]mpft.",
 "trlang": "DE"
 },
 {
@@ -2575,7 +2635,7 @@
 "na-at A-NA {d}UTU {URU}a-ri-in-na kat-ta-w[a-a-tar] nam-ma ki-i-ša-ru"
 ]
 ],
-"tr": "Das soll (dir,) der Sonnengöttin von Arinna, wiederum Gegenstand der Anklage54 werden!",
+"tr": "Das soll (dir,) der Sonnengöttin von Arinna, wiederum Gegenstand der Anklage werden!",
 "trlang": "DE"
 },
 {
@@ -2659,7 +2719,7 @@
 "na-pa le-e a-aš-ša-a-u-e-eš ⸢i?⸣-[d]a-[a-la-u-wa-aš an]-⸢da?⸣ ḫar-kán-zi"
 ]
 ],
-"tr": "Nicht sollen die Guten mit den Bösen zugrunde gehen!55",
+"tr": "Nicht sollen die Guten mit den Bösen zugrunde gehen!",
 "trlang": "DE"
 },
 {
@@ -2753,6 +2813,11 @@
 "⸢KUR⸣ [{U]}RUKÙ.⸢BABBAR-ti⸣ [ ... ] [ ... ]-x x [ ... ]"
 ],
 [
+"?",
+"",
+"Vorderseite II in Exemplar A bricht ab."
+],
+[
 "E1 + 2",
 "Rs. 14",
 "KUR {URU}ḫa-⸢at⸣-ti-ma-aš-ta DINGIR[{MEŠ} _ _ SIG5-i]t IGI{ḪI.A}-it ⸢a⸣-uš-te-en"
@@ -2821,9 +2886,19 @@
 "nu KUR {URU}ḫa-at-ti ⸢a⸣-[ap-pa … ] ¬¬¬"
 ],
 [
+"?",
+"",
+"Text in Exemplar E bricht ab."
+],
+[
 "K",
 "5'",
 "[nu KUR {URU}ḫa-at-ti] EGIR-pa k[a-ru-ú-i-li-at-ta … ] ==="
+],
+[
+"?",
+"",
+"Text in Exemplar K bricht ab."
 ]
 ],
 "tr": "Das Land Ḫatti [soll] wieder w[ie früher werden]!",
@@ -2842,7 +2917,7 @@
 "[ …] x [ … ] ⸢i-la⸣-[li-iš]-⸢kán?-zi⸣"
 ]
 ],
-"tr": "[Welche aber] be[ge]hren, [eure Tempel niederzubrennen,]56",
+"tr": "[Welche aber] be[ge]hren, [eure Tempel niederzubrennen,]",
 "trlang": "DE"
 },
 {
@@ -2874,7 +2949,7 @@
 "ku-i-e-eš-ma-aš-za A.⸢ŠÀ⸣ A.GÀR{ḪI.A}-KU-NU {GIŠ}KIRI6{MEŠ}⸢.GEŠTIN⸣-[K]U-NU [ ... ] {GIŠ}TIR{MEŠ}-KU-NU ta-an-na-at-ta-u-wa-an-zi ša-an-ḫi-iš-kán-zi"
 ]
 ],
-"tr": "welche aber versuchen, euch Feld und eure Flur, [e]ure Weingärten, [(eure) Gemüsegärten]57 (und) eure Wälder zu verwüsten,58",
+"tr": "welche aber versuchen, euch Feld und eure Flur, [e]ure Weingärten, [(eure) Gemüsegärten] (und) eure Wälder zu verwüsten,",
 "trlang": "DE"
 },
 {
@@ -2974,7 +3049,7 @@
 "[ú-e-š]u-ri-ya-an-za-m[a] E[GIR-pa] ḫa-an-d[a-ḫu-ut]"
 ]
 ],
-"tr": "Als Bedrückte ab[er] bringe dich wi[eder] in Ordnung!59",
+"tr": "Als Bedrückte ab[er] bringe dich wi[eder] in Ordnung!",
 "trlang": "DE"
 },
 {
@@ -3016,7 +3091,7 @@
 "nu A-NA {m}m[ur-ši-l]i ARAD-K[A] [T]I-tar ḫa-at-tu-la-tar i[n-na-r]a-u-wa-⸢a⸣-[tar] [Š]A EGIR.UD-MI ZI-a[š la-lu-uk]-k[i?-ma-an] [M]U{KAM} GÍD.DA-ya pé-eš-ki"
 ]
 ],
-"tr": "M[uršil]i, deinem Diener, gib Leben, Gesundheit, R[üst]igkeit, [Glanz der Seele]60 für die Zukunft und lange [Ja]hre!",
+"tr": "M[uršil]i, deinem Diener, gib Leben, Gesundheit, R[üst]igkeit, [Glanz der Seele] für die Zukunft und lange [Ja]hre!",
 "trlang": "DE"
 },
 {
@@ -3037,7 +3112,7 @@
 "[ ... ] [a]n-da la-lu-uk-ki-ma-a[n … ] [z]i-ik-ki"
 ]
 ],
-"tr": "Lege ihm in [seine Seele]61 Glanz [und Freu]d[e]!",
+"tr": "Lege ihm in [seine Seele] Glanz [und Freu]d[e]!",
 "trlang": "DE"
 },
 {
@@ -3079,7 +3154,7 @@
 "⸢nu-uš⸣-ši nu-u-un tu-[u-ma-an-ti-ya-an] [pé-eš]-⸢ki?⸣"
 ]
 ],
-"tr": "[Gi]b ihm Zustimmung62 (und) Gehorsam!",
+"tr": "[Gi]b ihm Zustimmung (und) Gehorsam!",
 "trlang": "DE"
 },
 {
@@ -3098,6 +3173,11 @@
 "L3",
 "14'",
 "nu-uš-ši ḫal-ki-[aš … ] [ ... AN]ŠE⸢KUR.RA⸣-a[š ... ]"
+],
+[
+"?",
+"",
+"Text in Exemplar L bricht ab."
 ]
 ],
 "tr": "Gi[b] ihm [W]a[ch]stum von Getreide, [Wei]nstöcken, [ ... ], von Rind, Schaf, Pferd (und) [Men]sch!",
@@ -3116,7 +3196,7 @@
 "[ ... ]-x-tar tar-ḫu-u-i-[l]a-a-tar [ ... ]-x pa-ra-a ⸢ne⸣-ya-an-da-an [ … ]"
 ]
 ],
-"tr": "[Gib ihm ... ]-heit, Siegeswil[l]en, [ ... ] (und) eine gezückte [Waffe]!63",
+"tr": "[Gib ihm ... ]-heit, Siegeswil[l]en, [ ... ] (und) eine gezückte [Waffe]!",
 "trlang": "DE"
 },
 {
@@ -3209,7 +3289,7 @@
 [
 "A1",
 "Rs. III 38''",
-"[ ... ḫ]u16-wa-an-du-uš x-[ ... ]"
+"[ ... ḫ]u-wa-an-du-uš x-[ ... ]"
 ]
 ],
 "tr": "[ ... die W]inde [sollen kommen!]",
@@ -3273,7 +3353,7 @@
 [
 "A1 + 3",
 "Rs. III 41''",
-"[n]u šu-ma-a-aš17 A-NA DINGIR{ME[}Š] NINDA.GUR4.RA-K[U-N]U {DUG}iš-pa-an-tu-z[i ... ] ⸢ša⸣-r[a-a a]r-[t]a-ri"
+"[n]u šu-ma-a-aš A-NA DINGIR{ME[}Š] NINDA.GUR4.RA-K[U-N]U {DUG}iš-pa-an-tu-z[i ... ] ⸢ša⸣-r[a-a a]r-[t]a-ri"
 ]
 ],
 "tr": "[U]nd EUCH, den Götter[n], wird e[ue]r Dickbrot (und) Gussopf[er ... ] zur Verfügung stehen.",
@@ -3308,7 +3388,7 @@
 "x [ ... ]-x-⸢na⸣ ⸢mu-u-ga-u-wa-an-zi⸣ x [ ... ]-x tup-pí-ya-aš A-WA-TE{MEŠ} a-⸢pí-ya a-ni-ya⸣-nu-un"
 ]
 ],
-"tr": "[ ... ] zum Herbeirufen [ ... ] legte ich die Worte der Tafel dort (schriftlich) nieder.64",
+"tr": "[ ... ] zum Herbeirufen [ ... ] legte ich die Worte der Tafel dort (schriftlich) nieder.",
 "trlang": "DE"
 },
 {
@@ -3369,7 +3449,7 @@
 [
 "A1",
 "Rs. IV 7'",
-"mu-u-ga-u-wa-aš-ma ar-ḫa-ya-an ḫa-an-ti tup-pí18"
+"mu-u-ga-u-wa-aš-ma ar-ḫa-ya-an ḫa-an-ti tup-pí"
 ]
 ],
 "tr": "Eine Tafel der Herbeirufung aber (existiert) gesondert.",
@@ -3450,6 +3530,11 @@
 "B",
 "Rs. 7'",
 "nu-uš-ša-a[n ... ] [ ... ] an-da me-mi-iš-kán-zi"
+],
+[
+"?",
+"",
+"Rest der Kolumne in Exemplar B unbeschrieben."
 ]
 ],
 "tr": "spricht man [ ... ] dazu.",
@@ -3465,7 +3550,7 @@
 [
 "E1",
 "Rs. 18",
-"[ ... ] ma-a-an KUR19-e x-[ ... ]"
+"[ ... ] ma-a-an KUR-e x-[ ... ]"
 ]
 ],
 "tr": "[ ... ] wenn im Land [ ... ]",
@@ -3532,7 +3617,7 @@
 "[ ... {m}z]u-u-w[a- ... ] [ ... ]-x [ ... ]"
 ]
 ],
-"tr": "[ ... Z]uw[a- ... ].65",
+"tr": "[ ... Z]uw[a- ... ].",
 "trlang": "DE"
 }
 ],

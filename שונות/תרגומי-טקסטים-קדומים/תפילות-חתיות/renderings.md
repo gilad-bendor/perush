@@ -247,3 +247,6 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 - *parā ḫandandatar* `ההנהגה הישרה` (was `היושר החוצה`, `הלאה – יושר`; the Apology of Ḫattušili): PP 2:176, PD 1:126; formula F71. *ḫandandatar* alone stays `יושר`.
 - *kanešš-* of favour to a person `הכיר ב־` (the Apology): MW 135; its passive `מוכר` MW 157 stands. Of a fact or a sin `הכיר את` (SH, KZ).
 - Confirmed: *uppa-* `העביר`, now the kings' texts' too; *šarā dā-* of a goddess who raises a queen `לקחה למעלה` (HP 1:5, PD 1:9).
+
+## P6. 2026-12-26 harmonization (after Round 15)
+2026-12-26 harmonization (after Round 15): by batch agent H (`../reports/round-15/harmonization-batch-H.md`). Changed lines: *ambašši-* `אַמְבַּשִּׁי` (was `שְׂרֵפָה?`): GA 1:38. PP 4:61 `ועתה […]` (was `[…]`: its composite was missing from our base).

@@ -97,7 +97,7 @@ editions of MW §X59–X68, 89b–159b) have an empty composite, so no gate lice
 (2) the `שבח` licence misses *waliya-* with one l (MW 142, *waliyanzi*); (3) the `רועה` licence misses *wēštara-*, the
 Hittite reading of SIPA (MW 96b); (4) the `שבועה` licence misses NĪŠ without DINGIR (MK 38); (5) the name row {d}IŠTAR →
 `אִשְׁתַּר` fires on {d}IŠTAR-*li* = Anzili (MW 46); (6) the Storm-god name row fires on {d}10 inside the personal name
-Aki-Teššub (MK 153). **Base:** MW 1's composite is empty (translated from ms A1); MW 161 is in the base but was missing
+Aki-Teššub (MK 153). **Base:** MW 1 was translated from ms A1 (its composite was empty in our base; mended 2026-12-26); MW 161 is in the base but was missing
 from the skeleton (added, from ms B).
 
 **Splits and collisions for the lead:** AṢBAT `תפסתי` (MW 122, the bird's *epp-*) against ST 1:8 IṢBAT `אחז`; *peran*

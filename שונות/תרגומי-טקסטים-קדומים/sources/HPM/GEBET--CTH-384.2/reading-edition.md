@@ -36,6 +36,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 11': `[ ... {URU}š]a-mu-ḫa ⸢ar⸣-[ḫa ... ]`
 **14** `[ ... ]`
   - A Vs. 12': `[ ... ] x [ ... ]`
+  - ? : `Vorderseite bricht ab.`
 
 ## § 2'
 
@@ -53,3 +54,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. 6': `[ ... -U]T-TIM [ ... ]`
 **21** `[ ... ]`
   - A Rs. 7': `[ ... ] x x x [ ... ]`
+  - ? : `Text bricht ab.`

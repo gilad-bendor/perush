@@ -25,7 +25,7 @@ Licence: CC BY-SA 4.0.
 **17** [ ... ] durch die Orakelanfrage [ ... ]
 **18** [ ... ] wurde nicht durch Orakel festgestellt.
 **19** [ ... ] ich habe jene Angelegenheit getan.
-**20** [ ... auf m]einen1 Wunsch [ ... ]
+**20** [ ... auf m]einen Wunsch [ ... ]
 **21** Wenn (du,) Sonnengöttin von Arinna, meine Herrin, [ ... ]
 **22** [ ... ] er irgendeine [Verf]ehlung beging,
 **23** [ ... ], mein(e) [Herrin,] löse jene Verfehlung!
@@ -39,30 +39,30 @@ Licence: CC BY-SA 4.0.
 ## § 2''
 
 **30** „Er hat [ ... ] gemacht.
-**31** [ ... ] hinte[r] MIR2 [ ... ].“
+**31** [ ... ] hinte[r] MIR [ ... ].“
 **32** Folgendermaßen (sprachen) die Herren von [Ḫa]tti:
 **33** [„Welc]he hier Könige waren:
-**34** Wenn ein [Köni]g Gott wird3,
-**35** welcher König ab[er auch im]mer (dann) hoch4 kommt
+**34** Wenn ein [Köni]g Gott wird,
+**35** welcher König ab[er auch im]mer (dann) hoch kommt
 **36** und das (folgende) Wort nicht zu den Ländern spricht:
-**37** 'Diesen Vertrag habe ich euch gema[ch]t.'“5
-**38** Als aber unter ihnen6 böse Worte gegen uns7 umhergingen,
+**37** 'Diesen Vertrag habe ich euch gema[ch]t.'“
+**38** Als aber unter ihnen böse Worte gegen uns umhergingen,
 **39** fürchtete ich mich auch in jener Angelegenheit
 **40** und ich sprach folgendermaßen:
 **41** „Mein Vater beachtet mich nicht in dieser Zeit.
 **42** W[e]lche Leute mich unter Druck gesetzt haben,
 **43** in jener [A]ngelegenheit sie[h]t mein Vater nicht nach mir.“
-**44** Vor mir (i.e. in meiner Anwesenheit) missbilligte niemand meinen Vater.8
+**44** Vor mir (i.e. in meiner Anwesenheit) missbilligte niemand meinen Vater.
 **45** Wenn irgendjeman[d] folgendermaßen spricht:
 **46** „Eine schreckliche Sache ist angeordnet worden.
 **47** Du sollst sie nicht ausführen!“
-**48** – Di[e die]ses Wort meines Vaters [üb]e[r]mittelten,9
-**49** eben jene machten auch wieder j[ene] Nachrede10 (gegen) mich11
+**48** – Di[e die]ses Wort meines Vaters [üb]e[r]mittelten,
+**49** eben jene machten auch wieder j[ene] Nachrede (gegen) mich
 **50** u[nd sprachen]:
 **51** „Warum missbillige[n] sie vor [dir] (i.e. in deiner Anwesenheit) deinen Vater?“ –
 **52** (dann) sprac[h] ich (jedes Mal) folgendermaßen:
-**53** „[Hätten sie] die[s] als meine Nachrede12 vor meinem Vater (i.e. in seiner Anwesenheit) gemacht,
-**54** wenn (dann) mein Vater je[ne- ... ] nimmt,13
+**53** „[Hätten sie] die[s] als meine Nachrede vor meinem Vater (i.e. in seiner Anwesenheit) gemacht,
+**54** wenn (dann) mein Vater je[ne- ... ] nimmt,
 **55** wird MI[R] nicht [irgendwie] Böses geschehen?“
 **56** Jen[- ... ]
 **57** Und [ ... ].
@@ -72,17 +72,17 @@ Licence: CC BY-SA 4.0.
 **58** Und [ ... ].
 **59** Und [ ... ].
 **60** Ein Ger[icht(sverfahren) ... ].
-**61** Und [sa]gte ICH [nicht] das (Folgende)?14
+**61** Und [sa]gte ICH [nicht] das (Folgende)?
 **62** „(Wären) mein Vater und die Königin nur keine Gerichtsgegner!
 **63** Möge nur nicht auch MIR irgendetwas Böses geschehen!“
-**64** Warum hätte ICH jenen Prozess entscheide[n] sollen?15
+**64** Warum hätte ICH jenen Prozess entscheide[n] sollen?
 **65** Das w[ar] den Prozess der Gottheit.
 **66** Und (selbst) wenn mein Vater (gegenüber) der König[in] durch den Prozess [nicht] irgendwie überlege[n] (gewesen) wäre,
-**67** hätte ICH [ihn] gegenüber der Danuḫepa, der Königin, durch den Prozess zum Unterlegenen gemacht?16
+**67** hätte ICH [ihn] gegenüber der Danuḫepa, der Königin, durch den Prozess zum Unterlegenen gemacht?
 **68** Dieses Wort habe ich (mir) in meinen Gedanken gemacht:
 **69** „Möge mir nur nichts Böses zustoßen!“
-**70** Ausgeführt aber habe ich es aus dem Mund (scil. auf Geheiß) eines anderen.17
-**71** [I]CH aber habe ni[ch]ts aus meinen18 [G]edanken geno[mmen].19
+**70** Ausgeführt aber habe ich es aus dem Mund (scil. auf Geheiß) eines anderen.
+**71** [I]CH aber habe ni[ch]ts aus meinen [G]edanken geno[mmen].
 **72** [ ... habe ... gen]ommen.
 **73** [ ... ]
 **74** [ ... ]
@@ -91,7 +91,7 @@ Licence: CC BY-SA 4.0.
 
 **75** [ ... ]
 **76** Un[d … Sonnengöttin von] Arin[na,] meine [Herr]in, [mir/mich ... ]
-**77** [ ... die]ses Wort erregt den Zorn mei[nes] Vate[rs].20
+**77** [ ... die]ses Wort erregt den Zorn mei[nes] Vate[rs].
 **78** Weil es kein wahres Wort (ist),
 **79** soll mein Vater MIR gegenüber (seinen) Zorn aufgeben!
 **80** Nichts Böses soll mir von Seiten meines Vaters geschehen!
@@ -99,7 +99,7 @@ Licence: CC BY-SA 4.0.
 ## § 5''''
 
 **81** Auch was das betrifft, dass mein Vater (folgende) Anordnung an die Wagenkämpfer wieder in Kraft setzte:
-**82** „Man soll keinen Pferdewagen (zurück)lassen!“,21
+**82** „Man soll keinen Pferdewagen (zurück)lassen!“,
 **83** mNU.GIŠKIRI6 aber ließ einen im Vierergespann laufenden Pferdewagen (zurück),
 **84** ICH aber wusste von ihm (scil. dem Vierergespann) nicht.
 **85** Als ich aber von ihm erfuhr,
@@ -131,7 +131,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 7'''''
 
-**108** Was das betrifft, dass [jetz]t aber22 mein Vater [ ... ]
+**108** Was das betrifft, dass [jetz]t aber mein Vater [ ... ]
 **109** [ ... ] war [ ... ]
 **110** [ ... ]
 **111** [ .... ] Bevölke[rung ... ]

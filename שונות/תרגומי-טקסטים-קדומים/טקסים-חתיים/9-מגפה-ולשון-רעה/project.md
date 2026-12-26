@@ -3,7 +3,7 @@
 Round 15 run 5 (2026-12-26). Read `../corpus.md`, `../renderings--healing-and-purity.md` (its L0–L6 and H-tables bind these keys), `../../reports/round-15/run-5--translator-brief.md`.
 
 ## Scope and base
-- **ZR** – Zarpiya against plague, CTH 757, 118 clauses, whole; HPM, ed. S. Görke (German). Eight Luwian lines (99–103, 106–109), marked `{לווית}`: they rest on the Hittite lines beside them and on the articles of eDiAna, which the translator read through its API on 2026-12-26; the reviewer got a 403; the coordinator searched again the same day, and the glosses of 14 of the 20 words agree with eDiAna's own headwords. Not found again by headword: *annarummi-*, *ḫuppar*, *ta-*, *ad-*, *adari-*, *ša-*.
+- **ZR** – Zarpiya against plague, CTH 757, 118 clauses, whole; HPM, ed. S. Görke (German). Nine Luwian lines (99–103, 106–109), marked `{לווית}`: they rest on the Hittite lines beside them and on the articles of eDiAna, which the translator read through its API on 2026-12-26; the reviewer got a 403; the coordinator searched again the same day, and the glosses of 14 of the 20 words agree with eDiAna's own headwords. Not found again by headword: *annarummi-*, *ḫuppar*, *ta-*, *ad-*, *adari-*, *ša-*.
 - **AB** – Ambazzi against slander of a child, CTH 429.1, 208 clauses; HPM, ed. B. Christiansen (German). Left out: §§ 2', 3', 4', 26', 29', 31'.
 - **TA** – Tapalazunauli against plague, CTH 424.1, 58 clauses; HPM, ed. F. Fuscagni (German). Left out: §§ 7', 8'.
 - **UR** – Uruwanda against the evil tongue, CTH 411, 25 clauses; HPM, ed. S. Görke (German). Left out: § 6''. All CC BY-SA 4.0.

@@ -17,11 +17,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **4** `[ ... -t]u uwatemi`
   - A Vs. II 4': `[ ... -t]u ú-wa-te!-mi`
 **5** `[ ... -k]anna? [ ... ]`
-  - A Vs. II 5': `[ ... -k]a?-an-na1 [ ... ]`
+  - A Vs. II 5': `[ ... -k]a?-an-na [ ... ]`
 **6** `[ ... ]=kan [ ... ]`
   - A Vs. II 6': `[ ... ]-kán (Rasur) [ ... ]`
 **7** `[ ... ]=kan tar(a)ššan [ ... ]`
-  - A Vs. II 7': `[ ... ]x-kán tar-aš-ša-an2 [ ... ]`
+  - A Vs. II 7': `[ ... ]x-kán tar-aš-ša-an [ ... ]`
 **8** `[ ... ]{MUŠ}ḫedammuš [ ... ]`
   - A Vs. II 8': `[ ... ]⸢{MUŠ}⸣ḫé-dam-mu-uš [ ... ]`
 **9** `[ ... ]`
@@ -39,11 +39,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **13** `[ ... -a]n uktū[ri ... ]`
   - A Rs. III 3': `[ ... -a]n uk-tu-⸢u⸣-[ri] [ ... ]`
 **14** `[ ... ]-ya ḫa-[ ... ]`
-  - A Rs. III 4': `[ ... ]x-ya ḫa-x[ ... ]3`
+  - A Rs. III 4': `[ ... ]x-ya ḫa-x[ ... ]`
 **15** `[ ... ]`
   - A Rs. III 5': `[ ... ]x`
 **16** `GE6=ma=kan? [ ... a]kkeškanzi?`
-  - A Rs. III 5': `GE6!?4-ma-kán [ ... a]k?-ke-eš-kán-zi`
+  - A Rs. III 5': `GE6!?-ma-kán [ ... a]k?-ke-eš-kán-zi`
 **17** `[ ... kart]immiyattari?`
   - A Rs. III 7': `[ ... kar?-t]i!?-im-mi-ya-at-ta-ri`
 **18** `[ ... ]-anza`
@@ -62,7 +62,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **23** `[ ... mem]iškiuwan dā[iš]`
   - A Rs. III 13': `[ ... me-mi]-iš-ki-u-wa-an ⸢da⸣-[a-iš]`
 **24** `[ ... -t]i īt`
-  - A Rs. III 14': `[ ... -t]i i5-it`
+  - A Rs. III 14': `[ ... -t]i i-it`
 **25** `ma-[ ... ]`
   - A Rs. III 14': `ma-[ ... ] [ ... ]x x x[ ... ]`
   - A : `Rs. III bricht ab.`

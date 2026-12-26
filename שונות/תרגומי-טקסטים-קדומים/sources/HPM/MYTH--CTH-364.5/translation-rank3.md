@@ -27,7 +27,7 @@ Licence: CC BY-SA 4.0.
 **16** töte uns [nic]ht!
 **17** Wir aber (sind) die Lichtquellen [des Himmels] und [der Erde].
 **18** [Die Länder,] die [d]u [verwaltes]t,
-**19** wir aber [ ... ] Fackel.1
+**19** wir aber [ ... ] Fackel.
 **20** [Wenn] du [uns t]ötest,
 **21** dann wirst du se[lbst] dunkle Länder [r]egieren.“
 **22** [Ihm war] die Seele innen [mit] Li[ebe gefüllt].
@@ -41,4 +41,5 @@ Licence: CC BY-SA 4.0.
 - § 2':3: Text: DINGIR{MEŠ}-.
 - § 2':4: Hoffner, Fs Otten2 1988, 160 Anm. 112, nach Kollation.
 - § 2':5: Text: ⸢ze⸣-en-z[u.
+- § 2':T1: Anders Haas, Literatur 2006, 151: „Wir sind die Fackel(n) [der Länder], über welche d[u herrschst.“ Ähnlich auch Hoffner, Myths2 1998, 50: „We are the torches of what [lands] you [govern.“
 - T1: Anders Haas, Literatur 2006, 151: „Wir sind die Fackel(n) [der Länder], über welche d[u herrschst.“ Ähnlich auch Hoffner, Myths2 1998, 50: „We are the torches of what [lands] you [govern.“

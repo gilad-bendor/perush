@@ -1481,11 +1481,12 @@
 
 ### 13.3
 `ma-aḫ-ḫa-⸢an-ma⸣ GE₆-⸢an⸣-za ki-i-ša na-aš-ta pa-aḫ-ḫur ku-it A-NA GUNNI`
-> ואילו כאשר ייעשה לילה, את האש אשר באח
-- **פירוק:** `ma-aḫ-ḫa-⸢an-ma⸣` – maḫḫan "when" ("כאשר") + =ma ("ואילו"); `GE₆-⸢an⸣-za` – GE₆ (išpant-) "night", nom. ("לילה"); `ki-i-ša` – kiš- "become" (`נעשה`), mid. pres. 3sg ("ייעשה"); `na-aš-ta` – nu + =ašta; `pa-aḫ-ḫur` – paḫḫur "fire" ("את האש"); `ku-it` – kuit "which" ("אשר"); `A-NA GUNNI` – ANA "in" + GUNNI "hearth" (`אח`) ("באח").
+> ואילו כאשר ייעשה לילה, את האש אשר בָּאָח
+- **פירוק:** `ma-aḫ-ḫa-⸢an-ma⸣` – maḫḫan "when" ("כאשר") + =ma ("ואילו"); `GE₆-⸢an⸣-za` – GE₆ (išpant-) "night", nom. ("לילה"); `ki-i-ša` – kiš- "become" (`נעשה`), mid. pres. 3sg ("ייעשה"); `na-aš-ta` – nu + =ašta; `pa-aḫ-ḫur` – paḫḫur "fire" ("את האש"); `ku-it` – kuit "which" ("אשר"); `A-NA GUNNI` – ANA "in" + GUNNI "hearth" (`אח`) ("בָּאָח").
 - **נוסחים:** C {1} iii 17′: `… A-NA GUNNI ⸢a⸣-[aš-z]i` – C שומר את הפועל באותה שורה.
 - **תרגומים:** S&B 1935: «But when night comes, then quench well with water whatever fire remains on the hearth».
 - **הקבלה:** [divergence] `אֵשׁ תָּמִיד תּוּקַד עַל הַמִּזְבֵּחַ לֹא תִכְבֶּה` (ויקרא ו:ו) – בתורה האש על המזבח אסור שתכבה; בבית האל החתי יש לכבות את האש בכל לילה, מחשש שריפה. אותו מוקד (אש בבית האל), ושני היגיונות הפוכים: אש קודש נצחית מול בטיחות. ההקבלה טיפולוגית.
+- **הערת שוליים:** הָאָח: מקום האש.
 
 ### 13.4
 `a-aš-zi na-at-kán ú-e-da-an-da SIG₅-in ke-eš-ta-⸢nu-ut⸣-tén`

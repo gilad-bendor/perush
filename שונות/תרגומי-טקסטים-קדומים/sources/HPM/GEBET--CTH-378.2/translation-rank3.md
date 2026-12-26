@@ -9,25 +9,25 @@ Licence: CC BY-SA 4.0.
 **1** [Wetter]gott von Ḫatti, mein Herr, [und (ihr) Götter von Ḫatti,] meine [Herr]en,
 **2** es schickte mich Mur[šili, der König, e]uer Diener.
 **3** Geh (und) sprich zum Wetter[gott] von Ḫatti, meinem [H]errn, und zu den (anderen) Göttern, meinen Herren, f[o]lgendermaßen:
-**4** Dies (ist es,) was ihr getan habt:1
+**4** Dies (ist es,) was ihr getan habt:
 **5** Ihr habt die Seuche ins Innere des Landes Ḫatti gelassen
 **6** und das Land Ḫatti wurde von der Seuche überaus heftig bedrückt.
 **7** Es wurde unter meinem Vater (und) meinem Bruder gestorben.
-**8** Auch was das betrifft, dass ICH2 zum Priester f[ü]r die Götter wurde:
+**8** Auch was das betrifft, dass ICH zum Priester f[ü]r die Götter wurde:
 **9** Es wird auch jetzt unter MIR gestorben.
 **10** Dies (ist) das 20. Jahr,
-**11** dass3 im Inneren des Landes Ḫatti gestorben wird.
-**12** Die Seuche wird aus dem Lande Ḫatti nicht4 [f]ort(geschafft und) beendet.
-**13** ICH aber bezwinge die von meinem5 Herzen (ausgehende) Qual nicht.6
-**14** Die von meinem7 Körper (ausgehende) Angst aber bezwinge ich nich[t] mehr.
+**11** dass im Inneren des Landes Ḫatti gestorben wird.
+**12** Die Seuche wird aus dem Lande Ḫatti nicht [f]ort(geschafft und) beendet.
+**13** ICH aber bezwinge die von meinem Herzen (ausgehende) Qual nicht.
+**14** Die von meinem Körper (ausgehende) Angst aber bezwinge ich nich[t] mehr.
 
 ## § 2
 
-**15** Ferner, wenn ich (früher)8 auch Feste durchführte,
-**16** trat ich wieder vor alle Götter.9
-**17** Einen einzelnen Tempel setzte ich nicht (scil. an erste Stelle?).10
-**18** Wegen der Se[u]che m[a]chte ich vor allen Göttern meine11 Falldarlegung(en),12
-**19** G[ebete aber ... ]-te ich [für sie]:13
+**15** Ferner, wenn ich (früher) auch Feste durchführte,
+**16** trat ich wieder vor alle Götter.
+**17** Einen einzelnen Tempel setzte ich nicht (scil. an erste Stelle?).
+**18** Wegen der Se[u]che m[a]chte ich vor allen Göttern meine Falldarlegung(en),
+**19** G[ebete aber ... ]-te ich [für sie]:
 **20** „[H]ört [mich, (ihr) Götter,] meine [Herre]n!
 **21** [Schickt] die [S]euche [aus dem Lande Ḫat]ti [fort]!
 **22** [Ḫattuš]a bezwingt [nicht ... ].
@@ -36,19 +36,19 @@ Licence: CC BY-SA 4.0.
 **25** oder [ich will] es [in einem Traum sehen]
 **26** [oder] aber [ein Gottbegeiste]rter soll es sagen.“
 **27** Die Götter aber [hörten] mi[ch nicht].
-**28** [Im Inneren des Landes] Ḫatti wur[de] die Seuche nicht gut.14
+**28** [Im Inneren des Landes] Ḫatti wur[de] die Seuche nicht gut.
 **29** [Das Land Ḫatti wurde überaus stark bedrück]t.
 
 ## § 3
 
-**30** Die [wenigen] Brot- [(und) Weinopferer] meiner15 Götter, die [übr]ig geblieben waren,
-**31** die sta[rben weiter dahin].16
+**30** Die [wenigen] Brot- [(und) Weinopferer] meiner Götter, die [übr]ig geblieben waren,
+**31** die sta[rben weiter dahin].
 **32** [ ... die Angelegenhe]it ist wieder drückend geworden.
-**33** Der Gött[er ... ].17
+**33** Der Gött[er ... ].
 **34** Ich f[an]d zwei [a]lte Tafeln vor.
 **35** Eine Tafel über d[as Ritual des Flusses Māla]:
 **36** [Früher] aber [habe]n das Ritual des Flusses Māla die a[lt]en Könige darg[ebracht].
-**37** Solange aber im Lande Ḫatti seit den Tagen18 meines Vaters ges[torben wurde],
+**37** Solange aber im Lande Ḫatti seit den Tagen meines Vaters ges[torben wurde],
 **38** führten wir [das Ritual d]es Flusses Māla n[ie]mals durch.
 
 ## § 4
@@ -58,7 +58,7 @@ Licence: CC BY-SA 4.0.
 **41** (und) wie der Wettergott von Ḫatti für sie (scil. die Leute von Kuruštamma in Ägypten) mit den Leuten von Ḫatti einen Vertrag machte,
 **42** (wie) sie ferner vom Wettergott von Ḫatti unter Ei[d] genommen (waren).
 **43** Was das betrifft, dass die Leute von Ḫatti und die Leute von Ägypten vom Wettergott von Ḫatti unter Eid genommen waren:
-**44** Später19 gewannen die Leute von Ḫatti die Oberhand.20
+**44** Später gewannen die Leute von Ḫatti die Oberhand.
 **45** Mit einem Mal übertraten die Leute von Ḫatti den Göttereid,
 **46** und mein Vater schickte Fuß- (und) Wagentruppen.
 **47** Sie schlugen das (Grenz-)Gebiet von Ägypten, (nämlich das Land) Amka.
@@ -66,12 +66,12 @@ Licence: CC BY-SA 4.0.
 **49** und wieder schlugen sie (zu).
 **50** Als die Leute von Ägypten aber Angst bekamen,
 **51** schickten sie [f]erner aus.
-**52** Sie kamen21
+**52** Sie kamen
 **53** und sie erbaten dringlich von meinem Vater seinen Sohn für (ihre) Königsherrschaft.
 **54** Nachdem mein Vater ihnen seinen Sohn gegeben hatte
 **55** und nachdem man ihn hingebracht hatte,
 **56** töteten sie ihn.
-**57** Mein Vater aber wurde feindlich22.
+**57** Mein Vater aber wurde feindlich.
 **58** Er ging nach Ägypten
 **59** und schlug Ägypten.
 **60** Auch die Fuß- (und) Wagentruppen Ägyptens tötete er.
@@ -81,10 +81,10 @@ Licence: CC BY-SA 4.0.
 **61** Auch da ließ der Wettergott von Ḫatti, mein Herr, mein[en] Vater durch einen (göttlichen) Gerichtsentscheid gewinnen:
 **62** Er (scil. mein Vater) besiegte die Fuß- (und) Wagentruppen des Landes Ägypten
 **63** und tötete sie.
-**64** Die Kriegsgefangenen23, die sie ergriffen,
-**65** [a]ls sie sie ins Land Ḫatti (mit sich) zurückbrachten24,
+**64** Die Kriegsgefangenen, die sie ergriffen,
+**65** [a]ls sie sie ins Land Ḫatti (mit sich) zurückbrachten,
 **66** entstand (unterwegs) eine Seuche unter den Kriegsgefangenen.
-**67** Seither25 s[t]arb[en] sie (beständig).
+**67** Seither s[t]arb[en] sie (beständig).
 
 ## § 6
 
@@ -92,13 +92,13 @@ Licence: CC BY-SA 4.0.
 **69** brachten die Kriegsgefangenen die Seuche ins Innere des Landes Ḫatti.
 **70** Seit jenem Tag wird im Inneren des Landes Ḫatti gestorben.
 **71** Sobald ich jene Tafel über das Land Ägypten gefunden hatte,
-**72** ermittelte ich es (durch Orakel) von der Gottheit:26
+**72** ermittelte ich es (durch Orakel) von der Gottheit:
 **73** „Jenes Wort, das [v]om Wettergott von Ḫatti gemacht (worden war),“
-**74** was das betrifft, dass die Leute von Ägypten und die Leute von Ḫatti vom Wettergott von Ḫatti unter Eid genommen (waren),27
+**74** was das betrifft, dass die Leute von Ägypten und die Leute von Ḫatti vom Wettergott von Ḫatti unter Eid genommen (waren),
 
 ## § 7
 
-**75** (und) was das betrifft, dass die damnaššara-Gottheiten28 sich im Inneren des Tempels des Wettergottes von Ḫatti, meines Herrn, (befinden),
+**75** (und) was das betrifft, dass die damnaššara-Gottheiten sich im Inneren des Tempels des Wettergottes von Ḫatti, meines Herrn, (befinden),
 **76** (dass) aber ausgerechnet die Leute von Ḫatti das Wort plötzlich übertraten,
 **77** „ob das (scil. die Übertretung des Wortes) dem Wettergott von Ḫatti, meinem Herrn, (ein Grund zum) Zorn wurde?“,
 **78** das wurde (durch ein Orakel) festgestellt.
@@ -112,16 +112,16 @@ Licence: CC BY-SA 4.0.
 **83** [un]d wir haben [es] getan.
 **84** [ ... nicht] unter MIR (ist) geschehen,
 **85** [ ... ] unter meinem Vater [ ... ].
-**86** [ ... ] in [ ... ] weiß ich sehr wohl.29
+**86** [ ... ] in [ ... ] weiß ich sehr wohl.
 **87** [ ... ] die Angelegenheit.
 **88** Der Wetter[gott ] (ist) zorn[ig] wegen [ ... ] .
 **89** [ ... w]ird gestorbe[n].
 
 ## § 9'
 
-**90** Während30 im Inneren des Landes Ḫa[tti gestor]ben wird,
-**91** mache ich h[ier desw]egen [de]m Wettergott von Ḫatti, meinem Herrn, (gerade)31 meine32 [Falldarlegung].
-**92** Ich [w]erfe mich (gerade)33 vor dir nieder.
+**90** Während im Inneren des Landes Ḫa[tti gestor]ben wird,
+**91** mache ich h[ier desw]egen [de]m Wettergott von Ḫatti, meinem Herrn, (gerade) meine [Falldarlegung].
+**92** Ich [w]erfe mich (gerade) vor dir nieder.
 **93** Ich ru[fe gerade] 'Gnade!' aus.
 **94** Wettergott von Ḫatti, mein Herr, höre mich!
 **95** Im Inneren von Ḫatti soll die Seuche been[det werden]!
@@ -130,16 +130,16 @@ Licence: CC BY-SA 4.0.
 
 **96** Welche Ursache ich durch das Orakel ermittelt habe
 **97** [und] welche Gründe für die Seuche festgestellt worden sind,
-**98** [di]e löse ich (gerade)34 wieder los,
-**99** für die [entsch]ädige ich (gerade)35.
+**98** [di]e löse ich (gerade) wieder los,
+**99** für die [entsch]ädige ich (gerade).
 **100** Was das betrifft, dass die Angelegenheit des (gebrochenen) Göt[tereid]es (als eine Ursache) für die Seuche festgeste[l]lt wurde:
-**101** Ich habe das (zum) Götter[e]id (gehörige) Ritual vor dem Wettergott von Ḫatti [und vor den Göttern, mein]en [Herren], durchgeführt36.
+**101** Ich habe das (zum) Götter[e]id (gehörige) Ritual vor dem Wettergott von Ḫatti [und vor den Göttern, mein]en [Herren], durchgeführt.
 **102** Vor [ ... ] habe ich [ ... ] geopfert.
 **103** [ ... D]IR, dem Wettergott von Ḫatti, weg[en der Seuche].
 **104** Und das Ritual [ ... ] euch/ihnen [ ... ].
 **105** [W]a[s] das betrifft, dass das Rit[ual f]ür den Fluss Māla aber (als eine Ursache) fü[r die Seuche] festgestellt worden ist,
-**106** und was das betrifft, dass ich hie[r] (gerade)37 [zum Fluss M]āla gehe:
-**107** Wettergott von Ḫa[t]ti, mein Herr, (und) ihr (anderen) Götter, meine Herren, lasst38 mir das Ritual für den Fluss Mā[l]a zu!
+**106** und was das betrifft, dass ich hie[r] (gerade) [zum Fluss M]āla gehe:
+**107** Wettergott von Ḫa[t]ti, mein Herr, (und) ihr (anderen) Götter, meine Herren, lasst mir das Ritual für den Fluss Mā[l]a zu!
 **108** Ich will das Ritual für den Flu[ss Māl]a ausführen!
 **109** Ich will es herrichten!
 **110** In welcher Angelegenheit ich es wegen der Seuche ausführen werde,
@@ -168,23 +168,23 @@ Licence: CC BY-SA 4.0.
 
 ## § 12'
 
-**130** Ich hier mache (gerade)39 dem Wettergott, meinem Herrn, wegen der Seuche meine40 Falldarlegung.
+**130** Ich hier mache (gerade) dem Wettergott, meinem Herrn, wegen der Seuche meine Falldarlegung.
 **131** Wettergott von Ḫatti, mein Herr, höre mich!
 **132** Lass mich überleben!
 **133** Zu dir [ ... ] folgen[dermaßen]:
-**134** Ein Vogel nimmt (Zuflucht zu) seinem41 Nest,42
-**135** das Nest [lässt] ihn überle[ben].43
+**134** Ein Vogel nimmt (Zuflucht zu) seinem Nest,
+**135** das Nest [lässt] ihn überle[ben].
 **136** Oder wenn irgendetwas irgendeinem Diener be[d]rücken[d] (ist),
 **137** (dann) macht er seinem Herrn seine Falldarlegung,
 **138** (und) sein Herr hört ihn.
 **139** Er [nimmt] ihm (gegenüber) eine gü[tige Gesinnung an]:
 **140** Was bedrückend (ist),
 **141** das macht er gut für ihn.
-**142** Oder wenn irgendein Diener einen Frevel (begangen hat)44,
-**143** seinen45 Frevel aber (vor) sein[em He]rrn bekennt,
-**144** was sein Herr dann mit ihm macht,46
+**142** Oder wenn irgendein Diener einen Frevel (begangen hat),
+**143** seinen Frevel aber (vor) sein[em He]rrn bekennt,
+**144** was sein Herr dann mit ihm macht,
 **145** das macht er mit ihm.
-**146** Weil er aber seinen47 Frevel (vor) seinem Herrn bekennt,
+**146** Weil er aber seinen Frevel (vor) seinem Herrn bekennt,
 **147** beruhig[t] sich seinem Herr der Sinn (wieder),
 **148** [und] sein [Herr] kümmert sich nicht mehr um jenen Diener (scil. hinsichtlich einer Bestrafung).
 **149** [I]CH habe den Frevel meines Vaters bekan[nt].
@@ -193,9 +193,9 @@ Licence: CC BY-SA 4.0.
 **152** [Wen]n irgendeine Entschädigung (besteht):
 **153** Weil durch [jene Seu]che auch früher schon reichlich [ ... ],
 **154** wen sie [ ... ] aus dem Land Ägypten als [Kriegsge]fangene gebracht haben
-**155** und wen sie als Zivilgefangene [gebracht haben],48
+**155** und wen sie als Zivilgefangene [gebracht haben],
 **156** w[of]ür Ḫattuša [hinterhe]r aber durch die S[eu]che (bereits) entschädigt hat,
-**157** ist das [nicht b]ereits auf jene Weise zwanzigfach geschehen?49
+**157** ist das [nicht b]ereits auf jene Weise zwanzigfach geschehen?
 **158** Und dem Wettergott von Ḫatti, meinem Herrn, [und de]n (anderen) Göttern, meinen Herren, hat sich der Sinn gar nicht beruhigt.
 **159** Oder falls ihr [MI]R aber irgendetwas als Entschädigungsopfer gesondert auferlegt,
 **160** sagt [e]s mir durch einen Traum!
@@ -203,12 +203,12 @@ Licence: CC BY-SA 4.0.
 
 ## § 13'
 
-**162** Ich hier lege (gerade)50 auch für mich vor [di]r, dem Wettergott von Ḫatti, meinem Herrn, meinen Fall dar.
+**162** Ich hier lege (gerade) auch für mich vor [di]r, dem Wettergott von Ḫatti, meinem Herrn, meinen Fall dar.
 **163** Lass mich überleben!
 **164** [F]alls etwa aus diesem Grund gestorben wird:
-**165** Während ich es (gerade)51 [wiede]r gut mache,
+**165** Während ich es (gerade) [wiede]r gut mache,
 **166** welche Brot- und Weinopferer der Götter [übr]ig sind,
-**167** die sollen nicht (auch noch) sterben!52
+**167** die sollen nicht (auch noch) sterben!
 
 ## § 14'
 
@@ -217,14 +217,14 @@ Licence: CC BY-SA 4.0.
 **170** oder es soll durch eine Orakelanfrage [ermittel]t werden,
 **171** oder ein Gottbegeisterter aber soll es sagen,
 **172** oder was ich [a]llen Opferpriestern habe mitteilen lassen:
-**173** Sie legen sich auf reine Weise53 schlafen54.
+**173** Sie legen sich auf reine Weise schlafen.
 **174** Wettergott von [Ḫa]tti, mein Herr, lass mich überleben!
 **175** Die Götter, meine Herren, [sollen] (für) sich [ ... ]!
-**176** Die Götter, meine Herren, sollen ihr55 göttliches Walten zeigen!
-**177** Irgendjemand soll es dann durch seinen56 Traum erkennen!
+**176** Die Götter, meine Herren, sollen ihr göttliches Walten zeigen!
+**177** Irgendjemand soll es dann durch seinen Traum erkennen!
 **178** Aus welchem Grunde gestorben wird,
 **179** das soll (heraus)gefunden werden!
-**180** Wir baumeln an der Spitze einer Na[d]el.57
+**180** Wir baumeln an der Spitze einer Na[d]el.
 **181** Wetter[gott von] Ḫatti, mein [H]err, lass mich überleben!
 **182** Die Seuche soll [a]us dem Lande Ḫatti wieder fort(geschafft und) beendet werden!
 

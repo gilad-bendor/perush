@@ -9,9 +9,10 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 1'
 
 **1** `[ … UR]U-[aš] ḫ[ūmanz(a) {LÚ.MEŠ}tapariyal]ēšš=a … ] {m}pimaškurušš=a`
-  - A 1': `[ … UR]U-[aš] ⸢ḫu⸣-[u-ma-an-za] [{LÚ.MEŠ}ta-pa-ri-ya-l]e-e-eš-ša … ] [ … ]-x {m}pi-ma-aš-ku-ru1-uš-⸢ša⸣ ¬¬¬`
+  - A 1': `[ … UR]U-[aš] ⸢ḫu⸣-[u-ma-an-za] [{LÚ.MEŠ}ta-pa-ri-ya-l]e-e-eš-ša … ] [ … ]-x {m}pi-ma-aš-ku-ru-uš-⸢ša⸣ ¬¬¬`
 
 ## § 2'
 
 **2** `[ … ] URU-aš ḫūmanz(a) [{LÚ.MEŠ}tapariyal]ēš[š]=a [ … ]`
   - A 4': `[ … ] ⸢URU⸣-aš ḫu-u-ma-an-za [{LÚ.MEŠ}ta-pa-ri-ya-le-e]-⸢eš⸣-[š]a x x x`
+  - ? : `Text bricht ab.`

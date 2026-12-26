@@ -9,60 +9,60 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## §1
 
 **1** `[ … ]`
-  - ? Vs. x+1: `[ … ]x-a[l- … ]`
+  - A Vs. x+1: `[ … ]x-a[l- … ]`
 **2** `[ … ] … [ … ]`
-  - ? Vs. 2': `[ … -a]n-ma-⸢wa⸣-at?[ … ]`
+  - A Vs. 2': `[ … -a]n-ma-⸢wa⸣-at?[ … ]`
 **3** `[ … K]Ù.BABBAR {GIŠ}GIDRU{ḪI.A} i-x[ … ]`
-  - ? Vs. 3': `[ … K]Ù.BABBAR {GIŠ}GIDRU{ḪI.A} i-x[ … ]`
+  - A Vs. 3': `[ … K]Ù.BABBAR {GIŠ}GIDRU{ḪI.A} i-x[ … ]`
 **4** `[ … AN]A? PĀNI {D}ḫepat {D}šiki[bi … ]x-immuš? {D}tetim[u (-x) … ] IŠTU {GIŠ}GIDRU 7=ŠU walḫ[i … ]`
-  - ? Vs. 4': `[ … A-N]A? PA-NI {D}ḫé-pát {D}ši-ki[(- x) ] [ … ]x-im?-mu-uš {D}te-ti-m[u (-x) ] [ … ] ⸢IŠ⸣-TU {GIŠ}GIDRU 7-ŠÚ wa-al-ḫ[i] [ … ]`
+  - A Vs. 4': `[ … A-N]A? PA-NI {D}ḫé-pát {D}ši-ki[(- x) ] [ … ]x-im?-mu-uš {D}te-ti-m[u (-x) ] [ … ] ⸢IŠ⸣-TU {GIŠ}GIDRU 7-ŠÚ wa-al-ḫ[i] [ … ]`
 **5** `[ … RI]TTUM KÙ.BABBAR U {GIŠ}GIDRU{ḪI.A} [ … ]ANA PĀNI DINGIR-LIM teḫḫi`
-  - ? Vs. 7': `[ … RI-I]T-TUM KÙ.BABBAR Ù ⸢{GIŠ}⸣GIDRU{ḪI.A} [ … ]⸢A⸣-NA PA-NI DINGIR-LIM te-eḫ-ḫi ¬¬¬`
+  - A Vs. 7': `[ … RI-I]T-TUM KÙ.BABBAR Ù ⸢{GIŠ}⸣GIDRU{ḪI.A} [ … ]⸢A⸣-NA PA-NI DINGIR-LIM te-eḫ-ḫi ¬¬¬`
 
 ## §2
 
 **6** `[ … K]Ù.BABBAR dāi`
-  - ? Vs. 9': `[ … K]Ù.BABBAR da-a-i`
+  - A Vs. 9': `[ … K]Ù.BABBAR da-a-i`
 **7** `n=at ANA EN SISKUR [ … ]`
-  - ? Vs. 9': `na-at A-NA EN SISKUR [ … ]`
+  - A Vs. 9': `na-at A-NA EN SISKUR [ … ]`
 **8** `[n]u memai`
-  - ? Vs. 10': `[n]u me-ma-i`
+  - A Vs. 10': `[n]u me-ma-i`
 **9** `kī ŠA DINGIR-LIM [ … p]iyanzi`
-  - ? Vs. 10': `ki-i ŠA DINGIR-LIM (Rasur) [ … p]í-ia-an-zi`
+  - A Vs. 10': `ki-i ŠA DINGIR-LIM (Rasur) [ … p]í-ia-an-zi`
 **10** `DINGIR-LIM TA kuēzza [ … ]x-uš kitta=ia`
-  - ? Vs. 11': `DINGIR-LIM TA ku-e-ez-za [ … ]x-uš ki-it-ta-ia`
+  - A Vs. 11': `DINGIR-LIM TA ku-e-ez-za [ … ]x-uš ki-it-ta-ia`
 **11** `nu kī apē`
-  - ? Vs. 12': `nu ki-i a-pé-e (Kolumnenende) ¬¬¬`
+  - A Vs. 12': `nu ki-i a-pé-e (Kolumnenende) ¬¬¬`
 
 ## §3
 
 **12** `[ … ] 1 {TÚG}kureššar BABBAR [ … -]i ḫamanki`
-  - ? Rs. 1: `[ … ] 1 {TÚG}ku-re-eš-šar BABBAR [ … -]i ḫa-ma-an-ki`
+  - A Rs. 1: `[ … ] 1 {TÚG}ku-re-eš-šar BABBAR [ … -]i ḫa-ma-an-ki`
 **13** `namma ŠU-an [ … ḫ]uittiyami`
-  - ? Rs. 2: `nam-ma ŠU-an [ … ḫ]u-it-ti-ia-mi`
+  - A Rs. 2: `nam-ma ŠU-an [ … ḫ]u-it-ti-ia-mi`
 **14** `n=aš šarā tiyazi`
-  - ? Rs. 3: `na-aš ša-ra-a ti-⸢ia⸣-zi`
+  - A Rs. 3: `na-aš ša-ra-a ti-⸢ia⸣-zi`
 **15** `[ … ]x uizzi`
-  - ? Rs. 4: `[ … ]x ú-iz-zi`
+  - A Rs. 4: `[ … ]x ú-iz-zi`
 **16** `nu ŠU-an šarā [ … ]`
-  - ? Rs. 4: `nu ŠU-an ša-ra-a [ … ]`
+  - A Rs. 4: `nu ŠU-an ša-ra-a [ … ]`
 **17** `[nu ] memaḫḫi`
-  - ? Rs. 5: `[nu ] me-ma-aḫ-ḫi`
+  - A Rs. 5: `[nu ] me-ma-aḫ-ḫi`
 **18** `kūn=wa maḫḫan [ … ]`
-  - ? Rs. 5: `ku-u-un-wa ma-aḫ-ḫa-an [ … ]`
+  - A Rs. 5: `ku-u-un-wa ma-aḫ-ḫa-an [ … ]`
 **19** `[ … U]L?=wa=kan {LÚ}araš`
-  - ? Rs. 6: `[ … Ú-U]L?-wa-kán {LÚ}a-ra-aš`
+  - A Rs. 6: `[ … Ú-U]L?-wa-kán {LÚ}a-ra-aš`
 **20** `[ … ]x QĀTAMMA ēp`
-  - ? Rs. 7: `[ … ]x QA-TAM-MA e-ep`
+  - A Rs. 7: `[ … ]x QA-TAM-MA e-ep`
 **21** `[ … -]ta ēpzi`
-  - ? Rs. 8: `[ … -]ta e-ep-zi`
+  - A Rs. 8: `[ … -]ta e-ep-zi`
 **22** `[ … mem]aḫḫi`
-  - ? Rs. 9: `[ … me-m]a-aḫ-ḫi`
+  - A Rs. 9: `[ … me-m]a-aḫ-ḫi`
 **23** `mān TA ZI-az [ … p]eran našma antuḫšaš [ … ]`
-  - ? Rs. 9: `ma-a-an TA ZI-az [ … p]é-ra-an ⸢na⸣-aš-ma an-tu-uḫ-ša-aš [ … ]`
+  - A Rs. 9: `ma-a-an TA ZI-az [ … p]é-ra-an ⸢na⸣-aš-ma an-tu-uḫ-ša-aš [ … ]`
 **24** `[ … ]x GÉŠPU katta [ … ]`
-  - ? Rs. 11: `[ … ]x GÉŠPU kat-ta [ … -d]u?`
+  - A Rs. 11: `[ … ]x GÉŠPU kat-ta [ … -d]u?`
 **25** `GÌR{MEŠ}=KA=ma=war=an [ … ]x tiyand[u]`
-  - ? Rs. 12: `GÌR{MEŠ}-KA-ma-wa-ra-⸢an⸣ [ … ]x ti-ia-an-d[u]`
+  - A Rs. 12: `GÌR{MEŠ}-KA-ma-wa-ra-⸢an⸣ [ … ]x ti-ia-an-d[u]`
 **26** `[ … ] x [ … -]idd[u? ]`
-  - ? Rs. 14: `[ … ] x [ … -]⸢id?⸣-d[u? ] (Text bricht ab.)`
+  - A Rs. 14: `[ … ] x [ … -]⸢id?⸣-d[u? ] (Text bricht ab.)`

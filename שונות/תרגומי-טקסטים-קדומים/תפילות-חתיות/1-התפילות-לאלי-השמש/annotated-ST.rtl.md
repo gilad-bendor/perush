@@ -42,7 +42,7 @@
 - **פירוק:** `nu=z(a)` ("ו").
 
 ### 1:6
-`[ … ]x2-i šer=šit dārāi`
+`[ … ]x-i šer=šit dārāi`
 > […] למענו התאמצי!
 - **פירוק:** `šer=šit` – šer "above, for" + =šit "his" ("למענו"); `dārāi` – a verb, imp. 2sg ("התאמצי"; HPM).
 - **תרגומים:** HPM: "[ ... ], strenge dich für ihn an." – הפועל נדיר; העברית לפי HPM.

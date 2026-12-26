@@ -6,18 +6,18 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** [ ... ], den Helden.1
+**1** [ ... ], den Helden.
 
 ## § 2
 
-**2** Der Held K[u-2 ... ] den Gilgamesch, (nämlich seine) Gestalt als Geschaffenen.3
+**2** Der Held K[u- ... ] den Gilgamesch, (nämlich seine) Gestalt als Geschaffenen.
 **3** Es schufen aber [die großen? Götter?] Gilgamesch, (nämlich seine) Gestalt.
 **4** Der Sonnengott des Himmels gab ih[m Männlichkeit?].
 **5** Der Wettergott aber gab ihm Heldenmut.
 **6** Es s[chufen aber] die großen Götter den Gilgamesch.
-**7** Seine Gestalt (beträgt)4 [in der] H[öhe] elf Ellen,
-**8** Seine Brust aber (beträgt)5 in der Breite neun S[pannen].
-**9** Sein ḫarniu-6 aber (beträgt)7 in der Länge drei [ ... ]
+**7** Seine Gestalt (beträgt) [in der] H[öhe] elf Ellen,
+**8** Seine Brust aber (beträgt) in der Breite neun S[pannen].
+**9** Sein ḫarniu- aber (beträgt) in der Länge drei [ ... ]
 
 ## § 3
 
@@ -52,18 +52,18 @@ Licence: CC BY-SA 4.0.
 ## § 6'
 
 **31** Der [H]eld Enkidu [wa]r? i[n] der Steppe,
-**32** [und] die [Ti]ere ziehen ihn groß.8
+**32** [und] die [Ti]ere ziehen ihn groß.
 **33** [ ... ] ihm [ ... ]
 **34** Wo immer die Tiere zum We[iden] hing[eh]en,
 **35** Enkid[u] aber [geht mit] ihnen.
 **36** Und [wo immer sie] zum T[rin]ken [hingehen],
-**37** Enkidu aber [geht] mit ihnen.9
+**37** Enkidu aber [geht] mit ihnen.
 
 ## § 7'
 
 **38** Šangašu, ein ju[nger] Mann, legt Fall[en und Fangnetze] für die Tiere aus.
 **39** E[nkidu aber] geht [ihm voraus]
-**40** und füllt [die Fallen? mit Erde].10
+**40** und füllt [die Fallen? mit Erde].
 **41** [Und die] F[angnetze, die er (scil. Šangašu) aus(ge)legt (hatte),]
 **42** w[irft er (scil. Gilgameš)] in den Fluss.
 **43** Šangašu aber ging (A+H: geht)
@@ -81,10 +81,10 @@ Licence: CC BY-SA 4.0.
 
 **53** Gilgamesch [begann, Šangašu], dem Jäger, zu ant[wo]rten:
 **54** „Schaff eine Prostituierte hin!
-**55** Sie soll [ ... ] schlafen!“11
+**55** Sie soll [ ... ] schlafen!“
 **56** [Enk]id[u knie[- ... ]
 **57** [ ... den Šan]gašu (und?) die Prostit[uierte ... ]
-**58** [ ... schl]ief [ ... ]12
+**58** [ ... schl]ief [ ... ]
 
 ## § 9'
 
@@ -113,8 +113,8 @@ Licence: CC BY-SA 4.0.
 **72** Šanḫa[tu antw]ortet [Enkidu]:
 **73** „Gilga[mesch, ... s]chaffen [ ... ] hin.
 **74** [Wen]n sie [aber ... ] eine[m] jungen Mann geben,
-**75** und solange er ihr noch nicht [n]ahe kom[mt],13
-**76** [ ... ] dem Gilgamesch [ ... ] wieder fort. “14
+**75** und solange er ihr noch nicht [n]ahe kom[mt],
+**76** [ ... ] dem Gilgamesch [ ... ] wieder fort. “
 
 ## § 13''''
 
@@ -148,7 +148,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 15''''
 
-**101** [ ... ] (des?) Gilgamesch Heer [ver]sammelte sich [ ... ]15
+**101** [ ... ] (des?) Gilgamesch Heer [ver]sammelte sich [ ... ]
 **102** Sie [ ...]en [ ... ]
 **103** Er bereitete ein Fest
 **104** und rief [al]le [ ... ] (herbei).
@@ -166,7 +166,7 @@ Licence: CC BY-SA 4.0.
 **110** und [ ... ] ihnen zwanzig Meilen [ ... ]
 **111** [Dreißig M]eilen aber [ ... ]
 **112** [A]ls [sie] an den Malafluss, (nämlich) an sein Ufer, [gelangten],
-**113** führten sie ein Ritual [ ... ] aus.16
+**113** führten sie ein Ritual [ ... ] aus.
 **114** Von dem aber [ ... ]
 **115** [Am sech]zehnten [Tag] gelangten sie in das Innere der Berge.
 
@@ -174,16 +174,16 @@ Licence: CC BY-SA 4.0.
 
 **116** [Nachdem sie in das Inn]ere der Berge gelangt waren,
 **117** [ ... ] die Berge [ ... ]
-**118** Sie sehe[n] sich aber die Zeder an17
-**119** [und Ḫuw]awa sie[ht ...] hinab.18
+**118** Sie sehe[n] sich aber die Zeder an
+**119** [und Ḫuw]awa sie[ht ...] hinab.
 **120** Weil [sie zu] den Orten der Gottheit [gelangten?],
 **121** [ ... ]
-**122** „Sie haben aber die Zedern der Gottheit [ ... ] entfernt.“19
+**122** „Sie haben aber die Zedern der Gottheit [ ... ] entfernt.“
 **123** [Enkidu] und [Gi]lgamesch sprechen:
 **124** „[ ... ] nicht die geliebten Berge [ ... ]?
 **125** [ ... ] bepflanzt die Ber[g]e dicht.
-**126** [ ... ] mit der lappina-Pflanze fließende [ ... ]20
-**127** [ ... zum Mensc]hen hinü[be]rzugehen.21
+**126** [ ... ] mit der lappina-Pflanze fließende [ ... ]
+**127** [ ... zum Mensc]hen hinü[be]rzugehen.
 **128** [ ... ] halten die Zweige [ ... ] der Zeder [ ... ]
 **129** und [ ... ] inmitten der Berge [ ... ]“
 **130** [ ... er]freut sich an den Wor[ten].
@@ -219,7 +219,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 22''''''
 
-**151** [ ... 22] ergri[ff] die Axt mit der Hand.
+**151** [ ... ] ergri[ff] die Axt mit der Hand.
 **152** [ ... ]
 **153** Als aber Gilgamesch [ ... ],
 **154** ergriff auch der die Axt [ ... mit der Hand?]
@@ -228,7 +228,7 @@ Licence: CC BY-SA 4.0.
 **157** entstand ihm [Z]orn.
 **158** „Wer ist geko[mmen]
 **159** (und) hat die Zedern, [welche] (als) [m]eine i[n]mitten der Berge hoch wuch[sen],
-**160** [ab]geschlagen?“23
+**160** [ab]geschlagen?“
 
 ## § 23''''''
 
@@ -246,21 +246,21 @@ Licence: CC BY-SA 4.0.
 **172** [Ḫuwawa] spri[c]ht zu ihn[en]:
 **173** „Hinauf [ ... ] euch [ ... ]
 **174** Ich schaff[e] euch hinauf in den Himmel!
-**175** Ich schlage [eu]ch auf die Schädel!24
+**175** Ich schlage [eu]ch auf die Schädel!
 **176** Ich bringe euch [hinunter] in die dunkle [Erd]e!“
 **177** Hinauf [ ... ] er [ ... ]
-**178** Er (K: Ich25) brachte euch nicht hinauf [in den Himmel].
-**179** [Er] sc[hlug] (euch) auf die Schädel.26
-**180** Und mir [ ... ] der Stein27 den Fuß entgeg[en? ... ]
+**178** Er (K: Ich) brachte euch nicht hinauf [in den Himmel].
+**179** [Er] sc[hlug] (euch) auf die Schädel.
+**180** Und mir [ ... ] der Stein den Fuß entgeg[en? ... ]
 **181** Er (K: Ich) brachte euch nicht hinunter in die dunkle E[rde].
 **182** [Sie ergrif]fen den Ḫuwawa [ ... ]
 **183** Sie [ ...]te[n ... ] am Haar (in die?) Berge.
-**184** Der Schweiß, der ihnen dann [ ... ],28
-**185** Die Pferde, den feststecken[den Staub,] waschen? sie.29
-**186** Welche aber den Staub aufwirbeln,30
-**187** (so dass) der Himmel nicht sichtbar ist.31
+**184** Der Schweiß, der ihnen dann [ ... ],
+**185** Die Pferde, den feststecken[den Staub,] waschen? sie.
+**186** Welche aber den Staub aufwirbeln,
+**187** (so dass) der Himmel nicht sichtbar ist.
 **188** Gilgamesch sah hinauf zum Sonnengott des Himmels, (zu seinem) Th[ron?],
-**189** und er ruf[t]32.
+**189** und er ruf[t].
 **190** Vom [ ... ] des Sonnengottes des Himmels aber sah er in [ ... ]
 **191** und ihm [flie]ßen die Tränen [wie] Ka[näle] hervor.
 
@@ -276,13 +276,13 @@ Licence: CC BY-SA 4.0.
 **196** und nahm den Weg.
 **197** [ ... ] ein Vorzeichen geb[- ... ]“
 **198** Der [Sonneng]ott des Himmels hörte das Gebe[t] d[es] Gilgamesch
-**199** und erhebt gegen Ḫuwawa [die] großen Wind[e]:33
-**200** den großen Wind, den Nord[w]ind, [ ...34 ] den Sturm, den Kältewind, den Gew[ittersturm] (und) den Hitzewind.
+**199** und erhebt gegen Ḫuwawa [die] großen Wind[e]:
+**200** den großen Wind, den Nord[w]ind, [ ... ] den Sturm, den Kältewind, den Gew[ittersturm] (und) den Hitzewind.
 **201** Die acht Winde aber erhoben sich gegen ih[n]
-**202** und schl[ag]en [dem Ḫuwawa] die Augen zurück.35
+**202** und schl[ag]en [dem Ḫuwawa] die Augen zurück.
 **203** Es ist ihm nicht möglich, vorwärts [zu] g[e]hen,
 **204** nicht aber ist es ihm möglich, sich wieder hi[nzustellen].
-**205** Ḫuwawa lie[ß] (davon) ab.36
+**205** Ḫuwawa lie[ß] (davon) ab.
 
 ## § 26''''''
 
@@ -291,7 +291,7 @@ Licence: CC BY-SA 4.0.
 **208** Sei du mir Herr!
 **209** Ich aber will dir Diener sein!
 **210** Die Zedern, die ich d[i]r großgezogen habe,
-**211** [s]chlage ich [ ... ] (als) starke [ ... ] ab.37
+**211** [s]chlage ich [ ... ] (als) starke [ ... ] ab.
 **212** [ ... ] Pal[ast? ... ]“
 **213** Enkidu [spricht] z[u Gilgamesch]:
 **214** „Das W[ort], das Ḫuwawa [sprach],
@@ -303,8 +303,8 @@ Licence: CC BY-SA 4.0.
 
 ## § 27'''''''
 
-**220** 
-**221** 
+**220** [Erste?] Ta[fel? ... ]
+**221** Hand (des) Ipizzi.
 
 ## Notes
 
@@ -330,6 +330,8 @@ Licence: CC BY-SA 4.0.
 - § 6':14: Vgl. zur Ergänzung Laroche, RHA 26/82, 1968, 9.
 - § 6':15: Vgl. hierzu CHD Š 51a, wo für eine Lesung š[a-ak-r]u-u-wa-u-wa-an-zi-ia plädiert wird.
 - § 6':16: An dieser Stelle fehlt in Exemplar A+H eine Zeile (Bruchstelle zwischen zwei Tafelteilen). Ein Paragraphenstrich hat deshalb wohl auch in A+H gestanden.
+- § 6':T8: CHD Š 87 übersetzt es als Präs.hist.: „[The wild] animals were rais[ing him].“
+- § 6':T9: Vgl. eine abweichende Übersetzung mit anderer Ergänzung in CHD Š 51a: „Enkidu goes with the animals from the place from which he goes to pasture them and [from the place where] (Enkidu) [goes to w]ater (them), Enkidu also goes with them.“
 - § 7':17: Vgl. dazu auch Melchert, CLL 6.
 - § 7':18: Nach Melchert, CLL 5 lautet der Akk.Pl. akkatiuš. Das würde eine Analyse akkatiušš=a nahe legen, genau wie unten in Z. 12'' (Text A+H).
 - § 7':19: ANŠE über Rasur.
@@ -337,9 +339,14 @@ Licence: CC BY-SA 4.0.
 - § 7':21: Der vermeintliche Waagrechte in der Autographie ist nach Kollation am Original wohl Kratzer.
 - § 7':22: Laroche, RHA 26/82, 1968, 9, ergänzt: ša-ḫi-iš-ki-mi, was jedoch hier wohl keinen Sinn ergibt, vgl. auch Beckman 2001, 158: „[He always stops up] with earth the pits...“ und HED I 25.
 - § 7':23: HED I 25 schlägt isparnuskimi (?) vor. Ebenso CHD Š 218b.
+- § 7':T10: Vgl. CHD Š 1b, wo allerdings der erste Kolon noch aufgeteilt wird: „Šangašu, the young m[an, goes (?) and] sinks hunting pit[s] (to trap) wild animals. [But] En[kidu] goes [ahead of them (the animals (=šši))] and fills [the pits with earth.“ Vgl. auch Beckman 2001, 158: „The [young] man Shangashu, [a hunter], used to prepare pits [and traps in the steppe] for the wild beasts, [but Enkidu] went out [before him] and kept stopping up [the pits with earth.]“
 - § 8':24: Laroche, RHA 26/82, 1968, 10, verlesen: še-eš-ki. Nach Kollation am Foto ist eine Lesung ki für den Zeichenrest am Ende der Zeile eher unwahrscheinlich.
+- § 8':T11: Anders Beckman 2001, 158: „so that he might sleep [with the harlot.]“
+- § 8':T12: Vgl. Beckman 2001, 158: „Then] Shangashu [led] the harlot [out to Enkidu. And he] slept [with the harlot.]“
 - § 12'''':25: Text: PA.
 - § 12'''':26: Das Logogramm EGIR hat an dieser Stelle die selbe Form wie in Vs. II 10'.
+- § 12'''':T13: Ich würde übersetzen: „und solange [ ... ] ihm noch nicht nahe kommt.“
+- § 12'''':T14: Beckman 2001, 159: „[When a young woman] is given in marriage to a young man, before [her husband] has yet drawn near to her, [they] discreetly [take that woman] to Gilgamesh.“
 - § 14'''':27: {GIŠ}ERI]N{MEŠ}-? Vgl. Beckman 2001, 159: „Because the trees(?) (...)“
 - § 14'''':28: Vgl. Beckman 2001, 159: „You wandered about [in the steppe(?)“. Der Zeichenrest hinter dem Bruch sieht nach Kollation am Original allerdings nicht nach -ri aus.
 - § 14'''':29: Beckman 2001, 159: „in the steppe(?)“. Das Zeichen könnte nach Kollation am Original im sein und eine Ergänzung zu gi-i]m-ri wäre damit möglich.
@@ -347,13 +354,20 @@ Licence: CC BY-SA 4.0.
 - § 15'''':31: Beckman 2001, 159: „summoning all [the soldiers to the place of assembly].“
 - § 15'''':32: Erwartet: ú-wa-al-lu, vgl. Beckman 2001, 159: „I want to see Huwawa!“ Nach Kollation am Original sehen die Spuren in etwa so aus wie in der Autographie.
 - § 15'''':33: Auf der nicht kopierten Rückseite zu KUB 60.14 sind Reste von 3 Zeilen erhalten. Die erste Zeile ist mit Sicherheit Rasur, die zweite wahrscheinlich auch Rasur und in der dritten Zeile ist nur der Rest eines Zeichens erhalten.
+- § 15'''':T15: Anders Beckman 2001, 159: „The fighting men [of Uruk] gathered [to] Gilgamesh [...“
 - § 17''''':34: nu-uš nach Foto über Rasur.
 - § 17''''':35: Vgl. Beckman 2001, 160: „At thirty] double leagues (...)“
+- § 17''''':T16: Vgl. zu dieser Übersetzung CHD P 49f.
 - § 18''''':36: In Exemplar F nach Rs. III 7' Platz für eine Zeile, nach der mglw. ein §-Strich gestanden hat.
 - § 18''''':37: Wohl Platz für mehr Zeichen.
 - § 18''''':38: Anders Beckman 2001, 160: „But [Huwawa] was watching them from [ ... ]“
 - § 18''''':39: Die Zeilen 1'-3' von Text L ( 1' [ ... ]x[ ... ] 2' [ ... ]x-tar[ ... ] 3' [ ... ]-iš x[ ... ]) gehören wohl zu den vorherigen drei Kola (128-130), lassen sich aber aufgrund ihrer fragmentarischen Erhaltung nicht zuordnen.
 - § 18''''':40: Zur Stellung von iwar vor Logogrammen siehe Melchert – Hoffner 2008, 256.
+- § 18''''':T17: Vgl. zum reflexiven Gebrauch des Pers.Pr. CHD Š 56a und Hoffner – Melchert 2008, 358.
+- § 18''''':T18: Vgl. dazu CHD Š 56a: „Huwawa looks down [from Mount ...].“ Mit Hinweis auf weitere Übersetzungen.
+- § 18''''':T19: Anders Beckman 2001, 160: „’Seeing that [they have reached] the place of the god, have they finished [cutting down ...] the god's cedars?’“
+- § 18''''':T20: CHD L-N 45a stellt es zu aršai-/aršiya- „pflanzen“ und übersetzt: „[the ...s] are planted with lappina-plants...“ In HW2 A 342b zu arš(iye)- „fließen“ gestellt; ebenso HED I 171: „[over]flowing“ (with vegetation).
+- § 18''''':T21: Vgl. zur Übersetzung CHD P 33b. Anders CHD L-N 45a: „... (so that) a mor]tal [cannot(?)] go over.“ Vgl. Beckman 2001, 160: „They are covered in brambles(?), [so that it is not possible for a mortal] to cross.“
 - § 19''''':41: Die Zuordnung von E Rs. III 28' zu diesem Kolon ist nicht sicher.
 - § 19''''':42: Oder nu-un<-na>-aš?
 - § 19''''':43: Zeichen sieht nach Kollation am Original so aus wie in der Autographie.
@@ -363,6 +377,8 @@ Licence: CC BY-SA 4.0.
 - § 22'''''':47: HEG T 14 hat keinen eigenen Eintrag zu diesem Wort, bemerkt jedoch unter taḫḫara- (luw. Benennung einer brennbaren Substanz), dass ein von Friedrich ZA 39, 1929, 8f., 42, angesetztes taḫara- „Lärm, Geräusch“ wohl nicht existiert, da es sich um eine im Anlaut vermutlich unvollständige Form handele.
 - § 22'''''':48: Wohl zu wenig Platz! CHD Š 88a ergänzt: [kuiēš].
 - § 22'''''':49: Es scheint ein senkrechter Keil zu folgen, der aber wohl Kratzer oder Rasur ist. CHD Š 88a liest: Ḫ]UR.SAG{MEŠ}-aš.
+- § 22'''''':T22: Beckman 2001, 161, ergänzt: „Enkidu“.
+- § 22'''''':T23: Übersetzung folgt CHD Š 88a.; Neu, StBoT 5, 147: „Wer ist gekommen, ... die als meine großgezogen worden sind inmitten der Berge und hat die Zeder gefällt?“
 - § 23'''''':50: Vgl. dazu Melchert CLL 98 (N.-Akk.Pl. u.B.; eventuell adverbial gebraucht); Starke, StBoT 31, 1990, 271 Anm. 919.
 - § 23'''''':51: Ist nach Kollation am Original "normalere" Zeichenform von nir als in der Autographie.
 - § 23'''''':52: HED 3, 50, ergänzt anders: nu {D}ḫuwawain ḫalluwa[nzi] „they fight H.“; dort auch keine Belege für ein Partizip ḫalluwant- aufgeführt. Vgl. auch HW2 Ḫ 87a, die der hier vorliegenden Ergänzung nicht widersprechen.
@@ -374,12 +390,26 @@ Licence: CC BY-SA 4.0.
 - § 23'''''':58: kat Über Rasur
 - § 23'''''':59: Die Hälfte der Zeile gehört mglw. zum nächsten Kolon.
 - § 23'''''':60: An diese Stelle bricht KBo 10.47c+h Rs. IV ab, der §-Strich dürfte sich also innerhalb des Bruchs befunden haben.
+- § 23'''''':T24: Übersetzung folgt HEG III 221. tarsamas dürfte dabei D.-L.Pl. sein.
+- § 23'''''':T25: Vgl. die Anmerkung in der Transliteration.
+- § 23'''''':T26: HEG III 222 hat ein UL mehr: ÚL ... :tar-ša-ma-aš walḫta.
+- § 23'''''':T27: Vgl. dazu CHD P 314a.
+- § 23'''''':T28: Vgl. zu diesen Kola Beckman 2001, 161: „[They grabbed] Huwawa, and by the hair they [ ... ] in the mountains. ... Then he [ ... ] away their ... They stuck the horses in ...“
+- § 23'''''':T29: Sehr unsichere Verbalform; vgl. dazu auch die Anmerkungen der Transliteration sowie die vorangehende Fußnote.
+- § 23'''''':T30: Vgl. dazu HED 1 125.
+- § 23'''''':T31: Vgl. dazu HEG III 428 mit der Bemerkung: Bedeutung kontextuell unklar. Vgl. allerdings Beckeman 2001, 161: „The dust clouds which were raised [were so thick] that heaven was not visible.“
+- § 23'''''':T32: Vgl. dazu EHS 490.
 - § 24'''''':61: Friedrich {URU}ri?-[.
 - § 24'''''':62: Vgl. für eine mögliche Ergänzung Beckman 2001, 161: „because she(?) resettled [Enkidu(?)] in the city.“
 - § 25'''''':63: Text: -az-.
 - § 25'''''':64: Die Lesung folgt Friedrich: š[a-ki-y]a?-aḫ?-ḫa?-[an.
 - § 25'''''':65: Nach Kollation am Foto sieht es so aus als sei Ú-UL unter Rasur und damit vom Schreiber getilgt.
+- § 25'''''':T33: Vgl. Beckman 2001, 161: „... and raised up(?) the great winds against Huwawa.“ Siehe auch HED 1 123.
+- § 25'''''':T34: Haas, Literatur 2006, 275 ergänzt: „[Westwind]“. Beckman 2001, 161: „[the ... Wind, the ... Wind]“.
+- § 25'''''':T35: Vgl. CHD Š 73b; gemeint ist wohl, dass er gezwungen wegzuschauen, um das Gesicht vor den Winden zu schützen.
+- § 25'''''':T36: Vgl. Beckman 2001, 161: „Then Huwawa gave up.“
 - § 26'''''':66: Vgl.CHD Š 88a; Spuren passen zu ERIN; davor aber wohl kein GIŠ.
+- § 26'''''':T37: Vgl. dazu CHD P 375f. mit Diskussion der Stelle.
 - T1: Vgl. Beckman 2001, 158: „[Of Gilgamesh], the hero, [I will sing his praises...]“
 - T2: Beckman 2001, 158, schlägt Ea(?) vor.
 - T3: Vgl. CHD Š 125a: „The valiant [... ...-ed] Gilgamesh, (his) form, (as) a created one, but [it was the ...-s who] created Gilgamesh, (his) form; ... [but] (it was) the great gods (who) cr[eated] Gilgamesh..“

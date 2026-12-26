@@ -21,7 +21,7 @@ Licence: CC BY-SA 4.0.
 **10** Und dabei sagt man ihm folgendermaßen:
 **11** „Welche Gottheit des Feindeslandes diese Seuche gemacht hat,
 **12** diesen bekränzten Widder haben wir jetzt dir, der Gottheit, zum Frieden her getrieben.
-**13** Und wie die Herde/Befestigung1 stark ist
+**13** Und wie die Herde/Befestigung stark ist
 **14** und (dennoch) mit diesem Widder Frieden schließt,
 **15** sollst du aber, Gottheit, die du diese Pest gemacht hat,
 **16** mit dem Lande Ḫatti ebenso Frieden schließen.
@@ -37,7 +37,7 @@ Licence: CC BY-SA 4.0.
 **23** Und sie sollen gesättigt sein!
 **24** Und dein Wagen soll mit Schaffett beschmiert sein!
 **25** Gottheit, Wettergott, wende dich deinem Land zu!
-**26** Wende dich dem Land Ḫatti auch2 im Guten zu!“
+**26** Wende dich dem Land Ḫatti auch im Guten zu!“
 
 ## §4
 

@@ -21,5 +21,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **6** `[ ... ]-an {MUŠ}ḫedamm[u(-) ... ]`
   - A 5': `[ ... ]x-x-⸢an⸣ {MUŠ}ḫé-dam-m[u(-) ... ]`
 **7** `[ ... ]`
-  - A 6': `[ ... ] x x x1 [ ... ]`
+  - A 6': `[ ... ] x x x [ ... ]`
   - A : `Text bricht ab.`

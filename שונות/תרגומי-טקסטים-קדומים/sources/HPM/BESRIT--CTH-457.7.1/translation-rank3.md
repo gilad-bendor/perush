@@ -10,40 +10,40 @@ Licence: CC BY-SA 4.0.
 **2** das Schaf [schläf]t,
 **3** der Himmel schläft,
 **4** [die Erde schlä]ft
-**5** … 1
-**6** [Wo (ist)(?)]2 die [men]schliche Seele?
-**7** [Wohin?] kam sie für es?3
+**5** …
+**6** [Wo (ist)(?)] die [men]schliche Seele?
+**7** [Wohin?] kam sie für es?
 **8** Wenn sie (die Seele?) auf dem Berg (ist),
 **9** soll die Biene sie herbringen
 **10** (und) soll sie an ihre Stelle legen;
 **11** oder wenn sie in der [Eb]ene (ist),
 **12** soll die Biene sie herbringen
 **13** (und) soll sie an ihre Stelle legen.
-**14** Was aber aus dem gepflügten Feld4 (ist),
+**14** Was aber aus dem gepflügten Feld (ist),
 **15** die Bienen sollen es herbringen
 **16** (und) sie sollen es an seine Stelle legen.
-**17** Die Bienen5 sollen einen Weg von drei Tagen (und) vier Tagen zurücklegen
-**18** (und) sollen das iyatarmet herbringen6.
-**19** Wenn (es7) aber aus dem Meer (ist),
-**20** soll der laḫanza-Vogel8 es herbringen
+**17** Die Bienen sollen einen Weg von drei Tagen (und) vier Tagen zurücklegen
+**18** (und) sollen das iyatarmet herbringen.
+**19** Wenn (es) aber aus dem Meer (ist),
+**20** soll der laḫanza-Vogel es herbringen
 **21** (und) er soll es an seine Stelle legen.
 **22** Wenn (es) aber aus dem Fluss (ist),
-**23** soll es der ḫuwala-Vogel9 herbringen
+**23** soll es der ḫuwala-Vogel herbringen
 **24** (und) er soll es an seine Stelle legen.
 
 ## § 2
 
 **25** Und was aber aus dem Himmel (ist),
-**26** der Hasen ergreifende Adler10 soll es mit seinen Klauen herbringen.
-**27** Möge der Gewünschte mit seinen Klauen11 geschlagen werden.
-**28** Möge der Ziegenbock ihn mit den Hufen12 schlagen;
-**29** möge der Widder ihn mit den Hörnern schlagen13;
+**26** der Hasen ergreifende Adler soll es mit seinen Klauen herbringen.
+**27** Möge der Gewünschte mit seinen Klauen geschlagen werden.
+**28** Möge der Ziegenbock ihn mit den Hufen schlagen;
+**29** möge der Widder ihn mit den Hörnern schlagen;
 **30** möge das Mutter-Schaf ihn mit der Schnauze schlagen.
-**31** Die Muttergöttin14 (ist) weinend
+**31** Die Muttergöttin (ist) weinend
 **32** (und) sie (ist) mit Tränen befallen.
-**33** Was Gutes für sie auf (ihren) neun Körperteilen geboren/erzeugt (ist)15,
+**33** Was Gutes für sie auf (ihren) neun Körperteilen geboren/erzeugt (ist),
 **34** möge sie in Bezug auf sie (d.h. die Körperteile?) geschlagen sein.
-**35** Die Seele aber (ist) üppig (und) in (ihre) Körperteile [zer]legt16.
+**35** Die Seele aber (ist) üppig (und) in (ihre) Körperteile [zer]legt.
 **36** Für sie soll keine Orakelanfrage gemacht werden.
 
 ## § 3
@@ -51,22 +51,22 @@ Licence: CC BY-SA 4.0.
 **37** – „Groß (ist) die Seele,
 **38** groß (ist) die Seele“. –
 **39** – „Wessen Seele (ist) groß?“ –
-**40** – „(Es ist) die menschliche Seele“. –17
+**40** – „(Es ist) die menschliche Seele“. –
 **41** – „Welchen Weg legt sie zurück?“ –
 **42** – „Sie legt den großen Weg zurück;
-**43** sie legt den unsichtbaren18 Weg zurück.
+**43** sie legt den unsichtbaren Weg zurück.
 **44** Der Reisende bereitet sie (d.h. die Seele) vor.
 **45** Eine Reinheit der Sonnengottin (der Erde) (ist) die Seele,
-**46** die Seele den (gehört)19 Göttern .“ –
-**47** – „Warum gehe (ich), der Sterbliche, abseits?20
+**46** die Seele den (gehört) Göttern .“ –
+**47** – „Warum gehe (ich), der Sterbliche, abseits?
 **48** Ich werde in den/die/das dāšana- gehen,
 **49** ich werde in einen Fluss [fa]llen,
 **50** ich werde in einen Tei[ch] fallen,
-**51** ich werde in den/die/das tenawa-21 gehen,
+**51** ich werde in den/die/das tenawa- gehen,
 **52** ich werde [ … ] g[eh]en.
 **53** Der/die/das böse tenawa- [ … ] W[eg(?) … ]
 **54** In eine Wiese ni[cht … ]
-**55** [ … ] … [ … ]22
+**55** [ … ] … [ … ]
 
 ## § 4'
 
@@ -136,7 +136,7 @@ Licence: CC BY-SA 4.0.
 **108** [ … ] ... [ ... ]
 **109** Er/sie [nimmt] es mit der linken H[and]
 **110** [(und)] trinkt [es] aus.
-**111** (Es gibt)24 Lapislazuli, neun unverzierte [ … ] Steine25.
+**111** (Es gibt) Lapislazuli, neun unverzierte [ … ] Steine.
 **112** Dabei (gibt es) aber [ … ] Wolle, (einen) Spinnrocken (und) eine Spindel von einem Schekel aus Gold.
 **113** Die schwarze Wolle (ist) umgewickelt.
 

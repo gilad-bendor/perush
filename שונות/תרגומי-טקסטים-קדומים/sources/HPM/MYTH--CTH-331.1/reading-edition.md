@@ -31,10 +31,10 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. I 7': `[ ... ]`
 **10** `[išḫaḫr]u=ši=kan dāu`
   - A Vs. I 7': `[iš-ḫa-aḫ-r]u-ši-kán da-a-ú`
-**11** `IGI{ḪI.A}-aš [GIG-an=ši=kan dāu]1`
+**11** `IGI{ḪI.A}-aš [GIG-an=ši=kan dāu]`
   - A Vs. I 7': `IGI{ḪI.A}-aš [ ... ]`
 **12** `[š]ipan dāu`
-  - A Vs. I 8': `[š]i2-pa-an da-a-ú`
+  - A Vs. I 8': `[š]i-pa-an da-a-ú`
 **13** `kammarā[n ... ]`
   - A Vs. I 8': `kam-ma-ra-a-a[n] [ ... ]`
 **14** `[ ... ]`
@@ -71,7 +71,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **25** `[ ... -i]šten`
   - A Vs. I 18': `[ ... -i]š-te-en`
 **26** `nu=za {URUDU}ŠÚ.A [ ... ]`
-  - A Vs. I 18': `nu-za {URUDU}ŠÚ.A3 [ ... ]`
+  - A Vs. I 18': `nu-za {URUDU}ŠÚ.A [ ... ]`
 **27** `[ ... š]arā tamāšdu`
   - A Vs. I 19': `[ ... š]a?-ra-a ta-ma-a-aš-du`
 **28** `[ ... ]{ḪI.A} KI.MIN`
@@ -166,9 +166,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **61** `nu=k[an {URU}li]ḫzinan kuwaškezzi`
   - A Rs. III 1: `nu-k[án {URU}li]-iḫ-zi-na-an ku-wa-aš-ke-ez-zi`
 **62** `n=an=kan n[a]tta taruḫzi kwēnzi`
-  - A Rs. III 2: `na-an-kán n[a-a]t-ta4 tar-uḫ-zi ku-e-en-zi`
+  - A Rs. III 2: `na-an-kán n[a-a]t-ta tar-uḫ-zi ku-e-en-zi`
 **63** `n=aš {URU}liḫzini MU 8{KAM} ēšta`
-  - A Rs. III 3: `na-aš {URU}li!5-iḫ-zi-⸢ni⸣ MU 8{KAM} e-eš-ta`
+  - A Rs. III 3: `na-aš {URU}li!-iḫ-zi-⸢ni⸣ MU 8{KAM} e-eš-ta`
 **64** `aniat`
   - A Rs. III 4: `⸢a⸣-ni-at`
 **65** `n=at=kan wār(a)šta`
@@ -187,14 +187,14 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **69** `nu=za 8 DUMU{MEŠ} DINGIR{MEŠ} {d}IM-aš KASKAL-ši wemit`
   - A Rs. III 7: `nu-za 8 DUMU{MEŠ} DINGIR{MEŠ} {d}IM-aš KASKAL-ši ⸢ú⸣-e-mi-it`
-**70** `n=aš6=ši ḫinkantat`
+**70** `n=aš=ši ḫinkantat`
   - A Rs. III 8: `na-aš-ši ḫi-in-kán-ta-at`
 **71** `{d}IM-ta [a]tta=šu[mmi] kuwapi ēšta`
   - A Rs. III 8: `{d}IM-ta [a]t-ta-šu[m-mi] ku-wa-pí e-eš-ta`
 **72** `{URU}liḫzini=w[a] ešu[n]`
-  - A Rs. III 9: `{URU}li-iḫ-zi-ni-w[a] ⸢e7⸣-šu-u[n]`
+  - A Rs. III 9: `{URU}li-iḫ-zi-ni-w[a] ⸢e⸣-šu-u[n]`
 **73** `nu=war=at=kan waršun`
-  - A Rs. III 10: `nu-wa-ra-at-kán8 wa-ar-šu-un`
+  - A Rs. III 10: `nu-wa-ra-at-kán wa-ar-šu-un`
 **74** `{GIŠ}tiēšš[ar] teḫḫun`
   - A Rs. III 10: `{GIŠ}⸢ti-e-eš⸣-š[ar] te-eḫ-ḫu-un`
 **75** `nu=war=at=kan ḫašp[un]`
@@ -222,7 +222,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 16''
 
 **84** `n=at=kan ḫattešnaš katt[a ... ]`
-  - A Rs. III 17: `na-at-kán ḫa-at-te-eš-na-aš kat-t[a9 ... ]`
+  - A Rs. III 17: `na-at-kán ḫa-at-te-eš-na-aš kat-t[a ... ]`
 **85** `nu GU4-un tarupper`
   - A Rs. III 18: `nu GU4-un ta-ru-up-pé-er`
 **86** `UDU{ḪI.A} [ ... ]`
@@ -233,5 +233,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 17''
 
 **88** `[ ... {URU}l]iḫz[i- ... ]`
-  - A Rs. III 20: `[ ... {URU}l]i!10-iḫ-z[i- ... ]`
+  - A Rs. III 20: `[ ... {URU}l]i!-iḫ-z[i- ... ]`
   - A : `Rs. III bricht ab.`

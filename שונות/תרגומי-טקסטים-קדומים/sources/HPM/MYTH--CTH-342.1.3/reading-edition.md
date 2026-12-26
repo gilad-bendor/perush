@@ -41,7 +41,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **13** `{d}[ ... ]`
   - A Rs. 8': `{d}[ ... ]`
 **14** `[ ... ]-a pēškattallaš`
-  - A Rs. 9': `[ ... ]-⸢a⸣ pé-e-iš-kat-tal-la-aš1`
+  - A Rs. 9': `[ ... ]-⸢a⸣ pé-e-iš-kat-tal-la-aš`
 **15** `mān=kan taknaš {d}UTU-u[š ... ]-yat`
   - A Rs. 9': `ma-a-an-kán ták-na-aš {d}UTU-u[š ... ] [ ... ]x-ya-at`
 **16** `nu=šši niwalla parkuwalla[ ... k]artimmiyanut`

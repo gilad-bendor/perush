@@ -31,7 +31,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 3'
 
 **9** `{m}Tāš LÚ-iš {URU}Kūluppa ŠŪT {m}Šar-ka {m}Nunnu {m}Mūwa {m}Ḫurmel {m}Kūk-ku {m}Zūru V {LÚ.MEŠ}NAŠI ṢIDITI=ŠU I UDU I TÚG I {TÚG}ḫištani III KABALLUM III puššaleš III TAPAL {KUŠ}E.SIR I zipáttanni Ì.ŠAḪ DÙG.GA V GA.KIN.AG V EMṢÚ VI PA ZÌ.DA ZÍZ ANA NINDA.KASKAL da-aš-ki-iz-zi`
-  - ? Vs. 7': `{m}Ta-a-aš LÚ-iš1 {URU}Ku-ú-lu-up-pa ŠU-Ú-UT {m}Šar-ka {m}Nu-un-nu {m}Mu-ú-wa {m}Ḫur-me-el {m}Ku-u-uk-ku {m}Zu-ú-ru V {LÚ.MEŠ}NA-ŠI ṢI-DI-TI4-ŠU I UDU I TÚG I {TÚG}ḫi-iš-ta-ni III KA-BAL-LUM III pu-uš-ša-le-eš III TA-PAL {KUŠ}E.SIR I zi-pát-ta-an-ni Ì.ŠAḪ DÙG.GA V GA.KIN.AG V EM-ṢÚ VI PA ZÌ.DA ZÍZ A-NA NINDA.KASKAL da-aš-ki-iz-zi ¬¬¬`
+  - A Vs. 7': `{m}Ta-a-aš LÚ-iš {URU}Ku-ú-lu-up-pa ŠU-Ú-UT {m}Šar-ka {m}Nu-un-nu {m}Mu-ú-wa {m}Ḫur-me-el {m}Ku-u-uk-ku {m}Zu-ú-ru V {LÚ.MEŠ}NA-ŠI ṢI-DI-TI4-ŠU I UDU I TÚG I {TÚG}ḫi-iš-ta-ni III KA-BAL-LUM III pu-uš-ša-le-eš III TA-PAL {KUŠ}E.SIR I zi-pát-ta-an-ni Ì.ŠAḪ DÙG.GA V GA.KIN.AG V EM-ṢÚ VI PA ZÌ.DA ZÍZ A-NA NINDA.KASKAL da-aš-ki-iz-zi ¬¬¬`
 
 ## § 4'
 
@@ -44,7 +44,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 ## § 5'
 
-**13** `mān ABI tuliyaš2 halzai`
+**13** `mān ABI tuliyaš halzai`
   - A u.R. 16': `ma-a-an A-BI tu-li-ya-aš hal-za-i`
 **14** `nu=šmaš gullakkuwan šaḫzi`
   - A u.R. 16': `nu-uš-ma-aš gul-la-ak-ku-wa-an ša-aḫ-zi`

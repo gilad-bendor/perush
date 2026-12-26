@@ -11,7 +11,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **1** `[ ... ]`
   - A Vs. II 1': `[ ... ]`
 **2** `[nu=ššan iyaḫḫ]u[t]`
-  - A Vs. II 1': `[ ... i-ya-aḫ-ḫ]u-[ut]1 ¬¬¬`
+  - A Vs. II 1': `[ ... i-ya-aḫ-ḫ]u-[ut] ¬¬¬`
 
 ## § 2'
 
@@ -39,7 +39,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 ## § 4'
 
-**12** `[nu=za ēt šanezzi]2`
+**12** `[nu=za ēt šanezzi]`
   - A Vs. II 11': `[ ... ]`
 **13** `[nu=za] išpāi`
   - A Vs. II 11': `[ ... ] iš-pa-a-i`
@@ -49,14 +49,16 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. II 12': `[ ... ] ni-in-g(a)`
 **16** `[ ... ]`
   - A Vs. II 13': `[ ... ]`
+**17** `[wišuri]yanza=ma [ ... ]`
+  - ? Vs. II 13': `[ú-i-šu-ri]-ya-an-za-ma`
 **18** `[ ... EGIR-pa] ḫandaḫḫut`
-  - A Vs. II 14': `[ ... ] ḫa-an-da-aḫ-ḫu-ut ¬¬¬ 4`
+  - A Vs. II 14': `[ ... ] ḫa-an-da-aḫ-ḫu-ut ¬¬¬`
 
 ## § 5'
 
 **19** `[nu=tta takšuliandu kangatia]ndu?`
   - A Vs. II 15': `[ ... kán-ga-ti-a]n!?-du`
-**20** `šanezziš [ ...5 kal]lešdu`
+**20** `šanezziš [ ... kal]lešdu`
   - A Vs. II 15': `ša-né-ez-zi-iš [ ... kal]-le-eš-du`
 **21** `[ ... ] Ì.NUN-anza`
   - A Vs. II 17': `[ ... ]x Ì.NUN-an-za ¬¬¬`
@@ -124,5 +126,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **43** `[ ... š]iyantat?`
   - A Rs. III 22': `[ ... š]i?-ya-an-ta-at`
 **44** `[ ... ]-at`
-  - A Rs. III 23': `[ ... ]-at ¬¬¬6`
+  - A Rs. III 23': `[ ... ]-at ¬¬¬`
   - A : `Rs. III bricht ab.`

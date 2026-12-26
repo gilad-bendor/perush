@@ -46,7 +46,7 @@
 [
 "A",
 "2'",
-"[ ... ]x-ta-⸢at⸣1"
+"[ ... ]x-ta-⸢at⸣"
 ]
 ],
 "tr": "[ ... ]te.",
@@ -62,7 +62,7 @@
 [
 "A",
 "2'",
-"na-2[ ... ]"
+"na-[ ... ]"
 ]
 ],
 "tr": "Und [ ... ]",
@@ -78,17 +78,17 @@
 [
 "A",
 "3'",
-"[ ... MU]Š?⸢{ḪI⸣}.A ša-am-ma-na-az3[ ... ]"
+"[ ... MU]Š?⸢{ḪI⸣}.A ša-am-ma-na-az[ ... ]"
 ]
 ],
-"tr": "[ ... ] die [Schlan]gen? aus dem Fundament [ ... ]1",
+"tr": "[ ... ] die [Schlan]gen? aus dem Fundament [ ... ]",
 "trlang": "DE"
 },
 {
 "n": "5",
 "sec": "§ 1'",
 "hl": "",
-"master": "[ ... ku]ttaz lalawan-[ ...4 arḫa wiy]a[t]",
+"master": "[ ... ku]ttaz lalawan-[ ... arḫa wiy]a[t]",
 "words": [],
 "mss": [
 [
@@ -97,7 +97,7 @@
 "[ ... ku-u]t-ta-az la-la-wa-an-[ ... ] [u-i-y]a-a[t]"
 ]
 ],
-"tr": "[ ... vertr]ie[b ... ] von der [Wa]nd, um zu löse[n? 2... ]",
+"tr": "[ ... vertr]ie[b ... ] von der [Wa]nd, um zu löse[n? ... ]",
 "trlang": "DE"
 },
 {
@@ -113,7 +113,7 @@
 "[ _ _ _ ]x-az {GIŠ}GAG-za ḫu-u-im-pa-[az ... ] [ ... u]-⸢i-ya⸣-a[t]"
 ]
 ],
-"tr": "[ ... ver]trie[b ... ] vom Nagel (und) vom ḫuwimpa-Gebäudeteil3 [ ... ]",
+"tr": "[ ... ver]trie[b ... ] vom Nagel (und) vom ḫuwimpa-Gebäudeteil [ ... ]",
 "trlang": "DE"
 },
 {
@@ -142,10 +142,10 @@
 [
 "A",
 "7'",
-"pa-r[a-a _ _ (_) -m]a? a-zu-u-⸢pa-an-ku?⸣-[u]š IŠ-TU GI[Š5 ... ]"
+"pa-r[a-a _ _ (_) -m]a? a-zu-u-⸢pa-an-ku?⸣-[u]š IŠ-TU GI[Š ... ]"
 ]
 ],
-"tr": "Hervo[r ... ] aber? die azūpanku4 aus Hol[z ... ]",
+"tr": "Hervo[r ... ] aber? die azūpanku aus Hol[z ... ]",
 "trlang": "DE"
 },
 {
@@ -161,7 +161,7 @@
 "[{URU}kum]-mi-ya-⸢az⸣-m[a ku-i-e-e]š {GIŠ}AB{MEŠ}-uš a-ra-an-te-eš ⸢e⸣-[šir]"
 ]
 ],
-"tr": "Die Fenster, [di]e von [Kum]me aus ab[er] (offen) stand[en],5",
+"tr": "Die Fenster, [di]e von [Kum]me aus ab[er] (offen) stand[en],",
 "trlang": "DE"
 },
 {
@@ -414,7 +414,7 @@
 [
 "A",
 "21'",
-"ni-x[ _ _ ]-a 1-⸢an-ki⸣6 [ ... ]"
+"ni-x[ _ _ ]-a 1-⸢an-ki⸣ [ ... ]"
 ]
 ],
 "tr": "[ ... ] einmal [ ... ]",
@@ -464,6 +464,11 @@
 "§ 1':3": "Dijkstra, UF 37, 2005, 324, ergänzt: ša-am-ma-na-az-[ma-kán ku-ut-ta-az]. Auch das zu Beginn der nächsten Zeile ergänzte Verb ar-ḫa u-i-ya-at verbindet sie mit diesem Kolon. Vgl. die Übersetzung.",
 "§ 1':4": "Dijkstra, UF 37, 2005, 326, ergänzt: lalawan[zi {GIŠ}tar-ma-za ku-ut-ta-az.",
 "§ 1':5": "Dijkstra, UF 37, 2005, 326, ergänzt: {GIŠ}[IG{ḪI.A}?.",
+"§ 1':T1": "Vgl. die Ergänzung von Dijkstra, UF 37, 2005, 325: „[and walls he took away]“.",
+"§ 1':T2": "Die Übersetzung folgt Groddek, 2000/2001, 26; vgl. Dijkstra, UF 37, 2005, 327: „in order] to free the walls“. Vgl. den Kommentar von Groddek, 2000/2001, 29, zu der Ergänzung von lalawanzi mit Verweis auf CHD L-N 25f.",
+"§ 1':T3": "Vgl. Groddek, 2000/2001, 29, mit weiterer Literatur.",
+"§ 1':T4": "Hapax legomenon nach Groddek 2000/2001, 29.",
+"§ 1':T5": "Die Übersetzung folgt Dijkstra, UF 37, 2005, 325 und Groddek 2000/2001, 26, mit einer Übersetzung „(offen)stehen“. Der Ausdruck ist unklar. Eine Ableitung von ar- „stehen“, ar-/er- „ankommen, erreichen“ oder arai-, ariya- „(hoch)heben“ sind möglich. Nach CHD L-N 89a findet sich in Zusammenhang mit Fenster öffnen das Verb ḫaš- „öffnen“. Vgl. auch CTH 348.26.",
 "§ 3':6": "Dijkstra, UF 37, 2005, 326, ergänzt: 1-an-ki-[ya-aš šar-ra-at-ta? .",
 "T1": "Vgl. die Ergänzung von Dijkstra, UF 37, 2005, 325: „[and walls he took away]“.",
 "T2": "Die Übersetzung folgt Groddek, 2000/2001, 26; vgl. Dijkstra, UF 37, 2005, 327: „in order] to free the walls“. Vgl. den Kommentar von Groddek, 2000/2001, 29, zu der Ergänzung von lalawanzi mit Verweis auf CHD L-N 25f.",

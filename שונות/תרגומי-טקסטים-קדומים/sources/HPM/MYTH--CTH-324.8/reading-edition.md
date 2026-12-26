@@ -29,11 +29,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 5': `[P]A-⸢NI⸣ DINGIR-LIM da-a-i`
   - B Vs. 6': `PA-NI DING[IR-LIM ... ]`
 **7** `[ ... ]`
-  - A Vs. 5': `x1[ ... ]`
+  - A Vs. 5': `x[ ... ]`
   - B Vs. 6': `[ ... ]`
 **8** `1 ŠÂTU ZÌ.DA ZÍZ IŠTU[ ... ] PĀNI DINGIR-LIM dāi`
   - A Vs. 6': `[ _ ŠA-A-D]U ⸢ZÌ⸣.DA ZÍZ IŠ-TU[ ... ] [ _ _DI]NGIR-LIM da-a-i`
-  - B Vs. 7': `1/22 ŠA-A-DU ZÌ.DA ZÍZ I[Š-TU ... ] PA-NI DINGIR-LIM da-a-i`
+  - B Vs. 7': `1/2 ŠA-A-DU ZÌ.DA ZÍZ I[Š-TU ... ] PA-NI DINGIR-LIM da-a-i`
 **9** `marnuwan wal[ḫi ... ] PĀNI DINGIR-LIM dāi`
   - A Vs. 7': `mar-nu-wa-an wa-al-[ḫi ... ] [PA]-NI DINGIR-LIM da-a-i`
   - B Vs. 8': `[ ... ] PA-NI DINGIR-LIM da-a-i`
@@ -51,7 +51,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **13** `1 {DUG}ḪAB.ḪAB GEŠTIN`
   - A Vs. 10': `1 {DUG}!KU-KU<-UB> GEŠTIN`
-  - B Vs. 11': `1 {DUG}ḪAB.ḪAB GEŠTIN3`
+  - B Vs. 11': `1 {DUG}ḪAB.ḪAB GEŠTIN`
 **14** `1 NARQABU MUN`
   - A Vs. 10': `1 N[A]-AR-QA-BU MUN`
   - B Vs. 11': `(Rasur) 1 N[A-AR-QA-BU ... ]`
@@ -106,7 +106,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **32** `[eter]`
   - A Vs. 19': `[ ... ]`
 **33** `[i]špiyēr UL`
-  - A Vs. 20': `[i]š-pí-i-e-er!4 Ú-UL`
+  - A Vs. 20': `[i]š-pí-i-e-er! Ú-UL`
 **34** `ekwi[ēr=ma]`
   - A Vs. 20': `e-ku-⸢i⸣-[e-er-ma]`
 **35** `[n=e=za ḫaššikker UL]`
@@ -144,7 +144,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **46** `ANA {d}IM [ ... ]`
   - B Rs. 5': `A-NA {d}IM x x [ ... ]`
 **47** `[ ... ] maḫḫan miūš`
-  - B Rs. 5': `[ ... ] ma-aḫ-ḫa-an mi-ú-uš5`
+  - B Rs. 5': `[ ... ] ma-aḫ-ḫa-an mi-ú-uš`
 **48** `[ ... ]`
   - B Rs. 6': `x?[ ... ]`
 **49** `kāša=kan NINDA.GUR4.RA [ ... ]`
@@ -165,7 +165,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **55** `⸢nu⸣ kāš māḫḫa[n ... ]`
   - B Rs. 12': `⸢nu ka⸣-a-aš ma-a-aḫ-ḫa-a[n ... ]`
 **56** `⸢nu⸣ ZI-KUNU anda [ ... ]`
-  - B Rs. 13': `⸢nu⸣6 ZI-KU-NU an-da [ ... ]`
+  - B Rs. 13': `⸢nu⸣ ZI-KU-NU an-da [ ... ]`
 **57** `[ ... ]-naš=a=kan an?-[ ... ]`
   - B Rs. 14': `[ _ _ ]x-na-ša-kán ⸢an?⸣-[ ... ]`
 **58** `[ ... ]`

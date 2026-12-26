@@ -64,7 +64,7 @@ Licence: CC BY-SA 4.0.
 **35** [They attach] the silver snout to the pig.
 **36** [ … ] they at[tach] five [silver and gold] D[UG-jars ]of five shekels of weight to five arta-birds.
 **37** [Then they put the pig] and the arta-birds into [the basin]
-**38** and the pig [di]verts wate[r (for irrigation)]1.
+**38** and the pig [di]verts wate[r (for irrigation)].
 **39** [She speaks] as foll[ows:]
 
 ## § 9''

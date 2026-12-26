@@ -67,7 +67,7 @@ To change the text, edit those files and run: python3 -I -B tools/hittite_tools.
 
 ## CTH 380.1, § 5'' – (שבר) הדבש
 
-**1:38** […] כבשה […] וגם דבש לשְׂרֵפָה? […]  
+**1:38** […] כבשה […] וגם דבש לאַמְבַּשִּׁי […][^GA1]  
 
 ## CTH 380.1, § 6'' – אִכְלִי, שְׁתִי ורְוִי
 
@@ -110,3 +110,7 @@ To change the text, edit those files and run: python3 -I -B tools/hittite_tools.
 ## CTH 380.3, § 2' – (שבר)
 
 **3:2** […]  
+
+---
+
+[^GA1]: אַמְבַּשִּׁי (*ambašši*): מילה חורית לקרבן נשרף.

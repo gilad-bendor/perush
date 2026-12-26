@@ -15,7 +15,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **3** `{d}10-aš ANA {d}[ ... ]`
   - A 2': `{d}10-aš A-NA {d}x[ ... ]`
 **4** `[ ... ]{MEŠ} ḫūmanta ŠA MUŠ SAG[ ... ]`
-  - A 3': `[ ... ]x{MEŠ} ḫu-u-ma-an-ta ŠA MUŠ SAG[1 ... ] ¬¬¬`
+  - A 3': `[ ... ]x{MEŠ} ḫu-u-ma-an-ta ŠA MUŠ SAG[ ... ] ¬¬¬`
 
 ## § 2'
 
@@ -28,7 +28,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **8** `[ ... d]āiš`
   - A 6': `[ ... d]a-a-iš`
 **9** `DINGIR{MEŠ} ma-[ ... ]`
-  - A 6': `DINGIR{MEŠ} ma?-x2[ ... ]`
+  - A 6': `DINGIR{MEŠ} ma?-x[ ... ]`
 **10** `[ ... {L]}ÚKIN.GI4.A?[ ... ]`
-  - A 7': `[ ... {L]}Ú?⸢KIN?⸣.GI4!?.⸢A?!⸣3[ ... ]`
+  - A 7': `[ ... {L]}Ú?⸢KIN?⸣.GI4!?.⸢A?!⸣[ ... ]`
   - A : `Der Text bricht ab.`

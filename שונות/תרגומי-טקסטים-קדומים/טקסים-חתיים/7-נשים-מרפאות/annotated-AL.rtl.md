@@ -1299,7 +1299,7 @@
 
 ### 232
 `[{GIŠ}]intaluzit EGIR-anda šuwāiddu`
-> ביעה ידחף (אותם) אחריו,
+> בְּיָעֶה ידחף (אותם) אחריו,
 - **פירוק:** `[{GIŠ}]intaluzit` – {GIŠ}intaluzzi- "shovel", instr. ("ביעה"); `EGIR-anda` – EGIR-anda "afterwards; behind" ("אחריו"); `šuwāiddu` – šuwai- "push" (or šuwa- "fill"), imp. 3sg ("ידחף").
 - **תרגומים:** HPM: "qu'il remplisse", מן *šuwa-* "למלא"; קראנו *šuwai-* "לדחוף", שמתאים ליעה.
 

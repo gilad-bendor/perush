@@ -39,3 +39,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. III? 4': `[ … ] SIG5-in i[n-n]a-ra-wa-an [ … ] ⸢SIG5⸣-in pé-e-ḫu-⸢te⸣-zi`
 **8** `[ … ] ŠA {KUR}ḫurri=ya [ … K]UR {URU}[ḫ]atti`
   - A Rs. III? 6': `[ … ]-x ⸢ŠA⸣ {KUR}ḫur-ri-⸢ya⸣ [ … K]UR {URU}[ḫ]a-at-⸢ti⸣`
+  - ? : `Text bricht ab.`

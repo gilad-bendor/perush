@@ -68,7 +68,7 @@
 [
 "A",
 "4'",
-"[ ... ]x-za1 {URU}du-ud-du-ul-la URU-r[i] [ ... ]-et"
+"[ ... ]x-za {URU}du-ud-du-ul-la URU-r[i] [ ... ]-et"
 ]
 ],
 "tr": "[ ... ] nach Duddulla i[n] die Stadt [ ... ]",
@@ -87,7 +87,7 @@
 "{MUŠ}ḫé-dam-mu-un-ma-ká[n] [ ... me-na-aḫ-ḫa-an-d]a šal-la-nu-uš-kán-zi"
 ]
 ],
-"tr": "Den Ḫedammu aber ziehen sie [gege]n [ ... 1] groß.",
+"tr": "Den Ḫedammu aber ziehen sie [gege]n [ ... ] groß.",
 "trlang": "DE"
 },
 {
@@ -132,7 +132,7 @@
 [
 "A",
 "8'",
-"[ ... ]x2"
+"[ ... ]x"
 ]
 ],
 "tr": "[ ... ]",
@@ -183,7 +183,7 @@
 "[n]a?-an {GIŠ}ḪAŠḪUR ma-a-an e-ku-⸢ni⸣-mi pé-[ra-an] [ ... ]"
 ]
 ],
-"tr": "[ ... ] ihn wie einen Apfel [ ... ] v[or] Kälte2 [ ... 3]",
+"tr": "[ ... ] ihn wie einen Apfel [ ... ] v[or] Kälte [ ... ]",
 "trlang": "DE"
 },
 {
@@ -215,14 +215,14 @@
 "MÁŠ.TUR-ma SILA4-ya ku-in [ ... pé-eš-kán-z]i"
 ]
 ],
-"tr": "Zicklein und Lamm aber, die4 s[ie ... gebe]n,",
+"tr": "Zicklein und Lamm aber, die s[ie ... gebe]n,",
 "trlang": "DE"
 },
 {
 "n": "14",
 "sec": "§ 1'",
 "hl": "",
-"master": "nu=ššan3 kappuwauwar=pat UL",
+"master": "nu=ššan kappuwauwar=pat UL",
 "words": [],
 "mss": [
 [
@@ -260,10 +260,10 @@
 [
 "A",
 "14'",
-"[ ... i-da?]-⸢a⸣-la-mu-u-uš4 ḫar-zi-ya-lu-uš BIL.ZA.ZA{ḪI.A} [ ... ]"
+"[ ... i-da?]-⸢a⸣-la-mu-u-uš ḫar-zi-ya-lu-uš BIL.ZA.ZA{ḪI.A} [ ... ]"
 ]
 ],
-"tr": "[ ... die b]ösen Schnecken?5 und Frösche [ ... ]",
+"tr": "[ ... die b]ösen Schnecken? und Frösche [ ... ]",
 "trlang": "DE"
 },
 {
@@ -279,7 +279,7 @@
 "[ ... ]x pa-ra-a {GIŠ}ME-ŠE-ED-DU ma-a-an [ ... ]x-⸢ke⸣-ez-zi"
 ]
 ],
-"tr": "[ ...]t er vorwärts wie eine Lanze6 [ ... ]",
+"tr": "[ ...]t er vorwärts wie eine Lanze [ ... ]",
 "trlang": "DE"
 },
 {
@@ -388,7 +388,7 @@
 [
 "A",
 "22'",
-"nu5 99? x[ ... ] [ ... ]-z[i] ==="
+"nu 99? x[ ... ] [ ... ]-z[i] ==="
 ],
 [
 "A",
@@ -406,6 +406,12 @@
 "§ 1':3": "Emendation nach paralleler Konstruktion in KBo 3.4 II 42-44.",
 "§ 1':4": "Über Rasur.",
 "§ 1':5": "Über Rasur.",
+"§ 1':T1": "Vgl. Hoffner, Myths2 1998, 77 Anm. 10 zu einer Ergänzung „against [Tessub(?)]“.",
+"§ 1':T2": "So Siegelová, StBoT 14, 1971, 41. Friedrich, ArOr 17.1, 1949, 233): „zur Erfrischung“.",
+"§ 1':T3": "Siehe zu einer Ergänzung „schützen sie ihn“ Pecchioli Daddi – Polvani 1990, 138.",
+"§ 1':T4": "Form ist Sg.",
+"§ 1':T5": "So HED Ḫ, 209: „noisome snails and frogs“. Siegelová, StBoT 14, 1971, 41 schlägt „Molche“ vor. Pecchioli Daddi – Polvani 1990, 139: „salamandre“. Vgl. Haas, Materia Magica 2003, 473f. („Echse?, Molch?, Salamander?“) mit weiteren Literaturhinweisen.",
+"§ 1':T6": "Zu MEŠETT/TTU „Lanze, Speer“ siehe AHW, 648b.",
 "T1": "Vgl. Hoffner, Myths2 1998, 77 Anm. 10 zu einer Ergänzung „against [Tessub(?)]“.",
 "T2": "So Siegelová, StBoT 14, 1971, 41. Friedrich, ArOr 17.1, 1949, 233): „zur Erfrischung“.",
 "T3": "Siehe zu einer Ergänzung „schützen sie ihn“ Pecchioli Daddi – Polvani 1990, 138.",

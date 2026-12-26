@@ -108,7 +108,7 @@
 [
 "A",
 "Vs. I 3'",
-"za-at1-ra-an t[al?- ... ] ḫa-⸢li⸣-ya-zi"
+"za-at-ra-an t[al?- ... ] ḫa-⸢li⸣-ya-zi"
 ]
 ],
 "tr": "[ ... ] kniet nieder [ ... ]",
@@ -159,7 +159,7 @@
 "[ ... ] tar-la-a-an{MUŠEN} ta-a-ru-ma-ki-i[n ... ]"
 ]
 ],
-"tr": "[ ... ] den tarla-Vogel (und) de[n] tarumaki-Vogel [ ... ]1",
+"tr": "[ ... ] den tarla-Vogel (und) de[n] tarumaki-Vogel [ ... ]",
 "trlang": "DE"
 },
 {
@@ -175,7 +175,7 @@
 "nu {d}ul-lu-ya kat-ta-an x[ ... ] ¬¬¬"
 ]
 ],
-"tr": "[ ... ] bei Ullu2 [ ... ]",
+"tr": "[ ... ] bei Ullu [ ... ]",
 "trlang": "DE"
 },
 {
@@ -271,7 +271,7 @@
 "nu-kán pa-aḫ-ḫur wa-ar-x[ ... ]"
 ]
 ],
-"tr": "[ ... ] das Feuer [ ... ]3",
+"tr": "[ ... ] das Feuer [ ... ]",
 "trlang": "DE"
 },
 {
@@ -284,7 +284,7 @@
 [
 "A",
 "Vs. I 12'",
-"nu NINDA-aš2 wa-ar-šu-⸢la⸣-[ ... ]"
+"nu NINDA-aš wa-ar-šu-⸢la⸣-[ ... ]"
 ]
 ],
 "tr": "[ ... ] Du[ft] des Brotes [ ... ]",
@@ -303,7 +303,7 @@
 "[ ... ] a-a-da-aš NINDA-aš wa-[ar-šu-la?- ... ]"
 ]
 ],
-"tr": "[ ... ] D[uft] des warmen Brotes4 [ ... ]",
+"tr": "[ ... ] D[uft] des warmen Brotes [ ... ]",
 "trlang": "DE"
 },
 {
@@ -557,6 +557,11 @@
 "A",
 "Vs. I 25'",
 "[ ... ]x-⸢ni?⸣ {URU}it-la-aš UR[U-aš ... ] ¬¬¬"
+],
+[
+"?",
+"",
+"Vs. I bricht ab."
 ]
 ],
 "tr": "[ ... ] Itlas, die Sta[dt, ... ]",
@@ -686,7 +691,7 @@
 "nu-uš-ši {d}10 M[ÁŠ-tar ... ]"
 ]
 ],
-"tr": "Der Wettergott ga[b] ihm eine Familie.5",
+"tr": "Der Wettergott ga[b] ihm eine Familie.",
 "trlang": "DE"
 },
 {
@@ -798,7 +803,7 @@
 "n": "45",
 "sec": "§ 8''",
 "hl": "",
-"master": "5-an zandanatar3 šarā[ ... ]",
+"master": "5-an zandanatar šarā[ ... ]",
 "words": [],
 "mss": [
 [
@@ -814,7 +819,7 @@
 "n": "46",
 "sec": "§ 8''",
 "hl": "",
-"master": "[ ... ] ambaššin zatraš4[ ... ]",
+"master": "[ ... ] ambaššin zatraš[ ... ]",
 "words": [],
 "mss": [
 [
@@ -980,7 +985,7 @@
 [
 "A",
 "Rs. IV 18'",
-"⸢am⸣-ba-aš-ši-en a-na-pa-a-aš5[ ... ]"
+"⸢am⸣-ba-aš-ši-en a-na-pa-a-aš[ ... ]"
 ]
 ],
 "tr": "[ ... ] das ambašši-Opfer",
@@ -1042,7 +1047,12 @@
 ],
 "notes": {
 "§ 1':1": "Das Zeichen ist nach Kollation am Foto at und nicht du.",
+"§ 2':T1": "Vgl. HEG III 184.",
+"§ 2':T2": "Laroche, Noms des Dieux 1947, 62, zieht für diesen Namen eine hurritische Graphie für Ellil in Erwägung. Wahrscheinlicher ist allerdings, dass sich dahinter der babylonische Utnapištim verbirgt, siehe Beckman 2001, 165.",
 "§ 3':2": "Diese Lesung nach Kollation am Foto.",
+"§ 3':T3": "Eventuell könnte warani „brennt“ oder ähnliches ergänzt werden. Die Zeichenreste lassen aber keine eindeutige Aussage zu.",
+"§ 3':T4": "Vgl. HED 1 10.",
+"§ 7'':T5": "Vgl. HZL sub Nr. 38.",
 "§ 8'':3": "Wort unbekannter Bedeutung. Vgl. auch Kolon 55.",
 "§ 8'':4": "Wort unbekannter Bedeutung.",
 "§ 9'':5": "Wort unbekannter Bedeutung.",

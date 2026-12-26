@@ -856,8 +856,8 @@
 
 ### 27.6
 `i-en-zi a-aš-zi-ma-kán ku-it na-at kur-ta-li`
-> עושים; ואילו מה שנשאר – אותו לסל
-- **פירוק:** `i-en-zi` – iya- "make", pres. 3pl ("עושים"); `a-aš-zi-ma-kán` – āšš- "remain", pres. 3sg + -ma ("שנשאר"); `ku-it` – kui- "which", n. ("מה ש"); `kur-ta-li` – kurtal(i)- "basket, container" ("לסל").
+> עושים; ואילו מה שנשאר – אותו לסלסלה
+- **פירוק:** `i-en-zi` – iya- "make", pres. 3pl ("עושים"); `a-aš-zi-ma-kán` – āšš- "remain", pres. 3sg + -ma ("שנשאר"); `ku-it` – kui- "which", n. ("מה ש"); `kur-ta-li` – kurtal(i)- "basket, container" ("לסלסלה").
 
 ### 27.7
 `DÙ-an-zi na-at pu-ru-ut-ti-it šu-un-na-i`
@@ -1096,12 +1096,12 @@
 `{D}10-aš-ša-ma-aš-kán k[u]-wa-pí GAM-an-ta GE₆-i ták-ni-i`
 > כאשר אֵל הַסְּעָרָה אתכם מטה, אל האדמה האפלה,
 - **פירוק:** `{D}10-aš-ša-ma-aš-kán` – {D}10 "the Storm-god", nom. + =šmaš "you", pl. ("אֵל הַסְּעָרָה אתכם"); `k[u]-wa-pí` – kuwapi "when" ("כאשר"); `GAM-an-ta` – kattanda "down into" (GAM) ("מטה"); `GE₆-i ták-ni-i` – dankui- tekan "the dark earth", d.-l. (F37) ("אל האדמה האפלה").
-- **הערות:** סיפור קצר בתוך הטקס, תולדות האֵלים הקדמונים: אֵל הסערה הסיע אותם אל מתחת לאדמה, וקבע להם את "ההקרבה הזאת", ציפורים בלי שור ושה. (בסוף הטקס, 45.6, הם מקבלים גם טלה.) בשירי קומרבי (KU) נמצא הרקע לכך.
+- **הערות:** סיפור קצר בתוך הטקס, תולדות האֵלים הקדמונים: אֵל הסערה נהג אותם אל מתחת לאדמה, וקבע להם את "ההקרבה הזאת", ציפורים בלי שור ושה. (בסוף הטקס, 45.6, הם מקבלים גם טלה.) בשירי קומרבי (KU) נמצא הרקע לכך.
 
 ### 33.6
 `pé-en-ni-eš-ta nu-[u]š-ma-aš-kán ki-〈i〉 ši-ip-pa-an-du-wa-ar`
-> הסיע, (אז) לכם את ההקרבה הזאת
-- **פירוק:** `pé-en-ni-eš-ta` – penna- "drive (away)", pret. 3sg ("הסיע"); `nu-[u]š-ma-aš-kán` – nu + =šmaš "for you", pl. ("לכם"); `ki-〈i〉` – kā- "this", n. ("הזאת"); `ši-ip-pa-an-du-wa-ar` – šipant- "libate, offer", verbal noun ("ההקרבה").
+> נָהַג, (אז) לכם את ההקרבה הזאת
+- **פירוק:** `pé-en-ni-eš-ta` – penna- "drive (away)", pret. 3sg ("נָהַג"); `nu-[u]š-ma-aš-kán` – nu + =šmaš "for you", pl. ("לכם"); `ki-〈i〉` – kā- "this", n. ("הזאת"); `ši-ip-pa-an-du-wa-ar` – šipant- "libate, offer", verbal noun ("ההקרבה").
 
 ### 33.7
 `da-a-iš`

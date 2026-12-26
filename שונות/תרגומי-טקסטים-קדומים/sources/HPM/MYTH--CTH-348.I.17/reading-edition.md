@@ -10,9 +10,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **1** `[ ... ]`
   - A 1': `x[ ... ]`
-**2** `nu[n-1 ... ]`
+**2** `nu[n- ... ]`
   - A 2': `nu-u[n- ... ]`
-**3** `nun-2[ ... ]`
+**3** `nun-[ ... ]`
   - A 3': `nu-un-x[ ... ]`
 **4** ``
   - A 4': `[ ... ] ¬¬¬`
@@ -28,5 +28,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **8** `alp[u- ... ]`
   - A 8': `al-p[u- ... ]`
 **9** `[ ... ]`
-  - A 9': `x x3[ ... ]`
+  - A 9': `x x[ ... ]`
   - A : `Text bricht ab.`

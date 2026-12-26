@@ -45,7 +45,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 7''
 
-**22** Der Stern des Kumarbi1 k[ommt].
+**22** Der Stern des Kumarbi k[ommt].
 **23** Er soll sich mit diesem Wa[sser] waschen,
 **24** mit Öl s[alben],
 **25** Brot e[s]sen
@@ -81,5 +81,6 @@ Licence: CC BY-SA 4.0.
 - § 7'':5: Text: NAB.
 - § 7'':6: Groddek, DBH 14, 2004, 114: -⸢e?⸣-.
 - § 7'':7: Groddek, DBH 14, 2004, 114, liest: GEŠTIN-a[n e-ku-ud-du].
+- § 7'':T1: Text A liefert wohl den notwendigen Genitiv Kumarbiyaš o.ä. Der Satz dürfte parallel zu Kolon 17 konstruiert sein.
 - § 9''':8: Der Anfang des Kolon steht in der Kolumne davor, die komplett abgebrochen ist.
 - T1: Text A liefert wohl den notwendigen Genitiv Kumarbiyaš o.ä. Der Satz dürfte parallel zu Kolon 17 konstruiert sein.

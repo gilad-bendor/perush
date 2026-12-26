@@ -76,7 +76,7 @@
 ## § 5′ – כאשר אבי קורא לאספה
 
 ### 13
-`mān ABI tuliyaš2 halzai`
+`mān ABI tuliyaš halzai`
 > כאשר אבי קורא לאספה,
 - **פירוק:** `mān` – mān "when" ("כאשר"); `ABI` – ABU "father", "my father" ("אבי"); `tuliyaš` – tuliya- "assembly", d.-l. pl. ("לאספה"); `halzai` – ḫalzai- "call", pres. 3sg ("קורא").
 - **תרגומים:** HPM: "(Jedes Mal,) wenn mein Vater die tuliya einberief" – בעבר; הפעלים בחתית בהווה, ושמרנו עליו.

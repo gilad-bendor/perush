@@ -7,7 +7,7 @@ Licence: CC BY-SA 4.0.
 ## § 1
 
 **1** [Das Schaf aber läuft] unter dir hindurch,
-**2** [und du] reiß[t ihm] das Vlies aus.1
+**2** [und du] reiß[t ihm] das Vlies aus.
 
 ## § 2
 

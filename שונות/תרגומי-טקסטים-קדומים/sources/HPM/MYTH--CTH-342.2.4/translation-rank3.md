@@ -14,7 +14,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 2'
 
-**6** Du hältst 1[ ... ]
+**6** Du hältst [ ... ]
 **7** Jet[zt] gab er ... Ritual [ ... ]
 **8** [ ... ] diese? Jahre ... , Monate [ ... ]
 **9** [ ... ] Wolf, Fuchs, Sch[lange ... ]
@@ -23,4 +23,5 @@ Licence: CC BY-SA 4.0.
 
 - § 2':1: Lesung am Foto kollationiert. Unklar.
 - § 2':2: Lesung am Foto kollationiert. Unklar.
+- § 2':T1: Eventuell könnte GUL zu {NA₄}GUG „Karneol“, {GIŠ}NÍG.GUL „Drechsel“ oder SAG.GUL eine Keule ergänzt werden.
 - T1: Eventuell könnte GUL zu {NA₄}GUG „Karneol“, {GIŠ}NÍG.GUL „Drechsel“ oder SAG.GUL eine Keule ergänzt werden.

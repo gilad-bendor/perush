@@ -35,16 +35,16 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A 9': `[e-ep-t]a? {GIŠ}ma-ri-in KÙ.BABBAR-an-za`
   - B 2': `[ ... ]`
 **11** `[n]=ašta nepiš[az! {d}UTU-u]n {d}30-ann=a GAM ḫuittiyat`
-  - A 10': `[ ... {d}UTU-u]n {d}30!1-an-na GAM ḫu-it-ti-ya-at`
+  - A 10': `[ ... {d}UTU-u]n {d}30!-an-na GAM ḫu-it-ti-ya-at`
   - B 3': `[n]a-aš-ta ne!-pí!-š[a-az ... ]`
 **12** `{d}UTU-uš {d}30-ašš=a! katt[an ka]niniēr`
   - A 11': `[ ... ka]-ni-ni-e-er`
-  - B 4': `⸢{d}⸣UTU-uš {d}30!-aš-ša2 ⸢kat⸣-t[a-an ... ]`
+  - B 4': `⸢{d}⸣UTU-uš {d}30!-aš-ša ⸢kat⸣-t[a-an ... ]`
 **13** `n=at KÙ.BABBAR-i [ḫ]inkantati`
   - A 11': `na-at KÙ.BABBAR-i [ ... ]`
   - B 4': `[ ... ] [ḫi]-in-kán-ta-ti`
 **14** `{d}UTU-u[š] {d}30-ašš=a KÙ.BABBAR-i memiškiuwan dāer`
-  - A 12': `[ ... ] ⸢{d}⸣30!3-aš-ša KÙ.BABBAR-i me-mi-iš-ki-u-wa-⸢an⸣ [ ... ] ¬¬¬`
+  - A 12': `[ ... ] ⸢{d}⸣30!-aš-ša KÙ.BABBAR-i me-mi-iš-ki-u-wa-⸢an⸣ [ ... ] ¬¬¬`
   - B 5': `{d}UTU-u[š! ... ] [me-m]i-iš-ki-u-wa-an da-a-⸢er⸣`
 **15** `[KÙ.BABBAR-wa BĒL-NI]`
   - A 13': `[ ... ]`
@@ -54,7 +54,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B 7': `[l]e-e-wa-an-na-aš-kán ku-e-ši`
 **17** `weš=a=wa [nepišaš taknašš]=a lalukkimiš`
   - A 13': `ú-⸢e⸣-ša-wa [ ... ták-na-aš-š]a la-lu-uk-⸢ki⸣-mi-iš`
-  - B 7': `[ ... ] [ZALA]G.[G]A4-aš-mi-iš`
+  - B 7': `[ ... ] [ZALA]G.[G]A-aš-mi-iš`
 **18** `zik=a=wa kwe [KUR.KUR{ḪI.A} maniyaḫḫiškeš]i`
   - A 14': `zi-ik-wa ku-e [ ... ] [ma-ni-ya-aḫ-ḫi-iš-ke-š]i`
   - B 8': `zi-ga-wa ku-⸢e⸣ [ ... ]`
@@ -72,7 +72,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A : `Der Text bricht ab.`
   - B 11': `[nu-uš-ši-ká]n ZI-an-za an-da a-aš-š[i-ya-ú-ni-it ... ]`
 **23** `[ ... ]{MEŠ}-uš=wa genz[u! ... ]`
-  - B 12': `[ ... ]⸢{MEŠ}⸣-uš<<-aš>>-⸢wa⸣ ⸢ge!⸣-en-z[u5 ... ]`
+  - B 12': `[ ... ]⸢{MEŠ}⸣-uš<<-aš>>-⸢wa⸣ ⸢ge!⸣-en-z[u ... ]`
 **24** `[ ... ]`
   - B 14': `[ ...? ] [ ... ]x x[ ... ]`
   - B : `Der Text bricht ab.`

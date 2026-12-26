@@ -67,6 +67,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Vs. I 36: `[ _ _ _ {URU}a-r]i-in-na GAŠAN-YA [ … EGIR-p]a [l]e-e [ ... ]`
 **28** `[ … ḫwittiyauw]anzi [ ... ]`
   - A1 Vs. I 39: `[ … ḫu-it-ti-ya-u-w]a-⸢an⸣-zi [ ... ]`
+  - ? : `Lücke unbestimmter Größe.`
 
 ## § 3'
 
@@ -114,7 +115,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **47** `mān=ši=aš UL ZI-anz(a) ēšta`
   - A1 + 3 Vs. II 1: `ma-a-an-ši-ya-aš Ú-UL ZI-an-za e-eš-ta`
-**48** `nu=kan apadd=aya1 ANA ZI DINGIR-LIM GAŠAN-YA anda UL kwiški šakta`
+**48** `nu=kan apadd=aya ANA ZI DINGIR-LIM GAŠAN-YA anda UL kwiški šakta`
   - A1 + 3 Vs. II 2: `nu-kán a-pád-da-ya ⸢A⸣-NA ZI DINGIR-LIM GAŠAN-YA an-da Ú-UL ku-iš-ki ša-ak-ta`
 **49** `ammuk=ma=z(a)=kan apēdani ŠA {f}danuḫepa DUMU-ŠU ḫargannaš memini anda UL ešun`
   - A1 + 3 Vs. II 3: `am-mu-uk-ma-za-kán a-pé-e-da-ni ŠA {f}da-nu-ḫé-pa DUMU-ŠU ḫar-ga-an-na-aš me-mi-ni an-da Ú-UL e-šu-un`
@@ -187,6 +188,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Vs. II 40: `a-pu-u-un IN[IM … ]`
 **82** `[ … ]`
   - A1 Vs. II 41: `[ _ _ ] x x [ … ]`
+  - ? : `Vorderseite bricht ab.`
 
 ## § 7''
 
@@ -251,7 +253,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 + 3 Rs. III 26': `ma-a-an-na-mu {m}ur-ḫi-{d}10-up-aš ku-iš AŠ-ŠUM EN-UT-T[I … ]`
 **108** `[n=aš]=mu ANA KUR {URU}nerik šer ḪUL-išt[a]`
   - A1 + 3 Rs. III 27': `[na-aš]-mu A-NA KUR {URU}ne-ri-⸢ik⸣ še-er ḪUL-iš-t[a]`
-**109** `ammell=a=mu=kan {LÚ.MEŠ}aruš {LÚ.MEŠ}TAPPI-YA=[ya] šarrišker2`
+**109** `ammell=a=mu=kan {LÚ.MEŠ}aruš {LÚ.MEŠ}TAPPI-YA=[ya] šarrišker`
   - A1 + 3 Rs. III 28': `⸢am⸣-me-el-la-mu-kán {LÚ.MEŠ}a-ru-⸢uš⸣ {LÚ.MEŠ}TAP-PÍ-⸢YA⸣-[ya] ⸢šar⸣-ri-iš-ke-er`
 **110** `ANA {URU}nerik=wa=kan [šer] anda ḫar(a)kti`
   - A1 + 3 Rs. III 29': `A-NA {URU}⸢ne⸣-ri-ik-wa-kán [še-er] an-da ḫar-ak-ti`
@@ -328,6 +330,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A2 Rs. IV 24: `[ … ] x ŠA DUMU-K[A … ]`
 **145** `[ … ] ki [ … ]`
   - A2 Rs. IV 25: `[ … ]-x ki x [ … ]`
+  - ? : `Lücke von ca. 7–8 Zeilen.`
 **146** `[ … ]`
   - A1 Rs. IV 1': `[ … ] x x [ … ]`
 **147** `[ … ]-ti za [ … ]`
@@ -369,3 +372,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Rs. IV 22': `nu a-pa-a-⸢at⸣ ḪUL-lu ut-tar {d}UTU {URU}PÚ-na GAŠAN-YA DINGIR{MEŠ}-y[a A-N]A KUR {URU}ḫa-at-ti a-pé-ez (Rasur) ar-ḫa pé-eš-[ši-ya-a]t-tén`
 **164** `nu=tta=kkan {URU}ḫattušaš DINGIR[{ME]}Š-aš tuliya[š AŠ]RU {URU}arinnaš tuel āššianz(a) U[RU-aš] {URU}neriqqaš {URU}zippaland[a]š ŠA DUMU-KA URU{DIDLI.ḪI.A} uwandaru`
   - A1 Rs. IV 25': `nu-ut-ták-kán {URU}ḫa-at-tu-ša-aš ⸢DINGIR⸣[{ME]}Š-aš tu-⸢li-ya⸣-[aš AŠ]-RU {URU}a-ri-in-na-aš tu-el a-aš-ši-⸢an-za⸣ U[RU-aš] {URU}ne-ri-iq-qa-aš {URU}zi-ip-pa-⸢la⸣-an-d[a-a]š ŠA DUMU-KA URU{DIDLI.ḪI.A} u-wa-an-da-ru ¬¬¬`
+  - ? : `Rest der Tafel unbeschrieben.`

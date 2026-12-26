@@ -171,7 +171,7 @@
 - **הערות:** מי ששומר על גופו של המלך עומד קרוב אליו מכול. כך מתחיל סולם המדרגות שהמלך יסכם ב־315–318.
 
 ### 25
-`KUR UGU=ya=mu maniyaḫḫanni6 pešta`
+`KUR UGU=ya=mu maniyaḫḫanni pešta`
 > וגם את הארץ העליונה נתן לי לניהול,
 - **פירוק:** `KUR UGU=ya=mu` – KUR "land" + UGU "upper" + -ya "and, too" + -mu "to me" ("וגם את הארץ העליונה"); `maniyaḫḫanni` – maniyaḫḫatar "administration", d.-l. ("לניהול"); `pešta` – pai- "give", pret. 3sg ("נתן").
 - **הערות:** "הארץ העליונה" (וב־78 "הארץ התחתונה") הן חבלי ארץ בממלכה, לא חלקי העולם שבתפילות.
@@ -290,7 +290,7 @@
 - **נוסחים:** עותק B גורס `na-aḫ-nu-un`, צורה אחרת וכנראה טעות של סופר: סימני ו־ ונ־ דומים.
 
 ### 44
-`{D}IŠTAR=mu=za=kan GAŠAN-YA ḫūmandaz11=pat daškit`
+`{D}IŠTAR=mu=za=kan GAŠAN-YA ḫūmandaz=pat daškit`
 > אִשְׁתַּר, גבירתי, ממש מכול הייתה לוקחת אותי.
 - **פירוק:** `{D}IŠTAR=mu=za=kan GAŠAN-YA` – Ištar (goddess) + -mu "me" + -za + -kan + GAŠAN "lady" + -YA "my" ("אשתר, גבירתי"); `ḫūmandaz=pat` – ḫumant- "all", abl. + -pat "precisely" ("ממש מכול"); `daškit` – dā- "take", iter. pret. 3sg ("הייתה לוקחת").
 - **הערות:** "לקחה מכול": הצילה מכל צרה. זהו אותו פועל פשוט, "לקח", שבו לקח האב את הילד; הוא חוזר כפזמון ב־51 וב־58, ובסיום ב־345.
@@ -332,7 +332,7 @@
 - **הערות:** "דבר אכזר של בני אדם": הדברים שאנשים עושים זה לזה. הוא אינו אומר שאין בו דבר רע; הוא אומר שלא נהג כדרך שנוהגים בו.
 
 ### 51
-`DINGIR-LUM=mu=za=kan GAŠAN-YA ḫūmandaz=pat14 daškiši`
+`DINGIR-LUM=mu=za=kan GAŠAN-YA ḫūmandaz=pat daškiši`
 > אַתְּ, הָאֵלָה, גבירתי, ממש מכול לוקחת אותי.
 - **פירוק:** `DINGIR-LUM=mu=za=kan GAŠAN-YA` – DINGIR "deity" + -mu "me" + -za + -kan + GAŠAN "lady" + -YA "my" ("האלה, גבירתי"); `ḫūmandaz=pat` – ḫumant- "all", abl. + -pat "precisely" ("ממש מכול"); `daškiši` – dā- "take", iter. pres. 2sg ("לוקחת").
 - **הערות:** פתאום גוף שני. באמצע הסיפור פונה המלך אל הָאֵלָה עצמה, ומיד חוזר לספר עליה (53).
@@ -375,7 +375,7 @@
 - **הערות:** לפי CHD, תנועה של חסות: לפרוש בגד מעל אדם. בטקסט אחר של אותו מלך פורשת אשתר של שמוחה את אותה כסות על מי שתוקפים אותו בחצים ובאבנים בתוך נהר.
 
 ### 58
-`ḫūmandaz16=pat=mu=kan daškit`
+`ḫūmandaz=pat=mu=kan daškit`
 > (ו)ממש מכול הייתה לוקחת אותי.
 - **פירוק:** `ḫūmandaz=pat=mu=kan` – ḫumant- "all", abl. + -pat "precisely" + -mu "me" ("ממש מכול"); `daškit` – dā- "take", iter. pret. 3sg ("הייתה לוקחת").
 
@@ -504,14 +504,14 @@
 - **הערות:** הוא אינו אומר מדוע. באותו פועל, ובמלה אחרת לצדו, ירפה הדובר עצמו ממה שמסר לָאֵלָה (348, 354).
 
 ### 80
-`nu [ŠEŠ-YA18 (…) DINGIR{MEŠ} ]19 {URU}KÙ.BABBAR-ti GIDIM{ḪI.A}=ya šarā dāš`
+`nu [ŠEŠ-YA (…) DINGIR{MEŠ} ] {URU}KÙ.BABBAR-ti GIDIM{ḪI.A}=ya šarā dāš`
 > [אחי] נטל את [אֵלֵי] חַתִּי ואת המתים,
 - **פירוק:** `[ŠEŠ-YA` – ŠEŠ "brother" + -YA "my" (restored) ("[אחי]"); `DINGIR{MEŠ}` – DINGIR "god", pl. (restored) ("[אֵלֵי]"); `{URU}KÙ.BABBAR-ti` – KÙ.BABBAR-ti = Ḫatti (name) ("חתי"); `GIDIM{ḪI.A}=ya` – GIDIM "ghost, the dead", pl. + -ya "and" ("ואת המתים"); `šarā dāš` – šarā "up" + dā- "take", pret. 3sg ("נטל").
 - **הקבלה:** [equivalent] ↔ `וְהַעֲלִתֶם אֶת עַצְמֹתַי מִזֶּה` (בראשית נ:כה) – גם שם מי שעובר ארץ נושא עמו את המתים. עיר אינה קירות: היא אליה ומתיה.
 - **הערות:** האלים והמתים הם מה שעושה עיר לבירה. מי שנטל אותם העביר את הבירה עצמה; 144 חוזר על כך.
 
 ### 81
-`n=aš INA KUR {URU} [{D}U-ašša20 (...)21 p]edaš`
+`n=aš INA KUR {URU} [{D}U-ašša (...) p]edaš`
 > ונשא אותם אל ארץ [תַּרְחוּנְתַּשָּׁה …].
 - **פירוק:** `KUR` – KUR "land" ("ארץ"); `[{D}U-ašša` – {D}U-ašša = Tarḫuntašša (name, restored) ("[תרחונתשה]"); `p]edaš` – peda- "carry", pret. 3sg ("נשא").
 
@@ -710,7 +710,7 @@
 - **פירוק:** `wit=ma` – uwa- "come", pret. 3sg + -ma ("ובא"); `{LÚ}KÚR {URU}Pišḫuruš` – {LÚ}KÚR "enemy" + Pišḫuru (name), nom. ("האויב, פישחורו"); `anda āraš` – anda "in" + ār- "arrive", pret. 3sg ("הגיע פנימה").
 
 ### 116
-`{URU}Karaḫna {URU}Marišta29 ŠÀ {LÚ}KÚR [ …]`
+`{URU}Karaḫna {URU}Marišta ŠÀ {LÚ}KÚR [ …]`
 > קַרַחְנָה (ו)מַרִישְׁתָּה בתוך האויב […],
 - **פירוק:** `{URU}Karaḫna` – Karaḫna (name) ("קרחנה"); `{URU}Marišta` – Marišta (name) ("מרישתה"); `ŠÀ {LÚ}KÚR` – ŠÀ "inside, among" + {LÚ}KÚR "enemy" ("בתוך האויב").
 
@@ -1266,22 +1266,22 @@
 - **פירוק:** `da]natta` – dannatta- "empty, desolate", acc. pl. n. ("שוממות"); `EGIR-pa` – EGIR-pa "back, again" (= āppa) ("בחזרה"); `ašešanunun` – ašešanu- "settle", pret. 1sg ("יישבתי").
 
 ### 214
-`[maḫḫan=ma47 ŠE]Š-YA [DINGIR-LIM-i]š48 kišat`
+`[maḫḫan=ma ŠE]Š-YA [DINGIR-LIM-i]š kišat`
 > [וכאשר] אחי נעשה [אֵל],
 - **פירוק:** `[maḫḫan=ma` – maḫḫan "when" + -ma (restored) ("[וכאשר]"); `ŠE]Š-YA` – ŠEŠ "brother" + -YA "my" ("אחי"); `[DINGIR-LIM-i]š` – DINGIR "god", nom. (mostly restored) ("[אֵל]"); `kišat` – kiš- "become", pret. 3sg mp. ("נעשה").
 
 ### 215
-`nu [{URU}Ḫat]tušan kuit [ ...49 t]aparḫa`
+`nu [{URU}Ḫat]tušan kuit [ ... t]aparḫa`
 > ומאחר שעל חַתּוּשָׁה […] שלטתי,
 - **פירוק:** `[{URU}Ḫat]tušan` – Ḫattuša (name), acc. ("חתושה"); `kuit` – kuit "since, because" ("מאחר ש־"); `t]aparḫa` – tapar- "rule" (Luw.), pret. 1sg ("שלטתי").
 
 ### 216
-`nu=mu=za=kan [ ... ]51 EN-anni [ ... -a]nniškit`
+`nu=mu=za=kan [ ... ] EN-anni [ ... -a]nniškit`
 > ולי […] לאדנוּת […]
 - **פירוק:** `EN-anni` – EN-atar "lordship", d.-l. ("לאדנות").
 
 ### 217
-`ammuqa ŠA [ŠEŠ-YA nakkiyanni?] ḫantaš UL manqa [iyanun?]52`
+`ammuqa ŠA [ŠEŠ-YA nakkiyanni?] ḫantaš UL manqa [iyanun?]`
 > גם אני למען [כובדו של אחי] לא [עשיתי] מאומה.
 - **פירוק:** `ammuqa` – uk "I" + -a "and, too" ("גם אני"); `[ŠEŠ-YA nakkiyanni?] ḫantaš` – ŠEŠ "brother" + -YA "my" + nakkiyatar "weight, importance", d.-l. (restored) + ḫandaš "for the sake of" ("למען [כובדו של אחי]"); `UL manqa [iyanun?]` – UL "not" + manqa "in any way" + iya- "do, make", pret. 1sg ("לא [עשיתי] מאומה").
 - **נוסחים:** המשפט נשמר בשברים של שני עותקים; ההשלמה לפי 244, 300 ו־341.
@@ -1303,7 +1303,7 @@
 - **הערות:** לפי הצהרת תליפינו (28.2–3), כשאין "בן ראשון" נעשה מלך בן "של המקום השני".
 
 ### 220
-`n=an INA KUR {URU}KÙ.BABBAR-ti EN-anni x-[ ...]55`
+`n=an INA KUR {URU}KÙ.BABBAR-ti EN-anni x-[ ...]`
 > ואותו בארץ חַתִּי לאדנוּת […],
 - **פירוק:** `KUR {URU}KÙ.BABBAR-ti` – KUR "land" + KÙ.BABBAR-ti = Ḫatti (name) ("ארץ חתי"); `EN-anni` – EN-atar "lordship", d.-l. ("לאדנות").
 
@@ -1355,7 +1355,7 @@
 - **פירוק:** `ḫūman` – ḫumant- "all", acc. n. ("כולן"); `ÌR-aḫḫun` – ÌR-aḫḫ- "subject, make serve", pret. 1sg ("שיעבדתי").
 
 ### 230
-`n[=at=za ANA {D}IŠTAR GAŠAN=Y]A57 arkammanalliu[š? ... ]`
+`n[=at=za ANA {D}IŠTAR GAŠAN=Y]A arkammanalliu[š? ... ]`
 > [ואותן לאִשְׁתַּר, גבירתי], מעלות־מס […].
 - **פירוק:** `n[=at=za ANA {D}IŠTAR GAŠAN=Y]A` – nu + -at "them" + {D}IŠTAR GAŠAN-YA "Ištar, my lady" (mostly restored) ("[ואותן לאשתר, גבירתי]"); `arkammanalliu[š?` – arkammanalli- "tribute-bearing", acc. pl. ("מעלות־מס").
 
@@ -1710,7 +1710,7 @@
 - **פירוק:** `nu=šmaš` – nu + -šmaš "to them" ("להם"); `{D}IŠTAR GAŠAN-YA` – Ištar (goddess) + GAŠAN "lady" + -YA "my" ("אשתר, גבירתי"); `Ù-at` – Ù- (tešḫaniya-) "appear in a dream", pret. 3sg ("הופיעה … בחלום").
 
 ### 292
-`innara=wa67=šmaš dariyanteš`
+`innara=wa=šmaš dariyanteš`
 > "*לשווא* עייפים אתם;
 - **פירוק:** `innara=wa=šmaš` – innara "vigorously, of one's own accord" + -wa (quotative) + -šmaš "you (pl.)" ("לשווא … אתם"); `dariyanteš` – dariyant- "tired", nom. pl. ("עייפים").
 - **תרגומים:** HPM: "Allein (wart) ihr machtlos (wörtl. erschöpft)" ("לבדכם הייתם חסרי כוח"); הצעה אחרת בהערתו: "עמלתם, ולשווא".
@@ -2054,7 +2054,7 @@
 - **פירוק:** `[a]mmuqqa` – uk "I" + -a "too" ("אני"); `kuit` – kui- "what", acc. n. ("מה ש"); `ḫarkun` – ḫar(k)- "hold, have", pret. 1sg ("החזקתי").
 
 ### 353
-`apadda78=ya parā piḫḫun`
+`apadda=ya parā piḫḫun`
 > גם את זה מסרתי,
 - **פירוק:** `apadda=ya` – apadda- "that" + -ya "too" ("גם את זה"); `parā piḫḫun` – parā "forth" + pai- "give", pret. 1sg ("מסרתי").
 

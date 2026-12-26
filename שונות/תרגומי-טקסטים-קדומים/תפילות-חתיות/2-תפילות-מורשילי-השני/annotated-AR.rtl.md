@@ -129,7 +129,7 @@
 - **פירוק:** `namma=ma=at=ta` – namma "further" + =ma + =at "it" + =ta "to you" ("ואילו עוד – לך"); `UL kuwapi]kki` ("[בשום מקום לא]"); `ēšzi` ("ישנו").
 
 ### 1:22
-`[ … KÙ.BABBAR.G]I41 NA4{ḪI.A} INA KUR {URU}KÙ.BABBAR-ti=pat [ … ]`
+`[ … KÙ.BABBAR.G]I4 NA4{ḪI.A} INA KUR {URU}KÙ.BABBAR-ti=pat [ … ]`
 > […] [כסף, זהב], אבנים – רק בארץ חַתִּי […]
 - **פירוק:** `KÙ.BABBAR.G]I` – "silver, gold" (41 is HPM's footnote) ("[כסף, זהב]"); `NA4{ḪI.A}` – "stones" ("אבנים"); `INA KUR {URU}KÙ.BABBAR-ti=pat` – "only in the land of Ḫatti" ("רק בארץ חַתִּי"; =pat, AA 1:3 `רק`).
 

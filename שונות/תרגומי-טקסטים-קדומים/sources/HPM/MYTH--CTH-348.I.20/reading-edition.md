@@ -19,10 +19,10 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **5** `[ ... u]ttar ištama-[ _ ]`
   - A 4': `[ ... u]t-tar iš-⸢ta-ma⸣-[ _ ]`
 **6** `[k]uwattar? liḫi? [ ... ]`
-  - A 4': `[k]u-wa-at-tar li?-ḫi?1 (Rasur) [ ... ]`
+  - A 4': `[k]u-wa-at-tar li?-ḫi? (Rasur) [ ... ]`
 **7** `[ ... ] GE6-i KI-pi kattanda pēter`
   - A 5': `[ ... G]E6-i KI-pí kat-ta-an-da pé-e-te-er`
-  - B2 5': `[ ... ] GE6-i KI-pí kat-ta-[an-da ... ]`
+  - B 5': `[ ... ] GE6-i KI-pí kat-ta-[an-da ... ]`
 **8** `nu=z[a ... ]`
   - A 5': `nu-z[a ... ]`
   - B 5': `[ ... ] [ ... ]`
@@ -50,7 +50,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **16** `[ ... DINGIR{M]}EŠ-aš addaš`
   - A 12': `[ ... ] [DINGIR{M]}EŠ-aš ad-da-aš`
 **17** `kuwapi=za ēšta ma-[ ... ]`
-  - A 13': `ku-wa-pí-za e-eš-ta ma-x[3 _ ]x[ ... ]`
+  - A 13': `ku-wa-pí-za e-eš-ta ma-x[ _ ]x[ ... ]`
 **18** `[kw]iš=aš KÚR-aš`
   - A 14': `[ku]-⸢i⸣-ša-aš (Rasur) KÚR-aš ¬¬¬`
 

@@ -41,7 +41,7 @@
 [
 "A",
 "2'",
-"[ ... ]x-kán ú-e-e[ḫ?1- ... ]"
+"[ ... ]x-kán ú-e-e[ḫ?- ... ]"
 ]
 ],
 "tr": "[ ... ] wen[d?- ... ]",
@@ -92,7 +92,7 @@
 "[ ... a]r?-ḫa me-er-x[ ... ]"
 ]
 ],
-"tr": "[ ... ] verschwind[-?1 ... ]",
+"tr": "[ ... ] verschwind[-? ... ]",
 "trlang": "DE"
 },
 {
@@ -119,6 +119,7 @@
 ],
 "notes": {
 "§ 1':1": "-iz- nach Kollation am Foto unwahrscheinlich.",
+"§ 1':T1": "Vgl. CHD L-N 293ff. s.v. merr-, mirr-, mar-.",
 "T1": "Vgl. CHD L-N 293ff. s.v. merr-, mirr-, mar-."
 }
 }

@@ -290,7 +290,7 @@
 [
 "A",
 "Vs. I 1",
-"[ma-a-an-za LUGAL -uš É.GAL-LAM ku-wa-pí-ik-ki]1 ú-e-te-ez-zi"
+"[ma-a-an-za LUGAL -uš É.GAL-LAM ku-wa-pí-ik-ki] ú-e-te-ez-zi"
 ]
 ],
 "tr": "[Wenn sich der König irgendwo einen Palast] baut,",
@@ -322,7 +322,7 @@
 [
 "A",
 "Vs. I 3",
-"[nu ki-i ud-da-a-ar me-mi-ya-an-zi]2"
+"[nu ki-i ud-da-a-ar me-mi-ya-an-zi]"
 ]
 ],
 "tr": "[spricht man diese Worte:]",
@@ -357,7 +357,7 @@
 "[a-pe-e-da-ni {D}UTU-un {D}]IM-an-na a-a-ra-i-e-er ¬¬¬"
 ]
 ],
-"tr": "hat man [den Sonnengott] und den Wettergott befragt.1“",
+"tr": "hat man [den Sonnengott] und den Wettergott befragt.“",
 "trlang": "DE"
 },
 {
@@ -514,7 +514,7 @@
 [
 "A",
 "Vs. I 12",
-"ga3-a-i-na-aš-mi-iš le-e4 ki-iš-ta"
+"ga-a-i-na-aš-mi-iš le-e ki-iš-ta"
 ],
 [
 "C1",
@@ -729,7 +729,7 @@
 [
 "B",
 "Vs. 1'",
-"5LUGA[L-e-mu … ]"
+"LUGA[L-e-mu … ]"
 ],
 [
 "C1",
@@ -914,7 +914,7 @@
 "ḫé-e-a-u-e-eš-ma-aš ša-a[l-la-nu-uš-kir ] ša-al-la-nu-uš-kir x[ … ] ša-al-la-nu-uš-k[i-ir] ¬¬¬"
 ]
 ],
-"tr": "welche die Regengüsse stark (und) groß gemacht haben.2",
+"tr": "welche die Regengüsse stark (und) groß gemacht haben.",
 "trlang": "DE"
 },
 {
@@ -958,7 +958,7 @@
 "n": "35",
 "sec": "§9",
 "hl": "",
-"master": "UG.TUR-aš=(š)maš6 kattan šeškit",
+"master": "UG.TUR-aš=(š)maš kattan šeškit",
 "words": [],
 "mss": [
 [
@@ -999,7 +999,7 @@
 "nu-uš-ma-aš-za {D}U ad-da-aš-mi-iš pa-ra-a i-da-a-lu zi-ik-ki-it ¬¬¬"
 ]
 ],
-"tr": "Der Wettergott, mein Vater, legte Böses zu euch.“3",
+"tr": "Der Wettergott, mein Vater, legte Böses zu euch.“",
 "trlang": "DE"
 },
 {
@@ -1047,7 +1047,7 @@
 "ki-nu-na-aš-ma-aš-za LUGAL-uš l[a-ba-a]r-na-aš ú-la-nu-un"
 ]
 ],
-"tr": "Jetzt habe ich, der König Labarna, mich mit euch verbündet4",
+"tr": "Jetzt habe ich, der König Labarna, mich mit euch verbündet",
 "trlang": "DE"
 },
 {
@@ -1182,7 +1182,7 @@
 "n": "49",
 "sec": "§12",
 "hl": "",
-"master": "{D}U-a=šmaš LUGAL-i maniaḫta7",
+"master": "{D}U-a=šmaš LUGAL-i maniaḫta",
 "words": [],
 "mss": [
 [
@@ -1207,7 +1207,7 @@
 "nu-uš-ma-aš-ša-an ša-ra-a KIN-ti ti-an-zi"
 ]
 ],
-"tr": "Man wird auf euch die Regalia stellen.5",
+"tr": "Man wird auf euch die Regalia stellen.",
 "trlang": "DE"
 },
 {
@@ -1230,7 +1230,7 @@
 "n": "52",
 "sec": "§12",
 "hl": "",
-"master": "nu=šmaš=an šarā ḫūkkiškanzi8",
+"master": "nu=šmaš=an šarā ḫūkkiškanzi",
 "words": [],
 "mss": [
 [
@@ -1239,7 +1239,7 @@
 "nu-uš-ma-ša-an ša-ra-a ḫu-u-uk-ki-<iš>-kán-zi ¬¬¬"
 ]
 ],
-"tr": "und über euch6 wird man beschwören.“",
+"tr": "und über euch wird man beschwören.“",
 "trlang": "DE"
 },
 {
@@ -1252,7 +1252,7 @@
 [
 "A",
 "Vs. I 43",
-"ku-it-ma-aš-<ma-aš>-kán kar-di-eš-mi!9 an-da"
+"ku-it-ma-aš-<ma-aš>-kán kar-di-eš-mi! an-da"
 ]
 ],
 "tr": "„Was aber in eurem Inneren (ist),",
@@ -1316,7 +1316,7 @@
 [
 "A",
 "Vs. I 44",
-"ták-ku i-da-a-lu-uš x10-u-e-eš"
+"ták-ku i-da-a-lu-uš x-u-e-eš"
 ]
 ],
 "tr": "Wenn es das böse [x] (ist),",
@@ -1415,7 +1415,7 @@
 "na-at-kán ša-ra-a [š]a-a-aḫ-te-en"
 ]
 ],
-"tr": "[f]egt es/sie aus!7",
+"tr": "[f]egt es/sie aus!",
 "trlang": "DE"
 },
 {
@@ -1444,7 +1444,7 @@
 [
 "A",
 "Vs. I 48",
-"LUGAL-uš la-ba-ar-na-aš kar-di-iš-mi AN.NA AN.BAR-ya x x 11 ¬¬¬"
+"LUGAL-uš la-ba-ar-na-aš kar-di-iš-mi AN.NA AN.BAR-ya x x ¬¬¬"
 ],
 [
 "F",
@@ -1452,7 +1452,7 @@
 "[ … t]a?-ba-ar-na-as kar-d[i-iš-mi] [ … ]-ḫa-i ¬¬¬"
 ]
 ],
-"tr": "[schütt]et in euer Herz Zinn und Eisen!“8",
+"tr": "[schütt]et in euer Herz Zinn und Eisen!“",
 "trlang": "DE"
 },
 {
@@ -1583,7 +1583,7 @@
 "ku-i-e-eš [ … ]"
 ]
 ],
-"tr": "wer dort ist (Pl.)!“9",
+"tr": "wer dort ist (Pl.)!“",
 "trlang": "DE"
 },
 {
@@ -1653,15 +1653,15 @@
 [
 "C5",
 "3'",
-"[ … {D}I]š-tu-uš!-ta-ia-aš12 ⸢{D}⸣[ … ] [ … ] ka-ru-ú-i-li-eš [ … ] [ḫa-a-li-a]n-te-eš a-ša-⸢an⸣-[zi] ¬¬¬"
+"[ … {D}I]š-tu-uš!-ta-ia-aš ⸢{D}⸣[ … ] [ … ] ka-ru-ú-i-li-eš [ … ] [ḫa-a-li-a]n-te-eš a-ša-⸢an⸣-[zi] ¬¬¬"
 ],
 [
 "F",
 "8'",
-"[ … -]x-aš ka-ru-ú[- … ] [ … a-š]a-an-zi13 ¬¬¬"
+"[ … -]x-aš ka-ru-ú[- … ] [ … a-š]a-an-zi ¬¬¬"
 ]
 ],
-"tr": "Išduštaya (und) Papaya, die unteren, uralten, weiblichen10 Götter knien dort.“",
+"tr": "Išduštaya (und) Papaya, die unteren, uralten, weiblichen Götter knien dort.“",
 "trlang": "DE"
 },
 {
@@ -1756,7 +1756,7 @@
 "{GIŠ}ḫu-u-šu-uš šu-u-wa-du-uš ḫar-kán-zi ¬¬¬"
 ]
 ],
-"tr": "(und) sie halten volle Spindeln.“11",
+"tr": "(und) sie halten volle Spindeln.“",
 "trlang": "DE"
 },
 {
@@ -1793,7 +1793,7 @@
 "[ … ] x [ … Ú-UL du-u]q-⸢qa-a⸣-ri ¬¬¬"
 ]
 ],
-"tr": "Und die Kürze der Jahre12 (und) ihre Anzahl ist nicht offensichtlich.“",
+"tr": "Und die Kürze der Jahre (und) ihre Anzahl ist nicht offensichtlich.“",
 "trlang": "DE"
 },
 {
@@ -1835,7 +1835,7 @@
 "[ḫu-it-]⸢ti-wa⸣ [ _ _ _ DUMU.DUMU{ME]}Š-ŠU LUGAL-aš ⸢pár-na⸣ lu-ut-⸢ti-ya⸣ ¬¬¬"
 ]
 ],
-"tr": "„Und zieh ferner seine Enkel an ein Fenster des Hauses des Königs!“13",
+"tr": "„Und zieh ferner seine Enkel an ein Fenster des Hauses des Königs!“",
 "trlang": "DE"
 },
 {
@@ -1895,7 +1895,7 @@
 [
 "C2",
 "Vs. II 6'",
-"nu {GIŠ}PÈŠ!14 šu-uḫ-ḫa-a-i"
+"nu {GIŠ}PÈŠ! šu-uḫ-ḫa-a-i"
 ]
 ],
 "tr": "und schüttet Feigen hin.",
@@ -1940,7 +1940,7 @@
 "[ _ _ _ ḪÁ]D.DU.A {GIŠ}ḫa-ši-ig-ga-ya šu-uḫ-ḫa-a-i"
 ]
 ],
-"tr": "und schüttet Rosinen und ḫašigga hin.14",
+"tr": "und schüttet Rosinen und ḫašigga hin.",
 "trlang": "DE"
 },
 {
@@ -2084,7 +2084,7 @@
 [
 "C2",
 "Vs. II 13'",
-"an-tu-uḫ-ša15-aš [ … ] x x [ … ]"
+"an-tu-uḫ-ša-aš [ … ] x x [ … ]"
 ]
 ],
 "tr": "nehmt die bösen Worte eines Menschen,",
@@ -2180,7 +2180,7 @@
 [
 "A",
 "Vs. II 24",
-"{⸢ḪUR.SAG⸣}Pé-en-ta-ya-aš pé-e-di!16-it-ti e-eš"
+"{⸢ḪUR.SAG⸣}Pé-en-ta-ya-aš pé-e-di!-it-ti e-eš"
 ]
 ],
 "tr": "„Berg Pentaya, sei an deinem Platz!",
@@ -2199,7 +2199,7 @@
 "⸢GAL-in⸣-za ⸢le⸣-e kar-ap-ši"
 ]
 ],
-"tr": "Den Großen15 sollst du nicht vertreiben!16",
+"tr": "Den Großen sollst du nicht vertreiben!",
 "trlang": "DE"
 },
 {
@@ -2279,7 +2279,7 @@
 "[GA]L{ḪI.A}-za le-e kar-ap-te-ni ¬¬¬"
 ]
 ],
-"tr": "die Großen vertreibt nicht!“17",
+"tr": "die Großen vertreibt nicht!“",
 "trlang": "DE"
 },
 {
@@ -2292,7 +2292,7 @@
 [
 "A",
 "Vs. II 30",
-"[ _ _ _ ]x17 LUGAL-uš ḪUR.SAG-i pa-iz-zi"
+"[ _ _ _ ]x LUGAL-uš ḪUR.SAG-i pa-iz-zi"
 ]
 ],
 "tr": "[ … ] der König geht ins Gebirge",
@@ -2311,7 +2311,7 @@
 "GAL-in {D}UTU-un kar-ap-zi"
 ]
 ],
-"tr": "und hebt die große Sonnengöttin hoch18",
+"tr": "und hebt die große Sonnengöttin hoch",
 "trlang": "DE"
 },
 {
@@ -2359,7 +2359,7 @@
 "[LUGAL-i-wa-k]án ka-a-aš ka-a-aš iš-tar-ni-in-ga-in EGIR-pa da-a-aš ¬¬¬"
 ]
 ],
-"tr": "„[Dem König] nahm dieser (und) dieser die Krankheit weg.“19",
+"tr": "„[Dem König] nahm dieser (und) dieser die Krankheit weg.“",
 "trlang": "DE"
 },
 {
@@ -2372,7 +2372,7 @@
 [
 "A",
 "Vs. II 33",
-"[ša-a-u-w]a-ar18 EGIR-pa da-a-aš"
+"[ša-a-u-w]a-ar EGIR-pa da-a-aš"
 ]
 ],
 "tr": "„[Gro]ll nahm er zurück,",
@@ -2583,7 +2583,7 @@
 "ki-nu-pí-ma-aš-ša-an an-da ŠA UR.MAḪ ši-e-ša-i pár-ša-na-aš {UZU}ši-ša-i šu-mu-ma-aḫ"
 ]
 ],
-"tr": "„In dem kinupi-Gefäß schichte die Pranke? eines Löwen und die Pranke? eines Leoparden aufeinander20",
+"tr": "„In dem kinupi-Gefäß schichte die Pranke? eines Löwen und die Pranke? eines Leoparden aufeinander",
 "trlang": "DE"
 },
 {
@@ -2663,7 +2663,7 @@
 "nu LUGAL-wa-aš ZI-aš kar-di-iš-ši-ya ta-ru-up-ta-ru ¬¬¬"
 ]
 ],
-"tr": "Die Seele des Königs soll mit seinem Herzen verflochten sein!“21",
+"tr": "Die Seele des Königs soll mit seinem Herzen verflochten sein!“",
 "trlang": "DE"
 },
 {
@@ -2708,7 +2708,7 @@
 [
 "A",
 "Vs. II 48",
-"nu {D}UTU-uš {D}U-aš-ša ud-ne-e EGIR-pa LUGAL-i ma-ni-aḫ-ḫi!19-<ir>"
+"nu {D}UTU-uš {D}U-aš-ša ud-ne-e EGIR-pa LUGAL-i ma-ni-aḫ-ḫi!-<ir>"
 ]
 ],
 "tr": "Sonnengott und Wettergott händigten dem König das Land wieder aus.",
@@ -2724,7 +2724,7 @@
 [
 "A",
 "Vs. II 50",
-"MU{ḪI.A}-aš-ši EGIR-<pa>20 ne-wa-aḫ-ḫi-ir"
+"MU{ḪI.A}-aš-ši EGIR-<pa> ne-wa-aḫ-ḫi-ir"
 ]
 ],
 "tr": "Sie erneuerten ihm wieder Jahre,",
@@ -2839,7 +2839,7 @@
 "x x x[ _ _ _ _ _ _ ] ḫa-a-šu"
 ]
 ],
-"tr": "[ … ] soll er öffnen!22",
+"tr": "[ … ] soll er öffnen!",
 "trlang": "DE"
 },
 {
@@ -2903,7 +2903,7 @@
 "nu-za-kán LUGAL-un du-uš-ke-eš-kán-zi"
 ]
 ],
-"tr": "Sie erfreuen sich am König23",
+"tr": "Sie erfreuen sich am König",
 "trlang": "DE"
 },
 {
@@ -2916,10 +2916,10 @@
 [
 "A",
 "Rs. III 5",
-"na-an-za-an-kán pal-ku-i-ya-an-ta21 ¬¬¬"
+"na-an-za-an-kán pal-ku-i-ya-an-ta ¬¬¬"
 ]
 ],
-"tr": "und ihn schätzen24 sie.",
+"tr": "und ihn schätzen sie.",
 "trlang": "DE"
 },
 {
@@ -2951,7 +2951,7 @@
 "na-an da-a-an ma-ya-an-da-aḫ-ḫi-ir"
 ]
 ],
-"tr": "Sie verjüngten ihn.25",
+"tr": "Sie verjüngten ihn.",
 "trlang": "DE"
 },
 {
@@ -3096,12 +3096,12 @@
 [
 "A",
 "Rs. III 14",
-"nu ku-iš {LÚ}NAGAR GIŠ-ṢÍ22 ḪUR.SAG23 {GIŠ}in-na-aš-ša-aš kar-šu-u-wa-an-zi pa-iz-zi"
+"nu ku-iš {LÚ}NAGAR GIŠ-ṢÍ ḪUR.SAG {GIŠ}in-na-aš-ša-aš kar-šu-u-wa-an-zi pa-iz-zi"
 ],
 [
 "C3",
 "5'",
-"nu ku-iš {LÚ}NAGAR G[IŠ-ṢÍ] [ _ _ {GIŠ}in-na-]aš!-ša!-aš!24 kar-šu-wa-an!-z[i]25 [ _ _ _ ]"
+"nu ku-iš {LÚ}NAGAR G[IŠ-ṢÍ] [ _ _ {GIŠ}in-na-]aš!-ša!-aš! kar-šu-wa-an!-z[i] [ _ _ _ ]"
 ]
 ],
 "tr": "nimmt der Zimmermann, welcher geht, um in den Bergen Holz (und) innašša-Holz zu schlagen,",
@@ -3143,7 +3143,7 @@
 [
 "C3",
 "10'",
-"[ _ _ _ _ _ {GI]}Šiš-ke!26-eš-na-aš {GIŠ}i[š-pa-ru-uz-zi] [kar-šu-u-wa-an-z]i pa-iz-zi27"
+"[ _ _ _ _ _ {GI]}Šiš-ke!-eš-na-aš {GIŠ}i[š-pa-ru-uz-zi] [kar-šu-u-wa-an-z]i pa-iz-zi"
 ]
 ],
 "tr": "Wenn der Zimmermann geht, um išḫiššana- und išparuzzi-Holz zu schlagen,",
@@ -3167,7 +3167,7 @@
 "[ _ _ _ _ ] ⸢É⸣.GAL-LIM 3 UDU{ḪI.A} ⸢3⸣ D[UG _ ] [ _ _ mar-nu-wa-a]n? 10 {NINDA}⸢wa⸣-g[e-eš-šar … ]"
 ]
 ],
-"tr": "nimmt er aus dem Palast 20 Zahnbrote und 50 Soldatenbrote.26",
+"tr": "nimmt er aus dem Palast 20 Zahnbrote und 50 Soldatenbrote.",
 "trlang": "DE"
 },
 {
@@ -3217,7 +3217,7 @@
 [
 "C2",
 "Rs. III 1'",
-"[ … ] {URU}A[-ri-in-na ] 28[ … ] ¬¬¬"
+"[ … ] {URU}A[-ri-in-na ] [ … ] ¬¬¬"
 ]
 ],
 "tr": "Den Stier opfert man dem Wettergott, die Kuh aber opfert man der Sonnengöttin von Arinna.",
@@ -3238,7 +3238,7 @@
 [
 "C2",
 "Rs. III 3'",
-"29 [ … k]u-e-da-ni[ … ] [ … ] x"
+"[ … k]u-e-da-ni[ … ] [ … ] x"
 ]
 ],
 "tr": "Die Schafe aber: jedes opfert man jedem Gott.",
@@ -3317,7 +3317,7 @@
 [
 "A",
 "Rs. III 29",
-"ma-a-an-za-⸢kán?⸣30 {LÚ.MEŠ}KISAL.LUḪ É{MEŠ} GIBIL ḫa-ni-eš-šu-u-wa-an-zi ap-pa-an-zi"
+"ma-a-an-za-⸢kán?⸣ {LÚ.MEŠ}KISAL.LUḪ É{MEŠ} GIBIL ḫa-ni-eš-šu-u-wa-an-zi ap-pa-an-zi"
 ]
 ],
 "tr": "Wenn die Vorhofreiniger beginnen, neue Häuser zu verputzen,",
@@ -3517,7 +3517,7 @@
 "[nu-wa-r]a-⸢an ku-un-na-ni⸣-i[t _ _ _ _ _ ]"
 ]
 ],
-"tr": "Sie haben ihn mit Kupfer(perlen) besprengt.27",
+"tr": "Sie haben ihn mit Kupfer(perlen) besprengt.",
 "trlang": "DE"
 },
 {
@@ -3538,7 +3538,7 @@
 "[n]a-an ḫa-pal-ki-it š[a-an-ḫi-ir]"
 ]
 ],
-"tr": "Sie haben ihn mit Eisen abgew[is]cht.28",
+"tr": "Sie haben ihn mit Eisen abgew[is]cht.",
 "trlang": "DE"
 },
 {
@@ -3580,7 +3580,7 @@
 "[nu-u]š-ša-an pé-e-ri pé-e-r[a-an _ _ _ _ ] [LUGA]L-⸢uš⸣ ⸢MUNUS⸣.LUGAL-aš-ša DAM{ME[}Š _ _ _ _ _ _ _ ] [ … ]⸢e⸣-ša-an-⸢ta⸣-ti"
 ]
 ],
-"tr": "Die Herren des Hauses – König und Königin, Zweitfrauen – setzen sich.29",
+"tr": "Die Herren des Hauses – König und Königin, Zweitfrauen – setzen sich.",
 "trlang": "DE"
 },
 {
@@ -3601,7 +3601,7 @@
 "⸢ne⸣-[za-kán … ] ¬¬¬"
 ]
 ],
-"tr": "Und sie bewegen sich wie šaša-Tiere.30",
+"tr": "Und sie bewegen sich wie šaša-Tiere.",
 "trlang": "DE"
 },
 {
@@ -3664,7 +3664,7 @@
 "[kat-t]i-⸢iš⸣-š[i-ma … ]"
 ]
 ],
-"tr": "neben ihnen aber liegt šaḫuwan.31",
+"tr": "neben ihnen aber liegt šaḫuwan.",
 "trlang": "DE"
 },
 {
@@ -3831,7 +3831,7 @@
 "[ … ]x-x-ma-aš-ta a-a[š-šu] ¬¬¬"
 ]
 ],
-"tr": "„Die[s da ist g]ut [für mich]!“32",
+"tr": "„Die[s da ist g]ut [für mich]!“",
 "trlang": "DE"
 },
 {
@@ -3857,7 +3857,7 @@
 "[ … ]x-x-e-eš a-ša-an-d[u]"
 ]
 ],
-"tr": "Und der König33 und die Königin [ … ] sollen [ … ] der Götter sein!",
+"tr": "Und der König und die Königin [ … ] sollen [ … ] der Götter sein!",
 "trlang": "DE"
 },
 {
@@ -3870,7 +3870,7 @@
 [
 "A",
 "Rs. III 53",
-"[ _ _ ] x31 [ … ] ¬¬¬ (Kolumnenende)"
+"[ _ _ ] x [ … ] ¬¬¬ (Kolumnenende)"
 ],
 [
 "C4",
@@ -3883,7 +3883,7 @@
 "[ … -]x-x-aš-ma-aš-ta a-aš-š[u] ¬¬¬"
 ]
 ],
-"tr": "Die Söhne des Königs [ … ]34",
+"tr": "Die Söhne des Königs [ … ]",
 "trlang": "DE"
 },
 {
@@ -3909,7 +3909,7 @@
 "[ … ḫ]a-an-za-aš-še-eš [ … ḫa-l]i-iḫ-li-ya-an-da-ru ¬¬¬"
 ]
 ],
-"tr": "Sie knien am Herd nieder.35",
+"tr": "Sie knien am Herd nieder.",
 "trlang": "DE"
 },
 {
@@ -3972,7 +3972,7 @@
 "[ … ] KI.MIN ¬¬¬"
 ]
 ],
-"tr": "„Dies da ist gut für mich!“36",
+"tr": "„Dies da ist gut für mich!“",
 "trlang": "DE"
 },
 {
@@ -4014,7 +4014,7 @@
 "[ … wa-ak]-šur Ì.ŠAḪ [ … ] [ … ] 1 EM-⸢ṢÚ⸣ [ … ] [ … ] x PA DI[M4 … ] [ … {G]}IŠle-⸢e⸣-[ti … ] [ … KU]Š.GU4 [ … ] [ … ]x-i?-x [ … ]"
 ]
 ],
-"tr": "1 wakšur Schaffett, 1 wakšur Honig, 1 Käse, 1 Lab, weiße Wolle, schwarze Wolle, 1 ŠADU Bierwürze37, 1 ŠADU Malz, Nüsse, Rosinen, leti-Holz, šuwaitar-Holz, Rinderfell, Salz, soviel wie im Herd angerichtet werd(en kann).38",
+"tr": "1 wakšur Schaffett, 1 wakšur Honig, 1 Käse, 1 Lab, weiße Wolle, schwarze Wolle, 1 ŠADU Bierwürze, 1 ŠADU Malz, Nüsse, Rosinen, leti-Holz, šuwaitar-Holz, Rinderfell, Salz, soviel wie im Herd angerichtet werd(en kann).",
 "trlang": "DE"
 },
 {
@@ -4093,7 +4093,7 @@
 "ar-li-p[a … ] ¬¬¬"
 ]
 ],
-"tr": "so soll(en) auch des Königs Worte ebenso arlipa stehen!“39",
+"tr": "so soll(en) auch des Königs Worte ebenso arlipa stehen!“",
 "trlang": "DE"
 },
 {
@@ -4172,7 +4172,7 @@
 "kat-ta šu-u-x[ … ] ši-ya-an[-du] ¬¬¬"
 ]
 ],
-"tr": "so sollen auch König und Königin die Wurzeln nach unten und die Reben nach oben! treiben.“40",
+"tr": "so sollen auch König und Königin die Wurzeln nach unten und die Reben nach oben! treiben.“",
 "trlang": "DE"
 },
 {
@@ -4195,7 +4195,7 @@
 [
 "D3",
 "Rs. 2'",
-"32 {GIŠ}e-ya-a-a[n … ]"
+"{GIŠ}e-ya-a-a[n … ]"
 ]
 ],
 "tr": "Man stellt einen eya-Baum auf.",
@@ -4240,7 +4240,7 @@
 "⸢ki⸣-i {GIŠ}e-[ya-a-an … ] i-ya-at-ni-[ya-an]"
 ]
 ],
-"tr": "„Wie der41 eya-Baum immer wachsend (ist)",
+"tr": "„Wie der eya-Baum immer wachsend (ist)",
 "trlang": "DE"
 },
 {
@@ -4279,7 +4279,7 @@
 [
 "A",
 "Rs. IV 19",
-"LUGAL-ša MUNUS.LUGAL-ša QA-TAM-MA i-ya-at-ni-an-te-eš a-ša-an-du33"
+"LUGAL-ša MUNUS.LUGAL-ša QA-TAM-MA i-ya-at-ni-an-te-eš a-ša-an-du"
 ],
 [
 "C1",
@@ -4318,7 +4318,7 @@
 "ud-[da-a-ar- … ] ¬¬¬ IŠ-TU DUMU.NITA{MEŠ}-ya [ … ] QA-TAM-MA i-ya-x[ … ] ¬¬¬"
 ]
 ],
-"tr": "und ihre Worte sollen ebenso beständig sein.“42",
+"tr": "und ihre Worte sollen ebenso beständig sein.“",
 "trlang": "DE"
 },
 {
@@ -4381,7 +4381,7 @@
 "pa-ra-a pa-ra-a ar-x[ … ]"
 ]
 ],
-"tr": "„Wie man diese (Text D3 add.: mehr und mehr43) pflegt,",
+"tr": "„Wie man diese (Text D3 add.: mehr und mehr) pflegt,",
 "trlang": "DE"
 },
 {
@@ -4402,7 +4402,7 @@
 "[ … ] ḫa-a-aš-še-eš ḫa-a-an-za-aš-š[e-eš … ] a-ar-ša-aš-kán-d[u] ¬¬¬"
 ]
 ],
-"tr": "so sollen auch Enkel (und) Urenkel den König und die Königin ebenso pflegen.“44",
+"tr": "so sollen auch Enkel (und) Urenkel den König und die Königin ebenso pflegen.“",
 "trlang": "DE"
 },
 {
@@ -4420,10 +4420,10 @@
 [
 "D3",
 "Rs. 15'",
-"nam-ma {GIŠ}KAK{ḪI.A}34 x[ … ] ⸢A-NA GUNNI⸣ [ … ]"
+"nam-ma {GIŠ}KAK{ḪI.A} x[ … ] ⸢A-NA GUNNI⸣ [ … ]"
 ]
 ],
-"tr": "Dies alles legt man unter den Herd.45",
+"tr": "Dies alles legt man unter den Herd.",
 "trlang": "DE"
 },
 {

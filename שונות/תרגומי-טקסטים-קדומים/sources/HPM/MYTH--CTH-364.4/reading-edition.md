@@ -27,12 +27,12 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **6** `zikk[=a=wa=za] anzel iwar wannummiyaš DUMU-aš`
   - A 5': `zi-ik-k[a4-wa-za] an-ze-el i-wa-ar wa-nu-um-mi-ya-aš DUMU-aš`
   - B 3': `[ ... ] [ ... i]-wa-ar wa-an-nu-um-mi-y[a-aš ... ]`
-**7** `[mān KÙ.BABBAR-anza=ma INIM{ḪI.A} ištamašt]a1`
+**7** `[mān KÙ.BABBAR-anza=ma INIM{ḪI.A} ištamašt]a`
   - A 6': `[ ... ]`
   - B 4': `[ ... ] [iš-ta-ma-aš-t]a`
 **8** `n=aš wīškiuwan dāiš`
   - A 7': `[n]a-aš ú-i-iš-ki-u-wa-an da-a-iš`
-  - B 5': `na-aš ú-i2-iš-ki-u-w[a-an ... ]`
+  - B 5': `na-aš ú-i-iš-ki-u-w[a-an ... ]`
 **9** `nu=kan wīškiuwanza KÙ.BABBAR-anza anda parna=šša pait`
   - A 7': `nu-kán ú-i-[iš-ki-u-wa-an-za] KÙ.BABBAR-an-za an-da pár-na-aš-ša pa-it`
   - B 6': `[nu-kán ú-i-i]š-ki-u-wa-an-za KÙ.BABBAR-an-za a[n-da ... ]`
@@ -66,7 +66,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **16** `[n=a]t AMA-YA ištamaš`
   - A 13': `[na-a]t AMA-YA iš-⸢ta⸣-ma-aš`
 **17** `kuwat[=wa=naš GUL-aḫḫi]škeši`
-  - A 13': `ku-⸢wa-at⸣-[wa-na-aš]3 [GUL-aḫ-ḫi-i]š-⸢ke⸣-ši`
+  - A 13': `ku-⸢wa-at⸣-[wa-na-aš] [GUL-aḫ-ḫi-i]š-⸢ke⸣-ši`
   - C 4': `[ ... ]`
 **18** `nu=wa=na[š=k]an? [kuwat kuwaškeši]`
   - A 14': `nu-⸢wa⸣-[n]a-[aš-kán ... ]`

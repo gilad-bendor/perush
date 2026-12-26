@@ -18,3 +18,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A 3': `[A-NA {d}l]e-el-wa-ni SISKUR [ … ]`
 **5** `[ … ]`
   - A 4': `[ … ]-x`
+  - ? : `Text bricht ab.`

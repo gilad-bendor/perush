@@ -7,20 +7,20 @@ Licence: CC BY-SA 4.0.
 ## §1
 
 **1** Folgendermaßen (spricht) Ašḫella, der Mann aus Ḫapalla:
-**2** Wenn im Lande oder im Inneren des Feldlagers eine Seuche ausbricht1,
+**2** Wenn im Lande oder im Inneren des Feldlagers eine Seuche ausbricht,
 **3** dann führe ich dieses Ritual aus:
 
 ## §2
 
-**4** Und dieses nehme ich2:
+**4** Und dieses nehme ich:
 **5** Wenn der Tag zur Nachtzeit wird,
 **6** welche Herren des Feldlagers auch immer alle (da sind),
 **7** jeder (von ihnen) stellt einen Widder bereit.
 **8** Ob die Widder aber hell oder dunkel (sind),
 **9** spielt keine Rolle.
-**10** Einen Faden weiße Wolle, rote Wolle, gelbgrüne Wolle füge ich ineinander,3
-**11** und er4 flicht sie zu einem (Faden) zusammen.
-**12** Dann füge ich 1 Perle?, 15 Ring (aus) Eisen und aus Blei zusammen
+**10** Einen Faden weiße Wolle, rote Wolle, gelbgrüne Wolle füge ich ineinander,
+**11** und er flicht sie zu einem (Faden) zusammen.
+**12** Dann füge ich 1 Perle?, 1 Ring (aus) Eisen und aus Blei zusammen
 **13** und binde es den Widdern um ihren Nacken und ihre Hörner.
 **14** Sie binden sie in der Nacht vor den Zelten an
 **15** und sprechen dabei folgendermaßen:
@@ -33,7 +33,7 @@ Licence: CC BY-SA 4.0.
 
 **20** Am nächsten Morgen aber treibe ich sie aufs (freie) Feld.
 **21** Zu jedem Widder bringen sie 1 Kanne, ein Dickbrot (und) 1 Becher aus gebranntem Ton.
-**22** Vor das Zelt des Königs aber setzt er6 eine geschmückte Frau;
+**22** Vor das Zelt des Königs aber setzt er eine geschmückte Frau;
 **23** 1 ḫuppar-Gefäß Bier (und) 3 Dickbrote stellt er neben die Frau.
 
 ## §4
@@ -42,18 +42,18 @@ Licence: CC BY-SA 4.0.
 **25** und sprechen folgendermaßen dabei:
 **26** „Welche Gottheit diese Seuche (auch) verursacht hat,
 **27** jetzt stehen die Widder hier (bereit).
-**28** Sie sind an Innereien, Herz und Glied7 sehr fett.
-**29** Ihr (der Gottheit) soll das Fleisch8 der Menschheit abermals verhasst sein!
+**28** Sie sind an Innereien, Herz und Glied sehr fett.
+**29** Ihr (der Gottheit) soll das Fleisch der Menschheit abermals verhasst sein!
 **30** Du sollst dich mit diesen Widdern zufrieden geben!“
 **31** Die Herren des Feldlagers verneigen sich hinter den Widdern,
-**32** auch (hinter) dem König (und) hinter der geschmückten Frau verneigen sie sich9.
+**32** auch (hinter) dem König (und) hinter der geschmückten Frau verneigen sie sich.
 
 ## §5
 
 **33** Dann schafft man die Widder, die Frau, das Dickbrot und das Bier mitten durch das Feldlager weg.
 **34** Sie treiben sie auf das (freie) Feld
 **35** (und) verlassen sie dann im Grenzgebiet des Feindes,
-**36** an einem Ort, an den unsere (Leute)10 nicht gelangen.11
+**36** an einem Ort, an den unsere (Leute) nicht gelangen.
 **37** Dabei spricht man ebenso immer wieder:
 **38** „Siehe, das Übel dieses Heerlagers, das für Menschen, Rinder, Schafe, Pferde, Maultiere und für Esel darin war,
 **39** haben jetzt diese Widder und die Frau aus dem Feldlager weggebracht.
@@ -63,20 +63,20 @@ Licence: CC BY-SA 4.0.
 ## §6
 
 **42** Am zweiten Tag, wenn es hell wird, stellen gleich am Morgen 6 Widder, 6 Ziegenböcke, 12 Kannen, 12 Becher, 12 Dickbrote, 1 ḫuppar-Gefäß Bier (und) 3 kleine Dolche (aus) Bronze bereit.
-**43** Sie treiben sie (sc. die Widder und die Ziegenböcke) auf das (freie) Feld an einen weiteren12 anderen Ort,
+**43** Sie treiben sie (sc. die Widder und die Ziegenböcke) auf das (freie) Feld an einen weiteren anderen Ort,
 **44** auch all dies nehmen sie mit.
 **45** Sobald sie sie ins (freie) Feld gelangen lassen,
-**46** schlachten sie sie zu Boden13.
-**47** Sie kochen sie nature14.
+**46** schlachten sie sie zu Boden.
+**47** Sie kochen sie nature.
 **48** Sie breiten Laubwerk aus.
 **49** Fett, Dickbrote, und ein kleines Messer aus Kupfer ordnen sie nebeneinander an.
 **50** Ferner füllt man die Becher (und) die Kanne mit Bier.
 **51** Dann spri[cht] man folgendermaßen dabei:
-**52** „Nu[n] gleich beim ersten Mal … [ … ]15,
-**53** [ … ] haben wir [ … ] losgelassen.16
+**52** „Nu[n] gleich beim ersten Mal … [ … ],
+**53** [ … ] haben wir [ … ] losgelassen.
 **54** Jetzt haben wir d[ir, Gottheit,] hier vom Gegarten (und) außerdem Fleisch, Brot (und) Bier [ … ] … gegeben.
-**55** Oh Gottheit, nach Götterart [is]s (und) trink17
-**56** und dem Menschen aber überlasse nichts!“18
+**55** Oh Gottheit, nach Götterart [is]s (und) trink
+**56** und dem Menschen aber überlasse nichts!“
 **57** Sie verneigen sich tief
 **58** und gehen weg.
 **59** Solange sie die Gottheit versorgen,
@@ -88,45 +88,45 @@ Licence: CC BY-SA 4.0.
 
 **63** [Soba]ld aber sie sich von dem (Ort des) Ritual(s) wegbegeben,
 **64** streuen sie in das Wasser Salz hinein.
-**65** Sie waschen19 sich damit ihre Hände.
+**65** Sie waschen sich damit ihre Hände.
 **66** Ferner zünden sie zwei Feuerstellen an
 **67** (und) gehen mitten hindurch.
 **68** Davor bereiten sie zwei Ziegenböcke, ein ḫuppar-Gefäß Wein (und) fünf Dickbrote vor.
-**69** Er opfert20 die zwei Ziegenböcke für die Schutzgottheit der Opferzurüstung.
+**69** Er opfert die zwei Ziegenböcke für die Schutzgottheit der Opferzurüstung.
 **70** Er legt Brustfleisch, die rechte Schulter, Eingeweide, Herz (und) von dem Gegarten auf das Laubwerk.
-**71** Die Schutzgottheit der Opferzurüstung trinkt er dreimal21.
+**71** Die Schutzgottheit der Opferzurüstung trinkt er dreimal.
 **72** Sie essen
 **73** und gehen weg.
-**73a** Zweiter Tag [beendet].22
+**73a** Zweiter Tag [beendet].
 
 ## §8
 
 **74** Wenn es am dritten Tag gleich am Morgen hell wird,
-**75** treiben sie einen Ziegenbock, ein männliches Schaf23 (und) ein Schwein her
-**76** und dahinter24 bereiten sie drei dicke Brote (und) ein ḫuppar-Gefäß mit Bier vor.
-**77** Sie treiben sie (sc. den Widder, das Schaf und das Schwein) auf das (freie) Feld an einen weiteren25 anderen Ort hin26.
+**75** treiben sie einen Ziegenbock, ein männliches Schaf (und) ein Schwein her
+**76** und dahinter bereiten sie drei dicke Brote (und) ein ḫuppar-Gefäß mit Bier vor.
+**77** Sie treiben sie (sc. den Widder, das Schaf und das Schwein) auf das (freie) Feld an einen weiteren anderen Ort hin.
 **78** Sie breiten Laubwerk aus.
 **79** (und) legen die drei Brote auf das Laubwerk.
 **80** (Mit den folgenden Wörtern) opfern sie den Ziegenbock, das männliche Schaf (und) das Schwein eben jener Gottheit,
-**81** (und zwar) (der) Gottheit, die diese Seuche im Feldlager verursacht hat:27
+**81** (und zwar) (der) Gottheit, die diese Seuche im Feldlager verursacht hat:
 **82** „Jene Gottheit soll essen und trinken!
-**83** Dem Lande Ḫatti und dem Heer des (Landes) Ḫatti gegenüber soll sie friedlich sein!28
+**83** Dem Lande Ḫatti und dem Heer des (Landes) Ḫatti gegenüber soll sie friedlich sein!
 **84** Möge sie sich ihnen freundlich zuwenden!“
 **85** Dann essen (und) trinken sie
 **86** (und) gehen weg.
-**86a** Dritter Tag beendet.29
+**86a** Dritter Tag beendet.
 
 ## §9
 
 **87** Wenn es am vierten Tag hell wird, treibt man gleich am Morgen einen Stier, ein Mutterschaf, drei männliche Schafe herbei,
 **88** (und zwar) ein Mutterschaf, zu dem ein Widder noch nicht gegangen (ist);
 **89** (es gibt) auch zehn Brote, ein ḫuppar-Gefäß Bier (und) ein ḫuppar-Gefäß Wein.
-**90** Sie treiben sie (sc. den Stier, das Mutterschaf und die Schafe) auf das (freie) Feld an einen weiteren anderen Ort.30
-**91** Er opfert31 ein Rind32 dem Wettergott,
+**90** Sie treiben sie (sc. den Stier, das Mutterschaf und die Schafe) auf das (freie) Feld an einen weiteren anderen Ort.
+**91** Er opfert ein Rind dem Wettergott,
 **92** das Mutterschaf hingegen der Sonnengottheit.
 **93** Die drei Schafe aber opfern sie allen Göttern.
 **94** Sie breiten Laubwerk auf dem Boden aus.
-**95** Er legt wieder33 Brustfleisch, rechte Schulter, Eingeweide, Herz und Dickbrot (und) von dem Gegarten hin.
+**95** Er legt wieder Brustfleisch, rechte Schulter, Eingeweide, Herz und Dickbrot (und) von dem Gegarten hin.
 **96** Die Sonnengottheit des Himmels, den Wettergott und alle Götter trinken sie dreimal.
 **97** (Dann) essen sie
 **98** (und) gehen weg.
@@ -140,7 +140,7 @@ Licence: CC BY-SA 4.0.
 **103** führen sie das Ritual des kelu durch“.
 **104** Ein Ritual: Wort des Uḫḫamuwa:
 **105** „Wenn im Inneren des Landes oder der Stadt immer gestorben wird“.
-**106** Ein Ritual: Wort des Ašḫella:34
+**106** Ein Ritual: Wort des Ašḫella:
 **107** „Wenn im Inner[en] des Landes oder im Inneren des [Heerlagers] eine [Seu]che ausbricht“.
 
 ## Notes

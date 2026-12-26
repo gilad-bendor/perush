@@ -186,7 +186,9 @@ def parse_besrit(out):
         for row in re.findall(r"<tr>(.*?)</tr>", body, re.S):
             kn = re.search(r'<div\s+class="AOKolonNr">\s*([^<]*?)\s*</div>', row)
             # HPM leaves the siglum's class empty in some rows and calls the text cell "STD" in others (378.3 [28], 374 [1])
-            ex = re.search(r'<div\s+class="(?:AOExemplar)?">(.*?)</div>', row, re.S)
+            # the clause-number cell of a row without a number has an empty class too, and stands first: take the last empty cell
+            ex = re.search(r'<div\s+class="AOExemplar">(.*?)</div>', row, re.S) or \
+                next(reversed(list(re.finditer(r'<div\s+class="">(.*?)</div>', row, re.S))), None)
             tl = re.search(r'<div\s+(?:id=\'master\'\s+)?class="(?:AOTextline-\w+|STD)">(.*?)</div>', row, re.S)
             if not ex or not tl:
                 continue

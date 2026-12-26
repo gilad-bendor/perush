@@ -71,16 +71,16 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **25** `n=aš=za=kan IN[A ... ]-aš {GIŠ}ŠÚ.A-ki SIG5-anti ešat`
   - B Vs. I 14: `na-aš-za-kán I-N[A ... ]-aš {GIŠ}ŠÚ.A-ki SIG5-an-ti e-⸢ša-at⸣`
 **26** `nu=kan aruna[š {d}kumarb]in INA UD 7{KAM} IGI-anda ušket`
-  - B Vs. I 15: `nu-kán a-⸢ru-na⸣1-[aš {d}ku-mar-bi-i]n I-NA UD 7{KAM} IGI-an-da uš-ke-et ¬¬¬`
+  - B Vs. I 15: `nu-kán a-⸢ru-na⸣-[aš {d}ku-mar-bi-i]n I-NA UD 7{KAM} IGI-an-da uš-ke-et ¬¬¬`
 
 ## § 3'
 
 **27** `{d}kumarbi[š uddār] ANA {LÚ}SUKKAL-ŠU memiškiuwan da[iš]`
-  - B Vs. I 16: `{d}ku-mar-bi-i[š ... ] A-NA {LÚ}SUKKAL-ŠÚ me2-⸢mi-iš-ki-u⸣-wa-an ⸢da⸣-[iš]`
+  - B Vs. I 16: `{d}ku-mar-bi-i[š ... ] A-NA {LÚ}SUKKAL-ŠÚ me-⸢mi-iš-ki-u⸣-wa-an ⸢da⸣-[iš]`
 **28** `{d}mukišan[u {LÚ}SUKKAL-YA]`
   - B Vs. I 17: `{d}mu-ki-ša-n[u ... ]`
 **29** `[udd]ar=t[a kwe temi]`
-  - B Vs. I 17: `[ud-d]a-ar-ta3 [ ... ]`
+  - B Vs. I 17: `[ud-d]a-ar-ta [ ... ]`
 **30** `[ ... ]`
   - B Vs. I 17: `[ ... ] x x x[ ... ]x x[ ... ]`
   - B : `Vs. I bricht ab.`
@@ -110,5 +110,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **39** `[ ... ḫe]da[mmu? ... ]`
   - B Rs. IV 1'': `[ ... ḫé?]-da[m?-mu? ... ]`
 **40** `[ ... ] ⸢DUB 1{KAM}?⸣ U[L QATI]`
-  - B Rs. IV 2'': `[ ... ] ⸢DUB 1{KAM}⸣4 Ú!-U[L ... ] ¬¬¬`
+  - B Rs. IV 2'': `[ ... ] ⸢DUB 1{KAM}⸣ Ú!-U[L ... ] ¬¬¬`
   - B : `Ende von Rs. IV.`

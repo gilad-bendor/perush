@@ -277,7 +277,7 @@
 - **פירוק:** `mān=ši=aš` – "if to her it" ("אם לה"); `UL ZI-anz(a) ēšta` ("לא בנפש היה").
 
 ### 1:48
-`nu=kan apadd=aya1 ANA ZI DINGIR-LIM GAŠAN-YA anda UL kwiški šakta`
+`nu=kan apadd=aya ANA ZI DINGIR-LIM GAŠAN-YA anda UL kwiški šakta`
 > גם את זה, אֶל נפש הָאֵלָה, גבירתי, אף אחד לא ידע בפנים.
 - **פירוק:** `apadd=aya` – "that too" ("גם את זה"; the 1 is HPM's footnote); `ANA ZI DINGIR-LIM GAŠAN-YA` ("אֶל נפש הָאֵלָה, גבירתי"); `anda UL kwiški šakta` ("אף אחד לא ידע בפנים").
 
@@ -624,7 +624,7 @@
 - **הערות:** אוּרְחִי־תֶּשּׁוּבּ, המלך, ניסה לקחת מדודו את נֵרִיק ואת חַקְמִישָּׁה – וחַתּוּשִׁילִי מרד בו והדיחו (בערך 1267 לפני הספירה). הטענה מספרת את המרד כהגנה על עיר האל.
 
 ### 1:109
-`ammell=a=mu=kan {LÚ.MEŠ}aruš {LÚ.MEŠ}TAPPI-YA=[ya] šarrišker2`
+`ammell=a=mu=kan {LÚ.MEŠ}aruš {LÚ.MEŠ}TAPPI-YA=[ya] šarrišker`
 > וגם הידידים שלי וחבריי היו נפרדים ממני:
 - **פירוק:** `ammell=a=mu=kan` ("וגם … שלי … ממני"); `{LÚ.MEŠ}aruš` – ara- "friend" ("הידידים"); `{LÚ.MEŠ}TAPPI-YA=[ya]` – Akk. *tappû* "companion" ("וחבריי"); `šarrišker` – šarra- "divide, split off", iter. pret. 3pl ("היו נפרדים"; the 2 is HPM's footnote).
 - **הערות:** *šarra-* "לחצות, להיפרד" (KZ 20 `חצה` את השבועה): החברים "נחצו" ממנו – עזבו אותו.

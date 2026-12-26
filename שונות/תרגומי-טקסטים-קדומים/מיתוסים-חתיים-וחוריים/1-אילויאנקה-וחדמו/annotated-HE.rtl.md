@@ -803,7 +803,7 @@
 - **פירוק:** `MÁŠ.TUR=ma` – "kid" + =ma ("ואילו גדיים"); `SILA4=ya` – SILA₄ "lamb" + =ya ("וטלאים"); `kwin` – kui- "which", acc. ("אשר"); `peškanz]i` – ("נותנים").
 
 ### 2:14
-`nu=ššan3 kappuwauwar=pat UL`
+`nu=ššan kappuwauwar=pat UL`
 > אין להם אפילו מספר.
 - **פירוק:** `nu=ššan` – ("ו־", not rendered); `kappuwauwar=pat` – kappuwauwar "counting" + =pat "even" ("אפילו מספר"); `UL` – "not" ("אין").
 
@@ -816,8 +816,9 @@
 
 ### 2:16
 `[ ... id]ālamūš? ḫarziyaluš BIL.ZA.ZA{ḪI.A} [ ... ]`
-> […] השבלולים? [ה]רעים וצפרדעים […]
-- **פירוק:** `id]ālamūš?` – idalu- "evil", acc. pl.? ("[ה]רעים"); `ḫarziyaluš` – ḫarziyala- "snail?" (HPM), acc. pl. ("השבלולים?"); `BIL.ZA.ZA{ḪI.A}` – "frogs" ("צפרדעים").
+> […] הלטאות? [ה]רעות וצפרדעים […]
+- **פירוק:** `id]ālamūš?` – idalu- "evil", acc. pl.? ("[ה]רעות"); `ḫarziyaluš` – ḫarziyala- "lizard, salamander?" (HPM: "snail?"), acc. pl. ("הלטאות?"); `BIL.ZA.ZA{ḪI.A}` – "frogs" ("צפרדעים").
+- **הערת שוליים:** לטאות?: זיהוי לא ודאי. במהדורה "חלזונות?"; אבל בטקס מַשְׁתִּיגָה לאותה חיה יש רגל, גב ושן.
 
 ### 2:17
 `[ ... ] parā {GIŠ}MEŠEDDU mān [ ... ]-kezzi`
@@ -1016,14 +1017,14 @@
 - **פירוק:** `n=aš` – nu + =aš "he" ("והוא"); `GU4-aš ANŠE-ašš=a iwar` – "like an ox and a donkey" ("כשור וכחמור"); `šupparianza` – šuppariya- "sleep", ptcp. ("יָשֵׁן": vocalized, or it reads "an old donkey"; 2026-12-23).
 
 ### 4:16
-`[ ... UL?4] kwitki kanišzi`
+`[ ... UL?] kwitki kanišzi`
 > [לא?] מכיר בדבר.
 - **פירוק:** `[UL?]` – restored ("[לא?]"); `kwitki` – "anything" ("בדבר"); `kanišzi` – kanešš- "recognize, notice", pres. 3sg ("מכיר": *kanešš-* as ZA 2.12–13 (consistency pass, 2026-10-31)).
 
 ### 4:17
 `nu=za BIL.ZA.ZA ḫarziyalušš=a GU7-ezzi`
-> ואוכל צפרדעים ושבלולים?.
-- **פירוק:** `nu=za` – ("ו־"); `BIL.ZA.ZA` – "frog" ("צפרדעים"); `ḫarziyalušš=a` – ḫarziyala- "snail?" (HPM; as 2:16) + =a ("ושבלולים?"); `GU7-ezzi` – GU₇ (*ed-*) "eat", pres. 3sg ("ואוכל").
+> ואוכל צפרדעים ולטאות?.
+- **פירוק:** `nu=za` – ("ו־"); `BIL.ZA.ZA` – "frog" ("צפרדעים"); `ḫarziyalušš=a` – ḫarziyala- "lizard, salamander?" (as 2:16) + =a ("ולטאות?"); `GU7-ezzi` – GU₇ (*ed-*) "eat", pres. 3sg ("ואוכל").
 
 ## קטע 4 (CTH 348.I.4), §4″ – אשתר מציגה את גופה העירום
 
@@ -1754,7 +1755,7 @@
 - **פירוק:** `{MUŠ}ḫeda[mmu(-)` – ("וחֶדַמּוּ").
 
 ### 8:14
-`[ ...3 ] A{ḪI.A}-aš ḫalluwaš ḫu-[ ... ]`
+`[ ... ] A{ḪI.A}-aš ḫalluwaš ḫu-[ ... ]`
 > […] המים העמוקים […]
 - **פירוק:** `A{ḪI.A}-aš` – "waters" ("המים"); `ḫalluwaš` – ḫalluwa- "deep" ("העמוקים").
 
@@ -1775,7 +1776,7 @@
 - **פירוק:** `{MUŠ}ḫedammuš` – ("וחדמו").
 
 ### 8:18
-`[ ... ] ḫūwaḫuēšnaz SAG.DU-a[n ...5 ]`
+`[ ... ] ḫūwaḫuēšnaz SAG.DU-a[n ... ]`
 > […] מן הגלים – את הראש […]
 - **פירוק:** `ḫūwaḫuēšnaz` – ḫuwaḫueššar "flood, waves", abl. ("מן הגלים"); `SAG.DU-a[n` – "head", acc. ("את הראש").
 
@@ -1801,7 +1802,7 @@
 - **פירוק:** `[zi]kk=a=za` – "and you" ("[וא]ת"); `kwiš` – ("איזו"); `DINGIR-LIM-iš` – DINGIR "deity", nom. ("אֵלָה").
 
 ### 8:23
-`nu U[L ... ]werizzašti7`
+`nu U[L ... ]werizzašti`
 > [ה]אינך נבהלת? […]
 - **פירוק:** `nu U[L` – ("[ה]אינך"); `]werizzašti` – weritema-/werizza- "be afraid", pres. 2sg ("נבהלת?").
 - **תרגומים:** HPM: "Fürchtest du dich [ni]cht [ ... ]?" – כך גם אנו.
@@ -1856,7 +1857,7 @@
 - **פירוק:** `ammuk=za` – ("אני"); `{MUNUS}KI.SIKIL` – ("עלמה"); `ḫarš[alanza?]` – ḫaršallant- "angry"?, restored ("[זועמת?]").
 
 ### 8:34
-`nu=mu šarauwar GIM-an ḪUR.SAG{MEŠ}-uš laḫḫurnuz[i ...9 ]`
+`nu=mu šarauwar GIM-an ḪUR.SAG{MEŠ}-uš laḫḫurnuz[i ... ]`
 > ולי – כמו שַׁרָוַר – העלווה [מכסה?] את ההרים.
 - **פירוק:** `nu=mu` – ("ולי"); `šarauwar` – unknown ("שַׁרָוַר"); `GIM-an` – ("כמו"); `ḪUR.SAG{MEŠ}-uš` – acc. ("את ההרים"); `laḫḫurnuz[i` – laḫḫurnuzzi- "foliage" ("העלווה"); [verb] restored by HPM ("[מכסה?]").
 
@@ -1897,7 +1898,7 @@
 - **פירוק:** `[n]u=za=kan` – ("ו־"); `ŠUM-a[n?` – "name" ("שם").
 
 ### 8:42
-`ammuk=za [ ... ]-zaraš ḫa-[ ...15 ]`
+`ammuk=za [ ... ]-zaraš ḫa-[ ... ]`
 > אני […]
 - **פירוק:** `ammuk=za` – ("אני").
 
@@ -2045,7 +2046,7 @@
 - **פירוק:** `galgaltū]ri` – galgalturi- "cymbal?" ("[המצ]לתיים"); `ēpten` – epp- "seize, hold", imp. 2pl ("תפסו": *epp-* `תפס` (consistency pass, 2026-10-31); cf. Gen 4:21 `תֹּפֵשׂ כִּנּוֹר`).
 
 ### 9:20
-`nu=kan arunaš arḫ[i ... a]runi? arkammi[t ... wa]l(a)ḫten1`
+`nu=kan arunaš arḫ[i ... a]runi? arkammi[t ... wa]l(a)ḫten`
 > [על] שפת הים, ב[ים?], בכינו[ר … מחצו]!
 - **פירוק:** `nu=kan arunaš` – "of the sea" ("הים"); `arḫ[i` – arḫa- "edge, shore", d.-l. ("[על] שפת"); `a]runi?` – ("ב[ים?]"); `arkammi[t` – arkammi- "lyre", instr. ("בכינו[ר]"); `wa]l(a)ḫten` – walḫ- "strike", imp. 2pl ("[מחצו]").
 
@@ -2540,11 +2541,11 @@
 > […]
 
 ### 17:2
-`nu[n-1 ... ]`
+`nu[n- ... ]`
 > […]
 
 ### 17:3
-`nun-2[ ... ]`
+`nun-[ ... ]`
 > […]
 
 ### 17:4
@@ -3248,7 +3249,7 @@
 - **פירוק:** `[{d}kumarbiš uddār ANA {d}mukišanu {LÚ}SUKKA]L-ŠU` – ("[קומרבי … את הדברים אל מוקישנו, וזי]רו"); `memiškiwan daiš` – ("החל לומר", F30).
 
 ### 26:21
-`[ ...3 {É}kar]imnaš anda īt`
+`[ ... {É}kar]imnaš anda īt`
 > "[…] אל הַקָּרִימִּי פנימה לך!
 - **פירוק:** `{É}kar]imnaš` – karimmi- "temple", d.-l. ("אל הַקָּרִימִּי"); `anda īt` – anda + pai- "go", imp. 2sg ("פנימה לך").
 - **הערות:** *karimmi-* – מלה (לוּוִית) ל"בית אל, היכל"; מועתקת, כדי שלא תתנגש ב`בית האל` (É DINGIR-LIM) וב`היכל` (É.GAL), ו`מקדש` שמור.
@@ -3273,7 +3274,7 @@
 - **הערות:** [היתר שער: שגר – *uiya-* / *peya-* "לשלוח" = `שִׁגֵּר` (תדריך המיתוסים §3); תבנית `גר` של החוקים קוראת את ש־ כתחילית]
 
 ### 26:25
-`{URU}kummiyaz=ma=wa=kan [kwiēš {GIŠ}AB{MEŠ}-uš aranteš]7`
+`{URU}kummiyaz=ma=wa=kan [kwiēš {GIŠ}AB{MEŠ}-uš aranteš]`
 > ואילו מקוּמֶּה – [החלונות אשר פתוחים],
 - **פירוק:** `{URU}kummiyaz=ma=wa=kan` – Kummiya, abl. + =ma + =wa ("ואילו מקוּמֶּה"); `[kwiēš {GIŠ}AB{MEŠ}-uš aranteš]` – kui- "which" + AB "window", pl. + ar- "stand", ptcp. pl., restored after 27:9 ("[החלונות אשר פתוחים]").
 
@@ -3299,7 +3300,7 @@
 - **הערות:** הסוד הוא נגד אשתר, אחות אל הסערה: קומרבי נועל את חלונות קומה ונינוה, עריהם של אל הסערה ואשתר, שלא ישמעו על התוכנית.
 
 ### 26:30
-`[ŠÀ É-TI=ma=kan adanna akuwanna me]kki ḫandāi10`
+`[ŠÀ É-TI=ma=kan adanna akuwanna me]kki ḫandāi`
 > [ובתוך הבית לאכול ולשתות הרבה] ערוך!
 - **פירוק:** `[ŠÀ É-TI=ma=kan adanna akuwanna me]kki` – restored after 27:13 ("[ובתוך הבית לאכול ולשתות הרבה]"); `ḫandāi` – ḫandai- "prepare, arrange", imp. 2sg ("ערוך": as UL 2:129, 3.1:4, TE 247 (consistency pass, 2026-10-31)).
 
@@ -3334,7 +3335,7 @@
 > […]
 
 ### 26:37
-`[ ...14 ] GÍR UR[UDU? ... ]`
+`[ ... ] GÍR UR[UDU? ... ]`
 > […] סכין נחו[שת? …]
 - **פירוק:** `GÍR` – "knife, dagger" ("סכין"); `UR[UDU?` – "copper" ("נחו[שת?]").
 
@@ -3358,7 +3359,7 @@
 - **פירוק:** `MU]Š{ḪI.A}?` – "snakes" ("נחשים?"); `šammanaz[` – šammana- "foundation", abl. ("מן היסוד").
 
 ### 27:5
-`[ ... ku]ttaz lalawan-[ ...4 arḫa wiy]a[t]`
+`[ ... ku]ttaz lalawan-[ ... arḫa wiy]a[t]`
 > [… מן הק]יר … [הלאה שִׁגֵּ]ר.
 - **פירוק:** `ku]ttaz` – ("[מן הק]יר"); `lalawan-[` – broken; `arḫa wiy]a[t]` – uiya- "send", pret. 3sg ("[הלאה שִׁגֵּ]ר").
 - **הערות:** [היתר שער: שגר – *uiya-* / *peya-* "לשלוח" = `שִׁגֵּר` (תדריך המיתוסים §3); תבנית `גר` של החוקים קוראת את ש־ כתחילית]

@@ -19,7 +19,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **4** `nu [kī da]ḫḫi`
   - A I 4: `[nu ki-i da-a]ḫ-ḫi ¬¬¬`
   - B I 3': `nu [ _ _ _ _ _ ] ¬¬¬`
-  - § 2 : ``
+  - ? : ``
 
 ## § 2
 
@@ -818,7 +818,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **251** `kī=y[a=wa] {NA4}KIŠIB apiyakku niniktaru`
   - A IV 30: `ki-i-i[a-w]a {NA4}KIŠIB a-pí-ia-ak-ku ni-ni-ik-ta-[r]u ===`
   - B IV 14': `[ _ _ _ _ _ _ a-pí-i]a-ak-ku ni-ni-ik-ta-ru ===`
-  - § 46 : ``
+  - ? : ``
 
 ## § 46
 

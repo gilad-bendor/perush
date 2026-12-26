@@ -14,7 +14,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 2'
 
-**6** [ ... ] stellt durch Orakel fest1 [ ... ]
+**6** [ ... ] stellt durch Orakel fest [ ... ]
 **7** Der Ritualherr kommt,
 **8** und er [ ... ]
 **9** Man legt den [D]eckel dem Ritualherrn auf (seine) Knie.
@@ -25,13 +25,16 @@ Licence: CC BY-SA 4.0.
 **11** [ ... ] opfert dem Kunirša
 **12** und er spricht.
 **13** [ ... ]
-**14** [ ... ] der Überbringer.2
+**14** [ ... ] der Überbringer.
 **15** Als die Sonnengot[theit] der Erde [ ...]te,
-**16** machten sie die unschuldigen (und) reinen [ ... z]ornig.3
+**16** machten sie die unschuldigen (und) reinen [ ... z]ornig.
 
 ## Notes
 
+- § 2':T1: Oder: „ordnet an“; vgl. die in Ritualen geläufige Aussage: „sobald man/sie alles zurüstet“
 - § 3':1: Trotz eines fehlenden Abstands zwischen a und pé dürfte so zu lesen sein. Vgl. auch CHD P 323f.
+- § 3':T2: Vgl. CHD P 324a: „O [Kurniša(?),] my [lord], deliverer!“
+- § 3':T3: Vgl. CHD P 324a: „If the Sungoddess of the Earth has [ ...-]ed, and the innocent (and) pure(?) [lands(?) ...-ed] to her, [and] angered [her]“
 - T1: Oder: „ordnet an“; vgl. die in Ritualen geläufige Aussage: „sobald man/sie alles zurüstet“
 - T2: Vgl. CHD P 324a: „O [Kurniša(?),] my [lord], deliverer!“
 - T3: Vgl. CHD P 324a: „If the Sungoddess of the Earth has [ ...-]ed, and the innocent (and) pure(?) [lands(?) ...-ed] to her, [and] angered [her]“

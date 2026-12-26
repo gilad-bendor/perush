@@ -56,7 +56,7 @@ Licence: CC BY-SA 4.0.
 ## § 9''
 
 **26** [Sie] vernach[lässigten die T]ributzahlung.
-**27** Früher das Land Ḫat[ti ... ] wie [ein Löw]e.6
+**27** Früher das Land Ḫat[ti ... ] wie [ein Löw]e.
 **28** [Es ... ] vern[ichtete ... ]
 
 ## § 10'''

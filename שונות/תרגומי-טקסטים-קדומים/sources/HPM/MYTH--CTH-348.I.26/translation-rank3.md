@@ -39,10 +39,10 @@ Licence: CC BY-SA 4.0.
 
 **20** [Kumarbi] begann, [die Worte zu Mukišanu,] seinem [Wesi]r, zu sprechen:
 **21** „Geh in den [Te]mpel [ ... ]!
-**22** Vertreibe aber [ ... ] von der Wand!1
-**23** Vertreibe [ ... ] vom Nagel (und) von der Wand!2
-**24** Vertreibe [ ... ]!3
-**25** [Die Fenster, die] von Kumme aus aber [(offen?) stehen],4
+**22** Vertreibe aber [ ... ] von der Wand!
+**23** Vertreibe [ ... ] vom Nagel (und) von der Wand!
+**24** Vertreibe [ ... ]!
+**25** [Die Fenster, die] von Kumme aus aber [(offen?) stehen],
 **26** soll man verschließen!
 **27** [Die Türen, die von Ninive aus] (offen) stehen,
 **28** [soll man] mit einem Tuch aus der Stadt Kupla [verschließen!]
@@ -72,6 +72,10 @@ Licence: CC BY-SA 4.0.
 - § 5'':9: -nu- über Rasur.
 - § 5'':10: Vgl. zur Ergänzung CTH 348.27.
 - § 5'':11: Groddek, WO 31, 2000/2001, 25: GÚ].ZAL?.
+- § 5'':T1: Vgl. Dijkstra, UF 37, 2005, 325 für eine Ergänzung „... the snakes] from both the [foundations] and walls take away,“ und vgl. hier die Anmerkung zur Transliteration.
+- § 5'':T2: Vgl. Dijkstra, UF 37, 2005, 325 für eine Ergänzung: „[in order to free(?) the walls]“ sowie die Anmerkung zur Transliteration.
+- § 5'':T3: Vgl. Dijkstra, UF 37, 2005, 325 für eine Ergänzung: „[from beams and ceiling(?)]“.
+- § 5'':T4: Die Übersetzung folgt Dijkstra, UF 37, 2005, 325. Siehe Groddek, WO 31, 2000/2001, 26 mit einer Übersetzung „(offen)stehen“. Der Ausdruck ist unklar. Ableitungen von ar- „stehen“, ar-/er- „ankommen, erreichen“ oder arai-, ariya- „(hoch)heben“ sind möglich.
 - § 6'':12: Dijkstra, UF 37, 2005, 324 ergänzt: {URU}ni]-ip-pí-lu-wa.
 - § 6'':13: Dijkstra, UF 37, 2005, 324 ergänzt: {É}[ka-ri-im-na-aš.
 - § 6'':14: Dijkstra, UF 37, 2005, 324 ergänzt: an-da i-ya-at? (Zu vorherigem Kolon).

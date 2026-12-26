@@ -9,13 +9,13 @@
 ## קטע 1.1 (CTH 342.1.1), §1′ – אֵל הַסְּעָרָה הולך אל אֶלְקוּנִירְשָׁא
 
 ### 1.1:1
-`[appan=wa=mu=za=kan ēš]1`
+`[appan=wa=mu=za=kan ēš]`
 > ["*היה מאחוריי*!]
 - **פירוק:** `[appan=wa=mu=za=kan ēš]` – appan "behind" + =wa + =mu "me" + eš- "be", imp. 2sg ("[*היה מאחוריי*]").
 - **הערות:** 1.1:1–5 – סוף דברי אַשֶּׁרְתּוּ, משוחזרים לפי חזרתם בפי אֵל הַסְּעָרָה (1.1:21–24).
 
 ### 1.1:2
-`[namm]a=wa=du=za=šan?2 ⸢tuk⸣ E[GIR-pa ēšmi]`
+`[namm]a=wa=du=za=šan? ⸢tuk⸣ E[GIR-pa ēšmi]`
 > [אז] אני – לך *מ[אחוריך אהיה]*!
 - **פירוק:** `[namm]a=wa=du=za=šan?` – namma "then" + =wa + =du "to you" ("[אז] … לך"); `tuk` – "you", d.-acc. ("לך"); `E[GIR-pa ēšmi]` – EGIR-pa "behind, back" + eš- "be", pres. 1sg ("*מ[אחוריך אהיה]*").
 - **תרגומים:** טיוטתנו גזרה את *ēš* / *ēšmi* מ־*eš-* "לשבת"; HPM: "Sei hinter mir! Dann bin ich für dich hinter dir" – *eš-* "להיות"; תוקן (וכך 1.1:21–22). *namma* כאן "אז" (IN `ועוד`).
@@ -43,7 +43,7 @@
 - **הערות:** אֵל הַסְּעָרָה – בסיפור הכנעני הזה הוא בעל, אל הסערה של אוגרית ושל המקרא (`נְבִיאֵי הַבַּעַל`, מלכים א יח:יט); בחתית {D}10, כבכל הטקסטים (`בעל` שמור).
 
 ### 1.1:7
-`[n=aš6 šarā] tiyat`
+`[n=aš šarā] tiyat`
 > [ו]התרומם,
 - **פירוק:** `[n=aš šarā]` – "and he up" ("[ו]"); `tiyat` – *šarā tiya-* "rise" ("התרומם", as UL 1:57, 1:59, 3.1:153; the verb preserved, so unbracketed; HPM "[und er] stand [auf]" (consistency pass, 2026-10-31)).
 
@@ -241,9 +241,9 @@
 - **הערות:** "הנפש נעשתה רעה" – נפגעה, נעצבה וזעמה יחד. ḪUL-*wešš-* `נעשה רע` (KU 209).
 
 ### 1.1:41
-`[nu15 MUNUS{ME]}Š taptaruš tittanut`
+`[nu MUNUS{ME]}Š taptaruš tittanut`
 > [ונשי]ם מקוננות העמידה,
-- **פירוק:** `[nu15 MUNUS{ME]}Š` – nu (the *15* is HPM's footnote number) + "women" ("[ונשי]ם"); `taptaruš` – taptara- "wailing woman?", acc. pl. ("מקוננות"); `tittanut` – tittanu- "set up, install", pret. 3sg ("העמידה").
+- **פירוק:** `[nu MUNUS{ME]}Š` – nu + "women" ("[ונשי]ם"); `taptaruš` – taptara- "wailing woman?", acc. pl. ("מקוננות"); `tittanut` – tittanu- "set up, install", pret. 3sg ("העמידה").
 
 ### 1.1:42
 `n=aš INA MU 7{KAM} wieške[zzi]`
@@ -310,7 +310,7 @@
 > […]
 
 ### 1.1:55
-`[ ... ] ḪUL-ni DAM-SU [DUMU{MEŠ} pāēr18]`
+`[ ... ] ḪUL-ni DAM-SU [DUMU{MEŠ} pāēr]`
 > […] ברעה, אשתו, [הבנים הלכו].
 - **פירוק:** `[ ... ] ḪUL-ni` – ḪUL "evil", d.-l. ("[…] ברעה"); `DAM-SU` – "his wife" ("אשתו"); `[DUMU{MEŠ} pāēr]` – "the sons went" ("[הבנים הלכו]").
 
@@ -1255,7 +1255,7 @@
 - **פירוק:** `nu=šši=kan` ("ולו"); `tuk [ ... ]` – "you", acc. ("אותך […]"; HPM "dich").
 
 ### 2.2:32
-`[ ... {d}elkun]iršaš EN ⸢Ù⸣ ḪUL-muš Ù-uš [ ... I]TU{ḪI.A}-uš manninkuwanduš UD{ḪI.A}-uš [ ... ]-aḫliwanda GE6-ya munduwanda [ ... parā5] appeškeši`
+`[ ... {d}elkun]iršaš EN ⸢Ù⸣ ḪUL-muš Ù-uš [ ... I]TU{ḪI.A}-uš manninkuwanduš UD{ḪI.A}-uš [ ... ]-aḫliwanda GE6-ya munduwanda [ ... parā] appeškeši`
 > [… אֶלְקוּנִ]ירְשָׁא, אדון החלום – את החלומות הרעים, [… את ה]חודשים הקצרים, הימים הקצרים, […] … ואת האפלים … […] אתה מושיט.
 - **פירוק:** `[ ... {d}elkun]iršaš` ("[… אֶלְקוּנִ]ירְשָׁא"); `EN` ("אדון"); `Ù` ("החלום"); `ḪUL-muš Ù-uš` – Ù "dream", acc. pl. + ḪUL "evil" ("את החלומות הרעים"); `[ ... I]TU{ḪI.A}-uš manninkuwanduš` – "short months" ("[… את ה]חודשים הקצרים"); `UD{ḪI.A}-uš` – "days" ("הימים הקצרים"); `[ ... ]-aḫliwanda` ("[…] …"); `GE6-ya` – "dark" + =ya ("ואת האפלים"); `munduwanda` ("…"); `[ ... parā] appeškeši` – parā epp- "hold out", iter. pres. 2sg ("[…] אתה מושיט"; UL 1:80 *parā epp-* `הושט`).
 - **תרגומים:** טיוטתנו: `*מחזיק הלאה*`; HPM: "du hältst … hin" – "אתה מושיט"; תוקן (וכך 2.4:4, 2.4:6).

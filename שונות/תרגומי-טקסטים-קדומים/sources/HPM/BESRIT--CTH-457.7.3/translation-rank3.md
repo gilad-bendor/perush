@@ -12,7 +12,7 @@ Licence: CC BY-SA 4.0.
 **4** 
 **5** 
 **6** [Ich werde] in den/die/das [dā]šana- gehe[n].
-**7** Ich [ … ] des? Wolfes …1
+**7** Ich [ … ] des? Wolfes …
 **8** … [ … ]
 **9** ich werde in den/die/das tenawa- gehen,
 **10** [ich werde] den bösen W[eg] des tenawa- [begehen].
@@ -23,10 +23,10 @@ Licence: CC BY-SA 4.0.
 **15** [Er/Sie (ist)] auf den Getreidehaufen [ge]blieben
 **16** und der Vater Sonnengott ihn/sie in den Himmel [ … ]
 **17** Er/sie geht [ … ]
-**18** Rein [(ist)] [ … ] des Son[nengottes]2
+**18** Rein [(ist)] [ … ] des Son[nengottes]
 **19** auch die sterbliche [Se]ele [(ist) … ].
 **20** Er/sie hält [ … ] …
-**21** …3 [ … ]
+**21** … [ … ]
 **22** [ … den unsicht]baren Weg bö[se … ]
 **23** [ … der bös]e unsichtbare W[eg … ]
 **24** [ … ] kam er/sie

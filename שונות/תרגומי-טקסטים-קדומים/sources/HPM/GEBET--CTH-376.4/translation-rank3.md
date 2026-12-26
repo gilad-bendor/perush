@@ -8,21 +8,21 @@ Licence: CC BY-SA 4.0.
 
 **1** [ ... ]
 **2** [ ... Und] mir, Sonnengöttin von Ar[inna, ... ].
-**3** Was [ich dir (jetzt)1] sag[e],
+**3** Was [ich dir (jetzt)] sag[e],
 **4** [hör]e [es]!
 
 ## § 2'
 
-**5** [DU2, Sonnengöttin von Arinna] (bist) eine gewichtige Gotthei[t].
-**6** [Gestärkt (sind)] die Tempel [für dich,] meine [Gottheit,] nu[r] im Lande Ḫatti.3
+**5** [DU, Sonnengöttin von Arinna] (bist) eine gewichtige Gotthei[t].
+**6** [Gestärkt (sind)] die Tempel [für dich,] meine [Gottheit,] nu[r] im Lande Ḫatti.
 **7** [Ferner aber gibt es für d]ich [nirgendwo] in einem anderen Land einen Te[mpel von dir].
-**8** Feste un[d] Opfer pflegt man dir [nur im Lande Ḫatti rei]n (und) heilig zu geben.4
-**9** [Ferner aber gibt man dir] nirgendwo [in einem ande]ren Land.5
-**10** Und deine6 [Tempe]l sind nur [im] Lande Ḫatti hoch (und) mit Gold [(und) Silber geschmückt].7
+**8** Feste un[d] Opfer pflegt man dir [nur im Lande Ḫatti rei]n (und) heilig zu geben.
+**9** [Ferner aber gibt man dir] nirgendwo [in einem ande]ren Land.
+**10** Und deine [Tempe]l sind nur [im] Lande Ḫatti hoch (und) mit Gold [(und) Silber geschmückt].
 **11** [Ferner aber ist das für dich] nirgendwo in einem [ande]ren Land (so).
 **12** [Becher] (und) Rhytha aus Silber, Gold (und) Edelsteinen gibt es für [di]ch [nu]r [im Lande Ḫatti].
-**13** Und Feste, [(d.h.) Fest(e) des Monats (und Feste) des Jahresverlaufs]8, für Herbst, [Winter (und) Fr]ühling (also), Opfertier[e9 (und) A]nrufungs[feste] füh[rt man] für dich nur [im Lande Ḫat]ti durch.10
-**14** [Ferner aber] f[ührt man sie] [für dich nirgen]dwo [in einem anderen Land] durch.11
+**13** Und Feste, [(d.h.) Fest(e) des Monats (und Feste) des Jahresverlaufs], für Herbst, [Winter (und) Fr]ühling (also), Opfertier[e (und) A]nrufungs[feste] füh[rt man] für dich nur [im Lande Ḫat]ti durch.
+**14** [Ferner aber] f[ührt man sie] [für dich nirgen]dwo [in einem anderen Land] durch.
 
 ## § 3''
 

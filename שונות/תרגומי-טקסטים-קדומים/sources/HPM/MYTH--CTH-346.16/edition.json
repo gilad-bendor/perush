@@ -253,7 +253,7 @@
 [
 "A",
 "Vs. I 10'",
-"[ ... ] ⸢É⸣[ ... ]-⸢wa⸣-az {GIŠ}?1x[ ... ]"
+"[ ... ] ⸢É⸣[ ... ]-⸢wa⸣-az {GIŠ}?x[ ... ]"
 ]
 ],
 "tr": "[ ... ] Haus [ ... ]",
@@ -575,7 +575,7 @@
 "nu-wa-az i-ni-i[š ... ]"
 ]
 ],
-"tr": "Und sich [ ... ] jene[r1 ... ]",
+"tr": "Und sich [ ... ] jene[r ... ]",
 "trlang": "DE"
 },
 {
@@ -687,7 +687,7 @@
 "[ ... -y]a-aš šu-up-ri-ya-aš ták-na-⸢a⸣-aš ne-p[í-š]a-aš [ ...]"
 ]
 ],
-"tr": "[ ... ] der subaräischen2 Erde (und) des Him[me]ls [ ... ]",
+"tr": "[ ... ] der subaräischen Erde (und) des Him[me]ls [ ... ]",
 "trlang": "DE"
 },
 {
@@ -954,6 +954,8 @@
 ],
 "notes": {
 "§ 2':1": "Oder ⸢É⸣ zu lesen.",
+"§ 4''':T1": "Im jH belegt nach Hoffner – Melchert 2008, 146. Ansonsten könnte man noch zu iniššan „in jener Art“ ergänzen.",
+"§ 5''':T2": "Vgl. dazu HEG II 1203 mit Hinweis auf weitere Literatur und andere Interpretationsmöglichkeiten.",
 "T1": "Im jH belegt nach Hoffner – Melchert 2008, 146. Ansonsten könnte man noch zu iniššan „in jener Art“ ergänzen.",
 "T2": "Vgl. dazu HEG II 1203 mit Hinweis auf weitere Literatur und andere Interpretationsmöglichkeiten."
 }

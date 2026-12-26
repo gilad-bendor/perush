@@ -41,7 +41,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **11** `[ ... ] ⸢{d}⸣10-aš IŠME`
   - A Vs. I 2': `[ ... ] ⸢{d}⸣10-aš IŠ-ME`
 **12** `nu=wa=šši kartimmiatt[i peran ... tameu]mmaḫtat`
-  - A Vs. I 2': `nu-wa1-aš-ši kar-tim-mi-⸢at⸣-t[i] [pé-ra-an ... ta-me-u]m-ma-aḫ-ta-at`
+  - A Vs. I 2': `nu-wa-aš-ši kar-tim-mi-⸢at⸣-t[i] [pé-ra-an ... ta-me-u]m-ma-aḫ-ta-at`
 **13** `nu=wa {d}10-aš [ANA {d}UTU ŠAMÊ EGIR-p]a memiškiuwan dāiš`
   - A Vs. I 3': `nu-wa {d}10-aš [A-NA {d}UTU ŠA-ME-E EGIR-p]a ⸢me⸣-mi-iš-ki-u-wa-an da-a-iš`
 **14** `[ ... š]anezzišdu`
@@ -173,7 +173,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **63** `nu {d}10-aš IGI{ḪI.A}-wa [išḫ]aḫruwanza memiyan memiškezzi`
   - A Vs. I 30': `nu {d}10-aš IGI{ḪI.A}-⸢wa⸣ [iš-ḫ]a-aḫ-ru-wa-an-za me-mi-ya-an me-mi-iš-ke-ez-zi`
 **64** `kwiš[=w]ar=an [namm]a uškezzi uniyan ḫalluwain`
-  - A Vs. I 31': `ku-iš-[w]a-ra-an [nam-m]a uš-ke-ez-zi u-ni-ya-an2 ḫal-lu-wa-in`
+  - A Vs. I 31': `ku-iš-[w]a-ra-an [nam-m]a uš-ke-ez-zi u-ni-ya-an ḫal-lu-wa-in`
 **65** `nu=wa kwiš namma [za]ḫḫiškezzi`
   - A Vs. I 32': `nu-wa ku-⸢iš⸣ nam-ma [za-a]ḫ-ḫi-iš-ke-ez-zi`
 **66** `nu=war=aš kwiš namma uškezzi [uni]yaš naḫšaradduš`
@@ -191,7 +191,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **72** `⸢māl⸣ UL šakti`
   - A Vs. I 38': `⸢ma-a-al⸣ Ú-UL ša-ak-ti`
 **73** `[ ... ]-uš INA ⸢ŠÀ É? {d}A.A⸣ ešuwen`
-  - A Vs. I 39': `[ ... ]x x x-⸢uš⸣ I-NA ⸢ŠÀ É? {d}A.A3⸣ e-šu-u-en`
+  - A Vs. I 39': `[ ... ]x x x-⸢uš⸣ I-NA ⸢ŠÀ É? {d}A.A⸣ e-šu-u-en`
 **74** `[ ... ] ⸢LÚ-iš ešun⸣`
   - A Vs. I 40': `[ ... ]x ⸢LÚ-iš e-šu-un⸣`
 **75** `[z]ik[=m]an=wa=za [ ... ]`
@@ -216,7 +216,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 8'''
 
 **82** `nu=wa=za waššiyat un[uttat ...? ]`
-  - A Vs. II 5': `nu-wa-za4 wa-aš-ši-ya-at ú-n[u-ut-ta-at ...? ]`
+  - A Vs. II 5': `nu-wa-za wa-aš-ši-ya-at ú-n[u-ut-ta-at ...? ]`
 **83** `nu=war=aš=kan {URU}nenuwaz[a arḫa pāit?]`
   - A Vs. II 6': `nu-wa-ra-aš-kán {URU}ne-nu-wa-z[a ar-ḫa pa-a-it?]`
 **84** `{GIŠ}BALAG.DI galgalturi Š[U-za ēpta?]`
@@ -224,7 +224,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **85** `nu iyanniyat {d}IŠT[AR aruni?]`
   - A Vs. II 8': `nu i-ya-an-ni-ya-at {d}IŠT[AR a-ru-ni?]`
 **86** `nu {GIŠ}ERIN šamišiyat`
-  - A Vs. II 9': `nu {GIŠ}ERIN ša-mi-ši-ya<-at>5`
+  - A Vs. II 9': `nu {GIŠ}ERIN ša-mi-ši-ya<-at>`
 **87** `{GIŠ}[BA]LAG.DI=⸢ma⸣ galgal[turi] GUL-aḫta`
   - A Vs. II 9': `{GIŠ}[BA]LAG.⸢DI-ma⸣ gal-gal-[tu-ri] GUL-aḫ-ta`
 **88** `GUŠKIN{ḪI.A}=ma n[in]ikta`
@@ -232,7 +232,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **89** `nu=za=ka[n išḫ]amain dāš`
   - A Vs. II 10': `nu-za-ká[n iš-ḫ]a-ma-in da-a-aš`
 **90** `nu=šši nepi[š d]aganzipašš=a ⸢kattan⸣ arkušk[an]zi`
-  - A Vs. II 11': `nu-uš-ši ne-pí-i[š d]a-ga-an-zi-pa-aš-ša ⸢kat-ta-an⸣ ar-⸢ku-uš⸣6-k[a-an]-zi ¬¬¬`
+  - A Vs. II 11': `nu-uš-ši ne-pí-i[š d]a-ga-an-zi-pa-aš-ša ⸢kat-ta-an⸣ ar-⸢ku-uš⸣-k[a-an]-zi ¬¬¬`
 
 ## § 9'''
 
@@ -261,7 +261,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **102** `arḫa=wa iyanni {d}IŠTAR`
   - A Vs. II 22': `ar-ḫa-wa i-ya-an-ni {d}IŠTAR`
 **103** `nu=wa=za ŠEŠ-KA anda [w]emiya`
-  - A Vs. II 22': `nu-wa-za ŠEŠ-KA an-⸢da⸣ [ú?7]-⸢e?-mi⸣-ya`
+  - A Vs. II 22': `nu-wa-za ŠEŠ-KA an-⸢da⸣ [ú?]-⸢e?-mi⸣-ya`
 **104** `kwitman=war=aš nāwi ḫaštališzi`
   - A Vs. II 23': `ku-it-ma-an-wa-ra-aš na-a-wi5 ḫa-aš-ta-li-iš-zi`
 **105** `kwitman=wa=šši ŠA SAG.DU GULGULLATU nāwi ḫatukišzi`
@@ -300,15 +300,15 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **118** `⸢ŠA⸣ {GU4}tella=⸢ma⸣ KUN-an IŠTU GUŠ[KIN] ḫališšiandu`
   - A Rs. III 5': `⸢ŠA⸣ {GU4}ti-el-la-⸢ma⸣ KUN-an IŠ-TU GUŠ[KIN] ḫa-liš-ši-an-du`
 **119** `{GIŠ}BUBŪTU=ma waḫnuwandu`
-  - A Rs. III 6': `{GIŠ}!BU!-BU-TÙ-ma8 wa-aḫ-nu-wa-an-du`
+  - A Rs. III 6': `{GIŠ}!BU!-BU-TÙ-ma wa-aḫ-nu-wa-an-du`
 **120** `nu=šmaš daššauwa andurza arnuwandu`
   - A Rs. III 6': `nu-uš-ma-aš da-aš-ša-u-wa an-dur-za ar-nu-wa-an-du`
 **121** `araḫza=ma {GIŠ}ḫaršandanaḫiti KALAG.GA-uš NA4{ḪI.A}-uš tarnandu`
-  - A Rs. III 7': `a-ra-aḫ-za-ma {GIŠ}ḫar-ša-an-da-⸢na-ḫi-ti⸣ KALAG.GA-uš NA4{ḪI.A}-uš tar-na-an-du9`
+  - A Rs. III 7': `a-ra-aḫ-za-ma {GIŠ}ḫar-ša-an-da-⸢na-ḫi-ti⸣ KALAG.GA-uš NA4{ḪI.A}-uš tar-na-an-du`
 **122** `ḫaršiḫarši=ma parā ḫalziyandu`
   - A Rs. III 8': `ḫar-ši-ḫar-ši-ma pa-ra-a ḫal-zi-ya-an-du`
 **123** `kweuš=kan ANA 90 IKU-ni {NA4}peruni[š] paraššanuškanzi`
-  - A Rs. III 9': `ku-e-uš-kán A-NA 90 IKU-ni {NA4}pé-ru-ni[-iš10] pár-aš-ša-nu-uš-kán-zi`
+  - A Rs. III 9': `ku-e-uš-kán A-NA 90 IKU-ni {NA4}pé-ru-ni[-iš] pár-aš-ša-nu-uš-kán-zi`
 **124** `8 ME=ma waššanzi`
   - A Rs. III 10': `8 ME-ma wa-aš-ša-an-zi`
 **125** `ḫēuš IM{MEŠ}-uš ḫalziyandu`
@@ -331,9 +331,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **132** `nu nuntarnut [li]liwaḫta`
   - A Rs. III 15': `nu nu-un-tar-nu-ut [li]-⸢li-wa-aḫ-ta⸣`
 **133** `nu {GU4}šerišun wešiyauwanza [ūnneš?]`
-  - A Rs. III 16': `nu {GU4}še-ri-šu-un ú-e-ši-ya-u-wa-⸢an⸣-za [u-un-né-eš?11]`
+  - A Rs. III 16': `nu {GU4}še-ri-šu-un ú-e-ši-ya-u-wa-⸢an⸣-za [u-un-né-eš?]`
 **134** `[{GU4}t]ellan=ma IŠTU {ḪUR.SAG}imgarra? [ūnneš?]`
-  - A Rs. III 17': `[{GU4}t]i-⸢el-la⸣-an-ma IŠ-TU {ḪUR.SAG}im-ga?12-ar-ra [u-un-né-eš?]`
+  - A Rs. III 17': `[{GU4}t]i-⸢el-la⸣-an-ma IŠ-TU {ḪUR.SAG}im-ga?-ar-ra [u-un-né-eš?]`
 **135** `[n=aš=kan?] araḫzeni {É}ḫilamni anda [ ... ]`
   - A Rs. III 18': `[na-aš-kán?] ⸢a⸣-ra-aḫ-zé-ni {É}ḫi-lam-ni an-da [ ... ]`
 **136** `[ ... ]x Ì.DÙG.GA pēdaš`

@@ -3,7 +3,7 @@
 Round 15 run 5 (2026-12-26). Read `../corpus.md`, `../renderings--healing-and-purity.md` (its L0–L6 and H-tables bind these keys), `../../reports/round-15/run-5--translator-brief.md`.
 
 ## Scope and base
-- **PK** – CTH 406, 141 clauses; HPM, ed. A. Mouton (French), CC BY-SA 4.0. Lost: 29–32, 109–112.
+- **PK** – CTH 406, 141 clauses; HPM, ed. A. Mouton (French), CC BY-SA 4.0. Left out as too damaged: §§ 5, 15 (29–32, 109–112).
 - **AL** – CTH 402, 311 clauses; HPM, ed. A. Mouton (French), CC BY-SA 4.0. Left out as too damaged: §§ 17, 36, 37', 39'.
 - **TU** – CTH 409.I, the ritual of the river, 230 lines: **our own composite**, `composite-TU.tsv`, from TLHdig Beta 0.3 (CC BY 4.0); one tablet, KUB 7.53+; no edition and no translation to check against. Left out: § 29, Rs. III 35–36.
 - **The rule of choice** (by script): a clause is readable with no gap, or with two whole words for every gap; a text is taken at 60 % readable clauses, a paragraph is left out under one half.

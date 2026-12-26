@@ -76,8 +76,8 @@
 
 ### 13
 `penništen=wa [ ... ]`
-> "הַסִּיעוּ […]!
-- **פירוק:** `penništen=wa` – penna- "drive (away)", imp. 2pl ("הַסִּיעוּ").
+> "נַהֲגוּ […]!
+- **פירוק:** `penništen=wa` – penna- "drive (away)", imp. 2pl ("נַהֲגוּ").
 
 ### 14
 `lē=wa kurkuriške[ttumma]`
@@ -122,8 +122,9 @@
 
 ### 21
 `INA GUNNI=ma kalmīšeniš wišūriyantat[i]`
-> ואילו על האח נחנקו הגזרים,
-- **פירוק:** `INA GUNNI=ma` – GUNNI "hearth" + =ma ("ואילו על האח"); `kalmīšeniš` – kalmi(šni)- "log", nom. pl. ("הגזרים"); `wišūriyantat[i]` ("נחנקו").
+> ואילו על הָאָח נחנקו הגזרים,
+- **פירוק:** `INA GUNNI=ma` – GUNNI "hearth" + =ma ("ואילו על הָאָח"); `kalmīšeniš` – kalmi(šni)- "log", nom. pl. ("הגזרים"); `wišūriyantat[i]` ("נחנקו").
+- **הערת שוליים:** הָאָח: מקום האש בבית.
 
 ### 22
 `[ištananaš anda] DINGIR{MEŠ} wišūriyantati`
@@ -454,7 +455,7 @@
 - **פירוק:** `nu=war=an [UL wemiēr]` ("ואותו [לא מצאו]").
 
 ### 79
-`nu=war=⸢an⸣ paizzi kāš [NIM.LÀL-aš wemiyazi]10`
+`nu=war=⸢an⸣ paizzi kāš [NIM.LÀL-aš wemiyazi]`
 > ואותו – הולכת זו, [הדבורה, ומוצאת]?
 - **פירוק:** `nu=war=an` ("ואותו"); `paizzi` – pai- "go", pres. 3sg ("הולכת"); `kāš` – "this one" ("זו"); `[NIM.LÀL-aš wemiyazi]` ("[הדבורה, ומוצאת]").
 
@@ -464,7 +465,7 @@
 - **פירוק:** `[pa]rtauwa=ššet=wa` – partawar "wing", pl. + =šet "her" ("כנפיה"); `amiyanta` – amiyant- "small" ("קטנות").
 
 ### 81
-`apašš=a=uwa11 amiyanza`
+`apašš=a=uwa amiyanza`
 > וגם היא עצמה קטנה!
 - **פירוק:** `apašš=a=uwa` – apa- "she" + =a + =wa ("וגם היא עצמה"); `amiyanza` ("קטנה").
 
@@ -643,7 +644,7 @@
 
 
 ### 114
-`nu=z(a)=šta16 {d}telipin[u ... ]`
+`nu=z(a)=šta {d}telipin[u ... ]`
 > ותֶּלִיפִּינוּ […]
 - **פירוק:** `nu=z(a)=šta {d}telipin[u ... ]` ("ותֶּלִיפִּינוּ […]").
 
@@ -735,17 +736,17 @@
 - **פירוק:** `šakūwan` ("*רטובה*"; HPM "(mit Öl) benetzt"); `ēštu` ("תהיה").
 
 ### 131
-`kāša {GIŠ}PÈŠ [kitta?19]`
+`kāša {GIŠ}PÈŠ [kitta?]`
 > הִנֵּה תאנה [מונחת]:
 - **פירוק:** `kāša {GIŠ}PÈŠ` – "fig" ("הִנֵּה תאנה"); `[kitta?]` ("[מונחת]").
 
 ### 132
-`[nu {GIŠ}PÈŠ?20] māḫḫan miliddu`
+`[nu {GIŠ}PÈŠ?] māḫḫan miliddu`
 > [וכמו שהתאנה] מתוקה –
 - **פירוק:** `[nu {GIŠ}PÈŠ?] māḫḫan` – "as the fig" ("[וכמו שהתאנה]"); `miliddu` – mili(t)- "sweet" ("מתוקה").
 
 ### 133
-`U ŠA {d}t[elipinu ZI-KA?21] QĀTAMMA militēšt[u?]`
+`U ŠA {d}t[elipinu ZI-KA?] QĀTAMMA militēšt[u?]`
 > כך גם [נפשך?], תֶּ[לִיפִּינוּ], תמתק!
 - **פירוק:** `U ŠA {d}t[elipinu ZI-KA?]` – Akk. u "and" + "your soul, Telipinu" ("כך גם [נפשך?], תֶּ[לִיפִּינוּ]": ZI-KA is restored); `QĀTAMMA` ("כך"); `militēšt[u?]` – militešš- "become sweet", imp. 3sg ("תמתק").
 - **הערות:** נוסחת ההשוואה: *māḫḫan* … *QĀTAMMA* = `כמו ש… – כך …`: כל *QĀTAMMA* – `כך` אחד, בראש המשפט השני; עם *U* / *-a* / *-ya* "גם" – `כך גם …` (133–195, 222); ובאין *QĀTAMMA* אין `כך` (217, 241: `גם …` בלבד). (בדיקת העקביות, 2026-10-31: הטיוטה כתבה `כך גם X – כך Y`, שני `כך` ל־*QĀTAMMA* אחד, בשורות 136–195 ו־222, והוסיפה `כך` ב־217, 241.)
@@ -756,12 +757,12 @@
 - **פירוק:** `{GIŠ}SERDUM=ma=z` – SERDUM "olive" + =ma ("ואילו … הזית"); `māḫḫan` ("כמו ש"); `Ì-ŠU` – "its oil" ("את שמנו"); `ŠÀ-it` – "in (its) heart", instr. ("בלבו"); `[ḫarzi]` – ḫark- "hold", pres. 3sg ("[מחזיק]").
 
 ### 135
-`[{GIŠ}GEŠTIN.HÁD.DU.A māḫḫan] GEŠTIN-an ŠÀ-it ḫarzi22`
+`[{GIŠ}GEŠTIN.HÁD.DU.A māḫḫan] GEŠTIN-an ŠÀ-it ḫarzi`
 > [כמו שהצימוק] את היין בלבו מחזיק –
 - **פירוק:** `[{GIŠ}GEŠTIN.HÁD.DU.A māḫḫan]` – "as the raisin" ("[כמו שהצימוק]"); `GEŠTIN-an` ("את היין"); `ŠÀ-it ḫarzi` ("בלבו מחזיק").
 
 ### 136
-`zikk=a {d}telipinu [LUGAL-un?] ištanzanit ŠÀ-it QĀTAMMA āššu ḫar(a)[k]23`
+`zikk=a {d}telipinu [LUGAL-un?] ištanzanit ŠÀ-it QĀTAMMA āššu ḫar(a)[k]`
 > כך גם אתה, תֶּלִיפִּינוּ, [את המלך?] בנפשך (ו)בלבך בטוב הַחֲזֵק!
 - **פירוק:** `zikk=a {d}telipinu` – "you too, Telipinu" ("כך גם אתה, תֶּלִיפִּינוּ"); `[LUGAL-un?]` ("[את המלך?]"); `ištanzanit ŠÀ-it` – "with soul (and) heart" ("בנפשך (ו)בלבך"); `QĀTAMMA` (in "כך גם"); `āššu` – "well, in good" ("בטוב"); `ḫar(a)[k]` – ḫark-, imp. 2sg ("הַחֲזֵק", vocalized: the imperative, not "the strong").
 - **הערות:** השמן בזית והיין בצימוק – הטוב השמור בפנים; כך יחזיק האל את המלך בלבו.
@@ -787,7 +788,7 @@
 - **פירוק:** `[U ŠA {d}telipinu] ZI-KA` ("[גם] נפשך, [תֶּלִיפִּינוּ]"); `ŠA DUMU.LÚ.U19.LU{MEŠ} uddanāš` – "with the words of mankind" ("עם דברי בני האדם"); `QĀTAMMA` ("כך", preserved: so unbracketed, at the head of the clause); `takšanza ē[šdu]` ("מאוחדת תה[יה]").
 
 ### 141
-`[ZÍZ-tar māḫḫ]an24 parkui`
+`[ZÍZ-tar māḫḫ]an parkui`
 > [כמו ש]הכוסמת טהורה –
 - **פירוק:** `[ZÍZ-tar māḫḫ]an` ("[כמו ש]הכוסמת"); `parkui` – parkui- "pure" ("טהורה").
 
@@ -1141,7 +1142,7 @@
 - **פירוק:** `kardim[iyatta(n)=ššan dāḫḫun]` ("[את זַעְמוֹ לקחתי]").
 
 ### 205
-`[ušdul=š]it39 dāḫḫun`
+`[ušdul=š]it dāḫḫun`
 > [את חט]או לקחתי,
 - **פירוק:** `[ušdul=š]it dāḫḫun` ("[את חט]או לקחתי").
 - **הערות:** [היתר שער: חטאו – *ušdul* (waštul בכתיב d), משוחזר]
@@ -1157,7 +1158,7 @@
 - **פירוק:** `[idalun] EME-an` – "the evil tongue" ("את הלשון [הרעה]"); `dāḫḫun` ("לקחתי").
 
 ### 208
-`id[alun patalḫan dāḫḫun40]`
+`id[alun patalḫan dāḫḫun]`
 > [את כף הרגל הרעה לקחתי].
 - **פירוק:** `id[alun patalḫan dāḫḫun]` – "the evil foot(sole)" ("[את כף הרגל הרעה לקחתי]").
 
@@ -1336,7 +1337,7 @@
 - **פירוק:** `n=ašta namma` ("עוד"); `šarā` ("מעלה"); `UL wezzi` ("אינו בא").
 
 ### 240
-`anda=ad=an ḫar(a)kzi50`
+`anda=ad=an ḫar(a)kzi`
 > בפנים הוא אובד.
 - **פירוק:** `anda=ad=an` ("בפנים הוא"); `ḫar(a)kzi` – ḫark- "perish", pres. 3sg ("אובד").
 - **הערות:** "מה שנכנס אינו יוצא" – ארץ ללא שוב, כבירידת אִשְׁתַּר האכדית (*erṣet lā târi*); `האדמה האפלה` (F37), לא `שאול`.
@@ -1383,8 +1384,8 @@
 
 ### 248
 `GUNNI kalmin tarnaš`
-> האח – את הגזר שילח,
-- **פירוק:** `GUNNI` ("האח"); `kalmin` ("את הגזר"); `tarnaš` ("שילח").
+> הָאָח – את הגזר שילח,
+- **פירוק:** `GUNNI` ("הָאָח"); `kalmin` ("את הגזר"); `tarnaš` ("שילח").
 
 ### 249
 `ANA TÙR a[nd]an UDU{ḪI.A} tarnaš`

@@ -141,7 +141,7 @@
 "ki-i-wa ku-it i-ya-at-tén"
 ]
 ],
-"tr": "Dies (ist es,) was ihr getan habt:1",
+"tr": "Dies (ist es,) was ihr getan habt:",
 "trlang": "DE"
 },
 {
@@ -206,7 +206,7 @@
 "n": "8",
 "sec": "§ 1",
 "hl": "",
-"master": "kwitt=aya1=wa=z ammuk A[N]A DINGIR{MEŠ} {LÚ}SANGA kišḫat",
+"master": "kwitt=aya=wa=z ammuk A[N]A DINGIR{MEŠ} {LÚ}SANGA kišḫat",
 "words": [],
 "mss": [
 [
@@ -220,7 +220,7 @@
 "ku-it-ta-ya-wa-az am-mu-uk A-[N]A DINGIR{MEŠ} {LÚ}SANGA ki-iš-ḫa-at"
 ]
 ],
-"tr": "Auch was das betrifft, dass ICH2 zum Priester f[ü]r die Götter wurde:",
+"tr": "Auch was das betrifft, dass ICH zum Priester f[ü]r die Götter wurde:",
 "trlang": "DE"
 },
 {
@@ -283,7 +283,7 @@
 "ku-it-kán I-NA ŠÀ KUR {URU}ḫa-at-ti ak-ki-iš-ke-et-ta-ri"
 ]
 ],
-"tr": "dass3 im Inneren des Landes Ḫatti gestorben wird.",
+"tr": "dass im Inneren des Landes Ḫatti gestorben wird.",
 "trlang": "DE"
 },
 {
@@ -296,7 +296,7 @@
 [
 "B2",
 "Vs. I 8'",
-"[nu-ká]n2 IŠ-TU KUR {URU}ḫa-at-ti ḫi-in-ká[n _ _ Ú-UL-pá]t ta-ru-up-ta-ri"
+"[nu-ká]n IŠ-TU KUR {URU}ḫa-at-ti ḫi-in-ká[n _ _ Ú-UL-pá]t ta-ru-up-ta-ri"
 ],
 [
 "C1",
@@ -304,7 +304,7 @@
 "nu-kán IŠ-TU KUR {URU}ḫa-at-⸢ti⸣ ḫi-in-kán [a]r-ḫa Ú-UL-pát ta-ru-up-t[a]-ri"
 ]
 ],
-"tr": "Die Seuche wird aus dem Lande Ḫatti nicht4 [f]ort(geschafft und) beendet.",
+"tr": "Die Seuche wird aus dem Lande Ḫatti nicht [f]ort(geschafft und) beendet.",
 "trlang": "DE"
 },
 {
@@ -325,7 +325,7 @@
 "⸢am⸣-mu-uk-ma-az ŠÀ-az la-aḫ-⸢la⸣-aḫ-ḫi-ma-an ⸢Ú⸣-UL tar-uḫ-mi"
 ]
 ],
-"tr": "ICH aber bezwinge die von meinem5 Herzen (ausgehende) Qual nicht.6",
+"tr": "ICH aber bezwinge die von meinem Herzen (ausgehende) Qual nicht.",
 "trlang": "DE"
 },
 {
@@ -346,7 +346,7 @@
 "NÍ.TE-az-ma-za [pí]t-tu-li-ya-an nam-ma Ú-U[L] tar-uḫ-mi ¬¬¬"
 ]
 ],
-"tr": "Die von meinem7 Körper (ausgehende) Angst aber bezwinge ich nich[t] mehr.",
+"tr": "Die von meinem Körper (ausgehende) Angst aber bezwinge ich nich[t] mehr.",
 "trlang": "DE"
 },
 {
@@ -367,7 +367,7 @@
 "⸢nam⸣-ma-za EZEN4{ḪI.A}-ya ku-wa-pí e-eš-ša-aḫ-ḫu-un"
 ]
 ],
-"tr": "Ferner, wenn ich (früher)8 auch Feste durchführte,",
+"tr": "Ferner, wenn ich (früher) auch Feste durchführte,",
 "trlang": "DE"
 },
 {
@@ -388,7 +388,7 @@
 "⸢nu A⸣-NA DINGIR{MEŠ} ḫu-u-ma-an-da-a-aš p[é-r]a-an [EGI]R-pa i-ya-aḫ-ḫa-at"
 ]
 ],
-"tr": "trat ich wieder vor alle Götter.9",
+"tr": "trat ich wieder vor alle Götter.",
 "trlang": "DE"
 },
 {
@@ -409,7 +409,7 @@
 "1-EN É DINGIR-LIM-kán ⸢Ú⸣-UL te-eḫ-ḫu-un"
 ]
 ],
-"tr": "Einen einzelnen Tempel setzte ich nicht (scil. an erste Stelle?).10",
+"tr": "Einen einzelnen Tempel setzte ich nicht (scil. an erste Stelle?).",
 "trlang": "DE"
 },
 {
@@ -430,7 +430,7 @@
 "nu-za ḫi-in-g[a]-ni še-er [A-N]A DINGIR{MEŠ} ḫu-u-ma-an-da-a-aš a-⸢ar-ku⸣-u-wa-ar ⸢e⸣-[eš]-⸢ša⸣-aḫ-ḫu-un"
 ]
 ],
-"tr": "Wegen der Se[u]che m[a]chte ich vor allen Göttern meine11 Falldarlegung(en),12",
+"tr": "Wegen der Se[u]che m[a]chte ich vor allen Göttern meine Falldarlegung(en),",
 "trlang": "DE"
 },
 {
@@ -451,7 +451,7 @@
 "I[K-RI-BI{ḪI.A}-ma-aš-ma-aš-ká]n? x-x-za-aš-ke-nu-u[n]"
 ]
 ],
-"tr": "G[ebete aber ... ]-te ich [für sie]:13",
+"tr": "G[ebete aber ... ]-te ich [für sie]:",
 "trlang": "DE"
 },
 {
@@ -512,6 +512,11 @@
 "C1",
 "Vs. I 27",
 "[{URU}ḫa-at-tu-š]a-aš-wa [ ... tar-uḫ-z]i"
+],
+[
+"?",
+"",
+"Vorderseite I von Exemplar C bricht ab."
 ]
 ],
 "tr": "[Ḫattuš]a bezwingt [nicht ... ].",
@@ -554,6 +559,11 @@
 "B2",
 "Vs. I 24'",
 "[ … SIxSÁ-a]t?-[t]a-ru"
+],
+[
+"?",
+"",
+"Vorderseite I in Exemplar B bricht ab."
 ]
 ],
 "tr": "[das soll (entweder) durch ein Orakel ermit]telt werden",
@@ -620,7 +630,7 @@
 "[ … ] [ _ _ KUR {URU}]ḫa-at-ti ḫi-in-kán Ú-UL SIG5-⸢at⸣-[ta-at]"
 ]
 ],
-"tr": "[Im Inneren des Landes] Ḫatti wur[de] die Seuche nicht gut.14",
+"tr": "[Im Inneren des Landes] Ḫatti wur[de] die Seuche nicht gut.",
 "trlang": "DE"
 },
 {
@@ -652,7 +662,7 @@
 "[ _ _ Š]A DINGIR{MEŠ}-YA ku-i-e-eš {LÚ.MEŠ}NINDA.GUR4.RA-[uš … ] [aš-ša-a]n-te-eš e-še-er"
 ]
 ],
-"tr": "Die [wenigen] Brot- [(und) Weinopferer] meiner15 Götter, die [übr]ig geblieben waren,",
+"tr": "Die [wenigen] Brot- [(und) Weinopferer] meiner Götter, die [übr]ig geblieben waren,",
 "trlang": "DE"
 },
 {
@@ -668,7 +678,7 @@
 "na-at ak-ki-i[š-ka-an-ta-at]"
 ]
 ],
-"tr": "die sta[rben weiter dahin].16",
+"tr": "die sta[rben weiter dahin].",
 "trlang": "DE"
 },
 {
@@ -700,7 +710,7 @@
 "nu ŠA DING[IR{MEŠ} ... ]"
 ]
 ],
-"tr": "Der Gött[er ... ].17",
+"tr": "Der Gött[er ... ].",
 "trlang": "DE"
 },
 {
@@ -764,7 +774,7 @@
 "ku-it-ma-an-ma IŠ-TU UD{KAM}-U[M] ⸢A⸣-BI-YA I-NA KUR {URU}ḫa-at-ti a[k-ki-iš-ke-et-ta-at?]"
 ]
 ],
-"tr": "Solange aber im Lande Ḫatti seit den Tagen18 meines Vaters ges[torben wurde],",
+"tr": "Solange aber im Lande Ḫatti seit den Tagen meines Vaters ges[torben wurde],",
 "trlang": "DE"
 },
 {
@@ -877,7 +887,7 @@
 [
 "A",
 "Vs. 16'",
-"nu LÚ{MEŠ} {URU}ḫa-at-ti ku-it LÚ{MEŠ} {URU}mi-iz-ri-ya IŠ-T[U] {d}IM {URU}ḫa-at-ti3 li-in4-ga-nu-wa-an-te-eš e-še-er"
+"nu LÚ{MEŠ} {URU}ḫa-at-ti ku-it LÚ{MEŠ} {URU}mi-iz-ri-ya IŠ-T[U] {d}IM {URU}ḫa-at-ti li-in-ga-nu-wa-an-te-eš e-še-er"
 ],
 [
 "B1 + 2",
@@ -916,7 +926,7 @@
 "nu ú-⸢e⸣-[er … ] pé-ra-an wa-aḫ-[nu-e-er]"
 ]
 ],
-"tr": "Später19 gewannen die Leute von Ḫatti die Oberhand.20",
+"tr": "Später gewannen die Leute von Ḫatti die Oberhand.",
 "trlang": "DE"
 },
 {
@@ -981,7 +991,7 @@
 [
 "A",
 "Vs. 19'",
-"nu ZAG {KUR}mi-iz-ri {KUR}am-ga wa-al-aḫ-ḫe-er5"
+"nu ZAG {KUR}mi-iz-ri {KUR}am-ga wa-al-aḫ-ḫe-er"
 ],
 [
 "B1 + 2",
@@ -1033,7 +1043,7 @@
 [
 "A",
 "Vs. 20'",
-"nu nam-ma6 (Rasur) wa-al-aḫ-ḫe-er"
+"nu nam-ma (Rasur) wa-al-aḫ-ḫe-er"
 ],
 [
 "B1 + 2",
@@ -1090,7 +1100,7 @@
 [
 "B1 + 2",
 "Vs. II 11",
-"[n]am-ma u-i-e-er7"
+"[n]am-ma u-i-e-er"
 ],
 [
 "C1",
@@ -1124,7 +1134,7 @@
 "na-at ú-e-er"
 ]
 ],
-"tr": "Sie kamen21",
+"tr": "Sie kamen",
 "trlang": "DE"
 },
 {
@@ -1254,7 +1264,7 @@
 "[ … ] kap-pí-la-az-za-at-t[a]"
 ]
 ],
-"tr": "Mein Vater aber wurde feindlich22.",
+"tr": "Mein Vater aber wurde feindlich.",
 "trlang": "DE"
 },
 {
@@ -1436,7 +1446,7 @@
 "[ … ] ku-in e-ep-per"
 ]
 ],
-"tr": "Die Kriegsgefangenen23, die sie ergriffen,",
+"tr": "Die Kriegsgefangenen, die sie ergriffen,",
 "trlang": "DE"
 },
 {
@@ -1454,7 +1464,7 @@
 [
 "B2",
 "Vs. II 26",
-"na-an ma-aḫ-ḫa-a[n] I-NA KUR {URU}!8ḫa-at-ti EGIR-pa ú-wa-t[e-e-er]"
+"na-an ma-aḫ-ḫa-a[n] I-NA KUR {URU}!ḫa-at-ti EGIR-pa ú-wa-t[e-e-er]"
 ],
 [
 "C1 + 3",
@@ -1462,7 +1472,7 @@
 "n[a-a]n [ … ] EGIR-pa ú-wa-te-er"
 ]
 ],
-"tr": "[a]ls sie sie ins Land Ḫatti (mit sich) zurückbrachten24,",
+"tr": "[a]ls sie sie ins Land Ḫatti (mit sich) zurückbrachten,",
 "trlang": "DE"
 },
 {
@@ -1514,7 +1524,7 @@
 "na-a[š … ] ¬¬¬"
 ]
 ],
-"tr": "Seither25 s[t]arb[en] sie (beständig).",
+"tr": "Seither s[t]arb[en] sie (beständig).",
 "trlang": "DE"
 },
 {
@@ -1558,7 +1568,7 @@
 [
 "B2",
 "Vs. II 33",
-"nu-kán ḫi-in-kán9 I-NA KUR {URU}ḫa-at-ti {LÚ.MEŠ}ṢA-AB-TUM ú-e-te-er"
+"nu-kán ḫi-in-kán I-NA KUR {URU}ḫa-at-ti {LÚ.MEŠ}ṢA-AB-TUM ú-e-te-er"
 ],
 [
 "C3",
@@ -1584,7 +1594,7 @@
 [
 "B2",
 "Vs. II 34",
-"nu-kán I-NA ŠÀ {URU}GIDRU-ti a-pé-e-ez-za UD{KAM}-az10 ak-ki-iš-ke-et!-ta-ri"
+"nu-kán I-NA ŠÀ {URU}GIDRU-ti a-pé-e-ez-za UD{KAM}-az ak-ki-iš-ke-et!-ta-ri"
 ],
 [
 "C3",
@@ -1644,7 +1654,7 @@
 "[ _ _ IŠ-TU DINGIR-LI]M a-ri-ya-n[u-un]"
 ]
 ],
-"tr": "ermittelte ich es (durch Orakel) von der Gottheit:26",
+"tr": "ermittelte ich es (durch Orakel) von der Gottheit:",
 "trlang": "DE"
 },
 {
@@ -1696,7 +1706,7 @@
 "[ _ _ {URU}m]i-iz-ri ku-it L[Ú{MEŠ} {URU}ḫa-at-ti-ya] [IŠ-TU {d}IM {URU}ḫ]a-at-ti li-in-g[a-nu-an-te-eš]"
 ]
 ],
-"tr": "was das betrifft, dass die Leute von Ägypten und die Leute von Ḫatti vom Wettergott von Ḫatti unter Eid genommen (waren),27",
+"tr": "was das betrifft, dass die Leute von Ägypten und die Leute von Ḫatti vom Wettergott von Ḫatti unter Eid genommen (waren),",
 "trlang": "DE"
 },
 {
@@ -1719,10 +1729,10 @@
 [
 "C3",
 "Vs. II 40'",
-"[{d}dam-na-aš-ša]-ru-uš-kán ku-it I-NA Š[À-BI … ]11 [ _ _ _ ]"
+"[{d}dam-na-aš-ša]-ru-uš-kán ku-it I-NA Š[À-BI … ] [ _ _ _ ]"
 ]
 ],
-"tr": "(und) was das betrifft, dass die damnaššara-Gottheiten28 sich im Inneren des Tempels des Wettergottes von Ḫatti, meines Herrn, (befinden),",
+"tr": "(und) was das betrifft, dass die damnaššara-Gottheiten sich im Inneren des Tempels des Wettergottes von Ḫatti, meines Herrn, (befinden),",
 "trlang": "DE"
 },
 {
@@ -1850,6 +1860,11 @@
 "C3",
 "Vs. II 46'",
 "[nu-mu-ká]n a-p[í]-y[a-ya … ]"
+],
+[
+"?",
+"",
+"Vorderseite II von Exemplar C bricht ab."
 ]
 ],
 "tr": "Auch da wurde mir (durch Orakel) festgestellt, vor den Wetter[gott von Ḫatt]i, meinen Herrn, zu treten.",
@@ -1871,6 +1886,11 @@
 "B2",
 "Vs. II 50",
 "[ ... ]-x-x [ … ]"
+],
+[
+"?",
+"",
+"Vorderseite II von Exemplar B bricht ab."
 ]
 ],
 "tr": "Und ich hier habe [vor dem Wettergott] den [Fr]evel bekannt:",
@@ -1953,7 +1973,7 @@
 "[ ... ] ⸢an-da⸣ im-ma ša-a-ag-ga-aḫ-ḫi"
 ]
 ],
-"tr": "[ ... ] in [ ... ] weiß ich sehr wohl.29",
+"tr": "[ ... ] in [ ... ] weiß ich sehr wohl.",
 "trlang": "DE"
 },
 {
@@ -1999,6 +2019,11 @@
 "A",
 "Vs. 45'",
 "[ ... ] [a]k-ki-iš-ke-et-ta-r[i] ¬¬¬"
+],
+[
+"?",
+"",
+"Vorderseite von Exemplar A bricht ab; wohl keine Lücke zwischen § 8 und § 9'"
 ]
 ],
 "tr": "[ ... w]ird gestorbe[n].",
@@ -2017,7 +2042,7 @@
 "⸢ma-a-an I-NA ŠÀ KUR {URU}ḫa⸣-a[t-ti] [ak-k]i-iš-ke-et-ta-ri"
 ]
 ],
-"tr": "Während30 im Inneren des Landes Ḫa[tti gestor]ben wird,",
+"tr": "Während im Inneren des Landes Ḫa[tti gestor]ben wird,",
 "trlang": "DE"
 },
 {
@@ -2033,7 +2058,7 @@
 "nu-za k[a?-a-ša] [A-N]A {d}IM {URU}ḫa-at-ti EN-YA [ ... ] [a-pá]d-da še-er e-eš-ša-aḫ-ḫi"
 ]
 ],
-"tr": "mache ich h[ier desw]egen [de]m Wettergott von Ḫatti, meinem Herrn, (gerade)31 meine32 [Falldarlegung].",
+"tr": "mache ich h[ier desw]egen [de]m Wettergott von Ḫatti, meinem Herrn, (gerade) meine [Falldarlegung].",
 "trlang": "DE"
 },
 {
@@ -2049,7 +2074,7 @@
 "nu-ut-⸢ta⸣ [ḫ]a-li-iḫ-li-iš-ke-mi"
 ]
 ],
-"tr": "Ich [w]erfe mich (gerade)33 vor dir nieder.",
+"tr": "Ich [w]erfe mich (gerade) vor dir nieder.",
 "trlang": "DE"
 },
 {
@@ -2175,7 +2200,7 @@
 "[na-a]t EGIR-pa la-a-iš-ke-mi"
 ]
 ],
-"tr": "[di]e löse ich (gerade)34 wieder los,",
+"tr": "[di]e löse ich (gerade) wieder los,",
 "trlang": "DE"
 },
 {
@@ -2196,7 +2221,7 @@
 "na-at-[kán] [šar-ni-i]n-ki-iš-ke-mi"
 ]
 ],
-"tr": "für die [entsch]ädige ich (gerade)35.",
+"tr": "für die [entsch]ädige ich (gerade).",
 "trlang": "DE"
 },
 {
@@ -2243,7 +2268,7 @@
 "[ _ _ N]I-IŠ DINGIR-LIM A-NA {d}10 {URU}ḫa-a[t-ti] [A-NA DINGIR{MEŠ} EN{MEŠ}-Y]A pé-ra-an ar-ḫa ši-pa-a[n-ta-aḫ-ḫu-un]"
 ]
 ],
-"tr": "Ich habe das (zum) Götter[e]id (gehörige) Ritual vor dem Wettergott von Ḫatti [und vor den Göttern, mein]en [Herren], durchgeführt36.",
+"tr": "Ich habe das (zum) Götter[e]id (gehörige) Ritual vor dem Wettergott von Ḫatti [und vor den Göttern, mein]en [Herren], durchgeführt.",
 "trlang": "DE"
 },
 {
@@ -2373,7 +2398,7 @@
 "nu k[a-a-ša] [ … k]u-⸢it⸣ i-ya-a[ḫ-ḫa-ri]"
 ]
 ],
-"tr": "und was das betrifft, dass ich hie[r] (gerade)37 [zum Fluss M]āla gehe:",
+"tr": "und was das betrifft, dass ich hie[r] (gerade) [zum Fluss M]āla gehe:",
 "trlang": "DE"
 },
 {
@@ -2399,7 +2424,7 @@
 "[ … {URU}ḫa-at]-⸢ti⸣ EN-YA DINGIR{MEŠ} [ … ] [ _ ŠA {ÍD}ma-a-l]a EGIR-an tar-[na-at-tén]"
 ]
 ],
-"tr": "Wettergott von Ḫa[t]ti, mein Herr, (und) ihr (anderen) Götter, meine Herren, lasst38 mir das Ritual für den Fluss Mā[l]a zu!",
+"tr": "Wettergott von Ḫa[t]ti, mein Herr, (und) ihr (anderen) Götter, meine Herren, lasst mir das Ritual für den Fluss Mā[l]a zu!",
 "trlang": "DE"
 },
 {
@@ -2828,7 +2853,7 @@
 [
 "A",
 "Rs. 15'",
-"n[u-z]a-kán ŠA A-BI-YA ku-it wa-aš-túl tar-na-an ḫar-mi12"
+"n[u-z]a-kán ŠA A-BI-YA ku-it wa-aš-túl tar-na-an ḫar-mi"
 ],
 [
 "B2",
@@ -2943,6 +2968,11 @@
 "C1",
 "Rs. III 20'",
 "[ _ _ ] x x [ ... ]"
+],
+[
+"?",
+"",
+"Rückseite III von Exemplar C bricht ab."
 ]
 ],
 "tr": "Die wenigen Brot- (und) Weinopferer, die übrig blieben,",
@@ -2987,7 +3017,7 @@
 "[n]u-za ka-a-ša A-NA {d}10 [E]N-YA ḫi-in-ga-ni še-er [a]r-ku-wa-ar e-eš-ša-aḫ-⸢ḫi⸣"
 ]
 ],
-"tr": "Ich hier mache (gerade)39 dem Wettergott, meinem Herrn, wegen der Seuche meine40 Falldarlegung.",
+"tr": "Ich hier mache (gerade) dem Wettergott, meinem Herrn, wegen der Seuche meine Falldarlegung.",
 "trlang": "DE"
 },
 {
@@ -3027,6 +3057,11 @@
 "B1 + 2",
 "Rs. III 46'",
 "nu-mu TI-nu-ut ==="
+],
+[
+"?",
+"",
+"Rückseite III von Exemplar B endet."
 ]
 ],
 "tr": "Lass mich überleben!",
@@ -3061,7 +3096,7 @@
 "MUŠEN-iš-za-kán {GIŠ}tap-ta-ap-pa-an EGIR-pa e-ep-zi"
 ]
 ],
-"tr": "Ein Vogel nimmt (Zuflucht zu) seinem41 Nest,42",
+"tr": "Ein Vogel nimmt (Zuflucht zu) seinem Nest,",
 "trlang": "DE"
 },
 {
@@ -3077,7 +3112,7 @@
 "na-an {GIŠ}tap-ta-⸢ap-pa⸣-aš ḫu-⸢u⸣-[iš-nu-zi]"
 ]
 ],
-"tr": "das Nest [lässt] ihn überle[ben].43",
+"tr": "das Nest [lässt] ihn überle[ben].",
 "trlang": "DE"
 },
 {
@@ -3199,7 +3234,7 @@
 "[ _ _ _ A-NA ARA]D-TI ku-e-[da-ni-ik-ki _ _ _ ]"
 ]
 ],
-"tr": "Oder wenn irgendein Diener einen Frevel (begangen hat)44,",
+"tr": "Oder wenn irgendein Diener einen Frevel (begangen hat),",
 "trlang": "DE"
 },
 {
@@ -3220,7 +3255,7 @@
 "[wa-aš-túl-ma-az-za-k]án A-NA PA-[NI EN-ŠU … ]"
 ]
 ],
-"tr": "seinen45 Frevel aber (vor) sein[em He]rrn bekennt,",
+"tr": "seinen Frevel aber (vor) sein[em He]rrn bekennt,",
 "trlang": "DE"
 },
 {
@@ -3241,7 +3276,7 @@
 "[ … ku-i]t a-pí-ya i-⸢e⸣-[ez-zi]"
 ]
 ],
-"tr": "was sein Herr dann mit ihm macht,46",
+"tr": "was sein Herr dann mit ihm macht,",
 "trlang": "DE"
 },
 {
@@ -3283,7 +3318,7 @@
 "[w]a-aš-túl-ma-za-ká[n … ] [ … ]"
 ]
 ],
-"tr": "Weil er aber seinen47 Frevel (vor) seinem Herrn bekennt,",
+"tr": "Weil er aber seinen Frevel (vor) seinem Herrn bekennt,",
 "trlang": "DE"
 },
 {
@@ -3317,12 +3352,17 @@
 [
 "A",
 "Rs. 28'",
-"[nu EN]-ŠU a-pu-u-un ARAD-⸢DI⸣ EGIR-pa Ú-UL kap13-pu-u-ez-zi"
+"[nu EN]-ŠU a-pu-u-un ARAD-⸢DI⸣ EGIR-pa Ú-UL kap-pu-u-ez-zi"
 ],
 [
 "D",
 "7'",
 "[ … ARAD]-⸢DI EGIR⸣-[pa … ]"
+],
+[
+"?",
+"",
+"Text in Exemplar D bricht ab."
 ]
 ],
 "tr": "[und] sein [Herr] kümmert sich nicht mehr um jenen Diener (scil. hinsichtlich einer Bestrafung).",
@@ -3437,7 +3477,7 @@
 "NAM.RA{ḪI.A}-ya ku-in [ … ]"
 ]
 ],
-"tr": "und wen sie als Zivilgefangene [gebracht haben],48",
+"tr": "und wen sie als Zivilgefangene [gebracht haben],",
 "trlang": "DE"
 },
 {
@@ -3469,7 +3509,7 @@
 "na-at 20-an-ki [Ú-UL k]a-⸢ru-ú a⸣-pé-e-ni-iš-ša-an ki-ša-ri"
 ]
 ],
-"tr": "ist das [nicht b]ereits auf jene Weise zwanzigfach geschehen?49",
+"tr": "ist das [nicht b]ereits auf jene Weise zwanzigfach geschehen?",
 "trlang": "DE"
 },
 {
@@ -3574,7 +3614,7 @@
 "[ ... ] x x [ ... ] [BE-LÍ-Y]A ⸢ar⸣-ku-e-eš-k[e-mi]"
 ]
 ],
-"tr": "Ich hier lege (gerade)50 auch für mich vor [di]r, dem Wettergott von Ḫatti, meinem Herrn, meinen Fall dar.",
+"tr": "Ich hier lege (gerade) auch für mich vor [di]r, dem Wettergott von Ḫatti, meinem Herrn, meinen Fall dar.",
 "trlang": "DE"
 },
 {
@@ -3652,7 +3692,7 @@
 "n[a-at … ] [SIG5-aḫ-ḫ]i-iš-⸢ke⸣-mi"
 ]
 ],
-"tr": "Während ich es (gerade)51 [wiede]r gut mache,",
+"tr": "Während ich es (gerade) [wiede]r gut mache,",
 "trlang": "DE"
 },
 {
@@ -3691,7 +3731,7 @@
 [
 "A",
 "Rs. 40'",
-"na-at le-e nam-ma ak-kán14-zi ¬¬¬"
+"na-at le-e nam-ma ak-kán-zi ¬¬¬"
 ],
 [
 "B2",
@@ -3704,7 +3744,7 @@
 "na-at le-e nam-[ma _ _ _ ]"
 ]
 ],
-"tr": "die sollen nicht (auch noch) sterben!52",
+"tr": "die sollen nicht (auch noch) sterben!",
 "trlang": "DE"
 },
 {
@@ -3774,7 +3814,7 @@
 [
 "B2",
 "Rs. IV 13'",
-"na-aš-ma-at a-ri-ya-še-eš-na-za-ma15 [ ...-at-t]a-ru"
+"na-aš-ma-at a-ri-ya-še-eš-na-za-ma [ ...-at-t]a-ru"
 ],
 [
 "C1",
@@ -3800,7 +3840,7 @@
 [
 "B2",
 "Rs. IV 14'",
-"na-aš-ma-at {LÚ}DINGIR-LIM-ni!16-an-za-ma [me-ma-a]-ú"
+"na-aš-ma-at {LÚ}DINGIR-LIM-ni!-an-za-ma [me-ma-a]-ú"
 ],
 [
 "C1",
@@ -3860,7 +3900,7 @@
 "na-at-za šu-up-pa [še-eš-k]i-iš-kán-zi"
 ]
 ],
-"tr": "Sie legen sich auf reine Weise53 schlafen54.",
+"tr": "Sie legen sich auf reine Weise schlafen.",
 "trlang": "DE"
 },
 {
@@ -3899,7 +3939,7 @@
 [
 "A",
 "Rs. 45'",
-"nu-za DINGIR{MEŠ} BE-LU{MEŠ}17-YA [ ... ]"
+"nu-za DINGIR{MEŠ} BE-LU{MEŠ}-YA [ ... ]"
 ],
 [
 "B",
@@ -3938,7 +3978,7 @@
 "nu-za DINGIR{MEŠ} BE-LU{MEŠ}-YA pa-ra-a ḫa-an-da-a-an-ta-tar ti-ik-ku-uš-nu-wa-an-du"
 ]
 ],
-"tr": "Die Götter, meine Herren, sollen ihr55 göttliches Walten zeigen!",
+"tr": "Die Götter, meine Herren, sollen ihr göttliches Walten zeigen!",
 "trlang": "DE"
 },
 {
@@ -3964,7 +4004,7 @@
 "na-at-za-kán a-pí-ya ku-iš-ki te-eš-ḫi-it a-uš-du"
 ]
 ],
-"tr": "Irgendjemand soll es dann durch seinen56 Traum erkennen!",
+"tr": "Irgendjemand soll es dann durch seinen Traum erkennen!",
 "trlang": "DE"
 },
 {
@@ -4040,9 +4080,14 @@
 "C1",
 "Rs. IV 19'",
 "nu-kán {URUDU}ZI.[KI]N.BAR-aš ⸢{GIŠ}⸣šar-pa-az ku-un-ku-u-e-ni"
+],
+[
+"?",
+"",
+"Text in Exemplar A bricht ab."
 ]
 ],
-"tr": "Wir baumeln an der Spitze einer Na[d]el.57",
+"tr": "Wir baumeln an der Spitze einer Na[d]el.",
 "trlang": "DE"
 },
 {
@@ -4061,6 +4106,11 @@
 "C1",
 "Rs. IV 20'",
 "nu-mu {d}I[M {UR]}Uḫa-at-ti [E]N-YA ḫu-iš-nu-ut"
+],
+[
+"?",
+"",
+"Text in Exemplar B bricht ab."
 ]
 ],
 "tr": "Wetter[gott von] Ḫatti, mein [H]err, lass mich überleben!",
@@ -4109,6 +4159,11 @@
 "C1",
 "Rs. IV 23'",
 "{m}mu-ur-ši-l[i-iš-za _ _ ] [ ... ]-x ḫi-in-⸢ga-ni še⸣-e[r] [ar-ku-w]a-⸢ar⸣ [ _ _ _ ]"
+],
+[
+"?",
+"",
+"Text in Exemplar C bricht ab."
 ]
 ],
 "tr": "[Wie] Muršil[i seine Falldarleg]ung [ ... ] weg[en] der Seuche [ ... macht].",

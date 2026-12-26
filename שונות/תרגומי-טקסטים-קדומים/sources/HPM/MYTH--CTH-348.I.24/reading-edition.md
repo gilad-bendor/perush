@@ -9,7 +9,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 1'
 
 **1** `[ ... ḫ]al[k]in [ ... ]`
-  - A 1': `[ ... ḫ]al-[k]i-in1 (Rasur) [ ... ]`
+  - A 1': `[ ... ḫ]al-[k]i-in (Rasur) [ ... ]`
 **2** `[ ... -a]k? EZEN4-ni anda [ ... ]`
   - A 2': `[ ... -a]k? EZEN4-ni an-da [ ... ]`
 **3** `[ ... ]-ŠU BURU5{ḪI.A} arḫa ME-a[š]`
@@ -22,7 +22,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **5** `[ ... k]aripaškiwan dā[iš]`
   - A 5': `[ ... k]a-ri-pa-aš-ki-u-an da-a-[iš]`
 **6** `[ ... ] anda aranda[n? ... ]`
-  - A 6': `[ ... ]x an-da a-ra-an-⸢da2⸣-a[n?] [ ... ]`
+  - A 6': `[ ... ]x an-da a-ra-an-⸢da⸣-a[n?] [ ... ]`
 **7** `[ ... ] nepišaz [ ... ]`
   - A 7': `[ ... ]x ne-pí-ša-⸢az⸣ [ ... ]`
 **8** `[ ... ](-)an(-)[ ... ]`

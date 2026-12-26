@@ -6,11 +6,11 @@ Licence: CC BY-SA 4.0.
 
 ## §1
 
-**1** Und das Besänftigung(sritual) bezieht man ein.1
+**1** Und das Besänftigung(sritual) bezieht man ein.
 
 ## §2
 
-**2** Am 5. Tag genau ein Anstachelungsritual.2
+**2** Am 5. Tag genau ein Anstachelungsritual.
 
 ## §3
 
@@ -19,7 +19,7 @@ Licence: CC BY-SA 4.0.
 ## §4
 
 **4** Am 7. Tage aber stachelt man (die Gottheit) an
-**5** und nimm[t] (die für) das Anstachelungsritual (notwendigen Materialien) hoch.3
+**5** und nimm[t] (die für) das Anstachelungsritual (notwendigen Materialien) hoch.
 
 ## §5
 
@@ -29,19 +29,19 @@ Licence: CC BY-SA 4.0.
 
 **7** Den Knochen aber, die von weitem aus dem Land hergebracht sind,
 **8** gibt man, solange die Tage des Anstachelungsrituals sind,
-**9** das tägliche Opfer folgendermaßen:4
+**9** das tägliche Opfer folgendermaßen:
 
 ## §7
 
 **10** Sobald man ihn am ersten Tag besänftigt,
 **11** [opf]ert er 1 Schaf dem Sonnengott und den Göttern des Himmels.
-**12** 1 Schaf aber opfert er der Allani, der Sonnengöttin der Erde, und den Göttern [der Erde].5
-**13** [1 Schaf ab]er opfert er Ara.6
+**12** 1 Schaf aber opfert er der Allani, der Sonnengöttin der Erde, und den Göttern [der Erde].
+**13** [1 Schaf ab]er opfert er Ara.
 
 ## §8
 
 **14** „[Was] auch immer wir ihm bewirken,
-**15** [e]s soll ihm rechtens sein!“7
+**15** [e]s soll ihm rechtens sein!“
 **16** [ … ] 8 Schafe opfer[t er] der Seele des Toten.
 
 ## §9
@@ -49,7 +49,7 @@ Licence: CC BY-SA 4.0.
 **17** Am nächsten Morgen aber opfert er 1 Schaf dem Sonnengott und den Göttern des Himmels.
 **18** 1 Schaf aber opfert er der Sonnengöttin der Erde, Allani, und den Göttern der Erde.
 **19** 1 Schaf aber opfert er Ara.
-**20** 1 Rind des Tores1 und 8 Schafe opfert er der Seele des Toten.
+**20** 1 Rind des Tores und 8 Schafe opfert er der Seele des Toten.
 
 ## §10
 

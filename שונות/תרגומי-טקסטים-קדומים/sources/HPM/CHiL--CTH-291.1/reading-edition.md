@@ -228,37 +228,37 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **60** `[… …-š]et kuiški […]`
   - glosses: `[…`  "" · `…-š]et`  "Sein" · `kuiški` kuiški "irgendein:INDFany.NOM.SG.C" · `[…]`  ""
-  - A (Frg. 6) Vs. I 1′ (26′′): `-š]e-⸢et ku-iš⸣-ki [`
+  - A (Frg. 6) Vs. I 1′ (26′): `-š]e-⸢et ku-iš⸣-ki [`
 **61** `[…] … […]`
   - glosses: `[…]`  "" · `…`  "" · `[…]`  ""
-  - A (Frg. 6) Vs. I 2′ (27′′): `] [`
+  - A (Frg. 6) Vs. I 2′ (27′): `] [`
 
 ## Section 14: Mutilazione dell'orecchio di una persona libera (HL 15)
 
 **62** `[… …-]šan kuišk[i …]`
   - glosses: `[…`  "" · `…-]šan`  "" · `kuišk[i` kuiški "irgendein:INDFany.NOM.SG.C" · `…]`  ""
-  - A (Frg. 6) Vs. I 3′ (28′′): `-]ša-an ku-iš-k[i`
+  - A (Frg. 6) Vs. I 3′ (28′): `-]ša-an ku-iš-k[i`
 **63** `[… …-š]ēa … […]`
   - glosses: `[…`  "" · `…-š]ēa`  "" · `…`  "" · `[…]`  ""
-  - A (Frg. 6) Vs. I 4′ (29′′): `-š]e-e-a [`
+  - A (Frg. 6) Vs. I 4′ (29′): `-š]e-e-a [`
 
 ## Section 15: Mutilazione dell'orecchio di un servo o di una serva (HL 16)
 
 **64** `[… GEŠT]U=šan kuišk[i …]`
   - glosses: `[…`  "" · `GEŠT]U=šan` GEŠTU "Ohr:ACC.SG.C=POSS.3SG.ACC.SG" · `kuišk[i` kuiški "irgendein:INDFany.NOM.SG.C" · `…]`  ""
-  - A (Frg. 6) Vs. I 5′ (30′′): `GEŠT]U-ša?-an ku-iš-k[i`
+  - A (Frg. 6) Vs. I 5′ (30′): `GEŠT]U-ša?-an ku-iš-k[i`
 **65** `[…] … […]`
   - glosses: `[…]`  "" · `…`  "" · `[…]`  ""
-  - A (Frg. 6) Vs. I 6′ (31′′): `] [`
+  - A (Frg. 6) Vs. I 6′ (31′): `] [`
 
 ## Section 16: Provocato aborto di una donna libera (HL 17)
 
 **66** `[… …]-uš kuiški pešš[iyazi …]`
   - glosses: `[…`  "" · `…]-uš`  "" · `2`  "" · `kuiški` kuiški "irgendein:INDFany.NOM.SG.C" · `pešš[iyazi` pešš=iye/a- "werfen:3SG.PRS" · `…]`  ""
-  - A (Frg. 6) Vs. I 7′ (32′′): `]x ku-iš-ki pé-eš-š[i-ia-zi`
+  - A (Frg. 6) Vs. I 7′ (32′): `]x ku-iš-ki pé-eš-š[i-ia-zi`
 **67** `[… GÍ]N …[… … …]…[… …]`
   - glosses: `[…`  "" · `GÍ]N` GÍN "Schekel:ACC.PL(UNM)" · `…[…`  "" · `…`  "" · `…]…[…`  "" · `…]`  ""
-  - A (Frg. 6) Vs. I 8′ (33′′): `GÍ]N x[ ]x[ Lücke von etwa drei Zeilen`
+  - A (Frg. 6) Vs. I 8′ (33′): `GÍ]N x[ ]x[ Lücke von etwa drei Zeilen`
 
 ## Section 17: Rapimento di un uomo o di una donna (HL 19a)
 
@@ -1314,7 +1314,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - glosses: `takku` takku "wenn:CNJ" · `GU₄-un` GU₄ "Rind:ACC.SG.C" · `ANŠE.[KUR.RA` ANŠE.KUR.RA "Pferd:ACC.SG(UNM)" · `ANŠE.GÌR.NUN.N]A` ANŠE.GÌR.NUN.NA "Maulesel:ACC.SG(UNM)" · `ANŠE-in` ANŠE "Esel:ACC.SG.C" · `kuiški` kuiški "irgendein:INDFany.NOM.SG.C" · `wemiezzi` wem=iye/a- "finden:3SG.PRS"
   - A (Frg. 4) Rs. III 58: `⸢ták-ku GU₄⸣-un ANŠE.[KUR.RA ANŠE.GÌR.NUN.N]A ANŠE-in ku-iš-ki ú-e-mi-ez-zi`
 **360** `[… L]UGA[L-an …]`
-  - glosses: `[…`  "" · `L]UGA[L-an` LUGAL "König:GEN.SG" · `…]`  ""
+  - glosses: `[…`  "" · `L]UGA[L-an` LUGAL "König:GEN.PL" · `…]`  ""
   - A (Frg. 4) Rs. III 59: `[ L]UGA[L-an`
 **361** `[tak]ku utniya=ma wemiezz[i]`
   - glosses: `[tak]ku` takku "wenn:CNJ" · `utniya=ma` Ⓐ utn=e- "Land:D/L.SG=CNJctr" · `wemiezz[i]` wem=iye/a- "finden:3SG.PRS"

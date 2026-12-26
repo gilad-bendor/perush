@@ -16,16 +16,16 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **2** `… [ … ]`
   - A1+2 Vs. II 1'/Vs. II 2': `x[ … ]`
 **3** `[ ... Ḫ]UL-lu[n] tēn[awan … ]`
-  - A1+2 Vs. II 1'/Vs. II 2': `[ … Ḫ]UL-lu-u[n2] te-e-n[a- … ]`
-**4** `[ … U]L kanē[šanzi]3`
+  - A1+2 Vs. II 1'/Vs. II 2': `[ … Ḫ]UL-lu-u[n] te-e-n[a- … ]`
+**4** `[ … U]L kanē[šanzi]`
   - A1+2 Vs. II 2'/Vs. II 3': `[ … Ú-U]L ka-né-⸢e⸣[- … ]`
 **5** `araš ar[an UL kanēšša]nzi`
-  - A1+2 Vs. II 3'/Vs. II 4': `a-ra-aš a-r[a- _ _ _ _ _ _ _ _ -a]n-zi4`
+  - A1+2 Vs. II 3'/Vs. II 4': `a-ra-aš a-r[a- _ _ _ _ _ _ _ _ -a]n-zi`
 **6** `annanekē[š UL kan]ēššanzi`
   - A1+2 Vs. II 4'/Vs. II 5': `an-na-né-ke-⸢e⸣[- _ _ _ _ _ _ -]eš-ša-an-zi`
 **7** `pappa-ŠE[Š{MEŠ} UL kan]ēššanzi`
   - A1+2 Vs. II 5'/Vs. II 6': `pa-ap-pa(-!)ŠE[Š _ _ _ _ -n]é-e-eš-ša-an-zi`
-**8** `annaš=za DUMU-a[n5 UL k]anēšzi`
+**8** `annaš=za DUMU-a[n UL k]anēšzi`
   - A1+2 Vs. II 6'/Vs. II 7': `⸢an-na-aš⸣-za DUMU-a[n _ _ k]a-né-e-eš- zi`
 **9** `[DUMU-aš=za] AMA-a[n UL k]anēšzi`
   - A1+2 Vs. II 7'/Vs. II 8': `[ _ _ _ ] AMA-a[š _ _ k]a-né-e-eš- zi`
@@ -58,6 +58,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Rs. III 10: `nu ad-d[a-aš … ]`
 **22** `[ … ] ḫaz[- … ]`
   - A1 Rs. III 10: `[ … ] ḫa-az[- … ]`
+  - ? : `(Lücke unbestimmbarer Grösse)`
 
 ## § 4'
 
@@ -69,3 +70,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Rs. IV 3': `[ … w]a-a-tar e-ku`
 **26** `[ … l]ē [ … ]`
   - A1 Rs. IV 4': `[ … l]e-⸢e⸣`
+  - ? : `(Bruch)`

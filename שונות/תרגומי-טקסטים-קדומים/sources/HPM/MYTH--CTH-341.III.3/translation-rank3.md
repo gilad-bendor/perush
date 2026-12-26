@@ -6,16 +6,16 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** [Während1] wir [s]c[h]liefen,
+**1** [Während] wir [s]c[h]liefen,
 **2** wur[de] es hell.
-**3** En[k]idu [begann], wieder zu Gilgamesch [zu] sprec[hen]:2
+**3** En[k]idu [begann], wieder zu Gilgamesch [zu] sprec[hen]:
 **4** „Mein [Bru]der,
 **5** Der Trau[m], den [ich] in dieser Nacht [gesehen habe], (war dieser):
 **6** Anu, Enlil, Ea und der Sonnengott des Himmels [machten? eine] Ver[sammlung?],
 **7** und Anu sprac[h] Enlil gegenüber:
 **8** ‚Warum haben die den Himmelsstier getötet?
 **9** [Und warum] haben sie Ḫuwa[wa] getötet,
-**10** der die Berge von Zeder freige[macht hat]?‘3
+**10** der die Berge von Zeder freige[macht hat]?‘
 **11** Und Anu sprach:
 **12** ‚Auch von ihnen [muss einer sterben]!‘
 **13** Enlil aber sagte:
@@ -25,15 +25,15 @@ Licence: CC BY-SA 4.0.
 ## § 2
 
 **16** Der Sonnengott des Himmels begann, Enlil, dem Helden, zu antwo[rte]n:
-**17** ‚Tötete[n] sie ihn nicht auf dein4 Wort hin, den Himmelsstier und Ḫuwawa?
-**18** Jetzt aber stirbt der unschuldi[ge] Enkidu?‘5
+**17** ‚Tötete[n] sie ihn nicht auf dein Wort hin, den Himmelsstier und Ḫuwawa?
+**18** Jetzt aber stirbt der unschuldi[ge] Enkidu?‘
 **19** Enlil aber wurde auf den Sonnengott des Himmels [ä]rgerlich:
-**20** ‚Warum gehst du täglich mit ihnen nach A[rt] ihres6 Gefährten?‘
-**21** E[nkidu] schlief vorne bei Gilgamesch,7
+**20** ‚Warum gehst du täglich mit ihnen nach A[rt] ihres Gefährten?‘
+**21** E[nkidu] schlief vorne bei Gilgamesch,
 **22** und ihm [fließen?] die Tränen wie [Ka]näle hervor.
 **23** „Mein Bruder,
-**24** du (bist) mir der teure Brude[r],8
-**25** werden sie mich [nicht] (vor) meinem Bruder aufstehen lassen?9
+**24** du (bist) mir der teure Brude[r],
+**25** werden sie mich [nicht] (vor) meinem Bruder aufstehen lassen?
 **26** Ich setze mich zu den Tot[en],
 **27** [überschreite] die Schwell[e] der To[ten],
 **28** und [sehe] meinen teuren Bruder mit den Augen nicht mehr.
@@ -65,14 +65,14 @@ Licence: CC BY-SA 4.0.
 **39** warf [ ... ]
 **40** Als [ ... ] aber [ ... ] sah,
 **41** [ ... ] Gilgamesch [ ... ]
-**42** [ ... ] lief fort in die Berge,10
-**43** und jammert11 [ ... ]
+**42** [ ... ] lief fort in die Berge,
+**43** und jammert [ ... ]
 **44** Wo[hin?] sie das Stroh [bri]ngen,
-**45** [ ... ] ihm eine Frau aber [ ... ] aus dem Haus hervor.12
+**45** [ ... ] ihm eine Frau aber [ ... ] aus dem Haus hervor.
 **46** Gilgamesch machte (es) ebenso.
-**47** Das Land [ ... ]13
+**47** Das Land [ ... ]
 **48** [Er] ging aus dem Land weg
-**49** und dur[chstreifte die Berg[e ... ]14.
+**49** und dur[chstreifte die Berg[e ... ].
 **50** Welche Berge [ ... ],
 **51** (und) welche [Flüss]e er überschritt,
 **52** [weiß? kein] Mensc[h].
@@ -82,7 +82,7 @@ Licence: CC BY-SA 4.0.
 **53** Er tötet [Tie]re:
 **54** (und) einen Wildstier [ ...]t er.
 **55** Als er aber (in) das Innere der Berg[e gelangte?],
-**56** [ ... ] zwei [ ... ]15 Löwen [ ... ]
+**56** [ ... ] zwei [ ... ] Löwen [ ... ]
 **57** [ ... ] ge[langte ... in das] Innere der Berge.
 **58** [ ... ] Vogel [ ... ]
 **59** [ ... d]es [ ... ]
@@ -99,10 +99,10 @@ Licence: CC BY-SA 4.0.
 **64** [Al]s Gilgamesch aber [zum] Mee[r gelangte],
 **65** verneigte er sich vor dem Meer.
 **66** [ ... ]
-**67** „Sei [f]ern,16 großes M[eer]!“
-**68** Die Truppen, [d]ie [ ... ],17
+**67** „Sei [f]ern, großes M[eer]!“
+**68** Die Truppen, [d]ie [ ... ],
 **69** [ ... ] sie [ ... ] Wal[d ... ]
-**70** Das Meer [ ... 18] den Gilgamesch.
+**70** Das Meer [ ... ] den Gilgamesch.
 **71** [ ... begann], [ ... ] die Schicksalsgöttinnen zu verfluchen.
 
 ## § 11'''
@@ -124,7 +124,7 @@ Licence: CC BY-SA 4.0.
 ## § 13''''
 
 **82** Als es aber [h]ell wurde,
-**83** [ ...]t19 Gilgamesch nach Ar[t eines ... ].
+**83** [ ...]t Gilgamesch nach Ar[t eines ... ].
 **84** Als er aber ans [Meer] gelangte,
 **85** si[t]zt? Ziduri, die Wirtin, auf de[m Thron]
 **86** und [ ... ] ih[r] eine [Wa]schschale aus Gol[d].
@@ -132,7 +132,7 @@ Licence: CC BY-SA 4.0.
 ## § 14'''''
 
 **87** [ ... ]
-**88** „[D]u überschreitest es20.“
+**88** „[D]u überschreitest es.“
 **89** [ ... ] zu Ur[schanabi ... ]
 **90** „[D]u (bist) die, die es Tag (und) Nacht überschreitet.“
 **91** [Fol]gendermaßen (sprach) Urschanabi:
@@ -147,21 +147,21 @@ Licence: CC BY-SA 4.0.
 **100** Sie essen [ ... ]
 **101** Urschanabi begann, Gilg[amesch], dem König, zu antworten:
 **102** „Was (ist) [das], Gilgamesch?
-**103** Gehst du ü[ber] das Meer [ ... ]?21
+**103** Gehst du ü[ber] das Meer [ ... ]?
 **104** Sobald du zu d[en] Wasse[rn] des Todes gelangst,
 **105** wenn du (das) machst,
 **106** (dann) ergreife eine Axt mit der Hand
-**107** und [schlage Stangen22] von vierzig Ellen23 oder fünfzig E[llen ab]!“
+**107** und [schlage Stangen] von vierzig Ellen oder fünfzig E[llen ab]!“
 
 ## § 15'''''
 
 **108** Als Gilgamesch die Rede des Urschanabi gehört hatte,
 **109** er[griff er] eine Axt mit der Hand
 **110** und schlug S[t]angen von fünfzig Ellen ab.
-**111** Er schälte sie (und) ri[eb ... ]24
+**111** Er schälte sie (und) ri[eb ... ]
 **112** und leg[te] sie hinauf auf ein Schiff.
-**113** Sie [gingen?] - nur sie beide - auf das Boot, Gilgamesch und Urschanabi.25
-**114** Urš[anabi] ergriff die Ruder?26 mit der Hand.
+**113** Sie [gingen?] - nur sie beide - auf das Boot, Gilgamesch und Urschanabi.
+**114** Urš[anabi] ergriff die Ruder? mit der Hand.
 **115** Gilgames[ch aber] <ergriff> [ ... ] mit der Hand.
 **116** Ein Monat (und) fünfzehn Tage des Weges aber ihnen [ ... ].
 
@@ -185,7 +185,7 @@ Licence: CC BY-SA 4.0.
 **129** [ ... ] mir [ ... ].
 **130** [ ... ] sollen [ ... ]!
 **131** [ ... ]
-**132** [ ... ] Ullu27 [ ... ]
+**132** [ ... ] Ullu [ ... ]
 **133** [ ... ]
 **134** [ ... ]
 **135** [ ... ]
@@ -240,14 +240,32 @@ Licence: CC BY-SA 4.0.
 - § 7'':12: Beckman 2001, 163: „[Whenever] they [must eat(?)] chaff (...)“.
 - § 7'':13: Beckman 2001, 163: „He [abandoned(?)] the land (...)“.
 - § 7'':14: Das Zeichen za ist nach Kollation am Foto radiert.
+- § 7'':T10: Vgl. CHD P 355a.
+- § 7'':T11: Siehe HEG III 256f.
+- § 7'':T12: Anders HED 2 322: „when they bring off the „chaff“, from a woman's house forth [wailing comes?];“
+- § 7'':T13: Beckman 2001, 163: „He [abandoned(?)] the land.“
+- § 7'':T14: Vgl. CHD L-N 8f.
+- § 8'':T15: Siehe CHD L-N 360a mit Hinweisen auf weitere Literatur.
+- § 10''':T16: Eventuell in der Bedeutung: „bleibe fern“. Beckman 2001, 164: „Long may you live...“
+- § 10''':T17: Beckman 2001, 164: „and long may] the minions who belong [to you] live!“
+- § 10''':T18: Beckman 2001, 164: „cursed“.
 - § 12'''':15: Zeichen nach Kollation am Foto mglw. LUGAL.
 - § 12'''':16: Die Zeile ist ab aš über Rasur geschrieben.
 - § 12'''':17: aš über Rasur.
+- § 13'''':T19: Siehe CHD P 199bf. mit Diskussion von Lesung und Bedeutung.
 - § 14''''':18: Nach Kollation am Original könnte das ein nu sein, das durch das aus Rs. IV herüberreichende zi verdrückt ist.
 - § 14''''':19: CHD P 207b ergänzt: pa-aš-ga-aḫ[-ḫu-un?].
+- § 14''''':T20: D.h. das Meer. Vgl. EHS 542.
+- § 14''''':T21: Anders CHD P 151b: „[When(?)] you go a[cross] the sea“ mit einer Ergänzung GIM-an(?) in der Lücke.
+- § 14''''':T22: CLuvLex 269: „stick, staff, pole“.
+- § 14''''':T23: Siehe dazu RlA 7, 518.
 - § 15''''':20: Vgl. Beckman 2001, 165: „(...) Gilgamesh <took> [the poles] in his hand.“
 - § 15''''':21: Lesung nach Kollation Ehelolfs.
+- § 15''''':T24: Siehe CHD Š 202b.
+- § 15''''':T25: Siehe Hoffner – Melchert 2008, 170 Anm. 52.
+- § 15''''':T26: Siehe CHD P 268b mit Diskussion und Hinweisen auf Literatur.
 - § 17'''''':22: Friedrich: -m]u oder -š]e.
+- § 17'''''':T27: Damit dürfte Utnapištim des babylonischen Textes gemeint sein; vgl. Beckman 2001, 165.
 - § 19'''''''':23: Die Position von Text A Vs. II ist aufgrund der fragmentarischen Erhaltung an dieser Stelle unsicher.
 - § 21'''''''''':24: Nach Kollation am Foto ist das Zeichen in Übereinstimmung mit der Autographie sehr wahrscheinlich nicht MAŠ zu lesen.
 - T1: So auch bei Neu StBoT 5, 157. Beckman 2001, 163, übersetzt dagegen: „[ ... ] we will sleep.“ It dawned, [and] Enkidu said to Gilgamesh... „ Vgl. dazu auch Mouton, Rêves, 2007, 111. Aufgrund des Anschlusses mit nu wird der hier gegebenen Variante der Vorrang gegeben.

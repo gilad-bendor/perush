@@ -291,7 +291,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 III 43': `nu-wa-za KUR-e-aš ša-ak-la-in [ _ _ kap-pu-wa]-⸢a⸣-an-zi`
 **114** `ki=ya=wa {NA4}KIŠIB [apiyakku] niniktaru`
   - A1 III 44': `ki-ia-wa {NA4}KIŠIB [ _ _ _ _ _ ] ni-ni-ik-ta-ru ¬¬¬`
-  - § 20' : ``
+  - ? : ``
 
 ## § 20'
 

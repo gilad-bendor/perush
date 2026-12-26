@@ -9,6 +9,6 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## §1
 
 **1** `[ … ] …[ … par]šiyami`
-  - ? x+1: `[ … ] x x ⸢na?⸣ x[ … ] [ … pár-]ši-ia-mi`
+  - A x+1: `[ … ] x x ⸢na?⸣ x[ … ] [ … pár-]ši-ia-mi`
 **2** `GEŠTIN-ia š[ipantaḫḫi … ]⸢{D}⸣ḫepat {URU}šikaltiz[- … ]xx-azziya[- … ] x[ … ]`
-  - ? 2': `GEŠTIN-ia š[i- … ] [ … ]⸢{D}⸣ḫé-pát {URU}ši-kal-ti-iz[- … ] [ … ]xx-az-zi-ia[- … ] [ … ] (Rasur) u-u[š-? … ] ===`
+  - A 2': `GEŠTIN-ia š[i- … ] [ … ]⸢{D}⸣ḫé-pát {URU}ši-kal-ti-iz[- … ] [ … ]xx-az-zi-ia[- … ] [ … ] (Rasur) u-u[š-? … ] ===`

@@ -9,7 +9,7 @@
 ## CTH 373, § 1′ – "לך, ואל אֵלִי ההוא אמור"
 
 ### 1
-`n[u ... ]1`
+`n[u ... ]`
 > ו[…]
 - **פירוק:** `n[u` ("ו"; 1 is HPM's footnote).
 
@@ -60,7 +60,7 @@
 ## CTH 373, § 2′ – "מאז שאמי ילדה אותי"
 
 ### 9
-`ammel3 DINGIR-YA kwit=mu=z(a) AMA-YA ḫāšta`
+`ammel DINGIR-YA kwit=mu=z(a) AMA-YA ḫāšta`
 > אֵלִי, מאז שאמי ילדה אותי –
 - **פירוק:** `ammel DINGIR-YA` – "my god" ("אֵלִי"; 3 is HPM's footnote); `kwit=mu=z(a)` ("מאז ש… אותי"); `AMA-YA` ("אמי"); `ḫāšta` – ḫaš- "give birth", pret. 3sg ("ילדה").
 - **נוסחים:** = SH 75.
@@ -113,7 +113,7 @@
 ## CTH 373, § 3′ – "מעולם לא נשבעתי לשקר"
 
 ### 17
-`kwit=a6 imma miešḫati`
+`kwit=a imma miešḫati`
 > ומה שאכן צמחתי –
 - **פירוק:** `kwit=a` – kuit "as for (the fact) that" + =a ("ומה ש"; 6 is HPM's footnote); `imma` – "indeed" ("אכן"); `miešḫati` – mai- / mie- "grow, prosper", pret. 1sg mid. ("צמחתי"; IL 4).
 - **נוסחים:** ≈ SH 83 (`ומה שאכן […]`).
@@ -158,7 +158,7 @@
 ## CTH 373, § 4′ – לחם לא אכלתי לבדי
 
 ### 24
-`GU4-un=a=šta8 ḫāliaz āppa UL kuššanka karšun`
+`GU4-un=a=šta ḫāliaz āppa UL kuššanka karšun`
 > וגם שור מן המכלאה בחזרה אף פעם לא הפרדתי.
 - **פירוק:** `GU4-un=a=šta` – GU₄ "ox", acc. + =a ("וגם שור"; 8 is HPM's footnote); `ḫāliaz` – ḫali- "pen, corral", abl. ("מן המכלאה"; IN 7.5); `āppa` ("בחזרה"); `UL kuššanka` ("אף פעם לא"); `karšun` – karš- "cut off, separate", pret. 1sg ("הפרדתי"; SH 90).
 - **נוסחים:** ≈ SH 90 (`וגם שור […] הפרדתי`).
@@ -217,7 +217,7 @@
 ## CTH 373, § 5′ – "החיים כרוכים במוות"
 
 ### 34
-`ḫwišwatar=m(u)=apa10 anda ḫingani ḫaminkan`
+`ḫwišwatar=m(u)=apa anda ḫingani ḫaminkan`
 > חיי כרוכים במוות,
 - **פירוק:** `ḫwišwatar=m(u)=apa` – ḫuišwatar "life" + =mu "my" ("חיי"; 10 is HPM's footnote); `anda ḫingani` – ḫenkan "death, doom", d.-l. ("במוות"; SH 101); `ḫaminkan` – ḫamank- "tie, bind", part. ("כרוכים"; `קשר` is *išḫiya-* / *išḫiššar*'s).
 - **הקבלה:** [equivalent] `יְמֵי שְׁנוֹתֵינוּ בָהֶם שִׁבְעִים שָׁנָה` (תהלים צ:י); `לֹא לְעֹלָם אֶחְיֶה` (איוב ז:טז).
@@ -261,7 +261,7 @@
 ## CTH 373, § 6′ – "יגלה לי את חטאי"
 
 ### 41
-`[kinun]=a=mu=z(a) ammel11 DINGIR-YA ŠÀ-ŠU ZI-ŠU ḫūmantet kardit kīnuddu`
+`[kinun]=a=mu=z(a) ammel DINGIR-YA ŠÀ-ŠU ZI-ŠU ḫūmantet kardit kīnuddu`
 > [ועתה] – לי, אֵלִי, את לבו, את נפשו, בכל הלב יפתח!
 - **פירוק:** `[kinun]=a` – "but now", restored ("[ועתה]"; F3); `=mu=z(a)` ("לי"); `ammel DINGIR-YA` ("אֵלִי"; 11 is HPM's footnote); `ŠÀ-ŠU` – "his heart, inside" ("את לבו"); `ZI-ŠU` ("את נפשו"); `ḫūmantet kardit` – "with the whole heart", instr. ("בכל הלב"); `kīnuddu` – kinu- "open, reveal", imp. 3sg ("יפתח"; HL2 164.3).
 - **הקבלה:** [equivalent] `וְאוּלָם מִי יִתֵּן אֱלוֹהַּ דַּבֵּר וְיִפְתַּח שְׂפָתָיו עִמָּךְ` (איוב יא:ה).
@@ -329,7 +329,7 @@
 ## CTH 373, § 7′ – "את החוזק תן לי בחזרה"
 
 ### 53
-`[ … taš]numarr=a12 āppa zik=pat ammel DINGIR-YA piški`
+`[ … taš]numarr=a āppa zik=pat ammel DINGIR-YA piški`
 > […] [ואת החוזק] בחזרה אתה עצמך, אֵלִי, תן!
 - **פירוק:** `taš]numarr=a` – tašnumar "strengthening" + =a, the stem partly restored ("[ואת החוזק]"; 12 is HPM's footnote); `āppa` ("בחזרה"); `zik=pat` ("אתה עצמך"); `ammel DINGIR-YA` ("אֵלִי"); `piški` – pai-, iter. imp. 2sg ("תן").
 - **נוסחים:** ≈ SH 120 (`ולי את היראה ואת החוזק בחזרה, אֵלִי, תן!`).
@@ -337,7 +337,7 @@
 ## CTH 373, § 8′ – "הרועה שלהם – אתה"
 
 ### 54
-`[ … {LÚ}SIPAD-ŠUN]U13 zik`
+`[ … {LÚ}SIPAD-ŠUN]U zik`
 > […] [הרועה שלהם] – אתה.
 - **פירוק:** `{LÚ}SIPAD-ŠUN]U` – SIPA "shepherd" + -ŠUNU "their", restored ("[הרועה שלהם]"; 13 is HPM's footnote); `zik` ("אתה").
 - **נוסחים:** ≈ SH 121 (`אֵל הַשֶּׁמֶשׁ, הרועה של כולם – אתה.`).
@@ -377,7 +377,7 @@
 - **נוסחים:** ≈ SH 127 (`ואֵלִי, אשר אותי […],`) – כאן נשמר הפועל: "חולי נתן".
 
 ### 61
-`nu=mu genzu [ … ]16`
+`nu=mu genzu [ … ]`
 > ולי רחמים […]!
 - **פירוק:** `nu=mu` ("ולי"); `genzu` ("רחמים"; F42; 16 is HPM's footnote).
 - **נוסחים:** ≈ SH 128.
@@ -449,7 +449,7 @@
 ## CTH 373, § 10′ – "אתה עשית אותי, אתה עִצַּבְתָּ אותי"
 
 ### 73
-`{d}UTU-i20 išḫā=mi kāša=z {m}kan(tuzil)iš DINGIR-YA daššanuškē[mi]`
+`{d}UTU-i išḫā=mi kāša=z {m}kan(tuzil)iš DINGIR-YA daššanuškē[mi]`
 > אֵל הַשֶּׁמֶשׁ, אדוני, הנה, אני, קַנְטוּזִילִי, את אֵלִי מחזק לי.
 - **פירוק:** `{d}UTU-i` – voc. ("אֵל הַשֶּׁמֶשׁ"; 20 is HPM's footnote); `išḫā=mi` ("אדוני"; SH 1); `kāša=z` ("הנה … לי"); `{m}kan(tuzil)iš` ("אני, קַנְטוּזִילִי"); `DINGIR-YA` ("את אֵלִי"); `daššanuškē[mi]` – daššanu- / tašnu- "strengthen", iter. pres. 1sg ("מחזק"; ST 1:43).
 - **תרגומים:** HPM: "ich hier, Kantuzili, stärk[e] für mich meinen Gott (gerade)." – האדם "מחזק" את אֵלוֹ במנחותיו ובדבריו, כמו שמשרתי האלה "מחזקים" אותה בבוקר (ST 1:43).
@@ -547,7 +547,7 @@
 ## CTH 373, § 12′ – "בלילה, במשכבי"
 
 ### 89
-`išpanti=mu=ššan22 šašti=mi šānezziš tešḫaš natta ēpzi`
+`išpanti=mu=ššan šašti=mi šānezziš tešḫaš natta ēpzi`
 > בלילה, במשכבי, שינה נעימה אינה תופסת אותי.
 - **פירוק:** = SH 150 (22 is HPM's footnote; *natta* for *UL*).
 - **הקבלה:** [equivalent] `כִּי אָמַרְתִּי תְּנַחֲמֵנִי עַרְשִׂי` (איוב ז:יג).
@@ -581,7 +581,7 @@
 ## CTH 373, § 13′ – "אָנָּא! שמע אותי"
 
 ### 94
-`kinun=a23 šiuni=mi peran tuwaddu ḫalziššaḫḫi`
+`kinun=a šiuni=mi peran tuwaddu ḫalziššaḫḫi`
 > ועתה לפני אֵלִי "אָנָּא!" אני קורא.
 - **פירוק:** `kinun=a` ("ועתה"; F3; 23 is HPM's footnote); `šiuni=mi peran` – "before my god" ("לפני אֵלִי"); `tuwaddu` – duwaddu ("אָנָּא"; F41); `ḫalziššaḫḫi` ("אני קורא"; SH 155).
 - **נוסחים:** ≈ SH 155 (`עתה לפני הָאֵל "חֲמוֹל!" אני קורא.`) – שם *duddu* "חֲמוֹל!", כאן *tuwaddu* "אָנָּא!".

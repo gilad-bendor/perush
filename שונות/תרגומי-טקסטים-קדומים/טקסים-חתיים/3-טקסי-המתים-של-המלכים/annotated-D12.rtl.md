@@ -599,8 +599,8 @@
 
 ### 106
 `nu 2 {GI}gurdali IŠTU NINDA{ḪI.A} GA.KIN.AG par[š]iante[t šun]nanzi`
-> ושני סלים בלחמים (ו)בגבינה פרוסים [ממלאים],
-- **פירוק:** `nu 2 {GI}gurdali` – {GI}gurtali- "reed basket" ("ושני סלים"); `IŠTU NINDA{ḪI.A} GA.KIN.AG` – "with breads, cheese" ("בלחמים (ו)בגבינה"); `par[š]iante[t` – paršiya- "break", part. instr. ("פרוסים"); `šun]nanzi` – šunna- "fill", pres. 3pl (restored) ("ממלאים").
+> ושתי סלסלות בלחמים (ו)בגבינה פרוסים [ממלאים],
+- **פירוק:** `nu 2 {GI}gurdali` – {GI}gurtali- "reed basket" ("ושתי סלסלות"); `IŠTU NINDA{ḪI.A} GA.KIN.AG` – "with breads, cheese" ("בלחמים (ו)בגבינה"); `par[š]iante[t` – paršiya- "break", part. instr. ("פרוסים"); `šun]nanzi` – šunna- "fill", pres. 3pl (restored) ("ממלאים").
 
 ### 107
 `menaḫḫanda=ma {GIŠ}INBI{ḪI.A} ḫūmanda {GI[}ŠPÈŠ {GIŠ}GEŠTIN ḪÁD.DU.A {GIŠ}S]ERDUM {GIŠ}šamammanza {GIŠ}ḪAŠḪUR {GIŠ}ḪAŠḪUR.KUR.RA kuitt[a parā imm]iyanzi`

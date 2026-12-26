@@ -511,9 +511,10 @@
 
 ### 11.10
 `1 UP-NU ZÌ.DA ŠE 1 SILA₄ ki-i-ma A-NA SÍSKUR am-ba-ši da-an-zi`
-> חופן אחד קמח שעורה, טלה אחד – ואילו את הללו לטקס הַשְּׂרֵפָה? הם לוקחים.
-- **פירוק:** `UP-NU` – UPNU "handful" (Akk.) ("חופן"); `ZÌ.DA ŠE` – ZÌ.DA "flour" + ŠE "barley" ("קמח שעורה"); `1 SILA₄` – SILA₄ "lamb" ("טלה אחד"); `ki-i-ma` – kā- "this", n. pl. + -ma ("ואילו את הללו"); `A-NA SÍSKUR` – ANA SÍSKUR "to the ritual" ("לטקס"); `am-ba-ši` – ambašši- (Hurr.), a burnt offering ("השרפה"); `da-an-zi` – dā- "take", pres. 3pl ("לוקחים").
-- **הקבלה:** [equivalent] ↔ `עֹלָה אִשֵּׁה רֵיחַ נִיחוֹחַ` (ויקרא א:ט) – *ambašši-* הוא הקרבן הנשרף כולו (14.4: "טלה לשרפה שורפים"). השם העברי של קרבן כזה נשאר בהערה.
+> חופן אחד קמח שעורה, טלה אחד – ואילו את הללו לטקס הָאַמְבַּשִּׁי הם לוקחים.
+- **פירוק:** `UP-NU` – UPNU "handful" (Akk.) ("חופן"); `ZÌ.DA ŠE` – ZÌ.DA "flour" + ŠE "barley" ("קמח שעורה"); `1 SILA₄` – SILA₄ "lamb" ("טלה אחד"); `ki-i-ma` – kā- "this", n. pl. + -ma ("ואילו את הללו"); `A-NA SÍSKUR` – ANA SÍSKUR "to the ritual" ("לטקס"); `am-ba-ši` – ambašši- (Hurr.), a burnt offering ("הָאַמְבַּשִּׁי"); `da-an-zi` – dā- "take", pres. 3pl ("לוקחים").
+- **הקבלה:** [equivalent] ↔ `עֹלָה אִשֵּׁה רֵיחַ נִיחוֹחַ` (ויקרא א:ט) – *ambašši-* הוא הקרבן הנשרף כולו (14.4: "טלה לאמבשי הם שורפים"). השם העברי של קרבן כזה נשאר בהערה.
+- **הערת שוליים:** אַמְבַּשִּׁי (*ambašši*): מילה חורית לקרבן נשרף.
 
 ### 11.11
 `nu-uš-ša-an ki-i ḫu-u-ma-an pé-di ḫa-an-da-a-an-zi UD 2{KAM} QA-TI`
@@ -640,7 +641,7 @@
 - **הערות:** הפועל הלווי *arnaminti* ("הם עושים לו …") אינו ידוע (TLHdig: "להקריב(?)"); מן ההמשך, "והוא קם", נראה שאדון הטקס היה כרוע או שוכב.
 
 
-## § 14 – השַׁרְלַתִּי והשרפה
+## § 14 – השַׁרְלַתִּי והאַמְבַּשִּׁי
 
 ### 14.1
 `na-aš EGIR SÍSKUR šar-la-at-ti ti-ia-⸢zi⸣ nu SISKUR šar-la-at-ta-aš`
@@ -660,8 +661,8 @@
 
 ### 14.4
 `E[GI]R-⸢ŠU-ma⸣ SILA₄ am-ba-aš-ši-ti-i wa-ar-nu-wa-an-zi`
-> ואילו אחר כך טלה לַשְּׂרֵפָה? הם שורפים,
-- **פירוק:** `E[GI]R-⸢ŠU-ma⸣` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `SILA₄` – SILA₄ "lamb" ("טלה"); `am-ba-aš-ši-ti-i` – ambašši- (Hurr.), a burnt offering, d.-l. ("לשרפה"); `wa-ar-nu-wa-an-zi` – warnu- "burn", pres. 3pl ("שורפים").
+> ואילו אחר כך טלה לאַמְבַּשִּׁי הם שורפים,
+- **פירוק:** `E[GI]R-⸢ŠU-ma⸣` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `SILA₄` – SILA₄ "lamb" ("טלה"); `am-ba-aš-ši-ti-i` – ambašši- (Hurr.), a burnt offering, d.-l. ("לאַמְבַּשִּׁי"); `wa-ar-nu-wa-an-zi` – warnu- "burn", pres. 3pl ("שורפים").
 
 ### 14.5
 `nu E[N SÍS]KUR UŠ-KE-EN na-aš-za ar-ḫa I-NA É-ŠU pa-iz-zi`
@@ -1155,7 +1156,7 @@
 
 ### 26.1
 `nu SISKUR zu-ur-ki-⸢ia⸣-aš IŠ-TU MÁŠ.TUR ši-pa-an-da-an-zi`
-> ואת טקס הזוּרְקִי בִּגְדִי הם מקריבים,
+> ואת טקס הזוּרְקִי בַּגְּדִי הם מקריבים,
 - **פירוק:** `SISKUR` – SÍSKUR "ritual" ("טקס"); `zu-ur-ki-⸢ia⸣-aš` – zurki- "blood(-rite)" (Hurr.), gen. ("הזורקי"); `IŠ-TU MÁŠ.TUR` – IŠTU "with" + MÁŠ.TUR "kid" ("בגדי"); `ši-pa-an-da-an-zi` – šipant- "libate, offer", pres. 3pl ("מקריבים").
 
 ### 26.2
@@ -1165,8 +1166,8 @@
 
 ### 26.3
 `EGIR-ŠU-ma SILA₄ ⸢am⸣-ba-aš-ši wa-⸢ra⸣-a-ni EGIR-ŠU-ma A-NA DINGIR-LIM`
-> ואילו אחר כך טלה לַשְּׂרֵפָה? נשרף; ואילו אחר כך לָאֵלָה,
-- **פירוק:** `EGIR-ŠU-ma` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `SILA₄` – SILA₄ "lamb" ("טלה"); `⸢am⸣-ba-aš-ši` – ambašši- (Hurr.), a burnt offering ("לשרפה"); `wa-⸢ra⸣-a-ni` – war- "burn", pres. 3sg mp. ("נשרף"); `EGIR-ŠU-ma` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `A-NA DINGIR-LIM` – ANA DINGIR-LIM "to the deity" ("לָאֵלָה").
+> ואילו אחר כך טלה לאַמְבַּשִּׁי נשרף; ואילו אחר כך לָאֵלָה,
+- **פירוק:** `EGIR-ŠU-ma` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `SILA₄` – SILA₄ "lamb" ("טלה"); `⸢am⸣-ba-aš-ši` – ambašši- (Hurr.), a burnt offering ("לאַמְבַּשִּׁי"); `wa-⸢ra⸣-a-ni` – war- "burn", pres. 3sg mp. ("נשרף"); `EGIR-ŠU-ma` – EGIR-ŠU "afterwards" + -ma ("ואילו אחר כך"); `A-NA DINGIR-LIM` – ANA DINGIR-LIM "to the deity" ("לָאֵלָה").
 
 ### 26.4
 `IŠ-TU LÚ˽{GIŠ}⸢BANŠUR⸣ TU₇{ḪI.A} ḫu-u-ma-an-da 1 {NINDA}a-a-an *〈〈ŠA ½ GU₄〉〉*`
@@ -1214,8 +1215,8 @@
 
 ### 26.12
 `nu am-ba-aš-ši 1 SILA₄ 20 NINDA.SIG{MEŠ} 1 {NINDA}mu-u-la-ti-iš ŠA ½ UP-NI`
-> ולַשְּׂרֵפָה? טלה אחד, עשרים לחמים דקים, לחם־מוּלָטִי אחד של חצי חופן,
-- **פירוק:** `am-ba-aš-ši` – ambašši- (Hurr.), a burnt offering ("ולשרפה"); `1 SILA₄` – SILA₄ "lamb" ("טלה אחד"); `20 NINDA.SIG{MEŠ}` – NINDA.SIG "thin bread", pl. ("עשרים לחמים דקים"); `1 {NINDA}mu-u-la-ti-iš` – {NINDA}mulati-, a bread ("לחם־מולטי אחד"); `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן").
+> ולאַמְבַּשִּׁי טלה אחד, עשרים לחמים דקים, לחם־מוּלָטִי אחד של חצי חופן,
+- **פירוק:** `am-ba-aš-ši` – ambašši- (Hurr.), a burnt offering ("ולאַמְבַּשִּׁי"); `1 SILA₄` – SILA₄ "lamb" ("טלה אחד"); `20 NINDA.SIG{MEŠ}` – NINDA.SIG "thin bread", pl. ("עשרים לחמים דקים"); `1 {NINDA}mu-u-la-ti-iš` – {NINDA}mulati-, a bread ("לחם־מולטי אחד"); `½ UP-NI` – ½ UPNU "half a handful" (Akk.) ("חצי חופן").
 
 ### 26.13
 `1 NINDA.Ì ½ UP-NI 1 UP-NU ZÌ.DA ŠE ½ UP-NI Ì.GIŠ ½ UP-NI Ì.NUN`
@@ -1229,8 +1230,8 @@
 
 ### 26.15
 `SILA₄ am-ba-aš-ši pí-an-zi nam-ma-kán ú-li-ḫi-in A-NA DINGIR-LIM`
-> את הטלה לַשְּׂרֵפָה? הם נותנים. ועוד: את הָאוּלִיחִי אֶל הָאֵלָה
-- **פירוק:** `SILA₄` – SILA₄ "lamb" ("טלה"); `am-ba-aš-ši` – ambašši- (Hurr.), a burnt offering ("לשרפה"); `pí-an-zi` – pai- "give", pres. 3pl ("נותנים"); `nam-ma-kán` – namma "again, further" ("ועוד"); `ú-li-ḫi-in` – uliḫi- (Hurr.), a woollen cult object, acc. ("הָאוּלִיחִי"); `A-NA DINGIR-LIM` – ANA DINGIR-LIM "to the deity" ("אל הָאֵלָה").
+> את הטלה לאַמְבַּשִּׁי הם נותנים. ועוד: את הָאוּלִיחִי אֶל הָאֵלָה
+- **פירוק:** `SILA₄` – SILA₄ "lamb" ("טלה"); `am-ba-aš-ši` – ambašši- (Hurr.), a burnt offering ("לאַמְבַּשִּׁי"); `pí-an-zi` – pai- "give", pres. 3pl ("נותנים"); `nam-ma-kán` – namma "again, further" ("ועוד"); `ú-li-ḫi-in` – uliḫi- (Hurr.), a woollen cult object, acc. ("הָאוּלִיחִי"); `A-NA DINGIR-LIM` – ANA DINGIR-LIM "to the deity" ("אל הָאֵלָה").
 
 ### 26.16
 `an-da pé-e-da-an-zi nu-uš-ša-an ú-li-ḫi-in`

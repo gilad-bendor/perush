@@ -12,7 +12,7 @@ Licence: CC BY-SA 4.0.
 ## § 2'
 
 **3** [ ... gut]e Lippen!
-**4** Sprecht IHR1 [...] vor der Sonnengöttin der Er[de] g[ut(-) ... ]!2
+**4** Sprecht IHR [...] vor der Sonnengöttin der Er[de] g[ut(-) ... ]!
 
 ## § 3'
 

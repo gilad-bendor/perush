@@ -27,5 +27,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **9** `nu=k[an? ... ]`
   - A 9': `nu-k[án? ... ]`
 **10** `[ ... ]`
-  - A 10': `x1[`
+  - A 10': `x[`
   - A : `Text bricht ab.`

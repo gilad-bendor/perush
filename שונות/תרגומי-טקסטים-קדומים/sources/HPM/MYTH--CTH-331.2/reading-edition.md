@@ -8,7 +8,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 ## § 1'
 
-**1** `[ta]rp[iš marrattat]1`
+**1** `[ta]rp[iš marrattat]`
   - A Vs. I 1': `[ta-a]r-p[í-iš ... ]`
 **2** `[ ... marr]atta[t]`
   - A Vs. I 1': `[ ... ] [mar-r]a-at-ta-a[t]`
@@ -37,10 +37,10 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. I 7': `[ma]r-ra-at-ta-ta-aš`
 **13** `n=aš=kan u-[ ... ]`
   - A Vs. I 7': `na-aš-kán ú-[ ... ]`
-**14** `[DUMU].LÚ.U19.[L]U tuekkeš=šeš2 [ ... ] KI.MIN`
+**14** `[DUMU].LÚ.U19.[L]U tuekkeš=šeš [ ... ] KI.MIN`
   - A Vs. I 8': `[DUMU].LÚ.⸢U19⸣.[L]U tu-ek-ke-eš-še-eš x[ ... ] [ ... ]x-x KI.MIN`
 **15** `nu=ššan[ ... ]`
   - A Vs. I 9': `nu-uš-ša-an[ ... ]`
 **16** `[ ... ]ištan[za?- ... ]`
-  - A Vs. I 10': `[ ... ]⸢iš⸣-ta-⸢an3⸣-[za?- ... ]`
+  - A Vs. I 10': `[ ... ]⸢iš⸣-ta-⸢an⸣-[za?- ... ]`
   - A : `Text bricht ab.`

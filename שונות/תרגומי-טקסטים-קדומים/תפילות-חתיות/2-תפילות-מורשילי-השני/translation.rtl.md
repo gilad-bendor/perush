@@ -1082,7 +1082,7 @@ To change the text, edit those files and run: python3 -I -B tools/hittite_tools.
 **4:58** […] [אֵלִים], אֲדוֹנַי, של כולם […]  
 **4:59** […] [מימי קדם], כמו […]  
 **4:60** […]  
-**4:61** […]  
+**4:61** ועתה […]  
 **4:62** […] כמו […]  
 **4:63** […] להקריב [החלו] […]  
 
@@ -1419,7 +1419,7 @@ To change the text, edit those files and run: python3 -I -B tools/hittite_tools.
 
 ### CTH 380.1, § 5'' – (שבר) הדבש
 
-**1:38** […] כבשה […] וגם דבש לשְׂרֵפָה? […]  
+**1:38** […] כבשה […] וגם דבש לאַמְבַּשִּׁי […][^GA1]  
 
 ### CTH 380.1, § 6'' – אִכְלִי, שְׁתִי ורְוִי
 
@@ -1462,3 +1462,7 @@ To change the text, edit those files and run: python3 -I -B tools/hittite_tools.
 ### CTH 380.3, § 2' – (שבר)
 
 **3:2** […]  
+
+---
+
+[^GA1]: אַמְבַּשִּׁי (*ambašši*): מילה חורית לקרבן נשרף.

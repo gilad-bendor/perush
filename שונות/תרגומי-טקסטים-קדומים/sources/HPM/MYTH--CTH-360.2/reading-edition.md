@@ -18,9 +18,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **3** `[{LÚ}ḪUL-aš ŠE]Š-aš {LÚ}NÍG.SI.SÁ [ŠEŠ-ši memiškiuw]an dāiš`
   - A 3': `[ ... ŠE]Š-aš {LÚ}NÍG.SI.SÁ [ ... ] [me-mi-iš-ki-u-wa]-an da-a-iš`
 **4** `e-[ ... a]rputta ani-[ ... ]`
-  - A 4': `e-x[ ... ] [ ... a]r-pu1-ut-ta a-ni-x[ ... ]`
+  - A 4': `e-x[ ... ] [ ... a]r-pu-ut-ta a-ni-x[ ... ]`
 **5** `[ ... ]-šawazaš anda tiyawe[n ... ]`
-  - A 6': `[ _ (_) ]x-x-ša-wa-za-aš an-da2 ti-ya-u-⸢e⸣-[en ... ]`
+  - A 6': `[ _ (_) ]x-x-ša-wa-za-aš an-da ti-ya-u-⸢e⸣-[en ... ]`
 **6** `[ ... ]-⸢ni⸣ ḫar(a)škiwe[n]`
   - A 7': `[ (_) ]x-⸢ni⸣ ḫar-aš-ki-u-e-[en] ¬¬¬`
 
@@ -36,6 +36,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A 12': `e-ku-ut-ta(-)x[ ... ]`
 **11** `[ ... ]-⸢an⸣ [ ... ]`
   - A 13': `x-⸢an⸣ [ ... ]`
+  - ? : `KBo 19.104 bricht ab.`
 
 ## § 4''
 

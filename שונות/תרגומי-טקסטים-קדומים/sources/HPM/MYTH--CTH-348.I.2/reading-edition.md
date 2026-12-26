@@ -15,7 +15,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **3** `[ ... EGI]R-pa? {URU}kummiya URU-r[i ... ]`
   - A 3': `[ ... EGI]R?-pa {URU}kum-mi-ya URU-r[i] [ ... ]`
 **4** `[ ... ]-za {URU}duddulla URU-r[i ... ]-et`
-  - A 4': `[ ... ]x-za1 {URU}du-ud-du-ul-la URU-r[i] [ ... ]-et`
+  - A 4': `[ ... ]x-za {URU}du-ud-du-ul-la URU-r[i] [ ... ]-et`
 **5** `{MUŠ}ḫedammun=ma=ka[n ... menaḫḫand]a šallanuškanzi`
   - A 5': `{MUŠ}ḫé-dam-mu-un-ma-ká[n] [ ... me-na-aḫ-ḫa-an-d]a šal-la-nu-uš-kán-zi`
 **6** `[ ... ]`
@@ -23,7 +23,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **7** `[ ... ]=kan Ì-i tianzi`
   - A 7': `[ ... ]x-kán Ì-i ti-an-zi`
 **8** `[ ... ]`
-  - A 8': `[ ... ]x2`
+  - A 8': `[ ... ]x`
 **9** `n=an A-ni tianzi`
   - A 8': `na-an A-ni ti-an-zi`
 **10** `nu E-EN-Z[I ... ]`
@@ -34,12 +34,12 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A 10': `[a-d]a-an-na-ma-aš-ši 2 LI-IM GU4{ḪI.A} [ ... pé]-⸢eš⸣-kán-zi`
 **13** `MÁŠ.TUR=ma SILA4=ya kwin [ ... peškanz]i`
   - A 11': `MÁŠ.TUR-ma SILA4-ya ku-in [ ... pé-eš-kán-z]i`
-**14** `nu=ššan3 kappuwauwar=pat UL`
+**14** `nu=ššan kappuwauwar=pat UL`
   - A 12': `nu-uš<-ša-an> kap-pu-wa-u-wa-ar-pát Ú-UL`
 **15** `[ ... GU4{ḪI]}.A ANŠE.KUR.RA{MEŠ}=ya LIM-tili azzikkez[zi]`
   - A 13': `[ ... GU4{ḪI]}.⸢A⸣ ANŠE.KUR.RA{MEŠ}-ya LI-IM-ti-li az-zi-ik-ke-ez-[zi]`
 **16** `[ ... id]ālamūš? ḫarziyaluš BIL.ZA.ZA{ḪI.A} [ ... ]`
-  - A 14': `[ ... i-da?]-⸢a⸣-la-mu-u-uš4 ḫar-zi-ya-lu-uš BIL.ZA.ZA{ḪI.A} [ ... ]`
+  - A 14': `[ ... i-da?]-⸢a⸣-la-mu-u-uš ḫar-zi-ya-lu-uš BIL.ZA.ZA{ḪI.A} [ ... ]`
 **17** `[ ... ] parā {GIŠ}MEŠEDDU mān [ ... ]-kezzi`
   - A 15': `[ ... ]x pa-ra-a {GIŠ}ME-ŠE-ED-DU ma-a-an [ ... ]x-⸢ke⸣-ez-zi`
 **18** `n=aš=kan weteni [ ... ]-zi`
@@ -55,5 +55,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **23** `[ ... -z]i`
   - A 22': `[ ... -z]i`
 **24** `nu 99? [ ... ]-z[i]`
-  - A 22': `nu5 99? x[ ... ] [ ... ]-z[i] ===`
+  - A 22': `nu 99? x[ ... ] [ ... ]-z[i] ===`
   - A : `Text bricht ab.`

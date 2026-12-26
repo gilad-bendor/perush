@@ -57,7 +57,7 @@ Licence: CC BY-SA 4.0.
 **40** The ringed bull [they bring]
 **41** [and] he [s]ays[ as follows]:
 **42** “The god [of] the enem[y] who [caused this plague],
-**43** if he is a male god, to you I have gi[ven] an [ado]rned, ringed, and powerful(?)1 bull.
+**43** if he is a male god, to you I have gi[ven] an [ado]rned, ringed, and powerful(?) bull.
 **44** You, O male god, be pacified.
 **45** Let [th]is bull carry [this plague] back into the land of the enemy.
 **46** [Turn again in friendship to the king, to the prin]ces, the lords, the army and to the la[nd of Hatti].”

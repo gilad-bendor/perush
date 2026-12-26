@@ -104,9 +104,9 @@
 
 ### 14
 `[nu=ššan kī ḫū]man {GI}padd[anī d]āi`
-> [ואת כ]ל [זה] על הפַּדַּנִי שָׂמָה.
-- **פירוק:** `[nu=ššan` – nu + =ššan (restored; "[ו־]"); `kī` – kā- "this", acc. n. (restored; "[את] … [זה]"); `ḫū]man` – ḫūmant- "all" (partly restored; "[כ]ל"); `{GI}padd[anī` – GI paddani-, a reed tray or basket, d.-l. ("על הפַּדַּנִי"); `d]āi` – dai- "put", pres. 3sg ("שָׂמָה").
-- **תרגומים:** Christiansen (HPM): "[Und] dies alles [l]egt sie [in einen] Ko[rb]." – "Korb" ל־*GI paddani-*; אנו בתעתיק (`הפַּדַּנִי`), בלי לנחש את צורתו.
+> [ואת כ]ל [זה] על הסל שָׂמָה.
+- **פירוק:** `[nu=ššan` – nu + =ššan (restored; "[ו־]"); `kī` – kā- "this", acc. n. (restored; "[את] … [זה]"); `ḫū]man` – ḫūmant- "all" (partly restored; "[כ]ל"); `{GI}padd[anī` – GI paddani-, a reed tray or basket, d.-l. ("על הסל"); `d]āi` – dai- "put", pres. 3sg ("שָׂמָה").
+- **תרגומים:** Christiansen (HPM): "[Und] dies alles [l]egt sie [in einen] Ko[rb]." – "Korb" ל־*GI paddani-*; וכך גם אנו, `הסל`, כמו *pattar* בטקסים האחרים.
 - **הערות:** *paddani-* (עם הסימן "קנה") – מגש או סל של קנה, שעליו הכול מונח ומוגש. הפועל בגוף שלישי – אַמְבַּזִּי עצמה (ראו המבוא).
 
 ## §4 – הצמר: מן הרגליים עד הראש
@@ -140,8 +140,8 @@
 
 ### 19
 `[n=an=]šan {GI}paddanī dāi`
-> [ואותו] על הפַּדַּנִי שָׂמָה.
-- **פירוק:** `[n=an=]šan` – nu + =an "it" + =šan (restored; "[ואותו]"); `{GI}paddanī` – paddani-, d.-l. ("על הפַּדַּנִי"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
+> [ואותו] על הסל שָׂמָה.
+- **פירוק:** `[n=an=]šan` – nu + =an "it" + =šan (restored; "[ואותו]"); `{GI}paddanī` – paddani-, d.-l. ("על הסל"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
 - **תרגומים:** Christiansen (HPM): "[Und sie legt [sie] in den Korb."
 
 ## §5 – "משוך את הרעה"
@@ -233,7 +233,7 @@
 ## §8 – "אַל תיאבק בהם עוד"
 
 ### 31
-`{D}Zarnizaš {D}Tarpattaššiš lē=war=[uš] namma zaḫḫiškiši17`
+`{D}Zarnizaš {D}Tarpattaššiš lē=war=[uš] namma zaḫḫiškiši`
 > "זרניזה, תרפתשי – אַל תיאבק [בהם] עוד!
 - **פירוק:** `{D}Zarnizaš` – Zarniza, nom.-voc. ("זרניזה"); `{D}Tarpattaššiš` – Tarpattašši, nom.-voc. ("תרפתשי"); `lē=war=[uš]` – lē "do not" + =war + =uš "them", acc. pl. (partly restored; "אַל … [בהם]"); `namma` – namma "further, any more" ("עוד"); `zaḫḫiškiši` – zaḫḫ- "fight, strike", iterative pres. 2sg ("תיאבק", HL2 `נאבק`).
 - **נוסחים:** B שומר את סוף המשפט (`namma zaḫḫiškiši`).
@@ -254,7 +254,7 @@
 - **פירוק:** `nu=wa=šmaš` – nu + =wa + =šmaš "from them" ("מעליהם"); `idālu` – idālu "evil", acc. ("ואת הרעה"); `katt[an` – kattan "from beside" (in "מעליהם"); `arḫa]` – arḫa "away" (restored; "[הלאה]"); `nanni` – nanna- "drive, lead (away)", imper. 2sg ("הרחק").
 - **נוסחים:** B כותב `ḪUL` (הסימן של "רע").
 - **תרגומים:** Christiansen (HPM): "[Und] das Böse [t]reibe von [i]hnen da[mit fort]!“" – "treibe … fort" – כמונו (`הרחק`).
-- **הערות:** *nanna-* – "להוביל, להסיע" (הצורה החוזרת של *nai-*?); `הרחק` כאן, כדי להבדיל מ־*penna-* `הסיע` ו־*unna-* `נהג`.
+- **הערות:** *nanna-* – "להוביל, להסיע" (הצורה החוזרת של *nai-*?); `הרחק` כאן, כדי להבדיל מ־*penna-* ו־*unna-* `נהג`.
 
 ## §9 – הבדיל על היד והרגל
 
@@ -447,8 +447,8 @@
 
 ### 60
 `nu=ššan kī ḫūman {GI}paddanī dāi`
-> ואת כל זה על הפַּדַּנִי שָׂמָה.
-- **פירוק:** `nu=ššan` – nu + =ššan ("ו־"); `kī` – "this" ("את … זה"); `ḫūman` – "all" ("כל"); `{GI}paddanī` – paddani-, d.-l. ("על הפַּדַּנִי"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
+> ואת כל זה על הסל שָׂמָה.
+- **פירוק:** `nu=ššan` – nu + =ššan ("ו־"); `kī` – "this" ("את … זה"); `ḫūman` – "all" ("כל"); `{GI}paddanī` – paddani-, d.-l. ("על הסל"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
 - **תרגומים:** Christiansen (HPM): "Und dies alles legt sie in den Korb."
 - **הערות:** זהה ל־14.
 
@@ -481,8 +481,8 @@
 
 ### 65
 `[n]a=at=šan ANA {GI}paddan[ī] dāi`
-> [ו]אותו על הפַּדַּנִי שָׂמָה.
-- **פירוק:** `[n]a=at=šan` – nu + =at "it" + =šan (the first sign restored; "[ו]אותו"); `ANA {GI}paddan[ī]` – "on the paddani" ("על הפַּדַּנִי"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
+> [ו]אותו על הסל שָׂמָה.
+- **פירוק:** `[n]a=at=šan` – nu + =at "it" + =šan (the first sign restored; "[ו]אותו"); `ANA {GI}paddan[ī]` – "on the paddani" ("על הסל"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
 - **תרגומים:** Christiansen (HPM): "und legt sie in den Korb."
 
 ## §16′ – "משוך את הרעה" בסבב השני
@@ -639,10 +639,10 @@
 
 ### 88
 `{D}Alauwaimi kūn=za zik penni`
-> "אֲלַוַּיְמִי – את זה הסע לך אתה!
-- **פירוק:** `{D}Alauwaimi` – Alauwaimi, voc. ("אֲלַוַּיְמִי"); `kūn=za` – kā- "this", acc. + =za ("את זה … לך"); `zik` – "you" ("אתה"); `penni` – penna- "drive (away)", imper. 2sg ("הסע").
-- **תרגומים:** Christiansen (HPM): "„Alauwaima, diese lasse du hinwegziehen!" – "lasse du hinwegziehen" ל־*penna-*; אנו `הסע`.
-- **הערות:** כמו 42, אבל במקום "קח" – "הסע": האל מתבקש להסיע את העכבר הלאה, כמו בהמה.
+> "אֲלַוַּיְמִי – את זה נְהַג לך אתה!
+- **פירוק:** `{D}Alauwaimi` – Alauwaimi, voc. ("אֲלַוַּיְמִי"); `kūn=za` – kā- "this", acc. + =za ("את זה … לך"); `zik` – "you" ("אתה"); `penni` – penna- "drive (away)", imper. 2sg ("נְהַג").
+- **תרגומים:** Christiansen (HPM): "„Alauwaima, diese lasse du hinwegziehen!" – "lasse du hinwegziehen" ל־*penna-*; אנו `נְהַג`.
+- **הערות:** כמו 42, אבל במקום "קח" – "נְהַג": האל מתבקש לנהוג את העכבר הלאה, כמו בהמה.
 
 ### 89
 `adanna=ma=tta UZ6-an peḫḫi`
@@ -757,7 +757,7 @@
 - **תרגומים:** Christiansen (HPM): "den muḫrai-Körperteil aber legt sie Alauwaima hin."
 
 ### 105
-`{UZU}MAŠ.SÌL {D}Mammai dāi21`
+`{UZU}MAŠ.SÌL {D}Mammai dāi`
 > את המותן – לְמַמַּאי שָׂמָה;
 - **פירוק:** `{UZU}MAŠ.SÌL` – MAŠ.SÌL "hip" ("את המותן"); `{D}Mammai` – Mammai, d.-l. ("לְמַמַּאי"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
 - **נוסחים:** A שבור בראשו; C שומר את שם האלה.
@@ -905,7 +905,7 @@
 ## §30′ – הקרבה לאֵל הסובב
 
 ### 126
-`[ … 22 ku]iš peran weḫatta`
+`[ … ku]iš peran weḫatta`
 > [… א]שר סובב לפני (האדם) –
 - **פירוק:** `[ … ku]iš` – kui- "who" (partly restored; "[… א]שר"); `peran` – "before" ("לפני (האדם)"); `weḫatta` – weḫ- "go around", pres. 3sg mp ("סובב").
 - **תרגומים:** Christiansen (HPM): "[ …(dem?) Tarpatassa, de]r sich/du dich vorn befinde(s)t,"
@@ -970,8 +970,8 @@
 
 ### 135
 `[nu]=ššan ḫalkin kar(a)š {GI}paddanī šuḫḫāi`
-> [ו]תבואה (ו)כוסמת – על הפַּדַּנִי מפזרת;
-- **פירוק:** `[nu]=ššan` – nu + =ššan (restored; "[ו]"); `ḫalkin` – "grain" ("תבואה"); `kar(a)š` – "emmer" ("כוסמת"); `{GI}paddanī` – paddani-, d.-l. ("על הפַּדַּנִי"); `šuḫḫāi` – šuḫḫa- "scatter", pres. 3sg ("מפזרת").
+> [ו]תבואה (ו)כוסמת – על הסל מפזרת;
+- **פירוק:** `[nu]=ššan` – nu + =ššan (restored; "[ו]"); `ḫalkin` – "grain" ("תבואה"); `kar(a)š` – "emmer" ("כוסמת"); `{GI}paddanī` – paddani-, d.-l. ("על הסל"); `šuḫḫāi` – šuḫḫa- "scatter", pres. 3sg ("מפזרת").
 - **תרגומים:** Christiansen (HPM): "[Und] sie schüttet Gerste und karš-Getreide in den Korb."
 
 ### 136
@@ -989,8 +989,8 @@
 
 ### 138
 `nu=ššan kī ḫūman {GI}paddani dāi`
-> ואת כל זה על הפַּדַּנִי שָׂמָה.
-- **פירוק:** `nu=ššan` – nu + =ššan ("ו־"); `kī ḫūman` – "all this" ("את כל זה"); `{GI}paddani` – paddani-, d.-l. ("על הפַּדַּנִי"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
+> ואת כל זה על הסל שָׂמָה.
+- **פירוק:** `nu=ššan` – nu + =ššan ("ו־"); `kī ḫūman` – "all this" ("את כל זה"); `{GI}paddani` – paddani-, d.-l. ("על הסל"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
 - **תרגומים:** Christiansen (HPM): "Und dies alles legt sie in den Korb."
 
 ## §34′ – הצמר בסבב השלישי
@@ -1023,8 +1023,8 @@
 
 ### 143
 `n=an=šan {GI}paddanī dāi`
-> ואותו על הפַּדַּנִי שָׂמָה.
-- **פירוק:** `n=an=šan` – nu + =an "it" + =šan ("ואותו"); `{GI}paddanī` – paddani-, d.-l. ("על הפַּדַּנִי"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
+> ואותו על הסל שָׂמָה.
+- **פירוק:** `n=an=šan` – nu + =an "it" + =šan ("ואותו"); `{GI}paddanī` – paddani-, d.-l. ("על הסל"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
 - **תרגומים:** Christiansen (HPM): "und legt sie in den Korb"
 
 ### 144
@@ -1452,8 +1452,8 @@
 
 ### 206
 `[nu=]ššan kī ḫūma[n {GI}paddani d]āi`
-> [ו]את כל זה [על הפַּדַּנִי] שָׂמָה.
-- **פירוק:** `[nu=]ššan` – nu (restored; "[ו]"); `kī ḫūma[n` – "all this" (kī preserved; "את כל זה"); `{GI}paddani` – (restored; "[על הפַּדַּנִי]"); `d]āi` – dai- "put", pres. 3sg (only the first sign restored; "שָׂמָה").
+> [ו]את כל זה [על הסל] שָׂמָה.
+- **פירוק:** `[nu=]ššan` – nu (restored; "[ו]"); `kī ḫūma[n` – "all this" (kī preserved; "את כל זה"); `{GI}paddani` – (restored; "[על הסל]"); `d]āi` – dai- "put", pres. 3sg (only the first sign restored; "שָׂמָה").
 - **תרגומים:** Christiansen (HPM): "[Und] dies alle[s l]egt sie [in einen Korb]."
 
 ### 207
@@ -1551,7 +1551,7 @@
 - **הערות:** 216–220 שבורים מכדי שאפשר יהיה לדעת את מהלך הדברים: אולי תנאי ("אם … באה בחזרה, … נעשה, … לא אומרת").
 
 ### 221
-`[nu GIŠ-ruwaš30 {GIŠ}l]aḫurnuzzi dāi`
+`[nu GIŠ-ruwaš {GIŠ}l]aḫurnuzzi dāi`
 > [ו]עלוות [עצים] שָׂמָה;
 - **פירוק:** `[nu GIŠ-ruwaš` – "of trees" (restored; "[ו … עצים]"); `{GIŠ}l]aḫurnuzzi` – "foliage" (only the first sign restored; "עלוות"); `dāi` – dai- "put", pres. 3sg ("שָׂמָה").
 - **תרגומים:** Christiansen (HPM): "[La]ub [von Bäumen] legt sie hin."
@@ -1678,7 +1678,7 @@
 - **תרגומים:** Christiansen (HPM): "[und die rechte] Schulter [brät] man/sie."
 
 ### 239
-`[nu {UZU}QĀTAM DINGIR.LÚ{MEŠ}-aš dāi]20`
+`[nu {UZU}QĀTAM DINGIR.LÚ{MEŠ}-aš dāi]`
 > [ואת (נתח) היד – לָאֵלִים הזכרים שָׂמָה;]
 - **פירוק:** `[nu {UZU}QĀTAM DINGIR.LÚ{MEŠ}-aš dāi]` – the whole clause restored by the editor after 103 / 184 ("[ואת (נתח) היד – לָאֵלִים הזכרים שָׂמָה;]").
 - **תרגומים:** Christiansen (HPM): "[Und den Huf legt sie den männlichen Göttern hin.]"

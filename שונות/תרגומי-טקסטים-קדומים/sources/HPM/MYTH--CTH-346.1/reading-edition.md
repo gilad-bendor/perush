@@ -20,7 +20,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **4** `[ ... ]-namati memiškiuwan [ ... ]`
   - A Vs. I 4': `[ ... ]x-⸢na?⸣-ma-ti me-mi-eš-ki-u-wa-an [ ... ]`
 **5** `[ ... -war]=at? kwēzza pešti`
-  - A Vs. I 5': `[ ... -wa-r]a-⸢at?1⸣ ku-⸢e⸣-ez-za pé-eš-ti`
+  - A Vs. I 5': `[ ... -wa-r]a-⸢at?⸣ ku-⸢e⸣-ez-za pé-eš-ti`
 **6** `anzel [ ... ḫ]āšta`
   - A Vs. I 5': `an-ze-el [ ... ḫ]a-a-aš-ta`
 **7** `annaš=za šallanut`
@@ -76,7 +76,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **27** `[ ... ] QĀTAMMA ašand[u?]`
   - A Vs. II 1': `[ ... ] QA-TAM-MA a-ša-an-d[u?]`
 **28** `[ ... ] karšani=ši pard[u?- ... ]`
-  - A Vs. II 2': `[ ... ] kar2-ša-ni-ši pár-d[u?- ... ] ¬¬¬`
+  - A Vs. II 2': `[ ... ] kar-ša-ni-ši pár-d[u?- ... ] ¬¬¬`
 
 ## § 6''
 
@@ -113,7 +113,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **42** `nu ÍD{ḪI.A}-aš [ ... ]-uwar ḫarmi`
   - A Rs. IV 6': `nu ÍD{ḪI.A}-aš [ ... ]x-u-wa-ar ḫar-mi`
 **43** `{d}kumarbiš ANA AMA?-[ ... ]-wauwan dāiš`
-  - A Rs. IV 7': `{d}ku-mar-bi-iš A-NA ⸢AMA?⸣-[ ... ] [ ... ]-wa3-u-wa-an da-a-iš`
+  - A Rs. IV 7': `{d}ku-mar-bi-iš A-NA ⸢AMA?⸣-[ ... ] [ ... ]-wa-u-wa-an da-a-iš`
 **44** `udaš`
   - A Rs. IV 8': `ú-da-aš`
 **45** `ḫūwartaḫḫi`

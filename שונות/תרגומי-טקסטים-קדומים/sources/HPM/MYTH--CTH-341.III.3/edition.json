@@ -123,7 +123,7 @@
 "[ ... šu]-u[p?]-pa-ri-ya-u-⸢wa-aš-ta-ti⸣"
 ]
 ],
-"tr": "[Während1] wir [s]c[h]liefen,",
+"tr": "[Während] wir [s]c[h]liefen,",
 "trlang": "DE"
 },
 {
@@ -155,7 +155,7 @@
 "[ _ ] ⸢{d}EN⸣.[K]I.DU4-uš A-NA {d}GIŠ.GIM.MAŠ EGIR-pa me-m[i]-⸢iš-ki⸣-[u-wa-an ... ]"
 ]
 ],
-"tr": "En[k]idu [begann], wieder zu Gilgamesch [zu] sprec[hen]:2",
+"tr": "En[k]idu [begann], wieder zu Gilgamesch [zu] sprec[hen]:",
 "trlang": "DE"
 },
 {
@@ -282,7 +282,7 @@
 "[ ... ku-i]š [ ... ]"
 ]
 ],
-"tr": "der die Berge von Zeder freige[macht hat]?‘3",
+"tr": "der die Berge von Zeder freige[macht hat]?‘",
 "trlang": "DE"
 },
 {
@@ -310,7 +310,7 @@
 "n": "12",
 "sec": "§ 1",
 "hl": "",
-"master": "kētašš=a=wa=kan ištarna [1-aš1 akdu]",
+"master": "kētašš=a=wa=kan ištarna [1-aš akdu]",
 "words": [],
 "mss": [
 [
@@ -321,7 +321,7 @@
 [
 "B",
 "Vs. I 3'",
-"[ke-e-ta-aš-ša]-wa-kán2 [ ... ]"
+"[ke-e-ta-aš-ša]-wa-kán [ ... ]"
 ]
 ],
 "tr": "‚Auch von ihnen [muss einer sterben]!‘",
@@ -429,7 +429,7 @@
 "[ ... {GU4}]⸢A⸣-LU-un [ ... ]"
 ]
 ],
-"tr": "‚Tötete[n] sie ihn nicht auf dein4 Wort hin, den Himmelsstier und Ḫuwawa?",
+"tr": "‚Tötete[n] sie ihn nicht auf dein Wort hin, den Himmelsstier und Ḫuwawa?",
 "trlang": "DE"
 },
 {
@@ -455,7 +455,7 @@
 "Vs. I bricht ab."
 ]
 ],
-"tr": "Jetzt aber stirbt der unschuldi[ge] Enkidu?‘5",
+"tr": "Jetzt aber stirbt der unschuldi[ge] Enkidu?‘",
 "trlang": "DE"
 },
 {
@@ -484,10 +484,10 @@
 [
 "A",
 "Vs. I 15",
-"zi-ik-wa-aš-ma-aš ku-it i-wa-a[r ...? ] {LÚ}TAP-PÍ-ŠU3 UD{KAM}-ti-li kat-ta-an i-ya-at-ta-ti"
+"zi-ik-wa-aš-ma-aš ku-it i-wa-a[r ...? ] {LÚ}TAP-PÍ-ŠU UD{KAM}-ti-li kat-ta-an i-ya-at-ta-ti"
 ]
 ],
-"tr": "‚Warum gehst du täglich mit ihnen nach A[rt] ihres6 Gefährten?‘",
+"tr": "‚Warum gehst du täglich mit ihnen nach A[rt] ihres Gefährten?‘",
 "trlang": "DE"
 },
 {
@@ -503,14 +503,14 @@
 "{d}E[N.KI.DU4-uš] A-NA {d}GIŠ.GIM.MAŠ pé-ra-an ⸢kat-ta še-eš⸣-ta"
 ]
 ],
-"tr": "E[nkidu] schlief vorne bei Gilgamesch,7",
+"tr": "E[nkidu] schlief vorne bei Gilgamesch,",
 "trlang": "DE"
 },
 {
 "n": "22",
 "sec": "§ 2",
 "hl": "",
-"master": "nu=šši=kan išḫaḫru parā [P]A5{ḪI.A}-uš mān [aršanzi?4]",
+"master": "nu=šši=kan išḫaḫru parā [P]A5{ḪI.A}-uš mān [aršanzi?]",
 "words": [],
 "mss": [
 [
@@ -548,17 +548,17 @@
 [
 "A",
 "Vs. I 19",
-"na-ak-ki-iš-mu-za ŠEŠ-a[š?5]"
+"na-ak-ki-iš-mu-za ŠEŠ-a[š?]"
 ]
 ],
-"tr": "du (bist) mir der teure Brude[r],8",
+"tr": "du (bist) mir der teure Brude[r],",
 "trlang": "DE"
 },
 {
 "n": "25",
 "sec": "§ 2",
 "hl": "",
-"master": "ANA ŠEŠ-YA=mu=kan [UL?6] parkiyanuwanzi namma",
+"master": "ANA ŠEŠ-YA=mu=kan [UL?] parkiyanuwanzi namma",
 "words": [],
 "mss": [
 [
@@ -567,7 +567,7 @@
 "⸢A⸣-NA ŠEŠ-YA-mu-kán [ ... ] pár-ki-ya-nu-wa-an-zi nam-ma"
 ]
 ],
-"tr": "werden sie mich [nicht] (vor) meinem Bruder aufstehen lassen?9",
+"tr": "werden sie mich [nicht] (vor) meinem Bruder aufstehen lassen?",
 "trlang": "DE"
 },
 {
@@ -665,7 +665,7 @@
 [
 "B",
 "Vs. II 2'",
-"EGIR-pa7 na-a-[ ... ] ¬¬¬"
+"EGIR-pa na-a-[ ... ] ¬¬¬"
 ]
 ],
 "tr": "Wieder [ ... ]“",
@@ -675,7 +675,7 @@
 "n": "32",
 "sec": "§ 5'",
 "hl": "",
-"master": "GIM-an=ma {d}GI[Š.GIM.MAŠ-uš ŠA {d}EN.KI.DU memiyan?8] ištam[aš]ta",
+"master": "GIM-an=ma {d}GI[Š.GIM.MAŠ-uš ŠA {d}EN.KI.DU memiyan?] ištam[aš]ta",
 "words": [],
 "mss": [
 [
@@ -782,7 +782,7 @@
 [
 "C",
 "Vs. II 1",
-"ku-it-ma-an-ši-kán ⸢{URU}?i-ti⸣-ḫ[a9- ... ]"
+"ku-it-ma-an-ši-kán ⸢{URU}?i-ti⸣-ḫ[a- ... ]"
 ]
 ],
 "tr": "Solange ihm [ ... ] Stadt Itiḫ[a ... ],",
@@ -830,7 +830,7 @@
 [
 "C",
 "Vs. II 3",
-"nu-kán {d}GIŠ.GIM!.MAŠ-uš :n[e?10- ... ]"
+"nu-kán {d}GIŠ.GIM!.MAŠ-uš :n[e?- ... ]"
 ]
 ],
 "tr": "[ ... ] Gilgamesch [ ... ]",
@@ -849,7 +849,7 @@
 "[ ... ] I-NA ḪUR.SAG ar-ḫa píd-da-a-et"
 ]
 ],
-"tr": "[ ... ] lief fort in die Berge,10",
+"tr": "[ ... ] lief fort in die Berge,",
 "trlang": "DE"
 },
 {
@@ -862,10 +862,10 @@
 [
 "C",
 "Vs. II 4",
-"na-aš-kán [ ... ] ⸢tàš!?11-ku⸣-pí-iš-ke-ez-zi"
+"na-aš-kán [ ... ] ⸢tàš!?-ku⸣-pí-iš-ke-ez-zi"
 ]
 ],
-"tr": "und jammert11 [ ... ]",
+"tr": "und jammert [ ... ]",
 "trlang": "DE"
 },
 {
@@ -878,7 +878,7 @@
 [
 "C",
 "Vs. II 5",
-"ez-za-an-wa-kán ku-[wa-pí? ... ] [píd?12-d]a?-an-zi"
+"ez-za-an-wa-kán ku-[wa-pí? ... ] [píd?-d]a?-an-zi"
 ]
 ],
 "tr": "Wo[hin?] sie das Stroh [bri]ngen,",
@@ -897,7 +897,7 @@
 "MUNUS-aš-ma-ši-kán É-er-za pa-ra-[a ... ]"
 ]
 ],
-"tr": "[ ... ] ihm eine Frau aber [ ... ] aus dem Haus hervor.12",
+"tr": "[ ... ] ihm eine Frau aber [ ... ] aus dem Haus hervor.",
 "trlang": "DE"
 },
 {
@@ -926,10 +926,10 @@
 [
 "C",
 "Vs. II 7",
-"nu KUR-TUM š[i?-13 ... ]"
+"nu KUR-TUM š[i?- ... ]"
 ]
 ],
-"tr": "Das Land [ ... ]13",
+"tr": "Das Land [ ... ]",
 "trlang": "DE"
 },
 {
@@ -942,7 +942,7 @@
 [
 "C",
 "Vs. II 8",
-"[na-aš]-kán KUR-az«-za»14 ar-ḫa pa-it"
+"[na-aš]-kán KUR-az«-za» ar-ḫa pa-it"
 ]
 ],
 "tr": "[Er] ging aus dem Land weg",
@@ -961,7 +961,7 @@
 "nu ḪUR.SAG{M[}EŠ-aš ... ] [la?-a]ḫ?-ḫi-ya-iš-ke-et"
 ]
 ],
-"tr": "und dur[chstreifte die Berg[e ... ]14.",
+"tr": "und dur[chstreifte die Berg[e ... ].",
 "trlang": "DE"
 },
 {
@@ -1073,7 +1073,7 @@
 "[n]u-⸢kán⸣ 2 UR.MAḪ{MEŠ} :pít-ta-nu-um-m[i?-in-zi? ... ]"
 ]
 ],
-"tr": "[ ... ] zwei [ ... ]15 Löwen [ ... ]",
+"tr": "[ ... ] zwei [ ... ] Löwen [ ... ]",
 "trlang": "DE"
 },
 {
@@ -1254,7 +1254,7 @@
 "[tu?]-u-wa-za e-eš šal-li-iš a-r[u-na-aš]"
 ]
 ],
-"tr": "„Sei [f]ern,16 großes M[eer]!“",
+"tr": "„Sei [f]ern, großes M[eer]!“",
 "trlang": "DE"
 },
 {
@@ -1270,7 +1270,7 @@
 "[ ... ] [ku]-i-e-eš ÉRIN{MEŠ}-uš"
 ]
 ],
-"tr": "Die Truppen, [d]ie [ ... ],17",
+"tr": "Die Truppen, [d]ie [ ... ],",
 "trlang": "DE"
 },
 {
@@ -1302,7 +1302,7 @@
 "⸢a⸣-ru-na-aš-kán {d}GIŠ.GIM.MAŠ-un[ ... ]"
 ]
 ],
-"tr": "Das Meer [ ... 18] den Gilgamesch.",
+"tr": "Das Meer [ ... ] den Gilgamesch.",
 "trlang": "DE"
 },
 {
@@ -1416,7 +1416,7 @@
 [
 "B",
 "Rs. III 2'",
-"[ ... ]⸢{d}⸣30-aš UR.SAG-iš x15[ ... ]"
+"[ ... ]⸢{d}⸣30-aš UR.SAG-iš x[ ... ]"
 ]
 ],
 "tr": "[ ... ] Mondgott, der Held, [ ... ]",
@@ -1464,7 +1464,7 @@
 [
 "B",
 "Rs. III 5'",
-"nu-wa-ra-aš I-NA (Rasur) URU-LIM (Rasur) pé-⸢e⸣-[ḫu-te]16"
+"nu-wa-ra-aš I-NA (Rasur) URU-LIM (Rasur) pé-⸢e⸣-[ḫu-te]"
 ]
 ],
 "tr": "und br[ing] sie in die Stadt!",
@@ -1480,7 +1480,7 @@
 [
 "B",
 "Rs. III 6'",
-"nu-wa-ra-aš17 i-it É DINGIR-LIM ŠA {d}30 pé-⸢e⸣-[ḫu-te] ¬¬¬"
+"nu-wa-ra-aš i-it É DINGIR-LIM ŠA {d}30 pé-⸢e⸣-[ḫu-te] ¬¬¬"
 ]
 ],
 "tr": "Geh (und) br[ing] sie in den Tempel des Mondgottes!“",
@@ -1515,7 +1515,7 @@
 "nu {d}GIŠ.GIM!.MAŠ-uš i-wa-a[r? ...? ] pár-ti-pár-ti-iš-ke-ez-zi"
 ]
 ],
-"tr": "[ ...]t19 Gilgamesch nach Ar[t eines ... ].",
+"tr": "[ ...]t Gilgamesch nach Ar[t eines ... ].",
 "trlang": "DE"
 },
 {
@@ -1605,7 +1605,7 @@
 "[z]i-⸢ga-an⸣ za-⸢a-ši⸣"
 ]
 ],
-"tr": "„[D]u überschreitest es20.“",
+"tr": "„[D]u überschreitest es.“",
 "trlang": "DE"
 },
 {
@@ -1639,7 +1639,7 @@
 [
 "C",
 "Rs. III 4'",
-"⸢nu18⸣ UD-ti GE6-a[n-ti ... ]"
+"⸢nu⸣ UD-ti GE6-a[n-ti ... ]"
 ],
 [
 "E",
@@ -1792,7 +1792,7 @@
 [
 "C",
 "Rs. III 10'",
-"[ ... ] pé-ra-an pa-aš-ga-aḫ-[ ... ]19"
+"[ ... ] pé-ra-an pa-aš-ga-aḫ-[ ... ]"
 ]
 ],
 "tr": "[ ... ] vor [ ... ]",
@@ -1875,7 +1875,7 @@
 "nu-wa-kán a-ru-na-an p[a-ri-ya-an? ... ] pa-a-i-ši"
 ]
 ],
-"tr": "Gehst du ü[ber] das Meer [ ... ]?21",
+"tr": "Gehst du ü[ber] das Meer [ ... ]?",
 "trlang": "DE"
 },
 {
@@ -1939,7 +1939,7 @@
 "nu-wa-kán [ ... ] ŠA 40 ⸢gi⸣-pé-eš-na-aš na-aš-ma ŠA 50 g[i-pé-eš-na-aš ... ] ¬¬¬"
 ]
 ],
-"tr": "und [schlage Stangen22] von vierzig Ellen23 oder fünfzig E[llen ab]!“",
+"tr": "und [schlage Stangen] von vierzig Ellen oder fünfzig E[llen ab]!“",
 "trlang": "DE"
 },
 {
@@ -2003,7 +2003,7 @@
 "na-at :šap-pa-at-ta :pi[š- ... ]"
 ]
 ],
-"tr": "Er schälte sie (und) ri[eb ... ]24",
+"tr": "Er schälte sie (und) ri[eb ... ]",
 "trlang": "DE"
 },
 {
@@ -2035,7 +2035,7 @@
 "na-at-kán ⸢2!?⸣-e-lu-uš-pát A-NA {GIŠ}MÁ ša-ra-⸢a⸣ [ ... ] {d}GIŠ.GIM.MAŠ-⸢uš⸣ {m}UR-ŠA-NA-BI-iš-ša"
 ]
 ],
-"tr": "Sie [gingen?] - nur sie beide - auf das Boot, Gilgamesch und Urschanabi.25",
+"tr": "Sie [gingen?] - nur sie beide - auf das Boot, Gilgamesch und Urschanabi.",
 "trlang": "DE"
 },
 {
@@ -2051,7 +2051,7 @@
 "nu {m}UR-Š[A-NA-BI-iš] :pí-in-⸢ta⸣-an-za ŠU-za e-ep-ta"
 ]
 ],
-"tr": "Urš[anabi] ergriff die Ruder?26 mit der Hand.",
+"tr": "Urš[anabi] ergriff die Ruder? mit der Hand.",
 "trlang": "DE"
 },
 {
@@ -2064,7 +2064,7 @@
 [
 "C",
 "Rs. III 27'",
-"{d}GIŠ.GIM.MA[Š-uš-ma ... ] ŠU-za <e-ep-ta>20"
+"{d}GIŠ.GIM.MA[Š-uš-ma ... ] ŠU-za <e-ep-ta>"
 ]
 ],
 "tr": "Gilgames[ch aber] <ergriff> [ ... ] mit der Hand.",
@@ -2080,7 +2080,7 @@
 [
 "C",
 "Rs. III 28'",
-"Š[A KASKA]L?-aš-ma-aš-kán!?21 ITU 1{KAM} UD 15{KAM} ⸢ša?⸣-x[ ... ] ¬¬¬"
+"Š[A KASKA]L?-aš-ma-aš-kán!? ITU 1{KAM} UD 15{KAM} ⸢ša?⸣-x[ ... ] ¬¬¬"
 ],
 [
 "C",
@@ -2282,7 +2282,7 @@
 [
 "C",
 "Rs. IV 13'''",
-"[ ... ]x22"
+"[ ... ]x"
 ]
 ],
 "tr": "[ ... ]",
@@ -2349,7 +2349,7 @@
 "[ ... ]⸢{d}⸣ul-lu-uš"
 ]
 ],
-"tr": "[ ... ] Ullu27 [ ... ]",
+"tr": "[ ... ] Ullu [ ... ]",
 "trlang": "DE"
 },
 {
@@ -2622,7 +2622,7 @@
 [
 "E",
 "Rs. IV 6'",
-"DUB [ ... ] ⸢{d}⸣[ _ (_) ]x24 NU.TIL"
+"DUB [ ... ] ⸢{d}⸣[ _ (_) ]x NU.TIL"
 ],
 [
 "E",
@@ -2658,14 +2658,32 @@
 "§ 7'':12": "Beckman 2001, 163: „[Whenever] they [must eat(?)] chaff (...)“.",
 "§ 7'':13": "Beckman 2001, 163: „He [abandoned(?)] the land (...)“.",
 "§ 7'':14": "Das Zeichen za ist nach Kollation am Foto radiert.",
+"§ 7'':T10": "Vgl. CHD P 355a.",
+"§ 7'':T11": "Siehe HEG III 256f.",
+"§ 7'':T12": "Anders HED 2 322: „when they bring off the „chaff“, from a woman's house forth [wailing comes?];“",
+"§ 7'':T13": "Beckman 2001, 163: „He [abandoned(?)] the land.“",
+"§ 7'':T14": "Vgl. CHD L-N 8f.",
+"§ 8'':T15": "Siehe CHD L-N 360a mit Hinweisen auf weitere Literatur.",
+"§ 10''':T16": "Eventuell in der Bedeutung: „bleibe fern“. Beckman 2001, 164: „Long may you live...“",
+"§ 10''':T17": "Beckman 2001, 164: „and long may] the minions who belong [to you] live!“",
+"§ 10''':T18": "Beckman 2001, 164: „cursed“.",
 "§ 12'''':15": "Zeichen nach Kollation am Foto mglw. LUGAL.",
 "§ 12'''':16": "Die Zeile ist ab aš über Rasur geschrieben.",
 "§ 12'''':17": "aš über Rasur.",
+"§ 13'''':T19": "Siehe CHD P 199bf. mit Diskussion von Lesung und Bedeutung.",
 "§ 14''''':18": "Nach Kollation am Original könnte das ein nu sein, das durch das aus Rs. IV herüberreichende zi verdrückt ist.",
 "§ 14''''':19": "CHD P 207b ergänzt: pa-aš-ga-aḫ[-ḫu-un?].",
+"§ 14''''':T20": "D.h. das Meer. Vgl. EHS 542.",
+"§ 14''''':T21": "Anders CHD P 151b: „[When(?)] you go a[cross] the sea“ mit einer Ergänzung GIM-an(?) in der Lücke.",
+"§ 14''''':T22": "CLuvLex 269: „stick, staff, pole“.",
+"§ 14''''':T23": "Siehe dazu RlA 7, 518.",
 "§ 15''''':20": "Vgl. Beckman 2001, 165: „(...) Gilgamesh <took> [the poles] in his hand.“",
 "§ 15''''':21": "Lesung nach Kollation Ehelolfs.",
+"§ 15''''':T24": "Siehe CHD Š 202b.",
+"§ 15''''':T25": "Siehe Hoffner – Melchert 2008, 170 Anm. 52.",
+"§ 15''''':T26": "Siehe CHD P 268b mit Diskussion und Hinweisen auf Literatur.",
 "§ 17'''''':22": "Friedrich: -m]u oder -š]e.",
+"§ 17'''''':T27": "Damit dürfte Utnapištim des babylonischen Textes gemeint sein; vgl. Beckman 2001, 165.",
 "§ 19'''''''':23": "Die Position von Text A Vs. II ist aufgrund der fragmentarischen Erhaltung an dieser Stelle unsicher.",
 "§ 21'''''''''':24": "Nach Kollation am Foto ist das Zeichen in Übereinstimmung mit der Autographie sehr wahrscheinlich nicht MAŠ zu lesen.",
 "T1": "So auch bei Neu StBoT 5, 157. Beckman 2001, 163, übersetzt dagegen: „[ ... ] we will sleep.“ It dawned, [and] Enkidu said to Gilgamesh... „ Vgl. dazu auch Mouton, Rêves, 2007, 111. Aufgrund des Anschlusses mit nu wird der hier gegebenen Variante der Vorrang gegeben.",

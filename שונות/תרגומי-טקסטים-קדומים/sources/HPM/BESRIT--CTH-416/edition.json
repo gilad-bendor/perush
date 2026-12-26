@@ -362,6 +362,11 @@
 "B9",
 "Ro. I 7'",
 "[… tá]g-ga-ni-ši"
+],
+[
+"?",
+"",
+"Lacuna di circa due righe"
 ]
 ],
 "tr": "[…] al suo [pe]tto?",
@@ -377,7 +382,7 @@
 [
 "B1",
 "Ro. I 1'",
-"[x x]-lu-⸢pí-iš-mi ga-an-ga-an-zi⸣1"
+"[x x]-lu-⸢pí-iš-mi ga-an-ga-an-zi⸣"
 ]
 ],
 "tr": "[…] al loro [di]to essi appendono",
@@ -554,6 +559,11 @@
 "B1",
 "Ro. I 12'",
 "[…]x-⸢e?-et⸣ [ …]"
+],
+[
+"?",
+"",
+"Lacuna di circa due righe"
 ]
 ],
 "tr": "[…]",
@@ -1195,7 +1205,7 @@
 [
 "B2",
 "Ro. I 17'",
-"ḫar-kán-zi-ma-⸢an⸣ [ … -e]š an-du-uḫ-ša-aš ḫar-ša-ar-ra {GIŠ}ŠUKUR{ḪI.A}-<ya>2"
+"ḫar-kán-zi-ma-⸢an⸣ [ … -e]š an-du-uḫ-ša-aš ḫar-ša-ar-ra {GIŠ}ŠUKUR{ḪI.A}-<ya>"
 ]
 ],
 "tr": "Le divinità Ḫantašepa reggono teste umane e lance.",
@@ -1247,7 +1257,7 @@
 "n": "54",
 "sec": "§12",
 "hl": "",
-"master": "anda=kan ḫalīnaš teššummiuš tarlipit šūwamuš 2-TAM3 pētumini",
+"master": "anda=kan ḫalīnaš teššummiuš tarlipit šūwamuš 2-TAM pētumini",
 "words": [],
 "mss": [
 [
@@ -4649,6 +4659,11 @@
 "B3",
 "Vo. III 21'",
 "[… -a]n-ti […]"
+],
+[
+"?",
+"",
+"Lacuna di ampiezza imprecisata"
 ]
 ],
 "tr": "[…]",
@@ -5459,7 +5474,18 @@
 "B2",
 "Vo. IV 21",
 "nu {LÚ}Ú.ḪÚB-za ú-ug-ga an-da pa-i-wa-ni"
+]
 ],
+"tr": "un uomo sordo ed io entriamo",
+"trlang": "EN"
+},
+{
+"n": "250",
+"sec": "§44",
+"hl": "",
+"master": "t(a)=uš=(š)ta šarā tumēni",
+"words": [],
+"mss": [
 [
 "A1",
 "Vo. IV 25",
@@ -5471,7 +5497,7 @@
 "tu-uš-ta ša-ra-a tu-me-e-ni"
 ]
 ],
-"tr": "un uomo sordo ed io entriamo",
+"tr": "e li portiamo sopra.",
 "trlang": "EN"
 },
 {
@@ -5926,6 +5952,11 @@
 "B2",
 "Vo. IV 37",
 "[… ga]-⸢a-pí-nu-uš⸣"
+],
+[
+"?",
+"",
+"Lacuna di circa quattro righe"
 ]
 ],
 "tr": "[…] i fili (acc.) […]",
@@ -6118,14 +6149,30 @@
 "B9",
 "Vo. IV 12'",
 "[… ma-a]-an na-at-ta-ma […]"
+]
 ],
+"tr": "[Quando il re e la regina (lo) dicono, allora io vado nella casa dei figli,] quando invece non [parlano]",
+"trlang": "EN"
+},
+{
+"n": "285",
+"sec": "§51",
+"hl": "",
+"master": "[(nu natta) pa]imi",
+"words": [],
+"mss": [
 [
 "B9",
 "Vo. IV 13'",
 "[… pa]-i-mi ==="
+],
+[
+"?",
+"",
+"Lacuna di ampiezza imprecisata"
 ]
 ],
-"tr": "[Quando il re e la regina (lo) dicono, allora io vado nella casa dei figli,] quando invece non [parlano]",
+"tr": "[allora io non] vado.",
 "trlang": "EN"
 }
 ],

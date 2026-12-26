@@ -311,6 +311,9 @@ its parent and re-title itself (the smoke test of 2026-10-23, `history.md`).
   - Children create no watchdog: the parent's covers them. A child's own `send_later` stays a convenience.
   - **Delete the tasks** (`list_triggers`, by name; `delete_trigger`) when the round is done, and before the next round's
     session is launched. A session that takes over a round from another one first deletes the old session's.
+- **The nesting of sessions ends at 8** (`get_session` → `lineage`: `depth`, `limit`), and each round's session is a child of the last one's: Round 14 stood at 4, Round 15 at 5 (its children at 6). By this count Round 17 (7) can still start children, and a Round 18 session (8) cannot. **So the
+  Round 17 session launches no successor: it tells the user to start Round 18 by hand** (`ancient-translations: orchestrate Round 18`), and the rounds before it say in their final message that this is coming. Read the numbers from `lineage`, not from here. (2026-12-26)
+- **A machine sleeps when its session's turn ends**, and a detached script (`nohup`, `&`) dies with it: start a long script with the Bash tool's `run_in_background`, which keeps the machine up until it ends. (2026-12-26)
 - **Pausing and resuming - the parent holds the slots.** A gate's `WAIT`:
   - **inside the same range** (a 5-hour reset): the session schedules its own `send_later` a few minutes after the printed time;
   - **into another range**: a child pushes, sends its parent `RUN PAUSED – <title> – resume at <time> – <what is

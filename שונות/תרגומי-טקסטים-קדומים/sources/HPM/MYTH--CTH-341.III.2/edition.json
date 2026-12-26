@@ -54,7 +54,7 @@
 "[ša-ra]-⸢a ú⸣-wa-u-⸢en⸣"
 ]
 ],
-"tr": "„Gehen wir [hina]uf!1",
+"tr": "„Gehen wir [hina]uf!",
 "trlang": "DE"
 },
 {
@@ -134,7 +134,7 @@
 "pa-ra-a-ta-za iš-tap!-pí-⸢nu⸣-e[r]"
 ]
 ],
-"tr": "Sie schloss[en] dich aus.2",
+"tr": "Sie schloss[en] dich aus.",
 "trlang": "DE"
 },
 {
@@ -147,7 +147,7 @@
 [
 "A",
 "re. Kol. 6'",
-"[ (_) ]x QA-TAM-MA a-ša-a-an-[du?1]"
+"[ (_) ]x QA-TAM-MA a-ša-a-an-[du?]"
 ]
 ],
 "tr": "[ ... ] solle[n] ebenso sein!“",
@@ -198,7 +198,7 @@
 "na-at-kán GIM-an KUR-e-an-[z]a? IGI-an-da ⸢a⸣-u[š-ta]"
 ]
 ],
-"tr": "Als das La[n]d sie (kommen) sa[h],3",
+"tr": "Als das La[n]d sie (kommen) sa[h],",
 "trlang": "DE"
 },
 {
@@ -243,7 +243,7 @@
 [
 "A",
 "re. Kol. 10'",
-"nu-uš-ma-aš {d}GIŠ.GIM.MAŠ-uš [{d}EN.K]I.DU4-u[š-ša ... ] {TÚG}NÍG.LÁM{MEŠ} ar-ḫa pé-e[š-ši-e-er]2"
+"nu-uš-ma-aš {d}GIŠ.GIM.MAŠ-uš [{d}EN.K]I.DU4-u[š-ša ... ] {TÚG}NÍG.LÁM{MEŠ} ar-ḫa pé-e[š-ši-e-er]"
 ]
 ],
 "tr": "Gilgamesch [und Enk]idu wa[rfen ] die Prachtgewänder von sich ab",
@@ -328,7 +328,7 @@
 [
 "B",
 "1'",
-"[ ... {d}GIŠ.GIM.MAŠ-u]š ⸢A-NA {d}IŠTAR me⸣-[mi-iš-ke-ez-zi3]"
+"[ ... {d}GIŠ.GIM.MAŠ-u]š ⸢A-NA {d}IŠTAR me⸣-[mi-iš-ke-ez-zi]"
 ]
 ],
 "tr": "[Gilgamesch] sp[richt] zu Ištar:",
@@ -376,10 +376,10 @@
 [
 "B",
 "4'",
-"[ ... {GIŠ}kat]-⸢ta⸣-lu-uz-zi-ma I[Š?-TU? ... ] [{NA4}ki-ri-i]n-na-zi-ya4 te-eḫ-ḫ[i]"
+"[ ... {GIŠ}kat]-⸢ta⸣-lu-uz-zi-ma I[Š?-TU? ... ] [{NA4}ki-ri-i]n-na-zi-ya te-eḫ-ḫ[i]"
 ]
 ],
-"tr": "Die [Sch]welle [des Tores] aber leg[e i]ch m[it Lapislazuli] und mit [kiri]nni-Stein aus.“4",
+"tr": "Die [Sch]welle [des Tores] aber leg[e i]ch m[it Lapislazuli] und mit [kiri]nni-Stein aus.“",
 "trlang": "DE"
 },
 {
@@ -392,7 +392,7 @@
 [
 "B",
 "5'",
-"[ ... ] [ ... {d}GIŠ].GIM.MAŠ EGIR-pa me-mi-i[š-ke-ez-zi5]"
+"[ ... ] [ ... {d}GIŠ].GIM.MAŠ EGIR-pa me-mi-i[š-ke-ez-zi]"
 ]
 ],
 "tr": "[Ištar] antwor[tet Gil]gamesch:",
@@ -466,7 +466,7 @@
 "n": "28",
 "sec": "§ 3''",
 "hl": "",
-"master": "[{d}IŠTAR] ANA {d}GIŠ.GIM.MAŠ EGI[R-pa memiškezzi6]",
+"master": "[{d}IŠTAR] ANA {d}GIŠ.GIM.MAŠ EGI[R-pa memiškezzi]",
 "words": [],
 "mss": [
 [
@@ -571,7 +571,7 @@
 "words": [],
 "mss": [
 [
-"A7",
+"A",
 "li. Kol. 4'",
 "[ ... ]x-⸢an⸣"
 ]
@@ -604,9 +604,13 @@
 "notes": {
 "§ 1':1": "Vgl. Beckman 2001, 162.",
 "§ 1':2": "In KUB 23.9 11 noch Reste eines Zeichens",
+"§ 1':T1": "Beckman 2001, 162, übersetzt hier präterital: „[When(?)] we went [forth... ] to the mountains, [we ... ]“",
+"§ 1':T2": "Vgl. HED 2, 473f.",
+"§ 1':T3": "Siehe CHD L-N 282b.",
 "§ 2'':3": "Vgl. Polvani. Friedrich: me-[mi-iš-ki-u-wa-an da-a-iš]",
 "§ 2'':4": "Ergänzung Boysan-Dietrich, THeth 12, 1987, S. 121.",
 "§ 2'':5": "Vgl. Polvani. Friedrich: me-mi-i[š-ta ... ].",
+"§ 2'':T4": "Vgl. hierzu HED 4, 189.",
 "§ 3'':6": "Friedrich: me-mi-iš-ta].",
 "§ 4''':7": "Diese Kolumne lässt sich nicht in den Textzusammenhang einordnen.",
 "T1": "Beckman 2001, 162, übersetzt hier präterital: „[When(?)] we went [forth... ] to the mountains, [we ... ]“",

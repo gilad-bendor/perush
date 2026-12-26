@@ -60,7 +60,7 @@
 [
 "A",
 "Vs. I 1",
-"[ ca. 4-5 Zeichen ]x1 GU4-uš šu-up-pa-at-ta"
+"[ ca. 4-5 Zeichen ]x GU4-uš šu-up-pa-at-ta"
 ]
 ],
 "tr": "[ … ] das Rind schläft,",
@@ -102,7 +102,7 @@
 "n": "4",
 "sec": "§ 1",
 "hl": "",
-"master": "[tekan2 šuppa]tta",
+"master": "[tekan šuppa]tta",
 "words": [],
 "mss": [
 [
@@ -127,7 +127,7 @@
 "ul-la-a-pa ka-da-an-ki"
 ]
 ],
-"tr": "… 1",
+"tr": "…",
 "trlang": "DE"
 },
 {
@@ -143,7 +143,7 @@
 "[ _ _ _ d]a-an-du-ki-iš ZI-an-za"
 ]
 ],
-"tr": "[Wo (ist)(?)]2 die [men]schliche Seele?",
+"tr": "[Wo (ist)(?)] die [men]schliche Seele?",
 "trlang": "DE"
 },
 {
@@ -159,7 +159,7 @@
 "[ _ _ _ -i]t-še-pa ú-it-ta"
 ]
 ],
-"tr": "[Wohin?] kam sie für es?3",
+"tr": "[Wohin?] kam sie für es?",
 "trlang": "DE"
 },
 {
@@ -172,7 +172,7 @@
 [
 "A",
 "Vs. I 5",
-"ḪUR.SAG-i-ku-wa-at-ša-an3"
+"ḪUR.SAG-i-ku-wa-at-ša-an"
 ]
 ],
 "tr": "Wenn sie (die Seele?) auf dem Berg (ist),",
@@ -220,7 +220,7 @@
 [
 "A",
 "Vs. I 7",
-"[ták-š]a-an-ni-ku!-wa-<-at->{aš-}ša-<an>4"
+"[ták-š]a-an-ni-ku!-wa-<-at->{aš-}ša-<an>"
 ]
 ],
 "tr": "oder wenn sie in der [Eb]ene (ist),",
@@ -236,7 +236,7 @@
 [
 "A",
 "Vs. I 7",
-"NIM.LÀL-at <u->da{-a}-ú5"
+"NIM.LÀL-at <u->da{-a}-ú"
 ]
 ],
 "tr": "soll die Biene sie herbringen",
@@ -271,7 +271,7 @@
 "ku-i-ta [te-r]i-ip-pí-az-ma"
 ]
 ],
-"tr": "Was aber aus dem gepflügten Feld4 (ist),",
+"tr": "Was aber aus dem gepflügten Feld (ist),",
 "trlang": "DE"
 },
 {
@@ -319,7 +319,7 @@
 "NIM.LÀL te-ri-ia-aš UD-aš [m]i-i-ú-wa<-aš> UD-aš KASKAL-an pa-a-an-du"
 ]
 ],
-"tr": "Die Bienen5 sollen einen Weg von drei Tagen (und) vier Tagen zurücklegen",
+"tr": "Die Bienen sollen einen Weg von drei Tagen (und) vier Tagen zurücklegen",
 "trlang": "DE"
 },
 {
@@ -335,7 +335,7 @@
 "na-pa i-ia-tar-mi-it ú-da-an-du"
 ]
 ],
-"tr": "(und) sollen das iyatarmet herbringen6.",
+"tr": "(und) sollen das iyatarmet herbringen.",
 "trlang": "DE"
 },
 {
@@ -351,7 +351,7 @@
 "ták-ku a-ru-na-az-ma"
 ]
 ],
-"tr": "Wenn (es7) aber aus dem Meer (ist),",
+"tr": "Wenn (es) aber aus dem Meer (ist),",
 "trlang": "DE"
 },
 {
@@ -367,7 +367,7 @@
 "na-at la-ḫa-an-za ú-da-ú"
 ]
 ],
-"tr": "soll der laḫanza-Vogel8 es herbringen",
+"tr": "soll der laḫanza-Vogel es herbringen",
 "trlang": "DE"
 },
 {
@@ -415,7 +415,7 @@
 "na-at ḫu-wa-la-aš ú-da-ú"
 ]
 ],
-"tr": "soll es der ḫuwala-Vogel9 herbringen",
+"tr": "soll es der ḫuwala-Vogel herbringen",
 "trlang": "DE"
 },
 {
@@ -463,7 +463,7 @@
 "na-at ta-pa-ka-li-ia<-aš> ḫa-ra-aš{MUŠEN} kad!-du-ut ú-da-ú"
 ]
 ],
-"tr": "der Hasen ergreifende Adler10 soll es mit seinen Klauen herbringen.",
+"tr": "der Hasen ergreifende Adler soll es mit seinen Klauen herbringen.",
 "trlang": "IT"
 },
 {
@@ -479,7 +479,7 @@
 "i-la-li-an-za kad-du-uš-mi-it wa-al-ḫa-an-za e-eš-du"
 ]
 ],
-"tr": "Möge der Gewünschte mit seinen Klauen11 geschlagen werden.",
+"tr": "Möge der Gewünschte mit seinen Klauen geschlagen werden.",
 "trlang": "DE"
 },
 {
@@ -495,7 +495,7 @@
 "MÁŠ.GAL-ša-an ša-ap-pu-it wa-al-aḫ-du"
 ]
 ],
-"tr": "Möge der Ziegenbock ihn mit den Hufen12 schlagen;",
+"tr": "Möge der Ziegenbock ihn mit den Hufen schlagen;",
 "trlang": "DE"
 },
 {
@@ -511,7 +511,7 @@
 "UDU.NITA-ša-an SI{ḪI.A}-an-da wa-al-aḫ-du"
 ]
 ],
-"tr": "möge der Widder ihn mit den Hörnern schlagen13;",
+"tr": "möge der Widder ihn mit den Hörnern schlagen;",
 "trlang": "DE"
 },
 {
@@ -543,7 +543,7 @@
 "an-na-aš DINGIR-LIM-aš iš-ḫa-aḫ-ru-an-za"
 ]
 ],
-"tr": "Die Muttergöttin14 (ist) weinend",
+"tr": "Die Muttergöttin (ist) weinend",
 "trlang": "DE"
 },
 {
@@ -572,10 +572,10 @@
 [
 "A",
 "Vs. I 22",
-"nu-uš-ši-iš-ša-an ku-e a-aš-šu-u ⸢9⸣-an-da-aš6 ḫa-ap-pí-eš-na-aš7 še-er ḫa-aš-ša-an"
+"nu-uš-ši-iš-ša-an ku-e a-aš-šu-u ⸢9⸣-an-da-aš ḫa-ap-pí-eš-na-aš še-er ḫa-aš-ša-an"
 ]
 ],
-"tr": "Was Gutes für sie auf (ihren) neun Körperteilen geboren/erzeugt (ist)15,",
+"tr": "Was Gutes für sie auf (ihren) neun Körperteilen geboren/erzeugt (ist),",
 "trlang": "DE"
 },
 {
@@ -607,7 +607,7 @@
 "ZI-an-za-ma i-ia-at-ni-ia-an-za [ḫa-ap-p]í-⸢eš⸣-n[i]-⸢an-za⸣"
 ]
 ],
-"tr": "Die Seele aber (ist) üppig (und) in (ihre) Körperteile [zer]legt16.",
+"tr": "Die Seele aber (ist) üppig (und) in (ihre) Körperteile [zer]legt.",
 "trlang": "DE"
 },
 {
@@ -636,7 +636,7 @@
 [
 "A",
 "Vs. I 26",
-"[Z]I-⸢an⸣-za-wa-kán u-ri-iš!8"
+"[Z]I-⸢an⸣-za-wa-kán u-ri-iš!"
 ]
 ],
 "tr": "– „Groß (ist) die Seele,",
@@ -684,10 +684,10 @@
 [
 "A",
 "Vs. I 27",
-"da-an-⸢du-ki-eš⸣-wa-kán9 ZI-an-za u-ri-iš"
+"da-an-⸢du-ki-eš⸣-wa-kán ZI-an-za u-ri-iš"
 ]
 ],
-"tr": "– „(Es ist) die menschliche Seele“. –17",
+"tr": "– „(Es ist) die menschliche Seele“. –",
 "trlang": "DE"
 },
 {
@@ -735,7 +735,7 @@
 "mar-nu-wa-la-an KASKAL-an ḫar-zi"
 ]
 ],
-"tr": "sie legt den unsichtbaren18 Weg zurück.",
+"tr": "sie legt den unsichtbaren Weg zurück.",
 "trlang": "DE"
 },
 {
@@ -783,7 +783,7 @@
 "DINGIR-na-an ZI-an-za"
 ]
 ],
-"tr": "die Seele den (gehört)19 Göttern .“ –",
+"tr": "die Seele den (gehört) Göttern .“ –",
 "trlang": "DE"
 },
 {
@@ -796,10 +796,10 @@
 [
 "A",
 "Vs. I 32",
-"⸢da⸣-an-du-ki-iš-na-aš ku-wa-at a-ru[-š]a-<ša->an10 pa-i-mi"
+"⸢da⸣-an-du-ki-iš-na-aš ku-wa-at a-ru[-š]a-<ša->an pa-i-mi"
 ]
 ],
-"tr": "– „Warum gehe (ich), der Sterbliche, abseits?20",
+"tr": "– „Warum gehe (ich), der Sterbliche, abseits?",
 "trlang": "DE"
 },
 {
@@ -812,7 +812,7 @@
 [
 "A",
 "Vs. I 33",
-"⸢da⸣-a-ša-na-ša!-an11 pa-i-mi"
+"⸢da⸣-a-ša-na-ša!-an pa-i-mi"
 ]
 ],
 "tr": "Ich werde in den/die/das dāšana- gehen,",
@@ -828,7 +828,7 @@
 [
 "A",
 "Vs. I 33",
-"ÍD-⸢i⸣12 [m]u-uḫ-ḫi13"
+"ÍD-⸢i⸣ [m]u-uḫ-ḫi"
 ]
 ],
 "tr": "ich werde in einen Fluss [fa]llen,",
@@ -863,7 +863,7 @@
 "te-na-wa-ša-an pa-i-m[i]"
 ]
 ],
-"tr": "ich werde in den/die/das tenawa-21 gehen,",
+"tr": "ich werde in den/die/das tenawa- gehen,",
 "trlang": "DE"
 },
 {
@@ -876,7 +876,7 @@
 [
 "A",
 "Vs. I 34",
-"[ _ ]x p[a]-⸢a?⸣-i?⸣[-mi?]14"
+"[ _ ]x p[a]-⸢a?⸣-i?⸣[-mi?]"
 ]
 ],
 "tr": "ich werde [ … ] g[eh]en.",
@@ -925,9 +925,19 @@
 "A",
 "Vs. I 36",
 "[ … ] ši-ú-ni-ia[- … ]"
+],
+[
+"?",
+"",
+"(Bruch)"
+],
+[
+"?",
+"",
+"(Lücke unbestimmbarer Größe)"
 ]
 ],
-"tr": "[ … ] … [ … ]22",
+"tr": "[ … ] … [ … ]",
 "trlang": "DE"
 },
 {
@@ -940,7 +950,7 @@
 [
 "A",
 "Vs. II 1'",
-"x[ … ]16"
+"x[ … ]"
 ]
 ],
 "tr": "",
@@ -1116,7 +1126,7 @@
 [
 "A",
 "Vs. II 10'",
-"[ … ] a- {Ras.} aš[-17 … ]"
+"[ … ] a- {Ras.} aš[- … ]"
 ]
 ],
 "tr": "",
@@ -1309,6 +1319,16 @@
 "A",
 "Vs. II 22'",
 "[ … ] d[a?- … ]"
+],
+[
+"?",
+"",
+"(Bruch)"
+],
+[
+"?",
+"",
+"Lücke unbestimmbarer Größe"
 ]
 ],
 "tr": "",
@@ -1324,7 +1344,7 @@
 [
 "A",
 "Rs. III 1'",
-"x18[ … ]"
+"x[ … ]"
 ]
 ],
 "tr": "",
@@ -1350,7 +1370,7 @@
 "n": "80",
 "sec": "§ 5''",
 "hl": "",
-"master": "šuppi {D}[UTU-aš19 … ]",
+"master": "šuppi {D}[UTU-aš … ]",
 "words": [],
 "mss": [
 [
@@ -1388,7 +1408,7 @@
 [
 "A",
 "Rs. III 5'",
-"x20 x -⸢pí-še?⸣-ni [ … ]"
+"x x -⸢pí-še?⸣-ni [ … ]"
 ]
 ],
 "tr": "",
@@ -1516,7 +1536,7 @@
 [
 "A",
 "Rs. III 11'",
-"wa-x[ … ] x-aš ti-it-ti-i[t?-21 … ]"
+"wa-x[ … ] x-aš ti-it-ti-i[t?- … ]"
 ]
 ],
 "tr": "",
@@ -1773,6 +1793,16 @@
 "A",
 "Rs. III 29'",
 "[ _ _ ] x x [ … ]"
+],
+[
+"?",
+"",
+"(Bruch)"
+],
+[
+"?",
+"",
+"Lücke unbestimmbarer Größe"
 ]
 ],
 "tr": "",
@@ -1804,7 +1834,7 @@
 [
 "A",
 "Rs. IV 2'",
-"[ _ ]x-aš?-ta x x x22[ … ]"
+"[ _ ]x-aš?-ta x x x[ … ]"
 ]
 ],
 "tr": "[ … ] ... [ ... ]",
@@ -1820,7 +1850,7 @@
 [
 "A",
 "Rs. IV 3'",
-"[na]-at GÙB-li-it ki-i[š?23- … ]"
+"[na]-at GÙB-li-it ki-i[š?- … ]"
 ]
 ],
 "tr": "Er/sie [nimmt] es mit der linken H[and]",
@@ -1855,7 +1885,7 @@
 "{NA4}ZA.GÍN 9 {N[}A4]x[ … ] ⸢ta⸣-an-na-ra-aš"
 ]
 ],
-"tr": "(Es gibt)24 Lapislazuli, neun unverzierte [ … ] Steine25.",
+"tr": "(Es gibt) Lapislazuli, neun unverzierte [ … ] Steine.",
 "trlang": "DE"
 },
 {
@@ -1868,7 +1898,7 @@
 [
 "A",
 "Rs. IV 5'",
-"an-da-ma-kán {SÍG}x24[ … ] {GIŠ}ḫu-u-la-li 1 {GIŠ}BAL ŠA <1>GÍN GUŠK[IN]"
+"an-da-ma-kán {SÍG}x[ … ] {GIŠ}ḫu-u-la-li 1 {GIŠ}BAL ŠA <1>GÍN GUŠK[IN]"
 ]
 ],
 "tr": "Dabei (gibt es) aber [ … ] Wolle, (einen) Spinnrocken (und) eine Spindel von einem Schekel aus Gold.",
@@ -1900,7 +1930,7 @@
 [
 "A",
 "Rs. IV 8'",
-"⸢7⸣ {GIŠ}ša-ma-ma 7 ⸢li⸣?-i-ta!?25 7 {GIŠ}GEŠTIN ḪÁD.DU.A 7 ša-an-ḫu-wa-aš"
+"⸢7⸣ {GIŠ}ša-ma-ma 7 ⸢li⸣?-i-ta!? 7 {GIŠ}GEŠTIN ḪÁD.DU.A 7 ša-an-ḫu-wa-aš"
 ]
 ],
 "tr": "(Es gibt) sieben šamama-, sieben līti-(?), sieben trockene Weintrauben, sieben šanḫuwa-.",
@@ -2045,6 +2075,11 @@
 "A",
 "Rs. IV 16'",
 "ke-e-da-ni-iš-ša-an tup-pí 2 INIM{ḪI.A} a-ni-ia-an"
+],
+[
+"?",
+"",
+"(Unbeschrieben bis zum Ende der Tafel)"
 ]
 ],
 "tr": "Auf dieser Tafel sind zwei Reden behandelt.",

@@ -24,19 +24,19 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **6** `n=ašta[ ... ]-iš ḫatugaš palaḫšet`
   - A Rs. IV 5': `na-aš-ta[ ... ] [ ... ]x-iš ḫa-tu-ga-aš pa-la-aḫ-še-et`
 **7** `nu nepiš[a- ... ]`
-  - A Rs. IV 6': `nu ne-pí-š[a-1 ... ] ¬¬¬`
+  - A Rs. IV 6': `nu ne-pí-š[a- ... ] ¬¬¬`
 
 ## § 3'
 
 **8** `[ ... ]-anta kwit ēššai arunaš`
   - A Rs. IV 7': `[ ... ]x-an-ta ku-it e-eš-ša-i a-ru-na-aš`
 **9** `nu tamai-[ ... ]-yaš parkuwayaš {GIŠ}MAR-an kišarrata dai[š]`
-  - A Rs. IV 7': `nu ta-ma-⸢i?⸣-2[ ... ] [ ... ]-ya-aš pár-ku-wa-ya-aš {GIŠ}MAR-an ki-šar-ra-ta da-i[š]`
+  - A Rs. IV 7': `nu ta-ma-⸢i?⸣-[ ... ] [ ... ]-ya-aš pár-ku-wa-ya-aš {GIŠ}MAR-an ki-šar-ra-ta da-i[š]`
 **10** `[ ... daga]nzipaš tagganī karittiš?`
-  - A Rs. IV 9': `[ ... da-ga-a]n-zi-pa-aš tág-ga-ni-i ⸢ka?⸣3-⸢ri⸣-it-ti-iš`
+  - A Rs. IV 9': `[ ... da-ga-a]n-zi-pa-aš tág-ga-ni-i ⸢ka?⸣-⸢ri⸣-it-ti-iš`
 **11** `ḪUR.SAG[{MEŠ}? ... ] paššuwaš kišantati`
   - A Rs. IV 9': `ḪUR.SAG[{MEŠ}?] [ ... ]x pa-aš-šu-wa-aš ki-ša-an-ta-ti`
-**12** `lelḫuwarti[maš?4 utn]ē? anda kāriēr`
+**12** `lelḫuwarti[maš? utn]ē? anda kāriēr`
   - A Rs. IV 10': `le-el-ḫu-wa-ar-ti-[ma?-aš?] [ut-ne?]-⸢e?⸣ an-da ka-a-ri-e-er ¬¬¬`
 
 ## § 4'
@@ -44,9 +44,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **13** `[arāe]r? lelḫurtimaš`
   - A Rs. IV 12': `[a-ra-a?-e]r le-el-ḫu-ur-ti-ma-aš`
 **14** `nu šarā {d}UTU {d}30 wemi-[ ... ]`
-  - A Rs. IV 12': `nu ša-ra-a {d}UTU {d}30 ú-e-mi-5[ ... ]`
+  - A Rs. IV 12': `nu ša-ra-a {d}UTU {d}30 ú-e-mi-[ ... ]`
 **15** `[nu? šar]ā nepišaš MUL{ḪI.A}-uš we-[ ... ]`
-  - A Rs. IV 13': `[nu? ša-r]a-a ne-pí-ša-aš MUL{ḪI.A}-uš ú-⸢e⸣-6[ ... ] ¬¬¬`
+  - A Rs. IV 13': `[nu? ša-r]a-a ne-pí-ša-aš MUL{ḪI.A}-uš ú-⸢e⸣-[ ... ] ¬¬¬`
 
 ## § 5'
 
@@ -64,12 +64,12 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 6'
 
 **21** `[{N]}A4kunan {NA4}ZA.GÌN {NA4}parašḫaš KÙ.BABBAR GUŠKIN A-ni an[da GAR-ru?]`
-  - A Rs. IV 18': `[{N]}A4ku-na-an {NA4}ZA.GÌN {NA4}pa-⸢ra-aš⸣-ḫa-aš KÙ.BABBAR GUŠKIN A-ni an-[da GAR-ru?]7`
+  - A Rs. IV 18': `[{N]}A4ku-na-an {NA4}ZA.GÌN {NA4}pa-⸢ra-aš⸣-ḫa-aš KÙ.BABBAR GUŠKIN A-ni an-[da GAR-ru?]`
 **22** `[nu=kan A-n]i? anda peššiyaweni`
   - A Rs. IV 18': `[nu-kán] [A?-n]i an-da pé-eš-ši-ya-u-e-ni`
 **23** `nu GIM-an arunaš arkamm[an ... ]`
   - A Rs. IV 19': `nu GIM-an a-ru-na-aš ar-kam-m[a-an ... ]`
-**24** `[ _ _ 8 ] arāntari`
+**24** `[ _ _ ] arāntari`
   - A Rs. IV 19': `[ ... ] [ _ _ ] a-ra-a-an-ta-ri`
 **25** `nu=kan DINGIR{MEŠ}-aš ištarna UL kwi[š- ... ]`
   - A Rs. IV 20': `nu-kán DINGIR{MEŠ}-aš iš-tar-na Ú-UL ku-i[š- ... ] [ ... ]x`

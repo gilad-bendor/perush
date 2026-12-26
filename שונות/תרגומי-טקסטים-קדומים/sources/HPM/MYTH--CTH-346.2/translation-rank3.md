@@ -24,7 +24,7 @@ Licence: CC BY-SA 4.0.
 
 **14** Sie gaben mir aber Naras Ve[r]st[and].
 **15** [ ... ] gaben [ ... ] Verstand.
-**16** Ich habe sie aber, [ ... ] und Verstand.1
+**16** Ich habe sie aber, [ ... ] und Verstand.
 **17** Des Anu Männlichkeit habe ich.
 **18** Des [ ...] Heldenhaftigkeit und Verstand habe ich.
 
@@ -40,4 +40,5 @@ Licence: CC BY-SA 4.0.
 - § 1':1: So liest auch Neu, StBoT 5, 1968, 172.
 - § 1':2: Nach Kollation am Foto wohl über Rasur.
 - § 2':3: Lesung des Zeichens -a- nach Kollation am Foto; es ist in der Autographie vergessen.
+- § 2':T1: Vgl. Kolon 19.
 - T1: Vgl. Kolon 19.

@@ -24,11 +24,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **4** `[ ... ]-wa`
   - B Vs. II 4'': `[ ... ]x-wa`
 **5** `[ ... ]Ì-ŠU [ ... ]`
-  - B Vs. II 5'': `[ ... ]Ì-ŠU1 [ ... ]`
+  - B Vs. II 5'': `[ ... ]Ì-ŠU [ ... ]`
 **6** `[ ... {d}UTU?] AN-Ê [ ... ]`
   - B Vs. II 6'': `[ ... ] ⸢AN?⸣-E [ ... ]`
 **7** `[ ... ]`
-  - B Vs. II 7'': `[ ... ]x2`
+  - B Vs. II 7'': `[ ... ]x`
 **8** `[ ... ]-ta`
   - B Vs. II 8'': `[ ... ]-ta ¬¬¬`
 
@@ -49,7 +49,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **13** `nu=ššan kwiš LUGAL(-)[ ... ]`
   - B Vs. III 2': `nu-uš-ša-an ku-iš LUGAL(-)[ ... ]`
 **14** `[ ...? ] kanti=ya ÉRIN{MEŠ}-TI [ ... ]`
-  - B Vs. III 2': `[ ...? ] ka-an-ti-ya ÉRIN{MEŠ}-⸢TI⸣ x3[ ... ]`
+  - B Vs. III 2': `[ ...? ] ka-an-ti-ya ÉRIN{MEŠ}-⸢TI⸣ x[ ... ]`
 **15** `[ ...? ] {GIŠ}GIGIR=ya alwanza tak-[ ... ]`
   - B Vs. III 3': `[ ...? ] {GIŠ}GIGIR-ya al-wa-an-za ták-x[ ... ]`
 **16** `n=an=šan ḪUL-lu ti-[ ... ]`
@@ -75,11 +75,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 7''
 
 **22** `{d}kumarbiš MUL-aš w[ezzi]`
-  - A Vs. 3': `[ _ (_) ]x-x-aš-ša4 ⸢MUL⸣-a[š ... ]`
-  - B Vs. III 10': `{d}ku-mar-bi-iš MUL!5-aš ú-[ez-zi]`
+  - A Vs. 3': `[ _ (_) ]x-x-aš-ša ⸢MUL⸣-a[š ... ]`
+  - B Vs. III 10': `{d}ku-mar-bi-iš MUL!-aš ú-[ez-zi]`
 **23** `nu=za kēdanta wit[enit] arrattaru`
   - A Vs. 3': `[ ... ] [ki]-⸢i⸣-da-an-⸢ta⸣ ú-⸢i⸣-t[e-ni-it] [ar-r]a-an-⸢ta-ru⸣`
-  - B Vs. III 11': `nu-za ke-e-da-an-ta ú-⸢i6⸣-[te-ni-it] ar-ra-at-ta-ru`
+  - B Vs. III 11': `nu-za ke-e-da-an-ta ú-⸢i⸣-[te-ni-it] ar-ra-at-ta-ru`
 **24** `Ì-az i[škiddu]`
   - A Vs. 5': `Ì-⸢az⸣ i[š-ki-id-du]`
   - B Vs. III 12': `Ì-a[z ... ]`
@@ -89,7 +89,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **26** `GEŠTIN ekudd[u]`
   - A Vs. 6': `⸢GEŠTIN⸣ e-ku-ud-d[u] ===`
   - A : `Ende der Vs.`
-  - B Vs. III 13': `GEŠTIN ⸢e⸣-[ku-ud-du7] ¬¬¬`
+  - B Vs. III 13': `GEŠTIN ⸢e⸣-[ku-ud-du] ¬¬¬`
 
 ## § 8''
 
@@ -120,7 +120,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **37** `ḫatugaēš a-[ ... ]`
   - B Rs. IV 7': `ḫa-tu-ga-e-eš a-[ ... ]`
 **38** `{d}10-ni GIM-an alw[a?- ... ] ḫūmanda anda l[ag]ān`
-  - A Rs. 1: `[ḫu]-⸢u⸣-[m]a-an-da an-da l[a-g]a-⸢a!⸣-an8`
+  - A Rs. 1: `[ḫu]-⸢u⸣-[m]a-an-da an-da l[a-g]a-⸢a!⸣-an`
   - B Rs. IV 8': `{d}10-ni GIM-an al-w[a?- ... ] ḫu-u-ma-an-da an-d[a ... ]`
 **39** `LUGAL-i=ma MUNUS.LUGAL-ri KUR.KUR{MEŠ}-TIM ḫūmanda QĀTAMM[A] lagān ēšdu`
   - A Rs. 2: `[LUG]AL-i-ma ⸢MUNUS.LUGAL⸣-ri KUR.KUR{MEŠ}-TIM [ḫ]u-u-ma-an-⸢da⸣ an-da QA-TAM-M[A] la-ga-a-an e-eš-du`

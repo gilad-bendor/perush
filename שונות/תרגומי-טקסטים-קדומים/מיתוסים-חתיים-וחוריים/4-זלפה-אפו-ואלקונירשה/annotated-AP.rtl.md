@@ -20,7 +20,7 @@
 - **הערות:** *ḫandant-* "אמיתי, ישר, צודק" – `הגון`, כי `צדיק` שמור (§H3) ו`ישר` הוא שמו של הבן (NÍG.SI.SÁ). שם האל אבד; לפי ההמשך – כנראה אֵל הַשֶּׁמֶשׁ, השופט.
 
 ### 1:3
-`ḫūwappaš1[=a=k]an LÚ{MEŠ}-uš GIŠ-ru mān lilakki`
+`ḫūwappaš[=a=k]an LÚ{MEŠ}-uš GIŠ-ru mān lilakki`
 > [ו]את האנשים הרשעים – כמו עץ כורת,
 - **פירוק:** `ḫūwappaš[=a=k]an` – ḫuwappa- "evil, bad", acc. pl. + =a + =kan ("[ו]את … הרשעים"); `LÚ{MEŠ}-uš` ("האנשים"); `GIŠ-ru` – GIŠ (*taru-*) "tree, wood" ("עץ"); `mān` – "like" ("כמו"); `lilakki` – lilakk- "fell", pres. 3sg ("כורת").
 

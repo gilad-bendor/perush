@@ -19,9 +19,9 @@
 - **הערות:** האלה היא לֶלְוַנִי (1:27), אלת הארץ התחתונה. בתקופה המאוחרת לֶלְוַנִי נחשבה אלה, והטקסט פונה אליה "אדוניתי".
 
 ### 1:3
-`kinuna1=tta [ … ]`
+`kinuna=tta [ … ]`
 > ועתה לך […]
-- **פירוק:** `kinuna=tta` ("ועתה לך", F3; HPM's footnote digit 1 is not text).
+- **פירוק:** `kinuna=tta` ("ועתה לך", F3).
 
 ### 1:4
 `1 {GU4}ÁB.NIGA 1 UDU.“SÍG+MUNUS“ [NIGA … ]`
@@ -219,8 +219,9 @@
 
 ### 1:38
 `[ … ] UDU.“SÍG+MUNUS“ [ … L]ÀL=ya ambaššiti [ … ]`
-> […] כבשה […] וגם דבש לשְׂרֵפָה? […]
-- **פירוק:** `UDU."SÍG+MUNUS"` ("כבשה"); `L]ÀL=ya` ("וגם דבש"); `ambaššiti` – ambašši- (Hurrian) "burnt offering", d.-l. ("לשְׂרֵפָה?", M4).
+> […] כבשה […] וגם דבש לאַמְבַּשִּׁי […]
+- **פירוק:** `UDU."SÍG+MUNUS"` ("כבשה"); `L]ÀL=ya` ("וגם דבש"); `ambaššiti` – ambašši- (Hurrian) "burnt offering", d.-l. ("לאַמְבַּשִּׁי").
+- **הערת שוליים:** אַמְבַּשִּׁי (*ambašši*): מילה חורית לקרבן נשרף.
 
 
 ## CTH 380.1, § 6'' – אִכְלִי, שְׁתִי ורְוִי
@@ -231,9 +232,9 @@
 - **פירוק:** `kēdaš` ("לאלה"); `katta` ("מטה").
 
 ### 1:40
-`[ … ap]ūn [ … kartimmiya]ddan kāš [{GU4}ÁB.NIG]A UDU.“SÍG+MUNUS“ NIGA [ ... d]andu4`
+`[ … ap]ūn [ … kartimmiya]ddan kāš [{GU4}ÁB.NIG]A UDU.“SÍG+MUNUS“ NIGA [ ... d]andu`
 > […] את [ההוא] […] [הזַעַם] – [הפרה הפטומה] הזאת, הכבשה הפטומה, […] [ייקחו]!
-- **פירוק:** `ap]ūn` ("את [ההוא]": the pronoun's stem restored); `kartimmiya]ddan` ("[הזַעַם]"); `kāš [{GU4}ÁB.NIG]A UDU."SÍG+MUNUS" NIGA` ("[הפרה הפטומה] הזאת, הכבשה הפטומה": ÁB restored whole); `d]andu` – dā-, imp. 3pl ("[ייקחו]"; HPM's footnote digit 4 is not text).
+- **פירוק:** `ap]ūn` ("את [ההוא]": the pronoun's stem restored); `kartimmiya]ddan` ("[הזַעַם]"); `kāš [{GU4}ÁB.NIG]A UDU."SÍG+MUNUS" NIGA` ("[הפרה הפטומה] הזאת, הכבשה הפטומה": ÁB restored whole); `d]andu` – dā-, imp. 3pl ("[ייקחו]").
 - **הערות:** הבהמות "ייקחו" את הזַעַם – יישאו אותו על עצמן, במקום המלכה.
 
 ### 1:41

@@ -99,10 +99,10 @@
 [
 "A",
 "4'",
-"[ku]-⸢e⸣-da-ni-wa-ra-aš-⸢kán⸣ mi-nu ⸢ti⸣-1[ ... ]"
+"[ku]-⸢e⸣-da-ni-wa-ra-aš-⸢kán⸣ mi-nu ⸢ti⸣-[ ... ]"
 ]
 ],
-"tr": "[We]lchem [ ... ] er [ ... ]?1",
+"tr": "[We]lchem [ ... ] er [ ... ]?",
 "trlang": "DE"
 },
 {
@@ -131,7 +131,7 @@
 [
 "A",
 "5'",
-"an-da-wa-ra-an-kán i-i[t?-2 ... ] [ ... ]"
+"an-da-wa-ra-an-kán i-i[t?- ... ] [ ... ]"
 ]
 ],
 "tr": "Ihn hinein [ ... ]“",
@@ -147,7 +147,7 @@
 [
 "A",
 "6'",
-"⸢{d}⸣10-aš ḫa-lu-⸢ga⸣-an IŠ-ME3"
+"⸢{d}⸣10-aš ḫa-lu-⸢ga⸣-an IŠ-ME"
 ]
 ],
 "tr": "Der Wettergott hörte? die Botschaft,",
@@ -262,7 +262,7 @@
 "A-NA ku-up-ri-[i]k-kán ku-in x[ ... ] ¬¬¬"
 ]
 ],
-"tr": "Welchen [ ... ] im Asphalt2 [ ... ]?",
+"tr": "Welchen [ ... ] im Asphalt [ ... ]?",
 "trlang": "DE"
 },
 {
@@ -294,7 +294,7 @@
 "[n]u-wa KUR-e ku-up-ri-ya-an-za ⸢ḫar-zi⸣"
 ]
 ],
-"tr": "[U]nd das Land hält der Asphalt.3",
+"tr": "[U]nd das Land hält der Asphalt.",
 "trlang": "DE"
 },
 {
@@ -310,7 +310,7 @@
 "⸢MU 7⸣{K[}AM ... ]"
 ]
 ],
-"tr": "[ ... ] sieben Jahre4 [ ... ]",
+"tr": "[ ... ] sieben Jahre [ ... ]",
 "trlang": "DE"
 },
 {
@@ -390,7 +390,7 @@
 "[ ... ]x-aš du-ud-du-ut-ta-a[t]"
 ]
 ],
-"tr": "[ ... ] behandelt[e ... ] gnädig.5",
+"tr": "[ ... ] behandelt[e ... ] gnädig.",
 "trlang": "DE"
 },
 {
@@ -499,6 +499,11 @@
 "§ 2':1": "Vgl. CHD L-N 291a, die definitiv minu von t[i?- separieren.",
 "§ 2':2": "Die Partikelkette erfordert ein transitives Verb, so dass es sich hier nicht um den Imperativ Sg. des Verbs „gehen“ handeln kann.",
 "§ 2':3": "Die Lesung IŠ-ME ist nach Kollation am Foto eindeutig.",
+"§ 2':T1": "Nach CHD L-N 290f. ist minu Adv. unbekannter Bedeutung. Siehe ebendort 291a die Diskussion der verschiedenen Bedeutungsvorschläge.",
+"§ 2':T2": "Vgl. dazu Haas 2003, 240.",
+"§ 3':T3": "Hier dürfte es sich um das eben genannte kupri- n. in der Ergativform handeln. Vgl. dazu Hoffner – Melchert 2008, 66f.",
+"§ 3':T4": "Oder „siebtes Jahr“; vgl. dazu Hoffner – Melchert 2008, 167.",
+"§ 3':T5": "Vgl. HEG III 476.",
 "T1": "Nach CHD L-N 290f. ist minu Adv. unbekannter Bedeutung. Siehe ebendort 291a die Diskussion der verschiedenen Bedeutungsvorschläge.",
 "T2": "Vgl. dazu Haas 2003, 240.",
 "T3": "Hier dürfte es sich um das eben genannte kupri- n. in der Ergativform handeln. Vgl. dazu Hoffner – Melchert 2008, 66f.",

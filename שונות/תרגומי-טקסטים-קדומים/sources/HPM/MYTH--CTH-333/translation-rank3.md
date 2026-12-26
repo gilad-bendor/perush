@@ -61,7 +61,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 7'
 
-**38** Das Gewand der Gottheit, (nämlich) die Nadeln, befestigte sie hinten1
+**38** Das Gewand der Gottheit, (nämlich) die Nadeln, befestigte sie hinten
 **39** und ließ ihm den hinteren Schleier nach vorne gehen,
 **40** den vorderen aber ließ sie hinten (entlang-)gehen.“
 **41** Sie stan[d] auf
@@ -69,14 +69,14 @@ Licence: CC BY-SA 4.0.
 
 ## § 8'
 
-**43** [Der Dunst er]griff [das Haus].2
+**43** [Der Dunst er]griff [das Haus].
 **44** Der Rauch ergriff die Fenster.
 **45** [Auf dem Altarpostament er]stickten [die Götter].
 **46** Im Herd [erstic]kten [die Holzscheite].
 **47** Im Viehhof [erstickten] die Schafe.
 **48** [Im] Rinderstall erstickten die Rinder.
 **49** [Mutter und Sohn erstic]kten.
-**50** Ehefrau3 [und Ehemann erstickt]en.
+**50** Ehefrau [und Ehemann erstickt]en.
 
 ## § 9'
 
@@ -100,8 +100,8 @@ Licence: CC BY-SA 4.0.
 
 ## § 11''
 
-**65** Sie tra[ten4] aber ein, [Anz]ili (und) Zukki.
-**66** Im Haus des Ritualherr im gakaeššar verließ der Dunst den ḫuinpa-Gebäudeteil.5
+**65** Sie tra[ten] aber ein, [Anz]ili (und) Zukki.
+**66** Im Haus des Ritualherr im gakaeššar verließ der Dunst den ḫuinpa-Gebäudeteil.
 **67** Der Rauch verließ [die Fenster].
 **68** Auf dem Altarpostament kamen [die Götter] wieder in Ordnung.
 **69** Im H[er]d kamen die Holzschei[te wieder in Ordnung].
@@ -110,7 +110,7 @@ Licence: CC BY-SA 4.0.
 
 **70** Im Viehhof kam[en] die Schafe wieder in Ordnung.
 **71** [Im Rinderstall kamen die Rinder wieder in Ordnung.]
-**72** Mutter und Sohn6 kame[n] wieder in Ordnung.
+**72** Mutter und Sohn kame[n] wieder in Ordnung.
 **73** [Ehefrau und Ehemann] kame[n] wieder in Ordnung.
 
 ## § 13''
@@ -131,7 +131,7 @@ Licence: CC BY-SA 4.0.
 **84** Sie se[tzte] sich unter die geschmück[ten] Weißdornsträucher.
 **85** Sie [ ... ] oben auf die eingeritzte Bierw[ürze? ... ]
 **86** Die rechte Hand aber h[ielt?] sie hin,
-**87** verschlang?7 Zahnbrot.
+**87** verschlang? Zahnbrot.
 **88** W[as? au]f dem Tisch lieg[t],
 **89** verschlang? sie alles.
 **90** [Hinter]her aber verschlang? sie das Salz [vom] Salzblock der Wiese.
@@ -169,14 +169,21 @@ Licence: CC BY-SA 4.0.
 - § 7':4: CHD (P, 207) schlägt neben dieser auch eine alternative Lesung vor, die bei einer versehentlichen Vertauschung der Partikeln möglich wäre: TUG-an=ši=wa=za=kan.
 - § 7':5: CHD (P, 207) tilgt kommentarlos, Zeichen wird als Überbleibsel der Rasur gewertet.
 - § 7':6: -LIM-wa-aš-za-kán über Rasur und teilweise oberhalb der Zeile geschrieben.
+- § 7':T1: Vgl. CHD P 207b; HED 3, 392f.
 - § 8':7: Vgl. zur Ergänzung Text A Rs. IV 13.
+- § 8':T2: Vgl. zur Ergänzung z.B. KUB 17.10 Vs. I 5'ff. (CTH 324.1).
+- § 8':T3: Die Possessivpronomen bleiben hier unübersetzt, weil sie für das Deutsche nicht nachahmbare Reziprozität ausdrücken; ebenso im nächsten Kolon.
 - § 10'':8: Über Rasur
 - § 10'':9: Möglicherweise danach noch eine Zeile.
 - § 11'':10: Text: -an.
 - § 11'':11: Text: -an.
 - § 11'':12: Lesung der drei vorangegangenen Zeichen sehr unsicher. Kollation am Foto bringt keine Klarheit.
+- § 11'':T4: Form Sg.
+- § 11'':T5: Zu ḫuimpa- c. „Fußboden“ (EHS 184) zu stellen?
+- § 12'':T6: Die Possessivpronomen bleiben hier unübersetzt, weil sie für das Deutsche nicht nachahmbare Reziprozität ausdrücken; ebenso im nächsten Kolon.
 - § 13'':13: Die Autographie, bestätigt durch das Foto, hat in etwa: e-eš-ul-mi, wobei -ul-mi offenbar nachträglich eingefügt worden ist und teilweise oberhalb der Zeile steht.
 - § 14'':14: Hiervor sind noch zwei Zeilen zu erkennen, die sich nicht in den Textzusammenhang einfügen lassen: Vs. 1' [ _ _? ]x x[ ... ] Vs. 2' [ _ _? ]-ḫa-ti x x[ ... ] ¬¬¬ .
+- § 14'':T7: Siehe für diesen Bedeutungsvorschlag HED 4, 140.
 - § 15'':15: Alternativ wäre eine Lesung [T]I-ya-wa-at! "Im Leben (soll) es ... " zu erwägen.
 - § 16'':16: Beckman: ⸢ša⸣-[.
 - T1: Vgl. CHD P 207b; HED 3, 392f.

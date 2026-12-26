@@ -26,10 +26,11 @@ Licence: CC BY-SA 4.0.
 **12** [Kumar]bi gelangte hina[b] zum Meer.
 **13** Sie g[aben?] ihm zu Essen (und) zu Trinken.
 **14** [ ... ] ho[b] den Sohn hoch
-**15** und [ ... ] ihn? [au]f Kumarbis K[nie.]1
+**15** und [ ... ] ihn? [au]f Kumarbis K[nie.]
 **16** [Kumarbi ... ] de[n] Sohn [ ... ]
 **17** [ ... ]
 
 ## Notes
 
+- § 3':T1: Wörtl.: „dem Kurmarbi auf (seine) Knie“.
 - T1: Wörtl.: „dem Kurmarbi auf (seine) Knie“.

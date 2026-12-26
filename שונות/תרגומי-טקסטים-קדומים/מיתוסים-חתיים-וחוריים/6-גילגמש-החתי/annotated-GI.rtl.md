@@ -15,7 +15,7 @@
 ## CTH 341.III.1, § 2 – האלים מעצבים את גילגמש
 
 ### 1:2
-`šamniyantan UR.SAG-iš {d}k[u?- ... 3] ⸢{d}⸣GIŠ.GIM.MAŠ-un ALAM-an`
+`šamniyantan UR.SAG-iš {d}k[u?- ... ] ⸢{d}⸣GIŠ.GIM.MAŠ-un ALAM-an`
 > המעוצב – הגבור ק[ו?…] […] את תואר גִּלְגָּמֶשׁ.
 - **פירוק:** `šamniyantan` – šamnai- "create, fashion", part. acc. ("המעוצב"); `UR.SAG-iš` – UR.SAG "hero", nom.: the subject, with the broken name ("הגבור"); `{d}k[u?- ...` – a broken divine name? ("ק[ו?…]"); `{d}GIŠ.GIM.MAŠ-un` – Gilgameš, acc. ("גִּלְגָּמֶשׁ"); `ALAM-an` – ALAM "figure, form", acc. ("את תואר") – a double accusative, Gilgameš and his figure (as 3).
 - **הקבלה:** [divergence] `וַיִּבְרָא אֱלֹהִים אֶת הָאָדָם בְּצַלְמוֹ` (בראשית א:כז) – כאן מעצבים את גופו של אדם אחד, הגבור, ולא את האדם; *šamnai-* `עיצב` ו־ALAM `תואר` שומרים את ההשוואה באפראט (M4). באפוס התקני: `את צלם גוויתו צָרָה בֵּלֶת־אִילִי` (SB I 49), ושם *ṣalmu* הוא `צלם` [cognate]; החתית כותבת ALAM, הסומרוגרם של *ṣalmu*, ומקומו כאן מוסב אל "הַתֹּאַר".
@@ -28,7 +28,7 @@
 - **הקבלה:** [divergence] `וַיִּיצֶר יְהוָה אֱלֹהִים אֶת הָאָדָם עָפָר מִן הָאֲדָמָה` (בראשית ב:ז) – כאן אין חומר (באפוס התקני: בלת־אילי "צרה" את הצלם, ונודימוד "השלים" את הקומה, SB I 49–50).
 
 ### 1:4
-`{d}UTU ŠAMÊ-(i)4=šš[i LÚ-natar?] pāiš`
+`{d}UTU ŠAMÊ-(i)=šš[i LÚ-natar?] pāiš`
 > אֵל הַשֶּׁמֶשׁ של השמים [גבריות?] נתן לו,
 - **פירוק:** `{d}UTU` – UTU "Sun-god" ("אֵל הַשֶּׁמֶשׁ"); `ŠAMÊ` – Akk. šamê "of heaven" ("של השמים"); `=šš[i` – "to him" ("לו"); `[LÚ-natar?]` – LÚ-natar "manhood" ("[גבריות?]"); `pāiš` – pai- "give", pret. 3sg ("נתן").
 - **הערות:** חלוקת המתנות בין האלים: אל השמש נותן את הגבריות (או את היופי), אל הסערה את הגבורה (5). באפוס הבבלי שמש, אדד ובלת־אילי הם נותני מתנותיו
@@ -115,7 +115,7 @@
 ## CTH 341.III.1, § 4 – האלים באספה
 
 ### 1:18
-`nu DINGIR{MEŠ} ḫūm[anteš DINGIR.MAḪ-an?10 p]arranta [ ...? ] tuliyaš p[edi? ... ]`
+`nu DINGIR{MEŠ} ḫūm[anteš DINGIR.MAḪ-an? p]arranta [ ...? ] tuliyaš p[edi? ... ]`
 > וכל הָאֵלִים [את אֵלַת־הָאֵם?] אֶל מעבר […] אֶל [מקום?] האספה […]
 - **פירוק:** `nu` – "and" ("ו"); `DINGIR{MEŠ}` – DINGIR "god", pl. ("הָאֵלִים"); `ḫūm[anteš` – ḫūmant- "all" ("כל"); `[DINGIR.MAḪ-an?` – mother goddess, acc. ("[את אֵלַת־הָאֵם?"); `p]arranta` – parranda "across, over" ("אֶל מעבר"; the verb is lost); `tuliyaš` – tuliya- "assembly", gen. ("האספה"); `p[edi?` – pedan "place", d.-l. ("אֶל [מקום?]").
 - **הערות:** אספת האלים – כמו באפוס הבבלי, שם האלים פונים אל אנו (SB I 77–91).
@@ -171,7 +171,7 @@
 - **פירוק:** `[mān=a]š?` – mān "when" + =aš "she" ("[וכאשר] היא?"); `enešša[n` – eneššan "thus" ("כך"); `[išt]amašta` – ištamaš- "hear", pret. 3sg ("שמעה").
 
 ### 1:28
-`nu=kan DINGIR.M[AḪ-a]š? [ ... ]-azza12 mītar? arḫa dāš`
+`nu=kan DINGIR.M[AḪ-a]š? [ ... ]-azza mītar? arḫa dāš`
 > לקחה אֵלַת־הָאֵם מ[…] את ה*מִיתַר*? משם.
 - **פירוק:** `nu=kan` – nu + =kan ("ו"); `DINGIR.M[AḪ-a]š?` – DINGIR.MAḪ "mother goddess", nom. ("אֵלַת־הָאֵם"); `[ ... ]-azza` – an ablative ("מ[…]"); `mītar?` – mītar? "?" ("את ה*מִיתַר*?"); `arḫa dāš` – arḫa "away" + dā- "take", pret. 3sg ("לקחה … משם"; dā- `לקח` in the corpus).
 - **תרגומים:** HPM: "nahm … das Gedeihen? … fort" – *mītar* כ"שגשוג" (בסימן שאלה). השארנו את המלה בתעתיק: אם HPM צודקת, אלת־האם נוטלת מן העולם את השגשוג (בגלל גילגמש?), ולא חומר ליצירה.
@@ -233,14 +233,14 @@
 ## CTH 341.III.1, § 7′ – הצייד שַׁנְגַּשׁוּ
 
 ### 1:38
-`[nu] {m}šangašuš {LÚ}GU[RUŠ ... ] ANA MÁŠ.ANŠE{ḪI.A} :akku[šša17 :aggatiušša=ya18?] tarniškezzi`
+`[nu] {m}šangašuš {LÚ}GU[RUŠ ... ] ANA MÁŠ.ANŠE{ḪI.A} :akku[šša :aggatiušša=ya?] tarniškezzi`
 > [ו]שַׁנְגַּשׁוּ, [העלם …], לבהמות בורות [ומלכודות] משאיר תמיד;
 - **פירוק:** `{m}šangašuš` – Šangašu ("שַׁנְגַּשׁוּ"); `{LÚ}GU[RUŠ` – GURUŠ "young man" ("[העלם"); `ANA MÁŠ.ANŠE{ḪI.A}` – "for the animals" ("לבהמות"); `:akku[šša` – :akkušša (Luwian) "pits"? ("בורות["); `:aggatiušša=ya?]` – :aggati- (Luwian) "traps"?, acc. pl. + =ya ("ומלכודות]"); `tarniškezzi` – tarna- "let, leave", iter. pres. 3sg ("משאיר תמיד").
 - **הקבלה:** [equivalent] האפוס התקני: `[מילא] את הבורות אשר חפרתי [אני], / [נסח] את מלכודותיי` (SB I 128–129) – "בורות" ו"מלכודות" כבאכדית. בבבלית הצייד אינו נקרא בשם; המעבד החתי נתן לו שם, שַׁנְגַּשׁוּ (ממלה אכדית "רוצח"? – *šaggāšu*).
 - **הערות:** *tarna-* "השאיר" – כמו בפיצול של M3 (EL 2.2:22): הצייד "משאיר" את הבורות והמלכודות לבהמות. המלים המסומנות בסימן ההטעמה הלווית (`:`) – מלים לוויות בטקסט החתי.
 
 ### 1:39
-`{d}E[N.KI.DU-uš=ma=šši peran20] iyattari`
+`{d}E[N.KI.DU-uš=ma=šši peran] iyattari`
 > ו[אנקידו לפניו] מתקדם,
 - **פירוק:** `{d}E[N.KI.DU-uš=ma=šši` – Enkidu + =ma + =šši ("ו[אנקידו"); `peran]` – "before him" ("[לפניו]"); `iyattari` – iya- mid. "march", pres. 3sg ("מתקדם").
 
@@ -297,13 +297,13 @@
 - **פירוק:** `nu=wa` – nu + =wa ("ו"); `:akkušša` – "pits" ("את הבורות"); `kwe` – rel. acc. pl. ("אשר"); `ammu[k` – "I" ("[אני"); `[tarniškemi]` – tarna-, iter. pres. 1sg ("[משאיר תמיד]").
 
 ### 1:49
-`apāš=ma=war=at=kan SAḪAR{ḪI.A}-a[z šaḫiškezzi?22]`
+`apāš=ma=war=at=kan SAḪAR{ḪI.A}-a[z šaḫiškezzi?]`
 > הוא אותן בעפר [ממלא תמיד],
 - **פירוק:** `apāš=ma=war=at=kan` – apa- "he" + =ma + =wa + =at "them" ("הוא אותן"); `SAḪAR{ḪI.A}-a[z` – "with earth" ("בעפר["); `šaḫiškezzi?]` – šaḫ-, iter. pres. 3sg ("[ממלא תמיד]").
 - **הערות:** 48–52 חוזרות על 40–42 בפי הצייד – הבשורה בלשון הסיפור, כדרך האפוס.
 
 ### 1:50
-`:aggatiuš=ma=wa kwiē[š ammuk tarniškemi?]23`
+`:aggatiuš=ma=wa kwiē[š ammuk tarniškemi?]`
 > ואת המלכודות אשר [אני משאיר תמיד?] –
 - **פירוק:** `:aggatiuš=ma=wa` – "traps", acc. pl. + =ma + =wa ("ואת המלכודות"); `kwiē[š` – rel. ("אשר["); `ammuk tarniškemi?]` – "I leave" ("[אני משאיר תמיד?]").
 
@@ -535,7 +535,7 @@
 - **פירוק:** `[{d}GIŠ.GIM.MAŠ-u]š` – Gilgameš ("[וגִּלְגָּמֶשׁ]"); `ANA {d}EN.KI.DU` – "to Enkidu" ("אל אנקידו"); `[E]GIR-pa memiškiuwan [dāiš]` – "began to answer" ("החל להשיב", F31).
 
 ### 1:92
-`[ ... ]{MEŠ}27=wa=kan kwit šallišta`
+`[ ... ]{MEŠ}=wa=kan kwit šallišta`
 > "[…] – משום שגדלת,
 - **פירוק:** `[ ... ]{MEŠ}=wa=kan` – a broken plural noun ("[…]"); `kwit` – kuit "because" ("משום ש"); `šallišta` – šalleš- "grow up, become great", pret. 2sg ("גדלת").
 
@@ -600,7 +600,7 @@
 - **הערות:** לפני היציאה לדרך – חג; באפוס הבבלי זקני אורוך מברכים את גילגמש, ונינסון מקריבה לשמש (SB II–III). המעבד החתי, כמנהג החתים, פותח מבצע בחג לאלים.
 
 ### 1:104
-`[ ... ḫūm]anteš ḫalzāiš31`
+`[ ... ḫūm]anteš ḫalzāiš`
 > […] את [כולם] קרא.
 - **פירוק:** `[ḫūm]anteš` – ḫūmant- "all", pl. ("[כולם]"); `ḫalzāiš` – ḫalzai- "call, summon", pret. 3sg ("קרא").
 
@@ -641,7 +641,7 @@
 - **הערות:** DANNA = *bēru* "שעתיים הליכה" (כעשרה ק"מ): `בֵּרוּ` כבאפוס.
 
 ### 1:111
-`[30?35 D]ANNA=ma=kan šēšu-[ ... ]-ki`
+`[30? D]ANNA=ma=kan šēšu-[ ... ]-ki`
 > [ושלושים?] בֵּרוּ – … […]
 - **פירוק:** `[30?` – "thirty" ("[ושלושים?]"); `D]ANNA=ma=kan` – DANNA "league" + =ma ("בֵּרוּ"); `šēšu-[ ... ]-ki` – šeš- "spend the night"? (broken) ("…").
 - **הערות:** אם *šēšu-* הוא "לן", זו המחצית השנייה של הנוסחה הבבלית ("לשלושים ברו שמו מלון").
@@ -673,7 +673,7 @@
 ## CTH 341.III.1, § 18′′′′′ – יער הארזים
 
 ### 1:116
-`[nu? mān?37 Š]À ḪUR.SAG{MEŠ} erer`
+`[nu? mān? Š]À ḪUR.SAG{MEŠ} erer`
 > [וכאשר אל תוך] ההרים הגיעו,
 - **פירוק:** `[mān? Š]À ḪUR.SAG{MEŠ}` – "when … into the mountains" ("[וכאשר אל תוך] ההרים"); `erer` – ar- "arrive", pret. 3pl ("הגיעו").
 - **הערות:** 116 חוזרת על 115 בפתיחת סעיף – החזרה האפית בשירי חורי.
@@ -751,7 +751,7 @@
 - **פירוק:** `nu=wa[(-)` – nu + =wa ("ו"); `ḪUR.SAG{MEŠ}-aš` – "mountains", d.-l. pl. ("ההרים"); `ištarna` – "among" ("בין").
 
 ### 1:130
-`[ ... ]-maš IŠTU IN[IM? du]škettari?38`
+`[ ... ]-maš IŠTU IN[IM? du]škettari?`
 > […] מן הדבר? שמח?.
 - **פירוק:** `IŠTU IN[IM?` – "from the word" ("מן הדבר?"); `[du]škettari?` – dušk- "rejoice", pres. 3sg mid. ("שמח?").
 
@@ -761,7 +761,7 @@
 - **פירוק:** `miti[t?` – mitai- "red"? ("אדום?"); `{d}ḫuwawa` – Ḫuwawa ("חוּוָוָה").
 
 ### 1:132
-`iwar40 {LÚ}NAR [ ... ] ḪUR.S[AG? ḫa]zzikkanzi`
+`iwar {LÚ}NAR [ ... ] ḪUR.S[AG? ḫa]zzikkanzi`
 > כזמרים […] ההרים מנגנים.
 - **פירוק:** `iwar` – "like" ("כ"); `{LÚ}NAR` – NAR "singer" ("זמרים"); `ḪUR.S[AG?` – "mountains" ("ההרים"); `[ḫa]zzikkanzi` – ḫazzik- "play (an instrument)", iter. pres. 3pl ("מנגנים").
 - **הקבלה:** [equivalent] האפוס התקני: `[קופות] משוררות, גור הקוף צווח: / [כחבורת] מנגנים ומתופפים, / יום יום הם הומים לפני חומבבה` (SB V 24–26; מן הלוח שפורסם ב־2014) – אותה תמונה של יער מנגן; *ḫazzik-* "ניגן" (בכלי). [equivalent] `הֶהָרִים וְהַגְּבָעוֹת יִפְצְחוּ לִפְנֵיכֶם רִנָּה` (ישעיהו נה:יב) – מוטיב משותף של הרים שרים, לא מקור.
@@ -892,7 +892,7 @@
 - **הקבלה:** [equivalent] האפוס התקני: `רֵעִי, כרתנו ארז גבוה` (SB V 314).
 
 ### 1:156
-`[GIM-an=ma {d}]ḫu[wawai]š? taḫaran47 ištamašta`
+`[GIM-an=ma {d}]ḫu[wawai]š? taḫaran ištamašta`
 > [וכאשר] חוּוָוָה? שמע את הרעש,
 - **פירוק:** `[GIM-an=ma` – "when" ("[וכאשר]"); `{d}]ḫu[wawai]š?` – Ḫuwawa ("חוּוָוָה?"); `taḫaran` – taḫara- "noise", acc. ("את הרעש"); `ištamašta` – ištamaš- "hear", pret. 3sg ("שמע").
 - **הקבלה:** [equivalent] האפוס הבבלי הקדום והתקני: חומבבה שומע את הלמות הגרזנים ואת נפילת הארז (OB Ishchali; SB V); בדברי האפוס על השומר: `שׁוֹמֵעַ הוּא לְשִׁשִּׁים בֵּרוּ אֶת הֶמְיַת הַיַּעַר` (renderings §3.1).
@@ -910,7 +910,7 @@
 - **הקבלה:** [equivalent] האפוס התקני: `מי זה יֵרֵד אֶל יַעֲרוֹ?` (renderings §3.1, SB II 222).
 
 ### 1:159
-`[kwe GIŠ{ḪI.A}?48 a]mmel šallanuwantat[i] ḪUR.SAG{MEŠ}-aš? i[štarn]a`
+`[kwe GIŠ{ḪI.A}? a]mmel šallanuwantat[i] ḪUR.SAG{MEŠ}-aš? i[štarn]a`
 > [העצים? אשר] שלי גודלו בין ההרים,
 - **פירוק:** `[kwe GIŠ{ḪI.A}?` – "which trees" ("[העצים? אשר]"); `a]mmel` – "my" ("שלי"); `šallanuwantat[i]` – šallanu- "rear", part.? / pret. 3pl mid. ("גודלו"; one relative, kwe); `ḪUR.SAG{MEŠ}-aš? i[štarn]a` – "among the mountains" ("בין ההרים").
 
@@ -955,7 +955,7 @@
 > […]
 
 ### 1:167
-`nu=wa=za :galpariwala50 nā[wi? ... ]`
+`nu=wa=za :galpariwala nā[wi? ... ]`
 > ואת ה*גלפרי*־… עדיין? לא […]"
 - **פירוק:** `nu=wa=za` – nu + =wa + =za ("ו"); `:galpariwala` – :galpariwala- (Luwian) "a garment?" ("ה*גלפרי*־…"); `nā[wi?` – "not yet" ("עדיין? לא").
 - **הקבלה:** [equivalent?] אם *galpariwala-* היא מלבוש, זה זכר ל"שבעת המעטים" של חומבבה: `[לא י]תעטף בשבעת מעטיו [של נוגה]!` (SB V 99).
@@ -1015,7 +1015,7 @@
 - **פירוק:** `šarā=aš` – šarā "up" + =aš "them" ("מעלה – אותם"); `t[a-` – broken.
 
 ### 1:178
-`šarā=šmaš=[kan nepiši] UL arnut53`
+`šarā=šmaš=[kan nepiši] UL arnut`
 > (אך) מעלה [אל השמים] לא הגיע אותם,
 - **פירוק:** `šarā=šmaš=[kan` – "up" + =šmaš ("מעלה … אותם"); `[nepiši]` – "to heaven" ("[אל השמים]"); `UL` – "not" ("לא"); `arnut` – arnu- "bring", pret. 3sg ("הגיע").
 - **תרגומים:** HPM: "Er (K: Ich) brachte euch nicht hinauf" – HPM קוראת *=šmaš* "אתכם", וכתב יד K: "לא הגעתי" (בפי חוּוָוָה); *=šmaš* הוא גם "אותם", וקראנו תיאור.
@@ -1053,7 +1053,7 @@
 - **תרגומים:** HPM: "Der Schweiß, der ihnen dann [ ... ]" – בטיוטה קראנו כאן דיבור ("לכם"); תיקנו לפי HPM: תיאור הקרב (184–187), לא דברי חוּוָוָה.
 
 ### 1:185
-`nu ANŠE.KUR.RA{ḪI.A}-uš paškeškan[tuš ... a]rriyanti56`
+`nu ANŠE.KUR.RA{ḪI.A}-uš paškeškan[tuš ... a]rriyanti`
 > ואת הסוסים – [את האבק] הנדבק? […] *רוחצים*?
 - **פירוק:** `ANŠE.KUR.RA{ḪI.A}-uš` – "horses", acc. pl. ("ואת הסוסים"); `paškeškan[tuš` – pašk- "stick, fix", iter. part. ("הנדבק?"); `a]rriyanti` – arra- "wash", pres. 3pl? ("*שוטפים*?"; arra- `שטף` in the corpus).
 - **תרגומים:** HPM: "Die Pferde, den feststecken[den Staub,] waschen? sie" – כמונו; "האבק" משוחזר לפי HPM. סוסים ביער הארזים – תוספת של המעבד החתי (באפוס הבבלי אין סוסים בדרך).
@@ -1108,7 +1108,7 @@
 - **פירוק:** `kāš=wa` – ka- "this" + =wa ("זה"); `apāš` – apa- "that" ("הוא … ההוא"); `UD{KAM}-za` – UD.KAM "day" ("היום"); `INA UR[U]-ri` – "in the city" ("בעיר").
 
 ### 1:194
-`[ ...? ]62 kwit URU-ri EGIR-pa ašešanut`
+`[ ...? ] kwit URU-ri EGIR-pa ašešanut`
 > […] אשר בעיר בחזרה הושיב.
 - **פירוק:** `kwit` – "which" ("אשר"); `URU-ri` – "in the city" ("בעיר"); `EGIR-pa` – "back" ("בחזרה"); `ašešanut` – ašešanu- "settle, seat", pret. 3sg ("הושיב").
 
@@ -1427,7 +1427,7 @@
 ## CTH 341.III.2, § 3′′ – "היה לי לאיש!"
 
 ### 2:28
-`[{d}IŠTAR] ANA {d}GIŠ.GIM.MAŠ EGI[R-pa memiškezzi6]`
+`[{d}IŠTAR] ANA {d}GIŠ.GIM.MAŠ EGI[R-pa memiškezzi]`
 > [אִשְׁתַּר] אל גִּלְגָּמֶשׁ [משיבה]:
 - **פירוק:** `[{d}IŠTAR]` – Ištar ("[אִשְׁתַּר]"); `ANA {d}GIŠ.GIM.MAŠ` – "to Gilgameš" ("אל גִּלְגָּמֶשׁ"); `EGI[R-pa memiškezzi]` – "answers" ("[משיבה]").
 
@@ -1538,7 +1538,7 @@
 - **פירוק:** `{d}ANU-uš` – Anu ("ואָנוּ"); `IQBI` – Akk. iqbi "he said" ("אמר").
 
 ### 3:12
-`kētašš=a=wa=kan ištarna [1-aš1 akdu]`
+`kētašš=a=wa=kan ištarna [1-aš akdu]`
 > 'ומבין אלה – [אחד ימות!]'
 - **פירוק:** `kētašš=a=wa=kan` – ka- "this", d.-l. pl. + =a + =wa ("ומבין אלה"); `ištarna` – "among" ("מבין"); `[1-aš akdu]` – "one" + ak- "die", imp. 3sg ("[אחד ימות]").
 
@@ -1595,7 +1595,7 @@
 - **הקבלה:** [equivalent] האפוס התקני: אנקידו שוכב חולה שנים־עשר יום (SB VII 252–253).
 
 ### 3:22
-`nu=šši=kan išḫaḫru parā [P]A5{ḪI.A}-uš mān [aršanzi?4]`
+`nu=šši=kan išḫaḫru parā [P]A5{ḪI.A}-uš mān [aršanzi?]`
 > ודמעותיו [זורמות?] הלאה כפלגים.
 - **פירוק:** `nu=šši=kan` – nu + =šši "his" ("ו… -יו"); `išḫaḫru` – "tears" ("דמעותיו"); `parā` – "forth" ("הלאה"); `[P]A5{ḪI.A}-uš mān` – "like canals" ("כפלגים"); `[aršanzi?]` – arš- "flow", pres. 3pl ("[זורמות?]"; restored by HPM).
 - **הערות:** כמעט כמו 1:191 (שם על גילגמש); כאן נוסף *parā* "הלאה".
@@ -1611,7 +1611,7 @@
 - **פירוק:** `nakkiš=mu=za` – nakki- "dear, precious" + =mu "my" ("היקר … -י"); `ŠEŠ-a[š?]` – "brother" ("אחי").
 
 ### 3:25
-`ANA ŠEŠ-YA=mu=kan [UL?6] parkiyanuwanzi namma`
+`ANA ŠEŠ-YA=mu=kan [UL?] parkiyanuwanzi namma`
 > אל אחי [לא] יקימו אותי עוד.
 - **פירוק:** `ANA ŠEŠ-YA=mu=kan` – "to my brother" + =mu "me" ("אל אחי … אותי"); `[UL?]` – "not" ("[לא]"); `parkiyanuwanzi` – parkiyanu- "raise, lift high", pres. 3pl ("יקימו"; HPM "aufstehen lassen": to make the sick man rise, not to exalt him); `namma` – "again, any more" ("עוד").
 - **הערות:** "לא יקימו אותי עוד אל אחי" – לא יקימו אותו ממיטת חוליו.
@@ -1656,7 +1656,7 @@
 ## CTH 341.III.3, § 5′ – בכי גילגמש
 
 ### 3:32
-`GIM-an=ma {d}GI[Š.GIM.MAŠ-uš ŠA {d}EN.KI.DU memiyan?8] ištam[aš]ta`
+`GIM-an=ma {d}GI[Š.GIM.MAŠ-uš ŠA {d}EN.KI.DU memiyan?] ištam[aš]ta`
 > וכאשר [גִּלְגָּמֶשׁ את דברי אנקידו] שמע,
 - **פירוק:** `GIM-an=ma` – "when" + =ma ("וכאשר"); `{d}GI[Š.GIM.MAŠ-uš` – Gilgameš ("[גִּלְגָּמֶשׁ"); `ŠA {d}EN.KI.DU memiyan?]` – "Enkidu's word" ("[את דברי אנקידו]"); `ištam[aš]ta` – ištamaš- "hear", pret. 3sg ("שמע").
 
@@ -2658,14 +2658,15 @@
 ## CTH 341.III.6, § 8′′ – הקרבה חמישית
 
 ### 6:45
-`5-an zandanatar3 šarā[ ... ]`
+`5-an zandanatar šarā[ ... ]`
 > בפעם החמישית – *הזַּנְדַּנָתַר* מעלה […]
 - **פירוק:** `5-an` – "fifth" ("בפעם החמישית"); `zandanatar` – zandanatar "?" ("*הזַּנְדַּנָתַר*"); `šarā` – "up" ("מעלה").
 
 ### 6:46
-`[ ... ] ambaššin zatraš4[ ... ]`
-> […] שְׂרֵפָה? של נוצה […]
-- **פירוק:** `ambaššin` – ambašši- "burnt offering", acc. ("שְׂרֵפָה?": the Hurrian burnt offering; `עֹלָה` kept out of the line by the coordinator, Lev 1); `zatraš` – zatra- "feather?", gen. ("של נוצה").
+`[ ... ] ambaššin zatraš[ ... ]`
+> […] אַמְבַּשִּׁי של נוצה […]
+- **פירוק:** `ambaššin` – ambašši- "burnt offering", acc. ("אַמְבַּשִּׁי": the Hurrian burnt offering; `עֹלָה` kept out of the line by the coordinator, Lev 1); `zatraš` – zatra- "feather?", gen. ("של נוצה").
+- **הערת שוליים:** אַמְבַּשִּׁי (*ambašši*): מילה חורית לקרבן נשרף.
 
 ### 6:47
 `nu {d}ulluya ŠU-an šar[ā ēpta?]`
@@ -2717,8 +2718,8 @@
 
 ### 6:56
 `ambaššin anapāš[ ... ]`
-> שְׂרֵפָה? – […]
-- **פירוק:** `ambaššin` – "burnt offering" ("שְׂרֵפָה?"); `anapāš[` – broken.
+> אַמְבַּשִּׁי – […]
+- **פירוק:** `ambaššin` – "burnt offering" ("אַמְבַּשִּׁי"); `anapāš[` – broken.
 
 ### 6:57
 `[ ... ] šarā ēpt[a]`
@@ -2862,7 +2863,7 @@
 ## CTH 341.III.9, § 2′ – "ראה!"
 
 ### 9:9
-`nu GIM-an {URU}urukumni2 A.ŠÀ A.G[ÀR ... ]`
+`nu GIM-an {URU}urukumni A.ŠÀ A.G[ÀR ... ]`
 > וכאשר בעיר אוּרוּךְ שדה וניר […]
 - **פירוק:** `GIM-an` – "when" ("וכאשר"); `{URU}urukumni` – Uruk, d.-l. ("בעיר אוּרוּךְ"); `A.ŠÀ A.G[ÀR` – "field and meadow" ("שדה וניר[").
 
@@ -3210,7 +3211,7 @@
 > […]
 
 ### 15:2
-`[ ... -i]ššan1 [ ... ]`
+`[ ... -i]ššan [ ... ]`
 > […] … […]
 
 ### 15:3

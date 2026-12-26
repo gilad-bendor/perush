@@ -13,7 +13,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **2** `[ ... ] wetena[z? ... ]`
   - A Vs. I 2: `[ ... ]x ú-e-te-na-a[z? ... ]`
 **3** `[ ... ]-aštari`
-  - A Vs. I 1': `[ ... ]x-aš-ta-ri1`
+  - A Vs. I 1': `[ ... ]x-aš-ta-ri`
   - A : `Vs. I bricht ab.`
 
 ## § 2''
@@ -25,11 +25,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 3'''
 
 **5** `⸢nu⸣ [ ... ]`
-  - A Rs. III 1': `⸢nu⸣ x2 x[ ... ]`
+  - A Rs. III 1': `⸢nu⸣ x x[ ... ]`
 **6** `nu=za {NA4}ŠU.U-[zi- ... ] ēššāi`
   - A Rs. III 2': `nu-za ⸢{NA4}ŠU.U⸣-[zi- ... ] e-eš-ša-a-i`
 **7** `[nu u]ll[ikummiš? {d}10-ni memiškiwan dāiš?]`
-  - A Rs. III 3': `[nu {d}u]l?-l[i?-kum-mi-iš ... ]3`
+  - A Rs. III 3': `[nu {d}u]l?-l[i?-kum-mi-iš ... ]`
 **8** `{d}10 {d}A.A-aš=w[a GA]LGA-aš LUGAL-u[š] tuetaz tiyat []`
   - A Rs. III 4': `{d}10 {d}A.A-aš-w[a GA]LGA-aš LUGAL-u[š] tu-e-ta-az ti-ya-at [] ¬¬¬`
 

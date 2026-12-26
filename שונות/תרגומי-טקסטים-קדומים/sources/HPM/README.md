@@ -23,7 +23,7 @@
     `python3 -I tools/hpm2md.py fetch KE "CTH 272" sources/HPM/KE--CTH-272 "" DE`, then `parse`.
   - Added 2026-12-26 (Round 15 run 5), all `BESRIT`: `402`, `404.1.I`–`III`, `406`, `476`, `477` (A. Mouton, French), `411`, `757` (S. Görke, German), `424.1` (F. Fuscagni, German), `429.1` (B. Christiansen,
     German), `471`, `472` (R. Strauß, German), `474.1`–`474.5` (fragments, not translated). No HPM edition of CTH 409. 757 has no clauses 76–77.
-  - **Editions parsed before 2026-12-26** can have a footnote number glued to a word of the transliteration (`hpm2md.py`, since mended): parse again from the raw HTML before relying on such a form.
+  - **The editions parsed before 2026-12-26 were parsed again that day** (Round 15 finalization, batch H): the footnote numbers glued to words are gone, dropped rows are back. The tool itself was mended the same day (rows without a clause number had lost their siglum), and run 5's fourteen editions were parsed once more with it: their sigla are back.
   - The Instructions for Temple Personnel (CTH 264) have **no HPM edition** (2026-10-24): composite ours, from TLHdig.
   - `MYTH--CTH-<n>` (added 2026-10-30, Round 5 run 2): **"Mythen der Hethiter"** (E. Rieken et al., Marburg, 2009–;
     `txhet_myth`, German), the same page format as BESRIT: CTH 321 (Illuyanka), 324.1–9 (Telipinu), 342.1.1–2.5

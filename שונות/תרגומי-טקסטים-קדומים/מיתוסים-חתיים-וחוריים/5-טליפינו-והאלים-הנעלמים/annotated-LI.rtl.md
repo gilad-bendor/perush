@@ -63,7 +63,7 @@
 - **פירוק:** `[išḫaḫr]u=ši=kan` – išḫaḫru- "tears", acc. ("[את הדמעות] – ממנו"; HE 1:70, 5:36); `dāu` ("ייקח").
 
 ### 1:11
-`IGI{ḪI.A}-aš [GIG-an=ši=kan dāu]1`
+`IGI{ḪI.A}-aš [GIG-an=ši=kan dāu]`
 > את [מחלת] העיניים [– ממנו ייקח]!
 - **פירוק:** `IGI{ḪI.A}-aš` – "of the eyes" ("העיניים"); `[GIG-an=ši=kan dāu]` – GIG "disease" ("את [מחלת] … [– ממנו ייקח]").
 
@@ -401,7 +401,7 @@
 - **פירוק:** `nu=za` ("ו"); `8 DUMU{MEŠ} DINGIR{MEŠ}` ("את שמונת בני הָאֵלִים"); `{d}IM-aš` ("אֵל הַסְּעָרָה"); `KASKAL-ši` – KASKAL "road", d.-l. ("בדרך"); `wemit` – wemiya- "find, meet", pret. 3sg ("מצא").
 
 ### 1:70
-`n=aš6=ši ḫinkantat`
+`n=aš=ši ḫinkantat`
 > והם קדו לו.
 - **פירוק:** `n=aš=ši` – nu + =aš "they" + =ši "to him" ("והם … לו"); `ḫinkantat` – ḫink- mid. "bow", pret. 3pl ("קדו"; active ḫink- "present" `הציג`, HL1 409: a split by voice; `השתחווה` is kept for *aruwai-*, MU 32).
 
@@ -508,7 +508,7 @@
 
 
 ### 2:1
-`[ta]rp[iš marrattat]1`
+`[ta]rp[iš marrattat]`
 > [הטַרְפִּי נמס],
 - **פירוק:** `[ta]rp[iš marrattat]` – tarpi-, nom. + marriya- "melt, dissolve", pret. 3sg mid. ("[הטַרְפִּי נמס]"; KU 251 `נמס`).
 - **הערות:** בנוסח המקביל הרעות אינן נשלחות אל הים אלא "נמסות" – כמו השעווה הנמסה של לחשי ההשוואה בתֶּלִיפִּינוּ.
@@ -575,7 +575,7 @@
 - **פירוק:** `n=aš=kan` ("והוא").
 
 ### 2:14
-`[DUMU].LÚ.U19.[L]U tuekkeš=šeš2 [ ... ] KI.MIN`
+`[DUMU].LÚ.U19.[L]U tuekkeš=šeš [ ... ] KI.MIN`
 > [בן]־האדם – איבריו […] – וכו'
 - **פירוק:** `[DUMU].LÚ.U19.[L]U` ("[בן]־האדם"); `tuekkeš=šeš` – tuekka- "body, limb", nom. pl. + =šeš "his" ("איבריו"; SG 1:69); `KI.MIN` ("וכו'").
 

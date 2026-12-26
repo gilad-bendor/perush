@@ -24,7 +24,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **7** `nu=wa PAN ABI-YA PAN ŠEŠ-YA akkišketat`
   - B2 Vs. I 3': `nu-wa PA-AN [A-BI-YA … ]`
   - C1 Vs. I 9: `nu-wa PA-AN A-BI-YA PA-AN ŠEŠ-YA ak-ki-iš-ke-ta-at`
-**8** `kwitt=aya1=wa=z ammuk A[N]A DINGIR{MEŠ} {LÚ}SANGA kišḫat`
+**8** `kwitt=aya=wa=z ammuk A[N]A DINGIR{MEŠ} {LÚ}SANGA kišḫat`
   - B2 Vs. I 4': `ku-it-ta-[ya-wa-az … ] {LÚ}SANGA ki-[iš-ḫa-at]`
   - C1 Vs. I 10: `ku-it-ta-ya-wa-az am-mu-uk A-[N]A DINGIR{MEŠ} {LÚ}SANGA ki-iš-ḫa-at`
 **9** `nu=wa kinunn=a ammuk peran akkiškettari`
@@ -37,7 +37,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B2 Vs. I 7': `ku-i[t-kán I-NA ŠÀ KUR {URU}ḫa-at-t]i ak-ki-iš-[ke-et-ta-ri]`
   - C1 Vs. I 13: `ku-it-kán I-NA ŠÀ KUR {URU}ḫa-at-ti ak-ki-iš-ke-et-ta-ri`
 **12** `nu=kan IŠTU KUR {URU}ḫatti ḫinkan [a]rḫa UL=pat taruptari`
-  - B2 Vs. I 8': `[nu-ká]n2 IŠ-TU KUR {URU}ḫa-at-ti ḫi-in-ká[n _ _ Ú-UL-pá]t ta-ru-up-ta-ri`
+  - B2 Vs. I 8': `[nu-ká]n IŠ-TU KUR {URU}ḫa-at-ti ḫi-in-ká[n _ _ Ú-UL-pá]t ta-ru-up-ta-ri`
   - C1 Vs. I 14: `nu-kán IŠ-TU KUR {URU}ḫa-at-⸢ti⸣ ḫi-in-kán [a]r-ḫa Ú-UL-pát ta-ru-up-t[a]-ri`
 **13** `ammuk=ma=z ŠÀ-az laḫlaḫḫiman UL taruḫmi`
   - B2 Vs. I 10': `[am-m]u-u[k-ma-az _ _ l]a-aḫ-la-aḫ-ḫi-ma-an [ … ]`
@@ -72,12 +72,14 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **22** `[{URU}ḫattuš]aš=wa [ ... ] taruḫzi`
   - B2 Vs. I 21': `[{URU}ḫa-at-tu-š]a-aš-wa [ ... ] tar-uḫ-zi`
   - C1 Vs. I 27: `[{URU}ḫa-at-tu-š]a-aš-wa [ ... tar-uḫ-z]i`
+  - ? : `Vorderseite I von Exemplar C bricht ab.`
 **23** `[ … akki]škettari`
   - A Vs. 1': `[ ... ] x x x x [ ... ]`
   - B2 Vs. I 23': `[ … ak-ki-i]š-ke-et-ta-ri`
 **24** `[ … SIxSÁ-at]taru`
   - A Vs. 2': `[ … SIxSÁ-at?-t]a-⸢ru⸣`
   - B2 Vs. I 24': `[ … SIxSÁ-a]t?-[t]a-ru`
+  - ? : `Vorderseite I in Exemplar B bricht ab.`
 **25** `našma=wa!=at=z(a)=ka[n … ]`
   - A Vs. 2': `na-aš-ma-wa-at-za-ká[n … ]`
 **26** `[ … {LÚ}DINGIR-LIM-niya]nz(a)=ma memāu`
@@ -125,7 +127,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 15': `nam-ma-at IŠ-TU {d}10 {URU}ḫa-at-ti ⸢li⸣-[in]-ga-nu-wa-an-te-eš`
   - C1 Vs. II 6': `[ … ] IŠ-TU {d}10 {URU}ḫ[a-at-ti … ]`
 **43** `nu LÚ{MEŠ} {URU}ḫatti kwit LÚ{MEŠ} {URU}mizri=ya IŠTU {d}IM {URU}ḫatti linganuwanteš ešer`
-  - A Vs. 16': `nu LÚ{MEŠ} {URU}ḫa-at-ti ku-it LÚ{MEŠ} {URU}mi-iz-ri-ya IŠ-T[U] {d}IM {URU}ḫa-at-ti3 li-in4-ga-nu-wa-an-te-eš e-še-er`
+  - A Vs. 16': `nu LÚ{MEŠ} {URU}ḫa-at-ti ku-it LÚ{MEŠ} {URU}mi-iz-ri-ya IŠ-T[U] {d}IM {URU}ḫa-at-ti li-in-ga-nu-wa-an-te-eš e-še-er`
   - B1 + 2 Vs. II 1: `nu LÚ{MEŠ} {URU}ḫa-at-ti ku-it LÚ{MEŠ} {URU}mi-iz-ri-ya IŠ-TU {d}10 {URU}ḫa-at-ti ⸢li⸣-in-ga-nu-wa-an-te-eš e-še-er`
   - C1 Vs. II 8': `nu LÚ{MEŠ} {URU}ḫa-a[t-ti … ] IŠ-TU {d}I[M {URU}ḫa-at-ti … ] e-še-er`
 **44** `nu wēr LÚ{MEŠ} {URU}ḫatti peran waḫnuēr`
@@ -141,7 +143,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B1 + 2 Vs. II 7': `nu A-BU-YA ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} u-i-ya-at`
   - C1 Vs. II 13': `nu A-BU-YA ÉRIN{MEŠ} AN[ŠE.KUR.RA{MEŠ} … ]`
 **47** `nu ZAG {KUR}mizri {KUR}amga wal(a)ḫḫer`
-  - A Vs. 19': `nu ZAG {KUR}mi-iz-ri {KUR}am-ga wa-al-aḫ-ḫe-er5`
+  - A Vs. 19': `nu ZAG {KUR}mi-iz-ri {KUR}am-ga wa-al-aḫ-ḫe-er`
   - B1 + 2 Vs. II 8: `nu ZAG KUR {URU}mi-iz-ri KUR {URU}a-am-ga wa-al-aḫ-ḫe-er`
   - C1 Vs. II 14': `nu ZAG {KUR}mi-iz-r[i … ]`
 **48** `namma=ya uiyat`
@@ -149,7 +151,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B1 + 2 : `Kolon fehlt.`
   - C1 Vs. II 14': `[ … ]`
 **49** `nu namma wal(a)ḫḫer`
-  - A Vs. 20': `nu nam-ma6 (Rasur) wa-al-aḫ-ḫe-er`
+  - A Vs. 20': `nu nam-ma (Rasur) wa-al-aḫ-ḫe-er`
   - B1 + 2 : `Kolon fehlt.`
   - C1 : `Kolon fehlt.`
 **50** `LÚ{MEŠ} {URU}mizrī=ma maḫḫan naḫšariyantat`
@@ -158,7 +160,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - C1 Vs. II 15': `LÚ{MEŠ} {URU}mi-iz-ri-m[a … ]`
 **51** `[n]amma uiēr`
   - A : `Kolon fehlt.`
-  - B1 + 2 Vs. II 11: `[n]am-ma u-i-e-er7`
+  - B1 + 2 Vs. II 11: `[n]am-ma u-i-e-er`
   - C1 : `Kolon fehlt.`
 **52** `n=at wēr`
   - A Vs. 21': `na-at ú-e-er`
@@ -217,7 +219,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - C1 Vs. II 26': `[ … ] ku-in e-ep-per`
 **65** `n=an maḫḫan INA KUR {URU}ḫatti EGIR-pa uwatēr`
   - A Vs. 27': `na-an m[a-a]ḫ-ḫa-an I-NA KUR {URU}ḫa-a[t-ti E]GIR-pa ú-wa-te-e-e[r]`
-  - B2 Vs. II 26: `na-an ma-aḫ-ḫa-a[n] I-NA KUR {URU}!8ḫa-at-ti EGIR-pa ú-wa-t[e-e-er]`
+  - B2 Vs. II 26: `na-an ma-aḫ-ḫa-a[n] I-NA KUR {URU}!ḫa-at-ti EGIR-pa ú-wa-t[e-e-er]`
   - C1 + 3 Vs. II 27': `n[a-a]n [ … ] EGIR-pa ú-wa-te-er`
 **66** `nu=kan INA ŠÀ-BI {LÚ.MEŠ}ŠU.DAB.BI{ḪI.A} ḫinkan kišat`
   - A Vs. 28': `nu-kán I-NA ŠÀ-BI {LÚ.MEŠ}ŠU.DAB.BI{ḪI.A} ḫi-in-kán ki-š[a-a]t`
@@ -236,11 +238,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - C1 + 3 Vs. II 30': `[ma-a]ḫ-ḫa-an-ma-⸢kán⸣ LÚ{MEŠ}ṢA-A[B-TUM] [I-N]A ⸢{KUR}⸣ḫa-[at]-ti ar-nu-e[r]`
 **69** `nu=kan ḫingan INA ŠÀ-BI KUR {URU}ḫatti {LÚ.MEŠ}ṢABTUTUM utēr`
   - A Vs. 29': `nu-kán ḫi-in-ga-⸢an⸣ I-NA ŠÀ-BI KUR {URU}ḫa-a[t]-t[i {L]}Ú.MEŠṢA-AB-TU4-TUM ú-te-e-⸢er⸣`
-  - B2 Vs. II 33: `nu-kán ḫi-in-kán9 I-NA KUR {URU}ḫa-at-ti {LÚ.MEŠ}ṢA-AB-TUM ú-e-te-er`
+  - B2 Vs. II 33: `nu-kán ḫi-in-kán I-NA KUR {URU}ḫa-at-ti {LÚ.MEŠ}ṢA-AB-TUM ú-e-te-er`
   - C3 Vs. II 31': `[ … ] [I-NA ŠÀ-BI KUR {URU}ḫa-a]t-ti {LÚ.MEŠ}[ṢA-AB-TU4-TUM … ]`
 **70** `nu=kan INA ŠÀ {KUR}ḫatti apēzz(a) UD{KAM}-az akkiškettari`
   - A Vs. 30': `nu-kán I-NA ŠÀ {KUR}ḫa-at-ti a-pe-e-ez-za UD{KAM}-az a[k-k]i-iš-ke-et-ta-ri`
-  - B2 Vs. II 34: `nu-kán I-NA ŠÀ {URU}GIDRU-ti a-pé-e-ez-za UD{KAM}-az10 ak-ki-iš-ke-et!-ta-ri`
+  - B2 Vs. II 34: `nu-kán I-NA ŠÀ {URU}GIDRU-ti a-pé-e-ez-za UD{KAM}-az ak-ki-iš-ke-et!-ta-ri`
   - C3 Vs. II 33': `[ _ _ I-NA ŠÀ {KUR}ḫ]a-at-ti a-p[é-e-ez-za] [ _ _ _ ak-ki-iš-ke-e]t-ta-ri`
 **71** `nu=z(a) maḫḫan eni ṬUPPA ŠA KUR {URU}mizri peran wemiyanun`
   - A Vs. 31': `nu-za ma-a[ḫ]-ḫa-an e-ni ṬUP-PA ŠA KUR {URU}mi-iz-ri pé-ra-⸢an⸣ ú-e-mi-ya-nu-un`
@@ -264,7 +266,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **75** `{d}damnaššaruš=kan kwit INA ŠÀ-BI É {d}IM {URU}ḫatti BELI-YA`
   - A Vs. 35': `{d}dam-na-aš-ša-ru-uš-kán ku-it I-NA ŠÀ-BI É {d}IM {URU}ḫa-at-ti BE-LÍ-YA`
   - B2 Vs. II 42: `[{d}dam-na-aš-š]a-ru-uš-kán ku-it I-NA ŠÀ É DINGIR-LIM [{d}10 _ _ ]`
-  - C3 Vs. II 40': `[{d}dam-na-aš-ša]-ru-uš-kán ku-it I-NA Š[À-BI … ]11 [ _ _ _ ]`
+  - C3 Vs. II 40': `[{d}dam-na-aš-ša]-ru-uš-kán ku-it I-NA Š[À-BI … ] [ _ _ _ ]`
 **76** `memiyan=ma=kan LÚ{MEŠ} {URU}ḫatti=pat ḫūdāk šarriyēr`
   - A Vs. 36': `me-mi-ya-an-ma-kán LÚ{MEŠ} {URU}ḫa-at-ti-pát ḫu-u-da-a-ak šar-ri-i-e-er`
   - B2 Vs. II 43: `[me-mi-ya-a]n-ma-kán LÚ{MEŠ} {URU}ḫa-at-ti [ … ša]r-ri-e-er (Rasur)`
@@ -288,9 +290,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 39': `nu-mu-kán a-pí-ya-ya {d}I[M {URU}ḫa-at-t]i EN-YA pé-ra-an ti-ya-u-an-zi ḫa-an-da-a-et-ta-at`
   - B2 Vs. II 48: `[ … {d}10 {U]}RUḫa-at-ti [ ... ] x`
   - C3 Vs. II 46': `[nu-mu-ká]n a-p[í]-y[a-ya … ]`
+  - ? : `Vorderseite II von Exemplar C bricht ab.`
 **81** `nu=z(a)=kan kāša [ … waš]tul tarnaḫḫun`
   - A Vs. 40': `nu-za-kán ⸢ka-a-ša⸣ [ … wa-aš]-túl tar-na-aḫ-ḫu-un`
   - B2 Vs. II 50: `[ ... ]-x-x [ … ]`
+  - ? : `Vorderseite II von Exemplar B bricht ab.`
 **82** `ešzi=at`
   - A Vs. 41': `e-eš-zi-ya-at`
 **83** `iyawēnn=[a=(a)t]`
@@ -307,6 +311,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 44': `nu-za {d}I[M ... ] x še-er kar-tim-mi-ya-u-wa-a[n-za]`
 **89** `[ ... a]kkiškettar[i]`
   - A Vs. 45': `[ ... ] [a]k-ki-iš-ke-et-ta-r[i] ¬¬¬`
+  - ? : `Vorderseite von Exemplar A bricht ab; wohl keine Lücke zwischen § 8 und § 9'`
 
 ## § 9'
 
@@ -439,7 +444,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B2 Rs. III 34': `i-ya-u-e-na-at`
   - C1 Rs. III 12': `⸢i⸣-[ya-u-e-na-at]`
 **124** `nu=z(a)=kan ŠA ABI-YA kwit waštul tarnan ḫarmi`
-  - A Rs. 15': `n[u-z]a-kán ŠA A-BI-YA ku-it wa-aš-túl tar-na-an ḫar-mi12`
+  - A Rs. 15': `n[u-z]a-kán ŠA A-BI-YA ku-it wa-aš-túl tar-na-an ḫar-mi`
   - B2 Rs. III 35': `nu-za-kán ŠA A-BI-Y[A ku-i]t wa-aš-túl tar-na-an ḫar-mi`
   - C1 Rs. III 13': `nu-za-kán ŠA A-BI-[YA … ] tar-na-an ḫar-mi`
 **125** `nu ANA {d}10 {URU}ḫatti EN-YA Ù ANA DINGIR{MEŠ} BELU{MEŠ}-YA ZI-anz(a) namma waršiyaddu`
@@ -458,6 +463,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. 18': `nu-kán ke-e-uš ku-i-e-eš {LÚ.MEŠ}NINDA.GUR4.RA-⸢uš⸣ {LÚ.MEŠ}iš-pa-an-tu-uz-zi-ya-⸢li⸣-uš te-e-pa-u-e-eš a-aš-ša-an-te-eš`
   - B1 + 2 Rs. III 41': `[n]u-kán k[u]-u-uš ku-i-e-eš {LÚ.MEŠ}NÍG.SI.SÁ [{L]}Ú.MEŠiš-pa-an-tu-zi-ya-li-e-eš te!-e-pa-u-e-eš ⸢a⸣-ša-an-te-eš`
   - C1 Rs. III 20': `[ _ _ ] x x [ ... ]`
+  - ? : `Rückseite III von Exemplar C bricht ab.`
 **129** `n=at=mu lē akkanzi`
   - A Rs. 19': `na-at-⸢mu⸣ [ _ _ ak-ka]-an-zi ¬¬¬`
   - B1 + 2 Rs. III 43': `na-at le-e ak-kán-zi ¬¬¬`
@@ -473,6 +479,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **132** `nu=mu ḫwišnut`
   - A Rs. 21': `nu-mu ḫu-iš-nu-ut`
   - B1 + 2 Rs. III 46': `nu-mu TI-nu-ut ===`
+  - ? : `Rückseite III von Exemplar B endet.`
 **133** `nu=tta[=kk]an ki[ššan ... ]`
   - A Rs. 21': `nu-ut-tá[k-k]án ⸢ki⸣-[iš-ša-an ... ]`
 **134** `MUŠEN-iš=z(a)=kan {GIŠ}taptappan EGIR-pa ēpzi`
@@ -511,8 +518,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. 28': `nu A-NA EN-ŠU ZI-an-za wa-ar-ši-ya-az-z[i]`
   - D 6': `[n]u A-NA EN-⸢ŠU⸣ Z[I-an-za wa-ar-ši-ya-az-zi]`
 **148** `[nu EN]-ŠU apūn ARAD-DI EGIR-pa UL kappuwezzi`
-  - A Rs. 28': `[nu EN]-ŠU a-pu-u-un ARAD-⸢DI⸣ EGIR-pa Ú-UL kap13-pu-u-ez-zi`
+  - A Rs. 28': `[nu EN]-ŠU a-pu-u-un ARAD-⸢DI⸣ EGIR-pa Ú-UL kap-pu-u-ez-zi`
   - D 7': `[ … ARAD]-⸢DI EGIR⸣-[pa … ]`
+  - ? : `Text in Exemplar D bricht ab.`
 **149** `[a]mmuk=z(a)=kan ŠA ABI-YA waštul tarna[ḫḫun]`
   - A Rs. 29': `[a]m-mu-uk-za-kán ŠA A-BI-YA wa-aš-túl ⸢tar-na⸣-[aḫ-ḫu-un]`
 **150** `ašān=at`
@@ -566,7 +574,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B2 Rs. IV 8': `[n]u-kán ŠA DINGIR{MEŠ} [ … {L]}Ú.MEŠiš-pa-tu-uz-zi-e-la-aš-ša [a-aš-ša-an-te-eš]`
   - C1 Rs. IV 5': `nu-kán Š[A DINGIR{MEŠ} … ] [{LÚ.MEŠ}NINDA.GUR4].RA {LÚ.MEŠ} iš-pa-an-t[u-uz-zi-la-aš-ša] [a-aš-ša-an-t]e-eš`
 **167** `n=at lē namma akkanzi`
-  - A Rs. 40': `na-at le-e nam-ma ak-kán14-zi ¬¬¬`
+  - A Rs. 40': `na-at le-e nam-ma ak-kán-zi ¬¬¬`
   - B2 Rs. IV 10': `[ _ _ l]e-e nam-ma ak-kán-zi`
   - C1 Rs. IV 7': `na-at le-e nam-[ma _ _ _ ]`
 
@@ -582,11 +590,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - C1 Rs. IV 9': `na-at-za-kán n[a-aš-šu] [te-eš-ḫi-i]t ú-wa-al-lu`
 **170** `našma=at ariyašešnaz [ ...-y]attaru`
   - A Rs. 42': `na-aš-ma-at a-ri-ya-še-eš-na-az [ ...-a]t-ta-ru`
-  - B2 Rs. IV 13': `na-aš-ma-at a-ri-ya-še-eš-na-za-ma15 [ ...-at-t]a-ru`
+  - B2 Rs. IV 13': `na-aš-ma-at a-ri-ya-še-eš-na-za-ma [ ...-at-t]a-ru`
   - C1 Rs. IV 10': `na-aš-ma-at a-r[i-ya-še-eš-na]-⸢az⸣ [ ...-y]a-at-ta-ru`
 **171** `našma=at {LÚ}DINGIR-LIM-nianz(a)=ma memāu`
   - A Rs. 43': `na-aš-ma-at {LÚ}DINGIR-LIM-ni-an-za-ma me-ma-a-ú`
-  - B2 Rs. IV 14': `na-aš-ma-at {LÚ}DINGIR-LIM-ni!16-an-za-ma [me-ma-a]-ú`
+  - B2 Rs. IV 14': `na-aš-ma-at {LÚ}DINGIR-LIM-ni!-an-za-ma [me-ma-a]-ú`
   - C1 Rs. IV 11': `na-aš-ma-at {LÚ}DINGIR-L[IM]-ni-an-za-ma [me-m]a-⸢a-ú⸣`
 **172** `našma ANA {LÚ.MEŠ}SANGA kwit [ḫ]ūmandāš watarnaḫḫun`
   - A Rs. 43': `na-aš-ma ⸢A-NA⸣ [{LÚ.MEŠ}SANGA] [ _ _ ḫu-u-ma-an]-⸢da⸣-a-aš wa-tar-na-aḫ-ḫu-un`
@@ -601,7 +609,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B2 Rs. IV 18': `nu-mu (Rasur) {d}10 {UR[}UP]A-ti EN-YA TI-nu-ut`
   - C1 Rs. IV 14': `nu-mu {d}10 {URU}ḫa-at-ti EN-YA [TI]-nu-ut`
 **175** `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA [ ... ]`
-  - A Rs. 45': `nu-za DINGIR{MEŠ} BE-LU{MEŠ}17-YA [ ... ]`
+  - A Rs. 45': `nu-za DINGIR{MEŠ} BE-LU{MEŠ}-YA [ ... ]`
   - B : `Kolon fehlt.`
   - C1 : `Kolon fehlt.`
 **176** `nu=z(a) DINGIR{MEŠ} BELU{MEŠ}-YA parā ḫandandatar tikkušnuwandu`
@@ -624,9 +632,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. 48': `[ _ _ {URUDU}ZI.KIN.BA]R-aš {GI[}Š]š[ar-pa-az … ]`
   - B2 Rs. IV 24': `[ … {GIŠ}šar-p]a-az ku-un-ku-u-e-ni`
   - C1 Rs. IV 19': `nu-kán {URUDU}ZI.[KI]N.BAR-aš ⸢{GIŠ}⸣šar-pa-az ku-un-ku-u-e-ni`
+  - ? : `Text in Exemplar A bricht ab.`
 **181** `nu=mu {d}I[M {UR]}Uḫatti [E]N-YA [T]I-nut`
   - B2 Rs. IV 4': `[ … T]I-nu-ut`
   - C1 Rs. IV 20': `nu-mu {d}I[M {UR]}Uḫa-at-ti [E]N-YA ḫu-iš-nu-ut`
+  - ? : `Text in Exemplar B bricht ab.`
 **182** `nu=kan ḫinkan [I]ŠTU KUR {URU}ḫatti arḫa namma [taru]pdāru`
   - C1 Rs. IV 21': `nu-kán ḫi-in-kán [I]Š-TU KUR {URU}ḫa-at-ti ar-ḫa nam-⸢ma⸣ [ta-ru-u]p-da-a-ru ===`
 
@@ -636,3 +646,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - C1 Rs. IV 23': `⸢DUB-1{KAM}⸣ QA-TI`
 **184** `{m}muršil[iš=z(a) ... ] ḫingani še[r arkuw]ar [ … ]`
   - C1 Rs. IV 23': `{m}mu-ur-ši-l[i-iš-za _ _ ] [ ... ]-x ḫi-in-⸢ga-ni še⸣-e[r] [ar-ku-w]a-⸢ar⸣ [ _ _ _ ]`
+  - ? : `Text in Exemplar C bricht ab.`

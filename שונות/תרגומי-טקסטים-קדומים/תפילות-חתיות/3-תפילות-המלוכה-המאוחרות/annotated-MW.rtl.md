@@ -7,10 +7,10 @@
 ## CTH 381, § 1 – הכותרת והוראת הטקס: שני שולחנות על הגג
 
 ### 1
-``
+`UMMA tabarna {m}NIR.GÁL LUGAL.GAL LUGAL KUR {URU}ḫatti DUMU {m}muršīli LUGAL.GAL LUGAL KUR {URU}ḫatti UR.SAG`
 > כֹּה (אמר) טַבַּרְנָה מוּוַתַּלִּי, המלך הגדול, מלך ארץ חַתִּי, בן מוּרְשִׁילִי, המלך הגדול, מלך ארץ חַתִּי, הגיבור:
 - **פירוק:** `UMMA` – UMMA "thus" ("כֹּה"); `tabarna` – tabarna- "Tabarna" (the royal title, "טַבַּרְנָה"); `{m}NIR.GÁL` – Muwatalli ("מוּוַתַּלִּי"); `LUGAL.GAL` – "great king" ("המלך הגדול"); `LUGAL KUR {URU}ḫatti` – "king of the land of Ḫatti" ("מלך ארץ חַתִּי"); `DUMU {m}muršili` – "son of Muršili" ("בן מוּרְשִׁילִי"); `UR.SAG` – UR.SAG "hero" ("הגיבור").
-- **נוסחים:** הנוסח המשולב של HPM ריק במשפט זה; התרגום לפי כתב היד A1 (`⸢UM-MA⸣ ta-ba-ar-na {m}NIR.GÁL LUGAL.GAL LUGAL KUR {URU}ḫa-at-ti ⸢DUMU {m}⸣mur-ši-i-li LUGAL.GAL LUGAL KUR {URU}ḫa-at-ti UR.SAG`); B שבור.
+- **נוסחים:** הנוסח לפי כתב היד A1 (`⸢UM-MA⸣ ta-ba-ar-na {m}NIR.GÁL LUGAL.GAL LUGAL KUR {URU}ḫa-at-ti ⸢DUMU {m}⸣mur-ši-i-li LUGAL.GAL LUGAL KUR {URU}ḫa-at-ti UR.SAG`); B שבור.
 - **הערות:** מוּוַתַּלִּי השני (בערך 1295–1272 לפני הספירה), בנו של מוּרְשִׁילִי השני, המלך שהעביר את הבירה מחַתּוּשָׁה לטַרְחוּנְתַּשָּׁה ונלחם ברעמסס השני בקדש. "טַבַּרְנָה" הוא תואר המלך החתי מימי הממלכה הקדומה, שנעשה כמעט שם.
 
 ### 2
@@ -66,9 +66,9 @@
 - **פירוק:** `nu kiššan memai` – "and thus he says" ("וכך אומר", = PU 41).
 
 ### 11
-`{d}UTU ŠAME Ù {d}UTU {URU}PÚ-na GAŠAN-YA [MUNU]S.LUGAL GAŠAN-YA MUNUS.LUGAL Š[A KU]R {URU}ḫatti {d}10 LUGAL ŠAME EN-YA {d}ḫepat MUNUS.LUGAL GAŠAN-YA {d}10 [{UR]}U.[GI]ŠGIDRU-ti LUGAL ŠAME BE2 KUR {URU.GIŠ}GIDRU-ti EN-YA {d}10 {URU}ziplan[da] EN-YA ŠA {d}10 āššiyanz(a) DUMU-aš EN KUR {URU.GIŠ}GIDRU-ti {d}šeriuš {GU4}ḫurri3 DINGIR LÚ{MEŠ} DINGIR MUNUS{MEŠ} ḫūmanteš ḪUR.SAG{MEŠ} ÍD{MEŠ} ŠA KUR {URU.GIŠ}GIDRU-ti ḫūmanteš EN{MEŠ}`
+`{d}UTU ŠAME Ù {d}UTU {URU}PÚ-na GAŠAN-YA [MUNU]S.LUGAL GAŠAN-YA MUNUS.LUGAL Š[A KU]R {URU}ḫatti {d}10 LUGAL ŠAME EN-YA {d}ḫepat MUNUS.LUGAL GAŠAN-YA {d}10 [{UR]}U.[GI]ŠGIDRU-ti LUGAL ŠAME BE KUR {URU.GIŠ}GIDRU-ti EN-YA {d}10 {URU}ziplan[da] EN-YA ŠA {d}10 āššiyanz(a) DUMU-aš EN KUR {URU.GIŠ}GIDRU-ti {d}šeriuš {GU4}ḫurri DINGIR LÚ{MEŠ} DINGIR MUNUS{MEŠ} ḫūmanteš ḪUR.SAG{MEŠ} ÍD{MEŠ} ŠA KUR {URU.GIŠ}GIDRU-ti ḫūmanteš EN{MEŠ}`
 > אֵל הַשֶּׁמֶשׁ של השמים ואֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי, המלכה, גבירתי, מלכת ארץ חַתִּי; אֵל הַסְּעָרָה, מלך השמים, אדוני; חֶבַּת, המלכה, גבירתי; אֵל הַסְּעָרָה של חַתִּי, מלך השמים, אדון ארץ חַתִּי, אדוני; אֵל הַסְּעָרָה של זִיפַּלַנְדָּה, אדוני, בנו האהוב של אֵל הַסְּעָרָה, אדון ארץ חַתִּי; שֵׁרִי, השור חוּרִּי; הָאֵלִים הזכרים, הָאֵלוֹת – כולם; ההרים, הנהרות של ארץ חַתִּי – כולם; אדונים!
-- **פירוק:** `{d}UTU ŠAME` – "the Sun-god of heaven" ("אֵל הַשֶּׁמֶשׁ של השמים"); `{d}UTU {URU}PÚ-na` ("אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה"); `GAŠAN-YA` ("גבירתי"); `MUNUS.LUGAL` – "queen" ("המלכה"); `{d}10 LUGAL ŠAME EN-YA` ("אֵל הַסְּעָרָה, מלך השמים, אדוני"); `{d}ḫepat` ("חֶבַּת"); `{d}10 [{UR]}U.[GI]ŠGIDRU-ti` – "the Storm-god of Ḫatti" ("אֵל הַסְּעָרָה של חַתִּי"); `BE2` – Akk. BĒL "lord" ("אדון"); `{d}10 {URU}ziplan[da]` ("אֵל הַסְּעָרָה של זִיפַּלַנְדָּה"); `āššiyanz(a) DUMU-aš` – aššiyant- "beloved" + DUMU "son" ("בנו האהוב"; AR `אהוב`); `{d}šeriuš {GU4}ḫurri` – "Šeri, the bull Ḫurri" ("שֵׁרִי, השור חוּרִּי"); `DINGIR LÚ{MEŠ} DINGIR MUNUS{MEŠ} ḫūmanteš` ("הָאֵלִים הזכרים, הָאֵלוֹת – כולם", PP 1:1); `ḪUR.SAG{MEŠ} ÍD{MEŠ}` ("ההרים, הנהרות"); `EN{MEŠ}` ("אדונים").
+- **פירוק:** `{d}UTU ŠAME` – "the Sun-god of heaven" ("אֵל הַשֶּׁמֶשׁ של השמים"); `{d}UTU {URU}PÚ-na` ("אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה"); `GAŠAN-YA` ("גבירתי"); `MUNUS.LUGAL` – "queen" ("המלכה"); `{d}10 LUGAL ŠAME EN-YA` ("אֵל הַסְּעָרָה, מלך השמים, אדוני"); `{d}ḫepat` ("חֶבַּת"); `{d}10 [{UR]}U.[GI]ŠGIDRU-ti` – "the Storm-god of Ḫatti" ("אֵל הַסְּעָרָה של חַתִּי"); `BE` – Akk. BĒL "lord" ("אדון"); `{d}10 {URU}ziplan[da]` ("אֵל הַסְּעָרָה של זִיפַּלַנְדָּה"); `āššiyanz(a) DUMU-aš` – aššiyant- "beloved" + DUMU "son" ("בנו האהוב"; AR `אהוב`); `{d}šeriuš {GU4}ḫurri` – "Šeri, the bull Ḫurri" ("שֵׁרִי, השור חוּרִּי"); `DINGIR LÚ{MEŠ} DINGIR MUNUS{MEŠ} ḫūmanteš` ("הָאֵלִים הזכרים, הָאֵלוֹת – כולם", PP 1:1); `ḪUR.SAG{MEŠ} ÍD{MEŠ}` ("ההרים, הנהרות"); `EN{MEŠ}` ("אדונים").
 - **נוסחים:** B מוסיף אחרי שֵׁרִי "השור של חַתּוּשָׁה, אשר בארץ […] מוצב" (`GU4 ŠA {URU}ḫa-at-tu-ši KUR-e ku-iš [ … ti-ya-a]n-za`).
 - **הערות:** זו הקריאה הפותחת: שני זוגות האלים העליונים (אֵל הַשֶּׁמֶשׁ של השמים ואֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה; אֵל הַסְּעָרָה וחֶבַּת), אֵל הַסְּעָרָה של זִיפַּלַנְדָּה – "בנו האהוב" של אֵל הַסְּעָרָה – ושני השוורים של אֵל הַסְּעָרָה, שֵׁרִי וחוּרִּי ("יום" ו"לילה" בחוּרִּית), שאחד מהם יהיה השליח של הטענה (28). ההרים והנהרות הם חלק מקהל האלים. *BE* כנראה כתיב מקוצר של האכדוגרמה *BĒL* "אדון".
 
@@ -150,7 +150,7 @@
 - **פירוק:** `kwe=ma=mu AWATE{MEŠ}` – "but the words which (of) me" ("ואילו את הדברים אשר לי"); `UL ištamašteni` – "you do not hear", pres. 2pl ("לא תשמעו").
 
 ### 25
-`ammuk=ma=z=at9 ANA DINGIR{MEŠ} arkuwar iyami=pat`
+`ammuk=ma=z=at ANA DINGIR{MEŠ} arkuwar iyami=pat`
 > אני – אותם לָאֵלִים טענה אעשה בכל זאת!
 - **פירוק:** `ammuk=ma=z=at` – "but I … them" ("אני – אותם"); `ANA DINGIR{MEŠ}` ("לָאֵלִים"); `arkuwar iyami=pat` – "I make a plea all the same" ("טענה אעשה בכל זאת"; -pat).
 - **הערות:** המלך יודע שיש דברים שהאלים אינם רוצים לשמוע – ובכל זאת יטען אותם: הם עולים מפיו ממילא (26).
@@ -190,7 +190,7 @@
 ## CTH 381, § X1 – אלי אֲרִינָּה
 
 ### 31
-`{d}UTU ŠAME {d}UTU {URU}PÚ-na {d}10 {URU}PÚ-na {d}mizzullaš10 {d}ḫullaš {d.MUNUS}zinduḫiyaš DINGIR LÚ{MEŠ} DINGIR MUNUS{MEŠ} ḪUR.SAG{MEŠ} ÍD{MEŠ} ŠA {URU}arinna {d}10 eḫellibi {d}10 šuḫurribi`
+`{d}UTU ŠAME {d}UTU {URU}PÚ-na {d}10 {URU}PÚ-na {d}mizzullaš {d}ḫullaš {d.MUNUS}zinduḫiyaš DINGIR LÚ{MEŠ} DINGIR MUNUS{MEŠ} ḪUR.SAG{MEŠ} ÍD{MEŠ} ŠA {URU}arinna {d}10 eḫellibi {d}10 šuḫurribi`
 > אֵל הַשֶּׁמֶשׁ של השמים, אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, אֵל הַסְּעָרָה של אֲרִינָּה, מֶזּוּלָּה, חוּלָּה, זִינְטוּחִי, הָאֵלִים הזכרים, הָאֵלוֹת, ההרים, הנהרות של אֲרִינָּה, אֵל הַסְּעָרָה של ההצלה, אֵל הַסְּעָרָה של החיים;
 - **פירוק:** `{d}mizzullaš` – Mezzulla ("מֶזּוּלָּה"); `{d}ḫullaš` – Ḫulla ("חוּלָּה"); `{d.MUNUS}zinduḫiyaš` – Zintuḫi ("זִינְטוּחִי"); `DINGIR LÚ{MEŠ} DINGIR MUNUS{MEŠ} ḪUR.SAG{MEŠ} ÍD{MEŠ} ŠA {URU}arinna` – "the male gods, the female gods, the mountains, the rivers of Arinna" ("הָאֵלִים הזכרים, הָאֵלוֹת, ההרים, הנהרות של אֲרִינָּה": the litany's fixed formula); `{d}10 eḫellibi` – Hurrian eḫelli- "rescue" ("אֵל הַסְּעָרָה של ההצלה"); `{d}10 šuḫurribi` – Hurrian šuḫurri- "life" ("אֵל הַסְּעָרָה של החיים").
 - **הערות:** מכאן והלאה – הליטניה: אלי כל עיר ועיר בממלכה, כל אחד מהם בסעיף משלו, ואחריהם "האלים הזכרים, האלות, ההרים, הנהרות" של העיר. הנוסחה מתורגמת בכל מקום באותן מלים. בראש – אֲרִינָּה, עיר אֵלַת־הַשֶּׁמֶשׁ, ובני משפחתה: מֶזּוּלָּה בתה, חוּלָּה וזִינְטוּחִי נכדתה. שני כינויי אֵל הַסְּעָרָה האחרונים חוּרִּיים: "של ההצלה" ו"של החיים" (HPM).
@@ -386,9 +386,9 @@
 ## CTH 381, § X27 – חוּפִּישְׁנָה
 
 ### 57
-`{d}GAZ.BA.YA15 {URU}ḫūpišna {d}10 {URU}ḫūpišna {d}ZA.BA4.BA4 {URU}ḫūpišna {ḪUR.SAG}šarlaimiš DINGIR LÚ{MEŠ} DINGIR MUNUS{MEŠ} ḪUR.SAG{MEŠ} ÍD{MEŠ} ŠA {URU}ḫūpišna`
+`{d}GAZ.BA.YA {URU}ḫūpišna {d}10 {URU}ḫūpišna {d}ZA.BA4.BA4 {URU}ḫūpišna {ḪUR.SAG}šarlaimiš DINGIR LÚ{MEŠ} DINGIR MUNUS{MEŠ} ḪUR.SAG{MEŠ} ÍD{MEŠ} ŠA {URU}ḫūpišna`
 > GAZ.BA.YA של חוּפִּישְׁנָה, אֵל הַסְּעָרָה של חוּפִּישְׁנָה, זַבַּבָּה של חוּפִּישְׁנָה, הַר שַׁרְלַיְמִי, הָאֵלִים הזכרים, הָאֵלוֹת, ההרים, הנהרות של חוּפִּישְׁנָה;
-- **פירוק:** `{d}GAZ.BA.YA15 {URU}ḫūpišna` – the goddess written GAZ.BA.YA ("GAZ.BA.YA של חוּפִּישְׁנָה"); `{d}ZA.BA4.BA4 {URU}ḫūpišna` ("זַבַּבָּה של חוּפִּישְׁנָה"); `{ḪUR.SAG}šarlaimiš` ("הַר שַׁרְלַיְמִי").
+- **פירוק:** `{d}GAZ.BA.YA {URU}ḫūpišna` – the goddess written GAZ.BA.YA ("GAZ.BA.YA של חוּפִּישְׁנָה"); `{d}ZA.BA4.BA4 {URU}ḫūpišna` ("זַבַּבָּה של חוּפִּישְׁנָה"); `{ḪUR.SAG}šarlaimiš` ("הַר שַׁרְלַיְמִי").
 
 ## CTH 381, § X28 – תּוּוַנוּוָה
 

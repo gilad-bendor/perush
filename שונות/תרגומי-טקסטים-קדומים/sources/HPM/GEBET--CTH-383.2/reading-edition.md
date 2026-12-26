@@ -36,6 +36,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A2 Vs. II 4': `[ … ] x ŠA MUNUS.LUGAL [ … ]`
 **14** `[ … ] anda lē [ … ]`
   - A2 Vs. II 5': `[ … ] an-da le-e [ … ]`
+  - ? : `Bis zum Ende von Vs. II. sind etwa 15 Zeilen und am Anfang von Rs. III etwa 10 Zeilen unbeschrieben.`
 
 ## § 2'
 
@@ -56,7 +57,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **22** `[ … ]-anzi`
   - A2 Rs. III 7: `[ … ]-x-an-zi`
 **23** `n=at=z(a) linkiaš [ … A]MA-YA ē[št]a`
-  - A2 Rs. III 7: `na-at-za1 li-in-ki-aš [ … A]MA-YA e-e[š-t]a`
+  - A2 Rs. III 7: `na-at-za li-in-ki-aš [ … A]MA-YA e-e[š-t]a`
 **24** `[ … ] wātar takšan [ … -e]n`
   - A2 Rs. III 9: `[ … ] x wa-a-tar ták-ša-an [ … -e]n`
 **25** `nu ANA 1-NU-TIM [ … ]`
@@ -83,3 +84,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Rs. III 10': `[ x]-x-it ku-en-ta`
 **36** `[ … ]-an UL apāš=pat BA.ÚŠ`
   - A1 Rs. III 11': `[ … ] x x-an UL a-pa-a-aš-pát BA.ÚŠ`
+  - ? : `Text bricht ab.`

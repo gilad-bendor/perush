@@ -34,6 +34,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **5** `{URU}talmaliyaš URU-aš ḫūmanz(a) {LÚ.MEŠ}tapariyaliyēšš=a {m}pazziziš pišdumu-[ … ] {m}artuḫ-[ … ]`
   - A1 + A2 Vs. I 11: `{URU}tal-ma-li-ya-aš URU-aš ḫu-u-ma-an-za {LÚ.MEŠ}ta-pa-ri-ya-li-i-e-eš-⸢ša⸣ {m}pa-az-zi-zi-iš pí-iš-du-⸢mu⸣-[ _ ] x x [ … ] ⸢{m}ar-tu-uḫ⸣-x x x [ … ] ¬¬¬`
   - B 7': `{URU}ta[l-ma-li-ya-aš … ] ⸢{LÚ.MEŠ}⸣[ta-pa-ri-ya-li-i-e-eš-ša ... ]`
+  - ? : `Text in Exemplar B bricht ab.`
 
 ## § 6
 
@@ -54,6 +55,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **9** `{URU}ziku[r- … {L]}Ú.MEŠtapa[riyaliešš=a … ]`
   - A2 Vs. I 8': `{URU}zi-ku-ú[r?- … ] [{L]}Ú.MEŠta-⸢pa⸣-[ri-ya-li-eš-ša …] ¬¬¬`
+  - ? : `Vorderseite in Exemplar A bricht ab.`
 
 ## § 10'
 
@@ -67,4 +69,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **12** `PANI D[INGIR]{MEŠ}-kan GIM-an [ … ] anda memi[š]kanzi`
   - A1 Rs. IV 3': `PA-NI D[INGIR]⸢{MEŠ}⸣-kán GIM-an [ … ] an-da me-mi-i[š]-kán-zi`
 **13** `ŠA {d}UTU {URU}arinna QAT[I … ]`
-  - A1 Rs. IV 5': `ŠA {d}UTU {URU}a-ri-in-na1 QA-T[I … ]`
+  - A1 Rs. IV 5': `ŠA {d}UTU {URU}a-ri-in-na QA-T[I … ]`

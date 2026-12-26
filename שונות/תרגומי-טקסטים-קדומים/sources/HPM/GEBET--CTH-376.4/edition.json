@@ -70,7 +70,7 @@
 "[ … ] ku-it me-mi-i[š-ke-mi]"
 ]
 ],
-"tr": "Was [ich dir (jetzt)1] sag[e],",
+"tr": "Was [ich dir (jetzt)] sag[e],",
 "trlang": "DE"
 },
 {
@@ -102,7 +102,7 @@
 "[ … ] na-ak-ki-iš DINGIR-LIM-i[š]"
 ]
 ],
-"tr": "[DU2, Sonnengöttin von Arinna] (bist) eine gewichtige Gotthei[t].",
+"tr": "[DU, Sonnengöttin von Arinna] (bist) eine gewichtige Gotthei[t].",
 "trlang": "DE"
 },
 {
@@ -118,7 +118,7 @@
 "[ … A-NA DINGIR-LIM]-YA ⸢I⸣-NA KUR {URU}ḫa-at-ti-pá[t] [ … ]"
 ]
 ],
-"tr": "[Gestärkt (sind)] die Tempel [für dich,] meine [Gottheit,] nu[r] im Lande Ḫatti.3",
+"tr": "[Gestärkt (sind)] die Tempel [für dich,] meine [Gottheit,] nu[r] im Lande Ḫatti.",
 "trlang": "DE"
 },
 {
@@ -150,7 +150,7 @@
 "nu-ut-ta ⸢EZEN4{ḪI⸣}.A SÍSKUR{ḪI.A}-y[a] [ … šu-up-p]í pár-ku-i pé-eš-kán-zi"
 ]
 ],
-"tr": "Feste un[d] Opfer pflegt man dir [nur im Lande Ḫatti rei]n (und) heilig zu geben.4",
+"tr": "Feste un[d] Opfer pflegt man dir [nur im Lande Ḫatti rei]n (und) heilig zu geben.",
 "trlang": "DE"
 },
 {
@@ -166,7 +166,7 @@
 "[ … dam-me-e-d]a-ni KUR-e Ú-UL ku-wa-pí-ik-ki [ … ]"
 ]
 ],
-"tr": "[Ferner aber gibt man dir] nirgendwo [in einem ande]ren Land.5",
+"tr": "[Ferner aber gibt man dir] nirgendwo [in einem ande]ren Land.",
 "trlang": "DE"
 },
 {
@@ -182,7 +182,7 @@
 "[É{MEŠ}.DINGIR{ME]}Š-ya-at-ta pár-gu-u-wa IŠ-TU KÙ.BABBAR [ GUŠKIN … I-NA] KUR {URU}ḫa-at-ti-pát e-eš-zi"
 ]
 ],
-"tr": "Und deine6 [Tempe]l sind nur [im] Lande Ḫatti hoch (und) mit Gold [(und) Silber geschmückt].7",
+"tr": "Und deine [Tempe]l sind nur [im] Lande Ḫatti hoch (und) mit Gold [(und) Silber geschmückt].",
 "trlang": "DE"
 },
 {
@@ -230,7 +230,7 @@
 "EZEN4{ḪI.A}-ya-at-ta [ … m]i-i-ya-na-aš zé-e-na-an-⸢da-aš⸣ [ … ḫa-mi-i]š-ḫa-an-da-aš a-ú-⸢li⸣-u[š m]u-⸢ki⸣-iš-ša-na-aš [ _ _ I-NA KUR {URU}ḫa-at]-ti-pát e-eš-š[a-an-zi]"
 ]
 ],
-"tr": "Und Feste, [(d.h.) Fest(e) des Monats (und Feste) des Jahresverlaufs]8, für Herbst, [Winter (und) Fr]ühling (also), Opfertier[e9 (und) A]nrufungs[feste] füh[rt man] für dich nur [im Lande Ḫat]ti durch.10",
+"tr": "Und Feste, [(d.h.) Fest(e) des Monats (und Feste) des Jahresverlaufs], für Herbst, [Winter (und) Fr]ühling (also), Opfertier[e (und) A]nrufungs[feste] füh[rt man] für dich nur [im Lande Ḫat]ti durch.",
 "trlang": "DE"
 },
 {
@@ -244,9 +244,14 @@
 "A",
 "Vs. I 19'",
 "[ … ] [ … Ú-UL ku-wa-p]í-⸢ik-ki e⸣-[eš-ša-an-zi]"
+],
+[
+"?",
+"",
+"Vorderseite I bricht ab."
 ]
 ],
-"tr": "[Ferner aber] f[ührt man sie] [für dich nirgen]dwo [in einem anderen Land] durch.11",
+"tr": "[Ferner aber] f[ührt man sie] [für dich nirgen]dwo [in einem anderen Land] durch.",
 "trlang": "DE"
 },
 {
@@ -324,6 +329,11 @@
 "A",
 "Vs. II 6'",
 "a-r[u- ... ]"
+],
+[
+"?",
+"",
+"Vorderseite II bricht ab."
 ]
 ],
 "tr": "[ ... ]",
@@ -628,6 +638,11 @@
 "A",
 "Rs. IV 15'",
 "[ ... ḫu-i-i]š-nu-u[t ]"
+],
+[
+"?",
+"",
+"Rückseite IV bricht ab."
 ]
 ],
 "tr": "Halt[e ... am L]eben!",

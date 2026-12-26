@@ -14,7 +14,7 @@ Licence: CC BY-SA 4.0.
 **6** Welchen [ ... ]
 **7** [ ... ] mir anderswo [ ... ] Kumar[bi ... ]
 **8** [ ... ] die [S]chmuckstücke [ ... ]hinein Ea [ ... ]
-**9** [ ... ] sein ...1 [ ... ]
+**9** [ ... ] sein ... [ ... ]
 **10** [ ... ]
 **11** „Der Kranz [ ... ]
 **12** [ ... ] den [st]arken [ ... ]
@@ -26,4 +26,5 @@ Licence: CC BY-SA 4.0.
 ## Notes
 
 - § 1':1: Lesung nach CHD Š 246a.
+- § 1':T1: Vgl. CHD Š 246a mit einem Bedeutungsvorschlag „its embroidery, sewn on decorations“.
 - T1: Vgl. CHD Š 246a mit einem Bedeutungsvorschlag „its embroidery, sewn on decorations“.

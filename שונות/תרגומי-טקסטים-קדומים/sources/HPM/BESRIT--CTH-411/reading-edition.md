@@ -9,89 +9,89 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## §1
 
 **1** `UMMA {MUNUS}Uruwanda=ma`
-  - ? Vs. I 1: `UM-MA {MUNUS}U-ru-wa-an-da-a-ma`
-  - ? Vs. I 1: `[UM-MA {MUNUS}U-]ru-wa-an-da-ma`
+  - A Vs. I 1: `UM-MA {MUNUS}U-ru-wa-an-da-a-ma`
+  - B Vs. I 1: `[UM-MA {MUNUS}U-]ru-wa-an-da-ma`
 **2** `mān lalāš aniyami`
-  - ? Vs. I 1: `ma-a-an la-la-a-aš a-ni-ia-mi`
-  - ? Vs. I 1: `ma-a-a[n … ]`
+  - A Vs. I 1: `ma-a-an la-la-a-aš a-ni-ia-mi`
+  - B Vs. I 1: `ma-a-a[n … ]`
 **3** `ta {UZU}SA šumanzanaš=šta anda tarupiyami`
-  - ? Vs. I 2: `ta {UZU}SA šu-ma-an-za-na-aš-ta an-da ta-ru-pí-ia-mi`
-  - ? Vs. I 2: `[ …] šu-ma-an-za-na-aš-ša [ … ]`
+  - A Vs. I 2: `ta {UZU}SA šu-ma-an-za-na-aš-ta an-da ta-ru-pí-ia-mi`
+  - B Vs. I 2: `[ …] šu-ma-an-za-na-aš-ša [ … ]`
 **4** `n=at kiššarta ḫarmi`
-  - ? Vs. I 3: `na-at ki-iš-šar-ta ḫar-mi`
-  - ? Vs. I 3: `[ … k]i-šar-ta-az ḫar-m[i?]`
+  - A Vs. I 3: `na-at ki-iš-šar-ta ḫar-mi`
+  - B Vs. I 3: `[ … k]i-šar-ta-az ḫar-m[i?]`
 **5** `n=ašta {UZU}SA ANA GI anda ḫuittaḫḫari`
-  - ? Vs. I 3: `na-aš-ta {UZU}SA A-NA GI an-da ḫu-it-taḫ-ḫa-ri`
-  - ? Vs. I 4: `[ … a]n-da ḫu-it-taḫ-ḫ[a-ri]`
+  - A Vs. I 3: `na-aš-ta {UZU}SA A-NA GI an-da ḫu-it-taḫ-ḫa-ri`
+  - B Vs. I 4: `[ … a]n-da ḫu-it-taḫ-ḫ[a-ri]`
 **6** `n=uš=šan ḫaminkeškimi`
-  - ? Vs. I 4: `nu-uš-ša-an ḫa-me-in-ke-eš-ki-mi`
-  - ? Vs. I 5: `[ … ]`
+  - A Vs. I 4: `nu-uš-ša-an ḫa-me-in-ke-eš-ki-mi`
+  - B Vs. I 5: `[ … ]`
 **7** `namma=an arḫa kuwakuwarkimi`
-  - ? Vs. I 5: `nam-ma-an ar-ḫa ku-wa-ku-wa-ar-ki-mi`
-  - ? Vs. I 5: `[ … a]r-ḫa ku-ra-aš-k[i-mi]`
+  - A Vs. I 5: `nam-ma-an ar-ḫa ku-wa-ku-wa-ar-ki-mi`
+  - B Vs. I 5: `[ … a]r-ḫa ku-ra-aš-k[i-mi]`
 **8** `n=an=šan ḫappini peššieškimi`
-  - ? Vs. I 6: `na-an-ša-an ḫa-ap-pí-ni pé-eš-ši-eš-ki-mi`
-  - ? Vs. I 6: `[ … -m]i`
+  - A Vs. I 6: `na-an-ša-an ḫa-ap-pí-ni pé-eš-ši-eš-ki-mi`
+  - B Vs. I 6: `[ … -m]i`
 **9** `šēr=a=ššan kiššan memiškimi`
-  - ? Vs. I 7: `še-e-ra-aš-ša-an ki-iš-ša-an me-mi-iš-ki-mi ¬¬¬`
-  - ? Vs. I 6: `še-er-r[a- … ]`
+  - A Vs. I 7: `še-e-ra-aš-ša-an ki-iš-ša-an me-mi-iš-ki-mi ¬¬¬`
+  - B Vs. I 6: `še-er-r[a- … ]`
 
 ## §2
 
 **10** `kāš=ašta katta ḫuittaḫḫat idalawaš lalān alwanzinaš EME-an`
-  - ? Vs. I 8: `ka-a-ša-aš-ta kat-ta ḫu-it-taḫ-ḫa-at i-da-la-wa-aš la-la-a-an al-wa-an-zi-na-aš EME-an`
+  - A Vs. I 8: `ka-a-ša-aš-ta kat-ta ḫu-it-taḫ-ḫa-at i-da-la-wa-aš la-la-a-an al-wa-an-zi-na-aš EME-an`
 **11** `šumanza EME!-an tarupišta`
-  - ? Vs. I 9: `šu-ma-an-za EME!-an ta!-ru-piš-ta`
+  - A Vs. I 9: `šu-ma-an-za EME!-an ta!-ru-piš-ta`
 **12** `x-ātta {D}UTU-uš [ … ] ēšdu`
-  - ? : `⸢x-x-a-at-ta {D}UTU-uš⸣ [ _ _ _ _ _ ] e-eš-du`
+  - A : `⸢x-x-a-at-ta {D}UTU-uš⸣ [ _ _ _ _ _ ] e-eš-du`
 
 ## §3'
 
 **13'** `alwanzenaš idaluš idāluš EGIR-pa paltānaš paḫḫašnuddu`
-  - ? Vs. II 1: `al-wa-an-zé-na-aš i-da-lu-uš i-da-a-lu-uš EGIR-pa pal-ta-a-na-aš pa-aḫ-ḫa-aš-nu-ud-du`
+  - A Vs. II 1: `al-wa-an-zé-na-aš i-da-lu-uš i-da-a-lu-uš EGIR-pa pal-ta-a-na-aš pa-aḫ-ḫa-aš-nu-ud-du`
 **14'** `nu kī INA U4 3.KAM annieškimi`
-  - ? Vs. II 2: `nu ki-i I-NA U4 3.KAM an-ni-eš-⸢ki⸣-mi`
+  - A Vs. II 2: `nu ki-i I-NA U4 3.KAM an-ni-eš-⸢ki⸣-mi`
 **15'** `{NINDA}ḫaršin KAŠ GEŠTIN {DUG}išpanduzzi ḫarmi`
-  - ? Vs. II 3: `{NINDA}ḫar-ši-in KAŠ GEŠTIN {DUG}iš-pa-an-du-uz-zi ḫar-mi ¬¬¬`
+  - A Vs. II 3: `{NINDA}ḫar-ši-in KAŠ GEŠTIN {DUG}iš-pa-an-du-uz-zi ḫar-mi ¬¬¬`
 
 ## §4'
 
 **16'** `INA U4 3.KAM=ma kēz 7-an paḫḫur kēzz=iya 7-an paḫḫur pariḫḫi`
-  - ? Vs. II 5: `I-NA U4 3.KAM-ma ke-e-ez 7-an pa-aḫ-ḫur ke-e-ez-zi-ia 7-an pa-aḫ-ḫur pa-ri-iḫ-ḫi`
-  - ? Vs. II 1: `[I-]⸢NA⸣ U4 4.KAM-m[a … ] ⸢ke⸣-e-ez-zi-i[a … ]`
+  - A Vs. II 5: `I-NA U4 3.KAM-ma ke-e-ez 7-an pa-aḫ-ḫur ke-e-ez-zi-ia 7-an pa-aḫ-ḫur pa-ri-iḫ-ḫi`
+  - C Vs. II 1: `[I-]⸢NA⸣ U4 4.KAM-m[a … ] ⸢ke⸣-e-ez-zi-i[a … ]`
 **17'** `{NINDA}ḫaršin KAŠ GEŠTIN išpanduzzi=ya kēz kēzz=iya teḫḫi`
-  - ? Vs. II 6: `{NINDA}ḫar-ši-in KAŠ GEŠTIN iš-pa-an-du-uz-zi-ia ke-e-ez ke-e-ez-zi-ia te-eḫ-ḫi`
-  - ? Vs. II 3: `{NINDA}ḫar-ši-in KA[Š … ] ke-e-ez-za ke-⸢e?⸣[- … ]`
+  - A Vs. II 6: `{NINDA}ḫar-ši-in KAŠ GEŠTIN iš-pa-an-du-uz-zi-ia ke-e-ez ke-e-ez-zi-ia te-eḫ-ḫi`
+  - C Vs. II 3: `{NINDA}ḫar-ši-in KA[Š … ] ke-e-ez-za ke-⸢e?⸣[- … ]`
 **18'** `2 NINDA{ḪI.A} šerr=a=ššan GA.KIN.AG šimmallu=ya [ki]tta`
-  - ? Vs. II 8: `2 NINDA{ḪI.A} še-er-ra-aš-ša-an GA.KIN.AG ši-im-ma-al-lu-ia [ki]-it-ta`
-  - ? Vs. II 5: `2 NINDA{ḪI.A} še-er-r[a- … ] [k]i-it-ta`
+  - A Vs. II 8: `2 NINDA{ḪI.A} še-er-ra-aš-ša-an GA.KIN.AG ši-im-ma-al-lu-ia [ki]-it-ta`
+  - C Vs. II 5: `2 NINDA{ḪI.A} še-er-r[a- … ] [k]i-it-ta`
 **19'** `{D}UTU-i parā kuitta ēpmi`
-  - ? Vs. II 9: `{D}UTU-i pa-ra-a ku-it-ta e-ep-mi`
-  - ? Vs. II 6: `⸢{D}?⸣[ … ]`
+  - A Vs. II 9: `{D}UTU-i pa-ra-a ku-it-ta e-ep-mi`
+  - C Vs. II 6: `⸢{D}?⸣[ … ]`
 **20'** `[GAL.G]IR4 tannaranza kitta`
-  - ? Vs. II 10: `[GAL.G]IR4 ta-an-na-ra-an-za ki-it-ta ¬¬¬`
-  - ? Vs. II 6: `[ … ] [k]i-it-ta`
+  - A Vs. II 10: `[GAL.G]IR4 ta-an-na-ra-an-za ki-it-ta ¬¬¬`
+  - C Vs. II 6: `[ … ] [k]i-it-ta`
 
 ## §5'
 
 **21'** `[ … p]aḫhuena ištarna`
-  - ? Vs. II 11: `[ … pa-a]ḫ-hu-e-na iš-tar-⸢na⸣`
-  - ? Vs. II 7: `x [ … ] [ _ ] x x [ … ]`
+  - A Vs. II 11: `[ … pa-a]ḫ-hu-e-na iš-tar-⸢na⸣`
+  - C Vs. II 7: `x [ … ] [ _ ] x x [ … ]`
 **22''** `[ … ]x-meššan`
-  - ? Vs. II 12: `[ … ]x-mi-eš-ša-an`
+  - A Vs. II 12: `[ … ]x-mi-eš-ša-an`
 **23''** `[ … ]x-an duwarn[aḫḫun]`
-  - ? Vs. II 13: `[ … ]x-an du-wa-ar-n[a?-aḫ-ḫu-un]`
+  - A Vs. II 13: `[ … ]x-an du-wa-ar-n[a?-aḫ-ḫu-un]`
 **24''** `[ … ]xx[ … ]`
-  - ? Vs. II 14: `[ … ]xx[ … ]`
+  - A Vs. II 14: `[ … ]xx[ … ]`
 
 ## §6''
 
 **25'''** `[ … ]`
-  - ? Rs. III 1': `xxx ¬¬¬`
+  - A Rs. III 1': `xxx ¬¬¬`
   - -- : `UDU.SÍG+MUNUS 2 {DUG}DÍLIM.GAL Ì.GIŠ 2 DUG 1 KAŠ [1 GEŠTIN] 1 GÍN AN.NA 1 GÍN lullūri 2 {LÚ}SIMUG.A-x 1-NUTIM {TUG}GÚ.È.A 1-NUTIM {KUŠ}E.SIR 1-NUTIM {KUŠ}NÍG.BÀR 1 GÍR.URUDU TUR 4 {DUG}ḫaniššanni RIQQŪTU 14 {UZU}ZI.IN.GI 14 {NA4}AJARTU 1 {TÚG}kureššar taluppan`
-  - ? Rs. III 2': `UDU.SÍG+MUNUS {DUG}DÍLIM.GAL Ì.GIŠ ⸢2⸣ DUG ⸢1 KAŠ⸣ [1 GEŠTIN] 1 GÍN AN.NA 1 GÍN lu-ul-lu-u-ri 2 {LÚ}⸢SIMUG.A-x⸣ 1- NU-TIM {TUG}GÚ.È.A 1-NU-TIM {KUŠ}E.SIR 1-NU-TIM {KUŠ}NÍG.BÀR 1 GÍR.URUDU TUR 4 {DUG}ḫa-ni-iš-ša-an-ni RI-IQ-QÚ-TÙ 14 {UZU}ZI.IN.GI 14 {NA4}A-JA-AR-TU4 1 {TÚG}ku-re-eš-šar ta-lu-up-pa-an`
+  - A Rs. III 2': `UDU.SÍG+MUNUS {DUG}DÍLIM.GAL Ì.GIŠ ⸢2⸣ DUG ⸢1 KAŠ⸣ [1 GEŠTIN] 1 GÍN AN.NA 1 GÍN lu-ul-lu-u-ri 2 {LÚ}⸢SIMUG.A-x⸣ 1- NU-TIM {TUG}GÚ.È.A 1-NU-TIM {KUŠ}E.SIR 1-NU-TIM {KUŠ}NÍG.BÀR 1 GÍR.URUDU TUR 4 {DUG}ḫa-ni-iš-ša-an-ni RI-IQ-QÚ-TÙ 14 {UZU}ZI.IN.GI 14 {NA4}A-JA-AR-TU4 1 {TÚG}ku-re-eš-šar ta-lu-up-pa-an`
 
 ## §7''
 
 **27'''** `LUGAL-uš=za=kan SAG.DU=SU artari`
-  - ? Rs. III 8': `LUGAL-uš-za-kán SAG.DU-SÚ ar-ta-ri ===`
+  - A Rs. III 8': `LUGAL-uš-za-kán SAG.DU-SÚ ar-ta-ri ===`

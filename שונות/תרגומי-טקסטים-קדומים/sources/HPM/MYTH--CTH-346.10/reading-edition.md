@@ -21,7 +21,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **6** `[ ... ]`
   - A 5': `[ ... ]`
 **7** `[{URU}ši]mmurra=wa INIM{ḪI.A} [ ... ]`
-  - A 5': `[{URU}ši-i]m-mu-ur-ra-wa!1 INIM{ḪI.A} x[ ... ]`
+  - A 5': `[{URU}ši-i]m-mu-ur-ra-wa! INIM{ḪI.A} x[ ... ]`
 **8** `[ ... ]-taya ŠA {URU}šimmu[rra ... ]`
   - A 6': `[ ... ]-ta-ya ŠA {URU}ši-im-mu-[ur-ra ... ]`
 **9** `[ ... ḫa]ppinanti=war=aš[ ... ]`

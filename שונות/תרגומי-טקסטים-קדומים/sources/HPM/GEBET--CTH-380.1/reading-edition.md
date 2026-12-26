@@ -12,7 +12,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 1': `⸢nu⸣ x [ … ]`
 **2** `ŠA DINGIR-L[IM … ]`
   - A Vs. 2': `ŠA DINGIR-L[IM … ]`
-**3** `kinuna1=tta [ … ]`
+**3** `kinuna=tta [ … ]`
   - A Vs. 3': `ki-nu-na-⸢at-ta⸣ [ … ]`
 **4** `1 {GU4}ÁB.NIGA 1 UDU.“SÍG+MUNUS“ [NIGA … ]`
   - A Vs. 4': `1 {GU4}ÁB.NIGA 1 UDU.“SÍG+MUNUS“ [NIGA … ]`
@@ -51,6 +51,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **16** `mišriwanz(a) apāš`
   - A Vs. 13': `mi-iš-ri-wa-an-za a-pa-a-aš`
   - B 5': `[m]i-iš-ri-⸢wa-an⸣-[za … ]`
+  - ? : `Text in Exemplar B bricht ab.`
 **17** `ḫarkiš=aš apāš`
   - A Vs. 13': `ḫar-ki-ša-aš a-pa-a-aš`
 **18** `n=aš=kan ḫūmandaz ašanuwanz(a)`
@@ -66,7 +67,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 16': `A-NA DUMU.MUNUS.GAL-ma-kán an-da aš-šu-li nam-ma ne-eš-ḫu-ut`
   - C 3': `[ … an-d]a aš-šu-li nam-ma n[e-eš-ḫu-ut]`
 **22** `n=an kēz GIG-z(a) TI-nut`
-  - A Vs. 16': `na-an ke-e-ez2 GIG-za TI-nu-ut`
+  - A Vs. 16': `na-an ke-e-ez GIG-za TI-nu-ut`
   - C 3': `[ … ]`
 **23** `nu=šši eni GIG awan arḫa namma tittanut`
   - A Vs. 17': `nu-uš-ši e-ni GIG a-wa-an ar-ḫa nam-ma ti-it-ta-nu-ut`
@@ -75,8 +76,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 18': `na-aš ḫa-ad-du-le-eš-du nam-ma`
   - C 4': `[ … ]`
 **25** `nu wezzi DUMU.MUNUS.GAL zilatiya tuk DINGIR-LAM walliškezzi`
-  - A Vs. 18': `nu ú-ez-zi DUMU.MUNUS.GAL zi-la3-ti-ya tu-uk DINGIR-LAM wa-al-li-iš-ke-ez-zi`
+  - A Vs. 18': `nu ú-ez-zi DUMU.MUNUS.GAL zi-la-ti-ya tu-uk DINGIR-LAM wa-al-li-iš-ke-ez-zi`
   - C 5': `[ … zi-l]a-⸢ti-ya tu-uk DINGIR-LAM⸣ w[a-al-li-iš-ke-ez-zi]`
+  - ? : `Text in Exemplar C bricht ab.`
 **26** `ŠUM-ann=a tuēl=pat ŠA DINGIR-LAM memiškezzi`
   - A Vs. 19': `ŠUM-an-na tu-e-el-pát ŠA DINGIR-LAM me-mi-iš-ke-ez-zi ¬¬¬`
 
@@ -111,7 +113,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **37** `[ … DINGIR-LU]M {f}kaššulawiaš tuēl GÉME-TUM [ … UDU.“SÍ]G+MUNUS“ U[Z6 … ]-ašta`
   - A Vs. 32': `[ … {f}kaš-š]u-⸢la-wi5-aš tu-e-el⸣ GÉME-TUM [ … ] [ … ]-aš-ta`
+  - ? : `Vorderseite von Exemplar A bricht ab.`
   - E 6': `[ … x DINGIR-LU]M {f}kaš-šu-la-wi5-aš?] [ … UDU.“SÍ]G+MUNUS“ U[Z6 … ]`
+  - ? : `Text in Exemplar E bricht ab.`
 
 ## § 5''
 
@@ -122,13 +126,13 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **39** `[ … ]-aš kēdaš [ … ] katta [ … ]`
   - A Rs. 4': `[ … ] x x [ … ]-aš ke-e-da-aš [ … ]-x kat-ta x-[ … ]`
-**40** `[ … ap]ūn [ … kartimmiya]ddan kāš [{GU4}ÁB.NIG]A UDU.“SÍG+MUNUS“ NIGA [ ... d]andu4`
+**40** `[ … ap]ūn [ … kartimmiya]ddan kāš [{GU4}ÁB.NIG]A UDU.“SÍG+MUNUS“ NIGA [ ... d]andu`
   - A Rs. 5': `[ … a-p]u-u-un [ … kar-tim-mi-ya-a]ad-da-an ka-⸢a-aš⸣ [{GU4}ÁB.NIG]A UDU.“SÍG+MUNUS“ NIGA [ ... d]a-an-du`
 **41** `nu=z(a) zik {d}lel[wa]niš [ ... ŠA {GU4}ÁB.NIGA] Ù ŠA UDU.NIGA UZ6=ya {UZU}Ì ēt`
   - A Rs. 7': `nu-za zi-ik {d}⸢le-el⸣-[wa]-ni-iš [ ... ] Ù ŠA UDU.NIGA UZ6-ya {UZU}Ì ⸢e⸣-et`
   - D 1': `[ … ] x x [ … ] [ … Ù ŠA UDU.NIGA UZ6-ya] ⸢{UZU}Ì⸣ e-e[t]`
 **42** `[ … ] apāt eku`
-  - A Rs. 9': `[ … ] a-pa-a-at e!-ku!5`
+  - A Rs. 9': `[ … ] a-pa-a-at e!-ku!`
   - D 2': `[ … ] [ … ku]-⸢e⸣`
 **43** `nu=z(a) ning(a)`
   - A Rs. 9': `nu-za ni-in-ga`
@@ -139,6 +143,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **45** `[ … ] kāša tuēl ANA DINGIR-LIM [{f}kaššulaw]iaš tuēl GÉME-TUM kūn MUNUS-an [ … ]`
   - A Rs. 11': `[ … ] ka-a-ša tu-e-el A-NA DINGIR-LIM [{f}kaš-šu-la-w]i5-aš tu-e-el GÉME-TUM ku-u-un MUNUS-an [ … ]`
   - D 5': `[ … tu-e-e]l ⸢A-NA DINGIR⸣-LIM [ … ] [ … ] x [ … ]`
+  - ? : `Text in Exemplar D bricht ab.`
 **46** `IŠTU {TÚG}NÍG.LÁM{MEŠ} waššiyat`
   - A Rs. 13': `⸢IŠ⸣-TU {TÚG}NÍG.LÁM{MEŠ} wa-aš-ši-ya-at`
 **47** `nu=z(a) apēl [tarpal]lin uppešta`
@@ -153,13 +158,13 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 7''
 
 **51** `[a]rḫayan=ma=tta tuēl ANA DINGIR-LIM {f}kaššuliyawiaš tuel GÉME-TUM na[mm]a IŠTU {GU4}ÁB.NIGA UDU.NIGA NINDA KAŠ.GEŠTIN=ya aššuli uppešta`
-  - A Rs. 18': `[a]r-ḫa-ya-an-ma-at-ta ⸢tu⸣-e-el A-NA DINGIR-LIM {f}kaš-šu-li-ya-wi5-aš tu-el GÉME-TUM na[m-m]a6 IŠ-TU {GU4}ÁB.NIGA UDU.NIGA NINDA KAŠ.GEŠTIN-ya aš-šu-li up-pé-eš-ta`
+  - A Rs. 18': `[a]r-ḫa-ya-an-ma-at-ta ⸢tu⸣-e-el A-NA DINGIR-LIM {f}kaš-šu-li-ya-wi5-aš tu-el GÉME-TUM na[m-m]a IŠ-TU {GU4}ÁB.NIGA UDU.NIGA NINDA KAŠ.GEŠTIN-ya aš-šu-li up-pé-eš-ta`
 **52** `nu=z(a) DINGIR-LIM kē=ya SISKUR aššuli dā`
   - A Rs. 20': `nu-za DINGIR-LIM ke-e-ya SISKUR aš-šu-li da-a`
 **53** `DINGIR-LIM=ma=kan ANA {f}kaššuliyawiya anda aššuli namma nāišḫut`
   - A Rs. 21': `DINGIR-LIM-ma-kán A-NA {f}kaš-šu-li-ya-wi5-ya an-da aš-šu-li nam-ma na-a-iš-ḫu-ut`
 **54** `n=an edez GIG-z(a) TI-nut`
-  - A Rs. 22': `na-an e-de!-ez7 GIG-za TI-nu-ut8`
+  - A Rs. 22': `na-an e-de!-ez GIG-za TI-nu-ut`
 **55** `n=at=ši karšatti namma dāi`
   - A Rs. 23': `na-at-ši ⸢kar⸣-ša-at-ti nam-ma da-a-i`
 **56** `n=aš ḫattulešdu`

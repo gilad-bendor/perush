@@ -231,7 +231,7 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | *šeḫelliyaš wātar* (also *šiḫilli-*) | `מי הטוהר` | AI1 16 |
 | *uzi*, *zurki*, *keldi*, *ambašši*, *kunzagašši*, *itkalzi*, *ḫurnišši*, *šeḫelliški*, *enumašši*, *tuḫalzi*, *gangati*, *parli*, *arni*, *tuwandiḫi*, *kupti*, *irmuši* | as L1, one form in every copy | |
 | {DUG}DÍLIM.GAL (SIG); BUR.ZI TUR; {DUG}ÁB×A; {DUG}ḪAB.ḪAB; {DUG}GÌR.GÁN | `קערה גדולה (דקה)`; `קערית־מנחה קטנה`; `קנקן־היציקה`; `קיתון`; `כלי־גִירְגָּן` | PN 3, AI1 18; 17; PN 83; 105; AI1 17 |
-| {GIŠ}GANNUM / KANNUM; {GI}*kurtali-*; MA.SÁ.AB; *ariyala-* | `כַּן־כַּד`; `סל` (D12); `סלסלה`; `אַרִיַלָה` | PN 90; 81; 91; 93 |
+| {GIŠ}GANNUM / KANNUM; {GI}*kurtali-*; MA.SÁ.AB; *ariyala-* | `כַּן־כַּד`; `סלסלה`; `סלסלה`; `אַרִיַלָה` | PN 90; 81; 91; 93 |
 | *pulluriya-*, *purpuri-*, *ḫupurni-*, *ḫutnikki-*, *ḫakkunai-*, *kappi-* | `כלי־פּוּלּוּרִיָּה`, `־פּוּרְפּוּרִי`, `־חוּפּוּרְנִי`, `־חוּתְנִיקִּי`, `־חַכּוּנַאי`, `(כלי־)קַפִּי` | PN 95–103; AI1 11, 33; BI 68 |
 | UD.MUNUS.ḪÚB; ŠU.GU₇.NAG; *kuškušulli-* | `כַּדֵּי־עץ גדולים`; `כלי אכילה ושתייה של עץ`; `מכתש` | AI1 20 |
 | breads *zippinni-*, *iduri-*, *naḫ(ḫ)iti-*, *ampura-*, *šena-*, *ḫarašpawant-*, *alattari-*, *mulati-*, *muriyali-* | `לחם־זִיפִּינִּי`, `־אִידוּרִי`, `־נַחִיתִי`, `־אַמְפּוּרָה`, `־פסלון`, `־חַרַשְׁפָּוַנְט`, `־אַלַדַּרִי`, `־מוּלָטִי`, `מוּרִיַּלִי` | PN 76–89, 122; AI1 21; BI 45 |
@@ -250,7 +250,7 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 - *gangatai-* `טיפל ב־ … בגַנְגַּתִי` (NG 11.3); GADA (ŠA) QĀTI `בד־פשתן של יד` (DG); a Hurrian or title word gets a footnote at its first place, not only a note.
 
 ## L5. Merged from translator 3 (PK, AL, TU; 2026-12-26; accepted; counted strings: `7-…/proposals-PK.md` §3)
-**Coordinator:** *pattar* / *paddani-* `סל` (RC, NG), not `הפַּדַּנִי` (AM: a split for the lead); *kurtali-* `סלסלה`; *ḫarganu-* in Alli's colours `הלבין`, elsewhere `השמיד` / `החריב`.
+**Coordinator:** *pattar* / *paddani-* `סל` (RC, NG), AM too since 2026-12-26; *kurtali-* `סלסלה`; *ḫarganu-* in Alli's colours `הלבין`, elsewhere `השמיד` / `החריב`.
 
 ### Rulings
 | Hittite | Hebrew | First copy | Note |
@@ -286,7 +286,7 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | {GIŠ}*ḫueša-*, {GIŠ}*ḫulali-*; {GIŠ}*iuga-*, ŠÚ.ŠÙDUN | `פלך`, `כישור` (OS1 8); `עול` | PK 19; 62, 119 |
 | *kallaktar*; *parḫuena-*; {TÚG}BAR.TE; {SÍG}*ḫuttulli-* | `קַלַּקְתַּר`; `פַּרְחוּאֵנָה` (TE, DG); `בגדי־בַּרְתָּה` (OA); `ציצת צמר` | PK 9 |
 | {DUG}*ḫaršiyalli-*; {NA₄}*ḫuwaši-*; ALAM | `כד־אגירה`; `מצבה`; `פסל` | PK 140–144 |
-| {KUŠ}*kurša-*; *kurtali-*; *pattar* / *paddan-* | `ילקוט`; `סל`; `הפַּדַּנִי` (AM) | AL 5; 9; 170, TU 9.9 |
+| {KUŠ}*kurša-*; *kurtali-*; *pattar* / *paddan-* | `ילקוט`; `סלסלה`; `סל` | AL 5; 9; 170, TU 9.9 |
 | {GIŠ}*intaluzzi-*; {GIŠ}*ḫaḫḫar(a)-*; NAKTAMMU | `יעה`; `מגרפה`; `מכסה` | AL 13–14 |
 | {SÍG}*ēšri-*; {SÍG}*ašara-* / *ešara-*; *mariḫšiwali-* | `גיזה`; `צמר־אַשַׁרָה` (AM); `מָרִיחְשִׁוַלִי` | AL 93; 173; 233 |
 | *tariyattariya-*, *warduli-*, *ašḫaiul*, *irḫai-*; *weluila-*; *kudur* | `תַּרִיַּתַּרִיַּן`, `וַרְדּוּלִי`, `אַשְׁחַיוּל`, `אִירְחַאי`; `וֶלוּאִילָה`; `קוּדוּר` | AL 238; 290; 278 |
@@ -376,7 +376,7 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | EGIR-*an* KA×U-*i* EME-*i* | `מאחורי הפה (ו)הלשון` | MA1 112 |
 | *kalutiya-* | `עובר מאֵל לאֵל לפי הסדר` (was `לפי הסדר על הָאֵלִים`) | PN 35 |
 | EGIR-*an tiya-* + a rite | `פונה לטפל ב־` | PN 136 |
-| *penna-*, *unna-* of an animal | `נוהג` (both; AS, UH, D10 have `מסיע` for *penna-*: a split for the lead) | BI 92, TU 35.8 |
+| *penna-*, *unna-* of an animal | `נוהג` (both; everywhere since 2026-12-26) | BI 92, TU 35.8 |
 | {DUG}*paḫḫunali-* | `כלי־אש (של חרס)` (bare, "firearm") | TU 4.4 |
 | *lamniya-* + gods + ŠUM-*an* | `נוקבת בשמות הָאֵלִים` | AB 171 |
 | *arḫa kuwakuwark-* | `חותך כליל לחתיכות` | UR 7 |
@@ -500,7 +500,6 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:לבנים)(?![֑-ׇא-ת])` | `babbar\|ḫarg\|ḫarki` | `לְבָנִים` ("bricks") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:נתנו)(?![֑-ׇא-ת])` | `uen\|weni?\b\|wēn` | `נָתַנּוּ` "we gave" ("they gave") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:עגלו)(?![֑-ׇא-ת])` | `amar` | `עֶגְלוֹ` ("they rolled") |
-| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:מסיע\|מסיעים\|מסיעה)(?![֑-ׇא-ת])` | `penn` | animals are `נוהג` ("drives a car") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:פוצה)(?![֑-ׇא-ת])` | `.` | "was compensated" ("opens his mouth") |
 | `אל מעבר(?![֑-ׇא-ת])(?! ל)` | `pariyan` | `אל העבר השני` ("to a passage") |
 | `ישלחו הלאה` | `tarn` | `יְשַׁלְּחוּ` ("send away") |
@@ -515,3 +514,6 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | MA1 65 | ok | `ואותן אל הָאָח משליכה.` |
 | MA1 163 | err | `והזקנה מזה מים על שני אדוני הטקס` |
 | PN 2 | err | `אם אשה על אובניים יושבת` |
+
+## L7. 2026-12-26 harmonization (after Round 15)
+2026-12-26 harmonization (after Round 15): by batch agent H (`../reports/round-15/harmonization-batch-H.md`). Changed line: AL 232 `בְּיָעֶה` (was unvocalized). The splits recorded here for the lead are settled: *penna-* `נהג`, *pattar* `סל`, *kurtali-* / MA.SÁ.AB `סלסלה`, *ambašši-* `אַמְבַּשִּׁי`, *ḫarziyalla-* `לטאה` (HE too), in every Hittite text. The trap for `מסיע` moved to the law file's H6.

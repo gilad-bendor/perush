@@ -30,3 +30,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A 10': `[ … QA-D]U {LÚ.MEŠ}⸢ta-pa-ri-ya⸣-[li-it]`
 **11** `[ … ] {LÚ.MEŠ}[tapariyalit]`
   - A 11': `[ … ] ⸢{LÚ.MEŠ}⸣[ta-pa-ri-ya-li-it]`
+  - ? : `Text bricht ab.`

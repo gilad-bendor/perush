@@ -17,7 +17,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **4** `[ ... -š]anzi`
   - A 4': `[ ... -š]a?-an-zi`
 **5** `nu [ ... ]`
-  - A 4': `nu x1[ ... ]`
+  - A 4': `nu x[ ... ]`
 **6** `[ ... ]INA É ABI[ ... ]`
   - A 5': `[ ... ]⸢I⸣-NA É A-BI[ ... ]`
 **7** `[ ... -z]i UL tarn[a?- ... ]`

@@ -20,7 +20,7 @@ Licence: CC BY-SA 4.0.
 **9** Das weinende Silber ging in sein Haus.
 **10** Das Silber begann, [die] Wo[rte] vor seiner Mutter zu [wie]derholen:
 **11** „Die Kinder, auf welche ich vor dem Tor eingeprügelt habe,
-**12** trotzen mir.1
+**12** trotzen mir.
 
 ## § 3'
 
@@ -36,5 +36,6 @@ Licence: CC BY-SA 4.0.
 
 - § 2' :1: Bei nur normaler Zeichenverteilung ist für dieses Kolon sowohl in A als auch in B nur Platz für etwa 8-10 Zeichen.
 - § 2' :2: -i über Rasur.
+- § 2' :T1: So nach Hoffner, Myths2 1998, 49; vgl. HEG III 334: „halten mir dauernd (böse) Reden“ mit Diskussion der Bedeutung. Text B: „belei]digen?“; vgl. zu dem Wort EHS 482.
 - § 3':3: Hoffner, Fs Otten2 1988, 150 ergänzt: ku-⸢wa-at⸣-[wa-na-aš kat-ta-an], was vom Platz her möglich ist, aber inhaltlich nicht sinnvoll erscheint, weil das Silber hier die Worte des Waisenkindes von oben wiederholt, der Wortlaut also der gleiche sein sollte; oben kann wohl kein kattan mehr eingefügt werden.
 - T1: So nach Hoffner, Myths2 1998, 49; vgl. HEG III 334: „halten mir dauernd (böse) Reden“ mit Diskussion der Bedeutung. Text B: „belei]digen?“; vgl. zu dem Wort EHS 482.

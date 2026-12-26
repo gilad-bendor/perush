@@ -50,7 +50,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 7''
 
-**27** [Elkunirš]a, der Herr des Traumes1, Sohn der dunklen Erde, [ ... ]
+**27** [Elkunirš]a, der Herr des Traumes, Sohn der dunklen Erde, [ ... ]
 **28** [ ... ] war [dem] Ritual[her]rn wegen irgendetwas zornig.
 **29** [ ... ] rief [ ... ]
 
@@ -71,6 +71,7 @@ Licence: CC BY-SA 4.0.
 - § 6'':2: Mouton, Rêves hittites, 2007, 156, liest: BE-E]L?.
 - § 7'':3: Mouton, Rêves hittites, 2007, 156, liest: EN LIBIR. Siehe dort auch Anm. 168.
 - § 7'':4: Vgl. zu einer möglichen Ergänzung Mouton, Rêves hittites, 2007, 156.
+- § 7'':T1: Mouton, Rêves hittites, 2007, 157, übersetzt: „le vieux seigneur“ mit Anm. 168 auf S. 156.
 - § 8'':5: Ergänzung nach Bo 3300 6' (CTH 342.2.4).
 - § 8'':6: Fehlkopie, am Foto ist das Zeichen eindeutig -ša- nicht -ta-.
 - T1: Mouton, Rêves hittites, 2007, 157, übersetzt: „le vieux seigneur“ mit Anm. 168 auf S. 156.

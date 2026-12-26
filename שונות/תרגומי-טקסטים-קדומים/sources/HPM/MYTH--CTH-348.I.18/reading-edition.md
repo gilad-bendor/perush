@@ -11,7 +11,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **1** `[ ... ]-pu[k- ... ]`
   - A 1': `¬¬¬ [ ... ]x-pu-u[k- ... ]`
 **2** `[ ... ]=kan wē[ḫ?- ... ]`
-  - A 2': `[ ... ]x-kán ú-e-e[ḫ?1- ... ]`
+  - A 2': `[ ... ]x-kán ú-e-e[ḫ?- ... ]`
 **3** `[ ... A]NA {MUŠ}ḫed[ammu ... ]`
   - A 3': `[ ... A]-NA {MUŠ}ḫé-d[am-mu ... ]`
 **4** `[ ... ]-ta ann[a- ... ]`

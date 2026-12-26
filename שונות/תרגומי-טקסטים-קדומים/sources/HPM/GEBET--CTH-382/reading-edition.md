@@ -34,7 +34,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 6: `KI-aš-ma ku-iš a-pí-ya kat-ta-an [ ... ]`
 **13** `AN-aš {d}UTU-uš apiya kwiš ANA AN-E šer artat`
   - A Vs. 7: `AN-aš {d}UTU-uš a-pí-ya ku-iš A-NA AN-E še-er ar-ta-at`
-**14** `kinun=aya1 apāš [ ... ]`
+**14** `kinun=aya apāš [ ... ]`
   - A Vs. 7: `ki-nu-na-ya a-pa-a-aš x-[ ... ]`
 **15** `n=aš ANA ŠA {d}10 šāuwarri EGIR-pa lānni kutruwanni artar[i]`
   - A Vs. 8: `na-aš A-NA ŠA {d}10 ša-a-u-wa-ar-ri EGIR-pa la-a-an-ni ku-ut-⸢ru⸣-wa-an-ni ar-ta-r[i]`
@@ -42,7 +42,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 8: `[ ... ] ḫal-zi-ya-u-en`
 **17** `ŠA {d}10 TUKU.TUKU-an peran lāweni`
   - A Vs. 9: `ŠA {d}10 TUKU.TUKU-an pé-ra-an la-a-u-e-ni`
-**18** `nu DINGIR{MEŠ} ANA DINGIR{MEŠ} [ ... ]2`
+**18** `nu DINGIR{MEŠ} ANA DINGIR{MEŠ} [ ... ]`
   - A Vs. 9: `nu DINGIR{MEŠ} A-NA DINGIR{MEŠ} [ ... ]`
 **19** `nu ZI DINGIR-LIM ANA DUMU.LÚ.U19.LU ANA KUR-TI menaḫḫanda takšulāeddu`
   - A Vs. 10: `nu ZI DINGIR-LIM A-NA DUMU.LÚ.U19.LU A-NA KUR-TI me-na-aḫ-ḫa-an-da ⸢ták⸣-šu-la-a-ed-du`
@@ -50,7 +50,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 10: `nu-kán x-[ ... ]`
 **21** `kinuna takšulit IGI{ḪI.A}-it anda au`
   - A Vs. 11: `ki-nu-na ták-šu-li-it IGI{ḪI.A}-it an-da a-ú`
-**22** `{d}UTU-ŠI=(š)maš3 {m}NIR.GÁL EN KUR.KUR{ḪI.A} kāša [ ... ]4 a[rkuwa]r i[yami]`
+**22** `{d}UTU-ŠI=(š)maš {m}NIR.GÁL EN KUR.KUR{ḪI.A} kāša [ ... ] a[rkuwa]r i[yami]`
   - A Vs. 11: `{d}UTU-ŠI-ma-aš {m}NIR.GÁL EN KUR.KUR{ḪI.A} ⸢ka⸣-a-ša [ ... ] a[r-ku-wa?-a]r i-[ya-mi?]`
 **23** `n=at {d}10 EN-YA ištamašdu`
   - A Vs. 12: `na-at {d}10 EN-YA iš-ta-ma-aš-du`
@@ -69,7 +69,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 14: `ki-nu-na {d}A.NUN.NA.KE4 {d}10-an A-NA DINGIR-LIM a-pé-e-da-n[i me-na-a]ḫ-ḫa-an-da ták-šu-la-a-an-⸢du⸣`
 **29** `nu {d}10 KUR-TAM anda takšulit IGI{ḪI.A}-it namma au`
   - A Vs. 15: `nu {d}10 KUR-TAM an-da ták-šu-li-it IGI{ḪI.A}-it nam-ma a-ú`
-**30** `nu=kan ŠÀ KUR-TI āššu takšul aššu[l miy]atar iyatar :tarāwiy[aš5 ... ]6`
+**30** `nu=kan ŠÀ KUR-TI āššu takšul aššu[l miy]atar iyatar :tarāwiy[aš ... ]`
   - A Vs. 15: `nu-kán ŠÀ KUR-TI a-aš-šu ták-šu-ul aš!-šu-u[l mi-y]a-tar i-ya-tar :ta-ra-a-ú-i-y[a-aš ... ] ¬¬¬`
 
 ## § 3
@@ -81,7 +81,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **33** `nu=kan {d}10 EN-YA KUR-TAM anda takš[ulit IGI{ḪI]}.A-it namma au`
   - A Vs. 17: `nu-kán {d}10 EN-YA KUR-TAM an-da ták-š[u-li-it IGI{ḪI]}.⸢A⸣-it nam-ma a-⸢ú⸣`
 **34** `[nu=kan] ŠÀ KUR-TI KI.MIN kišaru`
-  - A Vs. 17: `[nu-kán]7 ⸢ŠÀ KUR-TI KI⸣.MIN ki-ša-ru x ¬¬¬`
+  - A Vs. 17: `[nu-kán] ⸢ŠÀ KUR-TI KI⸣.MIN ki-ša-ru x ¬¬¬`
 
 ## § 4
 
@@ -114,13 +114,13 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **48** `n=at ēššaḫḫi`
   - A Vs. 22: `na-at e-eš-ša-aḫ-ḫi`
 **49** `nu=kan Š[A DINGIR{ME]}Š [kwit š]aklāyaš par[ā UL a]rnuan ḫarmi`
-  - A Vs. 22: `nu-kán Š[A DINGIR{ME]}Š [ku-it š]a-⸢ak⸣-la-a-ya-aš pa-r[a-a Ú-UL a]r-nu-an ḫar-mi8`
+  - A Vs. 22: `nu-kán Š[A DINGIR{ME]}Š [ku-it š]a-⸢ak⸣-la-a-ya-aš pa-r[a-a Ú-UL a]r-nu-an ḫar-mi`
 **50** `{d}10=at EN-YA šakti`
   - A Vs. 23: `{d}⸢10?=at?⸣ EN-YA ša-⸢ak⸣-ti`
 **51** `kwitt=aya šallin {LÚ}ŠU.GI punuškemi`
   - A Vs. 23: `ku-it-ta-ya šal-li-in {LÚ}ŠU.GI pu-nu-uš-ke-mi`
 **52** `nu=kan [1-an š]aklāin EGIR-and[a GIM-an š]ekkanzi`
-  - A Vs. 23: `nu-kán [1-an š]a-⸢ak⸣-la-a-in EGIR-an-d[a GIM-an š]e-ek-kán-zi9`
+  - A Vs. 23: `nu-kán [1-an š]a-⸢ak⸣-la-a-in EGIR-an-d[a GIM-an š]e-ek-kán-zi`
 **53** `n=at memanzi`
   - A Vs. 24: `na-at me-ma-an-zi`
 **54** `n=at ēššaḫḫi=pat`
@@ -129,7 +129,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 24: `ki-nu-na-za ku-it-ma-an KUR-TAM a-še-⸢ša-nu-uš⸣-ke-mi`
 **56** `nu=kan ANA DUMU.LÚ.[U19.LU ... ]-za ḫašatti`
   - A Vs. 24: `nu-kán A-NA ⸢DUMU.LÚ⸣.[U19.LU _ ]-x-za? ḫa-ša-at-ti`
-**57** `A.ŠÀ A.GÀR=ma=kan10 GEŠTIN miyatar neyari`
+**57** `A.ŠÀ A.GÀR=ma=kan GEŠTIN miyatar neyari`
   - A Vs. 25: `⸢A.ŠÀ⸣ A.GÀR-ma-kán GEŠTIN mi-ya-tar ne-ya-ri`
 **58** `nu kwitman KUR-TAM annalli EGIR-pa tiyazi`
   - A Vs. 25: `nu ku-it-ma-an KUR-TAM an-na-al-li EGIR-pa ti-ya-zi`
@@ -281,7 +281,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 11'
 
 **122** `mān=z(a) ḪUL-za=ma MUŠEN-az {LÚ}MUŠEN.DÙ-it <<našma>> ŠA GIDIM kwiški NINDA-an [ ... ]`
-  - A Rs. 9': `⸢ma-a⸣-an-za!11 ⸢ḪUL⸣-za-ma MUŠEN-⸢az⸣ {LÚ}MUŠEN.DÙ-it <<na-aš-ma>> ŠA GIDIM ku-iš-ki NINDA-an [ ... ]`
+  - A Rs. 9': `⸢ma-a⸣-an-za! ⸢ḪUL⸣-za-ma MUŠEN-⸢az⸣ {LÚ}MUŠEN.DÙ-it <<na-aš-ma>> ŠA GIDIM ku-iš-ki NINDA-an [ ... ]`
 **123** `kinun=ma kāša apūn MUŠEN yēr`
   - A Rs. 10': `⸢ki⸣-nu-⸢un-ma⸣ ka-a-ša a-pu-u-un MUŠEN i-e-er`
 **124** `n=an arḫa lāer`
@@ -305,7 +305,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. 14': `na-at [ ... ]`
 **132** `anzaš=ma=nnaš DUMU.LÚ.U19.LU kwit`
   - A Rs. 15': `an-za-aš-⸢ma-an⸣-na-aš DUMU.LÚ.U19.LU ku-it`
-**133** `nu šekkweni kwe INIM{MEŠ}12`
+**133** `nu šekkweni kwe INIM{MEŠ}`
   - A Rs. 15': `nu še-ek-ku-e-ni ku-e INIM{MEŠ}`
 **134** `KAxU-az=na[š wet]`
   - A Rs. 15': `KAxU-az-na-a[š ú-et]`
@@ -322,7 +322,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **140** `n=at lāttaru`
   - A Rs. 18 ': `⸢na-at⸣ la-a-at-ta-ru`
 **141** `nu=kan {d}10 EN-YA KUR {URU}kummanni ašawīt IGI[{ḪI.A}-it] auš-[ ... ]`
-  - A Rs. 18': `nu-kán {d}10 EN-YA KUR {URU}kum-ma-an-ni a-ša-u-i-it IGI[{ḪI.A}-it] a-uš?-x13`
+  - A Rs. 18': `nu-kán {d}10 EN-YA KUR {URU}kum-ma-an-ni a-ša-u-i-it IGI[{ḪI.A}-it] a-uš?-x`
 **142** `{d}10=naš aššuli annaš {UZU}UBUR maḫḫan šunnaziante[š ... ]`
   - A Rs. 19': `{d}10-na-aš aš-šu-li an-na-aš {UZU}UBUR ma-aḫ-ḫa-an ⸢šu⸣-un-na-zi-an-te-[eš ... ]`
 **143** `išpiyanteš=ma=nnaš ANA ME KAṢI maḫḫan`
@@ -350,3 +350,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. 25': `QA-TI`
 **153** `ŠU {m}lūrma {LÚ}AZU TUR GÁB.[ZU.ZU ... ] DUMU {m}aki-{d}10-up`
   - A Rs. 26': `ŠU {m}lu?-u-ur-ma {LÚ}AZU TUR ⸢GÁB.⸣[ZU.ZU ... ] DUMU {m}a-ki-{d}10-up`
+  - ? : `Text endet.`

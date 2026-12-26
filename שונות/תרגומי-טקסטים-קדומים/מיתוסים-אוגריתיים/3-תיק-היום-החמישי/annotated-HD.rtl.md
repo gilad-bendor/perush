@@ -132,7 +132,7 @@
 - **פירוק:** `MÁŠ.TUR=ma` – "kid" + =ma ("ואילו גדיים"); `SILA4=ya` – SILA₄ "lamb" + =ya ("וטלאים"); `kwin` – kui- "which", acc. ("אשר"); `peškanz]i` – ("נותנים").
 
 ### 2:14
-`nu=ššan3 kappuwauwar=pat UL`
+`nu=ššan kappuwauwar=pat UL`
 > אין להם אפילו מספר.
 - **פירוק:** `nu=ššan` – ("ו־", not rendered); `kappuwauwar=pat` – kappuwauwar "counting" + =pat "even" ("אפילו מספר"); `UL` – "not" ("אין").
 - **הקבלה:** [equivalent] `זֶה הַיָּם גָּדוֹל וּרְחַב יָדָיִם:  שָׁם-רֶמֶשׂ וְאֵין מִסְפָּר` (תהלים קד:כה) – "אין מספר": במזמור אלה יצורי הים עצמם, שאין לספור אותם; כאן אלה הגדיים והטלאים שהנחש האחד אוכל.
@@ -146,8 +146,8 @@
 
 ### 2:16
 `[ ... id]ālamūš? ḫarziyaluš BIL.ZA.ZA{ḪI.A} [ ... ]`
-> […] השבלולים? [ה]רעים וצפרדעים […]
-- **פירוק:** `id]ālamūš?` – idalu- "evil", acc. pl.? ("[ה]רעים"); `ḫarziyaluš` – ḫarziyala- "snail?" (HPM), acc. pl. ("השבלולים?"); `BIL.ZA.ZA{ḪI.A}` – "frogs" ("צפרדעים").
+> […] הלטאות? [ה]רעות וצפרדעים […]
+- **פירוק:** `id]ālamūš?` – idalu- "evil", acc. pl.? ("[ה]רעות"); `ḫarziyaluš` – ḫarziyala- "lizard?" (HPM: "snail"), acc. pl. ("הלטאות?"); `BIL.ZA.ZA{ḪI.A}` – "frogs" ("צפרדעים").
 
 ### 2:17
 `[ ... ] parā {GIŠ}MEŠEDDU mān [ ... ]-kezzi`
@@ -223,14 +223,14 @@
 - **פירוק:** `n=aš` – nu + =aš "he" ("והוא"); `GU4-aš ANŠE-ašš=a iwar` – "like an ox and a donkey" ("כשור וכחמור"); `šupparianza` – šuppariya- "sleep", ptcp. ("יָשֵׁן": vocalized, or it reads "an old donkey"; 2026-12-23).
 
 ### 4:16
-`[ ... UL?4] kwitki kanišzi`
+`[ ... UL?] kwitki kanišzi`
 > [לא?] מכיר בדבר.
 - **פירוק:** `[UL?]` – restored ("[לא?]"); `kwitki` – "anything" ("בדבר"); `kanišzi` – kanešš- "recognize, notice", pres. 3sg ("מכיר": *kanešš-* as ZA 2.12–13 (consistency pass, 2026-10-31)).
 
 ### 4:17
 `nu=za BIL.ZA.ZA ḫarziyalušš=a GU7-ezzi`
-> ואוכל צפרדעים ושבלולים?.
-- **פירוק:** `nu=za` – ("ו־"); `BIL.ZA.ZA` – "frog" ("צפרדעים"); `ḫarziyalušš=a` – ḫarziyala- "snail?" (HPM; as 2:16) + =a ("ושבלולים?"); `GU7-ezzi` – GU₇ (*ed-*) "eat", pres. 3sg ("ואוכל").
+> ואוכל צפרדעים ולטאות?.
+- **פירוק:** `nu=za` – ("ו־"); `BIL.ZA.ZA` – "frog" ("צפרדעים"); `ḫarziyalušš=a` – ḫarziyala- "lizard?" (as 2:16) + =a ("ולטאות?"); `GU7-ezzi` – GU₇ (*ed-*) "eat", pres. 3sg ("ואוכל").
 
 ### 4:18
 `[{d}IŠTAR-i]š ANA {MUŠ}ḫedammu memiškiuwan daiš`

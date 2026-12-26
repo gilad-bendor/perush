@@ -126,7 +126,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 19'''
 
-**67** [Then] he drinks [the goddess Mez]zulla1.
+**67** [Then] he drinks [the goddess Mez]zulla.
 **68** [The cupbearer] brings [two s]weet [loaves].
 **69** He breaks them
 **70** [and] puts [them further onto the ta]ble.

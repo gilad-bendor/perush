@@ -33,7 +33,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 3'
 
 **10** `{d}kumarbi=za PĀNI ZI-ŠU mem[iškiuwan dāiš]`
-  - A 10': `{d}ku-mar-bí-za1 PA-NI ZI-ŠU me-m[i-iš-ki-u-wa-an ... ]`
+  - A 10': `{d}ku-mar-bí-za PA-NI ZI-ŠU me-m[i-iš-ki-u-wa-an ... ]`
 **11** `ūk {d}kumarbin DUMU {d}A[NIM? ... ]`
   - A 11': `ú-uk (Rasur) {d}ku-mar-bí-in DUMU {d}⸢A⸣-[NIM? ... ]`
 **12** `ANA {d}ammezzadu=ma=mu ḫa-[ ... ]`

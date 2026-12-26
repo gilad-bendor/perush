@@ -58,7 +58,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 7''
 
-**35** They burn [a d]rum and a wo[oden object1 in th]at place
+**35** They burn [a d]rum and a wo[oden object in th]at place
 **36** And they take [up the ash]es.
 **37** Wh[ere the head]s of oxen (and) [hea]ds of horses [were b]urnt
 **38** they pou[r th]em [there].
@@ -70,7 +70,7 @@ Licence: CC BY-SA 4.0.
 **41** And the ox[en] which (have been) harnessed,
 **42** they sla[ugh]ter them.
 **43** The cooks take them.
-**44** The horns of silver and the lunula?2 which they take out,
+**44** The horns of silver and the lunula? which they take out,
 **45** they put the lunula? of bronze into the mausoleum.
 **46** And they carry out the arrow and the quiver.
 **47** [ … they] …
@@ -92,7 +92,7 @@ Licence: CC BY-SA 4.0.
 ## § 11''''
 
 **56** 'Let no one <withdraw> the thresher from him
-**57** and let no one legally sue (his right to it).3
+**57** and let no one legally sue (his right to it).
 **58** [ … to] … no one'.
 **59** They take off the [ima]ge from the sitting chariot.
 **60** And they bring it to the tent.

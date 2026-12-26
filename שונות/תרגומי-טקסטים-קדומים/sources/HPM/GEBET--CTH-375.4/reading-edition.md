@@ -10,6 +10,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **1** `[ …]`
   - A Vs. I x+1: `[ … ]-x`
+  - ? : `Lücke von drei Zeilen in Exemplar A.`
 **2** `[ … ]-aš`
   - A Vs. I 4'': `[ … ]-x-aš`
 **3** `[ … ]`
@@ -19,6 +20,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **4** `[ … -z]i`
   - A Vs. I 6'': `[ … -z]i?`
+  - ? : `Lücke von drei Zeilen in Exemplar A.`
 **5** `[ … -z]i`
   - A Vs. I 10''': `[ … -z]i`
 **6** `[ … ]-ya`
@@ -75,7 +77,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **21** `nu=nnaš apāš DINGIR-LIM apā-[ … ]`
   - A Vs. II 16: `nu-un-na-aš a-pa-a-aš DINGIR-LIM a-pa-⸢a⸣-[ … ]`
 **22** `IŠTU {LÚ}ENSI Ù IŠTU [ … ] tiyauni`
-  - A Vs. II 17: `IŠ-TU {LÚ}ENSI1 Ù IŠ-TU [ … ] ti-ya-u-ni`
+  - A Vs. II 17: `IŠ-TU {LÚ}ENSI Ù IŠ-TU [ … ] ti-ya-u-ni`
 **23** `n=at SIG-aḫḫuni`
   - A Vs. II 18: `na-at SIG-aḫ-ḫu-ni ¬¬¬`
 
@@ -95,13 +97,13 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **27** `nu-[ … ] lin-[ … ]`
   - A Rs. III 1': `nu-x [ … ] ⸢li?-in?⸣-x-[ … ]`
-  - B Rs. IV 1': `[ … ]-⸢ḫa?⸣-x-[ ... ]2`
+  - B Rs. IV 1': `[ … ]-⸢ḫa?⸣-x-[ ... ]`
 **28** `n=a[t]-[ … ] EGIR-pa ape[l … ]`
   - A Rs. III 2': `na-a[t]-x [ _ _ ] EGIR-pa a-p[é]-e[l? … ]`
-  - B Rs. IV 2': `[ … ]x-i GÉŠ[PU? … ]3`
+  - B Rs. IV 2': `[ … ]x-i GÉŠ[PU? … ]`
 **29** `nu=z(a) GÉŠPU-an ḫaštay=a K[UR … ] walḫanniškanzi`
   - A Rs. III 3': `nu-za ⸢GÉŠPU⸣-an ḫa-aš-ta-ya K[UR? … ] wa-al-ḫa-an-ni-iš-kán-zi`
-  - B Rs. IV 3': `[ _ _ ]-x KUR {URU}ḫa-a[t-ti … ]4`
+  - B Rs. IV 3': `[ _ _ ]-x KUR {URU}ḫa-a[t-ti … ]`
 **30** `n=at šaruwē[r]`
   - A Rs. III 4': `n[a-at … ] ¬¬¬`
   - B Rs. IV 4': `[n]a-at ša-ru-u-⸢e⸣-[er] ¬¬¬`
@@ -117,6 +119,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **32** `{URU}kammamaš URU-aš ḫūmanz[(a) … ] {m}šunāiliš piggappelu-[ … ] {m}tep-[ … -a]š pikuduštenaḫ {m}temitti [ … ] {m}paziziš pitūntūna-[ … ]`
   - A Rs. III 7': `{URU}ka-am-ma-ma-aš URU-aš ḫu-u-ma-an-z[a … ] ⸢{m}⸣šu-na-a-i-li-iš pí-ig-ga-ap-pé-lu-[ … ] pí-ku-du-uš-te-na-aḫ {m}te-mi-it-ti [ … ] ⸢{m}⸣pa-zi-zi-iš pí-tu-u-un-tu-u-na-x-[ … ] ¬¬¬`
   - B Rs. IV 8': `{URU}ka-a-am-ma-m[a UR]U-aš ⸢ḫu-u⸣-[ma-an-za … ] {m}šu-na-i-⸢li⸣-i[š pí-i]g-ga-pé-e-l[u … ] {m}te-ep-x-[ _ _ _-a]š pí-ku-du-uš-t[e-na-aḫ … ] [ _ ] x x [ … p]í-in-tu-u[n-tu-na … ] ¬¬¬`
+  - ? : `Rückseite III in Exemplar A bricht ab.`
 
 ## § 15''''''
 
@@ -137,8 +140,10 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **36** `[ … ]`
   - B Rs. IV 18': `[ … ] x [ … ]`
+  - ? : `Rückseite IV in Exemplar B bricht ab.`
 
 ## § 19'''''''
 
 **37** `[ … -z]i`
   - A Rs. IV 1': `[ … -z]i`
+  - ? : `Rückseite IV in Exemplar A bricht ab.`

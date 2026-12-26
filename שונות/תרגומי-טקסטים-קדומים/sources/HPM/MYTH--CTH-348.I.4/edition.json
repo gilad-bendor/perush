@@ -162,7 +162,7 @@
 [
 "A",
 "Rs. IV 3'",
-"[ne-pí]-ši-za-kán al-p[u]1-uš [ ... ]x-uš"
+"[ne-pí]-ši-za-kán al-p[u]-uš [ ... ]x-uš"
 ],
 [
 "B",
@@ -191,7 +191,7 @@
 "[ ... ] [ ... ]x-ḫu-ni x[ ... ]"
 ]
 ],
-"tr": "[ ... ] machte [ ... ] aus den [schwe]ren Wassern1 [ ... ]",
+"tr": "[ ... ] machte [ ... ] aus den [schwe]ren Wassern [ ... ]",
 "trlang": "DE"
 },
 {
@@ -209,10 +209,10 @@
 [
 "B",
 "3",
-"[ ... ]x2 ma-la-a-et"
+"[ ... ]x ma-la-a-et"
 ]
 ],
-"tr": "A[ls Ištar], die Königin von Ninive, [ ... ] zustimmte,2",
+"tr": "A[ls Ištar], die Königin von Ninive, [ ... ] zustimmte,",
 "trlang": "DE"
 },
 {
@@ -225,7 +225,7 @@
 [
 "A",
 "Rs. IV 6'",
-"[ ... a-aš-ši-ya]-tar {GIŠ}ša-ḫi-in {GI[}Špár-nu-ul-l]i-in-na3 da-aš-ša-u-aš A{ḪI.A}-na-aš [ ... ]"
+"[ ... a-aš-ši-ya]-tar {GIŠ}ša-ḫi-in {GI[}Špár-nu-ul-l]i-in-na da-aš-ša-u-aš A{ḪI.A}-na-aš [ ... ]"
 ],
 [
 "B",
@@ -233,7 +233,7 @@
 "nu-⸢kán a-aš-ši-ya⸣-[tar ... ] [ ... ] šu-un-ni!-ya-at"
 ]
 ],
-"tr": "schüttete sie die Liebe3, das šaḫi-Holz und das [parnull]i-Holz in die schweren Wasser.4",
+"tr": "schüttete sie die Liebe, das šaḫi-Holz und das [parnull]i-Holz in die schweren Wasser.",
 "trlang": "DE"
 },
 {
@@ -254,7 +254,7 @@
 "nu-kán A{ḪI.A}-aš an-d[a ... ] [wa-a]r-ši-i-et"
 ]
 ],
-"tr": "In den Wassern wischte sie die Liebe, das š[aḫi]-Holz und das parnulli-Holz ab.5",
+"tr": "In den Wassern wischte sie die Liebe, das š[aḫi]-Holz und das parnulli-Holz ab.",
 "trlang": "DE"
 },
 {
@@ -275,7 +275,7 @@
 "nu GIM-an {MUŠ}ḫé-dam-mu-⸢uš wa?⸣-[ar-šu-la-an ... ] te-eš-ḫa-aš e-ep-ta"
 ]
 ],
-"tr": "Als Ḫedammu den Duft6, (nämlich) das Bier, gekostet hatte,7",
+"tr": "Als Ḫedammu den Duft, (nämlich) das Bier, gekostet hatte,",
 "trlang": "DE"
 },
 {
@@ -296,7 +296,7 @@
 "[nu-ká]n A-NA {MUŠ}ḫé-dam-mu UR.SAG-li ZI{ḪI.A}-Š[U ... ]"
 ]
 ],
-"tr": "ergriff ein [süßer] Traum des mächtigen Ḫedammu Seele.8",
+"tr": "ergriff ein [süßer] Traum des mächtigen Ḫedammu Seele.",
 "trlang": "DE"
 },
 {
@@ -317,14 +317,14 @@
 "[ ... ] GU4-aš ANŠE-aš-ša ⸢i-wa⸣-ar šu-up-pa-ri-an-za x[ ... ]"
 ]
 ],
-"tr": "Nach Art der Rinder und Pferde schlafend [ ... ].9",
+"tr": "Nach Art der Rinder und Pferde schlafend [ ... ].",
 "trlang": "DE"
 },
 {
 "n": "16",
 "sec": "§ 3''",
 "hl": "",
-"master": "[ ... UL?4] kwitki kanišzi",
+"master": "[ ... UL?] kwitki kanišzi",
 "words": [],
 "mss": [
 [
@@ -359,7 +359,7 @@
 "n[u]-za BIL.ZA.ZA ḫar-zi-y[a-lu-uš-ša ... ] ¬¬¬"
 ]
 ],
-"tr": "und isst die Frösche und Schnecken?10.",
+"tr": "und isst die Frösche und Schnecken?.",
 "trlang": "DE"
 },
 {
@@ -414,7 +414,7 @@
 [
 "A",
 "Rs. IV 11'",
-"[ ... ] ⸢da⸣-[aš-ša-u-az] ⸢A⸣[{Ḫ]}I.A!5-na-za [ ... t]ar-ra-u-aš-ša ták-ša-[a]n? iš!?-tar6-na e-ḫu"
+"[ ... ] ⸢da⸣-[aš-ša-u-az] ⸢A⸣[{Ḫ]}I.A!-na-za [ ... t]ar-ra-u-aš-ša ták-ša-[a]n? iš!?-tar-na e-ḫu"
 ],
 [
 "B",
@@ -422,7 +422,7 @@
 "⸢nu-kán da⸣-aš-ša-u-a[z ... ] [ ... ]x x[ ... ]"
 ]
 ],
-"tr": "Komm in der Mitte zwischen [ ... ] und den [M]ächtigen au[s] den schwere[n Wass]ern herbei!“11",
+"tr": "Komm in der Mitte zwischen [ ... ] und den [M]ächtigen au[s] den schwere[n Wass]ern herbei!“",
 "trlang": "DE"
 },
 {
@@ -464,7 +464,7 @@
 "[ ...]x pé-e-da-an ták-na-za šal-la-an-na-i"
 ]
 ],
-"tr": "Er zieht einen [ ... ] Ort aus der Erde.12",
+"tr": "Er zieht einen [ ... ] Ort aus der Erde.",
 "trlang": "DE"
 },
 {
@@ -496,7 +496,7 @@
 "{MUŠ}ḫé-dam-mu-uš [ ... ]"
 ]
 ],
-"tr": "Ḫedammu [ ... ]13",
+"tr": "Ḫedammu [ ... ]",
 "trlang": "DE"
 },
 {
@@ -528,7 +528,7 @@
 "nu LÚ-na-ta[r ... ] [ ... ]x x{ḪI.A} ar-ma-aḫ-ḫi-iš-⸢ke⸣-ez-zi"
 ]
 ],
-"tr": "und die Mannheit schwängert [ ... ]14",
+"tr": "und die Mannheit schwängert [ ... ]",
 "trlang": "DE"
 },
 {
@@ -576,7 +576,7 @@
 "{UZU}šar-ḫu-wa-an-ti-it-ma 70 URU{DIDLI.ḪI.A}[ ... ]"
 ]
 ],
-"tr": "Mit dem Bauch aber [ ... ] siebzig Städte [ ... ]15",
+"tr": "Mit dem Bauch aber [ ... ] siebzig Städte [ ... ]",
 "trlang": "DE"
 },
 {
@@ -589,10 +589,10 @@
 [
 "A",
 "Rs. IV 18'",
-"[ ... ] I-NA IGI-x7-ya{ḪI.A}-za ar-ḫa ir-ḫa-a-it-ta-a[t]"
+"[ ... ] I-NA IGI-x-ya{ḪI.A}-za ar-ḫa ir-ḫa-a-it-ta-a[t]"
 ]
 ],
-"tr": "[ ... ] machte die Runde16.",
+"tr": "[ ... ] machte die Runde.",
 "trlang": "DE"
 },
 {
@@ -640,7 +640,7 @@
 "[ ... -ká]n pa-aš-šu-u-i wa-al-aḫ-ta-[a]t"
 ]
 ],
-"tr": "[ ... ] wurde auf den Felsen?17 geschlagen.18",
+"tr": "[ ... ] wurde auf den Felsen? geschlagen.",
 "trlang": "DE"
 },
 {
@@ -688,7 +688,7 @@
 "[ ... a-a]r-aš {d}IŠTAR-⸢iš⸣"
 ]
 ],
-"tr": "Sie [gel]angte [ ... ], die Ištar.19",
+"tr": "Sie [gel]angte [ ... ], die Ištar.",
 "trlang": "DE"
 },
 {
@@ -752,7 +752,7 @@
 "[ ...? ] [ ... ] ar-ḫa ḫa-da-an-x[ ... ] ú-et ¬¬¬"
 ]
 ],
-"tr": "[ ... ] kam [ ... ] weg [ ... ]20",
+"tr": "[ ... ] kam [ ... ] weg [ ... ]",
 "trlang": "DE"
 },
 {
@@ -910,9 +910,29 @@
 "§ 3'':2": "Siegelová, StBoT 14, 1971, 58: -r]a(?). Nach Kollation am Foto ist das gut möglich.",
 "§ 3'':3": "Zeichen über Rasur.",
 "§ 3'':4": "Nach Siegelová, StBoT 14, 1971, 58.",
+"§ 3'':T1": "Vgl. HEG III, 260 mit Hinweis auf Siegelová, StBoT 14, 1971, 60f., dass damit die unergründlichen Tiefen des Meeres gemeint seien.",
+"§ 3'':T2": "Vgl. Hoffner, Myths2 1998, 55: „When [Sauska], Queen of Nineveh, had approved [the ...],“. Pecchioli Daddi – Polvani 1990, 142: „Quando IŠTAR, la regina di Ninive, fu d'accordo,...“.",
+"§ 3'':T3": "Vgl. dazu Pecchioli Daddi – Polvani 1990, 141 Anm. 8.",
+"§ 3'':T4": "Vgl. HEG II, 1168; ebenso Pecchioli Daddi – Polvani 1990, 142; Hoffner, Myths2 1998, 55.",
+"§ 3'':T5": "Hoffner, Myths2 1998, 55: „smelled(?)“.",
+"§ 3'':T6": "Zu waršula- „Duft“ siehe zuletzt Kloekhorst, Etymological Dictionary 2008, 975-978.",
+"§ 3'':T7": "Eventuell liegt ein mit waršuli ekuzi „er schnuppert“ vergleichbarer idiomatischer Ausdruck vor; vgl. die Übersetzungen von Hoffner, Myths2 1998, 55: „Now when Hedammu had tasted the aroma, namely, the beer, ...“; Pecchioli Daddi – Polvani 1990, 142: „appena Hedammu inghiottì una sola [goc]cia di birra, ...“.",
+"§ 3'':T8": "Wörtl.: „dem Ḫedammu seine Seele“. Vgl. Hoffner, Myths2 1998, 55: „...[sweet] sleep overcame the mind of the valient Hedammu.“; Pecchioli Daddi – Polvani 1990, 142: „.... (IŠTAR) prese al forte Hedammu il suo animo, i [dolci] sonni ...“.",
+"§ 3'':T9": "Nach Mouton, Rêves 2007, 11f. bezeichnet šuppariya- häufiger„schlafen“ als „träumen“.",
+"§ 3'':T10": "Vgl. Haas, Materia Magica 2003, 473f.: „Echse?, Molch?, Salamander?“ und hier die Anmerkung zu KUB 8.67 Kolon 16 (CTH 348.2).",
 "§ 4'':5": "Nach Kollation am Original kein -za wie in der Autographie, sondern ein leicht verschriebenes A.",
 "§ 4'':6": "ták-ša-[a]n? iš!?-tar- über Rasur.",
 "§ 4'':7": "Nach Kollation am Foto wahrscheinlich Rasur.",
+"§ 4'':T11": "Siehe die vergleichbare Konstruktion von takšan (ohne ištarna) in KBo 3.46 Vs. 13'f. und ihre Deutung bei Neu, IBS V 23, 15. Anders HEG III, 237: „und komm halbwegs auf der Mitte des t. (o.ä.)“; Hoffner, Myths2 1998, 55: „[Come(?)] from the strong waters. Come through the midst of [ ... ]“; Pecchioli Daddi – Polvani 1990, 142: „e dalle impetuose [acqu]e, con forza vieni nel mezzo!“.",
+"§ 4'':T12": "Vgl. dazu CHD Š, 85b.",
+"§ 4'':T13": "Vgl. zu einer möglichen Ergänzung Hoffner, Myths2 1998, 55: „Hedammu [sees(?) the beautiful goddess], ...“",
+"§ 4'':T14": "Nach Hoffner, Myths2 1998, 55. Anders CHD Š, 253b: „His manhood [ ... ]. He repeatedly starts to impregnate [ ...-]s.“",
+"§ 4'':T15": "Vgl. CHD Š, 253b.",
+"§ 4'':T16": "Vgl. HED 1, 131: „is finished“.",
+"§ 5'':T17": "Vgl. zu den möglichen Bedeutungen CHD P, 211f.",
+"§ 5'':T18": "Vgl. Hoffner, Myths2 1998, 55, zu einer anderen Kolon-Aufteilung.",
+"§ 5'':T19": "Anders Siegelová, StBoT 14, 1971, 61: „... wurde auf dem Felsen geschlagen. Istar, die Königin von Ninive, gelangte in zwei[ ... zu Heda]mmu herab und geht ihm voran. Istar, [die Königin von] Ninive, [ ... ge]langte Istar und hinter ihr Hedammu wie ... schr[ecklich(?) ... ] ... gießt aus und sie am Boden fruchtbare Flut[en ... auslö]sen.“",
+"§ 5'':T20": "Vgl. zu einer möglichen Ergänzung Hoffner, Myths2 1998, 55: „He came out onto the dry land [ ... ].“",
 "T1": "Vgl. HEG III, 260 mit Hinweis auf Siegelová, StBoT 14, 1971, 60f., dass damit die unergründlichen Tiefen des Meeres gemeint seien.",
 "T2": "Vgl. Hoffner, Myths2 1998, 55: „When [Sauska], Queen of Nineveh, had approved [the ...],“. Pecchioli Daddi – Polvani 1990, 142: „Quando IŠTAR, la regina di Ninive, fu d'accordo,...“.",
 "T3": "Vgl. dazu Pecchioli Daddi – Polvani 1990, 141 Anm. 8.",

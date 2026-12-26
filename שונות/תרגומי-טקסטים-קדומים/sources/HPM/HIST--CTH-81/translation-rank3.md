@@ -6,161 +6,161 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** Folgendermaßen (spricht) Tabarna1 Ḫattušili2, der Großkönig, König des Landes Ḫatti, Sohn des Muršili, des Großkönigs, Königs des Landes Ḫatti, Enkel des Šuppiluliuma, des Großkönigs, Königs des Landes Ḫatti, Nachfahr des Ḫattušili, des Königs von Kuššar
+**1** Folgendermaßen (spricht) Tabarna Ḫattušili, der Großkönig, König des Landes Ḫatti, Sohn des Muršili, des Großkönigs, Königs des Landes Ḫatti, Enkel des Šuppiluliuma, des Großkönigs, Königs des Landes Ḫatti, Nachfahr des Ḫattušili, des Königs von Kuššar
 
 ## § 2
 
-**2** Von der Ištar para ḫandandatar3 will ich berichten,
+**2** Von der Ištar para ḫandandatar will ich berichten,
 **3** Und jeder Mensch soll es hören!
-**4** In Zukunft4 soll meiner Majestät Sohn, Enkel (und die) Nachkommenschaft meiner Majestät unter den Göttern (besonders) gegenüber Ištar ehrfürchtig sein.
+**4** In Zukunft soll meiner Majestät Sohn, Enkel (und die) Nachkommenschaft meiner Majestät unter den Göttern (besonders) gegenüber Ištar ehrfürchtig sein.
 
 ## § 3
 
 **5** Mein Vater Muršili zeugte uns vier Kinder: Ḫalpašulupi, Muwatalli, Ḫattušili, Massanuzzi, eine Tochter,
-**6** und unter allen den obengenannten war ich das jüngste Kind5.
+**6** und unter allen den obengenannten war ich das jüngste Kind.
 **7** Solange ich noch ein Knabe war,
-**8** war ich „derjenige der Zügel“6.
+**8** war ich „derjenige der Zügel“.
 **9** Ištar, meine Herrin, schickte zu Muršili, meinem Vater, im Traum den Muwatalli, meinen Bruder (mit den Worten:)
 **10** „Für Ḫattušili (sind) die Jahren (nur noch) kurz;
-**11** er wird nicht lange leben (wörtl. er ist nicht des Lebens)7.
-**12** So weih8 ihn mir.
+**11** er wird nicht lange leben (wörtl. er ist nicht des Lebens).
+**12** So weih ihn mir.
 **13** Er soll mir Priester sein.
 **14** Und er (wird) am Leben (wörtl. lebendig) (bleiben)".
-**15** Da nahm mich, den Knaben9, mein Vater auf
-**16** und mich weihte (er) der Gottheit zum Dienst10.
+**15** Da nahm mich, den Knaben, mein Vater auf
+**16** und mich weihte (er) der Gottheit zum Dienst.
 **17** Und der Gottheit, als Priester, brachte (ich) Opfer.
-**18** In der Hand von Ištar, meiner Herrin, sah11 ich Wohlergehen,
+**18** In der Hand von Ištar, meiner Herrin, sah ich Wohlergehen,
 **19** und Ištar, meiner Herrin, nahm mich bei der Hand.
-**20** Und sie wurde meine (wörtl. mir) göttliche Führerin12.
+**20** Und sie wurde meine (wörtl. mir) göttliche Führerin.
 
 ## § 4
 
 **21** Als aber mein Vater Muršili starb (wörtl. Gott wurde),
 **22** setzte sich mein Bruder Muwatalli auf den Thron seines Vater;
-**23** ich aber wurde Heeres-Kommandant vor meinem Bruder13,
+**23** ich aber wurde Heeres-Kommandant vor meinem Bruder,
 **24** und mein Bruder setzte mich in die Würde eines Chefs der Garde ein,
 **25** auch gab er mir das Obere Land zur Verwaltung,
-**26** und das Obere Land regierte14 ich.
-**27** Vor15 mir aber hatte es Armatarḫunta, der Sohn von Zida, lange verwaltet.
+**26** und das Obere Land regierte ich.
+**27** Vor mir aber hatte es Armatarḫunta, der Sohn von Zida, lange verwaltet.
 **7** Solange ich noch ein Knabe war,
-**28** Da Ištar, meine Herrin, mir gewogen war16,
-**29** hielt17 mein Bruder Muwatalli mich gut18 .
-**30** Als19 da die Leute die Gewogenheit der Ištar, meiner Herrin, und meines Bruders Gunst mir gegenüber sahen,
+**28** Da Ištar, meine Herrin, mir gewogen war,
+**29** hielt mein Bruder Muwatalli mich gut .
+**30** Als da die Leute die Gewogenheit der Ištar, meiner Herrin, und meines Bruders Gunst mir gegenüber sahen,
 **31** da beneideten sie mich.
-**32** Armatarḫunta, der Sohn von Zida, und dann auch andere Leute begannen mir ScHW2ierigkeiten zu machen20,
+**32** Armatarḫunta, der Sohn von Zida, und dann auch andere Leute begannen mir ScHW2ierigkeiten zu machen,
 **33** und sie wollten mir übel.
-**34** Für mich stand es ungünstig21,
-**35** und mein Bruder Muwatalli zitierte mich zum 'Rade'22.
+**34** Für mich stand es ungünstig,
+**35** und mein Bruder Muwatalli zitierte mich zum 'Rade'.
 **36** Ištar, aber, meine Herrin, erschien mir im Traum
-**37** und sagte mir durch den Traum23 dieses:
-**38** „Einer Gottheit vertraue ich dich an24.
+**37** und sagte mir durch den Traum dieses:
+**38** „Einer Gottheit vertraue ich dich an.
 **39** So fürchte dich nicht!“
-**40** Dank der Gottheit25 wurde ich unschuldig gefunden26.
+**40** Dank der Gottheit wurde ich unschuldig gefunden.
 **41** Da die Gottheit, meine Herrin, mich an der Hand hielt,
-**42** überließ27 sie mich einer übelgesinnten Gottheit, einem übelgesinnten Gericht niemals28.
-**43** Sie ließ auch niemals die Waffe eines Feindes über mich kreisen29,
-**44** Ištar, meine Herrin, nahm mich aus allem diesem30 an sich.
+**42** überließ sie mich einer übelgesinnten Gottheit, einem übelgesinnten Gericht niemals.
+**43** Sie ließ auch niemals die Waffe eines Feindes über mich kreisen,
+**44** Ištar, meine Herrin, nahm mich aus allem diesem an sich.
 **45** Wenn mich Krankheit irgendwann befiel,
-**46** sah ich dabei eben als Kranker das gerechte Walten der Gottheit für mich/über mir31.
+**46** sah ich dabei eben als Kranker das gerechte Walten der Gottheit für mich/über mir.
 **47** Die Gottheit, meine Herrin, hielt mich in jeder Situation an der Hand.
-**48** Da ich ein recht geleiteter Mann war32
+**48** Da ich ein recht geleiteter Mann war
 **49** und da ich vor Göttern in rechter Haltung wandelte,
-**50** tat ich niemals eine böse Sache nach Art der Menschen33.
+**50** tat ich niemals eine böse Sache nach Art der Menschen.
 **51** (Du) Gottheit, meine Herrin, nahmst mich ständig aus allem und jedem (heraus);
 **52** war (es) nicht (so)?
-**53** Und über mich ging die Gottheit, meine Herrin, niemals in beängstigender34 Zeit (hinweg);
-**54** meinem35 Feind lieferte sie mich niemals aus,
+**53** Und über mich ging die Gottheit, meine Herrin, niemals in beängstigender Zeit (hinweg);
+**54** meinem Feind lieferte sie mich niemals aus,
 **55** und auch meinem Gerichtsgegner (oder meinen) Neidern lieferte sie mich niemals aus.
-**56** Ob es ein (feindliches)36 Wort des Feindes, ob es ein Wort des Gerichtsgegners (oder) ein Wort des Palastes (war),
-**57** hielt Ištar über mich ihr p.37 in allem38;
-**58** aus allem39 nahm mich (sie) heraus.
-**59** Feinde und Neider gab Ištar, meine Herrin, mir in die Hand40,
+**56** Ob es ein (feindliches) Wort des Feindes, ob es ein Wort des Gerichtsgegners (oder) ein Wort des Palastes (war),
+**57** hielt Ištar über mich ihr p. in allem;
+**58** aus allem nahm mich (sie) heraus.
+**59** Feinde und Neider gab Ištar, meine Herrin, mir in die Hand,
 **60** und ich erledigte sie völlig.
 
 ## § 5
 
-**61** Als mein Bruder Muwatalli die Sache überprüfte41,
-**62** blieb an mir nichts Böses (nicht irgendein(e) böse Sache)42.
-**63** (Er) nahm mich wieder auf43
-**64** (er) legte mir die gesamten Fuß- und Streitwagentruppen44 des Landes Hatti in die Hand,
+**61** Als mein Bruder Muwatalli die Sache überprüfte,
+**62** blieb an mir nichts Böses (nicht irgendein(e) böse Sache).
+**63** (Er) nahm mich wieder auf
+**64** (er) legte mir die gesamten Fuß- und Streitwagentruppen des Landes Hatti in die Hand,
 **65** und ich befehligte die gesamten Fuß- und Streitwagentruppen des Landes Hatti.
-**66** Mein Bruder sandte mich immer wieder aus45.
-**67** Da46 Ištar, meine Herrin, mir gewogen war47,
-**68** wohin ich jeweils48 gegen ein Feindesland den Blick richtete,
-**69** da konnte kein Feind meinen Blick sich wenden lassen49,
-**70** und die Feindesländer besiegte ich eines nach dem anderen50.
+**66** Mein Bruder sandte mich immer wieder aus.
+**67** Da Ištar, meine Herrin, mir gewogen war,
+**68** wohin ich jeweils gegen ein Feindesland den Blick richtete,
+**69** da konnte kein Feind meinen Blick sich wenden lassen,
+**70** und die Feindesländer besiegte ich eines nach dem anderen.
 **71** Das Wohlwollen von Ištar, meiner Herrin, aber ruhte auf mir (wörtl. war mir).
-**72** Welcher Feind auch immer51 im Inneren der Hattiländern war,
-**73** den verjagte ich aus den Ländern von Hatti52.
+**72** Welcher Feind auch immer im Inneren der Hattiländern war,
+**73** den verjagte ich aus den Ländern von Hatti.
 **74** Und welche Feindesländer ich nach und nach besiegte,
 **75** als ich noch jung war,
-**76** (darüber) werde ich gesondert eine Tafel machen53
-**77** und sie vor der Gottheit niederlegen54.
+**76** (darüber) werde ich gesondert eine Tafel machen
+**77** und sie vor der Gottheit niederlegen.
 
 ## § 6
 
-**78** Als aber mein Bruder Muwatalli auf Geheiß55 seiner Gottheit in das Untere Land hinabzog,
+**78** Als aber mein Bruder Muwatalli auf Geheiß seiner Gottheit in das Untere Land hinabzog,
 **79** die Stadt Ḫattuša aber verließ,
-**80** da56 nahm [mein Bruder (…) die Götter von] Ḫatti und die Manen auf
+**80** da nahm [mein Bruder (…) die Götter von] Ḫatti und die Manen auf
 **81** und brachte sie ins Lan[d Tarḫuntašša].
 **82** In seinem Rücken aber empörten sich alle Kaška-Länder gegen ihn: das Land Pišḫuru, sowie das Land Daištipašša.
 **83** Das Land Išḫupitta, das Land Marišta und die befestigten Städte zerstörten sie.
 **84** Dann überschritt der Feind den Maraššanda-Fluß,
 **85** und (er) begann das Land Kaneš heimzusuchen,
-**86** […]57 begann er die St[adt … ] heimzusuchen.
-**87** Die Orte Ḫa-[...], Kuruštama und Gazziura wurden sofort58 feindlich
+**86** […] begann er die St[adt … ] heimzusuchen.
+**87** Die Orte Ḫa-[...], Kuruštama und Gazziura wurden sofort feindlich
 **88** und begannen die Siedlungen (Text: Wüstungen) von Ḫatti heimzusuchen.
 **89** Der Feind von Durmitta aber begann [das Land von Tu]ḫuppiya heimzusuchen,
 **90** [ ...] das Land Ippaššana aber war unbesiedelt,
-**91** [ … ] … gelangt mehrmals59 ins Land Šuwadara,
-**92** [die Stadt Ḫakpiš]ša und die Stadt Ištaḫara aber entkamen zu zweit (dem Überfall)60
-**93** […] belagert wurde61,
+**91** [ … ] … gelangt mehrmals ins Land Šuwadara,
+**92** [die Stadt Ḫakpiš]ša und die Stadt Ištaḫara aber entkamen zu zweit (dem Überfall)
+**93** […] belagert wurde,
 **94** konnten sie zehn Jahre lang keine Saat für sich ausbringen.
 **95** Ferner aber, in den Jahren, in denen mein Bruder Muwatalli <noch> im Lande Hatti war,
 **96** wurden alle Gašga-Länder feindlich
 **97** und vernichteten das Land Šadduppa und das Land Dankuwa vollständig.
-**98** In der Stadt Pittiyariga aber ...62.
+**98** In der Stadt Pittiyariga aber ....
 **99** Da schickte mich mein Bruder Muwatalli;
 **100** Fußtruppen (und) Streitwagen aber gab er mir (nur) in geringer Zahl.
-**101** Da nahm ich63, mir die Hilfstruppen des Landes in (ihrer) geringen Zahl64
+**101** Da nahm ich, mir die Hilfstruppen des Landes in (ihrer) geringen Zahl
 **102** und zog los.
-**103** Den Feind trieb ich in Ḫaḫḫa in die Enge65
+**103** Den Feind trieb ich in Ḫaḫḫa in die Enge
 **104** und bekämpfte ihn;
-**105** Ištar, meine Herrin, lief mir <im Kampf> voran66,
+**105** Ištar, meine Herrin, lief mir <im Kampf> voran,
 **106** so schlug ich ihn
-**107** und errichtete ein Denkmal(?)67.
-**108** Das hethitische Gebiet/die hethitische Bevölkerung68, das/die (er) im Besitz hatte,
+**107** und errichtete ein Denkmal(?).
+**108** Das hethitische Gebiet/die hethitische Bevölkerung, das/die (er) im Besitz hatte,
 **109** das/die nahm ich weg,
-**110** und es/sie besiedelte/siedelte ich wieder an69.
-**111** Die (feindlichen) Anführer70 aber ergriff ich
-**112** und sie überantwortete71 ich meinem Bruder.
-**113** Dieses (ist)72 meine erste Mannestat,
+**110** und es/sie besiedelte/siedelte ich wieder an.
+**111** Die (feindlichen) Anführer aber ergriff ich
+**112** und sie überantwortete ich meinem Bruder.
+**113** Dieses (ist) meine erste Mannestat,
 **114** (und) Ištar, meine Herrin, rief zum ersten Mal bei diesem Feldzug meinen Namen.
 
 ## § 7
 
-**115** Es geschah aber, dass der Feind von Pišḫuru einbrach73,
-**116** Karahna (und) Marišta [waren] inmitten des Feindes,74
-**117** und auf der fernen Seite75 war ihm das Land von Taqqašta Grenze,
+**115** Es geschah aber, dass der Feind von Pišḫuru einbrach,
+**116** Karahna (und) Marišta [waren] inmitten des Feindes,
+**117** und auf der fernen Seite war ihm das Land von Taqqašta Grenze,
 **118** auf der nahen Seite war ihm die Ortschaft Talmaliya Grenze.
 **119** Die Pferde waren acht Hundert Gespanne,
-**120** die Fußtruppen aber waren nicht zu zählen 76.
+**120** die Fußtruppen aber waren nicht zu zählen .
 **121** Mich aber schickte mein Bruder Muwatalli aus,
 **122** und gab mir 120 Gespanne Pferde,
 **123** von Fußtruppen aber war kein einziger Mann bei mir.
-**124** Und auch da lief Ištar, meine Herrin, vor mir77,
-**125** und auch da78 besiegte ich den Feind aus eigener Kraft79.
-**126** Als ich den Mann, der80 Anführer war81,
+**124** Und auch da lief Ištar, meine Herrin, vor mir,
+**125** und auch da besiegte ich den Feind aus eigener Kraft.
+**126** Als ich den Mann, der Anführer war,
 **127** und der Antreib[er(?) war],
 **128** tötete,
-**129** da verlief sich der Feind82.
+**129** da verlief sich der Feind.
 **130** Welche Städte des Ḫatti-Landes aber eingeschlossen waren,
 **131** die schlugen los,
 **132** und begannen den Feind zu bekämpfen,
-**133** in der Stadt Wištawanda aber errichtete ich ein Denkmal (??)83,
+**133** in der Stadt Wištawanda aber errichtete ich ein Denkmal (??),
 **134** und auch da gehörte mir das Wohlwollen von Ištar, meine Herrin.
 **135** Welche Waffe ich damals hatte,
-**136** die ließ ich (mit Gold/Silber) überziehen84,
+**136** die ließ ich (mit Gold/Silber) überziehen,
 **137** und (ich) legte sie vor der Göttin, meiner Herrin, nieder.
 
 ## § 8
@@ -168,80 +168,80 @@ Licence: CC BY-SA 4.0.
 **138** Hinter mir kam mein Bruder Muwatalli
 **139** und befestigte die Stadt Anziliya (und) die Stadt Tapiqqa.
 **140** Dann zog er wieder ab,
-**141** aber nah zu mir kam er überhaupt85 nicht;
-**142** die Fußtruppen und die Streitwagen des Landes Ḫatti ließ er voran gehen86,
+**141** aber nah zu mir kam er überhaupt nicht;
+**142** die Fußtruppen und die Streitwagen des Landes Ḫatti ließ er voran gehen,
 **143** und zog sie ab.
-**144** Danach nahm er die Götter von Ḫatti und die Manen aus ihrer Stelle auf87
+**144** Danach nahm er die Götter von Ḫatti und die Manen aus ihrer Stelle auf
 **145** und brachte sie hinab in die Stadt Tarḫuntašša
-**146** und nahm Tarḫuntašša88 (zum Wohnsitz);
+**146** und nahm Tarḫuntašša (zum Wohnsitz);
 **147** nach Durmitta und Kuruštama aber zog er nicht.
-**148** Stattdessen in welchen89 Ländern (er) mich ließ,
+**148** Stattdessen in welchen Ländern (er) mich ließ,
 **149** diese Länder gab er mir unbesiedelt zur Verwaltung.
-**150** Die Länder Išḫupitta, Marišta, Ḫiššašḫapa, Katapa, Ḫanḫana, Daraḫna, Ḫattena, Durmitta, Palā, Tumanna, Gaššiya, Šappa. das Land des Hulana-Flusses, Wagenkämpfer und Goldknappen befehligte90 ich.
-**151** Das Land Ḫakpiš aber und das Land Ištaḫara gab er mir zur Dienstbarkeit91,
+**150** Die Länder Išḫupitta, Marišta, Ḫiššašḫapa, Katapa, Ḫanḫana, Daraḫna, Ḫattena, Durmitta, Palā, Tumanna, Gaššiya, Šappa. das Land des Hulana-Flusses, Wagenkämpfer und Goldknappen befehligte ich.
+**151** Das Land Ḫakpiš aber und das Land Ištaḫara gab er mir zur Dienstbarkeit,
 **152** und machte mich in dem Land Ḫakpiš zum König,
-**153** und was diese Länder betrifft, die mein Bruder mir unbesiedelt92 übergeben hatte,
+**153** und was diese Länder betrifft, die mein Bruder mir unbesiedelt übergeben hatte,
 **154** weil Ištar, meine Herrin, mich an der Hand hielt,
 **155** da besiegte ich die einen Feinde,
-**156** die anderen aber schlossen mit mir Frieden93.
+**156** die anderen aber schlossen mit mir Frieden.
 **157** Ištar, meine Herrin, stand mir bei,
 **158** und diese unbesiedelten Länder besiedelte ich aus eigener Kraft wieder
-**159** und machte sie wieder hethitisch94 (wörtlich zu Ḫattuša).
+**159** und machte sie wieder hethitisch (wörtlich zu Ḫattuša).
 
 ## § 9
 
-**160** Als aber mein Bruder nach Ägypten ging95,
-**161** was diese Länder betrifft96, die ich wieder besiedelt habe,
-**162** die Fußtruppen und Wagenkämpfer dieser Länder führte ich da zu meinem Bruder zum Feldzug97 gegen Ägypten hinab.
+**160** Als aber mein Bruder nach Ägypten ging,
+**161** was diese Länder betrifft, die ich wieder besiedelt habe,
+**162** die Fußtruppen und Wagenkämpfer dieser Länder führte ich da zu meinem Bruder zum Feldzug gegen Ägypten hinab.
 **163** Und die Fußtruppen und Wagenkämpfer vom Lande Ḫatti, die vor meinem Bruder in meinen Händen (wörtlich mir in der Hand) waren,
 **164** die befehligte ich.
 **165** Als aber Armatarḫunta, der Sohn des Zida, der Ištar, meiner Herrin, und meines Bruders Wohlwollen mir (gegenüber) sah,
-**166** und ihnen in keiner Weise etwas gelang98,
-**167** begannen sie – (er) zusammen mit seiner Frau und seinem Sohn – abermals mich mit Zauberei zu belegen99,
+**166** und ihnen in keiner Weise etwas gelang,
+**167** begannen sie – (er) zusammen mit seiner Frau und seinem Sohn – abermals mich mit Zauberei zu belegen,
 **168** auch Šamuḫa, die Stadt der Göttin, erfüllte er mit Zauberei.
 **169** Als ich aber aus dem Land Ägypten zurückkehrte,
 **170** da ging ich in die Stadt Lawazantiya, um der Gottheit zu opfern,
 **171** und feierte (ein Kultfest für die) Gottheit.
-**172** [Da] nahm ich die Tochter des Priesters Pentipšarri, Puduḫepa, [auf] Geheiß der Gottheit zur Ehe100.
-**173** Und wir hielten eheliche Gemeinschaft101.
+**172** [Da] nahm ich die Tochter des Priesters Pentipšarri, Puduḫepa, [auf] Geheiß der Gottheit zur Ehe.
+**173** Und wir hielten eheliche Gemeinschaft.
 **174** [Un]s schenkte die Gottheit die Liebe des Gatten und der Gatt[in],
-**175** [un]d (wir) zeugten [un]s102 Söhne (und) Töchter.
-**176** Ferner103 erschien mir die Gottheit, meine Herrin, im Traum104 (und sagte mir:).
-**177** "[Mitsamt] dem Hause (d. h. der Familie)105 tritt in meinem Dienst ein (wörtl. tritt mir106 in Dienst)",
-**178** und der Gottheit mitsamt meinem Hause [trat] ich in Dienstbarkeit107.
+**175** [un]d (wir) zeugten [un]s Söhne (und) Töchter.
+**176** Ferner erschien mir die Gottheit, meine Herrin, im Traum (und sagte mir:).
+**177** "[Mitsamt] dem Hause (d. h. der Familie) tritt in meinem Dienst ein (wörtl. tritt mir in Dienst)",
+**178** und der Gottheit mitsamt meinem Hause [trat] ich in Dienstbarkeit.
 **179** Und in das Haus, das wir uns geschaffen,
-**180** (darin) stand bei uns die Gottheit108,
-**181** und unser Haus (d. h. Familie) gedieh109:
-**182** Das war das Wohlwollen von Ištar, meine Herrin110.
+**180** (darin) stand bei uns die Gottheit,
+**181** und unser Haus (d. h. Familie) gedieh:
+**182** Das war das Wohlwollen von Ištar, meine Herrin.
 **183** Ich zog los,
 **184** und baute die Städte Ḫarwakina und Delmuna,
 **185** die Stadt Ḫapkiš aber wurde (mir) feindlich.
-**186** Die Kaskäer verjagte ich111,
-**187** und ich sie brachte (d.h. die Stadt Ḫapkiš) aus eigener Kraft in Ordnung112.
+**186** Die Kaskäer verjagte ich,
+**187** und ich sie brachte (d.h. die Stadt Ḫapkiš) aus eigener Kraft in Ordnung.
 **188** Ich wurde König vom Lande Ḫapkiš,
-**189** (und du), die Frau aber, wurdest/ und die Frau wurde113 [Königin? von] Ḫapkiš.
+**189** (und du), die Frau aber, wurdest/ und die Frau wurde [Königin? von] Ḫapkiš.
 
 ## § 10
 
-**190** [u]nd ihr Urteil erbrachte eine Rechtsentscheidung115:
+**190** [u]nd ihr Urteil erbrachte eine Rechtsentscheidung:
 **191** 
 **192** 
 **193** Man stellte bei Armatarḫunta samt seiner Frau und seinen Söhnen Zauberei fest,
-**194** und man konfrontierte ihn damit116.
+**194** und man konfrontierte ihn damit.
 **195** Die Stadt meiner Göttin, Šamuḫa, erfüllte (er) mit Zauberei;
 **196** so ließ die Gottheit, meine Herrin, ihn mir unterliegen,
 **197** und mein Bruder überantwortet ihn mir mitsamt seinem Haus, seiner Frau und seinem Sohn.
 **198** Und mein Bruder sagte mir:
-**199** "Šippaziti (ist) nicht involviert117".
-**200** Da mein Bruder mich dem [Arma]tarḫunta durch das Urteil überlegen sein ließ118,
-**201** fiel ich gegen ihn nicht wieder in eine böse Haltung119 zurück.
-**202** Da Armatarḫunta mir120 ein Blutsverwandter war,
+**199** "Šippaziti (ist) nicht involviert".
+**200** Da mein Bruder mich dem [Arma]tarḫunta durch das Urteil überlegen sein ließ,
+**201** fiel ich gegen ihn nicht wieder in eine böse Haltung zurück.
+**202** Da Armatarḫunta mir ein Blutsverwandter war,
 **203** und fernen er ein Greis war,
-**204** und er mir leid tat121,
+**204** und er mir leid tat,
 **205** ließ (ich) ihn frei.
 **206** (Auch) den Šipaziti, seinen Sohn, ließ (ich) frei,
 **207** und ihnen tat (ich) nichts an.
-**208** [Die Ge]mahlin von Armatarḫunta aber und seinen122 Sohn schickte ich nach Alašiya.
+**208** [Die Ge]mahlin von Armatarḫunta aber und seinen Sohn schickte ich nach Alašiya.
 **209** [Den Landbesitz] aber nahm ich zur Hälfte aus
 **210** und ihn gab dem Armatarḫunta wieder zurück.
 **211** Da mein [Bruder] Muwatalli [mir ... ],
@@ -249,11 +249,11 @@ Licence: CC BY-SA 4.0.
 **213** dann [ ... die ö]den [Gebiete] besiedelte ich wieder.
 **214** [Als aber] mein [Brude]r [Gott] wurde,
 **215** weil ich nun [Ḫat]tuša [ ...v]erwaltete,
-**216** [ ... ]te er mir/mich [ ... ] zur Herrschaft123.
-**217** Ich [machte] in Anbetracht [des Respektes]124 gegenüber [meinem Bruder] gar nichts125
-**218** Als daher für meinen Bruder kein lebende[r] (?) Sohn seiner Gattin126 vorhanden [wa]r127,
+**216** [ ... ]te er mir/mich [ ... ] zur Herrschaft.
+**217** Ich [machte] in Anbetracht [des Respektes] gegenüber [meinem Bruder] gar nichts
+**218** Als daher für meinen Bruder kein lebende[r] (?) Sohn seiner Gattin vorhanden [wa]r,
 **219** nahm ich Urḫitešup, (den) Sohn einer Haremsfrau,
-**220** und [setz]te128 ihn im Land Ḫatti zur Herrschaft ein,
+**220** und [setz]te ihn im Land Ḫatti zur Herrschaft ein,
 **221** [und?] ganze [Ḫattuša gab? ich ihm?] in die Hand.
 **222** Er war so [Großkönig] in den Ländern von Ḫa[tti],
 **223** ich aber war König von Ḫakpiš.
@@ -263,32 +263,32 @@ Licence: CC BY-SA 4.0.
 **227** Die Länder, die außen um Nerik herum waren,
 **228** [ ... die] Städte Nera (und) Ḫaštira macht[e] (ich) zur Grenze.
 **229** Und diese unterwarf ich insgesamt
-**230** u[nd machte sie für Ištar, meine Herrin (?),]129 tributpflich[tig]
-**231** weil [das Gebirge] Ḫaḫarwa und der Fluss Maraššanda von Nerik her [und vo]n Ḫakpiš her [ ... ] bedrückt hie[l]t[e]n130,
-**232** diese unterwarf ich insgesamt131.
-**233** Als aber Urḫiteššup solchermaßen132 das Wohlwollen der Gottheit an mir sah,
+**230** u[nd machte sie für Ištar, meine Herrin (?),] tributpflich[tig]
+**231** weil [das Gebirge] Ḫaḫarwa und der Fluss Maraššanda von Nerik her [und vo]n Ḫakpiš her [ ... ] bedrückt hie[l]t[e]n,
+**232** diese unterwarf ich insgesamt.
+**233** Als aber Urḫiteššup solchermaßen das Wohlwollen der Gottheit an mir sah,
 **234** da beneidete er mich,
-**235** und er ...[...]133 mich
+**235** und er ...[...] mich
 **235a** [ ... ]
 **236** So nahm er mir alle Untergebenen fort,
 **237** die Stadt [ ... ] nahm er mir fort,
 **238** und die unbesiedelten Länder, die ich wieder besiedelt hatte,
 **239** die nahm er mir allesamt fort
 **240** und demütigte mich (wörtl. machte mich klein).
-**241** Die Stadt Ḫakpiš aber nahm er mir aufgrund eines Einspruchs der Göttin134 nicht fort:
+**241** Die Stadt Ḫakpiš aber nahm er mir aufgrund eines Einspruchs der Göttin nicht fort:
 **242** d[a (ich) Prieste]r für den Wettergott von Nerik war,
 **243** nahm (er) sie mir daher nicht fort.
-**244** Entsprechend135 der Wertschätzung meines Bruders reagierte ich überhaupt nicht (wörtl. tat ich gar nichts),
-**245** [und] fügte ich mich für sieben Jahre136.
-**246** Jener aber suchte mich auf Gotteswort137 und auf Menschenwort hin zu vernichten138
+**244** Entsprechend der Wertschätzung meines Bruders reagierte ich überhaupt nicht (wörtl. tat ich gar nichts),
+**245** [und] fügte ich mich für sieben Jahre.
+**246** Jener aber suchte mich auf Gotteswort und auf Menschenwort hin zu vernichten
 **247** und nahm mir Ḫakpiš und Nerik weg.
 **248** Da fügte ich mich nicht mehr
 **249** und ergriff gegen ihn Feindschaft (wörtl. wurde ihm Feind).
 **250** Als (ich) aber gegen ihn Feindschaft ergriff,
-**251** da machte ich jenes (sc. was folgt) nicht als Vergehen139,
+**251** da machte ich jenes (sc. was folgt) nicht als Vergehen,
 **252** (indem) ich mich gegen ihn auf dem Streitwagen empörte
 **253** oder ich mich gegen ihn inmitten des Hauses empörte.
-**254** Ich teilte (stattdessen) ihm nach Mannesart mit140:
+**254** Ich teilte (stattdessen) ihm nach Mannesart mit:
 **255** "Du hast gegen mich Streit begonnen;
 **256** nun bist du Großkönig,
 **257** ich aber, die einzige Grenzprovinz, die (du) mir belassen hast,
@@ -298,130 +298,130 @@ Licence: CC BY-SA 4.0.
 **261** Wie ich nun dem Urḫi-Tešub in solcher Weise schriftlich mitgeteilte,
 **262** falls jemand folgendermaßen sagt:
 **263** "Warum hast du ihn früher in die Königsherrschaft eingesetzt?
-**264** Warum schreibst du ihm jetzt, um ihn dir feind zu machen?"141
-**265** (so würde ich entgegen:) "Wenn er mit mir den Streit nicht irgendwie142 begonnen hätte,
-**266** hätten wirklich (die Götter) den Großkönig einem Kleinkönig unterliegen lassen?!" -143
+**264** Warum schreibst du ihm jetzt, um ihn dir feind zu machen?"
+**265** (so würde ich entgegen:) "Wenn er mit mir den Streit nicht irgendwie begonnen hätte,
+**266** hätten wirklich (die Götter) den Großkönig einem Kleinkönig unterliegen lassen?!" -
 **267** Weil er aber jetzt mit mir den Streit begonnen hat,
-**268** haben ihn mir die Götter durch Richterspruch unterliegen lassen144.
+**268** haben ihn mir die Götter durch Richterspruch unterliegen lassen.
 **269** Als ich ihm diese Worte übermittelte:
 **270** "Komm her!",
 **271** entfloh jener aber aus Maraššantiya
 **272** und kam in das Obere Land.
 **273** Und Šipaziti, der Sohn des Armatarḫunta, war bei ihm
-**274** und rief ihn, um die Truppen des Oberen Landes zu mobilisieren145.
+**274** und rief ihn, um die Truppen des Oberen Landes zu mobilisieren.
 **275** Da Šipaziti mir gegenüber böse gesinnt war,
-**276** ... te er146 vor mir/mir gegenüber nicht.
+**276** ... te er vor mir/mir gegenüber nicht.
 
 ## § 11
 
-**277** Da aber Ištar mir schon früher die Königsherrschaft zugesagt hatte147,
+**277** Da aber Ištar mir schon früher die Königsherrschaft zugesagt hatte,
 **278** erschien genau zu jener Zeit Ištar, meine Herrin, meiner Gattin im Traum <und sagte>:
-**279** "Deinem Gatten werde ich voran laufen148,
-**280** und ganz Ḫattuša wird sich auf die Seite deines Gatten wenden149!
-**281** Weil ich ihn erhoben habe150,
-**282** habe ich ihn einem bösen Gericht, einem bösen Wort der Gottheit151 niemals überlassen;
-**283** jetzt werde ich ihn aufnehmen152
+**279** "Deinem Gatten werde ich voran laufen,
+**280** und ganz Ḫattuša wird sich auf die Seite deines Gatten wenden!
+**281** Weil ich ihn erhoben habe,
+**282** habe ich ihn einem bösen Gericht, einem bösen Wort der Gottheit niemals überlassen;
+**283** jetzt werde ich ihn aufnehmen
 **284** und ihn der Sonnengöttin von Arinna einsetzen.
-**285** Du sollst mich, Ištar, an erster Stelle setzen (wörtl. mich zur vorne befindlichen153 machen)".
+**285** Du sollst mich, Ištar, an erster Stelle setzen (wörtl. mich zur vorne befindlichen machen)".
 **286** Ištar, meine Herrin, trat hinter mich,
 **287** und, wie sie es mir zugesagt hatte,
 **288** so geschah es auch.
 **289** Und Ištar, meine Herrin, zeigte auch gerade bei jener Gelegenheit ihr para ḫandandatar sehr.
 **290** Und die Herren, welche Urḫi-Tešup irgendwie vertrieben hatte,
 **291** denen erschien Ištar, meine Herrin, im Traume (mit den Worten):
-**292** "Allein154 (wart) ihr machtlos (wörtl. erschöpft)155,
-**293** aber (ich), Ištar, habe alle Länder von Ḫatti dem Ḫattušili zugewandt156"
-**294** und ich erfuhr (wörtl. sah) auch gerade in jener Gelegenheit157 das para ḫandandatar von Ištar in reichem Maße:
+**292** "Allein (wart) ihr machtlos (wörtl. erschöpft),
+**293** aber (ich), Ištar, habe alle Länder von Ḫatti dem Ḫattušili zugewandt"
+**294** und ich erfuhr (wörtl. sah) auch gerade in jener Gelegenheit das para ḫandandatar von Ištar in reichem Maße:
 **295** wie sie den Urḫiteššup keinesfalls irgendwo anders ließ,
-**296** sperrte siw ihn in Šamuḫa wie ein Schwein in den158 Kofen159.
+**296** sperrte siw ihn in Šamuḫa wie ein Schwein in den Kofen.
 **297** die Kaskäer, die mir [f]eindlich waren,
 **298** traten hinter mich;
 **299** auch ganz Ḫattuša trat hinter mich.
-**300** In Anbetracht des Respektes160 gegenüber meinem Bruder machte ich gar nichts161
-**301** und162 marschierte zurück hinab nach Šamuḫa gegen Urḫiteššup,
+**300** In Anbetracht des Respektes gegenüber meinem Bruder machte ich gar nichts
+**301** und marschierte zurück hinab nach Šamuḫa gegen Urḫiteššup,
 **302** und führte ihn wie einen Gefangenen ab.
 **303** Ich gab ihm im Land Nuḫašši befestigte Städte,
 **304** und er verblieb (wörtl. saß) dort.
-**305** Hätte er ein anderes Komplott (mit Erfolg) geschmiedet163,
-**306** wäre er nach dem Lande Kardunija entkommen164.
-**307** Als ich (diese) Angelegenheit165 hörte,
+**305** Hätte er ein anderes Komplott (mit Erfolg) geschmiedet,
+**306** wäre er nach dem Lande Kardunija entkommen.
+**307** Als ich (diese) Angelegenheit hörte,
 **308** ergriff ich ihn
-**309** und schickte ihn an das (andere?) Ufer des Meeres166.
+**309** und schickte ihn an das (andere?) Ufer des Meeres.
 **310** Auch Šipaziti ließt man die Grenze überschreiten;
-**311** das Hauswesen nahm ich ihm weg167
+**311** das Hauswesen nahm ich ihm weg
 **312** und gab es der Ištar, meiner Herrin.
 **313** Ich gab jenes der Ištar, meiner Herrin;
-**314** Ištar, meine Herrin, aber setzte mich jeweils Stufe um Stufe ein168.
+**314** Ištar, meine Herrin, aber setzte mich jeweils Stufe um Stufe ein.
 
 ## § 12
 
 **315** Ich war Prinz
 **316** und wurde Chef der Garde
-**317** Als169 Chef der Garde aber wurde ich König von Ḫakpiš,
-**318** als König von [Ḫakp]iš aber wurde ich endlich170 Großkönig.
-**319** Ferner gab mir Ištar, meine Herrin, die Neider, die Verleumder171 […] und meine Prozessgegner in die Hand.
-**320** Die einen172 starben durch die Waffe,
+**317** Als Chef der Garde aber wurde ich König von Ḫakpiš,
+**318** als König von [Ḫakp]iš aber wurde ich endlich Großkönig.
+**319** Ferner gab mir Ištar, meine Herrin, die Neider, die Verleumder […] und meine Prozessgegner in die Hand.
+**320** Die einen starben durch die Waffe,
 **321** die anderen aber starben an (ihrem Todes) Tag;
 **322** allesamt erledigte ich sie.
 **323** und mir gab Ištar, meine Herrin, das Königtum über das Land Ḫatti.
 **324** Ich wurde Großkönig.
 **325** Mich, als Prinzen, nahm (sie)
-**326** und mich ließ Ištar, meine Herrin, zur Königsherrschaft <gelangen>/mich erkannte ... für die Königsherrschaft an173
-**327** Die erstrangigen174 Könige, welche zu mir in guten Beziehungen standen,175
+**326** und mich ließ Ištar, meine Herrin, zur Königsherrschaft <gelangen>/mich erkannte ... für die Königsherrschaft an
+**327** Die erstrangigen Könige, welche zu mir in guten Beziehungen standen,
 **328** die blieben zu mir in den gleichen guten Beziehungen;
 **329** und Gesandte begannen sie mir zu schicken,
-**330** und Geschenke begannen sie mir zu übersenden176.
+**330** und Geschenke begannen sie mir zu übersenden.
 **331** Die Geschenke aber, die sie mir jeweils schickten,
 **332** die hatten sie an keinen unten meinen Vätern und Vorvätern [ges]chickt.
-**333** Wer mir ein ehrfurchtsgebietender König war177,
-**334** der erwies mir Ehrfurcht178.
+**333** Wer mir ein ehrfurchtsgebietender König war,
+**334** der erwies mir Ehrfurcht.
 **335** Welche Länder aber mir feindlich waren,
 **336** die besiegte ich.
-**337** Zu den Ländern von Ḫatti aber nahm ich Gebiet um Gebiet [h]inzu179.
-**338** Welche zur Zeit180 meiner Väter und Vorväter Feinde waren,
+**337** Zu den Ländern von Ḫatti aber nahm ich Gebiet um Gebiet [h]inzu.
+**338** Welche zur Zeit meiner Väter und Vorväter Feinde waren,
 **339** schlossen Frieden mit mir.
-**340** Da nun die Göttin, meine Herrin, mich dieser Art begünstigt181 hielt,
+**340** Da nun die Göttin, meine Herrin, mich dieser Art begünstigt hielt,
 **341** tat ich entsprechend der Wertschätzung meines Bruders überhaupt nichts (Böses).
-**342** [Und] meinen [Neffen] Kurunta nahm ich auf182
-**343** und an jenem Ort, den mein Bruder Muwatalli als183 Stadt Tarḫuntašša dem königlichen Haus zugefügt hatte,
+**342** [Und] meinen [Neffen] Kurunta nahm ich auf
+**343** und an jenem Ort, den mein Bruder Muwatalli als Stadt Tarḫuntašša dem königlichen Haus zugefügt hatte,
 **344** an jedem Ort setzte ich ihn zur Königsherrschaft ein.
-**345** Wie oft hast du, Ištar, (meine) Herrin, mich genommen184
-**346** und mich auf hervorragendem Platz185 im Lande Ḫatti zur Königsherrschaft186 eingesetzt!
+**345** Wie oft hast du, Ištar, (meine) Herrin, mich genommen
+**346** und mich auf hervorragendem Platz im Lande Ḫatti zur Königsherrschaft eingesetzt!
 **347** Ich aber gab der Ištar, meiner Herrin, das Haus des Armatarḫunta,
-**348** ich zog [e]s ein187,
+**348** ich zog [e]s ein,
 **349** und weihte es <ihr>.
-**350** Das [Frü]here, das da war,188
-**351** das übergab189 ich ihr,
-**352** und was [i]ch besaß190,
+**350** Das [Frü]here, das da war,
+**351** das übergab ich ihr,
+**352** und was [i]ch besaß,
 **353** das übergab ich ihr auch.
 **354** Ich zog es ein
 **355** und übergab es der Gottheit.
 **356** Das Haus von Armatarḫunta, welches ich ihr gab,
 **357** und die Ortschaften, welche auch immer Armatarḫunta gehörten,
-**358** (da) wird man sie (die Gottheit)191 an jedem einzelnen <Ort> hinter (?) dem Kultmal aufstellen,192
-**359** und man wird den Pithos füllen193.
-**360** Ištar (ist) meine Gottheit (wörtl. ist mir die Gottheit),194
-**361** und sie werden sie für sich als die erhabene Ištar [be]opfern.195
+**358** (da) wird man sie (die Gottheit) an jedem einzelnen <Ort> hinter (?) dem Kultmal aufstellen,
+**359** und man wird den Pithos füllen.
+**360** Ištar (ist) meine Gottheit (wörtl. ist mir die Gottheit),
+**361** und sie werden sie für sich als die erhabene Ištar [be]opfern.
 **362** Das ḫ.-Haus, das ich gebaut habe,
 **363** das weihte ich der Gottheit.
-**364** Und auch meinen Sohn Tutḫaliya weihte196 ich dir197 zum Diener (wörtl. zur Dienstbarkeit).
+**364** Und auch meinen Sohn Tutḫaliya weihte ich dir zum Diener (wörtl. zur Dienstbarkeit).
 **365** Das Haus von Ištar soll [T]utḫaliya, mein Sohn, verwalten/herrschen:
-**366** ich (bin) ein198 Diener der Gottheit
+**366** ich (bin) ein Diener der Gottheit
 **367** und auch jener soll ein Diener der Gottheit sein!
 **368** (In dem) Haus aber, das ich der Gottheit gab,
-**369** da soll jeder für die Gottheit k. und m. schaffen199.
+**369** da soll jeder für die Gottheit k. und m. schaffen.
 
 ## § 13
 
-**370** Wer aber in Zukunft die Nachkommenschaft des Ḫattušili und Puduḫepa der Ištar in der Dienstbarkeit wegnimmt200
-**371** und einen Strohhalm, einen Holzsplitter201 (d.h. eine Kleinigkeit202) des Vorratshauses <oder> den Dreschplatz der Ištar von Šamuḫa für sich begehrt203,
+**370** Wer aber in Zukunft die Nachkommenschaft des Ḫattušili und Puduḫepa der Ištar in der Dienstbarkeit wegnimmt
+**371** und einen Strohhalm, einen Holzsplitter (d.h. eine Kleinigkeit) des Vorratshauses <oder> den Dreschplatz der Ištar von Šamuḫa für sich begehrt,
 **372** der soll für Ištar von Šamuḫa Gerichtsgegner sein!
 **373** Niemand soll sie zu š. und l. Heranziehen!
 
 ## § 14
 
-**374** Und wer in Zukunft (als) Sohn, Enkel (oder) Nachkommenschaft hinfort204 von Ḫattušili und Puduḫepa (auf den Thron) aufsteigt,
-**375** der soll unter den Göttern der Ištar von Šamuḫa ehrfürchtig sein.205
+**374** Und wer in Zukunft (als) Sohn, Enkel (oder) Nachkommenschaft hinfort von Ḫattušili und Puduḫepa (auf den Thron) aufsteigt,
+**375** der soll unter den Göttern der Ištar von Šamuḫa ehrfürchtig sein.
 
 ## Kolophon
 
