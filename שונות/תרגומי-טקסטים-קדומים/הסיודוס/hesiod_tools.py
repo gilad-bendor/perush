@@ -318,7 +318,7 @@ RESERVED = [
     (W + alt("נחש", "הנחש", "נחשים", "הנחשים", "נחשי", "נחשה") + E, r"οφι|οφεω|οφιο|οφισ", "נָחָשׁ only for ὄφις (Gen 3:1 LXX ὁ ὄφις)"),
     (W + alt("נפש", "נפשו", "נפשי", "נפשה", "נפשות", "הנפש", "נפשם", "נפשך") + E, r"ψυχ", "נֶפֶשׁ only for ψυχή (Gen 2:7 LXX ψυχήν)"),
     (W + alt("נשמה", "נשמת", "נשמתו", "נשמות") + E, r"πνοι|πνοη", "נְשָׁמָה only for πνοή (Gen 2:7 LXX πνοήν)"),
-    (W + alt("רוח", "רוחות", "הרוח", "הרוחות", "רוחו", "ברוח", "רוחי") + E, r"ανεμ|πνοι|πνοη|αητ|αελλ|θυελλ|πνει|πνεω|πνευ|βορε|ζεφυρ|νοτοσ|νοτου|αυρη", "רוּחַ only for the winds (ἄνεμος, πνοιή, ἀήτης, ἄελλα, θύελλα, πνέω, the named winds)"),
+    (W + alt("רוח", "רוחות", "הרוח", "הרוחות", "רוחו", "ברוח", "רוחי") + E, r"ανεμ|πνοι|πνοη|αητ|αελλ|θυελλ|πνει|πνεω|πνευ|βορε|ηνεμο|\bουρο[σν]\b|ζεφυρ|νοτοσ|νοτου|αυρη", "רוּחַ only for the winds (ἄνεμος, πνοιή, ἀήτης, ἄελλα, θύελλα, πνέω, the named winds)"),
     (W + alt("טוב", "טובה", "טובים", "טובות", "הטוב", "הטובה", "הטובים", "הטובות", "טובו", "טובת", "מיטב", "היטיב", "ייטב", "טובתו", "וטוב") + E,
      r"αγαθ|εσθλ|εαων|ολβι|\bευ\b|\bευσ\b|\bηυσ\b|αμειν|αριστ|βελτ|λωιον|εηοσ|εηυσ|ευνομ", "טוֹב only for ἀγαθός, ἐσθλός, ἐύς (ἐάων), ἀμείνων / ἄριστος, Εὐνομίη: καλός = יָפֶה"),
     (W + alt("צדיק", "צדיקים", "הצדיק", "צדק", "הצדק", "צדקה", "בצדק", "צדיקה", "צדקות") + E, r"δικαι|δικη|δικησ|δικην|δικασ|δικη|ιθυδικ|δικαζ", "צַדִּיק / צֶדֶק only for δίκαιος / δίκη (Gen 6:9 LXX δίκαιος)"),
@@ -345,7 +345,7 @@ RESERVED = [
 ]
 
 # whole words that a gate's prefix class misreads (found by the hymns' translators)
-WHOLE_WORDS = {"שכלה", "לשבת"}
+WHOLE_WORDS = {"שכלה", "לשבת", "בשבתה", "בשבתו"}
 
 # the hymns' own reservations (renderings--homeric-hymns.md §7); HYMN_KEYS only
 RESERVED_HYMN = [
@@ -482,6 +482,9 @@ def lic(rx, key, lab):
     return rx is not None and re.search(rx, license_text(key, lab)) is not None
 
 
+NAME_ENDS = ("ים", "ות", "ית", "יות", "יים", "ה", "י", "ן", "וס", "יאס")
+
+
 def _heb_has(plain, h):
     """Does the bracket-free unvocalized line contain the name h? Prefixes (ו ה ב ל מ כ ש), maqaf compounds and the
     inflectional suffixes of an adjective (־ים ־ות ־ית ־יות ־יים ־ה ־י) are allowed; an initial article of the name is
@@ -491,6 +494,7 @@ def _heb_has(plain, h):
     cands = {h}
     if len(h) > 3 and h.startswith("ה"):
         cands.add(h[1:])
+    cands |= {c[:-2] + "ה" for c in cands if len(c) > 4 and c.endswith("ות")}  # one of a group: מוזה
     for c in cands:
         if " " in c or "־" in c:
             if re.search(r"(?<![א-ת])[ובלמהכש]{0,3}" + re.escape(c) + r"(?![א-ת])", plain) or \
@@ -502,7 +506,7 @@ def _heb_has(plain, h):
                 m = re.match(r"^[ובלמהכש]{0,3}(.*)$", part)
                 for k in range(0, 4):
                     stem = part[k:] if k <= len(part) else ""
-                    if stem == c or (stem.startswith(c) and stem[len(c):] in ("ים", "ות", "ית", "יות", "יים", "ה", "י", "ן")):
+                    if stem == c or (stem.startswith(c) and stem[len(c):] in NAME_ENDS):
                         if re.fullmatch(r"[ובלמהכש]{0,3}", part[:k]):
                             return True
     return False
@@ -593,7 +597,7 @@ def _find_word(heb, hp):
                 if not re.fullmatch(r"[ובלמהכש]{0,3}", p[:k]):
                     continue
                 stem = p[k:]
-                if stem == c or (stem.startswith(c) and stem[len(c):] in ("ים", "ות", "ית", "יות", "יים", "ה", "י", "ן")):
+                if stem == c or (stem.startswith(c) and stem[len(c):] in NAME_ENDS):
                     return w
     return ""
 
