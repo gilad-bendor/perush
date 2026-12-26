@@ -1,0 +1,322 @@
+# Renderings – the writings of Karkamiš and its neighbours (`כתבי-כרכמיש-ושכנותיה/`)
+
+Fixed 2026-12-26 by the coordinator of Round 15 run 1, **before the first line**. The folder's first Luwian. Binding for every text here, on top of `../translation-guidelines.md` (§5.2 the ★ rules, §6). Sections 3.1, 7, 8 and 10 are read by `luwian_tools.py`.
+Closest relatives, binding by sense where the word is the same thing: `../כתבי-המלכים-החתיים/renderings.md` (G1–G5) and `../חוקים-ובריתות/renderings--oaths-and-instructions.md`. The Mesopotamian royal formulas bind only by sense. **Every row is a draft until its first line is read: argue against it if the Luwian does.**
+
+## 0. Echo control
+Luwian is not Semitic. The kings of Karkamiš, Hamath and Que are the Bible's own neighbours (Isa 10:9, Jer 46:2, 1 Kgs 10:28–29), so shared *names* are [cognate]; every shared formula is an [equivalent], a [divergence] or an [absent].
+- **The danger is Kings and the Psalms**: `עבד ה'`, `אבי יתומים`, `ישב איש תחת גפנו`, `צדיק`, `משיח`, `בחר`, `שלום`, `לעולם`. §7.1 reserves or gates them.
+- **The Phoenician of Karatepe is not on disk**: never quote it, never correct the Luwian by it from memory. Where eDiAna's gloss of a rare word is known in the literature to rest on it, the note says "after the Phoenician, by eDiAna's gloss".
+- **There is no translation (rank 3) of these texts on disk.** eDiAna gives glosses by the word. So a note never says "the translators"; a doubtful gloss (eDiAna's own `?`) is marked `*…*` in the line.
+
+## 1. Grammar mapping (Luwian → Hebrew)
+| Luwian | Hebrew |
+|---|---|
+| preterite | past. Never vav-consecutive |
+| present | future in curses, conditions and wishes about later men; present for a state |
+| imperative 3rd person (*-tu*, *-ntu*, medial *-ru*) | a wish: the bare future, or `יהי` / `יהיו`; vocalize where it reads as a past |
+| imperative 2nd person (the letters) | imperative, vocalized where the bare form reads as a past |
+| `ni`, `nis` + present | prohibition, `אַל` / `לא`: a wish against a man (`אַל יראה`); `na` is plain `לא` |
+| participle *-mma/i-* | passive participle or adjective (`אהוב`, `יקר`) |
+| *-mina* (eDiAna "ger") | "is to be …, was …": what was laid down in a deed. The translator fixes one form for MB, MC and CN 12 |
+| *a-*, *-wa*, *-tta* | not translated: they open the clause or mark its place. The פירוק item is `-` |
+| *-ha* | `ו־` or `גם`: always shown |
+| *-ba* | `ו־`, `ואילו`, `אבל` by the turn: shown |
+| *-ppa*, *kwiba* | `אז`; `אכן`: shown |
+| dative-reflexive *-mi*, *-di* | `לי`, `לו` only where it carries sense; "I am X" (*ammu=mi*) is `אני X` |
+| adjective of belonging (*-assa/i-*, *-izza-*, *-wann(i)-*) | a genitive: `של`, or the construct; "Karkamišean Tarhunt" = `תרחונט של כרכמיש` |
+| dative-locative; ablative-instrumental | `ל־`, `ב־`, `לפני` by sense; `ב־`, `מן`, `בזכות` by sense |
+| neuter plural subject with a singular verb | Hebrew agreement |
+| a noun phrase before *-wa* put first for weight | keep it first where Hebrew can |
+
+**The § is the unit**: one § is one entry and one Hebrew line, whatever its length; a sentence may run on into the next §.
+
+## 2. Transcription and marks
+h `ח`; s `ס` (Luwian *s*, not Assyrian *š*); z `ז`; t `ת`; d `ד`; k `ק`; g `ג`; p `פּ`; b `בּ`; w `ו`; y `י`; final -a `ה`. Final *-nt* of the god's name is `ט` (`תַּרְחוּנְט`), before a vowel `ת`. eDiAna's capitals (K, P, T) mark a stop whose voice is unknown: read as voiceless.
+**The biblical form wins** where the Bible names the thing (`כַּרְכְּמִישׁ`, `אַשּׁוּר`, `בָּבֶל`, `מִצְרַיִם`, `צוֹר`, `חָרָן`, `תֵּימָא`); then the folder's form (`קוּבַּבָּה`, `חֶבַּת`, `תֶּשּׁוּבּ`, `שַׁרּוּמָּה`, `אֵאָה`, `חַלַבּ`). Sun and Moon are written with their signs, and are translated.
+**Marks.** `[ ]` whole Hebrew words whose stem is restored; a restored sign or ending has none; never a bracket inside a word. `[…]` for lost words. `*…*` for a word whose sense eDiAna doubts or gives only as a kind of thing ("a type of weapon"). **A logogram whose reading is unknown** (`LIGNUM`, `*314`) is translated by the sense of the sign and marked `*…*`; the note names the sign. Words added for sense `( )`. In KT the line follows the first copy (Hu); what stands only in the second (Ho) opens with or is wrapped in `{עותק ב: …}`.
+
+## 3. Names
+### 3.1 The table (machine-read)
+| Lemma | Hebrew | ★ | Note |
+|---|---|---|---|
+| Azzattiwada- | `אֲזַתִיוַדָה` |  | KT; in the literature Azatiwada |
+| Azzattiwadaya- | `אֲזַתִיוַדַיָּה` |  | the fortress named after him; in the literature Azatiwadaya |
+| Tarhunt- | `תַּרְחוּנְט` |  | the Storm-god, by his name (written out, not only by the logogram) |
+| Awarku- | `אֲוַרְקוּ` |  | KT |
+| Ahhiyawan(ni)- / Ahhiyawa- | `אַחִיַּוָה` |  | the plain land: eDiAna's reading, "Que"; the older reading is Adanawa: a note at KT 2 (Assyrian Que ~ `קְוֵה`, 1 Kgs 10:28) |
+| Attanawan(ni)- | `אֲדָנָה` |  | the city of Adana |
+| Paharawan(ni)- | `פַּחַר` |  |  |
+| Muksa- | `מוּקְסָה` |  | Mopsus of the Greeks: a note |
+| Runti(ya)- | `רוּנְתִיָּה` |  | the Stag-god |
+| Kumarma- | `קוּמַרְמָה` |  | written with the sign "good": the god of grain, by the literature |
+| TiPariya- | `תִּיפַּרִיָּה` |  | written with the vine sign: the god of wine, by the literature |
+| Tiwad- | (T) `אֵל הַשֶּׁמֶשׁ` | ★ | written with the sun sign; the Hittite corpora's name |
+| I(ya)- | `אֵאָה` |  | Ea: the folder's form |
+| Arma- | (T) `אֵל הַיָּרֵחַ` |  | written with the moon sign |
+| Warika- | `וַרִיקָה` | ★ | CN |
+| Asurawan(ni)- / Asuriya- / suri(ya)- | `אַשּׁוּר` |  | the biblical form |
+| sabarniwan(ni)- | `סַבַּרְנִי` |  | a river-land |
+| Hattamana- | `חַתַּמָנָה` |  | SU |
+| Smarikkawan(ni)- | `סְמַרִיקָּה` |  | SU (edition: Ismerikka) |
+| Alattahana- | `אַלַתַּחַנָה` |  | SU |
+| Hazauna- | `חַזַאוּנָה` |  | SU |
+| Wast(i)- | `וַסְתִּי` |  | SU: Suhi's wife (written with the sign "good") |
+| Halpasulub(i)- | `חַלְפַּסוּלוּפִּי` |  | SU |
+| Kattuwa- | `קַתּוּוָה` |  |  |
+| Karkamisizza- / Karkamisa- | `כַּרְכְּמִישׁ` |  | the biblical form |
+| Suhhi(ya)- | `סוּחִי` | ★ |  |
+| Astuwalamanza- | `אַסְתוּוַלַמַנְזָה` |  |  |
+| Karhuha- | `קַרְחוּחָה` |  |  |
+| Kubaba- | `קוּבַּבָּה` |  | the folder's form |
+| Anna- | `אַנָּה` | ★ | Katuwa's wife |
+| Atrisuhha- | `אַתְרִיסוּחָה` |  | "the image of Suhi" (atri- "person, self"): a deified ancestor, by the name |
+| Ninuwiya- | `נִינוּוִיָּה` | ★ | a man, not Nineveh |
+| Urattarhunt- | `אוּרַתַרְחוּנְט` |  |  |
+| IPaniss(i)- | `אִיפַּנִיסָה` |  | KB |
+| Munzigi(ya)- | `מוּנְזִיגָה` |  | KB |
+| Kawizza- | `קָוָה` |  | KB |
+| Sarku- | `סַרְקוּ` |  | KB |
+| Arputtawan(ni)- | `אַרְפּוּתָּה` |  | KB |
+| SaKurawan(ni)- | `סַקוּרָה` |  | KB: a river |
+| Urahisarma- | `אוּרַחִיסַרְמָה` |  | KC |
+| SaPisizza- | `סַפִּיסָה` |  | KD |
+| Awayanawan(ni)- | `אֲוַיַּנָה` |  | KD |
+| Hibuda- | `חֶבַּת` |  | the folder's form |
+| Yarri(ya)- | `יָרִירִי` |  | eDiAna writes Yarri, the literature Yariri: a note at YA 1 |
+| Mizr(i)- | `מִצְרַיִם` |  | the biblical form |
+| Pabila- | `בָּבֶל` |  | the biblical form |
+| Musa- | `מוּסָה` | ★ | by the edition the Mysians |
+| Muska- | `מוּשְׁקִי` |  | the Phrygians' neighbours; Akkadian Muški; `מֶשֶׁךְ` in the note |
+| Sura- | `סוּרָה` | ★ | the edition: "Sura, Surean" |
+| Kamani(ya)- | `קַמָנִי` |  |  |
+| Nikkarawa- | `נִיקַרַוָה` |  |  |
+| Harmanawan(ni)- | `חַרְמָנָה` |  | YB |
+| Astiru(wa)- | `אַסְתִּירוּוָה` |  |  |
+| Zurawan(ni)- | `צוֹר` | ★ | the biblical form |
+| Tamani(ya)- | `תֵּימָא` |  | the edition: "of Tayma"; the biblical form |
+| Malittispa- | `מַלִי־תֶשּׁוּבּ` |  | YC |
+| Astittarhunt- | `אַסְתִּיתַּרְחוּנְט` |  |  |
+| Tarnittispa- | `תַּרְנִי־תֶשּׁוּבּ` |  |  |
+| IsiKarittispa- | `אִיסִיקַרִי־תֶשּׁוּבּ` |  |  |
+| SiKara- | `סִיקָרָה` |  | YC ("cigar": vocalized) |
+| Halpawarri(ya)- | `חַלְפַּוַרִּי` |  |  |
+| Yahilattispa- | `יַחִילַ־תֶשּׁוּבּ` |  |  |
+| Tuwarsay(a)- | `תּוּוַרְסַי` |  |  |
+| Pinadawan(ni)- | `פִּינַדָה` |  |  |
+| Parisarma- | `פַּרִיסַרְמָה` |  |  |
+| PaPidaT(i)- | `פַּפִּידַתִּי` |  |  |
+| Urasarma- | `אוּרַסַרְמָה` |  |  |
+| Ihhassawan(ni)- | `אִיחַּסָּה` |  |  |
+| Muwa- | `מוּוָה` |  |  |
+| Kummawarri(ya)- | `קוּמַּוַרִּי` |  |  |
+| Parinkar(i)- | `פַּרִינְקָר` |  | a god |
+| DOMINUS-tiwad(i)- / Nannatiwadi(ya)- | `נַנִּיתִיוַדָה` |  | written with the sign "lord": read Nanni- as in MC 16 |
+| Sastura- | `סַסְתוּרָה` |  |  |
+| Kamana- | `קַמָנָה` |  | the town (the king is `קַמָנִי`) |
+| KanaPuwan(ni)- / KanaPu- | `קַנַפּוּ` |  |  |
+| Warpant(i)- | `וַרְפַּנְתִּי` |  |  |
+| Labarna- | `לַבַּרְנָה` |  |  |
+| Zaza- | `זַזָה` | ★ |  |
+| Za(za)- | `זַזָּא` | ★ | MC 18 |
+| Nuhuza- | `נוּחוּזָה` |  |  |
+| Ahhalli(ya)- | `אַחַלִּי` |  |  |
+| HaPuzi- | `חַפּוּזִי` |  |  |
+| ZilaParihha- | `זִילַפַּרִיחָה` |  |  |
+| Tarhuntiwarri(ya)- | `תַּרְחוּנְתִיוַרִּי` |  |  |
+| Tarhuntawarri(ya)- | `תַּרְחוּנְתַוַרִּי` |  |  |
+| Harranamu(wa)- | `חַרַנַמוּ` |  |  |
+| Harrall(i)- | `חַרַלִּי` |  |  |
+| Harrani(ya)- | `חַרַנִּי` |  |  |
+| Hawarizza- | `חַוָרָה` |  |  |
+| Santa-FRATER.LA- | `סַנְתַּ־אָח` |  | "Šanta (is) a brother": the second part is only a logogram |
+| Nann(i)- | `נַנִּי` | ★ | MC 24; the common noun nanni- "lord" has the same spelling: `[היתר שם: …]` |
+| FRATER.LA-wal(i)- | `אָח־וַלִי` |  | the first part is only a logogram |
+| Ludapa- | `לוּדַפָּה` |  |  |
+| Kamara- | `קַמָרָה` |  |  |
+| Kwanzayarr(i)- | `קְוַנְזַיָּרִי` |  |  |
+| Arimmi(ya)- | `אֲרִימִּי` |  |  |
+| Zahhamu- | `זַחַמוּ` |  |  |
+| APaKuruda- | `אַפַּקוּרוּדָה` |  |  |
+| Allummall(i)- | `אַלוּמַּלִּי` |  |  |
+| Zuzi(ya)- | `זוּזִי` | ★ |  |
+| Zarhanu- | `זַרְחַנוּ` |  |  |
+| La- | `לָא` | ★ |  |
+| Piyattarhunt- | `פִּיַּתַרְחוּנְט` |  |  |
+| Tiwadam(i)- | `תִּיוַדַמִי` |  |  |
+| Santamu- | `סַנְתַּמוּ` |  |  |
+| SarmuTa- | `סַרְמוּתָה` |  |  |
+| PaP(i)- | `פַּפִּי` | ★ |  |
+| Huhawal(i)- | `חוּחַוַלִי` |  |  |
+| Halpamu(wa)- | `חַלְפַּמוּ` |  |  |
+| Ista- | `אִיסְתָה` | ★ |  |
+| Tarhuwasu(wi)- | `תַּרְחוּוַסוּ` |  |  |
+| Tanima-FRATER.LA- | `תַּנִימַ־אָח` |  | the second part is only a logogram |
+| Huhurada- | `חוּחוּרָדָה` |  |  |
+| Amu- | `אָמוּ` | ★ |  |
+| Walinaya- | `וַלִינַיָּה` |  |  |
+| SaTarpa- | `סַתַרְפָּה` |  |  |
+| Zunamu- | `זוּנַמוּ` |  |  |
+| Halpattiwad(i)- | `חַלְפַּתִיוַדָה` |  |  |
+| Kazuppi(ya)- | `קַזוּפִּי` |  |  |
+| Azini(ya)- | `אֲזִינִי` |  |  |
+| Halpawan(ni)- | `חַלַבּ` | ★ | Aleppo: the folder's form |
+| Nannass(i)- | `נַנַּסִי` |  |  |
+| Zahhanann(i)- | `זַחַנַנִי` |  |  |
+| Zidi(ya)- | `זִידִי` | ★ |  |
+| TERRA.DEUS.DOMINA | (T) `גבירת האדמה` |  |  |
+| SOL2.DEUS.SOL | (T) `אֵל הַשֶּׁמֶשׁ` |  |  |
+| Hamiyatta- | `חַמִיַּתָּה` |  |  |
+| Masuwarizza- / Masuwar(i)- | `מַסוּוָרִי` |  | Til Barsip / Tell Ahmar |
+| Sauska- | `סַאוּסְקָה` |  | = Ištar by the Hurrian name (Šauška), written out here |
+| Tisuba- | `תֶּשּׁוּבּ` |  | the folder's form |
+| Sarruma- | `שַׁרּוּמָּה` |  | the folder's form |
+| Anaitta- | `אֲנַאִיתָּה` |  |  |
+| HaruHa- | `חַרוּחָה` |  |  |
+| Arpa- | `אַרְפָּה` | ★ |  |
+| Harranawan(ni)- | `חָרָן` |  | the biblical form |
+| Habadil(i)- | `חַפַּדִילָה` |  |  |
+| Ariyahina- | `אֲרִיַּחִינָה` |  |  |
+| Madil(i)- | `מַדִילִי` |  |  |
+| Ana- | `אָנָה` | ★ | a land |
+| Kwippattiwadi(ya)- | `קְוִיפַּתִיוַדָה` |  |  |
+| Taksala- | `תַּקְסָלָה` |  |  |
+| Tarpammi(ya)- | `תַּרְפַּמִּי` |  |  |
+| Parnawarri(ya)- | `פַּרְנַוַרִּי` |  |  |
+| Kaga- | `קָגָה` |  |  |
+| KwissisiTim(i)- | `קְוִיסִיסִתִימִי` |  |  |
+| Pihamm(i)- | `פִּיחַמִּי` |  |  |
+| Harranawizza- | `חָרַנַוִיזָה` |  |  |
+| usattamutt(i)- | `אוּסַתַּמוּתִּי` |  |  |
+| Iyam(i)- | `אִיַּמִי` |  |  |
+| Alawara- | `אֲלַוָרָה` |  |  |
+
+★ = always vocalized (bare, it is another Hebrew word); the others at their first occurrence in a file.
+
+## 4. Words
+| Luwian | Hebrew | Not | Note |
+|---|---|---|---|
+| *hantawatt(i)-*; *hantawattahi-* | `מלך`; `מלוכה` | `ממלכה` | |
+| *wattani=niya-* "lord of the country" | `אדון הארץ` | `מושל` | the title of Suhi's and Katuwa's house, beside "king" |
+| *tarrawann(i)-*; *tarrawanna-* | `הישר`; `יושר` | `צדיק`, `צדק` | as Hittite *ḫandant-*. By part of the literature also a title of rulers: the note at KA 1 |
+| *nann(i)-*; *nanni(ya)-* | `אדון`; `של האדון` | `בעל` | |
+| *hudarl(i)-*; *hudarlatt(i)-* | `עבד`; `כפוף` | | "servant of Tarhunt": ↔ `עבד ה'` [equivalent] |
+| CAPUT-*tti-* | `איש` | `אדם` | "(noble) person": the note once |
+| *nimuwizza-*; *niwarann(i)-*; *hams(i)-*; *hamsukkalla-* | `בן`; `ילד`; `נכד`; `נין` | | |
+| *huhadall(i)-*, *huhadi(ya)-*, *huhadinzi* | `של אבות אבותיי`, `אבות אבותיי` | | *tad(i)-* `אב` |
+| *20-tad(i)-*, *hartu-*, *FRATER.LA-* | `*בן־דוד*`; `*שושלת*`; `אח` | | kinsmen: glosses doubtful |
+| *wass-*, *wassammi-*; *wassar-* | `יקר` / `יקרה`; `חיבה` | `חסד`, `חן` | |
+| *azza-* | `אהב` | | gods love a king: ↔ 2 Sam 12:24 [equivalent] |
+| *salhant-* | `גדולה` | `ירושה`, `מלוכה` | "greatness (?)": the power handed down; mark nothing, note at KA 3 |
+| *walliya-* … *atri-* | the translator fixes one string for KC 3–5 (`את *נפשו* … רומם`) | | *atri-* `דמות`-like "person, self": `דמות` is reserved |
+| *uranu(wa)-* | `גידל` | | *ura-* `גדול` |
+| *usnu(wa)-* | `בירך` (gated) | | KT 14 "I did good to the house": by sense |
+| *landra-*; *irh(i)-*; *walilid-* | `הרחיב`; `גבול`; `תחום` | | ↔ Exod 34:24 |
+| *hattall(a)i-*; *marnu(wa)-*; *tannattahh-*; *zahh-* | `הכניע`; `השמיד`; `החריב`; `תקף` | `הכה` (allowed, not needed) | |
+| *harnissa-*; *hilana-*; *haristan(i)-*; *kuttassar(i)-* | `מבצר`; `שער`; `עלייה`; `לוח קיר` | | "upper floor"; orthostats |
+| DEUS.DOMUS; *hummadi-*; *asa-* | `בית הָאֵל`; `*מתחם*`; `מושב` | `היכל`, `מקדש` | |
+| *tarud-*; *wanid-*; *assu-*; *alaman-* | `פסל`; `מצבה`; `אבן`; `שם` | `צלם` | |
+| *isnu(wa)-*; *tanu(wa)-*; *tuwa-*; *tama-* | `הושיב`; `הציב`; `שָׂם`; `בנה` | | a god is "seated" |
+| *istr(i)-* + *ari-* | `ביד הרים` | | |
+| *haw(i)-*; *waw(i)-*; *turp(i)-*; *sarlatta-*; *sarla-* | `כבש`; `שור`; `לחם`; `מנחה`; `העלה` | `עולה`, `קורבן` | *ashar-* `*זבח דם*` |
+| *walla-* (a name); *i(ya)di-*; *tub(a)i-* | `מחק`; `הסיר`; `חרת` | `מחה` | *tubi-* "strike" = chisel in |
+| *la-*, *ahha la-*; *zartitt-* | `לקח`; `ביקש` (evil) | | |
+| *salissa-*; *tadariya-*; *tarbi ta-* | `היה תובע`; `קילל`; `עמד נגד` | `שטן`, `ארר` | |
+| *suri-*; *hasa-*; *sannawi-*; *attuwal-* | `שפע`; `שובע`; `טוב`, `טובה`; `רע`, `רעה` | | |
+| *izzista-*, *izzistai* | `כבוד`; `כיבד` (gated) | | |
+| *hattula-*; *saPisar-* / *saPisura-*; *had(a)ra-* | `בריאות`, `בריא`; `שלום`; `חיים` | | the letters |
+| *harwanni-*; *hadi-*; *assazza-*; *unun*; *manuhha* | `שלח`; `הודיע`; `אמר`; `עתה`; `כלל` | | |
+| *ahha* + verb; *sarra*, *zanta*, *anta*, *annan*, *parran*, *appanni* | in the Hebrew verb; else `מעל`, `למטה`, `פנימה`, `תחת`, `לפני`, `מאחור` | | *awi-* + *ahha* `חזר` |
+| *massanami-* | `נביא` (gated) | | HA 23: "one of the god", eDiAna "prophet": the note |
+| *tuppalalliya-*; *lalatt(i)-* | `כתב`; `לשון` | `שפה` | YB 19–20 |
+
+## 5. Weights and goods
+*mana-* `מָנֶה`; ARGENTUM `כסף`; *tarkasni(ya)-* `חמור`, as a measure `*חומר* (משא חמור)`; *arud(i)-* `סל`; *kuruppi* `*סל קטן*`. Goods whose sense is lost (*tapsallaiya*, *warma*, *hwisnamaya*, *halaral(l)a*, *mil(a)-*, *haspin*, *masrin-*, *kamara-*) are transcribed, vocalized, between `*…*`, one form in every letter.
+
+## 6. Who speaks
+Most stones say "I". Before a scene write who is the subject of each verb: in KA–KE the gods, the kinsmen, Katuwa; in YA–YC Yariri speaks of the child Kamani; in AR a son of Ariyahina speaks of Hamiyata's house; in LA–LF one merchant writes for himself and his company, and "you" changes between one man and many.
+
+## 7. Reserved words and traps (machine-read)
+### 7.1 Reserved and gated (Hebrew | licence on the folded transcription, lemmas and glosses, or NEVER | why)
+| Hebrew | Licence | Why |
+|---|---|---|
+| `אלוהים\|אלהים\|אלוהי\|אלוהינו` | NEVER | a god is `אֵל`, gods `אֵלִים` |
+| `צדיק\|צדק\|צדקה\|צדקתי\|צדקי\|צדיקים` | NEVER | *tarrawanni-* = `ישר` (1 Kgs 3:6; Ps 72) |
+| `משיח\|משח\|נמשח\|בחר\|נבחר\|בחיר` | NEVER | no Luwian word of election |
+| `חסד\|חסדי\|חסדים\|ישועה\|הושיע\|מושיע\|גאל\|גואל` | NEVER | the Psalms |
+| `ברית\|תורה\|מצווה\|מצוות\|חרם\|החרים` | NEVER | the Torah |
+| `ברך\|בירך\|יברך\|יברכו\|ברכה\|ברוך\|מבורך\|מברך` | `usnu` | *usnuwa-* only |
+| `כבוד\|כיבד\|יכבד\|כיבדתי\|לכבד\|מכבד\|נכבד\|נכבדים` | `izzist\|kwanzu` | *izzista-*; *kwanzu-* "heavy, important" |
+| `שלום\|שלומך\|שלומכם` | `sapis` | *saPisar-* only: *hattula-* is `בריאות` |
+| `נביא\|נביאים` | `massanami` | HA 23 |
+| `עולם\|לעולם\|עולמים\|לנצח\|נצח` | NEVER | KT 71–72 says it with the Moon and the Sun |
+| `קדוש\|קודש\|מקדש\|היכל\|משכן\|מזבח` | NEVER | `בית הָאֵל` |
+| `קורבן\|קרבן\|עולה\|שלמים\|חטאת\|אשם\|ניחוח\|זבחים` | NEVER | Leviticus; *sarlatta-* = `מנחה` |
+| `שטן\|מלאך\|מלאכים\|שאול\|נשמה` | NEVER | *salissa-* = `תובע` |
+| `ארור\|ארר\|יתארר\|נארר` | NEVER | *tadariya-* = `קילל` |
+| `דמות\|צלם\|ברא\|יצר\|תהום\|רקיע` | NEVER | Gen 1–2 |
+| `גלות\|הגלה\|יורש\|ירש\|ירושה\|נגיד` | NEVER | say what the Luwian says |
+| `עבד\|עבדו\|עבדי\|העבד\|עבדים` | `hudarl\|parnawa\|servant` | *hudarli-* |
+| `שמש\|השמש` | `tiwad\|tiwaz\|tiwar\|sol` | the sun sign |
+| `חכמה\|חכמתי\|חוכמה\|חוכמתי` | `attanassamm` | KT 17 |
+
+### 7.2 Traps (bare Hebrew | when the licence text has | why)
+| Hebrew | Condition | Why |
+|---|---|---|
+| `אל\|אלים\|אלי\|אליו\|אלה\|אלת` | `massan\|god\|deus` | `אֵל`, `אֵלִים`; and `אֶל` "to", `אֵלֶּה` in the same line |
+| `שם` | `alaman\|tuwa\|tuwih` | `שֵׁם` "name", `שָׂם` "put", `שָׁם` "there" |
+| `שמו` | `tuwanta` | `שָׂמוּ` "they put" ("his name") |
+| `נתנו` | `piyant` | `נָתְנוּ` "they gave" ("we gave") |
+| `האם` | `annatt` | `הָאֵם` ("whether") |
+| `לחם` | `hantawatt.*zahh` | bread / fought |
+| `שלח\|אמור` | `harwanni\|assazza` | imperative: `שְׁלַח`, `אֱמוֹר` |
+| `ישב` | `asa` | `יָשַׁב` / `יֵשֵׁב` |
+
+### 7.3 Misheard bare words (every text; the readers add to it)
+| Hebrew | Heard as |
+|---|---|
+| `חינם` | for free |
+| `מרצה` | lectures |
+| `במראה` | in the mirror |
+| `הזקנה` | the old woman |
+| `נחרת` | snored |
+| `לוחות הקיר` | wall charts |
+| `המושב` | the village |
+
+## 8. Formulas (regex on the folded transcription → regex on the unvocalized Hebrew, no punctuation)
+| F | Luwian | Hebrew | Note |
+|---|---|---|---|
+| F1 | `tipasassis tarhunzas` | `תרחונט השמימי` | the heavenly Tarhunt |
+| F2 | `karkamisizzas wattani=niyas` | `אדון הארץ של כרכמיש` | |
+| F3 | `wattani=niya` | `אדוני? הארץ` | |
+| F4 | `tadiyanza salhanza piy` | `גדולת אבי` | "gave me my father's greatness" |
+| F5 | `ammiy?a?di tarrawann[ia]di` | `יושרי` | "by my justice" |
+| F6 | `ahha wallai` | `ימחק` | erases |
+| F7 | `sali[sz]+a[tn]t?t?u` | `תובע` | "let them be prosecutors against him" |
+| F8 | `parran niyazzai\|ni(?:ya)?zzai kwatti` | `שלפניו יעבו?ר` | "he before whom it shall pass on": the later man |
+| F9 | `massana/?idi azzammis` | `אהוב האלים` | |
+| F10 | `tarhunzas karhuhas kubabas=ha` | `תרחונט קרחוחה וקובבה` | the triad of Karkamiš |
+| F11 | `nimuwizzas abas` | `בנו` | MC: father and son |
+| F12 | `suris hasas=ha` | `שפע ושובע` | |
+| F13 | `ahha=ba=wa kwi(?:ya)? awiha` | `וכאשר חזרתי` | |
+| F14 | `^assazza` | `^אל .*אמור` | the letters' head, as in every letter corpus: `אל X אֱמוֹר:` |
+| F15 | `pugnus\S* ?pugnus-lisi\|pugnuspugnus-lisi` | `בטוב תעמוד` | the letters' wish |
+| F16 | `appi hattula$` | `בריא` | "we too are well" |
+| F17 | `harwanni$` | `שלח` | "send!" |
+| F18 | `wassaradi` | `בחיבה` | |
+| F19 | `kwa(?:tta?)?nza asta` | `ילד` | YA 12 = YC 5: "while he was a child" |
+| F20 | `sannidi` | `יכסה` | covers the orthostats' place: `*יכסה*` |
+
+## 10. Self-test
+| Line | Expect | Hebrew |
+|---|---|---|
+| KA 7 | ok | `ואותי אדוני תַּרְחוּנְט, קַרְחוּחָה וקוּבַּבָּה, בזכות יושרי, אהבו.` |
+| KA 7 | err | `ואותי אדוני תַּרְחוּנְט, קַרְחוּחָה וקוּבַּבָּה, בזכות צדקתי, אהבו.` |
+| KA 25 | ok | `או את שמי ימחק,` |
+| KA 25 | err | `או את שמי יחליף,` |
+| KT 1 | ok | `אני אֲזַתִיוַדָה, איש אֵל הַשֶּׁמֶשׁ, עבד תַּרְחוּנְט.` |
+| KT 1 | err | `אני אֲזַתִיוַדָה, איש אל השמש, עבד תַּרְחוּנְט.` |
+| LB 10 | ok | `ואליי שְׁלַח!` |
+| LB 10 | err | `ואליי שלח!` |
+| YA 5 | err | `וגם שם שמעו אותו.` |
+| YB 13 | err | `ואת קַמָנִי, היו[רש], גידלתי.` |

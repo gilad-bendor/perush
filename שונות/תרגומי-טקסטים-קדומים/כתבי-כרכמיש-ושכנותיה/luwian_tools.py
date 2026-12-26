@@ -32,7 +32,7 @@ DOCS = os.path.join(ROOT, "sources", "eDiAna", "documents")
 sys.path[:0] = [os.path.join(ROOT, "הסיודוס"), os.path.join(ROOT, "tools")]
 import hesiod_tools as H  # noqa: E402
 
-P1, P2, P3 = "1-אזתיוודה-ומלך-אדנה", "2-סוחי-וקתווה", "3-יריריה-וקמני"
+P1, P2, P3 = "1-אזתיוודה-ומלך-אדנה", "2-סוחי-וקתווה", "3-ירירי-וקמני"
 P4, P5 = "4-מלכי-תל-אחמר", "5-מכתבי-אשור"
 # KEY: (project, Hebrew title, document id, id of the second copy or None)
 TEXTS = {
@@ -44,9 +44,9 @@ TEXTS = {
     "KC": (P2, "כרכמיש A2+3: קתווה", 10, None),
     "KD": (P2, "כרכמיש A12: קתווה", 11, None),
     "KE": (P2, "כרכמיש A23: קתווה", 13, None),
-    "YA": (P3, "כרכמיש A6: ירי", 16, None),
-    "YB": (P3, "כרכמיש A15b: ירי", 18, None),
-    "YC": (P3, "כרכמיש A7: ירי ובני הבית", 17, None),
+    "YA": (P3, "כרכמיש A6: ירירי", 16, None),
+    "YB": (P3, "כרכמיש A15b: ירירי", 18, None),
+    "YC": (P3, "כרכמיש A7: ירירי ובני הבית", 17, None),
     "MA": (P3, "כרכמיש A31: קמני", 21, None),
     "MB": (P3, "כרכמיש A4a: קמני", 23, None),
     "MC": (P3, "צ׳קה: קמני וסאסתורה", 22, None),
@@ -100,6 +100,11 @@ NOISE = re.compile(r"(?:\(?(?:[A-D]|obv\.|rev\.|figure|\d+|blank|continuity|eras
 
 def readable(w):
     return any(m["translation"] and m["translation"] not in ("?", "-", "gram") for m in w["morphemes"])
+
+
+def is_name(w):
+    """A name, not the common noun of the same letters (Nanni / nanni- "lord")."""
+    return w["lemma"][:1].isupper() or re.search(r"\((?:PN|DN|GN)\)|Assyr|Sabri", w["gloss"]) is not None
 
 
 @functools.lru_cache(None)
@@ -284,7 +289,7 @@ def brief(key, a=None, b=None, blind=False):
             if sim:
                 print("  like: " + ", ".join(f"{k} {l}" for _, k, l, _, _ in sim))
             continue
-        lems = [fold(w["lemma"]) for w in r["words"]]
+        lems = [fold(w["lemma"]) for w in r["words"] if is_name(w)]
         x = [hv for lm, hv, _, _, _ in names() if lm in lems] + [f"{f} `{h}`" for f, g, h, _ in formulas() if re.search(g, r["tr"])]
         if x:
             print("  fixed: " + " ; ".join(dict.fromkeys(x)))
@@ -331,7 +336,7 @@ def selftest():
 
 H.HERE, H.UNITS, H.HYMN_KEYS = HERE, {k: (t[0], t[1], None, None) for k, t in TEXTS.items()}, ()
 H.fl, H.flat, H.rows, H.license_text = fold, flat, rows, license_text
-H.caps_of = lambda r: {fold(w["lemma"]): True for w in r["words"]}
+H.caps_of = lambda r: {fold(w["lemma"]): True for w in r["words"] if is_name(w)}
 H.token_words = lambda r: [(t["form"], t["words"]) for t in r["toks"]]
 H.names, H.formulas, H.heb_parse, H.check_line = names, formulas, heb_parse, check_line
 H.REQUIRED[:] = []
