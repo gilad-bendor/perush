@@ -626,7 +626,7 @@ Each rule was learned the hard way on a real run; the run is named in brackets, 
 **The Homeric Hymns** [Round 15 run 6]
 - **Let the script write what a machine knows, and the translator what only he can say:** the draft gives one Hebrew item for every numbered word of the line, and `hesiod_tools.py compile` makes the full entry (form, lemma, parse) or refuses the line whose count is wrong. No word can be lost silently, and 2,342 lines were drafted in some 70 minutes of four translators' time.
   **Put rank 3 behind a command that refuses it until the line is compiled:** the first translator, who had only a rule, opened the whole English after 89 lines; the next three, who had the command, did not.
-  **What a character says is not what the poem says:** the narrator lets Hades "give" the seed, Persephone says he forced her; Hermes offers an oath and never swears it. Notes and introductions had made facts of both.
+  **What a character says is not what the poem says:** the narrator lets Hades "give" the seed, Persephone says he forced her; Hermes offers one oath (274) and swears another (383–384). Notes and introductions had made facts of both.
   **After three readings with the source beside it, the ear still found 144 lines** (`הזקנה` "the old woman" for old age, `מרצה` "lectures" for "appeases", `רעיית הבקר` "the cattle's wife"). A trap made from such a word is tested first on the word's innocent uses: `מטה` "down" and `הקרב` "the battle" fire everywhere.
 
 **Sumerian myths II: a goddess's search, a voyage, a wedding, two tales of the marsh** [Round 14 run 4]

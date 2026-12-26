@@ -6,8 +6,11 @@ The general brief is `reports/round-9/harmonization-brief.md` with §2 of `repor
 Corpora: `טקסים-חתיים/`, and the older Hittite texts that a split reaches (`חוקים-ובריתות/`, `מיתוסים-חתיים-וחוריים/`, `תפילות-חתיות/`, `כתבי-המלכים-החתיים/`).
 - Reader: the lines listed in the report, "Lines nobody read …", the fourteen changed lines of older texts, the footnotes and the prose of projects 6–9.
 - Splits, the lead's leanings: *penna-* of animals `נהג` everywhere (`הסיע` is heard as driving a car); *ambašši-* one form, the transcription; {GIŠ}*pattar* `סל`; *kurtali-* `סלסלה`; *ḫarziyalla-*: read HE again; `הָאָח` with a footnote in the Temple Instructions, Telipinu's companions too. DÍLIM.GAL, *dammeli-*, *ḫarganu-*: keep.
-- CTH 416 (RC) jumps from clause 249 to 251: look at HPM's page.
-- **First of all, by script and by the lead:** the older HPM editions parsed again with the mended `hpm2md.py` into a scratch folder and compared with ours: glued footnote numbers, dropped rows, translations with a wrong number. Only the transliteration lines and the licences may change, never the Hebrew without a reading.
+- **The re-parse of the older HPM editions** (done by script on 2026-12-26 into `/tmp/claude-0/s/338044940488/scratchpad/hpm-new/<edition>/`; the log beside it, `reparse.log`). 228 clauses differ from ours only by glued footnote numbers. The rest:
+  - **missing altogether from ours:** CTH 416, clauses 250 (*t(a)=uš=(š)ta šarā tumēni*) and 285 (*[(nu natta) pa]imi*): two clauses of a finished text (RC); CTH 324.4 § 4' 17; CTH 345.I.3.1 § 14'''' 150 (an empty line);
+  - composites that were empty in ours and are not: CTH 372 151, 378.4 61, 381 1 (see whether our line was translated from a manuscript, and whether it still stands beside the composite);
+  - CTH 391.1 126, 346.9 24, HL 291.2 41: small.
+- The manuscripts' rows and the German translations differ in many clauses more: see by a sample what changed (a note's number, a dropped Luwian row, a translation that stood at a neighbour's number), and whether any note of ours rests on a wrong one.
 
 ## Batch G – Greek (`run-6.md`)
 Corpus: `הסיודוס/`.
