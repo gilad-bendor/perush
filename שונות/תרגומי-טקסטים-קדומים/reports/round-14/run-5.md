@@ -47,7 +47,7 @@ With the verses: `parallels-index.md` and the `project.md` files.
 - **The king:** his insignia are taken before the first blow and given back before the second. He says that he struck no citizen's cheek. If his tears flow, Bēl is reconciled; if not, Bēl is angry.
 
 **The Bible** (shared motifs; in the first three the words are the same)
-- *bīta ukappar* and `וְכִפַּרְתֶּם אֶת הַבָּיִת` (Ezek 45:20; Lev 16:16): verb and object, in the first month. On the tablet it is a wiping, with a sheep's carcass; it says nothing of sins or of blood. The animal is a sheep, not a ram as the plan has it.
+- *bīta ukappar* and `וְכִפַּרְתֶּם אֶת הַבָּיִת` (Ezek 45:20): verb and object, in the first month; Lev 16:16 has the verb, of the sanctuary. On the tablet it is a wiping, with a sheep's carcass; it says nothing of sins or of blood. The animal is a sheep, not a ram as the plan has it.
 - Flesh threshed with thorns (Judg 8:7); to "eat the pieces of" a man, to accuse him (Dan 3:8).
 - The ruler struck on the cheek (Mic 4:14), measuring the sea (Isa 40:12), night and noon as hours of danger (Ps 91:5–6).
 
@@ -88,3 +88,6 @@ I read each of these in a list of before and after; no independent reader has.
 | *kippatu* | `חוג` (the sky) | `חישוק` (the king's hoop) in AK | keep by sense |
 | *šasû* | `צעק` | `קרא ל־` in AK, of calling a craftsman | keep by sense |
 | *bābu kamû* | `הפתח החיצון` (a house, BM) | `השער החיצון` (the netherworld, MA) | keep by sense |
+
+## Corrected after the report (the finalization, batch R, 2026-12-26)
+The sentence on *bīta ukappar* above (it had given Leviticus 16:16 the month too), three key findings of the index, three footnotes, the heads and introductions of BM and AK, and seven heading paragraphs (`harmonization-batch-R.md`). The 60 lines stand.

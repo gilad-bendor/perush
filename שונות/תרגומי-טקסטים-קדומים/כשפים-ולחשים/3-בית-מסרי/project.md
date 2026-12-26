@@ -13,7 +13,7 @@ Fragmentarium, so `composite.tsv` (label, text, tablets with their lines, the li
 `rites_base.py check`: every unbracketed word stands on a named tablet (0 problems). Labels `BM<text>.<line>` are ours; the literature's numbering (tablet and line of the series) stands beside the line in the translator's data.
 
 **What is missing:** eBL's Figurines text and most of Ritual Tablet A (only Sm.2004, = BM15, is public), and the incantations of which less than half is readable. The order of the texts inside the series is
-the tablets' (IM.77046 carries BM5–BM14 one after another); BM1–BM4 follow one another by the instruction at the end of each (1.16, 2.72, 3.18) and on Sm.1956 (BM1, BM2); what stood between BM4 and BM5, and where BM15 stood, is not certain.
+the tablets' (IM.77046 carries BM5, 7–9, 13 and 14 in this order; BM6 and 10–12 stand between them by K.19957, K.7664 and the line numbers of the series); BM1–BM4 follow one another by the instruction at the end of each (1.16, 2.72, 3.18) and on Sm.1956 (BM1, BM2); what stood between BM4 and BM5, and where BM15 stood, is not certain.
 
 | Text | Lines | What | Main tablets |
 |---|---|---|---|
@@ -22,7 +22,7 @@ the tablets' (IM.77046 carries BM5–BM14 one after another); BM1–BM4 follow o
 | BM3 | 18 | the standards | K.19957, K.2447 |
 | BM4 | 11 | the lifted arms | |
 | BM5 | 19 | the seven sages, the four of human birth | IM.77046, 1882,0522.559, VAT.13839 |
-| BM6 | 12 | the seven days | IM.77046 |
+| BM6 | 12 | the seven days | BM.38847, K.19957 |
 | BM7 | 12 | the seven of tamarisk | |
 | BM8 | 8 | the seven standards of gypsum | |
 | BM9 | 16 | clay figures | |
@@ -67,7 +67,7 @@ the tablets' (IM.77046 carries BM5–BM14 one after another); BM1–BM4 follow o
 - `את X אתה יודע, ואני אינני יודע`; `כל רע אשר בגוף הבית הזה יֶשְׁנוֹ`; `בין X, בין Y`, `בין אשר …`; `רוח־מגן של חסד, אֵלַת־מגן של חסד`; `באמירתך הנשגבת, אשר לא תוּמַר, ובהֵן הנאמן שלך, אשר לא יוחלף`.
 - For the later texts: *ša ina X izzazzu* `אשר ב/לX עומד`; *ulziz* `העמדתי`; MIN "ditto" for a name: the name itself; *urigallu ša gaṣṣi* `האוּרִיגַלּוּ של גיר`.
 
-**Lemma → Hebrew:** *ṭarādu* `הבריח`, *akāšu* D `גירש`, *sakāpu* `הדף`, *kašādu* D `הֵנִיס`, *duppuru* `הסתלק`, *nasāḫu* `נסח`; *qerû* `הזמין`; *bābu* `פתח`, *abullu* `שער`, *nērebu* `מבוא`; *puzru* `סתר`, *šaḫātu* `פינה`, *ḫurru* `חור`, *nigiṣṣu* `סדק`, *musâtu* `מקום הרחיצה`, *uršu* `חדר המשכב`, *arkatu* / *arku* `אחורי הבית`; *zumru* `גוף`; *šubtu* `מושב`; *manzāzu* `מעמד`; *ekkēmu* `חוטף`, *šagāšu* `רצח`, *ḫabbilu* `מְחַבֵּל` ★; *purussû parāsu* `גזרה, גזר` (Maqlû; the hymns have `הכריע הכרעה`); *mūdû* `יודע`, *mār ummâni* `בן האומנים`; *kamûtu* `לכודים`; *guzalû* `נושא הכס`; *idugallu* `השוער הגדול`; *telītu* `המיומנת`; *šagapūrtu* `הַגֵּאָה`.
+**Lemma → Hebrew:** *ṭarādu* `הבריח`, *akāšu* D `גירש`, *sakāpu* `הדף`, *kašādu* D `הֵנִיס`, *duppuru* `הסתלק`, *nasāḫu* `נסח`; *qerû* `הזמין`; *bābu* `פתח`, *abullu* `שער`, *nērebu* `מבוא`; *puzru* `סתר`, *šaḫātu* `פינה`, *ḫurru* `חור`, *nigiṣṣu* `סדק`, *musâtu* `מקום הרחיצה`, *uršu* `חדר המשכב`, *arkatu* / *arku* `אחורי הבית`; *zumru* `גוף`; *šubtu* `מושב`; *manzāzu* `מעמד`; *ekkēmu* `חוטף`, *šagāšu* `רצח`, *ḫabbilu* `מְחַבֵּל` ★; *purussû parāsu* `הכרעה, הכריע` (the hymns; since 2026-12-26 Maqlû too); *mūdû* `יודע`, *mār ummâni* `בן האומנים`; *kamûtu* `לכודים`; *guzalû* `נושא הכס`; *idugallu* `השוער הגדול`; *telītu* `המיומנת`; *šagapūrtu* `הַגֵּאָה`.
 The voices: *lebû* `יילל?`, *nabāzu* `פעה`, *nagāgu* `נהק`, *nabāḫu* `נבח`, *nazāzu* `חרחר` (so *naḫāru* keeps `נחר` for MA.43'); *i-ša₂-an-na-a* of the ox unidentified.
 
 **Names:** `אַלְמוּ`, `אַלַּמוּ`, `אַדְחַל־אַנְכִּי`, `אַדְחַל־כּוּגָה`, `אֶנְסִימַח`, `אוּרְגוּלּוּ` (Maqlû), stars `זַפּוּ`, `העול`, `שִׁתַּדַּרוּ` (Maqlû).

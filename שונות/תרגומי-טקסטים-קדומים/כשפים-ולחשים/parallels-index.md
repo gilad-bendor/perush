@@ -49,14 +49,14 @@ Maqlû (I–VIII and the Ritual Tablet, eBL `Mag/1/1`; Round 3, run 6). Labels: 
 1. **The house is a body, and a party in court.** It has a *zumru* that evil sits in (BM2.49), a counsel and a mind that have been altered (BM2.25–26), and a lawsuit (BM2.18). Its enemies are unknown to the exorcist, and known to the god (BM2.28–31).
 2. **The guards are made, fed, posted, and released.** Figures of clay are made beautiful, given bread and water and sent to their watch (BM9); at the end "Ea built you, Ea released you" (BM7.11), the figures go into the river and the drawings are wiped off (BM14.26).
 3. **To drive out an unknown demon, say all that it can be.** Ninety lines of "or you who …": a likeness, a place, an hour, a way of dying (MA.117–99'). Most of the verbs are iterative; and some of the demons are the dead whom nobody looks after (MA.85'–98').
-4. **The sages.** Seven, carps of the sea, born in the river, keep the designs of heaven and earth in order (BM5.1–9); of the seventh it is said only that he went up to heaven. Four more, of human birth, made gods angry or let a dragon out (BM5.10–17).
+4. **The sages.** Seven, carps of the sea, born in the river, keep the designs of heaven and earth in order (BM5.1–9); of the seventh it is said only that he went up to heaven. Of the four more, of human birth, one brought Ištar down from heaven, two made gods angry, and one let a dragon out (BM5.10–17).
 5. **The king's cheek.** He is stripped of his insignia, struck, brought before Bēl and made to kneel; he says that he struck no citizen's cheek; the insignia return, and he is struck again: if his tears flow, Bēl is reconciled (AK.415–452).
 6. **Secrets.** A prayer whose lines are counted may be seen by one priest only (AK.33–35), and that priest may not see the scouring of the temple (AK.364–365).
 
 **For the Bible** (shared motifs unless a word is the same)
-1. *bīta ukappar* (AK.354) ↔ `וְכִפַּרְתֶּם אֶת הַבָּיִת` (יחזקאל מה:כ), Lev 16:16: the same verb and object, in the first month [cognate]. Here it is wiping, with the carcass of a sheep; the tablet says nothing of sins or of blood. The carcass and the men who carried it stay outside (AK.357–363) ↔ Lev 16:22, 26 [divergence]. The same verb is used of a sick man's body (BM13.18, with bread; 15.17).
+1. *bīta ukappar* (AK.354) ↔ `וְכִפַּרְתֶּם אֶת הַבָּיִת` (יחזקאל מה:כ): the same verb and object, in the first month [cognate]; the verb also in Lev 16:16, of the sanctuary. Here it is wiping, with the carcass of a sheep; the tablet says nothing of sins or of blood. The carcass goes into the river, and the men who handled it stay outside (AK.357–363) ↔ Lev 16:22, 26 [divergence]. The same verb is used of a sick man's body (BM13.18, with bread; 15.17).
 2. "Threshed with thorns" (MA.91') ↔ `וְדַשְׁתִּי אֶת בְּשַׂרְכֶם אֶת קוֹצֵי הַמִּדְבָּר` (שופטים ח:ז) [cognate].
-3. `אכל קרצין` "to accuse" (AK.258; MA.81) ↔ Dan 3:8 [cognate].
+3. `אכל קרצין` "to accuse" (AK.258; the noun alone in MA.81) ↔ Dan 3:8 [cognate].
 4. The ruler struck on the cheek (AK.419) ↔ Mic 4:14; measuring the sea (AK.241) ↔ Isa 40:12; treading on the sea among the stars (AK.313) ↔ Job 9:8; night and noon as hours of danger (MA.7', 23') ↔ Ps 91:5–6.
 
 ## The table
@@ -81,7 +81,7 @@ Maqlû (I–VIII and the Ritual Tablet, eBL `Mag/1/1`; Round 3, run 6). Labels: 
 | בראשית ב:כב | II 124 | ina amāt ea bānîka u šamaš ilu namru | בדבר אֵאָה, בּוֹנְךָ, ושַׁמַשׁ, האל הזוהר, | `וַיִּבֶן יְהוָה אֱלֹהִים אֶת הַצֵּלָע` (בראשית ב:כב) | cognate | *banû* = `בנה` כפועל יצירה (`../../translation-guidelines.md` §6.7). |
 | בראשית ב:כב | III 18 | ša ēpištīya abtani ṣalamša | של עושתי – בניתי את צלמה. | `וַיִּבֶן יְהוָה אֱלֹהִים אֶת הַצֵּלָע` (בראשית ב:כב) | cognate | *banû* = `בנה` (I 96). |
 | בראשית ב:כב | BR1.2 | _ib-ba-ni_ _e-ṣé-em-tum_ | נבנתה עצם, | `וַיִּבֶן יְהוָה אֱלֹהִים אֶת הַצֵּלָע` (בראשית ב:כב) | cognate | *banû* ↔ : אותו שורש, על עצם ועל גוף. |
-| בראשית ג:ח | AK.280 | [arki(egir) tar-d]en-nu šá ki-iṣ u₄-mu e!-nu-ma e-liš | [אחרי] הסעודה השנייה של קרירות היום, את "אֵנוּמָה אֵלִישׁ" | `לְרוּחַ הַיּוֹם` (בראשית ג:ח) | equivalent | גם שם שעת היום נקראת על שם הקרירות. |
+| בראשית ג:ח | AK.280 | [arki(egir) tar-d]en-nu šá ki-iṣ u₄-mu e!-nu-ma e-liš | [אחרי] הסעודה השנייה של קרירות היום, את "אֱנוּמָה אֱלִישׁ" | `לְרוּחַ הַיּוֹם` (בראשית ג:ח) | equivalent | גם שם שעת היום נקראת על שם הקרירות. |
 | בראשית ג:יד | SN2.7 | _[_(x)] _⌈_x_⌉_ BÍL _ša_ AN _pí-ta-aš-šu-lam_ _id-di-iš-š[um]_ | … … של השמים, את הזחילה נתן לו. | `עַל גְּחֹנְךָ תֵלֵךְ` (בראשית ג:יד) | divergence | גם שם אל נותן לנחש את הזחילה; שם כקללה, כאן כמתנה. |
 | בראשית ד:ז | I 136 | ša utukku šēdu rābiṣu eṭemmu | של אוּטוּכּוּ, שֵׁדוּ, רוֹבֵץ, אִט, | `לַפֶּתַח חַטָּאת רֹבֵץ` (בראשית ד:ז) | cognate | *rābiṣu* "האורב (בפתח)" = `רֹבֵץ`, השד האורב, והחטאת של קין "רובצת" בפתח כמותו |
 | בראשית ד:ז | II 54 | lū ilu lemnu lū rābiṣu lemnu | בין אֵל רע, בין רוֹבֵץ רע, | `לַפֶּתַח חַטָּאת רֹבֵץ` (בראשית ד:ז) | cognate | *rābiṣu* = `רוֹבֵץ` (ראו I 136). |
@@ -227,7 +227,7 @@ Maqlû (I–VIII and the Ritual Tablet, eBL `Mag/1/1`; Round 3, run 6). Labels: 
 | במדבר ה:כג | VII 103 | ea mašmaš ilī upaṭṭir-ma mê uštābil | אאה, מלחש האלים, פטר – והוביל למים. | `וּמָחָה אֶל מֵי הַמָּרִים` (במדבר ה:כג) | divergence | **הדבר הרע נמחה במים**: בטקס הסוטה האלות נמחות אל המים והאשה שותה אותם; כאן הכשפים מותרים ונמסרים למים, שנושאים אותם הרחק. |
 | במדבר ה:כד | I 104 | mê kaššāpūti išqûʾinni | השקו אותי מים מכושפים, | `וְהִשְׁקָה אֶת הָאִשָּׁה אֶת מֵי הַמָּרִים הַמְאָרְרִים` (במדבר ה:כד) | divergence | מים "מְאָרְרִים" שמשקים כדי שיפעלו בגוף; אבל בתורת הסוטה הכהן הוא שמשקה, בפולחן גלוי, והמים בודקים אשמה; כאן המכשפים משקים בסתר. *šaqû* = `השקה` |
 | במדבר ה:כד | I 104 | mê kaššāpūti išqûʾinni | השקו אותי מים מכושפים, | `וְהִשְׁקָה אֶת הָאִשָּׁה אֶת מֵי הַמָּרִים הַמְאָרְרִים` (במדבר ה:כד) | cognate |  |
-| במדבר ה:כח | III 69 | ētebib kīma namri ina bīt purussêya | נִקֵּיתִי כַּזּוֹהֵר בבית גזרתי. | `וְאִם לֹא נִטְמְאָה הָאִשָּׁה וּטְהֹרָה הִוא וְנִקְּתָה` (במדבר ה:כח) | equivalent | אותו צמד, `טהורה … ונקתה`, כמו *ētelil* / *ētebib* כאן: היציאה הזכאית ממבחן המים. |
+| במדבר ה:כח | III 69 | ētebib kīma namri ina bīt purussêya | נִקֵּיתִי כַּזּוֹהֵר בבית הכרעתי. | `וְאִם לֹא נִטְמְאָה הָאִשָּׁה וּטְהֹרָה הִוא וְנִקְּתָה` (במדבר ה:כח) | equivalent | אותו צמד, `טהורה … ונקתה`, כמו *ētelil* / *ētebib* כאן: היציאה הזכאית ממבחן המים. |
 | במדבר ו:כה | DS5.10 | _bu-lu-um_ _li-wi-ru_ _pa-nu-š[u!]_ | "הבהמה – יאירו פניה, | `יָאֵר יְהוָה פָּנָיו אֵלֶיךָ` (במדבר ו:כה) | equivalent | פנים מאירות כסימן לטובה; שם פני האל, כאן פני הבהמה. |
 | במדבר יא:ה | V 53 | linnašpū kišpūša kīma pê liqqalpū kīma šūmī | יינשפו כשפיה כמוץ, יקולפו כשום, | `וְאֶת הַבְּצָלִים וְאֶת הַשּׁוּמִים` (במדבר יא:ה) | cognate | *šūmū* = `שׁוּם`. |
 | במדבר יא:יב | DS1.12 | _uḫ-ta-di-_<_ir_?/_ru_?> _ṣú-ḫa-re-e_ _i-na_ _bu-ud_ _ta-ri-tim_ | הפחיד נערים על כתף האומנת. | `כַּאֲשֶׁר יִשָּׂא הָאֹמֵן אֶת הַיֹּנֵק` (במדבר יא:יב) | equivalent | הקטן הנישא בידי אומן. |
@@ -619,7 +619,7 @@ Maqlû (I–VIII and the Ritual Tablet, eBL `Mag/1/1`; Round 3, run 6). Labels: 
 | תהלים נא:יב | V 107 | libbi kaššāpīya ka[ššāptīya līlil u likṣi] | לב מכשפי ומכ[שפתי – יטהר ויצטנן]. | `לֵב טָהוֹר בְּרָא-לִי אֱלֹהִים` (תהלים נא:יב) | divergence | **הלב הטהור**: בתהלים המתפלל מבקש אותו לעצמו; כאן המדבר מבקש אותו לאויביו – לב "טהור וקר" הוא לב שאין בו כוח לרעה. |
 | תהלים נב:ד | II 216 | [ni]nurta lā pādû [lišānk]i? lissuh | נִינוּרְתָּה, שאינו פודה, ינסח את [לשונך?], | `יַחְתְּךָ וְיִסָּחֲךָ מֵאֹהֶל` (תהלים נב:ז); `הַוּוֹת תַּחְשֹׁב לְשׁוֹנֶךָ` (תהלים נב:ד) | cognate | *nasāhu* = `נסח` (II 72; ושם, בתהלים, הלשון של הרשע: ). |
 | תהלים נב:ז | II 72 | naplisanni-ma bēlu usuhšunūti ina zumrīya | הבט אליי, אדון, ונסח אותם מגופי, | `יַחְתְּךָ וְיִסָּחֲךָ מֵאֹהֶל` (תהלים נב:ז) | cognate | *nasāhu* = `נסח` (`../../translation-guidelines.md` §6.7). |
-| תהלים נד:ג | I 114 | dīnī dīni purussâya purus | דון את דיני, גזור את גזרתי! | `וּבִגְבוּרָתְךָ תְדִינֵנִי` (תהלים נד:ג) | cognate | ראו 14. |
+| תהלים נד:ג | I 114 | dīnī dīni purussâya purus | דון את דיני, הכרע את הכרעתי! | `וּבִגְבוּרָתְךָ תְדִינֵנִי` (תהלים נד:ג) | cognate | ראו 14. |
 | תהלים נד:ו | II 102 | attā-ma dayyānī attā-ma rēṣūya | אתה הוא דייני, אתה הוא עוזרי, | `הִנֵּה אֱלֹהִים עֹזֵר לִי` (תהלים נד:ו) | equivalent |  |
 | תהלים נה:יד | IV 81 | lū ibru lū tappû | בין רֵעַ, בין חבר, | `וְאַתָּה אֱנוֹשׁ כְּעֶרְכִּי; אַלּוּפִי וּמְיֻדָּעִי` (תהלים נה:יד) | equivalent | הבוגד הוא בן־גילו ומכרו של המתפלל. |
 | תהלים נו:ט | I 118 | kīma mê nādi ina tīki liqtû | כמי נאד – בטפטוף יִכְלוּ! | `שִׂימָה דִמְעָתִי בְנֹאדֶךָ` (תהלים נו:ט) | cognate | *nādu* = `נֹאד` |
@@ -654,7 +654,7 @@ Maqlû (I–VIII and the Ritual Tablet, eBL `Mag/1/1`; Round 3, run 6). Labels: 
 | תהלים צ:ד | I 3 | alsi barārītu qablītu u namārītu | צעקתי אל הערבית, התיכונה והשחרית. | `וְאַשְׁמוּרָה בַלָּיְלָה` (תהלים צ:ד); `קוּמִי רֹנִּי בַלַּיְלָ (בַלַּיְלָה) לְרֹאשׁ אַשְׁמֻרוֹת` (איכה ב:יט) | equivalent |  |
 | תהלים צ:י | II 16 | ša kaššāpīya u kaššāptīya [a]rhiš hanṭiš napištašunu liblē-ma | של מכשפי ומכשפתי – מהרה, חיש, יכבו חייהם, | `כִּי־גָז חִישׁ וַנָּעֻפָה` (תהלים צ:י) | equivalent | `חִישׁ`, מהירות הכלייה. |
 | תהלים צ:י | II 224 | arhiš hanṭiš ša kaššāpīya u ka[ššāptīya] napištašunu li[blē-ma] | מהרה, חיש – של מכשפי [ומכשפתי] יכבו חייהם, | `כִּי־גָז חִישׁ וַנָּעֻפָה` (תהלים צ:י) | equivalent |  |
-| תהלים צא:ה | MA.23' | lū hāʾiṭu ša muṣlāli | או המְרַגֵּל של הצהריים, | `מִקֶּטֶב יָשׁוּד צָהֳרָיִם` (תהילים צא:ו); `מִפַּחַד לָיְלָה` (תהילים צא:ה) | equivalent | סכנה ששעתה בצהריים; ובאותו מזמור , כמו "המרגל של הלילה" ב־7'. מוטיב משותף. |
+| תהלים צא:ה | MA.23' | lū hāʾiṭu ša muṣlāli | או המְרַגֵּל של הצהריים, | `מִקֶּטֶב יָשׁוּד צָהֳרָיִם` (תהילים צא:ו); `מִפַּחַד לָיְלָה` (תהילים צא:ה) | equivalent | סכנה ששעתה בצהריים; ובאותו מזמור גם סכנת הלילה, כמו "המרגל של הלילה" ב־7'. מוטיב משותף. |
 | תהלים צא:ו | V 60 | utukku lemnu tušaṣbitāʾinni utukku lemnu liṣbatku[nūši] | אוּטוּכּוּ רע האחזתם בי – אוּטוּכּוּ רע יאחז אתכם! | `מִדֶּבֶר בָּאֹפֶל יַהֲלֹךְ; מִקֶּטֶב יָשׁוּד צָהֳרָיִם` (תהלים צא:ו) | equivalent | **השדים כמחלות** (60–67): הדבר והקטב של תהלים צא – כמו האוטוכו, האלו והלמשתו כאן. |
 | תהלים צא:יד | II 12 | hāsis šumēka teṭṭer ina dannati tagammil ina pušqi | את הזוכר את שמך – תציל ממצוקה, תחמול במצר. | `אֲשַׂגְּבֵהוּ כִּי־יָדַע שְׁמִי` (תהלים צא:יד) | equivalent | האל מציל את מי שמכיר את שמו. |
 | תהלים צד:ב | II 103 | attā-ma muterru ša gimillīya TU₆ EN₂ | אתה הוא המשיב את גמולי – לחש, קסם. | `הִנָּשֵׂא שֹׁפֵט הָאָרֶץ הָשֵׁב גְּמוּל עַל־גֵּאִים` (תהלים צד:ב) | cognate | *gimilla turru* = `השיב גמול`, שתי המלים קרובות (`../../translation-guidelines.md` §6.7; גילגמש: `המשיב גמול אביו`). |

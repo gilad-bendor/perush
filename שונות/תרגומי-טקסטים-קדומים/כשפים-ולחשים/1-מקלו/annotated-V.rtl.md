@@ -156,10 +156,10 @@
 
 ### 19
 `EN₂ dunnānu du[nn]ānu pāris purussêni`
-> קסם. *חסון, חסון*, גוזר גזרתנו,
-- **פירוק:** `EN₂` – "קסם"; `dunnānu` – *dunnānu* "חזק, חסון" (מן *danānu*); `du[nn]ānu` – "חסון"; `pāris` – *parāsu* G בינוני (סמיכות) ("גוזר"); `purussêni` – *purussû* + *-ni* ("גזרתנו").
+> קסם. *חסון, חסון*, מכריע הכרעתנו,
+- **פירוק:** `EN₂` – "קסם"; `dunnānu` – *dunnānu* "חזק, חסון" (מן *danānu*); `du[nn]ānu` – "חסון"; `pāris` – *parāsu* G בינוני (סמיכות) ("מכריע"); `purussêni` – *purussû* + *-ni* ("הכרעתנו").
 - **תרגומים:** eBL: "Incantation. Strong one(?), strong one(?), the one who decides our verdict,".
-- **הערות:** *dunnānu* – נדיר; אבוש: "Strong one(?)": `*חסון*` (בכתב נטוי; *danānu* = `חזק`, II 7). מי הוא – אל, או כוח – אינו ברור. *parāsu* / *purussû* = `גָּזַר` / `גְּזֵרָה` (`../renderings.md` §2.4).
+- **הערות:** *dunnānu* – נדיר; אבוש: "Strong one(?)": `*חסון*` (בכתב נטוי; *danānu* = `חזק`, II 7). מי הוא – אל, או כוח – אינו ברור. *parāsu* / *purussû* = `הִכְרִיעַ` / `הַכְרָעָה` (`../renderings.md` §2.4).
 
 ### 20
 `ina mahar nuska u girra šupêltī? šaknat`

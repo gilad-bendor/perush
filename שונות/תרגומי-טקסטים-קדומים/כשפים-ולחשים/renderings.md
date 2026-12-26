@@ -125,7 +125,7 @@ Vocalize at the first occurrence in each file; **always** where marked ★ (they
 | *kašādu* | הִשִּׂיג | *kāšid lemni u ayyābi* = `מַשִּׂיג רָע וְאוֹיֵב`. |
 | *dâku* | הָרַג | law corpus (*iddâk* = `יֵהָרֵג`). |
 | *mâtu* / *balāṭu*; *bulluṭu* | מֵת [cognate] / חָיָה; חִיָּה | **I 19, II 94, II 197:** `הִיא תָּמוּת וַאֲנִי אֶחְיֶה` ↔ שמות כב:יז `לֹא תְחַיֶּה` (the same D/Piel of "live"; *bulliṭanni* = `חַיֵּנִי`, תהלים קיט). |
-| *parāsu* (cut off; decide); *purussû* | גָּזַר; גְּזֵרָה | One verb: *iptaras alaktu* `גָּזְרָה (אֶת) הַהֲלִיכָה`, *taprusī ittīya ilī* `גָּזַרְתְּ מֵעִמִּי אֶת אֵלִי`, *liprus ḫayyattakunu* `יִגְזֹר אֶת אֵימַתְכֶם`, *purussâya purus* `גְּזֹר אֶת גְּזֵרָתִי`. |
+| *parāsu* (cut off) / (decide); *purussû* | גָּזַר / הִכְרִיעַ; הַכְרָעָה | By sense since 2026-12-26 (§13.6): *iptaras alaktu* `גָּזְרָה (אֶת) הַהֲלִיכָה`, *taprusī ittīya ilī* `גָּזַרְתְּ מֵעִמִּי אֶת אֵלִי`, *liprus ḫayyattakunu* `יִגְזֹר אֶת אֵימַתְכֶם`, *purussâya purus* `הַכְרַע אֶת הַכְרָעָתִי`. |
 | *dīnu*; *diānu*; *dayyānu*; *bēl dīni* | דִּין; דָּן [cognate]; דַּיָּן; בַּעַל דִּין | law corpus; *bēl dīnīya* = `בַּעַל דִּינִי` (the Mishnaic idiom). *dīnī dīni* = `דּוּן אֶת דִּינִי`. |
 | *ṭeḫû*; *qerēbu*; *sanāqu* | נִגַּשׁ; קָרַב [cognate]; הִגִּיעַ | (Gilgameš `ויגש`). |
 | *epēšu* (sorcery) | עָשָׂה | §2.1. |
@@ -299,7 +299,7 @@ files (`pars`, `incipits`).
 | I 112; II 144a | muʾabbit lemnūti attā-ma | `הורס הרעים – אתה הוא.` |
 | I 113a | ina ūmu annê ina d[īn]īya izizzammu | `ביום הזה, בד[י]ני עמוד לי!` |
 | II 145 | ina ūmi annî ina dīnīya izizzam-ma | `ביום הזה, בדיני עמוד לי,` |
-| I 114; II 24; II 108; II 131 | dīnī dīni purussâya purus / dēnī dīni purussâya purus | `דון את דיני, גזור את גזרתי!` |
+| I 114; II 24; II 108; II 131 | dīnī dīni purussâya purus / dēnī dīni purussâya purus | `דון את דיני, הכרע את הכרעתי!` |
 | I 115; II 15; II 109; II 132 | qumu kaššāpī u kaššāptī / qumi kaššāpī u kaššāptī | `בער את מכשפי ומכשפתי,` |
 | II 110; IV 140 | girra qumu kaššāpī u kaššāptī / girra qumi kaššāpī u kaššāptī | `גִּירָה, בער את מכשפי ומכשפתי,` |
 | II 111; IV 141 | girra quli kaššāpī u kaššāptī | `גִּירָה, קלה את מכשפי ומכשפתי,` |
@@ -665,7 +665,7 @@ Fixed by the coordinator **before the first line**. *(draft)* = "look for", neve
 | *parṣu*; *kīma ša ginâ*; *naqbītu*; *ikribu*; *šuʾillakku* | פולחן; כפי הקבע; אמירה; תפילה; נשיאת־יד | |
 | *gadalalû*; *agû*; *ḫaṭṭu*; *kippatu*; *miṭṭu*; *šubtu*; *paššūru* | מסך הפשתן; כתר; שרביט; חוג (the sky) / חישוק (the king's hoop); אַלָּה ★; מושב; שולחן | `פרוכת` never |
 | *bēru* (of time), *bēr mūši* | בֵּרוּ ★ | a double hour: a footnote |
-| *Enūma eliš* (the poem recited) | `"אֵנוּמָה אֵלִישׁ"` | the title, in quotation marks; a footnote with the creation corpus's Hebrew of its first line |
+| *Enūma eliš* (the poem recited) | `"אֱנוּמָה אֱלִישׁ"` | the title, in quotation marks; a footnote with the creation corpus's Hebrew of its first line |
 | *šasû* "call (a craftsman)" | קרא ל־ | by sense, a recorded split from Maqlû's `צעק`; the gate has the licence |
 | the stars | §1 where they stand; a common noun in Hebrew, a name transcribed | the modern identification in the note only as SEAL gives it |
 
@@ -696,7 +696,7 @@ The fixed strings, words and names of the finished parts (copied from the `proje
 - `פלוני בן פלוני, / שֶׁאֵלוֹ פלוני וְאֵלָתוֹ פלונית`; *ina* SAG of a person or a bed `אצל ראש`, of the wall `בראש הקיר`; *eṣru* `מצויר`.
 - `את X אתה יודע, ואני אינני יודע`; `כל רע אשר בגוף הבית הזה יֶשְׁנוֹ`; `בין X, בין Y`, `בין אשר …`; `רוח־מגן של חסד, אֵלַת־מגן של חסד`; `באמירתך הנשגבת, אשר לא תוּמַר, ובהֵן הנאמן שלך, אשר לא יוחלף`.
 - For the later texts: *ša ina X izzazzu* `אשר ב/לX עומד`; *ulziz* `העמדתי`; MIN "ditto" for a name: the name itself; *urigallu ša gaṣṣi* `האוּרִיגַלּוּ של גיר`.
-**Lemma → Hebrew:** *ṭarādu* `הבריח`, *akāšu* D `גירש`, *sakāpu* `הדף`, *kašādu* D `הֵנִיס`, *duppuru* `הסתלק`, *nasāḫu* `נסח`; *qerû* `הזמין`; *bābu* `פתח`, *abullu* `שער`, *nērebu* `מבוא`; *puzru* `סתר`, *šaḫātu* `פינה`, *ḫurru* `חור`, *nigiṣṣu* `סדק`, *musâtu* `מקום הרחיצה`, *uršu* `חדר המשכב`, *arkatu* / *arku* `אחורי הבית`; *zumru* `גוף`; *šubtu* `מושב`; *manzāzu* `מעמד`; *ekkēmu* `חוטף`, *šagāšu* `רצח`, *ḫabbilu* `מְחַבֵּל` ★; *purussû parāsu* `גזרה, גזר` (Maqlû; the hymns have `הכריע הכרעה`); *mūdû* `יודע`, *mār ummâni* `בן האומנים`; *kamûtu* `לכודים`; *guzalû* `נושא הכס`; *idugallu* `השוער הגדול`; *telītu* `המיומנת`; *šagapūrtu* `הַגֵּאָה`.
+**Lemma → Hebrew:** *ṭarādu* `הבריח`, *akāšu* D `גירש`, *sakāpu* `הדף`, *kašādu* D `הֵנִיס`, *duppuru* `הסתלק`, *nasāḫu* `נסח`; *qerû* `הזמין`; *bābu* `פתח`, *abullu* `שער`, *nērebu* `מבוא`; *puzru* `סתר`, *šaḫātu* `פינה`, *ḫurru* `חור`, *nigiṣṣu* `סדק`, *musâtu* `מקום הרחיצה`, *uršu* `חדר המשכב`, *arkatu* / *arku* `אחורי הבית`; *zumru* `גוף`; *šubtu* `מושב`; *manzāzu* `מעמד`; *ekkēmu* `חוטף`, *šagāšu* `רצח`, *ḫabbilu* `מְחַבֵּל` ★; *purussû parāsu* `הכרעה, הכריע` (the hymns; since 2026-12-26 Maqlû too); *mūdû* `יודע`, *mār ummâni* `בן האומנים`; *kamûtu* `לכודים`; *guzalû* `נושא הכס`; *idugallu* `השוער הגדול`; *telītu* `המיומנת`; *šagapūrtu* `הַגֵּאָה`.
 The voices: *lebû* `יילל?`, *nabāzu* `פעה`, *nagāgu* `נהק`, *nabāḫu* `נבח`, *nazāzu* `חרחר` (so *naḫāru* keeps `נחר` for MA.43'); *i-ša₂-an-na-a* of the ox unidentified.
 **Names:** `אַלְמוּ`, `אַלַּמוּ`, `אַדְחַל־אַנְכִּי`, `אַדְחַל־כּוּגָה`, `אֶנְסִימַח`, `אוּרְגוּלּוּ` (Maqlû), stars `זַפּוּ`, `העול`, `שִׁתַּדַּרוּ` (Maqlû).
 **Changes to renderings §13:**
@@ -718,9 +718,9 @@ The voices: *lebû* `יילל?`, *nabāzu* `פעה`, *nagāgu* `נהק`, *nabā�
 The demons: *nabalkutu* `דילג`, *šaḫāṭu* Gtn `זינק`, *ekēku* `התגרד`, *nabāṭu* `הבהיק`, *ḫiāru* `בחר`, *šalālu* "slither" `זחל`, *ganāṣu* `עיקם (אף)`, *ḫanāṣu* `חשף (שיניים)`, *gaṣāṣu* `חרק`, *naḫāru* `נחר`, *nabāḫu* `נבח`, *napalsuḫu* `השתטח`, *ṣâdu* `שוטט`, *ḫesû* `הסתתר`, *ḫalāpu* `חמק`; *asurrû* `ביב`, *tubkinnu* `ערמת הזבל`, *kibsu* `שביל`, *naʾīlu* `נחל`, *kizzu* `צפיר`, *bašmu* `פתן`, *ṣurārû* `לטאה`, *amirānu* `מי־עמידה`.
 The dead: *pāqidu* `פוקד`, *nāq mê* `מנסך מים`, *dâku* `הרג`, *nêru* `קטל`, *ṭabāḫu* `טבח`, *maḫāṣu* `מחץ`, *diāšu* `דש`, *patāḫu* `דקר`, *tarkullu* `עמוד־קשירה`, *gašīšu* `כלונס`, *šagaštu* `רצח`; *kimtu, nišūtu, salātu* `משפחה, קרובים, שְׁאֵר`.
 **Names:** `אֲסַלּוּחִי`, `לוּגַלְאוּרָה`, `שׁוּלְפַּאֵאָה`, `סִירְסִיר`, `לָגוּדָה`, `אֵאוּנִיר`, `אַנְדוּרוּנָה`, `לַלְגַר`, `אֶשֶּׁבּוּ`, `אַנְתַּשׁוּבּוּ`, `אוּבַּנוּאִילָה`, `חֶנְדּוּרְסַגָּה`, `שָׁרוּר`, `שַׁרְגַּז`, `מֶסְלַמְתַּאֵאָה`, `אַלָּתוּ`, `דוּרִי`, `דָרִי`, `אֶנְגַּרָה`, `נִינְגַּרָה`, `אַלַלָה`, `בֵּלִילִי`, `חוּלְתוּפּוּ`; the animals `נִירָחוּ`, `כוּזָזוּ`.
-**Splits:** *ḫiāṭu* `חקר` of the god (27, 86), *ḫayyāṭu* / *ḫāʾiṭu* the demon `מְרַגֵּל` (5', 7', 23', 24'; so Maqlû's *ḫayyāṭītu* `מְרַגֶּלֶת`; `חוקר` sounded like a detective); *parāsu* `גזר` (a decision, a road) / D `מגוזרים` (78'); *kullu* `החזיק`, *ṣabātu*, *aḫāzu* `אחז`; *itpēšu* `בקיא` beside *eršu* `נבון` (the hymns have *itpēšu* `נבון`); *nišū rapšātu* `האנשים הפרושים לרוחב` (hymns), *erṣetu rapaštu* `הארץ הרחבה`.
+**Splits:** *ḫiāṭu* `חקר` of the god (27, 86), *ḫayyāṭu* / *ḫāʾiṭu* the demon `מְרַגֵּל` (5', 7', 23', 24'; so Maqlû's *ḫayyāṭītu* `מְרַגֶּלֶת`; `חוקר` sounded like a detective); *parāsu* `גזר` (a road, a lot; a decision `הכריע`) / D `מגוזרים` (78'); *kullu* `החזיק`, *ṣabātu*, *aḫāzu* `אחז`; *itpēšu* `בקיא` beside *eršu* `נבון` (the hymns have *itpēšu* `נבון`); *nišū rapšātu* `האנשים הפרושים לרוחב` (hymns), *erṣetu rapaštu* `הארץ הרחבה`.
 
-**After review 3:** *utammīkunūši Asalluḫi* `הִשְׁבִּיעַ אתכם אסלוחי, …` (105'–109': the god is the subject, as in *lissuḫkunūši*), without a subject `השבעתי אתכם ב…` (118', 121'); *ekēku* `גירד`; *šamāmu* `*קפא*`; *asurrû* `ביב` (Maqlû; the pre-canonical DG, AN `תחתית הקיר`); *ukkiš* `סוּר` said to the evil one (9) / `גָּרֵשׁ` with an object (BM1.7).
+**After review 3:** *utammīkunūši Asalluḫi* `הִשְׁבִּיעַ אתכם אסלוחי, …` (105'–109': the god is the subject, as in *lissuḫkunūši*), without a subject `השבעתי אתכם ב…` (118', 121'); *ekēku* `גירד`; *šamāmu* `*קפא*`; *asurrû* `ביב` (Maqlû; since 2026-12-26 DG, AN too); *ukkiš* `סוּר` said to the evil one (9) / `גָּרֵשׁ` with an object (BM1.7).
 
 #### AK
 **Fixed strings (byte for byte):**
@@ -739,3 +739,9 @@ The dead: *pāqidu* `פוקד`, *nāq mê* `מנסך מים`, *dâku* `הרג`, 
 - **Always vocalized, checked by `verify` in the whole corpus** (`MISHEARD` in `incant_tools.py`): `נוֹצֵר`, `בַּכִּירָה`, `יֶשְׁנוֹ`, `הַטַּבָּח`, `תוּמַר`, `הִשְׁבִּיעַ`, `פִּיהָ`, `שַׁעַרְכֶם`, `בַּצֵּל`, `בַּשְּׁבִיל`, `בַּמַּהֲלָךְ`, `הַכָּפוּת`, `מְחוּצִים`, `שבאֵלוֹת`, `קְרָצִים`, `כּוֹבֵס`, `גוֹרַשׁ`, `בְּשָׂמִים`, `לְבֵנָה`, `הַמְּדַבֵּר`, `הַקֶּשֶׁר`, `מוּשָׂם`, `בִּדְבַר`, `מוֹסֵרַת`, `מֵי` before a noun.
   Never of tears: `הלכו` (`זלגו`); `תשקיע`, `משונה`, `כאחד הלילות`, `אף ילטף` are heard as something else.
 - Heard, and left because fixed: `מקטרת` (a pipe), `בין … בין`, `קנה רחמים`, `דוכן`, `נוּחַ!` ("at ease"): a footnote at the first place in each text.
+
+### 13.6 After the harmonization reader (2026-12-26)
+**2026-12-26 harmonization (after Round 14):** (`../reports/round-14/harmonization-batch-R.md`)
+- *purussû* `הכרעה`, *parāsu* of a decision `הכריע` (were `גזרה`, `גזר`), as in the hymns and for Sumerian *ka-aš bar* / *eš-bar*: Maqlû I 114 = II 24 = II 108 = II 131, II 81, II 82, III 69, V 19, RT 73'; BM2.18, BM13.3; MA.65. `גזרה` in this corpus is now only *lānu*, a person's figure; `גזר` is *parāsu* "cut off" (a road, terror, kin; `pāris ḫalḫalli` MA.65) and *šiāmu* of a fate.
+- *asurrû* `ביב` in the whole corpus (was `תחתית הקיר` in two lines): DG7.16, AN10.2, each with a footnote. Maqlû II 168 fills it with wash water, which the foot of a wall cannot bear.
+- Kept: *lānu* `גזרה` in Maqlû, DG1.2, SN1.1: `קומה` is *gattu*'s, and both stand in one passage (VII 56–57, 64–65). `קומה` only of a figure's height (AK.201).
