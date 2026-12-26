@@ -590,6 +590,7 @@ def _find_word(heb, hp):
     """The raw (vocalized) word of the line that strips to the name hp (its first word), prefixes and suffixes allowed."""
     first = hp.split()[0].split("־")[0]
     cands = {first} | ({first[1:]} if len(first) > 3 and first.startswith("ה") else set())
+    cands |= {c[:-2] + "ה" for c in cands if len(c) > 4 and c.endswith("ות")}
     for w in re.split(r"[\s־,.;:!?–—()\[\]]+", heb):
         p = strip_marks(w)
         for c in cands:

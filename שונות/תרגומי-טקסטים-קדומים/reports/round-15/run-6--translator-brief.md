@@ -53,6 +53,6 @@
 Bare forms heard as other words; small additions without `( )`; a clitic or a particle of emphasis dropped; one lemma in two Hebrew words; a present read as a past; notes, headings and introductions that say more than the lines or supply a motive; biblical idiom in notes; objects before their nouns for no reason; "!" on what is no order or wish; a hard line bent to the modern translation without a word.
 
 ## 6. After translator 1 (DM)
-- The strings of the earlier parts bind you: `<C>/renderings--homeric-hymns.md` §11 (11.1 DM, 11.2 AP). For any word, `lemma '<regex>'` and `grep` now show DM too. His `>` lines are your model of the voice.
+- The strings of the earlier parts bind you: `<C>/renderings--homeric-hymns.md` §11 (11.1 DM, 11.2 AP, 11.3 HR). For any word, `lemma '<regex>'` and `grep` now show DM too. His `>` lines are your model of the voice.
 - Lines carry no quotation marks round speeches (as in the whole corpus): let the line before make the speaker plain.
 - Bare `אל` ("to") is an error in a line that has θεός: write `אֶל`. A line whose brackets touch only endings: `[היתר סוגריים: רק סופים]`.
