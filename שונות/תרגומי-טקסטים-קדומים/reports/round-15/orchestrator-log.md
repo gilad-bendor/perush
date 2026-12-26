@@ -5,7 +5,7 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (HI7) | the Neo-Hittite kings (Hieroglyphic Luwian) | `session_01UnH1L2VtLMN494KbVZbMo2` | `translation-round-15-run-1` | 2026-12-26 10:36 UTC | running |
+| 1 (HI7) | the Neo-Hittite kings (Hieroglyphic Luwian) | `session_01UnH1L2VtLMN494KbVZbMo2` | `translation-round-15-run-1` | 2026-12-26 10:34 UTC | paused 11:11 UTC, resume in range B |
 | 2 (ZH7) | the Chuci core | | | | |
 | 3 (ZH8) | the Zhuangzi, the Inner Chapters | | | | **waits for the user's approval** |
 | 4 (GR1) | Greek sacred law and the afterlife | | | | |
@@ -34,3 +34,5 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 - 2026-12-26 10:32 UTC: batch H done and accepted. The re-parse: 198 editions, 170 changed, 225 transliteration lines repaired in 35 files; RC has its two clauses (250, 285); 97 lines read by a new reader (2 changed); 44 lines of splits; the lead read all 52 changed `>` lines beside their old form. **The mended `hpm2md.py` had a second fault** (it lost sigla), found by the batch agent: mended, and run 5's editions parsed again from the pages saved this morning.
 - 2026-12-26 10:34 UTC: the fifth-day dossier follows (HD 2:14, 2:16, 4:16, 4:17). Verified: `hittite`, `dossier`, `hesiod` 0 problems.
 - 2026-12-26 10:36 UTC: 47 minutes of range A are left, and runs 5 and 6 had their set-up and brief done in a quarter of an hour: run 1 launched after all, to set up its language and draft what it can, and to pause at the range's end. Range B (Sunday 27 December 22:00 UTC): run 1 resumed, runs 2 and 4 launched beside it, one agent each.
+- 2026-12-26 11:11 UTC: run 1 paused as planned, pushed at 096a312b: the corpus `כתבי-כרכמיש-ושכנותיה/` set up, 26 texts of 660 §§ chosen by a measured rule (the plan's 1,160 counted the small fragments), 255 §§ drafted, 182 of them reviewed from a blind reading. Next there: a blind review of A12, A23, A1a; then three independent groups (Yariri and Kamani; Tell Ahmar; the Assur letters).
+- **Range B's slots (3):** run 1, run 2, run 4, one agent each. When one of them ends, its slot goes to run 1's independent groups or to a finalization batch.
