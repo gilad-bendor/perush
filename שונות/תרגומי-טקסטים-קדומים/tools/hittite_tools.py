@@ -4,7 +4,7 @@
 (the elimination rituals, project 1). Run with python3 -I -B from any folder.
 
   hittite_tools.py units                      the texts (KEYs), their folder, base and line counts
-  hittite_tools.py data KEY [FROM [TO]] [--blind]  (--blind: without our Hebrew of similar lines, for a reviewer) a translator's line data: each base line (the composite), its words with
+  hittite_tools.py data KEY [FROM [TO]] [--blind]  (--blind: without a word of our Hebrew – no similar lines, names or gates –, for a reviewer) a translator's line data: each base line (the composite), its words with
                                               lemma and German gloss (CHiL; else TLHdig, by manuscript line or by form),
                                               every manuscript's line, the names / formulas / gates that apply, the
                                               Old Hittite or variant version of the same § (HL1), and the lines of the
@@ -1049,14 +1049,14 @@ def cmd_data(key, a=None, b=None):
         srcf = flat(r["text"])
         sfs = src_forms(key, r["text"])
         nn = [(h, st) for srx, h, hp, st in nm if any(re.search(srx, f) for f in sfs)]
-        if nn:
+        if nn and "--blind" not in sys.argv:
             print("- NAMES (renderings §H2): " + "; ".join(h for h, st in nn))
         for fid, grx, hrx, note in fs:
             if any(re.search(grx, f) for f in sfs):
                 print(f"- FORMULA {fid}: `{hrx}` ({note})")
         lt = license_text(key, r["label"])
         gated = [why for hx, lx, why in rs_ if lx and re.search(lx, lt)]
-        if gated:
+        if gated and "--blind" not in sys.argv:
             print("- GATES licensed here: " + "; ".join(gated))
         if srcf and len(srcf.split()) >= 3 and "--blind" not in sys.argv:
             for rr, k2, l2, n2, h in _similar(key, r["label"], srcf, corpus, allh)[:5]:

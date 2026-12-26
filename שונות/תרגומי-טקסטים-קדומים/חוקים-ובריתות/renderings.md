@@ -441,7 +441,7 @@ Egyptian loanword's); *parā ēpp-* "present" `הושיט`; *gulš-* `חקוק`;
 `נכנס`); *uwai-* (mid.) `כאב`; EGIR.UD-MI `בעתיד`; *idālawatar* `רעה`; *ar-* (mid.) `עמד`; *wātar* `מים`; *nekuz meḫur* `זמן
 הערב`; *ḫūdāk* `מיד`; *katta pai-* `לכו מטה`; *šarā šešuwanzi* `לשכב למעלה` (1 Sam 3:3); *karš-* (mid.) `ייחתך`; GE₆ `לילה`;
 *weḫ(ešk)-* `סבב` (*weḫtari* `יִסֹּב`, trap); *araḫza* / *andurza* `בחוץ` / `בפנים`; Ù = *tešḫa-* `שינה`; SANGA GAL.GAL / TUR.TUR
-`הכוהנים הגדולים / הקטנים`; *peran ḫuwai-* `רץ בראש` (HL1 *ḫuwai-* "flee" `ברח`: split by sense); *zammurai-* `בזז(?)`; BÀD
+`הכוהנים הגדולים / הקטנים`; *peran ḫuwai-* `רץ בראש` (HL1 *ḫuwai-* "flee" `ברח`: split by sense); *zammurai-* `פגע(?) ב־` (`בזז(?)` until 2026-12-26); BÀD
 `חומה`; *luriyaḫḫ-* `השפיל`, *luri-* `השפלה`; *nekumant-* `עירום`; NÍG.BA `מַתָּת` (HL1); *labarna-* `לַבַּרְנָה` (H2 row added);
 DINGIR-LÌ-ŠU `הָאֵל שלו` (`אלוהיו` reserved). **Tables (coordinator):** traps `אֹמֵן`, `יִסֹּב`; H2 *labarna*; the selftest IN 11.4
 ok-line replaced by the drafted line.
@@ -689,3 +689,5 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 **2026-12-23 harmonization (after Round 12):** *uzzatu* `זעם` (was `עברה`, *libbātu*'s word), singular in Hebrew: LH epilogue 3546′–3547′ `בזעמה / הגדול` (`reports/round-12/harmonization-batch-A.md`).
 
 **2026-12-25 harmonization (after Round 13):** *in-dub-ba* `תל־הגבול` (was `התחום`; as the texts of Lagaš): Lipit-Ištar 14. Kept by sense: *su* `יחליף` in LI and UN (= *riābu*). `הָאֵם` "the mother" vocalized where the bare word was heard as "whether": LH 1767′, 3424′, 3593′ (`reports/round-13/harmonization-batch-S.md`).
+
+**2026-12-26 harmonization (after Round 14):** *zammurai-* `פגע(?) ב־` (was `בזז(?)`): IN 11.7, 18.19, as MI 6.2 (`../reports/round-14/harmonization-batch-H.md`).

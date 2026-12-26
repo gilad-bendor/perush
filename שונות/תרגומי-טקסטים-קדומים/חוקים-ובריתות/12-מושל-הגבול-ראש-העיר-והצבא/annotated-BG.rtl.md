@@ -153,7 +153,7 @@
 `ša-ra-a pa-a-an-du nu KÁ.GAL{ḪI.A}-TIM lu-uš-ta-ni-i-e-eš-[ša]`
 > יעלו; ואת השערים הגדולים ואת השערים הקטנים
 - **פירוק:** `ša-ra-a pa-a-an-du` – šarā pai- "go up", imp. 3pl ("יעלו"); `KÁ.GAL{ḪI.A}-TIM` – KÁ.GAL "great gate", pl. ("השערים הגדולים"); `lu-uš-ta-ni-i-e-eš-[ša]` – luštani- "postern", acc. pl. + =a "and" ("השערים הקטנים").
-- **הערות:** *luštani-* הוא פשפש: פתח קטן בחומה, לצד השער הגדול או רחוק ממנו.
+- **הערות:** *luštani-* הוא שער צדדי: פתח קטן בחומה, לצד השער הגדול או רחוק ממנו.
 
 ### 9.3
 `ḫa-tal-wa-an-du nu za-ak-ki-e-eš pé-e-eš-ši-ia-an-du`
@@ -451,7 +451,7 @@
 ### 21.1
 `nam-m[a Š]A KÁ.GAL{ḪI.A}-TIM lu-uš-ta-ni-ia-aš i-la-na-aš SAG.DU{ME.EŠ}-uš`
 > ועוד: ראשי המדרגות של השערים הגדולים (ו)של השערים הקטנים
-- **פירוק:** `nam-m[a` – namma "further" ("ועוד"); `Š]A KÁ.GAL{ḪI.A}-TIM` – ŠA "of" + KÁ.GAL "great gate", pl. ("של השערים הגדולים"); `lu-uš-ta-ni-ia-aš` – luštani- "postern", gen. ("של הפשפשים"); `i-la-na-aš SAG.DU{ME.EŠ}-uš` – ilana- "step", gen. + SAG.DU "head", pl. ("ראשי המדרגות").
+- **פירוק:** `nam-m[a` – namma "further" ("ועוד"); `Š]A KÁ.GAL{ḪI.A}-TIM` – ŠA "of" + KÁ.GAL "great gate", pl. ("של השערים הגדולים"); `lu-uš-ta-ni-ia-aš` – luštani- "postern", gen. ("של השערים הקטנים"); `i-la-na-aš SAG.DU{ME.EŠ}-uš` – ilana- "step", gen. + SAG.DU "head", pl. ("ראשי המדרגות").
 
 ### 21.2
 `ŠA B[À]D URU{DIDLI.ḪI.A} {GIŠ*}IG*-an-te-eš {GIŠ}ḫa-at-tal-wa-an-te-eš`
@@ -913,8 +913,8 @@
 
 ### 36.4
 `iš-ḫi-ú-ul i-ia-an ku-e-*da-ni*-aš-kán URU-ri ⸢ku⸣-aš-ke-er na-aš-kán`
-> עשויה חובה: עיר אשר היו הורגים בה (את האשמים) –
-- **פירוק:** `iš-ḫi-ú-ul i-ia-an` – išḫiul "obligation" + iya- "make", part. n. ("עשויה חובה"); `ku-e-*da-ni*-aš-kán URU-ri` – kui- "which", d.-l. + =aš "them" + URU "town", d.-l. ("עיר אשר … בה (את האשמים)"); `⸢ku⸣-aš-ke-er` – kuen- "kill", iterative pret. 3pl ("היו הורגים").
+> החובה עשויה: עיר אשר היו הורגים בה (את האשמים) –
+- **פירוק:** `iš-ḫi-ú-ul i-ia-an` – išḫiul "obligation" + iya- "make", part. n. ("החובה עשויה"); `ku-e-*da-ni*-aš-kán URU-ri` – kui- "which", d.-l. + =aš "them" + URU "town", d.-l. ("עיר אשר … בה (את האשמים)"); `⸢ku⸣-aš-ke-er` – kuen- "kill", iterative pret. 3pl ("היו הורגים").
 
 ### 36.5
 `ku-wa-aš-kán-du ku-e-da-ni-ma-aš-kán URU-ri ar-ḫa pár-ḫi-iš-ke-er`
@@ -1065,6 +1065,7 @@
 `iš-ḫu-e-eš-ni-it NUMUN{ḪI.A}-it GU₄ UDU IGI{ḪI.A}-wa ḫar-ak nam-ma-an-kán`
 > הַחְזֵק עיניים, בָּעֲרֵמָה (של התבואה), בזרעים, בשוורים, בצאן; ועוד, לו
 - **פירוק:** `iš-ḫu-e-eš-ni-it` – išḫueššar "heap (of grain)", instr. ("בערמה"); `NUMUN{ḪI.A}-it` – NUMUN "seed", pl. instr. ("בזרעים"); `GU₄` – GU₄ "ox" ("בשוורים"); `UDU` – UDU "sheep" ("בצאן"); `IGI{ḪI.A}-wa ḫar-ak` – "keep eyes (on)", imp. 2sg ("החזק עיניים"); `nam-ma-an-kán` – namma "further" + =an "him" ("ועוד, לו").
+- **הערת שוליים:** הערמה, הזרעים והבהמות: כנראה מה שיש לספק לשבוי, כמו הגבינה והצמר שבשורה הבאה.
 
 ### 40.3
 `IŠ-TU GA.KIN.AG EM-ṢÍ SÍG{ḪI.A} aš-nu-ut ar-nu-wa-la-ša-ták-kán`

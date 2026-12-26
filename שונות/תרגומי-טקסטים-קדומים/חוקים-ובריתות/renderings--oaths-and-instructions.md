@@ -103,13 +103,15 @@ brackets; **never a bracket inside a Hebrew word**. An empty lacuna is `[…]`. 
 ## D4. Merged from translator 1 and reviewer 1 (BG, TM, MI; 2026-12-26; accepted by the coordinator)
 The full word lists (objects of the town, the watch, the fields; the unknown words that stay transliterated) are in project 12's `project.md`, Proposals: they bind PG, OL, OC. They change D1: *kappuwai-* `ספר` and EGIR-*an kappuwai-* `בדק` are two verbs; {LÚ}SIG₅ `קצין`; *šekan* `שֶׁקַן`.
 Settled: EGIR-*pa iya-* / *wete-* "make / build anew" `עשה` / `בנה מחדש` (`בחזרה` only of a way back); *zinna-* `סיים`; *peššiya-* `השליך` (of a bolt `הטיל`: "threw the lock away"); *anda=ma* `ונוסף על כך` / *namma* `ועוד`; the noun *naḫšaratt-* `יִרְאָה` ★; *tekkuš(ša)nu-* `הֶרְאָה` ★; `וכאשר ימות האויב, או שתוסדר המלאכה` (MI).
-Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד*` (MI, of a man); *karši* `בגלוי` (speech) / `*בנחרצות*` (fighting).
+*zammurai-* `פגע ב־`, marked as uncertain (IN 11.7, 18.19; MI 6.2). Kept by sense: *karši* `בגלוי` (speech) / `*בנחרצות*` (fighting).
 
 **PG (reviewer 2):** `מחזיקים חניתות` / `מחזיקים שרביטים` (the object after the verb); *awan arḫa pai-* `חלף על פני`; *araš ari memai* `חבר לחבר אומר`; ŠUKUR (KÙ.SI₂₂) GAR.RA `חנית מצופה (זהב)`; *parā* `קדימה` / *peran* `בראש`. The table of offices, places and positions: project 13, Proposals (binds OL, OC).
 
 **OL, OC (translator 1, reviewer 3):** the table of the repeated clauses stands in project 14, Proposals, first section; the refrain weighed and kept (38 copies). GÙB-*an uttar* `דבר *פסול*`, GÙB-*tar* `*פסלות*`; *šannā-* `העלים` / *munnāi-* `הסתיר`; *kuit* at the head of a clause `מפני ש…`; -*za* / =*šmaš* with *ilaliya-*, *šak-* `לעצמו`, `לכם`.
 
 **The last readers (2026-12-26):** *apāt* that points forward to a speech or an act `דבר כזה` (`את (הדבר) ההוא` only when it points back); `שתישמר לעתיד`; `בנפש שלמה`; `כמו ש… – מי שיעבור` (no `ו־` after an open "as"); LÍL `שדה הַבָּר`; *anda peššiya-* of a bolt `הטיל`; {LÚ}*šalašḫa-* `איש הַשַּׁלַשְׁחָה`. The lists: `review-last-reading.md` in every project.
+
+**2026-12-26 harmonization (after Round 14):** by batch agent H (`../reports/round-14/harmonization-batch-H.md`). *zammurai-* `פגע ב־`, uncertain, in all three places (IN 11.7, 18.19, were `בזז(?)`; MI 6.2, was `*פוגע בכבוד*`). The reader: MI 8.2 `*בן שבטו*` (*pankur*, starred as in OS1 9.9); BG 36.4 `החובה עשויה` (was `עשויה חובה`); TM 8.3 `*חוזר*` (the verb is lost). Kept by sense, by the lead's ruling: *šarra-*, *ḫenkan*, *pankur*, *ḫazziya-*, *daššu-* / *daššeš-*, *karši*, *luštani-*.
 
 ## H2. Names (machine-read; our keys only)
 | Source (regex) | Hebrew | ★ | Note |

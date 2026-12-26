@@ -104,3 +104,6 @@ I read each of these in a list of before and after; no independent reader has.
 | *daššu-*, *daššeš-* | `כבד` (a stone, OS2) | `חזק`, `עז` | keep by sense |
 | *karši* | `*בנחרצות*` (fighting, MI) | `בגלוי` (speech, TP) | keep by sense |
 | *luštani-* | `השער הקטן` | – | binding for later texts |
+
+## Corrected after the report (the finalization, batch H, 2026-12-26)
+The list of unread lines has 164 labels (not 168): 161 stand, three changed. MI was read truly blind by someone new: two lines changed. *zammurai-* is settled: `פגע ב־`, marked uncertain, in IN 11.7, 18.19 and MI 6.2. Four footnotes, some sentences of five introductions and of the findings were corrected (`harmonization-batch-H.md`).

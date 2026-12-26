@@ -13,11 +13,11 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 - 2026-12-26: **complete (first draft)**: every line translated, reviewed after a blind reading (`review-<KEY>.md`), read once more as Hebrew alone (`review-last-reading.md`), built; `verify --strict` 0 problems.
 
 ## Key findings
-- **Almost no reasons and no threats:** the text says who stands where, with what in his hand, who speaks to whom. Its order is of places (right, left, before, behind, one IKU apart), not of ranks alone.
+- **Almost no reasons or threats:** the text says who stands where, with what in his hand, who speaks to whom. Its order is of places (right, left, before, behind, one IKU apart), not of ranks alone.
 - **Leave to go out passes from mouth to ear up to the chief of the guard, and comes back as "let him go!"** (§§6–8); the king himself counts the man (8.4).
 - **The king is handed over**: from the chief of the palace servants to the chief of the guard when the coach sets out (19.6), and back when he steps down (47.2–47.3).
 - **Petitioners are brought to the king during his outing, one by one** (§§29–39), and each man who stands there has his side and his way back.
-- **34.2 and Ezek 46:9** are two orders for movement in a court, opposite to each other: back by the same way, never by the same gate.
+- **34.2 and Ezek 46:9** are two orders about the way back, opposite to each other: by the same way, never by the same gate.
 - **Three languages by name**: the barber is called in Hattic (12.2), "aside!" is said in Nesite (41.5), one lost call is in Luwian (55.1).
 
 ## Proposals
@@ -63,5 +63,5 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 | 16.4 | [equivalent] | שמואל ב טו:א | `וַחֲמִשִּׁים אִישׁ רָצִים לְפָנָיו` (שמואל ב טו:א) – גם שם אנשים רצים לפני מי שנוסע במרכבה. |
 | 21.7 | [equivalent] | מלכים ב יא:ח | `וְהִקַּפְתֶּם עַל הַמֶּלֶךְ סָבִיב אִישׁ וְכֵלָיו בְּיָדוֹ` (מלכים ב יא:ח) – גם שם ניתנת לשומרי המלך הוראה איפה לעמוד ומה להחזיק. שם הם סביבו, וכאן לפניו ומאחוריו. |
 | 29.11 | [equivalent] | שמואל ב טו:ב | `כָּל הָאִישׁ אֲשֶׁר יִהְיֶה לּוֹ רִיב לָבוֹא אֶל הַמֶּלֶךְ לַמִּשְׁפָּט` (שמואל ב טו:ב) – גם שם אנשים באים אל המלך עצמו להישפט. כאן כתוב מי מביא אותם, באיזה צד ובאיזה סדר. |
-| 34.2 | [divergence] | יחזקאל מו:ט | `לֹא יָשׁוּב דֶּרֶךְ הַשַּׁעַר אֲשֶׁר בָּא בוֹ` (יחזקאל מו:ט) – שתי הוראות על תנועה מסודרת בחצר, והן הפוכות: שם אין חוזרים בדרך שבאו בה, וכאן חוזרים דווקא בה. |
+| 34.2 | [divergence] | יחזקאל מו:ט | `לֹא יָשׁוּב דֶּרֶךְ הַשַּׁעַר אֲשֶׁר בָּא בוֹ` (יחזקאל מו:ט) – שתי הוראות על דרך החזרה, והן הפוכות: שם אין חוזרים בדרך שבאו בה, וכאן חוזרים דווקא בה. |
 | 43.5 | [equivalent] | בראשית מא:מג | `וַיִּקְרְאוּ לְפָנָיו אַבְרֵךְ` (בראשית מא:מג) – גם שם קוראים לפני המרכבה קריאה קבועה של מילה אחת, שפירושה אינו נאמר. |

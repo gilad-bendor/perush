@@ -158,9 +158,9 @@
 
 ### 6.2
 `na-aš-ta {D}UTU-ŠI za-am-mu-ra-a-ez-zi šu-ma-aš-ša-an e-ep-tén na-an MA-ḪAR {D}UTU-ŠI ú-wa-te-et-tén`
-> *ופוגע בכבוד* שִׁמְשִׁי – תִּפְסוּ אותו אתם, והָבִיאוּ אותו לפני שִׁמְשִׁי!
-- **פירוק:** `{D}UTU-ŠI` – "My Sun" ("שמשי"); `za-am-mu-ra-a-ez-zi` – zammurai- "insult", pres. 3sg ("פוגע בכבוד"); `šu-ma-aš-ša-an` – šumaš "you", pl. + =an "him" ("אתם … אותו"); `e-ep-tén` – epp- "seize", imp. 2pl ("תפסו"); `MA-ḪAR {D}UTU-ŠI` – MAḪAR "before" + "My Sun" ("לפני שמשי"); `ú-wa-te-et-tén` – uwate- "bring", imp. 2pl ("הביאו").
-- **הערות:** הציווי פונה אל אנשים אחרים בצבא, ברבים. *zammurai-* – ב־IN 11.7 ו־18.19 תרגמנו "בזז(?)", של עיר ושל נפש האלים; כאן, של המלך ובעקבות "דבר רע", פגיעה בכבוד. הפירוש אינו ודאי בשום מקום.
+> *ופוגע* בשִׁמְשִׁי – תִּפְסוּ אותו אתם, והָבִיאוּ אותו לפני שִׁמְשִׁי!
+- **פירוק:** `{D}UTU-ŠI` – "My Sun" ("בשמשי"); `za-am-mu-ra-a-ez-zi` – zammurai- "harm, insult", pres. 3sg ("פוגע"); `šu-ma-aš-ša-an` – šumaš "you", pl. + =an "him" ("אתם … אותו"); `e-ep-tén` – epp- "seize", imp. 2pl ("תפסו"); `MA-ḪAR {D}UTU-ŠI` – MAḪAR "before" + "My Sun" ("לפני שמשי"); `ú-wa-te-et-tén` – uwate- "bring", imp. 2pl ("הביאו").
+- **הערות:** הציווי פונה אל אנשים אחרים בצבא, ברבים. *zammurai-* – "פגע ב־", כמו ב־IN 11.7 (בעיר) ו־18.19 (בנפש האלים); כאן, אחרי "דבר רע", כנראה פגיעה בכבוד. הפירוש אינו ודאי בשום מקום.
 
 ### 6.3
 `nu ú-wa-mi {D}UTU-ŠI ut-tar ú-ki-la pu-nu-uš-mi BE-LU{MEŠ} ku-i-e-eš ÉRIN{MEŠ} ANŠE.KUR.RA{ḪI.A} a-ú-ri-uš`
@@ -196,7 +196,7 @@
 
 ### 8.2
 `ŠA É-ŠU ŠA ŠEŠ-ŠU DAM-ŠU ḫa-aš-ša-an-na-aš-ši pa-an-ku-na-aš-ši {LÚ}ka-e-na-an-ti {LÚ}a-re-eš-ši`
-> מביתו, אחיו, אשתו, בן משפחתו, בן שבטו, מחותנו, חברו,
+> מביתו, אחיו, אשתו, בן משפחתו, *בן שבטו*, מחותנו, חברו,
 - **פירוק:** `ŠA É-ŠU` – ŠA "of" + É "house" + -ŠU "his" ("מביתו"); `ŠA ŠEŠ-ŠU` – ŠA "of" + ŠEŠ "brother" ("אחיו"); `DAM-ŠU` – DAM "wife" ("אשתו"); `ḫa-aš-ša-an-na-aš-ši` – ḫaššannašši- "of the family" ("בן משפחתו"); `pa-an-ku-na-aš-ši` – pankunašši- "of the clan" ("בן שבטו"); `{LÚ}ka-e-na-an-ti` – kaenant- "in-law", d.-l. ("מחותנו"); `{LÚ}a-re-eš-ši` – ara- "friend", d.-l. + =šši "his" ("חברו").
 
 ### 8.3

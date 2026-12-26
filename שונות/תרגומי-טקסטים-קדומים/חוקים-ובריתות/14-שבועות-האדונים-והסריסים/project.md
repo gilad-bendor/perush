@@ -18,7 +18,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 - **The disloyal man is quoted**: "am I not your lord's son too?" (OL 4.3), "come, let us stand with another!" (OL 15.4), "if it goes hard with us, we shall stand behind that one" (OL 12.5–12.7), "he who made me swear – his day has come round" (OC 14.7–14.8), "on this tablet these words do not stand" (OC 29.1–29.2).
 - **Two oaths, one set of clauses**: the refrain stands in 38 lines, letter for letter; where the Hittite is the same the Hebrew is the same.
 - **The danger comes from the king's own family**: his brothers are many, the land is full of the seed of kingship (OC 2.4–2.8), and only one line is to be known "for lordship".
-- **"Do not conceal it from me"** (OC 23.4) is close to 2 Sam 14:18, a king who questions.
+- **"Do not conceal it"** (OC 23.4) is close to 2 Sam 14:18, a king who questions.
 - **The sense of LÚ.SAG** (eunuch, or courtier) is debated; the tablets do not decide.
 
 ## Proposals
