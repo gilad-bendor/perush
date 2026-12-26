@@ -24,6 +24,10 @@ Prayers if a later round wants them beside the rites.
 | 3 | `3-טקסי-המתים-של-המלכים/` | The royal funerary ritual *šalliš waštaiš* (D1, D8, D10, D12, CTH 450); the bones (BT, 451); the Journey of the Soul (JS, 457.7) | Hittite, older roots, NS copies | 1 Sam 31; Amos 6; Jer 9, 16; Isa 14 |
 | 4 | `4-האלים-הקדמונים-ואלת-הלילה/` | The primeval gods (DG, CTH 446); the new temple of the Deity of the Night (NG, CTH 481) | Middle Hittite, Kizzuwatna | 1 Sam 28; Lev 14:33–53; Exod 29; Ezek 43 |
 | 5 | `5-כעס-האל-ונדרי-המלכה/` | The oracle inquiry on the deity of Arušna (OA, CTH 566); dreams and vows of the royal couple (QV, CTH 584) | Hittite, 13th c. BCE | 1 Sam 14; 2 Sam 21; Gen 28; 1 Sam 1 |
+| 6 | `6-משתיגה-נגד-ריב-במשפחה/` | **Maštigga** against a family's quarrel, three versions (MA1–MA3, CTH 404.1.I–III) | Hittite, Kizzuwatna tradition | Lev 16; Num 5; Num 19 |
+| 7 | `7-נשים-מרפאות/` | The healing women: **Paškuwatti** (PK, CTH 406), **Alli** (AL, CTH 402), **Tunnawiya**'s ritual of the river (TU, CTH 409.I) | Hittite; PK and AL from Arzawa | Gen 28; 1 Kgs 3, 18; Ps 109 |
+| 8 | `8-לידה-וטהרה-בקיזוותנה/` | Birth and purity: **Papanikri** (PN, CTH 476), a birth ritual (BI, CTH 477), **Ammiḫatna** (AI1, CTH 471), Ammiḫatna, Tulbi and Mati (AI2, CTH 472) | Hittite with Hurrian terms, Kizzuwatna | Lev 12, 14, 22; Num 5; Hos 13:13 |
+| 9 | `9-מגפה-ולשון-רעה/` | Against plague: **Zarpiya** (ZR, CTH 757), **Tapalazunauli** (TA, CTH 424.1); against the evil tongue: **Ambazzi** (AB, CTH 429.1), **Uruwanda** (UR, CTH 411) | Hittite; ZR with Luwian lines | Exod 12:23; Lev 16:22; Ps 12, 64, 109; 1 Sam 12:3 |
 
 ## Shared conventions
 - The Hittite language tables (names, gates, formulas, traps) are shared with the law corpus and read by
@@ -45,5 +49,12 @@ Prayers if a later round wants them beside the rites.
 
 Projects 2–5: 2,689 entries, four translators, four independent reviewers (314 lines changed), 171 parallels rows, print stubs. Report: `../reports/round-11/run-4.md`.
 
-The corpus tool is `../tools/hittite_tools.py` (keys AS, UH, PU, AM, AM2; RC, PB; D1, D8, D10, D12, BT, JS; DG, NG; OA, QV); the parallels index is built by
+| 6 | `6-משתיגה-נגד-ריב-במשפחה/` (MA1 256, MA2 215, MA3 121) | **Complete (first draft)** 2026-12-26 (Round 15 run 5) |
+| 7 | `7-נשים-מרפאות/` (PK 141, AL 311, TU 230) | same; TU is our composite and our reading |
+| 8 | `8-לידה-וטהרה-בקיזוותנה/` (PN 209, BI 88, AI1 224, AI2 78) | same; Kuwanni (CTH 474.1) left out as too damaged (55 %) |
+| 9 | `9-מגפה-ולשון-רעה/` (ZR 118, AB 208, TA 58, UR 25) | same |
+
+Projects 6–9: 2,282 entries, four translators, four blind reviewers (133 lines changed), two readers of the Hebrew alone (83), 62 parallels rows, print stubs. Their tables: `renderings--healing-and-purity.md`. Report: `../reports/round-15/run-5.md`.
+
+The corpus tool is `../tools/hittite_tools.py` (keys AS, UH, PU, AM, AM2; RC, PB; D1, D8, D10, D12, BT, JS; DG, NG; OA, QV; MA1–MA3, PK, AL, TU, PN, BI, AI1, AI2, ZR, AB, TA, UR); the parallels index is built by
 `build_parallels_index.py` here (it also writes each text's "Part <KEY>: parallels index" into the project's `project.md`).
