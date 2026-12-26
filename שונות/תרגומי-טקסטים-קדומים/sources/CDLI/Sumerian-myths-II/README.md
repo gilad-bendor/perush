@@ -1,0 +1,6 @@
+# CDLI: composites and single tablets of five Sumerian texts (Round 14 run 4)
+
+- **URL:** https://cdli.earth – composites P469522 (Q000340, Inana and Šu-kale-tuda), P448729 (Q000349, Nanna-Suen's Journey), P469662 (Q000354, the Marriage of Martu), P478976 (Q000793, the Home of the Fish), P478977 (Q000794, the Heron and the Turtle); each as `https://cdli.earth/artifacts/<number>/json`, whose `witnesses` embed the tablets' ATF.
+- **Retrieved:** 2026-12-26. **Licence:** CDLI data, CC0 (committed). The transliterators of the single tablets and of the English in their files are not named in the export.
+- **Files:** `Q…--composite.atf`; `P…--Q….atf`, the tablets that CDLI has transliterated (SKT 6 of 15, NSJ 21 of 31, MTU its only one, FSH 3 of 8, HRT none of 7); `score-<KEY>.tsv`, made by `tools/cdli_score.py`: each composite line with its tablets' lines and CDLI's English (all of MTU, 44 lines of SKT, 79 of FSH, a few of NSJ).
+- **Use:** control of the base (rank 1 stays the ORACC / ETCSL composite), variants, and rank 3 (the English). **The placing of a broken tablet line is a guess** (last column: `link` = CDLI's own link; a number = the share of signs found; `order` = by its place between two placed lines); P346110 (NSJ, Ur) is placed badly where a tablet line holds two lines of the composite.

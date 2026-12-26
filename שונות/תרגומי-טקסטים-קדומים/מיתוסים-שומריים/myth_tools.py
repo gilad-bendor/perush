@@ -1,4 +1,4 @@
-"""The Sumerian myths of the gods (Round 10 run 2, 2026-12-21): the corpus `מיתוסים-שומריים/`.
+"""The Sumerian myths of the gods (Round 10 run 2, 2026-12-21; Round 14 run 4, 2026-12-26): the corpus `מיתוסים-שומריים/`.
 
 Five ETCSL composites (base, rank 1). ORACC does not answer from the cloud and its zip is not local, so the licence of
 every gate is the ETCSL transliteration + ETCSL's own TEI lemmas (`lemma[label]`, the ORACC-like shape the inherited
@@ -11,6 +11,12 @@ gates read), aligned to the composite lines by content; every morphological anal
   3-נישואי-אנליל:
     ENL  Enlil and Ninlil        1.2.1   annotated-ENL.rtl.md
     SUD  Enlil and Sud           1.2.2   annotated-SUD.rtl.md  (Version A: A1 …, B1 …; Version B: V.1 …)
+Round 14 run 4 (base: ETCSL's composite as ORACC epsd2/literary has it, with lemma AND morphology; ETCSL's site was down):
+  4-אינאנה-ושוכלטודה    SKT  Inana and Šu-kale-tuda     1.3.3  Q000340
+  5-מסע-ננה-לניפור      NSJ  Nanna-Suen's Journey       1.5.1  Q000349
+  6-נישואי-מרטו         MTU  The Marriage of Martu      1.7.1  Q000354
+  7-סיפורי-הביצה        HRT  The Heron and the Turtle   5.9.2  Q000794  (segments A, B)
+                        FSH  The Home of the Fish       5.9.1  Q000793  (segments A, B, C)
 
 Built on ../קנון-בית-הטבלה/canon_tools.py (imported: `verify`, `rel`, `lexmap`, the Psalm gates RESERVED_C, and through
 it ../העולם-התחתון/netherworld_tools.py with the corpus-wide Sumerian gates, traps and formulas), as ur3_tools.py.
@@ -19,7 +25,8 @@ This corpus's own gates: RESERVED_M (renderings.md §4).
 Usage (python3 -I -B, from any directory):
   myth_tools.py verify KEY|all [--strict]   entries = ETCSL's line list; backticked line = ETCSL's; gates licensed by the
         transliteration + the ETCSL lemma line; traps; formulas; translation = `>` lines.
-  myth_tools.py build [1|2|3]              each project's translation.rtl.md; then verify.
+  myth_tools.py score KEY FROM TO          what CDLI's single tablets have in these lines (Round 14's texts).
+  myth_tools.py build [1|…|7]              each project's translation.rtl.md; then verify.
   myth_tools.py lines KEY FROM TO          the base lines with ETCSL's lemmas (the translator's data).
   myth_tools.py tr KEY FROM TO             ETCSL's English paragraphs for these lines (rank 3: AFTER drafting).
   myth_tools.py skel KEY                   write the skeleton annotated-KEY.rtl.md (once; never over a drafted file).
@@ -47,6 +54,7 @@ _wspec.loader.exec_module(wb)
 
 TOOL = 'myth_tools.py'   # named in the generated header; a tool that imports this one sets its own
 P1, P2, P3 = '1-מעשי-נינורתה', '2-אינאנה-ואנקי', '3-נישואי-אנליל'
+P4, P5, P6, P7 = '4-אינאנה-ושוכלטודה', '5-מסע-ננה-לניפור', '6-נישואי-מרטו', '7-סיפורי-הביצה'
 TEXTS = {
     'LUG': dict(d=P1, name='Lugal-e', no='1.6.2', slug='Lugal-e'),
     'ANG': dict(d=P1, name='Angim', no='1.6.1', slug='Angim'),
@@ -54,15 +62,24 @@ TEXTS = {
     'ENL': dict(d=P3, name='Enlil and Ninlil', no='1.2.1', slug='Enlil-and-Ninlil'),
     'SUD': dict(d=P3, name='Enlil and Sud', no='1.2.2', slug='Enlil-and-Sud',
                 versions=[('Version A', ''), ('Version B', 'V.')]),
+    'SKT': dict(d=P4, name='Inana and Šu-kale-tuda', no='1.3.3', slug='Inana-and-Shu-kale-tuda', q='Q000340'),
+    'NSJ': dict(d=P5, name="Nanna-Suen's Journey to Nibru", no='1.5.1', slug='Nanna-Suens-Journey-to-Nibru', q='Q000349'),
+    'MTU': dict(d=P6, name='The Marriage of Martu', no='1.7.1', slug='Marriage-of-Martu', q='Q000354'),
+    'HRT': dict(d=P7, name='The Heron and the Turtle', no='5.9.2', slug='Heron-and-the-Turtle', q='Q000794'),
+    'FSH': dict(d=P7, name='The Home of the Fish', no='5.9.1', slug='Home-of-the-Fish', q='Q000793'),
 }
-ORDER = {P1: ['LUG', 'ANG'], P2: ['IE'], P3: ['ENL', 'SUD']}
-KEYS = [k for d in (P1, P2, P3) for k in ORDER[d]]
+ORDER = {P1: ['LUG', 'ANG'], P2: ['IE'], P3: ['ENL', 'SUD'], P4: ['SKT'], P5: ['NSJ'], P6: ['MTU'], P7: ['HRT', 'FSH']}
+KEYS = [k for d in ORDER for k in ORDER[d]]
 
 for _k, _t in TEXTS.items():
     _t['p'] = os.path.relpath(os.path.join(HERE, _t['d']), ct.HERE)   # canon_tools joins its own HERE with 'p'
     _t['etcsl'] = f'ETCSL/{_t["no"]}--{_t["slug"]}/transliteration.md'
     _t['etr'] = f'ETCSL/{_t["no"]}--{_t["slug"]}/translation.md'
     _t['cxml'] = f'ETCSL/{_t["no"]}--{_t["slug"]}/c.{_t["no"]}.xml'
+    if 'q' in _t:
+        _d = f'ORACC/epsd2-literary--{_t["q"]}--{_t["slug"]}'
+        _t['etcsl'], _t['oracc'] = f'{_d}/transliteration.md', f'{_d}/{_t["q"]}--lemmatised-morph.md'
+        _t['score'] = f'CDLI/Sumerian-myths-II/score-{_k}.tsv'
     ct.TEXTS[_k] = _t
 
 # This corpus's gates (renderings.md §4). Gen 1–4 and 6–9 (the corpus-wide gates of netherworld_tools cover the creation
@@ -97,6 +114,50 @@ _RC = {k: (v + [r'šag₄|ša₃'] if '(רחמים|' in k else v + [r'(^|[\s-])a
 for _k in KEYS:
     nw.RESERVED_KEY[_k] = _RC | RESERVED_M
     nw.TRAPS_KEY[_k] = dict(ct.TRAPS_C) | TRAPS_M
+# Round 14's five texts (renderings §8.4): the words of Gen 3:8, 4:14 (hiding), Exod 7 (the plague), Exod 12:9, 23:8,
+# Deut 22 / 2 Sam 13; the Amorite stays in the notes; `אנס` never in a line (the Sumerian verb is the plain one).
+KEYS14 = ['SKT', 'NSJ', 'MTU', 'HRT', 'FSH']
+RESERVED_14 = {
+    B + P + r'(שוחד|השוחד|שוחדו)' + E + r'|בשר נא(?![א-ת])': [],
+    B + P + r'(מגפה|נגף|נוגף|ייגף)' + E: [],
+    B + P + r'(אמורי|אמורים|האמורי)' + E: [],
+    B + P + r'(נסתר|הסתתר|אסתתר|מסתתר|יסתתר|הסתיר|התחבא|מתחבא|נחבא|יתחבא|נחבאים|החביא)' + E: [],
+    B + P + r'(אנס|אנסה|אונס|נאנסה|אנסני|אנסו)' + E: [],
+    B + P + r'(קבר|קברו|קבורה|קבור|נקבר|ייקבר|קברים)' + E: [r'ki-maḫ|ki nu-tum₂|ki-mu-ra'],
+    B + P + r'(עורב|עורבים)' + E: [r'uga|U₂\.NAGA'],
+}
+TRAPS_14 = {
+    'כלכל': ('Kalkal (כַּלְכַּל; unvocalized "fed", "economics")', r'kal-kal'),
+    'שרידה': ('Šerida (שֵׁרִידָה; unvocalized "a survivor")', r'še-ri₅-da'),
+    'אבלה': ('Ebla (אֶבְּלָה; unvocalized "a mourner")', r'eb₂-la'),
+}
+# Words that the readers of Round 14 heard as other words when bare (the four review-last-reading.md files): vocalize them.
+MISHEARD = {
+    'הנאה': ('"the fair one" (הַנָּאָה / הַנָּאֶה; bare "pleasure")', r'sag₉|sag₁₀'),
+    'העלם': ('*šul* (הָעֶלֶם; bare "he hid it")', r'\bšul\b'),
+    'שפעך': ('*ḫe₂-ĝal₂* (שִׁפְעֲךָ; bare "your flu")', r'ḫe₂-ĝal₂'),
+    'חלפת': ('the marsh grass (חַלְפַת; bare "suit of")', r'ZI&ZI|numun₂'),
+    'הפלה': ('*pe-el-la₂* (הַ־פֵּלָּה; bare "abortion")', r'pe-el-la₂'),
+    'צבר': ('*dub* (צָבַר; bare "a sabra")', r'\bdub|-dub'),
+    'לבנת': ('*šeg₁₂* (לְבֵנַת; bare "white")', r'šeg₁₂'),
+    'לבני': ('*šeg₁₂* (לִבְנֵי / הַלְּבֵנִים; bare "to the sons of")', r'šeg₁₂'),
+    'בלבני': ('*šeg₁₂* (bare "in the white ones of")', r'šeg₁₂'),
+    'התגר': ('*dam-gar₃* (הַתַּגָּר; bare "the challenge")', r'dam-gar₃'),
+    'זמר': ('*nar* (זַמָּר; bare "a song")', r'(^|\s)nar(\s|-|$)'),
+    'צילה': ('*ĝissu* (צִלָּהּ; bare the name Zillah)', r'ĝissu'),
+    'מעצמה': ('*ni₂* (מֵעַצְמָהּ; bare "a power")', r'ni₂'),
+    'מאימה': ('*ni₂* (מֵאֵימָה; bare "from her mother")', r'ni₂'),
+    'המשלים': ('*šu … du₇* (bare "the proverbs")', r'du₇'),
+    'הכמר': ('the *ka-mar* fish (bare "the priest")', r'ka-mar'),
+    'ביצים': ('*nunuz* (בֵּיצִים; bare "marshes")', r'nunuz'),
+    'סוף': ('reeds (סוּף; bare "end")', r'ĝiš-gi'),
+    'שיגעה': ('*kuš₂* (שֶׁיָּגְעָה; bare "that touched")', r'kuš₂'),
+}
+for _k in KEYS:
+    nw.TRAPS_KEY[_k] = nw.TRAPS_KEY[_k] | MISHEARD
+for _k in KEYS14:
+    nw.RESERVED_KEY[_k] = nw.RESERVED_KEY[_k] | RESERVED_14
+    nw.TRAPS_KEY[_k] = nw.TRAPS_KEY[_k] | TRAPS_14
 # the canon's formulas (doxology, *gu₃ de₂*, *inim gi₄*) apply to these keys too
 for keys, trx, hrx, what in ct.FORMULAS_C:
     for k in KEYS:
@@ -106,11 +167,15 @@ for keys, trx, hrx, what in ct.FORMULAS_C:
 # trips one is licensed below with its reason (as ur3_tools.py), never written around.
 for _k in list(nw.RESERVED):
     if '(גן|גנה' in _k:
-        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'kiri₆|kiri6|gana₂']
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'kiri₆|kiri6|gana₂|mu₂-sar']
     if _k == B + P + r'בור' + E or '(בור|' in _k:
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'bur₃']
     if _k == r'עפר':   # *ḫa-šum* "ore" (`עפרות`, SUD A124)
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'ḫa-šum']
+    if '(טוב|טובה|' in _k:   # Emesal *ze₂-ba* = *dug₃* (SKT 249; as in inana_tools)
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'(^|[\s-])ze₂-b']
+    if 'קטרת|' in _k:   # *na-izi* "incense" (FSH A4)
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'na-izi']
     if '(חתן|חתני' in _k:   # *ušbar* "relative by marriage" = son-in-law `חתן` (SUD A68, A97; the canon's `חותן/חותנת`)
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'ušbar']
 
@@ -133,6 +198,7 @@ def gate_view(heb):
     heb = re.sub(r'(?<![א-ת])(ו?)שֶׁ?בָּהּ(?![א-ת])', r'\1אשר בה', heb)
     heb = re.sub(r'(?<![א-ת])(ו?)שֶׁ?בּוֹ(?![א-ת])', r'\1אשר בו', heb)
     heb = re.sub(r'(?<![א-ת])(ו?[ה]?)(מרטיט|מרטיטה|מרטיטים|הרטיט|הרטיטה|ירטיט)(?![א-ת])', r'\1רעד', heb)
+    heb = re.sub(r'קרפד', 'קרפ־ד', heb)   # "toad" is not `פדה` (HRT A29)
     return heb
 
 
@@ -172,7 +238,20 @@ def etcsl_aligned(key, src):
     return out
 
 
-ct.oracc_aligned = etcsl_aligned
+_oracc_aligned = ct.oracc_aligned
+ct.oracc_aligned = lambda key, src: (_oracc_aligned if 'oracc' in TEXTS[key] else etcsl_aligned)(key, src)
+
+
+def score(key, a, b, english=False):
+    """What the single tablets have under the composite lines a..b (tools/cdli_score.py); english=True: CDLI's English."""
+    p = os.path.join(ct.SRC, TEXTS[key].get('score', '-'))
+    if not os.path.exists(p):
+        return print(f'(CDLI has no transliterated tablet of {key})')
+    want = [x[0] for x in ct._range(key, a, b)]
+    for ln in open(p, encoding='utf-8'):
+        lab, pn, place, t, en, how = ln.rstrip('\n').split('\t')
+        if lab in want and (en or not english):
+            print(f'{lab} {pn} {place}: ' + (en if english else t))
 
 
 def paths(key):
@@ -181,7 +260,7 @@ def paths(key):
 
 def build(which=None):
     ok = True
-    for d in (P1, P2, P3):
+    for d in ORDER:
         if which and not d.startswith(which):
             continue
         Pd = os.path.join(HERE, d)
@@ -236,6 +315,10 @@ def tr(key, a, b):
     labels = [x[0] for x in src]
     i, j = labels.index(a), labels.index(b)
     num = lambda lab: int(re.search(r'(\d+)', lab.split('.')[-1]).group(1))
+    if 'score' in TEXTS[key]:
+        score(key, a, b, english=True)
+    if not os.path.exists(os.path.join(ct.SRC, TEXTS[key]['etr'])):
+        return print(f'(ETCSL\'s English of {key} is not on disk)')
     lo, hi = num(labels[i]), num(labels[j])
     seg = re.match(r'^(V\.)?([A-Z]?)', labels[i]).group(2)
     on = not seg
@@ -314,6 +397,8 @@ def main():
         return ct.lines(a[1], a[2], a[3])
     if a[0] == 'tr' and len(a) > 3:
         return tr(a[1], a[2], a[3])
+    if a[0] == 'score' and len(a) > 3:
+        return score(a[1], a[2], a[3])
     if a[0] == 'skel' and len(a) > 1:
         return skel(a[1])
     if a[0] == 'rel' and len(a) > 3:
