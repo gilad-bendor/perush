@@ -12,9 +12,9 @@ gates read), aligned to the composite lines by content; every morphological anal
     ENL  Enlil and Ninlil        1.2.1   annotated-ENL.rtl.md
     SUD  Enlil and Sud           1.2.2   annotated-SUD.rtl.md  (Version A: A1 …, B1 …; Version B: V.1 …)
 Round 14 run 4 (base: ETCSL's composite as ORACC epsd2/literary has it, with lemma AND morphology; ETCSL's site was down):
-  4-אינאנה-ושוכלתודה    SKT  Inana and Šu-kale-tuda     1.3.3  Q000340
+  4-אינאנה-ושוכלטודה    SKT  Inana and Šu-kale-tuda     1.3.3  Q000340
   5-מסע-ננה-לניפור      NSJ  Nanna-Suen's Journey       1.5.1  Q000349
-  6-נישואי-מרתו         MTU  The Marriage of Martu      1.7.1  Q000354
+  6-נישואי-מרטו         MTU  The Marriage of Martu      1.7.1  Q000354
   7-סיפורי-הביצה        HRT  The Heron and the Turtle   5.9.2  Q000794  (segments A, B)
                         FSH  The Home of the Fish       5.9.1  Q000793  (segments A, B, C)
 
@@ -54,7 +54,7 @@ _wspec.loader.exec_module(wb)
 
 TOOL = 'myth_tools.py'   # named in the generated header; a tool that imports this one sets its own
 P1, P2, P3 = '1-מעשי-נינורתה', '2-אינאנה-ואנקי', '3-נישואי-אנליל'
-P4, P5, P6, P7 = '4-אינאנה-ושוכלתודה', '5-מסע-ננה-לניפור', '6-נישואי-מרתו', '7-סיפורי-הביצה'
+P4, P5, P6, P7 = '4-אינאנה-ושוכלטודה', '5-מסע-ננה-לניפור', '6-נישואי-מרטו', '7-סיפורי-הביצה'
 TEXTS = {
     'LUG': dict(d=P1, name='Lugal-e', no='1.6.2', slug='Lugal-e'),
     'ANG': dict(d=P1, name='Angim', no='1.6.1', slug='Angim'),
@@ -114,6 +114,26 @@ _RC = {k: (v + [r'šag₄|ša₃'] if '(רחמים|' in k else v + [r'(^|[\s-])a
 for _k in KEYS:
     nw.RESERVED_KEY[_k] = _RC | RESERVED_M
     nw.TRAPS_KEY[_k] = dict(ct.TRAPS_C) | TRAPS_M
+# Round 14's five texts (renderings §8.4): the words of Gen 3:8, 4:14 (hiding), Exod 7 (the plague), Exod 12:9, 23:8,
+# Deut 22 / 2 Sam 13; the Amorite stays in the notes; `אנס` never in a line (the Sumerian verb is the plain one).
+KEYS14 = ['SKT', 'NSJ', 'MTU', 'HRT', 'FSH']
+RESERVED_14 = {
+    B + P + r'(שוחד|השוחד|שוחדו)' + E + r'|בשר נא(?![א-ת])': [],
+    B + P + r'(מגפה|נגף|נוגף|ייגף)' + E: [],
+    B + P + r'(אמורי|אמורים|האמורי)' + E: [],
+    B + P + r'(נסתר|הסתתר|אסתתר|מסתתר|יסתתר|הסתיר|התחבא|מתחבא|נחבא|יתחבא|נחבאים|החביא)' + E: [],
+    B + P + r'(אנס|אנסה|אונס|נאנסה|אנסני|אנסו)' + E: [],
+    B + P + r'(קבר|קברו|קבורה|קבור|נקבר|ייקבר|קברים)' + E: [r'ki-maḫ|ki nu-tum₂|ki-mu-ra'],
+    B + P + r'(עורב|עורבים)' + E: [r'uga|U₂\.NAGA'],
+}
+TRAPS_14 = {
+    'כלכל': ('Kalkal (כַּלְכַּל; unvocalized "fed", "economics")', r'kal-kal'),
+    'שרידה': ('Šerida (שֵׁרִידָה; unvocalized "a survivor")', r'še-ri₅-da'),
+    'אבלה': ('Ebla (אֶבְּלָה; unvocalized "a mourner")', r'eb₂-la'),
+}
+for _k in KEYS14:
+    nw.RESERVED_KEY[_k] = nw.RESERVED_KEY[_k] | RESERVED_14
+    nw.TRAPS_KEY[_k] = nw.TRAPS_KEY[_k] | TRAPS_14
 # the canon's formulas (doxology, *gu₃ de₂*, *inim gi₄*) apply to these keys too
 for keys, trx, hrx, what in ct.FORMULAS_C:
     for k in KEYS:
@@ -123,7 +143,7 @@ for keys, trx, hrx, what in ct.FORMULAS_C:
 # trips one is licensed below with its reason (as ur3_tools.py), never written around.
 for _k in list(nw.RESERVED):
     if '(גן|גנה' in _k:
-        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'kiri₆|kiri6|gana₂']
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'kiri₆|kiri6|gana₂|mu₂-sar']
     if _k == B + P + r'בור' + E or '(בור|' in _k:
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'bur₃']
     if _k == r'עפר':   # *ḫa-šum* "ore" (`עפרות`, SUD A124)

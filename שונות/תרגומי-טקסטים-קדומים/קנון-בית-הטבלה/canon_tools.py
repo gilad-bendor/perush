@@ -423,10 +423,14 @@ def rel(key, a, b, minr=0.6):
         if len(f) < 8:
             continue
         hits = []
+        sm = difflib.SequenceMatcher(None, '', f, autojunk=False)
         for f2, l2, t2, h2 in pool:
             if f2 == mine and l2 == lab:
                 continue
             if abs(len(t2) - len(f)) > max(len(f), 10):
+                continue
+            sm.set_seq1(t2)   # difflib's two cheap upper bounds first: the same hits, four times faster (2026-12-26)
+            if sm.real_quick_ratio() < minr or sm.quick_ratio() < minr:
                 continue
             r = difflib.SequenceMatcher(None, f, t2, autojunk=False).ratio()
             if r >= minr:
