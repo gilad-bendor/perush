@@ -213,7 +213,7 @@ h `ח`; s `ס` (Luwian *s*, not Assyrian *š*); z `ז`; t `ת`; d `ד`; k `ק`; 
 | *usnu(wa)-* | `בירך` (gated) | | KT 14 too |
 | *landra-*; *irh(i)-*; *walilid-* | `הרחיב`; `גבול`; `תחום` | | ↔ Exod 34:24 |
 | *hattall(a)i-*; *marnu(wa)-*; *tannattahh-*; *zahh-* | `הכניע`; `השמיד`; `החריב`; `תקף` | `הכה` (allowed, not needed) | |
-| *harnissa-*; *hilana-*; *haristan(i)-*; *kuttassar(i)-* | `מבצר`; `שער`; `עלייה`; `לוח קיר` | | "upper floor"; orthostats |
+| *harnissa-*; *hilana-*; *haristan(i)-*; *kuttassar(i)-* | `מבצר`; `שער`; `עלייה`; `אבן קיר` / `אבני הקיר` | | "upper floor"; orthostats |
 | DEUS.DOMUS; *hummadi-*; *asa-* | `בית הָאֵל`; `*מתחם*`; `מושב` | `היכל`, `מקדש` | |
 | *tarud-*; *wanid-*; *assu-*; *alaman-* | `פסל`; `מצבה`; `אבן`; `שם` | `צלם` | |
 | *isnu(wa)-*; *tanu(wa)-*; *tuwa-*; *tama-* | `הושיב`; `הציב`; `שָׂם`; `בנה` | | a god is "seated" |
@@ -263,7 +263,7 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 ### 7.2 Traps (bare Hebrew | when the licence text has | why)
 | Hebrew | Condition | Why |
 |---|---|---|
-| `אל\|אלים\|אלי\|אליו\|אלה\|אלת` | `massan\|god\|deus` | `אֵל`, `אֵלִים`; and `אֶל` "to", `אֵלֶּה` in the same line |
+| `אל\|אלים\|אלי\|אליו\|אלת` | `massan\|god\|deus` | `אֵל`, `אֵלִים`; and `אֶל` "to" in the same line |
 | `שם` | `alaman\|tuwa\|tuwih` | `שֵׁם` "name", `שָׂם` "put", `שָׁם` "there" |
 | `שמו` | `tuwanta` | `שָׂמוּ` "they put" ("his name") |
 | `נתנו` | `piyant` | `נָתְנוּ` "they gave" ("we gave") |
@@ -283,19 +283,19 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | `לוחות הקיר` | wall charts |
 | `המושב` | the village |
 
-## 8. Formulas (regex on the folded transcription → regex on the unvocalized Hebrew, no punctuation)
+## 8. Formulas (regex on the folded transcription → regex on the unvocalized Hebrew, no punctuation: the check strips `:` and `.` from the pattern too, so no `(?:`)
 | F | Luwian | Hebrew | Note |
 |---|---|---|---|
 | F1 | `tipasassis tarhunzas` | `תרחונט השמימי` | the heavenly Tarhunt |
 | F2 | `karkamisizzas wattani=niyas` | `אדון הארץ של כרכמיש` | |
-| F3 | `wattani=niya` | `אדוני? הארץ` | |
+| F3 | `wattani=niya` | `אדו(ן\|ני) הארץ` | |
 | F4 | `tadiyanza salhanza piy` | `גדולת אבי` | "gave me my father's greatness" |
 | F5 | `ammiy?a?di tarrawann[ia]di` | `יושרי` | "by my justice" |
 | F6 | `ahha wallai` | `ימחק` | erases |
 | F7 | `sali[sz]+a[tn]t?t?u` | `תובע` | "let them be prosecutors against him" |
 | F8 | `parran niyazzai\|ni(?:ya)?zzai kwatti` | `שלפניו יעבו?ר` | "he before whom it shall pass on": the later man |
 | F9 | `massana/?idi azzammis` | `אהוב האלים` | |
-| F10 | `tarhunzas karhuhas kubabas=ha` | `תרחונט קרחוחה וקובבה` | the triad of Karkamiš |
+| F10 | `tarhunzas karhuhas kubabas=ha` | `תרחונט( השמימי)? קרחוחה וקובבה` | the triad of Karkamiš |
 | F11 | `nimuwizzas abas` | `בנו` | MC: father and son |
 | F12 | `suris hasas=ha` | `שפע ושובע` | |
 | F13 | `ahha=ba=wa kwi(?:ya)? awiha` | `וכאשר חזרתי` | |
@@ -312,6 +312,8 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 **Bare names take the table's letters** (one vav: `אזתיודה`, `אחיוה`).
 
 **Ruled by reviewer 1 (accepted; it overrides the above and §1, §4):** *-wa* and *a-* never give a `ו־`; one *-ha* is `ו־` or `גם`, never `וגם`; *usnu(wa)-* is `בירך` in KT 14 too; *ta-* `עמד`, *as-* + *appan* `היה מאחור`; a wish with *kwiba* is `אכן יְהִי`; "my name" `שמי`; `מחק` only for *walla-* (*i(ya)di-* `הסיר`), in headings and introductions too; the land Ahhiyawa ↔ `מִקְוֵה` is [equivalent], and hedged.
+
+**Merged from translator 1 (KA, KB, KC; drafts until their review; tables: `2-…/proposals-*.md`):** `נגדו יהיו … תובעים`; `מידו … אַל ייקחו`; *walliya-* + *atri-* `רומם את *נפשו*`; *tarba-* `רמס`; *pittahaliya-* `*קנה*`.
 
 ## 10. Self-test
 | Line | Expect | Hebrew |
