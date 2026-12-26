@@ -147,6 +147,8 @@ MISHEARD = {
     'צילה': ('*ĝissu* (צִלָּהּ; bare the name Zillah)', r'ĝissu'),
     'מעצמה': ('*ni₂* (מֵעַצְמָהּ; bare "a power")', r'ni₂'),
     'מאימה': ('*ni₂* (מֵאֵימָה; bare "from her mother")', r'ni₂'),
+    'קני': ('*gi* (קְנֵי; bare "the nests of")', r'(^|\s)gi(\s|-|$)'),
+    'שקנה': ('*gi* (קָנֶה; bare "that he bought")', r'(^|\s)gi(\s|-|$)'),
     'המשלים': ('*šu … du₇* (bare "the proverbs")', r'du₇'),
     'הכמר': ('the *ka-mar* fish (bare "the priest")', r'ka-mar'),
     'ביצים': ('*nunuz* (בֵּיצִים; bare "marshes")', r'nunuz'),
