@@ -407,6 +407,8 @@ TRAPS = [
 
 # bare words that a reader heard as another word (hymn keys; filled by the reviewers and the last reader)
 MISHEARD = [
+    "כערמה", "חינם", "שירותיו", "מאורותיהם", "הערבים", "הערבות", "במראה", "שש", "ויראה", "בחייך", "וחשוך", "איתן", "נשלח",
+    "בגודלה", "הקרות", "קריסה", "דודה", "הדלי", "אם ה(?!יית|וא(?![א-ת])|יא(?![א-ת])|רבה)[א-ת]+",
 ]
 
 
