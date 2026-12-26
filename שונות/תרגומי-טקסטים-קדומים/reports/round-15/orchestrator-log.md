@@ -5,7 +5,7 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (HI7) | the Neo-Hittite kings (Hieroglyphic Luwian) | @CHILD1 | `translation-round-15-run-1` | 2026-12-26 10:36 UTC | running |
+| 1 (HI7) | the Neo-Hittite kings (Hieroglyphic Luwian) | `session_01UnH1L2VtLMN494KbVZbMo2` | `translation-round-15-run-1` | 2026-12-26 10:36 UTC | running |
 | 2 (ZH7) | the Chuci core | | | | |
 | 3 (ZH8) | the Zhuangzi, the Inner Chapters | | | | **waits for the user's approval** |
 | 4 (GR1) | Greek sacred law and the afterlife | | | | |
