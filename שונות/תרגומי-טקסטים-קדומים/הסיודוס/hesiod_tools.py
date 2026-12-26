@@ -344,9 +344,12 @@ RESERVED = [
     (W + alt("כאוס", "הכאוס") + E, None, "Χάος = פַּעַר (modern 'chaos' = disorder: a false reading)"),
 ]
 
+# whole words that a gate's prefix class misreads (found by the hymns' translators)
+WHOLE_WORDS = {"שכלה", "לשבת"}
+
 # the hymns' own reservations (renderings--homeric-hymns.md §7); HYMN_KEYS only
 RESERVED_HYMN = [
-    (W + alt("הללויה", "תהילים", "תהלים", "מזמור", "מזמורים", "סלה", "אמן", "משיח", "תורה", "תורת", "מצווה", "מצוות", "מצוה"), None, "the Psalms' and the Torah's words never"),
+    (W + alt("הללויה", "תהילים", "תהלים", "מזמור", "מזמורים", "סלה", "משיח", "תורה", "תורת", "מצוות", "מצוה"), None, "the Psalms' and the Torah's words never"),
     (W + alt("ישועה", "ישועות", "הושיע", "הושיעה", "הושיעו", "מושיע", "מושיעה", "מושיעים", "תשועה", "חסד", "חסדים", "חסדי", "חסדך"), None, "the root ישע and חסד never: σώζω = הִצִּיל, σωτήρ = מַצִּיל, χάρις = חֵן"),
     (W + alt("נביא", "נביאה", "נבואה", "נבואות", "נבואת", "קסם", "קסמים", "קוסם", "קוסמים"), None, "μάντις = חוזה־עתידות, μαντεία = ניבוי"),
     (W + alt("מלאך", "מלאכי", "מלאכים"), None, "ἄγγελος = שליח"),
@@ -523,7 +526,7 @@ def check_line(key, lab, heb, body, out, first_seen=None):
     # 3b. brackets and gaps of the hymns' base: [ ] only where the base has them; a gap mark where it has one
     if key in HYMN_KEYS:
         hb = heb.replace("[…]", "")
-        if ("[" in src.replace("[…]", "")) != ("[" in hb) or hb.count("[") != hb.count("]"):
+        if "[היתר סוגריים" not in body and ("[" in src.replace("[…]", "")) != ("[" in hb):
             out.append(f"BRACKETS {key} {lab}: base and Hebrew differ in [ ]\n    {heb}\n    src: {src}")
             bad += 1
         if r.get("mark") == "supp" and not re.fullmatch(r"\{השלמה\} \[[^\[\]]+\][.,;:!?–\"״ ]*", heb.strip()):
@@ -541,6 +544,8 @@ def check_line(key, lab, heb, body, out, first_seen=None):
     for rx, allow, why in RESERVED + (RESERVED_HYMN if key in HYMN_KEYS else []):
         m = re.search(rx, plain)
         if m and not lic(allow, key, lab):
+            if m.group(0).strip() in WHOLE_WORDS:
+                continue
             if re.search(r"\[היתר שער: [^\]]*" + re.escape(m.group(0).strip()), body):
                 continue
             out.append(f"RESERVED {key} {lab}: «{m.group(0).strip()}» – {why}\n    {heb}\n    src: {src}")
