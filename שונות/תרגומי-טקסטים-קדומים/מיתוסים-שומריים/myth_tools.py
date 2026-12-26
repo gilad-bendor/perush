@@ -150,6 +150,8 @@ for _k in list(nw.RESERVED):
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'ḫa-šum']
     if '(טוב|טובה|' in _k:   # Emesal *ze₂-ba* = *dug₃* (SKT 249; as in inana_tools)
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'(^|[\s-])ze₂-b']
+    if 'קטרת|' in _k:   # *na-izi* "incense" (FSH A4)
+        nw.RESERVED[_k] = nw.RESERVED[_k] + [r'na-izi']
     if '(חתן|חתני' in _k:   # *ušbar* "relative by marriage" = son-in-law `חתן` (SUD A68, A97; the canon's `חותן/חותנת`)
         nw.RESERVED[_k] = nw.RESERVED[_k] + [r'ušbar']
 
@@ -172,6 +174,7 @@ def gate_view(heb):
     heb = re.sub(r'(?<![א-ת])(ו?)שֶׁ?בָּהּ(?![א-ת])', r'\1אשר בה', heb)
     heb = re.sub(r'(?<![א-ת])(ו?)שֶׁ?בּוֹ(?![א-ת])', r'\1אשר בו', heb)
     heb = re.sub(r'(?<![א-ת])(ו?[ה]?)(מרטיט|מרטיטה|מרטיטים|הרטיט|הרטיטה|ירטיט)(?![א-ת])', r'\1רעד', heb)
+    heb = re.sub(r'קרפד', 'קרפ־ד', heb)   # "toad" is not `פדה` (HRT A29)
     return heb
 
 
