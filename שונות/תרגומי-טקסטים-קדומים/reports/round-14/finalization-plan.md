@@ -17,7 +17,10 @@ The general brief is `reports/round-9/harmonization-brief.md` with §2 below. A 
 - Reader: the 168 lines and 49 footnotes; **MI (45 lines) whole, read blind**: from the source alone, on disk, before our Hebrew is opened; the four additions in `( )` (BG 15.5, 19.1, 27.1; MI 8.1); introductions, headings, key findings.
 - Splits: *zammurai-* (look at IN 11.7, 18.19 beside MI 6.2: the lead leans to one word if both lines bear it). The others: keep, as proposed.
 
-**Batch S – the Sumerian myths** (`run-4.md`, when it is done): its list of unread lines and its splits.
+**Batch S – Sumerian** (`run-4.md`). Corpora: `מיתוסים-שומריים/`, `קולות-היום-יום/`, `כתבי-לגש/`, `הימנוני-אינאנה-ושיריה/`, `קנון-בית-הטבלה/`, `אגדות-מלכים/`, `חוקים-ובריתות/` (its Sumerian texts, after batch H), and any other Sumerian text that a split reaches.
+- Reader: the last reader's 101 lines, against the Sumerian; his headings, introductions and 37 footnotes; the vocalized lines (HRT 19; ENL, SUD, ANG, LUG 15); the key findings of the index. First the least certain places: HRT A110–128, A131–138, and who acts in A22–31, 72–78.
+- Splits, the lead's rulings: *tuku* of a wife `נשא` in proverbs 1 D13–14 too; *ĝešnimbar* `דקל` in BH B61; *geme₂* `אמה` (survey `שפחה` in the Sumerian lines); *men* / *aga* `עטרה` / `כתר` only where both stand in one line or passage, else as they are (2026-10-23); *kiĝ₂-tur*: one transcription, animal and instrument alike.
+  *mi₂ zid … dug₄ / e*: survey the myths, the canon and the songs (`בטיפוח דיבר`, `בטיפוח נאמן`, `בחיבה טובה`, `בחיבה נאמנה`) and choose one. SKT 84 and Lugalbanda 200: read both; the number follows each text's own form.
 
 ## 2. Changes to the Round 9 brief
 - The model of the format is `harmonization--2026-12-25.md`; write `reports/round-14/harmonization-batch-<X>.md`; the renderings line opens "2026-12-26 harmonization (after Round 14): …".
