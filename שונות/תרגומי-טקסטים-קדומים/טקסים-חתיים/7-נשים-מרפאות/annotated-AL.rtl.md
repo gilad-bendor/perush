@@ -22,9 +22,9 @@
 
 ### 4
 `5 ALAM IM ŠÀ.BA 2 LÚ`
-> חמישה פסלי טיט, שניים מהם אנשים,
-- **פירוק:** `5 ALAM` – "5" + ALAM "figure, statue" ("חמישה פסלי"); `IM` – IM "clay" ("טיט"); `ŠÀ.BA` – ŠÀ.BA "among them, therein" ("מהם"); `2 LÚ` – "2" + LÚ "man" ("שניים אנשים").
-- **הערות:** חמישה פסלים, שניים מהם של אנשים (גברים); הנשים באות ב־7.
+> חמישה פסלי טיט, שניים מהם גברים,
+- **פירוק:** `5 ALAM` – "5" + ALAM "figure, statue" ("חמישה פסלי"); `IM` – IM "clay" ("טיט"); `ŠÀ.BA` – ŠÀ.BA "among them, therein" ("מהם"); `2 LÚ` – "2" + LÚ "man" ("שניים גברים").
+- **הערות:** חמישה פסלים, שניים מהם של גברים; הנשים באות ב־7.
 
 ### 5
 `nu {KUŠ}kuršu[š] karpan harkanzi`
@@ -58,8 +58,8 @@
 
 ### 10
 `n=at IŠTU EME IM šū`
-> והוא מלא לשונות של טיט;
-- **פירוק:** `n=at` – nu "and" + =at "it, them", n. ("והוא"); `IŠTU EME` – IŠTU (Akk.) "with, from" + EME "tongue" ("לשונות"); `IM` – IM "clay" ("טיט"); `šū` – šu- / šuwant- "full", nom. sg. c. ("מלא").
+> והיא מלאה לשונות של טיט;
+- **פירוק:** `n=at` – nu "and" + =at "it, them", n. ("והיא"); `IŠTU EME` – IŠTU (Akk.) "with, from" + EME "tongue" ("לשונות"); `IM` – IM "clay" ("טיט"); `šū` – šu- / šuwant- "full", nom. sg. c. ("מלאה").
 
 ### 11
 `1 ANŠE IM`
@@ -68,9 +68,9 @@
 
 ### 12
 `n=at karpan harzi`
-> והוא מחזיק אותו מורם;
-- **פירוק:** `n=at` – nu "and" + =at "it, them", n. ("אותו"); `karpan` – karp- "lift", ptcp., nom.-acc. n. ("מורם"); `harzi` – ḫark- "hold, have", pres. 3sg ("מחזיק").
-- **הערות:** "אותו": כנראה הסל שעם הלשונות (9–10).
+> והוא מחזיק אותה מורמת;
+- **פירוק:** `n=at` – nu "and" + =at "it, them", n. ("אותה"); `karpan` – karp- "lift", ptcp., nom.-acc. n. ("מורמת"); `harzi` – ḫark- "hold, have", pres. 3sg ("מחזיק").
+- **הערות:** "אותה": כנראה הסלסלה שעם הלשונות (9–10).
 
 ### 13
 `{GIŠ}intaluzi {GIŠ}hahhar IM 3 GAL IM TUR`
@@ -140,7 +140,7 @@
 `n=at kāša iškišaz karpan harzi`
 > הנה הוא מחזיק אותם מורמים על גבו;
 - **פירוק:** `n=at` – nu "and" + =at "it, them", n. ("אותם"); `kāša` – kāša "here, behold" ("הנה"); `iškišaz karpan harzi` – iškiša- "back", abl. + karp- "lift", ptcp. + ḫark- "hold", pres. 3sg ("הוא מחזיק מורמים על גבו").
-- **הערות:** "אותם" – את הכשפים. הפסל נושא אותם על גבו, במקום מי שעשה אותם.
+- **הערות:** "אותם" – את הכשפים. כנראה הפסל נושא אותם על גבו, במקום מי שעשה אותם.
 
 ### 25
 `n=e=za EGIR-pa dāu`
@@ -162,8 +162,8 @@
 
 ### 28
 `n=an zik {D}UTU-uš šakti`
-> ואתה, אֵל הַשֶּׁמֶשׁ, יודע אותה –
-- **פירוק:** `n=an zik {D}UTU-uš` – nu "and" + =an "her", acc. sg. c. + zik "you", nom. sg. + {D}UTU "Sun-god", nom. sg. ("ואתה אל השמש"); `šakti` – šakk- "know", pres. 2sg ("יודע אותה").
+> ואתה, אֵל הַשֶּׁמֶשׁ, יודע (מי) היא –
+- **פירוק:** `n=an zik {D}UTU-uš` – nu "and" + =an "her", acc. sg. c. + zik "you", nom. sg. + {D}UTU "Sun-god", nom. sg. ("ואתה אל השמש"); `šakti` – šakk- "know", pres. 2sg ("יודע … היא").
 
 ### 29
 `[n]=at=ši {TÚG}kureššar ēšdu`
@@ -218,7 +218,7 @@
 
 ### 38
 `ŠAH=ma=aš=kan {GIŠ}GAG-az išparzašdu`
-> והחזיר יימלט מן היתד,
+> וְהַחֲזִיר יימלט מן היתד,
 - **פירוק:** `ŠAH=ma=aš=kan` – ŠAḪ "pig" + =ma "and" + =aš "it, he", nom. sg. c. + local particle ("והחזיר"); `{GIŠ}GAG-az` – {GIŠ}GAG "peg", abl. ("מן היתד"); `išparzašdu` – išparza- "escape", imp. 3sg ("יימלט").
 
 ### 39
@@ -430,8 +430,8 @@
 
 ### 76
 `[n=ašt]a kišan tezzi`
-> ועל כך כך היא אומרת:
-- **פירוק:** `[n=ašt]a kišan tezzi` – nu "and" + local particle (n=ašta: "thereupon") + kiššan "thus" + te- "say", pres. 3sg ("ועל כך כך היא אומרת").
+> ועל כך היא אומרת כך:
+- **פירוק:** `[n=ašt]a kišan tezzi` – nu "and" + local particle (n=ašta: "thereupon") + kiššan "thus" + te- "say", pres. 3sg ("ועל כך היא אומרת כך").
 - **נוסחים:** כתב יד A: "והיא אומרת" (*nu tezzi*).
 
 ### 77
@@ -771,6 +771,7 @@
 `{LÚ}UR.GI7-aš LÚ-aš kuiē[š] peran uehanda 1 NINDA.SIG miyanit EME paršiya`
 > לאלה של איש־הכלבים הסובבים לפני (כולם) היא פורסת לחם דק אחד עם לשון־מִיַּנַשׁ,
 - **פירוק:** `{LÚ}UR.GI7-aš LÚ-aš` – {LÚ}UR.GI₇ "dog-man" (hunter), gen. + LÚ "man", gen. sg. ("של איש־הכלבים"); `kuiē[š] peran uehanda` – kui- "who", nom. pl. c. + peran "before" + weḫ- "turn, go round", pres. 3pl mp. ("לאלה הסובבים לפני"); `1 NINDA.SIG` – "1" + NINDA.SIG "thin bread" ("לחם דק אחד"); `miyanit EME` – miyana-(?), an unclear word, instr. + EME "tongue" ("עם לשון־מינש"); `paršiya` – paršiya- "break", pres. 3sg mp. ("פורסת").
+- **הערת שוליים:** לשון־מִיַּנַשׁ: מילה לא ברורה.
 - **תרגומים:** HPM: "L'homme chasseur rompt un pain plat avec la 'langue miyanit' (pour) ceux qui (sont) tournés vers lui". אצלנו הזקנה היא הפורסת, כבשורות שסביב, ו"איש־הכלבים" הוא סומך.
 - **הערות:** מי הם "הסובבים לפני" – אינו נאמר; גם באמבזי (AM 48) באים "אשר סובבים לפני". *miyanit* / *miyanaš* EME ("לשון של *miyana*") אינו ברור.
 
@@ -850,12 +851,12 @@
 
 ### 153
 `kī idalu zik ēp`
-> "אתה, אחוז את הרע הזה,
+> "אתה, אֱחוֹז את הרע הזה,
 - **פירוק:** `kī idalu` – kā- "this", acc. sg. n. + idalu "evil", acc. sg. n. ("את הרע הזה"); `zik` – zik "you", nom. sg. ("אתה"); `ēp` – ēpp- "seize, hold", imp. 2sg ("אחוז").
 
 ### 154
 `n=at EGIR-pa lē tarnatti`
-> ואַל תשלח אותו בחזרה!"
+> ואַל תְּשַׁלַּח אותו בחזרה!"
 - **פירוק:** `n=at` – nu "and" + =at "it, them", n. ("אותו"); `EGIR-pa` – EGIR-pa (āppa) "back, again" ("בחזרה"); `lē` – lē "not" (prohibition) ("ואל"); `tarnatti` – tarna- "let go", pres. 2sg ("תשלח").
 
 ### 155
@@ -925,6 +926,7 @@
 `idalamuš=ašta {LÚ.MEŠ}GALA […]x taraškiten`
 > ואת (הדברים) הרעים, אנשי־הגָלָה […], אִמְרוּ תמיד!"
 - **פירוק:** `idalamuš=ašta` – idalu- "evil", acc. pl. c. + local particle ("ואת … הרעים"); `{LÚ.MEŠ}GALA` – {LÚ}GALA, a cult singer, pl. ("אנשי־הגלה"); `taraškiten` – taraške- "say" (iterative), imp. 2pl ("אמרו תמיד").
+- **הערת שוליים:** אנשי־הגָלָה: זמרים של פולחן.
 - **נוסחים:** כתב יד J: "סתמו תמיד" (*ištappaškitten*) – "ואת הרעים […] סתמו תמיד", שמתאים יותר לניגוד ל־166.
 
 ### 168
@@ -954,7 +956,7 @@
 
 ### 172
 `n=at=ši kattan šešzi`
-> והוא שוכב תחתיו,
+> והוא (הסל) שוכב תחתיו,
 - **פירוק:** `n=at=ši` – nu "and" + =at "it", nom. sg. n. + =ši "him", dat. ("והוא"); `kattan` – kattan "under, down; with" ("תחתיו"); `šešzi` – šeš- "lie, spend the night", pres. 3sg ("שוכב").
 
 ### 173
@@ -1197,13 +1199,13 @@
 
 ### 214
 `[…] GIM?-an UN-an huišnuškezzi`
-> "כשם ש[…] מחיה את האדם –
+> "כשם ש[…] מְחַיֶּה את האדם –
 - **פירוק:** `GIM?-an` – GIM-an (maḫḫan) "as" ("כשם"); `UN-an` – UN "person", acc. sg. c. ("את האדם"); `huišnuškezzi` – ḫuišnuške- "keep alive" (iterative), pres. 3sg ("מחיה").
 - **הערות:** מה מחיה את האדם – אבד; לפי 211 זה הבצק, וכך משלימה HPM.
 
 ### 215
 `kū[n DUMU.L]Ú.U19.LU-ŪTTI hūmanda {UZU}ÚR{HÁ}=ŠU […]{MEŠ}=ŠU QĀTAMMA huišnuddu`
-> כך יחיה את בן האדם הזה, את כל איבריו, את […] שלו!"
+> כך יְחַיֶּה את בן האדם הזה, את כל איבריו, את […] שלו!"
 - **פירוק:** `kū[n DUMU.L]Ú.U19.LU-ŪTTI` – kā- "this", acc. sg. c. + DUMU.LÚ.U₁₉.LU-ŪTTU (Akk.) "human being" ("את בן האדם הזה"); `hūmanda {UZU}ÚR{HÁ}=ŠU` – ḫumant- "all", acc. pl. n. + {UZU}ÚR "limb", pl. + -ŠU (Akk.) "his" ("את כל איבריו"); `[…]{MEŠ}=ŠU` – (broken), pl. + -ŠU (Akk.) "his" ("שלו"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `huišnuddu` – ḫuišnu- "keep alive", imp. 3sg ("יחיה").
 
 ## § 31 – פסלי השעווה, בן האדם ואיש־הכלבים
@@ -1225,8 +1227,8 @@
 
 ### 219
 `kuiēš kuiēš al[wa]nzata ēššir`
-> "כל מי שהיו עושים את הכשפים –
-- **פירוק:** `kuiēš kuiēš` – kui- (doubled) "whoever", nom. pl. c. ("כל מי"); `al[wa]nzata` – alwanzatar "sorcery", nom.-acc. pl. n. ("הכשפים"); `ēššir` – išša- "do" (iterative), pret. 3pl ("שהיו עושים").
+> "כל אלה שהיו עושים את הכשפים –
+- **פירוק:** `kuiēš kuiēš` – kui- (doubled) "whoever", nom. pl. c. ("כל אלה"); `al[wa]nzata` – alwanzatar "sorcery", nom.-acc. pl. n. ("הכשפים"); `ēššir` – išša- "do" (iterative), pret. 3pl ("שהיו עושים").
 - **הערות:** "אותם" ו"הם" (220–221): פסלי השעווה שהזקנה מושיטה עומדים במקום עושי הכשפים.
 
 ### 220
@@ -1272,8 +1274,9 @@
 
 ### 228
 `n=at=šamaš=apa šarkuyaddu`
-> וינעל אותם,
-- **פירוק:** `n=at=šamaš=apa` – nu "and" + =at "it, them", acc. n. + =šmaš "for them", dat. pl. + =apa (local particle) ("אותם"); `šarkuyaddu` – šarkuwai- "put on (shoes)", imp. 3sg ("וינעל").
+> וינעל אותם למענם,
+- **פירוק:** `n=at=šamaš=apa` – nu "and" + =at "it, them", acc. n. + =šmaš "for them", dat. pl. + =apa (local particle) ("אותם למענם"); `šarkuyaddu` – šarkuwai- "put on (shoes)", imp. 3sg ("וינעל").
+- **הערות:** למען מי – אינו נאמר; HPM: "Qu'il chausse cela pour eux".
 
 ### 229
 `n=at pahšanuddu`
@@ -1301,8 +1304,8 @@
 
 ### 233
 `ŠA {SÍG}marihšiwalit=ma=at SÍG-nit UGU x-utta[r …]`
-> ובצמר, בצמר־מָרִיחְשִׁוַלִי, […] למעלה […],
-- **פירוק:** `ŠA {SÍG}marihšiwalit=ma=at SÍG-nit` – ŠA (Akk.) "of" + {SÍG}mariḫšiwali-, a kind of wool or fluff, instr. + =ma "and" + =at "it, them" + SÍG "wool", instr. ("ובצמר בצמר־מריחשולי"); `UGU x-utta[r` – UGU "above" + (broken) ("למעלה").
+> ובצמר, בצמר־מָרִיחְשִׁוַלִי, […] אותם למעלה […],
+- **פירוק:** `ŠA {SÍG}marihšiwalit=ma=at SÍG-nit` – ŠA (Akk.) "of" + {SÍG}mariḫšiwali-, a kind of wool or fluff, instr. + =ma "and" + =at "it, them" + SÍG "wool", instr. ("אותם ובצמר בצמר־מריחשולי"); `UGU x-utta[r` – UGU "above" + (broken) ("למעלה").
 
 ### 234
 `n=an=šan ēšdu`
@@ -1370,6 +1373,7 @@
 `[…]=ši kuezziya {GIŠ}GA.ZUM 1-ŠU šaliga`
 > […] היא *נוגעת* במסרק פעם אחת מכל צד,
 - **פירוק:** `[…]=ši kuezziya` – (broken) + =ši + kuišša "each", abl. "on each side" ("מכל צד"); `{GIŠ}GA.ZUM` – {GIŠ}GA.ZUM "comb" ("במסרק"); `1-ŠU` – 1-ŠU (Akk.) "once" ("פעם אחת"); `šaliga` – šalik- "touch", pres. 3sg mp. ("היא נוגעת").
+- **הערות:** ייתכן גם "בכל מסרק פעם אחת", כמו ב־TU 23.6–7, ששם אותה מילה עומדת ליד המסרק.
 - **תרגומים:** HPM: "Le peigne la touche une fois de chaque côté".
 
 ### 246
@@ -1413,8 +1417,8 @@
 
 ### 253
 `[…]x TI-nuan harten`
-> […] הַחֲיוּ (אותו),
-- **פירוק:** `TI-nuan harten` – TI-nu- (ḫuišnu-) "keep alive", ptcp. + ḫark- "have, hold", imp. (or pret.) 2pl ("החיו").
+> […] הַחֲזִיקוּ (אותו) חַי,
+- **פירוק:** `TI-nuan harten` – TI-nu- (ḫuišnu-) "keep alive", ptcp. + ḫark- "have, hold", imp. (or pret.) 2pl ("החזיקו … חי").
 - **הערות:** ייתכן גם עבר: "החזקתם אותו חי".
 
 ### 254
@@ -1492,8 +1496,9 @@
 
 ### 274
 `nu arahza kuēš ešešir`
-> ואלה אשר היו יושבים בחוץ –
-- **פירוק:** `nu arahza` – nu "and" + araḫza "outside" ("בחוץ"); `kuēš` – kui- "who, which", nom. pl. c. ("ואלה אשר"); `ešešir` – ešeške- / eš- "sit, dwell" (iterative), pret. 3pl ("היו יושבים").
+> ואלה אשר *הושיבו* בחוץ –
+- **פירוק:** `nu arahza` – nu "and" + araḫza "outside" ("בחוץ"); `kuēš` – kui- "who, which", acc. (or nom.) pl. c. ("ואלה אשר"); `ešešir` – ašaš- / ašeš- "seat, set" (as in 182, 216), pret. 3pl ("הושיבו").
+- **הערות:** קראנו את *ešešir* כעבר של *ašaš-* "להושיב"; ייתכן גם "אלה אשר ישבו". מי ישב בחוץ – אינו נאמר.
 - **תרגומים:** HPM אינה מתרגמת את 274–275.
 
 ### 275
@@ -1516,6 +1521,7 @@
 `[n=aš]ta {UZU}GEŠTU {UZU}NÍG.GIG {UZU}ŠÀ {UZU}kudur danzi`
 > ולוקחים את האוזן, את הכבד, את הלב (ו)את הקוּדוּר,
 - **פירוק:** `[n=aš]ta {UZU}GEŠTU` – nu "and" + local particle + {UZU}GEŠTU "ear" ("את האוזן"); `{UZU}NÍG.GIG` – {UZU}NÍG.GIG "liver" ("את הכבד"); `{UZU}ŠÀ` – {UZU}ŠÀ "heart" ("את הלב"); `{UZU}kudur` – {UZU}kudur, a cut of meat, acc. sg. n. ("ואת הקודור"); `danzi` – dā- "take", pres. 3pl ("ולוקחים").
+- **הערת שוליים:** קוּדוּר: חלק מן הבשר, שאינו ידוע יותר.
 
 ### 279
 `[n=at ha]ppinit zanuwanzi`

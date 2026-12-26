@@ -56,15 +56,15 @@
 
 ### 9
 `nu=(š)šan katta kī ḫāndan 3 NINDA.GUR4.RA{ḪÁ} ZÍD.DA DURU5 KU7 [t]arnaš {GIŠ}PÈŠ {GIŠ}GEŠTIN ḪÁD.DU.A kallaktar parḫuenaš ŠA DINGIR-LIM memal kuitta parā tepu {UDU}iyandaš {SÍG}ḫuttulli [1 {D]}UGKUKUB GEŠTIN apel=(l)a LÚ-aš ŠA BĒL S[Í]SKUR [{TÚG}BAR.TE{Ḫ]}Á-aš našma {TÚG}GÚ.È.A`
-> ואצלו ערוכים הללו: שלושה לחמים עבים מתוקים של קמח לח, של תַּרְנָה, תאנים, צימוקים, קַלַּקְתַּר, פַּרְחוּאֵנָה, גריסים של הָאֵלָה, מכל אחד מעט, ציצת צמר של שֶׂה, [קנקן] יין [אחד], [בגדי־בַּרְתָּה] או מעיל של אותו האיש, אדון הטקס.
-- **פירוק:** `nu=(š)šan katta kī` – nu "and" + local particle + katta "down, below" + kā- "this", nom.-acc. n. ("הללו"); `ḫāndan` – ḫandai- "prepare, arrange", ptcp., nom.-acc. n. ("ערוכים"); `3 NINDA.GUR4.RA{ḪÁ}` – "3" + NINDA.GUR₄.RA "thick bread", pl. ("שלושה לחמים עבים"); `ZÍD.DA DURU5` – ZÌ.DA "flour" + DURU₅ "moist, fresh" ("קמח לח"); `KU7` – KU₇ "sweet" ("מתוקים"); `[t]arnaš` – tarna-, a measure, gen. ("תרנה"); `{GIŠ}PÈŠ` – PÈŠ "fig" ("תאנים"); `{GIŠ}GEŠTIN ḪÁD.DU.A` – GEŠTIN "wine, grape" + ḪÁD.DU.A "dried" ("צימוקים"); `kallaktar` – kallaktar, a plant substance ("קלקתר"); `parḫuenaš` – parḫuena-, a kind of grain or drink ("פרחואנה"); `ŠA DINGIR-LIM` – ŠA (Akk.) "of" + DINGIR-LIM (Akk. ILIM) "deity", gen. ("של … האלה"); `memal` – memal "groats", nom.-acc. sg. n. ("גריסים"); `kuitta` – kuišša "each", nom.-acc. sg. n. ("מכל אחד"); `parā tepu` – parā "forth" + tepu- "a little" ("מעט"); `{UDU}iyandaš` – {UDU}iyant- "sheep", gen. sg. ("שה"); `{SÍG}ḫuttulli` – {SÍG}ḫuttulli- "tuft of wool", nom. sg. n. ("ציצת צמר"); `[1 {D]}UGKUKUB` – "1" + {DUG}KUKUBU (Akk.) "jug" ("קנקן … אחד"); `GEŠTIN` – GEŠTIN "wine" ("יין"); `apel=(l)a` – apā- "that one, he", gen. sg. + =a "and" ("אותו"); `LÚ-aš` – LÚ "man", nom. sg. c. ("האיש"); `ŠA BĒL S[Í]SKUR` – ŠA (Akk.) "of" + BĒLU (Akk.) "lord" + SÍSKUR "ritual" ("של … אדון הטקס"); `[{TÚG}BAR.TE{Ḫ]}Á-aš` – {TÚG}BAR.TE, a garment, pl. ("בגדי־ברתה"); `našma` – našma "or" ("או"); `{TÚG}GÚ.È.A` – {TÚG}GÚ.È.A "coat, cloak" ("מעיל").
+> ואצלו ערוכים הללו: שלושה לחמים עבים מתוקים של קמח לח, של תַּרְנָה, תאנים, צימוקים, קַלַּקְתַּר, פַּרְחוּאֵנָה, גריסים של הָאֵלָה, מכל אחד מעט, ציצת צמר של שֶׂה, [קנקן] יין [אחד], וגם, של אותו האיש, אדון הטקס, [בגדי־בַּרְתָּה] או מעיל.
+- **פירוק:** `nu=(š)šan katta kī` – nu "and" + local particle + katta "down, below" + kā- "this", nom.-acc. n. ("הללו"); `ḫāndan` – ḫandai- "prepare, arrange", ptcp., nom.-acc. n. ("ערוכים"); `3 NINDA.GUR4.RA{ḪÁ}` – "3" + NINDA.GUR₄.RA "thick bread", pl. ("שלושה לחמים עבים"); `ZÍD.DA DURU5` – ZÌ.DA "flour" + DURU₅ "moist, fresh" ("קמח לח"); `KU7` – KU₇ "sweet" ("מתוקים"); `[t]arnaš` – tarna-, a measure, gen. ("תרנה"); `{GIŠ}PÈŠ` – PÈŠ "fig" ("תאנים"); `{GIŠ}GEŠTIN ḪÁD.DU.A` – GEŠTIN "wine, grape" + ḪÁD.DU.A "dried" ("צימוקים"); `kallaktar` – kallaktar, a plant substance ("קלקתר"); `parḫuenaš` – parḫuena-, a kind of grain or drink ("פרחואנה"); `ŠA DINGIR-LIM` – ŠA (Akk.) "of" + DINGIR-LIM (Akk. ILIM) "deity", gen. ("של … האלה"); `memal` – memal "groats", nom.-acc. sg. n. ("גריסים"); `kuitta` – kuišša "each", nom.-acc. sg. n. ("מכל אחד"); `parā tepu` – parā "forth" + tepu- "a little" ("מעט"); `{UDU}iyandaš` – {UDU}iyant- "sheep", gen. sg. ("שה"); `{SÍG}ḫuttulli` – {SÍG}ḫuttulli- "tuft of wool", nom. sg. n. ("ציצת צמר"); `[1 {D]}UGKUKUB` – "1" + {DUG}KUKUBU (Akk.) "jug" ("קנקן … אחד"); `GEŠTIN` – GEŠTIN "wine" ("יין"); `apel=(l)a` – apā- "that one, he", gen. sg. + =a "also" ("וגם … אותו"); `LÚ-aš` – LÚ "man", nom. sg. c. ("האיש"); `ŠA BĒL S[Í]SKUR` – ŠA (Akk.) "of" + BĒLU (Akk.) "lord" + SÍSKUR "ritual" ("של … אדון הטקס"); `[{TÚG}BAR.TE{Ḫ]}Á-aš` – {TÚG}BAR.TE, a garment, pl. ("בגדי־ברתה"); `našma` – našma "or" ("או"); `{TÚG}GÚ.È.A` – {TÚG}GÚ.È.A "coat, cloak" ("מעיל").
 - **הערות:** קַלַּקְתַּר ופַּרְחוּאֵנָה הובאו בתעתיק: הראשון חומר מן הצומח (HPM: "pavot", פרג), השני דגן או משקה (TLHdig: מין דגן; HPM: משקה). "של האלה" עומד אצל הגריסים. בגדו של אדון הטקס מונח עם המזון על לחם־הצבא; ב־91 הוא פורש אותו למטה בלילה.
-- **הערת שוליים:** קלקתר: חומר מן הצומח, אולי פרג; פרחואנה: מין דגן, או משקה.
+- **הערת שוליים:** קלקתר: חומר מן הצומח, אולי פרג; פרחואנה: מין דגן, או משקה; תרנה: מידה.
 
 ### 10
 `n=at=šan [AN]A NINDA.ERÍN.MEŠ [ki]tta`
-> וכל זה מונח על לחם־הצבא.
-- **פירוק:** `n=at=šan` – nu "and" + =at "it", n. + local particle ("וכל זה"); `[AN]A NINDA.ERÍN.MEŠ` – ANA (Akk.) "to, for, on" + NINDA.ERÍN{MEŠ} "soldier-bread" ("על לחם־הצבא"); `[ki]tta` – ki- "lie, be placed", pres. 3sg mp. ("מונח").
+> והם מונחים על לחם־הצבא.
+- **פירוק:** `n=at=šan` – nu "and" + =at "it", n. + local particle ("והם"); `[AN]A NINDA.ERÍN.MEŠ` – ANA (Akk.) "to, for, on" + NINDA.ERÍN{MEŠ} "soldier-bread" ("על לחם־הצבא"); `[ki]tta` – ki- "lie, be placed", pres. 3sg mp. ("מונחים").
 
 ## § 3 – אל הבר, והשערים של קנים
 
@@ -146,8 +146,8 @@
 
 ### 24
 `n=ašta anda kiššan memaḫḫi`
-> ועל כך כך אני אומרת:
-- **פירוק:** `n=ašta anda kiššan memaḫḫi` – nu "and" + local particle + anda "in, into, on that occasion" + kiššan "thus, so" + memai- "say, speak", pres. 1sg ("ועל כך כך אני אומרת").
+> ועל כך אני אומרת כך:
+- **פירוק:** `n=ašta anda kiššan memaḫḫi` – nu "and" + local particle + anda "in, into, on that occasion" + kiššan "thus, so" + memai- "say, speak", pres. 1sg ("ועל כך אני אומרת כך").
 
 ### 25
 `kāša=wa=ta=(k)kan MUNUS-tar arḫa daḫḫun`
@@ -207,8 +207,8 @@
 
 ### 38
 `kinun=a=šta kāša kattan EGIR-pa kinuwaš=šaš uit`
-> ועתה, הנה, בא בחזרה למטה על ברכיו,
-- **פירוק:** `kinun=a=šta` – kinun "now" + =a "and, but" + local particle ("ועתה"); `kāša` – kāša "here, behold" ("הנה"); `kattan EGIR-pa … uit` – kattan "down" + EGIR-pa "back" + uwa- "come", pret. 3sg ("בא בחזרה למטה"); `kinuwaš=šaš` – genu- "knee", dat.-loc. pl. + =ši "his" ("על ברכיו").
+> ועתה, הנה, הוא בא בחזרה למטה על ברכיו,
+- **פירוק:** `kinun=a=šta` – kinun "now" + =a "and, but" + local particle ("ועתה"); `kāša` – kāša "here, behold" ("הנה"); `kattan EGIR-pa … uit` – kattan "down" + EGIR-pa "back" + uwa- "come", pret. 3sg ("הוא בא בחזרה למטה"); `kinuwaš=šaš` – genu- "knee", dat.-loc. pl. + =ši "his" ("על ברכיו").
 - **תרגומים:** HPM: "il est venu à toi à genoux pour rechercher ta protection"; "לבקש את חסותך" אינו בחתית.
 
 ### 39
@@ -225,7 +225,7 @@
 
 ### 41
 `nu=za mān wēllūi`
-> ואם את בכר,
+> ואם את בַּכַּר,
 - **פירוק:** `nu=za mān` – nu "and" + =za (reflexive) + mān "if, whether" ("ואם את"); `wēllūi` – wellu- "meadow", dat.-loc. sg. ("בכר").
 
 ### 42
@@ -315,8 +315,8 @@
 
 ### 57
 `DUMU-annaš=ši DAM=ZU zik`
-> אשתו להולדת בנים – את היא,
-- **פירוק:** `DUMU-annaš=ši` – DUMU-(a)tar "childhood, having children", gen. sg. + =ši "to him", dat. ("להולדת בנים"); `DAM=ZU` – DAM "wife" + -ŠU (Akk.) "his" ("אשתו"); `zik` – zik "you", nom. sg. ("את היא").
+> אשתו ללידת ילדים – את היא,
+- **פירוק:** `DUMU-annaš=ši` – DUMU-(a)tar "childhood, having children", gen. sg. + =ši "to him", dat. ("ללידת ילדים"); `DAM=ZU` – DAM "wife" + -ŠU (Akk.) "his" ("אשתו"); `zik` – zik "you", nom. sg. ("את היא").
 - **תרגומים:** HPM: "Toi (tu es) son épouse (pour qu'il fasse) des enfants". המילה *DUMU-annaš* יכולה לומר גם "של ילדות"; הלכנו עם ההמשך (64).
 - **הערות:** האלה נקראת כאן אשתו של אדון הטקס; ב־63 הוא עתיד לקחת "את אשתו". הלוח אינו מסביר איך השתיים מתיישבות.
 
@@ -342,7 +342,7 @@
 
 ### 62
 `n=aš=za {GIŠ}iugan kišari`
-> והוא ייעשה לעול,
+> והוא ייעשה לְעוֹל,
 - **פירוק:** `n=aš=za` – nu "and" + =aš "he, she, it", nom. sg. c. + =za (reflexive) ("והוא"); `{GIŠ}iugan` – {GIŠ}iuga- "yoke", nom. sg. n. ("לעול"); `kišari` – kiš- "become", pres. 3sg mp. ("ייעשה").
 - **הערות:** בחתית אין מין, וגם "והיא תיעשה לעול" אפשרי (השפחה). הלכנו עם 63, שבו הנושא הוא האיש. HPM: "il deviendra (ainsi) un joug (pour elle)".
 
@@ -401,9 +401,9 @@
 
 ### 73
 `n=at SIG5-i[n iy]a`
-> והיטיבי אותו,
-- **פירוק:** `n=at` – nu "and" + =at "it", n. ("אותו"); `SIG5-i[n iy]a` – SIG₅-in "well" + iya- "make, do", imp. 2sg ("והיטיבי").
-- **הערות:** "אותו" הוא הדבר שב־71.
+> ועשי זאת היטב,
+- **פירוק:** `n=at` – nu "and" + =at "it", n. ("זאת"); `SIG5-i[n iy]a` – SIG₅-in "well" + iya- "make, do", imp. 2sg ("ועשי … היטב").
+- **הערות:** "זאת" הוא הדבר שב־71. אפשר גם: "עשי אותו טוב".
 
 ### 74
 `nu=(d)du=[za tuel ŠA DINGIR-LIM DINGIR-LIM]-tar šarā aušdu`
@@ -478,8 +478,8 @@
 
 ### 87
 `m[a]ḫḫan nekuzzi`
-> כאשר מעריב,
-- **פירוק:** `m[a]ḫḫan` – maḫḫan "as; when" ("כאשר"); `nekuzzi` – neku- "become evening", pres. 3sg ("מעריב").
+> כאשר הערב יורד,
+- **פירוק:** `m[a]ḫḫan` – maḫḫan "as; when" ("כאשר"); `nekuzzi` – neku- "become evening", pres. 3sg ("הערב יורד").
 
 ### 88
 `nu=za BĒL SÍSKUR {GIŠ}[BA]NŠUR=pat peran šešzi`
@@ -540,8 +540,8 @@
 
 ### 98
 `memallaš=(š)a damāi išḫūwannaḫḫi`
-> וגם גריסים אחרים אני זורה.
-- **פירוק:** `memallaš=(š)a` – memal "groats", gen. sg. + =a "also" ("וגם גריסים"); `damāi` – damai- "other", acc. sg. n. ("אחרים"); `išḫūwannaḫḫi` – išḫuwanna- "strew" (iterative), pres. 1sg ("אני זורה").
+> וגם גריסים אחרים אני זורה בכל פעם.
+- **פירוק:** `memallaš=(š)a` – memal "groats", gen. sg. + =a "also" ("וגם גריסים"); `damāi` – damai- "other", acc. sg. n. ("אחרים"); `išḫūwannaḫḫi` – išḫuwanna- "strew" (iterative), pres. 1sg ("אני זורה בכל פעם").
 
 ## § 14 – השה לאולילישי
 
@@ -632,7 +632,7 @@
 
 ### 119
 `nu=war=aš=ši {GIŠ}ŠU.ŠÙDUN-aš kišāri`
-> והוא ייעשה לה לעול,
+> והוא ייעשה לה לְעוֹל,
 - **פירוק:** `nu=war=aš=ši` – nu "and" + quotative + =aš "he, she", nom. sg. c. + =ši "to her, to him", dat. ("והוא לה"); `{GIŠ}ŠU.ŠÙDUN-aš` – {GIŠ}ŠÚ.ŠÙDUN "yoke", nom. sg. c. ("לעול"); `kišāri` – kiš- "become", pres. 3sg mp. ("ייעשה").
 - **הערות:** ראו 62: גם כאן אפשר "והיא תיעשה לו לעול".
 
@@ -675,8 +675,8 @@
 
 ### 127
 `nu=(š)ši {GIŠ}NÁ namma=pat {GIŠ}BANŠUR peran katta išparranzi`
-> ועוד: פורשים לו את המיטה למטה לפני אותו השולחן עצמו.
-- **פירוק:** `nu=(š)ši {GIŠ}NÁ` – nu "and" + =ši "to him", dat. + {GIŠ}NÁ "bed", acc. sg. ("לו את המיטה"); `namma=pat {GIŠ}BANŠUR` – namma "again" + =pat "the same" + {GIŠ}BANŠUR "table" ("ועוד אותו השולחן עצמו"); `peran katta` – peran "before" + katta "down, below" ("למטה לפני"); `išparranzi` – išpar- "spread out", pres. 3pl ("פורשים").
+> ועוד פעם פורשים לו את המיטה למטה לפני השולחן.
+- **פירוק:** `nu=(š)ši {GIŠ}NÁ` – nu "and" + =ši "to him", dat. + {GIŠ}NÁ "bed", acc. sg. ("לו את המיטה"); `namma=pat {GIŠ}BANŠUR` – namma "again" + =pat (it stands with namma, not with the table as in 88–89) + {GIŠ}BANŠUR "table" ("ועוד פעם … השולחן"); `peran katta` – peran "before" + katta "down, below" ("למטה לפני"); `išparranzi` – išpar- "spread out", pres. 3pl ("פורשים").
 
 ### 128
 `INA NINDA.ERÍN.MEŠ=ya=(š)šan kue {TÚG}BAR.TE{MEŠ} našma {TÚG}GÚ.È.A šer kitta`

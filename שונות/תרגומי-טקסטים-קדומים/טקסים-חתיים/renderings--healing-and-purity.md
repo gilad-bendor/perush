@@ -299,6 +299,9 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | {MUNUS}SUḪUR.LÁ; *aštayaratar* | `המשרתת`; `אַשְׁתַּיַרַתַר` | TU 23.5; 19.2 |
 
 
+### From the review of TU, PK, AL (R3, 2026-12-26)
+- DUMU-*latar* `לידת ילדים`; *anda kiššan memai* `ועל כך … אומרת כך:`; *neku-* `הערב ירד`; *namma=pat* `ועוד פעם`; *uddananza* `על ידי דבר` (the forms in *-anza* are "by, from", not a subject); TI-*nuan ḫark-* `החזיק חי`.
+
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
