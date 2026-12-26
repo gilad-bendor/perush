@@ -353,9 +353,21 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | {A.ŠÀ}*mariyana-* | `שדה־מָרִיַּנָה` | AB 74 |
 | *gullanti-*; *šuḫmili-*; *ḫurla-* | `*חלול*`; `*איתן*`; `*גרון*` | AB 120, 96, 145 |
 | *gapart-*; {TU₇}*mari-* | `גַּפַּרְטָה`; `תבשיל־מָארִי` | AB 170, 112 |
-| MÁŠ.TAR-ŠU | `גְּדִי שלו` | TA 4 |
+| MÁŠ.TAR-ŠU | `*גְּדִי* שלו` | TA 4 (rests on HPM alone: marked in all four copies) |
 | {GIŠ}*irḫuit-*; IN.NU.DA | `(סל) אִירְחוּאִיט`; `תבן` | TA 36, 33 |
 | *šimmallu* | `שִׁימַּלּוּ` | UR 18' |
+
+
+### From the review of ZR, AB, TA, UR (R4, 2026-12-26)
+| Hittite | Hebrew | First copy |
+|---|---|---|
+| *namma* + prohibition | `אַל … עוד` | ZR 63 (AM, AL, D12, AI2) |
+| *namma=pat* | `עוד פעם` | AB 144 |
+| *arḫa tarna-* of a person | `יְשַׁלְּחוּ` (never `ישלחו הלאה`: "send away") | AB 82 |
+| *tagganiyamuš* | `התַּגַּנִי` | AB 115 |
+| *pariyan* | `אל העבר השני` (`אל מעבר`: "to a passage") | TA 39, 54 |
+| *kittari* of an hour | `שוכנת` (`חלה`: "is ill") | TA 50 |
+| Luw. *adari-* | `*האכיל*` (`סעדו לכם` is heard as Gen 18:5) | ZR 108 |
 
 
 ## H2. Names (machine-read)

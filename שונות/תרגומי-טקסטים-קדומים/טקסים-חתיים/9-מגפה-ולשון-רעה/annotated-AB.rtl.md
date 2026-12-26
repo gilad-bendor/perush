@@ -38,9 +38,9 @@
 
 ### 20
 `namma=ššan ANA EN.SISKUR [šu]il 4 išgarā[n]ta appiškizzi`
-> ועוד: היא מחזיקה בכל פעם [חוט] אל אדון הטקס, ארבעה *קבועים*,
-- **פירוק:** `namma=ššan` – namma "then, further" + local particle ("ועוד"); `ANA EN.SISKUR` – ANA (Akk.) "to, for, on" + EN SISKUR "lord of the ritual" ("אל אדון הטקס"); `[šu]il` – šuil "thread", nom.-acc. sg. n. ("חוט"); `4` – "4" ("ארבעה"); `išgarā[n]ta` – iškar- "fasten, stick", ptcp., nom.-acc. pl. n. ("קבועים"); `appiškizzi` – ēpp- "hold, take", iter. appiške-, pres. 3sg ("היא מחזיקה בכל פעם").
-- **הערות:** "אדון הטקס" הוא כנראה הילד. *išgaranta* הוא "קבועים, נעוצים"; ארבעת מה, אין המשפט אומר בבירור.
+> ועוד: היא מחזיקה בכל פעם אל אדון הטקס ארבעה [חוטים] *קבועים*,
+- **פירוק:** `namma=ššan` – namma "then, further" + local particle ("ועוד"); `ANA EN.SISKUR` – ANA (Akk.) "to, for, on" + EN SISKUR "lord of the ritual" ("אל אדון הטקס"); `[šu]il` – šuil "thread", nom.-acc. sg. n. ("חוטים"); `4` – "4" ("ארבעה"); `išgarā[n]ta` – iškar- "fasten, stick", ptcp., nom.-acc. pl. n. ("קבועים"); `appiškizzi` – ēpp- "hold, take", iter. appiške-, pres. 3sg ("היא מחזיקה בכל פעם").
+- **הערות:** "אדון הטקס" הוא כנראה הילד. *išgaranta* הוא "קבועים, נעוצים"; מילולית: "חוט – ארבעה קבועים", ונראה שהארבעה הם החוטים.
 - **תרגומים:** HPM: "Da(nn) ergreift sie jeweils (über dem Kind) Fäden – vier (an der Zahl) sind festgesteckt/gespannt".
 
 ### 21
@@ -134,7 +134,7 @@
 
 ### 36
 `n=ašta ašaran āštaggaš=šan`
-> וצמר־אַשַׁרָה, המיתר שלו –
+> וצמר־אַשַׁרָה, *המיתר שלו* –
 - **פירוק:** `n=ašta ašaran` – nu "and" + local particle + ašara-, a kind of wool or thread, nom.-acc. sg. n. ("וצמר־אשרה"); `āštaggaš=šan` – ištagga- "bowstring", nom. sg. c. + =šan "his, its" or local particle ("המיתר שלו").
 - **הערות:** {SÍG}*ašara-* הוא סוג של צמר או חוט (AM); המילה *āštagga-* נקראת כאן כמו *ištagga-* "מיתר" (41). הדמיון לאשרה שבמקרא הוא של הצליל בלבד. [היתר שער: אשרה]
 - **תרגומים:** HPM: "Und dann sein/ihr weißes āstagga".
@@ -259,9 +259,9 @@
 
 ### 58
 `[nu dapian-… ] … -ten`
-> […]
-- **פירוק:** (אין מילה שלמה)
-- **הערות:** נותרו "וכל" והסיומת של ציווי ברבים.
+> וכל […]!
+- **פירוק:** `[nu dapian-…` – nu "and" + dapiyant- "all", broken ("וכל")
+- **הערות:** "וכל" נשמר בכתב יד אחד; מן הפועל נותרה הסיומת של ציווי ברבים.
 
 ### 59
 `kāš DUMU-RU [UL iyat] kuitki`
@@ -314,7 +314,7 @@
 
 ### 67
 `n=at park[u- … ]`
-> ואותו […] טהור […]
+> ואותו […] *טהור* […]
 - **פירוק:** `n=at` – nu "and" + =at "it, them", nom.-acc. n. ("ואותו"); `park[u-` – parku(i)- "clean" or parkunu- "make clean", broken ("טהור").
 - **הערות:** השורש נשמר ("טהור" או "טיהר"), הסיומת אבודה.
 
@@ -405,9 +405,9 @@
 
 ### 82
 `DUMU-RU=ma [ … ] arḫa tarnandu`
-> ואת הילד […] ישלחו הלאה!
-- **פירוק:** `DUMU-RU=ma` – DUMU-RU (Akk. MĀRU) "child, son" + =ma "and, but" ("ואת הילד"); `arḫa tarnandu` – arḫa "away, off" + tarna- "let go", imp. 3pl ("ישלחו הלאה").
-- **הערות:** מי "ישלחו", לא נאמר: כנראה הלשונות.
+> ואת הילד […] יְשַׁלְּחוּ!
+- **פירוק:** `DUMU-RU=ma` – DUMU-RU (Akk. MĀRU) "child, son" + =ma "and, but" ("ואת הילד"); `arḫa tarnandu` – arḫa "away, off" + tarna- "let go", imp. 3pl ("ישלחו").
+- **הערות:** "ישלחו": יניחו לו ללכת (*arḫa tarna-*). מי, לא נאמר: כנראה הלשונות.
 
 ### 83
 `UL DÙ-at kui[tki]`
@@ -530,7 +530,7 @@
 
 ### 104
 `nu=za AMAR-ŠU ti[t- … a]pē=pat INIM{MEŠ} arḫ[a … D]Ù-zi`
-> […] עגלו […] אותם הדברים עצמם […] הלאה […] עושה.
+> […] עֶגְלוֹ […] אותם הדברים עצמם […] הלאה […] עושה.
 - **פירוק:** `nu=za AMAR-ŠU` – nu "and" + =za (reflexive) + AMAR "calf" + -ŠU (Akk.) "his, her" ("עגלו"); `a]pē=pat INIM{MEŠ} arḫ[a` – apā- "that", nom.-acc. pl. n. + =pat "precisely, the same" + INIM "word, thing", pl. + arḫa "away, off" ("אותם הדברים עצמם"); `D]Ù-zi` – DÙ = iya- "do, make", pres. 3sg ("עושה").
 
 ### 105
@@ -591,9 +591,9 @@
 
 ### 115
 `šuḫmiliš [ … ] tagganiyamuš NÍ.TE[{MEŠ} ḪUL-l]amuš EME{MEŠ} anda ēpten`
-> "[…] *האיתן* […] הגוף, החזיקו בפנים את הלשונות הרעות!
-- **פירוק:** `šuḫmiliš` – šuḫmili- "firm", nom. sg. c. ("האיתן"); `NÍ.TE[{MEŠ}` – NÍ.TE "body, limb", pl. ("הגוף"); `ḪUL-l]amuš EME{MEŠ}` – ḪUL = idalu- "evil", acc. pl. c. + EME "tongue", pl. ("את הלשונות הרעות"); `anda ēpten` – anda "in, into" + ēpp- "hold, take", imp. 2pl ("החזיקו בפנים").
-- **הערות:** המילה *tagganiyamuš* לא תורגמה ("die Brüste?" אצל HPM). הפונים כאן הם אל האלים של האדמה או אל האדמה (125).
+> "*האיתן* […], החזיקו בפנים את התַּגַּנִי, את הגוף, את הלשונות הרעות!
+- **פירוק:** `šuḫmiliš` – šuḫmili- "firm", nom. sg. c. ("האיתן"); `tagganiyamuš` – taggani(ya)-, unclear (HPM: "die Brüste?"), acc. pl. c. ("את התגני"); `NÍ.TE[{MEŠ}` – NÍ.TE "body, limb", pl. ("את הגוף"); `ḪUL-l]amuš EME{MEŠ}` – ḪUL = idalu- "evil", acc. pl. c. + EME "tongue", pl. ("את הלשונות הרעות"); `anda ēpten` – anda "in, into" + ēpp- "hold, take", imp. 2pl ("החזיקו בפנים").
+- **הערות:** המילה *tagganiyamuš* אינה ברורה, ונשארה בתעתיק (HPM: "die Brüste?"). הפונים כאן הם אל האלים של האדמה או אל האדמה (125).
 
 ### 116
 `ḪUL-lun U4.KAM [anda ēpten]`
@@ -758,8 +758,8 @@
 
 ### 144
 `kī=ma namma=pat arḫayan … [ … ] {GIŠ}laḫḫurnuzzi dagān i[šparranzi]`
-> ואת אלה, שוב, לחוד: […], ופורשים עלווה על הקרקע.
-- **פירוק:** `kī=ma` – kā- "this", nom.-acc. n. + =ma "and, but" ("ואת אלה"); `namma=pat` – namma "again, further" + =pat "precisely, the same" ("שוב"); `arḫayan` – arḫayan "separately" ("לחוד"); `{GIŠ}laḫḫurnuzzi` – {GIŠ}laḫḫurnuzzi- "foliage", nom.-acc. n. ("עלווה"); `dagān` – tekan "earth", endingless loc.: "on the ground" ("על הקרקע"); `i[šparranzi]` – išpar- "spread", pres. 3pl ("ופורשים").
+> ואת אלה, עוד פעם, לחוד: […], ופורשים עלווה על הקרקע.
+- **פירוק:** `kī=ma` – kā- "this", nom.-acc. n. + =ma "and, but" ("ואת אלה"); `namma=pat` – namma "again, further" + =pat "precisely, the same" ("עוד פעם"); `arḫayan` – arḫayan "separately" ("לחוד"); `{GIŠ}laḫḫurnuzzi` – {GIŠ}laḫḫurnuzzi- "foliage", nom.-acc. n. ("עלווה"); `dagān` – tekan "earth", endingless loc.: "on the ground" ("על הקרקע"); `i[šparranzi]` – išpar- "spread", pres. 3pl ("ופורשים").
 - **הערות:** אחרי "לחוד" חסרות מילים.
 
 ### 145
@@ -838,8 +838,8 @@
 
 ### 158
 `nu=kan ANA DUMU-RI EME ḪUL-lun=a anda lē tarnat[t]eni`
-> ואַל תכניסו אל הילד את הלשון הרעה!
-- **פירוק:** `nu=kan` – nu "and" + local particle ("ואל"); `ANA DUMU-RI` – ANA (Akk.) "to" + DUMU-RI (Akk. MĀRI) "child, son" ("אל הילד"); `EME ḪUL-lun=a` – EME "tongue" + ḪUL = idalu- "evil", acc. sg. c. + =a "and" ("את הלשון הרעה"); `anda lē tarnat[t]eni` – anda "in, into" + lē "do not!" + tarna- "let", pres. 2pl (a prohibition) ("תכניסו").
+> ואַל תכניסו אל הילד גם את הלשון הרעה!
+- **פירוק:** `nu=kan` – nu "and" + local particle ("ואל"); `ANA DUMU-RI` – ANA (Akk.) "to" + DUMU-RI (Akk. MĀRI) "child, son" ("אל הילד"); `EME ḪUL-lun=a` – EME "tongue" + ḪUL = idalu- "evil", acc. sg. c. + =a "and, also" ("גם את הלשון הרעה"); `anda lē tarnat[t]eni` – anda "in, into" + lē "do not!" + tarna- "let", pres. 2pl (a prohibition) ("תכניסו").
 
 ## § 24' – שוב: "הוא לא עשה דבר"
 
@@ -966,7 +966,7 @@
 ### 183
 `[ … ] … {UZU}ŠÀ {UZU}ÉLLAG.GÙN.A I[Z]I-it zanuzzi`
 > […] לב (ו)כליות היא מבשלת באש,
-- **פירוק:** `{UZU}ŠÀ` – {UZU}ŠÀ "heart" ("לב"); `{UZU}ÉLLAG.GÙN.A` – {UZU}ÉLLAG.GÙN.A "kidney" ("וכליות"); `I[Z]I-it` – IZI "fire", instr. ("באש"); `zanuzzi` – zanu- "cook", pres. 3sg ("מבשלת").
+- **פירוק:** `{UZU}ŠÀ` – {UZU}ŠÀ "heart" ("לב"); `{UZU}ÉLLAG.GÙN.A` – {UZU}ÉLLAG.GÙN.A "kidney" (GÙN.A "multicoloured"; HPM "bunte Niere") ("וכליות"); `I[Z]I-it` – IZI "fire", instr. ("באש"); `zanuzzi` – zanu- "cook", pres. 3sg ("מבשלת").
 
 ### 184
 `[ … dā]i`
@@ -1012,7 +1012,7 @@
 
 ### 192
 `[ka]ša=šmaš(-) … -aš aššu- … [ … ] … -aš [ o ] piyawēn`
-> הנה לכם […] טוב […] נתנו.
+> הנה לכם […] טוב […] נָתַנּוּ.
 - **פירוק:** `[ka]ša=šmaš(-)` – kāša "here, behold" + =šmaš "to you", dat. pl. ("הנה לכם"); `aššu-` – āššu- "good", broken ("טוב"); `piyawēn` – pai- "give", pret. 1pl ("נתנו").
 
 ### 193
@@ -1060,7 +1060,7 @@
 
 ### 204
 `n=[aš EG]IR-pa apēdani=pat [UN-ši w]ḫtaru`
-> [והיא] תסוב בחזרה אל [האדם] ההוא עצמו!
+> [והיא] תסוב בחזרה אל [האדם] ההוא עצמו!"
 - **פירוק:** `n=[aš EG]IR-pa` – nu "and" + =aš "it (the curse)", nom. sg. c. + EGIR-pa "back, again" ("והיא … בחזרה"); `apēdani=pat [UN-ši` – apā- "that", dat.-loc. sg. + =pat "precisely, the same" + UN = antuḫša- "man, person", dat.-loc. sg. ("אל האדם ההוא עצמו"); `w]ḫtaru` – weḫ- "turn", imp. 3sg mp. ("תסוב").
 - **הערות:** "היא": הקללה. גם ב־214 הרעה חוזרת אל האומר.
 - **הקבלה:** [equivalent] `וַיֶּאֱהַב קְלָלָה וַתְּבוֹאֵהוּ` (תהלים קט:יז): הקללה חוזרת אל המקלל. שם זה מה שיבוא עליו, וכאן בקשה מן האלים.
@@ -1069,7 +1069,7 @@
 
 ### 210
 `nu … [ … DINGIR{MEŠ} šumeš azzi[kkitten]`
-> […] אֵלִים, אתם אִכלו!
+> "[…] אֵלִים, אתם אִכלו!
 - **פירוק:** `nu DINGIR{MEŠ}` – nu "and" + DINGIR "god", pl. ("אלים"); `šumeš` – šumeš "you", nom. pl. ("אתם"); `azzi[kkitten]` – ed- "eat", iter., imp. 2pl ("אכלו").
 
 ### 211
@@ -1090,7 +1090,7 @@
 
 ### 214
 `nu ḪUL-lu apē[dani=pat] [EGIR-pa w]ēḫtaru`
-> הרעה תסוב [בחזרה] אל [האדם] ההוא [עצמו]!"
+> הרעה תסוב [בחזרה] אל (האדם) ההוא [עצמו]!"
 - **פירוק:** `nu ḪUL-lu` – nu "and" + ḪUL-lu = idalu- "evil", nom.-acc. sg. n. ("הרעה"); `apē[dani=pat]` – apā- "that", dat.-loc. sg. + =pat "precisely, the same" (here "that man") ("אל האדם ההוא עצמו"); `[EGIR-pa` – EGIR-pa (āppa) "back, again" ("בחזרה"); `w]ēḫtaru` – weḫ- "turn", imp. 3sg mp. ("תסוב").
 
 ### 215
@@ -1108,7 +1108,7 @@
 
 ### 217
 `ŠA ŠAḪ.TUR=ya [ … ] … QĀTAMMA BAL-ti`
-> גם את ה[…] של החזרזיר היא מקריבה כך,
+> גם את […] של החזרזיר היא מקריבה כך,
 - **פירוק:** `ŠA ŠAḪ.TUR=ya` – ŠA (Akk.) "of" + ŠAḪ.TUR "piglet" + =ya "and, also" ("גם … של החזרזיר"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `BAL-ti` – BAL = šipant- "libate; offer", pres. 3sg ("מקריבה").
 
 ### 218
@@ -1142,7 +1142,7 @@
 ### 223
 `[ … ] … kuit {UZU}Ì nu ada[nz]i`
 > […] השומן אשר […] – אוכלים (אותו),
-- **פירוק:** `kuit` – kuit "because" ("אשר"); `{UZU}Ì` – {UZU}Ì "fat" ("השומן"); `nu ada[nz]i` – nu "and" + ed- "eat", pres. 3pl ("אוכלים").
+- **פירוק:** `kuit` – kui- "which", nom.-acc. sg. n. ("אשר"); `{UZU}Ì` – {UZU}Ì "fat" ("השומן"); `nu ada[nz]i` – nu "and" + ed- "eat", pres. 3pl ("אוכלים").
 - **הערות:** "אשר" (*kuit*) יכול להתייחס גם למה שלפניו.
 
 ### 224
@@ -1153,7 +1153,7 @@
 ### 225
 `n=a[t a]rḫa [ … ] … EME=ma kuit uttar mem[i]škimi`
 > ואותו הלאה […]. "והלשון, הדבר אשר אני אומרת בכל פעם,
-- **פירוק:** `n=a[t a]rḫa` – nu "and" + =at "it, them", nom.-acc. n. + arḫa "away, off" ("ואותו"); `EME=ma` – EME "tongue" + =ma "and, but" ("והלשון"); `kuit` – kuit "because" ("אשר"); `uttar` – uttar "word, thing", nom.-acc. sg. n. ("הדבר"); `mem[i]škimi` – memai- "speak, say", iter. memiške-, pres. 1sg ("אני אומרת בכל פעם").
+- **פירוק:** `n=a[t a]rḫa` – nu "and" + =at "it, them", nom.-acc. n. + arḫa "away, off" ("ואותו"); `EME=ma` – EME "tongue" + =ma "and, but" ("והלשון"); `kuit` – kui- "which", nom.-acc. sg. n. ("אשר"); `uttar` – uttar "word, thing", nom.-acc. sg. n. ("הדבר"); `mem[i]škimi` – memai- "speak, say", iter. memiške-, pres. 1sg ("אני אומרת בכל פעם").
 - **הערות:** מעט מאוד נשמר מן המשפט הראשון. מכאן ועד 228 דברים של האשה.
 
 ### 226

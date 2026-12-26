@@ -64,7 +64,7 @@
 > "הנה, משכתי למטה את לשונו של הָרָע, את לשונו של איש הכשפים.
 - **פירוק:** `kāš=ašta` – kāša "here, behold" + local particle ("הנה"); `katta ḫuittaḫḫat` – katta "down, below" + ḫuittiya- "draw, pull", pret. 1sg mp. ("משכתי למטה"); `idalawaš lalān` – idalu- "evil", gen. sg. + lala- "tongue", acc. sg. c. ("את לשונו של הרע"); `alwanzinaš EME-an` – alwanzena- "sorcerer, of sorcery", gen. sg. + EME "tongue", acc. sg. c. ("את לשונו של איש הכשפים").
 - **תרגומים:** HPM: "die Zunge des Bösen (und) die Zunge der Behexung"; גם "לשון של כשפים" אפשרית.
-- **הערת שוליים:** מושכים גיד אל קנה, שוזרים אותו, חותכים ושורפים, ואומרים שכך נמשכה הלשון.
+- **הערת שוליים:** "משכתי": אותו פועל שנאמר על הגיד ב־5.
 
 ### 11
 `šumanza EME!-an tarupišta`
@@ -82,7 +82,7 @@
 
 ### 13'
 `alwanzenaš idaluš idāluš EGIR-pa paltānaš paḫḫašnuddu`
-> איש הכשפים הָרָע ישמור את הרעות *מאחורי הכתפיים*!"
+> איש הכשפים הָרָע *ישמור את הרעות מאחורי הכתפיים*!"
 - **פירוק:** `alwanzenaš idaluš` – alwanzena- "sorcerer", nom. sg. c. + idalu- "evil", nom. sg. c. ("איש הכשפים הרע"); `idāluš` – idalu- "evil", acc. pl. c. ("את הרעות"); `EGIR-pa paltānaš` – EGIR-pa "back, behind" + paltana- "shoulder", gen. or dat.-loc. pl. ("מאחורי הכתפיים"); `paḫḫašnuddu` – paḫḫašnu- "guard, protect", imp. 3sg ("ישמור").
 - **תרגומים:** HPM: "Der böse Beschwörer soll die Bösen hinter den Schultern schützen"; ההערה שם אומרת שהמשפט אינו ברור.
 
@@ -90,7 +90,7 @@
 `nu kī INA U4 3.KAM annieškimi`
 > ואת זה אני עושה שלושה ימים.
 - **פירוק:** `nu kī` – nu "and" + kā- "this", nom.-acc. n. ("ואת זה"); `INA U4 3.KAM` – INA (Akk.) "in, on" + UD.3.KAM "three days" ("שלושה ימים"); `annieškimi` – aniya- "work, treat, perform", iter. anneške-, pres. 1sg ("אני עושה").
-- **הערות:** *aniya-* הוא הפועל "לטפל" של 2; כאן "לעשות" (את הטקס). הצורה מביעה פעולה נמשכת.
+- **הערות:** *aniya-* הוא הפועל "לטפל" של 2; כאן "לעשות" (את הטקס). הצורה מביעה פעולה נמשכת, ולכן "שלושה ימים"; אותו כתיב ב־16' הוא "ביום השלישי".
 
 ### 15'
 `{NINDA}ḫaršin KAŠ GEŠTIN {DUG}išpanduzzi ḫarmi`
@@ -113,19 +113,19 @@
 
 ### 18'
 `2 NINDA{ḪI.A} šerr=a=ššan GA.KIN.AG šimmallu=ya [ki]tta`
-> שני לחמים (שם), ועליהם מונחים גבינה וגם שִׁימַּלּוּ,
+> שני לחמים, ועליהם מונחים גבינה וגם שִׁימַּלּוּ,
 - **פירוק:** `2 NINDA{ḪI.A}` – "2" + NINDA "bread", pl. ("שני לחמים"); `šerr=a=ššan` – šer "above, on" + =a "and, but" + local particle ("ועליהם"); `GA.KIN.AG` – GA.KIN.AG "cheese" ("גבינה"); `šimmallu=ya` – šimmallu, unknown + =ya "and, also" ("וגם שימלו"); `[ki]tta` – ki- "lie, be placed", pres. 3sg mp. ("מונחים").
 - **הערות:** *šimmallu* לא ידוע; HPM משאיר בתעתיק.
 
 ### 19'
 `{D}UTU-i parā kuitta ēpmi`
-> ואני מושיטה כל אחד מהם אל אֵל השמש.
+> ואני מושיטה כל אחד (מהם) אל אֵל השמש.
 - **פירוק:** `{D}UTU-i parā` – {D}UTU "Sun-god", dat.-loc. sg. + parā "forth, out" ("אל אל השמש"); `kuitta` – kuišša "each, every", acc. sg. n. ("כל אחד מהם"); `ēpmi` – ēpp- "hold", pres. 1sg ("ואני מושיטה").
 - **תרגומים:** HPM: "Und ich halte alles dem Sonnengott hin".
 
 ### 20'
 `[GAL.G]IR4 tannaranza kitta`
-> כוס חרס ריקה מונחת.
+> [כוס] חרס ריקה מונחת.
 - **פירוק:** `[GAL.G]IR4` – GAL "cup" + GIR₄ "fired clay" ("כוס חרס"); `tannaranza` – tannarant- "empty, plain", nom. sg. c. ("ריקה"); `kitta` – ki- "lie, be placed", pres. 3sg mp. ("מונחת").
 
 ## § 5' – שברי שורות

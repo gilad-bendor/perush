@@ -23,14 +23,14 @@
 
 ### 4
 `1 GU4.MAḪ 1 UDU.ŠIR [MÁŠ.TAR-ŠU=ya ūnniyanzi]`
-> [נוהגים (לשם)] פר אחד, אַיִל אחד [וגם גְּדִי שלו],
+> [נוהגים (לשם)] פר אחד, אַיִל אחד [וגם *גְּדִי* שלו],
 - **פירוק:** `1` – "1" ("אחד"); `GU4.MAḪ` – GU₄.MAḪ "bull" ("פר"); `1` – "1" ("אחד"); `UDU.ŠIR` – UDU.ŠIR "ram" ("איל"); `[MÁŠ.TAR-ŠU=ya` – MÁŠ.TAR, an animal (HPM: "Zicklein") + -ŠU (Akk.) "his" + =ya "and, also" ("וגם גדי שלו"); `ūnniyanzi]` – unna- "drive (here)", pres. 3pl ("נוהגים לשם").
 - **הערות:** החיה MÁŠ.TAR-ŠU: הסימנים הם "MÁŠ.TAR שלו", כלומר של האיל. HPM: "sein Zicklein" ("גדיו").
 - **הערות:** בעלי החיים והפועל מושלמים בחלקם לפי 14 ו־47.
 
 ### 5
 `[ … ] ANA UDU.ŠIR Ù MÁŠ.TAR … [ … a]nda išḫiyanzi`
-> […] קושרים אל האַיִל ואל הגְּדִי […] יחד,
+> […] קושרים אל האַיִל ואל *הגְּדִי* […] יחד,
 - **פירוק:** `ANA UDU.ŠIR` – ANA (Akk.) "to, for, on" + UDU.ŠIR "ram" ("אל האיל"); `Ù MÁŠ.TAR` – Ù (Akk.) "and" + MÁŠ.TAR, an animal (HPM: "Zicklein") ("ואל הגדי"); `a]nda išḫiyanzi` – anda "in, together" + išḫiya- "bind", pres. 3pl ("קושרים … יחד").
 - **הערות:** מה נקשר, אבוד.
 
@@ -80,15 +80,15 @@
 
 ### 14
 `nu=wa kūš GU4.MAḪ UDU.ŠIR MÁŠ.TA[R-ŠU=ya … ]`
-> "את אלה, את הפר, את האַיִל וגם את הגְּדִי שלו […],
+> "את אלה, את הפר, את האַיִל וגם את *הגְּדִי* שלו […],
 - **פירוק:** `nu=wa kūš` – nu "and" + quotative + kā- "this", acc. pl. c. ("את אלה"); `GU4.MAḪ` – GU₄.MAḪ "bull" ("הפר"); `UDU.ŠIR` – UDU.ŠIR "ram" ("האיל"); `MÁŠ.TA[R-ŠU=ya` – MÁŠ.TAR, an animal (HPM: "Zicklein") + -ŠU (Akk.) "his" + =ya "and, also" ("וגם את הגדי שלו").
-- **הערות:** הדברים נאמרים לאל שעשה את המגפה, כמו ב־AS 26 וב־UH 11.
+- **הערות:** הדברים נאמרים, כנראה, לאל (השוו 42); דברים דומים לאל שעשה את המגפה: AS 26, UH 11.
 
 ### 15
 `[ … ī]t nu=za išpāi`
 > […] אֱכֹל? ושְׂבַע!
 - **פירוק:** `ī]t` – ed- "eat" (?), imp. 2sg ("אכל"); `nu=za išpāi` – nu "and" + =za (reflexive) + išpai- "be sated", imp. 2sg ("ושבע").
-- **הערות:** הקריאה "[ī]t" מסופקת.
+- **הערות:** הקריאה "[ī]t" מסופקת: כך כתוב ב־18 "לך"; "אכול" הוא לפי HPM ולפי "ושתה" ב־16.
 - **תרגומים:** HPM: "iss (und) stille deinen Hunger!".
 
 ### 16
@@ -136,7 +136,7 @@
 `dāš=wa AN[ŠE … ] … -aš`
 > "לקח החמור […],
 - **פירוק:** `dāš=wa` – dā- "take", pret. 3sg + quotative ("לקח"); `AN[ŠE` – ANŠE "donkey" ("החמור").
-- **הערות:** מה לקח החמור, אבוד; לפי 24 זו הרעה.
+- **הערות:** "החמור" הוא הלוקח לפי HPM; הסיומת של המילה אבודה, ואפשר גם שלקחו אותו.
 
 ### 24
 `[n]u=wa idālu kāš karapdu`
@@ -153,7 +153,7 @@
 ### 26
 `[am]muk=ma=wa idalauwanza lē uizzi`
 > ואליי אַל תבוא הרעה!"
-- **פירוק:** `[am]muk=ma=wa` – ammuk "me, to me" + =ma "and, but" + quotative ("ואליי"); `idalauwanza` – idalu- "evil", ergative sg. ("הרעה"); `lē` – lē "not" (prohibition) ("אל"); `uizzi` – uwa- "come", pres. 3sg (with lē: a prohibition) ("תבוא").
+- **פירוק:** `[am]muk=ma=wa` – ammuk "me, to me" + =ma "and, but" + quotative ("ואליי"); `idalauwanza` – idalawant- (idalu- "evil" + -ant-), nom. sg. c. ("הרעה"); `lē` – lē "not" (prohibition) ("אל"); `uizzi` – uwa- "come", pres. 3sg (with lē: a prohibition) ("תבוא").
 
 ### 27
 `[ … ] ANŠE [unn]iyanzi`
@@ -175,9 +175,9 @@
 
 ### 30
 `[ … ] ḫenkan EGIR-an kišan`
-> […] והמגפה נעשתה *שוב*,
-- **פירוק:** `ḫenkan` – ḫenkan "plague, death", nom.-acc. sg. n. ("והמגפה"); `EGIR-an kišan` – EGIR-an (āppan) "after, again" + kiš- "become, happen", ptcp., nom.-acc. sg. n. ("נעשתה שוב").
-- **תרגומים:** HPM: "die Seuche [ … ] wieder ausgebrochen (ist)".
+> […] והמגפה נעשתה *אחר כך*,
+- **פירוק:** `ḫenkan` – ḫenkan "plague, death", nom.-acc. sg. n. ("והמגפה"); `EGIR-an kišan` – EGIR-an (āppan) "after, behind" + kiš- "become, happen", ptcp., nom.-acc. sg. n. ("נעשתה אחר כך").
+- **תרגומים:** HPM: "die Seuche [ … ] wieder ausgebrochen (ist)"; "שוב" אינו כתוב בלוח, ו־*EGIR-an* הוא "אחר כך", כמו ב־ZR 4.
 
 ### 31
 `nu … [ … ] É-TI [ … ]`
@@ -229,8 +229,8 @@
 
 ### 39
 `n=at pariyan pēdanzi`
-> ונושאים אותם אל מעבר,
-- **פירוק:** `n=at` – nu "and" + =at "it, them", n.; "they" ("אותם"); `pariyan` – pariyan "across, over there" ("אל מעבר"); `pēdanzi` – peda- "carry", pres. 3pl ("ונושאים").
+> ונושאים אותם אל העבר השני,
+- **פירוק:** `n=at` – nu "and" + =at "it, them", n.; "they" ("אותם"); `pariyan` – pariyan "across, over there" ("אל העבר השני"); `pēdanzi` – peda- "carry", pres. 3pl ("ונושאים").
 
 ### 40
 `n=at arḫa uwanzi`
@@ -254,7 +254,7 @@
 > ולכלביך הבאתי לך מאכל."
 - **פירוק:** `ANA UR.GI7{ḪI.A}=KA=ma=wa=tta` – ANA (Akk.) "to, for" + UR.GI₇ "dog", pl. + -KA (Akk.) "your" + =ma "and, but" + quotative + =ta "to you", dat. ("ולכלביך … לך"); `ētri` – etri- "food", nom.-acc. sg. n. ("מאכל"); `udaḫḫun` – uda- "bring", pret. 1sg ("הבאתי").
 - **הערות:** הכלבים הם של האל. ב־UH 19 מביאים מספוא לסוסי האל.
-- **הערת שוליים:** האל מתבקש דרך בעלי החיים שלו: מספוא לו, ומאכל לכלביו.
+- **הערת שוליים:** מספוא: כך בלוח, גם כשהמאכל הוא לאל (42).
 
 ### 44
 `mān=kan ŠÀ KARAŠ=ma ḫenkan kišan`
@@ -264,8 +264,9 @@
 
 ### 45
 `nu kuēlla IŠTU {GIŠ}ZA.LAM.GAR QĀTAMMA iyanzi`
-> עושים כך באוהלו של כל אחד.
-- **פירוק:** `nu kuēlla` – nu "and" + kuišša "each", gen. sg. ("של כל אחד"); `IŠTU {GIŠ}ZA.LAM.GAR` – IŠTU (Akk.) "from, with" + {GIŠ}ZA.LAM.GAR "tent" ("באוהלו"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `iyanzi` – iya- "do, make", pres. 3pl ("עושים").
+> עושים כך מאוהלו של כל אחד.
+- **פירוק:** `nu kuēlla` – nu "and" + kuišša "each", gen. sg. ("של כל אחד"); `IŠTU {GIŠ}ZA.LAM.GAR` – IŠTU (Akk.) "from, with" + {GIŠ}ZA.LAM.GAR "tent" ("מאוהלו"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `iyanzi` – iya- "do, make", pres. 3pl ("עושים").
+- **הערות:** *IŠTU* הוא "מן"; מה לוקחים מן האוהל, המשפט אינו אומר.
 - **תרגומים:** HPM: "macht man (es) genauso mit den Zelten von jedem".
 
 ### 46
@@ -277,15 +278,16 @@
 
 ### 47
 `INA UD.2{KAM}=ma GU4.MAḪ UDU.ŠIR MÁŠ.TAR-ŠU=ya UL dāi`
-> וביום השני הוא לא לוקח את הפר, את האַיִל וגם את הגדי שלו,
-- **פירוק:** `INA UD.2{KAM}=ma` – INA (Akk.) "in, on" + UD.2.KAM "second day" + =ma "and, but" ("וביום השני"); `GU4.MAḪ` – GU₄.MAḪ "bull" ("הפר"); `UDU.ŠIR` – UDU.ŠIR "ram" ("האיל"); `MÁŠ.TAR-ŠU=ya` – MÁŠ.TAR, an animal (HPM: "Zicklein") + -ŠU (Akk.) "his" + =ya "and, also" ("וגם את הגדי שלו"); `UL` – UL (Akk.) "not" ("לא"); `dāi` – dā- "take", pres. 3sg ("לוקח").
+> וביום השני הוא אינו לוקח את הפר, את האַיִל וגם את *הגְּדִי* שלו,
+- **פירוק:** `INA UD.2{KAM}=ma` – INA (Akk.) "in, on" + UD.2.KAM "second day" + =ma "and, but" ("וביום השני"); `GU4.MAḪ` – GU₄.MAḪ "bull" ("הפר"); `UDU.ŠIR` – UDU.ŠIR "ram" ("האיל"); `MÁŠ.TAR-ŠU=ya` – MÁŠ.TAR, an animal (HPM: "Zicklein") + -ŠU (Akk.) "his" + =ya "and, also" ("וגם את הגדי שלו"); `UL` – UL (Akk.) "not" ("אינו"); `dāi` – dā- "take", pres. 3sg ("לוקח").
 - **הערות:** ביום השני אין בעלי חיים, ורק התבן והלחם חוזרים.
 
 ### 48
 `nu=kan KUR-TI namma IN.NU.DA tepu menaḫḫanda išhuwāi`
-> ולארץ, שוב, הוא זורה מנגד מעט תבן,
-- **פירוק:** `nu=kan KUR-TI` – nu "and" + local particle + KUR-TI "land", gen. (Akk.) ("ולארץ"); `namma` – namma "then, further, again" ("שוב"); `IN.NU.DA` – IN.NU.DA "straw" ("תבן"); `tepu` – tepu- "a little", nom.-acc. sg. n. ("מעט"); `menaḫḫanda` – menaḫḫanda "facing, opposite" ("מנגד"); `išhuwāi` – išḫuwa- "strew, pour", pres. 3sg ("זורה").
-- **הערות:** המילה "לארץ" (KUR-TI) כתובה בלוח פעמיים, והסופר מחק אחת.
+> *ובארץ*, עוד פעם, הוא זורה מנגד מעט תבן,
+- **פירוק:** `nu=kan KUR-TI` – nu "and" + local particle + KUR-TI "land", gen. (Akk.) ("ובארץ"); `namma` – namma "then, further, again" ("עוד פעם"); `IN.NU.DA` – IN.NU.DA "straw" ("תבן"); `tepu` – tepu- "a little", nom.-acc. sg. n. ("מעט"); `menaḫḫanda` – menaḫḫanda "facing, opposite" ("מנגד"); `išhuwāi` – išḫuwa- "strew, pour", pres. 3sg ("זורה").
+- **תרגומים:** HPM: "Hinsichtlich des Landes".
+- **הערות:** המילה "ארץ" (KUR-TI), בלי מילת יחס, כתובה בלוח פעמיים, והסופר מחק אחת.
 
 ### 49
 `NINDA-ann=a tepu menaḫḫanda paršāizzi`
@@ -294,9 +296,9 @@
 
 ### 50
 `nu maḫḫan nekuz meḫur kittari`
-> וכאשר חלה עת הערב,
-- **פירוק:** `nu maḫḫan` – nu "and" + maḫḫan "when" ("וכאשר"); `nekuz meḫur` – nekuz "of evening" + meḫur "time", nom.-acc. sg. n. ("עת הערב"); `kittari` – ki- "lie, be placed", pres. 3sg mp. ("חלה").
-- **הערות:** "חלה" היא *kittari*, "מונחת"; ב־35 הפועל אחר, *tiyazzi*.
+> וכאשר שוכנת עת הערב,
+- **פירוק:** `nu maḫḫan` – nu "and" + maḫḫan "when" ("וכאשר"); `nekuz meḫur` – nekuz "of evening" + meḫur "time", nom.-acc. sg. n. ("עת הערב"); `kittari` – ki- "lie, be placed", pres. 3sg mp. ("שוכנת").
+- **הערות:** "שוכנת" היא *kittari*, "מונחת"; ב־35 הפועל אחר, *tiyazzi*.
 
 ### 51
 `n=at=šan {GIŠ}irḫuitī katta išḫuwāi`
@@ -318,8 +320,8 @@
 
 ### 54
 `n=at pariyan pēdanzi`
-> ונושאים אותם אל מעבר,
-- **פירוק:** `n=at` – nu "and" + =at "it, them", n.; "they" ("אותם"); `pariyan` – pariyan "across, over there" ("אל מעבר"); `pēdanzi` – peda- "carry", pres. 3pl ("ונושאים").
+> ונושאים אותם אל העבר השני,
+- **פירוק:** `n=at` – nu "and" + =at "it, them", n.; "they" ("אותם"); `pariyan` – pariyan "across, over there" ("אל העבר השני"); `pēdanzi` – peda- "carry", pres. 3pl ("ונושאים").
 
 ### 55
 `n=at arḫa uwanzi`

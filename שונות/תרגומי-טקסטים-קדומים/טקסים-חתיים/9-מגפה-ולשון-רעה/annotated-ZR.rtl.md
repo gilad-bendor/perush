@@ -77,7 +77,7 @@
 
 ### 12
 `[gan]ki=ma šāšaš [ … ]`
-> והוא תולה […] של שָׁאשָׁה.
+> והוא [תולה] […] של שָׁאשָׁה.
 - **פירוק:** `[gan]ki=ma` – gank- "hang", pres. 3sg + =ma "and, but" ("והוא תולה"); `šāšaš` – šāša-, an animal (HPM "šaša-"), gen. sg. ("של שאשה").
 - **הערות:** *šāša-* היא חיה; HPM משאיר את שמה בתעתיק. מה תלוי ממנה, לא נשמר.
 - **נוסחים:** כתב יד אחד מסיים את הפסקה במילה *šāšaš*, ואז אין מקום למילה החסרה.
@@ -86,9 +86,9 @@
 
 ### 13
 `alēšša ŠA SÍG.GE6 SÍG.SA5 {URU}ḫarnuwašilaš SÍG.SI[G7S.SIG7]`
-> והאַלֶשָּׁה – של צמר שחור, צמר אָדֹם, (צמר) חַרְנוּוַשִׁילָה (ו)צמר ירוק.
-- **פירוק:** `alēšša` – alēšša, unknown (HPM "aleššar"), nom.-acc.; perhaps with =a "and" ("והאלשה"); `ŠA SÍG.GE6` – ŠA (Akk.) "of" + SÍG "wool" + GE₆ "black" ("של צמר שחור"); `SÍG.SA5` – SÍG "wool" + SA₅ "red" ("צמר אדם"); `{URU}ḫarnuwašilaš` – Ḫarnuwašila, a town, gen. sg. ("חרנוושילה"); `SÍG.SI[G7S.SIG7]` – SÍG "wool" + SIG₇.SIG₇ "green, yellow" ("וצמר ירוק").
-- **הערות:** *alēšša* לא ידוע.
+> והאַלֶשָּׁה – של צמר שחור, צמר אָדֹם (ו)צמר ירוק של חַרְנוּוַשִׁילָה.
+- **פירוק:** `alēšša` – alēšša, unknown (HPM "aleššar"), nom.-acc.; perhaps with =a "and" ("והאלשה"); `ŠA SÍG.GE6` – ŠA (Akk.) "of" + SÍG "wool" + GE₆ "black" ("של צמר שחור"); `SÍG.SA5` – SÍG "wool" + SA₅ "red" ("צמר אדם"); `{URU}ḫarnuwašilaš` – Ḫarnuwašila, a town, gen. sg., before its noun ("של חרנוושילה"); `SÍG.SI[G7S.SIG7]` – SÍG "wool" + SIG₇.SIG₇ "green, yellow" ("וצמר ירוק").
+- **הערות:** *alēšša* לא ידוע. שם העיר עומד לפני "צמר ירוק" ותלוי בו (כך גם HPM: "grüner Wolle der Stadt Ḫarnuwašila").
 - **נוסחים:** בכתב יד שני בא אחרי "אָדֹם" *išḫarn[u-…* ("מוכתם בדם"?) במקום שם העיר.
 
 ### 14
@@ -121,7 +121,7 @@
 
 ### 18
 `perann=a ḫantezziaz INA KÁ {GIŠ}GAG ŠENNUR šīēz walaḫzi`
-> ומלפנים, ראשונה, הוא מכה בשער, מצד אחד, יתד של עוזרר,
+> ומלפנים, ראשונה, הוא מכה יתד של עוזרר בשער, מצד אחד,
 - **פירוק:** `perann=a` – peran "before, in front" + =a "and" ("ומלפנים"); `ḫantezziaz` – ḫantezzi- "first, foremost", abl.: "first; in front" ("ראשונה"); `INA KÁ` – INA (Akk.) "in, on, to" + KÁ "gate" ("בשער"); `{GIŠ}GAG` – {GIŠ}GAG "peg" ("יתד"); `ŠENNUR` – {GIŠ}ŠENNUR "medlar" (?) ("של עוזרר"); `šīēz` – šia- "one", abl.: "on one side" ("מצד אחד"); `walaḫzi` – walḫ- "strike", pres. 3sg ("מכה").
 - **הערות:** היתדות מוכות אל תוך השער. [היתר שער: ומלפנים] [היתר שער: מכה]
 
@@ -133,7 +133,7 @@
 
 ### 20
 `kēz=ma KÁ-az [{GIŠ}GAG {GI]}ŠMA.NU walaḫzi`
-> ומצד זה הוא מכה בשער [יתד] של עץ־מנו,
+> ומצד זה הוא מכה [יתד] של עץ־מנו בשער,
 - **פירוק:** `kēz=ma` – kēz "on this side" + =ma "and, but" ("ומצד זה"); `KÁ-az` – KÁ "gate", abl. ("בשער"); `[{GIŠ}GAG {GI]}ŠMA.NU` – {GIŠ}GAG "peg" + {GIŠ}MA.NU, a tree (HPM "Kornellkirsche") ("יתד של עץ־מנו"); `walaḫzi` – walḫ- "strike", pres. 3sg ("מכה").
 - **הערות:** [היתר שער: מכה]
 
@@ -146,7 +146,7 @@
 
 ### 22
 `{GIŠ}GAG{ḪI.A}=ma kattan ḫarga {GIŠ}ḫaḫḫal paškan`
-> ומתחת ליתדות תקועים ענפי־שיח לבנים,
+> ומתחת ליתדות תקועים ענפי־שיח לְבָנִים,
 - **פירוק:** `{GIŠ}GAG{ḪI.A}=ma kattan` – {GIŠ}GAG "peg", pl. + =ma "and, but" + kattan "under" ("ומתחת ליתדות"); `ḫarga` – ḫarki- "white", nom.-acc. pl. n. ("לבנים"); `{GIŠ}ḫaḫḫal` – {GIŠ}ḫaḫḫal- "bush, twigs", nom.-acc. n. ("ענפי־שיח"); `paškan` – pašk- "stick in", ptcp., nom.-acc. sg. n. ("תקועים").
 - **תרגומים:** HPM: "ist weißes Gestrüpp aufgerichtet"; הפועל *pašk-* הוא "לתקוע".
 
@@ -196,9 +196,9 @@
 
 ### 30
 `U 1 DUG.KA.GAG NAG {GIŠ}puriaz dāi`
-> וגם כַד־קָגָג אחד הוא שָׂם מן הפורי,
-- **פירוק:** `U 1` – U (Akk.) "and" + "1" ("אחד"); `DUG.KA.GAG NAG` – DUG.KA.GAG.NAG, a jar of kagag-beer for drinking ("כד־קגג"); `{GIŠ}puriaz` – {GIŠ}puri- "tray, stand" (HPM "Tablett"), abl. ("מן הפורי"); `dāi` – dai- "put", pres. 3sg ("שם").
-- **הערות:** KA.GAG הוא סוג של שכר, ושמו נשאר בתעתיק (DG 34–42).
+> וגם כַד־קָגָג אחד לשתייה הוא שָׂם מן הפורי,
+- **פירוק:** `U 1` – U (Akk.) "and" + "1" ("אחד"); `DUG.KA.GAG NAG` – DUG.KA.GAG.NAG, a jar of kagag-beer for drinking ("כד־קגג … לשתייה"); `{GIŠ}puriaz` – {GIŠ}puri- "tray, stand" (HPM "Tablett"), abl. ("מן הפורי"); `dāi` – dai- "put", pres. 3sg ("שם").
+- **הערות:** KA.GAG הוא סוג של שכר, ושמו נשאר בתעתיק (DG 34–42). NAG הוא "לשתייה"; הוא כתוב גם ב־31, ואינו ב־51 וב־95.
 
 ### 31
 `nu ANA DUG.KA.GA NAG ištarna 1 {GI}A.DA.GUR tarnai`
@@ -335,9 +335,9 @@
 
 ### 53
 `nu {UZU}NÍG.GIG {UZU}ŠÀ ḫūišu udanzi`
-> ומביאים את הכבד החי (ו)את הלב החי,
-- **פירוק:** `nu {UZU}NÍG.GIG` – nu "and" + {UZU}NÍG.GIG "liver" ("הכבד"); `{UZU}ŠÀ ḫūišu` – {UZU}ŠÀ "heart" + ḫuišu- "raw, alive", nom.-acc. sg. n. ("החי ואת הלב החי"); `udanzi` – uda- "bring", pres. 3pl ("ומביאים").
-- **הערות:** "חי": לא מבושל. ב־64 מבשלים את הכבד ואת הלב.
+> ומביאים את הכבד (החי) (ו)את הלב החי,
+- **פירוק:** `nu {UZU}NÍG.GIG` – nu "and" + {UZU}NÍG.GIG "liver" ("את הכבד"); `{UZU}ŠÀ ḫūišu` – {UZU}ŠÀ "heart" + ḫuišu- "raw, alive", nom.-acc. sg. n. ("ואת הלב החי"); `udanzi` – uda- "bring", pres. 3pl ("ומביאים").
+- **הערות:** "חי": לא מבושל. המילה כתובה פעם אחת, אחרי הלב; ב־61 היא נאמרת על הכבד. ב־64 מבשלים את הכבד ואת הלב.
 
 ### 54
 `n=at EN É-TIM ANA DINGIR-LIM parā ēpzi`
@@ -361,7 +361,7 @@
 
 ### 57
 `ANA {GI}A.DA.GUR-iaš=šan pūrin dāi`
-> ואל קנה־השתייה הוא שָׂם את השפה,
+> ואל קנה־השתייה הוא שָׂם את השפה (שלו),
 - **פירוק:** `ANA {GI}A.DA.GUR-iaš=šan` – ANA (Akk.) "to, for, on" + {GI}A.DA.GUR "drinking-tube" + local particle ("ואל קנה־השתייה"); `pūrin` – puri- "lip", acc. sg. c. ("את השפה"); `dāi` – dai- "put", pres. 3sg ("שם").
 
 ### 58
@@ -382,7 +382,7 @@
 - **פירוק:** `kāša` – kāša "here, behold" ("הנה"); `{D}AMAR.UTU` – {D}AMAR.UTU, here for the Luwian god Šanta ("שנתא"); `{D}Innarauwantešš=a` – Innarawant- "strong one", nom. pl. c. + =a "and" ("והאינרונתש"); `lengauen` – li(n)k- "swear", pret. 1pl ("נשבענו").
 - **הקבלה:** [equivalent] `וַיֶּחֱזוּ אֶת הָאֱלֹהִים וַיֹּאכְלוּ וַיִּשְׁתּוּ` (שמות כד:יא): שם אכילה ושתייה לפני האל אחרי דם וברית, וכאן נשיכה ושתייה דרך קנה מרוח בדם, ועמן "נשבענו". הדמיון טיפולוגי.
 
-## § 11 – "אַל תפסעו אליי, אל שערי"
+## § 11 – "אַל תפסעו עוד אליי, אל שערי"
 
 ### 61
 `n=ašta IŠTU {UZU}NÍG.GIG ḫūišawaz wākuēn`
@@ -397,9 +397,9 @@
 
 ### 63
 `nu=mu=ššan namma {D}AMAR.UTU {D}Innarauwantešš=a KÁ=IA lē tiyatteni`
-> ועוד, שנתא והאינרונתש, אַל תפסעו אליי, אל שַׁעֲרִי!"
-- **פירוק:** `nu=mu=ššan` – nu "and" + =mu "to me" + local particle ("אליי"); `namma` – namma "then, further, again" ("ועוד"); `{D}AMAR.UTU` – {D}AMAR.UTU, here for the Luwian god Šanta ("שנתא"); `{D}Innarauwantešš=a` – Innarawant- "strong one", nom. pl. c. + =a "and" ("והאינרונתש"); `KÁ=IA` – KÁ "gate" + -IA (Akk.) "my" ("אל שערי"); `lē` – lē "not" (prohibition) ("אל"); `tiyatteni` – tiya- "step", pres. 2pl (with lē: a prohibition) ("תפסעו").
-- **הערות:** השער הוא זה שתקעו בו את היתדות (18–20). בלוּוִית חוזרת הבקשה ב־101. *namma* עם שלילה הוא גם "לא עוד".
+> ואַל תפסעו עוד אליי, שנתא והאינרונתש, אל שַׁעֲרִי!"
+- **פירוק:** `nu=mu=ššan` – nu "and" + =mu "to me" + local particle ("אליי"); `namma` – namma "then, further, again"; with a prohibition "no more" ("עוד"); `{D}AMAR.UTU` – {D}AMAR.UTU, here for the Luwian god Šanta ("שנתא"); `{D}Innarauwantešš=a` – Innarawant- "strong one", nom. pl. c. + =a "and" ("והאינרונתש"); `KÁ=IA` – KÁ "gate" + -IA (Akk.) "my" ("אל שערי"); `lē` – lē "not" (prohibition) ("ואל"); `tiyatteni` – tiya- "step", pres. 2pl (with lē: a prohibition) ("תפסעו").
+- **הערות:** השער הוא זה שתקעו בו את היתדות (18–20). בלוּוִית חוזרת הבקשה ב־101. *namma* עם שלילה הוא "לא עוד", כמו ב־AM וב־AL.
 - **תרגומים:** HPM: "ihr sollt nicht mehr in meine Tür eintreten".
 
 ### 64
@@ -658,9 +658,9 @@
 
 ### 108
 `pā uzaš adaritan`
-> {לווית} *סַעֲדוּ לכם* אתם!"
-- **פירוק:** `pā uzaš` – (Luw.) pā, a particle (eDiAna) + (Luw.) uzaš "you" (pl.), nom. (eDiAna) ("אתם"); `adaritan` – (Luw.) adari- "feed" (eDiAna), imp. 2pl ("סעדו לכם").
-- **הערות:** *adari-* הוא "להאכיל" (eDiAna: "feed").
+> {לווית} *הַאֲכִילוּ* אתם (את עצמכם)!"
+- **פירוק:** `pā uzaš` – (Luw.) pā, a particle (eDiAna) + (Luw.) uzaš "you" (pl.), nom. (eDiAna) ("אתם"); `adaritan` – (Luw.) adari- "feed" (eDiAna), imp. 2pl ("האכילו").
+- **הערות:** *adari-* הוא "להאכיל" (eDiAna: "feed"); את מי, הלוח אינו אומר.
 - **תרגומים:** HPM: "sollt ihr euch speisen".
 
 ## § 21 – בלוּוִית: אאה והכיכר
