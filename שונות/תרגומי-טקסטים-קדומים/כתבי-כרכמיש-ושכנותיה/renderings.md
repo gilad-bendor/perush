@@ -256,7 +256,7 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | `ארור\|ארר\|יתארר\|נארר` | NEVER | *tadariya-* = `קילל` |
 | `דמות\|צלם\|ברא\|יצר\|תהום\|רקיע` | NEVER | Gen 1–2 |
 | `גלות\|הגלה\|יורש\|ירש\|ירושה\|נגיד` | NEVER | say what the Luwian says |
-| `עבד\|עבדו\|עבדי\|העבד\|עבדים` | `hudarl\|parnawa\|servant` | *hudarli-* |
+| `עבד\|עבדו\|עבדי\|העבד\|עבדים` | `hudarl\|parnawa\|servant\|servus` | *hudarli-* |
 | `שמש\|השמש` | `tiwad\|tiwaz\|tiwar\|sol` | the sun sign |
 | `חכמה\|חכמתי\|חוכמה\|חוכמתי` | `attanassamm` | KT 17 |
 
@@ -306,6 +306,10 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | F18 | `wassaradi` | `בחיבה` | |
 | F19 | `kwa(?:tta?)?nza asta` | `ילד` | YA 12 = YC 5: "while he was a child" |
 | F20 | `sannidi` | `יכסה` | covers the orthostats' place: `*יכסה*` |
+
+## 9. Merged from translator 1 (KT, CN; 2026-12-26; accepted by the coordinator as drafts, before the review; the full tables: `1-…/proposals-KT.md`, `proposals-CN.md`)
+*ammiyanz halliyanz* `בימיי`; *zin ibami tawiyan* `מִזֶּה לעבר המערב` / *kistami* `ומִזֶּה לעבר המזרח`; *kwiba* `אכן`; *-ba* after a pronoun `ואילו`; *zanta usa-* `הוריד`; X *azzuwi sarranta izzi-* `סוס על סוס עשיתי`; *hantil(i)-* `ראשון`; *tanima sannawiya* `כל הטובות`; *wariyamalla* `בנחת`; *habad(i)-* `ארץ־נהר`; *taskwar(i)-* `ארץ` (as *wattani-*); *hassu-* `צאצאים`; *alunazza-* `חמד`; *attuwalastarr(i)-* `רוע`, *haniyatta-* `רשעה`; *anta tubi-* `חרת בו`; *i(ya)di-* `הסיר`, of the name and of the gods' punishment; medial *izziyaru* "become" `יהיה`; *kwari* in the closing `כל עוד`.
+**Bare names take the table's letters** (one vav: `אזתיודה`, `אחיוה`).
 
 ## 10. Self-test
 | Line | Expect | Hebrew |

@@ -7,7 +7,7 @@ Begun in Round 15 run 1 (HI7), 2026-12-26.
 
 | Project | KEYs | Who speaks | §§ |
 |---|---|---|---|
-| `1-אזתיוודה-ומלך-אדנה/` | KT (Karatepe 1, two copies), CN (Çineköy) | Azatiwada, a king's man who raised a kingdom; Warika, the king | 72 + 12 |
+| `1-אזתיודה-ומלך-אדנה/` | KT (Karatepe 1, two copies), CN (Çineköy) | Azatiwada, a king's man who raised a kingdom; Warika, the king | 72 + 12 |
 | `2-סוחי-וקתווה/` | SU, KA, KB, KC, KD, KE (Karkamiš A1a, A11a, A11b+c, A2+3, A12, A23) | Suhi; Katuwa, his son | 38 + 27 + 39 + 32 + 15 + 20 |
 | `3-ירירי-וקמני/` | YA, YB, YC (A6, A15b, A7), MA, MB, MC (A31, A4a, Cekke), KO (Körkün), ZA (A5a) | Yariri, who ruled for the child Kamani; Kamani and his people; two gravestones and vows | 31 + 29 + 14 + 16 + 14 + 45 + 11 + 14 |
 | `4-מלכי-תל-אחמר/` | HA, HB, HC (Tell Ahmar 6, Borowski 3, Aleppo 2), AR (Tell Ahmar 1) | Hamiyata, his "brother" Arpa, and a son of Ariyahina, whose house he had displaced | 35 + 11 + 26 + 31 |

@@ -32,11 +32,11 @@ DOCS = os.path.join(ROOT, "sources", "eDiAna", "documents")
 sys.path[:0] = [os.path.join(ROOT, "הסיודוס"), os.path.join(ROOT, "tools")]
 import hesiod_tools as H  # noqa: E402
 
-P1, P2, P3 = "1-אזתיוודה-ומלך-אדנה", "2-סוחי-וקתווה", "3-ירירי-וקמני"
+P1, P2, P3 = "1-אזתיודה-ומלך-אדנה", "2-סוחי-וקתווה", "3-ירירי-וקמני"
 P4, P5 = "4-מלכי-תל-אחמר", "5-מכתבי-אשור"
 # KEY: (project, Hebrew title, document id, id of the second copy or None)
 TEXTS = {
-    "KT": (P1, "כתובת קרטפה של אזתיוודה", 105, 106),
+    "KT": (P1, "כתובת קרטפה של אזתיודה", 105, 106),
     "CN": (P1, "כתובת צ׳ינקוי של וריקה", 250, None),
     "SU": (P2, "כרכמיש A1a: סוחי", 4, None),
     "KA": (P2, "כרכמיש A11a: קתווה", 7, None),
@@ -266,8 +266,8 @@ def check_line(key, lab, heb, body, out, first_seen=None):
     if whole and re.search(r"[\[\]]", re.sub(r"\[\^[^\]]*\]", "", heb)):
         out.append(f"BRACKETS {key} {lab}: [ ] in a § that the stone has whole\n    {heb}\n    src: {r['text']}")
         bad += 1
-    if any(not t["ok"] for t in r["toks"]) and "[…]" not in heb and "?" not in heb and "*" not in heb and "[היתר פער" not in body:
-        out.append(f"GAP {key} {lab}: a word nobody reads, and the Hebrew shows no […], ? or *…*\n    {heb}\n    src: {r['text']}")
+    if any(not t["ok"] for t in r["toks"]) and not re.search(r"[\[?*]", heb) and "[היתר פער" not in body:
+        out.append(f"GAP {key} {lab}: a word nobody reads, and the Hebrew shows no [ ], ? or *…*\n    {heb}\n    src: {r['text']}")
         bad += 1
     for c in cells("7.3"):
         m = re.search(H.RW + "(?:" + bt(c[0]) + ")" + H.RE_, heb) if c[0].startswith("`") else None
