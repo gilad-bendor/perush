@@ -32,3 +32,5 @@ Fix what you find in place (exact edits; the line and its פירוק together). 
 
 ## The commonest slips so far
 From the earlier Sumerian runs: rank 3's syntax inside our lines; a doubled base read as "again and again" where it is only the *marû* stem; the second-person *-e-* passed over; *-dam* / *-am₃* as a mechanical `הוא`; words added without `( )`; plene words heard as others; notes that repeat what the literature says of a famous text.
+**R1 (SKT, MTU; 51 of 433 lines, with copies; fidelity 14, consistency 1, the Hebrew 37):** brackets on a surviving stem or missing from a restored one (12); words heard as others (`מעצמה` "a power", `המשלים` "the proverbs", `צילה` a name, `לבחור` "to choose", `בקרב`, `רבו`); an adverbial attached to the wrong verb ("the man who lay with me in the lands"); two near-synonyms swapped (*men* / *aga*); a comparison that says the opposite ("I have no wife like my friends");
+notes that fill a gap or add what is nowhere in the text ("not yet", "a city girl"); references to the wrong finished text (the lookup tool cut the folder's name; repaired since).

@@ -182,7 +182,7 @@ Drafts of the coordinator, from the finished Sumerian texts; a translator overru
 | *e₂ ĝal₂-lu i₃-du₈ e₂ ĝal₂-lu* | `פתח את הבית, שוער, פתח את הבית!` | the Descent 76 |
 | *e₂-ta nam-ta-ab-e₃* | `מן הבית יצא` (a goddess: `יצאה`) | the Keš hymn 1 |
 | *e₂-gal-la zi su₃-ud-ĝal₂* | `בהיכל – חיים ארוכים` | DID1 59 |
-| *igi il₂-la-zu dam tuku-ba-ni-ib* / *šag₄-ge guru₇-zu …* | `כנשיאת עינך – אשה קח!` / `כמלוא כְּרִי לבך – …` | proverbs 1; but *tuku* of a wife is `נשא` since the harmonization of 2026-12-23: decide, say so |
+| *igi il₂-la-zu dam tuku-ba-ni-ib* / *šag₄-ge guru₇-zu …* | `כנשיאת עינך – אשה קח!` / `כמלוא כְּרִי לבך – …` | proverbs 1; but *tuku* of a wife is `נשא` since the harmonization of 2026-12-23, so `אשה שְׂאִי` / `שָׂא` here (decided; the proverbs' `קח` is a split for the lead) |
 | *na ga-de₅ na de₅-ĝu₁₀ ḫe₂-dab₅* | `עצה אתן – עצתי תיאחז!` | GEN 182 |
 | *sukkal {d}isimud-ĝu₁₀ mu dug₃ an-na-ĝu₁₀* / *{d}en-ki-ra i₃-gub-be₂-en ud-ul a-ra-zu* | `וזירי, איסימוד, שמי הטוב של השמים!` / `אנקי, עומד אני! תמיד! (מה) התחנון?` | IE H71–72 |
 | *umbin-si-ni mu-dur₇ ba-ra-an-de₆ … ba-an-du₃* | `מציפורנו – טינופת הוציא; ל… …` | the Descent 222 |
@@ -193,7 +193,8 @@ Drafts of the coordinator, from the finished Sumerian texts; a translator overru
 - **Marsh:** *ĝiš-gi* `סבך הקנים`, *ambar* `ביצה`, *sug* `אגם`, *gi* `קנה`, *gi sumun* `קנה ישן`, *gi ḫenbur* `נצר קנה`, *gi-zi* `קני־גִּיזִי`, *u₂-lal₃* `צמח־הדבש`, *id₂* `נהר`, *pa₅* `תעלה`; other reed names: a transparent one translated, an opaque one transcribed `קנה־X`, one table in the project.
 - **Creatures:** *ku₆* `דג`; the fish `דג־X` (`דג־הסוחור`, `דג־האשתוב`, *agargara* `דגיגים`), a table; *mušen* `ציפור`, *igira₂* `אנפה` (feminine), *niĝ₂-bun₂-na* `צב`, *nunuz* `ביצה` (plural vocalized where `ביצים` could be marshes: `בֵּיצִים`), *gud₃* `קן`, *amar* `גוזל` / `עגל`, *ab₂* `פרה`, *u₈* `רחל`, *udu* `כבש`, *sila₄* `טלה`, *ud₅* `עז`, *maš₂* `גדי`, *šeg₉* `איל־בר`, *muš* `נחש`, *šaḫ₂* `חזיר`, *ur* `כלב`.
 - **Boat and cargo:** *ma₂* `ספינה`, *ma₂-gur₈* `ספינת־המָּגוּר` (after EJ, KH), *esir* `חֵמָר`, *erin* `ארז`, *kar* `רציף`, *nidba* `קורבן`, *zid₂* `קמח`, *i₃-nun* `חמאה`, *lal₃* `דבש`, *ĝeštin* `יין`, *kaš* `שֵׁכָר`, *gug₂* `עוגה`, *še gu-nu* `השעורה המנומרת`, *a-eštub* `מי־האשתוב`, *silim* said to someone `שלום`, *lu₂-tur* `ילד`.
-- **People:** *ama ugu* `האם הורתו`, *gu₅-li* `רֵעַ` ★, *dub₃-sa* `ידיד`, *ma-la* `חברה`, *dam* `אשה` / `בעל`, *arad₂* / *geme₂* `עבד` / `שפחה` (grep), *nu-gig* `נוּגִיג`, *niĝ₂-ba* `מנה` (what is handed out; "gift" by sense), *kadra* `תשורה` (gated against `שוחד`).
+- **People:** *ama ugu* `האם הורתו`, *gu₅-li* `רֵעַ` ★, *dub₃-sa* `ידיד`, *ma-la* `חברה`, *dam* `אשה` / `בעל`, *arad₂* / *geme₂* `עבד` / `אָמָה` ★ (the finished texts' word), *nu-gig* `נוּגִיג`, *niĝ₂-ba* `מנה` (what is handed out; "gift" by sense), *kadra* `תשורה` (gated against `שוחד`).
+- **Crowns:** *men* `עטרה`, *aga* `כתר` (canon §5.1; MTU 2 has both; elsewhere the texts are split).
 - **Body and force:** *ĝiš₃ dug₄* `בעל`, *gal₄-la* `ערווה`, *raḫ₂* `היכה`, *gaz* `הרג` / `קטל` (grep), *lirum*, *ĝešba₂* (wrestling) `היאבקות`.
 
 ### 8.4 Reserved (checked: `RESERVED_14`, `TRAPS_14`)
