@@ -96,7 +96,7 @@
 
 ### 47
 `nu ŠA MUNUS {G[}IŠŠÚ.A … {GIŠ}BAN]ŠUR {GIŠ}GANNU[M … {LÚ}p]ātiliš IŠTU MUŠEN HURRI [wahnu(z)zi]`
-> [וסביב הכיסא] של האשה, […] השולחן, כן־הכד […] הַפָּטִילִי [סובב] בציפור־חורים.
+> [וסביב הכיסא] של האשה, […] השולחן, כַּן־הכד […] הַפָּטִילִי [סובב] בציפור־חורים.
 - **פירוק:** `ŠA MUNUS` – ŠA (Akk.) "of" + MUNUS "woman" ("של האשה"); `{G[}IŠŠÚ.A` – {GIŠ}ŠÚ.A "chair" ("הכיסא"); `{GIŠ}BAN]ŠUR` – {GIŠ}BANŠUR "table" ("השולחן"); `{GIŠ}GANNU[M` – KANNU (Akk.) "pot-stand" ("כן־הכד"); `{LÚ}p]ātiliš` – {LÚ}patili-, a cult official, nom. sg. ("הפטילי"); `IŠTU MUŠEN HURRI` – IŠTU (Akk.) "from, with" + MUŠEN "bird" + ḪURRU (Akk.) "hole" ("בציפור־חורים"); `wahnu(z)zi` – waḫnu- "turn, circle", pres. 3sg ("סובב").
 - **נוסחים:** B II 8 ארוך יותר: "ואת הכיסא של האשה, את השולחן, את המיטה, את כן־הכד, את המשבר וגם את האשה, הוא מסובב בציפור־חורים".
 - **תרגומים:** HPM: "fait tourner un oiseau-de-trou au-dessus de la chaise…", ובהערה: מילולית הוא "מסובב" את החפצים עצמם בעזרת הציפור.
@@ -118,7 +118,7 @@
 
 ### 50
 `n=an harnaui peran anda pehudanzi`
-> ומוליכים אותה פנימה אל לפני הַמַּשְׁבֵּר.
+> ומוליכים אותה פנימה, לפני הַמַּשְׁבֵּר.
 - **פירוק:** `n=an` – nu "and" + =an "him, her, it", acc. sg. c. ("אותה"); `harnaui peran` – ḫarnau- "birth-stool", dat.-loc. sg. + peran "before, in front" ("לפני המשבר"); `anda pehudanzi` – anda "in, inside" + peḫute- "lead", pres. 3pl ("ומוליכים … פנימה").
 - **נוסחים:** B II 12: *n=an {LÚ}patiliš …* – "והפטילי מוליך אותה".
 - **הערת שוליים:** הַמַּשְׁבֵּר (*ḫarnau-*) הוא כיסא הלידה. TLHdig: "Gebärgestell".
@@ -140,7 +140,7 @@
 
 ### 53
 `nu harnāin {GIŠ}GAG{HÁ}=ya išh[iya]nzi`
-> וקושרים את ההַרְנָאִי וגם את היתדות.
+> וקושרים את ההַרְנָאִי? וגם את היתדות.
 - **פירוק:** `harnāin` – ḫarnāi-, a liquid, acc. sg. c. ("את ההרנאי"); `{GIŠ}GAG{HÁ}=ya` – GAG "peg", pl. + =ya "and, also" ("וגם את היתדות"); `išh[iya]nzi` – išḫiya- "bind", pres. 3pl ("וקושרים").
 - **תרגומים:** HPM: "On lie (ensemble) la chaise à accoucher et les piquets". הצורה *harnāin* (A, B) היא של ההרנאי ולא של המשבר, אבל קשה להבין איך קושרים נוזל; אולי הכוונה לכלי שלו.
 
@@ -152,7 +152,7 @@
 - **פירוק:** `{GI]}ŠERIN` – {GIŠ}ERIN "cedar" ("וארז"); `{GIŠ}paini` – {GIŠ}paini- "tamarisk" ("אשל"); `{GIŠ}ZERTUM` – {GIŠ}ZERTUM (Akk. serdu) "olive (wood)" ("זית"); `IŠTU SÍG SA5` – IŠTU (Akk.) "from, with" + SÍG "wool" + SA₅ "red" ("בצמר אדם"); `anda išhiyan` – anda "in, inside" + išḫiya- "bind", ptcp., nom.-acc. sg. n. ("קשורים יחד").
 - **הערות:** המילה היא {GIŠ}ERIN, שסימן ההגדרה שלה שבור במהדורה.
 - **נוסחים:** B II 16: *[{GIŠ}iri]ppida IŠTU SÍG SA5* – "אִירִיפִּידָה בצמר אָדֹם".
-- **הקבלה:** [divergence] `וְעֵץ אֶרֶז וּשְׁנִי תוֹלַעַת וְאֵזֹב` (ויקרא יד:ד) – ארז, עוד צמח וצמר אדום, לטיהור אדם. שם הם נטבלים בדם; כאן הם נקשרים יחד ומונחים על גוף האשה, בתוך לבושה, יום שלם. המוטיב משותף, ואין קשר היסטורי ידוע.
+- **הקבלה:** [divergence] `וְעֵץ אֶרֶז וּשְׁנִי תוֹלַעַת וְאֵזֹב` (ויקרא יד:ד) – ארז, עוד צמח וצמר אדום, לטיהור אדם. שם הם נטבלים בדם; כאן הם נקשרים יחד ומונחים על גוף האשה, בתוך לבושה, עד שהפטילי מסיר אותם (86–87). המוטיב משותף, ואין קשר היסטורי ידוע.
 
 ### 54a
 `n=at {LÚ}patiliš dāi`
@@ -200,8 +200,9 @@
 
 ### 60
 `nu=(š)šan {LÚ}patiliš {DUG}DÍLIM.GAL harnain ANA {GIŠ}GAG{HÁ} šer dāi`
-> והפטילי שָׂם את הקערה הגדולה, (את) ההַרְנָאִי, על היתדות,
+> והפטילי שָׂם את הקערה הגדולה (עם) ההַרְנָאִי על היתדות,
 - **פירוק:** `{LÚ}patiliš` – {LÚ}patili-, a cult official, nom. sg. ("והפטילי"); `{DUG}DÍLIM.GAL` – DÍLIM.GAL "large bowl" ("את הקערה הגדולה"); `harnain` – ḫarnāi-, a liquid, acc. sg. c. ("ההרנאי"); `ANA {GIŠ}GAG{HÁ} šer` – ANA (Akk.) "to, for, on" + GAG "peg", pl. + šer "above, on" ("על היתדות"); `dāi` – dai- "put", pres. 3sg ("שם").
+- **תרגומים:** HPM: "le grand récipient DÍLIM (et) du harnai-". שתי המילים עומדות זו ליד זו בלי מילת קישור.
 
 ### 61
 `n=an=kan šer išdapi`
@@ -230,6 +231,7 @@
 > ואִישָׁהּ, הפטילים ונשות הקַתְרָה הולכים,
 - **פירוק:** `{LÚ}MUZA=ŠU` – {LÚ}MUTU (Akk.) "husband" + -ŠU (Akk.) "his, her" ("ואישה"); `{LÚ.MEŠ}patilēš` – {LÚ}patili-, a cult official, nom. pl. ("הפטילים"); `{MUNUS.MEŠ}katreš=(š)a` – {MUNUS}katra-, a woman in the cult, nom. pl. + =a "and, but" ("ונשות הקתרה"); `pānzi` – pai- "go", pres. 3pl ("הולכים").
 - **תרגומים:** HPM: "s'en vont"; הפועל הוא "הולכים", והוא מכין את "ומשתחווים" (66), כמו ב־62.
+- **הערת שוליים:** נשות הקַתְרָה (*{MUNUS}katra-*) הן בעלות תפקיד בפולחן; TLHdig: "(Tempelfunktionärin)".
 
 ### 66
 `n=at ANA MUNUS UŠKENNU`
@@ -260,6 +262,7 @@
 `nu=(š)šan {DUG}kappin šarā dāi`
 > (עליהן) הוא שָׂם למעלה את כלי־הקפי,
 - **פירוק:** `{DUG}kappin` – {DUG}kappi-, a vessel, acc. sg. c. ("את כלי־הקפי"); `šarā dāi` – šarā "up" + dai- "put", pres. 3sg ("הוא שם למעלה").
+- **הערות:** אפשר גם "הוא מרים את כלי־הקפי"; "עליהן" אינו כתוב, והוא בא מן היתדות שב־69.
 
 ### 71
 `[š]er=ma=an=kan išdāpi`
@@ -283,7 +286,7 @@
 > וכאשר מגיעה עת הערב (ו)כוכב מזנק,
 - **פירוק:** `mahhan=[m]a` – maḫḫan "when, as" + =ma "and, but" ("וכאשר"); `nekuz mehur` – nekut- "evening", gen. + meḫur "time" ("עת הערב"); `kišari` – kiš- "become", pres. 3sg mp. ("מגיעה"); `MUL` – MUL "star" ("כוכב"); `watkuzi` – watku- "leap", pres. 3sg ("מזנק").
 - **תרגומים:** HPM: "une étoile scintille".
-- **הערות:** *watku-* הוא "לזנק, לקפוץ": הכוכב "קופץ" ונראה. כך הטקסטים מציינים את תחילת הלילה.
+- **הערות:** *watku-* הוא "לזנק, לקפוץ": הכוכב "קופץ" ונראה. אותו ביטוי בא בטקס אלת הלילה (NG 13.8).
 
 ### 75
 `n=ašta {LÚ}patiliš anda paizzi`
@@ -380,7 +383,7 @@
 > והאשה מקריבה אותם ביין,
 - **פירוק:** `n]=aš=kan` – nu "and" + =aš "them", acc. pl. c. + local particle ("אותם"); `MUNUS` – MUNUS "woman" ("והאשה"); `IŠTU GEŠTIN` – IŠTU (Akk.) "from, with" + GEŠTIN "wine" ("ביין"); `š]ipanti` – šipant- "offer, libate", pres. 3sg ("מקריבה").
 - **תרגומים:** HPM: "les dédie avec le vin".
-- **הערות:** האשה מנסכת את היין, ובזה הגדיים נעשים קרבן; שוחטים אותם רק בפרשת הדרכים (94–95), אם בכלל: הפועל *šipant-* אינו אומר איך.
+- **הערות:** הפועל *šipant-* הוא גם "לנסך" וגם "להקריב"; הפטילי מקריב את אותם גדיים, באותו פועל, בפרשת הדרכים (94–95).
 
 ### 92
 `[n]=aš=kan {LÚ}patiliš parā pennai`
@@ -426,7 +429,7 @@
 `nu keldi halzāi`
 > וקורא "קֶלְדִי",
 - **פירוק:** `keldi` – keldi- (Hurr.) "well-being" ("קלדי"); `halzāi` – ḫalzai- "call", pres. 3sg ("וקורא").
-- **הערת שוליים:** קֶלְדִי (*keldi*) היא מילה חורית; TLHdig: "Wohlbefinden", רווחה ושלמות. HPM: "Santé!".
+- **הערת שוליים:** קֶלְדִי (*keldi*) היא מילה חורית; TLHdig: "Wohlbefinden", רווחה. HPM: "Santé!".
 
 ### 100
 `nu=(š)ši akuwanna piyanzi`

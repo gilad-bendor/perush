@@ -9,6 +9,7 @@
 > כֹּה (אומר) פַּפַּנִיקְרִי, הַפָּטִילִי של ארץ קוּמַנִּי:
 - **פירוק:** `UMMA` – UMMA (Akk.) "thus (says)" ("כה (אומר)"); `{I}Pāpanikri` – Papanikri, man's name ("פפניקרי"); `{LÚ}patili` – {LÚ}patili-, a cult official, here his title in apposition ("הפטילי"); `ŠA KUR {URU}Kummanni` – ŠA (Akk.) "of" + KUR "land" + Kummanni, place name ("של ארץ קומני").
 - **הערות:** {LÚ}*patili-* הוא בעל תפקיד בפולחן; אין זו המילה "כוהן" (SANGA). בטקס הזה הוא נושא את המשבר, מקריב, מכתים בדם ומסובב ציפור וטלה.
+- **הערת שוליים:** הַפָּטִילִי (*{LÚ}patili-*) הוא בעל תפקיד בפולחן, העושה את הטקס הזה; אין זו המילה "כוהן".
 
 ### 2
 `mān MUNUS-za ḫarnāui ēšzi`
@@ -53,7 +54,7 @@
 `nu namma UL šuppi`
 > והוא אינו קדוש עוד.
 - **פירוק:** `namma` – namma "then, further, again" ("עוד"); `UL` – UL (Akk.) "not" ("אינו"); `šuppi` – šuppi- "holy", nom.-acc. sg. n. ("קדוש").
-- **הערות:** הנושא אינו כתוב. הצורה *šuppi* היא סתמי (מין שאינו זכר ונקבה), ולכן היא יכולה לומר "המשבר" (כך HPM), שגם צורתו סתמית ב־9. הכלי שנפגע אינו ראוי עוד, ולכן מוציאים אותו מן הבית.
+- **הערות:** הנושא אינו כתוב. הצורה *šuppi* היא סתמי (מין שאינו זכר ונקבה), ולכן היא יכולה לומר "המשבר" (כך HPM), שגם צורתו סתמית ב־9.
 
 ## § 2 – נושאים החוצה את המשבר, וציפור לפני השער
 
@@ -118,14 +119,14 @@
 `arḫa=wa=za ariya`
 > "שַׁאֲלִי באות,
 - **פירוק:** `arḫa=wa=za ariya` – arḫa "away, off" + quotative + =za (reflexive) + ariya- "inquire by oracle", imp. 2sg ("שאלי באות").
-- **הערות:** *ariya-* היא שאלת אות; *arḫa* "עד תום" מוסיף שהשאלה תסתיים בתשובה.
+- **הערות:** *ariya-* הוא לשאול באות. ל־*arḫa* ("הלאה, עד תום") אין מילה בשורה.
 
 ### 20
 `INA {É}karimmi=wa=(t)ta=(k)kan kuit anda šagāiš kišat`
 > מפני שסימן נעשה לך בתוך הקַרִימִי!"
 - **פירוק:** `INA {É}karimmi=wa=(t)ta=(k)kan` – INA (Akk.) "in" + {É}karimmi-, a sacred building + quotative + =ta "to you", dat. + local particle ("לך … הקרימי"); `anda` – anda "in, inside" ("בתוך"); `kuit` – kuit "because" ("מפני ש"); `šagāiš` – šagai- "sign", nom. sg. c. ("סימן"); `kišat` – kiš- "become, happen", pret. 3sg mp. ("נעשה").
 - **תרגומים:** HPM: "sur le présage qui s'est produit pour toi dans le temple" – *kuit* כמילת זיקה. *šagāiš* הוא שם במין המשותף ו־*kuit* סתמי, ולכן קראנו "מפני ש־".
-- **הערות:** הסימן הוא הדבר שקרה: הקערה נפגעה או היתד נשברה. הקַרִימִי הוא בית קדוש (TLHdig: "Tempel"); מכאן שהמשבר עמד בתוכו.
+- **הערות:** הסימן הוא הדבר שקרה: הקערה נפגעה או היתד נשברה. הקַרִימִי הוא בית קדוש (TLHdig: "Tempel"); אולי שם עמד המשבר.
 
 ## § 4 – האשה שואלת באות; כלים חדשים
 
@@ -157,6 +158,7 @@
 `NAKTAMMA=ya=šmaš 2 {DUG}DÍLIM.GAL iyazi`
 > וגם מכסה הוא עושה להן, לשתי הקערות הגדולות,
 - **פירוק:** `NAKTAMMA=ya=šmaš` – NAKTAMMU (Akk.) "lid" + =ya "and, also" + =šmaš "to them", dat. pl. ("וגם מכסה … להן"); `2 {DUG}DÍLIM.GAL` – "2" + DÍLIM.GAL "large bowl" ("לשתי הקערות הגדולות"); `iyazi` – iya- "make", pres. 3sg ("הוא עושה").
+- **הערות:** אפשר גם: "וכמכסה להן הוא עושה שתי קערות גדולות". *NAKTAMMA* ביחיד, ול"שתי הקערות" אין סימן של יחס.
 
 ### 26
 `4 {GIŠ}GAG{ḪÁ}=ya iyazi`
@@ -320,9 +322,9 @@
 
 ### 53
 `kinun=a=wa kāša DINGIR-LUM 2-TA.ÀM šarnikta`
-> עתה, הנה, (היא) פיצתה את הָאֵל שתי פעמים,
-- **פירוק:** `kinun=a=wa` – kinun "now" + =a "and, but" + quotative ("עתה"); `kāša` – kāša "here, behold" ("הנה"); `DINGIR-LUM` – DINGIR-LUM "god", nom. (Akk.) ("את האל"); `2-TA.ÀM` – 2-TA.ÀM (Akk.) "twice, two each" ("שתי פעמים"); `šarnikta` – šarnink- "compensate", pret. 3sg ("פיצתה").
-- **תרגומים:** HPM: "Maintenant, ô divinité !, elle vient de payer pour la deuxième fois". גם אנו מבינים שהאשה היא המפצה; את "האל" קראנו כמושא. אפשר גם: "עתה, הנה, הָאֵל פיצה שתי פעמים".
+> עתה, הנה, פיצית את הָאֵל שתי פעמים,
+- **פירוק:** `kinun=a=wa` – kinun "now" + =a "and, but" + quotative ("עתה"); `kāša` – kāša "here, behold" ("הנה"); `DINGIR-LUM` – DINGIR-LUM "god", nom. (Akk.) ("את האל"); `2-TA.ÀM` – 2-TA.ÀM (Akk.) "twice, two each" ("שתי פעמים"); `šarnikta` – šarnink- "compensate", pret. 2sg (or 3sg) ("פיצית").
+- **תרגומים:** HPM: "Maintenant, ô divinité !, elle vient de payer pour la deuxième fois". הצורה *šarnikta* היא גם "פיצית" וגם "פיצתה / פיצה". הדברים פונים אל האשה ("אמך", 49; "את", 50), ולכן קראנו גם כאן "את". "האל" כתוב בצורת הנושא (DINGIR-LUM), והבנו אותו כמושא; אפשר גם: "עתה, הנה, הָאֵל פיצה שתי פעמים".
 - **הערות:** "עתה" בלי ו־: כאן נסגר המשפט הפתוח "אם אמך…". [סטייה מן הנוסחה: סיום המשפט הפתוח]
 
 ### 54
@@ -452,6 +454,7 @@
 `nu=(š)ši=kan DINGIR-LAM arḫa dāi`
 > ולוקח ממנו את הָאֵל,
 - **פירוק:** `nu=(š)ši=kan` – nu "and" + =ši "to him, to her", dat. + local particle ("ממנו"); `DINGIR-LAM` – DINGIR-LAM "god", acc. (Akk.) ("את האל"); `arḫa dāi` – arḫa "away, off" + dā- "take", pres. 3sg ("ולוקח").
+- **הערות:** "ממנו" – מי שנשא את האל עד השער; הכתוב אינו אומר מי הוא.
 
 ### 74
 `n=an=kan É-ri anda udāi`
@@ -516,8 +519,8 @@
 
 ### 83
 `ANA {DUG}ÁB×A=ya kattan 1 {SÍG}kišriš 1 GADA QATI ½ GÍN KÙ.BABBAR 1 GA.KIN.AG TUR kittari`
-> וגם מתחת לקנקן־היציקה מונחים קִישְׁרִי אחד, בד־יד אחד, חצי שקל כסף (ו)גבינה קטנה אחת;
-- **פירוק:** `ANA {DUG}ÁB×A=ya kattan` – ANA (Akk.) "to, for, on" + {DUG}ÁB×A, a water vessel + =ya "and, also" + kattan "under" ("וגם מתחת לקנקן־היציקה"); `1 {SÍG}kišriš` – "1" + {SÍG}kišri-, a woollen thing ("קישרי אחד"); `1 GADA QATI` – "1" + GADA "linen" + QĀTU (Akk.) "hand", gen. ("בד־יד אחד"); `½ GÍN KÙ.BABBAR` – "½" + GÍN "shekel" + KÙ.BABBAR "silver" ("חצי שקל כסף"); `1 GA.KIN.AG TUR` – "1" + GA.KIN.AG "cheese" + TUR "small" ("גבינה קטנה אחת"); `kittari` – ki- "lie", pres. 3sg mp. ("מונחים").
+> וגם מתחת לקנקן־היציקה מונחים קִישְׁרִי אחד, בד־פשתן אחד של יד, חצי שקל כסף (ו)גבינה קטנה אחת;
+- **פירוק:** `ANA {DUG}ÁB×A=ya kattan` – ANA (Akk.) "to, for, on" + {DUG}ÁB×A, a water vessel + =ya "and, also" + kattan "under" ("וגם מתחת לקנקן־היציקה"); `1 {SÍG}kišriš` – "1" + {SÍG}kišri-, a woollen thing ("קישרי אחד"); `1 GADA QATI` – "1" + GADA "linen" + QĀTU (Akk.) "hand", gen. ("בד־פשתן אחד של יד"); `½ GÍN KÙ.BABBAR` – "½" + GÍN "shekel" + KÙ.BABBAR "silver" ("חצי שקל כסף"); `1 GA.KIN.AG TUR` – "1" + GA.KIN.AG "cheese" + TUR "small" ("גבינה קטנה אחת"); `kittari` – ki- "lie", pres. 3sg mp. ("מונחים").
 - **הערות:** לכלי {DUG}ÁB×A קוראת HPM "aiguière", ו־TLHdig "Wasserbecken"; ב־180 שופכים מים לתוכו.
 
 ### 84
@@ -720,12 +723,13 @@
 > ומקריב שתי ציפורים לאֵל הסערה, לאַמְבַּשִּׁי, לקֶלְדִי ולקוּנְזַגַשִּׁי,
 - **פירוק:** `2 MUŠEN` – "2" + MUŠEN "bird" ("שתי ציפורים"); `ANA {D}IM` – ANA (Akk.) "to, for, on" + {D}IM "Storm-god" ("לאל הסערה"); `ambašši` – ambašši- (Hurr.) "burnt offering", dat.-loc. sg. ("לאמבשי"); `keldiya` – keldi- (Hurr.) "well-being", dat.-loc. sg. ("לקלדי"); `kunzagaššiya` – kunzagašši- (Hurr.), an offering term, dat.-loc. sg. ("ולקונזגשי"); `šipanti` – šipant- "offer, libate", pres. 3sg ("ומקריב").
 - **הערות:** שלוש המילים החוריות הן שמות של הדבר שהקרבן נעשה למענו. כאן ההקרבה "לאל הסערה" ו"לאמבשי" באות יחד, זו לצד זו.
-- **הערת שוליים:** אַמְבַּשִּׁי (*ambašši*), קֶלְדִי (*keldi*) וקוּנְזַגַשִּׁי (*kunzagašši*) הן מילים חוריות של ההקרבה. לראשונה נותן TLHdig "Brandopfer", קרבן נשרף; לשנייה "Wohlbefinden", רווחה ושלמות (HPM: "santé"). לשלישית אין פירוש.
+- **הערת שוליים:** אַמְבַּשִּׁי (*ambašši*), קֶלְדִי (*keldi*) וקוּנְזַגַשִּׁי (*kunzagašši*) הן מילים חוריות של ההקרבה. לראשונה נותן TLHdig "Brandopfer", קרבן נשרף; לשנייה "Wohlbefinden", רווחה (HPM: "santé"). לשלישית אין פירוש.
 
 ### 119
 `n=ašta 2 {UZU}ÚR arḫa dāi`
 > ומסיר (מהן) שתי ירכיים,
 - **פירוק:** `2 {UZU}ÚR` – "2" + {UZU}ÚR "leg, limb" ("שתי ירכיים"); `arḫa dāi` – arḫa "away, off" + dā- "take", pres. 3sg ("ומסיר").
+- **תרגומים:** HPM: "deux membres"; {UZU}*ÚR* הוא גם "איבר".
 
 ### 120
 `n=at ḫūprušḫiya dāi`
@@ -821,7 +825,7 @@
 `n=at ŠA {D}Ḫepat ANA SÍSKUR EGIR-an tienzi`
 > והם מתייצבים מאחורי הטקס של חֶבַּת,
 - **פירוק:** `n=at` – nu "and" + =at "them, they", n. ("והם"); `ŠA {D}Ḫepat` – ŠA (Akk.) "of" + Ḫepat, goddess ("של חבת"); `ANA SÍSKUR EGIR-an` – ANA (Akk.) "to, for, on" + SÍSKUR "ritual" + EGIR-an "behind" ("מאחורי הטקס"); `tienzi` – tiya- "step, take one's stand", pres. 3pl ("מתייצבים").
-- **תרגומים:** HPM: "On se charge (ensuite) des offrandes de Hepat". *EGIR-an tiya-* הוא מילולית "להתייצב מאחורי".
+- **תרגומים:** HPM: "On se charge (ensuite) des offrandes de Hepat". *EGIR-an tiya-* הוא מילולית "להתייצב מאחורי"; HPM מבינה "לטפל ב־".
 
 ### 137
 `nu MUŠEN.GAL ANA keldiya kunzagaššiya šipanti`
@@ -901,8 +905,8 @@
 
 ### 151
 `n=an IŠTU MUŠEN išḫarnumanzi`
-> ומכתימים אותו בדם בציפור,
-- **פירוק:** `n=an` – nu "and" + =an "him, her, it", acc. sg. c. ("אותו"); `IŠTU MUŠEN` – IŠTU (Akk.) "from, with" + MUŠEN "bird" ("בציפור"); `išḫarnumanzi` – išḫarnumai- "make bloody", pres. 3pl ("ומכתימים … בדם").
+> ובציפור מכתימים אותו בדם,
+- **פירוק:** `n=an` – nu "and" + =an "him, her, it", acc. sg. c. ("אותו"); `IŠTU MUŠEN` – IŠTU (Akk.) "from, with" + MUŠEN "bird" ("ובציפור"); `išḫarnumanzi` – išḫarnumai- "make bloody", pres. 3pl ("מכתימים … בדם").
 
 ### 152
 `5 NINDA.SIG{ḪÁ} 1 GA.KIN.AG TUR paršiya`
@@ -919,7 +923,7 @@
 `šer=(r)a=(š)šan ḫulliš dāi`
 > ועליו הוא שָׂם חוּוַלִּי,
 - **פירוק:** `šer=(r)a=(š)šan` – šer "above, on" + =a / =ya "and" + local particle ("ועליו"); `ḫulliš` – {GIŠ}ḫuwalli-, a conifer ("חוולי"); `dāi` – dai- "put", pres. 3sg ("הוא שם").
-- **תרגומים:** HPM: "du charbon"; TLHdig: "Wacholderbaum", ערער. זה אותו שם, בכתיב אחר, כמו חוּוַלִּי בטקסי אַמְבַּזִּי, ששורפים אותו שם.
+- **תרגומים:** HPM: "du charbon"; TLHdig: "Wacholderbaum", ערער. אותה צורה, *ḫulliš*, באה בטקס אמבזי (AM 51, 54), ושם מכבים את החוּוַלִּי במים; לכן אפשר גם "גחלי־חוולי".
 
 ### 155
 `šer=(r)a=(š)šan {GIŠ}ERIN Ì INBĪ=ya dāi n=ašta parā`
@@ -949,7 +953,8 @@
 `nu=za {MUNUS}katraš {GIŠ}BALAG dāi`
 > ואשת הקַתְרָה לוקחת לעצמה תוף,
 - **פירוק:** `nu=za` – nu "and" + =za (reflexive) ("לעצמה"); `{MUNUS}katraš` – {MUNUS}katra-, a woman in the cult, nom. sg. ("ואשת הקתרה"); `{GIŠ}BALAG` – {GIŠ}BALAG "drum" ("תוף"); `dāi` – dā- "take", pres. 3sg ("לוקחת").
-- **הערות:** אשת הקַתְרָה (*{MUNUS}katra-*) היא בעלת תפקיד בפולחן. בטקס הזה הנשים קוראות לאלים בכלי נגינה, אורגות (164) ואחת מהן מחזיקה את הטלה על ברכיה (178).
+- **הערות:** בטקס הזה הנשים קוראות לאלים בכלי נגינה, אורגות (164) ואחת מהן מחזיקה את הטלה על ברכיה (178).
+- **הערת שוליים:** אשת הקַתְרָה (*{MUNUS}katra-*) היא בעלת תפקיד בפולחן; TLHdig: "(Tempelfunktionärin)".
 
 ### 160
 `n=ašta DINGIR{MEŠ} anda ḫalzāi`

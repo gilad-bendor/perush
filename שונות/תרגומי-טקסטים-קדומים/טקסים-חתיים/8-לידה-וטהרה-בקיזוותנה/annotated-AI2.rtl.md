@@ -38,6 +38,7 @@
 `Ì.DÙG.GA=ia=ššan tepu ANA {DUG}GAL lāḫuwai`
 > מעט שמן טוב הוא שופך אל כוס,
 - **פירוק:** `Ì.DÙG.GA=ia=ššan` – Ì.DÙG.GA "fine oil" + =ya "and, also" + local particle ("שמן טוב"); `tepu` – tepu- "little", nom.-acc. sg. n. ("מעט"); `ANA {DUG}GAL` – ANA (Akk.) "to, for, on" + GAL "cup" ("אל כוס"); `lāḫuwai` – laḫuwai- "pour", pres. 3sg ("הוא שופך").
+- **נוסחים:** באחד מכתבי היד כתוב *Ì.DÙG.GA=ia* "וגם שמן טוב", ובשני אין =*ya*; לכן אין "וגם" בשורה.
 
 ### 6
 `1 NINDA.SIG 1 {DUG}KUKKUB GEŠTIN 1 tarpalaš SÍG SA5 dāi`
@@ -452,7 +453,7 @@
 `1 SILA4=ma INA É.DINGIR-LIM=kan anda keldiya ambašši warnuwanzi`
 > וטלה אחד שורפים בתוך בית הָאֵל, לקֶלְדִי (ו)לאַמְבַּשִּׁי.
 - **פירוק:** `1 SILA4=ma` – "1" + SILA₄ "lamb" + =ma "and, but" ("וטלה אחד"); `INA É.DINGIR-LIM=kan anda` – INA (Akk.) "in, to" + É.DINGIR-LIM "house of the god, temple" + local particle + anda "in, inside" ("בתוך בית האל"); `keldiya` – keldi- (Hurr.) "well-being", dat.-loc. sg. ("לקלדי"); `ambašši` – ambašši- (Hurr.) "burnt offering", dat.-loc. sg. ("לאמבשי"); `warnuwanzi` – warnu- "burn", pres. 3pl ("שורפים").
-- **הערת שוליים:** קֶלְדִי (*keldi*) היא מילה חורית; TLHdig: "Wohlbefinden", רווחה ושלמות; HPM: "Heil".
+- **הערת שוליים:** קֶלְדִי (*keldi*) היא מילה חורית; TLHdig: "Wohlbefinden", רווחה; HPM: "Heil".
 
 ## § 32 – השה לקלדי
 

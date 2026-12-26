@@ -35,7 +35,7 @@ One file for the four texts; the texts of each row are named. Same Hittite, same
 | *ḫubrušḫin X-ni šipanti* | `ואת ה־[מספר], כמוהו, הוא מקריב ל־` | AI1 103–116 | |
 | X *katta kiššan ḫandāizzi* | `אצל X, למטה, הוא מכין כך` | AI1 84, 167, 172 | |
 | *udnalliške-* | `*לוחש* (עליו) בחורית` | AI1 137, 151 | HPM "bespricht" |
-| *nakkuššaḫiti … tarna-*; *parā tarna-* | `משלח … לנַקּוּשִׁי`; `משלח הלאה` | AI1 129; 131, 133 | |
+| *nakkuššaḫiti … tarna-*; *parā tarna-* | `משלח … כְּנַקּוּשִׁי` (review: was `לנַקּוּשִׁי`, heard as one of the gods); `משלח הלאה` | AI1 129; 131, 133 | |
 | *arḫa tarna-* in water | `*ממיס*` | AI1 180 | |
 | *šer arḫa laḫuwai-* | `שופך מלמעלה` | AI1 154, 193 | |
 | ZI=ŠU (*ēšzi*) | `(כך) רצונו` | AI1 130, 132 | |
@@ -105,13 +105,13 @@ Whole lines, identical: PN 2 = 205, 3 = 206, 4 = 207 (the dash apart), 32 = 41, 
 
 ## 5. Gates: bugs, with their escapes
 - `נשא` / `נושא` only with `pēdai`: the spelling *pēdāi* is not licensed (PN 15, 38, 170, 176; AI1 81).
-- `טוהר`, `מטהר` only with *parkui-* / *šeḫell-*: the spellings *šiḫill-*, *šiḫell-*, *šeḫill-* and *gangadai-* are not (AI1 16, 77, 141, 146, 150, 154, 158, 180, 192, 195, 200, 218; AI2 62).
+- `טוהר`, `מטהר` only with *parkui-* / *šeḫell-*: the spellings *šiḫill-*, *šiḫell-*, *šeḫill-* are not (AI1 16, 77, 141, 146, 150, 154, 158, 180, 192, 195, 200; AI2 62).
 - `ארז`: {GIŠ}ERIN with a split bracket, `{GI]}ŠERIN` (BI 54). `ומקדש`, the verb, is read as "temple" (BI 59).
 - `לפנים` of place (AI1 145). Name: *{D}Im(-)butte* is taken for the Storm-god (AI1 74).
 - F3: `עתה` without `ו־` where it closes an open clause (PN 53; AI2 23, 50). F83: the tablet writes *ḫarnāūš* for the liquid (BI 68).
 
 ## 6. Cruxes for the reviewers
-- **PN** 6 (condition or main clause); 7 {GIŠ}DUB?; 30 (is the stool smeared too?); 50 *parā ḫandanni*; 53 (who pays: DINGIR-LUM object, subject, or vocative); 55 (subject of *pāi*: she); 71, 117 *kupaḫin tarnāi*; 163 (the bowls "arrive"); 200 *šanḫanzi* "clean" or "seek"; 201 *paḫḫiša*.
+- **PN** 6 (condition or main clause); 7 {GIŠ}DUB?; 30 (is the stool smeared too?); 50 *parā ḫandanni*; 53 (who pays: DINGIR-LUM object, subject, or vocative; review: *šarnikta* read as 2sg, `פיצית`); 55 (subject of *pāi*: she); 71, 117 *kupaḫin tarnāi*; 163 (the bowls "arrive"); 200 *šanḫanzi* "clean" or "seek"; 201 *paḫḫiša*.
 - **BI** 41: HPM's composite is empty; our line is from A and C. 53: *ḫarnāin* "bound" with the pegs (HPM: the stool). 58 IŠTU "from" or "with". 103, 107 *tešḫaz* "from the dream". 116 *dāi*. Lines 1–32 are left out as lost.
 - **AI1** 7 "blood in a woman's body" (HPM: menstrual blood); 34 *pēdi=šši*; 49, 50–54 (HPM's restorations are unsure); 52 is not in the composite, quoted at 51; 54 *šutai-*; 69 *witēni awan katta*; 65, 67 (the "water of" the Moon-god, the Sun-god); 74–77 the Hurrian spell, all after HPM and marked; 87 twenty-four lambs; 104 *šuppi*; 130–133; 152 *tarnan*; 196 *dāi*.
 - **AI2** 9 *pē ḫarzi*; 32 *wawaršanza*; 37 *karšanza*; 38 *piddunza*; 45 *pippanzi*; 49 *kuiš kuit*.

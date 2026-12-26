@@ -108,7 +108,8 @@
 `14 DUG MÊ šiḫillaš witēni`
 > ארבעה עשר כַּדֵּי מים למי הטוהר,
 - **פירוק:** `14 DUG MÊ` – "14" + DUG "jar" + MÛ (Akk.) "water", gen. ("ארבעה עשר כדי מים"); `šiḫillaš witēni` – šeḫelli- (Hurr.) "purity", gen. sg. + wātar "water", dat.-loc. sg. ("למי הטוהר").
-- **הערות:** המילה היא *šeḫelliyaš wātar* בכתיב *šiḫill-*. "מי הטוהר" (*šeḫelliyaš wātar*, ממילה חורית) הם מים ששואבים מן הנהר ושעומדים לילה תחת הכוכבים (46–78).
+- **הערות:** המילה היא *šeḫelliyaš wātar* בכתיב *šiḫill-*.
+- **הערת שוליים:** "מי הטוהר" (*šeḫelliyaš wātar*) הם מים ששואבים מן הנהר ושעומדים לילה תחת הכוכבים (46–78). *šeḫelli-* היא מילה חורית; HPM: "Wasser der Reinheit".
 
 ### 17
 `14 DUG MÊ 14 {DUG}GÌR.GÁN 14 {DUG}BUR.ZI TUR 14 {DUG}ÚTUL`
@@ -220,13 +221,13 @@
 - **תרגומים:** HPM: "an seinem Ort/an seiner Stelle", ובהערה: אולי "במקומו של אדון הטקס".
 - **הערת שוליים:** "הבוחן" ({LÚ}AZU) הוא איש המקצוע שעושה את הטקס, מומחה לאותות ולהשבעות. HPM: "AZU-Priester"; המילה "כוהן" (SANGA) באה בלוח רק בשורה 1.
 
-## § 14 – לפני שהשמש תופס את מקומו
+## § 14 – לפני שאֵל השמש תופס את מקומו
 
 ### 35
 `nu=za kuitman {D}UTU-uš AŠAR=ŠU nāwi ēpzi`
 > ובעוד אֵל השמש עוד לא תפס את מקומו,
 - **פירוק:** `kuitman` – kuitman "while, until" ("ובעוד"); `{D}UTU-uš` – {D}UTU "Sun-god", nom. sg. ("אל השמש"); `AŠAR=ŠU` – AŠRU (Akk.) "place" + -ŠU (Akk.) "his, her" ("את מקומו"); `nāwi` – nāwi "not yet" ("עוד לא"); `ēpzi` – ēpp- "take hold of", pres. 3sg ("תפס").
-- **הערות:** לפנות בוקר: "מקומו" של אל השמש הוא בשמים.
+- **הערות:** הלוח אינו אומר אם זה לפני הזריחה או לפני השקיעה. המים שנלקחים עכשיו עומדים אחר כך לילה תחת הכוכבים (78), ורק אז בא הבוקר (79).
 
 ### 36
 `nu=za {LÚ}AZU 2 DUG A 2 {SÍG}kišrin 2 {SÍG}tarpālaš SA5 2 {SÍG}tarpālaš ZA.GÌN 2 GÍN KÙ.BABBAR 2 {DUG}ḫakkunaēš Ì.DÙG.GA 2 {GADA}kazzarnulli 2 NINDA.SIG 2 {DUG}KUKKUB GEŠTIN dāi`
@@ -396,7 +397,7 @@
 `n=an=kan ANA {D}EN.ZU witēni {D}Šārimmati šipanti`
 > ומקריב אותו למים של אֵל הַיָּרֵחַ, לשָׁרִימַתִּי.
 - **פירוק:** `n=an=kan` – nu "and" + =an "him, her, it", acc. sg. c. + local particle ("אותו"); `ANA {D}EN.ZU witēni` – ANA (Akk.) "to, for, on" + {D}EN.ZU "Moon-god" + wātar "water", dat.-loc. sg. ("למים של אל הירח"); `{D}Šārimmati` – Šarimmati, deity ("לשרימתי"); `šipanti` – šipant- "offer, libate", pres. 3sg ("ומקריב").
-- **תרגומים:** HPM: "libiert sie (d.h. deren Blut) in das Wasser(, in dem sich nachts) der Mondgott (spiegelt,) dem Šarimmati" – הדם והראי הם תוספות של המתרגמת.
+- **תרגומים:** HPM: "libiert sie (d.h. deren Blut) in das Wasser(, in dem sich nachts) der Mondgott (spiegelt,) dem Šarimmati" – הדם והראי הם תוספות של HPM.
 - **הערות:** המים האלה עומדים הלילה תחת הכוכבים (78); המים של אל השמש (67) הם המקביל שלהם.
 
 ## § 23 – אווז למים של אל השמש
@@ -582,12 +583,12 @@
 ### 94
 `n=ašta kī maḫḫan ANA 1 {GIŠ}laḫḫura kattan ḫandān`
 > וכפי שאלה מוכנים אצל דוכן אחד, למטה,
-- **פירוק:** `kī` – kā- "this", acc. n. ("אלה"); `maḫḫan` – maḫḫan "when, as" ("וכפי ש"); `ANA 1 {GIŠ}laḫḫura kattan` – ANA (Akk.) "to, for, on" + "1" + {GIŠ}laḫḫura- "offering table, stand", dat.-loc. + kattan "under" ("אצל דוכן אחד, למטה"); `ḫandān` – ḫandai- "prepare, arrange", ptcp., nom.-acc. n. ("מוכנים").
+- **פירוק:** `kī` – kā- "this", nom.-acc. pl. n. ("אלה"); `maḫḫan` – maḫḫan "when, as" ("וכפי ש"); `ANA 1 {GIŠ}laḫḫura kattan` – ANA (Akk.) "to, for, on" + "1" + {GIŠ}laḫḫura- "offering table, stand", dat.-loc. + kattan "under" ("אצל דוכן אחד, למטה"); `ḫandān` – ḫandai- "prepare, arrange", ptcp., nom.-acc. n. ("מוכנים").
 
 ### 95
 `ANA 2-ŠU 7 {GIŠ}laḫḫura=ia=kan katta QĀTAMMA ḫandāizzi`
-> כך הוא מכין גם אצל פעמיים שבעה הדוכנים, למטה.
-- **פירוק:** `ANA 2-ŠU 7 {GIŠ}laḫḫura=ia=kan katta` – ANA (Akk.) "to, on" + 2-ŠU (Akk.) "twice" + "7" + {GIŠ}laḫḫura- "offering table, stand", dat.-loc. + =ya "and, also" + local particle + katta "down" ("גם אצל פעמיים שבעה הדוכנים, למטה"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `ḫandāizzi` – ḫandai- "prepare, arrange", pres. 3sg ("הוא מכין").
+> כך הוא מכין גם אצל פעמיים שבעה דוכנים, למטה.
+- **פירוק:** `ANA 2-ŠU 7 {GIŠ}laḫḫura=ia=kan katta` – ANA (Akk.) "to, on" + 2-ŠU (Akk.) "twice" + "7" + {GIŠ}laḫḫura- "offering table, stand", dat.-loc. + =ya "and, also" + local particle + katta "down" ("גם אצל פעמיים שבעה דוכנים, למטה"); `QĀTAMMA` – QĀTAMMA (Akk.) "likewise, so" ("כך"); `ḫandāizzi` – ḫandai- "prepare, arrange", pres. 3sg ("הוא מכין").
 
 ## § 34 – הכיסא והבגדים
 
@@ -756,8 +757,8 @@
 
 ### 120
 `n=ašta SÍG āndaran šer arḫa ḫuittiyai`
-> ומושך מעליו צמר כחול.
-- **פירוק:** `SÍG āndaran` – SÍG "wool" + andara- "blue", acc. sg. c. ("צמר כחול"); `šer arḫa` – šer "above, on" + arḫa "away, off" ("מעליו"); `ḫuittiyai` – ḫuittiya- "draw, pull", pres. 3sg ("ומושך").
+> ומושך צמר כחול מעל (השער).
+- **פירוק:** `SÍG āndaran` – SÍG "wool" + andara- "blue", acc. sg. c. ("צמר כחול"); `šer arḫa` – šer "above, on" + arḫa "away, off" ("מעל"); `ḫuittiyai` – ḫuittiya- "draw, pull", pres. 3sg ("ומושך").
 
 ## § 52 – שתי ציפורים על השער
 
@@ -810,9 +811,9 @@
 
 ### 129
 `n=ašta MÁŠ.TUR nakkuššaḫiti ANA DINGIR{MEŠ} DINGIR.LÚ{MEŠ} DINGIR{MEŠ} MUNUS{MEŠ} tarnai`
-> ומשלח גְּדִי לנַקּוּשִׁי, לָאֵלִים, לָאֵלִים הזכרים (ו)לָאֵלוֹת.
-- **פירוק:** `MÁŠ.TUR` – MÁŠ.TUR "kid" ("גדי"); `nakkuššaḫiti` – nakkušši- (Hurr.) + abstract -aḫi-: "being a nakkušši", dat.-loc. ("לנקושי"); `ANA DINGIR{MEŠ}` – ANA (Akk.) "to, for, on" + DINGIR "god", pl. ("לאלים"); `DINGIR.LÚ{MEŠ}` – DINGIR.LÚ "male god", pl. ("לאלים הזכרים"); `DINGIR{MEŠ} MUNUS{MEŠ}` – DINGIR "god" + MUNUS "woman; female", pl. ("לאלות"); `tarnai` – tarna- "let go", pres. 3sg ("ומשלח").
-- **תרגומים:** HPM: "in der Funktion eines Sündenträgers" – "בתפקיד של נושא חטא". הלוח אינו אומר חטא ואינו אומר נשיאה.
+> ומשלח גְּדִי כְּנַקּוּשִׁי, לָאֵלִים, לָאֵלִים הזכרים (ו)לָאֵלוֹת.
+- **פירוק:** `MÁŠ.TUR` – MÁŠ.TUR "kid" ("גדי"); `nakkuššaḫiti` – nakkušši- (Hurr.) + abstract -aḫi-: "being a nakkušši", dat.-loc. ("כנקושי"); `ANA DINGIR{MEŠ}` – ANA (Akk.) "to, for, on" + DINGIR "god", pl. ("לאלים"); `DINGIR.LÚ{MEŠ}` – DINGIR.LÚ "male god", pl. ("לאלים הזכרים"); `DINGIR{MEŠ} MUNUS{MEŠ}` – DINGIR "god" + MUNUS "woman; female", pl. ("לאלות"); `tarnai` – tarna- "let go", pres. 3sg ("ומשלח").
+- **תרגומים:** HPM: "in der Funktion eines Sündenträgers" – "בתפקיד של נושא חטא". הלוח אינו אומר חטא ואינו אומר נשיאה. *nakkuššaḫiti* הוא מילולית "אל היות נקושי"; "כ־" מבדיל אותו מן האלים, שאליהם הגדי משולח.
 - **הקבלה:** [divergence] `וְשִׁלַּח אֶת הַשָּׂעִיר בַּמִּדְבָּר` (ויקרא טז:כב) – גם שם בעל חיים מן הצאן נשלח חי באמצע טקס. שם מטילים עליו את העוונות ושולחים אותו אל ארץ גזרה; כאן הוא משולח לאלים, ואין וידוי ואין מטען שנאמר בפה. המוטיב משותף, ואין קשר היסטורי ידוע.
 - **הערת שוליים:** נַקּוּשִׁי (*nakkušši-*) היא מילה חורית למי שמשולח לחופשי במקום אחר, בעל חיים או אדם. המתרגמים המודרניים קוראים לו "נושא החטא"; הלוח אינו אומר זאת.
 
@@ -826,8 +827,8 @@
 
 ### 131
 `n=ašta nakkuššaḫiti parā UN-an tarnai`
-> הוא משלח הלאה אדם לנַקּוּשִׁי,
-- **פירוק:** `nakkuššaḫiti` – nakkušši- (Hurr.) + abstract -aḫi-: "being a nakkušši", dat.-loc. ("לנקושי"); `UN-an` – UN "person", acc. sg. c. ("אדם"); `parā … tarnai` – parā "out, forth" + tarna- "let go", pres. 3sg ("הוא משלח הלאה").
+> הוא משלח הלאה אדם כְּנַקּוּשִׁי,
+- **פירוק:** `nakkuššaḫiti` – nakkušši- (Hurr.) + abstract -aḫi-: "being a nakkušši", dat.-loc. ("כנקושי"); `UN-an` – UN "person", acc. sg. c. ("אדם"); `parā … tarnai` – parā "out, forth" + tarna- "let go", pres. 3sg ("הוא משלח הלאה").
 
 ### 132
 `mān=ši ZI=ŠU=ma`
@@ -889,7 +890,7 @@
 ### 141
 `nu PĀNI KÁ.GAL ZAG-az šiḫilliyaš widār IŠTU GAL artari`
 > ולפני השער, מימין, עומדים מי הטוהר בכוס,
-- **פירוק:** `PĀNI KÁ.GAL` – PĀNU (Akk.) "before" + KÁ.GAL "gate" ("ולפני השער"); `ZAG-az` – ZAG "right", abl. "on the right" ("מימין"); `šiḫilliyaš widār` – šeḫelli- (Hurr.) "purity", gen. sg. + wātar "water", nom.-acc. pl. n. ("מי הטוהר"); `IŠTU GAL` – IŠTU (Akk.) "from, with" + GAL "great" ("בכוס"); `artari` – ar- "stand", pres. 3sg mp. ("עומדים").
+- **פירוק:** `PĀNI KÁ.GAL` – PĀNU (Akk.) "before" + KÁ.GAL "gate" ("ולפני השער"); `ZAG-az` – ZAG "right", abl. "on the right" ("מימין"); `šiḫilliyaš widār` – šeḫelli- (Hurr.) "purity", gen. sg. + wātar "water", nom.-acc. pl. n. ("מי הטוהר"); `IŠTU GAL` – IŠTU (Akk.) "from, with" + GAL "cup" ("בכוס"); `artari` – ar- "stand", pres. 3sg mp. ("עומדים").
 
 ### 142
 `nu=kan {GIŠ}ŠINIG anda kitari`
@@ -1032,7 +1033,7 @@
 
 ### 166
 `1-edani=a ḫubrušḫi [EGIR-a]n {GIŠ}BANŠUR AD.KID artari`
-> וגם מאחורי חוּבְּרוּשְׁחִי אחד עומד שולחן נצרים.
+> וגם מאחורי חוּבְּרוּשְׁחִי אחד (אחר) עומד שולחן נצרים.
 - **פירוק:** `1-edani=a ḫubrušḫi [EGIR-a]n` – 1 "one", dat.-loc. sg. + =a "and, but" + ḫubrušḫi- (Hurr.), an altar or vessel for fire and offerings, dat.-loc. sg. + EGIR-an "behind" ("וגם מאחורי חוברושחי אחד"); `{GIŠ}BANŠUR AD.KID` – BANŠUR "table" + AD.KID "wickerwork" ("שולחן נצרים"); `artari` – ar- "stand", pres. 3sg mp. ("עומד").
 
 ## § 67 – השולחן הראשון: אל הסערה
@@ -1067,7 +1068,7 @@
 
 ### 172
 `nu=ššan namma ANA 1 {GIŠ}BANŠUR AD.KID katta kiššan ḫandāi`
-> ועוד: אצל שולחן נצרים אחד, למטה, הוא מכין כך:
+> ועוד: אצל שולחן נצרים אחד (אחר), למטה, הוא מכין כך:
 - **פירוק:** `namma` – namma "then, further, again" ("ועוד"); `ANA 1 {GIŠ}BANŠUR AD.KID katta` – ANA (Akk.) "to, for, on" + "1" + BANŠUR "table" + AD.KID "wickerwork" + katta "down" ("אצל שולחן נצרים אחד, למטה"); `kiššan` – kiššan "thus" ("כך"); `ḫandāi` – ḫandai- "prepare, arrange", pres. 3sg ("הוא מכין").
 
 ### 173
@@ -1147,14 +1148,14 @@
 
 ### 186
 `n=ašta ḫantezzi {GIŠ}BANŠUR AD.KID TU7 BA.BA.ZA=kan kuedani UL kitari`
-> ובשולחן הנצרים הראשון, אשר אין מונחת עליו דייסה –
-- **פירוק:** `ḫantezzi {GIŠ}BANŠUR AD.KID` – ḫantezzi- "first", dat.-loc. sg. + BANŠUR "table" + AD.KID "wickerwork" ("ובשולחן הנצרים הראשון"); `TU7 BA.BA.ZA=kan` – TU₇ "stew" + BA.BA.ZA "porridge" + local particle ("דייסה"); `kuedani` – kui- "which", dat.-loc. sg. ("אשר"); `UL` – UL (Akk.) "not" ("אין"); `kitari` – ki- "lie", pres. 3sg mp. ("מונחת").
+> וליד שולחן הנצרים הראשון, אשר אין דייסה מונחת עליו –
+- **פירוק:** `ḫantezzi {GIŠ}BANŠUR AD.KID` – ḫantezzi- "first", dat.-loc. sg. + BANŠUR "table" + AD.KID "wickerwork" ("וליד שולחן הנצרים הראשון"); `TU7 BA.BA.ZA=kan` – TU₇ "stew" + BA.BA.ZA "porridge" + local particle ("דייסה"); `kuedani` – kui- "which", dat.-loc. sg. ("אשר"); `UL` – UL (Akk.) "not" ("אין"); `kitari` – ki- "lie", pres. 3sg mp. ("מונחת").
 
 ### 187
 `nu=za {LÚ}AZU 1 MUŠEN.GAL dāi`
 > הבוחן לוקח לעצמו אווז אחד,
 - **פירוק:** כמו 64.
-- **הערות:** "הבוחן" בלי ו־, כי המשפט סוגר את "ובשולחן … אשר" שלפניו.
+- **הערות:** "הבוחן" בלי ו־, כי המשפט סוגר את "וליד שולחן … אשר" שלפניו.
 
 ### 188
 `n=an=kan ŠA {D}U ŠEŠ-ni itkalziya šipanti`
@@ -1165,8 +1166,8 @@
 
 ### 189
 `{GIŠ}BANŠUR=ma=kan kuedani TU7 BA.BA.ZA kitari`
-> ובשולחן אשר מונחת עליו דייסה –
-- **פירוק:** `{GIŠ}BANŠUR=ma=kan` – BANŠUR "table" + =ma "and, but" + local particle ("ובשולחן"); `kuedani` – kui- "which", dat.-loc. sg. ("אשר"); `TU7 BA.BA.ZA` – TU₇ "stew" + BA.BA.ZA "porridge" ("דייסה"); `kitari` – ki- "lie", pres. 3sg mp. ("מונחת").
+> וליד השולחן אשר דייסה מונחת עליו –
+- **פירוק:** `{GIŠ}BANŠUR=ma=kan` – BANŠUR "table" + =ma "and, but" + local particle ("וליד השולחן"); `kuedani` – kui- "which", dat.-loc. sg. ("אשר"); `TU7 BA.BA.ZA` – TU₇ "stew" + BA.BA.ZA "porridge" ("דייסה"); `kitari` – ki- "lie", pres. 3sg mp. ("מונחת").
 
 ### 190
 `nu=za {LÚ}AZU 1 MUŠEN.GAL dāi`
@@ -1183,7 +1184,7 @@
 
 ### 192
 `nu=za? {GIŠ}KANNUM-it kuiš DUG-iš šiḫilliyaš witenit šuwanza artari`
-> והכַּד אשר עומד על כן־הכַּד מלא במי הטוהר –
+> והכַּד אשר עומד על כַּן־הכד מלא במי הטוהר –
 - **פירוק:** `{GIŠ}KANNUM-it` – KANNU (Akk.) "pot-stand", instr. ("על כן־הכד"); `kuiš` – kui- "which", nom. sg. c. ("אשר"); `DUG-iš` – DUG "jar", nom. sg. c. ("והכד"); `šiḫilliyaš witenit` – šeḫelli- (Hurr.) "purity", gen. sg. + wātar "water", instr. ("במי הטוהר"); `šuwanza` – šuwant- "full", nom. sg. c. ("מלא"); `artari` – ar- "stand", pres. 3sg mp. ("עומד").
 
 ### 193
@@ -1301,7 +1302,7 @@
 ### 213
 `šer=aš=šan gangāti{SAR} dāi`
 > ושָׂם עליו גַּנְגַּתִי,
-- **פירוק:** `šer=aš=šan` – šer "above, on" + =aš(-šan), local particle ("עליו"); `gangāti{SAR}` – gangati-, a plant (SAR), acc. sg. n. ("גנגתי"); `dāi` – dai- "put", pres. 3sg ("ושם").
+- **פירוק:** `šer=aš=šan` – šer "above, on" + =a / =ya "and" (the tablet: še-er-ra-aš-ša-an) + local particle ("עליו"); `gangāti{SAR}` – gangati-, a plant (SAR), acc. sg. n. ("גנגתי"); `dāi` – dai- "put", pres. 3sg ("ושם").
 
 ### 214
 `1 GÍN KÙ.BABBAR=ia dāi`
@@ -1327,9 +1328,10 @@
 
 ### 218
 `nu=tta DINGIR{MEŠ} šāndaš menaḫḫanda gangadāizzi`
-> והוא *מטהר־בגַנְגַּתִי* אותך מול הָאֵלִים הזועמים,
-- **פירוק:** `nu=tta` – nu "and" + =ta "to you", dat. ("אותך"); `DINGIR{MEŠ} šāndaš` – DINGIR "god", pl. + šānt- "angry", dat.-loc. pl. ("האלים הזועמים"); `menaḫḫanda` – menaḫḫanda "facing, opposite" ("מול"); `gangadāizzi` – gangatai- "treat with the gangati-plant", pres. 3sg ("מטהר־בגנגתי").
+> והוא מטפל בך בגַנְגַּתִי מול הָאֵלִים הזועמים,
+- **פירוק:** `nu=tta` – nu "and" + =ta "to you", dat. ("בך"); `DINGIR{MEŠ} šāndaš` – DINGIR "god", pl. + šānt- "angry", dat.-loc. pl. ("האלים הזועמים"); `menaḫḫanda` – menaḫḫanda "facing, opposite" ("מול"); `gangadāizzi` – gangatai- "treat with the gangati-plant", pres. 3sg ("מטפל … בגנגתי").
 - **הערות:** פתאום פונה הלוח אל אדון הטקס ב"אתה", אף שהמשפטים לפניו ואחריו בגוף שלישי; כנראה מילים שנאמרו לו, שנכנסו אל ההוראות.
+- **תרגומים:** HPM: "behandelt/entsühnt". "מטפל בגנגתי" – כמו השם *gangatatti-* בטקס אלת הלילה (NG 11.3, "לטיפול בגנגתי"); הלוח אינו כותב כאן *parkui-* "טהור".
 
 ### 219
 `nu=kan ANA EN.SÍSKUR KÙ.BABBAR iššī anda dāi`

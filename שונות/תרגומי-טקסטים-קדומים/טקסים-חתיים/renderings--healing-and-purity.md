@@ -209,7 +209,7 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | *ḫubrušḫin X-ni šipanti* | `ואת ה־[מספר], כמוהו, הוא מקריב ל־` | AI1 103–116 | |
 | X *katta kiššan ḫandāizzi* | `אצל X, למטה, הוא מכין כך` | AI1 84, 167, 172 | |
 | *udnalliške-* | `*לוחש* (עליו) בחורית` | AI1 137, 151 | HPM "bespricht" |
-| *nakkuššaḫiti … tarna-*; *parā tarna-* | `משלח … לנַקּוּשִׁי`; `משלח הלאה` | AI1 129; 131, 133 | |
+| *nakkuššaḫiti … tarna-*; *parā tarna-* | `משלח … כְּנַקּוּשִׁי`; `משלח הלאה` | AI1 129; 131, 133 | |
 | *arḫa tarna-* in water | `*ממיס*` | AI1 180 | |
 | *šer arḫa laḫuwai-* | `שופך מלמעלה` | AI1 154, 193 | |
 | ZI=ŠU (*ēšzi*) | `(כך) רצונו` | AI1 130, 132 | |
@@ -245,6 +245,9 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | BIBRÛ; *ištanana-*; IM.GÍD.DA | `ריטון`; `הכַּן`; `לוח ארוך` | AI2 7; 55; 73 |
 | *dammeli-* | `לא מעובד` | PN 16, AI1 81–82 (MU 202 has `רענן`; TU 27.1 follows) |
 
+
+### From the review of PN, BI, AI1, AI2 (R2, 2026-12-26)
+- *gangatai-* `טיפל ב־ … בגַנְגַּתִי` (NG 11.3); GADA (ŠA) QĀTI `בד־פשתן של יד` (DG); a Hurrian or title word gets a footnote at its first place, not only a note.
 
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
