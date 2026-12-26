@@ -21,8 +21,8 @@ Round 14 run 4 (2026-12-26). Corpus rules: `../corpus.md`, `../renderings.md` (�
 | I will go | 9–16 | `אל … אלכה!` |
 | The orders | 39–58 | `בעבור X של ספינת־המגור` (then `X שלה`)`, אל Y,` / `שולח N איש;` |
 | Their fulfilment | 59–78 | `כאשר את X …, מן Y,` / `הביאו ל־N,` – the same X and Y |
-| The cargo, told | 157–197 | `… אוגר` (third person, the subject in the second line) / `N, אל בית אנליל;` |
-| The cargo, at the door | 265–305 | `… אני אוגר;` / `N אני, אל בית אנליל! שוער, פתח את הבית!` |
+| The cargo, told | 157–197 | `… מְכַנֵּס` (third person, the subject in the second line) / `N, אל בית אנליל;` |
+| The cargo, at the door | 265–305 | `אני מְכַנֵּס …;` / `N אני, אל בית אנליל! שוער, פתח את הבית!` |
 | The five towns: the offering | 198, 209, 220, 231, 242 (253) | `הקורבן – ראשו ב־X, סופו ב־Y;` |
 | What she brings out | 199, 210, 221, 232, 243 | `את אשר מן הבית אינו יוצא, מן הבית אינו יוצא – מן הבית הוציאה;` |
 | The goddess | 200, 211, 222, 233, 244 | `X – את אשר מן הבית אינו יוצא, מן הבית הוציאה:` |
@@ -38,7 +38,7 @@ Round 14 run 4 (2026-12-26). Corpus rules: `../corpus.md`, `../renderings.md` (�
 
 **Copies.** 163 entries are copies of 50 Sumerian lines (`rep.py` carried 56; the pairs told / at the door were written by hand). The script check finds no difference but brackets and, at 157–196 = 265–305, the person. The two forms *aškud₂-bi* / *-zu* (205, 216 against 227, 238, 249) are kept.
 
-**New renderings.** *gub* of the ear `הציב`; *ĝiš-kin₂* `עץ־הַקִּין`; *kid-bur₂* `מחצלות־הקנים`; the boat's parts: *gi* `הקנים`, *esir* `החמר`, *a-numun₂* `חלפת־המים`, *mi-ri₂-za* `*הקרשים*`, *eme-sig* `*הלוחות*`, *a-da-ma₂* `עצי־הָאַדַמָּה` (opaque), *u₃* `*הסיפון*`, *u₃-suḫ₅* `עצי־הָאוּסוּחַ` (Gudea); *a-u₃-a* `אַ־אוּ־אָה` (opaque; the lemma "musician" is not used); *aškud₂* `*מחסום*` (Enki's Journey 43); *gakkul* `גיגית־התסיסה`; *duḫ* `סובין`; *kun-saĝ* `מדרגות־הכניסה`; *lu₂-ĝiš-e₃* `מוציא־הבריח`, *lu₂-ĝišmud* `איש־הבריח`; *saĝ* … *egir* `ראש … סוף` (198–253, 307–308); *gu₂ šum₂* `נתן צוואר` "submit"; *a-a ugu* `אביו, אשר הוֹלִידוֹ`; *utua₂* `איל־ההרבעה`; *šeg₉* / *šeg₉-bar* `איל־בר` / `יחמור`; *an-edin* `הערבה העליונה`; names `דּוּ־אַשַׁגָּה`, `כּוּגְנוּנָה`, `לַנְגִּי`, `גִּיבִּיל`.
+**New renderings.** *gub* of the ear `הציב`; *ĝiš-kin₂* `עץ־הַקִּין`; *kid-bur₂* `מחצלות־הקנים`; the boat's parts: *gi* `הקנים`, *esir* `החמר`, *a-numun₂* `חַלְפַת־המים`, *mi-ri₂-za* `*הקרשים*`, *eme-sig* `*הלוחות*`, *a-da-ma₂* `עצי־הָאַדַמָּה` (opaque), *u₃* `*הסיפון*`, *u₃-suḫ₅* `עצי־הָאוּסוּחַ` (Gudea); *a-u₃-a* `אַ־אוּ־אָה` (opaque; the lemma "musician" is not used); *aškud₂* `*מחסום*` (Enki's Journey 43); *gakkul* `גיגית־התסיסה`; *duḫ* `סובין`; *kun-saĝ* `מדרגות־הכניסה`; *lu₂-ĝiš-e₃* `מוציא־הבריח`, *lu₂-ĝišmud* `איש־הבריח`; *saĝ* … *egir* `ראש … סוף` (198–253, 307–308); *gu₂ šum₂* `נתן צוואר` "submit"; *a-a ugu* `אביו, אשר הוֹלִידוֹ`; *utua₂* `איל־ההרבעה`; *šeg₉* / *šeg₉-bar* `איל־בר` / `יחמור`; *an-edin* `הערבה העליונה`; names `דּוּ־אַשַׁגָּה`, `כּוּגְנוּנָה`, `לַנְגִּי`, `גִּיבִּיל`.
 
 **Gate bug.** `סלה` (182, 290) is found inside `סלסלה` (*ĝir₃-lam*, the word of the finished texts); licensed in the entries, but `verify --strict` still shows the two lines.
 

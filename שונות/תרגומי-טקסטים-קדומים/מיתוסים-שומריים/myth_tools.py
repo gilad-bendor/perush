@@ -131,6 +131,30 @@ TRAPS_14 = {
     'שרידה': ('Šerida (שֵׁרִידָה; unvocalized "a survivor")', r'še-ri₅-da'),
     'אבלה': ('Ebla (אֶבְּלָה; unvocalized "a mourner")', r'eb₂-la'),
 }
+# Words that the readers of Round 14 heard as other words when bare (the four review-last-reading.md files): vocalize them.
+MISHEARD = {
+    'הנאה': ('"the fair one" (הַנָּאָה / הַנָּאֶה; bare "pleasure")', r'sag₉|sag₁₀'),
+    'העלם': ('*šul* (הָעֶלֶם; bare "he hid it")', r'\bšul\b'),
+    'שפעך': ('*ḫe₂-ĝal₂* (שִׁפְעֲךָ; bare "your flu")', r'ḫe₂-ĝal₂'),
+    'חלפת': ('the marsh grass (חַלְפַת; bare "suit of")', r'ZI&ZI|numun₂'),
+    'הפלה': ('*pe-el-la₂* (הַ־פֵּלָּה; bare "abortion")', r'pe-el-la₂'),
+    'צבר': ('*dub* (צָבַר; bare "a sabra")', r'\bdub|-dub'),
+    'לבנת': ('*šeg₁₂* (לְבֵנַת; bare "white")', r'šeg₁₂'),
+    'לבני': ('*šeg₁₂* (לִבְנֵי / הַלְּבֵנִים; bare "to the sons of")', r'šeg₁₂'),
+    'בלבני': ('*šeg₁₂* (bare "in the white ones of")', r'šeg₁₂'),
+    'התגר': ('*dam-gar₃* (הַתַּגָּר; bare "the challenge")', r'dam-gar₃'),
+    'זמר': ('*nar* (זַמָּר; bare "a song")', r'(^|\s)nar(\s|-|$)'),
+    'צילה': ('*ĝissu* (צִלָּהּ; bare the name Zillah)', r'ĝissu'),
+    'מעצמה': ('*ni₂* (מֵעַצְמָהּ; bare "a power")', r'ni₂'),
+    'מאימה': ('*ni₂* (מֵאֵימָה; bare "from her mother")', r'ni₂'),
+    'המשלים': ('*šu … du₇* (bare "the proverbs")', r'du₇'),
+    'הכמר': ('the *ka-mar* fish (bare "the priest")', r'ka-mar'),
+    'ביצים': ('*nunuz* (בֵּיצִים; bare "marshes")', r'nunuz'),
+    'סוף': ('reeds (סוּף; bare "end")', r'ĝiš-gi'),
+    'שיגעה': ('*kuš₂* (שֶׁיָּגְעָה; bare "that touched")', r'kuš₂'),
+}
+for _k in KEYS:
+    nw.TRAPS_KEY[_k] = nw.TRAPS_KEY[_k] | MISHEARD
 for _k in KEYS14:
     nw.RESERVED_KEY[_k] = nw.RESERVED_KEY[_k] | RESERVED_14
     nw.TRAPS_KEY[_k] = nw.TRAPS_KEY[_k] | TRAPS_14

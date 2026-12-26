@@ -182,14 +182,14 @@ Drafts of the coordinator, from the finished Sumerian texts; a translator overru
 | *e₂ ĝal₂-lu i₃-du₈ e₂ ĝal₂-lu* | `פתח את הבית, שוער, פתח את הבית!` | the Descent 76 |
 | *e₂-ta nam-ta-ab-e₃* | `מן הבית יצא` in the Keš hymn 1; here the goddess is the agent (*-ke₄*, *-b-*): `מן הבית הוציאה` | corrected after the reviews |
 | *e₂-gal-la zi su₃-ud-ĝal₂* | `בהיכל – חיים ארוכים` | DID1 59 |
-| *igi il₂-la-zu dam tuku-ba-ni-ib* / *šag₄-ge guru₇-zu …* | `כנשיאת עינך – אשה קח!` / `כמלוא כְּרִי לבך – …` | proverbs 1; but *tuku* of a wife is `נשא` since the harmonization of 2026-12-23, so `אשה שְׂאִי` / `שָׂא` here (decided; the proverbs' `קח` is a split for the lead) |
+| *igi il₂-la-zu dam tuku-ba-ni-ib* / *šag₄-ge guru₇-zu …* | `כנשיאת עינך – אשה קח!` / `כמלוא כְּרִי לבך – …` | proverbs 1; but *tuku* of a wife is `נשא` since the harmonization of 2026-12-23, so `הַשִּׂיאִי לי אשה`, `שָׂא` here (decided; the proverbs' `קח` is a split for the lead) |
 | *na ga-de₅ na de₅-ĝu₁₀ ḫe₂-dab₅* | `עצה אתן – עצתי תיאחז!` | GEN 182 |
 | *sukkal {d}isimud-ĝu₁₀ mu dug₃ an-na-ĝu₁₀* / *{d}en-ki-ra i₃-gub-be₂-en ud-ul a-ra-zu* | `וזירי, איסימוד, שמי הטוב של השמים!` / `אנקי, עומד אני! תמיד! (מה) התחנון?` | IE H71–72 |
 | *umbin-si-ni mu-dur₇ ba-ra-an-de₆ … ba-an-du₃* | `מציפורנו – טינופת הוציא; ל… …` | the Descent 222 |
 | *er₂ im-ma-an-pad₃ šeₓ-šeₓ i₃-ĝa₂-ĝa₂* | `דמעות מצא, *יבבות* הוא שָׂם` | GEN 167 |
 
 ### 8.3 Words
-- **Garden and field:** *sar* `ערוגה`, *mu₂-sar* `גן הירק` (gated), *nisig* `ירק`, *ga-raš* `כרשה`, *ĝešnimbar* `דקל` / `תמר` (grep: decide one), *uga* `עורב` (gated), *lag* `רגב`, *asal₂* `צפצפה`, *ĝissu* `צל`, *ĝiš-an-dul₃* `סכך־עץ`, *an-bar₇* `צהריים`, *an-usan* `ערב`, *pu₂* `באר`, *pu₂-kiri₆* `פרדס`, *kur* `ההר`, *kur-kur* `הארצות`, *šag₄ kur-kur-ra* `קרב הארצות`.
+- **Garden and field:** *sar* `ערוגה`, *mu₂-sar* `גן הירק` (gated), *nisig* `ירק`, *ga-raš* `כרשה`, *ĝešnimbar* `דקל` / `תמר` (grep: decide one), *uga* `עורב` (gated), *lag* `רגב`, *asal₂* `צפצפה`, *ĝissu* `צל`, *ĝiš-an-dul₃* `עץ סוכך`, *an-bar₇* `צהריים`, *an-usan* `ערב`, *pu₂* `באר`, *pu₂-kiri₆* `פרדס`, *kur* `ההר`, *kur-kur* `הארצות`, *šag₄ kur-kur-ra* `קרב הארצות`.
 - **Marsh:** *ĝiš-gi* `סבך הקנים`, *ambar* `ביצה`, *sug* `אגם`, *gi* `קנה`, *gi sumun* `קנה ישן`, *gi ḫenbur* `נצר קנה`, *gi-zi* `קני־גִּיזִי`, *u₂-lal₃* `צמח־הדבש`, *id₂* `נהר`, *pa₅* `תעלה`; other reed names: a transparent one translated, an opaque one transcribed `קנה־X`, one table in the project.
 - **Creatures:** *ku₆* `דג`; the fish `דג־X` (`דג־הסוחור`, `דג־האשתוב`, *agargara* `דגיגים`), a table; *mušen* `ציפור`, *igira₂* `אנפה` (feminine), *niĝ₂-bun₂-na* `צב`, *nunuz* `ביצה` (plural vocalized where `ביצים` could be marshes: `בֵּיצִים`), *gud₃* `קן`, *amar* `גוזל` / `עגל`, *ab₂* `פרה`, *u₈* `רחל`, *udu* `כבש`, *sila₄* `טלה`, *ud₅* `עז`, *maš₂* `גדי`, *šeg₉* `איל־בר`, *muš* `נחש`, *šaḫ₂* `חזיר`, *ur* `כלב`.
 - **Boat and cargo:** *ma₂* `ספינה`, *ma₂-gur₈* `ספינת־המָּגוּר` (after EJ, KH), *esir* `חֵמָר`, *erin* `ארז`, *kar* `רציף`, *nidba* `קורבן`, *zid₂* `קמח`, *i₃-nun* `חמאה`, *lal₃* `דבש`, *ĝeštin* `יין`, *kaš* `שֵׁכָר`, *gug₂* `עוגה`, *še gu-nu* `השעורה המנומרת`, *a-eštub* `מי־האשתוב`, *silim* said to someone `שלום`, *lu₂-tur* `ילד`.
@@ -199,3 +199,11 @@ Drafts of the coordinator, from the finished Sumerian texts; a translator overru
 
 ### 8.4 Reserved (checked: `RESERVED_14`, `TRAPS_14`)
 Never in a line of the five texts: `אנס` (the Sumerian verb is the plain one: the wrong is in the scene, and the note says so); the hiding words of Gen 3:8, 4:14 (roots סתר, חבא); `מגפה`, `נגף` (Exod 7); `בשר נא` (Exod 12:9); `שוחד` (Exod 23:8); `אמורי`. Gated: `קבר`, `קבורה` (*ki … tum₂*, *ki-maḫ*), `עורב` (*uga*). In the notes these words are free.
+
+### 8.5 After the translator, the two reviewers, ETCSL's English and the last reader (2026-12-26)
+Binding for later Sumerian tales; the tables of fixed strings stand in the `project.md` of each text ("Proposals"), the shared table of reeds, fish and birds in `7-סיפורי-הביצה/project.md`.
+- *kur-ra … ed₃* / *il₂* (SKT) `אל ההר עלתה` / `התרוממה` (the Descent has the same words for `אל הארץ ירדה`); *nu-gig* `הנוגיג`; *dungu u₅* `על ענן רכב`; *igi kar₂* `בחן`; *zu₂ gaz* `כתש בשיניים`; *sig₁₀* "make good" `*פיצה*`, *aĝ₂* `מדד`; *zag … nu-zu* `את קצהו לא ידע`.
+- *geme₂* `אמה`; *tuku* of marriage `נשא` (a man), `נישאה` (a woman); *niĝ₂-mussa* `שי־כלולות`; *niĝ₂-ba* `מנה`; *men* `עטרה`, *aga* `כתר`; *ad₆* `פגר`; *an-zil gu₇* `אוכל תועבה`.
+- *e₂-ta nu-e₃ … nam-ta-ab-e₃* `את אשר מן הבית אינו יוצא, מן הבית הוציאה` (the goddesses of NSJ); *silim-ma ḫe₂-me-en* `שלום`; *mi₂ zid … e* `בחיבה נאמנה … אמר` (Lugal-e and Angim keep `בטיפוח נאמן`: a split for the lead).
+- *igira₂* `אנפה`, *niĝ₂-bun₂-na* `צב`, *kiĝ₂-tur* `הַקִּיגְטוּר` (Nanše A 43 and Lugalbanda differ: for the lead), *nunuz* `בֵּיצִים` ★, *ambar* + a town `בְּבִצַּת`; *kadra na-ak-e* `תשורה לא תעשה`; *gu* that grows `פשתה`; *kušu₂* `הַכּוּשׁוּ`.
+- **Misheard words** (the table `MISHEARD` in `myth_tools.py`, for every key): `הַנָּאָה` / `הַנָּאֶה`, `הָעֶלֶם`, `צָבַר`, `זַמָּר`, `לְבֵנַת`, `הַתַּגָּר`, `חַלְפַת`, `שִׁפְעֲךָ`, `צִלָּהּ`, `מֵעַצְמָהּ`, `מֵאֵימָה`; also `אוגר` (a hamster), `מן הביצה` (from the egg), `דברי החברה`, `לך בנה` / `בנה לך`, `במקום שמחת`, `מטעין`. Run over the older myths too: 15 lines vocalized (ENL 38–39, 76–77, 102–103, 128–129; SUD A140; ANG 177; LUG 296, 380, 386, 617, 639, 673).
