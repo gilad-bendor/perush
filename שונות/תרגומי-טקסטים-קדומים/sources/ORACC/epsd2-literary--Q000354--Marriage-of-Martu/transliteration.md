@@ -27,7 +27,7 @@ Line numbers = ETCSL's composite; lines lost in every manuscript are counted in 
 18. maš-e lu₂-ulu₃-gin₇ [ĝiš mu-un]-ra-ra-ne  
 19. ud ne ud ten-na ⸢um⸣-[ma-te]-⸢a⸣-ra  
 20. ki niĝ₂-ba-ka um-⸢ma⸣-[te]-a-ra  
-21. igi {d}EŠ₂besideLILbesideDU|EŠ₂.LIL.DU| niĝ₂-ba na-ni-⸢ĝa₂⸣-ĝa₂  
+21. igi {d}|EŠ₂.LIL.DU| niĝ₂-ba na-ni-⸢ĝa₂⸣-ĝa₂  
 22. niĝ₂-ba lu₂ dam tuku 2-am₃ i₃-ĝa₂-ĝa₂  
 23. niĝ₂-ba lu₂ dumu tuku 3-am₃ i₃-ĝa₂-ĝa₂  
 24. niĝ₂-⟨ba⟩ ĝuruš saĝ-dili 1-am₃ i₃-ĝa₂-ĝa₂  
@@ -42,7 +42,7 @@ Line numbers = ETCSL's composite; lines lost in every manuscript are counted in 
 33. MAŠ dub₃-[sa] ⸢bi₂⸣-dab₅ dirig dub₃-sa-ĝa₂-še₃  
 34. ud ne ud te-en-na um-ma-te-a-⸢ra⸣  
 35. ⸢ki niĝ₂⸣-ba-ka um-ma-⸢te⸣-[a-ra]  
-36. [igi] {[d]}EŠ₂besideLILbesideDU|EŠ₂.LIL.DU| niĝ₂-ba na-⸢ni⸣-[ĝa₂-ĝa₂]  
+36. [igi] {[d]}|EŠ₂.LIL.DU| niĝ₂-ba na-⸢ni⸣-[ĝa₂-ĝa₂]  
 37. [niĝ₂-ba] lu₂ dam tuku 2-am₃ i₃-⸢ĝa₂⸣-[ĝa₂]  
 38. [niĝ₂]-⸢ba⸣ [lu₂ dumu tuku 3-am₃ i₃-ĝa₂-ĝa₂]  
 39. ⸢niĝ₂⸣-⟨ba⟩ ĝuruš saĝ-dili [1-am₃ i₃-ĝa₂]-⸢ĝa₂⸣  
@@ -125,7 +125,7 @@ Line numbers = ETCSL's composite; lines lost in every manuscript are counted in 
 122. [… …] A mi₂ im-ma-[ni-in]-⸢dug₄⸣  
 123. {tug₂}[…] gun₃-a mi₂ im-ma-[ni-in-dug₄]  
 124. geme₂-⸢geme₂⸣ i₃-na-ab{[ki]}-[ke₄-ne]  
-125. {dug}KIN₂besideGIŠ|KIN₂.GIŠ| kug-babbar mi₂ im-ma-ni-[in-dug₄]  
+125. {dug}|KIN₂.GIŠ| kug-babbar mi₂ im-ma-ni-[in-dug₄]  
 126. ud ba-ḫi-a di nu-til-le-[dam]  
 127. a₂-še šu-bi ḫa-lam ulutim₂ {⸢ugu⸣}[ugu₄-bi]  
 128. an-zil gu₇ {d}nanna-[kam] ni₂ nu-[tuku]  

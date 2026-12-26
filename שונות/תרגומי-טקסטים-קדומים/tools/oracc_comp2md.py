@@ -13,13 +13,12 @@ import re
 import sys
 import zipfile
 
-TIDY = [('A-ZIaboveZIbesideLAGAB|ZI&ZI.LAGAB|', 'a-|ZI&ZI.LAGAB|'), ('EŠ₂besideUŠ|EŠ₂.UŠ|', '|EŠ₂.UŠ|'),
-        ('SU₄aboveSU₄', ''), ('300 600', '300 600')]
+# ORACC prints a compound sign twice, by its picture and by its name (`EŠ₂besideUŠ|EŠ₂.UŠ|`): only the name is kept
+PICTURE = re.compile(r'[^\s{}-]*?(?:beside|above)[^|\s]*(?=\|)')
 
 
 def letters(s):
-    for a, b in TIDY:
-        s = s.replace(a, b)
+    s = PICTURE.sub('', s.replace('A-ZIabove', 'a-ZIabove'))
     return s.translate(str.maketrans('ŋŊhH', 'ĝĜḫḪ'))
 
 

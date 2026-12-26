@@ -370,14 +370,14 @@
 - **נוסחים:** P346130: `kunx-bi₂`.
 
 ### A81
-`kun si gam₃ si ku₆ ku-ru-uš-ta DUbesideDU|DU.DU|`
+`kun si gam₃ si ku₆ ku-ru-uš-ta |DU.DU|`
 > זנב – קרן; *כפוף* – קרן; דג … … –
-- **פירוק:** `kun si` – kun "זנב", si "קרן" ("זנב – קרן"); `gam₃ si` – gam "לכפוף"; ORACC: מין דג ("*כפוף* – קרן"); `ku₆` ("דג"); `ku-ru-uš-ta DUbesideDU|DU.DU|` – ORACC: "מפטם" ("… …")
+- **פירוק:** `kun si` – kun "זנב", si "קרן" ("זנב – קרן"); `gam₃ si` – gam "לכפוף"; ORACC: מין דג ("*כפוף* – קרן"); `ku₆` ("דג"); `ku-ru-uš-ta |DU.DU|` – ORACC: "מפטם" ("… …")
 
 ### A82
-`ku₆-ĝu₁₀ ŠEbesideSUḪUR|ŠE.SUḪUR|-gal{ku₆}-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄`
+`ku₆-ĝu₁₀ |ŠE.SUḪUR|-gal{ku₆}-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄`
 > דָּגִי, דג־הָאוּבִּי הגדול שלי אף ייכנס עמך!
-- **פירוק:** `ku₆-ĝu₁₀` ("דגי"); `ŠEbesideSUḪUR|ŠE.SUḪUR|-gal{ku₆}-ĝu₁₀` – הסימן לא נקרא ב־ORACC; CDLI: ubi, מין דג; gal "גדול" ("דג־האובי הגדול שלי"); `ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄` – כמו 69 ("אף ייכנס עמך")
+- **פירוק:** `ku₆-ĝu₁₀` ("דגי"); `|ŠE.SUḪUR|-gal{ku₆}-ĝu₁₀` – הסימן לא נקרא ב־ORACC; CDLI: ubi, מין דג; gal "גדול" ("דג־האובי הגדול שלי"); `ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄` – כמו 69 ("אף ייכנס עמך")
 
 ### A83
 `ku₆ šudu₃-ba dumu er₂ pad₃-da-gin₇`
@@ -386,9 +386,9 @@
 - **נוסחים:** P346130: `nundum-ba` – "אשר בשפתיו".
 
 ### A84
-`ku₆-ĝu₁₀ ŠEbesideSUḪUR|ŠE.SUḪUR|-sig₁₀{ku₆}-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄`
+`ku₆-ĝu₁₀ |ŠE.SUḪUR|-sig₁₀{ku₆}-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄`
 > דָּגִי, דג־הָאוּבִּי־סִיג שלי אף ייכנס עמך!
-- **פירוק:** `ku₆-ĝu₁₀` ("דגי"); `ŠEbesideSUḪUR|ŠE.SUḪUR|-sig₁₀{ku₆}-ĝu₁₀` – כמו 82; sig₁₀ – לא מובן כאן ("דג־האובי־סיג שלי"); `ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄` – כמו 69 ("אף ייכנס עמך")
+- **פירוק:** `ku₆-ĝu₁₀` ("דגי"); `|ŠE.SUḪUR|-sig₁₀{ku₆}-ĝu₁₀` – כמו 82; sig₁₀ – לא מובן כאן ("דג־האובי־סיג שלי"); `ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄` – כמו 69 ("אף ייכנס עמך")
 
 ### A85
 `saĝ-du {ĝiš}al-la zu₂ {ĝiš}ga-rig₂ zu`
@@ -536,9 +536,9 @@
 - **פירוק:** `dumu mar-tu` – העם Martu ("בן מרטו"); `bar-ta` – bar "חוץ" + "מן" ("מן החוץ"); `tum₂-tum₂-mu` – tum₂ "להביא, להוביל" ("מובא")
 
 ### A113
-`ku₆-ĝu₁₀ NUNbesideBAR|NUN.BAR|-gid₂{ku₆} ḫe₂-en-ga-⟨mu⟩-e-da-an-ku₄-⟨ku₄⟩`
+`ku₆-ĝu₁₀ |NUN.BAR|-gid₂{ku₆} ḫe₂-en-ga-⟨mu⟩-e-da-an-ku₄-⟨ku₄⟩`
 > דָּגִי, דג־הַנּוּנְבַּר הארוך אף ייכנס עמך!
-- **פירוק:** `ku₆-ĝu₁₀` ("דגי"); `NUNbesideBAR|NUN.BAR|-gid₂{ku₆}` – nun-bar, מין דג; gid₂ "ארוך" ("דג־הנונבר הארוך"); `ḫe₂-en-ga-⟨mu⟩-e-da-an-ku₄-⟨ku₄⟩` – כמו 69 ("אף ייכנס עמך")
+- **פירוק:** `ku₆-ĝu₁₀` ("דגי"); `|NUN.BAR|-gid₂{ku₆}` – nun-bar, מין דג; gid₂ "ארוך" ("דג־הנונבר הארוך"); `ḫe₂-en-ga-⟨mu⟩-e-da-an-ku₄-⟨ku₄⟩` – כמו 69 ("אף ייכנס עמך")
 - **נוסחים:** P346130: `nun-bar-ḫuš` – "הַנּוּנְבַּר הנורא".
 
 ### A114
@@ -570,14 +570,14 @@
 ## ב 1–7: עוד דגים
 
 ### B1
-`[…] DUbesideDU|DU.DU| ama pe-en-du […]`
+`[…] |DU.DU| ama pe-en-du […]`
 > […] … אֵם, כתם […]
-- **פירוק:** `DUbesideDU|DU.DU|` – לא נקרא ("…"); `ama` – "אם" ("אם"); `pe-en-du` – pendu "כתם" ("כתם")
+- **פירוק:** `|DU.DU|` – לא נקרא ("…"); `ama` – "אם" ("אם"); `pe-en-du` – pendu "כתם" ("כתם")
 
 ### B2
-`[ku₆]-ĝu₁₀ GIR₂besideU₂|GIR₂.U₂|{ku₆}-ĝu₁₀ ḫe₂-⟨en⟩-ga-mu-e-da-an-ku₄-⟨ku₄⟩`
+`[ku₆]-ĝu₁₀ |GIR₂.U₂|{ku₆}-ĝu₁₀ ḫe₂-⟨en⟩-ga-mu-e-da-an-ku₄-⟨ku₄⟩`
 > [דָּגִי], דג־… שלי אף ייכנס עמך!
-- **פירוק:** `ku₆-ĝu₁₀` ("דגי"); `GIR₂besideU₂|GIR₂.U₂|{ku₆}-ĝu₁₀` – מין דג; השם לא נקרא ("דג־… שלי"); `ḫe₂-⟨en⟩-ga-mu-e-da-an-ku₄-⟨ku₄⟩` – כמו 69 ("אף ייכנס עמך")
+- **פירוק:** `ku₆-ĝu₁₀` ("דגי"); `|GIR₂.U₂|{ku₆}-ĝu₁₀` – מין דג; השם לא נקרא ("דג־… שלי"); `ḫe₂-⟨en⟩-ga-mu-e-da-an-ku₄-⟨ku₄⟩` – כמו 69 ("אף ייכנס עמך")
 
 ### B3
 `tur-tur a bar-ra tum₂-tum₂-mu`

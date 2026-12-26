@@ -77,10 +77,10 @@ Line numbers = ETCSL's composite; lines lost in every manuscript are counted in 
 78. {ĝiš}gi-muš gig₂ a-šag₄-ga ri-a  
 79. šaḫ₂ ama gan gu₂ id₂-da-ka niĝ₂-silaĝ-ĝa₂ kar-kar-re  
 80. ku₆-ĝu₁₀ gu₂-bi₂{ku₆}-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄  
-81. kun si gam₃ si ku₆ ku-ru-uš-ta DUbesideDU|DU.DU|  
-82. ku₆-ĝu₁₀ ŠEbesideSUḪUR|ŠE.SUḪUR|-gal{ku₆}-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄  
+81. kun si gam₃ si ku₆ ku-ru-uš-ta |DU.DU|  
+82. ku₆-ĝu₁₀ |ŠE.SUḪUR|-gal{ku₆}-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄  
 83. ku₆ šudu₃-ba dumu er₂ pad₃-da-gin₇  
-84. ku₆-ĝu₁₀ ŠEbesideSUḪUR|ŠE.SUḪUR|-sig₁₀{ku₆}-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄  
+84. ku₆-ĝu₁₀ |ŠE.SUḪUR|-sig₁₀{ku₆}-ĝu₁₀ ḫe₂-en-ga-mu-e-da-an-ku₄-ku₄  
 85. saĝ-du {ĝiš}al-la zu₂ {ĝiš}ga-rig₂ zu  
 86. ĝiri₃-pad-ra₂-bi {ĝiš}u₃-suḫ₅ an-na  
 87. mu-tun₃-na-bi {kuš}ummud {d}dumu-zid-da  
@@ -109,7 +109,7 @@ Line numbers = ETCSL's composite; lines lost in every manuscript are counted in 
 110. dumu dam-gar₃-ra NI GA IM A-ĝu₁₀  
 111. ku₆-ĝu₁₀ ka-mar{ku₆}-ĝu₁₀ ḫe₂-en-ga-⟨mu⟩-e-da-an-ku₄-⟨ku₄⟩  
 112. dumu mar-tu bar-ta tum₂-tum₂-mu  
-113. ku₆-ĝu₁₀ NUNbesideBAR|NUN.BAR|-gid₂{ku₆} ḫe₂-en-ga-⟨mu⟩-e-da-an-ku₄-⟨ku₄⟩  
+113. ku₆-ĝu₁₀ |NUN.BAR|-gid₂{ku₆} ḫe₂-en-ga-⟨mu⟩-e-da-an-ku₄-⟨ku₄⟩  
 114. ku₆ u₂-gu₇ nu-gu₇-a a pu₂ ⸢KA⸣ […]  
 115. ku₆-ĝu₁₀ a-zag-gur₁₁{ku₆}-ĝu₁₀ ḫe₂-en-ga-⟨mu⟩-e-da-an-ku₄-⟨ku₄⟩  
 116. kuš dugud gar₃-ru šu X […]  
@@ -119,8 +119,8 @@ Line numbers = ETCSL's composite; lines lost in every manuscript are counted in 
 
 ## Segment B
 
-1. […] DUbesideDU|DU.DU| ama pe-en-du […]  
-2. [ku₆]-ĝu₁₀ GIR₂besideU₂|GIR₂.U₂|{ku₆}-ĝu₁₀ ḫe₂-⟨en⟩-ga-mu-e-da-an-ku₄-⟨ku₄⟩  
+1. […] |DU.DU| ama pe-en-du […]  
+2. [ku₆]-ĝu₁₀ |GIR₂.U₂|{ku₆}-ĝu₁₀ ḫe₂-⟨en⟩-ga-mu-e-da-an-ku₄-⟨ku₄⟩  
 3. tur-tur a bar-ra tum₂-tum₂-mu  
 4. ku₆-ĝu₁₀ sal-sal{ku₆}-ĝu₁₀ ḫe₂-⟨en⟩-ga-mu-e-da-an-ku₄-⟨ku₄⟩  
 5. igi muš ka peš₂ AD peš₁₀-peš₁₀ ḪAR-ra  
