@@ -455,7 +455,7 @@ shoulder and a ram standing at the head of the gods.
 - **sḏr `שכב`** (the snake "lie down") beside UN3's nk `שכב עם` – two Egyptian lemmas in one Hebrew root (the gate
   licenses both); AM rendered sḏr `ישן`.
 - **The "foreign" lines** (232.1–232.2, 235.1, 236.1, the names of 238): transliterated with `?`; where the TLA gives a
-  lemma (mtj "vessel", hʾ "court", šs "rope") 232.1 follows it (`*עורק*?`), 236.1 does not translate hʾ (a sentence
+  lemma (mtj "vessel", hʾ "court", šs "rope") 232.1 follows it (`*גיד*?`), 236.1 does not translate hʾ (a sentence
   that does not read as Egyptian). A future check against Steiner 2011 may change this.
 - **sṯ** `ריח` (TB, here) vs MK E134 `בושם` for the same lemma, and bdd `בושם` here: the lead may unify. **[2026-11-15 harmonization: MK / MR E134 moved to `הריח`]**
 - **ḫm** with the root נכר (`התנכר` / `הכיר`), not a separate verb: acceptable?

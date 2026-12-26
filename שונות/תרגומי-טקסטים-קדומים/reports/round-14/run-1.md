@@ -43,14 +43,14 @@ With the verses: the project's `project.md` and `parallels-index.md`.
 - **The heart speaks.** Wherever the physician lays his fingers "it is the heart that he examines", since its vessels go to every limb and it speaks in them. A slack heart is one that does not speak.
 - **A book that explains books.** After the vessels, the treatise quotes words, probably from other cases, and explains them one by one; five times it sets another reading beside the first and does not choose.
 - **What the fingers find, and a fixed sentence for it:** "a pain that I will treat", "a pain that I will fight", "do nothing against it". In one case the command "do not go near him!" is turned round, in the same words, once the remedy has worked.
-- **Drug and word in one hand.** "Strong is the magic because of the drug, and the reverse." Most incantations are said over a drug. One threatens that no cult will be performed until the sickness has gone; another addresses a cold as "son of a cold, who breaks the bones".
+- **Drug and word in one hand.** "Strong is the magic because of the drug, and the reverse." About half of the incantations are said over a drug. One threatens that no cult will be performed until the sickness has gone; another addresses a cold as "son of a cold, who breaks the bones".
 - **A mother and a burning child.** Horus burns in the desert, there is no water, and Isis answers that the flood is between her thighs. The words are said over the milk of a woman who has borne a boy.
 - **The papyrus's own judgement:** "do it, and you will see!", "a true remedy", and "good" in the margin.
 
 **The Bible** (shared motifs; one word is the same)
 - `כַּפְתּוֹר` (Amos 9:7): a plant is compared with "the bean of Kaphtor".
 - The mother, the child and no water (Gen 21:15); the woman whose way of women has ceased (Gen 18:11); breath entering by the head (Gen 2:7): each differs in the details.
-- The heart that leaves its place (Job 37:1), is hot (Ps 39:4), is dry beside a man who does not eat (Ps 102:5); the falling pillar in a storm (Job 26:11); death that enters and roams (Jer 9:20).
+- The heart that leaves its place (Job 37:1), is hot (Ps 39:4), is dry beside a man who eats little (Ps 102:5); the falling pillar in a storm (Job 26:11); death that enters and roams (Jer 9:20).
 
 ## Decisions taken (minor; `renderings.md` §19)
 - **Names:** a precedent of the corpus first; then a Hebrew name where the edition identifies the drug without a question mark; a compound that is understood is translated even when it has been identified (`פרי־שיער`, for SAE juniper berries); the rest is transcribed.
@@ -85,3 +85,6 @@ None that must be answered. The user may overrule two choices of taste: the lite
 | a tree name, *jmꜣ* | `עץ־אִיאָם` | `עץ־אִימָא` in the Book of the Dead of Nu (151.2) | `עץ־אִיאָם` ("mother's tree") |
 | *tꜣwr* reeds | `קנה־תֶּוֶר` | `הקנים` in the Man and his Ba (92) | keep by context |
 | *bꜣq* | `שמן־בָּאק` | `עצי־השמן` for the tree (guidelines §6.7) | keep |
+
+## Corrected after the report (the finalization, batch E, 2026-12-26)
+Two sentences of the key findings said more than the lines: "most incantations" is about half, and the man beside the dry heart "eats little", not "does not eat". Three lines, one table row among them, and five introductions were corrected (`harmonization-batch-E.md`).

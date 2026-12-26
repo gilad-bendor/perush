@@ -75,7 +75,7 @@ Nefersekheru, Thotemhab, Tjanefer, Panniut, Piay, Amenemhet, 89 lines, drafted 2
 - `תקיץ בשלום` (rs.ṯ m-ḥtp: S1, K2); `יקראו לך` (njs.tw=k: H13, K2; with a named caller `תִּיקָּרֵא`, L3-4); `יזכרו אותך` (sḫꜣ.tw=k: HR1 J8, S13, L3); `יענה לך אָתוּם` (H2, I8); `עם בוקר` (HR1 B4, I6, K6); `אמיתי־קול תהיה` (H9, L2).
 
 ### Proposals
-- wḥm + infinitive "do again" `חזר ל־`; ḫꜣꜥ `עזב`; wšb `ענה`; ꜥš / njs both `קרא`; spr.t `עתירה`; ḏm `הגה` (a name); fqꜣ `שכר`; ẖr.t `חלק`; bjꜣ "firmament" `כיפת־השמים`; mt `עורק`, ḏ.t `גווייה`, ꜥ.t `איבר`; sḫni̯ `שכן`; gḥ `תשישות`; r-tr.wj `בשתי־העתות`.
+- wḥm + infinitive "do again" `חזר ל־`; ḫꜣꜥ `עזב`; wšb `ענה`; ꜥš / njs both `קרא`; spr.t `עתירה`; ḏm `הגה` (a name); fqꜣ `שכר`; ẖr.t `חלק`; bjꜣ "firmament" `כיפת־השמים`; mt `גיד`, ḏ.t `גווייה`, ꜥ.t `איבר`; sḫni̯ `שכן`; gḥ `תשישות`; r-tr.wj `בשתי־העתות`.
 - wḥm-ꜥnḫ (the frog) `השב־לחיות`: the same string as the epithet of §17.4; Mꜣ-ḥḏ `הראם־הלבן`; Mnṯw `מוֹנְתוּ`; Ḥzꜣ.t `חֶסָאת`; Pqr `פֶּקֶר`; Nšm.t `נֶשְׁמֶת`; Mr.t `מֶרֶת`; ṯꜣs `מימרה` (sḏd.w `אמרה`).
 
 ### Key findings

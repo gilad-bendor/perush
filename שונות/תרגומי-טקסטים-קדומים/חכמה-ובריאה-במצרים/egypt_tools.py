@@ -2005,7 +2005,8 @@ def build(keys=None):
         build_project(proj, ks)
         p = os.path.join(HERE, proj, "translation.rtl.md")
         comb = [l for l in open(p, encoding="utf-8").read().split("\n") if re.match(r"^\*\*[^*]+\*\* ", l)]
-        srcl = []
+        head = os.path.join(HERE, proj, "translation--head.rtl.md")   # its bold paragraphs look like numbered lines
+        srcl = [l for l in open(head, encoding="utf-8").read().split("\n") if re.match(r"^\*\*[^*]+\*\* ", l)] if os.path.exists(head) else []
         for k in ks:
             srcl += [re.sub(r"\[\^([^\]]+)\]", lambda m, k=k: f"[^{k}-{m.group(1)}]", l)
                      for l in open(translation_path(k), encoding="utf-8").read().split("\n") if re.match(r"^\*\*[^*]+\*\* ", l)]
