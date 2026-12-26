@@ -39,3 +39,6 @@
 - `<project>/proposals-<KEY>.md` (English): strings and words you fixed (Luwian → Hebrew, §§), rows of `renderings.md` you changed and why, gate or tool bugs, cruxes, parses you corrected.
 - `<project>/translation--intro-<KEY>.rtl.md`: `# ` title and a short Hebrew introduction (what the stone is, who speaks, how to read the marks; the edition: eDiAna, after Hawkins 2000).
 - Report in under 250 words.
+
+## 5. After KT and CN (translator 1, reviewer 1)
+`renderings.md` §9 binds you, and its last paragraph overrides the rest. Your model of the voice is now `1-אזתיודה-ומלך-אדנה/annotated-KT.rtl.md`. The slips to avoid: a `ו־` for the bare opener *-wa* / *a-*; `וגם` for one *-ha*; one lemma in two Hebrew words; a wish that sounds like a prediction; notes and headings that claim more than the lines.

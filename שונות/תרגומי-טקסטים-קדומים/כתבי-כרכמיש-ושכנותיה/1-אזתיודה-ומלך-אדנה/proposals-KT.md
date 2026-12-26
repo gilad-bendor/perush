@@ -1,5 +1,7 @@
 # Proposals from KT (Karatepe 1), Round 15 run 1
 
+**Superseded where they differ by `review-KT.md` and `../renderings.md` §9 (2026-12-26).**
+
 ## Strings fixed (Luwian → Hebrew, §§)
 | Luwian | Hebrew | §§ |
 |---|---|---|

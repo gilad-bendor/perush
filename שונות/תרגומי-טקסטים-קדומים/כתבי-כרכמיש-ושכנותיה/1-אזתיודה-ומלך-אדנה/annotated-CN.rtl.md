@@ -8,7 +8,7 @@
 `[EGO-mi] wa/i+ra/i-i-[ka-sá x-x-x-x(-x) (“INFANS”)ni-]mu-wa/i-za-sa [mu-ka]-sa-sa ¦INFANS.NEPOS-si-sà ¦hi-ia-wa/i[-ni]-sá[(URBS)] ¦REX-ti-sa ¦(DEUS)TONIT[RUS]-hu-t[a-sa SERVUS-la/i-sa]`
 > [אני] וַרִיקָה, […] בן […], נכד [מוּקְסָה], מלך אַחִיַּוָה, [עבד] תַּרְחוּנְט.
 - **פירוק:** `[EGO-mi]` – ? ("אני"); `wa/i+ra/i-i-[ka-sá` – Warika-, נושא יחיד ("וריקה"); `x-x-x-x(-x)` – ? (–); `(“INFANS”)ni-]mu-wa/i-za-sa` – nimuwizza-, נושא יחיד ("בן"); `[mu-ka]-sa-sa` – Muksa-, קניין ("מוקסה"); `¦INFANS.NEPOS-si-sà` – hams(i)-, נושא יחיד ("נכד"); `¦hi-ia-wa/i[-ni]-sá[(URBS)]` – Ahhiyawan(ni)-, נושא יחיד ("אחיוה"); `¦REX-ti-sa` – hantawatt(i)-, נושא יחיד ("מלך"); `¦(DEUS)TONIT[RUS]-hu-t[a-sa` – Tarhunt-, קניין יחיד ("תרחונט"); `SERVUS-la/i-sa]` – ? ("עבד").
-- **הערת שוליים:** "אחיוה" היא הקריאה של eDiAna, המפרש "קוה" (Que). מוקסה הוא אבי בית המלוכה הנזכר גם בכתובת קרטפה.
+- **הערת שוליים:** "אחיוה" היא הקריאה של eDiAna, המפרש "קוה" (Que). "בית מוקסה" נזכר גם בכתובת קרטפה (§§ 20, 54). "נכד" יכול להיות גם צאצא רחוק יותר.
 - **הערות:** [היתר שער: עבד] המלה משוחזרת מן הסימן SERVUS, כמו בפתיחת קרטפה.
 
 ### 2

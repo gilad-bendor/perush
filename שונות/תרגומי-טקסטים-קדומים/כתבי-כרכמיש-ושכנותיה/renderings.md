@@ -210,7 +210,7 @@ h `ח`; s `ס` (Luwian *s*, not Assyrian *š*); z `ז`; t `ת`; d `ד`; k `ק`; 
 | *salhant-* | `גדולה` | `ירושה`, `מלוכה` | "greatness (?)": the power handed down; mark nothing, note at KA 3 |
 | *walliya-* … *atri-* | the translator fixes one string for KC 3–5 (`את *נפשו* … רומם`) | | *atri-* `דמות`-like "person, self": `דמות` is reserved |
 | *uranu(wa)-* | `גידל` | | *ura-* `גדול` |
-| *usnu(wa)-* | `בירך` (gated) | | KT 14 "I did good to the house": by sense |
+| *usnu(wa)-* | `בירך` (gated) | | KT 14 too |
 | *landra-*; *irh(i)-*; *walilid-* | `הרחיב`; `גבול`; `תחום` | | ↔ Exod 34:24 |
 | *hattall(a)i-*; *marnu(wa)-*; *tannattahh-*; *zahh-* | `הכניע`; `השמיד`; `החריב`; `תקף` | `הכה` (allowed, not needed) | |
 | *harnissa-*; *hilana-*; *haristan(i)-*; *kuttassar(i)-* | `מבצר`; `שער`; `עלייה`; `לוח קיר` | | "upper floor"; orthostats |
@@ -308,8 +308,10 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | F20 | `sannidi` | `יכסה` | covers the orthostats' place: `*יכסה*` |
 
 ## 9. Merged from translator 1 (KT, CN; 2026-12-26; accepted by the coordinator as drafts, before the review; the full tables: `1-…/proposals-KT.md`, `proposals-CN.md`)
-*ammiyanz halliyanz* `בימיי`; *zin ibami tawiyan* `מִזֶּה לעבר המערב` / *kistami* `ומִזֶּה לעבר המזרח`; *kwiba* `אכן`; *-ba* after a pronoun `ואילו`; *zanta usa-* `הוריד`; X *azzuwi sarranta izzi-* `סוס על סוס עשיתי`; *hantil(i)-* `ראשון`; *tanima sannawiya* `כל הטובות`; *wariyamalla* `בנחת`; *habad(i)-* `ארץ־נהר`; *taskwar(i)-* `ארץ` (as *wattani-*); *hassu-* `צאצאים`; *alunazza-* `חמד`; *attuwalastarr(i)-* `רוע`, *haniyatta-* `רשעה`; *anta tubi-* `חרת בו`; *i(ya)di-* `הסיר`, of the name and of the gods' punishment; medial *izziyaru* "become" `יהיה`; *kwari* in the closing `כל עוד`.
+*ammiyanz halliyanz* `בימיי`; *zin ibami tawiyan* `מִזֶּה לעבר המערב` / *kistami* `ומִזֶּה לעבר המזרח`; *kwiba* `אכן`; *-ba* after a pronoun `ואילו`; *zanta usa-* `הוריד`; X *azzuwi sarranta izzi-* `סוס על סוס עשיתי`; *hantil(i)-* `ראשון`; *tanima sannawiya* `כל הטובות`; *wariyamalla* `בנחת`; *habad(i)-* `ארץ־נהר`; *taskwar(i)-* `ארץ` (as *wattani-*); *hassu-* `צאצאים`; *alunazza-* `חמד`; *attuwalastarr(i)-* `רוע`, *haniyatta-* `רשעה`, pl. `רשעויות`; *anta tubi-* `חרת בו`; *i(ya)di-* `הסיר`, of the name and of the gods' punishment; medial *izziyaru* "become" `יהיה`; *kwari* in the closing `כל עוד`.
 **Bare names take the table's letters** (one vav: `אזתיודה`, `אחיוה`).
+
+**Ruled by reviewer 1 (accepted; it overrides the above and §1, §4):** *-wa* and *a-* never give a `ו־`; one *-ha* is `ו־` or `גם`, never `וגם`; *usnu(wa)-* is `בירך` in KT 14 too; *ta-* `עמד`, *as-* + *appan* `היה מאחור`; a wish with *kwiba* is `אכן יְהִי`; "my name" `שמי`; `מחק` only for *walla-* (*i(ya)di-* `הסיר`), in headings and introductions too; the land Ahhiyawa ↔ `מִקְוֵה` is [equivalent], and hedged.
 
 ## 10. Self-test
 | Line | Expect | Hebrew |
