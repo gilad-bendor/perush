@@ -7,7 +7,7 @@ Started by the Round 13 session. Plan: `translation-program.md`, "Round 14". The
 |---|---|---|---|---|---|
 | 1 (EG7) | papyrus Ebers, whole | `session_01UnH1L1hPrUwJ2nFmu7qukP` | `translation-round-14-run-1` | 2026-12-25 15:04 UTC | **done** 2026-12-25 19:11 UTC (papyrus Ebers whole, Eb 1–877 with the glosses and the calendar: 3,413 entries, 2,624 of them composed from reviewed tables; every line and table row reviewed from a blind reading, then two last readers of the Hebrew; report `run-1.md`, commit b52defca); archived |
 | 2 (NO1) | the Poetic Edda, the mythological poems | | | | **waits for the user's approval** |
-| 3 (HI5) | the Hittite oaths and instructions | | `translation-round-14-run-3` | | third |
+| 3 (HI5) | the Hittite oaths and instructions | `session_01UnH1L46feHKGxQ8j6Ybsw6` | `translation-round-14-run-3` | 2026-12-25 21:53 UTC | running |
 | 4 (SU7) | Sumerian myths II | | `translation-round-14-run-4` | | fourth |
 | 5 (AK7) | Bīt mēseri, Marduk's Address to the Demons, the akītu ritual | `session_01UnH1L1buxcNwyyNW2Cn7Yh` | `translation-round-14-run-5` | 2026-12-25 19:12 UTC | **done** 2026-12-25 21:52 UTC (882 lines: Bīt mēseri 297, in our own composite, since eBL has withdrawn its edition; Marduk's Address 245; the akītu 340; every line reviewed from a blind reading – 97 changed – and a last reader of the Hebrew, 51; report `run-5.md`, commit 98698ff1); archived |
 | 6 (AK8) | the omens | | | | **waits for the user's approval** |
@@ -24,3 +24,4 @@ Started by the Round 13 session. Plan: `translation-program.md`, "Round 14". The
 - 2026-12-25 19:12 UTC: verified here after run 1's merge: `verify_all.sh`: only the four known eBL failures; quotes in the Egyptian corpus and the guidelines 0 problems. Run 1 archived, run 5 launched (one agent). Next: run 3, then run 4.
 - 2026-12-25 21:52 UTC: run 5 done; no question that blocks (one matter of taste: `אדוני, אדוני, נוּחַ!`). **eBL's edition of Bīt mēseri, 727 lines at the survey of 2026-11-02, is gone** (404); the run built 297 lines from 40 tablets that eBL still shows. For the finalization: a reader for the last reader's 51 lines and 48 footnotes and for nine vocalized lines of project 2; ten splits. Next: run 3, then run 4.
 - **A lesson for the coming rounds:** a planned base can disappear. When a round starts, save the bases of its waiting runs too.
+- 2026-12-25 21:53 UTC: run 5 archived, run 3 launched (one agent). The bases of run 6 (AK8) are still on eBL: `D/2/6` with 33 chapters, `D/1/4` with EAE 55–57.
