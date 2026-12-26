@@ -17,7 +17,7 @@ Corpus: `הסיודוס/`.
 - Reader: the last reader's 144 lines (`הסיודוס/review-last-reading--hymns.md`, "Changed labels"), HR 157, the eleven vocalized lines of TH, WD, SH; the 13 footnotes; the introductions, headings and key findings of projects 4–8, these first. The פירוק outside Demeter is automatic: where a line you read has a wrong case or gender there, mend it.
 - Splits, the lead's leanings: ἄγε / ἄγετε `אבל הָבָה` in the Shield too, if its lines bear it; μῆνις one word, `חרון` (SH 21); ἔπεα πτερόεντα plene `במילים מכונפות` everywhere; διαμπερές by sense (TH 402: read the line). ὕμνος, χλωρός, μινύθω, νηός: keep.
 
-## State (2026-12-26, 10:45 UTC)
+## State (2026-12-26, 10:34 UTC)
 Batches G and H are done, accepted and committed (`harmonization-batch-G.md`, `-H.md`). Left, after runs 1, 2 and 4: their batches; a new reader for H's 44 split lines and for G's lines beside the list; then the round's texts:
 - guidelines §6.7, one harmonization row: Greek ἄγε `אבל הָבָה`, μῆνις `חרון`, ἔπεα πτερόεντα `במילים מכונפות`, διαμπερές `עד תום` (TH 402); `שָׂם`, `אוֹמַר`, `הָעֲרֵבָה` vocalized in the Greek corpus. Hittite *penna-* / *unna-* of animals `נהג`, *ambašši-* `אַמְבַּשִּׁי`, *pattar* `סל`, *kurtali-* `סלסלה`, *ḫarziyalla-* `לטאה?`; the hearth `הָאָח`, vocalized;
 - guidelines §5.2, a finalization block: compare a converter's old output with its new one for every older edition when it is mended (two clauses of a finished text had been missing since Round 11); a mended tool may have a second fault: hold a sample against the page;

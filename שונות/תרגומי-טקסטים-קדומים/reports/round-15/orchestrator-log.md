@@ -5,7 +5,7 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (HI7) | the Neo-Hittite kings (Hieroglyphic Luwian) | | | | |
+| 1 (HI7) | the Neo-Hittite kings (Hieroglyphic Luwian) | @CHILD1 | `translation-round-15-run-1` | 2026-12-26 10:36 UTC | running |
 | 2 (ZH7) | the Chuci core | | | | |
 | 3 (ZH8) | the Zhuangzi, the Inner Chapters | | | | **waits for the user's approval** |
 | 4 (GR1) | Greek sacred law and the afterlife | | | | |
@@ -32,5 +32,5 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 - 2026-12-26 10:11 UTC: batch G done and accepted: 155 lines read by an independent reader (6 changed), the prose of the hymns (10 places cut down or corrected), 43 `>` lines changed in all, 32 of them only vocalized (`שָׂם`, `אוֹמַר`, `הָעֲרֵבָה`); the lead read the changed lines beside their old form. `שם` and `אומר` bare may mislead in other corpora too: for a later pass.
 - 2026-12-26 10:12 UTC: the older HPM editions compared: 228 clauses with glued footnote numbers, and **two clauses missing from a finished text** (CTH 416, 250 and 285), as in Round 11. Given to batch H, launched now.
 - 2026-12-26 10:32 UTC: batch H done and accepted. The re-parse: 198 editions, 170 changed, 225 transliteration lines repaired in 35 files; RC has its two clauses (250, 285); 97 lines read by a new reader (2 changed); 44 lines of splits; the lead read all 52 changed `>` lines beside their old form. **The mended `hpm2md.py` had a second fault** (it lost sigla), found by the batch agent: mended, and run 5's editions parsed again from the pages saved this morning.
-- 2026-12-26 10:42 UTC: the fifth-day dossier follows (HD 2:14, 2:16, 4:16, 4:17). Verified: `hittite`, `dossier`, `hesiod` 0 problems.
-- **Paused until range B** (Sunday 27 December 22:00 UTC): runs 1, 2 and 4 then start side by side, one agent each; the watchdog wakes this session at 22:25 at the latest.
+- 2026-12-26 10:34 UTC: the fifth-day dossier follows (HD 2:14, 2:16, 4:16, 4:17). Verified: `hittite`, `dossier`, `hesiod` 0 problems.
+- 2026-12-26 10:36 UTC: 47 minutes of range A are left, and runs 5 and 6 had their set-up and brief done in a quarter of an hour: run 1 launched after all, to set up its language and draft what it can, and to pause at the range's end. Range B (Sunday 27 December 22:00 UTC): run 1 resumed, runs 2 and 4 launched beside it, one agent each.
