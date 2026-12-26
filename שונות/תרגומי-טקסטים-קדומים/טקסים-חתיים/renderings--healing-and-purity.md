@@ -20,7 +20,7 @@ These rituals do what those chapters do: a woman after birth, a house, a man who
 | **The people** | | | |
 | {MUNUS}ŠU.GI | `הזקנה` | `המכשפה`, `המרפאה` | AM2 18; the 3sg without a subject is hers: feminine (`לוקחת`), never the masculine |
 | EN / BĒL SÍSKUR (SISKUR); 2 BĒL SÍSKUR | `אדון הטקס`; `שני אדוני הטקס` | `הפציינט`, `המטופלים` | K4. In PN it is a woman: the ideogram has no gender; `אדונית הטקס`, with a note at the first place |
-| {LÚ}*patili-*; {LÚ}*purapši-*; {MUNUS}*katra-* | `הַפָּטִילִי`; `פּוּרַפְּשִׁי` (pl. `פּוּרַפְּשִׁים`); `נשות הקַטְרָה` | `כוהן` (= SANGA) | transliterated; the note says what they do |
+| {LÚ}*patili-*; {LÚ}*purapši-*; {MUNUS}*katra-* | `הַפָּטִילִי`; `פּוּרַפְּשִׁי` (pl. `פּוּרַפְּשִׁים`); `נשות הקַתְרָה` | `כוהן` (= SANGA) | transliterated; the note says what they do |
 | {LÚ}AZU; {LÚ}A.ZU; {LÚ}SANGA | `הבוחן`; `הרופא`; `הכוהן` | | K1, K2 |
 | *antuwaḫḫa-* / UN; DUMU.LÚ.U₁₉.LU; *dandukišnaš* DUMU | `אדם`; `בן האדם`; `בן התמותה` | `אנוש` | |
 | *alwanzena-*, *alwanzinieš antuḫšeš* | `בעל כשפים`, `אנשי כשפים` | `מכשף` only where the noun stands alone (then `מכשף`) | gated to *alwanz-* |
@@ -174,6 +174,77 @@ These rituals do what those chapters do: a woman after birth, a house, a man who
 ### From the review of MA (R1, 2026-12-26)
 - *=za* + *dā-* "takes for herself" `לוקחת לעצמה`; *paršiyanna-* (iterative) `פורס אחד אחד`; a past iterative of any verb `היה` + participle (`הייתם מקללים`).
 - After an open "as X –", "what you used to say –", "whoever –" the second half opens with `עתה`, not `ועתה` / `והנה` (F3 allows both).
+
+## L4. Merged from translator 2 (PN, BI, AI1, AI2; 2026-12-26; accepted; counted strings: `8-…/proposals-PN.md` §3)
+Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַּרְנָה` everywhere (NG aligned at the end of the run).
+
+### Rulings
+| Hittite | Hebrew | First copy | Note |
+|---|---|---|---|
+| *mān* opening a rite | `כאשר` | PN 2, AI1 2, AI2 2 | as MA1 2; inside a rite `אם` |
+| *nu kiššan memai* (man) | `וכך אומר:` | PN 48 | *kiššan tezzi* `אומר … כך` PN 18, AI1 220; *anda … memai* `ועל כך אומר … כך:` AI1 73; *nu kiššan memanzi* `ואומרים כך:` AI2 48 (= D1 9) |
+| *GEŠTIN=ya šipanti* (man) | `ויין הוא מנסך.` | PN 133, AI2 14 | L2. *nu GEŠTIN šipanti* `ומנסך יין` PN 147 (= AB 169) |
+| *šipant-* + IŠTU / instr. (the thing offered) | `מקריב … ב־`, of cooked meat `מן המבושל` | PN 31, 34 | |
+| *kalutiya-* | `עובר לפי הסדר על הָאֵלִים` | PN 35 | with *2-TA.ÀM* `שתי פעמים` (*2=ŠU* `פעמיים`) |
+| *waḫnu-* (acc. + IŠTU bird) | `סובב בציפור סביב …` | PN 113, BI 47, AI1 206, AI2 51 | *šer arḫa waḫnu-* `מסובב … מעל` PN 177, AI1 101 |
+| *EGIR-pa=ma=za … dāi* | `וחוזר … ולוקח לעצמו` | PN 122, AI2 34, 52 | *EGIR-anda=ma* `ואחר כך` |
+| *šarā dā-*; *arḫa dā-* | `הרים`; `הסיר`, of a god or a lamb taken from someone `לקח ממנו` | PN 9; 119, BI 87; PN 73, 192 | |
+| *dāi* without *=za* or a place | by context | PN 141, BI 33, AI1 41 (takes); PN 27, AI1 57, 92–93 (puts) | |
+| *šer ištapp-* | `סגר מלמעלה` | PN 97, BI 61, 71 | AH `סגר` |
+| *anda išḫiya-* (ptcp.); *išḫiya-* + ANA | `קשורים יחד`; `קושר אל` | PN 75, BI 54; BI 44 | |
+| *išḫarnumai-* | `הכתים בדם` | PN 30, 151 | NG |
+| *paršiyanniške-* past | `היה פורס אחד אחד` | PN 36, 45 | MA review |
+| *arnu-* + *parā* / a place | `העביר` | PN 12, 70 | the Laws `הגיע` |
+| *ištarna pai-* (of a day) | `עובר` | PN 60, 202, AI2 61 | |
+| *nekuz meḫur* | `בעת הערב` | PN 55, 65, 69; BI 74 | |
+| *šuniya-* | `טבל` | PN 65, AI2 15 | TLHdig "eintauchen", "füllen" |
+| *tarna-* + *-šan* of a cap / a wreath | `*חובש*` / `שָׂמִים עליו` | PN 71, 117 / 186 | HPM "laisse" |
+| *šiya-*; of a cap | `חתם`; `לחץ` | PN 58, BI 67; PN 185 | |
+| *ānš-* + *katta* | `קינח … מלמעלה למטה` | PN 171 | L3 |
+| *kinu-*; *šiya-* + *peran* | `פותח לפני`; `חותם לפני` | BI 76; 67 | |
+| QĀTAM (*parā*) *dai-* | `שָׂמָה את היד (קדימה)` | BI 63, 79, 109, 113; 106 | never סמך |
+| *watku-* of a star | `כוכב מזנק` | BI 74, 110 | NG |
+| *marša-*; *maršaštarri-* | `מקולקל`; `קלקול` | AI1 3, 224; AI2 3, 75 | L1 |
+| KI.MIN; QĀTAMMA | `כמוהו`; `כך`, at the end of a clause `כמו כן` | AI1 104; 95, AI2 33; 71 | |
+| *ḫubrušḫin X-ni šipanti* | `ואת ה־[מספר], כמוהו, הוא מקריב ל־` | AI1 103–116 | |
+| X *katta kiššan ḫandāizzi* | `אצל X, למטה, הוא מכין כך` | AI1 84, 167, 172 | |
+| *udnalliške-* | `*לוחש* (עליו) בחורית` | AI1 137, 151 | HPM "bespricht" |
+| *nakkuššaḫiti … tarna-*; *parā tarna-* | `משלח … לנַקּוּשִׁי`; `משלח הלאה` | AI1 129; 131, 133 | |
+| *arḫa tarna-* in water | `*ממיס*` | AI1 180 | |
+| *šer arḫa laḫuwai-* | `שופך מלמעלה` | AI1 154, 193 | |
+| ZI=ŠU (*ēšzi*) | `(כך) רצונו` | AI1 130, 132 | |
+| *piddai-*; *paitta* (2sg) | `נִמְלַטְתָּ`; `הָלַכְתָּ` | AI2 18; 19–22 | 2sg, not "he went" |
+| *pippa-* | `*הופך*` | AI2 45 | HPM "tauchen" |
+| *kupti- walḫ-* | `מכים קוּפְּתִי` | AI2 56 | |
+
+### Things
+| Hittite | Hebrew | Line |
+|---|---|---|
+| {LÚ}*patili-*, pl.; {LÚ}*purapši-*, pl.; {MUNUS}*katra-*, sg. / pl. | `הַפָּטִילִי`, `הַפָּטִילִים`; `פּוּרַפְּשִׁים`; `אשת / נשות הקַתְרָה` | PN 1, 104; AI2 1; PN 159, 164 |
+| BĒL / EN SÍSKUR | PN `אדונית הטקס`, pl. `אדוני הטקס`; AI1 `אדון הטקס` | PN 54, 62 |
+| {LÚ}MUTU | `אִישָׁהּ` | BI 65 (`בעלה` is gated) |
+| *ḫarnau-*; *ḫarnāi-* | `הַמַּשְׁבֵּר`; `ההַרְנָאִי` | PN 2; BI 35 |
+| {É}*šinapši-*; {É}*karimmi-*; É.ŠÀ | `השִׁינַפְּשִׁי`; `הקַרִימִי`; `החדר הפנימי` | PN 15; 20; BI 42 |
+| *ḫubrušḫi-*; {GIŠ}*laḫḫura-* | `חוּבְּרוּשְׁחִי`; `דוכן` (BG) | PN 39; AI1 19 |
+| *puri-*, *anaḫi-*, *urnazḫi-*, *ḫari-*, *ḫabi-*, *kulamu(r)ši-* | `פּוּרִי`, `אַנַחִי`, `אוּרְנַזְחִי`, `חַארִי`, `חַאבִּי`, `קוּלַמוּשִׁי` | PN 72, 128, 196; BI 51–52, AI2 53 |
+| *iniyannaḫi*, *nišḫinzi*, *šuntinnanzi*, *mištiliya*, *itḫi-* | `אִינִיַּנָּחִי`, `נִישְׁחִינְזִי`, `שׁוּנְתִּינַּנְזִי`, `מִישְׁטִילִיָּה`, `אִידְחִי` | AI1 127, 128, 184; AI2 2 |
+| *šeḫelliyaš wātar* (also *šiḫilli-*) | `מי הטוהר` | AI1 16 |
+| *uzi*, *zurki*, *keldi*, *ambašši*, *kunzagašši*, *itkalzi*, *ḫurnišši*, *šeḫelliški*, *enumašši*, *tuḫalzi*, *gangati*, *parli*, *arni*, *tuwandiḫi*, *kupti*, *irmuši* | as L1, one form in every copy | |
+| {DUG}DÍLIM.GAL (SIG); BUR.ZI TUR; {DUG}ÁB×A; {DUG}ḪAB.ḪAB; {DUG}GÌR.GÁN | `קערה גדולה (דקה)`; `קערית־מנחה קטנה`; `קנקן־היציקה`; `קיתון`; `כלי־גִירְגָּן` | PN 3, AI1 18; 17; PN 83; 105; AI1 17 |
+| {GIŠ}GANNUM / KANNUM; {GI}*kurtali-*; MA.SÁ.AB; *ariyala-* | `כַּן־כַּד`; `סל` (D12); `סלסלה`; `אַרִיַלָה` | PN 90; 81; 91; 93 |
+| *pulluriya-*, *purpuri-*, *ḫupurni-*, *ḫutnikki-*, *ḫakkunai-*, *kappi-* | `כלי־פּוּלּוּרִיָּה`, `־פּוּרְפּוּרִי`, `־חוּפּוּרְנִי`, `־חוּתְנִיקִּי`, `־חַכּוּנַאי`, `(כלי־)קַפִּי` | PN 95–103; AI1 11, 33; BI 68 |
+| UD.MUNUS.ḪÚB; ŠU.GU₇.NAG; *kuškušulli-* | `כַּדֵּי־עץ גדולים`; `כלי אכילה ושתייה של עץ`; `מכתש` | AI1 20 |
+| breads *zippinni-*, *iduri-*, *naḫ(ḫ)iti-*, *ampura-*, *šena-*, *ḫarašpawant-*, *alattari-*, *mulati-*, *muriyali-* | `לחם־זִיפִּינִּי`, `־אִידוּרִי`, `־נַחִיתִי`, `־אַמְפּוּרָה`, `־פסלון`, `־חַרַשְׁפָּוַנְט`, `־אַלַדַּרִי`, `־מוּלָטִי`, `מוּרִיַּלִי` | PN 76–89, 122; AI1 21; BI 45 |
+| *šampukki-*; *paršur-*; *kurimpa-* | `תבשיל־שַׁמְפּוּקִּי`; `תבשיל`; `השאריות` | PN 122; 59; 134 |
+| *kupaḫi-*; SAG.DUL; TÚG.GÚ.È.A; E.ÍB TAḪAPŠI; GADA.DAM; SI.GAR | `כובע־כּוּפַּחִי`; `כובע`; `מעיל`; `אֵזוֹר תַּחַפְּשׁוּ`; `חותלות`; `חישוק־צוואר` | PN 71; AI1 27; PN 107; 108; AI1 28; PN 111 |
+| *irimpi-*, *šurita-*, *paḫḫiša-*, *ḫulli-*, *kulaši-*, *ipulli-* | `אִירִימְפִּי`, `שׁוּרִיתָה`, `פַּחִישָׁה`, `חוּוַלִּי` (AM), `קוּלָשִׁי`, `*לבוש*` | PN 75, 168, 201, 154; AI1 140; BI 55 |
+| *šiptamiya-*, *teriyalla-* | `שִׁיפְּתַמִיָּה`, `טֶרִיַּלָּה` | PN 203 |
+| *ḫazzila-*; *wakšur*; PA(RĪSU) | `חַזִּילָה`; `וַקְשׁוּר`; `פָּרִיס` | AI1 13; 11; PN 81 |
+| *wašši-*; *ḫušti-*; {NA₄}AŠ.NU₁₁.GAL | `תרופות`; `חוּשְׁתִּי`; `בהט` | AI1 182; 33; 32 |
+| KAŠ.GEŠTIN; Ì.GIŠ; Ì {GIŠ}SERDUM; GA KU₇ | `יין־שכר`; `שמן צמחים`; `שמן זית`; `חָלָב מתוק` | AI1 11; PN 59; AI1 11; 14 |
+| BIBRÛ; *ištanana-*; IM.GÍD.DA | `ריטון`; `הכַּן`; `לוח ארוך` | AI2 7; 55; 73 |
+| *dammeli-* | `לא מעובד` | PN 16, AI1 81–82 (MU 202 has `רענן`; TU 27.1 follows) |
+
 
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
