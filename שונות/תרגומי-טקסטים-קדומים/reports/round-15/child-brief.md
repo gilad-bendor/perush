@@ -35,6 +35,7 @@ Briefs to copy from: `reports/round-14/run-*--translator-brief.md` (and `round-1
 9. **The index:** count the rows without a verse, and the verses named in the notes against the index. A tag needs a real contact; ask of each [equivalent] whether our Hebrew made it.
 10. **New in Round 14:** (a) test every data file made for a blind reviewer by script for a single Hebrew letter; (b) name to the reviewer the files that it may not open: a `project.md` printed too early broke two readings, so the cruxes and proposals of a text not yet reviewed stand in a file of their own;
    (c) turn a misheard word into a trap at once and run it over the whole corpus, the older texts too; (d) rank 3 that comes late is worth a pass of its own over every line; (e) a coordinator's ruling is a draft: let the translator and the reviewer argue against it; (f) a scene with several actors: write who is the subject of every verb before the lines.
+   **New in this round (run 5):** all four translators saw some of the modern translation before their own lines, because a file or a command printed it beside the source. Look at the exact output of every command the translator is told to run, and keep rank 3 behind a command of its own.
 11. A corpus text finished by others changes only by exact strings, after its verifier; list every such line.
 
 ## A4. At the end
