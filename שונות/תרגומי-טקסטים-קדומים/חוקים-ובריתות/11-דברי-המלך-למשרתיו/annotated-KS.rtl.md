@@ -50,7 +50,7 @@
 
 ### 2.1
 `ku-wa-pí UD-at *LUGAL!*-wa-aš ⸢ZI⸣-za iš-ḫi-iz-zi-ia-zi`
-> ביום שבו נפש המלך *תשתלט*,
+> ביום שבו נפש המלך *תשתלט* (עליו),
 - **פירוק:** `ku-wa-pí UD-at` – kuwapi "when" + UD "day" ("ביום שבו"); `*LUGAL!*-wa-aš` – LUGAL "king", gen. ("המלך"); `⸢ZI⸣-za` – ZI "soul", nom. ("נפש"); `iš-ḫi-iz-zi-ia-zi` – išḫizziya- "become master", pres. 3sg ("תשתלט").
 - **הערות:** *išḫizziya-* נגזר מ־*išḫa-* "אדון" (כך HLPT 94). נפשו של המלך "נעשית אדון" – הזעם משתלט עליו, וכך מראה 8.6, שאחריו בא "זעמתי". הקריאה היא קריאתנו; אפשר גם "תתעצם".
 
@@ -59,6 +59,7 @@
 > ואתכם, בעלי־התבשיל, כולכם אקרא,
 - **פירוק:** `šu-me-eš-ša` – šumeš "you" (pl.) + =a "and" ("ואתכם"); `EN{MEŠ}.TU₇` – EN.TU₇ "lord of the dish", pl. ("בעלי־התבשיל"); `ḫu-u-ma-an-du-uš` – ḫūmant- "all", acc. pl. ("כולכם"); `ḫal-zi-iḫ-ḫi` – ḫalzai- "call", pres. 1sg ("אקרא").
 - **הערות:** המלך מדבר מכאן בגוף ראשון.
+- **הערת שוליים:** "בעלי־התבשיל": כל אנשי המטבח; הם נמנים אחד אחד ב־3.2–3.6.
 
 ### 2.3
 `nu-uš-ma-aš ÍD-i ma-a-ni-i[a-a]ḫ-mi nu ku-iš pár-ku-e-eš-zi`
@@ -76,14 +77,14 @@
 
 ### 2.5
 `na-an-za-an LUGAL-uš Ú-UL ⸢i⸣-la-a-li-ia-mi`
-> אותו אני, המלך, לא אחמוד,
-- **פירוק:** `na-an-za-an` – nu + =an "him" + =za + =šan ("אותו"); `LUGAL-uš` – LUGAL "king", nom., in apposition to "I" ("המלך"); `Ú-UL` – UL "not" ("לא"); `⸢i⸣-la-a-li-ia-mi` – ilaliya- "desire", pres. 1sg ("אחמוד").
-- **הערות:** "לא אחמוד" – לא ארצה בו עוד כעבדי.
+> בו אני, המלך, לא אחפוץ;
+- **פירוק:** `na-an-za-an` – nu + =an "him" + =za + =šan ("בו"); `LUGAL-uš` – LUGAL "king", nom., in apposition to "I" ("המלך"); `Ú-UL` – UL "not" ("לא"); `⸢i⸣-la-a-li-ia-mi` – ilaliya- "desire", pres. 1sg ("אחפוץ").
+- **הערות:** "לא אחפוץ" – לא ארצה בו עוד כעבדי.
 
 ### 2.6
 `QA-DUM DAM-ŠU-ši DUMU{MEŠ}-ŠU ḫ[u]l-lu ḫi-in-kán pé-*e*-an-⸢zi⸣`
-> עם אשתו, בניו, לו מוות רע ייתנו.
-- **פירוק:** `QA-DUM DAM-ŠU-ši` – QADUM "with" + DAM "wife" + -ŠU "his" + =ši "to him" ("עם אשתו … לו"); `DUMU{MEŠ}-ŠU` – DUMU "child", pl. + -ŠU "his" ("בניו"); `ḫ[u]l-lu` – read ḪUL-lu, idālu- "evil" ("רע"); `ḫi-in-kán` – ḫenkan- "death" ("מוות"); `pé-*e*-an-⸢zi⸣` – pai- "give", pres. 3pl ("ייתנו").
+> לו, עם אשתו, בניו, מוות רע ייתנו.
+- **פירוק:** `QA-DUM DAM-ŠU-ši` – QADUM "with" + DAM "wife" + -ŠU "his" + =ši "to him" ("לו, עם אשתו"); `DUMU{MEŠ}-ŠU` – DUMU "child", pl. + -ŠU "his" ("בניו"); `ḫ[u]l-lu` – read ḪUL-lu, idālu- "evil" ("רע"); `ḫi-in-kán` – ḫenkan- "death" ("מוות"); `pé-*e*-an-⸢zi⸣` – pai- "give", pres. 3pl ("ייתנו").
 - **הערות:** TLHdig קורא *ḫullu*, שם של ירק; אנו קוראים ḪUL-*lu* "רע", כמו ב־4.6 ו־7.3, שבהם אותו משפט חוזר. "ייתנו": נותני המוות אינם נקראים בשם.
 
 ## § 3 – הכוס השפוכה מול השמש
@@ -105,6 +106,7 @@
 > איש־הַתַּוַל, איש־הַוַּלְחִי, מחזיק הָאָרָד,
 - **פירוק:** `{LÚ}da-a-wa-la-la-aš` – tawalala- "man of the tawal drink" ("איש־התול"); `{LÚ}wa-al-aḫ-ḫi-i[a-l]a-aš` – walaḫḫiyala- "man of the walḫi drink" ("איש־הולחי"); `{LÚ}ZABAR.DAB` – ZABAR.DAB "holder of the bronze (cups)" ("מחזיק הארד").
 - **הערות:** תַּוַל ו־וַלְחִי הם משקאות (D8 33; IL 14).
+- **הערת שוליים:** תַּוַל ו־וַלְחִי הם משקאות; "הָאָרָד" הוא, כנראה, כוסות הָאָרָד.
 
 ### 3.4
 `{LÚ}pa-ša-an-da-la-aš {LÚ}E-PIŠ ⸢GA⸣ {LÚ}ki-ip-li-ia-la-aš`
@@ -204,6 +206,7 @@
 > ונוסף על כך: אתם, אשר בורסים (אתם) של בית אנשי־הַתַּרְשִׁיפָּה,
 - **פירוק:** `an-da-ma-za` – anda=ma "furthermore" + =za ("ונוסף על כך"); `šu-me-eš` – šumeš "you" (pl.) ("אתם"); `ku-i-e-eš` – kui- "who", nom. pl. ("אשר"); `{LÚ.MEŠ}AŠGAB` – AŠGAB "leather worker", pl. ("בורסים"); `ŠA É {LÚ}[tar]-ši-pa-a-li-ia-aš` – ŠA É "of the house of" + taršipāla- (an office of the chariotry), gen. ("של בית אנשי־התרשיפה").
 - **הערות:** *taršipāla-* אינו נמצא בטקסטים האחרים שבידינו; לפי 5.3 הוא מאנשי המרכבות.
+- **הערת שוליים:** "אנשי־הַתַּרְשִׁיפָּה": תפקיד שאיננו מכירים; לפי 5.3 הוא קשור במרכבות.
 
 ### 5.2
 `ŠA É {LÚ}tup-pa-a-aš Ù {LÚ}UGULA 10 {LÚ}tar-ši-pa-a-la-aš`
@@ -241,8 +244,8 @@
 
 ### 6.3
 `LUGAL-ša-at {LÚ}a-ra-a-aḫ-zé-e-ni-ma up-pa-aḫ-ḫi`
-> אני, המלך, אעביר אותו לחיצוני,
-- **פירוק:** `LUGAL-ša-at` – LUGAL "king", nom., in apposition to "I" + =at "it" ("אני, המלך, אותו"); `{LÚ}a-ra-a-aḫ-zé-e-ni-ma` – araḫzena- "outsider, foreigner", d.-l. sg. + =ma ("לחיצוני"); `up-pa-aḫ-ḫi` – uppa- "send over", pres. 1sg ("אעביר").
+> אני, המלך, אעביר אותו לאיש מן החוץ,
+- **פירוק:** `LUGAL-ša-at` – LUGAL "king", nom., in apposition to "I" + =at "it" ("אני, המלך, אותו"); `{LÚ}a-ra-a-aḫ-zé-e-ni-ma` – araḫzena- "outsider, foreigner", d.-l. sg. + =ma ("לאיש מן החוץ"); `up-pa-aḫ-ḫi` – uppa- "send over", pres. 1sg ("אעביר").
 
 ### 6.4
 `[n]a-aš-ma-at A-NA ARAD pé-eḫ-ḫi`
@@ -299,7 +302,7 @@
 
 ### 8.6
 `nu LUGAL-aš ZI-an-za iš-ḫi-iz-zi-ta nu-kán A-NA {LÚ.MEŠ}A.ÍL.LÁ`
-> ונפש המלך *השתלטה*, ועל נושאי המים
+> ונפש המלך *השתלטה* (עליו), ועל נושאי המים
 - **פירוק:** `LUGAL-aš ZI-an-za` – LUGAL "king", gen. + ZI "soul", nom. ("נפש המלך"); `iš-ḫi-iz-zi-ta` – išḫizziya- "become master", pret. 3sg ("השתלטה"); `A-NA {LÚ.MEŠ}A.ÍL.LÁ` – ANA "at" + A.ÍL.LÁ "water carrier", pl. ("על נושאי המים").
 - **הערות:** המלך מספר על נפשו בגוף שלישי, ומיד אחר כך "זעמתי": הנפש היא שהשתלטה, והוא אחריה.
 

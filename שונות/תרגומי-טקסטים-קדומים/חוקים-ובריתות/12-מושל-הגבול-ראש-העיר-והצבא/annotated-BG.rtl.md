@@ -9,6 +9,7 @@
 > כה (אומר) שִׁמְשִׁי אַרְנוּוַנְדָּה, המלך הגדול:
 - **פירוק:** `UM-MA` – UMMA "thus (says)" ("כה (אומר)"); `{D}U[TU-ŠI` – D.UTU-ŠI "My Sun", the king's title ("שמשי"); `{m}ar-nu-wa]-an-da` – Arnuwanda ("ארנוונדה"); `LUGAL GAL` – LUGAL "king" + GAL "great" ("המלך הגדול").
 - **הערות:** "שִׁמְשִׁי" הוא תוארו של המלך החתי, "השמש שלי".
+- **הערת שוליים:** שִׁמְשִׁי, "השמש שלי": תוארו של המלך החתי.
 
 ### 1.2
 `{LÚ.MEŠ}BE-EL ⸢MAD⸣-G[AL₉-TI] ḫa-an-te-ez-zi-uš a-ú-ri-⸢uš⸣ [ ]x-aš-kán-z[i]`
@@ -59,8 +60,8 @@
 
 ### 4.1
 `na-aš-ta ku-ra-an-na SIG₅-in ša-an-ḫa-an-du nu me-mi-an [ ]`
-> ויסרקו היטב את הגִּזְרָה(?), ודבר […]
-- **פירוק:** `ku-ra-an-na` – kuranna- "sector (of land)", acc. ("הגזרה"); `SIG₅-in` – SIG₅-in "well" ("היטב"); `ša-an-ḫa-an-du` – šanḫ- "seek, search", imp. 3pl ("יסרקו"); `me-mi-an` – memiya- "word", acc. sg. ("דבר").
+> ויסרקו היטב את הגִּזְרָה(?), והודעה […]
+- **פירוק:** `ku-ra-an-na` – kuranna- "sector (of land)", acc. ("הגזרה"); `SIG₅-in` – SIG₅-in "well" ("היטב"); `ša-an-ḫa-an-du` – šanḫ- "seek, search", imp. 3pl ("יסרקו"); `me-mi-an` – memiya- "word", acc. sg. ("הודעה").
 - **הערות:** *kuranna-* נגזרת מן *kuer-* "לחתוך", כמו "גזרה" מן גזר: חלק של שטח שלפני העיר. הפירוש הוא לפי TLHdig ("Geländebezeichnung") ולפי הגיזרון; המילה אינה נמצאת בטקסטים החתיים האחרים שבידינו.
 
 ### 4.2
@@ -83,8 +84,8 @@
 
 ### 5.2
 `URU-az kat-ta ku-ra-an-na ša-a[n-ḫu-wa-an]-zi u-un-ni-⸢ia-an-du⸣ [ ]`
-> מן העיר למטה ינהגו, לסרוק את הגזרה. […]
-- **פירוק:** `URU-az kat-ta` – URU "town", abl. + katta "down" ("מן העיר למטה"); `ku-ra-an-na` – kuranna- "sector" ("הגזרה"); `ša-a[n-ḫu-wa-an]-zi` – šanḫ- "seek, search", inf. ("לסרוק"); `u-un-ni-⸢ia-an-du⸣` – unna- "drive (here)", imp. 3pl ("ינהגו").
+> מן העיר למטה יובילו, לסרוק את הגזרה. […]
+- **פירוק:** `URU-az kat-ta` – URU "town", abl. + katta "down" ("מן העיר למטה"); `ku-ra-an-na` – kuranna- "sector" ("הגזרה"); `ša-a[n-ḫu-wa-an]-zi` – šanḫ- "seek, search", inf. ("לסרוק"); `u-un-ni-⸢ia-an-du⸣` – unna- "drive (here)", imp. 3pl ("יובילו").
 
 ### 5.3
 `na-aš-ta ku-ra-an-na-an š[a-an]-ḫa-an-du`
@@ -121,14 +122,14 @@
 
 ### 8.2
 `i-ia-an-du nu a-ú-wa-ri-e-eš ap-pa-an-du IGI-zi pal-ši-ma`
-> יעשו, ויתפסו את הַמִּצְפִּים. ובפעם הראשונה
-- **פירוק:** `i-ia-an-du` – iya- "do", imp. 3pl ("יעשו"); `a-ú-wa-ri-e-eš` – awari- "watch-post", acc. pl. ("המצפים"); `ap-pa-an-du` – epp- "seize, occupy", imp. 3pl ("יתפסו"); `IGI-zi pal-ši-ma` – ḫantezzi- "first" + palši- "road, time" ("בפעם הראשונה").
+> יעשו, ויתפסו את הַמִּצְפִּים. ובראשונה:
+- **פירוק:** `i-ia-an-du` – iya- "do", imp. 3pl ("יעשו"); `a-ú-wa-ri-e-eš` – awari- "watch-post", acc. pl. ("המצפים"); `ap-pa-an-du` – epp- "seize, occupy", imp. 3pl ("יתפסו"); `IGI-zi pal-ši-ma` – ḫantezzi- "first" + palši- "road, time" ("בראשונה").
 - **הערות:** *palši-* הוא גם "דרך": אפשר גם "ובדרך הקדמית".
 
 ### 8.3
 `ku-i-e-eš {LÚ.MEŠ}NÍ.ZU-TIM UD-az a-ú-i-[e-er nu-za] LÚ{MEŠ}˽KIN GU₄ UDU`
-> הסיירים אשר ראו ביום – את אנשי המלאכה, השוורים, הצאן,
-- **פירוק:** `ku-i-e-eš {LÚ.MEŠ}NÍ.ZU-TIM` – kui- "who", pl. + "scouts" ("הסיירים אשר"); `UD-az` – UD "day", abl. ("ביום"); `a-ú-i-[e-er` – au(š)- "see", pret. 3pl ("ראו"); `LÚ{MEŠ}˽KIN` – "men of work" ("אנשי המלאכה"); `GU₄` – GU₄ "ox" ("השוורים"); `UDU` – UDU "sheep" ("הצאן").
+> הסיירים אשר צפו ביום – את אנשי המלאכה, השוורים, הצאן,
+- **פירוק:** `ku-i-e-eš {LÚ.MEŠ}NÍ.ZU-TIM` – kui- "who", pl. + "scouts" ("הסיירים אשר"); `UD-az` – UD "day", abl. ("ביום"); `a-ú-i-[e-er` – au(š)- "see", pret. 3pl ("צפו"); `LÚ{MEŠ}˽KIN` – "men of work" ("אנשי המלאכה"); `GU₄` – GU₄ "ox" ("השוורים"); `UDU` – UDU "sheep" ("הצאן").
 - **נוסחים:** KBo 50.277+ בהווה: `[u]š-⸢kán⸣-zi` – "רואים".
 
 ### 8.4
@@ -138,8 +139,8 @@
 
 ### 8.5
 `ša-ra-a ni-ni-in-kán-[du]`
-> יניעו אותם למעלה.
-- **פירוק:** `ša-ra-a` – šarā "up" ("למעלה"); `ni-ni-in-kán-[du]` – ninink- "set in motion", imp. 3pl ("יניעו").
+> יעלו אותם למעלה.
+- **פירוק:** `ša-ra-a` – šarā "up" ("למעלה"); `ni-ni-in-kán-[du]` – ninink- "set in motion", imp. 3pl ("יעלו").
 
 ## § 9 – השערים בלילה
 
@@ -150,27 +151,27 @@
 
 ### 9.2
 `ša-ra-a pa-a-an-du nu KÁ.GAL{ḪI.A}-TIM lu-uš-ta-ni-i-e-eš-[ša]`
-> יעלו; ואת השערים הגדולים ואת הפשפשים
-- **פירוק:** `ša-ra-a pa-a-an-du` – šarā pai- "go up", imp. 3pl ("יעלו"); `KÁ.GAL{ḪI.A}-TIM` – KÁ.GAL "great gate", pl. ("השערים הגדולים"); `lu-uš-ta-ni-i-e-eš-[ša]` – luštani- "postern", acc. pl. + =a "and" ("הפשפשים").
-- **הערות:** פשפש הוא פתח קטן בחומה, לצד השער הגדול או רחוק ממנו.
+> יעלו; ואת השערים הגדולים ואת השערים הקטנים
+- **פירוק:** `ša-ra-a pa-a-an-du` – šarā pai- "go up", imp. 3pl ("יעלו"); `KÁ.GAL{ḪI.A}-TIM` – KÁ.GAL "great gate", pl. ("השערים הגדולים"); `lu-uš-ta-ni-i-e-eš-[ša]` – luštani- "postern", acc. pl. + =a "and" ("השערים הקטנים").
+- **הערות:** *luštani-* הוא פשפש: פתח קטן בחומה, לצד השער הגדול או רחוק ממנו.
 
 ### 9.3
 `ḫa-tal-wa-an-du nu za-ak-ki-e-eš pé-e-eš-ši-ia-an-du`
-> ינעלו, וישליכו את המנעולים.
-- **פירוק:** `ḫa-tal-wa-an-du` – ḫatalwai- "bolt", imp. 3pl ("ינעלו"); `za-ak-ki-e-eš` – zakki- "lock, bar", acc. pl. ("המנעולים"); `pé-e-eš-ši-ia-an-du` – peššiya- "throw", imp. 3pl ("ישליכו").
-- **הערות:** "להשליך" מנעול – כנראה להפיל את הבריח למקומו.
+> ינעלו, ויטילו את המנעולים.
+- **פירוק:** `ḫa-tal-wa-an-du` – ḫatalwai- "bolt", imp. 3pl ("ינעלו"); `za-ak-ki-e-eš` – zakki- "lock, bar", acc. pl. ("המנעולים"); `pé-e-eš-ši-ia-an-du` – peššiya- "throw", imp. 3pl ("יטילו").
+- **הערות:** "להטיל" מנעול (מילולית "להשליך") – כנראה להפיל את הבריח למקומו.
 - **הקבלה:** [equivalent] נחמיה ז:ג – `לֹא יִפָּתְחוּ שַׁעֲרֵי יְרוּשָׁלִַם עַד חֹם הַשֶּׁמֶשׁ` (נחמיה ז:ג): סדר של פתיחה, נעילה ומשמרות בעיר מוקפת חומה, מפי הממונה עליה.
 
 ### 9.4
 `lu-uš-ta-ni-ia-aš ÉRIN{MEŠ} EGIR-an ḫa-an-da-a-a[n-du na-at] A-NA KÁ.GAL-TIM`
-> ואת אנשי הצבא של הפשפשים יערכו מאחור, והם מאחורי
-- **פירוק:** `lu-uš-ta-ni-ia-aš ÉRIN{MEŠ}` – luštani- "postern", gen. + ÉRIN.MEŠ "troops" ("אנשי הצבא של הפשפשים"); `EGIR-an` – EGIR-an "behind" ("מאחור"); `ḫa-an-da-a-a[n-du` – ḫandai- "arrange", imp. 3pl ("יערכו"); `A-NA KÁ.GAL-TIM` – ANA + KÁ.GAL "great gate" ("השער הגדול", בשורה הבאה).
-- **נוסחים:** KBo 50.277+: `lu-uš-ta-ni-ia-aš EN{M[EŠ}` – "אדוני הפשפשים".
+> ואת אנשי הצבא של השערים הקטנים יערכו מאחור, והם מאחורי
+- **פירוק:** `lu-uš-ta-ni-ia-aš ÉRIN{MEŠ}` – luštani- "postern", gen. + ÉRIN.MEŠ "troops" ("אנשי הצבא של השערים הקטנים"); `EGIR-an` – EGIR-an "behind" ("מאחור"); `ḫa-an-da-a-a[n-du` – ḫandai- "arrange", imp. 3pl ("יערכו"); `A-NA KÁ.GAL-TIM` – ANA + KÁ.GAL "great gate" ("השער הגדול", בשורה הבאה).
+- **נוסחים:** KBo 50.277+: `lu-uš-ta-ni-ia-aš EN{M[EŠ}` – "אדוני השערים הקטנים".
 
 ### 9.5
 `EGIR-an še-eš-ke-e-ed-du nam-ma-aš-ša-an {LÚ.MEŠ}EN.NU.UN.NA [lu-uš-ta-ni-ia-aš]`
-> השער הגדול ישכבו. ועוד: את השומרים [של הפשפשים]
-- **פירוק:** `EGIR-an` – EGIR-an "behind" ("מאחורי", בשורה הקודמת); `še-eš-ke-e-ed-du` – šeš- "sleep", iterative imp. 3sg ("ישכבו"); `nam-ma-aš-ša-an` – namma "further" ("ועוד"); `{LÚ.MEŠ}EN.NU.UN.NA` – EN.NU.UN "guard", pl. ("השומרים"); `[lu-uš-ta-ni-ia-aš]` – luštani- "postern", gen. ("של הפשפשים").
+> השער הגדול ישכבו. ועוד: את השומרים [של השערים הקטנים]
+- **פירוק:** `EGIR-an` – EGIR-an "behind" ("מאחורי", בשורה הקודמת); `še-eš-ke-e-ed-du` – šeš- "sleep", iterative imp. 3sg ("ישכבו"); `nam-ma-aš-ša-an` – namma "further" ("ועוד"); `{LÚ.MEŠ}EN.NU.UN.NA` – EN.NU.UN "guard", pl. ("השומרים"); `[lu-uš-ta-ni-ia-aš]` – luštani- "postern", gen. ("של השערים הקטנים").
 
 ### 9.6
 `ša-ra-a tar-na-an-du nu ḫa-a-li *〈〈PA〉〉* SIG₅-in pa-aḫ-ḫa-aš-ša-[an-du]`
@@ -204,8 +205,8 @@
 
 ### 11.1
 `[{LÚ.MEŠ}N]Í.ZU-kán ŠA KASKAL GÍD.DA a-ú-wa-ri-e-eš EG[IR-pa ap]-pa-an-[du]`
-> סיירי הדרך הארוכה יתפסו בחזרה את הַמִּצְפִּים,
-- **פירוק:** `[{LÚ.MEŠ}N]Í.ZU-kán ŠA KASKAL GÍD.DA` – "scouts of the long road" ("סיירי הדרך הארוכה"); `a-ú-wa-ri-e-eš` – awari- "watch-post", acc. pl. ("המצפים"); `EG[IR-pa` – EGIR-pa "back, again" ("בחזרה"); `ap]-pa-an-[du]` – epp- "seize, occupy", imp. 3pl ("יתפסו").
+> סיירי הדרך הארוכה יתפסו שוב את הַמִּצְפִּים,
+- **פירוק:** `[{LÚ.MEŠ}N]Í.ZU-kán ŠA KASKAL GÍD.DA` – "scouts of the long road" ("סיירי הדרך הארוכה"); `a-ú-wa-ri-e-eš` – awari- "watch-post", acc. pl. ("המצפים"); `EG[IR-pa` – EGIR-pa "back, again" ("שוב"); `ap]-pa-an-[du]` – epp- "seize, occupy", imp. 3pl ("יתפסו").
 
 ### 11.2
 `[nu UR]U-aš pa-aḫ-ḫa-aš-nu-wa-an-za e-eš-du`
@@ -225,7 +226,7 @@
 > יגרפו היטב את הדרכים, ויהיו רואים את עקבות האויב.
 - **פירוק:** `KASKAL{ḪI.A}-TIM` – KASKAL "road", pl. ("הדרכים"); `SIG₅-in` – SIG₅-in "well" ("היטב"); `wa-ar-ši-ia-an-du` – warš(iya)- "wipe, strip, sweep", imp. 3pl ("יגרפו"); `{LÚ}KÚR-aš` – LÚ.KÚR "enemy", gen. ("האויב"); `u-ur-ki-[in]` – urki- "track", acc. sg. ("עקבות"); `uš-kán-du` – au(š)- "see", iterative imp. 3pl ("יהיו רואים").
 - **הערות:** *warš-* הוא "לקצור" וגם "לנגב, להחליק". לפי 14.1 הדרכים מוכנות כך כדי שהעקבות ייראו בהן.
-- **הערת שוליים:** הדרכים גרופות כדי שיראו בהן את עקבות האויב.
+- **הערת שוליים:** גורפים ומחליקים את פני הדרך, וכל עקבה נראית בה (14.1–14.2).
 
 ## § 13 – היום השלישי
 
@@ -250,8 +251,8 @@
 
 ### 14.2
 `ŠA {LÚ}KÚR u-ur-ki-in ú-wa-an-zi nu me-mi-an ḫu-u-da-a-ak ú-da-an-zi`
-> רואים את עקבות האויב, מיד יביאו דבר.
-- **פירוק:** `ŠA {LÚ}KÚR` – ŠA "of" + LÚ.KÚR "enemy" ("האויב"); `u-ur-ki-in` – urki- "track", acc. sg. ("עקבות"); `ú-wa-an-zi` – au(š)- "see", pres. 3pl ("רואים"); `me-mi-an` – memiya- "word", acc. ("דבר"); `ḫu-u-da-a-ak` – ḫūdāk "at once" ("מיד"); `ú-da-an-zi` – uda- "bring", pres. 3pl ("יביאו").
+> רואים את עקבות האויב, מיד יביאו הודעה.
+- **פירוק:** `ŠA {LÚ}KÚR` – ŠA "of" + LÚ.KÚR "enemy" ("האויב"); `u-ur-ki-in` – urki- "track", acc. sg. ("עקבות"); `ú-wa-an-zi` – au(š)- "see", pres. 3pl ("רואים"); `me-mi-an` – memiya- "word", acc. ("הודעה"); `ḫu-u-da-a-ak` – ḫūdāk "at once" ("מיד"); `ú-da-an-zi` – uda- "bring", pres. 3pl ("יביאו").
 
 ## § 15 – הערים הסגורות
 
@@ -267,18 +268,18 @@
 
 ### 15.3
 `ku-〈i〉-e-eš MA-AD-GA-LA-TI nu ŠA {LÚ}KÚR ku-i-e-eš KASKAL{ḪI.A} na-aš-za`
-> שהם הַמִּצְפִּים – דרכי האויב אשר (להם),
+> שהם הַמִּצְפִּים – את דרכי האויב אשר (להם)
 - **פירוק:** `ku-〈i〉-e-eš` – kui- "which", nom. pl. ("שהם"); `MA-AD-GA-LA-TI` – MADGALTU "watch-post", pl. ("המצפים"); `ŠA {LÚ}KÚR ku-i-e-eš KASKAL{ḪI.A}` – ŠA "of" + LÚ.KÚR "enemy" + kui- "which" + KASKAL "road", pl. ("דרכי האויב אשר").
 
 ### 15.4
 `BE-EL MA-AD-⸢GAL₉⸣-TI kap-pu-u-wa-an ḫar-du na-aš-za GUL-aš-*ša*-an ḫar-du`
-> יספור אותן אדון הַמִּצְפֶּה, ויחזיק אותן רשומות.
+> יספור אדון הַמִּצְפֶּה, ויחזיק אותן רשומות.
 - **פירוק:** `BE-EL MA-AD-⸢GAL₉⸣-TI` – BĒLU "lord" + MADGALTU "watch-post" ("אדון המצפה"); `kap-pu-u-wa-an ḫar-du` – kappuwai- "count", part. + ḫar(k)- "have", imp. 3sg ("יספור"); `GUL-aš-*ša*-an ḫar-du` – GUL-ašš- "scratch, record", part. + ḫar(k)- "hold", imp. 3sg ("יחזיק … רשומות").
 
 ### 15.5
 `nam-ma 1 KASKAL 3 {LÚ.MEŠ}NÍ.ZU-TIM ḫar-kán-du še-er-ma-aš-*ša*-an`
-> ועוד: שלושה סיירים יחזיקו דרך אחת, ומעליהם
-- **פירוק:** `nam-ma` – namma "further" ("ועוד"); `1 KASKAL` – "one road" ("דרך אחת"); `3 {LÚ.MEŠ}NÍ.ZU-TIM` – "three scouts" ("שלושה סיירים"); `ḫar-kán-du` – ḫar(k)- "hold", imp. 3pl ("יחזיקו"); `še-er-ma-aš-*ša*-an` – šer "above" + =ma + =šmaš "them" ("ומעליהם").
+> ועוד: שלושה סיירים יחזיקו דרך אחת, ועליהם (כממונים)
+- **פירוק:** `nam-ma` – namma "further" ("ועוד"); `1 KASKAL` – "one road" ("דרך אחת"); `3 {LÚ.MEŠ}NÍ.ZU-TIM` – "three scouts" ("שלושה סיירים"); `ḫar-kán-du` – ḫar(k)- "hold", imp. 3pl ("יחזיקו"); `še-er-ma-aš-*ša*-an` – šer "above" + =ma + =šmaš "them" ("ועליהם").
 
 ### 15.6
 `3 {LÚ.MEŠ}⸢DUGUD⸣ ú-e-ḫa-an-da-ru`
@@ -297,11 +298,12 @@
 > רשומים; ואת הנכבדים של המקום השני, של המקום השלישי,
 - **פירוק:** `⸢GUL⸣-aš-ša-an ḫar-du` – GUL-ašš- "record", part. + ḫar(k)- "hold", imp. 3sg ("יחזיק … רשומים"); `{LÚ.MEŠ}DUGUD` – "dignitaries" ("הנכבדים"); `2! pé-e-da-an` – "of the second place (= rank)" ("של המקום השני"); `3 pé-e-da-an` – "of the third place" ("של המקום השלישי").
 - **הערות:** "מקום" הוא דרגה, כמו בסדר הירושה של המלכים (TP 28).
+- **הערת שוליים:** "מקום" הוא כאן דרגה: הנכבדים שבדרגה השנייה, השלישית והרביעית.
 
 ### 16.3
 `4 pé-e-da-an pé-di ša-a-ak-ki ma-a-an {LÚ}KÚR-ma ku-wa-pí`
-> של המקום הרביעי, יידע במקומם. ואם האויב במקום כלשהו
-- **פירוק:** `4 pé-e-da-an` – "of the fourth place" ("של המקום הרביעי"); `pé-di` – peda- "place", d.-l. sg. ("במקומם"); `ša-a-ak-ki` – šakk- "know", pres. 3sg ("יידע"); `ma-a-an` – mān "if" ("אם"); `{LÚ}KÚR-ma` – LÚ.KÚR "enemy" ("האויב"); `ku-wa-pí` – kuwapi "somewhere, sometime" ("במקום כלשהו").
+> של המקום הרביעי, יידע (כל אחד) במקומו. ואם האויב במקום כלשהו
+- **פירוק:** `4 pé-e-da-an` – "of the fourth place" ("של המקום הרביעי"); `pé-di` – peda- "place", d.-l. sg. ("במקומו"); `ša-a-ak-ki` – šakk- "know", pres. 3sg ("יידע"); `ma-a-an` – mān "if" ("אם"); `{LÚ}KÚR-ma` – LÚ.KÚR "enemy" ("האויב"); `ku-wa-pí` – kuwapi "somewhere, sometime" ("במקום כלשהו").
 
 ### 16.4
 `wa-al-aḫ-zi nu ÉRIN{MEŠ} {LÚ*}KÚR* u-ur-ki-in ⸢UD 3{KAM⸣} na-an-na-ú`
@@ -333,9 +335,9 @@
 
 ### 17.2
 `MA-ḪAR {D}UTU-ŠI u-un-na-ú wa-aš-túl-la-aš-ša EN{MEŠ}-uš ⸢ú-wa⸣-te-⸢ed⸣-du`
-> ייסע ויבוא לפני שִׁמְשִׁי, ויביא את אֲדוֹנֵי החטא.
-- **פירוק:** `MA-ḪAR {D}UTU-ŠI` – "before My Sun" ("לפני שמשי"); `u-un-na-ú` – unna- "drive (here)", imp. 3sg ("ייסע ויבוא"); `wa-aš-túl-la-aš-ša EN{MEŠ}-uš` – waštul "sin", gen. + EN "lord", acc. pl. ("אדוני החטא"); `⸢ú-wa⸣-te-⸢ed⸣-du` – uwate- "bring", imp. 3sg ("יביא").
-- **הערות:** "אדוני החטא" הם מי שהחטא שלהם, כמו "אדון הדם" בצו של תֶּלִיפִּינוּ (TP 49).
+> ייסע ויבוא לפני שִׁמְשִׁי, ויביא את בעלי החטא.
+- **פירוק:** `MA-ḪAR {D}UTU-ŠI` – "before My Sun" ("לפני שמשי"); `u-un-na-ú` – unna- "drive (here)", imp. 3sg ("ייסע ויבוא"); `wa-aš-túl-la-aš-ša EN{MEŠ}-uš` – waštul "sin", gen. + EN "lord", acc. pl. ("בעלי החטא"); `⸢ú-wa⸣-te-⸢ed⸣-du` – uwate- "bring", imp. 3sg ("יביא").
+- **הערות:** "בעלי החטא" הם מי שהחטא שלהם, כמו "אדון הדם" בצו של תֶּלִיפִּינוּ (TP 49).
 
 ## § 18 – הערים המבוצרות
 
@@ -367,8 +369,8 @@
 
 ### 18.6
 `[ḫu-u-da]-a-ak-[pát] ⸢ú-e-te⸣-ed-[du na-aš pa-a]ḫ-ḫa-aš-nu-ud-du na-aš an-da`
-> מיד ממש יבנה אותן, וישמור אותן, ואותן
-- **פירוק:** `[ḫu-u-da]-a-ak-[pát]` – ḫūdāk "at once" + =pat ("מיד ממש"); `⸢ú-e-te⸣-ed-[du` – wete- "build", imp. 3sg ("יבנה"); `pa-a]ḫ-ḫa-aš-nu-ud-du` – paḫšanu- "guard", imp. 3sg ("ישמור"); `na-aš an-da` – nu + =aš "them" + anda ("ואותן").
+> תכף ומיד יבנה אותן, וישמור אותן, ואותן
+- **פירוק:** `[ḫu-u-da]-a-ak-[pát]` – ḫūdāk "at once" + =pat ("תכף ומיד"); `⸢ú-e-te⸣-ed-[du` – wete- "build", imp. 3sg ("יבנה"); `pa-a]ḫ-ḫa-aš-nu-ud-du` – paḫšanu- "guard", imp. 3sg ("ישמור"); `na-aš an-da` – nu + =aš "them" + anda ("ואותן").
 
 ### 18.7
 `ḫi-i-la-aš i-wa-ar wa-aḫ-nu-ud-⸢du⸣`
@@ -380,19 +382,19 @@
 
 ### 19.1
 `⸢ar!⸣-ḫa-ma-aš ⸢4? gí⸣-pé-⸢eš⸣-šar ⸢e-eš-tu⸣ nam-ma-aš`
-> והחוצה תהיה ארבע? אַמּוֹת; ועוד, היא
+> והחוצה תהיה (החומה?) ארבע(?) אַמּוֹת; ועוד, היא
 - **פירוק:** `⸢ar!⸣-ḫa-ma-aš` – arḫa "out, away" + =ma + =aš "it" ("והחוצה"); `⸢4? gí⸣-pé-⸢eš⸣-šar` – 4(?) + gipeššar "cubit" ("ארבע אמות"); `⸢e-eš-tu⸣` – eš- "be", imp. 3sg ("תהיה"); `nam-ma-aš` – namma "further" + =aš "it" ("ועוד, היא").
 - **נוסחים:** KBo 50.277+ קורא "חמש?" (`5? ⸢gi⸣-pé-⸢eš-šar⸣`). הנושא אבד או נאמר לפני כן: אולי החומה.
 
 ### 19.2
 `⸢{URUDU}⸣ḫé-ia-wa-al-li-it ma-ri-ia-wa-an-ni-it an-da wa-aḫ-nu-wa-an-za`
-> מוקפת בחֶיַוַלִּי(?) של נחושת (ו)*בגדר*
+> תהיה מוקפת בחֶיַוַלִּי(?) של נחושת (ו)*בגדר*.
 - **פירוק:** `⸢{URUDU}⸣ḫé-ia-wa-al-li-it` – ḫeyawalli-, a copper object, not known, instr. ("בחיולי של נחושת"); `ma-ri-ia-wa-an-ni-it` – mariyawanna- "fence, railing", instr. ("בגדר"); `an-da wa-aḫ-nu-wa-an-za` – anda waḫnu- "surround", part. nom. sg. ("מוקפת").
 - **הערות:** *ḫeyawalli-* אינו ידוע; הסימן `{URUDU}` אומר שהוא של נחושת. *mariyawanna-* – לפי TLHdig בלבד; המילה אינה נמצאת בטקסטים החתיים האחרים שבידינו.
 
 ### 19.3
 `e-eš-tu ma-ri-ia-wa-an-na-ma-kán pé-ra-an ar-ḫa`
-> תהיה. *והגדר* תהיה, בצידה הקדמי,
+> *והגדר* תהיה, בצידה הקדמי,
 - **פירוק:** `e-eš-tu` – eš- "be", imp. 3sg ("תהיה"); `ma-ri-ia-wa-an-na-ma-kán` – mariyawanna- "fence, railing" + =ma ("הגדר"); `pé-ra-an ar-ḫa` – peran arḫa "along in front" ("בצידה הקדמי").
 
 ### 19.4
@@ -412,9 +414,9 @@
 
 ### 20.2
 `GAM-an-da ⸢2? gi-pé⸣-[šar] da-an-te-eš a-ša-an-du še-er ar-ḫa-ia-⸢at⸣-k[án]`
-> תהיינה מוּצָאוֹת למטה שתי? אַמּוֹת; ולמעלה, לרוחב,
-- **פירוק:** `GAM-an-da` – kattanda "down" ("למטה"); `⸢2? gi-pé⸣-[šar]` – 2(?) + gipeššar "cubit" ("שתי אמות"); `da-an-te-eš a-ša-an-du` – dā- "take", part. nom. pl. + eš- "be", imp. 3pl ("תהיינה מוצאות"); `še-er ar-ḫa-ia-⸢at⸣-k[án]` – šer "above" + arḫaya "across, outward" ("ולמעלה, לרוחב").
-- **הערות:** "מוצאות" – העפר נלקח מהן: עומקן שתי אמות.
+> תהיינה חפורות למטה שתי(?) אַמּוֹת; ולמעלה, לרוחב,
+- **פירוק:** `GAM-an-da` – kattanda "down" ("למטה"); `⸢2? gi-pé⸣-[šar]` – 2(?) + gipeššar "cubit" ("שתי אמות"); `da-an-te-eš a-ša-an-du` – dā- "take", part. nom. pl. + eš- "be", imp. 3pl ("תהיינה חפורות"); `še-er ar-ḫa-ia-⸢at⸣-k[án]` – šer "above" + arḫaya "across, outward" ("ולמעלה, לרוחב").
+- **הערות:** "חפורות" – מילולית "לקוחות": העפר נלקח מהן: עומקן שתי אמות.
 
 ### 20.3
 `2 gi-pé-šar a-ša-⸢an⸣-du ku-it-ma-an URU-an ú-i-du-⸢ma⸣-a[n-zi]`
@@ -448,7 +450,7 @@
 
 ### 21.1
 `nam-m[a Š]A KÁ.GAL{ḪI.A}-TIM lu-uš-ta-ni-ia-aš i-la-na-aš SAG.DU{ME.EŠ}-uš`
-> ועוד: ראשי המדרגות של השערים הגדולים (ו)של הפשפשים
+> ועוד: ראשי המדרגות של השערים הגדולים (ו)של השערים הקטנים
 - **פירוק:** `nam-m[a` – namma "further" ("ועוד"); `Š]A KÁ.GAL{ḪI.A}-TIM` – ŠA "of" + KÁ.GAL "great gate", pl. ("של השערים הגדולים"); `lu-uš-ta-ni-ia-aš` – luštani- "postern", gen. ("של הפשפשים"); `i-la-na-aš SAG.DU{ME.EŠ}-uš` – ilana- "step", gen. + SAG.DU "head", pl. ("ראשי המדרגות").
 
 ### 21.2
@@ -464,7 +466,7 @@
 
 ### 21.4
 `BÀD-⸢ma⸣ pu-ru-ut ti-ia-u-wa-an-zi 2-⸢an⸣ al-la-⸢a⸣-an e-eš-du`
-> והחומה, להנחת החומר, תהיה …? פעמיים;
+> והחומה, להנחת הַחֹמֶר (של הטיח), תהיה …? פעמיים;
 - **פירוק:** `BÀD-⸢ma⸣` – BÀD "wall" + =ma ("והחומה"); `pu-ru-ut ti-ia-u-wa-an-zi` – purut "clay, plaster" + dai- "put", inf. ("להנחת החומר"); `2-⸢an⸣` – "twofold, for the second time" ("פעמיים"); `al-la-⸢a⸣-an` – a word not known, participle(?) ("…?"); `e-eš-du` – eš- "be", imp. 3sg ("תהיה").
 
 ### 21.5
@@ -508,7 +510,7 @@
 
 ### 22.6
 `pu-ru-ut-ti-ia-aš-ša-an GU₄ UDU ANŠE.KUR.RA *〈〈x〉〉 ANŠE.GÌR.NUN.NA*`
-> ואל החומר – שוורים, צאן, סוסים, פרדים
+> ואל הַחֹמֶר – שוורים, צאן, סוסים, פרדים
 - **פירוק:** `pu-ru-ut-ti-ia-aš-ša-an` – purut "clay, plaster", d.-l. + =ya "and" ("ואל החומר"); `GU₄` – GU₄ "ox" ("שוורים"); `UDU` – UDU "sheep" ("צאן"); `ANŠE.KUR.RA` – "horse" ("סוסים"); `ANŠE.GÌR.NUN.NA*` – "mule" ("פרדים").
 
 ### 22.7
@@ -569,8 +571,8 @@
 
 ### 24.3
 `me-ek-k[i-pát ḫ]a-an-da-an e-eš-du ma-a-an {LÚ}KÚR k[u-it]`
-> יהיה מוכן הרבה ממש; ואם האויב
-- **פירוק:** `me-ek-k[i-pát` – mekki "much" + =pat ("הרבה ממש"); `ḫ]a-an-da-an e-eš-du` – ḫandai- "prepare", part. + eš- "be", imp. 3sg ("יהיה מוכן"); `ma-a-an` – mān "if" ("אם"); `{LÚ}KÚR` – "enemy" ("האויב").
+> יהיה מוכן הרבה מאוד; ואם האויב
+- **פירוק:** `me-ek-k[i-pát` – mekki "much" + =pat ("הרבה מאוד"); `ḫ]a-an-da-an e-eš-du` – ḫandai- "prepare", part. + eš- "be", imp. 3sg ("יהיה מוכן"); `ma-a-an` – mān "if" ("אם"); `{LÚ}KÚR` – "enemy" ("האויב").
 
 ### 24.4
 `URU-an ⸢ḫa⸣-[a]t-kiš-nu-zi [k]e-e-ez-za-an-kán {U[R]U}t[i-`
@@ -598,7 +600,7 @@
 
 ### 26.2
 `GIŠ-ru{ḪI.A} ki!-⸢iš⸣-ša-an ḫa-an-ta-ed-du ḫa-an-ta-az-at-kán 12 ga-lu-lu-pa-aš`
-> יכין כך: בחזית שתים־עשרה אצבעות
+> יכין כך: בחזית (בעובי) שתים־עשרה אצבעות
 - **פירוק:** `GIŠ-ru{ḪI.A}` – GIŠ "wood", pl. ("עצי", בשורה הקודמת); `ki!-⸢iš⸣-ša-an` – kiššan "thus" ("כך"); `ḫa-an-ta-ed-du` – ḫandai- "prepare", imp. 3sg ("יכין"); `ḫa-an-ta-az-at-kán` – ḫant- "front, forehead", abl. + =at "they" ("בחזית"); `12 ga-lu-lu-pa-aš` – 12 + kalulupa- "finger" ("שתים־עשרה אצבעות").
 - **נוסחים:** KBo 50.280a+: "חמש אצבעות" (`5 ⸢ŠU⸣.SI{ḪI.A}`).
 - **הערות:** "החזית" היא כנראה העובי: הצד החתוך של בול העץ.
@@ -628,7 +630,7 @@
 
 ### 27.1
 `nu an-da ši-ia-an ⸢e⸣-eš-tu na-at-za EGIR-an MU{KAM}-ti MU-ti`
-> ויהיה חתום בפנים, ושנה שנה
+> ויהיה (העץ) חתום בפנים, ושנה שנה
 - **פירוק:** `an-da ši-ia-an` – anda šai- "seal", part. n. ("חתום בפנים"); `⸢e⸣-eš-tu` – eš- "be", imp. 3sg ("יהיה"); `MU{KAM}-ti MU-ti` – MU.KAM "year", d.-l., repeated ("שנה שנה").
 
 ### 27.2
@@ -642,11 +644,12 @@
 > בתי המלך, בתי השוורים, בתי החותם, בתי־הַתַּרְנוּ, אשר הם קדמונים,
 - **פירוק:** `É⸢{MEŠ}⸣ LUGAL` – É "house", pl. + LUGAL "king" ("בתי המלך"); `É⸢{MEŠ}.GU₄⸣` – "cattle-houses" ("בתי השוורים"); `É {NA₄}KIŠIB{ḪI.A}` – "seal-houses", storehouses ("בתי החותם"); `{É}tar-nu-u-e-eš` – tarnu-, a building, nom. pl. ("בתי־התרנו"); `ku-e` – kui- "which", n. pl. ("אשר"); `ka-ru-⸢ú⸣-i-li` – karuili- "old, former" ("קדמונים").
 - **הערות:** *tarnu-* הוא בניין; תפקידו אינו נאמר כאן.
+- **הערת שוליים:** בית החותם: מחסן, שדלתו נעולה בחותם. תַּרְנוּ וקָרִימִּי (28.3) הם שמות של בניינים; בית־הקרימי הוא מבתי האלים (30.4).
 
 ### 27.4
 `na-at ⸢ar-ḫa⸣ ar-ri-ir-ra-an-du na-at da-a-an EGIR-pa ne-e-u-it`
-> יגרדו אותם כליל, ושנית, בחזרה,
-- **פירוק:** `na-at` – nu + =at "them" ("אותם"); `⸢ar-ḫa⸣ ar-ri-ir-ra-an-du` – arḫa arrirra- "scrape off", imp. 3pl ("יגרדו כליל"); `da-a-an` – dān "a second time" ("שנית"); `EGIR-pa` – EGIR-pa "back, again" ("בחזרה"); `ne-e-u-it` – newa- "new", instr. ("חדש", בשורה הבאה).
+> יגרדו אותם כליל, ושוב, שנית,
+- **פירוק:** `na-at` – nu + =at "them" ("אותם"); `⸢ar-ḫa⸣ ar-ri-ir-ra-an-du` – arḫa arrirra- "scrape off", imp. 3pl ("יגרדו כליל"); `da-a-an` – dān "a second time" ("שנית"); `EGIR-pa` – EGIR-pa "back, again" ("ושוב"); `ne-e-u-it` – newa- "new", instr. ("חדש", בשורה הבאה).
 
 ### 27.5
 `ú-i-la-ni-it ḫa-ni-iš-ša-an-du na-at ta-a-an EGIR-pa ne-wa-aḫ-ḫa-an-du`
@@ -690,7 +693,7 @@
 
 ### 29.2
 `a-ar-ta-ḫi-uš ú-e-ḫa-an-da-ru na-aš ⸢uš⸣-kán-du ku-i-ša-kán`
-> יסובבו (בהם), ויהיו רואים אותם; ואשר
+> יסובבו (ביניהם), ויהיו רואים אותם; ואשר
 - **פירוק:** `a-ar-ta-ḫi-uš` – artaḫḫi- "drain", acc. pl. ("הביבים", בשורה הקודמת); `ú-e-ḫa-an-da-ru` – weḫ- "turn, go round", mid. imp. 3pl ("יסובבו"); `na-aš` – nu + =aš "them" ("אותם"); `⸢uš⸣-kán-du` – au(š)- "see", iterative imp. 3pl ("יהיו רואים"); `ku-i-ša-kán` – kui- "which(ever)", nom. sg. ("ואשר").
 
 ### 29.3
@@ -719,6 +722,7 @@
 `nu-za {LÚ.MEŠ}ŠU.GI {LÚ.MEŠ}SANGA {LÚ.MEŠ}GUDU₁₂ {MUNUS.MEŠ}AMA.DINGIR kap-pu-u-ed-du`
 > יספור את הזקנים, הכוהנים, הַמְּשׁוּחִים, אִמּוֹת הָאֵל,
 - **פירוק:** `{LÚ.MEŠ}ŠU.GI` – "elder", pl. ("הזקנים"); `{LÚ.MEŠ}SANGA` – "priest", pl. ("הכוהנים"); `{LÚ.MEŠ}GUDU₁₂` – "anointed", pl. ("המשוחים"); `{MUNUS.MEŠ}AMA.DINGIR` – "mother of the god", pl. ("אמות האל"); `kap-pu-u-ed-du` – kappuwai- "count", imp. 3sg ("יספור").
+- **הערת שוליים:** הַמְּשׁוּחִים ו"אִמּוֹת הָאֵל" (ובקיצור "הָאִמּוֹת") הם משרתי בית האל, לצד הכוהנים.
 
 ### 30.3
 `nu-uš-ma-aš ki-iš-ša-an me-ma-ú ke-e-da-ni-wa-aš-ša-an URU-ri`
@@ -769,8 +773,8 @@
 
 ### 32.1
 `nam-ma-aš-ša-an DINGIR{MEŠ}-aš na-aḫ-šar-az ti-ia-an e-eš-du A-NA {D}10-ma-aš-ša-an`
-> ועוד: יראה מפני הָאֵלִים תהיה שׂוּמה; ומפני אֵל הַסְּעָרָה
-- **פירוק:** `nam-ma-aš-ša-an` – namma "further" ("ועוד"); `DINGIR{MEŠ}-aš` – DINGIR "god", d.-l. pl. ("מפני האלים"); `na-aḫ-šar-az` – naḫšaratt- "fear, reverence", nom. sg. ("יראה"); `ti-ia-an e-eš-du` – dai- "put", part. n. + eš- "be", imp. 3sg ("תהיה שומה"); `A-NA {D}10-ma-aš-ša-an` – ANA "to" + D.10 "Storm-god" + =ma ("ומפני אל הסערה").
+> ועוד: יראה מפני הָאֵלִים תושם; ומפני אֵל הַסְּעָרָה
+- **פירוק:** `nam-ma-aš-ša-an` – namma "further" ("ועוד"); `DINGIR{MEŠ}-aš` – DINGIR "god", d.-l. pl. ("מפני האלים"); `na-aḫ-šar-az` – naḫšaratt- "fear, reverence", nom. sg. ("יראה"); `ti-ia-an e-eš-du` – dai- "put", part. n. + eš- "be", imp. 3sg ("תושם"); `A-NA {D}10-ma-aš-ša-an` – ANA "to" + D.10 "Storm-god" + =ma ("ומפני אל הסערה").
 
 ### 32.2
 `na-aḫ-šar-az me-ek-ki ki!-it-ta-ru ma-a-an É DINGIR-LIM-ia ku-it-⸢ki⸣`
@@ -786,6 +790,7 @@
 `EGIR-pa SIG₅-aḫ-ḫa-an-du na-aš-ma-kán A-NA {D}10 ku-iš-ki BI-IB-RU`
 > יתקנו אותו. ואם לאֵל הַסְּעָרָה בִּיבְרוּ כלשהו,
 - **פירוק:** `EGIR-pa SIG₅-aḫ-ḫa-an-du` – EGIR-pa SIG₅-aḫḫ- "repair", imp. 3pl ("יתקנו"); `na-aš-ma-kán` – našma "or (if)" ("ואם"); `A-NA {D}10` – ANA "to" + "Storm-god" ("לאל הסערה"); `ku-iš-ki BI-IB-RU` – kuiški "some" + BIBRU "animal-shaped cup" ("ביברו כלשהו").
+- **הערת שוליים:** בִּיבְרוּ: גביע בדמות חיה.
 
 ### 32.5
 `na-aš-ma-kán ta-me-e-da-ni? DINGIR-LIM ku-e-da-ni Ú-NU-TUM ḫar-kán`
@@ -821,9 +826,9 @@
 
 ### 33.5
 `na-an EGIR-pa ḫu-u-da-a-ak i-ia-an-du`
-> יעשו אותו מחדש, מיד.
-- **פירוק:** `na-an` – nu + =an "him" ("אותו"); `EGIR-pa … i-ia-an-du` – EGIR-pa iya- "make again, appoint", imp. 3pl ("יעשו מחדש"); `ḫu-u-da-a-ak` – ḫūdāk "at once" ("מיד").
-- **הערות:** "לעשות" כוהן – למנות אותו.
+> ימנו (אחד כזה) מחדש, מיד.
+- **פירוק:** `na-an` – nu + =an "him" ("(אחד כזה)"); `EGIR-pa … i-ia-an-du` – EGIR-pa iya- "make again, appoint", imp. 3pl ("ימנו מחדש"); `ḫu-u-da-a-ak` – ḫūdāk "at once" ("מיד").
+- **הערות:** מילולית "יעשו אותו": "לעשות" כוהן – למנות אותו.
 
 ### 33.6
 `A-NA {GIŠ}TIR{ḪI.A}-ia š[u-u]p-⸢pé⸣-eš-na-aš na-aḫ-šar-[r]a-⸢az⸣ ki-it-ta-r[u]`
@@ -852,7 +857,7 @@
 
 ### 34.4
 `nu-⸢uš⸣-ši ka-ru-ú-i-li-ia-az ku-it SÍSKUR na-at-ši`
-> והמנחה אשר לה מקדם –
+> והמנחה אשר לה מִקֶּדֶם –
 - **פירוק:** `nu-⸢uš⸣-ši` – nu + =šši "to it" ("לה"); `ka-ru-ú-i-li-ia-az` – karuiliyaz "from of old" ("מקדם"); `ku-it SÍSKUR` – kui- "which" + SÍSKUR "offering" ("המנחה אשר"); `na-at-ši` – nu + =at "it" + =ši "to it" ("אותה לה", בשורה הבאה).
 
 ### 34.5
@@ -897,19 +902,19 @@
 
 ### 36.2
 `SIG₅-in ḫa-aš-ši-kán-du nu-⸢uš-ša⸣-an kat-ta ar-nu-uš-kán-du`
-> ידונו היטב, ויביאו (אותם) לסוף.
-- **פירוק:** `SIG₅-in` – SIG₅-in "well" ("היטב"); `ḫa-aš-ši-kán-du` – ḫanna- "judge", iterative imp. 3pl ("ידונו"); `kat-ta ar-nu-uš-kán-du` – katta arnu- "bring down, conclude", iterative imp. 3pl ("יביאו לסוף").
+> ידונו היטב, ויביאו (אותם) לידי סיום.
+- **פירוק:** `SIG₅-in` – SIG₅-in "well" ("היטב"); `ḫa-aš-ši-kán-du` – ḫanna- "judge", iterative imp. 3pl ("ידונו"); `kat-ta ar-nu-uš-kán-du` – katta arnu- "bring down, conclude", iterative imp. 3pl ("יביאו לידי סיום").
 - **הקבלה:** [equivalent] דברים טז:יח – `שֹׁפְטִים וְשֹׁטְרִים תִּתֶּן לְךָ בְּכָל שְׁעָרֶיךָ` (דברים טז:יח): דין בכל עיר. שם ממנים לו אנשים; כאן יושבים בו פקיד המלך, נציב העיר וזקניה יחד.
 
 ### 36.3
 `ka-ru-ú-li-ia-az-⸢ia ma⸣-aḫ-ḫa-an KUR.KUR-kán an-da ḫu-ur-ki-la-aš`
-> וכפי שמקדם, בתוך הארצות, על תועבה
+> וכפי שֶׁמִּקֶּדֶם, בתוך הארצות, על תועבה
 - **פירוק:** `ka-ru-ú-li-ia-az-⸢ia ma⸣-aḫ-ḫa-an` – karuiliyaz "from of old" + =ya "and" + maḫḫan "as" ("וכפי שמקדם"); `KUR.KUR-kán an-da` – KUR "land", pl. + anda "in" ("בתוך הארצות"); `ḫu-ur-ki-la-aš` – ḫurkel "abomination, capital sexual crime", gen. ("תועבה").
 
 ### 36.4
 `iš-ḫi-ú-ul i-ia-an ku-e-*da-ni*-aš-kán URU-ri ⸢ku⸣-aš-ke-er na-aš-kán`
-> עשויה חובה: עיר אשר היו הורגים אותם בה –
-- **פירוק:** `iš-ḫi-ú-ul i-ia-an` – išḫiul "obligation" + iya- "make", part. n. ("עשויה חובה"); `ku-e-*da-ni*-aš-kán URU-ri` – kui- "which", d.-l. + =aš "them" + URU "town", d.-l. ("עיר אשר … אותם בה"); `⸢ku⸣-aš-ke-er` – kuen- "kill", iterative pret. 3pl ("היו הורגים").
+> עשויה חובה: עיר אשר היו הורגים בה (את האשמים) –
+- **פירוק:** `iš-ḫi-ú-ul i-ia-an` – išḫiul "obligation" + iya- "make", part. n. ("עשויה חובה"); `ku-e-*da-ni*-aš-kán URU-ri` – kui- "which", d.-l. + =aš "them" + URU "town", d.-l. ("עיר אשר … בה (את האשמים)"); `⸢ku⸣-aš-ke-er` – kuen- "kill", iterative pret. 3pl ("היו הורגים").
 
 ### 36.5
 `ku-wa-aš-kán-du ku-e-da-ni-ma-aš-kán URU-ri ar-ḫa pár-ḫi-iš-ke-er`
@@ -926,12 +931,12 @@
 
 ### 36.7
 `nam-ma ⸢wa-tar-na⸣-aḫ-ḫa-an e-eš-du na-aš-ša-an EGIR-pa le-e`
-> ועוד: יהיה מצוּוֶה – בחזרה אַל
-- **פירוק:** `nam-ma` – namma "further" ("ועוד"); `⸢wa-tar-na⸣-aḫ-ḫa-an e-eš-du` – watarnaḫḫ- "command", part. n. + eš- "be", imp. 3sg ("יהיה מצווה"); `na-aš-ša-an` – nu + =aš "him" ("אותו", בשורה הבאה); `EGIR-pa le-e` – EGIR-pa "back" + lē "not!" ("אַל … בחזרה").
+> ועוד: יהיה מצוּוֶה – אַל
+- **פירוק:** `nam-ma` – namma "further" ("ועוד"); `⸢wa-tar-na⸣-aḫ-ḫa-an e-eš-du` – watarnaḫḫ- "command", part. n. + eš- "be", imp. 3sg ("יהיה מצווה"); `na-aš-ša-an` – nu + =aš "him" ("אותו", בשורה הבאה); `EGIR-pa le-e` – EGIR-pa "back" + lē "not!" ("אַל … בחזרה", בשורה הבאה).
 
 ### 36.8
 `ku-iš-ki ⸢tar⸣-na-i ku-i-ša-an-ša-an EGIR-pa tar-na-i na-an ša-ku-wa-⸢an⸣-za`
-> ישלח אותו אף אחד; ומי שישלח אותו בחזרה – אותו …?
+> ישלח אותו אף אחד בחזרה; ומי שישלח אותו בחזרה – אותו …?
 - **פירוק:** `ku-iš-ki ⸢tar⸣-na-i` – kuiški "anyone" + tarna- "let", pres. 3sg ("ישלח … אף אחד"); `ku-i-ša-an-ša-an` – kui- "who(ever)" + =an "him" ("ומי ש… אותו"); `EGIR-pa tar-na-i` – EGIR-pa tarna- "let back", pres. 3sg ("ישלח בחזרה"); `na-an` – nu + =an "him" ("אותו"); `ša-ku-wa-⸢an⸣-za` – a word not understood; TLHdig: a form of punishment, or "eye" ("…?").
 
 ## § 37 – החגים והדינים
@@ -993,7 +998,7 @@
 > (ו)לאחותו (ו)לחבר אַל יעשה זאת; ושוחד אַל
 - **פירוק:** `⸢NIN-ŠU` – NIN "sister" + -ŠU "his" ("לאחותו"); `{LÚ}a⸣-ri-ši-ia` – ara- "comrade, friend", d.-l. + =ya "and" ("לחבר"); `le-e i-ia-zi` – lē "not!" + iya- "do", pres. 3sg ("אַל יעשה"); `ma-aš-ga-an-na-za` – maškan- "gift, bribe", acc. + =a "and" + =za ("ושוחד"); `le-e ku-iš-ki` – lē "not!" + kuiški "anyone" ("אַל … אף אחד").
 - **הקבלה:** [equivalent] דברים טז:יט – `לֹא תַכִּיר פָּנִים; וְלֹא תִקַּח שֹׁחַד` (דברים טז:יט): אותן שתי אזהרות לשופט, ובאותו סדר: קודם הקרבה אל בעל הדין, אחר כך המתנה.
-- **הערת שוליים:** השוו `לֹא תַכִּיר פָּנִים; וְלֹא תִקַּח שֹׁחַד` (דברים טז:יט).
+- **הערת שוליים:** "לא יעשה זאת": לא יטה את הדין לטובתם. השוו `לֹא תַכִּיר פָּנִים; וְלֹא תִקַּח שֹׁחַד` (דברים טז:יט).
 
 ### 38.3
 `da-a-i ⸢DI-NAM⸣ ša-ra-az-zi kat-te-ra-aḫ-ḫi le-e kat-te-er-ra`
@@ -1045,7 +1050,7 @@
 
 ### 39.7
 `ḫu-u-ma-〈an〉-da-az IGI{ḪI.A}-wa ḫar-ak`
-> הַחְזֵק עיניים בכול.
+> הַחְזֵק עיניים (פקוחות) בכול.
 - **פירוק:** `ḫu-u-ma-〈an〉-da-az` – ḫūmandaz "in every way" ("בכול"); `IGI{ḪI.A}-wa ḫar-ak` – IGI "eye", pl. + ḫar(k)- "hold", imp. 2sg ("החזק עיניים").
 
 ## § 40 – השבוי שבארץ
@@ -1058,7 +1063,7 @@
 
 ### 40.2
 `iš-ḫu-e-eš-ni-it NUMUN{ḪI.A}-it GU₄ UDU IGI{ḪI.A}-wa ḫar-ak nam-ma-an-kán`
-> הַחְזֵק עיניים, בערמה, בזרעים, בשוורים, בצאן; ועוד, לו
+> הַחְזֵק עיניים, בָּעֲרֵמָה (של התבואה), בזרעים, בשוורים, בצאן; ועוד, לו
 - **פירוק:** `iš-ḫu-e-eš-ni-it` – išḫueššar "heap (of grain)", instr. ("בערמה"); `NUMUN{ḪI.A}-it` – NUMUN "seed", pl. instr. ("בזרעים"); `GU₄` – GU₄ "ox" ("בשוורים"); `UDU` – UDU "sheep" ("בצאן"); `IGI{ḪI.A}-wa ḫar-ak` – "keep eyes (on)", imp. 2sg ("החזק עיניים"); `nam-ma-an-kán` – namma "further" + =an "him" ("ועוד, לו").
 
 ### 40.3
@@ -1074,8 +1079,8 @@
 
 ### 40.5
 `nu-uš-ši ⸢NUMUN⸣{ḪI.A} a-ni-ia-pát nam-ma-aš-kán A.ŠÀ{ḪI.A}-it šu-u-wa-an-za e-eš-⸢tu⸣`
-> זְרַע לו אתה עצמך זרעים; ועוד, הוא יהיה מלא בשדות,
-- **פירוק:** `nu-uš-ši` – nu + =šši "for him" ("לו"); `⸢NUMUN⸣{ḪI.A}` – NUMUN "seed", pl. ("זרעים"); `a-ni-ia-pát` – aniya- "sow", imp. 2sg + =pat "yourself" ("זרע … אתה עצמך"); `nam-ma-aš-kán` – namma "further" + =aš "he" ("ועוד, הוא"); `A.ŠÀ{ḪI.A}-it` – A.ŠÀ "field", pl. instr. ("בשדות"); `šu-u-wa-an-za e-eš-⸢tu⸣` – šuwant- "full" + eš- "be", imp. 3sg ("יהיה מלא").
+> זְרַע לו אתה עצמך זרעים; ועוד, שדות יהיו לו בשפע,
+- **פירוק:** `nu-uš-ši` – nu + =šši "for him" ("לו"); `⸢NUMUN⸣{ḪI.A}` – NUMUN "seed", pl. ("זרעים"); `a-ni-ia-pát` – aniya- "sow", imp. 2sg + =pat "yourself" ("זרע … אתה עצמך"); `nam-ma-aš-kán` – namma "further" + =aš "he" ("ועוד"); `A.ŠÀ{ḪI.A}-it` – A.ŠÀ "field", pl. instr. ("בשדות"); `šu-u-wa-an-za e-eš-⸢tu⸣` – šuwant- "full" + eš- "be", imp. 3sg ("יהיו לו בשפע"; מילולית "הוא יהיה מלא בשדות").
 - **הקבלה:** [equivalent] ויקרא יט:לד – `כְּאֶזְרָח מִכֶּם יִהְיֶה לָכֶם הַגֵּר הַגָּר אִתְּכֶם` (ויקרא יט:לד): דאגה לאדם שבא מארץ אחרת. שם הטעם הוא זיכרון; כאן הוא מתואר רק במה שיש לתת לו: זרע, שדות, גבינה וצמר.
 
 ### 40.6
@@ -1097,7 +1102,7 @@
 
 ### 44.3
 `ša-an-ḫ[a-an-t]e-eš a-ša-an-du ⸢nam-ma {LÚ}NÍ.ZU⸣-aš ut-tar na-ak-ki-aḫ-ḫa-an ⸢e⸣-[eš-du]`
-> יהיו מנוקים. ועוד: דבר הסייר יהיה נכבד.
+> יהיו מנוקים. ועוד: דְּבַר הסייר יהיה נכבד.
 - **פירוק:** `ša-ra-a ša-an-ḫ[a-an-t]e-eš` – šarā šanḫ- "clean up", part. nom. pl. ("מנוקים"); `a-ša-an-du` – eš- "be", imp. 3pl ("יהיו"); `⸢nam-ma` – namma "further" ("ועוד"); `{LÚ}NÍ.ZU⸣-aš ut-tar` – LÚ.NÍ.ZU "scout", gen. + uttar "word, matter" ("דבר הסייר"); `na-ak-ki-aḫ-ḫa-an ⸢e⸣-[eš-du]` – nakkiyaḫḫ- "make important", part. n. + eš- "be", imp. 3sg ("יהיה נכבד").
 - **הערות:** "דבר הסייר" – עניינו, או מה שהוא מדווח (14.2).
 
@@ -1121,14 +1126,14 @@
 
 ### 45.4
 `an-da a-ni-ia-mi nam-ma-wa iš-⸢ḫu-e⸣-eš-šar iš-ḫu-aḫ-ḫi nu še-er`
-> אזרע, ועוד אערום ערמה" – ועל (זה)
-- **פירוק:** `an-da a-ni-ia-mi` – anda aniya- "sow in", pres. 1sg ("אזרע"); `nam-ma-wa` – namma "further" + =wa ("ועוד"); `iš-⸢ḫu-e⸣-eš-šar iš-ḫu-aḫ-ḫi` – išḫueššar "heap" + išḫuwai- "pour, heap up", pres. 1sg ("אערום ערמה"); `še-er` – šer "over" ("על").
+> אזרע, ועוד אערום עֲרֵמָה" – ועל (זה)
+- **פירוק:** `an-da a-ni-ia-mi` – anda aniya- "sow in", pres. 1sg ("אזרע"); `nam-ma-wa` – namma "further" + =wa ("ועוד"); `iš-⸢ḫu-e⸣-eš-šar iš-ḫu-aḫ-ḫi` – išḫueššar "heap" + išḫuwai- "pour, heap up", pres. 1sg ("אערום עֲרֵמָה"); `še-er` – šer "over" ("על").
 
 ### 45.5
 `⸢a⸣-ú-wa-⸢ri-ia⸣-aš-pát EN-aš IGI{ḪI.A}-iš ḫu-ia-an-za e-eš-tu`
 > יהיו רצות עיני אדון הַמִּצְפֶּה עצמו.
 - **פירוק:** `⸢a⸣-ú-wa-⸢ri-ia⸣-aš-pát EN-aš` – "lord of the watch-post" + =pat "himself" ("אדון המצפה עצמו"); `IGI{ḪI.A}-iš ḫu-ia-an-za e-eš-tu` – IGI "eye", pl. + ḫuwai- "run", part. + eš- "be", imp. 3sg ("יהיו רצות עיני").
-- **הערות:** מי שמבקש זרעים אומר שיזרע אותם ויערום ערמה, כנראה של תבואה; אדון המצפה משגיח על כך בעצמו.
+- **הערות:** מי שמבקש זרעים אומר שיזרע אותם ויערום עֲרֵמָה, כנראה של תבואה; אדון המצפה משגיח על כך בעצמו.
 
 ### 45.6
 `ma-aḫ-ḫa-an-⸢kán⸣ BURU₁₄-an-za ki-ša-ri na-aš-ta a-pu-u-un A.ŠÀ-LAM ar-ḫa wa-a[r-aš-du]`
@@ -1139,9 +1144,10 @@
 
 ### 46.1
 `⸢ḫar-kán⸣-ta-aš-ša LÚ˽{GIŠ}TUKUL ku-iš ⸢A⸣.ŠÀ{ḪI.A} ta-an-na-a-at-ta-ia`
-> והשדות של איש־הכלי האבוד, והריקות,
-- **פירוק:** `⸢ḫar-kán⸣-ta-aš-ša` – ḫarkant- "lost, perished", gen. + =a "and" ("ו… האבוד"); `LÚ˽{GIŠ}TUKUL` – "man of the tool" ("איש־הכלי"); `ku-iš ⸢A⸣.ŠÀ{ḪI.A}` – kui- "which" + A.ŠÀ "field", pl. ("השדות"); `ta-an-na-a-at-ta-ia` – dannatta- "empty", n. pl. + =ya "and" ("והריקות").
+> והשדות של איש־הכלי שאבד, והשדות הריקים
+- **פירוק:** `⸢ḫar-kán⸣-ta-aš-ša` – ḫarkant- "lost, perished", gen. + =a "and" ("ו… שאבד"); `LÚ˽{GIŠ}TUKUL` – "man of the tool" ("איש־הכלי"); `ku-iš ⸢A⸣.ŠÀ{ḪI.A}` – kui- "which" + A.ŠÀ "field", pl. ("השדות"); `ta-an-na-a-at-ta-ia` – dannatta- "empty", n. pl. + =ya "and" ("והריקים").
 - **הערות:** "איש־הכלי" מחזיק שדות תמורת שירותו; כשהוא אבד, השדות עוברים לאחר (HL1 203–219).
+- **הערת שוליים:** "איש־הכלי": מי שמחזיק שדות תמורת שירותו.
 
 ### 46.2
 `⸢ku⸣-e pí-e-⸢et-ta⸣ ne-et-ta ⸢ḫu-u-ma⸣-an GUL-aš-ša-an e-eš-tu`
@@ -1150,13 +1156,13 @@
 
 ### 46.3
 `ma-aḫ-ḫa-an-ma NAM.RA{ḪI.A} pí-an-⸢zi nu⸣-uš-ši ⸢AŠ-RA⸣ ḫu-u-da-ak`
-> וכאשר נותנים שבויים – מקום, מיד,
+> וכאשר נותנים שבויים – מקום מיד
 - **פירוק:** `ma-aḫ-ḫa-an-ma` – maḫḫan "when" + =ma ("כאשר"); `NAM.RA{ḪI.A}` – NAM.RA "deportee", pl. ("שבויים"); `pí-an-⸢zi` – pai- "give", pres. 3pl ("נותנים"); `nu⸣-uš-ši` – nu + =šši "to him" ("לו", בשורה הבאה); `⸢AŠ-RA⸣` – AŠRU "place" ("מקום"); `ḫu-u-da-ak` – ḫūdāk "at once" ("מיד").
 
 ### 46.4
 `⸢ḫi⸣-in-kán-du gi-im-ra-aš-ša ku-i-e-⸢eš wa⸣-al-ḫu-u-wa-an-te-eš`
-> יגישו לו. ואלה של הַבָּר, אשר הם *לא־מעובדים* –
-- **פירוק:** `⸢ḫi⸣-in-kán-du` – ḫink- "hand over", imp. 3pl ("יגישו"); `gi-im-ra-aš-ša` – gimra- "open country", gen. + =a "and" ("ו… של הבר"); `ku-i-e-⸢eš` – kui- "which", nom. pl. ("אשר"); `wa⸣-al-ḫu-u-wa-an-te-eš` – walḫuwant- "uncultivated(?)", nom. pl. ("לא־מעובדים").
+> יגישו לו. ואלה של שדה הַבָּר, אשר הם *לא־מעובדים* –
+- **פירוק:** `⸢ḫi⸣-in-kán-du` – ḫink- "hand over", imp. 3pl ("יגישו"); `gi-im-ra-aš-ša` – gimra- "open country", gen. + =a "and" ("ו… של שדה הבר"); `ku-i-e-⸢eš` – kui- "which", nom. pl. ("אשר"); `wa⸣-al-ḫu-u-wa-an-te-eš` – walḫuwant- "uncultivated(?)", nom. pl. ("לא־מעובדים").
 
 ### 46.5
 `nu-uš-ma-aš-ša-an ú-e-⸢tum⸣-ma-aš ⸢ud-da-ni-i IGI{ḪI.A}⸣-wa ḫar-ak`
@@ -1227,7 +1233,7 @@
 
 ### 50.2
 `[ -š]a-an NINDA KAŠ le-e ti-an-zi`
-> […]… אַל יָשִׂימוּ לחם (ו)שכר.
+> […]… אַל יָשִׂימוּ לחם (ו)שֵׁכָר.
 - **פירוק:** `NINDA` – NINDA "bread" ("לחם"); `KAŠ` – KAŠ "beer" ("שכר"); `le-e ti-an-zi` – lē "not!" + dai- "put", pres. 3pl ("אַל ישימו").
 
 ### 50.3
@@ -1316,7 +1322,7 @@
 > בְּדֹק זאת.
 - **פירוק:** `na-at-za EGIR-an kap-pu-u-i` – nu + =at "it" + EGIR-an kappuwai- "check", imp. 2sg ("בדוק זאת").
 
-## § 53 – העבדים, החורף והקרח
+## § 53 – העבדים, החורף והַקֶּרַח
 
 ### 53.1
 `na-aš-ma-⸢kán⸣ A-NA SAG.GÉME.ARAD{MEŠ} ku-iš-ki ku-it-ki ar-ḫa`
@@ -1340,34 +1346,34 @@
 
 ### 53.5
 `ŠA TU₇{ḪI.A} AŠ-RI{ḪI.A} SIG₅-ia-aḫ-ḫa-an e-eš-tu e-kán ⸢da⸣-a-⸢an⸣`
-> מקומות התבשילים יהיו מתוקנים. קרח לקוח
-- **פירוק:** `ŠA TU₇{ḪI.A} AŠ-RI{ḪI.A}` – ŠA "of" + TU₇ "stew", pl. + AŠRU "place", pl. ("מקומות התבשילים"); `SIG₅-ia-aḫ-ḫa-an e-eš-tu` – SIG₅-iyaḫḫ- "put in good order", part. + eš- "be", imp. 3sg ("יהיו מתוקנים"); `e-kán` – eka- "ice, cold", acc. ("קרח"); `⸢da⸣-a-⸢an⸣` – dā- "take", part. n. ("לקוח").
+> מקומות התבשילים יהיו מתוקנים. קֶרַח
+- **פירוק:** `ŠA TU₇{ḪI.A} AŠ-RI{ḪI.A}` – ŠA "of" + TU₇ "stew", pl. + AŠRU "place", pl. ("מקומות התבשילים"); `SIG₅-ia-aḫ-ḫa-an e-eš-tu` – SIG₅-iyaḫḫ- "put in good order", part. + eš- "be", imp. 3sg ("יהיו מתוקנים"); `e-kán` – eka- "ice, cold", acc. ("קרח"); `⸢da⸣-a-⸢an⸣` – dā- "take", part. n. ("יילקח", בשורה הבאה).
 
 ### 53.6
 `e-eš-tu É ŠU-RI-PÍ ⸢ú-e-da⸣-an e-eš-tu`
-> יהיה, (ו)בית קרח יהיה בנוי.
+> יילקח, (ו)בית קֶרַח יהיה בנוי.
 - **פירוק:** `e-eš-tu` – eš- "be", imp. 3sg ("יהיה"); `É ŠU-RI-PÍ` – É "house" + ŠURĪPU "ice" ("בית קרח"); `⸢ú-e-da⸣-an e-eš-tu` – wete- "build", part. n. + eš- "be", imp. 3sg ("יהיה בנוי").
 - **הערות:** הקרח ובית הקרח באים מיד אחרי מלאכת החורף: כנראה אוספים אותו בחורף ושומרים אותו בבית מיוחד.
-- **הערת שוליים:** בית קרח: מחסן שבו נשמר, כנראה, הקרח שנאסף בחורף.
+- **הערת שוליים:** בית קֶרַח: מחסן שבו נשמר, כנראה, הקרח שנאסף בחורף.
 
 ## § 54 – הירקות והמנות
 
 ### 54.1
 `nam-ma-za ŠA {GIŠ}MÚ.SAR gi-im-ra-aš-ša SAR EGIR-an kap-pu-wa-an`
-> ועוד: את הירקות של גן הירק ושל הַבָּר – בדוקים
-- **פירוק:** `nam-ma-za` – namma "further" ("ועוד"); `ŠA {GIŠ}MÚ.SAR` – ŠA "of" + "vegetable garden" ("של גן הירק"); `gi-im-ra-aš-ša` – gimra- "open country", gen. + =a "and" ("ושל הבר"); `SAR` – SAR "vegetables, plants" ("הירקות"); `EGIR-an kap-pu-wa-an` – EGIR-an kappuwai- "check", part. n. ("בדוקים").
+> ועוד: את הירקות של גן הירק ושל שדה הַבָּר – בדוקים
+- **פירוק:** `nam-ma-za` – namma "further" ("ועוד"); `ŠA {GIŠ}MÚ.SAR` – ŠA "of" + "vegetable garden" ("של גן הירק"); `gi-im-ra-aš-ša` – gimra- "open country", gen. + =a "and" ("ושל שדה הבר"); `SAR` – SAR "vegetables, plants" ("הירקות"); `EGIR-an kap-pu-wa-an` – EGIR-an kappuwai- "check", part. n. ("בדוקים").
 
 ### 54.2
 `[ḫar]-ak na-at wa-ar-pí ti-ia-an ⸢e-eš-tu⸣ A-NA GU₄{ḪI.A} pé-re-eš-ḫa-an-na-aš-ša`
-> הַחְזֵק; ויהיו שׂוּמים *במעגל*. ולשוורים ול־ …?
-- **פירוק:** `[ḫar]-ak` – ḫar(k)- "hold", imp. 2sg ("החזק"); `wa-ar-pí` – warpa- "circle, enclosure", d.-l. ("במעגל"); `ti-ia-an ⸢e-eš-tu⸣` – dai- "put", part. n. + eš- "be", imp. 3sg ("יהיו שומים"); `A-NA GU₄{ḪI.A}` – ANA "to" + GU₄ "ox", pl. ("לשוורים"); `pé-re-eš-ḫa-an-na-aš-ša` – a word not known + =a "and" ("ול־ …?").
+> הַחְזֵק; ויושמו *במעגל*. ולשוורים ול־ …?
+- **פירוק:** `[ḫar]-ak` – ḫar(k)- "hold", imp. 2sg ("החזק"); `wa-ar-pí` – warpa- "circle, enclosure", d.-l. ("במעגל"); `ti-ia-an ⸢e-eš-tu⸣` – dai- "put", part. n. + eš- "be", imp. 3sg ("יושמו"); `A-NA GU₄{ḪI.A}` – ANA "to" + GU₄ "ox", pl. ("לשוורים"); `pé-re-eš-ḫa-an-na-aš-ša` – a word not known + =a "and" ("ול־ …?").
 - **נוסחים:** KUB 31.89+: `wa-ar-ḫu-nu-wa-an-te-eš a-ša-an-[` – "יהיו סבוכים" (= צומחים בצפיפות).
 - **הערות:** "במעגל" – כנראה בתוך גדר.
 
 ### 54.3
 `[ ]x ḪA.LA-az nu a-pu-u-un ḪA.LA az-zi-[z]i-kán-du kal-la-ra-an-ni-ma`
-> […]… מן החלק; והם יאכלו את החלק ההוא; ואילו *לרעה*
-- **פירוק:** `ḪA.LA-az` – ḪA.LA "share, ration", abl. ("מן החלק"); `a-pu-u-un ḪA.LA` – apa- "that" + ḪA.LA "share", acc. ("את החלק ההוא"); `az-zi-[z]i-kán-du` – ed- "eat", iterative imp. 3pl ("יאכלו"); `kal-la-ra-an-ni-ma` – kallaratar "ill, excess(?)", d.-l. + =ma ("ואילו לרעה").
+> […]… מן המנה; והם יאכלו את המנה ההיא; ואילו *לרעה*
+- **פירוק:** `ḪA.LA-az` – ḪA.LA "share, ration", abl. ("מן המנה"); `a-pu-u-un ḪA.LA` – apa- "that" + ḪA.LA "share", acc. ("את המנה ההיא"); `az-zi-[z]i-kán-du` – ed- "eat", iterative imp. 3pl ("יאכלו"); `kal-la-ra-an-ni-ma` – kallaratar "ill, excess(?)", d.-l. + =ma ("ואילו לרעה").
 - **הערות:** *kallaratar* הוא דבר רע או חריג; כאן אולי "מעבר למגיע".
 
 ### 54.4
@@ -1404,6 +1410,7 @@
 `nu du-wa-a-an 1 IKU 5 gi-pé-eš-šar-ra [du-wa-a]-an-na 1 IKU A.ŠÀ 5 gi-pé-eš-[šar-ra]`
 > לכאן איקו אחד וחמש אַמּוֹת, ולכאן איקו אחד של שדה וחמש אַמּוֹת
 - **פירוק:** `du-wa-a-an … [du-wa-a]-an-na` – duwan … duwan "this way … that way" ("לכאן … ולכאן"); `1 IKU` – IKU, a measure of land ("איקו אחד"); `5 gi-pé-eš-šar-ra` – "five cubits" + =a "and" ("וחמש אמות"); `A.ŠÀ` – A.ŠÀ "field" ("שדה").
+- **הערת שוליים:** אִיקוּ: מידת שטח של שדה.
 
 ### 56.3
 `te-ri-ip-pí-iš-*kán-du* nam-ma ḫa-me-eš-ḫ[a-an-za ki-ša-ri] NUMUN{ḪI.A} É.GAL-LIM`

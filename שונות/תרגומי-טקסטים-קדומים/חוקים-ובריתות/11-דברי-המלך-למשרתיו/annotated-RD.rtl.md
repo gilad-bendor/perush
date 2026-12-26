@@ -38,8 +38,8 @@
 
 ### 8
 `nu=šmaš me-ma-i A-WA-AT A-BI-YA`
-> והוא יאמר לכם את דבר אבי?
-- **פירוק:** `nu=šmaš` – nu + =šmaš "to you" ("ו… לכם"); `me-ma-i` – mema- "say", pres. 3sg ("יאמר"); `A-WA-AT A-BI-YA` – AWĀTU "word" + ABU "father" + -YA "my" ("דבר אבי").
+> שיאמר לכם את דבר אבי?
+- **פירוק:** `nu=šmaš` – nu + =šmaš "to you" ("ש… לכם"); `me-ma-i` – mema- "say", pres. 3sg ("יאמר"); `A-WA-AT A-BI-YA` – AWĀTU "word" + ABU "father" + -YA "my" ("דבר אבי").
 - **תרגומים:** HPM: "Für euch gilt das Wort meines Vaters!".
 - **הערות:** המלך אינו מצטט את דבר אביו: הוא אומר היכן אפשר למצוא אותו, בפי זקן אחד.
 
@@ -47,11 +47,11 @@
 
 ### 9
 `{m}Tāš LÚ-iš {URU}Kūluppa ŠŪT {m}Šar-ka {m}Nunnu {m}Mūwa {m}Ḫurmel {m}Kūk-ku {m}Zūru V {LÚ.MEŠ}NAŠI ṢIDITI=ŠU I UDU I TÚG I {TÚG}ḫištani III KABALLUM III puššaleš III TAPAL {KUŠ}E.SIR I zipáttanni Ì.ŠAḪ DÙG.GA V GA.KIN.AG V EMṢÚ VI PA ZÌ.DA ZÍZ ANA NINDA.KASKAL da-aš-ki-iz-zi`
-> תָּשׁ, איש קוּלוּפָּה, (מן) האנשים של שַׁרְקָה – נוּנּוּ, מוּוָה, חוּרְמֶל, קוּקּוּ, זוּרוּ, חמישה נושאי הצידה שלו – שה אחד, בגד אחד, חִישְׁתָּנִי אחד, שלושה קַבַּלִּי, שלוש חותלות, שלושה זוגות נעליים, זִיפַּטַּנִּי אחד של שומן־חזיר טוב, חמש גבינות, חמש קיבות(?), שישה פָּרִיס קמח כוסמת ללחם־הדרך – הוא לוקח.
-- **פירוק:** `{m}Tāš` – Tāš, personal name ("תש"); `LÚ-iš {URU}Kūluppa` – LÚ "man" + Kuluppa ("איש קולופה"); `ŠŪT {m}Šar-ka` – ŠŪT "those of" + Šarka, personal name ("האנשים של שרקה"); `{m}Nunnu … {m}Zūru` – five personal names ("נונו … זורו"); `V {LÚ.MEŠ}NAŠI ṢIDITI=ŠU` – NĀŠI ṢIDĪTI "carrier of provisions", pl. + -ŠU "his" ("חמישה נושאי הצידה שלו"); `UDU` – UDU "sheep" ("שה"); `TÚG` – TÚG "garment" ("בגד"); `{TÚG}ḫištani` – ḫištani-, a garment ("חישתני"); `KABALLUM` – KABALLU, a garment, perhaps leggings ("קבלי"); `puššaleš` – puššali- "leg wrapping" ("חותלות"); `III TAPAL {KUŠ}E.SIR` – TĀPAL "pair" + E.SIR "shoe" ("שלושה זוגות נעליים"); `zipáttanni` – zipattani-, a small measure ("זיפטני"); `Ì.ŠAḪ DÙG.GA` – "good lard" ("שומן־חזיר טוב"); `GA.KIN.AG` – "cheese" ("גבינות"); `EMṢÚ` – EMṢU "rennet(?)" ("קיבות"); `VI PA ZÌ.DA ZÍZ` – PARĪSU + ZÌ.DA "flour" + ZÍZ "emmer" ("שישה פריס קמח כוסמת"); `ANA NINDA.KASKAL` – "for bread of the road" ("ללחם־הדרך"); `da-aš-ki-iz-zi` – dā- "take", iterative pres. 3sg ("הוא לוקח").
+> תָּשׁ, איש קוּלוּפָּה, לוקח (מן) האנשים של שַׁרְקָה – נוּנּוּ, מוּוָה, חוּרְמֶל, קוּקּוּ, זוּרוּ, חמישה נושאי הצידה שלו: שה אחד, בגד אחד, חִישְׁתָּנִי אחד, שלושה קַבַּלִּי, שלוש חותלות, שלושה זוגות נעליים, זִיפַּטַּנִּי אחד של שומן־חזיר טוב, חמש גבינות, חמש קיבות(?), שישה פָּרִיס קמח כוסמת ללחם־הדרך.
+- **פירוק:** `{m}Tāš` – Tāš, personal name ("תש"); `LÚ-iš {URU}Kūluppa` – LÚ "man" + Kuluppa ("איש קולופה"); `ŠŪT {m}Šar-ka` – ŠŪT "those of" + Šarka, personal name ("האנשים של שרקה"); `{m}Nunnu … {m}Zūru` – five personal names ("נונו … זורו"); `V {LÚ.MEŠ}NAŠI ṢIDITI=ŠU` – NĀŠI ṢIDĪTI "carrier of provisions", pl. + -ŠU "his" ("חמישה נושאי הצידה שלו"); `UDU` – UDU "sheep" ("שה"); `TÚG` – TÚG "garment" ("בגד"); `{TÚG}ḫištani` – ḫištani-, a garment ("חישתני"); `KABALLUM` – KABALLU, a garment, perhaps leggings ("קבלי"); `puššaleš` – puššali- "leg wrapping" ("חותלות"); `III TAPAL {KUŠ}E.SIR` – TĀPAL "pair" + E.SIR "shoe" ("שלושה זוגות נעליים"); `zipáttanni` – zipattani-, a small measure ("זיפטני"); `Ì.ŠAḪ DÙG.GA` – "good lard" ("שומן־חזיר טוב"); `GA.KIN.AG` – "cheese" ("גבינות"); `EMṢÚ` – EMṢU "rennet(?)" ("קיבות"); `VI PA ZÌ.DA ZÍZ` – PARĪSU + ZÌ.DA "flour" + ZÍZ "emmer" ("שישה פריס קמח כוסמת"); `ANA NINDA.KASKAL` – "for bread of the road" ("ללחם־הדרך"); `da-aš-ki-iz-zi` – dā- "take", iterative pres. 3sg ("לוקח").
 - **תרגומים:** HPM: "Von denen, (die unter der Aufsicht) von Šarka (sind) - nämlich Nunnu, Muwa, Ḫurmel, Kukku und Zuru, seine … Verpflegungslieferanten - nimmt Taš". לפי HPM תיקנו: *ŠŪT* הוא "האנשים של שַׁרְקָה", ואז השמות הם בדיוק חמישה, כמספר נושאי הצידה. *EMṢU* – HPM: "Sauerteig"; אנו "קיבות" (להעמדת הגבינה), כמו PB 202.
 - **הערות:** שַׁרְקָה הוא כנראה אדונם של החמישה, ותָּשׁ בא מן החוץ ולוקח מהם. הפועל (*-šk-*) אומר שזה דרכו, לא פעם אחת.
-- **הערת שוליים:** רשימת הצידה שתָּשׁ לוקח לדרך מחמישה נושאי צידה, אנשיו של אדם אחר.
+- **הערת שוליים:** מה שתָּשׁ לוקח לדרך מחמישה נושאי צידה, אנשיו של אדם אחר, שַׁרְקָה. פָּרִיס היא מידה, וכאן מודדים בה קמח.
 
 ## § 4′ – השי והשדה
 
@@ -71,6 +71,7 @@
 > וקַפּוּנוּ אחד של שדה הוא לקח (לו).
 - **פירוק:** `Ù` – U "and" ("ו־"); `I kapunu` – kapunu-, a measure of land ("קפונו אחד"); `A.ŠÀ` – A.ŠÀ "field" ("שדה"); `parā dāš` – parā dā- "take out, pick out", pret. 3sg ("הוא לקח").
 - **הערות:** הרשימה עולה: תחילה צידה ובגדים, אחר כך שי, אחר כך אנשים מן הבית, ולבסוף אדמה.
+- **הערת שוליים:** קַפּוּנוּ: מידת שטח של שדה.
 
 ## § 5′ – כאשר אבי קורא לאספה
 
@@ -83,14 +84,14 @@
 
 ### 14
 `nu=šmaš gullakkuwan šaḫzi`
-> והוא דורש בכם אחר *דבר מאוס* –
-- **פירוק:** `nu=šmaš` – nu + =šmaš "you, among you" ("ו… בכם"); `gullakkuwan` – gullakkuwa- "loathsome thing" ("דבר מאוס"); `šaḫzi` – šanḫ- "seek", pres. 3sg ("דורש").
+> והוא מחפש בכם *דבר מאוס* –
+- **פירוק:** `nu=šmaš` – nu + =šmaš "you, among you" ("ו… בכם"); `gullakkuwan` – gullakkuwa- "loathsome thing" ("דבר מאוס"); `šaḫzi` – šanḫ- "seek", pres. 3sg ("מחפש").
 - **תרגומים:** HPM: "Verfehlungen bei euch untersuchte" – עבירות.
 - **הערות:** *gullakkuwan* נמצא רק כאן וב־KS 8.7, על שערה באגן המלך; TLHdig: "Scheußlichkeit". האב בודק את הנכבדים עצמם, ובפומבי, באספה.
 
 ### 15
 `natta {LÚ.MEŠ}NAŠI ṢIDITI=KUNŪ`
-> הלוא (על) נושאי הצידה שלכם:
+> הלוא (בדבר) נושאי הצידה שלכם (הוא):
 - **פירוק:** `natta` – natta "not", in a rhetorical question ("הלוא"); `{LÚ.MEŠ}NAŠI ṢIDITI=KUNŪ` – NĀŠI ṢIDĪTI "carrier of provisions", pl. + -KUNU "your" ("נושאי הצידה שלכם").
 - **תרגומים:** HPM: "(ging es da) nicht um eure Verpflegungslieferanten?". השאלה ("הלוא", ולא "לא") לפי HPM.
 
@@ -106,8 +107,8 @@
 
 ### 18
 `ta LUGAL-i kardimiyatuš píšketteni`
-> ולמלך אתם נותנים זעם."
-- **פירוק:** `ta` – ta "and" (Old Hittite) ("ו־"); `LUGAL-i` – LUGAL "king", d.-l. sg. ("למלך"); `kardimiyatuš` – kartimmiyatt- "anger", acc. pl. ("זעם"); `píšketteni` – pai- "give", iterative pres. 2pl ("אתם נותנים").
+> ולמלך אתם גורמים זעם."
+- **פירוק:** `ta` – ta "and" (Old Hittite) ("ו־"); `LUGAL-i` – LUGAL "king", d.-l. sg. ("למלך"); `kardimiyatuš` – kartimmiyatt- "anger", acc. pl. ("זעם"); `píšketteni` – pai- "give", iterative pres. 2pl ("אתם גורמים").
 - **הערות:** "זעם" כתוב ברבים ("זעמים"), והפועל בצורה של פעולה חוזרת. "לתת זעם" הוא להכעיס.
 
 ## § 6′ – גם אתה כלי, גם הוא כלי
@@ -165,7 +166,7 @@
 
 ### 27
 `ta {LÚ}ḫappínandaš īštēni`
-> ואת של העשיר אתם עושים.
+> ואת (רצונו) של העשיר אתם עושים.
 - **פירוק:** `ta` – ta "and" (Old Hittite) ("ו־"); `{LÚ}ḫappínandaš` – ḫappinant- "rich", gen. sg. ("של העשיר"); `īštēni` – išša- "do", pres. 2pl ("אתם עושים").
 - **הקבלה:** [equivalent] ויקרא יט:טו – `לֹא תִשָּׂא פְנֵי דָל וְלֹא תֶהְדַּר פְּנֵי גָדוֹל` (ויקרא יט:טו): האיסור על מה שהמלך מאשים בו את נכבדיו.
 - **הערות:** "את של העשיר": את מה שהעשיר רוצה. החתית אינה אומרת מה.
@@ -214,7 +215,7 @@
 
 ### 35
 `kinun ⸢kā⸣š kiššan īššai`
-> עתה זה עושה כך:
+> עתה (האיש) הזה עושה כך:
 - **פירוק:** `kinun` – kinun "now" ("עתה"); `⸢kā⸣š` – ka- "this one", nom. sg. c. ("זה"); `kiššan` – kiššan "thus" ("כך"); `īššai` – išša- "do", pres. 3sg ("עושה").
 - **תרגומים:** HPM: "Jetzt wird hier folgendermaßen verfahren" – סתמי.
 

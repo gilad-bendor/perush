@@ -37,7 +37,7 @@ Round 14 run 3 (2026-12-26). Read `../corpus.md`, `../renderings.md` §7, `../re
 | Ì.DU₈; KISAL.LUḪ; ŠU.I; A.ZU; ŠÀ.TAM; KUŠ₇; UGULA DUMU.MEŠ KIN; KARTAPPU | `שוער`; `שוטף החצר`; `גַּלָּב`; `רופא`; `גזבר`; `רַכָּב`; `ממונה השליחים`; `נֶהָג` |
 | *šalašḫa-*; *kīta-*; ALAM.ZU₉; LÚ {GIŠ}GU.ZA; *ḫaggazuwašši-* | `הַשַּׁלַשְׁחָה`, pl. `אנשי הַשַּׁלַשְׁחָה`; `איש־הַקִּיתָה`; `השחקנים`; `איש־הכיסא`; `חַגַּזוּוַשִּׁי(?)` |
 | DUGUD; SIG₅; *BĒLU*; *šarkanti-* | `נכבד`; `קצין`; `אדון`; `תובע` |
-| *ḫalentu-*; *ḫila-*; *ḫilammar*; KÁ.GAL (GAL); KÁ; *luštani-*; *kaškaštipa-*; *arkiu-*; *aška-*; *tunnakkeššar*; É.GAL | `ארמון`; `חצר`; `בית־השער`; `השער הגדול`; `פתח`; `פשפש`; `כַּשְׁכַּשְׁתִּפָּה`; `אַרְכִּיוּ`; `שער`; `החדר הפנימי`; `היכל` |
+| *ḫalentu-*; *ḫila-*; *ḫilammar*; KÁ.GAL (GAL); KÁ; *luštani-*; *kaškaštipa-*; *arkiu-*; *aška-*; *tunnakkeššar*; É.GAL | `ארמון`; `חצר`; `בית־השער`; `השער הגדול`; `פתח`; `השער הקטן`; `כַּשְׁכַּשְׁתִּפָּה`; `אַרְכִּיוּ`; `שער`; `החדר הפנימי`; `היכל` |
 | ZAG-*az*; GÙB-*laz*; EGIR-*an*, EGIR-*pa*, EGIR-*anda*; *peran*; *peran ḫuwai-* with no object; *menaḫḫanda*; *tapuš(z)a*; *andurza* / *araḫza*; *kattan*; *manninkuwan* | `מימין`; `משמאל`; `מאחור(י)`; `לפני`; `רץ בראש`; `מול`; `מן הצד`, `לצד`; `מבפנים` / `מבחוץ`; `ליד`, `עם`; `סמוך ל` |
 | *ištarna 1* IKU; *šāriya-*; *ḫandant-*, *ḫandai-* of place; *ḫandaittari* of a person | `ברווח של איקו אחד`; `שורה`; `בקו אחד (עם)`; `נוכח` |
 | *peran arḫa pai-* / EGIR-*an arḫa pai-* / *awan arḫa pai-* | `עבר לפני` / `עבר מאחורי` / `חלף על פני` |

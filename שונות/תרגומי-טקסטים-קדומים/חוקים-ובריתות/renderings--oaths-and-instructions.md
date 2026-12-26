@@ -68,7 +68,7 @@ The reviewer scans notes, headings and introductions for the reserved words too:
 | *arnuwala-*, NAM.RA; {LÚ}*pitteyant-* / *ḫuyant-*; SAG.GÉME.ARAD | `שבויים`; `בורח`; `עבדים ואֲמָהוֹת` | `גר` | |
 | *ašiwant-*; {LÚ}MÁŠ.DA; *ḫappinant-* | `עני`; `מִסְכֵּן` ★; `עשיר` | | MÁŠ.DA writes Akk. *muškēnu* ~ `מִסְכֵּן` |
 | **The palace** | | | |
-| É.GAL; {É}*ḫalentu-*; {É}*ḫila-*; {É}*ḫilammar*; KÁ.GAL; *luštani-* | `היכל`; `ארמון`; `חצר`; `בית־השער`; `השער הגדול`; `פשפש` | | |
+| É.GAL; {É}*ḫalentu-*; {É}*ḫila-*; {É}*ḫilammar*; KÁ.GAL; *luštani-* | `היכל`; `ארמון`; `חצר`; `בית־השער`; `השער הגדול`; `השער הקטן` (`פשפש` is heard "bedbug", *pispisu* of EST) | | |
 | {É}*kāškaštipa-*; {É}*arkiu-*; *zakki-*; {GIŠ}IG | `כַּשְׁכַּשְׁתִּפָּה`; `אַרְכִּיוּ`; `מנעול`; `דלת` | | |
 | {GIŠ}ŠUKUR; {GIŠ}GIDRU; {GIŠ}*kalmuš-*; {GIŠ}GU.ZA; {GIŠ}*mukar*; {GIŠ}*IŠTUḪḪU* | `חנית`; `שרביט`; `קַלְמוּשׁ`; `כיסא`; `מוּקַר`; `שוט` | `מטה` | |
 | {GIŠ}*ḫulukanni-*; {GIŠ}GIGIR; {GIŠ}MAR.GÍD.DA; {GIŠ}UMBIN | `עֲגָלָה` ★; `מרכבה`; `עֲגָלָה` ★; `גלגל` | | PB 27; ḫulukanni- and MAR.GÍD.DA never meet in one text |
@@ -96,13 +96,13 @@ The translator writes the table (paragraph, act, likeness, curse, answer) into `
 brackets; **never a bracket inside a Hebrew word**. An empty lacuna is `[…]`. Words added for sense: `( )`. In our composites `[ ]` means *lost in every copy*; what another copy preserves stands without brackets (the `note` column names the copy).
 
 ## D3. Merged from translator 1 (OS1, OS2, RD, KS; 2026-12-26; accepted by the coordinator; the full tables: the projects' `project.md`, Proposals)
-**Words for the later texts:** *ḫenkan* of a man `מוות` (`מגפה` of a land); `מוות רע ייתנו` (KS 2.6, 4.6, 7.3); *ištarna arḫa* `מן התווך הלאה`; *šannapileš-* `התרוקן`; *kišt-* `כבה`; *luluwai-* `סעד`; *paḫḫur* `אש`; *patalliya-* `כבל`; *išḫiya-* `אסר`; *šešariya-* `סינן`; *tetana-* `שַׂעֲרָה` ★; *maniyaḫḫ-* (to the river) `הפקיד`; *parḫ-* `רדף`;
+**Words for the later texts:** *ḫenkan* of a man `מוות` (`מגפה` of a land); `מוות רע ייתנו` (KS 2.6, 4.6, 7.3); *ištarna arḫa* + *ḫarnink-* `מתוך (בני האדם) … כליל`; *šannapileš-* `התרוקן`; *kišt-* `כבה`; *luluwai-* `סעד`; *paḫḫur* `אש`; *patalliya-* `כבל`; *išḫiya-* `אסר`; *šešariya-* `סינן`; *tetana-* `שַׂעֲרָה` ★; *maniyaḫḫ-* (to the river) `הפקיד`; *parḫ-* `רדף`;
 *tamašš-* `לחץ`; *gullakkuwa-* `*דבר מאוס*`; *ḫazziya-* of a tablet `חָרַט` (shared with *gulš-* / GUL-*ašš-* `חרט`, `חקוק`: both scratch the clay, and Hebrew has no third word; the bullet names the verb); *piyanai-* `גמל`; *ḫenkuwar* `שי`; LÚ {GIŠ}TUKUL `איש־הכלי`; *zuppari-* `לפיד`; ANA … *menaḫḫanda* with a verb of pouring `אל`; X.TA.ÀM "X each"; *urki-* `עקבות`; *tekkušš-* `נראה`; *daššeš-* `כבד`; KI.MIN `וכמו כן`; the kitchen's offices in *-(a)la-* `איש־ה…(?)`.
 **Formulas:** `ונוסף על כך: אתם, אשר X (אתם)`; `ולאחר מכן ייוודע (הדבר)`; `כה (אומר) X:`; `אני, המלך`; `X היו יראים!` with *uddani* `בדבר X`; the pair `יטהר` / `ייטמא`.
 
 ## D4. Merged from translator 1 and reviewer 1 (BG, TM, MI; 2026-12-26; accepted by the coordinator)
 The full word lists (objects of the town, the watch, the fields; the unknown words that stay transliterated) are in project 12's `project.md`, Proposals: they bind PG, OL, OC. They change D1: *kappuwai-* `ספר` and EGIR-*an kappuwai-* `בדק` are two verbs; {LÚ}SIG₅ `קצין`; *šekan* `שֶׁקַן`.
-Settled: EGIR-*pa iya-* / *wete-* "make / build anew" `עשה` / `בנה מחדש` (`בחזרה` only of a way back); *zinna-* `סיים`; *peššiya-* `השליך`; *anda=ma* `ונוסף על כך` / *namma* `ועוד`; the noun *naḫšaratt-* `יִרְאָה` ★; *tekkuš(ša)nu-* `הֶרְאָה` ★; `וכאשר ימות האויב, או שתוסדר המלאכה` (MI).
+Settled: EGIR-*pa iya-* / *wete-* "make / build anew" `עשה` / `בנה מחדש` (`בחזרה` only of a way back); *zinna-* `סיים`; *peššiya-* `השליך` (of a bolt `הטיל`: "threw the lock away"); *anda=ma* `ונוסף על כך` / *namma* `ועוד`; the noun *naḫšaratt-* `יִרְאָה` ★; *tekkuš(ša)nu-* `הֶרְאָה` ★; `וכאשר ימות האויב, או שתוסדר המלאכה` (MI).
 Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד*` (MI, of a man); *karši* `בגלוי` (speech) / `*בנחרצות*` (fighting).
 
 **PG (reviewer 2):** `מחזיקים חניתות` / `מחזיקים שרביטים` (the object after the verb); *awan arḫa pai-* `חלף על פני`; *araš ari memai* `חבר לחבר אומר`; ŠUKUR (KÙ.SI₂₂) GAR.RA `חנית מצופה (זהב)`; *parā* `קדימה` / *peran* `בראש`. The table of offices, places and positions: project 13, Proposals (binds OL, OC).
@@ -197,6 +197,14 @@ Kept by sense: *zammurai-* `בזז(?)` (IN, of cult goods) / `*פגע בכבוד
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:יכבו)(?![֑-ׇא-ת])` | `.` | go out `יִכְבּוּ` ("will put out") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:יכבדו)(?![֑-ׇא-ת])` | `dugud\|daš-?šu\|da-aš-šu` | grow heavy `יִכְבְּדוּ` ("will honour") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:חרט)(?![֑-ׇא-ת])` | `.` | scratched `חָרַט` ("a stylus"; "regretted") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:פשפש\|פשפשים)(?![֑-ׇא-ת])` | `.` | the postern `השער הקטן` ("bedbug") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:שכר)(?![֑-ׇא-ת])` | `.` | beer `שֵׁכָר` ("wages") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:קרח)(?![֑-ׇא-ת])` | `.` | ice `קֶרַח` ("bald") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:לקוח\|שומים\|שומה)(?![֑-ׇא-ת])` | `.` | a participle heard as "customer", "garlics", "assessment": `יילקח`, `יושם` |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:מקדם)(?![֑-ׇא-ת])` | `.` | from of old `מִקֶּדֶם` ("promotes") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:ערמה)(?![֑-ׇא-ת])` | `.` | the heap of grain `עֲרֵמָה` ("cunning") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:במקומם)(?![֑-ׇא-ת])` | `.` | each `במקומו` ("instead of them") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אסורים)(?![֑-ׇא-ת])` | `.` | bound `כבולים` ("forbidden") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אחי\|אדוני)(?![֑-ׇא-ת])` | `.` | the construct "brothers / lords of" `אֲחֵי`, `אֲדוֹנֵי` ("my brother / lord", which take their vowels too); `אבי` only by eye: it is mostly "my father" |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:הכרוז)(?![֑-ׇא-ת])` | `.` | the herald `הַכָּרוֹז` ("the leaflet") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:נכרך\|נאסף)(?![֑-ׇא-ת])` | `.` | the calls of PG 39.4, a past: `נִכְרַךְ`, `נֶאֱסַף` ("we will wrap / gather") |

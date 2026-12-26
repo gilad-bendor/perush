@@ -296,8 +296,8 @@
 
 ### 9.4
 `na-aš-⸢ta {É}ḫi⸣-lam-mar iš-tar-na ar-ḫa {GIŠ}ŠU[KUR-p]át ḫar-zi lu-uš-ta-ni-ia-ma-aš a-ri nu {GIŠ}*ŠUKUR*`
-> דרך בית־השער הוא עוד מחזיק את החנית; וכשהוא מגיע אל הפשפש, את החנית
-- **פירוק:** `{É}ḫi⸣-lam-mar iš-tar-na ar-ḫa` – ḫilammar "gatehouse" + ištarna arḫa "through" ("דרך בית־השער"); `{GIŠ}ŠU[KUR-p]át ḫar-zi` – ŠUKUR "spear" + =pat "still, just" + ḫark- "hold", pres. 3sg ("עוד מחזיק את החנית"); `lu-uš-ta-ni-ia-ma-aš` – luštani- "side door, postern", d.-l. + =aš "he" ("אל הפשפש"); `a-ri` – ar- "arrive", pres. 3sg ("מגיע"); `{GIŠ}*ŠUKUR*` – ŠUKUR "spear" ("החנית").
+> דרך בית־השער הוא עוד מחזיק את החנית; וכשהוא מגיע אל השער הקטן, את החנית
+- **פירוק:** `{É}ḫi⸣-lam-mar iš-tar-na ar-ḫa` – ḫilammar "gatehouse" + ištarna arḫa "through" ("דרך בית־השער"); `{GIŠ}ŠU[KUR-p]át ḫar-zi` – ŠUKUR "spear" + =pat "still, just" + ḫark- "hold", pres. 3sg ("עוד מחזיק את החנית"); `lu-uš-ta-ni-ia-ma-aš` – luštani- "side door, postern", d.-l. + =aš "he" ("אל השער הקטן"); `a-ri` – ar- "arrive", pres. 3sg ("מגיע"); `{GIŠ}*ŠUKUR*` – ŠUKUR "spear" ("החנית").
 
 ### 9.5
 `IT-TI ⸢{LÚ}⸣Ì.DU₈ da-a-i a-pa-ša-kán ka[t-t]a pa-iz-zi`
@@ -308,8 +308,8 @@
 
 ### 10.1
 `ma-a-an-⸢kán⸣ {LÚ}ME-ŠE-DI-ma ar-ḫa mi-ir-⸢zi⸣ na-aš-ta {GIŠ}ŠUKUR lu-uš-ta-ni-ia-az kat-ta! pé-da-i`
-> ואם שומר־המלך נעלם, ונושא את החנית דרך הפשפש למטה,
-- **פירוק:** `ma-a-an-⸢kán⸣` – mān "if" ("אם"); `{LÚ}ME-ŠE-DI-ma` – MEŠĒDU "(royal) guard" ("שומר־המלך"); `ar-ḫa mi-ir-⸢zi⸣` – arḫa mer- "disappear", pres. 3sg ("נעלם"); `{GIŠ}ŠUKUR` – ŠUKUR "spear" ("החנית"); `lu-uš-ta-ni-ia-az` – luštani- "postern", abl. ("דרך הפשפש"); `kat-ta! pé-da-i` – katta peda- "carry down", pres. 3sg ("נושא … למטה").
+> ואם שומר־המלך נעלם, ונושא את החנית דרך השער הקטן למטה,
+- **פירוק:** `ma-a-an-⸢kán⸣` – mān "if" ("אם"); `{LÚ}ME-ŠE-DI-ma` – MEŠĒDU "(royal) guard" ("שומר־המלך"); `ar-ḫa mi-ir-⸢zi⸣` – arḫa mer- "disappear", pres. 3sg ("נעלם"); `{GIŠ}ŠUKUR` – ŠUKUR "spear" ("החנית"); `lu-uš-ta-ni-ia-az` – luštani- "postern", abl. ("דרך השער הקטן"); `kat-ta! pé-da-i` – katta peda- "carry down", pres. 3sg ("נושא … למטה").
 
 ### 10.2
 `na-an ⸢{LÚ}Ì⸣.DU₈ wa-aš-du-li e-ep-zi nu-uš-ši-kán {KUŠ}E.SIR ar-ḫa la-a-i ma-a-an {LÚ}ME-ŠE-DI-ma`
@@ -344,7 +344,7 @@
 - **פירוק:** `a-pa-aš` – apā- "that one" ("הוא"); `⸢na-aḫ-ša⸣-ra-az` – naḫšaratt- "fear" ("ביראה"); `uš-ke-ez-zi` – au(š)- "see", iterative pres. 3sg ("רואה").
 - **הערות:** "רואה את החניתות" – משגיח עליהן; "הוא" – השוער.
 
-## § 11 – מי יורד בשער הגדול ומי בפשפש
+## § 11 – מי יורד בשער הגדול ומי בשער הקטן
 
 ### 11.1
 `{LÚ.MEŠ}ME-ŠE-DU-⸢TI⸣-ma-kán DUMU⸢{MEŠ}.É⸣.GAL-TIM G[A]L-ia-az KÁ.GAL-az kat-ta Ú-UL pa-iš-kán-da`
@@ -353,8 +353,8 @@
 
 ### 11.2
 `na-at-kán lu-uš-da-ni-ia-az kat-ta pa-iš-[kán-d]a nu 1 {LÚ}ME-ŠE-DI ku-iš šar-kán-ti-in`
-> (אלא) דרך הפשפש הם יורדים למטה. שומר־המלך האחד אשר את התובע
-- **פירוק:** `na-at-kán` – =at "they" ("הם"); `lu-uš-da-ni-ia-az` – luštani- "postern", abl. ("דרך הפשפש"); `kat-ta pa-iš-[kán-d]a` – as in 11.1 ("יורדים למטה"); `1 {LÚ}ME-ŠE-DI ku-iš` – "one" + MEŠĒDU "(royal) guard" ("שומר־המלך") + kui- "who" ("אשר"); `šar-kán-ti-in` – šarkanti- "petitioner", acc. ("את התובע").
+> (אלא) דרך השער הקטן הם יורדים למטה. שומר־המלך האחד אשר את התובע
+- **פירוק:** `na-at-kán` – =at "they" ("הם"); `lu-uš-da-ni-ia-az` – luštani- "postern", abl. ("דרך השער הקטן"); `kat-ta pa-iš-[kán-d]a` – as in 11.1 ("יורדים למטה"); `1 {LÚ}ME-ŠE-DI ku-iš` – "one" + MEŠĒDU "(royal) guard" ("שומר־המלך") + kui- "who" ("אשר"); `šar-kán-ti-in` – šarkanti- "petitioner", acc. ("את התובע").
 - **הערות:** "תובע" – מי שבא אל המלך להישפט לפניו.
 
 ### 11.3
@@ -1261,8 +1261,8 @@
 
 ### 44.10
 `[lu-u]š-ta-ni-ia-az kat-ta pa-a-an-zi`
-> יורדים למטה דרך הפשפש.
-- **פירוק:** `[lu-u]š-ta-ni-ia-az` – luštani- "postern", abl. ("דרך הפשפש"); `kat-ta pa-a-an-zi` – katta pai- "go down", pres. 3pl ("יורדים למטה").
+> יורדים למטה דרך השער הקטן.
+- **פירוק:** `[lu-u]š-ta-ni-ia-az` – luštani- "postern", abl. ("דרך השער הקטן"); `kat-ta pa-a-an-zi` – katta pai- "go down", pres. 3pl ("יורדים למטה").
 
 ## § 45 – הכיסא מועמד
 
@@ -1370,9 +1370,9 @@
 
 ### 48.3
 `{É}ka-a-aš-ka-aš-te-pa-az ša-ra-⸢a⸣ [ú-wa-a]n-⸢zi⸣ nu {URUDU}za-ak-ki-in pé-eš-ši-an-zi`
-> הַכַּשְׁכַּשְׁתִּפָּה הגדולה הם עולים למעלה, ומשליכים את המנעול.
-- **פירוק:** `{É}ka-a-aš-ka-aš-te-pa-az` – kaškaštipa-, abl. ("הכשכשתפה"); `ša-ra-⸢a⸣ [ú-wa-a]n-⸢zi⸣` – šarā uwa- "come up", pres. 3pl ("עולים למעלה"); `{URUDU}za-ak-ki-in pé-eš-ši-an-zi` – zakki- "bar, lock", acc. + peššiya- "throw", pres. 3pl ("משליכים את המנעול").
-- **הערות:** "משליכים את המנעול" – נועלים; ההפך של "מרימים את המנעול" (12.4).
+> הַכַּשְׁכַּשְׁתִּפָּה הגדולה הם עולים למעלה, ומטילים את המנעול.
+- **פירוק:** `{É}ka-a-aš-ka-aš-te-pa-az` – kaškaštipa-, abl. ("הכשכשתפה"); `ša-ra-⸢a⸣ [ú-wa-a]n-⸢zi⸣` – šarā uwa- "come up", pres. 3pl ("עולים למעלה"); `{URUDU}za-ak-ki-in pé-eš-ši-an-zi` – zakki- "bar, lock", acc. + peššiya- "throw", pres. 3pl ("מטילים את המנעול").
+- **הערות:** "מטילים את המנעול" (מילולית "משליכים") – נועלים; ההפך של "מרימים את המנעול" (12.4).
 
 ### 48.4
 `LÚ˽ŠUKUR ⸢KÙ.SI₂₂⸣ {GIŠ}ŠUKUR GAR.RA ku-it ḫar-zi n[a-at {É}ḫ]i-i-⸢li kat-ta da⸣-a-⸢i⸣`
@@ -1417,8 +1417,8 @@
 
 ### 51.2
 `na-*aš?-⸢kán⸣ É.GAL-LIM(?)(-)x*[ ]x-ma-aš {É}lu-uš-*ta*-ni-ia a-ri! nu {GIŠ}ŠUKUR`
-> והוא, *היכל* …[…]…, מגיע אל הפשפש; ואת החנית,
-- **פירוק:** `na-*aš?-⸢kán⸣` – =aš "he" ("והוא"); `É.GAL-LIM(?)` – É.GAL "palace"(?) ("היכל"); `{É}lu-uš-*ta*-ni-ia` – luštani- "postern", d.-l. ("אל הפשפש"); `a-ri!` – ar- "arrive", pres. 3sg ("מגיע"); `{GIŠ}ŠUKUR` – ŠUKUR "spear" ("החנית").
+> והוא, *היכל* …[…]…, מגיע אל השער הקטן; ואת החנית,
+- **פירוק:** `na-*aš?-⸢kán⸣` – =aš "he" ("והוא"); `É.GAL-LIM(?)` – É.GAL "palace"(?) ("היכל"); `{É}lu-uš-*ta*-ni-ia` – luštani- "postern", d.-l. ("אל השער הקטן"); `a-ri!` – ar- "arrive", pres. 3sg ("מגיע"); `{GIŠ}ŠUKUR` – ŠUKUR "spear" ("החנית").
 
 ### 51.3
 `IT-TI {LÚ}Ì.DU₈ É(.)[ ]-ma? ⸢KI⸣.MIN`

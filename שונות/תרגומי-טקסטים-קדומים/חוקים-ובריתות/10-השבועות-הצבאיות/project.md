@@ -18,19 +18,19 @@ Fixed by the translator on 2026-12-26, before the first line. "He" / "you" is as
 
 | § | The act | The likeness (`כמו ש…`) | The curse (the same Hebrew verb) | The answer |
 |---|---|---|---|---|
-| 2 | (broken: a man was blinded "in the place of the oath") | `וכמו שאת צבאות ארץ אַרְזַוָה … אסרו, ואותם לערמות שָׂמוּ` | `יעוורו` … `יחרישו`; `כך יאסרו, ואותם לערמות יָשִׂימוּ` | – |
+| 2 | (broken: a man was blinded "at the place of the oath") | `וכמו שאת צבאות ארץ אַרְזַוָה … אסרו, ואותם לערמות שָׂמוּ` | `יעוורו` … `יחרישו`; `כך יאסרו, ואותם לערמות יָשִׂימוּ` | – |
 | 3 | `בידיהם הוא שָׂם שאור, והם מלקקים אותו` | the leaven: `והיא תופחת` | `יתבקע כליל`; `ומוות רע יישא` (no shared verb: the swelling is left to be heard) | `יהיה זה!` |
 | 4 | `ובידיהם הוא שָׂם שעווה וחֵלֶב, ואל הלהבה הוא משליך` | `ניתכת` … `נמס` | `יותך` … `יימס` | `יהיה זה!` |
 | 5 | `ולהם גיד (ו)מֶלַח בידיהם הוא שָׂם, ואל הלהבה הוא משליך אותם` | `*נחרך*` … `מתבקע`; `לַמֶּלַח אין זרע` | `*ייחרך*` … `יתבקע`; name, seed, house, cattle `כך יאבדו` | – |
-| 6 | `ולהם לֶתֶת (ו)לחם־שכר בידיהם הוא שָׂם, והם מלקקים אותם` | `טוחנים` … `מבשלים` … `כותשים` | `כך יטחנו` … `כך ילהיטו` (another verb in Hittite too) … `כך יכתשו`; `ומוות רע יישא` | `יהיה זה!` |
+| 6 | `ולהם לֶתֶת (ו)לחם־שֵׁכָר בידיהם הוא שָׂם, והם מלקקים אותם` | `טוחנים` … `מבשלים` … `כותשים` | `כך יטחנו` … `כך ילהיטו (באש)` (another verb in Hittite too) … `כך יכתשו`; `ומוות רע יישא` | `יהיה זה!` |
 | 7 | (the malt of § 6 is still in their hands) | `אין לו הולדה`; not seed, not bread, not put in the storehouse | `כך ישמידו` his future; no son or daughter, no grass, no calf or lamb | – |
 | 8 | `ובגד של אשה, כישור ופֶלֶךְ הם מביאים, וחץ הם שוברים` | `מה זה? הלוא בגדי פאר של אשה (הם)!` | `מאיש לאשה … יעשו`; bows and arrows `ישברו`; `כישור ופֶלֶךְ בידיהם יָשִׂימוּ` | – |
 | 9 | `ואשה, עיוור (ו)חירש הם מוליכים לפניהם הלאה` | `הנה אשה, עיוור (ו)חירש` | `מאיש לאשה יעשו`, `כמו עיוור יעוורו`, `כמו חירש יחרישו` | – |
 | 10 | `ולהם פסל שתוכו מלא מים בידיהם הוא שָׂם` | `תפסו, והוא – תוכו התמלא` | `יתפסו! והוא – תוכו יתמלא` | – |
-| 11 | `ולהם עיר הוא מושיט … ברגל הם רומסים` | (the act itself) | `כך ברגל ירמסו` | – |
+| 11 | `ולהם (דגם של) עיר הוא מושיט … ברגל הם רומסים` | (the act itself) | `כך ברגל ירמסו` | – |
 | 12 | `[…] הם נופחים, ואותו ברגל רומסים` | `התרוקן` | `כך יתרוקן` | – |
 | 13 | `תנור … מחרשה, עֲגָלָה (ו)מרכבה – דגמים … הם שוברים כליל` | `מן התנור עשב למעלה אינו עולה` | `ישבור כליל`; `למעלה אַל יעלו` | – |
-| 14 | `ולהם עור אדום אתה *נותן*` | `ואודם־הדם ממנו הלאה אינו הולך` | `כך יתפסו`; `הלאה אַל ילך` | – |
+| 14 | `ולהם עור אדום אתה *נותן*` | `ואודם־הדם ממנו אינו יוצא` | `כך יתפסו`; `אַל ייצא` | – |
 | 15 | `ועל האש הוא מזלף מים` | `האש הבוערת – כבתה` | `כך יכבו` | – |
 
 **The guilty man**, the strings: `ומי שיעבור על שבועות הָאֵל האלה` (split: `מי שעל שבועות … האלה / יעבור`; `מי / שיעבור על …`) – `ולמלך ארץ חַתִּי מלכודת יָשִׂים` – `ואל ארץ חַתִּי כאויב את עיניו / יָשִׂים` – `אותו יתפסו שבועות הָאֵל האלה!`; §§ 6–9 `ולמלך, למלכה, לבני המלך(, לארץ חַתִּי) רע יעשה`. The answer: `והם אומרים: "יהיה זה!"`, written in §§ 3, 4 and 6 only.
@@ -38,24 +38,24 @@ Fixed by the translator on 2026-12-26, before the first line. "He" / "you" is as
 ## Key findings
 - **The curse takes its verb from the thing that is shown.** Wax melts, salt bursts, malt has no offspring, the fire goes out: the same verb stands in the comparison and in the curse, and the Hebrew keeps it. Where the tablet itself changes the verb (3.10, 6.9) the note says so.
 - **The men's answer, `יהיה זה!`, is written in three paragraphs only** (OS1 §§3, 4, 6). It is a wish, not an affirmation, and stands where Deut 27:15–26 and Num 5:22 have `אָמֵן`; on Ebal the people answer after every curse.
-- **The oaths themselves act**: they seize the man (OS1 2.6 and on), turn the army into women, and in the second text "the oath of the god and the illness" mingle in the body (OS2 52, 61).
+- **The oaths themselves act**: they seize the man (OS1 2.8 and on), turn the army into women (8.8), and in the second text "the oath of the god and the illness" mingle in the body (OS2 52) and grow heavy (61).
 - **The figure full of water (OS1 §10)** meets Num 5:27: an oath, water inside the body, a belly that rises. There the woman drinks; here the figure only shows what will happen.
 - **Distaff and spindle in the soldiers' hands (OS1 §8)**: the spindle is in David's curse on Joab's house (2 Sam 3:29), the pair in the praise of Prov 31:19.
 - **Salt has no seed (OS1 5.12–5.14)**: the reverse of the "covenant of salt" for Aaron's seed (Num 18:19), near the salted land of Deut 29:22.
-- **OS2 46 says "is", not "like"**: "this is not wine, it is your blood"; the other acts of both texts are comparisons.
+- **OS2 46 says "is", not "like"**: "this is not wine, it is your blood"; elsewhere the likenesses of both texts say "as" (`כמו`).
 
 ## Proposals
 
 ### Translator, OS1 (2026-12-26; 155 lines)
 **Fixed strings and their copies** (the split forms follow the tablet's line ends):
-- the guilty man: `ומי שיעבור על שבועות הָאֵל האלה` 2.5, 8.5; with `הָאֵלִים` 3.6, 15.4; split `ומי שעל שבועות … האלה / יעבור` 5.6, 6.5, 10.8, 12.4; `מי / שיעבור על …` 7.5, 11.4, 13.5; without "these" `וכל מי שיעבור על שבועת הָאֵל` 4.5;
+- the guilty man: `ומי שיעבור על שבועות הָאֵל האלה` 2.5, 8.5; with `הָאֵלִים` 3.6, 15.4; split `ומי שעל שבועות … האלה / יעבור` 5.6, 6.5, 10.8, 12.4; `מי / שיעבור על …` 7.5, 11.4, 13.5; without "these" `כל מי שיעבור על שבועת הָאֵל` 4.5; **after an open `כמו ש…` it is `מי`, without `ו`** (last reading: 3.6, 4.5, 5.6, 6.5, 7.4, 12.4, 15.4);
 - `ולמלך ארץ חַתִּי מלכודת יָשִׂים` 2.6, 3.7 (4.6, 5.7–5.8 with brackets or split); `ואל ארץ חַתִּי כאויב את עיניו / יָשִׂים` 2.7, 3.8, 5.8–5.9; `אותו יתפסו שבועות הָאֵל האלה!` 2.8, 3.9, 6.8 (split 5.9–5.10, 10.9–10.10; without "these" 9.5; `הָאֵלִים` 15.5);
 - `ולמלך, למלכה, לבני המלך(, לארץ חַתִּי) רע יעשה` 6.6–6.7, 7.5–7.6, 8.6–8.7, 9.4–9.5;
 - the act `בידיהם הוא שָׂם` 3.1, 4.1, 6.1, 10.2 (5.1–5.2 split); the question `"מה זה? הלוא` 3.2, 8.3; `ומוות רע יישא` 3.11, 6.10–6.11; the answer `והם אומרים: "יהיה זה!"` 3.11–3.12, 4.9, 6.11–6.12.
 
 **Pre-set rows changed, and why:** `עיני אויב שָׂם` → `כאויב את עיניו שָׂם` ({LÚ}KÚR-*li* is an adverb, and the two words stand on two tablet lines at 5.8–5.9); *takkišš-* takes `ל…`, not `על` (D1 and D2 differed); {TÚG}*kureššar* `צעיף` → `מטפחת` (JS, NG, DG have it); {TÚG}NÍG.LÁM `בגד הדר` → `בגדי פאר` (GI 1:68); *zaḫḫeli-* `זַחֶּלִי` → `שחליים` (TLHdig "Kresse"; it is ZÀ.AḪ.LI of AT 11.11, HA 6.5, NG); *ḫenkan* is `מוות` here (`מגפה` in the prayers), since the man "carries" it; ŠÀ of the figure `תוך` (the gate bars `קרבו`, "they approached").
 
-**New renderings:** *šalliya-* `ניתך`; *marriya-* `נמס` (KU, LI); *putkiya-* `תפח`; *parš(iya)-* mid. of salt and of a man `התבקע`; *ḫuršakniya-* `*נחרך*`; *patalla-*, *patalliya-* `כבל`; *ḫarpa-* `ערמה` (GI); *ḫarranu-* `כתש`; *inu-* `הלהיט`; *ḫaššatar* of malt `הולדה`; *ḫuwai-* of grass `רץ`; *šai-* of a head cloth `חבש`; *pankur* of a man `*שבט*` (HT 8.5 `להקה`, of wolves: a split); *ištarna arḫa* `מן התווך הלאה`; *linkiyant-* `השבועות`, with a note; *šu-* `התמלא`; *išpar-* with the foot `רמס`; *ḫuppai-* `הטיל`; *para-* "air" `אוויר`; *šannapileš-* `התרוקן`; *ḫimma-* `דגם` (AR, D8); *išḫarnu-* `האדים כדם`; *kišt-* `כבה`; *lulu-*, *luluwai-* `סעד` (AH, SH); KI.MIN `וכמו כן` (PB).
+**New renderings:** *šalliya-* `ניתך`; *marriya-* `נמס` (KU, LI); *putkiya-* `תפח`; *parš(iya)-* mid. of salt and of a man `התבקע`; *ḫuršakniya-* `*נחרך*`; *patalla-*, *patalliya-* `כבל`; *ḫarpa-* `ערמה` (GI); *ḫarranu-* `כתש`; *inu-* `הלהיט`; *ḫaššatar* of malt `הולדה`; *ḫuwai-* of grass `רץ`; *šai-* of a head cloth `חבש`; *pankur* of a man `*שבט*` (HT 8.5 `להקה`, of wolves: a split); *ištarna arḫa* `מתוך (בני האדם) … כליל`; *linkiyant-* `השבועות`, with a note; *šu-* `התמלא`; *išpar-* with the foot `רמס`; *ḫuppai-* `הטיל`; *para-* "air" `אוויר`; *šannapileš-* `התרוקן`; *ḫimma-* `דגם` (AR, D8); *išḫarnu-* `האדים כדם`; *kišt-* `כבה`; *lulu-*, *luluwai-* `סעד` (AH, SH); KI.MIN `וכמו כן` (PB).
 
 **Cruxes:** 2.2 (the first word is damaged); 2.17 *ḫarpuš*; 5.4 *ḫuršakniya-*; 6.9–6.10 singular verbs without a subject; 7.9 the last sign; 9.9 *pankur* (TLHdig "Gänze"); 10.1 *ú-i-da-an-〈da〉*; 12.1 the blown thing is lost; 14.1 *pa-it-ti* "you give" written as "you go"; 15.10–15.12 the meadow, and the three datives.
 
