@@ -18,7 +18,7 @@
 - `<S>/brief-<KEY>.txt` has every line: the Greek; its words, numbered, with lemma and parse (**AGDT in DM; automatic in the rest, wrong in about one word of thirty**: you parse); `fixed:` the names, formulas and required words; `=` / `~` lines that repeat it, with their Hebrew where they are drafted. Run `brief <KEY> <from> <to>` again when later copies must see your own Hebrew.
 - Before you fix a new word: `lemma '<regex>'`, `grep '<Hebrew>'`, and `<S>/lexmap.txt` (lemma → Hebrew of the three finished poems). `lsj <lemma>` for a rare word.
 - The old commentary (Allen and Sikes 1904; OCR, the Greek in it is garbled): `<S>/web/allen-sikes-1904.txt`; its place for each hymn is in your prompt. Read it beside your lines for cruxes, places, rites: it is your source for facts. What it says is said as its opinion.
-- **The modern translations stand in `<S>/data/<KEY>--modern.txt`. Write and save your lines of a section first, then open it for exactly those lines** (`grep -n '^40:'`), compare, mend, and where you follow it against your own reading, or depart from it in sense, say so in **תרגומים**. Never quote a translation from memory.
+- **The modern translation comes after your own compiled lines, by one command only:** `python3 -I <S>/modern.py <KEY> <from> <to>` (HY: `7.1 7.59`) prints Evelyn-White 1914 for lines that are already compiled, and refuses the rest. Never open `<S>/data/*--modern.txt` or `sources/*/english/` yourself (the first translator did, and 400 of his lines were not independent). Compare, mend, and where you follow it against your own reading, or depart from it in sense, say so in **תרגומים**. For AF, Nagy's translation (`<R>/sources/CHS--Homeric-Hymns--Nagy/aphrodite.html`) only when the whole hymn is drafted. Never quote a translation from memory.
 - **The draft is compact.** Write `<S>/draft/<KEY>-<n>.md`, a section or two (40–90 lines) at a time:
 
 ```
@@ -51,3 +51,8 @@
 
 ## 5. What reviewers of the last runs corrected most
 Bare forms heard as other words; small additions without `( )`; a clitic or a particle of emphasis dropped; one lemma in two Hebrew words; a present read as a past; notes, headings and introductions that say more than the lines or supply a motive; biblical idiom in notes; objects before their nouns for no reason; "!" on what is no order or wish; a hard line bent to the modern translation without a word.
+
+## 6. After translator 1 (DM)
+- His strings bind you: `<C>/renderings--homeric-hymns.md` §11.1. For any word, `lemma '<regex>'` and `grep` now show DM too. His `>` lines are your model of the voice.
+- Lines carry no quotation marks round speeches (as in the whole corpus): let the line before make the speaker plain.
+- Bare `אל` ("to") is an error in a line that has θεός: write `אֶל`. A line whose brackets touch only endings: `[היתר סוגריים: רק סופים]`.
