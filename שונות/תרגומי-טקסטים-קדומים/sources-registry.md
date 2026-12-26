@@ -241,6 +241,18 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 - **LSJ** per word through the Logeion API (`anastrophe.uchicago.edu/logeion-api/detail?w=<lemma>&type=normal`; `hesiod_tools.py lsj`); never bulk-extracted.
 - **Not used:** West's editions and commentaries (1966, 1978), Most's Loeb (2006/2018), Clay & Vergados 2025 (all ©: recalled only, never quoted); the Hebrew translations (Spann 1956, Shabtai 2004, Bouzaglo 2017; ©, not consulted).
 
+**The Homeric Hymns** (`הסיודוס/` projects 4–8; Round 15 run 6, 2026-12-26):
+
+| Folder | What |
+|---|---|
+| `Perseus--Homeric-Hymns/` | **BASE TEXT.** Evelyn-White 1914 (PD), Perseus TEI (CC BY-SA 4.0), all 33 hymns, 2,342 lines; his English in `english/`. Committed. |
+| `Perseus-Treebank--Homeric-Hymns/` | AGDT 2.1 for Demeter (CC BY-SA 3.0). Committed. |
+| `GLAUx--Homeric-Hymns/` | GLAUx, automatic lemma and morphology for the rest (CC BY-SA 4.0); hymn 8 is missing there: our own analysis. Committed. |
+| `Allen-Sikes-1904--Homeric-Hymns/` | The commentary (PD; OCR, its Greek garbled). Git-ignored, recipe. |
+| `CHS--Homeric-Hymns--Nagy/` | Nagy's translations of Demeter, Aphrodite, Dionysus (free to read, no licence stated). Git-ignored, recipe. |
+
+- **Not used:** West's Loeb (2003), Càssola, Richardson's and Faulkner's commentaries (©).
+
 ### 4.4v Hittite: the Laws, the Temple Instructions, the elimination rituals (Round 4 run 6, 2026-10-24/30)
 | Folder | What |
 |---|---|
