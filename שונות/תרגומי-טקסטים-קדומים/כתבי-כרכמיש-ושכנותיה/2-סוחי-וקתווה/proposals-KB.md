@@ -1,5 +1,7 @@
 # Proposals from KB (Karkamiš A11b+c), Round 15 run 1
 
+**Superseded where they differ by `review-KB.md` and `../renderings.md` §9 (2026-12-26).**
+
 The strings shared with KA and KC are in `proposals-KA.md`. New here:
 | Luwian | Hebrew | §§ |
 |---|---|---|

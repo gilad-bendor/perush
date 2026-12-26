@@ -34,7 +34,7 @@ Luwian is not Semitic. The kings of Karkamiš, Hamath and Que are the Bible's ow
 ## 2. Transcription and marks
 h `ח`; s `ס` (Luwian *s*, not Assyrian *š*); z `ז`; t `ת`; d `ד`; k `ק`; g `ג`; p `פּ`; b `בּ`; w `ו`; y `י`; final -a `ה`. Final *-nt* of the god's name is `ט` (`תַּרְחוּנְט`), before a vowel `ת`. eDiAna's capitals (K, P, T) mark a stop whose voice is unknown: read as voiceless.
 **The biblical form wins** where the Bible names the thing (`כַּרְכְּמִישׁ`, `אַשּׁוּר`, `בָּבֶל`, `מִצְרַיִם`, `צוֹר`, `חָרָן`, `תֵּימָא`); then the folder's form (`קוּבַּבָּה`, `חֶבַּת`, `תֶּשּׁוּבּ`, `שַׁרּוּמָּה`, `אֵאָה`, `חַלַבּ`). Sun and Moon are written with their signs, and are translated.
-**Marks.** `[ ]` whole Hebrew words whose stem is restored; a restored sign or ending has none; never a bracket inside a word. `[…]` for lost words. `*…*` for a word whose sense eDiAna doubts or gives only as a kind of thing ("a type of weapon"). **A logogram whose reading is unknown** (`LIGNUM`, `*314`) is translated by the sense of the sign and marked `*…*`; the note names the sign. Words added for sense `( )`. In KT the line follows the first copy (Hu); what stands only in the second (Ho) opens with or is wrapped in `{עותק ב: …}`.
+**Marks.** `[ ]` whole Hebrew words whose stem is restored; a restored sign or ending has none; never a bracket inside a word. `[…]` for lost words. `*…*` for a word whose sense eDiAna doubts or gives only as a kind of thing ("a type of weapon"). **A logogram whose reading is unknown** (`LIGNUM`, `*314`) is translated by the sense of the sign, if the sign has one, and marked `*…*`; a sign known only by its number (`*314`) is transcribed. The note names the sign. Words added for sense `( )`. In KT the line follows the first copy (Hu); what stands only in the second (Ho) opens with or is wrapped in `{עותק ב: …}`.
 
 ## 3. Names
 ### 3.1 The table (machine-read)
@@ -313,7 +313,8 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 
 **Ruled by reviewer 1 (accepted; it overrides the above and §1, §4):** *-wa* and *a-* never give a `ו־`; one *-ha* is `ו־` or `גם`, never `וגם`; *usnu(wa)-* is `בירך` in KT 14 too; *ta-* `עמד`, *as-* + *appan* `היה מאחור`; a wish with *kwiba* is `אכן יְהִי`; "my name" `שמי`; `מחק` only for *walla-* (*i(ya)di-* `הסיר`), in headings and introductions too; the land Ahhiyawa ↔ `מִקְוֵה` is [equivalent], and hedged.
 
-**Merged from translator 1 (KA, KB, KC; drafts until their review; tables: `2-…/proposals-*.md`):** `נגדו יהיו … תובעים`; `מידו … אַל ייקחו`; *walliya-* + *atri-* `רומם את *נפשו*`; *tarba-* `רמס`; *pittahaliya-* `*קנה*`.
+**Merged from translator 1 (KA, KB, KC; reviewed; tables: `2-…/proposals-*.md`):** `נגדו יהיו … תובעים`; `מידו … אַל ייקחו`; *walliya-* + *atri-* `רומם את *נפשו*`; *tarba-* `רמס`; *pittahaliya-* `*קנה*`.
+**Ruled after reviewer 1 (KA–KC):** *-ba* or *-ppa* that opens the main clause of a curse is `אז` (else *-ba* as in §1); never argue "a singular verb" from *-ti-i* (eDiAna reads it as plural in KA 27, KB 35–36); a sign of unknown reading (\*314) gives no sense: transcribe, mark, note; look at the signs for a final *-ha* that eDiAna leaves out (KB 8). KA–KC are the model of the curses for YA, MA, MC, HA, HB, HC.
 
 ## 10. Self-test
 | Line | Expect | Hebrew |

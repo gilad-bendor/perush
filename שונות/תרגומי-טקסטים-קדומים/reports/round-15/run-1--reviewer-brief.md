@@ -27,3 +27,4 @@ Fix what you find in place (exact edits; the line and its פירוק together; a
 ## The commonest slips so far (from the last runs)
 Bare forms heard as other words; small additions without `( )`; a particle of emphasis dropped; one lemma in two Hebrew words; the subject and the object exchanged; a present read as a past; notes, headings and introductions that say more than the lines or supply a motive.
 **R1 (KT, CN; 17 of 84 §§: fidelity 11, consistency 3, the Hebrew 3):** a `ו־` for the bare opener *-wa* / *a-*; `וגם` for one *-ha*; one lemma in two Hebrew words (*usnu-*, *haniyatta-*, *ta-*); a wish that sounds like a prediction (`אכן יהיה`); a verb of the curse used for another in a heading; notes that claim more than the lines.
+**R1 (KA, KB, KC; 5 of 98 §§):** bare forms heard as imperatives (`עשו`, `ראה`) or as another word (`בפנים`); a dropped *-ha*; a sense guessed from a sign's number; notes too sure of a parse.

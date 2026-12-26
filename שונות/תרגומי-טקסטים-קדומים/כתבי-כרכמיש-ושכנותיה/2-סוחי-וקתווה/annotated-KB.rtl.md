@@ -26,7 +26,7 @@
 > אותה מִנֶּכְדֵי אוּרַתַרְחוּנְט *קניתי*.
 - **פירוק:** `*a-wa/i-na` – a + wa + as, מושא ("אותה"); `{I}MAGNUS+ra/i-TONITRUS-tá-sa-za` – Urattarhunt-, ל/ב תואר קניין רבים ("אורתרחונט"); `¦INFANS.NEPOS-sa-za` – hams(i)-, ל/ב רבים ("נכדי"); `CUM-ní` – anni ("מן"); `¦(LOCUS)pi-ta-ha-li-ia-ha` – pittahaliya- "השיג כדין, קנה (?)", עבר 1 יחיד ("קניתי").
 - **הערות:** העיר הייתה אפוא בידי נכדיו של אורתרחונט, וקתווה השיג אותה מהם. ראו השבועה ב־§§ 37–39.
-- **הקבלה:** [equivalent] מושל הקונה מקום מבעליו ובונה בו: `וַיִּקֶן אֶת הָהָר שֹׁמְרוֹן` (מלכים־א טז:כד), עמרי.
+- **הקבלה:** [equivalent] אם הפועל הוא "קנה": מושל הקונה מקום מבעליו ובונה בו: `וַיִּקֶן אֶת הָהָר שֹׁמְרוֹן` (מלכים־א טז:כד), עמרי.
 
 ### 5
 `*a-wa/i-ma-zá *a-mi-i-na ¦sá-pa-la/i-li-na ¦URBS+MI-ni i-pa-ni-si-ná(URBS) ¦á-ma-ha-wa/i ¦sá-pa-la/i-li-ia TERRA.PONERE-ru-tà mu-zi-ki-ia(URBS)`
@@ -49,8 +49,8 @@
 
 ### 8
 `*a-pa-tá-za-pa-wa/i-ta (TERRA+LA+LA)wa/i-li-li-tà-za *a-mi-i-zi ¦tá-ti-i-zi AVUS-ha-ti-zi-ha ¦*348.LA/I/U-tà-li-zi-ha ¦NEG₂-a (PES₂)hwa/i-hwa/i-sà-tá-si`
-> ואל התחומים ההם לא היו רָצִים אבותיי, אבות אבותיי וקדמוניי,
-- **פירוק:** `*a-pa-tá-za-pa-wa/i-ta` – aba- + ba + wa + tta, ל/ב רבים ("וההם"); `(TERRA+LA+LA)wa/i-li-li-tà-za` – walilid-, ל/ב רבים ("תחומים"); `*a-mi-i-zi` – ammi(ya)-, נושא רבים ("שלי"); `¦tá-ti-i-zi` – tad(i)-, נושא רבים ("אבות"); `AVUS-ha-ti-zi-ha` – huhad(i)-, נושא רבים ("אבות אבות"); `¦*348.LA/I/U-tà-li-zi-ha` – huhadul(i)- + ha, נושא רבים ("וקדמונים"); `¦NEG₂-a` – na ("לא"); `(PES₂)hwa/i-hwa/i-sà-tá-si` – hwihwassa-, עבר מדיום 3 רבים ("היו רצים").
+> ואל התחומים ההם לא היו רָצִים אבותיי, ואבות אבותיי, וקדמוניי,
+- **פירוק:** `*a-pa-tá-za-pa-wa/i-ta` – aba- + ba + wa + tta, ל/ב רבים ("וההם"); `(TERRA+LA+LA)wa/i-li-li-tà-za` – walilid-, ל/ב רבים ("תחומים"); `*a-mi-i-zi` – ammi(ya)-, נושא רבים ("שלי"); `¦tá-ti-i-zi` – tad(i)-, נושא רבים ("אבות"); `AVUS-ha-ti-zi-ha` – huhad(i)- + ha, נושא רבים ("ואבות אבות"); `¦*348.LA/I/U-tà-li-zi-ha` – huhadul(i)- + ha, נושא רבים ("וקדמונים"); `¦NEG₂-a` – na ("לא"); `(PES₂)hwa/i-hwa/i-sà-tá-si` – hwihwassa-, עבר מדיום 3 רבים ("היו רצים").
 - **הערות:** "היו רצים": הפועל הוא "לרוץ" בהכפלה; הכוונה כנראה ליציאה למלחמה.
 
 ### 9
