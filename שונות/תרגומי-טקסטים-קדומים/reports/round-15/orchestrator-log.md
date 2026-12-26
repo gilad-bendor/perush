@@ -10,7 +10,7 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 | 3 (ZH8) | the Zhuangzi, the Inner Chapters | | | | **waits for the user's approval** |
 | 4 (GR1) | Greek sacred law and the afterlife | | | | |
 | 5 (HI6) | Hittite healing and purification rituals | `session_01UnH1L3zoupuUhvSd86bqmJ` | `translation-round-15-run-5` | 2026-12-26 04:29 UTC | **done** 2026-12-26 07:49 UTC (14 texts, 2,282 lines: Maštigga in three versions, Paškuwatti, Alli, Tunnawiya, Papanikri, a birth ritual, Ammiḫatna twice, Zarpiya, Ambazzi, Tapalazunauli, Uruwanda; Kuwanni left out by the measured rule; every line reviewed from a blind reading, then two last readers of the Hebrew; report `run-5.md`, commit 92a478e4); archived |
-| 6 (HH1) | the Homeric Hymns | @CHILD6 | `translation-round-15-run-6` | 2026-12-26 07:53 UTC | running |
+| 6 (HH1) | the Homeric Hymns | `session_01UnH1L5jP2ej6krsDQ8gpLC` | `translation-round-15-run-6` | 2026-12-26 07:51 UTC | running |
 
 **The schedule:** guidelines §5.1 in full. Range A: one agent over the whole tree, this session included. Range B: up to three.
 **The watchdog:** three tasks named "Round15 watchdog": `trig_018DNjbKwdgndSveRy7iH98z` (Friday), `trig_013Hvteybattjc7cVFbAmMBc` (Saturday), `trig_01XxaLR74KejUu9DBefYbD5w` (Monday). Delete them at the end.
@@ -26,4 +26,4 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 - **A lesson:** this machine stops when the orchestrator's turn ends, and a detached script (`nohup`) dies with it: the source fetch was cut off twice. Start a long script with the Bash tool's `run_in_background`, which keeps the machine up.
 - The sources are restored here (28 files failed: the dead hosts and what is cut from their files) and the generated tables rebuilt. **The baseline before any change:** `verify_all.sh` 85 checks, 81 pass; the four known eBL failures (Etana, Erra I, Maqlû, `hymn`).
 - 2026-12-26 07:49 UTC: run 5 done; no question for the user. Verified here: the Hittite checks pass (0 problems), quotes in its corpus 0 problems. For the finalization: 68 lines nobody read after their last change, the fourteen older lines, the new footnotes; nine splits; the older HPM editions to be parsed again with the mended `hpm2md.py` (`finalization-plan.md`).
-- 2026-12-26 07:53 UTC: run 6 launched (one agent; three and a half hours of range A are left). Then 1, 2 and 4 side by side in range B.
+- 2026-12-26 07:51 UTC: run 6 launched (one agent; three and a half hours of range A are left). Then 1, 2 and 4 side by side in range B.
