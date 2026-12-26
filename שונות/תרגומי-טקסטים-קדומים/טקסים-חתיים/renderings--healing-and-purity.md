@@ -36,7 +36,7 @@ These rituals do what those chapters do: a woman after birth, a house, a man who
 | *paršiya-* of bread; *arḫa paršāi-* | `פרס`; `פורר` | | K3 |
 | *papparš-*; *šarā papparš-* | `זילף` ; `זילף על` | `היזה` | TE 147 |
 | *šuppiyaḫḫ-*; *parkunu-* | `קידש`; `טיהר` | | two verbs: MA1 88 and 164 |
-| *ārr-*; *warp-*; *katta ānš-* / *warš-*; *iški-* | `שטף`; `רחץ`; `ניגב`; `מרח` (`סך` of a person?) | `משח` | *warš-* (MA1 239): `מחה`: one word each, fixed at the first copy |
+| *ārr-*; *warp-*; *katta ānš-* / *warš-*; *iški-* | `שטף`; `רחץ`; `ניגב`; `מרח` (`סך` of a person?) | `משח` | *warš-* `ניגב`, *ānš-* `קינח` (L3) |
 | *ḫūlaliya-*; *išḫiya-*; *ḫamank-* | `כרך`; `אסר` (tie up a bundle: `קשר יחד`); `קשר` | | |
 | *tuḫš-*, *tuḫšanna-*; *kuer-*; *karš-* | `ניתק` / `נותק`; `חתך`; `כרת` | `גזר` | *tuḫšari* "she takes off" by sense |
 | *duwarnai-*; *tarmāi-* | `שבר`; `תקע ביתדות` (of tongues, sorcery: `נעץ ביתדות`: fix one) | | |
@@ -93,6 +93,83 @@ These rituals do what those chapters do: a woman after birth, a house, a man who
 | *n=an=kan ANA 2 BĒL SÍSKUR šer arḫa waḫnuzi* | `ומעל שני אדוני הטקס מסובבת אותו,` |
 | *nu tēkan paddanzi* | `וחופרים באדמה,` |
 | DUB.1.KAM QATI | `לוח אחד, תַּם.` |
+
+## L3. Merged from translator 1 (MA1, MA2, MA3; 2026-12-26; accepted; the counted strings: `6-…/proposals-MA1.md` §3)
+**These override L1 and L2 where they differ.** Coordinator: *warš-* `ניגב`, so *ānš-* (PN 171) `קינח`.
+
+### Rulings
+| Hittite | Hebrew | First copy | Note |
+|---|---|---|---|
+| *nu kiššan memai* (woman) | `וכך אומרת:` | MA1 36 | *nu* MUNUS.ŠU.GI *kiššan memai* `והזקנה אומרת כך:` MA1 62 |
+| *nu kiššan tezzi* | `וכך היא אומרת:` | MA1 24 | kept apart from *memai* |
+| *memiškezzi* | `אומרת בכל פעם` | MA1 180 | |
+| *GEŠTIN=ya šipanti* | `ויין מנסכת.` | MA1 23 | as L2 |
+| X *ḫaššī peššiyazzi* | `ומשליכה אותם / אותו אל הָאָח.` | MA1 39, 55 | **changed from L2** (`ואותן אל הָאָח משליכה.`): the verb where Hebrew has it. With *anda* `פנימה אל הָאָח` |
+| *n=an=kan ANA 2 BĒL SÍSKUR šer arḫa waḫnuzi* | `ומסובבת אותו מעל שני אדוני הטקס,` | MA1 149 | **changed from L2**, the same reason. *šer ēp-* `ומחזיקה … מעל` |
+| *parā ēp-* + ANA | `מושיטה … אל` | MA1 20 | |
+| *nu tēkan paddanzi* | `וחופרים באדמה,` | MA1 102 | as L2 |
+| *kattanda ḫatta-* / *dai-* | `דוקרים / שָׂמִים … אל תוכה למטה` | MA1 103 | into the earth |
+| *awan katta dai-* | `שָׂמִים לצידו למטה` | MA1 105 | |
+| *šer anda ēp-* | `מכסים מלמעלה` | MA1 107 | *anda ēp-* `מכסים` |
+| *nu=ššan QATAM dai-* | `שָׂמִים (עליהם) את היד` | MA1 21 | never סמך |
+| *unna-* | `נוהגים (לשם)` | MA1 93 | |
+| BĒL / EN SÍSKUR | `אדון הטקס`, `שני אדוני הטקס` | MA1 18 | |
+| *aniya-* + persons, tongues | `טיפל ב־` | MA1 3, 27 | |
+| *takšan anda tittanu-* | `העמיד יחד` | MA1 254 | |
+| *ḫalluwai-* (verb) | `התקוטט` | MA1 2 | IN 12.4 has `קטטה` for the noun |
+| *tuḫš-* | `ניתק`, `נותק`, `יינתקו` | MA1 44, 70, 74 | one root for fish, thread and tongues |
+| *karš-* (of a god's cut); *kuer-* | `כרת`; `חתך` | MA1 38, 35 | |
+| *tarmai-* | `תקע ביתדות` | MA1 79 | RC 157, DG 29.7; not `נעץ` |
+| GAG | `יתד`, also of copper and bronze | MA1 196 | the pegs of *tarmai-* |
+| *lag-* | `נטה ונפל` | MA1 219 | |
+| *warš-* | `ניגב` | MA1 239 | **changed from L1** (`מחה`): HE 4:12, DG 27.5 have `ניגב`, and `מוחה` is heard "protests". *ānš-* (PN 171) then needs another word or the same with a note |
+| *šuppiyaḫḫ-*; *parkunu-* | `קידש`; `טיהר` | MA1 88; 164 | |
+| *šarā papparš-* | `זילף … על` | MA1 87 | |
+| *šer arḫa warnu-* etc.: *arḫa warnu-*; *warnu-* + fire | `שרף כליל`; `הבעיר` | MA1 118; 211 | |
+| *arḫa ḫappešnai-* | `הפריד לאיברים` | MA1 116 | `פירק` is *mark-*'s |
+| *paršiya-* | `פרס` (bread and cheese) | MA1 22 | |
+| *šuḫḫa-*; *išḫuwa-* | `פיזר`; `זרה` | MA1 139; MA2 126 | |
+| *ḫulaliya-* | `כרך` | MA1 48 | |
+| *šarlai-*, ptcp. | `מרומם` | MA1 210 | |
+| *šuwe-* | `דחף` | MA1 222 | HL1 540 `דחה` is of a slave |
+| *iškar-* of stones | `קבע` | MA1 212 | |
+| *šiya-* | `חתם` | MA1 247 | |
+| *EGIR-an kappuwai-* | `דאג ל־` | MA1 250 | |
+| *nini(n)k-* mp.; *kinu-* mp. | `יינטל ממקומו`; `ייפתח` | MA1 251; MA2 209 | |
+| *karp-* | `הרים` | MA1 151 | |
+| *munnai-* | `הסתיר` | MA1 174 | |
+| *parā tarnan ḫark-* | `החזיק משולח קדימה` | MA1 173 | |
+| *ḫaššikk-* | `רווה` | MA1 37, 82 | MU 59, 148; HPM "querellés" is by context |
+| *memai-* past iterative | `היה אומר` | MA1 52 | |
+| *apel U₄-aš* / *apedaš U₄-aš* | `היום ההוא` / `הימים ההם` | MA1 74 / 38 | kept apart |
+| KA×U-*it* EME-*it* / -*i* / -*az* / -*aš* | `בפה, בלשון` / `אל הפה, אל הלשון` (with EGIR-*an* `מאחורי הפה, הלשון`) / `מן הפה, מן הלשון` / `של הפה, של הלשון` | MA1 52 / 98, 112 / 220 / 241 | one string per case |
+| *uddār* | `דברים` | MA1 221 | |
+| *allapaḫten* after "they spit" | `ירקתם` | MA1 101, 160 | the form can be an imperative too (note) |
+| *kattan* + {D}UTU-*i* | `אצל אֵל השמש` | MA1 27, 203 | |
+
+### Things
+| Hittite | Hebrew | Line |
+|---|---|---|
+| *mantalli-*; *tiššatwa* (also *tiššaduwa*); *tiwariya* | `מַנְטַלִי`; `תִּישַּׁתְוָה`; `טִיוַרִיָה` | MA1 26; 49; 238 |
+| {D}Āndāliya-; {ḪUR.SAG}Amanakkipalu | `אַנְדָּלִיָּה`; `אַמַנַקִּיפַּלוּ` | MA1 38; MA3 3 |
+| *ḫupuwai-*; *išnuri-*; {DUG}GÌR.KIŠ | `(כלי) חוּפּוּוַאי`; `אִישְׁנוּרִי`; `כלי־גִירְקִישׁ` | MA1 15; 166; 15 |
+| {DUG}NAMANDU | `כלי־מידה` | MA1 6 |
+| ÚTUL; DÍLIM.GAL; KUKUB; GAL; *ḫuppar*; DUG | `סיר`; `קערה גדולה`; `קנקן`; `כוס`; `קערה`; `כַּד` | MA1 15–16, 242 |
+| *tekan-* (tool); MAR; *tūri-* | `מכוש`; `מעדר`; `כידון` | MA1 9 |
+| ALAM (small figures) | `פסל` | MA1 10 |
+| {KUŠ}NÍG.BÀR | `וילון` | MA1 10 |
+| *paršulli-* | `פירורים` | MA1 8, 13 |
+| Ì SERTUM *pittalwan* | `שמן זית פשוט` | MA1 6 |
+| {GIŠ}INBU; PÈŠ; GEŠTIN ḪÁD.DU.A | `תנובת־עץ`; `תאנים`; `צימוקים` | MA1 7 |
+| *ḫarziyalla-* | `*לטאה*` | MA1 14, 147 |
+| NINDA.GUR₄.RA *tarnaš* / UPNI | `לחם עבה … של תַּרְנָה` / `של חופן` | MA1 5 |
+| *šeknu-* | `אדרת` | MA1 170 |
+| {TÚG}NÍG.LÀM | `בגדי פאר` | MA1 224 |
+| *welku-* | `עשב` | MA1 237 |
+| *tuekka-* / NÍ.TE | `גוף` | MA1 54 |
+| *taganzipa-* beside *tekan* | `קרקע` beside `אדמה` | MA3 74 |
+| *lammar* (of time) | `שעה` | MA3 2 |
+
 
 ## H2. Names (machine-read)
 | Source (regex) | Hebrew | ★ | Note |
