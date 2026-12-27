@@ -54,9 +54,9 @@ The tables marked `[checked]` are read by `masters_tools.py verify`: the Chinese
 | Chinese | Hebrew | Vocalized; who (source) |
 |---|---|---|
 | 莊周 | `ג׳ואנג ג׳ואו` | `ג׳וָאנְג ג׳וֹאוּ` |
-| 莊子 | `המורה ג׳ואנג` | |
-| 惠子 | `המורה הווי` | `הְווֵי`; Hui Shi, minister of Wei (C) |
-| 列子 | `המורה ליה` | `לְיֶה`; Lie Yukou of Zheng (C) |
+| 莊子 | `מורה ג׳ואנג` | |
+| 惠子 | `מורה הווי` | `הְווֵי`; Hui Shi, minister of Wei (C) |
+| 列子 | `מורה ליה` | `לְיֶה`; Lie Yukou of Zheng (C) |
 | 孔子\|孔丘 | `המורה קונג` / `קונג צ׳יואו` | `קוֹנְג`: Confucius |
 | 仲尼 | `ג׳ונג־ני` | `ג׳וֹנְג־נִי`: Confucius by his style |
 | 丘(?=也\|將\|請\|則\|，) | `צ׳יואו` | `צְ׳יוֹאוּ`: his own name |
@@ -74,9 +74,9 @@ The tables marked `[checked]` are read by `masters_tools.py verify`: the Chinese
 | 肩吾 | `ג׳ין־וו` | `גְ׳יֵן־ווּ` |
 | 連叔 | `לין־שו` | `לְיֵן־שׁוּ` |
 | 接輿 | `ג׳יה־יו` | `גְ׳יֶה־יוּ`; 狂接輿 `ג׳יה־יו המשוגע` |
-| 藐姑射 | `מיאו־גו־יה` | `מְיָאו־גוּ־יֶה` |
+| 姑射 | `גו־יה` | `גוּ־יֶה`; 藐 "far" (C) |
 | 楚 | `צ׳ו` | `צ׳וּ` ★ |
-| 越 | `יואה` | `יוּאֶה` |
+| (?<!不)越 | `יואה` | `יוּאֶה` |
 | 宋 | `סונג` | |
 | 鯤 | `קון` | `קוּן` |
 | 鵬 | `פנג` | `פֶּנְג`; 鳳 is `פֶנְג`: another bird |
@@ -105,8 +105,7 @@ The tables marked `[checked]` are read by `masters_tools.py verify`: the Chinese
 | 子桑 | `דזה־סאנג` | |
 | 意而子 | `המורה יי־אר` | |
 | 孟孫 | `מנג־סון` | |
-| 列子 | `המורה ליה` | |
-| 壺子 | `המורה הו` | `הוּ` ★ |
+| 壺子 | `מורה הו` | `הוּ` ★ |
 | 季咸 | `ג׳י שין` | |
 | 渾沌 | `הון־דון` | `הוּן־דוּן`: a name; the word means a muddle. Never `תוהו` |
 
