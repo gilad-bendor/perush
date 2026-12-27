@@ -49,9 +49,10 @@
 
 ### 8
 `*a-pa-tá-za-pa-wa/i-ta (TERRA+LA+LA)wa/i-li-li-tà-za *a-mi-i-zi ¦tá-ti-i-zi AVUS-ha-ti-zi-ha ¦*348.LA/I/U-tà-li-zi-ha ¦NEG₂-a (PES₂)hwa/i-hwa/i-sà-tá-si`
-> ואל התחומים ההם לא היו רָצִים אבותיי, ואבות אבותיי, וקדמוניי,
+> ואל התחומים ההם אבותיי, ואבות אבותיי, וקדמוניי, לא היו רָצִים,
 - **פירוק:** `*a-pa-tá-za-pa-wa/i-ta` – aba- + ba + wa + tta, ל/ב רבים ("וההם"); `(TERRA+LA+LA)wa/i-li-li-tà-za` – walilid-, ל/ב רבים ("תחומים"); `*a-mi-i-zi` – ammi(ya)-, נושא רבים ("שלי"); `¦tá-ti-i-zi` – tad(i)-, נושא רבים ("אבות"); `AVUS-ha-ti-zi-ha` – huhad(i)- + ha, נושא רבים ("ואבות אבות"); `¦*348.LA/I/U-tà-li-zi-ha` – huhadul(i)- + ha, נושא רבים ("וקדמונים"); `¦NEG₂-a` – na ("לא"); `(PES₂)hwa/i-hwa/i-sà-tá-si` – hwihwassa-, עבר מדיום 3 רבים ("היו רצים").
-- **הערות:** "היו רצים": הפועל הוא "לרוץ" בהכפלה; הכוונה כנראה ליציאה למלחמה.
+- **הערת שוליים:** "לא היו רצים": כנראה לא יצאו לשם למלחמה.
+- **הערות:** "היו רצים": הפועל הוא "לרוץ" בהכפלה.
 
 ### 9
 `*a-mu-pa-wa/i *a-mi-i-sa (DOMINUS)na-ní-i-sa CAELUM (DEUS)TONITRUS-sa (DEUS)kar-hu-ha-sá (DEUS)ku+AVIS-pa-pa-sa-ha *a-mi-ia-ti “IUSTITIA”-wa/i-na-ti (LITUUS)á-za-tá`
@@ -83,7 +84,7 @@
 
 ### 14
 `a-wa/i *a-pi-i-na ¦REGIO-ni-ia-ti (FULGUR)pi-ha-mi-sa SUPER+ra/i-a ¦PES-wa/i-i-ha`
-> מן הארצות ההן *מפואר* עליתי.
+> מן הארצות ההן עליתי *מפואר*.
 - **פירוק:** `a-wa/i` – a + wa (–); `*a-pi-i-na` – aba-, מן/באמצעות ("ההן"); `¦REGIO-ni-ia-ti` – wattani(ya)-, מן/באמצעות ("ארצות"); `(FULGUR)pi-ha-mi-sa` – pihamm(a/i)- "מפואר (?)", נושא יחיד ("מפואר"); `SUPER+ra/i-a` – sarra ("מעל"); `¦PES-wa/i-i-ha` – awi- "באתי", עבר 1 יחיד ("עליתי").
 
 ## העליות והמנחות לאלים (15–24)
@@ -95,8 +96,8 @@
 
 ### 16
 `*a-wa/i-mi-ta *a-mi-i-na (DOMINUS)na-i-ni-i-na (DEUS)kar-hu-ha-si-na (DEUS)ku+AVIS-pa-si-ha (CRUS.CRUS)ní-ia-sa-ha-na ¦LITUUS+na-ha`
-> ראיתי לי את תהלוכת אדוני קרחוחה וקובבה.
-- **פירוק:** `*a-wa/i-mi-ta` – a + wa + mu + tta ("לי"); `*a-mi-i-na` – ammi(ya)-, מושא יחיד ("שלי"); `(DOMINUS)na-i-ni-i-na` – nanni(ya)- "של האדון", מושא יחיד ("אדוני"); `(DEUS)kar-hu-ha-si-na` – Karhuha- "של קרחוחה", מושא תואר קניין יחיד ("קרחוחה"); `(DEUS)ku+AVIS-pa-si-ha` – Kubaba- + ha "ושל קובבה", מושא תואר קניין יחיד ("וקובבה"); `(CRUS.CRUS)ní-ia-sa-ha-na` – niyasha-, מושא יחיד ("תהלוכה"); `¦LITUUS+na-ha` – m(a)na-, עבר 1 יחיד ("ראיתי").
+> ראיתי את תהלוכתם של אדוני קרחוחה ושל קובבה.
+- **פירוק:** `*a-wa/i-mi-ta` – a + wa + mu + tta (–); `*a-mi-i-na` – ammi(ya)-, מושא יחיד ("שלי"); `(DOMINUS)na-i-ni-i-na` – nanni(ya)- "של האדון", מושא יחיד ("אדוני"); `(DEUS)kar-hu-ha-si-na` – Karhuha- "של קרחוחה", מושא תואר קניין יחיד ("קרחוחה"); `(DEUS)ku+AVIS-pa-si-ha` – Kubaba- + ha "ושל קובבה", מושא תואר קניין יחיד ("ושל קובבה"); `(CRUS.CRUS)ní-ia-sa-ha-na` – niyasha-, מושא יחיד ("תהלוכה"); `¦LITUUS+na-ha` – m(a)na-, עבר 1 יחיד ("ראיתי").
 
 ### 17
 `*a-wa/i-ma-tá ¦za¦¦-ti-i ¦(“PODIUM”)hu-ma-ti ¦(SOLIUM)i-sà-nú-wa/i-ha`
@@ -151,11 +152,13 @@
 `[¦]NEG₂-[pa]-wa/i-tà CRUS.CRUS[(-)ni{?}]-ia-za-i kwa/i-a-ti PRAE-na`
 > או מי שלפניו יעברו,
 - **פירוק:** `[¦]NEG₂-[pa]-wa/i-tà` – naba + wa + ada, נושא ("או הם"); `CRUS.CRUS[(-)ni{?}]-ia-za-i` – niyazza-, הווה־עתיד 3 יחיד ("יעברו"); `kwa/i-a-ti` – kwi-/kwa-, ל/ב יחיד ("מי ש"); `PRAE-na` – parran ("לפניו").
+- **הערת שוליים:** "לפניו יעברו": כנראה העליות והכתובת יעברו לידיו, כשליט שיבוא אחריו.
 
 ### 29
 `*a-[wa/i]-tà [SCRIBA+RA/I].CAPERE-‹i› ˹¦˺kwa/i-i-sa`
 > אשר אותם *יכתוב מחדש*,
 - **פירוק:** `*a-[wa/i]-tà` – a + ada, מושא ("אותם"); `[SCRIBA+RA/I].CAPERE-‹i›` – SCRIBA+RA/I-la- "כתב מחדש (?)", הווה־עתיד 3 יחיד ("יכתוב מחדש"); `˹¦˺kwa/i-i-sa` – kwi-/kwa-, נושא יחיד ("אשר").
+- **הערת שוליים:** הפועל כתוב בסימן הכתיבה: כנראה מי שיחליף את הכתובת שעליהם.
 
 ### 30
 `¦za-a-zi-pa-wa/i-tá [(SCALPRUM)]ku-ta-sa₅+ra/i-zi-i LOCUS-la/i-za [...]¦¦-i-t[i]`
@@ -201,7 +204,8 @@
 `¦za-pa-wa/i-tá ¦URBS+MI-ni-i-na *a-mu ¦kwa/i+ra/i-i {I}MAGNUS+ra/i-TONITRUS-ta-sa-za INFANS.NEPOS-sa-za ¦(“*314”)ha-sá-ti-i ARHA ¦CAPERE-ha`
 > ואת העיר הזאת, אם אני מִנֶּכְדֵי אורתרחונט בכוח לקחתי,
 - **פירוק:** `¦za-pa-wa/i-tá` – za- + ba + wa + tta, מושא יחיד ("והזאת"); `¦URBS+MI-ni-i-na` – URBS+MI-n(i)-, מושא יחיד ("עיר"); `*a-mu` – ammu, נושא ("אני"); `¦kwa/i+ra/i-i` – kwari ("אם"); `{I}MAGNUS+ra/i-TONITRUS-ta-sa-za` – Urattarhunt-, ל/ב תואר קניין רבים ("אורתרחונט"); `INFANS.NEPOS-sa-za` – hams(i)-, ל/ב רבים ("נכדי"); `¦(“*314”)ha-sá-ti-i` – has(s)(a/i)-, מן/באמצעות ("בכוח"); `ARHA` – ahha (–); `¦CAPERE-ha` – la-, עבר 1 יחיד ("לקחתי").
-- **הערת שוליים:** §§ 37–39 הם שבועה: אם לקח את העיר בכוח, ולא השיג אותה כדין (§ 4), ישמעו זאת האלים. לפני "בכוח" עומד הסימן *314.
+- **הערת שוליים:** §§ 37–39 הם שבועה: אם לקח את העיר בכוח, ולא השיג אותה כדין (§ 4), ישמעו זאת האלים.
+- **הערות:** לפני "בכוח" עומד הסימן *314.
 
 ### 38
 `¦NEG₂-wa/i-na ¦kwa/i+ra/i-i (LOCUS)pi-ta-ha-li-ia-ha`
@@ -217,7 +221,7 @@
 
 ### 40
 `“LIGNUM”-sa-pa¦¦-wa/i-mu-tá-a ¦kwa/i-a-za za-a-ti-ia-za ¦(DOMUS.SUPER)ha+ra/i-sà-tá-na-za POST-ni ¦PES-wa/i-tà`
-> ובעוד בא לי אחר כך עץ לעליות האלה,
+> וּבְעוֹד עץ בא לי אחר כך לעליות האלה,
 - **פירוק:** `“LIGNUM”-sa-pa¦¦-wa/i-mu-tá-a` – taruwi(ya)- + ba + wa + mu + tta, נושא יחיד, ל/ב ("ולי עץ"); `¦kwa/i-a-za` – kwanza ("בעוד"); `za-a-ti-ia-za` – za-, ל/ב רבים ("האלה"); `¦(DOMUS.SUPER)ha+ra/i-sà-tá-na-za` – haristan(i)-, ל/ב רבים ("עליות"); `POST-ni` – appanni "מאחור" ("אחר כך"); `¦PES-wa/i-tà` – awi-, עבר 3 יחיד ("בא").
 
 ### 41

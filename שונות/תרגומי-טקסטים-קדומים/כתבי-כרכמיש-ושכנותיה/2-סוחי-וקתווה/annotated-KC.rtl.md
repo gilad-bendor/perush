@@ -49,14 +49,14 @@
 
 ### 9
 `a-wa/i mi-ia-za ¦(LITUUS.AVIS)-ta-ni-ia-za ¦OVIS(ANIMA)-i 10 ASINUS CRUS+RA/I`
-> באחוזותיי *עמדו* לכבש עשרה *חומר* (משא חמור).
-- **פירוק:** `a-wa/i` – a + wa (–); `mi-ia-za` – ammi(ya)-, ל/ב רבים ("שלי"); `¦(LITUUS.AVIS)-ta-ni-ia-za` – tani(ya)-, ל/ב רבים ("אחוזות"); `¦OVIS(ANIMA)-i` – haw(i)-, ל/ב יחיד ("לכבש"); `10` – 10 ("עשרה"); `ASINUS` – tarkasni(ya)- "חמור, מידת משקל", נושא יחיד ("חומר"); `CRUS+RA/I` – CRUS+RA/I "עמד (?)", עבר 3 יחיד ("עמדו").
-- **הערות:** זהו כנראה מחירו של כבש. בכתובת A11a, § 10, נמדדים השעורים.
+> באחוזותיי *עמדו* לְכֶבֶשׂ עשר *משאות חמור*.
+- **פירוק:** `a-wa/i` – a + wa (–); `mi-ia-za` – ammi(ya)-, ל/ב רבים ("שלי"); `¦(LITUUS.AVIS)-ta-ni-ia-za` – tani(ya)-, ל/ב רבים ("אחוזות"); `¦OVIS(ANIMA)-i` – haw(i)-, ל/ב יחיד ("לכבש"); `10` – 10 ("עשר"); `ASINUS` – tarkasni(ya)- "חמור, מידת משקל", נושא יחיד ("משאות חמור"); `CRUS+RA/I` – CRUS+RA/I "עמד (?)", עבר 3 יחיד ("עמדו").
+- **הערת שוליים:** זהו כנראה מחירו של כבש. בכתובת A11a, § 10, המשאות הם של שעורים.
 
 ### 10
 `*a-mu-pa-wa/i-tu ¦za-ia (DEUS)TONITRUS-sa DEUS.DOMUS-tà BONUS-sa₅⟨+ra/i⟩-ti-i za-la *261.PUGNUS-ru-ha`
-> ואילו אני *הקמתי* לו *בחיבה* את בתי הָאֵל הָאֵלֶּה של תרחונט, *בצד*.
-- **פירוק:** `*a-mu-pa-wa/i-tu` – ammu + ba + wa + as, נושא, ל/ב ("ואילו אני לו"); `¦za-ia` – za-, מושא רבים סתמי ("האלה"); `(DEUS)TONITRUS-sa` – Tarhunt-, קניין יחיד ("תרחונט"); `DEUS.DOMUS-tà` – DEUS.DOMUS(-)ha-tà, מושא רבים ("בתי האל"); `BONUS-sa₅⟨+ra/i⟩-ti-i` – wassar-, מן/באמצעות ("בחיבה"); `za-la` – zala "ליד (?)" ("בצד"); `*261.PUGNUS-ru-ha` – aruwaru(wa)- "הקים (?)", עבר 1 יחיד ("הקמתי").
+> ואילו אני *הקמתי* לו *בחיבה*, *מן הצד*, את בתי הָאֵל הָאֵלֶּה של תרחונט.
+- **פירוק:** `*a-mu-pa-wa/i-tu` – ammu + ba + wa + as, נושא, ל/ב ("ואילו אני לו"); `¦za-ia` – za-, מושא רבים סתמי ("האלה"); `(DEUS)TONITRUS-sa` – Tarhunt-, קניין יחיד ("תרחונט"); `DEUS.DOMUS-tà` – DEUS.DOMUS(-)ha-tà, מושא רבים ("בתי האל"); `BONUS-sa₅⟨+ra/i⟩-ti-i` – wassar-, מן/באמצעות ("בחיבה"); `za-la` – zala "ליד (?)" ("מן הצד"); `*261.PUGNUS-ru-ha` – aruwaru(wa)- "הקים (?)", עבר 1 יחיד ("הקמתי").
 
 ## מי שימחק את שמי (11–18)
 
@@ -72,8 +72,8 @@
 
 ### 13
 `*a-wa/i-tu-ta ¦“LOCUS”-lá/í-wa/i-za-ha ¦NEG₃-sa ¦CUM-i wa/i-sa-la-li-ti-i`
-> ועם סביבתו אַל ייטיב!
-- **פירוק:** `*a-wa/i-tu-ta` – a + wa + as + tta, ל/ב ("לו"); `¦“LOCUS”-lá/í-wa/i-za-ha` – allawan- + ha "אזור", מושא יחיד ("וסביבתו"); `¦NEG₃-sa` – nis ("אל"); `¦CUM-i` – anni ("עם"); `wa/i-sa-la-li-ti-i` – wasalali-, הווה־עתיד 3 יחיד ("ייטיב").
+> ועם סביבותיו אַל ייטיב!
+- **פירוק:** `*a-wa/i-tu-ta` – a + wa + as + tta, ל/ב ("לו"); `¦“LOCUS”-lá/í-wa/i-za-ha` – allawan- + ha "אזור", מושא יחיד ("וסביבותיו"); `¦NEG₃-sa` – nis ("אל"); `¦CUM-i` – anni ("עם"); `wa/i-sa-la-li-ti-i` – wasalali-, הווה־עתיד 3 יחיד ("ייטיב").
 
 ### 14
 `¦POST+ra/i-wa/i-sà-ti-pa-wa/i ¦kwa/i-sa ¦za-a-ia DEUS.DOMUS(-)ha-tà a-tá ¦(*261)ta-pa-i`

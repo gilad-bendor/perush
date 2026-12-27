@@ -18,8 +18,9 @@
 `*a-wa/i-mu ¦á-ia-lá/í-na ¦(INFANS.*282)[ní]-wa/i-ra+a CAELUM (DEUS)TONITRUS-sa (DEUS)ia-[...] (DEUS)BONUS (DEUS)LUNA-sa ¦á-ta-na ¦(PES₂)tara/i-za-mi-i-sa (DEUS)SOL-sa (DEUS)CERVUS-sa (DEUS)kar-hu-ha-sa (DEUS)ku+AVIS (DEUS)hi-pu-tà-sa EXERCITUS.LA/I/U-na-si-ha (DEUS)sà-us-ka-sa (DEUS)FORTIS[...{?}]-sa (DEUS)SARMA-sa ¦“CAELUM”-ti-sa ¦“TERRA”-kwa/i+ra/i-ti-sa-ha (DEUS)AVIS-ti-zi (DEUS)*30-tà-ti-zi a-tá(-)ta-sa{?}-mi-zi DEUS-ní-zi ¦(LITUUS)á-za-ta`
 > אותי, ילד *בכור*, אהבו תרחונט השמימי, [אֵאָה], קוּמַרְמָה, אֵל הַיָּרֵחַ, הפונה פנימה, אֵל הַשֶּׁמֶשׁ, רוּנְתִיָּה, קַרְחוּחָה, קוּבַּבָּה, חֶבַּת, וסַאוּסְקָה של הצבא, תֶּשּׁוּבּ, שַׁרּוּמָּה, השמים והארץ, אֵלֵי ההרים, אֵלֵי העמקים, הָאֵלִים *…*.
 - **פירוק:** `*a-wa/i-mu` – a + wa + mu, מושא ("אותי"); `¦á-ia-lá/í-na` – ayal(l)a/i- "בכור (?)", מושא יחיד ("בכור"); `¦(INFANS.*282)[ní]-wa/i-ra+a` – niwarann(i)-, מושא יחיד ("ילד"); `CAELUM` – tiPas-, נושא תואר קניין יחיד ("השמימי"); `(DEUS)TONITRUS-sa` – Tarhunt-, נושא יחיד ("תרחונט"); `(DEUS)ia-[...]` – ? ("אאה"); `(DEUS)BONUS` – Kumarma-, נושא יחיד ("קומרמה"); `(DEUS)LUNA-sa` – Arma-, נושא יחיד ("אל הירח"); `¦á-ta-na` – antan ("פנימה"); `¦(PES₂)tara/i-za-mi-i-sa` – tarza-, נושא בינוני סביל יחיד ("הפונה"); `(DEUS)SOL-sa` – Tiwad-, נושא יחיד ("אל השמש"); `(DEUS)CERVUS-sa` – Runti(ya)-, נושא יחיד ("רונתיה"); `(DEUS)kar-hu-ha-sa` – Karhuha-, נושא יחיד ("קרחוחה"); `(DEUS)ku+AVIS` – Kubaba-, נושא יחיד ("קובבה"); `(DEUS)hi-pu-tà-sa` – Hibuda-, נושא יחיד ("חבת"); `EXERCITUS.LA/I/U-na-si-ha` – kwalan- + ha, קניין יחיד ("ושל הצבא"); `(DEUS)sà-us-ka-sa` – Sauska-, נושא יחיד ("סאוסקה"); `(DEUS)FORTIS[...{?}]-sa` – Tisuba-, נושא יחיד ("תשוב"); `(DEUS)SARMA-sa` – Sarruma-, נושא יחיד ("שרומה"); `¦“CAELUM”-ti-sa` – tiPas-, יחיד ("השמים"); `¦“TERRA”-kwa/i+ra/i-ti-sa-ha` – taskwar(i)- + ha, יחיד ("והארץ"); `(DEUS)AVIS-ti-zi` – watt(i)- "הרים, כאלים", נושא רבים ("אלי ההרים"); `(DEUS)*30-tà-ti-zi` – habadatt(i)- "עמקים, כאלים", נושא רבים ("אלי העמקים"); `a-tá(-)ta-sa{?}-mi-zi` – ? "לא ידוע" ("…"); `DEUS-ní-zi` – massan(i)-, נושא רבים ("האלים"); `¦(LITUUS)á-za-ta` – azza-, עבר 3 רבים ("אהבו").
+- **הערת שוליים:** "הפונה פנימה": כנראה תואר של הירח או של השמש; הכוונה אינה ידועה.
 - **הקבלה:** [equivalent] אל הסער או המלחמה "של הצבא" (וכאן גם האלה סאוסקה): `יְהוָה צְבָאוֹת` (שמואל א א:יא).
-- **הערות:** "אאה" הושלם מן ההתחלה ia־ ולפי המקום המקביל ב־Tell Ahmar 1, § 2; eDiAna אינה מפרשת אותו. "הפונה פנימה" יכול לחול על הירח או על השמש. המלה שלפני "האלים" אינה מובנת. חבת כתובה כאן Hibuda, וסאוסקה היא Šauška, שמה החורי של אשתר.
+- **הערות:** "אאה" הושלם מן ההתחלה ia־ ולפי המקום המקביל ב־Tell Ahmar 1, § 2; eDiAna אינה מפרשת אותו. המלה שלפני "האלים" אינה מובנת. חבת כתובה כאן Hibuda, וסאוסקה היא Šauška, שמה החורי של אשתר.
 
 ### 4
 `*a-wa/i-mu ¦á-ma-za ¦tá-ti-ia-za ¦“LIGNUM”-la-ha-za ¦pi-ia-ta`
@@ -34,7 +35,7 @@
 
 ### 6
 `¦*a-mu-pa-wa/i *a-mi-zi ¦tá-ti-zi *a-la/i-ní-zi (DEUS.ORIENS)ki-sà-ta-ma-si-zi (DEUS.ORIENS)ki-sà-ta-ma-ti ¦ARHA ¦“DELERE”-nú-[sà]-ha`
-> אז אני את אויבי אבי שבמזרח מן המזרח השמדתי,
+> אז אני השמדתי מן המזרח את אויבי אבי שבמזרח,
 - **פירוק:** `¦*a-mu-pa-wa/i` – ammu + ba + wa, נושא ("אז אני"); `*a-mi-zi` – ammi(ya)-, מושא רבים ("שלי"); `¦tá-ti-zi` – tadi(ya)- "של האב", מושא רבים ("אבי"); `*a-la/i-ní-zi` – aliwann(i)-,_alunn, מושא רבים ("אויבי"); `(DEUS.ORIENS)ki-sà-ta-ma-si-zi` – kistam(i)- "המזרחיים", מושא תואר קניין רבים ("שבמזרח"); `(DEUS.ORIENS)ki-sà-ta-ma-ti` – kistam(i)-, מן/באמצעות ("מן המזרח"); `¦ARHA` – ahha (–); `¦“DELERE”-nú-[sà]-ha` – marnussa-, עבר 1 יחיד ("השמדתי").
 
 ### 7
@@ -92,12 +93,12 @@
 `¦*187-wa/i-sa-pa-wa/i-ta ¦1-ta-ti ¦(PES₂)tara/i-zi-ha`
 > ואל *האחד* של *השושלת* *הגעתי*,
 - **פירוק:** `¦*187-wa/i-sa-pa-wa/i-ta` – hartu- + ba + wa + tta "צאצא, שושלת", קניין ("ושל השושלת"); `¦1-ta-ti` – 1-ttaT- "לא ידוע" ("האחד"); `¦(PES₂)tara/i-zi-ha` – tarzi- "הייתה לו גישה (?)", עבר 1 יחיד ("הגעתי").
-- **הערות:** משפט החוזר בכתובת Borowski 3, § 4, וב־Tell Ahmar 1, § 7. שלוש מלותיו מסופקות.
+- **הערת שוליים:** משפט החוזר בכתובת Borowski 3, § 4, וב־Tell Ahmar 1, § 7. שלוש מלותיו מסופקות.
 
 ### 17
 `¦FINES-hi-zi-pa-wa/i ¦za-la-na ¦PONERE-wa/i-ha`
-> ואת הגבולות *בצד* שַׂמְתִּי,
-- **פירוק:** `¦FINES-hi-zi-pa-wa/i` – irh(i)- + ba + wa, מושא רבים ("ואת הגבולות"); `¦za-la-na` – zalan "הצדה (?)" ("בצד"); `¦PONERE-wa/i-ha` – tuwa-, עבר 1 יחיד ("שמתי").
+> ואת הגבולות שַׂמְתִּי *מן הצד*,
+- **פירוק:** `¦FINES-hi-zi-pa-wa/i` – irh(i)- + ba + wa, מושא רבים ("ואת הגבולות"); `¦za-la-na` – zalan "הצדה (?)" ("מן הצד"); `¦PONERE-wa/i-ha` – tuwa-, עבר 1 יחיד ("שמתי").
 
 ### 18
 `¦za-a-sa-pa-wa/i-mu ¦EXERCITUS.LA/I/U-na-si-i-sa (DEUS)TONITRUS-sa ¦(LITUUS)á-za-ta`
@@ -106,8 +107,8 @@
 
 ### 19
 `*a-wa/i-ma-sa LITUUS+na-hi-i-tà ¦(VIA)hu-sa-la-hi-tì-ha wa/i+ra/i-li-tà`
-> הוא, בחזון ו*בנכונות לרוץ*, *אימץ* אותי,
-- **פירוק:** `*a-wa/i-ma-sa` – a + wa + mu + as, ל/ב, נושא ("הוא אותי"); `LITUUS+na-hi-i-tà` – m(a)nahid-, ל/ב יחיד ("בחזון"); `¦(VIA)hu-sa-la-hi-tì-ha` – husallahid- + ha "נכונות לרוץ (?)", ל/ב יחיד ("ובנכונות לרוץ"); `wa/i+ra/i-li-tà` – warall(a)i- "אימץ, עשה לשלו (?)", עבר 3 יחיד ("אימץ").
+> הוא, בחזון ו*בנכונות למרוצה*, *אימץ* אותי,
+- **פירוק:** `*a-wa/i-ma-sa` – a + wa + mu + as, ל/ב, נושא ("הוא אותי"); `LITUUS+na-hi-i-tà` – m(a)nahid-, ל/ב יחיד ("בחזון"); `¦(VIA)hu-sa-la-hi-tì-ha` – husallahid- + ha "נכונות לרוץ (?)", ל/ב יחיד ("ובנכונות למרוצה"); `wa/i+ra/i-li-tà` – warall(a)i- "אימץ, עשה לשלו (?)", עבר 3 יחיד ("אימץ").
 
 ### 20
 `*a-wa/i-ma-sa ¦PRAE-na ¦hu-ha-sà-ta-si`
@@ -192,11 +193,11 @@
 
 ### 34
 `*a-wa/i-tú-ta LOCUS-la/i-wa/i-za ¦NEG₃-sa ¦CUM u-sa-la-li-ti`
-> עם סביבתו אַל ייטיב!
-- **פירוק:** `*a-wa/i-tú-ta` – a + wa + as + tta, ל/ב ("לו"); `LOCUS-la/i-wa/i-za` – allawan-, מושא יחיד ("סביבתו"); `¦NEG₃-sa` – nis ("אל"); `¦CUM` – anni ("עם"); `u-sa-la-li-ti` – wasalali-, הווה־עתיד 3 יחיד ("ייטיב").
+> עם סביבותיו אַל ייטיב!
+- **פירוק:** `*a-wa/i-tú-ta` – a + wa + as + tta, ל/ב ("לו"); `LOCUS-la/i-wa/i-za` – allawan-, מושא יחיד ("סביבותיו"); `¦NEG₃-sa` – nis ("אל"); `¦CUM` – anni ("עם"); `u-sa-la-li-ti` – wasalali-, הווה־עתיד 3 יחיד ("ייטיב").
 
 ### 35
 `¦á-na(REGIO)-i-ta-pa-wa/i ¦NEG₃-sa a-pa ¦(PES₂)i-ti ¦za-a-na (DEUS)TONITRUS-na {I}ha-mi-ia-ta-si-i-na ¦wa/i+ra/i-ARMA-na`
-> ואֶל אֲנַאִיתָּה אַל יָשׁוּב, את תרחונט הזה של חמיתה *לכלוא*!
+> ואֶל אֲנַאִיתָּה אַל יָשׁוּב *לכלוא* את תרחונט הזה של חמיתה!
 - **פירוק:** `¦á-na(REGIO)-i-ta-pa-wa/i` – Anaitta-, ל/ב יחיד ("ואנאיתה"); `¦NEG₃-sa` – nis ("אל"); `a-pa` – appa (–); `¦(PES₂)i-ti` – i- "ילך … בחזרה", הווה־עתיד 3 יחיד ("ישוב"); `¦za-a-na` – za-, מושא יחיד ("הזה"); `(DEUS)TONITRUS-na` – Tarhunt-, מושא יחיד ("תרחונט"); `{I}ha-mi-ia-ta-si-i-na` – Hamiyatta-, מושא תואר קניין יחיד ("של חמיתה"); `¦wa/i+ra/i-ARMA-na` – warp- "נעל, כלא (?)", שם הפועל ("לכלוא").
 - **הערות:** אנאיתה היא שם מקום; בטקסטים שלנו היא נזכרת רק כאן. הנושא של "אל ישוב" הוא כנראה האיש המקולל.

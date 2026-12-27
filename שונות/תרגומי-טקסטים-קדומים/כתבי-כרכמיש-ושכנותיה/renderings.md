@@ -232,7 +232,7 @@ Not checked by the tool: Melid (MC 9, written `MAₓ.ZÁ`) `מֶלִיד`; Zaza 
 | *tuppalalliya-*; *lalatt(i)-* | `כתב`; `לשון` | `שפה` | YB 19–20 |
 
 ## 5. Weights and goods
-*mana-* `מָנֶה`; ARGENTUM `כסף`; *tarkasni(ya)-* `חמור`, as a measure `*חומר* (משא חמור)`; *arud(i)-* `סל`; *kuruppi* `*סל קטן*`. Goods whose sense is lost (*tapsallaiya*, *warma*, *hwisnamaya*, *halaral(l)a*, *mil(a)-*, *haspin*, *masrin-*, *kamara-*) are transcribed, vocalized, between `*…*`, one form in every letter.
+*mana-* `מָנֶה`; ARGENTUM `כסף`; *tarkasni(ya)-* `חמור`, as a measure `*משאות חמור*`; *arud(i)-* `סל`; *kuruppi* `*סל קטן*`. Goods whose sense is lost (*tapsallaiya*, *warma*, *hwisnamaya*, *halaral(l)a*, *mil(a)-*, *haspin*, *masrin-*, *kamara-*) are transcribed, vocalized, between `*…*`, one form in every letter.
 
 ## 6. Who speaks
 Most stones say "I". Before a scene write who is the subject of each verb: in KA–KE the gods, the kinsmen, Katuwa; in YA–YC Yariri speaks of the child Kamani; in AR a son of Ariyahina speaks of Hamiyata's house; in LA–LF one merchant writes for himself and his company, and "you" changes between one man and many.
@@ -283,6 +283,18 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | `נחרת` | snored |
 | `לוחות הקיר` | wall charts |
 | `המושב` | the village |
+| `ביצות\|הביצות` | eggs (`בִּצּוֹת`) |
+| `לבנות` | to daughters (`לִבְנוֹת`) |
+| `בירכתי` | in the recesses of (`בֵּירַכְתִּי`) |
+| `הצידה` | aside (`הַצֵּידָה`) |
+| `הולכתי` | I walked (`הוֹלַכְתִּי`) |
+| `האימה` | the mother (`הָאֵימָה`) |
+| `ובעוד` | and in another (`וּבְעוֹד`) |
+| `הסב` | the one who turned (`הַסָּב`) |
+| `סביבתו` | his environment (`סביבותיו`) |
+| `הופעת` | a show of |
+| `בעל תואר` | a graduate (`נושא תואר`) |
+| `עבד יקר` | expensive |
 | `מבנה` | a building ("from her son") |
 | `יושמו` | will be made desolate / applied (`יוּשְׂמוּ`) |
 | `פסלי` | statues of (`הפסל שלי`) |
@@ -330,6 +342,8 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 
 **Ruled by reviewer 3 (projects 4, 5; accepted):** *-ba* that opens a main clause after "when, where" is `אז`, outside curses too; in the letters *appi=ha* at the head `ועוד`, *niba* `או (אם)`; *kwanza* `בעוד` everywhere (but "while he was a child" `כשהיה עוד ילד`); *kwis-ha* `מישהו`; *hipparawann(i)-* `צמית`; *warpu-* `*כלא*`; *hwibassanu-* `*פגע ב־*`. **Checked by script over all 26 texts (27 December): every word that eDiAna queries is starred**, `*גדולת* אבי`, `*בחיבה*` and `*תובעים*` too.
 
+**After the last reader (27 December; `review-last-reading.md`):** *parira-* `*נעשה זר*`; the measure `*משאות חמור*`; an unread title `*נושא תואר*`; "dear servant of X" `עבדו היקר של X`; *allawanza anni* `עם סביבותיו`; the verb before its object wherever the stone's order made the line stumble.
+
 ## 10. Self-test
 | Line | Expect | Hebrew |
 |---|---|---|
@@ -358,6 +372,7 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | *harza* | `אֱסוֹף` | LB 6, LF 40, 47 |
 | *kwis=wa=as ammis / anzis hattulas* | one string, two owners | LE 11, LF 9 |
 | *ara=wa=anza kwis-ha asti* | `מישהו נכון לנו.` | LE 15, LF 14 |
-| *pariri-*, *issa-*, *lusi-*, *stinu-*, *wazza-* | the translator fixes one each, marked `*…*` where eDiAna doubts | |
+| *parira-* | `*נעשה זר*` (in ZA 3 too) | LA 4, LC 5, LE 12 |
+| *issa-*, *lusi-*, *stinu-*, *wazza-* | the translator fixes one each, marked `*…*` where eDiAna doubts | |
 
 The letters are speech: short, sometimes rude. The Hebrew may be as short; it adds no politeness and no joke.
