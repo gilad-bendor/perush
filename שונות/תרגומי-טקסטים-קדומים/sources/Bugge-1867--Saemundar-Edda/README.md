@@ -9,4 +9,4 @@
   (`dossier_tools.py data HY`, labels `<stanza>.<half-line>`).
 - **Line numbering:** stanza numbers as Bugge; half-lines counted within the stanza.
 - **Usefulness:** good: a diplomatic-style text (ꜹ, ǫ, þ, the manuscript's spellings); normalize in the פירוק.
-- **The other pages** of the index (every poem) were saved on 2026-12-26 as the base of the waiting run NO1 (Round 14, run 2); not yet used. `forkort.html` and `navn.html` answered 404.
+- **The other pages** of the index (every poem) were saved on 2026-12-26 as the base of the waiting run NO1 (Round 14, run 2); not yet used. `forkort.html` and `navn.html` answered 404. Völuspá has a folder of its own, `voluspa/` (index and nine pages; saved on 2026-12-27). Not saved: Svipdagsmál (`svipdag/`).
