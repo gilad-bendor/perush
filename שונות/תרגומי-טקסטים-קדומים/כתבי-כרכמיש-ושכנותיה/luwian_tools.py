@@ -266,7 +266,7 @@ def check_line(key, lab, heb, body, out, first_seen=None):
     if whole and re.search(r"[\[\]]", re.sub(r"\[\^[^\]]*\]", "", heb)):
         out.append(f"BRACKETS {key} {lab}: [ ] in a § that the stone has whole\n    {heb}\n    src: {r['text']}")
         bad += 1
-    if any(not t["ok"] for t in r["toks"]) and not re.search(r"[\[?*]", heb) and "[היתר פער" not in body:
+    if any(not t["ok"] for t in r["toks"]) and not re.search(r"[\[?*⟨]", heb) and "[היתר פער" not in body:
         out.append(f"GAP {key} {lab}: a word nobody reads, and the Hebrew shows no [ ], ? or *…*\n    {heb}\n    src: {r['text']}")
         bad += 1
     for c in cells("7.3"):

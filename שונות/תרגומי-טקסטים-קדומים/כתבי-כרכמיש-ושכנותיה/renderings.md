@@ -191,6 +191,7 @@ h `ח`; s `ס` (Luwian *s*, not Assyrian *š*); z `ז`; t `ת`; d `ד`; k `ק`; 
 | Iyam(i)- | `אִיַּמִי` |  |  |
 | Alawara- | `אֲלַוָרָה` |  |  |
 
+Not checked by the tool: Melid (MC 9, written `MAₓ.ZÁ`) `מֶלִיד`; Zaza `זַזָה` and Za(za) `זַזָּא` fold to one key, so MC 13 and 18 carry `[היתר שם]`.
 ★ = always vocalized (bare, it is another Hebrew word); the others at their first occurrence in a file.
 
 ## 4. Words
@@ -315,6 +316,8 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 
 **Merged from translator 1 (KA, KB, KC; reviewed; tables: `2-…/proposals-*.md`):** `נגדו יהיו … תובעים`; `מידו … אַל ייקחו`; *walliya-* + *atri-* `רומם את *נפשו*`; *tarba-* `רמס`; *pittahaliya-* `*קנה*`.
 **Ruled after reviewer 1 (KA–KC):** *-ba* or *-ppa* that opens the main clause of a curse is `אז` (else *-ba* as in §1); never argue "a singular verb" from *-ti-i* (eDiAna reads it as plural in KA 27, KB 35–36); a sign of unknown reading (\*314) gives no sense: transcribe, mark, note; look at the signs for a final *-ha* that eDiAna leaves out (KB 8). KA–KC are the model of the curses for YA, MA, MC, HA, HB, HC.
+
+**Merged from translator 2 (project 3; drafts until their review; tables: `3-…/proposals-*.md`):** *-mina* a future passive (`יינתנו`, `תיעשה`); YA 12 = YC 5 `כשהיה עוד ילד`; MC's list `מן T: X, וY בנו;`; *hinu-* `הוליך`. Open for the reviewer: *sa-* `שחרר` / `שילח`; *tad-* `גוש` / `*כנו*`.
 
 ## 10. Self-test
 | Line | Expect | Hebrew |
