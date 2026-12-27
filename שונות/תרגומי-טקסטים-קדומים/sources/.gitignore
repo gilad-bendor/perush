@@ -175,3 +175,6 @@ Allen-Sikes-1904--Homeric-Hymns/*
 Tzifopoulos-2010--Paradise-Earned/*.epub
 Gortyn--public-domain-editions/*.pdf
 Gortyn--public-domain-editions/*--ocr.txt
+# eDiAna, Hieroglyphic Luwian (Round 15 run 1): the licence names no CC variant
+eDiAna/*
+!eDiAna/README.md
