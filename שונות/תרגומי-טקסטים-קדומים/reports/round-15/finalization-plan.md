@@ -22,3 +22,9 @@ Batches G and H are done, accepted and committed (`harmonization-batch-G.md`, `-
 - guidelines §6.7, one harmonization row: Greek ἄγε `אבל הָבָה`, μῆνις `חרון`, ἔπεα πτερόεντα `במילים מכונפות`, διαμπερές `עד תום` (TH 402); `שָׂם`, `אוֹמַר`, `הָעֲרֵבָה` vocalized in the Greek corpus. Hittite *penna-* / *unna-* of animals `נהג`, *ambašši-* `אַמְבַּשִּׁי`, *pattar* `סל`, *kurtali-* `סלסלה`, *ḫarziyalla-* `לטאה?`; the hearth `הָאָח`, vocalized;
 - guidelines §5.2, a finalization block: compare a converter's old output with its new one for every older edition when it is mended (two clauses of a finished text had been missing since Round 11); a mended tool may have a second fault: hold a sample against the page;
 - a later pass: bare `שם` ("put" / "there") and `אומר` ("I will say" / "says") in the other corpora.
+
+## Batch L – Luwian (`run-1.md`)
+Corpus: `כתבי-כרכמיש-ושכנותיה/`, and Zarpiya (ZR) in `טקסים-חתיים/` project 9.
+- Reader, prose first: the introductions, the 67 footnotes and the key findings; then the last reader's 65 lines (`review-last-reading.md`, "Every changed label"), KT 39, YB 8, 9, LF 28, and the coordinator's lines that nobody held against the Luwian again (the list in the report). Notes that rest on the literature alone (Mopsus, Que, "Adanawa"): find an open source or cut them.
+- Splits: all kept, as proposed. ZR's nine Luwian lines against this corpus's lemmas.
+- H's 44 split lines (batch H's report) may be read by the same new reader.
