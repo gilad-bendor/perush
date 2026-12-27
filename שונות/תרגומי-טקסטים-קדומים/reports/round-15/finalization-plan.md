@@ -34,3 +34,8 @@ Corpora: `שירי-הדרום-של-סין/`, `סין-של-תקופת-הברונ�
 - **First: the readings from memory**, TW 55, 125, 217–240 (names of the Shang ancestors). Look for an open modern source (Wikipedia in Chinese or English on 王亥, 王恆, 上甲微 and the Tianwen; Wang Guowei's study of the Shang ancestors, 1917, is in the public domain; zh.wikisource). A line whose reading is found gets the source in its note; one that is not found goes back to Wang Yi, with the modern reading named as unverified.
 - Reader, prose first: introductions, 36 footnotes, key findings; then the last reader's 48 lines, this time beside the Chinese, and JG 4.2, TW 264, 339.
 - Splits: as proposed; 靈 and 德 across the three corpora when the Zhuangzi is done.
+
+## Batch N – Greek law and the tablets (`run-4.md`)
+Corpus: `חוק-ומוות-ביוון/`; Hesiod and the hymns only where a split reaches them.
+- Reader, prose first: introductions, headings, the 30 new or rewritten footnotes, key findings, `corpus.md` ("No text here met Israel"); `renderings.md` against the lines (the last reader said that 16 rows were behind). Then the last reader's 116 lines against the Greek (`review-last-reading.md`, "Every changed label").
+- Splits: ἁγνός / καθαρός / εὐαγής compared once with Hesiod and the hymns; the rest as proposed.
