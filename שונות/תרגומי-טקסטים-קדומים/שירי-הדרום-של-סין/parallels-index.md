@@ -3,16 +3,16 @@
 ## Key findings
 **The ancient mind**
 - **To be good is to be beautiful.** One word, 脩, is a dress of flowers and a conduct; those who fall are plants that lose their scent (LS 309–326).
-- **Heaven is a place with a gate and a gatekeeper** (LS 209–210; ZH 55). The way up brings no comfort: the traveller looks back and sees his village (LS 367–370).
-- **The spirits do not come, or do not stay** (JG 2.9–2.10, 3.7, 4.33–4.36, 6.16). A house is built for one in the water; then the spirits of the hills come like clouds (Wang Yi: to fetch her).
+- **Heaven is a place with a gate and a gatekeeper** (LS 209–210; ZH 55). At the height of the second journey the traveller sees his old village below, and his horses will not go on (LS 367–370).
+- **In many of the Nine Songs the spirit does not come, or does not stay** (JG 2.9–2.10, 3.7, 6.16; in the first it is glad, 1.15). A house is built in the water; then the Nine Doubts come out to receive, and spirits come like clouds (4.33–4.34; the commentators: to fetch her).
 - **The dead of a war: both their souls are heroes among the dead** (JG 10.17–10.18); the song names no enemy and tells of no victory.
 - **A whole poem may be questions.** The Tianwen asks how one could know of the time before heaven and earth (1–4), and by what rule Heaven's mandate punishes and helps (281–284). It gives no answer; Zhu Xi (12th c.) writes "not known" beside many of its lines.
 - **Everywhere is worse than home.** The Summons frighten the soul with the four quarters, with heaven and with the dark city, and then show it a house, a table and music. Heaven is as deadly as the dark below (ZH 54–70).
 
 **The Bible** (no contact; motifs only)
-- The Tianwen and Job 38: the measures, the pillars, the place of light, the father of rain, all as questions; but in Job God asks man, and here a man asks and nobody answers.
-- The flood of Gun and Yu is work, not punishment; a man fills its springs (TW 62; Gen 8:2).
-- The rivers run east and do not overflow, and the reason is asked (TW 73–74; Eccl 1:7); the sea is not named in the line. An offering is refused without a reason (TW 140; Gen 4:5).
+- The Tianwen and Job 38: the measures, the pillars, the place of light, the father of rain, all as questions; but in Job God asks man; here the asker is not named, and nobody answers.
+- The flood of Gun and Yu is work, and no line calls it a punishment; somebody fills its springs (TW 62, the line does not name him; Gen 8:2).
+- The rivers run east and do not overflow, and the reason is asked (TW 73–74; Eccl 1:7); the sea is not named in the line. An offering does not please, and the reason is asked (TW 139–140; Gen 4:5).
 - The mother who looked back and became a tree stands in Wang Yi's note, not in the line (TW 245; Gen 19:26).
 
 ## The table

@@ -155,7 +155,8 @@ W names most of them only "a fragrant plant" (香草): a plant whose kind nobody
 ## 6. Things
 玉 `אבן ירקן` (never bare `ירקן`), 瓊 `אבן־חן`, 瑤 `אבן יקרה` (W: "a stone second to jade"); 佩 `תליון`; 駕 `רתם`; 鞿 `רסן` / 羈 `אפסר`; 師 in a spirit's title `אדון` (雷師 `אדון הרעם`); 衣 / 裳 `אדרת` / `חלוק`: the upper and the lower garment, for want of a grave Hebrew word for a man's skirt (said in a note at LS 116); 椉 / 乘 `רכב`; 轡 `מושכות`; 弭節 `האט`; 虬, 螭, 蛟 are kinds of dragon: `דרקון` + the difference W gives (`בלי קרניים`).
 
-Fixed after the reviews: 蹇 `הוֹ` (a cry; LS 謇 is another word); 霓 `קשת־ענן`; 沙, a paint, `צינובר`; 託 `לשכון`; 漿 `משקה`; 斗, 酌 `מצקת`; 枹 `מקל`; 廡 `אכסדרה`; 翡, 翠 `נוצות שלדג`; 醢 `עיסה` / `עיסת בשר`; 鴰 `עגור־בר`; 怨 `תלונה`, `התלונן`; 四海 `ארבעת הַיַּמִּים` (vocalized: bare, "the four days"); 反故居 `פְּנִי אל ביתך הישן`; 未來 of one awaited `ועדיין לא בא`.
+Fixed after the reviews: 蹇 `הוֹ` (a cry; LS 謇 is another word); 霓 `קשת־ענן`; 沙, a paint, `צינובר`; 託 `לשכון`; 漿 `משקה`; 斗, 酌 `מצקת`; 枹 `מקל`; 廡 `אכסדרה`; 翡, 翠 `נוצות שלדג`; 醢 `עיסה` / `עיסת בשר`; 鴰 `עגור־בר`; 怨 `תלונה`, `התלונן`; 四海 `ארבעת הַיַּמִּים` (vocalized: bare, "the four days"); 反故居 `פְּנִי אל ביתך הישן`; 未來 of one awaited `ועדיין לא בא`; 空桑 `עץ־התות החלול` (a hill, and a zither); 醢 with 為 / 之 `לכדי עיסת בשר` (`לעיסת` is "chewing"); 敗績 of a chariot `התהפך`; 九疑 where the hills act: `(הָרֵי) תשעת הספקות`; 誶 `השמיע תוכחה`.
+茝 `צָ׳אי` is heard as tea: kept, with a footnote at its first place in each text.
 
 ## 7. Reserved
 The older corpus's `NEVER`, and: the Song of Songs' `דוד`, `רעיה`, `שושנה`, `כרם`, `תפוח`, `נרד`, `ערוגה`; the Psalms' `אשרי`, `תפילה`, `ישועה`; `רקיע`, `ניחוח`, `עדן`, `דרדר`, `קוץ`; `שאול` for the dark city 幽都 (`עיר האפלה`). The four quarters are `ארבע הרוחות`.
