@@ -127,12 +127,12 @@ W names most of them only "a fragrant plant" (香草): a plant whose kind nobody
 | 湘 | `שיאנג` | `שְׁיָאנְג`, a river |
 | 沅 | `יוואן` | `יְוָואן`, a river |
 | 洞庭 | `דונג־טינג` | `דוֹנְג־טִינְג`, a lake |
-| 醴 | `לי` | `לִיי` (the older corpus: `לִי` reads "to me"), a river |
+| 醴(?=浦\|有) | `לי` | `לִיי` (the older corpus: `לִי` reads "to me"), a river |
 | 嚳 | `קו` | `קוּ` ★, the god-king gaoxin (W) |
 | 女岐\|女歧 | `נו־צ׳י` | |
 | 女媧 | `נו־ווא` | `נוּ־וָוא` |
 | 康回 | `קאנג־הווי` | |
-| 益 | `בו־יי` | `בּוֹ־יִי`, his full name: the archer is `יִי` |
+| 益(?=作) | `בו־יי` | `בּוֹ־יִי`, his full name: the archer is `יִי` |
 | 簡狄 | `ג׳ין־די` | |
 | 比干 | `בי־גאן` | |
 | 箕子 | `ג׳י־דזה` | |
