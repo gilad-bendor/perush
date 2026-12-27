@@ -267,6 +267,7 @@ def verify(keys, strict=False):
     return bad == 0
 
 
+ESC = re.compile(r" ?\[(?:היתר|סטייה)[^\]]*\]")
 GEN = "<!--\nGENERATED FILE. Do not edit by hand.\nBuilt by ../greek_law_tools.py build from {}.\n-->\n\n"
 
 
@@ -297,7 +298,7 @@ def translation(key):
         ref = ""
         for b in e[4]:
             if b.startswith("- **הערת שוליים:**"):
-                notes.append(b.split(":**", 1)[1].strip())
+                notes.append(ESC.sub("", b.split(":**", 1)[1]).strip())
                 ref = f"[^{len(notes)}]"
         out.append(f"**{e[1]}** {e[2]}{ref}  ")
     return "\n".join(out) + "\n" + ("\n---\n\n" + "\n\n".join(f"[^{n}]: {x}" for n, x in enumerate(notes, 1)) + "\n" if notes else "")
@@ -316,7 +317,7 @@ def index(keys):
             if e[0] == "l":
                 for b in e[4]:
                     if b.startswith("- **הקבלה:**"):
-                        t = b.split(":**", 1)[1].strip()
+                        t = ESC.sub("", b.split(":**", 1)[1]).strip()
                         tag = re.match(r"\[(\w+)\]", t)
                         vs = re.findall(BOOKRX, t)
                         rows.append(f"| {key} {e[1]} | {tag[1] if tag else '**no tag**'} | {'; '.join(dict.fromkeys(vs)) or '**no verse**'} | {re.sub(r'^\[\w+\] ?', '', t).replace('|', '/')} |")
