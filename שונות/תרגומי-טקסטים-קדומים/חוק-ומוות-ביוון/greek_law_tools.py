@@ -175,7 +175,7 @@ FORMULAS = {
     "prop": (r"ζαμίαν .*βοτὸν τέλευν", "כקנס בהמה בוגרת"),
     "same": (r"τῶν αὐτῶν δησ", "אותם הדברים יידרשו"),
 }
-MISHEARD = ["קוסמוס", "קוסמוסים", "המאומץ", "מאומץ", "שליט", "האם", "אובד עצות", "גזע מעולה"]
+MISHEARD = ["הכרים", "ושומרים", "אל תהיה", "לטמאים", "לידיים", "קוסמוס", "קוסמוסים", "המאומץ", "מאומץ", "שליט", "האם", "אובד עצות", "גזע מעולה"]
 
 
 def plain(h):
@@ -244,7 +244,7 @@ def verify(keys, strict=False):
                 if m and f"[היתר: {plain(m.group(0))}" not in body:
                     err(key, lab, f"MISHEARD «{m.group(0)}»\n    {heb}")
             hb = re.sub(r"\[…\]", "", heb)
-            whole = re.search(r"(?:^|[\s|])\[[^\[\]…]*?[Α-ωἀ-ῼϝ]{2,}[^\[\]…]*\](?=[\s,.·;”|]|$)", g)
+            whole = re.search(r"(?:^|\s\|?|\s)\[[^\[\]…]*?[Α-ωἀ-ῼϝ]{2,}[^\[\]…]*\](?=[\s,.·;”]|\|\s|\|?$)", g)
             if "[היתר סוגריים]" not in body and (("[" in hb and "[" not in g) or (whole and "[" not in hb)):
                 err(key, lab, f"BRACKETS: a lost word stands in [ ] in the Greek, or only in the Hebrew\n    {heb}\n    {g}")
             for m in re.finditer(r"(?<![A-Za-z0-9.])([A-F]\d+[ab]?\.\d+|[IVX]+\.\d+[bc]?)(?![0-9])", body):
