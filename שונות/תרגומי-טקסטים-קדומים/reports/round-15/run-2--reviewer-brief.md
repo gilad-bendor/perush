@@ -12,7 +12,7 @@ Then compare with our Hebrew line by line: each difference is our mistake, yours
 ## Pass 1: fidelity
 Every graph against the `>` line: every content word there, nothing added outside `( )`; every negation; who acts, on whom; question or statement; number. No tense, sex or subject that the Chinese leaves open where the Hebrew could leave it open too. Doubled words doubled. `·` stands exactly where 兮 / 些 / 只 stand. `?` and `*…*` where we guess. The פירוק equals the line (each item: graph, our Hebrew, sometimes a gloss).
 Where a note says "וָאנג יִי", "הונג שִׁינְג־דְזוּ" or "ג׳וּ שִׁי", check it against `lines`, `hong`, `zhu`: he must really say it. A fact that no source on disk carries goes out, or is marked as the modern reading it is.
-Then the old translation, where there is one (`old LS`, `old JG`, `old DZ`; Hervey's poem stands in lines 4443–6950 of the OCR, print only what you need): where our line departs from it in sense, is ours defensible?
+Then the old translation, where there is one (`old LS`, `old JG`, `old DZ`; print only what you need): where our line departs from it in sense, is ours defensible?
 
 ## Pass 2: consistency (a separate reading)
 One Hebrew per word and per string, in the text and across the five keys (`lexmap`, `grep`, `conc`; `renderings.md` §2–§6; the older corpus's renderings §5–§6, §8); repeated lines letter for letter (`verify` prints a note); names.
@@ -30,3 +30,4 @@ Fix what you find in place (exact edits; the line and its פירוק together; a
 
 ## The commonest slips so far
 From the last runs: bare forms heard as other words; small additions without `( )`; a particle of emphasis dropped; one lemma in two Hebrew words; the subject and the object exchanged; a question told as a statement; notes, headings and introductions that say more than the lines or supply a motive.
+**R1 (LS; 58 of 376 lines: blind reading 4, fidelity 20, consistency 3, the Hebrew 31):** bare forms heard as other words (`חשים` "feel", `עלה ורד` "a rose leaf", `על פי המצוק` "according to", `הרצתי` "I lectured", `הרכב` "the vehicle", `לצידה` "to her side", `ירד` for a future); small additions without `( )` (`אנשים`, `עלי`, `כל סדר`); a particle tied to the wrong word (固, 又) or dropped; one 不 that governs two verbs; a commentator's reading set into the line, or told as a fact in a note; a wrong attribution or cross-reference.

@@ -29,7 +29,7 @@ They have no sense: 兮 is drawn out in the middle or at the end of the verse; �
 | 女 (求女) | `אישה` | W: "a worthy minister": told in the notes |
 | 中情, 情 | `לב`, `מה שבליבי` | |
 | 黨人 | `אנשי הסיעה` | |
-| 謇 | `דבר ישר`, `דיבור ישר` | W: "loyal, hard speech"; H and others: a particle of Chu |
+| 謇 | `דיבור ישר`; in a sentence `בדיבורי הישר` | W: "loyal, hard speech"; H and others: a particle of Chu |
 | 羌 | `והנה` | W: a word of Chu, "how is it that" |
 | 逍遙, 相羊, 容與, 周流, 浮游 | `לשוטט`, `אנה ואנה`, `להתנהל לאט`, `לסובב`, `לצוף` | the words of wandering, one each |
 | 嫉妒 | `קנאה` | |
@@ -151,7 +151,7 @@ W names most of them only "a fragrant plant" (香草): a plant whose kind nobody
 | 鸞 | `לוואן` | `ציפור הלְוָואן` |
 
 ## 6. Things
-玉 `אבן ירקן` (never bare `ירקן`), 瓊 `אבן־חן`, 瑤 `אבן יקרה` (W: "a stone second to jade"); 佩 `תליון`; 駕 `רתם`; 椉 / 乘 `רכב`; 轡 `מושכות`; 弭節 `האט`; 虬, 螭, 蛟 are kinds of dragon: `דרקון` + the difference W gives (`בלי קרניים`).
+玉 `אבן ירקן` (never bare `ירקן`), 瓊 `אבן־חן`, 瑤 `אבן יקרה` (W: "a stone second to jade"); 佩 `תליון`; 駕 `רתם`; 鞿 `רסן` / 羈 `אפסר`; 師 in a spirit's title `אדון` (雷師 `אדון הרעם`); 衣 / 裳 `אדרת` / `חלוק`: the upper and the lower garment, for want of a grave Hebrew word for a man's skirt (said in a note at LS 116); 椉 / 乘 `רכב`; 轡 `מושכות`; 弭節 `האט`; 虬, 螭, 蛟 are kinds of dragon: `דרקון` + the difference W gives (`בלי קרניים`).
 
 ## 7. Reserved
 The older corpus's `NEVER`, and: the Song of Songs' `דוד`, `רעיה`, `שושנה`, `כרם`, `תפוח`, `נרד`, `ערוגה`; the Psalms' `אשרי`, `תפילה`, `ישועה`; `רקיע`, `ניחוח`, `עדן`, `דרדר`, `קוץ`; `שאול` for the dark city 幽都 (`עיר האפלה`). The four quarters are `ארבע הרוחות`.
