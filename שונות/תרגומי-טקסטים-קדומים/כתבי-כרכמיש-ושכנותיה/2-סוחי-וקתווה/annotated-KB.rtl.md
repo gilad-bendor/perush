@@ -26,7 +26,7 @@
 > אותה מִנֶּכְדֵי אוּרַתַרְחוּנְט *קניתי*.
 - **פירוק:** `*a-wa/i-na` – a + wa + as, מושא ("אותה"); `{I}MAGNUS+ra/i-TONITRUS-tá-sa-za` – Urattarhunt-, ל/ב תואר קניין רבים ("אורתרחונט"); `¦INFANS.NEPOS-sa-za` – hams(i)-, ל/ב רבים ("נכדי"); `CUM-ní` – anni ("מן"); `¦(LOCUS)pi-ta-ha-li-ia-ha` – pittahaliya- "השיג כדין, קנה (?)", עבר 1 יחיד ("קניתי").
 - **הערות:** העיר הייתה אפוא בידי נכדיו של אורתרחונט, וקתווה השיג אותה מהם. ראו השבועה ב־§§ 37–39.
-- **הקבלה:** [equivalent] אם הפועל הוא "קנה": מושל הקונה מקום מבעליו ובונה בו: `וַיִּקֶן אֶת הָהָר שֹׁמְרוֹן` (מלכים־א טז:כד), עמרי.
+- **הקבלה:** [equivalent] אם הפועל הוא "קנה": מושל הקונה מקום מבעליו ובונה בו: `וַיִּקֶן אֶת הָהָר שֹׁמְרוֹן` (מלכים א טז:כד), עמרי.
 
 ### 5
 `*a-wa/i-ma-zá *a-mi-i-na ¦sá-pa-la/i-li-na ¦URBS+MI-ni i-pa-ni-si-ná(URBS) ¦á-ma-ha-wa/i ¦sá-pa-la/i-li-ia TERRA.PONERE-ru-tà mu-zi-ki-ia(URBS)`
@@ -57,7 +57,7 @@
 `*a-mu-pa-wa/i *a-mi-i-sa (DOMINUS)na-ní-i-sa CAELUM (DEUS)TONITRUS-sa (DEUS)kar-hu-ha-sá (DEUS)ku+AVIS-pa-pa-sa-ha *a-mi-ia-ti “IUSTITIA”-wa/i-na-ti (LITUUS)á-za-tá`
 > ואילו אותי אדוני תַּרְחוּנְט השמימי, קַרְחוּחָה וקוּבַּבָּה, בזכות יושרי, אהבו.
 - **פירוק:** `*a-mu-pa-wa/i` – ammu + ba + wa, מושא ("ואילו אותי"); `*a-mi-i-sa` – ammi(ya)-, נושא יחיד ("שלי"); `(DOMINUS)na-ní-i-sa` – nann(i)-, נושא יחיד ("אדוני"); `CAELUM` – tiPas-, נושא תואר קניין יחיד ("השמימי"); `(DEUS)TONITRUS-sa` – Tarhunt-, נושא יחיד ("תרחונט"); `(DEUS)kar-hu-ha-sá` – Karhuha-, נושא יחיד ("קרחוחה"); `(DEUS)ku+AVIS-pa-pa-sa-ha` – Kubaba- + ha, נושא יחיד ("וקובבה"); `*a-mi-ia-ti` – ammi(ya)-, מן/באמצעות ("שלי"); `“IUSTITIA”-wa/i-na-ti` – tarrawanna, מן/באמצעות ("יושרי"); `(LITUUS)á-za-tá` – azza-, עבר 3 רבים ("אהבו").
-- **הקבלה:** [equivalent] `וַיהוָה אֲהֵבוֹ` (שמואל־ב יב:כד), על שלמה. כאן ניתן טעם: "בזכות יושרי".
+- **הקבלה:** [equivalent] `וַיהוָה אֲהֵבוֹ` (שמואל ב יב:כד), על שלמה. כאן ניתן טעם: "בזכות יושרי".
 
 ### 10
 `*a-wa/i-ma-tá (“LIGNUM”)hu-hú+ra/i-pa-li ¦(SOLIUM)á-sa-tá`
@@ -69,7 +69,7 @@
 `*a-wa/i-ma-tà ¦PRAE-na (PES₂)hwa/i-ia-ta`
 > הם רצו לפניי,
 - **פירוק:** `*a-wa/i-ma-tà` – a + wa + mu + ada, ל/ב, נושא ("הם אני"); `¦PRAE-na` – parran ("לפני"); `(PES₂)hwa/i-ia-ta` – hwiya-, עבר 3 רבים ("רצו").
-- **הקבלה:** [equivalent] האל היוצא למלחמה לפני המלך: `אָז יָצָא יְהוָה לְפָנֶיךָ` (שמואל־ב ה:כד).
+- **הקבלה:** [equivalent] האל היוצא למלחמה לפני המלך: `אָז יָצָא יְהוָה לְפָנֶיךָ` (שמואל ב ה:כד).
 
 ### 12
 `a-wa/i *a-pa-ia ¦REGIO-ni-ia (“VACUUS”)ta-na-tá-ha`

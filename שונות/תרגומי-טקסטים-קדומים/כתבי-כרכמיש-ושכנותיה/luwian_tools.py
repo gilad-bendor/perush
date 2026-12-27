@@ -307,7 +307,8 @@ def build(keys=None):
             head = [open(ip, encoding="utf-8").read().rstrip("\n")] if os.path.exists(ip) else []
             body = [re.sub(r"^<!--.*?-->\s*", "", x, flags=re.S) for x in parts]
             body = [re.sub(r"\[\^(\d+)\]", lambda m, n=n: f"[^{n}-{m.group(1)}]", x) for n, x in enumerate(body, 1)]
-            if head:
+            if head:  # the project's introduction says how to read the marks, once
+                body = [re.sub(r"^איך לקרוא: .*?(?=המהדורה: )", "", x, flags=re.M) for x in body]
                 body = [re.sub(r"^(#+ )", r"#\1", x, flags=re.M) for x in body]
             with open(os.path.join(HERE, p, "translation.rtl.md"), "w", encoding="utf-8") as f:
                 f.write("<!--\nGENERATED FILE. Do not edit by hand. Built by ../luwian_tools.py build.\n-->\n\n" + "\n\n".join(head + body).rstrip("\n") + "\n")

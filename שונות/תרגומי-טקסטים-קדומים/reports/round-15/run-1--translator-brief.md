@@ -42,3 +42,4 @@
 
 ## 5. After KT and CN (translator 1, reviewer 1)
 `renderings.md` §9 binds you, and its last paragraph overrides the rest. Your model of the voice is now `1-אזתיודה-ומלך-אדנה/annotated-KT.rtl.md`. The slips to avoid: a `ו־` for the bare opener *-wa* / *a-*; `וגם` for one *-ha*; one lemma in two Hebrew words; a wish that sounds like a prediction; notes and headings that claim more than the lines.
+A paragraph of an introduction never opens with bold (it is read as a numbered line); the book names are `מלכים א`, `שמואל ב`, never with a maqaf (the quote checker skips them).

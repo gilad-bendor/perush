@@ -42,7 +42,7 @@
 `*a-wa/i-mu *a-mi-i-sa (DOMINUS)na-ni (DEUS)TONITRUS-sa (DEUS)kar-hu-ha-sa (DEUS)ku+AVIS-pa-sa-ha *a-mi-ia-ti ¦“IUSTITIA”-na-ti (LITUUS)á-za-tá`
 > אותי אדוני תַּרְחוּנְט, קַרְחוּחָה וקוּבַּבָּה, בזכות יושרי, אהבו.
 - **פירוק:** `*a-wa/i-mu` – a + wa + mu, מושא ("אותי"); `*a-mi-i-sa` – ammi(ya)-, נושא יחיד ("שלי"); `(DOMINUS)na-ni` – nann(i)-, נושא יחיד ("אדוני"); `(DEUS)TONITRUS-sa` – Tarhunt-, נושא יחיד ("תרחונט"); `(DEUS)kar-hu-ha-sa` – Karhuha-, נושא יחיד ("קרחוחה"); `(DEUS)ku+AVIS-pa-sa-ha` – Kubaba- + ha, נושא יחיד ("וקובבה"); `*a-mi-ia-ti` – ammi(ya)-, מן/באמצעות ("שלי"); `¦“IUSTITIA”-na-ti` – tarrawanna, מן/באמצעות ("יושרי"); `(LITUUS)á-za-tá` – azza-, עבר 3 רבים ("אהבו").
-- **הקבלה:** [equivalent] אל האוהב מלך: `וַיהוָה אֲהֵבוֹ` (שמואל־ב יב:כד), על שלמה. כאן ניתן טעם: "בזכות יושרי".
+- **הקבלה:** [equivalent] אל האוהב מלך: `וַיהוָה אֲהֵבוֹ` (שמואל ב יב:כד), על שלמה. כאן ניתן טעם: "בזכות יושרי".
 
 ### 8
 `*a-wa/i-mu-tá á-ma ¦tá-ti-ia AVUS-ha-ti-ia ¦REGIO-ní-ia (*33(1))mi-tà-sa₅+ra/i-i-na kwa/i-a-ti a-tá i-zi-ia-tá`
@@ -63,7 +63,7 @@
 > באחוזותיי *עמדו* לכבש, [במחיר], […] *חומר* (משא חמור) שעורים.
 - **פירוק:** `[a]-wa/i` – a + wa (–); `*a-mi-ia-za` – ammi(ya)-, ל/ב רבים ("שלי"); `(DEUS.AVIS)-ta-ní-ia-za` – tani(ya)-, ל/ב רבים ("אחוזות"); `OV[IS...]-wa/i` – haw(i)-, ל/ב יחיד ("לכבש"); `[ARGENTUM].DARE` – x-, נושא יחיד ("במחיר"); `[x]` – ? (–); `ASINUS(ANIMA)` – tarkasni(ya)- "חמור, מידת משקל", נושא יחיד ("חומר"); `“*179”` – *179-, נושא יחיד ("שעורים"); `¦CRUS+RA/I` – CRUS+RA/I "עמד (?)", עבר 3 יחיד ("עמדו").
 - **הערות:** זהו כנראה מחירו של כבש בשעורים.
-- **הקבלה:** [equivalent] מחירי התבואה כסימן לשפע: `סְאָה סֹלֶת בְּשֶׁקֶל` (מלכים־ב ז:א).
+- **הקבלה:** [equivalent] מחירי התבואה כסימן לשפע: `סְאָה סֹלֶת בְּשֶׁקֶל` (מלכים ב ז:א).
 
 ### 11
 `*a-mu-pa-wa/i *a-pi-na LINGERE-sa-ti kar-ka-mi-si-za(URBS) (DEUS)TONITRUS-ti DEUS.DOMUS-tà [*261.]PUGNUS-ru-ha`
