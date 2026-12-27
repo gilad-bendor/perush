@@ -57,7 +57,7 @@ The tables marked `[checked]` are read by `masters_tools.py verify`: the Chinese
 | 莊子 | `מורה ג׳ואנג` | |
 | 惠子 | `מורה הווי` | `הְווֵי`; Hui Shi, minister of Wei (C) |
 | 列子 | `מורה ליה` | `לְיֶה`; Lie Yukou of Zheng (C) |
-| 孔子\|孔丘 | `המורה קונג` / `קונג צ׳יואו` | `קוֹנְג`: Confucius |
+| 孔子\|孔丘 | `מורה קונג` / `קונג צ׳יואו` | `קוֹנְג`: Confucius |
 | 仲尼 | `ג׳ונג־ני` | `ג׳וֹנְג־נִי`: Confucius by his style |
 | 丘(?=也\|將\|請\|則\|，) | `צ׳יואו` | `צְ׳יוֹאוּ`: his own name |
 | 顏回\|回聞衛\|回嘗\|回之\|回忘\|回坐\|回益 | `הווי` | `יֵן הְווֵי`: his pupil |
