@@ -1,5 +1,7 @@
 # Proposals from LD (Assur d), Round 15 run 1
 
+**Superseded where they differ by `review-LD.md` and `../renderings.md` §9.**
+
 **"You":** one man. Shared strings: `proposals-LA.md`.
 | Luwian | Hebrew | §§ |
 |---|---|---|

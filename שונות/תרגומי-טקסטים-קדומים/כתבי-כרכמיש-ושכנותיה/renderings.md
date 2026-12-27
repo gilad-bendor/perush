@@ -165,7 +165,7 @@ h `ח`; s `ס` (Luwian *s*, not Assyrian *š*); z `ז`; t `ת`; d `ד`; k `ק`; 
 | Zahhanann(i)- | `זַחַנַנִי` |  |  |
 | Zidi(ya)- | `זִידִי` | ★ |  |
 | TERRA.DEUS.DOMINA | (T) `גבירת האדמה` |  |  |
-| SOL2.DEUS.SOL | (T) `אֵל הַשֶּׁמֶשׁ` |  |  |
+| SOL2.DEUS.SOL | (T) `אֵל הַשֶּׁמֶשׁ השמימי` |  |  |
 | Hamiyatta- | `חַמִיַּתָּה` |  |  |
 | Masuwarizza- / Masuwar(i)- | `מַסוּוָרִי` |  | Til Barsip / Tell Ahmar |
 | Sauska- | `סַאוּסְקָה` |  | = Ištar by the Hurrian name (Šauška), written out here |
@@ -283,6 +283,11 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | `נחרת` | snored |
 | `לוחות הקיר` | wall charts |
 | `המושב` | the village |
+| `מבנה` | a building ("from her son") |
+| `יושמו` | will be made desolate / applied (`יוּשְׂמוּ`) |
+| `פסלי` | statues of (`הפסל שלי`) |
+| `כיסו` | his pocket (`כִּיסּוּ`) |
+| `מילדי` | from the children of (`מן הילד שלי`) |
 
 ## 8. Formulas (regex on the folded transcription → regex on the unvocalized Hebrew, no punctuation: the check strips `. , ; : ! –` from the pattern too, so no `(?:` and no `.`)
 | F | Luwian | Hebrew | Note |
@@ -317,9 +322,11 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 **Merged from translator 1 (KA, KB, KC; reviewed; tables: `2-…/proposals-*.md`):** `נגדו יהיו … תובעים`; `מידו … אַל ייקחו`; *walliya-* + *atri-* `רומם את *נפשו*`; *tarba-* `רמס`; *pittahaliya-* `*קנה*`.
 **Ruled after reviewer 1 (KA–KC):** *-ba* or *-ppa* that opens the main clause of a curse is `אז` (else *-ba* as in §1); never argue "a singular verb" from *-ti-i* (eDiAna reads it as plural in KA 27, KB 35–36); a sign of unknown reading (\*314) gives no sense: transcribe, mark, note; look at the signs for a final *-ha* that eDiAna leaves out (KB 8). KA–KC are the model of the curses for YA, MA, MC, HA, HB, HC.
 
-**Merged from translator 2 (project 3; drafts until their review; tables: `3-…/proposals-*.md`):** *-mina* a future passive (`יינתנו`, `תיעשה`); YA 12 = YC 5 `כשהיה עוד ילד`; MC's list `מן T: X, וY בנו;`; *hinu-* `הוליך`. Open for the reviewer: *sa-* `שחרר` / `שילח`; *tad-* `גוש` / `*כנו*`.
+**Merged from translator 2 (project 3; drafts until their review; tables: `3-…/proposals-*.md`):** *-mina* a future passive (`יינתנו`, `תיעשה`); YA 12 = YC 5 `כשהיה עוד ילד`; MC's list `מן T: X, וY בנו;`; *hinu-* `הוליך`.
 
-**Merged from translator 2 (projects 4, 5; drafts until their review; tables: `4-…/`, `5-…/proposals-*.md`):** HA 16 = HB 4 = AR 7 `אל *האחד* של *השושלת* *הגעתי*`; the letters' *ahha sa-* `עזב`; *mil(a)-* `*מִילַא*`. **For the reviewers: *sa-* has three Hebrew words (KE `שחרר`, YB `שילח`, letters `עזב`), *tad-* two (YA, MC `גוש`, SU `*כנו*`).**
+**Merged from translator 2 (projects 4, 5; drafts until their review; tables: `4-…/`, `5-…/proposals-*.md`):** HA 16 = HB 4 = AR 7 `אל *האחד* של *השושלת* *הגעתי*`; the letters' *ahha sa-* `עזב`; *mil(a)-* `*מִילַא*`.
+
+**Ruled by reviewer 2 (KD, KE, SU, project 3; accepted):** *sa-* `שילח` "let go" (KE 7–8, YB 16, 21) / `עזב` "leave behind" (the letters), never `שחרר`; *tad-* `גוש (אבן)`; *atri-* `*נפש*`, always starred; *-mina* the future passive; two datives side by side are "from X, from the son", not a genitive; "of a sheep, of bread" (genitive) `של כבש`, `של לחם`; *anni* "with" `עם` (`עמי`, `עמו`); TERRA.DEUS.DOMINA `גבירת האדמה`, SOL₂.DEUS.SOL `אֵל הַשֶּׁמֶשׁ השמימי`; each of eDiAna's queries is starred.
 
 ## 10. Self-test
 | Line | Expect | Hebrew |

@@ -1,5 +1,7 @@
 # Proposals from ZA (Karkamiš A5a), Round 15 run 1
 
+**Superseded where they differ by `review-ZA.md` and `../renderings.md` §9.**
+
 **Who is "he":** 1 the stele; 2–11 Zahhanani, "I"; 5 his father's wife; 6 "they": not said; 9, 11 his "rivals"; 12–14 the man who opposes the stele.
 
 | Luwian | Hebrew | §§ |

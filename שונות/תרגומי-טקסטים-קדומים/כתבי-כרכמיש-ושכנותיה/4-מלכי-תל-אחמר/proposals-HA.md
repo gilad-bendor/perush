@@ -1,5 +1,7 @@
 # Proposals from HA (Tell Ahmar 6), Round 15 run 1
 
+**Superseded where they differ by `review-HA.md` and `../renderings.md` §9.**
+
 **Who is "he":** 1–30 Hamiyata, "I"; 5, 9, 11 his father; 8, 18–20 Tarhunt of the Army; 23–24 the prophet; 30–35 the man who erases, but 32–34 the subject is the god.
 **24: the speech** is one sentence, the only 2nd-person imperative; from 25 the king narrates, and 27 carries the order out.
 

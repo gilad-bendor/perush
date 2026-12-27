@@ -1,5 +1,7 @@
 # Proposals from LC (Assur c), Round 15 run 1
 
+**Superseded where they differ by `review-LC.md` and `../renderings.md` §9.**
+
 **"You":** two addressees in 1, plural in 4, singular in 3 and 5–11 (which of the two is not said). Shared strings: `proposals-LA.md`.
 | Luwian | Hebrew | §§ |
 |---|---|---|

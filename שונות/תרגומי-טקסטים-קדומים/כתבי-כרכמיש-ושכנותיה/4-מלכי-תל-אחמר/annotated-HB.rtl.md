@@ -49,8 +49,8 @@
 
 ### 9
 `NEG₃-sa-pa-wa/i-ta *a-mi-i ¦INFANS-ni-i ¦kwa/i-sa ¦ARHA ¦CAPERE-i`
-> או מי שמילדי ייקח,
-- **פירוק:** `NEG₃-sa-pa-wa/i-ta` – nisba + wa + tta ("או"); `*a-mi-i` – ammi(ya)-, ל/ב יחיד ("שלי"); `¦INFANS-ni-i` – niwarann(i)-, ל/ב יחיד ("מילדי"); `¦kwa/i-sa` – kwi-/kwa-, נושא יחיד ("מי ש"); `¦ARHA` – ahha (–); `¦CAPERE-i` – la-, הווה־עתיד 3 יחיד ("ייקח").
+> או מי שמן הילד שלי ייקח,
+- **פירוק:** `NEG₃-sa-pa-wa/i-ta` – nisba + wa + tta ("או"); `*a-mi-i` – ammi(ya)-, ל/ב יחיד ("שלי"); `¦INFANS-ni-i` – niwarann(i)-, ל/ב יחיד ("מן הילד"); `¦kwa/i-sa` – kwi-/kwa-, נושא יחיד ("מי ש"); `¦ARHA` – ahha (–); `¦CAPERE-i` – la-, הווה־עתיד 3 יחיד ("ייקח").
 - **הערות:** תחילת הקללה אבדה.
 
 ### 10

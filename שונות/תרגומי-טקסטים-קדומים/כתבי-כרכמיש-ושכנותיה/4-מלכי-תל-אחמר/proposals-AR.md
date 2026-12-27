@@ -1,5 +1,7 @@
 # Proposals from AR (Tell Ahmar 1), Round 15 run 1
 
+**Superseded where they differ by `review-AR.md` and `../renderings.md` §9.**
+
 **The two houses.** A: Hapadila (great-grandfather, king) … Ariyahina … the speaker, name lost. B: the kinsman (20-*tad(i)-*) … Hamiyata … Hamiyata's son.
 **Who acts:** 8–11 Hapadila rules and dies; 12–13 the kinsman (B1) slights the child Ariyahina and takes the power; 14 Hamiyata (B2) raises it; 15–17 Hamiyata favours the speaker (subject by sense); 18 all men; 19 Hamiyata dies; 20–21 his son (B3) plots against the speaker; 22–26 the speaker prays and vows; 27–28 Tarhunt; 29–31 the speaker, on B3's head, son and daughter.
 

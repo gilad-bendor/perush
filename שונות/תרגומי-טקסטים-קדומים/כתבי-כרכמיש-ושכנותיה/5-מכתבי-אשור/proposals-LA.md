@@ -1,5 +1,7 @@
 # Proposals from LA (Assur a), Round 15 run 1
 
+**Superseded where they differ by `review-LA.md` and `../renderings.md` §9.**
+
 **"You":** one man throughout; *unzadi* "at your (pl.) place" in 4 and 9.
 **The strings shared by all six letters** (first copies here; `renderings.md` §11 holds unless noted):
 | Luwian | Hebrew | §§ |

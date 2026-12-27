@@ -1,5 +1,7 @@
 # Proposals from MB (Karkamiš A4a), Round 15 run 1
 
+**Superseded where they differ by `review-MB.md` and `../renderings.md` §9.**
+
 **Who does what:** 1 a man whose name is lost sells to Kamani; 2 Kamani sells to Parisarma; 3–4 "to him" = the seller, by sense; 12 "my" = the buyer, by sense; 12–14 the taker.
 
 **The *-mina* form: the future passive** (`יינתנו`, `תיעשה`, `ייקשר`, `ייחקקו`, `יושמו`), what the deed lays down. It holds in MB 3, 4, 11 and MC 12–20, 37–38, and agrees with CN 12 `יהיה מבורך`: CN need not change.

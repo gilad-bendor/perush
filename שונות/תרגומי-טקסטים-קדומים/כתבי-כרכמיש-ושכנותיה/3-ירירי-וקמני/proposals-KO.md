@@ -1,5 +1,7 @@
 # Proposals from KO (Körkün), Round 15 run 1
 
+**Superseded where they differ by `review-KO.md` and `../renderings.md` §9.**
+
 **Who is "he":** 1–5 Kazuppi, "I"; 4 Astiruwa the king; 6–7 the grandson or great-grandson; 8, 12 the taker; "from her" in 12 = Nannassi, his wife (11).
 
 | Luwian | Hebrew | §§ |

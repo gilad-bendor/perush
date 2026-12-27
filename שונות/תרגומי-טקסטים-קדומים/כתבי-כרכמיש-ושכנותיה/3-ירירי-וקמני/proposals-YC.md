@@ -1,5 +1,7 @@
 # Proposals from YC (Karkamiš A7), Round 15 run 1
 
+**Superseded where they differ by `review-YC.md` and `../renderings.md` §9.**
+
 **Who is "he":** 1–5 Kamani; the "I" of 3–4 is Yariri (named in 6).
 
 | Luwian | Hebrew | §§ |

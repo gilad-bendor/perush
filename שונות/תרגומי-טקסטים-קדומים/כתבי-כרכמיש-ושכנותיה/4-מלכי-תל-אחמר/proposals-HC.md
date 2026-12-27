@@ -1,5 +1,7 @@
 # Proposals from HC (Aleppo 2), Round 15 run 1
 
+**Superseded where they differ by `review-HC.md` and `../renderings.md` §9.**
+
 **Who is "he":** 1–12 Arpa, "I"; 3 his lord and brother (Hamiyata, by 9); 5–6 "they" = the gods, by sense; 9–11 Hamiyata; 13–25 the taker.
 
 | Luwian | Hebrew | §§ |

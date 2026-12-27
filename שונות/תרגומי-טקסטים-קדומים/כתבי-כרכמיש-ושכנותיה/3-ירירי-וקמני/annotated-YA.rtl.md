@@ -6,8 +6,8 @@
 
 ### 1
 `¦EGO-wa/i-mi-i {I}i-a+ra/i-ri+i-i-sa ¦IUSTITIA-ni-sa (DEUS.AVIS)-ta-ni-sà-mi-i-sa ¦LITUUS+ta-sa-pa-CERVUS-wa/i-ti-i-sa CAPUT-ti-i-sá (“OCCIDENS”)i-pa-ma-ti-i (DEUS.ORIENS)ki-sà-ta-ma-ti-i ¦PRAE-ia ¦AUDIRE+MI-ma-ti-mi-i-sa DEUS-na-ti-i (LITUUS)á-za-mi-sa ˹CAPUT{?}˺-ti-i-sa`
-> אני יָרִירִי הישר, הממונה, איש תֶּשּׁוּבּ ורוּנְתִיָּה, אשר שומעים עליו מן המערב ומן המזרח והלאה, איש אהוב הָאֵלִים.
-- **פירוק:** `¦EGO-wa/i-mi-i` – ammu + wa + mu, נושא ("אני"); `{I}i-a+ra/i-ri+i-i-sa` – Yarri(ya)-, נושא יחיד ("ירירי"); `¦IUSTITIA-ni-sa` – tarrawann(i)-, נושא יחיד ("הישר"); `(DEUS.AVIS)-ta-ni-sà-mi-i-sa` – tanissa- "מי שהותקן", נושא בינוני סביל יחיד ("הממונה"); `¦LITUUS+ta-sa-pa-CERVUS-wa/i-ti-i-sa` – tasparuwanti(ya)- "של תשוב ורונתיה", נושא יחיד ("תשוב ורונתיה"); `CAPUT-ti-i-sá` – CAPUT-ti-, נושא יחיד ("איש"); `(“OCCIDENS”)i-pa-ma-ti-i` – ibam(i)-, מן/באמצעות ("מן המערב"); `(DEUS.ORIENS)ki-sà-ta-ma-ti-i` – kistam(i)-, מן/באמצעות ("ומן המזרח"); `¦PRAE-ia` – pari ("והלאה"); `¦AUDIRE+MI-ma-ti-mi-i-sa` – tummanti- "הנשמע", נושא בינוני סביל יחיד ("אשר שומעים עליו"); `DEUS-na-ti-i` – massan(i)-, מן/באמצעות ("האלים"); `(LITUUS)á-za-mi-sa` – azza-, נושא בינוני סביל יחיד ("אהוב"); `˹CAPUT{?}˺-ti-i-sa` – CAPUT-ti-, נושא יחיד ("איש").
+> אני יָרִירִי הישר, הממונה, איש תֶּשּׁוּבּ ורוּנְתִיָּה, אשר שומעים עליו הלאה, מן המערב (ו)מן המזרח, איש אהוב הָאֵלִים.
+- **פירוק:** `¦EGO-wa/i-mi-i` – ammu + wa + mu, נושא ("אני"); `{I}i-a+ra/i-ri+i-i-sa` – Yarri(ya)-, נושא יחיד ("ירירי"); `¦IUSTITIA-ni-sa` – tarrawann(i)-, נושא יחיד ("הישר"); `(DEUS.AVIS)-ta-ni-sà-mi-i-sa` – tanissa- "מי שהותקן", נושא בינוני סביל יחיד ("הממונה"); `¦LITUUS+ta-sa-pa-CERVUS-wa/i-ti-i-sa` – tasparuwanti(ya)- "של תשוב ורונתיה", נושא יחיד ("תשוב ורונתיה"); `CAPUT-ti-i-sá` – CAPUT-ti-, נושא יחיד ("איש"); `(“OCCIDENS”)i-pa-ma-ti-i` – ibam(i)-, מן/באמצעות ("מן המערב"); `(DEUS.ORIENS)ki-sà-ta-ma-ti-i` – kistam(i)-, מן/באמצעות ("מן המזרח"); `¦PRAE-ia` – pari ("הלאה"); `¦AUDIRE+MI-ma-ti-mi-i-sa` – tummanti- "הנשמע", נושא בינוני סביל יחיד ("אשר שומעים עליו"); `DEUS-na-ti-i` – massan(i)-, מן/באמצעות ("האלים"); `(LITUUS)á-za-mi-sa` – azza-, נושא בינוני סביל יחיד ("אהוב"); `˹CAPUT{?}˺-ti-i-sa` – CAPUT-ti-, נושא יחיד ("איש").
 - **הערות:** eDiAna כותבת את השם Yarri; בספרות הוא Yariri. ירירי מונה תארים, ואינו קורא לעצמו מלך או אדון הארץ. תשוב הוא אל הסער בשמו החורי, ורונתיה הוא אל האיילים. "הממונה" בא על האבן פעם אחת בלבד בטקסטים שלנו.
 
 ### 2
@@ -25,7 +25,7 @@
 `wa/i-ma-lá/í ¦zi-i-na (“MÍ.REGIO”)mi-za+ra/i(URBS) ¦AUDIRE+MI-ti-i-ta`
 > מִזֶּה שמעו אותו במִצְרַיִם,
 - **פירוק:** `wa/i-ma-lá/í` – wa + mu + as "אותו לי", ל/ב, מושא סתמי ("אותו"); `¦zi-i-na` – zin ("מזה"); `(“MÍ.REGIO”)mi-za+ra/i(URBS)` – Mizr(i)-, ל/ב יחיד ("במצרים"); `¦AUDIRE+MI-ti-i-ta` – tummanti-, עבר 3 רבים ("שמעו").
-- **הקבלה:** [equivalent] שם של שליט הנשמע מעבר לגבולו: `וַיְהִי שְׁמוֹ בְכָל הַגּוֹיִם סָבִיב` (מלכים א ה:יא), על שלמה.
+- **הקבלה:** [equivalent] שם הנשמע מעבר לגבול: `וַיְהִי שְׁמוֹ בְכָל הַגּוֹיִם סָבִיב` (מלכים א ה:יא), על שלמה.
 - **הערות:** "אותו" הוא השם מ־§§ 2–3; על האבן כתוב "אותו לי", כלומר: את שמי שלי. השם הולך לשלושה עברים: מצרים, בבל, והעמים של § 6.
 
 ### 5
@@ -81,8 +81,8 @@
 
 ### 13
 `CUM-ni-pa-wa/i-tú-ta-a ¦á-pa-sá ¦FRATER.LA-zi-i ¦i-zi-i-ha`
-> ואת אחיו עשיתי (שיהיו) איתו,
-- **פירוק:** `CUM-ni-pa-wa/i-tú-ta-a` – anni + ba + wa + as + tta, ל/ב ("ו… איתו"); `¦á-pa-sá` – aba-, קניין ("שלו"); `¦FRATER.LA-zi-i` – FRATER.LA-, מושא רבים ("אחיו"); `¦i-zi-i-ha` – izzi(ya)-, עבר 1 יחיד ("עשיתי").
+> ואת אחיו עשיתי (שיהיו) עמו,
+- **פירוק:** `CUM-ni-pa-wa/i-tú-ta-a` – anni + ba + wa + as + tta, ל/ב ("ו… עמו"); `¦á-pa-sá` – aba-, קניין ("שלו"); `¦FRATER.LA-zi-i` – FRATER.LA-, מושא רבים ("אחיו"); `¦i-zi-i-ha` – izzi(ya)-, עבר 1 יחיד ("עשיתי").
 - **הערות:** על האבן כתוב רק "ואיתו את אחיו עשיתי". כנראה הכוונה שירירי צירף אליו את אחיו; את האחים גידל, לפי הכתובת A15b, § 15.
 
 ### 14
@@ -118,13 +118,13 @@
 `¦wa/i-ná ara/i-la-a (“3”)tara/i-su-u “4”-su-u ¦(“MANUS”)pa+ra/i-si (“CRUS”)ta-nu-wa/i-wa/i-i`
 > אותו על ה*בימה* שלוש פעמים, ארבע פעמים אני מציב,
 - **פירוק:** `¦wa/i-ná` – wa + as, מושא ("אותו"); `ara/i-la-a` – arla- "כן, מזבח (?)", ל/ב יחיד ("הבימה"); `(“3”)tara/i-su-u` – tarrisu ("שלוש פעמים"); `“4”-su-u` – mawasu ("ארבע פעמים"); `¦(“MANUS”)pa+ra/i-si` – pals(i)- "פעם", ל/ב יחיד (–); `(“CRUS”)ta-nu-wa/i-wa/i-i` – tanu(wa)-, הווה־עתיד 1 יחיד ("מציב").
-- **הקבלה:** [equivalent] ילד מלך העומד על מקום מורם, כשאחר מנהל את הממלכה: `וְהִנֵּה הַמֶּלֶךְ עֹמֵד עַל הָעַמּוּד כַּמִּשְׁפָּט` (מלכים ב יא:יד), על יואש.
+- **הקבלה:** [equivalent] ילד העומד על מקום מורם: `וְהִנֵּה הַמֶּלֶךְ עֹמֵד עַל הָעַמּוּד כַּמִּשְׁפָּט` (מלכים ב יא:יד), על יואש.
 - **הערות:** בסעיפים 19–22 עובר ירירי ללשון הווה.
 
 ### 20
 `¦wa/i-ta (DEUS)TONITRUS-hu-ti-i (DEUS)SOL-ti-i (DEUS)ku+AVIS-pa-pa-ia-ha ta-ni-mi-i-ha-a-wa/i DEUS-ni-i ¦FRONS-ti-i ¦SUPER+ra/i-a PUGNUS-ri+i-wa/i`
-> לפני תרחונט, אֵל הַשֶּׁמֶשׁ, קוּבַּבָּה וכל אֵל אני מרים אותו למעלה.
-- **פירוק:** `¦wa/i-ta` – wa + as + tta, מושא ("אותו"); `(DEUS)TONITRUS-hu-ti-i` – Tarhunt-, ל/ב יחיד ("תרחונט"); `(DEUS)SOL-ti-i` – Tiwad-, ל/ב יחיד ("אל השמש"); `(DEUS)ku+AVIS-pa-pa-ia-ha` – Kubaba- + ha, ל/ב יחיד ("קובבה"); `ta-ni-mi-i-ha-a-wa/i` – tanima/i- + ha + wa, ל/ב יחיד ("וכל"); `DEUS-ni-i` – massan(i)-, ל/ב יחיד ("אל"); `¦FRONS-ti-i` – hanti ("לפני"); `¦SUPER+ra/i-a` – sarra ("למעלה"); `PUGNUS-ri+i-wa/i` – ari-, הווה־עתיד 1 יחיד ("אני מרים").
+> לפני תרחונט, אֵל הַשֶּׁמֶשׁ וקוּבַּבָּה, וכל אֵל, אני מרים אותו למעלה.
+- **פירוק:** `¦wa/i-ta` – wa + as + tta, מושא ("אותו"); `(DEUS)TONITRUS-hu-ti-i` – Tarhunt-, ל/ב יחיד ("תרחונט"); `(DEUS)SOL-ti-i` – Tiwad-, ל/ב יחיד ("אל השמש"); `(DEUS)ku+AVIS-pa-pa-ia-ha` – Kubaba- + ha, ל/ב יחיד ("וקובבה"); `ta-ni-mi-i-ha-a-wa/i` – tanima/i- + ha + wa, ל/ב יחיד ("וכל"); `DEUS-ni-i` – massan(i)-, ל/ב יחיד ("אל"); `¦FRONS-ti-i` – hanti ("לפני"); `¦SUPER+ra/i-a` – sarra ("למעלה"); `PUGNUS-ri+i-wa/i` – ari-, הווה־עתיד 1 יחיד ("אני מרים").
 
 ### 21
 `¦a-wa/i (LOQUI)ha+ra/i-nu-wa/i (DEUS)ku+AVIS-pa-pa-a`
@@ -134,7 +134,7 @@
 
 ### 22
 `u-za₅-sa-wa/i-ma-ta-a (MANUS)i-sà-tara/i-i ¦MAGNUS+ra/i-nu-wa/i-ta-ni-i`
-> "בידכם תְּגַדְּלוּ אותו לי!"
+> "בידכם תְּגַדְּלוּ אותו לי."
 - **פירוק:** `u-za₅-sa-wa/i-ma-ta-a` – unza- + wa + mu + as + tta, ל/ב תואר קניין יחיד, ל/ב, מושא ("של … כם … אותו לי"); `(MANUS)i-sà-tara/i-i` – istr(i)-, ל/ב יחיד ("ביד"); `¦MAGNUS+ra/i-nu-wa/i-ta-ni-i` – uranu(wa)-, הווה־עתיד 2 רבים ("תגדלו").
 - **הערות:** הפנייה היא לרבים, כנראה לכל האלים שב־§ 20. המרכאות שלנו. "גידל" הוא הפועל שבו אומר ירירי שגידל את קמני (A15b, § 13).
 
@@ -154,7 +154,7 @@
 `za-sa-pa-wa/i (MENSA.SOLIUM)á-sa-sa (CRUS+CRUS)ni-za-ia ¦kwa/i-a-ti kwa/i-ti-i-ha REX-ti ¦PRAE-na`
 > והַמּוֹשָׁב הזה, כל מלך שלפניו יעבור,
 - **פירוק:** `za-sa-pa-wa/i` – za- + ba + wa, נושא יחיד ("והזה"); `(MENSA.SOLIUM)á-sa-sa` – asa-, נושא יחיד ("המושב"); `(CRUS+CRUS)ni-za-ia` – niyazza-, הווה־עתיד 3 יחיד ("יעבור"); `¦kwa/i-a-ti` – kwi-/kwa-, ל/ב יחיד ("ש"); `kwa/i-ti-i-ha` – kwa/i-=ha, ל/ב יחיד ("כל"); `REX-ti` – hantawatt(i)-, ל/ב יחיד ("מלך"); `¦PRAE-na` – parran ("לפניו").
-- **הערות:** §§ 25–31 הם משפט אחד: מי שיעשה אחד מאלה, אותו יאכלו הכלבים.
+- **הערות:** §§ 25–31 הם משפט אחד: מי שיעשה אחד מאלה, את ראשו יאכלו הכלבים.
 
 ### 26
 `wa-ara/i SCRIBA+RA/I-la-i ¦kwa/i-sa`
@@ -169,8 +169,9 @@
 
 ### 28
 `¦ta-sà-pa-wa/i-a ta-si ¦NEG₃ CUM-ni ARHA ¦CAPERE-ia`
-> או גוש תחת גוש ייקח,
-- **פירוק:** `¦ta-sà-pa-wa/i-a` – tad- + ba + wa, מושא יחיד ("גוש"); `ta-si` – tad- "לגוש", ל/ב יחיד ("תחת גוש"); `¦NEG₃` – ni ("או"); `CUM-ni` – anni (–); `ARHA` – ahha (–); `¦CAPERE-ia` – la-, הווה־עתיד 3 יחיד ("ייקח").
+> או גוש (אבן) מגוש (אבן) ייקח,
+- **פירוק:** `¦ta-sà-pa-wa/i-a` – tad- + ba + wa, מושא יחיד ("גוש"); `ta-si` – tad-, ל/ב יחיד ("גוש"); `¦NEG₃` – ni ("או"); `CUM-ni` – anni ("מ…"); `ARHA` – ahha (–); `¦CAPERE-ia` – la-, הווה־עתיד 3 יחיד ("ייקח").
+- **הערות:** "מגוש": מלת היחס היא זו שב־§§ 27 ו־30.
 
 ### 29
 `¦ní-pa-wa/i-ta ¦á-ma-za ¦á-lá/í-ma-za-a ¦kwa/i-i-sá ¦ARHA “MALLEUS”-la⟨-i⟩`

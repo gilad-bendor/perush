@@ -1,5 +1,7 @@
 # Proposals from HB (Borowski 3), Round 15 run 1
 
+**Superseded where they differ by `review-HB.md` and `../renderings.md` §9.**
+
 Shared strings: `proposals-HA.md` (3 = HA 4; 4 ~ HA 16, with *harmahi* "to the head").
 | Luwian | Hebrew | §§ |
 |---|---|---|

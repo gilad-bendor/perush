@@ -1,5 +1,7 @@
 # Proposals from MC (Cekke), Round 15 run 1
 
+**Superseded where they differ by `review-MC.md` and `../renderings.md` §9.**
+
 **Who does what:** 1–4 Nanitiwada, "I", then by his name; 6–7 "they" who offer: not said; 9–11 Kamani and Sastura buy and give, "them" (11) = the sellers of Kanapu; 12–20 gifts, no agent; 21–36 fathers and sons; 39–47 the man who does harm.
 
 | Luwian | Hebrew | §§ |

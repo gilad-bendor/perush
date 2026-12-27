@@ -1,5 +1,7 @@
 # Proposals from MA (Karkamiš A31), Round 15 run 1
 
+**Superseded where they differ by `review-MA.md` and `../renderings.md` §9.**
+
 **Who is "he":** 1 unknown; 3–7 Kamani, "I"; 8 the kings, before Kubaba; 10–16 the man who does harm.
 
 | Luwian | Hebrew | §§ |

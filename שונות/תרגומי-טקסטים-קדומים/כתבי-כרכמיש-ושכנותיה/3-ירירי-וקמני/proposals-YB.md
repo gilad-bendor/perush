@@ -1,5 +1,7 @@
 # Proposals from YB (Karkamiš A15b), Round 15 run 1
 
+**Superseded where they differ by `review-YB.md` and `../renderings.md` §9.**
+
 **Who is "he":** 13–14 Kamani ("him" in 14 is ours); 15 "his" = Kamani's; 16 "them" = the brothers; 17 "them" = the children of Astiruwa (named here as Yariri's lord); 21–22 the lord.
 
 | Luwian | Hebrew | §§ |

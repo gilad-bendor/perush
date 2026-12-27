@@ -1,5 +1,7 @@
 # Proposals from LF (Assur f+g), Round 15 run 1
 
+**Superseded where they differ by `review-LF.md` and `../renderings.md` §9.**
+
 **"You":** 1–2 many (Iyami and the company); all the orders and 10–53 one man; 54 "he". Shared strings: `proposals-LA.md`, `-LB`, `-LD`, `-LE`.
 | Luwian | Hebrew | §§ |
 |---|---|---|

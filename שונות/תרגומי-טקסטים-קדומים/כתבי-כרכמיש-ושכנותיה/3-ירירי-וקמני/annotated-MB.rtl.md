@@ -6,7 +6,7 @@
 
 ### 1
 `[za-ia]-wa/i [DOMUS]-na ]x-sa-’ [INFANS.]NÍ-za-a-sa ˹ka˺-ma-ni-ia ˹REX˺-ti ˹CUM˺-ni ARHA (CONTRACTUS)DARE-ta`
-> [את הבתים האלה] מכר […], בן […], לקַמָנִי המלך,
+> [את הבתים האלה] מָכַר […], בן […], לקַמָנִי המלך,
 - **פירוק:** `[za-ia]-wa/i` – za- + wa, מושא רבים סתמי ("האלה"); `[DOMUS]-na` – parn(a)-, מושא רבים ("את הבתים"); `]x-sa-’` – ? ("[…]"); `[INFANS.]NÍ-za-a-sa` – nimuwizza-, נושא יחיד ("בן"); `˹ka˺-ma-ni-ia` – Kamani(ya)-, ל/ב יחיד ("לקמני"); `˹REX˺-ti` – hantawatt(i)-, ל/ב יחיד ("המלך"); `˹CUM˺-ni` – anni (–); `ARHA` – ahha (–); `(CONTRACTUS)DARE-ta` – piya- "נתן מידו, במכירה", עבר 3 יחיד ("מכר").
 - **הערות:** "מכר" הוא בלווית "נתן" עם מלת יחס של הרחקה, ולפניו סימן החוזה. שמו של המוכר אבד.
 
@@ -65,16 +65,16 @@
 
 ### 11
 `(“PANIS.PITHOS”)á-za-li-sa-pa-wa/i (DOMINUS)na-ní “*419”-sa-ha-sá-’ DARE-mi-na`
-> ומן הסעודה יינתן לאדון *וַסְחָה*.
-- **פירוק:** `(“PANIS.PITHOS”)á-za-li-sa-pa-wa/i` – azzali(ya)- + ba + wa "ושל הסעודה", קניין יחיד ("ומן הסעודה"); `(DOMINUS)na-ní` – nann(i)-, ל/ב יחיד ("לאדון"); `“*419”-sa-ha-sá-’` – washa(d)- "לא ידוע", נושא יחיד ("וסחה"); `DARE-mi-na` – piya-, חובה/תוצאה ("יינתן").
+> ולאדון תינתן *וַסְחָה* של הסעודה.
+- **פירוק:** `(“PANIS.PITHOS”)á-za-li-sa-pa-wa/i` – azzali(ya)- + ba + wa "ושל הסעודה", קניין יחיד ("ושל הסעודה"); `(DOMINUS)na-ní` – nann(i)-, ל/ב יחיד ("לאדון"); `“*419”-sa-ha-sá-’` – washa(d)- "לא ידוע", נושא יחיד ("וסחה"); `DARE-mi-na` – piya-, חובה/תוצאה ("תינתן").
 - **הערות:** "וסחה" היא דבר של הסעודה, אולי מנה; המלה מתועתקת.
 
 ## מי שייקח את הבתים (12–14)
 
 ### 12
 `za-ia-pa-wa/i-ta DOMUS-na-a kwa/i-sa á-mi-i ¦INFANS-ni-i INFANS.NEPOS-si INFANS.NEPOS-kwa/i-la ˹ARHA˺ [CAPERE-i]a-’`
-> ומי שאת הבתים האלה מילדי, מנכדי, מניני ייקח,
-- **פירוק:** `za-ia-pa-wa/i-ta` – za- + ba + wa + tta, מושא רבים סתמי ("והאלה"); `DOMUS-na-a` – parn(a)-, מושא רבים ("הבתים"); `kwa/i-sa` – kwi-/kwa-, נושא יחיד ("מי ש"); `á-mi-i` – ammi(ya)-, ל/ב יחיד ("שלי"); `¦INFANS-ni-i` – niwarann(i)-, ל/ב יחיד ("מילדי"); `INFANS.NEPOS-si` – hams(i)-, ל/ב יחיד ("מנכדי"); `INFANS.NEPOS-kwa/i-la` – hamsukkalla-, ל/ב יחיד ("מניני"); `˹ARHA˺` – ahha (–); `[CAPERE-i]a-’` – la-, הווה־עתיד 3 יחיד ("ייקח").
+> ומי שאת הבתים האלה מן הילד שלי, מן הנכד, מן הנין ייקח,
+- **פירוק:** `za-ia-pa-wa/i-ta` – za- + ba + wa + tta, מושא רבים סתמי ("והאלה"); `DOMUS-na-a` – parn(a)-, מושא רבים ("הבתים"); `kwa/i-sa` – kwi-/kwa-, נושא יחיד ("מי ש"); `á-mi-i` – ammi(ya)-, ל/ב יחיד ("שלי"); `¦INFANS-ni-i` – niwarann(i)-, ל/ב יחיד ("מן הילד"); `INFANS.NEPOS-si` – hams(i)-, ל/ב יחיד ("מן הנכד"); `INFANS.NEPOS-kwa/i-la` – hamsukkalla-, ל/ב יחיד ("מן הנין"); `˹ARHA˺` – ahha (–); `[CAPERE-i]a-’` – la-, הווה־עתיד 3 יחיד ("ייקח").
 - **הערות:** המדבר, "אני", הוא כנראה הקונה, פריסרמה.
 
 ### 13
@@ -84,5 +84,5 @@
 
 ### 14
 `a-wa/i ¦á-pa-sá (“CAPUT[”]) [ha+ra/i]-ma-[hi-na] ARHA “DELERE”[x{?}]-nu-tu-’`
-> את [ראשו] יַשְׁמִידוּ!
+> את ראשו יַשְׁמִידוּ!
 - **פירוק:** `a-wa/i` – a + wa (–); `¦á-pa-sá` – aba-, קניין ("שלו"); `(“CAPUT[”]) [ha+ra/i]-ma-[hi-na]` – harmah(i)-, מושא יחיד ("ראשו"); `ARHA` – ahha (–); `“DELERE”[x{?}]-nu-tu-’` – marnu(wa)-, ציווי/משאלה 3 רבים ("ישמידו").

@@ -1,5 +1,7 @@
 # Proposals from YA (Karkamiš A6), Round 15 run 1
 
+**Superseded where they differ by `review-YA.md` and `../renderings.md` §9.**
+
 **Who is "he":** 2–6 Yariri's name ("it"); 8–12 Kamani (the child); 13–17 Kamani's brothers ("them"), Kamani is "with him"; 18–24 Kamani; 22 "you" (many) = the gods of 20; 25–31 the later king, or whoever does harm.
 
 | Luwian | Hebrew | §§ |

@@ -1,5 +1,7 @@
 # Proposals from LE (Assur e), Round 15 run 1
 
+**Superseded where they differ by `review-LE.md` and `../renderings.md` §9.**
+
 **"You":** 1–2 Pihami, one man; 6–7, 12, 16–17 many; 13 "they"; 14, 18, 21–23, 25–28, 30 one; 19–20, 24 "they". Shared strings: `proposals-LA.md`.
 | Luwian | Hebrew | §§ |
 |---|---|---|
