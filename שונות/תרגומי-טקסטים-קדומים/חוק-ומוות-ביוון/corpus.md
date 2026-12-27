@@ -1,6 +1,6 @@
 # Law and death in Greece (`חוק-ומוות-ביוון/`)
 
-Round 15, run 4 (2026-12-27; `../translation-program.md`, "Round 15", GR1): what the Greeks of the 5th–4th centuries BCE wrote on gold and on stone about purity, the household and the dead. No text here met Israel: every parallel is a shared concern, and the notes say so.
+Round 15, run 4 (2026-12-27; `../translation-program.md`, "Round 15", GR1): what the Greeks of the 5th–4th centuries BCE wrote on gold and on stone about purity, the household and the dead. No contact of these texts with Israel is known: every parallel is a shared concern, and the notes say so.
 
 | Project | Key | Text | Date | Units | Base |
 |---|---|---|---|---|---|

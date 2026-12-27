@@ -1,17 +1,17 @@
 # Parallels index: law and death in Greece
 
-None of these texts met Israel, and the LXX is later than all three but the last tablets. The parallels are of concern, not of descent.
+No contact between any of these texts and Israel is known, and the LXX is later than all three but the last tablets. The parallels are of concern, not of descent.
 
 ## Key findings
-1. **The dead must speak.** On the long tablets the way through the dark ends in a question ("Who are you? Where are you from?") and a sentence learned in life: "I am a child of Earth and of starry Heaven", Hesiod's own words for the gods (Theogony 106). In Ps 88:13 the dead sit in "the land of forgetting"; here the one who knows what to ask drinks from the lake of Memory.
-2. **Two ways between man and god.** "You shall be a god instead of a mortal" (A1), "a god you have become from a man" (A4), against Gen 3:22, where the way to the gods' life is barred, and Ps 82:6–7.
-3. **The tithe that may not feed the dead:** Cyrene 47–50 and Deut 26:14 forbid one and the same thing. At Cyrene a person, too, can be a tithe of the god, and a price is set for him (33; cf. Lev 27:2).
-4. **"To a clean place":** Cyrene 26 and Lev 6:4 (4:12) send the altar's ash there; the LXX has almost Cyrene's words.
+1. **The dead must speak.** On the long tablets the way through the dark ends in a question ("Who are you? Where are you from?") and a fixed answer: "I am a child of Earth and of starry Heaven", Hesiod's own words for the gods (Theogony 106). In Ps 88:13 the dead sit in "the land of forgetting"; here the one who knows what to ask drinks from the lake of Memory.
+2. **Two ways between man and god.** "You shall be a god instead of a mortal" (A1), "from a man you have become a god" (A4), against Gen 3:22, where the way to the gods' life is barred, and Ps 82:6–7.
+3. **The tithe that may not feed the dead:** Cyrene 47–50 forbids gifts to the dead from goods still under tithe, and in Deut 26:14 the bringer of the tithe declares that he gave none of it to the dead. At Cyrene a person, too, can be a tithe of the god, and a price is set for him (33; cf. Lev 27:2).
+4. **"To a clean place":** Cyrene 26 and Lev 6:4 (4:12) send the altar's ash there; the LXX has nearly Cyrene's words.
 5. **Impurity reaches those under one roof:** after a birth at Cyrene (16), after a death in Num 19:14.
-6. **The miscarriage:** Cyrene 106 asks whether something "is distinct" (the child, as it seems); the LXX at Exod 21:22 brings a very similar question into a verse that lacks it in Hebrew.
+6. **The miscarriage:** Cyrene 106 asks whether something "is distinct" (the child, as it seems); the LXX at Exod 21:22 brings a similar question into a verse that lacks it in Hebrew.
 7. **The heiress:** Gortyn VII–IX and Num 27 and 36 meet one problem, land in a daughter's hand, and answer it alike: she marries inside the kin. But at Gortyn a daughter inherits beside her brothers (IV.31), may refuse the kinsman at a price (VII.52), and it is not a levirate: she is the dead man's daughter, not his widow (VII.15).
 8. **Force and adultery are fines** (II.2–45), graded by the rank of both sides, and a man wronged stands beside a woman wronged; in Deut 22:25 and Lev 20:10 they are deaths.
-9. **The oath decides** where there is no witness (II.36, III.5; Exod 22:10, Num 5:19); and the number of witnesses grows with the sum (IX.43), where Deut 19:15 never lets one suffice.
+9. **The oath decides** in many cases where no witness does (II.36, III.5; Exod 22:10, Num 5:19); and the number of witnesses grows with the sum (IX.43), where Deut 19:15 never lets one suffice.
 ## The table (built by `greek_law_tools.py build`)
 
 | Unit | Tag | Verses | Note |
@@ -35,7 +35,7 @@ None of these texts met Israel, and the LXX is later than all three but the last
 | CY 26 | equivalent | ויקרא ו:ד; ויקרא ד:יב | `וְהוֹצִיא אֶת הַדֶּשֶׁן אֶל מִחוּץ לַמַּחֲנֶה אֶל מָקוֹם טָהוֹר` (ויקרא ו:ד) – אותה הוראה, כמעט באותן מילים. השבעים כותבים בפסוק האח `εἰς τόπον καθαρόν` (השבעים, ויקרא ד:יב), והחוק כאן `ἐς καθαρόν`. אין ראיה למגע. |
 | CY 33 | equivalent | ויקרא כז:ב | `אִישׁ כִּי יַפְלִא נֶדֶר בְּעֶרְכְּךָ נְפָשֹׁת לַיהוָה` (ויקרא כז:ב) – גם שם אדם שייך לאל ונקבע לו מחיר, ואפשר לתת את הכסף במקומו. שם הכוהן קובע לפי טבלה, וכאן השוק. מוטיב משותף, בלי מגע. |
 | CY 33 | equivalent | ויקרא כז:ל | `וְכָל מַעְשַׂר הָאָרֶץ` … `קֹדֶשׁ לַיהוָה` (ויקרא כז:ל) – המעשר קודש לאל בשני החוקים; δεκάτη היא מילתם של השבעים למעשר. בתורה מעשרים תבואה ובהמה, ובקירנה גם אדם ונכסים. |
-| CY 40 | equivalent | ויקרא ד:ב | `נֶפֶשׁ כִּי תֶחֱטָא בִשְׁגָגָה` (ויקרא ד:ב) – שני החוקים מבחינים בין מה שנעשה ברצון למה שנעשה שלא ברצון. בקירנה גם השוגג טמא וצריך טיהור; הרצון מוסיף עליו קנס. |
+| CY 40 | equivalent | ויקרא ד:ב | `נֶפֶשׁ כִּי תֶחֱטָא בִשְׁגָגָה` (ויקרא ד:ב) – שני החוקים מבחינים בין מה שנעשה מרצון למה שנעשה שלא מרצון. בקירנה גם השוגג טמא וצריך טיהור; הרצון מוסיף עליו קנס. |
 | CY 47b | equivalent | דברים כו:יד | `וְלֹא נָתַתִּי מִמֶּנּוּ לְמֵת` (דברים כו:יד) – אותו איסור עצמו: מן המעשר אין נותנים למתים. בתורה מצהיר על כך בעל הבית כשהוא מוציא את המעשר; בקירנה העובר על האיסור מטהר את המקדש ומשלם (שורה 50). בלי מגע. |
 | CY 97 | equivalent | ויקרא ז:ח | `עוֹר הָעֹלָה אֲשֶׁר הִקְרִיב לַכֹּהֵן לוֹ יִהְיֶה` (ויקרא ז:ח) – גם כאן העור ניתן למשרתת בקודש, אם "הדובה" היא כוהנת, ועמו הראש והרגליים. בלי מגע. |
 | CY 100 | divergence | ויקרא יב:ד | `וּשְׁלֹשִׁים יוֹם וּשְׁלֹשֶׁת יָמִים תֵּשֵׁב בִּדְמֵי טָהֳרָה` (ויקרא יב:ד) – גם כאן מונים ימים סביב הלידה; שם אחריה, וכאן, כפי שהסדר מלמד, סביב הירידה אל האלה. |
