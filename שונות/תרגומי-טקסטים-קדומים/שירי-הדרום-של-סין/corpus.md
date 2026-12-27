@@ -25,6 +25,9 @@ Together 1,309 lines, 7,704 graphs. (The plan's 1,320 counted headings and a lin
 - **Old translations, opened only after the whole text was drafted:** Hervey-Saint-Denys 1870 (LS, French), Waley 1918 (JG 10), Waley 1919 (DZ). For the Tianwen, ten of the Nine Songs and the Summons no open translation was found. Hawkes, Yang Xianyi and other modern translations: ©, not opened; an upload of Hawkes at archive.org was not used.
 - **Tool:** `chu_tools.py` (its docstring is the manual). **Parallels:** `build_parallels_index.py` → `parallels-index.md`.
 
+## Status and readers
+First draft, 2026-12-28. Every line was read blind and then reviewed (LS: R1, TW: R2, JG, ZH, DZ: R3; `review-<KEY>.md` in the projects), then read as Hebrew alone (`review-last-reading.md`). Report: `../reports/round-15/run-2.md`.
+
 ## Decisions
 - **兮, 些, 只 are one sign, ` · `**, exactly where they stand (`renderings.md` §1).
 - **魂 `נפש`, 魄 `נשמה`; 神 `רוח`, 靈 the root פלא** (§2). 脩, the Li Sao's key word, is the root הדר (§3).
