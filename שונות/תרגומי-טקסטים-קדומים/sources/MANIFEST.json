@@ -28288,6 +28288,58 @@
      "bb54febd32a075bb2b496d8ae43caebfac01d59a7a41f5f41bddf650572e650c"
     ]
    }
+  },
+  {
+   "id": "Cleasby-Vigfusson-1874/oi_cleasbyvigfusson.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "http://www.germanic-lexicon-project.org/txt/oi_cleasbyvigfusson.txt",
+   "note": "Cleasby-Vigfusson 1874 (PD; Round 15 run 7)",
+   "files": {
+    "Cleasby-Vigfusson-1874/oi_cleasbyvigfusson.txt": [
+     11254317,
+     "79b305cd54fbcf3747467df2425cda1a0b0348abe351ce2a41318747bbe6fb18"
+    ]
+   }
+  },
+  {
+   "id": "Bellows-1923--Poetic-Edda/pg73533.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+   "note": "Bellows 1923 (Round 15 run 7)",
+   "files": {
+    "Bellows-1923--Poetic-Edda/pg73533.txt": [
+     977828,
+     "be983f2e4f2f97a57bb72095354eb9574bb656d185f16ce460efc7da2574438b"
+    ]
+   }
+  },
+  {
+   "id": "Finnur-Jonsson-1932--Eddadigte/eddadigte.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "http://www.septentrionalia.net/etexts/eddadigte.pdf",
+   "note": "Finnur Jónsson 1932 (Round 15 run 7)",
+   "files": {
+    "Finnur-Jonsson-1932--Eddadigte/eddadigte.pdf": [
+     23205379,
+     "1e903f7c00d8ee6c46871896922aeba76ac37e1e2018109ed12b9f07cd721359"
+    ]
+   }
+  },
+  {
+   "id": "Finnur-Jonsson-1932--Eddadigte/eddadigte.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Finnur-Jonsson-1932--Eddadigte/eddadigte.pdf",
+   "note": "the text layer, -layout",
+   "files": {
+    "Finnur-Jonsson-1932--Eddadigte/eddadigte.txt": [
+     1015937,
+     "1ca294eb06a9a359bb393749ec64ac6a2706ccf9c8612af54a1fcd1c269ca2fe"
+    ]
+   }
   }
  ]
 }

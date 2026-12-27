@@ -476,3 +476,7 @@ eDiAna/documents/114.json	url	work	https://www.ediana-remake.gwi.uni-muenchen.de
 eDiAna/documents/115.json	url	work	https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/115	eDiAna, Hieroglyphic Luwian (Round 15 run 1)
 eDiAna/documents/250.json	url	work	https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/250	eDiAna, Hieroglyphic Luwian (Round 15 run 1)
 eDiAna/documents/255.json	url	work	https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/255	eDiAna, Hieroglyphic Luwian (Round 15 run 1)
+Cleasby-Vigfusson-1874/oi_cleasbyvigfusson.txt	url	work	http://www.germanic-lexicon-project.org/txt/oi_cleasbyvigfusson.txt	Cleasby-Vigfusson 1874 (PD; Round 15 run 7)
+Bellows-1923--Poetic-Edda/pg73533.txt	url	work	https://www.gutenberg.org/cache/epub/73533/pg73533.txt	Bellows 1923 (Round 15 run 7)
+Finnur-Jonsson-1932--Eddadigte/eddadigte.pdf	url	work	http://www.septentrionalia.net/etexts/eddadigte.pdf	Finnur Jónsson 1932 (Round 15 run 7)
+Finnur-Jonsson-1932--Eddadigte/eddadigte.txt	pdftotext	work	Finnur-Jonsson-1932--Eddadigte/eddadigte.pdf	the text layer, -layout
