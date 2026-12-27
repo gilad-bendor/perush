@@ -97,7 +97,7 @@ W names most of them only "a fragrant plant" (香草): a plant whose kind nobody
 | 浞 | `ג׳ו` | `ג׳וֹ` ★ |
 | 澆 | `אאו` | `אָאוֹ` ★ |
 | 少康 | `שאו־קאנג` | |
-| 湯(?!谷) | `טאנג` | `טָאנְג`, founder of Shang |
+| (?<!蘭)湯(?!谷) | `טאנג` | `טָאנְג`, founder of Shang |
 | 摯 | `ג׳י` | `ג׳ִי` ★, W: Yi Yin, minister of Tang |
 | 咎繇 | `גאו־יאו` | |
 | 傅巖 | `צוקי פו` | |
