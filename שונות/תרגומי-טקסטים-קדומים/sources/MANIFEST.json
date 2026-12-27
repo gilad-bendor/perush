@@ -28496,6 +28496,45 @@
      "eac156f9bafd070d42257df8cebbc209875280f9bf3163be2d728dd59092d0cb"
     ]
    }
+  },
+  {
+   "id": "Tianwen--modern-readings/Zhao-Bingxiang-2022--Yu-and-Qi.html",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://cssn.cn/dkzgxp/zgxp_gjshkxzzzwb/gjshkxzz202204/202304/t20230403_5617615.shtml",
+   "note": "the reading of TW 55 (Round 15, batch C)",
+   "files": {
+    "Tianwen--modern-readings/Zhao-Bingxiang-2022--Yu-and-Qi.html": [
+     148565,
+     "4af96548dde788594b858008bc0fe81365b492d36dce418334081a0cb93f4a09"
+    ]
+   }
+  },
+  {
+   "id": "Tianwen--modern-readings/dugushici--tianwen-notes.html",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://fanti.dugushici.com/ancient_proses/71779/prose_translations/4931",
+   "note": "modern notes on the Tianwen (Round 15, batch C)",
+   "files": {
+    "Tianwen--modern-readings/dugushici--tianwen-notes.html": [
+     62742,
+     "2e06b5332f2a3a8bcc1807a87c0b4c86bdb9841e85522e02a5b733efa58d43da"
+    ]
+   }
+  },
+  {
+   "id": "Tianwen--modern-readings/maigoo--tianwen-notes.html",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://www.maigoo.com/citiao/292700.html",
+   "note": "modern notes on the Tianwen (Round 15, batch C)",
+   "files": {
+    "Tianwen--modern-readings/maigoo--tianwen-notes.html": [
+     81252,
+     "73a79bf663e876f5c28ee3be2448806de6d22b618ed6bda6551e4022413efd55"
+    ]
+   }
   }
  ]
 }

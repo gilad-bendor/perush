@@ -178,3 +178,5 @@ Gortyn--public-domain-editions/*--ocr.txt
 # eDiAna, Hieroglyphic Luwian (Round 15 run 1): the licence names no CC variant
 eDiAna/*
 !eDiAna/README.md
+# Tianwen, modern readings (finalization of Round 15, batch C): three pages without an open licence
+Tianwen--modern-readings/*.html

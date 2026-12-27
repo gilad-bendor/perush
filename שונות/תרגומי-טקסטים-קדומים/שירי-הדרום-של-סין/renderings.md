@@ -2,7 +2,7 @@
 
 Bound by `../סין-של-תקופת-הברונזה/renderings.md` §1 (grammar), §5 (general terms), §6 (transcription), §7 (reserved words). What differs from it is said here.
 The tables marked `[checked]` are read by `chu_tools.py verify`: the Chinese word demands one of its Hebrew strings. An exception stands in the entry itself: `[היתר: <the Chinese or the Hebrew word>]` in a bullet, with the reason.
-**Sources of every row:** W = Wang Yi's commentary (2nd c.), H = Hong Xingzu, Z = Zhu Xi (both 12th c.), U = Unihan; all on disk. What modern scholars say (Hawkes, You Guoen …) is not quoted: no open copy.
+**Sources of every row:** W = Wang Yi's commentary (2nd c.), H = Hong Xingzu, Z = Zhu Xi (both 12th c.), U = Unihan; all on disk. What modern scholars say (Hawkes, You Guoen …) is not quoted: no open copy; except at TW 55, 125 and 217–240, where Wang Guowei (1917) and others are named in the notes (`../sources/Tianwen--modern-readings/`). J = Jiang Ji's commentary of 1727, named in a few notes.
 
 ## 1. The breath: 兮, 些, 只
 They have no sense: 兮 is drawn out in the middle or at the end of the verse; 些 ends the lines of the Summons (Z, citing Shen Gua, 11th c.: the spells of the south still end so), 只 those of the Great Summons. **One decision: one sign, ` · `, exactly where the cry stands**, inside a line or at its end; `verify` counts them. They are not translated by a word ("O", "Oh"), and not transcribed: some 700 cries would drown the lines. The introductions say so.
@@ -160,3 +160,6 @@ Fixed after the reviews: 蹇 `הוֹ` (a cry; LS 謇 is another word); 霓 `קש
 
 ## 7. Reserved
 The older corpus's `NEVER`, and: the Song of Songs' `דוד`, `רעיה`, `שושנה`, `כרם`, `תפוח`, `נרד`, `ערוגה`; the Psalms' `אשרי`, `תפילה`, `ישועה`; `רקיע`, `ניחוח`, `עדן`, `דרדר`, `קוץ`; `שאול` for the dark city 幽都 (`עיר האפלה`). The four quarters are `ארבע הרוחות`.
+
+## 8. Changes after the run
+2026-12-28 harmonization (after Round 15): batch C. **The readings from memory now have a source:** the names of TW 217–234 (該 `גָאי`, 恆 `הֶנְג`, 季 `גִ׳י`, 昏微 `הוּן־וֵיי`, and 有扈, 有狄 for Youyi) are Wang Guowei's (1917); TW 55, 125 are known at second hand and keep their asterisks; TW 134, 151 and LS 138 name Jiang Ji (1727). `>` lines changed: TW 125 (歸 `מסרו`), 222 (懷 `משך אליו את הלב`, nobody named), 233 (`אבותיו`), 373 (`שֵׁם`, vocalized: a new trap); DZ 39 (`ממלא את קצה הצפון`). Splits: 醴 / 厲 `לִיי`, 益 `בּוֹ־יִי`, 魄 `נשמה`, 反 by sense: all kept.
