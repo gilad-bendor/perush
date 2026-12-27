@@ -2,6 +2,7 @@
 
 1 gold tablets   Tzifopoulos 2010, appendix 1: one unit per verse (his " | "), label <tablet>.<verse>
 2 Cyrene         IGCyr igcyr016700.xml: one unit per clause (full stop, raised dot), label = the stone's line where it starts
+               (in 3 as in the others: ⟨ ⟩ letters the mason left out, { } letters he cut in error; Buck prints ( ) and ⟨ ⟩)
 3 Gortyn         gortyn--buck-1910.txt (our transcription): one unit per clause, label <column>.<line where it starts>
 "|" in the text of 2 and 3 marks the stone's line ends. Two units that start in one line: the second gets b, the third c.
 """
@@ -95,7 +96,7 @@ def gortyn():
             continue
         c, n, x = l.rstrip("\n").split("\t")
         mark = f"\x01{c}.{n}\x02"
-        txt = (txt[:-1] + mark if txt.endswith("-") else txt + f" {mark} ") + x.replace("¶", "\x03")
+        txt = (txt[:-1] + mark if txt.endswith("-") else txt + f" {mark} ") + x.replace("¶", "\x03").replace("⟨", "{").replace("⟩", "}").replace("(", "⟨").replace(")", "⟩")
     save("GO", clauses(re.sub(r" +", " ", txt), lambda a: a))
 
 

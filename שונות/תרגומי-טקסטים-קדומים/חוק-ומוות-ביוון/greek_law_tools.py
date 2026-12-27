@@ -60,17 +60,24 @@ def words(g):
 
 
 def fold(w):
+    """lower case, one apostrophe, no macron: the key of a word in lexicon.tsv"""
     w = re.sub(r"[’'᾽ʼ]", "’", w.lower())
-    return unicodedata.normalize("NFC", w)
+    return unicodedata.normalize("NFC", unicodedata.normalize("NFD", w).replace("\u0304", ""))
 
 
-def lexicon():
-    d = {}
+def lexicon(key):
+    """{form: (lemma, parse code)}; the rows under "#@ GO" hold for that text only, and win there"""
+    d, own, sec = {}, {}, None
     for l in open(os.path.join(HERE, "lexicon.tsv"), encoding="utf-8"):
-        if l.strip() and not l.startswith("#"):
+        if l.startswith("#@"):
+            sec = l[2:].split()[0]
+        elif l.strip() and not l.startswith("#"):
             c = (l.split() + ["", ""])[:3]
-            d[fold(c[0])] = (c[1], c[2])
-    return d
+            if sec is None:
+                d[fold(c[0])] = (c[1], c[2])
+            elif sec == key:
+                own[fold(c[0])] = (c[1], c[2])
+    return {**d, **own}
 
 
 TENSE = {"P": "הווה", "I": "אימפרפקט", "A": "אאוריסט", "F": "עתיד", "R": "פרפקט", "L": "פלוסקוומפרפקט"}
@@ -86,9 +93,9 @@ def parse(c):
         v = {"M": "מדיום", "V": "סביל", "": ""}[m[3]]
         r = f"{m[4]} {NUM[m[5]]}" if m[4] else f"{GEN_.get(m[8], '')} {NUM[m[7]]} {CASE[m[6]]}" if m[6] else ""
         return re.sub(r" +", " ", f"{TENSE[m[1]]} {MOOD[m[2]]} {v} {r}").strip()
-    m = re.fullmatch(r"([NGDAV])([spd])([mfn]?)", c)
+    m = re.fullmatch(r"([NGDAV])([spd]?)([mfn]?)", c)
     if m:
-        return re.sub(r" +", " ", f"{GEN_.get(m[3], '')} {NUM[m[2]]} {CASE[m[1]]}").strip()
+        return re.sub(r" +", " ", f"{GEN_.get(m[3], '')} {NUM.get(m[2], '')} {CASE[m[1]]}").strip()
     if c in ("", "?"):
         return {"": "", "?": "אותיות שאינן מובנות"}[c]
     raise SystemExit("lexicon.tsv: unknown parse code " + c)
@@ -135,7 +142,8 @@ W, E, alt = H.W, H.E, H.alt
 RESERVED = [
     (W + alt("יבם", "יבמה", "ייבום", "יבום", "לייבם", "חליצה") + E, None, "the levirate only in the notes: the kinsman נושא"),
     (W + alt("אנס", "אונס", "נאנסה", "אנסה") + E, None, "κάρτει οἴφω = בא על … בכוח: the law's own words"),
-    (W + alt("כפר", "כיפר", "כפרה", "חטאת", "אשם", "שעיר", "נידה", "נדה", "עולה") + E, None, "Leviticus's own words never: θύω = זבח, χίμαρος = תיש"),
+    (W + alt("כפר", "כיפר", "כפרה", "חטאת", "שעיר", "נידה", "נדה", "עולה") + E, None, "Leviticus's own words never: θύω = זבח, χίμαρος = תיש"),
+    (W + alt("אשם") + E, "αιτι", "אָשָׁם of Leviticus never; אָשֵׁם only for αἴτιος"),
     (W + alt("תורה", "חסד", "ישועה", "משיח", "גאולה", "גואל", "תחייה", "גן עדן", "גיהינום", "נשמה", "גלגול") + E, None, "never"),
     (W + alt("מוות יומת", "מות יומת", "יומת") + E, None, "never"),
 ]
@@ -152,7 +160,7 @@ REQUIRED = [
     (r"^οἰκεύς$", r"צמית", "ϝοικεύς = צָמִית"),
     (r"^δικαστής$", r"שופט", "δικαστής = שׁוֹפֵט"),
     (r"^δικάζω$", r"פסק|יפסוק|לפסוק|פסיק|פוסק", "δικάζω = פָּסַק"),
-    (r"^κρίνω$", r"הכריע|יכריע|להכריע|ייפרד|מכריע", "κρίνω = הִכְרִיעַ"),
+    (r"^κρίνω$", r"הכריע|יכריע|להכריע|פרד|פרוד|מכריע", "κρίνω = הִכְרִיעַ"),
     (r"^μάρτυς$", r"עדי?|עדים", "μάρτυς = עֵד"),
     (r"^μοιχεύω$", r"נואף|נאף", "μοιχεύω = נָאַף (LXX Exod 20:13)"),
     (r"^ψυχή$", r"נפש", "ψυχή = נֶפֶשׁ"), (r"^νόμος$", r"חוק", "νόμος = חֹק"),
@@ -180,14 +188,14 @@ def licence(key, g, lex):
 
 
 def verify(keys, strict=False):
-    lex, bad = lexicon(), 0
+    bad = 0
 
     def err(*a):
         nonlocal bad
         bad += 1
         print(*a)
     for key in keys or list(P):
-        b, es = base(key), [e for e in read(key) if e[0] == "l"]
+        lex, b, es = lexicon(key), base(key), [e for e in read(key) if e[0] == "l"]
         labs = [a for a, _ in b]
         seen = [e[1] for e in es]
         if len(set(seen)) != len(seen) or [x for x in labs if x in seen] != seen:
@@ -230,6 +238,8 @@ def verify(keys, strict=False):
                 if re.search(rx, heb) and cond != "." and re.search(cond, lic):
                     err(key, lab, f"UNVOCALIZED {why}\n    {heb}")
             for rx in H.MISHEARD + MISHEARD:
+                if key == "GO" and rx.startswith("אם ה"):  # a law: bare אם is "if", and the mother is always vocalized
+                    continue
                 m = re.search(H.RW + rx + H.RE_, heb)
                 if m and f"[היתר: {plain(m.group(0))}" not in body:
                     err(key, lab, f"MISHEARD «{m.group(0)}»\n    {heb}")
@@ -261,7 +271,7 @@ GEN = "<!--\nGENERATED FILE. Do not edit by hand.\nBuilt by ../greek_law_tools.p
 
 
 def annotated(key):
-    lex, text = lexicon(), dict(base(key))
+    lex, text = lexicon(key), dict(base(key))
     head = open(path(key, "annotated--head.rtl.md"), encoding="utf-8").read().rstrip("\n") if os.path.exists(path(key, "annotated--head.rtl.md")) else "# " + P[key]
     out = [GEN.format("lines.md, base.tsv and ../lexicon.tsv") + head]
     for e in read(key):
@@ -315,9 +325,9 @@ def index(keys):
 
 
 def lexmap(rx="."):
-    lex, m, r = lexicon(), collections.defaultdict(collections.Counter), collections.defaultdict(set)
+    m, r = collections.defaultdict(collections.Counter), collections.defaultdict(set)
     for key in P:
-        text = dict(base(key))
+        lex, text = lexicon(key), dict(base(key))
         for e in read(key):
             if e[0] == "l":
                 for w, i in zip(words(text[e[1]]), items(e)):
@@ -341,12 +351,12 @@ def main():
             b = base(k)
             print(k, P[k], len(b), "units,", sum(len(words(x[1])) for x in b), "words")
     elif cmd == "missing":
-        lex = lexicon()
+        lex = lexicon(rest[0])
         for w in dict.fromkeys(fold(w) for _, g in base(rest[0]) for w in words(g)):
             if w not in lex:
                 print(w)
     elif cmd == "brief":
-        lex, b = lexicon(), base(rest[0])
+        lex, b = lexicon(rest[0]), base(rest[0])
         labs = [x for x, _ in b]
         i = labs.index(rest[1]) if len(rest) > 1 else 0
         j = labs.index(rest[2]) + 1 if len(rest) > 2 else (i + 1 if len(rest) > 1 else len(b))
@@ -371,7 +381,7 @@ def main():
         assert words("[Ἀπ]ὸ γυναικὸς {ιι} ὅ [τ|ι κα] … λα|γάσει· . .") == ["Ἀπὸ", "γυναικὸς", "ὅ", "τι", "κα", "λαγάσει"]
         assert words("τὸν | κόσμ[ο]ν") == ["τὸν", "κόσμον"] and re.search(RESERVED[0][0], "ולייבם אותה") and not re.search(RESERVED[2][0], "יכפור")
         assert re.findall(BOOKRX, "`x` (ויקרא ד:יב) ו(מלכים ב ד:א)") == ["ויקרא ד:יב", "מלכים ב ד:א"]
-        for k, rx in (("GT", 157), ("CY", 59), ("GO", 164)):
+        for k, rx in (("GT", 157), ("CY", 59), ("GO", 166)):
             assert len(base(k)) == rx
         print("selftest: ok")
     else:
