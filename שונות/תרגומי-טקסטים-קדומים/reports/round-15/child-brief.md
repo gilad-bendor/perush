@@ -87,4 +87,4 @@ Briefs to copy from: `reports/round-14/run-*--translator-brief.md` (and `round-1
 - The tablets are the believers' own words: what is known of "Orphics" and "Bacchics" stands in the note as the literature's. Copies of one formula (the two springs; "I am a child of Earth and of starry Heaven") are a table.
 - Gortyn's rape and seduction clauses, slaves, heiress: plain words, the law's own; the levirate comparison (`יבם`) only in the apparatus.
 
-## Waiting (not to be started without the orchestrator's word): run 3 (ZH8, the Zhuangzi); Round 14's runs 2 (NO1, the Edda) and 6 (AK8, the omens): the user's approval.
+## Waiting (not to be started without the orchestrator's word): run 3 (ZH8, the Zhuangzi); Round 14's run 2 (NO1, the Edda): the user's approval. Declined by the user: AK8, the omens.
