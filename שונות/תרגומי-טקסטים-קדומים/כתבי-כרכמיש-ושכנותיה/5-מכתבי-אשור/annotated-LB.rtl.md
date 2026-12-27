@@ -24,6 +24,7 @@
 `¦u-nu{-i}-pa-wa/i-mu ¦1-ti-na ¦za-na ¦(“LOQUI”)ma-ra+a-ti-na ¦CUM-ni ¦i-zi-ia-a`
 > ועתה את הצו הראשון הזה עֲשֵׂה לי:
 - **פירוק:** `¦u-nu{-i}-pa-wa/i-mu` – unun + ba + wa + mu, ל/ב ("ועתה … לי"); `¦1-ti-na` – hanti(ya)-, מושא יחיד ("הראשון"); `¦za-na` – za-, מושא יחיד ("הזה"); `¦(“LOQUI”)ma-ra+a-ti-na` – maraT(i)- "פקודה, בקשה", מושא יחיד ("הצו"); `¦CUM-ni` – anni (–); `¦i-zi-ia-a` – izzi(ya)-, ציווי/משאלה 2 יחיד ("עשה").
+- **הערות:** "הראשון" כתוב במספר 1; אפשר גם "האחד".
 
 ### 5
 `¦a-wa/i ¦á-pi ¦ku-ru-pi ¦kwa/i-ia ¦(“*286.*317”){(-’)}wa/i-ra+a-ma ¦LEPUS-pa-sà-la-ia ¦ARHA-a ¦(“*69”)sa-ha-na`

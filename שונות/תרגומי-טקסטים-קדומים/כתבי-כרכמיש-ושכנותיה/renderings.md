@@ -208,7 +208,7 @@ Not checked by the tool: Melid (MC 9, written `MAₓ.ZÁ`) `מֶלִיד`; Zaza 
 | *20-tad(i)-*, *hartu-*, *FRATER.LA-* | `*בן־דוד*`; `*שושלת*`; `אח` | | kinsmen: glosses doubtful |
 | *wass-*, *wassammi-*; *wassar-* | `יקר` / `יקרה`; `חיבה` | `חסד`, `חן` | |
 | *azza-* | `אהב` | | gods love a king: ↔ 2 Sam 12:24 [equivalent] |
-| *salhant-* | `גדולה` | `ירושה`, `מלוכה` | "greatness (?)": the power handed down; mark nothing, note at KA 3 |
+| *salhant-* | `גדולה` | `ירושה`, `מלוכה` | "greatness (?)": the power handed down; starred (since 27 December), and a note at KA 3 |
 | *walliya-* … *atri-* | the translator fixes one string for KC 3–5 (`את *נפשו* … רומם`) | | *atri-* `דמות`-like "person, self": `דמות` is reserved |
 | *uranu(wa)-* | `גידל` | | *ura-* `גדול` |
 | *usnu(wa)-* | `בירך` (gated) | | KT 14 too |
@@ -328,6 +328,8 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 
 **Ruled by reviewer 2 (KD, KE, SU, project 3; accepted):** *sa-* `שילח` "let go" (KE 7–8, YB 16, 21) / `עזב` "leave behind" (the letters), never `שחרר`; *tad-* `גוש (אבן)`; *atri-* `*נפש*`, always starred; *-mina* the future passive; two datives side by side are "from X, from the son", not a genitive; "of a sheep, of bread" (genitive) `של כבש`, `של לחם`; *anni* "with" `עם` (`עמי`, `עמו`); TERRA.DEUS.DOMINA `גבירת האדמה`, SOL₂.DEUS.SOL `אֵל הַשֶּׁמֶשׁ השמימי`; each of eDiAna's queries is starred.
 
+**Ruled by reviewer 3 (projects 4, 5; accepted):** *-ba* that opens a main clause after "when, where" is `אז`, outside curses too; in the letters *appi=ha* at the head `ועוד`, *niba* `או (אם)`; *kwanza* `בעוד` everywhere (but "while he was a child" `כשהיה עוד ילד`); *kwis-ha* `מישהו`; *hipparawann(i)-* `צמית`; *warpu-* `*כלא*`; *hwibassanu-* `*פגע ב־*`. **Checked by script over all 26 texts (27 December): every word that eDiAna queries is starred**, `*גדולת* אבי`, `*בחיבה*` and `*תובעים*` too.
+
 ## 10. Self-test
 | Line | Expect | Hebrew |
 |---|---|---|
@@ -355,7 +357,7 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | *na manuhha*; *ni manuhha* | `לא … כלל`; `אַל … כלל` | LA 5, 7; LC 5; LE 12; LF 12, 15 |
 | *harza* | `אֱסוֹף` | LB 6, LF 40, 47 |
 | *kwis=wa=as ammis / anzis hattulas* | one string, two owners | LE 11, LF 9 |
-| *ara=wa=anza kwis-ha asti* | one string | LE 15, LF 14 |
+| *ara=wa=anza kwis-ha asti* | `מישהו נכון לנו.` | LE 15, LF 14 |
 | *pariri-*, *issa-*, *lusi-*, *stinu-*, *wazza-* | the translator fixes one each, marked `*…*` where eDiAna doubts | |
 
 The letters are speech: short, sometimes rude. The Hebrew may be as short; it adds no politeness and no joke.

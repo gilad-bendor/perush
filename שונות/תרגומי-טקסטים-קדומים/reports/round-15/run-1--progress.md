@@ -14,7 +14,11 @@ Set-up done: base saved, tool, measured choice (26 texts, 660 §§), renderings,
 
 | translator 2 (range B, 27 December) | projects 3, 4, 5 | 174 + 103 + 128 | – | not reviewed yet |
 
-**Drafted: all 660 §§ (27 December, 22:28 UTC). Reviewed: 182.**
+| reviewer 2 (fresh), blind first | KD, KE, SU, project 3 | 247 | 37 | fidelity 17, consistency 8, the Hebrew 12 (readings 1 and 3 ran partly together) |
+| reviewer 3 (fresh), blind first | projects 4, 5 | 231 | 32 | fidelity 23, consistency 6, the Hebrew 3 |
+| coordinator, by script and exact strings | all | – | 28 | SU 19, 28, YA 13, ZA 9, HB 9 (aligned); 21 lines starred; KB 40; CN's edition credit |
+
+**Drafted: all 660 §§ (27 December, 22:28 UTC). Reviewed: all (22:49 UTC).**
 
 ## Next, in this order (range B)
 1. KD, KE, SU: a full blind review. Doubtful by the translator: KD 9–13; KE 7–9, 11; SU 8–12, 14, 20–21, 23, 24, 26, 29–34, 36, 38–39.

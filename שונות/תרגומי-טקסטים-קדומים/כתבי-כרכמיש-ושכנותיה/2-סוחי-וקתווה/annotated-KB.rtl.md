@@ -169,7 +169,7 @@
 
 ### 32
 `*a-pa-ti-pa-wa/i-tá CAELUM (DEUS)TONITRUS-sa (DEUS)kar-hu-ha-sá (DEUS)ku+AVIS-pa-pa-sá-ha (MONS)a+ra/i-pu-tá-wa/i-ni-sá-ha (DEUS)TONITRUS-sa (“FLUMEN+MINUS”)sà-ku+ra/i-wa/i-ni-i-zi-ha (FLUMEN.REGIO)ha¦¦-pa-tà-si DEUS-ní-zi ¦LIS-la/i/u-sa-tú`
-> אז נגדו יהיו תרחונט השמימי, קרחוחה וקובבה, ותרחונט של הר אַרְפּוּתָּה, וְאֵלֵי ארץ־הנהר סַקוּרָה, תובעים,
+> אז נגדו יהיו תרחונט השמימי, קרחוחה וקובבה, ותרחונט של הר אַרְפּוּתָּה, וְאֵלֵי ארץ־הנהר סַקוּרָה, *תובעים*,
 - **פירוק:** `*a-pa-ti-pa-wa/i-tá` – aba- + ppa + wa + tta "אז ההוא", ל/ב יחיד ("אז נגדו"); `CAELUM` – tiPas-, נושא תואר קניין יחיד ("השמימי"); `(DEUS)TONITRUS-sa` – Tarhunt-, נושא יחיד ("תרחונט"); `(DEUS)kar-hu-ha-sá` – Karhuha-, נושא יחיד ("קרחוחה"); `(DEUS)ku+AVIS-pa-pa-sá-ha` – Kubaba- + ha, נושא יחיד ("וקובבה"); `(MONS)a+ra/i-pu-tá-wa/i-ni-sá-ha` – Arputtawan(ni)- + ha, נושא יחיד ("וארפותה"); `(DEUS)TONITRUS-sa` – Tarhunt-, נושא יחיד ("תרחונט"); `(“FLUMEN+MINUS”)sà-ku+ra/i-wa/i-ni-i-zi-ha` – SaKurawan(ni)- + ha, נושא רבים ("וסקורה"); `(FLUMEN.REGIO)ha¦¦-pa-tà-si` – habad(i)-, קניין יחיד ("ארץ־הנהר"); `DEUS-ní-zi` – massan(i)-, נושא רבים ("אלי"); `¦LIS-la/i/u-sa-tú` – salissa- "עמד מול, היה תובע (?)", ציווי/משאלה 3 רבים ("יהיו תובעים").
 
 ### 33
@@ -217,10 +217,10 @@
 
 ### 40
 `“LIGNUM”-sa-pa¦¦-wa/i-mu-tá-a ¦kwa/i-a-za za-a-ti-ia-za ¦(DOMUS.SUPER)ha+ra/i-sà-tá-na-za POST-ni ¦PES-wa/i-tà`
-> וכאשר בא לי אחר כך עץ לעליות האלה,
-- **פירוק:** `“LIGNUM”-sa-pa¦¦-wa/i-mu-tá-a` – taruwi(ya)- + ba + wa + mu + tta, נושא יחיד, ל/ב ("ולי עץ"); `¦kwa/i-a-za` – kwanza ("כאשר"); `za-a-ti-ia-za` – za-, ל/ב רבים ("האלה"); `¦(DOMUS.SUPER)ha+ra/i-sà-tá-na-za` – haristan(i)-, ל/ב רבים ("עליות"); `POST-ni` – appanni "מאחור" ("אחר כך"); `¦PES-wa/i-tà` – awi-, עבר 3 יחיד ("בא").
+> ובעוד בא לי אחר כך עץ לעליות האלה,
+- **פירוק:** `“LIGNUM”-sa-pa¦¦-wa/i-mu-tá-a` – taruwi(ya)- + ba + wa + mu + tta, נושא יחיד, ל/ב ("ולי עץ"); `¦kwa/i-a-za` – kwanza ("בעוד"); `za-a-ti-ia-za` – za-, ל/ב רבים ("האלה"); `¦(DOMUS.SUPER)ha+ra/i-sà-tá-na-za` – haristan(i)-, ל/ב רבים ("עליות"); `POST-ni` – appanni "מאחור" ("אחר כך"); `¦PES-wa/i-tà` – awi-, עבר 3 יחיד ("בא").
 
 ### 41
 `a-wa/i ¦za-a-zi “PORTA”-la/i/u-ni-si-i-zi (DOMUS.SUPER) ha+ra/i-sà-tá-ní-zi {I}á-na-ia *a-mi-i ¦BONUS-sa-mi-i FEMINA-ti-i ¦(BONUS)wa/i-sa₅+ra/i-ti-i *a-pa-ti-i ¦(ANNUS)u-si-i AEDIFICARE.MI-h[a]`
-> את עליות השער האלה בניתי לאַנָּה, אשתי היקרה, בחיבה, בשנה ההיא.
+> את עליות השער האלה בניתי לאַנָּה, אשתי היקרה, *בחיבה*, בשנה ההיא.
 - **פירוק:** `a-wa/i` – a + wa (–); `¦za-a-zi` – za-, מושא רבים ("האלה"); `“PORTA”-la/i/u-ni-si-i-zi` – hilan- "של השער", מושא תואר קניין רבים ("השער"); `(DOMUS.SUPER) ha+ra/i-sà-tá-ní-zi` – haristan(i)-, מושא רבים ("עליות"); `{I}á-na-ia` – Anna-, ל/ב יחיד ("אנה"); `*a-mi-i` – ammi(ya)-, ל/ב יחיד ("שלי"); `¦BONUS-sa-mi-i` – wass-, ל/ב בינוני סביל יחיד ("היקרה"); `FEMINA-ti-i` – wanatt(i)-, ל/ב יחיד ("אשתי"); `¦(BONUS)wa/i-sa₅+ra/i-ti-i` – wassar-, מן/באמצעות ("בחיבה"); `*a-pa-ti-i` – aba-, ל/ב יחיד ("ההיא"); `¦(ANNUS)u-si-i` – uss(i)-, ל/ב יחיד ("שנה"); `AEDIFICARE.MI-h[a]` – tama-, עבר 1 יחיד ("בניתי").

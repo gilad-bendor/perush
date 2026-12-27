@@ -11,7 +11,7 @@
 
 ### 2
 `*a-wa/i-mu ¦ku-ma-na (DEUS)TONITRUS-sa ¦á-ma-za ¦tá-ti-ia⟨-za⟩ ¦(“LIGNUM”)sà-la-ha-za ¦pi-ia-ta`
-> כאשר תַּרְחוּנְט נתן לי את גדולת אבי,
+> כאשר תַּרְחוּנְט נתן לי את *גדולת* אבי,
 - **פירוק:** `*a-wa/i-mu` – a + wa + mu, ל/ב ("לי"); `¦ku-ma-na` – kuman ("כאשר"); `(DEUS)TONITRUS-sa` – Tarhunt-, נושא יחיד ("תרחונט"); `¦á-ma-za` – ammi(ya)-, מושא יחיד סתמי ("שלי"); `¦tá-ti-ia⟨-za⟩` – tadi(ya)- "של האב", מושא יחיד סתמי ("אבי"); `¦(“LIGNUM”)sà-la-ha-za` – salhant- "גדולה (?)", מושא יחיד ("גדולת"); `¦pi-ia-ta` – piya-, עבר 3 יחיד ("נתן").
 
 ### 3
@@ -49,13 +49,13 @@
 
 ### 9
 `a-wa/i mi-ia-za ¦(LITUUS.AVIS)-ta-ni-ia-za ¦OVIS(ANIMA)-i 10 ASINUS CRUS+RA/I`
-> באחוזותיי עמדו לכבש עשרה *חומר* (משא חמור).
+> באחוזותיי *עמדו* לכבש עשרה *חומר* (משא חמור).
 - **פירוק:** `a-wa/i` – a + wa (–); `mi-ia-za` – ammi(ya)-, ל/ב רבים ("שלי"); `¦(LITUUS.AVIS)-ta-ni-ia-za` – tani(ya)-, ל/ב רבים ("אחוזות"); `¦OVIS(ANIMA)-i` – haw(i)-, ל/ב יחיד ("לכבש"); `10` – 10 ("עשרה"); `ASINUS` – tarkasni(ya)- "חמור, מידת משקל", נושא יחיד ("חומר"); `CRUS+RA/I` – CRUS+RA/I "עמד (?)", עבר 3 יחיד ("עמדו").
 - **הערות:** זהו כנראה מחירו של כבש. בכתובת A11a, § 10, נמדדים השעורים.
 
 ### 10
 `*a-mu-pa-wa/i-tu ¦za-ia (DEUS)TONITRUS-sa DEUS.DOMUS-tà BONUS-sa₅⟨+ra/i⟩-ti-i za-la *261.PUGNUS-ru-ha`
-> ואילו אני *הקמתי* לו בחיבה את בתי הָאֵל הָאֵלֶּה של תרחונט, *בצד*.
+> ואילו אני *הקמתי* לו *בחיבה* את בתי הָאֵל הָאֵלֶּה של תרחונט, *בצד*.
 - **פירוק:** `*a-mu-pa-wa/i-tu` – ammu + ba + wa + as, נושא, ל/ב ("ואילו אני לו"); `¦za-ia` – za-, מושא רבים סתמי ("האלה"); `(DEUS)TONITRUS-sa` – Tarhunt-, קניין יחיד ("תרחונט"); `DEUS.DOMUS-tà` – DEUS.DOMUS(-)ha-tà, מושא רבים ("בתי האל"); `BONUS-sa₅⟨+ra/i⟩-ti-i` – wassar-, מן/באמצעות ("בחיבה"); `za-la` – zala "ליד (?)" ("בצד"); `*261.PUGNUS-ru-ha` – aruwaru(wa)- "הקים (?)", עבר 1 יחיד ("הקמתי").
 
 ## מי שימחק את שמי (11–18)
@@ -177,6 +177,6 @@
 
 ### 33
 `*a-wa/i-sa ¦DEUS-na-za ¦CAPUT-tá-za-ha ¦*336-na-na ¦(DEUS) TONITRUS-tá-ti-i ¦(LOQUI)ta-tara/i-ia-mi-sa i-zi-ia-ru`
-> לפני אֵלִים ואנשים יהיה מקולל מאת תרחונט!
+> *לפני* אֵלִים ואנשים יהיה מקולל מאת תרחונט!
 - **פירוק:** `*a-wa/i-sa` – a + wa + as, נושא ("הוא"); `¦DEUS-na-za` – massan(i)-, ל/ב רבים ("אלים"); `¦CAPUT-tá-za-ha` – CAPUT-ti- + ha, ל/ב רבים ("ואנשים"); `¦*336-na-na` – wassinan "בנוכחות (?)" ("לפני"); `¦(DEUS) TONITRUS-tá-ti-i` – Tarhunt-, מן/באמצעות ("תרחונט"); `¦(LOQUI)ta-tara/i-ia-mi-sa` – tadariya-, נושא בינוני סביל יחיד ("מקולל"); `i-zi-ia-ru` – izzi(ya)-, ציווי/משאלה מדיום 3 יחיד ("יהיה").
 - **הקבלה:** [equivalent] הצירוף "אלים ואנשים": `הַמְשַׂמֵּחַ אֱלֹהִים וַאֲנָשִׁים` (שופטים ט:יג).

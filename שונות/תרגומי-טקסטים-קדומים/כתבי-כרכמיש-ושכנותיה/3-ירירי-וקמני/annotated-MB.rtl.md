@@ -79,7 +79,7 @@
 
 ### 13
 `wa/i-tu-u “CAELUM” (DEUS)TONITRUS-hu-za-sá-’ (DEUS)kar-hu-ha-sa (DEUS)ku-AVIS-pa-pa-sa-ha (DEUS)LUNA+MI-sa-’ (DEUS)SOL-sa-[ha-a] (DEUS)pa+ra/i-[k]a+ra/i-sa-ha-a ¦LIS-la/i/u-sa-tu`
-> נגדו יהיו תַּרְחוּנְט השמימי, קַרְחוּחָה וקוּבַּבָּה, אֵל הַיָּרֵחַ, וְאֵל הַשֶּׁמֶשׁ, וּפַרִינְקָר תובעים,
+> נגדו יהיו תַּרְחוּנְט השמימי, קַרְחוּחָה וקוּבַּבָּה, אֵל הַיָּרֵחַ, וְאֵל הַשֶּׁמֶשׁ, וּפַרִינְקָר *תובעים*,
 - **פירוק:** `wa/i-tu-u` – wa + as, ל/ב ("נגדו"); `“CAELUM”` – tiPas-, נושא תואר קניין יחיד ("השמימי"); `(DEUS)TONITRUS-hu-za-sá-’` – Tarhunt-, נושא יחיד ("תרחונט"); `(DEUS)kar-hu-ha-sa` – Karhuha-, נושא יחיד ("קרחוחה"); `(DEUS)ku-AVIS-pa-pa-sa-ha` – Kubaba- + ha, נושא יחיד ("וקובבה"); `(DEUS)LUNA+MI-sa-’` – Arma-, נושא יחיד ("אל הירח"); `(DEUS)SOL-sa-[ha-a]` – Tiwad- + ha, נושא יחיד ("ואל השמש"); `(DEUS)pa+ra/i-[k]a+ra/i-sa-ha-a` – Parinkar(i)- + ha, נושא יחיד ("ופרינקר"); `¦LIS-la/i/u-sa-tu` – salissa-, ציווי/משאלה 3 רבים ("יהיו תובעים").
 
 ### 14
