@@ -204,8 +204,8 @@ Nominative *-r* after a consonant is dropped (Baldr `בַּלְדֶר` keeps it:
 | Norse | Hebrew |
 |---|---|
 | ørlǫg | `גורל` |
-| rǫk (ragna rǫk, aldar rǫk, tíva rǫk) | `אובדן השליטים` (*ragna rǫk*), `גורל` elsewhere: a draft. VS's translator decides; the name `רגנרוק`, which the reader knows, in a footnote |
-| skǫp, mjǫtuðr | `גזירה` / `הגוזר` |
+| rǫk (ragna rǫk, aldar rǫk, tíva rǫk) | `גורל השליטים`, `גורל בני האדם`, `גורל הנעלים` (decided in VS); `רגנרוק` once, in a footnote |
+| skǫp; mjǫtuðr | `גזירה`; `הגזירה` (VS 46.1) |
 | feigr | `בן־מוות` (doomed): hear 1 Sam 20:31; or `נועד למות` |
 | rún, rúnar | `רוּנָה`, `רוּנוֹת`; where it means secret lore, `סוד` |
 | galdr; seiðr | `לחש`; `סֵיידְר` (a kind of sorcery) or `כישוף` |
@@ -298,3 +298,6 @@ Hymiskviða 22–24 is in the fifth-day dossier (`../מיתוסים-אוגרית
 | VS 26.1 | ok | `תּוֹר לבדו היכה שם, / נפוח זעם,` |
 | VS 26.1 | err | `תּוֹר לבדו היכה שם נפוח זעם,` |
 | VS 66.3 | ok | `צפע נוצץ, מלמטה, / מהרי האפלה;` |
+
+## 11. The words of the finished poems
+Binding, each in its project: `1-חזון-הרואה/proposals-VS.md`, `4-מסעות-תור/proposals-HM.md`, `proposals-TK.md`, `6-שירים-מחוץ-לקודקס/proposals-BD.md`, `2-דברי-הרם/proposals-HV.md`, and the later ones as they are written. For any word: `lemma '<Norse>'`, `lexmap`, `grep '<Hebrew>'`.
