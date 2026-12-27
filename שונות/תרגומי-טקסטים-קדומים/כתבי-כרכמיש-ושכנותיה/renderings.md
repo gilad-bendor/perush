@@ -329,3 +329,19 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | LB 10 | err | `ואליי שלח!` |
 | YA 5 | err | `וגם שם שמעו אותו.` |
 | YB 13 | err | `ואת קַמָנִי, היו[רש], גידלתי.` |
+
+## 11. The letters: strings fixed before the first line (LA–LF; drafts until their first copy)
+| Luwian | Hebrew | §§ |
+|---|---|---|
+| *assazza X, Taksalas=wa haditti* | `אל X אֱמוֹר: תַּקְסָלָה מודיע:` (LE: `חָרַנַוִיזָה מודיע:`; LF: X `והחבורה`, Taksala `והחבורה`) | LA 1, LB 1, LC 1, LD 1, LE 1, LF 1 |
+| *sannawi=di* PUGNUS.PUGNUS-*lisi* | `בטוב תעמוד!` | LA 2, LB 2, LD 2 |
+| *saPisura=wa=di* / *=mmanz* | `שלום לך!` / `שלום לכם!` | LD 3, LE 2, LF 2 |
+| *anzanz=ha=wa=anza appi hattula* | `גם אנחנו בריאים.` (one man: `גם אני בריא.`) | LA 3, LB 3, LD 4, LE 4, LF 3 |
+| *wa=mu harwanni*; *wa=ma=ada ahha harwanni* | `שְׁלַח לי!`; `שְׁלַח לי אותם!` | often |
+| *na manuhha*; *ni manuhha* | `לא … כלל`; `אַל … כלל` | LA 5, 7; LC 5; LE 12; LF 12, 15 |
+| *harza* | `אֱסוֹף` | LB 6, LF 40, 47 |
+| *kwis=wa=as ammis / anzis hattulas* | one string, two owners | LE 11, LF 9 |
+| *ara=wa=anza kwis-ha asti* | one string | LE 15, LF 14 |
+| *pariri-*, *issa-*, *lusi-*, *stinu-*, *wazza-* | the translator fixes one each, marked `*…*` where eDiAna doubts | |
+
+The letters are speech: short, sometimes rude. The Hebrew may be as short; it adds no politeness and no joke.
