@@ -284,7 +284,7 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | `לוחות הקיר` | wall charts |
 | `המושב` | the village |
 
-## 8. Formulas (regex on the folded transcription → regex on the unvocalized Hebrew, no punctuation: the check strips `:` and `.` from the pattern too, so no `(?:`)
+## 8. Formulas (regex on the folded transcription → regex on the unvocalized Hebrew, no punctuation: the check strips `. , ; : ! –` from the pattern too, so no `(?:` and no `.`)
 | F | Luwian | Hebrew | Note |
 |---|---|---|---|
 | F1 | `tipasassis tarhunzas` | `תרחונט השמימי` | the heavenly Tarhunt |
@@ -300,7 +300,7 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | F11 | `nimuwizzas abas` | `בנו` | MC: father and son |
 | F12 | `suris hasas=ha` | `שפע ושובע` | |
 | F13 | `ahha=ba=wa kwi(?:ya)? awiha` | `וכאשר חזרתי` | |
-| F14 | `^assazza` | `^אל .*אמור` | the letters' head, as in every letter corpus: `אל X אֱמוֹר:` |
+| F14 | `^assazza` | `^אל [^\n]+ אמור` | the letters' head, as in every letter corpus: `אל X אֱמוֹר:` |
 | F15 | `pugnus\S* ?pugnus-lisi\|pugnuspugnus-lisi` | `בטוב תעמוד` | the letters' wish |
 | F16 | `appi hattula$` | `בריא` | "we too are well" |
 | F17 | `harwanni$` | `שלח` | "send!" |
@@ -319,6 +319,8 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 
 **Merged from translator 2 (project 3; drafts until their review; tables: `3-…/proposals-*.md`):** *-mina* a future passive (`יינתנו`, `תיעשה`); YA 12 = YC 5 `כשהיה עוד ילד`; MC's list `מן T: X, וY בנו;`; *hinu-* `הוליך`. Open for the reviewer: *sa-* `שחרר` / `שילח`; *tad-* `גוש` / `*כנו*`.
 
+**Merged from translator 2 (projects 4, 5; drafts until their review; tables: `4-…/`, `5-…/proposals-*.md`):** HA 16 = HB 4 = AR 7 `אל *האחד* של *השושלת* *הגעתי*`; the letters' *ahha sa-* `עזב`; *mil(a)-* `*מִילַא*`. **For the reviewers: *sa-* has three Hebrew words (KE `שחרר`, YB `שילח`, letters `עזב`), *tad-* two (YA, MC `גוש`, SU `*כנו*`).**
+
 ## 10. Self-test
 | Line | Expect | Hebrew |
 |---|---|---|
@@ -328,6 +330,8 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | KA 25 | err | `או את שמי יחליף,` |
 | KT 1 | ok | `אני אֲזַתִיוַדָה, איש אֵל הַשֶּׁמֶשׁ, עבד תַּרְחוּנְט.` |
 | KT 1 | err | `אני אֲזַתִיוַדָה, איש אל השמש, עבד תַּרְחוּנְט.` |
+| LB 1 | ok | `אל פַּרְנַוַרִּי אֱמוֹר: תַּקְסָלָה ⟨מודיע⟩:` |
+| LB 1 | err | `תַּקְסָלָה מודיע אל פַּרְנַוַרִּי:` |
 | LB 10 | ok | `ואליי שְׁלַח!` |
 | LB 10 | err | `ואליי שלח!` |
 | YA 5 | err | `וגם שם שמעו אותו.` |

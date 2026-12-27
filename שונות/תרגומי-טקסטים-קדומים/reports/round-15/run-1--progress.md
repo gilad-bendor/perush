@@ -12,11 +12,13 @@ Set-up done: base saved, tool, measured choice (26 texts, 660 §§), renderings,
 
 | translator 1 | KD, KE, SU | 15 + 20 + 38 | – | **not reviewed**; written in three minutes, read once alone, rare words not looked up with `lemma` |
 
-**Drafted 255 of 660 §§, reviewed 182.**
+| translator 2 (range B, 27 December) | projects 3, 4, 5 | 174 + 103 + 128 | – | not reviewed yet |
+
+**Drafted: all 660 §§ (27 December, 22:28 UTC). Reviewed: 182.**
 
 ## Next, in this order (range B)
 1. KD, KE, SU: a full blind review. Doubtful by the translator: KD 9–13; KE 7–9, 11; SU 8–12, 14, 20–21, 23, 24, 26, 29–34, 36, 38–39.
-2. Project 3 (YA, YB, YC first: Yariri; then MA, MB, MC, KO, ZA), project 4, project 5 (the letters: a table of the repeated sentences before the first line).
+2. Blind reviews of projects 3, 4, 5.
 3. **A fresh reviewer from project 3 on** (the guidelines: a reader stops hearing after some parts).
 4. A last reader who begins with the Hebrew alone, over all 26 texts: prose first (introductions, headings, notes, key findings), then the lines.
 5. `build_parallels_index.py`, the build, print stubs, new keys in `tools/verify_all.sh`, the shared files, the report.
