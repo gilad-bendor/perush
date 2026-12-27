@@ -5,12 +5,13 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (HI7) | the Neo-Hittite kings (Hieroglyphic Luwian) | @CHILD1 | `translation-round-15-run-1` | 2026-12-26 10:36 UTC | running |
-| 2 (ZH7) | the Chuci core | | | | |
-| 3 (ZH8) | the Zhuangzi, the Inner Chapters | | | | **waits for the user's approval** |
-| 4 (GR1) | Greek sacred law and the afterlife | | | | |
+| 1 (HI7) | the Neo-Hittite kings (Hieroglyphic Luwian) | `session_01UnH1L2VtLMN494KbVZbMo2` | `translation-round-15-run-1` | 2026-12-26 10:34 UTC | paused 2026-12-26 11:11, resumed 2026-12-27 22:02 UTC; running |
+| 2 (ZH7) | the Chuci core | `session_01UnH1L5foDpDVQ5e1d2m9JJ` | `translation-round-15-run-2` | 2026-12-27 22:02 UTC | running |
+| 3 (ZH8) | the Zhuangzi, the Inner Chapters | | | | approved by the user 2026-12-27; in range B, when a slot is free, after run 7 |
+| 4 (GR1) | Greek sacred law and the afterlife | `session_01UnH1L26d7Dr9ufoeyRubWq` | `translation-round-15-run-4` | 2026-12-27 22:02 UTC | running |
 | 5 (HI6) | Hittite healing and purification rituals | `session_01UnH1L3zoupuUhvSd86bqmJ` | `translation-round-15-run-5` | 2026-12-26 04:29 UTC | **done** 2026-12-26 07:49 UTC (14 texts, 2,282 lines: Maštigga in three versions, Paškuwatti, Alli, Tunnawiya, Papanikri, a birth ritual, Ammiḫatna twice, Zarpiya, Ambazzi, Tapalazunauli, Uruwanda; Kuwanni left out by the measured rule; every line reviewed from a blind reading, then two last readers of the Hebrew; report `run-5.md`, commit 92a478e4); archived |
 | 6 (HH1) | the Homeric Hymns | `session_01UnH1L5jP2ej6krsDQ8gpLC` | `translation-round-15-run-6` | 2026-12-26 07:51 UTC | **done** 2026-12-26 10:01 UTC (all 33 hymns, 2,342 lines, `הסיודוס/` projects 4–8; every line reviewed from a blind reading, then a last reader of the Hebrew, 144; report `run-6.md`, commit 79b870a7); archived |
+| 7 (NO1, from Round 14) | the Poetic Edda, the mythological poems | | | | approved by the user 2026-12-27; in range B, at the first free slot |
 
 **The schedule:** guidelines §5.1 in full. Range A: one agent over the whole tree, this session included. Range B: up to three.
 **The watchdog:** three tasks named "Round15 watchdog": `trig_018DNjbKwdgndSveRy7iH98z` (Friday), `trig_013Hvteybattjc7cVFbAmMBc` (Saturday), `trig_01XxaLR74KejUu9DBefYbD5w` (Monday). Delete them at the end.
@@ -34,3 +35,9 @@ Started by the Round 14 session. Plan: `translation-program.md`, "Round 15". The
 - 2026-12-26 10:32 UTC: batch H done and accepted. The re-parse: 198 editions, 170 changed, 225 transliteration lines repaired in 35 files; RC has its two clauses (250, 285); 97 lines read by a new reader (2 changed); 44 lines of splits; the lead read all 52 changed `>` lines beside their old form. **The mended `hpm2md.py` had a second fault** (it lost sigla), found by the batch agent: mended, and run 5's editions parsed again from the pages saved this morning.
 - 2026-12-26 10:34 UTC: the fifth-day dossier follows (HD 2:14, 2:16, 4:16, 4:17). Verified: `hittite`, `dossier`, `hesiod` 0 problems.
 - 2026-12-26 10:36 UTC: 47 minutes of range A are left, and runs 5 and 6 had their set-up and brief done in a quarter of an hour: run 1 launched after all, to set up its language and draft what it can, and to pause at the range's end. Range B (Sunday 27 December 22:00 UTC): run 1 resumed, runs 2 and 4 launched beside it, one agent each.
+- 2026-12-26 11:11 UTC: run 1 paused as planned, pushed at 096a312b: the corpus `כתבי-כרכמיש-ושכנותיה/` set up, 26 texts of 660 §§ chosen by a measured rule (the plan's 1,160 counted the small fragments), 255 §§ drafted, 182 of them reviewed from a blind reading. Next there: a blind review of A12, A23, A1a; then three independent groups (Yariri and Kamani; Tell Ahmar; the Assur letters).
+- **Range B's slots (3):** run 1, run 2, run 4, one agent each. When one of them ends, its slot goes to run 1's independent groups or to a finalization batch.
+- 2026-12-27: **the user declined AK8, the omens** ("Let's skip Omens"). ZH8 and NO1 still wait: the user asked how much each carries "the essence of the ancient".
+- 2026-12-27 07:12 UTC: **the user approved the Edda and the Zhuangzi** ("Please schedule both Edda and Zhuangzi for translation"). The Edda joins as run 7. Völuspá stood in a subfolder of the site and was missing from the saved pages: saved now.
+- **Range B tonight, three slots:** at 22:00 runs 1 (resumed), 2 and 4; the first free slot goes to run 7, the next to run 3 (after the Chuci if possible, whose Chinese tables it can use), then the finalization batches. What does not fit goes on in range A from Friday 1 January 13:29 UTC, one agent.
+- 2026-12-27 22:02 UTC: range B open; the gate: GO, three agents, a **weekly warning** (`seven_day`, `allowed_warning`), which range B may use up. Run 1 resumed, runs 2 and 4 launched, one agent each; all told to push after every part.

@@ -87,4 +87,22 @@ Briefs to copy from: `reports/round-14/run-*--translator-brief.md` (and `round-1
 - The tablets are the believers' own words: what is known of "Orphics" and "Bacchics" stands in the note as the literature's. Copies of one formula (the two springs; "I am a child of Earth and of starry Heaven") are a table.
 - Gortyn's rape and seduction clauses, slaves, heiress: plain words, the law's own; the levirate comparison (`יבם`) only in the apparatus.
 
-## Waiting (not to be started without the orchestrator's word): run 3 (ZH8, the Zhuangzi); Round 14's runs 2 (NO1, the Edda) and 6 (AK8, the omens): the user's approval.
+## Run 3 (ZH8): the Zhuangzi, the seven Inner Chapters
+- Approved by the user on 2026-12-27. **Text:** chapters 1–7 whole, 13,681 characters, some 2,970 clauses by the plan; count again.
+- **Place:** a new corpus of the Masters (you name the folder), bound by `סין-של-תקופת-הברונזה/renderings.md` §1, §5–§7 and by the Chuci corpus of this round, if it is merged by then (`git merge origin/translation-round-15`).
+- **Base:** `sources/Kanripo/KR5c0051--Zhuangzi/` (on your branch): files 001–003 hold the seven chapters. Guo Xiang's notes stand in parentheses between the words: cut them out by script, keep them as rank 4. After its commentary each file may repeat lists or glosses (phonetic notes): take the text once. Kanripo KR5c0138 and zh.wikisource are second texts: compare by script, list the differences.
+- **The unit** is the clause, grouped by scene: every parable, dialogue and argument has its heading, and every speech its speaker, checked at each line (the Chinese often leaves him out).
+- **A thinker plays with words:** one Hebrew for each key word, fixed before the first line and argued from all its places (道, 德, 天, 氣, 心, 神, 知, 是 / 非, 物, 化, 無爲, 真人). `סין-…` has 德 `מַעֲלָה` and 天 `הַשָּׁמַיִם`: see whether they carry this book, and if not, say why. Where one word must split, the note says so.
+- **It is read with everyone's words:** reserve the modern lexicon of "Taoism" (`זֶן`, `זרימה`, `אנרגיה`, `הרמוניה`, `מודעות`, `האני`), Ecclesiastes' (`הבל`, `רעות רוח`) and Job's. The humour must be heard, and an argument that breaks off on purpose stays broken.
+- What belongs to the later chapters (the dead wife, the joy of the fishes) is not in this text: do not bring it into the notes as if it were.
+
+## Run 7 (NO1, from Round 14): the Poetic Edda, the mythological poems
+- Approved by the user on 2026-12-27. **Texts:** Völuspá, Hávamál, Vafþrúðnismál, Grímnismál, Skírnismál, Hárbarðsljóð, Hymiskviða, Lokasenna, Þrymskviða, Alvíssmál; and outside the Codex Regius Baldrs draumar (Vegtamskviða), Rígsþula, Hyndluljóð, Grottasöngr: 744 stanzas, some 2,530 long lines. Each poem is a key of its own.
+- **Place:** a new corpus (you name the folder), its tool modelled on `hesiod_tools.py`; labels `<stanza>.<line>` as Bugge. The fifth-day dossier's HY (Hymiskviða 22–24, `מיתוסים-אוגריתיים/3-…`) is kept identical to yours by a verifier check: its lines bind you or are revised in both.
+- **Base:** `sources/Bugge-1867--Saemundar-Edda/` (on your branch), Völuspá in `voluspa/` (nine pages: a normalized text, the Codex Regius and Hauksbók; the Codex Regius leads, Hauksbók's plusses are tagged). Its Danish notes are rank 4. Dictionaries: Cleasby–Vigfusson and Zoëga (public domain, www.germanic-lexicon-project.org): get them on disk before the first line, with a recipe. No open morphology: every form is parsed by hand, so the blind reviewer parses every line anew.
+- **The first Old Norse of the folder:** grammar mapping, a transcription table for names, and a rule for speaking names (translate or transcribe) before the first line, by the precedent of Hesiod. Kennings stay as the poem has them, and the note solves them.
+- **The date is part of the text** (guidelines §1, criterion 1, the exception): the introduction says that the poems are of about 900–1050 and the manuscript of about 1270. The compiler's prose links are translated and tagged as the later frame. Where scholars suspect a Christian echo, the note says so, and the Hebrew does not help it: reserve the vocabulary of creation, flood, resurrection and judgement, and of Isaiah's end of days.
+- Names of the poems and the gods as Hebrew readers know them (Odin, Thor, Loki) unless a rule says otherwise; Tchernichovsky and Stav are © or older: only after drafting, for register.
+- The comic poems must be allowed to laugh, and the insults of Lokasenna stay insults.
+
+## Declined by the user on 2026-12-27: Round 14's run 6 (AK8, the omens).
