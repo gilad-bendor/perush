@@ -28,3 +28,4 @@ Fix in place: exact edits in `lines.md` (the `>` line and its `=` items together
 
 ## The commonest slips so far
 From the last runs: bare forms heard as other words; small additions without `( )`; a particle of emphasis dropped; one lemma in two Hebrew words; a present read as a past; the subject and the object exchanged; an active participle made passive; notes, headings and introductions that say more than the lines or supply a motive.
+**R1 (GO; 65 of 166 units: fidelity 27, consistency 7, the Hebrew 31):** brackets around words only partly lost, or on the wrong word; "he" without an owner; rank 3 followed against the Greek ("secretly", "according to the source"); a subjunctive with κα put in the future for a dead man's acts; bare forms (`רץ` "is running", `אמה` "a cubit", `תפס את הכתוב`); notes that supply a motive, or "others think" without a source.
