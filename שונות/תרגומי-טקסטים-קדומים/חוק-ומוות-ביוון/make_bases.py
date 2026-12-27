@@ -109,7 +109,7 @@ def cyrene():
     t = re.sub(r'<lb n="31a"/>', "", t)
     t = re.sub(r'<supplied[^>]*>\s*<milestone[^>]*/>\s*</supplied>', "", t)
     t = re.sub(r'<lb n="\d+a"/>|<milestone unit="side"[^>]*/>', "\x03", t)      # paragraphoi and the second side open a unit
-    t = t.replace("νομ ", "νομ")
+    t = t.replace("νομ ", "νομ").replace("ἀπò", "ἀπὸ").replace("δ' ", "δ’ ")
     t = re.sub(r'\s*<lb n="(\d+)" break="no"/>', "\x01\\1\x02", t)
     t = re.sub(r'\s*<lb n="(\d+)"/>', " \x01\\1\x02 ", t)
     t = re.sub(r"<choice>.*?<corr[^>]*>(.*?)</corr>.*?</choice>", r"⟨\1⟩", t)
