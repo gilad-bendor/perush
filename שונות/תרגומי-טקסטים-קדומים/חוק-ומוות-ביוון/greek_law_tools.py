@@ -234,9 +234,9 @@ def verify(keys, strict=False):
                 if m and f"[היתר: {plain(m.group(0))}" not in body:
                     err(key, lab, f"MISHEARD «{m.group(0)}»\n    {heb}")
             hb = re.sub(r"\[…\]", "", heb)
-            gb = re.sub(r"\[…\]", "", g)
-            if ("[" in hb) != ("[" in gb) and "[היתר סוגריים]" not in body:
-                err(key, lab, f"BRACKETS\n    {heb}\n    {g}")
+            whole = re.search(r"(?:^|[\s|])\[[^\[\]…]*?[Α-ωἀ-ῼϝ]{2,}[^\[\]…]*\](?=[\s,.·;”|]|$)", g)
+            if "[היתר סוגריים]" not in body and (("[" in hb and "[" not in g) or (whole and "[" not in hb)):
+                err(key, lab, f"BRACKETS: a lost word stands in [ ] in the Greek, or only in the Hebrew\n    {heb}\n    {g}")
             for m in re.finditer(r"(?<![A-Za-z0-9.])([A-F]\d+[ab]?\.\d+|[IVX]+\.\d+[bc]?)(?![0-9])", body):
                 if key != "CY" and m[1] not in text and m[1] not in dict(base("GO" if m[1][0] in "IVX" else "GT")):
                     err(key, lab, "a label that does not exist:", m[1])
