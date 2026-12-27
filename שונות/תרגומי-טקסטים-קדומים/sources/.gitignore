@@ -174,3 +174,9 @@ Allen-Sikes-1904--Homeric-Hymns/*
 # eDiAna, Hieroglyphic Luwian (Round 15 run 1): the licence names no CC variant
 eDiAna/*
 !eDiAna/README.md
+
+# The Zhuangzi (Round 15 run 3)
+Eno-2019--Zhuangzi-Inner-Chapters/*
+!Eno-2019--Zhuangzi-Inner-Chapters/README.md
+Mair-1994--Zhuangzi-notes/*
+!Mair-1994--Zhuangzi-notes/README.md
