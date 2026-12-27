@@ -70,6 +70,8 @@ ebers-check	חכמה-ובריאה-במצרים/ebers_tables.py check
 ebers-self	חכמה-ובריאה-במצרים/ebers_tables.py selftest
 hesiod	הסיודוס/hesiod_tools.py verify --strict
 hesiod-self	הסיודוס/hesiod_tools.py selftest
+greek-law	חוק-ומוות-ביוון/greek_law_tools.py verify --strict
+greek-law-self	חוק-ומוות-ביוון/greek_law_tools.py selftest
 ugarit	מיתוסים-אוגריתיים/ugarit_tools.py verify --strict
 dossier	מיתוסים-אוגריתיים/3-תיק-היום-החמישי/dossier_tools.py verify --strict
 hittite	tools/hittite_tools.py verify --strict
