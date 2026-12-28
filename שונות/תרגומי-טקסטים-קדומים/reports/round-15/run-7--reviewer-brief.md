@@ -27,3 +27,6 @@ Fix what you find in place (exact edits; the line and its פירוק together; a
 
 ## The commonest slips so far
 From the last runs: bare forms heard as other words; small additions without `( )`; a particle or negation dropped; one lemma in two Hebrew words; a present read as a past; the subject and the object exchanged; notes, headings and introductions that say more than the lines or supply a motive.
+**R1 (HM 38 of 152, TK 42 of 129, BD 22 of 57, VS 18 of 268 lines):** bare forms misheard (`את הזקן החל לנענע`, `להורג יהיה`, `מערבון`, `יפה משמש`, `לזקן`; imperatives such as `רכב`, `הביאו`); *en* "but" rendered `ו`; *þá*, *fyr*, *meirr* dropped; small additions (`יחד`, `עוד`, `בידיו`); an apposition attached to the wrong noun; presents made futures; introductions that supply a motive.
+Rulings since: "word" is `מילה` (not `מלה`) everywhere; *tún* `חצר`; *víss* `חכם`, in compounds too; *argr* `נקבה` (TK 17.3).
+**Keep the three passes apart**: the first reviewer folded them into one comparison and one reading of the Hebrew.

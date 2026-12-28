@@ -301,4 +301,4 @@ Hymiskviða 22–24 is in the fifth-day dossier (`../מיתוסים-אוגרית
 | VS 66.3 | ok | `צפע נוצץ, מלמטה, / מהרי האפלה;` |
 
 ## 11. The words of the finished poems
-Binding, each in its project: `1-חזון-הרואה/proposals-VS.md`, `4-מסעות-תור/proposals-HM.md`, `proposals-TK.md`, `6-שירים-מחוץ-לקודקס/proposals-BD.md`, `2-דברי-הרם/proposals-HV.md`, and the later ones as they are written. For any word: `lemma '<Norse>'`, `lexmap`, `grep '<Hebrew>'`.
+Binding, each in its project (where a `review-<KEY>.md` beside it differs, the review binds): `1-חזון-הרואה/proposals-VS.md`, `4-מסעות-תור/proposals-HM.md`, `proposals-TK.md`, `6-שירים-מחוץ-לקודקס/proposals-BD.md`, `2-דברי-הרם/proposals-HV.md`, and the later ones as they are written. For any word: `lemma '<Norse>'`, `lexmap`, `grep '<Hebrew>'`.
