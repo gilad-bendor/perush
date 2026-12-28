@@ -14,13 +14,13 @@
 
 **The ancient mind (DJ = the Daodejing, TG1 and TG2 = the Tan gong; chapter or section, and line)**
 - **What is not there is what serves.** The hub, the pot and the room are of use by their empty middle (DJ1 11). The low place gathers: valley, sea, the one below (DJ1 8; DJ2 61, 66).
-- **Soft wears down hard**, water above all (DJ2 43, 78); the living are supple and the dead are stiff (DJ2 76).
-- **The more one forbids, the poorer the people** (DJ2 57); a large country is handled like a small fish that must not be stirred (DJ2 60). The same book wants the people without knowledge (DJ1 3; DJ2 65): the harshness is in the lines.
+- **The soft overcomes the hard**, water above all (DJ2 43, 78); the living are supple and the dead are stiff (DJ2 76).
+- **The more one forbids, the poorer the people** (DJ2 57); to order a large country is like cooking a small fish (DJ2 60; not to stir it is Heshang Gong's explanation). The same book wants the people without knowledge (DJ1 3; DJ2 65): the harshness is in the lines.
 - **A victory is a funeral.** Weapons are tools of ill omen, and whoever wins a battle stands in the place of the mourner (DJ1 31).
 - **Do the dead know?** To treat them as dead lacks humanity, to treat them as living lacks sense: so they get vessels that cannot be used (TG1 69; TG1 72; TG2 19).
-- **Why not simply cry?** A feeling that runs straight takes a short cut; the rite gives it steps, from joy to the leap of grief (TG2 27.8–24). Others prefer much grief and little rite (TG1 50).
-- **Nobody is too small to be right.** A boy with a torch asks aloud whether the dying Zengzi's mat is not a minister's (TG1 18); a cook makes his lord drink a penalty (TG2 31); a son disobeys his dying father and spares two girls (TG2 38); a brother stops a human sacrifice by naming the two who proposed it (TG2 34).
-- **A cruel government is worse than a tiger** (TG2 56), and one minister's tears for a guard keep an enemy from attacking (TG2 67).
+- **Why not simply cry?** A feeling that runs straight takes a short cut; the rite gives it steps, from joy to the leap of grief (TG2 27.8–24). Zilu reports that Confucius put grief before rite where one of them must fall short (TG1 50).
+- **Nobody is too small to be right.** A boy with a torch asks aloud whether the dying Zengzi's mat is not a minister's (TG1 18); a cook makes two of his lord's companions drink a penalty, and the lord asks for one himself (TG2 31); a son disobeys his dying father and spares two girls (TG2 38); a brother stops a human sacrifice by naming the two who proposed it (TG2 34).
+- **A cruel government is worse than a tiger** (TG2 56), and one minister's weeping for a guard keep an enemy from attacking (TG2 67).
 - **The body goes to the earth, the breath goes everywhere:** a father at the grave of his son, far from home (TG2 59).
 
 **The Bible** (no contact; motifs only)
