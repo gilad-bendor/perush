@@ -2,7 +2,7 @@
 
 The folder's first Old Norse: the ten poems on the gods in the Codex Regius, and four of the same kind from other manuscripts. Begun and drafted whole in Round 15 run 7 (NO1), 2026-12-27/28; approved by the user on 2026-12-27.
 
-**Status (2026-12-28):** all 3,044 entries drafted, reviewed after a blind reading, and read once more as Hebrew alone (`review-last-reading--A.md`, `--B.md`). A first draft: the open points are in `../reports/round-15/run-7.md`.
+**Status (2026-12-28):** all 3,044 entries drafted, reviewed after a blind reading, and read once more as Hebrew alone (`review-last-reading--A.md`, `--B.md`); `review-closing.md` has the last look at their changes, the footnotes and the prose. A first draft: the open points are in `../reports/round-15/run-7.md`.
 
 | Project | KEYs | What | Stanzas | Entries |
 |---|---|---|---|---|
