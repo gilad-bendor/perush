@@ -105,7 +105,7 @@ def parse_words(text):
             nxt = toks[i + 1].strip("[]") if i + 1 < len(toks) else ""
             if f == "jatā" and len(c) > 1:  # "smite!" / "a smiter": before biyā it is the noun
                 c = [x for x in c if (x[0] == "jantar-") == (nxt == "biyā")]
-            if f == "martiya" and nxt == "nāma":  # DB 22, 52: the man named Martiya
+            if f == "martiya" and nxt in ("nāma", "adurujiya"):  # DB 22, 52, DBf: the man named Martiya
                 c = [("Martiya", "name of a man", "nom sg")]
             w.update(lemma=c[0][0], gloss=c[0][1], postag=c[0][2], parse=f"'{c[0][1]}' {c[0][2]}")
         out.append(w)
