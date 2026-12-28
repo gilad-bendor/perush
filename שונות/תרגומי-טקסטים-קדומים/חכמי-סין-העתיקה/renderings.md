@@ -142,3 +142,45 @@ The older corpora's `NEVER`; the modern lexicon of "Taoism" (`זן`, `טאו`, `
 
 ## 5. Changes after the run
 2026-12-28 harmonization (after Round 15): batch C2. **A new sense:** ZZ4 278 (實喪易以危: when the real is lost, danger comes easily, as Guo Xiang, Cheng and Lin read it; it had said that the lost real is easily endangered). **Small words, misheard words:** ZZ1 69 (`גם` out), 166 (`יהיו נגועים`), ZZ2 121 (`נעשה גמור בלב`), ZZ4 476 (功 `מטלה`), ZZ5 54 (`למזלו`), 131 (`עדיין כזה`), 239 (`ההבנה הגמורה`), ZZ7 53 (`הַסְכֵּם`, vocalized: bare, "an agreement"). Footnotes cut down to their sources: ZZ1 131, ZZ2 266, 297, ZZ4 1, ZZ6 181. 功 is `הישג` in the Zhouyi and the bronzes too; the Tianwen keeps `מפעל`. 氣, 靈, 遊, 正, 道, 德, 天 stay as they are.
+
+## 6. The Daodejing (Round 16 run 5, 2026-12-28)
+Bound by §1–§4. Sources: W = Wang Bi (3rd c.), H = Heshang Gong, F = Fu Yi's text (7th c.); usage in the 81 chapters (`conc`). The text is the received one (`corpus.md`).
+**The line stays terse and open.** No subject, number or tense is added that Hebrew can do without; where the Chinese can be read two ways the line keeps both if one Hebrew sentence can, else the note gives the other. The rhyme is not imitated; the short pairs keep one shape.
+| Chinese | Hebrew | Why; what is rejected |
+|---|---|---|
+| 道 "to say" (1.1) | `לומר` | the pun is told in a footnote |
+| 玄 | `אפל` | as the Zhuangzi (玄宮, 玄冥): the dark of depth, not of evil (a footnote at 1.10). 玄德 `המעלה האפלה`, 玄牝 `הנקבה האפלה`. Not `מסתורי`, not `נסתר` (Deut 29:28) |
+| 樸 | `העץ שלא גולף` | as 朴 in ZZ7 165: wood before the carver; its opposite is 器 `כלי`. Not `פשטות`: the image carries chapters 15, 19, 28, 32, 37, 57 |
+| 素 | `משי לא צבוע` | undyed silk, the pair of 樸 |
+| 母 | `אֵם`, always vocalized | bare, "if" |
+| 始 | `תחילה`, `התחלה` | never `ראשית` (Gen 1:1) beside heaven and earth |
+| 谷, 谿 | `עמק`, `ערוץ` | |
+| 嬰兒, 赤子, 孩 | `תינוק`, `הרך הנולד`, the laugh of a child | |
+| 柔, 弱 / 剛, 強, 堅 | `רך`, `חלש` / `נוקשה`, `חזק`, `קשה` | 堅 as the Zhuangzi's "hard and white"; 難 "difficult" is `קשה` too |
+| 靜, 清 / 躁, 濁 | `שקט`, `צלול` / `חיפזון`, `עכור` | |
+| 常 | `קבוע`; before a verb `תמיד` | the silks' 恒 stands behind it |
+| 無 / 有 | `אין` / `יש`; as nouns `האין`, `היש` | the Hebrew pair is the Kabbalah's too: the note at 40.4 |
+| 無為, 無不為 | `בלי עשייה`, `אין דבר שאינו נעשה` | |
+| 無事, 無欲 | `בלי עסקים`, `בלי רצון` | 欲 the root רצה, never `תשוקה` (Gen 3:16) |
+| 自然 | `(מה ש)כך מעצמו` | as the Zhuangzi. Never `הטבע` |
+| 智, 慧 | `פיקחות`, `חריפות` | the text blames it and sets it apart from 知 (the root ידע); in the Zhuangzi the two are one graph |
+| 妙, 徼 | the root פלא, `קצוות` | 妙 as ZZ2 431; W: "the utmost of the minute" |
+| 恍, 惚 | `מעורפל`, `חמקמק` | |
+| 沖, 虛 / 盈 | `ריק` / `מלא` | |
+| 一 | `האחד` | |
+| 象, 狀 | `דמות`, `מראה` | 形 is `צורה` |
+| 爭 | the root אבק: `נאבק` | |
+| 利 / 用 | `מועיל`, `רווח` / `תועלת`, `שימוש` | |
+| 善 | the root טוב: `טוב`, `היטב`; 善人 `האיש הטוב` | |
+| 美 / 惡 | `יפה` / `מכוער`; 惡 else `רע`, `שנוא` | |
+| 貴 / 賤 | `נכבד`, `הוקיר` / `נחות` | |
+| 寵 / 辱, 榮 | `חיבה` / `בושה`, `כבוד` | |
+| 慈, 儉, 嗇 | `חמלה`, `הסתפקות במועט`, `חסכנות` | never `חסד`, `רחמים` |
+| 信 | the root אמן | |
+| 正 / 奇 | `ישר` / `משונה` | never `יושר` (義) |
+| 式 | `דגם` | |
+| 民, 百姓, 國, 侯王 | `העם`, `מאה המשפחות`, `מדינה`, `המושלים והמלכים` | |
+| 治 | `לסדר` | as the Zhuangzi |
+| 士, 大丈夫, 君子 | by its place `מלומד` / `לוחם`; `הגבר הגדול`; `האציל` | |
+| 芻狗, 橐籥 | `כלבי קש`, `מפוח` | |
+**Never:** §4, and `ראשית`, `בראשית`, `תשוקה`, `נסתר`, `אשרי`, `ענווה` as the text's own word (the Beatitudes and Num 12:3 stay out).
