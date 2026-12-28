@@ -280,6 +280,19 @@ Hymiskviða 22–24 is in the fifth-day dossier (`../מיתוסים-אוגרית
 | `תרים` | "you will lift" |
 | `גרם` | "he caused" |
 | `לשאול` | "to Sheol": write `לִשְׁאוֹל` |
+| `נעלים\|הנעלים` | "the shoes": `נַּעֲלִים` |
+| `השם` | God |
+| `להורג` | "to be executed": `לְהוֹרֵג` |
+| `מעושר` | "tithed" |
+| `מעצמה` | "a superpower" |
+| `מערבון` | "a western" |
+| `לקריצת עין` | "for an instant" |
+| `חתרנו` | "we rowed" |
+| `כל דעתן` | "every opinionated one" |
+| `חורשת־רגיעה` | "a recreation grove" |
+| `כידוני־מילה` | "spears of circumcision" |
+| `שמם` | "desolate": `שְׁמָם` |
+| `מחלת לב` | "heart disease" |
 
 ## 8. Formulas (folded Norse regex | Hebrew regex | where)
 | Id | Norse | Hebrew | Lines |

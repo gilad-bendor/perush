@@ -72,6 +72,8 @@ hesiod	הסיודוס/hesiod_tools.py verify --strict
 hesiod-self	הסיודוס/hesiod_tools.py selftest
 luwian	כתבי-כרכמיש-ושכנותיה/luwian_tools.py verify --strict
 luwian-self	כתבי-כרכמיש-ושכנותיה/luwian_tools.py selftest
+edda	האדה-השירית/edda_tools.py verify --strict
+edda-self	האדה-השירית/edda_tools.py selftest
 ugarit	מיתוסים-אוגריתיים/ugarit_tools.py verify --strict
 dossier	מיתוסים-אוגריתיים/3-תיק-היום-החמישי/dossier_tools.py verify --strict
 hittite	tools/hittite_tools.py verify --strict
