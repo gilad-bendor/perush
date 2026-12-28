@@ -190,8 +190,8 @@
 
 ### 3.14
 `nu ḪUR.SAG am-mu-na KUR {URU}tu-pa-zi-ia [ -n]a lu-ú-li-in`
-> ואת הר אַמּוּנָה, את ארץ תּוּפַּזִיָּה, […] את הבריכה
-- **פירוק:** `ḪUR.SAG` – ḪUR.SAG "mountain" ("הר"); `am-mu-na` – Ammuna (mountain) ("אמונה"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}tu-pa-zi-ia` – Tupazziya (name) ("תופזיה"); `lu-ú-li-in` – luli- "pond, spring", acc. ("הבריכה").
+> ואת הר אַמּוּנָה, את ארץ תּוּפַּזִיָּה, […] את האגם
+- **פירוק:** `ḪUR.SAG` – ḪUR.SAG "mountain" ("הר"); `am-mu-na` – Ammuna (mountain) ("אמונה"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}tu-pa-zi-ia` – Tupazziya (name) ("תופזיה"); `lu-ú-li-in` – luli- "pond, spring", acc. ("האגם").
 
 ### 3.15
 `wa-al-aḫ-ta na-an a-aš-ša-u-wa-az QA-DU [NAM.RA{ME]Š} GU₄{ḪI.A} UDU{ḪI.A}`
@@ -286,8 +286,8 @@
 
 ### 3.33
 `{LÚ}[KÚR-ma-za pí]d-da-a-i nu-za-kán ḪUR.[SAG-an] e-ep-zi`
-> [האויב] נס, ובהר הוא נאחז.
-- **פירוק:** `{LÚ}[KÚR-ma-za` – {LÚ}KÚR "enemy" ("האויב"); `pí]d-da-a-i` – piddai- "run, flee", pres. 3sg ("נס"); `ḪUR.[SAG-an]` – ḪUR.SAG "mountain" ("ובהר"); `e-ep-zi` – ēp(p)- "seize; begin" (with inf.), pres. 3sg ("נאחז").
+> [האויב] בורח, ובהר הוא נאחז.
+- **פירוק:** `{LÚ}[KÚR-ma-za` – {LÚ}KÚR "enemy" ("האויב"); `pí]d-da-a-i` – piddai- "run, flee", pres. 3sg ("בורח"); `ḪUR.[SAG-an]` – ḪUR.SAG "mountain" ("ובהר"); `e-ep-zi` – ēp(p)- "seize; begin" (with inf.), pres. 3sg ("נאחז").
 
 ### 3.34
 `[ ] IŠ-TU {GIŠ}GAG.Ú.TAG.[GA{ḪI.A]} wa-al-ḫe-er`
@@ -435,8 +435,8 @@
 
 ### 8.4
 `Ù KUR {URU}ka-aš-ši-ia GUL-an-ni-eš-ke-et nu A-BI A-BI-I[A]`
-> ואת ארץ גַּשִּׁיָּה היו תוקפים, – אבי אבי
-- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{URU}ka-aš-ši-ia` – Kaššiya (name) ("גשיה"); `GUL-an-ni-eš-ke-et` – GUL, walḫanniške- "attack repeatedly" ("תוקפים"); `A-BI` – ABU "father" + possessive (Akkadogram) ("אבי"); `A-BI-I[A]` – ABU "father" + possessive (Akkadogram) ("אבי").
+> ואת ארץ קַשִׁיָּה היו תוקפים, – אבי אבי
+- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{URU}ka-aš-ši-ia` – Kaššiya (name) ("קשיה"); `GUL-an-ni-eš-ke-et` – GUL, walḫanniške- "attack repeatedly" ("תוקפים"); `A-BI` – ABU "father" + possessive (Akkadogram) ("אבי"); `A-BI-I[A]` – ABU "father" + possessive (Akkadogram) ("אבי").
 
 ### 8.5
 `a-pé-e-da-aš wa-al-aḫ-ḫu-u-wa-an-zi i-ia-at-ta-at`
@@ -470,7 +470,7 @@
 
 ### 8.11
 `{[U]RU}ga-aš-ga-aš {GIŠ}TUKUL da-a-an nam-ma ša-ra-a da-a-aš`
-> קַשְׁקָה, נשק שוב, פעם שנייה, נטל:
+> קַשְׁקָה, נֶשֶׁק שוב, פעם שנייה, נטל:
 - **פירוק:** `{[U]RU}ga-aš-ga-aš` – Kaška (name) ("קשקה"); `{GIŠ}TUKUL` – {GIŠ}TUKUL "weapon, tool" ("נשק"); `da-a-an` – dān "a second time" ("פעם שנייה"); `nam-ma` – namma "then, moreover; again" ("שוב"); `da-a-aš` – dā- "take, begin", pret. 3sg ("נטל").
 
 ### 8.12
@@ -834,6 +834,7 @@
 `[ŠA LÚ{MEŠ} {UR]U}ga-aš-ga wa-al-li-ia-aš pé-e-da-an e-eš-ta`
 > הייתה מקום־השבח של אנשי קַשְׁקָה;
 - **פירוק:** `{UR]U}ga-aš-ga` – Kaška (name) ("קשקה"); `wa-al-li-ia-aš` – walliyatar / walliya- "praise, pride", gen. ("מקום־השבח"); `pé-e-da-an` – peda- "place" ("מקום־השבח"); `e-eš-ta` – eš- "be", pret. 3sg ("הייתה").
+- **הערת שוליים:** "מקום־השבח": המקום שהאויב משבח ומתפאר בו.
 
 ### 15.10
 `[ma-na-a]n ḫar-ni-ik-ta EGIR-an-na-at na-aḫ-šar-ri-ia-an-ta-at`
@@ -854,7 +855,6 @@
 `[ ] KU[R-T]I i-ia-at`
 > […] ארץ עשה (אותה).
 - **פירוק:** `KU[R-T]I` – KUR, utne "land" ("ארץ"); `i-ia-at` – iya- "do, make", pret. 3sg ("עשה").
-- **הערת שוליים:** "מקום־השבח": המקום שהאויב משבח ומתפאר בו.
 
 
 ## § 16 – שתי ערים נבנות; האויב משתבח
@@ -963,7 +963,7 @@
 
 ### 18.3
 `EGIR-pa pa-a-an e-eš-ta nu-uš-ma-ša-at-kán an-da e-ep-per`
-> הלכו בחזרה, – אותם הם תפסו:
+> הלכו בחזרה, – אותם תפסו (אנשי קַשְׁקָה):
 - **פירוק:** `EGIR-pa` – āppa "back, again" ("בחזרה"); `pa-a-an` – pai- "go", part. ("הלכו"); `e-ep-per` – ēp(p)- "take, seize" ("תפסו").
 
 
@@ -1246,6 +1246,7 @@
 `KUR {URU}ki-in-za-ia-az ku-it A-BU-IA tar-uḫ-ḫa-an ḫar-ta`
 > ומאחר שעל ארץ קִינְזָה גָּבַר אבי,
 - **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{URU}ki-in-za-ia-az` – Kenza (name) ("קינזה"); `ku-it` – kui- "who, which"; kuit "because" ("ומאחר שעל"); `A-BU-IA` – ABU "father" + possessive (Akkadogram) ("אבי"); `tar-uḫ-ḫa-an` – tarḫ- "overcome", part. (with ḫark-) ("גבר"); `ḫar-ta` – ḫar(k)- "have", auxiliary with the participle ("(גבר)").
+- **הערת שוליים:** קִינְזָה: קָדֵשׁ שעל נהר האורונטס.
 
 ### 25.2
 `nu ŠA KUR {URU}mi-iz-ri ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} ú-ez-zi`
@@ -1256,7 +1257,6 @@
 `nu KUR {URU}ki-in-za GUL-aḫ-ta nu A-NA A-BI-IA me-mi-an ú-te-er`
 > ותקפו את ארץ קִינְזָה. ואל אבי דבר הביאו:
 - **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{URU}ki-in-za` – Kenza (name) ("קינזה"); `GUL-aḫ-ta` – GUL, walḫ- "strike, attack" ("ותקפו"); `A-BI-IA` – ABU "father" + possessive (Akkadogram) ("אבי"); `me-mi-an` – memiya- "word, speech, matter" ("דבר"); `ú-te-er` – uda- "bring", pret. 3pl ("הביאו").
-- **הערת שוליים:** קִינְזָה: קָדֵשׁ שעל נהר האורונטס.
 
 ### 25.4
 `ÉRIN{MEŠ}-wa-kán ANŠE.KUR.RA{MEŠ} ku-iš I-NA {URU}mur-mu-ri-ga še-er`
@@ -1306,7 +1306,7 @@
 
 ### 25.13
 `[ {LÚ}KÚR z]a-aḫ-ḫi-ia me-na-aḫ-ḫa-an-da ú-ez-zi`
-> [האויב] מולם אל הקרב בא,
+> [האויב], מולם אל הקרב הוא בא,
 - **פירוק:** `{LÚ}KÚR` – {LÚ}KÚR "enemy" ("האויב"); `z]a-aḫ-ḫi-ia` – zaḫḫai- "battle" ("הקרב"); `me-na-aḫ-ḫa-an-da` – menaḫḫanda "opposite, towards" ("מולם"); `ú-ez-zi` – uwa- "come", pres. 3sg ("בא").
 
 ### 25.14
@@ -1326,8 +1326,8 @@
 
 ### 25.17
 `[ pìd-da-a-u-an-z]i pa-iz-zi`
-> [לנוס] הולך.
-- **פירוק:** `pìd-da-a-u-an-z]i` – piddai- "run, flee", inf. ("לנוס"); `pa-iz-zi` – pai- "go", pres. 3sg ("הולך").
+> [לברוח] הולך.
+- **פירוק:** `pìd-da-a-u-an-z]i` – piddai- "run, flee", inf. ("לברוח"); `pa-iz-zi` – pai- "go", pres. 3sg ("הולך").
 
 ### 25.18
 `[ ḪUR.S]AG{MEŠ} ŠA KUR {URU}te-ga-ra-ma`
@@ -1346,8 +1346,8 @@
 
 ### 25.21
 `[ ] IŠ-TU URU-LIM kat-ta-an ⸢ar-ḫa⸣ píd-da-a-iz-zi`
-> […] מן העיר מטה הלאה הוא נס.
-- **פירוק:** `URU-LIM` – URU, ḫappira- "city" ("העיר"); `kat-ta-an` – kattan "beside, below, with" ("מטה"); `píd-da-a-iz-zi` – piddai- "run, flee", pres. 3sg ("נס").
+> […] מן העיר מטה הלאה הוא בורח.
+- **פירוק:** `URU-LIM` – URU, ḫappira- "city" ("העיר"); `kat-ta-an` – kattan "beside, below, with" ("מטה"); `píd-da-a-iz-zi` – piddai- "run, flee", pres. 3sg ("בורח").
 
 ### 25.22
 `[ma-a]ḫ-ḫa-an-ma-kán A-BU-IA KUR-e kat-ta-an-ta`
@@ -1452,7 +1452,7 @@
 
 ### 26.15
 `nu-wa-ra-an-za-kán {LÚ}MU-TI-IA i-ia-mi te-ek-ri-[w]a na-aḫ-mi`
-> ולעשות אותו אִישִׁי! *מחרפה* אני יראה."
+> ולעשות אותו אִישִׁי! *מחרפה* אני יְרֵאָה."
 - **פירוק:** `{LÚ}MU-TI-IA` – {LÚ}MUTU "husband" + possessive (Akkadogram) ("אישי"); `i-ia-mi` – iya- "make", pres. 1sg ("ולעשות"); `te-ek-ri-[w]a` – tekri- (uncertain: "disgrace, blemish"?) ("מחרפה"); `na-aḫ-mi` – naḫ(ḫ)- "fear", pres. 1sg ("יראה").
 
 ### 26.16
@@ -1518,7 +1518,7 @@
 
 ### 27.2
 `⸢EGIR⸣-az-ma-za A-BU-IA {URU}kar-ga-mi-iš-ša-an URU-an tar-uḫ-ta`
-> מאחור, אבי גָּבַר על כַּרְכְּמִישׁ, העיר.
+> (בינתיים), מאחור, אבי גָּבַר על כַּרְכְּמִישׁ, העיר.
 - **פירוק:** `⸢EGIR⸣-az-ma-za` – EGIR-az, āppaz "from behind" ("מאחור"); `A-BU-IA` – ABU "father" + possessive (Akkadogram) ("אבי"); `{URU}kar-ga-mi-iš-ša-an` – Karkamiš (name) ("כרכמיש"); `URU-an` – URU, ḫappira- "city" ("העיר"); `tar-uḫ-ta` – tarḫ- "overcome, prevail over" ("גבר").
 
 ### 27.3
@@ -1716,12 +1716,12 @@
 
 ### 29.13
 `ku-wa-pí DUMU-IA e-eš-ta am-mu-uk-ma-an-wa am-me-el`
-> היה אי־שם בן, – (האם) אני, את שלי,
+> היה אי־שם בן, – (האם) אני, את (ההשפלה) שלי,
 - **פירוק:** `ku-wa-pí` – kuwapi "anywhere" ("אי־שם"); `DUMU-IA` – DUMU "son" + "my" ("בן"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `am-mu-uk-ma-an-wa` – ammuk "I" + man, irrealis ("אני"); `am-me-el` – ammel "my" ("שלי").
 
 ### 29.14
 `[R]A-⸢MA⸣-NI-IA am-me-el-⸢la KUR-e-aš te!-ep!⸣-nu-⸢mar⸣`
-> של עצמי, ושל ארצי שלי, ההשפלה,
+> של עצמי, ושל ארצי שלי, את ההשפלה,
 - **פירוק:** `[R]A-⸢MA⸣-NI-IA` – RAMĀNU "self" (Akkadogram) + "my" ("של עצמי"); `am-me-el-⸢la` – ammel "my" + -a ("שלי"); `KUR-e-aš` – KUR, utne "land", gen. ("ארצי"); `te!-ep!⸣-nu-⸢mar⸣` – tepnumar "humiliation" ("ההשפלה").
 
 ### 29.15
@@ -1849,8 +1849,8 @@
 
 ### 30.11
 `[nu-wa-ra?-a]š-za {LÚ}šu-ul-li-iš *ku-wa-pí-ik-ki ki-ša-ri*`
-> והוא יהיה בן־ערובה אי־פעם,
-- **פירוק:** `{LÚ}šu-ul-li-iš` – {LÚ}šulli- "hostage" ("בן־ערובה"); `*ku-wa-pí-ik-ki` – kuwapikki "ever, anywhere" ("אי־פעם"); `ki-ša-ri*` – kiš- "become", pres. 3sg ("יהיה").
+> והוא יהיה בן־ערובה בזמן מן הזמנים,
+- **פירוק:** `{LÚ}šu-ul-li-iš` – {LÚ}šulli- "hostage" ("בן־ערובה"); `*ku-wa-pí-ik-ki` – kuwapikki "ever, anywhere" ("בזמן מן הזמנים"); `ki-ša-ri*` – kiš- "become", pres. 3sg ("יהיה").
 
 ### 30.12
 `[LUGAL-u]n-ma-wa-ra-an-za-an Ú-UL i-ia-at-te-ni`
@@ -1889,7 +1889,7 @@
 
 ### 30.19
 `[DU]MU-aš-ma-wa-aš-ši NU.GÁL DAM BE-LÍ-NI-ma-wa-an-na-aš`
-> ובן לו אין; ואשת אדוננו – לנו
+> ובן לו אין; ואשת אדוננו – (היא) לנו
 - **פירוק:** `[DU]MU-aš-ma-wa-aš-ši` – DUMU "son" ("ובן"); `NU.GÁL` – NU.GÁL "there is not" ("אין"); `DAM` – DAM "wife" ("ואשת"); `BE-LÍ-NI-ma-wa-an-na-aš` – BĒLU "lord" + "our" (Akkadogram) ("אדוננו").
 
 ### 30.20
@@ -1927,6 +1927,7 @@
 `nam-ma IṢ-BAT nu A-BU-IA iš-ḫi-ú-la-aš nam-ma TUP-PÍ`
 > שוב התחיל (לטפל). ועוד: את לוח החובה אבי
 - **פירוק:** `nam-ma` – namma "then, moreover; again" ("שוב"); `IṢ-BAT` – IṢBAT "he seized; began" (Akkadogram, ēp(p)-) ("התחיל"); `A-BU-IA` – ABU "father" + possessive (Akkadogram) ("אבי"); `iš-ḫi-ú-la-aš` – išḫiul "obligation, treaty", gen. ("החובה"); `nam-ma` – namma "then, moreover; again" ("ועוד"); `TUP-PÍ` – TUPPU, tuppi "tablet" ("לוח").
+- **הערת שוליים:** "החובה" (*išḫiul*): מה שאדם או ארץ קשורים בו; כאן ההסכם הישן בין חַתִּי ומִצְרַיִם. הוא נזכר גם בתפילות המגפה של מוּרְשִׁילִי.
 
 ### 30.27
 `ú-e-ek-ta an-na-az ma-aḫ-ḫa-an LÚ {URU}ku-ru-uš-ta-ma`
@@ -1956,7 +1957,7 @@
 
 ### 30.32
 `[ma]-aḫ-ḫa-an iš-tar-ni-šum-mi a-aš-ši-ia-an-te-eš`
-> כיצד הן בינינו אוהבות.
+> כיצד הן בינינו אוהבות (זו את זו).
 - **פירוק:** `[ma]-aḫ-ḫa-an` – māḫḫan "when; as, how" ("כיצד"); `iš-tar-ni-šum-mi` – ištarni-šummi "between us, mutually" ("בינינו"); `a-aš-ši-ia-an-te-eš` – āššiyant- "loving, dear" ("אוהבות").
 
 ### 30.33
@@ -1976,7 +1977,7 @@
 
 ### 30.36
 `[{UR]U}mi-iz-ra-aš-ša iš-tar-ni-šum-mi a-aš-ši-ia-an-te-eš`
-> ומִצְרַיִם בינינו אוהבות
+> ומִצְרַיִם בינינו אוהבות (זו את זו)
 - **פירוק:** `[{UR]U}mi-iz-ra-aš-ša` – Mizri (name) ("ומצרים"); `iš-tar-ni-šum-mi` – ištarni-šummi "between us, mutually" ("בינינו"); `a-aš-ši-ia-an-te-eš` – āššiyant- "loving, dear" ("אוהבות").
 
 ### 30.37
@@ -1991,11 +1992,10 @@
 
 ### 30.39
 `[uk-t]u-u-ri nam-ma iš-tar-ni-šum-mi a-aš-ši-i[a-an-te-eš`
-> תמיד עוד, בינינו אוהבות (יהיו)!"
+> תמיד עוד, בינינו אוהבות (זו את זו יהיו)!"
 - **פירוק:** `[uk-t]u-u-ri` – uktūri- "constant, forever" ("תמיד"); `nam-ma` – namma "then, moreover; again" ("עוד"); `iš-tar-ni-šum-mi` – ištarni-šummi "between us, mutually" ("בינינו"); `a-aš-ši-i[a-an-te-eš` – āššiyant- "loving, dear" ("אוהבות").
 - **הקבלה:** [equivalent] `בְּרִית בֵּינִי וּבֵינֶךָ בֵּין אָבִי וּבֵין אָבִיךָ` (מלכים א טו:יט) – מלך נשען על קשר ישן בין אבות. [equivalent] `וַיִּקַּח סֵפֶר הַבְּרִית וַיִּקְרָא בְּאָזְנֵי הָעָם` (שמות כד:ז) – קוראים את הלוח בקול לפני הצדדים.
 - **הקבלה:** [equivalent] `וּפְלִשְׁתִּיִּים מִכַּפְתּוֹר וַאֲרָם מִקִּיר` (עמוס ט:ז) – האל הוא שלוקח קבוצת אנשים מארץ אל ארץ; כאן המעבר הזה הוא מקור החובה בין שתי הארצות.
-- **הערת שוליים:** "החובה" (*išḫiul*): מה שאדם או ארץ קשורים בו; כאן ההסכם הישן בין חַתִּי ומִצְרַיִם. הוא נזכר גם בתפילות המגפה של מוּרְשִׁילִי.
 
 
 ## § 31 – סוף הלוח השביעי

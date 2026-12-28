@@ -76,12 +76,12 @@
 
 ### 13
 `nu ariyanun`
-> ושאלתי באות,
+> ושאלתי בְּאוֹת,
 - **פירוק:** `ariyanun` – ariya- "ask an oracle", pret. 1sg ("ושאלתי באות").
 
 ### 14
 `nu {d}U {URU}manuzziya SIxSÁ-at`
-> ונקבע באות אֵל הַסְּעָרָה של מַנוּזִּיָּה.
+> ונקבע בְּאוֹת אֵל הַסְּעָרָה של מַנוּזִּיָּה.
 - **פירוק:** `{d}U` – U (divine name) ("אל הסערה"); `{URU}manuzziya` – manuzziya (name) ("מנוזיה"); `SIxSÁ-at` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3sg ("ונקבע").
 
 ### 15
@@ -93,7 +93,7 @@
 `nu=šši GU4 pūḫugariš piyauanzi IZI-it waḫnumanzi MUŠEN{ḪI.A} waḫnummanzi SIxSÁ-at`
 > ונקבע באות לתת לו שׁוֹר־פּוּחוּגַרִי, להניף באש, להניף ציפורים.
 - **פירוק:** `GU4` – GU₄ "ox; cattle" ("שור־פוחוגרי"); `pūḫugariš` – pūḫugari- (a Hurrian ritual term), of an ox ("פוחוגרי"); `piyauanzi` – pai- "give", inf. ("לתת"); `IZI-it` – IZI, paḫḫur "fire", instr. ("באש"); `waḫnumanzi` – waḫnu- "turn, wave", inf. ("להניף"); `MUŠEN{ḪI.A}` – MUŠEN "bird" ("ציפורים"); `waḫnummanzi` – waḫnu- "turn, wave", inf. ("להניף"); `SIxSÁ-at` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3sg ("ונקבע").
-- **הערת שוליים:** פּוּחוּגַרִי: שמו של השור בטקס, מלה זרה (חורית). לפי מה שנעשה בו, הוא נשלח במקום המלך; המילונים מפרשים "תחליף".
+- **הערת שוליים:** פּוּחוּגַרִי: שמו של השור בטקס, מלה זרה (חורית). המלך שם עליו את ידו, והוא נשלח אל בית הָאֵל; המילונים מפרשים "תחליף".
 - **תרגומים:** HPM: "mit Feuer zu umschwenken und mit Vögeln zu umschwenken"; בחתית האש היא הכלי (`IZI-it`), ול"ציפורים" אין סיומת כזאת.
 
 ### 17
@@ -151,8 +151,8 @@
 
 ### 27
 `nu=kan ANA GU4 pūḫugari ŠU-an QĀTAMMA da-iš`
-> שָׂם (את) היד על שור־הפוחוגרי כמו כן.
-- **פירוק:** `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `ŠU-an` – ŠU, keššar- "hand" ("היד"); `QĀTAMMA` – QĀTAMMA "likewise" (Akkadogram, apeniššan) ("כמו כן"); `da-iš` – dai- "put, lay", pret. 3sg ("שם").
+> כך גם שָׂם (את) היד על שור־הפוחוגרי.
+- **פירוק:** `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `ŠU-an` – ŠU, keššar- "hand" ("היד"); `QĀTAMMA` – QĀTAMMA "likewise" (Akkadogram, apeniššan) ("כך גם"); `da-iš` – dai- "put, lay", pret. 3sg ("שם").
 
 ### 28
 `maḫḫan=ma=kan GU4 pūḫugarin parā nāer`
@@ -168,13 +168,13 @@
 
 ### 30
 `kuitman=ma GU4 pūḫugarin INA {URU}kummanni arnu[ir ]`
-> ובעוד הביאו את שור־הפוחוגרי אל קוּמַנִּי […],
-- **פירוק:** `kuitman=ma` – kuitman "while" ("ובעוד"); `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugarin` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `{URU}kummanni` – kummanni (name) ("קומני"); `arnu[ir` – arnu- "bring, transport", pret. 3pl ("הביאו").
+> ובעת שהביאו את שור־הפוחוגרי אל קוּמַנִּי […],
+- **פירוק:** `kuitman=ma` – kuitman "while" ("ובעת"); `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugarin` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `{URU}kummanni` – kummanni (name) ("קומני"); `arnu[ir` – arnu- "bring, transport", pret. 3pl ("הביאו").
 
 ### 31
 `[ kui]tmann=a=an pīe[r ]`
-> […] ובעוד נתנו אותו […],
-- **פירוק:** `kui]tmann=a=an` – kuitman "while" ("ובעוד"); `pīe[r` – pai- "give", pret. 3pl ("נתנו").
+> […] ובעת שנתנו אותו […],
+- **פירוק:** `kui]tmann=a=an` – kuitman "while" ("ובעת"); `pīe[r` – pai- "give", pret. 3pl ("נתנו").
 
 ### 32
 `[n=aš] ištantait kuit`
@@ -413,8 +413,8 @@
 
 ### 75
 `nu tamain GU4 pūḫugarin apezza unuwašḫaz unu[wandan n]annanzi`
-> שור־פוחוגרי אחר, מקושט בתכשיט ההוא, נוהגים,
-- **פירוק:** `tamain` – tamai- "other" ("אחר"); `GU4` – GU₄ "ox; cattle" ("שור־פוחוגרי"); `pūḫugarin` – pūḫugari- (a Hurrian ritual term), of an ox ("פוחוגרי"); `apezza` – apa- "that", abl. ("ההוא"); `unuwašḫaz` – unuwašḫa- "ornament" ("בתכשיט"); `unu[wandan` – unuwant- "adorned", acc. ("מקושט"); `n]annanzi` – nanna- "drive", pres. 3pl ("נוהגים").
+> שור־פוחוגרי אחר, מקושט בתכשיט ההוא, מוליכים,
+- **פירוק:** `tamain` – tamai- "other" ("אחר"); `GU4` – GU₄ "ox; cattle" ("שור־פוחוגרי"); `pūḫugarin` – pūḫugari- (a Hurrian ritual term), of an ox ("פוחוגרי"); `apezza` – apa- "that", abl. ("ההוא"); `unuwašḫaz` – unuwašḫa- "ornament" ("בתכשיט"); `unu[wandan` – unuwant- "adorned", acc. ("מקושט"); `n]annanzi` – nanna- "drive", pres. 3pl ("מוליכים").
 
 ### 76
 `nu apūš (Text A: tamauš) unašḫuš [ … ap]edani ITTI GU4 pūḫugari warnuwanzi`
