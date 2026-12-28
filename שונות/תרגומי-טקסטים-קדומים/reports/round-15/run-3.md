@@ -31,7 +31,7 @@ Plan row ZH8: the new corpus `חכמי-סין-העתיקה/`, project `1-הפר�
 | R2: ZZ7 | 193, blind first | 51 (26 %) | 37 / 2 / 15 |
 | R3: ZZ5 | 307, blind first | 82 (27 %) | 67 / 7 / 15 |
 | R3: ZZ6 | 536, blind first | 147 (27 %) | 119 / 2 / 29 |
-| Coordinator, after each reviewer | the reviewers' rulings in the other chapters | 31 | – |
+| Coordinator, after each reviewer | the reviewers' rulings in the other chapters | 30 | – |
 | Last reader, the Hebrew alone | 2,467 | 52 | 15 new footnotes, 5 changed, 5 sentences of prose |
 | Coordinator, after the last reader | one word (功) | 5 | – |
 
