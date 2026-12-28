@@ -157,11 +157,12 @@ Bound by §1–§4. Sources: W = Wang Bi (3rd c.), H = Heshang Gong, F = Fu Yi's
 | 谷, 谿 | `עמק`, `ערוץ` | |
 | 嬰兒, 赤子, 孩 | `תינוק`, `הרך הנולד`, the laugh of a child | |
 | 柔, 弱 / 剛, 強, 堅 | `רך`, `חלש` / `נוקשה`, `חזק`, `קשה` | 堅 as the Zhuangzi's "hard and white"; 難 "difficult" is `קשה` too |
+| 昧 | `חשוך` | `אפל` is 玄's |
 | 靜, 清 / 躁, 濁 | `שקט`, `צלול` / `חיפזון`, `עכור` | |
 | 常 | `קבוע`; before a verb `תמיד` | the silks' 恒 stands behind it |
 | 無 / 有 | `אין` / `יש`; as nouns `האין`, `היש` | the Hebrew pair is the Kabbalah's too: the note at 40.4 |
 | 無為, 無不為 | `בלי עשייה`, `אין דבר שאינו נעשה` | |
-| 無事, 無欲 | `בלי עסקים`, `בלי רצון` | 欲 the root רצה, never `תשוקה` (Gen 3:16) |
+| 無事, 無欲 | `בלי עסקים`, `בלי רצונות` (the singular is heard "unwillingly") | 欲 the root רצה, never `תשוקה` (Gen 3:16) |
 | 自然 | `(מה ש)כך מעצמו` | as the Zhuangzi. Never `הטבע` |
 | 智, 慧 | `פיקחות`, `חריפות` | the text blames it and sets it apart from 知 (the root ידע); in the Zhuangzi the two are one graph |
 | 妙, 徼 | the root פלא, `קצוות` | 妙 as ZZ2 431; W: "the utmost of the minute" |
@@ -177,6 +178,16 @@ Bound by §1–§4. Sources: W = Wang Bi (3rd c.), H = Heshang Gong, F = Fu Yi's
 | 寵 / 辱, 榮 | `חיבה` / `בושה`, `כבוד` | |
 | 慈, 儉, 嗇 | `חמלה`, `הסתפקות במועט`, `חסכנות` | never `חסד`, `רחמים` |
 | 信 | the root אמן | |
+| 曰 "is called" | `נקרא` | not `שמו` (heard "his name", "they put") |
+| 功成 | `ההישג נשלם` | |
+| 貨, 盜賊 | `רכוש`, `גנבים ושודדים` | |
+| 福 / 禍 | `אושר` / `אסון` | |
+| 益 / 損 | the root יסף, `תועלת` / the root גרע | |
+| 長 | `מאריך ימים`, where Heshang Gong has "lasts long" | |
+| 玄同, 奧 | `האיחוד האפל`, `החדר הפנימי` | |
+| 利器 | `כלים חדים` | not `מועילים`: a commentator's gloss |
+| 上士, 下士 | `המלומד העליון`, `המלומד התחתון` | `הגבוה` is heard "tall" |
+| 知 (28) | `להכיר` | `לדעת את הזכר` is heard otherwise |
 | 正 / 奇 | `ישר` / `משונה` | never `יושר` (義) |
 | 式 | `דגם` | |
 | 民, 百姓, 國, 侯王 | `העם`, `מאה המשפחות`, `מדינה`, `המושלים והמלכים` | |
