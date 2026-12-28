@@ -8,7 +8,7 @@ Old Persian base, tables and checks in their place.
     persian_tools.py brief KEY [FROM [TO]] [--blind]   per unit: the text; its words (lemma, gloss, parse); --blind: no Hebrew at all
     persian_tools.py compile KEY DRAFT           a draft (`## heading @§`, `### label`, `> Hebrew`, bullets) -> entries of
                                                  annotated-KEY.rtl.md; a unit left out is copied from an identical one
-    persian_tools.py rank3 KEY §                 the modern English (Livius) and Tolman's of a § : refused until the § is compiled
+    persian_tools.py rank3 KEY §                 the modern English (Livius) of a § : refused until the § is compiled
     persian_tools.py verify [KEY...] [--strict]  the checks of hesiod_tools.py, and: brackets, the stems of hebrew.tsv, misheard words
     persian_tools.py build [KEY...]              translation-KEY.rtl.md and each project's translation.rtl.md
     persian_tools.py control                     base.tsv against TITUS, word by word (needs ../sources/TITUS/apers/)
@@ -33,10 +33,10 @@ LOCAL = os.path.join(SRC, "TITUS", "apers", "units-local.tsv")
 sys.path[:0] = [os.path.join(ROOT, "הסיודוס"), os.path.join(ROOT, "tools")]
 import hesiod_tools as H  # noqa: E402
 
-P1, P2, P3, P4 = "1-כתובת-ביסותון", "2-כתובות-דריווש", "3-כתובות-אחשורוש", "4-המלכים-האחרונים"
+P1, P2, P3, P4 = "1-כתובת-ביסותון", "2-כתובות-דריוש", "3-כתובות-אחשורוש", "4-המלכים-האחרונים"
 # KEY: (project, Hebrew title, siglum, the page of Livius)
 TEXTS = {
-    "DB": (P1, "כתובת דריווש בביסותון", "DB", "behistun-persian-text"),
+    "DB": (P1, "כתובת דריוש בביסותון", "DB", "behistun-persian-text"),
     "DC": (P1, "הכתובות הקטנות שליד הדמויות בביסותון", "DBb–k", "behistun-persian-text"),
     "NA": (P2, "נקש־י־רוסתם, על הקבר (DNa)", "DNa", "dna"),
     "NB": (P2, "נקש־י־רוסתם, ליד הפתח (DNb)", "DNb", "dnb"),
@@ -47,14 +47,14 @@ TEXTS = {
     "PH": (P2, "לוחות הזהב והכסף (DPh)", "DPh", "dph"),
     "SE": (P2, "שושן (DSe)", "DSe", "dse"),
     "SF": (P2, "שושן, בניין הארמון (DSf)", "DSf", "dsf"),
-    "SA": (P2, "פסל דריווש (DSab)", "DSab", "dsab"),
+    "SA": (P2, "פסל דריוש (DSab)", "DSab", "dsab"),
     "ZC": (P2, "אסטלת התעלה (DZc)", "DZc", "dzc"),
     "XA": (P3, "שער כל הארצות (XPa)", "XPa", "xpa"),
     "XF": (P3, "אחשורוש ואחיו (XPf)", "XPf", "xpf"),
     "XH": (P3, "כתובת הדיווים (XPh)", "XPh", "xph"),
     "XL": (P3, "מידותיו של המלך (XPl)", "XPl", "xpl"),
     "XV": (P3, "ואן (XV)", "XV", "xv"),
-    "DH": (P4, "דריווש השני, אחמתא (D²Ha)", "D2Ha", "d2ha"),
+    "DH": (P4, "דריוש השני, אחמתא (D²Ha)", "D2Ha", "d2ha"),
     "AS": (P4, "ארתחששתא השני, שושן (A²Sa)", "A2Sa", "a2sa"),
 }
 
@@ -341,15 +341,28 @@ def rank3(key, sec):
     a = H.read_annotated(key)
     if not a or not any(x.split(".")[0] == sec for x in a[1]):
         sys.exit(f"{key} § {sec} is not compiled yet: your own line first")
-    p = os.path.join(SRC, "Livius", "old-persian", TEXTS[key][3] + ".html")
-    if not os.path.exists(p):
-        return print(f"no page {p}")
-    t = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", "", re.sub(r"</(p|tr|td|li|h\d)>", "\n", open(p, encoding="utf-8").read()))))
-    t = re.sub(r"[ \t]+", " ", t)
-    if key == "DB":
-        ps = [x for x in t.split("\n") if re.match(rf"\s*\[?\s*(?:\[?\d\.\d+[^\]]*\]\s*)?§?\s*{sec}\s*\]", x) or f"[{sec}]" in x or f"§{sec} " in x or f"§{sec}]" in x]
-        t = "\n".join(ps) or t[:400]
-    print("LIVIUS\n" + re.sub(r"\n\s*\n+", "\n", t)[:6000])
+    d = os.path.join(SRC, "Livius", "old-persian")
+
+    def page(f):
+        s = re.sub(r"(?s)<(script|style|nav|header|footer).*?</\1>", "", open(os.path.join(d, f), encoding="utf-8").read())
+        s = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"</(p|tr|td|li|h\d|div)>|<br */?>", "\n", s)))
+        return re.sub(r"\s*\n\s*", "\n", re.sub(r"[ \t\xa0]+", " ", s))
+    if key == "DB":  # one page for some nine lines of the rock: "Column i, lines 1-8"
+        r = [x for x in rows(key) if x["label"].split(".")[0] == sec]
+        c, n, files = r[0]["line"].split()[0].lower(), [int(x) for q in (r[0], r[-1]) for x in re.findall(r"\d+", q["line"])], []
+        for f in sorted(x for x in os.listdir(d) if x.startswith("db-")):
+            m = re.search(r"Column (\w+),? lines? (\d+)\s*[-–]\s*(\d+)", page(f), re.I)
+            if m and m.group(1).lower() == c and int(m.group(2)) <= n[-1] and int(m.group(3)) >= n[0]:
+                files.append(f)
+    else:
+        files = [TEXTS[key][3] + ".html"]
+    for f in files:
+        if not os.path.exists(os.path.join(d, f)):
+            print(f"no page {f}")
+            continue
+        x = page(f)
+        i = x.find("Column ")
+        print(f"--- Livius {f}\n" + x[max(0, i):][:5000])
 
 
 def control():
