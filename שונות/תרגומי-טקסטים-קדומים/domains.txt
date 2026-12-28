@@ -89,6 +89,8 @@ chs.harvard.edu
 heimskringla.no
 www.germanic-lexicon-project.org
 www.septentrionalia.net
+# Menota: annotated Old Norse texts (Völuspá in the Codex Regius).
+clarino.uib.no
 # The Pacific: Te Aka (Māori), Pukui–Elbert (Hawaiian; a Cloudflare wall on 2026-11-02), Gutenberg (Fornander, Emerson).
 maoridictionary.co.nz
 www.wehewehe.org
