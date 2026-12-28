@@ -511,6 +511,10 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `\{d\}kubaba` | `קוּבַּבָּה` |  | DS |
 | `šar+ikušuḫ` | `שַׁרִּי־קוּשׁוּחַ` |  | DS ({m}LUGAL-{D}30-uḫ) |
 | `kizzuwatn` | `קִיזּוּוַתְנָה` |  | TY 33, TW 6 |
+| `\{ḫur\.sag\}tuḫpil\|\{uru\}tuḫpil` | `תּוּחְפִּילִישָׁה` |  | DS (one more spelling) |
+| `\bkuntian` | `קוּנְטִיָה` |  | DS 17, a mountain |
+| `\bšarian\b` | `שָׁרִיָּה` |  | DS 17, a river |
+| `\{uru\}ḫauri` | `חַאוּרִי` |  | DS 13, the name's end lost |
 
 ## H3. Reserved: never in these lines (machine-read)
 | Hebrew (regex on the unvocalized, bracket-free line) | Licence | Why |
@@ -527,7 +531,7 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כבשתי\|כבשו\|כבשנו\|כובש\|כיבוש\|לכבוש\|נכבש\|נכבשה\|יכבוש\|כבושה\|כבושות)(?![א-ת])` | NEVER | Gen 1:28, 2 Sam 8:11 (*tarḫ-* = `גבר על`); `כבש` alone is the sheep |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:כפיר\|כפירים\|לביא\|לביאה\|גור אריה)(?![א-ת])` | NEVER | Gen 49:9; only `אריה` for UR.MAḪ |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהכ]?(?:ספר\|ספרים)(?![א-ת])` | NEVER | Deut 17:18; 1 Kgs 14:19 (a tablet = `לוח`) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שר\|שרים\|שרי)(?![א-ת])` | NEVER | 2 Sam 19:14 (GAL `ראש`, UGULA `ממונה`, EN `אדון`) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שר\|שרים\|שרי)(?![א-ת־])` | NEVER | 2 Sam 19:14 (GAL `ראש`, UGULA `ממונה`, EN `אדון`) |
 | `(?<![א-ת])(?:שכב\|וישכב\|שכבו) עם אבותי` | NEVER | 1 Kgs 2:10 (*DINGIR-LIM-iš kiš-* = `נעשה אל`) |
 | `(?<![א-ת])(?:נאסף\|ויאסף) אל (?:עמיו\|אבותיו)\|דרך כל הארץ` | NEVER | Gen 49:33; 1 Kgs 2:2 |
 | `(?<![א-ת])ו?(?:מלך\|ימלוך\|וימלוך\|ישב\|נעשה מלך) (?:\S+ )?תחת(?:יו\|י\|יך\|ם)?(?![א-ת])` | NEVER | 1 Kgs 11:43 `וַיִּמְלֹךְ … תַּחְתָּיו` |
@@ -562,7 +566,7 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | F67 | `šu-i (?:d[aā]iš\|tēḫḫ\|teḫḫ)` | `שמ?\S* .*ביד\|ביד\S* שמ?` | ŠU-*i dai-* "put into the hand" = `שָׂם ביד` [keys: AH] |
 | F68 | `sag\.du-?(?:na)?-?az\S* (?:\S+ )?šarni` | `בראשו (?:\S+ )?יפצה` | SAG.DU-*az šarnikdu* = `בראשו יפצה` [keys: TP] |
 | F70 | `dingir-lim-iš ki-?ša\|dingir-lim-iš ki-ša` | `נעשה אל(?![א-ת])` | "became a god" = `נעשה אֵל` (a king's death) |
-| F90 | `p[ei]ran ḫu(?:wa)?[iy]?er` | `(?<![א-ת])רצו לפני` | *peran ḫuwai-* of the gods before the king = `רצו לפניי` [keys: TY,DS] |
+| F90 | `p[ei]ran ḫu(?:wa)?[iy]?er` | `(?<![א-ת])רצו(?![א-ת])` | *peran ḫuwai-* of the gods before the king = `רצו לפניי` (TY), `ולפני אבי רצו הָאֵלִים` (DS) [keys: TY,DS] |
 | F91 | `(?<!\S)(?:tar)uḫ+un` | `(?<![א-ת])ו?ג?גברתי` | *tarḫḫun* = `גָּבַרְתִּי (על)` [keys: TY] |
 | F92 | `kappuwauwar` | `מספר` | "there was no counting" = `מספר לא היה להם` [keys: TY,DS] |
 | F93 | `nir\.gal (?:en\|bel)-?i?a` | `אל הסערה האדיר אדוני` | the war gods' line [keys: TY] |
