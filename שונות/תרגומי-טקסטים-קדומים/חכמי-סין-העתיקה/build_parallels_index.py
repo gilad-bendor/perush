@@ -10,6 +10,7 @@ spec = importlib.util.spec_from_file_location("b", HERE.parent / "סין-של-ת
 b = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(b)
 F = "1-הפרקים-הפנימיים-של-גואנג-דזה"
-b.PROJECTS = [(f"ZZ{i}", str(HERE / F), [f"annotated-ZZ{i}.rtl.md"]) for i in range(1, 8)]
+b.PROJECTS = [(f"ZZ{i}", str(HERE / F), [f"annotated-ZZ{i}.rtl.md"]) for i in range(1, 8)] + [
+    (k, str(HERE / d), [f"annotated-{k}.rtl.md"]) for d, ks in (("2-ספר-הדרך-והמעלה", ("DJ1", "DJ2")), ("3-טאן-גונג", ("TG1", "TG2"))) for k in ks]
 b.OUT = str(HERE / "parallels-index.md")
 sys.exit(b.main())
