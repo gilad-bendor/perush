@@ -19,7 +19,7 @@
 - **A victory is a funeral.** Weapons are tools of ill omen, and whoever wins a battle stands in the place of the mourner (DJ1 31).
 - **Do the dead know?** To treat them as dead lacks humanity, to treat them as living lacks sense: so they get vessels that cannot be used (TG1 69; TG1 72; TG2 19).
 - **Why not simply cry?** A feeling that runs straight takes a short cut; the rite gives it steps, from joy to the leap of grief (TG2 27.8–24). Others prefer much grief and little rite (TG1 50).
-- **Nobody is too small to be right.** A boy with a torch tells the dying Zengzi whose mat he lies on (TG1 18); a cook makes his lord drink a penalty (TG2 31); a son disobeys his dying father and spares two girls (TG2 38); a brother stops a human sacrifice by naming the two who proposed it (TG2 34).
+- **Nobody is too small to be right.** A boy with a torch asks aloud whether the dying Zengzi's mat is not a minister's (TG1 18); a cook makes his lord drink a penalty (TG2 31); a son disobeys his dying father and spares two girls (TG2 38); a brother stops a human sacrifice by naming the two who proposed it (TG2 34).
 - **A cruel government is worse than a tiger** (TG2 56), and one minister's tears for a guard keep an enemy from attacking (TG2 67).
 - **The body goes to the earth, the breath goes everywhere:** a father at the grave of his son, far from home (TG2 59).
 
@@ -29,8 +29,8 @@
 - **Beside Ecclesiastes:** a time to come and a time to go (3:2; ZZ3 99); a middle way, there not too righteous and not too wicked, here doing good without coming near fame and evil without coming near punishment, and in both the reason is the years given to a man (7:16–17; ZZ3 5–11); what do the dead know (9:5; ZZ2 461). Ecclesiastes says that the dead know nothing; here the speaker says that *he* does not know.
 - **Before heaven and earth** (Prov 8:23; ZZ6 169–176): Wisdom there was set up by someone; the Way here has its own root.
 - **Two views, from above and from men** (1 Sam 16:7; ZZ6 406–410), and **the hearing heart** (1 Kgs 3:9; ZZ4 147–156), which here is only the middle step.
-- **Humble and raise:** the low is lifted and the high brought down (Ezek 21:31; DJ2 77), there in one catastrophe, here as heaven's custom. **Good for evil** (Prov 25:21; DJ2 63), without a reason given. **Who bears the people's filth is king** (beside Isa 53:4; DJ2 78).
-- **Before heaven and earth, again** (Ps 90:2, Prov 8:22; DJ1 4, 25): what stands there has no name, and nobody speaks to it.
+- **Humble and raise:** the low is lifted and the high brought down (Ezek 21:31; DJ2 77), there in one catastrophe, here as heaven's custom. **Good for evil** (Prov 25:21; DJ2 63), without a reason given. **Who takes on the country's filth and ill omens is called its lord and king** (beside Isa 53:4; DJ2 78).
+- **Before heaven and earth, again** (Ps 90:2, Prov 8:22; DJ1 4, 25): the speaker does not know its name, and does not speak to it.
 - **The avenger of blood** (Num 35:19; TG1 47): both kill where they meet; here the duty is graded by kinship, and no city of refuge is named.
 - **Food for the dead** (Deut 26:14; TG2 27): there it is denied that any was given; here it is given though nobody ever saw them eat. **Does the spirit eat the offering?** (Ps 50:13; TG2 15).
 - **Dust to dust** (Eccl 12:7; TG2 59): there the spirit returns to God; here there is no place that it does not go.

@@ -162,7 +162,7 @@ Bound by §1–§4. Sources: W = Wang Bi (3rd c.), H = Heshang Gong, F = Fu Yi's
 | 常 | `קבוע`; before a verb `תמיד` | the silks' 恒 stands behind it |
 | 無 / 有 | `אין` / `יש`; as nouns `האין`, `היש` | the Hebrew pair is the Kabbalah's too: the note at 40.4 |
 | 無為, 無不為 | `בלי עשייה`, `אין דבר שאינו נעשה` | |
-| 無事, 無欲 | `בלי עסקים`, `בלי רצונות` (the singular is heard "unwillingly") | 欲 the root רצה, never `תשוקה` (Gen 3:16) |
+| 無事, 無欲 | `בלי התעסקות` (`עסקים` is heard "business"), `בלי רצונות` (the singular is heard "unwillingly") | 欲 the root רצה, never `תשוקה` (Gen 3:16) |
 | 自然 | `(מה ש)כך מעצמו` | as the Zhuangzi. Never `הטבע` |
 | 智, 慧 | `פיקחות`, `חריפות` | the text blames it and sets it apart from 知 (the root ידע); in the Zhuangzi the two are one graph |
 | 妙, 徼 | the root פלא, `קצוות` | 妙 as ZZ2 431; W: "the utmost of the minute" |
