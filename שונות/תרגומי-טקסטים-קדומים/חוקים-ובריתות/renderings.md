@@ -492,7 +492,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 
 | Source (regex) | Hebrew | ★ | Note |
 |---|---|---|---|
-| `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar(?!-ši\|-a[nš])` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
+| `\{uru\}ḫa-?at-?ti\b\|\{uru\}ḫatti\b\|\{uru\}ḫatti=\|\{uru\}kù\.babbar(?!-š\|-a[nš])` | `חַתִּי` | ★ | Ḫatti (the land and its capital city). A note at the first occurrence: the name lives on in the Bible's `הַחִתִּים` (יהושע א:ד; מלכים א י:כט), not in Gen 23's `בְּנֵי חֵת`. Unvocalized `חתי` reads "Hittite" (trap). |
 | `ḫattuš(?!il)\|ḫa-at-tu-š(?!i-l)\|ḫa-at-〈tu〉-š` | `חַתּוּשָׁה` | | Ḫattuša, the capital (the Hittite name); not the king Ḫattušili (`(?!il)`, 2026-12-21: the prayers' row `חַתּוּשִׁילִי`). |
 | `\{uru\}lu(?:w\|y\|ī)` | `לוּוִיָּה` | ★ | Luwiya (unvocalized `לוויה` = funeral). |
 | `arinn` | `אֲרִינָּה` | | |
@@ -561,7 +561,7 @@ vowels by *matres lectionis*; vocalized at the first occurrence per file (★ = 
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:טמא\|טמאה\|טומאה\|נטמא\|יטמא\|ייטמא\|טמאים\|יטמאו)(?![א-ת])` | `papr` | `טמא` only for *papr-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:קדוש\|קדושה\|קדושים\|קודש\|קדש\|הקדיש\|קדשים\|קודשים)(?![א-ת])` | `šuppi\|šuppa(?!ti\|la)\|šuppeš\|šuppiy\|šuppay` | `קדש` only for *šuppi-* |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שלח\|שילח\|ישלח\|ישלחו\|שולח\|שלחו\|שלחה\|משלח\|משלחים\|שלחנו\|אשלח)(?![א-ת])` | `(?<!\w)tarn` | `שִׁלַּח` only for *tarna-* "let go, release" (Lev 14:7, 16:10, 21–22) |
-| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נשא\|ישא\|יישא\|תישא\|נושא\|נושאת\|נשאו\|ישאו\|יישאו\|נשאה\|אשא)(?![א-ת])` | `íl\.lá\|na-š[iu]\b\|\bnaš[iu]\b\|hinschaff\|wegschaff\|forttrag\|\bp[eē]d[aā]i\b\|pedanzi\|pēdanzi\|pedaḫḫi\|pedaš\b\|\bp[eē]d[aā]u\b\|\bped[aā]tt\|\bp[eē]t(?:a\|ā\|um)\|\bpitaḫ\|\bpid[aā]i\b` | `נשא` only for *peda-* "carry (off)" (Lev 16:22) |
+| `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:נשא\|ישא\|יישא\|תישא\|נושא\|נושאת\|נשאו\|ישאו\|יישאו\|נשאה\|אשא)(?![א-ת])` | `íl\.lá\|na-š[iu]\b\|\bnaš[iu]\b\|hinschaff\|wegschaff\|forttrag\|\bp[eē]d[aā]i\b\|pedanzi\|pēdanzi\|pedaḫḫi\|pedaš\b\|\bp[eē]d[aā]u\b\|\bped[aā]tt\|\bp[eē]t(?:a\|ā\|um\|er)\|\bpitaḫ\|\bpid[aā]i\b` | `נשא` only for *peda-* "carry (off)" (Lev 16:22) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:צפור\|ציפור\|צפורים\|ציפורים\|צפרים)(?![א-ת])` | `mušen` | `צפור` only for *MUŠEN* (never `עוף`) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:ארז\|ארזים)(?![א-ת])` | `\berin\b\|šerin\b\|\beren\b\|giš\.erin` | `ארז` only for *GIŠ.ERIN* (Lev 14:4) |
 | `(?<![א-ת])ו?(?:ש\|כש)?[בלהמכ]?(?:שמר\|ישמור\|ישמרו\|שומר\|שומרים\|שמרו\|משמרת\|משמרות\|משמר\|לשמור\|ושמרו)(?![א-ת])` | `paḫš\|paḫḫaš\|paḫḫš\|pa-aḫ-ḫa-aš\|pa-aḫ-ša\|ḫaliy\|ḫali-\|ḫa-a-li\b\|ḫa-li-ia\|\bḫali\b\|en\.nun\|ḫaliyatall\|ḫāli\|en\.nu\.un\|me-?še-?d\|\bpab\b` | `שמר` only for *paḫš-* / *ḫaliya-* / *EN.NUN* (Num 18; LH reserves it) |

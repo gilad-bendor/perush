@@ -1,0 +1,176 @@
+# Muršili II against the Tawananna (CTH 70): our composite from TLHdig 0.3 (Round 16 run 4, 2026-12-28). Two texts on one matter, each on its own tablet:
+# §§ 1–8: KUB 14.4 (a single copy; its §§ are its rulings; a new § also where a column begins after a gap). §§ 9 on: KBo 4.8+ (joined with Izmir 1277), and from III 11′ on its duplicate KBo 50.43+, which goes further.
+# [ ] = lost in every copy; what stands inside it is TLHdig's restoration unless the note says 'our restoration'. A word that a second copy preserves stands without brackets and the note names it.
+# Left out by the measured rule (stretches in which fewer than half of the lines keep two whole words): KUB 14.4 I 1′, II 1′–2′, 23′, III 31–33, IV 1, 38–40; KBo 4.8+ I and II 1′–4′; KBo 50.43+ III 32′–33′, IV; and the fragments ABoT 2.3, Bo 7785, KBo 19.84, 19.85, 22.30, 22.152, 50.46, 64.2 (their words are used where they stand beside a line).
+label	sec	ms	ms_lines	text	witnesses	note
+1.1	1	KUB 14.4	Vs. I 2′	[ Ú-U]L-an ku-it-ki i-da-⸢la-u-wa-aḫ-ḫu⸣-u[n]		-un: KBo 19.84, 8′
+1.2	1	KUB 14.4	Vs. I 3′	[ ar-ḫa i]š-du-wa-a-ti na-an ú-et ŠEŠ-IA ap-pé-ez-z[i-ia ]		arḫa: KBo 19.84, 9′
+1.3	1	KUB 14.4	Vs. I 4′	] ⸢A⸣-BI-IA-ia-an Ú-UL ku-it-ki i-da-a-la-u-w[a-aḫ-ta]		
+2.1	2	KUB 14.4	Vs. I 5′	DIN]GIR-LIM-iš ki-ša-at {f}ta-wa-an-na-an-na-an-m[a?] {m}⸢ar⸣-nu-⸢wa-an⸣-[da-aš]		
+2.2	2	KUB 14.4	Vs. I 6′	] ⸢Ú⸣-UL ku-it-ki i-da-la-u-wa-aḫ-ḫu-u-en ⸢te⸣-ep-nu-mi-na-an		
+2.3	2	KUB 14.4	Vs. I 7′	É.LUGA]L Ù KUR {URU}ḪA-AT-TI A-NA˽PA-NI A-BI-IA ma-aḫ-ḫa-an		
+2.4	2	KUB 14.4	Vs. I 8′	] QA-TAM-MA-pát ta-pa-ar-ta ma-aḫ-ḫa-an-ma-za ŠEŠ-IA-ia		
+2.5	2	KUB 14.4	Vs. I 9′	{f}ta-wa-a]n-na-an-na-an-ma am-mu-uk-ka₄ Ú-UL ku-it-ki		
+2.6	2	KUB 14.4	Vs. I 10′	te-ep-nu-nu]-na-an Ú-UL ku-it-ki É.LUGAL Ù KUR ⸢{URU}⸣ḪA-AT-TI		
+2.7	2	KUB 14.4	Vs. I 11′	A-NA˽PA-N]I ŠEŠ-IA ma-aḫ-ḫa-an ta-pa-ar-ta a-pí-ia-ia-at		
+2.8	2	KUB 14.4	Vs. I 12′	{L]Ú}MU-TI₄-ŠU-ia-aš-ši ku-iš ša-ak-la-a-iš		
+2.9	2	KUB 14.4	Vs. I 13′	]x-aš-ši ku-e Ú-UL a-a-ra e-eš-ta		
+2.10	2	KUB 14.4	Vs. I 14′	]x ša-ak-la-in-na-kán iš-ḫi-ú-ul-la		
+2.11	2	KUB 14.4	Vs. I 15′	i]š-⸢ḫi-ú⸣-li-ia pa-ra-a pé-e-da-an ḫar-ta		
+2.12	2	KUB 14.4	Vs. I 16′	]-⸢uk⸣ ma-aḫ-ḫa-an IŠ-TU LÚ-ši		
+2.13	2	KUB 14.4	Vs. I 17′	KUR {URU}ḪA-AT]-TI QA-TAM-MA ta-pa-ar-ta		
+2.14	2	KUB 14.4	Vs. I 18′	]x-⸢un⸣ na-an me-ek-ki		
+2.15	2	KUB 14.4	Vs. I 19′	me-e]k-ki ti-ia-an ḫar-ku-un		
+2.16	2	KUB 14.4	Vs. I 20′	] ⸢e-eš⸣-ta		
+3.1	3	KUB 14.4	Vs. II 3′	⸢ti⸣-x x x x x x ⸢ḫar⸣-ni-ik-⸢ta⸣ nu šu-me-e-eš DINGIR{MEŠ}		
+3.2	3	KUB 14.4	Vs. II 4′	Ú-UL uš-ket₉-te-e-ni É A-BI-IA-kán ma-aḫ-ḫa-an ḫu-u-ma-an		
+3.3	3	KUB 14.4	Vs. II 5′	I-NA É {NA₄}ḫé-*kur* {D}KAL I-NA É.NA₄ DINGIR-LIM ne-ia-at a-pa-a-at-ma		
+3.4	3	KUB 14.4	Vs. II 6′	{URU}ša-an-ḫa-ra-az ḫu-u-i-nu-ut a-pa-a-at-ma {URU}ḫa-at-tu-ši ⸢ḫu-u-ma-an-ti⸣		
+3.5	3	KUB 14.4	Vs. II 7′	an-tu-uḫ-ša-an-ni pa-ra-a pé-eš-ta nu-kán EGIR-an Ú-UL ku-it-ki		
+3.6	3	KUB 14.4	Vs. II 8′	da-a-li-iš-ta nu DINGIR{MEŠ} Ú-UL uš-ket₉-te-e-ni nu-uš-ši a-pí-ia-ia		
+3.7	3	KUB 14.4	Vs. II 9′	Ú-UL ku-it-ki me-ma-aḫ-ḫu-un a-pád-da-an-kán še-er aš-šu-li ḫa-an-⸢na⸣-nu-⸢un⸣		
+3.8	3	KUB 14.4	Vs. II 10′	a-pa-a-aš-ma KA×U{ḪI.A}-uš an-da ḫa-ma-*an*-ak-ta nu Ú!-UL-ia ku-it		
+3.9	3	KUB 14.4	Vs. II 11′	i-ia-an e-eš-ta a-pa-a-aš-ma-at-ták-kán pa-ra-a pé-eš-ta nu-kán É A-BI-IA		
+3.10	3	KUB 14.4	Vs. II 12′	ḫar-ni-ik-ta nam-ma-aš i-da-la-u-wa-an-ni-pát EGIR-an ti-i-e-et		
+3.11	3	KUB 14.4	Vs. II 13′	na-aš UD-ti GE₆-ti-ia A-NA˽PA-NI DINGIR{MEŠ} ar-ta-ri nu ⸢DAM⸣-[IA		
+3.12	3	KUB 14.4	Vs. II 14′	nu ma-a-an am-mu-uk DINGIR{MEŠ} NINDA.GUR₄.RA-az {DUG}iš-pa-an-[tu-uz-zi-ia-az]		
+3.13	3	KUB 14.4	Vs. II 15′	EGIR-an ḫu-u-it-ti-ia-*mi* nu-uš-ma-aš NINDA.GUR₄.R[A-an		
+3.14	3	KUB 14.4	Vs. II 16′	pé-eš-ke-mi na-aš-za-kán am-mu-uk A-NA SAG.D[U-IA		
+3.15	3	KUB 14.4	Vs. II 17′	É-IA KUR-TI-IA Ù A-NA *{LÚ}KÚR*{ḪI.A} ku-i[n?-		
+3.16	3	KUB 14.4	Vs. II 18′	ma-⸢al-za⸣-ke-mi {f}ta-wa-an-na-an-na-aš-ma [		
+3.17	3	KUB 14.4	Vs. II 19′	pé-ra-an ar-ta-ri nu DAM-IA D[INGIR{MEŠ}-aš		
+3.18	3	KUB 14.4	Vs. II 20′	ši-pa-an-za-ke-ez-zi nu-za-kán ŠA D[AM-IA		
+3.19	3	KUB 14.4	Vs. II 21′	nu DINGIR{MEŠ} Ú-UL *a*-ša-an-da-an x[		
+3.20	3	KUB 14.4	Vs. II 22′	ḫa-an-ne-eš-ni ḪUL-u-i AN x[		
+4.1	4	KUB 14.4	Rs. III 1	ku-it DAM-IA DINGIR{MEŠ}-aš x[		
+4.2	4	KUB 14.4	Rs. III 2	iš-ta-ma-aš-tén nu-kán x[		
+4.3	4	KUB 14.4	Rs. III 3	me-mi-an ku-wa-at iš-ta-m[a-aš-tén		
+5.1	5	KUB 14.4	Rs. III 4	ma-a-an-kán {f}an-ni-el-la-aš [		
+5.2	5	KUB 14.4	Rs. III 5	ša-ra-a da-a-iš {f}an-ni-el-l[a-		
+5.3	5	KUB 14.4	Rs. III 6	me-mi-iš-ta u-ni-uš-wa ku-i-e-eš x[		
+5.4	5	KUB 14.4	Rs. III 7	nu-wa-aš-ma-aš MUNUS.LUGAL {f}me-ez-zu-ul-la-an [		
+5.5	5	KUB 14.4	Rs. III 8	ḫu-u-uk-ma-a-uš ar-ḫa ša-a-ki-iš-ke-e[z-zi		
+5.6	5	KUB 14.4	Rs. III 9	ku-it me-mi-an A-NA DAM-IA a-wa-an kat-t[a		
+5.7	5	KUB 14.4	Rs. III 10	me-mi-an A-NA MUNUS.LUGAL ša-an-né-eš-ta nu DAM-I[A		
+5.8	5	KUB 14.4	Rs. III 11	ku-e-da-ni-ik-ki me-mi-iš-ta na-aš-ma am-mu-u[k		
+5.9	5	KUB 14.4	Rs. III 12	me-mi-iš-ta na-aš-ma-at-za DI-NU ku-it-ki i-ia-⸢at⸣ nu MU[NUS?.LUGAL-kán]		
+5.10	5	KUB 14.4	Rs. III 13	ḫa-an!-ne-eš-ni ku-e-da-ni-ik-ki ti-it-ta-nu-ut nu-za DA[M-IA		
+5.11	5	KUB 14.4	Rs. III 14	A-NA MUNUS.LUGAL i-ši-ia-aḫ-ḫi-iš-kat-tal-la-aš ki-ša-at nu-kán A-N[A		
+5.12	5	KUB 14.4	Rs. III 15	{f}an!-ni-el-la-an {MUNUS}SUḪUR.LÁ IŠ-TU É.GAL-LIM kat-ta-an *u*-i-ia?-a[t?		
+5.13	5	KUB 14.4	Rs. III 16	ad-du ma-an-ma-za DAM-IA A-NA MUNUS.LUGAL i-ši-ia-⸢aḫ-ḫi⸣-iš-kat-tal-la-aš k[i-ša-at(?)]		
+5.14	5	KUB 14.4	Rs. III 17	nu i-da-a-lu ku-it-ki i-ia-at MUNUS.LUGAL a-pu-u-un me-mi-an A-NA ⸢DAM⸣-[IA]		
+5.15	5	KUB 14.4	Rs. III 18	EGIR-pa wa-aš-túl ku-wa-at i-ia-at na-aš UD-ti G[E₆]-ti-ia DINGIR{MEŠ}-aš ⸢pé-ra-an⸣		
+5.16	5	KUB 14.4	Rs. III 19	ar-ta-ri nu DAM-IA DINGIR{MEŠ}-aš ⸢pé⸣-ra-an ḫur-za-ke-ez-zi na-an-kán x x x x x		
+5.17	5	KUB 14.4	Rs. III 20	⸢ḫi⸣-in-kán ⸢ú!⸣-wa-ak-ke-ez-zi ⸢a?⸣-ku-⸢wa⸣-ra-aš nu DINGIR{MEŠ} EN{MEŠ}-IA ⸢ḪUL-wa?-aš?⸣		
+5.18	5	KUB 14.4	Rs. III 21	me-mi-an ku-wa-at iš-ta-ma-aš-te-en ⸢DAM⸣-IA MUNUS.LUGAL i-da-la-wa-aḫ-ta ku-⸢it-ki⸣		
+5.19	5	KUB 14.4	Rs. III 22	na-an te-ep-nu-ut-ta-⸢ma?⸣ ku-⸢it?⸣-ki nu-kán {f}ta-wa-an-na-an-na-aš DAM-IA ku-en-da		
+6.1	6	KUB 14.4	Rs. III 23	ma-a-an-ma I-NA KUR {URU}kum-ma-an-ni-ma pa-a-un A-BU-IA A-NA {D}ḫé-pát {URU}⸢kum-ma⸣-an-ni		
+6.2	6	KUB 14.4	Rs. III 24	EZEN₄ ḫal-zi-ia-u-wa-aš ta-ra-a-an ⸢ḫar⸣-ta pé-eš-ta-ma-an-ši na-a-ú-i		
+6.3	6	KUB 14.4	Rs. III 25	na-aš am-mu-uk na-ak-ke-e-eš-ta-at nu I-NA {URU}ki-iz-zu-wa-at-na pa-a-⸢un⸣		
+6.4	6	KUB 14.4	Rs. III 26	nu ki-iš-ša-an me-mi-iš-ke-nu-un pa-i-mi-wa-za ŠA A-BI-IA še-eš-⸢ši?-ia?-an?⸣		
+6.5	6	KUB 14.4	Rs. III 27	ar-ḫa ⸢šar⸣-ni-ik-mi [nu]-za am-mu-uk {D}ḫé-pát {URU}kum-ma-an-⸢ni A⸣-[NA SA]G.⸢DU⸣-IA		
+6.6	6	KUB 14.4	Rs. III 28	DAM-IA ⸢DUMU⸣-IA É-IA KUR-TI-IA Ù A-NA {LÚ}KÚR[{ḪI.A}		
+6.7	6	KUB 14.4	Rs. III 29	tal-li-iš-⸢ke⸣-nu-un mu-⸢ki⸣-iš-ke-nu-un x[		
+6.8	6	KUB 14.4	Rs. III 30	A-NA A-WA-AT {m}x[		
+7.1	7	KUB 14.4	Rs. IV 2	] A-NA MUNUS.LUGAL		
+7.2	7	KUB 14.4	Rs. IV 3	]-⸢wa ku⸣-it		
+7.3	7	KUB 14.4	Rs. IV 4	]-zi {D}UTU-ŠI-ma-wa		
+7.4	7	KUB 14.4	Rs. IV 5	] A-NA MUNUS.LUGAL AD-DIN		
+7.5	7	KUB 14.4	Rs. IV 6	]x ku-it I-DE nu-wa-ra-at		
+7.6	7	KUB 14.4	Rs. IV 7	] ⸢pa-ra⸣-a ḫa-an-da-a-an-te-eš ku-it		
+7.7	7	KUB 14.4	Rs. IV 8	]x-ni-pát ma-a-an an-tu-uḫ-ša-aš ta-ma-a-i		
+7.8	7	KUB 14.4	Rs. IV 9	-i]a ⸢ta⸣-ma-a-i A-WA-TE{MEŠ} nu šu-me-e-eš DINGIR{MEŠ} Ú-UL		
+7.9	7	KUB 14.4	Rs. IV 10	A-N]A LUGAL {URU}kar-ga-miš AQ-BI A-NA KÙ.BABBAR {URU}aš-ta-ta-wa-mu		
+7.10	7	KUB 14.4	Rs. IV 11	MUNU]S.LUGAL ḫar-zi nu-wa ka-ru-uš-ši-ia-an ḫar-ak		
+7.11	7	KUB 14.4	Rs. IV 12	] MUNUS.LUGAL ša-a-ak-du na-aš-ma A-WA-AT KÙ.BABBAR LUGAL {URU}kar-ga-miš		
+7.12	7	KUB 14.4	Rs. IV 13	] ⸢ma⸣-a-an *am-mu*-uk e-ni-iš-ša-an AQ-BI nu šu-me-e-eš		
+7.13	7	KUB 14.4	Rs. IV 14	še-ek-te-n]i? A-WA-TE{MEŠ} ŠA KÙ.BABBAR A-NA LUGAL {URU}kar-ga-miš Ú-UL AQ-BI		
+7.14	7	KUB 14.4	Rs. IV 15	p]a-it nu GIG-an an-tu-uḫ-ša-an a-iš ar-ḫa ḫu-u-it-ti-ia-at		
+7.15	7	KUB 14.4	Rs. IV 16	]x {D}UTU-ŠI-wa IQ-BI KÙ.BABBAR {URU}aš-ta-ta-wa MUNUS.LUGAL ḫar-zi		
+7.16	7	KUB 14.4	Rs. IV 17	{D}iš-ḫ]a-ra {URU}aš-ta-ta ki-iš-ša-an me-mi-iš-ke-et DINGIR-LUM a-pa-a-at-wa		
+7.17	7	KUB 14.4	Rs. IV 18	Ú-U]L am-mu-uk ḫar-mi tu-el-wa ŠA DINGIR-LIM KÙ.BABBAR ku-iš ḫar-zi		
+7.18	7	KUB 14.4	Rs. IV 19	] *x x* ku-iš šu-un-ni-iš-ke-et nu-wa DINGIR-LUM a-pu-u-un Ú-UL e-ep-ti		
+7.19	7	KUB 14.4	Rs. IV 20	DA]M-SÚ DUMU{MEŠ}-ŠU e-ep-ti nu-wa am-mu-uk ni-wa-al-li-in e-ep-ti		
+7.20	7	KUB 14.4	Rs. IV 21	a-pu-u-u]n e-ep na-aš-ma-wa DAM-SÚ DUMU{MEŠ}-ŠU e-ep am-mu-uk-ma-wa		
+7.21	7	KUB 14.4	Rs. IV 22	l]e-⸢e⸣ e-ep-ti nu MUNUS.LUGAL am-mu-uk DAM-IA DUMU-IA A-NA {D}iš-ḫa-ra		
+7.22	7	KUB 14.4	Rs. IV 23	ḫur-z]a-ke-et nu-un-na-aš-kán an-da ši-pa-an-za-ke-et nu-kán DAM-IA a-pé-el-la-az BA.ÚŠ		
+8.1	8	KUB 14.4	Rs. IV 24	KUR {URU}az]-zi-ma i-ia-aḫ-ḫa-at nu {D}UTU-uš ša-ki-ia-aḫ-ta MUNUS.LUGAL-⸢ma?⸣		
+8.2	8	KUB 14.4	Rs. IV 25	Ú-U]L me-mi-iš-ke-et e-ni-wa ku-it {D}UTU-uš ša-k[i-i]a-aḫ-ta		
+8.3	8	KUB 14.4	Rs. IV 26	i-ši-i]a-aḫ-ta Ú-UL-wa ŠA LUGAL ÚŠ i-ši-ia-aḫ-ta nu-wa ma-a-an		
+8.4	8	KUB 14.4	Rs. IV 27	]{MEŠ} {URU}ḪA-AT-TI-ma-wa-za AŠ-ŠUM BE-LU-UT-TI ta-ma-a-⸢in⸣		
+8.5	8	KUB 14.4	Rs. IV 28	-w]a?-za {f}am-mi-in-na-ia-*aš?* ŠA {f}am-mi-in-na-ia-ia		
+8.6	8	KUB 14.4	Rs. IV 29	]x-an-zi {D}UTU-ŠI-ma-za I-NA KUR {URU}ḫa-ia-ša		
+8.7	8	KUB 14.4	Rs. IV 30	]x tup-pí-az EGIR-an-da ḫa-at-ra-a-eš		
+8.8	8	KUB 14.4	Rs. IV 31	-u]š wa-tar-na-aḫ-ta ma-a-an {URU}ḫa-ia-ša-az-ma		
+8.9	8	KUB 14.4	Rs. IV 32	]x ḫu-u-da-a-ak Ú-UL me-mi-iš-ta		
+8.10	8	KUB 14.4	Rs. IV 33	ma-aḫ-ḫ]a-an(?) ku-u-un me-mi-an iš-ta-ma-aš-ša-an-zi		
+8.11	8	KUB 14.4	Rs. IV 34	p]u-nu-uš-šu-un ku-u-un-wa ku-in		
+8.12	8	KUB 14.4	Rs. IV 35	]x-ia Ú-UL ša-an-né-eš-ta		
+8.13	8	KUB 14.4	Rs. IV 36	-l]i?-ia ⸢me⸣-mi-iš-ta		
+8.14	8	KUB 14.4	Rs. IV 37	] ⸢me-mi⸣-iš-ta		
+9.1	9	KBo 4.8+	{2+1} Vs. II 5′/1′	[ ]x x na-a[t?-m]u? SAG.DU-aš ḫi-in-kán		
+9.2	9	KBo 4.8+	{2+1} Vs. II 6′/Vs. II 2′	⸢e⸣-eš-ta ma-a-na-aš Ú-UL BA.ÚŠ k[a-a-š]a-za DINGIR{MEŠ} BE-LU{MEŠ}-IA		
+9.3	9	KBo 4.8+	{2+1} Vs. II 7′/Vs. II 3′	[E]GIR-pa pu-nu-uš-šu-un na-aš-mu ku-na-an-na SI×SÁ-at		
+9.4	9	KBo 4.8+	{1} Vs. II 4′	kat-ta a-ša-an-na-ia-aš-mu SI×SÁ-at na-an-kán a-pí-ia-⸢ia⸣		
+9.5	9	KBo 4.8+	{1} Vs. II 5′	Ú-UL ku-e-nu〈〈nu〉〉-un na-an-kán A-NA {MUNUS}AMA.DINGIR-LIM-UT-TIM		
+9.6	9	KBo 4.8+	{1} Vs. II 6′	ar-ḫa ti-it-ta-〈nu〉-nu-un na-aš kat-ta a-ša-an-na ku-it SI×SÁ-at		
+9.7	9	KBo 4.8+	{1} Vs. II 7′	na-an kat-ta a-ša-aš-ḫu-un nu-uš-ši É-er AD-DIN		
+9.8	9	KBo 4.8+	{1} Vs. II 8′	nu-uš-ši-kán ZI-ni Ú-UL ku-it-ki wa-ak-ka₄-a-ri		
+9.9	9	KBo 4.8+	{1} Vs. II 9′	NINDA-aš-ši wa-a-tar nu ḫu-u-ma-an ša-ra-a ar-ta-ri		
+9.10	9	KBo 4.8+	{1} Vs. II 10′	Ú-UL-aš-ši-iš-ša-an ku-it-ki wa-ag-ga-a-ri TI-an-za-aš		
+9.11	9	KBo 4.8+	{1} Vs. II 11′	nu {D}UTU ŠA-ME-E IGI{ḪI.A}-it uš-ke-ez-zi NINDA-an-na-az		
+9.12	9	KBo 4.8+	{1} Vs. II 12′	TI-an-na-aš az-zi-ik-ke-ez-zi am-me-el ka-a-aš-pát		
+9.13	9	KBo 4.8+	{1} Vs. II 13′	1-aš dam-me-eš-ḫa-aš ki-i-ia-an 1-an dam-me-eš-ḫa-nu-nu-un		
+9.14	9	KBo 4.8+	{1} Vs. II 14′	IŠ-TU É.GAL-LIM-pát-kán ku-it kat-ta u-i-ia-nu-un		
+9.15	9	KBo 4.8+	{1} Vs. II 15′	A-NA DINGIR{MEŠ}-ia-an AŠ-ŠUM {MUNUS}AMA.DINGIR-LIM-TIM ar-ḫa ti-it-ta-nu-nu-un		
+9.16	9	KBo 4.8+	{1} Vs. II 16′	nu am-me-el ka-a-aš-pát 1-aš dam-me-eš-ḫa-aš nu-za DINGIR{MEŠ}		
+9.17	9	KBo 4.8+	{1} Vs. II 17′	ki-i DI-NAM pé-ra-an kat-ta da-a-iš-tén na-at pu-nu-uš-tén		
+9.18	9	KBo 4.8+	{1} Vs. II 18′	ki-nu-na a-pé-el TI-tar i-da-la-u-e-eš-ta TI-an-za ku-it	ABoT 2.3:3′	
+9.19	9	KBo 4.8+	{1} Vs. II 19′	nu ne-pí-ša-aš {D}UTU-un IGI{ḪI.A}-it uš-ke-ez-zi	ABoT 2.3:4′	
+9.20	9	KBo 4.8+	{1} Vs. II 20′	TI-an-na-ša-za NINDA-an az-zi-ik-ke-ez-zi nu am-me-el	ABoT 2.3:5′	
+9.21	9	KBo 4.8+	{1} Vs. II 21′	dam-me-eš-ḫa-aš ŠA DAM-IA ḫi-in-kán SIG₅-ia-at-ta-at		
+9.22	9	KBo 4.8+	{1} Vs. II 22′	[k]u-⸢en⸣-ta-an-kán ku-it nu-za-kán TI-an-na-aš UD{ḪI.A}-uš		
+9.23	9	KBo 4.8+	{1} Rs. III 1	[ da-an-k]u-i da-ga-an-zi-[p]í kat-ta-an-da		
+9.24	9	KBo 4.8+	{1} Rs. III 2	[ -i]š-ke-ez-zi am-mu-uk-ma ḫu!?-wa-tal-la-et	ABoT 2.3:9′	
+9.25	9	KBo 4.8+	{1} Rs. III 3	[a-pa-a-aš-ma-m]u ku-ri-pa-aḫ-ta nu DINGIR{MEŠ} Ú-UL		
+9.26	9	KBo 4.8+	{1} Rs. III 4	[ k]u-e-el-la-aš dam-me-eš-ḫa-aš		
+10.1	10	KBo 4.8+	{1} Rs. III 5	[MUNUS.LUGAL-an-na-ša-m]a-aš-ša-an A-NA {MUNUS}AMA.DINGIR-LIM-UT-TI ku-it		
+10.2	10	KBo 4.8+	{1} Rs. III 6	[ar-ḫa] ti-it-ta-nu-nu-un am-mu-ug-ga A-NA DINGIR{MEŠ}		tittanunun: KBo 50.43+ III 2′
+10.3	10	KBo 4.8+	{1} Rs. III 7	[ EZE]N₄{ḪI.A} EGIR-an ar-ḫa-ḫa-ri nu-za DINGIR{MEŠ} e-eš-ša-aḫ-ḫi	KBo 50.43+:{1} Rs. III 3′	EZEN₄{ḪI.A}: KBo 50.43+ III 3′
+10.4	10	KBo 4.8+	{1} Rs. III 8	[ A-N]A DINGIR{MEŠ} AŠ-ŠUM {MUNUS}AMA.DINGIR-LIM-TIM le-e	KBo 50.43+:{1} Rs. III 4′	ANA DINGIR{MEŠ}: KBo 50.43+ III 4′
+10.5	10	KBo 4.8+	{1} Rs. III 9	[ti-it-ta-nu-ut-te-n]i kap-pu-u-wa-at-te-ni-ia-an-za-an le-e	KBo 50.43+:{1} Rs. III 5′	the verb's ending: KBo 50.43+ III 5′
+10.6	10	KBo 4.8+	{1} Rs. III 10	[ k]a-a-aš-ma wa-aš-šu-ú-ra-ia ku-it Ú-UL	KBo 50.43+:{1} Rs. III 6′	kāš=ma: KBo 50.43+ III 6′ (TLHdig restores apāš=ma in the lead)
+10.7	10	KBo 4.8+	{1} Rs. III 11	[ ]x-⸢ia?⸣-an-za e-eš-ta ku-it-ma-na-aš MUNUS.LUGAL e-eš-ta	KBo 50.43+:{1} Rs. III 7′	-ianza: KBo 50.43+ III 7′
+10.8	10	KBo 4.8+	{1} Rs. III 12	[ ḫur-za-ke-e]t na-an-kán ku-en-ta		
+10.9	10	KBo 4.8+	{1} Rs. III 13	[ ku-w]a-pí AŠ-ŠUM {MUNUS}AMA.DINGIR-LIM-TIM ar-ḫa		
+10.10	10	KBo 4.8+	{1} Rs. III 14	[ti-it-t]a-⸢nu-nu-un⸣ na-an te-ep-nu-nu-un	KBo 50.43+:{2+1} Rs.! III 1′/Rs. III 10′	beginning: KBo 50.43+ III 10′
+10.11	10	KBo 4.8+	{1} Rs. III 15	na-⸢an⸣-kán IŠ-TU ⸢É⸣.[G]AL-LIM kat-ta u-i-ia-nu-un na-aš ki-nu-un	KBo 50.43+:{2+1} Rs.! III 2′/Rs. III 11′	beginning: KBo 50.43+ III 11′
+10.12	10	KBo 4.8+	{1} Rs. III 16	ka-ru-uš-〈ši〉-ia-⸢az⸣-zi nu Ú-UL ḫur-za-ke-ez-zi	KBo 50.43+:{2+1} Rs.! III 3′/Rs. III 12′	beginning: KBo 50.43+ III 12′
+10.13	10	KBo 4.8+	{1} Rs. III 17	nu ma-a-an ḫur-za-ke-ez-zi ku-wa-at-ka₄ na-an ka-ru-ú	KBo 50.43+:{2+1} Rs.! III 4′/Rs. III 13′	beginning: KBo 50.43+ III 13′
+10.14	10	KBo 4.8+	{1} Rs. III 18	DINGIR{MEŠ} 1-an-ki iš-ta-ma-aš-tén nu ki-nu-un-ma DINGIR{MEŠ} EN{MEŠ}-IA	KBo 50.43+:{2+1} Rs.! III 5′/Rs. III 14′	beginning: KBo 50.43+ III 14′
+10.15	10	KBo 4.8+	{1} Rs. III 19	le-e ⸢i⸣-ia-at-⸢te⸣-ni QA-TAM-MA nu ḪUL-aš me-mi-an	KBo 50.43+:{2+1} Rs.! III 6′/Rs. III 15′	beginning: KBo 50.43+ III 15′
+10.16	10	KBo 4.8+	{1} Rs. III 20	le-e iš-ta-〈ma〉-aš-te-ni ka-a-ša am-mu-uk {m}mur-ši-li-iš	KBo 50.43+:{2} Rs.! III 7′	beginning: KBo 50.43+ III 16′
+10.17	10	KBo 4.8+	{1} Rs. III 21	ARAD-KU-NU {LÚ}SANGA-KU-NU pé-ra-an wa-aḫ-nu-nu-un	KBo 50.43+:{2} Rs.! III 8′	beginning: KBo 50.43+ III 17′
+10.18	10	KBo 4.8+	{1} Rs. III 22	nu-uš-ši am-mu-uk ḫu-u-da-ak a[r-k]u-wa-nu-un	KBo 50.43+:{2} Rs.! III 9′	beginning: KBo 50.43+ III 18′
+10.19	10	KBo 4.8+	{1} Rs. III 23	nu DINGIR{MEŠ} BE-LU{ḪI.A}-IA am-me-⸢el⸣ me-mi-an iš-ta-ma-aš-tén	KBo 50.43+:{2} Rs.! III 10′	beginning: KBo 50.43+ III 19′
+10.20	10	KBo 50.43+	{2} Rs.! III 11′	nu ⸢ma⸣-a-an ⸢{f}ta⸣-wa-an-na-an-na-aš k[u-wa-at-ka₄(?)]		
+10.21	10	KBo 50.43+	{2} Rs.! III 12′	ḫur-za-ke-ez-zi nu-⸢kán⸣ DINGIR{MEŠ} B[E-LU{ḪI.A}-IA	KBo 4.8+:{2} Rs. III 1′	
+10.22	10	KBo 50.43+	{2} Rs.! III 13′	ŠA {f}⸢ta⸣-〈wa〉-an-na-an-na ku-it-ki [ ]	KBo 4.8+:{2} Rs. III 2′	-ki: KBo 4.8+ III 2′
+10.23	10	KBo 50.43+	{2} Rs.! III 14′	⸢A⸣-NA DUMU{MEŠ}-IA A-NA É-IA [ ]		É-IA: KBo 4.8+ III 3′
+10.24	10	KBo 50.43+	{2} Rs.! III 15′	[a]n-da le-e tar-na-at-te-ni	KBo 4.8+:{2} Rs. III 4′	-tteni: KBo 4.8+ III 4′
+11.1	11	KBo 50.43+	{2} Rs.! III 16′	[ ] dam-⸢me-eš-ḫa⸣-an-⸢za⸣ ku-it ⸢A⸣-NA DINGIR{MEŠ} BE-LU{MEŠ}-IA	KBo 4.8+:{2} Rs. III 5′	end: KBo 4.8+ III 5′
+11.2	11	KBo 50.43+	{2} Rs.! III 17′	[ne-ia(?)-a]ḫ-ḫa-⸢ru⸣ nu-uš!-ma-〈aš〉-za ar-k[u-wa-a]r ku-it		kuit: KBo 4.8+ III 6′
+11.3	11	KBo 50.43+	{2} Rs.! III 18′	[e-eš-š]a-aḫ-ḫi nu-mu iš-ta-ma!-na-a[n ḫar-ak-té]n		the ending: KBo 4.8+ III 7′
+11.4	11	KBo 50.43+	{2} Rs.! III 19′	[nu-m]u ⸢iš⸣-ta-ma-aš-tén A-ŠAR AMA-IA t[i-ia-at(?)]		
+11.5	11	KBo 50.43+	{2} Rs.! III 20′	⸢nu⸣-mu DAM-IA ḫur-za-ke-et nu DAM-IA B[A.ÚŠ]		
+11.6	11	KBo 50.43+	{2} Rs.! III 21′	a-pa-a-aš-ma-mu iš-ḫa-na-al-li₁₂-iš-⸢ta⸣-[at]		
+11.7	11	KBo 50.43+	{2} Rs.! III 22′	A-NA DINGIR{MEŠ}-ma-kán EZEN₄{MEŠ} ša-ku-wa-an-d[a-ri-ia-nu-ut]		
+11.8	11	KBo 50.43+	{2} Rs.! III 23′	nu A-NA DINGIR{MEŠ} na-a-ḫu-⸢un⸣ nu A-NA EZE[N₄{MEŠ}		
+11.9	11	KBo 50.43+	{2} Rs.! III 24′	ŠA DINGIR{MEŠ} EGIR-an ti-⸢ia-nu⸣-un A-NA DINGIR{M[EŠ}		
+11.10	11	KBo 50.43+	{2} Rs.! III 25′	{MUNUS}AMA.DINGIR-LIM e-eš-⸢ta⸣ nu wa-aš-ta-aš ku-i[t		
+11.11	11	KBo 50.43+	{2} Rs.! III 26′	na-aš-mu iš-ḫa-na-al-li₁₂-eš-ta-at ma-[		
+11.12	11	KBo 50.43+	{2} Rs.! III 27′	i-ia-nu-un iš-ḫa-na-at-tal-la-an m[a-an		
+11.13	11	KBo 50.43+	{2} Rs.! III 28′	ŠÀ É-IA ú-wa-te-nu-un! nu?-ma-an-na(-)x[		
+11.14	11	KBo 50.43+	{2} Rs.! III 29′	{GIŠ}DAG-ti e-eš-šu-wa-aš-ta-ti ma-an [		
+11.15	11	KBo 50.43+	{2} Rs.! III 30′	[k]u-e-da-ni {GIŠ}BANŠUR I-NA {DUG}?x[		
+11.16	11	KBo 50.43+	{2} Rs.! III 31′	[ka]r-ap-u-en na-aš-šu x-ma-⸢an⸣-[		

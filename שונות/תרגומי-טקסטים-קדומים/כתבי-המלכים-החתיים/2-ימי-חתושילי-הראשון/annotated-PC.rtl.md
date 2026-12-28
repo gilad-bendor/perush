@@ -497,7 +497,7 @@
 
 ### 15.3
 `GI-an {GIŠ}UMBIN ḫa-aš-ḫa-aš-šu-ar {GIŠ}TUKUL ap-pa-a-tar nu-uš a-pa-a-aš an-na-nu-ut!`
-> חץ, גלגל *לשייף*, נשק להחזיק. ואותם הוא אילף.
+> חץ, גלגל *לשייף*, נֶשֶׁק להחזיק. ואותם הוא אילף.
 - **פירוק:** `GI-an` – GI "reed, arrow", acc. ("חץ"); `{GIŠ}UMBIN` – {GIŠ}UMBIN "wheel" ("גלגל"); `ḫa-aš-ḫa-aš-šu-ar` – ḫašḫašš- "scrape, smooth", inf. ("לשייף"); `{GIŠ}TUKUL` – {GIŠ}TUKUL "weapon, tool" ("נשק"); `ap-pa-a-tar` – ēpp- "seize, hold", inf. ("להחזיק"); `nu-uš` – -uš "them", acc. pl. ("ואותם"); `a-pa-a-aš` – apā- "that one, he", nom. ("הוא"); `an-na-nu-ut!` – annanu- "train", pret. 3sg ("אילף").
 
 ### 15.4

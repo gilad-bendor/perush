@@ -241,7 +241,7 @@ merged here by reference; their fixed strings bind later work on these keys. Dec
 | `kiškilušš` | `כִּישְׁכִּילוּשָּׁה` | | |
 | `ziggaratt` | `זִיגָּרָתָּה` | | |
 | `\{m\}appu` | `אַפּוּ` | ★ | Appu |
-| `\{uru\}kumm(?!an)` | `קוּמֶּה` | ★ | Kumme (not Kummanni: `(?!an)`, 2026-12-21) |
+| `\{uru\}kumm(?!an\|aḫ)` | `קוּמֶּה` | ★ | Kumme (not Kummanni: `(?!an)`, 2026-12-21) |
 | `\{m\}k[ie]ll` | `קֶלָּה` | | Kella (IL) |
 | `taḫpuril` | `תַּחְפּוּרִילִי` | | |
 | `zaliyan\|zalin[uū]` | `זַלִיַנוּ` | | Zaliyanu / Zalinu |

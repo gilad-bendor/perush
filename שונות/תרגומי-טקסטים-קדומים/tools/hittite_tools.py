@@ -45,6 +45,8 @@ KEYs and bases:
        `טקסים-חתיים/` projects 2–5 (Round 11 run 4); OMIT = the sections left out as too damaged
   AT (Anitta), HA HT PC (Ḫattušili I), TP (Telipinu), AH (Ḫattušili III): `כתבי-המלכים-החתיים/` (Round 12 run 3), KINGS_KEYS; they read the
        law, ritual, myth and prayer tables and `כתבי-המלכים-החתיים/renderings.md`; NAME_ALIAS = names written with logograms
+  TY (the Ten-Year Annals of Muršili II), TW (his case against the Tawananna), SP (his lost speech), DS (the Deeds of Šuppiluliuma):
+       `כתבי-המלכים-החתיים/` projects 5–7 (Round 16 run 4), in KINGS_KEYS too
   MA1 MA2 MA3 (Maštigga), PK AL TU (Paškuwatti, Alli, Tunnawiya), PN BI AI1 AI2 (Kizzuwatna), ZR AB TA UR (plague, slander): `טקסים-חתיים/`
        projects 6–9 (Round 15 run 5), HEAL_KEYS; they read the law, ritual, myth and kingship tables and `renderings--healing-and-purity.md`
   AS   Ašḫella (HPM CTH 394)  UH Uḫḫamuwa (CTH 410)  PU Puliša (CTH 407)  AM Ambazzi (CTH 391.1)  AM2 (CTH 391.2)
@@ -111,6 +113,9 @@ P_ANI = os.path.join(KINGS, "1-אניתה")
 P_HAT = os.path.join(KINGS, "2-ימי-חתושילי-הראשון")
 P_TEL = os.path.join(KINGS, "3-הצהרת-תליפינו")
 P_APO = os.path.join(KINGS, "4-האפולוגיה-של-חתושילי-השלישי")
+P_TENY = os.path.join(KINGS, "5-דברי-עשר-השנים-של-מורשילי")  # Round 16 run 4 (2026-12-28): the Hittite kings speak (II)
+P_STEP = os.path.join(KINGS, "6-מורשילי-המלכה-והדיבור-שהתמעט")
+P_DEED = os.path.join(KINGS, "7-מעשי-שופילוליומה")
 P_OATH = os.path.join(LAWS, "10-השבועות-הצבאיות")  # Round 14 run 3 (2026-12-26): the military oaths, the king's instructions
 P_WORD = os.path.join(LAWS, "11-דברי-המלך-למשרתיו")
 P_GOV = os.path.join(LAWS, "12-מושל-הגבול-ראש-העיר-והצבא")
@@ -204,6 +209,11 @@ UNITS = {
     "PC": (P_HAT, "סיפורי ההיכל (CTH 8)", "comp", "composite-PC.tsv", "CTH-8"),
     "TP": (P_TEL, "הצהרת תֶּלִיפִּינוּ (CTH 19)", "comp", "composite-TP.tsv", "CTH-19"),
     "AH": (P_APO, "האפולוגיה של חַתּוּשִׁילִי השלישי (CTH 81)", "hist", "HPM/HIST--CTH-81", "CTH-81"),
+    # Round 16 run 4 (2026-12-28): Muršili II and his father's Deeds – our composites, and HPM's score of CTH 486
+    "TY": (P_TENY, "דברי עשר השנים של מוּרְשִׁילִי השני (CTH 61.I)", "comp", "composite-TY.tsv", "CTH-61"),
+    "TW": (P_STEP, "מוּרְשִׁילִי נגד תַּוַנַּנָּה (CTH 70)", "comp", "composite-TW.tsv", "CTH-70"),
+    "SP": (P_STEP, "הדיבור שהתמעט למוּרְשִׁילִי (CTH 486)", "besrit", "HPM/BESRIT--CTH-486", "CTH-486"),
+    "DS": (P_DEED, "מעשי שׁוּפִּילוּלִיוּמָה (CTH 40)", "comp", "composite-DS.tsv", "CTH-40"),
     # Round 14 run 3 (2026-12-26): the military oaths and the royal instructions – HPM for OS2 and RD, else our composites
     "OS1": (P_OATH, "השבועה הצבאית הראשונה (CTH 427)", "comp", "composite-OS1.tsv", "CTH-427"),
     "OS2": (P_OATH, "השבועה הצבאית השנייה (CTH 493)", "besrit", "HPM/BESRIT--CTH-493", "CTH-493"),
@@ -260,6 +270,7 @@ PROJECT_ORDER = {P_HL: ["HL1", "HL2", "HLPT"], P_IN: ["IN"], P_RIT: ["AS", "UH",
                  P_LATE: ["MW", "MK", "HP", "PD", "UT"],
                  P_KING: ["RC", "PB"], P_DEAD: ["D1", "D8", "D10", "D12", "BT", "JS"], P_DEEP: ["DG", "NG"],
                  P_VOW: ["OA", "QV"], P_ANI: ["AT"], P_HAT: ["HA", "HT", "PC"], P_TEL: ["TP"], P_APO: ["AH"],
+                 P_TENY: ["TY"], P_STEP: ["TW", "SP"], P_DEED: ["DS"],
                  P_OATH: ["OS1", "OS2"], P_WORD: ["RD", "KS"], P_GOV: ["BG", "TM", "MI"], P_GUARD: ["PG"],
                  P_LORD: ["OL", "OC"],
                  P_MAS: ["MA1", "MA2", "MA3"], P_OLD: ["PK", "AL", "TU"], P_KIZ: ["PN", "BI", "AI1", "AI2"],
@@ -280,7 +291,7 @@ PRAYER_KEYS = ("ST", "SH", "KZ", "KP", "AA", "AR", "TL", "PP", "MP", "GA", "MW",
 # reservations, the dark earth) and their own (the Psalms' and Job's vocabulary, renderings §H…)
 RITE_KEYS = tuple(k for p in (P_KING, P_DEAD, P_DEEP, P_VOW) for k in PROJECT_ORDER[p])
 # the rites of kingship and the dead (Round 11 run 4) read the law, ritual and myth tables and their own (the fifth file)
-KINGS_KEYS = tuple(k for p in (P_ANI, P_HAT, P_TEL, P_APO) for k in PROJECT_ORDER[p])
+KINGS_KEYS = tuple(k for p in (P_ANI, P_HAT, P_TEL, P_APO, P_TENY, P_STEP, P_DEED) for k in PROJECT_ORDER[p])
 # the historical texts (Round 12 run 3) read the first four files and their own (the sixth); part II adds its projects here
 DUTY_KEYS = tuple(k for p in (P_OATH, P_WORD, P_GOV, P_GUARD, P_LORD) for k in PROJECT_ORDER[p])
 # the oaths and instructions (Round 14 run 3) read the law and ritual tables, the kings' and their own (the seventh file)
@@ -291,7 +302,11 @@ NAME_ALIAS = [  # names written with logograms, whose parts would fire the gods'
     (r"\{uru\} ?\{d\} ?u-", "{uru}tarḫuntašša-"), (r"\{m\}urḫi-\{d\} ?u\b", "{m}urḫiteššup"),
     (r"\{m\} ?\{d\} ?lamma", "{m}kurunta"), (r"\{f\} ?dingir(?:\{meš\})?-ir", "{f}maššanauzzi"),
     (r"\{m\}šip+a-lú", "{m}šippaziti"), (r"\{m\.d\}(?:10|u)-mi-im-ma", "{m}tarḫumimma"),
-    (r"\{d\}utu-me-et", "{d}utu-ši")]  # PC 4.4 "my Sun", the title
+    (r"\{d\}utu-me-et", "{d}utu-ši"),  # PC 4.4 "my Sun", the title
+    # Round 16 run 4 (TY, TW, SP, DS)
+    (r"\{m\}sum-ma-\{d\}kal", "{m}piyamakurunta"), (r"\{m\}ma-na-pa-\{d\}10", "{m}manapatarḫunta"),
+    (r"\{m\.d\}10-(?=za-)", "{m}tarḫunta"), (r"\{m\}lugal-\{d\}30-u[ḫh]", "{m}šarrikušuḫ"),
+    (r"\{ḫur\.sag\}a-ri-in-na-an-", "{ḫur.sag}arnan"), (r"\{uru\}ga-aš-ki-lu-", "{uru}gaš˽kilu")]
 DOSSIER_DIR = os.path.join(ROOT, "מיתוסים-אוגריתיים", "3-תיק-היום-החמישי")
 # The fifth-day dossier's excerpts copied from the myth corpus (checked by `verify <KEY>`): KEY → (the dossier's annotated
 # file, span). IL: the dossier's KBo 3.7 i 9–20 (tablet lines, TLHdig) = our clauses 8–17, compared with the Hebrew joined
@@ -1255,7 +1270,12 @@ def cmd_selftest():
 
 # ---------------------------------------------------------------- composites
 _OL, _OC = ("KUB 26.13+", "KUB 40.24", "KBo 50.108+"), ("KUB 26.1+", "KUB 26.8", "KBo 50.258+", "KUB 31.97", "KUB 23.67", "KBo 22.46")
-NOT_WITNESS = {"HA": ("KBo 50.198",), "OL": _OC + ("KBo 50.122",), "OC": _OL + ("KBo 50.122",), "BG": ("KUB 26.17+",)}  # filed under the same CTH number, another text (Akkadian versions are skipped by lg="Akk")
+NOT_WITNESS = {"HA": ("KBo 50.198",), "OL": _OC + ("KBo 50.122",), "OC": _OL + ("KBo 50.122",), "BG": ("KUB 26.17+",)}
+# CTH 61 also holds the Comprehensive Annals: only these tablets are copies of the Ten-Year Annals (Round 16 run 4)
+ONLY_WITNESS = {"TY": ("KUB 23.125+", "KUB 31.137+", "KBo 16.4"),
+                "TW": ("KUB 14.4", "KBo 4.8+", "KBo 50.43+", "ABoT 2.3", "KBo 19.84"),
+                "DS": ("KUB 19.18", "KBo 40.293+", "KBo 22.12+", "KBo 50.14+", "KBo 50.187", "KBo 50.13+", "KBo 5.6", "KBo 14.12+", "KBo 14.9",
+                       "KBo 42.72", "KBo 14.10", "KBo 14.11", "KUB 31.7", "KBo 50.11+")}  # filed under the same CTH number, another text (Akkadian versions are skipped by lg="Akk")
 
 
 def cmd_comp_init(key, ms, a, b, sec):
@@ -1337,7 +1357,7 @@ def comp_align(key):
         W, wown = [], []
         L = tlh_ms(cth, stem)
         for j, ln in enumerate(L):
-            if ln["lg"] == "Akk" or stem in NOT_WITNESS.get(key, ()):
+            if ln["lg"] == "Akk" or stem in NOT_WITNESS.get(key, ()) or stem not in ONLY_WITNESS.get(key, (stem,)):
                 continue
             for x in signs(ln["text"]):
                 W.append(x)
