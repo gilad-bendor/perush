@@ -219,7 +219,7 @@ FORMULAS = [  # (base regex, Hebrew regex on the plain line, note): identical wo
     (r"מלכ צדנמ", r"מלך הצידונים", "mlk ṣdnm"),
     (r"רבתי בעלת", r"גבירתי, בעלת", "rbty bʿlt gbl"),
     (r"את רפאמ", r"עם הרפאים", "ʾt rpʾm"),
-    (r"(?:^|· )(?:מי|מנ) · את(?: |$)", r"מי שאתה", "my ʾt / mn ʾt: whoever you are"),
+    (r"(?:^| )(?:מי|מנ|קנמי) (?:· )?את(?: |$)", r"מי שאתה", "my ʾt / mn ʾt / qnmy ʾt: whoever you are"),
     (r"תחת שמ?ש", r"תחת השמש", "tḥt šmš"),
     (r"בל עתי", r"לא בעיתי", "bl ʿty"),
     (r"יתמ בנ אלמת", r"יתום בן אלמנה", "ytm bn ʾlmt"),
