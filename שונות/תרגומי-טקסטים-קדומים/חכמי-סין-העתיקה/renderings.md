@@ -69,6 +69,12 @@ The tables marked `[checked]` are read by `masters_tools.py verify`: the Chinese
 | 不祥 | `סימן רע` | 4.461, 6.332, 6.335 |
 | 相 (faces) | `לקרוא את פניו` | |
 | 名 | `שֵׁם`, vocalized and without the article where it could be heard as God or as "there" | |
+| 迎 / 將 | `מקבל את פניו`, `מקבל פנים` / `מלווה` | 6.242–243, 7.179 |
+| 通 | the root חבר; 大通 `המעבר הגדול` | `חדר` is 達's |
+| 貌 | `תואר פנים`; 3.75 `תואר (גופו)` | a bare `תואר` is a degree or a title |
+| 賢 | `איש ערך` | |
+| 可 | `אפשר`; as approval `טוב` | |
+| 役 | the root שעבד; 役役 `מתרוצצים ומתרוצצים` | |
 | 子 after a surname; 夫子, 先生 | `המורה X`; `המורה`, to his face `אדוני` | 師 is `מורה` too |
 
 ## 3. Persons and places [checked]

@@ -1,7 +1,23 @@
 # Parallels index: the Masters of ancient China
 
 ## Key findings
-(to be written after the reviews)
+**The ancient mind (ZZ = the Zhuangzi, chapter and line)**
+- **Nobody stands outside a dispute.** Whoever is asked to decide already agrees with one of the two, with neither, or with both (ZZ2 496–511). "This" and "not this" are said from a side (ZZ2 149–160). The chapter argues it, breaks off, and doubts its own words too.
+- **What is right for whom?** Loach, monkey and man sleep in three places; four kinds of creature have four tastes; the beauty before whom fish dive and deer run (ZZ2 383–400).
+- **"Lord" or "servant" is asked of the body:** which of the bones, openings and organs rules the others, or do they rule by turns? (ZZ2 86–96).
+- **Uselessness saves a life.** The great oak was never cut because its wood is good for nothing, and it says so in a dream, with contempt for the carpenter (ZZ4 382–414). The crippled Shu is not drafted, and gets the grain of the sick (ZZ4 463–482). The fruit tree, which is useful, dies young (ZZ4 395–403).
+- **Punished men are the teachers of chapter 5.** Men whose feet or toes were cut off have more "power" (德) than a minister or Confucius; the punished man calls fame a pair of fetters, and says that it is Confucius whom Heaven has punished (ZZ5 5–150).
+- **Death is a change of shape, looked at with curiosity.** A sick man wonders whether his arm will become a cock, or a pellet for a sling (ZZ6 282–297); a dying man compares himself to metal that must not tell the smith what to make of it (ZZ6 330–338); friends sing beside a corpse, and Confucius is made to explain why (ZZ6 354–410). "What makes my life good is what makes my death good" (ZZ6 141–142).
+- **But not everything is let go.** The love of one's parents cannot be undone from the heart, and there is no place without a ruler: two "great warnings", in the mouth of Confucius (ZZ4 221–229). The end of chapter 6 is a poor man who weeps or sings, and asks who brought him to this (ZZ6 518–536).
+- **Skill is a way of knowing.** The cook meets the ox "with the spirit" and not with his eyes; his knife has no thickness, and between the joints there is room (ZZ3 12–61). Then he comes to a knot, and is afraid.
+- **A dream inside a dream:** who says "you are dreaming" is dreaming too (ZZ2 466–478); a man who was a butterfly, or a butterfly that is a man (ZZ2 539–549).
+
+**The Bible** (no contact; motifs only)
+- **Openings of breath** (Gen 2:7): God breathes into the nostrils and man lives; here the kind friends bore the seven openings for him who has none, and he dies (ZZ7 187–193).
+- **The clay that speaks to its maker** (Isa 45:9): there a charge against whoever quarrels with his maker; here a dying man's joke about himself (ZZ6 332).
+- **Beside Ecclesiastes:** a time to come and a time to go (3:2; ZZ3 99); neither too much good nor too much evil, and the reason is the years given to a man (7:16–17; ZZ3 5–11); what do the dead know (9:5; ZZ2 461). Ecclesiastes says that the dead know nothing; here the speaker says that *he* does not know.
+- **Before heaven and earth** (Prov 8:23; ZZ6 169–176): Wisdom there was set up by someone; the Way here has its own root.
+- **Two views, from above and from men** (1 Sam 16:7; ZZ6 406–410), and **the hearing heart** (1 Kgs 3:9; ZZ4 147–156), which here is only the middle step.
 
 ## The table
 
