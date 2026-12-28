@@ -1,0 +1,293 @@
+# The Ten-Year Annals of Muršili II (CTH 61.I): our composite from TLHdig 0.3 (Round 16 run 4, 2026-12-28).
+# Lead: KUB 23.125+ (A; the tablet cited in the literature as KBo 3.4 +), the best copy throughout. B = KUB 31.137+, the only real duplicate; a word that B preserves stands without brackets and the note names the line; [ ] = lost in both. What stands inside [ ] is TLHdig's restoration unless the note says 'our restoration' (nearly always a formula of the same text).
+# Two passages stand in B only: B II 24′–28′ (the end of the second year) and B II 52″–58″ (Tikkukkuwa).
+# KBo 16.4 is a small third copy (I 32–43). The other tablets of CTH 61 belong to the Comprehensive Annals (61.II), another work: not witnesses.
+# §§ are ours: the rulings of A (in the two passages from B, those of B).
+# Left out by the measured rule (a stretch of lines fewer than half of which keep two whole words): A III 1′–3′, IV 1′–14′, 21′; B II 29′–41′ (the beginning of the third year), B II 51″, 59″–64″.
+label	sec	ms	ms_lines	text	witnesses	note
+1.1	1	KUB 23.125+	{1} obv. I 1	[UM-MA] {D}UTU-ŠI {M}mur-ši-li LUGAL GAL LUGAL KUR ḪA-AT-TI UR.SAG	KUB 31.137+:{1} obv. I 1	{D}UTU: B I 1
+1.2	1	KUB 23.125+	{1} obv. I 2	[DUMU] {M}šu-up-pí-lu-li-u-ma LUGAL GAL UR.SAG	KUB 31.137+:{1} obv. I 2	the name's beginning: B I 2
+2.1	2	KUB 23.125+	{1} obv. I 3	ku-it-ma-an-za-kán A-NA {GIŠ}GU.ZA A-BI-IA na-wi₅ e-eš-ḫa-at nu-*mu* a-ra-aḫ-zé-na-aš	KUB 31.137+:{1} obv. I 3; KUB 31.137+:{1} obv. I 4	
+2.2	2	KUB 23.125+	{1} obv. I 4	KUR.KUR{MEŠ} {LÚ}KÚR ḫu-u-ma-an-te-eš ku-u-ru-ri-ia-aḫ-ḫe-er nu-za A-BU-IA ku-wa-pí DINGIR-LIM-iš DÙ-at	KUB 31.137+:{1} obv. I 4; KUB 31.137+:{1} obv. I 5	
+2.3	2	KUB 23.125+	{1} obv. I 5	{M}ar-nu-an-da-aš-ma-za-kán ŠEŠ-IA A-NA {GIŠ}GU.ZA A-BI-ŠU e-ša-at EGIR-an-ma-aš	KUB 31.137+:{1} obv. I 6; KUB 31.137+:{1} obv. I 7	
+2.4	2	KUB 23.125+	{1} obv. I 6	ir-ma-li-ia-at-ta-at-pát ma-aḫ-ḫa-an-ma KUR.KUR{MEŠ} {LÚ}KÚR {M}ar-nu-an-da-an ŠEŠ-IA ir-ma-an	KUB 31.137+:{1} obv. I 7; KUB 31.137+:{1} obv. I 8	
+2.5	2	KUB 23.125+	{1} obv. I 7	iš-ta-ma-aš-šer nu KUR.KUR{MEŠ} {LÚ}KÚR ku-u-ru-ri-ia-aḫ-ḫi-iš-ke-u-an da-a-er	KUB 31.137+:{1} obv. I 9; KUB 31.137+:{1} obv. I 10	
+3.1	3	KUB 23.125+	{1} obv. I 8	ma-aḫ-ḫa-an-ma-za {M}ar-nu-an-da-aš ŠEŠ-IA DINGIR-LIM-iš ki-ša-at nu KUR.KUR! {LÚ}KÚR Ú-UL-ia ku-i-e-eš ku-u-ru-ri-ia-aḫ-ḫe-eš-ker	KUB 31.137+:{1} obv. I 11; KUB 31.137+:{1} obv. I 12	
+3.2	3	KUB 23.125+	{1} obv. I 9	nu a-pu-u-uš-ša KUR!.KUR{MEŠ} {LÚ}KÚR ku-u-ru-ri-ia-aḫ-ḫe-er nu a-ra-〈aḫ〉-zé-na-aš KUR.KUR {LÚ}KÚR ki-iš-ša-an	KUB 31.137+:{1} obv. I 13; KUB 31.137+:{1} obv. I 14	
+3.3	3	KUB 23.125+	{1} obv. I 10	me-mi-er A-BU-ŠU-wa-aš-ši ku-iš LUGAL KUR ḪAT-TI e-eš-ta nu-wa-ra-aš UR.SAG-iš LUGAL-uš e-eš-ta	KUB 31.137+:{1} obv. I 15; KUB 31.137+:{1} obv. I 16	
+3.4	3	KUB 23.125+	{1} obv. I 11	nu-wa-za KUR.KUR{MEŠ} {LÚ}KÚR tar-uḫ-ḫa-an ḫar-ta nu-wa-ra-aš-za DINGIR-LIM-iš DÙ-at DUMU-ŠU-ma-wa-aš-ši-za-kán	KUB 31.137+:{1} obv. I 16; KUB 31.137+:{1} obv. I 17; KUB 31.137+:{1} obv. I 18	
+3.5	3	KUB 23.125+	{1} obv. I 12	ku-iš A-NA {GIŠ}GU.ZA A-BI-ŠU e-ša-at nu-wa a-pa-a-aš-ša ka-ru-ú {LÚ}GURUŠ-an-za e-eš-ta	KUB 31.137+:{1} obv. I 18; KUB 31.137+:{1} obv. I 19	
+3.6	3	KUB 23.125+	{1} obv. I 13	nu-wa-ra-an ir-ma-li-at-ta-at nu-wa-za a-pa-a-aš-ša DINGIR-LIM-iš ki-ša-⸢at⸣	KUB 31.137+:{1} obv. I 20; KUB 31.137+:{1} obv. I 21	
+4.1	4	KUB 23.125+	{1} obv. I 14	ki-nu-un-ma-wa-za-kán ku-iš A-NA {GIŠ}GU.ZA A-BI-ŠU e-ša-at nu-wa-ra-aš DUMU-la-aš	KUB 31.137+:{1} obv. I 22; KUB 31.137+:{1} obv. I 23	
+4.2	4	KUB 23.125+	{1} obv. I 15	nu-wa KUR ḪAT-TI ZAG{ḪI.A} KUR ḪA-AT-TI-ia-wa Ú-UL TI-nu-zi	KUB 31.137+:{1} obv. I 23; KUB 31.137+:{1} obv. I 24	
+5.1	5	KUB 23.125+	{1} obv. I 16	A-BU-IA-ma-kán I-NA KUR {URU}mi-it-ta-an-ni ku-it an-da a-ša-an-du-le-eš-ke-⸢et⸣	KUB 31.137+:{1} obv. I 25; KUB 31.137+:{1} obv. I 26	
+5.2	5	KUB 23.125+	{1} obv. I 17	na-aš-kán a-ša-an-du-li an-da iš-ta-an-da-a-it ŠA {D}UTU {URU}a-ri-in-na-ma-kán GAŠAN-IA	KUB 31.137+:{1} obv. I 26; KUB 31.137+:{1} obv. I 27	
+5.3	5	KUB 23.125+	{1} obv. I 18	EZEN₄{ḪI.A} ša-ku-wa-an-da-re-eš-ke-er	KUB 31.137+:{1} obv. I 28	
+6.1	6	KUB 23.125+	{1} obv. I 19	ma-aḫ-ḫa-an-ma-za-kán {D}UTU-ŠI A-NA {GIŠ}GU.ZA A-BI-IA e-⸢eš⸣-ḫa-at nu-mu a-ra-aḫ-zé-na-aš KUR.KUR {LÚ}KÚR	KUB 31.137+:{1} obv. I 29; KUB 31.137+:{1} obv. I 30	
+6.2	6	KUB 23.125+	{1} obv. I 20	ku-i-e-eš ku-u-ru-ri-ia-aḫ-ḫe-er nu A-NA KUR {LÚ}KÚR na-wi₅ ku-it-ma-an ku-e-da-ni-ik-ki	KUB 31.137+:{1} obv. I 31; KUB 31.137+:{1} obv. I 32	
+6.3	6	KUB 23.125+	{1} obv. I 21	pa-a-un nu A-NA ŠA {D}UTU {URU}a-ri-in-na-pát GAŠAN-IA SAG.UŠ-aš A-NA EZEN₄{ḪI.A} EGIR-an ti-ia-nu-un	KUB 31.137+:{1} obv. I 32; KUB 31.137+:{1} obv. I 33	
+6.4	6	KUB 23.125+	{1} obv. I 22	[n]a-aš-za i-ia-nu-un nu A-NA {D}UTU {URU}a-ri-in-na GAŠAN-IA ŠU-an ša-ra-a e-ep-pu-un	KUB 31.137+:{1} obv. I 33; KUB 31.137+:{1+2} obv. I 34	
+6.5	6	KUB 23.125+	{1} obv. I 23	[nu] ki-iš-ša-an AQ-BI {D}UTU {URU}a-ri-in-na GAŠAN-IA a-ra-aḫ-zé-na-aš-wa-mu-za KUR.KUR {LÚ}KÚR ku-i-e-eš	KUB 31.137+:{1+2} obv. I 35; KUB 31.137+:{1+2} obv. I 36	
+6.6	6	KUB 23.125+	{1} obv. I 24	DUMU-la-an ḫal!-ze-eš-šer nu-wa-mu-za te-ep-nu-uš-ker nu-wa tu-el ŠA {D*}UTU {URU*}a-ri-in-na	KUB 31.137+:{1+2} obv. I 37; KUB 31.137+:{1+2} obv. I 38	
+6.7	6	KUB 23.125+	{1} obv. I 25	GAŠAN-IA ZAG{ḪI.A} da-an-na ša-an-ḫi-iš-ke-u-an da-a-er nu-wa-mu {D}UTU {URU}a-ri-in-na GAŠAN-IA	KUB 31.137+:{1+2} obv. I 38; KUB 31.137+:{1+2} obv. I 39	
+6.8	6	KUB 23.125+	{1} obv. I 26	kat-ta-an ti-ia nu-wa-mu-kán u-ni a-ra-aḫ-zé-na-aš KUR.KUR {LÚ}KÚR pé-ra-an ku-en-ni	KUB 31.137+:{1+2} obv. I 40	
+6.9	6	KUB 23.125+	{1} obv. I 27	nu-mu {D}UTU {URU}a-ri-in-na me-mi-an iš-ta-ma-aš-ta na-aš-mu kat-ta-an ti-⸢ia⸣-at	KUB 31.137+:{1+2} obv. I 41	
+6.10	6	KUB 23.125+	{1} obv. I 28	nu-za-kán A-NA {GIŠ}GU.ZA A-BI-IA ku-wa-pí e-eš-ḫa-at nu-za ke-e a-ra-aḫ-zé-na-aš	KUB 31.137+:{1+2} obv. I 42; KUB 31.137+:{1} obv. I 43	
+6.11	6	KUB 23.125+	{1} obv. I 29	KUR.KUR{MEŠ} {LÚ}KÚR I-NA MU 10{KAM} tar-uḫ-ḫu-un na-at-kán ku-e-nu-un	KUB 31.137+:{1} obv. I 44	
+7.1	7	KUB 23.125+	{1} obv. I 30	ŠA KUR {URU}dur-mi-it-ta-mu {URU}kà-aš-kà-aš ku-⸢u⸣-ru-ri-ia-aḫ-ta nu-mu za-aḫ-ḫi-ia	KUB 31.137+:{1} obv. I 45; KUB 31.137+:{1} obv. I 46	end: B I 46
+7.2	7	KUB 23.125+	{1} obv. I 31	nam-ma {URU}ka₄-aš-ka₄-aš ú-it-pát nu KUR {URU}dur-mi-it-ta GUL-an-ni-iš-ke-u-an [da-a-aš]	KUB 31.137+:{1} obv. I 47	‑ke‑u‑: B I 47; dāš restored by TLHdig
+7.3	7	KUB 23.125+	{1} obv. I 32	nu-uš-ši {D}UTU-ŠI pa-a-un nu ŠA KUR {URU}⸢kà⸣-aš-kà ku-⸢i⸣-e-eš SAG.DU{MEŠ} KUR.KUR{ME[Š} {U]R[U}ḫa-l]i-⸢ia-aš⸣	KBo 16.4:obv. I 2′; KUB 31.137+:{1} obv. I 48	
+7.4	7	KUB 23.125+	{1} obv. I 33	{URU}du-ud-du-uš-ga-aš-ša e-šer na-aš GUL-un na-aš IŠ-TU NAM.RA GU₄{ḪI.A} UDU{ḪI.A}	KBo 16.4:obv. I 3′; KUB 31.137+:{1} obv. I 49; KUB 31.137+:{1} obv. I 50	
+7.5	7	KUB 23.125+	{1} obv. I 34	[š]a-⸢ra⸣-a da-aḫ-ḫu-un na-aš {URU}KÙ.BABBAR-ši ar-ḫa ú-da-aḫ-ḫu-un	KBo 16.4:obv. I 4′; KUB 31.137+:{1} obv. I 51	
+7.6	7	KUB 23.125+	{1} obv. I 35	{URU}ḫa-li-la-an-ma {URU}du-ud-du-uš-ga-an-na ar-ḫa wa-ar-nu-nu-un	KBo 16.4:obv. I 5′; KUB 31.137+:{1} obv. I 52	beginning: B I 52
+8.1	8	KUB 23.125+	{1} obv. I 36	ma-aḫ-ḫa-an-ma KUR {URU}kà-aš-kà ŠA {URU}ḫa-li-la! Ù ŠA ⸢{URU}du⸣-ud-du-uš-ga ḫar-ni-in-ku-u-ar	KBo 16.4:obv. I 5′; KUB 31.137+:{1} obv. I 53; KUB 31.137+:{1} obv. I 54	beginning: B I 53
+8.2	8	KUB 23.125+	{1} obv. I 37	iš-ta-ma-aš-ta nu KUR {URU}kà-aš-kà ḫu-u-m[a-a]n an-da wa-ar-ri-eš-še-eš-ta	KBo 16.4:obv. I 6′; KUB 31.137+:{1} obv. I 55; KUB 31.137+:{1} obv. I 56	beginning: B I 55
+8.3	8	KUB 23.125+	{1} obv. I 38	[na-at-m]u MÈ-ia 〈〈aš〉〉 ú-it na-an {D}UTU-ŠI MÈ-ia-nu-un nu-mu {D}UTU {URU}a-ri-in-na	KBo 16.4:obv. I 7′; KUB 31.137+:{1} obv. I 57	
+8.4	8	KUB 23.125+	{1} obv. I 39	[GAŠAN-IA] {⸢D⸣}10 ⸢NIR⸣.GÁL EN-IA {D}me-ez-zu-ul-la-aš DINGIR{MEŠ} ḫu-u-ma-an-te-eš pé-ra-an ⸢ḫu⸣-i-e-er	KBo 16.4:obv. I 8′; KUB 31.137+:{1} obv. I 58; KUB 31.137+:{1} obv. I 59	
+8.5	8	KUB 23.125+	{1} obv. I 40	[nu-za ŠA KU]R {URU}kaš-kà ÉRIN{MEŠ} NA-RA-RÙ tar-uḫ-ḫu-un na-an-kán ku-e-nu-un	KBo 16.4:obv. I 9′; KUB 31.137+:{1} obv. I 60	nu-za ŠA: our restoration (TLHdig reads […]A); after 12.6
+8.6	8	KUB 23.125+	{1} obv. I 41	[nu-mu ŠA KUR {UR]U}dur-mi-it-ta {URU}kà-aš-kà-aš da-a!-an EGIR-pa ARAD-aḫ-ta-at	KBo 16.4:obv. I 10′; KUB 31.137+:{1} obv. I 61	nu-mu ŠA: our restoration
+8.7	8	KUB 23.125+	{1} obv. I 42	[nu-mu ÉRIN{MEŠ}] pé-eš-ke-u-an da-a-er		nu-mu ÉRIN{MEŠ}: our restoration, after the same sentence in III 26′
+9.1	9	KUB 23.125+	{1} obv. I 43	nam-ma {D}UTU-ŠI [EGI]R-pa ú-wa-nu-un nu-mu ŠA KUR {URU}iš-ḫu-pí-it-ta ku-it {URU}kà-aš-kà-aš	KBo 16.4:obv. I 11′; KUB 31.137+:{3+1} obv. I 63′; KUB 31.137+:{3+1} obv. I 64′	namma: B I 63′; {D}UTU-ŠI: B has it restored
+9.2	9	KUB 23.125+	{1} obv. I 44	[ku-u-ru-ri-ia-aḫ-ḫa-an ḫar-t]a nu-mu ÉRIN{MEŠ} Ú-UL pé-eš-ke-et nu {D}UTU-ŠI I-NA KUR {URU}iš-⸢ḫu-pí-it-ta⸣	KBo 16.4:obv. I 12′; KUB 31.137+:{3+1} obv. I 65′; KUB 31.137+:{3+1} obv. I 66′	kururiyaḫḫan: our restoration, after I 49
+9.3	9	KUB 23.125+	{1} obv. I 45	[pa-a-un nu {URU}x-ḫ]u-mi-eš-še-na-an GUL-un na-an IŠ-TU NAM.RA GU₄ UDU		pāun nu: our restoration; the town's name is half lost
+9.4	9	KUB 23.125+	{1} obv. I 46	[ša-ra-a da-aḫ-ḫu-un] na-an {URU}KÙ.BABBAR-ši ar-ḫa ú-da-aḫ-ḫu-un URU-⸢an-ma⸣ ar-ḫa		our restoration, after I 33–34
+9.5	9	KUB 23.125+	{1} obv. I 47	[wa-ar-nu-nu-un nu-za ŠA] KUR {URU}iš-ḫu-pí-it-ta {URU}kà-aš-kà da-a-an EGIR-pa ⸢ARAD-aḫ⸣-ḫu-un	KUB 31.137+:{3} obv. I 67′	our restoration, after I 35 and 41
+9.6	9	KUB 23.125+	{1} obv. I 48	nu-mu ÉRIN{MEŠ} [pé-eš-ke-u-an da-a-e]r nu ki-i I-NA MU 1{KAM} i-ia-nu-un	KUB 31.137+:{1} obv. II 5′; KUB 31.137+:{1} obv. II 6′	nu-mu ÉRIN{MEŠ}: B II 5′; the rest our restoration, after I 42
+10.1	10	KUB 23.125+	{1} obv. I 49	MU-an-ni-ma [ p]a-a-un nu-mu KUR {URU}ti-pí-ia ku-it ku!-u-ru〈〈aš〉〉-ri-ia-aḫ-ḫa-〈an〉 ḫar-ta	KUB 31.137+:{1} obv. II 7′; KUB 31.137+:{1} obv. II 8′	beginning: B II 7′
+10.2	10	KUB 23.125+	{1} obv. I 50	[ ] nu {D}UTU-ŠI {URU}kat-ḫa-id-du-wa-an GUL-⸢un⸣	KUB 31.137+:{1} obv. II 9′	nu: B II 9′
+10.3	10	KUB 23.125+	{1} obv. I 51	na-an IŠ-TU [NAM.RA GU₄ UDU ša-ra-a da-aḫ-ḫu-un na-an {URU}K]Ù.⸢BABBAR⸣-ši ar-ḫa ú-da-aḫ-ḫu-un	KUB 31.137+:{1} obv. II 10′; KUB 31.137+:{1} obv. II 11′	beginning: B II 10′; the rest our restoration, after I 33–34
+10.4	10	KUB 23.125+	{1} obv. I 52	[URU-an-ma ar-ḫa wa-ar-nu-nu-u]n		URU-an-ma arḫa: our restoration, after I 46–47
+11.1	11	KUB 23.125+	{1} obv. I 53	nam-ma [ ú-wa]-nu-un nu KUR {URU}iš-ḫu-pí-it-ta ku-it	KUB 31.137+:{1} obv. II 12′; KUB 31.137+:{1} obv. II 13′	beginning: B II 12′
+11.2	11	KUB 23.125+	{1} obv. I 54	na-at-za [ d]a-⸢a⸣-an EGIR-pa tar-uḫ-ta nu-⸢kán⸣ a-pí-ia	KUB 31.137+:{1} obv. II 14′	beginning: B II 14′
+11.3	11	KUB 23.125+	{1} obv. I 55	ku-i-e-eš [ ] iš-pár-te-er	KUB 31.137+:{1} obv. II 15′	beginning: B II 15′ (there restored in part)
+11.4	11	KUB 23.125+	{1} obv. I 56	{M}nu-un-nu-ta-aš [ ]x na-aš-kán I-NA KUR {URU}kà-aš-kà x	KUB 31.137+:{1} obv. II 16′; KUB 31.137+:{1} obv. II 17′	the name: B II 16′
+11.5	11	KUB 23.125+	{1} obv. I 57	[ -r]a-aš-ta		
+11.6	11	KUB 23.125+	{1} obv. I 58	[ ]x SAG.DU{MEŠ} ⸢BAL⸣		
+11.7	11	KUB 23.125+	{1} obv. I 59	[ ] nu {D}UTU-ŠI {URU}⸢kam⸣-ma-ma-an	KUB 31.137+:{1+4} obv. II 21′; KUB 31.137+:{1+4} obv. II 22′	nu: B II 21′
+11.8	11	KUB 23.125+	{1} obv. I 60	[GUL-un] nu-mu [{D}UTU] {URU}a-ri-in-na GAŠAN-IA [{D}10 NIR.GÁL EN-IA] {D}me-ez-zu-ul-la-aš	KUB 31.137+:{1+4} obv. II 22′; KUB 31.137+:{1+4} obv. II 23′	nu-mu … GAŠAN-IA: B II 22′–23′; the rest our restoration, the formula of I 38–39
+11.9	11	KUB 31.137+	{1+4} obv. II 24′	DINGIR{MEŠ} [ḫu-u-ma-an-te-eš pé-ra-an ḫ]u-u-[i-e-er]		
+11.10	11	KUB 31.137+	{1+4} obv. II 25′	nu-za [{URU}kam-ma-ma-an tar-u]ḫ-ḫu-un [na-an I]Š-[TU NAM.RA]		the name, na-an and NAM.RA: our restoration
+11.11	11	KUB 31.137+	{1+4} obv. II 26′	GU₄ UDU [ša-ra-a da-aḫ-ḫu-un] na-an ⸢{URU}ḫa⸣-a[t-tu-ši]		our restoration, after I 33–34
+11.12	11	KUB 31.137+	{1+4} obv. II 27′	ar-ḫ[a ú-da-aḫ-ḫu-un URU-an-m]a ar-ḫa wa-a[r-nu-nu-un]		udaḫḫun: our restoration
+11.13	11	KUB 31.137+	{1+4} obv. II 28′	nu ki-[i I-NA MU 1{KAM} i-ia-n]u-un		INA MU 1{KAM}: our restoration, the closing sentence of every year
+12.1	12	KUB 31.137+	{1} obv. II 52″	[I-NA {URU}ti-ik-ku-u]k-ku-wa ⸢EGIR-an za-aḫ-ḫi⸣-i[a		
+12.2	12	KUB 31.137+	{1} obv. II 53″	[na-an? {D}UTU-ŠI za-a]ḫ-ḫi-ia-nu-un nu-mu {D}UTU {URU}[a-ri-in-na]		na-an: our restoration
+12.3	12	KUB 31.137+	{1} obv. II 54″	[GAŠAN-IA {D}10 NIR.GÁ]L EN-IA {D}me-ez-zu-ul-la-aš [DINGIR{MEŠ}-ia]		our restoration: the formula of I 38–39
+12.4	12	KUB 31.137+	{1} obv. II 55″	[ḫu-u-ma-an-te]-⸢eš⸣ pé-ra-an ḫu-i-e-er nu-za {LÚ}[KÚR]		
+12.5	12	KUB 31.137+	{1} obv. II 56″	[tar-uḫ-ḫu-un] na-an-kán ku-e-nu-un nu {URU}ti-i[k-ku-uk-ku-wa-an]		our restoration, after I 40
+12.6	12	KUB 31.137+	{1} obv. II 57″	[ar-ḫa] wa-ar-nu-nu-un KUR {URU}da-aš-ma-[ḫa-ma]		arḫa: our restoration
+12.7	12	KUB 31.137+	{1} obv. II 58″	[ar-ḫa] ⸢wa-ar-nu-nu-un⸣		arḫa: our restoration
+13.1	13	KUB 23.125+	{1} obv. II 1	nam-ma [pa-ra]-⸢a⸣ ⸢I⸣-[N]A {URU}iš-ḫu-pí-⸢it-ta pa-a-un nu {URU}pal-ḫu⸣-i[š-ša-a]n	KUB 31.137+:{1} obv. II 3‴; KUB 31.137+:{1} obv. II 4‴	
+13.2	13	KUB 23.125+	{1} obv. II 2	GUL-un nu-mu-uš-⸢ša-an⸣ I-NA {URU}pal-ḫu-iš-ša EGIR-an ⸢{LÚ}?KÚR? {URU}?pí⸣-*iš*-ḫu-ru-⸢uš⸣	KUB 31.137+:{1} obv. II 5‴	
+13.3	13	KUB 23.125+	{1} obv. II 3	*MÈ-ia ti-ia-at na-an* za-aḫ-ḫi-ia-nu-un nu-mu {D}UTU {URU}a-ri-in-na GAŠAN-IA		
+13.4	13	KUB 23.125+	{1} obv. II 4	{D}10 NIR.GÁL BE-LÍ-IA {D}me-ez-zu-ul-la-aš DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-i-e-er		
+13.5	13	KUB 23.125+	{1} obv. II 5	nu-kán {LÚ}KÚR pí-iš-ḫu-ru-un I-NA {URU}pal-ḫu-iš-ša EGIR-an ku-e-nu-un	KUB 31.137+:{1} obv. II 6‴; KUB 31.137+:{1} rev. III 1′; KUB 31.137+:{1} rev. III 2′	
+13.6	13	KUB 23.125+	{1} obv. II 6	nam-ma URU-an ar-ḫa wa-ar-nu-nu-un	KUB 31.137+:{1} rev. III 2′	
+14.1	14	KUB 23.125+	{1} obv. II 7	nam-ma {URU}pal-ḫu-iš-ša-az EGIR-pa I-NA {URU}⸢KÙ.BABBAR⸣-TI ú-wa-nu〈〈nu〉〉-un	KUB 31.137+:{1} rev. III 3′	
+14.2	14	KUB 23.125+	{1} obv. II 8	nu-⸢za⸣ ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} ni-ni-in-ku-un nam-ma a-pé-e-da-ni MU-TI I-NA KUR {URU}ar-za-u-wa	KUB 31.137+:{1} rev. III 4′; KUB 31.137+:{1} rev. III 5′	KUR {URU}: B III 5′
+14.3	14	KUB 23.125+	{1} obv. II 9	i-ia-an-ni-ia-nu-un-pát A-NA {M}u-uḫ-ḫa-LÚ-ma LÚ ṬE₄-MA u-i-ia-nu-un	KUB 31.137+:{1} rev. III 6′	
+14.4	14	KUB 23.125+	{1} obv. II 10	nu-uš-ši ḫa-at-ra-a-nu-un ARAD{MEŠ}-IA-wa-at-ták-kán ku-i-e-eš an-da ú-e-er	KUB 31.137+:{1} rev. III 7′; KUB 31.137+:{1} rev. III 8′	
+14.5	14	KUB 23.125+	{1} obv. II 11	⸢nu-wa-ra-aš-ta⸣ EGIR-pa ku-it ú-e-wa-ak-ki-nu-un nu-wa-ra-aš-mu 〈〈EGIR-pa〉〉	KUB 31.137+:{1} rev. III 9′; KUB 31.137+:{1} rev. III 10′	
+14.6	14	KUB 23.125+	{1} obv. II 12	EGIR-pa Ú-UL pa-iš-ta nu-wa-mu-za DUMU-la-an ḫal-zi-eš-še-eš-ta	KUB 31.137+:{1} rev. III 10′; KUB 31.137+:{1} rev. III 11′	
+14.7	14	KUB 23.125+	{1} obv. II 13	nu-wa-mu-za te-ep-nu-uš-ke-et ki!-nu-na-wa e-ḫu nu-wa za-aḫ-ḫi-ia-u-wa-aš-ta-ti	KUB 31.137+:{1} rev. III 12′; KUB 31.137+:{1} rev. III 13′	
+14.8	14	KUB 23.125+	{1} obv. II 14	nu-wa-an-na-aš {D}10 BE-LÍ-IA DI-NAM ḫa-an-na-⸢a⸣-ú	KUB 31.137+:{1} rev. III 13′; KUB 31.137+:{1} rev. III 14′	
+15.1	15	KUB 23.125+	{1} obv. II 15	ma-aḫ-ḫa-an-ma i-ia-aḫ-ḫa-at *nu GIM*-an I-NA {ḪUR.SAG}la-wa-ša a-*ar*-ḫu-un	KUB 31.137+:{1} rev. III 15′; KUB 31.137+:{1} rev. III 16′	
+15.2	15	KUB 23.125+	{1} obv. II 16	nu-za {D}10 NIR.GÁL EN-IA pa-ra-a ḫa-an-da-an-da-a-tar te-ek-ku-uš-ša-nu-ut	KUB 31.137+:{1} rev. III 16′; KUB 31.137+:{1} rev. III 17′	
+15.3	15	KUB 23.125+	{1} obv. II 17	nu {GIŠ}kal-mi-ša-na-an ši-ia-a-it nu {GIŠ}kal-mi-ša-na-an am-me-el KARAŠ{ḪI.A}-IA	KUB 31.137+:{1} rev. III 18′; KUB 31.137+:{1} rev. III 19′	
+15.4	15	KUB 23.125+	{1} obv. II 18	uš-ke-et KUR {URU}ar-za-u-wa-ia-an uš-ke-et nu {GIŠ}kal-mi-ša-na-aš pa-it	KUB 31.137+:{1} rev. III 19′; KUB 31.137+:{1} rev. III 20′	
+15.5	15	KUB 23.125+	{1} obv. II 19	nu KUR {URU}ar-za-u-wa GUL-aḫ-ta ŠA {M}u-uḫ-⸢ḫa⸣-LÚ-ia {URU}a-pa-a-ša-an ⸢URU-an⸣ GUL-aḫ-ta	KUB 31.137+:{1} rev. III 20′; KUB 31.137+:{1} rev. III 21′	
+15.6	15	KUB 23.125+	{1} obv. II 20	{M}u-uḫ-ḫa-LÚ-na gi-nu-uš-šu-uš a-še-eš-ta na-aš ir-ma-li-ia-at-⸢ta⸣-at	KUB 31.137+:{1} rev. III 22′; KUB 31.137+:{1} rev. III 23′	
+15.7	15	KUB 23.125+	{1} obv. II 21	nu ma-aḫ-ḫa-an {M}u-uḫ-ḫa-LÚ-iš GIG-at na-aš-mu nam-ma za-aḫ-ḫi-ia	KUB 31.137+:{1} rev. III 24′	
+15.8	15	KUB 23.125+	{1} obv. II 22	me-na-aḫ-ḫa-an-da Ú-UL ú-it nu-mu-kán *〈〈nu-mu-kán〉〉* {M}SUM-ma-{D}KAL-an DUMU-ŠU	KUB 31.137+:{1} rev. III 25′	
+15.9	15	KUB 23.125+	{1} obv. II 23	QA-DU ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} me-na-aḫ-ḫa-an-da pa-ra-a na-eš-ta	KUB 31.137+:{1} rev. III 26′; KUB 31.137+:{1} rev. III 27′	
+15.10	15	KUB 23.125+	{1} obv. II 24	na-aš-mu I-NA {ÍD}a-aš-tar-pa I-NA {URU}wa-al-ma-a MÈ-ia ti-ia-at	KUB 31.137+:{1} rev. III 27′; KUB 31.137+:{1} rev. III 28′	
+15.11	15	KUB 23.125+	{1} obv. II 25	na-an {D}UTU-ŠI za-aḫ-ḫi-ia-nu-un nu-mu {D}UTU {URU}a-ri-in-na GAŠAN-IA	KUB 31.137+:{1} rev. III 29′	
+15.12	15	KUB 23.125+	{1} obv. II 26	{D}10 NIR.GÁL BE-LÍ-⸢IA⸣ {D}⸢me⸣-ez-zu-ul-⸢la⸣-aš DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-i-e-er	KUB 31.137+:{1} rev. III 30′; KUB 31.137+:{1} rev. III 31′	
+15.13	15	KUB 23.125+	{1} obv. II 27	nu-za {M}SUM-ma-{D}KAL-an DUMU {M}u-u[ḫ-ḫ]a-LÚ QA-DU ÉRIN{MEŠ}-ŠU ANŠE.KUR.RA{MEŠ}-ŠU tar-uḫ-ḫu-un	KUB 31.137+:{1} rev. III 32′	DUMU: B III 32′
+15.14	15	KUB 23.125+	{1} obv. II 28	na-an-kán ku-e-nu-un ⸢nam⸣-ma-⸢an EGIR-an-pát⸣ AṢ-BAT nu-kán I-NA KUR {URU}ar-za-u-wa	KUB 31.137+:{1} rev. III 33′; KUB 31.137+:{1} rev. III 34′	na-: B III 33′
+15.15	15	KUB 23.125+	{1} obv. II 29	[pár]-ra-an-da pa-a-un nu ⸢I-NA⸣ {URU}a-pa-a-ša A-NA URU-LIM	KUB 31.137+:{1} rev. III 35′	
+15.16	15	KUB 23.125+	{1} obv. II 30	ŠA {M}u-uḫ-ḫa-LÚ an-da-an pa-a-un nu-mu {M}uḫ-ḫa-LÚ-iš Ú-UL ma-az-za-aš-ta	KUB 31.137+:{1} rev. III 36′	
+15.17	15	KUB 23.125+	{1} obv. II 31	na-aš-mu-kán ḫu-u-wa-iš na-aš-kán a-ru-ni pár-ra-an-da		
+15.18	15	KUB 23.125+	{1} obv. II 32	gur-ša-u-wa-na-an-za pa-it na-aš-kán a-pí-ia an-da e-eš-ta	KUB 31.137+:{1} rev. III 38′	
+16.1	16	KUB 23.125+	{1} obv. II 33	KUR {URU}ar-za-u-wa-ma-kán ḫu-u-ma-an pár-aš-ta nu ku-i-e-eš NAM.RA I-⸢NA {ḪUR.SAG⸣}a-ri-in-na-an-da	KUB 31.137+:{1} rev. III 39′; KUB 31.137+:{1} rev. III 40′	
+16.2	16	KUB 23.125+	{1} obv. II 34	pa-a-er nu-za-kán {ḪUR.SAG}a-ri-in-na-an-da-an e-ep-per *ku-i-e-eš*-ma NAM.RA{ḪI.A}	KUB 31.137+:{1} rev. III 41′	
+16.3	16	KUB 23.125+	{1} obv. II 35	pa-ra-⸢a⸣ I-NA {URU}pu-ú-ra-an-da pa-a-er nu-za-kán 〈〈nu-za-kán〉〉 {URU}pu-ra-an-da-an e-ep-per	KUB 31.137+:{1} rev. III 42′	
+16.4	16	KUB 23.125+	{1} obv. II 36	ku-i-e-eš-ma-kán NAM.RA{MEŠ} a-ru-ni pár-ra-an-da IT-TI {M}uḫ-ḫa-LÚ pa-a-er	KUB 31.137+:{1} rev. III 43′; KUB 31.137+:{1} rev. III 44′	
+16.5	16	KUB 23.125+	{1} obv. II 37	⸢nu⸣ {D}UTU-ŠI I-NA {ḪUR.SAG}a-*ri*-in-na-an-da A-NA NAM.RA EGIR-an-da pa-a-un	KUB 31.137+:{1} rev. III 45′	
+16.6	16	KUB 23.125+	{1} obv. II 38	nu {ḪUR.SAG}a-ri-in-na-an-da-an za-aḫ-ḫi-ia-nu-un *nu-mu {D}UTU {URU}⸢PÚ⸣-na* ⸢GAŠAN⸣-IA 〈〈x-er〉〉	KUB 31.137+:{1} rev. III 46′	
+16.7	16	KUB 23.125+	{1} obv. II 39	{D}10 NIR.GÁL BE-LÍ-IA *{D}me-ez-zu-ul-la-aš DINGIR{MEŠ}-ia* ḫu-u-ma-an-te-eš pé-ra-an	KUB 31.137+:{1} rev. III 47′; KUB 31.137+:{1} rev. III 48′	
+16.8	16	KUB 23.125+	{1} obv. II 40	⸢ḫu!-u!⸣ -i-e-er *〈〈x〉〉* nu-za {ḪUR.SAG}a-ri-in-na-an-da-an tar-uḫ-ḫu-un	KUB 31.137+:{1} rev. III 48′; KUB 31.137+:{1+5} rev. III 49′/1′	
+16.9	16	KUB 23.125+	{1} obv. II 41	nu-za {D}UTU-ŠI ku-in NAM.RA ⸢I-NA⸣ É LUGAL ú-wa-te-nu-un	KUB 31.137+:{1+5} rev. III 49′/1′	
+16.10	16	KUB 23.125+	{1} obv. II 42	⸢na⸣-aš 1 SIG₇ 5 LI-IM 5 ME NAM.RA ⸢e⸣-eš-ta {URU}KÙ.BABBAR-aš-ma-za EN{MEŠ} ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ}-ia	KUB 31.137+:{1+5} rev. III 50′/2′; KUB 31.137+:{1+5} rev. III 51′/3′	
+16.11	16	KUB 23.125+	{1} obv. II 43	ku-in NAM.RA{MEŠ} ú-wa-te-et nu-uš-ša-an kap-pu-u-wa-u-wa-ar	KUB 31.137+:{1+5} rev. III 52′/4″	
+16.12	16	KUB 23.125+	{1} obv. II 44	NU.GÁL e-eš-ta nam-ma-kán NAM.RA{MEŠ} {URU}⸢KÙ⸣.BABBAR-ši pa-ra-a	KUB 31.137+:{1+5} rev. III 53′/5″	
+16.13	16	KUB 23.125+	{1} obv. II 45	ne-eḫ-ḫu-un *na-an ar-ḫa ú-wa-te-er*	KUB 31.137+:{5} rev. III 54′/6″	
+17.1	17	KUB 23.125+	{1} obv. II 46	*nu*-za ma-aḫ-ḫa-an {ḪUR.SAG}a-ri-in-na-an-da-an tar-uḫ-ḫu-un	KUB 31.137+:{5} rev. III 55′/7″	
+17.2	17	KUB 23.125+	{1} obv. II 47	nam-ma EGIR-pa I-NA {ÍD}a-aš-tar-pa ú-wa-nu-un nu-za BÀD KARAŠ	KUB 31.137+:{5} rev. III 55′/8″	
+17.3	17	KUB 23.125+	{1} obv. II 48	I-NA {ÍD}aš-tar-pa wa-aḫ-nu-nu-un nu-za EZEN₄ MU-TI a-pí-ia i-ia-nu-un	KUB 31.137+:{5} rev. III 56′/9″	
+17.4	17	KUB 23.125+	{1} obv. II 49	nu ki-i *I-NA MU 1{KAM}* *i-ia-nu-un*		
+18.1	18	KUB 23.125+	{1} obv. II 50	⸢ma-aḫ-ḫa⸣-an-ma ⸢ḫa-me-eš-ḫa-an⸣-za ki-ša-at nu {M}u-uḫ-ḫa-LÚ-iš ku-it ⸢GIG-at⸣		
+18.2	18	KUB 23.125+	{1} obv. II 51	n[a-aš-ká]n a-⸢ru-ni⸣ an-da e-eš-ta DUMU{MEŠ}-ŠU-NU-ia-aš-ši kat-ta-an e-šer		
+18.3	18	KUB 23.125+	{1} obv. II 52	nu-⸢kán⸣ {M}u-uḫ-ḫa-LÚ-iš a-ru-ni an-da BA.ÚŠ DUMU{MEŠ}-ŠU-NU-ma-za ar-ḫa		
+18.4	18	KUB 23.125+	{1} obv. II 53	⸢šar⸣-ra-an-⸢da⸣-at nu-kán 1-aš ŠÀ A.AB.BA-pát e-eš-ta 1-aš-ma-kán	KUB 31.137+:{1} rev. IV 1′; KUB 31.137+:{1} rev. IV 3′	
+18.5	18	KUB 23.125+	{1} obv. II 54	{M}ta-pa-la-⸢zu⸣-na-ú-li-iš a-ru-na-az ar-ḫa ú-it nu-kán KUR {URU}ar-za-u-wa ku-it ḫu-u-ma-an	KUB 31.137+:{1} rev. IV 5′	the name: B IV 2′
+18.6	18	KUB 23.125+	{1} obv. II 55	[ ] ⸢I-NA {URU⸣}pu-ra-an-da ša-ra-a pa-a-*an* e-eš-ta	KUB 31.137+:{1} rev. IV 6′	TLHdig: x [x x x x]; five signs lost in both copies
+18.7	18	KUB 23.125+	{1} obv. II 56	nu-kán {M}ta-pa-⸢la-zu-na⸣-wa-liš I-NA {URU}pu-ra-an-da ša-ra-a pa-it		nu-kán and the name: B IV 5′
+19.1	19	KUB 23.125+	{1} obv. II 57	ma-aḫ-ḫa-an-ma-za-kán EZEN₄ MU-TI kar-ap-pu-un nu I-NA {URU}pu-ra-an-d[a M]È-ia pa-a-⸢un⸣	KUB 31.137+:{1} rev. IV 7′; KUB 31.137+:{1} rev. IV 8′	beginning: B IV 7′; TLHdig restores […{URU}ḪA-AT]-TI in the lead, but B shows that the signs are MU-TI
+19.2	19	KUB 23.125+	{1} obv. II 58	nu-kán {M}ta-p[a]-la-zu-na-wa-liš IŠ-TU ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} {URU}pu-ra-an-⸢da⸣-za kat-ta ú-⸢et⸣	KUB 31.137+:{1} rev. IV 9′; KUB 31.137+:{1} rev. IV 10′	beginning: B IV 9′
+19.3	19	KUB 23.125+	{1} obv. II 59	[na-aš-m]u za-aḫ-ḫi-ia me-⸢na-aḫ-ḫa-an-da⸣ ú-et na-aš-mu-kán A-NA A.ŠÀ A.GÀR-ŠU	KUB 31.137+:{1} rev. IV 11′	
+19.4	19	KUB 23.125+	{1} obv. II 60	an-da MÈ-ia ti-ia-at na-⸢an⸣ {D}UTU-ŠI MÈ-ia-nu〈〈nu〉〉-un	KUB 31.137+:{1} rev. IV 12′	anda: B IV 12′
+19.5	19	KUB 23.125+	{1} obv. II 61	nu-mu {D}UTU {URU}a-ri-in-na GA[ŠAN-I]A {⸢D⸣}10 NIR.GÁL ⸢BE⸣-LÍ-IA	KUB 31.137+:{1} rev. IV 13′	nu-mu: B IV 13′
+19.6	19	KUB 23.125+	{1} obv. II 62	{D}me-ez-zu-ul-la-*aš* DINGIR{MEŠ}-ia ḫ[u-u-ma-an-t]e-eš pé-ra-an ⸢ḫu⸣-u-i-e-er nu-za {M}tá-pa-la-zu-na-ú-wa-li-⸢in⸣	KUB 31.137+:{1} rev. IV 14′; KUB 31.137+:{1} rev. IV 15′	beginning: B IV 14′
+19.7	19	KUB 23.125+	{1} obv. II 63	QA-DU ÉRIN{MEŠ}-ŠU ANŠE.KUR.RA{MEŠ}-Š[U t]ar-uḫ-ḫu-un na-an-kán ku-e-nu-un	KUB 31.137+:{1} rev. IV 16′	QA-DU: B IV 16′
+19.8	19	KUB 23.125+	{1} obv. II 64	nam-ma-an EGIR-an AṢ-BAT nu pa-a-un {URU}pu-ra-an-da-an an-⸢da⸣ wa-aḫ-nu-nu-un	KUB 31.137+:{1} rev. IV 17′; KUB 31.137+:{1} rev. IV 18′	beginning: B IV 17′
+19.9	19	KUB 23.125+	{1} obv. II 65	[na-an an-da] ḫa-at-ke-eš-nu-nu-un nu-uš-ši-kán ú-i-⸢da-a-ar⸣ ar-⸢ḫa⸣ da-aḫ-ḫu-un	KUB 31.137+:{1} rev. IV 18′; KUB 31.137+:{1} rev. IV 19′	na-an: our restoration; anda: TLHdig
+20.1	20	KUB 23.125+	{1} obv. II 66	nu-kán ma-aḫ-ḫa-an {URU}pu-ra-an-da-an an-da ḫa-at-ke-eš-nu-nu-un	KUB 31.137+:{1} rev. IV 20′	beginning: B IV 20′
+20.2	20	KUB 23.125+	{1} obv. II 67	nu-kán {M}ta-pa-la-z[u-n]a-ú-liš ku-iš DUMU {M}u-uḫ-ḫa-LÚ I-NA {URU}pu-ra-an-da še-er e-*eš*-ta	KUB 31.137+:{1} rev. IV 21′; KUB 31.137+:{1} rev. IV 22′	beginning: B IV 21′
+20.3	20	KUB 23.125+	{1} obv. II 68	na-aš na-aḫ-šar-⸢ri⸣-[ia]-at-ta-at na-aš-kán {URU}pu-ra-an-da-za GE₆-az kat-⸢ta⸣ ḫu-wa-iš	KUB 31.137+:{1} rev. IV 23′; KUB 31.137+:{1} rev. IV 24′	beginning: B IV 23′
+20.4	20	KUB 23.125+	{1} obv. II 69	[nu-za DAM-SÚ DUMU{MEŠ}-ŠU] NAM.RA{MEŠ}-ia ša-ra-am-na-az pé-ra-an ḫu-u-i-nu-ut	KUB 31.137+:{1} rev. IV 25′	NAM.RA: B IV 25′; the rest our restoration, after II 72 // B IV 29′
+20.5	20	KUB 23.125+	{1} obv. II 70	na-an-kán {URU}pu-ra-an-da-za kat-ta pé-e-ḫu-te-et	KUB 31.137+:{1} rev. IV 26′	beginning: B IV 26′
+21.1	21	KUB 23.125+	{1} obv. II 71	[ma-a]ḫ-ḫa-an-ma {D}[UTU-ŠI iš-t]a-ma-aš-šu-un {URU}tá-pa-la-zu-*⸢na⸣-ú-⸢liš-wa⸣*-kán	KUB 31.137+:{1} rev. IV 27′; KUB 31.137+:{1} rev. IV 28′	beginning: B IV 27′
+21.2	21	KUB 23.125+	{1} obv. II 72	[kat-t]a ḫu-u-wa-a-iš DAM-SÚ-ia-wa-za DUMU{MEŠ}-ŠU NAM.RA{MEŠ}-ia	KUB 31.137+:{1} rev. IV 28′; KUB 31.137+:{1} rev. IV 29′	beginning: B IV 28′–29′ (the lead has only the signs before ‑wa‑za, read ‑m]a by TLHdig)
+21.3	21	KUB 23.125+	{1} obv. II 73	ša-ra-a-am-na-za pé-ra-an ḫu-u-i-nu-ut nu-wa-ra-an-kán kat-ta pé-e-ḫu-te-et	KUB 31.137+:{1} rev. IV 29′; KUB 31.137+:{1} rev. IV 30′	beginning: B IV 29′–30′
+21.4	21	KUB 23.125+	{1} obv. II 74	nu-uš-ši [ÉRIN{MEŠ}] ANŠE.KUR.RA{MEŠ} EGIR-an-da u-i-ia-nu-un	KUB 31.137+:{1} rev. IV 31′; KUB 31.137+:{1} rev. IV 32′	beginning: B IV 31′; ÉRIN{MEŠ}: our restoration
+21.5	21	KUB 23.125+	{1} obv. II 75	na-at {M}ta-pa-la-zu-na-ú-li-in ⸢KASKAL⸣-ši EGIR-an-da ta-ma-aš-⸢šer⸣	KUB 31.137+:{1} rev. IV 32′; KUB 31.137+:{1} rev. IV 33′	beginning: B IV 32′
+21.6	21	KUB 23.125+	{1} obv. II 76	nu-uš-ši-kán DAM-SÚ DUMU{MEŠ}-ŠU NAM.RA{MEŠ}-ia ar-ḫa da-a-er na-⸢an⸣ EGIR-pa	KUB 31.137+:{1} rev. IV 33′; KUB 31.137+:{1} rev. IV 34′	beginning: B IV 33′–34′
+21.7	21	KUB 23.125+	{1} obv. II 77	ú-wa-[te-er] {M}ta-pa-la-zu-na-ú-li-iš-ma-kán 1-aš SAG.DU-aš *iš-pár*-za-aš-⸢ta⸣	KUB 31.137+:{1} rev. IV 35′; KUB 31.137+:{1} rev. IV 36′	beginning: B IV 35′
+21.8	21	KUB 23.125+	{1} obv. II 78	NAM.RA-ma-kán ku-in KASKAL-ši ta-[ma-aš-šer] na-an-za-an ÉRIN{MEŠ}-pát ANŠE.KUR.RA{⸢MEŠ⸣} da-a-aš	KUB 31.137+:{1} rev. IV 36′; KUB 31.137+:{1} rev. IV 37′	beginning: B IV 36′–37′
+22.1	22	KUB 23.125+	{1+2} obv. II 79	ma-aḫ-[ḫa-an-ma-k]án ú-wa-nu-un [I]-NA U[D ] {URU}pu-ra-an-da-an an-da ḫa-at-k[e-e]š-nu-⸢nu⸣-[u]n	KUB 31.137+:{1} rev. IV 38′; KUB 31.137+:{1} rev. IV 39′	beginning: B IV 38′–39′
+22.2	22	KUB 23.125+	{1+2} obv. II 80	[na-an za-aḫ-ḫi-ia-nu]-⸢un⸣		na-an: our restoration; an erasure follows
+22.3	22	KUB 23.125+	{1+2} obv. II 81	[nu-mu {D}UTU {URU}a-ri-in-na GAŠAN-IA {D}10 NIR.GÁL EN-I]A {D}me-ez-zu-ul-la-[aš]		our restoration: the formula of I 38–39
+22.4	22	KUB 23.125+	{1+2} obv. II 82	[DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-u-i-e-er nu-z]a {URU}pu-ra-an-da-a[n tar-u]ḫ-⸢ḫu-un⸣		our restoration: the same formula
+22.5	22	KUB 23.125+	{1+2} obv. II 83	[nu-za {D}UTU-ŠI ku-in NAM.RA I-NA É LUGAL ú-wa-te-nu-un n]a-aš 1 SIG₇ 5! L[I-IM x M]E ⸢NAM⸣.RA		our restoration: the formula of II 41–42
+22.6	22	KUB 23.125+	{1+2} obv. II 84	[e-eš-ta {URU}KÙ.BABBAR-aš-ma-za EN{MEŠ} ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ}]-ia ku-i[n NAM.R]A GU₄ UDU		our restoration: the same formula
+22.7	22	KUB 23.125+	{1+2} obv. II 85	[ú-wa-te-et nu-uš-ša-an kap-pu-u-wa-u-wa-ar NU.GÁL e-e]š-t[a]		our restoration: the same formula
+22.8	22	KUB 23.125+	{1+2} obv. II 86	[nam-ma-an-kán {URU}KÙ.BABBAR-ši pa-ra-a ne-eḫ-ḫu-un na-an ar-ḫa] ⸢ú-wa-te-er⸣		our restoration: the formula of II 44–45
+23.1	23	KUB 23.125+	{1+2} rev. III 1′/4′	[ ] x x [x DUM]U {M}u-uḫ-⸢ḫa⸣-LÚ		
+23.2	23	KUB 23.125+	{1+2} rev. III 2′/5′	[ n]a-aš-ká[n a-r]u-na-az		
+23.3	23	KUB 23.125+	{1+2} rev. III 3′/6′	[ I]T-TI LU[GAL KU]R aḫ-ḫi-ia-wa-a		
+23.4	23	KUB 23.125+	{1+2} rev. III 4′/7′	[ I]Š-TU {GIŠ}[M]Á u-i-ia-⸢nu-un⸣		
+23.5	23	KUB 23.125+	{1+2} rev. III 5′/8′	[ pé-eš]-ta na-an-kán ⸢ar⸣-ḫa ú-wa-te-er		
+23.6	23	KUB 23.125+	{1+2} rev. III 6′/9′	[ a]r-ḫa ú-wa-te-er		
+23.7	23	KUB 23.125+	{1+2} rev. III 7′/10′	[ ] x Ù IŠ-TU NAM.⸢RA⸣ {URU}li-pa		
+23.8	23	KUB 23.125+	{1+2} rev. III 8′/11′	[ ] NAM.RA e-eš-ta		
+23.9	23	KUB 23.125+	{1+2} rev. III 9′/12′	[ n]e-eḫ-ḫu-un na-an ar-ḫa ⸢ú⸣-wa-te-⸢er⸣		
+24.1	24	KUB 23.125+	{1+2} rev. III 10′/13′	[ KUR {ÍD}še-e-ḫ]a EGIR-pa ú-wa-nu-un nu-kán I-NA ŠÀ {⸢ÍD⸣}še-⸢e⸣-ḫa		
+24.2	24	KUB 23.125+	{1+2} rev. III 11′/14′	[{M}ma-na-pa-{D}10-aš ku-iš EN-aš e]-eš-ta ma-a-na-an za-aḫ-ḫi-ia-nu-un nu-mu ma-aḫ-⸢ḫa-an⸣		EN-aš: TLHdig; the name: our restoration, after the Comprehensive Annals, KBo 16.104+ IV 14′, 19′
+24.3	24	KUB 23.125+	{1+2} rev. III 12′/15′	[{M}ma-na-pa-{D}10-aš iš-ta]-ma-aš-ta LUGAL KUR ḪAT-TI-wa ú-ez-zi		the name: our restoration, after KBo 16.104+ IV 19′
+24.4	24	KUB 23.125+	{1+2} rev. III 13′/16′	[na-aš na-aḫ-šar-ri-i]a-at-ta-at na-aš-mu nam-ma me-na-aḫ-ḫa-an-⸢da⸣		na-aš: our restoration
+24.5	24	KUB 23.125+	{1+2} rev. III 14′/17′	[Ú-UL ú-it nu-m]u-kán AMA-ŠU LÚ{MEŠ} ŠU.GI MUNUS{MEŠ} ŠU.GI-ia		Ú-UL ú-it: our restoration, after II 22
+24.6	24	KUB 23.125+	{1+2} rev. III 15′/18′	[me-na-aḫ-ḫa-an-da p]a-ra-a na-iš-ta na-at-mu ú-e-er GÌR{MEŠ}-aš ⸢kat⸣-ta-an		menaḫḫanda: our restoration, after KBo 16.104+ IV 28′
+24.7	24	KUB 23.125+	{1} rev. III 16′	[ḫa-a-li-i-e-er] nu-mu MUNUS{MEŠ} ku-it GÌR{MEŠ}-aš GAM-an ḫa-a-li-i-e-er		our restoration
+24.8	24	KUB 23.125+	{1} rev. III 17′	[nu A-NA MUNUS{MEŠ}] ḫa-a-an-da ka-a-ri ti-ia-nu-un nu nam-ma I-NA {ÍD}še-e-ḫa		our restoration, after KBo 16.104+ IV 31′
+24.9	24	KUB 23.125+	{1} rev. III 18′	[Ú-UL p]a-⸢a⸣-un nu-kán NAM.RA {URU}KÙ.BABBAR-TI ku-iš I-NA {ÍD}še-e-ḫa		
+24.10	24	KUB 23.125+	{1} rev. III 19′	[an-d]a e-eš-ta na-an-mu pa-ra-a pí-i-e-er nu-mu NAM.RA ku-in		
+24.11	24	KUB 23.125+	{1} rev. III 20′	⸢pa⸣-ra-a pí-i-e-er na-aš 4 LI-IM NAM.RA e-eš-ta na-an-kán {URU}KÙ.BABBAR-ši		
+24.12	24	KUB 23.125+	{1} rev. III 21′	pa-ra-a ne-eḫ-ḫu-un na-an ar-ḫa ú-wa-te-er {M}ma-na-pa-{D}10-an-ma-za		
+24.13	24	KUB 23.125+	{1} rev. III 22′	KUR {ÍD}še-e-ḫa-ia ARAD-an-ni da-aḫ-ḫu-un		
+25.1	25	KUB 23.125+	{1} rev. III 23′	nam-ma I-NA KUR {URU}mi-ra-a pa-a-un nu KUR {URU}mi-ra-a A-NA {M}maš-ḫu-i-lu-wa ⸢AD-DIN⸣		
+25.2	25	KUB 23.125+	{1} rev. III 24′	KUR {ÍD}še-e-ḫa-ma A-NA {M}ma-na-pa-{D}10 AD-DIN KUR {URU}ḫa-pal-la-ma A-NA {M}tar-ga-aš-na-al-li		
+25.3	25	KUB 23.125+	{1} rev. III 25′	AD-DIN nu-za-kán ke-e KUR.KUR{MEŠ} ⸢pé⸣-e-di-iš-ši ARAD-na-aḫ-ḫu-un		
+25.4	25	KUB 23.125+	{1} rev. III 26′	nu-uš-ma-aš-kán ÉRIN{MEŠ} iš-ḫi-iḫ-⸢ḫu-un⸣ nu-mu ÉRIN{MEŠ} pí-iš-ke-u-an da-a-er		
+25.5	25	KUB 23.125+	{1} rev. III 27′	nu-kán I-NA ŠÀ KUR {URU}ar-za-u-wa ⸢ku-it⸣ SÈD-ia-nu-un I-NA MU 2{KAM}-ma-⸢mu⸣		
+25.6	25	KUB 23.125+	{1} rev. III 28′	⸢{D}UTU⸣ {URU}PÚ-na GAŠAN-IA {D}10 NIR.GÁL ⸢EN⸣-IA {D}me-ez-zu-ul-la-aš DINGIR{MEŠ}-ia		
+25.7	25	KUB 23.125+	{1} rev. III 29′	ḫu-u-ma-an-te-eš pé-ra-an ḫu-u-i-e-er nu-za KUR {URU}ar-za-u-wa tar-uḫ-ḫu-un		
+25.8	25	KUB 23.125+	{1} rev. III 30′	⸢nu-za⸣ ku-it {URU}KÙ.BABBAR-ši ar-ḫa ú-da-aḫ-ḫu-un ku-it-ma-za-kán pé-di-⸢iš-ši⸣		
+25.9	25	KUB 23.125+	{1} rev. III 31′	⸢ARAD-na-aḫ-ḫu-un⸣ nu-uš-ma-aš-kán ÉRIN{MEŠ} iš-ḫi-iḫ-ḫu-un nu-mu ÉRIN{MEŠ} pé-eš-[ki]-⸢u⸣-an		
+25.10	25	KUB 23.125+	{1} rev. III 32′	da-a-er nu-za KUR {URU}ar-za-u-wa ku-it ḫu-u-ma-an tar-uḫ-ḫu-un nu-za {D}UTU-ŠI ku-⸢in⸣		
+25.11	25	KUB 23.125+	{1} rev. III 33′	⸢NAM.RA⸣ I-NA É LUGAL ú-wa-te-nu-un na-aš an-da 1-e-et-ta 6 SIG₇ 6 LI-IM NAM.RA		
+25.12	25	KUB 23.125+	{1} rev. III 34′	⸢e-eš-ta⸣ {URU}KÙ.BABBAR-*aš*-ma-za EN{MEŠ} ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ}-ia ku-in NAM.RA GU₄ UDU-ia		
+25.13	25	KUB 23.125+	{1} rev. III 35′	ú-wa-te-et *nu*-uš-⸢ša⸣-an kap-pu-u-wa-u-wa-ar NU.GÁL e-eš-ta		
+25.14	25	KUB 23.125+	{1} rev. III 36′	nu-za ⸢ma⸣-aḫ-ḫa-an KUR {URU}ar-za-u-wa ḫu-u-ma-an tar-uḫ-ḫu-un		
+25.15	25	KUB 23.125+	{1} rev. III 37′	⸢nam-ma⸣ {URU}KÙ.BABBAR-ši ar-ḫa ú-wa-nu-un *nu-⸢kán⸣ I-NA KUR {URU}ar-za-u-wa ku-it*		
+25.16	25	KUB 23.125+	{1} rev. III 38′	⸢an⸣-da gi-im-ma-an-da-ri-ia-nu-un nu ki-i I-NA MU 1{KAM} DÙ-nu-un		
+26.1	26	KUB 23.125+	{1} rev. III 39′	MU{KAM}-an-ni-ma I-NA {ḪUR.SAG}aš-ḫar-pa-ia pa-a-un nu-za {ḪUR.SAG}aš-ḫar-pa-ia-an ku-iš		
+26.2	26	KUB 23.125+	{1} rev. III 40′	{URU}kà-aš-kà-aš e-ša-an ḫar-ta nu ŠA KUR {URU}pa-⸢la-a⸣ KASKAL{MEŠ} kar-aš-ša-an ḫar-ta		
+26.3	26	KUB 23.125+	{1} rev. III 41′	⸢nu⸣ u-ni ŠA {ḪUR.SAG}aš-ḫar-pa-ia {URU}kà-aš-kán za-aḫ-ḫi-ia-nu-un nu-mu {D}UTU {URU}PÚ-na GAŠAN-IA		
+26.4	26	KUB 23.125+	{1} rev. III 42′	{D}10 ⸢NIR.GÁL⸣ BE-[LÍ]-IA {D}me-ez-zu-ul-la-aš DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an		
+26.5	26	KUB 23.125+	{1} rev. III 43′	⸢ḫu-u-i-e-er⸣ nu-za {ḪUR.SAG}aš-ḫar-⸢pa⸣-ia-an ku-iš {URU}kà-aš-kà-aš e-ša-an ḫar-⸢ta⸣		
+26.6	26	KUB 23.125+	{1} rev. III 44′	⸢na-an-za-an⸣ tar-uḫ-ḫu-un na-an-kán ku-e-nu-un {ḪUR.SAG}aš-ḫar-pa-ia-an-ma dan-na-⸢at⸣-ta-aḫ-ḫu-un		
+26.7	26	KUB 23.125+	{1} rev. III 45′	⸢nam-ma⸣ ar-ḫa ú-wa-nu-un nu ma-aḫ-ḫa-an I-NA {URU}ša-am-ma-ḫa a-ar-⸢ḫu-un⸣		
+26.8	26	KUB 23.125+	{1} rev. III 46′	n[u I-N]A [{UR]U}zi-ú-li-la an-da-⸢an⸣ ú-wa-nu-un		
+27.1	27	KUB 23.125+	{1} rev. III 47′	nu ku-it-ma-an A-BU-IA I-NA KUR *{URU}mi*-it-tan-ni e-eš-ta nu {LÚ}KÚR {URU}a-ra-u-wa-an-na-aš		
+27.2	27	KUB 23.125+	{1} rev. III 48′	⸢ku⸣-iš KUR {URU}ki-iš-ši-ia-a GUL-an-ni-eš-ke-et na-at me-ek-ki ta-ma-aš-ša-an		
+27.3	27	KUB 23.125+	{1} rev. III 49′	[ḫ]ar-⸢ta⸣ nu {D}UTU-ŠI I-NA KUR {URU}a-ra-u-wa-an-na pa-a-un nu KUR {URU}a-ra-u-wa-an-na		
+27.4	27	KUB 23.125+	{1} rev. III 50′	⸢GUL-un⸣ nu-mu {D}UTU {URU}PÚ-⸢na⸣ GAŠAN-IA {D}10 NIR.GÁL BE-LÍ-IA {D}me-ez-zu-ul-la-aš		
+27.5	27	KUB 23.125+	{1} rev. III 51′	DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-u-i-e-er nu-za KUR {URU}a-ra-u-wa-an-na ḫu-u-ma-⸢an⸣ tar-uḫ-ḫu-un		
+27.6	27	KUB 23.125+	{1} rev. III 52′	nu-za ⸢IŠ-TU KUR⸣ {URU}a-ra-u-wa-an-na ku-in NAM.RA{MEŠ} *I-NA* É LUGAL ú-⸢wa⸣-te-nu-⸢un⸣		
+27.7	27	KUB 23.125+	{1} rev. III 53′	na-aš 3 LI-IM 5 ME NAM.RA e-eš-ta {URU}KÙ.BABBAR-aš-ma-za EN{MEŠ} ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ}-ia		
+27.8	27	KUB 23.125+	{1} rev. III 54′	ku-in NAM.RA{MEŠ} GU₄ ⸢UDU⸣ ú-wa-te-et nu-*kán* kap-pu-u-wa-u-wa-ar NU.GÁL ⸢e⸣-eš-ta		
+27.9	27	KUB 23.125+	{1} rev. III 55′	nu-za ma-aḫ-ḫa-an KUR {URU}a-ra-u-wa-an-na tar-⸢uḫ⸣-ḫu-un nam-ma EGIR-pa {URU}KÙ.BABBAR-ši		
+27.10	27	KUB 23.125+	{1} rev. III 56′	ú-wa-nu-un nu I-NA MU 1{⸢KAM⸣} ki-i i-ia-nu-un		
+28.1	28	KUB 23.125+	{1} rev. III 57′	MU-an-ni-ma I-NA KUR {URU}zi-ḫar-ri-ia pa-a-un nu-za A-NA˽PA-NI A-BI A-BI-IA		
+28.2	28	KUB 23.125+	{1} rev. III 58′	ku-iš {URU}kà-aš-kà-aš {ḪUR.SAG}ta-ri-⸢ka⸣-ri-mu-un GÉŠPU-az e-ša-at		
+28.3	28	KUB 23.125+	{1} rev. III 59′	⸢nam⸣-ma-aš-za {URU}KÙ.BABBAR-ši ḫar-ga-aš ki-ša-at nu ú-e-er {URU}KÙ.BABBAR-ša-an GUL-⸢ḫe-er⸣		
+28.4	28	KUB 23.125+	{1} rev. III 60′	[n]a-⸢an⸣ me-ek-ki dam-me-eš-ḫa-a-er nu {D}UTU-ŠI pa-a-un nu-za {ḪUR.SAG}ta-ri-⸢ka⸣-ri-mu-un		
+28.5	28	KUB 23.125+	{1} rev. III 61′	⸢ku-iš⸣ {URU}kà-aš-kà-aš e-ša-an ḫar-ta na-an GUL-un nu-mu {D}UTU {URU}PÚ-⸢na⸣		
+28.6	28	KUB 23.125+	{1} rev. III 62′	GAŠAN-IA {D}10 NIR.GÁL BE-LÍ-IA {D}me-ez-zu-⸢ul⸣-la-aš DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš		
+28.7	28	KUB 23.125+	{1} rev. III 63′	pé-ra-an ḫu-u-i-e-er nu-za ŠA {ḪUR.SAG}ta-ri-ka-ri-mu {URU}kà-aš-kán		
+28.8	28	KUB 23.125+	{1} rev. III 64′	tar-uḫ-ḫu-un na-an-kán ku-e-⸢nu⸣-un {ḪUR.SAG}ta-ri-ka-ri-mu-un-ma		
+28.9	28	KUB 23.125+	{1} rev. III 65′	dan-na-at-ta-aḫ-ḫu-un KUR {URU}zi-ḫar-ri-ia-ia ḫu-u-ma-an ar-ḫa wa-ar-nu-nu-un		
+28.10	28	KUB 23.125+	{1} rev. III 66′	nam-ma EGIR-pa {URU}KÙ.BABBAR-ši ú-wa-nu-un nu ki-i I-NA MU 1{KAM} DÙ-nu-un		
+29.1	29	KUB 23.125+	{1} rev. III 67′	MU-an-ni-ma I-NA KUR {URU}ti-pí-ia pa-a-un nu ku-it-ma-an A-BU-IA		
+29.2	29	KUB 23.125+	{1} rev. III 68′	⸢I⸣-NA KUR mi-it-tan-ni e-eš-ta {M}pí-iḫ-ḫu-ni-ia-aš-ma LÚ {URU}ti-⸢pí-ia⸣ i-ia-at-ta-at		
+29.3	29	KUB 23.125+	{1} rev. III 69′	nu KUR UGU GUL-an-ni-eš-ke-et na-aš pa-ra-a I-NA {URU}za-az-⸢zi-ša⸣		
+29.4	29	KUB 23.125+	{1} rev. III 70′	a-ar-aš-ke-et nu KUR UGU ša-ra-a da-a-aš ⸢na⸣-at-kán I-NA KUR kà-aš-kà		
+29.5	29	KUB 23.125+	{1} rev. III 71′	kat-ta-an-⸢ta⸣ pé-e-da-aš KUR {URU}iš-ti-ti-na-[m]a-za ḫu-u-ma-an da-a-aš		
+29.6	29	KUB 23.125+	{1} rev. III 72′	na-at-za a-pé-el ú-i-ši-ia-u-wa-aš pé-e-d[a-a]n i-ia-at		
+30.1	30	KUB 23.125+	{1} rev. III 73′	nam-ma {M}pí-iḫ-ḫu-ni-ia-aš Ú-UL ŠA {URU}kà-aš-kà i-wa-⸢ar⸣ 𒀹ta-pa-ar-ta		
+30.2	30	KUB 23.125+	{1} rev. III 74′	ḫu-u-da-a-ak ma-*aḫ-ḫa*-an I-NA {URU}kà-aš-kà Ú-UL ŠA 1-EN ta-pa-ri-ia-aš		
+30.3	30	KUB 23.125+	{1} rev. III 75′	e-eš-ta a-ši-ma {M}pí-iḫ-ḫu-ni-ia-aš ŠA LUGAL-UT-TIM i-⸢wa⸣-ar		
+30.4	30	KUB 23.125+	{1} rev. III 76′	ta-pa-ar-ta nu-uš-ši {D}UTU-ŠI pa-a-un nu-uš-ši {LÚ}ṬE₄-MA u-i-ia-⸢nu⸣-un		
+30.5	30	KUB 23.125+	{1} rev. III 77′	nu-uš-ši ḫa-at-ra-a-nu-un ARAD{MEŠ}-IA-wa-za ⸢ku⸣-i-e-eš da-a-aš nu-wa-ra-aš-⸢kán⸣ I-NA {URU}kà-aš-kà		
+30.6	30	KUB 23.125+	{1} rev. III 78′	kat-ta-an-ta pé-e-ḫu-te-et nu-wa-ra-aš-[m]u ar-ḫa up-pí		
+30.7	30	KUB 23.125+	{1} rev. III 79′	{M}pí-iḫ-ḫu-ni-ia-aš-ma-mu EGIR-pa ki-iš-ša-an ḫa-at-ra-a-eš		
+30.8	30	KUB 23.125+	{1} rev. III 80′	Ú-UL-wa-at-ta ku-it-ki EGIR-pa pé-eḫ-ḫi ma-a-an-na-wa-⸢mu za-aḫ-ḫi-ia⸣		
+30.9	30	KUB 23.125+	{1} rev. III 81′	ú-wa-ši nu-wa-at-ta Ú-UL ku-wa-at-ka₄ am-me-el A.ŠÀ ku-e-ri [an-d]a		
+30.10	30	KUB 23.125+	{1} rev. III 82′	za-aḫ-ḫi-ia ti-ia-mi A-NA KUR-TI-KA-wa-at-ta me-na-aḫ-ḫa-a[n-da] ⸢ú-wa⸣-mi		
+30.11	30	KUB 23.125+	{1} rev. III 83′	nu-wa-at-ták-kán A-NA ŠÀ KUR-KA za-aḫ-ḫi-ia ti-ia-mi nu-mu m[a-aḫ-ḫ]a-⸢an⸣		
+30.12	30	KUB 23.125+	{1} rev. III 84′	{M}pí-iḫ-ḫu-ni-ia-aš e-ni-iš-ša-an EGIR-pa IŠ-PUR nu-mu ARAD{MEŠ}-⸢IA⸣		
+30.13	30	KUB 23.125+	{1} rev. III 85′	EGIR-pa Ú-UL pí-iš-ta nu-uš-ši za-aḫ-ḫi-ia pa-a-un nu-uš-ši KUR-SÚ		
+30.14	30	KUB 23.125+	{1} rev. III 86′	GUL-un nu-mu {D}UTU {URU}PÚ-na GAŠAN-IA {D}10 NIR.GÁL BE-LÍ-IA {D}me-ez-zu-⸢ul-la⸣-aš		
+30.15	30	KUB 23.125+	{1} rev. III 87′	DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-u-i-e-er nu-za ⸢KUR {URU⸣}ti-pí-ia		
+30.16	30	KUB 23.125+	{1} rev. III 88′	ḫu-u-ma-an tar-uḫ-ḫu-un na-at ar-ḫa wa-ar-nu-nu-un		
+30.17	30	KUB 23.125+	{1} rev. III 89′	{M}pí-iḫ-ḫu-ni-ia-an-na AṢ-BAT na-an {⸢URU⸣}KÙ.BABBAR-ši ar-ḫa ú-wa-te-⸢nu-un⸣		
+30.18	30	KUB 23.125+	{1} rev. III 90′	nam-ma *IŠ-TU* KUR {URU}ti-pí-ia EGIR-⸢pa⸣ ú-wa-nu-un nu-za {M}pí-iḫ-ḫu-ni-ia-aš ku-it		
+30.19	30	KUB 23.125+	{1} rev. III 91′	KUR {URU}iš-ti-ti-na ta-a-an ḫar-ta na-at EGIR-pa ú-e-te-nu-un		
+30.20	30	KUB 23.125+	{1} rev. III 92′	na-at EGIR-pa ŠA KUR {URU}ḪA-AT-TI KUR-e i-ia-nu-un		
+31.1	31	KUB 23.125+	{1} rev. III 93′	nam-ma-za ma-aḫ-ḫa-an KUR {URU}ti-pí-ia tar-uḫ-ḫu-un nu A-NA {M}an-ni-ia LUGAL {URU}⸢az-zi⸣		
+31.2	31	KUB 23.125+	{1} rev. III 94′	{LÚ}ṬE₄-MA u-i-ia-nu-un nu-uš-ši ḫa-at-ra-⸢a⸣-nu-un ku-it-ma-an-wa A-BU-IA		
+31.3	31	KUB 23.125+	{1} rev. III 95′	I-NA KUR {URU}mi-it-ta-an-ni e-eš-ta nu-⸢wa-ták⸣-kán ARAD{MEŠ}-IA *ku*-i-e-eš an-⸢da⸣ ú-⸢e⸣-er		
+32.1	32	KUB 23.125+	{1} rev. IV 15′	[ ] x-[x-m]u za-aḫ-ḫi-ia Ú-UL		
+32.2	32	KUB 23.125+	{1} rev. IV 16′	[ KUR UGU-T]I da-a-li-ia-an ḫar-ku-un		
+32.3	32	KUB 23.125+	{1} rev. IV 17′	[ w]a-ar-ra-it na-aš I-NA {URU}kán-nu-wa-ra		
+32.4	32	KUB 23.125+	{1} rev. IV 18′	[ za-aḫ-ḫi-i]a pa-it nu ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} ⸢ŠA⸣ [KU]R ⸢az-zi⸣		
+32.5	32	KUB 23.125+	{1} rev. IV 19′	[ ti-i]-⸢e⸣-er nu-za ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} ŠA ⸢KUR⸣ az-zi		
+32.6	32	KUB 23.125+	{1} rev. IV 20′	[ nu-uš-š]a-an ap-pa-an-ti ku-na-an-ti-ia		
+32.7	32	KUB 23.125+	{1} rev. IV 22′	[ {URU}ki-iz-zu-w]a-at-na-az ša-ra-a ú-wa-nu-un nu-⸢mu MU{KAM⸣}-az		
+32.8	32	KUB 23.125+	{1} rev. IV 23′	[te-e-pa-u-e-eš-ša-an-za e-e]š-ta nu nam-ma I-NA KUR az-⸢zi Ú-UL pa-a-un⸣		our restoration, after the Comprehensive Annals, KBo 16.104+ III 37′
+32.9	32	KUB 23.125+	{1} rev. IV 24′	[nu-mu {URU}ia-aḫ-re-eš-ša-aš ku-i]t ku-u-ru-ri-aḫ-ḫa-an ḫar-ta nu-⸢mu⸣ ÉRIN{MEŠ} ⸢Ú-UL⸣ p[é-eš-ke-e]t		our restoration, after I 49
+32.10	32	KUB 23.125+	{1} rev. IV 25′	[ ] x x [ -n]a GUL-an-ni-eš-ke-et nu {D}UTU-ŠI I-NA ⸢{URU}ia-aḫ-re-eš-ša-an⸣		
+32.11	32	KUB 23.125+	{1} rev. IV 26′	[pa-a-un nu {U]RU}i[a-aḫ-re-eš-š]a-an GUL-un nu-mu {D}UTU {URU}PÚ-na ⸢GAŠAN⸣-IA {D}10 ⸢NIR.GÁL BE-LÍ-IA⸣		pāun nu: our restoration
+32.12	32	KUB 23.125+	{1} rev. IV 27′	[{D}me-ez-zu-u]l-l[a-aš DINGIR{MEŠ}-i]a ḫu-u-ma-an-⸢te⸣-eš ⸢pé⸣-ra-an ḫu-u-i-e-er nu-za ⸢{URU}ia-aḫ-re-eš-ša-an⸣		
+32.13	32	KUB 23.125+	{1} rev. IV 28′	[ tar-u]ḫ-ḫu-un [nam]-ma-an ar-ḫa wa-ar-nu-nu-un pa-ra-a-ma		
+32.14	32	KUB 23.125+	{1} rev. IV 29′	[I-NA {KU]R}pí-ig-ga-i-na-re-eš-ša pa-a-un nu ŠA {KUR}pí-ig-ga-i-na-re-eš-⸢ša⸣		
+32.15	32	KUB 23.125+	{1} rev. IV 30′	[ {URU}k]à-aš-kán GUL-un na-an-za-⸢kán⸣ tar-uḫ-ḫu-un KUR {URU}pí-ig-ga-i-na-re-eš-⸢ša-ma⸣		
+32.16	32	KUB 23.125+	{1} rev. IV 31′	[ar-ḫ]a wa-ar-nu-nu-un IŠ-TU NAM.RA-⸢ma⸣-at GU₄ UDU ša-ra-a ⸢da-aḫ-ḫu-un⸣		
+32.17	32	KUB 23.125+	{1} rev. IV 32′	[na]-at {URU}KÙ.BABBAR-ši ar-ḫa ú-da-aḫ-ḫu-un nu-za ma-aḫ-ḫa-an {URU}⸢ia⸣-a[ḫ-re-e]š-⸢ša-an⸣		
+32.18	32	KUB 23.125+	{1} rev. IV 33′	[KUR {URU}]pí-ig-ga-i-na-re-eš-ša-ia tar-uḫ-ḫu-un nam-ma {URU}KÙ.BABBAR-ši ⸢EGIR⸣-[pa] ⸢ú-wa-nu-un⸣		
+32.19	32	KUB 23.125+	{1} rev. IV 34′	[nu] ki-i I-NA MU 1{KAM} ⸢DÙ-nu-un⸣		
+33.1	33	KUB 23.125+	{1} rev. IV 35′	MU-an-ni-ma I-NA KUR az-zi pa-a-un nu-mu nam-ma ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} [Š]A KUR az-zi		
+33.2	33	KUB 23.125+	{1} rev. IV 36′	za-aḫ-ḫi-ia Ú-UL ti-ia-at nu KUR-e-an-za ḫu-u-ma-an-za URU{DIDLI.ḪI.A} BÀD		
+33.3	33	KUB 23.125+	{1} rev. IV 37′	EGIR-pa e-ep-per nu 2 URU{DIDLI.ḪI.A} BÀD-pát {URU}a-ri-ip-ša-a-an {⸢URU⸣}du-uk-kam-ma-an-na		
+33.4	33	KUB 23.125+	{1} rev. IV 38′	za-aḫ-ḫi-ia-nu-un nu-mu {D}UTU {URU}PÚ-na GAŠAN-IA {D}10 NIR.GÁL BE-L[Í-I]A {D}me-ez-zu-ul-la-aš		
+33.5	33	KUB 23.125+	{1} rev. IV 39′	DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-u-i-e-er nu-kán {URU}a-ri-⸢ip-ša-a-an⸣		
+33.6	33	KUB 23.125+	{1} rev. IV 40′	⸢{URU}du⸣-uk-ka-am-ma-an-na za-aḫ-ḫi-ia-⸢za⸣ kat-ta *da*-aḫ-ḫu-un nu-za {D}UTU-ŠI		
+33.7	33	KUB 23.125+	{1} rev. IV 41′	ku-in NAM.RA I-NA É ⸢LUGAL⸣ ú-wa-te-nu-un na-aš 3 LI-IM NAM.RA e-eš-ta		
+33.8	33	KUB 23.125+	{1} rev. IV 42′	{URU}KÙ.BABBAR-aš-ma-za EN{MEŠ} ÉRIN{⸢MEŠ⸣} ANŠE.KUR.⸢RA⸣{MEŠ}-ia ku-in NAM.RA GU₄ UDU ú-wa-te-et		
+33.9	33	KUB 23.125+	{1} rev. IV 43′	na-aš-ša-an *Ú*-UL an-⸢da⸣ e-eš-ta		
+34.1	34	KUB 23.125+	{1} rev. IV 44′	nu-za-kán A-NA {GIŠ}GU.ZA A-BI-⸢IA⸣ ku-wa-pí e-eš-ḫa-at nu ka-ru-ú MU 10{KAM}		
+34.2	34	KUB 23.125+	{1} rev. IV 45′	LUGAL-u-ez-na-nu-un nu-za ke-e KUR.⸢KUR {LÚ}KÚR⸣ I-NA MU 10{KAM} am-me-e-da-az ŠU-az		
+34.3	34	KUB 23.125+	{1} rev. IV 46′	tar-uḫ-ḫu-un DUMU{MEŠ} LUGAL-ma-za BE-LU{MEŠ}-ia ku-e KUR.KUR {LÚ}KÚR tar-uḫ-ḫi-ìš-ker		
+34.4	34	KUB 23.125+	{1} rev. IV 47′	na-⸢at⸣-ša-an Ú-UL *〈〈aš〉〉* an-da pa-ra-a-ma-mu {D}UTU {URU}PÚ-na GAŠAN-IA		
+34.5	34	KUB 23.125+	{1} rev. IV 48′	ku-it pé-eš-ke-ez-zi na-⸢at⸣ a-ni-ia-mi na-at ⸢kat⸣-ta te-eḫ-ḫi		
