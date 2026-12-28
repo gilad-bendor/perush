@@ -96,9 +96,9 @@ Unit: the line of the stone. A word cut by the end of a line stands whole on the
 | yʾdy; šmʾl | יַאְדִי; שַׂמְאַל | the kingdom and its town (Zincirli) |
 | hdd; ʾl; rkbʾl; šmš; ršp; ʾrqršp | הַדַּד; אֵל ★; רָכִּבְאֵל; שַׁמַשׁ ★; רֶשֶׁף ★; אַרְק־רֶשֶׁף | |
 | bʿl ṣmd; bʿl ḥmn | בַּעַל־צֶמֶד; בַּעַל־חַמּוֹן | |
-| zkr; ḥmt; lʿš; ḥzrk; ʾlwr; brhdd; ḥzʾl | זַכּוּר; חֲמָת ★; לֻעָשׁ; חַזְרָךְ; אִלּוּוֵר; בַּר־הֲדַד; חֲזָאֵל | [cognates: Zech 9:1 `חַדְרָךְ`; `בֶּן הֲדַד`] |
+| zkr; ḥmt; lʿš; ḥzrk; ʾlwr; brhdd; ḥzʾl | זַכּוּר ★; חֲמָת ★; לֻעָשׁ; חַזְרָךְ; אִלּוּוֵר; בַּר־הֲדַד; חֲזָאֵל | [cognates: Zech 9:1 `חַדְרָךְ`; `בֶּן הֲדַד`] |
 | tgltplysr, tgltplsr; ʾšwr; dmšq | תִּגְלַת פִּלְאֶסֶר; אַשּׁוּר ★; דַּמֶּשֶׂק | biblical forms |
-| ššnzrbn; šʾgbr; nrb; šhr; nkl; nšk | סִין־זֵר־אִבְּנִי; סִיא־גַּבָּרִי; נֵרַב; שַׂהַר; נִכַּל ★; נוּסְכּוּ | |
+| ššnzrbn; šʾgbr; nrb; šhr; nkl; nšk | סִין־זֵר־אִבְּנִי; סִיא־גַּבָּרִי; נֵרַב; שַׂהַר; נִכַּל ★; נוּסְכּוּ ★ | |
 | ṣlm (the god); ṣlm zy hgm, zy mḥrm; šnglʾ; ʾšyrʾ; ṣlmšzb; pṭsry | צַלְם ★; צַלְם אֲשֶׁר לְהַגָּם, אֲשֶׁר לְמַחְרָם; שִׁנְגָּלָא; אֲשִׁירָא; צַלְמְשֵׁזִב; פֶּטוֹסִירִי | the god is never `צֶלֶם`; `אשרה` never |
 
 ### 7.2 Words
@@ -118,7 +118,7 @@ Unit: the line of the stone. A word cut by the end of a line stands whole on the
 | ḥṭr | חֹטֶר ★ | the king's staff; `שבט` never |
 | ʾšr (Aram.) | מָקוֹם; `ʾšr ydy` "the work of my hands" | |
 | šwr / šwrʾ; ḥrṣ (a ditch) | שׁוּר ★; חָרִיץ ★ | [cognate, Ps 18:30] |
-| mṣʿt | קֶרֶב (`בקרב`) | |
+| mṣʿt | קֶרֶב (`בְּקֶרֶב` ★) | |
 | ʿlm | עוֹלָם (`לעולם`); AH 1 *bʿlm* `בַּנֵּצַח` | `בעולם` is heard "in the world" |
 | mpḥrt | קָהָל | as Ugaritic *mpḫrt* |
 | št (šyt) | שָׂם | also *št nbš* `שָׂם נפש` |
@@ -127,6 +127,13 @@ Unit: the line of the stone. A word cut by the end of a line stands whole on the
 | tḥt- "instead of" | במקום־ | never `תחתיי`; *tḥt šmš* `תחת הַשֶּׁמֶשׁ` |
 | my ʾt, mn ʾt; qnmy ʾt | מי שאתה; `*כל מי שאתה*` | the object marker in ES is `אית` |
 | ptḥ (YM) | `*פֶּתַח*` | a gate? a carving? |
+| pʾ; lw (Samʾalian) | `*ובכן*`; אִם | |
+| bʾšr (Samʾalian) | `*אחרי*` | beside *ʾšr* מקום |
+| dlḥ; nšh; ytr | `*בעתה*`; `*…*` (unknown); `*הגדיל*` | HD |
+| hwḥd; brgš; ʾpš | אִיחֵד; בַּר־גֻּשׁ ★; אֲפִשׁ ★ | ZK |
+| ʾḥrh; kṭl | `*לעתיד*`; הָרַג | Nerab |
+| ṣdq / ṣdqh | צֶדֶק / צְדָקָה | |
+| ʾrq, ʾrṣ | אֶרֶץ (a land) | the papyri's *ʾrq* `קַרְקַע` is a plot |
 | ʾyḥ; mwdd | `*קרוביו*`; יְדִידָיו | |
 | ḥlbbh | `*חֲלַבָּבָה*` | unknown: "rule"?; transcribed |
 | mškbm; bʿrrm | `*מֻשְׁכָּבִים*`; `*בְּעִרִירִים*` | two classes of people in Samʾal |

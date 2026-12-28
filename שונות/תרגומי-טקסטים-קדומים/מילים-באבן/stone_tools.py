@@ -212,6 +212,9 @@ TRAPS_NEW = [
     (re.compile(PFX + r"(?:יקצו)" + END), "וִיקַצּוּ reads 'awoke': vocalize"),
     (re.compile(PFX + r"(?:שתו)" + END), "'drank' / 'they set': vocalize or write שמו"),
     (re.compile(r"(?<![א-ת])ו?(?:בעולם)" + END), "'in the world': write בנצח or לעולם"),
+    # by the second reviewer (2026-12-28)
+    (re.compile(PFX + r"(?:בידי)" + END), "בְּיָדַי 'into my hands' reads 'in the hands of': vocalize"),
+    (re.compile(PFX + r"(?:ברוגז|זכור|חרבות|בחמה|ברגש|פחות|פרש|זבחו|בעתה|אמרתו|בצדק|בקרב|נוסכו|לבנות|וישב)" + END), "heard as another word (review--ARAM.md): vocalize or change"),
     (re.compile(PFX + r"(?:רשף|עמק|קוה|חמת|ארם|אשור|יפו|תימא|גבר|במה|דגן|נכל)" + END), "a name that reads as a common word: vocalize"),
 ]
 FORMULAS = [  # (base regex, Hebrew regex on the plain line, note): identical words on the stones get identical Hebrew
