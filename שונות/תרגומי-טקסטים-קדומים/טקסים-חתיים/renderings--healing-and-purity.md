@@ -367,7 +367,7 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 | *tagganiyamuš* | `התַּגַּנִי` | AB 115 |
 | *pariyan* | `אל העבר השני` (`אל מעבר`: "to a passage") | TA 39, 54 |
 | *kittari* of an hour | `שוכנת` (`חלה`: "is ill") | TA 50 |
-| Luw. *adari-* | `*האכיל*` (`סעדו לכם` is heard as Gen 18:5) | ZR 108 |
+| Luw. *adari-* | `האכיל` (`סעדו לכם` is heard as Gen 18:5) | ZR 108 |
 
 
 ### From the last readers (projects 6 and 8; 7 and 9; 2026-12-26)
@@ -517,3 +517,4 @@ Coordinator: {MUNUS}*katra-* `קַתְרָה`, as NG; the measure *tarna-* `תַ
 
 ## L7. 2026-12-26 harmonization (after Round 15)
 2026-12-26 harmonization (after Round 15): by batch agent H (`../reports/round-15/harmonization-batch-H.md`). Changed line: AL 232 `בְּיָעֶה` (was unvocalized). The splits recorded here for the lead are settled: *penna-* `נהג`, *pattar* `סל`, *kurtali-* / MA.SÁ.AB `סלסלה`, *ambašši-* `אַמְבַּשִּׁי`, *ḫarziyalla-* `לטאה` (HE too), in every Hittite text. The trap for `מסיע` moved to the law file's H6.
+2026-12-28 harmonization (after Round 15): by batch agent L (`../reports/round-15/harmonization-batch-L.md`). ZR's nine Luwian lines were held against eDiAna's analysis of the tablets; changed lines: ZR 100 (the *lulaḫi* are whose the cloaks are, not who binds them), 108.

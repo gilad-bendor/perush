@@ -44,3 +44,6 @@ Corpus: `חוק-ומוות-ביוון/`; Hesiod and the hymns only where a split
 ## For the round's texts (additions)
 - §6.7: ἁγνός `זך` / καθαρός `טהור` / εὐαγής `נקי` in every Greek text; the trap `לְאַחֵר` ("to another"); §5.2: a reading recalled from memory gets a source or goes back; a lexicon with one parse per spelling fails where a form has two uses (`form@UNIT`).
 - A later pass: bare `לאחר` "to another" in some five lines of the other corpora.
+- §6.7: *tarrawanni-* `ישר`, an adjective, no title; the traps `קֶרֶב` ("battle"), `לַבָּא` ("to come").
+
+## Batch C2 – the Zhuangzi (`run-3.md`), and Batch E – the Edda (`run-7.md`): when they are done

@@ -54,7 +54,7 @@ With the lines: `כתבי-כרכמיש-ושכנותיה/parallels-index.md` (49 
 - **Rows without a verse, on purpose:** HA 8, HA 23.
 
 ## Decisions taken (minor; `renderings.md`)
-- *tarrawanni-* is `ישר`, never `צדיק`; that it may be a title of rulers stands in the note.
+- *tarrawanni-* is `ישר`, never `צדיק`. (Finalization, 2026-12-28: an adjective; the older reading "ruler", which eDiAna's dictionary calls moot, is out of the notes.)
 - The Storm-god is called by his name, `תַּרְחוּנְט`, for the texts write it out.
 - The land of KT is `אַחִיַּוָה`, by eDiAna's reading; "Adanawa" and Que are in a note.
 - Karatepe's line follows the first copy; what only the second has stands in `{עותק ב: …}`.
@@ -65,7 +65,7 @@ None.
 
 ## Problems and skipped items
 - **No translation of these texts was on disk**, so the blind readings are the only control of sense. The Phoenician versions of Karatepe and Çineköy were not used (no open edition on disk).
-- **Notes that rest on the literature, not on a source on disk:** Mopsus, the god of grain, Que and `מִקְוֵה` (1 Kgs 10:28), "Adanawa", *tarrawanni-* as a title. They are hedged; an open source is still to be found.
+- **Notes that rest on the literature, not on a source on disk:** Mopsus, the god of grain, Que and `מִקְוֵה` (1 Kgs 10:28), "Adanawa", *tarrawanni-* as a title. **(Finalization, 2026-12-28: each now names an open source or was cut, `harmonization-batch-L.md`.)**
 - **Two slips against the brief:** I once ran `git add -A <the corpus folder>` (only the run's own files went in); the last reader ran a read-only `git status` and `git log`.
 - The last reader had read `renderings.md` before projects 2–5, so only project 1 was read knowing nothing, and in the second step opened only the entries of the places noted.
 - KD, KE and SU were drafted very fast; SU changed most (13 of 38 §§).
