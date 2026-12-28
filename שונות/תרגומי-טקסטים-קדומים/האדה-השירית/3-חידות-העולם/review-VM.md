@@ -1,7 +1,8 @@
 # Review – VM (reviewer 3, 2026-12-28)
 
 **Pass 0** was blind for all 224 entries (`data/VM--blind.txt`, written before any Hebrew was opened; Finnur Jónsson's commentary read before it).
-**Lines changed: 30 of 224** (fidelity 11, consistency 1, the Hebrew 18). Parses mended without a change of the line: 28.6, 29.1, 35.1, 54.4 (*yrði*, *væri*, *stigi* are past subjunctives), 53.4 (*klyfja*).
+The comparison with the blind reading and the ear were done in one reading of the Hebrew, consistency by `lexmap`; no separate third reading of the whole poem followed.
+**Lines changed: 30 of 224** (fidelity 10, consistency 1, the Hebrew 19). Parses mended without a change of the line: 28.6, 29.1, 35.1, 54.4 (*yrði*, *væri*, *stigi* are past subjunctives), 53.4 (*klyfja*).
 
 ## Notable changes
 - 9.1 `למה אתה` → `למה אפוא אתה`: *þá* dropped.
