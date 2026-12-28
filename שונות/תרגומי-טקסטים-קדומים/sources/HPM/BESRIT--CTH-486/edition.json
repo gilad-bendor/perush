@@ -1,0 +1,2106 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 486",
+"citation": "S. Görke (ed.), hethiter.net/: CTH 486 (TX 15.12.2015, TRde 17.07.2015)",
+"sections": [
+{
+"id": "§1",
+"title": "§1",
+"hl": ""
+},
+{
+"id": "§2",
+"title": "§2",
+"hl": ""
+},
+{
+"id": "§3",
+"title": "§3",
+"hl": ""
+},
+{
+"id": "§4",
+"title": "§4",
+"hl": ""
+},
+{
+"id": "§5",
+"title": "§5",
+"hl": ""
+},
+{
+"id": "§6",
+"title": "§6",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§1",
+"hl": "",
+"master": "UMMA {d}UTU-ŠI {m}muršili LUGAL.GAL",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 1",
+"[ … ]"
+],
+[
+"B1+2",
+"Vs. 1",
+"[ … ] ⸢{m}⸣mur-ši-DINGIR-lim LUGAL.GA[L]"
+],
+[
+"C1+2",
+"Rs. III 40",
+"UM-MA {d}UTU-ŠI {m}mur-ši-li LUGAL.GAL"
+]
+],
+"tr": "Folgendermaßen die Majestät Muršili, Großkönig:",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§1",
+"hl": "",
+"master": "INA URU.DU6 {m}kunnū nannaḫḫun",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 1",
+"[ … I]-NA URU.DU6 {m}ku-un-nu-⸢ú⸣ [ … ]"
+],
+[
+"B1+2",
+"Vs. 1",
+"I-NA URU.DU6 {m}ku-un-nu-⸢ú⸣ [ … ]x [ x ]"
+],
+[
+"C1+2",
+"Rs. III 40",
+"I-NA URU.DU6 ku-un-nu-⸢ú⸣ na-an-na-aḫ-ḫu-un"
+]
+],
+"tr": "Ich zog auf den Hügel (des) Kunnu.",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§1",
+"hl": "",
+"master": "nu ḫaršiḫarši udaš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 2",
+"[ … ]-⸢ḫar-ši⸣ ⸢ú⸣-da-aš"
+],
+[
+"B1+2",
+"Vs. 2",
+"nu ḫar-ši-ḫar-ši ú-da-aš"
+],
+[
+"C1+2",
+"Rs. III 41",
+"nu ḫar-ši-ḫar-ši ú-da-aš"
+]
+],
+"tr": "Er brachte ein Gewitter,",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§1",
+"hl": "",
+"master": "namma {d}U-aš ḫatuga tetḫiškit",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 2",
+"nam-ma {d}U-aš ḫa-du-[ga] [ … -i]t"
+],
+[
+"B1+2",
+"Vs. 2",
+"nam-ma {d}U-aš x[ ] [ … ]-⸢it⸣"
+],
+[
+"C1+2",
+"Rs. III 41",
+"nam-ma {d}U ḫa-⸢tu⸣-ga te-et-ḫi-iš-ki-it"
+]
+],
+"tr": "außerdem donnerte der Wettergott schrecklich.",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§1",
+"hl": "",
+"master": "nu nāḫun",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 3",
+"⸢nu⸣ n[a-a]-ḫu-un"
+],
+[
+"B1+2",
+"Vs. 3",
+"nu na-a-ḫu-un"
+],
+[
+"C1",
+"Rs. III 42",
+"nu na-a-ḫu-un"
+]
+],
+"tr": "Ich fürchtete mich",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§1",
+"hl": "",
+"master": "nu=mu=kan memiyaš KAxU-i and[a] tepauēšta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 3",
+"nu-mu-kán me-mi-ia-aš KAxU-i an-d[a] [ … -t]a"
+],
+[
+"B1+2",
+"Vs. 3",
+"nu-⸢mu-kán?⸣ me-mi-aš KA[xU- … ] [ … -t]a"
+],
+[
+"C1",
+"Rs. III 42",
+"nu-mu-kán me-mi-aš KAxU-i an[- … ] te-pa-u-e-eš-ta"
+]
+],
+"tr": "und das Wort wurde mir im Mund schwach.",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§1",
+"hl": "",
+"master": "nu=mu=kan memiyaš tepu kuitki šarā iyattat",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 4",
+"nu-mu-kán me-mi-ia-aš te-pu ku-it‹-ki› ša-ra-a [ … ]-at"
+],
+[
+"B1+2",
+"Vs. 4",
+"nu-mu-kán me-mi-aš ⸢te⸣-[pu] ⸢ku-it⸣-ki ša-ra-a [ … ] [ … ]"
+],
+[
+"C1",
+"Rs. III 43",
+"nu-mu-kán me-mi-aš te-pu ku-it-⸢ki⸣ ⸢ša⸣-ra-a [(…)] i-ia-at-ta-at"
+]
+],
+"tr": "Wort(e) kam(en) mir (nur) zögerlich heraus.",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§1",
+"hl": "",
+"master": "nu=kan aši memian arḫa=pat paškuwanun",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 5",
+"nu-kán a-ši me-mi-ia-an ar-ḫa-pát pa-aš-ku-wa-nu-un"
+],
+[
+"B1+2",
+"Vs. 5",
+"[ … ] ⸢a⸣-ši me-mi-an ar-ḫa-pát pa[-aš-ku-w]a-a-⸢nu-un⸣"
+],
+[
+"C1",
+"Rs. III 44",
+"nu-kán a-ši me-mi-an ar-ḫa-pát pa-aš-ku-wa-nu-u[n ]"
+]
+],
+"tr": "Ich habe diese Sache völlig ignoriert.",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§1",
+"hl": "",
+"master": "maḫḫan=ma uēr MU{ḪI.A}-uš EGIR-anda pāer",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 6",
+"[ … ]-ma ú-e-er MU{ḪI.A}-uš EGIR-an-da pa-a-er"
+],
+[
+"B1+2",
+"Vs. 5",
+"ma-aḫ-ḫa-[an … ] [ … ]x-e-er MU{ḪI.A}-uš EGIR-an-da x[ … ]x-⸢er?⸣"
+],
+[
+"C1",
+"Rs. III 45",
+"ma-aḫ-⸢ḫa⸣-an-ma ú-e-er MU{ḪI.A}-uš EGIR-an-da pa-a-er"
+]
+],
+"tr": "Als aber die Jahre kamen und gingen,",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§1",
+"hl": "",
+"master": "nu=mu uit aši memiaš tešḫaniškiuwan tiyat",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 7",
+"[ … ]-it a-ši me-⸢mi⸣-aš te-eš-ḫa-ni-iš-ki-u-wa-an ti-ia-at"
+],
+[
+"B1+2",
+"Vs. 6",
+"ú-[ … ] [a -]⸢ši⸣ me-mi-aš te-eš-ḫa-ni-iš[-ki-u-wa-a]n ⸢ti⸣-ia-at"
+],
+[
+"C1",
+"Rs. III 45",
+"⸢nu⸣-mu ú-i[t ] a-ši me-mi-aš te-eš-ḫa-ni-iš-ki-u-wa-an ti-ia-at"
+]
+],
+"tr": "begann mir diese Sache fortlaufend im Traum zu erscheinen.",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§1",
+"hl": "",
+"master": "nu=mu=kan zazḫī anda ŠU DINGIR-LIM āraš",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. 8",
+"[ … -ká]n za-az-ḫi-i an-d[a] ŠU DINGIR-LIM a-ar-aš"
+],
+[
+"B1+2",
+"Vs. 7",
+"nu [ … ] [ … -a]z-ḫi-i an-da ŠU DINGIR-LIM [ … -]aš"
+],
+[
+"C1",
+"Rs. III 46",
+"nu-mu-kán za-az-ḫi-⸢i⸣ an-da ŠU DINGIR-LIM a-ar-aš"
+]
+],
+"tr": "Im Traum trat zu mir die Hand des Gottes",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§1",
+"hl": "",
+"master": "KAxU-išš=a=mu=kan tapūša pait",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 8",
+"KAxU-iš-ša-mu-kán [ … ]-⸢ú⸣-ša pa-it"
+],
+[
+"B1+2",
+"Vs. 8",
+"KAxU-iš-ša-mu-[ … ] ta-pu-ú-ša pa-it"
+],
+[
+"C1",
+"Rs. III 47",
+"KAxU-iš-ša-mu-kán ta-pu-ú-ša pa-it"
+]
+],
+"tr": "und mein Mund hörte auf zu funktionieren.",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§1",
+"hl": "",
+"master": "nu ariyanun",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 9/1",
+"nu ⸢a⸣-[r]i-⸢ia-nu-un⸣"
+],
+[
+"B1+2",
+"Vs. 9",
+"nu a-r[i- … ]"
+],
+[
+"C1",
+"Rs. III 48",
+"nu a-ri-ia-nu-un"
+]
+],
+"tr": "Ich befragte das Orakel",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§1",
+"hl": "",
+"master": "nu {d}U {URU}manuzziya SIxSÁ-at",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 9/1",
+"⸢nu⸣ ⸢{d}U⸣ {URU}ma-nu-iz-zi-i[a] [ … ]"
+],
+[
+"B1+2",
+"Vs. 9",
+"[ nu ] ⸢{d}?!⸣IM {URU}ma-nu-[ … ] ⸢SIxSÁ?⸣-at?"
+],
+[
+"C1",
+"Rs. III 48",
+"nu {d}U {URU}ma-nu-uz-zi-ia SIxSÁ-at"
+]
+],
+"tr": "und der Wettergott der Stadt Manuzziya wurde (als Urheber) festgestellt.",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§1",
+"hl": "",
+"master": "{d}U {URU}manuzziya=ma katta ariyanun",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 10/2",
+"{d}U {URU}ma-nu-uz-zi-ia-ma kat-ta a-ri-ia-nu-un"
+],
+[
+"B1+2",
+"Vs. 10",
+"{d}IM {URU}ma-nu-uz[- … -t]a a-ri-ia[- … ]"
+],
+[
+"C1",
+"Rs. III 49",
+"{d}U {URU}ma-nu-uz-zi-ia-ma kat-ta a-ri-ia-nu-un"
+]
+],
+"tr": "Ich befragte daraufhin den Wettergott von Manuzziya durch Orakel:",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§1",
+"hl": "",
+"master": "nu=šši GU4 pūḫugariš piyauanzi IZI-it waḫnumanzi MUŠEN{ḪI.A} waḫnummanzi SIxSÁ-at",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 11/3",
+"[ … ]GU4 pu-u-ḫu-g[a-r]i-iš pí-i-ia-u-wa-⸢an⸣-zi [ … ] ⸢wa-aḫ-nu-ma-an-zi⸣ MUŠEN{ḪI.A} wa-aḫ-nu-um-ma-an-zi ⸢SIxSÁ⸣-a[t]"
+],
+[
+"B1+2+3",
+"Vs. 11/2",
+"[ … ] ⸢GU4 pu-u⸣-ḫu-ga-ri[- … ]x- ⸢IZI⸣-i[t … -m]a-an-zi [ … ]"
+],
+[
+"C1",
+"Rs. III 50",
+"nu-uš-ši GU4 pu-u-ḫu-ga-ri-iš pí-ia-u-an-zi IZI-it wa-aḫ-nu-ma-an-zi [ MUŠEN{ḪI.]}A wa-aḫ-nu-um-ma-an-zi SIxSÁ-at"
+]
+],
+"tr": "Es wurde festgestellt, ihm ein Ersatzrind zu schicken, (es) mit Feuer zu umschwenken und mit Vögeln zu umschwenken.",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§1",
+"hl": "",
+"master": "GU4 pūḫugarin=ma ariyanun",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 13/5",
+"[ … ]-ḫu-⸢ga⸣-[ri-]in-ma ⸢a-ri⸣-ia-an-nu-un"
+],
+[
+"B6+2+3",
+"Vs. 12/3",
+"[ … ] ⸢GU4⸣ [ … ] x [ … ]-ma [ … ]"
+],
+[
+"C1",
+"Rs. III 51",
+"GU4 pu-u-ḫu-ga-ri-in-ma [ a-ri-i]a-nu-un"
+]
+],
+"tr": "Ich befragte daraufhin das Ersatzrind durch Orakel",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§1",
+"hl": "",
+"master": "n=aš pedi=šši INA KUR {URU}kummanni IN[A] É.DINGIR-LIM piyauwanzi SIxSÁ-at",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 13/5",
+"na-aš pé-di-iš-ši [ … I-N]A KUR {URU}kum-ma-an-ni I-N[A] É.DINGIR-LIM pí-i-ia-u-wa-an-zi [ … ]-at"
+],
+[
+"B6+3",
+"Vs. 4",
+"[ … -š]i I-N[A KUR {URU}ku]m-ma-an-ni [ … ]-zi SIxSÁ[-at]"
+],
+[
+"C1",
+"Rs. III 52",
+"na-aš pé-di-iš-ši I-NA KUR {URU}kum-ma-an-ni [ … ]x DINGIR-LIM pí-ia-u-wa-an-zi SIxSÁ-at"
+]
+],
+"tr": "und es wurde festgestellt, (es) an seiner (i.e. der Majestät) Stelle nach Kummanni in den Tempel zu schicken.",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§1",
+"hl": "",
+"master": "nu GU4 pūḫugarin unuēr",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 15/7",
+"nu ⸢GU4⸣ pu-u-ḫu-ga-ri-in ú-nu-e-er"
+],
+[
+"B6+3",
+"Vs. 5",
+"[ … ] GU4 pu-u-ḫu-ga-ri-in [ … ]"
+],
+[
+"C1",
+"Rs. III 53",
+"nu GU4 pu-u-ḫu-ga-ri-in [ … ]-⸢er⸣"
+]
+],
+"tr": "Das Ersatzrind schmückte man",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§1",
+"hl": "",
+"master": "nu=ššan {d}UTU-ŠI ŠU-an daiš",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 16/8",
+"[ nu-u]š-ša-an ⸢{d}⸣UTU-ŠI ŠU-an da-iš"
+],
+[
+"B6+3",
+"Vs. 6",
+"[ … {d}UTU-Š]I ŠU-an [d]a-iš"
+],
+[
+"C1",
+"Rs. III 54",
+"nu-uš-ša-an {d}UTU-ŠI ŠU-an da-iš (Rasur)"
+]
+],
+"tr": "und die Majestät legte (ihm) die Hand auf.",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§1",
+"hl": "",
+"master": "n=an=kan INA KUR {URU}kummanni parā nāer",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 16/8",
+"na-an-kán I-NA KUR {URU}kum-[ … ] [ pa]-ra-a na-⸢a⸣-er"
+],
+[
+"B6+3",
+"Vs. 6",
+"na-an-⸢kán⸣ [ … -]⸢a?⸣ ⸢na-a⸣-er"
+],
+[
+"C1",
+"Rs. III 55",
+"[ … ] I-NA KUR {URU}kum-ma-an-ni pa-ra-a na-a-er"
+]
+],
+"tr": "Man entsandte es in das Land Kummanni;",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§1",
+"hl": "",
+"master": "{d}UTU-ŠI=ma EGIR-an ḫinkatta",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 17/9",
+"{d}UTU-ŠI-[m]a EGIR-an ḫi-in-kat-ta"
+],
+[
+"B3",
+"Vs. 7",
+"{d}UTU-ŠI-[m]a [ … ]"
+],
+[
+"C1",
+"Rs. III 55",
+"{d}UTU-ŠI-ma [ … ḫi-i]n-kat-ta"
+]
+],
+"tr": "die Majestät aber verbeugte sich.",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§1",
+"hl": "",
+"master": "GU4 pūḫugarin=ma kuedani U4-ti unuēr",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 18/10",
+"[ GU4 ] pu-u-ḫu-ga-⸢ri⸣-in-ma ku-e-[d]a-ni U4-ti ú-nu-e-er"
+],
+[
+"B3",
+"Vs. 8",
+"[ … ]-in-ma ku-e-ta-ni ⸢U4-ti⸣ [ … ]"
+],
+[
+"C1",
+"Rs. III 56",
+"GU4 pu-u-ḫu-ga-ri-in-ma ku-e-da-ni ⸢U4⸣-ti [ … ]"
+]
+],
+"tr": "An welchem Tag man aber das Ersatzrind schmückte,",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§1",
+"hl": "",
+"master": "nu=za {d}UTU-ŠI apēdani U4-ti warapta",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 18/10",
+"nu-za {d}UTU-[ŠI ] [ … ]-ta-ni ⸢U4⸣-ti wa-ar-[ap]-ta"
+],
+[
+"B3",
+"Vs. 9",
+"[ … -d/t]a-⸢ni⸣ U4-ti wa-ar-ap-ta"
+],
+[
+"C1",
+"Rs. III 57",
+"[ n]u-⸢za⸣ {d}UTU-ŠI a-pé-e-da-ni U4-ti wa-ar-ap-ta"
+]
+],
+"tr": "an jenem Tag wusch sich die Majestät.",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§1",
+"hl": "",
+"master": "peran parā=ya=z apūn GE6-an IŠTU MUNUS-TI tiešḫaš",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 19/11",
+"pé-ra-an pa-ra-a-ia-az [ _ _ ] x ⸢GE6⸣-an IŠ-TU MUNUS-TI ti-eš-ḫa-aš"
+],
+[
+"B3",
+"Vs. 10",
+"[ … ] a-pu-u-un GE6-an ⸢IŠ-TU⸣ ⸢MUNUS-TI⸣ [ … ]"
+],
+[
+"C1",
+"Rs. III 58",
+"[ … ]x-ia-az-zi a-pu-u-⸢un⸣ ⸢GE6-an ⸣ IŠ-TU MUNUS-TI [ … ]"
+]
+],
+"tr": "Vorher während jener Nacht hielt er sich von einer Frau fern.",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§1",
+"hl": "",
+"master": "karūwariwar=ma=za maḫḫan warapta",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. 20/12",
+"ka-ru-ú-wa-ri-wa-[ … ] [ … ] wa-ar-ap-ta"
+],
+[
+"B3",
+"Vs. 11",
+"[ … ]-ri-wa-ar-ma-za ma-aḫ-ḫa-an wa-ar-ap-ta"
+],
+[
+"C1",
+"Rs. III 59",
+"[ k]a-⸢ru-ú⸣-wa-ri-⸢wa⸣-a[r-m]a-z[a … -a]n wa-ar-ap-ta"
+]
+],
+"tr": "Sobald er sich aber am nächsten Morgen wusch,",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§1",
+"hl": "",
+"master": "nu=kan ANA GU4 pūḫugari ŠU-an QĀTAMMA da-iš",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 13",
+"nu-kán A-NA GU4 pu-u-ḫu-ga-ri ŠU[ … ] [ … ]"
+],
+[
+"B3",
+"Vs. 12",
+"⸢nu-kán⸣ x x [ … -]x-x-ri ŠU-an ⸢QA-TAM-MA⸣ da-iš"
+],
+[
+"C1",
+"Rs. III 60",
+"[ … p]u-⸢u-ḫu⸣-[g]a-⸢ri⸣ [ … d]a-iš"
+]
+],
+"tr": "legte er dem Ersatzrind ebenso die Hand auf.",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§1",
+"hl": "",
+"master": "maḫḫan=ma=kan GU4 pūḫugarin parā nāer",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 14",
+"[ m]a-aḫ-ḫa-an-ma-kán GU4 pu-u-ga-ri-in pa-ra-a na-a-e[r]"
+],
+[
+"B3",
+"Vs. 12",
+"ma-aḫ-ḫa-an-ma-kán ⸢GU4⸣ pu-u-ḫu[-ga-ri-i]n pa-ra-a ⸢na⸣-a-er"
+],
+[
+"C1",
+"Rs. III 61",
+"[ … ] na-a-er"
+]
+],
+"tr": "Sobald man aber das Ersatzrind entsandte,",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§1",
+"hl": "",
+"master": "{D}UTU-ŠI=ma=za GU4 pūḫugari EGIR-anda INA U4 7.KAM šuppa wa[ra]pzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 15",
+"[ … ]-za GU4 pu-u-ḫu-ga-ri EGIR-an-da I-NA U4 7.KAM šu[- … ] [ … -a]p-zi"
+],
+[
+"B3",
+"Vs. 13",
+"{d}UTU-ŠI-ma-za GU4 pu-u-ḫu[- … ] ⸢EGIR⸣-an-da [ … ] U4 7.KAM šu-up-pa wa-a[r-a]p-zi"
+],
+[
+"C1",
+"Rs. III 62",
+"[ … I-N]A U4 ⸢7⸣.K[AM ]"
+]
+],
+"tr": "wäscht sich die Majestät sieben Tage lang nach dem (Weggang des) Ersatzrindes in kultischer Weise.",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§1",
+"hl": "",
+"master": "kuitman=ma GU4 pūḫugarin INA {URU}kummanni arnu[ir ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 16",
+"ku-it-ma-an-ma GU4 pu-u-ḫu-ga-ri-in [ … ]kum-ma-an-ni ar-nu-[ … ]"
+],
+[
+"B3",
+"Vs. 14",
+"ku-it-m[a- … ] GU4 pu-u-ḫ[u-ga-ri-i]n I-NA ⸢{URU}⸣kum-ma-an-n[i] ar-nu[- … ]"
+],
+[
+"C1+3",
+"Rs. III 63/1'",
+"[ … -g]a-ri-in"
+]
+],
+"tr": "Sobald [man] aber das Ersatzrind nach Kummanni bra[chte, ]",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§1",
+"hl": "",
+"master": "[ kui]tmann=a=an pīe[r ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 17",
+"[ ku?-i]t?-ma-an-na-an pí-i-e-[ … ]"
+],
+[
+"B3",
+"Vs. 15",
+"[ … ] pí-i-e-[…]"
+],
+[
+"C3",
+"2'",
+"[ … -]⸢i-e-er"
+]
+],
+"tr": "und [soba]ld [man] es schi[ckte, ]",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§1",
+"hl": "",
+"master": "[n=aš] ištantait kuit",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 18",
+"[ … iš-ta-]an-ta-it ku-it"
+],
+[
+"B3",
+"Vs. 16",
+"[ … ] iš-ta-an-ta-it ku-it"
+]
+],
+"tr": "wartete, weil er (schon lange) verweilte,",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§1",
+"hl": "",
+"master": "[nu] {d}UTU-ŠI UL kui[tki … ] ḫuškit",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 18",
+"[nu] ⸢{d}UTU⸣-ŠI Ú-UL ku-i[t-ki … ] [ … ]"
+],
+[
+"B3",
+"Vs. 16",
+"nu-x [ … ] ḫu-uš-ki-it"
+],
+[
+"C3",
+"3'",
+"[ … ] x x"
+]
+],
+"tr": "die Majestät nicht län[ger].",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§1",
+"hl": "",
+"master": "nu? U4 7.KAM=pat pēdaš",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 19",
+"[ nu] ⸢U4⸣ 7.KAM-pát pé-⸢e⸣[- … ]"
+],
+[
+"B3",
+"Vs. 17",
+"nu? ⸢U4⸣ 7.KAM-pát ⸢pé-e⸣-da-aš"
+]
+],
+"tr": "Sie verbrachte genau sieben Tage.",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§1",
+"hl": "",
+"master": "IŠTU U4 8.KAM=pa[t (…) ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 19",
+"[IŠ-T]U ⸢U4⸣ ⸢8⸣.KAM-pá[t (…) ]"
+],
+[
+"B3",
+"Vs. 17",
+"IŠ-TU [ … ]"
+],
+[
+"C3",
+"4'",
+"[ … ] x x x"
+]
+],
+"tr": "Genau [a]b dem achten Tag [ … ]",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§1",
+"hl": "",
+"master": "[ ma]ḫḫan=ma U4 7.KAM pāit",
+"words": [],
+"mss": [
+[
+"A2+5",
+"Vs. 20/1'",
+"[ … ] U4 7.KAM x[ … ]"
+],
+[
+"B3",
+"Vs. 18",
+"[ ma-a]ḫ-ḫa-an-⸢ma⸣ [ … ] ⸢pa?-a?-it?⸣"
+]
+],
+"tr": "[Soba]ld aber der siebte Tag verging,",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§1",
+"hl": "",
+"master": "nu=za {d}UTU-ŠI [ … ]",
+"words": [],
+"mss": [
+[
+"A2+5",
+"Vs. 20/1'",
+"[ … ] x [ … ]"
+],
+[
+"B3",
+"Vs. 18",
+"nu-za? {d}UTU-ŠI [ … ]"
+],
+[
+"C3",
+"5'",
+"[ … ]x x"
+]
+],
+"tr": "[ … ] die Majestät [ … ]",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§1",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A2+5",
+"Vs. 21/2'",
+"[ … ] x [ … ] x x x x [ … ]-it ¬¬¬"
+],
+[
+"B3",
+"Vs. 19",
+"[ … ]-ti ku-ut/wa[- … ] [ … ] x x [ … ] [ … ]"
+],
+[
+"C3",
+"6'",
+"[ … ]x [ … ]x [ … ] (Kolumnenende) ==="
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§2",
+"hl": "",
+"master": "MUŠEN{ḪI.A}=ma=za kiššan warnut",
+"words": [],
+"mss": [
+[
+"A2+5",
+"Vs. 23/4'",
+"[ … ] ⸢ki-iš-ša-an⸣ ⸢wa-ar⸣-n[u-ut]"
+],
+[
+"B3",
+"Vs. 22",
+"[ … wa-a]r-[nu]-⸢ut⸣"
+],
+[
+"C1",
+"Rs. IV 1",
+"MUŠEN{ḪI.A}-ma-za ki-iš-ša-an wa-ar-nu-ut"
+]
+],
+"tr": "Vögel verbrannte er für sich folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§2",
+"hl": "",
+"master": "1 MUŠEN enummaši-ia 1 MUŠEN ari-ia itarki-ia 1 MUŠEN ari-ia mutri-ia 1 MUŠEN ini-ia iriri-ia 1 MUŠEN ilmi-ia parmi-ia 1 MUŠEN irilteḫi-ia 1 MUŠEN ulaḫulzi-ia 1 MUŠEN duwauanteḫi-ia 1 SÍLA taḫaši-ia duruši-ia 1 MUŠEN kibišši-ia punuḫunši-ia 1 MUŠEN tamerši-ia 1 MUŠEN tati-ia duwarni-ia 1 MUŠEN šerdiḫi-ia šerapiḫi-ia 1 MUŠEN anišḫi-ia pendiḫi-ia 1 SÍLA zuzumaki-ia",
+"words": [],
+"mss": [
+[
+"A2+5",
+"Vs. 23/4'",
+"[ … e-nu-u]m-ma-aš-ši-ia [ … ]⸢a⸣-ri-ia i-ta-ar-ki-ia ⸢1⸣ M[UŠEN a-r]i-ia mu-ut-ri[-ia ] [ 1 MUŠE]N i-ni-ia i-ri-ri-ia 1 MUŠEN il-m[i-i]a pár-mi-ia [ 1 M]UŠEN i-ri-il-te-ḫi-ia 1 MUŠEN u-la-ḫu-u[l-z]i-ia 1 MUŠEN x?[ … ] [ 1 ]SÍLA ta-ḫa-ši-ia du-ru-⸢ši⸣-ia 1 MUŠEN ki-[bi-i]š-ši-ia pu-ḫu[- … ] ⸢1⸣ MUŠEN ta-me-er-ši-ia 1 MUŠEN a-ni-iš-ḫi-i[a … d]u-wa-ar-ni-i[a ] ⸢1⸣ MUŠEN še-er-di-ḫi-ia še-ra-pí-ḫi-ia 1 MU[ŠEN … -i]š-ḫi-ia pé-[ … ] [ 1 SÍL]A ⸢zu-zu⸣-ma-ki-ia"
+],
+[
+"B3",
+"Vs. 22",
+"⸢1⸣ M[UŠEN … ] [ … ] x [ … ]-ia 1 MUŠEN x[ … ] ⸢1⸣ M[UŠEN i-ni-i]a i-r[i-ri-i]a 1 MUŠEN il[-mi-ia … ] 1 MUŠEN u-la-ḫu-ul-zi-⸢ia⸣ ⸢1⸣ MUŠEN du-wa-an-t[e?- … ] 1 MUŠEN ki-pí-iš-ši-ia pu-nu-ḫu-un-ši-i[a … ] 1 MUŠEN ta-ti-ya du-wa-ar-ni-ia 1 M[UŠEN … ] ⸢1⸣ ⸢MUŠEN⸣ ⸢a-ni⸣-iš-ḫi-ia pé-in-di-ḫi-ia 1 [ … ]"
+],
+[
+"C1",
+"Rs. IV 1",
+"1 MUŠEN e-nu-um-ma-ši-ia 1 MUŠEN a-ri-ia i-ta-ar-ki-ia 1 MUŠEN a-ri-ia mu-ut-ri-ia 1 MUŠEN i-ni-ia i-ri-ri-ia 1 MUŠEN il-mi-ia pár-mi-ia 1 MUŠEN i-ri-il-te-ḫi-ia 1 MUŠEN u-la-ḫu-ul-zi-ia 1 MUŠEN du-⸢wa⸣-u?-an-te-ḫi-ia 1 SÍLA ta-ḫa-ši-ia du-ru-ši-ia 1 MUŠEN ki-bi-iš-ši-ia pu-nu-ḫu-un-ši-ia 1 MUŠEN ta-me-er-ši-ia 1 MUŠEN ta-ti-ia du-wa-ar-ni-⸢ia⸣ ⸢1⸣ ⸢MUŠEN⸣ ⸢še-er-di-ḫi-ia⸣ še-ra-pí-ḫi-ia 1 MUŠEN a-ni-iš-ḫi-ia [ … ]x x [ … ] ⸢1?⸣ SÍLA zu-zu-ma-ki-ia"
+]
+],
+"tr": "Einen Vogel für Beruhigung? (enumaši), einen Vogel für ari (und) itarki, einen Vogel für ari (und) mutri, einen Vogel für ini (und) iriri, einen Vogel für ilmi (und) parmi, einen Vogel für irilteḫi, einen Vogel für Nahrung? (ulaḫulzi), einen Vogel für duwanteḫi, ein Lamm für Mannhaftigkeit (taḫaši) (und) Männlichkeit (duruši), einen Vogel für das Auf-dem-Thron-Sitzen (kibišši) (und) Heldenhaftigkeit (punuḫunši), einen Vogel für tamerši, einen Vogel für Liebe (tati) (und) duwarni, einen Vogel für šerdiḫi (und) šerapiḫi, einen Vogel für anišḫi (und) Recht (pendiḫi) (om. in C), ein Lamm für zuzumaki.",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§2",
+"hl": "",
+"master": "IŠTU [ … -i]t? warnumanzi kiššan SIxSÁ-andat",
+"words": [],
+"mss": [
+[
+"A2+5",
+"Vs. 30/11'",
+"IŠ-TU [ … ] x x x x [ … SIxS]Á?-an-d[a-at ]"
+],
+[
+"B3+4",
+"Vs. 29/1'",
+"[ … -i]t? wa-ar-nu-ma-an-zi [ … ] x x x [ … ] [ … ]"
+],
+[
+"C1",
+"Rs. IV 9",
+"I[Š?-TU … ] x x x [ … -z]i? ki-iš-ša-an SIxSÁ-an-da-at"
+]
+],
+"tr": "Um [sie] mit [Feuer] zu verbrennen, wurden sie so festgestellt.",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§2",
+"hl": "",
+"master": "nu=za maḫḫan [ … ] kuiš šu-[ … ]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vs. 31",
+"[ … -ḫ]a?-[ … ] (Text bricht ab.)"
+],
+[
+"B3+4",
+"Vs. 30/2'",
+"nu-za ma-aḫ-⸢ḫa-an⸣ x x ku-iš šu-[ … ]"
+],
+[
+"C1",
+"Rs. IV 10",
+"x[ … ]"
+]
+],
+"tr": "Sobald, wer sich aber die Zurüstu[ng … ],",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§2",
+"hl": "",
+"master": "nu ITTI GU4 pūḫug[ari]=ma apēda[ni … ] gulaššanza",
+"words": [],
+"mss": [
+[
+"B4",
+"Vs. 3'",
+"[ … ]-ma a-pé-e-da-[ni … ]"
+],
+[
+"C1",
+"Rs. IV 11",
+"nu IT-TI GU4 pu-u-ḫu-g[a- … ] gul-aš-ša-an-za"
+]
+],
+"tr": "mit dem Ersa[tz]rind aber an jene[m Tag … ] bestimmt ist,",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§2",
+"hl": "",
+"master": "n=an [ AN]A DINGIR-LIM=ma parā nāer",
+"words": [],
+"mss": [
+[
+"B4",
+"Vs. 4'",
+"[ … A-N]A DINGIR-LIM-ma pé-[ … ]"
+],
+[
+"C1",
+"Rs. IV 12",
+"na-⸢an⸣[ … ] pa-ra-a na-a-er"
+]
+],
+"tr": "ihn entsandte man aber [zu] dem Gott.",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§2",
+"hl": "",
+"master": "ANA anzāi kuit [ … ]",
+"words": [],
+"mss": [
+[
+"B4",
+"Vs. 5'",
+"[ … a]n-za-a-i ku-it [ … ]"
+],
+[
+"C1",
+"Rs. IV 13",
+"A-⸢NA⸣ a[n- … ]"
+]
+],
+"tr": "Was auf dem anzai-Tisch [ …, ]",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§2",
+"hl": "",
+"master": "U ANA {GIŠ}BANŠU[R … ]… IŠTU[ … ]",
+"words": [],
+"mss": [
+[
+"B4",
+"Vs. 6'",
+"[ … -p]é-ez? IŠ-TU[ … ] === (Tafelende)"
+],
+[
+"C1",
+"Rs. IV 14",
+"Ù A-NA {GIŠ}BANŠU[R … ]"
+]
+],
+"tr": "und auf dem Tis[ch … ] aus [ … ]",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§2",
+"hl": "",
+"master": "U4-ti …[ … ]",
+"words": [],
+"mss": [
+[
+"C1",
+"Rs. IV 15",
+"U4-ti pí-i-e-x[ … ] ¬¬¬"
+]
+],
+"tr": "An dem Tag … [ … ]",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§3",
+"hl": "",
+"master": "ANA {d}U ambašši 1 UDU keldi[-ia … ] 1 ⸢UDU⸣-ia ANA DINGIR{MEŠ} LÚ{MEŠ}=ma ANA ambašši k[el]di-ia=ma=šš[i] 1 UDU ANA {d}elluri (Text B add.: {d}abari) ANA x[ … -]ašši 1 UD[U] elmašši[ … ] 1 GU4 1 UDU ANA {GIŠ}BANŠUR anzāi ANA {d}U 1 GU4 2 UDU[ … ] ANA {d}elluri=ma x [ … ] 1 UDU ANA DINGIR{MEŠ} ABI=ŠU=ma 1 GU4 1 UDU x[ … ]",
+"words": [],
+"mss": [
+[
+"A2+3+5",
+"Rs. 2'/1'",
+"[ … a]m-⸢ba⸣-aš-ši 1 UDU ke-el-d[i … ]x 1 ⸢UDU⸣-ia [ … ]LÚ{MEŠ}-ma A-NA am-ba-⸢aš⸣-ši k[e-el]-di-ia-ma-aš-š[i] [ … ]-lu-ri A-NA x[ … -]aš-ši 1 UD[U] el-ma-⸢aš⸣-ši … ] x x x x [ … BA]NŠUR an-za-a-⸢i⸣ ⸢A⸣-NA {d}U 1 GU4 2 UDU x[ … ] [ … ] ⸢1⸣ UDU A-NA DINGIR{MEŠ} A-BI-ŠU-ma 1 GU4 1 UDU x[ … ] ¬¬¬"
+],
+[
+"B4+5",
+"Rs. 1",
+"[ … -š]i ⸢1 UDU⸣ ke-e[l- … ] [ … ]x A-NA am-ba-aš-ši[ … ] [ … {d}]el-lu-ri {d}a-ba-ri [ … ] [ … A-N]A {GIŠ}BANŠUR an-za-a-i A-NA ⸢{d}⸣[ … ] [ … {d}e]l-lu-u-ri-ma 1 GU4 1 UDU ⸢A⸣[-N]A [ … ] ¬¬¬"
+],
+[
+"C1",
+"Rs. IV 16",
+"A-NA {d}U am-ba[- … ] A-NA DINGIR{MEŠ} LÚ{MEŠ}-ma [ … ] 1 UDU A-NA {d}el-⸢lu-ri⸣[ x ] x [ … ] 1 GU4 1 UDU A-NA {GIŠ}BANŠU[R … ] A-NA {d}el-lu-ri-ma x [ … ] ¬¬¬"
+]
+],
+"tr": "Für den Wettergott ambašši ein Schaf für keldi[ … ] und ein Schaf für die männlichen Götter aber für ambašši und ihm aber für k[el]di, 1 Schaf für Elluri (und) Abari für [ … ], 1 Schaf elmašši [ … ], ein Rind (und) ein Schaf für den anzai-Tisch, für den Wettergott 1 Rind (und) zwei Schafe [ … ] für Elluri aber [ … ] 1 Schaf aber für die Götter seines Vaters, 1 Rind (und) ein Schaf [ … ]",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§4",
+"hl": "",
+"master": "ANA GU4 pūḫugari=ma=kan kuedani U4-ti ANA {d}UTU [ (…) ] teḫḫun",
+"words": [],
+"mss": [
+[
+"A6+3+5",
+"Rs. 1'/5'/6'",
+"[ … -r]i-⸢ma-kán⸣ ku-e-da-ni ⸢U4⸣-ti A-NA {d}UTU [ … ]"
+],
+[
+"B3+4+5",
+"Rs. 1'/6/3'",
+"[ … p]u-u-ḫu-ga-ri-ma-kán ku-e-da-[n]i? U4-t[i … ]"
+],
+[
+"C1",
+"Rs. IV 21",
+"A-NA GU4 pu-u-ḫu-ga-ri-ma-⸢kán⸣[ … ] te-eḫ-ḫu-un"
+]
+],
+"tr": "An welchem Tage ich das Ersatzrind aber dem Sonnengott gab,",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§4",
+"hl": "",
+"master": "parā=an=kan kuwapi nāer",
+"words": [],
+"mss": [
+[
+"A6+3+5",
+"Rs. 2'/6'/7'",
+"[ … -r]a-a-an-kán ku-wa-pí na-a-er"
+],
+[
+"B3+4+5",
+"Rs. 2'/7/4'",
+"[ … -ká]n ku-⸢wa⸣-pí na-a-er"
+],
+[
+"C1",
+"Rs. IV 22",
+"pa-ra-a-an-kán ku-w[a-pí … ]"
+]
+],
+"tr": "sobald sie es schickten,",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§4",
+"hl": "",
+"master": "nu {d}UTU-ŠI kuiš {TÚG}NÍG.LÁM{MEŠ} apēdani U4-ti waššan ḫarkun",
+"words": [],
+"mss": [
+[
+"A6+3+5",
+"Rs. 2'/6'/7'",
+"[ … ] {d}UTU-ŠI ku-iš [ … -p]é-e-da-ni ⸢U4⸣-ti wa-aš-ša-a[n ] ḫar-ku-un"
+],
+[
+"B3+4+5",
+"Rs. 2'/7/4'",
+"nu ⸢{d}⸣UTU-ŠI ku-i[š? … ] [ … -d]a-ni U4-ti wa-aš-ša-an ḫar-ku-un"
+],
+[
+"C1",
+"Rs. IV 22",
+"[ … ] {TÚG}NÍG.LÁM{MEŠ} a-pé-e-da-ni U4-⸢ti⸣[ … ]"
+]
+],
+"tr": "entsandten sie mit ihm die Prachtgewänder, die! ich, die Majestät, an jenem Tage trug,",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§4",
+"hl": "",
+"master": "nu=kan apē=ia {TÚG}NÍG.LÁM{MEŠ} anda [a]ppanda QADU {TÚG}E.ÍB.GÍR {KUŠ}E.SIR ITTI ŠU-ti parā nāer? n=at pēter",
+"words": [],
+"mss": [
+[
+"A6+3+5",
+"Rs. 4'/8'/9'",
+"[ … -]⸢e⸣-ia {TÚG}NÍG.LÁM{MEŠ} an-da ap?!-pa?!-an[- … ] QA-DU {TÚG}E.ÍB [ … ]x IT-TI ŠU-ti pa-ra-a na-[a-e]r? na-at pé-e-te-er"
+],
+[
+"B3+4+5",
+"Rs. 3'/8/5'",
+"nu-ká[n … ] [ … ]x an-da [a]p-⸢pa⸣-an-da ⸢QA⸣-[D]U {TÚG}E.ÍB.G[ÍR] [ … Š]U-ti pa-ra-a na-[ … -a]t pé-e-te-er!"
+],
+[
+"C1",
+"Rs. IV 24",
+"nu-kán a-pé-e-ia {TÚG}NÍG.LÁM{MEŠ} ⸢an⸣[- … ] QA-DU {TÚG}E.ÍB.GÍR {KUŠ}E.SIR ⸢IT-TI⸣ [ … ] x [ … na?/d]a?-⸢a?⸣-⸢ir?⸣ na-at pé-e-te-er"
+]
+],
+"tr": "jene Prachtgewänder, alles zusammen, zusammen mit einem Gürtel zum Einstecken eines Dolches (und) Schuhen, mit der Zurüstung und schafften es fort.",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§4",
+"hl": "",
+"master": "{GIŠ}GIGIR=ia=kan tūriyan QADU {GIŠ}BAN {KUŠ}MÁ.URU.URU5 ANŠE.KUR.RA{ḪI.A} parā nāer n=at pennir",
+"words": [],
+"mss": [
+[
+"A6+3+5",
+"Rs. 6'/10'/11'",
+"[ … ]x tu-ri-ia-an QA-DU {GIŠ}B[AN {KUŠ}MÁ.URU.U]RU5 [ … p]a-ra-a na-⸢a⸣-er na-at p[é- … ]"
+],
+[
+"B3+5",
+"Rs. 5'/7'",
+"[ … ] ⸢tu⸣-u-ri-ia-an QA-DU {GIŠ}BAN {KUŠ}MÁ[.URU.UR]U5 ANŠE.KUR.R[A{ME]}Š p[a?- … ] na-at pé-en-nir"
+],
+[
+"C1",
+"Rs. IV 26",
+"{GIŠ}GIGIR-ia-kán tu-u-⸢ri-ia-an⸣ [ … ] QA-DU {GIŠ}BAN ⸢{KUŠ}MÁ⸣.URU.URU5 ANŠE.KUR.⸢RA⸣{ḪI.A} pa-ra-a na-a-er na-at pé-en-nir"
+]
+],
+"tr": "Den angeschirrten Wagen zusammen mit Bogen, Köcher (und) Pferden entsandten sie und fuhren sie.",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§4",
+"hl": "",
+"master": "IŠTU {GIŠ}BANŠUR=ma=za=kan kuēzza azzikkinun",
+"words": [],
+"mss": [
+[
+"A6+3",
+"Rs. 8'/12'",
+"[ … {GIŠ}]⸢BANŠUR⸣-ma-za⸣-kán ku-e-ez-za a[z- … ]"
+],
+[
+"B3+5",
+"Rs. 7'/9'",
+"IŠ-TU {GIŠ}BANŠUR-ma-za-kán[ … ] x [ … ]"
+],
+[
+"C1",
+"Rs. IV 28",
+"IŠ-TU {GIŠ}BANŠUR-ma-za-kán ku-e-ez-za az-zi-ik-ki-nu-un"
+]
+],
+"tr": "Von welchem Tisch ich aber aß",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§4",
+"hl": "",
+"master": "IŠTU GAL=ia=kan kuēzza akkuškinun",
+"words": [],
+"mss": [
+[
+"A6+3+4",
+"Rs. 9'/13'/1'",
+"[ … -k]i?-⸢nu?⸣-un"
+],
+[
+"B3",
+"Rs. 8'",
+"IŠ-TU GAL-ia-kán ku-e-ez ak-ku-uš-ki-⸢nu-un⸣"
+],
+[
+"C1",
+"Rs. IV 29",
+"IŠ-TU GAL-ia-kán ku-e-ez-za ak-ku-uš-ki-nu-un"
+]
+],
+"tr": "und aus welchem Becher ich trank,",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§4",
+"hl": "",
+"master": "šaštiyazz=a=kan kuedani šeškeškinun",
+"words": [],
+"mss": [
+[
+"A6+3+4",
+"Rs. 9'/13'/1'",
+"x x x [ … k]u-e-d[a- … ]"
+],
+[
+"B3",
+"Rs. 8'",
+"x[ … ] ku-e-da-ni še-eš-ki-iš-ki-nu-un"
+],
+[
+"C1",
+"Rs. IV 30",
+"ša-aš-ti-ia-az-za-kán ku-e-da-ni še-eš-⸢ki⸣-eš-ki-nu-un"
+]
+],
+"tr": "und in welchem Bett ich schlief,",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§4",
+"hl": "",
+"master": "IŠTU {URUDU}ÁBxA=ia=za=kan kuiēzza arreškinun",
+"words": [],
+"mss": [
+[
+"A6+3+4",
+"Rs. 9'/13'/1'",
+"[ … ] [ … ]"
+],
+[
+"B3",
+"Rs. 9'",
+"IŠ-TU {URUDU}ÁBxA-ia-za-kán k[u- … ] ar-iš-ri-ki-nu-un"
+],
+[
+"C1",
+"Rs. IV 31",
+"⸢IŠ⸣-TU {URUDU}ÁBxA-ia-za-kán ⸢ku-i-e-ez-za⸣ ar-re-eš-ki-nu-un"
+]
+],
+"tr": "und in welchem Waschbecken ich mich wusch,",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§4",
+"hl": "",
+"master": "kuitta=ia imma ŪNUTUM anda weriyan ēšta",
+"words": [],
+"mss": [
+[
+"A4",
+"2'",
+"[ … -d]a ú-e-ri-i[a- … ]"
+],
+[
+"B3",
+"Rs. 10'",
+"ku-it-ta-ia im-ma Ú-NU-TUM an-da ⸢ú⸣[- … ]"
+],
+[
+"C1",
+"Rs. IV 32",
+"ku-it-ta-ia ⸢im-ma⸣ Ú-NU-TUM ⸢an-da⸣ ú-e-ri-ia-an e-eš-ta"
+]
+],
+"tr": "jedes dieser Geräte war wirklich aufgezählt,",
+"trlang": "DE"
+},
+{
+"n": "59",
+"sec": "§4",
+"hl": "",
+"master": "nu UL kuitki dattat",
+"words": [],
+"mss": [
+[
+"A4",
+"2'",
+"[ … ] [ … ]"
+],
+[
+"B3",
+"Rs. 11'",
+"nu Ú-UL ku-it-ki da-at-ta-at"
+],
+[
+"C1",
+"Rs. IV 33",
+"nu ⸢Ú-UL⸣ ku-it-ki ⸢da-at-ta-at⸣"
+]
+],
+"tr": "nichts wurde genommen.",
+"trlang": "DE"
+},
+{
+"n": "60",
+"sec": "§4",
+"hl": "",
+"master": "IŠTU DINGIR-LIM QĀTAMMA SIxSÁ-at",
+"words": [],
+"mss": [
+[
+"A4",
+"3'",
+"[ … -T]U DINGIR-LIM QA-TAM-MA [ … ]"
+],
+[
+"B3",
+"Rs. 11'",
+"IŠ-TU DINGIR-LIM QA-TAM-MA S[IxSÁ-at ]"
+],
+[
+"C1",
+"Rs. IV 34",
+"[I]Š-TU DINGIR-LIM QA-TAM-MA ⸢SIxSÁ-at⸣"
+]
+],
+"tr": "Von der Gottheit wurde es so festgestellt.",
+"trlang": "DE"
+},
+{
+"n": "61",
+"sec": "§4",
+"hl": "",
+"master": "{TÚG}NÍG.LÁM{MEŠ} {GIŠ}GIGIR ANŠE.KUR.RA{ḪI.A}=ia kēdani memiyani tattat",
+"words": [],
+"mss": [
+[
+"A4",
+"4'",
+"[ … -i]a ke-e-da-ni me-mi-i[a- … ]"
+],
+[
+"B3",
+"Rs. 12'",
+"{TÚG}NÍG.LÁM{MEŠ} {GIŠ}GIGIR ANŠE.KUR.RA{MEŠ}-ia ke-e-da-ni me-mi-ia-ni ta[- … ]"
+],
+[
+"C1",
+"Rs. IV 34",
+"{TÚG}NÍG.LÁM{MEŠ} ⸢{GIŠ}⸣GIGIR ANŠE.⸢KUR⸣.RA⸢{ḪI}⸣{.A}-ia [ x -]⸢e-da⸣-⸢ni me⸣-mi-ia-ni ta-at-ta-at"
+]
+],
+"tr": "Die Prachtgewänder, Wagen und Pferde wurden in dieser Angelegenheit genommen.",
+"trlang": "DE"
+},
+{
+"n": "62",
+"sec": "§4",
+"hl": "",
+"master": "{d}U-aš kuedani U4-ti ḫatuga tetḫiškit",
+"words": [],
+"mss": [
+[
+"A4",
+"5'",
+"[ … -n]i U4-ti ḫa-tu-ga te[- … ]"
+],
+[
+"B3",
+"Rs. 13'",
+"{d}U-aš ku-e-da-ni U4-ti ḫa-tu-ga te-et-ḫi-iš-ki- ⸢it⸣"
+],
+[
+"C1",
+"Rs. IV 35",
+"⸢{d}U-aš⸣ ku-e-⸢da⸣-ni [ … -t]u-ga te-et-ḫi-iš-ki-it"
+]
+],
+"tr": "An welchem Tag der Wettergott schrecklich donnerte",
+"trlang": "DE"
+},
+{
+"n": "63",
+"sec": "§4",
+"hl": "",
+"master": "ḫaršiḫarši=ia udaš",
+"words": [],
+"mss": [
+[
+"A4",
+"6'",
+"[ … ]"
+],
+[
+"B3",
+"Rs. 14'",
+"ḫar-ši-ḫar-ši-ia ú-da-aš"
+],
+[
+"C1",
+"Rs. IV 36",
+"ḫar-ši-⸢ḫar-ši⸣-ia ⸢ú-da⸣-aš"
+]
+],
+"tr": "und ein Gewitter brachte,",
+"trlang": "DE"
+},
+{
+"n": "64",
+"sec": "§4",
+"hl": "",
+"master": "nu {TÚG}NÍG.LÁM{MEŠ} kue apēdani U4-ti waššan ḫarkun",
+"words": [],
+"mss": [
+[
+"A4",
+"6'",
+"[ … {TÚG}NÍG.L]ÁM{MEŠ} ku-e a-pé-e-d[a- … ]"
+],
+[
+"B3",
+"Rs. 14'",
+"nu ⸢{TÚG}NÍG.LÁM{MEŠ}⸣ ku-e ⸢a⸣-pé-e-da-ni U4-ti wa-aš-ša-an ḫar-ku-un"
+],
+[
+"C1",
+"Rs. IV 37",
+"[ … {TÚG}NÍG].LÁM{MEŠ} ku-e a-pé-e-da-ni U4-ti wa-aš-ša-an ⸢ḫar-ku⸣-un"
+]
+],
+"tr": "die Prachtgewänder, die ich an jenem Tage angezogen hatte,",
+"trlang": "DE"
+},
+{
+"n": "65",
+"sec": "§4",
+"hl": "",
+"master": "ANA {GIŠ}GIGIR=ia=kan kuedani apēdani U4-ti ārḫaḫat",
+"words": [],
+"mss": [
+[
+"A4",
+"7'",
+"[ … -]kán ku-e-ta ⸢a⸣-pé-⸢ta⸣[ … ]"
+],
+[
+"B3",
+"Rs. 15'",
+"A-NA {GIŠ}GIGIR-⸢ia-kán⸣ ku-e-da-ni a-pé-e-da-ni U4-ti a-ar-ḫa-ḫa-at"
+],
+[
+"C1",
+"Rs. IV 38",
+"[ … {GI]}ŠGIGIR-ia-kán ku-e-da-ni a-pé-e-da-ni U4-ti [ … -ḫ]a-at"
+]
+],
+"tr": "und den Wagen, auf welchem ich an jenem Tage stand,",
+"trlang": "DE"
+},
+{
+"n": "66",
+"sec": "§4",
+"hl": "",
+"master": "nu kē {TÚG}NÍG.LÁM{MEŠ} anda appanda {GIŠ}GIGIR=ia tūriyan apātt=a dāer",
+"words": [],
+"mss": [
+[
+"A4",
+"8'",
+"[ … {TÚG}NÍG.LÁ]M{MEŠ} an-da ap-pa-an-d[a … ] [… t]u-du-ri-ia-an a-pa-at-t[a … ] ¬¬¬"
+],
+[
+"B3",
+"Rs. 16'",
+"nu ke-e {TÚG}NÍG.LÁM{MEŠ} an-da ap-pa-an-da {GIŠ}GIGIR-ia tu-u-ri-ia-an a-pa-a-at-ta da-a-er ¬¬¬"
+],
+[
+"C1",
+"Rs. IV 39",
+"nu ke-e {TÚG}NÍG.LÁM{MEŠ} an-da ap-pa-⸢an⸣-ta [ … -i]a tu-u-ri-ia-an a-pa-a-at-ta da-a-er ¬¬¬"
+]
+],
+"tr": "diese Prachtgewänder, alles zusammen, und den angeschirrten Wagen und jenes nahm man.",
+"trlang": "DE"
+},
+{
+"n": "67",
+"sec": "§5",
+"hl": "",
+"master": "maḫḫan=ma GU4 pūḫugarin arnuwanzi",
+"words": [],
+"mss": [
+[
+"A1+4",
+"Rs. 28'/10'",
+"[ … -]⸢ḫa-an-ma⸣ GU4 pu-u-ḫu-ga-ri-in ar-n[u- … ]"
+],
+[
+"B3",
+"Rs. 18'",
+"[ … -a]n-ma GU4 pu-ḫu-ga-ri-in ar-nu-wa-an-zi"
+],
+[
+"C1",
+"Rs. IV 41",
+"ma-aḫ-ḫa-an-ma GU4 pu-u-ḫu-ga-ri-in ar-nu-wa-an-zi"
+]
+],
+"tr": "Sobald man aber das Ersatzrind fortbringt,",
+"trlang": "DE"
+},
+{
+"n": "68",
+"sec": "§5",
+"hl": "",
+"master": "nu ŠA GU4 pūḫugari GIM-an SISKUR annalaz IŠTU {GIŠ}LĒ’U gulaššan",
+"words": [],
+"mss": [
+[
+"A1+4+2",
+"Rs. 29'/11'/30",
+"[ … ]GU4 pu-u-ḫu-ga-ri GIM-an SISKUR an-na-al-l[a-a]z ⸢IŠ⸣-T[U … ] [ … -]ša-an"
+],
+[
+"B3",
+"Rs. 18'",
+"nu ŠA GU4 pu-u-ḫu-ga-ri [ … SISK]UR an-na-la-az IŠ-TU {GIŠ}le-eḫ-e gul-aš-ša-an"
+],
+[
+"C1",
+"Rs. IV 42",
+"nu ŠA GU4 pu-u-ḫu-ga-ri GIM-an SISKUR an-na-la-az IŠ-TU {GIŠ}LE-U5 gul-aš-ša-an"
+]
+],
+"tr": "wie das Ritual des Ersatzrindes früher auf der Tafel geschrieben war,",
+"trlang": "DE"
+},
+{
+"n": "69",
+"sec": "§5",
+"hl": "",
+"master": "išḫiūll=a=šši GIM-an iyan",
+"words": [],
+"mss": [
+[
+"A1+4+2",
+"Rs. 30'/12'/31",
+"iš-ḫi-u-ul-la-aš-ši GIM-an i-ia-an"
+],
+[
+"B3",
+"Rs. 20'",
+"[ … m]a-aḫ-ḫa-an i-ia-an"
+],
+[
+"C1",
+"Rs. IV 43",
+"iš-ḫi-ú-ul-ši! ⸢GIM-an⸣ i-ia-an"
+]
+],
+"tr": "und wie ihm eine Regelung gemacht war,",
+"trlang": "DE"
+},
+{
+"n": "70",
+"sec": "§5",
+"hl": "",
+"master": "ANA DINGIR-LIM=ia SÍSKUR ambašši keldi=ia annalaz IŠTU {GIŠ}LĒ’I GIM-an iyan",
+"words": [],
+"mss": [
+[
+"A1+4+2",
+"Rs. 30'/12'/31",
+"A-NA ⸢DINGIR-LIM-ia⸣ ⸢SISKUR⸣ a[m- … ] [ … k]e-el-di-ia an-na-al-la-az IŠ-⸢TU⸣ {GIŠ}LE-’E-kán GIM-an [ … ]"
+],
+[
+"B3",
+"Rs. 20'",
+"A-NA DINGIR-LIM-ia SISKUR am-ba-aš-ši [ … -n]a-la-az IŠ-TU {GIŠ}LE-E-’E ma-aḫ-ḫa-an i-ia-an"
+],
+[
+"C1",
+"Rs. IV 44",
+"A-NA DINGIR-LIM-ia SÍSKUR am-ba-aš-ši ke-⸢el-di⸣-ia an-na-la-az IŠ-TU {GIŠ}LE-’E-E GIM-an i-ia-an"
+]
+],
+"tr": "wie dem Gott keldi- und ambašši-Opfer früher auf der Tafel notiert sind/waren,",
+"trlang": "DE"
+},
+{
+"n": "71",
+"sec": "§5",
+"hl": "",
+"master": "n=at QĀTAMMA ēššanzi",
+"words": [],
+"mss": [
+[
+"A1+4+2",
+"Rs. 32'/14'/33",
+"[ … -a]t QA-TAM-MA e-⸢eš⸣-ša-an-zi"
+],
+[
+"B3",
+"Rs. 22'",
+"[ … ]x x-zi"
+],
+[
+"C1",
+"Rs. IV 46",
+"na-at QA-TAM-M[A … -z]i"
+]
+],
+"tr": "ebenso macht man es.",
+"trlang": "DE"
+},
+{
+"n": "72",
+"sec": "§5",
+"hl": "",
+"master": "mān GU4 pūḫugariš=ma EGIR.KASKAL-ni aki",
+"words": [],
+"mss": [
+[
+"A1+4+2",
+"Rs. 32'/14'/33",
+"ma-a-an GU4 pu-u-ḫu-ga-ri-iš[ … ] [ … ]-ni a-ki"
+],
+[
+"B3",
+"Rs. 22'",
+"ma-a-an GU4 pu-u-u-ḫu-ga-ri-iš- ma [ … ]"
+],
+[
+"C1",
+"Rs. IV 46",
+"⸢ma-a-an⸣ GU4 pu-u-ḫu-ga-ri-iš-ma EGIR.KASKAL a[- … ]"
+]
+],
+"tr": "Wenn das Ersatzrind aber auf dem Rückweg stirbt,",
+"trlang": "DE"
+},
+{
+"n": "73",
+"sec": "§5",
+"hl": "",
+"master": "KASKAL-aš kuit tūwa",
+"words": [],
+"mss": [
+[
+"A1+4+2",
+"Rs. 33'/15'/34",
+"KASKAL-aš ⸢ku⸣-it ⸢tu-u⸣-wa"
+],
+[
+"B3",
+"Rs. 23'",
+"[ … ]-it tu-u-wa"
+],
+[
+"C1",
+"Rs. IV 47",
+"[ … -]⸢u⸣-wa"
+]
+],
+"tr": "weil der Weg weit (war),",
+"trlang": "DE"
+},
+{
+"n": "74",
+"sec": "§5",
+"hl": "",
+"master": "n=at GIM-an apēya [ …-a]nzi",
+"words": [],
+"mss": [
+[
+"A1+4+2",
+"Rs. 33'/15'/34",
+"na-at GIM-an a-pé-⸢e⸣-ia [ …-a]n-zi"
+],
+[
+"B3",
+"Rs. 23'",
+"na-at ma-aḫ-ḫa-an a-p[é- … ]"
+],
+[
+"C1",
+"Rs. IV 47",
+"na-at GIM-an a-pé-ia [ … ]"
+]
+],
+"tr": "sobald man dort [ hingelangt ],",
+"trlang": "DE"
+},
+{
+"n": "75",
+"sec": "§5",
+"hl": "",
+"master": "nu tamain GU4 pūḫugarin apezza unuwašḫaz unu[wandan n]annanzi",
+"words": [],
+"mss": [
+[
+"A1+4+2",
+"Rs. 34'/16'/35",
+"nu ta-ma-in ⸢GU4⸣ ⸢pu⸣-u-ḫu-ga-⸢ri⸣-in a-pé-ez-za [ … ]-na-aš-ḫa-az ú-nu[- … n]a-an-⸢na-an⸣-zi"
+],
+[
+"B3",
+"Rs. 24'",
+"[ … -g]a-⸢ri⸣-in a-pé-e-ez ú-nu-wa-aš-ḫa-za [ … ]x-zi"
+],
+[
+"C1",
+"Rs. IV 48",
+"[ … ] ⸢GU4⸣ p[u-u-ḫ]u-ga-ri-in a-pé-e-ez-z[a … ] x-an-zi"
+]
+],
+"tr": "[t]reibt man ein anderes, mit jenem Schmuck gesch[mücktes] Ersatzrind her,",
+"trlang": "DE"
+},
+{
+"n": "76",
+"sec": "§5",
+"hl": "",
+"master": "nu apūš (Text A: tamauš) unašḫuš [ … ap]edani ITTI GU4 pūḫugari warnuwanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Rs. 35'/36",
+"nu ta-ma-u[š ] [ … ]-⸢na-aš-ḫu⸣-uš ⸢ x x ⸣[ … -]⸢e⸣-da-ni IT-TI GU4 pu-u-ḫu-g[a- … ] [ -a]r-nu-wa-an-z[i] ==="
+],
+[
+"B3",
+"Rs. 25'",
+"nu a-pu-u-uš ú-na-aš-ḫu-uš [ … GU]4 pu-u-ḫu-ga-ri wa-ar-nu-wa-an-zi ==="
+],
+[
+"C1",
+"Rs. IV 50",
+"nu a-pu-u-u[š … ] IT-TI G[U4 … ] ¬¬¬"
+]
+],
+"tr": "und jenen (Text A: den anderen) Schmuck verbrennt man zusammen mit [ … je]nem Ersatzrind.",
+"trlang": "DE"
+},
+{
+"n": "77",
+"sec": "§6",
+"hl": "",
+"master": "D[UB … ]x.KAM QATI Š[A murš]ili",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 38'",
+"[ … ] x.⸢KAM?⸣ QA-TI Š[A … ]"
+],
+[
+"B3",
+"Rs. 27'",
+"[ … -š]i-li"
+],
+[
+"C1",
+"Rs. IV 52",
+"D[UB … ]"
+]
+],
+"tr": "Erste? Tafel; (Ritual) beendet; des Muršili;",
+"trlang": "DE"
+},
+{
+"n": "78",
+"sec": "§6",
+"hl": "",
+"master": "[ kuw]api INA URU.DU6 {m}kun[nū … ] x BÚN-ar ištama[šta … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Rs. 38'",
+"[ … -w]a-pí I-NA URU.DU6 {m}ku-un[- … ] [ … ] x [ … ]x BÚN-ar iš-ta-ma[- … ] (Tafelende)"
+]
+],
+"tr": "[A]ls [er] auf dem Hügel des Kunn[u … ] ein Gewitter hör[te … ]",
+"trlang": "DE"
+},
+{
+"n": "79",
+"sec": "§6",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"B1",
+"Rs. 33'",
+"[ … ]⸢pap-ni-ni?-iš⸣ x [ … ]"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§1:1": "Auf dem Foto sieht der mittlere Waagerechte wie ein gebrochener aus.",
+"§1:2": "{URU}ma-nu-iz-zi- über älteren Zeichen.",
+"§1:3": "Nach Foto sieht es wie ein gebrochener Senkrechter aus.",
+"§1:4": "Lesung nach CHD P 261a. -u-an- scheinen über älteren Zeichen geschrieben.",
+"§1:5": "Das Zeichen -an- sieht aus wie PA o.ä.",
+"§1:6": "Das Zeichen -i- mit vier Waagerechten am Anfang.",
+"§1:7": "Wohl drei radierte Zeichen, deren Reste noch zu sehen sind. In Autographie nicht vermerkt.",
+"§1:8": "Das Zeichen U4 steht über älterem Zeichen.",
+"§1:9": "Die letzten drei Zeichen über älteren geschrieben.",
+"§1:10": "-ma-za wohl über älterem Zeichen.",
+"§1:T1": "HW2 Ḫ 370a versteht eine unpersönliche Konstruktion „ein Gewitter brach los“. Ebenso Lebrun R. 1985c, 109, Kümmel H.M. 1987a, 289, Mouton A. 2007a, 163, Hout Th.P.J. van den 2004f, 360, Haas V. 2008a, 153. Vgl. jedoch den analogen Ausdruck in § 4, Kola 61-62, in dem der Wettergott Subjekt sein dürfte.",
+"§1:T2": "Wörtl.: „mein Mund ging zur Seite“; vgl. dazu CHD P 34f.",
+"§1:T3": "Text Nominativ.",
+"§1:T4": "Lebrun R. 1985c, 114, versteht den Ausdruck „mit Feuer umschwenken“ als Synonym zum Verb warnu- „anzünden, verbrennen“ und übersetzt entsprechend „de le brûler (et) de brûler des oiseaux“. Dem folgen Kümmel H.M. 1987a, 290, Hout Th.P.J. van den 2004f, 360 mit Anmerkung 9 auf S. 377, Haas V. 2008a, 153; Freu – Mazoyer 2008, 371. Anders CHD P 371 (‘turned’) und Mouton A. 2007a, 164 (passer par le feu). M.E. liegt hier der Hinweis auf einen Schwenkritus vor, siehe dazu zuletzt Görke S. 2010a, 281-285, mit Verweisen auf weitere Literatur.",
+"§1:T5": "Ebenso Hout Th.P.J. van den 2004f, 361 („stayed clear of a womam during the night before“) und Mouton A. 2007a, 164. Anders Lebrun R. 1985c, 110: „L'avant-veille, durant cette nuit-là, avec une femme (il y eut) un rêve.“ und Haas V. 2008a, 153: „(denn) in der Nacht zuvor schlief sie (die Majestät) mit einer Frau“. Siehe die Diskussion in HEG III 381f. Vgl. auch CHD P 303a u.a. mit Verweis, dass -zzi (Text C) evtl. eine seltene Form von -za sei.",
+"§1:T6": "Anders Haas V. 2008a, 154: „nach (der Zeremonie) mit dem Substitutsrind am siebten Tage“. So auch Kümmel H.M. 1987a, 290. Zur Ambiguität der logographischen Zahlenangaben vgl. Hoffner H.A. 2007b, 335f.",
+"§2:11": "Über älterem Zeichen.",
+"§2:12": "Der Senkrechte von -me- ist nicht zu erkennen.",
+"§2:13": "Die Zeichen MUŠEN und še sind evtl. über älteren Zeichen geschrieben.",
+"§2:14": "Nach Autographie -ma, so auch Lebrun (-e]r-ma), aber cf. -ma zwei Zeilen vorher.",
+"§2:T7": "In Text A folgt hier anišḫi.",
+"§2:T8": "Siehe zu den Bedeutungserklärungen zuletzt Richter Th. 2012a.",
+"§2:T9": "Vgl. dazu CHD L-N 49a – hier wohl besser als „Hand“.",
+"§2:T10": "Hout Th.P.J. van den 2004f, 363 mit Anm. 15 auf S. 377f.: „When [he/His Majesty had bathed] himself“, Beckman folgend. Allerdings muss der Text KUB 43.51 (B4) Vs. wohl eine Zeile weiter oben an KUB 12.31 (B3) Vs. angesetzt werden.",
+"§2:T11": "Anders Hout Th.P.J. van den 2004f, 363 mit Anm. 15 auf S. 377f.: „he who was prescribed [to lay] (his) hand on the substitute ox, th[us]s on tha[t day] they sent it off...“.",
+"§2:T12": "Siehe die Anmerkung zu diesem Lemma in §3 Kolon 48.",
+"§2:T13": "Anders Haas V. 2008a, 154f. und Hout Th.P.J. van den 2004f, 363. Der Paragraph ist insgesamt schwer verständlich.",
+"§3:15": "Vor der Zeile hat sich ein Paragraphenstrich erhalten. Die Autographie nimmt für A2 3 Zeilen vor dem Paragraphenstrich an und bezeichnet daher die erste Zeile nach dem Paragraphenstrich als 4. Weder nach Foto noch nach Autographie ist dies nachvollziehbar.",
+"§3:16": "Der obere Waagerechte sieht aus wie doppelt angesetzt.",
+"§3:17": "Über älterem Zeichen?",
+"§3:18": "Über älterem Zeichen.",
+"§3:19": "Nur drei der fünf liegenden Keile sind deutlich zu sehen.",
+"§3:20": "Wohl über älterem Zeichen.",
+"§3:21": "Links oberhalb des Senkrechten noch ein weiterer Keil eines radierten oder älteren Zeichens zu erkennen.",
+"§3:22": "Über älterem Zeichen oder Tafelzerstörung.",
+"§3:T14": "Ebenso auch Freu – Mazoyer 2008, 372, Hout Th.P.J. van den 2004f, 363; Kümmel H.M. 1987a, 291: „ein Rind (und) ein Lamm dem Opfertisch, der Gottheit Zai, dem ...“, so auch Haas V. 2008a, 155. Auch Gessel A.H.L. van 1998a, 570, liest {D}za-a-i. Die dort ebenfalls angeführte Stelle KBo 19.139 Vs. II 2 dürfte eine Verschreibung für ḫal-za-a-i darstellen: n]u EN SÍSKUR ŠUM-ŠU ḫal!-za-a-i. Siehe zu diesem Ausdruck des Namennennens zuletzt Görke S. 2010a, 285-289.",
+"§4:23": "A wohl über älterem Zeichen.",
+"§4:24": "Die ersten beiden Zeichen liegen über älteren und sehen eigentlich eher aus wie um-pár...",
+"§4:25": "Rasur zwischen -at und pé-, ein Keilkopf ist noch zu erkennen.",
+"§4:26": "Zeichen ist MAŠ.",
+"§4:27": "Eventuell ein ša-.",
+"§4:28": "KUR auf den Fotos schlecht zu erkennen, in der Autographie ohne Zerstörung gezeichnet.",
+"§4:29": "Das Wort ist über älteren Zeichen geschrieben.",
+"§4:T15": "ANA zu Beginn von Kolon 48.",
+"§4:T16": "Siehe dazu CHD L-N 49a.",
+"§4:T17": "Vgl. hierzu CHD L-N 358b.",
+"§5:30": "Über älterem Zeichen.",
+"§5:31": "Das Zeichen besitzt auf dem Foto nur einen ganz schwach ausgeprägten Waagerechten, evtl. im Zuge der folgenden Zerstörung abgerieben.",
+"§5:32": "Deutlich eingedrücktes LI über älteren Zeichen geschrieben, e-ḫe nicht ganz so deutlich. Erkennbar ältere Zeichenspuren.",
+"§5:33": "Eventuell Rest eines älteren Zeichens?",
+"§5:34": "Zeichen ist AB.",
+"§5:T18": "Vgl. dazu Hout Th.P.J. van den 2004f, 378 Anm. 18.",
+"§6:35": "Über älterem Zeichen?",
+"§6:36": "Abstandsangabe nach Autographie; der Text vor dieser Zeile ist zerstört.",
+"§6:T19": "So Lebrun R. 1985c, 108, 112; Hout Th.P.J. van den 2004f, 365 mit Anm. 19 auf S. 378; Mouton A. 2007a, 163f.; anders Haas V. 2008a, 155: „nich]t beendet“.",
+"§6:T20": "Mouton A. 2007a, 163 liest: PAP-ni-ni-iš Lebrun R. 1985c, 108, folgend, der weiter [{LÚ}DUB.SAR] IŠ?[-ṬUR] ergänzt.",
+"T1": "HW2 Ḫ 370a versteht eine unpersönliche Konstruktion „ein Gewitter brach los“. Ebenso Lebrun R. 1985c, 109, Kümmel H.M. 1987a, 289, Mouton A. 2007a, 163, Hout Th.P.J. van den 2004f, 360, Haas V. 2008a, 153. Vgl. jedoch den analogen Ausdruck in § 4, Kola 61-62, in dem der Wettergott Subjekt sein dürfte.",
+"T2": "Wörtl.: „mein Mund ging zur Seite“; vgl. dazu CHD P 34f.",
+"T3": "Text Nominativ.",
+"T4": "Lebrun R. 1985c, 114, versteht den Ausdruck „mit Feuer umschwenken“ als Synonym zum Verb warnu- „anzünden, verbrennen“ und übersetzt entsprechend „de le brûler (et) de brûler des oiseaux“. Dem folgen Kümmel H.M. 1987a, 290, Hout Th.P.J. van den 2004f, 360 mit Anmerkung 9 auf S. 377, Haas V. 2008a, 153; Freu – Mazoyer 2008, 371. Anders CHD P 371 (‘turned’) und Mouton A. 2007a, 164 (passer par le feu). M.E. liegt hier der Hinweis auf einen Schwenkritus vor, siehe dazu zuletzt Görke S. 2010a, 281-285, mit Verweisen auf weitere Literatur.",
+"T5": "Ebenso Hout Th.P.J. van den 2004f, 361 („stayed clear of a womam during the night before“) und Mouton A. 2007a, 164. Anders Lebrun R. 1985c, 110: „L'avant-veille, durant cette nuit-là, avec une femme (il y eut) un rêve.“ und Haas V. 2008a, 153: „(denn) in der Nacht zuvor schlief sie (die Majestät) mit einer Frau“. Siehe die Diskussion in HEG III 381f. Vgl. auch CHD P 303a u.a. mit Verweis, dass -zzi (Text C) evtl. eine seltene Form von -za sei.",
+"T6": "Anders Haas V. 2008a, 154: „nach (der Zeremonie) mit dem Substitutsrind am siebten Tage“. So auch Kümmel H.M. 1987a, 290. Zur Ambiguität der logographischen Zahlenangaben vgl. Hoffner H.A. 2007b, 335f.",
+"T7": "In Text A folgt hier anišḫi.",
+"T8": "Siehe zu den Bedeutungserklärungen zuletzt Richter Th. 2012a.",
+"T9": "Vgl. dazu CHD L-N 49a – hier wohl besser als „Hand“.",
+"T10": "Hout Th.P.J. van den 2004f, 363 mit Anm. 15 auf S. 377f.: „When [he/His Majesty had bathed] himself“, Beckman folgend. Allerdings muss der Text KUB 43.51 (B4) Vs. wohl eine Zeile weiter oben an KUB 12.31 (B3) Vs. angesetzt werden.",
+"T11": "Anders Hout Th.P.J. van den 2004f, 363 mit Anm. 15 auf S. 377f.: „he who was prescribed [to lay] (his) hand on the substitute ox, th[us]s on tha[t day] they sent it off...“.",
+"T12": "Siehe die Anmerkung zu diesem Lemma in §3 Kolon 48.",
+"T13": "Anders Haas V. 2008a, 154f. und Hout Th.P.J. van den 2004f, 363. Der Paragraph ist insgesamt schwer verständlich.",
+"T14": "Ebenso auch Freu – Mazoyer 2008, 372, Hout Th.P.J. van den 2004f, 363; Kümmel H.M. 1987a, 291: „ein Rind (und) ein Lamm dem Opfertisch, der Gottheit Zai, dem ...“, so auch Haas V. 2008a, 155. Auch Gessel A.H.L. van 1998a, 570, liest {D}za-a-i. Die dort ebenfalls angeführte Stelle KBo 19.139 Vs. II 2 dürfte eine Verschreibung für ḫal-za-a-i darstellen: n]u EN SÍSKUR ŠUM-ŠU ḫal!-za-a-i. Siehe zu diesem Ausdruck des Namennennens zuletzt Görke S. 2010a, 285-289.",
+"T15": "ANA zu Beginn von Kolon 48.",
+"T16": "Siehe dazu CHD L-N 49a.",
+"T17": "Vgl. hierzu CHD L-N 358b.",
+"T18": "Vgl. dazu Hout Th.P.J. van den 2004f, 378 Anm. 18.",
+"T19": "So Lebrun R. 1985c, 108, 112; Hout Th.P.J. van den 2004f, 365 mit Anm. 19 auf S. 378; Mouton A. 2007a, 163f.; anders Haas V. 2008a, 155: „nich]t beendet“.",
+"T20": "Mouton A. 2007a, 163 liest: PAP-ni-ni-iš Lebrun R. 1985c, 108, folgend, der weiter [{LÚ}DUB.SAR] IŠ?[-ṬUR] ergänzt."
+}
+}
