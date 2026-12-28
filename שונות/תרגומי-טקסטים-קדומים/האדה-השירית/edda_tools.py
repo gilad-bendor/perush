@@ -671,7 +671,7 @@ class _All(dict):
         return True
 
 
-H.WHOLE_WORDS.add("לשאול")  # "to ask"; bare, it is a trap of 7.3
+H.WHOLE_WORDS.update({"לשאול", "ולשאול"})  # "to ask"; bare, it is a trap of 7.3
 load_gates()
 
 
