@@ -1,4 +1,4 @@
-# Project: Muršili II, the queen, and the lost speech (keys TW, SP)
+# Project: Muršili II, the queen, and the speech that grew small (keys TW, SP)
 
 Round 16 run 4 (2026-12-28). Read `../corpus.md`, `../renderings.md` (G0–G5, G7), `../translator-brief--kings.md`; the prayers of the same king and Ḫattušili's prayer about the same case are in `../../תפילות-חתיות/` (PP, HP 1:13–1:23, 2:1–2:36).
 
@@ -8,6 +8,7 @@ Round 16 run 4 (2026-12-28). Read `../corpus.md`, `../renderings.md` (G0–G5, G
 
 ## Progress
 - 2026-12-28: composite, names; drafted by the coordinator; SP then compared with HPM's German (seven lines changed: 3, 33, 52, 58, 63, 68, 70).
+- 2026-12-28: reviewed after a blind reading (TW 44 of 171, SP 15 of 79 changed), read as Hebrew alone (TW 17, SP 6), the changed lines read again (TW 1, SP 1); built.
 
 ## Part TW: parallels index (Muršili II and the Tawananna, CTH 70)
 

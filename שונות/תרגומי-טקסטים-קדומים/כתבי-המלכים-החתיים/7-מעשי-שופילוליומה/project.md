@@ -9,6 +9,7 @@ Round 16 run 4 (2026-12-28). Read `../corpus.md`, `../renderings.md` (G0–G5, G
 
 ## Progress
 - 2026-12-28: composite, names; drafted by the coordinator.
+- 2026-12-28: reviewed after a blind reading (121 of 378 lines changed), read as Hebrew alone (16), the changed lines read again (5); built.
 
 ## Part DS: parallels index (the Deeds of Šuppiluliuma, CTH 40)
 

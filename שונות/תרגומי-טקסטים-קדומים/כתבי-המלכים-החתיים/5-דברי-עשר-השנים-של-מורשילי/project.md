@@ -10,6 +10,7 @@ Round 16 run 4 (2026-12-28). Read `../corpus.md`, `../renderings.md` (G0–G5, G
 
 ## Progress
 - 2026-12-28: composite, formulas (F90–F99), names; drafted by the coordinator.
+- 2026-12-28: reviewed after a blind reading (68 of 286 lines changed), read as Hebrew alone (15), the changed lines read again (3); built.
 
 ## Part TY: parallels index (the Ten-Year Annals of Muršili II, CTH 61.I)
 
