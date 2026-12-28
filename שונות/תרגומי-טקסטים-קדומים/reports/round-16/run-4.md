@@ -38,6 +38,7 @@ Their files: `review-<KEY>.md`, `review-last-reading.md` in the projects, `5-…
 - `hittite_tools.py verify --strict`, all Hittite texts: 0 problems (27 repeated-line differences, listed for a look, not errors); `selftest`: 141 lines, 0 failures.
 - `check_bible_quotes.py` on every Markdown file of the run, shared files included: 0 problems.
 - **`tools/verify_all.sh`: four checks fail, all known before this run:** Etana OB, Erra I, Maqlû, `hymn` SK1.2 (eBL changed its editions; not re-based).
+- **After the merge of run 3, `persian` fails too on this machine** (17 problems). Its corpus here is identical to the parent's; the units named stand on TITUS, whose text is git-ignored and was not fetched here, so the checks find no Persian word to license the Hebrew. Run 3 reports 0 problems with the text on disk; I did not fetch it to confirm.
 - **War formulas, counted by script:** "the gods ran before me" in 13 lines of TY and 7 of DS; "I overcame" in 22 lines; "this I did in one year" in 7; "there was no counting" in 4; no copy deviates.
 - **Rows of the index without a verse:** three of the 41 new ones: TY 6.11, SP 20, DS 27.8. Each is the second half of a comparison whose verse stands in the row beside it.
 - **Not checked:** photographs of the tablets; the printed editions; the Chicago dictionary; the HTML and PDF pages. No layout modules were made.
