@@ -1,0 +1,17 @@
+# Round 16 – the lead's finalization: plan (grows with each run)
+
+The general brief is `reports/round-9/harmonization-brief.md` with §2 of `reports/round-14/finalization-plan.md`; the model of a report is `reports/round-15/harmonization-batch-G.md`; yours goes to `reports/round-16/harmonization-batch-<X>.md`.
+A batch agent never runs git, works only in the files named for it, and keeps its scratch files in a folder of its own. Two jobs: (a) the reader of the lines that nobody independent has read since their last change, and of introductions, footnotes and key findings, these first; (b) the splits. The lead's rulings are drafts: argue.
+
+## Batch P – Old Persian (`run-3.md`)
+Corpus: `כתבי-המלכים-הפרסיים/`. **Nothing of TITUS's text may enter a committed file** (the 250 units with `@TITUS` in `base.tsv`): their Persian is read with the tool only.
+- Reader, prose first: introductions, headings, footnotes, `parallels-index.md` "Key findings", `corpus.md`. Facts without a source on disk (find-spots, the relief, "Iran" from *ariya* at DNa 2.2, the doubted age of AmH and AsH): find an open source, hedge, or cut. Then the last reader's 65 lines beside the Persian (`review-last-reading.md`), DB 35.9, AS 1.5.
+- Splits: all kept, as proposed. *ariya* `אַרְיָאִי`: compare the Vedic corpus's word for *ā́rya* and say in both renderings files why they differ, if they do.
+
+## Batch H – Hittite (`run-4.md`)
+Corpora: `כתבי-המלכים-החתיים/`; `תפילות-חתיות/`, `חוקים-ובריתות/`, `טקסים-חתיים/` only where a split reaches them.
+- Reader, prose first: introductions and footnotes of projects 5–7, "Key findings, part II"; then the second reader's ten lines (TY 11.9, 25.8, 33.2; TW 11.15; SP 74; DS 3.23, 3.24, 13.12, 29.13, 30.15) and the eight older vocalized ones.
+- **The פירוק of the four texts was made by script and errs at homographs:** check it by script for one form with two glosses, and read a sample of 60 entries; mend what is wrong.
+- Splits, the lead's leanings: *išḫanattalla-* one word, reading HP 2:33 again; *piddai-* `ברח`, but `נס` may stay where another verb of the line needs `ברח`; Kaššiya one form (whether it is TY 27.2's land only if a source on disk says so, else leave both and say it); NA.GAD `נוקד`; *luli-*, *išiyaḫḫ-*, *annala-*, *nanna-* by sense; AN.ZA.GÀR kept.
+
+## After runs 5, 6, 1: batches C (Chinese), S (Phoenician and Aramaic), M (Linear B)

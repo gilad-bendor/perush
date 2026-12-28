@@ -78,6 +78,8 @@ greek-law	חוק-ומוות-ביוון/greek_law_tools.py verify --strict
 greek-law-self	חוק-ומוות-ביוון/greek_law_tools.py selftest
 luwian	כתבי-כרכמיש-ושכנותיה/luwian_tools.py verify --strict
 luwian-self	כתבי-כרכמיש-ושכנותיה/luwian_tools.py selftest
+persian	כתבי-המלכים-הפרסיים/persian_tools.py verify --strict
+persian-self	כתבי-המלכים-הפרסיים/persian_tools.py selftest
 edda	האדה-השירית/edda_tools.py verify --strict
 edda-self	האדה-השירית/edda_tools.py selftest
 ugarit	מיתוסים-אוגריתיים/ugarit_tools.py verify --strict

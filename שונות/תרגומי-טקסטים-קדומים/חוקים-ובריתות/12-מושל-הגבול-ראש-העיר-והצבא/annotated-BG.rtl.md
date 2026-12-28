@@ -773,12 +773,12 @@
 
 ### 32.1
 `nam-ma-aš-ša-an DINGIR{MEŠ}-aš na-aḫ-šar-az ti-ia-an e-eš-du A-NA {D}10-ma-aš-ša-an`
-> ועוד: יראה מפני הָאֵלִים תושם; ומפני אֵל הַסְּעָרָה
+> ועוד: יִרְאָה מפני הָאֵלִים תושם; ומפני אֵל הַסְּעָרָה
 - **פירוק:** `nam-ma-aš-ša-an` – namma "further" ("ועוד"); `DINGIR{MEŠ}-aš` – DINGIR "god", d.-l. pl. ("מפני האלים"); `na-aḫ-šar-az` – naḫšaratt- "fear, reverence", nom. sg. ("יראה"); `ti-ia-an e-eš-du` – dai- "put", part. n. + eš- "be", imp. 3sg ("תושם"); `A-NA {D}10-ma-aš-ša-an` – ANA "to" + D.10 "Storm-god" + =ma ("ומפני אל הסערה").
 
 ### 32.2
 `na-aḫ-šar-az me-ek-ki ki!-it-ta-ru ma-a-an É DINGIR-LIM-ia ku-it-⸢ki⸣`
-> תהיה מונחת יראה רבה. ואם בית אֵל כלשהו
+> תהיה מונחת יִרְאָה רבה. ואם בית אֵל כלשהו
 - **פירוק:** `na-aḫ-šar-az me-ek-ki` – naḫšaratt- "fear, reverence" + mekki "much" ("יראה רבה"); `ki!-it-ta-ru` – ki- "lie, be placed", mid. imp. 3sg ("תהיה מונחת"); `ma-a-an` – mān "if" ("אם"); `É DINGIR-LIM-ia ku-it-⸢ki⸣` – É DINGIR-LIM "house of a god" + =ya "and" + kuitki "some" ("בית אל כלשהו").
 
 ### 32.3
@@ -959,7 +959,7 @@
 
 ### 37.4
 `{MUNUS.MEŠ}AMA.DINGIR-LIM na-aḫ-šar-ra-az ki-it-ta-ru {LÚ.MEŠ}SANGA {LÚ.MEŠ}GUDU₁₂`
-> (ו)אִמּוֹת הָאֵל תהיה מונחת יראה; והכוהנים, הַמְּשׁוּחִים
+> (ו)אִמּוֹת הָאֵל תהיה מונחת יִרְאָה; והכוהנים, הַמְּשׁוּחִים
 - **פירוק:** `{MUNUS.MEŠ}AMA.DINGIR-LIM` – "mother of the god", pl. ("אמות האל"); `na-aḫ-šar-ra-az` – naḫšaratt- "fear, reverence", nom. sg. ("יראה"); `ki-it-ta-ru` – ki- "be placed", mid. imp. 3sg ("תהיה מונחת"); `{LÚ.MEŠ}SANGA` – "priest", pl. ("הכוהנים"); `{LÚ.MEŠ}GUDU₁₂` – "anointed", pl. ("המשוחים").
 
 ### 37.5

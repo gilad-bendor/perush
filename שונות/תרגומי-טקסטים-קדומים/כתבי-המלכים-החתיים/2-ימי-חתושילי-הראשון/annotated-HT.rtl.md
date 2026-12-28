@@ -859,7 +859,7 @@
 
 ### 20.8
 `[pa-ra-a] na-it-ti i-da-a-lu-ma-an ka-ru-ú-i-li-iš`
-> [קדימה] תטה – הרע הקדמון,
+> [קדימה] תטה – הָרַע הקדמון,
 - **פירוק:** `[pa-ra-a]` – parā "forward" (restored) ("קדימה"); `na-it-ti` – nai- "turn", pres. 2sg ("תטה"); `i-da-a-lu-ma-an` – idālu- "evil" + -man (irrealis) ("הרע"); `ka-ru-ú-i-li-iš` – karuili- "old, former" ("הקדמון").
 
 ### 20.9
