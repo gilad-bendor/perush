@@ -11,9 +11,10 @@ The items are the "Cross-corpus splits left for the lead" of the run reports in 
 | N, Greek law and the gold tablets | 116 | 4 | 9 | 14 |
 | L, Luwian, and the lines of the batches before it | 246, Zarpiya's 9, and 113 of the earlier batches | 4 | 0 | 4 |
 | C2, Chinese: the Zhuangzi | 70 | 8 | 3 | 12 |
-| **Together** | **856** | **25** | **63** | **130** |
+| E, Old Norse: the Edda | 105 | 0 | 0 | 0 |
+| **Together** | **961** | **25** | **63** | **130** |
 
-The rest of the changed lines come from traps run over a corpus, from the repaired base (batch H) and from sources found (batch C). **The lead read every changed line** beside its old form, and batch L read those of G, H, N and C once more; those of L and C2 have no other reader.
+The rest of the changed lines come from traps run over a corpus, from the repaired base (batch H) and from sources found (batch C). **The lead read every changed line** beside its old form, and batch L read those of G, H, N and C once more; those of L and C2 have no other reader. The Edda's 105 lines were read by the run's own closing reader.
 
 **The lead's rulings:** 功 stays `מפעל` in the Tianwen, against the lead's own leaning (batch C2: the work of Gun failed, and `הישגו` would say that he succeeded); TW 125 may stand on an unsigned page, for the line is starred and its note says so; ἁγνός `זך` in Hesiod and the hymns too (batch N).
 
@@ -696,3 +697,21 @@ The introductions to ZZ3–ZZ7 and all headings stand.
 2. **Guidelines §6.7:** the Masters' row says 功 `הישג` "(the Zhouyi: `מפעל`)": now `הישג` in the Zhouyi and the bronzes, `מפעל` in the Tianwen. New traps: `הסכם` (imperative), `במזלו`, `עוד כזה`, `יינגעו`, `נגמר ב…`.
 3. **Nobody independent has read** my 12 lines, the three new notes and the changed prose.
 4. **For §5.2, perhaps:** a last reader who adds footnotes can bring back what a reviewer had taken out as unsourced (ZZ1 131): give him the reviewers' lists of what went out.
+
+## Batch E – Old Norse: the Edda
+
+The run had its own closing reader, independent of its translators: 105 lines that the last readers and the coordinator had changed, all footnotes, introductions and key findings (`האדה-השירית/review-closing.md`): no line changed, 24 footnotes and 19 sentences of the introductions cut or corrected. So this batch is only the splits, decided by the lead from the report's table, without a new survey.
+
+### Splits: all kept, as proposed
+| Word | In the Edda | Elsewhere | Why |
+|---|---|---|---|
+| *ǫrn*, *ari* | `עיט` | `נשר` (Akk. *erû*, Ug. *nšr*) | `נשר` stays with its cognate |
+| *ormr* / *naðr* / *dreki* | `נחש` / `צפע` / `דרקון` | Gk. ὄφις, δράκων | the same words |
+| *ørlǫg*, *rǫk* | `גורל` | Gk. μοῖρα `חלק`; Sum. *nam tar* `גורל` | by sense |
+| *harpa* | `נבל` | Eg. bn.t `נֵבֶל`; Gk. λύρα `לִירָה` | by sense |
+| *ǫl* / *bjórr* / *mjǫðr* | `שיכר` / `בירה` / `תְּמָד` | Sum. *kaš* `שיכר` | three drinks, three words |
+| *spá* | `חיזיון` | Gk. μαντεία `ניבוי` | `נבואה` never |
+| *seiðr* | `סֵיידְר` | Akk. *kišpū* `כשפים` | `כשף` is the Akkadian cognate's |
+
+### For the lead
+The closing reader's own changes to prose were read only by the run's coordinator, and only the key findings in full.
