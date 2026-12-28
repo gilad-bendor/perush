@@ -5,10 +5,10 @@ Started by the Round 15 session. Plan: `translation-program.md`, "Round 16". The
 
 | Run | Texts | Child session | Branch | Started | State |
 |---|---|---|---|---|---|
-| 1 (GR2) | the Linear B religious tablets | – | – | – | waits for a slot (last: its base answers unevenly) |
+| 1 (GR2) | the Linear B religious tablets | `session_01UnH1L1qPZjXRX5vPqt3P73` | `translation-round-16-run-1` | 2026-12-28 03:27 UTC | running (its base first) |
 | 2 (AK9) | the Amarna letters of the great kings | – | – | – | **waits for the user's approval** |
 | 3 (OP1) | the Old Persian royal inscriptions | `session_01UnH1L4kPmssG4dBaJugGJC` | `translation-round-16-run-3` | 2026-12-28 01:35 UTC | **done** 2026-12-28 02:58 UTC (20 texts, 798 units, the new corpus `כתבי-המלכים-הפרסיים/`; every unit read blind, 142 changed, then a last reader of the Hebrew, 65; report `run-3.md`, commit 7b5a3e1d) |
-| 4 (HI8) | the Hittite kings speak (II) | `session_01UnH1L1ruMAd2uXqWUfC5Gi` | `translation-round-16-run-4` | 2026-12-28 01:35 UTC | running |
+| 4 (HI8) | the Hittite kings speak (II) | `session_01UnH1L1ruMAd2uXqWUfC5Gi` | `translation-round-16-run-4` | 2026-12-28 01:35 UTC | **done** 2026-12-28 03:25 UTC (914 entries, `כתבי-המלכים-החתיים/` 5–7: the Ten-Year Annals, the case against the queen, the ritual for the speech, the Deeds in five connected passages; every entry read blind, 248 changed, then a last reader of the Hebrew, 54, and a second reader of the changed lines, 10; report `run-4.md`, commit 64939e12); archived |
 | 5 (ZH9) | the Daodejing, the Tan gong | `session_01UnH1L4QbQ559wXTySA4img` | `translation-round-16-run-5` | 2026-12-28 01:35 UTC | running |
 | 6 (LE3) | words in stone II | `session_01UnH1L2ktE2faH9ctVGuCkw` | `translation-round-16-run-6` | 2026-12-28 02:59 UTC | running |
 
@@ -26,3 +26,4 @@ Started by the Round 15 session. Plan: `translation-program.md`, "Round 16". The
 - 2026-12-28 02:50 UTC: the sources are restored here (30 files failed, the dead hosts and what is made from their files; 179 pages differ from our old copies, not re-based). **The baseline before any change:** `verify_all.sh` 95 checks, 91 pass, the four known eBL failures (`hymn`, Etana, Erra I, Maqlû).
 - 2026-12-28 02:58 UTC: run 3 done, taken in as its squash only. Checked here: no committed file holds a four-word run of a TITUS line that is not also in the base from Tolman (only English commonplaces match); quotes 0 problems; its verifier passes once the git-ignored TITUS tables are made (`sources_sync.py fetch --only TITUS/apers`, then `titus_units.py`): **without them it reports 17 false problems.** For the finalization, batch P: the last reader's 65 lines and the coordinator's two; the introductions' facts without a source; "Iran" from *ariya*; AmH / AsH left out "from memory".
 - 2026-12-28 02:59 UTC: its slot goes to run 6. Next free slot: run 1, then batch P.
+- 2026-12-28 03:26 UTC: run 4 done; no question for the user. Checked here: the Hittite checks and `persian` (which failed on its machine for want of the TITUS text) 0 problems, quotes 0. 03:27: its slot goes to run 1. Every approved run is out. The next free slots: batches P and H (`finalization-plan.md`).
