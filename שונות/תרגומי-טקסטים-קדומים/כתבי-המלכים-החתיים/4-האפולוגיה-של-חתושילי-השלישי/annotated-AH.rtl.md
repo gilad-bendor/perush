@@ -778,13 +778,13 @@
 `n=an=kan GIM-an kuenun`
 > כאשר הרגתי אותו,
 - **פירוק:** `GIM-an` – GIM-an "when, as" (= maḫḫan) ("כאשר"); `kuenun` – kuen- "kill", pret. 1sg ("הרגתי").
-- **הקבלה:** [equivalent] ↔ `וַיִּרְאוּ הַפְּלִשְׁתִּים כִּי מֵת גִּבּוֹרָם וַיָּנֻסוּ` (שמואל א יז:נא) – נהרג האחד שבראש, ונס הצבא כולו. שם זהו קרב של יחיד מול יחיד; כאן פורץ קומץ אל תוך המון.
+- **הקבלה:** [equivalent] ↔ `וַיִּרְאוּ הַפְּלִשְׁתִּים כִּי מֵת גִּבּוֹרָם וַיָּנֻסוּ` (שמואל א יז:נא) – נהרג האחד שבראש, וברח הצבא כולו. שם זהו קרב של יחיד מול יחיד; כאן פורץ קומץ אל תוך המון.
 - **הערות:** HPM מזכיר את הצעתו של Hoffner, שמדובר בקרב בין שני לוחמים העומדים זה מול זה, ושהוא עצמו השווה אותו לסיפורים בעברית.
 
 ### 129
 `{LÚ}KÚR=ma=za piddaiš`
-> נָס לו האויב.
-- **פירוק:** `{LÚ}KÚR=ma=za` – {LÚ}KÚR "enemy" + -ma + -za ("האויב … לו"); `piddaiš` – piddai- "run, flee", pret. 3sg ("נס").
+> ברח לו האויב.
+- **פירוק:** `{LÚ}KÚR=ma=za` – {LÚ}KÚR "enemy" + -ma + -za ("האויב … לו"); `piddaiš` – piddai- "run, flee", pret. 3sg ("ברח").
 
 ### 130
 `URU{DIDLI} {ḪI.A}=ma kuiēš ŠA KUR {URU}Ḫatti ištappanteš ešir`
@@ -900,8 +900,8 @@
 
 ### 150
 `KUR {URU}Išḫupitta KUR {URU}Marišta KUR {URU}Ḫiššašḫapa KUR {URU}Katapa KUR {URU}Ḫanḫana KUR {URU}Daraḫna KUR {URU}Ḫattena KUR {URU}Durmitta KUR {URU}Palā KUR {URU}Tumanna KUR {URU}Gaššiya KUR {URU}Šappa KUR ÍD.SÍG ANŠE.KUR.RA{MEŠ} {LÚ.MEŠ} IŠ.GUŠKIN=ya ḫūmandan ammuk : taparḫa`
-> בארץ אִישְׁחוּפִּיתָּה, ארץ מַרִישְׁתָּה, ארץ חִישַּׁשְׁחַפָּה, ארץ קָתַפָּה, ארץ חַנְחַנָה, ארץ דַּרַחְנָה, ארץ חַתֶּנָה, ארץ דורמיתה, ארץ פָּלָא, ארץ תּוּמַנָּה, ארץ גַּשִּׁיָּה, ארץ שַׁפָּה, ארץ (הנהר) חוּלַנָּה, וגם בסוסים (ו)ברַכָּבֵי הזהב – בכולם אני שלטתי.
-- **פירוק:** `KUR {URU}Išḫupitta` – KUR "land" + Išḫupitta (name) ("ארץ אישחופיתה"); `KUR {URU}Marišta` – KUR "land" + Marišta (name) ("ארץ מרישתה"); `KUR {URU}Ḫiššašḫapa` – KUR "land" + Ḫiššašḫapa (name) ("ארץ חיששחפה"); `KUR {URU}Katapa` – KUR "land" + Katapa (name) ("ארץ קתפה"); `KUR {URU}Ḫanḫana` – KUR "land" + Ḫanḫana (name) ("ארץ חנחנה"); `KUR {URU}Daraḫna` – KUR "land" + Daraḫna (name) ("ארץ דרחנה"); `KUR {URU}Ḫattena` – KUR "land" + Ḫattena (name) ("ארץ חתנה"); `KUR {URU}Durmitta` – KUR "land" + Durmitta (name) ("ארץ דורמיתה"); `KUR {URU}Palā` – KUR "land" + Palā (name) ("ארץ פלא"); `KUR {URU}Tumanna` – KUR "land" + Tumanna (name) ("ארץ תומנה"); `KUR {URU}Gaššiya` – KUR "land" + Gaššiya (name) ("ארץ גשיה"); `KUR {URU}Šappa` – KUR "land" + Šappa (name) ("ארץ שפה"); `KUR ÍD.SÍG` – KUR "land" + ÍD.SÍG = the river Ḫulana (name) ("ארץ (הנהר) חולנה"); `ANŠE.KUR.RA{MEŠ}` – ANŠE.KUR.RA "horse", pl. ("סוסים"); `{LÚ.MEŠ} IŠ.GUŠKIN=ya` – {LÚ}KUŠ₇ (IŠ) KÙ.SI₂₂ "gold-chariot-fighter", pl. + -ya "and" ("רכבי הזהב"); `ḫūmandan` – ḫumant- "all, whole", acc. ("כולם"); `ammuk` – uk "I", acc./d.-l./nom. ("אני"); `taparḫa` – tapar- "rule" (Luw.), pret. 1sg ("שלטתי").
+> בארץ אִישְׁחוּפִּיתָּה, ארץ מַרִישְׁתָּה, ארץ חִישַּׁשְׁחַפָּה, ארץ קָתַפָּה, ארץ חַנְחַנָה, ארץ דַּרַחְנָה, ארץ חַתֶּנָה, ארץ דורמיתה, ארץ פָּלָא, ארץ תּוּמַנָּה, ארץ קַשִׁיָּה, ארץ שַׁפָּה, ארץ (הנהר) חוּלַנָּה, וגם בסוסים (ו)ברַכָּבֵי הזהב – בכולם אני שלטתי.
+- **פירוק:** `KUR {URU}Išḫupitta` – KUR "land" + Išḫupitta (name) ("ארץ אישחופיתה"); `KUR {URU}Marišta` – KUR "land" + Marišta (name) ("ארץ מרישתה"); `KUR {URU}Ḫiššašḫapa` – KUR "land" + Ḫiššašḫapa (name) ("ארץ חיששחפה"); `KUR {URU}Katapa` – KUR "land" + Katapa (name) ("ארץ קתפה"); `KUR {URU}Ḫanḫana` – KUR "land" + Ḫanḫana (name) ("ארץ חנחנה"); `KUR {URU}Daraḫna` – KUR "land" + Daraḫna (name) ("ארץ דרחנה"); `KUR {URU}Ḫattena` – KUR "land" + Ḫattena (name) ("ארץ חתנה"); `KUR {URU}Durmitta` – KUR "land" + Durmitta (name) ("ארץ דורמיתה"); `KUR {URU}Palā` – KUR "land" + Palā (name) ("ארץ פלא"); `KUR {URU}Tumanna` – KUR "land" + Tumanna (name) ("ארץ תומנה"); `KUR {URU}Gaššiya` – KUR "land" + Gaššiya (name) ("ארץ קשיה"); `KUR {URU}Šappa` – KUR "land" + Šappa (name) ("ארץ שפה"); `KUR ÍD.SÍG` – KUR "land" + ÍD.SÍG = the river Ḫulana (name) ("ארץ (הנהר) חולנה"); `ANŠE.KUR.RA{MEŠ}` – ANŠE.KUR.RA "horse", pl. ("סוסים"); `{LÚ.MEŠ} IŠ.GUŠKIN=ya` – {LÚ}KUŠ₇ (IŠ) KÙ.SI₂₂ "gold-chariot-fighter", pl. + -ya "and" ("רכבי הזהב"); `ḫūmandan` – ḫumant- "all, whole", acc. ("כולם"); `ammuk` – uk "I", acc./d.-l./nom. ("אני"); `taparḫa` – tapar- "rule" (Luw.), pret. 1sg ("שלטתי").
 - **הערות:** רשימה ארוכה של ארצות ריקות. כל אחת נקראת בשמה, כמו בשטר.
 
 ### 151

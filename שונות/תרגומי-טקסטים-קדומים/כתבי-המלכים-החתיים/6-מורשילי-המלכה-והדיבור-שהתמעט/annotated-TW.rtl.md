@@ -31,7 +31,7 @@
 ### 2.1
 `DIN]GIR-LIM-iš ki-ša-at {f}ta-wa-an-na-an-na-an-m[a?] {m}⸢ar⸣-nu-⸢wa-an⸣-[da-aš]`
 > […] נעשה אֵל, את תַּוַנַּנָּה אַרְנוּוַנְדָּה
-- **פירוק:** `DIN]GIR-LIM-iš` – DINGIR-LIM "god" ("אל"); `ki-ša-at` – kiš- "become", pret. 3sg ("נעשה"); `{f}ta-wa-an-na-an-na-an-m[a?]` – ta-wa-an-na-an-na-an-ma (name) ("תוננה"); `{m}⸢ar⸣-nu-⸢wa-an⸣-[da-aš]` – Arnuwanda (name) ("ארנוונדה").
+- **פירוק:** `DIN]GIR-LIM-iš` – DINGIR-LIM "god" ("אל"); `ki-ša-at` – kiš- "become", pret. 3sg ("נעשה"); `{f}ta-wa-an-na-an-na-an-m[a?]` – Tawannanna (name) ("תוננה"); `{m}⸢ar⸣-nu-⸢wa-an⸣-[da-aš]` – Arnuwanda (name) ("ארנוונדה").
 - **הערת שוליים:** תַּוַנַּנָּה היא המלכה, אלמנת אביו של מוּרְשִׁילִי. המלה היא תואר, וכאן היא גם שמה.
 
 ### 2.2
@@ -43,7 +43,7 @@
 ### 2.3
 `É.LUGA]L Ù KUR {URU}ḪA-AT-TI A-NA˽PA-NI A-BI-IA ma-aḫ-ḫa-an`
 > […] על בית המלך ועל ארץ חַתִּי כפי שבימי אבי
-- **פירוק:** `É.LUGA]L` – É.LUGAL "palace, house of the king" ("בית המלך"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ḪA-AT-TI` – Ḫattuša (name) ("חתי"); `A-NA˽PA-NI` – ANA PĀNI "before; in the time of" (Akkadogram) ("שבימי"); `A-BI-IA` – ABU "father" + possessive (Akkadogram) ("אבי"); `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("כפי שבימי").
+- **פירוק:** `É.LUGA]L` – É.LUGAL "palace, house of the king" ("בית המלך"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ḪA-AT-TI` – Ḫatti (name) ("חתי"); `A-NA˽PA-NI` – ANA PĀNI "before; in the time of" (Akkadogram) ("שבימי"); `A-BI-IA` – ABU "father" + possessive (Akkadogram) ("אבי"); `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("כפי שבימי").
 
 ### 2.4
 `] QA-TAM-MA-pát ta-pa-ar-ta ma-aḫ-ḫa-an-ma-za ŠEŠ-IA-ia`
@@ -53,12 +53,12 @@
 ### 2.5
 `{f}ta-wa-a]n-na-an-na-an-ma am-mu-uk-ka₄ Ú-UL ku-it-ki`
 > […] את תַּוַנַּנָּה גם אני דבר לא
-- **פירוק:** `{f}ta-wa-a]n-na-an-na-an-ma` – ta-wa-an-na-an-na-an-ma (name) ("תוננה"); `am-mu-uk-ka₄` – ammuk "I, me" ("גם אני"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `ku-it-ki` – kuiški "anything, something" ("דבר").
+- **פירוק:** `{f}ta-wa-a]n-na-an-na-an-ma` – Tawannanna (name) ("תוננה"); `am-mu-uk-ka₄` – ammuk "I, me" ("גם אני"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `ku-it-ki` – kuiški "anything, something" ("דבר").
 
 ### 2.6
 `te-ep-nu-nu]-na-an Ú-UL ku-it-ki É.LUGAL Ù KUR ⸢{URU}⸣ḪA-AT-TI`
 > [הרעותי לה], ולא השפלתי אותה כלל. על בית המלך ועל ארץ חַתִּי
-- **פירוק:** `te-ep-nu-nu]-na-an` – tepnu- "humiliate", pret. 1sg ("השפלתי"); `Ú-UL` – UL "not" (Akkadogram, natta) ("ולא"); `ku-it-ki` – kuiški "anything, something" ("כלל"); `É.LUGAL` – É.LUGAL "palace, house of the king" ("בית המלך"); `KUR` – KUR, utne "land" ("ארץ"); `⸢{URU}⸣ḪA-AT-TI` – Ḫattuša (name) ("חתי").
+- **פירוק:** `te-ep-nu-nu]-na-an` – tepnu- "humiliate", pret. 1sg ("השפלתי"); `Ú-UL` – UL "not" (Akkadogram, natta) ("ולא"); `ku-it-ki` – kuiški "anything, something" ("כלל"); `É.LUGAL` – É.LUGAL "palace, house of the king" ("בית המלך"); `KUR` – KUR, utne "land" ("ארץ"); `⸢{URU}⸣ḪA-AT-TI` – Ḫatti (name) ("חתי").
 - **הערות:** "הרעותי לה" אבד ושוחזר לפי 2.2. קריאתנו.
 
 ### 2.7
@@ -94,7 +94,7 @@
 ### 2.13
 `KUR {URU}ḪA-AT]-TI QA-TAM-MA ta-pa-ar-ta`
 > [… על ארץ] חַתִּי כך שלטה.
-- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{URU}ḪA-AT]-TI` – Ḫattuša (name) ("חתי"); `QA-TAM-MA` – QĀTAMMA "likewise" (Akkadogram, apeniššan) ("כך"); `ta-pa-ar-ta` – tapar- "rule, command" (a Luwian word) ("שלטה").
+- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{URU}ḪA-AT]-TI` – Ḫatti (name) ("חתי"); `QA-TAM-MA` – QĀTAMMA "likewise" (Akkadogram, apeniššan) ("כך"); `ta-pa-ar-ta` – tapar- "rule, command" (a Luwian word) ("שלטה").
 
 ### 2.14
 `]x-⸢un⸣ na-an me-ek-ki`
@@ -127,13 +127,13 @@
 ### 3.3
 `I-NA É {NA₄}ḫé-*kur* {D}KAL I-NA É.NA₄ DINGIR-LIM ne-ia-at a-pa-a-at-ma`
 > אֶל בית הצוק של אֵל הַמָּגֵן, אֶל בית האבן של הָאֵל, הִפְנְתָה אותו; את זה
-- **פירוק:** `É` – É "house" ("בית"); `{NA₄}ḫé-*kur*` – {NA₄}ḫekur "rock sanctuary" ("הצוק"); `{D}KAL` – Hirschgott (name) ("אל המגן"); `É.NA₄` – É.NA₄ "stone house" ("בית האבן"); `DINGIR-LIM` – DINGIR-LIM "god" ("האל"); `ne-ia-at` – nai- "turn" ("הפנתה"); `a-pa-a-at-ma` – apa- "that", n. ("זה").
+- **פירוק:** `É` – É "house" ("בית"); `{NA₄}ḫé-*kur*` – {NA₄}ḫekur "rock sanctuary" ("הצוק"); `{D}KAL` – {D}KAL, the Protective god ("אל המגן"); `É.NA₄` – É.NA₄ "stone house" ("בית האבן"); `DINGIR-LIM` – DINGIR-LIM "god" ("האל"); `ne-ia-at` – nai- "turn" ("הפנתה"); `a-pa-a-at-ma` – apa- "that", n. ("זה").
 - **הערת שוליים:** בית הצוק (ḫekur) ובית האבן: מבנים של פולחן; הטקסט אינו מתאר אותם. לפי הדברים, המלכה הפנתה אליהם את "בית אבי כולו".
 
 ### 3.4
 `{URU}ša-an-ḫa-ra-az ḫu-u-i-nu-ut a-pa-a-at-ma {URU}ḫa-at-tu-ši ⸢ḫu-u-ma-an-ti⸣`
 > מן שַׁנְחַרָה היא הריצה, ואת זה לחַתּוּשָׁה, לכל
-- **פירוק:** `{URU}ša-an-ḫa-ra-az` – ša-an-ḫa-ra-az (name) ("שנחרה"); `ḫu-u-i-nu-ut` – ḫuinu- "make run" ("הריצה"); `a-pa-a-at-ma` – apa- "that", n. ("זה"); `{URU}ḫa-at-tu-ši` – Ḫattuša (name) ("לחתושה"); `⸢ḫu-u-ma-an-ti⸣` – ḫumant- "all, every" ("לכל").
+- **פירוק:** `{URU}ša-an-ḫa-ra-az` – Šanḫara (name) ("שנחרה"); `ḫu-u-i-nu-ut` – ḫuinu- "make run" ("הריצה"); `a-pa-a-at-ma` – apa- "that", n. ("זה"); `{URU}ḫa-at-tu-ši` – Ḫattuša (name) ("לחתושה"); `⸢ḫu-u-ma-an-ti⸣` – ḫumant- "all, every" ("לכל").
 - **הערת שוליים:** שַׁנְחַרָה: בָּבֶל, בפי החתים.
 
 ### 3.5
@@ -196,7 +196,7 @@
 ### 3.16
 `ma-⸢al-za⸣-ke-mi {f}ta-wa-an-na-an-na-aš-ma [`
 > אני *נודר*, – ותַּוַנַּנָּה […]
-- **פירוק:** `ma-⸢al-za⸣-ke-mi` – malzake-, iterative of mald- "recite; vow", pres. 1sg ("נודר"); `{f}ta-wa-an-na-an-na-aš-ma` – ta-wa-an-na-an-na-aš-ma (name) ("ותוננה").
+- **פירוק:** `ma-⸢al-za⸣-ke-mi` – malzake-, iterative of mald- "recite; vow", pres. 1sg ("נודר"); `{f}ta-wa-an-na-an-na-aš-ma` – Tawannanna (name) ("ותוננה").
 - **הערות:** *malzakemi* הוא "אומר (תפילה)" או "נודר"; ההקשר שבור.
 
 ### 3.17
@@ -244,12 +244,12 @@
 ### 5.1
 `ma-a-an-kán {f}an-ni-el-la-aš [`
 > כאשר אַנִּיאֶלָּה […]
-- **פירוק:** `ma-a-an-kán` – mān "if; when" ("כאשר"); `{f}an-ni-el-la-aš` – an-ni-el-la-aš (name) ("אניאלה").
+- **פירוק:** `ma-a-an-kán` – mān "if; when" ("כאשר"); `{f}an-ni-el-la-aš` – Anniella (name) ("אניאלה").
 
 ### 5.2
 `ša-ra-a da-a-iš {f}an-ni-el-l[a-`
 > למעלה שָׂמָה, אַנִּיאֶלָּה […]
-- **פירוק:** `ša-ra-a` – šarā "up" ("למעלה"); `da-a-iš` – dai- "put, lay", pret. 3sg ("שמה"); `{f}an-ni-el-l[a-` – an-ni-el-la- (name) ("אניאלה").
+- **פירוק:** `ša-ra-a` – šarā "up" ("למעלה"); `da-a-iš` – dai- "put, lay", pret. 3sg ("שמה"); `{f}an-ni-el-l[a-` – Anniella (name) ("אניאלה").
 
 ### 5.3
 `me-mi-iš-ta u-ni-uš-wa ku-i-e-eš x[`
@@ -280,7 +280,7 @@
 ### 5.8
 `ku-e-da-ni-ik-ki me-mi-iš-ta na-aš-ma am-mu-u[k`
 > אמרה (אותו) למישהו, או לי […]
-- **פירוק:** `ku-e-da-ni-ik-ki` – kuiški "any", dat. ("למישהו"); `me-mi-iš-ta` – mema- "say", pret. 3sg ("אמרה"); `na-aš-ma` – našma "or" ("אותו"); `am-mu-u[k` – ammuk "I, me" ("לי").
+- **פירוק:** `ku-e-da-ni-ik-ki` – kuiški "any", dat. ("למישהו"); `me-mi-iš-ta` – mema- "say", pret. 3sg ("אמרה"); `na-aš-ma` – našma "or" ("או"); `am-mu-u[k` – ammuk "I, me" ("לי").
 - **הערות:** מי העלימה, אמרה ועשתה (5.7–5.10) אינו כתוב, וגם לא אם זו אשה: החתית אינה מבחינה בין "הוא" ל"היא". לשון נקבה היא בחירתנו.
 
 ### 5.9
@@ -301,7 +301,7 @@
 ### 5.12
 `{f}an!-ni-el-la-an {MUNUS}SUḪUR.LÁ IŠ-TU É.GAL-LIM kat-ta-an *u*-i-ia?-a[t?`
 > את אַנִּיאֶלָּה, המשרתת, מן ההיכל שיגרה מטה […]
-- **פירוק:** `{f}an!-ni-el-la-an` – an-ni-el-la-an (name) ("אניאלה"); `{MUNUS}SUḪUR.LÁ` – {MUNUS}SUḪUR.LÁ "maidservant, attendant" ("המשרתת"); `É.GAL-LIM` – É.GAL-LIM "palace" ("ההיכל"); `kat-ta-an` – kattan "beside, below, with" ("מטה"); `*u*-i-ia?-a[t?` – uiya- "send", pret. 3sg ("שיגרה").
+- **פירוק:** `{f}an!-ni-el-la-an` – Anniella (name) ("אניאלה"); `{MUNUS}SUḪUR.LÁ` – {MUNUS}SUḪUR.LÁ "maidservant, attendant" ("המשרתת"); `É.GAL-LIM` – É.GAL-LIM "palace" ("ההיכל"); `kat-ta-an` – kattan "beside, below, with" ("מטה"); `*u*-i-ia?-a[t?` – uiya- "send", pret. 3sg ("שיגרה").
 - **הערות:** בשורות 5.6–5.12 מוּרְשִׁילִי מונה מה הייתה אשתו עלולה לעשות במה שגילתה המשרתת אַנִּיאֶלָּה. סופי השורות אבדו, ואין לדעת אם הדברים נאמרים כשאלות ("האם אמרה?") או כסיפור.
 
 ### 5.13
@@ -338,7 +338,7 @@
 ### 5.19
 `na-an te-ep-nu-ut-ta-⸢ma?⸣ ku-⸢it?⸣-ki nu-kán {f}ta-wa-an-na-an-na-aš DAM-IA ku-en-da`
 > והשפילה אותה במשהו? ותַּוַנַּנָּה הרגה את אשתי!
-- **פירוק:** `te-ep-nu-ut-ta-⸢ma?⸣` – tepnu- "humiliate", pret. 3sg ("והשפילה"); `ku-⸢it?⸣-ki` – kuiški "anything, something" ("במשהו"); `{f}ta-wa-an-na-an-na-aš` – ta-wa-an-na-an-na-aš (name) ("ותוננה"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `ku-en-da` – kuen- "kill", pret. 3sg ("הרגה").
+- **פירוק:** `te-ep-nu-ut-ta-⸢ma?⸣` – tepnu- "humiliate", pret. 3sg ("והשפילה"); `ku-⸢it?⸣-ki` – kuiški "anything, something" ("במשהו"); `{f}ta-wa-an-na-an-na-aš` – Tawannanna (name) ("ותוננה"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `ku-en-da` – kuen- "kill", pret. 3sg ("הרגה").
 - **הקבלה:** [divergence] `אֲשֶׁר לֻקַּח לָךְ` (שופטים יז:ב) – אֵם מקללת על גנבה בלי לדעת מי הגנב, ומבטלת את הקללה כשהוא מתוודה. אצל מוּרְשִׁילִי הקללה של המלכה מכוונת אל אשה אחת, ונחשבת להריגה.
 - **הערות:** "הרגה": בקללות לפני הָאֵלִים, לפי §§ 3 ו־5.
 
@@ -348,7 +348,7 @@
 ### 6.1
 `ma-a-an-ma I-NA KUR {URU}kum-ma-an-ni-ma pa-a-un A-BU-IA A-NA {D}ḫé-pát {URU}⸢kum-ma⸣-an-ni`
 > וכאשר אל ארץ קוּמַנִּי הלכתי, – אבי לחֶבַּת של קוּמַנִּי
-- **פירוק:** `ma-a-an-ma` – mān "if; when" ("וכאשר"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}kum-ma-an-ni-ma` – Kumman(n)i (name) ("קומני"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `A-BU-IA` – ABU "father" + possessive (Akkadogram) ("אבי"); `{D}ḫé-pát` – ḫé-pát (name) ("לחבת"); `{URU}⸢kum-ma⸣-an-ni` – Kumman(n)i (name) ("קומני").
+- **פירוק:** `ma-a-an-ma` – mān "if; when" ("וכאשר"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}kum-ma-an-ni-ma` – Kumman(n)i (name) ("קומני"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `A-BU-IA` – ABU "father" + possessive (Akkadogram) ("אבי"); `{D}ḫé-pát` – Ḫepat (name) ("לחבת"); `{URU}⸢kum-ma⸣-an-ni` – Kumman(n)i (name) ("קומני").
 
 ### 6.2
 `EZEN₄ ḫal-zi-ia-u-wa-aš ta-ra-a-an ⸢ḫar⸣-ta pé-eš-ta-ma-an-ši na-a-ú-i`
@@ -358,7 +358,7 @@
 ### 6.3
 `na-aš am-mu-uk na-ak-ke-e-eš-ta-at nu I-NA {URU}ki-iz-zu-wa-at-na pa-a-⸢un⸣`
 > והוא נעשה עליי לנטל; והלכתי אל קִיזּוּוַתְנָה,
-- **פירוק:** `am-mu-uk` – ammuk "I, me" ("עליי"); `na-ak-ke-e-eš-ta-at` – nakkešš- "become heavy", pret. 3sg ("לנטל"); `{URU}ki-iz-zu-wa-at-na` – ki-iz-zu-wa-at-na (name) ("קיזוותנה"); `pa-a-⸢un⸣` – pai- "go", pret. 1sg ("והלכתי").
+- **פירוק:** `am-mu-uk` – ammuk "I, me" ("עליי"); `na-ak-ke-e-eš-ta-at` – nakkešš- "become heavy", pret. 3sg ("לנטל"); `{URU}ki-iz-zu-wa-at-na` – Kizzuwatna (name) ("קיזוותנה"); `pa-a-⸢un⸣` – pai- "go", pret. 1sg ("והלכתי").
 
 ### 6.4
 `nu ki-iš-ša-an me-mi-iš-ke-nu-un pa-i-mi-wa-za ŠA A-BI-IA še-eš-⸢ši?-ia?-an?⸣`
@@ -473,7 +473,7 @@
 ### 7.17
 `Ú-U]L am-mu-uk ḫar-mi tu-el-wa ŠA DINGIR-LIM KÙ.BABBAR ku-iš ḫar-zi`
 > לא אני מחזיקה (אותו); את הכסף שלך, של הָאֵלָה, מי שמחזיק,
-- **פירוק:** `Ú-U]L` – UL "not" (Akkadogram, natta) ("לא"); `am-mu-uk` – ammuk "I, me" ("אני"); `ḫar-mi` – ḫar(k)- "hold, have", pres. ("מחזיקה"); `tu-el-wa` – tuel "yours" ("שלך"); `DINGIR-LIM` – DINGIR-LIM "god" ("האלה"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("הכסף"); `ku-iš` – kui- "who, which"; kuit "because" ("מי שמחזיק"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מחזיקה").
+- **פירוק:** `Ú-U]L` – UL "not" (Akkadogram, natta) ("לא"); `am-mu-uk` – ammuk "I, me" ("אני"); `ḫar-mi` – ḫar(k)- "hold, have", pres. ("מחזיקה"); `tu-el-wa` – tuel "yours" ("שלך"); `DINGIR-LIM` – DINGIR-LIM "god" ("האלה"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("הכסף"); `ku-iš` – kui- "who, which"; kuit "because" ("מי שמחזיק"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מחזיק").
 
 ### 7.18
 `] *x x* ku-iš šu-un-ni-iš-ke-et nu-wa DINGIR-LUM a-pu-u-un Ú-UL e-ep-ti`
@@ -493,7 +493,7 @@
 ### 7.21
 `l]e-⸢e⸣ e-ep-ti nu MUNUS.LUGAL am-mu-uk DAM-IA DUMU-IA A-NA {D}iš-ḫa-ra`
 > אַל תתפסי!" והמלכה אותי, את אשתי (ו)את בני אל אִישְׁחָרָה
-- **פירוק:** `l]e-⸢e⸣` – lē "not" (prohibitive) ("אל"); `e-ep-ti` – ēp(p)- "seize", pres. 2sg ("תתפסי"); `MUNUS.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("והמלכה"); `am-mu-uk` – ammuk "I, me" ("אותי"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `DUMU-IA` – DUMU "son" + "my" ("בני"); `{D}iš-ḫa-ra` – iš-ḫa-ra (name) ("אישחרה").
+- **פירוק:** `l]e-⸢e⸣` – lē "not" (prohibitive) ("אל"); `e-ep-ti` – ēp(p)- "seize", pres. 2sg ("תתפסי"); `MUNUS.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("והמלכה"); `am-mu-uk` – ammuk "I, me" ("אותי"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `DUMU-IA` – DUMU "son" + "my" ("בני"); `{D}iš-ḫa-ra` – Išḫara (name) ("אישחרה").
 
 ### 7.22
 `ḫur-z]a-ke-et nu-un-na-aš-kán an-da ši-pa-an-za-ke-et nu-kán DAM-IA a-pé-el-la-az BA.ÚŠ`
@@ -519,17 +519,17 @@
 ### 8.3
 `i-ši-i]a-aḫ-ta Ú-UL-wa ŠA LUGAL ÚŠ i-ši-ia-aḫ-ta nu-wa ma-a-an`
 > […] גילה? (האם) לא את מות המלך גילה? ואם
-- **פירוק:** `i-ši-i]a-aḫ-ta` – išiyaḫḫ- "inform, reveal", pret. 3sg ("גילה"); `Ú-UL-wa` – UL "not" + -wa "(quote)" ("לא"); `LUGAL` – LUGAL, ḫaššu- "king" ("המלך"); `i-ši-ia-aḫ-ta` – išiyaḫḫ- "inform, reveal", pret. 3sg ("גילה"); `ma-a-an` – mān "if; when" ("האם").
+- **פירוק:** `i-ši-i]a-aḫ-ta` – išiyaḫḫ- "inform, reveal", pret. 3sg ("גילה"); `Ú-UL-wa` – UL "not" + -wa "(quote)" ("לא"); `LUGAL` – LUGAL, ḫaššu- "king" ("המלך"); `i-ši-ia-aḫ-ta` – išiyaḫḫ- "inform, reveal", pret. 3sg ("גילה"); `ma-a-an` – mān "if; when" ("ואם").
 
 ### 8.4
 `]{MEŠ} {URU}ḪA-AT-TI-ma-wa-za AŠ-ŠUM BE-LU-UT-TI ta-ma-a-⸢in⸣`
 > […] אנשי חַתִּי לאדנות (מישהו) אחר
-- **פירוק:** `{URU}ḪA-AT-TI-ma-wa-za` – Ḫattuša (name) ("חתי"); `BE-LU-UT-TI` – BĒLUTTU "lordship" (Akkadogram) ("לאדנות"); `ta-ma-a-⸢in⸣` – tamai- "other" ("אחר").
+- **פירוק:** `{URU}ḪA-AT-TI-ma-wa-za` – Ḫatti (name) ("חתי"); `BE-LU-UT-TI` – BĒLUTTU "lordship" (Akkadogram) ("לאדנות"); `ta-ma-a-⸢in⸣` – tamai- "other" ("אחר").
 
 ### 8.5
 `-w]a?-za {f}am-mi-in-na-ia-*aš?* ŠA {f}am-mi-in-na-ia-ia`
 > […]… אַמִּינָּיָה, וגם של אַמִּינָּיָה
-- **פירוק:** `{f}am-mi-in-na-ia-*aš?*` – am-mi-in-na-ia-aš (name) ("אמיניה"); `{f}am-mi-in-na-ia-ia` – am-mi-in-na-ia-ia (name) ("אמיניה").
+- **פירוק:** `{f}am-mi-in-na-ia-*aš?*` – Amminnaya (name) ("אמיניה"); `{f}am-mi-in-na-ia-ia` – Amminnaya (name) ("אמיניה").
 
 ### 8.6
 `]x-an-zi {D}UTU-ŠI-ma-za I-NA KUR {URU}ḫa-ia-ša`
@@ -716,7 +716,7 @@
 `[ k]u-e-el-la-aš dam-me-eš-ḫa-aš`
 > […] של מי העושק?
 - **פירוק:** `k]u-e-el-la-aš` – kuel "whose" ("של מי"); `dam-me-eš-ḫa-aš` – dammešḫa- "harm, oppression" ("העושק").
-- **הקבלה:** [equivalent] `וְגַם אֶת מַעֲכָה אִמּוֹ וַיְסִרֶהָ מִגְּבִירָה` (מלכים א טו:יג) – מלך מסיר את המלכה הזקנה ממעמדה בגלל חטא בפולחן, ואינו הורג אותה. [equivalent] `בְּנֵה לְךָ בַיִת בִּירוּשָׁלִַם וְיָשַׁבְתָּ שָׁם` (מלכים א ב:לו) – ישיבה בבית שנקבע במקום מוות.
+- **הקבלה:** [equivalent] `וְגַם אֶת מַעֲכָה אִמּוֹ וַיְסִרֶהָ מִגְּבִירָה` (מלכים א טו:יג) – מלך מסיר את המלכה הזקנה ממעמדה. שם הסיבה היא חטא של פולחן, וכאן הקללות ומות אשת המלך. [equivalent] `בְּנֵה לְךָ בַיִת בִּירוּשָׁלִַם וְיָשַׁבְתָּ שָׁם` (מלכים א ב:לו) – ישיבה בבית שנקבע במקום מוות.
 - **הקבלה:** [equivalent] `וְטוֹב לַעֵינַיִם לִרְאוֹת אֶת הַשָּׁמֶשׁ` (קהלת יא:ז) – לחיות הוא לראות את השמש. כאן המלכה היא הרואה (9.19); בהמשך נזכרת "האדמה האפלה" (9.23), בשורה שבורה.
 
 
@@ -820,7 +820,7 @@
 ### 10.20
 `nu ⸢ma⸣-a-an ⸢{f}ta⸣-wa-an-na-an-na-aš k[u-wa-at-ka₄(?)]`
 > ואם תַּוַנַּנָּה [איכשהו?]
-- **פירוק:** `⸢ma⸣-a-an` – mān "if; when" ("ואם"); `⸢{f}ta⸣-wa-an-na-an-na-aš` – ta-wa-an-na-an-na-aš (name) ("תוננה"); `k[u-wa-at-ka₄(?)]` – kuwatqa "by any means" ("איכשהו").
+- **פירוק:** `⸢ma⸣-a-an` – mān "if; when" ("ואם"); `⸢{f}ta⸣-wa-an-na-an-na-aš` – Tawannanna (name) ("תוננה"); `k[u-wa-at-ka₄(?)]` – kuwatqa "by any means" ("איכשהו").
 
 ### 10.21
 `ḫur-za-ke-ez-zi nu-⸢kán⸣ DINGIR{MEŠ} B[E-LU{ḪI.A}-IA`
@@ -830,7 +830,7 @@
 ### 10.22
 `ŠA {f}⸢ta⸣-〈wa〉-an-na-an-na ku-it-ki [ ]`
 > של תַּוַנַּנָּה משהו […]
-- **פירוק:** `{f}⸢ta⸣-〈wa〉-an-na-an-na` – ta-wa-an-na-an-na (name) ("תוננה"); `ku-it-ki` – kuiški "anything, something" ("משהו").
+- **פירוק:** `{f}⸢ta⸣-〈wa〉-an-na-an-na` – Tawannanna (name) ("תוננה"); `ku-it-ki` – kuiški "anything, something" ("משהו").
 
 ### 10.23
 `⸢A⸣-NA DUMU{MEŠ}-IA A-NA É-IA [ ]`
@@ -875,7 +875,8 @@
 `a-pa-a-aš-ma-mu iš-ḫa-na-al-li₁₂-iš-⸢ta⸣-[at]`
 > והיא נעשתה לי *אשת־דם*,
 - **פירוק:** `a-pa-a-aš-ma-mu` – apa- "that, he, she" ("והיא"); `iš-ḫa-na-al-li₁₂-iš-⸢ta⸣-[at]` – išḫanallišš- "become bloody, a shedder of blood" ("אשת־דם").
-- **הערות:** *išḫanalle-* נגזר מן המלה "דם": נראה ש"נעשתה לי שופכת דם". המין הוא בחירתנו, גם ב־11.12.
+- **הערות:** *išḫanalle-* נגזר מן המלה "דם", ו־*išḫanattalla-* (11.12) הוא שם העושה מאותה מלה; הוא כתוב גם בתפילת חַתּוּשִׁילִי, HP 2:33. המין הוא בחירתנו, גם ב־11.12.
+- **הערת שוליים:** "אשת־דם": מלה נדירה, מן "דם". לפי ההקשר (11.5) כנראה: מי שדם המתה עליה. אין הכוונה לקרובת משפחה.
 
 ### 11.7
 `A-NA DINGIR{MEŠ}-ma-kán EZEN₄{MEŠ} ša-ku-wa-an-d[a-ri-ia-nu-ut]`

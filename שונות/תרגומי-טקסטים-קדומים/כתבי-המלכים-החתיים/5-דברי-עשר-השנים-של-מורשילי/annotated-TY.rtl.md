@@ -219,7 +219,7 @@
 ### 8.1
 `ma-aḫ-ḫa-an-ma KUR {URU}kà-aš-kà ŠA {URU}ḫa-li-la! Ù ŠA ⸢{URU}du⸣-ud-du-uš-ga ḫar-ni-in-ku-u-ar`
 > וכאשר על השמדת חַלִילָה ודוּדּוּשְׁכָּה ארץ קַשְׁקָה
-- **פירוק:** `ma-aḫ-ḫa-an-ma` – māḫḫan "when; as, how" ("וכאשר"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}kà-aš-kà` – Kaška (name) ("קשקה"); `{URU}ḫa-li-la!` – ḫa-li-la (name) ("חלילה"); `⸢{URU}du⸣-ud-du-uš-ga` – du-ud-du-uš-ga (name) ("ודודושכה"); `ḫar-ni-in-ku-u-ar` – ḫarnink- "destroy", verbal noun ("השמדת").
+- **פירוק:** `ma-aḫ-ḫa-an-ma` – māḫḫan "when; as, how" ("וכאשר"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}kà-aš-kà` – Kaška (name) ("קשקה"); `{URU}ḫa-li-la!` – Ḫalila (name) ("חלילה"); `⸢{URU}du⸣-ud-du-uš-ga` – Duddušga (name) ("ודודושכה"); `ḫar-ni-in-ku-u-ar` – ḫarnink- "destroy", verbal noun ("השמדת").
 
 ### 8.2
 `iš-ta-ma-aš-ta nu KUR {URU}kà-aš-kà ḫu-u-m[a-a]n an-da wa-ar-ri-eš-še-eš-ta`
@@ -235,8 +235,8 @@
 `[GAŠAN-IA] {⸢D⸣}10 ⸢NIR⸣.GÁL EN-IA {D}me-ez-zu-ul-la-aš DINGIR{MEŠ} ḫu-u-ma-an-te-eš pé-ra-an ⸢ḫu⸣-i-e-er`
 > [גבירתי], אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה, הָאֵלִים כולם רצו לפניי.
 - **פירוק:** `[GAŠAN-IA]` – GAŠAN "lady" + possessive ("גבירתי"); `{⸢D⸣}10` – {D}10 "Storm-god" ("אל הסערה"); `⸢NIR⸣.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם"); `pé-ra-an` – peran "before" ("לפניי"); `⸢ḫu⸣-i-e-er` – ḫuwai- "run", pret. 3pl ("רצו").
-- **הקבלה:** [equivalent] `כִּי אָז יָצָא יְהוָה לְפָנֶיךָ` (שמואל ב ה:כד) – האֵל יוצא לקרב לפני המלך. בדברי מורשילי זהו משפט קבוע: הוא חוזר בכל מלחמה, כמעט באותן מלים.
-- **הערת שוליים:** המשפט "הָאֵלִים רצו לפניי" חוזר בטקסט בכל קרב. מֶזּוּלָּה היא אֵלָה מאֲרִינָּה.
+- **הקבלה:** [equivalent] `כִּי אָז יָצָא יְהוָה לְפָנֶיךָ` (שמואל ב ה:כד) – האֵל יוצא לקרב לפני המלך. בדברי מורשילי זהו משפט קבוע: הוא חוזר ברוב הקרבות, כמעט באותן מלים.
+- **הערת שוליים:** המשפט "הָאֵלִים רצו לפניי" חוזר בטקסט ברוב הקרבות. מֶזּוּלָּה היא אֵלָה מאֲרִינָּה.
 
 ### 8.5
 `[nu-za ŠA KU]R {URU}kaš-kà ÉRIN{MEŠ} NA-RA-RÙ tar-uḫ-ḫu-un na-an-kán ku-e-nu-un`
@@ -270,7 +270,7 @@
 ### 9.3
 `[pa-a-un nu {URU}x-ḫ]u-mi-eš-še-na-an GUL-un na-an IŠ-TU NAM.RA GU₄ UDU`
 > [הלכתי, ואת העיר …] חוּמֶשֶּׁנָה תקפתי, ועם השבויים, הבקר (ו)הצאן
-- **פירוק:** `[pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `{URU}x-ḫ]u-mi-eš-še-na-an` – x-ḫu-mi-eš-še-na-an (name) ("חומשנה"); `GUL-un` – GUL, walḫ- "strike, attack" ("תקפתי"); `NAM.RA` – NAM.RA, arnuwala- "deportee" ("השבויים"); `GU₄` – GU₄ "ox; cattle" ("הבקר"); `UDU` – UDU{ḪI.A} "sheep" ("והצאן").
+- **פירוק:** `[pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `{URU}x-ḫ]u-mi-eš-še-na-an` – …ḫumeššena (name) ("חומשנה"); `GUL-un` – GUL, walḫ- "strike, attack" ("תקפתי"); `NAM.RA` – NAM.RA, arnuwala- "deportee" ("השבויים"); `GU₄` – GU₄ "ox; cattle" ("הבקר"); `UDU` – UDU{ḪI.A} "sheep" ("והצאן").
 
 ### 9.4
 `[ša-ra-a da-aḫ-ḫu-un] na-an {URU}KÙ.BABBAR-ši ar-ḫa ú-da-aḫ-ḫu-un URU-⸢an-ma⸣ ar-ḫa`
@@ -311,7 +311,7 @@
 - **פירוק:** `[URU-an-ma` – URU, ḫappira- "city" ("העיר"); `ar-ḫa` – arḫa "away, off" (preverb) ("כליל"); `wa-ar-nu-nu-u]n` – warnu- "burn" ("שרפתי").
 
 
-## § 11 – נוּנּוּתָה הנמלט; קַמַּמָּה; סוף השנה השנייה
+## § 11 – הנמלטים; נוּנּוּתָה; קַמַּמָּה; סוף השנה השנייה
 
 ### 11.1
 `nam-ma [ ú-wa]-nu-un nu KUR {URU}iš-ḫu-pí-it-ta ku-it`
@@ -332,7 +332,7 @@
 ### 11.4
 `{M}nu-un-nu-ta-aš [ ]x na-aš-kán I-NA KUR {URU}kà-aš-kà x`
 > נוּנּוּתָה […] והוא בארץ קַשְׁקָה …
-- **פירוק:** `{M}nu-un-nu-ta-aš` – nu-un-nu-ta-aš (name) ("נונותה"); `KUR` – KUR, utne "land" ("בארץ"); `{URU}kà-aš-kà` – Kaška (name) ("קשקה").
+- **פירוק:** `{M}nu-un-nu-ta-aš` – Nunnuta (name) ("נונותה"); `KUR` – KUR, utne "land" ("בארץ"); `{URU}kà-aš-kà` – Kaška (name) ("קשקה").
 
 ### 11.5
 `[ -r]a-aš-ta`
@@ -352,7 +352,7 @@
 ### 11.8
 `[GUL-un] nu-mu [{D}UTU] {URU}a-ri-in-na GAŠAN-IA [{D}10 NIR.GÁL EN-IA] {D}me-ez-zu-ul-la-aš`
 > [תקפתי]; [ואֵלַת־הַשֶּׁמֶשׁ] שֶׁל אֲרִינָּה, גבירתי, [אֵל הַסְּעָרָה האדיר, אדוני], מֶזּוּלָּה
-- **פירוק:** `[GUL-un]` – GUL, walḫ- "strike, attack" ("תקפתי"); `[{D}UTU]` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}a-ri-in-na` – a-ri-in-na (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `[{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה").
+- **פירוק:** `[GUL-un]` – GUL, walḫ- "strike, attack" ("תקפתי"); `[{D}UTU]` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}a-ri-in-na` – Arinna (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `[{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה").
 
 ### 11.9
 `DINGIR{MEŠ} [ḫu-u-ma-an-te-eš pé-ra-an ḫ]u-u-[i-e-er]`
@@ -362,7 +362,7 @@
 ### 11.10
 `nu-za [{URU}kam-ma-ma-an tar-u]ḫ-ḫu-un [na-an I]Š-[TU NAM.RA]`
 > [ועל קַמַּמָּה] גָּבַרְתִּי, [ואותה] עם [השבויים],
-- **פירוק:** `[{URU}kam-ma-ma-an` – kam-ma-ma-an (name) ("קממה"); `tar-u]ḫ-ḫu-un` – tarḫ- "overcome, prevail over" ("גברתי"); `NAM.RA]` – NAM.RA, arnuwala- "deportee" ("השבויים").
+- **פירוק:** `[{URU}kam-ma-ma-an` – Kammama (name) ("קממה"); `tar-u]ḫ-ḫu-un` – tarḫ- "overcome, prevail over" ("גברתי"); `NAM.RA]` – NAM.RA, arnuwala- "deportee" ("השבויים").
 
 ### 11.11
 `GU₄ UDU [ša-ra-a da-aḫ-ḫu-un] na-an ⸢{URU}ḫa⸣-a[t-tu-ši]`
@@ -385,7 +385,7 @@
 ### 12.1
 `[I-NA {URU}ti-ik-ku-u]k-ku-wa ⸢EGIR-an za-aḫ-ḫi⸣-i[a`
 > בטִיכּוּכּוּוָה, מאחור, אל הקרב […]
-- **פירוק:** `{URU}ti-ik-ku-u]k-ku-wa` – ti-ik-ku-uk-ku-wa (name) ("בטיכוכווה"); `⸢EGIR-an` – āppan "behind, after; about (it)" ("מאחור"); `za-aḫ-ḫi⸣-i[a` – zaḫḫai- "battle" ("אל הקרב").
+- **פירוק:** `{URU}ti-ik-ku-u]k-ku-wa` – Tikkukkuwa (name) ("בטיכוכווה"); `⸢EGIR-an` – āppan "behind, after; about (it)" ("מאחור"); `za-aḫ-ḫi⸣-i[a` – zaḫḫai- "battle" ("אל הקרב").
 
 ### 12.2
 `[na-an? {D}UTU-ŠI za-a]ḫ-ḫi-ia-nu-un nu-mu {D}UTU {URU}[a-ri-in-na]`
@@ -423,12 +423,12 @@
 ### 13.1
 `nam-ma [pa-ra]-⸢a⸣ ⸢I⸣-[N]A {URU}iš-ḫu-pí-⸢it-ta pa-a-un nu {URU}pal-ḫu⸣-i[š-ša-a]n`
 > ועוד: [הלאה] אל אִישְׁחוּפִּיתָּה הלכתי, ואת פַּלְחוּאִישָּׁה
-- **פירוק:** `nam-ma` – namma "then, moreover; again" ("ועוד"); `[pa-ra]-⸢a⸣` – parā "forth, on" (preverb) ("הלאה"); `{URU}iš-ḫu-pí-⸢it-ta` – iš-ḫu-pí-it-ta (name) ("אישחופיתה"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `{URU}pal-ḫu⸣-i[š-ša-a]n` – Palḫuišša (name) ("פלחואישה").
+- **פירוק:** `nam-ma` – namma "then, moreover; again" ("ועוד"); `[pa-ra]-⸢a⸣` – parā "forth, on" (preverb) ("הלאה"); `{URU}iš-ḫu-pí-⸢it-ta` – Išḫupitta (name) ("אישחופיתה"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `{URU}pal-ḫu⸣-i[š-ša-a]n` – Palḫuišša (name) ("פלחואישה").
 
 ### 13.2
 `GUL-un nu-mu-uš-⸢ša-an⸣ I-NA {URU}pal-ḫu-iš-ša EGIR-an ⸢{LÚ}?KÚR? {URU}?pí⸣-*iš*-ḫu-ru-⸢uš⸣`
 > תקפתי. ובפַּלְחוּאִישָּׁה מאחוריי האויב, פִּישְׁחוּרוּ,
-- **פירוק:** `GUL-un` – GUL, walḫ- "strike, attack" ("תקפתי"); `{URU}pal-ḫu-iš-ša` – pal-ḫu-iš-ša (name) ("ובפלחואישה"); `EGIR-an` – āppan "behind, after; about (it)" ("מאחוריי"); `⸢{LÚ}?KÚR?` – {LÚ}KÚR "enemy" ("האויב"); `{URU}?pí⸣-*iš*-ḫu-ru-⸢uš⸣` – Pišḫuru (name) ("פישחורו").
+- **פירוק:** `GUL-un` – GUL, walḫ- "strike, attack" ("תקפתי"); `{URU}pal-ḫu-iš-ša` – Palḫuišša (name) ("ובפלחואישה"); `EGIR-an` – āppan "behind, after; about (it)" ("מאחוריי"); `⸢{LÚ}?KÚR?` – {LÚ}KÚR "enemy" ("האויב"); `{URU}?pí⸣-*iš*-ḫu-ru-⸢uš⸣` – Pišḫuru (name) ("פישחורו").
 
 ### 13.3
 `*MÈ-ia ti-ia-at na-an* za-aḫ-ḫi-ia-nu-un nu-mu {D}UTU {URU}a-ri-in-na GAŠAN-IA`
@@ -443,7 +443,7 @@
 ### 13.5
 `nu-kán {LÚ}KÚR pí-iš-ḫu-ru-un I-NA {URU}pal-ḫu-iš-ša EGIR-an ku-e-nu-un`
 > והרגתי את האויב, פִּישְׁחוּרוּ, בפַּלְחוּאִישָּׁה מאחור.
-- **פירוק:** `{LÚ}KÚR` – {LÚ}KÚR "enemy" ("האויב"); `pí-iš-ḫu-ru-un` – Pišḫuru (name) ("פישחורו"); `{URU}pal-ḫu-iš-ša` – pal-ḫu-iš-ša (name) ("בפלחואישה"); `EGIR-an` – āppan "behind, after; about (it)" ("מאחור"); `ku-e-nu-un` – kuen- "kill", pret. 1sg ("והרגתי").
+- **פירוק:** `{LÚ}KÚR` – {LÚ}KÚR "enemy" ("האויב"); `pí-iš-ḫu-ru-un` – Pišḫuru (name) ("פישחורו"); `{URU}pal-ḫu-iš-ša` – Palḫuišša (name) ("בפלחואישה"); `EGIR-an` – āppan "behind, after; about (it)" ("מאחור"); `ku-e-nu-un` – kuen- "kill", pret. 1sg ("והרגתי").
 
 ### 13.6
 `nam-ma URU-an ar-ḫa wa-ar-nu-nu-un`
@@ -456,17 +456,17 @@
 ### 14.1
 `nam-ma {URU}pal-ḫu-iš-ša-az EGIR-pa I-NA {URU}⸢KÙ.BABBAR⸣-TI ú-wa-nu〈〈nu〉〉-un`
 > ועוד: מפַּלְחוּאִישָּׁה באתי בחזרה אל חַתִּי,
-- **פירוק:** `nam-ma` – namma "then, moreover; again" ("ועוד"); `{URU}pal-ḫu-iš-ša-az` – Palḫuišša (name) ("מפלחואישה"); `EGIR-pa` – āppa "back, again" ("בחזרה"); `{URU}⸢KÙ.BABBAR⸣-TI` – KÙ.BABBAR-TI (name) ("חתי"); `ú-wa-nu` – uwa- "come", pret. 1sg ("באתי").
+- **פירוק:** `nam-ma` – namma "then, moreover; again" ("ועוד"); `{URU}pal-ḫu-iš-ša-az` – Palḫuišša (name) ("מפלחואישה"); `EGIR-pa` – āppa "back, again" ("בחזרה"); `{URU}⸢KÙ.BABBAR⸣-TI` – Ḫatti (name) ("חתי"); `ú-wa-nu` – uwa- "come", pret. 1sg ("באתי").
 
 ### 14.2
 `nu-⸢za⸣ ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} ni-ni-in-ku-un nam-ma a-pé-e-da-ni MU-TI I-NA KUR {URU}ar-za-u-wa`
 > ואת אנשי הצבא (ו)הסוסים גייסתי. ועוד, בשנה ההיא, אל ארץ אַרְזַוָה
-- **פירוק:** `ÉRIN{MEŠ}` – ÉRIN{MEŠ} "troops" ("אנשי הצבא"); `ANŠE.KUR.RA{MEŠ}` – ANŠE.KUR.RA{MEŠ} "horses" ("והסוסים"); `ni-ni-in-ku-un` – nini(n)k- "muster", pret. 1sg ("גייסתי"); `nam-ma` – namma "then, moreover; again" ("ועוד"); `a-pé-e-da-ni` – apa- "that, he" ("ההיא"); `MU-TI` – MU, wett- "year", dat. ("בשנה"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ar-za-u-wa` – ar-za-u-wa (name) ("ארזוה").
+- **פירוק:** `ÉRIN{MEŠ}` – ÉRIN{MEŠ} "troops" ("אנשי הצבא"); `ANŠE.KUR.RA{MEŠ}` – ANŠE.KUR.RA{MEŠ} "horses" ("והסוסים"); `ni-ni-in-ku-un` – nini(n)k- "muster", pret. 1sg ("גייסתי"); `nam-ma` – namma "then, moreover; again" ("ועוד"); `a-pé-e-da-ni` – apa- "that, he" ("ההיא"); `MU-TI` – MU, wett- "year", dat. ("בשנה"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ar-za-u-wa` – Arzawa (name) ("ארזוה").
 
 ### 14.3
 `i-ia-an-ni-ia-nu-un-pát A-NA {M}u-uḫ-ḫa-LÚ-ma LÚ ṬE₄-MA u-i-ia-nu-un`
 > אכן יצאתי לדרך. ואל אוּחַּזִיטִי שליח שיגרתי,
-- **פירוק:** `i-ia-an-ni-ia-nu-un-pát` – iya- (mid.), iyannai- "march, set out" ("יצאתי לדרך"); `{M}u-uḫ-ḫa-LÚ-ma` – u-uḫ-ḫa-LÚ-ma (name) ("אוחזיטי"); `ṬE₄-MA` – {LÚ}ṬĒMU "messenger" (Akkadogram) ("שליח"); `u-i-ia-nu-un` – uiya- "send", pret. 1sg ("שיגרתי").
+- **פירוק:** `i-ia-an-ni-ia-nu-un-pát` – iya- (mid.), iyannai- "march, set out" ("יצאתי לדרך"); `{M}u-uḫ-ḫa-LÚ-ma` – Uḫḫaziti (name) ("אוחזיטי"); `ṬE₄-MA` – {LÚ}ṬĒMU "messenger" (Akkadogram) ("שליח"); `u-i-ia-nu-un` – uiya- "send", pret. 1sg ("שיגרתי").
 
 ### 14.4
 `nu-uš-ši ḫa-at-ra-a-nu-un ARAD{MEŠ}-IA-wa-at-ták-kán ku-i-e-eš an-da ú-e-er`
@@ -492,7 +492,7 @@
 `nu-wa-an-na-aš {D}10 BE-LÍ-IA DI-NAM ḫa-an-na-⸢a⸣-ú`
 > ואֵל הַסְּעָרָה, אדוני, יָדוּן את דיננו!"
 - **פירוק:** `{D}10` – {D}10 "Storm-god" ("ואל הסערה"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `DI-NAM` – DĪNU "lawsuit" (Akkadogram) ("דיננו"); `ḫa-an-na-⸢a⸣-ú` – ḫanna- "judge" ("ידון").
-- **הקבלה:** [equivalent] `יִשְׁפֹּט יְהוָה הַשֹּׁפֵט הַיּוֹם` (שופטים יא:כז) – יפתח אל מלך עמון, אחרי חליפת מכתבים: המלחמה היא פסק דין של אֵל; וכן `יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶךָ` (שמואל א כד:יב). [equivalent] העילה, עבדים שנמלטו אל מלך אחר: `וַיִּבְרְחוּ שְׁנֵי עֲבָדִים לְשִׁמְעִי` (מלכים א ב:לט); `לֹא תַסְגִּיר עֶבֶד אֶל אֲדֹנָיו` (דברים כג:טז) אוסר מה שמורשילי דורש.
+- **הקבלה:** [equivalent] `יִשְׁפֹּט יְהוָה הַשֹּׁפֵט הַיּוֹם` (שופטים יא:כז) – יפתח אל מלך עמון, אחרי חליפת דברים בידי שליחים: המלחמה היא פסק דין של אֵל; וכן `יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶךָ` (שמואל א כד:יב). [equivalent] העילה, עבדים שנמלטו אל מלך אחר: `וַיִּבְרְחוּ שְׁנֵי עֲבָדִים לְשִׁמְעִי` (מלכים א ב:לט); `לֹא תַסְגִּיר עֶבֶד אֶל אֲדֹנָיו` (דברים כג:טז) אוסר מה שמורשילי דורש.
 - **הערות:** המלך חוזר כאן על שתי המלים של האויבים ב־§§ 4 ו־6, "ילד" ו"השפיל". ואת ההכרעה הוא משאיר לדינו של אֵל הַסְּעָרָה.
 
 
@@ -501,7 +501,7 @@
 ### 15.1
 `ma-aḫ-ḫa-an-ma i-ia-aḫ-ḫa-at *nu GIM*-an I-NA {ḪUR.SAG}la-wa-ša a-*ar*-ḫu-un`
 > וכאשר התקדמתי, – וכאשר הגעתי אל הר לַוַשָׁה,
-- **פירוק:** `ma-aḫ-ḫa-an-ma` – māḫḫan "when; as, how" ("וכאשר"); `i-ia-aḫ-ḫa-at` – iya- (mid.), iyannai- "march, set out" ("התקדמתי"); `GIM*-an` – GIM-an, māḫḫan "as; when" ("וכאשר"); `{ḪUR.SAG}la-wa-ša` – la-wa-ša (name) ("לושה"); `a-*ar*-ḫu-un` – ar- "arrive", pret. 1sg ("הגעתי").
+- **פירוק:** `ma-aḫ-ḫa-an-ma` – māḫḫan "when; as, how" ("וכאשר"); `i-ia-aḫ-ḫa-at` – iya- (mid.), iyannai- "march, set out" ("התקדמתי"); `GIM*-an` – GIM-an, māḫḫan "as; when" ("וכאשר"); `{ḪUR.SAG}la-wa-ša` – Lawaša (name) ("לושה"); `a-*ar*-ḫu-un` – ar- "arrive", pret. 1sg ("הגעתי").
 
 ### 15.2
 `nu-za {D}10 NIR.GÁL EN-IA pa-ra-a ḫa-an-da-an-da-a-tar te-ek-ku-uš-ša-nu-ut`
@@ -521,14 +521,14 @@
 ### 15.5
 `nu KUR {URU}ar-za-u-wa GUL-aḫ-ta ŠA {M}u-uḫ-⸢ḫa⸣-LÚ-ia {URU}a-pa-a-ša-an ⸢URU-an⸣ GUL-aḫ-ta`
 > ותקף את ארץ אַרְזַוָה, ואת אַפַּשָׁה, עירו של אוּחַּזִיטִי, תקף,
-- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{URU}ar-za-u-wa` – Arzawa (name) ("ארזוה"); `GUL-aḫ-ta` – GUL, walḫ- "strike, attack" ("ותקף"); `{M}u-uḫ-⸢ḫa⸣-LÚ-ia` – u-uḫ-ḫa-LÚ-ia (name) ("אוחזיטי"); `{URU}a-pa-a-ša-an` – Apaša (name) ("אפשה"); `⸢URU-an⸣` – URU, ḫappira- "city" ("עירו"); `GUL-aḫ-ta` – GUL, walḫ- "strike, attack" ("תקף").
+- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{URU}ar-za-u-wa` – Arzawa (name) ("ארזוה"); `GUL-aḫ-ta` – GUL, walḫ- "strike, attack" ("ותקף"); `{M}u-uḫ-⸢ḫa⸣-LÚ-ia` – Uḫḫaziti (name) ("אוחזיטי"); `{URU}a-pa-a-ša-an` – Apaša (name) ("אפשה"); `⸢URU-an⸣` – URU, ḫappira- "city" ("עירו"); `GUL-aḫ-ta` – GUL, walḫ- "strike, attack" ("תקף").
 
 ### 15.6
 `{M}u-uḫ-ḫa-LÚ-na gi-nu-uš-šu-uš a-še-eš-ta na-aš ir-ma-li-ia-at-⸢ta⸣-at`
 > ואת אוּחַּזִיטִי הושיב (כורע) *על ברכיו*; והוא חלה.
 - **פירוק:** `{M}u-uḫ-ḫa-LÚ-na` – Uḫḫaziti (name) ("אוחזיטי"); `gi-nu-uš-šu-uš` – genu- "knee" ("ברכיו"); `a-še-eš-ta` – ašeš- "make sit", pret. 3sg ("הושיב"); `ir-ma-li-ia-at-⸢ta⸣-at` – irmaliya- "fall ill", pret. 3sg ("חלה").
 - **נוסחים:** בעותק השני (KUB 31.137+ III 22′–23′) השם עומד בנושא, *Uḫḫa-*LÚ-*iš=ma*, ואחריו "ברכיו", והפועל אבד; בסופו: "והוא חלה ממש" (*-pat*).
-- **הקבלה:** [equivalent] `וַיַּרְעֵם יְהוָה בְּקוֹל גָּדוֹל בַּיּוֹם הַהוּא עַל פְּלִשְׁתִּים` (שמואל א ז:י); `וַיהוָה הִשְׁלִיךְ עֲלֵיהֶם אֲבָנִים גְּדֹלוֹת מִן הַשָּׁמַיִם` (יהושע י:יא) – האֵל משליך מן השמים על האויב. המלה `אוּד` (עמוס ד:יא) היא בחירתנו לבול עץ של אש; הקבלה לפסוק ההוא אין כאן.
+- **הקבלה:** [equivalent] `וַיַּרְעֵם יְהוָה בְּקוֹל גָּדוֹל בַּיּוֹם הַהוּא עַל פְּלִשְׁתִּים` (שמואל א ז:י); `וַיהוָה הִשְׁלִיךְ עֲלֵיהֶם אֲבָנִים גְּדֹלוֹת מִן הַשָּׁמַיִם` (יהושע י:יא) – האֵל עצמו פועל בקרב מול האויב, וביהושע הוא משליך "מן השמים"; בלוח החתי לא נאמר מניין. המלה `אוּד` (עמוס ד:יא) היא בחירתנו לבול עץ של אש; הקבלה לפסוק ההוא אין כאן.
 - **הערות:** המלה החתית *kalmišana-* כתובה כאן בסימן של עצים (GIŠ). במיתוסים של האֵלִים הנעלמים היא בולי העץ שעל האָח, ותרגומה שם "הגזרים". אֵל הַסְּעָרָה מטיל אפוא על האויב בול עץ (בוער?), והמחנה שלו וארץ אַרְזַוָה רואים אותו הולך. ההצעות "ברק", "כדור אש", "מטאוריט" הן של החוקרים; הלוח אינו אומר מה זה היה.
 - **הערת שוליים:** החתית אומרת בול עץ, כמו זה שבוער על האָח. מה ראו המחנה וארץ אַרְזַוָה אין הלוח אומר; יש מן החוקרים שחשבו על ברק או על מטאוריט.
 
@@ -541,7 +541,7 @@
 ### 15.8
 `me-na-aḫ-ḫa-an-da Ú-UL ú-it nu-mu-kán *〈〈nu-mu-kán〉〉* {M}SUM-ma-{D}KAL-an DUMU-ŠU`
 > לקראתי לא בא, – את פִּיַּמָה־קוּרוּנְתָּה, בנו,
-- **פירוק:** `me-na-aḫ-ḫa-an-da` – menaḫḫanda "opposite, towards" ("לקראתי"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `ú-it` – uwa- "come", pret. 3sg ("בא"); `{M}SUM-ma-{D}KAL-an` – SUM-ma-°D°KAL (name) ("פימה־קורונתה"); `DUMU-ŠU` – DUMU "son" ("בנו").
+- **פירוק:** `me-na-aḫ-ḫa-an-da` – menaḫḫanda "opposite, towards" ("לקראתי"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `ú-it` – uwa- "come", pret. 3sg ("בא"); `{M}SUM-ma-{D}KAL-an` – Piyama-Kurunta (name) ("פימה־קורונתה"); `DUMU-ŠU` – DUMU "son" ("בנו").
 
 ### 15.9
 `QA-DU ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} me-na-aḫ-ḫa-an-da pa-ra-a na-eš-ta`
@@ -551,7 +551,7 @@
 ### 15.10
 `na-aš-mu I-NA {ÍD}a-aš-tar-pa I-NA {URU}wa-al-ma-a MÈ-ia ti-ia-at`
 > והוא על נהר אַשְׁטַרְפָּה, בְּוַלְמָה, התייצב מולי אל הקרב.
-- **פירוק:** `{ÍD}a-aš-tar-pa` – a-aš-tar-pa (name) ("אשטרפה"); `{URU}wa-al-ma-a` – wa-al-ma-a (name) ("בולמה"); `ti-ia-at` – tiya- "step, take a stand", pret. 3sg ("התייצב").
+- **פירוק:** `{ÍD}a-aš-tar-pa` – Aštarpa (name) ("אשטרפה"); `{URU}wa-al-ma-a` – Walma (name) ("בולמה"); `ti-ia-at` – tiya- "step, take a stand", pret. 3sg ("התייצב").
 
 ### 15.11
 `na-an {D}UTU-ŠI za-aḫ-ḫi-ia-nu-un nu-mu {D}UTU {URU}a-ri-in-na GAŠAN-IA`
@@ -566,7 +566,7 @@
 ### 15.13
 `nu-za {M}SUM-ma-{D}KAL-an DUMU {M}u-u[ḫ-ḫ]a-LÚ QA-DU ÉRIN{MEŠ}-ŠU ANŠE.KUR.RA{MEŠ}-ŠU tar-uḫ-ḫu-un`
 > ועל פִּיַּמָה־קוּרוּנְתָּה, בן אוּחַּזִיטִי, עם אנשי צבאו (ו)סוסיו גָּבַרְתִּי,
-- **פירוק:** `{M}SUM-ma-{D}KAL-an` – SUM-ma-°D°KAL (name) ("פימה־קורונתה"); `DUMU` – DUMU "son" ("בן"); `{M}u-u[ḫ-ḫ]a-LÚ` – Uḫḫaziti (name) ("אוחזיטי"); `ÉRIN{MEŠ}-ŠU` – ÉRIN{MEŠ} "troops" ("אנשי צבאו"); `ANŠE.KUR.RA{MEŠ}-ŠU` – ANŠE.KUR.RA{MEŠ} "horses" ("וסוסיו"); `tar-uḫ-ḫu-un` – tarḫ- "overcome, prevail over" ("גברתי").
+- **פירוק:** `{M}SUM-ma-{D}KAL-an` – Piyama-Kurunta (name) ("פימה־קורונתה"); `DUMU` – DUMU "son" ("בן"); `{M}u-u[ḫ-ḫ]a-LÚ` – Uḫḫaziti (name) ("אוחזיטי"); `ÉRIN{MEŠ}-ŠU` – ÉRIN{MEŠ} "troops" ("אנשי צבאו"); `ANŠE.KUR.RA{MEŠ}-ŠU` – ANŠE.KUR.RA{MEŠ} "horses" ("וסוסיו"); `tar-uḫ-ḫu-un` – tarḫ- "overcome, prevail over" ("גברתי").
 
 ### 15.14
 `na-an-kán ku-e-nu-un ⸢nam⸣-ma-⸢an EGIR-an-pát⸣ AṢ-BAT nu-kán I-NA KUR {URU}ar-za-u-wa`
@@ -576,12 +576,12 @@
 ### 15.15
 `[pár]-ra-an-da pa-a-un nu ⸢I-NA⸣ {URU}a-pa-a-ša A-NA URU-LIM`
 > עברתי, ואל אַפַּשָׁה, אל עירו
-- **פירוק:** `[pár]-ra-an-da` – parranda "across" ("עברתי"); `pa-a-un` – pai- "go", pret. 1sg ("עברתי"); `{URU}a-pa-a-ša` – a-pa-a-ša (name) ("אפשה"); `URU-LIM` – URU, ḫappira- "city" ("עירו").
+- **פירוק:** `[pár]-ra-an-da` – parranda "across" ("עברתי"); `pa-a-un` – pai- "go", pret. 1sg ("עברתי"); `{URU}a-pa-a-ša` – Apaša (name) ("אפשה"); `URU-LIM` – URU, ḫappira- "city" ("עירו").
 
 ### 15.16
 `ŠA {M}u-uḫ-ḫa-LÚ an-da-an pa-a-un nu-mu {M}uḫ-ḫa-LÚ-iš Ú-UL ma-az-za-aš-ta`
 > של אוּחַּזִיטִי, באתי פנימה. ואוּחַּזִיטִי לא עמד בפניי:
-- **פירוק:** `{M}u-uḫ-ḫa-LÚ` – u-uḫ-ḫa-LÚ (name) ("אוחזיטי"); `an-da-an` – anda(n) "in, into" (preverb) ("פנימה"); `pa-a-un` – pai- "go", pret. 1sg ("באתי"); `{M}uḫ-ḫa-LÚ-iš` – Uḫḫaziti (name) ("ואוחזיטי"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `ma-az-za-aš-ta` – mazz- "withstand" ("עמד").
+- **פירוק:** `{M}u-uḫ-ḫa-LÚ` – Uḫḫaziti (name) ("אוחזיטי"); `an-da-an` – anda(n) "in, into" (preverb) ("פנימה"); `pa-a-un` – pai- "go", pret. 1sg ("באתי"); `{M}uḫ-ḫa-LÚ-iš` – Uḫḫaziti (name) ("ואוחזיטי"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `ma-az-za-aš-ta` – mazz- "withstand" ("עמד").
 
 ### 15.17
 `na-aš-mu-kán ḫu-u-wa-iš na-aš-kán a-ru-ni pár-ra-an-da`
@@ -599,7 +599,7 @@
 ### 16.1
 `KUR {URU}ar-za-u-wa-ma-kán ḫu-u-ma-an pár-aš-ta nu ku-i-e-eš NAM.RA I-⸢NA {ḪUR.SAG⸣}a-ri-in-na-an-da`
 > וארץ אַרְזַוָה כולה ברחה. ומן השבויים היו אשר אל הר אֲרִינַּנְדָה
-- **פירוק:** `KUR` – KUR, utne "land" ("וארץ"); `{URU}ar-za-u-wa-ma-kán` – Arzawa (name) ("ארזוה"); `ḫu-u-ma-an` – ḫumant- "all, every" ("כולה"); `pár-aš-ta` – parš- "flee", pret. 3sg ("ברחה"); `ku-i-e-eš` – kui- "who, which"; kuit "because" ("אשר"); `NAM.RA` – NAM.RA, arnuwala- "deportee" ("השבויים"); `{ḪUR.SAG⸣}a-ri-in-na-an-da` – a-ri-in-na-an-da (name) ("אריננדה").
+- **פירוק:** `KUR` – KUR, utne "land" ("וארץ"); `{URU}ar-za-u-wa-ma-kán` – Arzawa (name) ("ארזוה"); `ḫu-u-ma-an` – ḫumant- "all, every" ("כולה"); `pár-aš-ta` – parš- "flee", pret. 3sg ("ברחה"); `ku-i-e-eš` – kui- "who, which"; kuit "because" ("אשר"); `NAM.RA` – NAM.RA, arnuwala- "deportee" ("השבויים"); `{ḪUR.SAG⸣}a-ri-in-na-an-da` – Arinnanda (name) ("אריננדה").
 
 ### 16.2
 `pa-a-er nu-za-kán {ḪUR.SAG}a-ri-in-na-an-da-an e-ep-per *ku-i-e-eš*-ma NAM.RA{ḪI.A}`
@@ -609,18 +609,18 @@
 ### 16.3
 `pa-ra-⸢a⸣ I-NA {URU}pu-ú-ra-an-da pa-a-er nu-za-kán 〈〈nu-za-kán〉〉 {URU}pu-ra-an-da-an e-ep-per`
 > הלאה, אל פּוּרַנְדָּה, הלכו, ותפסו את פּוּרַנְדָּה;
-- **פירוק:** `pa-ra-⸢a⸣` – parā "forth, on" (preverb) ("הלאה"); `{URU}pu-ú-ra-an-da` – pu-ú-ra-an-da (name) ("פורנדה"); `pa-a-er` – pai- "go", pret. 3pl ("הלכו"); `{URU}pu-ra-an-da-an` – Puranta (name) ("פורנדה"); `e-ep-per` – ēp(p)- "take, seize" ("ותפסו").
+- **פירוק:** `pa-ra-⸢a⸣` – parā "forth, on" (preverb) ("הלאה"); `{URU}pu-ú-ra-an-da` – Puranda (name) ("פורנדה"); `pa-a-er` – pai- "go", pret. 3pl ("הלכו"); `{URU}pu-ra-an-da-an` – Puranta (name) ("פורנדה"); `e-ep-per` – ēp(p)- "take, seize" ("ותפסו").
 
 ### 16.4
 `ku-i-e-eš-ma-kán NAM.RA{MEŠ} a-ru-ni pár-ra-an-da IT-TI {M}uḫ-ḫa-LÚ pa-a-er`
 > והיו שבויים אשר הלכו מעבר לים עם אוּחַּזִיטִי.
-- **פירוק:** `ku-i-e-eš-ma-kán` – kui- "who, which"; kuit "because" ("אשר"); `NAM.RA{MEŠ}` – NAM.RA, arnuwala- "deportee" ("שבויים"); `a-ru-ni` – aruna- "sea" ("לים"); `pár-ra-an-da` – parranda "across" ("מעבר לים"); `{M}uḫ-ḫa-LÚ` – uḫ-ḫa-LÚ (name) ("אוחזיטי"); `pa-a-er` – pai- "go", pret. 3pl ("הלכו").
+- **פירוק:** `ku-i-e-eš-ma-kán` – kui- "who, which"; kuit "because" ("אשר"); `NAM.RA{MEŠ}` – NAM.RA, arnuwala- "deportee" ("שבויים"); `a-ru-ni` – aruna- "sea" ("לים"); `pár-ra-an-da` – parranda "across" ("מעבר לים"); `{M}uḫ-ḫa-LÚ` – Uḫḫaziti (name) ("אוחזיטי"); `pa-a-er` – pai- "go", pret. 3pl ("הלכו").
 - **הערת שוליים:** "שבויים" (NAM.RA): אנשי הארץ שהמנצח מוליך עמו. הלוח קורא להם כך גם לפני שנלכדו.
 
 ### 16.5
 `⸢nu⸣ {D}UTU-ŠI I-NA {ḪUR.SAG}a-*ri*-in-na-an-da A-NA NAM.RA EGIR-an-da pa-a-un`
 > ואני, שִׁמְשִׁי, אחרי השבויים אל הר אֲרִינַּנְדָה הלכתי,
-- **פירוק:** `{D}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `{ḪUR.SAG}a-*ri*-in-na-an-da` – a-ri-in-na-an-da (name) ("אריננדה"); `NAM.RA` – NAM.RA, arnuwala- "deportee" ("השבויים"); `EGIR-an-da` – āppanda "after, behind" ("אחרי"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי").
+- **פירוק:** `{D}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `{ḪUR.SAG}a-*ri*-in-na-an-da` – Arinnanda (name) ("אריננדה"); `NAM.RA` – NAM.RA, arnuwala- "deportee" ("השבויים"); `EGIR-an-da` – āppanda "after, behind" ("אחרי"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי").
 
 ### 16.6
 `nu {ḪUR.SAG}a-ri-in-na-an-da-an za-aḫ-ḫi-ia-nu-un *nu-mu {D}UTU {URU}⸢PÚ⸣-na* ⸢GAŠAN⸣-IA 〈〈x-er〉〉`
@@ -675,12 +675,12 @@
 ### 17.2
 `nam-ma EGIR-pa I-NA {ÍD}a-aš-tar-pa ú-wa-nu-un nu-za BÀD KARAŠ`
 > אז בחזרה אל נהר אַשְׁטַרְפָּה באתי, ומחנה מבוצר לי
-- **פירוק:** `nam-ma` – namma "then, moreover; again" ("אז"); `EGIR-pa` – āppa "back, again" ("בחזרה"); `{ÍD}a-aš-tar-pa` – a-aš-tar-pa (name) ("אשטרפה"); `ú-wa-nu-un` – uwa- "come", pret. 1sg ("באתי"); `BÀD` – BÀD "fortified" ("מבוצר"); `KARAŠ` – KARAŠ "camp" ("ומחנה").
+- **פירוק:** `nam-ma` – namma "then, moreover; again" ("אז"); `EGIR-pa` – āppa "back, again" ("בחזרה"); `{ÍD}a-aš-tar-pa` – Aštarpa (name) ("אשטרפה"); `ú-wa-nu-un` – uwa- "come", pret. 1sg ("באתי"); `BÀD` – BÀD "fortified" ("מבוצר"); `KARAŠ` – KARAŠ "camp" ("ומחנה").
 
 ### 17.3
 `I-NA {ÍD}aš-tar-pa wa-aḫ-nu-nu-un nu-za EZEN₄ MU-TI a-pí-ia i-ia-nu-un`
 > על נהר אַשְׁטַרְפָּה *הצבתי סביב*; ואת חג השנה שם עשיתי.
-- **פירוק:** `{ÍD}aš-tar-pa` – aš-tar-pa (name) ("אשטרפה"); `wa-aḫ-nu-nu-un` – waḫnu- "turn, make go round" ("הצבתי סביב"); `EZEN₄` – EZEN₄ "festival" ("חג"); `MU-TI` – MU, wett- "year", dat. ("השנה"); `a-pí-ia` – apiya "there; then" ("שם"); `i-ia-nu-un` – iya- "do, make", pret. 1sg ("עשיתי").
+- **פירוק:** `{ÍD}aš-tar-pa` – Aštarpa (name) ("אשטרפה"); `wa-aḫ-nu-nu-un` – waḫnu- "turn, make go round" ("הצבתי סביב"); `EZEN₄` – EZEN₄ "festival" ("חג"); `MU-TI` – MU, wett- "year", dat. ("השנה"); `a-pí-ia` – apiya "there; then" ("שם"); `i-ia-nu-un` – iya- "do, make", pret. 1sg ("עשיתי").
 
 ### 17.4
 `nu ki-i *I-NA MU 1{KAM}* *i-ia-nu-un*`
@@ -719,12 +719,12 @@
 ### 18.6
 `[ ] ⸢I-NA {URU⸣}pu-ra-an-da ša-ra-a pa-a-*an* e-eš-ta`
 > […] אל פּוּרַנְדָּה למעלה הלכה,
-- **פירוק:** `{URU⸣}pu-ra-an-da` – pu-ra-an-da (name) ("פורנדה"); `ša-ra-a` – šarā "up" ("למעלה"); `pa-a-*an*` – pai- "go", part. (with ešta) ("הלכה").
+- **פירוק:** `{URU⸣}pu-ra-an-da` – Puranda (name) ("פורנדה"); `ša-ra-a` – šarā "up" ("למעלה"); `pa-a-*an*` – pai- "go", part. (with ešta) ("הלכה").
 
 ### 18.7
 `nu-kán {M}ta-pa-⸢la-zu-na⸣-wa-liš I-NA {URU}pu-ra-an-da ša-ra-a pa-it`
 > הלך תַּפַּלַזוּנַאוּלִי למעלה אל פּוּרַנְדָּה.
-- **פירוק:** `{M}ta-pa-⸢la-zu-na⸣-wa-liš` – Tapalazunauli (name) ("תפלזונאולי"); `{URU}pu-ra-an-da` – pu-ra-an-da (name) ("פורנדה"); `ša-ra-a` – šarā "up" ("למעלה"); `pa-it` – pai- "go", pret. 3sg ("הלך").
+- **פירוק:** `{M}ta-pa-⸢la-zu-na⸣-wa-liš` – Tapalazunauli (name) ("תפלזונאולי"); `{URU}pu-ra-an-da` – Puranda (name) ("פורנדה"); `ša-ra-a` – šarā "up" ("למעלה"); `pa-it` – pai- "go", pret. 3sg ("הלך").
 
 
 ## § 19 – פּוּרַנְדָּה במצור
@@ -732,7 +732,7 @@
 ### 19.1
 `ma-aḫ-ḫa-an-ma-za-kán EZEN₄ MU-TI kar-ap-pu-un nu I-NA {URU}pu-ra-an-d[a M]È-ia pa-a-⸢un⸣`
 > וכאשר סיימתי את חג השנה, אל פּוּרַנְדָּה אל הקרב הלכתי.
-- **פירוק:** `ma-aḫ-ḫa-an-ma-za-kán` – māḫḫan "when; as, how" ("וכאשר"); `EZEN₄` – EZEN₄ "festival" ("חג"); `MU-TI` – MU, wett- "year", dat. ("השנה"); `kar-ap-pu-un` – karp- "lift; complete", pret. 1sg ("סיימתי"); `{URU}pu-ra-an-d[a` – pu-ra-an-da (name) ("פורנדה"); `pa-a-⸢un⸣` – pai- "go", pret. 1sg ("הלכתי").
+- **פירוק:** `ma-aḫ-ḫa-an-ma-za-kán` – māḫḫan "when; as, how" ("וכאשר"); `EZEN₄` – EZEN₄ "festival" ("חג"); `MU-TI` – MU, wett- "year", dat. ("השנה"); `kar-ap-pu-un` – karp- "lift; complete", pret. 1sg ("סיימתי"); `{URU}pu-ra-an-d[a` – Puranda (name) ("פורנדה"); `pa-a-⸢un⸣` – pai- "go", pret. 1sg ("הלכתי").
 
 ### 19.2
 `nu-kán {M}ta-p[a]-la-zu-na-wa-liš IŠ-TU ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} {URU}pu-ra-an-⸢da⸣-za kat-ta ú-⸢et⸣`
@@ -787,7 +787,7 @@
 ### 20.2
 `nu-kán {M}ta-pa-la-z[u-n]a-ú-liš ku-iš DUMU {M}u-uḫ-ḫa-LÚ I-NA {URU}pu-ra-an-da še-er e-*eš*-ta`
 > תַּפַּלַזוּנַאוּלִי, בן אוּחַּזִיטִי, אשר היה למעלה בפּוּרַנְדָּה,
-- **פירוק:** `{M}ta-pa-la-z[u-n]a-ú-liš` – ta-pa-la-zu-na-ú-liš (name) ("תפלזונאולי"); `ku-iš` – kui- "who, which"; kuit "because" ("אשר"); `DUMU` – DUMU "son" ("בן"); `{M}u-uḫ-ḫa-LÚ` – Uḫḫaziti (name) ("אוחזיטי"); `{URU}pu-ra-an-da` – pu-ra-an-da (name) ("בפורנדה"); `še-er` – šēr "above; over" (preverb) ("למעלה"); `e-*eš*-ta` – eš- "be", pret. 3sg ("היה").
+- **פירוק:** `{M}ta-pa-la-z[u-n]a-ú-liš` – Tapalazunauli (name) ("תפלזונאולי"); `ku-iš` – kui- "who, which"; kuit "because" ("אשר"); `DUMU` – DUMU "son" ("בן"); `{M}u-uḫ-ḫa-LÚ` – Uḫḫaziti (name) ("אוחזיטי"); `{URU}pu-ra-an-da` – Puranda (name) ("בפורנדה"); `še-er` – šēr "above; over" (preverb) ("למעלה"); `e-*eš*-ta` – eš- "be", pret. 3sg ("היה").
 
 ### 20.3
 `na-aš na-aḫ-šar-⸢ri⸣-[ia]-at-ta-at na-aš-kán {URU}pu-ra-an-da-za GE₆-az kat-⸢ta⸣ ḫu-wa-iš`
@@ -830,7 +830,7 @@
 ### 21.5
 `na-at {M}ta-pa-la-zu-na-ú-li-in ⸢KASKAL⸣-ši EGIR-an-da ta-ma-aš-⸢šer⸣`
 > והם לחצו את תַּפַּלַזוּנַאוּלִי מאחור בדרך,
-- **פירוק:** `{M}ta-pa-la-zu-na-ú-li-in` – ta-pa-la-zu-na-ú-li-in (name) ("תפלזונאולי"); `⸢KASKAL⸣-ši` – KASKAL, palša- "road" ("בדרך"); `EGIR-an-da` – āppanda "after, behind" ("מאחור"); `ta-ma-aš-⸢šer⸣` – tamašš- "press" ("לחצו").
+- **פירוק:** `{M}ta-pa-la-zu-na-ú-li-in` – Tapalazunauli (name) ("תפלזונאולי"); `⸢KASKAL⸣-ši` – KASKAL, palša- "road" ("בדרך"); `EGIR-an-da` – āppanda "after, behind" ("מאחור"); `ta-ma-aš-⸢šer⸣` – tamašš- "press" ("לחצו").
 
 ### 21.6
 `nu-uš-ši-kán DAM-SÚ DUMU{MEŠ}-ŠU NAM.RA{MEŠ}-ia ar-ḫa da-a-er na-⸢an⸣ EGIR-pa`
@@ -840,7 +840,7 @@
 ### 21.7
 `ú-wa-[te-er] {M}ta-pa-la-zu-na-ú-li-iš-ma-kán 1-aš SAG.DU-aš *iš-pár*-za-aš-⸢ta⸣`
 > הביאו. ותַּפַּלַזוּנַאוּלִי לבדו נמלט.
-- **פירוק:** `ú-wa-[te-er]` – uwate- "bring (persons)" ("הביאו"); `{M}ta-pa-la-zu-na-ú-li-iš-ma-kán` – ta-pa-la-zu-na-ú-li-iš-ma-kán (name) ("ותפלזונאולי"); `1-aš` – 1-aš "the one; alone" ("לבדו"); `SAG.DU-aš` – SAG.DU, ḫaršar "head" ("לבדו"); `*iš-pár*-za-aš-⸢ta⸣` – išpart- "escape" ("נמלט").
+- **פירוק:** `ú-wa-[te-er]` – uwate- "bring (persons)" ("הביאו"); `{M}ta-pa-la-zu-na-ú-li-iš-ma-kán` – Tapalazunauli (name) ("ותפלזונאולי"); `1-aš` – 1-aš "the one; alone" ("לבדו"); `SAG.DU-aš` – SAG.DU, ḫaršar "head" ("לבדו"); `*iš-pár*-za-aš-⸢ta⸣` – išpart- "escape" ("נמלט").
 
 ### 21.8
 `NAM.RA-ma-kán ku-in KASKAL-ši ta-[ma-aš-šer] na-an-za-an ÉRIN{MEŠ}-pát ANŠE.KUR.RA{⸢MEŠ⸣} da-a-aš`
@@ -863,7 +863,7 @@
 ### 22.3
 `[nu-mu {D}UTU {URU}a-ri-in-na GAŠAN-IA {D}10 NIR.GÁL EN-I]A {D}me-ez-zu-ul-la-[aš]`
 > [ואֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי, אֵל הַסְּעָרָה האדיר, אדוני], מֶזּוּלָּה
-- **פירוק:** `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}a-ri-in-na` – a-ri-in-na (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-[aš]` – Mez(z)ul(l)a (name) ("מזולה").
+- **פירוק:** `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}a-ri-in-na` – Arinna (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-[aš]` – Mez(z)ul(l)a (name) ("מזולה").
 
 ### 22.4
 `[DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-u-i-e-er nu-z]a {URU}pu-ra-an-da-a[n tar-u]ḫ-⸢ḫu-un⸣`
@@ -878,7 +878,7 @@
 ### 22.6
 `[e-eš-ta {URU}KÙ.BABBAR-aš-ma-za EN{MEŠ} ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ}]-ia ku-i[n NAM.R]A GU₄ UDU`
 > [היו. וַאֲדוֹנֵי חַתּוּשָׁה, אנשי הצבא] והסוסים – השבויים, הבקר (ו)הצאן אשר
-- **פירוק:** `[e-eš-ta` – eš- "be", pret. 3sg ("היו"); `{URU}KÙ.BABBAR-aš-ma-za` – KÙ.BABBAR-aš-ma-za (name) ("חתושה"); `EN{MEŠ}` – EN "lord" ("ואדוני"); `ÉRIN{MEŠ}` – ÉRIN{MEŠ} "troops" ("אנשי הצבא"); `ANŠE.KUR.RA{MEŠ}]-ia` – ANŠE.KUR.RA{ḪI.A} "horses" + -a ("והסוסים"); `ku-i[n` – kui- "who, which"; kuit "because" ("אשר"); `NAM.R]A` – NAM.RA, arnuwala- "deportee" ("השבויים"); `GU₄` – GU₄ "ox; cattle" ("הבקר"); `UDU` – UDU{ḪI.A} "sheep" ("והצאן").
+- **פירוק:** `[e-eš-ta` – eš- "be", pret. 3sg ("היו"); `{URU}KÙ.BABBAR-aš-ma-za` – Ḫattuša (name) ("חתושה"); `EN{MEŠ}` – EN "lord" ("ואדוני"); `ÉRIN{MEŠ}` – ÉRIN{MEŠ} "troops" ("אנשי הצבא"); `ANŠE.KUR.RA{MEŠ}]-ia` – ANŠE.KUR.RA{ḪI.A} "horses" + -a ("והסוסים"); `ku-i[n` – kui- "who, which"; kuit "because" ("אשר"); `NAM.R]A` – NAM.RA, arnuwala- "deportee" ("השבויים"); `GU₄` – GU₄ "ox; cattle" ("הבקר"); `UDU` – UDU{ḪI.A} "sheep" ("והצאן").
 
 ### 22.7
 `[ú-wa-te-et nu-uš-ša-an kap-pu-u-wa-u-wa-ar NU.GÁL e-e]š-t[a]`
@@ -888,7 +888,7 @@
 ### 22.8
 `[nam-ma-an-kán {URU}KÙ.BABBAR-ši pa-ra-a ne-eḫ-ḫu-un na-an ar-ḫa] ⸢ú-wa-te-er⸣`
 > [ועוד: אותם אל חַתּוּשָׁה הוצאתי לדרך], והביאו [אותם].
-- **פירוק:** `[nam-ma-an-kán` – namma "then, moreover; again" ("ועוד"); `{URU}KÙ.BABBAR-ši` – KÙ.BABBAR-ši (name) ("חתושה"); `ne-eḫ-ḫu-un` – nai- "turn, send", pret. 1sg ("הוצאתי"); `⸢ú-wa-te-er⸣` – uwate- "bring (persons)" ("והביאו").
+- **פירוק:** `[nam-ma-an-kán` – namma "then, moreover; again" ("ועוד"); `{URU}KÙ.BABBAR-ši` – Ḫattuša (name) ("חתושה"); `ne-eḫ-ḫu-un` – nai- "turn, send", pret. 1sg ("הוצאתי"); `⸢ú-wa-te-er⸣` – uwate- "bring (persons)" ("והביאו").
 
 
 ## § 23 – בן אוּחַּזִיטִי ומלך אַחִּיָּוָה
@@ -950,12 +950,12 @@
 ### 24.2
 `[{M}ma-na-pa-{D}10-aš ku-iš EN-aš e]-eš-ta ma-a-na-an za-aḫ-ḫi-ia-nu-un nu-mu ma-aḫ-⸢ḫa-an⸣`
 > [מָנַפַּה־תַּרְחוּנְתָּה, אשר] היה [האדון], – עמדתי להילחם בו. וכאשר
-- **פירוק:** `[{M}ma-na-pa-{D}10-aš` – ma-na-pa-{D}10-aš (name) ("מנפה־תרחונתה"); `ku-iš` – kui- "who, which"; kuit "because" ("אשר"); `EN-aš` – EN "lord" ("האדון"); `e]-eš-ta` – eš- "be", pret. 3sg ("היה"); `ma-a-na-an` – man=an, irrealis or durative particle + "him" ("עמדתי ל"); `za-aḫ-ḫi-ia-nu-un` – zaḫḫiya- "fight", pret. 1sg ("להילחם"); `ma-aḫ-⸢ḫa-an⸣` – māḫḫan "when; as, how" ("וכאשר").
+- **פירוק:** `[{M}ma-na-pa-{D}10-aš` – Manapa-Tarḫunta (name) ("מנפה־תרחונתה"); `ku-iš` – kui- "who, which"; kuit "because" ("אשר"); `EN-aš` – EN "lord" ("האדון"); `e]-eš-ta` – eš- "be", pret. 3sg ("היה"); `ma-a-na-an` – man=an, irrealis or durative particle + "him" ("עמדתי ל"); `za-aḫ-ḫi-ia-nu-un` – zaḫḫiya- "fight", pret. 1sg ("להילחם"); `ma-aḫ-⸢ḫa-an⸣` – māḫḫan "when; as, how" ("וכאשר").
 
 ### 24.3
 `[{M}ma-na-pa-{D}10-aš iš-ta]-ma-aš-ta LUGAL KUR ḪAT-TI-wa ú-ez-zi`
 > שמע עליי [מָנַפַּה־תַּרְחוּנְתָּה]: "מלך ארץ חַתִּי יבוא" –
-- **פירוק:** `[{M}ma-na-pa-{D}10-aš` – ma-na-pa-{D}10-aš (name) ("מנפה־תרחונתה"); `iš-ta]-ma-aš-ta` – ištamaš(š)- "hear", pret. 3sg ("שמע"); `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `KUR` – KUR, utne "land" ("ארץ"); `ḪAT-TI-wa` – Ḫatti (name) ("חתי"); `ú-ez-zi` – uwa- "come", pres. 3sg ("יבוא").
+- **פירוק:** `[{M}ma-na-pa-{D}10-aš` – Manapa-Tarḫunta (name) ("מנפה־תרחונתה"); `iš-ta]-ma-aš-ta` – ištamaš(š)- "hear", pret. 3sg ("שמע"); `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `KUR` – KUR, utne "land" ("ארץ"); `ḪAT-TI-wa` – Ḫatti (name) ("חתי"); `ú-ez-zi` – uwa- "come", pres. 3sg ("יבוא").
 
 ### 24.4
 `[na-aš na-aḫ-šar-ri-i]a-at-ta-at na-aš-mu nam-ma me-na-aḫ-ḫa-an-⸢da⸣`
@@ -980,12 +980,12 @@
 ### 24.8
 `[nu A-NA MUNUS{MEŠ}] ḫa-a-an-da ka-a-ri ti-ia-nu-un nu nam-ma I-NA {ÍD}še-e-ḫa`
 > למען [הנשים] נעניתי, ושוב אל (ארץ) נהר שֶׁחָה
-- **פירוק:** `MUNUS{MEŠ}]` – MUNUS "woman" ("הנשים"); `ḫa-a-an-da` – ḫanda "for the sake of" ("למען"); `ka-a-ri` – kāri (tiya-) "give in, comply" ("נעניתי"); `ti-ia-nu-un` – tiya- "step, take a stand", pret. 1sg ("נעניתי"); `nam-ma` – namma "then, moreover; again"; with a negation "no more" ("ושוב"); `{ÍD}še-e-ḫa` – še-e-ḫa (name) ("שחה").
+- **פירוק:** `MUNUS{MEŠ}]` – MUNUS "woman" ("הנשים"); `ḫa-a-an-da` – ḫanda "for the sake of" ("למען"); `ka-a-ri` – kāri (tiya-) "give in, comply" ("נעניתי"); `ti-ia-nu-un` – tiya- "step, take a stand", pret. 1sg ("נעניתי"); `nam-ma` – namma "then, moreover; again"; with a negation "no more" ("ושוב"); `{ÍD}še-e-ḫa` – Šeḫa (name) ("שחה").
 
 ### 24.9
 `[Ú-UL p]a-⸢a⸣-un nu-kán NAM.RA {URU}KÙ.BABBAR-TI ku-iš I-NA {ÍD}še-e-ḫa`
 > [לא] הלכתי. והשבויים של חַתִּי, אשר בתוך (ארץ) נהר שֶׁחָה
-- **פירוק:** `[Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `p]a-⸢a⸣-un` – pai- "go", pret. 1sg ("הלכתי"); `NAM.RA` – NAM.RA, arnuwala- "deportee" ("והשבויים"); `{URU}KÙ.BABBAR-TI` – Ḫatti (name) ("חתי"); `ku-iš` – kui- "who, which"; kuit "because" ("אשר"); `{ÍD}še-e-ḫa` – še-e-ḫa (name) ("שחה").
+- **פירוק:** `[Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `p]a-⸢a⸣-un` – pai- "go", pret. 1sg ("הלכתי"); `NAM.RA` – NAM.RA, arnuwala- "deportee" ("והשבויים"); `{URU}KÙ.BABBAR-TI` – Ḫatti (name) ("חתי"); `ku-iš` – kui- "who, which"; kuit "because" ("אשר"); `{ÍD}še-e-ḫa` – Šeḫa (name) ("שחה").
 
 ### 24.10
 `[an-d]a e-eš-ta na-an-mu pa-ra-a pí-i-e-er nu-mu NAM.RA ku-in`
@@ -1008,7 +1008,7 @@
 - **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{ÍD}še-e-ḫa-ia` – Šeḫa (name) ("שחה"); `ARAD-an-ni` – ARAD-natar "servitude" ("לעבדות"); `da-aḫ-ḫu-un` – dā- "take", pret. 1sg ("לקחתי").
 - **הקבלה:** [equivalent] `וַתִּפֹּל לְאַפֵּי דָוִד עַל פָּנֶיהָ` (שמואל א כה:כג); `וְלָהּ אָמַר עֲלִי לְשָׁלוֹם לְבֵיתֵךְ` (שמואל א כה:לה) – אשה יוצאת אל בעל המלחמה, כורעת, והוא חוזר בו.
 - **הערות:** בשורה 24.2 `ma-a-na-an` יכול להיות "כאשר … אותו" או מעשה שלא יצא אל הפועל ("הייתי נלחם בו, לולא"); תרגמנו "עמדתי להילחם בו", כי בהמשך המלך נענה ואינו נלחם.
-- **הערות:** זו הפעם היחידה בטקסט שהמלך אומר למה חדל ממלחמה: מפני שהכורעות היו נשים.
+- **הערות:** זו הפעם היחידה בטקסט שהמלך חוזר בו ממלחמה למען מי שכורע לפניו, והוא אומר שהיו אלה נשים. (ב־33.1–33.2 הוא מוותר על מערכה מפני שהשנה הייתה קצרה.)
 - **הערת שוליים:** הנשים באו, והמלך חזר בו מן המלחמה. השלמת תחילות השורות נשענת גם על סיפור אותו מעשה בדברי הימים הארוכים של המלך.
 
 
@@ -1017,12 +1017,12 @@
 ### 25.1
 `nam-ma I-NA KUR {URU}mi-ra-a pa-a-un nu KUR {URU}mi-ra-a A-NA {M}maš-ḫu-i-lu-wa ⸢AD-DIN⸣`
 > ועוד: אל ארץ מִירָה הלכתי, ואת ארץ מִירָה נתתי למַשְׁחוּאִילוּוָה,
-- **פירוק:** `nam-ma` – namma "then, moreover; again" ("ועוד"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}mi-ra-a` – Mi/era (name) ("מירה"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}mi-ra-a` – Mi/era (name) ("מירה"); `{M}maš-ḫu-i-lu-wa` – maš-ḫu-i-lu-wa (name) ("למשחואילווה"); `⸢AD-DIN⸣` – ADDIN "I gave" (Akkadogram, pai-) ("נתתי").
+- **פירוק:** `nam-ma` – namma "then, moreover; again" ("ועוד"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}mi-ra-a` – Mi/era (name) ("מירה"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}mi-ra-a` – Mi/era (name) ("מירה"); `{M}maš-ḫu-i-lu-wa` – Mašḫuiluwa (name) ("למשחואילווה"); `⸢AD-DIN⸣` – ADDIN "I gave" (Akkadogram, pai-) ("נתתי").
 
 ### 25.2
 `KUR {ÍD}še-e-ḫa-ma A-NA {M}ma-na-pa-{D}10 AD-DIN KUR {URU}ḫa-pal-la-ma A-NA {M}tar-ga-aš-na-al-li`
 > ואת ארץ נהר שֶׁחָה נתתי למָנַפַּה־תַּרְחוּנְתָּה, ואת ארץ חַפַּלָּה לתַרְגַּשְׁנַלִּי
-- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{ÍD}še-e-ḫa-ma` – Šeḫa (name) ("שחה"); `{M}ma-na-pa-{D}10` – ma-na-pa-{D}10 (name) ("למנפה־תרחונתה"); `AD-DIN` – ADDIN "I gave" (Akkadogram, pai-) ("נתתי"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ḫa-pal-la-ma` – Ḫapalla (name) ("חפלה"); `{M}tar-ga-aš-na-al-li` – tar-ga-aš-na-al-li (name) ("לתרגשנלי").
+- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{ÍD}še-e-ḫa-ma` – Šeḫa (name) ("שחה"); `{M}ma-na-pa-{D}10` – Manapa-Tarḫunta (name) ("למנפה־תרחונתה"); `AD-DIN` – ADDIN "I gave" (Akkadogram, pai-) ("נתתי"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ḫa-pal-la-ma` – Ḫapalla (name) ("חפלה"); `{M}tar-ga-aš-na-al-li` – Targašnalli (name) ("לתרגשנלי").
 
 ### 25.3
 `AD-DIN nu-za-kán ke-e KUR.KUR{MEŠ} ⸢pé⸣-e-di-iš-ši ARAD-na-aḫ-ḫu-un`
@@ -1057,12 +1057,12 @@
 ### 25.9
 `⸢ARAD-na-aḫ-ḫu-un⸣ nu-uš-ma-aš-kán ÉRIN{MEŠ} iš-ḫi-iḫ-ḫu-un nu-mu ÉRIN{MEŠ} pé-eš-[ki]-⸢u⸣-an`
 > שִׁעְבַּדְתִּי, וחייבתי אותם באנשי צבא, ואנשי צבא לי החלו
-- **פירוק:** `⸢ARAD-na-aḫ-ḫu-un⸣` – ARAD-(n)aḫḫ- "subjugate" ("שעבדתי"); `ÉRIN{MEŠ}` – ÉRIN{MEŠ} "troops" ("באנשי צבא"); `iš-ḫi-iḫ-ḫu-un` – išḫiya- "bind, oblige", pret. 1sg ("וחייבתי"); `ÉRIN{MEŠ}` – ÉRIN{MEŠ} "troops" ("ואנשי צבא").
+- **פירוק:** `⸢ARAD-na-aḫ-ḫu-un⸣` – ARAD-(n)aḫḫ- "subjugate" ("שעבדתי"); `ÉRIN{MEŠ}` – ÉRIN{MEŠ} "troops" ("באנשי צבא"); `iš-ḫi-iḫ-ḫu-un` – išḫiya- "bind, oblige", pret. 1sg ("וחייבתי"); `ÉRIN{MEŠ}` – ÉRIN{MEŠ} "troops" ("ואנשי צבא"); `pé-eš-[ki]-⸢u⸣-an` – pešk-, iterative of pai- "give", supine ("לתת", 25.10).
 
 ### 25.10
 `da-a-er nu-za KUR {URU}ar-za-u-wa ku-it ḫu-u-ma-an tar-uḫ-ḫu-un nu-za {D}UTU-ŠI ku-⸢in⸣`
 > לתת. ומאחר שעל ארץ אַרְזַוָה כולה גָּבַרְתִּי, – השבויים אשר אני, שִׁמְשִׁי,
-- **פירוק:** `da-a-er` – dai- "put, set to" (with the supine: "begin"), pret. 3pl ("לתת"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ar-za-u-wa` – Arzawa (name) ("ארזוה"); `ku-it` – kui- "who, which"; kuit "because" ("ומאחר שעל"); `ḫu-u-ma-an` – ḫumant- "all, every" ("כולה"); `tar-uḫ-ḫu-un` – tarḫ- "overcome, prevail over" ("גברתי"); `{D}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `ku-⸢in⸣` – kui- "who, which"; kuit "because" ("אשר").
+- **פירוק:** `da-a-er` – dai- "put, set to" (with the supine: "begin"), pret. 3pl ("החלו", 25.9); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ar-za-u-wa` – Arzawa (name) ("ארזוה"); `ku-it` – kui- "who, which"; kuit "because" ("ומאחר שעל"); `ḫu-u-ma-an` – ḫumant- "all, every" ("כולה"); `tar-uḫ-ḫu-un` – tarḫ- "overcome, prevail over" ("גברתי"); `{D}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `ku-⸢in⸣` – kui- "who, which"; kuit "because" ("אשר").
 
 ### 25.11
 `⸢NAM.RA⸣ I-NA É LUGAL ú-wa-te-nu-un na-aš an-da 1-e-et-ta 6 SIG₇ 6 LI-IM NAM.RA`
@@ -1101,7 +1101,7 @@
 ### 26.1
 `MU{KAM}-an-ni-ma I-NA {ḪUR.SAG}aš-ḫar-pa-ia pa-a-un nu-za {ḪUR.SAG}aš-ḫar-pa-ia-an ku-iš`
 > ובשנה (שלאחריה) אל הר אַשְׁחַרְפָּיָה הלכתי. וזו אשר על הר אַשְׁחַרְפָּיָה
-- **פירוק:** `MU{KAM}-an-ni-ma` – MU, wett- "year", dat. + -ma ("ובשנה"); `{ḪUR.SAG}aš-ḫar-pa-ia` – aš-ḫar-pa-ia (name) ("אשחרפיה"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `{ḪUR.SAG}aš-ḫar-pa-ia-an` – Ašḫarpaya (name) ("אשחרפיה"); `ku-iš` – kui- "who, which"; kuit "because" ("אשר").
+- **פירוק:** `MU{KAM}-an-ni-ma` – MU, wett- "year", dat. + -ma ("ובשנה"); `{ḪUR.SAG}aš-ḫar-pa-ia` – Ašḫarpaya (name) ("אשחרפיה"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `{ḪUR.SAG}aš-ḫar-pa-ia-an` – Ašḫarpaya (name) ("אשחרפיה"); `ku-iš` – kui- "who, which"; kuit "because" ("אשר").
 
 ### 26.2
 `{URU}kà-aš-kà-aš e-ša-an ḫar-ta nu ŠA KUR {URU}pa-⸢la-a⸣ KASKAL{MEŠ} kar-aš-ša-an ḫar-ta`
@@ -1111,7 +1111,7 @@
 ### 26.3
 `⸢nu⸣ u-ni ŠA {ḪUR.SAG}aš-ḫar-pa-ia {URU}kà-aš-kán za-aḫ-ḫi-ia-nu-un nu-mu {D}UTU {URU}PÚ-na GAŠAN-IA`
 > נלחמתי בקַשְׁקָה ההיא של הר אַשְׁחַרְפָּיָה; ואֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי,
-- **פירוק:** `u-ni` – uni- "that" ("ההיא"); `{ḪUR.SAG}aš-ḫar-pa-ia` – aš-ḫar-pa-ia (name) ("אשחרפיה"); `{URU}kà-aš-kán` – Kaška (name) ("בקשקה"); `za-aḫ-ḫi-ia-nu-un` – zaḫḫiya- "fight", pret. 1sg ("נלחמתי"); `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}PÚ-na` – Arinna (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי").
+- **פירוק:** `u-ni` – uni- "that" ("ההיא"); `{ḪUR.SAG}aš-ḫar-pa-ia` – Ašḫarpaya (name) ("אשחרפיה"); `{URU}kà-aš-kán` – Kaška (name) ("בקשקה"); `za-aḫ-ḫi-ia-nu-un` – zaḫḫiya- "fight", pret. 1sg ("נלחמתי"); `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}PÚ-na` – Arinna (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי").
 
 ### 26.4
 `{D}10 ⸢NIR.GÁL⸣ BE-[LÍ]-IA {D}me-ez-zu-ul-la-aš DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an`
@@ -1131,7 +1131,7 @@
 ### 26.7
 `⸢nam-ma⸣ ar-ḫa ú-wa-nu-un nu ma-aḫ-ḫa-an I-NA {URU}ša-am-ma-ḫa a-ar-⸢ḫu-un⸣`
 > ועוד: באתי משם; וכאשר הגעתי אל שַׁמָּחָה,
-- **פירוק:** `⸢nam-ma⸣` – namma "then, moreover; again" ("ועוד"); `ú-wa-nu-un` – uwa- "come", pret. 1sg; with arḫa "away" ("באתי משם"); `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("וכאשר"); `{URU}ša-am-ma-ḫa` – ša-am-ma-ḫa (name) ("שמחה"); `a-ar-⸢ḫu-un⸣` – ar- "arrive", pret. 1sg ("הגעתי").
+- **פירוק:** `⸢nam-ma⸣` – namma "then, moreover; again" ("ועוד"); `ú-wa-nu-un` – uwa- "come", pret. 1sg; with arḫa "away" ("באתי משם"); `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("וכאשר"); `{URU}ša-am-ma-ḫa` – Šammaḫa (name) ("שמחה"); `a-ar-⸢ḫu-un⸣` – ar- "arrive", pret. 1sg ("הגעתי").
 
 ### 26.8
 `n[u I-N]A [{UR]U}zi-ú-li-la an-da-⸢an⸣ ú-wa-nu-un`
@@ -1150,6 +1150,7 @@
 `⸢ku⸣-iš KUR {URU}ki-iš-ši-ia-a GUL-an-ni-eš-ke-et na-at me-ek-ki ta-ma-aš-ša-an`
 > אשר היה תוקף תמיד את ארץ כִּישִּׁיָּה, ואותה לחץ מאוד, –
 - **פירוק:** `⸢ku⸣-iš` – kui- "who, which"; kuit "because" ("אשר"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ki-iš-ši-ia-a` – Kiššiya (name) ("כישיה"); `GUL-an-ni-eš-ke-et` – GUL, walḫanniške- "attack repeatedly" ("תוקף"); `me-ek-ki` – mekki "much" ("מאוד"); `ta-ma-aš-ša-an` – tamašš- "press", part. (with ḫark-, "had pressed") ("לחץ").
+- **הערות:** כִּישִּׁיָּה (*Kiššiya*) כתובה כך רק כאן. אולי זו הארץ קַשִׁיָּה (DS 8.4, AH 150); אין בידינו מקור שאומר זאת, ולכן השארנו את שתי הצורות.
 
 ### 27.3
 `[ḫ]ar-⸢ta⸣ nu {D}UTU-ŠI I-NA KUR {URU}a-ra-u-wa-an-na pa-a-un nu KUR {URU}a-ra-u-wa-an-na`
@@ -1227,7 +1228,7 @@
 ### 28.7
 `pé-ra-an ḫu-u-i-e-er nu-za ŠA {ḪUR.SAG}ta-ri-ka-ri-mu {URU}kà-aš-kán`
 > רצו לפניי, ועל קַשְׁקָה של הר תַּרִיכַּרִימוּ
-- **פירוק:** `pé-ra-an` – peran "before" ("לפניי"); `ḫu-u-i-e-er` – ḫuwai- "run", pret. 3pl ("רצו"); `{ḪUR.SAG}ta-ri-ka-ri-mu` – ta-ri-ka-ri-mu (name) ("תריכרימו"); `{URU}kà-aš-kán` – Kaška (name) ("קשקה").
+- **פירוק:** `pé-ra-an` – peran "before" ("לפניי"); `ḫu-u-i-e-er` – ḫuwai- "run", pret. 3pl ("רצו"); `{ḪUR.SAG}ta-ri-ka-ri-mu` – Tarikarimu (name) ("תריכרימו"); `{URU}kà-aš-kán` – Kaška (name) ("קשקה").
 
 ### 28.8
 `tar-uḫ-ḫu-un na-an-kán ku-e-⸢nu⸣-un {ḪUR.SAG}ta-ri-ka-ri-mu-un-ma`
@@ -1260,7 +1261,7 @@
 ### 29.3
 `nu KUR UGU GUL-an-ni-eš-ke-et na-aš pa-ra-a I-NA {URU}za-az-⸢zi-ša⸣`
 > והיה תוקף תמיד את הארץ העליונה, והלאה עד זַזִּישָׁה
-- **פירוק:** `KUR` – KUR, utne "land" ("הארץ"); `UGU` – UGU, šarā, šer "upper; up" ("העליונה"); `GUL-an-ni-eš-ke-et` – GUL, walḫanniške- "attack repeatedly" ("תוקף"); `pa-ra-a` – parā "forth, on" (preverb) ("הלאה"); `{URU}za-az-⸢zi-ša⸣` – za-az-zi-ša (name) ("זזישה").
+- **פירוק:** `KUR` – KUR, utne "land" ("הארץ"); `UGU` – UGU, šarā, šer "upper; up" ("העליונה"); `GUL-an-ni-eš-ke-et` – GUL, walḫanniške- "attack repeatedly" ("תוקף"); `pa-ra-a` – parā "forth, on" (preverb) ("הלאה"); `{URU}za-az-⸢zi-ša⸣` – Zazziša (name) ("זזישה").
 
 ### 29.4
 `a-ar-aš-ke-et nu KUR UGU ša-ra-a da-a-aš ⸢na⸣-at-kán I-NA KUR kà-aš-kà`
@@ -1283,12 +1284,12 @@
 ### 30.1
 `nam-ma {M}pí-iḫ-ḫu-ni-ia-aš Ú-UL ŠA {URU}kà-aš-kà i-wa-⸢ar⸣ 𒀹ta-pa-ar-ta`
 > ועוד: פִּיחּוּנִיָּה לא כדרך קַשְׁקָה שלט.
-- **פירוק:** `nam-ma` – namma "then, moreover; again" ("ועוד"); `{M}pí-iḫ-ḫu-ni-ia-aš` – Piḫḫuniya (name) ("פיחוניה"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `{URU}kà-aš-kà` – kà-aš-kà (name) ("קשקה"); `i-wa-⸢ar⸣` – iwar "in the manner of" ("כדרך"); `𒀹ta-pa-ar-ta` – tapar- "rule, command" (a Luwian word) ("שלט").
+- **פירוק:** `nam-ma` – namma "then, moreover; again" ("ועוד"); `{M}pí-iḫ-ḫu-ni-ia-aš` – Piḫḫuniya (name) ("פיחוניה"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `{URU}kà-aš-kà` – Kaška (name) ("קשקה"); `i-wa-⸢ar⸣` – iwar "in the manner of" ("כדרך"); `𒀹ta-pa-ar-ta` – tapar- "rule, command" (a Luwian word) ("שלט").
 
 ### 30.2
 `ḫu-u-da-a-ak ma-*aḫ-ḫa*-an I-NA {URU}kà-aš-kà Ú-UL ŠA 1-EN ta-pa-ri-ia-aš`
 > פתאום – כשבקַשְׁקָה לא היה שלטון של (איש) אחד –
-- **פירוק:** `ḫu-u-da-a-ak` – ḫūdāk "at once, suddenly" ("פתאום"); `ma-*aḫ-ḫa*-an` – māḫḫan "when; as, how" ("כש"); `{URU}kà-aš-kà` – kà-aš-kà (name) ("כשבקשקה"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `1-EN` – 1, šia- "one" ("אחד"); `ta-pa-ri-ia-aš` – tapar- "rule, command" (a Luwian word) ("שלטון").
+- **פירוק:** `ḫu-u-da-a-ak` – ḫūdāk "at once, suddenly" ("פתאום"); `ma-*aḫ-ḫa*-an` – māḫḫan "when; as, how" ("כש"); `{URU}kà-aš-kà` – Kaška (name) ("כשבקשקה"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `1-EN` – 1, šia- "one" ("אחד"); `ta-pa-ri-ia-aš` – tapar- "rule, command" (a Luwian word) ("שלטון").
 
 ### 30.3
 `e-eš-ta a-ši-ma {M}pí-iḫ-ḫu-ni-ia-aš ŠA LUGAL-UT-TIM i-⸢wa⸣-ar`
@@ -1305,7 +1306,7 @@
 ### 30.5
 `nu-uš-ši ḫa-at-ra-a-nu-un ARAD{MEŠ}-IA-wa-za ⸢ku⸣-i-e-eš da-a-aš nu-wa-ra-aš-⸢kán⸣ I-NA {URU}kà-aš-kà`
 > וכתבתי לו: "עבדיי, אשר לקחת, ואותם אל קַשְׁקָה
-- **פירוק:** `ḫa-at-ra-a-nu-un` – ḫatrai- "write", pret. 1sg ("וכתבתי"); `ARAD{MEŠ}-IA-wa-za` – ARAD "servant" + possessive ("עבדיי"); `⸢ku⸣-i-e-eš` – kui- "who, which"; kuit "because" ("אשר"); `da-a-aš` – dā- "take", pret. 3sg ("לקחת"); `{URU}kà-aš-kà` – kà-aš-kà (name) ("קשקה").
+- **פירוק:** `ḫa-at-ra-a-nu-un` – ḫatrai- "write", pret. 1sg ("וכתבתי"); `ARAD{MEŠ}-IA-wa-za` – ARAD "servant" + possessive ("עבדיי"); `⸢ku⸣-i-e-eš` – kui- "who, which"; kuit "because" ("אשר"); `da-a-aš` – dā- "take", pret. 3sg ("לקחת"); `{URU}kà-aš-kà` – Kaška (name) ("קשקה").
 
 ### 30.6
 `kat-ta-an-ta pé-e-ḫu-te-et nu-wa-ra-aš-[m]u ar-ḫa up-pí`
@@ -1380,7 +1381,7 @@
 ### 30.20
 `na-at EGIR-pa ŠA KUR {URU}ḪA-AT-TI KUR-e i-ia-nu-un`
 > ועשיתי אותה בחזרה ארץ של ארץ חַתִּי.
-- **פירוק:** `EGIR-pa` – āppa "back, again" ("בחזרה"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ḪA-AT-TI` – Ḫattuša (name) ("חתי"); `KUR-e` – KUR, utne "land" ("ארץ"); `i-ia-nu-un` – iya- "do, make", pret. 1sg ("ועשיתי").
+- **פירוק:** `EGIR-pa` – āppa "back, again" ("בחזרה"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ḪA-AT-TI` – Ḫatti (name) ("חתי"); `KUR-e` – KUR, utne "land" ("ארץ"); `i-ia-nu-un` – iya- "do, make", pret. 1sg ("ועשיתי").
 
 
 ## § 31 – המכתב אל אַנִּיָּה, מלך אַזִּי
@@ -1388,7 +1389,7 @@
 ### 31.1
 `nam-ma-za ma-aḫ-ḫa-an KUR {URU}ti-pí-ia tar-uḫ-ḫu-un nu A-NA {M}an-ni-ia LUGAL {URU}⸢az-zi⸣`
 > ועוד: כאשר גָּבַרְתִּי על ארץ טִיפִּיָּה, אל אַנִּיָּה, מלך אַזִּי,
-- **פירוק:** `nam-ma-za` – namma "then, moreover; again" ("ועוד"); `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("כאשר"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ti-pí-ia` – Tipiya (name) ("טיפיה"); `tar-uḫ-ḫu-un` – tarḫ- "overcome, prevail over" ("גברתי"); `{M}an-ni-ia` – an-ni-ia (name) ("אניה"); `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `{URU}⸢az-zi⸣` – Azzi (name) ("אזי").
+- **פירוק:** `nam-ma-za` – namma "then, moreover; again" ("ועוד"); `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("כאשר"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ti-pí-ia` – Tipiya (name) ("טיפיה"); `tar-uḫ-ḫu-un` – tarḫ- "overcome, prevail over" ("גברתי"); `{M}an-ni-ia` – Anniya (name) ("אניה"); `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `{URU}⸢az-zi⸣` – Azzi (name) ("אזי").
 
 ### 31.2
 `{LÚ}ṬE₄-MA u-i-ia-nu-un nu-uš-ši ḫa-at-ra-⸢a⸣-nu-un ku-it-ma-an-wa A-BU-IA`
@@ -1399,7 +1400,7 @@
 `I-NA KUR {URU}mi-it-ta-an-ni e-eš-ta nu-⸢wa-ták⸣-kán ARAD{MEŠ}-IA *ku*-i-e-eš an-⸢da⸣ ú-⸢e⸣-er`
 > בארץ מִיתַּנִּי היה, – עבדיי אשר באו אליך …"
 - **פירוק:** `KUR` – KUR, utne "land" ("בארץ"); `{URU}mi-it-ta-an-ni` – Mittanni (name) ("מיתני"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `ARAD{MEŠ}-IA` – ARAD "servant" + possessive ("עבדיי"); `*ku*-i-e-eš` – kui- "who, which"; kuit "because" ("אשר"); `ú-⸢e⸣-er` – uwa- "come", pret. 3pl ("באו").
-- **הערות:** כאן נשבר הלוח. מסוף השנה השביעית ומן השנה השמינית כולה לא נשארה אפילו שורה אחת קריאה.
+- **הערות:** כאן נשבר הלוח. מסוף השנה השביעית ומן השנה השמינית כולה נשארו רק סימנים ומלים בודדות, ולא תרגמנו אותם.
 - **הערת שוליים:** הלוח שבור כאן: סוף השנה השביעית והשנה השמינית כולה אבדו.
 
 
@@ -1418,7 +1419,7 @@
 ### 32.3
 `[ w]a-ar-ra-it na-aš I-NA {URU}kán-nu-wa-ra`
 > […] בא לעזרה, והוא אל קַנּוּוָרָה
-- **פירוק:** `w]a-ar-ra-it` – warrai-, warrišša- "come to help" ("בא לעזרה"); `{URU}kán-nu-wa-ra` – kán-nu-wa-ra (name) ("קנוורה").
+- **פירוק:** `w]a-ar-ra-it` – warrai-, warrišša- "come to help" ("בא לעזרה"); `{URU}kán-nu-wa-ra` – Kannuwara (name) ("קנוורה").
 
 ### 32.4
 `[ za-aḫ-ḫi-i]a pa-it nu ÉRIN{MEŠ} ANŠE.KUR.RA{MEŠ} ⸢ŠA⸣ [KU]R ⸢az-zi⸣`
@@ -1452,12 +1453,12 @@
 ### 33.3
 `[nu-mu {URU}ia-aḫ-re-eš-ša-aš ku-i]t ku-u-ru-ri-aḫ-ḫa-an ḫar-ta nu-⸢mu⸣ ÉRIN{MEŠ} ⸢Ú-UL⸣ p[é-eš-ke-e]t`
 > [ומפני שיַחְרֶשָּׁה] נעשתה [לי] אויבת, ואנשי צבא לא הייתה נותנת לי,
-- **פירוק:** `{URU}ia-aḫ-re-eš-ša-aš` – ia-aḫ-re-eš-ša-aš (name) ("שיחרשה"); `ku-i]t` – kui- "who, which"; kuit "because" ("ומפני שיחרשה"); `ku-u-ru-ri-aḫ-ḫa-an` – kururiyaḫḫ- "become an enemy, make war on" ("נעשתה לי אויבת"); `ḫar-ta` – ḫar(k)- "hold, have" (also auxiliary with a participle) ("הייתה"); `ÉRIN{MEŠ}` – ÉRIN{MEŠ} "troops" ("ואנשי צבא"); `⸢Ú-UL⸣` – UL "not" (Akkadogram, natta) ("לא"); `p[é-eš-ke-e]t` – pešk-, iterative of pai- "give" ("נותנת").
+- **פירוק:** `{URU}ia-aḫ-re-eš-ša-aš` – Iyaḫrešša (name) ("שיחרשה"); `ku-i]t` – kui- "who, which"; kuit "because" ("ומפני שיחרשה"); `ku-u-ru-ri-aḫ-ḫa-an` – kururiyaḫḫ- "become an enemy, make war on" ("נעשתה לי אויבת"); `ḫar-ta` – ḫar(k)- "hold, have" (also auxiliary with a participle) ("הייתה"); `ÉRIN{MEŠ}` – ÉRIN{MEŠ} "troops" ("ואנשי צבא"); `⸢Ú-UL⸣` – UL "not" (Akkadogram, natta) ("לא"); `p[é-eš-ke-e]t` – pešk-, iterative of pai- "give" ("נותנת").
 
 ### 33.4
 `[ ] x x [ -n]a GUL-an-ni-eš-ke-et nu {D}UTU-ŠI I-NA ⸢{URU}ia-aḫ-re-eš-ša-an⸣`
 > […] הייתה תוקפת תמיד, – אני, שִׁמְשִׁי, אל יַחְרֶשָּׁה
-- **פירוק:** `GUL-an-ni-eš-ke-et` – GUL, walḫanniške- "attack repeatedly" ("תוקפת"); `{D}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `⸢{URU}ia-aḫ-re-eš-ša-an⸣` – ia-aḫ-re-eš-ša-an (name) ("יחרשה").
+- **פירוק:** `GUL-an-ni-eš-ke-et` – GUL, walḫanniške- "attack repeatedly" ("תוקפת"); `{D}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `⸢{URU}ia-aḫ-re-eš-ša-an⸣` – Iyaḫrešša (name) ("יחרשה").
 
 ### 33.5
 `[pa-a-un nu {U]RU}i[a-aḫ-re-eš-š]a-an GUL-un nu-mu {D}UTU {URU}PÚ-na ⸢GAŠAN⸣-IA {D}10 ⸢NIR.GÁL BE-LÍ-IA⸣`
@@ -1477,7 +1478,7 @@
 ### 33.8
 `[I-NA {KU]R}pí-ig-ga-i-na-re-eš-ša pa-a-un nu ŠA {KUR}pí-ig-ga-i-na-re-eš-⸢ša⸣`
 > אל ארץ פִּיגַּאִינַרֶשָּׁה, הלכתי; ושל פִּיגַּאִינַרֶשָּׁה
-- **פירוק:** `{KU]R}pí-ig-ga-i-na-re-eš-ša` – pí-ig-ga-i-na-re-eš-ša (name) ("פיגאינרשה"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `{KUR}pí-ig-ga-i-na-re-eš-⸢ša⸣` – pí-ig-ga-i-na-re-eš-ša (name) ("פיגאינרשה").
+- **פירוק:** `{KU]R}pí-ig-ga-i-na-re-eš-ša` – Piggainarešša (name) ("פיגאינרשה"); `pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `{KUR}pí-ig-ga-i-na-re-eš-⸢ša⸣` – Piggainarešša (name) ("פיגאינרשה").
 
 ### 33.9
 `[ {URU}k]à-aš-kán GUL-un na-an-za-⸢kán⸣ tar-uḫ-ḫu-un KUR {URU}pí-ig-ga-i-na-re-eš-⸢ša-ma⸣`

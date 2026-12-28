@@ -56,7 +56,7 @@ b. Sanh. 70a as reception (in הערות, not tagged). **M2 row *genu-*: keep `�
 
 **3. New renderings (first line).** KU: *karuili-* `קדמון` (2, M2); *daššu-* `עז` (3, as HE 4:11; the Laws/rituals have
 `חזק`: split noted); *ištamašk-* imp. `ישמעו` (3); *waktur(i)-* `*איתן*` (7); *kappuwai-* `ספר` / part. `ספורות` (14, 61, 267);
-*zaḫḫain pai-* `נתן קרב` (15); *tarḫ-* `גבר על` (16, as IL 9), with an infinitive `יכול` (231: a split); *piddai-* `נס` (17,
+*zaḫḫain pai-* `נתן קרב` (15); *tarḫ-* `גבר על` (16, as IL 9), with an infinitive `יכול` (231: a split); *piddai-* `ברח` (17,
 30); *ḫink-* `מרכין (ראש)` (12, as AS 31); **GAL "cup" `גביע`** (13, 24, UL 1:240; as HE 5:19); NAG `משקה` (13, 22);
 *maz(z)-* `עמד בפני` (28, 47; IN 14.22 has `העז` "dare": a split by construction); *ḫuwiyalla-* `נשמט` (29); *iyanna-*
 `יצא לדרך` (31, as HE); *šalik-* `נגע` (32, UL 1:239, as HE 5:18); *epp-* `תפס` (33, UL 1:51, 1:214); *ḫuittiya-* `משך` (34,
@@ -172,7 +172,7 @@ Storm-god's chariot command/execution (2:115–130 → 2:131–142). **Listed by
 Hebrew" – justified:** the feminine forms of 1:81/1:133/2:132 at 3.1:45, 3.1:46, 3.1:51 (Takiti is a goddess).
 
 **4. New renderings (first line).** *šanezziš-* `נעם` (2:14, 2:25); *išpai-* `שבע`, *ḫaššik-* `התרווה` (2:18–20); ATḪŪTU `אחים`
-(2:39); *piddai-* "run" `רץ` (2:41, 2:46, 3.1:130; KU's "fled" `נס` with *peran arḫa*: a split by preverb); *te-* `אמר` (2:48);
+(2:39); *piddai-* "run" `רץ` (2:41, 2:46, 3.1:130; KU's "fled" `ברח` with *peran arḫa*: a split by preverb); *te-* `אמר` (2:48);
 Mount Ḫazzi `הר חַזִּי` (2:56; Isa 14:13 `צָפוֹן` in the note); *šapidduwa-* `*מבעית*`; NA₄ ŠU.U `אֶבֶן־הַשּׁוּ` (as IL 112);
 *išḫaḫru* `דמעות`, *arš-* `זרם`, PA₅ `פלג` (2:62; Lam 3:48); *dagan* "on the ground" `על הארץ`; *daganzipa-* **`אדמה`** (2:90,
 3.1:28, 3.1:217; *tekan* stays `ארץ`); *naḫšaratt-* pl. `אימות` (2:66); *mal* `תבונה` (as KU 228); *waššiya-* mid. `התלבש`;

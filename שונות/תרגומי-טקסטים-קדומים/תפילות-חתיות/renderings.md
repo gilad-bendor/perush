@@ -250,3 +250,6 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 
 ## P6. 2026-12-26 harmonization (after Round 15)
 2026-12-26 harmonization (after Round 15): by batch agent H (`../reports/round-15/harmonization-batch-H.md`). Changed lines: *ambašši-* `אַמְבַּשִּׁי` (was `שְׂרֵפָה?`): GA 1:38. PP 4:61 `ועתה […]` (was `[…]`: its composite was missing from our base).
+
+## P7. 2026-12-28 harmonization (after Round 16)
+2026-12-28 harmonization (after Round 16): by batch agent H (`../reports/round-16/harmonization-batch-H.md`). Changed line: HP 2:33 *išḫanattalla-* `*קרוב־הדם*`, now starred (HPM: "der Blutsverwandte"). TW 11.12 (Muršili II against the Tawananna) has `*אשת־דם*` for the same word: a split kept by the lead, because the clause here is broken on both sides; the note names the other reading. The parallel to Num 35:19 is withdrawn: it rested on one uncertain word.

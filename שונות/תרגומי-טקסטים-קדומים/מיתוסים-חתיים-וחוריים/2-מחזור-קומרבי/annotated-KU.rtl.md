@@ -113,8 +113,8 @@
 
 ### 17
 `n=aš=ši peran arḫa piddāiš`
-> והוא נס מפניו.
-- **פירוק:** `n=aš=ši` – nu + =aš "he" + =šši "him" ("והוא … -ו"); `peran arḫa` – "from before, away" ("מפני"); `piddāiš` – piddai- "run, flee", pret. 3sg ("נס").
+> והוא ברח מפניו.
+- **פירוק:** `n=aš=ši` – nu + =aš "he" + =šši "him" ("והוא … -ו"); `peran arḫa` – "from before, away" ("מפני"); `piddāiš` – piddai- "run, flee", pret. 3sg ("ברח").
 
 ### 18
 `n=an=kan GAM-tanda dankuwai taknī ⸢pait⸣`
@@ -191,8 +191,8 @@
 
 ### 30
 `n=aš piddāiš {d}anuš`
-> ונס אָנוּ,
-- **פירוק:** `n=aš` – nu + =aš "he" ("ו־"); `piddāiš` – piddai- "run, flee", pret. 3sg ("נס"); `{d}anuš` ("אנו").
+> וברח אָנוּ,
+- **פירוק:** `n=aš` – nu + =aš "he" ("ו־"); `piddāiš` – piddai- "run, flee", pret. 3sg ("ברח"); `{d}anuš` ("אנו").
 
 ### 31
 `n=aš nepiši iyannieš`

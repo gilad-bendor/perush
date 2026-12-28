@@ -781,7 +781,7 @@ senses, natural Hebrew; `לוּ` (*man=mman*, 205, vocalized) / `לו` "to him".
 | *ASĪRU* "captive" | `אסיר` (`האסיר`) | 196 | [cognate via the Akkadogram]: Akk. *asīru* < *esēru*, Heb. `אָסִיר` (Isa 42:7) – the root is shared (checked, cf. the QĀTU correction) |
 | *išḫiya-* "bind, impose" | `חייב` (`לא יחייבו`) | 203 | = *išḫai-* (HL1 523) |
 | *man=mman* (irrealis) | `לוּ` | 205 | |
-| DUB.SAR; DUMU.DUMU; GAL; NA.GAD; ḪALIBU | `סופר`; `נכד`; `שַׂר`; `רועים`; `*חָלִיבּוּ*` (transliterated) | col1 | names: `חַנִּיקּוּאִילִי`, `זִיטִי` ({m}LÚ), `קָרוּנוּוָה`, NU.GIŠ.SAR `נוּ־גִּישׁ־סַר` |
+| DUB.SAR; DUMU.DUMU; GAL; NA.GAD; ḪALIBU | `סופר`; `נכד`; `ראש`; `נוקדים`; `*חָלִיבּוּ*` (transliterated) | col1 | names: `חַנִּיקּוּאִילִי`, `זִיטִי` ({m}LÚ), `קָרוּנוּוָה`, NU.GIŠ.SAR `נוּ־גִּישׁ־סַר` |
 
 **How a 13th-century jurist reworked the code (the apparatus's findings).**
 1. **Persons become silver.** HL 3–4's "heads" are gone: § II pays 2 minas for a slave woman (no *arnu-*, no F4).

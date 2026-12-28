@@ -1709,8 +1709,8 @@
 
 ### 3:42
 `[ ... ] INA ḪUR.SAG arḫa piddāet`
-> […] אל ההר נס,
-- **פירוק:** `INA ḪUR.SAG` – "into the mountain" ("אל ההר"); `arḫa piddāet` – arḫa piddai- "run away, flee", pret. 3sg ("נס").
+> […] אל ההר ברח,
+- **פירוק:** `INA ḪUR.SAG` – "into the mountain" ("אל ההר"); `arḫa piddāet` – arḫa piddai- "run away, flee", pret. 3sg ("ברח").
 - **הקבלה:** [equivalent] האפוס התקני: `במרירות בוכה, ומשוטט בשדה` (SB IX 2) – בבבלית "שדה", בחתית "הר".
 
 ### 3:43

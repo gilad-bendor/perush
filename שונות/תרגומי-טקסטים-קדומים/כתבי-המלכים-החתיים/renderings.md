@@ -163,7 +163,7 @@ IŠPUR, *ušēbil*, *uiya-* "send" = `שיגר` (`שלח` is *tarna-*'s); *uppa-
 **Fixed strings (part II: the same royal house writes with the same words):** {D}IŠTAR GAŠAN-YA `אִשְׁתַּר, גבירתי,`; ŠU-*za* IṢBAT / *ḫarta* `תפסה / החזיקה בידי`; *kaniššan ḫarta* `הכירה בי`, *kaniššuwar* `ההכרה של …`; *parā ḫandandatar* `ההנהגה הישרה`, *parā ḫandantešš-* `נעשה מנהיג ישר`; *piran ḫuwai-* `רץ לפני`,
 *piran ḫuyant-* `רץ בראש`; ŠU-*i dai-* `שָׂם בידי`; KARAŠ ANŠE.KUR.RA.MEŠ `המחנה והסוסים`; *dannatta* … EGIR-*pa ašešanu-* `השוממות … יישב בחזרה`; ŠEŠ-YA *nakkiyanni ḫandaš* `למען כובדו של אחי` (= HP 1:64); *kururiyaḫḫ-* `נעשה אויב`; *katterraḫḫ-* / *šarāzziyaḫḫ-* `עשה תחתון ל־` / `עשה עליון על`; *šulliya-* `פתח עמי במחלוקת`; IŠTU NÍ.TE-YA `בעצמי`;
 EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד`.
-**Words:** *ḫuwappa-* `אכזר`; *lulu* `סעד`; *lamniya-* `ייעד`; *palaḫša-* `כסות`; *kattan arḫa zinna-* (persons) `כילה עד תום`; *arḫa tarna-*, EGIR-*an tarna-* `הרפה מ־`; *arḫa dāliya-* `הניח ל־`; *daḫušiya-* `הבליג`; *ešertu* `פילגש`; *karp-* `הרים`; *penna-* `נסע` / `הסיע`; *parš-* `ברח`, *piddai-* `נס`, *išparz-* `נמלט`; *uppeššar* `תשורה`; *ilan-* `מדרגה`;
+**Words:** *ḫuwappa-* `אכזר`; *lulu* `סעד`; *lamniya-* `ייעד`; *palaḫša-* `כסות`; *kattan arḫa zinna-* (persons) `כילה עד תום`; *arḫa tarna-*, EGIR-*an tarna-* `הרפה מ־`; *arḫa dāliya-* `הניח ל־`; *daḫušiya-* `הבליג`; *ešertu* `פילגש`; *karp-* `הרים`; *penna-* `נסע` / `הסיע`; *parš-*, *piddai-* `ברח` (AH 129 had `נס` until 2026-12-28), *išparz-* `נמלט`; *uppeššar* `תשורה`; *ilan-* `מדרגה`;
 {LÚ}ṬEMU `שליח`; ḪALṢU `מחוז`; *arkammanalli-* `מעלה־מס`; ŠU.AN `*ציון ניצחון*`; *kattan dai-* (a town) `*חנה*`; *wit* before a clause `קרה ש־`.
 
 **Superseded by reviewer 4 (2026-12-23):** *kēzza=ma* of a reason `ומשום זאת`, *apēzza* `משום כך`; *parā pai-* / *parā* ADDIN `מסר`; -*pat* "the same" `באותם`; -*ma* is `ואילו` only at a real turn, else `ו־`; verdicts with `בדין` last (`עשה אותי עליון על X בדין`); PĀNĪ of a time `בימי`; *man … man* unreal `(הוא) עמד ל…`.
@@ -373,7 +373,7 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `daraḫna` | `דַּרַחְנָה` |  | AH |
 | `ḫattena` | `חַתֶּנָה` |  | AH |
 | `tumanna` | `תּוּמַנָּה` |  | AH |
-| `gaššiya` | `גַּשִּׁיָּה` |  | AH |
+| `gaššiya` | `קַשִׁיָּה` |  | AH; the land of DS 8.4 and BG 39.5 (2026-12-28) |
 | `\{uru\}šappa(?!r)` | `שַׁפָּה` | ★ | AH ("lip") |
 | `pentipšarri` | `פֶּנְטִיפְּשַׁרִּי` |  | AH |
 | `delmuna` | `דֶּלְמוּנָה` |  | AH |
@@ -422,7 +422,7 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `\{uru\}šam+aḫa` | `שַׁמָּחָה` | ★ | TY ("glad") |
 | `ziulila` | `זִיאוּלִילָה` |  | TY |
 | `\{uru\}arauwan+a` | `אַרַאוּוַנָּה` |  | TY |
-| `\{uru\}kiš+ia` | `כִּישִּׁיָּה` |  | TY |
+| `\{uru\}kiš+ia` | `כִּישִּׁיָּה` |  | TY 27.2; perhaps the same land as Kaššiya, no source on disk says so |
 | `\{uru\}ziḫar+ia` | `זִיחַרִיָּה` |  | TY |
 | `tarikarimu` | `תַּרִיכַּרִימוּ` |  | TY, a mountain |
 | `\{m\}piḫ+unia` | `פִּיחּוּנִיָּה` |  | TY |
@@ -457,7 +457,7 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `\{uru\}maš+a` | `מַשָׁה` | ★ | DS (Maša; "Moses") |
 | `\{uru\}kam+al+` | `קַמַּלָּה` |  | DS |
 | `\{[ií]d\}s[ií]g` | `חוּלַנָּה` |  | DS, the river ("wool") |
-| `\{uru\}kaš+ia` | `קַשִׁיָּה` |  | DS, as BG 39.5 (AH writes Gaššiya: `גַּשִּׁיָּה`) |
+| `\{uru\}kaš+ia` | `קַשִׁיָּה` |  | DS, as BG 39.5; AH writes Gaššiya, one Hebrew (both beside the river Ḫulana) |
 | `katḫaria` | `קַתְחַרִיָּה` |  | DS |
 | `\{uru\}gaz+apa` | `גַּזַּפָּה` |  | DS |
 | `\{m\}lan+i` | `לַנִּי` | ★ | DS |
@@ -655,6 +655,13 @@ MU-*anni=ma* `ובשנה (שלאחריה)`; É LUGAL `בית המלך`; *parā n
 **Kings:** the opening `[כֹּה] (אומר) שִׁמְשִׁי, …`; *kuitman nāwi* `בעוד טרם`; DUMU-*la-* `ילד`; *tepnu-* `השפיל`; TI-*nu-* `יְחַיֶּה`; *ašandul-* `חיל־מצב`; *šakuwantariya-* `בטל`; EGIR-*an tiya-* + dat. of a rite `פנה לטפל ב־`, of a person `התייצב מאחורי`; *kattan tiya-* `התייצב לצד`; {LÚ}ṬĒMU `שליח`; *uiya-* `שיגר`; *ḫatrai-* `כתב`;
 *uppa-* `העביר`; *iwar* `כדרך`; EZEN₄ MU-TI `חג השנה`. Kaška is a feminine singular (`קַשְׁקָה … נעשתה לי אויבת`).
 *namma* + UL `לא … עוד` / `ושוב … לא`; *namma* opening the main clause after *māḫḫan* `אז`, else `ועוד`; *āppan ēp-* `נצמד (ממש) לעקבות־`; participle + *ḫark-* = the Hebrew past, no continuous form (Reviewer 1, 2026-12-28); EN{MEŠ} KÙ.BABBAR-*aš* `וַאֲדוֹנֵי חַתּוּשָׁה`, vocalized; *nāwi* `טרם`; *daliya-* `הותיר`; *ḫūdāk* `מיד`, `פתאום` where a thing breaks in (TY 30.2).
-After Reviewers 2–3 (2026-12-28): IKŠUD (*wemiya-*) `מצא`; *pē ḫark-* `הוליך עמו`; *naḫšariya-* `נתקף יראה`; *ištarni-šummi* `בינינו`; *namma* at a clause's end `שוב`; *kuit … kuit=ma* `חלק … וחלק`; *kuieš … kuieš=ma* `יש אשר … ויש אשר`; *man* + a deed not done `עמד ל־`; ŠUTI `*גדודים*`; {MUNUS}AMA.DINGIR-LIM(-*UTTU*) `(כהונת) אֵם־הָאֵל`; *išḫanattalla-*, *išḫanallešš-* `*אשת־דם*` (HP 2:33 `קרוב־הדם`: a split); *išiyaḫḫ-* `הלשין`, `גילה`; *annala-* `ישן`; *pūḫugari-* transcribed; *tapūša pait* `הלך לצד`; LÚ-*natar* as a title `הַגַּבְרוּת`; *dammešḫa-* `עושק`; *uktūri* `תמיד`.
+After Reviewers 2–3 (2026-12-28): IKŠUD (*wemiya-*) `מצא`; *pē ḫark-* `הוליך עמו`; *naḫšariya-* `נתקף יראה`; *ištarni-šummi* `בינינו`; *namma* at a clause's end `שוב`; *kuit … kuit=ma* `חלק … וחלק`; *kuieš … kuieš=ma* `יש אשר … ויש אשר`; *man* + a deed not done `עמד ל־`; ŠUTI `*גדודים*`; {MUNUS}AMA.DINGIR-LIM(-*UTTU*) `(כהונת) אֵם־הָאֵל`; *išḫanattalla-*, *išḫanallešš-* `*אשת־דם*` (HP 2:33 `*קרוב־הדם*`, after HPM: a split kept); *išiyaḫḫ-* `הלשין`, `גילה`; *annala-* `ישן`; *pūḫugari-* transcribed; *tapūša pait* `הלך לצד`; LÚ-*natar* as a title `הַגַּבְרוּת`; *dammešḫa-* `עושק`; *uktūri* `תמיד`.
 ***kalmišana-*** (GIŠ): `*אוּד*`; in the myths the hearth logs `הגזרים` (AZ 46, 69; MU 242); "bolt", "meteorite" stand in a note only.
 *kuwapi* + *man* `אי־פעם` (never `אי־שם`, "somewhere").
+
+## G8. 2026-12-28 harmonization (after Round 16)
+2026-12-28 harmonization (after Round 16): by batch agent H (`../reports/round-16/harmonization-batch-H.md`). Changed lines:
+- *piddai-* "flee" `ברח` (was `נס`): AH 129. Kaššiya / Gaššiya `קַשִׁיָּה` (was `גַּשִּׁיָּה`): AH 150.
+- *išḫanattalla-* `*אשת־דם*` in TW 11.12; HP 2:33 stays `*קרוב־הדם*` (HPM), starred: broken on both sides. NA.GAD `נוקד`: HLPT col1 now as DS 20.2.
+- Kept by sense: *luli-* `אגם` of a lake in a land (DS 3.14, UL 1:16, 1:18), `בריכה` of a pond or basin (the Laws, IN, BG, TM); *išiyaḫḫ-* `הלשין` on a person, `גילה` of a sign; *annala-* `ישן` of a thing from the past (SP 68, 70, QV, UL), `קודם` of what was before (MK 58, PD 1:6, 1:55);
+  *nanna-* of an ox led to a god `מוליך` (SP 75), of a king driving `נסע` (DS 3.25), of evil `הרחיק`; *penna-* of animals and chariots `נהג`; AN.ZA.GÀR `מגדל`; *piddai-* of a god leaving impurity `נמלט` (AI2 18), of a run `רץ` (UL, PG 30.5).

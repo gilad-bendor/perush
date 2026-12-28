@@ -27,7 +27,7 @@
 ### 4
 `namma {d}U-aš ḫatuga tetḫiškit`
 > ועוד, אֵל הַסְּעָרָה היה רועם נוראות.
-- **פירוק:** `namma` – namma "then, moreover; again" ("ועוד"); `{d}U-aš` – U-aš (name) ("אל הסערה"); `ḫatuga` – ḫatuga- "terrible", adv. ("נוראות"); `tetḫiškit` – tetḫiške-, iterative of tetḫai- "thunder" ("רועם").
+- **פירוק:** `namma` – namma "then, moreover; again" ("ועוד"); `{d}U-aš` – {D}U, the Storm-god ("אל הסערה"); `ḫatuga` – ḫatuga- "terrible", adv. ("נוראות"); `tetḫiškit` – tetḫiške-, iterative of tetḫai- "thunder" ("רועם").
 
 ### 5
 `nu nāḫun`
@@ -44,7 +44,7 @@
 > ומעט־מה עלה אליי הדיבור.
 - **פירוק:** `memiyaš` – memiya- "word, speech, matter" ("והדיבור"); `tepu` – tepu- "little" ("ומעט"); `kuitki` – kuiški "anything, something" ("מה"); `šarā` – šarā "up" (preverb); `iyattat` – iya- "go", pret. 3sg mid., with šarā ("עלה").
 - **הקבלה:** [equivalent] `נָתַתִּי פָנַי אַרְצָה וְנֶאֱלָמְתִּי` (דניאל י:טו); `כְבַד פֶּה וּכְבַד לָשׁוֹן אָנֹכִי` (שמות ד:י) – אדם שדיבורו נלקח או כבד לפני האל. [equivalent] `דַּבֵּר אַתָּה עִמָּנוּ וְנִשְׁמָעָה` (שמות כ:טו) – הקולות והפחד: העם מבקש לא לשמוע עוד; אצל המלך החתי הדיבור שלו עצמו מתמעט.
-- **הערת שוליים:** כל מה שהמלך מספר על מה שאירע לו נאמר במשפטים אלה: הדיבור "התמעט", ואחר כך הפה "הלך לצד" (12). מן המחקר המודרני: יש שראו כאן שבץ מוחי.
+- **הערת שוליים:** כל מה שהמלך מספר על מה שאירע לו נאמר במשפטים אלה: הדיבור "התמעט", ואחר כך הפה "הלך לצד" (12). במחקר המודרני קראו לזה "אפזיה", אובדן דיבור, ויש החולקים על כך.
 
 ### 8
 `nu=kan aši memian arḫa=pat paškuwanun`
@@ -93,7 +93,7 @@
 `nu=šši GU4 pūḫugariš piyauanzi IZI-it waḫnumanzi MUŠEN{ḪI.A} waḫnummanzi SIxSÁ-at`
 > ונקבע באות לתת לו שׁוֹר־פּוּחוּגַרִי, להניף באש, להניף ציפורים.
 - **פירוק:** `GU4` – GU₄ "ox; cattle" ("שור־פוחוגרי"); `pūḫugariš` – pūḫugari- (a Hurrian ritual term), of an ox ("פוחוגרי"); `piyauanzi` – pai- "give", inf. ("לתת"); `IZI-it` – IZI, paḫḫur "fire", instr. ("באש"); `waḫnumanzi` – waḫnu- "turn, wave", inf. ("להניף"); `MUŠEN{ḪI.A}` – MUŠEN "bird" ("ציפורים"); `waḫnummanzi` – waḫnu- "turn, wave", inf. ("להניף"); `SIxSÁ-at` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3sg ("ונקבע").
-- **הערת שוליים:** פּוּחוּגַרִי: שמו של השור בטקס, מלה זרה (חורית). המלך שם עליו את ידו, והוא נשלח אל בית הָאֵל; המילונים מפרשים "תחליף".
+- **הערת שוליים:** פּוּחוּגַרִי: שמו של השור בטקס, מלה זרה (חורית). המלך שם עליו את ידו, והוא נשלח אל בית הָאֵל; המהדורה מתרגמת "שור תחליף".
 - **תרגומים:** HPM: "mit Feuer zu umschwenken und mit Vögeln zu umschwenken"; בחתית האש היא הכלי (`IZI-it`), ול"ציפורים" אין סיומת כזאת.
 
 ### 17
@@ -225,7 +225,7 @@
 - **פירוק:** `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `enummaši-ia` – enumašši- (Hurrian) ("לאנומשי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ari-ia` – ari- (Hurrian) ("לארי"); `itarki-ia` – itarki- (Hurrian) ("ולאיתרקי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ari-ia` – ari- (Hurrian) ("לארי"); `mutri-ia` – mutri- (Hurrian) ("ולמוטרי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ini-ia` – ini- (Hurrian) ("לאיני"); `iriri-ia` – iriri- (Hurrian) ("ולאירירי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ilmi-ia` – ilmi- (Hurrian) ("לאילמי"); `parmi-ia` – parmi- (Hurrian) ("ולפרמי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `irilteḫi-ia` – irilteḫi- (Hurrian) ("לאירילתחי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ulaḫulzi-ia` – ulaḫulzi- (Hurrian) ("לאולחולזי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `duwauanteḫi-ia` – duwauanteḫi- (Hurrian) ("לדוואואנתחי"); `1` – 1 "one" ("אחד"); `SÍLA` – SILA₄ "lamb" ("טלה"); `taḫaši-ia` – taḫaši- (Hurrian) ("לתחשי"); `duruši-ia` – duruši- (Hurrian) ("ולדורושי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `kibišši-ia` – kibišši- (Hurrian) ("לקיבישי"); `punuḫunši-ia` – punuḫunši- (Hurrian) ("ולפונוחונשי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `tamerši-ia` – tamerši- (Hurrian) ("לתמרשי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `tati-ia` – tati- (Hurrian) ("לתתי"); `duwarni-ia` – duwarni- (Hurrian) ("ולדוורני"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `šerdiḫi-ia` – šerdiḫi- (Hurrian) ("לשרדיחי"); `šerapiḫi-ia` – šerapiḫi- (Hurrian) ("ולשרפיחי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `anišḫi-ia` – anišḫi- (Hurrian) ("לאנישחי"); `pendiḫi-ia` – pendiḫi- (Hurrian) ("ולפנדיחי"); `1` – 1 "one" ("אחד"); `SÍLA` – SILA₄ "lamb" ("טלה"); `zuzumaki-ia` – zuzumaki- (Hurrian) ("לזוזומקי").
 - **תרגומים:** המהדורה מציעה פירוש לכמה מהן: *enumaši* "הרגעה?", *taḫaši* ו־*duruši* "גבריות", *kibišši* "ישיבה על כיסא המלוכה", *punuḫunši* "גבורה", *tati* "אהבה", *pendiḫi* "ישר".
 - **הערות:** הרשימה מונה ציפורים וטלאים, אחד לכל עניין או לזוג עניינים.
-- **הערת שוליים:** רשימה של מלים חוריות: כל אחת היא מטרתו או עניינו של קורבן אחד. פירושן של רובן אינו ידוע, ולכן הן כתובות כמות שהן.
+- **הערת שוליים:** רשימה של מלים חוריות, אחת או שתיים לכל קורבן: כנראה מטרתו או עניינו. פירושן של רובן אינו ידוע, ולכן הן כתובות כמות שהן.
 
 ### 41
 `IŠTU [ … -i]t? warnumanzi kiššan SIxSÁ-andat`
@@ -343,7 +343,7 @@
 ### 62
 `{d}U-aš kuedani U4-ti ḫatuga tetḫiškit`
 > ביום אשר אֵל הַסְּעָרָה היה רועם נוראות,
-- **פירוק:** `{d}U-aš` – U-aš (name) ("אל הסערה"); `kuedani` – kui- "which", dat. ("אשר"); `U4-ti` – U₄ "day" ("ביום"); `ḫatuga` – ḫatuga- "terrible", adv. ("נוראות"); `tetḫiškit` – tetḫiške-, iterative of tetḫai- "thunder" ("רועם").
+- **פירוק:** `{d}U-aš` – {D}U, the Storm-god ("אל הסערה"); `kuedani` – kui- "which", dat. ("אשר"); `U4-ti` – U₄ "day" ("ביום"); `ḫatuga` – ḫatuga- "terrible", adv. ("נוראות"); `tetḫiškit` – tetḫiške-, iterative of tetḫai- "thunder" ("רועם").
 
 ### 63
 `ḫaršiḫarši=ia udaš`

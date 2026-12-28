@@ -89,7 +89,7 @@ None.
 | *piddai-* "flee" | `ברח` (DS 3.33, 25.17, 25.21) | `נס` (AH 129, KU 17, 30) | `ברח`, or `נָס` vocalized where it stays |
 | Kaššiya | `קַשִׁיָּה` (DS 8.4, BG 39.5) | `גַּשִּׁיָּה` (AH) | one form; and is `כִּישִּׁיָּה` (TY 27.2) the same land? |
 | *annala-*, *nanna-* of an animal | `ישן`; `נהג` | `הרחיק` for *nanna-* (2026-12-22) | by sense |
-| NA.GAD | `נוקד` (DS 20.2) | `רועים` (the Temple Instructions) | `נוקד` |
+| NA.GAD | `נוקד` (DS 20.2) | `רועים` (the Laws' colophon, HLPT; corrected by batch H) | `נוקד` |
 | *luli-* | `אגם` (DS 3.14) | `בריכה` (the Laws) | by sense |
 | *išiyaḫḫ-* | `הלשין` / `גילה` | – | by sense |
 | AN.ZA.GÀR | `מגדל` | `מגדל` (gated in the myths) | keep |
