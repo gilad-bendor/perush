@@ -31135,6 +31135,45 @@
      "a0bcd217eed5d7c035966ea1151bad7fb2b785cb54cf4251b90789b7b9b53194"
     ]
    }
+  },
+  {
+   "id": "LiBER/units-local.tsv",
+   "kind": "manual",
+   "tier": "work",
+   "source": "https://liber.cnr.it",
+   "note": "run: python3 -I -B לוחות-הארמונות-המיקניים/make_base.py fetch && python3 -I -B לוחות-הארמונות-המיקניים/make_base.py (54 named Linear B tablets, one at a time; local only; Round 16 run 1)",
+   "files": {
+    "LiBER/units-local.tsv": [
+     12093,
+     "7201516704761cd796130dc877d611fb6ecd839cac2ef3429d9d3a3eded9eec7"
+    ]
+   }
+  },
+  {
+   "id": "Palaima-2004--Linear-B-sources/palaima-sources.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://sites.utexas.edu/scripts/files/2020/06/2004-TGP-LinearBSources.pdf",
+   "note": "© Hackett, author's site; Linear B texts in English (Round 16 run 1)",
+   "files": {
+    "Palaima-2004--Linear-B-sources/palaima-sources.pdf": [
+     564838,
+     "62617a8ba607d3063f691685b47e102801f65a6adf37a1487f370ca4e23277d7"
+    ]
+   }
+  },
+  {
+   "id": "Palaima-2004--Linear-B-sources/palaima-feasting.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://sites.utexas.edu/scripts/files/2020/06/2004-TGP-SacrificialFeastingInTheLinearBDocuments.pdf",
+   "note": "© ASCSA, author's site; the feasting tablets in English (Round 16 run 1)",
+   "files": {
+    "Palaima-2004--Linear-B-sources/palaima-feasting.pdf": [
+     716403,
+     "ab233f57bb120c76f91e51bd82c1363b768670856abda830671d3f0c91e68dda"
+    ]
+   }
   }
  ]
 }

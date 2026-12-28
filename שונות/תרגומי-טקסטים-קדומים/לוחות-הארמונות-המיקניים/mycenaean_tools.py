@@ -19,6 +19,7 @@ import functools
 import os
 import re
 import sys
+import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
@@ -30,7 +31,7 @@ LOCAL = os.path.join(ROOT, "sources", "LiBER", "units-local.tsv")
 P1, P2, P3 = "1-פילוס--האלים-והארמון", "2-פילוס--שמן-הבושם", "3-כרתים-ומיקנה"
 TEXTS = {
     "TN": (P1, "כלי הזהב (Tn 316)", "", ""),
-    "UN": (P1, "מנחות ומשתאות (Un)", "", ""),
+    "UN": (P1, "מתנים, חלוקות ומשתאות (Un, Fn)", "", ""),
     "EP": (P1, "הכוהנת והקהל (Ep 704, Eb 297)", "", ""),
     "ES": (P1, "המתן השנתי לפוסידון (Es)", "", ""),
     "SV": (P1, "אנשי הגבירה ורכוש המקדשים", "", ""),
@@ -44,14 +45,18 @@ LOGO = r"[⟦⟧\[\]]*(?:\*\d+(?:\^VAS)?|[A-Z][A-Z₂±]*(?:\^[A-Zmfx]+)?)(?:\+[
 def parse_words(text):
     """Words with their lexicon entry. `lost`: a word wholly inside [ ]; a break in the clay is a pseudo-word `…` (the Hebrew shows […])."""
     out, inside = [], False
-    for t in text.split():
-        bare = re.sub(r"[\[\]⟦⟧'⸤⸥‹›]", "", t)
+    for t in unicodedata.normalize("NFD", text).replace("\u0323", "").split():
+        bare = re.sub(r"\^[a-z]$|[\[\]⟦⟧'⸤⸥‹›]", "", t)
+        if bare in ("qs", "vest."):  # "a number is lost", "traces"
+            continue
         opened, closed = "[" in t, "]" in t
         whole = bool(bare) and (inside or t.startswith("[")) and (closed or "[" in t) and re.fullmatch(r"\[?[^\[\]]+\]?", t) is not None
         inside = t.rfind("[") > t.rfind("]") if (opened or closed) else inside
-        if bare and re.search(r"[a-z]", bare):
+        if bare.startswith("-") or bare.endswith("-") or "•" in bare:
+            out.append({"form": bare, "lost": False, "unsure": False, "lemma": "…", "gloss": "broken", "postag": "", "parse": "broken"})
+        elif bare and re.search(r"[a-z]", bare):
             c = L.lexicon().get(bare, [("?", "?", "?")])[0]
-            out.append({"form": bare, "lost": whole and closed, "unsure": "̣" in t, "lemma": c[0], "gloss": c[1], "postag": c[2], "parse": f"'{c[1]}' {c[2]}"})
+            out.append({"form": bare, "lost": whole and closed, "unsure": False, "lemma": c[0], "gloss": c[1], "postag": c[2], "parse": f"'{c[1]}' {c[2]}"})
         elif bare and bare not in ",/":
             out.append({"form": bare, "lost": False, "unsure": False, "lemma": bare, "gloss": "sign or number", "postag": "", "parse": ""})
     return out
@@ -77,7 +82,8 @@ def flat(s):
     if not L._FLAT:
         for k in base():
             for r in base()[k]:
-                L._FLAT[r["text"]] = L.fold(re.sub(r"[\[\]⟦⟧'⸤⸥,/]|̣", " ", r["src"]))
+                bare = unicodedata.normalize("NFD", r["src"]).replace("\u0323", "")  # without the dots of doubtful signs
+                L._FLAT[r["text"]] = L.fold(re.sub(r"[\[\]⟦⟧'⸤⸥,/]", " ", bare).replace("- ", "-"))
     return L._FLAT[s] if s in L._FLAT else L.fold(s)
 
 
@@ -95,7 +101,13 @@ def check_line(key, lab, heb, body, out, first_seen=None):
     if not r or not r["src"]:
         return bad
     plain = H.strip_marks(heb)
-    if broken(r["src"]) != ("…" in heb) and "[היתר סוגריים" not in body:
+    if r["local"]:  # LiBER's text: never more than one word at a time in a committed file
+        ws = [w["form"] for w in r["words"]]
+        for a, b in zip(ws, ws[1:]):
+            if re.search(r"[a-z]", a + b) and re.search(re.escape(a) + r"[ ,/]+" + re.escape(b) + r"(?![\w-])", body):
+                out.append(f"LEAK {key} {lab}: two words of LiBER's text in a row: {a} {b}")
+                bad += 1
+    if (broken(r["src"]) and "…" not in heb and "[" not in heb or "…" in heb.replace("…?", "") and not re.search(r"[\[\]⟦]", r["src"])) and "[היתר סוגריים" not in body:
         out.append(f"BRACKETS {key} {lab}: base and Hebrew differ in a break\n    {heb}\n    src: {r['src']}")
         bad += 1
     if re.search(r"[א-ת]\[|\][א-ת]", re.sub(rf"[{H.NIQ}]", "", heb)):
@@ -107,7 +119,12 @@ def check_line(key, lab, heb, body, out, first_seen=None):
     if want != have and "[היתר מספר" not in body:
         out.append(f"NUMBERS {key} {lab}: {want} in the text, {have} in the Hebrew\n    {heb}\n    src: {r['src']}")
         bad += 1
-    for w in r["words"]:
+    for c in H._table("4.1"):  # the signs of goods
+        if c[0].startswith("`") and re.search(r"(?<![A-Z+*])(?:" + L.bt(c[0]) + r")(?![A-Z])", re.sub(r"⟦.*?⟧|̣", "", r["src"])) and not re.search(L.bt(c[1]), plain):
+            out.append(f"SIGN {key} {lab}: {c[0]} without {c[1]}\n    {heb}\n    src: {r['src']}")
+            bad += 1
+    erased = " ".join(re.findall(r"⟦(.*?)⟧", r["src"].replace("̣", "")))
+    for w in (w for w in r["words"] if w["form"] not in erased):
         rx = L.hebrew().get(w["lemma"], ("", ""))[1]
         if rx and not re.search(rx, plain) and f"[סטייה: {w['lemma']}" not in body:
             out.append(f"STEM {key} {lab}: {w['form']} ({w['lemma']}): none of {rx}\n    {heb}")
@@ -136,6 +153,20 @@ def piruk(r):
     return "- **פירוק:** " + "; ".join(seg) + "."
 
 
+_build = L.build
+
+
+def build(keys=None):
+    """L.build, then this tool's name in the head of the generated files."""
+    ok = _build(keys)
+    for p in {t[0] for t in TEXTS.values()}:
+        f = os.path.join(HERE, p, "translation.rtl.md")
+        if os.path.exists(f):
+            s = open(f, encoding="utf-8").read()
+            open(f, "w", encoding="utf-8").write(s.replace("../persian_tools.py", "../mycenaean_tools.py"))
+    return ok
+
+
 def rank3(tablet):
     keys = [k for k in H.present_keys() if any(x.split(".")[0] == tablet for x in (H.read_annotated(k) or ({}, []))[1])]
     if not keys:
@@ -156,6 +187,11 @@ def missing():
 
 def selftest():
     ok = H.cmd_selftest()
+    msgs = []
+    check_line("EP", "Ep704.2", "", " ".join(w["form"] for w in H.row("EP", "Ep704.2")["words"][1:3]), msgs)
+    if os.path.exists(LOCAL) and not any(m.startswith("LEAK") for m in msgs):
+        print("SELFTEST FAIL: the LEAK check does not fire")
+        ok = False
     for lem in {x[0] for v in L.lexicon().values() for x in v}:
         if lem not in L.hebrew() and lem not in L.raw_names():
             print(f"SELFTEST FAIL: no Hebrew for the lemma {lem}")
@@ -169,13 +205,17 @@ def selftest():
     return ok
 
 
-for name in ("HERE", "TEXTS", "LOCAL", "parse_words", "base", "flat", "check_line", "piruk", "selftest"):
+for name in ("HERE", "TEXTS", "LOCAL", "parse_words", "base", "flat", "check_line", "piruk", "selftest", "build"):
     setattr(L, name, globals()[name])
+L.HEB.insert(0, ("dat", "ל־"))
 L.ALT = {"פילוס": ["פילי"]}
-for fn in (L.lexicon, L.hebrew, L.raw_names, L.names, L.formulas):
+for fn in (H._table, L.lexicon,  # H._table holds the Persian corpus's gates until it is cleared
+            L.hebrew, L.raw_names, L.names, L.formulas):
     fn.cache_clear()
 H.HERE, H.UNITS = HERE, {k: (t[0], t[1], None, None) for k, t in TEXTS.items()}
 H.flat, H.check_line = flat, check_line
+_names = L.names
+L.names = H.names = functools.lru_cache(None)(lambda key=None: [n[:4] + ("□" in n[1],) for n in _names(key)])  # no vowel check on a name with an unread sign
 H.GENERATED = H.GENERATED.replace("persian_tools", "mycenaean_tools")
 L.load_gates()
 
