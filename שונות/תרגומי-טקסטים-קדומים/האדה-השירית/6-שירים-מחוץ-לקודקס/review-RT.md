@@ -1,6 +1,6 @@
 # Review – RT (reviewer 5, Round 15 run 7)
 
-**Pass 0 blind:** yes, all 192 entries (`RT--blind.txt`), with the meaning of every speaking name written before I saw the Hebrew names.
+**Pass 0 blind:** yes, all 192 entries (`RT--blind.txt`), with the meaning of every speaking name written before I saw the Hebrew names. FJ's commentary was read before the parse, so it is not independent of him.
 **`>` lines changed:** see the tally. Bellows read only after the comparison: he takes 26.5 *hnigin* as "stood wide"; Finnur Jónsson (FJ), and we, "closed".
 
 Tally: {'3': 14, '2': 3, '1': 6} distinct 23 (a line may count in two passes; 1 fidelity, 2 consistency, 3 the Hebrew).

@@ -1,6 +1,6 @@
 # Review – GS (reviewer 5, Round 15 run 7)
 
-**Pass 0 blind:** yes, all 105 entries (`GS--blind.txt`), before any Hebrew. There is no translation on disk: the blind parse, Cleasby–Vigfusson and Finnur Jónsson (FJ) are the only control.
+**Pass 0 blind:** yes, all 105 entries (`GS--blind.txt`), before any Hebrew. There is no translation on disk: the blind parse, Cleasby–Vigfusson and Finnur Jónsson (FJ) are the only control. FJ's commentary was read before the parse, so it is not independent of him.
 **`>` lines changed:** 21; per pass (a line may count twice): fidelity 12, consistency 2, the Hebrew 9.
 
 ## Notable changes
