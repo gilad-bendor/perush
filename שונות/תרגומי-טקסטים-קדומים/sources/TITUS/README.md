@@ -27,3 +27,8 @@
   small type = what Geldner abbreviates, written out; Y 9 carries a Pahlavi and a Sanskrit version (span classes `cept…`,
   `iip…`, `iit…`; Avestan is `iija…` / `iiaa…`, rubrics `iipzc12`). The control of `../Avesta-org/yasna.tsv`. Local only.
 - **2026-12-23 (Round 10.2):** `avest/avest096.htm` – Vidēvdād 2 (chapter + 94), the control of our Vd 2. Local only.
+- **2026-12-28 (Round 16 run 3):** `apers/apers001.htm` … `apers124.htm` – the Old Persian corpus (sign transliteration,
+  normalization, cuneiform), main host: https://titus.uni-frankfurt.de/texte/etcs/iran/airan/apers/apers<NNN>.htm. Local only.
+  `apers/units-local.tsv` and `apers/control.tsv` are made from it by `../../כתבי-המלכים-הפרסיים/titus_units.py`: the words of
+  the units that no public-domain edition has whole, and the control of the rest. **None of this text may go into a
+  committed file** (a word or two in a note may).

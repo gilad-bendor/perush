@@ -20,3 +20,10 @@
   `Reichelt-1911--Avesta-Reader_djvu.txt` (H. Reichelt, *Avesta Reader*, 1911; archive.org `39002003156933.med.yale.edu`;
   notes and an English glossary to selected texts, Y 9, 11, 12, 19, 55, 62 among them): public domain, OCR; rank 5 and 2 for
   the Young Avestan Yasna (`avesta_tools.py pd`, `rd`).
+
+- **Old Persian (Round 16 run 3, 2026-12-28), OCR texts:** Tolman 1908, *Ancient Persian Lexicon and Texts* (`cu31924026893150`): the base of
+  `../../כתבי-המלכים-הפרסיים/`, read from the page images `https://archive.org/download/cu31924026893150/page/n<NN>_w1100.jpg` (Persian text on n21,
+  n23 … n73, English on the facing pages); the OCR loses many closing brackets and diacritics. King and Thompson 1907, *The Sculptures and
+  Inscription of Darius the Great on the Rock of Behistûn* (`sculpturesinscri00brituoft`; also the Elamite and Babylonian versions).
+  Weissbach 1911, *Die Keilinschriften der Achämeniden* (`diekeilinschrift00weis`). Not kept: Unvala 1929 (`india.history.resource.111051`),
+  the first broken pieces of DSf.
