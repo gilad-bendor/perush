@@ -163,3 +163,4 @@ The older corpus's `NEVER`, and: the Song of Songs' `דוד`, `רעיה`, `שו�
 
 ## 8. Changes after the run
 2026-12-28 harmonization (after Round 15): batch C. **The readings from memory now have a source:** the names of TW 217–234 (該 `גָאי`, 恆 `הֶנְג`, 季 `גִ׳י`, 昏微 `הוּן־וֵיי`, and 有扈, 有狄 for Youyi) are Wang Guowei's (1917); TW 55, 125 are known at second hand and keep their asterisks; TW 134, 151 and LS 138 name Jiang Ji (1727). `>` lines changed: TW 125 (歸 `מסרו`), 222 (懷 `משך אליו את הלב`, nobody named), 233 (`אבותיו`), 373 (`שֵׁם`, vocalized: a new trap); DZ 39 (`ממלא את קצה הצפון`). Splits: 醴 / 厲 `לִיי`, 益 `בּוֹ־יִי`, 魄 `נשמה`, 反 by sense: all kept.
+2026-12-28 harmonization (after Round 15): batch C2. 功 stays `מפעל` (TW 15, 51, 58, 113), though the Zhuangzi, the Zhouyi and the bronzes have `הישג`: here it is a work undertaken, the building of the sky and the taming of the flood, and Gun's (51, 58) failed. No line changed.

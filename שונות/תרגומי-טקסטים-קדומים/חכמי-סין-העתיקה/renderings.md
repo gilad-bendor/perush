@@ -47,7 +47,7 @@ The tables marked `[checked]` are read by `masters_tools.py verify`: the Chinese
 | 忘, 坐忘 | `לשכוח`; `לשבת ולשכוח` | |
 | 死生 | `מוות וחיים` | the Chinese order; Deut 30:19 has life first |
 | 名 / 實 | `שֵׁם` / `הממש` (with the article after a verb: a bare `ממש` is "really") | |
-| 功 | `הישג` | the Zhouyi has `מפעל`; here the last reader heard a factory ("he had no factory", 5.206): a split for the lead |
+| 功 | `הישג`; 4.476 `מטלה` (a task of forced labour: C) | as the Zhouyi and the bronzes since the harmonization after Round 15; the Tianwen keeps `מפעל` (a work undertaken: its own renderings, §8). Never `מפעל` here: heard as a factory ("he had no factory", 5.206) |
 | 君子, 小人 | `האציל`, `האיש הקטן` | as the bronzes |
 | 寓 | `להתאכסן` | 2.212, 2.276, 2.528, 4.170, 5.61. Not `לשכן` (heard as the Tabernacle) |
 | 達 | the root חדר | to get through to; "arrive" is 至's. 窮達 `כישלון והצלחה` |
@@ -139,3 +139,6 @@ The tables marked `[checked]` are read by `masters_tools.py verify`: the Chinese
 
 ## 4. Reserved
 The older corpora's `NEVER`; the modern lexicon of "Taoism" (`זן`, `טאו`, `זרימה`, `אנרגיה`, `הרמוניה`, `מודעות`, `הטבע`, `האני`, `איזון`); Ecclesiastes' `הבל`, `רעות רוח`, `יתרון`, `תחת השמש`; Job's `תכלית`; `תוהו`. The later chapters (the dead wife, the happy fishes, the skull) are not in this text and stand in no note as if they were.
+
+## 5. Changes after the run
+2026-12-28 harmonization (after Round 15): batch C2. **A new sense:** ZZ4 278 (實喪易以危: when the real is lost, danger comes easily, as Guo Xiang, Cheng and Lin read it; it had said that the lost real is easily endangered). **Small words, misheard words:** ZZ1 69 (`גם` out), 166 (`יהיו נגועים`), ZZ2 121 (`נעשה גמור בלב`), ZZ4 476 (功 `מטלה`), ZZ5 54 (`למזלו`), 131 (`עדיין כזה`), 239 (`ההבנה הגמורה`), ZZ7 53 (`הַסְכֵּם`, vocalized: bare, "an agreement"). Footnotes cut down to their sources: ZZ1 131, ZZ2 266, 297, ZZ4 1, ZZ6 181. 功 is `הישג` in the Zhouyi and the bronzes too; the Tianwen keeps `מפעל`. 氣, 靈, 遊, 正, 道, 德, 天 stay as they are.

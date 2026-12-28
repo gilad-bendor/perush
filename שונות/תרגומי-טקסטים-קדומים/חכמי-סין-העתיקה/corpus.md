@@ -29,7 +29,7 @@ A clause of the base's punctuation. A bare 曰 and words of one or two graphs jo
 First draft, 2026-12-28. The coordinator drafted all of it from the Chinese and the old commentaries, then held every line against Eno. Every line was then read by an independent reviewer, blind first (ZZ1–2: R1; ZZ3, 4, 7: R2; ZZ5–6: R3; `review-ZZ<n>.md` in the project), and last read as Hebrew alone (`review-last-reading.md`). Report: `../reports/round-15/run-3.md`.
 
 ## Decisions
-- **One Hebrew word for each key word** (`renderings.md` §2, argued there from all the places): 道 `הדרך`, 德 `מעלה`, 天 `השמים`, 知 the root ידע, 是 / 非 `"זה"` / `"לא זה"`, 化 the root הפך. The modern vocabulary of "Taoism" is reserved.
+- **One Hebrew word for each key word, as far as the lines allow** (情 is split; `renderings.md` §2, argued there from all the places): 道 `הדרך`, 德 `מעלה`, 天 `השמים`, 知 the root ידע, 是 / 非 `"זה"` / `"לא זה"`, 化 the root הפך. The modern vocabulary of "Taoism" is reserved.
 - **An argument that breaks off stays broken, a joke stays a joke**, and no commentator answers inside a line.
 - **Confucius here is a figure of the book.** No note takes what he says for a report of what he said.
 - **The later chapters** (the dead wife, the happy fishes, the skull) are not here, and no note speaks as if they were.

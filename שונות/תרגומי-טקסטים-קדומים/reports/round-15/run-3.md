@@ -51,14 +51,14 @@ With the lines: `חכמי-סין-העתיקה/parallels-index.md`.
 - **Nobody stands outside a dispute:** whoever is asked to decide already agrees with one side, with neither, or with both. The chapter argues it and then doubts its own words.
 - **What is right for whom?** Loach, monkey and man each have their own right place to sleep; the beauty before whom fish dive and deer run.
 - **Uselessness saves a life:** the oak that no carpenter wants explains itself in a dream, with contempt.
-- **Men punished by the loss of a foot are the teachers** of a whole chapter; one of them says that it is Confucius whom Heaven has punished.
+- **Men punished by the loss of a foot, and other maimed men, teach** in the fifth chapter; one of them says that it is Confucius whom Heaven has punished.
 - **Death is a change of shape, met with curiosity and jokes;** friends sing beside a corpse. Yet the love of one's parents "cannot be undone from the heart", and the chapter on death ends with a poor man who weeps or sings, and asks who brought him to this.
 - **Who dreams?** A man who was a butterfly, or a butterfly that is a man; and whoever says "you are dreaming" is dreaming too.
 
 **The Bible** (no contact; motifs only)
 - The openings of breath: in Genesis 2:7 they give life; here seven openings, bored out of kindness, kill Hundun.
 - The clay that speaks to its maker (Isa 45:9): there a charge, here a dying man's joke about himself.
-- Ecclesiastes: a time to come and a time to go; neither too good nor too bad; what the dead know. He states it; here the speaker says that he himself does not know.
+- Ecclesiastes: a time to come and a time to go; what the dead know. He states it; here the speaker says that he himself does not know.
 
 ## Decisions taken (minor; `renderings.md`)
 - 是 / 非 are `"זה"` / `"לא זה"`: the argument of chapter 2 stands on the one word, and `נכון` would lose it. A footnote at its first place tells the reader.
