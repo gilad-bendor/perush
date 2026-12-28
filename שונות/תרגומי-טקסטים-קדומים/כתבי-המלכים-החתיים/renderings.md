@@ -228,7 +228,7 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `ḫaštaiar` | `חַשְׁתַּיַּר` |  | HT 22 |
 | `\{m\}pap+a(?!ḫ)` | `פַּפָּה` | ★ | PC 2 |
 | `taruk+i` | `תַּרוּקָּה` |  | PC 2 |
-| `\{m\}nun+u` | `נוּנּוּ` |  | PC |
+| `\{m\}nun+u(?!-?t)` | `נוּנּוּ` |  | PC |
 | `\{uru\}ḫuntar` | `חוּנְטַרָה` |  | PC |
 | `šarmaš+u` | `שַׁרְמַשּׁוּ` |  | PC |
 | `\{m\}šanda` | `שַׁנְדָּה` |  | PC |
@@ -374,7 +374,7 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `ḫattena` | `חַתֶּנָה` |  | AH |
 | `tumanna` | `תּוּמַנָּה` |  | AH |
 | `gaššiya` | `גַּשִּׁיָּה` |  | AH |
-| `\{uru\}šappa` | `שַׁפָּה` | ★ | AH ("lip") |
+| `\{uru\}šappa(?!r)` | `שַׁפָּה` | ★ | AH ("lip") |
 | `pentipšarri` | `פֶּנְטִיפְּשַׁרִּי` |  | AH |
 | `delmuna` | `דֶּלְמוּנָה` |  | AH |
 | `alašiya` | `אֲלַשִׁיָּה` |  | AH (Cyprus) |
@@ -393,6 +393,124 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `karandun` | `קַרַנְדּוּנִיָּשׁ` |  | AH (Babylonia) |
 | `\{uru\}maraššantiya` | `מַרַשַׁנְתִּיָּה` |  | AH 271 |
 | `\{íd\}\??maraššan` | `מַרַשַׁנְתָּה` |  | AH |
+| `\{uru\}ḫali(?:a\|l+a)` | `חַלִילָה` |  | TY: Ḫalila (once written Ḫaliya) |
+| `\{uru\}dud+ušg` | `דוּדּוּשְׁכָּה` |  | TY |
+| `ḫumieš+en` | `חוּמֶשֶּׁנָה` |  | TY 9, the name's beginning lost |
+| `\{uru\}tipia` | `טִיפִּיָּה` |  | TY |
+| `katḫaid+uw` | `קַתְחַאִידּוּוָה` |  | TY |
+| `\{m\}nun+uta` | `נוּנּוּתָה` |  | TY |
+| `\{uru\}kam+am+a` | `קַמַּמָּה` |  | TY, DS |
+| `\{uru\}tik+uk+uw` | `טִיכּוּכּוּוָה` |  | TY, DS (Tikkukkuwa, Tikukuwa) |
+| `\{uru\}dašmaḫ` | `דַּשְׁמַחָה` |  | TY |
+| `\{uru\}palḫuiš` | `פַּלְחוּאִישָּׁה` |  | TY, DS |
+| `\{m\}uḫ+alu` | `אוּחַּזִיטִי` |  | TY ({m}Uḫḫa-LÚ) |
+| `\{ḫur\.sag\}lawaša` | `לַוַשָׁה` |  | TY, a mountain |
+| `\{uru\}apaša` | `אַפַּשָׁה` |  | TY |
+| `\{m\}piyamakurunta` | `פִּיַּמָה־קוּרוּנְתָּה` |  | TY ({m}SUM-ma-{D}KAL) |
+| `\{[ií]d\}aštarpa` | `אַשְׁטַרְפָּה` |  | TY, a river |
+| `\{uru\}walma` | `וַלְמָה` |  | TY |
+| `\{ḫur\.sag\}arnanda` | `אֲרִינַּנְדָה` |  | TY, Mt Arinnanda (not Arinna) |
+| `\{uru\}puranda` | `פּוּרַנְדָּה` |  | TY |
+| `tapalazuna` | `תַּפַּלַזוּנַאוּלִי` |  | TY |
+| `\{uru\}lipa` | `לִיפָּה` |  | TY |
+| `\{[ií]d\}šeḫa` | `שֶׁחָה` |  | TY, a river |
+| `\{m\}manapatarḫunta` | `מָנַפַּה־תַּרְחוּנְתָּה` |  | TY ({m}Manapa-{D}10) |
+| `\{uru\}mira` | `מִירָה` |  | TY |
+| `mašḫuiluwa` | `מַשְׁחוּאִילוּוָה` |  | TY |
+| `targašnal+i` | `תַרְגַּשְׁנַלִּי` |  | TY |
+| `\{ḫur\.sag\}ašḫarpa` | `אַשְׁחַרְפָּיָה` |  | TY, a mountain |
+| `\{uru\}šam+aḫa` | `שַׁמָּחָה` | ★ | TY ("glad") |
+| `ziulila` | `זִיאוּלִילָה` |  | TY |
+| `\{uru\}arauwan+a` | `אַרַאוּוַנָּה` |  | TY |
+| `\{uru\}kiš+ia` | `כִּישִּׁיָּה` |  | TY |
+| `\{uru\}ziḫar+ia` | `זִיחַרִיָּה` |  | TY |
+| `tarikarimu` | `תַּרִיכַּרִימוּ` |  | TY, a mountain |
+| `\{m\}piḫ+unia` | `פִּיחּוּנִיָּה` |  | TY |
+| `\{uru\}zaz+iša` | `זַזִּישָׁה` |  | TY |
+| `\{uru\}ištitina` | `אִישְׁטִיטִינָה` |  | TY |
+| `\{m\}an+ia(?!t)` | `אַנִּיָּה` | ★ | TY ("ship") |
+| `(?:\{uru\}\|\bkur )az+i\b` | `אַזִּי` | ★ | TY, TW |
+| `\{uru\}kan+uwara` | `קַנּוּוָרָה` |  | TY |
+| `\{uru\}iaḫreš+a` | `יַחְרֶשָּׁה` |  | TY |
+| `pig+ainareš+a` | `פִּיגַּאִינַרֶשָּׁה` |  | TY |
+| `\{uru\}aripša` | `אַרִיפְּשָׁה` |  | TY |
+| `\{uru\}duk+am+a` | `דוּכַּמָּה` |  | TY |
+| `\baḫ+i-?ia-?wa` | `אַחִּיָּוָה` |  | TY 23 |
+| `\{uru\}šanḫara` | `שַׁנְחַרָה` |  | TW, Babylonia (the note) |
+| `\{f\}an+iel+a` | `אַנִּיאֶלָּה` |  | TW |
+| `\{f\}am+in+aia` | `אַמִּינָּיָה` |  | TW |
+| `\{uru\}ḫaiaša` | `חַיָשָׁה` |  | TW, DS |
+| `zuwan+a` | `זוּוַנָּה` |  | TW |
+| `\{m\}kun+u` | `קוּנּוּ` | ★ | SP |
+| `manuz+i` | `מַנוּזִּיָּה` |  | SP |
+| `\{d\}el+uri` | `אֶלּוּרִי` |  | SP |
+| `\{d\}abari` | `אַבַּרִי` |  | SP |
+| `\{m\}piapili` | `פִּיַפִּילִי` |  | DS |
+| `\{uru\}zitḫara` | `צִיתְחַרָה` |  | DS |
+| `\{uru\}aniša` | `אַנִישָׁה` |  | DS |
+| `ḫuwanašarma` | `חוּוַנַשַׁרְמָה` |  | DS |
+| `šap+aranda` | `שַׁפַּרַנְדָּה` |  | DS |
+| `\{uru\}tupa(?:z\|zz)ia` | `תּוּפַּזִיָּה` |  | DS |
+| `\{ḫur\.sag\}am+una` | `אַמּוּנָה` | ★ | DS, a mountain |
+| `\{m\}an+a[šn]?\b` | `אַנָּה` | ★ | DS ("whither") |
+| `tiwanzana` | `תִּיוַנְזַנָה` |  | DS |
+| `\{uru\}maš+a` | `מַשָׁה` | ★ | DS (Maša; "Moses") |
+| `\{uru\}kam+al+` | `קַמַּלָּה` |  | DS |
+| `\{[ií]d\}s[ií]g` | `חוּלַנָּה` |  | DS, the river ("wool") |
+| `\{uru\}kaš+ia` | `גַּשִּׁיָּה` |  | DS (AH Gaššiya) |
+| `katḫaria` | `קַתְחַרִיָּה` |  | DS |
+| `\{uru\}gaz+apa` | `גַּזַּפָּה` |  | DS |
+| `\{m\}lan+i` | `לַנִּי` | ★ | DS |
+| `\{m\}karan+i` | `קַרַנִּי` |  | DS |
+| `kum+aḫa` | `קוּמַּחָה` |  | DS |
+| `\{uru\}teš+ita` | `תֶּשִּׁיתָה` |  | DS |
+| `tuḫpiliša` | `תּוּחְפִּילִישָׁה` |  | DS |
+| `zidaparḫa` | `זִידַפַּרְחָה` |  | DS |
+| `\{uru\}ḫurna\b` | `חוּרְנָה` |  | DS |
+| `\{ḫur\.sag\}teḫšina` | `תֶּחְשִׁינָה` |  | DS |
+| `\{uru\}darit+ara` | `דַּרִיתָּרָה` |  | DS |
+| `pitag+atal+i` | `פִּיתַגַּתַּלִּי` |  | DS |
+| `\{uru\}šapid+uwa` | `שַׁפִּידּוּוָה` |  | DS |
+| `\{ḫur\.sag\}el+uria` | `אֶלּוּרִיָּה` |  | DS |
+| `\{uru\}wašḫaia` | `וַשְׁחַיָּה` |  | DS |
+| `gaš˽kiluš+a` | `גַּשְׁקִילוּשָּׁה` |  | DS |
+| `\{uru\}daruk+a` | `דַּרוּקָּה` |  | DS |
+| `ḫinariwanda` | `חִינַרִיוַנְדָּה` |  | DS |
+| `iwatal+iš+a` | `אִיוַתַלִּישָּׁה` |  | DS |
+| `\{[ií]d\}daḫara` | `דַּחַרָה` |  | DS, a river |
+| `tapapinuwa` | `תַּפַּפִּינוּוָה` |  | DS |
+| `timuḫala` | `תִּימוּחַלָה` |  | DS |
+| `\{ḫur\.sag\}kaš+u` | `קַשּׁוּ` |  | DS, a mountain |
+| `\{ḫur\.sag\}zuk+uki` | `זוּכּוּכִּי` |  | DS, a mountain |
+| `\{uru\}atḫuliš+a` | `אַתְחוּלִישָּׁה` |  | DS |
+| `tuḫupurpuna` | `תּוּחוּפּוּרְפּוּנָה` |  | DS |
+| `\{uru\}almina` | `אַלְמִינָה` |  | DS |
+| `ḫimudingirlim` | `חִימוּאִילִי` |  | DS ({m}Ḫimu-DINGIR-LIM) |
+| `\{m\}ḫan+ut+i` | `חַנּוּתִּי` |  | DS |
+| `\{uru\}parpar+a` | `פַּרְפַּרָּה` |  | DS |
+| `\{m\}urawan+i` | `אוּרַוַנִּי` |  | DS |
+| `\{m\}kuwalanalu` | `קוּוַלַנַזִיטִי` |  | DS ({m}Kuwalana-LÚ) |
+| `\{uru\}kašula` | `קַשׁוּלָה` |  | DS |
+| `\{uru\}manazia` | `מַנַזִיָּנָה` |  | DS |
+| `\{uru\}kalimuna` | `קַלִימוּנָה` |  | DS |
+| `\{uru\}arzia` | `אַרְזִיָּה` |  | DS |
+| `murmurig` | `מוּרְמוּרִיגָה` |  | DS |
+| `lupak+i` | `לוּפַּקִּי` |  | DS |
+| `\{uru\}uda\b` | `אוּדָה` | ★ | DS |
+| `takuḫli` | `תַּקוּחְלִי` |  | DS |
+| `\{uru\}kinza` | `קִינְזָה` |  | DS, Kadesh on the Orontes (the note) |
+| `tegarama` | `תַּגַרַמָה` |  | DS (as TP) |
+| `\{uru\}talpa` | `תַּלְפָּה` |  | DS |
+| `\{m\}zit(?!ḫ)` | `זִיטָה` |  | DS |
+| `tarḫuntazalma` | `תַּרְחוּנְתָּה־זַלְמָה` |  | DS ({m.D}10-zalma) |
+| `\{uru\}am[kg]a` | `אַמְקָה` |  | DS, as the prayers |
+| `\{m\}pipḫur+uria` | `פִּיפְּחוּרוּרִיָּה` |  | DS 26 |
+| `\{m\}nipḫur+uria` | `נִיפְּחוּרוּרִיָּה` |  | DS 30 |
+| `daḫamunzu` | `דַּחַמוּנְזוּ` |  | DS |
+| `gidru-?l[uú]` | `חַתּוּשָׁה־זִיטִי` |  | DS ({m.GIŠ}GIDRU-LÚ) |
+| `\{d\}kubaba` | `קוּבַּבָּה` |  | DS |
+| `šar+ikušuḫ` | `שַׁרִּי־קוּשׁוּחַ` |  | DS ({m}LUGAL-{D}30-uḫ) |
+| `kizzuwatn` | `קִיזּוּוַתְנָה` |  | TY 33, TW 6 |
 
 ## H3. Reserved: never in these lines (machine-read)
 | Hebrew (regex on the unvocalized, bracket-free line) | Licence | Why |
@@ -444,6 +562,16 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | F67 | `šu-i (?:d[aā]iš\|tēḫḫ\|teḫḫ)` | `שמ?\S* .*ביד\|ביד\S* שמ?` | ŠU-*i dai-* "put into the hand" = `שָׂם ביד` [keys: AH] |
 | F68 | `sag\.du-?(?:na)?-?az\S* (?:\S+ )?šarni` | `בראשו (?:\S+ )?יפצה` | SAG.DU-*az šarnikdu* = `בראשו יפצה` [keys: TP] |
 | F70 | `dingir-lim-iš ki-?ša\|dingir-lim-iš ki-ša` | `נעשה אל(?![א-ת])` | "became a god" = `נעשה אֵל` (a king's death) |
+| F90 | `p[ei]ran ḫu(?:wa)?[iy]?er` | `(?<![א-ת])רצו לפני` | *peran ḫuwai-* of the gods before the king = `רצו לפניי` [keys: TY,DS] |
+| F91 | `(?<!\S)(?:tar)uḫ+un` | `(?<![א-ת])ו?ג?גברתי` | *tarḫḫun* = `גָּבַרְתִּי (על)` [keys: TY] |
+| F92 | `kappuwauwar` | `מספר` | "there was no counting" = `מספר לא היה להם` [keys: TY,DS] |
+| F93 | `nir\.gal (?:en\|bel)-?i?a` | `אל הסערה האדיר אדוני` | the war gods' line [keys: TY] |
+| F94 | `dan egirpa arad` | `פעם שנייה .*בחזרה` | "subjected again, a second time" [keys: TY] |
+| F95 | `šara daḫ+un` | `נטלתי` | booty [keys: TY] |
+| F96 | `mu 1\{kam\}` | `שנה אחת` | "this I did in one year" [keys: TY] |
+| F97 | `peškeuan (?:da)?er` | `החלו לתת` | "they began to give me troops" [keys: TY] |
+| F98 | `\{giš\}gu\.za ab(?:ia\|išu)` | `כיסא אבי` | "on my / his father's throne" [keys: TY,DS] |
+| F99 | `dumu-?la-` | `ילד` | *DUMU-la-*, the enemies' taunt = `ילד` [keys: TY] |
 
 ## H6. Traps (machine-read)
 | Unvocalized (regex on the raw line) | Condition (regex on the licence text) | Why |
@@ -483,8 +611,29 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | AH 105 | err | `ואִשְׁתַּר, גבירתי, הייתה עמי,` |
 | AH 21 | ok | `וכאשר אבי, מוּרְשִׁילִי, נעשה אֵל,` |
 | AH 21 | err | `וכאשר אבי, מוּרְשִׁילִי, שכב עם אבותיו,` |
+| TY 6.11 | ok | `ארצות האויב, בעשר שנים גָּבַרְתִּי, והרגתי אותן.` |
+| TY 6.11 | err | `ארצות האויב, בעשר שנים ניצחתי, והרגתי אותן.` |
+| TY 13.4 | err | `אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה והָאֵלִים כולם הלכו לפניי,` |
+| TY 16.11 | err | `השבויים אשר הביאו, אין להם סוף` |
+| TY 13.4 | err | `אֵל הַסְּעָרָה, אדוני, מֶזּוּלָּה והָאֵלִים כולם רצו לפניי,` |
+| TY 8.6 | err | `[ולי] קַשְׁקָה [של ארץ] דּוּרְמִיתָּה שוב שועבדה,` |
+| TY 7.5 | err | `לקחתי אותן, ולחַתּוּשָׁה הבאתי אותן.` |
+| TY 17.4 | err | `ואת זה באותה שנה עשיתי.` |
+| TY 8.7 | err | `[ואנשי צבא לי] נתנו.` |
+| TY 2.1 | err | `בעוד טרם מלכתי במקום אבי, נעשו לי הארצות החיצוניות,` |
+| TY 6.6 | err | `קראו לי נער והשפילו אותי תמיד, ושלך, אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה,` |
+| TY 16.1 | err | `וארץ אַרְזַוָה כולה ברחה. ומן השבויים היו אשר אל הר אֲרִינָּה` |
 
 ## G6. 2026-12-23 harmonization (after Round 12)
 2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
 - *uppa-* "send over" `העביר` (was `שיגר`, which is *uiya-*'s, *piya-*'s and IŠPUR's; the prayers, the vows): AH 208, 309, 330, 331, 332, PC 19.5.
 - Kept by sense: *šarā dā-* of booty, gods and the dead `נטל`, of a person or a field `לקח אליו`; *ḫaḫḫal-* `שיחים`; GAL `ראש`; *karāp-* `זלל`; *parā ḫandandatar* `ההנהגה הישרה`, now the prayers' too.
+
+## G7. The corpus's second part (TY, TW, SP, DS; 2026-12-28, Round 16 run 4): fixed before the first line; drafts until the reviews
+**War, one string each** (held against G1–G5 and the Apology; F90–F99 count them): the gods' line `ואֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי, אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה והָאֵלִים כולם רצו לפניי`; *tarḫḫun* `גָּבַרְתִּי על`; *kuenun* `הרגתי`; GUL-, *walḫ-* of a land `תקף`;
+*arḫa warnu-* `שרף כליל`; *šarā dā-* `נטל`; NAM.RA GU₄ UDU `השבויים, הבקר (ו)הצאן`; *arḫa uda-* / *uwate-* `הביא`; EGIR-*pa uwa-* `בא בחזרה`; ARAD-(*n*)*aḫḫ-* `שעבד`, *dān* EGIR-*pa* `פעם שנייה … בחזרה`; *peškeuan dāer* `החלו לתת`; *kappuwauwar* NU.GÁL `מספר לא היה להם`; `את זה בשנה אחת עשיתי`;
+MU-*anni=ma* `ובשנה (שלאחריה)`; É LUGAL `בית המלך`; *parā nai-* of people `הוציא לדרך`; NARĀRU `אנשי צבא העזר`; *warrai-* `בא לעזרה`; *nininku-* `גייס`; *mazz-* `עמד בפני`; *ḫatkešnu-*, *tamašš-* `לחץ`; *anda waḫnu-* `הקיף`; *išpart-* `נמלט`; *parš-*, *ḫuwai-* (away) `ברח`; BÀD KARAŠ `מחנה מבוצר`;
+*gimmandariya-* `שהה בחורף`; *dannattaḫḫ-* `עשה שומם`; *kāri tiya-* `נענה`; *parā ḫandandatar* `הנהגתו הישרה`.
+**Kings:** the opening `[כֹּה] (אומר) שִׁמְשִׁי, …`; *kuitman nāwi* `בעוד טרם`; DUMU-*la-* `ילד`; *tepnu-* `השפיל`; TI-*nu-* `יְחַיֶּה`; *ašandul-* `חיל־מצב`; *šakuwantariya-* `בטל`; EGIR-*an tiya-* + dat. of a rite `פנה לטפל ב־`, of a person `התייצב מאחורי`; *kattan tiya-* `התייצב לצד`; {LÚ}ṬĒMU `שליח`; *uiya-* `שיגר`; *ḫatrai-* `כתב`;
+*uppa-* `העביר`; *iwar* `כדרך`; EZEN₄ MU-TI `חג השנה`. Kaška is a feminine singular (`קַשְׁקָה … נעשתה לי אויבת`).
+***kalmišana-*** (GIŠ): `*אוּד*`; in the myths the hearth logs `הגזרים` (AZ 46, 69; MU 242); "bolt", "meteorite" stand in a note only.

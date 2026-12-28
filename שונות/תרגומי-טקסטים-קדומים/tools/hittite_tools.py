@@ -302,7 +302,11 @@ NAME_ALIAS = [  # names written with logograms, whose parts would fire the gods'
     (r"\{uru\} ?\{d\} ?u-", "{uru}tarḫuntašša-"), (r"\{m\}urḫi-\{d\} ?u\b", "{m}urḫiteššup"),
     (r"\{m\} ?\{d\} ?lamma", "{m}kurunta"), (r"\{f\} ?dingir(?:\{meš\})?-ir", "{f}maššanauzzi"),
     (r"\{m\}šip+a-lú", "{m}šippaziti"), (r"\{m\.d\}(?:10|u)-mi-im-ma", "{m}tarḫumimma"),
-    (r"\{d\}utu-me-et", "{d}utu-ši")]  # PC 4.4 "my Sun", the title
+    (r"\{d\}utu-me-et", "{d}utu-ši"),  # PC 4.4 "my Sun", the title
+    # Round 16 run 4 (TY, TW, SP, DS)
+    (r"\{m\}sum-ma-\{d\}kal", "{m}piyamakurunta"), (r"\{m\}ma-na-pa-\{d\}10", "{m}manapatarḫunta"),
+    (r"\{m\.d\}10-(?=za-)", "{m}tarḫunta"), (r"\{m\}lugal-\{d\}30-u[ḫh]", "{m}šarrikušuḫ"),
+    (r"\{ḫur\.sag\}a-ri-in-na-an-", "{ḫur.sag}arnan"), (r"\{uru\}ga-aš-ki-lu-", "{uru}gaš˽kilu")]
 DOSSIER_DIR = os.path.join(ROOT, "מיתוסים-אוגריתיים", "3-תיק-היום-החמישי")
 # The fifth-day dossier's excerpts copied from the myth corpus (checked by `verify <KEY>`): KEY → (the dossier's annotated
 # file, span). IL: the dossier's KBo 3.7 i 9–20 (tablet lines, TLHdig) = our clauses 8–17, compared with the Hebrew joined
