@@ -16,8 +16,8 @@
 
 ### 1.2
 `[ ar-ḫa i]š-du-wa-a-ti na-an ú-et ŠEŠ-IA ap-pé-ez-z[i-ia ]`
-> […] נודע (הדבר). ואותה, אחרי כן, אחי
-- **פירוק:** `i]š-du-wa-a-ti` – išduwa- "become known", pret. 3sg ("נודע"); `ŠEŠ-IA` – ŠEŠ "brother" + possessive ("אחי"); `ap-pé-ez-z[i-ia` – appezziya(n) "afterwards, last" ("אחרי כן").
+> […] נודע (הדבר). ובא אחי, ואותה לאחר מכן […]
+- **פירוק:** `i]š-du-wa-a-ti` – išduwa- "become known", pret. 3sg ("נודע"); `ú-et` – uwa- "come", pret. 3sg ("ובא"); `ŠEŠ-IA` – ŠEŠ "brother" + possessive ("אחי"); `ap-pé-ez-z[i-ia` – appezziya(n) "afterwards, last" ("לאחר מכן").
 
 ### 1.3
 `] ⸢A⸣-BI-IA-ia-an Ú-UL ku-it-ki i-da-a-la-u-w[a-aḫ-ta]`
@@ -47,23 +47,24 @@
 
 ### 2.4
 `] QA-TAM-MA-pát ta-pa-ar-ta ma-aḫ-ḫa-an-ma-za ŠEŠ-IA-ia`
-> […] שלטה, כך ממש שלטה. וכאשר גם אחי
+> [… שלטה], כך ממש שלטה. וכאשר גם אחי
 - **פירוק:** `QA-TAM-MA-pát` – QĀTAMMA "likewise" (Akkadogram, apeniššan) ("כך ממש"); `ta-pa-ar-ta` – tapar- "rule, command" (a Luwian word) ("שלטה"); `ma-aḫ-ḫa-an-ma-za` – māḫḫan "when; as, how" ("וכאשר"); `ŠEŠ-IA-ia` – ŠEŠ "brother" + possessive ("אחי").
 
 ### 2.5
 `{f}ta-wa-a]n-na-an-na-an-ma am-mu-uk-ka₄ Ú-UL ku-it-ki`
-> […] את תַּוַנַּנָּה גם אני לא […] דבר,
+> […] את תַּוַנַּנָּה גם אני דבר לא
 - **פירוק:** `{f}ta-wa-a]n-na-an-na-an-ma` – ta-wa-an-na-an-na-an-ma (name) ("תוננה"); `am-mu-uk-ka₄` – ammuk "I, me" ("גם אני"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `ku-it-ki` – kuiški "anything, something" ("דבר").
 
 ### 2.6
 `te-ep-nu-nu]-na-an Ú-UL ku-it-ki É.LUGAL Ù KUR ⸢{URU}⸣ḪA-AT-TI`
-> […] ולא השפלתי אותה כלל. את בית המלך ואת ארץ חַתִּי
+> [הרעותי לה], ולא השפלתי אותה כלל. את בית המלך ואת ארץ חַתִּי
 - **פירוק:** `te-ep-nu-nu]-na-an` – tepnu- "humiliate", pret. 1sg ("השפלתי"); `Ú-UL` – UL "not" (Akkadogram, natta) ("ולא"); `ku-it-ki` – kuiški "anything, something" ("כלל"); `É.LUGAL` – É.LUGAL "palace, house of the king" ("בית המלך"); `KUR` – KUR, utne "land" ("ארץ"); `⸢{URU}⸣ḪA-AT-TI` – Ḫattuša (name) ("חתי").
+- **הערות:** "הרעותי לה" אבד ושוחזר לפי 2.2. קריאתנו.
 
 ### 2.7
 `A-NA˽PA-N]I ŠEŠ-IA ma-aḫ-ḫa-an ta-pa-ar-ta a-pí-ia-ia-at`
-> כפי שבימי אחי שלטה, גם אז
-- **פירוק:** `A-NA˽PA-N]I` – ANA PĀNI "before; in the time of" (Akkadogram) ("שבימי"); `ŠEŠ-IA` – ŠEŠ "brother" + possessive ("אחי"); `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("כפי שבימי"); `ta-pa-ar-ta` – tapar- "rule, command" (a Luwian word) ("שלטה"); `a-pí-ia-ia-at` – apiya "then; there" + -a ("גם אז").
+> כפי שבימי אחי שלטה, גם אז אותם
+- **פירוק:** `A-NA˽PA-N]I` – ANA PĀNI "before; in the time of" (Akkadogram) ("שבימי"); `ŠEŠ-IA` – ŠEŠ "brother" + possessive ("אחי"); `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("כפי שבימי"); `ta-pa-ar-ta` – tapar- "rule, command" (a Luwian word) ("שלטה"); `a-pí-ia-ia-at` – apiya "then; there" + -a + -at "it, them" ("גם אז אותם").
 
 ### 2.8
 `{L]Ú}MU-TI₄-ŠU-ia-aš-ši ku-iš ša-ak-la-a-iš`
@@ -111,7 +112,7 @@
 - **פירוק:** `⸢e-eš⸣-ta` – eš- "be", pret. 3sg ("היה").
 
 
-## § 3 – בית האב, הלחשים וההגנה לפני הָאֵלִים
+## § 3 – בית האב; המלכה עומדת לפני הָאֵלִים
 
 ### 3.1
 `⸢ti⸣-x x x x x x ⸢ḫar⸣-ni-ik-⸢ta⸣ nu šu-me-e-eš DINGIR{MEŠ}`
@@ -127,7 +128,7 @@
 `I-NA É {NA₄}ḫé-*kur* {D}KAL I-NA É.NA₄ DINGIR-LIM ne-ia-at a-pa-a-at-ma`
 > אֶל בית הצוק של אֵל הַמָּגֵן, אֶל בית האבן של הָאֵל, הִפְנְתָה אותו; את זה
 - **פירוק:** `É` – É "house" ("בית"); `{NA₄}ḫé-*kur*` – {NA₄}ḫekur "rock sanctuary" ("הצוק"); `{D}KAL` – Hirschgott (name) ("אל המגן"); `É.NA₄` – É.NA₄ "stone house" ("בית האבן"); `DINGIR-LIM` – DINGIR-LIM "god" ("האל"); `ne-ia-at` – nai- "turn" ("הפנתה"); `a-pa-a-at-ma` – apa- "that", n. ("זה").
-- **הערת שוליים:** בית הצוק (ḫekur) ובית האבן: מבנים של פולחן; הטקסט אינו מתאר אותם. לפי הדברים, המלכה העבירה אליהם את רכוש בית המלך.
+- **הערת שוליים:** בית הצוק (ḫekur) ובית האבן: מבנים של פולחן; הטקסט אינו מתאר אותם. לפי הדברים, המלכה הפנתה אליהם את "בית אבי כולו".
 
 ### 3.4
 `{URU}ša-an-ḫa-ra-az ḫu-u-i-nu-ut a-pa-a-at-ma {URU}ḫa-at-tu-ši ⸢ḫu-u-ma-an-ti⸣`
@@ -147,8 +148,9 @@
 
 ### 3.7
 `Ú-UL ku-it-ki me-ma-aḫ-ḫu-un a-pád-da-an-kán še-er aš-šu-li ḫa-an-⸢na⸣-nu-⸢un⸣`
-> לא אמרתי דבר; ובשביל זה דנתי (אותה) בטובה.
-- **פירוק:** `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `ku-it-ki` – kuiški "anything, something" ("דבר"); `me-ma-aḫ-ḫu-un` – mema- "speak", pret. 1sg ("אמרתי"); `a-pád-da-an-kán` – apaddan (šer) "because of that" ("ובשביל זה"); `aš-šu-li` – aššul- "favour, good", dat. ("בטובה"); `ḫa-an-⸢na⸣-nu-⸢un⸣` – ḫanna- "judge", pret. 1sg ("דנתי").
+> לא אמרתי דבר; ובשביל זה *דנתי* (אותה) בטובה.
+- **פירוק:** `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `ku-it-ki` – kuiški "anything, something" ("דבר"); `me-ma-aḫ-ḫu-un` – mema- "speak", pret. 1sg ("אמרתי"); `a-pád-da-an-kán` – apaddan (šer) "because of that" ("ובשביל זה"); `aš-šu-li` – aššul- "favour, good", dat. ("בטובה"); `ḫa-an-⸢na⸣-nu-⸢un⸣` – ḫanna- "judge", pret. 1sg ("דנתי"), an irregular form.
+- **הערות:** הצורה *ḫannanun* אינה הצורה הרגילה של "דנתי" (*ḫannaḫḫun*); הפירוש לא ודאי.
 
 ### 3.8
 `a-pa-a-aš-ma KA×U{ḪI.A}-uš an-da ḫa-ma-*an*-ak-ta nu Ú!-UL-ia ku-it`
@@ -162,8 +164,8 @@
 
 ### 3.10
 `ḫar-ni-ik-ta nam-ma-aš i-da-la-u-wa-an-ni-pát EGIR-an ti-i-e-et`
-> השמידה. ועוד: אל הרעה דווקא פנתה לטפל בה,
-- **פירוק:** `ḫar-ni-ik-ta` – ḫarnink- "destroy", pret. 3sg ("השמידה"); `nam-ma-aš` – namma "then, moreover; again" ("ועוד"); `i-da-la-u-wa-an-ni-pát` – idalawatar "evil", dat. ("הרעה"); `EGIR-an` – āppan "behind, after; about (it)" ("לטפל בה"); `ti-i-e-et` – tiya- "step, take a stand", pret. 3sg ("פנתה").
+> השמידה. ועוד: מאחורי הרעה דווקא התייצבה,
+- **פירוק:** `ḫar-ni-ik-ta` – ḫarnink- "destroy", pret. 3sg ("השמידה"); `nam-ma-aš` – namma "then, moreover; again" ("ועוד"); `i-da-la-u-wa-an-ni-pát` – idalawatar "evil", dat. ("הרעה דווקא"); `EGIR-an` – āppan "behind, after; about (it)" ("מאחורי"); `ti-i-e-et` – tiya- "step, take a stand", pret. 3sg ("התייצבה").
 
 ### 3.11
 `na-aš UD-ti GE₆-ti-ia A-NA˽PA-NI DINGIR{MEŠ} ar-ta-ri nu ⸢DAM⸣-[IA`
@@ -179,16 +181,17 @@
 `EGIR-an ḫu-u-it-ti-ia-*mi* nu-uš-ma-aš NINDA.GUR₄.R[A-an`
 > אחריי מושך, ולהם לחם עבה […]
 - **פירוק:** `EGIR-an` – āppan "behind, after; about (it)" ("אחריי"); `ḫu-u-it-ti-ia-*mi*` – ḫuittiya- "draw, pull" ("מושך"); `NINDA.GUR₄.R[A-an` – NINDA.GUR₄.RA "thick bread" ("לחם עבה").
+- **הערות:** "אחריי מושך": כתוב רק "מאחור" (*EGIR-an*), בלי "אני".
 
 ### 3.14
 `pé-eš-ke-mi na-aš-za-kán am-mu-uk A-NA SAG.D[U-IA`
-> אני נותן, – אני, לראשי […],
-- **פירוק:** `pé-eš-ke-mi` – pešk-, iterative of pai- "give", pres. 1sg ("נותן"); `am-mu-uk` – ammuk "I, me" ("אני"); `SAG.D[U-IA` – SAG.DU "head, person" + "my" ("לראשי").
+> אני נותן; ואותם אני, לראשי […],
+- **פירוק:** `pé-eš-ke-mi` – pešk-, iterative of pai- "give", pres. 1sg ("נותן"); `na-aš-za-kán` – nu + -aš "them" + -za + -kan ("ואותם"); `am-mu-uk` – ammuk "I, me" ("אני"); `SAG.D[U-IA` – SAG.DU "head, person" + "my" ("לראשי").
 
 ### 3.15
 `É-IA KUR-TI-IA Ù A-NA *{LÚ}KÚR*{ḪI.A} ku-i[n?-`
-> לביתי, לארצי; ואת אשר לאויבים […]
-- **פירוק:** `É-IA` – É "house" + "my" ("לביתי"); `KUR-TI-IA` – KUR "land" + "my" ("לארצי"); `*{LÚ}KÚR*{ḪI.A}` – {LÚ}KÚR "enemy" ("לאויבים"); `ku-i[n?-` – kui- "who, which"; kuit "because" ("אשר").
+> לביתי, לארצי, ולאויבים, אשר […]
+- **פירוק:** `É-IA` – É "house" + "my" ("לביתי"); `KUR-TI-IA` – KUR "land" + "my" ("לארצי"); `*{LÚ}KÚR*{ḪI.A}` – {LÚ}KÚR "enemy" ("ולאויבים"); `ku-i[n?-` – kui- "who, which"; kuit "because" ("אשר").
 
 ### 3.16
 `ma-⸢al-za⸣-ke-mi {f}ta-wa-an-na-an-na-aš-ma [`
@@ -198,8 +201,8 @@
 
 ### 3.17
 `pé-ra-an ar-ta-ri nu DAM-IA D[INGIR{MEŠ}-aš`
-> לפניהם היא עומדת, ואת אשתי [לפני] הָאֵלִים […]
-- **פירוק:** `pé-ra-an` – peran "before" ("לפניהם"); `ar-ta-ri` – ar- "stand", pres. 3sg mid. ("עומדת"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `D[INGIR{MEŠ}-aš` – DINGIR{MEŠ} "gods" ("האלים").
+> לפני (הָאֵלִים) היא עומדת, ואת אשתי לָאֵלִים […]
+- **פירוק:** `pé-ra-an` – peran "before" ("לפני"); `ar-ta-ri` – ar- "stand", pres. 3sg mid. ("עומדת"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `D[INGIR{MEŠ}-aš` – DINGIR{MEŠ} "gods" ("לאלים").
 
 ### 3.18
 `ši-pa-an-za-ke-ez-zi nu-za-kán ŠA D[AM-IA`
@@ -213,8 +216,8 @@
 
 ### 3.20
 `ḫa-an-ne-eš-ni ḪUL-u-i AN x[`
-> בדין הָרָע […]
-- **פירוק:** `ḫa-an-ne-eš-ni` – ḫanneššar "judgement, lawsuit", dat. ("בדין"); `ḪUL-u-i` – idalu- (ḪUL) "evil" ("הרע").
+> בדין רָע […]
+- **פירוק:** `ḫa-an-ne-eš-ni` – ḫanneššar "judgement, lawsuit", dat. ("בדין"); `ḪUL-u-i` – idalu- (ḪUL) "evil" ("רע").
 
 
 ## § 4 – "מדוע שמעתם?"
@@ -231,12 +234,12 @@
 
 ### 4.3
 `me-mi-an ku-wa-at iš-ta-m[a-aš-tén`
-> מדוע [שמעתם] את הדבר?
+> מדוע שמעתם את הדבר?
 - **פירוק:** `me-mi-an` – memiya- "word, speech, matter" ("הדבר"); `ku-wa-at` – kuwat "why" ("מדוע"); `iš-ta-m[a-aš-tén` – ištamaš(š)- "hear", pret. / imp. 2pl ("שמעתם").
 - **הקבלה:** [equivalent] `יְקַלְלוּ הֵמָּה וְאַתָּה תְבָרֵךְ` (תהלים קט:כח) – המתפלל מבקש שהאל לא ילך אחרי קללת אויביו. אצל מורשילי הָאֵלִים כבר שמעו לה, והוא תובע מהם הסבר.
 
 
-## § 5 – אַנִּיאֶלָּה; "והרגה תַּוַנַּנָּה את אשתי"
+## § 5 – אַנִּיאֶלָּה; "ותַּוַנַּנָּה הרגה את אשתי!"
 
 ### 5.1
 `ma-a-an-kán {f}an-ni-el-la-aš [`
@@ -261,13 +264,13 @@
 
 ### 5.5
 `ḫu-u-uk-ma-a-uš ar-ḫa ša-a-ki-iš-ke-e[z-zi`
-> את הלחשים היא *מגלה* […]"
-- **פירוק:** `ḫu-u-uk-ma-a-uš` – ḫukmai- "spell, incantation" ("הלחשים"); `ša-a-ki-iš-ke-e[z-zi` – šakiške- "ask or show by a sign", iterative ("מגלה").
+> את הלחשים היא *חושפת* […]"
+- **פירוק:** `ḫu-u-uk-ma-a-uš` – ḫukmai- "spell, incantation" ("הלחשים"); `ša-a-ki-iš-ke-e[z-zi` – šakiške- "ask or show by a sign", iterative ("חושפת").
 
 ### 5.6
 `ku-it me-mi-an A-NA DAM-IA a-wa-an kat-t[a`
-> מאחר שאת הדבר לאשתי […]
-- **פירוק:** `ku-it` – kui- "who, which"; kuit "because" ("מאחר שאת"); `me-mi-an` – memiya- "word, speech, matter" ("הדבר"); `DAM-IA` – DAM "wife" + possessive ("לאשתי").
+> מאחר שאת הדבר לאשתי מטה […]
+- **פירוק:** `ku-it` – kui- "who, which"; kuit "because" ("מאחר שאת"); `me-mi-an` – memiya- "word, speech, matter" ("הדבר"); `DAM-IA` – DAM "wife" + possessive ("לאשתי"); `a-wa-an kat-t[a` – awan katta "down along" (preverb) ("מטה").
 
 ### 5.7
 `me-mi-an A-NA MUNUS.LUGAL ša-an-né-eš-ta nu DAM-I[A`
@@ -278,6 +281,7 @@
 `ku-e-da-ni-ik-ki me-mi-iš-ta na-aš-ma am-mu-u[k`
 > אמרה (אותו) למישהו, או לי […]
 - **פירוק:** `ku-e-da-ni-ik-ki` – kuiški "any", dat. ("למישהו"); `me-mi-iš-ta` – mema- "say", pret. 3sg ("אמרה"); `na-aš-ma` – našma "or" ("אותו"); `am-mu-u[k` – ammuk "I, me" ("לי").
+- **הערות:** מי העלימה, אמרה ועשתה (5.7–5.10) אינו כתוב, וגם לא אם זו אשה: החתית אינה מבחינה בין "הוא" ל"היא". לשון נקבה היא בחירתנו.
 
 ### 5.9
 `me-mi-iš-ta na-aš-ma-at-za DI-NU ku-it-ki i-ia-⸢at⸣ nu MU[NUS?.LUGAL-kán]`
@@ -302,12 +306,12 @@
 
 ### 5.13
 `ad-du ma-an-ma-za DAM-IA A-NA MUNUS.LUGAL i-ši-ia-⸢aḫ-ḫi⸣-iš-kat-tal-la-aš k[i-ša-at(?)]`
-> … לוּ הייתה אשתי מלשינה על המלכה,
-- **פירוק:** `ma-an-ma-za` – man, irrealis particle ("לו"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `MUNUS.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("המלכה"); `i-ši-ia-⸢aḫ-ḫi⸣-iš-kat-tal-la-aš` – išiyaḫḫiškattalla- "informer" ("מלשינה"); `k[i-ša-at(?)]` – kiš- "become", pret. 3sg ("הייתה").
+> … לוּ נעשתה אשתי מלשינה על המלכה,
+- **פירוק:** `ma-an-ma-za` – man, irrealis particle ("לו"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `MUNUS.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("המלכה"); `i-ši-ia-⸢aḫ-ḫi⸣-iš-kat-tal-la-aš` – išiyaḫḫiškattalla- "informer" ("מלשינה"); `k[i-ša-at(?)]` – kiš- "become", pret. 3sg ("נעשתה").
 
 ### 5.14
 `nu i-da-a-lu ku-it-ki i-ia-at MUNUS.LUGAL a-pu-u-un me-mi-an A-NA ⸢DAM⸣-[IA]`
-> ועשתה דבר־מה רע! – את הדבר ההוא המלכה לאשתי
+> ועשתה דבר־מה רע, – את הדבר ההוא המלכה לאשתי
 - **פירוק:** `i-da-a-lu` – idalu- (ḪUL) "evil" ("רע"); `ku-it-ki` – kuiški "anything, something" ("דבר־מה"); `i-ia-at` – iya- "do, make", pret. 3sg ("ועשתה"); `MUNUS.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("המלכה"); `a-pu-u-un` – apa- "that, he" ("ההוא"); `me-mi-an` – memiya- "word, speech, matter" ("הדבר"); `⸢DAM⸣-[IA]` – DAM "wife" + possessive ("לאשתי").
 
 ### 5.15
@@ -322,8 +326,9 @@
 
 ### 5.17
 `⸢ḫi⸣-in-kán ⸢ú!⸣-wa-ak-ke-ez-zi ⸢a?⸣-ku-⸢wa⸣-ra-aš nu DINGIR{MEŠ} EN{MEŠ}-IA ⸢ḪUL-wa?-aš?⸣`
-> במוות היא מבקשת: "שתמות!" והָאֵלִים, אדוניי, את הדבר הָרָע
-- **פירוק:** `⸢ḫi⸣-in-kán` – ḫinkan- "death; plague" ("במוות"); `⸢ú!⸣-wa-ak-ke-ez-zi` – wewakk- "demand", pres. 3sg ("מבקשת"); `⸢a?⸣-ku-⸢wa⸣-ra-aš` – ak- "die", imp. 3sg ("שתמות"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("והאלים"); `⸢ḪUL-wa?-aš?⸣` – idalu- (ḪUL) "evil" ("הרע").
+> מוות היא מבקשת: "שתמות!" והָאֵלִים, אדוניי, את דבר הרעה(?)
+- **פירוק:** `⸢ḫi⸣-in-kán` – ḫinkan- "death; plague" ("מוות"); `⸢ú!⸣-wa-ak-ke-ez-zi` – wewakk- "demand", pres. 3sg ("מבקשת"); `⸢a?⸣-ku-⸢wa⸣-ra-aš` – ak- "die", imp. 3sg ("שתמות"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("והאלים"); `⸢ḪUL-wa?-aš?⸣` – idalu- (ḪUL) "evil" ("הרעה").
+- **הערות:** "שתמות": גם כאן המין הוא בחירתנו, לפי "אשתי" (5.16). סימני המלה "רעה" פגומים.
 
 ### 5.18
 `me-mi-an ku-wa-at iš-ta-ma-aš-te-en ⸢DAM⸣-IA MUNUS.LUGAL i-da-la-wa-aḫ-ta ku-⸢it-ki⸣`
@@ -335,7 +340,7 @@
 > והשפילה אותה במשהו? ותַּוַנַּנָּה הרגה את אשתי!
 - **פירוק:** `te-ep-nu-ut-ta-⸢ma?⸣` – tepnu- "humiliate", pret. 3sg ("והשפילה"); `ku-⸢it?⸣-ki` – kuiški "anything, something" ("במשהו"); `{f}ta-wa-an-na-an-na-aš` – ta-wa-an-na-an-na-aš (name) ("ותוננה"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `ku-en-da` – kuen- "kill", pret. 3sg ("הרגה").
 - **הקבלה:** [divergence] `אֲשֶׁר לֻקַּח לָךְ` (שופטים יז:ב) – אֵם מקללת על גנבה בלי לדעת מי הגנב, ומבטלת את הקללה כשהוא מתוודה. אצל מוּרְשִׁילִי הקללה של המלכה מכוונת אל אשה אחת, ונחשבת להריגה.
-- **הערות:** "הרגה": בקללות לפני הָאֵלִים, לפי §§ 3 ו־5. בלי האשמה הזאת אין הטקסט תובע דבר.
+- **הערות:** "הרגה": בקללות לפני הָאֵלִים, לפי §§ 3 ו־5.
 
 
 ## § 6 – חֶבַּת של קוּמַנִּי והחוב של האב
@@ -367,7 +372,7 @@
 
 ### 6.6
 `DAM-IA ⸢DUMU⸣-IA É-IA KUR-TI-IA Ù A-NA {LÚ}KÚR[{ḪI.A}`
-> לאשתי, לבני, לביתי, לארצי, ולאויב[ים] –
+> לאשתי, לבני, לביתי, לארצי, ולאויבים –
 - **פירוק:** `DAM-IA` – DAM "wife" + possessive ("לאשתי"); `⸢DUMU⸣-IA` – DUMU "son" + "my" ("לבני"); `É-IA` – É "house" + "my" ("לביתי"); `KUR-TI-IA` – KUR "land" + "my" ("לארצי"); `{LÚ}KÚR[{ḪI.A}` – {LÚ}KÚR "enemy" ("ולאויבים").
 
 ### 6.7
@@ -382,7 +387,7 @@
 - **הקבלה:** [equivalent] `לֹא תְאַחֵר לְשַׁלְּמוֹ` (דברים כג:כב) – הבטחה לאל שלא קוימה היא חוב. כאן החוב עובר מן האב אל הבן.
 
 
-## § 7 – כסף אַשְׁתַּתָּה: "אותי, את הזכאית, אַל תתפסי!"
+## § 7 – כסף אַשְׁתַּתָּה: "ואותי אַל תתפסי!"
 
 ### 7.1
 `] A-NA MUNUS.LUGAL`
@@ -396,7 +401,7 @@
 
 ### 7.3
 `]-zi {D}UTU-ŠI-ma-wa`
-> […] ושִׁמְשִׁי
+> […]… ושִׁמְשִׁי
 - **פירוק:** `{D}UTU-ŠI-ma-wa` – UTU-ŠI-ma-wa (divine name) ("ושמשי").
 
 ### 7.4
@@ -421,12 +426,12 @@
 
 ### 7.8
 `-i]a ⸢ta⸣-ma-a-i A-WA-TE{MEŠ} nu šu-me-e-eš DINGIR{MEŠ} Ú-UL`
-> […] וגם אחר, דברים; ואתם, הָאֵלִים, לא
-- **פירוק:** `⸢ta⸣-ma-a-i` – tamai- "other" ("אחר"); `A-WA-TE{MEŠ}` – AWĀTU "words, matters" (Akkadogram) ("דברים"); `šu-me-e-eš` – šumeš "you" (pl.) ("ואתם"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא").
+> […]… דברים אחרים; ואתם, הָאֵלִים, לא
+- **פירוק:** `⸢ta⸣-ma-a-i` – tamai- "other" ("אחרים"); `A-WA-TE{MEŠ}` – AWĀTU "words, matters" (Akkadogram) ("דברים"); `šu-me-e-eš` – šumeš "you" (pl.) ("ואתם"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא").
 
 ### 7.9
 `A-N]A LUGAL {URU}kar-ga-miš AQ-BI A-NA KÙ.BABBAR {URU}aš-ta-ta-wa-mu`
-> […] אל מלך כַּרְכְּמִישׁ אמרתי: "על כסף אַשְׁתַּתָּה, אשר לי
+> […] אל מלך כַּרְכְּמִישׁ אמרתי: "על כסף אַשְׁתַּתָּה, לי
 - **פירוק:** `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `{URU}kar-ga-miš` – Karkamiš (name) ("כרכמיש"); `AQ-BI` – AQBI "I said" (Akkadogram) ("אמרתי"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `{URU}aš-ta-ta-wa-mu` – Aštata (divine name) ("אשתתה").
 
 ### 7.10
@@ -451,8 +456,9 @@
 
 ### 7.14
 `p]a-it nu GIG-an an-tu-uḫ-ša-an a-iš ar-ḫa ḫu-u-it-ti-ia-at`
-> […] הלכה, ואת האדם החולה – את פיו משכה הצידה.
-- **פירוק:** `p]a-it` – pai- "go", pret. 3sg ("הלכה"); `GIG-an` – GIG, irmala- "sick", acc. ("החולה"); `an-tu-uḫ-ša-an` – antuḫša- "man, person" ("האדם"); `a-iš` – aiš "mouth" ("פיו"); `ar-ḫa` – arḫa "away, off" (preverb) ("הצידה"); `ḫu-u-it-ti-ia-at` – ḫuittiya- "draw, pull" ("משכה").
+> […] הלכה, ואת האדם החולה – את פיו משכה הלאה.
+- **פירוק:** `p]a-it` – pai- "go", pret. 3sg ("הלכה"); `GIG-an` – GIG, irmala- "sick", acc. ("החולה"); `an-tu-uḫ-ša-an` – antuḫša- "man, person" ("האדם"); `a-iš` – aiš "mouth" ("פיו"); `ar-ḫa` – arḫa "away, off" (preverb) ("הלאה"); `ḫu-u-it-ti-ia-at` – ḫuittiya- "draw, pull" ("משכה").
+- **הערות:** מי הלכה ומשכה אבד; החתית אינה אומרת אם זו אשה. "הלכה" היא בחירתנו, מפני שהמלכה מדברת בהמשך (7.16).
 
 ### 7.15
 `]x {D}UTU-ŠI-wa IQ-BI KÙ.BABBAR {URU}aš-ta-ta-wa MUNUS.LUGAL ḫar-zi`
@@ -476,7 +482,7 @@
 
 ### 7.19
 `DA]M-SÚ DUMU{MEŠ}-ŠU e-ep-ti nu-wa am-mu-uk ni-wa-al-li-in e-ep-ti`
-> [ואת] אשתו (ו)את בניו לא תתפסי, ואותי, את הזכאית, תתפסי?
+> […] את אשתו (ו)את בניו (לא) תתפסי, ואותי, את הזכאית, תתפסי?
 - **פירוק:** `DA]M-SÚ` – DAM "wife" + possessive ("אשתו"); `DUMU{MEŠ}-ŠU` – DUMU "son" ("בניו"); `e-ep-ti` – ēp(p)- "seize", pres. 2sg ("תתפסי"); `am-mu-uk` – ammuk "I, me" ("ואותי"); `ni-wa-al-li-in` – niwalla- "innocent" ("הזכאית"); `e-ep-ti` – ēp(p)- "seize", pres. 2sg ("תתפסי").
 
 ### 7.20
@@ -494,7 +500,7 @@
 > הייתה מקללת, ועלינו הייתה *מקריבה*; ואשתי מפני זה מתה.
 - **פירוק:** `ḫur-z]a-ke-et` – ḫurzake-, iterative of ḫurt- "curse" ("מקללת"); `ši-pa-an-za-ke-et` – šipant- "sacrifice, libate", iterative ("מקריבה"); `DAM-IA` – DAM "wife" + possessive ("ואשתי"); `BA.ÚŠ` – BA.ÚŠ "he died" ("מתה").
 - **הקבלה:** [equivalent] `אֶלֶף וּמֵאָה הַכֶּסֶף אֲשֶׁר לֻקַּח לָךְ` (שופטים יז:ב) – כסף של מקדש, קללה על מי שלקחו, ואשה שמוציאה אותה מפיה.
-- **הערות:** המלכה נשבעת לפני האֵלָה שאין הכסף בידה, ומפנה את העונש אל מי שלקח אותו ואל משפחתו. "זכאי" (*niwalla-*, CHD L–N: "innocent") הוא מי שלא עשה את המעשה.
+- **הערות:** המלכה אומרת לאֵלָה שאין הכסף בידה, ומפנה אותה אל מי שלקח אותו ואל משפחתו. "זכאי" (*niwalla-*, CHD L–N: "innocent") הוא מי שלא עשה את המעשה.
 
 
 ## § 8 – האות של השמש
@@ -522,7 +528,7 @@
 
 ### 8.5
 `-w]a?-za {f}am-mi-in-na-ia-*aš?* ŠA {f}am-mi-in-na-ia-ia`
-> […] את אַמִּינָּיָה ואת … של אַמִּינָּיָה
+> […]… אַמִּינָּיָה, וגם של אַמִּינָּיָה
 - **פירוק:** `{f}am-mi-in-na-ia-*aš?*` – am-mi-in-na-ia-aš (name) ("אמיניה"); `{f}am-mi-in-na-ia-ia` – am-mi-in-na-ia-ia (name) ("אמיניה").
 
 ### 8.6
@@ -532,8 +538,9 @@
 
 ### 8.7
 `]x tup-pí-az EGIR-an-da ḫa-at-ra-a-eš`
-> […] על לוח אחריי כתבה,
-- **פירוק:** `tup-pí-az` – tuppi- "tablet", abl. ("לוח"); `EGIR-an-da` – āppanda "after, behind" ("אחריי"); `ḫa-at-ra-a-eš` – ḫatrai- "write" ("כתבה").
+> […] בלוח אחר כך כתבה,
+- **פירוק:** `tup-pí-az` – tuppi- "tablet", abl. ("בלוח"); `EGIR-an-da` – āppanda "after, behind" ("אחר כך"); `ḫa-at-ra-a-eš` – ḫatrai- "write" ("כתבה").
+- **הערות:** מי כתבה (8.7), מי הודיעה (8.8) ומי לא אמרה (8.9) אבד; לשון נקבה היא בחירתנו, לפי המלכה שב־8.1.
 
 ### 8.8
 `-u]š wa-tar-na-aḫ-ta ma-a-an {URU}ḫa-ia-ša-az-ma`
@@ -547,7 +554,7 @@
 
 ### 8.10
 `ma-aḫ-ḫ]a-an(?) ku-u-un me-mi-an iš-ta-ma-aš-ša-an-zi`
-> […] כאשר את הדבר הזה ישמעו
+> […] כאשר(?) את הדבר הזה ישמעו
 - **פירוק:** `ma-aḫ-ḫ]a-an(?)` – māḫḫan "when; as, how" ("כאשר"); `ku-u-un` – kā- "this", acc. ("הזה"); `me-mi-an` – memiya- "word, speech, matter" ("הדבר"); `iš-ta-ma-aš-ša-an-zi` – ištamaš(š)- "hear", pres. 3pl ("ישמעו").
 
 ### 8.11
@@ -572,12 +579,13 @@
 - **הערות:** בשורות 8.11–8.14 מישהו נשאל ומספר; מי הוא – אבד.
 
 
-## § 9 – פסק הדין: היא חיה, ורואה את השמש
+## § 9 – האות וההדחה: היא חיה, ורואה את השמש
 
 ### 9.1
 `[ ]x x na-a[t?-m]u? SAG.DU-aš ḫi-in-kán`
 > […]… וזה לי מוות של ראש
 - **פירוק:** `SAG.DU-aš` – SAG.DU, ḫaršar "head" ("ראש"); `ḫi-in-kán` – ḫinkan- "death; plague" ("מוות").
+- **הערות:** "מוות של ראש": כך לשונו; נראה שהכוונה לעניין שדינו מוות.
 
 ### 9.2
 `⸢e⸣-eš-ta ma-a-na-aš Ú-UL BA.ÚŠ k[a-a-š]a-za DINGIR{MEŠ} BE-LU{MEŠ}-IA`
@@ -587,8 +595,8 @@
 
 ### 9.3
 `[E]GIR-pa pu-nu-uš-šu-un na-aš-mu ku-na-an-na SI×SÁ-at`
-> בחזרה שאלתי, ונקבע לי באות להרוג אותה;
-- **פירוק:** `[E]GIR-pa` – āppa "back, again" ("בחזרה"); `pu-nu-uš-šu-un` – punušš- "ask", pret. 1sg ("שאלתי"); `ku-na-an-na` – kuen- "kill", inf. ("להרוג"); `SI×SÁ-at` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3sg ("ונקבע").
+> חזרתי ושאלתי, ונקבע לי באות להרוג אותה;
+- **פירוק:** `[E]GIR-pa` – āppa "back, again" ("חזרתי"); `pu-nu-uš-šu-un` – punušš- "ask", pret. 1sg ("ושאלתי"); `ku-na-an-na` – kuen- "kill", inf. ("להרוג"); `SI×SÁ-at` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3sg ("ונקבע").
 
 ### 9.4
 `kat-ta a-ša-an-na-ia-aš-mu SI×SÁ-at na-an-kán a-pí-ia-⸢ia⸣`
@@ -617,8 +625,9 @@
 
 ### 9.9
 `NINDA-aš-ši wa-a-tar nu ḫu-u-ma-an ša-ra-a ar-ta-ri`
-> לחם לה, מים, והכול למעלה עומד.
-- **פירוק:** `NINDA-aš-ši` – NINDA "bread" ("לחם"); `wa-a-tar` – wātar "water" ("מים"); `ḫu-u-ma-an` – ḫumant- "all, every" ("והכול"); `ša-ra-a` – šarā "up" ("למעלה"); `ar-ta-ri` – ar- "stand", pres. 3sg mid. ("עומד").
+> לחם לה, מים, והכול עומד (מוכן).
+- **פירוק:** `NINDA-aš-ši` – NINDA "bread" ("לחם"); `wa-a-tar` – wātar "water" ("מים"); `ḫu-u-ma-an` – ḫumant- "all, every" ("והכול"); `ša-ra-a` – šarā "up" (preverb); `ar-ta-ri` – (šarā) ar- "stand up, be at hand", pres. 3sg mid. ("עומד").
+- **הערות:** "עומד (מוכן)": מלה במלה "עומד למעלה".
 
 ### 9.10
 `Ú-UL-aš-ši-iš-ša-an ku-it-ki wa-ag-ga-a-ri TI-an-za-aš`
@@ -639,7 +648,7 @@
 `1-aš dam-me-eš-ḫa-aš ki-i-ia-an 1-an dam-me-eš-ḫa-nu-nu-un`
 > העושק האחד; בזה האחד עשקתי אותה:
 - **פירוק:** `1-aš` – 1-aš "the one; alone" ("האחד"); `dam-me-eš-ḫa-aš` – dammešḫa- "harm, oppression" ("העושק"); `ki-i-ia-an` – kī "this" ("בזה"); `1-an` – 1 "one" ("האחד"); `dam-me-eš-ḫa-nu-nu-un` – dammešḫanu- "harm, oppress", pret. 1sg ("עשקתי").
-- **הערת שוליים:** "עושק": כל הרעה שעושים לאדם. זו המלה שמוּרְשִׁילִי בוחר למה שהוא עצמו עשה למלכה.
+- **הערת שוליים:** "עושק": כל הרעה שעושים לאדם. כאן זו המלה למה שמוּרְשִׁילִי עצמו עשה למלכה; ב־9.21 היא המלה למות אשתו.
 
 ### 9.14
 `IŠ-TU É.GAL-LIM-pát-kán ku-it kat-ta u-i-ia-nu-un`
@@ -663,8 +672,8 @@
 
 ### 9.18
 `ki-nu-na a-pé-el TI-tar i-da-la-u-e-eš-ta TI-an-za ku-it`
-> עתה, (האם) חייה הֵרֵעוּ? מאחר שהיא חיה,
-- **פירוק:** `ki-nu-na` – kinun "now" + -a ("עתה"); `TI-tar` – TI-tar, ḫuišwatar "life" ("חייה"); `i-da-la-u-e-eš-ta` – idalawešš- "become bad", pret. 3sg ("הרעו"); `TI-an-za` – TI, ḫuišwant- "alive" ("חיה"); `ku-it` – kui- "who, which"; kuit "because" ("מאחר שהיא").
+> עתה, (האם) נעשו חייה רעים? מאחר שהיא חיה,
+- **פירוק:** `ki-nu-na` – kinun "now" + -a ("עתה"); `TI-tar` – TI-tar, ḫuišwatar "life" ("חייה"); `i-da-la-u-e-eš-ta` – idalawešš- "become bad", pret. 3sg ("נעשו … רעים"); `TI-an-za` – TI, ḫuišwant- "alive" ("חיה"); `ku-it` – kui- "who, which"; kuit "because" ("מאחר שהיא").
 
 ### 9.19
 `nu ne-pí-ša-aš {D}UTU-un IGI{ḪI.A}-it uš-ke-ez-zi`
@@ -678,8 +687,8 @@
 
 ### 9.21
 `dam-me-eš-ḫa-aš ŠA DAM-IA ḫi-in-kán SIG₅-ia-at-ta-at`
-> העושק, מות אשתי, – (האם) היטיב?
-- **פירוק:** `dam-me-eš-ḫa-aš` – dammešḫa- "harm, oppression" ("העושק"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `ḫi-in-kán` – ḫinkan- "death; plague" ("מות"); `SIG₅-ia-at-ta-at` – SIG₅-iya-, lazziya- "be good, turn out well", pret. 3sg ("היטיב").
+> העושק, מות אשתי, – (האם) נעשה טוב?
+- **פירוק:** `dam-me-eš-ḫa-aš` – dammešḫa- "harm, oppression" ("העושק"); `DAM-IA` – DAM "wife" + possessive ("אשתי"); `ḫi-in-kán` – ḫinkan- "death; plague" ("מות"); `SIG₅-ia-at-ta-at` – SIG₅-iya-, lazziya- "be good, turn out well", pret. 3sg ("נעשה טוב").
 
 ### 9.22
 `[k]u-⸢en⸣-ta-an-kán ku-it nu-za-kán TI-an-na-aš UD{ḪI.A}-uš`
@@ -706,10 +715,10 @@
 > […] של מי העושק?
 - **פירוק:** `k]u-e-el-la-aš` – kuel "whose" ("של מי"); `dam-me-eš-ḫa-aš` – dammešḫa- "harm, oppression" ("העושק").
 - **הקבלה:** [equivalent] `וְגַם אֶת מַעֲכָה אִמּוֹ וַיְסִרֶהָ מִגְּבִירָה` (מלכים א טו:יג) – מלך מסיר את המלכה הזקנה ממעמדה בגלל חטא בפולחן, ואינו הורג אותה. [equivalent] `בְּנֵה לְךָ בַיִת בִּירוּשָׁלִַם וְיָשַׁבְתָּ שָׁם` (מלכים א ב:לו) – ישיבה בבית שנקבע במקום מוות.
-- **הקבלה:** [equivalent] `וְטוֹב לַעֵינַיִם לִרְאוֹת אֶת הַשָּׁמֶשׁ` (קהלת יא:ז) – לחיות הוא לראות את השמש. כאן זה כתב האשמה: היא רואה, ואשתו באדמה האפלה.
+- **הקבלה:** [equivalent] `וְטוֹב לַעֵינַיִם לִרְאוֹת אֶת הַשָּׁמֶשׁ` (קהלת יא:ז) – לחיות הוא לראות את השמש. כאן המלכה היא הרואה (9.19); בהמשך נזכרת "האדמה האפלה" (9.23), בשורה שבורה.
 
 
-## § 10 – "שמעו את דבריי ראשונים"
+## § 10 – "את דבריי שִׁמְעוּ"
 
 ### 10.1
 `[MUNUS.LUGAL-an-na-ša-m]a-aš-ša-an A-NA {MUNUS}AMA.DINGIR-LIM-UT-TI ku-it`
@@ -748,7 +757,7 @@
 
 ### 10.8
 `[ ḫur-za-ke-e]t na-an-kán ku-en-ta`
-> [הייתה מקללת] אותה, והרגה אותה.
+> [… הייתה מקללת], והרגה אותה.
 - **פירוק:** `ḫur-za-ke-e]t` – ḫurzake-, iterative of ḫurt- "curse" ("מקללת"); `ku-en-ta` – kuen- "kill", pret. 3sg ("והרגה").
 
 ### 10.9
@@ -783,8 +792,8 @@
 
 ### 10.15
 `le-e ⸢i⸣-ia-at-⸢te⸣-ni QA-TAM-MA nu ḪUL-aš me-mi-an`
-> אַל תעשו כמו כן, ואת הדבר הָרָע
-- **פירוק:** `le-e` – lē "not" (prohibitive) ("אל"); `⸢i⸣-ia-at-⸢te⸣-ni` – iya- "do", pres. 2pl ("תעשו"); `QA-TAM-MA` – QĀTAMMA "likewise" (Akkadogram, apeniššan) ("כמו כן"); `ḪUL-aš` – idalu- (ḪUL) "evil" ("הרע"); `me-mi-an` – memiya- "word, speech, matter" ("הדבר").
+> אַל תעשו כמו כן, ואת דבר הרעה
+- **פירוק:** `le-e` – lē "not" (prohibitive) ("אל"); `⸢i⸣-ia-at-⸢te⸣-ni` – iya- "do", pres. 2pl ("תעשו"); `QA-TAM-MA` – QĀTAMMA "likewise" (Akkadogram, apeniššan) ("כמו כן"); `ḪUL-aš` – idalu- (ḪUL) "evil" ("הרעה"); `me-mi-an` – memiya- "word, speech, matter" ("דבר").
 
 ### 10.16
 `le-e iš-ta-〈ma〉-aš-te-ni ka-a-ša am-mu-uk {m}mur-ši-li-iš`
@@ -798,8 +807,8 @@
 
 ### 10.18
 `nu-uš-ši am-mu-uk ḫu-u-da-ak a[r-k]u-wa-nu-un`
-> ולפניכם על זה אני מיד טענתי.
-- **פירוק:** `am-mu-uk` – ammuk "I, me" ("אני"); `ḫu-u-da-ak` – ḫūdāk "at once, suddenly" ("מיד"); `a[r-k]u-wa-nu-un` – arkuwai- "plead", pret. 1sg ("טענתי").
+> ועל זה אני מיד טענתי (לפניכם).
+- **פירוק:** `nu-uš-ši` – nu + -ši "to / about it, her" ("ועל זה"); `am-mu-uk` – ammuk "I, me" ("אני"); `ḫu-u-da-ak` – ḫūdāk "at once, suddenly" ("מיד"); `a[r-k]u-wa-nu-un` – arkuwai- "plead", pret. 1sg ("טענתי").
 
 ### 10.19
 `nu DINGIR{MEŠ} BE-LU{ḪI.A}-IA am-me-⸢el⸣ me-mi-an iš-ta-ma-aš-tén`
@@ -808,8 +817,8 @@
 
 ### 10.20
 `nu ⸢ma⸣-a-an ⸢{f}ta⸣-wa-an-na-an-na-aš k[u-wa-at-ka₄(?)]`
-> אם תַּוַנַּנָּה [איכשהו]
-- **פירוק:** `⸢ma⸣-a-an` – mān "if; when" ("אם"); `⸢{f}ta⸣-wa-an-na-an-na-aš` – ta-wa-an-na-an-na-aš (name) ("תוננה"); `k[u-wa-at-ka₄(?)]` – kuwatqa "by any means" ("איכשהו").
+> ואם תַּוַנַּנָּה [איכשהו?]
+- **פירוק:** `⸢ma⸣-a-an` – mān "if; when" ("ואם"); `⸢{f}ta⸣-wa-an-na-an-na-aš` – ta-wa-an-na-an-na-aš (name) ("תוננה"); `k[u-wa-at-ka₄(?)]` – kuwatqa "by any means" ("איכשהו").
 
 ### 10.21
 `ḫur-za-ke-ez-zi nu-⸢kán⸣ DINGIR{MEŠ} B[E-LU{ḪI.A}-IA`
@@ -830,7 +839,7 @@
 `[a]n-da le-e tar-na-at-te-ni`
 > אַל תכניסו!
 - **פירוק:** `le-e` – lē "not" (prohibitive) ("אל"); `tar-na-at-te-ni` – (anda) tarna- "let in", pres. 2pl ("תכניסו").
-- **הערות:** הטיעון: אם היא מקללת גם עתה, כבר פעם אחת שמעתם לה; הפעם טענתי לפניה. תרגמנו "הקדמתי" מן החתית "סובבתי לפני".
+- **הערות:** הטיעון: אם היא מקללת גם עתה, כבר פעם אחת שמעתם לה; הפעם המלך מקדים וטוען תחילה. תרגמנו "הקדמתי" מן החתית "סובבתי לפני".
 
 
 ## § 11 – "נעשתה לי אשת־דם"
@@ -842,28 +851,29 @@
 
 ### 11.2
 `[ne-ia(?)-a]ḫ-ḫa-⸢ru⸣ nu-uš!-ma-〈aš〉-za ar-k[u-wa-a]r ku-it`
-> [אפנה], ומאחר שטענה לכם
+> [אפנה?], ומאחר שטענה לכם
 - **פירוק:** `[ne-ia(?)-a]ḫ-ḫa-⸢ru⸣` – nai- "turn", imp. 1sg mid. ("אפנה"); `ar-k[u-wa-a]r` – arkuwar "plea" ("שטענה"); `ku-it` – kui- "who, which"; kuit "because" ("ומאחר ש").
 
 ### 11.3
 `[e-eš-š]a-aḫ-ḫi nu-mu iš-ta-ma!-na-a[n ḫar-ak-té]n`
-> אני עושה, – אוזן אליי החזיקו,
+> אני עושה, – אוזן אליי הַחֲזִיקוּ,
 - **פירוק:** `[e-eš-š]a-aḫ-ḫi` – ešša-, iterative of iya- "do; celebrate", pres. 1sg ("עושה"); `iš-ta-ma!-na-a[n` – ištamana- "ear", acc. ("אוזן"); `ḫar-ak-té]n` – ḫar(k)- "hold", imp. ("החזיקו").
 
 ### 11.4
 `[nu-m]u ⸢iš⸣-ta-ma-aš-tén A-ŠAR AMA-IA t[i-ia-at(?)]`
-> ושִׁמְעוּ אותי! אל מקום אמי [צעדה],
+> ושִׁמְעוּ אותי! אל מקום אמי [צעדה?],
 - **פירוק:** `⸢iš⸣-ta-ma-aš-tén` – ištamaš(š)- "hear", pret. / imp. 2pl ("ושמעו"); `A-ŠAR` – AŠAR "place of" (Akkadogram) ("מקום"); `AMA-IA` – AMA "mother" + "my" ("אמי"); `t[i-ia-at(?)]` – tiya- "step, take a stand", pret. 3sg ("צעדה").
 
 ### 11.5
 `⸢nu⸣-mu DAM-IA ḫur-za-ke-et nu DAM-IA B[A.ÚŠ]`
-> ואת אשתי קיללה לי, ואשתי [מתה];
-- **פירוק:** `DAM-IA` – DAM "wife" + possessive ("אשתי"); `ḫur-za-ke-et` – ḫurzake-, iterative of ḫurt- "curse" ("קיללה"); `DAM-IA` – DAM "wife" + possessive ("ואשתי"); `B[A.ÚŠ]` – BA.ÚŠ "he died" ("מתה").
+> ואת אשתי הייתה מקללת לי, ואשתי מתה;
+- **פירוק:** `DAM-IA` – DAM "wife" + possessive ("אשתי"); `ḫur-za-ke-et` – ḫurzake-, iterative of ḫurt- "curse" ("מקללת"); `DAM-IA` – DAM "wife" + possessive ("ואשתי"); `B[A.ÚŠ]` – BA.ÚŠ "he died" ("מתה").
 
 ### 11.6
 `a-pa-a-aš-ma-mu iš-ḫa-na-al-li₁₂-iš-⸢ta⸣-[at]`
 > והיא נעשתה לי *אשת־דם*,
 - **פירוק:** `a-pa-a-aš-ma-mu` – apa- "that, he, she" ("והיא"); `iš-ḫa-na-al-li₁₂-iš-⸢ta⸣-[at]` – išḫanallišš- "become bloody, a shedder of blood" ("אשת־דם").
+- **הערות:** *išḫanalle-* נגזר מן המלה "דם": נראה ש"נעשתה לי שופכת דם". המין הוא בחירתנו, גם ב־11.12.
 
 ### 11.7
 `A-NA DINGIR{MEŠ}-ma-kán EZEN₄{MEŠ} ša-ku-wa-an-d[a-ri-ia-nu-ut]`
@@ -872,13 +882,13 @@
 
 ### 11.8
 `nu A-NA DINGIR{MEŠ} na-a-ḫu-⸢un⸣ nu A-NA EZE[N₄{MEŠ}`
-> ואני מפני הָאֵלִים יראתי, ולחגי
-- **פירוק:** `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `na-a-ḫu-⸢un⸣` – naḫ(ḫ)- "fear", pret. 1sg ("יראתי"); `EZE[N₄{MEŠ}` – EZEN₄ "festival" ("ולחגי").
+> ומפני הָאֵלִים יראתי, ובחגים
+- **פירוק:** `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `na-a-ḫu-⸢un⸣` – naḫ(ḫ)- "fear", pret. 1sg ("יראתי"); `EZE[N₄{MEŠ}` – EZEN₄ "festival" ("ובחגים").
 
 ### 11.9
 `ŠA DINGIR{MEŠ} EGIR-an ti-⸢ia-nu⸣-un A-NA DINGIR{M[EŠ}`
-> הָאֵלִים פניתי לטפל בהם. לָאֵלִים […]
-- **פירוק:** `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `EGIR-an` – āppan "behind, after; about (it)" ("לטפל בהם"); `ti-⸢ia-nu⸣-un` – tiya- "step, take a stand", pret. 1sg ("פניתי"); `DINGIR{M[EŠ}` – DINGIR{MEŠ} "gods" ("לאלים").
+> של הָאֵלִים פניתי לטפל. לָאֵלִים […]
+- **פירוק:** `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `EGIR-an` – āppan "behind, after; about (it)" ("לטפל"); `ti-⸢ia-nu⸣-un` – tiya- "step, take a stand", pret. 1sg ("פניתי"); `DINGIR{M[EŠ}` – DINGIR{MEŠ} "gods" ("לאלים").
 
 ### 11.10
 `{MUNUS}AMA.DINGIR-LIM e-eš-⸢ta⸣ nu wa-aš-ta-aš ku-i[t`
@@ -887,32 +897,32 @@
 
 ### 11.11
 `na-aš-mu iš-ḫa-na-al-li₁₂-eš-ta-at ma-[`
-> ונעשתה לי *אשת־דם*, אילו […]
+> ונעשתה לי *אשת־דם*, אילו(?) […]
 - **פירוק:** `iš-ḫa-na-al-li₁₂-eš-ta-at` – išḫanallišš- "become bloody, a shedder of blood" ("אשת־דם").
 
 ### 11.12
 `i-ia-nu-un iš-ḫa-na-at-tal-la-an m[a-an`
-> עשיתי, את *אשת־הדם* אילו […]
+> עשיתי, את *אשת־הדם* [אילו …]
 - **פירוק:** `i-ia-nu-un` – iya- "do, make", pret. 1sg ("עשיתי"); `iš-ḫa-na-at-tal-la-an` – išḫanattalla- "one of blood" ("אשת־הדם"); `m[a-an` – man, irrealis particle ("אילו").
 
 ### 11.13
 `ŠÀ É-IA ú-wa-te-nu-un! nu?-ma-an-na(-)x[`
-> אל תוך ביתי הבאתי! …
+> אל תוך ביתי הבאתי; … […]
 - **פירוק:** `É-IA` – É "house" + "my" ("ביתי"); `ú-wa-te-nu-un!` – uwate- "bring (persons)" ("הבאתי").
 
 ### 11.14
 `{GIŠ}DAG-ti e-eš-šu-wa-aš-ta-ti ma-an [`
-> על הַכֵּס היינו יושבים, אילו […]
-- **פירוק:** `{GIŠ}DAG-ti` – {GIŠ}DAG, ḫalmaššuitt- "throne-dais", dat. ("הכס"); `e-eš-šu-wa-aš-ta-ti` – eš- "sit", pret. 1pl mid. ("יושבים"); `ma-an` – man, irrealis particle ("אילו").
+> על הַכֵּס ישבנו, אילו […]
+- **פירוק:** `{GIŠ}DAG-ti` – {GIŠ}DAG, ḫalmaššuitt- "throne-dais", dat. ("הכס"); `e-eš-šu-wa-aš-ta-ti` – eš- "sit", pret. 1pl mid. ("ישבנו"); `ma-an` – man, irrealis particle ("אילו").
 
 ### 11.15
 `[k]u-e-da-ni {GIŠ}BANŠUR I-NA {DUG}?x[`
-> אשר שולחן, ב־[…]
-- **פירוק:** `[k]u-e-da-ni` – kui- "which", dat. ("אשר"); `{GIŠ}BANŠUR` – {GIŠ}BANŠUR "table" ("שולחן").
+> אשר על השולחן, ב־[…]
+- **פירוק:** `[k]u-e-da-ni` – kui- "which", dat. ("אשר"); `{GIŠ}BANŠUR` – {GIŠ}BANŠUR "table" ("השולחן").
 
 ### 11.16
 `[ka]r-ap-u-en na-aš-šu x-ma-⸢an⸣-[`
 > הֵרַמְנוּ, או … […]
 - **פירוק:** `[ka]r-ap-u-en` – karp- "lift", pret. 1pl ("הרמנו"); `na-aš-šu` – našma "or" ("או").
-- **הקבלה:** [equivalent] `הַשְׁפִּילוּ שֵׁבוּ` (ירמיהו יג:יח) – הנביא אל המלך ואל הגבירה יחד; גם שם ההשפלה היא ישיבה.
-- **הערות:** מן § 11 נראה שהמלך עונה לשאלה מדוע לא השיב אותה: היא חטאה בפולחן והרגה, ו"אל תוך ביתי" אין להביא אותה. הסוף שבור.
+- **הקבלה:** [equivalent] `הַשְׁפִּילוּ שֵׁבוּ` (ירמיהו יג:יח) – הנביא אל המלך ואל הגבירה יחד; גם שם ההשפלה היא ישיבה (כאן 9.7, 10.10). הפועל החתי *tepnu-* הוא מלה במלה "להקטין".
+- **הערות:** סופי השורות 11.10–11.16 אבדו, והקשר בין המשפטים אינו ידוע. מן "אילו" נראה שנאמר בהן דבר שלא קרה. קריאתנו.

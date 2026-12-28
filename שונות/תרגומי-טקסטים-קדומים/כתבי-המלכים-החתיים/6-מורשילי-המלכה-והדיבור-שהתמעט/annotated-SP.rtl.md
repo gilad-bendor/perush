@@ -1,4 +1,4 @@
-# הדיבור שאבד למוּרְשִׁילִי (CTH 486) – תרגום מבואר
+# הדיבור שהתמעט למוּרְשִׁילִי (CTH 486) – תרגום מבואר
 
 נוסח הבסיס: המהדורה הביקורתית של פורטל מיינץ (HPM, CTH 486; S. Görke, CC BY-SA 4.0), שמאחדת כמה עותקים. היחידה היא הפסוקית, ומספרה הוא מספר המהדורה; הסעיפים (§) הם שלה. התרגום הגרמני של המהדורה נפתח רק אחרי ששורותינו נכתבו.
 
@@ -41,9 +41,9 @@
 
 ### 7
 `nu=mu=kan memiyaš tepu kuitki šarā iyattat`
-> והדיבור היה עולה לי מעט.
-- **פירוק:** `memiyaš` – memiya- "word, speech, matter" ("והדיבור"); `tepu` – tepu- "little" ("מעט"); `šarā` – šarā "up" ("עולה").
-- **הקבלה:** [equivalent] `נָתַתִּי פָנַי אַרְצָה וְנֶאֱלָמְתִּי` (דניאל י:טו); `כְבַד פֶּה וּכְבַד לָשׁוֹן אָנֹכִי` (שמות ד:י) – אדם שדיבורו נלקח או כבד לפני האל. [equivalent] `דַּבֵּר אַתָּה עִמָּנוּ וְנִשְׁמָעָה` (שמות כ:טו) – הקולות והפחד: העם מבקש לא לשמוע עוד; המלך החתי מאבד את דבריו שלו.
+> ומעט־מה עלה אליי הדיבור.
+- **פירוק:** `memiyaš` – memiya- "word, speech, matter" ("והדיבור"); `tepu` – tepu- "little" ("ומעט"); `kuitki` – kuiški "anything, something" ("מה"); `šarā` – šarā "up" (preverb); `iyattat` – iya- "go", pret. 3sg mid., with šarā ("עלה").
+- **הקבלה:** [equivalent] `נָתַתִּי פָנַי אַרְצָה וְנֶאֱלָמְתִּי` (דניאל י:טו); `כְבַד פֶּה וּכְבַד לָשׁוֹן אָנֹכִי` (שמות ד:י) – אדם שדיבורו נלקח או כבד לפני האל. [equivalent] `דַּבֵּר אַתָּה עִמָּנוּ וְנִשְׁמָעָה` (שמות כ:טו) – הקולות והפחד: העם מבקש לא לשמוע עוד; אצל המלך החתי הדיבור שלו עצמו מתמעט.
 - **הערת שוליים:** כל מה שהמלך מספר על מה שאירע לו נאמר במשפטים אלה: הדיבור "התמעט", ואחר כך הפה "הלך לצד" (12). מן המחקר המודרני: יש שראו כאן שבץ מוחי.
 
 ### 8
@@ -58,7 +58,7 @@
 
 ### 10
 `nu=mu uit aši memiaš tešḫaniškiuwan tiyat`
-> בא הדבר ההוא והחל להופיע לי בחלומות שוב ושוב.
+> בא הדבר ההוא והחל להופיע לי תמיד בחלומות.
 - **פירוק:** `uit` – uwa- "come", pret. 3sg ("בא"); `aši` – aši "that" ("ההוא"); `memiaš` – memiya- "word, speech, matter" ("הדבר"); `tešḫaniškiuwan` – tešḫaniške- "appear in a dream", iterative ("להופיע לי בחלומות"); `tiyat` – tiya- "step; begin" (with the supine), pret. 3sg ("והחל").
 
 ### 11
@@ -72,7 +72,7 @@
 - **פירוק:** `KAxU-išš=a=mu=kan` – KA×U, aiš "mouth" ("פי"); `tapūša` – tapūša "to the side" ("לצד"); `pait` – pai- "go", pret. 3sg ("הלך").
 - **תרגומים:** HPM: "und mein Mund hörte auf zu funktionieren" – פירוש; בחתית כתוב `tapūša pait`, "הלך לצד".
 - **הקבלה:** [equivalent] `בַּחֲלוֹם חֶזְיוֹן לַיְלָה` (איוב לג:טו) `אָז יִגְלֶה אֹזֶן אֲנָשִׁים` (איוב לג:טז) – האל פונה בחלום אל מי שלא הבין את הפעם הראשונה.
-- **הערות:** המלך אומר זאת על עצמו: הוא הזניח את הדבר, והדבר שב בחלום, חזק יותר. רק אז הוא שואל את הָאֵלִים.
+- **הערות:** הסדר בטקסט: המלך הזניח את הדבר (8), הדבר הופיע בחלומות (10), הפה "הלך לצד" (12), ואז שאל באות (13).
 
 ### 13
 `nu ariyanun`
@@ -91,9 +91,10 @@
 
 ### 16
 `nu=šši GU4 pūḫugariš piyauanzi IZI-it waḫnumanzi MUŠEN{ḪI.A} waḫnummanzi SIxSÁ-at`
-> ונקבע באות לתת לו שׁוֹר־פּוּחוּגַרִי, להניף באש, להניף בציפורים.
-- **פירוק:** `GU4` – GU₄ "ox; cattle" ("שור־פוחוגרי"); `pūḫugariš` – pūḫugari- (a Hurrian ritual term), of an ox ("פוחוגרי"); `piyauanzi` – pai- "give", inf. ("לתת"); `IZI-it` – IZI, paḫḫur "fire", instr. ("באש"); `waḫnumanzi` – waḫnu- "turn, wave", inf. ("להניף"); `MUŠEN{ḪI.A}` – MUŠEN "bird" ("בציפורים"); `waḫnummanzi` – waḫnu- "turn, wave", inf. ("להניף"); `SIxSÁ-at` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3sg ("ונקבע").
+> ונקבע באות לתת לו שׁוֹר־פּוּחוּגַרִי, להניף באש, להניף ציפורים.
+- **פירוק:** `GU4` – GU₄ "ox; cattle" ("שור־פוחוגרי"); `pūḫugariš` – pūḫugari- (a Hurrian ritual term), of an ox ("פוחוגרי"); `piyauanzi` – pai- "give", inf. ("לתת"); `IZI-it` – IZI, paḫḫur "fire", instr. ("באש"); `waḫnumanzi` – waḫnu- "turn, wave", inf. ("להניף"); `MUŠEN{ḪI.A}` – MUŠEN "bird" ("ציפורים"); `waḫnummanzi` – waḫnu- "turn, wave", inf. ("להניף"); `SIxSÁ-at` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3sg ("ונקבע").
 - **הערת שוליים:** פּוּחוּגַרִי: שמו של השור בטקס, מלה זרה (חורית). לפי מה שנעשה בו, הוא נשלח במקום המלך; המילונים מפרשים "תחליף".
+- **תרגומים:** HPM: "mit Feuer zu umschwenken und mit Vögeln zu umschwenken"; בחתית האש היא הכלי (`IZI-it`), ול"ציפורים" אין סיומת כזאת.
 
 ### 17
 `GU4 pūḫugarin=ma ariyanun`
@@ -115,7 +116,7 @@
 `nu=ššan {d}UTU-ŠI ŠU-an daiš`
 > ושִׁמְשִׁי שָׂם עליו (את) היד,
 - **פירוק:** `{d}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ושמשי"); `ŠU-an` – ŠU, keššar- "hand" ("היד"); `daiš` – dai- "put, lay", pret. 3sg ("שם").
-- **הקבלה:** [equivalent] `וְסָמַךְ אַהֲרֹן אֶת שְׁתֵּי יָדָו עַל רֹאשׁ הַשָּׂעִיר הַחַי` (ויקרא טז:כא) – יד על בהמה חיה שנשלחת הלאה. [divergence] שם נאמרים על ראשה החטאים, והיא הולכת אל המדבר; כאן לא נאמר דבר (דיבורו של המלך אבד), והשור הולך אל האֵל, לבית הָאֵל בקוּמַנִּי.
+- **הקבלה:** [equivalent] `וְסָמַךְ אַהֲרֹן אֶת שְׁתֵּי יָדָו עַל רֹאשׁ הַשָּׂעִיר הַחַי` (ויקרא טז:כא) – יד על בהמה חיה שנשלחת הלאה. [divergence] שם נאמרים על ראשה החטאים, והיא הולכת אל המדבר; כאן לא נזכרים דברים, והשור הולך אל האֵל, לבית הָאֵל בקוּמַנִּי.
 
 ### 21
 `n=an=kan INA KUR {URU}kummanni parā nāer`
@@ -139,8 +140,8 @@
 
 ### 25
 `peran parā=ya=z apūn GE6-an IŠTU MUNUS-TI tiešḫaš`
-> ולפני כן, בלילה ההוא, נמנע מן האשה;
-- **פירוק:** `peran` – peran "before" ("ולפני"); `apūn` – apa- "that, he" ("ההוא"); `GE6-an` – GE₆ "night", acc. ("בלילה"); `MUNUS-TI` – MUNUS "woman", abl. ("האשה"); `tiešḫaš` – tešḫa- "abstain, keep away from", pret. 3sg ("נמנע").
+> ולפני כן, בלילה ההוא, נמנע מאשה;
+- **פירוק:** `peran` – peran "before" ("ולפני"); `apūn` – apa- "that, he" ("ההוא"); `GE6-an` – GE₆ "night", acc. ("בלילה"); `MUNUS-TI` – MUNUS "woman", abl. ("מאשה"); `tiešḫaš` – tešḫa- "abstain, keep away from", pret. 3sg ("נמנע").
 - **הקבלה:** [equivalent] `הֱיוּ נְכֹנִים לִשְׁלֹשֶׁת יָמִים אַל תִּגְּשׁוּ אֶל אִשָּׁה` (שמות יט:טו) – הימנעות ורחיצה לפני מגע עם האל.
 
 ### 26
@@ -163,11 +164,12 @@
 > שִׁמְשִׁי, אחרי שור־הפוחוגרי, במשך שבעה ימים מתרחץ בקדושה.
 - **פירוק:** `{D}UTU-ŠI=ma=za` – UTU-ŠI=ma=za (divine name) ("שמשי"); `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `EGIR-anda` – āppanda "after, behind" ("אחרי"); `U4` – U₄ "day" ("ימים"); `7.KAM` – 7{KAM} "seven"; "seventh" ("שבעה"); `šuppa` – šuppi- "pure, holy", adv. ("בקדושה"); `wa[ra]pzi` – warp- "wash, bathe", pres. 3sg ("מתרחץ").
 - **הקבלה:** [equivalent] `וְהַמְשַׁלֵּחַ אֶת הַשָּׂעִיר לַעֲזָאזֵל יְכַבֵּס בְּגָדָיו וְרָחַץ אֶת בְּשָׂרוֹ בַּמָּיִם` (ויקרא טז:כו) – רחיצה אחרי השילוח; שם מתרחץ המשלֵּח, כאן מי שבשבילו שולחים.
+- **הערות:** "מתרחץ" בהווה: כך בחתית (`warapzi`), בין פעלים בעבר. `INA U4 7.KAM` אפשר גם "ביום השביעי".
 
 ### 30
 `kuitman=ma GU4 pūḫugarin INA {URU}kummanni arnu[ir ]`
-> ובעוד הם מביאים את שור־הפוחוגרי אל קוּמַנִּי […],
-- **פירוק:** `kuitman=ma` – kuitman "while" ("ובעוד"); `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugarin` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `{URU}kummanni` – kummanni (name) ("קומני"); `arnu[ir` – arnu- "bring, transport" ("מביאים").
+> ובעוד הביאו את שור־הפוחוגרי אל קוּמַנִּי […],
+- **פירוק:** `kuitman=ma` – kuitman "while" ("ובעוד"); `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugarin` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `{URU}kummanni` – kummanni (name) ("קומני"); `arnu[ir` – arnu- "bring, transport", pret. 3pl ("הביאו").
 
 ### 31
 `[ kui]tmann=a=an pīe[r ]`
@@ -201,8 +203,8 @@
 
 ### 37
 `nu=za {d}UTU-ŠI [ … ]`
-> שִׁמְשִׁי […]
-- **פירוק:** `{d}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("שמשי").
+> ושִׁמְשִׁי […]
+- **פירוק:** `{d}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ושמשי").
 
 ### 38
 `[ … ]`
@@ -220,15 +222,15 @@
 ### 40
 `1 MUŠEN enummaši-ia 1 MUŠEN ari-ia itarki-ia 1 MUŠEN ari-ia mutri-ia 1 MUŠEN ini-ia iriri-ia 1 MUŠEN ilmi-ia parmi-ia 1 MUŠEN irilteḫi-ia 1 MUŠEN ulaḫulzi-ia 1 MUŠEN duwauanteḫi-ia 1 SÍLA taḫaši-ia duruši-ia 1 MUŠEN kibišši-ia punuḫunši-ia 1 MUŠEN tamerši-ia 1 MUŠEN tati-ia duwarni-ia 1 MUŠEN šerdiḫi-ia šerapiḫi-ia 1 MUŠEN anišḫi-ia pendiḫi-ia 1 SÍLA zuzumaki-ia`
 > ציפור אחת לאֶנוּמַשִּׁי, ציפור אחת לאַרִי ולאִיתַרְקִי, ציפור אחת לאַרִי ולמוּטְרִי, ציפור אחת לאִינִי ולאִירִירִי, ציפור אחת לאִילְמִי ולפַּרְמִי, ציפור אחת לאִירִילְתֶּחִי, ציפור אחת לאוּלַחוּלְזִי, ציפור אחת לדוּוַאוּאַנְתֶּחִי, טלה אחד לתַּחַשִׁי ולדוּרוּשִׁי, ציפור אחת לקִיבִּישִּׁי ולפּוּנוּחוּנְשִׁי, ציפור אחת לתַּמֶרְשִׁי, ציפור אחת לתַּתִי ולדוּוַרְנִי, ציפור אחת לשֶׁרְדִּיחִי ולשֶׁרַפִּיחִי, ציפור אחת לאַנִישְׁחִי ולפֶּנְדִיחִי, טלה אחד לזוּזוּמַקִי.
-- **פירוק:** `1` – 1 "one" ("אחד"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `enummaši-ia` – enumašši- (Hurrian) ("לאנומשי"); `1` – 1 "one" ("אחד"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ari-ia` – ari- (Hurrian) ("לארי"); `itarki-ia` – itarki- (Hurrian) ("ולאיתרקי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ari-ia` – ari- (Hurrian) ("לארי"); `mutri-ia` – mutri- (Hurrian) ("ולמוטרי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ini-ia` – ini- (Hurrian) ("לאיני"); `iriri-ia` – iriri- (Hurrian) ("ולאירירי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ilmi-ia` – ilmi- (Hurrian) ("לאילמי"); `parmi-ia` – parmi- (Hurrian) ("ולפרמי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `irilteḫi-ia` – irilteḫi- (Hurrian) ("לאירילתחי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ulaḫulzi-ia` – ulaḫulzi- (Hurrian) ("לאולחולזי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `duwauanteḫi-ia` – duwauanteḫi- (Hurrian) ("לדוואואנתחי"); `1` – 1 "one" ("אחת"); `SÍLA` – SILA₄ "lamb" ("טלה"); `taḫaši-ia` – taḫaši- (Hurrian) ("לתחשי"); `duruši-ia` – duruši- (Hurrian) ("ולדורושי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `kibišši-ia` – kibišši- (Hurrian) ("לקיבישי"); `punuḫunši-ia` – punuḫunši- (Hurrian) ("ולפונוחונשי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `tamerši-ia` – tamerši- (Hurrian) ("לתמרשי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `tati-ia` – tati- (Hurrian) ("לתתי"); `duwarni-ia` – duwarni- (Hurrian) ("ולדוורני"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `šerdiḫi-ia` – šerdiḫi- (Hurrian) ("לשרדיחי"); `šerapiḫi-ia` – šerapiḫi- (Hurrian) ("ולשרפיחי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `anišḫi-ia` – anišḫi- (Hurrian) ("לאנישחי"); `pendiḫi-ia` – pendiḫi- (Hurrian) ("ולפנדיחי"); `1` – 1 "one" ("אחת"); `SÍLA` – SILA₄ "lamb" ("טלה"); `zuzumaki-ia` – zuzumaki- (Hurrian) ("לזוזומקי").
+- **פירוק:** `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `enummaši-ia` – enumašši- (Hurrian) ("לאנומשי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ari-ia` – ari- (Hurrian) ("לארי"); `itarki-ia` – itarki- (Hurrian) ("ולאיתרקי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ari-ia` – ari- (Hurrian) ("לארי"); `mutri-ia` – mutri- (Hurrian) ("ולמוטרי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ini-ia` – ini- (Hurrian) ("לאיני"); `iriri-ia` – iriri- (Hurrian) ("ולאירירי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ilmi-ia` – ilmi- (Hurrian) ("לאילמי"); `parmi-ia` – parmi- (Hurrian) ("ולפרמי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `irilteḫi-ia` – irilteḫi- (Hurrian) ("לאירילתחי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `ulaḫulzi-ia` – ulaḫulzi- (Hurrian) ("לאולחולזי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `duwauanteḫi-ia` – duwauanteḫi- (Hurrian) ("לדוואואנתחי"); `1` – 1 "one" ("אחד"); `SÍLA` – SILA₄ "lamb" ("טלה"); `taḫaši-ia` – taḫaši- (Hurrian) ("לתחשי"); `duruši-ia` – duruši- (Hurrian) ("ולדורושי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `kibišši-ia` – kibišši- (Hurrian) ("לקיבישי"); `punuḫunši-ia` – punuḫunši- (Hurrian) ("ולפונוחונשי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `tamerši-ia` – tamerši- (Hurrian) ("לתמרשי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `tati-ia` – tati- (Hurrian) ("לתתי"); `duwarni-ia` – duwarni- (Hurrian) ("ולדוורני"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `šerdiḫi-ia` – šerdiḫi- (Hurrian) ("לשרדיחי"); `šerapiḫi-ia` – šerapiḫi- (Hurrian) ("ולשרפיחי"); `1` – 1 "one" ("אחת"); `MUŠEN` – MUŠEN "bird" ("ציפור"); `anišḫi-ia` – anišḫi- (Hurrian) ("לאנישחי"); `pendiḫi-ia` – pendiḫi- (Hurrian) ("ולפנדיחי"); `1` – 1 "one" ("אחד"); `SÍLA` – SILA₄ "lamb" ("טלה"); `zuzumaki-ia` – zuzumaki- (Hurrian) ("לזוזומקי").
 - **תרגומים:** המהדורה מציעה פירוש לכמה מהן: *enumaši* "הרגעה?", *taḫaši* ו־*duruši* "גבריות", *kibišši* "ישיבה על כיסא המלוכה", *punuḫunši* "גבורה", *tati* "אהבה", *pendiḫi* "ישר".
 - **הערות:** הרשימה מונה ציפורים וטלאים, אחד לכל עניין או לזוג עניינים.
 - **הערת שוליים:** רשימה של מלים חוריות: כל אחת היא מטרתו או עניינו של קורבן אחד. פירושן של רובן אינו ידוע, ולכן הן כתובות כמות שהן.
 
 ### 41
 `IŠTU [ … -i]t? warnumanzi kiššan SIxSÁ-andat`
-> מן […] לשרוף, כך נקבע באות.
-- **פירוק:** `warnumanzi` – warnu- "burn" ("לשרוף"); `kiššan` – kiššan "thus" ("כך"); `SIxSÁ-andat` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3sg ("נקבע").
+> מן […] לשרוף, כך נקבעו באות.
+- **פירוק:** `warnumanzi` – warnu- "burn" ("לשרוף"); `kiššan` – kiššan "thus" ("כך"); `SIxSÁ-andat` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3pl ("נקבעו").
 
 ### 42
 `nu=za maḫḫan [ … ] kuiš šu-[ … ]`
@@ -265,12 +267,12 @@
 
 ### 48
 `ANA {d}U ambašši 1 UDU keldi[-ia … ] 1 ⸢UDU⸣-ia ANA DINGIR{MEŠ} LÚ{MEŠ}=ma ANA ambašši k[el]di-ia=ma=šš[i] 1 UDU ANA {d}elluri (Text B add.: {d}abari) ANA x[ … -]ašši 1 UD[U] elmašši[ … ] 1 GU4 1 UDU ANA {GIŠ}BANŠUR anzāi ANA {d}U 1 GU4 2 UDU[ … ] ANA {d}elluri=ma x [ … ] 1 UDU ANA DINGIR{MEŠ} ABI=ŠU=ma 1 GU4 1 UDU x[ … ]`
-> לאֵל הַסְּעָרָה, לאַמְבַּשִּׁי, כבש אחד, לקֶלְדִי […] וכבש אחד; ולָאֵלִים הזכרים, לאַמְבַּשִּׁי ולקֶלְדִי, כבש אחד; לאֶלּוּרִי (נוסח ב מוסיף: אַבַּרִי) ל[…] כבש אחד, אֶלְמַשִּׁי […]; שור אחד וכבש אחד לשולחן, לאַנְזָאִי; לאֵל הַסְּעָרָה שור אחד ושני כבשים; […] ולאֶלּוּרִי […] כבש אחד; ולָאֵלִים של אביו שור אחד (ו)כבש אחד […].
+> לאֵל הַסְּעָרָה, לאַמְבַּשִּׁי, כבש אחד, לקֶלְדִי […] וכבש אחד; ולָאֵלִים הזכרים, לאַמְבַּשִּׁי ולקֶלְדִי, לו כבש אחד; לאֶלּוּרִי (נוסח ב מוסיף: אַבַּרִי) ל[…] כבש אחד, אֶלְמַשִּׁי […]; שור אחד וכבש אחד לשולחן, לאַנְזָאִי; לאֵל הַסְּעָרָה שור אחד ושני כבשים; […] ולאֶלּוּרִי […] כבש אחד; ולָאֵלִים של אביו שור אחד (ו)כבש אחד […].
 - **פירוק:** `{d}U` – U (divine name) ("לאל הסערה"); `ambašši` – ambašši- (Hurrian), a burnt offering ("לאמבשי"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("כבש"); `keldi[-ia` – keldi- (Hurrian), "well-being" offering ("לקלדי"); `1` – 1 "one" ("אחד"); `⸢UDU⸣-ia` – UDU{ḪI.A} "sheep" ("וכבש"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("ולאלים"); `LÚ{MEŠ}=ma` – LÚ "man", pl.: of the male gods ("הזכרים"); `ambašši` – ambašši- (Hurrian), a burnt offering ("לאמבשי"); `k[el]di-ia=ma=šš[i]` – keldi- (Hurrian), "well-being" offering ("ולקלדי"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("כבש"); `{d}elluri` – elluri (name) ("לאלורי"); `{d}abari)` – abari) (name) ("אברי"); `1` – 1 "one" ("אחד"); `UD[U]` – UDU{ḪI.A} "sheep" ("כבש"); `elmašši[` – elmašši- (Hurrian) ("אלמשי"); `1` – 1 "one" ("אחד"); `GU4` – GU₄ "ox; cattle" ("שור"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("וכבש"); `{GIŠ}BANŠUR` – {GIŠ}BANŠUR "table" ("לשולחן"); `anzāi` – anzāi- (Hurrian) ("לאנזאי"); `{d}U` – U (divine name) ("לאל הסערה"); `1` – 1 "one" ("אחד"); `GU4` – GU₄ "ox; cattle" ("שור"); `2` – 2 "two" ("ושני"); `UDU[` – UDU{ḪI.A} "sheep" ("כבשים"); `{d}elluri=ma` – elluri=ma (name) ("ולאלורי"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("כבש"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("ולאלים"); `ABI=ŠU=ma` – ABU "father" + "his" + -ma ("אביו"); `1` – 1 "one" ("אחד"); `GU4` – GU₄ "ox; cattle" ("שור"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("וכבש").
 - **הערות:** אַמְבַּשִּׁי וקֶלְדִי הם שמות חוריים של קורבנות, המוכרים מטקסי קיזוותנה.
 
 
-## § §4 – מה שהמלך נגע בו באותו יום
+## § §4 – הבגדים והמרכבה של יום הרעם; ומה שלא נלקח
 
 ### 49
 `ANA GU4 pūḫugari=ma=kan kuedani U4-ti ANA {d}UTU [ (…) ] teḫḫun`
@@ -291,6 +293,7 @@
 `nu=kan apē=ia {TÚG}NÍG.LÁM{MEŠ} anda [a]ppanda QADU {TÚG}E.ÍB.GÍR {KUŠ}E.SIR ITTI ŠU-ti parā nāer? n=at pēter`
 > גם את בגדי הפאר ההם, כלולים (כולם), עם חגורת הפגיון, הנעליים (ו)*הציוד*, הוציאו, ונשאו אותם.
 - **פירוק:** `apē=ia` – apa- "that", pl. + -a "too" ("ההם"); `{TÚG}NÍG.LÁM{MEŠ}` – {TÚG}NÍG.LÁM "festive garment" ("בגדי הפאר"); `anda` – anda "in" (preverb) ("כלולים"); `{TÚG}E.ÍB.GÍR` – {TÚG}E.ÍB "belt" ("חגורת הפגיון"); `{KUŠ}E.SIR` – {KUŠ}E.SIR "shoe" ("הנעליים"); `ŠU-ti` – ŠU-ti, here "equipment"(?) (HPM "Zurüstung") ("הציוד"); `nāer?` – nai- "turn, send", pret. 3pl ("הוציאו"); `pēter` – peda- "carry", pret. 3pl ("ונשאו").
+- **הערות:** "הציוד": כתוב `ITTI ŠU-ti`, מלה במלה "עם היד"; הפירוש לפי המהדורה ("Zurüstung"), ואינו ודאי.
 
 ### 53
 `{GIŠ}GIGIR=ia=kan tūriyan QADU {GIŠ}BAN {KUŠ}MÁ.URU.URU5 ANŠE.KUR.RA{ḪI.A} parā nāer n=at pennir`
@@ -309,8 +312,8 @@
 
 ### 56
 `šaštiyazz=a=kan kuedani šeškeškinun`
-> וגם על המיטה אשר עליה הייתי ישן,
-- **פירוק:** `šaštiyazz=a=kan` – šašta- "bed" ("המיטה"); `kuedani` – kui- "which", dat. ("אשר"); `šeškeškinun` – šeške-, iterative of šeš- "sleep" ("ישן").
+> וגם מן המיטה אשר עליה הייתי ישן,
+- **פירוק:** `šaštiyazz=a=kan` – šašta- "bed", abl. ("המיטה"); `kuedani` – kui- "which", dat. ("אשר"); `šeškeškinun` – šeške-, iterative of šeš- "sleep" ("ישן").
 
 ### 57
 `IŠTU {URUDU}ÁBxA=ia=za=kan kuiēzza arreškinun`
@@ -319,7 +322,7 @@
 
 ### 58
 `kuitta=ia imma ŪNUTUM anda weriyan ēšta`
-> וגם כל כלי אחר אשר נזכר בזה, –
+> וגם כל כלי (אחר) אשר נזכר בזה, –
 - **פירוק:** `kuitta=ia` – kuitta "each, every thing" ("כל"); `ŪNUTUM` – UNŪTU "implement, vessel" (Akkadogram) ("כלי"); `weriyan` – (anda) weriya- "call in, mention", part. ("נזכר").
 
 ### 59
@@ -361,7 +364,7 @@
 `nu kē {TÚG}NÍG.LÁM{MEŠ} anda appanda {GIŠ}GIGIR=ia tūriyan apātt=a dāer`
 > את בגדי הפאר האלה, כלולים (כולם), וגם את המרכבה הרתומה, גם אותם לקחו.
 - **פירוק:** `kē` – kā- "this", n. pl. ("האלה"); `{TÚG}NÍG.LÁM{MEŠ}` – {TÚG}NÍG.LÁM "festive garment" ("בגדי הפאר"); `anda` – anda "in" (preverb) ("כלולים"); `{GIŠ}GIGIR=ia` – {GIŠ}GIGIR "chariot" ("המרכבה"); `tūriyan` – turiya- "harness", part. ("הרתומה"); `apātt=a` – apa- "that", n. + -a "too" ("גם אותם"); `dāer` – dā- "take, begin" (with the supine), pret. 3pl ("לקחו").
-- **הערות:** הדברים שהיו על המלך ותחתיו בשעת הרעם הולכים עם השור; השולחן, הגביע, המיטה והאגן נשארים. נראה שהטקס שואל רק על יום הרעם.
+- **הערות:** הדברים שהיו על המלך ותחתיו בשעת הרעם הולכים עם השור; השולחן, הגביע, המיטה והאגן נשארים. הכתוב תולה את ההבדל ביום הרעם (61–66).
 
 
 ## § §5 – הכתוב בלוח העץ; אם ימות השור בדרך
@@ -373,8 +376,9 @@
 
 ### 68
 `nu ŠA GU4 pūḫugari GIM-an SISKUR annalaz IŠTU {GIŠ}LĒ’U gulaššan`
-> וכפי שהטקס של שור־הפוחוגרי חקוק מאז בלוח העץ,
-- **פירוק:** `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `GIM-an` – GIM-an, māḫḫan "as; when" ("וכפי שהטקס"); `SISKUR` – SÍSKUR "ritual, offering" ("שהטקס"); `annalaz` – annala- "old, former", abl. ("מאז"); `{GIŠ}LĒ’U` – {GIŠ}LĒʾU "wooden tablet" (Akkadogram) ("בלוח העץ"); `gulaššan` – gulš- "engrave, inscribe", part. ("חקוק").
+> וכפי שהטקס של שור־הפוחוגרי חקוק בלוח העץ הישן,
+- **פירוק:** `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `GIM-an` – GIM-an, māḫḫan "as; when" ("וכפי שהטקס"); `SISKUR` – SÍSKUR "ritual, offering" ("שהטקס"); `annalaz` – annala- "old, former", abl. ("הישן"); `{GIŠ}LĒ’U` – {GIŠ}LĒʾU "wooden tablet" (Akkadogram) ("בלוח העץ"); `gulaššan` – gulš- "engrave, inscribe", part. ("חקוק").
+- **תרגומים:** HPM: "früher auf der Tafel". `annalaz` אפשר לקרוא "מלפנים", תואר הפועל, או "הישן", תואר ללוח העץ; כך גם ב־70. קריאתנו.
 
 ### 69
 `išḫiūll=a=šši GIM-an iyan`
@@ -383,8 +387,8 @@
 
 ### 70
 `ANA DINGIR-LIM=ia SÍSKUR ambašši keldi=ia annalaz IŠTU {GIŠ}LĒ’I GIM-an iyan`
-> וכפי שגם הטקס לָאֵל, אַמְבַּשִּׁי וקֶלְדִי, עשוי מאז בלוח העץ, –
-- **פירוק:** `DINGIR-LIM=ia` – DINGIR-LIM "god" ("לאל"); `SÍSKUR` – SÍSKUR "ritual, offering" ("הטקס"); `ambašši` – ambašši- (Hurrian), a burnt offering ("אמבשי"); `keldi=ia` – keldi- (Hurrian), "well-being" offering ("וקלדי"); `annalaz` – annala- "old, former", abl. ("מאז"); `{GIŠ}LĒ’I` – {GIŠ}LĒʾU "wooden tablet" (Akkadogram) ("בלוח העץ"); `GIM-an` – GIM-an, māḫḫan "as; when" ("וכפי שגם"); `iyan` – iya- "do, make", part. ("עשוי").
+> וכפי שגם הטקס לָאֵל, אַמְבַּשִּׁי וקֶלְדִי, עשוי בלוח העץ הישן, –
+- **פירוק:** `DINGIR-LIM=ia` – DINGIR-LIM "god" ("לאל"); `SÍSKUR` – SÍSKUR "ritual, offering" ("הטקס"); `ambašši` – ambašši- (Hurrian), a burnt offering ("אמבשי"); `keldi=ia` – keldi- (Hurrian), "well-being" offering ("וקלדי"); `annalaz` – annala- "old, former", abl. ("הישן"); `{GIŠ}LĒ’I` – {GIŠ}LĒʾU "wooden tablet" (Akkadogram) ("בלוח העץ"); `GIM-an` – GIM-an, māḫḫan "as; when" ("וכפי שגם"); `iyan` – iya- "do, make", part. ("עשוי").
 
 ### 71
 `n=at QĀTAMMA ēššanzi`
@@ -404,18 +408,18 @@
 
 ### 74
 `n=at GIM-an apēya [ …-a]nzi`
-> כפי שאותו שם […],
+> כפי שאותו שָׁם […],
 - **פירוק:** `GIM-an` – GIM-an, māḫḫan "as; when" ("כפי שאותו"); `apēya` – apiya "there" ("שם").
 
 ### 75
 `nu tamain GU4 pūḫugarin apezza unuwašḫaz unu[wandan n]annanzi`
-> שור־פוחוגרי אחר, מקושט בתכשיט ההוא, מובילים,
-- **פירוק:** `tamain` – tamai- "other" ("אחר"); `GU4` – GU₄ "ox; cattle" ("שור־פוחוגרי"); `pūḫugarin` – pūḫugari- (a Hurrian ritual term), of an ox ("פוחוגרי"); `apezza` – ? ("ההוא"); `unuwašḫaz` – unuwašḫa- "ornament" ("בתכשיט"); `unu[wandan` – unuwant- "adorned", acc. ("מקושט"); `n]annanzi` – nanna- "drive", pres. 3pl ("מובילים").
+> שור־פוחוגרי אחר, מקושט בתכשיט ההוא, נוהגים,
+- **פירוק:** `tamain` – tamai- "other" ("אחר"); `GU4` – GU₄ "ox; cattle" ("שור־פוחוגרי"); `pūḫugarin` – pūḫugari- (a Hurrian ritual term), of an ox ("פוחוגרי"); `apezza` – apa- "that", abl. ("ההוא"); `unuwašḫaz` – unuwašḫa- "ornament" ("בתכשיט"); `unu[wandan` – unuwant- "adorned", acc. ("מקושט"); `n]annanzi` – nanna- "drive", pres. 3pl ("נוהגים").
 
 ### 76
 `nu apūš (Text A: tamauš) unašḫuš [ … ap]edani ITTI GU4 pūḫugari warnuwanzi`
 > ואת התכשיטים ההם […] עם שור־הפוחוגרי ההוא שורפים.
-- **פירוק:** `apūš` – apa- "that, he" ("ההוא"); `unašḫuš` – unuwašḫa- "ornament", acc. pl. ("התכשיטים"); `ap]edani` – apa- "that, he" ("ההם"); `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `warnuwanzi` – warnu- "burn" ("שורפים").
+- **פירוק:** `apūš` – apa- "that, he", acc. pl. ("ההם"); `unašḫuš` – unuwašḫa- "ornament", acc. pl. ("התכשיטים"); `ap]edani` – apa- "that, he", dat. ("ההוא"); `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `warnuwanzi` – warnu- "burn" ("שורפים").
 - **נוסחים:** עותק A: "ואת התכשיטים האחרים" (*tamauš*).
 
 
@@ -423,7 +427,7 @@
 
 ### 77
 `D[UB … ]x.KAM QATI Š[A murš]ili`
-> לוח […], גמור. של מוּרְשִׁילִי […]
+> לוח […], גמור. של מוּרְשִׁילִי
 - **פירוק:** `D[UB` – DUB "tablet" ("לוח"); `QATI` – QATI "finished" (Akkadogram) ("גמור"); `murš]ili` – Muršili (name) ("מורשילי").
 
 ### 78

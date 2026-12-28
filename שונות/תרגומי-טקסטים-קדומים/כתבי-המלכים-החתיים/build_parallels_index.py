@@ -20,7 +20,7 @@ PROJECTS = {
     "3-הצהרת-תליפינו": [("TP", "the Proclamation of Telipinu, CTH 19")],
     "4-האפולוגיה-של-חתושילי-השלישי": [("AH", "the Apology of Ḫattušili III, CTH 81")],
     "5-דברי-עשר-השנים-של-מורשילי": [("TY", "the Ten-Year Annals of Muršili II, CTH 61.I")],
-    "6-מורשילי-המלכה-והדיבור-שאבד": [("TW", "Muršili II and the Tawananna, CTH 70"), ("SP", "Muršili II's lost speech, CTH 486")],
+    "6-מורשילי-המלכה-והדיבור-שהתמעט": [("TW", "Muršili II and the Tawananna, CTH 70"), ("SP", "Muršili II's lost speech, CTH 486")],
     "7-מעשי-שופילוליומה": [("DS", "the Deeds of Šuppiluliuma, CTH 40")],
 }
 KEYS = [kn for ks in PROJECTS.values() for kn in ks]

@@ -114,7 +114,7 @@ P_HAT = os.path.join(KINGS, "2-ימי-חתושילי-הראשון")
 P_TEL = os.path.join(KINGS, "3-הצהרת-תליפינו")
 P_APO = os.path.join(KINGS, "4-האפולוגיה-של-חתושילי-השלישי")
 P_TENY = os.path.join(KINGS, "5-דברי-עשר-השנים-של-מורשילי")  # Round 16 run 4 (2026-12-28): the Hittite kings speak (II)
-P_STEP = os.path.join(KINGS, "6-מורשילי-המלכה-והדיבור-שאבד")
+P_STEP = os.path.join(KINGS, "6-מורשילי-המלכה-והדיבור-שהתמעט")
 P_DEED = os.path.join(KINGS, "7-מעשי-שופילוליומה")
 P_OATH = os.path.join(LAWS, "10-השבועות-הצבאיות")  # Round 14 run 3 (2026-12-26): the military oaths, the king's instructions
 P_WORD = os.path.join(LAWS, "11-דברי-המלך-למשרתיו")
@@ -212,7 +212,7 @@ UNITS = {
     # Round 16 run 4 (2026-12-28): Muršili II and his father's Deeds – our composites, and HPM's score of CTH 486
     "TY": (P_TENY, "דברי עשר השנים של מוּרְשִׁילִי השני (CTH 61.I)", "comp", "composite-TY.tsv", "CTH-61"),
     "TW": (P_STEP, "מוּרְשִׁילִי נגד תַּוַנַּנָּה (CTH 70)", "comp", "composite-TW.tsv", "CTH-70"),
-    "SP": (P_STEP, "הדיבור שאבד למוּרְשִׁילִי (CTH 486)", "besrit", "HPM/BESRIT--CTH-486", "CTH-486"),
+    "SP": (P_STEP, "הדיבור שהתמעט למוּרְשִׁילִי (CTH 486)", "besrit", "HPM/BESRIT--CTH-486", "CTH-486"),
     "DS": (P_DEED, "מעשי שׁוּפִּילוּלִיוּמָה (CTH 40)", "comp", "composite-DS.tsv", "CTH-40"),
     # Round 14 run 3 (2026-12-26): the military oaths and the royal instructions – HPM for OS2 and RD, else our composites
     "OS1": (P_OATH, "השבועה הצבאית הראשונה (CTH 427)", "comp", "composite-OS1.tsv", "CTH-427"),
