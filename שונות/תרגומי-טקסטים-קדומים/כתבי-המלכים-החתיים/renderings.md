@@ -640,4 +640,5 @@ MU-*anni=ma* `ובשנה (שלאחריה)`; É LUGAL `בית המלך`; *parā n
 *gimmandariya-* `שהה בחורף`; *dannattaḫḫ-* `עשה שומם`; *kāri tiya-* `נענה`; *parā ḫandandatar* `הנהגתו הישרה`.
 **Kings:** the opening `[כֹּה] (אומר) שִׁמְשִׁי, …`; *kuitman nāwi* `בעוד טרם`; DUMU-*la-* `ילד`; *tepnu-* `השפיל`; TI-*nu-* `יְחַיֶּה`; *ašandul-* `חיל־מצב`; *šakuwantariya-* `בטל`; EGIR-*an tiya-* + dat. of a rite `פנה לטפל ב־`, of a person `התייצב מאחורי`; *kattan tiya-* `התייצב לצד`; {LÚ}ṬĒMU `שליח`; *uiya-* `שיגר`; *ḫatrai-* `כתב`;
 *uppa-* `העביר`; *iwar* `כדרך`; EZEN₄ MU-TI `חג השנה`. Kaška is a feminine singular (`קַשְׁקָה … נעשתה לי אויבת`).
+*namma* + UL `לא … עוד` / `ושוב … לא`; *namma* opening the main clause after *māḫḫan* `אז`, else `ועוד`; *āppan ēp-* `נצמד אל … מאחור`; participle + *ḫark-* = the Hebrew past, no continuous form (Reviewer 1, 2026-12-28); EN{MEŠ} KÙ.BABBAR-*aš* `וַאֲדוֹנֵי חַתּוּשָׁה`, vocalized; *nāwi* `טרם`; *daliya-* `הותיר`; *ḫūdāk* `מיד`, `פתאום` where a thing breaks in (TY 30.2).
 ***kalmišana-*** (GIŠ): `*אוּד*`; in the myths the hearth logs `הגזרים` (AZ 46, 69; MU 242); "bolt", "meteorite" stand in a note only.

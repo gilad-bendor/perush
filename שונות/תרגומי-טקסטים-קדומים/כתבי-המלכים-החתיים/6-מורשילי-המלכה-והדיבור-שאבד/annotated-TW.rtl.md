@@ -347,8 +347,8 @@
 
 ### 6.2
 `EZEN₄ ḫal-zi-ia-u-wa-aš ta-ra-a-an ⸢ḫar⸣-ta pé-eš-ta-ma-an-ši na-a-ú-i`
-> חג של קריאה הבטיח, ועוד לא נתן לה אותו;
-- **פירוק:** `EZEN₄` – EZEN₄ "festival" ("חג"); `ḫal-zi-ia-u-wa-aš` – ḫalzai- "call", verbal noun, gen. ("קריאה"); `ta-ra-a-an` – tar- "say, promise", part. (with ḫark-) ("הבטיח"); `pé-eš-ta-ma-an-ši` – pai- "give", pret. 3sg + "it to her" ("נתן"); `na-a-ú-i` – nāwi "not yet" ("ועוד לא").
+> חג של קריאה הבטיח, וטרם נתן לה אותו;
+- **פירוק:** `EZEN₄` – EZEN₄ "festival" ("חג"); `ḫal-zi-ia-u-wa-aš` – ḫalzai- "call", verbal noun, gen. ("קריאה"); `ta-ra-a-an` – tar- "say, promise", part. (with ḫark-) ("הבטיח"); `pé-eš-ta-ma-an-ši` – pai- "give", pret. 3sg + "it to her" ("נתן"); `na-a-ú-i` – nāwi "not yet" ("וטרם").
 
 ### 6.3
 `na-aš am-mu-uk na-ak-ke-e-eš-ta-at nu I-NA {URU}ki-iz-zu-wa-at-na pa-a-⸢un⸣`
