@@ -181,7 +181,7 @@ def rows(key):
         else:
             continue
         for lab, segs in ents:
-            segs = [GAP.sub("[…]", x) for x in segs]
+            segs = [re.sub(r"(?:\. ?){3,}(?=\w)", "[…] ", GAP.sub("[…]", x)) for x in segs]
             toks = [t for s in segs for t in tokens(s)]
             mark = "H" if key == "VS" and lab in VS_FROM_H else "S" if key == "VS" and lab == "15.5" else "P" if "p." in lab else ""
             out.append({"label": lab, "text": " / ".join(segs), "segs": segs, "mark": mark, "toks": toks, "words": []})
