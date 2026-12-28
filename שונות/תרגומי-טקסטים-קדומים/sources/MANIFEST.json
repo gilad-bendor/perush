@@ -31135,6 +31135,266 @@
      "a0bcd217eed5d7c035966ea1151bad7fb2b785cb54cf4251b90789b7b9b53194"
     ]
    }
+  },
+  {
+   "id": "DEAPS/raw/11441.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11441",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11441.html": [
+     66523,
+     "abfa4089bd39e3a374f435157d92cf377a05d354a4e6839ff7ea47ffa062e1c8"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11442.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11442",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11442.html": [
+     42595,
+     "34ae461133580afe5561a9873fb043c2aa973cf3c958bcbca4afe0630b38a824"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11443.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11443",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11443.html": [
+     46739,
+     "d3bc651fc7b34b627ea69fa1fa5464e33f55dad8860687e07827a032c8b51cb4"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11444.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11444",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11444.html": [
+     54011,
+     "aaf37250c99343e7acd607032be51eba1651a89fe62101adbd6fea6b2a24fe60"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11445.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11445",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11445.html": [
+     49066,
+     "724c13fee17bb131d782d73bcf1aa9cce554db3f804d7aa796459d8e8f90e57a"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11446.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11446",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11446.html": [
+     45310,
+     "80326e2aa9be4bfc0c8b0698f9c2c6478681defb57946b026dc690be31f2cd9b"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11447.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11447",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11447.html": [
+     45567,
+     "7b8789324dccb2abd64c6f97b51e6cf38d67e944b25736ee292ffdf8dae15a6f"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11450.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11450",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11450.html": [
+     110526,
+     "6a1239366b06167e5f0ba768ab4e3ad7880271517cd1782e8485bf4cf5a5035e"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11453.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11453",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11453.html": [
+     63773,
+     "8a58fc4b1a0469d1c8391ef04522b1a345d62b0ba4039aa3ad54ef547f3ab0c8"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11454.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11454",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11454.html": [
+     157860,
+     "e76ecf924097e7ca211226fa38d40ef273cbd5114d8be0bbe45a8ab666221412"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11464.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11464",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11464.html": [
+     104457,
+     "f992c279f6f6d607d751e6c38f5d5117372dbf9b298231b3c0fe78a53a9bc09f"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11642.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11642",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11642.html": [
+     146011,
+     "e133606011015088b0c4a662fc442e43bc3adf203fa30fd33f6a33acfd47bf7b"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11654.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11654",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11654.html": [
+     233519,
+     "d6057d452755a47b3133842d08c390340936e012761b99e8c75d5bc8c29e2ef7"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11655.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11655",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11655.html": [
+     191024,
+     "44de2bd5ed94eefc1da8d54ad30ef45d78fabf558ec025beab7506b4d84f9783"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11656.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11656",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11656.html": [
+     78058,
+     "bbd7c853289e78849873465947e17fa879a8e857fc1c67b932a9eb0aa564602a"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11657.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11657",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11657.html": [
+     57208,
+     "6a0ba9d3de51035303c1696ca44327ce2f093bbe9fa50249dbd85a2e2bf3a7e4"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11658.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11658",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11658.html": [
+     37169,
+     "3c368967adcd19b2fe4e62f69dfa0e28ad3a25b98c230a7a2fdcf40743eb4801"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11665.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11665",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11665.html": [
+     24848,
+     "17c6790f1faa92db1c8557cecd06b1798a4891cbb613c92d7af3d551eabfc515"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11666.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11666",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11666.html": [
+     24848,
+     "652c41d8ecee5a85b9ce5d2607f571de98b602ae4c0d083be847ddc51fe5020f"
+    ]
+   }
+  },
+  {
+   "id": "DEAPS/raw/11668.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://deaps.osu.edu/text_objects/11668",
+   "note": "DEAPS record (no licence: consult only; Round 16 run 6)",
+   "files": {
+    "DEAPS/raw/11668.html": [
+     89325,
+     "5fcbac3bf5459ea2009722e2db0115e251409dc46fb8993f413c5ca240b4b53b"
+    ]
+   }
   }
  ]
 }

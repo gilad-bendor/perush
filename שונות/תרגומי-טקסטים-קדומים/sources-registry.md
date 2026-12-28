@@ -501,6 +501,17 @@ Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_o
 - **ETCSL 5.7.1** Enlil and Nam-zid-tara (`sources/ETCSL/5.7.1--Enlil-and-Namzidtara/`, committed), the Sumerian story; 5.2.5 (already here) for the Ballad.
 - Not consulted (©, not on disk): Streck/Wasserman 2014, Foster/George 2020 and Greenstein 2025 (A Father and his Son), George 2009, Wasserman 2013, Streck/Wasserman 2016, Cohen 2013, Alster 2005.
 
+### 4.4ao Words in stone II: Phoenician and Old Aramaic (`מילים-באבן/` projects 5–9; Round 16 run 6, 2026-12-28)
+| Folder | What |
+|---|---|
+| `Cooke-1903--North-Semitic-Inscriptions/` | G. A. Cooke, *A Text-Book of North-Semitic Inscriptions* (PD): nos. 3–5, 61–65, 69, keyed by us from the page images; `corrections--phoenician-aramaic.tsv` = every letter where we leave an editor, and why. archive.org `textbookofnorths00cookuoft` lacks pp. 159–160; `b31365048` is whole. |
+| `Lidzbarski-1915--Ephemeris-III/` | *Ephemeris für semitische Epigraphik* III (PD): Zakkur pp. 3–4, Kilamuwa pp. 222–223. The scan `ephemerisfursemi313unse` ends at p. 216; `32882013556066-ephemerisfursem` goes on. |
+| `Dussaud-1924--Ahiram/` | the first edition of Aḥiram's coffin (*Syria* 5; PD in the US). |
+| `Wikipedia--Phoenician-inscriptions/` | Yeḥimilk, Elibaʿal, Shipiṭbaʿal (CC BY-SA 4.0). |
+| `DEAPS/` | twenty more records (KAI 1–24, 202, 214–216, 228), **no licence – consulted, git-ignored**; 11665–11666 (Nerab) hold no text. |
+
+**No open edition found:** Karatepe's Phoenician side (KAI 26), the lower corner of Yeḥawmilk's stele. Wikipedia answers 429 to quick requests: one every half minute.
+
 ## 9. Paid sources
 
 Buying is the user's decision; ask before assuming. Status as of 2026-10-16, ranked by value for the current work:
