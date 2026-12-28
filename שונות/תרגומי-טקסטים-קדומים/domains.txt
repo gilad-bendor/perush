@@ -111,3 +111,5 @@ sae.saw-leipzig.de
 # Added 2026-12-28 (Round 15 run 3, the Zhuangzi): Eno 2019 (Indiana University) and Mair 1994 (Sino-Platonic Papers).
 scholarworks.iu.edu
 sino-platonic.org
+# Added 2026-12-28 (Round 16 run 3, the Old Persian inscriptions): Livius.org (rank 3).
+www.livius.org

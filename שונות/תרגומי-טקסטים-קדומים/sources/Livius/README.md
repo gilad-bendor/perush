@@ -14,3 +14,10 @@ The `[11.n]` markers roughly follow the traditional (Thompson/Kovacs) count. The
 
 ## Assessment
 This is the same text as Kovacs, but the line markers make it the handiest way to locate Kovacs lines. It adds no independent philological value.
+
+# Livius.org – the Old Persian inscriptions (`old-persian/`, Round 16 run 3, 2026-12-28)
+- **Pages:** `db-01.html` … `db-46.html` = https://www.livius.org/sources/content/behistun-persian-text/behistun-t-<NN>/ ; the others =
+  https://www.livius.org/sources/content/achaemenid-royal-inscriptions/<name>/ . DSab and DZc answered 404.
+- **Copyright:** © Livius.org (Jona Lendering). Git-ignored. The Behistun English is an adaptation of King and Thompson 1907.
+- **Use:** rank 3 only, behind `persian_tools.py rank3 KEY §`, which refuses it until our line stands. The pages for DB §§ 6, 20, 21,
+  36–40 gave no English.
