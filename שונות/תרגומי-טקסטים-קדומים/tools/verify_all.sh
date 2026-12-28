@@ -68,8 +68,14 @@ egypt	חכמה-ובריאה-במצרים/egypt_tools.py verify --strict
 egypt-self	חכמה-ובריאה-במצרים/egypt_tools.py selftest
 ebers-check	חכמה-ובריאה-במצרים/ebers_tables.py check
 ebers-self	חכמה-ובריאה-במצרים/ebers_tables.py selftest
+chuci	שירי-הדרום-של-סין/chu_tools.py verify all --strict
+chuci-self	שירי-הדרום-של-סין/chu_tools.py selftest
+masters	חכמי-סין-העתיקה/masters_tools.py verify all --strict
+masters-self	חכמי-סין-העתיקה/masters_tools.py selftest
 hesiod	הסיודוס/hesiod_tools.py verify --strict
 hesiod-self	הסיודוס/hesiod_tools.py selftest
+greek-law	חוק-ומוות-ביוון/greek_law_tools.py verify --strict
+greek-law-self	חוק-ומוות-ביוון/greek_law_tools.py selftest
 luwian	כתבי-כרכמיש-ושכנותיה/luwian_tools.py verify --strict
 luwian-self	כתבי-כרכמיש-ושכנותיה/luwian_tools.py selftest
 edda	האדה-השירית/edda_tools.py verify --strict

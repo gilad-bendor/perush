@@ -262,7 +262,7 @@
 - **פירוק:** `{LÚ.MEŠ}lūlaḫiaš=šan` – {LÚ}lulaḫi-, mountain people, gen. pl. + local particle ("של אנשי הלולחי"); `ḫupruš` – ḫupra-, a garment (HPM "Mäntel", eDiAna "cloak"), acc. pl. c. ("גלימות"); `kuiēš` – kui- "which, who", nom. pl. c. ("אשר"); `išḫiantiš` – išḫiya- "bind", ptcp., nom. pl. c. ("קשורות עליהם").
 - **תרגומים:** HPM: "welche umwunden sind mit Mänteln der Bergbewohner". eDiAna מפרש את *ḫupra-* "cloak", ומביא פירושים אחרים למשפט.
 - **הערות:** *lulaḫi-* הם אנשי ההרים.
-- **הערת שוליים:** הלוּלַחִי: אנשי ההרים. כאן הם אנשים (39), ובשורה 100 אלים נקראים כך.
+- **הערת שוליים:** הלוּלַחִי: אנשי ההרים. בשורה 100 כתוב לפני שמם הסימן של אל.
 
 ## § 8 – "בואו ואכלו, ואנחנו נישבע"
 
@@ -608,17 +608,18 @@
 
 ### 100
 `{D}Lūlaḫinzaštar ḫūpparaza kuinzi ḫišḫiyanti`
-> {לווית} (אֵלֵי) הלולחי, אשר קושרים *גלימות* –
-- **פירוק:** `{D}Lūlaḫinzaštar` – (Luw.) lūlaḫi(ya)- "of the mountain people" (eDiAna), nom. pl. c. + particles ("אלי הלולחי"); `ḫūpparaza` – (Luw.) ḫuppar(a)- "cloak" (eDiAna), acc. pl. c. ("גלימות"); `kuinzi` – (Luw.) kui- "which, who", nom. pl. c. ("אשר"); `ḫišḫiyanti` – (Luw.) ḫišḫiya- "bind" (eDiAna), pres. 3pl ("קושרים").
-- **הערות:** מקביל לשורה החתית 39; שם הגלימות הן "של אנשי הלולחי", וכאן הלולחי עצמם "קושרים" אותן.
+> {לווית} אשר קושרים *גלימות* של אנשי הלולחי –
+- **פירוק:** `{D}Lūlaḫinzaštar` – (Luw.) lūlaḫi(ya)- "of the mountain people" (eDiAna), acc. pl. c., with ḫūpparaza + particle ("של אנשי הלולחי"); `ḫūpparaza` – (Luw.) ḫuppara- "cloak" (eDiAna's dictionary; its corpus: "sash / belt"), acc. pl. c. ("גלימות"); `kuinzi` – (Luw.) kui- "which, who", nom. pl. c. ("אשר"); `ḫišḫiyanti` – (Luw.) ḫišḫiya- "bind" (eDiAna), pres. 3pl ("קושרים").
+- **הערות:** כמו השורה החתית 39. לפי eDiAna "לולחי" הוא כאן תואר של הגלימות, "של אנשי ההרים", ולא נושא המשפט, אף שלפניו כתוב הסימן של אל; הקושרים הם האנרומינזי של 99.
+- **תרגומים:** HPM: "Lūlaḫi-Gottheiten, welche Mäntel umbinden".
 
 ## § 18 – בלוּוִית: "את בן האדם אַל תאכלו"
 
 ### 101
 `pā=tar āppa zaštanza aštummantanza=ta attuwalaḫiti niš dādduwar`
 > {לווית} אל השער הזה אַל תפסעו בחזרה ברעה!
-- **פירוק:** `pā=tar āppa` – (Luw.) pā, a particle + =tar, local particle (eDiAna) + (Luw.) āppa "behind; again" (eDiAna) ("בחזרה"); `zaštanza aštummantanza=ta` – (Luw.) zašta/i- "this", dat.-loc. pl. + āštummant- "gate", dat.-loc. pl., of one gate (eDiAna) + particle ("אל השער הזה"); `attuwalaḫiti` – (Luw.) attuwalaḫit- "evilness, malice" (eDiAna), dat.-loc. sg. ("ברעה"); `niš` – (Luw.) niš "not" in a prohibition (eDiAna) ("אל"); `dādduwar` – (Luw.) ta- "step, stand" (eDiAna), pres. 2pl mp. ("תפסעו").
-- **הערות:** eDiAna: *āštummant-* "gate", בצורת רבים ובמשמעות של שער אחד; *attuwalaḫit-* "malice"; *dādduwar* מן הפועל "לפסוע, לעמוד". מקבילה חתית: 63.
+- **פירוק:** `pā=tar āppa` – (Luw.) pā, a particle + =tar, local particle (eDiAna) + (Luw.) āppa "behind; again" (eDiAna) ("בחזרה"); `zaštanza aštummantanza=ta` – (Luw.) zašta/i- "this", dat.-loc. pl. + āštummant- "gate", dat.-loc. pl., of one gate (eDiAna) + particle ("אל השער הזה"); `attuwalaḫiti` – (Luw.) attuwalaḫit- "evilness, malice" (eDiAna), dat.-loc. sg. ("ברעה"); `niš` – (Luw.) niš "not" in a prohibition (eDiAna) ("אל"); `dādduwar` – (Luw.) ta- "stand, arrive" (eDiAna), pres. 2pl mp. ("תפסעו").
+- **הערות:** eDiAna: *āštummant-* "gate", בצורת רבים ובמשמעות של שער אחד; *attuwalaḫit-* "malice"; *dādduwar* מן הפועל "לעמוד, להגיע". "תפסעו" לפי המקבילה החתית, 63.
 - **תרגומים:** HPM: "Ihr sollt nicht wieder im Bösen zu diesem Tor hintreten".
 
 ### 102
@@ -663,9 +664,9 @@
 
 ### 108
 `pā uzaš adaritan`
-> {לווית} *הַאֲכִילוּ* אתם (את עצמכם)!"
-- **פירוק:** `pā uzaš` – (Luw.) pā, a particle (eDiAna) + (Luw.) uzaš "you" (pl.), nom. (eDiAna) ("אתם"); `adaritan` – (Luw.) adari- "feed" (eDiAna), imp. 2pl ("האכילו").
-- **הערות:** *adari-* הוא "להאכיל" (eDiAna: "feed"); את מי, הלוח אינו אומר.
+> {לווית} הַאֲכִילוּ *את עצמכם*!"
+- **פירוק:** `pā uzaš` – (Luw.) pā, a particle (eDiAna) + (Luw.) uzaš "you" (pl.), acc. (eDiAna's corpus; its dictionary: "nom. (?)", and here perhaps acc.) ("את עצמכם"); `adaritan` – (Luw.) adari- "feed" (eDiAna), imp. 2pl ("האכילו").
+- **הערות:** *adari-* הוא "להאכיל" (eDiAna: "feed"). את מי: *uzaš*, "אתכם", אם המלה היא כאן מושא; אפשר גם "אתם", נושא, ואז אין כתוב את מי.
 - **תרגומים:** HPM: "sollt ihr euch speisen".
 
 ## § 21 – בלוּוִית: אאה והכיכר
@@ -673,7 +674,7 @@
 ### 109
 `{D}É.A-aš=wa ḫūpalziyatiyaza ḫaršanza apan šātta`
 > {לווית} "אאה *הותיר* *ככר* *בצורת גולגולת*."
-- **פירוק:** `{D}É.A-aš=wa` – (Luw.) Ea, the god, nom. sg. + quotative ("אאה"); `ḫūpalziyatiyaza` – (Luw.) ḫūpalziyati(ya)- "skull-shaped" (eDiAna), nom.-acc. sg. n. ("בצורת גולגולת"); `ḫaršanza` – (Luw.) ḫarš(a)- "loaf of bread" (?) (eDiAna), nom.-acc. sg. n. ("ככר"); `apan šātta` – (Luw.) āppan "behind, after" + ša- "release, leave" (eDiAna), pret. 3sg ("הותיר").
+- **פירוק:** `{D}É.A-aš=wa` – (Luw.) Ea, the god, nom. sg. + quotative ("אאה"); `ḫūpalziyatiyaza` – (Luw.) ḫūpalziyati(ya)- "skull-shaped" (eDiAna), nom.-acc. sg. n. ("בצורת גולגולת"); `ḫaršanza` – (Luw.) ḫarš(a)- "loaf of bread" (?) (eDiAna), nom.-acc. sg. n. ("ככר"); `apan šātta` – (Luw.) āppan "behind, after" + ša- "release" (eDiAna), pret. 3sg ("הותיר").
 - **הערות:** eDiAna: *ḫūpalziyati(ya)-* "skull-shaped", מן *ḫupallaš-* "גולגולת", כתואר לכיכר לחם; *ḫarš(a)-* "(bread)loaf (?)". HPM משאיר את שתי המילים בתעתיק.
 - **נוסחים:** ב־HT 1 שם האל כתוב {D}A.A.
 

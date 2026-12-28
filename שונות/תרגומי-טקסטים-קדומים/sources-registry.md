@@ -253,6 +253,17 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 
 - **Not used:** West's Loeb (2003), Càssola, Richardson's and Faulkner's commentaries (©).
 
+**Greek sacred law and the afterlife** (`חוק-ומוות-ביוון/`; Round 15 run 4, 2026-12-27):
+
+| Folder | What |
+|---|---|
+| `Tzifopoulos-2010--Paradise-Earned/` | **BASE TEXT of the gold tablets.** The Greek of all 44 published by 2010, with commentary (CHS; CC BY 3.0). The text committed; the epub git-ignored, recipe. |
+| `IGCyr/` | **BASE TEXT of the law of Cyrene:** igcyr016700 (EpiDoc, with lemmas and three translations; CC BY-NC 4.0). Committed. |
+| `Gortyn--public-domain-editions/` | **BASE TEXT of the Law Code of Gortyn:** Buck 1910, no. 110, keyed by us (`gortyn--buck-1910.txt`, committed); the scans of eight public-domain editions git-ignored, recipes. |
+| `Diels-1922--Orpheus--First1KGreek/` | Diels on the tablets (XML, CC BY-SA), Kern fr. 32. For comparison. |
+
+- **Not used:** Willetts 1967 and *Inscriptiones Creticae* IV (Gortyn), Graf and Johnston, Bernabé (the tablets) (©). DGE quotes ICr per word.
+
 ### 4.4v Hittite: the Laws, the Temple Instructions, the elimination rituals (Round 4 run 6, 2026-10-24/30)
 | Folder | What |
 |---|---|
@@ -436,6 +447,15 @@ Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_o
 - **`Wikisource-zh--Western-Zhou-bronzes/`** (CC BY-SA, committed): transcription W, with notes on graphs. Rubbings on Commons: thumbnails only (`…/thumb/…/960px-<file>`), a few seconds apart.
 - **`Legge-1882--Yi-King/`** (PD, committed): the control. **`Unihan/`** (Unicode License, committed): glosses and variant graphs for the characters of these sources.
 - **Not found open:** the excavated Zhouyi (Shanghai Museum, Mawangdui, Fuyang); a transcription of Zhen yi 㑇匜; a second one of Hu ding and Duo You ding. The Shuowen in Kanripo (KR1j0018) lacks its head characters. ctext.org forbids bulk use: not used.
+
+### 4.4aj The Songs of the South (`שירי-הדרום-של-סין/`; Round 15 run 2, 2026-12-27)
+- **`Kanripo/KR4a0001--Chuci/`** (**BASE**, the TLS text), `KR4a0002--Wang-Yi/` (Wang Yi and Hong Xingzu), `KR4a0004--Zhu-Xi/` (CC BY-SA 4.0, committed; variants and rank 4). **`Wikisource-zh--Chuci/`** (CC BY-SA, committed): the second text, without the Great Summons (its page answered only 429).
+- **`Hervey-Saint-Denys-1870--Li-sao/`** (PD, French, OCR), **`Waley-1918-1919--Gutenberg/`** (PD in the US: the tenth Nine Song, the Great Summons): rank 5. For the Tianwen, the other Nine Songs and the Summons of the Soul no open translation was found. ©, not used: Hawkes 1959 and 1985 (an upload of the first stands at archive.org), Yang and Yang 1953. Kanripo KR4a0005 (Wu Renjie's book on the plants of the Li Sao, 12th c.) is open and was not used.
+- **`Tianwen--modern-readings/`** and **`Kanripo/KR4a0007--Jiang-Ji/`** (Round 15 finalization, 2026-12-28): where the modern readings of the Tianwen stand: Wang Guowei 1917 (public domain, the names in TW 217–234), Jiang Ji's commentary of 1727; three pages without an open licence are git-ignored. Wen Yiduo and Jin Kaicheng are known only through unsigned pages.
+
+### 4.4al The Zhuangzi (`חכמי-סין-העתיקה/`; Round 15 run 3, 2026-12-27)
+- **`Kanripo/KR5c0126--Zhuangzi-TLS/`** (**BASE**, punctuated; it prints modern emendations silently: `RESTORE` in the tool), `KR5c0051--Zhuangzi/` (Guo Xiang and Lu Deming, Sibu congkan), `KR5c0138--Guo-Xiang/` (Siku), `KR5c0139--Cheng-Xuanying/`, `KR5c0128--Lin-Xiyi/`: CC BY-SA 4.0, committed; variants and rank 4. **`Wikisource-zh--Zhuangzi/`** (CC BY-SA, committed): one more control.
+- **`Eno-2019--Zhuangzi-Inner-Chapters/`** (© Robert Eno, free for teaching; ignored, with a recipe): rank 3, complete but for some passages of chapter 6. **`Mair-1994--Zhuangzi-notes/`** (Sino-Platonic Papers 48, CC BY-NC-ND; ignored, with a recipe): notes, not the translation; searched only. **`Giles-1889--Chuang-Tzu/`** (PD, committed): rank 5.
 
 ### 4.4ad The Old Babylonian hymns and prayers (`הימנונות-ותפילות-אכדיים/`; Round 10 run 5, 2026-12-22)
 - **SEAL** (© HUJI, ignored; `sources/SEAL/<Text>--node-<N>/`: html, `seal2md.py` → md, `seal_base.py` → `base.tsv`), **base texts**: 7493 / 7494 Agušaya A / B, 7495 Ammī-ditāna's hymn, 7498 the Louvre hymn, 1808 a man and his god, 1813 "Ištar Baghdad", 1829 Anuna (PBS 1/1 2), 1814 the prayer to Marduk (CT 44 21 with its late copies; `--lead b`), 1815 Mama, 7511 Papulegara, 7521 the hymn of Hammurabi CT 21 40–42 (bilingual), 26600 / 26977 YOS 11 22 / 23 (**23 has no English**). Taken but not translated: 7523 (UET 1 146 // VS 24 41, too damaged).

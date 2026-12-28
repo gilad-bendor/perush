@@ -36,8 +36,8 @@
 
 ### 17.1c
 `出門交有功。`
-> יוצאים מן השער – יש מפעל הדדי.
-- **פירוק:** `出` – "go out" ("יוצאים"); `門` – "gate" ("השער"); `交` – "mutual, crossing" ("הדדי"); `有` – "there is" ("יש"); `功` – "achievement, work done" ("מפעל").
+> יוצאים מן השער – יש הישג הדדי.
+- **פירוק:** `出` – "go out" ("יוצאים"); `門` – "gate" ("השער"); `交` – "mutual, crossing" ("הדדי"); `有` – "there is" ("יש"); `功` – "achievement, work done" ("הישג").
 - **תרגומים:** Legge: "Going beyond (his own) gate to find associates, he will achieve merit".
 
 ### 17.2a

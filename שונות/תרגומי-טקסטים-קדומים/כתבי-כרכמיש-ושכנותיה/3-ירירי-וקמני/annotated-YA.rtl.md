@@ -8,7 +8,7 @@
 `¦EGO-wa/i-mi-i {I}i-a+ra/i-ri+i-i-sa ¦IUSTITIA-ni-sa (DEUS.AVIS)-ta-ni-sà-mi-i-sa ¦LITUUS+ta-sa-pa-CERVUS-wa/i-ti-i-sa CAPUT-ti-i-sá (“OCCIDENS”)i-pa-ma-ti-i (DEUS.ORIENS)ki-sà-ta-ma-ti-i ¦PRAE-ia ¦AUDIRE+MI-ma-ti-mi-i-sa DEUS-na-ti-i (LITUUS)á-za-mi-sa ˹CAPUT{?}˺-ti-i-sa`
 > אני יָרִירִי הישר, הממונה, איש תֶּשּׁוּבּ ורוּנְתִיָּה, אשר שומעים עליו הלאה, מן המערב (ו)מן המזרח, איש אהוב הָאֵלִים.
 - **פירוק:** `¦EGO-wa/i-mi-i` – ammu + wa + mu, נושא ("אני"); `{I}i-a+ra/i-ri+i-i-sa` – Yarri(ya)-, נושא יחיד ("ירירי"); `¦IUSTITIA-ni-sa` – tarrawann(i)-, נושא יחיד ("הישר"); `(DEUS.AVIS)-ta-ni-sà-mi-i-sa` – tanissa- "מי שהותקן", נושא בינוני סביל יחיד ("הממונה"); `¦LITUUS+ta-sa-pa-CERVUS-wa/i-ti-i-sa` – tasparuwanti(ya)- "של תשוב ורונתיה", נושא יחיד ("תשוב ורונתיה"); `CAPUT-ti-i-sá` – CAPUT-ti-, נושא יחיד ("איש"); `(“OCCIDENS”)i-pa-ma-ti-i` – ibam(i)-, מן/באמצעות ("מן המערב"); `(DEUS.ORIENS)ki-sà-ta-ma-ti-i` – kistam(i)-, מן/באמצעות ("מן המזרח"); `¦PRAE-ia` – pari ("הלאה"); `¦AUDIRE+MI-ma-ti-mi-i-sa` – tummanti- "הנשמע", נושא בינוני סביל יחיד ("אשר שומעים עליו"); `DEUS-na-ti-i` – massan(i)-, מן/באמצעות ("האלים"); `(LITUUS)á-za-mi-sa` – azza-, נושא בינוני סביל יחיד ("אהוב"); `˹CAPUT{?}˺-ti-i-sa` – CAPUT-ti-, נושא יחיד ("איש").
-- **הערות:** eDiAna כותבת את השם Yarri; בספרות הוא Yariri. ירירי מונה תארים, ואינו קורא לעצמו מלך או אדון הארץ. תשוב הוא אל הסער בשמו החורי, ורונתיה הוא אל האיילים. "הממונה" בא על האבן פעם אחת בלבד בטקסטים שלנו.
+- **הערות:** eDiAna כותבת את השם Yarri; בוויקיפדיה הוא Yariri. ירירי מונה תארים, ואינו קורא לעצמו מלך או אדון הארץ. תשוב הוא אל הסער בשמו החורי, ורונתיה הוא אל האיילים. "הממונה" בא על האבן פעם אחת בלבד בטקסטים שלנו.
 
 ### 2
 `a-wa/i [x]-˹x˺-zi [á]-ma-[za] [á-lá/í]-ma-[z]a á-mi-ia-ti-i ¦IUSTITIA-na-ti (DEUS)TONITRUS-hu-za-sa (DEUS)SOL-wa/i-za-sa-ha (“CAELUM”)ti-pa-si ¦(“PES₂”)hi-nu-wa/i-ta-a`
@@ -190,4 +190,4 @@
 > אז יאכלו כלבי נִיקַרַוָה את ראשו!
 - **פירוק:** `á-pa-pa-wa/i-a` – appan + ppa + wa "אחרי כן, אז" ("אז"); `(DEUS)ni-ka+ra/i-wa/i-sá` – Nikkarawa-, קניין ("ניקרוה"); `CANIS-ni-i-zi` – zuwan(i)-, נושא רבים ("כלבי"); `á-pa-si-na` – aba-, מושא תואר קניין יחיד ("שלו"); `¦CAPUT-hi-na` – harmah(i)-, מושא יחיד ("ראשו"); `¦ARHA` – ahha (–); `EDERE-tú` – ad-, ציווי/משאלה 3 רבים ("יאכלו").
 - **הקבלה:** [equivalent] כלבים האוכלים אדם, כעונש: `הַכְּלָבִים יֹאכְלוּ אֶת אִיזֶבֶל` (מלכים א כא:כג).
-- **הערת שוליים:** לפני השם ניקרוה עומד הסימן "אל": זהו אל או אלה, שכלביו נזכרים כאן. בטקסטים שלנו אין הוא נזכר עוד.
+- **הערת שוליים:** ניקרוה היא אלה (ויקיפדיה, Nikarawa), וכלביה נזכרים כאן. בטקסטים שלנו אין היא נזכרת עוד.

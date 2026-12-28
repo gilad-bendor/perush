@@ -89,7 +89,8 @@ Briefs to copy from: `reports/round-14/run-*--translator-brief.md` (and `round-1
 
 ## Run 3 (ZH8): the Zhuangzi, the seven Inner Chapters
 - Approved by the user on 2026-12-27. **Text:** chapters 1–7 whole, 13,681 characters, some 2,970 clauses by the plan; count again.
-- **Place:** a new corpus of the Masters (you name the folder), bound by `סין-של-תקופת-הברונזה/renderings.md` §1, §5–§7 and by the Chuci corpus of this round, if it is merged by then (`git merge origin/translation-round-15`).
+- **Place:** a new corpus of the Masters (you name the folder), bound by `סין-של-תקופת-הברונזה/renderings.md` §1, §5–§7 and by `שירי-הדרום-של-סין/renderings.md` (the Chuci, this round's run 2: merged). Its tool `chu_tools.py` is the nearest model; its 魂 `נפש`, 魄 `נשמה` and 靈 (the root פלא) are proposals for you: decide by this book.
+- **No reading from memory:** the Chuci run had to mark some 26 lines whose modern readings it recalled and could not find on disk. Look for open sources before the drafting; what cannot be found is said to be the commentary's.
 - **Base:** `sources/Kanripo/KR5c0051--Zhuangzi/` (on your branch): files 001–003 hold the seven chapters. Guo Xiang's notes stand in parentheses between the words: cut them out by script, keep them as rank 4. After its commentary each file may repeat lists or glosses (phonetic notes): take the text once. Kanripo KR5c0138 and zh.wikisource are second texts: compare by script, list the differences.
 - **The unit** is the clause, grouped by scene: every parable, dialogue and argument has its heading, and every speech its speaker, checked at each line (the Chinese often leaves him out).
 - **A thinker plays with words:** one Hebrew for each key word, fixed before the first line and argued from all its places (道, 德, 天, 氣, 心, 神, 知, 是 / 非, 物, 化, 無爲, 真人). `סין-…` has 德 `מַעֲלָה` and 天 `הַשָּׁמַיִם`: see whether they carry this book, and if not, say why. Where one word must split, the note says so.

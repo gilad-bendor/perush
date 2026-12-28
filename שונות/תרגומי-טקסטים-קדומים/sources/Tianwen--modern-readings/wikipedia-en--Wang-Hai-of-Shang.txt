@@ -1,0 +1,131 @@
+{{Short description|Ruler of Predynastic Shang}}
+{{Infobox royalty
+|name=Wang Hai<br/>{{lang|zh|王亥}}
+|image=File:Wang Hai, Ancestor of Chinese Business.jpg
+|caption=Statue of Wang Hai in [[Shangqiu]]
+|death_date = 12th year of [[Xie of Xia]]'s reign
+|death_place = Youyi ({{lang|zh|有易}}, modern-day [[Yi County, Hebei]])
+|father=[[Ming of Shang]]
+|predecessor=[[Ming of Shang]]
+|successor=[[Wang Gen of Shang]]
+|succession=Ruler of [[Predynastic Shang]]
+|issue=[[Shang Jia]]
+|full_name = {{ubl|[[Chinese surname|Family name]]: Zi ({{lang|zh|子}}) | [[Chinese given name|Given name]]: Zhen ({{lang|zh|振}})}}
+|temple_name = Wang Hai ({{lang|zh|王亥}})
+}}
+{{Infobox Chinese
+| c      = 王亥
+| l      = "King XII"
+| p      = wáng hài
+| bpmf   = {{bpmfsp|ㄨㄤˊ |ㄏㄞˋ}}
+| w      = {{tonesup|wang2-hai4}}
+| y      = {{tonesup|wong4 hoi6}}
+| wuu    = {{tonesup|6waon 6ghe}}
+| mc     = hjwang hojX
+| oc-bs  = /*ɢʷaŋ [ɡ]ˤəʔ/
+| c2     = 振
+| l2     = "Zhen"
+| p2     = zhèn
+| bpmf2  = {{bpmfsp| ㄓㄣˋ}}
+| w2     = {{tonesup|chen4}}
+| y2     = {{tonesup|zan3}}
+| wuu2   = {{tonesup|5tsen}}
+| mc2    = tsyinH
+| oc-bs2 = /tər-s/
+}}
+{{Religion in the Shang dynasty}}
+
+'''Wang Hai''' ({{lang-zh|c=王亥|p=Wáng Hài}}),{{efn|In this case, ''Wáng'' {{lang|zh|王}} is the clan name {{lang|zh|氏}}, and Hài {{lang|zh|亥}} the personal name {{lang|zh|名}}.}} family name '''Zi''' ({{lang|zh|子}}), was a ruler of [[Predynastic Shang]] and the father of [[Shang Jia]]. He is attested on [[Oracle Bone Script|oracle bone inscriptions]], and venerated by the Shang as a {{zhl|c=高祖|p=gāozǔ|l=High Ancestor}}, or, in modern scholarship, a {{zhl|c=先公|p=xiāngōng|l=[[Religion of the Shang dynasty#Former Lords and other deities|Former Lord]]}}.<ref>{{lang|zh|甲骨文合集}} ''Heji'' 32916.3: {{lang|zh|乙巳貞大禦其陟于高祖王亥}}</ref><ref name="k1999">{{cite book |last1=Keightley |first1=David N. |editor1-last=Loewe |editor1-first=Michael |title=The Cambridge history of ancient China: from the origins of civilization to 221 B.C |date=1999 |publisher=Cambridge University Press |location=Cambridge, UK; New York |isbn=978-0-521-47030-8 |pages=253–254 |language=en |chapter=The Shang: China's first historical dynasty |doi=10.1017/CHOL9780521470308.006}} {{twlac|doi=10.1017/CHOL9780521470308.006}}</ref>
+
+Little is known about Wang Hai's reign outside of posthumous accounts, which detail him domesticating horses and oxen, and pioneering Shang dynasty trade practices. He is therefore seen as the "Ancestor of Chinese merchants," even being seen as the origin of Chinese words relating to commerce.<ref>{{lang|zh|尚起兴,韩志明主编. 华商始祖王亥. 北京：新华出版社. 2007.03：5}}</ref><ref name="shangqiu">{{lang|zh|河南省归国华侨联合会. 2023. 王永乐出席第九届中国·商丘国际华商节开幕式暨商祖王亥拜谒大典. }} https://m.henanql.org.cn/2023/12-05/291188.html</ref>
+
+==Names==
+Wang Hai is referred to by a number of names.
+
+In ''[[Records of the Grand Historian]]'', Wang Hai is referred to as Zhen ({{lang|zh|振}}).<ref name="annals-yin">{{cite book |last1=Sima |first1=Qian |editor1-last=Sturgeon |editor1-first=Donald |script-title=zh:史記 |publisher=Chinese Text Project |url=https://ctext.org/shiji/yin-ben-ji/ens |language=lzh |orig-date=109 BC-91 BC|chapter=殷本紀 |script-quote=zh:契卒，子昭明立。昭明卒，子相土立。相土卒，子昌若立。昌若卒，子曹圉立。曹圉卒，子冥立。冥卒，子振立。振卒，子微立。微卒，子报丁立。报丁卒，子报乙立。报乙卒，子报丙立。报丙卒，子主壬立。主壬卒，子主癸立。主癸卒，子天乙立，是为成汤。}}</ref><ref>{{cite book |last1=Smith |first1=Jonathan |last2=Fan |first2=Yuzhou |editor1-first=Elizabeth |editor1-last=Childs-Johnson|chapter=The Cultural and Historical Setting of the Shang |title=The Oxford Handbook of Early China |date=14 January 2021 |at=Page 252, note 3 |doi=10.1093/oxfordhb/9780199328369.013.12 |isbn=978-0-19-932836-9}} {{twlac|doi=10.1093/oxfordhb/9780199328369.013.12}}</ref><ref name="wgw">{{cite book|language=zh|author=Wang Guowei 王國維|script-title=zh:王國維集|script-chapter=zh:《殷卜辭中所見先公先王考》存|pages=440, 441|isbn=9787511376015|editor=Xi Zhe 晞輒}}</ref>
+
+Texts such as the ''[[Book of Han]]'', the poem ''[[Heavenly Questions]]'' in ''[[Chu Ci]]'' ({{lang|zh|楚辭}}), and ''[[Shiben]]'' ({{lang|zh|世本}}) tend to add a [[Chinese radical|radical]] to the left of Wang Hai's personal name, resulting in the corruptions {{zhp|p=gāi|c=垓}},<ref>{{lang|zh|[[班固]]著，《[[漢書]]·古今人表》}}</ref> {{zhp|p=hé|c=核}},<ref>{{lang|zh|[[司馬貞]]著，《[[史記索隱]]》}}</ref> {{zhp|p=gāi|c=該}},<ref>{{lang|zh|[[屈原]]著，《[[屈原#《天问》|天問]]》}}</ref> and {{zhp|p=hǎi|c= 胲}}<ref>{{lang|zh|《[[世本]]》}}</ref> respectively. In ''[[Lüshi Chunqiu]]'' ({{lang|zh|呂氏春秋}}), he is referred to as {{zhp|p=yǒng|c=永}}.<ref>{{lang|zh|[[呂不韋]]與其[[門客|食客]]著，《[[呂氏春秋]]·勿躬》}}</ref><ref name="wgw" />
+
+In the ''[[Classic of Mountains and Seas]]'' ({{lang|zh|山海經}}), Wang Hai is possibly referred to as Shu Hai ({{lang|zh|豎亥}}), though this is contradicted by more concrete references appearing in other chapters.<ref name="《中國古代宗教與神話考》">{{lang|zh|[[丁山 (甲骨學家)|丁山]]著：「豎亥與王亥」、「亥步考」，《中國古代宗教與神話考》，上海：上海文藝出版社，1988年，頁}}366-367</ref><ref name="〈豎亥與王亥再探〉">{{lang|zh|[[陳煒舜]]：〈豎亥與王亥再探〉，《長江大學學報(社會科學版)》2007年第2期，頁5-10}}</ref>
+
+==Early life==
+Wang Hai is said to have been a sixth-generation descendent of [[Xie of Shang]] ({{lang|zh|契}}), a legendary king who is said to have helped [[Yu the Great]] control the [[Great Flood (China)|Great Floods]]. His father was [[Ming of Shang]] ({{lang|zh|冥}}),<ref name="annals-yin" /> whom the ''[[Bamboo Annals]]'' states died in the [[Yellow River]].<ref>{{lang|zh|《今本竹書紀年·夏紀·帝少康》：「十一年，使商侯冥治河。」}}</ref> His brother, [[Wang Gen of Shang]] ({{lang|zh|王恆}}), would succeed him.
+
+Wang Hai bore one son, [[Shang Jia]] ({{lang|zh|上甲}}),<ref name="annals-yin" /> who would go on to be worshipped as a [[sun god]].<ref>{{cite journal |last=Childs-Johnson |first=Elizabeth |title=Urban daemons of early Shang: Urbanism in ancient China |journal=Archaeological Research in Asia |publisher=[[Elsevier]] |year=2018 |volume=14 |pages=135–150 |doi=10.1016/j.ara.2016.08.001}} {{twlac|doi=10.1016/j.ara.2016.08.001}}</ref>
+
+==Posthumous accounts==
+In ''[[Records of the Grand Historian]]'', Wang Hai is referred to as Zhen ({{lang|zh|振}}). However, he is not mentioned beyond his ascending the throne, his death, and [[Shang Jia]] taking the throne, leaving [[Wang Gen of Shang]] out.<ref name="annals-yin" />
+
+===In the ''[[Bamboo Annals]]''===
+Upon ascending the throne, Wang Hai produced transportation tools for cattle, allowing for improved [[grazing]]. However, it led to overproduction.<ref name="中國史稿">{{lang|zh|[[郭沫若]]著，《[[中國史稿]]》}}</ref> In the twelfth year of [[Xie of Xia]]'s reign, to solve the overproduction, Wang Hai, after consulting with his brother, [[Wang Gen of Shang]], decided to go to the Youyi Tribe ({{lang|zh|有易}}; modern-day [[Yi County, Hebei]]), taking some energetic shepherds with sheep and cattle to them. However, as a man named Mianchen had a wife who fell in love with Wang Hai, so he conspired to assassinate him, cutting him into eight pieces with an axe. He was later captured and presented to the ruler of the Youyi.<ref name="今本竹書紀年1">{{lang|zh|《今本竹書紀年·夏紀·帝泄》:「十二年，殷侯子亥賓于有易，有易殺而放之。」}}</ref><ref name="中國古代神話">{{lang|zh|[[泉源出版社]]編輯部編譯，《中國古代神話》}}</ref>
+
+The ''[[Bamboo Annals]]'' also state that Wang Hai led his people to [[Yinxu|Yin]] in the 33rd year of [[Mang of Xia]]'s reign.<ref>《今本竹書紀年·夏紀·帝芒》:「三十三年，商侯遷於殷。」</ref>
+
+===In the ''[[Classic of Mountains and Seas]]''===
+In the ''Classic of Mountains and Seas'' ({{lang|zh|山海經}}), Wang Hai is mentioned concretely as a folk deity in a place called the Kingdom of Kunmin ({{lang|zh|困民國}}), which echoes the accounts in the ''[[Bamboo Annals]]''.
+<blockquote>
+	{{lang|zh|有困民國，勾姓而食。有人曰王亥，兩手操鳥，方食其頭。王亥託于有易，河伯僕牛。有易殺王亥，取僕牛。河念有易，有易潛出，為國於獸，方食之，名曰搖民。帝舜生戲，戲生搖民。}}<ref>{{cite book |author1=Sturgeon |author1-link=Donald |orig-date=475 BC - 220|script-title=zh:山海經 |publisher=Chinese Text Project |url=https://ctext.org/shan-hai-jing/da-huang-dong-jing |language=lzh |format=Classic of Mountains and Seas |script-chapter=zh:大荒東經 |script-quote=zh:有困民國，勾姓而食。有人曰王亥，兩手操鳥，方食其頭。王亥託于有易，河伯僕牛。有易殺王亥，取僕牛。河念有易，有易潛出，為國於獸，方食之，名曰搖民。帝舜生戲，戲生搖民。}}</ref><br>
+<br>
+	Here we have the Kingdom of Kunmin, whose people bear the family name Gou ({{lang|zh|勾}} "Hook"), who {{bracket|also}} eat this way {{bracket|millet and use four birds}}. There was a person called Wang Hai who, with two hands, took a bird, then went to ate its head. Wang Hai entrusted himself with the Youyi ({{lang|zh|有易}}) tribe and became a shepherd for the river lord [[Hebo]] {{lang|zh|河伯}}. However, the Youyi killed him for his cattle. The river felt a bond with the Youyi and helped them secretly escape to live among beasts, eating them. This new nation was called the Yaomin ({{lang|zh|搖民}}). [[Emperor Shun]] ({{lang|zh|帝舜}}) gave birth to Xi ({{lang|zh|戲}}), who gave birth to the Yaomin. 
+</blockquote>
+
+If the theory of Wang Hai being Shu Hai ({{lang|zh|豎亥}}) is correct,<ref name="《中國古代宗教與神話考》" /><ref name="〈豎亥與王亥再探〉" /> then two additional mentions of Wang Hai exist in the ''Classic of Mountains and Seas'', which are echoed in ''[[Huainanzi]]'' ({{lang|zh|淮南子}}). 
+<blockquote>
+{{lang|zh|帝命豎亥步，自東極至于西極，五億十選九千八百步。豎亥右手把算，左手指青丘北。一曰禹令豎亥。一曰五億十萬九千八百步。}}<ref>{{cite book |author1=Sturgeon |author1-link=Donald |orig-date=475 BC - 220|script-title=zh:山海經 |publisher=Chinese Text Project |url=https://ctext.org/shan-hai-jing/da-huang-dong-jing |language=lzh |format=Classic of Mountains and Seas |script-chapter=zh:海外東經 |script-quote=zh:帝命豎亥步，自東極至于西極，五億十選九千八百步。豎亥右手把算，左手指青丘北。一曰禹令豎亥。一曰五億十萬九千八百步。}}</ref><br>
+The Emperor ordered Shu Hai to walk {{bracket|himself}} from the easternmost point to the westernmost point, {{bracket|510,9800 or 5,109,800}} steps. Shu Hai did so with a counting stick in hand, using his left hand pointing towards the northern Korean peninsula. One version of the story tells that [[Yu the Great]] ordered Shu Hai. Another says it was over 500 million steps.
+<br><br>
+{{lang|zh|黑齒國在其北，為人黑，食稻啖蛇，一赤一青在其旁。一曰在豎亥北，為人黑手,食稻使蛇，其一蛇赤。}}<ref>{{cite book |author1=Sturgeon |author1-link=Donald |orig-date=475 BC - 220|script-title=zh:山海經 |publisher=Chinese Text Project |url=https://ctext.org/shan-hai-jing/da-huang-dong-jing |language=lzh |format=Classic of Mountains and Seas |script-chapter=zh:海外東經 |script-quote=zh:黑齒國在其北，為人黑，食稻啖蛇，一赤一青在其旁。一曰在豎亥北，為人黑手，食稻使蛇，其一蛇赤。}}</ref><br>
+The [[Black tooth country]] is in the north, with people of black that devour rice and snakes; the snakes have scarlet and azure stripes on their sides. It is said that this area is to the north of Shu Hai, and that the people have black hands, devour snakes, and that the snakes are red. 
+</blockquote>
+
+==Legacy==
+===Veneration in Oracle bones===
+Wang Hai is mentioned on over 100 [[Oracle Bone Script|oracle bone inscriptions]], typically in the settings of {{zhp|p=liao|c=燎}} and {{zhp|p=you|c=侑}} sacrifices; here, he is hailed as a [[Religion of the Shang dynasty#Former Lords and other deities|high ancestor]] ({{lang|zh|高祖}}), among the most powerful deities of the [[Shang state religion]]'s pantheon.<ref name="k1999" />
+
+''Liao'' sacrifices typically describe a burnt offering sacrifice, like so:
+<blockquote>
+	{{lang|zh|貞燎于王亥告其比望乘}}<ref>{{lang|zh|甲骨文合集}} ''Heji'' 7537.1</ref><br>
+	Test: Should we perform a ''liao'' sacrifice to Wang Hai to inform of a plan of allying with ''Wang Cheng''? <!-- (uncertain) -->
+</blockquote>
+
+''You'' sacrifices, meaning "to urge someone to eat," typically manifest in dining with ancestors, like so:
+<blockquote>
+	{{lang|zh|貞侑于王亥惟三白牛}}<ref>{{lang|zh|甲骨文合集}} ''Heji'' 14724</ref><br>
+	Test: Should we perform a ''you'' sacrifice to Wang Hai, in which we use three white oxen?
+</blockquote>
+
+===Modern veneration===
+Legends of Wang Hai using ox and horse carriages to trade goods with the Youyi tribe have led to him being [[ancestor veneration|venerated]] as the "Ancestor of Chinese Merchants" in modern-day. In [[Shangqiu]], a statue of him was erected at the Shang Ancestral Temple ({{lang|zh|商祖祠}}),<ref>{{lang|zh|廉堂攀. 2024. 商祖祠. 商丘师范学院殷商之源文化研究院.}} https://yswh.sqnu.edu.cn/info/1452/1039.htm</ref> and a ceremony dedicated to him has been held yearly since the early-2000s.<ref name="shangqiu" />
+
+===Veneration as Wealth God===
+In contemporary [[Chinese folk religion]], Wang Hai is venerated as one of the [[Caishen|Wealth Gods]] in the {{zhi|out=tr|tr=Big Five Roads|c=大五路財神|p=dà wǔ lù cáishén}} grouping, in which he is identified as the Central Road Wealth God ({{zhi|c=中路財神|p=zhōnglù cáishén}}). The grouping pairs Wang Hai (centre) with [[Bi Gan]] (east), [[Guan Yu]] (west), [[Emperor Shizong of Later Zhou|Chai Rong]] (south), and [[Zhao Gongming]] (north).<ref name="sixthtone">{{cite news |last=Yang |first=Sissi |title=The Many Faces of China's Most Popular Deity |work=[[Sixth Tone]] |publisher=Shanghai United Media Group |date=14 February 2024 |url=https://www.sixthtone.com/news/1014610 |access-date=28 April 2026}}</ref>
+
+The basis for Wang Hai's wealth-god identification is his traditional role as the originator of organised commerce in pre-dynastic China, as recorded in the ''[[Bamboo Annals]]'' and the ''[[Records of the Grand Historian]]''. The activity is treated in subsequent tradition as the beginning of organised trade, and is the basis for his title "Ancestor of Chinese Merchants" ({{zhi|c=華商始祖|p=huáshāng shǐzǔ}}).<ref name="shangqiu" />
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Kings of Shang}}
+{{s-start}}
+{{s-hou|[[Predynastic Shang]]||||}}
+{{s-reg}}
+{{s-bef|before=[[Ming of Shang]]}}
+{{s-ttl||title=[[List of Chinese monarchs|King of China]]}}
+{{s-aft|after=[[Wang Gen of Shang]]}}
+{{s-end}}
+
+[[Category:Ancient murdered monarchs]]
+[[Category:Assassinated Chinese politicians]]
+[[Category:Assassinated Chinese heads of state]]
+[[Category:2nd-millennium BC deaths]]
+[[Category:Kings of the Shang dynasty]]
+[[Category:Pre-Xia Chinese people]]
+[[Category:Shang dynasty]]
+[[Category:History of China]]
+[[Category:Shang dynasty people]]
+[[Category:Classic of Mountains and Seas]]
+[[Category:Deified Chinese monarchs]]
+[[Category:Fortune gods]]

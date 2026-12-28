@@ -28290,6 +28290,305 @@
    }
   },
   {
+   "id": "Tzifopoulos-2010--Paradise-Earned/tzifopoulos-paradise-earned.epub",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://chs.harvard.edu/wp-content/uploads/2010/09/tzifopoulos-paradise-earned.epub",
+   "note": "CC BY 3.0 (Round 15 run 4)",
+   "files": {
+    "Tzifopoulos-2010--Paradise-Earned/tzifopoulos-paradise-earned.epub": [
+     26006142,
+     "e67c7099f54485c3dd223a5697f965313d17e7f1a91d894bc37df3f835181e9f"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/introductiontost00buckuoft.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/introductiontost00buckuoft/introductiontost00buckuoft.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/introductiontost00buckuoft.pdf": [
+     19182978,
+     "1fa15478d2ad936b54b16a657e855a0aaa5f989217b45d9c50ff78c7c05c5da8"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/introductiontost00buckuoft--ocr.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/introductiontost00buckuoft/introductiontost00buckuoft_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/introductiontost00buckuoft--ocr.txt": [
+     787896,
+     "ff4fb7d901a11256afe852dbd268d513c9993f108a4a32c2e6dda91b48b0c701"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/inscriptionesgr00solmgoog.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/inscriptionesgr00solmgoog/inscriptionesgr00solmgoog.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/inscriptionesgr00solmgoog.pdf": [
+     1860043,
+     "5cad297986c71e22780372d2ba0b5c356f6e1a114a4c1cf761b0df9d477af5f4"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/inscriptionesgr00solmgoog--ocr.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/inscriptionesgr00solmgoog/inscriptionesgr00solmgoog_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/inscriptionesgr00solmgoog--ocr.txt": [
+     263291,
+     "822f03e32dbee3ae96a8222d45cba7250e2791eb5d852be047159cbef94438f3"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/sammlungdergriec03colluoft.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/sammlungdergriec03colluoft/sammlungdergriec03colluoft.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/sammlungdergriec03colluoft.pdf": [
+     51493122,
+     "86a14a2a2df9c27532b47c224bf08913bdeb198d242bbd8be6af82818168a701"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/sammlungdergriec03colluoft--ocr.txt",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/sammlungdergriec03colluoft/sammlungdergriec03colluoft_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/sammlungdergriec03colluoft--ocr.txt": [
+     2241884,
+     "811f643b6ce37a2b1caa586ef1ed06ec18cf4515c1487d7356338fe681068335"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/dieinschriftvon00baungoog.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/dieinschriftvon00baungoog/dieinschriftvon00baungoog.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/dieinschriftvon00baungoog.pdf": [
+     4486193,
+     "a337deed0948320fa46387ff62f1e36fe1cd6a014428f74e60fbe8823dc510bb"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/dieinschriftvon00baungoog--ocr.txt",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/dieinschriftvon00baungoog/dieinschriftvon00baungoog_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/dieinschriftvon00baungoog--ocr.txt": [
+     409767,
+     "90c6a1907106fdac0aff00ed46e4d3f86a15d8580b41349b0c53977e4ea7da73"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/dasrechtvongort01philgoog.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/dasrechtvongort01philgoog/dasrechtvongort01philgoog.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/dasrechtvongort01philgoog.pdf": [
+     6647081,
+     "7b63dec3ecba04e993367e259b916d2a5cdd72fefee0527fe22b6dfda78c77f2"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/dasrechtvongort01philgoog--ocr.txt",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/dasrechtvongort01philgoog/dasrechtvongort01philgoog_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/dasrechtvongort01philgoog--ocr.txt": [
+     477576,
+     "f531b7e86b708cf381e339ef6503055b643d57cf898b1c60f3a09061737c121a"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/lawcodegortynai00cretgoog.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/lawcodegortynai00cretgoog/lawcodegortynai00cretgoog.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/lawcodegortynai00cretgoog.pdf": [
+     2851811,
+     "330439fe204a448d0bed2be7bbf38ca7c75478d4d5b21ac02eb5369922e47982"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/altesstadtrecht00fabrgoog.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/altesstadtrecht00fabrgoog/altesstadtrecht00fabrgoog.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/altesstadtrecht00fabrgoog.pdf": [
+     2900849,
+     "df1b43aed7b9731bfda5f264c0d54e72b22c43f98c5ce6c0c2b5eeb5bbc69a2e"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/altesstadtrecht00fabrgoog--ocr.txt",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/altesstadtrecht00fabrgoog/altesstadtrecht00fabrgoog_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/altesstadtrecht00fabrgoog--ocr.txt": [
+     135132,
+     "8f495367327841aea2df0afc13dfd3d457f2ab594203ddda5ecf54a9b4a132bc"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/recueildesinscri1898pari.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/recueildesinscri1898pari/recueildesinscri1898pari.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/recueildesinscri1898pari.pdf": [
+     21233152,
+     "117db2f085c6b59a1b5134c005110b4f1eb5484f33a465b807620ac67cfdb437"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/recueildesinscri1898pari--ocr.txt",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/recueildesinscri1898pari/recueildesinscri1898pari_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/recueildesinscri1898pari--ocr.txt": [
+     827174,
+     "eac156f9bafd070d42257df8cebbc209875280f9bf3163be2d728dd59092d0cb"
+    ]
+   }
+  },
+  {
+   "id": "Tianwen--modern-readings/Zhao-Bingxiang-2022--Yu-and-Qi.html",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://cssn.cn/dkzgxp/zgxp_gjshkxzzzwb/gjshkxzz202204/202304/t20230403_5617615.shtml",
+   "note": "the reading of TW 55 (Round 15, batch C)",
+   "files": {
+    "Tianwen--modern-readings/Zhao-Bingxiang-2022--Yu-and-Qi.html": [
+     148565,
+     "4af96548dde788594b858008bc0fe81365b492d36dce418334081a0cb93f4a09"
+    ]
+   }
+  },
+  {
+   "id": "Tianwen--modern-readings/dugushici--tianwen-notes.html",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://fanti.dugushici.com/ancient_proses/71779/prose_translations/4931",
+   "note": "modern notes on the Tianwen (Round 15, batch C)",
+   "files": {
+    "Tianwen--modern-readings/dugushici--tianwen-notes.html": [
+     62742,
+     "2e06b5332f2a3a8bcc1807a87c0b4c86bdb9841e85522e02a5b733efa58d43da"
+    ]
+   }
+  },
+  {
+   "id": "Tianwen--modern-readings/maigoo--tianwen-notes.html",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://www.maigoo.com/citiao/292700.html",
+   "note": "modern notes on the Tianwen (Round 15, batch C)",
+   "files": {
+    "Tianwen--modern-readings/maigoo--tianwen-notes.html": [
+     81252,
+     "73a79bf663e876f5c28ee3be2448806de6d22b618ed6bda6551e4022413efd55"
+    ]
+   }
+  },
+  {
+   "id": "Eno-2019--Zhuangzi-Inner-Chapters/eno.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://scholarworks.iu.edu/bitstreams/5dc89a23-c6bf-4190-a1e4-6762dc5359cc/download",
+   "note": "Eno 2019, Zhuangzi: The Inner Chapters (© the author, free for teaching)",
+   "files": {
+    "Eno-2019--Zhuangzi-Inner-Chapters/eno.pdf": [
+     1085062,
+     "a53ab3beda6f8e2514163a3d6eff54f28a131f82c7d04bb58c32e91536411eb3"
+    ]
+   }
+  },
+  {
+   "id": "Eno-2019--Zhuangzi-Inner-Chapters/eno.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Eno-2019--Zhuangzi-Inner-Chapters/eno.pdf",
+   "note": "pdftotext -layout",
+   "files": {
+    "Eno-2019--Zhuangzi-Inner-Chapters/eno.txt": [
+     172123,
+     "103e212320456d28562aace5d219bac61b7260384f62b05f86fb4bc356012fc6"
+    ]
+   }
+  },
+  {
+   "id": "Mair-1994--Zhuangzi-notes/spp048.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "http://sino-platonic.org/complete/spp048_chuangtzu_zhuangzi.pdf",
+   "note": "Mair 1994, Sino-Platonic Papers 48 (CC BY-NC-ND)",
+   "files": {
+    "Mair-1994--Zhuangzi-notes/spp048.pdf": [
+     8487491,
+     "12f6c83a650bb23d1d24231b1bfba8c8bfd47232c153175cd2108d98f8537a9d"
+    ]
+   }
+  },
+  {
+   "id": "Mair-1994--Zhuangzi-notes/spp048.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Mair-1994--Zhuangzi-notes/spp048.pdf",
+   "note": "pdftotext -layout",
+   "files": {
+    "Mair-1994--Zhuangzi-notes/spp048.txt": [
+     343099,
+     "4c61b0bc942c56d5d317009091d2bbc87f11f5c4ade0d5f8f867c2bf5c63ff75"
+    ]
+   }
+  },
+  {
    "id": "Cleasby-Vigfusson-1874/oi_cleasbyvigfusson.txt",
    "kind": "url",
    "tier": "work",

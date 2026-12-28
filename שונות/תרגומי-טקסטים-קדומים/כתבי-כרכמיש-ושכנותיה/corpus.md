@@ -1,6 +1,6 @@
 # The writings of Karkamiš and its neighbours (`כתבי-כרכמיש-ושכנותיה/`)
 
-The folder's first Luwian: Iron Age inscriptions in the Hieroglyphic Luwian language, about 1000–700 BCE, from Karkamiš on the Euphrates, Tell Ahmar (Masuwari) beside it, Karatepe and Çineköy in Cilicia, and seven letters on lead strips found at Assur. After the fall of the Hittite empire its writing lived on in these small kingdoms, the Bible's own neighbours (Karkamiš, Hamath, Que).
+The folder's first Luwian: Iron Age inscriptions in the Hieroglyphic Luwian language, about 1000–700 BCE, from Karkamiš on the Euphrates, Tell Ahmar (Masuwari) beside it, Karatepe and Çineköy in Cilicia, and six letters on lead strips found at Assur. After the fall of the Hittite empire its writing lived on in these small kingdoms, the Bible's own neighbours (Karkamiš, Hamath, Que).
 Begun in Round 15 run 1 (HI7), 2026-12-26.
 
 **Status (2026-12-27):** all 660 §§ drafted, reviewed after a blind reading, and read once more as Hebrew alone (`review-last-reading.md`). A first draft: the open points are in `../reports/round-15/run-1.md`.

@@ -44,13 +44,13 @@ h `ח`; s `ס` (Luwian *s*, not Assyrian *š*); z `ז`; t `ת`; d `ד`; k `ק`; 
 | Azzattiwadaya- | `אֲזַתִיוַדַיָּה` |  | the fortress named after him; in the literature Azatiwadaya |
 | Tarhunt- | `תַּרְחוּנְט` |  | the Storm-god, by his name (written out, not only by the logogram) |
 | Awarku- | `אֲוַרְקוּ` |  | KT |
-| Ahhiyawan(ni)- / Ahhiyawa- | `אַחִיַּוָה` |  | the plain land: eDiAna's reading, "Que"; the older reading is Adanawa: a note at KT 2 (Assyrian Que ~ `קְוֵה`, 1 Kgs 10:28) |
+| Ahhiyawan(ni)- / Ahhiyawa- | `אַחִיַּוָה` |  | the plain land: eDiAna's reading, "Que"; Wikipedia ("Karatepe bilingual") has Adanawa here: a note at KT 2 (Que ~ `קְוֵה`, 1 Kgs 10:28: Wikipedia, "Hiyawa") |
 | Attanawan(ni)- | `אֲדָנָה` |  | the city of Adana |
 | Paharawan(ni)- | `פַּחַר` |  |  |
-| Muksa- | `מוּקְסָה` |  | Mopsus of the Greeks: a note |
-| Runti(ya)- | `רוּנְתִיָּה` |  | the Stag-god |
-| Kumarma- | `קוּמַרְמָה` |  | written with the sign "good": the god of grain, by the literature |
-| TiPariya- | `תִּיפַּרִיָּה` |  | written with the vine sign: the god of wine, by the literature |
+| Muksa- | `מוּקְסָה` |  | Mopsus of the Greeks (eDiAna; Wikipedia, "Mopsus"): a note |
+| Runti(ya)- | `רוּנְתִיָּה` |  | the Stag-god, `אל האיילים` (never `הצבי`, a gazelle) |
+| Kumarma- | `קוּמַרְמָה` |  | written with the sign "good"; a grain goddess by Wikipedia ("Luwian religion"), which calls the evidence for the grain slight under "Kumarbi" |
+| TiPariya- | `תִּיפַּרִיָּה` |  | written with the vine sign: the god of wine (Wikipedia, "Luwian religion") |
 | Tiwad- | (T) `אֵל הַשֶּׁמֶשׁ` | ★ | written with the sun sign; the Hittite corpora's name |
 | I(ya)- | `אֵאָה` |  | Ea: the folder's form |
 | Arma- | (T) `אֵל הַיָּרֵחַ` |  | written with the moon sign |
@@ -90,7 +90,7 @@ h `ח`; s `ס` (Luwian *s*, not Assyrian *š*); z `ז`; t `ת`; d `ד`; k `ק`; 
 | Muska- | `מוּשְׁקִי` |  | the Phrygians' neighbours; Akkadian Muški; `מֶשֶׁךְ` in the note |
 | Sura- | `סוּרָה` | ★ | the edition: "Sura, Surean" |
 | Kamani(ya)- | `קַמָנִי` |  |  |
-| Nikkarawa- | `נִיקַרַוָה` |  |  |
+| Nikkarawa- | `נִיקַרַוָה` |  | a goddess (Wikipedia, "Nikarawa") |
 | Harmanawan(ni)- | `חַרְמָנָה` |  | YB |
 | Astiru(wa)- | `אַסְתִּירוּוָה` |  |  |
 | Zurawan(ni)- | `צוֹר` | ★ | the biblical form |
@@ -199,7 +199,7 @@ Not checked by the tool: Melid (MC 9, written `MAₓ.ZÁ`) `מֶלִיד`; Zaza 
 |---|---|---|---|
 | *hantawatt(i)-*; *hantawattahi-* | `מלך`; `מלוכה` | `ממלכה` | |
 | *wattani=niya-* "lord of the country" | `אדון הארץ` | `מושל` | the title of Suhi's and Katuwa's house, beside "king" |
-| *tarrawann(i)-*; *tarrawanna-* | `הישר`; `יושר` | `צדיק`, `צדק` | as Hittite *ḫandant-*. By part of the literature also a title of rulers: the note at KA 1 |
+| *tarrawann(i)-*; *tarrawanna-* | `הישר`; `יושר` | `צדיק`, `צדק` | as Hittite *ḫandant-*. It was once read as a title, "ruler" (Hawkins 2000); eDiAna's dictionary (lemma 1998) calls that reading moot: the note at KA 1 |
 | *nann(i)-*; *nanni(ya)-* | `אדון`; `של האדון` | `בעל` | |
 | *hudarl(i)-*; *hudarlatt(i)-* | `עבד`; `כפוף` | | "servant of Tarhunt": ↔ `עבד ה'` [equivalent] |
 | CAPUT-*tti-* | `איש` | `אדם` | "(noble) person": the note once |
@@ -300,6 +300,7 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | `פסלי` | statues of (`הפסל שלי`) |
 | `כיסו` | his pocket (`כִּיסּוּ`) |
 | `מילדי` | from the children of (`מן הילד שלי`) |
+| `קרב` | battle (`קֶרֶב`, YB 16) |
 
 ## 8. Formulas (regex on the folded transcription → regex on the unvocalized Hebrew, no punctuation: the check strips `. , ; : ! –` from the pattern too, so no `(?:` and no `.`)
 | F | Luwian | Hebrew | Note |
@@ -344,6 +345,8 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 
 **After the last reader (27 December; `review-last-reading.md`):** *parira-* `*נעשה זר*`; the measure `*משאות חמור*`; an unread title `*נושא תואר*`; "dear servant of X" `עבדו היקר של X`; *allawanza anni* `עם סביבותיו`; the verb before its object wherever the stone's order made the line stumble.
 
+2026-12-28 harmonization (after Round 15): by batch agent L (`../reports/round-15/harmonization-batch-L.md`), the independent reader of the last changes. Changed line: YB 16 `אֶל קֶרֶב החברים` (bare `קרב` is "battle"; a trap in 7.3). The notes on Que, Mopsus, Kumarma, Tipariya, Nikarawa and *tarrawanni-* now name a source; *tarrawanni-* is no longer called a title.
+
 ## 10. Self-test
 | Line | Expect | Hebrew |
 |---|---|---|
@@ -358,6 +361,8 @@ Most stones say "I". Before a scene write who is the subject of each verb: in KA
 | LB 10 | ok | `ואליי שְׁלַח!` |
 | LB 10 | err | `ואליי שלח!` |
 | YA 5 | err | `וגם שם שמעו אותו.` |
+| YB 16 | err | `אותם שילחתי אֶל קרב החברים,` |
+| YB 16 | ok | `אותם שילחתי אֶל קֶרֶב החברים,` |
 | YB 13 | err | `ואת קַמָנִי, היו[רש], גידלתי.` |
 
 ## 11. The letters: strings fixed before the first line (LA–LF; drafts until their first copy)

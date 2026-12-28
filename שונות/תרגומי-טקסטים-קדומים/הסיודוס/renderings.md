@@ -405,7 +405,7 @@ Kept as names (West keeps them): Ἔρος `אֶרוֹס` ★ (the noun ἔρο�
 | μέγας | `גָּדוֹל` | the dossier's (the LXX's τὰ κήτη τὰ μεγάλα = `הַתַּנִּינִם הַגְּדֹלִים`) |
 | δεινός | `אָיֹם` |  |
 | βωμός | `מִזְבֵּחַ` | the LXX keeps βωμός for pagan altars and θυσιαστήριον for Israel's (Gen 8:20): a "deliberate avoidance", note it (guidelines §6.4 rule 5) |
-| ἱερός / ζάθεος / ἁγνός | `קָדוֹשׁ` / `מְקֻדָּשׁ` / `טָהוֹר` | ἱερόν ἦμαρ `יוֹם קָדוֹשׁ` (WD 770 ↔ Gen 2:3: the LXX has ἡγίασεν, ἅγιος, never ἱερός – note it); the dossier's 300 `הקדושה` for ζαθέης revised to `הַמְּקֻדֶּשֶׁת` (§12) |
+| ἱερός / ζάθεος / ἁγνός / καθαρός | `קָדוֹשׁ` / `מְקֻדָּשׁ` / `זַךְ` / `טָהוֹר` | ἁγνός and καθαρός as the LXX of Prov 20:9 has them beside `זִכִּיתִי` and `טָהַרְתִּי` (2026-12-28; before: `טָהוֹר` / `נָקִי`); ἱερόν ἦμαρ `יוֹם קָדוֹשׁ` (WD 770 ↔ Gen 2:3: the LXX has ἡγίασεν, ἅγιος, never ἱερός – note it); the dossier's 300 `הקדושה` for ζαθέης revised to `הַמְּקֻדֶּשֶׁת` (§12) |
 | ἱερά (n. pl., "sacrifices") / ἔρδω | `קָרְבָּנוֹת` / `פָּעַל` | ἔρδειν ἱερά "to offer sacrifices" = `לְהַקְרִיב קָרְבָּנוֹת` (by sense, the פירוק says ἔρδω); `עָשָׂה` stays ποιέω's |
 | κνίση | `רֵיחַ־חֵלֶב` | `נִיחוֹחַ` never (Gen 8:21) |
 | ὀστέα / δημός | `עֲצָמוֹת` / `חֵלֶב` | Mekone (Th. 538–557): the LXX's στέαρ = `חֵלֶב` (Gen 4:4) – note |
@@ -1034,3 +1034,8 @@ formulas, the repeated lines). What is particular to it:
   937, 953, 974, WD 18, 80, 169c, 581, SH 123, 128, 136, AP 462); `אוֹמַר` (TH 645, WD 202, DM 406, AP 261, 486, 534, HR 459, 550);
   `הָעֲרֵבָה`, `עֲרֵבָה` (TH 259, 909, AP 179, 422, 477, HR 186, 421). Kept by sense: ὕμνος, χλωρός, μινύθω, νηός.
   Report: `../reports/round-15/harmonization-batch-G.md`.
+
+2026-12-28 harmonization (after Round 15, batch N): ἁγνός `זַךְ` (WD 122, 465; SH 203; DM 203, 337, 439; HR 187, from `טָהוֹר`), ἁγνῶς καὶ καθαρῶς
+  `בְּזוֹךְ ובטהרה` (WD 337, AP 121, from `בטהרה ובנקיות`): καθαρός is the LXX's word for `טָהוֹר`, and the corpus `../חוק-ומוות-ביוון/` has the two words
+  side by side (Persephone is ἁγνή in DM 337 and on the gold tablet A2.6). εὐαγέως `בטהרה` (DM 274, 369) stays: `בנקיות` of a sacrifice is heard as hygiene.
+  Report: `../reports/round-15/harmonization-batch-N.md`.

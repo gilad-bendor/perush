@@ -45,7 +45,7 @@ Their files: `review-MA.md`, `review-<KEY>.md`, `review-last-reading.md` in the 
 - `hittite_tools.py verify` of the 14 keys and of the seven older texts I touched, `--strict`: 0 problems (11 repeated-line differences, listed by the tool for a look, not errors); `selftest`: 121 lines, 0 failures; `comp-check TU`: 0; `check_bible_quotes.py` on every corpus file changed: 0.
 - **`tools/verify_all.sh`: 85 checks, four fail, all known before this run:** Etana OB, Erra I, Maqlû, `hymn` (eBL changed its editions; not re-based).
 - The index: none of the 62 new rows is without a verse; no verse is named in the notes that the index lacks.
-- **The Luwian of Zarpiya** (8 lines): 14 of the 20 glosses agree with eDiAna's headwords on a second look. *annarummi-*, *ḫuppar*, *ta-*, *ad-*, *adari-*, *ša-* were not found again and rest on the translator's reading of the articles.
+- **The Luwian of Zarpiya** (8 lines): 14 of the 20 glosses agree with eDiAna's headwords on a second look. *annarummi-*, *ḫuppar*, *ta-*, *ad-*, *adari-*, *ša-* were not found again and rest on the translator's reading of the articles. **(Finalization, 2026-12-28: all six confirmed in eDiAna's analysis of the tablets themselves; ZR 100 and 108 changed, nine Luwian lines, not eight.)**
 - **Not checked:** photographs of the tablets; TLHdig's transliterations; the Chicago dictionary (rare words rest on the glosses of TLHdig and HPM); the HTML and PDF pages. No layout modules were made, and the layouts of the older projects named below are now obsolete by their checksum. **TU has no edition and no translation to hold it against**: the blind reading is its only control.
 
 ## Key findings
