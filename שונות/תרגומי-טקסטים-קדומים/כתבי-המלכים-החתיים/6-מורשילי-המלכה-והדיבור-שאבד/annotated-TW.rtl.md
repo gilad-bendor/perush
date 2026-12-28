@@ -233,7 +233,7 @@
 `me-mi-an ku-wa-at iš-ta-m[a-aš-tén`
 > מדוע [שמעתם] את הדבר?
 - **פירוק:** `me-mi-an` – memiya- "word, speech, matter" ("הדבר"); `ku-wa-at` – kuwat "why" ("מדוע"); `iš-ta-m[a-aš-tén` – ištamaš(š)- "hear", pret. / imp. 2pl ("שמעתם").
-- **הקבלה:** [equivalent] `יְקַלְלוּ הֵמָּה וְאַתָּה תְבָרֵךְ` (תהילים קט:כח) – המתפלל מבקש שהאל לא ילך אחרי קללת אויביו. אצל מורשילי הָאֵלִים כבר שמעו לה, והוא תובע מהם הסבר.
+- **הקבלה:** [equivalent] `יְקַלְלוּ הֵמָּה וְאַתָּה תְבָרֵךְ` (תהלים קט:כח) – המתפלל מבקש שהאל לא ילך אחרי קללת אויביו. אצל מורשילי הָאֵלִים כבר שמעו לה, והוא תובע מהם הסבר.
 
 
 ## § 5 – אַנִּיאֶלָּה; "והרגה תַּוַנַּנָּה את אשתי"
@@ -432,7 +432,7 @@
 ### 7.10
 `MUNU]S.LUGAL ḫar-zi nu-wa ka-ru-uš-ši-ia-an ḫar-ak`
 > […] המלכה מחזיקה, – הֱיֵה שותק!"
-- **פירוק:** `MUNU]S.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("המלכה"); `ḫar-zi` – ḫar(k)- "hold, have", pres. ("מחזיקה"); `ka-ru-uš-ši-ia-an` – karuššiya- "be silent", part. ("שותק"); `ḫar-ak` – ḫar(k)- "hold", imp. ("היה").
+- **פירוק:** `MUNU]S.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("המלכה"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מחזיקה"); `ka-ru-uš-ši-ia-an` – karuššiya- "be silent", part. ("שותק"); `ḫar-ak` – ḫar(k)- "hold", imp. ("היה").
 
 ### 7.11
 `] MUNUS.LUGAL ša-a-ak-du na-aš-ma A-WA-AT KÙ.BABBAR LUGAL {URU}kar-ga-miš`
@@ -457,7 +457,7 @@
 ### 7.15
 `]x {D}UTU-ŠI-wa IQ-BI KÙ.BABBAR {URU}aš-ta-ta-wa MUNUS.LUGAL ḫar-zi`
 > […]: "שִׁמְשִׁי אמר: 'את כסף אַשְׁתַּתָּה המלכה מחזיקה.'"
-- **פירוק:** `{D}UTU-ŠI-wa` – UTU-ŠI-wa (divine name) ("שמשי"); `IQ-BI` – IQBI "he said" (Akkadogram) ("אמר"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `{URU}aš-ta-ta-wa` – Aštata (name) ("אשתתה"); `MUNUS.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("המלכה"); `ḫar-zi` – ḫar(k)- "hold, have", pres. ("מחזיקה").
+- **פירוק:** `{D}UTU-ŠI-wa` – UTU-ŠI-wa (divine name) ("שמשי"); `IQ-BI` – IQBI "he said" (Akkadogram) ("אמר"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `{URU}aš-ta-ta-wa` – Aštata (name) ("אשתתה"); `MUNUS.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("המלכה"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מחזיקה").
 
 ### 7.16
 `{D}iš-ḫ]a-ra {URU}aš-ta-ta ki-iš-ša-an me-mi-iš-ke-et DINGIR-LUM a-pa-a-at-wa`
@@ -467,7 +467,7 @@
 ### 7.17
 `Ú-U]L am-mu-uk ḫar-mi tu-el-wa ŠA DINGIR-LIM KÙ.BABBAR ku-iš ḫar-zi`
 > לא אני מחזיקה (אותו); את הכסף שלך, של הָאֵלָה, מי שמחזיק,
-- **פירוק:** `Ú-U]L` – UL "not" (Akkadogram, natta) ("לא"); `am-mu-uk` – ammuk "I, me" ("אני"); `ḫar-mi` – ḫar(k)- "hold, have", pres. ("מחזיקה"); `tu-el-wa` – tuel "yours" ("שלך"); `DINGIR-LIM` – DINGIR-LIM "god" ("האלה"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("הכסף"); `ku-iš` – kui- "who, which"; kuit "because" ("מי שמחזיק"); `ḫar-zi` – ḫar(k)- "hold, have", pres. ("שמחזיק").
+- **פירוק:** `Ú-U]L` – UL "not" (Akkadogram, natta) ("לא"); `am-mu-uk` – ammuk "I, me" ("אני"); `ḫar-mi` – ḫar(k)- "hold, have", pres. ("מחזיקה"); `tu-el-wa` – tuel "yours" ("שלך"); `DINGIR-LIM` – DINGIR-LIM "god" ("האלה"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("הכסף"); `ku-iš` – kui- "who, which"; kuit "because" ("מי שמחזיק"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מחזיקה").
 
 ### 7.18
 `] *x x* ku-iš šu-un-ni-iš-ke-et nu-wa DINGIR-LUM a-pu-u-un Ú-UL e-ep-ti`
@@ -482,7 +482,7 @@
 ### 7.20
 `a-pu-u-u]n e-ep na-aš-ma-wa DAM-SÚ DUMU{MEŠ}-ŠU e-ep am-mu-uk-ma-wa`
 > אותו תפסי, או את אשתו (ו)את בניו תפסי, ואותי
-- **פירוק:** `a-pu-u-u]n` – apa- "that, he" ("אותו"); `e-ep` – ēp(p)- "seize", imp. 2sg ("תפסי"); `na-aš-ma-wa` – našma "or" ("או"); `DAM-SÚ` – DAM "wife" + possessive ("אשתו"); `DUMU{MEŠ}-ŠU` – DUMU "son" ("בניו"); `e-ep` – ēp(p)- "seize", imp. 2sg ("תפסי"); `am-mu-uk-ma-wa` – ammuk "I, me" ("ואותי").
+- **פירוק:** `a-pu-u-u]n` – apa- "that, he" ("אותו"); `e-ep` – ēp(p)- "seize", imp. 2sg ("תפסי"); `na-aš-ma-wa` – našma "or" ("או"); `DAM-SÚ` – DAM "wife" + possessive ("אשתו"); `DUMU{MEŠ}-ŠU` – DUMU "son" ("בניו"); `e-ep` – ēp(p)- "seize", imp. 2sg ("תפסי").
 
 ### 7.21
 `l]e-⸢e⸣ e-ep-ti nu MUNUS.LUGAL am-mu-uk DAM-IA DUMU-IA A-NA {D}iš-ḫa-ra`
@@ -513,7 +513,7 @@
 ### 8.3
 `i-ši-i]a-aḫ-ta Ú-UL-wa ŠA LUGAL ÚŠ i-ši-ia-aḫ-ta nu-wa ma-a-an`
 > […] גילה? (האם) לא את מות המלך גילה? ואם
-- **פירוק:** `i-ši-i]a-aḫ-ta` – išiyaḫḫ- "inform, reveal", pret. 3sg ("גילה"); `Ú-UL-wa` – UL "not" + -wa "(quote)" ("לא"); `LUGAL` – LUGAL, ḫaššu- "king" ("המלך"); `ÚŠ` – ÚŠ, ḫinkan- "death" ("מות"); `i-ši-ia-aḫ-ta` – išiyaḫḫ- "inform, reveal", pret. 3sg ("גילה"); `ma-a-an` – mān "if; when" ("האם").
+- **פירוק:** `i-ši-i]a-aḫ-ta` – išiyaḫḫ- "inform, reveal", pret. 3sg ("גילה"); `Ú-UL-wa` – UL "not" + -wa "(quote)" ("לא"); `LUGAL` – LUGAL, ḫaššu- "king" ("המלך"); `i-ši-ia-aḫ-ta` – išiyaḫḫ- "inform, reveal", pret. 3sg ("גילה"); `ma-a-an` – mān "if; when" ("האם").
 
 ### 8.4
 `]{MEŠ} {URU}ḪA-AT-TI-ma-wa-za AŠ-ŠUM BE-LU-UT-TI ta-ma-a-⸢in⸣`
@@ -582,7 +582,7 @@
 ### 9.2
 `⸢e⸣-eš-ta ma-a-na-aš Ú-UL BA.ÚŠ k[a-a-š]a-za DINGIR{MEŠ} BE-LU{MEŠ}-IA`
 > היה; (ו)*אילו לא מתה*! הִנֵּה, את הָאֵלִים, אדוניי,
-- **פירוק:** `⸢e⸣-eš-ta` – eš- "be", pret. 3sg ("היה"); `ma-a-na-aš` – man, irrealis particle + "she" ("אילו"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `BA.ÚŠ` – BA.ÚŠ "he died" ("מתה"); `k[a-a-š]a-za` – kāša "behold" ("הנה"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `BE-LU{MEŠ}-IA` – BĒLU "lord" (Akkadogram) ("אדוניי").
+- **פירוק:** `⸢e⸣-eš-ta` – eš- "be", pret. 3sg ("היה"); `ma-a-na-aš` – man, irrealis particle + "she" ("אילו"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `BA.ÚŠ` – BA.ÚŠ "he died" ("מתה"); `k[a-a-š]a-za` – kāša "behold" ("הנה"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים").
 - **הערות:** *mān=aš* אפשר לקרוא "אילו היא לא (הייתה מתה)", על האשה, או "אם היא לא מתה", על המלכה שלא הומתה. קריאתנו.
 
 ### 9.3
@@ -706,7 +706,7 @@
 > […] של מי העושק?
 - **פירוק:** `k]u-e-el-la-aš` – kuel "whose" ("של מי"); `dam-me-eš-ḫa-aš` – dammešḫa- "harm, oppression" ("העושק").
 - **הקבלה:** [equivalent] `וְגַם אֶת מַעֲכָה אִמּוֹ וַיְסִרֶהָ מִגְּבִירָה` (מלכים א טו:יג) – מלך מסיר את המלכה הזקנה ממעמדה בגלל חטא בפולחן, ואינו הורג אותה. [equivalent] `בְּנֵה לְךָ בַיִת בִּירוּשָׁלִַם וְיָשַׁבְתָּ שָׁם` (מלכים א ב:לו) – ישיבה בבית שנקבע במקום מוות.
-- **הקבלה:** [equivalent] `וְטוֹב לַעֵינַיִם לִרְאוֹת אֶת הַשָּׁמֶשׁ` (קוהלת יא:ז) – לחיות הוא לראות את השמש. כאן זה כתב האשמה: היא רואה, ואשתו באדמה האפלה.
+- **הקבלה:** [equivalent] `וְטוֹב לַעֵינַיִם לִרְאוֹת אֶת הַשָּׁמֶשׁ` (קהלת יא:ז) – לחיות הוא לראות את השמש. כאן זה כתב האשמה: היא רואה, ואשתו באדמה האפלה.
 
 
 ## § 10 – "שמעו את דבריי ראשונים"
@@ -804,7 +804,7 @@
 ### 10.19
 `nu DINGIR{MEŠ} BE-LU{ḪI.A}-IA am-me-⸢el⸣ me-mi-an iš-ta-ma-aš-tén`
 > והָאֵלִים, אדוניי, את דבריי שִׁמְעוּ:
-- **פירוק:** `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("והאלים"); `BE-LU{ḪI.A}-IA` – BĒLU "lord" (Akkadogram) ("אדוניי"); `am-me-⸢el⸣` – ammel "my" ("דבריי"); `me-mi-an` – memiya- "word, speech, matter" ("דבריי"); `iš-ta-ma-aš-tén` – ištamaš(š)- "hear", pret. / imp. 2pl ("שמעו").
+- **פירוק:** `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("והאלים"); `me-mi-an` – memiya- "word, speech, matter" ("דבריי"); `iš-ta-ma-aš-tén` – ištamaš(š)- "hear", pret. / imp. 2pl ("שמעו").
 
 ### 10.20
 `nu ⸢ma⸣-a-an ⸢{f}ta⸣-wa-an-na-an-na-aš k[u-wa-at-ka₄(?)]`
@@ -814,7 +814,7 @@
 ### 10.21
 `ḫur-za-ke-ez-zi nu-⸢kán⸣ DINGIR{MEŠ} B[E-LU{ḪI.A}-IA`
 > מקללת, – הָאֵלִים, אדוניי, […]
-- **פירוק:** `ḫur-za-ke-ez-zi` – ḫurzake-, iterative of ḫurt- "curse" ("מקללת"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `B[E-LU{ḪI.A}-IA` – BĒLU "lord" (Akkadogram) ("אדוניי").
+- **פירוק:** `ḫur-za-ke-ez-zi` – ḫurzake-, iterative of ḫurt- "curse" ("מקללת"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים").
 
 ### 10.22
 `ŠA {f}⸢ta⸣-〈wa〉-an-na-an-na ku-it-ki [ ]`
@@ -838,7 +838,7 @@
 ### 11.1
 `[ ] dam-⸢me-eš-ḫa⸣-an-⸢za⸣ ku-it ⸢A⸣-NA DINGIR{MEŠ} BE-LU{MEŠ}-IA`
 > […] עשוק, מאחר שֶׁאֶל הָאֵלִים, אדוניי,
-- **פירוק:** `dam-⸢me-eš-ḫa⸣-an-⸢za⸣` – dammešḫant- "harmed, oppressed" ("עשוק"); `ku-it` – kui- "who, which"; kuit "because" ("מאחר שאל"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `BE-LU{MEŠ}-IA` – BĒLU "lord" (Akkadogram) ("אדוניי").
+- **פירוק:** `dam-⸢me-eš-ḫa⸣-an-⸢za⸣` – dammešḫant- "harmed, oppressed" ("עשוק"); `ku-it` – kui- "who, which"; kuit "because" ("מאחר שאל"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים").
 
 ### 11.2
 `[ne-ia(?)-a]ḫ-ḫa-⸢ru⸣ nu-uš!-ma-〈aš〉-za ar-k[u-wa-a]r ku-it`

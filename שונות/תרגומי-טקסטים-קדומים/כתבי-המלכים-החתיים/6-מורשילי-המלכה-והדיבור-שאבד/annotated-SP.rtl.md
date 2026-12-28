@@ -373,8 +373,8 @@
 
 ### 68
 `nu ŠA GU4 pūḫugari GIM-an SISKUR annalaz IŠTU {GIŠ}LĒ’U gulaššan`
-> וכפי שהטקס של שור־הפוחוגרי חקוק מלפנים בלוח העץ,
-- **פירוק:** `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `GIM-an` – GIM-an, māḫḫan "as; when" ("וכפי שהטקס"); `SISKUR` – SÍSKUR "ritual, offering" ("שהטקס"); `annalaz` – annala- "old, former", abl. ("מלפנים"); `{GIŠ}LĒ’U` – {GIŠ}LĒʾU "wooden tablet" (Akkadogram) ("בלוח העץ"); `gulaššan` – gulš- "engrave, inscribe", part. ("חקוק").
+> וכפי שהטקס של שור־הפוחוגרי חקוק מאז בלוח העץ,
+- **פירוק:** `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `GIM-an` – GIM-an, māḫḫan "as; when" ("וכפי שהטקס"); `SISKUR` – SÍSKUR "ritual, offering" ("שהטקס"); `annalaz` – annala- "old, former", abl. ("מאז"); `{GIŠ}LĒ’U` – {GIŠ}LĒʾU "wooden tablet" (Akkadogram) ("בלוח העץ"); `gulaššan` – gulš- "engrave, inscribe", part. ("חקוק").
 
 ### 69
 `išḫiūll=a=šši GIM-an iyan`
@@ -383,8 +383,8 @@
 
 ### 70
 `ANA DINGIR-LIM=ia SÍSKUR ambašši keldi=ia annalaz IŠTU {GIŠ}LĒ’I GIM-an iyan`
-> וכפי שגם הטקס לָאֵל, אַמְבַּשִּׁי וקֶלְדִי, עשוי מלפנים בלוח העץ, –
-- **פירוק:** `DINGIR-LIM=ia` – DINGIR-LIM "god" ("לאל"); `SÍSKUR` – SÍSKUR "ritual, offering" ("הטקס"); `ambašši` – ambašši- (Hurrian), a burnt offering ("אמבשי"); `keldi=ia` – keldi- (Hurrian), "well-being" offering ("וקלדי"); `annalaz` – annala- "old, former", abl. ("מלפנים"); `{GIŠ}LĒ’I` – {GIŠ}LĒʾU "wooden tablet" (Akkadogram) ("בלוח העץ"); `GIM-an` – GIM-an, māḫḫan "as; when" ("וכפי שגם"); `iyan` – iya- "do, make", part. ("עשוי").
+> וכפי שגם הטקס לָאֵל, אַמְבַּשִּׁי וקֶלְדִי, עשוי מאז בלוח העץ, –
+- **פירוק:** `DINGIR-LIM=ia` – DINGIR-LIM "god" ("לאל"); `SÍSKUR` – SÍSKUR "ritual, offering" ("הטקס"); `ambašši` – ambašši- (Hurrian), a burnt offering ("אמבשי"); `keldi=ia` – keldi- (Hurrian), "well-being" offering ("וקלדי"); `annalaz` – annala- "old, former", abl. ("מאז"); `{GIŠ}LĒ’I` – {GIŠ}LĒʾU "wooden tablet" (Akkadogram) ("בלוח העץ"); `GIM-an` – GIM-an, māḫḫan "as; when" ("וכפי שגם"); `iyan` – iya- "do, make", part. ("עשוי").
 
 ### 71
 `n=at QĀTAMMA ēššanzi`
@@ -429,7 +429,7 @@
 ### 78
 `[ kuw]api INA URU.DU6 {m}kun[nū … ] x BÚN-ar ištama[šta … ]`
 > […] כאשר בתל קוּנּוּ […] שמע את הרעם […]
-- **פירוק:** `kuw]api` – kuwapi "when; where" ("כאשר"); `URU.DU6` – URU.DU₆ "ruined mound" ("בתל"); `{m}kun[nū` – Kunnu (name) ("קונו"); `BÚN-ar` – BÚN-ar, tetḫeššar "thunder" ("הרעם"); `ištama[šta` – ištamaš(š)- "hear" ("שמע").
+- **פירוק:** `kuw]api` – kuwapi "when; where" ("כאשר"); `URU.DU6` – URU.DU₆ "ruined mound" ("בתל"); `{m}kun[nū` – Kunnu (name) ("קונו"); `BÚN-ar` – BÚN-ar, tetḫeššar "thunder" ("הרעם"); `ištama[šta` – ištamaš(š)- "hear", pret. 3sg ("שמע").
 
 ### 79
 `[ … ]`

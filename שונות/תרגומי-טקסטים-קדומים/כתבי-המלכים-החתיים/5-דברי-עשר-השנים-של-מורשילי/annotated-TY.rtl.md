@@ -14,12 +14,12 @@
 ### 1.1
 `[UM-MA] {D}UTU-ŠI {M}mur-ši-li LUGAL GAL LUGAL KUR ḪA-AT-TI UR.SAG`
 > [כֹּה] (אומר) שִׁמְשִׁי, מוּרְשִׁילִי, המלך הגדול, מלך ארץ חַתִּי, הגיבור,
-- **פירוק:** `[UM-MA]` – UMMA "thus" (Akkadogram) ("כה"); `{D}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `{M}mur-ši-li` – Muršili (name) ("מורשילי"); `LUGAL` – LUGAL, ḫaššu- "king" ("המלך"); `GAL` – GAL, šalli- "great" ("הגדול"); `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `KUR` – KUR, utne "land" ("ארץ"); `ḪA-AT-TI` – Ḫatti (name) ("חתי"); `UR.SAG` – UR.SAG, ḫaštali- "hero, valiant" ("הגיבור").
+- **פירוק:** `[UM-MA]` – UMMA "thus" (Akkadogram) ("כה"); `{D}UTU-ŠI` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `{M}mur-ši-li` – Muršili (name) ("מורשילי"); `LUGAL` – LUGAL, ḫaššu- "king" ("המלך"); `GAL` – GAL, šalli- "great"; in a title "chief" ("הגדול"); `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `KUR` – KUR, utne "land" ("ארץ"); `ḪA-AT-TI` – Ḫatti (name) ("חתי"); `UR.SAG` – UR.SAG, ḫaštali- "hero, valiant" ("הגיבור").
 
 ### 1.2
 `[DUMU] {M}šu-up-pí-lu-li-u-ma LUGAL GAL UR.SAG`
 > [בן] שׁוּפִּילוּלִיוּמָה, המלך הגדול, הגיבור:
-- **פירוק:** `[DUMU]` – DUMU "son" ("בן"); `{M}šu-up-pí-lu-li-u-ma` – Šuppiluliyama (name) ("שופילוליומה"); `LUGAL` – LUGAL, ḫaššu- "king" ("המלך"); `GAL` – GAL, šalli- "great" ("הגדול"); `UR.SAG` – UR.SAG, ḫaštali- "hero, valiant" ("הגיבור").
+- **פירוק:** `[DUMU]` – DUMU "son" ("בן"); `{M}šu-up-pí-lu-li-u-ma` – Šuppiluliyama (name) ("שופילוליומה"); `LUGAL` – LUGAL, ḫaššu- "king" ("המלך"); `GAL` – GAL, šalli- "great"; in a title "chief" ("הגדול"); `UR.SAG` – UR.SAG, ḫaštali- "hero, valiant" ("הגיבור").
 
 
 ## § 2 – האב מת, האח חולה, והארצות מתקוממות
@@ -165,7 +165,7 @@
 ### 6.9
 `nu-mu {D}UTU {URU}a-ri-in-na me-mi-an iš-ta-ma-aš-ta na-aš-mu kat-ta-an ti-⸢ia⸣-at`
 > ושמעה אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה את דברי, והתייצבה לצידי.
-- **פירוק:** `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("אלת־השמש"); `{URU}a-ri-in-na` – Arinna (name) ("ארינה"); `me-mi-an` – memiya- "word, speech, matter" ("דברי"); `iš-ta-ma-aš-ta` – ištamaš(š)- "hear" ("ושמעה"); `kat-ta-an` – kattan "beside, below, with" ("לצידי"); `ti-⸢ia⸣-at` – tiya- "step, take a stand", pret. 3sg ("והתייצבה").
+- **פירוק:** `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("אלת־השמש"); `{URU}a-ri-in-na` – Arinna (name) ("ארינה"); `me-mi-an` – memiya- "word, speech, matter" ("דברי"); `iš-ta-ma-aš-ta` – ištamaš(š)- "hear", pret. 3sg ("ושמעה"); `kat-ta-an` – kattan "beside, below, with" ("לצידי"); `ti-⸢ia⸣-at` – tiya- "step, take a stand", pret. 3sg ("והתייצבה").
 
 ### 6.10
 `nu-za-kán A-NA {GIŠ}GU.ZA A-BI-IA ku-wa-pí e-eš-ḫa-at nu-za ke-e a-ra-aḫ-zé-na-aš`
@@ -224,7 +224,7 @@
 ### 8.2
 `iš-ta-ma-aš-ta nu KUR {URU}kà-aš-kà ḫu-u-m[a-a]n an-da wa-ar-ri-eš-še-eš-ta`
 > שמעה, באה כל ארץ קַשְׁקָה לעזרה,
-- **פירוק:** `iš-ta-ma-aš-ta` – ištamaš(š)- "hear" ("שמעה"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}kà-aš-kà` – Kaška (name) ("קשקה"); `ḫu-u-m[a-a]n` – ḫumant- "all, every" ("כל"); `wa-ar-ri-eš-še-eš-ta` – warrai-, warrišša- "come to help" ("לעזרה").
+- **פירוק:** `iš-ta-ma-aš-ta` – ištamaš(š)- "hear", pret. 3sg ("שמעה"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}kà-aš-kà` – Kaška (name) ("קשקה"); `ḫu-u-m[a-a]n` – ḫumant- "all, every" ("כל"); `wa-ar-ri-eš-še-eš-ta` – warrai-, warrišša- "come to help" ("לעזרה").
 
 ### 8.3
 `[na-at-m]u MÈ-ia 〈〈aš〉〉 ú-it na-an {D}UTU-ŠI MÈ-ia-nu-un nu-mu {D}UTU {URU}a-ri-in-na`
@@ -471,7 +471,7 @@
 ### 14.4
 `nu-uš-ši ḫa-at-ra-a-nu-un ARAD{MEŠ}-IA-wa-at-ták-kán ku-i-e-eš an-da ú-e-er`
 > וכתבתי לו: "עבדיי, אשר באו אליך, –
-- **פירוק:** `ḫa-at-ra-a-nu-un` – ḫatrai- "write" ("וכתבתי"); `ARAD{MEŠ}-IA-wa-at-ták-kán` – ARAD "servant" + possessive ("עבדיי"); `ku-i-e-eš` – kui- "who, which"; kuit "because" ("אשר"); `ú-e-er` – uwa- "come", pret. 3pl ("באו").
+- **פירוק:** `ḫa-at-ra-a-nu-un` – ḫatrai- "write", pret. 1sg ("וכתבתי"); `ARAD{MEŠ}-IA-wa-at-ták-kán` – ARAD "servant" + possessive ("עבדיי"); `ku-i-e-eš` – kui- "who, which"; kuit "because" ("אשר"); `ú-e-er` – uwa- "come", pret. 3pl ("באו").
 
 ### 14.5
 `⸢nu-wa-ra-aš-ta⸣ EGIR-pa ku-it ú-e-wa-ak-ki-nu-un nu-wa-ra-aš-mu 〈〈EGIR-pa〉〉`
@@ -481,7 +481,7 @@
 ### 14.6
 `EGIR-pa Ú-UL pa-iš-ta nu-wa-mu-za DUMU-la-an ḫal-zi-eš-še-eš-ta`
 > לא נתת אותם לי בחזרה, וקראת לי ילד,
-- **פירוק:** `EGIR-pa` – āppa "back, again" ("בחזרה"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `pa-iš-ta` – pai- "give", pret. 3sg ("נתת"); `DUMU-la-an` – DUMU-la- "child" ("ילד"); `ḫal-zi-eš-še-eš-ta` – ḫalzešša-, iterative of ḫalzai- "call" ("וקראת").
+- **פירוק:** `EGIR-pa` – āppa "back, again" ("בחזרה"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `DUMU-la-an` – DUMU-la- "child" ("ילד"); `ḫal-zi-eš-še-eš-ta` – ḫalzešša-, iterative of ḫalzai- "call" ("וקראת").
 
 ### 14.7
 `nu-wa-mu-za te-ep-nu-uš-ke-et ki!-nu-na-wa e-ḫu nu-wa za-aḫ-ḫi-ia-u-wa-aš-ta-ti`
@@ -673,7 +673,7 @@
 ### 17.2
 `nam-ma EGIR-pa I-NA {ÍD}a-aš-tar-pa ú-wa-nu-un nu-za BÀD KARAŠ`
 > ועוד: בחזרה אל נהר אַשְׁטַרְפָּה באתי, ואת המחנה המבוצר
-- **פירוק:** `nam-ma` – namma "then, moreover; again" ("ועוד"); `EGIR-pa` – āppa "back, again" ("בחזרה"); `{ÍD}a-aš-tar-pa` – a-aš-tar-pa (name) ("אשטרפה"); `ú-wa-nu-un` – uwa- "come", pret. 1sg ("באתי"); `BÀD` – BÀD "fortified" ("המבוצר"); `KARAŠ` – KARAŠ, tuzzi- "camp, army" ("המחנה").
+- **פירוק:** `nam-ma` – namma "then, moreover; again" ("ועוד"); `EGIR-pa` – āppa "back, again" ("בחזרה"); `{ÍD}a-aš-tar-pa` – a-aš-tar-pa (name) ("אשטרפה"); `ú-wa-nu-un` – uwa- "come", pret. 1sg ("באתי"); `BÀD` – BÀD "fortified" ("המבוצר"); `KARAŠ` – KARAŠ "camp" ("המחנה").
 
 ### 17.3
 `I-NA {ÍD}aš-tar-pa wa-aḫ-nu-nu-un nu-za EZEN₄ MU-TI a-pí-ia i-ia-nu-un`
@@ -952,7 +952,7 @@
 ### 24.3
 `[{M}ma-na-pa-{D}10-aš iš-ta]-ma-aš-ta LUGAL KUR ḪAT-TI-wa ú-ez-zi`
 > שמע עליי [מָנַפַּה־תַּרְחוּנְתָּה]: "מלך ארץ חַתִּי בא!" –
-- **פירוק:** `[{M}ma-na-pa-{D}10-aš` – ma-na-pa-{D}10-aš (divine name) ("מנפה־תרחונתה"); `iš-ta]-ma-aš-ta` – ištamaš(š)- "hear" ("שמע"); `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `KUR` – KUR, utne "land" ("ארץ"); `ḪAT-TI-wa` – Ḫatti (name) ("חתי"); `ú-ez-zi` – uwa- "come", pres. 3sg ("בא").
+- **פירוק:** `[{M}ma-na-pa-{D}10-aš` – ma-na-pa-{D}10-aš (divine name) ("מנפה־תרחונתה"); `iš-ta]-ma-aš-ta` – ištamaš(š)- "hear", pret. 3sg ("שמע"); `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `KUR` – KUR, utne "land" ("ארץ"); `ḪAT-TI-wa` – Ḫatti (name) ("חתי"); `ú-ez-zi` – uwa- "come", pres. 3sg ("בא").
 
 ### 24.4
 `[na-aš na-aḫ-šar-ri-i]a-at-ta-at na-aš-mu nam-ma me-na-aḫ-ḫa-an-⸢da⸣`
@@ -1302,7 +1302,7 @@
 ### 30.5
 `nu-uš-ši ḫa-at-ra-a-nu-un ARAD{MEŠ}-IA-wa-za ⸢ku⸣-i-e-eš da-a-aš nu-wa-ra-aš-⸢kán⸣ I-NA {URU}kà-aš-kà`
 > וכתבתי לו: "עבדיי, אשר לקחת, ואותם אל קַשְׁקָה
-- **פירוק:** `ḫa-at-ra-a-nu-un` – ḫatrai- "write" ("וכתבתי"); `ARAD{MEŠ}-IA-wa-za` – ARAD "servant" + possessive ("עבדיי"); `⸢ku⸣-i-e-eš` – kui- "who, which"; kuit "because" ("אשר"); `da-a-aš` – dā- "take, begin", pret. 3sg ("לקחת"); `{URU}kà-aš-kà` – kà-aš-kà (name) ("קשקה").
+- **פירוק:** `ḫa-at-ra-a-nu-un` – ḫatrai- "write", pret. 1sg ("וכתבתי"); `ARAD{MEŠ}-IA-wa-za` – ARAD "servant" + possessive ("עבדיי"); `⸢ku⸣-i-e-eš` – kui- "who, which"; kuit "because" ("אשר"); `da-a-aš` – dā- "take, begin", pret. 3sg ("לקחת"); `{URU}kà-aš-kà` – kà-aš-kà (name) ("קשקה").
 
 ### 30.6
 `kat-ta-an-ta pé-e-ḫu-te-et nu-wa-ra-aš-[m]u ar-ḫa up-pí`
@@ -1390,7 +1390,7 @@
 ### 31.2
 `{LÚ}ṬE₄-MA u-i-ia-nu-un nu-uš-ši ḫa-at-ra-⸢a⸣-nu-un ku-it-ma-an-wa A-BU-IA`
 > שליח שיגרתי, וכתבתי לו: "בעוד אבי
-- **פירוק:** `{LÚ}ṬE₄-MA` – {LÚ}ṬĒMU "messenger" (Akkadogram) ("שליח"); `u-i-ia-nu-un` – uiya- "send", pret. 1sg ("שיגרתי"); `ḫa-at-ra-⸢a⸣-nu-un` – ḫatrai- "write" ("וכתבתי"); `ku-it-ma-an-wa` – kuitman "while" ("בעוד"); `A-BU-IA` – ABU "father" + possessive (Akkadogram) ("אבי").
+- **פירוק:** `{LÚ}ṬE₄-MA` – {LÚ}ṬĒMU "messenger" (Akkadogram) ("שליח"); `u-i-ia-nu-un` – uiya- "send", pret. 1sg ("שיגרתי"); `ḫa-at-ra-⸢a⸣-nu-un` – ḫatrai- "write", pret. 1sg ("וכתבתי"); `ku-it-ma-an-wa` – kuitman "while" ("בעוד"); `A-BU-IA` – ABU "father" + possessive (Akkadogram) ("אבי").
 
 ### 31.3
 `I-NA KUR {URU}mi-it-ta-an-ni e-eš-ta nu-⸢wa-ták⸣-kán ARAD{MEŠ}-IA *ku*-i-e-eš an-⸢da⸣ ú-⸢e⸣-er`
