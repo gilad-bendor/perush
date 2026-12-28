@@ -37,7 +37,7 @@
 
 ### 4
 `nu : ziladuwa ŠA {D}UTU-ŠI DUMU-ŠÚ DUMU.DUMU-ŠÚ NUMUN {D}UTU-ŠI DINGIR{MEŠ}-aš=kan ištarna ANA {D}IŠTAR naḫḫān ēšdu`
-> ובעתיד, מצד בנו של שִׁמְשִׁי, בן בנו, זרעו של שִׁמְשִׁי, תהיה יראה לְאִשְׁתַּר בקרב הָאֵלִים!
+> ובעתיד, מצד בנו של שִׁמְשִׁי, בן בנו, זרעו של שִׁמְשִׁי, תהיה יִרְאָה לְאִשְׁתַּר בקרב הָאֵלִים!
 - **פירוק:** `ziladuwa` – ziladuwa "in the future" ("בעתיד"); `{D}UTU-ŠI` – {D}UTU-ŠI "My Sun" (title of the king) ("שמשי"); `DUMU-ŠÚ` – DUMU "son" + -ŠU "his" ("בנו"); `DUMU.DUMU-ŠÚ` – DUMU.DUMU "grandson" + -ŠU "his" ("בן בנו"); `NUMUN` – NUMUN "seed, offspring" ("זרעו"); `DINGIR{MEŠ}-aš=kan ištarna` – DINGIR "god", d.-l. pl. + ištarna "among" ("בקרב האלים"); `{D}IŠTAR` – Ištar (goddess) ("אשתר"); `naḫḫān` – naḫḫ- "revere, fear", part. n. ("יראה"); `ēšdu` – eš- "be", imp. 3sg ("תהיה").
 - **הערות:** "שמשי" הוא כינויו של המלך החתי. המשאלה הזאת חוזרת במשפט האחרון של החיבור (375): בין הפתיחה לסיום הכול בא לנמק אותה.
 
@@ -285,7 +285,7 @@
 
 ### 43
 `UL=ma=mu {GIŠ}TUKUL {LÚ}KÚR kuwapikki šer waḫnut`
-> וגם נשק של אויב לא הניפה מעליי אף פעם.
+> וגם נֶשֶׁק של אויב לא הניפה מעליי אף פעם.
 - **פירוק:** `UL=ma=mu` – UL "not" (Akkadogram) + -ma + -mu "me" ("לא"); `{GIŠ}TUKUL` – {GIŠ}TUKUL "weapon, tool" ("נשק"); `{LÚ}KÚR` – {LÚ}KÚR "enemy" ("אויב"); `kuwapikki` – kuwapikki "ever, anywhere" ("אף פעם"); `šer waḫnut` – šer "over" + waḫnu- "turn, swing", pret. 3sg ("הניפה מעליי").
 - **נוסחים:** עותק B גורס `na-aḫ-nu-un`, צורה אחרת וכנראה טעות של סופר: סימני ו־ ונ־ דומים.
 
@@ -783,7 +783,7 @@
 
 ### 129
 `{LÚ}KÚR=ma=za piddaiš`
-> נס לו האויב.
+> נָס לו האויב.
 - **פירוק:** `{LÚ}KÚR=ma=za` – {LÚ}KÚR "enemy" + -ma + -za ("האויב … לו"); `piddaiš` – piddai- "run, flee", pret. 3sg ("נס").
 
 ### 130

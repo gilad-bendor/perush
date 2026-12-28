@@ -21,7 +21,7 @@
 
 ### 1.3
 `] ⸢A⸣-BI-IA-ia-an Ú-UL ku-it-ki i-da-a-la-u-w[a-aḫ-ta]`
-> […] וגם אבי לא הרע לה דבר.
+> […] וגם אבי לא הֵרַע לה דבר.
 - **פירוק:** `⸢A⸣-BI-IA-ia-an` – ABU "father" + possessive (Akkadogram) ("אבי"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `ku-it-ki` – kuiški "anything, something" ("דבר"); `i-da-a-la-u-w[a-aḫ-ta]` – idalawaḫḫ- "do evil to, harm" ("הרע").
 - **הערות:** על מי מדובר אבד. לפי §§ 2–3 זו כנראה תַּוַנַּנָּה, ולכן כתבנו "לה"; החתית אינה מבחינה בין "לו" ל"לה".
 

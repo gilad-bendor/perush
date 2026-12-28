@@ -599,6 +599,13 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:גבר)(?![֑-ׇא-ת])` | `tarḫ\|taruḫ\|tar-uḫ\|taraḫ` | *tarḫ-* `גָּבַר` ("man") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:לו)(?![֑-ׇא-ת])` | `^\S*a-ši-ma-an-wa\|\bāši=man` | irrealis `לוּ` ("to him") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:פצה)(?![֑-ׇא-ת])` | `šar-?ni-?in-?ki` | imperative `פַּצֵּה` |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:שעבדתי)(?![֑-ׇא-ת])` | `arad-(?:na-)?aḫ\|aradna?aḫ` | *ARAD-(n)aḫḫun* `שִׁעְבַּדְתִּי` ("that I worked") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אדוני)(?![֑-ׇא-ת])` | `en\{meš\} erin\|en\{meš\} érin\|en\{meš\} \[?erin\|kù\.babbar-aš-ma-za en` | "and the lords of" `וַאֲדוֹנֵי` ("and my lord") |
+| `(?<![֑-ׇא-ת])(?<!נתקף )(?<!נתקפו )(?<!נתקפים )(?<!נתקפתם )[ובלמהכש]?(?:יראה\|יראו)(?![֑-ׇא-ת])` | `na-aḫ\|\bnaḫ` | *naḫ-* `יָרְאָה`, `יְרֵאָה`, `יָרְאוּ` ("will see") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:הרע)(?![֑-ׇא-ת])` | `i-da-\|\bidal` | *idalawaḫḫ-* `הֵרַע` ("the evil") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:הדביק\|הדביקו)(?![֑-ׇא-ת])` | `ik-š\|ikšu` | IKŠUD `מצא` ("glued", "infected") |
+| `(?<![֑-ׇא-ת])[ובלמהכש]?(?:נס)(?![֑-ׇא-ת])` | `p[íi]d-da\|pidda` | *piddai-* `ברח` ("miracle") |
+| `(?<![֑-ׇא-ת])(?<!כלי )(?:נשק)(?![֑-ׇא-ת])` | `tukul` | `נֶשֶׁק` ("kissed") |
 
 ## H9. Selftest
 | Line | Expect | Hebrew |
@@ -627,6 +634,13 @@ EGIR-*an tiya-* `התייצב מאחורי`, GAM-*an tiya-* `התייצב לצד
 | TY 2.1 | err | `בעוד טרם מלכתי במקום אבי, נעשו לי הארצות החיצוניות,` |
 | TY 6.6 | err | `קראו לי נער והשפילו אותי תמיד, ושלך, אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה,` |
 | TY 16.1 | err | `וארץ אַרְזַוָה כולה ברחה. ומן השבויים היו אשר אל הר אֲרִינָּה` |
+| TY 9.5 | err | `[שרפתי, ואת] קַשְׁקָה [של] ארץ אִישְׁחוּפִּיתָּה פעם שנייה שעבדתי בחזרה,` |
+| TY 16.10 | err | `חמישה עשר אלף וחמש מאות שבויים היו. ואדוני חַתּוּשָׁה, אנשי הצבא והסוסים –` |
+| DS 3.33 | err | `[האויב] נס, ובהר הוא נאחז.` |
+| DS 2.14 | err | `כולם בצִיתְחַרָה הדביק.` |
+| DS 8.11 | err | `קַשְׁקָה, נשק שוב, פעם שנייה, נטל:` |
+| DS 26.15 | err | `ולעשות אותו אִישִׁי! *מחרפה* אני יראה."` |
+| TY 15.14 | ok | `והרגתי אותו. ועוד: נצמדתי ממש לעקבותיו, ואל ארץ אַרְזַוָה` |
 
 ## G6. 2026-12-23 harmonization (after Round 12)
 2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
@@ -640,6 +654,6 @@ MU-*anni=ma* `ובשנה (שלאחריה)`; É LUGAL `בית המלך`; *parā n
 *gimmandariya-* `שהה בחורף`; *dannattaḫḫ-* `עשה שומם`; *kāri tiya-* `נענה`; *parā ḫandandatar* `הנהגתו הישרה`.
 **Kings:** the opening `[כֹּה] (אומר) שִׁמְשִׁי, …`; *kuitman nāwi* `בעוד טרם`; DUMU-*la-* `ילד`; *tepnu-* `השפיל`; TI-*nu-* `יְחַיֶּה`; *ašandul-* `חיל־מצב`; *šakuwantariya-* `בטל`; EGIR-*an tiya-* + dat. of a rite `פנה לטפל ב־`, of a person `התייצב מאחורי`; *kattan tiya-* `התייצב לצד`; {LÚ}ṬĒMU `שליח`; *uiya-* `שיגר`; *ḫatrai-* `כתב`;
 *uppa-* `העביר`; *iwar* `כדרך`; EZEN₄ MU-TI `חג השנה`. Kaška is a feminine singular (`קַשְׁקָה … נעשתה לי אויבת`).
-*namma* + UL `לא … עוד` / `ושוב … לא`; *namma* opening the main clause after *māḫḫan* `אז`, else `ועוד`; *āppan ēp-* `נצמד אל … מאחור`; participle + *ḫark-* = the Hebrew past, no continuous form (Reviewer 1, 2026-12-28); EN{MEŠ} KÙ.BABBAR-*aš* `וַאֲדוֹנֵי חַתּוּשָׁה`, vocalized; *nāwi* `טרם`; *daliya-* `הותיר`; *ḫūdāk* `מיד`, `פתאום` where a thing breaks in (TY 30.2).
-After Reviewers 2–3 (2026-12-28): IKŠUD (*wemiya-*) `מצא`; *pē ḫark-* `הוליך עמו`; *naḫšariya-* `נתקף יראה`; *ištarni-šummi* `בינינו`; *namma* at a clause's end `שוב`; *kuit … kuit=ma* `חלק … וחלק`; *kuieš … kuieš=ma* `יש אשר … ויש אשר`; *man* + a deed not done `עמד ל־`; ŠUTI `*גדודים*`; {MUNUS}AMA.DINGIR-LIM `אֵם־הָאֵל`; *išḫanattalla-*, *išḫanallešš-* `*אשת־דם*` (HP 2:33 `קרוב־הדם`: a split); *išiyaḫḫ-* `הלשין`, `גילה`; *annala-* `ישן`; *pūḫugari-* transcribed; *tapūša pait* `הלך לצד`; LÚ-*natar* as a title `הַגַּבְרוּת`; *dammešḫa-* `עושק`; *uktūri* `תמיד`.
+*namma* + UL `לא … עוד` / `ושוב … לא`; *namma* opening the main clause after *māḫḫan* `אז`, else `ועוד`; *āppan ēp-* `נצמד (ממש) לעקבות־`; participle + *ḫark-* = the Hebrew past, no continuous form (Reviewer 1, 2026-12-28); EN{MEŠ} KÙ.BABBAR-*aš* `וַאֲדוֹנֵי חַתּוּשָׁה`, vocalized; *nāwi* `טרם`; *daliya-* `הותיר`; *ḫūdāk* `מיד`, `פתאום` where a thing breaks in (TY 30.2).
+After Reviewers 2–3 (2026-12-28): IKŠUD (*wemiya-*) `מצא`; *pē ḫark-* `הוליך עמו`; *naḫšariya-* `נתקף יראה`; *ištarni-šummi* `בינינו`; *namma* at a clause's end `שוב`; *kuit … kuit=ma* `חלק … וחלק`; *kuieš … kuieš=ma* `יש אשר … ויש אשר`; *man* + a deed not done `עמד ל־`; ŠUTI `*גדודים*`; {MUNUS}AMA.DINGIR-LIM(-*UTTU*) `(כהונת) אֵם־הָאֵל`; *išḫanattalla-*, *išḫanallešš-* `*אשת־דם*` (HP 2:33 `קרוב־הדם`: a split); *išiyaḫḫ-* `הלשין`, `גילה`; *annala-* `ישן`; *pūḫugari-* transcribed; *tapūša pait* `הלך לצד`; LÚ-*natar* as a title `הַגַּבְרוּת`; *dammešḫa-* `עושק`; *uktūri* `תמיד`.
 ***kalmišana-*** (GIŠ): `*אוּד*`; in the myths the hearth logs `הגזרים` (AZ 46, 69; MU 242); "bolt", "meteorite" stand in a note only.
