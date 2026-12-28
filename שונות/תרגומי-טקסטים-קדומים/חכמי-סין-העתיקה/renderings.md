@@ -216,7 +216,9 @@ Bound by §1–§4 and by the Western Zhou renderings. Sources: Z = Zheng Xuan (
 | 稽顙, 拜, 踊, 辟 | `הצמיד את מצחו לקרקע`, `השתחווה`, `קפץ`, `הכה על חזהו` | |
 | 袒, 括髮, 免, 髽 | `חשף את כתפו`, `קשר את שערו`, `סרט האבל`, `שיער האבל` | never `קריעה` |
 | 明器 | `כלי הבהירות` | 69: "they are treated as bright spirits" |
-| 殤 | `מת צעיר` | dead before adulthood |
+| 殤, 長殤 | `מת צעיר`, `הגדולים שבמתים הצעירים` | dead before adulthood |
+| 封 read 窆 | `הורדת הארון` | Zheng Xuan; as a mound it is `תל` |
+| 殉葬 | `להמית מלווים למת` | never `קורבן אדם` |
 ### 7.2 The five grades of mourning dress
 | Chinese | Hebrew | |
 |---|---|---|
@@ -233,7 +235,7 @@ Bound by §1–§4 and by the Western Zhou renderings. Sources: Z = Zheng Xuan (
 | 昔者 | `לפנים,` with a comma | bare it is heard "forwards"; the Zhuangzi has `פעם` |
 | 神明之也 | `(המתים) נחשבים לרוחות בהירות` | |
 ### 7.3 People and ranks
-仁, 義, 禮 as §2: `אנושיות`, `יושר`, `טקס` (禮也 `זה הטקס`, 非禮也 `אין זה הטקס`). 夫子 `המורה` (Confucius, by his pupils). **君子 stays `האציל`**: weighed again; the Hebrew word made the same way as the Chinese one, from a rank to a character, and the text plays on both. 小人 `האיש הקטן`. 天子 `בן השמים`, 諸侯 `המושלים`, 公 `האדון`, 君 `השליט`, 大夫 `שר`, 士 `מלומד` / `לוחם`, 臣 `עבד`, 有司 `פקיד`, 寡人 `אני, האיש הבודד`. 先王 `המלכים הקודמים`.
+仁, 義, 禮 as §2: `אנושיות`, `יושר`, `טקס` (禮也 `זה הטקס`, 非禮也 `אין זה הטקס`). 夫子 `המורה` (Confucius, by his pupils). **君子 stays `האציל`**: weighed again; the Hebrew word made the same way as the Chinese one, from a rank to a character, and the text plays on both. 小人 `האיש הקטן`. 天子 `בן השמים`, 諸侯 `המושלים`, 公 `האדון`, 君 `השליט`, 大夫 `שר`, 士 `מלומד` / `לוחם`, 臣 `משרת`, 有司 `פקיד`, 寡人 `אני, האיש הבודד`. 先王 `המלכים הקודמים`, 舊君 `שליט קודם` (`ישן` is heard "asleep"), 祖 `סב`, of a line of rulers `אבות`; 邑長 and 宰 of a town `הממונה על העיר`. 達禮 `הטקס המקובל`; 書 (the book) `'מסמכים'`; 敬 the root כבד, 儼然 `בכובד ראש`; 事 in mourning `עניין`.
 ### 7.4 Persons and places of the Tan gong [checked]
 Who they are stands in `3-טאן-גונג/project.md`. One-graph personal names (丘, 賜, 由, 商, 伋, 鯉, 參 …) are what an elder, or the speaker himself, uses; they follow the same transcription.
 | Chinese | Hebrew | Vocalized |

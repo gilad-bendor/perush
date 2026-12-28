@@ -12,12 +12,28 @@
 - **The cook loves the Way, which is beyond skill** (ZZ3 25–26). He meets the ox "with the spirit" and not with his eyes; his knife has no thickness, and between the joints there is room (ZZ3 12–61). Still, at every knot he starts, takes care and slows down.
 - **A dream inside a dream:** who says "you are dreaming" is dreaming too (ZZ2 466–478); a man who was a butterfly, or a butterfly that is a man (ZZ2 539–549).
 
+**The ancient mind (DJ = the Daodejing, TG1 and TG2 = the Tan gong; chapter or section, and line)**
+- **What is not there is what serves.** The hub, the pot and the room are of use by their empty middle (DJ1 11). The low place gathers: valley, sea, the one below (DJ1 8; DJ2 61, 66).
+- **Soft wears down hard**, water above all (DJ2 43, 78); the living are supple and the dead are stiff (DJ2 76).
+- **The more one forbids, the poorer the people** (DJ2 57); a large country is handled like a small fish that must not be stirred (DJ2 60). The same book wants the people without knowledge (DJ1 3; DJ2 65): the harshness is in the lines.
+- **A victory is a funeral.** Weapons are tools of ill omen, and whoever wins a battle stands in the place of the mourner (DJ1 31).
+- **Do the dead know?** To treat them as dead lacks humanity, to treat them as living lacks sense: so they get vessels that cannot be used (TG1 69; TG1 72; TG2 19).
+- **Why not simply cry?** A feeling that runs straight takes a short cut; the rite gives it steps, from joy to the leap of grief (TG2 27.8–24). Others prefer much grief and little rite (TG1 50).
+- **Nobody is too small to be right.** A boy with a torch tells the dying Zengzi whose mat he lies on (TG1 18); a cook makes his lord drink a penalty (TG2 31); a son disobeys his dying father and spares two girls (TG2 38); a brother stops a human sacrifice by naming the two who proposed it (TG2 34).
+- **A cruel government is worse than a tiger** (TG2 56), and one minister's tears for a guard keep an enemy from attacking (TG2 67).
+- **The body goes to the earth, the breath goes everywhere:** a father at the grave of his son, far from home (TG2 59).
+
 **The Bible** (no contact; motifs only)
 - **Openings of breath** (Gen 2:7): God breathes into the nostrils and man lives; here the kind friends bore the seven openings for him who has none, and he dies (ZZ7 187–193).
 - **The clay that speaks to its maker** (Isa 45:9): there a charge against whoever quarrels with his maker; here a dying man's joke about himself (ZZ6 332).
 - **Beside Ecclesiastes:** a time to come and a time to go (3:2; ZZ3 99); a middle way, there not too righteous and not too wicked, here doing good without coming near fame and evil without coming near punishment, and in both the reason is the years given to a man (7:16–17; ZZ3 5–11); what do the dead know (9:5; ZZ2 461). Ecclesiastes says that the dead know nothing; here the speaker says that *he* does not know.
 - **Before heaven and earth** (Prov 8:23; ZZ6 169–176): Wisdom there was set up by someone; the Way here has its own root.
 - **Two views, from above and from men** (1 Sam 16:7; ZZ6 406–410), and **the hearing heart** (1 Kgs 3:9; ZZ4 147–156), which here is only the middle step.
+- **Humble and raise:** the low is lifted and the high brought down (Ezek 21:31; DJ2 77), there in one catastrophe, here as heaven's custom. **Good for evil** (Prov 25:21; DJ2 63), without a reason given. **Who bears the people's filth is king** (beside Isa 53:4; DJ2 78).
+- **Before heaven and earth, again** (Ps 90:2, Prov 8:22; DJ1 4, 25): what stands there has no name, and nobody speaks to it.
+- **The avenger of blood** (Num 35:19; TG1 47): both kill where they meet; here the duty is graded by kinship, and no city of refuge is named.
+- **Food for the dead** (Deut 26:14; TG2 27): there it is denied that any was given; here it is given though nobody ever saw them eat. **Does the spirit eat the offering?** (Ps 50:13; TG2 15).
+- **Dust to dust** (Eccl 12:7; TG2 59): there the spirit returns to God; here there is no place that it does not go.
 
 ## The table
 
@@ -59,7 +75,7 @@
 | ישעיהו מה:ט | ZZ6 332 | 大冶必以為不祥之金。 | הנפח הגדול בוודאי יחשוב שזו מתכת של סימן רע. | `הֲיֹאמַר חֹמֶר לְיֹצְרוֹ מַה תַּעֲשֶׂה` (ישעיהו מה:ט) | equivalent | חומר שמדבר אל מי שעושה ממנו כלי. |
 | ישעיהו מה:ט | ZZ6 332 | 大冶必以為不祥之金。 | הנפח הגדול בוודאי יחשוב שזו מתכת של סימן רע. | `הֲיֹאמַר חֹמֶר לְיֹצְרוֹ מַה תַּעֲשֶׂה` (ישעיהו מה:ט) | divergence | שם זו טענה על אדון שאין לריב איתו; כאן אדם מת, רגוע, מתבדח על עצמו. מוטיב משותף, בלי מגע. |
 | ישעיהו נג:ד | DJ2 78.12 | 是謂天下王。 | לו קוראים מלך על כל שתחת השמים. | `אָכֵן חֳלָיֵנוּ הוּא נָשָׂא` (ישעיהו נג:ד) | equivalent | גם שם אחד נושא את מה שעל הרבים; שם הוא נבזה, כאן מי שנושא הוא המלך. מוטיב משותף, בלי מגע. |
-| ירמיהו יד:כב | TG2 74.18 | 不亦可乎。」 | וכי אי אפשר?" | `הֲיֵשׁ בְּהַבְלֵי הַגּוֹיִם מַגְשִׁמִים וְאִם הַשָּׁמַיִם יִתְּנוּ רְבִבִים` (ירמיהו יד:כב) | absent | שם פונים אל מי שנותן גשם; כאן שואלים מה לעשות, ואיש אינו מבטיח שהשמים ישיבו. מוטיב משותף, בלי מגע. |
+| ירמיהו יד:כב | TG2 74.18 | 不亦可乎。」 | האין זה ראוי?" | `הֲיֵשׁ בְּהַבְלֵי הַגּוֹיִם מַגְשִׁמִים וְאִם הַשָּׁמַיִם יִתְּנוּ רְבִבִים` (ירמיהו יד:כב) | absent | שם פונים אל מי שנותן גשם; כאן שואלים מה לעשות, ואיש אינו מבטיח שהשמים ישיבו. מוטיב משותף, בלי מגע. |
 | יחזקאל כא:לא | DJ2 77.3 | 下者舉之， | את הנמוך מגביהים; | `הַשָּׁפָלָה הַגְבֵּהַּ וְהַגָּבֹהַּ הַשְׁפִּיל` (יחזקאל כא:לא) | equivalent | אותו היפוך, הנמוך מוגבה והגבוה מונמך; שם זה חורבן שבא על נשיא אחד, כאן כך נוהגים השמים תמיד. מוטיב משותף, בלי מגע. |
 
 ### Psalms
@@ -84,5 +100,5 @@
 | קהלת ג:ב | ZZ3 99 | 適來，夫子時也； | המורה בא – זו הייתה שעתו; | `עֵת לָלֶדֶת וְעֵת לָמוּת` (קוהלת ג:ב) | equivalent | לידה ומוות כשעות; כאן נוסף שמי ששקט בהן הצער אינו נכנס בו. מוטיב משותף, בלי מגע. |
 | קהלת ז:טז | ZZ3 11 | 可以盡年。 | תוכל להגיע עד תום שנותיך. | `אַל תְּהִי צַדִּיק הַרְבֵּה` (קוהלת ז:טז); `אַל תִּרְשַׁע הַרְבֵּה … לָמָּה תָמוּת בְּלֹא עִתֶּךָ` (קוהלת ז:יז) | equivalent | גם שם דרך באמצע: לא להרבות בצדק ולא להרבות ברשע; כאן, לא להתקרב בטוב אל שֵׁם וברע אל עונש (שורות 5–7). בשניהם הנימוק הוא השנים שניתנו לאדם. מוטיב משותף, בלי מגע. |
 | קהלת ט:ה | ZZ2 461 | 予惡乎知夫死者不悔其始之蘄生乎！ | איך אדע שהמתים אינם מתחרטים שביקשו בתחילה לחיות? | `וְהַמֵּתִים אֵינָם יוֹדְעִים מְאוּמָה` (קוהלת ט:ה) | divergence | קוהלת קובע מה המתים אינם יודעים; כאן הדובר אומר רק שהוא עצמו אינו יודע. מוטיב משותף, בלי מגע. |
-| קהלת ט:ה | TG1 72.3 | 示民無知也； | להראות לעם שאין (למתים) דעת; | `וְהַמֵּתִים אֵינָם יוֹדְעִים מְאוּמָה` (קהלת ט:ה) | divergence | שם זו קביעה; כאן זו רק דעה אחת, שנאמרת בכלים שבקבר, והמורה דְזֶנְג דוחה אותה. אותו ביטוי כמעט, בלי מגע. |
-| קהלת יב:ז | TG2 59.16 | 命也。 | זה הצו. | `וְיָשֹׁב הֶעָפָר עַל הָאָרֶץ כְּשֶׁהָיָה וְהָרוּחַ תָּשׁוּב אֶל הָאֱלֹהִים אֲשֶׁר נְתָנָהּ` (קהלת יב:ז) | equivalent | גם שם הגוף שב אל האדמה והנשימה נפרדת ממנו; אבל שם יש לה לאן לשוב, וכאן אין מקום שאינה הולכת אליו. אותו עניין, בלי מגע. |
+| קהלת ט:ה | TG1 72.3 | 示民無知也； | להראות לעם שאין (למתים) דעת; | `וְהַמֵּתִים אֵינָם יוֹדְעִים מְאוּמָה` (קוהלת ט:ה) | divergence | שם זו קביעה; כאן זו רק דעה אחת, שנאמרת בכלים שבקבר, והמורה דְזֶנְג דוחה אותה. אותו ביטוי כמעט, בלי מגע. |
+| קהלת יב:ז | TG2 59.16 | 命也。 | זה הצו. | `וְיָשֹׁב הֶעָפָר עַל הָאָרֶץ כְּשֶׁהָיָה וְהָרוּחַ תָּשׁוּב אֶל הָאֱלֹהִים אֲשֶׁר נְתָנָהּ` (קוהלת יב:ז) | equivalent | גם שם הגוף שב אל האדמה והנשימה נפרדת ממנו; אבל שם יש לה לאן לשוב, וכאן אין מקום שאינה הולכת אליו. אותו עניין, בלי מגע. |
