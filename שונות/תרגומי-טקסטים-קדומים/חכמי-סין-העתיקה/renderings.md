@@ -227,6 +227,11 @@ Bound by §1–§4 and by the Western Zhou renderings. Sources: Z = Zheng Xuan (
 | 小功 | `בגדי האבל העדינים` | "the lesser work": five months |
 | 緦 | `בגדי האבל הדקים` | three months |
 | 絰, 麻, 葛 | `חבל הקנבוס` (on head and waist), `קנבוס`, `סיבי מטפס` | |
+| 寢 (the building) | `בית המגורים` | not `חדר השינה`: one drinks and wails in it (TG1 34, 99; TG2 31, 52); 寢 the verb `ישן`, 寢疾 `שכב חולה` |
+| 敗績 | of horses `פרצו מן השורה` (Zheng Xuan); of an army `תבוסה` | |
+| 尺, 寸 | `רגל`, `אצבע` | DJ2 69.3 keeps `אמה`: a step back |
+| 昔者 | `לפנים,` with a comma | bare it is heard "forwards"; the Zhuangzi has `פעם` |
+| 神明之也 | `(המתים) נחשבים לרוחות בהירות` | |
 ### 7.3 People and ranks
 仁, 義, 禮 as §2: `אנושיות`, `יושר`, `טקס` (禮也 `זה הטקס`, 非禮也 `אין זה הטקס`). 夫子 `המורה` (Confucius, by his pupils). **君子 stays `האציל`**: weighed again; the Hebrew word made the same way as the Chinese one, from a rank to a character, and the text plays on both. 小人 `האיש הקטן`. 天子 `בן השמים`, 諸侯 `המושלים`, 公 `האדון`, 君 `השליט`, 大夫 `שר`, 士 `מלומד` / `לוחם`, 臣 `עבד`, 有司 `פקיד`, 寡人 `אני, האיש הבודד`. 先王 `המלכים הקודמים`.
 ### 7.4 Persons and places of the Tan gong [checked]
@@ -332,7 +337,7 @@ Who they are stands in `3-טאן-גונג/project.md`. One-graph personal names 
 | 子高 | `דזה־גאו` | `דְזְה־גָאו` |
 | 慶遺 | `צ׳ינג יי` | `צְ׳ינְג יִי` |
 | 國子高 | `גוו דזה־גאו` | `גְווֹ דְזְה־גָאו` |
-| 尼父 | `אבא ני` | `אבא נִי` |
+| 尼父 | `ני־פו` | `נִי־פוּ` |
 | 有虞 | `יו` | `יוּ` |
 | 夏后 | `שיה` | `שְׁיָה` |
 | 蟜固 | `ג׳יאו גו` | `גְ׳יָאו גוּ` |
