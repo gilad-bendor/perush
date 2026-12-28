@@ -12,11 +12,12 @@ Old Persian base, tables and checks in their place.
     persian_tools.py verify [KEY...] [--strict]  the checks of hesiod_tools.py, and: brackets, the stems of hebrew.tsv, misheard words
     persian_tools.py build [KEY...]              translation-KEY.rtl.md and each project's translation.rtl.md
     persian_tools.py control                     base.tsv against TITUS, word by word (needs ../sources/TITUS/apers/)
-    persian_tools.py stems KEY… | grep REGEX [--all] | lemma REGEX | lexmap [REGEX] | gates | selftest
+    persian_tools.py repiruk [KEY...]            the source lines and פירוק bullets anew, after a change in the tables
+    persian_tools.py grep REGEX [--all] | lemma REGEX | lexmap [REGEX] | gates | selftest
 
-Base: base.tsv (key, label, line, words, text). `@TITUS`: a text that no public-domain edition has; its words are read from
-../sources/TITUS/apers/units-local.tsv (git-ignored; made from TITUS's pages, project.md says how), and are never printed
-into a committed file. lexicon.tsv: lemma, gloss, forms with their parse (ours). hebrew.tsv: lemma, Hebrew, required stems.
+Base: base.tsv (key, label, line, words, text): the words and brackets of Tolman 1908, in today's spelling; corrections.tsv names
+every place where it does not print what he prints. `@TITUS`: a unit that no public-domain edition has whole; its words are read
+from ../sources/TITUS/apers/units-local.tsv (git-ignored) and are never printed into a committed file. lexicon.tsv: lemma, gloss, forms with their parse (ours). hebrew.tsv: lemma, Hebrew, required stems.
 renderings.md: 3.1 (names), 7 (reserved, traps), 8 (formulas), 10 (self-test).
 """
 import functools
@@ -327,13 +328,21 @@ def compile_draft(key, path):
 
 
 def repiruk(keys):
-    """Write the פירוק bullets anew from lexicon.tsv and hebrew.tsv."""
+    """Write the source line and the פירוק of every entry anew from base.tsv, lexicon.tsv, hebrew.tsv (none for a TITUS text)."""
     for key in keys or H.present_keys():
-        ap, cur, out = H.annotated_path(key), None, []
+        ap, r, out = H.annotated_path(key), None, []
         for l in open(ap, encoding="utf-8").read().split("\n"):
             if m := re.match(r"^### (\S+)$", l):
-                cur = m.group(1)
-            out.append(piruk(H.row(key, cur)) if l.startswith("- **פירוק:**") else l)
+                r = H.row(key, m.group(1))
+            elif l.startswith("## "):
+                r = None
+            if l.startswith("- **פירוק:**"):
+                continue
+            if r and l.startswith("`"):
+                l = f"`{r['text']}`"
+            out.append(l)
+            if r and l.startswith("> ") and not r["local"]:
+                out.append(piruk(r))
         open(ap, "w", encoding="utf-8").write("\n".join(out))
 
 

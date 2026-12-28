@@ -46,7 +46,7 @@ DB	10.6	I 30–31	5	pasāva Kambūjiya avam Bardiyam avājan
 DB	10.7	I 31–32	11	yaϑā Kambūjiya Bardiyam avājan kārahyā [naiy] azdā abava tya Bardiya avajata
 DB	10.8	I 32–33	4	pasāva Kambūjiya Mudrāyam ašiyava
 DB	10.9	I 33	8	yaϑā Kambūjiya Mudrāyam ašiyava pasāva kāra arīka abava
-DB	10.10	I 34–35	12	[utā] drauga dahyauvā vasiy abava utā Pārsaiy utā Mādaiy utā aniyāuvā dahyušuvā
+DB	10.10	I 34–35	12	[pasāva] drauga dahyauvā vasiy abava utā Pārsaiy utā Mādaiy utā aniyāuvā dahyušuvā
 DB	11.1	I 35	3	ϑātiy Dārayavauš xšāyaϑiya
 DB	11.2	I 35–36	7	pasāva I martiya maguš āha Gaumāta nāma
 DB	11.3	I 36	4	hauv udapatatā hacā Paišiyāuvādāyā
@@ -122,7 +122,7 @@ DB	18.9	I 88–89	8	avadā avam kāram tyam Nadintabairahyā adam ajanam vasiy
 DB	18.10	I 89–90	9	Āçiyādiyahya māhyā XXVI raucabiš ϑakatā āha avaϑā hamaranam akumā
 DB	19.1	I 90	3	ϑātiy Dārayavauš xšāyaϑiya
 DB	19.2	I 91	4	pasāva adam Bābirum ašiyavam
-DB	19.3	I 91–92	10	abiy Bābirum [yaϑā] naiy upāyam Zāzāna nāma vardanam anuv Ufrātuvā
+DB	19.3	I 91–92	10	abiy Bābirum [yaϑā] [naiy] upāyam Zāzāna nāma vardanam anuv Ufrātuvā
 DB	19.4	I 92–94	13	avadā [hauv] Nadintabaira hya Nabukudracara agaubatā āiš hadā kārā patiš [mām] hamaranam cartanaiy
 DB	19.5	I 94	3	pasāva hamaranam akumā
 DB	19.6	I 94	3	Auramazdāmaiy upastām abara
@@ -138,19 +138,19 @@ DB	21.1	II 5	3	[ϑātiy] Dārayavauš xšāyaϑiya
 DB	21.2	II 6–7	10	yātā adam Bābarauv āham [imā] [dahyāva] tyā hacāma hamiçiyā abava
 DB	21.3	II 7–8	9	Pārsa Ūvja Māda Aϑurā [Mudrāya] Parϑava Marguš Θataguš Saka
 DB	22.1	II 8	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	22.2	II 8–9	6	I martiya martiya nāma Cicixrāiš puça
+DB	22.2	II 8–9	6	[I] martiya martiya nāma Cicixrāiš puça
 DB	22.3	II 9	6	Kuganakā nāma [vardanam] [Pārsaiy] avadā adāraya
 DB	22.4	II 10	6	hauv udapatatā Ūvjaiy kārahyā avaϑā [aϑanha]
 DB	22.5	II 10–11	5	[adam] Imaniš amiy Ūvjaiy xšāyaϑiya
 DB	23.1	II 11	3	ϑātiy Dārayavauš [xšāyaϑiya]
 DB	23.2	II 11–12	6	adakaiy adam ašnaiy āham abiy Ūvjam
 DB	23.3	II 12	4	pasāva hacāma [atarsa] Ūvjiyā
-DB	23.4	II 12–13	8	avam martiyam agarbāya hyašām maϑišta āha utāšim avājana
+DB	23.4	II 12–13	8	avam martiyam agarbāya hyašām maϑišta āha [utāšim] avājana
 DB	24.1	II 13–14	3	ϑātiy Dārayavauš xšāyaϑiya
 DB	24.2	II 14	5	I martiya Fravartiš [nāma] [Māda]
 DB	24.3	II 14–15	6	hauv udapatatā Mādaiy kārahyā avaϑā aϑanha
 DB	24.4	II 15–16	5	[adam] [Xšaϑrita] amiy Uvaxštrahyā taumāyā
-DB	24.5	II 16	9	pasāva kāra Māda hya [Viϑāpatiy] [hauv] hacāma hamiçiya abava
+DB	24.5	II 16	9	pasāva kāra Māda hya [Viϑāpatiy] [āha] hacāma hamiçiya abava
 DB	24.6	II 17	4	abiy avam Fravartim ašiyava
 DB	24.7	II 17	4	hauv [xšāyaϑiya] abava Mādaiy
 DB	25.1	II 18	3	ϑātiy Dārayavauš xšāyaϑiya
@@ -158,10 +158,10 @@ DB	25.2	II 18–19	11	kāra Pārsa utā Māda hya upā mām āha hauv kamnam āh
 DB	25.3	II 19	4	pasāva adam kāram frāišayam
 DB	25.4	II 19–20	8	Vidarna nāma Pārsa manā bandaka avamšām maϑištam akunavam
 DB	25.5	II 20	2	avaϑāšām aϑanham
-DB	25.6	II 20–21	10	paraitā avam kāram tyam Mādam jatā hya manā naiy [gaubataiy]
-DB	25.7	II 21–22	6	[pasāva] hauv Vidarna hadā kārā ašiyava
+DB	25.6	II 20–21	10	paraitā avam kāram tyam Mādam jatā hya manā naiy gaubataiy
+DB	25.7	II 21–22	6	pasāva hauv Vidarna hadā kārā ašiyava
 DB	25.8	II 22–23	12	yaϑā Mādam parārasa Māruš nāma vardanam Mādaiy avadā hamaranam akunauš hadā Mādaibiš
-DB	25.9	II 23–24	9	hya Mādaišuva maϑišta āha hauv adakaiy naiy avadā āha
+DB	25.9	II 23–24	9	hya Mādaišuva maϑišta āha hauv adakaiy naiy avadā [āha]
 DB	25.10	II 24–25	3	Auramazdāmaiy upastām abara
 DB	25.11	II 25–26	11	vašnā Auramazdāha kāra [hya] manā avam kāram tyam hamiçiyam ajan vasiy
 DB	25.12	II 26–27	9	Anāmakahya māhyā XXVII raucabiš ϑakatā āha avaϑāšām hamaranam kartam
@@ -224,7 +224,7 @@ DB	32.7	II 75–76	6	duvarayāmaiy basta adāraiya haruvašim kāra avaina
 DB	32.8	II 76	4	pasāvašim Hagmatānaiy uzmayāpatiy akunavam
 DB	32.9	II 77–78	11	utā martiyā tyaišaiy fratamā anušiyā āhantā avaiy Hagmatānaiy antar didām frāhajam
 DB	33.1	II 78	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	33.2	II 79–80	8	I martiya Ciçantaxma nāma Asagartaiy hauvmaiy hamiçiya abava
+DB	33.2	II 79–80	8	I martiya Ciçantaxma nāma Asagartiya hauvmaiy hamiçiya abava
 DB	33.3	II 80	3	kārahyā avaϑā aϑanha
 DB	33.4	II 80–81	6	adam xšāyaϑiya amiy Asagartaiy Uvaxštrahyā taumāyā
 DB	33.5	II 81–82	7	pasāva adam kāram Pārsam utā Mādam frāišayam
@@ -244,7 +244,7 @@ DB	35.1	II 92	3	ϑātiy Dārayavauš xšāyaϑiya
 DB	35.2	II 92–93	8	Parϑava utā Varkāna hamiçiyā abava hacāma Fravartiš agaubatā
 DB	35.3	II 93–94	6	Vištāspa manā pitā hauv [Parϑavaiy] āha
 DB	35.4	II 94	5	avam kāra avaharda hamiçiya abava
-DB	35.5	II 94–95	8	pasāva Vištāspa ašiyava [hadā] kārā hyašaiy anušiya āha
+DB	35.5	II 94–95	8	pasāva Vištāspa [ašiyava] [hadā] kārā hyašaiy anušiya āha
 DB	35.6	II 95–96	9	Višpauzātiš nāma vardanam [Parϑavaiy] avadā hamaranam akunauš hadā Parϑavaibiš
 DB	35.7	II 96–97	3	Auramazdāmaiy [upastām] [abara]
 DB	35.8	II 97–98	9	vašnā Auramazdāha Vištāspa avam kāram [tyam] hamiçiyam [ajan] [vasiy]
@@ -348,28 +348,28 @@ DB	50.6	III 86–87	6	pasāva Vindafarnā hadā kārā ašiyava Bābirum
 DB	50.7	III 87	3	Auramazdāmaiy upastām abara
 DB	50.8	III 87–88	8	vašnā Auramazdāha Vindafarnā Bābiruviyā ajan utā [bastā] [anaya]
 DB	50.9	III 88–89	6	[Varkazanahya] māhyā XXII raucabiš ϑakatā āha
-DB	50.10	III 89–90	14	avaϑā avam Arxam [hya] Nabukudracara duruxtam agaubatā utā martiyā tyaišaiy fratamā anušiyā [āhantā] [agarbāya]
-DB	50.11	III 91–92	12	niyaštāyam hauv Arxa utā martiyā tyaišaiy fratamā anušiyā āhantā Bābarauv uzmayāpatiy akariyatā
+DB	50.10	III 89–90	13	avaϑā avam Arxam [hya] Nabukudracara agaubatā utā martiyā tyaišaiy [fratamā] anušiyā [āhantā] [agarbāya]
+DB	50.11	III 91–92	12	niyaštāyam [hauv] [Arxa] utā martiyā tyaišaiy fratamā anušiyā āhantā Bābarauv uzmayāpatiy akariyatā
 DB	51.1	IV 1	3	ϑātiy Dārayavauš xšāyaϑiya
 DB	51.2	IV 1–2	5	ima tya manā kartam Bābarauv
 DB	52.1	IV 2–3	3	ϑātiy Dārayavauš xšāyaϑiya
 DB	52.2	IV 3–5	12	ima tya adam akunavam vašnā Auramazdāha hamahyāyā ϑarda pasāva yaϑā xšāyaϑiya abavam
 DB	52.3	IV 5–7	11	XIX hamaranā akunavam vašnā Auramazdāha adamšiš ajanam utā IX xšāyaϑiyā agarbāyam
-DB	52.4	IV 7–8	9	I Gaumāta nāma maguš āha hauv adurujiya avaϑā aϑanha
+DB	52.4	IV 7–8	9	I Gaumāta nāma maguš āha [hauv] adurujiya avaϑā aϑanha
 DB	52.5	IV 8–10	10	adam Bardiya amiy [hya] Kūrauš puça hauv Pārsam hamiçiyam akunauš
-DB	52.6	IV 10–11	8	I Āçina nāma Ūvjaiy hauv adurujiya avaϑā aϑanha
+DB	52.6	IV 10–11	8	[I] Āçina nāma Ūvjiya hauv adurujiya avaϑā aϑanha
 DB	52.7	IV 11–12	8	[adam] xšāyaϑiya amiy Ūvjaiy hauv Ūvjam hamiçiyam akunauš
-DB	52.8	IV 12–13	8	I Nadintabaira nāma Bābiruviya hauv adurujiya avaϑā aϑanha
+DB	52.8	IV 12–13	8	[I] Nadintabaira nāma Bābiruviya hauv adurujiya avaϑā aϑanha
 DB	52.9	IV 14–15	10	adam Nabukudracara [amiy] hya Nabunaitahya puça hauv Bābirum hamiçiyam akunauš
 DB	52.10	IV 15–16	8	I martiya nāma Pārsa hauv adurujiya avaϑā aϑanha
 DB	52.11	IV 16–18	9	adam Imaniš amiy Ūvjaiy xšāyaϑiya hauv Ūvjam hamiçiyam akunauš
 DB	52.12	IV 18–19	8	I Fravartiš nāma Māda hauv adurujiya avaϑā aϑanha
 DB	52.13	IV 19–20	9	adam Xšaϑrita amiy Uvaxštrahya taumāyā hauv Mādam [hamiçiyam] akunauš
-DB	52.14	IV 20–21	8	I Ciçantaxma nāma Asagartaiy hauv adurujiya avaϑā aϑanha
+DB	52.14	IV 20–21	8	I Ciçantaxma nāma Asagartiya hauv adurujiya avaϑā aϑanha
 DB	52.15	IV 21–23	10	adam xšāyaϑiya amiy Asagartaiy Uvaxštrahya taumāyā hauv Asagartam hamiçiyam akunauš
 DB	52.16	IV 23–24	8	I Frāda nāma Mārgava hauv adurujiya avaϑā aϑanha
 DB	52.17	IV 24–26	8	adam xšāyaϑiya amiy Margauv hauv Margum hamiçiyam akunauš
-DB	52.18	IV 26–27	8	I Vahyazdāta nāma Pārsa hauv adurujiya avaϑā [aϑanha]
+DB	52.18	IV 26–27	8	[I] Vahyazdāta nāma Pārsa hauv adurujiya avaϑā [aϑanha]
 DB	52.19	IV 27–28	10	adam Bardiya amiy hya Kūrauš puça hauv Pārsam hamiçiyam akunauš
 DB	52.20	IV 28–29	8	I Arxa nāma Arminiya [hauv] adurujiya avaϑā aϑanha
 DB	52.21	IV 29–31	10	adam Nabukudracara amiy [hya] Nabunaitahya puça hauv Bābirum hamiçiyam akunauš
@@ -410,14 +410,14 @@ DB	62.1	IV 59	3	ϑātiy Dārayavauš xšāyaϑiya
 DB	62.2	IV 59–60	9	ima tya adam akunavam hamahyāyā ϑarda vašnā Auramazdāha akunavam
 DB	62.3	IV 60–61	8	Auramazdāmaiy upastām abara utā aniyāha bagāha tyaiy hantiy
 DB	63.1	IV 61–62	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	63.2	IV 62–63	9	avahyarādimaiy Auramazdā upastām abara utā aniyāha bagāha tyaiy hantiy
-DB	63.3	IV 63–64	14	yaϑā naiy arīka āham naiy draujana āham naiy zurakara āham naiy adam naimaiy taumā
-DB	63.4	IV 64–65	9	upariy arštām upariyāyam naiy škauϑim naiy tunuvatam zūra akunavam
+DB	63.2	IV 62–63	9	avahyarādiy Auramazdā upastām abara utā aniyāha bagāha tyaiy [hantiy]
+DB	63.3	IV 63–64	14	yaϑā naiy arīka āham naiy draujana āham naiy zurakara āham [naiy] adam naimaiy taumā
+DB	63.4	IV 64–65	9	upariy arštām upariyāyam naiy škauϑim [naiy] tunuvatam zūra akunavam
 DB	63.5	IV 65–66	8	martiya hya hamataxšatā manā viϑiyā avam ubartam abaram
 DB	63.6	IV 66–67	5	hya viyanāϑaya avam ufraštam aparsam
 DB	64.1	IV 67	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	64.2	IV 67–68	6	tuvam kā xšāyaϑiya hya aparam āhy
-DB	64.3	IV 68	7	martiya hya draujana ahatiy hyavā zurakara ahatiy
+DB	64.2	IV 67–68	6	tuvam [kā] xšāyaϑiya hya aparam āhy
+DB	64.3	IV 68	7	martiya [hya] draujana ahatiy hyavā zurakara ahatiy
 DB	64.4	IV 69	6	avaiy mā dauštā biyā ufraštādiš parsā
 DB	65.1	IV 69–70	3	ϑātiy Dārayavauš xšāyaϑiya
 DB	65.2	IV 70–71	12	tuvam kā hya aparam imām dipim vaināhy tyām adam niyapaiϑam imaivā patikarā
@@ -430,57 +430,57 @@ DB	66.4	IV 75	7	utātaiy taumā vasiy biyā utā dargam jīvā
 DB	66.5	IV 75–76	7	utā tya kunavāhy avataiy Auramazdā ucāram kunautuv
 DB	67.1	IV 76	3	ϑātiy Dārayavauš xšāyaϑiya
 DB	67.2	IV 77–78	13	yadiy imām dipim imaivā patikarā vaināhy vikanāhadiš utātaiy yāvā taumā ahatiy naiydiš paribarāhy
-DB	67.3	IV 78–79	7	Auramazdātay jatā biyā utātaiy taumā mā biyā
+DB	67.3	IV 78–79	7	Auramazdātay jatā biyā utātaiy taumā [mā] [biyā]
 DB	67.4	IV 79–80	6	utā tya kunavāhy avataiy Auramazdā nikatuv
 DB	68.1	IV 80	3	ϑātiy Dārayavauš xšāyaϑiya
 DB	68.2	IV 80–82	15	imaiy martiyā tyaiy adakaiy avadā āhantā yātā adam Gaumātam tyam magum avājanam hya Bardiya agaubatā
 DB	68.3	IV 82	6	adakaiy imaiy martiyā hamataxšatā anušiyā manā
 DB	68.4	IV 83	5	Vindafarnā nāma Vāyaspārahyā puça Pārsa
-DB	68.5	IV 83–84	5	Utāna nāma Θuxrahyā puça Pārsa
+DB	68.5	IV 83–84	5	Utāna nāma Θuxrahyā [puça] Pārsa
 DB	68.6	IV 84	5	Gaubaruva nāma Marduniyahyā [puça] Pārsa
 DB	68.7	IV 84–85	5	Vidarna nāma Bagābignahyā puça Pārsa
 DB	68.8	IV 85	5	Bagabuxša nāma Dātuvahyahyā puça Pārsa
-DB	68.9	IV 86	5	Ardumaniš nāma Vahaukahyā puça Pārsa
+DB	68.9	IV 86	5	Ardumaniš [nāma] Vahaukahyā puça Pārsa
 DB	69.1	IV 86	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	69.2	IV 87–88	12	tuvam kā xšāyaϑiya hya aparam āhy tyām imaišām martiyānām taumām ubartām paribarā
-DB	70.1	IV 88	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	70.2	IV 88–89	7	vašnā Auramazdāha ima dipiciçam tya adam akunavam
-DB	70.3	IV 89–90	9	patišam ariyā āha utā pavastāyā utā carmā gṛftam(?) āha
-DB	70.4	IV 90–91	6	patišamaiy nāmanāfam(?) akunavam patišam Uvādātam(?) akunavam
-DB	70.5	IV 91	6	utā niyapiϑiya utā patiyafraϑiya paišiyā mām
-DB	70.6	IV 91–92	9	pasāva ima dipiciçam frāstāyam vispadā antar dahyāva kāra hamātaxšatā
-DB	71.1	V 1	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	71.2	V 2–4	11	ima tya adam akunavam duvitīyāmca çitīyām ϑardam pasāva yaϑā xšāyaϑiya [abavam]
-DB	71.3	V 4–5	6	Ūvja nāmā dahyāuš hauv hamiçiyā abava
-DB	71.4	V 5–6	8	I [martiya] Aϑamaita nāma Ūvjaiy [avam] maϑištam akunavantā
-DB	71.5	V 6–7	4	pasāva adam kāram frāišayam
-DB	71.6	V 7–8	10	I martiya Gaubaruva nāma Pārsa manā bandaka avamšām maϑištam akunavam
-DB	71.7	V 9–10	10	pasāva Gaubaruva [hadā] kārā ašiyava Ūvjam [hamaranam] akunauš hadā Ūvjiyaibiš
-DB	71.8	V 10–11	6	pasāva Gaubaruva Ūvjiyā ajan utā viyamarda
-DB	71.9	V 12–13	7	utā tyamšām maϑištam agarbāya anaya abiy mām
-DB	71.10	V 13	3	pasāvašim adam avājanam
-DB	71.11	V 13–14	4	pasāva dahyāuš manā [abava]
-DB	72.1	V 14	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	72.2	V 15–16	8	avaiy Ūvjiyā [arīkā] [āha] utāšām Auramazdā naiy ayadiya
-DB	72.3	V 16	2	Auramazdām ayadaiy
-DB	72.4	V 16–17	7	vašnā Auramazdāha yaϑā mām [kāma] avaϑādiš akunavam
-DB	73.1	V 18	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	73.2	V 18–20	10	hya Auramazdām yadātaiy yānam [avahyā] ahatiy utā jīvahyā utā martahyā
-DB	74.1	V 20	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	74.2	V 21	7	pasāva hadā kārā adam ašiyavam abiy Sakām
-DB	74.3	V 22–23	10	pasāva [Sakā] tyaiy xaudām tigrām barantiy imaiy [patiš] [mām] āiš
-DB	74.4	V 23–24	10	yadiy abiy draya avārasam draxtā [ava] [hadā] kārā visā viyatarayam
-DB	74.5	V 25	5	[pasāva] avaiy Sakā [adam] ajanam
-DB	74.6	V 25–26	7	aniyam agarbāya [hauv] basta [anayatā] abiy mām
-DB	74.7	V 26–28	12	utāšām [hya] maϑišta [āha] Skunxa nāma avam agarbāya bastam anaya [abiy] [mām]
-DB	74.8	V 28–29	8	avadā aniyam maϑištam akunavam yaϑā mām kāma āha
-DB	74.9	V 29–30	4	pasāva dahyāuš manā abava
-DB	75.1	V 30	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	75.2	V 31–32	8	[avaiy] Sakā arīkā āha utā naiy Auramazdāšām ayadiya
-DB	75.3	V 32	2	Auramazdām ayadaiy
-DB	75.4	V 32–33	7	vašnā Auramazdāha yaϑā mām kāma avaϑādiš akunavam
-DB	76.1	V 33–34	3	ϑātiy Dārayavauš xšāyaϑiya
-DB	76.2	V 34–36	10	[hya] Auramazdām yadātaiy avahyā yānam [ahatiy] utā jīvahyā utā martahyā
+DB	69.2	IV 87–88	12	tuvam [kā] xšāyaϑiya hya aparam āhy tyām imaišām martiyānām taumām ubartām paribarā
+DB	70.1	IV 88	3	@TITUS
+DB	70.2	IV 88–89	7	@TITUS
+DB	70.3	IV 89–90	9	@TITUS
+DB	70.4	IV 90–91	6	@TITUS
+DB	70.5	IV 91	6	@TITUS
+DB	70.6	IV 91–92	9	@TITUS
+DB	71.1	V 1	3	@TITUS
+DB	71.2	V 2–4	11	@TITUS
+DB	71.3	V 4–5	6	@TITUS
+DB	71.4	V 5–6	8	@TITUS
+DB	71.5	V 6–7	4	@TITUS
+DB	71.6	V 7–8	10	@TITUS
+DB	71.7	V 9–10	10	@TITUS
+DB	71.8	V 10–11	6	@TITUS
+DB	71.9	V 12–13	7	@TITUS
+DB	71.10	V 13	3	@TITUS
+DB	71.11	V 13–14	4	@TITUS
+DB	72.1	V 14	3	@TITUS
+DB	72.2	V 15–16	8	@TITUS
+DB	72.3	V 16	2	@TITUS
+DB	72.4	V 16–17	7	@TITUS
+DB	73.1	V 18	3	@TITUS
+DB	73.2	V 18–20	10	@TITUS
+DB	74.1	V 20	3	@TITUS
+DB	74.2	V 21	7	@TITUS
+DB	74.3	V 22–23	10	@TITUS
+DB	74.4	V 23–24	10	@TITUS
+DB	74.5	V 25	5	@TITUS
+DB	74.6	V 25–26	7	@TITUS
+DB	74.7	V 26–28	12	@TITUS
+DB	74.8	V 28–29	8	@TITUS
+DB	74.9	V 29–30	4	@TITUS
+DB	75.1	V 30	3	@TITUS
+DB	75.2	V 31–32	8	@TITUS
+DB	75.3	V 32	2	@TITUS
+DB	75.4	V 32–33	7	@TITUS
+DB	76.1	V 33–34	3	@TITUS
+DB	76.2	V 34–36	10	@TITUS
 DC	b.1	1–4	7	iyam Gaumāta hya maguš adurujiya avaϑā aϑanha
 DC	b.2	4–7	9	adam Bardiya amiy hya Kūrauš puça adam xšāyaϑiya amiy
 DC	c.1	1–5	5	iyam Āçina adurujiya avaϑā aϑanha
@@ -508,14 +508,14 @@ NA	2.2	12–14	9	Vištāspahyā puça Haxāmanišiya Pārsa Pārsahyā puça Ari
 NA	3.1	15	3	ϑātiy Dārayavauš xšāyaϑiya
 NA	3.2	16–18	10	vašnā Auramazdāhā imā dahyāva tyā adam agarbāyam apataram hacā Pārsā
 NA	3.3	18–19	5	adamšām patiyaxšayaiy manā bājim abaranha
-NA	3.4	20	5	tyašām hacāma aϑahya ava akunava
+NA	3.4	20	5	tyašām hacāma aϑahya [ava] akunava
 NA	3.5	21–22	5	dātam tya manā avadiš adāraiya
 NA	3.6	22–30	34	Māda Ūvja Parϑava Haraiva Bāxtriš Suguda Uvārazmiš Zranka Harauvatiš Θataguš Gandāra Hinduš Sakā haumavargā Sakā tigraxaudā Bābirauš Aϑurā Arabāya Mudrāya Armina Katpatuka Sparda Yauna Sakā tyaiy paradraya Skudra Yaunā takabarā Putāyā Kūšiyā Maciyā Karkā
 NA	4.1	30–31	3	ϑātiy Dārayavauš xšāyaϑiya
 NA	4.2	31–33	9	Auramazdā yaϑā avaina imām būmim yaudantim pasāvadim manā frābara
-NA	4.3	33–35	6	mām [xšāyaϑiyam] [akunauš] [adam] xšāyaϑiya amiy
+NA	4.3	33–35	6	mām xšāyaϑiyam akunauš adam xšāyaϑiya amiy
 NA	4.4	35–36	5	vašnā Auramazdāhā adamšim gāϑavā niyašādayam
-NA	4.5	36–38	9	tyašām adam aϑanham ava akunava yaϑā mām kāma āha
+NA	4.5	36–38	9	tyašām adam aϑanham ava akunava [yaϑā] mām kāma āha
 NA	4.6	38–41	11	yadipatiy maniyāhaiy tya ciyakaram [āha] avā dahyāva tyā Dārayavauš xšāyaϑiya adāraya
 NA	4.7	41–42	7	patikarā dīdiy tyaiy gāϑum barantiy avadā xšnāsāhy
 NA	4.8	43–44	8	adataiy azdā bavātiy Pārsahyā martiyahyā dūraiy arštiš parāgmatā
@@ -617,46 +617,46 @@ SE	5.3	45–47	7	@TITUS
 SE	5.4	47–49	7	@TITUS
 SE	6.1	49–50	3	@TITUS
 SE	6.2	50–52	10	@TITUS
-SF	1.1	1–2	11	[baga] [vazraka] Auramazdā hya imām būmim [adā] [hya] [avam] asmānam adā
-SF	1.2	2–3	7	hya martiyam adā [hya] šiyātim adā martiyahyā
-SF	1.3	3–5	10	hya Dārayavaum xšāyaϑiyam akunauš aivam parūnām xšāyaϑiyam aivam parūnām framātāram
-SF	2.1	5–7	11	adam Dārayavauš xšāyaϑiya vazraka xšāyaϑiya xšāyaϑiyānām xšāyaϑiya dahyūnām xšāyaϑiya ahyāyā būmiyā
-SF	2.2	7	3	Vištāspahyā puça Haxāmanišiya
-SF	3.1	8	3	ϑātiy Dārayavauš xšāyaϑiya
-SF	3.2	8–10	11	Auramazdā [hya] maϑišta bagānām hauv mām adā hauv mām xšāyaϑiyam akunauš
-SF	3.3	10–11	9	haumaiy ima xšaçam frābara tya vazrakam tya uvasam umartiyam
-SF	3.4	12–14	14	vašnā Auramazdāha hya manā pitā Vištāspa utā Aršāma hya manā niyāka ava ubā ajīvatam
-SF	3.5	14–15	7	yadiy Auramazdā mām xšāyaϑiyam akunauš ahyāyā būmiyā
-SF	3.6	15–17	9	Auramazdām avaϑā kāma āha haruvahyāyā būmiyā martiyam mām avarnavatā
-SF	3.7	17–18	5	mām xšāyaϑiyam akunauš haruvahyāyā būmiyā
-SF	3.8	18–19	6	[adam] Auramazdām [ayadaiy] Auramazdāmaiy [upastām] [abara]
-SF	3.9	19–20	6	[tyamaiy] [framātam] [cartanaiy] [ava] [ucāramaiy] [akunauš]
-SF	3.10	20–22	7	[tya] [adam] akunavam visam [vašnā] [Auramazdāha] akunavam
-SF	3.11	22–23	9	ima hadiš [tya] Çūšāyā akunavam hacāciy dūradaša [arjanamšaiy] [abariya]
-SF	3.12	23–24	7	fravata būmī akaniya yātā aϑagam [būmiyā] avārasam
-SF	3.13	25–26	14	yaϑā katam abava pasāva ϑikā avaniya aniyā XL arašaniš baršnā aniyā [XX] arašaniš baršnā
-SF	3.14	27	5	upariy avām ϑikām hadiš frāsahya
-SF	3.15	28–29	13	utā tya būmī akaniya fravata utā tya ϑikā avaniya utā tya ištiš ajaniya
-SF	3.16	29–30	5	kāra hya Bābiruviya hauv akunauš
-SF	3.17	30–31	10	ϑarmiš hya naucaina hauv Labanāna nāma kaufa hacā avanā abariya
-SF	3.18	32–33	7	kāra hya Aϑuriya haudim abara yātā Bābarauv
-SF	3.19	33–34	8	hacā Bābarauv Karkā utā Yaunā abara yātā Çūšāyā
-SF	3.20	34–35	7	yakā hacā Gandārā abariya utā [hacā] Karmānā
-SF	3.21	35–37	10	daraniyam hacā Spardā utā hacā Bāxtriyā abariya tya idā akariya
-SF	3.22	37–38	12	kāsaka hya kapautaka utā sikabruš hya idā karta hauv hacā Sugudā abariya
-SF	3.23	39–40	10	kāsaka hya axšaina hauv hacā Uvārazmiyā abariya hya idā karta
-SF	3.24	40–41	7	ardatam utā asā dāruv hacā Mudrāyā abariya
-SF	3.25	41–43	8	arjanam tyanā didā pištā ava hacā Yaunā abariya
-SF	3.26	43–45	13	piruš hya idā karta hacā Kūšā utā hacā Hindauv utā hacā Harauvatiyā abariya
-SF	3.27	45–47	12	stūnā aϑagainiya tya idā kartā Abirāduš nāma āvahanam Ūjaiy hacā avadaša abariya
-SF	3.28	47–49	9	martiyā karnuvakā tyaiy aϑagam akunavantā avaiy Yaunā utā Spardiyā
-SF	3.29	49–50	9	martiyā daraniyakarā tyaiy daraniyam [akunavaša] [avaiy] Mādā utā Mudrāyā
-SF	3.30	51–52	8	martiyā [tyaiy] dāruv akunavaša avaiy Spardiyā utā Mudrāyā
-SF	3.31	52–53	6	martiyā tyaiy [agurum] akunavaša avaiy Bābiruviyā
-SF	3.32	54–55	8	martiyā [tyaiy] didām apiϑa avaiy Mādā utā Mudrāyā
-SF	4.1	55	3	ϑātiy Dārayavauš [xšāyaϑiya]
-SF	4.2	56–57	7	Çūšāyā paruv frašam framātam paruv frašam kartam
-SF	4.3	57–58	10	mām Auramazdā pātuv utā [Vištāspam] [hya] manā pitā utamaiy dahyāum
+SF	1.1	1–2	11	@TITUS
+SF	1.2	2–3	7	@TITUS
+SF	1.3	3–5	10	@TITUS
+SF	2.1	5–7	11	@TITUS
+SF	2.2	7	3	@TITUS
+SF	3.1	8	3	@TITUS
+SF	3.2	8–10	11	@TITUS
+SF	3.3	10–11	9	@TITUS
+SF	3.4	12–14	14	@TITUS
+SF	3.5	14–15	7	@TITUS
+SF	3.6	15–17	9	@TITUS
+SF	3.7	17–18	5	@TITUS
+SF	3.8	18–19	6	@TITUS
+SF	3.9	19–20	6	@TITUS
+SF	3.10	20–22	7	@TITUS
+SF	3.11	22–23	9	@TITUS
+SF	3.12	23–24	7	@TITUS
+SF	3.13	25–26	14	@TITUS
+SF	3.14	27	5	@TITUS
+SF	3.15	28–29	13	@TITUS
+SF	3.16	29–30	5	@TITUS
+SF	3.17	30–31	10	@TITUS
+SF	3.18	32–33	7	@TITUS
+SF	3.19	33–34	8	@TITUS
+SF	3.20	34–35	7	@TITUS
+SF	3.21	35–37	10	@TITUS
+SF	3.22	37–38	12	@TITUS
+SF	3.23	39–40	10	@TITUS
+SF	3.24	40–41	7	@TITUS
+SF	3.25	41–43	8	@TITUS
+SF	3.26	43–45	13	@TITUS
+SF	3.27	45–47	12	@TITUS
+SF	3.28	47–49	9	@TITUS
+SF	3.29	49–50	9	@TITUS
+SF	3.30	51–52	8	@TITUS
+SF	3.31	52–53	6	@TITUS
+SF	3.32	54–55	8	@TITUS
+SF	4.1	55	3	@TITUS
+SF	4.2	56–57	7	@TITUS
+SF	4.3	57–58	10	@TITUS
 SA	1.1	1	11	@TITUS
 SA	1.2	1	7	@TITUS
 SA	1.3	1	4	@TITUS
@@ -675,7 +675,7 @@ ZC	2.2	6	3	Vištāspahyā puça Haxāmanišiya
 ZC	3.1	7	3	ϑātiy Dārayavauš xšāyaϑiya
 ZC	3.2	7–8	7	adam Pārsa amiy hacā Pārsā Mudrāyam agarbāyam
 ZC	3.3	8–10	18	adam niyaštāyam imām yauviyām katanaiy hacā Pirāva nāma rauta tya Mudrāyaiy danuvatiy abiy draya tya hacā Pārsā aitiy
-ZC	3.4	10–11	8	pasāva iyam yauviyā [akaniya] avaϑā [yaϑā] adam niyaštāyam
+ZC	3.4	10–11	8	pasāva iyam yauviyā [akaniya] avaϑā yaϑā adam niyaštāyam
 ZC	3.5	11–12	15	utā [nāva] āyantā hacā Mudrāyā tara imām yauviyām abiy Pārsam avaϑā yaϑā mām [kāma] [āha]
 XH	1.1	1–2	11	@TITUS
 XH	1.2	2–4	7	@TITUS
@@ -780,7 +780,7 @@ XV	3.1	16–17	3	ϑātiy Xšayāršā xšāyaϑiya
 XV	3.2	17–20	12	Dārayavauš xšāyaϑiya hya manā pitā hauv vašnā Auramazdāha vasiy tya naibam akunauš
 XV	3.3	20–23	11	utā ima stānam hauv niyaštāya katanaiy yaniy dipim naiy nipištām akunauš
 XV	3.4	23–24	6	pasāva adam niyaštāyam imām dipim nipaištanaiy
-XV	3.5	25–27	10	mām Auramazdā pātuv hadā bagaibiš [utāmaiy] [xšaçam] [utā] [tyamaiy] [kartam]
+XV	3.5	25–27	10	[mām] [Auramazdā] pātuv [hadā] [bagaibiš] [utāmaiy] [xšaçam] [utā] [tyamaiy] [kartam]
 DH	1.1	1–3	11	@TITUS
 DH	1.2	3–5	7	@TITUS
 DH	1.3	5–8	10	@TITUS
@@ -793,7 +793,7 @@ DH	3.4	21–23	9	@TITUS
 AS	1.1	1	11	ϑātiy Artaxšaçā xšāyaϑiya vazraka xšāyaϑiya xšāyaϑiyānām xšāyaϑiya dahyūnām xšāyaϑiya ahyāyā būmiyā
 AS	1.2	1–3	19	Dārayavaušahyā xšāyaϑiyahyā puça Dārayavaušahyā Artaxšaçāhyā xšāyaϑiyahyā puça Artaxšaçāhyā Xšayārcahyā xšāyaϑiyahyā puça Xšayārcahyā Dārayavaušahyā xšāyaϑiyahyā puça Dārayavaušahyā Vištāspahyā puça Haxamānašiya
 AS	1.3	3	5	imam apadāna Dārayavauš apanayākama akunaš
-AS	1.4	4	5	abayapara upā Artaxšaçā niyākama aϑavā(?)
-AS	1.5	5	10	vašnā Auramazdā Anahata utā Miϑra adam niyastāyam(?) apadāna imam akunaiy(?)
-AS	1.6	5–6	9	Auramazdā Anahata utā Miϑra mām pātuv [hacā] vispā gastā
-AS	1.7	6	9	utā imam tya akunā mā yātum(?) mā kayādā v...it...
+AS	1.4	4	5	@TITUS
+AS	1.5	5	10	@TITUS
+AS	1.6	5–6	9	@TITUS
+AS	1.7	6	9	@TITUS
