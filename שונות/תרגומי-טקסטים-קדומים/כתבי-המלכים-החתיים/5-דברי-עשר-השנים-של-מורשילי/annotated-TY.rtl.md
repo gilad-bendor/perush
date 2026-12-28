@@ -234,7 +234,7 @@
 ### 8.4
 `[GAŠAN-IA] {⸢D⸣}10 ⸢NIR⸣.GÁL EN-IA {D}me-ez-zu-ul-la-aš DINGIR{MEŠ} ḫu-u-ma-an-te-eš pé-ra-an ⸢ḫu⸣-i-e-er`
 > [גבירתי], אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה, הָאֵלִים כולם רצו לפניי.
-- **פירוק:** `[GAŠAN-IA]` – GAŠAN "lady" + possessive ("גבירתי"); `{⸢D⸣}10` – Wettergott (divine name) ("אל הסערה"); `⸢NIR⸣.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם"); `pé-ra-an` – peran "before" ("לפניי"); `⸢ḫu⸣-i-e-er` – ḫuwai- "run", pret. 3pl ("רצו").
+- **פירוק:** `[GAŠAN-IA]` – GAŠAN "lady" + possessive ("גבירתי"); `{⸢D⸣}10` – {D}10 "Storm-god" ("אל הסערה"); `⸢NIR⸣.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם"); `pé-ra-an` – peran "before" ("לפניי"); `⸢ḫu⸣-i-e-er` – ḫuwai- "run", pret. 3pl ("רצו").
 - **הקבלה:** [equivalent] `כִּי אָז יָצָא יְהוָה לְפָנֶיךָ` (שמואל ב ה:כד) – האֵל יוצא לקרב לפני המלך. בדברי מורשילי זהו משפט קבוע: הוא חוזר בכל מלחמה, כמעט באותן מלים.
 - **הערת שוליים:** המשפט "הָאֵלִים רצו לפניי" חוזר בטקסט בכל קרב. מֶזּוּלָּה היא אֵלָה מאֲרִינָּה.
 
@@ -352,12 +352,12 @@
 ### 11.8
 `[GUL-un] nu-mu [{D}UTU] {URU}a-ri-in-na GAŠAN-IA [{D}10 NIR.GÁL EN-IA] {D}me-ez-zu-ul-la-aš`
 > [תקפתי]; [ואֵלַת־הַשֶּׁמֶשׁ] שֶׁל אֲרִינָּה, גבירתי, [אֵל הַסְּעָרָה האדיר, אדוני], מֶזּוּלָּה
-- **פירוק:** `[GUL-un]` – GUL, walḫ- "strike, attack" ("תקפתי"); `[{D}UTU]` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}a-ri-in-na` – a-ri-in-na (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `[{D}10` – 10 (divine name) ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה").
+- **פירוק:** `[GUL-un]` – GUL, walḫ- "strike, attack" ("תקפתי"); `[{D}UTU]` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}a-ri-in-na` – a-ri-in-na (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `[{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה").
 
 ### 11.9
 `DINGIR{MEŠ} [ḫu-u-ma-an-te-eš pé-ra-an ḫ]u-u-[i-e-er]`
-> והָאֵלִים [כולם] רצו [לפניי],
-- **פירוק:** `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("והאלים"); `[ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם"); `pé-ra-an` – peran "before" ("לפניי"); `ḫ]u-u-[i-e-er]` – ḫuwai- "run", pret. 3pl ("רצו").
+> הָאֵלִים [כולם] רצו [לפניי],
+- **פירוק:** `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("האלים"); `[ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם"); `pé-ra-an` – peran "before" ("לפניי"); `ḫ]u-u-[i-e-er]` – ḫuwai- "run", pret. 3pl ("רצו").
 
 ### 11.10
 `nu-za [{URU}kam-ma-ma-an tar-u]ḫ-ḫu-un [na-an I]Š-[TU NAM.RA]`
@@ -395,7 +395,7 @@
 ### 12.3
 `[GAŠAN-IA {D}10 NIR.GÁ]L EN-IA {D}me-ez-zu-ul-la-aš [DINGIR{MEŠ}-ia]`
 > [גבירתי], אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה [והָאֵלִים]
-- **פירוק:** `[GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – Wettergott (divine name) ("אל הסערה"); `NIR.GÁ]L` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `[DINGIR{MEŠ}-ia]` – DINGIR{MEŠ} "gods" ("והאלים").
+- **פירוק:** `[GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁ]L` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `[DINGIR{MEŠ}-ia]` – DINGIR{MEŠ} "gods" ("והאלים").
 
 ### 12.4
 `[ḫu-u-ma-an-te]-⸢eš⸣ pé-ra-an ḫu-i-e-er nu-za {LÚ}[KÚR]`
@@ -438,7 +438,7 @@
 ### 13.4
 `{D}10 NIR.GÁL BE-LÍ-IA {D}me-ez-zu-ul-la-aš DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-i-e-er`
 > אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה והָאֵלִים כולם רצו לפניי,
-- **פירוק:** `{D}10` – Wettergott (divine name) ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}-ia` – DINGIR{MEŠ} "gods" ("והאלים"); `ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם"); `pé-ra-an` – peran "before" ("לפניי"); `ḫu-i-e-er` – ḫuwai- "run", pret. 3pl ("רצו").
+- **פירוק:** `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}-ia` – DINGIR{MEŠ} "gods" ("והאלים"); `ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם"); `pé-ra-an` – peran "before" ("לפניי"); `ḫu-i-e-er` – ḫuwai- "run", pret. 3pl ("רצו").
 
 ### 13.5
 `nu-kán {LÚ}KÚR pí-iš-ḫu-ru-un I-NA {URU}pal-ḫu-iš-ša EGIR-an ku-e-nu-un`
@@ -491,7 +491,7 @@
 ### 14.8
 `nu-wa-an-na-aš {D}10 BE-LÍ-IA DI-NAM ḫa-an-na-⸢a⸣-ú`
 > ואֵל הַסְּעָרָה, אדוני, יָדוּן את דיננו!"
-- **פירוק:** `{D}10` – Wettergott (divine name) ("ואל הסערה"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `DI-NAM` – DĪNU "lawsuit" (Akkadogram) ("דיננו"); `ḫa-an-na-⸢a⸣-ú` – ḫanna- "judge" ("ידון").
+- **פירוק:** `{D}10` – {D}10 "Storm-god" ("ואל הסערה"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `DI-NAM` – DĪNU "lawsuit" (Akkadogram) ("דיננו"); `ḫa-an-na-⸢a⸣-ú` – ḫanna- "judge" ("ידון").
 - **הקבלה:** [equivalent] `יִשְׁפֹּט יְהוָה הַשֹּׁפֵט הַיּוֹם` (שופטים יא:כז) – יפתח אל מלך עמון, אחרי חליפת מכתבים: המלחמה היא פסק דין של אֵל; וכן `יִשְׁפֹּט יְהוָה בֵּינִי וּבֵינֶךָ` (שמואל א כד:יב). [equivalent] העילה, עבדים שנמלטו אל מלך אחר: `וַיִּבְרְחוּ שְׁנֵי עֲבָדִים לְשִׁמְעִי` (מלכים א ב:לט); `לֹא תַסְגִּיר עֶבֶד אֶל אֲדֹנָיו` (דברים כג:טז) אוסר מה שמורשילי דורש.
 - **הערות:** המלך חוזר כאן על שתי המלים של האויבים ב־§§ 4 ו־6, "ילד" ו"השפיל". ואת ההכרעה הוא משאיר לדינו של אֵל הַסְּעָרָה.
 
@@ -506,7 +506,7 @@
 ### 15.2
 `nu-za {D}10 NIR.GÁL EN-IA pa-ra-a ḫa-an-da-an-da-a-tar te-ek-ku-uš-ša-nu-ut`
 > הראה אֵל הַסְּעָרָה האדיר, אדוני, את הנהגתו הישרה,
-- **פירוק:** `{D}10` – Wettergott (divine name) ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `ḫa-an-da-an-da-a-tar` – (parā) ḫandandatar "just guidance" ("הנהגתו הישרה"); `te-ek-ku-uš-ša-nu-ut` – tekkuššanu- "show" ("הראה").
+- **פירוק:** `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `ḫa-an-da-an-da-a-tar` – (parā) ḫandandatar "just guidance" ("הנהגתו הישרה"); `te-ek-ku-uš-ša-nu-ut` – tekkuššanu- "show" ("הראה").
 
 ### 15.3
 `nu {GIŠ}kal-mi-ša-na-an ši-ia-a-it nu {GIŠ}kal-mi-ša-na-an am-me-el KARAŠ{ḪI.A}-IA`
@@ -536,6 +536,7 @@
 `nu ma-aḫ-ḫa-an {M}u-uḫ-ḫa-LÚ-iš GIG-at na-aš-mu nam-ma za-aḫ-ḫi-ia`
 > וכאשר חלה אוּחַּזִיטִי, שוב אל הקרב
 - **פירוק:** `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("וכאשר"); `{M}u-uḫ-ḫa-LÚ-iš` – Uḫḫaziti (name) ("אוחזיטי"); `GIG-at` – GIG, ištark- "fall ill", pret. 3sg ("חלה"); `nam-ma` – namma "then, moreover; again"; with a negation "no more" ("שוב"); `za-aḫ-ḫi-ia` – zaḫḫai- "battle" ("הקרב").
+- **הערת שוליים:** "שוב … לא בא": לא בא עוד. כך גם "שוב … לא" בשורות 24.4–24.5, 24.8–24.9 ו־34.1–34.2.
 
 ### 15.8
 `me-na-aḫ-ḫa-an-da Ú-UL ú-it nu-mu-kán *〈〈nu-mu-kán〉〉* {M}SUM-ma-{D}KAL-an DUMU-ŠU`
@@ -629,7 +630,7 @@
 ### 16.7
 `{D}10 NIR.GÁL BE-LÍ-IA *{D}me-ez-zu-ul-la-aš DINGIR{MEŠ}-ia* ḫu-u-ma-an-te-eš pé-ra-an`
 > אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה והָאֵלִים כולם לפניי
-- **פירוק:** `{D}10` – Wettergott (divine name) ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `*{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}-ia*` – DINGIR{MEŠ} "gods" ("והאלים"); `ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם"); `pé-ra-an` – peran "before" ("לפניי").
+- **פירוק:** `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `*{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}-ia*` – DINGIR{MEŠ} "gods" ("והאלים"); `ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם"); `pé-ra-an` – peran "before" ("לפניי").
 
 ### 16.8
 `⸢ḫu!-u!⸣ -i-e-er *〈〈x〉〉* nu-za {ḪUR.SAG}a-ri-in-na-an-da-an tar-uḫ-ḫu-un`
@@ -751,7 +752,7 @@
 ### 19.5
 `nu-mu {D}UTU {URU}a-ri-in-na GA[ŠAN-I]A {⸢D⸣}10 NIR.GÁL ⸢BE⸣-LÍ-IA`
 > ואֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי, אֵל הַסְּעָרָה האדיר, אדוני,
-- **פירוק:** `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}a-ri-in-na` – Arinna (name) ("ארינה"); `GA[ŠAN-I]A` – GAŠAN "lady" + possessive ("גבירתי"); `{⸢D⸣}10` – Wettergott (divine name) ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `⸢BE⸣-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני").
+- **פירוק:** `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}a-ri-in-na` – Arinna (name) ("ארינה"); `GA[ŠAN-I]A` – GAŠAN "lady" + possessive ("גבירתי"); `{⸢D⸣}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `⸢BE⸣-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני").
 
 ### 19.6
 `{D}me-ez-zu-ul-la-*aš* DINGIR{MEŠ}-ia ḫ[u-u-ma-an-t]e-eš pé-ra-an ⸢ḫu⸣-u-i-e-er nu-za {M}tá-pa-la-zu-na-ú-wa-li-⸢in⸣`
@@ -862,7 +863,7 @@
 ### 22.3
 `[nu-mu {D}UTU {URU}a-ri-in-na GAŠAN-IA {D}10 NIR.GÁL EN-I]A {D}me-ez-zu-ul-la-[aš]`
 > [ואֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי, אֵל הַסְּעָרָה האדיר, אדוני], מֶזּוּלָּה
-- **פירוק:** `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}a-ri-in-na` – a-ri-in-na (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – 10 (divine name) ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-[aš]` – Mez(z)ul(l)a (name) ("מזולה").
+- **פירוק:** `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}a-ri-in-na` – a-ri-in-na (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-[aš]` – Mez(z)ul(l)a (name) ("מזולה").
 
 ### 22.4
 `[DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-u-i-e-er nu-z]a {URU}pu-ra-an-da-a[n tar-u]ḫ-⸢ḫu-un⸣`
@@ -1021,7 +1022,7 @@
 ### 25.2
 `KUR {ÍD}še-e-ḫa-ma A-NA {M}ma-na-pa-{D}10 AD-DIN KUR {URU}ḫa-pal-la-ma A-NA {M}tar-ga-aš-na-al-li`
 > ואת ארץ נהר שֶׁחָה נתתי למָנַפַּה־תַּרְחוּנְתָּה, ואת ארץ חַפַּלָּה לתַרְגַּשְׁנַלִּי
-- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{ÍD}še-e-ḫa-ma` – Šeḫa (name) ("שחה"); `{M}ma-na-pa-{D}10` – ma-na-pa-{D}10 (divine name) ("למנפה־תרחונתה"); `AD-DIN` – ADDIN "I gave" (Akkadogram, pai-) ("נתתי"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ḫa-pal-la-ma` – Ḫapalla (name) ("חפלה"); `{M}tar-ga-aš-na-al-li` – tar-ga-aš-na-al-li (name) ("לתרגשנלי").
+- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{ÍD}še-e-ḫa-ma` – Šeḫa (name) ("שחה"); `{M}ma-na-pa-{D}10` – ma-na-pa-{D}10 (name) ("למנפה־תרחונתה"); `AD-DIN` – ADDIN "I gave" (Akkadogram, pai-) ("נתתי"); `KUR` – KUR, utne "land" ("ארץ"); `{URU}ḫa-pal-la-ma` – Ḫapalla (name) ("חפלה"); `{M}tar-ga-aš-na-al-li` – tar-ga-aš-na-al-li (name) ("לתרגשנלי").
 
 ### 25.3
 `AD-DIN nu-za-kán ke-e KUR.KUR{MEŠ} ⸢pé⸣-e-di-iš-ši ARAD-na-aḫ-ḫu-un`
@@ -1041,7 +1042,7 @@
 ### 25.6
 `⸢{D}UTU⸣ {URU}PÚ-na GAŠAN-IA {D}10 NIR.GÁL ⸢EN⸣-IA {D}me-ez-zu-ul-la-aš DINGIR{MEŠ}-ia`
 > אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי, אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה והָאֵלִים
-- **פירוק:** `⸢{D}UTU⸣` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("אלת־השמש"); `{URU}PÚ-na` – Arinna (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – Wettergott (divine name) ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}-ia` – DINGIR{MEŠ} "gods" ("והאלים").
+- **פירוק:** `⸢{D}UTU⸣` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("אלת־השמש"); `{URU}PÚ-na` – Arinna (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}-ia` – DINGIR{MEŠ} "gods" ("והאלים").
 
 ### 25.7
 `ḫu-u-ma-an-te-eš pé-ra-an ḫu-u-i-e-er nu-za KUR {URU}ar-za-u-wa tar-uḫ-ḫu-un`
@@ -1050,7 +1051,7 @@
 
 ### 25.8
 `⸢nu-za⸣ ku-it {URU}KÙ.BABBAR-ši ar-ḫa ú-da-aḫ-ḫu-un ku-it-ma-za-kán pé-di-⸢iš-ši⸣`
-> חלק ממנה לחַתּוּשָׁה הבאתי, וחלק במקומו
+> חלק (ממנה) לחַתּוּשָׁה הבאתי, וחלק במקומו
 - **פירוק:** `ku-it` – kui- "who, which"; kuit "because"; kuit … kuit=ma "part … part" ("חלק"); `{URU}KÙ.BABBAR-ši` – Ḫattuša (name) ("לחתושה"); `ú-da-aḫ-ḫu-un` – uda- "bring" ("הבאתי"); `ku-it-ma-za-kán` – kui- "who, which"; kuit "because"; kuit … kuit=ma "part … part" ("וחלק"); `pé-di-⸢iš-ši⸣` – peda- "place", dat. + "its" ("במקומו").
 
 ### 25.9
@@ -1158,7 +1159,7 @@
 ### 27.4
 `⸢GUL-un⸣ nu-mu {D}UTU {URU}PÚ-⸢na⸣ GAŠAN-IA {D}10 NIR.GÁL BE-LÍ-IA {D}me-ez-zu-ul-la-aš`
 > תקפתי; ואֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי, אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה
-- **פירוק:** `⸢GUL-un⸣` – GUL, walḫ- "strike, attack" ("תקפתי"); `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}PÚ-⸢na⸣` – Arinna (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – Wettergott (divine name) ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה").
+- **פירוק:** `⸢GUL-un⸣` – GUL, walḫ- "strike, attack" ("תקפתי"); `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}PÚ-⸢na⸣` – Arinna (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה").
 
 ### 27.5
 `DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-u-i-e-er nu-za KUR {URU}a-ra-u-wa-an-na ḫu-u-ma-⸢an⸣ tar-uḫ-ḫu-un`
@@ -1221,7 +1222,7 @@
 ### 28.6
 `GAŠAN-IA {D}10 NIR.GÁL BE-LÍ-IA {D}me-ez-zu-⸢ul⸣-la-aš DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš`
 > גבירתי, אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה והָאֵלִים כולם
-- **פירוק:** `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – Wettergott (divine name) ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `{D}me-ez-zu-⸢ul⸣-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}-ia` – DINGIR{MEŠ} "gods" ("והאלים"); `ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם").
+- **פירוק:** `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני"); `{D}me-ez-zu-⸢ul⸣-la-aš` – Mez(z)ul(l)a (name) ("מזולה"); `DINGIR{MEŠ}-ia` – DINGIR{MEŠ} "gods" ("והאלים"); `ḫu-u-ma-an-te-eš` – ḫumant- "all, every" ("כולם").
 
 ### 28.7
 `pé-ra-an ḫu-u-i-e-er nu-za ŠA {ḪUR.SAG}ta-ri-ka-ri-mu {URU}kà-aš-kán`
@@ -1445,7 +1446,7 @@
 
 ### 33.2
 `[te-e-pa-u-e-eš-ša-an-za e-e]š-ta nu nam-ma I-NA KUR az-⸢zi Ú-UL pa-a-un⸣`
-> הייתה [קצרה מדי], ואל ארץ אַזִּי לא הלכתי עוד.
+> הייתה [קצרה], ואל ארץ אַזִּי לא הלכתי עוד.
 - **פירוק:** `[te-e-pa-u-e-eš-ša-an-za` – tepawešš- "become little, short" ("קצרה"); `nam-ma` – namma "then, moreover; again"; with a negation "no more" ("עוד"); `KUR` – KUR, utne "land" ("ארץ"); `az-⸢zi` – Azzi (name) ("אזי"); `Ú-UL` – UL "not" (Akkadogram, natta) ("לא"); `pa-a-un⸣` – pai- "go", pret. 1sg ("הלכתי").
 
 ### 33.3
@@ -1461,7 +1462,7 @@
 ### 33.5
 `[pa-a-un nu {U]RU}i[a-aḫ-re-eš-š]a-an GUL-un nu-mu {D}UTU {URU}PÚ-na ⸢GAŠAN⸣-IA {D}10 ⸢NIR.GÁL BE-LÍ-IA⸣`
 > [הלכתי], ואת יַחְרֶשָּׁה תקפתי; ואֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי, אֵל הַסְּעָרָה האדיר, אדוני,
-- **פירוק:** `[pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `{U]RU}i[a-aḫ-re-eš-š]a-an` – Iyaḫrešša (name) ("יחרשה"); `GUL-un` – GUL, walḫ- "strike, attack" ("תקפתי"); `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}PÚ-na` – Arinna (name) ("ארינה"); `⸢GAŠAN⸣-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – Wettergott (divine name) ("אל הסערה"); `⸢NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-LÍ-IA⸣` – BĒLU "lord" (Akkadogram) ("אדוני").
+- **פירוק:** `[pa-a-un` – pai- "go", pret. 1sg ("הלכתי"); `{U]RU}i[a-aḫ-re-eš-š]a-an` – Iyaḫrešša (name) ("יחרשה"); `GUL-un` – GUL, walḫ- "strike, attack" ("תקפתי"); `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}PÚ-na` – Arinna (name) ("ארינה"); `⸢GAŠAN⸣-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `⸢NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-LÍ-IA⸣` – BĒLU "lord" (Akkadogram) ("אדוני").
 
 ### 33.6
 `[{D}me-ez-zu-u]l-l[a-aš DINGIR{MEŠ}-i]a ḫu-u-ma-an-⸢te⸣-eš ⸢pé⸣-ra-an ḫu-u-i-e-er nu-za ⸢{URU}ia-aḫ-re-eš-ša-an⸣`
@@ -1524,7 +1525,7 @@
 ### 34.4
 `za-aḫ-ḫi-ia-nu-un nu-mu {D}UTU {URU}PÚ-na GAŠAN-IA {D}10 NIR.GÁL BE-L[Í-I]A {D}me-ez-zu-ul-la-aš`
 > נלחמתי; ואֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה, גבירתי, אֵל הַסְּעָרָה האדיר, אדוני, מֶזּוּלָּה
-- **פירוק:** `za-aḫ-ḫi-ia-nu-un` – zaḫḫiya- "fight", pret. 1sg ("נלחמתי"); `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}PÚ-na` – Arinna (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – Wettergott (divine name) ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-L[Í-I]A` – BĒLU "lord" (Akkadogram) ("אדוני"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה").
+- **פירוק:** `za-aḫ-ḫi-ia-nu-un` – zaḫḫiya- "fight", pret. 1sg ("נלחמתי"); `{D}UTU` – {D}UTU "Sun-deity"; {D}UTU-ŠI "my Sun", the king's title ("ואלת־השמש"); `{URU}PÚ-na` – Arinna (name) ("ארינה"); `GAŠAN-IA` – GAŠAN "lady" + possessive ("גבירתי"); `{D}10` – {D}10 "Storm-god" ("אל הסערה"); `NIR.GÁL` – NIR.GÁL "mighty" ("האדיר"); `BE-L[Í-I]A` – BĒLU "lord" (Akkadogram) ("אדוני"); `{D}me-ez-zu-ul-la-aš` – Mez(z)ul(l)a (name) ("מזולה").
 
 ### 34.5
 `DINGIR{MEŠ}-ia ḫu-u-ma-an-te-eš pé-ra-an ḫu-u-i-e-er nu-kán {URU}a-ri-⸢ip-ša-a-an⸣`

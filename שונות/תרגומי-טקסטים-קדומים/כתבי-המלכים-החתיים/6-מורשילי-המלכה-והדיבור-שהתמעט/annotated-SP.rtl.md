@@ -82,12 +82,12 @@
 ### 14
 `nu {d}U {URU}manuzziya SIxSÁ-at`
 > ונקבע בְּאוֹת אֵל הַסְּעָרָה של מַנוּזִּיָּה.
-- **פירוק:** `{d}U` – U (divine name) ("אל הסערה"); `{URU}manuzziya` – manuzziya (name) ("מנוזיה"); `SIxSÁ-at` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3sg ("ונקבע").
+- **פירוק:** `{d}U` – {D}U "Storm-god" ("אל הסערה"); `{URU}manuzziya` – manuzziya (name) ("מנוזיה"); `SIxSÁ-at` – SI×SÁ, ḫandai- "be determined by oracle", pret. 3sg ("ונקבע").
 
 ### 15
 `{d}U {URU}manuzziya=ma katta ariyanun`
 > ועל אֵל הַסְּעָרָה של מַנוּזִּיָּה עוד שאלתי באות,
-- **פירוק:** `{d}U` – U (divine name) ("אל הסערה"); `{URU}manuzziya=ma` – manuzziya=ma (name) ("מנוזיה"); `katta` – katta "down" (preverb) ("עוד"); `ariyanun` – ariya- "ask an oracle", pret. 1sg ("שאלתי באות").
+- **פירוק:** `{d}U` – {D}U "Storm-god" ("אל הסערה"); `{URU}manuzziya=ma` – manuzziya=ma (name) ("מנוזיה"); `katta` – katta "down" (preverb) ("עוד"); `ariyanun` – ariya- "ask an oracle", pret. 1sg ("שאלתי באות").
 
 ### 16
 `nu=šši GU4 pūḫugariš piyauanzi IZI-it waḫnumanzi MUŠEN{ḪI.A} waḫnummanzi SIxSÁ-at`
@@ -126,7 +126,7 @@
 ### 22
 `{d}UTU-ŠI=ma EGIR-an ḫinkatta`
 > ושִׁמְשִׁי הרכין (ראש) מאחוריו.
-- **פירוק:** `{d}UTU-ŠI=ma` – UTU-ŠI=ma (divine name) ("ושמשי"); `EGIR-an` – āppan "behind, after; about (it)" ("מאחוריו"); `ḫinkatta` – ḫink- "bow", pret. 3sg mid. ("הרכין").
+- **פירוק:** `{d}UTU-ŠI=ma` – {D}UTU-ŠI "my Sun", the king's title ("ושמשי"); `EGIR-an` – āppan "behind, after; about (it)" ("מאחוריו"); `ḫinkatta` – ḫink- "bow", pret. 3sg mid. ("הרכין").
 
 ### 23
 `GU4 pūḫugarin=ma kuedani U4-ti unuēr`
@@ -162,7 +162,7 @@
 ### 29
 `{D}UTU-ŠI=ma=za GU4 pūḫugari EGIR-anda INA U4 7.KAM šuppa wa[ra]pzi`
 > שִׁמְשִׁי, אחרי שור־הפוחוגרי, במשך שבעה ימים מתרחץ בקדושה.
-- **פירוק:** `{D}UTU-ŠI=ma=za` – UTU-ŠI=ma=za (divine name) ("שמשי"); `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `EGIR-anda` – āppanda "after, behind" ("אחרי"); `U4` – U₄ "day" ("ימים"); `7.KAM` – 7{KAM} "seven"; "seventh" ("שבעה"); `šuppa` – šuppi- "pure, holy", adv. ("בקדושה"); `wa[ra]pzi` – warp- "wash, bathe", pres. 3sg ("מתרחץ").
+- **פירוק:** `{D}UTU-ŠI=ma=za` – {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `GU4` – GU₄ "ox; cattle" ("שור־הפוחוגרי"); `pūḫugari` – pūḫugari- (a Hurrian ritual term), of an ox ("הפוחוגרי"); `EGIR-anda` – āppanda "after, behind" ("אחרי"); `U4` – U₄ "day" ("ימים"); `7.KAM` – 7{KAM} "seven"; "seventh" ("שבעה"); `šuppa` – šuppi- "pure, holy", adv. ("בקדושה"); `wa[ra]pzi` – warp- "wash, bathe", pres. 3sg ("מתרחץ").
 - **הקבלה:** [equivalent] `וְהַמְשַׁלֵּחַ אֶת הַשָּׂעִיר לַעֲזָאזֵל יְכַבֵּס בְּגָדָיו וְרָחַץ אֶת בְּשָׂרוֹ בַּמָּיִם` (ויקרא טז:כו) – רחיצה אחרי השילוח; שם מתרחץ המשלֵּח, כאן מי שבשבילו שולחים.
 - **הערות:** "מתרחץ" בהווה: כך בחתית (`warapzi`), בין פעלים בעבר. `INA U4 7.KAM` אפשר גם "ביום השביעי".
 
@@ -268,7 +268,7 @@
 ### 48
 `ANA {d}U ambašši 1 UDU keldi[-ia … ] 1 ⸢UDU⸣-ia ANA DINGIR{MEŠ} LÚ{MEŠ}=ma ANA ambašši k[el]di-ia=ma=šš[i] 1 UDU ANA {d}elluri (Text B add.: {d}abari) ANA x[ … -]ašši 1 UD[U] elmašši[ … ] 1 GU4 1 UDU ANA {GIŠ}BANŠUR anzāi ANA {d}U 1 GU4 2 UDU[ … ] ANA {d}elluri=ma x [ … ] 1 UDU ANA DINGIR{MEŠ} ABI=ŠU=ma 1 GU4 1 UDU x[ … ]`
 > לאֵל הַסְּעָרָה, לאַמְבַּשִּׁי, כבש אחד, לקֶלְדִי […] וכבש אחד; ולָאֵלִים הזכרים, לאַמְבַּשִּׁי ולקֶלְדִי, לו כבש אחד; לאֶלּוּרִי (נוסח ב מוסיף: אַבַּרִי) ל[…] כבש אחד, אֶלְמַשִּׁי […]; שור אחד וכבש אחד לשולחן, לאַנְזָאִי; לאֵל הַסְּעָרָה שור אחד ושני כבשים; […] ולאֶלּוּרִי […] כבש אחד; ולָאֵלִים של אביו שור אחד (ו)כבש אחד […].
-- **פירוק:** `{d}U` – U (divine name) ("לאל הסערה"); `ambašši` – ambašši- (Hurrian), a burnt offering ("לאמבשי"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("כבש"); `keldi[-ia` – keldi- (Hurrian), "well-being" offering ("לקלדי"); `1` – 1 "one" ("אחד"); `⸢UDU⸣-ia` – UDU{ḪI.A} "sheep" ("וכבש"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("ולאלים"); `LÚ{MEŠ}=ma` – LÚ "man", pl.: of the male gods ("הזכרים"); `ambašši` – ambašši- (Hurrian), a burnt offering ("לאמבשי"); `k[el]di-ia=ma=šš[i]` – keldi- (Hurrian), "well-being" offering ("ולקלדי"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("כבש"); `{d}elluri` – elluri (name) ("לאלורי"); `{d}abari)` – abari) (name) ("אברי"); `1` – 1 "one" ("אחד"); `UD[U]` – UDU{ḪI.A} "sheep" ("כבש"); `elmašši[` – elmašši- (Hurrian) ("אלמשי"); `1` – 1 "one" ("אחד"); `GU4` – GU₄ "ox; cattle" ("שור"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("וכבש"); `{GIŠ}BANŠUR` – {GIŠ}BANŠUR "table" ("לשולחן"); `anzāi` – anzāi- (Hurrian) ("לאנזאי"); `{d}U` – U (divine name) ("לאל הסערה"); `1` – 1 "one" ("אחד"); `GU4` – GU₄ "ox; cattle" ("שור"); `2` – 2 "two" ("ושני"); `UDU[` – UDU{ḪI.A} "sheep" ("כבשים"); `{d}elluri=ma` – elluri=ma (name) ("ולאלורי"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("כבש"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("ולאלים"); `ABI=ŠU=ma` – ABU "father" + "his" + -ma ("אביו"); `1` – 1 "one" ("אחד"); `GU4` – GU₄ "ox; cattle" ("שור"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("וכבש").
+- **פירוק:** `{d}U` – {D}U "Storm-god" ("לאל הסערה"); `ambašši` – ambašši- (Hurrian), a burnt offering ("לאמבשי"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("כבש"); `keldi[-ia` – keldi- (Hurrian), "well-being" offering ("לקלדי"); `1` – 1 "one" ("אחד"); `⸢UDU⸣-ia` – UDU{ḪI.A} "sheep" ("וכבש"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("ולאלים"); `LÚ{MEŠ}=ma` – LÚ "man", pl.: of the male gods ("הזכרים"); `ambašši` – ambašši- (Hurrian), a burnt offering ("לאמבשי"); `k[el]di-ia=ma=šš[i]` – keldi- (Hurrian), "well-being" offering ("ולקלדי"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("כבש"); `{d}elluri` – elluri (name) ("לאלורי"); `{d}abari)` – abari) (name) ("אברי"); `1` – 1 "one" ("אחד"); `UD[U]` – UDU{ḪI.A} "sheep" ("כבש"); `elmašši[` – elmašši- (Hurrian) ("אלמשי"); `1` – 1 "one" ("אחד"); `GU4` – GU₄ "ox; cattle" ("שור"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("וכבש"); `{GIŠ}BANŠUR` – {GIŠ}BANŠUR "table" ("לשולחן"); `anzāi` – anzāi- (Hurrian) ("לאנזאי"); `{d}U` – {D}U "Storm-god" ("לאל הסערה"); `1` – 1 "one" ("אחד"); `GU4` – GU₄ "ox; cattle" ("שור"); `2` – 2 "two" ("ושני"); `UDU[` – UDU{ḪI.A} "sheep" ("כבשים"); `{d}elluri=ma` – elluri=ma (name) ("ולאלורי"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("כבש"); `DINGIR{MEŠ}` – DINGIR{MEŠ} "gods" ("ולאלים"); `ABI=ŠU=ma` – ABU "father" + "his" + -ma ("אביו"); `1` – 1 "one" ("אחד"); `GU4` – GU₄ "ox; cattle" ("שור"); `1` – 1 "one" ("אחד"); `UDU` – UDU{ḪI.A} "sheep" ("וכבש").
 - **הערות:** אַמְבַּשִּׁי וקֶלְדִי הם שמות חוריים של קורבנות, המוכרים מטקסי קיזוותנה.
 
 
@@ -408,8 +408,9 @@
 
 ### 74
 `n=at GIM-an apēya [ …-a]nzi`
-> כפי שאותו שָׁם […],
-- **פירוק:** `GIM-an` – GIM-an, māḫḫan "as; when" ("כפי שאותו"); `apēya` – apiya "there" ("שם").
+> וכאשר הם שָׁם […],
+- **פירוק:** `n=at` – nu + -at "they" ("הם"); `GIM-an` – GIM-an, māḫḫan "as; when" ("וכאשר"); `apēya` – apiya "there" ("שם").
+- **הערות:** הפועל אבד, ונשארה ממנו סיומת של רבים בהווה. `n=at` הוא "הם" או "אותו", ו־`GIM-an` "כאשר" או "כפי ש"; HPM: "sobald man dort [ hingelangt ]". קריאתנו.
 
 ### 75
 `nu tamain GU4 pūḫugarin apezza unuwašḫaz unu[wandan n]annanzi`

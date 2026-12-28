@@ -176,7 +176,8 @@
 ### 3.11
 `a-pu-u-uš-ma nam-ma {LÚ}KÚR {URU}ar-za-⸢u⸣-wa ⸢I-NA⸣ KUR {URU}tu-pa-zi-ia`
 > *ואלה*, שוב: האויב, אַרְזַוָה, בארץ תּוּפַּזִיָּה
-- **פירוק:** `nam-ma` – namma "then, moreover; again" ("שוב"); `{LÚ}KÚR` – {LÚ}KÚR "enemy" ("האויב"); `{URU}ar-za-⸢u⸣-wa` – Arzawa (name) ("ארזוה"); `KUR` – KUR, utne "land" ("בארץ"); `{URU}tu-pa-zi-ia` – Tupazziya (name) ("תופזיה").
+- **פירוק:** `a-pu-u-uš-ma` – apa- "that, he", pl. ("ואלה"); `nam-ma` – namma "then, moreover; again" ("שוב"); `{LÚ}KÚR` – {LÚ}KÚR "enemy" ("האויב"); `{URU}ar-za-⸢u⸣-wa` – Arzawa (name) ("ארזוה"); `KUR` – KUR, utne "land" ("בארץ"); `{URU}tu-pa-zi-ia` – Tupazziya (name) ("תופזיה").
+- **הערות:** *apūš* יכול להיות גם מושא: "ואת אלה … יצא לתקוף". מי הם "אלה" אינו כתוב.
 
 ### 3.12
 `Ù I-NA {ḪUR.SAG}a-mu-na pa-ra-a wa-al-ḫu-u-wa-an-zi e-eš-ta`
@@ -235,14 +236,14 @@
 
 ### 3.23
 `K[UR-e]-kán *an-da pé-en*-⸢na⸣-i EGIR-an-⸢na-an⸣ {LÚ.MEŠ}KAR-TAP-PÍ-ŠU`
-> אל הארץ נוסע, ומאחוריו את הנַּהָגִים שלו,
-- **פירוק:** `K[UR-e]-kán` – KUR, utne "land" ("הארץ"); `pé-en*-⸢na⸣-i` – penna- "drive", pres. 3sg ("נוסע"); `EGIR-an-⸢na-an⸣` – āppan "behind" ("ומאחוריו"); `{LÚ.MEŠ}KAR-TAP-PÍ-ŠU` – {LÚ}KARTAPPU "charioteer, driver" (Akkadogram) + "his" ("הנהגים").
+> אל הארץ נוסע, ומאחוריו הנַּהָגִים שלו,
+- **פירוק:** `K[UR-e]-kán` – KUR, utne "land" ("הארץ"); `pé-en*-⸢na⸣-i` – penna- "drive", pres. 3sg ("נוסע"); `EGIR-an-⸢na-an⸣` – āppan "behind" + -an "him" ("ומאחוריו"; "אותו" ב־3.24); `{LÚ.MEŠ}KAR-TAP-PÍ-ŠU` – {LÚ}KARTAPPU "charioteer, driver" (Akkadogram) + "his" ("הנהגים").
 
 ### 3.24
 `6 [ṢÍ]-IM-DU₄ ANŠE.KUR.RA{[ME]Š} ḫar-zi nu A-BU-IA ma-aḫ-ḫa-an`
-> שישה צמדי סוסים, הוא מחזיק. וכאשר אבי
-- **פירוק:** `6` – 6 "six" ("שישה"); `[ṢÍ]-IM-DU₄` – ṢIMDU "team, pair" (Akkadogram) ("צמדי"); `ANŠE.KUR.RA{[ME]Š}` – ANŠE.KUR.RA{MEŠ} "horses" ("סוסים"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מחזיק"); `A-BU-IA` – ABU "father" + possessive (Akkadogram) ("אבי"); `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("וכאשר").
-- **הערות:** הפועל "מחזיק" הוא ביחיד, ולכן אבי הוא המחזיק: מאחוריו הנהגים וששת הצמדים. אפשר גם: הנהגים וששת הצמדים מחזיקים (מלווים) אותו.
+> (ו)שישה צמדי סוסים *מלווים* אותו. וכאשר אבי
+- **פירוק:** `6` – 6 "six" ("ושישה"); `[ṢÍ]-IM-DU₄` – ṢIMDU "team, pair" (Akkadogram) ("צמדי"); `ANŠE.KUR.RA{[ME]Š}` – ANŠE.KUR.RA{MEŠ} "horses" ("סוסים"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מלווים"); `A-BU-IA` – ABU "father" + possessive (Akkadogram) ("אבי"); `ma-aḫ-ḫa-an` – māḫḫan "when; as, how" ("וכאשר").
+- **הערות:** מלה במלה "מחזיק אותו": הכינוי "אותו" (*-an*) כתוב בסוף "ומאחוריו" (3.23), ולכן אבי הוא המושא, והנהגים וששת הצמדים הם הנושא. הפועל ביחיד, ולכן אפשר גם שאבי הוא המחזיק; אז אין ל"אותו" מקום. קריאתנו.
 
 ### 3.25
 `na-[an]-na-i nu-kán e-⸢da⸣-ni pa-an-ga-u-i {LÚ}KÚR 1-an-ki-pát`
@@ -272,7 +273,7 @@
 ### 3.30
 `{LÚ}KÚR [a-r]u-um-ma ku-it me-ek-ki e-eš-ta nu NAM.RA GU₄ UDU`
 > ומאחר שהאויב היה רב מאוד, – שבויים, בקר (ו)צאן
-- **פירוק:** `{LÚ}KÚR` – {LÚ}KÚR "enemy" ("שהאויב"); `[a-r]u-um-ma` – arumma "very" ("מאוד"); `ku-it` – kui- "who, which"; kuit "because" ("ומאחר שהאויב"); `me-ek-ki` – mekki "much" ("מאוד"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `NAM.RA` – NAM.RA, arnuwala- "deportee" ("שבויים"); `GU₄` – GU₄ "ox; cattle" ("בקר"); `UDU` – UDU{ḪI.A} "sheep" ("וצאן").
+- **פירוק:** `{LÚ}KÚR` – {LÚ}KÚR "enemy" ("שהאויב"); `[a-r]u-um-ma` – arumma "very" ("מאוד"); `ku-it` – kui- "who, which"; kuit "because" ("ומאחר שהאויב"); `me-ek-ki` – mekki "much" ("רב"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `NAM.RA` – NAM.RA, arnuwala- "deportee" ("שבויים"); `GU₄` – GU₄ "ox; cattle" ("בקר"); `UDU` – UDU{ḪI.A} "sheep" ("וצאן").
 
 ### 3.31
 `me-e[k-ki] da-a-er na-⸢an ar-ḫa iš⸣-ḫu-wa-iš`
@@ -656,7 +657,7 @@
 ### 13.8
 `[LÚ{MEŠ} {URU}zi-da]-⸢pár⸣-ḫa-ma me-mi-an ú-te-er ma-an-wa BE-LÍ-IA`
 > [אנשי] זִידַפַּרְחָה דבר הביאו: "אם, אדוני,
-- **פירוק:** `{URU}zi-da]-⸢pár⸣-ḫa-ma` – Zidaparḫa (name) ("זידפרחה"); `me-mi-an` – memiya- "word, speech, matter" ("דבר"); `ú-te-er` – uda- "bring", pret. 3pl ("הביאו"); `ma-an-wa` – mān "if" + quotation ("אם"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני").
+- **פירוק:** `{URU}zi-da]-⸢pár⸣-ḫa-ma` – Zidaparḫa (name) ("זידפרחה"); `me-mi-an` – memiya- "word, speech, matter" ("דבר"); `ú-te-er` – uda- "bring", pret. 3pl ("הביאו"); `ma-an-wa` – man, potential ("if … were to") + quotation ("אם"); `BE-LÍ-IA` – BĒLU "lord" (Akkadogram) ("אדוני").
 
 ### 13.9
 `[ pa]-i-ši I-NA KUR {URU}zi-da!?-pár-ḫa-ma-wa Ú-UL`
@@ -671,18 +672,19 @@
 ### 13.11
 `[ ki-i]š-ša-an IQ-BI ma-an-wa e-de-⸢ez⸣`
 > […] כך אמר: "אם *מכאן*
-- **פירוק:** `ki-i]š-ša-an` – kiššan "thus" ("כך"); `IQ-BI` – IQBI "he said" (Akkadogram) ("אמר"); `ma-an-wa` – mān "if" + quotation ("אם"); `e-de-⸢ez⸣` – edez "from here / there" ("מכאן").
+- **פירוק:** `ki-i]š-ša-an` – kiššan "thus" ("כך"); `IQ-BI` – IQBI "he said" (Akkadogram) ("אמר"); `ma-an-wa` – man, potential ("if … were to") + quotation ("אם"); `e-de-⸢ez⸣` – edez "from here / there" ("מכאן").
 
 ### 13.12
 `[ ]-mi-it-ta kat-ta-an ⸢ar⸣-ḫ[a pa-i]-mi`
-> […]… *ממך* אני הולך,
-- **פירוק:** `pa-i]-mi` – pai- "go", pres. 1sg ("הולך").
+> […]…מִיתָּה מטה הלאה אני הולך,
+- **פירוק:** `-mi-it-ta` – end of a place name(?) ("מיתה"); `kat-ta-an` – kattan "beside, below" ("מטה"); `⸢ar⸣-ḫ[a` – arḫa "away, off" (preverb) ("הלאה"); `pa-i]-mi` – pai- "go", pres. 1sg ("הולך").
+- **הערות:** "…מִיתָּה": כנראה סוף שמו של מקום, אולי דּוּרְמִיתָּה. קריאתנו.
 
 ### 13.13
 `[ a]r-ḫa me-ek-ki wa-aḫ-⸢nu⸣-m[i na-aš a]-p[í]-⸢e⸣-iz`
 > […] הרחק מאוד אני סובב." [והוא] משם
 - **פירוק:** `me-ek-ki` – mekki "much" ("מאוד"); `wa-aḫ-⸢nu⸣-m[i` – waḫnu- "turn", pres. 1sg ("סובב").
-- **הערות:** תחילת השורות 13.9–13.13 אבדה, ולכן מה תנאי ומה תוצאה בשתי האמירות הוא קריאתנו; גם מי עונה (13.11) אבד, וכנראה זה אבי.
+- **הערות:** תחילת השורות 13.9–13.13 אבדה, ולכן מה תנאי ומה תוצאה בשתי האמירות הוא קריאתנו. "אם" (13.8, 13.11) כתוב *man*, מלה של מעשה אפשרי ("אם תלך"), ולא *mān* הרגיל. גם מי עונה (13.11) אבד, וכנראה זה אבי.
 
 ### 13.14
 `[i-ia-an-ni-e]š na-aš ⸢I-NA KUR⸣ {URU}t[i-ku-ku-wa an-d]a-[an] pa-it`
@@ -1530,6 +1532,7 @@
 `nu-uš-ši ⸢I-NA⸣ UD ⸢7⸣{KAM} I-NA UD 1{KAM} za-aḫ-ḫi-in pa-iš`
 > וביום השביעי, ביום אחד, נתן לה קרב.
 - **פירוק:** `UD` – UD "day" ("וביום"); `⸢7⸣{KAM}` – 7{KAM} "seven; seventh" ("השביעי"); `UD` – UD "day" ("ביום"); `1{KAM}` – 1{KAM} "one" ("אחד"); `za-aḫ-ḫi-in` – zaḫḫai- "battle", acc. ("קרב"); `pa-iš` – pai- "give", pret. 3sg ("נתן").
+- **הערות:** "שבעה ימים" (27.3) ו"ביום השביעי" כתובים באותן מלים, *INA* UD 7.KAM; הספרה כאן פגומה. ההבחנה היא קריאתנו.
 
 ### 27.5
 `na-an-kán ⸢ḫa⸣-tu-ga-⸢ia-az MÈ⸣-az I-NA UD 8{KAM}`
@@ -1716,8 +1719,8 @@
 
 ### 29.13
 `ku-wa-pí DUMU-IA e-eš-ta am-mu-uk-ma-an-wa am-me-el`
-> היה אי־שם בן, – (האם) אני, את (ההשפלה) שלי,
-- **פירוק:** `ku-wa-pí` – kuwapi "anywhere" ("אי־שם"); `DUMU-IA` – DUMU "son" + "my" ("בן"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `am-mu-uk-ma-an-wa` – ammuk "I" + man, irrealis ("אני"); `am-me-el` – ammel "my" ("שלי").
+> היה אי־פעם בן, – (האם) אני, את (ההשפלה) שלי,
+- **פירוק:** `ku-wa-pí` – kuwapi "ever, anywhere" ("אי־פעם"); `DUMU-IA` – DUMU "son" + "my" ("בן"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `am-mu-uk-ma-an-wa` – ammuk "I" + man, irrealis ("אני"); `am-me-el` – ammel "my" ("שלי").
 
 ### 29.14
 `[R]A-⸢MA⸣-NI-IA am-me-el-⸢la KUR-e-aš te!-ep!⸣-nu-⸢mar⸣`
@@ -1869,8 +1872,8 @@
 
 ### 30.15
 `[DUMU.LUGAL]-ma-[an-wa-a]n-na-aš ku-wa-pí e-eš-ta an-za-*a-aš ma-an*-wa`
-> לוּ היה לנו אי־שם [בן מלך], – (האם) אנחנו
-- **פירוק:** `[DUMU.LUGAL]-ma-[an-wa-a]n-na-aš` – DUMU.LUGAL "prince" ("בן מלך"); `ku-wa-pí` – kuwapi "anywhere" ("אי־שם"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `an-za-*a-aš` – anzāš "we, us" ("אנחנו").
+> לוּ היה לנו אי־פעם [בן מלך], – (האם) אנחנו
+- **פירוק:** `[DUMU.LUGAL]-ma-[an-wa-a]n-na-aš` – DUMU.LUGAL "prince" ("בן מלך"); `ku-wa-pí` – kuwapi "ever, anywhere" ("אי־פעם"); `e-eš-ta` – eš- "be", pret. 3sg ("היה"); `an-za-*a-aš` – anzāš "we, us" ("אנחנו").
 
 ### 30.16
 `[ta]-m[e]-⸢e⸣-da-⸢ni⸣ KUR-e ⸢ú-wa⸣-u-en ma-a-an-wa-na-aš`

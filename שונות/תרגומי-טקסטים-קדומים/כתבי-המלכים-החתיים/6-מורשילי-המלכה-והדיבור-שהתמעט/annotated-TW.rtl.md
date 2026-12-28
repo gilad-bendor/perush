@@ -402,7 +402,7 @@
 ### 7.3
 `]-zi {D}UTU-ŠI-ma-wa`
 > […]… ושִׁמְשִׁי
-- **פירוק:** `{D}UTU-ŠI-ma-wa` – UTU-ŠI-ma-wa (divine name) ("ושמשי").
+- **פירוק:** `{D}UTU-ŠI-ma-wa` – {D}UTU-ŠI "my Sun", the king's title ("ושמשי").
 
 ### 7.4
 `] A-NA MUNUS.LUGAL AD-DIN`
@@ -432,7 +432,7 @@
 ### 7.9
 `A-N]A LUGAL {URU}kar-ga-miš AQ-BI A-NA KÙ.BABBAR {URU}aš-ta-ta-wa-mu`
 > […] אל מלך כַּרְכְּמִישׁ אמרתי: "על כסף אַשְׁתַּתָּה, לי
-- **פירוק:** `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `{URU}kar-ga-miš` – Karkamiš (name) ("כרכמיש"); `AQ-BI` – AQBI "I said" (Akkadogram) ("אמרתי"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `{URU}aš-ta-ta-wa-mu` – Aštata (divine name) ("אשתתה").
+- **פירוק:** `LUGAL` – LUGAL, ḫaššu- "king" ("מלך"); `{URU}kar-ga-miš` – Karkamiš (name) ("כרכמיש"); `AQ-BI` – AQBI "I said" (Akkadogram) ("אמרתי"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `{URU}aš-ta-ta-wa-mu` – Aštata (name) ("אשתתה").
 
 ### 7.10
 `MUNU]S.LUGAL ḫar-zi nu-wa ka-ru-uš-ši-ia-an ḫar-ak`
@@ -463,7 +463,7 @@
 ### 7.15
 `]x {D}UTU-ŠI-wa IQ-BI KÙ.BABBAR {URU}aš-ta-ta-wa MUNUS.LUGAL ḫar-zi`
 > […]: "שִׁמְשִׁי אמר: 'את כסף אַשְׁתַּתָּה המלכה מחזיקה.'"
-- **פירוק:** `{D}UTU-ŠI-wa` – UTU-ŠI-wa (divine name) ("שמשי"); `IQ-BI` – IQBI "he said" (Akkadogram) ("אמר"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `{URU}aš-ta-ta-wa` – Aštata (name) ("אשתתה"); `MUNUS.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("המלכה"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מחזיקה").
+- **פירוק:** `{D}UTU-ŠI-wa` – {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `IQ-BI` – IQBI "he said" (Akkadogram) ("אמר"); `KÙ.BABBAR` – KÙ.BABBAR "silver" ("כסף"); `{URU}aš-ta-ta-wa` – Aštata (name) ("אשתתה"); `MUNUS.LUGAL` – MUNUS.LUGAL, ḫaššuššara- "queen" ("המלכה"); `ḫar-zi` – ḫar(k)- "hold", pres. 3sg ("מחזיקה").
 
 ### 7.16
 `{D}iš-ḫ]a-ra {URU}aš-ta-ta ki-iš-ša-an me-mi-iš-ke-et DINGIR-LUM a-pa-a-at-wa`
@@ -508,13 +508,13 @@
 ### 8.1
 `KUR {URU}az]-zi-ma i-ia-aḫ-ḫa-at nu {D}UTU-uš ša-ki-ia-aḫ-ta MUNUS.LUGAL-⸢ma?⸣`
 > [… אל ארץ] אַזִּי יצאתי לדרך, ואֵל הַשֶּׁמֶשׁ נתן אות; והמלכה
-- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{URU}az]-zi-ma` – Azzi (name) ("אזי"); `i-ia-aḫ-ḫa-at` – iya- (mid.), iyannai- "march, set out" ("יצאתי לדרך"); `{D}UTU-uš` – Sonne(ngottheit) (divine name) ("ואל השמש"); `ša-ki-ia-aḫ-ta` – šakiyaḫḫ- "give a sign", pret. 3sg ("נתן אות"); `MUNUS.LUGAL-⸢ma?⸣` – MUNUS.LUGAL, ḫaššuššara- "queen" ("והמלכה").
+- **פירוק:** `KUR` – KUR, utne "land" ("ארץ"); `{URU}az]-zi-ma` – Azzi (name) ("אזי"); `i-ia-aḫ-ḫa-at` – iya- (mid.), iyannai- "march, set out" ("יצאתי לדרך"); `{D}UTU-uš` – {D}UTU "Sun-deity" ("ואל השמש"); `ša-ki-ia-aḫ-ta` – šakiyaḫḫ- "give a sign", pret. 3sg ("נתן אות"); `MUNUS.LUGAL-⸢ma?⸣` – MUNUS.LUGAL, ḫaššuššara- "queen" ("והמלכה").
 - **הערת שוליים:** "אֵל הַשֶּׁמֶשׁ נתן אות": כך הלוח, בלי לומר מה נראה. חוקרים רבים הבינו שזה ליקוי חמה, וניסו לתארך לפיו את מלכות מוּרְשִׁילִי.
 
 ### 8.2
 `Ú-U]L me-mi-iš-ke-et e-ni-wa ku-it {D}UTU-uš ša-k[i-i]a-aḫ-ta`
 > […] לא הייתה אומרת: "האות ההוא, אשר אֵל הַשֶּׁמֶשׁ נתן, –
-- **פירוק:** `Ú-U]L` – UL "not" (Akkadogram, natta) ("לא"); `me-mi-iš-ke-et` – memiške-, iterative of mema- "say" ("אומרת"); `e-ni-wa` – uni- "that" ("ההוא"); `ku-it` – kui- "who, which"; kuit "because" ("אשר"); `{D}UTU-uš` – Sonne(ngottheit) (divine name) ("אל השמש"); `ša-k[i-i]a-aḫ-ta` – šakiyaḫḫ- "give a sign", pret. 3sg ("נתן").
+- **פירוק:** `Ú-U]L` – UL "not" (Akkadogram, natta) ("לא"); `me-mi-iš-ke-et` – memiške-, iterative of mema- "say" ("אומרת"); `e-ni-wa` – uni- "that" ("ההוא"); `ku-it` – kui- "who, which"; kuit "because" ("אשר"); `{D}UTU-uš` – {D}UTU "Sun-deity" ("אל השמש"); `ša-k[i-i]a-aḫ-ta` – šakiyaḫḫ- "give a sign", pret. 3sg ("נתן").
 
 ### 8.3
 `i-ši-i]a-aḫ-ta Ú-UL-wa ŠA LUGAL ÚŠ i-ši-ia-aḫ-ta nu-wa ma-a-an`
@@ -534,7 +534,7 @@
 ### 8.6
 `]x-an-zi {D}UTU-ŠI-ma-za I-NA KUR {URU}ḫa-ia-ša`
 > […]…" ואני, שִׁמְשִׁי, בארץ חַיָשָׁה
-- **פירוק:** `{D}UTU-ŠI-ma-za` – UTU-ŠI-ma-za (divine name) ("שמשי"); `KUR` – KUR, utne "land" ("בארץ"); `{URU}ḫa-ia-ša` – Ḫayaša (name) ("חישה").
+- **פירוק:** `{D}UTU-ŠI-ma-za` – {D}UTU-ŠI "my Sun", the king's title ("שמשי"); `KUR` – KUR, utne "land" ("בארץ"); `{URU}ḫa-ia-ša` – Ḫayaša (name) ("חישה").
 
 ### 8.7
 `]x tup-pí-az EGIR-an-da ḫa-at-ra-a-eš`
@@ -680,7 +680,7 @@
 ### 9.19
 `nu ne-pí-ša-aš {D}UTU-un IGI{ḪI.A}-it uš-ke-ez-zi`
 > את אֵל הַשֶּׁמֶשׁ של השמים היא רואה בעיניים,
-- **פירוק:** `ne-pí-ša-aš` – nepiš- "sky, heaven" ("השמים"); `{D}UTU-un` – Sonne(ngottheit) (divine name) ("אל השמש"); `IGI{ḪI.A}-it` – IGI, šakui- "eye", instr. ("בעיניים"); `uš-ke-ez-zi` – ušk- "see", iterative ("רואה").
+- **פירוק:** `ne-pí-ša-aš` – nepiš- "sky, heaven" ("השמים"); `{D}UTU-un` – {D}UTU "Sun-deity" ("אל השמש"); `IGI{ḪI.A}-it` – IGI, šakui- "eye", instr. ("בעיניים"); `uš-ke-ez-zi` – ušk- "see", iterative ("רואה").
 
 ### 9.20
 `TI-an-na-ša-za NINDA-an az-zi-ik-ke-ez-zi nu am-me-el`
@@ -919,8 +919,8 @@
 
 ### 11.15
 `[k]u-e-da-ni {GIŠ}BANŠUR I-NA {DUG}?x[`
-> אשר על השולחן, ב־[…]
-- **פירוק:** `[k]u-e-da-ni` – kui- "which", dat. ("אשר"); `{GIŠ}BANŠUR` – {GIŠ}BANŠUR "table" ("השולחן").
+> שולחן אשר עליו, ב־[…]
+- **פירוק:** `[k]u-e-da-ni` – kui- "which", dat. ("אשר עליו"); `{GIŠ}BANŠUR` – {GIŠ}BANŠUR "table" ("שולחן").
 
 ### 11.16
 `[ka]r-ap-u-en na-aš-šu x-ma-⸢an⸣-[`
