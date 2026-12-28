@@ -595,7 +595,7 @@ def bellows(key, a=None, b=None):
     for ln in part.split("\n"):
         if m := re.match(r"\s*(\d+)\.\s.*\|", ln):
             cur = m.group(1)
-        elif "|" not in ln:
+        elif not ln.strip():  # a stanza ends with an empty line; its full lines have no `|`
             cur = None
         if cur in want and cur not in no:
             print(ln)
@@ -671,6 +671,7 @@ class _All(dict):
         return True
 
 
+H.WHOLE_WORDS.add("לשאול")  # "to ask"; bare, it is a trap of 7.3
 load_gates()
 
 

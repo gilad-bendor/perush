@@ -219,7 +219,7 @@ Nominative *-r* after a consonant is dropped (Baldr `בַּלְדֶר` keeps it:
 | baugr; hringr | `צמיד־זהב`, `טבעת־זרוע`: `צמיד`; `טבעת` |
 | salr; hǫll; rann; hús; garðr | `אולם`; `ארמון`; `מעון`; `בית`; `חצר` (a draft) |
 
-### 4.3 The words of wisdom (Hávamál first; one Hebrew each)
+### 4.3 The words of wisdom (a draft; where `2-דברי-הרם/proposals-HV.md` differs, it binds)
 | Norse | Hebrew | Norse | Hebrew |
 |---|---|---|---|
 | snotr | `נבון` | ósnotr | `חסר־תבונה` |
@@ -279,6 +279,7 @@ Hymiskviða 22–24 is in the fifth-day dossier (`../מיתוסים-אוגרית
 |---|---|
 | `תרים` | "you will lift" |
 | `גרם` | "he caused" |
+| `לשאול` | "to Sheol": write `לִשְׁאוֹל` |
 
 ## 8. Formulas (folded Norse regex | Hebrew regex | where)
 | Id | Norse | Hebrew | Lines |
