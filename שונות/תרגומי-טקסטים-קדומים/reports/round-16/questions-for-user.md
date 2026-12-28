@@ -2,7 +2,13 @@
 
 Collected by the Round 16 orchestrator (guidelines §5.1c, step 5).
 
-## Waits for your approval
+## Settled by the user on 2026-12-28 ("Approve both")
+- **AK9 is approved**, EA 1–44 only.
+- **The branch `translation-round-16-run-3` may be deleted.** Tried at once: the git proxy refuses it (HTTP 403), so it is left for the user to do on GitHub's "Branches" page. Nothing is lost by it: its last state is identical to commit 7b5a3e1d on the round's branch.
+
+# As they were asked
+
+## The approval
 - **AK9, the Amarna letters of the great kings (EA 1–44; some 2,700 lines, one run):** the kings of Egypt, Babylon, Mittani, Assyria, Ḫatti and Alašiya write to each other as "brothers" about gold, daughters, gifts and offence. It is the first part of a large archive (13,232 lines); the rest would be asked about separately.
 
 ## A mistake of ours that only you can undo fully

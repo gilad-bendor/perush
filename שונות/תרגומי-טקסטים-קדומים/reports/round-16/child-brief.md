@@ -91,4 +91,4 @@ Briefs to copy from: `reports/round-15/run-*--translator-brief.md` (and `round-1
 - The syllabary is ambiguous: transliteration, then the Greek word behind it with its doubt, then the Hebrew. Logograms and quantities are translated as such. "Human sacrifice" (Tn 316, *po-re-na*) is a reading of the literature: line and heading say what the tablet says.
 
 ## Run 2 (AK9): the Amarna letters of the great kings (EA 1–44)
-Waits for the user's explicit approval. Not to be started.
+Approved by the user on 2026-12-28, this part only (EA 1–44). Its brief is written before its launch in range A.
