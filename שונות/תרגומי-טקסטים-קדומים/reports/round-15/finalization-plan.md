@@ -46,4 +46,9 @@ Corpus: `חוק-ומוות-ביוון/`; Hesiod and the hymns only where a split
 - A later pass: bare `לאחר` "to another" in some five lines of the other corpora.
 - §6.7: *tarrawanni-* `ישר`, an adjective, no title; the traps `קֶרֶב` ("battle"), `לַבָּא` ("to come").
 
-## Batch C2 – the Zhuangzi (`run-3.md`), and Batch E – the Edda (`run-7.md`): when they are done
+## Batch C2 – the Zhuangzi (`run-3.md`)
+Corpora: `חכמי-סין-העתיקה/`; `סין-של-תקופת-הברונזה/` and `שירי-הדרום-של-סין/` where a split reaches them.
+- Reader, prose first: introductions, headings, the 20 new or changed footnotes (against the commentaries), key findings; then the last reader's 52 lines, the coordinator's after him, and the coordinator's after each reviewer (lists in the report), beside the Chinese. The ones that change the sense first: ZZ5 56, 62, 239.
+- Splits: 功 `הישג` in the Zhouyi too, if its lines bear it (`מפעל` is heard "factory"); 德 and 天 as they are. The rest as proposed.
+
+## Batch E – the Edda (`run-7.md`): when it is done
