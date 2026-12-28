@@ -342,11 +342,11 @@ ONEWAY = [("是非", "是非", r"זה.*לא זה"),   # the Chinese word demands
 LIJI_WORDS = {"天下", "仁", "義", "禮", "心", "死", "聖", "忘", "夢", "真"}   # the only key words of the Zhuangzi that bind the Tan gong too: there 名, 用, 明, 命, 道 ... are everyday words
 NEVER = [r for r in chu.NEVER if "ארבעת" not in r[0]] + [
     (P + r"(?:הבל|הבלים|הבלי)" + E, "Ecclesiastes' word"), (r"רעות רוח|רעיון רוח|תחת השמש|יתרון", "Ecclesiastes' words"),
-    (W + r"ו?[בהלמ]?ה?(?:זן|זרימה|אנרגיות?|הרמוניה|הרמוני|מודעות|ספונטני|ספונטניות|(?<!גונג )טאו|דאו|מדיטציה|הארה|איזון|אגו|קוסמוס|יקום|טבעיות)" + E, "the modern lexicon of \"Taoism\""),
+    (W + r"ו?[בהלמ]?ה?(?:זן|זרימה|אנרגיות?|הרמוניה|הרמוני|מודעות|ספונטני|ספונטניות|(?<!גונג )טאו|(?<!האדון )(?<!ג׳י )דאו|מדיטציה|הארה|איזון|אגו|קוסמוס|יקום|טבעיות)" + E, "the modern lexicon of \"Taoism\""),
     (W + r"ו?[בלמ]?ה(?:אני|עצמי|טבע)" + E, "never: 我 is `אני`, `אותי`; 天 is `השמים`"), (r"איש רוח(?![א-ת])|איש הרוח(?![א-ת])|אנשי הרוח", "'an intellectual' / Hosea 9:7"),
     (P + r"(?:תוהו|תהו|כאוס)" + E, "never: 渾沌 is a name"), (P + r"(?:תכלית)" + E, "Job's word"),
 ]
-GATED = [(P + r"(?:נחש|נחשים|נחשי)" + E, "蛇", "נחש only for 蛇"), (P + r"(?:קורבן|קרבן|זבח)" + E, "祭|祀|尸祝|牲|虞|禘|郊|禱", "only for a sacrifice word"), (P + r"סגולה" + E, "(?!)", "never: 德 is `מעלה`")]
+GATED = [(P + r"(?:נחש|נחשים|נחשי)" + E, "蛇", "נחש only for 蛇"), (P + r"(?:קורבן|קרבן|זבח)" + E, "祭|祀|尸祝|牲|虞|禘|禱|繹|襚", "only for a sacrifice word"), (P + r"סגולה" + E, "(?!)", "never: 德 is `מעלה`")]
 TRAPS = [t for t in chu.TRAPS if "לאן" not in t[0] and "misheard" not in (t[1] or "") and "one-syllable" not in (t[1] or "")] + [
     (r"(?<![א-ת֑-ׇ])(?:יו|יי|הו|יאו|שון|לו־|לינג|וו|וויי|יהה|יה)(?![א-ת֑-ׇ])", "a one-syllable name: vocalize"),
     (r"שלוש בבוקר|(?<![א-ת])קו השמים|(?<![א-ת])קו הרקיע", "'3 a.m.' / 'the skyline'"),
