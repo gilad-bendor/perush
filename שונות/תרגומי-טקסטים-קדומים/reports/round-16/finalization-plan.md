@@ -14,4 +14,9 @@ Corpora: `כתבי-המלכים-החתיים/`; `תפילות-חתיות/`, `ח�
 - **The פירוק of the four texts was made by script and errs at homographs:** check it by script for one form with two glosses, and read a sample of 60 entries; mend what is wrong.
 - Splits, the lead's leanings: *išḫanattalla-* one word, reading HP 2:33 again; *piddai-* `ברח`, but `נס` may stay where another verb of the line needs `ברח`; Kaššiya one form (whether it is TY 27.2's land only if a source on disk says so, else leave both and say it); NA.GAD `נוקד`; *luli-*, *išiyaḫḫ-*, *annala-*, *nanna-* by sense; AN.ZA.GÀR kept.
 
-## After runs 5, 6, 1: batches C (Chinese), S (Phoenician and Aramaic), M (Linear B)
+## Batch C – Chinese (`run-5.md`)
+Corpora: `חכמי-סין-העתיקה/`; `סין-של-תקופת-הברונזה/`, `שירי-הדרום-של-סין/` only where a split reaches them.
+- Reader, prose first: introductions, headings, the last reader's 30 footnotes one by one against the commentaries on disk, key findings. Then his 82 lines beside the Chinese, and the coordinator's nine (DJ2 79.6; TG1 18.20, 50.4, 50.5, 107.5; TG2 19.9, 31.8, 31.9, 52.8). Then a sample of 100 of the reviewers' 622 changed lines, beside the Chinese.
+- Splits, the lead's leanings: 臣 `משרת` for a minister, `עבד` set against a ruler as such (see whether the Zhuangzi's lines bear it); 樂 by sense: `עליזות` may stay the Zhuangzi's, if its lines argue with the word; 昔者, 尺 kept; 翣 `מניפות`; 福: `אושר` is heard as `עושר`: argue one ruling (`ברכה` belongs to the reserved words: look before you choose; vocalizing `אֹשֶׁר` does not help the ear, so keeping it is allowed).
+
+## After runs 6 and 1: batches S (Phoenician and Aramaic), M (Linear B)

@@ -9,7 +9,7 @@ Started by the Round 15 session. Plan: `translation-program.md`, "Round 16". The
 | 2 (AK9) | the Amarna letters of the great kings | – | – | – | **waits for the user's approval** |
 | 3 (OP1) | the Old Persian royal inscriptions | `session_01UnH1L4kPmssG4dBaJugGJC` | `translation-round-16-run-3` | 2026-12-28 01:35 UTC | **done** 2026-12-28 02:58 UTC (20 texts, 798 units, the new corpus `כתבי-המלכים-הפרסיים/`; every unit read blind, 142 changed, then a last reader of the Hebrew, 65; report `run-3.md`, commit 7b5a3e1d) |
 | 4 (HI8) | the Hittite kings speak (II) | `session_01UnH1L1ruMAd2uXqWUfC5Gi` | `translation-round-16-run-4` | 2026-12-28 01:35 UTC | **done** 2026-12-28 03:25 UTC (914 entries, `כתבי-המלכים-החתיים/` 5–7: the Ten-Year Annals, the case against the queen, the ritual for the speech, the Deeds in five connected passages; every entry read blind, 248 changed, then a last reader of the Hebrew, 54, and a second reader of the changed lines, 10; report `run-4.md`, commit 64939e12); archived |
-| 5 (ZH9) | the Daodejing, the Tan gong | `session_01UnH1L4QbQ559wXTySA4img` | `translation-round-16-run-5` | 2026-12-28 01:35 UTC | running |
+| 5 (ZH9) | the Daodejing, the Tan gong | `session_01UnH1L4QbQ559wXTySA4img` | `translation-round-16-run-5` | 2026-12-28 01:35 UTC | **done** 2026-12-28 03:38 UTC (2,903 lines, `חכמי-סין-העתיקה/` 2–3; every line read blind, 622 changed, then a last reader of the Hebrew, 82; report `run-5.md`, commit 86005344); archived |
 | 6 (LE3) | words in stone II | `session_01UnH1L2ktE2faH9ctVGuCkw` | `translation-round-16-run-6` | 2026-12-28 02:59 UTC | running |
 
 **The schedule:** guidelines §5.1 in full. Range A: one agent over the whole tree, this session included. Range B: up to three.
@@ -28,3 +28,4 @@ Started by the Round 15 session. Plan: `translation-program.md`, "Round 16". The
 - 2026-12-28 02:59 UTC: its slot goes to run 6. Next free slot: run 1, then batch P.
 - 2026-12-28 03:26 UTC: run 4 done; no question for the user. Checked here: the Hittite checks and `persian` (which failed on its machine for want of the TITUS text) 0 problems, quotes 0. 03:27: its slot goes to run 1. Every approved run is out. The next free slots: batches P and H (`finalization-plan.md`).
 - 2026-12-28 03:33 UTC: run 1 settled its base: DAMOS refused after four named items (403) and is left alone (three tablets from it); the rest from LiBER (CNR Rome; all rights reserved, limited scholarly re-use), by name, local only, the Hebrew with a pointer. A scrape of DAMOS on GitHub is not used.
+- 2026-12-28 03:38 UTC: run 5 done; no question for the user. Checked here: the Chinese checks 0 problems, quotes 0. 03:40: its slot goes to the finalization batches, one after another: H, then C, then P.
