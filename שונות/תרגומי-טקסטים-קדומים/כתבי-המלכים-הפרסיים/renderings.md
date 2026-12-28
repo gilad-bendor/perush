@@ -106,7 +106,7 @@ These kings are the Bible's own (Ezra, Esther, Daniel, Isaiah 44–45). The shar
 | Sikayauvatiš | `סִיכַּיַאוּוַתִי` |  |  |
 | Nisāya | `נִיסָאיָה` |  |  |
 | Zāzāna | `זָאזָאנָה` |  |  |
-| Tigrā | `חִדֶּקֶל` |  | [cognate] |
+| Tigrā- | `חִדֶּקֶל` | ★ | [cognate] |
 | Ufrātu- | `פְּרָת` |  | [cognate] |
 | Vāyaspāra | `וָאיַסְפָּארָה` |  |  |
 | Utāna | `אוּתָאנָה` |  | Otanes |
@@ -253,9 +253,9 @@ These kings are the Bible's own (Ezra, Esther, Daniel, Isaiah 44–45). The shar
 | F9 | `manā? bandaka ` | `עבדי` | |
 | F10 | `avamsam mathistam akunavam` | `אותו עשיתי לגדול שבהם` | |
 | F11 | `hya mana naiy gaub` | `אינו קורא לעצמו שלי` | |
-| F12 | `ajan vasiy` | `היכה .*עד מאוד` | |
-| F13 | `ajanam vasiy` | `היכיתי .*עד מאוד` | |
-| F14 | `uzmayapatiy` | `על עמוד ההוקעה` | |
+| F12 | `ajan vasiy` | `היכה [\s\S]*עד מאוד` | |
+| F13 | `ajanam vasiy` | `היכיתי [\s\S]*עד מאוד` | |
+| F14 | `uzmayapatiy` | `על עמודי? ההוקעה` | |
 | F15 | `fratama (?:martiya )?anusiya ahanta` | `ראשי מלוויו` | |
 | F16 | `hauv udapatata` | `הוא התקומם` | |
 | F17 | `avatha adurujiya` | `כך שיקר` | |

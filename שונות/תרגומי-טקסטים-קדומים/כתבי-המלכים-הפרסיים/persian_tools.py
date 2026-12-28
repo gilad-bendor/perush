@@ -178,15 +178,23 @@ def load_gates():
     H.TRAPS[:] = [(H.RW + "(?:" + bt(c[0]) + ")" + H.RE_, bt(c[1]), c[2]) for c in t]
 
 
-ALT = {"יון": ["יוון", "יווני", "יוונים"], "הדו": ["הודו", "הודי"], "סכה": ["סכים", "סכי"], "מאכה": ["מאכים", "מאכי"], "סוגודה": ["סוגודי"],
+ALT = {"אחמני": ["אחמנים"], "יון": ["יוון", "יווני", "יוונים"], "הדו": ["הודו", "הודי"], "בבל": ["בבלי", "בבלים"], "סכה": ["סכים", "סכי"], "מאכה": ["מאכים", "מאכי"], "סוגודה": ["סוגודי"],
        "כוש": ["כושי"], "פוט": ["פוטים"], "ספרדה": ["ספרדי", "ספרדים"], "ארמניה": ["ארמני"], "הריוה": ["הריוי"], "זרנכה": ["זרנכי"], "פרתוה": ["פרתוי", "פרתווי", "פרתווים"],
-       "מרגו": ["מרגוי", "מרגווי", "מרגווים"], "עילם": ["עילמי"], "קארים": ["קארי"], "אסגרתה": ["אסגרתי"], "סכודרה": ["סכודרים"], "מצרים": ["מצרי", "מצריים"], "לבנון": []}
+       "מרגו": ["מרגוי", "מרגווי", "מרגווים"], "עילם": ["עילמי", "עילמים"], "קארים": ["קארי"], "אסגרתה": ["אסגרתי"], "סכודרה": ["סכודרים"], "מצרים": ["מצרי", "מצריים"], "לבנון": []}
 _has = H._heb_has
 
 
 def heb_has(plain, h):
     p = H.strip_marks(h)
-    return _has(plain, h) or any(_has(plain, a) for a in ALT.get(p, []))
+    one, q = plain.replace("וו", "ו"), p.replace("וו", "ו")
+    return _has(plain, h) or _has(one, q) or any(_has(plain, a) for a in ALT.get(p, []))
+
+
+_find = H._find_word
+
+
+def find_word(heb, hp):
+    return _find(heb, hp) or next((w for a in [hp.replace("וו", "ו")] + ALT.get(hp, []) for w in heb.split() if a in H.strip_marks(w).replace("וו", "ו") or a in H.strip_marks(w)), "")
 
 
 HEB = [("adv", "תואר הפועל"), ("nom", "נושא"), ("acc", "מושא"), ("gen/dat", "קניין/ל־"), ("gen", "קניין"), ("abl", "מן"), ("loc", "ב־"), ("ins", "באמצעות"), ("voc", "פנייה"),
@@ -261,6 +269,10 @@ def brief(key, a=None, b=None, blind=False):
             print("  → " + allh[key][r["label"]])
 
 
+def pkey(r):
+    return flat(r['text']), tuple(w['lost'] for w in r['words'])
+
+
 def compile_draft(key, path):
     ap = H.annotated_path(key)
     os.makedirs(os.path.dirname(ap), exist_ok=True)
@@ -284,10 +296,12 @@ def compile_draft(key, path):
         hb, *_ = H.read_annotated(k)
         for r in rows(k):
             if hb.get(r["label"]):
-                pool.setdefault(r["src"], hb[r["label"]])
+                pool.setdefault(pkey(r), hb[r["label"]])
     for x in order:
         if x in labs and ent[x] and ent[x][0].startswith("> "):
-            pool[H.row(key, x)["src"]] = ent[x][0][2:]
+            pool[pkey(H.row(key, x))] = ent[x][0][2:]
+    for x in ent:  # Media is always vocalized; `מָדִי` "a Mede" is written so in the draft
+        ent[x] = [re.sub(rf"(?<![{H.NIQ}א-ת])([ובלמהכש]?)מדי(?![{H.NIQ}א-ת])", r"\1מָדַי", y) if y.startswith("> ") else y for y in ent[x]]
     if bad or not order:
         sys.exit("\n".join(bad) or "empty draft")
     secs = [x.split(".")[0] for x in order]
@@ -298,10 +312,10 @@ def compile_draft(key, path):
         lab, sec = r["label"], r["label"].split(".")[0]
         e = ent.get(lab)
         if not e:
-            if r["src"] not in pool:
+            if pkey(r) not in pool:
                 bad.append(f"{lab}: not in the draft, and no identical unit: {r['src']}")
                 continue
-            e = ["> " + re.sub(r"\[\^[^\]]*\]", "", pool[r["src"]])]
+            e = ["> " + re.sub(r"\[\^[^\]]*\]", "", pool[pkey(r)])]
             copied.append(lab)
         if sec in heads:
             out += ["", f"## {heads.pop(sec)}"]
@@ -396,7 +410,7 @@ def selftest():
 
 
 H.HERE, H.UNITS, H.HYMN_KEYS = HERE, {k: (t[0], t[1], None, None) for k, t in TEXTS.items()}, ()
-H.fl, H.flat, H.rows, H.license_text, H._heb_has = fold, flat, rows, license_text, heb_has
+H.fl, H.flat, H.rows, H.license_text, H._heb_has, H._find_word = fold, flat, rows, license_text, heb_has, find_word
 H.caps_of = lambda r: {fold(w["lemma"]): True for w in r["words"] if is_name(w)}
 H.names, H.formulas, H.check_line = names, formulas, check_line
 H.REQUIRED[:] = []
