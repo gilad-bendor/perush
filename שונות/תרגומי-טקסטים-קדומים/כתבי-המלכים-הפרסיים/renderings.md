@@ -172,6 +172,7 @@ These kings are the Bible's own (Ezra, Esther, Daniel, Isaiah 44–45). The shar
 | Old Persian | Hebrew | Why, and what it is not |
 |---|---|---|
 | *arta* / *artāvan* | `הסדר` / `נאמן הסדר` | Av. *aṣ̌a*, *aṣ̌auuan* bind. Never `צדק`, `צדיק` |
+| *ariya* | `אַרְיָאִי` ★ | "Iranian", as these peoples call themselves; transcribed, because Hebrew `ארי` is a lion |
 | *drauga*, *duruj-*, *draujana* | `השקר`, `שיקר`, `איש שקר` | Av. *druj* `שקר` binds. The Lie does things: with the article |
 | *daiva* | `דַּיְוָה`, pl. `דַּיְוִים` ★ | **a split from Av. *daēuua* `אֵלִים`:** in Persian *baga* is the word for god, of Ahuramazda and of "the other gods that are", so *daiva* must be heard as another word. Never "demon" |
 | *baga* | `אֵל`, `אֵלִים` ★ |  |
@@ -210,7 +211,8 @@ These kings are the Bible's own (Ezra, Esther, Daniel, Isaiah 44–45). The shar
 |---|---|---|
 | `ברא\|בורא\|נברא\|בריאה\|יצר\|יוצר\|יצירה\|כונן\|יסד` | NEVER | *dā-* = `שָׂם` |
 | `אלוהים\|אלהים\|אלוהי` | NEVER | *baga* = `אֵל` |
-| `משיח\|משיחו\|בחר\|בחיר\|נבחר` | NEVER | Isa 45:1; *var-* = `רצה` |
+| `משיח\|משיחו\|בחיר\|נבחר` | NEVER | Isa 45:1 |
+| `בחר` | `avarnavata` | *var-* "to choose": only DSf 3.6, where the text says it |
 | `צדיק\|צדיקים\|צדק\|צדקה` | NEVER | *arta* = `הסדר` |
 | `ברית\|תורה\|מצווה\|מצוות\|חוק\|נביא\|קדוש\|קודש\|מקדש\|חסד\|חסדי` | NEVER | |
 | `תועבה\|אליל\|אלילים\|שדים\|שד\|במות` | NEVER | the daivas: `דַּיְוִים` |
@@ -262,7 +264,7 @@ These kings are the Bible's own (Ezra, Esther, Daniel, Isaiah 44–45). The shar
 | F18 | `avatha athanha` | `כך אמר` | |
 | F19 | `baga vazraka auramazda` | `אל גדול אהורמזדה` | |
 | F20 | `yatha mam kama` | `כרצוני` | |
-| F21 | `mam auramazda patuv` | `אותי ישמור אהורמזדה` | |
+| F21 | `mam auramazda patuv` | `אותי ישמו?ר אהורמזדה` | |
 
 ## 10. Self-test
 | Label | Expect | Hebrew |
