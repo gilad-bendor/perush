@@ -106,3 +106,6 @@ titus.uni-frankfurt.de
 suttacentral.net
 # Added 2026-12-25 (Round 14 run 1, papyrus Ebers): Science in Ancient Egypt, the Saxon Academy's edition (CC BY-SA 4.0).
 sae.saw-leipzig.de
+# Added 2026-12-28 (Round 15 run 3, the Zhuangzi): Eno 2019 (Indiana University) and Mair 1994 (Sino-Platonic Papers).
+scholarworks.iu.edu
+sino-platonic.org
