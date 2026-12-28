@@ -171,12 +171,18 @@ CHS--Homeric-Hymns--Nagy/*
 Allen-Sikes-1904--Homeric-Hymns/*
 !Allen-Sikes-1904--Homeric-Hymns/README.md
 
+# Greek sacred law and the afterlife (Round 15 run 4): Tzifopoulos is CC BY, IGCyr CC BY-NC, committed; the Gortyn scans are public domain, but large
+Tzifopoulos-2010--Paradise-Earned/*.epub
+Gortyn--public-domain-editions/*.pdf
+Gortyn--public-domain-editions/*--ocr.txt
 # eDiAna, Hieroglyphic Luwian (Round 15 run 1): the licence names no CC variant
 eDiAna/*
 !eDiAna/README.md
-
 # The Zhuangzi (Round 15 run 3)
 Eno-2019--Zhuangzi-Inner-Chapters/*
 !Eno-2019--Zhuangzi-Inner-Chapters/README.md
 Mair-1994--Zhuangzi-notes/*
 !Mair-1994--Zhuangzi-notes/README.md
+
+# Tianwen, modern readings (finalization of Round 15, batch C): three pages without an open licence
+Tianwen--modern-readings/*.html

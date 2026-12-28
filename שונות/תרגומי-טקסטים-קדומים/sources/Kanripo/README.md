@@ -12,6 +12,7 @@
 | `KR4a0001--Chuci/` | 楚辭, the TLS text: 001 Li Sao, 002 Nine Songs, 003 Tianwen, 009 Summons of the Soul, 010 Great Summons | master | **BASE** of `שירי-הדרום-של-סין/` |
 | `KR4a0002--Wang-Yi/` | 楚辭補注: Wang Yi's commentary (2nd c.) and Hong Xingzu's supplement (12th c.), Sibu congkan print; same numbers | SBCK | variants; rank 4 |
 | `KR4a0004--Zhu-Xi/` | 楚辭集注, Zhu Xi (12th c.); 001–003, and 007 the two Summons | master (WYG text) | variants; rank 4 |
+| `KR4a0007--Jiang-Ji/` | 山帶閣註楚辭, Jiang Ji (1727): 002 the Li Sao, 004 the Tianwen (the file numbers are one ahead of the book's own 卷) | master | rank 4; retrieved 2026-12-27 |
 | `KR5c0051--Zhuangzi/` | 莊子, with Guo Xiang's notes in parentheses, Sibu congkan print | SBCK | saved on 2026-12-26 as the base of the waiting run ZH8 (the seven Inner Chapters); not yet used |
 - `zhouyi-base.tsv` (label, text, variants): made by `zhou_tools.py convert`. **Traps in the TLS text:** the hexagram glyph in the headers of 18, 29 and 39 is wrong; hexagram 31 has a piece of the *Xiang* wing (君子以虛受人) after its statement; `&KRnnnn;` stands for a graph that Unicode lacked.
 - **Traps in the Chuci:** the TLS text cuts eleven lines wrongly and prints one half-line of the Nine Songs twice (`MEND` in `chu_tools.py`); the file of Wang Yi has gaps in the Tianwen (at our lines 111, 159–164, 205–210, 298–303).

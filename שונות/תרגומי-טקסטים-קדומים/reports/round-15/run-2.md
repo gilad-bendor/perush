@@ -65,7 +65,7 @@ None.
 
 ## Problems and skipped items
 - **The coordinator drafted all five texts itself**; no separate translator. The blind reviewers are the independent control.
-- **Readings from memory:** TW 55, 125 and 217–240 (mostly the names of the Shang ancestors) follow modern readings that I recalled and could not read on disk. The notes and a footnote call them modern readings. They should be held against a modern commentary, or go back to Wang Yi.
+- **Readings from memory:** TW 55, 125 and 217–240 (mostly the names of the Shang ancestors) follow modern readings that I recalled and could not read on disk. The notes and a footnote call them modern readings. They should be held against a modern commentary, or go back to Wang Yi. **(Done at the finalization, 2026-12-28: every one has a source on disk now, `harmonization-batch-C.md`; TW 125 only an unsigned page.)**
 - R1 did not keep the three passes apart: the numbers per pass are its own division afterwards. R3 found most slips of all three kinds in its first reading.
 - **Gaps in the file of Wang Yi and Hong** at TW 111, 159–164, 205–210, 298–303: there the notes lean on Zhu Xi.
 - The Great Summons has no zh.wikisource control (429 at every try). KR4a0005, a 12th-century book on the plants of the Li Sao, was not used. An upload of Hawkes 1959 (©) was not opened.

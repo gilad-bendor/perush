@@ -8,7 +8,7 @@
 `EGO-wa/i-mi {I}ka-tú-wa/i-sa ¦(IUSTITIA)tara/i-wa/i-ni-sa ¦kar-ka-mi-si-za-sa(URBS) RE[GIO.DOMINUS {I}su-hi-si REGIO.DOMINUS]-˹ia-i-sa˺ [¦(INF]ANS)ni-mu-wa/i-za-sa {I}á-sa-tú-wa/i-la/i-ma-za-si-i ¦REGIO-ní-DOMINUS-ia-i-sa ¦INFANS.NEPOS-sa`
 > אני קַתּוּוָה הישר, אדון הארץ של כַּרְכְּמִישׁ, בן [סוּחִי], אדון הארץ, נכד אַסְתוּוַלַמַנְזָה, אדון הארץ.
 - **פירוק:** `EGO-wa/i-mi` – ammu + wa + mu, נושא ("אני"); `{I}ka-tú-wa/i-sa` – Kattuwa-, נושא יחיד ("קתווה"); `¦(IUSTITIA)tara/i-wa/i-ni-sa` – tarrawann(i)-, נושא יחיד ("הישר"); `¦kar-ka-mi-si-za-sa(URBS)` – Karkamisizza-, נושא יחיד ("כרכמיש"); `RE[GIO.DOMINUS` – wattani(ya)- + niya-, נושא יחיד ("אדון הארץ"); `{I}su-hi-si` – Suhhi(ya)-, קניין יחיד ("סוחי"); `REGIO.DOMINUS]-˹ia-i-sa˺` – wattani(ya)- + niyai(ya)- "של אדון הארץ", נושא יחיד ("אדון הארץ"); `[¦(INF]ANS)ni-mu-wa/i-za-sa` – nimuwizza-, נושא יחיד ("בן"); `{I}á-sa-tú-wa/i-la/i-ma-za-si-i` – Astuwalamanza-, קניין ("אסתוולמנזה"); `¦REGIO-ní-DOMINUS-ia-i-sa` – wattani(ya)- + niyai(ya)- "של אדון הארץ", נושא יחיד ("אדון הארץ"); `¦INFANS.NEPOS-sa` – hams(i)-, נושא יחיד ("נכד").
-- **הערת שוליים:** "הישר": המלה tarrawanni- באה בכתובות האלה גם בין תוארי השליט, ויש הרואים בה תואר של שלטון.
+- **הערת שוליים:** "הישר": tarrawanni-, "ישר, נאמן" לפי המילון של eDiAna. המלה באה בכתובות האלה בין תוארי השליט, ולכן פורשה בעבר "שליט"; המילון דוחה את הפירוש הזה.
 
 ### 2
 `(a) wa/i-m[u-x] DE[US (b) “MA]NUS”-tara/i-ti ¦PUGN[US`
@@ -54,7 +54,7 @@
 `(DEUS)BONUS-pa-wa/i-mu (DEUS.“[VITIS]”)t[i-PR]AE-i[a-ha`
 > ואת קוּמַרְמָה ואת תִּיפַּרִיָּה (הביאו) לי.
 - **פירוק:** `(DEUS)BONUS-pa-wa/i-mu` – Kumarma- + ba + wa + mu "ולי את קומרמה", מושא יחיד, ל/ב ("ולי קומרמה"); `(DEUS.“[VITIS]”)t[i-PR]AE-i[a-ha` – TiPariya- + ha, מושא יחיד ("ותיפריה").
-- **הערות:** הפועל חסר, והושלם לפי הכתובת A2+3, §§ 7–8. קומרמה כתוב בסימן "טוב" ותיפריה בסימן הגפן; לפי הספרות הם אלי הדגן והיין; בכתובת תומך בזה רק סימן הגפן.
+- **הערות:** הפועל חסר, והושלם לפי הכתובת A2+3, §§ 7–8. קומרמה כתוב בסימן "טוב" ותיפריה בסימן הגפן; לפי ויקיפדיה (Luwian religion) הם אלה של דגן ואל היין; בכתובת תומך בזה רק סימן הגפן.
 
 ## בתי האל, השערים והעליות (10–20)
 
