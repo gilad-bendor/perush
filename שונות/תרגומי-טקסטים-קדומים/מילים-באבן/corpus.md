@@ -43,7 +43,7 @@ only for another name of the same thing) applied to every annotated file (7 tags
 ## Reading order
 1. Mesha (the Torah's Transjordan from the other side; *ḥerem*). 2. The blessings (Num 6:24–26; Deut 33:2; 16:21).
 3. The reaper's plea and the calendar (Ex 22:25–26; Ex 23:16). 4. The Punic tariff (Lev 1–7).
-5. The graves of Sidon (project 6) and Aḥiram (5): one curse, three kings. 6. Kilamuwa, then Hadad, Panamuwa and Bar-Rakib (7): four generations of one house. 7. Zakkur (8): a siege and an answer. 8. The priests (9).
+5. The graves of Sidon (project 6) and Aḥiram (5): one curse, three kings. 6. Kilamuwa, then Hadad, Panamuwa and Bar-Rakib (7): a hundred years of one small kingdom. 7. Zakkur (8): a siege and an answer. 8. The priests (9).
 
 ## Key findings (for the commentary)
 - **Mesha and the Torah's Transjordan:** Gad "dwelt in the land of Ataroth from of old" (10; Num 32:34), Nebo, Baal-meon,
@@ -74,13 +74,13 @@ only for another name of the same thing) applied to every annotated file (7 tags
   one of them.
 
 ### Projects 5–9
-- **The curse shows what each man had to lose.** Aḥiram's son threatens a king with his staff, his throne and his peace, and says nothing of the body. Tabnit takes seed under the sun and a bed with the *rpʾm*. Eshmunazar, who died young and childless as far as he tells, adds root and fruit, and lets the gods hand the offender to a mightier king.
-  Kilamuwa breaks the concord of his two peoples, and the gods the offender's head. The priests of Nerab take name, place and seed, and Sin-zer-ibni alone adds a blessing: who guards mine, may his be guarded.
-- **The grave speaks to a finder, "whoever you are"** (TB 3, NA 5), and its defence is poverty: "no silver with me" (TB 4), "they laid nothing in it" (ES 5, a guess), "no vessel of silver or bronze" (NB 6–7).
-- **The dead sleep and may be disturbed** (*rgz*, TB 4 = 1 Sam 28:15 [cognate]); they lie with the *rpʾm* (Isa 14:9 [cognate]); or they eat: Panamuwa asks that his son say "may the soul of Panamuwa eat with you" to Hadad (HD 17, 21; against Deut 26:14 [divergence]).
+- **The curse shows what each man had to lose.** Aḥiram's son threatens a king with his staff, his throne and his peace, and says nothing of the body. Tabnit takes seed under the sun and a bed with the *rpʾm*. Eshmunazar, who says that he was taken before his time, adds root and fruit, and asks the gods to hand the offender to a mighty king.
+  Kilamuwa asks that his two groups of people stop honouring each other, and that the gods destroy the offender's head. Of the priests of Nerab, Sin-zer-ibni takes name, place and seed, Si-gabbari a good death and posterity; and Sin-zer-ibni alone adds a blessing: who guards mine, may his be guarded.
+- **The grave speaks to a finder, "whoever you are"** (TB 3, NA 5, NB 8; probably ES 4), and its defence is poverty: "no silver with me" (TB 4), "they laid nothing in it" (ES 5, a guess), "no vessel of silver or bronze" (NB 6–7).
+- **The dead lie in their place and may be disturbed** (*rgz*, TB 4 = 1 Sam 28:15 [cognate]); they lie with the *rpʾm* (Isa 14:9 [cognate]); or they eat: Panamuwa asks that his son say "may the soul of Panamuwa eat with you" to Hadad (HD 17, 21; against Deut 26:14 [divergence]).
 - **Zakkur's answer in a siege** (ZK A11–A14): hands lifted, "and he answered me", by seers (*ḥzyn*, Amos 7:12 [cognate]), "do not fear, for I …, and I will stand with you, and I will deliver you": the order of Jer 42:11 and Isa 7:4 [equivalent], from another god to another king. The enemy is the Bible's own: Ben-Hadad son of Hazael (2 Kgs 13:3).
-- **"By my father's *ṣdq* and my own"** (PN 19, BR 4) is the claim that Deut 9:5 denies in the same word [divergence].
-- **Shared idioms, word for word:** root below and fruit above (ES 11–12; Isa 37:31, a promise there, a curse here); *ṣēʾt* and west (PN 13; Ps 75:7); wheat, *śrh* and barley (PN 6, 9; Isa 28:25, where *śôrāh* is a hapax); a winter house and a summer house (BR 18–19; Amos 3:15); a good name and the day of death (NB 3–4; Qoh 7:1); to hold the hem (PN 11; Zech 8:23).
+- **"By my father's *ṣdq* and my own"** (PN 19, BR 4) is the claim that Deut 9:5 denies with the same root [divergence].
+- **Shared idioms, word for word:** root below and fruit above (ES 11–12; Isa 37:31, a promise there, a curse here); the sun's going out (*mwqʾ*, `מוֹצָא`) and the west (PN 13; Ps 75:7); wheat, *śrh* and barley (PN 6, 9; Isa 28:25, where *śôrāh* is a hapax); a winter house and a summer house (BR 18–19; Amos 3:15); a good name and the day of death (NB 3–4; Qoh 7:1); to hold the hem (PN 11; Zech 8:23).
 - **Seventy of one house killed** (PN 3) stands beside Judg 9:5 and 2 Kgs 10:1 [equivalent].
 
 ## For the ancient mind

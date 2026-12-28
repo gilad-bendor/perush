@@ -98,8 +98,8 @@ Unit: the line of the stone. A word cut by the end of a line stands whole on the
 | bʿl ṣmd; bʿl ḥmn | בַּעַל־צֶמֶד; בַּעַל־חַמּוֹן | |
 | zkr; ḥmt; lʿš; ḥzrk; ʾlwr; brhdd; ḥzʾl | זַכּוּר ★; חֲמָת ★; לֻעָשׁ; חַזְרָךְ; אִלּוּוֵר; בַּר־הֲדַד; חֲזָאֵל | [cognates: Zech 9:1 `חַדְרָךְ`; `בֶּן הֲדַד`] |
 | tgltplysr, tgltplsr; ʾšwr; dmšq | תִּגְלַת פִּלְאֶסֶר; אַשּׁוּר ★; דַּמֶּשֶׂק | biblical forms |
-| ššnzrbn; šʾgbr; nrb; šhr; nkl; nšk | סִין־זֵר־אִבְּנִי; סִיא־גַּבָּרִי; נֵרַב; שַׂהַר; נִכַּל ★; נוּסְכּוּ ★ | |
-| ṣlm (the god); ṣlm zy hgm, zy mḥrm; šnglʾ; ʾšyrʾ; ṣlmšzb; pṭsry | צַלְם ★; צַלְם אֲשֶׁר לְהַגָּם, אֲשֶׁר לְמַחְרָם; שִׁנְגָּלָא; אֲשִׁירָא; צַלְמְשֵׁזִב; פֶּטוֹסִירִי | the god is never `צֶלֶם`; `אשרה` never |
+| ššnzrbn; šʾgbr; nrb; šhr; nkl; nšk | סִין־זֵר־אִבְּנִי; סִיא־גַּבָּרִי; נֵרַב; שַׂהַר ★; נִכַּל ★; נוּסְכּוּ ★ | |
+| ṣlm (the god); ṣlm zy hgm, zy mḥrm; šnglʾ; ʾšyrʾ; ṣlmšzb; pṭsry | צַלְם ★; צַלְם אֲשֶׁר לְהַגָּם ★, אֲשֶׁר לְמַחְרָם ★; שִׁנְגָּלָא ★; אֲשִׁירָא; צַלְמְשֵׁזִב; פֶּטוֹסִירִי | the god is never `צֶלֶם`; `אשרה` never |
 
 ### 7.2 Words
 | On the stone | Hebrew | Note |
@@ -108,7 +108,7 @@ Unit: the line of the stone. A word cut by the end of a line stands whole on the
 | mškb | מִשְׁכָּב | [cognate, Isa 57:2] |
 | rpʾm; nbš; ṣlm; ḥzyn; ʿddn | רְפָאִים; נֶפֶשׁ; צֶלֶם; חוֹזִים; `*מַגִּידִים*` | reserved |
 | nṣb, nṣbʾ | מַצֵּבָה | as Ugaritic *nṣb* |
-| mmlkt (a person) | בֶּן־מְלוּכָה | not "kingdom" |
+| mmlkt (a person) | שַׁלִּיט | literally "kingdom": the king himself (YM 2); a footnote gives it. `בן־מלוכה` was heard as a prince; `מלך` is *mlk*'s |
 | rbt, rbty; ʾdt; mrʾ, ʾdn | הַגְּבִירָה, גְּבִרְתִּי; אֲדוֹנָתוֹ; אָדוֹן | |
 | pʿl | עָשָׂה | the ordinary word for "make" here |
 | ḥrṣ / zhb | חָרוּץ ★ / זָהָב | [cognate, Ps 68:14] |
@@ -131,6 +131,8 @@ Unit: the line of the stone. A word cut by the end of a line stands whole on the
 | bʾšr (Samʾalian) | `*אחרי*` | beside *ʾšr* מקום |
 | dlḥ; nšh; ytr | `*בעתה*`; `*…*` (unknown); `*הגדיל*` | HD |
 | hwḥd; brgš; ʾpš | אִיחֵד; בַּר־גֻּשׁ ★; אֲפִשׁ ★ | ZK |
+| ndbh; yršy šḥt | `*הֲסָתָה*`; `*יזמום השחתה*` | HD |
+| bʿly rkb; mḥgt | בַּעֲלֵי מרכבות; `*סביבה*` | PN; ZK B5 |
 | ʾḥrh; kṭl | `*לעתיד*`; הָרַג | Nerab |
 | ṣdq / ṣdqh | צֶדֶק / צְדָקָה | |
 | ʾrq, ʾrṣ | אֶרֶץ (a land) | the papyri's *ʾrq* `קַרְקַע` is a plot |
@@ -141,7 +143,7 @@ Unit: the line of the stone. A word cut by the end of a line stands whole on the
 ### 7.3 The curses on whoever opens the grave or harms the stone (one verb, one Hebrew)
 | On the stone | Hebrew | Where |
 |---|---|---|
-| ptḥ ʿlt / ygl | פָּתַח (מ)עַל / גִּלָּה | TB, ES / AH |
+| ptḥ ʿlt / ygl | פָּתַח (מ)עַל / גִּלָּה | TB, ES / AH (heard as "discovered": a footnote) |
 | rgz | הִרְגִּיז | TB [cognate, 1 Sam 28:15] |
 | ʾl ykn l… zrʿ / bn wzrʿ | אַל יִהְיֶה לְ… זֶרַע / בֵּן וָזֶרַע | TB, ES |
 | mškb ʾt rpʾm | מִשְׁכָּב עִם הָרְפָאִים | TB, ES |
