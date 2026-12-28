@@ -1,0 +1,18 @@
+# Departures of our base from the letters of the printed editions (one row each). whence: the reading now accepted; seen in DEAPS (consulted only: single letters, none of its text is copied) and, where noted, in the drawing or squeeze of the first publication.
+file	line	the editor	ours	why
+Dussaud-1924--Ahiram/ahiram.tsv	1	[אפ]סבעל	[א]תבעל	the letter is t; the name = Ethbaal
+Dussaud-1924--Ahiram/ahiram.tsv	2	תחת ספ	תחתספ	one word, a verb (tḥtsp)
+Dussaud-1924--Ahiram/ahiram.tsv	2	ספר ז	ספרה	the letter is h, not a divider and z
+Dussaud-1924--Ahiram/ahiram.tsv	2	שרל	שבל	the letter is b
+Cooke-1903--North-Semitic-Inscriptions/yehawmilk.tsv	1	יהׄרבעל	יחרבעל	ḥ for his doubtful h
+Cooke-1903--North-Semitic-Inscriptions/yehawmilk.tsv	4	ז הפתח	ז והפתח	w before the noun
+Cooke-1903--North-Semitic-Inscriptions/yehawmilk.tsv	5	והערׄת	והעפת	p for his doubtful r: ʿpt, the winged disc over the gate
+Cooke-1903--North-Semitic-Inscriptions/eshmunazar.tsv	17	לאשמ[נ .ד]ׄ קדש	לאשמנ [ש]ר קדש	šr qdš, "the holy prince", as in the Bodashtart stones
+Lidzbarski-1915--Ephemeris-III/kilamuwa.tsv	5	הלפניהמ	הלפנימ	m, not hm (so the drawing of 1911 too)
+Lidzbarski-1915--Ephemeris-III/kilamuwa.tsv	10	יתלכׄנ	יתלננ	n for his doubtful k
+Lidzbarski-1915--Ephemeris-III/zakkur.tsv	A2	זׄנה	[א]נה	"I am Zakkur": his doubtful z
+Cooke-1903--North-Semitic-Inscriptions/panamuwa.tsv	2	שחתה · אלה	שחתה · אזה	z for l
+Cooke-1903--North-Semitic-Inscriptions/panamuwa.tsv	6	משת	משח	ḥ for t: mšḥ "oil"
+Cooke-1903--North-Semitic-Inscriptions/panamuwa.tsv	10	ו[.]ח[.]ב	והושב	whole word
+Cooke-1903--North-Semitic-Inscriptions/panamuwa.tsv	15	מנ · גבל · גרגמ	מנ · גבול · גרגמ	w written
+Cooke-1903--North-Semitic-Inscriptions/panamuwa.tsv	18	משתׄי	משכי	k for his doubtful t: mšky "a memorial"
