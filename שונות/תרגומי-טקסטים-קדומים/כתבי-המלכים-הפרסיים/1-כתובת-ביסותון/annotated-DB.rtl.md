@@ -203,7 +203,7 @@
 ### 9.3
 `Auramazdāmaiy upastām abara yātā ima xšaçam hamadārayaiy`
 > אהורמזדה הביא לי עזרה, עד אשר החזקתי במלכות הזאת.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד"); `yātā` – yātā, תואר הפועל ("עד אשר; בעוד"); `ima` – iyam, נושא מושא יחיד ("זה"); `xšaçam` – xšaça, נושא מושא יחיד ("מלכות"); `hamadārayaiy` – ham-dar-, עבר מדיום 1 יחיד ("החזיק ב־").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד"); `yātā` – yātā, תואר הפועל ("עד אשר; בעוד"); `ima` – iyam, נושא מושא יחיד ("זה"); `xšaçam` – xšaça, נושא מושא יחיד ("מלכות"); `hamadārayaiy` – ham-dar-, עבר מדיום 1 יחיד ("החזיק ב־").
 
 ### 9.4
 `vašnā Auramazdāha ima xšaçam dārayāmiy`
@@ -402,7 +402,7 @@
 ### 13.9
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 13.10
 `Bāgayādaiš māhyā X raucabiš ϑakatā āha`
@@ -628,7 +628,7 @@
 ### 18.7
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 18.8
 `vašnā Auramazdāha Tigrām viyatarayāmā`
@@ -675,7 +675,7 @@
 ### 19.6
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 19.7
 `[vašnā] Auramazdāha kāram tyam Nadintabairahyā adam ajanam vasiy`
@@ -774,7 +774,7 @@
 
 ### 23.3
 `pasāva hacāma [atarsa] Ūvjiyā`
-> אחר כך [יראו] ממני העילמים;
+> אחר כך [יָרְאוּ] ממני העילמים;
 - **פירוק:** `pasāva` – pasāva, תואר הפועל ("אחר כך"); `hacāma` – hacā,  + =`ma` ("מן"); `atarsa` – tars-, עבר 3 יחיד 3 רבים (המלה משוחזרת) ("ירא"); `Ūvjiyā` – Ūvja, נושא מושא רבים ("עֵילָם").
 
 ### 23.4
@@ -872,7 +872,7 @@
 ### 25.10
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 25.11
 `vašnā Auramazdāha kāra [hya] manā avam kāram tyam hamiçiyam ajan vasiy`
@@ -927,7 +927,7 @@
 ### 26.8
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 26.9
 `vašnā Auramazdāha kāra hya manā avam kāram tyam hamiçiyam ajan vasiy`
@@ -957,7 +957,7 @@
 ### 27.4
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 27.5
 `vašnā Auramazdāha kāra hya manā avam kāram tyam hamiçiyam ajan vasiy`
@@ -987,7 +987,7 @@
 ### 28.4
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 28.5
 `vašnā Auramazdāha kāra hya manā avam kāram tyam hamiçiyam ajan vasiy`
@@ -1042,7 +1042,7 @@
 ### 29.8
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 29.9
 `vašnā Auramazdāha kāra hya manā avam kāram tyam hamiçiyam ajan vasiy`
@@ -1072,7 +1072,7 @@
 ### 30.4
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 30.5
 `vašnā Auramazdāha kāra hya manā avam kāram tyam hamiçiyam ajan vasiy`
@@ -1117,7 +1117,7 @@
 ### 31.6
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 31.7
 `vašnā Auramazdāha kāram tyam Fravartiš adam ajanam vasiy`
@@ -1229,7 +1229,7 @@
 ### 33.10
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 33.11
 `vašnā Auramazdāha kāra hya manā avam kāram tyam hamiçiyam ajan`
@@ -1300,7 +1300,7 @@
 ### 35.7
 `Auramazdāmaiy [upastām] [abara]`
 > אהורמזדה [הביא] לי [עזרה].
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד (המלה משוחזרת) ("עזרה"); `abara` – bar-, עבר 3 יחיד (המלה משוחזרת) ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד (המלה משוחזרת) ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים (המלה משוחזרת) ("נשא, הביא; החזיק, כיבד").
 
 ### 35.8
 `vašnā Auramazdāha Vištāspa avam kāram [tyam] hamiçiyam [ajan] [vasiy]`
@@ -1340,7 +1340,7 @@
 ### 36.6
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 36.7
 `vašnā Auramazdāha Vištāspa avam kāram tyam hamiçiyam ajan vasiy`
@@ -1407,7 +1407,7 @@
 ### 38.8
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 38.9
 `vašnā Auramazdāha kāra hya manā avam kāram tyam hamiçiyam ajan vasiy`
@@ -1516,7 +1516,7 @@
 ### 41.9
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 41.10
 `vašnā Auramazdāha kāra hya manā avam kāram tyam Vahyazdātahya ajan vasiy`
@@ -1556,7 +1556,7 @@
 ### 42.6
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 42.7
 `vašnā Auramazdāha kāra hya manā avam kāram tyam Vahyazdātahya ajan vasiy`
@@ -1626,7 +1626,7 @@
 ### 45.6
 `paraitā Vivānam jatā utā avam kāram hya Dārayavahauš xšāyaϑiyahyā gaubataiy`
 > "צאו! הַכּוּ את ויואנה ואת החיל ההוא, אשר קורא לעצמו של דריוש המלך!"
-- **פירוק:** `paraitā` – ay-, נושא ציווי בינוני 2 רבים רבים ("הלך, בא"); `Vivānam` – Vivāna, מושא יחיד ("וִיוָאנָה"); `jatā` – jan-, ציווי 2 רבים ("היכה"); `utā` – utā ("ו־, גם"); `avam` – ava, מושא יחיד ("ההוא"); `kāram` – kāra, מושא יחיד ("עם; חיל"); `hya` – hya, נושא יחיד ("אשר, ה־"); `Dārayavahauš` – Dārayavauš, קניין יחיד ("דָּרְיָוֶשׁ"); `xšāyaϑiyahyā` – xšāyaϑiya, קניין יחיד ("מלך"); `gaubataiy` – gaub-, הווה מדיום 3 יחיד ("קרא לעצמו").
+- **פירוק:** `paraitā` – ay-, נושא ציווי בינוני 2 רבים רבים ("הלך, בא"); `Vivānam` – Vivāna, מושא יחיד ("וִיוָאנָה"); `jatā` – jan-, ציווי 2 רבים ("היכה"); `utā` – utā ("ו־, גם"); `avam` – ava, מושא יחיד ("ההוא"); `kāram` – kāra, מושא יחיד ("עם; חיל"); `hya` – hya, נושא יחיד ("אשר, ה־"); `Dārayavahauš` – Dārayavauš, נושא קניין יחיד ("דָּרְיָוֶשׁ"); `xšāyaϑiyahyā` – xšāyaϑiya, קניין יחיד ("מלך"); `gaubataiy` – gaub-, הווה מדיום 3 יחיד ("קרא לעצמו").
 
 ### 45.7
 `pasāva hauv kāra ašiyava tyam Vahyazdāta frāišaya abiy Vivānam hamaranam cartanaiy`
@@ -1641,7 +1641,7 @@
 ### 45.9
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 45.10
 `vašnā Auramazdāha kāra hya manā avam kāram tyam hamiçiyam ajan vasiy`
@@ -1671,7 +1671,7 @@
 ### 46.4
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 46.5
 `vašnā Auramazdāha kāra hya manā avam kāram tyam hamiçiyam ajan vasiy`
@@ -1803,7 +1803,7 @@
 ### 50.7
 `Auramazdāmaiy upastām abara`
 > אהורמזדה הביא לי עזרה.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד").
 
 ### 50.8
 `vašnā Auramazdāha Vindafarnā Bābiruviyā ajan utā [bastā] [anaya]`
@@ -2132,7 +2132,7 @@
 ### 62.3
 `Auramazdāmaiy upastām abara utā aniyāha bagāha tyaiy hantiy`
 > אהורמזדה הביא לי עזרה, והָאֵלִים האחרים אשר יֶשְׁנָם.
-- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד"); `utā` – utā ("ו־, גם"); `aniyāha` – aniya, נושא רבים ("אחר"); `bagāha` – baga, נושא רבים ("אל"); `tyaiy` – hya, נושא רבים ("אשר, ה־"); `hantiy` – ah-, הווה 3 רבים ("היה").
+- **פירוק:** `Auramazdāmaiy` – Auramazdā, נושא יחיד + =`maiy` ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד"); `utā` – utā ("ו־, גם"); `aniyāha` – aniya, נושא רבים ("אחר"); `bagāha` – baga, נושא רבים ("אל"); `tyaiy` – hya, נושא רבים ("אשר, ה־"); `hantiy` – ah-, הווה 3 רבים ("היה").
 - **הערת שוליים:** "האלים האחרים אשר ישנם": גם בנוסח שבו הכול נעשה "ברצון אהורמזדה" נזכרים אלים אחרים, בלי שמות.
 
 ### 63.1
@@ -2143,7 +2143,7 @@
 ### 63.2
 `avahyarādiy Auramazdā upastām abara utā aniyāha bagāha tyaiy [hantiy]`
 > לכן הביא (לי) אהורמזדה עזרה, והָאֵלִים האחרים אשר [יֶשְׁנָם]:
-- **פירוק:** `avahyarādiy` – avahyarādiy, תואר הפועל ("לכן, למען"); `Auramazdā` – Auramazdā, נושא יחיד ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד ("נשא, הביא; החזיק, כיבד"); `utā` – utā ("ו־, גם"); `aniyāha` – aniya, נושא רבים ("אחר"); `bagāha` – baga, נושא רבים ("אל"); `tyaiy` – hya, נושא רבים ("אשר, ה־"); `hantiy` – ah-, הווה 3 רבים (המלה משוחזרת) ("היה").
+- **פירוק:** `avahyarādiy` – avahyarādiy, תואר הפועל ("לכן, למען"); `Auramazdā` – Auramazdā, נושא יחיד ("אֲהוּרָמַזְדָּה"); `upastām` – upastā, מושא יחיד ("עזרה"); `abara` – bar-, עבר 3 יחיד 3 רבים ("נשא, הביא; החזיק, כיבד"); `utā` – utā ("ו־, גם"); `aniyāha` – aniya, נושא רבים ("אחר"); `bagāha` – baga, נושא רבים ("אל"); `tyaiy` – hya, נושא רבים ("אשר, ה־"); `hantiy` – ah-, הווה 3 רבים (המלה משוחזרת) ("היה").
 - **הערות:** "לי" אינו בנוסח שלפנינו; הוא בא בקריאה של היום.
 
 ### 63.3

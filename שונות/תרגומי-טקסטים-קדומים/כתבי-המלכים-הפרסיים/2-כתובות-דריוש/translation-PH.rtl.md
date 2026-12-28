@@ -6,7 +6,7 @@ To change the text, edit those files and run: python3 -I -B ../persian_tools.py 
 
 # גבולות המלכות (DPh)
 
-פרספוליס, לוחות זהב וכסף. אותו נוסח נמצא גם באחמתא (DH).
+פרספוליס, לוחות זהב וכסף. אותו נוסח נמצא גם באחמתא.
 
 ## מן הסכים ועד כוש
 

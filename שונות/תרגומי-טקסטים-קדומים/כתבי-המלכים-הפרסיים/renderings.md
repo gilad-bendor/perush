@@ -200,6 +200,8 @@ These kings are the Bible's own (Ezra, Esther, Daniel, Isaiah 44–45). The shar
 | *viϑ* / *taumā* | `בית` / `משפחה` | |
 | *gāϑu* | `מקום`; `כיסא` when carried | |
 | *patikara* | `דמות` | |
+| *paruv zana-* | `מיני האנשים הרבים` | beside *vispa-zana-* `כל מיני האנשים` (R2) |
+| *frataram* / *hacā aniyanā* / *fra-mā-* passive | `נַעֲלֶה` / `מפני אַחֵר` / `פֻּקַּד` | R2 |
 | *dipi* / *handugā* | `כתובת` / `הודעה` | |
 | *ni-stā-* / *framānā*, *framātar* | `ציווה` / `פקודה`, `מפקד` | |
 | *avaϑā* / *pasāva* | `כך` / `אחר כך` | |
@@ -240,6 +242,10 @@ These kings are the Bible's own (Ezra, Esther, Daniel, Isaiah 44–45). The shar
 | `הכו` | "they struck": the command is `הַכּוּ` |
 | `צאו` | |
 | `מכה` | "a blow": `מַכֶּה` |
+| `יראו` | "they will see" / "they feared": `יָרְאוּ` |
+| `נעלה` | "we shall raise": `נַעֲלֶה` |
+| `הודע` | "was made known" |
+| `העמל` | "the toil" |
 | `שמי` | "my name" / "whoever": write otherwise |
 
 ## 8. Formulas (regex on the folded text → regex on the unvocalized Hebrew, no punctuation)

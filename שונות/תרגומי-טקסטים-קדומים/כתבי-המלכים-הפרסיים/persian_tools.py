@@ -371,7 +371,7 @@ def rank3(key, sec):
             continue
         x = page(f)
         i = x.find("Column ")
-        print(f"--- Livius {f}\n" + x[max(0, i):][:5000])
+        print(f"--- Livius {f}\n" + x[max(0, i):])
 
 
 def control():
