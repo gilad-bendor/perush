@@ -1,0 +1,21 @@
+# Round 16 – the orchestrator's log
+
+Parent session: `session_01UnH1L4kjrVCzb3uKQdXQoC` (title `Round16: …`), branch `translation-round-16` (from `origin/main` 852983a1).
+Started by the Round 15 session. Plan: `translation-program.md`, "Round 16". The children's brief: `child-brief.md`.
+
+| Run | Texts | Child session | Branch | Started | State |
+|---|---|---|---|---|---|
+| 1 (GR2) | the Linear B religious tablets | – | – | – | waits for a slot (last: its base answers unevenly) |
+| 2 (AK9) | the Amarna letters of the great kings | – | – | – | **waits for the user's approval** |
+| 3 (OP1) | the Old Persian royal inscriptions | – | `translation-round-16-run-3` | – | – |
+| 4 (HI8) | the Hittite kings speak (II) | – | `translation-round-16-run-4` | – | – |
+| 5 (ZH9) | the Daodejing, the Tan gong | – | `translation-round-16-run-5` | – | – |
+| 6 (LE3) | words in stone II | – | – | – | waits for the first free slot |
+
+**The schedule:** guidelines §5.1 in full. Range A: one agent over the whole tree, this session included. Range B: up to three.
+**The watchdog:** three tasks named "Round16 watchdog": `trig_01Xe1iogkA6po66vivmftxc1` (Friday), `trig_01P7R2CjZZzjDgsjZo9vwKEc` (Saturday), `trig_0166wxy16naR82U4WWbG5nBt` (Monday). Delete them at the end.
+**The depth of sessions:** 6 of 8 (`get_session`, `lineage`); children at 7. Round 17 stands at 7: it can start children, no working successor; Round 18 is started by hand (tell the user, and the Round 17 session).
+
+## Log
+- 2026-12-28 01:30 UTC: the round started in range B (until 07:00 UTC), three agents, a weekly warning since the range's first minute.
+- Bases looked at and saved on this machine (scratchpad `bases/`): TITUS's Old Persian pages, the OCR of Tolman 1908, King–Thompson 1907, Weissbach 1911, Cooke 1903; the Daodejing (TLS), Wang Bi's text, the Liji (TLS) and its print with Zheng Xuan's notes. Findings: the TLS Daodejing prints an emended text (恒 for 常 in chapter 1); there are public-domain editions beside TITUS for Old Persian; HPM's historical index has none of run 4's texts; DAMOS refuses some pages to a script (403) and answered one named item.
