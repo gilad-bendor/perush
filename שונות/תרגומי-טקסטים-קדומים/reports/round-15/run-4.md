@@ -41,12 +41,12 @@ With the units: `חוק-ומוות-ביוון/parallels-index.md`.
 - **The dead must know what to say.** Which spring to pass by, whom to answer, and one sentence: "I am a child of Earth and of starry Heaven", Hesiod's words for the gods. What saves is a drink from the lake of Memory.
 - **The tablets speak of becoming a god,** and never say how the literature's doctrine explains it. The word "Orphic" is on none of them.
 - **At Cyrene purity is a matter of roofs, thresholds and days,** and a person can be owed to the god as a tithe.
-- **Nobody knows who the visitor sent against a house is;** so two figures are made, male and female, given a meal, and carried to an untilled wood.
+- **When the one who sent a visitor against a house is dead and his name unknown,** two figures are made, male and female, given a meal, and carried to an untilled wood.
 - **Gortyn asks of everything in whose hands it is.** A wife's property stays hers; a daughter inherits half a son's share beside her brothers; a serf has cattle that his master's heirs may not touch.
-- **Force is a fine by rank,** for a man wronged and a woman wronged alike; a slave woman's price is the lowest, and her oath is preferred.
+- **Force is paid for by rank,** for a man wronged and a woman wronged alike (but an adulterer whom nobody ransoms is in his captors' hands, II.33); a slave woman's price is the lowest, and her oath is preferred.
 - **The judge either follows the witnesses or decides and swears himself**; the law says which.
 
-**The Bible** (no contact is known; motifs, and words through the Septuagint)
+**The Bible** (no evidence of contact; motifs, and words through the Septuagint)
 - Cyrene 47–50 and Deut 26:14: nothing for the dead from what is still under tithe. Cyrene 26 and Lev 6:4: the ash to "a clean place". Cyrene 106 and the Septuagint's Exod 21:22: is the child "distinct"?
 - Gortyn VII–IX and Num 27 and 36: the heiress marries inside the kin; but it is no levirate, and at Gortyn she may refuse at a price.
 - A1 and A4 against Gen 3:22 and Ps 82:6–7.

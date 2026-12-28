@@ -10,7 +10,8 @@
     missing KEY                the word forms that lexicon.tsv lacks
     selftest
 
-Data (edit these only): <project>/base.tsv (made by make_bases.py; never by hand), lexicon.tsv (word form, lemma, parse code: see parse()),
+Data (edit these only): <project>/base.tsv (made by make_bases.py; never by hand), lexicon.tsv (word form, lemma, parse code: see parse();
+and, for a form that is parsed otherwise in one unit, a row "form@UNIT", the form spelled as in base.tsv, macrons kept),
 <project>/lines.md, one entry per unit:
     ## heading
     ### B1.1
@@ -65,15 +66,27 @@ def fold(w):
     return unicodedata.normalize("NFC", unicodedata.normalize("NFD", w).replace("\u0304", ""))
 
 
+def at(w, lab):
+    """the key of a row "form@UNIT": it keeps the macrons, so that ἄγει and ἄγε̄ι of one unit can differ"""
+    return unicodedata.normalize("NFC", re.sub(r"[’'᾽ʼ]", "’", w.lower())) + "@" + lab
+
+
+def look(lex, w, lab):
+    """(lemma, parse code) of a word in its unit"""
+    return lex.get(at(w, lab)) or lex.get(fold(w), ("", ""))
+
+
 def lexicon(key):
-    """{form: (lemma, parse code)}; the rows under "#@ GO" hold for that text only, and win there"""
+    """{form: (lemma, parse code)}; the rows under "#@ GO" hold for that text only, and win there; "form@UNIT": see look()"""
     d, own, sec = {}, {}, None
     for l in open(os.path.join(HERE, "lexicon.tsv"), encoding="utf-8"):
         if l.startswith("#@"):
             sec = l[2:].split()[0]
         elif l.strip() and not l.startswith("#"):
             c = (l.split() + ["", ""])[:3]
-            if sec is None:
+            if "@" in c[0]:
+                own[at(*c[0].split("@"))] = (c[1], c[2])
+            elif sec is None:
                 d[fold(c[0])] = (c[1], c[2])
             elif sec == key:
                 own[fold(c[0])] = (c[1], c[2])
@@ -175,16 +188,16 @@ FORMULAS = {
     "prop": (r"ζαμίαν .*βοτὸν τέλευν", "כקנס בהמה בוגרת"),
     "same": (r"τῶν αὐτῶν δησ", "אותם הדברים יידרשו"),
 }
-MISHEARD = ["מבקשת־המקלט", "שבע־ה?טובה", "הזר", "מאיין", "חסר־חבורה", "הזכה", "ברצון", "יציקות", "ילדתם", "ויבשה", "הכרים", "ושומרים", "אל תהיה", "לטמאים", "לידיים", "קוסמוס", "קוסמוסים", "המאומץ", "מאומץ", "שליט", "האם", "אובד עצות", "גזע מעולה"]
+MISHEARD = ["מבקשת־המקלט", "שבע־ה?טובה", "הזר", "מאיין", "חסר־חבורה", "הזכה", "ברצון", "יציקות", "ילדתם", "ויבשה", "הכרים", "ושומרים", "אל תהיה", "לטמאים", "לידיים", "קוסמוס", "קוסמוסים", "המאומץ", "מאומץ", "לאחר", "שליט", "האם", "אובד עצות", "גזע מעולה"]
 
 
 def plain(h):
     return H.strip_marks(h)
 
 
-def licence(key, g, lex):
+def licence(key, g, lex, lab):
     ws = words(g)
-    return " ".join([H.flat(g)] + [H.flat(lex.get(fold(w), ("", ""))[0]) for w in ws])
+    return " ".join([H.flat(g)] + [H.flat(look(lex, w, lab)[0]) for w in ws])
 
 
 def verify(keys, strict=False):
@@ -220,8 +233,8 @@ def verify(keys, strict=False):
             for w in ws:
                 if fold(w) not in lex:
                     err(key, lab, "not in lexicon.tsv:", w)
-            lems = [lex.get(fold(w), ("", ""))[0] for w in ws]
-            lic = licence(key, g, lex)
+            lems = [look(lex, w, lab)[0] for w in ws]
+            lic = licence(key, g, lex, lab)
             for rx, allow, why in H.RESERVED + RESERVED:
                 m = re.search(rx, pl)
                 if m and not (allow and re.search(allow, lic)) and m.group(0).strip() not in H.WHOLE_WORDS and \
@@ -282,7 +295,7 @@ def annotated(key):
         _, lab, heb, _, bul = e
         ps = []
         for w, i in zip(words(text[lab]), items(e)):
-            lem, prs = lex.get(fold(w), ("", ""))
+            lem, prs = look(lex, w, lab)
             ps.append(f"`{w}`" + (f" – {lem}" if lem not in ("", "—") else "") + (f", {parse(prs)}" if prs else "") + (f' ("{i}")' if i != "-" else ""))
         out.append(f"\n### {lab}\n`{text[lab]}`\n> {heb}\n- **פירוק:** " + "; ".join(ps) + "." + "".join("\n" + re.sub(r" ?\[(?:היתר|סטייה)[^\]]*\]", "", b) for b in bul if re.sub(r"\[(?:היתר|סטייה)[^\]]*\]|- ", "", b).strip()))
     return "\n".join(out) + "\n"
@@ -332,8 +345,8 @@ def lexmap(rx="."):
         for e in read(key):
             if e[0] == "l":
                 for w, i in zip(words(text[e[1]]), items(e)):
-                    m[lex.get(fold(w), ("?", ""))[0]][plain(i)] += 1
-                    r[plain(i)].add(lex.get(fold(w), ("?", ""))[0])
+                    m[look(lex, w, e[1])[0]][plain(i)] += 1
+                    r[plain(i)].add(look(lex, w, e[1])[0])
     for l in sorted(m):
         if re.search(rx, l):
             print(l, "→", "; ".join(f"{h} {n}" for h, n in m[l].most_common()), "" if len(m[l]) == 1 else " ◄")
@@ -362,7 +375,7 @@ def main():
         i = labs.index(rest[1]) if len(rest) > 1 else 0
         j = labs.index(rest[2]) + 1 if len(rest) > 2 else (i + 1 if len(rest) > 1 else len(b))
         for lab, g in b[i:j]:
-            print(f"### {lab}\n{g}\n  " + "  ".join(f"{n}.{w}" + (f"[{lex[fold(w)][0]}]" if fold(w) in lex else "") for n, w in enumerate(words(g), 1)))
+            print(f"### {lab}\n{g}\n  " + "  ".join(f"{n}.{w}" + (f"[{look(lex, w, lab)[0]}]" if fold(w) in lex else "") for n, w in enumerate(words(g), 1)))
     elif cmd == "build":
         for k in rest or list(P):
             open(path(k, "annotated.rtl.md"), "w", encoding="utf-8").write(annotated(k))
@@ -382,6 +395,9 @@ def main():
         assert words("[Ἀπ]ὸ γυναικὸς {ιι} ὅ [τ|ι κα] … λα|γάσει· . .") == ["Ἀπὸ", "γυναικὸς", "ὅ", "τι", "κα", "λαγάσει"]
         assert words("τὸν | κόσμ[ο]ν") == ["τὸν", "κόσμον"] and re.search(RESERVED[0][0], "ולייבם אותה") and not re.search(RESERVED[2][0], "יכפור")
         assert re.findall(BOOKRX, "`x` (ויקרא ד:יב) ו(מלכים ב ד:א)") == ["ויקרא ד:יב", "מלכים ב ד:א"]
+        gl = lexicon("GO")  # one form, two parses
+        assert look(gl, "ἐς", "V.9")[0] == "ἐκ" and look(gl, "ἐς", "I.23")[0] == "εἰς"
+        assert look(gl, "ἄγει", "I.2")[1] == "Pi3s" and look(gl, "ἄγε̄ι", "I.2")[1] == "Ps3s"
         for k, rx in (("GT", 157), ("CY", 59), ("GO", 166)):
             assert len(base(k)) == rx
         print("selftest: ok")
