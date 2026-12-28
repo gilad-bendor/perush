@@ -186,3 +186,11 @@ Mair-1994--Zhuangzi-notes/*
 
 # Tianwen, modern readings (finalization of Round 15, batch C): three pages without an open licence
 Tianwen--modern-readings/*.html
+
+# The Poetic Edda (Round 15 run 7)
+Cleasby-Vigfusson-1874/*
+!Cleasby-Vigfusson-1874/README.md
+Bellows-1923--Poetic-Edda/*
+!Bellows-1923--Poetic-Edda/README.md
+Finnur-Jonsson-1932--Eddadigte/*
+!Finnur-Jonsson-1932--Eddadigte/README.md
