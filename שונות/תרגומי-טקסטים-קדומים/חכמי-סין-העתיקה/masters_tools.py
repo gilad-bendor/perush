@@ -254,6 +254,7 @@ GATED = [(P + r"(?:נחש|נחשים|נחשי)" + E, "蛇", "נחש only for 蛇
 TRAPS = [t for t in chu.TRAPS if "לאן" not in t[0] and "misheard" not in (t[1] or "") and "one-syllable" not in (t[1] or "")] + [
     (r"(?<![א-ת֑-ׇ])(?:יו|יי|הו|יאו|שון|לו־|לינג|וו|וויי|יהה|יה)(?![א-ת֑-ׇ])", "a one-syllable name: vocalize"),
     (r"שלוש בבוקר|(?<![א-ת])קו השמים|(?<![א-ת])קו הרקיע", "'3 a.m.' / 'the skyline'"),
+    (r"אלפי מילים|(?<![א-ת])[ובלמ]?הביצות(?![א-ת])|שבביצה|(?<![א-ת])כפה(?![א-ת])|בערותם|מאין יש|(?<![א-ת])[ו]?משכן את|אין־סוף|חיק בגד", "heard as another word (review of ZZ1–ZZ2)"),
 ]
 
 
@@ -274,6 +275,7 @@ def cmd_selftest():
     assert ok("今者吾喪我，", "עכשיו אני איבדתי אותי,") and not ok("今者吾喪我，", "עכשיו איבדתי את האני,")
     assert not ok("道通為一。", "הטאו עושה אותם אחד.") and ok("道通為一。", "הדרך מחברת אותם לאחד.")
     assert not ok("堯問，", "הוא שאל,") and ok("堯問，", "יָאוֹ שאל,") and not ok("朝三", "שלוש בבוקר")
+    assert not ok("澤雉", "פסיון הביצות") and ok("澤雉", "פסיון הַבִּצּוֹת") and ok("以", "אלפי מיל, בכפו")
     n = {k: len(base(k)) for k in KEYS}
     assert n == {k: len(tls(k)) for k in KEYS} and sum(n.values()) > 2400, n
     print("selftest: OK", n, sum(n.values()))

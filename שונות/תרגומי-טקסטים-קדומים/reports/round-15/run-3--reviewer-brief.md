@@ -32,3 +32,11 @@ Fix what you find in place in `<P>/annotated-<KEY>.rtl.md` (exact edits; the lin
 
 ## The commonest slips so far
 From the last runs: bare forms heard as other words; small additions without `( )`; a particle of emphasis dropped; one lemma in two Hebrew words; the subject and the object exchanged; a question told as a statement; a commentator's reading set into the line; notes, headings and introductions that say more than the lines.
+
+**From R1 (ZZ1, ZZ2: 199 of 812 lines changed, most of them in pass 1; pass 2 found only three, so read for consistency in earnest):**
+- Small additions: "only", "wholly", "from the start", an agent the Chinese does not name.
+- Small words dropped: 去, 能, 始, 相, 大 / 小, 肯.
+- 孰 "who" told as "why" or "how"; a comparative that the Hebrew turns round (`אין גדול מ…`).
+- A note that credits a commentator with what another says; a fact in a note that no source on disk has.
+- Heard as other words: `מילים` (miles / words), `הביצות` (marshes / eggs), `כפה`, `בערותם`, `משכן`, `מאין יש`, `אין־סוף`, `ערב`, `בגדה`, `כמו רוח`, `אתה` (with her / you).
+- New rows in `renderings.md` §2 from this review: 寓, 達, 待, 成 / 虧 / 毀, 正, 天倪, 彈, 圖, 笑之. They bind your chapters too (after pass 0).

@@ -48,6 +48,15 @@ The tables marked `[checked]` are read by `masters_tools.py verify`: the Chinese
 | 死生 | `מוות וחיים` | the Chinese order; Deut 30:19 has life first |
 | 名 / 實, 功 | `שם` / `ממש`, `מפעל` | |
 | 君子, 小人 | `האציל`, `האיש הקטן` | as the bronzes |
+| 寓 | `להתאכסן` | 2.212, 2.276, 2.528, 4.170, 5.61. Not `לשכן` (heard as the Tabernacle) |
+| 達 | the root חדר | to get through to; "arrive" is 至's. 窮達 `כישלון והצלחה` |
+| 待 | `נשען`; `לחכות` only of time | 2.511–536, 6.13–14, 6.163 one argument |
+| 成 / 虧 / 毀 | the root שלם / `פגום`, `נפגם` / `חורבן`, `החריב` | the pairs of 2.206–272 and 6.244–245; 成 of a task is `הצליח`, `סיום` |
+| 正 | `ישר`, `נכון`; the verb `ליישר`, and `להכריע` in 2.497–509 | never `יושר` (義's) |
+| 天倪 | `גבולם של השמים` | 2.517, 2.519 |
+| 彈 | `אבן של קלע` | 2.437, 6.288 |
+| 圖 | the root כוון | |
+| 笑之 | `צחק על` | |
 | 子 after a surname; 夫子, 先生 | `המורה X`; `המורה`, to his face `אדוני` | 師 is `מורה` too |
 
 ## 3. Persons and places [checked]
