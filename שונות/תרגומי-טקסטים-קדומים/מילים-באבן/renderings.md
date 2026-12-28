@@ -119,6 +119,14 @@ Unit: the line of the stone. A word cut by the end of a line stands whole on the
 | ʾšr (Aram.) | מָקוֹם; `ʾšr ydy` "the work of my hands" | |
 | šwr / šwrʾ; ḥrṣ (a ditch) | שׁוּר ★; חָרִיץ ★ | [cognate, Ps 18:30] |
 | mṣʿt | קֶרֶב (`בקרב`) | |
+| ʿlm | עוֹלָם (`לעולם`); AH 1 *bʿlm* `בַּנֵּצַח` | `בעולם` is heard "in the world" |
+| mpḥrt | קָהָל | as Ugaritic *mpḫrt* |
+| št (šyt) | שָׂם | also *št nbš* `שָׂם נפש` |
+| hlpnym; ʾdr | הָרִאשׁוֹנִים; אַדִּיר | *ʾdr* never `גבר` |
+| ysp; ʿms | הוֹסִיף; עָמַס (qal, vocalized) | |
+| tḥt- "instead of" | במקום־ | never `תחתיי`; *tḥt šmš* `תחת הַשֶּׁמֶשׁ` |
+| my ʾt, mn ʾt; qnmy ʾt | מי שאתה; `*כל מי שאתה*` | the object marker in ES is `אית` |
+| ptḥ (YM) | `*פֶּתַח*` | a gate? a carving? |
 | ʾyḥ; mwdd | `*קרוביו*`; יְדִידָיו | |
 | ḥlbbh | `*חֲלַבָּבָה*` | unknown: "rule"?; transcribed |
 | mškbm; bʿrrm | `*מֻשְׁכָּבִים*`; `*בְּעִרִירִים*` | two classes of people in Samʾal |
@@ -132,7 +140,7 @@ Unit: the line of the stone. A word cut by the end of a line stands whole on the
 | mškb ʾt rpʾm | מִשְׁכָּב עִם הָרְפָאִים | TB, ES |
 | šrš lmṭ wpr lmʿl | שֹׁרֶשׁ לְמַטָּה וּפְרִי לְמַעְלָה | ES [cognate, Isa 37:31] |
 | sgr | הִסְגִּיר | ES [cognate, Deut 23:16] |
-| qṣy | קִצָּה (`לְקַצּוֹת`) | ES [cognate, 2 Kgs 10:32] |
+| qṣy | קִצָּה (`לְקַצּוֹת`, `וִיקַצּוּ` ★) | ES [cognate, 2 Kgs 10:32] |
 | nsḥ | נָסַח (`יִנְסְחוּ`) | NA, TM [cognate, Ezra 6:11; Akk. *lissuḫū*] |
 | hʾbd / tʾbd | הֶאֱבִיד / תֹּאבַד | NA / NB |
 | hbʾš | הֵרַע (*bʾyš* = `רע`) | NB |

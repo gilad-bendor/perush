@@ -184,7 +184,7 @@ RESERVED_NEW = [
     (W(r"סוכן|סוכנים"), r"סכנ", "סוכן only for skn (Isa 22:15)"),
     (W(r"חרוץ"), r"חרצ", "חָרוּץ (gold) only for ḥrṣ"),
     (W(r"(?<!מ)ספר|ספרו"), r"ספר", "ספר (an inscription) only for spr (Exod 32:32)"),
-    (W(r"בוץ"), r"^צ ", "בוץ only for bṣ (KL 12-13: b|ṣ, cut by the line's end)"),
+    (W(r"בוץ"), r"^צ |ב$", "בוץ only for bṣ (KL 12-13: b|ṣ, cut by the line's end)"),
     (W(r"ברך|יברך|תברך|ברכה"), r"ברכ", "the root ברך only for brk"),
     N(r"אלוהים|אלהים|אלוהי|אלהי", "אֱלֹהִים never: ʾlhy, ʾlnm = הָאֵלִים"),
     N(r"ברית|תורה|חסד|נביא|נביאים|נבואה|משיח|מלאך|שאול|כבוד|אשרה|מלך המשיח", "the Bible's own words the stones do not have"),
@@ -205,6 +205,13 @@ TRAPS_NEW = [
     (re.compile(PFX + r"(?:בעל)" + END), "בַּעַל: vocalize"),
     (re.compile(PFX + r"(?:מסגרות)" + END), "מַסְגְּרוֹת (prisons) reads 'frames': vocalize"),
     (re.compile(PFX + r"(?:אם)" + END), "אִם / אֵם: vocalize"),
+    # heard as other words by the first reviewer (2026-12-28)
+    (re.compile(PFX + r"(?:החיה|תחיה)" + END), "הֶחֱיָה / תְּחַיֶּה: 'the animal' / 'she will live': vocalize"),
+    (re.compile(PFX + r"(?:יעמיס|לבדיהם|לבדיו|פיתוח|פיתוחי)" + END), "heard as 'loads (a truck)' / 'alone' / 'development': another word"),
+    (re.compile(PFX + r"(?:תחתיי|תחתי|תחתיו|תחתיהם)" + END), "'beneath': write במקום־"),
+    (re.compile(PFX + r"(?:יקצו)" + END), "וִיקַצּוּ reads 'awoke': vocalize"),
+    (re.compile(PFX + r"(?:שתו)" + END), "'drank' / 'they set': vocalize or write שמו"),
+    (re.compile(r"(?<![א-ת])ו?(?:בעולם)" + END), "'in the world': write בנצח or לעולם"),
     (re.compile(PFX + r"(?:רשף|עמק|קוה|חמת|ארם|אשור|יפו|תימא|גבר|במה|דגן|נכל)" + END), "a name that reads as a common word: vocalize"),
 ]
 FORMULAS = [  # (base regex, Hebrew regex on the plain line, note): identical words on the stones get identical Hebrew
@@ -212,6 +219,7 @@ FORMULAS = [  # (base regex, Hebrew regex on the plain line, note): identical wo
     (r"מלכ צדנמ", r"מלך הצידונים", "mlk ṣdnm"),
     (r"רבתי בעלת", r"גבירתי, בעלת", "rbty bʿlt gbl"),
     (r"את רפאמ", r"עם הרפאים", "ʾt rpʾm"),
+    (r"(?:^|· )(?:מי|מנ) · את(?: |$)", r"מי שאתה", "my ʾt / mn ʾt: whoever you are"),
     (r"תחת שמ?ש", r"תחת השמש", "tḥt šmš"),
     (r"בל עתי", r"לא בעיתי", "bl ʿty"),
     (r"יתמ בנ אלמת", r"יתום בן אלמנה", "ytm bn ʾlmt"),
