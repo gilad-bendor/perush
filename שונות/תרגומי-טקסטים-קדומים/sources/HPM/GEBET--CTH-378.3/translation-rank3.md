@@ -7,15 +7,15 @@ Licence: CC BY-SA 4.0.
 ## § 1
 
 **1** [Sonn]engöttin von Arinna, meine Herrin, und (ihr anderen) Götter, meine Herren,
-**2** dies ist es, was ihr get[an habt:]1
+**2** dies ist es, was ihr get[an habt:]
 **3** Ihr ließt die Seuche ins Innere des Landes Ḫatti
 **4** und das Land Ḫatt[i] wurde [von der Seuche] heftig bedrückt.
 **5** Unter meinem Vater u[nd] meinem Bruder [wurde gestorben].
-**6** ICH2 bin jetzt Priester für die Götter geworden.
+**6** ICH bin jetzt Priester für die Götter geworden.
 **7** [ ... ] wird gestorben.
-**8** Dies (ist) das 20. Jahr,3
-**9** dass in gro[ßer Zahl ... ] gestorben wird.4
-**10** Das Land Ḫatti [ ... von der] Seu[che ... ].5
+**8** Dies (ist) das 20. Jahr,
+**9** dass in gro[ßer Zahl ... ] gestorben wird.
+**10** Das Land Ḫatti [ ... von der] Seu[che ... ].
 
 ## § 2
 
@@ -28,7 +28,7 @@ Licence: CC BY-SA 4.0.
 **17** die S[euche ... ] sie.
 **18** [ ... ] nicht in den alten Zustand.
 **19** Wenn [ ... ] alt [ ... ],
-**20** wird ihm aber nicht warm.6
+**20** wird ihm aber nicht warm.
 **21** [ ... ].
 
 ## § 3
@@ -43,19 +43,19 @@ Licence: CC BY-SA 4.0.
 
 **24** [ ... ] ICH hier, Murš[ili, ... ].
 **25** (Ihr) Götter, meine Herren, mir/mich [ ... ]!
-**26** [Schickt]7 die Qual [fort] aus meinem8 Herzen!
+**26** [Schickt] die Qual [fort] aus meinem Herzen!
 **27** [Schickt] die Seuche aus dem Lande Ḫatti [fort]!
-**28** Ins Innere der Feindesländer [schickt die Seuche]!9
+**28** Ins Innere der Feindesländer [schickt die Seuche]!
 **29** Im Inneren des Landes Ḫat[ti ... ].
 **30** Falls aber (ihr) Götter, die Herren, die Seuche au[s dem Land nicht schickt?],
 **31** die [wenigen] Brotopferer und Weinschen[ke, die noch übrig geblieben sind],
 **32** falls auch jene wegsterben,
 **33** (dann) hören [Brot- und] Gussopfer für die Götter, die He[rren,] auf.
-**34** Später10 werdet (ihr) Gö[tter, meine Herren, … ] mir den Frevel vorhalten:
-**35** „Warum [gebt ihr] uns Brot- (und) Gu[ssopfer nicht11]?“
+**34** Später werdet (ihr) Gö[tter, meine Herren, … ] mir den Frevel vorhalten:
+**35** „Warum [gebt ihr] uns Brot- (und) Gu[ssopfer nicht]?“
 **36** [J]etzt aber, (ihr) Götter, meine Herren, ne[hmt] dem Lande Ḫatti (gegenüber) wieder eine gütige Gesinnung an:
 **37** Die Seuche schickt wieder fort!
-**38** Im Inneren des Landes Ḫatti [ ... ]!12
+**38** Im Inneren des Landes Ḫatti [ ... ]!
 **39** Es soll gedeihen und wachsen!
 **40** Es soll [wieder] in den alten Zustand [ ... ]!
 

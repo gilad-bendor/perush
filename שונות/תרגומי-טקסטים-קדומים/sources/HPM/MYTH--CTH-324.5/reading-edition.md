@@ -11,7 +11,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **1** `[ ... ]`
   - A Vs. I 1': `¬¬¬ [ ... ]`
 **2** `[ ... ]-law[a? ... ]`
-  - A Vs. I 2': `[ ... ]x-at1-w[a?] [ ... ]`
+  - A Vs. I 2': `[ ... ]x-at-w[a?] [ ... ]`
 **3** `[ ... -m]an [ ... ]`
   - A Vs. I 3': `[ ... -m]a-an [ ... ]`
 **4** `[ ... GU4]{ḪI.A} UDU{ḪI.A} [ ... ]`
@@ -22,7 +22,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 2'
 
 **6** `[ ... me]m[i]škiuwan? dāi`
-  - A Vs. I 6': `[ ... me]-m[i]2-iš-ki-u-wa-an3 da-a-i`
+  - A Vs. I 6': `[ ... me]-m[i]-iš-ki-u-wa-an da-a-i`
 **7** `[ ... ] kar(a)pta`
   - A Vs. I 7': `[ ... ]x kar-ap-ta`
 **8** `[ ... ]-ān kwitman [ ... ]`
@@ -33,7 +33,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 3'
 
 **10** `[ ... ]{MEŠ}-ŠU! paiš`
-  - A Vs. I 11': `[ ... ]-x{MEŠ}-⸢ŠU!4⸣ pa-iš`
+  - A Vs. I 11': `[ ... ]-x{MEŠ}-⸢ŠU!⸣ pa-iš`
 **11** `[ ... LU]GAL? [ ... ]`
   - A Vs. I 12': `[ ... LU]GAL? [ ... ]`
 **12** `nu gimri [ ... ]`
@@ -61,15 +61,15 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **18** `[ ... ]`
   - A Vs. II 4': `x x x[ ... ]`
 **19** `[ ... ]-ka[ ... ]`
-  - A Vs. II 5': `x-ka5[ ... ]`
+  - A Vs. II 5': `x-ka[ ... ]`
 **20** `GI.DUR5? [ ... ]`
   - A Vs. II 5': `⸢GI⸣ .DUR5? x [ ... ]`
 
 ## § 7''
 
-**21** `nu=za ēt š[anezzi]6`
+**21** `nu=za ēt š[anezzi]`
   - A Vs. II 7': `nu-za e-⸢et⸣ š[a-ne-ez-zi]`
-**22** `[nu=za išpāi]7`
+**22** `[nu=za išpāi]`
   - A Vs. II 7': `[ ... ]`
 **23** `[nu=za eku šanezzi]`
   - A Vs. II 7': `[ ... ]`
@@ -83,9 +83,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 8''
 
 **27** `nu=tta [ ... ]`
-  - A Vs. II 10': `nu-ut-ta x8[ ... ]`
+  - A Vs. II 10': `nu-ut-ta x[ ... ]`
 **28** `wa[r?- ... ]`
-  - A Vs. II 11': `wa-a[r?9- ... ]`
+  - A Vs. II 11': `wa-a[r?- ... ]`
 **29** `{GIŠ}[ ... ]`
   - A Vs. II 12': `⸢{GIŠ}⸣x-[ ... ]`
   - A : `Vs. II bricht ab.`

@@ -11,11 +11,12 @@ Licence: CC BY-SA 4.0.
 **3** [ ... ]
 **4** Nara machte [ ... ]
 **5** [ ... ]
-**6** [ ... ] scheucht[e ... ] auf.1
+**6** [ ... ] scheucht[e ... ] auf.
 **7** [ ... ] unten fort [ ... ]
 **8** [ ... g]ezogen [ ... ]
 **9** [ ... ]
 
 ## Notes
 
+- § 1':T1: Vgl. zur Übersetzung KUB 33.114+ Rs. III 45' (CTH 343.1 – Text A).
 - T1: Vgl. zur Übersetzung KUB 33.114+ Rs. III 45' (CTH 343.1 – Text A).

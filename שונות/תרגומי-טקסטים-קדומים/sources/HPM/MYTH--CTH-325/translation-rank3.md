@@ -67,7 +67,7 @@ Licence: CC BY-SA 4.0.
 ## § 7''
 
 **43** [Der Wettergott des Himmels ging fort.]
-**44** Auf die [W]iese [(und) in die Moore1 brachte er Gedeihen?, Wachstu]m? [und Sättigung fort.]2
+**44** Auf die [W]iese [(und) in die Moore brachte er Gedeihen?, Wachstu]m? [und Sättigung fort.]
 **45** [Er ging, d]er [Wettergott]
 **46** und das Getreide (und) [der Emmer gedeihen nicht] mehr,
 **47** [die Rinder, Schafe (und) Men]schen [werden] nicht (mehr) [schwanger.]
@@ -91,9 +91,9 @@ Licence: CC BY-SA 4.0.
 **59** doch sie still[ten] ihren Durst nicht.
 **60** Der [Vat]er [des Wettergottes] spricht zu den Göttern:
 **61** „Mein Sohn [ist nicht da]!
-**62** Es [erz]ürnte ihn3
+**62** Es [erz]ürnte ihn
 **63** und alles G[ut hat er] mit sich [fortgeschafft]!
-**64** [Getrei]de, Fruchtbarkeit4, Wachstum?, Gedeihen? und Sättigung hat er fortgeschafft!“
+**64** [Getrei]de, Fruchtbarkeit, Wachstum?, Gedeihen? und Sättigung hat er fortgeschafft!“
 
 ## § 10''
 
@@ -153,7 +153,7 @@ Licence: CC BY-SA 4.0.
 **109** oder es ist nicht dein F[revel],
 **110** (dann) werde ich es (auch) in Ordnung bringen.
 **111** Geh (und) su[che] den Wettergott!
-**112** Sein Großvater [hat] es noch nicht gehör[t]!“5
+**112** Sein Großvater [hat] es noch nicht gehör[t]!“
 **113** Folgendermaßen (antwortete) der Vater des Wettergottes:
 **114** „Wohin ich soll ich gehen (und) ihn s[uchen]?“
 **115** Folgendermaßen (sprach) Ḫannaḫanna:
@@ -184,7 +184,7 @@ Licence: CC BY-SA 4.0.
 **131** Der Wettergott (sprach):
 **132** „Geh[t]!
 **133** [ … ]
-**134** Die Majestät soll mir [das Wasser] des Wend[ens6 ...? ] nicht bringen!7
+**134** Die Majestät soll mir [das Wasser] des Wend[ens ...? ] nicht bringen!
 **135** Der Let[zte] soll [ ... ] bringen!
 **136** Wer (...) [der] Reinig[ung? ... ]
 **137** (...) nahm sich den leere[n ... ].“
@@ -206,7 +206,7 @@ Licence: CC BY-SA 4.0.
 **147** Und sie tr[anken]
 **148** [und stillten ihren Durst].
 **149** „Mein Sohn ist zurückgekommen!
-**150** Er [hat] Getreide, Fr[uchtbarkeit8, Wachstum?, Gedeihen? und] Sättigung [zurückgebracht]!“
+**150** Er [hat] Getreide, Fr[uchtbarkeit, Wachstum?, Gedeihen? und] Sättigung [zurückgebracht]!“
 
 ## § 19'''
 
@@ -256,8 +256,8 @@ Licence: CC BY-SA 4.0.
 
 ## § 25''''
 
-**178** ebens[o soll des Wettergottes Wut aber, Zo]rn (und) Groll [nicht] zurück[kommen]!“
-**179** [Die Götter hielten?] eine Versammlung beim [Weißd]orn.
+**178** [Die Götter hielten?] eine Versammlung beim [Weißd]orn.
+**179** [ ... lang]e? Jahre liegen da,
 **181** die Götter aber [sitzen] a[lle].
 **182** [Papaya?, Ištu]štaya, die Schicksalsgöttinnen, die Muttergött[innen, der Getreidegott, der Genius des Gedeihens], Telipinu, die Schutzgottheit, Ḫ[apantaliya].
 **183** [ ... ] die Götter, langer Jahre ... [ ... behandelte ich.]
@@ -272,8 +272,8 @@ Licence: CC BY-SA 4.0.
 **189** seinen Frevel nahm ich,
 **190** [den Groll ebenso.]
 **191** Die [bö]se Zunge ebenso,
-**192** die böse Fußsohle ebenso,9
-**193** [ … ] die Starre10 ebenso,
+**192** die böse Fußsohle ebenso,
+**193** [ … ] die Starre ebenso,
 **194** des Frühlings Last ebenso,
 **195** des Sommers [Las]t nahm ich.
 
@@ -281,9 +281,9 @@ Licence: CC BY-SA 4.0.
 
 **196** Er kam, (der Gott) Te[lipinu? … ]
 **197** [ … ] einen beständigen Ofen erbaute er sich.
-**198** {d}ḫallara aber [schmolz? im? beständigen?] Ofen Erde aus Eisen11 [ … ]
+**198** {d}ḫallara aber [schmolz? im? beständigen?] Ofen Erde aus Eisen [ … ]
 **199** [ … ] Das Fenster seiner Wolken aus Gold aber schuf er/sie.
-**200** [ … ] brachte Seifenkraut12 herbei.
+**200** [ … ] brachte Seifenkraut herbei.
 **201** [ … ]
 **202** Hapantali aber brachte von einem [unbe]rührten Ort [Kieselstei]ne? herbei.
 **203** Sie schüttete sie [hinei]n.
@@ -293,7 +293,7 @@ Licence: CC BY-SA 4.0.
 ## § 28''''
 
 **206** [ … ] den Heilkräutern der Königin [ … ]
-**207** [ … ] des Landes der Heilkräuter13 [ … ]
+**207** [ … ] des Landes der Heilkräuter [ … ]
 
 ## § 29''''
 
@@ -358,7 +358,7 @@ Licence: CC BY-SA 4.0.
 **251** Vo[r] dem Wettergott [steht ein eya-Baum].
 **252** Von dem eya-Baum (herab ist) ein Schaf[vl]ies gehäng[t],
 **253** [und darin] liegt [Schaffett].
-**254** Dar[in liegt (etwas) an Getreide, {d}GÌR, Wein.]14
+**254** Dar[in liegt (etwas) an Getreide, {d}GÌR, Wein.]
 **255** Darin [liegen] Rind (und) Schaf.
 **256** [Darin] liegen [lange Jahre, Männlichkeit, Söh]ne (und) Töchter.
 **257** [Darin liegen Zustimmung und Gehorsam].
@@ -404,8 +404,12 @@ Licence: CC BY-SA 4.0.
 - § 4':7: tén über Rasur.
 - § 6'':8: TÙR an-da- über Rasur.
 - § 7'':9: nu nam- nach Kollation am Foto über Rasur.
+- § 7'':T1: Vgl. zur Diskussion von marmarr(a)- CHD L-N 192a.
+- § 7'':T2: Vgl. dazu KUB 17.10 Vs. I 10'ff. (CTH 324.1).
 - § 9'':10: Text: i.
 - § 9'':11: Zu erwarten wäre: šāet=war=aš=za; vgl. KUB 33.4 8' (CTH 324.2) sowie KUB 17.10 I 22' (CTH 324.1).
+- § 9'':T3: Singuläre Konstruktion, s. jedoch die Parallelen KUB 33.4+ 8' und KUB 17.10 I 22', welche =aš=za haben, sowie CHD Š S. 13 f.
+- § 9'':T4: Hier mit Gottesdeterminativ geschrieben; vgl. Otten RlA s.v. („Heth. Gottheit oder deifizierter Begriff der Fruchtbarkeit“) und vgl. die Anmerkungen zu KUB 17.10 Vs. I 10' (CTH 324.1).
 - § 10'':12: aš-ta über Rasur.
 - § 10'':13: Lesung der Zeile nach Kollation am Original.
 - § 11'':14: Text: ne.
@@ -426,10 +430,14 @@ Licence: CC BY-SA 4.0.
 - § 13'':29: -ša-wa über Rasur.
 - § 13'':30: ša über Rasur.
 - § 13'':31: Die Wortstellung ist auffällig, falls nicht eine andere Wendung vorliegt. Vgl. zu direkten Fragen mit Interrogativpronomen Hoffner – Melchert 2008, 350-353, die allerdings kein Beispiel anführen, in dem das Verb vor dem Fragepronomen steht.
+- § 13'':T5: Diese Aussage ergibt hier keinen Sinn, denn der Großvater hat es bereits gehört, s. Kola 77-90.
 - § 14'':32: Nach Kollation am Original noch Reste von 2 Senkrechten vorhanden, die zu -zi passen könnten.
 - § 14'':33: Am Original schwach erkennbare Spuren eines dritten Waagrechten.
+- § 16''':T6: Haas 2003, 156, sieht waḫešnaš watar als Variante zu walḫešnaš watar „(Heil)wasser des Schlage(n)s“; Tischler HHW 191 gibt waḫeššar „Schwenkung“ als nur im Gen.Sg. belegt an.
+- § 16''':T7: Moore: „Er soll mir das Wasser des waḫeššar des Sonnengottes [ ... ] nicht bringen!“
 - § 17''':34: aš über Rasur.
 - § 18''':35: Text: I.
+- § 18''':T8: Hier mit Gottesdeterminativ geschrieben; vgl. Otten RlA s.v. („Heth. Gottheit oder deifizierte Begriff der Fruchtbarkeit“); vgl. KUB 17.10 Vs. I 10'ff. (CTH 324.1) mit weiteren Hinweisen.
 - § 22'''':36: Text: iš. vgl. KUB 17.10 Rs. III 12 (CTH 324.1) :wa-ar-ku-uš-ša-an; vgl. StBoT 44 S.63 Anm. 297
 - § 23'''':37: Vgl. zur Ergänzung dieses Paragraphen KUB 17.10 Rs. III 13-20 (CTH 324.1).
 - § 23'''':38: tim über Rasur.
@@ -440,11 +448,17 @@ Licence: CC BY-SA 4.0.
 - § 26'''':43: Nach Kollation am Original gehört der Zeichenrest davor zur linken Kolumne.
 - § 26'''':44: Nach Kollation am Original gehört der Zeichenrest vor Zeile 6' zur linken Kolumne.
 - § 26'''':45: Die Zeichenreste passen nicht zu einem Zeichen -an.
+- § 26'''':T9: Vgl. zu einer übertragenen Bedeutung „Handlungsweise, Verhalten“ CHD P 239.
+- § 26'''':T10: Nach HHW; HW2 III 11: „Erstarrung“; HED 3, 8: „personification of the withering of vegetation caused by summer drought“; Kloekhorst 2008, 693: „drought“ (Dürre, Trockenheit).
+- § 27'''':T11: Eisenhaltige Erde?
+- § 27'''':T12: Vgl. hierzu Puhvel HED 4, 106f; Haas 2003 304f.
+- § 28'''':T13: Nach Tischler HHW 197 ist wašša seltener N.-A.Pl. von wašši- n. „Heilkraut“. Kloekhorst 2008, 982f. gibt nur wašši{HI.A} an.
 - § 31''''':46: Nach Kollation am Foto ist das Zeichen definitiv kein -na. Vielleicht ist in dieser Version hier schon le-e pa-iz-z]i zu lesen?
 - § 32''''':47: Vgl. dazu KUB 17.10 IV 17 (CTH 324.1).
 - § 32''''':48: Zeichen über Rasur.
 - § 33''''':49: Nach Kollation am Original ist das Zeichen GU4 in etwa so geschrieben wie in der Zeile vorher..
 - § 34''''':50: Vgl. zu Ergänzungen des Paragraphen KUB 17.10 Rs. IV 27-31 (CTH 324.1).
+- § 34''''':T14: Vgl. HW2 Ḫ 54 (dort auch zu {d}GÌR = SUMUQAN; vgl. dazu auch HZL S. 241); vgl. auch die Anmerkung zu KUB 17.10 Rs. IV 29 (CTH 324.1).
 - § 35''''':51: Zu der Ergänzung vgl. KUB 33.12 IV 26'.
 - § 35''''':52: Text: ZÍZ.
 - § 39''''''':53: Vor dem Bruch sind noch zwei unbeschriebene Zeilenanfänge erhalten.

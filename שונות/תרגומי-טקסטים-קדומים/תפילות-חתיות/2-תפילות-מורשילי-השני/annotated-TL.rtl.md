@@ -167,7 +167,7 @@
 ## CTH 377, § 8 – החגים
 
 ### 25
-`EZEN4{ḪI.A}-i=tta EZEN4 ITU3 EZEN4{ḪI.A} MU-aš mēanaš gimmantaš ḫamišḫandaš zenandaš auliuš mukišnašš=a EZEN4{MEŠ} INA KUR {URU}ḫatti=pat ēšzi`
+`EZEN4{ḪI.A}-i=tta EZEN4 ITU EZEN4{ḪI.A} MU-aš mēanaš gimmantaš ḫamišḫandaš zenandaš auliuš mukišnašš=a EZEN4{MEŠ} INA KUR {URU}ḫatti=pat ēšzi`
 > חגים לך: חג החודש, חגי מהלך השנה – של החורף, של האביב, של הסתיו – בהמות־אַוּלִי וחגי ההפצרה – רק בארץ חַתִּי ישנו.
 - **פירוק:** `EZEN4{ḪI.A}-i=tta` ("חגים לך"); `EZEN4 ITU` ("חג החודש"; 3 is HPM's footnote); `EZEN4{ḪI.A} MU-aš mēanaš` ("חגי מהלך השנה"); `gimmantaš ḫamišḫandaš zenandaš` ("של החורף, של האביב, של הסתיו"); `auliuš` ("בהמות־אַוּלִי"); `mukišnašš=a EZEN4{MEŠ}` ("וחגי ההפצרה"); `INA KUR {URU}ḫatti=pat ēšzi` ("רק בארץ חַתִּי ישנו").
 - **נוסחים:** ≈ AR 1:23, 4:13 (שם *ēššanzi* `עושים`).
@@ -327,7 +327,7 @@
 - **נוסחים:** ≈ AR 1:121.
 
 ### 50
-`kwedaš12=ma=z šumenzan É{ḪI.A} DINGIR{MEŠ}-KUNU arḫa warnummanzi ilališkanzi`
+`kwedaš=ma=z šumenzan É{ḪI.A} DINGIR{MEŠ}-KUNU arḫa warnummanzi ilališkanzi`
 > ואילו אלה שאת בתי הָאֵלִים שלכם לשרוף משתוקקים,
 - **פירוק:** `kwedaš=ma=z` ("ואילו אלה ש…"; 12 is HPM's footnote); `šumenzan É{ḪI.A} DINGIR{MEŠ}-KUNU` ("את בתי הָאֵלִים שלכם"); `arḫa warnummanzi` – warnu- "burn", inf. ("לשרוף"); `ilališkanzi` ("משתוקקים"; AR 1:130).
 - **הקבלה:** [equivalent] `שִׁלְחוּ בָאֵשׁ מִקְדָּשֶׁךָ` (תהלים עד:ז).
@@ -335,7 +335,7 @@
 ## CTH 377, § 15' – אלה המבקשים את רכושכם
 
 ### 51
-`kwēš=ma BIBRI{ḪI.A} GAL{ḪI.A} [ … ] KÙ.BABBAR KÙ.BABBAR.GI414 danna šanḫiškanzi`
+`kwēš=ma BIBRI{ḪI.A} GAL{ḪI.A} [ … ] KÙ.BABBAR KÙ.BABBAR.GI4 danna šanḫiškanzi`
 > ואילו אלה שאת כלי־הביברו, הגביעים […] כסף, זהב לקחת דורשים,
 - **פירוק:** `kwēš=ma` ("ואילו אלה ש…"); `BIBRI{ḪI.A} GAL{ḪI.A}` ("את כלי־הביברו, הגביעים"); `KÙ.BABBAR KÙ.BABBAR.GI4` ("כסף, זהב"; 14 is HPM's footnote); `danna šanḫiškanzi` ("לקחת דורשים").
 - **נוסחים:** ≈ AR 1:131.

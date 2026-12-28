@@ -25,7 +25,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **6** `ka-[ ... ] ḫaršalanta`
   - A Vs. II 3': `ka-[ ... ] ḫar-ša-la-an-ta`
 **7** `n=at=mu=za z[i?- ... ]`
-  - A Vs. II 4': `na-at-mu-za1 z[i?2- ... ]`
+  - A Vs. II 4': `na-at-mu-za z[i?- ... ]`
 **8** `[ ... ]`
   - A Vs. II 5': `x x[]x [] ===`
   - A : `Ende von Vs. II.`

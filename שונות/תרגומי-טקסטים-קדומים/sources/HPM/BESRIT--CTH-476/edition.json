@@ -1,0 +1,3551 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 476",
+"citation": "A. Mouton (ed.), hethiter.net/: CTH 476 (TX 07.05.2012, TRfr 15.11.2009)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4",
+"title": "§ 4",
+"hl": ""
+},
+{
+"id": "§ 5",
+"title": "§ 5",
+"hl": ""
+},
+{
+"id": "§ 6",
+"title": "§ 6",
+"hl": ""
+},
+{
+"id": "§ 7",
+"title": "§ 7",
+"hl": ""
+},
+{
+"id": "§ 8",
+"title": "§ 8",
+"hl": ""
+},
+{
+"id": "§ 9",
+"title": "§ 9",
+"hl": ""
+},
+{
+"id": "§ 10",
+"title": "§ 10",
+"hl": ""
+},
+{
+"id": "§ 11",
+"title": "§ 11",
+"hl": ""
+},
+{
+"id": "§ 12",
+"title": "§ 12",
+"hl": ""
+},
+{
+"id": "§ 13",
+"title": "§ 13",
+"hl": ""
+},
+{
+"id": "§ 14",
+"title": "§ 14",
+"hl": ""
+},
+{
+"id": "§ 15",
+"title": "§ 15",
+"hl": ""
+},
+{
+"id": "§ 16",
+"title": "§ 16",
+"hl": ""
+},
+{
+"id": "§ 17",
+"title": "§ 17",
+"hl": ""
+},
+{
+"id": "§ 18",
+"title": "§ 18",
+"hl": ""
+},
+{
+"id": "§ 19",
+"title": "§ 19",
+"hl": ""
+},
+{
+"id": "§ 20",
+"title": "§ 20",
+"hl": ""
+},
+{
+"id": "§ 21",
+"title": "§ 21",
+"hl": ""
+},
+{
+"id": "§ 22",
+"title": "§ 22",
+"hl": ""
+},
+{
+"id": "§ 23",
+"title": "§ 23",
+"hl": ""
+},
+{
+"id": "§ 24",
+"title": "§ 24",
+"hl": ""
+},
+{
+"id": "§ 25",
+"title": "§ 25",
+"hl": ""
+},
+{
+"id": "§ 26",
+"title": "§ 26",
+"hl": ""
+},
+{
+"id": "§ 27",
+"title": "§ 27",
+"hl": ""
+},
+{
+"id": "§ 28",
+"title": "§ 28",
+"hl": ""
+},
+{
+"id": "§ 29",
+"title": "§ 29",
+"hl": ""
+},
+{
+"id": "§ 30",
+"title": "§ 30",
+"hl": ""
+},
+{
+"id": "§ 31",
+"title": "§ 31",
+"hl": ""
+},
+{
+"id": "§ 32",
+"title": "§ 32",
+"hl": ""
+},
+{
+"id": "§ 33",
+"title": "§ 33",
+"hl": ""
+},
+{
+"id": "§ 34",
+"title": "§ 34",
+"hl": ""
+},
+{
+"id": "§ 35",
+"title": "§ 35",
+"hl": ""
+},
+{
+"id": "§ 36",
+"title": "§ 36",
+"hl": ""
+},
+{
+"id": "§ 37",
+"title": "§ 37",
+"hl": ""
+},
+{
+"id": "§ 38",
+"title": "§ 38",
+"hl": ""
+},
+{
+"id": "§ 39",
+"title": "§ 39",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "UMMA {I}Pāpanikri {LÚ}patili ŠA KUR {URU}Kummanni",
+"words": [],
+"mss": [
+[
+"A",
+"i 1",
+"UM-MA {I}Pa-a-pa-ni-ik-ri {LÚ}pa-ti-li ŠA KUR {URU}Kum-ma-an-ni"
+]
+],
+"tr": "Ainsi (parle) Pāpanikri, patili- du pays de Kummanni :",
+"trlang": "FR"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "mān MUNUS-za ḫarnāui ēšzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 2",
+"ma-a-an MUNUS-za ḫar-na-a-ú-i e-eš-zi"
+]
+],
+"tr": "si une femme est (destinée) à la chaise à accoucher",
+"trlang": "FR"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "nu {DUG}DÍLIM.GAL ḫarnāuwaš ḫuniktari",
+"words": [],
+"mss": [
+[
+"A",
+"i 2",
+"nu {DUG}DÍLIM.GAL ḫar-na-a-u-wa-aš ḫu-ni-ik-ta-ri"
+]
+],
+"tr": "et (que) le grand récipient DÍLIM de la chaise à accoucher craque,",
+"trlang": "FR"
+},
+{
+"n": "4",
+"sec": "§ 1",
+"hl": "",
+"master": "našma {GIŠ}GAG duwarnattari",
+"words": [],
+"mss": [
+[
+"A",
+"i 3",
+"na-aš-ma {GIŠ}GAG du-wa-ar-na-at-ta-ri"
+]
+],
+"tr": "ou bien (si) un piquet se casse,",
+"trlang": "FR"
+},
+{
+"n": "5",
+"sec": "§ 1",
+"hl": "",
+"master": "nu=za mān MUNUS-TUM nāui ḫāši",
+"words": [],
+"mss": [
+[
+"A",
+"i 4",
+"nu-za ma-a-an MUNUS-TUM na-a-ú-i ḫa-a-ši"
+]
+],
+"tr": "si la femme n’a pas encore enfanté,",
+"trlang": "FR"
+},
+{
+"n": "6",
+"sec": "§ 1",
+"hl": "",
+"master": "n=aš=kan apiya=pat an-da e-eš-zi",
+"words": [],
+"mss": [
+[
+"A",
+"i 5",
+"na-aš-kán a-pí-ia-pát an-da e-eš-zi"
+]
+],
+"tr": "(et qu’)elle est toujours là,",
+"trlang": "FR"
+},
+{
+"n": "7",
+"sec": "§ 1",
+"hl": "",
+"master": "nu {GIŠ}DUB?{ḪÁ} EGIR-pa ḫaššanzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 5",
+"nu {GIŠ}DUB?{ḪÁ} EGIR-pa ḫa-aš-ša-an-zi"
+]
+],
+"tr": "on rouvre « les tablettes ».",
+"trlang": "FR"
+},
+{
+"n": "8",
+"sec": "§ 1",
+"hl": "",
+"master": "nu namma UL šuppi",
+"words": [],
+"mss": [
+[
+"A",
+"i 6",
+"nu nam-ma Ú-UL šu-up-pí"
+]
+],
+"tr": "Elle [= la chaise à accoucher] n’(est) plus consacrée.",
+"trlang": "FR"
+},
+{
+"n": "9",
+"sec": "§ 2",
+"hl": "",
+"master": "nu {LÚ}patiliš ḫarnāu šarā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 7",
+"nu {LÚ}pa-ti-li-iš ḫar-na-a-ú ša-ra-a da-a-i"
+]
+],
+"tr": "Le patili- prend la chaise à accoucher,",
+"trlang": "FR"
+},
+{
+"n": "10",
+"sec": "§ 2",
+"hl": "",
+"master": "UNŪTĒ{MEŠ}=ya=kan kue andan",
+"words": [],
+"mss": [
+[
+"A",
+"i 8",
+"Ú-NU-TE{MEŠ}-ia-kán ku-e an-da-an"
+]
+],
+"tr": "et les objets qui (étaient) dedans,",
+"trlang": "FR"
+},
+{
+"n": "11",
+"sec": "§ 2",
+"hl": "",
+"master": "n=at šarā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 8",
+"na-at ša-ra-a da-a-i"
+]
+],
+"tr": "il les prend.",
+"trlang": "FR"
+},
+{
+"n": "12",
+"sec": "§ 2",
+"hl": "",
+"master": "n=at=kan maḫḫan KÁ-aš parā arnuzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 9",
+"na-at-kán ma-aḫ-ḫa-an KÁ-aš pa-ra-a ar-nu-zi"
+]
+],
+"tr": "Quand il les a transportés par la porte,",
+"trlang": "FR"
+},
+{
+"n": "13",
+"sec": "§ 2",
+"hl": "",
+"master": "nu KÁ-aš peran 1 MUŠEN ANA {D}Alitapara warnuzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 9",
+"nu KÁ-aš pé-ra-an 1 MUŠEN A-NA {D}A-li-ta-pa-ra wa-ar-nu-zi"
+]
+],
+"tr": "devant la porte il immole par le feu un oiseau pour Alitapara,",
+"trlang": "FR"
+},
+{
+"n": "14",
+"sec": "§ 2",
+"hl": "",
+"master": "1 MUŠEN=ma ANA DINGIR{MEŠ} URU-LIM warnuzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 11",
+"1 MUŠEN-ma A-NA DINGIR{MEŠ} URU-LIM wa-ar-nu-zi"
+]
+],
+"tr": "et il immole par le feu un (second) oiseau pour les dieux de la ville.",
+"trlang": "FR"
+},
+{
+"n": "15",
+"sec": "§ 3",
+"hl": "",
+"master": "namma ḫarnāu UNŪTĒ{MEŠ}=ya šinapšiya pēdāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 12",
+"nam-ma ḫar-na-a-ú Ú-NU-TE{MEŠ}-ia ši-na-ap-ši-ia pé-e-da-a-i"
+]
+],
+"tr": "Ensuite, il emporte la chaise à accoucher et les objets au šinapši-.",
+"trlang": "FR"
+},
+{
+"n": "16",
+"sec": "§ 3",
+"hl": "",
+"master": "n=at araḫza dammili pedi dāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 13",
+"na-at a-ra-aḫ-za dam-mi-li pé-di da-a-i"
+]
+],
+"tr": "Il les place à l’extérieur, dans un lieu inculte.",
+"trlang": "FR"
+},
+{
+"n": "17",
+"sec": "§ 3",
+"hl": "",
+"master": "nu=za=kan MUNUS-TUM andan=pat ḫāši",
+"words": [],
+"mss": [
+[
+"A",
+"i 14",
+"nu-za-kán MUNUS-TUM an-da-an-pát ḫa-a-ši"
+]
+],
+"tr": "La femme enfante à l’intérieur même.",
+"trlang": "FR"
+},
+{
+"n": "18",
+"sec": "§ 3",
+"hl": "",
+"master": "{LÚ}patiliš=(š)a ANA MUNUS-TUM kiššan tezzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 14",
+"{LÚ}pa-ti-li-iš-ša A-NA MUNUS-TUM ki-iš-ša-an te-ez-zi"
+]
+],
+"tr": "Le patili- parle ainsi à la femme :",
+"trlang": "FR"
+},
+{
+"n": "19",
+"sec": "§ 3",
+"hl": "",
+"master": "arḫa=wa=za ariya",
+"words": [],
+"mss": [
+[
+"A",
+"i 15",
+"ar-⸢ḫa-wa⸣-za a-ri-ia"
+]
+],
+"tr": "« Fais une interrogation oraculaire",
+"trlang": "FR"
+},
+{
+"n": "20",
+"sec": "§ 3",
+"hl": "",
+"master": "INA {É}karimmi=wa=(t)ta=(k)kan kuit anda šagāiš kišat",
+"words": [],
+"mss": [
+[
+"A",
+"i 16",
+"I-NA {É}ka-ri-im-mi-wa-at-ták-kán ku-it an-da ša-ga!(TA)-a-iš ki-ša-at"
+]
+],
+"tr": "sur le présage qui s’est produit pour toi dans le temple. »",
+"trlang": "FR"
+},
+{
+"n": "21",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=za arḫa ariyazi",
+"words": [],
+"mss": [
+[
+"A",
+"i 18",
+"nu-za ar-ḫa a-ri-ia-zi"
+]
+],
+"tr": "Elle fait l’interrogation oraculaire",
+"trlang": "FR"
+},
+{
+"n": "22",
+"sec": "§ 4",
+"hl": "",
+"master": "nu=(š)ši mān DINGIR-LUM kuiški kartimmiyauwanza",
+"words": [],
+"mss": [
+[
+"A",
+"i 18",
+"nu-uš-ši ma-a-an DINGIR-LUM ku-iš-ki kar-tim-mi-ia-u-wa-an-za"
+]
+],
+"tr": "et si quelque divinité (est) en colère contre elle,",
+"trlang": "FR"
+},
+{
+"n": "23",
+"sec": "§ 4",
+"hl": "",
+"master": "n=an=za šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"i 19",
+"na-an-za ši-pa-an-ti"
+]
+],
+"tr": "elle lui fait une offrande.",
+"trlang": "FR"
+},
+{
+"n": "24",
+"sec": "§ 4",
+"hl": "",
+"master": "namma 2 {DUG}DÍLIM.GAL ḫarnāuwaš iyazi",
+"words": [],
+"mss": [
+[
+"A",
+"i 19",
+"nam-ma 2 {DUG}DÍLIM.GAL ḫar-na-a-ú-wa-aš i-ia-zi"
+]
+],
+"tr": "En outre, il apprête deux grands récipients DÍLIM de la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "25",
+"sec": "§ 4",
+"hl": "",
+"master": "NAKTAMMA=ya=šmaš 2 {DUG}DÍLIM.GAL iyazi",
+"words": [],
+"mss": [
+[
+"A",
+"i 20",
+"NA-AK-TÁM-MA-ia-aš-ma-aš 2 {DUG}DÍLIM.GAL i-ia-zi"
+]
+],
+"tr": "Il apprête un couvercle pour les deux grands récipients DÍLIM.",
+"trlang": "FR"
+},
+{
+"n": "26",
+"sec": "§ 4",
+"hl": "",
+"master": "4 {GIŠ}GAG{ḪÁ}=ya iyazi",
+"words": [],
+"mss": [
+[
+"A",
+"i 21",
+"4 {GIŠ}GAG{ḪÁ}-ia i-ia-zi"
+]
+],
+"tr": "Il apprête quatre piquets.",
+"trlang": "FR"
+},
+{
+"n": "27",
+"sec": "§ 5",
+"hl": "",
+"master": "nu 2 {GIŠ}BANŠUR dāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 22",
+"nu 2 {GIŠ}BANŠUR da-a-i"
+]
+],
+"tr": "Il place deux tables.",
+"trlang": "FR"
+},
+{
+"n": "28",
+"sec": "§ 5",
+"hl": "",
+"master": "nu=(š)šan ANA 1 {GIŠ}BANŠUR 1 {DUG}DÍLIM.GAL ḫarnāui 2 {GIŠ}GAG=ya dāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 22",
+"nu-uš-ša-an A-NA 1 {GIŠ}BANŠUR 1 {DUG}DÍLIM.GAL ḫar-na-a-ú-i 2 {GIŠ}GAG-ia da-a-i"
+]
+],
+"tr": "Près d’une table, il place un grand récipient DÍLIM pour une chaise à accoucher et deux piquets.",
+"trlang": "FR"
+},
+{
+"n": "29",
+"sec": "§ 5",
+"hl": "",
+"master": "namma=ya=(š)šan ANA 1 {GIŠ}BANŠUR 1 {DUG}DÍLIM.GAL ḫarnāui 2 {GIŠ}GAG=ya dāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 23",
+"nam-ma-ia-aš-ša-an A-NA 1 {GIŠ}BANŠUR 1 {DUG}DÍLIM.GAL ḫar-na-a-ú-i 2 {GIŠ}GAG-ia da-a-i"
+]
+],
+"tr": "Ensuite, il place près de l’(autre) table un grand récipient DÍLIM pour une chaise à accoucher et deux piquets.",
+"trlang": "FR"
+},
+{
+"n": "30",
+"sec": "§ 6",
+"hl": "",
+"master": "namma IŠTU 2 MUŠEN ḫarnāui {GIŠ}GAG{ḪÁ}=ya kuiuš=(š)a arḫayan išḫarnumaizzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 25",
+"nam-ma IŠ-TU 2 MUŠEN ḫar-na-a-ú-i {GIŠ}GAG{ḪÁ}-ia ku-i-uš-ša ar-ḫa-ia-an iš-ḫar-nu-ma-iz-zi"
+]
+],
+"tr": "Ensuite, pour (chaque) chaise à accoucher il badigeonne du sang de deux oiseaux chaque piquet.",
+"trlang": "FR"
+},
+{
+"n": "31",
+"sec": "§ 6",
+"hl": "",
+"master": "ūzziya=ya ḫarnāu peran 2=ŠU IŠTU 2 UDU 4 MUŠEN=ya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"i 26",
+"u-uz-zi-ia-ia ḫar-na-a-ú pé-ra-an 2-ŠU IŠ-TU 2 UDU 4 MUŠEN-ia ši-pa-an-ti"
+]
+],
+"tr": "Devant la chaise à accoucher, il fait deux fois l’offrande de deux moutons et de quatre oiseaux en guise d’uzzi-.",
+"trlang": "FR"
+},
+{
+"n": "32",
+"sec": "§ 7",
+"hl": "",
+"master": "n=ašta UDU{ḪÁ} markanzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 28",
+"na-aš-ta UDU{ḪÁ} mar-kán-zi"
+]
+],
+"tr": "On débite les moutons.",
+"trlang": "FR"
+},
+{
+"n": "33",
+"sec": "§ 7",
+"hl": "",
+"master": "maḫḫan=ma {UZU}Ì zēari",
+"words": [],
+"mss": [
+[
+"A",
+"i 28",
+"ma-aḫ-ḫa-an-ma {UZU}Ì zé-e-a-ri"
+]
+],
+"tr": "Quand la graisse a cuit,",
+"trlang": "FR"
+},
+{
+"n": "34",
+"sec": "§ 7",
+"hl": "",
+"master": "nu zēyantet šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"i 29",
+"nu zé-e-ia-an-te-et ši-pa-an-ti"
+]
+],
+"tr": "il fait l’offrande des viandes cuites.",
+"trlang": "FR"
+},
+{
+"n": "35",
+"sec": "§ 7",
+"hl": "",
+"master": "nu DINGIR{MEŠ} 2-TA.ÀM kalutezzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 30",
+"nu DINGIR{MEŠ} 2-TA.ÀM ka-lu-te-ez-zi"
+]
+],
+"tr": "Il célèbre deux fois les divinités de manière groupée.",
+"trlang": "FR"
+},
+{
+"n": "36",
+"sec": "§ 8",
+"hl": "",
+"master": "namma ḫarnāu UZU.UDU NINDA{ḪÁ}=ya kueuš paršiyanniškit",
+"words": [],
+"mss": [
+[
+"A",
+"i 31",
+"nam-ma ḫar-na-a-ú UZU.UDU NINDA{ḪÁ}-ia ku-e-uš pár-ši-ia-an-ni-iš-ki-it"
+]
+],
+"tr": "Ensuite, la chaise à accoucher, la viande de mouton et les pains qu’il a rompus,",
+"trlang": "FR"
+},
+{
+"n": "37",
+"sec": "§ 8",
+"hl": "",
+"master": "n=aš šarā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 32",
+"na-aš ša-ra-a da-a-i"
+]
+],
+"tr": "il les prend",
+"trlang": "FR"
+},
+{
+"n": "38",
+"sec": "§ 8",
+"hl": "",
+"master": "n=aš šinapšiya pēdāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 32",
+"na-aš ši-na-ap-ši-ia pé-e-da-a-i"
+]
+],
+"tr": "et il les emporte au šinapši-.",
+"trlang": "FR"
+},
+{
+"n": "39",
+"sec": "§ 8",
+"hl": "",
+"master": "n=aš ḫūprušḫiya ZAG-az dapuša dāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 33",
+"na-aš ḫu-u-up-ru-uš-ḫi-ia ZAG-az da-pu-ša da-a-i"
+]
+],
+"tr": "Il les place à côté du récipient hūprušhi-, à droite.",
+"trlang": "FR"
+},
+{
+"n": "40",
+"sec": "§ 9",
+"hl": "",
+"master": "nu šinapšiya 2-TA.ÀM ūzziya IŠTU 2 UDU 4 MUŠEN=ya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"i 34",
+"nu ši-na-ap-ši-ia 2-TA.ÀM u-uz-zi-ia IŠ-TU 2 UDU 4 MUŠEN-ia ši-pa-an-ti"
+]
+],
+"tr": "Dans le šinapši-, il fait deux fois l’offrande de deux moutons et de quatre oiseaux en guise d’uzzi-.",
+"trlang": "FR"
+},
+{
+"n": "41",
+"sec": "§ 9",
+"hl": "",
+"master": "n=ašta UDU{ḪÁ} markanzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 35",
+"na-aš-ta UDU{ḪÁ} mar-kán-zi"
+]
+],
+"tr": "On débite les moutons.",
+"trlang": "FR"
+},
+{
+"n": "42",
+"sec": "§ 9",
+"hl": "",
+"master": "maḫḫan=ma {UZU}Ì zēari",
+"words": [],
+"mss": [
+[
+"A",
+"i 36",
+"ma-aḫ-ḫa-an-ma {UZU}Ì zé-e-a-ri"
+]
+],
+"tr": "Quand la graisse a cuit,",
+"trlang": "FR"
+},
+{
+"n": "43",
+"sec": "§ 9",
+"hl": "",
+"master": "nu zēāntet šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"i 36",
+"nu zé-e-a-an-te-et ši-pa-an-ti"
+]
+],
+"tr": "il fait l’offrande des viandes cuites.",
+"trlang": "FR"
+},
+{
+"n": "44",
+"sec": "§ 9",
+"hl": "",
+"master": "nu DINGIR{MEŠ} 2-TA.ÀM kalutezzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 37",
+"nu DINGIR{MEŠ} 2-TA.ÀM ka-lu-te-ez-zi"
+]
+],
+"tr": "Il célèbre deux fois les divinités de manière groupée.",
+"trlang": "FR"
+},
+{
+"n": "45",
+"sec": "§ 10",
+"hl": "",
+"master": "nu ŠA 4 UDU{ḪÁ} {UZU}Ì NINDA{ḪÁ}=ya kueuš paršiyanniškit",
+"words": [],
+"mss": [
+[
+"A",
+"i 38",
+"nu ŠA 4 UDU{ḪÁ} {UZU}Ì NINDA{ḪÁ}-ia ku-e-uš pár-ši-ia-an-ni-iš-ki-it"
+]
+],
+"tr": "La graisse des quatre moutons et les pains qu’il avait rompus,",
+"trlang": "FR"
+},
+{
+"n": "46",
+"sec": "§ 10",
+"hl": "",
+"master": "n=aš ANA DINGIR-LIM EGIR-pa ḫingazi",
+"words": [],
+"mss": [
+[
+"A",
+"i 39",
+"na-aš A-NA DINGIR-LIM EGIR-pa ḫi-in-ga-zi"
+]
+],
+"tr": "il les dédie à nouveau à la divinité.",
+"trlang": "FR"
+},
+{
+"n": "47",
+"sec": "§ 10",
+"hl": "",
+"master": "ḫarnāu=(w)a ANA DINGIR-LIM EGIR-pa ḫingazi",
+"words": [],
+"mss": [
+[
+"A",
+"i 39",
+"ḫar-na-a-ú-wa A-NA DINGIR-LIM EGIR-pa ḫi-in-ga-zi"
+]
+],
+"tr": "La chaise à accoucher aussi, il (la) dédie à nouveau à la divinité",
+"trlang": "FR"
+},
+{
+"n": "48",
+"sec": "§ 10",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A",
+"i 40",
+"nu ki-iš-ša-an me-ma-i"
+]
+],
+"tr": "et il parle ainsi :",
+"trlang": "FR"
+},
+{
+"n": "49",
+"sec": "§ 10",
+"hl": "",
+"master": "mān=wa AMA=KA našma ABU=KA appezziaz kuitki waštanuwan ḫarkanzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 41",
+"ma-a-an-wa AMA-KA na-aš-ma A-BU-KA ap-pé-ez-zi-az ku-it-ki wa-aš-ta-nu-wa-an ḫar-kán-zi"
+]
+],
+"tr": "« Si ta mère ou ton père a, par la suite, permis la perpétration (de) quelque faute",
+"trlang": "FR"
+},
+{
+"n": "50",
+"sec": "§ 10",
+"hl": "",
+"master": "našma=wa zik kā parā ḫandanni našma zašḫit kuitki waštanuwan ḫarta",
+"words": [],
+"mss": [
+[
+"A",
+"i 42",
+"na-aš-ma-wa zi-ik ka-a pa-ra-a ḫa-an-da-an-ni na-aš-ma za-aš-ḫi-it ku-it-ki wa-aš-ta-nu-wa-an ḫar-ta"
+]
+],
+"tr": "ou bien (si) toi, ici, dans la providence ou en rêve, tu as permis la perpétration (de) quelque faute,",
+"trlang": "FR"
+},
+{
+"n": "51",
+"sec": "§ 10",
+"hl": "",
+"master": "nu ḫarnāuš ḫūniktat",
+"words": [],
+"mss": [
+[
+"A",
+"i 44",
+"nu ḫar-na-a-uš ḫu-u-ni-ik-ta-at"
+]
+],
+"tr": "la chaise d’accouchement a craqué",
+"trlang": "FR"
+},
+{
+"n": "52",
+"sec": "§ 10",
+"hl": "",
+"master": "{GIŠ}GAG{ḪÁ}=ma=wa duwarnaddat",
+"words": [],
+"mss": [
+[
+"A",
+"i 45",
+"{GIŠ}GAG{ḪÁ}-ma-wa du-wa-ar-na-ad-da-at"
+]
+],
+"tr": "et les piquets ont cassé,",
+"trlang": "FR"
+},
+{
+"n": "53",
+"sec": "§ 10",
+"hl": "",
+"master": "kinun=a=wa kāša DINGIR-LUM 2-TA.ÀM šarnikta",
+"words": [],
+"mss": [
+[
+"A",
+"i 45",
+"ki-nu-na-wa ka-a-ša DINGIR-LUM 2-TA.ÀM šar-ni-ik-ta"
+]
+],
+"tr": "Maintenant, ô divinité !, elle [= la commanditaire du rituel] vient de payer pour la deuxième fois (sa faute),",
+"trlang": "FR"
+},
+{
+"n": "54",
+"sec": "§ 10",
+"hl": "",
+"master": "nu BĒL SÍSKUR parkuiš namma ēšdu",
+"words": [],
+"mss": [
+[
+"A",
+"i 47",
+"nu BE-EL SÍSKUR pár-ku-iš nam-ma e-eš-du"
+]
+],
+"tr": "que la commanditaire du rituel soit de nouveau pure ! »",
+"trlang": "FR"
+},
+{
+"n": "55",
+"sec": "§ 11",
+"hl": "",
+"master": "nekuz meḫur=ma šinapšiyaš šer 2 šeḫelliškiuš pāi",
+"words": [],
+"mss": [
+[
+"A",
+"i 48",
+"ne-ku-uz me-ḫur-ma ši-na-ap-ši-ia-aš še-er 2 še-ḫe-el-li-iš-ki-uš pa-a-i"
+]
+],
+"tr": "Le soir, elle donne deux šehelliški- au sujet du šinapši-.",
+"trlang": "FR"
+},
+{
+"n": "56",
+"sec": "§ 11",
+"hl": "",
+"master": "ŠA šeḫelliški=ma MELQĒZU kiššan",
+"words": [],
+"mss": [
+[
+"A",
+"i 49",
+"ŠA še-ḫe-el-li-iš-ki-ma ME-EL-QÉ-ZU ki-iš-ša-an"
+]
+],
+"tr": "L’ensemble des offrandes des šehelliški- (sont) les suivantes :",
+"trlang": "FR"
+},
+{
+"n": "57",
+"sec": "§ 11",
+"hl": "",
+"master": "2 {SÍG}kišriš 4 {TÚG}kureššar 2 tarpālaš SÍG SA5 2 tarpālaš SÍG ZA.GÌN 2 GÍN KÙ.BABBAR 2 zapzagai=ya",
+"words": [],
+"mss": [
+[
+"A",
+"i 50",
+"2 {SÍG}ki-iš-ri-iš 4 {TÚG}ku-re-eš-šar 2 tar-pa-a-la-aš SÍG SA5 2 tar-pa-a-la-aš SÍG ZA.GÌN 2 GÍN KÙ.BABBAR 2 za-ap-za-ga-i-ia"
+]
+],
+"tr": "deux kišri-, quatre kureššar, deux tarpāla- de laine rouge, deux tarpāla- de laine bleue, deux sicles d’argent (et) deux objets en verre.",
+"trlang": "FR"
+},
+{
+"n": "58",
+"sec": "§ 11",
+"hl": "",
+"master": "n=at šer BĒL SÍSKUR šiyan ḫarzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 52",
+"na-at še-er BE-EL SÍSKUR ši-ia-an ḫar-zi"
+]
+],
+"tr": "La commanditaire du rituel les maintient scellés.",
+"trlang": "FR"
+},
+{
+"n": "59",
+"sec": "§ 11",
+"hl": "",
+"master": "2 {DUG}DÍLIM.GAL Ì.DÙG.GA 2 {DUG}GAL Ì.GIŠ 2 {DUG}GAL LÀL 40 NINDA.SIG{ḪÁ} 2 NINDA ān 2 {DUG}ḫūppar GEŠTIN 2 {DUG}ÚTUL paršūr INA U4.2.KAM=ma 2 tuḫalzi šipandanzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 53",
+"2 {DUG}DÍLIM.GAL Ì.DÙG.GA 2 {DUG}GAL Ì.GIŠ 2 {DUG}GAL LÀL 40 NINDA.SIG{ḪÁ} 2 NINDA a-a-an 2 {DUG}ḫu-u-up-pár GEŠTIN 2 {DUG}ÚTUL pár-šu-u-ur I-NA U4.2.KAM-ma 2 tu-ḫal-zi ši-pa-an-da-an-zi"
+]
+],
+"tr": "On sacrifie deux grands récipients DÍLIM d’huile fine, deux coupes d’huile (de sésame), deux coupes de miel, quarante pains plats, deux pains chauds, deux récipients hūppar de vin, deux récipients de paršūr, et, le deuxième jour, deux tuhalzi-.",
+"trlang": "FR"
+},
+{
+"n": "60",
+"sec": "§ 11",
+"hl": "",
+"master": "n=ašta apāš U4-az ištarna paizzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 57",
+"na-aš-ta a-pa-a-aš U4-az iš-tar-na pa-iz-zi"
+]
+],
+"tr": "Ce jour passe pendant ce temps.",
+"trlang": "FR"
+},
+{
+"n": "61",
+"sec": "§ 12",
+"hl": "",
+"master": "INA U4.3.KAM=ma gangati pianzi",
+"words": [],
+"mss": [
+[
+"A",
+"i 58",
+"I-NA U4.3.KAM-ma ga-an-ga-ti pí-an-zi"
+]
+],
+"tr": "Le troisième jour, on fait l’offrande de légumes.",
+"trlang": "FR"
+},
+{
+"n": "62",
+"sec": "§ 13",
+"hl": "",
+"master": "nu EN{MEŠ} SÍSKUR šinapšiya pānzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 1",
+"nu EN{MEŠ} SÍSKUR ši-na-ap-ši-ia pa-a-an-zi"
+]
+],
+"tr": "Les commanditaires du rituel vont au šinapši-.",
+"trlang": "FR"
+},
+{
+"n": "63",
+"sec": "§ 13",
+"hl": "",
+"master": "nu 2 MUŠEN ḫaratni wašduli warnuwanzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 2",
+"nu 2 MUŠEN ḫa-ra-at-ni wa-aš-du-li wa-ar-nu-wa-an-zi"
+]
+],
+"tr": "Ils immolent par le feu deux oiseaux pour l’offense (et) pour la faute.",
+"trlang": "FR"
+},
+{
+"n": "64",
+"sec": "§ 13",
+"hl": "",
+"master": "1 SILA4=ma enumašši warnuwanzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 3",
+"1 SILA4-ma e-nu-ma-aš-ši wa-ar-nu-wa-an-zi"
+]
+],
+"tr": "Ils immolent par le feu un agneau en guise d’enumašši-.",
+"trlang": "FR"
+},
+{
+"n": "65",
+"sec": "§ 14",
+"hl": "",
+"master": "nekuz meḫur=ma NINDA.GUR4.RA šuniyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 4",
+"ne-ku-uz me-ḫur-ma NINDA.GUR4.RA šu-ni-ia-an-zi"
+]
+],
+"tr": "Le soir, on remplit un pain ordinaire",
+"trlang": "FR"
+},
+{
+"n": "66",
+"sec": "§ 14",
+"hl": "",
+"master": "DUMU=ya šuppiyaḫḫanzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 5",
+"DUMU-ia šu-up-pí-ia-aḫ-ḫa-an-zi"
+]
+],
+"tr": "et on consacre l’enfant.",
+"trlang": "FR"
+},
+{
+"n": "67",
+"sec": "§ 15",
+"hl": "",
+"master": "INA U4.4.KAM=ma šinapši šuppiyaḫḫanzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 6",
+"I-NA U4.4.KAM-ma ši-na-ap-ši šu-up-pí-ia-aḫ-ḫa-an-zi"
+]
+],
+"tr": "Le quatrième jour, on consacre le šinapši-.",
+"trlang": "FR"
+},
+{
+"n": "68",
+"sec": "§ 15",
+"hl": "",
+"master": "n=ašta 1 UDU addaš DINGIR{MEŠ}-aš šipandanzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 7",
+"na-aš-ta 1 UDU ad-da-aš DINGIR{MEŠ}-aš ši-pa-an-da-an-zi"
+]
+],
+"tr": "On sacrifie un mouton pour les divinités du père.",
+"trlang": "FR"
+},
+{
+"n": "69",
+"sec": "§ 15",
+"hl": "",
+"master": "nekuz meḫur=ma DINGIR-LUM anda udanzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 8",
+"ne-ku-uz me-ḫur-ma DINGIR-LUM an-da ú-da-an-zi"
+]
+],
+"tr": "Le soir, on amène la divinité.",
+"trlang": "FR"
+},
+{
+"n": "70",
+"sec": "§ 15",
+"hl": "",
+"master": "n=an maḫḫan KÁ É-TIM arnuwanzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 9",
+"na-an ma-aḫ-ḫa-an KÁ É-TIM ar-nu-wa-an-zi"
+]
+],
+"tr": "Quand on la transporte à la porte de la maison,",
+"trlang": "FR"
+},
+{
+"n": "71",
+"sec": "§ 15",
+"hl": "",
+"master": "nu=zan damaīš {LÚ}patiliš kupaḫin tarnāi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 10",
+"nu-za-an da-ma-i-iš {LÚ}pa-ti-li-iš ku-pa-ḫi-in tar-na-a-i"
+]
+],
+"tr": "un autre patili- laisse le kupahi-.",
+"trlang": "FR"
+},
+{
+"n": "72",
+"sec": "§ 15",
+"hl": "",
+"master": "nu ANA DINGIR-LIM menaḫḫanda pūriya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"ii 11",
+"nu A-NA DINGIR-LIM me-na-aḫ-ḫa-an-da pu-u-ri-ia ši-pa-an-ti"
+]
+],
+"tr": "Face à la divinité, il fait une offrande en guise de pūri-.",
+"trlang": "FR"
+},
+{
+"n": "73",
+"sec": "§ 15",
+"hl": "",
+"master": "nu=(š)ši=kan DINGIR-LAM arḫa dāi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 12",
+"nu-uš-ši-kán DINGIR-LAM ar-ḫa da-a-i"
+]
+],
+"tr": "Il lui retire la divinité",
+"trlang": "FR"
+},
+{
+"n": "74",
+"sec": "§ 15",
+"hl": "",
+"master": "n=an=kan É-ri anda udāi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 13",
+"na-an-kán É-ri an-da ú-da-a-i"
+]
+],
+"tr": "et l’emmène dans la maison.",
+"trlang": "FR"
+},
+{
+"n": "75",
+"sec": "§ 16",
+"hl": "",
+"master": "nu 2 {GIŠ}irimpi SÍG SA5 SÍG ZA.GÌN SÍG ṢALITTA kue anda išḫiyan",
+"words": [],
+"mss": [
+[
+"A",
+"ii 14",
+"nu 2 {GIŠ}i-ri-im-pí SÍG SA5 SÍG ZA.GÌN SÍG ṢA-LI-IT-TA ku-e an-da iš-ḫi-ia-an"
+]
+],
+"tr": "Deux (branches de) cèdre, lesquelles (sont) entrelacées (avec) de la laine rouge, de la laine bleue (et) de la laine noire.",
+"trlang": "FR"
+},
+{
+"n": "76",
+"sec": "§ 16",
+"hl": "",
+"master": "nu 2 {NINDA}zipinni n=uš ŠA {D}IM {D}ḫepat=ya šarā ašešanzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 16",
+"nu 2 {NINDA}zi-pí-in-ni nu-uš ŠA {D}IM {D}ḫé-pát-ia ša-ra-a a-še-ša-an-zi"
+]
+],
+"tr": "Deux pains zipinni-. On dépose (ceux) du dieu de l’orage et de Hepat.",
+"trlang": "FR"
+},
+{
+"n": "77",
+"sec": "§ 16",
+"hl": "",
+"master": "ŠAPAL 2 {NINDA}zinnipi=aš=ma kuedaniya 7 {NINDA}iduriš kitta",
+"words": [],
+"mss": [
+[
+"A",
+"ii 17",
+"ŠA-PAL 2 {NINDA}zi-in-ni-pí-aš-ma ku-e-da-ni-ia 7 {NINDA}i-du-ri-iš ki-it-ta"
+]
+],
+"tr": "Sous chacun des deux pains zipinni-, sept pains iduri- sont déposés.",
+"trlang": "FR"
+},
+{
+"n": "78",
+"sec": "§ 16",
+"hl": "",
+"master": "iškiša=šmaš EGIR-an kuddaz 2 NINDA naḫḫitin kianta",
+"words": [],
+"mss": [
+[
+"A",
+"ii 18",
+"iš-ki-ša-aš-ma-aš EGIR-an ku-ud-da-az 2 ⸢NINDA⸣ na-aḫ-ḫi-ti-in ki-an-ta"
+]
+],
+"tr": "Derrière eux, derrière le mur, deux pains nahhiti- sont déposés.",
+"trlang": "FR"
+},
+{
+"n": "79",
+"sec": "§ 17",
+"hl": "",
+"master": "namma 1 {GIŠ}irimpi [Š]A {D}IM zipinni ZAG-az dāi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 20",
+"nam-ma 1 {GIŠ}i-ri-im-pí [Š]A {D}IM zi-pí-in-ni ZAG-az da-a-i"
+]
+],
+"tr": "Ensuite, il dépose à droite une (branche de) cèdre (et) un zipinni- du dieu de l’orage",
+"trlang": "FR"
+},
+{
+"n": "80",
+"sec": "§ 17",
+"hl": "",
+"master": "1 {GIŠ}irimpi=ma ŠA {D}Ḫepat zipinni ZAG-az dāi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 21",
+"1 {GIŠ}i-ri-im-pí-ma ŠA {D}Ḫé-pát zi-pí-in-ni ZAG-az da-a-i"
+]
+],
+"tr": "et il dépose à droite une (branche de) cèdre (et) un zipinni- de Hepat.",
+"trlang": "FR"
+},
+{
+"n": "81",
+"sec": "§ 18",
+"hl": "",
+"master": "nu=(š)šan ANA 1 {GI}kurtāli ½ PA ZÍZ išḫūwan",
+"words": [],
+"mss": [
+[
+"A",
+"ii 23",
+"nu-uš-ša-an A-NA 1 {GI}kur-ta-a-li ½ PA ZÍZ iš-ḫu-u-wa-an"
+]
+],
+"tr": "Dans un container kurtāli- en vannerie, une demi-mesure PARISUM d’épeautre (est) versée.",
+"trlang": "FR"
+},
+{
+"n": "82",
+"sec": "§ 18",
+"hl": "",
+"master": "šer=ma=(š)šan 1 GA.KIN.AG TUR {GIŠ}PÈŠ tanḫareš=?(š)a 1 {SÍG}kišreš 1 tarpālaš SÍG ZA.GÌN 1 tarpālaš SÍG SA5 1 TUTITTUM KÙ.BABBAR ŠA ½ GÍN 1 {TÚG}ku[r]eššar kittari",
+"words": [],
+"mss": [
+[
+"A",
+"ii 24",
+"še-er-ma-aš-ša-an 1 GA.KIN.AG TUR {GIŠ}PÈŠ ta-an-ḫa-re-eš-ša 1 {SÍG}ki-iš-re-eš 1 tar-pa-a-la-aš SÍG ZA.GÌN 1 tar-pa-a-la-aš SÍG SA5 1 TU-TI-IT-TUM KÙ.BABBAR ŠA ½ GÍN 1 {TÚG}ku-[r]e-eš-šar ki-it-ta-ri"
+]
+],
+"tr": "Au-dessus, un petit fromage, une figue tanhari-, un kišri-, un tarpāla- de laine bleue (et) un tarpāla- de laine rouge, un pectoral en argent d’un demi-sicle (et) un kureššar sont déposés.",
+"trlang": "FR"
+},
+{
+"n": "83",
+"sec": "§ 19",
+"hl": "",
+"master": "ANA {DUG}ÁB×A=ya kattan 1 {SÍG}kišriš 1 GADA QATI ½ GÍN KÙ.BABBAR 1 GA.KIN.AG TUR kittari",
+"words": [],
+"mss": [
+[
+"A",
+"ii 27",
+"A-NA {DUG}ÁB×A-ia kat-ta-an 1 {SÍG}ki-iš-ri-iš 1 GADA QA-TI ½ GÍN KÙ.BABBAR 1 GA.KIN.AG TUR ki-it-ta-ri"
+]
+],
+"tr": "Sous une aiguière, un kišri-, un torchon à main, un demi-sicle d’argent (et) un petit fromage sont déposés.",
+"trlang": "FR"
+},
+{
+"n": "84",
+"sec": "§ 19",
+"hl": "",
+"master": "14 {GIŠ}zuppāri",
+"words": [],
+"mss": [
+[
+"A",
+"ii 29",
+"14 {GIŠ}zu-up-pa-a-ri"
+]
+],
+"tr": "Quatorze torches.",
+"trlang": "FR"
+},
+{
+"n": "85",
+"sec": "§ 19",
+"hl": "",
+"master": "n=at IŠTU SÍG anda išḫiyan",
+"words": [],
+"mss": [
+[
+"A",
+"ii 29",
+"na-at IŠ-TU SÍG an-da iš-ḫi-ia-an"
+]
+],
+"tr": "Elles (sont) enveloppées avec de la laine",
+"trlang": "FR"
+},
+{
+"n": "86",
+"sec": "§ 19",
+"hl": "",
+"master": "n=at ANA {D}IM ZAG-az dāi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 30",
+"na-at A-NA {D}IM ZAG-az da-a-i"
+]
+],
+"tr": "et il les dépose à droite du dieu de l’orage.",
+"trlang": "FR"
+},
+{
+"n": "87",
+"sec": "§ 20",
+"hl": "",
+"master": "7 {GIŠ}BANŠUR AD.KID",
+"words": [],
+"mss": [
+[
+"A",
+"ii 31",
+"7 {GIŠ}BANŠUR AD.KID"
+]
+],
+"tr": "Sept tables en vannerie.",
+"trlang": "FR"
+},
+{
+"n": "88",
+"sec": "§ 20",
+"hl": "",
+"master": "nu=(š)šan kuwapitta 1 NINDA EMṢU kitta",
+"words": [],
+"mss": [
+[
+"A",
+"ii 31",
+"nu-uš-ša-an ku-wa-pí-it-ta 1 NINDA EM-ṢÚ ki-it-ta"
+]
+],
+"tr": "Là où un pain aigre est déposé,",
+"trlang": "FR"
+},
+{
+"n": "89",
+"sec": "§ 20",
+"hl": "",
+"master": "NINDA EMṢU=ma=(š)šan šer 1 {NINDA}šēnaš 1 {NINDA}ampūraš kitta",
+"words": [],
+"mss": [
+[
+"A",
+"ii 32",
+"NINDA EM-ṢÚ-ma-aš-ša-an še-er 1 {NINDA}še-e-na-aš 1 {NINDA}am-pu-u-ra-aš ki-it-ta"
+]
+],
+"tr": "sur le pain aigre, un pain šēna- (et) un pain ampūra- (sont) déposés.",
+"trlang": "FR"
+},
+{
+"n": "90",
+"sec": "§ 21",
+"hl": "",
+"master": "7 {GIŠ}GANNUM AD.KID",
+"words": [],
+"mss": [
+[
+"A",
+"ii 34",
+"7 {GIŠ}GA-AN-NU-UM AD.KID"
+]
+],
+"tr": "Sept supports de vase en vannerie.",
+"trlang": "FR"
+},
+{
+"n": "91",
+"sec": "§ 21",
+"hl": "",
+"master": "šer=ma=(š)šan 7 {GIŠ}MA.SÁ.AB kitta",
+"words": [],
+"mss": [
+[
+"A",
+"ii 34",
+"še-er-ma-aš-ša-an 7 {GIŠ}MA.SÁ.AB ki-it-ta"
+]
+],
+"tr": "Sur (eux), sept paniers sont déposés.",
+"trlang": "FR"
+},
+{
+"n": "92",
+"sec": "§ 21",
+"hl": "",
+"master": "nu=(š)šan {GIŠ}INBĪ{ḪÁ} išḫūwan",
+"words": [],
+"mss": [
+[
+"A",
+"ii 35",
+"nu-uš-ša-an {GIŠ}IN-BI{ḪÁ} iš-ḫu-u-wa-an"
+]
+],
+"tr": "Des fruits (y) sont déversés.",
+"trlang": "FR"
+},
+{
+"n": "93",
+"sec": "§ 21",
+"hl": "",
+"master": "7 {GIŠ}ariyala AD.KID=ya",
+"words": [],
+"mss": [
+[
+"A",
+"ii 36",
+"7 {GIŠ}a-ri-ia-la AD.KID-ia"
+]
+],
+"tr": "Sept ariyala- de vannerie.",
+"trlang": "FR"
+},
+{
+"n": "94",
+"sec": "§ 21",
+"hl": "",
+"master": "n=at IŠTU {GIŠ}INBĪ : šūwān",
+"words": [],
+"mss": [
+[
+"A",
+"ii 36",
+"na-at IŠ-TU {GIŠ}IN-BI : šu-u-wa-a-an"
+]
+],
+"tr": "Ils (sont) remplis de fruits.",
+"trlang": "FR"
+},
+{
+"n": "95",
+"sec": "§ 22",
+"hl": "",
+"master": "7 ANŠE.KUR.RA GIR4 7 GU4 GIR4 7 MUŠEN GIR4 7 {DUG}pulluriya",
+"words": [],
+"mss": [
+[
+"A",
+"ii 38",
+"7 ANŠE.KUR.RA GIR4 7 GU4 GIR4 7 MUŠEN GIR4 7 {DUG}pu-ul-lu-ri-ia"
+]
+],
+"tr": "Sept chevaux de céramique, sept bœufs de céramique, sept oiseaux de céramique, sept récipients pulluri(ya)-.",
+"trlang": "FR"
+},
+{
+"n": "96",
+"sec": "§ 22",
+"hl": "",
+"master": "n=at IŠTU LÀL šūwan",
+"words": [],
+"mss": [
+[
+"A",
+"ii 39",
+"na-at IŠ-TU LÀL šu-u-wa-an"
+]
+],
+"tr": "Ils (sont) remplis de miel.",
+"trlang": "FR"
+},
+{
+"n": "97",
+"sec": "§ 22",
+"hl": "",
+"master": "šer=ma=at=kan IŠTU {GIŠ}PÈŠ ištappan",
+"words": [],
+"mss": [
+[
+"A",
+"ii 39",
+"še-er-ma-at-kán IŠ-TU {GIŠ}PÈŠ iš-tap-pa-an"
+]
+],
+"tr": "Ils (sont) recouverts de figues.",
+"trlang": "FR"
+},
+{
+"n": "98",
+"sec": "§ 22",
+"hl": "",
+"master": "7 {DUG}KUKUB GEŠTIN=ya šūwan",
+"words": [],
+"mss": [
+[
+"A",
+"ii 40",
+"7 {DUG}KU-KU-UB GEŠTIN-ia šu-u-wa-an"
+]
+],
+"tr": "Sept cruches remplies de vin.",
+"trlang": "FR"
+},
+{
+"n": "99",
+"sec": "§ 22",
+"hl": "",
+"master": "šer=ma=at=kan IŠTU {GIŠ}PÈŠ ištappan",
+"words": [],
+"mss": [
+[
+"A",
+"ii 41",
+"še-er-ma-at-kán IŠ-TU {GIŠ}PÈŠ iš-tap-pa-an"
+]
+],
+"tr": "Elles (sont) recouvertes de figues.",
+"trlang": "FR"
+},
+{
+"n": "100",
+"sec": "§ 22",
+"hl": "",
+"master": "14 {DUG}purpuriš ŠÀ.BA 7 {DUG}purpuriš IŠTU Ì.DÙG.GA šūwan",
+"words": [],
+"mss": [
+[
+"A",
+"ii 41",
+"14 {DUG}pur-pu-ri-iš ŠÀ.BA 7 {DUG}pur-pu-ri-iš IŠ-TU Ì.DÙG.GA šu-u-wa-an"
+]
+],
+"tr": "Quatorze récipients purpuri- dont sept récipients purpuri- remplis d’huile fine",
+"trlang": "FR"
+},
+{
+"n": "101",
+"sec": "§ 22",
+"hl": "",
+"master": "7 {DUG}purpuriš=ma IŠTU Ì.GIŠ šūwan",
+"words": [],
+"mss": [
+[
+"A",
+"ii 43",
+"7 {DUG}pur-pu-ri-iš-ma IŠ-TU Ì.GIŠ šu-u-wa-an"
+]
+],
+"tr": "et sept récipients purpuri- remplis d’huile (de sésame).",
+"trlang": "FR"
+},
+{
+"n": "102",
+"sec": "§ 23",
+"hl": "",
+"master": "2 {DUG}ḫupurniš ŠÀ.BA 1-EN ŠA Ì.DÙG.GA",
+"words": [],
+"mss": [
+[
+"A",
+"ii 44",
+"2 {DUG}ḫu-pur-ni-iš ŠÀ.BA 1-EN ŠA Ì.DÙG.GA"
+]
+],
+"tr": "Deux récipients hupurni- dont un d’huile fine",
+"trlang": "FR"
+},
+{
+"n": "103",
+"sec": "§ 23",
+"hl": "",
+"master": "1-EN=ma ŠA Ì.GIŠ 1 {DUG}ḫūtnikkiš LÀL 7 NINDA EMṢU kittari",
+"words": [],
+"mss": [
+[
+"A",
+"ii 45",
+"1-EN-ma ŠA Ì.GIŠ 1 {DUG}ḫu-u-ut-ni-ik-ki-iš LÀL 7 NINDA EM-ṢÚ ki-it-ta-ri"
+]
+],
+"tr": "et un d’huile (de sésame) ; un récipient hūtnikki- de miel (et) sept pains aigres sont déposés.",
+"trlang": "FR"
+},
+{
+"n": "104",
+"sec": "§ 23",
+"hl": "",
+"master": "nu=za ŠA {LÚ.MEŠ}patilēš ḫalziššanzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 46",
+"nu-za ŠA {LÚ.MEŠ}pa-ti-le-e-eš ḫal-zi-iš-ša-an-zi"
+]
+],
+"tr": "On appelle (ceux) des patili-.",
+"trlang": "FR"
+},
+{
+"n": "105",
+"sec": "§ 23",
+"hl": "",
+"master": "1 {DUG}ḪAB.ḪAB GEŠTIN 1 {GIŠ}GIGIR TUR ŠA ANŠE.KUR.RA GIŠ tūriyanteš",
+"words": [],
+"mss": [
+[
+"A",
+"ii 47",
+"1 {DUG}ḪAB.ḪAB GEŠTIN 1 {GIŠ}GIGIR TUR ŠA ANŠE.KUR.RA GIŠ tu-u-ri-ia-an-te-eš"
+]
+],
+"tr": "Un récipient HAB.HAB de vin, un petit char (avec) des chevaux en bois attelés.",
+"trlang": "FR"
+},
+{
+"n": "106",
+"sec": "§ 23",
+"hl": "",
+"master": "šer=(r)a=(š)šan ŠA GIŠ {LÚ}KUŠ7 artari",
+"words": [],
+"mss": [
+[
+"A",
+"ii 49",
+"še-er-ra-aš-ša-an ŠA GIŠ {LÚ}KUŠ7 ar-ta-ri"
+]
+],
+"tr": "Dessus, un écuyer de bois se tient debout.",
+"trlang": "FR"
+},
+{
+"n": "107",
+"sec": "§ 24",
+"hl": "",
+"master": "4 TÚG SA5 TUR 4 TÚG.GÚ.È.A SA5 TUR",
+"words": [],
+"mss": [
+[
+"A",
+"ii 50",
+"4 TÚG SA5 TUR 4 TÚG.GÚ.È.A SA5 TUR"
+]
+],
+"tr": "Quatre habits rouges de petite taille, quatre manteaux rouges de petite taille,",
+"trlang": "FR"
+},
+{
+"n": "108",
+"sec": "§ 24",
+"hl": "",
+"master": "4 E.ÍB TAḪAPŠI 4 kupaḫiuš SA5 TUR",
+"words": [],
+"mss": [
+[
+"A",
+"ii 51",
+"4 E.ÍB TA-ḪA-AP-ŠI 4 ku-pa-ḫi-uš SA5 TUR"
+]
+],
+"tr": "quatre ceintures de feutre, quatre kupahi- rouges de petite taille,",
+"trlang": "FR"
+},
+{
+"n": "109",
+"sec": "§ 24",
+"hl": "",
+"master": "4 TĀPAL {KUŠ}E.SIR SA5 TUR ŠA LÚ-LIM",
+"words": [],
+"mss": [
+[
+"A",
+"ii 52",
+"4 TA-PAL {KUŠ}E.SIR SA5 TUR ŠA LÚ-LIM"
+]
+],
+"tr": "quatre paires de chaussures rouges de petite taille (pour) une personne de sexe masculin,",
+"trlang": "FR"
+},
+{
+"n": "110",
+"sec": "§ 24",
+"hl": "",
+"master": "1 ḪAR.ŠU KÙ.BABBAR TUR 1 ḪAR.GÌR KÙ.BABBAR TUR",
+"words": [],
+"mss": [
+[
+"A",
+"ii 53",
+"1 ḪAR.ŠU KÙ.BABBAR TUR 1 ḪAR.GÌR KÙ.BABBAR TUR"
+]
+],
+"tr": "un bracelet d’argent de petite taille, un bracelet de cheville d’argent de petite taille,",
+"trlang": "FR"
+},
+{
+"n": "111",
+"sec": "§ 24",
+"hl": "",
+"master": "1 KILĪLU KÙ.BABBAR TUR 1 SI.GAR KÙ.BABBAR TUR",
+"words": [],
+"mss": [
+[
+"A",
+"ii 54",
+"1 KI-LI-LU KÙ.BABBAR TUR 1 SI.GAR KÙ.BABBAR TUR"
+]
+],
+"tr": "un diadème d’argent de petite taille, un collier d’argent de petite taille.",
+"trlang": "FR"
+},
+{
+"n": "112",
+"sec": "§ 25",
+"hl": "",
+"master": "nu=za {LÚ}patiliš MUŠEN ḪURRI dāi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 55",
+"nu-za {LÚ}pa-ti-li-iš MUŠEN ḪUR-RI da-a-i"
+]
+],
+"tr": "Le patili- prend un oiseau-de-trou",
+"trlang": "FR"
+},
+{
+"n": "113",
+"sec": "§ 25",
+"hl": "",
+"master": "nu DINGIR{MEŠ} kē=ya UNŪTĒ{MEŠ} IŠTU MUŠEN : waḫnuzi",
+"words": [],
+"mss": [
+[
+"A",
+"ii 56",
+"nu DINGIR{MEŠ} ke-e-ia Ú-NU-TE{MEŠ} IŠ-TU MUŠEN : wa-aḫ-nu-zi"
+]
+],
+"tr": "et il ‘fait tourner’ les dieux et ces objets à l’aide de l’oiseau.",
+"trlang": "FR"
+},
+{
+"n": "114",
+"sec": "§ 25",
+"hl": "",
+"master": "BĒL SÍSKUR=ya IŠTU MUŠEN waḫnuzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 1",
+"BE-EL SÍSKUR-ia IŠ-TU MUŠEN wa-aḫ-nu-zi"
+]
+],
+"tr": "Il ‘fait tourner’ la commanditaire du rituel à l’aide de l’oiseau.",
+"trlang": "FR"
+},
+{
+"n": "115",
+"sec": "§ 26",
+"hl": "",
+"master": "n=ašta EN{MEŠ} SÍSKUR anda parna pānzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 2",
+"na-aš-ta EN{MEŠ} SÍSKUR an-da pár-na pa-a-an-zi"
+]
+],
+"tr": "Les commanditaires du rituel vont dans la maison.",
+"trlang": "FR"
+},
+{
+"n": "116",
+"sec": "§ 26",
+"hl": "",
+"master": "nu addaš DINGIR{MEŠ}-aš zēyantet {UZU}Ì-it šipandanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 3",
+"nu ad-da-aš DINGIR{MEŠ}-aš zé-e-ia-an-te-et {UZU}Ì-it ši-pa-an-da-an-zi"
+]
+],
+"tr": "Pour les divinités du père, ils font l’offrande de viande cuite et de graisse.",
+"trlang": "FR"
+},
+{
+"n": "117",
+"sec": "§ 26",
+"hl": "",
+"master": "nu=zan {LÚ}patiliš kupaḫin tarnāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 4",
+"nu-za-an {LÚ}pa-ti-li-iš ku-pa-ḫi-in tar-na-a-i"
+]
+],
+"tr": "Le patili- laisse le kupahi-.",
+"trlang": "FR"
+},
+{
+"n": "118",
+"sec": "§ 26",
+"hl": "",
+"master": "nu 2 MUŠEN ANA {D}IM ambašši keldiya kunzagaššiya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"iii 5",
+"nu 2 MUŠEN A-NA {D}IM am-ba-aš-ši ke-el-di-ia ku-un-za-ga-aš-ši-ia ši-pa-an-ti"
+]
+],
+"tr": "Il sacrifie deux oiseaux pour le dieu de l’orage, pour l’ambašši-, la santé et le kunzagašši-.",
+"trlang": "FR"
+},
+{
+"n": "119",
+"sec": "§ 26",
+"hl": "",
+"master": "n=ašta 2 {UZU}ÚR arḫa dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 7",
+"na-aš-ta 2 {UZU}ÚR ar-ḫa da-a-i"
+]
+],
+"tr": "Il retire deux membres (de ces oiseaux)",
+"trlang": "FR"
+},
+{
+"n": "120",
+"sec": "§ 26",
+"hl": "",
+"master": "n=at ḫūprušḫiya dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 8",
+"na-at ḫu-u-up-ru-uš-ḫi-ia da-a-i"
+]
+],
+"tr": "et les met dans le récipient hūprušhi-.",
+"trlang": "FR"
+},
+{
+"n": "121",
+"sec": "§ 26",
+"hl": "",
+"master": "MUŠEN{ḪÁ}=ma PANI {D}IM dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 9",
+"MUŠEN{ḪÁ}-ma PA-NI {D}IM da-a-i"
+]
+],
+"tr": "Il dépose les oiseaux devant le dieu de l’orage.",
+"trlang": "FR"
+},
+{
+"n": "122",
+"sec": "§ 27",
+"hl": "",
+"master": "EGIR-pa=ma=az {LÚ}patiliš 1 MUŠEN.GAL 1 {DUG}DÍLIM.GAL {TU7}šampukkiyaš 3 {NINDA}ḫarašpauwanduš 1 {NINDA}aladdarin ŠA ½ UPNI dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 10",
+"EGIR-pa-ma-az {LÚ}pa-ti-li-iš 1 MUŠEN.GAL 1 {DUG}DÍLIM.GAL {TU7}ša-am-pu-uk-ki-ia-aš 3 {NINDA}ḫar-aš-pa-u-wa-an-du-uš 1 {NINDA}<a>-la-ad-da-ri-in ŠA ½ UP-NI da-a-i"
+]
+],
+"tr": "Après quoi le patili- prend un grand oiseau, un grand récipient DÍLIM de ragoût šampukki-, trois pains harašpawant- (et) un pain aladdari- d’une demi-poignée.",
+"trlang": "FR"
+},
+{
+"n": "123",
+"sec": "§ 27",
+"hl": "",
+"master": "nu ANA {D}IM keldiya kunzagaššiya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"iii 13",
+"nu A-NA {D}IM ke-el-di-ia ku-un-za-ga-aš-ši-ia ši-pa-an-ti"
+]
+],
+"tr": "Pour le dieu de l’orage, la santé et le kunzagašši-, il fait une offrande.",
+"trlang": "FR"
+},
+{
+"n": "124",
+"sec": "§ 27",
+"hl": "",
+"master": "n=ašta ANA MUŠEN {UZU}ŠÀ šarā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 14",
+"na-aš-ta A-NA MUŠEN {UZU}ŠÀ ša-ra-a da-a-i"
+]
+],
+"tr": "Il retire le cœur de l’oiseau",
+"trlang": "FR"
+},
+{
+"n": "125",
+"sec": "§ 27",
+"hl": "",
+"master": "n=at=šan IZI peššiyazi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 15",
+"na-at-ša-an IZI pé-eš-ši-ia-zi"
+]
+],
+"tr": "et le jette dans le feu.",
+"trlang": "FR"
+},
+{
+"n": "126",
+"sec": "§ 27",
+"hl": "",
+"master": "ḫuma=(š)šan EGIR-pa ANA {D}IM dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 16",
+"ḫu-ma-aš-ša-an EGIR-pa A-NA {D}IM da-a-i"
+]
+],
+"tr": "Il repose le tout devant le dieu de l’orage.",
+"trlang": "FR"
+},
+{
+"n": "127",
+"sec": "§ 28",
+"hl": "",
+"master": "{NINDA}ḫarašpauwanduš=(š)a {NINDA}alattarin=(n)a paršiya",
+"words": [],
+"mss": [
+[
+"A",
+"iii 17",
+"{NINDA}ḫar-aš-pa-u-wa-an-du-uš-ša {NINDA}a-la-at-ta-ri-in-na pár-ši-ia"
+]
+],
+"tr": "Il rompt les pains harašpawant- (et) le pain aladdari-.",
+"trlang": "FR"
+},
+{
+"n": "128",
+"sec": "§ 28",
+"hl": "",
+"master": "n=ašta anāḫi peran arḫa dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 18",
+"na-aš-ta a-na-a-ḫi pé-ra-an ar-ḫa da-a-i"
+]
+],
+"tr": "Il en retire un morceau",
+"trlang": "FR"
+},
+{
+"n": "129",
+"sec": "§ 28",
+"hl": "",
+"master": "IŠTU {DUG}DÍLIM.GAL=ya {TU7}šampukki anāḫi dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 19",
+"IŠ-TU {DUG}DÍLIM.GAL-ia {TU7}ša-am-pu-uk-ki a-na-a-ḫi da-a-i"
+]
+],
+"tr": "et il prend un morceau en provenance du grand récipient DÍLIM de ragoût šampukki-.",
+"trlang": "FR"
+},
+{
+"n": "130",
+"sec": "§ 28",
+"hl": "",
+"master": "n=at=šan IZI peššiyazi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 20",
+"na-at-ša-an IZI pé-eš-ši-ia-zi"
+]
+],
+"tr": "(Ensuite) il le jette dans le feu.",
+"trlang": "FR"
+},
+{
+"n": "131",
+"sec": "§ 28",
+"hl": "",
+"master": "apē=ma=(š)šan EGIR-pa ANA DINGIR-LIM dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 21",
+"a-pé-e-ma-aš-ša<-an> EGIR-pa A-NA DINGIR-LIM da-a-i"
+]
+],
+"tr": "Il repose ces (choses devant) le dieu.",
+"trlang": "FR"
+},
+{
+"n": "132",
+"sec": "§ 28",
+"hl": "",
+"master": "nu DINGIR{MEŠ} IŠTU NINDA.SIG kalutizzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 22",
+"nu DINGIR{MEŠ} IŠ-TU NINDA.SIG ka-lu-ti-iz-zi"
+]
+],
+"tr": "Il célèbre les dieux de manière groupée avec du pain plat.",
+"trlang": "FR"
+},
+{
+"n": "133",
+"sec": "§ 28",
+"hl": "",
+"master": "GEŠTIN=ya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"iii 22",
+"GEŠTIN-ia ši-pa-an-ti"
+]
+],
+"tr": "Il fait une libation de vin.",
+"trlang": "FR"
+},
+{
+"n": "134",
+"sec": "§ 28",
+"hl": "",
+"master": "EGIR-anda=ma kurimpaš dagan šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"iii 23",
+"EGIR-an-da-ma ku-ri-im-pa-aš da-ga-an ši-pa-an-ti"
+]
+],
+"tr": "Ensuite, il sacrifie les restes par terre.",
+"trlang": "FR"
+},
+{
+"n": "135",
+"sec": "§ 28",
+"hl": "",
+"master": "nu=za=kan {LÚ}patiliš BĒL SÍSKUR ŠU{ḪÁ}=ŠUNU ārranzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 24",
+"nu-za-kán {LÚ}pa-ti-li-iš BE-EL SÍSKUR ŠU{ḪÁ}-ŠU-NU a-ar-ra-an-zi"
+]
+],
+"tr": "Le patili- (et) la commanditaire du rituel se lavent les mains.",
+"trlang": "FR"
+},
+{
+"n": "136",
+"sec": "§ 29",
+"hl": "",
+"master": "n=at ŠA {D}Ḫepat ANA SÍSKUR EGIR-an tienzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 26",
+"na-at ŠA {D}Ḫé-pát A-NA SÍSKUR EGIR-an ti-en-zi"
+]
+],
+"tr": "On se charge (ensuite) des offrandes de Hepat :",
+"trlang": "FR"
+},
+{
+"n": "137",
+"sec": "§ 29",
+"hl": "",
+"master": "nu MUŠEN.GAL ANA keldiya kunzagaššiya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"iii 27",
+"nu MUŠEN.GAL A-NA ke-el-di-ia ku-un-za-ga-aš-ši-ia ši-pa-an-ti"
+]
+],
+"tr": "il sacrifie un grand oiseau pour la santé (et) pour kunzagašši-.",
+"trlang": "FR"
+},
+{
+"n": "138",
+"sec": "§ 29",
+"hl": "",
+"master": "n=ašta ANA MUŠEN {UZU}ŠÀ šarā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 28",
+"na-aš-ta A-NA MUŠEN {UZU}ŠÀ ša-ra-a da-a-i"
+]
+],
+"tr": "Il retire le cœur de l’oiseau",
+"trlang": "FR"
+},
+{
+"n": "139",
+"sec": "§ 29",
+"hl": "",
+"master": "n=at=šan IZI peššiyazi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 29",
+"na-at-ša-an IZI pé-eš-ši-ia-zi"
+]
+],
+"tr": "et le jette dans le feu.",
+"trlang": "FR"
+},
+{
+"n": "140",
+"sec": "§ 29",
+"hl": "",
+"master": "ḫūma=(š)šan EGIR-pa ANA {D}Ḫepat dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 29",
+"ḫu-u-ma-aš-ša-an EGIR-pa A-NA {D}Ḫé-pát da-a-i"
+]
+],
+"tr": "Il repose le tout devant Hepat.",
+"trlang": "FR"
+},
+{
+"n": "141",
+"sec": "§ 29",
+"hl": "",
+"master": "nu 5 {NINDA}ḫarašpauwanduš 1 {NINDA}aladdarin 1 {DUG}DÍLIM.GAL {TU7}BA.BA.ZA 1 {DUG}DÍLIM.GAL {TU7}šampukkiyaš dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 30",
+"nu 5 {NINDA}ḫar-aš-pa-u-wa-an-du-uš 1 {NINDA}a-la-ad-da-ri-in 1 {DUG}DÍLIM.GAL {TU7}BA.BA.ZA 1 {DUG}DÍLIM.GAL {TU7}ša-am-pu-uk-ki-ia-aš da-a-i"
+]
+],
+"tr": "Il prend cinq pains harašpawant-,un pain aladdari-, un grand récipient DÍLIM de bouillie d’orge (et) un grand récipient DÍLIM de ragoût šampukki-.",
+"trlang": "FR"
+},
+{
+"n": "142",
+"sec": "§ 30",
+"hl": "",
+"master": "nu {NINDA}ḫarašpauwanduš {NINDA}aladdarin=(n)a paršiya",
+"words": [],
+"mss": [
+[
+"A",
+"iii 33",
+"nu {NINDA}ḫar-aš-pa-u-wa-an-du-uš {NINDA}a-la-ad-da-ri-in-na pár-ši-ia"
+]
+],
+"tr": "Il rompt les pains harašpawant- (et) le pain aladdari-.",
+"trlang": "FR"
+},
+{
+"n": "143",
+"sec": "§ 30",
+"hl": "",
+"master": "n=ašta anaḫita peran arḫa dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 34",
+"na-aš-ta a-na-ḫi-ta pé-ra-an ar-ḫa da-a-i"
+]
+],
+"tr": "Il en retire un morceau.",
+"trlang": "FR"
+},
+{
+"n": "144",
+"sec": "§ 30",
+"hl": "",
+"master": "IŠTU {DUG}DÍLIM.GAL {TU7}BA.BA.ZA IŠTU {DUG}DÍLIM.GAL {TU7}šampukki anāḫi dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 35",
+"IŠ-TU {DUG}DÍLIM.GAL {TU7}BA.BA.ZA IŠ-TU {DUG}DÍLIM.GAL {TU7}ša-am-pu-uk-ki a-na-a-ḫi da-a-i"
+]
+],
+"tr": "Il prend un morceau du grand récipient DÍLIM de bouillie d’orge (et) du grand récipient DÍLIM de ragoût šampukki-.",
+"trlang": "FR"
+},
+{
+"n": "145",
+"sec": "§ 30",
+"hl": "",
+"master": "n=at=šan IZI peššiyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 36",
+"na-at-ša-an IZI pé-eš-ši-ia-an-zi"
+]
+],
+"tr": "On jette cela dans le feu.",
+"trlang": "FR"
+},
+{
+"n": "146",
+"sec": "§ 30",
+"hl": "",
+"master": "apē=ma=(š)šan EGIR-pa PANI DINGIR-LIM dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 37",
+"a-pé-e-ma-aš-ša-an EGIR-pa PA-NI DINGIR-LIM da-a-i"
+]
+],
+"tr": "Ces (choses), il les replace en face de la divinité.",
+"trlang": "FR"
+},
+{
+"n": "147",
+"sec": "§ 30",
+"hl": "",
+"master": "nu GEŠTIN šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"iii 38",
+"nu GEŠTIN ši-pa-an-ti"
+]
+],
+"tr": "Il fait une libation de vin.",
+"trlang": "FR"
+},
+{
+"n": "148",
+"sec": "§ 30",
+"hl": "",
+"master": "nu EGIR-anda NINDA.SIG{ḪÁ} DINGIR{MEŠ}-aš MUNUS{MEŠ} kalutezzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 39",
+"nu EGIR-an-da NINDA.SIG{ḪÁ} DINGIR{MEŠ}-aš MUNUS!{MEŠ} ka-lu-te-ez-zi"
+]
+],
+"tr": "Ensuite, il célèbre de manière groupée les divinités féminines avec des pains plats.",
+"trlang": "FR"
+},
+{
+"n": "149",
+"sec": "§ 30",
+"hl": "",
+"master": "kurimpaš=(š)a tagan šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"iii 40",
+"ku-ri-im-pa-aš-ša ta-ga-an ši-pa-an-ti"
+]
+],
+"tr": "Il sacrifie les restes par terre.",
+"trlang": "FR"
+},
+{
+"n": "150",
+"sec": "§ 31",
+"hl": "",
+"master": "nu {DUG}ÁB×A tianzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 41",
+"nu {DUG}ÁB×A ti-an-zi"
+]
+],
+"tr": "On place une aiguière.",
+"trlang": "FR"
+},
+{
+"n": "151",
+"sec": "§ 31",
+"hl": "",
+"master": "n=an IŠTU MUŠEN išḫarnumanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 41",
+"na-an IŠ-TU MUŠEN iš-ḫar-nu-ma-an-zi"
+]
+],
+"tr": "On la badigeonne du sang d’un oiseau.",
+"trlang": "FR"
+},
+{
+"n": "152",
+"sec": "§ 31",
+"hl": "",
+"master": "5 NINDA.SIG{ḪÁ} 1 GA.KIN.AG TUR paršiya",
+"words": [],
+"mss": [
+[
+"A",
+"iii 42",
+"5 NINDA.SIG{ḪÁ} 1 GA.KIN.AG TUR pár-ši-ia"
+]
+],
+"tr": "Il rompt cinq pains plats (et) un petit fromage.",
+"trlang": "FR"
+},
+{
+"n": "153",
+"sec": "§ 31",
+"hl": "",
+"master": "nu=za {LÚ}patiliš 1 NINDA.SIG dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 43",
+"nu-za {LÚ}pa-ti-li-iš 1 NINDA.SIG da-a-i"
+]
+],
+"tr": "Le patili- dépose un pain plat.",
+"trlang": "FR"
+},
+{
+"n": "154",
+"sec": "§ 31",
+"hl": "",
+"master": "šer=(r)a=(š)šan ḫulliš dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 43",
+"še-er-ra-aš-ša-an ḫu-ul-li-iš da-a-i"
+]
+],
+"tr": "Par-dessus, il dépose du charbon.",
+"trlang": "FR"
+},
+{
+"n": "155",
+"sec": "§ 31",
+"hl": "",
+"master": "šer=(r)a=(š)šan {GIŠ}ERIN Ì INBĪ=ya dāi n=ašta parā",
+"words": [],
+"mss": [
+[
+"A",
+"iii 44",
+"še-er-ra-aš-ša-an {GIŠ}ERIN Ì IN-BI-ia da-a-i na-aš-ta pa-ra-a"
+]
+],
+"tr": "Par-dessus, il dépose du bois de cèdre, de l’huile et un fruit.",
+"trlang": "FR"
+},
+{
+"n": "156",
+"sec": "§ 31",
+"hl": "",
+"master": "DINGIR LÚ{MEŠ}-aš pēdai",
+"words": [],
+"mss": [
+[
+"A",
+"iii 46",
+"DINGIR LÚ{MEŠ}-aš pé-e-da-i"
+]
+],
+"tr": "Il apporte (cela) aux divinités masculines",
+"trlang": "FR"
+},
+{
+"n": "157",
+"sec": "§ 31",
+"hl": "",
+"master": "n=aš EGIR-pa uizzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 46",
+"na-aš EGIR-pa ú-iz-zi"
+]
+],
+"tr": "(puis) il revient.",
+"trlang": "FR"
+},
+{
+"n": "158",
+"sec": "§ 31",
+"hl": "",
+"master": "nu keldi ḫalzāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 47",
+"nu ke-el-di ḫal-za-a-i"
+]
+],
+"tr": "Il crie : « Santé ! »",
+"trlang": "FR"
+},
+{
+"n": "159",
+"sec": "§ 32",
+"hl": "",
+"master": "nu=za {MUNUS}katraš {GIŠ}BALAG dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 48",
+"nu-za {MUNUS}ka-at-ra-aš {GIŠ}BALAG da-a-i"
+]
+],
+"tr": "Une femme katra- prend un tambour",
+"trlang": "FR"
+},
+{
+"n": "160",
+"sec": "§ 32",
+"hl": "",
+"master": "n=ašta DINGIR{MEŠ} anda ḫalzāi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 48",
+"na-aš-ta DINGIR{MEŠ} an-da ḫal-za-a-i"
+]
+],
+"tr": "et elle appelle les divinités.",
+"trlang": "FR"
+},
+{
+"n": "161",
+"sec": "§ 32",
+"hl": "",
+"master": "nu=za EN SÍSKUR {LÚ.MEŠ}patilēš adanna ešandari",
+"words": [],
+"mss": [
+[
+"A",
+"iii 49",
+"nu-za EN SÍSKUR {LÚ.MEŠ}pa-ti-le-e-eš a-da-an-na e-ša-an-da-ri"
+]
+],
+"tr": "La commanditaire du rituel (et) les patili- s’assoient pour manger.",
+"trlang": "FR"
+},
+{
+"n": "162",
+"sec": "§ 32",
+"hl": "",
+"master": "nu=za azzikanzi akkuškanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 50",
+"nu-za az-zi-kán-zi ak-ku-uš-kán-zi"
+]
+],
+"tr": "Ils mangent (et) boivent.",
+"trlang": "FR"
+},
+{
+"n": "163",
+"sec": "§ 32",
+"hl": "",
+"master": "maḫḫan=ma=(š)šan 7 {DUG}DÍLIM.GAL ari",
+"words": [],
+"mss": [
+[
+"A",
+"iii 51",
+"ma-aḫ-ḫa-an-ma-aš-ša-an 7 {DUG}DÍLIM.GAL a-ri"
+]
+],
+"tr": "Quand les sept grands récipients DÍLIM arrivent,",
+"trlang": "FR"
+},
+{
+"n": "164",
+"sec": "§ 32",
+"hl": "",
+"master": "nu {MUNUS.MEŠ}katrēš TÚG-an šarānzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 52",
+"nu {MUNUS.MEŠ}ka-at-re-e-eš TÚG-an ša-ra-a-an-zi"
+]
+],
+"tr": "les femmes katra- tissent une étoffe.",
+"trlang": "FR"
+},
+{
+"n": "165",
+"sec": "§ 33",
+"hl": "",
+"master": "maḫḫan=ma TÚG-an šarāuanzi zinnanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 54",
+"ma-aḫ-ḫa-an-ma TÚG-an ša-ra-a-u-an-zi zi-in-na-an-zi"
+]
+],
+"tr": "Quand elles ont fini de tisser l’étoffe,",
+"trlang": "FR"
+},
+{
+"n": "166",
+"sec": "§ 33",
+"hl": "",
+"master": "nu SÍG SA5 anda taruppanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iii 55",
+"nu SÍG SA5 an-da ta-ru-up-pa-an-zi"
+]
+],
+"tr": "elles rassemblent de la laine rouge",
+"trlang": "FR"
+},
+{
+"n": "167",
+"sec": "§ 33",
+"hl": "",
+"master": "n=at=šan ANA TÚG šer tianzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 1",
+"na-at-ša-an A-NA TÚG še-er ti-an-zi"
+]
+],
+"tr": "et elles la posent sur l’étoffe.",
+"trlang": "FR"
+},
+{
+"n": "168",
+"sec": "§ 33",
+"hl": "",
+"master": "šurita=ya iyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 2",
+"šu-ri-ta-ia i-ia-an-zi"
+]
+],
+"tr": "Elles apprêtent un šurita-.",
+"trlang": "FR"
+},
+{
+"n": "169",
+"sec": "§ 33",
+"hl": "",
+"master": "nu=za {LÚ}patiliš wātar Ì.DÙG.GA dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 2",
+"nu-za {LÚ}pa-ti-li-iš wa-a-tar Ì.DÙG.GA da-a-i"
+]
+],
+"tr": "Le patili- prend de l’eau (et) de l’huile fine",
+"trlang": "FR"
+},
+{
+"n": "170",
+"sec": "§ 33",
+"hl": "",
+"master": "n=at=kan parā pēdāi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 3",
+"na-at-kán pa-ra-a pé-e-da-a-i"
+]
+],
+"tr": "et les apporte.",
+"trlang": "FR"
+},
+{
+"n": "171",
+"sec": "§ 33",
+"hl": "",
+"master": "nu SILA4 uetenit katta ānšanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 4",
+"nu SILA4 ú-e-te-ni!(AŠ)-it kat-ta a-an-ša-an-zi"
+]
+],
+"tr": "On frotte un agneau avec de l’eau,",
+"trlang": "FR"
+},
+{
+"n": "172",
+"sec": "§ 33",
+"hl": "",
+"master": "KA×U-an GÌR=ŠU arḫa ārri",
+"words": [],
+"mss": [
+[
+"A",
+"iv 4",
+"KA×U-an GÌR-ŠU ar-ḫa a-ar-ri"
+]
+],
+"tr": "il lave (sa) gueule (et) se(s) pied(s).",
+"trlang": "FR"
+},
+{
+"n": "173",
+"sec": "§ 33",
+"hl": "",
+"master": "namma=an Ì.DÙG.GA-it iškizzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 5",
+"nam-ma-an Ì.DÙG.GA-it iš-ki-iz-zi"
+]
+],
+"tr": "Ensuite, il l’oint d’huile fine,",
+"trlang": "FR"
+},
+{
+"n": "174",
+"sec": "§ 33",
+"hl": "",
+"master": "nu=(š)šan SÍG SA5 ANA GÌR{MEŠ}=ŠU ḫamanki",
+"words": [],
+"mss": [
+[
+"A",
+"iv 6",
+"nu-uš-ša-an SÍG SA5 A-NA GÌR{MEŠ}-ŠU ḫa-ma-an-ki"
+]
+],
+"tr": "il attache de la laine rouge à ses pieds",
+"trlang": "FR"
+},
+{
+"n": "175",
+"sec": "§ 33",
+"hl": "",
+"master": "{SÍG}šūrita=ma=(š)ši=(š)šan ANA SAG.DU=ŠU anda ḫūlaliyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 7",
+"{SÍG}šu-ú-ri-ta-ma-aš-ši-iš-ša-an A-NA SAG.DU-ŠU an-da ḫu-u-la-li-ia-an-zi"
+]
+],
+"tr": "et on lui enroule le šurita- sur la tête.",
+"trlang": "FR"
+},
+{
+"n": "176",
+"sec": "§ 34",
+"hl": "",
+"master": "n=ašta {LÚ}patiliš SILA4 anda pēdāi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 9",
+"na-aš-ta {LÚ}pa-ti-li-iš SILA4 an-da pé-e-da-a-i"
+]
+],
+"tr": "Le patili- amène l’agneau",
+"trlang": "FR"
+},
+{
+"n": "177",
+"sec": "§ 34",
+"hl": "",
+"master": "n=an=kan ANA 7 IZI 7=ŠU šer arḫa waḫnuzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 10",
+"na-an-kán A-NA 7 IZI 7-ŠU še-er ar-ḫa wa-aḫ-nu-zi"
+]
+],
+"tr": "et il le ‘fait tourner’ sept fois au-dessus de sept feux.",
+"trlang": "FR"
+},
+{
+"n": "178",
+"sec": "§ 34",
+"hl": "",
+"master": "n=an=šan {MUNUS}katri gēnuwaš dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 11",
+"na-an-ša-an {MUNUS}ka-at-ri ge-e-nu-wa-aš da-a-i"
+]
+],
+"tr": "Il le place sur les genoux de la femme katra-.",
+"trlang": "FR"
+},
+{
+"n": "179",
+"sec": "§ 34",
+"hl": "",
+"master": "damāīš=ma {LÚ}patiliš ŠA MĒ {DUG}ÚTUL šarā karapzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 12",
+"da-ma-a-i-iš-ma {LÚ}pa-ti-li-iš ŠA ME-E {DUG}ÚTUL ša-ra-a kar-ap-zi"
+]
+],
+"tr": "Un autre patili- soulève un récipient ÚTUL d’eau",
+"trlang": "FR"
+},
+{
+"n": "180",
+"sec": "§ 34",
+"hl": "",
+"master": "n=at=kan ANA {DUG}ÁB×A : anda lāḫūi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 13",
+"na-at-kán A-NA {DUG}ÁB×A : an-da la-a-ḫu-u-i"
+]
+],
+"tr": "et il le vide dans l’aiguière.",
+"trlang": "FR"
+},
+{
+"n": "181",
+"sec": "§ 35",
+"hl": "",
+"master": "nu SILA4 ārranzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 15",
+"nu SILA4 a-ar-ra-an-zi"
+]
+],
+"tr": "On lave l’agneau.",
+"trlang": "FR"
+},
+{
+"n": "182",
+"sec": "§ 35",
+"hl": "",
+"master": "namma arrummaš wātar PANI DINGIR-LIM lāḫūi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 15",
+"nam-ma ar-ru-um-ma-aš wa-a-tar PA-NI DINGIR-LIM la-a-ḫu-u-i"
+]
+],
+"tr": "Ensuite, il verse l’eau (qui a servi à le) laver devant la divinité.",
+"trlang": "FR"
+},
+{
+"n": "183",
+"sec": "§ 35",
+"hl": "",
+"master": "SILA4=ma unuwanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 16",
+"SILA4-ma ú-nu-wa-an-zi"
+]
+],
+"tr": "On pare l’agneau",
+"trlang": "FR"
+},
+{
+"n": "184",
+"sec": "§ 35",
+"hl": "",
+"master": "nu=(š)ši TÚG{ḪÁ} SA5 waššanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 17",
+"nu-uš-ši TÚG{ḪÁ} SA5 wa-aš-ša-an-zi"
+]
+],
+"tr": "et on le vêt d’habits rouges.",
+"trlang": "FR"
+},
+{
+"n": "185",
+"sec": "§ 35",
+"hl": "",
+"master": "kūpaḫin=a=(š)ši=kan šiyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 18",
+"ku-ú-pa-ḫi-na-aš-ši-kán ši-ia-an-zi"
+]
+],
+"tr": "On lui met le kūpahi-.",
+"trlang": "FR"
+},
+{
+"n": "186",
+"sec": "§ 35",
+"hl": "",
+"master": "KILILA=ya=(š)ši=(š)šan tarnanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 18",
+"KI-LI-LA-ia-aš-ši-iš-ša-an tar-na-an-zi"
+]
+],
+"tr": "On lui laisse le diadème.",
+"trlang": "FR"
+},
+{
+"n": "187",
+"sec": "§ 35",
+"hl": "",
+"master": "ḪAR.ŠU ŠU{ḪÁ}=ŠU=ya=(š)ši=kan ḪAR.GÌR=ya ANA GÌR{ḪÁ} tianzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 19",
+"ḪAR<.ŠU> ŠU{ḪÁ}-ŠU-ia-aš-ši-kán ḪAR.GÌR-ia A-NA GÌR{ḪÁ} ti-an-zi"
+]
+],
+"tr": "On lui met les bracelets de mains à ses mains et les bracelets de pieds aux pieds.",
+"trlang": "FR"
+},
+{
+"n": "188",
+"sec": "§ 35",
+"hl": "",
+"master": "n=an šinapšiya pēdanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 21",
+"na-an ši-na-ap-ši-ia pé-e-da-an-zi"
+]
+],
+"tr": "On l’emmène au šinapši-.",
+"trlang": "FR"
+},
+{
+"n": "189",
+"sec": "§ 36",
+"hl": "",
+"master": "BĒL SÍSKUR EGIR-an iyaddāri",
+"words": [],
+"mss": [
+[
+"A",
+"iv 22",
+"BE-EL SÍSKUR EGIR-an i-ia-ad-da-a-ri"
+]
+],
+"tr": "La commanditaire du rituel marche à l’arrière.",
+"trlang": "FR"
+},
+{
+"n": "190",
+"sec": "§ 36",
+"hl": "",
+"master": "maḫḫan=ma=at KÁ {É}šinapši aranzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 23",
+"ma-aḫ-ḫa-an-ma-at KÁ {É}ši-na-ap-ši a-ra-an-zi"
+]
+],
+"tr": "Quand ils arrivent à la porte du šinapši-,",
+"trlang": "FR"
+},
+{
+"n": "191",
+"sec": "§ 36",
+"hl": "",
+"master": "nu=za EN SÍSKUR ešari",
+"words": [],
+"mss": [
+[
+"A",
+"iv 24",
+"nu-za EN SÍSKUR e-ša-ri"
+]
+],
+"tr": "la commanditaire du rituel s’assied.",
+"trlang": "FR"
+},
+{
+"n": "192",
+"sec": "§ 36",
+"hl": "",
+"master": "nu=(š)ši=kan {LÚ}patiliš SILA4 arḫa dāi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 24",
+"nu-uš-ši-kán {LÚ}pa-ti-li-iš SILA4 ar-ḫa da-a-i"
+]
+],
+"tr": "Le patili- lui retire l’agneau",
+"trlang": "FR"
+},
+{
+"n": "193",
+"sec": "§ 36",
+"hl": "",
+"master": "n=an=kan šuppai pedi anda pēdai",
+"words": [],
+"mss": [
+[
+"A",
+"iv 25",
+"na-an-kán šu-up-pa-i pé-di an-da pé-e-da-i"
+]
+],
+"tr": "et il l’emmène dans un lieu consacré.",
+"trlang": "FR"
+},
+{
+"n": "194",
+"sec": "§ 36",
+"hl": "",
+"master": "nu keldi ḫalzāi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 26",
+"nu ke-el-di ḫal-za-a-i"
+]
+],
+"tr": "Il crie : « Santé ! »",
+"trlang": "FR"
+},
+{
+"n": "195",
+"sec": "§ 37",
+"hl": "",
+"master": "n=ašta EN SÍSKUR INA {É}šinapšiya anda pānzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 27",
+"na-aš-ta EN SÍSKUR I-NA {É}ši-na-ap-ši-ia an-da pa-a-an-zi"
+]
+],
+"tr": "Le(s) commanditaire(s) du rituel vont dans le šinapši-.",
+"trlang": "FR"
+},
+{
+"n": "196",
+"sec": "§ 37",
+"hl": "",
+"master": "nu IŠTU MUŠEN urnazḫiya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"iv 28",
+"nu IŠ-TU MUŠEN ur-na-az-ḫi-ia ši-pa-an-ti"
+]
+],
+"tr": "Il fait l’offrande d’un oiseau à urnazhi-",
+"trlang": "FR"
+},
+{
+"n": "197",
+"sec": "§ 37",
+"hl": "",
+"master": "1 MUŠEN=ma keldiya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"iv 29",
+"1 MUŠEN-ma ke-el-di-ia ši-pa-an-ti"
+]
+],
+"tr": "et il fait l’offrande d’un oiseau à la santé.",
+"trlang": "FR"
+},
+{
+"n": "198",
+"sec": "§ 37",
+"hl": "",
+"master": "nu=za EN{MEŠ} SÍSKUR arḫa INA É=ŠUNU pānzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 30",
+"nu-za EN{MEŠ} SÍSKUR ar-ḫa I-NA É-ŠU-NU pa-a-an-zi"
+]
+],
+"tr": "Les commanditaires du rituel partent dans leur maison.",
+"trlang": "FR"
+},
+{
+"n": "199",
+"sec": "§ 37",
+"hl": "",
+"master": "maḫḫan=ma lukkatta",
+"words": [],
+"mss": [
+[
+"A",
+"iv 31",
+"ma-aḫ-ḫa-an-ma lu-uk-kat-ta"
+]
+],
+"tr": "Quand c’est le matin (suivant),",
+"trlang": "FR"
+},
+{
+"n": "200",
+"sec": "§ 37",
+"hl": "",
+"master": "n=ašta DUMU/TUR šanḫanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 32",
+"na-aš-ta DUMU/TUR ša-an-ḫa-an-zi"
+]
+],
+"tr": "on nettoie l’enfant/le petit",
+"trlang": "FR"
+},
+{
+"n": "201",
+"sec": "§ 37",
+"hl": "",
+"master": "{GIŠ}paḫḫiša=ya=(š)ši šarā walḫanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 32",
+"{GIŠ}pa-aḫ-ḫi-ša-ia-aš-ši ša-ra-a wa-al-ḫa-an-zi"
+]
+],
+"tr": "(et) on frappe sur lui un objet pahhiša-.",
+"trlang": "FR"
+},
+{
+"n": "202",
+"sec": "§ 38",
+"hl": "",
+"master": "U4-az=ma=kan ištarna paizzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 34",
+"U4-az-ma-kán iš-tar-na pa-iz-zi"
+]
+],
+"tr": "Le jour passe pendant ce temps.",
+"trlang": "FR"
+},
+{
+"n": "203",
+"sec": "§ 38",
+"hl": "",
+"master": "nu šiptamiya teriyalla šipandanzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 35",
+"nu ši-ip-ta-mi-ia te-ri-ia-al-la ši-pa-an-da-an-zi"
+]
+],
+"tr": "On fait une libation de boissons? « sept-fois » et « trois-fois ».",
+"trlang": "FR"
+},
+{
+"n": "204",
+"sec": "§ 39",
+"hl": "",
+"master": "DUB.1.KAM QATI",
+"words": [],
+"mss": [
+[
+"A",
+"iv 37",
+"DUB.1.KAM QA-TI"
+]
+],
+"tr": "Première tablette, terminée.",
+"trlang": "FR"
+},
+{
+"n": "205",
+"sec": "§ 39",
+"hl": "",
+"master": "mān MUNUS-za ḫarnāui ēšzi",
+"words": [],
+"mss": [
+[
+"A",
+"iv 37",
+"ma-a-an MUNUS-za ḫar-na-a-ú-i e-eš-zi"
+]
+],
+"tr": "Si une femme est (destinée) à la chaise à accoucher,",
+"trlang": "FR"
+},
+{
+"n": "206",
+"sec": "§ 39",
+"hl": "",
+"master": "nu {DUG}DÍLIM.GAL ḫarnāuwaš ḫūniktari",
+"words": [],
+"mss": [
+[
+"A",
+"iv 38",
+"nu {DUG}DÍLIM.GAL ḫar-na-a-ú-wa-aš ḫu-u-ni-ik-ta-ri"
+]
+],
+"tr": "(mais que) le grand récipient DÍLIM de la chaise à accoucher craque",
+"trlang": "FR"
+},
+{
+"n": "207",
+"sec": "§ 39",
+"hl": "",
+"master": "našma {GIŠ}GAG duwarnaddāri",
+"words": [],
+"mss": [
+[
+"A",
+"iv 39",
+"na-aš-ma {GIŠ}GAG du-wa-ar-na-ad-da-a-ri"
+]
+],
+"tr": "ou bien qu’un piquet se casse.",
+"trlang": "FR"
+},
+{
+"n": "208",
+"sec": "§ 39",
+"hl": "",
+"master": "AWAT {I}Pāpanikri {LÚ}patili ŠA KUR {URU}Kummanni",
+"words": [],
+"mss": [
+[
+"A",
+"iv 41",
+"A-WA-AT {I}Pa-a-pa-ni-ik-ri {LÚ}pa-ti-li ŠA KUR {URU}Kum-ma-an-ni"
+]
+],
+"tr": "Paroles de Pāpanikri, patili- du pays de Kummanni.",
+"trlang": "FR"
+},
+{
+"n": "209",
+"sec": "§ 39",
+"hl": "",
+"master": "{I}Kuparapi {LÚ}DUB.SAR IŠṬUR",
+"words": [],
+"mss": [
+[
+"A",
+"iv 43",
+"{I}Ku-pa-ra-pí {LÚ}DUB.SAR IŠ-ṬUR"
+]
+],
+"tr": "Kuparapi, le scribe, a écrit (cette tablette).",
+"trlang": "FR"
+}
+],
+"notes": {
+"§ 22:1": "Pour une discussion sur la racine de ce terme, {DUG}pulluri- ou {DUG}pulluriya-, voir CHD P, 376."
+}
+}

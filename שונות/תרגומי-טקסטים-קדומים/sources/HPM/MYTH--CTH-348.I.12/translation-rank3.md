@@ -12,7 +12,7 @@ Licence: CC BY-SA 4.0.
 **4** Ich bringe [ ... ] herbei.
 **5** [ ... ]
 **6** [ ... ]
-**7** [ ... ] getrocknet1 [ ... ]
+**7** [ ... ] getrocknet [ ... ]
 **8** Der Ḫedammu [ ... ]
 **9** [ ... ]
 **10** [ ... ]
@@ -42,6 +42,7 @@ Licence: CC BY-SA 4.0.
 
 - § 1':1: -an-na über Rasur.
 - § 1':2: -aš-ša-an über Rasur.
+- § 1':T1: Die Zugehörigkeit zu tarš- „trocknen, dören, rösten“ ist unsicher, da alle Belege nur mit Einfachschreibung des -š- gesichert sind (HEG III 219f.); Siegelová 1971, 63, scheint einen Zusammenhang mit taršna- „Schädel“ in Erwägung zu ziehen. HEG III 221 verweist unter {GIŠ}tarša- „Schößling, Trieb“ auf die vorliegende Stelle.
 - § 2'':3: Zeile über Rasur.
 - § 2'':4: Das Zeichen ist nach Kollation am Foto wohl über Rasur geschrieben.
 - § 3'':5: Zeichen über Rasur.

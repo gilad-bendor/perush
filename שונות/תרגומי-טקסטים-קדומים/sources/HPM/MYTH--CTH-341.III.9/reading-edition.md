@@ -23,11 +23,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **7** `[ ... ]`
   - A Vs. II 5: `[ ... ]`
 **8** `nu=mu aggantan ḫarkant[an? ... ]`
-  - A Vs. II 6: `nu-mu ag-ga-<an->ta-an ḫar-kán-t[a-an?1 ... ] ¬¬¬`
+  - A Vs. II 6: `nu-mu ag-ga-<an->ta-an ḫar-kán-t[a-an? ... ] ¬¬¬`
 
 ## § 2'
 
-**9** `nu GIM-an {URU}urukumni2 A.ŠÀ A.G[ÀR ... ]`
+**9** `nu GIM-an {URU}urukumni A.ŠÀ A.G[ÀR ... ]`
   - A Vs. II 7: `nu GIM-an {URU}u-ru-kum-ni A.ŠÀ A.G[ÀR ... ]`
 **10** `nu ūški`
   - A Vs. II 8: `nu ú-uš-ki`
@@ -48,7 +48,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **16** `[ ... ]-aš wezzi`
   - A Rs. III 2': `[ ... ]-aš ú-ez-zi`
 **17** `EG[IR ... ]`
-  - A Rs. III 2': `EG[IR?3 ... ]`
+  - A Rs. III 2': `EG[IR? ... ]`
 **18** `[ ... ] kwin wal(a)[ḫ?- ... ]`
   - A Rs. III 3': `[ ... ]x ku-in wa-al-a[ḫ?- ... ] ¬¬¬`
 

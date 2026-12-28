@@ -77,7 +77,7 @@
 - **פירוק:** `AN-aš {d}UTU-uš` ("אֵל הַשֶּׁמֶשׁ של השמים"); `apiya kwiš` ("אשר שם"); `ANA AN-E šer` ("בשמים למעלה"); `artat` – ar- mid., pret. 3sg ("עמד").
 
 ### 14
-`kinun=aya1 apāš [ ... ]`
+`kinun=aya apāš [ ... ]`
 > ועתה גם הוא […]
 - **פירוק:** `kinun=aya` – kinuna + -a ("ועתה גם"; F3); `apāš` ("הוא").
 
@@ -98,7 +98,7 @@
 - **פירוק:** = 5, without *nu* ("את הזַּעַם של אֵל הַסְּעָרָה לפני (הנקראים) נַתִּיר").
 
 ### 18
-`nu DINGIR{MEŠ} ANA DINGIR{MEŠ} [ ... ]2`
+`nu DINGIR{MEŠ} ANA DINGIR{MEŠ} [ ... ]`
 > והָאֵלִים אֶל הָאֵלִים […]
 - **פירוק:** `nu DINGIR{MEŠ} ANA DINGIR{MEŠ}` ("והָאֵלִים אֶל הָאֵלִים").
 
@@ -119,7 +119,7 @@
 - **הערות:** "עיני שלום": המבט של האל עצמו מביא שלום או חרון. הבקשה חוזרת (29, 33, 67, 71).
 
 ### 22
-`{d}UTU-ŠI=(š)maš3 {m}NIR.GÁL EN KUR.KUR{ḪI.A} kāša [ ... ]4 a[rkuwa]r i[yami]`
+`{d}UTU-ŠI=(š)maš {m}NIR.GÁL EN KUR.KUR{ḪI.A} kāša [ ... ] a[rkuwa]r i[yami]`
 > שִׁמְשִׁי, מוּוַתַּלִּי, אדון הארצות – הנה להם […] [טענה אני עושה],
 - **פירוק:** `{d}UTU-ŠI=(š)maš` – "My Sun, for them" ("שִׁמְשִׁי … להם": the lands; HPM); `{m}NIR.GÁL EN KUR.KUR{ḪI.A}` ("מוּוַתַּלִּי, אדון הארצות"); `kāša` ("הנה"); `a[rkuwa]r i[yami]` ("[טענה אני עושה]", the fixed string: the stems restored).
 
@@ -163,7 +163,7 @@
 - **פירוק:** `nu {d}10` – the nominative as vocative ("ואֵל הַסְּעָרָה"); `KUR-TAM` ("את הארץ"); `anda` ("פנימה"); `takšulit IGI{ḪI.A}-it` ("בעיני שלום", 21); `namma` ("עוד"); `au` ("רְאֵה")
 
 ### 30
-`nu=kan ŠÀ KUR-TI āššu takšul aššu[l miy]atar iyatar :tarāwiy[aš5 ... ]6`
+`nu=kan ŠÀ KUR-TI āššu takšul aššu[l miy]atar iyatar :tarāwiy[aš ... ]`
 > ובתוך הארץ – רכוש, שלום, טובה, [צמיחה], שפע, טַרַוִיָּה […]
 - **פירוק:** `ŠÀ KUR-TI` ("ובתוך הארץ"); `āššu` – "goods" ("רכוש"; PP); `takšul` ("שלום"); `aššu[l]` ("טובה"; only the ending restored); `[miy]atar` ("[צמיחה]"; AR `צמיחה`); `iyatar` – "abundance" ("שפע"; myth M3); `:tarāwiy[aš` – a Luwian word, unexplained ("טַרַוִיָּה")
 - **הערות:** רשימת הברכות של הטקסים החתיים: רכוש, שלום, טובה, צמיחה ושפע. "טַרַוִיָּה" היא מלה לוּוִית (מסומנת בסימן הגלוסה) שמשמעה אינו ידוע; היא נשארה בתעתיק.
@@ -304,7 +304,7 @@
 - **פירוק:** `ANA DUMU.LÚ.[U19.LU` ("[ולבן־האדם]"); `ḫašatti` – ḫašš- "beget", pres. 2sg ("*תוליד*")
 
 ### 57
-`A.ŠÀ A.GÀR=ma=kan10 GEŠTIN miyatar neyari`
+`A.ŠÀ A.GÀR=ma=kan GEŠTIN miyatar neyari`
 > ואילו השדה, חלקת השדה, הגפן – הצמיחה *פונה*,
 - **פירוק:** `A.ŠÀ A.GÀR=ma=kan` ("ואילו השדה, חלקת השדה"; law §7.1); `GEŠTIN` – "vine, wine" ("הגפן"); `miyatar` ("הצמיחה"); `neyari` – nai- mid. "turn", pres. 3sg ("*פונה*")
 
@@ -708,7 +708,7 @@
 - **פירוק:** `anzaš=ma=nnaš` ("ואילו אנחנו"); `DUMU.LÚ.U19.LU` ("בני אדם"); `kwit` – "because" ("מאחר ש")
 
 ### 133
-`nu šekkweni kwe INIM{MEŠ}12`
+`nu šekkweni kwe INIM{MEŠ}`
 > הדברים אשר אנו יודעים,
 - **פירוק:** `šekkweni` – šakk-, pres. 1pl ("אנו יודעים"); `kwe INIM{MEŠ}` ("הדברים אשר")
 

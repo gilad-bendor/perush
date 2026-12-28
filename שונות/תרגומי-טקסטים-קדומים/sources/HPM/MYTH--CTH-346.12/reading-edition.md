@@ -13,15 +13,15 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **2** `n[u ... -k]an kwēzza`
   - A Vs. I 1': `n[u ... ] [ ... -k]án ku-e-ez-za`
 **3** `nu=kan ḫūma[n ... ]`
-  - A Vs. I 2': `nu-kán ḫu-u-ma-a[n1 ... ]`
+  - A Vs. I 2': `nu-kán ḫu-u-ma-a[n ... ]`
 **4** `[IŠT]U? {URU}ḫatti=kan GAM miešni DU-anta`
-  - A Vs. I 3': `[IŠ-T]U? ⸢{URU}⸣ḫa-at-ti-kán GAM mi-eš2-ni DU-an-ta`
+  - A Vs. I 3': `[IŠ-T]U? ⸢{URU}⸣ḫa-at-ti-kán GAM mi-eš-ni DU-an-ta`
 **5** `[KUR.KU]R{ḪI.A} {URU}mittanni=[a]t=kan šani[ya ...? š]anḫi`
-  - A Vs. I 4': `[KUR?.KU]R{ḪI.A} {URU}mi-it-ta-an-ni-ya-[a]t3-kán ša-ni-[ya ...? ] [ša]-an-ḫi`
+  - A Vs. I 4': `[KUR?.KU]R{ḪI.A} {URU}mi-it-ta-an-ni-ya-[a]t-kán ša-ni-[ya ...? ] [ša]-an-ḫi`
 **6** `nu=za ḫattanduš UN{ḪI.A}-u[š ...? š]anḫeški`
   - A Vs. I 5': `nu-za ḫa-at-ta-an-du-uš UN{ḪI.A}-u[š ...? ] [š]a-an-ḫe-eš-ki`
 **7** `kwiēš=man AŠŠUM? [ ... ]`
-  - A Vs. I 6': `ku-i-e-eš4-ma-an AŠ-ŠUM!? x[ ... ]`
+  - A Vs. I 6': `ku-i-e-eš-ma-an AŠ-ŠUM!? x[ ... ]`
 **8** `[ ... {L]}Ú.MEŠpatilaḫiti=ya tiyawe[ni]`
   - A Vs. I 6': `[ ... ] [{L]}Ú.MEŠ⸢pa-ti⸣-la-ḫi-ti-ya ti-ya-u-e-[ni] ===`
   - A : `Vs. I bricht ab.`
@@ -33,11 +33,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **10** `n=aš {URU}ši[mmurra p]ait`
   - A Rs. IV 1: `na-aš {URU}ši-⸢im⸣-mu!-ur-ra [p]a-it`
 **11** `nu {f}kutiladun punušta`
-  - A Rs. IV 2: `nu {f}ku-ti-la-du-un pu-nu-uš-ta5 (Rasur)`
+  - A Rs. IV 2: `nu {f}ku-ti-la-du-un pu-nu-uš-ta (Rasur)`
   - B 1': `[ ... pu?-n]u?-⸢uš?-ta?⸣`
 **12** `[nu]=za=kan {f}kutiladuš waštul tarnaš`
-  - A Rs. IV 3: `[nu]-za-kán {f}ku-ti-la-du-uš6 wa-aš-túl tar-na-aš`
-  - B 2': `[ ... tar-n]a-aš7`
+  - A Rs. IV 3: `[nu]-za-kán {f}ku-ti-la-du-uš wa-aš-túl tar-na-aš`
+  - B 2': `[ ... tar-n]a-aš`
 **13** `nu {d}ḫepat [w]alleškezzi`
   - A Rs. IV 3: `nu {d}ḫé-pát [w]a-al-le-eš-ke-ez-zi`
   - B : `(Kolon fehlt in B wahrscheinlich)`
@@ -65,7 +65,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **20** `[{URU}šimm]urra URU-ri īt`
   - A Rs. IV 9: `[{URU}ši-im-m]u-ur-ra URU-r[i] ⸢i⸣-it`
   - B 8': `[ ... U]RU-ri i-it`
-  - B : `Text bricht ab 8 .`
+  - B : `Text bricht ab .`
 **21** `nu=w[a ... ] dā`
   - A Rs. IV 9: `nu-w[a ... ] [ ... ]x da-a`
 **22** `[ ... ] ēp`

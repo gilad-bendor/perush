@@ -45,7 +45,7 @@
 - **פירוק:** `[U]L=wa=tta` – UL "not" + =tta "to you" ("לא לך": one sign of Ú-UL restored).
 
 ### 8
-`[ ... ] NÍT[A? ...3 ] SIG5-in [ ... ]`
+`[ ... ] NÍT[A? ... ] SIG5-in [ ... ]`
 > […] זכר? […] טוב […]
 - **פירוק:** `NÍT[A?` – "male" ("זכר?"); `SIG5-in` – "good", acc. ("טוב").
 
@@ -194,8 +194,9 @@
 
 ### 37
 `[INA GUNNI=šan andan {GIŠ}kalmīšenēš] wešuriy[antati]`
-> [על האח] נחנקו [הגזרים],
-- **פירוק:** `[INA GUNNI=šan andan {GIŠ}kalmīšenēš]` ("[על האח] … [הגזרים]", TE 21's order `על האח נחנקו הגזרים`); `wešuriy[antati]` – wišuriya- "choke", pret. 3pl mid. ("נחנקו": the stem preserved).
+> [על הָאָח] נחנקו [הגזרים],
+- **פירוק:** `[INA GUNNI=šan andan {GIŠ}kalmīšenēš]` ("[על הָאָח] … [הגזרים]", TE 21's order `על הָאָח נחנקו הגזרים`); `wešuriy[antati]` – wišuriya- "choke", pret. 3pl mid. ("נחנקו": the stem preserved).
+- **הערת שוליים:** הָאָח: מקום האש בבית.
 
 ## CTH 325, § 6″ – הנחנקים; האמהות הממאנות
 
@@ -333,7 +334,7 @@
 - **פירוק:** `DUMU-YA=wa=kan` ("בני"); `[andan NU.GÁL]` ("[אינו בפנים]", TE 49).
 
 ### 62
-`[š]āet=war=an=za11`
+`[š]āet=war=an=za`
 > זָעַם הוא,
 - **פירוק:** `[š]āet=war=an=za` – šāi- "be angry", pret. 3sg ("זָעַם הוא", TE 50: only the first sign restored).
 
@@ -444,7 +445,7 @@
 - **פירוק:** `nu=wa kwitta` ("וכל דבר"); `[ḫ]āzta` ("יבש").
 
 ### 82
-`ḫuḫḫaš=šaš20 tēt`
+`ḫuḫḫaš=šaš tēt`
 > סבו אמר:
 - **פירוק:** `ḫuḫḫaš=šaš` ("סבו"); `tēt` ("אמר").
 
@@ -901,7 +902,7 @@
 
 
 ### 167
-`{d}IM-naš kardimiyauwa[(n)z ZI-ŠU NÍ.TE-ŠU {GIŠ}waršamaš] wešuriyattati37`
+`{d}IM-naš kardimiyauwa[(n)z ZI-ŠU NÍ.TE-ŠU {GIŠ}waršamaš] wešuriyattati`
 > אֵל הַסְּעָרָה זועם; [נפשו, גופו – בזרדים] נחנקו.
 - **פירוק:** `{d}IM-naš` ("אֵל הַסְּעָרָה"); `kardimiyauwa[(n)z` – "angry" ("זועם": the stem preserved, TE 177); `ZI-ŠU NÍ.TE-ŠU {GIŠ}waršamaš]` ("[נפשו, גופו – בזרדים]", TE 178; NÍ.TE `גוף`, AM); `wešuriyattati` ("נחנקו").
 
@@ -967,13 +968,13 @@
 
 
 ### 178b
-`[DINGIR{MEŠ}-eš {GIŠ}ḫatalk]ešni kattan tuliyan [ ... ]40`
+`[DINGIR{MEŠ}-eš {GIŠ}ḫatalk]ešni kattan tuliyan [ ... ]`
 > [הָאֵלִים] תחת [העוזרד], האספה […]
 - **פירוק:** `[DINGIR{MEŠ}-eš {GIŠ}ḫatalk]ešni kattan` ("[הָאֵלִים] תחת [העוזרד]", TE 196); `tuliyan` – tuliya- "assembly", acc. ("האספה").
 - **הערות:** המהדורה מונה שני משפטים בשם 178; זה השני (במקום 180).
 
 ### 179
-`[ ... ]-eš?41 MU{ḪI.A} kianda`
+`[ ... ]-eš? MU{ḪI.A} kianda`
 > […] … שנים מונחות;
 - **פירוק:** `MU{ḪI.A} kianda` – "years lie" ("שנים מונחות").
 
@@ -1262,7 +1263,7 @@
 - **פירוק:** `[n=ašta namma]` ("[עוד]"); `šarā UL we[zzi]` ("מעלה אינו בא", TE 239).
 
 ### 234
-`anda=ad=[an ḫar(a)kzi]47`
+`anda=ad=[an ḫar(a)kzi]`
 > בפנים [הוא אובד].
 - **פירוק:** `anda=ad=[an ḫar(a)kzi]` ("בפנים [הוא אובד]", TE 240).
 
@@ -1306,8 +1307,8 @@
 
 ### 242
 `GUNN[I=ma {GIŠ}ka]lmišaneš KI.MIN`
-> ואילו האח – הגזרים – וכו',
-- **פירוק:** `GUNN[I=ma` ("ואילו האח"); `{GIŠ}ka]lmišaneš` ("הגזרים"); `KI.MIN` ("וכו'"; TE 248).
+> ואילו הָאָח – הגזרים – וכו',
+- **פירוק:** `GUNN[I=ma` ("ואילו הָאָח"); `{GIŠ}ka]lmišaneš` ("הגזרים"); `KI.MIN` ("וכו'"; TE 248).
 
 ### 243
 `[INA TÙR andan] UDU{ḪI.A} KI.MIN`
@@ -1353,7 +1354,7 @@
 - **פירוק:** `{d}IM-aš=za LUGAL-uš kappuwēt` ("אֵל הַסְּעָרָה למלך דאג", TE 256).
 
 ### 251
-`{d}IM-ni per[an {GIŠ}eya arta]50`
+`{d}IM-ni per[an {GIŠ}eya arta]`
 > לפני אֵל הַסְּעָרָה [עץ־אֵיָה עומד];
 - **פירוק:** `{d}IM-ni per[an` ("לפני אֵל הַסְּעָרָה"); `{GIŠ}eya arta]` ("[עץ־אֵיָה עומד]", TE 257).
 
@@ -1406,7 +1407,7 @@
 - **פירוק:** `[n=an {d}I]M-aš` ("[ואותו] אֵל הַסְּעָרָה"); `LUGAL-i` ("אל המלך"); `karpan[ut]` – karpanu- "have (it) carried off", pret. 3sg ("*הוביל*"; HPM "ließ es zum König wegbringen"; our draft `הרים`).
 
 ### 261
-`[nu=šši ḫūmand]a?51 paiš?`
+`[nu=šši ḫūmand]a? paiš?`
 > [ולו את הכל?] נתן?.
 - **פירוק:** `[nu=šši ḫūmand]a?` ("[ולו את הכל?]"); `paiš?` ("נתן?").
 

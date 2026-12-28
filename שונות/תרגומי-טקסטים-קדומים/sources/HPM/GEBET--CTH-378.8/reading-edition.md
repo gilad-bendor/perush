@@ -34,4 +34,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 2'
 
 **12** `[ ... ]-maš [ ... ]`
-  - A lk. Kol. 13'': `[ ... ]-x-ma-aš x-[ ... ]1`
+  - A lk. Kol. 13'': `[ ... ]-x-ma-aš x-[ ... ]`
+  - ? : `Text bricht ab.`

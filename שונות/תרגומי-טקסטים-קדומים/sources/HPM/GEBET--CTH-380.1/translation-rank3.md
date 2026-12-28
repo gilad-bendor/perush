@@ -6,48 +6,48 @@ Licence: CC BY-SA 4.0.
 
 ## § 1'
 
-**1** Und1 [ ... ].
+**1** Und [ ... ].
 **2** Der Gotthei[t (Gen.) ... ].
 **3** Jetzt aber dir/dich [ ... ].
 **4** Eine fette Kuh, ein [fettes] weibliches Schaf [ ... ].
 **5** Sie [ ... ] vor der Gott[heit ... ].
 **6** Jenen Zor[n ... ].
-**7** Den Zor[n] auf die 'Große Tochter'2 [ ... ].
-**8** Iss DU3, Gottheit, von jener [Kuh (und) jenem Schaf] das Fett!4
+**7** Den Zor[n] auf die 'Große Tochter' [ ... ].
+**8** Iss DU, Gottheit, von jener [Kuh (und) jenem Schaf] das Fett!
 **9** Und iss dich satt!
 **10** Das Blut aber [trinke]
 **11** [und stille deinen D]urst!
 
 ## § 2'
 
-**12** Für den Fall, dass du, Gottheit, meine Herrin!,5 irgendetwas Böses gegen MICH, d[ie 'Große Tochter'], (ver)suchst,
-**13** habe ich zu dir dort6 mein Substit[ut] (in) geschmückt(em Zustand) geschickt:
+**12** Für den Fall, dass du, Gottheit, meine Herrin!, irgendetwas Böses gegen MICH, d[ie 'Große Tochter'], (ver)suchst,
+**13** habe ich zu dir dort mein Substit[ut] (in) geschmückt(em Zustand) geschickt:
 **14** Es (ist) besser als ICH.
-**15** Es (ist) rein, jenes7!
+**15** Es (ist) rein, jenes!
 **16** Es (ist) glänzend, jenes!
 **17** Es (ist) weiß, jenes!
 **18** In jeder Hinsicht (ist) es (gut) ausgestattet.
-**19** Gottheit, meine Herrin!,8 sieh jenem entgegen!
-**20** Vor (dir,) der Gottheit, meiner Herrin!,9 soll sich diese Frau10 drehen!
+**19** Gottheit, meine Herrin!, sieh jenem entgegen!
+**20** Vor (dir,) der Gottheit, meiner Herrin!, soll sich diese Frau drehen!
 **21** Der 'Großen Tochter' aber wende dich wieder zum Wohle zu!
 **22** Aus dieser Krankheit lass sie zum Leben erstehen!
-**23** Jene11 Krankheit entferne wieder von ihr!
+**23** Jene Krankheit entferne wieder von ihr!
 **24** Gesund werden soll sie wieder!
-**25** Und später12, in Zukunft, wird die 'Große Tochter' DICH, die Gottheit, rühmen13
-**26** und DEINEN14, der Gottheit, Namen wird sie nennen.
+**25** Und später, in Zukunft, wird die 'Große Tochter' DICH, die Gottheit, rühmen
+**26** und DEINEN, der Gottheit, Namen wird sie nennen.
 
 ## § 3'
 
-**27** Als damals15 in Šamuḫa Gaššuliyawia, deine Dienerin, DICH, Lelwani, im Traum sah,
-**28** gab Gaššuliyawia, deine Dienerin, DIR, der Gottheit, in jenen Tagen kein Opfer.16
+**27** Als damals in Šamuḫa Gaššuliyawia, deine Dienerin, DICH, Lelwani, im Traum sah,
+**28** gab Gaššuliyawia, deine Dienerin, DIR, der Gottheit, in jenen Tagen kein Opfer.
 **29** [J]etzt aber ist Gaššuliyawia hier, deine Dienerin, krank geworden
 **30** [u]nd die Krankheit hat sie bedrängt.
 **31** Ferner [f]iel ihr jene Angelegenheit aufs Gewissen.
 **32** Man ermittelte (durch ein Orakel) von den Göttern.
 **33** Und das wurde auch durch die Götter [festgest]ellt.
 **34** Jetzt aber [ ... ] Gaššuliyawia hier[, deine Dienerin,] DIR, der Gottheit, wegen der [Kr]ankheit ihre Substitute: [eine fette Kuh] und [ein fett]es [weibliches Schaf], gekleidet mit kostbaren Gewändern.
-**35** Welche für [ ... ihre Pers]on festgelegt (sind),17
-**36** schickte sie [ ... zum V]erbrennen.18
+**35** Welche für [ ... ihre Pers]on festgelegt (sind),
+**36** schickte sie [ ... zum V]erbrennen.
 
 ## § 4'
 
@@ -62,26 +62,26 @@ Licence: CC BY-SA 4.0.
 **39** [ ... ] diesen (Dat./Lok.Pl.) [ ... ] unten/hinab/dabei [ ... ].
 **40** [Je]nen [ ... Zor]n sollen diese [fette Ku]h (und) das fette weibliche Schaf [und die Ziege ... ne]hmen!
 **41** DU, Lel[wa]ni, iss [ ... von der fetten Ziege] und vom fetten weiblichen Schaf und (von) der Ziege das Fett!
-**42** Jenes [Blut19] trinke
+**42** Jenes [Blut] trinke
 **43** und stille deinen Durst!
 **44** Das Fett [ ... dieser] fetten Kuh, dieses weiblichen Schafes und der Ziege.
 **45** [ ... schickte Gaššuliyaw]iya hier, deine Dienerin, diese Frau zu deiner Götterstatue.
-**46** Mit kostbaren Gewändern kleidete sie20 (sie)
+**46** Mit kostbaren Gewändern kleidete sie (sie)
 **47** und sie schickte für sich als ihr [Subst]itut.
 **48** Wenn du, Gottheit, dich (je) um irgendetwas gekümmert hast,
-**49** (dann) soll dir diese Frau an (ihrer) Stelle stehen!21
-**50** (Du) Gottheit, aber, meine Herrin!,22 beseitige der Gaššuliyawia die Krankheit wieder!
+**49** (dann) soll dir diese Frau an (ihrer) Stelle stehen!
+**50** (Du) Gottheit, aber, meine Herrin!, beseitige der Gaššuliyawia die Krankheit wieder!
 
 ## § 7''
 
-**51** [G]esondert23 aber schickte dir zu deiner Götterstatue Gaššuliyawia, deine Dienerin, mit der fetten Kuh (und) dem fetten Schaf fe[rn]er Brot und Bier zum Wohle.
+**51** [G]esondert aber schickte dir zu deiner Götterstatue Gaššuliyawia, deine Dienerin, mit der fetten Kuh (und) dem fetten Schaf fe[rn]er Brot und Bier zum Wohle.
 **52** Nimm auch dieses Opfer für dich zum Wohle an!
 **53** (Du,) Gottheit, aber wende dich der Gaššuliyawia wieder zum Wohle zu!
 **54** Aus jener Krankheit lass sie zum Leben erstehen!
-**55** Beseitige sie (die Krankheit) ihr wieder!24
+**55** Beseitige sie (die Krankheit) ihr wieder!
 **56** Sie soll gesund werden!
-**57** Dann wird später25, in der Zukunft, Gaššuliyawia DICH, die Gottheit, rühmen
-**58** [und] D[EINEN26], der Gottheit, Namen wird sie nennen.
+**57** Dann wird später, in der Zukunft, Gaššuliyawia DICH, die Gottheit, rühmen
+**58** [und] D[EINEN], der Gottheit, Namen wird sie nennen.
 
 ## Notes
 

@@ -11,7 +11,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **1** `a-[ ... ]`
   - A 1': `⸢a?⸣-x[ ... ]`
 **2** `[ ... ] kurkiš[ni? ... ]`
-  - A 1': `[ ... ] kur-ki-⸢iš?⸣-[ni?2 ... ] ¬¬¬`
+  - A 1': `[ ... ] kur-ki-⸢iš?⸣-[ni? ... ] ¬¬¬`
 
 ## § 2'
 

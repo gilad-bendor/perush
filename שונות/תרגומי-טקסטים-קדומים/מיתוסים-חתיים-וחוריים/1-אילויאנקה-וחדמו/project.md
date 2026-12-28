@@ -142,7 +142,7 @@ command/execution of 26:25–30 / 27:9–13 (`ואילו מקוּמֶּה – ה
 לאכול ולשתות הרבה הכן/הכין`).
 
 **3. New renderings (first line):** *šallanu-* `גידל` (2:5); ḪAŠḪUR `תפוח`, *ekunima-* `קור` (2:11); SILA₄ `טלה`; LIM-*tili*
-`באלפים`; *ḫarziyala-* `שבלול?` (HPM); BIL.ZA.ZA `צפרדע`; MEŠEDDU `רומח`; LÀL/*milit* `דבש`; *lellipai-* `ליקק`; *kašt-*
+`באלפים`; *ḫarziyala-* `לטאה?` (until 2026-12-26 `שבלול?`, HPM); BIL.ZA.ZA `צפרדע`; MEŠEDDU `רומח`; LÀL/*milit* `דבש`; *lellipai-* `ליקק`; *kašt-*
 `רעב` (3:7); *alpa-* `ענן`; *aššiyatar* `אהבה`; *šaḫi-*, *parnulli-* transliterated; *daššu-* `עז` (`מים עזים`, Isa 43:16);
 *waršiya-* `ניגב` (`מחה` reserved); *waršula-* `ריח` (also 1:108, changed from `הרגעה`); *tešḫa-* `שינה`; *tarḫuili-* `אדיר`
 (`גבור` stays UR.SAG's); *nekumant-* `עירום` (4:23, 8:20; Gen 2:25 – footnote); LÚ-*natar* `גבריות`; *armaḫḫ-* `עִבֵּר`;

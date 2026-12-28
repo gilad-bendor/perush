@@ -3,7 +3,7 @@
 Round 11 run 4 (2026-12-23). Read `../corpus.md`, `../renderings--kingship-and-dead.md`, `../translator-brief--kingship-and-dead.md`.
 
 ## Scope and base
-- **RC** – four rituals for the royal couple, CTH 416 (Old Script tablets KBo 17.1+ and its parallels, 16th c. BCE): HPM, ed. C. Montuori (Italian = rank 3), CC BY-SA 4.0. 268 of HPM's 283 clauses.
+- **RC** – four rituals for the royal couple, CTH 416 (Old Script tablets KBo 17.1+ and its parallels, 16th c. BCE): HPM, ed. C. Montuori (Italian = rank 3), CC BY-SA 4.0. 270 of HPM's 285 clauses.
 - **PB** – the palace-building ritual, CTH 414.1 (an Old Hittite text in New Script copies): HPM, ed. S. Görke (German). All 224 clauses.
 
 **Left out as too damaged** (fewer than a quarter of the section's clauses keep two whole words): RC §§1, 2, 6, 38, 47 (15 clauses).
@@ -81,7 +81,7 @@ CHD (the free volumes L–N, P, Š) was consulted per word.
 `אֲנוּוַנְזָה` (PB 224). H6: GUNNI / *ḫašša-* `הָאָח` (unvocalized "the brother"; PB 191 has the brothers beside it).
 
 **Base and tool.**
-- **RC 250 is missing from our base**: HPM's composite of the clause is empty, and the converter hung its two manuscript lines (*tu-uš-ta šarā
+- **(Mended 2026-12-26, after Round 15: the base now has 250 and 285, and both have entries of their own; 249 ends at `ואני,`.)** RC 250 was missing from our base: HPM's composite of the clause is empty, and the converter hung its two manuscript lines (*tu-uš-ta šarā
   tumēni*, "and we take them up") on RC 249. I translated the sentence at the end of 249, with a note. Other keys may have the same gap: a manuscript line
   that repeats the previous siglum with a new line number under one label.
 - RC 233 prints È for É ("house"): translated by É, as HPM's own translation.

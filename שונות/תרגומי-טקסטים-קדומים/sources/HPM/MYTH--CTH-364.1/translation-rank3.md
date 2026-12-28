@@ -6,24 +6,24 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** Niemand feiert den [Sonne]ngott, [ ... Ištar von] Nin[ive ... ]1
-**2** [Niemand kennt seinen] Verst[and2].3
+**1** Niemand feiert den [Sonne]ngott, [ ... Ištar von] Nin[ive ... ]
+**2** [Niemand kennt seinen] Verst[and].
 **3** Auch sein Wort [ ... (als) ihre?] Wort[e ... ]
-**4** Seine [Weis]heit [ ... ] (als) ih[re?] Weisheit4 [ ... ]
+**4** Seine [Weis]heit [ ... ] (als) ih[re?] Weisheit [ ... ]
 **5** Sein Kampf [ ... seine?] Prac[ht ... ]
-**6** [Ihr] göttliches W[alten] (ist jedoch) für ihn [nicht größer?] (als) sein [göttlic]hes Walten5.
+**6** [Ihr] göttliches W[alten] (ist jedoch) für ihn [nicht größer?] (als) sein [göttlic]hes Walten.
 
 ## § 2
 
 **7** Ich [b]esinge es, das erstklass[ige] Silber [ ... ]
-**8** Weise Männer [berichteten?] mir [ ...6 des] Wais[enkindes].
+**8** Weise Männer [berichteten?] mir [ ... des] Wais[enkindes].
 **9** Es existierte [ni]cht(s).
 **10** Früher [ ... ] dem Silber [ ... ]
 **11** Auch [ ... ] kenn[en?] nicht [ ... ]
 **12** [ ... -]e Männer aber eilt[en?] zur Schlacht.
 **13** [ ... ] existierte nicht.
 **14** Das Getrei[de ... ]
-**15** [ ... ]7
+**15** [ ... ]
 
 ## Notes
 

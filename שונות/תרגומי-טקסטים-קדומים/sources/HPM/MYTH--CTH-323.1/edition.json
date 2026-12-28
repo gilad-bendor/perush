@@ -208,7 +208,7 @@
 "nu wa-ar-šu-la-aš-te-eš a[m-m]e-el kat-ta u-wa-ru [] ¬¬¬"
 ]
 ],
-"tr": "soll dein waršula- an m[i]r sichtbar werden.1",
+"tr": "soll dein waršula- an m[i]r sichtbar werden.",
 "trlang": "DE"
 },
 {
@@ -240,7 +240,7 @@
 "na-an mu-un-na-a-mi"
 ]
 ],
-"tr": "und ihn verbergen.2",
+"tr": "und ihn verbergen.",
 "trlang": "DE"
 },
 {
@@ -336,7 +336,7 @@
 "nu-za a-ru-na-aš {DUG}ḪAB.ḪAB-a[n ... ] [ ... ]x ḫal-ḫal-da-a-ni-iš-ši da-iš"
 ]
 ],
-"tr": "Das Meer setzte sich die Kanne [ ... ] auf seine Schulter.3",
+"tr": "Das Meer setzte sich die Kanne [ ... ] auf seine Schulter.",
 "trlang": "DE"
 },
 {
@@ -368,7 +368,7 @@
 "[ ... ]-⸢i-ku⸣ ḫa-ap-pé-e-ni-ik-ku GIŠ-i-ik-ku ḫa-aḫ-ḫa-li-ik-ku ⸢mu-mi-e-ez-zi⸣"
 ]
 ],
-"tr": "sei es, dass er auf den [ ... ], in die Flamme, in den Baum (oder) in das Gestrüpp fällt4",
+"tr": "sei es, dass er auf den [ ... ], in die Flamme, in den Baum (oder) in das Gestrüpp fällt",
 "trlang": "DE"
 },
 {
@@ -384,7 +384,7 @@
 "[ ... ]x ik-ša-a-i-iš-ke-et-t[a] ¬¬¬"
 ]
 ],
-"tr": "[ ... ] wird gelöscht?.5",
+"tr": "[ ... ] wird gelöscht?.",
 "trlang": "DE"
 },
 {
@@ -432,7 +432,7 @@
 "[ ... ] {d}UTU-uš a-ru-ni an-ta-ga-aš-ša pa-it"
 ]
 ],
-"tr": "Der Sonnengott ging [ ... ] zum Meer, (nämlich) zu seiner Lende,6",
+"tr": "Der Sonnengott ging [ ... ] zum Meer, (nämlich) zu seiner Lende,",
 "trlang": "DE"
 },
 {
@@ -496,7 +496,7 @@
 "wa-al-lu-uš-ki-id-du-ma-at-wa-za"
 ]
 ],
-"tr": "„Seid gepriesen,7",
+"tr": "„Seid gepriesen,",
 "trlang": "DE"
 },
 {
@@ -541,17 +541,17 @@
 [
 "B",
 "Vs. I 16'",
-"[ ... ]-ḫu-wa-an-za1 MUNUS-za A-NA {d}⸢IM⸣[ ... ]"
+"[ ... ]-ḫu-wa-an-za MUNUS-za A-NA {d}⸢IM⸣[ ... ]"
 ]
 ],
-"tr": "Die [ ... ] Frau [ ... ] zum Wettergott:8",
+"tr": "Die [ ... ] Frau [ ... ] zum Wettergott:",
 "trlang": "DE"
 },
 {
 "n": "28",
 "sec": "§ 3'",
 "hl": "",
-"master": "[ ... ] ⸢ḪUR.SAG⸣ [ ... kw]in šagain iya[nzi]2",
+"master": "[ ... ] ⸢ḪUR.SAG⸣ [ ... kw]in šagain iya[nzi]",
 "words": [],
 "mss": [
 [
@@ -565,7 +565,7 @@
 "[ ... ku]-⸢in ša⸣-ga-in ⸢i-ya⸣-[an-zi] ¬¬¬"
 ]
 ],
-"tr": "„[Wel]ches Wunder vollbring[en sie ... ] Berg?9",
+"tr": "„[Wel]ches Wunder vollbring[en sie ... ] Berg?",
 "trlang": "DE"
 },
 {
@@ -620,7 +620,7 @@
 [
 "A",
 "Vs. I 3'",
-"{d}IM-aš A-NA DAM3-Š[U? ... ]"
+"{d}IM-aš A-NA DAM-Š[U? ... ]"
 ],
 [
 "B",
@@ -670,7 +670,7 @@
 "nu-wa-ra-at-mu te-et"
 ]
 ],
-"tr": "Sag es mir!10",
+"tr": "Sag es mir!",
 "trlang": "DE"
 },
 {
@@ -766,7 +766,7 @@
 "[tu-e-e]l-l[a] DUMU⸢{MEŠ}⸣-KA ku-in ša-ga-⸢in⸣ i-ya-an-zi"
 ]
 ],
-"tr": "[Und] welches Wunder vollbringen [dei]ne Söhne?“11",
+"tr": "[Und] welches Wunder vollbringen [dei]ne Söhne?“",
 "trlang": "DE"
 },
 {
@@ -782,7 +782,7 @@
 "ḫa-a[ḫ-ḫi-ma-aš] ut-⸢ne⸣-e ḫu-⸢u⸣-ma-an ti-nu-ut"
 ]
 ],
-"tr": "St[arre]12 lähmte das ganze Land.",
+"tr": "St[arre] lähmte das ganze Land.",
 "trlang": "DE"
 },
 {
@@ -814,7 +814,7 @@
 "ḫa-aḫ-ḫi-ma-aš GAL-iš"
 ]
 ],
-"tr": "Die Starre (ist) mächtig!13",
+"tr": "Die Starre (ist) mächtig!",
 "trlang": "DE"
 },
 {
@@ -878,7 +878,7 @@
 "nu-uš le-e ti-in-nu-⸢zi⸣[] ¬¬¬"
 ]
 ],
-"tr": "Sie (i.e. die Starre) soll sie nicht lähmen!“14",
+"tr": "Sie (i.e. die Starre) soll sie nicht lähmen!“",
 "trlang": "DE"
 },
 {
@@ -891,10 +891,10 @@
 [
 "A",
 "Vs. I 12'",
-"nu Ú{ḪI.A}-an KUR!4.KUR{MEŠ} GU4{ḪI.A} UDU{ḪI.A} UR.GI7{ḪI.A} ⸢ŠAḪ{ḪI⸣}.A ti-⸢in⸣-[nu-ut]"
+"nu Ú{ḪI.A}-an KUR!.KUR{MEŠ} GU4{ḪI.A} UDU{ḪI.A} UR.GI7{ḪI.A} ⸢ŠAḪ{ḪI⸣}.A ti-⸢in⸣-[nu-ut]"
 ]
 ],
-"tr": "Sie läh[mte]15 Pflanzen, Länder, Rinder, Schafe, Hunde (und) Schweine.",
+"tr": "Sie läh[mte] Pflanzen, Länder, Rinder, Schafe, Hunde (und) Schweine.",
 "trlang": "DE"
 },
 {
@@ -910,7 +910,7 @@
 "DUMU{MEŠ} kar!-ta-aš-ma ḫal-ki-uš [Ú-U]L ti-in-nu-⸢zi⸣"
 ]
 ],
-"tr": "Die Kinder in ihre Herzen (und) das Getreide lähmt sie [nic]ht.16",
+"tr": "Die Kinder in ihre Herzen (und) das Getreide lähmt sie [nic]ht.",
 "trlang": "DE"
 },
 {
@@ -939,7 +939,7 @@
 [
 "A",
 "Vs. I 14'",
-"nu-ma-aš-ta an-dur-za {UZU}!⸢ap!5⸣-[pu]-uz-zi-ya-an-za ḫar-zi"
+"nu-ma-aš-ta an-dur-za {UZU}!⸢ap!⸣-[pu]-uz-zi-ya-an-za ḫar-zi"
 ]
 ],
 "tr": "hält drinnen der T[a]lg (sie) aber.",
@@ -1006,7 +1006,7 @@
 "a-pa-a-ša pa-it {d}IM-ni te-et"
 ]
 ],
-"tr": "Jener17 aber ging (und) sprach zum Wettergott:",
+"tr": "Jener aber ging (und) sprach zum Wettergott:",
 "trlang": "DE"
 },
 {
@@ -1118,7 +1118,7 @@
 "{d}IM-ša Ú-UL ša-a-ak-k[i] ¬¬¬"
 ]
 ],
-"tr": "Der Wettergott aber merk[t] (es) nicht.18",
+"tr": "Der Wettergott aber merk[t] (es) nicht.",
 "trlang": "DE"
 },
 {
@@ -1246,7 +1246,7 @@
 "[ka]-a-ša-wa am-me-el tu-e-eg-⸢ga⸣-aš-mi-e-eš a-a-an-ta"
 ]
 ],
-"tr": "Meine Glieder werden [h]ier heiß.19",
+"tr": "Meine Glieder werden [h]ier heiß.",
 "trlang": "DE"
 },
 {
@@ -1326,7 +1326,7 @@
 "[it-t]én-wa {d}LAMMA-an ḫal-zi-iš-tén"
 ]
 ],
-"tr": "„[Ge]ht (und) ruft die Schutzgottheit!20",
+"tr": "„[Ge]ht (und) ruft die Schutzgottheit!",
 "trlang": "DE"
 },
 {
@@ -1390,7 +1390,7 @@
 "[i-i]t-[té]n-wa {d}te-li-pí-nu-un ḫal-zi-iš-tén"
 ]
 ],
-"tr": "„[G]e[h]t (und) ruft Telipinu (herbei)!21",
+"tr": "„[G]e[h]t (und) ruft Telipinu (herbei)!",
 "trlang": "DE"
 },
 {
@@ -1406,7 +1406,7 @@
 "a-pa-a-aš-wa DUMU-YA [na-a]k-ki-iš"
 ]
 ],
-"tr": "Der (ist) mein [mäc]htiger Sohn.22",
+"tr": "Der (ist) mein [mäc]htiger Sohn.",
 "trlang": "DE"
 },
 {
@@ -1467,10 +1467,10 @@
 [
 "A",
 "Vs. I 30'",
-"ḫal-ki-in-na [ _ _ (_) ]6-pát {NA4}pí-ru-lu!-u-wa-ri"
+"ḫal-ki-in-na [ _ _ (_) ]-pát {NA4}pí-ru-lu!-u-wa-ri"
 ]
 ],
-"tr": "und das Getreide befreit er von kleinen Steinen [ ... ].23“",
+"tr": "und das Getreide befreit er von kleinen Steinen [ ... ].“",
 "trlang": "DE"
 },
 {
@@ -1550,7 +1550,7 @@
 "⸢nu-wa⸣ a-pé-e-el-la KÁ-aš ḫa-aḫ-ḫi-ma-[aš] [ú-et]"
 ]
 ],
-"tr": "Auch zu seinem (i.e. des Wettergottes) Tor [kam] die Starre.24",
+"tr": "Auch zu seinem (i.e. des Wettergottes) Tor [kam] die Starre.",
 "trlang": "DE"
 },
 {
@@ -1579,10 +1579,10 @@
 [
 "A",
 "Vs. I 34'",
-"ku-u-u[š7!]-wa ⸢pí⸣-iš-ša-at-⸢ti⸣ [ _ _ (_) ]"
+"ku-u-u[š!]-wa ⸢pí⸣-iš-ša-at-⸢ti⸣ [ _ _ (_) ]"
 ]
 ],
-"tr": "„Die[se] schickst du immer wieder, die [ ... ]25",
+"tr": "„Die[se] schickst du immer wieder, die [ ... ]",
 "trlang": "DE"
 },
 {
@@ -1614,7 +1614,7 @@
 "nu-wa ki-i-pát! GAL-ri [Ú-UL na]m-ma ḫar-ši"
 ]
 ],
-"tr": "Du (kannst) diesen Becher [nicht m]ehr halten.26",
+"tr": "Du (kannst) diesen Becher [nicht m]ehr halten.",
 "trlang": "DE"
 },
 {
@@ -1627,10 +1627,10 @@
 [
 "A",
 "Vs. I 36'",
-"nu-wa {d}ḫa-ša-am-mi-li-aš ŠEŠ{MEŠ}-ŠU [pa-ap-pa-a]n-ni-ik-né-eš8"
+"nu-wa {d}ḫa-ša-am-mi-li-aš ŠEŠ{MEŠ}-ŠU [pa-ap-pa-a]n-ni-ik-né-eš"
 ]
 ],
-"tr": "Seine, des Ḫašamili Brüder (sind seine) [Halbbr]üder27,",
+"tr": "Seine, des Ḫašamili Brüder (sind seine) [Halbbr]üder,",
 "trlang": "DE"
 },
 {
@@ -1685,7 +1685,7 @@
 "n": "97",
 "sec": "§ 7'",
 "hl": "",
-"master": "kišširaš9=miš=wa GAL-riya anda dame[nkanza]",
+"master": "kišširaš=miš=wa GAL-riya anda dame[nkanza]",
 "words": [],
 "mss": [
 [
@@ -1694,7 +1694,7 @@
 "ki-iš-ši-ra-⸢aš⸣-mi-iš-wa GAL-ri-ya an-da da-me-i[n-kan-za]"
 ]
 ],
-"tr": "„Meine Hand (ist) am Becher festgekl[ebt],28",
+"tr": "„Meine Hand (ist) am Becher festgekl[ebt],",
 "trlang": "DE"
 },
 {
@@ -1717,7 +1717,7 @@
 "n": "99",
 "sec": "§ 7'",
 "hl": "",
-"master": "takku=wa kūšš=a GÌR{MEŠ}-uš ŠU{ḪI.A}-u[š anda? ēpši?]10",
+"master": "takku=wa kūšš=a GÌR{MEŠ}-uš ŠU{ḪI.A}-u[š anda? ēpši?]",
 "words": [],
 "mss": [
 [
@@ -1742,7 +1742,7 @@
 "IGI⸢{ḪI⸣}.A-mi-ta-wa le-e e-ep-ši ¬¬¬"
 ]
 ],
-"tr": "ergreife meine Augen aber nicht!“29",
+"tr": "ergreife meine Augen aber nicht!“",
 "trlang": "DE"
 },
 {
@@ -1765,7 +1765,7 @@
 "n": "102",
 "sec": "§ 8'",
 "hl": "",
-"master": "autti=wa DUMU{MEŠ}-aš=maš11 [ ... ]",
+"master": "autti=wa DUMU{MEŠ}-aš=maš [ ... ]",
 "words": [],
 "mss": [
 [
@@ -1774,7 +1774,7 @@
 "a-ut-ti-wa DUMU{MEŠ}-aš-ma-aš [ ... ]"
 ]
 ],
-"tr": "„Du siehst [ ... ] meinen Kindern [ ... ]30",
+"tr": "„Du siehst [ ... ] meinen Kindern [ ... ]",
 "trlang": "DE"
 },
 {
@@ -1790,7 +1790,7 @@
 "⸢ú-uk?-wa⸣-aš-ša-an ne-pí-ši pa-i-mi"
 ]
 ],
-"tr": "Ich werde hinauf in den Himmel gehen.31",
+"tr": "Ich werde hinauf in den Himmel gehen.",
 "trlang": "DE"
 },
 {
@@ -1806,7 +1806,7 @@
 "[ ... ] ⸢GÌR⸣{MEŠ}-uš ḫu-iš-nu-ut"
 ]
 ],
-"tr": "Belebe32 [die Hände] (und) die Füße!“",
+"tr": "Belebe [die Hände] (und) die Füße!“",
 "trlang": "DE"
 },
 {
@@ -1872,10 +1872,10 @@
 [
 "A",
 "Rs. IV 1",
-"{d}EN.ZU-na12 ši-i-⸢e-et⸣"
+"{d}EN.ZU-na ši-i-⸢e-et⸣"
 ]
 ],
-"tr": "Den Mondgott aber schleuderte er/sie.33",
+"tr": "Den Mondgott aber schleuderte er/sie.",
 "trlang": "DE"
 },
 {
@@ -1907,7 +1907,7 @@
 "[ ... ]x-⸢a⸣-ar ⸢KÁ⸣.GAL-aš pé-eš-ši-i-e-et"
 ]
 ],
-"tr": "[ ... ] warf das [ ... ] des Stadttores um.34",
+"tr": "[ ... ] warf das [ ... ] des Stadttores um.",
 "trlang": "DE"
 },
 {
@@ -1939,7 +1939,7 @@
 "ú-ug-ga {f}an-na-an-na-aš e-eš-mi ¬¬¬"
 ]
 ],
-"tr": "und ich bin auch eine annanna-Frau.35",
+"tr": "und ich bin auch eine annanna-Frau.",
 "trlang": "DE"
 },
 {
@@ -1955,7 +1955,7 @@
 "[ _ _ _ GÙ]B?-li-it aḫ-ḫa-⸢ti⸣"
 ]
 ],
-"tr": "Ich x-te36 [ ... ] mit [lin]ks,",
+"tr": "Ich x-te [ ... ] mit [lin]ks,",
 "trlang": "DE"
 },
 {
@@ -2016,7 +2016,7 @@
 [
 "A",
 "Rs. IV 5",
-"ne-ez-za-a[n13] [ _ _ (_) ]x šu-uḫ-ḫa-aḫ-ḫu-un"
+"ne-ez-za-a[n] [ _ _ (_) ]x šu-uḫ-ḫa-aḫ-ḫu-un"
 ]
 ],
 "tr": "Ich schüttete sie [ ... ]",
@@ -2035,7 +2035,7 @@
 "⸢a⸣-i-iš-mi-it ḫa-la-aš-mi-iš ḫa-at-ta-l[u]"
 ]
 ],
-"tr": "Mein Mund (und) mein Kopf (sind) der Riegel,37",
+"tr": "Mein Mund (und) mein Kopf (sind) der Riegel,",
 "trlang": "DE"
 },
 {
@@ -2131,7 +2131,7 @@
 "ú-ga DINGIR{MEŠ}-aš ud-[da-a-ar] [me]-ma-aḫ-ḫi"
 ]
 ],
-"tr": "werde ich aber die Wo[rte] der Götter [spre]chen38",
+"tr": "werde ich aber die Wo[rte] der Götter [spre]chen",
 "trlang": "DE"
 },
 {
@@ -2176,7 +2176,7 @@
 [
 "A",
 "Rs. IV 10",
-"DINGIR{MEŠ}-aš ud-da-a-ar pa-a-i[d-du]14"
+"DINGIR{MEŠ}-aš ud-da-a-ar pa-a-i[d-du]"
 ]
 ],
 "tr": "„Die Worte der Götter [sollen] gehen!",
@@ -2186,7 +2186,7 @@
 "n": "128",
 "sec": "§ 11''",
 "hl": "",
-"master": "[tar]naz=miš=a ma(n)=wā15",
+"master": "[tar]naz=miš=a ma(n)=wā",
 "words": [],
 "mss": [
 [
@@ -2195,7 +2195,7 @@
 "[tar]-na-az-mi-ša ma-wa-a"
 ]
 ],
-"tr": "Meine [Zute]ilung aber, wie (ist sie)?“39",
+"tr": "Meine [Zute]ilung aber, wie (ist sie)?“",
 "trlang": "DE"
 },
 {
@@ -2288,7 +2288,7 @@
 [
 "A",
 "Rs. IV 13",
-"[{d}UT]U?-⸢u?-wa⸣-aš16 {d}te-li-pí-nu-wa-aš-ša mu-ga-a-u-wa-aš QA-TI ==="
+"[{d}UT]U?-⸢u?-wa⸣-aš {d}te-li-pí-nu-wa-aš-ša mu-ga-a-u-wa-aš QA-TI ==="
 ]
 ],
 "tr": "(Tafel) der Anrufung des [Sonne]ngottes? und des Telipinu, fertig.",
@@ -2323,7 +2323,7 @@
 "1 {DUG}ḪAB.ḪAB ZABAR Ù NA-AK-TÁM-ŠU ZABAR [ _ _ Z]ABAR A-NA NA-AK-TÁM-MI zi-ik-kán-te-eš 1 {GIŠ}IG ZA[BAR] [{GIŠ}a-ri-im-p]a-aš ZABAR 2 {GIŠ}AB ZABAR 1 {GIŠ}⸢GAG⸣ ZABAR 1 {GIŠ}MAR ZAB[AR] [ ... {GIŠ}NÍG.GUL Z]ABAR 1 {GIŠ}al-ki-iš-ta-aš ip-⸢pí⸣-aš {GIŠ}al-ki-iš-ta-aš [] [ ... ] 1 {GIŠ}šu-ú-ni-la-aš {GIŠ}⸢la-aḫ⸣-ḫu-ra-aš TUR DUḪ.LÀL túḫ-ḫu-i[š?-šar] [ ... -n]a?-aš 3 {DUG}KU-KU-UB [I]Š-TU 3 PÚ{ḪI.A} wa-a-tar"
 ]
 ],
-"tr": "Eine Kanne aus Bronze und ihr Deckel aus Bronze, [ ... aus B]ronze (sind) jeweils auf den Deckel gelegt, eine Tür aus Bro[nze], ein [arimp]a-40 aus Bronze, zwei Fenster aus Bronze, ein Pflock aus Bronze, ein Spaten aus Bron[ze, ein Hammer aus B]ronze, ein Zweig der ippiya-Pflanze41, ein Zweig [ ... ], ein kleiner Ständer42 aus šunila-Holz,43 Wachs, Räucher[substanz, ... ], drei Kannen? mit Wasser [v]on drei Quellen.",
+"tr": "Eine Kanne aus Bronze und ihr Deckel aus Bronze, [ ... aus B]ronze (sind) jeweils auf den Deckel gelegt, eine Tür aus Bro[nze], ein [arimp]a- aus Bronze, zwei Fenster aus Bronze, ein Pflock aus Bronze, ein Spaten aus Bron[ze, ein Hammer aus B]ronze, ein Zweig der ippiya-Pflanze, ein Zweig [ ... ], ein kleiner Ständer aus šunila-Holz, Wachs, Räucher[substanz, ... ], drei Kannen? mit Wasser [v]on drei Quellen.",
 "trlang": "DE"
 },
 {
@@ -2355,7 +2355,7 @@
 "Ù 3 {GIŠ}pu-u-ri-ya-aš-mi-iš ¬¬¬"
 ]
 ],
-"tr": "und ihre drei puri-Holzobjekte.44",
+"tr": "und ihre drei puri-Holzobjekte.",
 "trlang": "DE"
 },
 {
@@ -2368,10 +2368,10 @@
 [
 "A",
 "Rs. IV 21",
-"[ ... NINDA.GU]R4.RA GAL 1 DUG GEŠTIN 1 DUG ⸢mar-nu⸣-wa-an 1 DUG KAŠ.LÀL 1 DUG GEŠTIN.L[ÀL] [ ... Ì.DÙ]G.GA 1 GAL LÀL 1 GAL Ì.UDU ⸢SÍG⸣ BABBAR SÍG ZA.GÌN SÍG.SA5 SÍG SIG7.S[IG7] [ ... SÍ]G pít-tu-la-aš ša-ne-ez-zi ki-na-a-an-ta ⸢{GIŠ}⸣ša-a-ḫi-⸢iš?⸣17[] [ḫa-ap-pu-r]i-ya-aš18 GI.DÙG.GA"
+"[ ... NINDA.GU]R4.RA GAL 1 DUG GEŠTIN 1 DUG ⸢mar-nu⸣-wa-an 1 DUG KAŠ.LÀL 1 DUG GEŠTIN.L[ÀL] [ ... Ì.DÙ]G.GA 1 GAL LÀL 1 GAL Ì.UDU ⸢SÍG⸣ BABBAR SÍG ZA.GÌN SÍG.SA5 SÍG SIG7.S[IG7] [ ... SÍ]G pít-tu-la-aš ša-ne-ez-zi ki-na-a-an-ta ⸢{GIŠ}⸣ša-a-ḫi-⸢iš?⸣[] [ḫa-ap-pu-r]i-ya-aš GI.DÙG.GA"
 ]
 ],
-"tr": "[ ... ] großes Dic[kbrot], ein Gefäß Wein, ein Gefäß marnuwan, ein Gefäß honighaltiges Bier, ein Gefäß hon[ighaltiger] Wein, [ein Becher Fein]öl, ein Becher Honig, ein Becher Schaffett, weiße Wolle, blaue Wolle, rote Wolle, grünge[lbe] Wolle, [schwarze Wolle, Wol]lschnur, ausgesuchtes Erstklassiges45: šaḫi-Holz, [ḫappur]iya-Holz, Süßrohr.46",
+"tr": "[ ... ] großes Dic[kbrot], ein Gefäß Wein, ein Gefäß marnuwan, ein Gefäß honighaltiges Bier, ein Gefäß hon[ighaltiger] Wein, [ein Becher Fein]öl, ein Becher Honig, ein Becher Schaffett, weiße Wolle, blaue Wolle, rote Wolle, grünge[lbe] Wolle, [schwarze Wolle, Wol]lschnur, ausgesuchtes Erstklassiges: šaḫi-Holz, [ḫappur]iya-Holz, Süßrohr.",
 "trlang": "DE"
 },
 {
@@ -2403,7 +2403,7 @@
 "[ ... ]x-ma ⸢ki⸣-iš-ša-an É-ri ⸢an⸣-da 2 {GIŠ}BANŠUR {GIŠ}lu-ut-ti-ya d[a-a-i]"
 ]
 ],
-"tr": "[ ... ] aber st[ellt] folgendermaßen im Haus zwei Tische ans Fenster:47",
+"tr": "[ ... ] aber st[ellt] folgendermaßen im Haus zwei Tische ans Fenster:",
 "trlang": "DE"
 },
 {
@@ -2437,7 +2437,7 @@
 [
 "A",
 "Rs. IV 26",
-"[n]u-uš-ša-an A-NA 1 {GIŠ}BANŠUR ⸢ki-i⸣ Ú-NU-TE{MEŠ}!19 da-a-i"
+"[n]u-uš-ša-an A-NA 1 {GIŠ}BANŠUR ⸢ki-i⸣ Ú-NU-TE{MEŠ}! da-a-i"
 ],
 [
 "B",
@@ -2466,7 +2466,7 @@
 "⸢1⸣ {D[}UGḪAB.ḪAB ... ] [ ... ] [{GIŠ}]a-ri-im-pa-aš ZABAR 2 {GIŠ}⸢AB⸣ Z[ABAR] [ ... ] ¬¬¬"
 ]
 ],
-"tr": "Eine Kanne aus Br[on]ze zusammen mit (ihrem) Deckel, die Tür aus B[ronze], das arimpa- aus Bronze, zwei Fenster aus Bronze l[egt sie] auf den ersten Tisch für den Sonnengott.48",
+"tr": "Eine Kanne aus Br[on]ze zusammen mit (ihrem) Deckel, die Tür aus B[ronze], das arimpa- aus Bronze, zwei Fenster aus Bronze l[egt sie] auf den ersten Tisch für den Sonnengott.",
 "trlang": "DE"
 },
 {
@@ -2589,10 +2589,10 @@
 [
 "B",
 "Rs. IV 8'",
-"⸢ki⸣-i ḫu-u-ma-a[n20 ... ] ¬¬¬"
+"⸢ki⸣-i ḫu-u-ma-a[n ... ] ¬¬¬"
 ]
 ],
-"tr": "Dies alle[s] vermeng[t sie].49",
+"tr": "Dies alle[s] vermeng[t sie].",
 "trlang": "DE"
 },
 {
@@ -2652,10 +2652,10 @@
 [
 "B",
 "Rs. IV 10'",
-"ma-a-an DINGIR-LAM a21-ša-a-ši"
+"ma-a-an DINGIR-LAM a-ša-a-ši"
 ]
 ],
-"tr": "Wenn sie die Gottheit Platz nehmen läßt,50",
+"tr": "Wenn sie die Gottheit Platz nehmen läßt,",
 "trlang": "DE"
 },
 {
@@ -2689,15 +2689,15 @@
 [
 "A",
 "Rs. IV 36",
-"ne-ku-uz me-ḫur-ma {DUG}pa-aḫ-ḫu-⸢i!?22⸣-na-li-az23 pa-aḫ-ḫur PA-NI DINGIR-LIM da-⸢a⸣-[i]"
+"ne-ku-uz me-ḫur-ma {DUG}pa-aḫ-ḫu-⸢i!?⸣-na-li-az pa-aḫ-ḫur PA-NI DINGIR-LIM da-⸢a⸣-[i]"
 ],
 [
 "B",
 "Rs. IV 10'",
-"[ ... ] [{DUG}pa-aḫ-ḫu-n]a-al-li-ya-az24 pa-aḫ-ḫur PA-NI DINGIR-LIM da-a-i"
+"[ ... ] [{DUG}pa-aḫ-ḫu-n]a-al-li-ya-az pa-aḫ-ḫur PA-NI DINGIR-LIM da-a-i"
 ]
 ],
-"tr": "Am Abend aber stellt sie Feuer aus dem Feuerbecken vor die Gottheit.51",
+"tr": "Am Abend aber stellt sie Feuer aus dem Feuerbecken vor die Gottheit.",
 "trlang": "DE"
 },
 {
@@ -2718,7 +2718,7 @@
 "š[a-ne-ez-zi ... ]"
 ]
 ],
-"tr": "Sie verbrennt Erstklassiges,52",
+"tr": "Sie verbrennt Erstklassiges,",
 "trlang": "DE"
 },
 {
@@ -2739,7 +2739,7 @@
 "[ ... {MUNUS}ŠU.GI-m]a BE-EL DINGIR-LIM ḫu-uk-ma-a-uš ḫu-uk-zi"
 ]
 ],
-"tr": "und die Beschwörerin spricht die Beschwörungen53 des Gottesherrn.54",
+"tr": "und die Beschwörerin spricht die Beschwörungen des Gottesherrn.",
 "trlang": "DE"
 },
 {
@@ -2865,7 +2865,7 @@
 "BE-EL DINGIR-LIM PA-NI DINGIR-LIM pa-iz-zi"
 ]
 ],
-"tr": "geht der Gottesherr55 vor die Gottheit,",
+"tr": "geht der Gottesherr vor die Gottheit,",
 "trlang": "DE"
 },
 {
@@ -2886,7 +2886,7 @@
 "ša-ne-e[z-zi ... ]"
 ]
 ],
-"tr": "verbrennt Erstklassiges,56",
+"tr": "verbrennt Erstklassiges,",
 "trlang": "DE"
 },
 {
@@ -2970,7 +2970,7 @@
 "[ ... {GI]}ŠBANŠUR {d}UTU da-a-i"
 ]
 ],
-"tr": "(und) legt (es) auf den Tisch des Sonnengottes.57",
+"tr": "(und) legt (es) auf den Tisch des Sonnengottes.",
 "trlang": "DE"
 },
 {
@@ -3075,7 +3075,7 @@
 "1 MÁŠ.GAL 1 UDU A-NA {d}UTU [ ... ] [ ... ] ši-pa-an-ti ¬¬¬"
 ]
 ],
-"tr": "Er opfert einen Ziegenbock58 (und) ein Schaf für den Sonnengott und Telipinu zusammen.",
+"tr": "Er opfert einen Ziegenbock (und) ein Schaf für den Sonnengott und Telipinu zusammen.",
 "trlang": "DE"
 },
 {
@@ -3096,7 +3096,7 @@
 "[{UZU}šu-up-p]a? ḫu-i-šu ŠA UDU {UZU}ZAG.UDU {UZU}GABA SAG.DU GÌR{MEŠ} [ ... ]"
 ]
 ],
-"tr": "Er [l]egt rohes [Fleisc]h,59 (nämlich) Schulter, Brust, Kopf (und) Füße vom Schaf, [dem Sonnengott] hin.",
+"tr": "Er [l]egt rohes [Fleisc]h, (nämlich) Schulter, Brust, Kopf (und) Füße vom Schaf, [dem Sonnengott] hin.",
 "trlang": "DE"
 },
 {
@@ -3138,7 +3138,7 @@
 "[ ... {UZ]}U⸢ŠÀ⸣ ḫa-ap-pí-ni-it za-nu-an-zi"
 ]
 ],
-"tr": "Sie kochen L[eber] (und) Herz mit der Flamme.60",
+"tr": "Sie kochen L[eber] (und) Herz mit der Flamme.",
 "trlang": "DE"
 },
 {
@@ -3340,7 +3340,7 @@
 "ḫu-uk-ma-⸢a⸣-uš 3-ŠU ir-ḫa-a-ez-zi"
 ]
 ],
-"tr": "(und) beschwört dreimal reihum.61",
+"tr": "(und) beschwört dreimal reihum.",
 "trlang": "DE"
 },
 {
@@ -3420,7 +3420,7 @@
 "[ ... ]x-ŠU da-a-i"
 ]
 ],
-"tr": "Er legt [es auf] seinen [Tisch]62",
+"tr": "Er legt [es auf] seinen [Tisch]",
 "trlang": "DE"
 },
 {
@@ -3433,7 +3433,7 @@
 [
 "B",
 "Rs. IV 32'",
-"Ù {UZU}25TU7 MÁŠ.GAL QA-TAM-M[A] da-a-i"
+"Ù {UZU}TU7 MÁŠ.GAL QA-TAM-M[A] da-a-i"
 ]
 ],
 "tr": "und [st]ellt Fleischsuppe vom Ziegenbock ebens[o] hin.",
@@ -3513,7 +3513,7 @@
 [
 "B",
 "Rs. IV 35'",
-"na-pa iš-pa-a-na-aš26 ⸢NINDA⸣.GUR4.RA{ḪI.A} {UZU}TU7{ḪI.A} [ ... {UZ]}Ušu-up-pa ar-ḫa d[a]-a-i"
+"na-pa iš-pa-a-na-aš ⸢NINDA⸣.GUR4.RA{ḪI.A} {UZU}TU7{ḪI.A} [ ... {UZ]}Ušu-up-pa ar-ḫa d[a]-a-i"
 ]
 ],
 "tr": "Er nimmt das Dickbrot der Sättigung, die Fleischsuppe, [ ... das F]leisch wieder weg.",
@@ -3718,31 +3718,93 @@
 }
 ],
 "notes": {
+"§ 1':T1": "Vgl. Hoffner – Melchert 2008, 138 Anm. 5, 299; zu waršula- „Duft“ siehe zuletzt Kloekhorst 2008, 975-978.",
+"§ 2':T2": "Vgl. CHD L-N 330b.",
+"§ 2':T3": "HED 3, 22; vgl. die Diskussion bei Melchert Fs Hoffner, 2003, 286f., der auch auf eine mögliche Bedeutung „Hüfte, Obeschenkel“ aufmerksam macht.",
+"§ 2':T4": "Vgl. CHD L-N 328b; Hoffner, Myths2, 1998, 27; Haas Literatur 2003, 117; Pecchioli Daddi – Polvani 1990, 64.",
+"§ 2':T5": "Die Übersetzung dieses Ausdrucks variiert in der Literatur: Pecchioli Daddi – Polvani 1990, 64: „[tutto] rimarrà paralizzato!“ mit Verweis auf HED 1, 354f.; Hoffner, Myth2, 1998, 27: „[ ... ] will be caught in a net(?).“; Haas, Literatur 2003, 117: „er wird verlöschen!“.",
 "§ 3':1": "CHD L-N 297b liest hier: '[ ... mi-iš-]ri!(text: ḫu)-wa-an-za SAL-za; vgl. die Diskussion bei Haas Literatur 2006, 118.",
 "§ 3':2": "Mazoyer 2003, 166, sieht dies nicht als zu einem Kolon gehörig an, Moore 1975, 166, desgleichen.",
+"§ 3':T6": "Zu einer Diskussion von antaka- „Lende“ siehe Melchert, Fs Hoffner, 2003. Zu weiteren Übersetzungen mit „Raum, Gemach“ siehe Hoffner, Myths2, 1998, 27; Pecchioli Daddi – Polvani 1990, 64; Haas Literatur 2006, 117; Moore, Diss. 165; CHD P 21b.",
+"§ 3':T7": "Siehe dazu Neu StBoT 5, 1968, 188 Anm. 2. Hoffner, Myths2, 1998, 27: „Keep on praising yourselves“ ; Pecchioli Daddi – Polvani 1990, 64: „Che tessa pure le proprie lodi!“. Anders Neu, StBoT 5, 1968, 188. Ebenso Haas Literatur 2006, 118.",
+"§ 3':T8": "Vgl. eine Ergänzung in CHD L-N 297b; ebenso Pecchioli Daddi – Polvani 1990, 64: „be]lla(?) donna“; Hoffner, Myths2, 1998, 27: „lovely women“.",
+"§ 3':T9": "Pecchioli Daddi – Polvani 1990, 64, lesen „i tuoi figli“.",
 "§ 4':3": "Mazoyer 2003, 166 und 186, bevorzugt eine Lesung NIN „Schwester“; ebenso Moore 1975, 165. Vgl. dazu Pecchioli Daddi – Polvani 1990, 64 Anm. 9 (Lesung DAM nach Kollation von Laroche).",
+"§ 4':T10": "Vgl. Neu, Fs Neumann, 2002, 325; ebenso Hoffner, Myths2, 1998, 27; Haas Literatur 2006, 118. Anders Pecchioli Daddi – Polvani 1990, 64 mit Anm. 10: „[ ... ] mi ha detto questo!“ .",
+"§ 4':T11": "Vgl. CHD Š 35a ; vgl. Hoffner, Myths2, 1998, 27; Haas Literatur 2006, 118, der šagai- als „Gegenmaßnahme“ übersetzt. Anders Pecchioli Daddi – Polvani 1990, 64, die die Sätze nicht als Fragen verstehen.",
+"§ 4':T12": "HW2 III 11: „Erstarrung“, HED 3, 8: „personification of the withering of vegetation caused by summer drought“; Kloekhorst 2008, 693: „drought“ (Dürre, Trockenheit).",
+"§ 4':T13": "Vgl. CHD Š 94b mit einer Übertragung ins Englische: „Jack Frost is great.“",
+"§ 4':T14": "In den Übersetzungen finden sich verschiedene Bezüge: Pecchioli Daddi – Polvani 1990, 64f.: „La tua essenza divina spiri sulle acque delle montagne, sui frutteti e sui prati, cosicché il gelo non possa paralizzarli!“; Hoffner, Myths2, 1998, 27: „The waters of the mountains, the gardens, the meadow(s) – let your refreshing go (through) the lands – but let it (i.e. ḫaḫḫima-) not paralyze them.“ Haas, Literatur 2006, 118: „Die Gewässer der Berge, die Gärten, die Weiden! Deine Gnade soll (weiter)gehen, damit sie nicht (länger) erstarren!“ Vgl. auch HEG III 375.",
 "§ 5':4": "Text: MAN.",
 "§ 5':5": "Text: URUDU?.",
+"§ 5':T15": "Zur einer Interpretation dieser Verbalform als Imp.Sg. siehe Pecchioli Daddi – Polvani 1990, 65, mit Anm. 11.",
+"§ 5':T16": "Die Stelle ist umstritten – siehe Hoffner – Melchert 2008, 131 mit Anm. 236 und die verschiedenen Übersetzungen von Haas, Hoffner und Pecchioli Daddi – Polvani. Vgl. Moore 1975, 166; Mazoyer 2003, 178.",
+"§ 5':T17": "Wohl der Wind.",
+"§ 5':T18": "Vgl. CHD Š 23a; siehe auch die bereits genannte Literatur, die die Länge der direkten Reden unterschiedlich interpretiert.",
 "§ 6':6": "Vgl. CHD L-N 313b mit Diskussion und Verweis auf weitere Übersetzungen; CHD P 223b liest: [DÙ-zi]=pat und übersetzt: „and in addition [produces] the grain.“",
+"§ 6':T19": "Zu kāša in der Bedeutung \"hier\" s. Rieken, Hethitsch kāša, kāšma, kāšat(t)a: drei verkannte deiktische Partikeln. In: Akten der Arbeitstagung, der Indogermanischen Gesellschaft vom 24. bis 26. September 2007 in Marburg, Wiesbaden 2009, 265-273. Vgl. Hoffner – Melchert 2008, 71 mit Anm. 33. Vgl. HEG III 403: „Siehe, meine Glieder werden (vor Aufregung) heiß“; Neu StBoT 5, 1: „Sieh, meine Glieder sind heiß (vor Schreck).“",
+"§ 6':T20": "Dies sagt wohl erneut der Wettergott.",
+"§ 6':T21": "Dies sagt wohl erneut der Wettergott.",
+"§ 6':T22": "Vgl. die Übersetzungen in CHD P 313b („That son of mine is noble. He harrows, ploughs and irrigates the field.“); CHD L-N 351b(„'Go, call Telipinu! He is an awe-inspiring son of mine. He tills, he plows, he turns/diverts water (for irrigation).“); CHD L-N 366b („That son of mine is important/powerful/effective(?): he breaks up the sod, plows it, diverts water (to irrigate it) and pirulawa-s grain.“ mit Diskussion der Bedeutung von nakki-). Moore 1975, 167 („Go! Call Telipinus! That one (is) a mighty son of mine. He tills, he ploughs, he guides the water and the grain [he ... ] to the piruluwar-stone(??).“) .",
+"§ 6':T23": "Vgl. CHD L-N 313b mit Diskussion und Verweis auf weitere Übersetzungen.",
 "§ 7':7": "Text: ši.",
 "§ 7':8": "Vgl. CHD P 97b: [pa-ap-pa-a]n-né-eg-né-eš.",
 "§ 7':9": "Vgl. Hoffner – Melchert 2008, 115.",
 "§ 7':10": "Vgl. CHD Š 70b.",
+"§ 7':T24": "Vgl. zu anderen Bezügen die bislang genannten Übersetzungen.",
+"§ 7':T25": "Vgl. teilweise andere Übersetzungen bei Hoffner, Myths2, 1998, 28; Pecchioli Daddi – Polvani 1990, 66; vgl. Moore 1975, 168: „You are killing(??), you are throwing away [your sons(?)]. They have all died.“",
+"§ 7':T26": "Vgl. zu anderen Interpretationen dieser Verbalform die bislang genannten Übersetzungen.",
+"§ 7':T27": "Siehe CHD P 97a: „brother sharing the same father, paternal brother“. Vgl. dort die Übersetzung: „The brothers of Ḫaššammili were (Ḫ.'s?) paternal brothers, (therefore) Ḫaḫḫima did not seize them.“",
+"§ 7':T28": "Haas Literatur 2006, 119 übersetzt: „in dem Becher eingefroren.“",
+"§ 7':T29": "Vgl. CHD Š 70b.",
 "§ 8':11": "Nach Hoffner – Melchert 2008, 139, ist weder ein D.-L.Pl. -maš zu „mein“ noch -smaš zu „eure“ belegt; ein G.Sg. zu „mein“ ist wegen des Pluraldeterminativs unwahrscheinlich; vgl. die Anmerkung der Übersetzung.",
+"§ 8':T30": "Die Übersetzung dieses Ausdrucks variiert in der Literatur: Haas Literatur 2006, 119: „Du wirst deine Kinder sehen.“; Hoffner, Myths2, 1998, 28: „You will look at your children.“; Pecchioli Daddi – Polvani 1990, 67: „Vedi i vostri figli?“.",
+"§ 8':T31": "Vgl. Hoffner, Myths2, 1998, 28.",
+"§ 8':T32": "So nach Haas Literatur 2006, 119. Anders Pecchioli Daddi – Polvani 1990, 67.",
 "§ 9'':12": "Geschrieben ist: {d}ZU.EN.",
+"§ 9'':T33": "Der Sinn ist unklar – vgl. Pecchioli Daddi – Polvani 1990, 67 mit Anm. 24; CHD Š 20a: „He shot (at) the moon(god?). Or: He pressed(?) the moon(god?).“",
+"§ 9'':T34": "Vgl. die weiteren Übersetzungsvorschläge in der bislang genannten Literatur.",
+"§ 9'':T35": "Vgl. Hoffner – Melchert 2008, 364. Haas Literatur 2006, 119 übersetzt „Großmutter“; Pecchioli Daddi – Polvani 1990, 68 mit Anm. 25 verstehen es als Eigennamen einer Beschwörerin.",
 "§ 10'':13": "Zu einer Lesung IZI ez-za-an siehe Pecchioli Daddi – Polvani 1990, 68 mit Anm. 27. Ebenso Mazoyer 2003.",
+"§ 10'':T36": "Die Interpretation dieser Verbalform ist unsicher. Moore 1975, 169, stellt es zu auš- „sehen“ und übersetzt: „On [the left] I saw“ mit Anm. zur Außergewöhnlichkeit der Form; Mazoyer liest: [ ... -š]a-li-it aḫ-ḫa-ti „... la réponse de l'oracle(?), je ne l'ai pas pris et avec la droite ... la réponse de l'oracle(?), et je l'[ai pr]is“; Hoffner, Myths2, 1998, 28, lässt es unübersetzt, während Pecchioli Daddi – Polvani 1990, 68 mit Anm. 26, und Haas, Literatur 2006, es als „verhexen“ verstehen (mit einer Lesung/Interpretation UḪ7 für uḫ?).",
+"§ 10'':T37": "Anders Pecchioli Daddi – Polvani 1990, 68 mit Anm. 28.",
 "§ 11'':14": "Vgl. Moore 1975, 169; Neu Fs Neumann, 326.",
 "§ 11'':15": "Vgl. zur Pleneschreibung zur Intonation bei Fragen Hoffner – Melchert 2008, 348.",
+"§ 11'':T38": "Vgl. CHD L-N 320b und 371b.",
+"§ 11'':T39": "Vgl. dazu Pecchioli Daddi – Polvani 1990, 68 mit Anm. 30. Im Folgenden mit einer anderen Kolonaufteilung.",
 "§ 12'':16": "Vielleicht ist hier [iš-t]a-⸢nu-wa⸣-aš zu lesen. Für eine mit {d} determinierte Form scheint der zur Verfügung stehende Platz allerdings etwas zu knapp zu sein.",
+"§ 13'':T40": "Groddek Fs Popko 2002, 126-128, schlägt „Stütze, Säule (o.ä.)“ vor.",
+"§ 13'':T41": "Groddek Fs Popko 2002, 124: „Weinrebe“.",
+"§ 13'':T42": "Nach HED 5, 13ff.; vgl. CHD L-N 15a: „object made at least partly of wood, occasionally plated with precious metals: made of šunilaš wood (a conifer)“.",
+"§ 13'':T43": "Groddek Fs Popko 2002, 124: „ein šunila-Baum, (ein) kleiner Opfertisch“; ebenso HEG II 1139.",
+"§ 13'':T44": "Vgl. CHD P 386b: „wooden or wicker object, existing in sets, for supporting pitchers etc., probably a tray“. Groddek Fs Popko 2002, 124: „Gefäßständer“.",
 "§ 14'':17": "CHD Š 8a liest {GIŠ}ša-a-ḫi-y[a-aš]; ebenso Mazoyer 2003. Vgl. die Anmerkung in der Übersetzung.",
 "§ 14'':18": "CHD P 179a ergänzt [{GIŠ}pár-nu-ul-l]i-ya-aš „aromatic woody plant or its product“ mit Übersetzung der Stelle: „Assorted/selected? sweet-smelling pieces of šaḫi-wood, p.-wood and sweet reed (and the old woman sprinkles aromatic oil over them)“; ebenso Mazoyer 2003; vgl. CHD Š 8b. '",
+"§ 14'':T45": "Vgl. CHD Š 178a: „pleasant, fragrant things“; Groddek Fs Popko 2002, 124: „zerkleinerte aromatische Hölzer von šaḫi und parnulli“.",
+"§ 14'':T46": "Eventuell als Genitiv aufzufassen: vgl. CHD Š 8b.",
 "§ 15'':19": "Text: EŠ.",
+"§ 15'':T47": "Vgl. Groddek Fs Popko 2002, 124, mit einenr anderen Aufteilung: „[Man rüste]t aber folgendermaßen drinnen im Hause [zu]: Zwei Tische stellt sie zum Fenster. [D]arauf legt sie überallhin ein Dickbrot.“",
+"§ 15'':T48": "Vgl. CHD L-N 89a.",
 "§ 16'':20": "Anders CHD Š 178a: ḫūma![nda ... ].",
+"§ 16'':T49": "Vgl. HED 3, 384; Groddek Fs Popko 2002, 125: „dies alles stell[t] sie zusammen.“",
 "§ 17'':21": "Nach Kollation am Foto ist das Zeichen a- mit gebrochenem zweiten Senkrechten geschrieben.",
 "§ 17'':22": "Oder tar?",
 "§ 17'':23": "Lesung nach CHD P 11b nach der handschriftlichen Kopie, womit Laroches Emendierung zu pa-aḫ-ḫu-un-na-li-az unnötig wäre. In B ist der Platz für [{DUG}pa-aḫ-ḫu-i-n]a-al-li-ya-az (nach CHD) etwas knapp. Die Mehrzahl der Formen wird nach CHD ohne -i- gebildet.",
 "§ 17'':24": "Vgl. Anmerkung zu Text A.",
+"§ 17'':T50": "Groddek Fs Popko 2002, 125: „Wenn sie die Gottheit Platz nehmen lässt, hört sie auf.“",
+"§ 17'':T51": "Anders CHD P 11b: „In the evening, she takes fire from the p.-container before the deity.“ Vgl. CHD Š 123b: „In the evening she takes fire (i.e. embers or live coals) from a fire-pan before the god, and she burns fragrant things as incense.“ CHD Š 178a: „In the evening, (s)he places embers in (lit. by means of) the fire-pan in front of the deity. (In it) (s)he burns fragrant things.“ CHD L-N 435 b: „In the evening she puts fire with the brazier before the deity. ( ... She closes the temple, goes away and on that day does nothing more.)“ vgl. Groddek Fs Popko 2002, 125: „Zur Abendzeit aber stellt sie mit einem Feuerbecken Feuer vor die Gottheit.“",
+"§ 17'':T52": "Vgl. CHD Š 123b; Groddek Fs Popko 2002, 125: „Aromatische Hölzer verbrennen als Weihrauch.“ šanezzi ist hier als terminus technicus für ŠIM{ḪI.A} verstanden, vgl. Lebrun (Hethitica 11: 110).",
+"§ 17'':T53": "Wörtlich eine figura etymologica: „beschwört die Beschwörungen“.",
+"§ 17'':T54": "Nach Groddek Fs Popko 2002, 125; vgl. die ausführliche Besprechung ebd. 129f; vgl. auch Moore 1975, 176.",
+"§ 18'':T55": "Groddek Fs Popko, 2002, 130, nimmt zwei Personen an – die Beschwörerin und den Gottesherrn. Pecchioli Daddi – Polvani 1990, 70 mit Anm. 39, gehen nur von einer Beschwörerin aus, die in Funktion des Gottesherrn agiert.",
+"§ 18'':T56": "Vgl. CHD Š 178a: „On the morrow, the 'lord of the deity' proceeds in front of the deity (and) burns fragrant things.“",
+"§ 18'':T57": "So Groddek Fs Popko, 2002, 125.",
+"§ 18'':T58": "So CHD P 80a.",
+"§ 19'':T59": "Groddek Fs Popko 2002, 125: „das rohe [reine Fleisc]h“.",
+"§ 19'':T60": "Groddek Fs Popko 2002, 125: „... grillt man auf offener Flamme.“",
 "§ 20'':25": "Nach Kollation am Foto UZU.",
+"§ 20'':T61": "Groddek Fs Popko 2002, 125, 130, teilt den Ausdruck in zwei Sätze: „Die Beschwörungen (beschwört er). Dreimal macht er die Runde [ ... ].“ Ebenso Pecchioli Daddi – Polvani 1990, 71. irḫaizzi „er macht die Runde“ kann allerdings verschiedene Handlungen bezeichnen.",
+"§ 20'':T62": "Ergänzt nach Text B Rs. IV 23'f.",
 "§ 21'':26": "So nach Kollation am Foto.",
 "T1": "Vgl. Hoffner – Melchert 2008, 138 Anm. 5, 299; zu waršula- „Duft“ siehe zuletzt Kloekhorst 2008, 975-978.",
 "T2": "Vgl. CHD L-N 330b.",

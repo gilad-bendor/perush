@@ -37,11 +37,12 @@ Licence: CC BY-SA 4.0.
 **20** [ ... ] den [H]elden Gilgame[sch ... ]
 **21** [ ... ] nimmt/legt [ ... ]
 **22** [ ... ]
-**23** [ ... Na]ḫmizuli1 [ ... ]
+**23** [ ... Na]ḫmizuli [ ... ]
 
 ## Notes
 
 - § 1':1: Vgl. HED 1, 19.
 - § 2':2: Zur Form s. RGTCSupp. 181.
 - § 3'':3: Nach Kollation am Original mögliche Lesung.
+- § 4'':T1: Vgl. dazu van Gessel 1998, 321.
 - T1: Vgl. dazu van Gessel 1998, 321.

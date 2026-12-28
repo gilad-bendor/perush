@@ -120,7 +120,7 @@
 [
 "A",
 "Vs. I 4'",
-"[da-]⸢a-ša-na-aš⸣-ša-an1 pa-a-i[- _ ]"
+"[da-]⸢a-ša-na-aš⸣-ša-an pa-a-i[- _ ]"
 ],
 [
 "B",
@@ -149,7 +149,7 @@
 "[ … .R]A a-⸢ar⸣-<aš->ḫi"
 ]
 ],
-"tr": "Ich [ … ] des? Wolfes …1",
+"tr": "Ich [ … ] des? Wolfes …",
 "trlang": "DE"
 },
 {
@@ -204,7 +204,7 @@
 [
 "A",
 "Vs. I 6'",
-"[ … ] ⸢te-e⸣-na-u-wa-aš ḪUL-lu-un K[ASKAL-an … ]2"
+"[ … ] ⸢te-e⸣-na-u-wa-aš ḪUL-lu-un K[ASKAL-an … ]"
 ]
 ],
 "tr": "[ich werde] den bösen W[eg] des tenawa- [begehen].",
@@ -246,7 +246,7 @@
 [
 "B",
 "8'",
-"[{NA4}Z]Ú!?-aš-kán wa-ar-⸢ša-an⸣[-za]3"
+"[{NA4}Z]Ú!?-aš-kán wa-ar-⸢ša-an⸣[-za]"
 ]
 ],
 "tr": "Der Obsidian (ist) abgewischt.",
@@ -288,7 +288,7 @@
 [
 "B",
 "9'",
-"e-eš-ḫa-an-ta-x[(… )]4"
+"e-eš-ḫa-an-ta-x[(… )]"
 ]
 ],
 "tr": "[ … ] ihn/sie … [ … ] … [ … ]",
@@ -372,10 +372,10 @@
 [
 "B",
 "12'",
-"[šu-]up-pí-iš {D}U[TU? … ]5"
+"[šu-]up-pí-iš {D}U[TU? … ]"
 ]
 ],
-"tr": "Rein [(ist)] [ … ] des Son[nengottes]2",
+"tr": "Rein [(ist)] [ … ] des Son[nengottes]",
 "trlang": "DE"
 },
 {
@@ -423,7 +423,7 @@
 "mi-u-ra-a[n … ]"
 ]
 ],
-"tr": "…3 [ … ]",
+"tr": "… [ … ]",
 "trlang": "DE"
 },
 {
@@ -533,6 +533,11 @@
 "A",
 "Vs. I 20'",
 "[ _ _ (_ )]x x[ … ]"
+],
+[
+"?",
+"",
+"(Bruch)"
 ]
 ],
 "tr": "",

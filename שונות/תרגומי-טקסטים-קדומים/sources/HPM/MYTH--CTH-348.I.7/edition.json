@@ -97,7 +97,7 @@
 "ma-a-an tu-u-li-ya-aš pé-di mar-ri-x[ ... ]"
 ]
 ],
-"tr": "Wenn am Ort der Versammlung [jemand] überstü[rzt ... ],1",
+"tr": "Wenn am Ort der Versammlung [jemand] überstü[rzt ... ],",
 "trlang": "DE"
 },
 {
@@ -129,7 +129,7 @@
 "{d}É.⸢A⸣[ ... ] ḫa-ad-da-an-na-aš LUGAL-uš ma-an x[ ... ]"
 ]
 ],
-"tr": "würde Ea, der König der Weisheit, [ ... ]2",
+"tr": "würde Ea, der König der Weisheit, [ ... ]",
 "trlang": "DE"
 },
 {
@@ -161,7 +161,7 @@
 "{d}É.A-aš-ša ḫa-an-te-ez-zi[ ... ] ¬¬¬"
 ]
 ],
-"tr": "[ ... ] auch Ea [ ... ] vorderst[- ... ]“3",
+"tr": "[ ... ] auch Ea [ ... ] vorderst[- ... ]“",
 "trlang": "DE"
 },
 {
@@ -174,7 +174,7 @@
 [
 "A",
 "10'",
-"{d}ku-mar-bí-za1 PA-NI ZI-ŠU me-m[i-iš-ki-u-wa-an ... ]"
+"{d}ku-mar-bí-za PA-NI ZI-ŠU me-m[i-iš-ki-u-wa-an ... ]"
 ]
 ],
 "tr": "Kumarbi [begann], zu sich selbst [zu] spr[echen]:",
@@ -193,7 +193,7 @@
 "ú-uk (Rasur) {d}ku-mar-bí-in DUMU {d}⸢A⸣-[NIM? ... ]"
 ]
 ],
-"tr": "„Mich, den Kumarbi, A[nus?4] Sohn, [ ... ]",
+"tr": "„Mich, den Kumarbi, A[nus?] Sohn, [ ... ]",
 "trlang": "DE"
 },
 {
@@ -347,7 +347,11 @@
 }
 ],
 "notes": {
+"§ 2':T1": "Vgl. dazu CHD L-N 185a: „If in the place of assembly [someone speaks(?)] rashly(?)“. Vgl. auch einen anderen Vorschlag von Hoffner, Myths2 1998, 52: „[Why] would [you] boil(?) [at] me, Kumarbi, like a [ ... ], in the place of assembly?“",
+"§ 2':T2": "Hoffner, Myths2 1998, 53, hat eine andere Kola-Aufteilung: „Why would you strike me, Ea, [ ... ], King of Wisdom? [Why] would you [ ... ]?“ Vgl. auch die folgende Fußnote.",
+"§ 2':T3": "Vgl. Hoffner, Myths2 1998, 53: „Why would [you defend(?)] mankind, [ ... ] and Ea, foremost [among the gods]?“ Vgl. auch die vorangehende Fußnote.",
 "§ 3':1": "Siegelová 1971, 48, liest: {d}ku-mar-bí<-iš>-za.",
+"§ 3':T4": "Hoffner, Myths2 1998, 53: „Alalu?“",
 "T1": "Vgl. dazu CHD L-N 185a: „If in the place of assembly [someone speaks(?)] rashly(?)“. Vgl. auch einen anderen Vorschlag von Hoffner, Myths2 1998, 52: „[Why] would [you] boil(?) [at] me, Kumarbi, like a [ ... ], in the place of assembly?“",
 "T2": "Hoffner, Myths2 1998, 53, hat eine andere Kola-Aufteilung: „Why would you strike me, Ea, [ ... ], King of Wisdom? [Why] would you [ ... ]?“ Vgl. auch die folgende Fußnote.",
 "T3": "Vgl. Hoffner, Myths2 1998, 53: „Why would [you defend(?)] mankind, [ ... ] and Ea, foremost [among the gods]?“ Vgl. auch die vorangehende Fußnote.",

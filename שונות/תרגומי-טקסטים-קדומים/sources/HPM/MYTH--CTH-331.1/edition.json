@@ -167,7 +167,7 @@
 "[ ... d]a-⸢a-ú⸣"
 ]
 ],
-"tr": "[tarpi-] soll er [ihm ne]hmen.1",
+"tr": "[tarpi-] soll er [ihm ne]hmen.",
 "trlang": "DE"
 },
 {
@@ -247,14 +247,14 @@
 "[iš-ḫa-aḫ-r]u-ši-kán da-a-ú"
 ]
 ],
-"tr": "Den [Tränenstro]m soll er ihm nehmen.2",
+"tr": "Den [Tränenstro]m soll er ihm nehmen.",
 "trlang": "DE"
 },
 {
 "n": "11",
 "sec": "§ 2'",
 "hl": "",
-"master": "IGI{ḪI.A}-aš [GIG-an=ši=kan dāu]1",
+"master": "IGI{ḪI.A}-aš [GIG-an=ši=kan dāu]",
 "words": [],
 "mss": [
 [
@@ -276,7 +276,7 @@
 [
 "A",
 "Vs. I 8'",
-"[š]i2-pa-an da-a-ú"
+"[š]i-pa-an da-a-ú"
 ]
 ],
 "tr": "Den [E]iter soll er nehmen.",
@@ -439,7 +439,7 @@
 "[n]u DINGIR{MEŠ}-eš {GIŠ}BANŠUR{ḪI.A}-aš [ ... ] ⸢da⸣-i-e-er ¬¬¬"
 ]
 ],
-"tr": "[u]nd die Götter stellten [ ... auf] die Tische [ ... ].3",
+"tr": "[u]nd die Götter stellten [ ... auf] die Tische [ ... ].",
 "trlang": "DE"
 },
 {
@@ -500,7 +500,7 @@
 [
 "A",
 "Vs. I 18'",
-"nu-za {URUDU}ŠÚ.A3 [ ... ]"
+"nu-za {URUDU}ŠÚ.A [ ... ]"
 ]
 ],
 "tr": "[ ... ] sich den Thron [ ... ]",
@@ -588,7 +588,7 @@
 "ḫar-ga-na-u-i-ša-at ⸢ka-lu⸣-l[u-pa-aš ... ]"
 ]
 ],
-"tr": "Die Handflächen?4 [gaben] es [den] Finge[rn].",
+"tr": "Die Handflächen? [gaben] es [den] Finge[rn].",
 "trlang": "DE"
 },
 {
@@ -892,7 +892,7 @@
 "A-NA DUMU.LÚ.U19.LU-ma tu-ek-ki-iš-ši [a]n-da-an la-lu-uk-ki-it"
 ]
 ],
-"tr": "[A]m Körper des Menschen aber wurde es hell5.",
+"tr": "[A]m Körper des Menschen aber wurde es hell.",
 "trlang": "DE"
 },
 {
@@ -940,7 +940,7 @@
 "wa-a-lu-la-aš-ša-aš KI.MIN"
 ]
 ],
-"tr": "An seinen Pupillen?6 desgleichen.",
+"tr": "An seinen Pupillen? desgleichen.",
 "trlang": "DE"
 },
 {
@@ -956,7 +956,7 @@
 "IGI{ḪI.⸢}A⸣-aš ḫar-ki-[aš] da-an-ku-wa-ya-aš KI.MIN"
 ]
 ],
-"tr": "Am Weiß[en] (und) Dunklen7 der Augen desgleichen.",
+"tr": "Am Weiß[en] (und) Dunklen der Augen desgleichen.",
 "trlang": "DE"
 },
 {
@@ -1086,10 +1086,10 @@
 [
 "A",
 "Rs. III 2",
-"na-an-kán n[a-a]t-ta4 tar-uḫ-zi ku-e-en-zi"
+"na-an-kán n[a-a]t-ta tar-uḫ-zi ku-e-en-zi"
 ]
 ],
-"tr": "Er ist n[ich]t in der Lage, sie zu töten.8",
+"tr": "Er ist n[ich]t in der Lage, sie zu töten.",
 "trlang": "DE"
 },
 {
@@ -1102,7 +1102,7 @@
 [
 "A",
 "Rs. III 3",
-"na-aš {URU}li!5-iḫ-zi-⸢ni⸣ MU 8{KAM} e-eš-ta"
+"na-aš {URU}li!-iḫ-zi-⸢ni⸣ MU 8{KAM} e-eš-ta"
 ]
 ],
 "tr": "Er war acht Jahre in Liḫzina,",
@@ -1169,7 +1169,7 @@
 "n[a-a]t-kán ḫa-aš-pád-da"
 ]
 ],
-"tr": "und fällte [s]ie.9",
+"tr": "und fällte [s]ie.",
 "trlang": "DE"
 },
 {
@@ -1208,7 +1208,7 @@
 "n": "70",
 "sec": "§ 14''",
 "hl": "",
-"master": "n=aš6=ši ḫinkantat",
+"master": "n=aš=ši ḫinkantat",
 "words": [],
 "mss": [
 [
@@ -1246,7 +1246,7 @@
 [
 "A",
 "Rs. III 9",
-"{URU}li-iḫ-zi-ni-w[a] ⸢e7⸣-šu-u[n]"
+"{URU}li-iḫ-zi-ni-w[a] ⸢e⸣-šu-u[n]"
 ]
 ],
 "tr": "„Ich wa[r] in Liḫzina",
@@ -1262,7 +1262,7 @@
 [
 "A",
 "Rs. III 10",
-"nu-wa-ra-at-kán8 wa-ar-šu-un"
+"nu-wa-ra-at-kán wa-ar-šu-un"
 ]
 ],
 "tr": "und erntete sie ab.",
@@ -1438,7 +1438,7 @@
 [
 "A",
 "Rs. III 17",
-"na-at-kán ḫa-at-te-eš-na-aš kat-t[a9 ... ]"
+"na-at-kán ḫa-at-te-eš-na-aš kat-t[a ... ]"
 ]
 ],
 "tr": "Sie [ ... ] unte[n in] die/den Gruben [ ... ]",
@@ -1502,7 +1502,7 @@
 [
 "A",
 "Rs. III 20",
-"[ ... {URU}l]i!10-iḫ-z[i- ... ]"
+"[ ... {URU}l]i!-iḫ-z[i- ... ]"
 ],
 [
 "A",
@@ -1517,9 +1517,18 @@
 "notes": {
 "§ 2':1": "Ergänzung nach HED II 1054.",
 "§ 2':2": "Vgl. zu den verschiedenen Schreibung auch HED II 1054. Nach Kollation am Original zusätzlicher Waagrechter und damit korrektes š]i.",
+"§ 2':T1": "Vgl. zur Ergänzung Text A Vs. II 11' ff. Vgl. auch HEG II 488.",
+"§ 2':T2": "Vgl. hierzu HEG II 1054.",
+"§ 4':T3": "Anders Groddek ZA 89, 1999, 39::“Und die Götter auf die Tische [ ... ] stellte man.“",
 "§ 5':3": "Ligatur: {URUDU}ŠÚ+A. Vgl. dazu auch Groddek ZA 89, 1999, 42.",
+"§ 7'':T4": "So nach Groddek ZA 89, 1999, 39.",
+"§ 11'':T5": "Wörtl.: Dem Menschen aber wurde es an seinem Körper hell.",
+"§ 11'':T6": "Vgl. dazu Kloekhorst 2008, 952f.",
+"§ 11'':T7": "Formen sind Pl.",
 "§ 12'':4": "Lesung nach Kollation am Original wahrscheinlich.",
 "§ 12'':5": "Zeichen: zi.",
+"§ 12'':T8": "Vgl. eine andere Übersetzung bei Groddek, ZA 89, 1999, 40; vgl. allerdings auch den Kommentar auf S. 45.",
+"§ 13'':T9": "Zur Bedeutung von ḫašp- vgl. Melchert, 'PIE *h2esp- ‘to cut’,' in Verba Docenti. Studies in historical and Indo-European linguistics presented to Jay H. Jasanoff by students, colleagues, and friends (ed. A. Nussbaum) (2007) 253-258",
 "§ 14'':6": "Vgl. zu dieser Assimilation Hoffner – Melchert 2008, 41.",
 "§ 14'':7": "Nach Kollation am Original paßt der Zeichenrest gut zu e.",
 "§ 14'':8": "Nach Kollation am Original nu-wa-ra-at-kán über Rasur.",

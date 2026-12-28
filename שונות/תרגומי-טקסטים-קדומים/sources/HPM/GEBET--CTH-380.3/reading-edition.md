@@ -10,8 +10,10 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **1** `[ … ] GÉME-TUM`
   - A Vs.? lk. Kol. 1: `[ … ] ⸢GÉME⸣-TUM ¬¬¬`
+  - ? : `Linke Kolumne bricht ab.`
 
 ## § 2'
 
 **2** `pi-[ … ]`
   - A Vs.? r. Kol. 1: `pí-x x [ … ]`
+  - ? : `Text bricht ab.`

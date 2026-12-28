@@ -241,6 +241,29 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 - **LSJ** per word through the Logeion API (`anastrophe.uchicago.edu/logeion-api/detail?w=<lemma>&type=normal`; `hesiod_tools.py lsj`); never bulk-extracted.
 - **Not used:** West's editions and commentaries (1966, 1978), Most's Loeb (2006/2018), Clay & Vergados 2025 (all ©: recalled only, never quoted); the Hebrew translations (Spann 1956, Shabtai 2004, Bouzaglo 2017; ©, not consulted).
 
+**The Homeric Hymns** (`הסיודוס/` projects 4–8; Round 15 run 6, 2026-12-26):
+
+| Folder | What |
+|---|---|
+| `Perseus--Homeric-Hymns/` | **BASE TEXT.** Evelyn-White 1914 (PD), Perseus TEI (CC BY-SA 4.0), all 33 hymns, 2,342 lines; his English in `english/`. Committed. |
+| `Perseus-Treebank--Homeric-Hymns/` | AGDT 2.1 for Demeter (CC BY-SA 3.0). Committed. |
+| `GLAUx--Homeric-Hymns/` | GLAUx, automatic lemma and morphology for the rest (CC BY-SA 4.0); hymn 8 is missing there: our own analysis. Committed. |
+| `Allen-Sikes-1904--Homeric-Hymns/` | The commentary (PD; OCR, its Greek garbled). Git-ignored, recipe. |
+| `CHS--Homeric-Hymns--Nagy/` | Nagy's translations of Demeter, Aphrodite, Dionysus (free to read, no licence stated). Git-ignored, recipe. |
+
+- **Not used:** West's Loeb (2003), Càssola, Richardson's and Faulkner's commentaries (©).
+
+**Greek sacred law and the afterlife** (`חוק-ומוות-ביוון/`; Round 15 run 4, 2026-12-27):
+
+| Folder | What |
+|---|---|
+| `Tzifopoulos-2010--Paradise-Earned/` | **BASE TEXT of the gold tablets.** The Greek of all 44 published by 2010, with commentary (CHS; CC BY 3.0). The text committed; the epub git-ignored, recipe. |
+| `IGCyr/` | **BASE TEXT of the law of Cyrene:** igcyr016700 (EpiDoc, with lemmas and three translations; CC BY-NC 4.0). Committed. |
+| `Gortyn--public-domain-editions/` | **BASE TEXT of the Law Code of Gortyn:** Buck 1910, no. 110, keyed by us (`gortyn--buck-1910.txt`, committed); the scans of eight public-domain editions git-ignored, recipes. |
+| `Diels-1922--Orpheus--First1KGreek/` | Diels on the tablets (XML, CC BY-SA), Kern fr. 32. For comparison. |
+
+- **Not used:** Willetts 1967 and *Inscriptiones Creticae* IV (Gortyn), Graf and Johnston, Bernabé (the tablets) (©). DGE quotes ICr per word.
+
 ### 4.4v Hittite: the Laws, the Temple Instructions, the elimination rituals (Round 4 run 6, 2026-10-24/30)
 | Folder | What |
 |---|---|
@@ -252,6 +275,15 @@ Cohen 1973, Kramer 1952, Vanstiphout 2003, the Nudimmud-spell articles (Kramer 1
 | `HPM/BESRIT--CTH-414.1`, `416`, `450.1.1.1`–`450.1.1.4`, `451`, `457.7.1`–`457.7.3`; `HPM/HDIVT--CTH-566` | **BASE TEXT** (Round 11 run 4, 2026-12-23; CC BY-SA 4.0): the palace-building ritual (S. Görke, German), the Old Hittite rituals for the royal couple (C. Montuori, Italian), the royal funerary ritual, days 1–2, 8–13 (M. Kapełuś, English), the bones (S. Görke, German), the Journey of the Soul (F. Fuscagni, German); from the oracle corpus "HDivT" the inquiry on the deity of Arušna, KUB 22.70 (B. Christiansen, English). The translations = rank 3. Parsed files committed, raw HTML ignored. Keys RC, PB, D1–D12, BT, JS, OA of `טקסים-חתיים/`. HPM's composite of CTH 416 drops clause 250 (its manuscript lines hang on 249). |
 | `HPM/BESRIT--CTH-493`, `HPM/KE--CTH-272` | **BASE TEXT** (Round 14 run 3, 2026-12-25; CC BY-SA 4.0): the Second Military Oath (S. Görke, German) and the king's reprimand (from the section "Königserlässe", `hethport.net/txhet_ke/`; no editor named; German). Parsed files committed, raw HTML ignored. Keys OS2, RD of `חוקים-ובריתות/`. No HPM edition (2026-12-25) of CTH 255, 257, 259, 261, 262, 265, 427. |
 | `TLHdig/CTH-255/`, `257/`, `259/`, `261/`, `262/`, `265/`, `427/` (and `272/`, `493/` for the word glosses) | Added 2026-12-25 (Round 14 run 3) from the same zip: the bases of our composites of the oaths and the royal instructions. CTH 255 files two oaths under one number; KUB 26.17+ under 261 and KBo 50.122 under 255 are other texts. Not consulted (©): von Schuler 1957, Oettinger 1976, Güterbock – van den Hout 1991, Miller 2013. |
+| `HPM/BESRIT--CTH-402`, `404.1.I`–`404.1.III`, `406`, `411`, `424.1`, `429.1`, `471`, `472`, `474.1`–`474.5`, `476`, `477`, `757` | **BASE TEXT** (Round 15 run 5, 2026-12-26; CC BY-SA 4.0): the rituals of healing and purification: Alli, Maštigga, Paškuwatti, Papanikri, the birth ritual (A. Mouton, French); Ammiḫatna (R. Strauß, German); Uruwanda, Zarpiya (S. Görke, German); Tapalazunauli (F. Fuscagni, German); Ambazzi against slander (B. Christiansen, German). 474.1–5 (Kuwanni and fragments) are on disk, not translated: too damaged. Parsed files committed, raw HTML ignored. No HPM edition of CTH 409 (2026-12-26). |
+| `TLHdig/CTH-402/`, `404/`, `406/`, `409/`, `411/`, `424/`, `429/`, `471/`, `472/`, `474/`, `476/`, `477/` | Added 2026-12-26 (Round 15 run 5) from the same zip: word glosses for the HPM editions; `409/` is the base of our composite of Tunnawiya's ritual of the river (KUB 7.53+). |
+| eDiAna (`https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/lemmas/search?q=…&mode=fulltext`, `/api/v1/lemmas/<id>`) | Rank 2 for Luwian (Round 15 run 5): consulted per word for the Luwian lines of Zarpiya, nothing stored. It answers 403 at times; try again later. |
+| `eDiAna/` | **BASE TEXT** (Round 15 run 1, 2026-12-26): the corpus "Hieroglyphic Luwian", 287 texts with transliteration, lemma, gloss and parse, after Hawkins 2000 with newer readings; no translation. As JSON: `…/api/v1/corpora/hieroglyphic/documents/<id>` (0–286; the list `…/documents?limit=200&offset=0`). The licence names no variant: git-ignored, 27 recipes. The page's § is `sentence_no` − 1. |
+| `Bugge-1867--Saemundar-Edda/` | **BASE TEXT** (Round 15 run 7, 2026-12-27): the whole Poetic Edda in the scribe's spelling, by Tor Gjerde (etext.old.no); PD, committed. Völuspá in `voluspa/`: a normalized text, the Codex Regius, Hauksbók. |
+| `Menota--Voluspa/` | Vǫluspá in the Codex Regius with lemma and morphology for each word (Menota, CC BY-SA 4.0), committed. The catalogue (`https://clarino.uib.no/menota/catalogue`) has 92 Old Norse texts, many annotated; no other poem of the Edda. |
+| `Cleasby-Vigfusson-1874/` | Rank 2 for Old Norse: the whole dictionary as text (Germanic Lexicon Project; PD; git-ignored for its size, with a recipe). Zoëga 1910 is there as page images only. |
+| `Finnur-Jonsson-1932--Eddadigte/` | Rank 4: normalized text and Danish commentary on all the Eddic poems (septentrionalia.net; OCR; git-ignored, with recipes). |
+| `Bellows-1923--Poetic-Edda/` | Rank 5: the old English verse translation (Gutenberg 73533; git-ignored, with a recipe). No Grottasǫngr. No modern translation of the Edda is open. |
 | `HPM/HIST--CTH-81` | **BASE TEXT** (Round 12 run 3, 2026-12-23; CC BY-SA 4.0): the Apology of Ḫattušili III, G. Stivala (2016), from HPM's "Historische Texte" (`hethport.net/txhet_hist/textindex.php`: CTH 63, 72, 81–86, 90, 101; the 2026-11 survey had missed the section). The German translation = rank 3. Parsed files committed, raw HTML ignored. Key AH of `כתבי-המלכים-החתיים/`. |
 | `TLHdig/CTH-1/`, `4/`, `6/`, `8/`, `19/`, `81/` | Added 2026-12-23 (Round 12 run 3), extracted from the same zip: the bases of our composites of Anitta, the Annals (with the Akkadian KBo 10.1) and Testament of Ḫattušili I, the Palace Chronicle and the Proclamation of Telipinu (with the Akkadian KBo 71.215+); none has an open modern edition (HPM's index and two web searches, 2026-12-23). CTH 81: word glosses. |
 | `TLHdig/CTH-323/`, `325/`, `331/`, `333/`, `341/`, `343/`, `364/` | Added 2026-11-14 (Round 8 run 5) from the same zip (`unzip -j`, the `_XML_MYTH` and `_XML_TLH` sub-folders merged): the manuscripts of the new myth keys, for the word glosses. |
@@ -415,6 +447,15 @@ Access: DEAPS answers scripts (a 500 now and then: retry); its search is `text_o
 - **`Wikisource-zh--Western-Zhou-bronzes/`** (CC BY-SA, committed): transcription W, with notes on graphs. Rubbings on Commons: thumbnails only (`…/thumb/…/960px-<file>`), a few seconds apart.
 - **`Legge-1882--Yi-King/`** (PD, committed): the control. **`Unihan/`** (Unicode License, committed): glosses and variant graphs for the characters of these sources.
 - **Not found open:** the excavated Zhouyi (Shanghai Museum, Mawangdui, Fuyang); a transcription of Zhen yi 㑇匜; a second one of Hu ding and Duo You ding. The Shuowen in Kanripo (KR1j0018) lacks its head characters. ctext.org forbids bulk use: not used.
+
+### 4.4aj The Songs of the South (`שירי-הדרום-של-סין/`; Round 15 run 2, 2026-12-27)
+- **`Kanripo/KR4a0001--Chuci/`** (**BASE**, the TLS text), `KR4a0002--Wang-Yi/` (Wang Yi and Hong Xingzu), `KR4a0004--Zhu-Xi/` (CC BY-SA 4.0, committed; variants and rank 4). **`Wikisource-zh--Chuci/`** (CC BY-SA, committed): the second text, without the Great Summons (its page answered only 429).
+- **`Hervey-Saint-Denys-1870--Li-sao/`** (PD, French, OCR), **`Waley-1918-1919--Gutenberg/`** (PD in the US: the tenth Nine Song, the Great Summons): rank 5. For the Tianwen, the other Nine Songs and the Summons of the Soul no open translation was found. ©, not used: Hawkes 1959 and 1985 (an upload of the first stands at archive.org), Yang and Yang 1953. Kanripo KR4a0005 (Wu Renjie's book on the plants of the Li Sao, 12th c.) is open and was not used.
+- **`Tianwen--modern-readings/`** and **`Kanripo/KR4a0007--Jiang-Ji/`** (Round 15 finalization, 2026-12-28): where the modern readings of the Tianwen stand: Wang Guowei 1917 (public domain, the names in TW 217–234), Jiang Ji's commentary of 1727; three pages without an open licence are git-ignored. Wen Yiduo and Jin Kaicheng are known only through unsigned pages.
+
+### 4.4al The Zhuangzi (`חכמי-סין-העתיקה/`; Round 15 run 3, 2026-12-27)
+- **`Kanripo/KR5c0126--Zhuangzi-TLS/`** (**BASE**, punctuated; it prints modern emendations silently: `RESTORE` in the tool), `KR5c0051--Zhuangzi/` (Guo Xiang and Lu Deming, Sibu congkan), `KR5c0138--Guo-Xiang/` (Siku), `KR5c0139--Cheng-Xuanying/`, `KR5c0128--Lin-Xiyi/`: CC BY-SA 4.0, committed; variants and rank 4. **`Wikisource-zh--Zhuangzi/`** (CC BY-SA, committed): one more control.
+- **`Eno-2019--Zhuangzi-Inner-Chapters/`** (© Robert Eno, free for teaching; ignored, with a recipe): rank 3, complete but for some passages of chapter 6. **`Mair-1994--Zhuangzi-notes/`** (Sino-Platonic Papers 48, CC BY-NC-ND; ignored, with a recipe): notes, not the translation; searched only. **`Giles-1889--Chuang-Tzu/`** (PD, committed): rank 5.
 
 ### 4.4ad The Old Babylonian hymns and prayers (`הימנונות-ותפילות-אכדיים/`; Round 10 run 5, 2026-12-22)
 - **SEAL** (© HUJI, ignored; `sources/SEAL/<Text>--node-<N>/`: html, `seal2md.py` → md, `seal_base.py` → `base.tsv`), **base texts**: 7493 / 7494 Agušaya A / B, 7495 Ammī-ditāna's hymn, 7498 the Louvre hymn, 1808 a man and his god, 1813 "Ištar Baghdad", 1829 Anuna (PBS 1/1 2), 1814 the prayer to Marduk (CT 44 21 with its late copies; `--lead b`), 1815 Mama, 7511 Papulegara, 7521 the hymn of Hammurabi CT 21 40–42 (bilingual), 26600 / 26977 YOS 11 22 / 23 (**23 has no English**). Taken but not translated: 7523 (UET 1 146 // VS 24 41, too damaged).

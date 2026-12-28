@@ -13,7 +13,7 @@ the law and ritual corpora's Hittite tables (every Hittite text).
 | `1-אילויאנקה-וחדמו/` | IL | The Illuyanka myth (CTH 321), both versions, with the priest Kella's frame; IL 8–17 = the fifth-day dossier's excerpt (KBo 3.7 i 9–20), kept identical by `verify IL` | HPM, Rieken et al. (CC BY-SA) | 128 |
 | | HE | The Song of Ḫedammu (CTH 348.I.1–29: the 29 fragments as HPM edits them, in its order); HE 6:13–19, 21:12–16, 2:5–22, 4:10–39 (60 lines) = the fifth-day dossier's excerpt HD (`../מיתוסים-אוגריתיים/3-תיק-היום-החמישי/annotated-HD.rtl.md`, copied 2026-11-02), kept identical by `verify HE` | HPM | 698 |
 | `2-מחזור-קומרבי/` | KU | The Song of Emergence ("Kingship in Heaven", CTH 344) | HPM | 296 |
-| | UL | The Song of Ullikummi (CTH 345.I.1–3.2 = tablets 1–3, and the fragments 345.I.4–10) | HPM | 812 |
+| | UL | The Song of Ullikummi (CTH 345.I.1–3.2 = tablets 1–3, and the fragments 345.I.4–10) | HPM | 813 |
 | `3-שירת-השחרור/` | SR | The Song of Release (CTH 789), **the Hittite side only** (the Hurrian lines of the bilingual are out of scope): the main tablets KBo 32.13 (Allani's banquet), 32.14–16 (the parables), 32.19 (the assembly of Ebla), and the fragments 32.10, 32.17 | our composite from TLHdig 0.3 (CC BY 4.0), `composite-SR.tsv` | 422 |
 | `4-זלפה-אפו-ואלקונירשה/` | ZA | The Tale of Zalpa (CTH 3.1), the Old Script tablet KBo 22.2 (its New Script duplicate KBo 3.38 is not in TLHdig) | our composite from TLHdig, `composite-ZA.tsv` | 36 |
 | | AP | Appu and his two sons (CTH 360.1–4) | HPM | 204 |

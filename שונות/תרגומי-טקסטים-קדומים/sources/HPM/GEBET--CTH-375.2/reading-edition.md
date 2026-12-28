@@ -31,6 +31,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **7** `[ … ] šalli šanezzi taššu [ … ]`
   - A2 Vs. 7: `ša-ne-ez-zi ta-aš-šu [ … ]`
   - B 7': `[ … ] ⸢šal-li⸣ š[a-ne-ez-zi … ]`
+  - ? : `Text in Exemplar B bricht ab.`
 **8** `iššan-[ … ]`
   - A2 Vs. 8: `iš-ša-an-x-[ … ] ¬¬¬`
 
@@ -38,6 +39,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **9** `nu {d}UTU {d}IM {d}LAMMA {d}[ … ] ḪUR.SAG{MEŠ} ÍD{MEŠ} TÚL{M[}EŠ … ] INA KUR {URU}ḫat[ti … ]`
   - A2 Vs. 9: `nu {d}UTU {d}IM {d}LAMMA ⸢{d}⸣[ … ] ḪUR.⸢SAG⸣{MEŠ} ÍD{MEŠ} TÚL{M[}EŠ … ] ⸢I-NA⸣ KUR {URU}ḫa-⸢at⸣-[ti … ] [ … ] x [ … ]`
+  - ? : `Vorderseite in Exemplar A bricht ab.`
 
 ## § 4'
 
@@ -47,3 +49,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A2 Rs. 1': `DINGIR{MEŠ}-aš-kán ma-aḫ-ḫa-an [ … ]`
 **12** `ŠA {d}UTU {URU}arinna U[L … ]`
   - A2 Rs. 2': `ŠA {d}UTU! {URU}a-ri-in-na! ⸢Ú⸣-[UL _ _ ]`
+  - ? : `Text in Exemplar A endet.`

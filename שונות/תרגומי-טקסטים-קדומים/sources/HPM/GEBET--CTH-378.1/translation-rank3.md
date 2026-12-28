@@ -6,10 +6,10 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** [Götte]r, meine Herren, [a]lle [männlichen Göt]ter, alle weiblichen Götter, Götter [des Lande]s Ḫatti, alle männlichen [Gött]er des Eides, al[le] weiblichen Götter des [E]ides, alle uralten männlichen Götter, all[e] (uralten) weiblichen Götter, (ihr) Götter, die ihr an jenem Tage1 [in die] Versam[mlung] zum Eid in den Z[eug]enstand gerufen worden seid, Berge, Flüsse, Quellen, und unterirdische Wasserläufe2:
-**2** ICH3 h[ie]r, Muršili, euer Priester, euer Diener, habe euch den Fall dargelegt.
-**3** Wegen welcher Angelege[n]heit ich euch (gerade)4 meine5 Falldarlegung mache,
-**4** [hört] meine6 Angeleg[en]heit, (ihr) Götter, meine Herren!
+**1** [Götte]r, meine Herren, [a]lle [männlichen Göt]ter, alle weiblichen Götter, Götter [des Lande]s Ḫatti, alle männlichen [Gött]er des Eides, al[le] weiblichen Götter des [E]ides, alle uralten männlichen Götter, all[e] (uralten) weiblichen Götter, (ihr) Götter, die ihr an jenem Tage [in die] Versam[mlung] zum Eid in den Z[eug]enstand gerufen worden seid, Berge, Flüsse, Quellen, und unterirdische Wasserläufe:
+**2** ICH h[ie]r, Muršili, euer Priester, euer Diener, habe euch den Fall dargelegt.
+**3** Wegen welcher Angelege[n]heit ich euch (gerade) meine Falldarlegung mache,
+**4** [hört] meine Angeleg[en]heit, (ihr) Götter, meine Herren!
 
 ## § 2
 
@@ -17,7 +17,7 @@ Licence: CC BY-SA 4.0.
 **6** Das Land Ḫatti wurde von der Seuche bedrückt.
 **7** Es wurde stark bed[räng]t.
 **8** Dies (ist) das 20. Jahr,
-**9** dass7 (im) Lande Ḫatti in großer Zahl8 gestor[ben wird].
+**9** dass (im) Lande Ḫatti in großer Zahl gestor[ben wird].
 **10** Auf [MI]R l[a]stete die Angelegenheit des Tudḫaliya, des Jüngeren, des Sohnes des Tudḫali[ya], schwer.
 **11** Auch von der Gottheit ermittelt[e] ich (sie) durch Orakel.
 **12** Die Angelegenheit des Tudḫaliya, des Jüngeren, wurde auch v[o]n der Gottheit festgestellt.
@@ -27,13 +27,13 @@ Licence: CC BY-SA 4.0.
 
 ## § 3
 
-**16** Später9 aber bedrängte mei[n V]ater den Tudḫaliya.
-**17** [Das Land10 von] Ḫattuša aber, [die Pr]inzen, die Herr[e]n, die Anführer von Tausend, die Würdenträger schlossen sich ein jeder meinem Vater a[n].
-**18** Sie fehlte[n] gegen Tudḫaliya, ihren Herrn [der] Eide,11
+**16** Später aber bedrängte mei[n V]ater den Tudḫaliya.
+**17** [Das Land von] Ḫattuša aber, [die Pr]inzen, die Herr[e]n, die Anführer von Tausend, die Würdenträger schlossen sich ein jeder meinem Vater a[n].
+**18** Sie fehlte[n] gegen Tudḫaliya, ihren Herrn [der] Eide,
 **19** und töteten ihn.
-**20** Seine Brüder, [ ... ]12 und Pirwa, welche ihm ferner [ ... ],
+**20** Seine Brüder, [ ... ] und Pirwa, welche ihm ferner [ ... ],
 **21** die ergriffen sie
-**22** und schickten sie n[a]ch Zypern.13
+**22** und schickten sie n[a]ch Zypern.
 **23** Was das betrifft, dass Tudḫaliya [ihne]n ihr Herr war
 **24** – jene aber waren ih[m] seine Diener des E[ide]s – :
 **25** Sie brache[n] EUREN, meiner Herren, Göttereid
@@ -45,43 +45,43 @@ Licence: CC BY-SA 4.0.
 **28** Ihr standet i[n ...].
 **29** Was das betrifft, dass Ḫattuša vom Fe[ind …]:
 **30** Der Feind hatte das Gebiet [d]es Landes Ḫatti genommen.
-**31** Er [schlu]g [ ... ]14
+**31** Er [schlu]g [ ... ]
 **32** und er tötete sie
 **33** und er [nah]m [au]ch die [ ... ] des Landes Ḫatti.
 **34** Das Gebiet aber nahm er ihnen weg.
-**35** [ ... ]15 sie wiede[r ... ].
-**36** Weiterhin [nahm]16 er sich auch andere umliegende Feindesländer zu[r] Königsherrschaft.
-**37** Er ließ das Land Ḫatti gedeihen.17
-**38** Ihm [...-te]18 er die Grenzen auf dieser und auf jener (Seite).
-**39** Unter ihm ging es dem ganzen Land Ḫatti gut19.
-**40** Unter ih[m] wurden [ ... ], Rind (und) Schaf zahlreich.20
-**41** Sogar die Zivilgefangenen, die aus dem Fein[desland ... ],21
+**35** [ ... ] sie wiede[r ... ].
+**36** Weiterhin [nahm] er sich auch andere umliegende Feindesländer zu[r] Königsherrschaft.
+**37** Er ließ das Land Ḫatti gedeihen.
+**38** Ihm [...-te] er die Grenzen auf dieser und auf jener (Seite).
+**39** Unter ihm ging es dem ganzen Land Ḫatti gut.
+**40** Unter ih[m] wurden [ ... ], Rind (und) Schaf zahlreich.
+**41** Sogar die Zivilgefangenen, die aus dem Fein[desland ... ],
 **42** (sogar die) gediehen.
 **43** Nichts (und niemand) ging zugrunde.
 **44** Später [ ... -tet] ihr, (ihr) Götte[r, meine Herren],
 **45** und [ ... ] rächtet ihr jene Angelegenheit des Tudḫaliya, des Jüngeren, an meinem Vater jetzt im Nachhin[ein].
-**46** Mein Vater [starb]22 w[ege]n der Blut[tat] an Tudḫaliya.
+**46** Mein Vater [starb] w[ege]n der Blut[tat] an Tudḫaliya.
 **47** Welche Prinzen, Herren, Anführer von Tausend (und) Würdenträger sich ihm angeschlossen hatten,
 **48** (die) starben wegen j[ener] Angelegenheit.
 **49** Eben jene Angelegenheit erreichte auch das Land Ḫatti.
-**50** Seither23 siec[h]t das Land Ḫ[atti] wegen der Angelegenheit dahin.
-**51** Das Land Ḫatti [ ... ] in der Folgezeit.24
-**52** Jetzt aber25 wur[d]e die Seuche noch weiter dr[ücke]nd.
+**50** Seither siec[h]t das Land Ḫ[atti] wegen der Angelegenheit dahin.
+**51** Das Land Ḫatti [ ... ] in der Folgezeit.
+**52** Jetzt aber wur[d]e die Seuche noch weiter dr[ücke]nd.
 **53** Das Land Ḫatti wurde durch die Seuche [ ... ] bedrängt
 **54** und es wur[de] klein.
-**55** [I]CH aber, Muršili, [euer] Di[ener], [bez]winge die [von] meinem26 [Herzen (ausgehende)] Qual nic[ht].27
-**56** Die von meinem28 Kö[rp]er (ausgehende) Angst aber [bezwinge] ich nicht.
+**55** [I]CH aber, Muršili, [euer] Di[ener], [bez]winge die [von] meinem [Herzen (ausgehende)] Qual nic[ht].
+**56** Die von meinem Kö[rp]er (ausgehende) Angst aber [bezwinge] ich nicht.
 
 ## § 5
 
-**57** Die Götter, meine Herren, welche er [ ... ] ...-t,29
+**57** Die Götter, meine Herren, welche er [ ... ] ...-t,
 **58** was das betrifft, dass [ihr] dem [ ... ] aus der Versammlung zum Eid in den Zeugenst[a]nd geru[fen worden seid]:
 **59** Als damals [Ḫa]ttuša, jeder einzelne, einen Eid auf [ ... ]ablegte,
 **60** [ ... ]-ten sie (sich).
-**61** Was das betrifft, dass sie später aber [ihren] He[rrn] des E[i]des [ ... ]:30
+**61** Was das betrifft, dass sie später aber [ihren] He[rrn] des E[i]des [ ... ]:
 **62** [sola]nge (ihr) Götter, meine Herren, in jen[e]m Gerichtsverfahren ni[cht ...-tet],
 **63** r[ächtet ihr ein zwei]tes Mal jen[e] Bluttat gar nicht.
-**64** [Die ... ]-en31, (ihr) Götter,] meine Herren, [ ... ] überlegen.
+**64** [Die ... ]-en, (ihr) Götter,] meine Herren, [ ... ] überlegen.
 
 ## § 6
 
@@ -105,21 +105,21 @@ Licence: CC BY-SA 4.0.
 **79** Was das betriff[t, dass] mein Vater den [T]udḫaliya [ ... ]:
 **80** Mei[n] Vater [machte … ] deswegen hinter[her] ein Ritual (wegen) der Bluttat.
 **81** [Ḫ]attuša aber [tat] nich[ts ... ].
-**82** Später aber [machte] auch [i]ch [ein Ritual (wegen) der Bluttat.]32
+**82** Später aber [machte] auch [i]ch [ein Ritual (wegen) der Bluttat.]
 **83** Das Land ab[er] ta[t nic]hts.
-**84** [ ... nicht] etwas wegen des Landes.33
+**84** [ ... nicht] etwas wegen des Landes.
 
 ## § 8'
 
 **85** Was das betrifft, dass das Land Ḫatti jetzt aber von der Se[uch]e stark bedrü[ck]t wurde:
 **86** (So) sie[cht] das Land Ḫatti dahin.
-**87** [Und] die Angelegenheit des Tudḫaliya wurde dem Land schwer.34
+**87** [Und] die Angelegenheit des Tudḫaliya wurde dem Land schwer.
 **88** Sie wurde mir [au]ch von [der Gottheit] festgestellt
 **89** und ich habe [darüber] eine Orakelanfrage angestellt.
-**90** Für EUCH, [die Götter,] meine [He]rren, (und) für eure Tempel ist (Mein-)Eid (als Ursache) für die [S]euch[e] im Land festgestellt worden:35
+**90** Für EUCH, [die Götter,] meine [He]rren, (und) für eure Tempel ist (Mein-)Eid (als Ursache) für die [S]euch[e] im Land festgestellt worden:
 **91** [V]or EU[CH, den Göttern,] meinen Herren, wird man das Ritual wegen des (Mein-)Eides ausführen.
 **92** (So) wird man sie (scil. die Verpflichtung) [ ... ] erfüllen.
-**93** Auch IC[H] leiste36 EUCH, den Göttern, mei[nen] Herren, (gerade)37 ein Entschädigungs- und Aussöhnungs(opfer) wegen [der Seuche] im Land.
+**93** Auch IC[H] leiste EUCH, den Göttern, mei[nen] Herren, (gerade) ein Entschädigungs- und Aussöhnungs(opfer) wegen [der Seuche] im Land.
 
 ## § 9'
 
@@ -129,11 +129,11 @@ Licence: CC BY-SA 4.0.
 **97** Jene Bluttat hat auch noch das Land Ḫatti völlig zerst[ört],
 **98** und auch das Land Ḫatti hat für sie bereits gebüßt.
 **99** Und [w]as das betrifft, dass sie (scil. die Bluttat) jetzt [M]IC[H] erreicht hat:
-**100** Auch ICH entschädige für sie (jetzt)38 (gemeinsam) mit meinem Haus (mittels eines) Entschädigungs- (und) Aussöhnun[gs](opfers).
+**100** Auch ICH entschädige für sie (jetzt) (gemeinsam) mit meinem Haus (mittels eines) Entschädigungs- (und) Aussöhnun[gs](opfers).
 **101** Der Sinn soll sich (euch) Göttern, meinen Herren, wieder beruhigen!
 **102** (Ihr) Götter, meine Herren, nehmt mir (gegenüber) wieder eine gütige Gesin[n]ung an!
-**103** Ich will (vor) e[uch] erscheinen!39
-**104** Und was auch immer ich (jetzt)40 zu euch sage,
+**103** Ich will (vor) e[uch] erscheinen!
+**104** Und was auch immer ich (jetzt) zu euch sage,
 **105** hört mich!
 **106** Was das betrifft, dass ICH [ni]chts Böses getan habe:
 **107** D[i]e, die frevelten
@@ -141,7 +141,7 @@ Licence: CC BY-SA 4.0.
 **109** keiner jenes Tages ist (gerade) mehr da.
 **110** Sie sind bereits verstorben.
 **111** Was das betrifft, dass die Angelegenheit meines Vater aber M[I]CH erreicht hat:
-**112** Ich hier gebe EUCH, den Göttern, meinen Herr[e]n, (gerade)41 ein Aussöhnungsopfer wegen der Seuche des Landes
+**112** Ich hier gebe EUCH, den Göttern, meinen Herr[e]n, (gerade) ein Aussöhnungsopfer wegen der Seuche des Landes
 **113** (und) vollzieh[e] (gerade) ein Entschädigungsopfer.
 **114** Ich entschä[d]ige euch (gerade) (mittels eines) Aussöhnungs- (und eines) Entsch[ä]digungs(opfers).
 **115** (Ihr) Götter, meine Herren, nehm[t] mir (gegenüber) wieder eine gütige Gesinnung an!
@@ -150,40 +150,40 @@ Licence: CC BY-SA 4.0.
 **118** und es [kl]ein geworden ist:
 **119** Welche EUCH, den Göttern, meinen Herren, B[r]ot [und] Gussopfer zu [ber]eiten pflegten,
 **120** die bedrückte die Seuche stark.
-**121** Die Seuche [ ... -t]e sie/es (scil. die Opfer oder das Land).42
-**122** Sie (ist) da.43
-**123** Die Seuche aber nimmt kein Ende.44
-**124** (So) [wird] (weiter)45 gestorb[en].
+**121** Die Seuche [ ... -t]e sie/es (scil. die Opfer oder das Land).
+**122** Sie (ist) da.
+**123** Die Seuche aber nimmt kein Ende.
+**124** (So) [wird] (weiter) gestorb[en].
 **125** Welche Brot- und Weinopferer (schon) wenige [geworden sind],
 **126** wenn sie (alle) zugrunde gehen,
 **127** gibt euch [k]einer mehr irgendwelches Brot [und] Gussopf[er].
 
 ## § 10'
 
-**128** Welchen [... IHR, Götter, mei]ne [Herren, ... u]m des Brotes und Gussopfers willen,46
-**129** [ ... ],47
+**128** Welchen [... IHR, Götter, mei]ne [Herren, ... u]m des Brotes und Gussopfers willen,
+**129** [ ... ],
 **130** nehmt [mir gegenüber eine gütige Gesinnung an]!
 **131** (Vor) euch will ich erscheinen!
 **132** [Schic]kt die Seu[che aus dem Lande Ḫatti]!
 **133** Welche Brot- (und) [Weinopferer für e]uch wenig (sind),
 **134** sie sollen [n]icht mehr bedräng[t werden]!
-**135** Sie sollen nicht weiter dahinste[rben]!48
+**135** Sie sollen nicht weiter dahinste[rben]!
 **136** Sie sollen euc[h Bro]t und [Gu]ssopfer ber[ei]ten!
-**137** (Ihr) Götter, meine [H]erren, [ ... ] schickt die Seu[ch]e fort!49
-**138** Und welche bösen (Dinge) auch immer we[gen ... ] des T[u]dḫaliya im Inneren des Landes Ḫatti geschehen (sind),50
-**139** (ihr) Götter, schickt sie [ ... ]51
+**137** (Ihr) Götter, meine [H]erren, [ ... ] schickt die Seu[ch]e fort!
+**138** Und welche bösen (Dinge) auch immer we[gen ... ] des T[u]dḫaliya im Inneren des Landes Ḫatti geschehen (sind),
+**139** (ihr) Götter, schickt sie [ ... ]
 **140** und schickt sie ins Feindesland!
 **141** Dem Land Ḫatti (gegenüber) aber nehmt [wieder] eine gütige Gesi[nnung] ein!
 **142** Im Lande soll es wieder gut sein!
 **143** Auch ICH, euer Priester, eue[r] Diener, möchte vor euch erscheinen!
 **144** Nehmt mir (gegenüber) eine gütige Gesinnung an!
-**145** Schickt die Qual fort aus meinem52 Herzen!
-**146** Von meinem53 Körper aber nehmt (mir) die Angst!
+**145** Schickt die Qual fort aus meinem Herzen!
+**146** Von meinem Körper aber nehmt (mir) die Angst!
 
 ## § 11'
 
 **147** [Erste Tafel, be]endet.
-**148** Wi[e] Muršili seine54 Falldarlegung [ ... ] wegen der Seuche [ ... ] m[acht]e.
+**148** Wi[e] Muršili seine Falldarlegung [ ... ] wegen der Seuche [ ... ] m[acht]e.
 
 ## Notes
 

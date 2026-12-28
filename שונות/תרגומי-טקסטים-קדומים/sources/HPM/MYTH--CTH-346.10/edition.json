@@ -116,7 +116,7 @@
 [
 "A",
 "5'",
-"[{URU}ši-i]m-mu-ur-ra-wa!1 INIM{ḪI.A} x[ ... ]"
+"[{URU}ši-i]m-mu-ur-ra-wa! INIM{ḪI.A} x[ ... ]"
 ]
 ],
 "tr": "[ ... Ši]mmurra [ ... ] Worte [ ... ]",
@@ -199,7 +199,7 @@
 "[ ... ]x-⸢wa⸣-aš-ša-an [ ... ]"
 ]
 ],
-"tr": "[ ... ]1",
+"tr": "[ ... ]",
 "trlang": "DE"
 },
 {
@@ -226,6 +226,7 @@
 ],
 "notes": {
 "§ 1':1": "Text: -ši.",
+"§ 1':T1": "Mindestens von Kolon 5 bis 12 ist eine direkte Rede gesichert bzw. wahrscheinlich.",
 "T1": "Mindestens von Kolon 5 bis 12 ist eine direkte Rede gesichert bzw. wahrscheinlich."
 }
 }

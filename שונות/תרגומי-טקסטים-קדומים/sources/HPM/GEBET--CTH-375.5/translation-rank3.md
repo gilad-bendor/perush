@@ -11,15 +11,15 @@ Licence: CC BY-SA 4.0.
 ## § 2
 
 **2** [ ... (und)] Dickbrote [ ... w]elche sie gaben,
-**3** wisst IHR1 [ ... ].
+**3** wisst IHR [ ... ].
 
 ## § 3
 
-**4** Wir, [ ... Arnu]wanda, der Großkönig, und Ašm[unikkal, die Großkönigin] geben (jetzt)2 [wied]er fett[e Rind]er, (und) Schafe, [ ... Dickbr]ote [und] Gusso[pfer ...].
+**4** Wir, [ ... Arnu]wanda, der Großkönig, und Ašm[unikkal, die Großkönigin] geben (jetzt) [wied]er fett[e Rind]er, (und) Schafe, [ ... Dickbr]ote [und] Gusso[pfer ...].
 
 ## § 4
 
-**5** [ ... kümm]ern wir uns (jetzt)3.
+**5** [ ... kümm]ern wir uns (jetzt).
 
 ## § 5'
 
@@ -42,8 +42,8 @@ Licence: CC BY-SA 4.0.
 
 ## § 9'
 
-**13** [Je]tzt4 [kü]mmern WIR, Arnuwanda, der Großkönig, und Ašmunikkal, die Großkönigin, uns um EUCH, (ihr) Götter.
-**14** Für EUCH [b]ewegen wir (gerade)5 [ ... ].
+**13** [Je]tzt [kü]mmern WIR, Arnuwanda, der Großkönig, und Ašmunikkal, die Großkönigin, uns um EUCH, (ihr) Götter.
+**14** Für EUCH [b]ewegen wir (gerade) [ ... ].
 
 ## § 10'
 
@@ -52,16 +52,16 @@ Licence: CC BY-SA 4.0.
 
 ## § 11'
 
-**17** Und später7 [ ... -ten] sie hier [in Ḫattuša ... ].
+**17** Und später [ ... -ten] sie hier [in Ḫattuša ... ].
 **18** [Sie schlugen] (die Stadt) Tuḫašu[na ... ].
 **19** [Sie schlugen] (die Stadt) Taḫant[ariya ... ].
 **20** Sie ka[men] unten [zum Stadttor ... ].
 
 ## § 12'
 
-**21** WIR k[ümmern]8 uns [um die Feste] der Gö[tter ... ].
+**21** WIR k[ümmern] uns [um die Feste] der Gö[tter ... ].
 **22** [Weil aber] die Leute von Ka[ška das Land Nerik eingenommen haben,]
-**23** schicken [WIR (jetzt)9 aber] dem W[ettergott von Nerik und den andere Göttern von Ne]rik [die Opf]er(gaben) [aus Ḫattuša nach Ḫakmi]š: Dickbro[t, Gussopfer, Ri]nder (und) Schaf[e].
+**23** schicken [WIR (jetzt) aber] dem W[ettergott von Nerik und den andere Göttern von Ne]rik [die Opf]er(gaben) [aus Ḫattuša nach Ḫakmi]š: Dickbro[t, Gussopfer, Ri]nder (und) Schaf[e].
 
 ## § 13'
 

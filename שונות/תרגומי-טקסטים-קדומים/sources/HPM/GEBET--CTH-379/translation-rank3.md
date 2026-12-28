@@ -6,7 +6,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 1'
 
-**1** [ ... ] Son[nengott des Himmels, Sonnengöttin von Arin]na, Mezzulla[, Zinduḫiya,] Wettergott von Ḫatti, [Wettergott von Zippa]lanta,1
+**1** [ ... ] Son[nengott des Himmels, Sonnengöttin von Arin]na, Mezzulla[, Zinduḫiya,] Wettergott von Ḫatti, [Wettergott von Zippa]lanta,
 
 ## § 2'
 
@@ -18,15 +18,15 @@ Licence: CC BY-SA 4.0.
 
 ## § 4'
 
-**4** alle [ ... ], [ ... ], Ḫebat, alle Könige,2
+**4** alle [ ... ], [ ... ], Ḫebat, alle Könige,
 
 ## § 5'
 
-**5** [Schu]tzgott, [Schutz]gott [von Ḫat]ti, alle Schutzgottheiten, Ištar, [Ištar des Feldes]3 der Majestät, Ištar von Šamuḫa, a[lle] Ištar-Gottheiten, Telipinu, a[ll]e Telipi-Gottheiten, Zababa, a[ll]e Zababa-Gottheiten,
+**5** [Schu]tzgott, [Schutz]gott [von Ḫat]ti, alle Schutzgottheiten, Ištar, [Ištar des Feldes] der Majestät, Ištar von Šamuḫa, a[lle] Ištar-Gottheiten, Telipinu, a[ll]e Telipi-Gottheiten, Zababa, a[ll]e Zababa-Gottheiten,
 
 ## § 6'
 
-**6** Sonnengöttin der Erde, Lelwani, Pirwa, Mardu[k], Iyarri, Ḫašammeli, Schicksals- und Muttergöttinnen, alle männlichen Götter der Versammlung, alle weiblichen Göttinnen der Versam[m]lung, Ort der Versammlung, Ort des Gerichts, der O[rt], an wel[chem] die Götter (gerade)4 zur [V]er[sam]mlung (zusammen)[t]reten.
+**6** Sonnengöttin der Erde, Lelwani, Pirwa, Mardu[k], Iyarri, Ḫašammeli, Schicksals- und Muttergöttinnen, alle männlichen Götter der Versammlung, alle weiblichen Göttinnen der Versam[m]lung, Ort der Versammlung, Ort des Gerichts, der O[rt], an wel[chem] die Götter (gerade) zur [V]er[sam]mlung (zusammen)[t]reten.
 
 ## § 7'
 
@@ -53,13 +53,13 @@ Licence: CC BY-SA 4.0.
 
 ## § 9''
 
-**24** Je[ner] Tafel [aber] fügte IC[H5] nicht irgendei[n] Wo[rt h]inzu.
+**24** Je[ner] Tafel [aber] fügte IC[H] nicht irgendei[n] Wo[rt h]inzu.
 **25** Auch fort nah[m] ich nicht [irgendeines].
 **26** Götter, meine Herren, schau[t]!
 **27** Ich [w]eiß nicht,
 **28** ‒ welche Könige früher [aber] (da) waren ‒
 **29** o[b] irgendeiner (von ihnen) dort (ein Wort) hinzugefüg[t]
-**30** oder [e]s weggenommen hat.6
+**30** oder [e]s weggenommen hat.
 **31** Ich aber we[iß] nichts.
 **32** Auch ein Wort (darüber) habe ich hinterher nicht vernommen.
 
@@ -67,10 +67,10 @@ Licence: CC BY-SA 4.0.
 
 **33** Und welch[e] Grenzen uns auch vom Wettergott gesetzt (sind),
 **34** auch hinter jene Grenzen tra[t] ich nicht.
-**35** Welche Grenzen mein Vater7 mir hint[erli]eß,
-**36** jene Grenzen [schützte ich].8
-**37** Ich [ ... ]-te aber ihm ni[cht irgendetwas].9
-**38** Irgendein Gebiet seines Landes [ ... ] ihm [ ... ].10
+**35** Welche Grenzen mein Vater mir hint[erli]eß,
+**36** jene Grenzen [schützte ich].
+**37** Ich [ ... ]-te aber ihm ni[cht irgendetwas].
+**38** Irgendein Gebiet seines Landes [ ... ] ihm [ ... ].
 
 ## § 11'''
 
@@ -86,18 +86,18 @@ Licence: CC BY-SA 4.0.
 
 ## § 13'''
 
-**45** Der König des Landes Ägypten11 aber starb12 in jenen [Tag]en.
+**45** Der König des Landes Ägypten aber starb in jenen [Tag]en.
 **46** Weil ICH aber n[och] ein Kind war,
 **47** wuss[te] ich nicht,
-**48** ob der König des Landes Ägypten meinem [Vater] wegen jener Länder eine D[arlegu]n[g] seines13 Falls machte
-**49** (oder) ob er nichts [machte].14
+**48** ob der König des Landes Ägypten meinem [Vater] wegen jener Länder eine D[arlegu]n[g] seines Falls machte
+**49** (oder) ob er nichts [machte].
 
 ## § 14'''
 
 **50** Weil die Ehefrau des Königs von Ägypten aber ver[witwet war],
 **51** schrieb sie meinem Vater,
-**52** [ ... ] (den) Frauen zu sage[n ... ].15
-**53** ICH wurde in jen[e- ... ] nicht gesehen.16
+**52** [ ... ] (den) Frauen zu sage[n ... ].
+**53** ICH wurde in jen[e- ... ] nicht gesehen.
 **54** [ … ]
 **55** [ … ]
 

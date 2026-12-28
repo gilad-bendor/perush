@@ -6,38 +6,38 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** [Diese] Tafel [ab]er1 spric[ht] der Tafelschreiber Tag für Tag zur Gottheit,
-**2** [und] er rühmt2 [die Gotth]eit.
+**1** [Diese] Tafel [ab]er spric[ht] der Tafelschreiber Tag für Tag zur Gottheit,
+**2** [und] er rühmt [die Gotth]eit.
 
 ## § 2
 
-**3** Telipinu, erhabener (und) gewichtiger Gott, DU3.
+**3** Telipinu, erhabener (und) gewichtiger Gott, DU.
 **4** Es schickte mich Muršili.
 **5** Der König, dein Diener, und die Königin, deine Dienerin, schickten (mich):
-**6** „Geh (und) rufe den Telipinu, unseren Herrn, unseren persönlichen4 Gott, herbei5!“
+**6** „Geh (und) rufe den Telipinu, unseren Herrn, unseren persönlichen Gott, herbei!“
 
 ## § 3
 
 **7** Falls du, gewichtiger Telipinu, oben im Himmel unter den Göttern (bist),
-**8** falls du ins Meer (oder) auf die Berge zum Durchstreifen gegangen (bist)6
+**8** falls du ins Meer (oder) auf die Berge zum Durchstreifen gegangen (bist)
 **9** oder (falls) du ins Feindesland, zur Schlacht gezogen (bist),
 
 ## § 4
 
-**10** jetzt aber7 soll der angenehme Duft, Zeder und Öl8, dich rufen:
+**10** jetzt aber soll der angenehme Duft, Zeder und Öl, dich rufen:
 **11** K[o]mm wieder herein in den Tempel!
-**12** Ich hier rufe dich (gerade)9 mi[t] Dickbrot (und) mit [Guss]opfer herbei.
-**13** Du sollst bes[än]ftigt sein!10
-**14** Und wa[s] ich dir (gerade)11 sage,
-**15** halte mir, Gott, das Ohr geneigt12
+**12** Ich hier rufe dich (gerade) mi[t] Dickbrot (und) mit [Guss]opfer herbei.
+**13** Du sollst bes[än]ftigt sein!
+**14** Und wa[s] ich dir (gerade) sage,
+**15** halte mir, Gott, das Ohr geneigt
 **16** (und) hö[r]e es!
 
 ## § 5
 
 **17** DU, Telipinu, (bist ein) gewichtiger Gott.
-**18** Für dich, mein Gott, (sind) sogar die Tempel nur im Lande Ḫatti gestärkt.13
-**19** Ferner aber ist (das) für dich nirgendwo in einem a[nde]ren Land (so).14
-**20** Feste (und) Opfer gibt man dir (nur)15 im Lande Ḫatti rein (und) heilig.16
+**18** Für dich, mein Gott, (sind) sogar die Tempel nur im Lande Ḫatti gestärkt.
+**19** Ferner aber ist (das) für dich nirgendwo in einem a[nde]ren Land (so).
+**20** Feste (und) Opfer gibt man dir (nur) im Lande Ḫatti rein (und) heilig.
 **21** Ferner aber gibt man dir (das so) nirgendwo in e[i]nem anderen Land.
 
 ## § 6
@@ -56,54 +56,54 @@ Licence: CC BY-SA 4.0.
 
 ## § 9
 
-**27** DEINE, des Telipinu, Göttlichkeit17 (wird) [nur im Lande Ḫatti] v[e]r[eh]rt.
+**27** DEINE, des Telipinu, Göttlichkeit (wird) [nur im Lande Ḫatti] v[e]r[eh]rt.
 **28** Murš[ili, der König, dein Diener, (und) die Königin, deine Dienerin,] und die Prinzen, deine Die[ner, (sind) dir (gegenüber) ehrfürchtig eben im Lande Ḫatti].
 **29** [Deine, des Telip]inu, G[ötterstatuen ste]llt [man] auf[, um Feste (und) O]pf[er durchzuführ]en.
 **30** [A]lles [g]ibt man [dir] rei[n (und) heilig].
-**31** [Ferner] (wird) dein[em] Tempel, deinen [Rhyth]a, [deinen Bechern] (und) deinen (Opfer)geräten18 Ehrerbietung (entgegen) gebracht.19
+**31** [Ferner] (wird) dein[em] Tempel, deinen [Rhyth]a, [deinen Bechern] (und) deinen (Opfer)geräten Ehrerbietung (entgegen) gebracht.
 **32** Man kümmert sich [w]ieder [dar]um.
 **33** Niemand tritt [in die N]ähe der (Opfer)geräte [des Gottes].
 
 ## § 10
 
 **34** [DU, Tel]ipinu, (bist ein) gewichtiger Gott.
-**35** [Dein20 Nam]e (ist) der gewichtigste unter den Namen.
-**36** [Deine21 Göttlichkeit aber] (ist) die gewichti[g]ste unter den Göttern.
+**35** [Dein Nam]e (ist) der gewichtigste unter den Namen.
+**36** [Deine Göttlichkeit aber] (ist) die gewichti[g]ste unter den Göttern.
 
 ## § 11'
 
-**37** W[ende dich ... ], den Prinz[en, deinen Dienern] und [dem Land Ḫatt]i zum Wohle zu!22
+**37** W[ende dich ... ], den Prinz[en, deinen Dienern] und [dem Land Ḫatt]i zum Wohle zu!
 **38** [DU,] Telipinu, erhabener Go[tt], erhalte [König, Königin und die Pri]nzen am Leben!
-**39** Gib ihnen [Wachstum], Zukunft, Gesundheit, lange Jahre (und) [Rüstigkeit]!23
+**39** Gib ihnen [Wachstum], Zukunft, Gesundheit, lange Jahre (und) [Rüstigkeit]!
 **40** [Lege] ihnen in ihre Seele [Milde], Glanz und Freude!
 
 ## § 12'
 
 **41** Gib ihnen [Söh]ne (und) Töchter, Enkel (und) Urenkel!
-**42** Gib ihnen Zustimmung24 (und) Gehorsam!25
+**42** Gib ihnen Zustimmung (und) Gehorsam!
 **43** Gib ihnen Wachstum von Gerste (und) Weinstöcken, von Rind, Schaf und Mensch!
-**44** Gib ihnen die siegreiche, gezüc[kt]e (göttliche26) Waffe des Mannes!
+**44** Gib ihnen die siegreiche, gezüc[kt]e (göttliche) Waffe des Mannes!
 **45** Lege ihnen die Feindesländer unter ihre Füße!
 **46** [Vernichte] sie mit (ganzer) Kr[aft]!
 
 ## § 13'
 
-**47** Aus dem Lande Ḫatti aber [nimm] das böse Fi[eber], Seuche, Hunger und Heuschrecken f[ort].27
+**47** Aus dem Lande Ḫatti aber [nimm] das böse Fi[eber], Seuche, Hunger und Heuschrecken f[ort].
 
 ## § 14'
 
-**48** Welche Feindesländer auch immer im Streit (und) aufrührerisch (sind),28
+**48** Welche Feindesländer auch immer im Streit (und) aufrührerisch (sind),
 **49** welche DIR, dem Telipinu, und den Göttern von Ḫatti (gegenüber) nicht ehrerbietig (sind),
-**50** welche29 aber begehren, EURE Tempel niederzubrennen,
+**50** welche aber begehren, EURE Tempel niederzubrennen,
 
 ## § 15'
 
 **51** welche aber versuchen, Rhyta, Becher, [(Opfer)geräte] aus Silber (und) Gold zu nehmen,
-**52** welche [versuch]en, [euch euer30] Feld und Garten, Weingarten, Gemüsegarten (und) Wald zu verwüsten,
+**52** welche [versuch]en, [euch euer] Feld und Garten, Weingarten, Gemüsegarten (und) Wald zu verwüsten,
 
 ## § 16'
 
-**53** welche versuchen, sich eure31 Pflüger, Weingärtner, Gemüsegärtner (und) Frauen am Mühlstein zu nehmen,32
+**53** welche versuchen, sich eure Pflüger, Weingärtner, Gemüsegärtner (und) Frauen am Mühlstein zu nehmen,
 **54** gib das böse Fieber, [Seuc]he und Hunger und Heuschrecken jenen Feindesländern!
 
 ## § 17'
@@ -111,7 +111,7 @@ Licence: CC BY-SA 4.0.
 **55** Dem König aber, der Königin, den Prinzen und dem Lande Ḫatti g[i]b Leben, Gesundheit, Rüstigkeit, lange Jahre, Zukunft und Freude!
 **56** [Der Ge]rste, den Weinstöcken, dem Obst, den Rindern, Schafen, Zieg[en], Schweinen, Mauleseln, Pferden (zusammen) mit den Tieren des Feldes sowie der Bevölkerung gib das Gedeihen der Zukunft!
 **57** Sie sollen wachsen!
-**58** Auch [soll] der Regen k[ommen]!33
+**58** Auch [soll] der Regen k[ommen]!
 **59** Und die Winde des Gedeihens soll[en] (darüber) gehen!
 **60** Im Lande Ḫatti soll es wachsen (und) gedeihen!
 **61** Die Versammlung ruft: „Das soll geschehen!“
@@ -119,7 +119,7 @@ Licence: CC BY-SA 4.0.
 ## § 18'
 
 **62** Erste Tafel, beendet.
-**63** Wie der Tafelschreiber für den König vor Telipinu täglich seine34 Falldarlegung macht.
+**63** Wie der Tafelschreiber für den König vor Telipinu täglich seine Falldarlegung macht.
 
 ## Notes
 

@@ -38,7 +38,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **13** `[ ... ]=wa kiya-[ ... ]`
   - A Vs. I 9': `x-x-wa ki-ya-x[ ... ]`
 **14** `[ ... ] ⸢É⸣[ ... ]-waz {GIŠ}?[ ... ]`
-  - A Vs. I 10': `[ ... ] ⸢É⸣[ ... ]-⸢wa⸣-az {GIŠ}?1x[ ... ]`
+  - A Vs. I 10': `[ ... ] ⸢É⸣[ ... ]-⸢wa⸣-az {GIŠ}?x[ ... ]`
 **15** `[ ... UR]U-az? [ ... ]`
   - A Vs. I 11': `[ ... ]x[ ... UR]U?-az x[ ... ]`
 **16** `[ ... ]-riya [ ... ]`

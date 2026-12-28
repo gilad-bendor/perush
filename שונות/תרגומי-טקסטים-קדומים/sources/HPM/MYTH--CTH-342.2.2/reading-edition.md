@@ -66,12 +66,12 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **22** `[ ... NINDA.GU]R4.RA tarnaš`
   - A Rs. III 4': `[ ... NINDA.GU]R4.RA tar-na-aš`
 **23** `n=[a- ... ]`
-  - A Rs. III 4': `n[a1- ... ] ¬¬¬`
+  - A Rs. III 4': `n[a- ... ] ¬¬¬`
 
 ## § 6''
 
 **24** `[ ... E]N? SISKUR wezzi`
-  - A Rs. III 5': `[ ... E]N?2 SISKUR ú-ez-zi`
+  - A Rs. III 5': `[ ... E]N? SISKUR ú-ez-zi`
 **25** `[ ... ]`
   - A Rs. III 5': `[ ...? ] [ ... ]`
 **26** `[ ... ]-iel=ma=kan AN[A ... ]`
@@ -80,9 +80,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 7''
 
 **27** `[ ... {d}elkunirš]aš EN Ù GE6-aš KI-aš DUMU-aš [ ... ]`
-  - A Rs. III 7': `[ ... {d}el-ku-ni-ir-š]a-aš EN Ù3 GE6-aš ⸢KI⸣-aš DUMU-aš [ ... ]`
+  - A Rs. III 7': `[ ... {d}el-ku-ni-ir-š]a-aš EN Ù GE6-aš ⸢KI⸣-aš DUMU-aš [ ... ]`
 **28** `[ ... E]N SISKUR kwitki TUKU.TUKU-ešta`
-  - A Rs. III 8': `[ ... E]N SISKUR ku-it-ki TUKU.TUKU-eš-ta4`
+  - A Rs. III 8': `[ ... E]N SISKUR ku-it-ki TUKU.TUKU-eš-ta`
 **29** `[ ... ]-ni? weriyat`
   - A Rs. III 9': `[ ... ]-ni? ú-e-ri-ya-at ¬¬¬`
 
@@ -92,8 +92,8 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. III 10': `[ ... ]x-it`
 **31** `nu=šši=kan tuk [ ... ]`
   - A Rs. III 10': `nu-uš-ši-kán tu-uk [ ... ]`
-**32** `[ ... {d}elkun]iršaš EN ⸢Ù⸣ ḪUL-muš Ù-uš [ ... I]TU{ḪI.A}-uš manninkuwanduš UD{ḪI.A}-uš [ ... ]-aḫliwanda GE6-ya munduwanda [ ... parā5] appeškeši`
-  - A Rs. III 11': `[ ... {d}el-ku-n]i-ir-ša6-aš EN ⸢Ù⸣ ḪUL-mu-uš Ù-uš [ ... I]TU{ḪI.A}-uš ma-an-ni-in-ku-wa-an-du-uš UD{ḪI.A}-uš [ ... ]-aḫ-li-wa-an-da GE6-ya mu-un-du-wa-an-da [ ... ] ap-pé-eš-ke-ši ¬¬¬`
+**32** `[ ... {d}elkun]iršaš EN ⸢Ù⸣ ḪUL-muš Ù-uš [ ... I]TU{ḪI.A}-uš manninkuwanduš UD{ḪI.A}-uš [ ... ]-aḫliwanda GE6-ya munduwanda [ ... parā] appeškeši`
+  - A Rs. III 11': `[ ... {d}el-ku-n]i-ir-ša-aš EN ⸢Ù⸣ ḪUL-mu-uš Ù-uš [ ... I]TU{ḪI.A}-uš ma-an-ni-in-ku-wa-an-du-uš UD{ḪI.A}-uš [ ... ]-aḫ-li-wa-an-da GE6-ya mu-un-du-wa-an-da [ ... ] ap-pé-eš-ke-ši ¬¬¬`
 
 ## § 9''
 

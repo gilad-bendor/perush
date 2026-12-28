@@ -14,7 +14,7 @@ Licence: CC BY-SA 4.0.
 **6** Wir schlafen [ ... ]
 **7** [ ... ] und den [ ... ] besänftig[- ... ]
 **8** [ ... ]
-**9** Die ḫaššika-Frucht1 wür[de ... ]
+**9** Die ḫaššika-Frucht wür[de ... ]
 
 ## § 2''
 
@@ -50,12 +50,12 @@ Licence: CC BY-SA 4.0.
 **30** [Ḫ]edammu [begann], die Worte zu Ištar [zu] sprec[hen]:
 **31** „Was für eine Frau (bist) du?“
 **32** Ištar begann, Ḫed[ammu] zu [ant]worten:
-**33** „Ich (bin) eine zor[nige?] junge Frau.2
-**34** Laubwerk [bedeckt?] die Berge wie šarawar für mich.“3
+**33** „Ich (bin) eine zor[nige?] junge Frau.
+**34** Laubwerk [bedeckt?] die Berge wie šarawar für mich.“
 **35** Sie spricht es.
 **36** Ištar knie[t] sich nieder.
 **37** [ ... ] zu Ḫedammu
-**38** und mach[t] ihn mit Worten betrunken.4
+**38** und mach[t] ihn mit Worten betrunken.
 
 ## § 6'''
 
@@ -82,6 +82,7 @@ Licence: CC BY-SA 4.0.
 
 ## Notes
 
+- § 1':T1: Siehe Haas, Materia Magica 2003, 272-275 mit einer Interpretation als „Feige“; dagegen HED 3, 232.
 - § 2'':1: Friedrich, ArOr 17.1, 1949, 240: ka[t-ta a-ru-ni? pa-it?.
 - § 2'':2: Friedrich, ArOr 17.1, 1949, 240: {MUŠ}ḫé-da[m-mu-un? a-uš-ta?.
 - § 2'':3: Friedrich, ArOr 17.1, 1949, 240: na-aš-kán?.
@@ -96,6 +97,9 @@ Licence: CC BY-SA 4.0.
 - § 5''':12: Friedrich, ArOr 17.1, 1949, 240: ḫa-li-iḫ-l[a-at?-ti?-mu? i-it?].
 - § 5''':13: Oder ⸢i⸣-?
 - § 5''':14: Nach Kollation am Foto nicht URUDU wie in der Autographie sondern eher eine (fast) "normale" Zeichenform von uš.
+- § 5''':T2: Vgl. HED 3, 185f. Auch Hoffner, Myths2 1998, 54 übersetzt „angry(?)“ sowie Pecchioli Daddi – Polvani 1990, 142 „adirata“. CHD Š, 246b kollationiert zu ta oder ga und übersetzt die Form daher nicht („I am a ... maiden.“) Vgl. hier die Anmerkung zur Transliteration.
+- § 5''':T3: So nach CHD Š, 246b mit Diskussion und Hinweis auf ältere Übersetzungen.
+- § 5''':T4: Vgl. etwas anders Hoffner, Myths2 1998, 54: „Sauska speaks flattery(?) [ ... ] to Hedammu, praises(?) him with words and intoxicates him.“
 - § 6''':15: Friedrich, ArOr 17.1, 1949, 242: ... {d}IŠTAR-iš? A-NA? {MUŠ}ḫé-dam-mu?].
 - § 6''':16: Nach Kollation am Foto nicht -a wie in der Autographie, sondern eindeutig za .
 - § 6''':17: Friedrich, ArOr 17.1, 1949, 242: [INIM{MEŠ}-a]r? me-mi-iš-ki-[u-wa-an da-a-iš.

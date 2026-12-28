@@ -9,7 +9,7 @@ Licence: CC BY-SA 4.0.
 **1** [ ... ]
 **2** Und [ ... ]
 **3** [ ... ] bös[e ... ].
-**4** „Und sie kam[en ... ]1.
+**4** „Und sie kam[en ... ].
 **5** [ ... sie t]öteten [ ... ].
 **6** [Mein] Vat[er ... ].
 **7** [ ... ] im/ins Land Ägy[ten ... ].

@@ -568,9 +568,9 @@
 - **הערות:** טיעון של צד בדין: הארץ כבר "שילמה" על הדם במתיה. *karū* "כבר, לפנים" – כאן במובן "כבר".
 
 ### 1:99
-`kinun=aya22=at=kan [k]wit [a]mmu[k] ar(a)š`
+`kinun=aya=at=kan [k]wit [a]mmu[k] ar(a)š`
 > ועתה, משום שהוא אליי הגיע,
-- **פירוק:** `kinun=aya` – "and now" ("ועתה"; HPM's footnote digit 22 is not text); `=at=kan` ("הוא"); `[k]wit` ("משום ש"); `[a]mmu[k]` ("אליי"); `ar(a)š` – ar- "arrive", pret. 3sg ("הגיע", 1:49).
+- **פירוק:** `kinun=aya` – "and now" ("ועתה"); `=at=kan` ("הוא"); `[k]wit` ("משום ש"); `[a]mmu[k]` ("אליי"); `ar(a)š` – ar- "arrive", pret. 3sg ("הגיע", 1:49).
 
 ### 1:100
 `n=at ammuqq=a IŠTU É-TI-YA šarnikzilaz maškanna[z] šarnenkiškemi`
@@ -883,9 +883,9 @@
 - **הערות:** "אחי" – אַרְנוּוַנְדָּה השני, שמלך זמן קצר אחרי שׁוּפִּילוּלִיוּמָה ומת גם הוא במגפה.
 
 ### 2:8
-`kwitt=aya1=wa=z ammuk A[N]A DINGIR{MEŠ} {LÚ}SANGA kišḫat`
+`kwitt=aya=wa=z ammuk A[N]A DINGIR{MEŠ} {LÚ}SANGA kišḫat`
 > ומשום שגם אני לָאֵלִים כהן נעשיתי,
-- **פירוק:** `kwitt=aya` – "and because" ("ומשום שגם"; HPM's footnote digit 1 is not text); `ammuk` ("אני"); `A[N]A DINGIR{MEŠ} {LÚ}SANGA` ("לָאֵלִים כהן"); `kišḫat` – kiš-, pret. 1sg mid. ("נעשיתי").
+- **פירוק:** `kwitt=aya` – "and because" ("ומשום שגם"); `ammuk` ("אני"); `A[N]A DINGIR{MEŠ} {LÚ}SANGA` ("לָאֵלִים כהן"); `kišḫat` – kiš-, pret. 1sg mid. ("נעשיתי").
 
 ### 2:9
 `nu=wa kinunn=a ammuk peran akkiškettari`
@@ -2059,9 +2059,9 @@
 - **הערות:** הָאֵלִים, לפי הטענה, יבואו ויאשימו את המלך: "מדוע (אין) לנו לחם ונסך?" – אבל מי שהרג את מביאי הלחם הם הָאֵלִים עצמם. זה עוקץ הטיעון.
 
 ### 3:36
-`[k]inuna2 DINGIR{MEŠ} EN{MEŠ}-YA ANA KUR {URU}ḫatti genzu namma da[tten]`
+`[k]inuna DINGIR{MEŠ} EN{MEŠ}-YA ANA KUR {URU}ḫatti genzu namma da[tten]`
 > ועתה, אֵלִים, אֲדוֹנַי, לארץ חַתִּי עוד רחמים קחו!
-- **פירוק:** `[k]inuna` ("ועתה", F3; the digit 2 is HPM's footnote); `DINGIR{MEŠ} EN{MEŠ}-YA` ("אֵלִים, אֲדוֹנַי"); `ANA KUR {URU}ḫatti genzu namma da[tten]` ("לארץ חַתִּי עוד רחמים קחו", AR 1:91).
+- **פירוק:** `[k]inuna` ("ועתה", F3); `DINGIR{MEŠ} EN{MEŠ}-YA` ("אֵלִים, אֲדוֹנַי"); `ANA KUR {URU}ḫatti genzu namma da[tten]` ("לארץ חַתִּי עוד רחמים קחו", AR 1:91).
 - **נוסחים:** ≈ AR 1:91 (`אֵלִים, לארץ חַתִּי עוד רחמים קחו!`).
 
 ### 3:37
@@ -2328,12 +2328,12 @@
 ## CTH 378.4, § 7 – (שבר)
 
 ### 4:43
-`nu=šma[š ... ]6`
+`nu=šma[š ... ]`
 > ולכם […]
-- **פירוק:** `nu=šma[š` ("ולכם"; the digit 6 is HPM's footnote).
+- **פירוק:** `nu=šma[š` ("ולכם").
 
 ### 4:44
-`maḫḫan [ ... ] titt[a- ... ]7`
+`maḫḫan [ ... ] titt[a- ... ]`
 > כאשר […] […]
 - **פירוק:** `maḫḫan` ("כאשר"); `titt[a-` ("[…]").
 
@@ -2422,9 +2422,9 @@
 > […]
 
 ### 4:61
-``
-> […]
-- **נוסחים:** הנוסח המשולב ריק; כתב יד B: `ki-nu-na-y[a ... ]` – "וגם עתה […]".
+`kinun=ay[a ... ]`
+> ועתה […]
+- **פירוק:** `kinun=ay[a` – kinun "now" + =a "and" ("ועתה", כמו 1:99).
 
 ### 4:62
 `[ ... ] iwar š[a- ... ]`

@@ -36,7 +36,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B Vs. II 46: `nu SÍG ZA.GÌN SÍG SA5 [SÍ]G SIG7.SIG7 SÍG GE6 SÍG BABBAR-ya an-da tar-na-an-z[i]`
   - C Vs. II 21': `nu SÍG ZA.GÌN SÍG SA5 SÍG [ … ] SÍG GE6 SÍG BABBAR-ya an-da tar-na-an-zi`
 **7** `n=at {SÍG}KILĪLU iyanzi`
-  - A Vs. II 21: `na-at {SÍG}KI-I-LI-LU1 i-ya-an-zi`
+  - A Vs. II 21: `na-at {SÍG}KI-I-LI-LU i-ya-an-zi`
   - B Vs. II 48: `[na-a]t {SÍG}KI-LU-LI i-ya-an-zi`
   - C Vs. II 22': `na-at x[ … ] i-ya-an-⸢zi⸣`
 **8** `nu 1 UDU.NÍTA ḫaršanalanzi`
@@ -87,7 +87,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. II 36: `ANŠE.KUR.RA{MEŠ}-wa tu-u-ri-ya-an ḫar-ti`
   - B Rs. III 1: `⸢ANŠE.KUR.RA{MEŠ}-wa tu-u-ri-ya-an⸣ [ḫar-ti]`
 **22** `nu=wa kī ŠÀ.GAL{ḪI.A} ēzzandu`
-  - A Vs. II 36: `nu-wa ki-i ŠÀ.GAL{ḪI.A} e-ez!2-za-an-du`
+  - A Vs. II 36: `nu-wa ki-i ŠÀ.GAL{ḪI.A} e-ez!-za-an-du`
   - B Rs. III 2: `nu-wa ki-i ŠÀ.GAL{ḪI.A} e-ez-za-an-⸢du⸣`
 **23** `nu=war=at išpiyanteš ašandu`
   - A Vs. II 37: `nu-wa-ra-at iš-pí-ya-an-te-eš a-ša-an-du`
@@ -97,7 +97,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B Rs. III 4: `{GIŠ}GIGIR-ya-wa-ták-kán IŠ-TU {UZU}Ì.UDU iš-ki-ya-an e-eš-du`
 **25** `nu=za=kan DINGIR-LUM {D}IM=wa KUR=KA andan naišḫut`
   - A Vs. II 39: `nu-za-kán DINGIR-LUM {D}IM-wa KUR-KA an-da-⸢na⸣? na-iš-ḫu-ut`
-  - B Rs. III 5: `nu-za-kán DINGIR-LUM {D}IM3 I-NA KUR-KA an-da-an na-iš-ḫu-ut`
+  - B Rs. III 5: `nu-za-kán DINGIR-LUM {D}IM I-NA KUR-KA an-da-an na-iš-ḫu-ut`
 **26** `INA KUR {URU}Ḫatti=ma=wa=kan anda aššuli nāišḫut`
   - A Vs. II 40: `I-NA KUR {URU}Ḫa-at-ti-ma-wa-kán an-da aš-šu-li na-iš-ḫu-ut ¬¬¬`
   - B Rs. III 6: `I-NA KUR {URU}Ḫa-at-ti-ma-wa-kán an-da aš-šu-li na-a-iš-ḫu-ut ¬¬¬`
@@ -105,7 +105,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## §4
 
 **27** `EGIR-anda=ma 1 MÁŠ.GAL 2 UDU{ḪI.A} ūnnanzi`
-  - A Vs. II 42: `EGIR-an-da-ma 1 MÁŠ.GAL 2 UDU{ḪI.A} ku-en-ni-ya-an-za4`
+  - A Vs. II 42: `EGIR-an-da-ma 1 MÁŠ.GAL 2 UDU{ḪI.A} ku-en-ni-ya-an-za`
   - B Rs. III 8: `EGIR-an-da-ma 1 MÁŠ.GAL 2 UDU{ḪI.A} u-un-na-an-zi`
 **28** `nu=kan MÁŠ.GAL {D}INIM.INIM.BI šipanti`
   - A Vs. II 43: `nu-kán MÁŠ.GAL {D}IMIN.IMIN.BI ši-pa-an-ti`

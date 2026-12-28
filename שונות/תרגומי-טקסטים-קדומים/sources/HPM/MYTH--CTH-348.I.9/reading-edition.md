@@ -70,8 +70,8 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **19** `[ ... galgaltū]ri ēpten`
   - A 12': `x[ ... ] [ ... gal-gal-tu-u]-ri e-ep-tén`
   - C 2': `[ ... e-e]p-tén`
-**20** `nu=kan arunaš arḫ[i ... a]runi? arkammi[t ... wa]l(a)ḫten1`
-  - A 13': `nu-kán a-ru-na-aš ar-ḫ[i2 ... ] [ ... ]`
+**20** `nu=kan arunaš arḫ[i ... a]runi? arkammi[t ... wa]l(a)ḫten`
+  - A 13': `nu-kán a-ru-na-aš ar-ḫ[i ... ] [ ... ]`
   - C 3': `[ ... a?]-ru-ni ar-kam-mi-i[t] [ ... wa?-a]l-aḫ-tén`
 **21** `[GÙ]B-laz=ma galgaltūri GUL-aḫt[en]`
   - A 14': `[GÙ]B?-la-za-ma gal-gal-tu-u-ri GUL-aḫ-t[én]`

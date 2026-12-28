@@ -6,39 +6,39 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** Sonnengott, mein Herr, gerechter [H]err des Gerichts1, König2 über Himmel und Erde3, DU4 behandelst5 das Land gnädig.
-**2** Siegeskraft gibst DU.6
+**1** Sonnengott, mein Herr, gerechter [H]err des Gerichts, König über Himmel und Erde, DU behandelst das Land gnädig.
+**2** Siegeskraft gibst DU.
 **3** DU (bist) ein gerechter Gott.
-**4** DU nimmst eine gütige Gesinnung7 an.8
-**5** Die Herbeirufung9 führst DU aus.10
-**6** Der gütige Sonnengott11 (bist) DU.
+**4** DU nimmst eine gütige Gesinnung an.
+**5** Die Herbeirufung führst DU aus.
+**6** Der gütige Sonnengott (bist) DU.
 **7** Eine gütige Gesinnung nimmst DU an.
 **8** Der gerechte Mensch (ist) DIR lieb.
-**9** und DU er[h]öhst ihn.12
-**10** Sonnengott, ganz erwachsener Sohn der Ningal!13
-**11** Dein Bart (ist) aus Lapislazuli.14
-**12** (Vor) dir hat sich hier ein Menschenkind15, dein Diener, vernei[gt].
-**13** Zu dir spricht es (jetzt)16:
+**9** und DU er[h]öhst ihn.
+**10** Sonnengott, ganz erwachsener Sohn der Ningal!
+**11** Dein Bart (ist) aus Lapislazuli.
+**12** (Vor) dir hat sich hier ein Menschenkind, dein Diener, vernei[gt].
+**13** Zu dir spricht es (jetzt):
 
 ## § 2
 
-**14** DU, Sonnengott, (bist) die [Li]cht(quelle) in der Umkrei[s]ung von Himm[el] und [E]rde.17
-**15** Sonnengott, erhabener König, Sohn der Ningal, das Gewohnheitsrecht (und) Vertragsrecht der Länder18 ma[c]hst DU bindend.
-**16** Sonnengott, erhabener König, unter den Göttern (bist) DU der am besten gestellte19 (Gott).
-**17** Eine starke Bindung20 (ist) DIR gegebe[n].
-**18** Ein gerechter Herr des Herr[sc]hens21 (bist) DU.
-**19** [V]ater (und) Mutter der dunklen Länd[er]22 (bist) DU.
+**14** DU, Sonnengott, (bist) die [Li]cht(quelle) in der Umkrei[s]ung von Himm[el] und [E]rde.
+**15** Sonnengott, erhabener König, Sohn der Ningal, das Gewohnheitsrecht (und) Vertragsrecht der Länder ma[c]hst DU bindend.
+**16** Sonnengott, erhabener König, unter den Göttern (bist) DU der am besten gestellte (Gott).
+**17** Eine starke Bindung (ist) DIR gegebe[n].
+**18** Ein gerechter Herr des Herr[sc]hens (bist) DU.
+**19** [V]ater (und) Mutter der dunklen Länd[er] (bist) DU.
 
 ## § 3
 
-**20** Sonnengott, großer König, d[e]in Vater Enlil hat DIR das Land, die vier (Welt-)Ecken, DIR in deine Hand g[e]legt.23
+**20** Sonnengott, großer König, d[e]in Vater Enlil hat DIR das Land, die vier (Welt-)Ecken, DIR in deine Hand g[e]legt.
 **21** Der Herr des Gerichts (bist) DU.
-**22** Eine Erm[ü]dung24 am [O]rt des Gerichts gibt es für dich [n]icht.
+**22** Eine Erm[ü]dung am [O]rt des Gerichts gibt es für dich [n]icht.
 **23** Auch unter den alten Göttern (bist) du, Sonnengott, [e]rhaben:
-**24** Den Göttern stellst [D]U die Opfer bereit.25
-**25** Den alten [Götter]n stellst [D]U [ihren] Anteil bereit.26
-**26** DIR, dem Sonnengott, öffnet27 man die Himmelstür.
-**27** Durch das Tor28 des Himmels schreitest DU, Sonnengott, als ein Gutgestellter.
+**24** Den Göttern stellst [D]U die Opfer bereit.
+**25** Den alten [Götter]n stellst [D]U [ihren] Anteil bereit.
+**26** DIR, dem Sonnengott, öffnet man die Himmelstür.
+**27** Durch das Tor des Himmels schreitest DU, Sonnengott, als ein Gutgestellter.
 
 ## § 4
 
@@ -47,36 +47,36 @@ Licence: CC BY-SA 4.0.
 **30** Was auch immer du, Sonnengott, sagst,
 **31** die Götter aber verneigen sich wiederum vor DIR.
 **32** Sonnengott, für geschädigte [und] verwaiste [M]enschen Vater (und) Mutter (bist) DU;
-**33** Für den Anklagegegenstand29 der verwais[t]en (und) ge[s]ch[ä]digten Menschen30 entschädigst DU, Sonnengott.31
+**33** Für den Anklagegegenstand der verwais[t]en (und) ge[s]ch[ä]digten Menschen entschädigst DU, Sonnengott.
 
 ## § 5
 
-**34** Wenn bei Tagesanbruch der Sonnengott auf der Seite des Himmels32 aufsteigt,
+**34** Wenn bei Tagesanbruch der Sonnengott auf der Seite des Himmels aufsteigt,
 **35** dann tritt DEIN, des Sonnengottes, <Licht> in alle oberen Länder und unteren Länder.
-**36** Du richtest die Rechtsangelegenhei[t] von Hund und Schwein.33
+**36** Du richtest die Rechtsangelegenhei[t] von Hund und Schwein.
 **37** Sowohl die Rechtsangelegenheit der Tiere, die nicht m[i]t dem Mund sprechen (können),
 **38** auch jene ric[h]test du,
 **39** als auch die Rechtsangelegenheiten der schlechten und der böswilligen Menschen richtest DU.
 **40** Auch welchem Menschen die Götter zürnen
-**41** und (wen) sie vernachlässige[n],34
+**41** und (wen) sie vernachlässige[n],
 **42** um den kümmerst DU dich wieder
 **43** und den behande[lst] du gütig.
-**44** Auch diesen (hier), deinen Diener unter den Menschenkindern,35 unterstütze (du), Sonnengott!
-**45** Dann36 opfert er (dir,) dem Sonnengott, Brot (und) Bier.
-**46** Nimm ihn (als) deinen treuen Diener, Sonnengott, [a]n die Hand!37
+**44** Auch diesen (hier), deinen Diener unter den Menschenkindern, unterstütze (du), Sonnengott!
+**45** Dann opfert er (dir,) dem Sonnengott, Brot (und) Bier.
+**46** Nimm ihn (als) deinen treuen Diener, Sonnengott, [a]n die Hand!
 
 ## § 6
 
-**47** Welche Vier38 du, Sonnengott, angeschirrt hast,39
+**47** Welche Vier du, Sonnengott, angeschirrt hast,
 **48** ihnen hat das Menschenkind hier Gerste hingeschüttet.
 **49** Deine Vier sollen fressen!
 **50** Und solange deine Vier die Gerste fres[s]en:
-**51** – DU aber, Sonnengott, lebe!40 –
+**51** – DU aber, Sonnengott, lebe! –
 **52** Zu dir spricht das Menschenkind hier, dei[n] Diener, ein Wort,
-**53** (und) [ ... ] hör[- ... ]41 deine Worte.42
-**54** Sonnengott, erhabener König, du durchwanderst ewi[g] die vier (Welt-)Ecken43,
+**53** (und) [ ... ] hör[- ... ] deine Worte.
+**54** Sonnengott, erhabener König, du durchwanderst ewi[g] die vier (Welt-)Ecken,
 **55** zu deiner Rechten lauf[e]n die Ängste,
-**56** zu [dei]ner44 Linken aber laufen die Schrecken.45
+**56** zu [dei]ner Linken aber laufen die Schrecken.
 
 ## § 7
 
@@ -84,45 +84,45 @@ Licence: CC BY-SA 4.0.
 **58** Vom Himmel schickt[en] die [ ...] sein [ ... ].
 **59** Im Himmel machten sie für den Sonnengott [di]esen Gott zum Gott der An[schirrung].
 **60** Bunene, dei[n] Wesir, geht zu deiner Rechten,
-**61** und [Mišar]u, dein Wesir, geh[t] zu deiner Linken.46
+**61** und [Mišar]u, dein Wesir, geh[t] zu deiner Linken.
 **62** (So) bewe[gst du,] Sonnengott, dich am Himm[el] entl[ang].
 
 ## § 8
 
 **63** Im oberen (Bereich) [ ... ] den Göttern des Himmels.
-**64** Unten in der dunklen Erde teilst du den a[lten] Göttern zu.47
-**65** Das Untere aber [ ...-st du] den alten Göttern der du[nklen] Erde [ ... ] aus der Erde48 hinauf.
+**64** Unten in der dunklen Erde teilst du den a[lten] Göttern zu.
+**65** Das Untere aber [ ...-st du] den alten Göttern der du[nklen] Erde [ ... ] aus der Erde hinauf.
 **66** Dir dieses [Menschenkind ... ].
 **67** Sonnengott, [ ... ] ihn.
-**68** Der Gott49, [der] schrecklich [ ... ],
-**69** jener Gott hat seine Augen [zur] Seit[e] woandershin gewendet.50
+**68** Der Gott, [der] schrecklich [ ... ],
+**69** jener Gott hat seine Augen [zur] Seit[e] woandershin gewendet.
 **70** Dem Menschenkind (über)gibt er nicht das Handeln.
 **71** Sei es, dass jener Gott (sich) im Himmel (befindet) oder sei es, dass er (sich) in der Erde (befindet),
 **72** DU aber, Sonnengott, gehst zu ihm.
 **73** Geh (und) sprich zu j[en]em Gott!
-**74** Übermittl[e] ihm die (folgenden) Worte des Menschenkindes51!52
+**74** Übermittl[e] ihm die (folgenden) Worte des Menschenkindes!
 
 ## § 9
 
-**75** Mein Gott, was das betrifft, dass mich meine Mutter gebar:53
+**75** Mein Gott, was das betrifft, dass mich meine Mutter gebar:
 **76** [du,] mein [Gott, zie]hst mich groß.
-**77** DU, mein Gott, achtes[t] mir auf meinen Namen [und meine] (soziale?) Bind[ung]54 unter den Menschen.55
-**78** DU, mein Gott, [hast] mich mit [M]enschen verbund[en].56
-**79** DU, mein Gott, [hast] mein57 Handeln an einen starken ... zw[ischen58 ... ] gelen[kt].59
+**77** DU, mein Gott, achtes[t] mir auf meinen Namen [und meine] (soziale?) Bind[ung] unter den Menschen.
+**78** DU, mein Gott, [hast] mich mit [M]enschen verbund[en].
+**79** DU, mein Gott, [hast] mein Handeln an einen starken ... zw[ischen ... ] gelen[kt].
 **80** Mein Gott, du hast mich, das Menschenkind, zu deinem Diener, (Diener) deines K[örpers] (und) deiner Seele beruf[en].
 **81** Welche G[nade] meines Gottes kenne ich nicht seit (meiner) [Kin]dheit?
-**82** Erkenne ich si[e nicht] an?60
+**82** Erkenne ich si[e nicht] an?
 **83** Was aber [gar] das betrifft, dass [ ... ],
-**84** ich habe meines Gottes Wei[sheit ... ] in all[em] ku[nd getan].61
+**84** ich habe meines Gottes Wei[sheit ... ] in all[em] ku[nd getan].
 
 ## § 10
 
-**85** Bei62 [ ... ge]leistet.
+**85** Bei [ ... ge]leistet.
 **86** [ ... ]
 **87** [Meine]m Gott [aber mir/mich ... ].
 **88** [ ... ] nicht [ ... ].
 **89** Und [ ... ]
-**90** Ein Rind aber63 [habe ich ... ] getrennt.
+**90** Ein Rind aber [habe ich ... ] getrennt.
 **91** [ ... von seinem] Pferc[h].
 **92** Brot [ ... ].
 **93** [ ... ] a[ß ich].
@@ -136,9 +136,9 @@ Licence: CC BY-SA 4.0.
 **98** [ ... ],
 **99** [ ... ] durch dein, des Gottes, W[ort ...]?
 **100** Das Leben ist mir [ ... ].
-**101** Der To[d aber ist mir ... ].64
+**101** Der To[d aber ist mir ... ].
 **102** [ ... ] der Menschen Leb[en ... ].
-**103** Der kleine Ort hin[ab ... ].65
+**103** Der kleine Ort hin[ab ... ].
 **104** Seine Lebenstage [ ... ].
 **105** Wenn ein Men[sch ... ] würde,
 **106** wenn [ ... ] bestünde,
@@ -146,7 +146,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 12
 
-**108** Jetzt66 aber [soll mir ... ] mein [Gott ... ]!
+**108** Jetzt aber [soll mir ... ] mein [Gott ... ]!
 **109** Mir mein[e] Ver[g]ehen [ ... ],
 **110** [ ... ]!
 **111** Mein Gott zu mir im Tra[um ... ]!
@@ -163,9 +163,9 @@ Licence: CC BY-SA 4.0.
 
 **120** Mein Gott, gi[b] mir Ehrerb[ietu]ng und Stärk[ung] zurück!
 **121** Sonnengott, der Hirte von all[en] (bist) DU.
-**122** Deine67 [Bot]schaft ist angenehm für jed[en].
+**122** Deine [Bot]schaft ist angenehm für jed[en].
 **123** Mein Gott, der [auf mich] zornig geworden ist
-**124** und der [mich] verstoßen68 hat,
+**124** und der [mich] verstoßen hat,
 **125** d[e]r sol[l] sich au[ch wieder] um mich kümmern!
 **126** Er so[l]l [mich am Leb]en erhalten!
 **127** Me[in] Gott, der mir/mich [ge- ... ]-t hat,
@@ -174,7 +174,7 @@ Licence: CC BY-SA 4.0.
 ## § 14'
 
 **129** [ ... ] nicht bezw[inge ich].
-**130** [Wi]e69 [ ... ] abs[chab- ... ],
+**130** [Wi]e [ ... ] abs[chab- ... ],
 **131** [ ... ]
 **132** [ ... ]
 **133** [Der Zorn soll sich wied]er legen!
@@ -192,37 +192,37 @@ Licence: CC BY-SA 4.0.
 **139** [ ... ] Sonnengott [ ... ]
 **140** Was ha[be ich, das Menschenk]ind, [meinem Gott ... ] ge[tan]?
 **141** [ ... ] vor dem [Sonnengo]tt die W[aage ... ]
-**142** [und] verfäl[scht die Wa]age.70
+**142** [und] verfäl[scht die Wa]age.
 **143** [ ... n]icht etwas [ ... ].
 
 ## § 17'
 
 **144** [ ... ] bezwinge ich d[urch] die Krankheit [ ... ].
-**145** [ ... ] mei[ne] Seele [an einen an]deren [Ort ... ].71
+**145** [ ... ] mei[ne] Seele [an einen an]deren [Ort ... ].
 **146** Für den Zeitraum des (ganzen) [J]ahres [ ... ].
 **147** ICH bin (wie) jene[r] geword[en].
 **148** [Mir sind] Krankheit und A[ng]st des Jahres (zu) viel gewor[den].
-**149** Mei[n] Gott72, ich sag[e] es DIR (jetzt)73.
+**149** Mei[n] Gott, ich sag[e] es DIR (jetzt).
 
 ## § 18'
 
 **150** In der Nacht ergreift mich in meinem Bett kein angen[ehmer] Traum.
-**151** (Mein) Name74 aber erscheint mi[r] (scil. im Traum) nicht im Guten.75
-**152** Die [Schutz]gottheit verleiht meinen76 Worten keine Kraft.77
-**153** Ob du mir vom Mutterleib an, mein Gott, [diese Krankheit] (fest)geschrieben78 hast,
-**154** habe ICH aber (denn) niem[a]ls eine Seherin wiederum befragt?79
-**155** Jetzt ruf[e] ich (gerade) vor der Gottheit 'Gnade!' aus.80
-**156** Mein Gott, du hast mich am Königstor81 zu einem nicht gutgestellten82 Menschen gemacht.83
+**151** (Mein) Name aber erscheint mi[r] (scil. im Traum) nicht im Guten.
+**152** Die [Schutz]gottheit verleiht meinen Worten keine Kraft.
+**153** Ob du mir vom Mutterleib an, mein Gott, [diese Krankheit] (fest)geschrieben hast,
+**154** habe ICH aber (denn) niem[a]ls eine Seherin wiederum befragt?
+**155** Jetzt ruf[e] ich (gerade) vor der Gottheit 'Gnade!' aus.
+**156** Mein Gott, du hast mich am Königstor zu einem nicht gutgestellten Menschen gemacht.
 **157** Du hast mir mein Recht vor den Menschen erfolglos sein lassen.
-**158** Und wem auch immer ich lieb (bin),84
-**159** jener bekommt85 keinen guten Namen.
+**158** Und wem auch immer ich lieb (bin),
+**159** jener bekommt keinen guten Namen.
 **160** DU, [mein] Gott, aber bist für mich der [V]ater.
 **161** D[ie] (mir) die Mutter ist,
 **162** mein Gott, (sie) ist mir nich[t] vorhand[en].
 **163** [D]U, me[in] Gott, hast mich wie [eine Mutter] gebor[en].
 **164** Jetzt [vor] A[ngst ... ] Tage und Nächt[e ... ].
 **165** Lass mich überleben!
-**166** (Er)löse (mich) wie [ ... ]!86
+**166** (Er)löse (mich) wie [ ... ]!
 **167** [Nimm] mich an die Hand, mei[n] Gott!
 **168** Die [Kra]nkheit las[s] fort von mir!
 
@@ -232,23 +232,23 @@ Licence: CC BY-SA 4.0.
 **170** Und mir/mich [ ... ].
 **171** Und [ ... ] dunkel [ ... ].
 **172** [ ... ] bew[ege ich mich] nicht.
-**173** Wohin ich fließe,87
+**173** Wohin ich fließe,
 **174** ich kenne meinen (Ziel)ort nicht.
 **175** Wie ein Schiff [ ... ] vom Fluss weg [ ... ].
 **176** Wie [ ... ] und Angst [ ... ],
-**177** mei[n] Gott, [nimm] meine88 Hand [ ... ]!
+**177** mei[n] Gott, [nimm] meine Hand [ ... ]!
 **178** Und mir/mich [ ... ]!
 **179** Kümme[re] dich wieder um mich, mein Gott, zum Guten!
 
 ## § 20'
 
-**180** DICH, mein Gott, werde ich rühmen89.
+**180** DICH, mein Gott, werde ich rühmen.
 **181** Und dir/dich [ ... ].
 **182** Meine Ersten und Gefährten [ ... ] mir/mich.
-**183** Und so90 schlugen sie mich.91
-**184** Verge[hen ... ]92 und der Zorn (sind) deine, (nämlich) die meines Gottes.
+**183** Und so schlugen sie mich.
+**184** Verge[hen ... ] und der Zorn (sind) deine, (nämlich) die meines Gottes.
 **185** Wenn DU, mein Gott, mir gegenübe[r] böse (bist),
-**186** als welcher Mensch ICH aber [ ... ],93
+**186** als welcher Mensch ICH aber [ ... ],
 **187** jetzt aber, mein Gott, (als) böse (Gewordener) [ ... ] die Krankhei[t ... ].
 
 ## § 21'
@@ -257,26 +257,26 @@ Licence: CC BY-SA 4.0.
 
 ## § 22'
 
-**189** Mir, dem in Krankheit, Eiter94 [ ... ] Stehend[en, ... ] werd[e] eine Stütze95!
+**189** Mir, dem in Krankheit, Eiter [ ... ] Stehend[en, ... ] werd[e] eine Stütze!
 **190** Bring [ ... ]!
-**191** Es floss? aber [ ... ]96
+**191** Es floss? aber [ ... ]
 **192** Bring [ ... ] von ihnen weg!
 **193** Und löse [dein,] der Gott[heit, ... ]!
-**194** In Krankheit sei nicht in der tiefen Wiese (verschwunden)!97
+**194** In Krankheit sei nicht in der tiefen Wiese (verschwunden)!
 
 ## § 23'
 
-**195** Mein Gott, lass mir, einem angen[e]hmen98 Menschen, böse Tage (und) böse Nächte nicht nahe kommen!99
+**195** Mein Gott, lass mir, einem angen[e]hmen Menschen, böse Tage (und) böse Nächte nicht nahe kommen!
 
 ## § 24'
 
 **196** Löse mir das Ärg[ernis ... ]!
 **197** Mein Gott, schau mich, das Menschenkind, mit (deinen) Auge[n] an!
 **198** Und [ ... ].
-**199** Mich als Toten100 [ ... ]-en sie.
-**200** Den Sonnengott101 nimm als gesandt[en] Mann (an)!
+**199** Mich als Toten [ ... ]-en sie.
+**200** Den Sonnengott nimm als gesandt[en] Mann (an)!
 **201** [ ... ]
-**202** Weil [ ... ] den Frevle[r102 ... ],
+**202** Weil [ ... ] den Frevle[r ... ],
 **203** [ ... ] es zweimal, dreimal [ ... ],
 **204** das Vergehen, [m]ein [ ... ] löse!
 
@@ -284,13 +284,13 @@ Licence: CC BY-SA 4.0.
 
 **205** Er soll [ ... ] bezwingen!
 **206** Er [soll ... ] ganz fort? [ ... ] st[ellen]!
-**207** Diese Wort[e]103 der An[ru]fung, mein Gott, sollen dein104 Herz105 w[i]e durch kühles Wasser besänftigen!106
+**207** Diese Wort[e] der An[ru]fung, mein Gott, sollen dein Herz w[i]e durch kühles Wasser besänftigen!
 
 ## § 26'
 
 **208** Wie ich damals aus (meiner) Mutter, aus (ihrem) Inneren geboren war,
-**209** (so) setze (nun), mein Gott, jene Seele wieder in [m]ich hinein!107
-**210** Deine, meines Gottes, Seele soll [M]IR gegenüber auf gute Weise zu den [S]eelen meines [V]ater, (meiner) Mutter (und meiner) Familie werden!108
+**209** (so) setze (nun), mein Gott, jene Seele wieder in [m]ich hinein!
+**210** Deine, meines Gottes, Seele soll [M]IR gegenüber auf gute Weise zu den [S]eelen meines [V]ater, (meiner) Mutter (und meiner) Familie werden!
 
 ## § 27'
 

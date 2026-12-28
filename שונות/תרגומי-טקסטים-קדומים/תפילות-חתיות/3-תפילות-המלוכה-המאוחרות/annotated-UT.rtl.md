@@ -268,7 +268,7 @@
 - **פירוק:** `n[u` ("ו")
 
 ### 51
-`kuwat=wa=z(a) attaš3=ti[n … ] peran markiškanz[i]`
+`kuwat=wa=z(a) attaš=ti[n … ] peran markiškanz[i]`
 > "מדוע את אביך […] לפני (עיניך) מגנים?" –
 - **פירוק:** `kuwat=wa=z(a)` ("מדוע"); `attaš=ti[n` – "your father" ("את אביך"); `peran` ("לפני (עיניך)"; HPM "vor [dir]"); `markiškanz[i]` – markiya-, iter. pres. 3pl ("מגנים")
 
@@ -557,7 +557,7 @@
 - **פירוק:** `IŠTU Š]A ABI-YA` ("של אבי"); `ANA INIM NAM.RA šer` – "over the matter of the deportees" ("על עניין השבויים"); `k]witki ḪUL-ešzi` ("משהו ירע"; the first sign restored)
 
 ### 106
-`[kwi]t=kan kwīzz(a)qa8 ša-[ ... ]`
+`[kwi]t=kan kwīzz(a)qa ša-[ ... ]`
 > [מה] שמכל מקום […]
 - **פירוק:** `[kwi]t=kan` ("[מה] ש"); `kwīzz(a)qa` – "from anywhere" ("מכל מקום")
 

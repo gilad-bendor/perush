@@ -20,3 +20,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A 5': `[ ... u]-wa-a-i-nu-u[t]`
 **6** `[ ... {d}]UTU {URU}PÚ-n[a ... ]`
   - A 5': `[ ... ] [ ... {d}]⸢UTU {URU}PÚ⸣-n[a ... ]`
+  - ? : `Text bricht ab.`

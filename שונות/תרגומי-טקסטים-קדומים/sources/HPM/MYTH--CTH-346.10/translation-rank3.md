@@ -17,10 +17,11 @@ Licence: CC BY-SA 4.0.
 **9** Er [ ... ] dem [re]ichen [ ... ]
 **10** [ ... ]
 **11** Er [ ... ] die [g]ute Braut/Schwiegerto[chter] aber [ ... ]
-**12** [ ... ]1
+**12** [ ... ]
 **13** [ ... ] Fr[au? ... ]
 
 ## Notes
 
 - § 1':1: Text: -ši.
+- § 1':T1: Mindestens von Kolon 5 bis 12 ist eine direkte Rede gesichert bzw. wahrscheinlich.
 - T1: Mindestens von Kolon 5 bis 12 ist eine direkte Rede gesichert bzw. wahrscheinlich.

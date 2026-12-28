@@ -11,9 +11,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **1** `[ ... ]-āš {d}GIŠ.GIM.MAŠ-un`
   - A 1': `¬¬¬ [ ... ]x-a-aš {d}GIŠ.GIM.MAŠ-un`
 **2** `[ ... ] {d}GIŠ.GIM.MAŠ-un`
-  - A 2': `[ ... ] {d}2GIŠ.GIM.MAŠ-un`
+  - A 2': `[ ... ] {d}GIŠ.GIM.MAŠ-un`
 **3** `[ ... ]`
-  - A 3': `[ ... ] (Rasur) 3`
+  - A 3': `[ ... ] (Rasur)`
 **4** `[ ...? ]⸢{d}10-aš=ma⸣=š[i? ... ]`
-  - A 4': `[ ... ]⸢{d}10?-aš?-ma?⸣-š[i? ... ]4`
+  - A 4': `[ ... ]⸢{d}10?-aš?-ma?⸣-š[i? ... ]`
   - A : `Text bricht ab.`

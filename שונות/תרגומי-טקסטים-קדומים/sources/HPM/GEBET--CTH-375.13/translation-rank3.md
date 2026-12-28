@@ -6,11 +6,11 @@ Licence: CC BY-SA 4.0.
 
 ## § 1'
 
-**1** Für EUCH1, die Göt[ter,] gibt es nirgend[wo] mehr [ ... ] wie das Land hier.
+**1** Für EUCH, die Göt[ter,] gibt es nirgend[wo] mehr [ ... ] wie das Land hier.
 
 ## § 2'
 
-**2** Opfer aber geb[en wir] euch groß (und) rei[n] [ ... ] nirgendwo in einem anderen Land (wie in) Ḫat[ti].2
+**2** Opfer aber geb[en wir] euch groß (und) rei[n] [ ... ] nirgendwo in einem anderen Land (wie in) Ḫat[ti].
 
 ## § 3'
 
@@ -18,7 +18,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 4'
 
-**4** [Und] für EUCH, die Götter, (ist) nur das (Land) von Ḫa[ttuša ein wahrhaft reines La]nd.3
+**4** [Und] für EUCH, die Götter, (ist) nur das (Land) von Ḫa[ttuša ein wahrhaft reines La]nd.
 **5** Opfer aber [geben] wir euch nur [im Lande von] Ḫattuša [rein, groß (und) angenehm].
 **6** [Und] EU[C]H, den Götter[n, … ] nur [im Lande Ḫattuša... ].
 

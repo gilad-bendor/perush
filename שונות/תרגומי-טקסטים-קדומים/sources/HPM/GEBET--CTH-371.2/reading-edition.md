@@ -42,3 +42,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A 12'': `[ ... G]A.KIN.AG [ ... ]`
 **11** `[ ... ] Ù DUG.KA.[GAG ... ]`
   - A 13'': `[ ... ] ⸢Ù⸣ DUG.KA.[GAG ...]`
+  - ? : `Text bricht ab.`

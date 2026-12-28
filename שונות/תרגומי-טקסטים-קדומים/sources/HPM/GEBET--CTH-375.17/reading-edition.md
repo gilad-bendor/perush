@@ -21,3 +21,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **5** `[ … ]`
   - A 5': `[ … ] x x [ _ _ ] x x x x [ … ]`
+  - ? : `Text bricht ab.`

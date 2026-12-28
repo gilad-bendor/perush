@@ -24,7 +24,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **6** `[ ... K]Ù.BABBAR-i INIM-an[ ... ]`
   - A 6': `[ ... K]Ù.BABBAR-i INIM-an[ ... ]`
 **7** `[ ... ]=za eku um-[ ... ]`
-  - A 7': `[ ... ]x x-za1 e-ku um-x2[ ... ]`
+  - A 7': `[ ... ]x x-za e-ku um-x[ ... ]`
 **8** `[ .... memiškiuwa]n dāiš`
   - A 8': `[ .... me-mi-iš-ki-u-wa-a]n da-a-iš`
 **9** `kwi[t ... ]`
@@ -36,7 +36,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **12** `[ ... udd]ār KÙ.BABBAR-ianza [IŠME?]`
   - A 11': `[ ... ud-da]-⸢a⸣-ar KÙ.BABBAR-i-an-za [ ... ]`
 **13** `[ ... ] {d}IŠTAR-iš KÙ.BABBAR-i me[naḫḫanda? ... ]`
-  - A 12': `[ ... ] ⸢{d}⸣IŠTAR-iš KÙ.BABBAR-i me-[na-aḫ-ḫa-an-da?] [ ... ]x3`
+  - A 12': `[ ... ] ⸢{d}⸣IŠTAR-iš KÙ.BABBAR-i me-[na-aḫ-ḫa-an-da?] [ ... ]x`
 **14** `ūkk=a=wa [ ... ]`
   - A 13': `ú-uk-ka4-wa x[ ... ]`
   - A : `Zeile 14' enthält keine Zeichen ¬¬¬`

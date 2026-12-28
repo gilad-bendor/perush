@@ -68,7 +68,7 @@
 - **פירוק:** `kwitman` – "while" ("בעוד"); `{d}IŠTAR-iš` – Ištar (Šauška) ("אִשְׁתַּר"); `[ ... -i]šket` – an iterative verb, pret. 3sg ("…").
 
 ### 1:13
-`ŠA {d}LAMMA {GI}GAG.Ú.TAG.G[A ... ]1`
+`ŠA {d}LAMMA {GI}GAG.Ú.TAG.G[A ... ]`
 > החץ של אֵל הַמָּגֵן […]
 - **פירוק:** `ŠA {d}LAMMA` – "of LAMMA" ("של אֵל הַמָּגֵן"); `{GI}GAG.Ú.TAG.G[A` – GAG.Ú.TAG.GA "arrow" ("החץ").
 - **הערות:** **אֵל הַמָּגֵן** – {D}LAMMA, הסומרוגרמה של "האל המגן"; בחתית ובלווית שמו קוּרוּנְטָה. הוא אל השדה הפתוח וחיות הבר, אל הציידים, ובאמנות החתית הוא עומד על אייל, ובידו קשת וחץ – ולכן הוא פותח כאן בירי. בכתב השומרי-האכדי *lamassu* היא רוח מגן; אצל החתים נעשה ממנה אל של ממש, ויש רבים כמותו ("אֵל המגן של הבר", KU 244; "אֵל המגן של העיר" ועוד).
@@ -159,7 +159,7 @@
 - **פירוק:** `EGIR-pa=aš=za=kan` – EGIR-pa "back" + =aš "he" + =z + =kan ("לאחור"); `neiyat` – nai- mid. "turn", pret. 3sg ("פנה", as KU 40); `{d}10-aš` ("ואֵל הסערה").
 
 ### 1:29
-`[ ...2 ] memiškiuwan dāiš`
+`[ ... ] memiškiuwan dāiš`
 > […] החל לומר:
 - **פירוק:** `memiškiuwan dāiš` – "began to speak" ("החל לומר", F30).
 
@@ -452,7 +452,7 @@
 - **פירוק:** `eḫu` – "come!" ("בוא", as KU 93); `EGIR-pa` – "back" ("בחזרה"); `pāweni` (ms D `pāiweni`) – pai- "go", pres. 1pl ("נלך").
 
 ### 1:83
-`nu aši kwin {d}LAMMA-an nepiš16 LUGAL-un iyawen`
+`nu aši kwin {d}LAMMA-an nepiš LUGAL-un iyawen`
 > את אֵל המגן ההוא, אשר עשינו אותו למלך בשמים –
 - **פירוק:** `nu` ("ו", not rendered); `aši` – aši "that" ("ההוא"); `kwin` – kui- rel. acc. ("אשר … אותו"); `{d}LAMMA-an` – acc. ("את אֵל המגן"); `nepiš` – "heaven" ("בשמים"); `LUGAL-un` – acc. ("למלך"); `iyawen` – iya- "make", pret. 1pl ("עשינו").
 - **הערות:** אאה וקומרבי הם שהמליכו את אל המגן – "עושי המלכים" של מחזור קומרבי (השוו KU 205 `עשה (אותו) למלך!`).
@@ -464,7 +464,7 @@
 - **תרגומים:** HPM: "Wie jener LAMMA … feindselig (war), ebenso wur[den] auch die Länder feindselig" – קיבלנו את המבנה *GIM-an … QĀTAMMA* "כמו … כך" ואת "עוין" (בטיוטה: "כמה *נִוַרַלִּי* הוא!", ומלה בתעתיק).
 
 ### 1:85
-`KUR.KUR{MEŠ}=ya17 QĀTAMMA :niwarala[tta]`
+`KUR.KUR{MEŠ}=ya QĀTAMMA :niwarala[tta]`
 > כך גם הארצות נעשו *עוינות*,
 - **פירוק:** `KUR.KUR{MEŠ}=ya` – "the lands" + =ya ("גם הארצות"); `QĀTAMMA` – "likewise" ("כך"); `:niwarala[tta]` – niwarala- mid. "become hostile", pret. 3sg (a neuter plural subject) ("נעשו *עוינות*").
 - **הערות:** המלך והארץ הולכים יחד: כמו שהמלך עוין לאלים, כך הארצות שהוא מולך עליהן.
@@ -506,7 +506,7 @@
 - **פירוק:** `n=an` – nu + =an "him" (the messenger: "by him") ("ו(בידו)": the accusative of the man sent; "hand" added); `ANA {d}LAMMA` ("אל אֵל המגן"); `ḫatr[iškiuwa]n dāiš` – ḫatrai- "send word, write", iter. + -wan dai- ("החל להודיע"; SR *ḫatreššar* `הודעה`).
 
 ### 1:92
-`īt kī uddār A[NA ...19 ]`
+`īt kī uddār A[NA ... ]`
 > "לך, את הדברים האלה אל […]:
 - **פירוק:** `īt` – pai- "go", imp. 2sg ("לך"); `kī uddār` – ka- "this" + uttar "word", pl. ("את הדברים האלה"); `A[NA` ("אל").
 
@@ -638,7 +638,7 @@
 - **פירוק:** `kinun=ma` – kinun "now" + =ma ("ועתה", F3); `=mu` – "me" ("לי"); `{d}nāra` ("נָרָה"); `ŠEŠ-mi` – "my brother" ("אחי"); `[i]štamaš` – ištamašš- "hear", imp. 2sg ("שמע").
 
 ### 1:116
-`nu taknaš ḫuwitar [ḫ]ūman nin[ik]20`
+`nu taknaš ḫuwitar [ḫ]ūman nin[ik]`
 > ואת חיות האדמה כולן – עורר!'"
 - **פירוק:** `nu` ("ו"); `taknaš` – tekan "earth", gen. ("האדמה"); `ḫuwitar` – ḫuitar "wild animals, game" (collective) ("את חיות"); `[ḫ]ūman` – ḫumant- "all" ("כולן"); `nin[ik]` – ninink- "raise, mobilize, stir up", imp. 2sg ("עורר").
 - **הקבלה:** [equivalent] `וַיַּעַשׂ אֱלֹהִים אֶת חַיַּת הָאָרֶץ לְמִינָהּ … וְאֵת כָּל רֶמֶשׂ הָאֲדָמָה` (בראשית א:כה) – "חיות הארץ" כקבוצה אחת של היצורים; כאן הן צבא של נרה, אל העולם התחתון.
@@ -763,12 +763,12 @@
 - **פירוק:** `nu=kan` ("ו").
 
 ### 1:140
-`[ ... ] {UZU}išḫišaza22 šarā [ ... {GI]}ŠMAR.GÍD.DA[ ... ]`
+`[ ... ] {UZU}išḫišaza šarā [ ... {GI]}ŠMAR.GÍD.DA[ ... ]`
 > […] מן הגב מעלה […] עגלה […]
 - **פירוק:** `{UZU}išḫišaza` – iškiš- "back", abl. ("מן הגב", as AZ); `šarā` – "up" ("מעלה"); `{GI]}ŠMAR.GÍD.DA` – "wagon" ("עגלה", as KU 86).
 
 ### 1:141
-`[{UZ]}Uikdu=ma=šši=kan {UZU}iškišaza ⸢ŠAPAL⸣ 7 ME šā-[ ...24 ]`
+`[{UZ]}Uikdu=ma=šši=kan {UZU}iškišaza ⸢ŠAPAL⸣ 7 ME šā-[ ... ]`
 > ואילו את *הַשּׁוֹק* שלו – מתחת לגב – שבע מאות […]"
 - **פירוק:** `[{UZ]}Uikdu=ma=šši=kan` – ikdu- "lower leg, shank?" (HPM "Unterschenkel") + =ma + =šši ("ואילו את *הַשּׁוֹק* שלו"; vocalized: not "the market"); `{UZU}iškišaza` – iškiš- "back", abl. ("לגב"); `ŠAPAL` – "under" ("מתחת"); `7 ME` – "seven hundred" ("שבע מאות"); `šā-[` – broken.
 - **הערות:** כנראה הוראה לפשוט את עור גבו של אל המגן ולפרק את בשרו, כמו את חיית הציד (1:146–1:147): האל של החיות נענש כחיה.

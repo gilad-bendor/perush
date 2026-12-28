@@ -417,7 +417,7 @@
 [
 "A",
 "Rs. III 4'",
-"n[a1- ... ] ¬¬¬"
+"n[a- ... ] ¬¬¬"
 ]
 ],
 "tr": "[ ... ]",
@@ -433,7 +433,7 @@
 [
 "A",
 "Rs. III 5'",
-"[ ... E]N?2 SISKUR ú-ez-zi"
+"[ ... E]N? SISKUR ú-ez-zi"
 ]
 ],
 "tr": "Der Ritual[he]rr kommt.",
@@ -481,10 +481,10 @@
 [
 "A",
 "Rs. III 7'",
-"[ ... {d}el-ku-ni-ir-š]a-aš EN Ù3 GE6-aš ⸢KI⸣-aš DUMU-aš [ ... ]"
+"[ ... {d}el-ku-ni-ir-š]a-aš EN Ù GE6-aš ⸢KI⸣-aš DUMU-aš [ ... ]"
 ]
 ],
-"tr": "[Elkunirš]a, der Herr des Traumes1, Sohn der dunklen Erde, [ ... ]",
+"tr": "[Elkunirš]a, der Herr des Traumes, Sohn der dunklen Erde, [ ... ]",
 "trlang": "DE"
 },
 {
@@ -497,7 +497,7 @@
 [
 "A",
 "Rs. III 8'",
-"[ ... E]N SISKUR ku-it-ki TUKU.TUKU-eš-ta4"
+"[ ... E]N SISKUR ku-it-ki TUKU.TUKU-eš-ta"
 ]
 ],
 "tr": "[ ... ] war [dem] Ritual[her]rn wegen irgendetwas zornig.",
@@ -555,13 +555,13 @@
 "n": "32",
 "sec": "§ 8''",
 "hl": "",
-"master": "[ ... {d}elkun]iršaš EN ⸢Ù⸣ ḪUL-muš Ù-uš [ ... I]TU{ḪI.A}-uš manninkuwanduš UD{ḪI.A}-uš [ ... ]-aḫliwanda GE6-ya munduwanda [ ... parā5] appeškeši",
+"master": "[ ... {d}elkun]iršaš EN ⸢Ù⸣ ḪUL-muš Ù-uš [ ... I]TU{ḪI.A}-uš manninkuwanduš UD{ḪI.A}-uš [ ... ]-aḫliwanda GE6-ya munduwanda [ ... parā] appeškeši",
 "words": [],
 "mss": [
 [
 "A",
 "Rs. III 11'",
-"[ ... {d}el-ku-n]i-ir-ša6-aš EN ⸢Ù⸣ ḪUL-mu-uš Ù-uš [ ... I]TU{ḪI.A}-uš ma-an-ni-in-ku-wa-an-du-uš UD{ḪI.A}-uš [ ... ]-aḫ-li-wa-an-da GE6-ya mu-un-du-wa-an-da [ ... ] ap-pé-eš-ke-ši ¬¬¬"
+"[ ... {d}el-ku-n]i-ir-ša-aš EN ⸢Ù⸣ ḪUL-mu-uš Ù-uš [ ... I]TU{ḪI.A}-uš ma-an-ni-in-ku-wa-an-du-uš UD{ḪI.A}-uš [ ... ]-aḫ-li-wa-an-da GE6-ya mu-un-du-wa-an-da [ ... ] ap-pé-eš-ke-ši ¬¬¬"
 ]
 ],
 "tr": "[Elkun]irša, Herr des Traumes, du hälst schlechte Träume, [ ... ] Monate, kurze Tage, die [ ... ], die dunklen [ ... ] hin.",
@@ -610,6 +610,7 @@
 "§ 6'':2": "Mouton, Rêves hittites, 2007, 156, liest: BE-E]L?.",
 "§ 7'':3": "Mouton, Rêves hittites, 2007, 156, liest: EN LIBIR. Siehe dort auch Anm. 168.",
 "§ 7'':4": "Vgl. zu einer möglichen Ergänzung Mouton, Rêves hittites, 2007, 156.",
+"§ 7'':T1": "Mouton, Rêves hittites, 2007, 157, übersetzt: „le vieux seigneur“ mit Anm. 168 auf S. 156.",
 "§ 8'':5": "Ergänzung nach Bo 3300 6' (CTH 342.2.4).",
 "§ 8'':6": "Fehlkopie, am Foto ist das Zeichen eindeutig -ša- nicht -ta-.",
 "T1": "Mouton, Rêves hittites, 2007, 157, übersetzt: „le vieux seigneur“ mit Anm. 168 auf S. 156."

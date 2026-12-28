@@ -381,6 +381,7 @@ Licence: CC BY-SA 4.0.
 **247** Tre pani alti e libagioni di bevanda marnuwa- stanno (lì).
 **248** Quando fa luce, poi,
 **249** un uomo sordo ed io entriamo
+**250** e li portiamo sopra.
 **251** Il re e la regina sono (presenti)
 **252** ed io lego con il filo le loro dita, delle loro mani.
 **253** Io però tengo (in una mano) un arbusto spinoso
@@ -436,6 +437,7 @@ Licence: CC BY-SA 4.0.
 ## §51
 
 **284** [Quando il re e la regina (lo) dicono, allora io vado nella casa dei figli,] quando invece non [parlano]
+**285** [allora io non] vado.
 
 ## Notes
 

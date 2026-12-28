@@ -61,7 +61,7 @@
 [
 "A",
 "Vs. I 2'",
-"[a?-t]a?1-an-na-wa-a[š?-ši ... ] ḫa-an-da-an-du"
+"[a?-t]a?-an-na-wa-a[š?-ši ... ] ḫa-an-da-an-du"
 ]
 ],
 "tr": "„Sie sollen [ihm? zum Es]sen? (und) [zum Trinken? ... ] vorbereiten!",
@@ -80,7 +80,7 @@
 "nu-u[š?-ši? ... ] :la-aḫ-pa-aš ú-nu-wa-an-⸢du⸣"
 ]
 ],
-"tr": "Sie sollen [ ... ihm?] mit [ ... ] aus Elfenbein schmücken!1",
+"tr": "Sie sollen [ ... ihm?] mit [ ... ] aus Elfenbein schmücken!",
 "trlang": "DE"
 },
 {
@@ -141,7 +141,7 @@
 [
 "A",
 "Vs. I 6'",
-"na-an a-pí2-ya [p]u?-nu-uš-šu-u-e-⸢ni⸣ ¬¬¬"
+"na-an a-pí-ya [p]u?-nu-uš-šu-u-e-⸢ni⸣ ¬¬¬"
 ]
 ],
 "tr": "Dort [be]fragen wir ihn.“",
@@ -272,7 +272,7 @@
 "Ú-UL-ma-at-ta {LÚ}kal-li-iš-tar-wa-na-aš ú-et"
 ]
 ],
-"tr": "Kam aber dir nicht ein kallištarwana-Mann2?",
+"tr": "Kam aber dir nicht ein kallištarwana-Mann?",
 "trlang": "DE"
 },
 {
@@ -304,7 +304,7 @@
 "{d}UTU-uš-kán a-ru-ni GAM-an-da GIM-an a-pé-ni-eš-ša-a[n ... ] ¬¬¬"
 ]
 ],
-"tr": "Als der Sonnengott hinab ins Meer3 auf diese Wei[se ... ],",
+"tr": "Als der Sonnengott hinab ins Meer auf diese Wei[se ... ],",
 "trlang": "DE"
 },
 {
@@ -349,7 +349,7 @@
 [
 "A",
 "Vs. I 14'",
-"nu ku-u-3[ ... ] Ú-UL za-a-i"
+"nu ku-u-[ ... ] Ú-UL za-a-i"
 ]
 ],
 "tr": "Er überschreitet nicht [ ... ]",
@@ -368,7 +368,7 @@
 "ma-a-an-ma-kán wa-ag-ga-ri-ma ku-e-d[a-ni ... ] ¬¬¬"
 ]
 ],
-"tr": "wenn aber irgendwem [ ... ] mangelt.“4",
+"tr": "wenn aber irgendwem [ ... ] mangelt.“",
 "trlang": "DE"
 },
 {
@@ -381,7 +381,7 @@
 [
 "A",
 "Rs. IV 1",
-"¬¬¬ nu GIM-an a-ru-na-aš {d}im-ba-lu-⸢ri⸣-ya!-aš {LÚ}SUKKAL-ŠU ud-da4-⸢a⸣-[ar IŠ-ME]"
+"¬¬¬ nu GIM-an a-ru-na-aš {d}im-ba-lu-⸢ri⸣-ya!-aš {LÚ}SUKKAL-ŠU ud-da-⸢a⸣-[ar IŠ-ME]"
 ]
 ],
 "tr": "Als das Meer die Wor[te] des Impaluri, seines Wesirs, [gehört hatte],",
@@ -461,7 +461,7 @@
 [
 "A",
 "Rs. IV 4",
-"iš-ḫa-aḫ-ru-ma-aš-ši-kán p[a?5-ra-a ... ] ma-a-an ar-ša-an-zi ¬¬¬"
+"iš-ḫa-aḫ-ru-ma-aš-ši-kán p[a?-ra-a ... ] ma-a-an ar-ša-an-zi ¬¬¬"
 ]
 ],
 "tr": "die Tränen aber fließen ihm wie [Kanäle] he[rvor].",
@@ -509,7 +509,7 @@
 [
 "A",
 "Rs. IV 8",
-"nu-mu-kán an-da BAD?-ḫi-iš6-kán-[ ... ]"
+"nu-mu-kán an-da BAD?-ḫi-iš-kán-[ ... ]"
 ]
 ],
 "tr": "und [ ... ] mir hineinbring[- ... ]",
@@ -592,7 +592,7 @@
 ":ma-lu-uš-te-ya-aš-ma-mu wa-a-ke-et"
 ]
 ],
-"tr": "Das malušteya-Tier aber biss mich.5",
+"tr": "Das malušteya-Tier aber biss mich.",
 "trlang": "DE"
 },
 {
@@ -637,7 +637,7 @@
 [
 "A",
 "Rs. IV 12",
-"[ ... ] an-da kal-le-eš-tar-w[a?7 ... ]"
+"[ ... ] an-da kal-le-eš-tar-w[a? ... ]"
 ]
 ],
 "tr": "In [ ... ] Fe[st? ... ]",
@@ -679,10 +679,15 @@
 "notes": {
 "§ 1':1": "HED 5, 12, liest und ergänzt anders: „[as]ann-wa-[ssi {GIŠ}ŠÚ.A-ki] handandu“ „for sitting let them prepare a chair for him“.",
 "§ 1':2": "Über Rasur geschrieben.",
+"§ 1':T1": "Vgl. HED 5, 12 und Anmerkung zur Transliteration.",
+"§ 2':T2": "Nach Tischler, HHW 70, ein „Einlader“ o.ä.; nach HED 4, 23, als LÚ kallištarwanaš „Mann des Festes“ zu verstehen.",
+"§ 2':T3": "Vgl. dazu Hoffner – Melchert 2008, 408.",
 "§ 3':3": "-it-ki nu ku-u- über Rasur.",
+"§ 3':T4": "Eine der beiden Partikel -ma ist zuviel gesetzt.",
 "§ 4'':4": "Nach Kollation am Original ist {LÚ}SUKKAL-ŠU ud-da- etwas nach unten versetzt geschrieben. Darüber sind radierte Zeichenspuren zu erkennen.",
 "§ 4'':5": "Nach Kollation am Foto ist der Zeichenrest über Rasur geschrieben.",
 "§ 5'':6": "nu-mu-kán an-da BAD?-ḫi-iš- über Rasur geschrieben.",
+"§ 5'':T5": "Vgl. CHD L-N 137f.",
 "§ 6'':7": "HED 4, 23, ergänzt: kallestarw[ani.",
 "T1": "Vgl. HED 5, 12 und Anmerkung zur Transliteration.",
 "T2": "Nach Tischler, HHW 70, ein „Einlader“ o.ä.; nach HED 4, 23, als LÚ kallištarwanaš „Mann des Festes“ zu verstehen.",

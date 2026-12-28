@@ -24,9 +24,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **6** `[ ... GU]L-za? parā appeškeši`
   - A 6': `[ ... GU]L?-za? pa-ra-a ap-pé-eš-ke-ši`
 **7** `kin[un- ... ]-ši SISKUR-mi paiš`
-  - A 6': `⸢ki⸣-n[u- ... ] [ ... ]x-ši SISKUR-mi1 pa-iš`
+  - A 6': `⸢ki⸣-n[u- ... ] [ ... ]x-ši SISKUR-mi pa-iš`
 **8** `nu=za kī? [ ... ] MU{ḪI.A}-uš NI-uš ITU{ḪI.A}-uš [ ... ]`
-  - A 7': `nu-za ⸢ki?-i?⸣ [ ... ] [ ... ] MU{ḪI.A}-uš NI-uš2 ITU{ḪI.A}-uš [ ... ]`
+  - A 7': `nu-za ⸢ki?-i?⸣ [ ... ] [ ... ] MU{ḪI.A}-uš NI-uš ITU{ḪI.A}-uš [ ... ]`
 **9** `[ ... ] UR.BAR.RA ⸢KA5.A⸣ M[UŠ? ... ]`
   - A 9': `[ ... ]x UR.BAR.RA ⸢KA5.A⸣ M[UŠ? ... ]`
   - A : `Text bricht ab.`

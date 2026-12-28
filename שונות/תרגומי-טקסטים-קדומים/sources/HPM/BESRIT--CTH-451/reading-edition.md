@@ -9,12 +9,12 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## §1
 
 **1** `lilauwarr=a anda appanz[i]`
-  - A Vs. 1': `⸢li-la-u-wa-ar-ra⸣ ⸢an-da⸣ ⸢ap-pa-an⸣-z[i]1 ¬¬¬`
+  - A Vs. 1': `⸢li-la-u-wa-ar-ra⸣ ⸢an-da⸣ ⸢ap-pa-an⸣-z[i] ¬¬¬`
 
 ## §2
 
 **2** `INA U4.5.KAM=ma mugāuwar=pat`
-  - A Vs. 2': `I-NA U4.5.KAM-ma mu-ga-a-u-wa-ar-pát2 ¬¬¬`
+  - A Vs. 2': `I-NA U4.5.KAM-ma mu-ga-a-u-wa-ar-pát ¬¬¬`
 
 ## §3
 
@@ -36,11 +36,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## §6
 
 **7** `ḫaštai=ma tūwaza kuit KUR-az udan`
-  - A Vs. 7': `ḫa-aš-ta-i-ma tu-u-wa-za ku-it KUR-az ú-da-an3`
+  - A Vs. 7': `ḫa-aš-ta-i-ma tu-u-wa-za ku-it KUR-az ú-da-an`
 **8** `nu kuitman U4.KAM{ḪI.A} mukišnaš`
   - A Vs. 8': `nu ku-it-ma-an U4.KAM{ḪI.A} mu-kiš-na-aš`
 **9** `nu=šši U4.KAM-tili SISKUR kišan peškanz[i]`
-  - A Vs. 9': `nu-uš-ši (Rasur) U4.KAM-ti-li SISKUR kiš-an pé-eš-kán-z[i]4 ¬¬¬`
+  - A Vs. 9': `nu-uš-ši (Rasur) U4.KAM-ti-li SISKUR kiš-an pé-eš-kán-z[i] ¬¬¬`
 
 ## §7
 
@@ -60,32 +60,32 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **15** `[nu=war=a]t=ši āra ēšdu`
   - A Rs. 2: `[nu-wa-ra-a]t-ši a-a-ra e-eš-du`
 **16** `[x x x x]=kan 8 UDU akkantaš ZI-ni BAL-t[i]`
-  - A Rs. 3: `[x x x x]-kán 8 UDU ak-kán-ta-aš ZI-ni BAL-t[i]5 ¬¬¬`
+  - A Rs. 3: `[x x x x]-kán 8 UDU ak-kán-ta-aš ZI-ni BAL-t[i] ¬¬¬`
 
 ## §9
 
 **17** `lukkatti=ma 1 UDU ANA {D}UTU DINGIR{MEŠ} ŠAMÊ=ia BAL-ti`
-  - A Rs. 4: `lu-uk-kat-ti-ma 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-ME-E-ia BAL-ti6`
+  - A Rs. 4: `lu-uk-kat-ti-ma 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-ME-E-ia BAL-ti`
 **18** `1 UDU=ma=kan taknaš {D}UTU-i {D}allāni taknašš=a DINGIR{MEŠ}-aš BAL-ti`
   - A Rs. 5: `1 UDU-ma-kán ták-na-aš {D}UTU-i {D}al-la-a-ni ták-na-aš-ša DINGIR{MEŠ}-aš BAL-ti`
 **19** `1 UDU=ma=kan ANA {D}āra BAL-ti`
   - A Rs. 7: `1 UDU-ma-kán A-NA {D}a-a-ra BAL-ti`
 **20** `1 GU4 āšgaš=ma=kan 8 UDU=ia akkantaš ZI-ni BAL-ti`
-  - A Rs. 8: `1 GU4 a-aš-ga-aš-ma-kán 8 UDU-ia ak-kán-ta-aš ZI-ni BAL-ti7`
+  - A Rs. 8: `1 GU4 a-aš-ga-aš-ma-kán 8 UDU-ia ak-kán-ta-aš ZI-ni BAL-ti`
 
 ## §10
 
 **21** `INA U4.3.KAM=ma 1 UDU ANA {D}UTU DINGIR{MEŠ} ŠAMÊ=ia 1 UDU=ma=kan taknaš {D}UTU-i {D}allāni taknašš=a DINGIR{MEŠ}-aš BAL-ti`
-  - A Rs. 9: `I-NA U4.3.KAM-ma 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-ME-E-ia8 1 UDU-ma-kán ták-na-aš {D}UTU-i {D}al-la-a-ni ták-na-aš-ša DINGIR{MEŠ}-aš BAL-ti`
+  - A Rs. 9: `I-NA U4.3.KAM-ma 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-ME-E-ia 1 UDU-ma-kán ták-na-aš {D}UTU-i {D}al-la-a-ni ták-na-aš-ša DINGIR{MEŠ}-aš BAL-ti`
 **22** `1 UDU=ma=kan ANA {D}āra B[AL-ti]`
-  - A Rs. 11: `1 UDU-ma-kán A-NA {D}a-a-ra B[AL-ti]9`
+  - A Rs. 11: `1 UDU-ma-kán A-NA {D}a-a-ra B[AL-ti]`
 **23** `1 GU4 NIGA=ma=kan 8 UDU=ia akkantaš ZI-ni BAL[-ti]`
-  - A Rs. 12: `1 GU4 NIGA-ma-kán 8 UDU-ia ak-kán-ta-aš ZI-ni BAL[-ti]10 ¬¬¬`
+  - A Rs. 12: `1 GU4 NIGA-ma-kán 8 UDU-ia ak-kán-ta-aš ZI-ni BAL[-ti] ¬¬¬`
 
 ## §11
 
 **24** `INA U4.4.KAM=ma=kan 1 UDU ANA {D}UTU DINGIR{MEŠ} ŠAMÊ[=ia ] 1 UDU ANA {D}allāni taknaš {D}UTU-i taknašš=a [DINGIR{MEŠ}-aš] 1 UDU ANA {D}āra 1 GU4 āšgaš 8 UDU ŠÀ x[ … ] akkantaš ZI-ni [BAL-ti]`
-  - A Rs. 13: `I-NA U4.4.KAM-ma-kán 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-ME-⸢E⸣[-ia ] 1 UDU A-NA {D}al-la-a-ni ták-na-aš {D}UTU-i ták-na-aš-ša [DINGIR{MEŠ}-aš]11 1 UDU A-NA {D}a-a-ra 1 GU4 a-aš-ga-aš 8 UDU ŠÀ x[ … ] ak-kán-ta-aš ZI-ni [BAL-ti] ¬¬¬`
+  - A Rs. 13: `I-NA U4.4.KAM-ma-kán 1 UDU A-NA {D}UTU DINGIR{MEŠ} ŠA-ME-⸢E⸣[-ia ] 1 UDU A-NA {D}al-la-a-ni ták-na-aš {D}UTU-i ták-na-aš-ša [DINGIR{MEŠ}-aš] 1 UDU A-NA {D}a-a-ra 1 GU4 a-aš-ga-aš 8 UDU ŠÀ x[ … ] ak-kán-ta-aš ZI-ni [BAL-ti] ¬¬¬`
 
 ## §12 
 

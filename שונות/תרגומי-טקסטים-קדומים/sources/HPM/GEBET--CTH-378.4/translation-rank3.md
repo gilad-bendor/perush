@@ -6,11 +6,11 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** Götter, meine Herren: stolzer Wettergott, (ihr) beiden Herren von Lanta, Iyarri, Götter von Ḫatti, Götter von Arinna, Götter von Zippalanda, Götter von Tuwanuwa, Götter von Ḫupišna, Götter von Durmitta, Götter von Ankuwa, Götter von Šamuḫa, Wettergott von Šarišša, Götter von Šarišša, Götter von Ḫurma, Götter von Ḫanḫana, Götter von Karaḫna, Götter von Ellaya, Kamrušepa von Taniwanda, Götter von Zarruiša, Wettergott von Liḫz[i]na, Schutzgott der Truppe des Vater der Majestät, der in Maraššantiya (ist), Uliliyašši von Parmanna, Götter von Kattil[a], Wettergott von Ḫašuna, Götter von Muwa[nu], Götter von Zazziša, Telipinu-Gottheiten der Häuser (der Gottheit) [ ... , die] im Inneren des Landes zerstört (worden sind), Götter von Šalpa, Wettergott von Ar-[ ... ]1.
+**1** Götter, meine Herren: stolzer Wettergott, (ihr) beiden Herren von Lanta, Iyarri, Götter von Ḫatti, Götter von Arinna, Götter von Zippalanda, Götter von Tuwanuwa, Götter von Ḫupišna, Götter von Durmitta, Götter von Ankuwa, Götter von Šamuḫa, Wettergott von Šarišša, Götter von Šarišša, Götter von Ḫurma, Götter von Ḫanḫana, Götter von Karaḫna, Götter von Ellaya, Kamrušepa von Taniwanda, Götter von Zarruiša, Wettergott von Liḫz[i]na, Schutzgott der Truppe des Vater der Majestät, der in Maraššantiya (ist), Uliliyašši von Parmanna, Götter von Kattil[a], Wettergott von Ḫašuna, Götter von Muwa[nu], Götter von Zazziša, Telipinu-Gottheiten der Häuser (der Gottheit) [ ... , die] im Inneren des Landes zerstört (worden sind), Götter von Šalpa, Wettergott von Ar-[ ... ].
 
 ## § 2
 
-**2** Götter, meine Herren, ich hier, M[urš]ili, euer Priester, habe mich vor euch verneigt2.
+**2** Götter, meine Herren, ich hier, M[urš]ili, euer Priester, habe mich vor euch verneigt.
 **3** In welcher Angelegenheit ich mich vor euch verne[igt habe],
 **4** hö[rt] mich!
 **5** Haltet [mir (euer) Ohr] hin
@@ -18,20 +18,20 @@ Licence: CC BY-SA 4.0.
 
 ## § 3
 
-**7** (Ihr) Götter, [m]eine Herren, früher wart ihr [ ... ] z[u]gewandt.3
-**8** Ihr habt die Menschheit [nicht] ausgedörrt.4
+**7** (Ihr) Götter, [m]eine Herren, früher wart ihr [ ... ] z[u]gewandt.
+**8** Ihr habt die Menschheit [nicht] ausgedörrt.
 **9** Die Menschheit [war] zahlreich,
-**10** auch eure, der Götter5, Dien[e]r, w[aren] viele.
+**10** auch eure, der Götter, Dien[e]r, w[aren] viele.
 **11** Sie stell[ten] (euch) Göttern, [me]inen [He]rren, Dickbrot (und) Gu[ss- ... ] auf.
-**12** (Ihr) Götter, Herren, habt [ ... ] der Menschheit (nun) euren6 R[ücke]n zugekeh[rt].
-**13** Und danach7 wurde das Land Ḫatt[i un]ter der Herrschaft [meines] Großvaters [ ... ] bedrä[n]gt.
+**12** (Ihr) Götter, Herren, habt [ ... ] der Menschheit (nun) euren R[ücke]n zugekeh[rt].
+**13** Und danach wurde das Land Ḫatt[i un]ter der Herrschaft [meines] Großvaters [ ... ] bedrä[n]gt.
 **14** Und [ … ging d]urch den Feind zu[grunde],
 **15** [ …] ging ebenso durch die Seuche zugr[unde],
 **16** [und die Bevöl]kerung wurde we[nig].
 **17** Auch eure, der Gött[er, Diener wu]rden [we]nig.
-**18** Welche eure, der Götter, meiner Her[re]n, Temp[el], [vorhanden waren],8
+**18** Welche eure, der Götter, meiner Her[re]n, Temp[el], [vorhanden waren],
 **19** wessen Diener aber zugrunde ging,
-**20** wer ab[er] der Gotthe[it] (Dat.) zugrunde ging,9
+**20** wer ab[er] der Gotthe[it] (Dat.) zugrunde ging,
 **21** die Kulthandlungen der Götter [kamen] völlig zum Erl[iegen],
 **22** und [kei]ner führ[te] sie für euch aus.
 
@@ -52,17 +52,17 @@ Licence: CC BY-SA 4.0.
 
 ## § 5
 
-**35** Später10, damals11 als mein Vater nach Ägypten z[og],
+**35** Später, damals als mein Vater nach Ägypten z[og],
 **36** wurde von dem Tag Ägyptens an die Seuche im Inneren des Land[es Ḫatti] beständig.
 **37** Und seit jener Ze[i]t stirbt das Land Ḫatti dahin.
-**38** [Mein] Vater versuchte12, (es) durch ein Orakel zu ermitteln.
-**39** EUCH13 Götter, (meine) Herren, fand er dur[ch] die Orakelanf[ra]ge [nic]ht.
-**40** Auch [I]CH habe versucht14, (es) von euch durch ein Orakel zu ermitteln.
+**38** [Mein] Vater versuchte, (es) durch ein Orakel zu ermitteln.
+**39** EUCH Götter, (meine) Herren, fand er dur[ch] die Orakelanf[ra]ge [nic]ht.
+**40** Auch [I]CH habe versucht, (es) von euch durch ein Orakel zu ermitteln.
 **41** Und EUCH, (ihr) Götter, meine Herren, fand auch ich durch die Orakelanfrage nicht.
 
 ## § 6
 
-**42** ZERSTÖRT15. ZERSTÖRT. ZERSTÖRT. ZERSTÖRT. BESCHÄDIGT.
+**42** ZERSTÖRT. ZERSTÖRT. ZERSTÖRT. ZERSTÖRT. BESCHÄDIGT.
 
 ## § 7
 
@@ -72,13 +72,13 @@ Licence: CC BY-SA 4.0.
 ## § 8
 
 **45** Was das betrifft, dass (ihr) Götter, meine Herren, nicht [ ... ]
-**46** und dass euch jetzt aber17 die Augen [ ... ]:
+**46** und dass euch jetzt aber die Augen [ ... ]:
 **47** ich habe euch schon [fr]üher kennengel[er]nt.
 **48** Ich [werde ... ] wieder herst[ell]en.
 **49** Welchem [Gott ein Tempel] gehört (scil. zusteht),
 **50** ein T[em]pel aber ihm nicht (vorhanden) ist,
-**51** i[hm] werde ich wi[eder] [einen Tempel] herstellen.18
-**52** Welchem Go[tt] aber [ ... ],19
+**51** i[hm] werde ich wi[eder] [einen Tempel] herstellen.
+**52** Welchem Go[tt] aber [ ... ],
 **53** ich werde i[hm] wieder einen Tempel bauen.
 **54** Welche[r Gott] ganz zerstört (ist),
 **55** früher aber als Statue (vorhanden) w[ar],
@@ -89,7 +89,7 @@ Licence: CC BY-SA 4.0.
 **60** [ ... ]-te.
 **61** Au[ch] jetzt [ ... ].
 **62** [ ... ] gleich wie [ ... ].
-**63** Seither20 li[b]ier[ ... ].
+**63** Seither li[b]ier[ ... ].
 
 ## § 9'
 
@@ -134,7 +134,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 15'''
 
-**87** oder ich habe si[e]22 de[n Göttern], mei[nen Herren,] aber mittels des Landes oder mittels der Fuß- (und) Wagentruppen wieder hergestellt.23
+**87** oder ich habe si[e] de[n Göttern], mei[nen Herren,] aber mittels des Landes oder mittels der Fuß- (und) Wagentruppen wieder hergestellt.
 **88** Wenn ich die Götter (nun) wie[der] in Ordnung b[ri]nge,
 **89** was das betrifft, dass mir jetzt aber Haus, Land, Fuß- (und) Wagentruppen s[t]erben:
 **90** Wodurch soll ich EUCH, (ihr) Götter, wieder in Ordnung bringen?
@@ -149,19 +149,19 @@ Licence: CC BY-SA 4.0.
 **93** Was das betrifft, dass er/es stirbt:
 **94** Wodurch werde ich ZERSTÖRT ZERSTÖRT wieder in Ordnung bringen?
 **95** Aus diesem (Grunde) ZERSTÖRT nehmt, (ihr) Götter, mir (gegenüber) eine gütige Gesinnung an!
-**96** Und wendet euch mir zu!24
+**96** Und wendet euch mir zu!
 **97** Schickt die Seuche aus dem [Land]e wieder fort!
 **98** In den Städten, in denen gestorben wird,
 **99** soll es gut werden!
 **100** In die Städte, in denen es g[ut geworden ist],
-**101** soll die Seuche nicht wieder komm[en]!25
-**102** [Und] auch zu [m]ir in (meinem) Sinn [ ... ] wieder folgendermaßen:26
+**101** soll die Seuche nicht wieder komm[en]!
+**102** [Und] auch zu [m]ir in (meinem) Sinn [ ... ] wieder folgendermaßen:
 **103** [„ ... ] jene (schlimme) Angelegenheit der Gottheit (ist) wa[hr].
-**104** [ ... ] mein Vater [durch] eine Orakelanfrage [ ... ].27
+**104** [ ... ] mein Vater [durch] eine Orakelanfrage [ ... ].
 **105** [ ... ]
 **106** Erfuhr IC[H] sie aber nicht [ ... ]?
 **107** Das Land Ḫat[ti ... ].
-**108** [ ... ] sie [durch] eine Orakelanfrage [ ... ].“28
+**108** [ ... ] sie [durch] eine Orakelanfrage [ ... ].“
 **109** [ ... F]all darleg-[ ... ].
 **110** [ ... ]
 **111** [ ... ]

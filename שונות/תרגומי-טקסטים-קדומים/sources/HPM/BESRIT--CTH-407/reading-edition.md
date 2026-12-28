@@ -26,7 +26,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **7** `maḫḫan n=aš=kan IŠTU ZAG KUR {LÚ}KÚR arḫ[a iyattari]`
   - A Obv. i 6: `⸢ma⸣-aḫ-ḫa-an na-aš-kán IŠ-TU ZAG KUR ⸢{LÚ}KÚR⸣ ar-ḫ[a i-ya-at-ta-ri]`
 **8** `[Š]A KUR-TI 1 {LÚ}ŠU.DAB 1 MUNUS-TUM=ya appanzi`
-  - A Obv. i 7: `[Š]A <A> KUR-TI1 1 {LÚ}ŠU.DAB 1 MUNUS-TUM-ya ap-pa-an-zi`
+  - A Obv. i 7: `[Š]A <A> KUR-TI 1 {LÚ}ŠU.DAB 1 MUNUS-TUM-ya ap-pa-an-zi`
 **9** `nu LUG[AL-uš kuedani KASKAL-ši] IŠTU KUR {LÚ}KÚR uit`
   - A Obv. i 7: `nu LUG[AL-uš ku-e-da-ni KASKAL-ši] IŠ-TU KUR {LÚ}KÚR ú-it`
 **10** `nu=kan LUGAL-uš apēdani KASKAL-ši ti[yazi]`
@@ -96,14 +96,14 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **39** `n=at=kán ANA ZÍZ x[ … ]`
   - A Obv. i 32: `na-at-kán A-NA ZÍZ x[ … ]`
 **40** `[nu GU4.MAḪ a]šušantan [ … ]`
-  - A Obv. i 33: `[nu GU4.MAḪ a]-šu-ša-an-ta-an ----2 x[ … ]`
+  - A Obv. i 33: `[nu GU4.MAḪ a]-šu-ša-an-ta-an ---- x[ … ]`
 **41** `[nu k]išša[n m]emai`
   - A Obv. i 34: `[nu kiš-an m]e-ma-i`
   - B Obv. 2': `[ … k]i-is-sa-a[n … ]`
 **42** `kuiš=wa DINGIR-LUM kū[ruras kī ÚŠ-an DÙ-at]`
   - A Obv. i 34: `ku-iš-wa DINGIR-LUM ku-u-[ru-ra-aš ki-i ÚŠ-an DÙ-at]`
 **43** `[nu=war=aš m]ān DINGIR-LIM LÚ nu=wa=tta [GU4.MAḪ unuwa]ndan ašuša[n]tan mālantan AD[DIN]`
-  - A Obv. i 35: `[nu-wa-ra-aš m]a-a-an DINGIR-LIM LÚ nu-wa-at-ta [GU4.MAḪ ú-nu-wa-an-da-an] [a-šu-ša-an-]ta-an ma-a-la-an-ta-an3 AD[-DIN]`
+  - A Obv. i 35: `[nu-wa-ra-aš m]a-a-an DINGIR-LIM LÚ nu-wa-at-ta [GU4.MAḪ ú-nu-wa-an-da-an] [a-šu-ša-an-]ta-an ma-a-la-an-ta-an AD[-DIN]`
   - B Obv. 3': `nu-wa-ra-aš ma-a[-an … -a]n-da-an a-šu-ša[-… ]`
 **44** `[nu=wa=ká]n zik DINGIR-L[IM LÚ parā] galanganza ēš`
   - A Obv. i 36: `[nu-wa-kán zi-ik DINGIR-LIM LÚ] [pa-ra-a] ga-la-an-ga-an-za e-eš`
@@ -112,23 +112,25 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Obv. i 37: `nu-w[a ki-i ÚŠ-an ka-a-aš GU4.MAḪ] {Obv.} {i} {38} [EGIR-pa] I-NA KUR {LÚ}KÚR pé-e-da-ú`
   - B Obv. 6': `[ … ]x GU4.MAḪ EGIR[-`
 **46** `[ANA LUGAL=ma=wa ANA DUMU{MEŠ}.]LUGAL EN{MEŠ} ANA KARAŠ U ANA K[UR {URU}ḪATTI anda aššuli namma nešḫut]`
-  - A Obv. i 38: `[A-NA LUGAL-ma-wa A-NA DUMU{MEŠ}.LUGAL] [E]N{MEŠ} A-NA KARAŠ Ù!4 A-NA K[UR {URU}ḪA-AT-TI an-da aš-šu-li nam-ma ne-eš15-ḫu-ut] ¬¬¬`
+  - A Obv. i 38: `[A-NA LUGAL-ma-wa A-NA DUMU{MEŠ}.LUGAL] [E]N{MEŠ} A-NA KARAŠ Ù! A-NA K[UR {URU}ḪA-AT-TI an-da aš-šu-li nam-ma ne-eš15-ḫu-ut] ¬¬¬`
   - B Obv. 7': `[ … ].LUGAL ⸢EN{MEŠ}⸣ [ … ]`
 
 ## §5
 
 **47** `EGIR-anda=ma UDU.ÁŠ.MUNUS.GÀR unu[wantan …] anda ŠA DINGIR MUNUS-TUM memai [QĀTAMMA=pat]`
-  - A Obv. i 40: `EGIR-an-da-ma UDU.ÁŠ.MUNUS.GÀR ú-nu-[wa-an-ta-an …] an-da ŠA DINGIR MUNUS5-TUM me-ma-i [QA-TAM-MA-pát] ¬¬¬`
+  - A Obv. i 40: `EGIR-an-da-ma UDU.ÁŠ.MUNUS.GÀR ú-nu-[wa-an-ta-an …] an-da ŠA DINGIR MUNUS-TUM me-ma-i [QA-TAM-MA-pát] ¬¬¬`
 
 ## §6
 
 **48** `namma GU4.MAḪ ašušant[an UDU.ÁŠ.MUNUS.GÀR=ya ANA {LÚ}ŠU.DAB] MUNUS-TI-ya peran ḫuinuw[anzi ]`
-  - A Obv. i 42: `nam-ma GU4.MAḪ6 a-šu-ša-an-ta-[an UDU.ÁŠ.MUNUS.GÀR-ya A-NA {LÚ}ŠU.DAB] MUNUS-TI-ya pé-ra-an ḫu-i-nu-w[a-an-zi …] ¬¬¬`
+  - A Obv. i 42: `nam-ma GU4.MAḪ a-šu-ša-an-ta-[an UDU.ÁŠ.MUNUS.GÀR-ya A-NA {LÚ}ŠU.DAB] MUNUS-TI-ya pé-ra-an ḫu-i-nu-w[a-an-zi …] ¬¬¬`
 
 ## §7
 
 **49** `EGIR-anda=ma namm[a …]`
-  - A Obv. i 44: `EGIR-an-ta-ma7 nam-m[a … ] (traces) 8 ¬¬¬`
+  - A Obv. i 44: `EGIR-an-ta-ma nam-m[a … ] (traces) ¬¬¬`
+  - ? : `(break)`
+  - ? : `(Gap of unknown lenght)`
 
 ## §8'
 
@@ -139,13 +141,13 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **52** `[ … ] pēda[u …]`
   - A Obv. ii 2': `[ … ] pé-e-da-[ú …]`
 **53** `[ … ] āššu nam[ma … ]`
-  - A Obv. ii 4': `[ … ] ⸢a-aš⸣-šu nam-[ma … ] ¬¬¬9`
+  - A Obv. ii 4': `[ … ] ⸢a-aš⸣-šu nam-[ma … ] ¬¬¬`
 
 ## Colophon
 
 **54** `[ … ] ANA TUPPI 2 SÍSKUR [aniyan]`
   - A l.e. 1: `[ … ] A-NA TUP-PÍ 2 SÍSKUR [a-ni-ya-an]`
 **55** `[1-EN SÍSKU]R ŠA {m}Puliša`
-  - A l.e. 2: `[1-EN SÍSKU]R ŠA {m}Pu-li-ša10`
+  - A l.e. 2: `[1-EN SÍSKU]R ŠA {m}Pu-li-ša`
 **56** `[ 1-EN SÍS]KUR ŠA {f}Ummaya [ … ]`
   - A l.e. 3: `[ 1-EN SÍS]KUR ŠA {f}Um-ma-ya [ … ]`

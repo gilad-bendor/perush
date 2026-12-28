@@ -74,7 +74,7 @@
 "n": "1",
 "sec": "§ 1'",
 "hl": "",
-"master": "n[u ... ]1",
+"master": "n[u ... ]",
 "words": [],
 "mss": [
 [
@@ -112,10 +112,10 @@
 [
 "A",
 "Vs. 2'",
-"n[u-za-kán … ] da-m[a-a]t2-ta na-iš"
+"n[u-za-kán … ] da-m[a-a]t-ta na-iš"
 ]
 ],
-"tr": "(er) hat [seine Augen zur Seite] woan[d]ershin gewendet.1",
+"tr": "(er) hat [seine Augen zur Seite] woan[d]ershin gewendet.",
 "trlang": "DE"
 },
 {
@@ -131,7 +131,7 @@
 "nu A-NA {m}kán-li i-ya-u-wa Ú-UL pa-⸢a-i⸣"
 ]
 ],
-"tr": "Dem Kantuzili2 (über)gibt3 er nicht das Handeln4.",
+"tr": "Dem Kantuzili (über)gibt er nicht das Handeln.",
 "trlang": "DE"
 },
 {
@@ -195,20 +195,20 @@
 "n[u-uš-ši] ŠA {m}⸢kán⸣-tu-zi-li ut-ta-a-ar-⸢še⸣-et a-ap-pa tar-ku-mi-ya-i¬¬¬"
 ]
 ],
-"tr": "Übermittle5 [ihm] seine, des Kantuzili, Worte!6",
+"tr": "Übermittle [ihm] seine, des Kantuzili, Worte!",
 "trlang": "DE"
 },
 {
 "n": "9",
 "sec": "§ 2'",
 "hl": "",
-"master": "ammel3 DINGIR-YA kwit=mu=z(a) AMA-YA ḫāšta",
+"master": "ammel DINGIR-YA kwit=mu=z(a) AMA-YA ḫāšta",
 "words": [],
 "mss": [
 [
 "A",
 "Vs. 6'",
-"am-me-⸢el⸣ DINGIR-YA ku-it-mu-za AMA-YA ḫa-a-aš4-ta"
+"am-me-⸢el⸣ DINGIR-YA ku-it-mu-za AMA-YA ḫa-a-aš-ta"
 ]
 ],
 "tr": "Mein Gott, was das betrifft, dass meine Mutter mich gebar:",
@@ -227,7 +227,7 @@
 "nu-mu am-me-el DINGIR-YA ša-al-la-nu-uš"
 ]
 ],
-"tr": "du, mein Gott, zogst mich groß.7",
+"tr": "du, mein Gott, zogst mich groß.",
 "trlang": "DE"
 },
 {
@@ -240,10 +240,10 @@
 [
 "A",
 "Vs. 6'",
-"nu-mu-uš-ša-[an5 … ] iš-ḫi-⸢eš⸣-ša-mi-it-ta zi-ik-pát DINGIR-YA"
+"nu-mu-uš-ša-[an … ] iš-ḫi-⸢eš⸣-ša-mi-it-ta zi-ik-pát DINGIR-YA"
 ]
 ],
-"tr": "DU8, mein Gott, (bist) [mein Name] und meine (soziale) Bindung9.10",
+"tr": "DU, mein Gott, (bist) [mein Name] und meine (soziale) Bindung.",
 "trlang": "DE"
 },
 {
@@ -259,7 +259,7 @@
 "nu-mu-kán a-aš-ša-u-aš an-tu-uḫ-ša-aš an-da zi-ik-pát [ … ] ḫar-ap-ta"
 ]
 ],
-"tr": "DU[, mein Gott,] hast mich mit guten Menschen verbunden.11",
+"tr": "DU[, mein Gott,] hast mich mit guten Menschen verbunden.",
 "trlang": "DE"
 },
 {
@@ -275,7 +275,7 @@
 "in-na-ra-a-u-wa-⸢an⸣-ti-⸢ma⸣-mu pé-e-di i-⸢ya⸣-u-wa zi-ik-pát DINGIR-YA ma-ni-ya-aḫ-ta"
 ]
 ],
-"tr": "An einen starken Ort aber hast DU, mein Gott, mein Handeln gelenkt.12",
+"tr": "An einen starken Ort aber hast DU, mein Gott, mein Handeln gelenkt.",
 "trlang": "DE"
 },
 {
@@ -296,7 +296,7 @@
 "[ ... ] ⸢ARAD⸣-[KA … ]"
 ]
 ],
-"tr": "Mein Gott, du ha[st mich], den Kantuzili, zu deinem Diener, (Diener) deines Körpers (und) deiner Seele ernannt.13",
+"tr": "Mein Gott, du ha[st mich], den Kantuzili, zu deinem Diener, (Diener) deines Körpers (und) deiner Seele ernannt.",
 "trlang": "DE"
 },
 {
@@ -317,7 +317,7 @@
 "[ ... na]-at-[ta … ]"
 ]
 ],
-"tr": "Welche Gnade meines Gottes kenne ich sei[t (meiner) K]indheit nicht?14",
+"tr": "Welche Gnade meines Gottes kenne ich sei[t (meiner) K]indheit nicht?",
 "trlang": "DE"
 },
 {
@@ -345,7 +345,7 @@
 "n": "17",
 "sec": "§ 3'",
 "hl": "",
-"master": "kwit=a6 imma miešḫati",
+"master": "kwit=a imma miešḫati",
 "words": [],
 "mss": [
 [
@@ -359,7 +359,7 @@
 "[ ... mi-eš-ḫ]a-t[i]"
 ]
 ],
-"tr": "Was aber gar das betrifft, dass ich gedieh:15",
+"tr": "Was aber gar das betrifft, dass ich gedieh:",
 "trlang": "DE"
 },
 {
@@ -393,7 +393,7 @@
 [
 "A",
 "Vs. 12'",
-"nu ⸢A!?-NA⸣ DINGIR-YA Ú-UL7 ku-uš-ša-an-ka li-in-ku-un"
+"nu ⸢A!?-NA⸣ DINGIR-YA Ú-UL ku-uš-ša-an-ka li-in-ku-un"
 ],
 [
 "B",
@@ -401,7 +401,7 @@
 "[ ... li-i]n-ku-u[n]"
 ]
 ],
-"tr": "Niemals habe ich bei meinem Gott einen Meineid geleistet.16",
+"tr": "Niemals habe ich bei meinem Gott einen Meineid geleistet.",
 "trlang": "DE"
 },
 {
@@ -422,7 +422,7 @@
 "[ ... ]"
 ]
 ],
-"tr": "Einen Eid habe ich auch niemals verletzt.17",
+"tr": "Einen Eid habe ich auch niemals verletzt.",
 "trlang": "DE"
 },
 {
@@ -443,7 +443,7 @@
 "[ ... n]a-at-[ta _ _ ]"
 ]
 ],
-"tr": "Was aber von dem meinem Gott Heiligen mir nicht zu essen erlaubt (ist),18",
+"tr": "Was aber von dem meinem Gott Heiligen mir nicht zu essen erlaubt (ist),",
 "trlang": "DE"
 },
 {
@@ -485,14 +485,14 @@
 "[ ... pa-ap-ra]-aḫ-ḫu-u[n]"
 ]
 ],
-"tr": "Ich habe mir meinen Körper nicht verunreinigt!19",
+"tr": "Ich habe mir meinen Körper nicht verunreinigt!",
 "trlang": "DE"
 },
 {
 "n": "24",
 "sec": "§ 4'",
 "hl": "",
-"master": "GU4-un=a=šta8 ḫāliaz āppa UL kuššanka karšun",
+"master": "GU4-un=a=šta ḫāliaz āppa UL kuššanka karšun",
 "words": [],
 "mss": [
 [
@@ -506,7 +506,7 @@
 "[ ... na-at-t]a ku-u[š-ša-an-ka _ _ _ ]"
 ]
 ],
-"tr": "Ein Rind aber20 habe ich nie von seiner Hürde wieder getrennt.21",
+"tr": "Ein Rind aber habe ich nie von seiner Hürde wieder getrennt.",
 "trlang": "DE"
 },
 {
@@ -519,7 +519,7 @@
 [
 "A",
 "Vs. 15'",
-"UDU-un-<na->aš!?9-ta a-ša-ú-na-az EGIR-pa KI.MIN"
+"UDU-un-<na->aš!?-ta a-ša-ú-na-az EGIR-pa KI.MIN"
 ],
 [
 "B",
@@ -590,7 +590,7 @@
 "[wa-a-tar-m]a-az NINDA ⸢ú⸣-[e-mi-ya-nu-un]"
 ]
 ],
-"tr": "Wasser aber22 habe ich für mich gefunden",
+"tr": "Wasser aber habe ich für mich gefunden",
 "trlang": "DE"
 },
 {
@@ -611,7 +611,7 @@
 "[ ... ] ¬¬¬"
 ]
 ],
-"tr": "und habe ich es niemals für mich allein getrunken.23",
+"tr": "und habe ich es niemals für mich allein getrunken.",
 "trlang": "DE"
 },
 {
@@ -653,7 +653,7 @@
 "nu tu-el [ … ]"
 ]
 ],
-"tr": "würde ich da nicht durch dein, des Gottes, Wort gesunden?24",
+"tr": "würde ich da nicht durch dein, des Gottes, Wort gesunden?",
 "trlang": "DE"
 },
 {
@@ -690,14 +690,14 @@
 "[nu t]u-el ši-ú-[na-aš … ]"
 ]
 ],
-"tr": "würde ich da nicht durch dein, des Gottes, Wort kräftig?25",
+"tr": "würde ich da nicht durch dein, des Gottes, Wort kräftig?",
 "trlang": "DE"
 },
 {
 "n": "34",
 "sec": "§ 5'",
 "hl": "",
-"master": "ḫwišwatar=m(u)=apa10 anda ḫingani ḫaminkan",
+"master": "ḫwišwatar=m(u)=apa anda ḫingani ḫaminkan",
 "words": [],
 "mss": [
 [
@@ -730,9 +730,14 @@
 "B",
 "11'",
 "⸢ḫi⸣-i[n-ga-na-ma-pa … ]"
+],
+[
+"?",
+"",
+"Text in Exemplar B bricht ab."
 ]
 ],
-"tr": "Der Tod aber (ist) mir auch mit dem Leben verbunden.26",
+"tr": "Der Tod aber (ist) mir auch mit dem Leben verbunden.",
 "trlang": "DE"
 },
 {
@@ -796,7 +801,7 @@
 "ma-na-aš-ta ma-a-an [a]n-tu-wa-aḫ-ḫa-aš i-da-a-lu-wa i-na-an ar-ta"
 ]
 ],
-"tr": "(selbst) wenn ein Übel27 für den [M]enschen, eine Krankheit, bestünde,",
+"tr": "(selbst) wenn ein Übel für den [M]enschen, eine Krankheit, bestünde,",
 "trlang": "DE"
 },
 {
@@ -812,14 +817,14 @@
 "ma-na-at-⸢ši⸣ na-at-ta kat-ta-wa-tar ¬¬¬"
 ]
 ],
-"tr": "(dann wäre) das kein Gegenstand der Anklage für ihn.28",
+"tr": "(dann wäre) das kein Gegenstand der Anklage für ihn.",
 "trlang": "DE"
 },
 {
 "n": "41",
 "sec": "§ 6'",
 "hl": "",
-"master": "[kinun]=a=mu=z(a) ammel11 DINGIR-YA ŠÀ-ŠU ZI-ŠU ḫūmantet kardit kīnuddu",
+"master": "[kinun]=a=mu=z(a) ammel DINGIR-YA ŠÀ-ŠU ZI-ŠU ḫūmantet kardit kīnuddu",
 "words": [],
 "mss": [
 [
@@ -828,7 +833,7 @@
 "[ki-nu-n]a-mu-za am-me-el DINGIR-YA ŠÀ-ŠU ZI-ŠU ḫu-u-ma-an-⸢te-et⸣ kar-di-it ki-i-nu-ud-du"
 ]
 ],
-"tr": "[Jetzt]29 aber soll mein Gott mir sein Innerstes (und) seine Seele offenbaren mit ganzem Herzen!30",
+"tr": "[Jetzt] aber soll mein Gott mir sein Innerstes (und) seine Seele offenbaren mit ganzem Herzen!",
 "trlang": "DE"
 },
 {
@@ -844,7 +849,7 @@
 "nu-mu wa-aš-du-ul-mi-it [te-e-ed-d]u"
 ]
 ],
-"tr": "Er soll mir meine Vergehen31 [benenn]en,",
+"tr": "Er soll mir meine Vergehen [benenn]en,",
 "trlang": "DE"
 },
 {
@@ -860,7 +865,7 @@
 "ne-za-an ga-né-eš-mi"
 ]
 ],
-"tr": "so dass ich sie erkenne!32",
+"tr": "so dass ich sie erkenne!",
 "trlang": "DE"
 },
 {
@@ -876,7 +881,7 @@
 "na-aš-šu-mu DINGIR-YA za-aš-ḫé-ya me-e-ma-ú"
 ]
 ],
-"tr": "Entweder soll mein Gott zu mir im Traum sprechen!33",
+"tr": "Entweder soll mein Gott zu mir im Traum sprechen!",
 "trlang": "DE"
 },
 {
@@ -1011,23 +1016,28 @@
 "n": "53",
 "sec": "§ 7'",
 "hl": "",
-"master": "[ … taš]numarr=a12 āppa zik=pat ammel DINGIR-YA piški",
+"master": "[ … taš]numarr=a āppa zik=pat ammel DINGIR-YA piški",
 "words": [],
 "mss": [
 [
 "A",
 "Vs. 29'",
 "[ … ta-aš?]-nu-mar-ra a-ap-pa zi-ik-pát am-me-el DINGIR-YA pí-iš-ki ¬¬¬"
+],
+[
+"?",
+"",
+"Ende der Vorderseite von Exemplar A."
 ]
 ],
-"tr": "[ … ] und [Stär]kung34 gib [mir] zurück, DU, mein Gott!",
+"tr": "[ … ] und [Stär]kung gib [mir] zurück, DU, mein Gott!",
 "trlang": "DE"
 },
 {
 "n": "54",
 "sec": "§ 8'",
 "hl": "",
-"master": "[ … {LÚ}SIPAD-ŠUN]U13 zik",
+"master": "[ … {LÚ}SIPAD-ŠUN]U zik",
 "words": [],
 "mss": [
 [
@@ -1036,7 +1046,7 @@
 "[ … {LÚ}SIPAD-ŠU-N]U zi-ik"
 ]
 ],
-"tr": "[... ih]r [Hirte bist] DU.35",
+"tr": "[... ih]r [Hirte bist] DU.",
 "trlang": "DE"
 },
 {
@@ -1052,7 +1062,7 @@
 "nu-ut-ta ḫu-u-ma-an-ti-ya ḫa-lu-ka-aš-ti-⸢iš⸣ [ … ]"
 ]
 ],
-"tr": "Deine36 Botschaft (ist) [angenehm] für jeden.",
+"tr": "Deine Botschaft (ist) [angenehm] für jeden.",
 "trlang": "DE"
 },
 {
@@ -1081,10 +1091,10 @@
 [
 "A",
 "Rs. 2",
-"nu-⸢mu⸣-uš-ša-an ar-ḫa pa!14-⸢aš-ku-ut⸣-ta15"
+"nu-⸢mu⸣-uš-ša-an ar-ḫa pa!-⸢aš-ku-ut⸣-ta"
 ]
 ],
-"tr": "und der mich vernachlässigt hat,37",
+"tr": "und der mich vernachlässigt hat,",
 "trlang": "DE"
 },
 {
@@ -1139,7 +1149,7 @@
 "n": "61",
 "sec": "§ 8'",
 "hl": "",
-"master": "nu=mu genzu [ … ]16",
+"master": "nu=mu genzu [ … ]",
 "words": [],
 "mss": [
 [
@@ -1161,10 +1171,10 @@
 [
 "A",
 "Rs. 4",
-"[ … i-n]a?17-ni pé-ra-an ta-ri-aḫ-ḫu-un ma-li-i[k]-⸢ku⸣-un"
+"[ … i-n]a?-ni pé-ra-an ta-ri-aḫ-ḫu-un ma-li-i[k]-⸢ku⸣-un"
 ]
 ],
-"tr": "[ … ] vor [Krank]heit bin ich müde geworden38 (und) leide.",
+"tr": "[ … ] vor [Krank]heit bin ich müde geworden (und) leide.",
 "trlang": "DE"
 },
 {
@@ -1177,10 +1187,10 @@
 [
 "A",
 "Rs. 4",
-"nu-za nam-ma ⸢Ú⸣-UL ⸢tar⸣-uḫ-mi18"
+"nu-za nam-ma ⸢Ú⸣-UL ⸢tar⸣-uḫ-mi"
 ]
 ],
-"tr": "Ich kann (sie, scil. die Krankheit) nicht mehr (aus eigener Kraft) bezwingen.39",
+"tr": "Ich kann (sie, scil. die Krankheit) nicht mehr (aus eigener Kraft) bezwingen.",
 "trlang": "DE"
 },
 {
@@ -1196,7 +1206,7 @@
 "[ ... -]lu ma-a-aḫ-ḫa-an a-ri-ir-ri-iš-ta"
 ]
 ],
-"tr": "Wie40 er [ ... ] abgeschabt hat,",
+"tr": "Wie er [ ... ] abgeschabt hat,",
 "trlang": "DE"
 },
 {
@@ -1212,7 +1222,7 @@
 "nu-m[u] x [ _ _ _ ]-x-⸢ki⸣ na-it-ta ¬¬¬"
 ]
 ],
-"tr": "hat er m[ir ... ] gewendet41.",
+"tr": "hat er m[ir ... ] gewendet.",
 "trlang": "DE"
 },
 {
@@ -1228,7 +1238,7 @@
 "[ ... ]-x ⸢kat⸣-ta nam-ma ⸢e⸣-ša-ru"
 ]
 ],
-"tr": "[ ... 42] soll (sich) wieder legen!",
+"tr": "[ ... ] soll (sich) wieder legen!",
 "trlang": "DE"
 },
 {
@@ -1260,7 +1270,7 @@
 "[ ... ] ⸢i-na-na⸣-az [a-wa]-⸢an⸣ ar-⸢ḫa⸣ nam-ma ti-it-nu-ut"
 ]
 ],
-"tr": "Entferne [ ... ] wieder aus der Krankheit!43",
+"tr": "Entferne [ ... ] wieder aus der Krankheit!",
 "trlang": "DE"
 },
 {
@@ -1289,7 +1299,7 @@
 [
 "A",
 "Rs. 8",
-"ka-a-š[a-at-t]a? {m}kán-tu-zi-li-iš ARAD-KA [ _ _ _ ]19 ḫal-zi-iḫ-ḫu-un"
+"ka-a-š[a-at-t]a? {m}kán-tu-zi-li-iš ARAD-KA [ _ _ _ ] ḫal-zi-iḫ-ḫu-un"
 ]
 ],
 "tr": "Ich hier, Kantuzili, dein Diener, habe d[ich ... ] gerufen:",
@@ -1328,14 +1338,14 @@
 "[nu-ud-du]-za-ta k[a-a-ša?] me-e-mi-iš-ke-mi ¬¬¬"
 ]
 ],
-"tr": "Ich h[ier] sage [dir] (jetzt)44:",
+"tr": "Ich h[ier] sage [dir] (jetzt):",
 "trlang": "DE"
 },
 {
 "n": "73",
 "sec": "§ 10'",
 "hl": "",
-"master": "{d}UTU-i20 išḫā=mi kāša=z {m}kan(tuzil)iš DINGIR-YA daššanuškē[mi]",
+"master": "{d}UTU-i išḫā=mi kāša=z {m}kan(tuzil)iš DINGIR-YA daššanuškē[mi]",
 "words": [],
 "mss": [
 [
@@ -1344,7 +1354,7 @@
 "⸢{d}UTU⸣-i iš-ḫa-a-mi ka-a-ša-az {m}kán-iš DINGIR-YA ⸢da-aš-ša⸣-nu-uš-k[e]-⸢e⸣-[mi?]"
 ]
 ],
-"tr": "Sonnengott,45 mein Herr, ich hier, Kantuzili, stärk[e] für mich meinen Gott (gerade)46.",
+"tr": "Sonnengott, mein Herr, ich hier, Kantuzili, stärk[e] für mich meinen Gott (gerade).",
 "trlang": "DE"
 },
 {
@@ -1373,7 +1383,7 @@
 [
 "A",
 "Rs. 11",
-"⸢ú-uk⸣-za ni-ku21 {m}kán-iš A-NA DINGIR-YA ku-it i-ya-nu-un"
+"⸢ú-uk⸣-za ni-ku {m}kán-iš A-NA DINGIR-YA ku-it i-ya-nu-un"
 ]
 ],
 "tr": "Habe ICH, Kan(tuzil)i, meinem Gott, etwas getan?",
@@ -1392,7 +1402,7 @@
 "nu ku-⸢it⸣ [wa-aš-ta-aḫ-ḫu-u]n"
 ]
 ],
-"tr": "Worin [hab]e ich [gefrevelt]?47",
+"tr": "Worin [hab]e ich [gefrevelt]?",
 "trlang": "DE"
 },
 {
@@ -1440,7 +1450,7 @@
 "ki-nu-na-at-ta {m}k[án-iš ku-i]t i-ya-nu-un"
 ]
 ],
-"tr": "Jetzt aber, [wa]s habe ich, K[an(tuzil)i], dir getan?48",
+"tr": "Jetzt aber, [wa]s habe ich, K[an(tuzil)i], dir getan?",
 "trlang": "DE"
 },
 {
@@ -1472,7 +1482,7 @@
 "nu {GIŠ}e-el-zi mar-ša-nu-uz-z[i]"
 ]
 ],
-"tr": "und er verfälsch[t] die Waage.49",
+"tr": "und er verfälsch[t] die Waage.",
 "trlang": "DE"
 },
 {
@@ -1488,7 +1498,7 @@
 "[ú-ga A-NA] DINGIR-YA ku-it i-ya-nu-un ¬¬¬"
 ]
 ],
-"tr": "[ICH aber,] was habe ich mein[em] Gott getan?50",
+"tr": "[ICH aber,] was habe ich mein[em] Gott getan?",
 "trlang": "DE"
 },
 {
@@ -1520,7 +1530,7 @@
 "nu-mu pít-tu-li-ya-i pé-ra-an iš-ta-an-za-aš-mi-iš ta-ma-at-ta pé-e-di za-ap-pí-iš-ke-ez-zi"
 ]
 ],
-"tr": "Vor Angst driftet mir meine Seele an einen anderen Ort.51",
+"tr": "Vor Angst driftet mir meine Seele an einen anderen Ort.",
 "trlang": "DE"
 },
 {
@@ -1584,14 +1594,14 @@
 "na-at ši-i-ú-ni-mi tu-uk me-e-mi-iš-ke-mi ¬¬¬"
 ]
 ],
-"tr": "Mein Gott, ich sage es DIR (jetzt)52.",
+"tr": "Mein Gott, ich sage es DIR (jetzt).",
 "trlang": "DE"
 },
 {
 "n": "89",
 "sec": "§ 12'",
 "hl": "",
-"master": "išpanti=mu=ššan22 šašti=mi šānezziš tešḫaš natta ēpzi",
+"master": "išpanti=mu=ššan šašti=mi šānezziš tešḫaš natta ēpzi",
 "words": [],
 "mss": [
 [
@@ -1632,7 +1642,7 @@
 "ki-nu-na-ma-pa [DINGIR-Y]A in-na-ra-⸢u⸣-[wa]-a-ar Ù {d}LAMMA an-da tu-u-ri-ya"
 ]
 ],
-"tr": "-- Jetzt aber spanne, [mei]n [Gott], für mich (deine) Kraft und die Schutzgottheit ein!53",
+"tr": "-- Jetzt aber spanne, [mei]n [Gott], für mich (deine) Kraft und die Schutzgottheit ein!",
 "trlang": "DE"
 },
 {
@@ -1648,7 +1658,7 @@
 "⸢ma⸣-a-an-mu-kán an-na-az-ma kar-ta-a[z k]i-⸢i⸣ i-na-an gul-aš-ta"
 ]
 ],
-"tr": "-- Ob du mir vom Mutterleib an diese Krankheit (fest)geschrieben54 hast,",
+"tr": "-- Ob du mir vom Mutterleib an diese Krankheit (fest)geschrieben hast,",
 "trlang": "DE"
 },
 {
@@ -1664,14 +1674,14 @@
 "ú-ga-at-za a-ap-pa {MUNUS}ENSI-ta na-at-ta ku-uš-ša-an-ka ⸢pu⸣-nu-⸢uš⸣-šu-un"
 ]
 ],
-"tr": "-- habe ICH aber (denn) niemals eine Seherin im Gegenzug befragt?55",
+"tr": "-- habe ICH aber (denn) niemals eine Seherin im Gegenzug befragt?",
 "trlang": "DE"
 },
 {
 "n": "94",
 "sec": "§ 13'",
 "hl": "",
-"master": "kinun=a23 šiuni=mi peran tuwaddu ḫalziššaḫḫi",
+"master": "kinun=a šiuni=mi peran tuwaddu ḫalziššaḫḫi",
 "words": [],
 "mss": [
 [
@@ -1680,7 +1690,7 @@
 "ki-nu-na ši-ú-ni-mi pé-ra-an tu-wa-ad-du ḫal-zi-iš-ša-aḫ-ḫi"
 ]
 ],
-"tr": "-- Jetzt aber rufe ich vor meinem Gott 'Gnade!' aus.56",
+"tr": "-- Jetzt aber rufe ich vor meinem Gott 'Gnade!' aus.",
 "trlang": "DE"
 },
 {
@@ -1712,7 +1722,7 @@
 "[nu-m]u LUGAL-an a-aš-ki DINGIR-YA ⸢Ú-UL⸣ aš-ša-nu-wa-an-da-an an-du-uḫ-ša-an le-e iš-ša-at-ti"
 ]
 ],
-"tr": "-- Mein Gott, mache [m]ich am Königstor57 nicht mehr zu einem nicht gut gestellten58 Menschen!",
+"tr": "-- Mein Gott, mache [m]ich am Königstor nicht mehr zu einem nicht gut gestellten Menschen!",
 "trlang": "DE"
 },
 {
@@ -1728,7 +1738,7 @@
 "nu-mu da-a[n-du-k]i-iš-na-aš DUMU-li pé-ra-an ša-a-a[k-l]i-ma-an le-⸢e GÙB-la-aḫ⸣-ḫi-iš-ke-ši"
 ]
 ],
-"tr": "-- Lasse59 mir vor einem Kind der Ste[rblich]keit mein Re[ch]t60 nicht mehr erfolglos sein!",
+"tr": "-- Lasse mir vor einem Kind der Ste[rblich]keit mein Re[ch]t nicht mehr erfolglos sein!",
 "trlang": "DE"
 },
 {
@@ -1808,7 +1818,7 @@
 "[zi-i]k-⸢pát-mu⸣-z[a … ]"
 ]
 ],
-"tr": "-- [D]U aber [bist] mir [ ... ].61",
+"tr": "-- [D]U aber [bist] mir [ ... ].",
 "trlang": "DE"
 },
 {
@@ -1822,6 +1832,11 @@
 "A",
 "Rs. 26",
 "[ ... ]-x"
+],
+[
+"?",
+"",
+"Text in Exemplar A bricht ab."
 ]
 ],
 "tr": "",

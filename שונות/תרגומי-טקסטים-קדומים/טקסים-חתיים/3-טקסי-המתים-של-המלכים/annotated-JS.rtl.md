@@ -26,7 +26,7 @@
 - **פירוק:** `nepiš` – nepiš- "heaven", nom. ("השמים"); `šuppatt[a]` – šupp- "sleep", pres. 3sg mp. ("ישנים").
 
 ### 1:4
-`[tekan2 šuppa]tta`
+`[tekan šuppa]tta`
 > [הארץ יְשֵׁנָה],
 - **פירוק:** `tekan2` – tekan "earth" (restored) ("הארץ"); `šuppa]tta` – šupp- (mostly restored) ("ישנה").
 
@@ -336,9 +336,9 @@
 - **פירוק:** אין מלה שלמה: `aiu-[`.
 
 ### 1:80
-`šuppi {D}[UTU-aš19 … ]`
+`šuppi {D}[UTU-aš … ]`
 > דבר קדוש של [אֵל הַשֶּׁמֶשׁ …]
-- **פירוק:** `šuppi` – šuppi- "holy", n. ("דבר קדוש"); `{D}[UTU-aš19` – the Sun-god, gen. (restored) ("של אֵל הַשֶּׁמֶשׁ").
+- **פירוק:** `šuppi` – šuppi- "holy", n. ("דבר קדוש"); `{D}[UTU-aš` – the Sun-god, gen. (restored) ("של אֵל הַשֶּׁמֶשׁ").
 
 ### 1:81
 `nu ZI-an … [ … ]`
@@ -509,7 +509,7 @@
 - **פירוק:** `Ḫ]UL-lu[n]` – idalu- "evil", acc. ("הרעה"); `tēn[awan]` – tenawa-, acc. ("טֵנָוַה").
 
 ### 2:4
-`[ … U]L kanē[šanzi]3`
+`[ … U]L kanē[šanzi]`
 > […] אינם [מכירים].
 - **פירוק:** `U]L` – "not" ("אינם"); `kanē[šanzi]` – kanešš- "recognize", pres. 3pl ("מכירים").
 
@@ -532,9 +532,9 @@
 - **פירוק:** `pappa-ŠE[Š{MEŠ}` – pappaneknieš "brothers by the same father", nom. pl. ("אחים בני אב אחד"); `UL` – "not" (restored) ("אינם"); `kan]ēššanzi` – kanešš-, pres. 3pl ("מכירים").
 
 ### 2:8
-`annaš=za DUMU-a[n5 UL k]anēšzi`
+`annaš=za DUMU-a[n UL k]anēšzi`
 > אֵם את בנה [אינה] מכירה,
-- **פירוק:** `annaš=za` – anna- "mother", nom. + -za ("אֵם"); `DUMU-a[n5]` – "child, son", acc. ("את בנה"); `UL` – "not" (restored) ("אינה"); `k]anēšzi` – kanešš-, pres. 3sg ("מכירה").
+- **פירוק:** `annaš=za` – anna- "mother", nom. + -za ("אֵם"); `DUMU-a[n]` – "child, son", acc. ("את בנה"); `UL` – "not" (restored) ("אינה"); `k]anēšzi` – kanešš-, pres. 3sg ("מכירה").
 
 ### 2:9
 `[DUMU-aš=za] AMA-a[n UL k]anēšzi`

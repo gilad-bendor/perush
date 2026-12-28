@@ -31,6 +31,7 @@ Licence: CC BY-SA 4.0.
 **14** [Trink Erstklassiges]
 **15** [und] stille deinen Durst!
 **16** [ ... ]
+**17** [Der Bedrü]kte aber [ ... ]
 **18** [ ... ] komm [wieder] in Ordnung!
 
 ## § 5'
@@ -62,16 +63,16 @@ Licence: CC BY-SA 4.0.
 
 ## § 9''
 
-**34** [ebens]o sollen1 [auch des Telipinu Wu]t, Zorn, [Frevel (und) Ärger] vertrocknen!
+**34** [ebens]o sollen [auch des Telipinu Wu]t, Zorn, [Frevel (und) Ärger] vertrocknen!
 
 ## § 10''
 
-**35** [ ... ] des [Zorn]igen Seele [ ... ] erstickte [im Feuer]holz.2
+**35** [ ... ] des [Zorn]igen Seele [ ... ] erstickte [im Feuer]holz.
 **36** [Wen]n man [Feuerholz] in Brand se[t]zt,
 **37** wird es [in den vier Eck]en hell.
 **38** Das Kind der [St]erblichkeit machte [ ... ] die [W]orte.
 **39** [ ... soll] ebenso [da]rin [hell werden].
-**40** [Ebenso] sollen3 auch [Wu]t, [Zorn, Frevel (und) Ärg]er [verb]rennen.
+**40** [Ebenso] sollen auch [Wu]t, [Zorn, Frevel (und) Ärg]er [verb]rennen.
 
 ## § 11''
 
@@ -87,6 +88,9 @@ Licence: CC BY-SA 4.0.
 - § 4':3: Vgl. zu den Ergänzungen KUB 33.77+ Vs. I 9ff. (CTH 334.2).
 - § 4':4: Das könnte zum vorigen Kolon gehören. Platz ist allerdings vorhanden für wesentlich mehr.
 - § 5':5: Mazoyer 2003, 65: [wa-ar-šu-la-aš? ...
+- § 9'':T1: Form ist Sg.
+- § 10'':T2: Vgl. hierzu KBo 26.124+ Rs. III 7'f. (CTH 325).
+- § 10'':T3: Form ist Sg.
 - § 11'':6: Auch nach Kollation am Foto läßt sich nicht entscheiden, ob am Paragraphenstrich noch ein Zeichenrest oder nur ein Kratzer zu sehen ist.
 - T1: Form ist Sg.
 - T2: Vgl. hierzu KBo 26.124+ Rs. III 7'f. (CTH 325).

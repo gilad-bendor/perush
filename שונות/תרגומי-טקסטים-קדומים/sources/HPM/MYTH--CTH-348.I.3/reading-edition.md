@@ -24,7 +24,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **7** `[n]u=šši=kan kāšti [peran ... ]`
   - A 5': `[n]u-uš-ši-kán ka-a-aš-ti [ ... ]`
 **8** `[ ... ]-ti-[ ... ] ari`
-  - A 6': `[ ... ]-⸢ti⸣-x2 a-ri`
+  - A 6': `[ ... ]-⸢ti⸣-x a-ri`
 **9** `nu=šš[i ... ]`
   - A 6': `nu-uš-š[i ... ]`
 **10** `[ ... w]ēk?`

@@ -318,7 +318,7 @@
 - **פירוק:** `nu=šmaš` ("ולכם"); `DINGIR{MEŠ} EN{MEŠ}-YA` ("אֵלִים, אֲדוֹנַי"; PP); `[l]ē` ("אַל"); `namma` ("עוד"); `ištappanteš` ("סגורות").
 
 ### 1:57
-`k[witm]an=maš3 šumel ARAD-KUNU GÉME-KUNU per[a]n EGIR-pa uwaweni`
+`k[witm]an=maš šumel ARAD-KUNU GÉME-KUNU per[a]n EGIR-pa uwaweni`
 > כל עוד אנו, עבדכם (ו)אֲמַתְכֶם, בחזרה לפניכם באים.
 - **פירוק:** `k[witm]an=maš` – kuitman "while" + =maš ("כל עוד אנו"; the 3 is HPM's footnote); `šumel ARAD-KUNU GÉME-KUNU` ("עבדכם (ו)אֲמַתְכֶם"); `per[a]n EGIR-pa uwaweni` ("בחזרה לפניכם באים", as 1:52).
 
@@ -389,7 +389,7 @@
 - **הערות:** אֵלוֹת־הָאֵם (ואלות הנגזר, שבשבר) הן הטוֹוֹת את שנות חייו של אדם.
 
 ### 1:69
-`[ ... ]-uwallaš5 DINGIR-LIM-iš [ ... ḫ]arti`
+`[ ... ]-uwallaš DINGIR-LIM-iš [ ... ḫ]arti`
 > […] … אֵל […] אַתְּ מחזיקה.
 - **פירוק:** `[ ... ]-uwallaš` (a broken word; the 5 is HPM's footnote); `DINGIR-LIM-iš` ("אֵל"); `[ḫ]arti` – ḫark- "hold", pres. 2sg ("אַתְּ מחזיקה").
 
@@ -731,7 +731,7 @@
 ## CTH 384.1, § 13⁗ – מֶזּוּלָּה, הבת האהובה
 
 ### 1:132
-`[zik=z(a)] {d}mezzulla [GA]ŠAN-Y[A ANA] {d}IM-za9 [Ù] ANA {d}UTU {URU}PÚ-na āššiyanz(a) DUMU.MUNUS-aš`
+`[zik=z(a)] {d}mezzulla [GA]ŠAN-Y[A ANA] {d}IM-za [Ù] ANA {d}UTU {URU}PÚ-na āššiyanz(a) DUMU.MUNUS-aš`
 > [אַתְּ], מֶזּוּלָּה, גבירתי – של אֵל הַסְּעָרָה [וגם] של אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה הבת האהובה (אַתְּ).
 - **פירוק:** `[zik=z(a)]` ("[אַתְּ]"); `{d}mezzulla [GA]ŠAN-Y[A]` ("מֶזּוּלָּה, גבירתי"); `[ANA] {d}IM-za` ("של אֵל הַסְּעָרָה"; the 9 is HPM's footnote; ANA restored, rendered with the genitive's `של`); `[Ù] ANA {d}UTU {URU}PÚ-na` ("[וגם] של אֵלַת־הַשֶּׁמֶשׁ שֶׁל אֲרִינָּה"); `āššiyanz(a) DUMU.MUNUS-aš` ("הבת האהובה").
 

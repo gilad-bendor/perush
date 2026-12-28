@@ -55,9 +55,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **16** `GE6-yaš daganzip[aš ... ]`
   - A Rs. III 3': `GE6-ya-aš da-ga-an-zi-p[a-aš ... ]`
 **17** `UL=aš=kan anzedaz=pat mitnaz[ ... ]`
-  - A Rs. III 4': `Ú-UL-aš-kán an-ze-da-az-pát mi-it-na-az[ ... ]1`
+  - A Rs. III 4': `Ú-UL-aš-kán an-ze-da-az-pát mi-it-na-az[ ... ]`
 **18** `[ ... a]nzedaz {d}gulšaza iyanza`
-  - A Rs. III 4': `[ ...2 ] [a]n-ze-da-az {d}gul!3-ša-za i-ya-an-za4`
+  - A Rs. III 4': `[ ... ] [a]n-ze-da-az {d}gul!-ša-za i-ya-an-za`
 **19** `nu {d}[ ... ]`
   - A Rs. III 5': `nu ⸢{d}⸣[ ... ]`
 **20** `[nu=w]ar=aš=kan apēdani katta wet`

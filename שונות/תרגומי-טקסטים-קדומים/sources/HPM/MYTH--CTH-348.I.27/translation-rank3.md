@@ -9,12 +9,12 @@ Licence: CC BY-SA 4.0.
 **1** [ ... ]
 **2** [ ... ]te.
 **3** Und [ ... ]
-**4** [ ... ] die [Schlan]gen? aus dem Fundament [ ... ]1
-**5** [ ... vertr]ie[b ... ] von der [Wa]nd, um zu löse[n? 2... ]
-**6** [ ... ver]trie[b ... ] vom Nagel (und) vom ḫuwimpa-Gebäudeteil3 [ ... ]
+**4** [ ... ] die [Schlan]gen? aus dem Fundament [ ... ]
+**5** [ ... vertr]ie[b ... ] von der [Wa]nd, um zu löse[n? ... ]
+**6** [ ... ver]trie[b ... ] vom Nagel (und) vom ḫuwimpa-Gebäudeteil [ ... ]
 **7** Aus dem vorderen [ ... ] aber [ ...]te man [ ... ].
-**8** Hervo[r ... ] aber? die azūpanku4 aus Hol[z ... ]
-**9** Die Fenster, [di]e von [Kum]me aus ab[er] (offen) stand[en],5
+**8** Hervo[r ... ] aber? die azūpanku aus Hol[z ... ]
+**9** Die Fenster, [di]e von [Kum]me aus ab[er] (offen) stand[en],
 **10** die verschlossen sie.
 **11** Die [Tür]en (und) [Fenst]er, die aber von Ninive aus (offen) standen,
 **12** die verschlossen sie [mit einem Tuch aus] der Stadt Kuppi[la].
@@ -47,6 +47,11 @@ Licence: CC BY-SA 4.0.
 - § 1':3: Dijkstra, UF 37, 2005, 324, ergänzt: ša-am-ma-na-az-[ma-kán ku-ut-ta-az]. Auch das zu Beginn der nächsten Zeile ergänzte Verb ar-ḫa u-i-ya-at verbindet sie mit diesem Kolon. Vgl. die Übersetzung.
 - § 1':4: Dijkstra, UF 37, 2005, 326, ergänzt: lalawan[zi {GIŠ}tar-ma-za ku-ut-ta-az.
 - § 1':5: Dijkstra, UF 37, 2005, 326, ergänzt: {GIŠ}[IG{ḪI.A}?.
+- § 1':T1: Vgl. die Ergänzung von Dijkstra, UF 37, 2005, 325: „[and walls he took away]“.
+- § 1':T2: Die Übersetzung folgt Groddek, 2000/2001, 26; vgl. Dijkstra, UF 37, 2005, 327: „in order] to free the walls“. Vgl. den Kommentar von Groddek, 2000/2001, 29, zu der Ergänzung von lalawanzi mit Verweis auf CHD L-N 25f.
+- § 1':T3: Vgl. Groddek, 2000/2001, 29, mit weiterer Literatur.
+- § 1':T4: Hapax legomenon nach Groddek 2000/2001, 29.
+- § 1':T5: Die Übersetzung folgt Dijkstra, UF 37, 2005, 325 und Groddek 2000/2001, 26, mit einer Übersetzung „(offen)stehen“. Der Ausdruck ist unklar. Eine Ableitung von ar- „stehen“, ar-/er- „ankommen, erreichen“ oder arai-, ariya- „(hoch)heben“ sind möglich. Nach CHD L-N 89a findet sich in Zusammenhang mit Fenster öffnen das Verb ḫaš- „öffnen“. Vgl. auch CTH 348.26.
 - § 3':6: Dijkstra, UF 37, 2005, 326, ergänzt: 1-an-ki-[ya-aš šar-ra-at-ta? .
 - T1: Vgl. die Ergänzung von Dijkstra, UF 37, 2005, 325: „[and walls he took away]“.
 - T2: Die Übersetzung folgt Groddek, 2000/2001, 26; vgl. Dijkstra, UF 37, 2005, 327: „in order] to free the walls“. Vgl. den Kommentar von Groddek, 2000/2001, 29, zu der Ergänzung von lalawanzi mit Verweis auf CHD L-N 25f.

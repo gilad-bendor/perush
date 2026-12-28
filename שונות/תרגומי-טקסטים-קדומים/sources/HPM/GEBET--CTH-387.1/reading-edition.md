@@ -27,7 +27,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **9** `[ ... ]-ri`
   - A1 Vs. I 9': `[ ... ]-x-ri`
 **10** `n=aš NU.SIG5-ta`
-  - A1 Vs. I 9': `na-aš NU.SIG51-ta`
+  - A1 Vs. I 9': `na-aš NU.SIG5-ta`
 **11** `[ ... EG]IR-pa [ ... ]`
   - A1 Vs. I 10': `[ ... EG]IR-pa [ ... ]`
 **12** `[{m}š]api-DINGIR-LIM [ ... a]ppanna SIxSÁ-at`
@@ -38,6 +38,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Vs. I 14': `[nu-m]u-za [ ... ]`
 **15** `[ ... -y]a`
   - A1 Vs. I 16': `[ ... -y]a`
+  - ? : `Lücke von etwa fünf Zeilen.`
 **16** `[ ... ]-x`
   - A1 Vs. I 21': `[ ... ]-x`
 **17** `[ ... ] ariyašešnaz(a) [ ... ]`
@@ -66,6 +67,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Vs. I 30': `na-an-mu GIM-an-pát [ ... ]`
 **29** `[ ... ]=ma QATAMMA`
   - A1 Vs. I 31': `[ ... ]-x x x x-⸢ma⸣ QA-TAM-MA`
+  - ? : `Vorderseite I bricht ab.`
 
 ## § 2''
 
@@ -92,7 +94,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **40** `nu kiššan memaḫḫun`
   - A1 Vs. II 13': `nu ki-iš-ša-an me-ma-aḫ-ḫu-un`
 **41** `ABU-YA=wa=mu kēdani meḫuni UL uškezzi`
-  - A1 Vs. II 14': `A-BU-YA-wa-mu ke!2-e-⸢da⸣-ni me-ḫu-⸢ni⸣ Ú-UL uš-ke-ez-zi`
+  - A1 Vs. II 14': `A-BU-YA-wa-mu ke!-e-⸢da⸣-ni me-ḫu-⸢ni⸣ Ú-UL uš-ke-ez-zi`
 **42** `UN{MEŠ}-anz(a)=wa=mu kw[i]š GÉŠPU-aḫta`
   - A1 Vs. II 15': `UN{MEŠ}-an-za-wa-mu ku-[i]š GÉŠPU-aḫ-ta`
 **43** `nu=wa=mu=z(a) ABU-YA apēdani [u]ddani UL kattan au[š]zi`
@@ -111,7 +113,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Vs. II 23': `EGIR-pa-ya-mu ⸢a?⸣-[pa-a-at] EME a-pu-u-uš-pát e-eš-še-er`
 **50** `n[u … ]`
   - A1 Vs. II 24': `n[u _ _ _ ]`
-**51** `kuwat=wa=z(a) attaš3=ti[n … ] peran markiškanz[i]`
+**51** `kuwat=wa=z(a) attaš=ti[n … ] peran markiškanz[i]`
   - A1 Vs. II 25': `ku-wa-at-wa-<<at>>-za at-ta-aš-ti-i[n _ _ ] pé-ra-an mar-ki-iš-kán-z[i]`
 **52** `nu kiššan memiškenu[n]`
   - A1 Vs. II 27': `nu ki-iš-ša-an me-mi-iš-ke-nu-[un]`
@@ -125,6 +127,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Vs. II 32': `a-⸢pé-e?⸣-[ ... ] x-x-x`
 **57** `nu=ka[n ... ]`
   - A1 Vs. II 33': `nu-ká[n ... ]`
+  - ? : `Vorderseite II bricht ab.`
 
 ## § 3'''
 
@@ -145,9 +148,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **65** `apāt ŠA DINGIR-LIM DI-NU ē[šta]`
   - A1 Vs. III 11': `a-pa-a-at ŠA DINGIR-LIM DI-NU ⸢e⸣-[eš-ta]`
 **66** `nu mān ABU-YA ANA MUNUS.LUG[AL UL] IŠTU DINI šarāz[i] kwitki ēšta`
-  - A1 Vs. III 12': `nu ma-a-an A-BU-YA A-NA MUNUS.LUG[AL] IŠ-TU DI-NI ša-ra-a-z[i Ú-UL4] ku-it-ki e-eš-ta`
+  - A1 Vs. III 12': `nu ma-a-an A-BU-YA A-NA MUNUS.LUG[AL] IŠ-TU DI-NI ša-ra-a-z[i Ú-UL] ku-it-ki e-eš-ta`
 **67** `ammuk=m[an=an] ANA {f}tanuḫepa MUNUS.LUGAL IŠTU D[INI] katterraḫḫeškenun`
-  - A1 Vs. III 14': `am-mu-uk-m[a-na-an] A-NA {f}ta-nu-ḫé-pa MUNUS.⸢LUGAL IŠ⸣-TU D[I-NI]5 kat-te-er-ra-aḫ-ḫe-eš-ke-nu-un`
+  - A1 Vs. III 14': `am-mu-uk-m[a-na-an] A-NA {f}ta-nu-ḫé-pa MUNUS.⸢LUGAL IŠ⸣-TU D[I-NI] kat-te-er-ra-aḫ-ḫe-eš-ke-nu-un`
 **68** `kūn memian ANA ZI-YA šer ēššaḫḫun`
   - A1 Vs. III 17': `ku-u-un me-mi-an A-NA ZI-YA še-er e-eš-⸢ša⸣-aḫ-ḫu-un`
 **69** `lē=man=wa=mu kwitki ḪUL-wēšzi`
@@ -162,6 +165,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Vs. III 25': `[ ... ]-x x x x [ ... ]`
 **74** `[ ... ]`
   - A1 Vs. III 26': `[ ... ] x x x [ ... ]`
+  - ? : `Vorderseite III bricht ab.`
 
 ## § 4''''
 
@@ -176,7 +180,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **79** `nu=mu attaš=miš ammuk IGI-anda TUKU.TUKU-an arḫa peššiyaddu`
   - A1 Rs. IV 6': `nu-mu at-ta-aš-mi-iš ⸢am-mu-uk⸣ IGI-an-da TUKU.TUKU-an ⸢ar⸣-ḫa pé-eš-ši-ya-ad-du`
 **80** `nu=mu IŠTU ŠA ABI-YA lē kwitki ḪUL-wēšzi`
-  - A1 Rs. IV 8': `nu-mu IŠ-TU ⸢ŠA A-BI⸣-YA le-e ku-it-ki ḪUL-u-e-eš-zi ¬¬¬6`
+  - A1 Rs. IV 8': `nu-mu IŠ-TU ⸢ŠA A-BI⸣-YA le-e ku-it-ki ḪUL-u-e-eš-zi ¬¬¬`
 
 ## § 5''''
 
@@ -189,7 +193,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **84** `ammuk=ma=an UL šaqqaḫḫun`
   - A1 Rs. IV 15': `am-mu-uk-ma-an Ú-UL ša-aq-qa-aḫ-ḫu-un`
 **85** `GIM-an=ma=an ištamaššun`
-  - A1 Rs. IV 17': `GIM-an-ma-an iš-ta-ma-aš!7-šu-⸢un⸣`
+  - A1 Rs. IV 17': `GIM-an-ma-an iš-ta-ma-aš!-šu-⸢un⸣`
 **86** `nu kwin ANŠE.KUR.RA{MEŠ} INA {URU}ḫilammā KASKAL-šiaḫḫ[un]`
   - A1 Rs. IV 18': `nu ku-in ANŠE.KUR.RA{MEŠ} I-NA {URU}ḫi-lam-ma-a KASKAL-ši-aḫ-ḫ[u-un]`
 **87** `kwin=ma=kan tāliyanu[n]`
@@ -198,6 +202,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Rs. IV 21': `x x [ _ _ ] A-BU-YA ke-e-da-n[i ... ]`
 **89** `[ ... ]`
   - A1 Rs. IV 22': `[ ... ] x x x x [ ... ]`
+  - ? : `Rückseite IV bricht ab.`
 
 ## § 6'''''
 
@@ -225,6 +230,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 Rs. V 12: `[ ... ]`
 **101** `[ ... -ḫ]un`
   - A1 Rs. V 13: `[ ... -ḫ]u-un`
+  - ? : `Lücke von etwa sieben Zeilen.`
 **102** `[ ... ] EGIR-p[a da]ḫḫi`
   - A1 + 2 Rs. V 21/1': `[ ... ]-x-x ⸢EGIR⸣-p[a da-a]ḫ-ḫi`
 **103** `[ ... ] kēdani [ ... ]`
@@ -233,10 +239,10 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A2 Rs. V 3': `[ ... ] ⸢TUKU.TUKU⸣-an a-ra-i`
 **105** `[ … IŠTU Š]A ABI-YA [ ... ] ANA INIM NAM.RA šer [ … k]witki ḪUL-ešzi`
   - A2 Rs. V 4': `[ _ _ IŠ-TU? Š]A A-BI-YA [ ... ] ⸢A-NA⸣ INIM NAM.RA še-er [ _ _ k]u-it-ki ḪUL-eš-zi`
-**106** `[kwi]t=kan kwīzz(a)qa8 ša-[ ... ]`
+**106** `[kwi]t=kan kwīzz(a)qa ša-[ ... ]`
   - A2 Rs. V 7': `[ku-i]t-kán ku-i-iz-za-qa ša-x-[ ... ]`
 **107** `[n]=at=ši šarnikmi`
-  - A2 Rs. V 8: `[na]-at-ši šar-ni-ik-mi ¬¬¬9`
+  - A2 Rs. V 8: `[na]-at-ši šar-ni-ik-mi ¬¬¬`
 
 ## § 7'''''
 
@@ -250,3 +256,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A2 Rs. V 12': `[ ... ]-x UN-[ ... ]`
 **112** `[ ... ]`
   - A2 Rs. V 13': `[ ... ]-x x [ ... ]`
+  - ? : `Rückseite V bricht ab.`

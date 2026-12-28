@@ -30,5 +30,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **9** `[ ... ]-mila?-[ ... ]`
   - A 8': `[ ... ]x-mi-la?-[ ... ]`
 **10** `[ ... ]-ri [ ... ]`
-  - A 9': `[ ... ]-ri1 x[ ... ]`
+  - A 9': `[ ... ]-ri x[ ... ]`
   - A : `Text bricht ab.`

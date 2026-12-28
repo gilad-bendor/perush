@@ -7,14 +7,14 @@ Licence: CC BY-SA 4.0.
 ## § 1'
 
 **1** Und [der König] libier[t] vor der Sonnengöttin der [Erd]e und den (anderen) Göttern
-**2** und [spricht] dies[e Worte:]1
+**2** und [spricht] dies[e Worte:]
 
 ## § 2'
 
 **3** Gna[de], Sonnengöttin [der Erde]!
-**4** Der König hier ruf[t] dich (gerade)2 persönlich an3.
+**4** Der König hier ruf[t] dich (gerade) persönlich an.
 **5** Er [ ...-t] für sich.
-**6** [ ... ], strenge dich für ihn an.4
+**6** [ ... ], strenge dich für ihn an.
 **7** Er hat dich zu (seinem persönlichen) Gott gemacht.
 **8** Er hat [ ... ] ergriffen.
 **9** Er kniet sich (jetzt) nieder auf die Erde.
@@ -22,7 +22,7 @@ Licence: CC BY-SA 4.0.
 ## § 3'
 
 **10** Wenn sein [Vater] ih[n] verleumdet hat,
-**11** dann höre DU5 ihn nicht!
+**11** dann höre DU ihn nicht!
 **12** We[nn seine] Mutt[er ihn verl]eumdet hat,
 **13** dann hör[e] DU sie nicht!
 **14** Wenn [sein Bruder] ihn verleumdet hat,
@@ -37,22 +37,22 @@ Licence: CC BY-SA 4.0.
 **20** Neige deine gütigen Augen!
 **21** Hebe (deine) tausend Wimpern
 **22** und [ ... ] blicke den [K]önig gütig an!
-**23** Neige deine Ohren6
+**23** Neige deine Ohren
 **24** und [h]öre (sein) gutes Wort!
-**25** Eile weiter zum Jahr [ ... ]7
+**25** Eile weiter zum Jahr [ ... ]
 **26** und nimm ihn weg vom B[ösen]!
 **27** Stelle ihn an einen guten Ort!
-**28** In der Bevölkerung [ ... ] Gedei[hen]!8
+**28** In der Bevölkerung [ ... ] Gedei[hen]!
 **29** Es wachse (und) gedeihe!
-**30** Den Göttern soll reichlich Brot (und) Wein gedeihen!9
+**30** Den Göttern soll reichlich Brot (und) Wein gedeihen!
 
 ## § 5'
 
-**31** Gnade, Schutzgottheit der Sonnengöttin der Erde!10
-**32** Das Recht11 aber soll deine (Sache) sein!
-**33** D[U] iss (jetzt)12 (und) trinke!
-**34** Vor der Sonnengöttin der Erde sprich (dabei)13 gu[t] vom König!
-**35** Vom Namen des Königs sprich (dabei) gut vor der Sonnengöttin der Erde!14
+**31** Gnade, Schutzgottheit der Sonnengöttin der Erde!
+**32** Das Recht aber soll deine (Sache) sein!
+**33** D[U] iss (jetzt) (und) trinke!
+**34** Vor der Sonnengöttin der Erde sprich (dabei) gu[t] vom König!
+**35** Vom Namen des Königs sprich (dabei) gut vor der Sonnengöttin der Erde!
 **36** [Wenn] sein Vater, seine Mutter, sein Bruder, seine Schwester, sein angeheirateter Verwandter (oder) sein Freund [ihn] verleumdet,
 **37** lass D[U] ihn nicht!
 
@@ -66,9 +66,9 @@ Licence: CC BY-SA 4.0.
 ## § 7'
 
 **42** Gnade, (ihr) Diener der Sonnengöttin der Erde,
-**43** die ihr si[e] (abends) zu Bette [g]eleitet und (morgens) stärkt!15
+**43** die ihr si[e] (abends) zu Bette [g]eleitet und (morgens) stärkt!
 **44** Das Recht aber [so]ll eure (Sache) sein!
-**45** [ ... ] esst (jetzt) (und) trinkt!16
+**45** [ ... ] esst (jetzt) (und) trinkt!
 **46** Weiter aber spricht er desgleichen.
 
 ## § 8'
@@ -78,7 +78,7 @@ Licence: CC BY-SA 4.0.
 **49** [DU is]s (jetzt) (und) trinke!
 **50** Vo[r] der Sonnengöttin der Erde [s]prich (dabei)[gut vom König] !
 **51** Vom Namen des Königs [sprich (dabei) gut vor der Sonnengöttin der Erde]!
-**52** Wenn sei[n] Vater, seine [Mu]tter, sein Bruder, seine Schwester, [sein angeheirateter Verwandter (oder) sein Freund] ihn verleumdet [hat],17
+**52** Wenn sei[n] Vater, seine [Mu]tter, sein Bruder, seine Schwester, [sein angeheirateter Verwandter (oder) sein Freund] ihn verleumdet [hat],
 **53** la[ss] DU ihn nicht!
 
 ## § 9'
@@ -88,7 +88,7 @@ Licence: CC BY-SA 4.0.
 **56** D[U iss (jetzt) (und) trin]ke!
 **57** Vor der Sonnengöttin der Erde [sprich] (dabei) gu[t] vom König !
 **58** Vom Namen des Königs sprich (dabei) gut vor der Sonnengöttin der Erde.
-**59** [Wenn] sein Vater, seine [Mu]tter, sein Bruder, seine Schwester, sein angeheirateter Verwandter (oder) s[ein] Freund [ihn] verleumdet hat,18
+**59** [Wenn] sein Vater, seine [Mu]tter, sein Bruder, seine Schwester, sein angeheirateter Verwandter (oder) s[ein] Freund [ihn] verleumdet hat,
 **60** lass DU ihn nicht!
 
 ## § 10'
@@ -105,7 +105,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 12'
 
-**67** Gna[d]e, Ḫilašši19!
+**67** Gna[d]e, Ḫilašši!
 **68** Das Recht aber soll deine (Sache) sein!
 **69** Desgleichen.
 
@@ -124,11 +124,11 @@ Licence: CC BY-SA 4.0.
 
 **78** Nehmt ihn (scil. den König) aus dem Bösen!
 **79** Und [ ... ].
-**80** Wenn ihr aber (scil. aus der Unterwelt) kommt,20
-**81** [ ... ] vo[r] euch21 [ ... ]!
+**80** Wenn ihr aber (scil. aus der Unterwelt) kommt,
+**81** [ ... ] vo[r] euch [ ... ]!
 **82** [ ... ] sollen sie sein!
 **83** Vo[r] der Sonnengöttin der Erde [ ... ]!
-**84** Vom Namen des König [sprich/sprecht ... ]22 gut!
+**84** Vom Namen des König [sprich/sprecht ... ] gut!
 
 ## § 15'
 

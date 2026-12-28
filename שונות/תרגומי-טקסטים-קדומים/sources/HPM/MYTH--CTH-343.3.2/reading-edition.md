@@ -21,7 +21,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **6** `[ ... ]-āzzarašḫa-[ ... ]`
   - A Vs. I 6: `[ _ (_) ]-a-az-za-ra-aš-ḫa-x[ ... ]`
 **7** `[ ... AN]A {d}LAMMA LUGAL [ ... ]`
-  - A Vs. I 7: `[ ... A-N]A1 {d}LAMMA LUGAL x[ ... ]`
+  - A Vs. I 7: `[ ... A-N]A {d}LAMMA LUGAL x[ ... ]`
 **8** `[nu=w]a kēdani [ ... t]iyatten`
   - A Vs. I 8: `[nu-w]a ke-e-da-ni x[ ... ] [t]i-ya-at-tén`
 **9** `nu=wa [ ... ]`

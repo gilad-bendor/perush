@@ -8,7 +8,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 ## § 1
 
-**1** `[ ... {d}UT]U-an {d}[ ... {d}IŠTAR] {URU}nen[uwa? ... ] UL kwiški iyazi1`
+**1** `[ ... {d}UT]U-an {d}[ ... {d}IŠTAR] {URU}nen[uwa? ... ] UL kwiški iyazi`
   - A Vs. 1: `[ ... {d}UT]U-an {d}x[ _ _ (_) ] {URU}ne-n[u-wa? ... ] [ ... ] ⸢Ú⸣-UL ku-iš-⸢ki i⸣-ya-zi`
 **2** `mā[l?=šet UL kwiški šakki]`
   - A Vs. 2: `ma-a-a[l?-še-et ... ] [ ... ]`
@@ -31,10 +31,10 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 9: `[N]U.GÁL-at e-eš-ta`
 **10** `karū KÙ.BABBAR-i [ ... ]`
   - A Vs. 9: `ka-ru-ú KÙ.BABBAR-⸢i⸣ [ ... ]`
-**11** `[ ... ]-išta(n)=šann2=a UL šekk[anzi?]`
+**11** `[ ... ]-išta(n)=šann=a UL šekk[anzi?]`
   - A Vs. 10: `[ _ ]-⸢iš⸣-ta-aš-ša-an-na Ú-UL še-ek-k[án-zi? ...? ]`
 **12** `[ ... -u]š=ma LÚ{MEŠ}-uš zaḫḫī piddā[er?]`
-  - A Vs. 11: `[ ... 3-u]š-ma LÚ{MEŠ}-uš za-aḫ-ḫi-i píd-da-⸢a?⸣-[er? ...? ]`
+  - A Vs. 11: `[ ... -u]š-ma LÚ{MEŠ}-uš za-aḫ-ḫi-i píd-da-⸢a?⸣-[er? ...? ]`
 **13** `[ ... ] ⸢NU.GÁL⸣ ēšta`
   - A Vs. 12: `[ _ _ _ ] x ⸢NU.GÁL⸣ e-eš-ta`
 **14** `nu ḫalki[š ... ]`

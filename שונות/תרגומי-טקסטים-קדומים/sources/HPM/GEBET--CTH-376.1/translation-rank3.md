@@ -6,72 +6,72 @@ Licence: CC BY-SA 4.0.
 
 ## § 1'
 
-**1** [ ... ]1
+**1** [ ... ]
 **2** Es schickte mich [Mu]ršil[i ... ].
-**3** [ ... ]:2
-**4** „Geh (und) sprich zu meiner Her[rin, meiner persönlichen Gottheit3, der Sonnengöttin von] Arinna.
-**5** Ich werde (nämlich) die Sonnengöttin von [Arinna, meine Herrin,] meine [pe]rsönliche4 [Gottheit], herbeirufen5.“6
-**6** [Falls] (du)7, die [gewich]tige Sonnengöttin von Arinna, oben im Himme[l ... ] auf [der Erde] (bist),8
+**3** [ ... ]:
+**4** „Geh (und) sprich zu meiner Her[rin, meiner persönlichen Gottheit, der Sonnengöttin von] Arinna.
+**5** Ich werde (nämlich) die Sonnengöttin von [Arinna, meine Herrin,] meine [pe]rsönliche [Gottheit], herbeirufen.“
+**6** [Falls] (du), die [gewich]tige Sonnengöttin von Arinna, oben im Himme[l ... ] auf [der Erde] (bist),
 **7** falls (du) im Meer (bist),
-**8** falls (du) in d[ie Berge ... ] zum Durchstreifen gega[ngen] (bist),9
-**9** sollen dich [jetz]t aber Zeder, Öl [ ... rufen]!10
+**8** falls (du) in d[ie Berge ... ] zum Durchstreifen gega[ngen] (bist),
+**9** sollen dich [jetz]t aber Zeder, Öl [ ... rufen]!
 **10** Und di[ch ... ] und der [ ... ] des [ ... ].
 **11** [Komm zur]ück [hinein in den] Tempe[l]!
-**12** Ich [hie]r r[ufe dich (jetzt)11] mit Dickbrot [(und) Gussopfern herbei].
-**13** Sei du [damit bes]änftigt!12
+**12** Ich [hie]r r[ufe dich (jetzt)] mit Dickbrot [(und) Gussopfern herbei].
+**13** Sei du [damit bes]änftigt!
 **14** [was ich Dir sage, ... hö]re !
 
 ## § 2'
 
-**15** [DU13, Sonnengöttin von Arinna (bist) eine gewicht]ige Gottheit.
-**16** Gestärkt14 (sind) [für dich, meine (persönliche) Gottheit, auch die Tempel im Land]e Ḫatti.
+**15** [DU, Sonnengöttin von Arinna (bist) eine gewicht]ige Gottheit.
+**16** Gestärkt (sind) [für dich, meine (persönliche) Gottheit, auch die Tempel im Land]e Ḫatti.
 **17** [Ferner aber gibt es für dich nirgendwo in einem anderen Land] deinen Tempel.
-**18** Feste und Opferrituale gibt man d[i]r [im Land Ḫatti rein (und) heili]g.15
+**18** Feste und Opferrituale gibt man d[i]r [im Land Ḫatti rein (und) heili]g.
 **19** [Ferner aber] gibt man [dir (das)] nirgendwo [in einem anderen Lan]d.
 **20** [Und deine Tempel] sind [nur im Land Ḫatti hoch (gebaut und) m]it Gold (und) Silber [geschmückt].
 **21** Ferner aber ist das für dich [nirgendw]o [in einem anderen Land] (so).
 **22** [Becher (und) Rhytha aus Silber, Gol]d (und) Edelsteinen [gibt es für dich] nur im Land Ḫatti.
-**23** [Feste, (nämlich) Fest(e) des Mon]ats (und Feste) des Jahresverlaufs16, für [Herbst, Wint]er (und) Frühling (also), Schlachtopfer?17 und Herbei[rufungsfes]te führt man nur im [Land] Ḫatti durch.
+**23** [Feste, (nämlich) Fest(e) des Mon]ats (und Feste) des Jahresverlaufs, für [Herbst, Wint]er (und) Frühling (also), Schlachtopfer? und Herbei[rufungsfes]te führt man nur im [Land] Ḫatti durch.
 **24** Fern[er] aber f[ü]hrt man [sie für dich] nirgendwo in einem anderen Land durch.
 
 ## § 3'
 
 **25** Deine, der Sonnengöttin von Arinna, Göttlichkeit (wird) nur im Land Ḫatti verehrt.
 **26** Muršili, der König, dein Diener, (ist) dir (gegenüber) ehrerbietig eben im Land Ḫatti.
-**27** Deine, der Sonnengöttin von Arinna, Götterbilder stellt man auf, um Feste (und) Opfer durchzuführen.18
+**27** Deine, der Sonnengöttin von Arinna, Götterbilder stellt man auf, um Feste (und) Opfer durchzuführen.
 **28** Alles gibt man dir rein.
-**29** Ferner (wird) deinem Tempel, dem Silber (und) Gold Ehrfurcht (entgegen) gebracht.19
+**29** Ferner (wird) deinem Tempel, dem Silber (und) Gold Ehrfurcht (entgegen) gebracht.
 **30** Niemand tritt (zu) nahe.
 
 ## § 4'
 
 **31** DU, Sonnengöttin von Arinna, (bist) eine gewichtige Gottheit.
-**32** Dein20 Name (ist) der gewichtigste unter den Namen.
-**33** Deine21 Göttlichkeit aber (ist) die gewichtigste unter den Göttern.
+**32** Dein Name (ist) der gewichtigste unter den Namen.
+**33** Deine Göttlichkeit aber (ist) die gewichtigste unter den Göttern.
 **34** Ferner (bist) DU, Sonnengöttin von Arinna, unter den Göttern die gewichtigste.
 **35** Auch groß (bist) nur DU, Sonnengöttin von Arinna.
 **36** Ferner ist (im Vergleich zu) dir keine andere Gottheit gewichtig und groß.
-**37** Der Herr22 des gerechten [Ge]richtsverfahrens aber (bist) DU.
-**38** Die Königsherrschaft sowohl über den Himmel als auch über die [Erd]e übst DU gnädig aus.23
-**39** [ … ] Grenzen setzt DU.24
+**37** Der Herr des gerechten [Ge]richtsverfahrens aber (bist) DU.
+**38** Die Königsherrschaft sowohl über den Himmel als auch über die [Erd]e übst DU gnädig aus.
+**39** [ … ] Grenzen setzt DU.
 **40** Und die [Herbeir]ufung hörst DU.
-**41** [D]U, Sonnengöttin von Arinna, (bist) eine gü[t]ige Gottheit, D[U]25.
+**41** [D]U, Sonnengöttin von Arinna, (bist) eine gü[t]ige Gottheit, D[U].
 **42** Eine gütige Gesinnung nimmst DU an.
-**43** Der gerecht waltende26 Mensch aber (ist) DIR, der Sonnengöttin von Arinna, lieb.
+**43** Der gerecht waltende Mensch aber (ist) DIR, der Sonnengöttin von Arinna, lieb.
 **44** DU, Sonnengöttin von Arinna, [e]rhöhst ihn.
-**45** Im Umlauf von Himmel und Erde27 (bist) DU, Sonnengöttin von Arinna, die Lic[h]t(quelle).
+**45** Im Umlauf von Himmel und Erde (bist) DU, Sonnengöttin von Arinna, die Lic[h]t(quelle).
 **46** In den Ländern aber (bist) DU eine gut gest[ell]te Gottheit.
 **47** Aller Länder Vater (und) Mutter (bist) DU.
-**48** Der gerecht waltende28 Herr des Gerichts aber (bist) DU.
+**48** Der gerecht waltende Herr des Gerichts aber (bist) DU.
 **49** Eine Ermüdung am Ort des Gerichts gibt es für dich nicht.
 **50** Unter den uralten Göttern aber (bist) DU die am besten gestellte (Gottheit).
 **51** Und für die Götter weist DU, Sonnengöttin von Arinna, die Opfer zu.
 **52** Den uralten Göttern aber weist DU ihren Anteil zu.
-**53** Auch die Tür zum Hi[m]mel öffnet29 man DIR.
+**53** Auch die Tür zum Hi[m]mel öffnet man DIR.
 **54** Das Tor [des H]imme[ls du]rchschreitest DU als eine gut gestellte [Gottheit].
-**55** Und [die Götter] des Himmels [beugen sich vor DI]R, der Sonnengöttin von Arinna, [nieder].30
+**55** Und [die Götter] des Himmels [beugen sich vor DI]R, der Sonnengöttin von Arinna, [nieder].
 **56** [Was auch immer] du sagst, Sonnengöttin von Arinna,
-**57** [die Götter] vernei[gen sich vor DIR, der Sonnengöttin von Ari]nna.31
+**57** [die Götter] vernei[gen sich vor DIR, der Sonnengöttin von Ari]nna.
 
 ## § 5''
 
@@ -80,62 +80,62 @@ Licence: CC BY-SA 4.0.
 **60** [behandelst D]U, Sonnengöttin von Arinna, gü[tig].
 **61** [J]etzt aber [un]terstütze du, Sonnengöttin von Ar[inna], Muršili, den König,
 **62** und halt[e] du, Sonnengöttin von Arinna, Muršili, den Kön[i]g, deinen gere[chten] Diener, an der Hand!
-**63** Welche Worte Muršili, der König, (gerade)32 zu dir spricht,
-**64** halte du, Sonnengöttin von Arinna, das Oh[r] hin[ge]neigt33
+**63** Welche Worte Muršili, der König, (gerade) zu dir spricht,
+**64** halte du, Sonnengöttin von Arinna, das Oh[r] hin[ge]neigt
 **65** und höre sie!
 
 ## § 6''
 
-**66** Dies, (ihr) Götte[r], (ist), [was] ihr ge[t]an habt:34
+**66** Dies, (ihr) Götte[r], (ist), [was] ihr ge[t]an habt:
 **67** Ihr habt die Seuche zugelas[sen],
-**68** und das [gan]ze35 Land Ḫatt[i] ist gestorben.
+**68** und das [gan]ze Land Ḫatt[i] ist gestorben.
 **69** Niemand macht den G[öttern] mehr Dickbrot und [Gusso]pfer.
 **70** Welch[e] P[flüg]er auf Feld (und) Flur der Gottheit auszusäen pflegten,
 **71** die sind gestorben.
 **72** Und [n]iemand sät auf Feld (und) Fl[u]r der Gottheit mehr aus,
-**73** niemand e[r]ntet mehr.36
+**73** niemand e[r]ntet mehr.
 **74** Welche Frauen mit dem Mühlstein (für) das Dickbrot der Götter zu mahlen pflegten,
 **75** die sind gestorben:
 **76** Niemand mahlt mehr (für) das Dickbrot.
-**77** Die Schlachtopfertiere, (also) Rinder (und) Schafe, von welchen Hürden (und) Gehegen man sie abzusondern pflegte,37
+**77** Die Schlachtopfertiere, (also) Rinder (und) Schafe, von welchen Hürden (und) Gehegen man sie abzusondern pflegte,
 **78** (diese) [Rinde]r- und Schafhirten starben.
-**79** Auch Hürde (und) Geheg[e38 ... ].
-**80** Später39 werden für die Götter Dickbrot, Guss[opf]er (und) Schlachtopfer unterbleiben.
-**81** Uns werdet ihr, Götter, später in jener Angelegenheit für ein Vergehen (fest)halten.40
+**79** Auch Hürde (und) Geheg[e ... ].
+**80** Später werden für die Götter Dickbrot, Guss[opf]er (und) Schlachtopfer unterbleiben.
+**81** Uns werdet ihr, Götter, später in jener Angelegenheit für ein Vergehen (fest)halten.
 **82** (Uns,) den Menschenkindern, ist unsere Weisheit verl[or]en gegangen.
 **83** Was wir richtig machen,
-**84** das ist nicht vorhanden.41
+**84** das ist nicht vorhanden.
 **85** Welches Vergehen ihr, Götter, im Auge habt:
 **86** Entweder soll ein Gottesbegeisterter kommen
 **87** und es benennen,
 **88** oder Alte Frauen, Beschwörungspriester (oder) Vogelschauer sollen es benennen,
 **89** oder ein Menschenkind soll es durch einen Traum sehen!
-**90** Wir baumelten von der Spitze einer Nadel.42
+**90** Wir baumelten von der Spitze einer Nadel.
 **91** (Ihr) Götter, nehmt dem Land Ḫatti (gegenüber) wieder eine gütige Gesinnung an!
 **92** Von der einen Seite bedrängte es die Seuche,
-**93** von der anderen Seite aber bedrängte es der Feind.43
-**94** Autonome44 Länder, die (sich) ringsum (befinden),
+**93** von der anderen Seite aber bedrängte es der Feind.
+**94** Autonome Länder, die (sich) ringsum (befinden),
 **95** das Land Mittanni (und) das Land Arzawa,
 **96** jeder befand sich im Streit (mit Ḫatti):
-**97** Sie feiern (euch) Götter nicht,45
+**97** Sie feiern (euch) Götter nicht,
 **98** sie übertreten den Göttereid,
-**99** sie suchen das Land Ḫatti zu schädi[g]en46,
+**99** sie suchen das Land Ḫatti zu schädi[g]en,
 **100** die Tempel aber suchen sie zu berauben.
-**101** Das soll (euch) Göttern ein Gegenstand der Anklage47 werden!
+**101** Das soll (euch) Göttern ein Gegenstand der Anklage werden!
 **102** Seuche, Feindschaft, Hunger (und) das böse Fieber sollt ihr in das Land Mittanni und das Land Arzawa lassen!
 **103** Ausgeruht (und) streitsüchtig (sind diese) Länder,
-**104** das Land Ḫatti aber hat ein erschöpftes Land.48
+**104** das Land Ḫatti aber hat ein erschöpftes Land.
 **105** (Er)löst den Erschöpften!
 **106** Den Ausgeruhten aber schirrt an!
 
 ## § 7''
 
-**107** [Di]ese aber (waren) ferner Länder des Landes Ḫatti49: das Land Kaška
+**107** [Di]ese aber (waren) ferner Länder des Landes Ḫatti: das Land Kaška
 **108** – sie waren Schweinehirten und Tuchmacher –
 **109** und das Land Arawanna, das Land Kalašma, das Land Lukka (und) das Land Petašša.
-**110** Und auch diese Länder entledigten50 sich der Sonnengöttin von Arinna.
+**110** Und auch diese Länder entledigten sich der Sonnengöttin von Arinna.
 **111** und lehnten die Tributzahlungen ab.
-**112** Sei[t]her51 haben sie das Land Ḫatti wieder bekämpft.
+**112** Sei[t]her haben sie das Land Ḫatti wieder bekämpft.
 **113** Auch wütete – auf Geheiß der Sonnengöttin von Arinna – [das Land] Ḫatti früher b[e]i den umliegenden Ländern wie ein Löwe.
 **114** Ḫalpa (und) Babylon, die es (scil. das Land Ḫatti) darüber hinaus vernichtete,
 **115** allen Ländern na[hm] es [die (kostbaren) Güte]r, Silber, Gold u[nd] Götter(statuen),
@@ -143,15 +143,15 @@ Licence: CC BY-SA 4.0.
 
 ## § 8''
 
-**117** Jetzt aber52 haben seither53 alle umliegenden Länder das Land Ḫatti [b]ek[ä]mpft.
-**118** Das soll (dir,) der Sonnengöttin von Arinna, wiederum Gegenstand der Anklage54 werden!
+**117** Jetzt aber haben seither alle umliegenden Länder das Land Ḫatti [b]ek[ä]mpft.
+**118** Das soll (dir,) der Sonnengöttin von Arinna, wiederum Gegenstand der Anklage werden!
 **119** Du, Gottheit, sollst deinen Namen nicht erniedrigen!
 
 ## § 9''
 
 **120** Wer (auch immer) den Göttern (ein Grund) für Wut (und) Zorn (ist)
 **121** (und) wer (auch immer) den Göttern (gegenüber) nicht ehrerbietig (ist):
-**122** Nicht sollen die Guten mit den Bösen zugrunde gehen!55
+**122** Nicht sollen die Guten mit den Bösen zugrunde gehen!
 **123** Wenn es eine einzelne Stadt (ist)
 **124** oder (wenn) es ein ein[zelnes Haus] oder ein einzelner Mensch (ist),
 **125** vern[ichtet], (ihr) Götter, nur jenen einzelnen!
@@ -165,9 +165,9 @@ Licence: CC BY-SA 4.0.
 
 ## § 11'''
 
-**130** [Welche aber] be[ge]hren, [eure Tempel niederzubrennen,]56
+**130** [Welche aber] be[ge]hren, [eure Tempel niederzubrennen,]
 **131** [wel]che aber versuchen, [ ... ] Rhyt[a, Becher,] (Opfer)geräte aus [Silber (und) Gold] zu nehmen,
-**132** welche aber versuchen, euch Feld und eure Flur, [e]ure Weingärten, [(eure) Gemüsegärten]57 (und) eure Wälder zu verwüsten,58
+**132** welche aber versuchen, euch Feld und eure Flur, [e]ure Weingärten, [(eure) Gemüsegärten] (und) eure Wälder zu verwüsten,
 **133** welche versuchen, sich eure Pflüger, Gärtner (und) Frauen des Mühlsteins zu nehmen,
 **134** jenen Feindesländern gib, Sonnengöttin von Arinna, meine Herrin, das böse Fieber, Seuche (und) Hunger!
 
@@ -175,14 +175,14 @@ Licence: CC BY-SA 4.0.
 
 **135** Sonnengöttin von Ari[nn]a, meine Herrin, ruf[e] du selbst dich herbei!
 **136** [ ... ] sprich!
-**137** Als Bedrückte ab[er] bringe dich wi[eder] in Ordnung!59
+**137** Als Bedrückte ab[er] bringe dich wi[eder] in Ordnung!
 **138** Muršili, dem König, dein[em] Diener, und dem Land Ḫatti wende dich z[u]m Wohle [z]u!
-**139** M[uršil]i, deinem Diener, gib Leben, Gesundheit, R[üst]igkeit, [Glanz der Seele]60 für die Zukunft und lange [Ja]hre!
-**140** Lege ihm in [seine Seele]61 Glanz [und Freu]d[e]!
+**139** M[uršil]i, deinem Diener, gib Leben, Gesundheit, R[üst]igkeit, [Glanz der Seele] für die Zukunft und lange [Ja]hre!
+**140** Lege ihm in [seine Seele] Glanz [und Freu]d[e]!
 **141** Gib ihm J[uge]nd, [Söhne,] Töchter, Enkel, Urenke[l]!
-**142** [Gi]b ihm Zustimmung62 (und) Gehorsam!
+**142** [Gi]b ihm Zustimmung (und) Gehorsam!
 **143** Gi[b] ihm [W]a[ch]stum von Getreide, [Wei]nstöcken, [ ... ], von Rind, Schaf, Pferd (und) [Men]sch!
-**144** [Gib ihm ... ]-heit, Siegeswil[l]en, [ ... ] (und) eine gezückte [Waffe]!63
+**144** [Gib ihm ... ]-heit, Siegeswil[l]en, [ ... ] (und) eine gezückte [Waffe]!
 **145** Lege ihm die Feindeslä[n]der [unter se]ine [Füße]!
 **146** Er soll [ ... ]-en!
 **147** Er soll vor [ ... ]-en!
@@ -197,7 +197,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 13''''
 
-**156** [ ... ] zum Herbeirufen [ ... ] legte ich die Worte der Tafel dort (schriftlich) nieder.64
+**156** [ ... ] zum Herbeirufen [ ... ] legte ich die Worte der Tafel dort (schriftlich) nieder.
 **157** Die Sonnengöttin von Arinna rief ich in Ḫattuša sieben Tage lang herbei.
 **158** In Arinna rief ich (sie) sieben Tage lang herbei.
 **159** Diese Worte sprach ich dabei.
@@ -223,7 +223,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 17''''
 
-**170** [ ... Z]uw[a- ... ].65
+**170** [ ... Z]uw[a- ... ].
 
 ## Notes
 

@@ -67,7 +67,7 @@
 [
 "A1+2",
 "Vs. II 1'/Vs. II 2'",
-"[ … Ḫ]UL-lu-u[n2] te-e-n[a- … ]"
+"[ … Ḫ]UL-lu-u[n] te-e-n[a- … ]"
 ]
 ],
 "tr": "[ … das b]öse ten[awa- (Akk.) … ]",
@@ -77,7 +77,7 @@
 "n": "4",
 "sec": "§ 2",
 "hl": "",
-"master": "[ … U]L kanē[šanzi]3",
+"master": "[ … U]L kanē[šanzi]",
 "words": [],
 "mss": [
 [
@@ -99,7 +99,7 @@
 [
 "A1+2",
 "Vs. II 3'/Vs. II 4'",
-"a-ra-aš a-r[a- _ _ _ _ _ _ _ _ -a]n-zi4"
+"a-ra-aš a-r[a- _ _ _ _ _ _ _ _ -a]n-zi"
 ]
 ],
 "tr": "sie [erken]nen einand[er nicht];",
@@ -141,7 +141,7 @@
 "n": "8",
 "sec": "§ 2",
 "hl": "",
-"master": "annaš=za DUMU-a[n5 UL k]anēšzi",
+"master": "annaš=za DUMU-a[n UL k]anēšzi",
 "words": [],
 "mss": [
 [
@@ -278,7 +278,7 @@
 "⸢a⸣-aš-šu a-ku-wa-tar-mi-[it Ú-U]L a-ku-wa-an-zi"
 ]
 ],
-"tr": "sie trinken [ni]cht mein1 gutes Getränk;",
+"tr": "sie trinken [ni]cht mein gutes Getränk;",
 "trlang": "DE"
 },
 {
@@ -310,7 +310,7 @@
 "mi-ir-mi-ir-ru-uš [ _ _ _ -ká]n-zi ¬¬¬"
 ]
 ],
-"tr": "sie [trink]en schlammige Wasser2.",
+"tr": "sie [trink]en schlammige Wasser.",
 "trlang": "DE"
 },
 {
@@ -372,6 +372,11 @@
 "A1",
 "Rs. III 10",
 "[ … ] ḫa-az[- … ]"
+],
+[
+"?",
+"",
+"(Lücke unbestimmbarer Grösse)"
 ]
 ],
 "tr": "[ … ] … [ … ]",
@@ -436,6 +441,11 @@
 "A1",
 "Rs. IV 4'",
 "[ … l]e-⸢e⸣"
+],
+[
+"?",
+"",
+"(Bruch)"
 ]
 ],
 "tr": "",

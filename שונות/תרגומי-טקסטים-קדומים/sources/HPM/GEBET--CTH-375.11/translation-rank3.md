@@ -12,8 +12,8 @@ Licence: CC BY-SA 4.0.
 
 **2** [Er/sie führ]t sie (scil. die Opfer) aber [ ... ]
 **3** [Frü]heren aber [ ... ]
-**4** Eure1 [Opfe]r aber rein (und) [angenehm …].
-**5** [ ... ] EUCH2 [ ... ]
+**4** Eure [Opfe]r aber rein (und) [angenehm …].
+**5** [ ... ] EUCH [ ... ]
 
 ## § 3'
 

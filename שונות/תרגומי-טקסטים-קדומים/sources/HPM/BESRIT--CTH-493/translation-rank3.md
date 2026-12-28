@@ -13,7 +13,7 @@ Licence: CC BY-SA 4.0.
 ## § 2
 
 **4** [„Wenn ihr sie (i.e. die Worte)] aber [schützt],
-**5** [wird/soll es] euch [ …“1 ]
+**5** [wird/soll es] euch [ …“ ]
 **6** [ … ] spricht er/sie.
 
 ## § 3
@@ -58,11 +58,11 @@ Licence: CC BY-SA 4.0.
 
 ## § 9
 
-**29** [ … ] zerschlagen s[ie.]2
+**29** [ … ] zerschlagen s[ie.]
 **30** [ … ]
 **31** [ … spricht] er/sie folgendermaßen:
-**32** [ … ] eure Köpfe.3
-**33** [ … ] ihr [ sie … ] bewahrt,4
+**32** [ … ] eure Köpfe.
+**33** [ … ] ihr [ sie … ] bewahrt,
 **34** sollen euch die Götter e[benso … zer]schlagen!
 **35** [Sie sollen] euch eb[enso …!“]
 
@@ -75,7 +75,7 @@ Licence: CC BY-SA 4.0.
 
 **38** [Anschließ]end aber gießt man Wasser aus.
 **39** [Er sprich]t [folgendermaßen:]
-**40** „Wie [die] Erde dieses Wasser [hinunter schluckte,]5
+**40** „Wie [die] Erde dieses Wasser [hinunter schluckte,]
 **41** und sich danach keine Spur von ihm zeig[t],
 **42** soll die Erde (euch) ebenso hinab schlucken,
 **43** und von euch soll sich wie beim [Wa]sser danach keine [Spur] zeigen.“
@@ -92,23 +92,23 @@ Licence: CC BY-SA 4.0.
 
 **49** [Anschließen]d aber gießt er vor den Wein Wasser
 **50** und spricht [dazu folgendermaßen:]
-**51** „Wie dieses Wasser und Wein [ sich vermischten6 ],
-**52** sollen sich [danac]h dieser Eid7 und die Krankheit <in>8 [eu]r[er] Selbst [ebens]o vermischen!“9
+**51** „Wie dieses Wasser und Wein [ sich vermischten ],
+**52** sollen sich [danac]h dieser Eid und die Krankheit <in> [eu]r[er] Selbst [ebens]o vermischen!“
 
 ## § 14
 
-**53** [ … ] vom Kopf soll euch der Mondgott schlagen.10
+**53** [ … ] vom Kopf soll euch der Mondgott schlagen.
 **54** Es? soll aus [ … ] (und) dem Leibesinnern laufen.
 **55** Der Mondgott soll euch in den inneren [ … ] urtuš machen.
 **56** Ihr (seid) jetzt? [ … ]
-**57** er geht, um die Länder [ … ] anzusehen.11
+**57** er geht, um die Länder [ … ] anzusehen.
 
 ## § 15 
 
-**58** [Anschließend ] aber nehmen sie den Stein mit der Hand herunter12
+**58** [Anschließend ] aber nehmen sie den Stein mit der Hand herunter
 **59** und sprechen [dabei folgendermaß]en:
 **60** „Wie dieser Stein s[chwer (ist)],
-**61** sollen [später] der Eid und die Krankheit in [ … ebenso ] schwer werden.“13
+**61** sollen [später] der Eid und die Krankheit in [ … ebenso ] schwer werden.“
 
 ## § 16
 

@@ -27,6 +27,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **5** `[ … kappuw]išgaweni`
   - A2 Vs. II 10: `[ … kap-pu-u?]-⸢iš-ga-u-e?-ni⸣`
+  - ? : `Vorderseite II bricht ab.`
 
 ## § 5'
 
@@ -59,7 +60,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **13** `[kin]un=pat wēš {m}arnuwanta LUGAL.GAL Ù {f}ašmunikal MUNUS.LUGAL.GAL šumāš DINGIR{MEŠ} [ ... EGI]R-an arwaštat`
   - A3 Rs. III 11': `[ki-n]u-un-pát ú-e-eš {m}ar-nu-wa-an-ta LUGAL.GAL ⸢Ù⸣ {f}aš-mu-ni-kal MUNUS.LUGAL.GAL šu-ma-a-aš DINGIR⸢{MEŠ}⸣ [ ... ] [EGI]R-an ar-wa-aš-ta-at`
 **14** `nu=kan šumāš [ ... a]rnušgawe[ni]`
-  - A3 Rs. III 13': `nu-kán šu-ma-a-⸢aš⸣ [ ... ] [a]r?-⸢nu?-uš?⸣-ga-u-e1-[ni] ¬¬¬`
+  - A3 Rs. III 13': `nu-kán šu-ma-a-⸢aš⸣ [ ... ] [a]r?-⸢nu?-uš?⸣-ga-u-e-[ni] ¬¬¬`
 
 ## § 10'
 
@@ -96,3 +97,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A2 Rs. III 5': `[ … NÍG.B]A⸢{ḪI.A}⸣ pí-ú-e-n[i]`
 **26** `[ … ling]anumani`
   - A2 Rs. III 6': `[ _ _ _ li-in-g]a-nu-ma-ni`
+  - ? : `Text bricht ab.`

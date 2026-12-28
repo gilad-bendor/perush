@@ -100,7 +100,7 @@
 [
 "A1 + 2",
 "Vs. 1' /1'",
-"⸢na⸣-aš-t[a ... ták-na]-⸢a⸣-aš {d}UTU-i ⸢DINGIR{MEŠ}⸣-aš-⸢ša1 ši-pa⸣-an-t[i]"
+"⸢na⸣-aš-t[a ... ták-na]-⸢a⸣-aš {d}UTU-i ⸢DINGIR{MEŠ}⸣-aš-⸢ša ši-pa⸣-an-t[i]"
 ]
 ],
 "tr": "Und [der König] libier[t] vor der Sonnengöttin der [Erd]e und den (anderen) Göttern",
@@ -119,7 +119,7 @@
 "nu ke-⸢e⸣ [ ... ] ¬¬¬"
 ]
 ],
-"tr": "und [spricht] dies[e Worte:]1",
+"tr": "und [spricht] dies[e Worte:]",
 "trlang": "DE"
 },
 {
@@ -151,7 +151,7 @@
 "⸢ka-a-ša SAG⸣.DU-za LUGAL-uš mu-⸢ki⸣-iš-ke-ez-z[i]"
 ]
 ],
-"tr": "Der König hier ruf[t] dich (gerade)2 persönlich an3.",
+"tr": "Der König hier ruf[t] dich (gerade) persönlich an.",
 "trlang": "DE"
 },
 {
@@ -174,7 +174,7 @@
 "n": "6",
 "sec": "§ 2'",
 "hl": "",
-"master": "[ … ]x2-i šer=šit dārāi",
+"master": "[ … ]x-i šer=šit dārāi",
 "words": [],
 "mss": [
 [
@@ -183,7 +183,7 @@
 "[ … ]-x-i še-er-ši-it da-⸢a⸣-ra-a-i"
 ]
 ],
-"tr": "[ ... ], strenge dich für ihn an.4",
+"tr": "[ ... ], strenge dich für ihn an.",
 "trlang": "DE"
 },
 {
@@ -263,7 +263,7 @@
 "zi-ga-⸢an le⸣-[e] iš-ta-ma-aš-ši"
 ]
 ],
-"tr": "dann höre DU5 ihn nicht!",
+"tr": "dann höre DU ihn nicht!",
 "trlang": "DE"
 },
 {
@@ -455,7 +455,7 @@
 "⸢GEŠTU{ḪI⸣}.A-KA la-a-ak"
 ]
 ],
-"tr": "Neige deine Ohren6",
+"tr": "Neige deine Ohren",
 "trlang": "DE"
 },
 {
@@ -484,10 +484,10 @@
 [
 "A1",
 "Vs. 13'",
-"nu-uš-ša-an A-NA MU⸢{KAM}⸣-x-x pa-ra-a na3-⸢an?⸣4-ni"
+"nu-uš-ša-an A-NA MU⸢{KAM}⸣-x-x pa-ra-a na-⸢an?⸣-ni"
 ]
 ],
-"tr": "Eile weiter zum Jahr [ ... ]7",
+"tr": "Eile weiter zum Jahr [ ... ]",
 "trlang": "DE"
 },
 {
@@ -535,7 +535,7 @@
 "nu ut-ni-ya-an-ti mi-y[a- … ]"
 ]
 ],
-"tr": "In der Bevölkerung [ ... ] Gedei[hen]!8",
+"tr": "In der Bevölkerung [ ... ] Gedei[hen]!",
 "trlang": "DE"
 },
 {
@@ -567,7 +567,7 @@
 "nu A-NA DINGIR{MEŠ} NINDA.GUR4.RA{ḪI.A} GEŠTIN iš-pa-an-du-uz-z[i] ⸢ar⸣-ši-⸢ya⸣-at-ta-ru ¬¬¬"
 ]
 ],
-"tr": "Den Göttern soll reichlich Brot (und) Wein gedeihen!9",
+"tr": "Den Göttern soll reichlich Brot (und) Wein gedeihen!",
 "trlang": "DE"
 },
 {
@@ -583,7 +583,7 @@
 "⸢du⸣-wa-ad-du ták-⸢na⸣-a-aš {d}UTU-aš {d}LAMMA-ŠU"
 ]
 ],
-"tr": "Gnade, Schutzgottheit der Sonnengöttin der Erde!10",
+"tr": "Gnade, Schutzgottheit der Sonnengöttin der Erde!",
 "trlang": "DE"
 },
 {
@@ -599,7 +599,7 @@
 "⸢DI-ma tu⸣-el e-eš-tu"
 ]
 ],
-"tr": "Das Recht11 aber soll deine (Sache) sein!",
+"tr": "Das Recht aber soll deine (Sache) sein!",
 "trlang": "DE"
 },
 {
@@ -615,7 +615,7 @@
 "nu zi-i[k] az-zi-ik-ki-i ak-ku-uš-ki-i"
 ]
 ],
-"tr": "D[U] iss (jetzt)12 (und) trinke!",
+"tr": "D[U] iss (jetzt) (und) trinke!",
 "trlang": "DE"
 },
 {
@@ -631,7 +631,7 @@
 "nu ták-na-a-aš {d}UTU-i pé-ra-an LUGAL-un a-aš-š[u] me-mi-iš-ki"
 ]
 ],
-"tr": "Vor der Sonnengöttin der Erde sprich (dabei)13 gu[t] vom König!",
+"tr": "Vor der Sonnengöttin der Erde sprich (dabei) gu[t] vom König!",
 "trlang": "DE"
 },
 {
@@ -647,7 +647,7 @@
 "na-aš-ta ⸢ŠUM⸣-MI LUGAL ták-na-a-aš {d}UTU-i pé-ra-an a-aš-šu tar-aš-ki"
 ]
 ],
-"tr": "Vom Namen des Königs sprich (dabei) gut vor der Sonnengöttin der Erde!14",
+"tr": "Vom Namen des Königs sprich (dabei) gut vor der Sonnengöttin der Erde!",
 "trlang": "DE"
 },
 {
@@ -772,10 +772,10 @@
 [
 "A1",
 "Vs. 24'",
-"ša-aš-nu-uš-ga-at-te-ni-ya-a[n] [t]a5-aš-nu-uš-ke-⸢et⸣-ta-ni-ya-an ku-⸢i⸣-e-eš"
+"ša-aš-nu-uš-ga-at-te-ni-ya-a[n] [t]a-aš-nu-uš-ke-⸢et⸣-ta-ni-ya-an ku-⸢i⸣-e-eš"
 ]
 ],
-"tr": "die ihr si[e] (abends) zu Bette [g]eleitet und (morgens) stärkt!15",
+"tr": "die ihr si[e] (abends) zu Bette [g]eleitet und (morgens) stärkt!",
 "trlang": "DE"
 },
 {
@@ -807,7 +807,7 @@
 "[ _ ] ⸢e⸣-ez-za-aš-te-⸢en⸣ e-ku-ut-te-en"
 ]
 ],
-"tr": "[ ... ] esst (jetzt) (und) trinkt!16",
+"tr": "[ ... ] esst (jetzt) (und) trinkt!",
 "trlang": "DE"
 },
 {
@@ -919,7 +919,7 @@
 "⸢ták-ku⸣-an A-BU-Š[U A]MA-⸢ŠU ŠEŠ⸣-ŠU NIN-⸢SÚ⸣ {LÚ}[ga-i-na-aš-ši-iš] [{LÚ}a-ra-aš-ši-i]š ku-uš-du-wa-a-⸢et⸣"
 ]
 ],
-"tr": "Wenn sei[n] Vater, seine [Mu]tter, sein Bruder, seine Schwester, [sein angeheirateter Verwandter (oder) sein Freund] ihn verleumdet [hat],17",
+"tr": "Wenn sei[n] Vater, seine [Mu]tter, sein Bruder, seine Schwester, [sein angeheirateter Verwandter (oder) sein Freund] ihn verleumdet [hat],",
 "trlang": "DE"
 },
 {
@@ -1031,7 +1031,7 @@
 "[ … ] A-BU-⸢ŠU⸣ AMA-ŠU ŠEŠ-ŠU NIN-SÚ {LÚ}ga-i-na-aš-ši-iš {LÚ}a-ra-aš-š[i-iš] ku-uš-du-wa-a-et"
 ]
 ],
-"tr": "[Wenn] sein Vater, seine [Mu]tter, sein Bruder, seine Schwester, sein angeheirateter Verwandter (oder) s[ein] Freund [ihn] verleumdet hat,18",
+"tr": "[Wenn] sein Vater, seine [Mu]tter, sein Bruder, seine Schwester, sein angeheirateter Verwandter (oder) s[ein] Freund [ihn] verleumdet hat,",
 "trlang": "DE"
 },
 {
@@ -1159,7 +1159,7 @@
 "du-wa-a[d-d]u {d}ḫi-la-aš-ši-iš"
 ]
 ],
-"tr": "Gna[d]e, Ḫilašši19!",
+"tr": "Gna[d]e, Ḫilašši!",
 "trlang": "DE"
 },
 {
@@ -1367,7 +1367,7 @@
 "ma-a-an ú-wa-at-te-ni-ma"
 ]
 ],
-"tr": "Wenn ihr aber (scil. aus der Unterwelt) kommt,20",
+"tr": "Wenn ihr aber (scil. aus der Unterwelt) kommt,",
 "trlang": "DE"
 },
 {
@@ -1383,7 +1383,7 @@
 "nu-uš-ma-aš pé-ra-a[n ... ]"
 ]
 ],
-"tr": "[ ... ] vo[r] euch21 [ ... ]!",
+"tr": "[ ... ] vo[r] euch [ ... ]!",
 "trlang": "DE"
 },
 {
@@ -1431,7 +1431,7 @@
 "nu LUGAL-wa-aš ŠUM-ŠU a-aš-šu x-[ … ] ¬¬¬"
 ]
 ],
-"tr": "Vom Namen des König [sprich/sprecht ... ]22 gut!",
+"tr": "Vom Namen des König [sprich/sprecht ... ] gut!",
 "trlang": "DE"
 },
 {
@@ -1525,6 +1525,11 @@
 "A1",
 "Rs. 53'",
 "x-[ … ] ¬¬¬"
+],
+[
+"?",
+"",
+"Text bricht ab."
 ]
 ],
 "tr": "[ ... ]",

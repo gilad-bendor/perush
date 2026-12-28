@@ -164,3 +164,33 @@ VRI--Dhammapada-commentary/s0502a.att.xml
 # Round 14 run 5 (2026-12-25): the akītu ritual, an OCR of a public-domain book
 Thureau-Dangin-1921--Rituels-accadiens/*
 !Thureau-Dangin-1921--Rituels-accadiens/README.md
+
+# Homeric Hymns (Round 15 run 6)
+CHS--Homeric-Hymns--Nagy/*
+!CHS--Homeric-Hymns--Nagy/README.md
+Allen-Sikes-1904--Homeric-Hymns/*
+!Allen-Sikes-1904--Homeric-Hymns/README.md
+
+# Greek sacred law and the afterlife (Round 15 run 4): Tzifopoulos is CC BY, IGCyr CC BY-NC, committed; the Gortyn scans are public domain, but large
+Tzifopoulos-2010--Paradise-Earned/*.epub
+Gortyn--public-domain-editions/*.pdf
+Gortyn--public-domain-editions/*--ocr.txt
+# eDiAna, Hieroglyphic Luwian (Round 15 run 1): the licence names no CC variant
+eDiAna/*
+!eDiAna/README.md
+# The Zhuangzi (Round 15 run 3)
+Eno-2019--Zhuangzi-Inner-Chapters/*
+!Eno-2019--Zhuangzi-Inner-Chapters/README.md
+Mair-1994--Zhuangzi-notes/*
+!Mair-1994--Zhuangzi-notes/README.md
+
+# Tianwen, modern readings (finalization of Round 15, batch C): three pages without an open licence
+Tianwen--modern-readings/*.html
+
+# The Poetic Edda (Round 15 run 7)
+Cleasby-Vigfusson-1874/*
+!Cleasby-Vigfusson-1874/README.md
+Bellows-1923--Poetic-Edda/*
+!Bellows-1923--Poetic-Edda/README.md
+Finnur-Jonsson-1932--Eddadigte/*
+!Finnur-Jonsson-1932--Eddadigte/README.md

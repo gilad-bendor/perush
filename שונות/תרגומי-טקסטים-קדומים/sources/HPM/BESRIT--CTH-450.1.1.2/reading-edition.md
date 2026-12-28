@@ -15,7 +15,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **3** `[m]aḫḫan [ … ]`
   - A1 Vs. I 3: `[m]a-aḫ-ḫa-an [ … ]`
 **4** `[ ... ]X.GÀR-it [ ... ]`
-  - A1 Vs. I 4: `[ ... ]X.GÀR-it1 [ ... ]`
+  - A1 Vs. I 4: `[ ... ]X.GÀR-it [ ... ]`
 **5** `[ … (-)p]ianzi`
   - A1 Vs. I 5: `[ … (-)p]í-an-zi ¬¬¬`
 

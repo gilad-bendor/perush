@@ -9,11 +9,11 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 1'
 
 **1** `[ ... ] šanez[zi ... ]`
-  - A 1': `[ ... ] ⸢ša-né-ez⸣-[zi1 ... ]`
+  - A 1': `[ ... ] ⸢ša-né-ez⸣-[zi ... ]`
 **2** `[ ... ]`
   - A 2': `[ ... ]`
 **3** `[{d}kuma]rbi?=ma [ ... ]`
-  - A 2': `[{d}ku-ma]r?-bi-ma2 (Rasur) [ ... ]x`
+  - A 2': `[{d}ku-ma]r?-bi-ma (Rasur) [ ... ]x`
 **4** `{d}kumarbi=ma [ ... ]`
   - A 3': `{d}ku-mar-bi-ma [ ... ]`
 **5** `[ ... ] {GIŠ}ŠÚ.A [ ... ]`

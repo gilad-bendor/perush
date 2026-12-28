@@ -27885,6 +27885,760 @@
      "8df73fcd6e964bc2fa65fa2d52df3fa68b479cf39d6db44699ae866e83a146c5"
     ]
    }
+  },
+  {
+   "id": "CHS--Homeric-Hymns--Nagy/demeter.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/",
+   "note": "Nagy, Hymn to Demeter (Round 15 run 6)",
+   "files": {
+    "CHS--Homeric-Hymns--Nagy/demeter.html": [
+     157424,
+     "32098c98252d653459be4f931cf906771c34060a60202f5df7281d21dce3f1c7"
+    ]
+   }
+  },
+  {
+   "id": "CHS--Homeric-Hymns--Nagy/aphrodite.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://chs.harvard.edu/primary-source/homeric-hymn-to-aphrodite-sb/",
+   "note": "Nagy, Hymn to Aphrodite (Round 15 run 6)",
+   "files": {
+    "CHS--Homeric-Hymns--Nagy/aphrodite.html": [
+     116350,
+     "852ef4274f3d9504c3b00ba32dbd93996e75dca0ea3ab30eb71a15638c7c55ad"
+    ]
+   }
+  },
+  {
+   "id": "CHS--Homeric-Hymns--Nagy/dionysus.html",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://chs.harvard.edu/primary-source/homeric-hymn-to-dionysus-sb/",
+   "note": "Nagy, Hymn to Dionysus (Round 15 run 6)",
+   "files": {
+    "CHS--Homeric-Hymns--Nagy/dionysus.html": [
+     70655,
+     "902e0f06799799bd12b4d54e45f2369ce01728fe824fd4a4019ba92186c5aeea"
+    ]
+   }
+  },
+  {
+   "id": "Allen-Sikes-1904--Homeric-Hymns/homerichymnsedit00homeuoft_djvu.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/homerichymnsedit00homeuoft/homerichymnsedit00homeuoft_djvu.txt",
+   "note": "public domain, OCR (Round 15 run 6)",
+   "files": {
+    "Allen-Sikes-1904--Homeric-Hymns/homerichymnsedit00homeuoft_djvu.txt": [
+     1397223,
+     "1aa9fbc73e0683210495e8e1c3590c183f0ecbfee761df2f0c363b6a8e3de443"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/4.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/4",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/4.json": [
+     49466,
+     "702bd365131bd2053b33bf0afff2a6353074fcdb91f06e030deb326a0b1af4bc"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/7.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/7",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/7.json": [
+     50756,
+     "8a3efae7506351d4689e3c7851704f6e6b2b3665ea177899fb8d4b8b6f22e761"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/9.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/9",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/9.json": [
+     73238,
+     "5ba249f94db8501a3153120db2bc0511b9626e931bb31e0f203ae04687daa358"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/10.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/10",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/10.json": [
+     55111,
+     "47825c3b3601bbd8eda14fb16f1c16dad216951813b561dc9877f2329a00ad42"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/11.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/11",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/11.json": [
+     21403,
+     "3862df68f3f6257edbd0faeb94c1f666718b6729f5f4d8ce376cde57ca800f03"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/13.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/13",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/13.json": [
+     23023,
+     "a6ed8c7510216230ab0df1b9834633d6505615e9d0fa496506aff42b6c2267be"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/16.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/16",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/16.json": [
+     54961,
+     "3f4eb5d8d1add09fd09618d8cd8f61a6bd8fec6e29d0a91e87405b5b11c8ea3e"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/17.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/17",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/17.json": [
+     15494,
+     "e9f5c839f53d5089db93200a2206dc9aa989aafcf6f2dd3aadffffcfdd56eb39"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/18.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/18",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/18.json": [
+     42725,
+     "7964145086295e6ce1b0c16b900f54c430f0cb75d3af2cedb31eab5f75760357"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/21.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/21",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/21.json": [
+     22649,
+     "0c55d938209cf9b4ae0412efedb716f5b2f0b98b750e53b9186875b799a6cd4d"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/22.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/22",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/22.json": [
+     76306,
+     "e72be3b7cc4d8543838a36a14d0ad7577180c0416864ad84ff2bdd3ee34ad6ae"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/23.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/23",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/23.json": [
+     20831,
+     "15520f46f02893ace575e0a74813a122eac0861f856a436f63119eca0a1e3c49"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/34.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/34",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/34.json": [
+     23600,
+     "f3236739cbe2aa689aab7206e0a0cd34f45c2ac56dc4d469f053a094ae3f3452"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/39.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/39",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/39.json": [
+     23334,
+     "3024b4e5feb1aea3553e3e2e3f1f2720265bcaecfa577ba572d714ceb2810545"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/99.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/99",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/99.json": [
+     19529,
+     "ebe1da1e0a4ecbeb36e4b61a265f29bd0510b698e344b36a180f98142612295e"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/100.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/100",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/100.json": [
+     13340,
+     "f9a845049b5da19c50c4447b17af422d6c6149a799d0797da0f09acd1600a91c"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/101.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/101",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/101.json": [
+     16142,
+     "95bc269b096247d18a50410cfb4f9a747f2c57c9df47b7e87e61acb229e6c2d7"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/102.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/102",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/102.json": [
+     13452,
+     "5144f51c615c482179e72ca5a1609cab1b2d99343f1351894209562964134c0d"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/103.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/103",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/103.json": [
+     44754,
+     "7761ef129144d8cff09add91083b905beaf1a992ead3e4ce8b7d92328c35aa4a"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/104.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/104",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/104.json": [
+     71800,
+     "57daa52d8d7f141aabea52fabf04812d3b3c6f188c8cedb1b4df0d19032ff3e9"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/105.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/105",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/105.json": [
+     125704,
+     "5ecb85a8bcb37fc16d8ac3fa7aa0d7cdcbfac7f743a0f55bb58f1834c80951a4"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/106.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/106",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/106.json": [
+     81770,
+     "3842a51b04889a1a98f83467464d8ec8a1715de5730e4eedb64d3ae20a3bbbbd"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/111.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/111",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/111.json": [
+     18050,
+     "c0f062daf050cae79f88bf45e91f23743829bcf14b74884b6b9543d0abae15ba"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/114.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/114",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/114.json": [
+     41574,
+     "5469bcffd19ce873a09224fec1d2be765e4f185abca0b6e939150aec1a52a6e3"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/115.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/115",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/115.json": [
+     50846,
+     "31e9d7d8c5f0fddac435f7e7a50226b9e5499d84c3ccd1bb2174dbe36fe2488b"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/250.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/250",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/250.json": [
+     20912,
+     "a12dd271a7817b0d9a401fc58ead2ac6e0c2ebc8bdff0086f47b45b286a06796"
+    ]
+   }
+  },
+  {
+   "id": "eDiAna/documents/255.json",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.ediana-remake.gwi.uni-muenchen.de/api/v1/corpora/hieroglyphic/documents/255",
+   "note": "eDiAna, Hieroglyphic Luwian (Round 15 run 1)",
+   "files": {
+    "eDiAna/documents/255.json": [
+     62727,
+     "bb54febd32a075bb2b496d8ae43caebfac01d59a7a41f5f41bddf650572e650c"
+    ]
+   }
+  },
+  {
+   "id": "Tzifopoulos-2010--Paradise-Earned/tzifopoulos-paradise-earned.epub",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://chs.harvard.edu/wp-content/uploads/2010/09/tzifopoulos-paradise-earned.epub",
+   "note": "CC BY 3.0 (Round 15 run 4)",
+   "files": {
+    "Tzifopoulos-2010--Paradise-Earned/tzifopoulos-paradise-earned.epub": [
+     26006142,
+     "e67c7099f54485c3dd223a5697f965313d17e7f1a91d894bc37df3f835181e9f"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/introductiontost00buckuoft.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/introductiontost00buckuoft/introductiontost00buckuoft.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/introductiontost00buckuoft.pdf": [
+     19182978,
+     "1fa15478d2ad936b54b16a657e855a0aaa5f989217b45d9c50ff78c7c05c5da8"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/introductiontost00buckuoft--ocr.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/introductiontost00buckuoft/introductiontost00buckuoft_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/introductiontost00buckuoft--ocr.txt": [
+     787896,
+     "ff4fb7d901a11256afe852dbd268d513c9993f108a4a32c2e6dda91b48b0c701"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/inscriptionesgr00solmgoog.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/inscriptionesgr00solmgoog/inscriptionesgr00solmgoog.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/inscriptionesgr00solmgoog.pdf": [
+     1860043,
+     "5cad297986c71e22780372d2ba0b5c356f6e1a114a4c1cf761b0df9d477af5f4"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/inscriptionesgr00solmgoog--ocr.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://archive.org/download/inscriptionesgr00solmgoog/inscriptionesgr00solmgoog_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/inscriptionesgr00solmgoog--ocr.txt": [
+     263291,
+     "822f03e32dbee3ae96a8222d45cba7250e2791eb5d852be047159cbef94438f3"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/sammlungdergriec03colluoft.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/sammlungdergriec03colluoft/sammlungdergriec03colluoft.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/sammlungdergriec03colluoft.pdf": [
+     51493122,
+     "86a14a2a2df9c27532b47c224bf08913bdeb198d242bbd8be6af82818168a701"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/sammlungdergriec03colluoft--ocr.txt",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/sammlungdergriec03colluoft/sammlungdergriec03colluoft_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/sammlungdergriec03colluoft--ocr.txt": [
+     2241884,
+     "811f643b6ce37a2b1caa586ef1ed06ec18cf4515c1487d7356338fe681068335"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/dieinschriftvon00baungoog.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/dieinschriftvon00baungoog/dieinschriftvon00baungoog.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/dieinschriftvon00baungoog.pdf": [
+     4486193,
+     "a337deed0948320fa46387ff62f1e36fe1cd6a014428f74e60fbe8823dc510bb"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/dieinschriftvon00baungoog--ocr.txt",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/dieinschriftvon00baungoog/dieinschriftvon00baungoog_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/dieinschriftvon00baungoog--ocr.txt": [
+     409767,
+     "90c6a1907106fdac0aff00ed46e4d3f86a15d8580b41349b0c53977e4ea7da73"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/dasrechtvongort01philgoog.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/dasrechtvongort01philgoog/dasrechtvongort01philgoog.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/dasrechtvongort01philgoog.pdf": [
+     6647081,
+     "7b63dec3ecba04e993367e259b916d2a5cdd72fefee0527fe22b6dfda78c77f2"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/dasrechtvongort01philgoog--ocr.txt",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/dasrechtvongort01philgoog/dasrechtvongort01philgoog_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/dasrechtvongort01philgoog--ocr.txt": [
+     477576,
+     "f531b7e86b708cf381e339ef6503055b643d57cf898b1c60f3a09061737c121a"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/lawcodegortynai00cretgoog.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/lawcodegortynai00cretgoog/lawcodegortynai00cretgoog.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/lawcodegortynai00cretgoog.pdf": [
+     2851811,
+     "330439fe204a448d0bed2be7bbf38ca7c75478d4d5b21ac02eb5369922e47982"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/altesstadtrecht00fabrgoog.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/altesstadtrecht00fabrgoog/altesstadtrecht00fabrgoog.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/altesstadtrecht00fabrgoog.pdf": [
+     2900849,
+     "df1b43aed7b9731bfda5f264c0d54e72b22c43f98c5ce6c0c2b5eeb5bbc69a2e"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/altesstadtrecht00fabrgoog--ocr.txt",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/altesstadtrecht00fabrgoog/altesstadtrecht00fabrgoog_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/altesstadtrecht00fabrgoog--ocr.txt": [
+     135132,
+     "8f495367327841aea2df0afc13dfd3d457f2ab594203ddda5ecf54a9b4a132bc"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/recueildesinscri1898pari.pdf",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/recueildesinscri1898pari/recueildesinscri1898pari.pdf",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/recueildesinscri1898pari.pdf": [
+     21233152,
+     "117db2f085c6b59a1b5134c005110b4f1eb5484f33a465b807620ac67cfdb437"
+    ]
+   }
+  },
+  {
+   "id": "Gortyn--public-domain-editions/recueildesinscri1898pari--ocr.txt",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://archive.org/download/recueildesinscri1898pari/recueildesinscri1898pari_djvu.txt",
+   "note": "public domain (Round 15 run 4)",
+   "files": {
+    "Gortyn--public-domain-editions/recueildesinscri1898pari--ocr.txt": [
+     827174,
+     "eac156f9bafd070d42257df8cebbc209875280f9bf3163be2d728dd59092d0cb"
+    ]
+   }
+  },
+  {
+   "id": "Tianwen--modern-readings/Zhao-Bingxiang-2022--Yu-and-Qi.html",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://cssn.cn/dkzgxp/zgxp_gjshkxzzzwb/gjshkxzz202204/202304/t20230403_5617615.shtml",
+   "note": "the reading of TW 55 (Round 15, batch C)",
+   "files": {
+    "Tianwen--modern-readings/Zhao-Bingxiang-2022--Yu-and-Qi.html": [
+     148565,
+     "4af96548dde788594b858008bc0fe81365b492d36dce418334081a0cb93f4a09"
+    ]
+   }
+  },
+  {
+   "id": "Tianwen--modern-readings/dugushici--tianwen-notes.html",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://fanti.dugushici.com/ancient_proses/71779/prose_translations/4931",
+   "note": "modern notes on the Tianwen (Round 15, batch C)",
+   "files": {
+    "Tianwen--modern-readings/dugushici--tianwen-notes.html": [
+     62742,
+     "2e06b5332f2a3a8bcc1807a87c0b4c86bdb9841e85522e02a5b733efa58d43da"
+    ]
+   }
+  },
+  {
+   "id": "Tianwen--modern-readings/maigoo--tianwen-notes.html",
+   "kind": "url",
+   "tier": "archive",
+   "source": "https://www.maigoo.com/citiao/292700.html",
+   "note": "modern notes on the Tianwen (Round 15, batch C)",
+   "files": {
+    "Tianwen--modern-readings/maigoo--tianwen-notes.html": [
+     81252,
+     "73a79bf663e876f5c28ee3be2448806de6d22b618ed6bda6551e4022413efd55"
+    ]
+   }
+  },
+  {
+   "id": "Eno-2019--Zhuangzi-Inner-Chapters/eno.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://scholarworks.iu.edu/bitstreams/5dc89a23-c6bf-4190-a1e4-6762dc5359cc/download",
+   "note": "Eno 2019, Zhuangzi: The Inner Chapters (© the author, free for teaching)",
+   "files": {
+    "Eno-2019--Zhuangzi-Inner-Chapters/eno.pdf": [
+     1085062,
+     "a53ab3beda6f8e2514163a3d6eff54f28a131f82c7d04bb58c32e91536411eb3"
+    ]
+   }
+  },
+  {
+   "id": "Eno-2019--Zhuangzi-Inner-Chapters/eno.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Eno-2019--Zhuangzi-Inner-Chapters/eno.pdf",
+   "note": "pdftotext -layout",
+   "files": {
+    "Eno-2019--Zhuangzi-Inner-Chapters/eno.txt": [
+     172123,
+     "103e212320456d28562aace5d219bac61b7260384f62b05f86fb4bc356012fc6"
+    ]
+   }
+  },
+  {
+   "id": "Mair-1994--Zhuangzi-notes/spp048.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "http://sino-platonic.org/complete/spp048_chuangtzu_zhuangzi.pdf",
+   "note": "Mair 1994, Sino-Platonic Papers 48 (CC BY-NC-ND)",
+   "files": {
+    "Mair-1994--Zhuangzi-notes/spp048.pdf": [
+     8487491,
+     "12f6c83a650bb23d1d24231b1bfba8c8bfd47232c153175cd2108d98f8537a9d"
+    ]
+   }
+  },
+  {
+   "id": "Mair-1994--Zhuangzi-notes/spp048.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Mair-1994--Zhuangzi-notes/spp048.pdf",
+   "note": "pdftotext -layout",
+   "files": {
+    "Mair-1994--Zhuangzi-notes/spp048.txt": [
+     343099,
+     "4c61b0bc942c56d5d317009091d2bbc87f11f5c4ade0d5f8f867c2bf5c63ff75"
+    ]
+   }
+  },
+  {
+   "id": "Cleasby-Vigfusson-1874/oi_cleasbyvigfusson.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "http://www.germanic-lexicon-project.org/txt/oi_cleasbyvigfusson.txt",
+   "note": "Cleasby-Vigfusson 1874 (PD; Round 15 run 7)",
+   "files": {
+    "Cleasby-Vigfusson-1874/oi_cleasbyvigfusson.txt": [
+     11254317,
+     "79b305cd54fbcf3747467df2425cda1a0b0348abe351ce2a41318747bbe6fb18"
+    ]
+   }
+  },
+  {
+   "id": "Bellows-1923--Poetic-Edda/pg73533.txt",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+   "note": "Bellows 1923 (Round 15 run 7)",
+   "files": {
+    "Bellows-1923--Poetic-Edda/pg73533.txt": [
+     977828,
+     "be983f2e4f2f97a57bb72095354eb9574bb656d185f16ce460efc7da2574438b"
+    ]
+   }
+  },
+  {
+   "id": "Finnur-Jonsson-1932--Eddadigte/eddadigte.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "http://www.septentrionalia.net/etexts/eddadigte.pdf",
+   "note": "Finnur Jónsson 1932 (Round 15 run 7)",
+   "files": {
+    "Finnur-Jonsson-1932--Eddadigte/eddadigte.pdf": [
+     23205379,
+     "1e903f7c00d8ee6c46871896922aeba76ac37e1e2018109ed12b9f07cd721359"
+    ]
+   }
+  },
+  {
+   "id": "Finnur-Jonsson-1932--Eddadigte/eddadigte.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Finnur-Jonsson-1932--Eddadigte/eddadigte.pdf",
+   "note": "the text layer, -layout",
+   "files": {
+    "Finnur-Jonsson-1932--Eddadigte/eddadigte.txt": [
+     1015937,
+     "1ca294eb06a9a359bb393749ec64ac6a2706ccf9c8612af54a1fcd1c269ca2fe"
+    ]
+   }
   }
  ]
 }

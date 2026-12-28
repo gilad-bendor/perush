@@ -11,12 +11,12 @@ Licence: CC BY-SA 4.0.
 
 ## § 2'
 
-**3** [DU,] Sonnengott, (bist) die Lich[t(quelle) in der Umkreisung von Himmel] und [E]rde.1
+**3** [DU,] Sonnengott, (bist) die Lich[t(quelle) in der Umkreisung von Himmel] und [E]rde.
 
 ## § 3'
 
-**4** [Sonnengot]t, erhabener König, [S]ohn der Ningal,2 [Ver]trag[sr]echt (und) Gewohnheitsrec[ht] machst [DU, Sonnengot]t, bindend.
-**5** Im Lande3 (bist) D[U4 gut ge]stellt5.
+**4** [Sonnengot]t, erhabener König, [S]ohn der Ningal, [Ver]trag[sr]echt (und) Gewohnheitsrec[ht] machst [DU, Sonnengot]t, bindend.
+**5** Im Lande (bist) D[U gut ge]stellt.
 **6** Sonnengott, <ein gerechter> Gott (bist) DU!
 
 ## § 4'
@@ -27,20 +27,20 @@ Licence: CC BY-SA 4.0.
 
 ## § 5'
 
-**10** [Enlil, dein Vater, hat] DIR das [Land], die vier (Welt-)Ecken, in deine Hand [gelegt].6
+**10** [Enlil, dein Vater, hat] DIR das [Land], die vier (Welt-)Ecken, in deine Hand [gelegt].
 **11** Der Herr des [Geric]hts bist DU.
 **12** [Eine Ermüdung am Ort] des Geric[hts] gibt es für dich nicht.
 **13** [Auch u]nter den al[ten Göttern (bist) du, Sonnengott, erhabe]n:
 
 ## § 6'
 
-**14** [Den Göttern stellst DU], Sonnengott, [die Opf]er [bereit];7
-**15** Auch [den al]ten [Göttern] stellst DU [i]hren [Anteil] bereit;8
+**14** [Den Göttern stellst DU], Sonnengott, [die Opf]er [bereit];
+**15** Auch [den al]ten [Göttern] stellst DU [i]hren [Anteil] bereit;
 
 ## § 7'
 
-**16** DIR, dem Sonnengott, [öffnet9 ma]n die Tür [zum Himmel].10
-**17** Das Tor11 des Himmels durchschreitest DU, Sonnengott, als ein Gutgestellter.12
+**16** DIR, dem Sonnengott, [öffnet ma]n die Tür [zum Himmel].
+**17** Das Tor des Himmels durchschreitest DU, Sonnengott, als ein Gutgestellter.
 
 ## § 8'
 
@@ -49,7 +49,7 @@ Licence: CC BY-SA 4.0.
 ## § 9'
 
 **19** Und [wa]s auch immer du, Sonnengott, sagst,
-**20** die Götter aber verneigen sich wiederum vor dir13, dem Sonnengott.
+**20** die Götter aber verneigen sich wiederum vor dir, dem Sonnengott.
 
 ## § 10'
 
@@ -57,13 +57,13 @@ Licence: CC BY-SA 4.0.
 
 ## § 11'
 
-**22** Sonnengott, für den A[nklagegegenst]and14 der verwaisten und geschädigten Menschen15 entschädigst DU, Sonnengott.16
-**23** Wenn bei [Tagesan]bruch [ ... ] der Sonnengott auf der Seite des Himmels17 aufsteig[t],
+**22** Sonnengott, für den A[nklagegegenst]and der verwaisten und geschädigten Menschen entschädigst DU, Sonnengott.
+**23** Wenn bei [Tagesan]bruch [ ... ] der Sonnengott auf der Seite des Himmels aufsteig[t],
 **24** trit[t dein], des Sonnengottes Licht in [alle obe]ren Län[d]er und unteren Länder.
 
 ## § 12'
 
-**25** Die Rechtsangelegenheit18 von Hund und Schwein [r]ichtest DU.19
+**25** Die Rechtsangelegenheit von Hund und Schwein [r]ichtest DU.
 
 ## § 13'
 
@@ -74,18 +74,18 @@ Licence: CC BY-SA 4.0.
 ## § 14'
 
 **29** Welchem Mensche[n aber] die Götter zürnen,
-**30** und (wen) sie vernachlässige[n],20
+**30** und (wen) sie vernachlässige[n],
 **31** [den] behandelst DU, Sonnengott, wieder gütig.
 
 ## § 15'
 
 **32** Mich aber, den K[önig], wirst du, Sonnengot[t, un]terstützen!
-**33** [... o]pf[ere ich] (dir,) dem Sonnengott, [Fleis]ch21, Brot (und) [Bier].
+**33** [... o]pf[ere ich] (dir,) dem Sonnengott, [Fleis]ch, Brot (und) [Bier].
 **34** [U]nd du [wirs]t mich, [deine]n treu[en Diener], den König, [an die H]and [nehmen].
 
 ## § 16'
 
-**35** Die Vie[r22, die du, Sonneng]ott, angesch[irrt hast],23
+**35** Die Vie[r, die du, Sonneng]ott, angesch[irrt hast],
 
 ## § 17'
 
@@ -95,7 +95,7 @@ Licence: CC BY-SA 4.0.
 ## § 18'
 
 **38** Solange [dein]e Vie[r] die Gerste f[ressen],
-**39** [ ... ]24 spreche ich hi[er, der Köni]g, ein Wort zu dir.
+**39** [ ... ] spreche ich hi[er, der Köni]g, ein Wort zu dir.
 **40** Hö[re] mich!
 
 ## § 19'
@@ -105,17 +105,17 @@ Licence: CC BY-SA 4.0.
 ## § 20''
 
 **42** [zu d]e[iner Rech]ten [lauf]en die Äng[st]e,
-**43** zu deiner25 Linken aber laufen die Schrecken.26
+**43** zu deiner Linken aber laufen die Schrecken.
 
 ## § 21''
 
 **44** Bunene, dein Wesir, geht zu deiner Rechten,
-**45** Mišaru aber, dein Wesir, geht zu deiner Linken.27
+**45** Mišaru aber, dein Wesir, geht zu deiner Linken.
 
 ## § 22''
 
-**46** Hier,28 (vor) dir (scil. Sonnengott), habe ich, der König, mich niedergebeugt
-**47** und zu dir spreche ich (jetzt)29:
+**46** Hier, (vor) dir (scil. Sonnengott), habe ich, der König, mich niedergebeugt
+**47** und zu dir spreche ich (jetzt):
 
 ## § 23''
 
@@ -125,20 +125,20 @@ Licence: CC BY-SA 4.0.
 
 ## § 24''
 
-**51** Geh30 (und) sprich zu jenem Gott:31
+**51** Geh (und) sprich zu jenem Gott:
 **52** Habe ICH etwa DIR, meinem Gott, etwas getan?
-**53** Habe ich etwa in irgendetwas gefrevelt?'32
+**53** Habe ich etwa in irgendetwas gefrevelt?'
 
 ## § 25''
 
 **54** Mein Gott, DU hast mich erschaffen.
 **55** DU hast (mich), den Sterblichen, erschaffen.
-**56** ICH aber, was habe ich meinem Gott33 getan?
+**56** ICH aber, was habe ich meinem Gott getan?
 
 ## § 26''
 
-**57** Der Kaufmann, der Mensch,34 hält vor dem Sonnengott die Waage,
-**58** und er verfälscht die Waage.35
+**57** Der Kaufmann, der Mensch, hält vor dem Sonnengott die Waage,
+**58** und er verfälscht die Waage.
 **59** ICH aber, was habe ich meinem Gott getan?
 
 ## § 27''
@@ -147,30 +147,30 @@ Licence: CC BY-SA 4.0.
 
 ## § 28''
 
-**61** Ich [äng]stige mich (jetzt)36.
-**62** Meine Seele aber dr[i]f[t]et an einen anderen Ort.37
+**61** Ich [äng]stige mich (jetzt).
+**62** Meine Seele aber dr[i]f[t]et an einen anderen Ort.
 
 ## § 29''
 
 **63** Wie (einer, der) krank (ist) für den Zeitraum des (ganzen) Jahres,
 **64** auch [ICH] bin (wie) jener geworden.
 **65** Die Krankheit ist mir (zu) viel geworden.
-**66** Das sage ich DIR (jetzt)38, Sonnengott!39.
+**66** Das sage ich DIR (jetzt), Sonnengott!.
 
 ## § 30''
 
 **67** In der Nacht ergreift mich in meinem Bett [ke]in angenehmer T[raum me]hr.
-**68** Für mich, für meinen Namen, wird [ni]chts Gutes mehr offenbar.40
+**68** Für mich, für meinen Namen, wird [ni]chts Gutes mehr offenbar.
 
 ## § 31''
 
-**69** Die Schutzgottheit und die (Gottheit der) Stärke41 (sind) [mir] nicht mehr (gewogen) wie frü[her]42.
-**70** [Ob] du, mein Gott, [mir] vom Mutterleib an nichts Gutes (fest)geschrie[ben43 hast],
-**71** [habe ICH (denn) wie]derum niemal[s] eine Seherin danach [gefragt]?44
+**69** Die Schutzgottheit und die (Gottheit der) Stärke (sind) [mir] nicht mehr (gewogen) wie frü[her].
+**70** [Ob] du, mein Gott, [mir] vom Mutterleib an nichts Gutes (fest)geschrie[ben hast],
+**71** [habe ICH (denn) wie]derum niemal[s] eine Seherin danach [gefragt]?
 
 ## § 32''
 
-**72** [Jetzt rufe ich vor meinem Gott 'G]nade!' aus.45
+**72** [Jetzt rufe ich vor meinem Gott 'G]nade!' aus.
 **73** Und (du), mein Gott, höre mich!
 **74** Ich bin zu einem [nicht gutgestellten] Mann geworden.
 **75** Am Ort des Gerichts aber mich/mir [ ... ].
@@ -185,30 +185,30 @@ Licence: CC BY-SA 4.0.
 
 **79** [Meine] Mutter [aber] gibt es [für m]ich nicht.
 **80** DU, mein Gott, (bist) mir wie eine M[utter], DU.
-**81** Jetz[t aber] win[d]e46 ich mich vor An[gs]t47 Tage und Nächt[e].
+**81** Jetz[t aber] win[d]e ich mich vor An[gs]t Tage und Nächt[e].
 
 ## § 35''
 
 **82** Mein Gott, lass mich überleben!
-**83** (Er)löse mich wie einen Menschen, der g[an]z an (seine) Vergehen gebunden ist!48
+**83** (Er)löse mich wie einen Menschen, der g[an]z an (seine) Vergehen gebunden ist!
 **84** Nimm mich an der Ha[nd] zu einem guten Ort!
-**85** Ziehe mich herauf aus dem Abseits49!
+**85** Ziehe mich herauf aus dem Abseits!
 
 ## § 36''
 
-**86** Wie ein gebrochener50 Mann habe ich zu laufen aufgehört.
+**86** Wie ein gebrochener Mann habe ich zu laufen aufgehört.
 **87** Ich streife nicht mehr auf der dunklen Erde umher wie früher.
 
 ## § 37''
 
 **88** Wohin ich wie Wasser fließe,
-**89** ich kenne meinen (Ziel)ort nicht.51
-**90** Bis52 ich – wie ein Schiff – das Ufer erreiche,
-**91** weiß ich (es) nicht.53
+**89** ich kenne meinen (Ziel)ort nicht.
+**90** Bis ich – wie ein Schiff – das Ufer erreiche,
+**91** weiß ich (es) nicht.
 
 ## § 38''
 
-**92** Ich [ ... ]-e54 [ ... w]ie55 [ ... ]:
+**92** Ich [ ... ]-e [ ... w]ie [ ... ]:
 **93** Mein Gott, nimm mich an der Hand!
 **94** Kümmere dich um mich zur Unterstützung [des ... w]egen!
 **95** Und mir/mich [ ... ]!
@@ -231,7 +231,7 @@ Licence: CC BY-SA 4.0.
 ## § 41'''
 
 **105** [ ... ] etwas [ ... ].
-**106** [ ... ] siebenmal das Vergehen [löse]56!
+**106** [ ... ] siebenmal das Vergehen [löse]!
 **107** [ ... ga]nz fort [ ... ]!
 **108** [ ... ]
 
@@ -243,7 +243,7 @@ Licence: CC BY-SA 4.0.
 ## § 43'''
 
 **111** [ ... w]ie [ ... ].
-**112** [ ... gegenüb]er [wer]den [ ... ] meiner [Mutt]er (Gen.).57
+**112** [ ... gegenüb]er [wer]den [ ... ] meiner [Mutt]er (Gen.).
 
 ## § 44''''
 

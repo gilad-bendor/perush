@@ -6,11 +6,11 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** Folgendermaßen1 (spricht) der Tabarna Muwatalli, der Großkönig, der König des Landes Ḫatti, der Sohn des Muršili, des Großkönigs, des Königs des Landes Ḫatti, Held:
+**1** Folgendermaßen (spricht) der Tabarna Muwatalli, der Großkönig, der König des Landes Ḫatti, der Sohn des Muršili, des Großkönigs, des Königs des Landes Ḫatti, Held:
 **2** Wenn irgendeine [Angelege]nheit einen Menschen belastet,
-**3** [ma]cht er den Göttern seine2 Falldarlegung3.
-**4** Auf dem Dach – in Richtung der Sonnengottheit4 – stellt er zwei Tische aus Rohrgeflecht [(zu)g]edeckt auf,
-**5** einen Tisch stellt er für die Sonnengöttin von Arinna auf und für die männlichen Götter [einen Ti]sch.5
+**3** [ma]cht er den Göttern seine Falldarlegung.
+**4** Auf dem Dach – in Richtung der Sonnengottheit – stellt er zwei Tische aus Rohrgeflecht [(zu)g]edeckt auf,
+**5** einen Tisch stellt er für die Sonnengöttin von Arinna auf und für die männlichen Götter [einen Ti]sch.
 **6** Darauf (befinden sich:) 35 Dickbrote aus einer Handvoll feu[ch]tem Mehl, eine flache Schale mit Honig, darin Feinöl, Fettbrot in einen Topf gefüllt, Grü[tz]e aber in eine Schüssel gefüllt, 30 Krüge mit Wein.
 **7** Sobald er dies he[rgerichtet hat],
 **8** geht der König auf das Dach hinauf.
@@ -19,43 +19,43 @@ Licence: CC BY-SA 4.0.
 ## § 2
 
 **10** Folgendermaßen spricht er:
-**11** Sonnengott des Himmels und Sonnengöttin von Arinna, meine Herrin, [Kön]igin, meine Herrin, Königin de[s Lan]des Ḫatti, Wettergott, König des Himmels, mein Herr, Ḫebat, Königin, meine Herrin, Wettergott von [Ḫ]atti6, König des Himmels, Herr des Landes Ḫatti, mein Herr, Wettergott von Ziplan[da], mein Herr, geliebter Sohn des Wettergottes, Herr des Landes Ḫatti, (göttlicher) Šeri und Ḫurri7, alle männlichen Götter (und) weiblichen Götter, alle Berge (und) Flüsse des Landes Ḫatti, Herren,
-**12** (ihr) göttlichen Herren, Sonnengöttin von Arinna, meine Herrin, und alle Götter von Ḫatti, (meine) Herren, für die ich Priester8 (bin),
-**13** die ihr mir die Herrschaft über das Land Ḫatti ganz zugesprochen habt.9
+**11** Sonnengott des Himmels und Sonnengöttin von Arinna, meine Herrin, [Kön]igin, meine Herrin, Königin de[s Lan]des Ḫatti, Wettergott, König des Himmels, mein Herr, Ḫebat, Königin, meine Herrin, Wettergott von [Ḫ]atti, König des Himmels, Herr des Landes Ḫatti, mein Herr, Wettergott von Ziplan[da], mein Herr, geliebter Sohn des Wettergottes, Herr des Landes Ḫatti, (göttlicher) Šeri und Ḫurri, alle männlichen Götter (und) weiblichen Götter, alle Berge (und) Flüsse des Landes Ḫatti, Herren,
+**12** (ihr) göttlichen Herren, Sonnengöttin von Arinna, meine Herrin, und alle Götter von Ḫatti, (meine) Herren, für die ich Priester (bin),
+**13** die ihr mir die Herrschaft über das Land Ḫatti ganz zugesprochen habt.
 
 ## § 3
 
-**14** Jetzt aber10, (ihr) Götter, hört meine11, eures Priesters (und) eures Dieners, Angelegenheit als Falldarlegung!
-**15** Als erstes12 aber werde ich (die Angelegenheit) von euch13, den herrschaftlichen14 Göttern, (die) eurer Tempel (und) eurer Statuen, als meinen15 Fall darlegen:
+**14** Jetzt aber, (ihr) Götter, hört meine, eures Priesters (und) eures Dieners, Angelegenheit als Falldarlegung!
+**15** Als erstes aber werde ich (die Angelegenheit) von euch, den herrschaftlichen Göttern, (die) eurer Tempel (und) eurer Statuen, als meinen Fall darlegen:
 **16** (darüber,) wie die Götter von Ḫatti gefeiert worden (sind)
 **17** und auch (darüber), wie sie schlecht behandelt worden (sind).
 
 ## § 4
 
-**18** Dann aber werde ich (die) Worte16 meiner Seele als meinen17 Fall darlegen.
-**19** Haltet mir, (ihr) Götter, (meine) Herren18, (euer) Ohr hin!19
-**20** Hört diese meine20 Falldarlegungen an!
-**21** Die Worte, die ich den Göttern, den Herren, als meine21 Falldarlegung mache,
+**18** Dann aber werde ich (die) Worte meiner Seele als meinen Fall darlegen.
+**19** Haltet mir, (ihr) Götter, (meine) Herren, (euer) Ohr hin!
+**20** Hört diese meine Falldarlegungen an!
+**21** Die Worte, die ich den Göttern, den Herren, als meine Falldarlegung mache,
 **22** diese Worte, (ihr) Götter, (meine) Herren, nehmt an!
-**23** Ihr werdet sie erhören.22
-**24** Meine23 Worte aber, die ihr nicht erhört,
-**25** − ich mache sie aber trotzdem24 den Göttern zu meiner25 Falldarlegung
-**26** und sie kommen aus meinem26, eines Menschen, Mund −
-**27** lasst es, (ihr) Götter, (meine) Herren, sie zu hören (scil. überhört sie)!27
+**23** Ihr werdet sie erhören.
+**24** Meine Worte aber, die ihr nicht erhört,
+**25** − ich mache sie aber trotzdem den Göttern zu meiner Falldarlegung
+**26** und sie kommen aus meinem, eines Menschen, Mund −
+**27** lasst es, (ihr) Götter, (meine) Herren, sie zu hören (scil. überhört sie)!
 
 ## § 5
 
-**28** Šeri aber, mein Herr, das Rind des Wettergottes, Hochrangiger des Landes Ḫatti,28
-**29** übermittle in diesen Worten meine29 Falldarlegung (zum Zwecke) des Vortrags vor den Göttern30.
-**30** Die Götter, die Herren, sollen diese Worte als meine31 Falldarlegung hören, die Götter, die Herren des Himmels und der Erde!
+**28** Šeri aber, mein Herr, das Rind des Wettergottes, Hochrangiger des Landes Ḫatti,
+**29** übermittle in diesen Worten meine Falldarlegung (zum Zwecke) des Vortrags vor den Göttern.
+**30** Die Götter, die Herren, sollen diese Worte als meine Falldarlegung hören, die Götter, die Herren des Himmels und der Erde!
 
 ## § X1
 
-**31** Sonnengott32 des Himmels, Sonnengöttin von Arinna, Wettergott von Arinna, Mezzulla, Ḫulla, Zinduḫiya, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Arinna, Wettergott der Rettung (und) Wettergott des Lebens33.
+**31** Sonnengott des Himmels, Sonnengöttin von Arinna, Wettergott von Arinna, Mezzulla, Ḫulla, Zinduḫiya, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Arinna, Wettergott der Rettung (und) Wettergott des Lebens.
 
 ## § X2
 
-**32** Wettergott piḫaššašši34, Ḫebat von Šamuḫa, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Šamuḫa35.
+**32** Wettergott piḫaššašši, Ḫebat von Šamuḫa, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Šamuḫa.
 
 ## § X3
 
@@ -75,7 +75,7 @@ Licence: CC BY-SA 4.0.
 
 ## § X7
 
-**37** Wettergott36 von Ḫatti, erhabenes Kalb, Wettergott des Heeres, Sonnengottheit von Ḫatt[i], Schutzgottheit von Ḫatti, Wettergott von Aleppo, Ḫebat von Aleppo von Ḫ[att]i, Ea (und) Damkina, Zababa, (vergöttlichter) Thron, Allatum, Ištar von Niniveh, lulaḫi-Götter, Kubaba.
+**37** Wettergott von Ḫatti, erhabenes Kalb, Wettergott des Heeres, Sonnengottheit von Ḫatt[i], Schutzgottheit von Ḫatti, Wettergott von Aleppo, Ḫebat von Aleppo von Ḫ[att]i, Ea (und) Damkina, Zababa, (vergöttlichter) Thron, Allatum, Ištar von Niniveh, lulaḫi-Götter, Kubaba.
 
 ## § X8
 
@@ -87,7 +87,7 @@ Licence: CC BY-SA 4.0.
 
 ## § X10
 
-**40** [Z]itḫariyas, Wettergott des Heeres, Sohn des Wettergottes, Schutzgott des Vlieses,37 Berge (und) Flüsse von Zitḫara.
+**40** [Z]itḫariyas, Wettergott des Heeres, Sohn des Wettergottes, Schutzgott des Vlieses, Berge (und) Flüsse von Zitḫara.
 
 ## § X11
 
@@ -95,11 +95,11 @@ Licence: CC BY-SA 4.0.
 
 ## § X12
 
-**42** [Wettergott] von Kummanni, Ḫebat von Kummanni, Wettergott des Šinapši38, Ḫebat des Šinapši, Wettergott des (Berges) Manuziya, NIN.GAL, Pišanuḫi, (Berg) Gallištapa, männliche Götter (und) weibliche Götter, Ber[ge (und) Fl]üsse von Kummanni und des Landes Kummanni.
+**42** [Wettergott] von Kummanni, Ḫebat von Kummanni, Wettergott des Šinapši, Ḫebat des Šinapši, Wettergott des (Berges) Manuziya, NIN.GAL, Pišanuḫi, (Berg) Gallištapa, männliche Götter (und) weibliche Götter, Ber[ge (und) Fl]üsse von Kummanni und des Landes Kummanni.
 
 ## § X13
 
-**43** Wettergott piḫami, (göttliche) Frau39 des Wettergottes piḫami, von Šanaḫwitta, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Šanaḫwitta.
+**43** Wettergott piḫami, (göttliche) Frau des Wettergottes piḫami, von Šanaḫwitta, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Šanaḫwitta.
 
 ## § X14
 
@@ -111,7 +111,7 @@ Licence: CC BY-SA 4.0.
 
 ## § X16
 
-**46** Wettergott von Šarišša, Anzili40, männliche Götter (und) weibliche Götter von Šarišša.
+**46** Wettergott von Šarišša, Anzili, männliche Götter (und) weibliche Götter von Šarišša.
 
 ## § X17
 
@@ -119,11 +119,11 @@ Licence: CC BY-SA 4.0.
 
 ## § X18
 
-**48** Ḫašigašnawanz(a) von Lauwanzatiya41, Mulliyara, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Lawazantiya.
+**48** Ḫašigašnawanz(a) von Lauwanzatiya, Mulliyara, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Lawazantiya.
 
 ## § X19
 
-**49** Wettergott [von x-i]k42, Wettergott von Uda, Ḫebat-Šarruma43, männliche Götter (und) [weibliche Gött]er, Berge (und) Flüsse von Uda.
+**49** Wettergott [von x-i]k, Wettergott von Uda, Ḫebat-Šarruma, männliche Götter (und) [weibliche Gött]er, Berge (und) Flüsse von Uda.
 
 ## § X20
 
@@ -167,7 +167,7 @@ Licence: CC BY-SA 4.0.
 
 ## § X30
 
-**60** Šuwanzipa von Šuwanzana, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Šuwanzana44.
+**60** Šuwanzipa von Šuwanzana, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Šuwanzana.
 
 ## § X31
 
@@ -175,7 +175,7 @@ Licence: CC BY-SA 4.0.
 
 ## § X32
 
-**62** Wettergott von Ḫurniya, der 'König, der Gott'45, von Ḫurniya, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Ḫurniya.
+**62** Wettergott von Ḫurniya, der 'König, der Gott', von Ḫurniya, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Ḫurniya.
 
 ## § X33
 
@@ -199,7 +199,7 @@ Licence: CC BY-SA 4.0.
 
 ## § X38
 
-**68** Wettergott von Ušša46, Wettergott von Parašḫunta, (Berg) Ḫuwalanuwanda, (Fluss) Ḫulaya, männliche Götter (und) weibliche Götter, Berge (und) Flüsse des Unteren Landes.
+**68** Wettergott von Ušša, Wettergott von Parašḫunta, (Berg) Ḫuwalanuwanda, (Fluss) Ḫulaya, männliche Götter (und) weibliche Götter, Berge (und) Flüsse des Unteren Landes.
 
 ## § X39
 
@@ -207,7 +207,7 @@ Licence: CC BY-SA 4.0.
 
 ## § X40
 
-**70** Wettergott von Alazḫana, Telipinu von Ḫanḫana, Ammama von Ḫa(n)ḫana, (Berg) Takurga47, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Ḫa(n)ḫana.
+**70** Wettergott von Alazḫana, Telipinu von Ḫanḫana, Ammama von Ḫa(n)ḫana, (Berg) Takurga, männliche Götter (und) weibliche Götter, Berge (und) Flüsse von Ḫa(n)ḫana.
 
 ## § X41
 
@@ -231,11 +231,11 @@ Licence: CC BY-SA 4.0.
 
 ## § X46
 
-**76** Schutzgottheit des Feldes, Schutzgottheit des Königs, männliche Götter (und) weibliche Götter des Großvaters48 der Majestät.
+**76** Schutzgottheit des Feldes, Schutzgottheit des Königs, männliche Götter (und) weibliche Götter des Großvaters der Majestät.
 
 ## § X47
 
-**77** Männliche Götter (und) weibliche Götter des Vaters49 der Majestät.
+**77** Männliche Götter (und) weibliche Götter des Vaters der Majestät.
 
 ## § X48
 
@@ -283,40 +283,40 @@ Licence: CC BY-SA 4.0.
 
 ## § X59
 
-**89** Wettergott des Hauses der Tawannanna, Wettergott ḫulaššašši, männliche Götter (und) weibliche Götter des Königs und der Königin50.
+**89** Wettergott des Hauses der Tawannanna, Wettergott ḫulaššašši, männliche Götter (und) weibliche Götter des Königs und der Königin.
 **90** Die genannt (sind),
 **91** (und) die nicht genannt (sind),
-**92** welche Tempel der König (und) die Königin aufsuchen,51
+**92** welche Tempel der König (und) die Königin aufsuchen,
 **93** (und) welche Tempel sie nicht aufsuchen,
-**94** die beopfern die Priester (gerade)52,
-**95** (also) die männlichen Götter (und) weiblichen Götter des [Hi]mmels53 (und) der schwarzen Erde54, Himmel (und) Erde, Wolken (und) Winde, Donner (und) Blitz, der Ort55 der Versammlung,56 der Ort, an welchem die Götter (gerade)57 zur Versammlung treten.
-**89** Wettergott des Hauses der Tawannanna, Wettergott ḫulaššašši, männliche Götter (und) weibliche Götter des Königs und der Königin50.
+**94** die beopfern die Priester (gerade),
+**95** (also) die männlichen Götter (und) weiblichen Götter des [Hi]mmels (und) der schwarzen Erde, Himmel (und) Erde, Wolken (und) Winde, Donner (und) Blitz, der Ort der Versammlung, der Ort, an welchem die Götter (gerade) zur Versammlung treten.
+**89** Wettergott des Hauses der Tawannanna, Wettergott ḫulaššašši, männliche Götter (und) weibliche Götter des Königs und der Königin.
 **90** Die genannt (sind),
 **91** (und) die nicht genannt (sind),
-**92** welche Tempel der König (und) die Königin aufsuchen,51
+**92** welche Tempel der König (und) die Königin aufsuchen,
 **93** (und) welche Tempel sie nicht aufsuchen,
-**94** die beopfern die Priester (gerade)52,
-**95** (also) die männlichen Götter (und) weiblichen Götter des [Hi]mmels53 (und) der schwarzen Erde54, Himmel (und) Erde, Wolken (und) Winde, Donner (und) Blitz, der Ort55 der Versammlung,56 der Ort, an welchem die Götter (gerade)57 zur Versammlung treten.
+**94** die beopfern die Priester (gerade),
+**95** (also) die männlichen Götter (und) weiblichen Götter des [Hi]mmels (und) der schwarzen Erde, Himmel (und) Erde, Wolken (und) Winde, Donner (und) Blitz, der Ort der Versammlung, der Ort, an welchem die Götter (gerade) zur Versammlung treten.
 
 ## § X60
 
-**96** Sonnengott58 des Himmels, mein Herr, Hirte der Menschen(kinder),
+**96** Sonnengott des Himmels, mein Herr, Hirte der Menschen(kinder),
 **97** du kommst herauf aus dem Meer, Sonnengott des Himmels,
-**98** und trittst in den Himmel (ein).59
-**99** Sonnengott des Himmels, mein Herr, die Rechtsangelegenheiten60 der Menschen, der Hunde, der Schweine und der Tiere des Feldes richtest DU, Sonnengott, täglich.
-**96** Sonnengott58 des Himmels, mein Herr, Hirte der Menschen(kinder),
+**98** und trittst in den Himmel (ein).
+**99** Sonnengott des Himmels, mein Herr, die Rechtsangelegenheiten der Menschen, der Hunde, der Schweine und der Tiere des Feldes richtest DU, Sonnengott, täglich.
+**96** Sonnengott des Himmels, mein Herr, Hirte der Menschen(kinder),
 **97** du kommst herauf aus dem Meer, Sonnengott des Himmels,
-**98** und trittst in den Himmel (ein).59
-**99** Sonnengott des Himmels, mein Herr, die Rechtsangelegenheiten60 der Menschen, der Hunde, der Schweine und der Tiere des Feldes richtest DU, Sonnengott, täglich.
+**98** und trittst in den Himmel (ein).
+**99** Sonnengott des Himmels, mein Herr, die Rechtsangelegenheiten der Menschen, der Hunde, der Schweine und der Tiere des Feldes richtest DU, Sonnengott, täglich.
 
 ## § X61
 
-**100** ICH hier, Muwatalli, König, Priester der Sonnengöttin von Arinna und aller Götter lege (gerade)61 (meinen) Fall (vor) dem Sonnengott des Himmels dar.
-**101** Sonnengott des Himmels, mein Herr, halte62 an diesem Tag (scil. heute) die Götter an!
-**102** Die Götter, die63 ich an diesem Tag zur64 Falldarlegung mit meiner Zunge angerufen habe,
-**100** ICH hier, Muwatalli, König, Priester der Sonnengöttin von Arinna und aller Götter lege (gerade)61 (meinen) Fall (vor) dem Sonnengott des Himmels dar.
-**101** Sonnengott des Himmels, mein Herr, halte62 an diesem Tag (scil. heute) die Götter an!
-**102** Die Götter, die63 ich an diesem Tag zur64 Falldarlegung mit meiner Zunge angerufen habe,
+**100** ICH hier, Muwatalli, König, Priester der Sonnengöttin von Arinna und aller Götter lege (gerade) (meinen) Fall (vor) dem Sonnengott des Himmels dar.
+**101** Sonnengott des Himmels, mein Herr, halte an diesem Tag (scil. heute) die Götter an!
+**102** Die Götter, die ich an diesem Tag zur Falldarlegung mit meiner Zunge angerufen habe,
+**100** ICH hier, Muwatalli, König, Priester der Sonnengöttin von Arinna und aller Götter lege (gerade) (meinen) Fall (vor) dem Sonnengott des Himmels dar.
+**101** Sonnengott des Himmels, mein Herr, halte an diesem Tag (scil. heute) die Götter an!
+**102** Die Götter, die ich an diesem Tag zur Falldarlegung mit meiner Zunge angerufen habe,
 
 ## § X62
 
@@ -324,7 +324,7 @@ Licence: CC BY-SA 4.0.
 
 ## § X63
 
-**104** Danach65 aber spricht der König folgendermaßen:
+**104** Danach aber spricht der König folgendermaßen:
 **105** Wettergott piḫaššašši, mein Herr, ich war (nur) ein Mensch(enkind),
 **106** aber mein Vater w[a]r für die Sonnengöttin von Arinna und alle (anderen) Götter ein Priester.
 **107** Mein Vater zeugte mich,
@@ -332,7 +332,7 @@ Licence: CC BY-SA 4.0.
 **109** und zog mich groß.
 **110** Er hat mich zum Priester für die Sonnengöttin von Arinna und alle (anderen) Götter gemacht.
 **111** Für das Land Ḫatti aber hat er mich in die Königsherrschaft (ein)gesetzt.
-**104** Danach65 aber spricht der König folgendermaßen:
+**104** Danach aber spricht der König folgendermaßen:
 **105** Wettergott piḫaššašši, mein Herr, ich war (nur) ein Mensch(enkind),
 **106** aber mein Vater w[a]r für die Sonnengöttin von Arinna und alle (anderen) Götter ein Priester.
 **107** Mein Vater zeugte mich,
@@ -343,120 +343,120 @@ Licence: CC BY-SA 4.0.
 
 ## § X64
 
-**112** [J]etzt aber66 lege ich, Muwatalli, der König, der [vo]n dir, dem Wettergott piḫaššašši, großgezogen worden ist, (gerade)67(meinen) Fall dar.
+**112** [J]etzt aber lege ich, Muwatalli, der König, der [vo]n dir, dem Wettergott piḫaššašši, großgezogen worden ist, (gerade)(meinen) Fall dar.
 **113** [Und] die Götter, die ich [m]it meiner Zunge (an)gerufen habe,
 **114** vor (eben) den Göttern habe ich den Fall dargelegt.
-**115** Mache mich bemitleidenswert68 bei den Göttern, (und zwar) bei allen!
+**115** Mache mich bemitleidenswert bei den Göttern, (und zwar) bei allen!
 **116** Meine, des Muwatalli, deines Dieners, W[o]rte meiner Zunge aber nimm
-**117** und fülle sie im Angesicht der Götter ein (d.h. trage sie vor)69!
-**118** Welche Worte ich den Göttern als meine70 Falldarlegung mache,
-**119** sie soll man mir nicht verdrehen!71
-**112** [J]etzt aber66 lege ich, Muwatalli, der König, der [vo]n dir, dem Wettergott piḫaššašši, großgezogen worden ist, (gerade)67(meinen) Fall dar.
+**117** und fülle sie im Angesicht der Götter ein (d.h. trage sie vor)!
+**118** Welche Worte ich den Göttern als meine Falldarlegung mache,
+**119** sie soll man mir nicht verdrehen!
+**112** [J]etzt aber lege ich, Muwatalli, der König, der [vo]n dir, dem Wettergott piḫaššašši, großgezogen worden ist, (gerade)(meinen) Fall dar.
 **113** [Und] die Götter, die ich [m]it meiner Zunge (an)gerufen habe,
 **114** vor (eben) den Göttern habe ich den Fall dargelegt.
-**115** Mache mich bemitleidenswert68 bei den Göttern, (und zwar) bei allen!
+**115** Mache mich bemitleidenswert bei den Göttern, (und zwar) bei allen!
 **116** Meine, des Muwatalli, deines Dieners, W[o]rte meiner Zunge aber nimm
-**117** und fülle sie im Angesicht der Götter ein (d.h. trage sie vor)69!
-**118** Welche Worte ich den Göttern als meine70 Falldarlegung mache,
-**119** sie soll man mir nicht verdrehen!71
+**117** und fülle sie im Angesicht der Götter ein (d.h. trage sie vor)!
+**118** Welche Worte ich den Göttern als meine Falldarlegung mache,
+**119** sie soll man mir nicht verdrehen!
 
 ## § X65
 
-**120** Der Vogel nimmt Zuflucht im Nest,72
+**120** Der Vogel nimmt Zuflucht im Nest,
 **121** und er (über)lebt.
 **122** Ich aber habe Zuflucht bei dem Wettergott piḫaššašši genommen,
-**123** lass mich (über)leben73!
-**124** Worüber ich den Göttern meine74 Fallldarlegung mache,
-**125** fülle die Worte in die Götter ein (d.h. trage sie vor)75!
+**123** lass mich (über)leben!
+**124** Worüber ich den Göttern meine Fallldarlegung mache,
+**125** fülle die Worte in die Götter ein (d.h. trage sie vor)!
 **126** Sie sollen mich erhören!
-**127** Und auch dann werde ich den Wettergott piḫaššašši immer wieder76 erhöhen:
-**120** Der Vogel nimmt Zuflucht im Nest,72
+**127** Und auch dann werde ich den Wettergott piḫaššašši immer wieder erhöhen:
+**120** Der Vogel nimmt Zuflucht im Nest,
 **121** und er (über)lebt.
 **122** Ich aber habe Zuflucht bei dem Wettergott piḫaššašši genommen,
-**123** lass mich (über)leben73!
-**124** Worüber ich den Göttern meine74 Fallldarlegung mache,
-**125** fülle die Worte in die Götter ein (d.h. trage sie vor)75!
+**123** lass mich (über)leben!
+**124** Worüber ich den Göttern meine Fallldarlegung mache,
+**125** fülle die Worte in die Götter ein (d.h. trage sie vor)!
 **126** Sie sollen mich erhören!
-**127** Und auch dann werde ich den Wettergott piḫaššašši immer wieder76 erhöhen:
+**127** Und auch dann werde ich den Wettergott piḫaššašši immer wieder erhöhen:
 
 ## § X66
 
 **128** Wenn die Götter meine Worte hören,
-**129** welche böse Angelegenheit in meinem77 Herzen (ist),
-**130** die werden die Götter mir wieder gut machen (und auf)heben .78
-**131** Wessen Ruhm bin ich (dann)?79
-**132** Werde nicht ich der Ruhm des Wettergottes piḫaššašši, meines Herrn, sein?80
+**129** welche böse Angelegenheit in meinem Herzen (ist),
+**130** die werden die Götter mir wieder gut machen (und auf)heben .
+**131** Wessen Ruhm bin ich (dann)?
+**132** Werde nicht ich der Ruhm des Wettergottes piḫaššašši, meines Herrn, sein?
 **133** Wenn ein Gott oder ein Mensch(enkind) (hin)sieht,
 **134** wird er folgendermaßen sprechen:
-**135** „Wahrhaftig81, du, Wettergott piḫaššašši, mein Herr, König des Himmels, erkanntest den Menschen an,
-**136** du brachtest82 ihn erfolgreich auf (seinen) Weg,
+**135** „Wahrhaftig, du, Wettergott piḫaššašši, mein Herr, König des Himmels, erkanntest den Menschen an,
+**136** du brachtest ihn erfolgreich auf (seinen) Weg,
 **137** du versorgtest ihn,
-**138** du brachtest ihn durch die Zeiten.“83
-**139** Und so84 werden in Zukunft85 mein Sohn (und) mein Enkel, die Könige (und) Königinnen von Ḫatti, die Prinzen (und) Herren dem Wettergott piḫaššašši, meinem Herrn, Ehrfurcht entgegenbringen.
+**138** du brachtest ihn durch die Zeiten.“
+**139** Und so werden in Zukunft mein Sohn (und) mein Enkel, die Könige (und) Königinnen von Ḫatti, die Prinzen (und) Herren dem Wettergott piḫaššašši, meinem Herrn, Ehrfurcht entgegenbringen.
 **140** Sie werden folgendermaßen sprechen:
-**141** „Wahrhaftig86, jener87 Gott (ist) ein erhabener Held, ein gerechter88 Gott!“
-**142** Die Götter des Himmels, die Berge (und) Flüsse werden dich rühmen89!90
+**141** „Wahrhaftig, jener Gott (ist) ein erhabener Held, ein gerechter Gott!“
+**142** Die Götter des Himmels, die Berge (und) Flüsse werden dich rühmen!
 **128** Wenn die Götter meine Worte hören,
-**129** welche böse Angelegenheit in meinem77 Herzen (ist),
-**130** die werden die Götter mir wieder gut machen (und auf)heben .78
-**131** Wessen Ruhm bin ich (dann)?79
-**132** Werde nicht ich der Ruhm des Wettergottes piḫaššašši, meines Herrn, sein?80
+**129** welche böse Angelegenheit in meinem Herzen (ist),
+**130** die werden die Götter mir wieder gut machen (und auf)heben .
+**131** Wessen Ruhm bin ich (dann)?
+**132** Werde nicht ich der Ruhm des Wettergottes piḫaššašši, meines Herrn, sein?
 **133** Wenn ein Gott oder ein Mensch(enkind) (hin)sieht,
 **134** wird er folgendermaßen sprechen:
-**135** „Wahrhaftig81, du, Wettergott piḫaššašši, mein Herr, König des Himmels, erkanntest den Menschen an,
-**136** du brachtest82 ihn erfolgreich auf (seinen) Weg,
+**135** „Wahrhaftig, du, Wettergott piḫaššašši, mein Herr, König des Himmels, erkanntest den Menschen an,
+**136** du brachtest ihn erfolgreich auf (seinen) Weg,
 **137** du versorgtest ihn,
-**138** du brachtest ihn durch die Zeiten.“83
-**139** Und so84 werden in Zukunft85 mein Sohn (und) mein Enkel, die Könige (und) Königinnen von Ḫatti, die Prinzen (und) Herren dem Wettergott piḫaššašši, meinem Herrn, Ehrfurcht entgegenbringen.
+**138** du brachtest ihn durch die Zeiten.“
+**139** Und so werden in Zukunft mein Sohn (und) mein Enkel, die Könige (und) Königinnen von Ḫatti, die Prinzen (und) Herren dem Wettergott piḫaššašši, meinem Herrn, Ehrfurcht entgegenbringen.
 **140** Sie werden folgendermaßen sprechen:
-**141** „Wahrhaftig86, jener87 Gott (ist) ein erhabener Held, ein gerechter88 Gott!“
-**142** Die Götter des Himmels, die Berge (und) Flüsse werden dich rühmen89!90
+**141** „Wahrhaftig, jener Gott (ist) ein erhabener Held, ein gerechter Gott!“
+**142** Die Götter des Himmels, die Berge (und) Flüsse werden dich rühmen!
 
 ## § X67
 
-**143** In MIR aber91, Muwatalli, deinem Diener, wird sich die Seele freuen.
+**143** In MIR aber, Muwatalli, deinem Diener, wird sich die Seele freuen.
 **144** Ich werde den Wettergott piḫaššašši, meinen Herrn, erhöhen.
 **145** Sowohl über die Tempel, die ich dir errichten werde,
 **146** als auch über die Riten, die ich für dich [vollzie]hen werde,
 **147** wirst du dich, Wettergott piḫaššašši, mein Herr, freuen.
-**148** Das Dickbrot und das Libationsopfer, das ich dem Wettergott piḫaššašši, meinem Herrn, (jetzt)92 gebe,93
-**149** das will ich ihm94 freudig geben!
-**150** Verängstigt95 aber will ich (es) dir nicht mehr96 geben!
-**151** Wettergott piḫaššašši, mein Herr, scheine97 auf mich (von) oben (so mild) wie der Mondschein!
+**148** Das Dickbrot und das Libationsopfer, das ich dem Wettergott piḫaššašši, meinem Herrn, (jetzt) gebe,
+**149** das will ich ihm freudig geben!
+**150** Verängstigt aber will ich (es) dir nicht mehr geben!
+**151** Wettergott piḫaššašši, mein Herr, scheine auf mich (von) oben (so mild) wie der Mondschein!
 **152** Wärme mich aber (von) oben wie der Sonnengott des Himmels!
-**143** In MIR aber91, Muwatalli, deinem Diener, wird sich die Seele freuen.
+**143** In MIR aber, Muwatalli, deinem Diener, wird sich die Seele freuen.
 **144** Ich werde den Wettergott piḫaššašši, meinen Herrn, erhöhen.
 **145** Sowohl über die Tempel, die ich dir errichten werde,
 **146** als auch über die Riten, die ich für dich [vollzie]hen werde,
 **147** wirst du dich, Wettergott piḫaššašši, mein Herr, freuen.
-**148** Das Dickbrot und das Libationsopfer, das ich dem Wettergott piḫaššašši, meinem Herrn, (jetzt)92 gebe,93
-**149** das will ich ihm94 freudig geben!
-**150** Verängstigt95 aber will ich (es) dir nicht mehr96 geben!
-**151** Wettergott piḫaššašši, mein Herr, scheine97 auf mich (von) oben (so mild) wie der Mondschein!
+**148** Das Dickbrot und das Libationsopfer, das ich dem Wettergott piḫaššašši, meinem Herrn, (jetzt) gebe,
+**149** das will ich ihm freudig geben!
+**150** Verängstigt aber will ich (es) dir nicht mehr geben!
+**151** Wettergott piḫaššašši, mein Herr, scheine auf mich (von) oben (so mild) wie der Mondschein!
 **152** Wärme mich aber (von) oben wie der Sonnengott des Himmels!
 
 ## § X68
 
 **153** Schreite mit mir an der rechten Hand!
-**154** Verbinde dich mit mir wie mit einem Rind zum Ziehen98!
-**155** Nach Art des Wettergottes aber schreite mit mir nach oben!99
-**156** Wahrhaftig100, ICH101 will folgendermaßen sprechen:
-**157** „Vom Wettergott piḫaššašši (bin) ich anerka[nnt, groß]gezogen und geschätzt102 worden.
+**154** Verbinde dich mit mir wie mit einem Rind zum Ziehen!
+**155** Nach Art des Wettergottes aber schreite mit mir nach oben!
+**156** Wahrhaftig, ICH will folgendermaßen sprechen:
+**157** „Vom Wettergott piḫaššašši (bin) ich anerka[nnt, groß]gezogen und geschätzt worden.
 **158** Und er [ ... ]-te.“
 **159** Wie [ ... ] ruf-[ ... ].
 **153** Schreite mit mir an der rechten Hand!
-**154** Verbinde dich mit mir wie mit einem Rind zum Ziehen98!
-**155** Nach Art des Wettergottes aber schreite mit mir nach oben!99
-**156** Wahrhaftig100, ICH101 will folgendermaßen sprechen:
-**157** „Vom Wettergott piḫaššašši (bin) ich anerka[nnt, groß]gezogen und geschätzt102 worden.
+**154** Verbinde dich mit mir wie mit einem Rind zum Ziehen!
+**155** Nach Art des Wettergottes aber schreite mit mir nach oben!
+**156** Wahrhaftig, ICH will folgendermaßen sprechen:
+**157** „Vom Wettergott piḫaššašši (bin) ich anerka[nnt, groß]gezogen und geschätzt worden.
 **158** Und er [ ... ]-te.“
 **159** Wie [ ... ] ruf-[ ... ].
 
 ## § 6
 
-**160** [ ... ]103 versorgt [ ... ]104
+**160** [ ... ] versorgt [ ... ]
 **161** [ ... ] Dickbrot(e) dem Sonnengott des Himmels, ditto, ZERSTÖRT.
-**162** [ ... brich]t105 [er].
+**162** [ ... brich]t [er].
 
 ## § 7
 
@@ -465,7 +465,7 @@ Licence: CC BY-SA 4.0.
 ## § 8
 
 **164** Drei Dickbrote aus einer Handvoll feuchtem Mehl für die Sonnengöttin von Arinna.
-**165** Er füllt sie, (ihr) Inneres, mit Honig (und) Feinöl.106
+**165** Er füllt sie, (ihr) Inneres, mit Honig (und) Feinöl.
 **166** Er stellt sie auf den Tisch der Sonnengöttin von Arinna.
 **167** [Dan]ach aber schüttet er Fettbrot (und) Grütze auf die Dickbrote.
 **168** Er libiert einen Krug Wein davor.
@@ -505,7 +505,7 @@ Licence: CC BY-SA 4.0.
 ## § 13
 
 **189** Danach aber [bric]ht er drei weiße Dickbrote, eines davon rot, für den Wettergott von Zip(pa)landa.
-**190** Sie füllen107 sie, (ihr) Inneres, (mit) Honig (und) Feinöl.
+**190** Sie füllen sie, (ihr) Inneres, (mit) Honig (und) Feinöl.
 **191** Er stellt sie auf den Tisch des Wettergottes von Zippalanda.
 **192** Danach aber schüttet er Fettbrot (und) Grütze auf die Dickbrote.
 **193** Er libiert einen Krug mit Wein.
@@ -533,18 +533,18 @@ Licence: CC BY-SA 4.0.
 ## § 18
 
 **202** Danach aber bricht er drei weiße Dickbrote, eines davon rot, für die Flüsse. Ditto.
-**203** Er stellt sie auf den Tisch des Wettergottes piḫaššašši.108
+**203** Er stellt sie auf den Tisch des Wettergottes piḫaššašši.
 
 ## § 19
 
 **204** Sobald er aber abschließt, die Dickbrote zu brechen,
-**205** welche Worte (da) der Majestät auf dem Herzen (liegen),109
-**206** die legt sie (vor) den Göttern als ihren110 Fall dar.
-**207** Sobald aber der Vortrag der Falldarlegung111 beendet ist:
+**205** welche Worte (da) der Majestät auf dem Herzen (liegen),
+**206** die legt sie (vor) den Göttern als ihren Fall dar.
+**207** Sobald aber der Vortrag der Falldarlegung beendet ist:
 
 ## § 20
 
-**208** Danach112 bricht er drei weiße D[ickbrot]e, eines davon rot, für die männlichen Götter aller Länder.
+**208** Danach bricht er drei weiße D[ickbrot]e, eines davon rot, für die männlichen Götter aller Länder.
 **209** Er schüttet Fettbrot (und) Grütze hin,
 **210** gießt Honig (und) Feinöl aus,
 **211** libiert einen Krug mit Wein.
@@ -552,13 +552,13 @@ Licence: CC BY-SA 4.0.
 ## § 21
 
 **212** Danach aber bricht er drei weiße Dickbrote für die weiblichen Göttinnen aller Länder.
-**213** Welchen er seinen113 Fall vorgelegt hat,
+**213** Welchen er seinen Fall vorgelegt hat,
 **214** schüttet er Fettbrot (und) Grütze auf die Dickbrote.
 **215** Er gießt Honig (und) Feinöl aus.
 
 ## § 22
 
-**216** Danach aber bricht er zwei Dickbrote für die Berge (und) Flüsse114. Ditto.
+**216** Danach aber bricht er zwei Dickbrote für die Berge (und) Flüsse. Ditto.
 
 ## § 23
 

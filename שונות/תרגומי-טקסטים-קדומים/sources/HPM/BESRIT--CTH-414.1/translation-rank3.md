@@ -10,7 +10,7 @@ Licence: CC BY-SA 4.0.
 **2** [und man (ihn)] mit Holz [bedeckt, ]
 **3** [spricht man diese Worte:]
 **4** [„Wegen eines Palastes,] den du baust,
-**5** hat man [den Sonnengott] und den Wettergott befragt.1“
+**5** hat man [den Sonnengott] und den Wettergott befragt.“
 
 ## §2
 
@@ -58,7 +58,7 @@ Licence: CC BY-SA 4.0.
 
 **30** „Und wiederum preise ich den Wettergott, meinen Vater.“
 **31** Der König verlangt vom Wettergott Hölzer,
-**32** welche die Regengüsse stark (und) groß gemacht haben.2
+**32** welche die Regengüsse stark (und) groß gemacht haben.
 
 ## §9
 
@@ -66,13 +66,13 @@ Licence: CC BY-SA 4.0.
 **34** Der Löwe hat darunter geschlafen,
 **35** und der Leopard hat unter euch geschlafen.
 **36** Der Bär kletterte auf euch.
-**37** Der Wettergott, mein Vater, legte Böses zu euch.“3
+**37** Der Wettergott, mein Vater, legte Böses zu euch.“
 
 ## §10
 
 **38** „[Ri]nder aber weideten unter euch,
 **39** Schafe weideten unter euch.
-**40** Jetzt habe ich, der König Labarna, mich mit euch verbündet4
+**40** Jetzt habe ich, der König Labarna, mich mit euch verbündet
 **41** und rief die Throngöttin, meine Gefährtin, an.“
 
 ## §11
@@ -88,9 +88,9 @@ Licence: CC BY-SA 4.0.
 
 **48** „Geht jetzt aber von diesem Land hinauf!
 **49** Der Wettergott hat euch dem König übergeben.
-**50** Man wird auf euch die Regalia stellen.5
+**50** Man wird auf euch die Regalia stellen.
 **51** Er wird euch oben laufen lassen
-**52** und über euch6 wird man beschwören.“
+**52** und über euch wird man beschwören.“
 
 ## §13
 
@@ -107,9 +107,9 @@ Licence: CC BY-SA 4.0.
 
 **61** „Wenn in eurem Inneren die ila-Krankheit
 **62** oder in eurem Innern die Krankheit des Sonnengottes (ist),
-**63** [f]egt es/sie aus!7
+**63** [f]egt es/sie aus!
 **64** Der König Labarna kommt und
-**65** [schütt]et in euer Herz Zinn und Eisen!“8
+**65** [schütt]et in euer Herz Zinn und Eisen!“
 
 ## §15
 
@@ -118,13 +118,13 @@ Licence: CC BY-SA 4.0.
 **68** „Komm, ich schicke dich zum Meer.
 **69** Wenn du aber gehst,
 **70** spähe in den grünen Wald,
-**71** wer dort ist (Pl.)!“9
+**71** wer dort ist (Pl.)!“
 
 ## §16
 
 **72** Und jener antwortet:
 **73** „Ich beobachtete.
-**74** Išduštaya (und) Papaya, die unteren, uralten, weiblichen10 Götter knien dort.“
+**74** Išduštaya (und) Papaya, die unteren, uralten, weiblichen Götter knien dort.“
 
 ## §17
 
@@ -132,17 +132,17 @@ Licence: CC BY-SA 4.0.
 **76** „Was machen sie?“
 **77** Und jener antwortet ihm:
 **78** „Sie hält einen Spinnrocken
-**79** (und) sie halten volle Spindeln.“11
+**79** (und) sie halten volle Spindeln.“
 
 ## §18
 
 **80** „Sie spinnen die Jahre des Königs.
-**81** Und die Kürze der Jahre12 (und) ihre Anzahl ist nicht offensichtlich.“
+**81** Und die Kürze der Jahre (und) ihre Anzahl ist nicht offensichtlich.“
 
 ## §19
 
 **82** Der Thron spricht zum König:
-**83** „Und zieh ferner seine Enkel an ein Fenster des Hauses des Königs!“13
+**83** „Und zieh ferner seine Enkel an ein Fenster des Hauses des Königs!“
 
 ## §20
 
@@ -150,7 +150,7 @@ Licence: CC BY-SA 4.0.
 **85** vor jene stellt er zapzaki hin
 **86** und schüttet Feigen hin.
 **87** Und vor jene stellt er ein kenupi
-**88** und schüttet Rosinen und ḫašigga hin.14
+**88** und schüttet Rosinen und ḫašigga hin.
 **89** „Besänftigt den König!“
 
 ## §21
@@ -170,7 +170,7 @@ Licence: CC BY-SA 4.0.
 **99** „Tritt hin, großer Stern!“
 **100** Er s[etz]t die Berge an ihren Platz.
 **101** „Berg Pentaya, sei an deinem Platz!
-**102** Den Großen15 sollst du nicht vertreiben!16
+**102** Den Großen sollst du nicht vertreiben!
 **103** Berg Harga, sei an deinem Platz!
 **104** Berg Tutḫaliya, sei an deinem Platz!
 **105** [Die Gro]ßen sollst du nicht vertreiben!“
@@ -178,15 +178,15 @@ Licence: CC BY-SA 4.0.
 ## §23
 
 **106** „Ber[g Ši]tuwani, Berg Piškurunuwa, s[eid] an eurem Platz!
-**107** die Großen vertreibt nicht!“17
+**107** die Großen vertreibt nicht!“
 
 ## §24
 
 **108** [ … ] der König geht ins Gebirge
-**109** und hebt die große Sonnengöttin hoch18
+**109** und hebt die große Sonnengöttin hoch
 **110** [und be]schwört
 **111** und singt?:
-**112** „[Dem König] nahm dieser (und) dieser die Krankheit weg.“19
+**112** „[Dem König] nahm dieser (und) dieser die Krankheit weg.“
 
 ## §25
 
@@ -209,7 +209,7 @@ Licence: CC BY-SA 4.0.
 
 ## §27
 
-**126** „In dem kinupi-Gefäß schichte die Pranke? eines Löwen und die Pranke? eines Leoparden aufeinander20
+**126** „In dem kinupi-Gefäß schichte die Pranke? eines Löwen und die Pranke? eines Leoparden aufeinander
 **127** Und halte sie!“
 
 ## §28
@@ -217,7 +217,7 @@ Licence: CC BY-SA 4.0.
 **128** „Flicht sie zusammen,
 **129** mache sie zu einem!
 **130** Bring das zum Herzen eines Mannes.
-**131** Die Seele des Königs soll mit seinem Herzen verflochten sein!“21
+**131** Die Seele des Königs soll mit seinem Herzen verflochten sein!“
 
 ## §29
 
@@ -237,17 +237,17 @@ Licence: CC BY-SA 4.0.
 ## §31
 
 **141** „Telipinu soll kommen!
-**142** [ … ] soll er öffnen!22
+**142** [ … ] soll er öffnen!
 **143** Wein soll er herbeibringen, neun Siebenfache!
 **144** Ins Gebirge soll er (es) bringen!“
 **145** Alle Götter (sind) im Gebirge versammelt.
-**146** Sie erfreuen sich am König23
-**147** und ihn schätzen24 sie.
+**146** Sie erfreuen sich am König
+**147** und ihn schätzen sie.
 
 ## §32
 
 **148** Sonnengott und Wettergott kümmerten sich um den König.
-**149** Sie verjüngten ihn.25
+**149** Sie verjüngten ihn.
 **150** Seinen Jahren gaben sie keine Begrenzung.
 
 ## §33
@@ -267,7 +267,7 @@ Licence: CC BY-SA 4.0.
 ## §35
 
 **159** Wenn der Zimmermann geht, um išḫiššana- und išparuzzi-Holz zu schlagen,
-**160** nimmt er aus dem Palast 20 Zahnbrote und 50 Soldatenbrote.26
+**160** nimmt er aus dem Palast 20 Zahnbrote und 50 Soldatenbrote.
 
 ## §36
 
@@ -311,17 +311,17 @@ Licence: CC BY-SA 4.0.
 ## §43
 
 **179** „Die Götter haben den Herd hingestellt.
-**180** Sie haben ihn mit Kupfer(perlen) besprengt.27
-**181** Sie haben ihn mit Eisen abgew[is]cht.28
+**180** Sie haben ihn mit Kupfer(perlen) besprengt.
+**181** Sie haben ihn mit Eisen abgew[is]cht.
 **182** Die Götter sitzen darauf.
-**183** Die Herren des Hauses – König und Königin, Zweitfrauen – setzen sich.29
-**184** Und sie bewegen sich wie šaša-Tiere.30
+**183** Die Herren des Hauses – König und Königin, Zweitfrauen – setzen sich.
+**184** Und sie bewegen sich wie šaša-Tiere.
 
 ## §44
 
 **185** Und die Töchter des Hauses setzen sich.
 **186** Die tuḫḫan-Hölzer liegen darauf,
-**187** neben ihnen aber liegt šaḫuwan.31
+**187** neben ihnen aber liegt šaḫuwan.
 **188** Und memal liegt da.
 **189** Der Herd spricht:
 **190** „Dies da ist gut für mich.“
@@ -331,58 +331,58 @@ Licence: CC BY-SA 4.0.
 **191** Und die Brüder setzen sich.
 **192** Sie freuen sich wie? Adler.
 **193** Und der Herd spricht:
-**194** „Die[s da ist g]ut [für mich]!“32
+**194** „Die[s da ist g]ut [für mich]!“
 
 ## §46
 
-**195** Und der König33 und die Königin [ … ] sollen [ … ] der Götter sein!
-**196** Die Söhne des Königs [ … ]34
+**195** Und der König und die Königin [ … ] sollen [ … ] der Götter sein!
+**196** Die Söhne des Königs [ … ]
 
 ## §47
 
-**197** Sie knien am Herd nieder.35
+**197** Sie knien am Herd nieder.
 **198** Söhne, Töchter, Enkel (und) Urenkel sollen zahlreich werden!
 **199** Der Herd aber spricht:
-**200** „Dies da ist gut für mich!“36
+**200** „Dies da ist gut für mich!“
 
 ## §48
 
 **201** Aus dem Palast aber nimmt man dies:
-**202** 1 wakšur Schaffett, 1 wakšur Honig, 1 Käse, 1 Lab, weiße Wolle, schwarze Wolle, 1 ŠADU Bierwürze37, 1 ŠADU Malz, Nüsse, Rosinen, leti-Holz, šuwaitar-Holz, Rinderfell, Salz, soviel wie im Herd angerichtet werd(en kann).38
+**202** 1 wakšur Schaffett, 1 wakšur Honig, 1 Käse, 1 Lab, weiße Wolle, schwarze Wolle, 1 ŠADU Bierwürze, 1 ŠADU Malz, Nüsse, Rosinen, leti-Holz, šuwaitar-Holz, Rinderfell, Salz, soviel wie im Herd angerichtet werd(en kann).
 
 ## §49
 
 **203** Man legt 10 Schenkel hin.
 **204** Man spricht folgendermaßen:
 **205** „Wie diese Schenkel arlipa stehen ,
-**206** so soll(en) auch des Königs Worte ebenso arlipa stehen!“39
+**206** so soll(en) auch des Königs Worte ebenso arlipa stehen!“
 
 ## §50
 
 **207** Und man stellt Weinreben auf.
 **208** Ebenso:
 **209** „Wie der Wein nach unten Wurzeln, nach oben aber Reben treibt,
-**210** so sollen auch König und Königin die Wurzeln nach unten und die Reben nach oben! treiben.“40
+**210** so sollen auch König und Königin die Wurzeln nach unten und die Reben nach oben! treiben.“
 
 ## §51
 
 **211** Man stellt einen eya-Baum auf.
 **212** Ebenso:
-**213** „Wie der41 eya-Baum immer wachsend (ist)
+**213** „Wie der eya-Baum immer wachsend (ist)
 **214** und die Blätter nicht abwirft,
 **215** so sollen König und Königin ebenso wachsend sein
-**216** und ihre Worte sollen ebenso beständig sein.“42
+**216** und ihre Worte sollen ebenso beständig sein.“
 
 ## §52
 
 **217** Man stellt einen artarti- und einen maršiqqa-Baum auf
 **218** und man spricht folgendermaßen:
-**219** „Wie man diese (Text D3 add.: mehr und mehr43) pflegt,
-**220** so sollen auch Enkel (und) Urenkel den König und die Königin ebenso pflegen.“44
+**219** „Wie man diese (Text D3 add.: mehr und mehr) pflegt,
+**220** so sollen auch Enkel (und) Urenkel den König und die Königin ebenso pflegen.“
 
 ## §53
 
-**221** Dies alles legt man unter den Herd.45
+**221** Dies alles legt man unter den Herd.
 
 ## §54
 

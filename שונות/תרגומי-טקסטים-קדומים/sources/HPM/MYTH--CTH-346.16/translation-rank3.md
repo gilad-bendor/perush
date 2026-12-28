@@ -47,7 +47,7 @@ Licence: CC BY-SA 4.0.
 **30** [ ... ]
 **31** [W]o [ ... ] Silber (und) Gold [ ... ]?
 **32** Von wo [ ... ] es [ ... ]?
-**33** Und sich [ ... ] jene[r1 ... ]
+**33** Und sich [ ... ] jene[r ... ]
 **34** [ ... ] nicht bekannt.
 **35** Der ..., der [ ... ]
 **36** Er macht es [ ... ]
@@ -57,7 +57,7 @@ Licence: CC BY-SA 4.0.
 **37** Der gewichtige Wettergott [ ... ] jene Worte [ ... ] Mens[ch-? ... ]
 **38** [ ... ] und hörte.
 **39** Der gewichtige Wettergott [ ... ] sich [ ... ].
-**40** [ ... ] der subaräischen2 Erde (und) des Him[me]ls [ ... ]
+**40** [ ... ] der subaräischen Erde (und) des Him[me]ls [ ... ]
 **41** [ ... ] der König aller Me[ns]chen [ ... ]
 **42** [ ... ] seine [Tapfer]keit (und) sein Helden[mut ... ]
 **43** [ ... ] seine [ ... ] hinaus.
@@ -81,5 +81,7 @@ Licence: CC BY-SA 4.0.
 ## Notes
 
 - § 2':1: Oder ⸢É⸣ zu lesen.
+- § 4''':T1: Im jH belegt nach Hoffner – Melchert 2008, 146. Ansonsten könnte man noch zu iniššan „in jener Art“ ergänzen.
+- § 5''':T2: Vgl. dazu HEG II 1203 mit Hinweis auf weitere Literatur und andere Interpretationsmöglichkeiten.
 - T1: Im jH belegt nach Hoffner – Melchert 2008, 146. Ansonsten könnte man noch zu iniššan „in jener Art“ ergänzen.
 - T2: Vgl. dazu HEG II 1203 mit Hinweis auf weitere Literatur und andere Interpretationsmöglichkeiten.

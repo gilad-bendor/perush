@@ -56,3 +56,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **12** `[ … ] nu an-[ … ] DINGIR{MEŠ}`
   - A Rs. III 11: `[ … ]-x nu ⸢an?⸣-[ _ ]-x ⸢DINGIR?{MEŠ}?⸣`
+  - ? : `Text bricht ab.`

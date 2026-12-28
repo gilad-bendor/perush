@@ -7,46 +7,46 @@ Licence: CC BY-SA 4.0.
 ## § 1
 
 **1** [ ... ]
-**2** [ ... 1], der die [g]er[echt]en Menschen er[h]öht,
+**2** [ ... ], der die [g]er[echt]en Menschen er[h]öht,
 **3** die schlechten Menschen [aber] wie Holz fällt,
-**4** den schlecht[en] Menschen aber die šakšakila-2 auf ihre Schädel schlägt
+**4** den schlecht[en] Menschen aber die šakšakila- auf ihre Schädel schlägt
 **5** [und] sie vernichtet.
 
 ## § 2
 
 **6** (Es war einmal) eine [S]tadt – [Š]udul ist ihr Name –
-**7** und das Land von Lulluwa befindet sich am Meer, an seinem Ufer.3
+**7** und das Land von Lulluwa befindet sich am Meer, an seinem Ufer.
 **8** (Dort) oben (gibt es) einen Mann,
 **9** Appu (ist) sein Name.
-**10** Innerhalb des Landes ist er der Reich(ste).4
+**10** Innerhalb des Landes ist er der Reich(ste).
 **11** Seine Ri[nde]r und Schafe (sind) vi[e]l (an der Zahl).
 
 ## § 3
 
-**12** Ihm (ist) aber in S[ac]hen Silber, Gold (und) [Lapizl]azuli eine [M]enge wi[e] ein Haufen? (zusammen-)gescharrt.5
+**12** Ihm (ist) aber in S[ac]hen Silber, Gold (und) [Lapizl]azuli eine [M]enge wi[e] ein Haufen? (zusammen-)gescharrt.
 
 ## § 4
 
 **13** Und ihm fehlt nichts.
 **14** Ihm feh[l]t (nur) eine Sache:
 **15** er hat weder [S]ohn noch Tochter.
-**16** Die Ältesten von Š[ud]ul6 sitzen vor ihm zum Essen,
+**16** Die Ältesten von Š[ud]ul sitzen vor ihm zum Essen,
 **17** und jeder gibt (seinem) Sohn B[rot] und Öl.
-**18** [Ein jede]r aber gibt dem Sohn zu trinken.7
+**18** [Ein jede]r aber gibt dem Sohn zu trinken.
 **19** [A]ppu aber gibt niemandem Brot.
 
 ## § 5
 
 **20** Die [Taf]el (ist) mit [Lei]nen bedeckt
 **21** [und] steht vor dem Altar.
-**22** App[u st]and auf8,
+**22** App[u st]and auf,
 **23** [g]ing zu seinem Haus
 **24** und ging s[oglei]ch aber gestiefelt schlafen.
 
 ## § 6
 
 **25** Des Appu [Frau] begann, die Hausgenossen zu fragen:
-**26** „Er hat niemals Geschlechtsverkehr geha[bt].9
+**26** „Er hat niemals Geschlechtsverkehr geha[bt].
 **27** Hat er jetzt Geschlechtsverkehr gehabt?“
 **28** Sie ging, die Frau,
 **29** und legte sich mit Appu bekleidet schlafen.
@@ -55,7 +55,7 @@ Licence: CC BY-SA 4.0.
 
 **30** [A]ppu schreckte aus dem Schlaf hoch.
 **31** Seine Frau begann, ihn zu fragen:
-**32** „Du hast niemals (mit mir) Geschlechtsverkehr gehabt.10
+**32** „Du hast niemals (mit mir) Geschlechtsverkehr gehabt.
 **33** Hast du jetzt Geschlechtsverkehr gehabt?“
 **34** [A]ppu hörte (dies)
 **35** und begann, ihr zu sagen:
@@ -72,35 +72,35 @@ Licence: CC BY-SA 4.0.
 **43** und er ging zu ihm hin
 **44** und beg[ann], ihn zu fragen:
 **45** „[W]as ist dein Vergehen,
-**46** di[r ... ] es [ ... ].“11
+**46** di[r ... ] es [ ... ].“
 
 ## § 9
 
 **47** [Appu] hörte (dies).
 **48** Er begann, ihm zu ant[wort]en:
 **49** „Man hat mir Reichtum gegeben.
-**50** Man hat [ ... ] gegeben?.12
+**50** Man hat [ ... ] gegeben?.
 **51** [M]ir fe[hl]t (nur) eine Sache:
-**52** Weder Sohn noch To[cht]er habe ich.“13
+**52** Weder Sohn noch To[cht]er habe ich.“
 **53** Der Sonnengott hörte (dies)
 **54** und begann, ihm zu a[n]tworten:
 **55** „Geh (und) trinke!
 **56** Stille (deinen) Durst.
-**57** Geh in dein Haus14.
-**58** Schlafe gut mit deiner Frau.15
-**59** Die Götter werden einen Sohn dir ins Bett16 geben.“17
+**57** Geh in dein Haus.
+**58** Schlafe gut mit deiner Frau.
+**59** Die Götter werden einen Sohn dir ins Bett geben.“
 
 ## § 10
 
 **60** Appu hörte (dies)
 **61** und ging zurück in sein Haus.
 **62** Der Sonnengott aber ging hinauf in den Himmel.
-**63** Der Wettergott bl[ic]kte dem Sonnengott drei Meilen (entfernt) entgegen.18
+**63** Der Wettergott bl[ic]kte dem Sonnengott drei Meilen (entfernt) entgegen.
 **64** Er begann, zu seinem Wesir zu sprechen:
-**65** „Dort hinten kommt e[r], der [Sonn]engott, der Hirte der Bevölkerung.19
+**65** „Dort hinten kommt e[r], der [Sonn]engott, der Hirte der Bevölkerung.
 **66** Das Land ist ni[ch]t irgendwo zu Grunde gegangen, oder?
 **67** Die Städte sind wohl nicht irge[n]dwo verödet, oder?
-**68** Die Truppen sind wohl nicht irgendwo geschlagen, oder?20
+**68** Die Truppen sind wohl nicht irgendwo geschlagen, oder?
 
 ## § 11
 
@@ -141,11 +141,11 @@ Licence: CC BY-SA 4.0.
 **91** Der zehnte Monat trat ein,
 **92** und des Appu Frau gebar einen Sohn.
 **93** Die [Wärte]rin hob den Sohn hoch
-**94** und setzte ihn Appu auf die Kn[i]e.21
+**94** und setzte ihn Appu auf die Kn[i]e.
 **95** Appu begann, sich über den Sohn zu freuen,
-**96** begann, ihn zu wiegen,22
-**97** und gab ihm den erstklassigen23 Namen ‚Schlecht‘:
-**98** „Da ihm meine väterlic[hen] Götter24 nic[ht] den rechten Weg [wählten]
+**96** begann, ihn zu wiegen,
+**97** und gab ihm den erstklassigen Namen ‚Schlecht‘:
+**98** „Da ihm meine väterlic[hen] Götter nic[ht] den rechten Weg [wählten]
 **99** und den [bös]en Weg (beibe-)hielten,
 **100** soll sein Name [‚Schlech]t‘ sein.“
 
@@ -176,13 +176,13 @@ Licence: CC BY-SA 4.0.
 **117** [und erwachsen geworden waren]
 **118** und [si]e ins Mannesalter gelangt waren,
 **119** [tei]lten sie [des] App[u ... ] auf.
-**120** Das Haus aber [ ... ] unten [ ... ]25
+**120** Das Haus aber [ ... ] unten [ ... ]
 
 ## § 19'
 
 **121** Bruder [Schle]cht [begann], zu seinem Bruder Gerecht zu spr[echen]:
 **122** „Lass [uns] aber teilen
-**123** und uns ge[trennt nie]derlassen.“26
+**123** und uns ge[trennt nie]derlassen.“
 **124** Bruder Gerecht begann, zum [Bruder Schlecht zu spr]echen:
 **125** „Wer [ ... ]“
 **126** Bruder Schlecht [b]egann, zum Bruder Gerecht zu spr[echen]:
@@ -193,7 +193,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 20'
 
-**131** Der [Son]nengott woh[nt] in Šippar,27
+**131** Der [Son]nengott woh[nt] in Šippar,
 **132** der Mondgott aber bewoh[nt] Kuzina.
 **133** Der Wettergott bewoh[nt] Kumme,
 **134** Ištar aber bewoh[nt] Ninive.
@@ -207,13 +207,13 @@ Licence: CC BY-SA 4.0.
 **139** Und Schlecht und Gerecht begannen zu teilen.
 **140** Der Sonnengott sah vom Himmel her[ab].
 **141** [Eine Hälfte] nahm sich Bruder Schlecht,
-**142** [eine Häl]fte gab er seinem Bruder Ge[rec]ht.28
+**142** [eine Häl]fte gab er seinem Bruder Ge[rec]ht.
 
 ## § 22'
 
 **143** Sie [ ... ]ten sich [ ... ]
 **144** (Es gab) ein Pflugrin[d],
-**145** [und es gab eine K]uh.29
+**145** [und es gab eine K]uh.
 **146** Ein Pflug[rin]d, das gute Rind, nahm Schlecht (für) [si]ch,
 **147** die [K]uh ab[er], das schlechte Rind, gab er s[einem Bru]der Gerecht.
 **148** Der Sonnengott [sa]h vom Himm[el herab].
@@ -303,8 +303,17 @@ Licence: CC BY-SA 4.0.
 - § 10:T18: Vgl. CHD L-N 282b: „The Stormgod saw the Sungod coming at three DANNAs.“
 - § 10:T19: Vgl. Hoffner, Die Sprache 43, 2002-2003, 83 und 85: „Yonder comes the Sungod of Heaven.“
 - § 10:T20: Vgl. zur Frage mit nikku Hoffner – Melchert 2008, 345f.
+- § 15':T21: Vgl. hierzu den Kommentar zu KUB 33.96+ Rs. IV 9 (CTH 345.I.1 Kolon 176).
+- § 15':T22: So nach HED 4,249; anders Haas, Literatur 2006, 197: „ihn anzuschauen“; Hoffner, Myths2 1998, 84: „to clean(?) him off“; vgl. auch Kommentar zu KUB 33.96+ Rs. III 13 (CTH 345.I.1 Kolon 102).
+- § 15':T23: Haas, Literatur 2006, 197: „angemessen“; Hoffner, Myths2 1998, 84: „fitting“
+- § 15':T24: So Haas, Literatur 2006, 197; Pecchioli Daddi – Polvani 1990, 169f.: „i miei die paterni“; Hoffner, Myths2 1998, 84: „my paternal gods“.
 - § 16':14: In der Autographie und durch Kollation am Foto bestätigt: -uš.
+- § 18':T25: Vgl. Hoffner, Myths2 1998, 84: „they parted [from] Appu, and [divided up] the estate“.
+- § 19':T26: Vgl. CHD Š 233f.
+- § 20':T27: Vgl. zu der Konstruktion Hoffner – Melchert 2008, 246. Haas, Literatur 2006, 198: „Gott ... setzt sich in ... nieder.“
+- § 21':T28: Vgl. CHD Š 234a.
 - § 22':15: Über Rasur. Auch nach Kollation am Foto ist unklar, was zu lesen ist.
+- § 22':T29: Anders Haas, Literatur 2006, 198: „das eine (ist) ein Pflugrind, [das andere aber] eine Kuh.“ Ähnlich Hoffner, Myths2 1998, 84: „There was one plow ox and [one] cow.“ und Pecchioli Daddi – Polvani 1990, 171: „uno era un bove da aratro [e l'altro] una vacca.“
 - § 24'':16: Oder -ši-? Nach Kollation am Foto könnte es sowohl -ši- als auch wa- sein.
 - § 25'':17: Die Lesung ist nach Kollation am Foto gut möglich.
 - § 29'''':18: Der Anfang von Exemplar F Vs. lässt sich aufgrund seines fragmentarischen Erhaltungszustands nicht in den Haupttext einarbeiten.

@@ -7,7 +7,7 @@ Licence: CC BY-SA 4.0.
 ## § 1
 
 **1** [Folgendermaßen (sprechen)] die [Ma]jestät, Arnuwanda, der Großkönig, und [Ašmunikkal, die Großkönigin]:
-**2** DIR1, der Sonnengöttin von Arinna, haben wir [hie]r ge-[ ... ]-t.
+**2** DIR, der Sonnengöttin von Arinna, haben wir [hie]r ge-[ ... ]-t.
 **3** Weil Arnuwanda[, der Großkönig, (und) Ašmun]ikkal, die Großkönigin, zu dir sprec[h]en,
 **4** [ ... ].
 

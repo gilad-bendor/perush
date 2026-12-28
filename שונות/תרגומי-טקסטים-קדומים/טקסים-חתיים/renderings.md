@@ -28,7 +28,7 @@ against a goat; the god of the enemy against Azazel), appears in the apparatus a
 | *idālu-* "evil" (adj.), *idālu* (n.) | **רַע**; **הָרָעָה** | `עָוֹן`, `חַטָּאת` | [divergence] ↔ `אֶת כָּל עֲוֹנֹת בְּנֵי יִשְׂרָאֵל` (ויקרא טז:כא) | The Hittite evil is a substance, not a guilt. |
 | *papratar* "impurity"; *ḫurtai-* "curse"; *lingai-* "oath"; *eš(ḫ)ar* "blood(shed)"; *waštul* "sin" | **טֻמְאָה** (gated); **קְלָלָה**; **שְׁבוּעָה** (gated); **דָּם**; **חֵטְא** (gated) | | | |
 | *tarna-* (*arḫa / parā tarna-*) "let go, release" | **שִׁלַּח** (gated) (`שִׁלַּח הָלְאָה`, `שִׁלַּח הַחוּצָה`); **but *anda tarna-* "let in, put in" = `הִכְנִיס`** (Sub4, R1a) | | [equivalent] ↔ `וְשִׁלַּח אֶת הַצִּפֹּר הַחַיָּה עַל פְּנֵי הַשָּׂדֶה` (ויקרא יד:ז); `וְשִׁלַּח אֶת הַשָּׂעִיר בַּמִּדְבָּר` (ויקרא טז:כב) | One verb for one verb. |
-| *penna-* (*arḫa penna-*) "drive (away)"; *unna-* "drive (hither)" | **הִסִּיעַ** (`הִסִּיעַ הָלְאָה`); **נָהַג** (corrected by Sub4: the Laws' precedent, HL1 457 / 407, R1a) | `גֵּרַשׁ`, `שִׁלַּח` | ↔ `וַיַּסַּע כַּצֹּאן עַמּוֹ` (תהלים עח:נב), in the apparatus | |
+| *penna-* (*arḫa penna-*) "drive (away)"; *unna-* "drive (hither)" | **נָהַג** for both (since 2026-12-26; *penna-* was `הִסִּיעַ`, heard "drives a car"; without an object `נסע`) | `גֵּרַשׁ`, `שִׁלַּח` | ↔ `וַיַּסַּע כַּצֹּאן עַמּוֹ` (תהלים עח:נב), in the apparatus | |
 | *peda-* "carry, take (away)"; *uda-* "bring"; *karp-* "lift" | **נָשָׂא** (gated); **הֵבִיא**; **הֵרִים** | | [equivalent] ↔ `וְנָשָׂא הַשָּׂעִיר עָלָיו` (ויקרא טז:כב) | |
 | *nai-* "turn, send"; *nāišḫut* "turn (yourself)!" | **הִפְנָה**; **פְּנֵה!** | `שָׁלַח` | | `שלח` stays *tarna-*'s. |
 | *ḫuittiya-* "draw, pull"; *SUD-ru* "let it be drawn" | **מָשַׁךְ**; **יִמָּשֵׁךְ** | | | |
@@ -50,7 +50,7 @@ Every row of R1 was checked against the five HPM composites (AS, UH, PU, AM, AM2
 - ***tarna-***: "release" (`שִׁלַּח`) only with *arḫa* / *parā*: the mouse let go (AM 41, 87, 168, 214), AS 53. ***anda tarna-***
   "let in, put in" is another act: the wool threads twisted together (AS 10, UH 6), the blood let into the cup (AM 234), "do
   not let the evil in" (AM 227) = **`הִכְנִיס`** (never `שִׁלַּח` there: the gate cannot see the preverb, the translator must).
-- ***penna-*** "drive (away)" = **`הִסִּיעַ`** and ***unna-*** "drive (hither)" = **`נָהַג`** (the Laws: HL1 457 `יסיע`, 407 `ינהג`;
+- (Superseded 2026-12-26, R8: `נָהַג` for both.) ***penna-*** "drive (away)" = **`הִסִּיעַ`** and ***unna-*** "drive (hither)" = **`נָהַג`** (the Laws: HL1 457 `יסיע`, 407 `ינהג`;
   IN 7.1, 19.2): R1's `נָהַג` for *penna-* is corrected. AS 20, 34, 43, 77, 90; UH 9, 18; AM 88 *penna-*; AS 75, 87; UH 5, 12, 27;
   PU 28 *unna-*.
 - ***dai-*** "put" = **`שָׂם`** (the Laws and IN, the Sub2 ruling of the law file §7.10; `הִנִּיחַ` belongs to *dala-*). The rituals'
@@ -118,7 +118,7 @@ opens: AS 16 opens it, `"איזה אֵל אשר *סובב למטה* –`, a crux
 `כלפי` (IN); "whoever finds it" `ומי שימצא אותה –` / `… הארץ ההיא תיקח לה!"`; the god's meal `ו(אתה), הָאֵל – כְּאֵל אכול ושתה!` (the `(אתה)` added at review (a): no *zik*)
 (*DINGIR-LIM-nili* `כְּאֵל`), `"והָאֵל ההוא – יאכל וגם ישתה!`; the participants `ואוכלים,` / `ואוכלים ושותים,`; the day's end `והם
 באים הלאה.`, `היום השני – [תַּם].`; F19 `ביום השני, כשעולה השחר, בהשכמה, מיד –`; *anda kiššan memanzi* `ועליהם כך אומרים:`, with
-*QĀTAMMA=pat* `ועליהם כך ממש אומרים:`; the drive `ואותם מסיעים אל הבָּר(, עוד אל מקום אחר);`, *unna-* `נוהגים`; the portions (AS
+*QĀTAMMA=pat* `ועליהם כך ממש אומרים:`; the drive `ואותם נוהגים אל הבָּר(, עוד אל מקום אחר);`, *unna-* `נוהגים`; the portions (AS
 70 = 95) `ואת החזה, את הכתף הימנית, את הכבד ואת הלב – מן המבושל – שָׂם …`; *laḫḫurnuzzi išpar-* `ועלווה פורשים`; "drinking the
 god" `… – שלוש פעמים שותה`; *idālu* `רע` / `הרעה`.
 **Words:** *kiš-* `נעשה`; *ḫandai-* `הכין`; *ḫarki-* `לָבָן`, *dankui-* `שחור`; *tukk-* `חשוב`; *šuel* `חוט`; *taruppai-* `אגד`
@@ -243,9 +243,10 @@ wife" in a woman's prayer, 235, 248 *šuppa-*, 257; AM2 17 *arḫa arai-*.
 | UH 26 | ok | `ואילו אל ארץ חַתִּי – פְּנֵה פנימה בטובה!"` |
 | UH 26 | err | `ואילו אל ארץ חַתִּי – פְּנֵה פנימה לטובה!"` |
 | AS 11 | ok | `ואותם יחד שוזר;` |
-| AS 20 | ok | `ובשחר אני מסיע אותם אל הבָּר.` |
-| AS 20 | err | `ובשחר אני מסיע אותם אל המדבר.` |
-| AS 20 | err | `ובשחר אני מסיע אותם אל הבר.` |
+| AS 20 | ok | `ובשחר אני נוהג אותם אל הבָּר.` |
+| AS 20 | err | `ובשחר אני מסיע אותם אל הבָּר.` |
+| AS 20 | err | `ובשחר אני נוהג אותם אל המדבר.` |
+| AS 20 | err | `ובשחר אני נוהג אותם אל הבר.` |
 | AS 24 | err | `ועוד: על האֵילִים סומכים אדוני המחנה את ידיהם,` |
 | AS 33 | err | `ועוד: את האֵילִים, את האשה, את הלחם העבה ואת השכר – דרך המחנה משלחים הלאה.` |
 | AS 33 | ok | `ועוד: את האֵילִים, את האשה, את הלחם העבה ואת השכר – דרך המחנה נושאים הלאה.` |
@@ -266,3 +267,8 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 
 ## R7. 2026-12-23 harmonization (after Round 12)
 2026-12-23 harmonization (after Round 12): no line of the elimination rituals changed; projects 2–5: `renderings--kingship-and-dead.md` K7.
+
+## R8. 2026-12-26 harmonization (after Round 15)
+2026-12-26 harmonization (after Round 15): by batch agent H (`../reports/round-15/harmonization-batch-H.md`). Changed lines:
+- *penna-* of animals `נָהַג`, as *unna-* (was `הִסִּיעַ`, heard "drives a car"): AS 20, 34, 43, 77, 90; UH 9, 18; AM 88 (`נְהַג`).
+- *pattar*, {GI}*paddani-* `סל` (was the transcription `הַפַּדַּנִי`): AM 14, 19, 60, 65, 135, 138, 143, 206.

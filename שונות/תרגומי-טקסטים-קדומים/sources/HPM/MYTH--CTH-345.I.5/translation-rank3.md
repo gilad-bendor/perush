@@ -9,7 +9,7 @@ Licence: CC BY-SA 4.0.
 **1** [ ... ]
 **2** [ ... beg]ann, [ ... zu spre]chen.
 **3** „[ ... ] ging in den [Him]mel hinauf.
-**4** [ ... ] wird groß.1
+**4** [ ... ] wird groß.
 **5** [ ... ], welcher [ ... ] geht,
 **6** [ ... ] soll ...!“
 
@@ -23,4 +23,5 @@ Licence: CC BY-SA 4.0.
 
 ## Notes
 
+- § 1':T1: Vgl. dazu CHD Š 105.
 - T1: Vgl. dazu CHD Š 105.

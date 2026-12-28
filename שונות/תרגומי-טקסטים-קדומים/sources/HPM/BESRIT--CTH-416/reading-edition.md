@@ -25,11 +25,12 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B9 Ro. I 6': `[ …]-a-wa ḫar-mi`
 **7** `[… ta]ggani?=ši`
   - B9 Ro. I 7': `[… tá]g-ga-ni-ši`
+  - ? : `Lacuna di circa due righe`
 
 ## §3
 
 **8** `[… kalu]lupi=šmi kankanzi`
-  - B1 Ro. I 1': `[x x]-lu-⸢pí-iš-mi ga-an-ga-an-zi⸣1`
+  - B1 Ro. I 1': `[x x]-lu-⸢pí-iš-mi ga-an-ga-an-zi⸣`
 **9** `[and]a DUMU.É.GAL`
   - B1 Ro. I 1': `x[…] [an-d]a DUMU.É.GAL`
 **10** `nu=kkan apāš kal[ulupi=šmi … k]ān[ki]`
@@ -58,6 +59,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B1 Ro. I 11': `[… {M]}EŠ ka-an-ká[n-…]`
 **19** `[…]x-ē[t …]`
   - B1 Ro. I 12': `[…]x-⸢e?-et⸣ [ …]`
+  - ? : `Lacuna di circa due righe`
 
 ## §6
 
@@ -165,7 +167,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B2 Ro. I 17': `[2 {D}Ḫ]a-an-ta-še-pu-uš ḫar-wa-ni GIŠ-aš`
 **51** `ḫarkanzi=ma=an {D}Ḫantašepēš anduḫšaš ḫaršārra {GIŠ}ŠUKUR{ḪI.A}=ya`
   - A1 Ro. I 22': `ḫar-kán-zi-ma-*an* ⸢{D}Ḫa⸣-an-ta-še-pé-eš an-du-uḫ-ša-aš ḫar-ša-a-a[r-r]a {GIŠ}ŠUKUR{<ḪI>.A}-ya`
-  - B2 Ro. I 17': `ḫar-kán-zi-ma-⸢an⸣ [ … -e]š an-du-uḫ-ša-aš ḫar-ša-ar-ra {GIŠ}ŠUKUR{ḪI.A}-<ya>2`
+  - B2 Ro. I 17': `ḫar-kán-zi-ma-⸢an⸣ [ … -e]š an-du-uḫ-ša-aš ḫar-ša-ar-ra {GIŠ}ŠUKUR{ḪI.A}-<ya>`
 **52** `šākuwa=šmet išḫaškanta`
   - A1 Ro. I 24': `ša-a-⸢ku⸣-wa-aš-me-et iš-ḫa-aš-kán-ta`
   - B2 Ro. I 19': `[… iš-ḫ]a-aš-kán-ta`
@@ -175,7 +177,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 ## §12
 
-**54** `anda=kan ḫalīnaš teššummiuš tarlipit šūwamuš 2-TAM3 pētumini`
+**54** `anda=kan ḫalīnaš teššummiuš tarlipit šūwamuš 2-TAM pētumini`
   - A1 Ro. I 26': `an-da-⸢kán⸣ ḫa-li-i-na-aš te-eš-šum-mi-uš tar-⸢li-pí-it⸣ šu-u-wa-mu-uš 2-TAM pé-e-⸢tu⸣-mi-ni`
   - B2 Ro. I 21': `[ … -u]š tar-li-pí-it šu-u-wa-mu-uš […]`
 **55** `tarueni=ma=at ēšḫar`
@@ -748,6 +750,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B3 Vo. III 20': `[… ti-iš-šu]m-mi-uš-ša`
 **209** `[… -a]nti […]`
   - B3 Vo. III 21': `[… -a]n-ti […]`
+  - ? : `Lacuna di ampiezza imprecisata`
 **210** `[…]x-mu=a[š? …]`
   - C1 Vo. III 1'': `[…]x-mu-a[š? …]`
 **211** `[…]{ḪI-A}-anna[š? …]`
@@ -877,6 +880,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **249** `nu {LÚ}Ú.ḪÚB-za ug=a anda paiwani`
   - A1 Vo. IV 24: `nu {LÚ}Ú.ḪÚB-za [… a]n-da pa-i-wa-ni`
   - B2 Vo. IV 21: `nu {LÚ}Ú.ḪÚB-za ú-ug-ga an-da pa-i-wa-ni`
+**250** `t(a)=uš=(š)ta šarā tumēni`
   - A1 Vo. IV 25: `tu-uš-ta [ša]-ra-a tu-me-e-ni`
   - B2 Vo. IV 22: `tu-uš-ta ša-ra-a tu-me-e-ni`
 **251** `LUGAL-uš MUNUS.LUGAL-(a)š=a ašanzi`
@@ -953,6 +957,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **272** `[… g]āpinuš […]`
   - B2 Vo. IV 37: `[… ga]-⸢a-pí-nu-uš⸣`
+  - ? : `Lacuna di circa quattro righe`
 
 ## §48
 
@@ -989,4 +994,6 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **284** `[(mān LUGAL-uš tēzzi ta DUMU{MEŠ}-an parna paimi) mā]n natta=ma [taranzi(?)]`
   - B9 Vo. IV 12': `[… ma-a]-an na-at-ta-ma […]`
+**285** `[(nu natta) pa]imi`
   - B9 Vo. IV 13': `[… pa]-i-mi ===`
+  - ? : `Lacuna di ampiezza imprecisata`

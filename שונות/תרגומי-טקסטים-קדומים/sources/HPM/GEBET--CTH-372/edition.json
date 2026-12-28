@@ -150,7 +150,7 @@
 [
 "A1",
 "Vs. I 1",
-"⸢{d}⸣UTU-e iš-ḫa-mi ḫa-an-da-an-za ḫa-an-né-eš-na-aš [i]š-ḫa-aš ne-pí-ša-aš1 da-a-ga-zi-pa-aš-ša LUGAL-u-e KUR-e zi-ik du-ud-du-uš-ke-ši"
+"⸢{d}⸣UTU-e iš-ḫa-mi ḫa-an-da-an-za ḫa-an-né-eš-na-aš [i]š-ḫa-aš ne-pí-ša-aš da-a-ga-zi-pa-aš-ša LUGAL-u-e KUR-e zi-ik du-ud-du-uš-ke-ši"
 ],
 [
 "B",
@@ -158,14 +158,14 @@
 "[ _ _ _ ] ⸢iš⸣-ḫa-⸢mi ḫa-an⸣-da-a-an-za ḫ[a-an-né-eš-na-aš _ _ _ ] [ne-p]í-ša-aš ták-na-aš-ša LUGAL-u-e ud-n[e-e ... ]"
 ]
 ],
-"tr": "Sonnengott, mein Herr, gerechter [H]err des Gerichts1, König2 über Himmel und Erde3, DU4 behandelst5 das Land gnädig.",
+"tr": "Sonnengott, mein Herr, gerechter [H]err des Gerichts, König über Himmel und Erde, DU behandelst das Land gnädig.",
 "trlang": "DE"
 },
 {
 "n": "2",
 "sec": "§ 1",
 "hl": "",
-"master": "tarḫuwilatar zik=pat peškeši2",
+"master": "tarḫuwilatar zik=pat peškeši",
 "words": [],
 "mss": [
 [
@@ -179,7 +179,7 @@
 "⸢ir⸣-ḫu-ú-ša-kán zi-ik-pát zi-i[k-ke-ši]"
 ]
 ],
-"tr": "Siegeskraft gibst DU.6",
+"tr": "Siegeskraft gibst DU.",
 "trlang": "DE"
 },
 {
@@ -221,7 +221,7 @@
 "ḫu -iš -nu -uš -ke -ši zi-ik-[pát]"
 ]
 ],
-"tr": "DU nimmst eine gütige Gesinnung7 an.8",
+"tr": "DU nimmst eine gütige Gesinnung an.",
 "trlang": "DE"
 },
 {
@@ -234,7 +234,7 @@
 [
 "A1",
 "Vs. I 6",
-"mu -ga -a -u -wa -ar zi-ik-pát e-eš!3-ša-at-ti"
+"mu -ga -a -u -wa -ar zi-ik-pát e-eš!-ša-at-ti"
 ],
 [
 "B",
@@ -242,7 +242,7 @@
 "[ … ] iš-ta-ma-aš-ke-ši"
 ]
 ],
-"tr": "Die Herbeirufung9 führst DU aus.10",
+"tr": "Die Herbeirufung führst DU aus.",
 "trlang": "DE"
 },
 {
@@ -263,7 +263,7 @@
 "zi-ik-pát g[e-en-zu-wa-la-aš ... ]"
 ]
 ],
-"tr": "Der gütige Sonnengott11 (bist) DU.",
+"tr": "Der gütige Sonnengott (bist) DU.",
 "trlang": "DE"
 },
 {
@@ -318,7 +318,7 @@
 [
 "A1+2",
 "Vs. I 9",
-"na-an zi-ik-pát4 šar-[l]i-iš-ke-ši"
+"na-an zi-ik-pát šar-[l]i-iš-ke-ši"
 ],
 [
 "B",
@@ -326,7 +326,7 @@
 "[n]a-an zi-ik-pát [ … ]"
 ]
 ],
-"tr": "und DU er[h]öhst ihn.12",
+"tr": "und DU er[h]öhst ihn.",
 "trlang": "DE"
 },
 {
@@ -347,7 +347,7 @@
 "[ … ] [ma]-ya-an-za DUMU ⸢{d}⸣[NIN.GAL]"
 ]
 ],
-"tr": "Sonnengott, ganz erwachsener Sohn der Ningal!13",
+"tr": "Sonnengott, ganz erwachsener Sohn der Ningal!",
 "trlang": "DE"
 },
 {
@@ -368,7 +368,7 @@
 "[ … ]"
 ]
 ],
-"tr": "Dein Bart (ist) aus Lapislazuli.14",
+"tr": "Dein Bart (ist) aus Lapislazuli.",
 "trlang": "DE"
 },
 {
@@ -389,7 +389,7 @@
 "[k]a-a-ša-a[t-ta … ]"
 ]
 ],
-"tr": "(Vor) dir hat sich hier ein Menschenkind15, dein Diener, vernei[gt].",
+"tr": "(Vor) dir hat sich hier ein Menschenkind, dein Diener, vernei[gt].",
 "trlang": "DE"
 },
 {
@@ -408,9 +408,14 @@
 "B",
 "Vs. I 11",
 "[ _ _ ] x [ … ]"
+],
+[
+"?",
+"",
+"Text in Exemplar B bricht ab."
 ]
 ],
-"tr": "Zu dir spricht es (jetzt)16:",
+"tr": "Zu dir spricht es (jetzt):",
 "trlang": "DE"
 },
 {
@@ -426,7 +431,7 @@
 "ne-pí-š[a-aš t]ák-na-aš-ša ḫu-u-la-le-e[š]-ni zi-ik-pát {d}UTU-uš [la]-⸢a⸣-lu-ki-ma-aš"
 ]
 ],
-"tr": "DU, Sonnengott, (bist) die [Li]cht(quelle) in der Umkrei[s]ung von Himm[el] und [E]rde.17",
+"tr": "DU, Sonnengott, (bist) die [Li]cht(quelle) in der Umkrei[s]ung von Himm[el] und [E]rde.",
 "trlang": "DE"
 },
 {
@@ -439,10 +444,10 @@
 [
 "A1",
 "Vs. I 15",
-"{d}UTU-e šar-ku-i LUGAL-u-e DUMU5 {d}NIN.GAL ut-ni-ya-an-da-aš ša-ak-la-in iš6-ḫi-ú-ul zi-ik-pát ḫa-an-t[e-i]š-ke-ši"
+"{d}UTU-e šar-ku-i LUGAL-u-e DUMU {d}NIN.GAL ut-ni-ya-an-da-aš ša-ak-la-in iš-ḫi-ú-ul zi-ik-pát ḫa-an-t[e-i]š-ke-ši"
 ]
 ],
-"tr": "Sonnengott, erhabener König, Sohn der Ningal, das Gewohnheitsrecht (und) Vertragsrecht der Länder18 ma[c]hst DU bindend.",
+"tr": "Sonnengott, erhabener König, Sohn der Ningal, das Gewohnheitsrecht (und) Vertragsrecht der Länder ma[c]hst DU bindend.",
 "trlang": "DE"
 },
 {
@@ -455,10 +460,10 @@
 [
 "A1",
 "Vs. I 17",
-"{d}UTU-i šar-ku LUGAL-u-e DINGIR{MEŠ}-na-aš-kán iš-<tar->na zi-ik-pát aš-nu7-an-za"
+"{d}UTU-i šar-ku LUGAL-u-e DINGIR{MEŠ}-na-aš-kán iš-<tar->na zi-ik-pát aš-nu-an-za"
 ]
 ],
-"tr": "Sonnengott, erhabener König, unter den Göttern (bist) DU der am besten gestellte19 (Gott).",
+"tr": "Sonnengott, erhabener König, unter den Göttern (bist) DU der am besten gestellte (Gott).",
 "trlang": "DE"
 },
 {
@@ -479,7 +484,7 @@
 "[ … ] x [ … ]"
 ]
 ],
-"tr": "Eine starke Bindung20 (ist) DIR gegebe[n].",
+"tr": "Eine starke Bindung (ist) DIR gegebe[n].",
 "trlang": "DE"
 },
 {
@@ -500,7 +505,7 @@
 "[ … ma-n]i-y[a-aḫ-ḫa-ya-aš … ]"
 ]
 ],
-"tr": "Ein gerechter Herr des Herr[sc]hens21 (bist) DU.",
+"tr": "Ein gerechter Herr des Herr[sc]hens (bist) DU.",
 "trlang": "DE"
 },
 {
@@ -521,7 +526,7 @@
 "[ … a]n-na-a[š ... ] ¬¬¬"
 ]
 ],
-"tr": "[V]ater (und) Mutter der dunklen Länd[er]22 (bist) DU.",
+"tr": "[V]ater (und) Mutter der dunklen Länd[er] (bist) DU.",
 "trlang": "DE"
 },
 {
@@ -542,7 +547,7 @@
 "[ … {d}EN.LÍ]L-aš at-t[a-aš-te-eš ... ] [ … k]i-iš-š[a-ri-it-ti … ]"
 ]
 ],
-"tr": "Sonnengott, großer König, d[e]in Vater Enlil hat DIR das Land, die vier (Welt-)Ecken, DIR in deine Hand g[e]legt.23",
+"tr": "Sonnengott, großer König, d[e]in Vater Enlil hat DIR das Land, die vier (Welt-)Ecken, DIR in deine Hand g[e]legt.",
 "trlang": "DE"
 },
 {
@@ -584,7 +589,7 @@
 "n[u … ] [ … ] ¬¬¬"
 ]
 ],
-"tr": "Eine Erm[ü]dung24 am [O]rt des Gerichts gibt es für dich [n]icht.",
+"tr": "Eine Erm[ü]dung am [O]rt des Gerichts gibt es für dich [n]icht.",
 "trlang": "DE"
 },
 {
@@ -602,7 +607,7 @@
 [
 "D",
 "Vs. I 7'",
-"[ … DINGIR{MEŠ}-n]a-aš iš-tar!8-na ⸢{d}⸣[UTU-uš _ _ _ ]"
+"[ … DINGIR{MEŠ}-n]a-aš iš-tar!-na ⸢{d}⸣[UTU-uš _ _ _ ]"
 ]
 ],
 "tr": "Auch unter den alten Göttern (bist) du, Sonnengott, [e]rhaben:",
@@ -626,7 +631,7 @@
 "[ … z]i-ik-ke-ši"
 ]
 ],
-"tr": "Den Göttern stellst [D]U die Opfer bereit.25",
+"tr": "Den Göttern stellst [D]U die Opfer bereit.",
 "trlang": "DE"
 },
 {
@@ -647,7 +652,7 @@
 "k[a]-r[u-ú-i-li-ya-aš-ša-an … ] [ … zi-i]k-ke-ši"
 ]
 ],
-"tr": "Den alten [Götter]n stellst [D]U [ihren] Anteil bereit.26",
+"tr": "Den alten [Götter]n stellst [D]U [ihren] Anteil bereit.",
 "trlang": "DE"
 },
 {
@@ -668,7 +673,7 @@
 "ne-pí-š[a-aš … ] [ … ḫa-aš-ká]n-zi"
 ]
 ],
-"tr": "DIR, dem Sonnengott, öffnet27 man die Himmelstür.",
+"tr": "DIR, dem Sonnengott, öffnet man die Himmelstür.",
 "trlang": "DE"
 },
 {
@@ -681,7 +686,7 @@
 [
 "A1 + 5 + 7",
 "Vs. I 30",
-"n[u-ká]n ⸢ne-pí⸣-ša-aš KÁ-aš9 zi-ik-pát aš-ša-nu-wa!-an-za {d}UTU-uš10 šar-re-eš-ke-ši11 ¬¬¬"
+"n[u-ká]n ⸢ne-pí⸣-ša-aš KÁ-aš zi-ik-pát aš-ša-nu-wa!-an-za {d}UTU-uš šar-re-eš-ke-ši ¬¬¬"
 ],
 [
 "D",
@@ -689,7 +694,7 @@
 "nu-kán ne-pí-š[a-aš _ _ ] [ … š]ar-ra-aš-ki-it-[t]a ¬¬¬"
 ]
 ],
-"tr": "Durch das Tor28 des Himmels schreitest DU, Sonnengott, als ein Gutgestellter.",
+"tr": "Durch das Tor des Himmels schreitest DU, Sonnengott, als ein Gutgestellter.",
 "trlang": "DE"
 },
 {
@@ -815,7 +820,7 @@
 "[ … dam-mi-iš-ḫa-an-da-aš-š]a an-tu-uḫ-ša-aš [ … šar-n]i-in-ki-iš-ke-ši ¬¬¬"
 ]
 ],
-"tr": "Für den Anklagegegenstand29 der verwais[t]en (und) ge[s]ch[ä]digten Menschen30 entschädigst DU, Sonnengott.31",
+"tr": "Für den Anklagegegenstand der verwais[t]en (und) ge[s]ch[ä]digten Menschen entschädigst DU, Sonnengott.",
 "trlang": "DE"
 },
 {
@@ -836,7 +841,7 @@
 "[ … ne-p]í-⸢iš⸣-za {d}UTU-uš [ … ]"
 ]
 ],
-"tr": "Wenn bei Tagesanbruch der Sonnengott auf der Seite des Himmels32 aufsteigt,",
+"tr": "Wenn bei Tagesanbruch der Sonnengott auf der Seite des Himmels aufsteigt,",
 "trlang": "DE"
 },
 {
@@ -849,7 +854,7 @@
 [
 "A1 + 5",
 "Vs. I 40",
-"nu-uš-ša-an ša-ra-a-a[z-z]i-ya-aš ⸢KUR⸣-e-aš12 kat-te-ra-aš-ša ut-ne-ya-aš ḫu-u-ma-an-da-aš [t]u-el-pát {d}UTU-wa-aš <la-a-lu-ki-ma-aš>13 ti-ya-ri"
+"nu-uš-ša-an ša-ra-a-a[z-z]i-ya-aš ⸢KUR⸣-e-aš kat-te-ra-aš-ša ut-ne-ya-aš ḫu-u-ma-an-da-aš [t]u-el-pát {d}UTU-wa-aš <la-a-lu-ki-ma-aš> ti-ya-ri"
 ],
 [
 "D",
@@ -878,7 +883,7 @@
 "[ ... UR.G]I7-aš ŠAḪ-aš-ša [ … ]"
 ]
 ],
-"tr": "Du richtest die Rechtsangelegenhei[t] von Hund und Schwein.33",
+"tr": "Du richtest die Rechtsangelegenhei[t] von Hund und Schwein.",
 "trlang": "DE"
 },
 {
@@ -939,6 +944,11 @@
 "D",
 "Vs. I 24'",
 "[i-da-la-u-w]a-aš-š[a] [ … ] x [ … ]"
+],
+[
+"?",
+"",
+"Text in Exemplar D bricht ab."
 ]
 ],
 "tr": "als auch die Rechtsangelegenheiten der schlechten und der böswilligen Menschen richtest DU.",
@@ -973,7 +983,7 @@
 "na-aš-ša-an ar-ḫa pa-aš-ku-wa-[a]n-z[i]"
 ]
 ],
-"tr": "und (wen) sie vernachlässige[n],34",
+"tr": "und (wen) sie vernachlässige[n],",
 "trlang": "DE"
 },
 {
@@ -1018,10 +1028,10 @@
 [
 "A1 + 7",
 "Vs. I 49",
-"ku-u-un-na LÚ.⸢NAM.⸣U19.LU-aš ARAD14-KA {d}UTU-uš lu-lu-wa-a-i"
+"ku-u-un-na LÚ.⸢NAM.⸣U19.LU-aš ARAD-KA {d}UTU-uš lu-lu-wa-a-i"
 ]
 ],
-"tr": "Auch diesen (hier), deinen Diener unter den Menschenkindern,35 unterstütze (du), Sonnengott!",
+"tr": "Auch diesen (hier), deinen Diener unter den Menschenkindern, unterstütze (du), Sonnengott!",
 "trlang": "DE"
 },
 {
@@ -1034,10 +1044,10 @@
 [
 "A1 + 7",
 "Vs. I 50",
-"nu {d}UTU-i NINDA-an KAŠ15 ši-ip-pa-za-ke-u-wa-an ti-ya-az-zi"
+"nu {d}UTU-i NINDA-an KAŠ ši-ip-pa-za-ke-u-wa-an ti-ya-az-zi"
 ]
 ],
-"tr": "Dann36 opfert er (dir,) dem Sonnengott, Brot (und) Bier.",
+"tr": "Dann opfert er (dir,) dem Sonnengott, Brot (und) Bier.",
 "trlang": "DE"
 },
 {
@@ -1050,10 +1060,10 @@
 [
 "A1 + 7",
 "Vs. I 51",
-"⸢na-an⸣ ḫa-an-ta-an-ta-an ARAD16-KA {d}UTU-uš ki-šar-[t]a e-ep ¬¬¬"
+"⸢na-an⸣ ḫa-an-ta-an-ta-an ARAD-KA {d}UTU-uš ki-šar-[t]a e-ep ¬¬¬"
 ]
 ],
-"tr": "Nimm ihn (als) deinen treuen Diener, Sonnengott, [a]n die Hand!37",
+"tr": "Nimm ihn (als) deinen treuen Diener, Sonnengott, [a]n die Hand!",
 "trlang": "DE"
 },
 {
@@ -1069,7 +1079,7 @@
 "nu mi-e-ú-uš ku-i-uš {d}UTU-uš tu-u-⸢ri⸣-ya-an ḫar-ši"
 ]
 ],
-"tr": "Welche Vier38 du, Sonnengott, angeschirrt hast,39",
+"tr": "Welche Vier du, Sonnengott, angeschirrt hast,",
 "trlang": "DE"
 },
 {
@@ -1114,7 +1124,7 @@
 [
 "A1 + 7",
 "Vs. I 54",
-"nu ku-it-ma-an mi-e-ya-wa-aš-te?17-eš ḫal-ki-in ka-ri-ip-[p]a-an-zi"
+"nu ku-it-ma-an mi-e-ya-wa-aš-te?-eš ḫal-ki-in ka-ri-ip-[p]a-an-zi"
 ]
 ],
 "tr": "Und solange deine Vier die Gerste fres[s]en:",
@@ -1133,7 +1143,7 @@
 "zi-ga {d}UTU-uš ḫu-e-eš"
 ]
 ],
-"tr": "– DU aber, Sonnengott, lebe!40 –",
+"tr": "– DU aber, Sonnengott, lebe! –",
 "trlang": "DE"
 },
 {
@@ -1165,7 +1175,7 @@
 "nu ud-da-a-ar-ti-it iš-ta-⸢ma-aš⸣-[ ... ]"
 ]
 ],
-"tr": "(und) [ ... ] hör[- ... ]41 deine Worte.42",
+"tr": "(und) [ ... ] hör[- ... ] deine Worte.",
 "trlang": "DE"
 },
 {
@@ -1181,7 +1191,7 @@
 "{d}UTU-i šar-ku LUGAL-u-e 4 ḫal-ḫal-tu-u-ma-ri uk-tu-r[i] iš-tar-na ar-ḫa i-ya-at-ta-ri"
 ]
 ],
-"tr": "Sonnengott, erhabener König, du durchwanderst ewi[g] die vier (Welt-)Ecken43,",
+"tr": "Sonnengott, erhabener König, du durchwanderst ewi[g] die vier (Welt-)Ecken,",
 "trlang": "DE"
 },
 {
@@ -1213,7 +1223,7 @@
 "GÙB-la-az-ma-a[t-t]a ú-e-te-<ri->ma-aš ḫu-i-ya-[a]n-te-eš ¬¬¬"
 ]
 ],
-"tr": "zu [dei]ner44 Linken aber laufen die Schrecken.45",
+"tr": "zu [dei]ner Linken aber laufen die Schrecken.",
 "trlang": "DE"
 },
 {
@@ -1226,7 +1236,7 @@
 [
 "A1 + 7 + 9",
 "Vs. I 62/3'",
-"{d}tu-u-re-eš-ga-la [ _ _ _ ]⸢{d}⸣U NIR.G[ÁL _ ]18 a-ša-an-te-⸢eš⸣"
+"{d}tu-u-re-eš-ga-la [ _ _ _ ]⸢{d}⸣U NIR.G[ÁL _ ] a-ša-an-te-⸢eš⸣"
 ]
 ],
 "tr": "Der Gott der Anschirr[ung ... ] (und) der star[ke] Wettergott sind [ ... ].",
@@ -1274,7 +1284,7 @@
 [
 "A1 + 7",
 "Vs. I 65",
-"<<nu>>19 {d}BU-NE-NE-ša-a-[t-t]a {LÚ}SUKKAL-K[A] ZAG-az-ti-it i-ya-at-ta"
+"<<nu>> {d}BU-NE-NE-ša-a-[t-t]a {LÚ}SUKKAL-K[A] ZAG-az-ti-it i-ya-at-ta"
 ]
 ],
 "tr": "Bunene, dei[n] Wesir, geht zu deiner Rechten,",
@@ -1290,10 +1300,10 @@
 [
 "A1 + 7",
 "Vs. I 66",
-"⸢{d}⸣[mi-ša-r]u-uš-ša-at-t[a] {LÚ}SUKKAL-KA GÙB-la-az-te-et [ _ _ _ ]20 ⸢i⸣-ya-at-t[a]"
+"⸢{d}⸣[mi-ša-r]u-uš-ša-at-t[a] {LÚ}SUKKAL-KA GÙB-la-az-te-et [ _ _ _ ] ⸢i⸣-ya-at-t[a]"
 ]
 ],
-"tr": "und [Mišar]u, dein Wesir, geh[t] zu deiner Linken.46",
+"tr": "und [Mišar]u, dein Wesir, geh[t] zu deiner Linken.",
 "trlang": "DE"
 },
 {
@@ -1306,7 +1316,7 @@
 [
 "A1 + 7",
 "Vs. I 68",
-"nu-kán {d}UTU-uš ne-pí-i[š iš-tar-na]21 ar-ḫa pa-[i-ši] ¬¬¬"
+"nu-kán {d}UTU-uš ne-pí-i[š iš-tar-na] ar-ḫa pa-[i-ši] ¬¬¬"
 ]
 ],
 "tr": "(So) bewe[gst du,] Sonnengott, dich am Himm[el] entl[ang].",
@@ -1341,7 +1351,7 @@
 "kat-ta-an-da da-an-ku-i ták-ni-i ka-r[u-ú-i-li-ya-aš] DINGIR{MEŠ}-aš píd-da-a-ši"
 ]
 ],
-"tr": "Unten in der dunklen Erde teilst du den a[lten] Göttern zu.47",
+"tr": "Unten in der dunklen Erde teilst du den a[lten] Göttern zu.",
 "trlang": "DE"
 },
 {
@@ -1357,7 +1367,7 @@
 "kat-ti-ir-ra-ma da-a[n-ku-wa-ya-aš] ták-na-aš ka-ru-ú-i-li-⸢ia-aš DINGIR{MEŠ}⸣-a[š ... ] ta-ga-za ša-ra-a x[ … ]"
 ]
 ],
-"tr": "Das Untere aber [ ...-st du] den alten Göttern der du[nklen] Erde [ ... ] aus der Erde48 hinauf.",
+"tr": "Das Untere aber [ ...-st du] den alten Göttern der du[nklen] Erde [ ... ] aus der Erde hinauf.",
 "trlang": "DE"
 },
 {
@@ -1370,7 +1380,7 @@
 [
 "A1",
 "Vs. II 6",
-"nu-ut-ta ka-a-aš x[ … ]22"
+"nu-ut-ta ka-a-aš x[ … ]"
 ]
 ],
 "tr": "Dir dieses [Menschenkind ... ].",
@@ -1396,7 +1406,7 @@
 "n": "68",
 "sec": "§ 8",
 "hl": "",
-"master": "DINGIR<{MEŠ}>-uš23 ḫaduki-[ … ]",
+"master": "DINGIR<{MEŠ}>-uš ḫaduki-[ … ]",
 "words": [],
 "mss": [
 [
@@ -1405,7 +1415,7 @@
 "DINGIR{MEŠ}-uš ḫa-⸢du?⸣-ki-[ … ]"
 ]
 ],
-"tr": "Der Gott49, [der] schrecklich [ ... ],",
+"tr": "Der Gott, [der] schrecklich [ ... ],",
 "trlang": "DE"
 },
 {
@@ -1421,7 +1431,7 @@
 "nu-za-kán DINGIR-LUM a-pa-a-aš ša-⸢ku-wa-aš⸣-ši-it ta-pu-u[š-za] ta-me-e-da na-a-i-eš"
 ]
 ],
-"tr": "jener Gott hat seine Augen [zur] Seit[e] woandershin gewendet.50",
+"tr": "jener Gott hat seine Augen [zur] Seit[e] woandershin gewendet.",
 "trlang": "DE"
 },
 {
@@ -1460,7 +1470,7 @@
 "n": "72",
 "sec": "§ 8",
 "hl": "",
-"master": "zigg24=a=šši {d}UTU-uš katte=šši pāiši",
+"master": "zigg=a=šši {d}UTU-uš katte=šši pāiši",
 "words": [],
 "mss": [
 [
@@ -1501,7 +1511,7 @@
 "nu-uš-ši <<nu>> ŠA LÚ.NAM.⸢U19.LU⸣-[UT?-T]I ud-da-a-ar EGIR-pa tar-kum-ma-[i] ¬¬¬"
 ]
 ],
-"tr": "Übermittl[e] ihm die (folgenden) Worte des Menschenkindes51!52",
+"tr": "Übermittl[e] ihm die (folgenden) Worte des Menschenkindes!",
 "trlang": "DE"
 },
 {
@@ -1517,7 +1527,7 @@
 "[a]m-me-el DINGIR-LIM ku-it-mu-za AMA-YA ḫa-aš-ta"
 ]
 ],
-"tr": "Mein Gott, was das betrifft, dass mich meine Mutter gebar:53",
+"tr": "Mein Gott, was das betrifft, dass mich meine Mutter gebar:",
 "trlang": "DE"
 },
 {
@@ -1546,10 +1556,10 @@
 [
 "A2 + 5",
 "Vs. II 17",
-"nu-mu-uš-ša-an la-ma-an-mi-it iš-ḫi-i[š-ša-mi-it-ta] ⸢an⸣25-tu-u-wa-aḫ-ḫa-aš an-da zi-ik-pát DINGIR-YA ⸢uš?-ke⸣-et-t[a?]"
+"nu-mu-uš-ša-an la-ma-an-mi-it iš-ḫi-i[š-ša-mi-it-ta] ⸢an⸣-tu-u-wa-aḫ-ḫa-aš an-da zi-ik-pát DINGIR-YA ⸢uš?-ke⸣-et-t[a?]"
 ]
 ],
-"tr": "DU, mein Gott, achtes[t] mir auf meinen Namen [und meine] (soziale?) Bind[ung]54 unter den Menschen.55",
+"tr": "DU, mein Gott, achtes[t] mir auf meinen Namen [und meine] (soziale?) Bind[ung] unter den Menschen.",
 "trlang": "DE"
 },
 {
@@ -1562,10 +1572,10 @@
 [
 "A2",
 "Vs. II 18a",
-"26[U]N{MEŠ}27-aš an-da zi-ik-pát DINGIR-LUM-YA28 ḫar-ap-t[a]29"
+"[U]N{MEŠ}-aš an-da zi-ik-pát DINGIR-LUM-YA ḫar-ap-t[a]"
 ]
 ],
-"tr": "DU, mein Gott, [hast] mich mit [M]enschen verbund[en].56",
+"tr": "DU, mein Gott, [hast] mich mit [M]enschen verbund[en].",
 "trlang": "DE"
 },
 {
@@ -1581,7 +1591,7 @@
 "⸢in⸣-na-ra-wa-an-ti-mu-kán ḫa-ḫar-ra-an-ni iš-t[ar-na] ⸢i⸣-ya-wa-ar zi-ik-pát DINGIR-YA ma-ni-ya-a[ḫ-ta]"
 ]
 ],
-"tr": "DU, mein Gott, [hast] mein57 Handeln an einen starken ... zw[ischen58 ... ] gelen[kt].59",
+"tr": "DU, mein Gott, [hast] mein Handeln an einen starken ... zw[ischen ... ] gelen[kt].",
 "trlang": "DE"
 },
 {
@@ -1629,7 +1639,7 @@
 "na-a[t ... ] ka-ni-iš-mi"
 ]
 ],
-"tr": "Erkenne ich si[e nicht] an?60",
+"tr": "Erkenne ich si[e nicht] an?",
 "trlang": "DE"
 },
 {
@@ -1661,7 +1671,7 @@
 "nu-za-kán [ŠA] DINGIR-YA ḫa-a[t-ta-ta … ] ḫu-u-ma-[an-t]a š[a-ki-nu-un] ¬¬¬"
 ]
 ],
-"tr": "ich habe meines Gottes Wei[sheit ... ] in all[em] ku[nd getan].61",
+"tr": "ich habe meines Gottes Wei[sheit ... ] in all[em] ku[nd getan].",
 "trlang": "DE"
 },
 {
@@ -1677,7 +1687,7 @@
 "nu A-NA [DINGIR-YA … ] li-⸢in⸣-[ku-un]"
 ]
 ],
-"tr": "Bei62 [ ... ge]leistet.",
+"tr": "Bei [ ... ge]leistet.",
 "trlang": "DE"
 },
 {
@@ -1722,7 +1732,7 @@
 [
 "A5",
 "Vs. II 31",
-"[ _ _ ] Ú-UL a-[ … ]30"
+"[ _ _ ] Ú-UL a-[ … ]"
 ]
 ],
 "tr": "[ ... ] nicht [ ... ].",
@@ -1738,7 +1748,7 @@
 [
 "A5",
 "Vs. II 33",
-"nu-za {GIŠ}[ … ]31"
+"nu-za {GIŠ}[ … ]"
 ]
 ],
 "tr": "Und [ ... ]",
@@ -1757,7 +1767,7 @@
 "GU4-un-aš-[ta … ] kar-šu-[un]"
 ]
 ],
-"tr": "Ein Rind aber63 [habe ich ... ] getrennt.",
+"tr": "Ein Rind aber [habe ich ... ] getrennt.",
 "trlang": "DE"
 },
 {
@@ -1866,7 +1876,7 @@
 [
 "A5",
 "Vs. II 40",
-"[ … ] ḫa-a[n-t]a32 Ú-U[L … ]"
+"[ … ] ḫa-a[n-t]a Ú-U[L … ]"
 ]
 ],
 "tr": "[ ... ] nic[ht ... ]?",
@@ -1898,7 +1908,7 @@
 [
 "A5",
 "Vs. II 42",
-"nu tu-e-el ŠA33 DINGIR-LIM u[d?-da-an-ta … ]"
+"nu tu-e-el ŠA DINGIR-LIM u[d?-da-an-ta … ]"
 ]
 ],
 "tr": "[ ... ] durch dein, des Gottes, W[ort ...]?",
@@ -1914,7 +1924,7 @@
 [
 "A5",
 "Vs. II 43",
-"TI-tar-ma-pa <<ḫa>> an-d[a … ] ḫa-an-d[a-a]n34"
+"TI-tar-ma-pa <<ḫa>> an-d[a … ] ḫa-an-d[a-a]n"
 ]
 ],
 "tr": "Das Leben ist mir [ ... ].",
@@ -1930,10 +1940,10 @@
 [
 "A5",
 "Vs. II 44",
-"ḫi-in-g[a-na-ma-pa … ]35"
+"ḫi-in-g[a-na-ma-pa … ]"
 ]
 ],
-"tr": "Der To[d aber ist mir ... ].64",
+"tr": "Der To[d aber ist mir ... ].",
 "trlang": "DE"
 },
 {
@@ -1946,7 +1956,7 @@
 [
 "A5",
 "Vs. II 44",
-"[ … ] an-⸢tu⸣-uḫ-[š]a-an TI-t[ar … ]36"
+"[ … ] an-⸢tu⸣-uḫ-[š]a-an TI-t[ar … ]"
 ]
 ],
 "tr": "[ ... ] der Menschen Leb[en ... ].",
@@ -1965,7 +1975,7 @@
 "te-pu pé-e-da-an ka[t-ta … ]"
 ]
 ],
-"tr": "Der kleine Ort hin[ab ... ].65",
+"tr": "Der kleine Ort hin[ab ... ].",
 "trlang": "DE"
 },
 {
@@ -1994,7 +2004,7 @@
 [
 "A5",
 "Vs. II 48",
-"ma-a!37-⸢am⸣-ma-an DUMU.NAM.L[Ú.U19.LU … ]"
+"ma-a!-⸢am⸣-ma-an DUMU.NAM.L[Ú.U19.LU … ]"
 ]
 ],
 "tr": "Wenn ein Men[sch ... ] würde,",
@@ -2010,7 +2020,7 @@
 [
 "A5",
 "Vs. II 49",
-"ma-n[a]38-aš-ta ma-a-an [ … ] ar-⸢ta⸣-ri <<ya>>39"
+"ma-n[a]-aš-ta ma-a-an [ … ] ar-⸢ta⸣-ri <<ya>>"
 ]
 ],
 "tr": "wenn [ ... ] bestünde,",
@@ -2020,7 +2030,7 @@
 "n": "107",
 "sec": "§ 11",
 "hl": "",
-"master": "mān=[at=ši40 … ]",
+"master": "mān=[at=ši … ]",
 "words": [],
 "mss": [
 [
@@ -2045,7 +2055,7 @@
 "ki-nu-na-[mu-z]a am-me-el [ … ]"
 ]
 ],
-"tr": "Jetzt66 aber [soll mir ... ] mein [Gott ... ]!",
+"tr": "Jetzt aber [soll mir ... ] mein [Gott ... ]!",
 "trlang": "DE"
 },
 {
@@ -2154,7 +2164,7 @@
 [
 "A5",
 "Vs. II 55",
-"na-at-mu dam-me-[li? … ]41"
+"na-at-mu dam-me-[li? … ]"
 ]
 ],
 "tr": "Eine jungfräulich[e Seherin ... ] es zu mir [ ... ]!",
@@ -2269,7 +2279,7 @@
 "nu-ut-ta ḫu-u-ma-an-t[i-ya] [ḫa-l]u-ga-aš-ti-iš ša-né-ez-zi-iš"
 ]
 ],
-"tr": "Deine67 [Bot]schaft ist angenehm für jed[en].",
+"tr": "Deine [Bot]schaft ist angenehm für jed[en].",
 "trlang": "DE"
 },
 {
@@ -2301,7 +2311,7 @@
 "[nu-mu a]r-ḫa pí-iš-ši-ya-et"
 ]
 ],
-"tr": "und der [mich] verstoßen68 hat,",
+"tr": "und der [mich] verstoßen hat,",
 "trlang": "DE"
 },
 {
@@ -2346,7 +2356,7 @@
 [
 "A3",
 "Vs. II 9'",
-"nu-mu ku-iš DINGIR-Y[A] [ … ]-x-aš-nu-ut42"
+"nu-mu ku-iš DINGIR-Y[A] [ … ]-x-aš-nu-ut"
 ]
 ],
 "tr": "Me[in] Gott, der mir/mich [ge- ... ]-t hat,",
@@ -2362,7 +2372,12 @@
 [
 "A3",
 "Vs. II 11'",
-"[n]u-mu ge-en-zu nam-ma [ … ]43¬¬¬"
+"[n]u-mu ge-en-zu nam-ma [ … ]¬¬¬"
+],
+[
+"?",
+"",
+"Ende der Vorderseite."
 ]
 ],
 "tr": "soll mir gegenüber wieder eine gütige Gesinnung [annehmen]!",
@@ -2397,7 +2412,7 @@
 "[ … ] [ … ma-a-aḫ-ḫ]a-an ⸢a?-ri⸣-i[r-ri-x … ]"
 ]
 ],
-"tr": "[Wi]e69 [ ... ] abs[chab- ... ],",
+"tr": "[Wi]e [ ... ] abs[chab- ... ],",
 "trlang": "DE"
 },
 {
@@ -2490,7 +2505,7 @@
 [
 "A8",
 "Rs. III 4'",
-"{d}[ … ] [ ... d]a-pí-an-za44 x-[ … ] ¬¬¬"
+"{d}[ … ] [ ... d]a-pí-an-za x-[ … ] ¬¬¬"
 ]
 ],
 "tr": "[ ... g]anz [ ... ].",
@@ -2507,6 +2522,11 @@
 "A8",
 "Rs. III 6'",
 "[ … ]- x-⸢ta⸣"
+],
+[
+"?",
+"",
+"Etwa zwei Zeilen vollständig abgebrochen. ¬¬¬"
 ]
 ],
 "tr": "[ ... ]-te.",
@@ -2554,7 +2574,7 @@
 [
 "A4",
 "Rs. III 3'",
-"[DUMU.NAM.LÚ.U19].LU-UT-TI A-N[A DINGIR-YA] 45 [ ... ]-x ku-it i-⸢ya⸣-[nu-un]"
+"[DUMU.NAM.LÚ.U19].LU-UT-TI A-N[A DINGIR-YA] [ ... ]-x ku-it i-⸢ya⸣-[nu-un]"
 ]
 ],
 "tr": "Was ha[be ich, das Menschenk]ind, [meinem Gott ... ] ge[tan]?",
@@ -2589,7 +2609,7 @@
 "[ _ {GIŠ}e-e]l-zi mar-ša-[nu-uz-zi]"
 ]
 ],
-"tr": "[und] verfäl[scht die Wa]age.70",
+"tr": "[und] verfäl[scht die Wa]age.",
 "trlang": "DE"
 },
 {
@@ -2618,7 +2638,7 @@
 [
 "A4",
 "Rs. III 8'",
-"[ _ _ _ ]-x i-na-<<na->>ni x46 p[é-ra-an … ] 47 x x [ _ _ ] ⸢tar⸣-uḫ-mi"
+"[ _ _ _ ]-x i-na-<<na->>ni x p[é-ra-an … ] x x [ _ _ ] ⸢tar⸣-uḫ-mi"
 ]
 ],
 "tr": "[ ... ] bezwinge ich d[urch] die Krankheit [ ... ].",
@@ -2637,7 +2657,7 @@
 "[ … ] ZI-Y[A t]a-me-e-da [ … ]"
 ]
 ],
-"tr": "[ ... ] mei[ne] Seele [an einen an]deren [Ort ... ].71",
+"tr": "[ ... ] mei[ne] Seele [an einen an]deren [Ort ... ].",
 "trlang": "DE"
 },
 {
@@ -2650,7 +2670,7 @@
 [
 "A4 + 6",
 "Rs. III 11'/18'",
-"nu MU!48{KAM}-ti [me]-⸢e⸣-ya!49-ni-⸢ya-aš⸣ [ … ]"
+"nu MU!{KAM}-ti [me]-⸢e⸣-ya!-ni-⸢ya-aš⸣ [ … ]"
 ]
 ],
 "tr": "Für den Zeitraum des (ganzen) [J]ahres [ ... ].",
@@ -2666,7 +2686,7 @@
 [
 "A1 + 4 + 6",
 "Rs. III 2'/12'/19'",
-"nu-za50 ú-uk a-⸢pa-a⸣-[aš-pát] ⸢ki⸣-iš-ḫa-ḫa-a[t]"
+"nu-za ú-uk a-⸢pa-a⸣-[aš-pát] ⸢ki⸣-iš-ḫa-ḫa-a[t]"
 ]
 ],
 "tr": "ICH bin (wie) jene[r] geword[en].",
@@ -2682,7 +2702,7 @@
 [
 "A1 + 4 + 6",
 "Rs. III 2'/12'/19'",
-"[ … ] i-na-an pít-[t]u-l[i-y]a-aš-ša me-e-ni-y[a-aš]51 ma-ak-ki-i[š-ta]"
+"[ … ] i-na-an pít-[t]u-l[i-y]a-aš-ša me-e-ni-y[a-aš] ma-ak-ki-i[š-ta]"
 ]
 ],
 "tr": "[Mir sind] Krankheit und A[ng]st des Jahres (zu) viel gewor[den].",
@@ -2701,7 +2721,7 @@
 "na-at ši-ú-ni-m[i] tu-uk me-mi-i[š-ke-mi] ¬¬¬"
 ]
 ],
-"tr": "Mei[n] Gott72, ich sag[e] es DIR (jetzt)73.",
+"tr": "Mei[n] Gott, ich sag[e] es DIR (jetzt).",
 "trlang": "DE"
 },
 {
@@ -2724,16 +2744,16 @@
 "n": "151",
 "sec": "§ 18'",
 "hl": "",
-"master": "",
+"master": "lamman=ma=m[u=ššan] šer aššulli UL išduwari",
 "words": [],
 "mss": [
 [
 "A1 + 6",
 "Rs. III 6'/23'",
-"lam-ma-an-ma-m[u-uš-ša-an] še-er aš-šu-ul-li Ú-UL iš-du-wa-ri52"
+"lam-ma-an-ma-m[u-uš-ša-an] še-er aš-šu-ul-li Ú-UL iš-du-wa-ri"
 ]
 ],
-"tr": "(Mein) Name74 aber erscheint mi[r] (scil. im Traum) nicht im Guten.75",
+"tr": "(Mein) Name aber erscheint mi[r] (scil. im Traum) nicht im Guten.",
 "trlang": "DE"
 },
 {
@@ -2749,7 +2769,7 @@
 "in-na-ra-wa-tar-ma-mu (Rasur) ud-da-a-ar ⸢{d}⸣[LAMMA] (Rasur) Ú-UL i-ya-zi"
 ]
 ],
-"tr": "Die [Schutz]gottheit verleiht meinen76 Worten keine Kraft.77",
+"tr": "Die [Schutz]gottheit verleiht meinen Worten keine Kraft.",
 "trlang": "DE"
 },
 {
@@ -2765,7 +2785,7 @@
 "ma-a-an-mu-kán an-na-az kar-ta-az DINGIR-YA (Rasur) [ … ] gul-aš-ta"
 ]
 ],
-"tr": "Ob du mir vom Mutterleib an, mein Gott, [diese Krankheit] (fest)geschrieben78 hast,",
+"tr": "Ob du mir vom Mutterleib an, mein Gott, [diese Krankheit] (fest)geschrieben hast,",
 "trlang": "DE"
 },
 {
@@ -2781,7 +2801,7 @@
 "ú-ga-za a-ap-pa {MUNUS}ENSI Ú-UL k[u-u]š-⸢ša-an-ka⸣ pu-nu-uš-šu-un"
 ]
 ],
-"tr": "habe ICH aber (denn) niem[a]ls eine Seherin wiederum befragt?79",
+"tr": "habe ICH aber (denn) niem[a]ls eine Seherin wiederum befragt?",
 "trlang": "DE"
 },
 {
@@ -2797,7 +2817,7 @@
 "⸢ki⸣-nu-un DINGIR-LIM-ni pé-ra-an du-ud-du ḫal-zi-iš-ša-aḫ-[ḫi]"
 ]
 ],
-"tr": "Jetzt ruf[e] ich (gerade) vor der Gottheit 'Gnade!' aus.80",
+"tr": "Jetzt ruf[e] ich (gerade) vor der Gottheit 'Gnade!' aus.",
 "trlang": "DE"
 },
 {
@@ -2810,10 +2830,10 @@
 [
 "A1",
 "Rs. III 13'",
-"nu-mu DINGIR-YA (Rasur) LUGAL-⸢wa-aš a-aš-ki⸣53 Ú-UL aš-ša-nu-wa-an-da-an an-tu-uḫ-ša-an ⸢i⸣-ya-aš"
+"nu-mu DINGIR-YA (Rasur) LUGAL-⸢wa-aš a-aš-ki⸣ Ú-UL aš-ša-nu-wa-an-da-an an-tu-uḫ-ša-an ⸢i⸣-ya-aš"
 ]
 ],
-"tr": "Mein Gott, du hast mich am Königstor81 zu einem nicht gutgestellten82 Menschen gemacht.83",
+"tr": "Mein Gott, du hast mich am Königstor zu einem nicht gutgestellten Menschen gemacht.",
 "trlang": "DE"
 },
 {
@@ -2842,10 +2862,10 @@
 [
 "A1",
 "Rs. III 17'",
-"nu-za ku-e-da-ni-ya a-aš-šu-uš54 (Rasur)"
+"nu-za ku-e-da-ni-ya a-aš-šu-uš (Rasur)"
 ]
 ],
-"tr": "Und wem auch immer ich lieb (bin),84",
+"tr": "Und wem auch immer ich lieb (bin),",
 "trlang": "DE"
 },
 {
@@ -2861,7 +2881,7 @@
 "a-pa-a-aš a-aš-šu ŠUM-an ⸢Ú⸣-UL (Rasur) da-a-i"
 ]
 ],
-"tr": "jener bekommt85 keinen guten Namen.",
+"tr": "jener bekommt keinen guten Namen.",
 "trlang": "DE"
 },
 {
@@ -2874,7 +2894,7 @@
 [
 "A1",
 "Rs. III 19'",
-"zi-ik-mu-ma-za55 DINGIR-[YA a]t-ta-aš"
+"zi-ik-mu-ma-za DINGIR-[YA a]t-ta-aš"
 ]
 ],
 "tr": "DU, [mein] Gott, aber bist für mich der [V]ater.",
@@ -2890,7 +2910,7 @@
 [
 "A1",
 "Rs. III 19'",
-"an-na-aš ⸢ku⸣56-[iš]"
+"an-na-aš ⸢ku⸣-[iš]"
 ]
 ],
 "tr": "D[ie] (mir) die Mutter ist,",
@@ -2970,10 +2990,10 @@
 [
 "A1 + 10",
 "Rs. III 23'/40'",
-"⸢wa?⸣-[aš-du-la-aš … ] 57 GIM-an ⸢la⸣-a-i58"
+"⸢wa?⸣-[aš-du-la-aš … ] GIM-an ⸢la⸣-a-i"
 ]
 ],
-"tr": "(Er)löse (mich) wie [ ... ]!86",
+"tr": "(Er)löse (mich) wie [ ... ]!",
 "trlang": "DE"
 },
 {
@@ -2986,7 +3006,7 @@
 [
 "A1 + 10",
 "Rs. III 25'/41'",
-"nu-mu DINGIR-Y[A] (Rasur)59 [k]i-⸢ša-ri-it⸣ (Rasur) [ ... ]60"
+"nu-mu DINGIR-Y[A] (Rasur) [k]i-⸢ša-ri-it⸣ (Rasur) [ ... ]"
 ]
 ],
 "tr": "[Nimm] mich an die Hand, mei[n] Gott!",
@@ -3002,7 +3022,7 @@
 [
 "A1 + 10",
 "Rs. III 26'/43'",
-"nu-mu-⸢kán⸣ [i-n]a-<<na->>an61 (Rasur) iš!62-tar-n[a63] ar-ḫa [ ... ]"
+"nu-mu-⸢kán⸣ [i-n]a-<<na->>an (Rasur) iš!-tar-n[a] ar-ḫa [ ... ]"
 ]
 ],
 "tr": "Die [Kra]nkheit las[s] fort von mir!",
@@ -3034,7 +3054,7 @@
 [
 "A1 + 10",
 "Rs. III 27'/45'",
-"⸢nu⸣-mu-uš-ša-an [ _ _ _ ] 65 x-x66-[ ... ]"
+"⸢nu⸣-mu-uš-ša-an [ _ _ _ ] x-x-[ ... ]"
 ]
 ],
 "tr": "Und mir/mich [ ... ].",
@@ -3050,7 +3070,7 @@
 [
 "A10",
 "Rs. III 46'",
-"[ ... -š]a67-an da-an-ku-[ ... ]"
+"[ ... -š]a-an da-an-ku-[ ... ]"
 ]
 ],
 "tr": "Und [ ... ] dunkel [ ... ].",
@@ -3082,10 +3102,10 @@
 [
 "A1 + 10",
 "Rs. III 29'/47''",
-"nu pa-ra-a68 ⸢ku-wa-pí a⸣-ar-aš!69-mi"
+"nu pa-ra-a ⸢ku-wa-pí a⸣-ar-aš!-mi"
 ]
 ],
-"tr": "Wohin ich fließe,87",
+"tr": "Wohin ich fließe,",
 "trlang": "DE"
 },
 {
@@ -3098,7 +3118,7 @@
 [
 "A1 + 10",
 "Rs. III 29'/47'",
-"nu pé-e-te70-m[i-it] Ú-UL ša-aq-qa-aḫ-ḫi"
+"nu pé-e-te-m[i-it] Ú-UL ša-aq-qa-aḫ-ḫi"
 ]
 ],
 "tr": "ich kenne meinen (Ziel)ort nicht.",
@@ -3114,7 +3134,7 @@
 [
 "A1 + 10",
 "Rs. III 30'/48'",
-"nu MÁ (Rasur) GIM!?71 [ ... ] ÍD-az ar-ḫa (Rasur) ḫa-a[n-x … ]"
+"nu MÁ (Rasur) GIM!? [ ... ] ÍD-az ar-ḫa (Rasur) ḫa-a[n-x … ]"
 ]
 ],
 "tr": "Wie ein Schiff [ ... ] vom Fluss weg [ ... ].",
@@ -3130,7 +3150,7 @@
 [
 "A1 + 10",
 "Rs. III 32'/52'",
-"x x x72 (Rasur) [ _ _ ] (Rasur) [ … ] pít-tu-li-ya-an-na x-[ _ _ _ ]-x ma-aḫ-ḫ[a-an … ] x x x x x73"
+"x x x (Rasur) [ _ _ ] (Rasur) [ … ] pít-tu-li-ya-an-na x-[ _ _ _ ]-x ma-aḫ-ḫ[a-an … ] x x x x x"
 ]
 ],
 "tr": "Wie [ ... ] und Angst [ ... ],",
@@ -3149,7 +3169,7 @@
 "nu-mu DINGIR-Y[A … ]-x ŠU [ … ]"
 ]
 ],
-"tr": "mei[n] Gott, [nimm] meine88 Hand [ ... ]!",
+"tr": "mei[n] Gott, [nimm] meine Hand [ ... ]!",
 "trlang": "DE"
 },
 {
@@ -3162,7 +3182,7 @@
 [
 "A1 + 10",
 "Rs. III 35'/54'",
-"nu-mu74 (Rasur) [ _ ]-x [ _ ]"
+"nu-mu (Rasur) [ _ ]-x [ _ ]"
 ]
 ],
 "tr": "Und mir/mich [ ... ]!",
@@ -3194,10 +3214,10 @@
 [
 "A1",
 "Rs. III 37'",
-"nu75 tu-uk DINGIR-YA wa-al-la-aḫ-ḫi"
+"nu tu-uk DINGIR-YA wa-al-la-aḫ-ḫi"
 ]
 ],
-"tr": "DICH, mein Gott, werde ich rühmen89.",
+"tr": "DICH, mein Gott, werde ich rühmen.",
 "trlang": "DE"
 },
 {
@@ -3245,7 +3265,7 @@
 "nu-mu-za ḫa-zi-ke-u-wa-an da-i-⸢e⸣-er"
 ]
 ],
-"tr": "Und so90 schlugen sie mich.91",
+"tr": "Und so schlugen sie mich.",
 "trlang": "DE"
 },
 {
@@ -3261,7 +3281,7 @@
 "wa-aš-d[u-ul … ] kar-pí-iš-ša tu-el ŠA DINGIR-YA"
 ]
 ],
-"tr": "Verge[hen ... ]92 und der Zorn (sind) deine, (nämlich) die meines Gottes.",
+"tr": "Verge[hen ... ] und der Zorn (sind) deine, (nämlich) die meines Gottes.",
 "trlang": "DE"
 },
 {
@@ -3293,7 +3313,7 @@
 "ú-ga-za ku-iš nam-ma UN-aš [ … ] x x x"
 ]
 ],
-"tr": "als welcher Mensch ICH aber [ ... ],93",
+"tr": "als welcher Mensch ICH aber [ ... ],",
 "trlang": "DE"
 },
 {
@@ -3338,10 +3358,10 @@
 [
 "A1",
 "Rs. IV 2",
-"i-na-ni-mu-za ma-a-ni x-x-[ _ ]76 a-ra-a-an-t[i … ] ú-e-na-al ki-iš-ḫu-u-[ut]"
+"i-na-ni-mu-za ma-a-ni x-x-[ _ ] a-ra-a-an-t[i … ] ú-e-na-al ki-iš-ḫu-u-[ut]"
 ]
 ],
-"tr": "Mir, dem in Krankheit, Eiter94 [ ... ] Stehend[en, ... ] werd[e] eine Stütze95!",
+"tr": "Mir, dem in Krankheit, Eiter [ ... ] Stehend[en, ... ] werd[e] eine Stütze!",
 "trlang": "DE"
 },
 {
@@ -3370,10 +3390,10 @@
 [
 "A1",
 "Rs. IV 4",
-"a-ar-ša-ti-m[a … ] x x77 [ ... ]"
+"a-ar-ša-ti-m[a … ] x x [ ... ]"
 ]
 ],
-"tr": "Es floss? aber [ ... ]96",
+"tr": "Es floss? aber [ ... ]",
 "trlang": "DE"
 },
 {
@@ -3386,7 +3406,7 @@
 [
 "A1 + 7",
 "Rs. IV 5",
-"nu-uš-ma-aš-ta ar-ḫa ḫa-[ _ _ _ ]-x ar-nu-ut78"
+"nu-uš-ma-aš-ta ar-ḫa ḫa-[ _ _ _ ]-x ar-nu-ut"
 ]
 ],
 "tr": "Bring [ ... ] von ihnen weg!",
@@ -3402,7 +3422,7 @@
 [
 "A1 + 7",
 "Rs. IV 6",
-"nu (Rasur) ŠA DIN[GIR _ _ -u]š la-a (Rasur)79"
+"nu (Rasur) ŠA DIN[GIR _ _ -u]š la-a (Rasur)"
 ]
 ],
 "tr": "Und löse [dein,] der Gott[heit, ... ]!",
@@ -3418,10 +3438,10 @@
 [
 "A1 + 7",
 "Rs. IV 6",
-"i-na-<<na-x-x>>-ni-pát80 an -da -an ḫal -lu -wa! -i ⸢ú-i-el⸣-ú-i-li le-e81 ¬¬¬"
+"i-na-<<na-x-x>>-ni-pát an -da -an ḫal -lu -wa! -i ⸢ú-i-el⸣-ú-i-li le-e ¬¬¬"
 ]
 ],
-"tr": "In Krankheit sei nicht in der tiefen Wiese (verschwunden)!97",
+"tr": "In Krankheit sei nicht in der tiefen Wiese (verschwunden)!",
 "trlang": "DE"
 },
 {
@@ -3434,10 +3454,10 @@
 [
 "A1 + 7",
 "Rs. IV 8",
-"nu-⸢mu⸣ DINGIR-YA da-al-liš-š[a-a]n-ti UN-ši UD!{KAM.ḪI.A}82 (Rasur) i<<-da>>-da-la-<u->e-eš83 GE6-uš ḪUL-e-eš!84 ma-ni-in-ku-wa-an le-e tar-na-at-ti ¬¬¬"
+"nu-⸢mu⸣ DINGIR-YA da-al-liš-š[a-a]n-ti UN-ši UD!{KAM.ḪI.A} (Rasur) i<<-da>>-da-la-<u->e-eš GE6-uš ḪUL-e-eš! ma-ni-in-ku-wa-an le-e tar-na-at-ti ¬¬¬"
 ]
 ],
-"tr": "Mein Gott, lass mir, einem angen[e]hmen98 Menschen, böse Tage (und) böse Nächte nicht nahe kommen!99",
+"tr": "Mein Gott, lass mir, einem angen[e]hmen Menschen, böse Tage (und) böse Nächte nicht nahe kommen!",
 "trlang": "DE"
 },
 {
@@ -3450,7 +3470,7 @@
 [
 "A1 + 7",
 "Rs. IV 11",
-"nu-mu ḫa-⸢ra-a⸣-[tar ... ]-x-aš la-a-i85"
+"nu-mu ḫa-⸢ra-a⸣-[tar ... ]-x-aš la-a-i"
 ]
 ],
 "tr": "Löse mir das Ärg[ernis ... ]!",
@@ -3498,10 +3518,10 @@
 [
 "A1 + 7",
 "Rs. IV 13",
-"nu-mu ⸢ag⸣-ga-ta-an x-x-an-z[i]86"
+"nu-mu ⸢ag⸣-ga-ta-an x-x-an-z[i]"
 ]
 ],
-"tr": "Mich als Toten100 [ ... ]-en sie.",
+"tr": "Mich als Toten [ ... ]-en sie.",
 "trlang": "DE"
 },
 {
@@ -3514,10 +3534,10 @@
 [
 "A1 + 7",
 "Rs. IV 14 [",
-"_ ]-x-x {d}UTU -uš87 :88 pé! -an -d[a-an]89 ⸢LÚ⸣-an ⸢da⸣-[a]"
+"_ ]-x-x {d}UTU -uš : pé! -an -d[a-an] ⸢LÚ⸣-an ⸢da⸣-[a]"
 ]
 ],
-"tr": "Den Sonnengott101 nimm als gesandt[en] Mann (an)!",
+"tr": "Den Sonnengott nimm als gesandt[en] Mann (an)!",
 "trlang": "DE"
 },
 {
@@ -3546,10 +3566,10 @@
 [
 "A1 + 7",
 "Rs. IV 16",
-"x-x-x x-[ ... ]-x wa-aš-du-li-i[n … ] :90 za-x-x-[ _ ]91 ⸢ku-it⸣ x [ _ ]"
+"x-x-x x-[ ... ]-x wa-aš-du-li-i[n … ] : za-x-x-[ _ ] ⸢ku-it⸣ x [ _ ]"
 ]
 ],
-"tr": "Weil [ ... ] den Frevle[r102 ... ],",
+"tr": "Weil [ ... ] den Frevle[r ... ],",
 "trlang": "DE"
 },
 {
@@ -3594,7 +3614,7 @@
 [
 "A1 + 7",
 "Rs. IV 19",
-"nu-za x-[ … ] tar-uḫ-⸢du⸣92"
+"nu-za x-[ … ] tar-uḫ-⸢du⸣"
 ],
 [
 "G",
@@ -3615,7 +3635,7 @@
 [
 "A1 + 7",
 "Rs. IV 20",
-"mu-x-[ … ]-x ⸢kat-ta-an⸣ x x93 [ … ] ti-i[t-ta-nu-ud-du]"
+"mu-x-[ … ]-x ⸢kat-ta-an⸣ x x [ … ] ti-i[t-ta-nu-ud-du]"
 ],
 [
 "G",
@@ -3636,10 +3656,10 @@
 [
 "A1 + 7",
 "Rs. IV 21",
-"[nu-u]t-ta ki-i mu-[ki-i]š-na!-aš ud-d[a-a-ar DIN]GIR-YA e-ku!-na-az!94 ⸢ú-e⸣-te-na-az ma-a[ḫ-ḫ]a-⸢an ŠÀ⸣-<ti->it wa-ar-ša-nu-ud-⸢du⸣ ¬¬¬"
+"[nu-u]t-ta ki-i mu-[ki-i]š-na!-aš ud-d[a-a-ar DIN]GIR-YA e-ku!-na-az! ⸢ú-e⸣-te-na-az ma-a[ḫ-ḫ]a-⸢an ŠÀ⸣-<ti->it wa-ar-ša-nu-ud-⸢du⸣ ¬¬¬"
 ],
 [
-"F95",
+"F",
 "Rs. IV 1'",
 "[ … wa-ar-š]a-nu-⸢wa-an⸣-du"
 ],
@@ -3649,7 +3669,7 @@
 "nu-ut-ta k[i-i … ] [ ... ] ⸢ŠÀ?⸣-KA wa-ar-š[a-nu-... ] ¬¬¬"
 ]
 ],
-"tr": "Diese Wort[e]103 der An[ru]fung, mein Gott, sollen dein104 Herz105 w[i]e durch kühles Wasser besänftigen!106",
+"tr": "Diese Wort[e] der An[ru]fung, mein Gott, sollen dein Herz w[i]e durch kühles Wasser besänftigen!",
 "trlang": "DE"
 },
 {
@@ -3662,7 +3682,7 @@
 [
 "A1 + 7",
 "Rs. IV 24/35'",
-"n[u-z]a ka-ru-ú ma-aḫ-ḫa-an an-na-za ŠÀ-za ḫa-aš-ša96-an-za97 e-šu-un"
+"n[u-z]a ka-ru-ú ma-aḫ-ḫa-an an-na-za ŠÀ-za ḫa-aš-ša-an-za e-šu-un"
 ],
 [
 "F",
@@ -3688,7 +3708,7 @@
 [
 "A1 + 7",
 "Rs. IV 25/36'",
-"n[u-m]u-kán DINGIR-YA a-ap-pa a-pu-u-un ZI-an an98-da ta-a-i"
+"n[u-m]u-kán DINGIR-YA a-ap-pa a-pu-u-un ZI-an an-da ta-a-i"
 ],
 [
 "F",
@@ -3701,7 +3721,7 @@
 "[ … Z]I-an an-da ⸢da-a⸣-[i]"
 ]
 ],
-"tr": "(so) setze (nun), mein Gott, jene Seele wieder in [m]ich hinein!107",
+"tr": "(so) setze (nun), mein Gott, jene Seele wieder in [m]ich hinein!",
 "trlang": "DE"
 },
 {
@@ -3714,7 +3734,7 @@
 [
 "A1 + 7",
 "Rs. IV 26/37'",
-"[nu-m]u tu-el ŠA DINGIR-YA ZI-KA am-mu-uk IGI-an-da [a]t-ta-aš-ma-aš an-na-aš ḫa-aš-ša-an-na-aš a-aš-šu99 [Z]I{ḪI.A} ki-ša-an100-ta-ru ==="
+"[nu-m]u tu-el ŠA DINGIR-YA ZI-KA am-mu-uk IGI-an-da [a]t-ta-aš-ma-aš an-na-aš ḫa-aš-ša-an-na-aš a-aš-šu [Z]I{ḪI.A} ki-ša-an-ta-ru ==="
 ],
 [
 "F",
@@ -3725,9 +3745,14 @@
 "G",
 "Rs. IV 6'",
 "[ … at-ta-aš-ma-a]š an-na-aš-ma-aš [ … ] ==="
+],
+[
+"?",
+"",
+"Text bricht in Exemplar F und G ab."
 ]
 ],
-"tr": "Deine, meines Gottes, Seele soll [M]IR gegenüber auf gute Weise zu den [S]eelen meines [V]ater, (meiner) Mutter (und meiner) Familie werden!108",
+"tr": "Deine, meines Gottes, Seele soll [M]IR gegenüber auf gute Weise zu den [S]eelen meines [V]ater, (meiner) Mutter (und meiner) Familie werden!",
 "trlang": "DE"
 },
 {
@@ -3741,6 +3766,11 @@
 "A7",
 "Rs. IV 40''",
 "[ … ] x x [ … Q]A-⸢TI⸣"
+],
+[
+"?",
+"",
+"Ende der Tafel."
 ]
 ],
 "tr": "[ ... (Der Text) ist b]eendet.",

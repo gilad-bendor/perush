@@ -295,7 +295,7 @@
 - **תרגומים:** CHiL: "darà 10 sicli di argento".
 
 ### 41
-`parna=ššē=a šuwāe[z]zi`
+`parna=ššē=a šuwāezzi`
 > ואל ביתו יביט.
 - **פירוק:** `parna=ššē=a` – parn- "house", all. + "his" + "and" ("ואל ביתו"); `šuwāe[z]zi` – šuwaye- "look", pres. 3sg ("יביט"). F4.
 
@@ -2885,7 +2885,7 @@
 `n=an LUGAL-an āška ūnnai`
 > ואותו אל שער המלך ינהג,
 - **פירוק:** `n=an` – nu + =an "it" ("ואותו"); `LUGAL-an` – LUGAL "king", gen. ("המלך"); `āška` – āšk- "gate", all. ("אל שער"); `ūnnai` – unna- "drive (here)", pres. 3sg ("ינהג").
-- **תרגומים:** CHiL: "egli lo deve mandare alla porta del re." – CHiL: "ישלח" (*unna-* "לשלוח, להסיע הנה"); העברית `ינהג`.
+- **תרגומים:** CHiL: "egli lo deve mandare alla porta del re." – CHiL: "ישלח" (*unna-* "לשלוח, לנהוג הנה"); העברית `ינהג`.
 - **הערות:** "שער המלך" – מקום המשפט והמנהל בעיר, כמו "השער" במקרא.
 
 ### 408
@@ -3242,10 +3242,10 @@
 
 ### 457
 `[n]=aš EGIR-pa išḫi=šši pennai`
-> [ו]אותם בחזרה לאדוניהם יסיע.
-- **פירוק:** `[n]=aš` – nu + =aš "them" (acc. pl.) ("ואותם"); `EGIR-pa` – appa "back" ("בחזרה"); `išḫi=šši` – išḫa- "owner", d.-l. + =šši "its" ("לאדוניהם"); `pennai` – penna- "drive (away, there)", pres. 3sg ("יסיע").
+> [ו]אותם בחזרה לאדוניהם ינהג.
+- **פירוק:** `[n]=aš` – nu + =aš "them" (acc. pl.) ("ואותם"); `EGIR-pa` – appa "back" ("בחזרה"); `išḫi=šši` – išḫa- "owner", d.-l. + =šši "its" ("לאדוניהם"); `pennai` – penna- "drive (away, there)", pres. 3sg ("ינהג").
 - **תרגומים:** CHiL: "[quindi] li riconduce al loro proprietario." – מסכים: "יחזיר אותם לבעליהם".
-- **הערות:** *penna-* "להסיע (משם)" – בן הזוג של *unna-* "לנהוג (הנה)" (§71, `ינהג`): כמו *peḫute-* / *uwate-* (§19–§20), הפועל מסמן את הכיוון.
+- **הערות:** *penna-* "לנהוג (משם והלאה)" – בן הזוג של *unna-* "לנהוג (הנה)" (§71): כמו *peḫute-* / *uwate-* (§19–§20), הפועל החתי מסמן את הכיוון. בעברית `ינהג` לשניהם, והכיוון בא מן המלים שלצידו.
 
 ## §80 – המשליך שה אל הזאב
 

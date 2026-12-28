@@ -61,7 +61,7 @@
 `nu ANŠE-in na-an-ni-an-zi ma-a-an {URU}⸢ta⸣-ma-⸢ar⸣-[ma-ra] ⸢a⸣-ri-er nu tar-ši-kán-zi`
 > וחמור מובילים. כאשר אל תַּמַרְמַ[רָה] הגיעו, אומרים:
 - **פירוק:** `nu` ("ו"); `ANŠE-in` – "donkey", acc. ("חמור"); `na-an-ni-an-zi` – nanniya- "drive, lead (an animal)", pres. 3pl ("מובילים"); `ma-a-an` ("כאשר"); `{URU}ta-ma-ar-[ma-ra]` – Tamarmara ("אל תַּמַרְמַ[רָה]"); `a-ri-er` – ar- "arrive", pret. 3pl ("הגיעו"); `nu` (not rendered after *mān*); `tar-ši-kán-zi` – tar- "say", iter. pres. 3pl ("אומרים").
-- **הערות:** *nanniya-* `הוביל` – מלה אחרת מן *unna-* `נָהַג` ומן *penna-* `הִסִּיעַ` של הטקסים (R1a). תַּמַרְמַרָה – עיר בדרך מזַלְפָּה אל נֵשָׁה, מקומה אינו ידוע. השם אינו בטבלת H2: הסוגר חוצה אותו (בעיה ידועה של בדיקת הניקוד).
+- **הערות:** *nanniya-* `הוביל` – מלה אחרת מן *unna-* ומן *penna-* `נהג` של הטקסים (R1a). תַּמַרְמַרָה – עיר בדרך מזַלְפָּה אל נֵשָׁה, מקומה אינו ידוע. השם אינו בטבלת H2: הסוגר חוצה אותו (בעיה ידועה של בדיקת הניקוד).
 
 ### 2.4
 `ka-a-ni-wa tu-un-na-⸢ak⸣-ki-iš i-nu-ut-te-en nu-w[a ANŠ]E -iš ⸢ar-kat⸣-ta`

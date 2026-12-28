@@ -25,7 +25,7 @@ Licence: CC BY-SA 4.0.
 **11** – sie sind [mit einer Bogensehne besp]annt –
 **12** [6? Pfeil]e, [davor aber K]uge[ln aus Teig, ein Querbalkenriegel und ein Sicherungsriegel];
 **13** ein šāla-Lederriemen [aber ist dav]or [festgebunden.]
-**14** [Und] dies alles [l]egt sie1[in einen] Ko[rb].
+**14** [Und] dies alles [l]egt sie[in einen] Ko[rb].
 
 ## § 4
 
@@ -64,7 +64,7 @@ Licence: CC BY-SA 4.0.
 ## § 9
 
 **34** [Und] sie wickelt in eine Bogensehne ein wenig Zinn ein
-**35** [u]nd windet es den Herren rechts um ihre Hände und ihre [Fü]ße.2
+**35** [u]nd windet es den Herren rechts um ihre Hände und ihre [Fü]ße.
 
 ## § 10
 
@@ -109,7 +109,7 @@ Licence: CC BY-SA 4.0.
 ## § 15'
 
 **61** Und sie nimmt sich weiße Wolle
-**62** und sie [z]ieht sie den Herren von ihren Füßen zu ihren Köpfen3 von dieser Seite und jener Seite hinauf,
+**62** und sie [z]ieht sie den Herren von ihren Füßen zu ihren Köpfen von dieser Seite und jener Seite hinauf,
 **63** Und hinten [z]ieht sie sie ihnen vom Rücken her hinab.
 **64** Und sie/er nimmt si[e] von ihnen weg
 **65** und legt sie in den Korb.
@@ -244,7 +244,7 @@ Licence: CC BY-SA 4.0.
 ## § 34'
 
 **139** Und sie nimmt sich weiße Wolle
-**140** und zieht sie den Herren von ihren Füßen von dieser Seite und jener Seite zu ihren! Köpfen!4 hinauf
+**140** und zieht sie den Herren von ihren Füßen von dieser Seite und jener Seite zu ihren! Köpfen! hinauf
 **141** und hinten zi[e]ht sie sie ihnen vom Rücken her hinab.
 **142** Dann nimmt sie sie von ihnen weg
 **143** und legt sie in den Korb
@@ -272,7 +272,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 38'
 
-**156** „Tarpatassa, der du dich vorn befindest,5
+**156** „Tarpatassa, der du dich vorn befindest,
 **157** bekämpfe sie nicht länger damit!
 **158** [Ge]h, bekä[mpfe] fortan d[ies]en Sicherungsriegel.
 **159** [Und] treibe [von ihnen] das Böse mit ihm fort!“

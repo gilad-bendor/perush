@@ -46,7 +46,7 @@
 [
 "A",
 "2'",
-"[ ... ]x-x-⸢an⸣1 da-x[ ... ]"
+"[ ... ]x-x-⸢an⸣ da-x[ ... ]"
 ]
 ],
 "tr": "[ ... ]",
@@ -62,7 +62,7 @@
 [
 "A",
 "3'",
-"[ _ _ ]NÍ.TE-aš-ša-an m[u?-2 ... ]"
+"[ _ _ ]NÍ.TE-aš-ša-an m[u?- ... ]"
 ]
 ],
 "tr": "[ ... ] an den Gliedern [ ... ]",
@@ -110,7 +110,7 @@
 [
 "A",
 "5'",
-"[ _ (_) ]x-za-an UD{KAM.ḪI.A}-uš kap-[pu-u-wa-3 ... ]"
+"[ _ (_) ]x-za-an UD{KAM.ḪI.A}-uš kap-[pu-u-wa- ... ]"
 ]
 ],
 "tr": "[ ... ] zä[hl- ... ] die Tage [ ... ]",
@@ -158,7 +158,7 @@
 [
 "A",
 "7'",
-"[ ... ] [ (_) ]x-et4"
+"[ ... ] [ (_) ]x-et"
 ]
 ],
 "tr": "[ ... -]te.",
@@ -174,7 +174,7 @@
 [
 "A",
 "8'",
-"nu-uš-ša-an ⸢UD{KAM⸣}.ḪI.A-uš[ ...5 ]"
+"nu-uš-ša-an ⸢UD{KAM⸣}.ḪI.A-uš[ ... ]"
 ]
 ],
 "tr": "[ ... ] die Tage [ ... ]",
@@ -222,7 +222,7 @@
 [
 "A",
 "9'",
-"[ ...6 ]"
+"[ ... ]"
 ]
 ],
 "tr": "[ ... ]",
@@ -254,10 +254,10 @@
 [
 "A",
 "10'",
-"[ ... ] [tú]ḫ-ḫe-eš-ki-u-⸢wa⸣-an7 ti-y[a-a]t ¬¬¬"
+"[ ... ] [tú]ḫ-ḫe-eš-ki-u-⸢wa⸣-an ti-y[a-a]t ¬¬¬"
 ]
 ],
-"tr": "[ ... ] be[g]ann zu [k]reißen.1",
+"tr": "[ ... ] be[g]ann zu [k]reißen.",
 "trlang": "DE"
 },
 {
@@ -273,7 +273,7 @@
 "[{ḪUR.S]}AGwaa-a-ši-it-ta-aš túḫ-ḫa-a-et"
 ]
 ],
-"tr": "Der [Ber]g Wašitta kreißte.2",
+"tr": "Der [Ber]g Wašitta kreißte.",
 "trlang": "DE"
 },
 {
@@ -289,7 +289,7 @@
 "[ (_) t]úḫ-ḫi-ma-an x x x x[ ... ]"
 ]
 ],
-"tr": "[ ... ] das [K]reißen3 [ ... ]",
+"tr": "[ ... ] das [K]reißen [ ... ]",
 "trlang": "DE"
 },
 {
@@ -302,7 +302,7 @@
 [
 "A",
 "13'",
-"[ _ (_) -a]r8 {d}ku-mar-bi-iš iš-ta-ma-[aš-t]a"
+"[ _ (_) -a]r {d}ku-mar-bi-iš iš-ta-ma-[aš-t]a"
 ]
 ],
 "tr": "Kumarbi hö[rt]e [ ... ]",
@@ -318,7 +318,7 @@
 [
 "A",
 "13'",
-"{ḪUR.SAG}⸢waa-a-ši-it⸣-[ta9] [tú]ḫ-ḫa-a-et"
+"{ḪUR.SAG}⸢waa-a-ši-it⸣-[ta] [tú]ḫ-ḫa-a-et"
 ]
 ],
 "tr": "Der Berg Wašit[ta kr]eißte,",
@@ -337,7 +337,7 @@
 "nu-uš-ši ḪUR.SAG{MEŠ} ḫu-⸢u⸣-ma-an-te-eš ú-w[a]-⸢an?⸣-n[a] [pa]-a-er"
 ]
 ],
-"tr": "und alle Berge [g]ingen zu ihm, um nachzuseh[en].4",
+"tr": "und alle Berge [g]ingen zu ihm, um nachzuseh[en].",
 "trlang": "DE"
 },
 {
@@ -350,7 +350,7 @@
 [
 "A",
 "15'",
-"{ḪUR.SAG}wa!10-a-a-ši-it-ta ⸢ḪUR⸣.SAG{MEŠ} ḫu-u-ma-an-te-eš [me]-mi-iš-ki-u-wa-an da-a-er"
+"{ḪUR.SAG}wa!-a-a-ši-it-ta ⸢ḪUR⸣.SAG{MEŠ} ḫu-u-ma-an-te-eš [me]-mi-iš-ki-u-wa-an da-a-er"
 ]
 ],
 "tr": "Alle Berge begannen, zum Berg Wašitta zu [sp]rechen:",
@@ -398,7 +398,7 @@
 [
 "A",
 "18'",
-"⸢Ú⸣-UL-an11-ták-kán {d}gul-aš-še12-eš gul-aš-še-er"
+"⸢Ú⸣-UL-an-ták-kán {d}gul-aš-še-eš gul-aš-še-er"
 ]
 ],
 "tr": "Die Schicksalsgöttinnen schrieben es dir nicht zu.",
@@ -417,7 +417,7 @@
 "⸢Ú-UL⸣-ma-an-[tá]k-⸢kán⸣ [AM]A-aš še-er ḫa-aš-ta"
 ]
 ],
-"tr": "Die [Mut]ter aber schuf es [dir] nicht.“5",
+"tr": "Die [Mut]ter aber schuf es [dir] nicht.“",
 "trlang": "DE"
 },
 {
@@ -481,14 +481,14 @@
 "Ú-UL-ma-an-mu-uš-ša-an AMA-YA še-er ḫa-a-aš-ta ¬¬¬"
 ]
 ],
-"tr": "Meine Mutter aber schuf es mir nicht.“6",
+"tr": "Meine Mutter aber schuf es mir nicht.“",
 "trlang": "DE"
 },
 {
 "n": "30",
 "sec": "§ 3'",
 "hl": "",
-"master": "[ ... ] ḪUR.SAG{MEŠ}-aš ištarn[a] {LÚ}UBĀRUM mān [ ... wet13]",
+"master": "[ ... ] ḪUR.SAG{MEŠ}-aš ištarn[a] {LÚ}UBĀRUM mān [ ... wet]",
 "words": [],
 "mss": [
 [
@@ -497,7 +497,7 @@
 "[ ... ]x-x ḪUR.SAG{MEŠ}-aš iš-tar-n[a] {LÚ}Ú-BA-RUM ma-a-an [ ... ]"
 ]
 ],
-"tr": "Das Kreiß[en ... ]",
+"tr": "[ ... kam?] i[n] die Berge wie ein Fremder",
 "trlang": "DE"
 },
 {
@@ -529,7 +529,7 @@
 "nu a-pí-it pa-an-ta-la-az-pát [ ... ]x túḫ-ḫe-eš-ki-u-wa-an te-eḫ-ḫu-un"
 ]
 ],
-"tr": "Von dem Zeitpunkt an [ ... ] begann ich zu kreißen.7",
+"tr": "Von dem Zeitpunkt an [ ... ] begann ich zu kreißen.",
 "trlang": "DE"
 },
 {
@@ -646,7 +646,7 @@
 "Text bricht ab."
 ]
 ],
-"tr": "",
+"tr": "Das Kreiß[en ... ]",
 "trlang": "DE"
 }
 ],
@@ -658,12 +658,19 @@
 "§ 1':5": "Friedrich, JKF 2, 1952, 150: pa-a-ir ...",
 "§ 1':6": "ITU 3{KAM} ITU 4{KAM} ti-ya-at.",
 "§ 1':7": "Friedrich, JKF 2, 1952, 150: [nu t]uḫ-°.",
+"§ 1':T1": "Vgl. zu den folgenden Zeilen auch HEG III 406 mit einer Übersetzung „keuchen“ und Hinweisen auf weitere Literatur zur Bedeutung des Verbs.",
 "§ 2':8": "Friedrich, JKF 2, 1952, 151: [ki?-ša?]-ri. HEG III 406: [URU?-]ri.",
 "§ 2':9": "Friedrich, JKF 2, 1952, 151: °-aš ku-it], HEG III 406: {ḪUR.SAG}waa-⸢a-ši-it-ta⸣[-aš (...)].",
 "§ 2':10": "Text: ši-.",
 "§ 2':11": "Zeichen -an- über Rasur.",
 "§ 2':12": "Zeichen -še- über Rasur.",
+"§ 2':T2": "Vgl. Anmerkung zum vorangehenden Kolon.",
+"§ 2':T3": "Friedrich, JKF 1952/53, 151f., übersetzt „Schwangerschaft“.",
+"§ 2':T4": "Vgl. HEG III 406: „und alle Berge gingen, um ihn zu sehen.“",
+"§ 2':T5": "Vgl. HEG III 406: „Weder haben die Schicksalsgöttinnen dir das vorherbestimmt, noch hat (deine) Mutter dir das geboren.“ Vgl. auch Anm. zu Kolon 29.",
+"§ 2':T6": "Vgl. dazu auch HED 3, 213: „nor has my mother borne it on my behalf.“ Vgl. zur Interpretation HEG III 406 mit weiteren Literaturhinweisen.",
 "§ 3':13": "Friedrich, JKF 2, 1952, 151: [ú-iš-ki-it?.",
+"§ 3':T7": "Vgl. CHD P 94 mit einem anderen Ergänzungsvorschlag.",
 "T1": "Vgl. zu den folgenden Zeilen auch HEG III 406 mit einer Übersetzung „keuchen“ und Hinweisen auf weitere Literatur zur Bedeutung des Verbs.",
 "T2": "Vgl. Anmerkung zum vorangehenden Kolon.",
 "T3": "Friedrich, JKF 1952/53, 151f., übersetzt „Schwangerschaft“.",

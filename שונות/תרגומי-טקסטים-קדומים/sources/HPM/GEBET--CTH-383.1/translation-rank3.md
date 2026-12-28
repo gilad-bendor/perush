@@ -6,51 +6,51 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** An1 die Sonnengöttin von Arinna, meine Herrin, Herrin der Länder von Ḫatti, Königin über Himmel und Erde, Herrin der Könige (und) Königinnen des Landes Ḫatti, Fackel des Landes Ḫatti.2
-**2** Wer als König (und) Königin des Landes Ḫatti herrscht,3
+**1** An die Sonnengöttin von Arinna, meine Herrin, Herrin der Länder von Ḫatti, Königin über Himmel und Erde, Herrin der Könige (und) Königinnen des Landes Ḫatti, Fackel des Landes Ḫatti.
+**2** Wer als König (und) Königin des Landes Ḫatti herrscht,
 **3** wen du, Sonnengöttin von Arinna, meine Herrin, als König (und) Königin von Ḫatti ansiehst,
-**4** der wird durch DICH4, Sonnengöttin von Arinna, erfolgreich.5
+**4** der wird durch DICH, Sonnengöttin von Arinna, erfolgreich.
 **5** (Du), die du aufnimmst,
-**6** (du), die du verstößt,6
-**7** du nahmst dir in Gegenwart der (anderen) Götter die Länder von Ḫatti vom Anteil gemäß der Würde des Wettergottes von Nerik (und) des Wettergottes von Zippalanda, deines Sohnes.7
+**6** (du), die du verstößt,
+**7** du nahmst dir in Gegenwart der (anderen) Götter die Länder von Ḫatti vom Anteil gemäß der Würde des Wettergottes von Nerik (und) des Wettergottes von Zippalanda, deines Sohnes.
 
 ## § 2
 
-**8** Ḫattušili, dein Diener, (und) Pud[uḫ]epa, deine Dienerin, haben8 folgendermaßen (ihre) Falldarlegung gemacht:9
+**8** Ḫattušili, dein Diener, (und) Pud[uḫ]epa, deine Dienerin, haben folgendermaßen (ihre) Falldarlegung gemacht:
 **9** Solange mein Vater Muršili am Leben war,
 **10** falls (da) mein Vater die Götter, meine Herren, durch irgendeine Angelegenheit, durch Hochmut gere[iz]t hat,
 **11** war ICH aber in jene Angelegenheit meines Vaters nicht involviert,
 **12** ich war (ja) noch ein Kind.
 **13** Als aber im [I]nneren des Palastes der Prozess der Tawannanna, eurer Dienerin, stattfan[d],
 **14** wie mein Vater die Tawannan[n]a, die Königin, demütigte,
-**15** was das betrifft, dass jene aber eine Dienerin der Gottheit w[a]r:10
+**15** was das betrifft, dass jene aber eine Dienerin der Gottheit w[a]r:
 **16** [(Du bist es), d]ie du [in deinem,] der Gottheit, meiner Herrin, [Si]nn wusstest,
 **17** [ob die Dem]üt[igung der Königin dein Wu]nsch war
 **18** [(oder) ob es nicht dein Wu]nsch war.
-**19** [Jener aber beging] die Demütigung [der Tawannann]a.11
-**20** [ ... ] keineswegs.12
-**21** [ ... ] war [ ... ].13
-**22** [ ... ke]ineswegs.14
-**23** Und [auch] wer [jene Angelegenheit der Tawannann]a begangen hat,15
-**24** [auch jener i]st [schon Gott geworden16 ... ]
-**25** [und hat da]für mit seinem (eigenen) Kopf [Entschädigung geleistet. ... ].17
+**19** [Jener aber beging] die Demütigung [der Tawannann]a.
+**20** [ ... ] keineswegs.
+**21** [ ... ] war [ ... ].
+**22** [ ... ke]ineswegs.
+**23** Und [auch] wer [jene Angelegenheit der Tawannann]a begangen hat,
+**24** [auch jener i]st [schon Gott geworden ... ]
+**25** [und hat da]für mit seinem (eigenen) Kopf [Entschädigung geleistet. ... ].
 **26** [ … in den Befeh]l war ich nicht involviert.
-**27** [ ... Sonnengöttin von Ar]inna, meine Herrin, [ ... n]icht w[ieder ... ]!18
+**27** [ ... Sonnengöttin von Ar]inna, meine Herrin, [ ... n]icht w[ieder ... ]!
 **28** [ ... hervorzuho]len [ ... ]
 
 ## § 3'
 
 **29** [ ... ]
-**30** [ ... ] ho[b ... ]19
-**31** [ ... um an einen (anderen) Or]t zu br[ingen ... ]20
-**32** [O]b es (dein) Wunsch [war],21
+**30** [ ... ] ho[b ... ]
+**31** [ ... um an einen (anderen) Or]t zu br[ingen ... ]
+**32** [O]b es (dein) Wunsch [war],
 **33** [(oder) ob es aber nicht dein Wu]nsch wa[r],
-**34** [Sonnengöttin von Arinna], (du bist es), die du [es in deinem Sinn] wusstest.22
-**35** [ ... ] in den Befehl des Über[führens] der Götter war ich [in keiner Weise involviert].23
-**36** Ich w[urde] gezwungen24,
-**37** (denn) er war mein25 Herr.
-**38** Es war das Üb[erführen] der Götter aber nicht [m]ein26 Wunsch:
-**39** Gegenüber jenem [Befehl]27 wa[r] ich ängstlich.
+**34** [Sonnengöttin von Arinna], (du bist es), die du [es in deinem Sinn] wusstest.
+**35** [ ... ] in den Befehl des Über[führens] der Götter war ich [in keiner Weise involviert].
+**36** Ich w[urde] gezwungen,
+**37** (denn) er war mein Herr.
+**38** Es war das Üb[erführen] der Götter aber nicht [m]ein Wunsch:
+**39** Gegenüber jenem [Befehl] wa[r] ich ängstlich.
 **40** Auch Silber (und) Gold aller Götter n[ahm er].
 **41** Und welcher Gottheit er Silber (und) Gold eines jeden gab,
 **42** [auch] in jen[en] Befehl [war ich] in keiner Weise involviert.
@@ -58,42 +58,42 @@ Licence: CC BY-SA 4.0.
 ## § 4'
 
 **43** Als später aber im Inneren des Palastes der Prozess der Danuḫepa, deiner Gottesmutter, stattfand,
-**44** w[ie] er28 Danuḫepa [demütigte],
-**45** damals29 zusammen mit ihren Söhnen auch (ihr) ganzes Gefolge, [sowohl] die Herren als auch die Letzten, (eben ihr) Gefolge zugrun[de ging]:30
+**44** w[ie] er Danuḫepa [demütigte],
+**45** damals zusammen mit ihren Söhnen auch (ihr) ganzes Gefolge, [sowohl] die Herren als auch die Letzten, (eben ihr) Gefolge zugrun[de ging]:
 **46** Ob der Untergang der Danuḫepa aber für die Sonnengöttin von Arinn[a, meiner Herrin,] ein Wunsch war
 
 ## § 5'
 
-**47** (oder) ob er nicht ihr31 Wunsch war,
-**48** auch das wusste niemand über die Seele der Gottheit, meiner Herrin.32
+**47** (oder) ob er nicht ihr Wunsch war,
+**48** auch das wusste niemand über die Seele der Gottheit, meiner Herrin.
 **49** ICH aber war in jene Angelegenheit des Untergangs des Sohnes der Danuḫepa nicht involviert.
-**50** Über ihn33 urteilte ich tatsächlich34
-**51** und hatte eine gütige Gesinnung (dabei).35
+**50** Über ihn urteilte ich tatsächlich
+**51** und hatte eine gütige Gesinnung (dabei).
 **52** Durch das Wort aus meinem Munde aber (und) auf (meinen) Befehl hin ging keiner zugrunde.
 **53** Wer jene böse Angelegenheit aber beging,
 **54** wenn die Sonnengöttin von Arinna, meine Herrin, wegen der Angelegenheit der Danuḫepa irgendwie zornig wurde,
 **55** wer (also) auch jene Angelegenheit der Danuḫepa beging,
-**56** auch jener ist schon Gott geworden36,
+**56** auch jener ist schon Gott geworden,
 **57** er trat ab vom Weg
 **58** und er hat dafür bereits mit seine[m K]opf Entschädigung geleistet.
-**59** Sonnengöttin von Arin[n]a, meine Herrin, hol[e] die Angelegenheit der Danuḫepa in meinen Tagen mir und dem Lande Ḫatti gegenüber nicht wieder (hervor)37!
+**59** Sonnengöttin von Arin[n]a, meine Herrin, hol[e] die Angelegenheit der Danuḫepa in meinen Tagen mir und dem Lande Ḫatti gegenüber nicht wieder (hervor)!
 **60** Eine solche Angelegenheit MIR g[eg]en[über] in meinen Tagen wieder (hervor) zu hol[en], ist nicht recht.
 **61** [Wer] die Angelegenheit der Danuḫepa aber begangen hat,
 **62** eben jener hat (dafür) schon Entschädigung geleist[et].
 
 ## § 6'
 
-**63** Als Muwatalli aber38, mein Bruder, Got[t wurde]39,
+**63** Als Muwatalli aber, mein Bruder, Got[t wurde],
 **64** tat ICH [ab]er der Würde meines Bruders ent[sprechend] nicht irgendwie (scil. etwas Schlechtes):
 **65** Ich nahm Urḫi-Teššo[b], den Sohn meines Bruders,
 **66** und setzte ihn in die Königsherr[schaft] ein.
-**67** O[b] (es) euch40, den Göttern, ein Wunsch war
+**67** O[b] (es) euch, den Göttern, ein Wunsch war
 **68** (oder) ob (es) euch k[ein Wunsch war, ... ].
 **69** ICH aber behandelte jene Angelegenheit [entsprechend] der Großzügigke[it] gegenüber meinem Bruder.
 **70** Und [ich nahm] den Sohn [me]ines Bruders
 **71** und set[zte] ihn in die Königsherrschaft ein.
 **72** Der aber [ ... ] der Sonnengöttin von Arinn[a (Gen.) ... ].
-**73** Er ri[eb] es euch auf die Brust.41
+**73** Er ri[eb] es euch auf die Brust.
 **74** Vater (und) Großvater [ ... ]
 **75** Er tat jenes.
 **76** U[nd ... ]
@@ -116,66 +116,66 @@ Licence: CC BY-SA 4.0.
 **87** Wi[e] sich dabei [ ... ]
 **88** (und) wie mich vollständ[ig ... ] erreichte,
 **89** w[eißt du], Sonnengöttin von Ari[n]na, meine Herrin, (es) [ni]cht?
-**90** Was aber [ ... ],42
+**90** Was aber [ ... ],
 
 ## § 9''
 
-**91** als mei[n Br]uder, Muwatalli, mir Ḫatt[uša,] die Stadt Katapa und ferner ander[e Städte gab],43
-**92** sagte ich nein dazu.44
-**93** Das Land Ner[ik] war plö[tz]lich45 [unter] den früheren Königen zugrunde gegangen.
+**91** als mei[n Br]uder, Muwatalli, mir Ḫatt[uša,] die Stadt Katapa und ferner ander[e Städte gab],
+**92** sagte ich nein dazu.
+**93** Das Land Ner[ik] war plö[tz]lich [unter] den früheren Königen zugrunde gegangen.
 **94** Auf den Wegen [gab es] Ges[trüpp].
-**95** Wie ein Stein46 [im Wasser] drinnen war die Stadt Nerik.
+**95** Wie ein Stein [im Wasser] drinnen war die Stadt Nerik.
 **96** Unt[en] in tiefen Wassern [war sie].
 **97** Die Stadt Nerik bracht[e ich] herauf wi[e] einen Stein aus den tiefen Wassern:
-**98** Um des Wettergottes von Nerik, deines Sohnes, willen n[ahm ich die Stadt Nerik].47
+**98** Um des Wettergottes von Nerik, deines Sohnes, willen n[ahm ich die Stadt Nerik].
 **99** Das Land von Nerik besiedelte ich wied[e]r.
 **100** D[ie Stadt Nerik] baute ich wieder auf.
-**101** Für das Land von Ner[ik] setzte ich meinen Leib (und) mein Leben ein.48
+**101** Für das Land von Ner[ik] setzte ich meinen Leib (und) mein Leben ein.
 **102** Welche früher aber [Kö]nige waren
 **103** [und] welc[hen] der Wettergott die Waffe gegeben ha[tte],
 **104** die besiegten (zwar) stets die Feinde,
 **105** das Land von Nerik [aber nahm] keiner (von ihnen) [wie]der [ein],
-**106** keiner (von ihnen) baute es wieder (auf).49
+**106** keiner (von ihnen) baute es wieder (auf).
 
 ## § 10''
 
 **107** Auch als Urḫi-Teššob mir/mich wegen der Herrschaf[t ... ]
-**108** [und er] mir wegen des Landes von Nerik böse wurd[e],50
-**109** (da) trennten sich selbst meine Freunde [und] meine Gefährten von mir (und sagten):51
+**108** [und er] mir wegen des Landes von Nerik böse wurd[e],
+**109** (da) trennten sich selbst meine Freunde [und] meine Gefährten von mir (und sagten):
 **110** „[Wegen] Nerik wirst du dabei umkommen.“
 **111** ICH aber hörte nicht auf den Groll meines Herrn und nicht auf die A[ngs]t meiner Gefährten.
 **112** Diese Wor[t]e (unter)drückte ich,
-**113** jene Recht[sangelegenheit] aber (unter)drückte ich.52
+**113** jene Recht[sangelegenheit] aber (unter)drückte ich.
 **114** Folgendermaßen sprach ich:
-**115** „Warum soll ich Nerik einem anderen geben?53
-**116** (Eher) will ich wegen Nerik sterben54!“55
+**115** „Warum soll ich Nerik einem anderen geben?
+**116** (Eher) will ich wegen Nerik sterben!“
 **117** ICH war (bloß) ein Menschenkind.
 **118** Ich mühte mich (aber) nicht um den Wohlstand eines Menschenkindes.
 **119** Ich such[t]e nicht Wohlstand.
-**120** Wegen des Landes deines, der Gottheit, Sohnes56 [ ... -t]e ich.
-**121** Als ICH, das Menschenkind, jenes durchführ[te]57
+**120** Wegen des Landes deines, der Gottheit, Sohnes [ ... -t]e ich.
+**121** Als ICH, das Menschenkind, jenes durchführ[te]
 **122** und ich des Wettergottes von Nerik, deines Sohnes, geliebten Or[t, die St]adt Nerik einnahm,
-**123** (da) bewirktet ihr aber, Sonnengöttin von Arinna, meine Herrin, (Herrin) der Länder von Ḫatti, (und) Wettergott von Ḫatti, mein Herr, diese Sache zugunsten des Wettergottes von Nerik, deines geliebten Sohnes.58
+**123** (da) bewirktet ihr aber, Sonnengöttin von Arinna, meine Herrin, (Herrin) der Länder von Ḫatti, (und) Wettergott von Ḫatti, mein Herr, diese Sache zugunsten des Wettergottes von Nerik, deines geliebten Sohnes.
 **124** Falls (also) vor den Göttern irgendein Vergehen meines Vaters (oder) meiner Mutter besteht
 
 ## § 11''
 
 **125** oder falls es ein Vergehen eines der frühe[ren Könige] (ist),
-**126** sollst (du,) Gottheit, meine Herrin, es [nicht] rä[chen]!59
+**126** sollst (du,) Gottheit, meine Herrin, es [nicht] rä[chen]!
 **127** Gottheit, meine Herrin, verwirf jenes Vergehen im Interesse des Wettergottes von Ner[ik, deines] geliebten [Sohnes]!
-**128** La[ss] es nicht [bestehen]!60
-**129** Den Göttern (ist) das daḫanga61 ein Ort des Willfahrens.
-**130** Sonnengöttin von Arinna, meine Herrin, schließe die Länder von Ḫatti in das daḫanga, in den vertrauenswürdigen Ort des Willfahrens, ins Innere ein!62
+**128** La[ss] es nicht [bestehen]!
+**129** Den Göttern (ist) das daḫanga ein Ort des Willfahrens.
+**130** Sonnengöttin von Arinna, meine Herrin, schließe die Länder von Ḫatti in das daḫanga, in den vertrauenswürdigen Ort des Willfahrens, ins Innere ein!
 **131** Falls für das Land Ḫatti Vergehen bestehen,
 **132** und (es) irgendwelche (sind),
-**133** sie aber, Sonnengöttin von Arinna, meine Herrin, verwirf63 wegen der Angelegenheit des daḫanga!
-**134** Wenn ein Mensch64 ein Kind für Vater (und) Mutter großzieht,
-**135** geben65 ihm Vater (und) Mutter nicht (den Lohn) einer Amme?
-**136** Und erfreuen66 sie ihn (scil. den Menschen) nicht?67
-**137** (So) bemühte auch ICH mich um die Stadt des Wettergottes von N[erik], deines geliebten Sohnes.68
-**138** Sonnengöttin von Arinna, [meine Herrin, im Interesse der Stadt] des Wettergottes von Nerik, deines gel[iebten] Sohnes, behandle meine Person69 (und) die Personen meiner Gemahlin [und me]iner Kinder [g]nädig!
+**133** sie aber, Sonnengöttin von Arinna, meine Herrin, verwirf wegen der Angelegenheit des daḫanga!
+**134** Wenn ein Mensch ein Kind für Vater (und) Mutter großzieht,
+**135** geben ihm Vater (und) Mutter nicht (den Lohn) einer Amme?
+**136** Und erfreuen sie ihn (scil. den Menschen) nicht?
+**137** (So) bemühte auch ICH mich um die Stadt des Wettergottes von N[erik], deines geliebten Sohnes.
+**138** Sonnengöttin von Arinna, [meine Herrin, im Interesse der Stadt] des Wettergottes von Nerik, deines gel[iebten] Sohnes, behandle meine Person (und) die Personen meiner Gemahlin [und me]iner Kinder [g]nädig!
 **139** Und dem [ ... ]
-**140** [Je]nes Böse v[erwirf]!70
+**140** [Je]nes Böse v[erwirf]!
 **141** [Fü]r meine Person, meine Gemahlin [ ... ]
 **142** [ ... ] wird bös[e].
 **143** [ ... ] der Sonnengöttin [ ... ]
@@ -187,22 +187,22 @@ Licence: CC BY-SA 4.0.
 **149** [ ... ] dem Lande Ḫatti [ ... ]
 **150** [ ... ] Ḫattušili, dein Diener [ ... ]
 **151** [ ... ] wende nicht!
-**152** [ ... ] nicht fort!71
+**152** [ ... ] nicht fort!
 **153** [ ... ] nicht [ ... ]!
-**154** [Dir / dich ... ] Arinna, [... (und) Ḫattu]ša, Ort der Versammlung der Götter [ ... ]72
+**154** [Dir / dich ... ] Arinna, [... (und) Ḫattu]ša, Ort der Versammlung der Götter [ ... ]
 
 ## § 12'''
 
 **155** [ ... Ang]elegenheit [ ... ]
 **156** [ ... ] welches [G]ewichtige [ ... ]
-**157** [Und falls?73] vor den Göttern jene Vergehen irgendwie noch bestehen,74
+**157** [Und falls?] vor den Göttern jene Vergehen irgendwie noch bestehen,
 **158** und [ir]gendeine Gottheit in jener bösen Angelegenheit gerufen worden (ist)
-**159** und sie sich darum kümmert,75
+**159** und sie sich darum kümmert,
 **160** sobald der Wettergott und die (anderen) Götter zur Versammlung (zusammen)treten,
-**161** falls (da) irgendjemand über jene böse Angelegenheit in der Versammlung spricht,76
-**162** (so) sollen die Sonnengöttin von Arinna aber, der Wettergott von Ḫatti und (die anderen) Götter, die Sache des daḫanga des Wettergottes von Neri[k] ins Herz lassen!77
+**161** falls (da) irgendjemand über jene böse Angelegenheit in der Versammlung spricht,
+**162** (so) sollen die Sonnengöttin von Arinna aber, der Wettergott von Ḫatti und (die anderen) Götter, die Sache des daḫanga des Wettergottes von Neri[k] ins Herz lassen!
 **163** Jene böse Angelegenheit, Sonnengöttin von Arinna, meine Herrin, un[d] ihr (anderen) Götter, we[rf]t für Ḫatti aus jenem hinaus!
-**164** (Von) dir sollen Ḫattuša, [O]rt der Versammlun[g] der Gött[er], Arinna, deine geliebte S[tadt] (sowie) Nerik (und) Zippaland[a], die Städte deines Sohnes,78 (an)gesehen werden!79
+**164** (Von) dir sollen Ḫattuša, [O]rt der Versammlun[g] der Gött[er], Arinna, deine geliebte S[tadt] (sowie) Nerik (und) Zippaland[a], die Städte deines Sohnes, (an)gesehen werden!
 
 ## Notes
 

@@ -32,12 +32,12 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **8** `nu apēdani UD-ti {d}[ ... ]`
   - A Rs. 5': `nu a-pé-e-da-ni UD-ti ⸢{d}⸣[ ... ]`
 **9** `1-edani=ma ḫāl[i- ... ]`
-  - A Rs. 6': `1-⸢e-da-ni-ma1⸣ ḫa-a-l[i- ... ] ¬¬¬`
+  - A Rs. 6': `1-⸢e-da-ni-ma⸣ ḫa-a-l[i- ... ] ¬¬¬`
 
 ## § 4''
 
 **10** `nu=za=kan DINGIR-LIM-YA {d}[ ... ] ⸢šāet⸣`
-  - A Rs. 7': `nu-za-kán DINGIR-LIM-YA ⸢{d}⸣2[ ... ] ⸢ša-a-et⸣`
+  - A Rs. 7': `nu-za-kán DINGIR-LIM-YA ⸢{d}⸣[ ... ] ⸢ša-a-et⸣`
 **11** `nu {d}[ ... ]`
   - A Rs. 8': `nu ⸢{d}⸣[ ... ]`
 **12** `[ ... ] karū za-[ ... ]`

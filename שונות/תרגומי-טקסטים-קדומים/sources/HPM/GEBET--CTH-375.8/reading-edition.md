@@ -18,3 +18,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A 4': `[ … QA-DU {LÚ.M]}EŠta-pa-ri-ya-li-[it]`
 **5** `[ … QADU {LÚ.M]}EŠtapariyal[it]`
   - A 5': `[ … QA-DU {LÚ.M]}EŠta-pa-ri-ya-l[i-it] ¬¬¬`
+  - ? : `Text bricht ab.`

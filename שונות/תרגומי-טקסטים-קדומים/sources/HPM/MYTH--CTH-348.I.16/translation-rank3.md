@@ -8,8 +8,8 @@ Licence: CC BY-SA 4.0.
 
 **1** [ ... ]
 **2** [ ... ] uns [ ... ] Kopf [ ... ]
-**3** [ ... ] in dem [ ... ] ḫašikka-Frucht1 [ ... ]
-**4** [ ... ] lässt [ ... ]-tausend2 [ ... ] nicht fort.
+**3** [ ... ] in dem [ ... ] ḫašikka-Frucht [ ... ]
+**4** [ ... ] lässt [ ... ]-tausend [ ... ] nicht fort.
 **5** [ ... ] spring[t (hervor) ... ]
 
 ## § 2'
@@ -23,5 +23,7 @@ Licence: CC BY-SA 4.0.
 
 ## Notes
 
+- § 1':T1: Vgl. dazu HED 3, 232, und Haas 2003, 272-275.
+- § 1':T2: SIG ist „10000“ - in der Lücke ist daher noch eine Zahl zu erwarten.
 - T1: Vgl. dazu HED 3, 232, und Haas 2003, 272-275.
 - T2: SIG ist „10000“ - in der Lücke ist daher noch eine Zahl zu erwarten.

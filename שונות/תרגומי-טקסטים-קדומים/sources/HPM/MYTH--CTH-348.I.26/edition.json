@@ -109,7 +109,7 @@
 [
 "A",
 "Vs. II 4'",
-"[ ... -š]a-at ⸢{MUŠ}!?⸣[1 ... ]"
+"[ ... -š]a-at ⸢{MUŠ}!?⸣[ ... ]"
 ]
 ],
 "tr": "[ ... ] Schlange? [ ... ]",
@@ -221,7 +221,7 @@
 [
 "A",
 "Vs. II 10'",
-"[ ... ]-ni-uš [ ... n]i-ni-ik-⸢ta⸣2"
+"[ ... ]-ni-uš [ ... n]i-ni-ik-⸢ta⸣"
 ]
 ],
 "tr": "[ ... be]wegte die [ ... ].",
@@ -364,7 +364,7 @@
 "n": "21",
 "sec": "§ 5''",
 "hl": "",
-"master": "[ ...3 {É}kar]imnaš anda īt",
+"master": "[ ... {É}kar]imnaš anda īt",
 "words": [],
 "mss": [
 [
@@ -386,10 +386,10 @@
 [
 "A",
 "Rs. III 5'",
-"[ ... -a]z-ma-kán4 ku-ut!-ta-az ar-ḫa u-i-ya"
+"[ ... -a]z-ma-kán ku-ut!-ta-az ar-ḫa u-i-ya"
 ]
 ],
-"tr": "Vertreibe aber [ ... ] von der Wand!1",
+"tr": "Vertreibe aber [ ... ] von der Wand!",
 "trlang": "DE"
 },
 {
@@ -402,10 +402,10 @@
 [
 "A",
 "Rs. III 6'",
-"[ ... ]x5 {GIŠ}tar-ma-za ku-ut-ta-za u-i-ya"
+"[ ... ]x {GIŠ}tar-ma-za ku-ut-ta-za u-i-ya"
 ]
 ],
-"tr": "Vertreibe [ ... ] vom Nagel (und) von der Wand!2",
+"tr": "Vertreibe [ ... ] vom Nagel (und) von der Wand!",
 "trlang": "DE"
 },
 {
@@ -418,17 +418,17 @@
 [
 "A",
 "Rs. III 7'",
-"[ ... ]x6 ar-ḫa u-i-ya"
+"[ ... ]x ar-ḫa u-i-ya"
 ]
 ],
-"tr": "Vertreibe [ ... ]!3",
+"tr": "Vertreibe [ ... ]!",
 "trlang": "DE"
 },
 {
 "n": "25",
 "sec": "§ 5''",
 "hl": "",
-"master": "{URU}kummiyaz=ma=wa=kan [kwiēš {GIŠ}AB{MEŠ}-uš aranteš]7",
+"master": "{URU}kummiyaz=ma=wa=kan [kwiēš {GIŠ}AB{MEŠ}-uš aranteš]",
 "words": [],
 "mss": [
 [
@@ -437,7 +437,7 @@
 "{URU}!kum-mi-ya-az-ma-wa-kán [ ... ]"
 ]
 ],
-"tr": "[Die Fenster, die] von Kumme aus aber [(offen?) stehen],4",
+"tr": "[Die Fenster, die] von Kumme aus aber [(offen?) stehen],",
 "trlang": "DE"
 },
 {
@@ -498,7 +498,7 @@
 [
 "A",
 "Rs. III 10'",
-"[ ... {d}I]ŠTAR-iš8 {URU}!ni-nu9-wa le-e iš-ta-ma-a[š-z]i"
+"[ ... {d}I]ŠTAR-iš {URU}!ni-nu-wa le-e iš-ta-ma-a[š-z]i"
 ]
 ],
 "tr": "[Dieses Wort] soll [I]štar von Ninive nicht hör[e]n!",
@@ -508,7 +508,7 @@
 "n": "30",
 "sec": "§ 5''",
 "hl": "",
-"master": "[ŠÀ É-TI=ma=kan adanna akuwanna me]kki ḫandāi10",
+"master": "[ŠÀ É-TI=ma=kan adanna akuwanna me]kki ḫandāi",
 "words": [],
 "mss": [
 [
@@ -546,7 +546,7 @@
 [
 "A",
 "Rs. III 12'",
-"[ ... ]-ni11 ŠA {MUNUS}ÙMMEDA-TI pé-eḫ-ḫi [] ¬¬¬"
+"[ ... ]-ni ŠA {MUNUS}ÙMMEDA-TI pé-eḫ-ḫi [] ¬¬¬"
 ]
 ],
 "tr": "Ich gebe dem [ ... ] der Wärterin [ ... ].“",
@@ -610,7 +610,7 @@
 [
 "A",
 "Rs. III 15'",
-"[ ... -i]p?-pí-lu-wa12 x13[ ... ]"
+"[ ... -i]p?-pí-lu-wa x[ ... ]"
 ]
 ],
 "tr": "[ ... ]",
@@ -620,13 +620,13 @@
 "n": "37",
 "sec": "§ 6''",
 "hl": "",
-"master": "[ ...14 ] GÍR UR[UDU? ... ]",
+"master": "[ ... ] GÍR UR[UDU? ... ]",
 "words": [],
 "mss": [
 [
 "A",
 "Rs. III 16'",
-"[ ... ]x GÍR15 UR[UDU? ... ]"
+"[ ... ]x GÍR UR[UDU? ... ]"
 ],
 [
 "A",
@@ -650,6 +650,10 @@
 "§ 5'':9": "-nu- über Rasur.",
 "§ 5'':10": "Vgl. zur Ergänzung CTH 348.27.",
 "§ 5'':11": "Groddek, WO 31, 2000/2001, 25: GÚ].ZAL?.",
+"§ 5'':T1": "Vgl. Dijkstra, UF 37, 2005, 325 für eine Ergänzung „... the snakes] from both the [foundations] and walls take away,“ und vgl. hier die Anmerkung zur Transliteration.",
+"§ 5'':T2": "Vgl. Dijkstra, UF 37, 2005, 325 für eine Ergänzung: „[in order to free(?) the walls]“ sowie die Anmerkung zur Transliteration.",
+"§ 5'':T3": "Vgl. Dijkstra, UF 37, 2005, 325 für eine Ergänzung: „[from beams and ceiling(?)]“.",
+"§ 5'':T4": "Die Übersetzung folgt Dijkstra, UF 37, 2005, 325. Siehe Groddek, WO 31, 2000/2001, 26 mit einer Übersetzung „(offen)stehen“. Der Ausdruck ist unklar. Ableitungen von ar- „stehen“, ar-/er- „ankommen, erreichen“ oder arai-, ariya- „(hoch)heben“ sind möglich.",
 "§ 6'':12": "Dijkstra, UF 37, 2005, 324 ergänzt: {URU}ni]-ip-pí-lu-wa.",
 "§ 6'':13": "Dijkstra, UF 37, 2005, 324 ergänzt: {É}[ka-ri-im-na-aš.",
 "§ 6'':14": "Dijkstra, UF 37, 2005, 324 ergänzt: an-da i-ya-at? (Zu vorherigem Kolon).",

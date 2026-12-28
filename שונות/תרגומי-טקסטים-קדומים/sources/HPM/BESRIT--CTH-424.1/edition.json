@@ -1,0 +1,1257 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 424.1",
+"citation": "F. Fuscagni (ed.), hethiter.net/: CTH 424.1 (TX 09.08.2016, TRde 02.08.2016)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2'",
+"title": "§ 2'",
+"hl": ""
+},
+{
+"id": "§ 3'",
+"title": "§ 3'",
+"hl": ""
+},
+{
+"id": "§ 4'",
+"title": "§ 4'",
+"hl": ""
+},
+{
+"id": "§ 5'",
+"title": "§ 5'",
+"hl": ""
+},
+{
+"id": "§ 6'",
+"title": "§ 6'",
+"hl": ""
+},
+{
+"id": "§ 7'",
+"title": "§ 7'",
+"hl": ""
+},
+{
+"id": "§ 8'",
+"title": "§ 8'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[UMMA {m}Tapalazu]nauli LÚ {URU}Arzaw[a … ]",
+"words": [],
+"mss": [
+[
+"B1",
+"Vs. I 1",
+"[ _ _ _ _ _ _ _ ]-na-ú-li LÚ {URU}Ar-za-w[a … ]"
+]
+],
+"tr": "[Folgendermaßen (spricht) Tapalazu]nauli, der Mann aus Arzaw[a (…)]:",
+"trlang": "DE"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "[ _ _ _ _ ÚŠ-a]n ŠÀ KUR-TI našma ŠÀ KA[RAŠ kišari]",
+"words": [],
+"mss": [
+[
+"B1",
+"Vs. I 2",
+"[ma-a-an-kán ÚŠ-a]n ŠÀ KUR-TI na-aš-ma ŠÀ KA[RAŠ ki-ša-ri]"
+]
+],
+"tr": "[Wenn eine Seu]che im Land oder im Heer[lage ausbricht,]",
+"trlang": "DE"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "[nu kī SISKUR iya]nzi",
+"words": [],
+"mss": [
+[
+"B1",
+"",
+"[ _ _ _ _ _ _ -a]n-zi"
+]
+],
+"tr": "[füh]rt man [dieses Ritual durch].",
+"trlang": "DE"
+},
+{
+"n": "4",
+"sec": "§ 1",
+"hl": "",
+"master": "1 GU4.MAḪ 1 UDU.ŠIR [MÁŠ.TAR-ŠU=ya ūnniyanzi]",
+"words": [],
+"mss": [
+[
+"B1",
+"Vs. I 3",
+"[1 GU4.MAḪ 1 UDU.ŠIR [ … ] [ … ]"
+]
+],
+"tr": "[man treibt] einen Stier, einen Schafbock [und sein Zicklein her;]",
+"trlang": "DE"
+},
+{
+"n": "5",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] ANA UDU.ŠIR Ù MÁŠ.TAR … [ … a]nda išḫiyanzi",
+"words": [],
+"mss": [
+[
+"B1",
+"Vs. I 4",
+"[ … ] ⸢A⸣-NA UDU.ŠIR Ù MÁŠ.TAR x[ … ] [ … a]n-da iš-ḫi-ya-an-zi"
+]
+],
+"tr": "[ … ] bindet man [ … ] an dem Schafbock und dem Zicklein […].",
+"trlang": "DE"
+},
+{
+"n": "6",
+"sec": "§ 1",
+"hl": "",
+"master": "SI[{ḪI.A}= … IŠTU SÍG SA5 SÍG BABB]AR SÍG GE6=ya tapan[anzi]",
+"words": [],
+"mss": [
+[
+"B1",
+"Vs. I 5",
+"SI[{ḪI.A}- … ] [ … SÍG BABB]AR? SÍG GE6-ia ta-pa-n[a-an-zi]"
+]
+],
+"tr": "[Man] schmück[t ihre] Hörn[er mit roter Wolle, wei]ßer [Wolle] und schwarzer Wolle",
+"trlang": "DE"
+},
+{
+"n": "7",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] … SÍG SA5 SÍG BABBAR SÍ[G GE6 … ]",
+"words": [],
+"mss": [
+[
+"B1",
+"Vs. I 7",
+"[ … ]x SÍG SA5 SÍG BABBAR SÍ[G GE6 … ]"
+]
+],
+"tr": "[ … ] rote [Wo]lle, weiße Wolle, [schwarze] Wol[le … ]",
+"trlang": "DE"
+},
+{
+"n": "8",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] … [ … ]",
+"words": [],
+"mss": [
+[
+"B1",
+"Vs. I 7",
+"[ … ]x x x x[ … ]"
+],
+[
+"?",
+"",
+"(Bruch)"
+],
+[
+"?",
+"",
+"(Lücke unbestimmbarer Größe)"
+]
+],
+"tr": "[ … ] … [ … ]",
+"trlang": "DE"
+},
+{
+"n": "9",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ] uttar(?)",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 1'",
+"[ … ] ⸢ut?-tar?⸣"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "10",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ] …",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 2'",
+"[ … ]x"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "11",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ] … -zi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 3'",
+"[ … ]x-⸢zi⸣"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "12",
+"sec": "§ 2'",
+"hl": "",
+"master": "… -ma … [ … ] …",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 4'",
+"x x - ma x[ … ]x x"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+},
+{
+"n": "13",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu EGIR-anda … -an PANI [ … ] …",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 5'",
+"nu EGIR-an-da x x -an PA-NI [ … ]x x"
+]
+],
+"tr": "Danach … vor dem/der [ … ]",
+"trlang": "DE"
+},
+{
+"n": "14",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=wa kūš GU4.MAḪ UDU.ŠIR MÁŠ.TA[R-ŠU=ya … ]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 6'",
+"nu-wa ku-u-uš GU4.MAḪ UDU.ŠIR MÁŠ.T[AR-ŠU-y]a? [ … ]"
+]
+],
+"tr": "„[ … ] diese (Tiere, Akk. Pl.), den Stier, den Schafbock und [sein] Zick[lein], [ … ];",
+"trlang": "DE"
+},
+{
+"n": "15",
+"sec": "§ 2'",
+"hl": "",
+"master": "[ … ī]t nu=za išpāi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 6'",
+"[ … i-i]t(?) nu-za iš-pa-a-i"
+]
+],
+"tr": "iss (und) stille deinen Hunger!",
+"trlang": "DE"
+},
+{
+"n": "16",
+"sec": "§ 2'",
+"hl": "",
+"master": "n=aš=kan eku nu=za nini[k]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 7'",
+"⸢na-aš-kán⸣-wa e-ku nu-za ni-⸢in⸣-i[k]"
+]
+],
+"tr": "Trink sie? (und) stille deinen Durst!",
+"trlang": "DE"
+},
+{
+"n": "17",
+"sec": "§ 2'",
+"hl": "",
+"master": "[nu=za=kan EGIR-pa n]ešḫut",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 7'",
+"[ _ _ _ _ _ _ n]e-⸢eš⸣-ḫu-ut"
+]
+],
+"tr": "(Dann) [w]ende [dich zurück],",
+"trlang": "DE"
+},
+{
+"n": "18",
+"sec": "§ 2'",
+"hl": "",
+"master": "nu=wa ANA KUR {LÚ}KÚR īt",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 8'",
+"nu-wa A-NA KUR {LÚ}KÚR ⸢i-it⸣"
+]
+],
+"tr": "geh in das Land des Feindes",
+"trlang": "DE"
+},
+{
+"n": "19",
+"sec": "§ 2'",
+"hl": "",
+"master": "ANA KUR {URU}Hatti=kan=w[a anda l]ē uwāši",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 8'",
+"A-NA KUR {URU}Ha-at-ti-kán-w[a _ _ _ -]⸢e ú-wa-a-ši⸣ ¬¬¬"
+]
+],
+"tr": "(und) komm [ni]cht in das Ḫatti-Land!“",
+"trlang": "DE"
+},
+{
+"n": "20",
+"sec": "§ 3'",
+"hl": "",
+"master": "EGIR-anda=ma ANŠE ūnniyanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 9'",
+"EGIR-an-da-ma ANŠE u-⸢un⸣-ni-ia-an-zi"
+]
+],
+"tr": "Danach treibt man aber einen Esel her.",
+"trlang": "DE"
+},
+{
+"n": "21",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu=ššan [ … šar]ā? dāi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 9'",
+"nu-uš-ša-an [ ca. 5-6 Zeichen ša-r]a-a da-a-i"
+]
+],
+"tr": "Er (d.h. der Ritualausführende) holt [ … her]auf",
+"trlang": "DE"
+},
+{
+"n": "22",
+"sec": "§ 3'",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 10'",
+"nu ⸢ki⸣-iš-ša-an me-ma-i!"
+]
+],
+"tr": "(und) spricht folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "23",
+"sec": "§ 3'",
+"hl": "",
+"master": "dāš=wa AN[ŠE … ] … -aš",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 10'",
+"da-a-aš-wa AN[ŠE ca. 5-6 Zeichen ]x-aš"
+]
+],
+"tr": "„Es nahm der Esel (Nom.) [ … ] … ;",
+"trlang": "DE"
+},
+{
+"n": "24",
+"sec": "§ 3'",
+"hl": "",
+"master": "[n]u=wa idālu kāš karapdu",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 11'",
+"[n]u-wa i-⸢da-a⸣-lu ka-a-aš kar-ap-du"
+]
+],
+"tr": "dieser (d.h. der Esel) soll das Böse (weg)tragen",
+"trlang": "DE"
+},
+{
+"n": "25",
+"sec": "§ 3'",
+"hl": "",
+"master": "[n]u=war=a[t INA KUR {LÚ}KÚR pē]dāu",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 11'",
+"[n]u-wa-ra-a[t _ _ _ _ _ _ ]-⸢e-da-a-ú⸣"
+]
+],
+"tr": "(und) e[s in das Land des Feindes hin]bringen.",
+"trlang": "DE"
+},
+{
+"n": "26",
+"sec": "§ 3'",
+"hl": "",
+"master": "[am]muk=ma=wa idalauwanza lē uizzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 12'",
+"[am]-mu-uk-ma-wa i-da-la-u-wa-an-za le-e ú-iz[-zi]"
+]
+],
+"tr": "Das Böse soll nicht zu [mi]r kommen“.",
+"trlang": "DE"
+},
+{
+"n": "27",
+"sec": "§ 3'",
+"hl": "",
+"master": "[ … ] ANŠE [unn]iyanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 12'",
+"[ ca. 5-6 Zeichen ] ANŠE [ _ _ -n]i-ia-an-zi"
+]
+],
+"tr": "[Danach brin]gt man den Esel [ … ] her",
+"trlang": "DE"
+},
+{
+"n": "28",
+"sec": "§ 3'",
+"hl": "",
+"master": "n=an=kan INA KUR.KUR {LÚ}K[ÚR anda pēda]nzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 13'",
+"na-an-kán I-NA KUR.KUR {LÚ}K[ÚR _ _ _ _ _ -a]n-zi ¬¬¬"
+]
+],
+"tr": "(und) treibt ihn in das Land des Feindes hinein.",
+"trlang": "DE"
+},
+{
+"n": "29",
+"sec": "§ 4'",
+"hl": "",
+"master": "[mā]n=ma=at gimraz EGIR-pa uw[a- … ]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 14'",
+"[ma-a-]an-ma-at gi-im-ra-az EGIR-pa u-w[a- … ]"
+]
+],
+"tr": "[Wen]n man aber aus der Steppe zurückko[mmt]",
+"trlang": "DE"
+},
+{
+"n": "30",
+"sec": "§ 4'",
+"hl": "",
+"master": "[ … ] ḫenkan EGIR-an kišan",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 14'",
+"[ … ] [ ca. 2-3 Zeichen ] ḫé-en-kán EGIR-an ki-ša-an"
+]
+],
+"tr": "[(und)] die Seuche [ … ] wieder ausgebrochen (ist),",
+"trlang": "DE"
+},
+{
+"n": "31",
+"sec": "§ 4'",
+"hl": "",
+"master": "nu … [ … ] É-TI [ … ]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 15'",
+"nu x[ ca. 6-7 Zeichen ] É-TI [ ca. 2-3 Zeichen ]"
+]
+],
+"tr": "[ … ] in das/dem Haus [ … ]",
+"trlang": "DE"
+},
+{
+"n": "32",
+"sec": "§ 4'",
+"hl": "",
+"master": "n=at=kan paḫḫuenaz [ … ] d[āi(?)]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 16'",
+"na-at-kán pa-aḫ-ḫu-⸢e-na-az⸣ [ o o ] ⸢da⸣?-[a?-i?]"
+]
+],
+"tr": "[ … nimm]t er es/sie aus dem Feuer.",
+"trlang": "DE"
+},
+{
+"n": "33",
+"sec": "§ 4'",
+"hl": "",
+"master": "[namma IN.N]U.DA tepu menaḫḫanda išḫuwāi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 16'",
+"[ _ _ _ .N]U.DA [ _ _ _ _ _ ]-ḫa-an-da ⸢iš-ḫu-wa-a-i⸣"
+]
+],
+"tr": "[Ferner] schüttet er ein wenig [Str]oh davor",
+"trlang": "DE"
+},
+{
+"n": "34",
+"sec": "§ 4'",
+"hl": "",
+"master": "NINDA-ann=a tepu menaḫḫanda paršaizzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 17'",
+"⸢NINDA⸣-an-na te-pu me-na-aḫ-ḫa-⸢an-da pár-ša-a-iz-zi⸣"
+],
+[
+"B2",
+"1'",
+"[ … -z]i"
+]
+],
+"tr": "und bricht ein wenig Brot davor.",
+"trlang": "DE"
+},
+{
+"n": "35",
+"sec": "§ 4'",
+"hl": "",
+"master": "[n]u maḫḫan nekuz meḫur tiyazzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vs. I 18'",
+"[n]u ⸢ma-aḫ-ḫa-an ne⸣-ku-uz me-ḫur ti-ia-az-zi"
+],
+[
+"B2",
+"1'",
+"[ … ] [ … ]"
+]
+],
+"tr": "Sobald die Zeit des Abends (ein)tritt,",
+"trlang": "DE"
+},
+{
+"n": "36",
+"sec": "§ 4'",
+"hl": "",
+"master": "n=at=šan ({GIŠ})irḫuiti(?) [katta(?)] isḫuwāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 18'",
+"⸢ir?-ḫu?-i?-ti?-[i? kat?-ta?] iš-ḫu-wa-a-i"
+],
+[
+"B2",
+"2'",
+"[ … -]⸢i⸣"
+]
+],
+"tr": "schüttet er sie (d.h. Stroh und Brot) in einem Korb(?) [hin]",
+"trlang": "DE"
+},
+{
+"n": "37",
+"sec": "§ 4'",
+"hl": "",
+"master": "n=at=kan É-irza parā pēdāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 19'",
+"na-at-kán É-ir-za pa-ra-a pé-e-da-a-i"
+],
+[
+"B2",
+"2'",
+"n[a- … ]"
+]
+],
+"tr": "(und) schafft sie aus dem Haus hinaus.",
+"trlang": "DE"
+},
+{
+"n": "38",
+"sec": "§ 4'",
+"hl": "",
+"master": "MUNUS-TUM=ma=kan KÁ-aš anda pa[lw]āizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 19'",
+"⸢MUNUS-TUM-ma-kán KÁ-aš an-da⸣ pá[l-w]a-a-iz-zi ¬¬¬"
+],
+[
+"B2",
+"3'",
+"[ … -z]i"
+]
+],
+"tr": "Eine Frau aber im Tor drinnen sc[hr]eit.",
+"trlang": "DE"
+},
+{
+"n": "39",
+"sec": "§ 5'",
+"hl": "",
+"master": "n=at pariyan pēdanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 20'",
+"na-at pa-ri-ia-an pé-e-da-an-zi"
+],
+[
+"B2",
+"3'",
+"n[a- … ]"
+]
+],
+"tr": "Man trägt es (d.h. den Korb mit Stroh und Brot?) hinüber",
+"trlang": "DE"
+},
+{
+"n": "40",
+"sec": "§ 5'",
+"hl": "",
+"master": "n=at arḫa uwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 20'",
+"na-at ar-ḫa ⸢ú-wa-an- zi⸣"
+],
+[
+"B2",
+"3'",
+"[ … ] [ … ]"
+]
+],
+"tr": "(und) geht weg.",
+"trlang": "DE"
+},
+{
+"n": "41",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu=kan anda kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 21'",
+"nu-kán an-da ki-iš-ša-an me-ma-i"
+],
+[
+"B2",
+"4'",
+"[ _ _ _ -d]a ki-i[š- _ _ _ _ _ ]"
+]
+],
+"tr": "Er (= der Ritualausführende) spricht folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "42",
+"sec": "§ 5'",
+"hl": "",
+"master": "kāša=wa tuk ANA DINGIR-LIM [ŠÀ?.]GAL? udaḫḫun",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 21'",
+"ka-a-ša-wa ⸢tu-uk A-NA DINGIR-LIM⸣ [ŠÀ?.]⸢GAL⸣? ú-da-aḫ-ḫu-un"
+],
+[
+"B2",
+"4'",
+"[ … ] [ … ú-d]a-a[ḫ-ḫu-un]"
+]
+],
+"tr": "„Nun, Gottheit, ich habe dir das Viehfutter hergebracht,",
+"trlang": "DE"
+},
+{
+"n": "43",
+"sec": "§ 5'",
+"hl": "",
+"master": "ANA UR.GI7{ḪI.A}=KA=ma=wa=tta ētri udaḫḫun",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 22'",
+"A-NA UR.GI7{ḪI.A}-KA-ma-wa-at-ta e-et-ri ú-da-aḫ-ḫu-un"
+],
+[
+"B2",
+"5'",
+"[ … ] [ … ]"
+]
+],
+"tr": "deinen Hunden aber habe ich für dich das Futter hergebracht“.",
+"trlang": "DE"
+},
+{
+"n": "44",
+"sec": "§ 5'",
+"hl": "",
+"master": "mān=kan ŠÀ KARAŠ=ma ḫenkan kišan",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 22'",
+"⸢ma-a-an-kán⸣ ŠÀ KARAŠ-ma ḫé-en-kán ki-ša-an"
+],
+[
+"B2",
+"6'",
+"[ … -a]n-m[a-kán … ] [ … ]"
+]
+],
+"tr": "Falls aber die Seuche im Heerlager ausgebrochen (ist),",
+"trlang": "DE"
+},
+{
+"n": "45",
+"sec": "§ 5'",
+"hl": "",
+"master": "nu kuēlla IŠTU {GIŠ}ZA.LAM.GAR QĀTAMMA iyanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 23'",
+"nu ku-e-⸢el-la⸣ IŠ-TU {GIŠ}ZA.LAM.GAR {Ras.} QA-TAM-MA i-ia-an-zi"
+],
+[
+"B2",
+"7'",
+"[ … -]MA i-ia-a[n-zi"
+]
+],
+"tr": "macht man (es) genauso mit den Zelten von jedem.",
+"trlang": "DE"
+},
+{
+"n": "46",
+"sec": "§ 5'",
+"hl": "",
+"master": "ŪMU MAḪRÛ tuḫḫušta",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 24'",
+"U4-MU MAḪ-RU-Ú tuḫ-ḫu-uš -ta ¬¬¬"
+],
+[
+"B2",
+"7'",
+"[ … ] [ … ] QA-TI [ ] ¬¬¬"
+]
+],
+"tr": "Der erste Tag ist beendet.",
+"trlang": "DE"
+},
+{
+"n": "47",
+"sec": "§ 6'",
+"hl": "",
+"master": "INA UD.2{KAM}=ma GU4.MAḪ UDU.ŠIR MÁŠ.TAR-ŠU=ya UL dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 25'",
+"I-NA UD.2{KAM}-ma GU4.MAḪ UDU.ŠIR MÁŠ.TAR-ŠU-ia Ú-UL ⸢da-a-i⸣"
+],
+[
+"B2",
+"9'",
+"[ … MÁS.TA]R-ŠU-ia Ú-UL [ … ]"
+],
+[
+"C",
+"Vs. I 1'",
+"[ … da-]⸢a⸣-i"
+]
+],
+"tr": "Am zweiten Tag nimmt er den Stier, den Schafbock und sein Zicklein nicht.",
+"trlang": "DE"
+},
+{
+"n": "48",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu=kan KUR-TI namma IN.NU.DA tepu menaḫḫanda išhuwāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 25'",
+"nu-kán >⸢KUR-TI⸣< KUR-TI nam-ma IN.NU.DA te-pu me-⸢na⸣-aḫ-ḫa-an-da iš-hu-wa-a-⸢i⸣"
+],
+[
+"B2",
+"10'",
+"[ … ] [ … te-p]u me-na-aḫ-ḫa-⸢an⸣-[da … ]"
+],
+[
+"C",
+"Vs. I 2'",
+"[ … -d]a"
+]
+],
+"tr": "Hinsichtlich des Landes schüttet er ein wenig [Str]oh davor",
+"trlang": "DE"
+},
+{
+"n": "49",
+"sec": "§ 6'",
+"hl": "",
+"master": "NINDA-ann=a tepu menaḫḫanda paršāizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 26'",
+"⸢NINDA⸣-an-na ⸢te⸣-pu ⸢me⸣-na-aḫ-ḫa-an-da pár-ša-a-iz-zi"
+],
+[
+"B2",
+"11'",
+"[ … -z]i"
+],
+[
+"C",
+"Vs. I 3'",
+"[ … -z]i"
+]
+],
+"tr": "und bricht ein wenig Brot davor.",
+"trlang": "DE"
+},
+{
+"n": "50",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu maḫḫan nekuz meḫur kittari",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 27'",
+"[n]u ⸢ma-aḫ-ḫa-an ne⸣-ku-uz me-ḫur ⸢ki⸣-<it->⸢ta⸣-ri"
+],
+[
+"B2",
+"11'",
+"nu ma-aḫ-ḫa-⸢an⸣ [ … ]"
+],
+[
+"C",
+"Vs. I 4'",
+"[ … ]"
+]
+],
+"tr": "Sobald die Zeit des Abends einsetzt,",
+"trlang": "DE"
+},
+{
+"n": "51",
+"sec": "§ 6'",
+"hl": "",
+"master": "n=at=šan {GIŠ}irḫuitī katta išḫuwāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 28'",
+"na-at-ša-an {GIŠ}ir-ḫu-i-ti-i kat-ta iš-ḫu<-wa>-a-i"
+],
+[
+"B2",
+"12'",
+"[na-at-ša-an {GIŠ}ir-ḫu-i-t]i ti-ia-⸢an⸣[-zi]"
+],
+[
+"C",
+"Vs. I 5'",
+"[ … ]"
+]
+],
+"tr": "schüttet er es (d.h. Stroh und Brot) in einen Korb",
+"trlang": "DE"
+},
+{
+"n": "52",
+"sec": "§ 6'",
+"hl": "",
+"master": "n=at=kan É-irza parā udāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 28'",
+"na-at-kán É-ir[-za] pa-ra-a ú-da-a-i"
+],
+[
+"B2",
+"12'",
+"[ … ] [ … ]"
+],
+[
+"C",
+"Vs. I 5'",
+"[ … pa-r]a-a ú-da-a-i"
+]
+],
+"tr": "(und) bringt es aus dem Haus hinaus.",
+"trlang": "DE"
+},
+{
+"n": "53",
+"sec": "§ 6'",
+"hl": "",
+"master": "MUNUS-TUM=ma=kan KÁ.GAL-aš anda palwāizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 29'",
+"MUNUS-TUM-ma-kán KÁ.GAL-aš an-da pal-wa-a-iz -zi"
+],
+[
+"B2",
+"13'",
+"[ … MUN]US-TUM-ma-kán K[Á. … ]"
+],
+[
+"C",
+"Vs. I 6'",
+"[ … ]"
+]
+],
+"tr": "Eine Frau aber im Tor drinnen schreit.",
+"trlang": "DE"
+},
+{
+"n": "54",
+"sec": "§ 6'",
+"hl": "",
+"master": "n=at pariyan pēdanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 30'",
+"na-at pa-ri-ia-an pé-⸢e⸣-da-an-zi"
+],
+[
+"B2",
+"14'",
+"[ … -r]i-ia-an pé-e-d[a- _ _ ]"
+],
+[
+"C",
+"Vs. I 6'",
+"[ … -i]a-an"
+]
+],
+"tr": "Man trägt es (d.h. den Korb mit Stroh und Brot?) hinüber",
+"trlang": "DE"
+},
+{
+"n": "55",
+"sec": "§ 6'",
+"hl": "",
+"master": "n=at arḫa uwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 30'",
+"na-at ar-ḫa ⸢ú-wa-an⸣-zi"
+],
+[
+"B2",
+"14'",
+"[ … ] [ … ]"
+]
+],
+"tr": "(und) geht weg.",
+"trlang": "DE"
+},
+{
+"n": "56",
+"sec": "§ 6'",
+"hl": "",
+"master": "nu=kan anda kisšan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 30'",
+"nu-kán an-d[a] ki-iš-ša-an me-ma-i"
+],
+[
+"B2",
+"15'",
+"[ _ _ _ -d]a ki-iš-ša-an [ _ _ _ ]"
+]
+],
+"tr": "(Dann) spricht er folgendermaßen:",
+"trlang": "DE"
+},
+{
+"n": "57",
+"sec": "§ 6'",
+"hl": "",
+"master": "kāšma=wa tuk ANA DINGIR-LIM ŠÀ.GAL udaḫḫun",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 31'",
+"ka-a-aš-ma-wa tu-uk A-NA DINGIR-LIM ⸢ŠÀ.GAL⸣ ú-da-aḫ-ḫu-u[n]"
+],
+[
+"B2",
+"15'",
+"[ … ] [ … ú-d]a-aḫ-ḫu[-un]"
+]
+],
+"tr": "„Nun, Gottheit, ich habe dir das Viehfutter hergebracht,",
+"trlang": "DE"
+},
+{
+"n": "58",
+"sec": "§ 6'",
+"hl": "",
+"master": "ANA UR.GI7{ḪI.A}=KA=ma=wa=tta ētri udaḫḫun",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 32'",
+"A-NA UR.GI7{ḪI.A}-KA-ma-wa-at-ta ⸢e-et⸣-ri ú-⸢da-aḫ⸣-ḫu-un ¬¬¬"
+],
+[
+"B2",
+"16'",
+"[ … ] [ … ]x[ … ]"
+]
+],
+"tr": "deinen Hunden aber habe ich für dich das Futter hergebracht“.",
+"trlang": "DE"
+},
+{
+"n": "59",
+"sec": "§ 7'",
+"hl": "",
+"master": "INA UD.3{KAM}=ma namm[a … ] … [ … ] paršiyanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 33'",
+"I-NA UD.3{KAM}-ma ⸢nam⸣-m[a o ]x x[ o ] ⸢pár-ši⸣-ia-an- zi"
+]
+],
+"tr": "Am dritten Tag bricht man aber nochmals [ … ] … [ … ]",
+"trlang": "DE"
+},
+{
+"n": "60",
+"sec": "§ 8'",
+"hl": "",
+"master": "INA UD.4{KAM}=ma … [ … ] … [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 34'",
+"I-NA UD.4{KAM}-ma x[ ca. 5 Zeichen ]x x x[ … ]"
+]
+],
+"tr": "Am vierten Tag [ … ] aber [ … ]",
+"trlang": "DE"
+},
+{
+"n": "61",
+"sec": "§ 8'",
+"hl": "",
+"master": "namma 3 {NINDA}[ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 35'",
+"nam-ma 3 ⸢{NINDA}⸣x[ … ]"
+]
+],
+"tr": "Ferner drei [ … ]-Brote [ … ]",
+"trlang": "DE"
+},
+{
+"n": "62",
+"sec": "§ 8'",
+"hl": "",
+"master": "… [ … ]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vs. I 36'",
+"x x[ … ]"
+],
+[
+"?",
+"",
+"(Bruch)"
+],
+[
+"?",
+"",
+"(Unterer Rand sehr nah)"
+]
+],
+"tr": "[ … ]",
+"trlang": "DE"
+}
+],
+"notes": {
+"§ 1:1": "Evtl. auch [nu SISKUR kiššan iya]nzi möglich.",
+"§ 1:2": "Oder Ú MÁS.TAR-ŠU. Die Ergänzung folgt KUB 17.41 Vs. I 25'.",
+"§ 1:3": "Am Anfang des Rituals von Uḫḫamuwa wird ein Schaf hergetrieben (unniyanzi); vgl. HT 1 Vs. II 20 = KUB 9.31 Vs. II 46 = KUB 41.17 Vs. II 21'.",
+"§ 2':4": "Eine Ergänzung eines verbum dicendi (z. B. memai) ist sehr wahrscheinlich.",
+"§ 2':5": "Für die Ergänzungsvorschläge hier und in der folgenden Zeile vgl. KUB 41.17 Vs. II 16'-17' = KBo 22.121 Vs. I 16 (CTH 424.2).",
+"§ 3':6": "Ergänzung nach KUB 7.54 Rs. III 17'-18' (CTH 424.2).",
+"§ 3':7": "Oder [pe-en-n]i-ia-an-zi.",
+"§ 4':8": "Ergänzungen in diesem kolon nach KUB 41.17 Vs. I 27'.",
+"§ 4':9": "Lesung von NINDA nach Fotokollation.",
+"§ 4':10": "Lesung nach Fotokollation.",
+"§ 4':11": "Hier bricht 516/z ab.",
+"§ 4':12": "Diese Lesungsvorschlag nach dem parallelen Passus in Vs. I 28' kann wegen der wenigen Zeichenreste nicht gesichert werden.",
+"§ 4':T1": "Vgl. Tischler HEG III, 44.",
+"§ 4':T2": "Für ähnliche Beispiele mit Dat.-Lok. KÁ-aš und Verb + Präverb, vgl. HW2, 410b und 414b.",
+"§ 5':T3": "Gemeint ist wahrscheinlich, dass man ein Ritual in den Zelten des Heerlagers mit den gleichen Modalitäten, die das Ritual im Haus kennzeichnen, (vgl. kolon 31) durchführt.",
+"§ 5':T4": "Vgl. Melchert C. 2007b, ex. 328. „They do the same with the tent of each one“. Dieser Ausdruck hat aber keine Parallele. Eine mögliche Übersetzung könnte sein: „They do the same thing (starting) from the tent of each one“.",
+"§ 6':13": "Ergänzung nach Monte G.F. del 1995c, 177. Souček V. 1963C, 168: da??-a??-aš??.",
+"§ 6':14": "Die Lesung KUR-TI ist durch die Fotokollation gesichert. Souček V. 1963c, 168: nu-kán pí?-d[a?-an?] (27.) ḫar-ti. Es ist wahrscheinlich, dass es sich um eine Dittographie handelt. Hier werden die Ritualhandlungen des zweiten Tages durchgeführt, falls die Seuche im Land ausbricht.",
+"§ 6':15": "Falls die Dittographie in KUB 41.17 Vs. I 25'-26' angenommen wird, ist es nicht mehr nötig, in KUB 41.18 Vs. I 2' menaḫḫanda mit IGI-an-da wiederzugeben, wie Monte G.F. del 1992a, 177 vorschlägt: „ … per ragioni di spazio i due me-na-aḫ-ḫa-an-da tràditi in KUB XLI 17 Ro I 26'-27' dovevano in KUB 41.18 essere resi con l'ideogramma IGI-an-da“.",
+"§ 6':16": "Hier bricht 516/z ab.",
+"§ 6':17": "Die Emendation ist überzeugender als die Vermutung von Souček V. 1963c, 168 Anm. 30 , dass die Verbalform ohne Übergangshalbvokal geschrieben ist.",
+"§ 6':18": "Hier bricht KUB 41.17 Vs. II ab.",
+"§ 6':19": "Die Lesung [ir-ḫa-a-i]z-zi ist durch die Fotokollation ausgeschlossen. Für die hier vorgeschlagene Lesung, vgl. kolon 40.",
+"§ 8':20": "Lesung nach Fotokollation.",
+"§ 8':21": "Vgl. #tmpltx#Souček V. 1963c#tmplty#, 169: „nach der Wölbung des Randes der Tafel ist anzunehmen, dass in dieser Kolumne nur einige wenige Zeilen folgen konnten“.",
+"T1": "Vgl. Tischler HEG III, 44.",
+"T2": "Für ähnliche Beispiele mit Dat.-Lok. KÁ-aš und Verb + Präverb, vgl. HW2, 410b und 414b.",
+"T3": "Gemeint ist wahrscheinlich, dass man ein Ritual in den Zelten des Heerlagers mit den gleichen Modalitäten, die das Ritual im Haus kennzeichnen, (vgl. kolon 31) durchführt.",
+"T4": "Vgl. Melchert C. 2007b, ex. 328. „They do the same with the tent of each one“. Dieser Ausdruck hat aber keine Parallele. Eine mögliche Übersetzung könnte sein: „They do the same thing (starting) from the tent of each one“."
+}
+}

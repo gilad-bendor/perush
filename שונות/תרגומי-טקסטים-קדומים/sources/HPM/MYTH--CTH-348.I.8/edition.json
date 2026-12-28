@@ -191,7 +191,7 @@
 "Vs. II bricht ab."
 ]
 ],
-"tr": "Die ḫaššika-Frucht1 wür[de ... ]",
+"tr": "Die ḫaššika-Frucht wür[de ... ]",
 "trlang": "DE"
 },
 {
@@ -236,7 +236,7 @@
 [
 "A",
 "Vs. II 3'",
-"nu {d}IŠTAR-iš ka[t-1 ... ]"
+"nu {d}IŠTAR-iš ka[t- ... ]"
 ]
 ],
 "tr": "Ištar [ ... ]",
@@ -252,7 +252,7 @@
 [
 "A",
 "Vs. II 4'",
-"nu-kán {MUŠ}ḫé-da[m-mu(-)2 ... ]"
+"nu-kán {MUŠ}ḫé-da[m-mu(-) ... ]"
 ]
 ],
 "tr": "Ḫeda[mmu ... ]",
@@ -262,13 +262,13 @@
 "n": "14",
 "sec": "§ 2''",
 "hl": "",
-"master": "[ ...3 ] A{ḪI.A}-aš ḫalluwaš ḫu-[ ... ]",
+"master": "[ ... ] A{ḪI.A}-aš ḫalluwaš ḫu-[ ... ]",
 "words": [],
 "mss": [
 [
 "A",
 "Vs. II 4'",
-"[ ... ] A{ḪI.A}-aš ḫal-lu-wa-aš ⸢ḫu⸣-x4[ ... ] ¬¬¬"
+"[ ... ] A{ḪI.A}-aš ḫal-lu-wa-aš ⸢ḫu⸣-x[ ... ] ¬¬¬"
 ]
 ],
 "tr": "[ ... ] in den tiefen Wassern [ ... ]",
@@ -341,7 +341,7 @@
 "n": "18",
 "sec": "§ 3''",
 "hl": "",
-"master": "[ ... ] ḫūwaḫuēšnaz SAG.DU-a[n ...5 ]",
+"master": "[ ... ] ḫūwaḫuēšnaz SAG.DU-a[n ... ]",
 "words": [],
 "mss": [
 [
@@ -410,7 +410,7 @@
 [
 "A",
 "Vs. II 11'",
-"[{MU]}Š⸢ḫé⸣-dam-mu-uš INIM{MEŠ}-ar6 {d}IŠTAR-li me-mi-i[š-ki-u-wa-an ... ]"
+"[{MU]}Š⸢ḫé⸣-dam-mu-uš INIM{MEŠ}-ar {d}IŠTAR-li me-mi-i[š-ki-u-wa-an ... ]"
 ],
 [
 "B",
@@ -446,7 +446,7 @@
 "n": "23",
 "sec": "§ 4''",
 "hl": "",
-"master": "nu U[L ... ]werizzašti7",
+"master": "nu U[L ... ]werizzašti",
 "words": [],
 "mss": [
 [
@@ -642,26 +642,26 @@
 [
 "A",
 "Rs. III 4'",
-"am-mu-uk-za {MUNUS}KI.SIKIL ḫar-š[a!?8-la-an-za]"
+"am-mu-uk-za {MUNUS}KI.SIKIL ḫar-š[a!?-la-an-za]"
 ]
 ],
-"tr": "„Ich (bin) eine zor[nige?] junge Frau.2",
+"tr": "„Ich (bin) eine zor[nige?] junge Frau.",
 "trlang": "DE"
 },
 {
 "n": "34",
 "sec": "§ 5'''",
 "hl": "",
-"master": "nu=mu šarauwar GIM-an ḪUR.SAG{MEŠ}-uš laḫḫurnuz[i ...9 ]",
+"master": "nu=mu šarauwar GIM-an ḪUR.SAG{MEŠ}-uš laḫḫurnuz[i ... ]",
 "words": [],
 "mss": [
 [
 "A",
 "Rs. III 5'",
-"nu-mu!10 ša-ra-u-wa-ar GIM-an ḪUR.SAG{MEŠ}-uš la11-aḫ-ḫur-nu-z[i ... ]"
+"nu-mu! ša-ra-u-wa-ar GIM-an ḪUR.SAG{MEŠ}-uš la-aḫ-ḫur-nu-z[i ... ]"
 ]
 ],
-"tr": "Laubwerk [bedeckt?] die Berge wie šarawar für mich.“3",
+"tr": "Laubwerk [bedeckt?] die Berge wie šarawar für mich.“",
 "trlang": "DE"
 },
 {
@@ -690,7 +690,7 @@
 [
 "A",
 "Rs. III 6'",
-"{d}IŠTAR-iš ḫa-li-iḫ-l[a-i12]"
+"{d}IŠTAR-iš ḫa-li-iḫ-l[a-i]"
 ]
 ],
 "tr": "Ištar knie[t] sich nieder.",
@@ -722,10 +722,10 @@
 [
 "A",
 "Rs. III 7'",
-"na-an me-mi-ni-it wa-x[ ... ] ⸢ni?13⸣-in!-⸢ga⸣-nu-uš!14-ke-⸢ez⸣-z[i] ¬¬¬"
+"na-an me-mi-ni-it wa-x[ ... ] ⸢ni?⸣-in!-⸢ga⸣-nu-uš!-ke-⸢ez⸣-z[i] ¬¬¬"
 ]
 ],
-"tr": "und mach[t] ihn mit Worten betrunken.4",
+"tr": "und mach[t] ihn mit Worten betrunken.",
 "trlang": "DE"
 },
 {
@@ -780,13 +780,13 @@
 "n": "42",
 "sec": "§ 6'''",
 "hl": "",
-"master": "ammuk=za [ ... ]-zaraš ḫa-[ ...15 ]",
+"master": "ammuk=za [ ... ]-zaraš ḫa-[ ... ]",
 "words": [],
 "mss": [
 [
 "A",
 "Rs. III 11'",
-"am-mu-⸢uk⸣-za16 [ _? ]x-za-ra-aš ḫa-x[ ... ]"
+"am-mu-⸢uk⸣-za [ _? ]x-za-ra-aš ḫa-x[ ... ]"
 ]
 ],
 "tr": "Ich [ ... ]",
@@ -802,7 +802,7 @@
 [
 "A",
 "Rs. III 12'",
-"[ ... ] x me-mi-iš-ke-17[ ... ]"
+"[ ... ] x me-mi-iš-ke-[ ... ]"
 ]
 ],
 "tr": "[ ... ] sprech[- ... ]",
@@ -969,6 +969,7 @@
 }
 ],
 "notes": {
+"§ 1':T1": "Siehe Haas, Materia Magica 2003, 272-275 mit einer Interpretation als „Feige“; dagegen HED 3, 232.",
 "§ 2'':1": "Friedrich, ArOr 17.1, 1949, 240: ka[t-ta a-ru-ni? pa-it?.",
 "§ 2'':2": "Friedrich, ArOr 17.1, 1949, 240: {MUŠ}ḫé-da[m-mu-un? a-uš-ta?.",
 "§ 2'':3": "Friedrich, ArOr 17.1, 1949, 240: na-aš-kán?.",
@@ -983,6 +984,9 @@
 "§ 5''':12": "Friedrich, ArOr 17.1, 1949, 240: ḫa-li-iḫ-l[a-at?-ti?-mu? i-it?].",
 "§ 5''':13": "Oder ⸢i⸣-?",
 "§ 5''':14": "Nach Kollation am Foto nicht URUDU wie in der Autographie sondern eher eine (fast) \"normale\" Zeichenform von uš.",
+"§ 5''':T2": "Vgl. HED 3, 185f. Auch Hoffner, Myths2 1998, 54 übersetzt „angry(?)“ sowie Pecchioli Daddi – Polvani 1990, 142 „adirata“. CHD Š, 246b kollationiert zu ta oder ga und übersetzt die Form daher nicht („I am a ... maiden.“) Vgl. hier die Anmerkung zur Transliteration.",
+"§ 5''':T3": "So nach CHD Š, 246b mit Diskussion und Hinweis auf ältere Übersetzungen.",
+"§ 5''':T4": "Vgl. etwas anders Hoffner, Myths2 1998, 54: „Sauska speaks flattery(?) [ ... ] to Hedammu, praises(?) him with words and intoxicates him.“",
 "§ 6''':15": "Friedrich, ArOr 17.1, 1949, 242: ... {d}IŠTAR-iš? A-NA? {MUŠ}ḫé-dam-mu?].",
 "§ 6''':16": "Nach Kollation am Foto nicht -a wie in der Autographie, sondern eindeutig za .",
 "§ 6''':17": "Friedrich, ArOr 17.1, 1949, 242: [INIM{MEŠ}-a]r? me-mi-iš-ki-[u-wa-an da-a-iš.",

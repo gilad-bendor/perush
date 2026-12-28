@@ -38,7 +38,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 6'
 
-**18** Anschließend w[ickelt] die Beschwörerin in eine Bogensehne [ein wenig Zi]nn hinein.1
+**18** Anschließend w[ickelt] die Beschwörerin in eine Bogensehne [ein wenig Zi]nn hinein.
 **19** Man bindet es dem König rechts an [seine] Hände [und Füße.]
 **20** Da[nn] nimmt sie [es ihm] weg
 **21** und legt es [auf eine Maus.]

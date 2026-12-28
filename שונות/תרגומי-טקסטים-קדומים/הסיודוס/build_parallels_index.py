@@ -17,7 +17,9 @@ import re
 import sys
 
 A = os.path.dirname(os.path.abspath(__file__))
-UNITS = [('TH', '1-תולדות-האלים'), ('WD', '2-מעשים-וימים'), ('SH', '3-מגן-הרקלס')]
+UNITS = [('TH', '1-תולדות-האלים'), ('WD', '2-מעשים-וימים'), ('SH', '3-מגן-הרקלס'),
+         ('DM', '4-ההימנון-לדמטר'), ('AP', '5-ההימנון-לאפולון'), ('HR', '6-ההימנון-להרמס'),
+         ('AF', '7-ההימנון-לאפרודיטה'), ('HY', '8-ההימנונות-הקצרים')]
 PROJECTS = [(k, os.path.join(A, p), [f'annotated-{k}.rtl.md']) for k, p in UNITS
             if os.path.exists(os.path.join(A, p, f'annotated-{k}.rtl.md'))]
 OUT = os.path.join(A, 'parallels-index.md')

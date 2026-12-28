@@ -50,7 +50,7 @@
 [
 "A",
 "Vs. II 1'",
-"⸢pa-ap-ra-tar⸣ [:mu-la-a-tar]1 SUD-ru"
+"⸢pa-ap-ra-tar⸣ [:mu-la-a-tar] SUD-ru"
 ]
 ],
 "tr": "„Unreinheit [und mulātar] möge gezogen sein,",
@@ -114,7 +114,7 @@
 [
 "A",
 "Vs. II 4'",
-"na-at ḪUL-u-wa-aš UN{MEŠ}-aš ḫar-pa-na-al-l[i-ia-aš2 pé-eš-ki3] ¬¬¬"
+"na-at ḪUL-u-wa-aš UN{MEŠ}-aš ḫar-pa-na-al-l[i-ia-aš pé-eš-ki] ¬¬¬"
 ]
 ],
 "tr": "Und [gib] sie den bösen Menschen, den Feind[en]!“",
@@ -146,7 +146,7 @@
 [
 "A",
 "Vs. II 6'",
-"nu te-ez-zi4"
+"nu te-ez-zi"
 ]
 ],
 "tr": "und spricht:",
@@ -220,7 +220,7 @@
 [
 "A",
 "Vs. II 10'",
-"ḪUL-u-wa-aš-ša UN{MEŠ}-aš AN-ZE-EL-LU ḫur-ki-la-za pa-ap-ra-an-na-za5 mu-la-at-na-za [ _ ] NÍ.TE LUGAL QA-TAM-MA pár-ku-eš-du ==="
+"ḪUL-u-wa-aš-ša UN{MEŠ}-aš AN-ZE-EL-LU ḫur-ki-la-za pa-ap-ra-an-na-za mu-la-at-na-za [ _ ] NÍ.TE LUGAL QA-TAM-MA pár-ku-eš-du ==="
 ],
 [
 "C",
@@ -297,7 +297,7 @@
 "{D}Za-ar-ni-za-aš {D}Tar-pa-ad-da-aš-ši-iš {D}A-la-a-ú-wa-i-mi-iš {D}Ma-am-ma-a-i-mi-iš DINGIR{MEŠ}.LÚ{MEŠ} {GIŠ}ḫa-at-tal-wa-an-za GIM-an {GIŠ}SAG.KUL EGIR-pa na-an-na-a-i"
 ],
 [
-"B16",
+"B1",
 "r.Kol. 1'",
 "{D}A-la-u-wa-i-mi-iš {D}Ma-a[m-… ] DINGIR{MEŠ}.LÚ{MEŠ} {GIŠ}ḫa-at-tal-wa-za [ … ] {GIŠ}SAG.KUL EGIR-pa na-an-⸢na-a⸣[-i]"
 ]
@@ -362,10 +362,10 @@
 [
 "B2",
 "r.Kol. 8'",
-"EGIR-⸢ŠÚ⸣-kán {MUNUS}ŠU.GI NA[GGA te-pu] {SÍG}iš-tág-ga-i an-da ḫ[u-u-la-li-i-e-ez-zi]7"
+"EGIR-⸢ŠÚ⸣-kán {MUNUS}ŠU.GI NA[GGA te-pu] {SÍG}iš-tág-ga-i an-da ḫ[u-u-la-li-i-e-ez-zi]"
 ]
 ],
-"tr": "Anschließend w[ickelt] die Beschwörerin in eine Bogensehne [ein wenig Zi]nn hinein.1",
+"tr": "Anschließend w[ickelt] die Beschwörerin in eine Bogensehne [ein wenig Zi]nn hinein.",
 "trlang": "DE"
 },
 {
@@ -443,6 +443,11 @@
 "B2",
 "r.Kol. 14'",
 "[ … ]x[ … ]"
+],
+[
+"?",
+"",
+"(Bruch)"
 ]
 ],
 "tr": "[ … ]",

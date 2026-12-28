@@ -1,0 +1,2608 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 477",
+"citation": "A. Mouton (ed.), hethiter.net/: CTH 477 (TX 07.11.2016, TRfr 29.06.2016)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4",
+"title": "§ 4",
+"hl": ""
+},
+{
+"id": "§ 5",
+"title": "§ 5",
+"hl": ""
+},
+{
+"id": "§ 6",
+"title": "§ 6",
+"hl": ""
+},
+{
+"id": "§ 7",
+"title": "§ 7",
+"hl": ""
+},
+{
+"id": "§ 8",
+"title": "§ 8",
+"hl": ""
+},
+{
+"id": "§ 9",
+"title": "§ 9",
+"hl": ""
+},
+{
+"id": "§ 10",
+"title": "§ 10",
+"hl": ""
+},
+{
+"id": "§ 11",
+"title": "§ 11",
+"hl": ""
+},
+{
+"id": "§ 12",
+"title": "§ 12",
+"hl": ""
+},
+{
+"id": "§ 13",
+"title": "§ 13",
+"hl": ""
+},
+{
+"id": "§ 14",
+"title": "§ 14",
+"hl": ""
+},
+{
+"id": "§ 15",
+"title": "§ 15",
+"hl": ""
+},
+{
+"id": "§ 16",
+"title": "§ 16",
+"hl": ""
+},
+{
+"id": "§ 17",
+"title": "§ 17",
+"hl": ""
+},
+{
+"id": "§ 18",
+"title": "§ 18",
+"hl": ""
+},
+{
+"id": "§ 19",
+"title": "§ 19",
+"hl": ""
+},
+{
+"id": "§ 20",
+"title": "§ 20",
+"hl": ""
+},
+{
+"id": "§ 21",
+"title": "§ 21",
+"hl": ""
+},
+{
+"id": "§ 22",
+"title": "§ 22",
+"hl": ""
+},
+{
+"id": "§ 23",
+"title": "§ 23",
+"hl": ""
+},
+{
+"id": "§ 24",
+"title": "§ 24",
+"hl": ""
+},
+{
+"id": "§ 25",
+"title": "§ 25",
+"hl": ""
+},
+{
+"id": "§ 26",
+"title": "§ 26",
+"hl": ""
+},
+{
+"id": "§ 27",
+"title": "§ 27",
+"hl": ""
+},
+{
+"id": "§ 28",
+"title": "§ 28",
+"hl": ""
+},
+{
+"id": "§ 29",
+"title": "§ 29",
+"hl": ""
+},
+{
+"id": "§ 30",
+"title": "§ 30",
+"hl": ""
+},
+{
+"id": "§ 31",
+"title": "§ 31",
+"hl": ""
+},
+{
+"id": "§ 32",
+"title": "§ 32",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ] …",
+"words": [],
+"mss": [
+[
+"A",
+"I 1'",
+"[ … ]x"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 2'",
+"[ … ]"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "[ … ē]pzi",
+"words": [],
+"mss": [
+[
+"A",
+"I 3'",
+"[ … e]-ep-zi ¬¬¬"
+]
+],
+"tr": "] il/elle prend",
+"trlang": "FR"
+},
+{
+"n": "4",
+"sec": "§ 2",
+"hl": "",
+"master": "[… …-a]nzi",
+"words": [],
+"mss": [
+[
+"A",
+"I 4'",
+"[ … …-a]n-zi"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "5",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... -t]iūš",
+"words": [],
+"mss": [
+[
+"A",
+"I 5'",
+"[ … t]i?-ú-uš"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "6",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 6'",
+"[ ... ]"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "7",
+"sec": "§ 2",
+"hl": "",
+"master": "[ ... -š]a",
+"words": [],
+"mss": [
+[
+"A",
+"I 7'",
+"[ ... š]a?"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "8",
+"sec": "§ 2",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 8'",
+"[ ... ] ¬¬¬"
+]
+],
+"tr": "] (vacat)",
+"trlang": "FR"
+},
+{
+"n": "9",
+"sec": "§ 3",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 9'",
+"[ ... ]"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "10",
+"sec": "§ 3",
+"hl": "",
+"master": "[ ... ] …",
+"words": [],
+"mss": [
+[
+"A",
+"I 10'",
+"[ ... ]x"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "11",
+"sec": "§ 3",
+"hl": "",
+"master": "[ ... ] … -i",
+"words": [],
+"mss": [
+[
+"A",
+"I 11'",
+"[ ... ]x-i"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "12",
+"sec": "§ 3",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 12'",
+"[ ... ] ¬¬¬"
+]
+],
+"tr": "] (vacat)",
+"trlang": "FR"
+},
+{
+"n": "13",
+"sec": "§ 4",
+"hl": "",
+"master": "[ …-z]i",
+"words": [],
+"mss": [
+[
+"A",
+"I 13'",
+"[ …-z]i"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "14",
+"sec": "§ 4",
+"hl": "",
+"master": "[ … ] ...",
+"words": [],
+"mss": [
+[
+"A",
+"I 14'",
+"[ … ]x"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "15",
+"sec": "§ 4",
+"hl": "",
+"master": "[ ... ] … {MEŠ}",
+"words": [],
+"mss": [
+[
+"A",
+"I 15'",
+"[ ... ]x{MEŠ}"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "16",
+"sec": "§ 4",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 16'",
+"[ … ]"
+]
+],
+"tr": "] (vacat)",
+"trlang": "FR"
+},
+{
+"n": "17",
+"sec": "§ 4",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 17'",
+"[ … ] ¬¬¬"
+]
+],
+"tr": "] (vacat)",
+"trlang": "FR"
+},
+{
+"n": "18",
+"sec": "§ 5",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 18'",
+"[ ... ]"
+]
+],
+"tr": "] (vacat)",
+"trlang": "FR"
+},
+{
+"n": "19",
+"sec": "§ 5",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 19'",
+"[ … ] ¬¬¬"
+]
+],
+"tr": "] (vacat)",
+"trlang": "FR"
+},
+{
+"n": "20",
+"sec": "§ 6",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 20'",
+"[ ... ]"
+]
+],
+"tr": "] (vacat)",
+"trlang": "FR"
+},
+{
+"n": "21",
+"sec": "§ 6",
+"hl": "",
+"master": "[ …] … -anzi",
+"words": [],
+"mss": [
+[
+"A",
+"I 21'",
+"[ … ]x-an-zi"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "22",
+"sec": "§ 6",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 22'",
+"[ … ]"
+]
+],
+"tr": "] (vacat)",
+"trlang": "FR"
+},
+{
+"n": "23",
+"sec": "§ 6",
+"hl": "",
+"master": "[ … -a]t",
+"words": [],
+"mss": [
+[
+"A",
+"I 23'",
+"[ … -a]t"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "24",
+"sec": "§ 6",
+"hl": "",
+"master": "[ … -a]nzi",
+"words": [],
+"mss": [
+[
+"A",
+"I 24'",
+"[ … -a]n?-zi ¬¬¬"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "25",
+"sec": "§ 7",
+"hl": "",
+"master": "[ ... ] … -anzi",
+"words": [],
+"mss": [
+[
+"A",
+"I 25'",
+"[ ... ]x-an-zi"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "26",
+"sec": "§ 7",
+"hl": "",
+"master": "[ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 26'",
+"[ ... ]"
+]
+],
+"tr": "] (vacat)",
+"trlang": "FR"
+},
+{
+"n": "27",
+"sec": "§ 7",
+"hl": "",
+"master": "[ ... ] … -anzi",
+"words": [],
+"mss": [
+[
+"A",
+"I 27'",
+"[ ... ]x-an-zi"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "28",
+"sec": "§ 7",
+"hl": "",
+"master": "[ …]-liyaši",
+"words": [],
+"mss": [
+[
+"A",
+"I 28'",
+"[ …]-li-ia-⸢ši⸣"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "29",
+"sec": "§ 7",
+"hl": "",
+"master": "[ ... ] anda [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 29'",
+"[ ... ] an-da [ ... ]"
+]
+],
+"tr": "] dedans",
+"trlang": "FR"
+},
+{
+"n": "30",
+"sec": "§ 7",
+"hl": "",
+"master": "[… n]amma [ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"I 30'",
+"[… n]am-ma [ … ] ¬¬¬"
+]
+],
+"tr": "en]suite",
+"trlang": "FR"
+},
+{
+"n": "31",
+"sec": "§ 8",
+"hl": "",
+"master": "[ ... ] halhaltūmari ...[ ... ]",
+"words": [],
+"mss": [
+[
+"C",
+"1'",
+"[ _ _ _ ] ⸢hal-hal-tu-u-ma-ri⸣ x[ ... ]"
+]
+],
+"tr": "[ ] coin [",
+"trlang": "FR"
+},
+{
+"n": "32",
+"sec": "§ 8",
+"hl": "",
+"master": "[ … {G]}IŠGAG{HÁ}=ya šer [ … ]",
+"words": [],
+"mss": [
+[
+"C",
+"2'",
+"[ _ (_ ) {G]}IŠGAG{HÁ}-ia še-er [ … ] ¬¬¬"
+]
+],
+"tr": "[ ] sur les piquets",
+"trlang": "FR"
+},
+{
+"n": "33",
+"sec": "§ 9",
+"hl": "",
+"master": "[nu t]amain? {DUG}DÍLIM.GAL dā[i]",
+"words": [],
+"mss": [
+[
+"C",
+"3'",
+"[nu t]a?-ma-in {DUG}DÍLIM.GAL da-⸢a⸣-[i]"
+]
+],
+"tr": "Il/elle pren[d] un autre grand récipient DÍLIM.",
+"trlang": "FR"
+},
+{
+"n": "34",
+"sec": "§ 9",
+"hl": "",
+"master": "[ ... ] … {GIŠ}GAG{HÁ} šer IŠTU [ ... ]",
+"words": [],
+"mss": [
+[
+"C",
+"3'",
+"[ …] [ _ ]x {GIŠ}GAG{HÁ} še-er IŠ-TU [ ... ] ¬¬¬"
+]
+],
+"tr": "... sur les piquets, à l'aide de/en provenance de [",
+"trlang": "FR"
+},
+{
+"n": "35",
+"sec": "§ 10",
+"hl": "",
+"master": "n=ašta harnāiš kui[š ... ]",
+"words": [],
+"mss": [
+[
+"C",
+"5'",
+"na-aš-ta har-na-a-iš ku-i[š? ... ]"
+]
+],
+"tr": "Le harnāi- qu[i",
+"trlang": "FR"
+},
+{
+"n": "36",
+"sec": "§ 10",
+"hl": "",
+"master": "n=ašta apēl [ … kēz] kēzziya {GIŠ}GAG[ ... ]",
+"words": [],
+"mss": [
+[
+"C",
+"6'",
+"na-aš-ta a-pé-e-el [ … ke-e-ez] ke-e-ez-zi-ia {GIŠ}GAG[ ... ]"
+]
+],
+"tr": "Ensuite, de celui-ci/celle-ci [ d'un côté] et de l’autre côté, un piquet [",
+"trlang": "FR"
+},
+{
+"n": "37",
+"sec": "§ 10",
+"hl": "",
+"master": "[ … ] anda kēz kē[zziya {GIŠ}ERIN {GIŠ}pāini] {GIŠ}ZERTUM i[šhāi]",
+"words": [],
+"mss": [
+[
+"C",
+"7'",
+"[ … ] an-da ke-e-ez ke-e-e[z-zi-ia {GIŠ}ERIN {GIŠ}pa-a-i-ni] {GIŠ}ZÉ-ER-TUM i[š-ha-a-i] ¬¬¬"
+]
+],
+"tr": "dedans d’un côté et de l’autre il/elle li[e (ensemble) du bois de cèdre, du bois de tamaris] (et) du bois d’olivier.",
+"trlang": "FR"
+},
+{
+"n": "38",
+"sec": "§ 11",
+"hl": "",
+"master": "[nu] 2 {DUG}KUKUB GEŠTIN dāi",
+"words": [],
+"mss": [
+[
+"C",
+"10'",
+"[nu] 2 {DUG}KU-KU-UB GEŠTIN da-a-i"
+]
+],
+"tr": "Il/elle prend deux cruches (de) vin",
+"trlang": "FR"
+},
+{
+"n": "39",
+"sec": "§ 11",
+"hl": "",
+"master": "še[r=a=(š)šan … ] kēz ganki",
+"words": [],
+"mss": [
+[
+"A",
+"II 1",
+"[ … ] ke-e-ez ga-an-ki"
+],
+[
+"C",
+"10'",
+"še-[ra-aš-ša-an? ... ]"
+]
+],
+"tr": "et il/elle suspend par-des[sus ... ] d'un côté [et de l'autre côté].",
+"trlang": "FR"
+},
+{
+"n": "40",
+"sec": "§ 11",
+"hl": "",
+"master": "[ … {GIŠ}ERIN] [{GI]}Špa-a-i-ni {GIŠ}ZÉ-ER-TU[M ... -t]eš",
+"words": [],
+"mss": [
+[
+"A",
+"II 2",
+"[ … -t]e-eš"
+],
+[
+"C",
+"10'",
+"[ … {GIŠ}ERIN] [{GI]}Špa-a-i-ni {GIŠ}ZÉ-ER-TU[M ... ]"
+]
+],
+"tr": "[… du bois de cèdre], du [bo]is de tamaris (et) du bois d'olivier (sont) [lié]s (ensemble).",
+"trlang": "FR"
+},
+{
+"n": "41",
+"sec": "§ 11",
+"hl": "",
+"master": "",
+"words": [],
+"mss": [
+[
+"-",
+"",
+"nu 1-EN k[ē]z 1-EN=ma kēz ganki"
+],
+[
+"A",
+"II 2",
+"nu 1-EN ⸢ke-e⸣-ez [ ... -a]n-ki ¬¬¬"
+],
+[
+"C",
+"11'",
+"[ ... ] 1-EN-ma ke-e-ez ga-an-ki"
+]
+],
+"tr": "Il/elle suspend l’un d’un côté et l’autre de l’autre côté.",
+"trlang": "FR"
+},
+{
+"n": "42",
+"sec": "§ 11",
+"hl": "",
+"master": "MUNUS=ya=kan kuedani ANA É.ŠÀ anda ēšzi",
+"words": [],
+"mss": [
+[
+"A",
+"II 4",
+"[ … ]x an-da-an e-eš-zi"
+],
+[
+"B1",
+"II 1",
+"⸢MUNUS⸣-ia-kán ku-e-da-n[i … ]"
+],
+[
+"C",
+"12'",
+"[ … ] A-NA É.ŠÀ an-da e-eš-z[i]"
+]
+],
+"tr": "La chambre dans laquelle se trouve la femme,",
+"trlang": "FR"
+},
+{
+"n": "43",
+"sec": "§ 11",
+"hl": "",
+"master": "nu apēdani ANA É.ŠÀ arahza 2 {GIŠ}GAG{HÁ} kēz 1 {GIŠ}GAG kēzziya 1-EN GUL-ah[zi]",
+"words": [],
+"mss": [
+[
+"A",
+"II 5",
+"[ … a-r]a-ah-za 2 {GIŠ}GAG{HÁ} [ … ke-e]-ez-zi-ia 1-EN [ … ]"
+],
+[
+"B1",
+"II 2",
+"nu a-pé-e-da-ni A-NA ⸢É⸣[ … ] ke-e-ez 1 {GIŠ}GAG ke-e-zi-[ia … ]"
+],
+[
+"C",
+"13'",
+"[ _ _ _ _ _ _ ] A-NA É.ŠÀ a-ra-ah-za 2 {G[}IŠ _ _ _ _ _ _ ] ke-e-ez-zi-ia 1-an GUL-ah-[ … ]"
+]
+],
+"tr": "à l’extérieur de cette chambre, il/elle enfonce deux piquets – d’un côté un piquet, de l’autre côté, un (second).",
+"trlang": "FR"
+},
+{
+"n": "44",
+"sec": "§ 11",
+"hl": "",
+"master": "[namma=(š)šan AN]A {GIŠ}GAG{HÁ} anda {GIŠ}ERIN {GIŠ}pāini {GIŠ}ZERTUM=ya išhāi",
+"words": [],
+"mss": [
+[
+"--",
+"",
+"namma=ššan ANA {GIŠ}GAG[ … ] {GIŠ}irippida išhā[i]"
+],
+[
+"A",
+"II 7",
+"[ … A-N]A {GIŠ}GAG{HÁ} ⸢an-da⸣-a[n … {GIŠ}]ZÉ-ER-TUM-ia iš-ha-a-i ¬¬¬"
+],
+[
+"B1",
+"II 4",
+"nam-ma-aš-ša-an A-NA {GIŠ}GAG [ … ] {GIŠ}i-ri-ip-pí-da iš-ha-⸢a⸣-[i]"
+],
+[
+"C",
+"15'",
+"[ … ] an-da {GIŠ}ERIN {GIŠ}pa-a-i-ni {GIŠ}[ZÉ-ER-TUM … ] ¬¬¬"
+]
+],
+"tr": "Ensuite, sur (ces) piquets il/elle lie le bois de cèdre, le bois de tamaris et le bois d’olivier.",
+"trlang": "FR"
+},
+{
+"n": "45",
+"sec": "§ 12",
+"hl": "",
+"master": "{DUG}KUKUB im-[… ] 4/{NINDA}muriyališ katta gank[i]",
+"words": [],
+"mss": [
+[
+"A",
+"II 9",
+"{DUG}KU-KU-UB im-[… ]-li-iš! kat-ta ga-a[n-ki]"
+],
+[
+"B1",
+"II 5",
+"[ ... ] 4/{NINDA}mu-ri-ia-li-iš kat-⸢ta ga-an⸣-k[i]"
+]
+],
+"tr": "Il/elle suspend une cruche ... (et) des/quatre pains muriyali- .",
+"trlang": "FR"
+},
+{
+"n": "46",
+"sec": "§ 12",
+"hl": "",
+"master": "{SÍG}šurita=ya=kan peran arha i[ya]nzi?",
+"words": [],
+"mss": [
+[
+"A",
+"II 10",
+"[{SÍG}šu-ri]-ta-ia-kán pé-ra-an a[r-ha i?-i]a?-an-zi ¬¬¬"
+],
+[
+"B1",
+"II 7",
+"{SÍG}šu-ri-ta-ia-kán pé-ra-an ar-ha ⸢i⸣?-[ ... ] ¬¬¬"
+]
+],
+"tr": "On fait un šurita- devant.",
+"trlang": "FR"
+},
+{
+"n": "47",
+"sec": "§ 13",
+"hl": "",
+"master": "nu ŠA MUNUS {G[}IŠŠÚ.A … {GIŠ}BAN]ŠUR {GIŠ}GANNU[M … {LÚ}p]ātiliš IŠTU MUŠEN HURRI [wahnu(z)zi]",
+"words": [],
+"mss": [
+[
+"--",
+"",
+"nu ŠA MUNUS-TI {GIŠ}ŠÚ.A {GIŠ}BANŠUR šaštan {GIŠ}GA-AN-NU-U[M] harnaūn MUNUS=ya IŠTU MUŠEN HURRI wahnu[zzi]"
+],
+[
+"A",
+"II 12",
+"nu ŠA MUNUS {G[}IŠ _ _ … {GIŠ}BAN]ŠUR {GIŠ}GA-AN-NU-U[M _ _ _ _ _ _ {LÚ}p]a-a-ti-li-iš IŠ-TU ⸢MUŠEN⸣ [ ... ] ¬¬¬"
+],
+[
+"B1",
+"II 8",
+"nu ŠA MUNUS-TI {GIŠ}ŠÚ.A {GIŠ}BANŠUR ša-aš-ta-an [ _ _ _ _ _ ] har-na-ú-un MUNUS-ia IŠ-TU MUŠEN HUR-RI wa-ah-nu-[(uz-)zi] ¬¬¬"
+]
+],
+"tr": "Le patili- fait tourner un oiseau-de-trou au-dessus de la chaise, de la table, de la couche, du support de vase (et) de la chaise à accoucher de la femme.",
+"trlang": "FR"
+},
+{
+"n": "48",
+"sec": "§ 14",
+"hl": "",
+"master": "nu=za=kan MUNUS É.[ŠÀ] anda zurkiya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"II 15",
+"nu-za-kán [ _ _ _ _ _ zu]-úr-ki-ia ši-pa-an-t[i]"
+],
+[
+"B1",
+"II 10",
+"nu-za-kán MUNUS ⸢É⸣.[Š]À an-da zu-úr-ki-[ia] ši-pa-an-ti"
+]
+],
+"tr": "La femme fait dans la chambre une offrande en guise d'offrande de sang zurki-.",
+"trlang": "FR"
+},
+{
+"n": "49",
+"sec": "§ 14",
+"hl": "",
+"master": "nu=za=[ka]n ŠU{MEŠ}=ŠU ārri",
+"words": [],
+"mss": [
+[
+"A",
+"II 16",
+"[ _ _ _ _ _ _ ] a-ar-ri"
+],
+[
+"B1",
+"II 11",
+"nu-za-[ká]n ŠU{MEŠ}-ŠU a-ar-[ri]"
+]
+],
+"tr": "Elle se lave les mains.",
+"trlang": "FR"
+},
+{
+"n": "50",
+"sec": "§ 14",
+"hl": "",
+"master": "n=an harnaui peran anda pehudanzi",
+"words": [],
+"mss": [
+[
+"--",
+"",
+"n=an {LÚ}patiliš harnaui peran anda [pehutezzi]"
+],
+[
+"A",
+"II 17",
+"na-an [ _ _ _ _ _ _ _ _ _ _ _ _ ] ⸢an-da⸣ pé-hu-da-an-zi ¬¬¬"
+],
+[
+"B1",
+"II 12",
+"na-an {LÚ}pa-ti-⸢li-iš⸣ har-na-ú-i pé-ra-an [ ... ] ¬¬¬"
+]
+],
+"tr": "On la mène à la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "51",
+"sec": "§ 15",
+"hl": "",
+"master": "nu 1 MUŠEN.GAL hāriya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"II 18",
+"nu 1 MUŠEN [ ... ši-pa-an-t]i"
+],
+[
+"B1",
+"II 13",
+"nu 1 MUŠEN.GAL ⸢ha-a-ri-ia⸣ ši-pa-an-ti"
+]
+],
+"tr": "Il/elle sacrifie un grand oiseau pour le chemin",
+"trlang": "FR"
+},
+{
+"n": "52",
+"sec": "§ 15",
+"hl": "",
+"master": "1 MUŠEN.GAL=ma hābiya itkalzi[i]a kulamušiya šipanti",
+"words": [],
+"mss": [
+[
+"A",
+"II 20",
+"1 MUŠEN.GAL-ma ha-a-bi-[ia it-kal-zi-ia k]u-la-mu-<ur->ši-ia ši-pa-a[n-ti]"
+],
+[
+"B1",
+"II 13",
+"1 MUŠEN.[GAL-ma] ha-a-bi-ia it-⸢kal-zi-ia⸣ [k]u-la-mur-ši-[ia] [ši-pa-a]n-ti"
+]
+],
+"tr": "et il/elle sacrifie un grand oiseau en guise de habi-, itkalzi- et kulamuši-.",
+"trlang": "FR"
+},
+{
+"n": "53",
+"sec": "§ 15",
+"hl": "",
+"master": "nu harnāin {GIŠ}GAG{HÁ}=ya išh[iya]nzi",
+"words": [],
+"mss": [
+[
+"A",
+"II 20",
+"[nu h]ar-⸢na-a-i-in⸣ {GIŠ}GAG{HÁ}-ia iš-h[i-i]a-[a]n-zi ¬¬¬"
+],
+[
+"B1",
+"II 15",
+"nu har-na-a-⸢in⸣ {GIŠ}GAG{HÁ}-ia [ _ _ _ _ _ ] ¬¬¬"
+]
+],
+"tr": "On l[i]e (ensemble) la chaise à accoucher et les piquets.",
+"trlang": "FR"
+},
+{
+"n": "54",
+"sec": "§ 16",
+"hl": "",
+"master": "nu [{GI]}ŠERIN {GIŠ}paini {GIŠ}ZERTUM IŠTU SÍG SA5 anda išhiyan",
+"words": [],
+"mss": [
+[
+"--",
+"",
+"[nu {GIŠ}iri]ppida IŠTU SÍG SA5 [ ... ]"
+],
+[
+"A",
+"II 22",
+"nu [{GI]}ŠERIN {GIŠ}pa-i-ni {GIŠ}ZÉ-ER-TUM IŠ-TU SÍG SA5 an-da iš-hi-ia-an"
+],
+[
+"B1",
+"II 16",
+"[nu {GIŠ}i-ri-i]p-pí-da IŠ-TU SÍG SA5 [ ... ]"
+]
+],
+"tr": "Le bois de cèdre, le bois de tamaris (et) le bois d’olivier (sont) liés ensemble avec de la laine rouge.",
+"trlang": "FR"
+},
+{
+"n": "54a",
+"sec": "§ 16",
+"hl": "",
+"master": "n=at {LÚ}patiliš dāi",
+"words": [],
+"mss": [
+[
+"A",
+"II 23",
+"na-at {LÚ}pa-⸢ti-li⸣-iš da-a-i"
+]
+],
+"tr": "Le patili- les prend",
+"trlang": "FR"
+},
+{
+"n": "55",
+"sec": "§ 16",
+"hl": "",
+"master": "n=at=kan ANA MUNUS ipulliyaš anda dāi",
+"words": [],
+"mss": [
+[
+"A",
+"II 24",
+"na-at-kán A-NA MUNUS i-pu-ul-li-ia-aš an-da da-a-i"
+],
+[
+"B1",
+"II 17",
+"[na]-at-kán A-NA MUNUS-TI i-p[u-ul-li-ia-aš ... ]"
+]
+],
+"tr": "et il les dépose sur les ipūlliya- de la femme.",
+"trlang": "FR"
+},
+{
+"n": "55a",
+"sec": "§ 16",
+"hl": "",
+"master": "[n=at {LÚ}pati]liš dāi",
+"words": [],
+"mss": [
+[
+"B1",
+"II 18",
+"[ _ _ _ _ _ -]li-iš da-⸢a-i⸣ {Ras.}"
+]
+],
+"tr": "",
+"trlang": "FR"
+},
+{
+"n": "56",
+"sec": "§ 16",
+"hl": "",
+"master": "Ì.DÙG.GA=ya=(š)ši=(š)šan SAG.DU=ŠU lahui",
+"words": [],
+"mss": [
+[
+"A",
+"II 25",
+"Ì.DÙG.GA-ia-aš-ši-iš-ša-an SAG.DU-ŠU la-hu-i"
+],
+[
+"B1+2",
+"II 18",
+"⸢Ì⸣?[. … ] [ ca. 5 signes l]a-⸢a-hu⸣-w[a- … ]"
+]
+],
+"tr": "Il lui verse de l’huile fine sur la tête",
+"trlang": "FR"
+},
+{
+"n": "57",
+"sec": "§ 16",
+"hl": "",
+"master": "ANA QĀTI=ŠU=ya=(š)ši=(š)šan SÍG SA5 hamanki",
+"words": [],
+"mss": [
+[
+"A",
+"II 26",
+"A-NA QA-TI-ŠU-ia-aš-ši-iš-ša-an SÍG SA5 ha-ma-an-ki ¬¬¬"
+],
+[
+"B1+2",
+"II 19/1'",
+"[ … ] x x [ … ] =2') [ … ] [ … ] ¬¬¬"
+]
+],
+"tr": "et à ses mains il attache de la laine rouge.",
+"trlang": "FR"
+},
+{
+"n": "58",
+"sec": "§ 17",
+"hl": "",
+"master": "namma=kan {LÚ}patiliš harnāīn IŠT[U] ⸢{DUG}DÍLIM⸣.GAL IŠTU {GIŠ}ERIN {GIŠ}paini {GIŠ}ZERTUM dāi",
+"words": [],
+"mss": [
+[
+"A",
+"II 28",
+"nam-ma-kán {LÚ}pa-ti-li-iš ⸢har⸣-na-a-i-in IŠ-T[U] ⸢{DUG}DÍLIM⸣.GAL IŠ-TU <<GIŠ>> {GIŠ}ERIN {GIŠ}pa-i-ni {GIŠ}ZÉ-ER-TUM da-a-i"
+],
+[
+"B2",
+"II 21 (",
+"=3') [ ... ] IŠ-TU [ ... ] =4') [ ... ]"
+]
+],
+"tr": "Ensuite, le patili- prend le harnāi- avec le grand récipient DÍLIM (ensemble) avec le bois de cèdre, le bois de tamaris (et) le bois d’olivier.",
+"trlang": "FR"
+},
+{
+"n": "59",
+"sec": "§ 17",
+"hl": "",
+"master": "nu MUNUS KA×U=ŠU šuppiyahhi",
+"words": [],
+"mss": [
+[
+"A",
+"II 30",
+"nu MUNUS KA×U-ŠU šu-up-pí-ia-ah-hi ¬¬¬"
+],
+[
+"B2",
+"II 22 (",
+"=4') [ ... ] ⸢KA×U⸣-ŠÚ [ ... ] =5') [ ... ]"
+]
+],
+"tr": "Il consacre la bouche de la femme.",
+"trlang": "FR"
+},
+{
+"n": "60",
+"sec": "§ 18",
+"hl": "",
+"master": "nu=(š)šan {LÚ}patiliš {DUG}DÍLIM.GAL harnain ANA {GIŠ}GAG{HÁ} šer dāi",
+"words": [],
+"mss": [
+[
+"A",
+"II 31",
+"nu-uš-ša-an {LÚ}pa-ti-li-iš {DUG}DÍLIM.GAL har-na-in A-NA {GIŠ}GAG{HÁ} še-er da-a-i"
+],
+[
+"B2",
+"II 23 (",
+"=5') [ … {LÚ}pa]-⸢ti⸣-li-⸢iš⸣ [ … ]"
+]
+],
+"tr": "Le patili- dépose sur les piquets le grand récipient DÍLIM (et) du harnai-",
+"trlang": "FR"
+},
+{
+"n": "61",
+"sec": "§ 18",
+"hl": "",
+"master": "n=an=kan šer išdapi",
+"words": [],
+"mss": [
+[
+"A",
+"II 32",
+"na-an-kán še-er iš-da-pí"
+],
+[
+"B2",
+"II 24 (",
+"=6') [ ... -ká]n? iš-ta-[ ... ]"
+]
+],
+"tr": "et il couvre cela.",
+"trlang": "FR"
+},
+{
+"n": "62",
+"sec": "§ 18",
+"hl": "",
+"master": "nu MUNUS paizzi harnāui UŠKEN",
+"words": [],
+"mss": [
+[
+"A",
+"II 33",
+"nu MUNUS pa-iz-zi har-na-a-ú-i UŠ-KE-EN"
+],
+[
+"B2",
+"II 25 (",
+"=7') [ ...]-⸢a-ú⸣-i UŠ-KE-[EN]"
+]
+],
+"tr": "La femme va se prosterner (devant) la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "63",
+"sec": "§ 18",
+"hl": "",
+"master": "namma=(š)šan QĀTAM harnāui parā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"II 34",
+"nam-ma-aš-ša-a[n] QA-TAM har-na-a-ú-i pa-ra-a da-a-i"
+],
+[
+"B2",
+"II 26 (",
+"=8') [ … har-na-a-ú]-i QA-TAM da-a-i"
+]
+],
+"tr": "Ensuite, elle place (sa) main en direction de la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "64",
+"sec": "§ 18",
+"hl": "",
+"master": "nam[ma]=aš=za ešari",
+"words": [],
+"mss": [
+[
+"A",
+"II 35",
+"nam-[ma]-aš-za e-ša-ri"
+],
+[
+"B2",
+"II 27 (",
+"=9') [ ... ]"
+]
+],
+"tr": "Ensuite, elle s’assied",
+"trlang": "FR"
+},
+{
+"n": "65",
+"sec": "§ 18",
+"hl": "",
+"master": "nu {LÚ}MUZA=ŠU {LÚ.MEŠ}patilēš {MUNUS.MEŠ}katreš=(š)a pānzi",
+"words": [],
+"mss": [
+[
+"A",
+"II 35",
+"nu {LÚ}MU-ZA-ŠU {LÚ.MEŠ}pa-ti-le-e-e[š] {MUNUS.MEŠ}ka-at-re-eš-ša pa-a-an-zi"
+],
+[
+"B2",
+"II 27 (",
+"=9') [nu {L]}ÚMU-ZA-ŠU {LÚ.MEŠ}pa-ti-[le-e-eš … ]"
+]
+],
+"tr": "et son mari, les (autres) patili- et les femmes katra- s’en vont",
+"trlang": "FR"
+},
+{
+"n": "66",
+"sec": "§ 18",
+"hl": "",
+"master": "n=at ANA MUNUS UŠKENNU",
+"words": [],
+"mss": [
+[
+"A",
+"II 37",
+"na-a[t] A-NA MUNUS UŠ-KE-EN-NU ¬¬¬"
+],
+[
+"B2",
+"II 28 (",
+"=10') [ … U]Š-KE-EN-NU ¬¬¬"
+]
+],
+"tr": "et se prosternent devant la femme.",
+"trlang": "FR"
+},
+{
+"n": "67",
+"sec": "§ 19",
+"hl": "",
+"master": "nu {LÚ}patiliš harnāui peran šiya[izz]i",
+"words": [],
+"mss": [
+[
+"A",
+"II 38",
+"nu {LÚ}pa-ti-li-i[š] {Ras.} har-na-a-ú-i pé-ra-an ši-ia-[iz-z]i"
+],
+[
+"B2",
+"II 29 (",
+"=11') [nu {LÚ}pa-ti-li-i]š har-na-a-ú-i pé-ra-an =12') [ ... ]"
+]
+],
+"tr": "Le patili- sc[el]le (l’entrée se trouvant) devant la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "68",
+"sec": "§ 19",
+"hl": "",
+"master": "{DUG}kappi=ma=(š)šan kuiš harnāūš lahuanza",
+"words": [],
+"mss": [
+[
+"A",
+"II 39",
+"{DUG}kap-pí-ma-aš-ša-an ku-iš har-na-a-ú-uš la-⸢hu-an-za⸣"
+],
+[
+"B2",
+"II 30 (",
+"=12') [{DUG}ka]p-pí-⸢ma⸣-aš-⸢ša-an⸣ ku-iš =13') [ … la-h]u-an-za"
+]
+],
+"tr": "Le harnāi- [qui (est) ve]rsé dans le récipient kappi-,",
+"trlang": "FR"
+},
+{
+"n": "69",
+"sec": "§ 19",
+"hl": "",
+"master": "nu ŠA É.ŠÀ KÁ-aš kuiuš arahza peran 2 {GIŠ}GAG walahzi",
+"words": [],
+"mss": [
+[
+"A",
+"II 40",
+"nu ŠA É.ŠÀ KÁ-aš ku-i-uš a-ra-ah-za pé-ra-an 2 {GIŠ}GAG wa-al-ah-zi"
+],
+[
+"B2",
+"II 31 (",
+"=13') nu É.ŠÀ-ni KÁ-a[š] =14') [a-ra-a]h-za 2 {GIŠ} [GAG]"
+],
+[
+"E",
+"1'",
+"[ … ] x x [ … ] [ … p]é-[r]a-⸢an⸣ 2 {GIŠ}G[AG …]"
+]
+],
+"tr": "les deux piquets qu’il/elle enfonce à l’extérieur devant la porte de la chambre,",
+"trlang": "FR"
+},
+{
+"n": "70",
+"sec": "§ 19",
+"hl": "",
+"master": "nu=(š)šan {DUG}kappin šarā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"II 42",
+"nu-uš-ša-an {DUG}kap-pí-in ša-ra-a da-a-i"
+],
+[
+"E",
+"3'",
+"[ … -a]n {DUG}kap-pí-i-⸢in⸣ [ … ]"
+]
+],
+"tr": "il place par-dessus (cela) le récipient kappi-",
+"trlang": "FR"
+},
+{
+"n": "71",
+"sec": "§ 19",
+"hl": "",
+"master": "[š]er=ma=an=kan išdāpi",
+"words": [],
+"mss": [
+[
+"A",
+"II 43",
+"[š]e-⸢er⸣-ma-an-kán iš-da-a-pí ¬¬¬"
+],
+[
+"E",
+"4'",
+"[ … -m]a-an-kán iš-tap-p[í] ¬¬¬"
+]
+],
+"tr": "et il le couvre.",
+"trlang": "FR"
+},
+{
+"n": "72",
+"sec": "§ 20",
+"hl": "",
+"master": "nu ANA {LÚ.MEŠ}patilēš {MUNUS.MEŠ}katraš=(š)a adanna piyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"II 44",
+"⸢nu⸣ A-NA {LÚ.MEŠ}pa-ti-le-e-eš {MUNUS.MEŠ}ka-at-ra-aš-ša a-da-an-na pí-ia-an-zi"
+],
+[
+"E",
+"5'",
+"[ … ] ⸢A⸣-NA {LÚ}pa-ti-li-ia-aš {MUNUS.MEŠ}kat-r[a-aš-ša] [a-d]a-an-na pí-ia-an-zi"
+]
+],
+"tr": "On donne à manger aux patili- et aux femmes katra-.",
+"trlang": "FR"
+},
+{
+"n": "73",
+"sec": "§ 20",
+"hl": "",
+"master": "n=at=za arha pānzi",
+"words": [],
+"mss": [
+[
+"A",
+"II 45",
+"n[a-a]t-za ar-ha pa-a-an-zi"
+],
+[
+"E",
+"7'",
+"[na-a]t-za ar-ha pa-a-an-zi"
+]
+],
+"tr": "(Puis) ils partent.",
+"trlang": "FR"
+},
+{
+"n": "74",
+"sec": "§ 20",
+"hl": "",
+"master": "mahhan=[m]a nekuz mehur kišari MUL watkuzi",
+"words": [],
+"mss": [
+[
+"A",
+"II 46",
+"ma-ah-ha-an-⸢ma⸣ ne-ku-uz me-hur ki-ša-ri ⸢MUL⸣ wa-at-ku-zi"
+],
+[
+"E",
+"7'",
+"GI[M-an-ma] [ne-k]u-uz me-e-hur ki-ša-ri M[UL _ _ _ _ ]"
+]
+],
+"tr": "Quand c’est la nuit (et qu’)une étoile scintille,",
+"trlang": "FR"
+},
+{
+"n": "75",
+"sec": "§ 20",
+"hl": "",
+"master": "n=ašta {LÚ}patiliš anda paizzi",
+"words": [],
+"mss": [
+[
+"A",
+"II 48",
+"na-aš-ta {LÚ}pa-ti-li-iš an-da p[a-i]z-zi"
+],
+[
+"E",
+"9'",
+"[na-aš-t]a {LÚ}pa-ti-liš an-da pa-i[z-zi]"
+]
+],
+"tr": "le patili- entre",
+"trlang": "FR"
+},
+{
+"n": "76",
+"sec": "§ 20",
+"hl": "",
+"master": "nu harnāui peran kinu[zz]i",
+"words": [],
+"mss": [
+[
+"A",
+"II 49",
+"nu h[ar]-⸢na-a-ú-i⸣ pé-ra-an ki-nu-u[z-z]i ==="
+],
+[
+"E",
+"10'",
+"[nu har-na]-⸢a⸣-ú pé-ra-an gi-n[u-uz-zi]"
+]
+],
+"tr": "et il fait une ouverture devant la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "77",
+"sec": "§ 21",
+"hl": "",
+"master": "n=ašta MUNUS anda pēhute[zzi]",
+"words": [],
+"mss": [
+[
+"A",
+"III 1",
+"na-aš-ta MUNUS an-da pé-e-hu-te-[ez-zi]"
+]
+],
+"tr": "Il mèn[e] la femme à l’intérieur.",
+"trlang": "FR"
+},
+{
+"n": "78",
+"sec": "§ 21",
+"hl": "",
+"master": "n=aš harnāui UŠKE[N]",
+"words": [],
+"mss": [
+[
+"A",
+"III 2",
+"na-aš har-na-a-ú-i UŠ-KE-E[N]"
+]
+],
+"tr": "Elle se prostern[e] (devant) la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "79",
+"sec": "§ 21",
+"hl": "",
+"master": "[namm]a=(š)šan QĀTAM parā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 2",
+"[nam-m]a-aš-ša-an QA-TAM pa-ra-a da-a-i"
+]
+],
+"tr": "[Ens]uite, elle place sa main en direction (de la chaise à accoucher).",
+"trlang": "FR"
+},
+{
+"n": "80",
+"sec": "§ 21",
+"hl": "",
+"master": "n[ašta] IŠTU É.ŠÀ parā uizzi",
+"words": [],
+"mss": [
+[
+"A",
+"III 3",
+"n[a-aš-ta] IŠ-TU É.ŠÀ pa-ra-a ú-iz-zi"
+]
+],
+"tr": "Elle avance en provenance de la chambre",
+"trlang": "FR"
+},
+{
+"n": "81",
+"sec": "§ 21",
+"hl": "",
+"master": "nu {LÚ}[patil]iš É.ŠÀ peran šiyai[z]zi",
+"words": [],
+"mss": [
+[
+"A",
+"III 4",
+"nu {L[}Úpa-ti-l]i-iš É.ŠÀ pé-ra-an ši-ia-i[z]-zi ¬¬¬"
+]
+],
+"tr": "et le [patil]i- scel[l]e (l’entrée) devant la chambre.",
+"trlang": "FR"
+},
+{
+"n": "82",
+"sec": "§ 22",
+"hl": "",
+"master": "[nu=za=ká]n MUNUS {GIŠ}N[Á{HÁ}-a]š ešari",
+"words": [],
+"mss": [
+[
+"A",
+"III 6",
+"[nu-za-ká]n MUNUS {GIŠ}N[Á{HÁ}-a]š e-ša-ri"
+]
+],
+"tr": "La femme s’assied sur la couche.",
+"trlang": "FR"
+},
+{
+"n": "83",
+"sec": "§ 22",
+"hl": "",
+"master": "nu=(š)ši [k]itkar 1 {GIŠ}BANŠUR AD.KID dāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 6",
+"nu-uš-ši [ki]-it-⸢kar⸣ 1 {GIŠ}BANŠUR AD.KID da-a-i"
+]
+],
+"tr": "Il place une table en vannerie à son chevet.",
+"trlang": "FR"
+},
+{
+"n": "84",
+"sec": "§ 22",
+"hl": "",
+"master": "[nam]ma=(š)šan {NINDA}nahitin dāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 8",
+"[nam]-ma-aš-ša-an {NINDA}na-hi-ti-in da-a-i"
+]
+],
+"tr": "[En]suite, il pose par-dessus un pain nahiti-.",
+"trlang": "FR"
+},
+{
+"n": "85",
+"sec": "§ 22",
+"hl": "",
+"master": "[{NINDA}n]ahiti=ma=(š)šan šer {D}30 {D}UTU ⸢Ù⸣ MUL iyanteš",
+"words": [],
+"mss": [
+[
+"A",
+"III 9",
+"[{NINDA}n]a-hi-ti-ma-aš-ša-an še-er {D}30 {D}UTU ⸢Ù⸣ MUL i-ia-an-te-eš ¬¬¬"
+]
+],
+"tr": "Sur le pain nahiti- le dieu Lune, le dieu Soleil [et] une étoile (sont) confectionnés.",
+"trlang": "FR"
+},
+{
+"n": "86",
+"sec": "§ 23",
+"hl": "",
+"master": "[n]=ašta {LÚ}patiliš kuit {GIŠ}ERIN [{GI]}Špaini {GIŠ}ZE[R]TUM IŠTU SÍG SA5 [a]nda išhiyan ANA MUNUS ipulliyaš [a]nda daiš",
+"words": [],
+"mss": [
+[
+"A",
+"III 11",
+"[n]a-aš-ta {LÚ}pa-t[i-l]i-iš ku-it {GIŠ}ERIN [{GI]}Špa-i-ni {GIŠ}ZÉ-E[R]-TUM IŠ-TU SÍG SA5 [a]n-da iš-hi-ia-an A-NA MUNUS i-pu-ul-li-ia-aš [a]n-da da-iš"
+]
+],
+"tr": "Du fait que le patili- avait placé dans les ipulliya- de la femme le bois de cèdre, le bois de tamaris (et) le bois d’olivier (qui avaient été) liés avec de la laine rouge,",
+"trlang": "FR"
+},
+{
+"n": "87",
+"sec": "§ 23",
+"hl": "",
+"master": "n=at=ši=kan arha dāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 14",
+"na-at-ši-kán ar-ha da-a-i"
+]
+],
+"tr": "il les lui retire",
+"trlang": "FR"
+},
+{
+"n": "88",
+"sec": "§ 23",
+"hl": "",
+"master": "[n]=at=šan {NINDA}nahitī katta dāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 15",
+"[n]a-at-ša-an {NINDA}na-hi-ti-i kat-ta da-a-i ¬¬¬"
+]
+],
+"tr": "[e]t les dépose sur le pain nahiti-.",
+"trlang": "FR"
+},
+{
+"n": "89",
+"sec": "§ 24",
+"hl": "",
+"master": "[nu] {LÚ}patiliš {DUG}K[UK]UB GEŠTIN ANA MUNUS pāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 16",
+"[nu] {LÚ}pa-ti-li-iš {DUG}K[U-K]U-UB GEŠTIN A-NA MUNUS pa-a-i"
+]
+],
+"tr": "Le patili- donne à la femme une cruche de vin.",
+"trlang": "FR"
+},
+{
+"n": "90",
+"sec": "§ 24",
+"hl": "",
+"master": "[a]pāš=a=(š)ši 2 MÁŠ.TUR pa[r]ā ēpzi",
+"words": [],
+"mss": [
+[
+"A",
+"III 17",
+"[a]-pa-a-ša-aš-ši 2 MÁŠ.TUR pa-[r]a-a e-ep-zi"
+]
+],
+"tr": "Quant à lui, il brandit vers elle deux chevreaux.",
+"trlang": "FR"
+},
+{
+"n": "91",
+"sec": "§ 24",
+"hl": "",
+"master": "[n]=aš=kan MUNUS IŠTU GEŠTIN [š]ipanti",
+"words": [],
+"mss": [
+[
+"A",
+"III 18",
+"[n]a-aš-kán MUNUS IŠ-TU GEŠTIN [š]i-pa-an-ti"
+]
+],
+"tr": "La femme les dédie avec le vin",
+"trlang": "FR"
+},
+{
+"n": "92",
+"sec": "§ 24",
+"hl": "",
+"master": "[n]=aš=kan {LÚ}patiliš parā pennai",
+"words": [],
+"mss": [
+[
+"A",
+"III 19",
+"[n]a-aš-kán {LÚ}pa-ti-li-iš pa-ra-a pé-en-na-i ¬¬¬"
+]
+],
+"tr": "[p]uis le patili- les emmène.",
+"trlang": "FR"
+},
+{
+"n": "93",
+"sec": "§ 25",
+"hl": "",
+"master": "[n]=aš=šan mahhan KASKAL-šaš hatrešnaš [par]ā ari",
+"words": [],
+"mss": [
+[
+"A",
+"III 20",
+"[n]a-aš-ša-an ma-ah-ha-an KASKAL-ša-aš ha-at-re-eš-na-aš [pa-r]a-a a-ri"
+]
+],
+"tr": "Quand il arrive à la croisée des chemins,",
+"trlang": "FR"
+},
+{
+"n": "94",
+"sec": "§ 25",
+"hl": "",
+"master": "nu 1 MÁŠ.TUR ANA [DINGIR].LÚ{MEŠ} šinapšiyaš [šipa]nti",
+"words": [],
+"mss": [
+[
+"A",
+"III 21",
+"nu 1 MÁŠ.TUR A-NA [DINGIR].LÚ{MEŠ} ši-na-ap-ši-ia-aš [ši-pa-a]n-ti"
+]
+],
+"tr": "il sacrifie un chevreau aux [dieux] masculins du šinapši-",
+"trlang": "FR"
+},
+{
+"n": "95",
+"sec": "§ 25",
+"hl": "",
+"master": "1 MÁŠ.TUR=ma ANA DINGIR.LÚ{MEŠ} URU-LIM [šipa]nti",
+"words": [],
+"mss": [
+[
+"A",
+"III 22",
+"1 MÁŠ.TUR-ma A-NA DINGIR.⸢LÚ⸣{MEŠ} URU-LIM [ši-pa-a]n- ti ¬¬¬"
+]
+],
+"tr": "et il [sac]rifie le (second) chevreau aux dieux masculins de la ville.",
+"trlang": "FR"
+},
+{
+"n": "96",
+"sec": "§ 26",
+"hl": "",
+"master": "[nu {LÚ}pat]iliš EGIR-pa uizzi",
+"words": [],
+"mss": [
+[
+"A",
+"III 24",
+"[nu {LÚ}pa-t]i-li-iš EGIR-pa ú-iz-zi"
+]
+],
+"tr": "Le [pat]ili- revient.",
+"trlang": "FR"
+},
+{
+"n": "97",
+"sec": "§ 26",
+"hl": "",
+"master": "[n=aš P]ĀNI É.ŠÀ UŠKEN",
+"words": [],
+"mss": [
+[
+"A",
+"III 25",
+"[na-aš P]A-NI É.ŠÀ UŠ-KE-EN"
+]
+],
+"tr": "Il se prosterne devant la chambre",
+"trlang": "FR"
+},
+{
+"n": "98",
+"sec": "§ 26",
+"hl": "",
+"master": "ANA MUNUS=ya=aš [UŠK]EN",
+"words": [],
+"mss": [
+[
+"A",
+"III 25",
+"A-NA MUNUS-ia-aš [UŠ-KE]-EN"
+]
+],
+"tr": "et il se [prost]erne (devant) la femme.",
+"trlang": "FR"
+},
+{
+"n": "99",
+"sec": "§ 26",
+"hl": "",
+"master": "nu keldi halzāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 26",
+"nu ke-el-di hal-za-a-i"
+],
+[
+"B1",
+"III 1'",
+"[ ... ]-⸢a-i⸣"
+]
+],
+"tr": "Il crie : « Santé ! »",
+"trlang": "FR"
+},
+{
+"n": "100",
+"sec": "§ 26",
+"hl": "",
+"master": "nu=(š)ši akuwanna piyanzi",
+"words": [],
+"mss": [
+[
+"A",
+"III 27",
+"[nu-uš]-⸢ši⸣ a-ku-wa-an-na pí-ia-an-zi"
+],
+[
+"B1",
+"III 2'",
+"nu-uš-š[i …]"
+]
+],
+"tr": "On lui donne à boire",
+"trlang": "FR"
+},
+{
+"n": "101",
+"sec": "§ 26",
+"hl": "",
+"master": "[n=a]š=za arha paizzi",
+"words": [],
+"mss": [
+[
+"A",
+"III 28",
+"[na-a]š-za ar-ha pa-iz-zi ¬¬¬"
+],
+[
+"B1",
+"III 3'",
+"[na-a]š-za ar-ha ⸢pa⸣-i[z-zi] ¬¬¬"
+]
+],
+"tr": "[et] il part.",
+"trlang": "FR"
+},
+{
+"n": "102",
+"sec": "§ 27",
+"hl": "",
+"master": "lukkatta=ma nu=za MUNUS ārri",
+"words": [],
+"mss": [
+[
+"--",
+"",
+"lukkatta=ma INA U4.3{KAM} {LÚ}pat[iliš] paizzi nu MUNUS punušzi"
+],
+[
+"A",
+"III 29",
+"[lu-u]k-kat-ta-ma nu-za MUNUS a-ar-ri"
+],
+[
+"B1",
+"III 4'",
+"⸢lu-uk-kat-ta⸣-ma I-NA U4.3{KAM} {LÚ}pa-t[i-li-iš] pa-iz-zi nu MUNUS pu-nu-uš-zi"
+]
+],
+"tr": "Le lendemain, la femme se lave.",
+"trlang": "FR"
+},
+{
+"n": "103",
+"sec": "§ 27",
+"hl": "",
+"master": "nu mān MUNUS tešhaz parkuīš",
+"words": [],
+"mss": [
+[
+"A",
+"III 30",
+"[nu] ma-a-an MUNUS te-eš-ha-az pár-ku-i-iš"
+],
+[
+"B1",
+"III 5'",
+"nu ma-a-an [MUNUS] te-eš-hi-it pár-ku-iš"
+]
+],
+"tr": "Si la femme (est) pure en rêve,",
+"trlang": "FR"
+},
+{
+"n": "104",
+"sec": "§ 27",
+"hl": "",
+"master": "[n]=an=kan {LÚ}patiliš harnāui anda pēhutezzi",
+"words": [],
+"mss": [
+[
+"A",
+"III 31",
+"[n]a-an-kán {LÚ}pa-ti-li-iš har-na-a-ú-i an-da pé-e-hu-te-ez-zi ¬¬¬"
+],
+[
+"B1",
+"III 6'",
+"na-an-kán har-na-u-[i] an-da pé-hu-te-ez-zi"
+]
+],
+"tr": "le patili- la mène à la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "105",
+"sec": "§ 27",
+"hl": "",
+"master": "n=aš UŠKEN",
+"words": [],
+"mss": [
+[
+"A",
+"III 33",
+"na-aš UŠ-KE-EN"
+],
+[
+"B1",
+"III 7'",
+"na-aš UŠ-KE-E[N]"
+]
+],
+"tr": "Elle se prosterne",
+"trlang": "FR"
+},
+{
+"n": "106",
+"sec": "§ 27",
+"hl": "",
+"master": "harnāui=ya QĀTAM dāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 33",
+"har-na-a-ú-i-ia QA-TAM da-a-i ¬¬¬"
+],
+[
+"B1",
+"III 8'",
+"har-na-ú-i-ma-aš-ša-an QA-TAM da-a-i ¬¬¬"
+]
+],
+"tr": "et elle place la main (sur) la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "107",
+"sec": "§ 28",
+"hl": "",
+"master": "mān=aš tešhaz UL parkuiš",
+"words": [],
+"mss": [
+[
+"A",
+"III 35",
+"ma-a-na-aš te-eš-ha-az Ú-UL pár-ku-iš"
+],
+[
+"B1",
+"III 9'",
+"ma-a-na-aš te-eš-ha-az-ma Ú-UL pár-ku-i[š]"
+],
+[
+"D",
+"4 '",
+"[ _ _ _ _ _ _ _ -a]z-ma Ú-UL pár-ku-iš"
+]
+],
+"tr": "Si elle n’(est) pas pure en rêve,",
+"trlang": "FR"
+},
+{
+"n": "108",
+"sec": "§ 28",
+"hl": "",
+"master": "n=aš PĀNI KÁ É.ŠÀ UŠKEN",
+"words": [],
+"mss": [
+[
+"A",
+"III 35",
+"n[a-aš PA-NI] KÁ É.ŠÀ UŠ-KE-EN"
+],
+[
+"B1",
+"III 10'",
+"na-aš PA-NI KÁ É.ŠÀ UŠ-KE-EN"
+],
+[
+"D",
+"4'",
+"na-aš P[A- ... ] [ ... ]"
+]
+],
+"tr": "elle se prosterne devant la porte de la chambre",
+"trlang": "FR"
+},
+{
+"n": "109",
+"sec": "§ 28",
+"hl": "",
+"master": "namma=(š)šan ara[hza] harnāui QĀTAM parā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 36",
+"nam-ma-aš-ša-an a-ra-[ah-za] har-na-a-ú-i QA-TAM pa-ra-a [ _ _ _ ]"
+],
+[
+"B1",
+"III 11'",
+"a-ra-ah-zé-ni-ya-aš-ša-an har-na-ú-[i] QA-TAM da-a-i"
+],
+[
+"D",
+"5'",
+"a-ra-ah-zé-na-ia-aš-ša-an [ … QA-TA]M pa-ra-a da-a-i"
+]
+],
+"tr": "et, ensuite, de l’extérieur, elle place la main en direction de la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "110",
+"sec": "§ 28",
+"hl": "",
+"master": "mahhan=ma nekuz MUL [w]atkuzi",
+"words": [],
+"mss": [
+[
+"A",
+"III 38",
+"ma-ah-ha-an-ma ne-ku-uz MUL [wa]-at-ku-zi"
+],
+[
+"B1",
+"III 12'",
+"ma-ah-ha-an-ma ne-k[u-uz _ _ _ _ _ ]"
+],
+[
+"D",
+"6'",
+"GIM-an-ma n[e-ku-uz] [ ... ]"
+]
+],
+"tr": "Quand, la nuit, une étoil[e s]cintille,",
+"trlang": "FR"
+},
+{
+"n": "111",
+"sec": "§ 28",
+"hl": "",
+"master": "n=ašta MUNUS harnāui anda [p]ēhutezzi",
+"words": [],
+"mss": [
+[
+"A",
+"III 39",
+"na-aš-ta MUNUS har-na-a-ú-i an-da [pé]-e-hu-te-ez-zi"
+]
+],
+"tr": "il [e]mmène la femme à la chaise à accoucher.",
+"trlang": "FR"
+},
+{
+"n": "112",
+"sec": "§ 28",
+"hl": "",
+"master": "n=aš harnāui UŠKEN",
+"words": [],
+"mss": [
+[
+"A",
+"III 40",
+"na-aš har-na-a-ú-i UŠ-KE-EN"
+]
+],
+"tr": "Elle se prosterne (devant) la chaise à accoucher",
+"trlang": "FR"
+},
+{
+"n": "113",
+"sec": "§ 28",
+"hl": "",
+"master": "Q[ĀTAM=y]a=(š)šan parā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 40",
+"Q[A-TAM-i]a-aš-ša-an pa-ra-a da-a-i"
+]
+],
+"tr": "et elle place (sa) m[a]in en direction (de la chaise à accoucher).",
+"trlang": "FR"
+},
+{
+"n": "114",
+"sec": "§ 28",
+"hl": "",
+"master": "n=aš=kan parā uizzi",
+"words": [],
+"mss": [
+[
+"A",
+"III 41",
+"na-aš-kán pa-r[a-a] ⸢ú⸣-iz-zi ¬¬¬"
+]
+],
+"tr": "Elle avance.",
+"trlang": "FR"
+},
+{
+"n": "115",
+"sec": "§ 29",
+"hl": "",
+"master": "[nu] {LÚ}patiliš É.ŠÀ [peran šiyai]zzi?",
+"words": [],
+"mss": [
+[
+"A",
+"III 42",
+"[nu] {LÚ}pa-ti-li-iš É.ŠÀ [ … -i]z?-zi?"
+]
+],
+"tr": "Le patili- scelle (l'entrée) devant la chambre.",
+"trlang": "FR"
+},
+{
+"n": "116",
+"sec": "§ 29",
+"hl": "",
+"master": "[ ... ] … {LÚ}patiliš [par]ā dāi",
+"words": [],
+"mss": [
+[
+"A",
+"III 43",
+"[ _ ]x {LÚ}pa-ti-li-iš [pa-ra]-a da-a-i"
+]
+],
+"tr": "] ... le patili- ... prend",
+"trlang": "FR"
+},
+{
+"n": "117",
+"sec": "§ 29",
+"hl": "",
+"master": "[ ... ] KASKAL-ši hatr[eššan]aš",
+"words": [],
+"mss": [
+[
+"A",
+"III 44",
+"[ _ _ _ ] KASKAL-ši ha-at-r[e-eš-ša-n]a?-aš"
+]
+],
+"tr": "] à la croisée des chemins",
+"trlang": "FR"
+},
+{
+"n": "118",
+"sec": "§ 29",
+"hl": "",
+"master": "[ ... ] … [ ... ]-zi",
+"words": [],
+"mss": [
+[
+"A",
+"III 45",
+"[ _ _ _ _ _ ] x x x x [ _ _ _ _ _ ]-zi ¬¬¬"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "119",
+"sec": "§ 30",
+"hl": "",
+"master": "[ ... ] ... É.ŠÀ [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"III 46",
+"[ ... ]x É.ŠÀ [ ... ]"
+]
+],
+"tr": "] la chambre [",
+"trlang": "FR"
+},
+{
+"n": "120",
+"sec": "§ 30",
+"hl": "",
+"master": "[ … ] UŠKEN",
+"words": [],
+"mss": [
+[
+"A",
+"III 46",
+"[ ... ] [ ... ] UŠ-KE-EN"
+]
+],
+"tr": "] il/elle se prosterne.",
+"trlang": "FR"
+},
+{
+"n": "121",
+"sec": "§ 30",
+"hl": "",
+"master": "[ … ]",
+"words": [],
+"mss": [
+[
+"A",
+"III 47",
+"[ … ] ==="
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "122",
+"sec": "§ 31",
+"hl": "",
+"master": "[ ... ]-zi",
+"words": [],
+"mss": [
+[
+"A",
+"IV 1",
+"[ ... ]-zi"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "123",
+"sec": "§ 31",
+"hl": "",
+"master": "[ ... -z]i",
+"words": [],
+"mss": [
+[
+"A",
+"IV 2",
+"[ ... -z]i ¬¬¬"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+},
+{
+"n": "124",
+"sec": "§ 32",
+"hl": "",
+"master": "[ … {L]}Úpatiliš [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"IV 3",
+"[ … {L]}Úpa-ti-li-iš [ ... ]"
+]
+],
+"tr": "] le patili- [",
+"trlang": "FR"
+},
+{
+"n": "125",
+"sec": "§ 32",
+"hl": "",
+"master": "[ ... ] mān [ ... ]",
+"words": [],
+"mss": [
+[
+"A",
+"IV 4",
+"[ ... ] ma-a-an [ ... ]"
+]
+],
+"tr": "] si [",
+"trlang": "FR"
+},
+{
+"n": "126",
+"sec": "§ 32",
+"hl": "",
+"master": "[ … harn]āui",
+"words": [],
+"mss": [
+[
+"A",
+"IV 5",
+"[ … har-n]a-⸢a-ú⸣-i"
+]
+],
+"tr": "] la chaise à accoucher",
+"trlang": "FR"
+},
+{
+"n": "127",
+"sec": "§ 32",
+"hl": "",
+"master": "[ … ] …",
+"words": [],
+"mss": [
+[
+"A",
+"IV 6",
+"[ … ]x"
+],
+[
+"?",
+"",
+"(Lacune)"
+]
+],
+"tr": "] ...",
+"trlang": "FR"
+}
+],
+"notes": {
+"§ 1:1": "La comparaison avec la colonne ii montre qu'il manque 6 ou 7 lignes.",
+"§ 2:2": "Ou -t]a.",
+"§ 2:T1": "v. à l'inacc. 3ème pl.",
+"§ 2:T2": "Accusatif pl.",
+"§ 4:T3": "v. à la 3ème pers.",
+"§ 4:T4": "Un nom au pluriel.",
+"§ 6:T5": "v. à l'inacc. 3ème pl.",
+"§ 6:T6": "v. à l'inacc. 3ème pl.",
+"§ 7:3": "Aucun signe n'est visible dans les deux paragraphes suivants.",
+"§ 7:T7": "v. à l'inacc. 3ème pl.",
+"§ 7:T8": "v. à l'inacc. 3ème pl.",
+"§ 10:4": "Le dernier paragraphe de A i correspond vraisemblablement à ce paragraphe de C mais seul un signe HI y est visible.",
+"§ 11:5": "Cette même variante de B se retrouve à la phrase 57.",
+"§ 11:6": "Une ligne a été érasée après la ligne II 8.",
+"§ 12:7": "Beckman 1983, 88 : {DUG}KU-KU-UB im-[ .",
+"§ 12:8": "Beckman 1983, 88 suggère k[u?-r]a?-an-zi.",
+"§ 13:9": "Lecture de F. Fuscagni après collation de la photographie. Cette lecture est plus convaincante que celle de Beckman 1983, 90 : ša-aš-d]u!-uš.",
+"§ 13:10": "Une ligne a été érasée après la ligne II 14.",
+"§ 13:T9": "La version B indique : « ainsi qu'(au-dessus de) la femme (elle-même). » Le hittite indique mot à mot : « Le patili- fait tourner [les différents objets et la femme] à l'aide d'un oiseau-de-trou », ce qui doit être un raccourci de langage ou une incompréhension d'une expression étrangère (hourrite ?).",
+"§ 14:11": "Le signe KI a été écrit comme un signe DI.",
+"§ 14:T10": "La version B indique : « Le patili- la [mène] à la chaise à accoucher. »",
+"§ 16:12": "L'exemplaire B donne cette indication un peu plus loin (phrase 58a).",
+"§ 18:T11": "Variante dans B : elle place la main sur la chaise à accoucher.",
+"§ 22:13": "Restitution de Beckman 1983, 94.",
+"§ 27:14": "L'exemplaire D ajoute : 1' [ … n]u ma-[ … ] 2' [ … a]n-da p[é- … ] 3' [ … NINDA.Ì].E.DÉ!.A-kán EG[IR-pa? … ].",
+"§ 27:T12": "B : Le lendemain, (c’est-à-dire) le troisième jour, le pat[ili-] va interroger la femme.",
+"§ 27:T13": "D ajoute : D x+1. ...",
+"§ 28:15": "Les versions B et D diffèrent de la version A :",
+"§ 28:T14": "Passage divergeant sur B et D :",
+"§ 29:16": "Restitution de Beckman 1983, 96.",
+"§ 31:T15": "v. à l'inacc. 3ème pers.",
+"§ 31:T16": "v. à l'inacc. 3ème pers.",
+"T1": "v. à l'inacc. 3ème pl.",
+"T2": "Accusatif pl.",
+"T3": "v. à la 3ème pers.",
+"T4": "Un nom au pluriel.",
+"T5": "v. à l'inacc. 3ème pl.",
+"T6": "v. à l'inacc. 3ème pl.",
+"T7": "v. à l'inacc. 3ème pl.",
+"T8": "v. à l'inacc. 3ème pl.",
+"T9": "La version B indique : « ainsi qu'(au-dessus de) la femme (elle-même). » Le hittite indique mot à mot : « Le patili- fait tourner [les différents objets et la femme] à l'aide d'un oiseau-de-trou », ce qui doit être un raccourci de langage ou une incompréhension d'une expression étrangère (hourrite ?).",
+"T10": "La version B indique : « Le patili- la [mène] à la chaise à accoucher. »",
+"T11": "Variante dans B : elle place la main sur la chaise à accoucher.",
+"T12": "B : Le lendemain, (c’est-à-dire) le troisième jour, le pat[ili-] va interroger la femme.",
+"T13": "D ajoute : D x+1. ...",
+"T14": "Passage divergeant sur B et D :",
+"T15": "v. à l'inacc. 3ème pers.",
+"T16": "v. à l'inacc. 3ème pers."
+}
+}

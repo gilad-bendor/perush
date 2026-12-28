@@ -15,7 +15,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **3** `[ ... ]edun?`
   - A 3: `[ ... ]⸢e?⸣-du-un`
 **4** `[ ... ]`
-  - A 4: `[ ... ]2 ¬¬¬`
+  - A 4: `[ ... ] ¬¬¬`
 
 ## § 2'
 

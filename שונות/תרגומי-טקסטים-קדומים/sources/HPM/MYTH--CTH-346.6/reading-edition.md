@@ -28,7 +28,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A 7': `[ ... ]x-al? (Rasur) ša-ra-ta-ar-še-⸢et⸣[ ... ]`
 **10** `[ ... ]`
   - A 8': `[ ... ]x`
-**11** `KILĪLU-wašša=wa iš-[ ... ]1`
+**11** `KILĪLU-wašša=wa iš-[ ... ]`
   - A 8': `KI-LI-LU-wa-aš-ša-wa iš-x[ ... ]`
 **12** `[ ... ta]rḫuwilin {GIŠ}[ ... ]`
   - A 9': `[ ... ta]r-ḫu-u-i-li-in {GIŠ}x[ ... ]`

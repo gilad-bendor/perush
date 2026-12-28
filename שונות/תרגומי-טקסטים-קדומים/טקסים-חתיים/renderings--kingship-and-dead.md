@@ -75,7 +75,7 @@ The reviewer scans notes and intros for the reserved words too: a note may *quot
 | É-*er* "house" (DG); É DINGIR-LIM (NG) | `הבית`; `בית הָאֵלָה` | `מקדש` | |
 | DINGIR GE₆ "the Deity of the Night" | `אֵלַת הַלַּיְלָה`; DINGIR alone `הָאֵלָה` ★ | | Hittite has no gender; the statue gets a woman's and a man's clothing (NG §7): the note says so |
 | *šeḫelliya-* water (Hurrian "pure") | `מי הטוהר` (licensed) | | |
-| *ulihi-*, *zurki*, *keldi*, *šarlatt-*, *dupšaḫi*, *tuḫalzi*, *enumašši-*, *gangati* | transliterated, vocalized, a gloss in the note at the first occurrence | | Hurrian rite names; *ambašši* `שְׂרֵפָה?` (GI, GA) |
+| *ulihi-*, *zurki*, *keldi*, *šarlatt-*, *dupšaḫi*, *tuḫalzi*, *enumašši-*, *gangati* | transliterated, vocalized, a gloss in the note at the first occurrence | | Hurrian rite names; *ambašši* `אַמְבַּשִּׁי` too (GI, GA, NG; until 2026-12-26 `שְׂרֵפָה?`) |
 | EN SÍSKUR | `בעל הטקס` | | |
 | *ēšḫarnu-* "make bloody" | `הכתים בדם` or the like, fixed once | `היזה`, `כיפר` | NG 32: the new god, the wall and the implements smeared, "then the god and the house are holy" – ↔ שמות כט:יב, ויקרא טז:טז–יט, יחזקאל מג:כ |
 | **The oracle and the vows (OA, QV)** | | | |
@@ -236,7 +236,6 @@ KUŠ₇ `רַכָּב`; *mān* in a dream `כאילו`; KI.LÁ.BI ZI-*za daḫ�
 | Unvocalized (regex on the raw line) | Condition (regex on the licence text) | Why |
 |---|---|---|
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:אלה\|האלה)(?![֑-ׇא-ת])` | `dingir ge6\|dingir ge₆\|dingir-l[iaue]m` | the goddess `הָאֵלָה` ("these": write `הללו`) |
-| `(?<![֑-ׇא-ת])[ובלמכש]?(?:האח)(?![֑-ׇא-ת])` | `gunni\|ḫa[aš]š[iaā]` | the hearth `הָאָח` ("the brother") |
 | `(?<![֑-ׇא-ת])[ובלמכש]?(?:שם\|שמים)(?![֑-ׇא-ת])` | `\bd[aā]i\b\|tianzi\|tiyanzi\|\btēḫḫi\|da-a-i\b\|ti-an-zi` | *dai-* "put" `שָׂם` / `שָׂמִים` ("there", "heaven") |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:כס)(?![֑-ׇא-ת])` | `dag\|ḫalmaš` | the Throne `הַכֵּס` |
 | `(?<![֑-ׇא-ת])[ובלמהכש]?(?:מחוץ\|מחוצה)(?![֑-ׇא-ת])` | `walḫ\|walaḫ\|\bgul-\|ra-iṣ` | *walḫ-* `מָחוּץ` / `מְחוּצָה` ("outside") |
@@ -264,7 +263,7 @@ KUŠ₇ `רַכָּב`; *mān* in a dream `כאילו`; KI.LÁ.BI ZI-*za daḫ�
 ## K6. 2026-12-23 harmonization (after Round 11)
 By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew per source word across the corpora. Changed lines:
 - {MUNUS}ENSI `המגידה` (was `השואלת`; the five prayer lines, with their recorded reason at SH 154): DG 13.1, 17.3; TUDITTUM `סיכה` (was `כְּבֵנָה`; the Descents of Ištar and Inana, the Akkadian hymns, AZ, PD), its two trap rows removed: NG 4.1, 8.3, QV A1.10, A1.11.
-- *šarā dā-* "pick up" `הרים` (was `לקח מעלה`; D8, D10, D12): RC 249, BT 5 (D12 272, the preverb restored, keeps `לוקחים [*מעלה*?]`); *wellu-* vocalized, `הַכַּר` (plain `הכר` reads "recognize!"): NG 9.12, 24.4. Confirmed by sense: *karš-* `כרת` (a tree, a vine) / `חתך` (a meadow, a field, an animal).
+- *šarā dā-* "pick up" `הרים` (was `לקח מעלה`; D8, D10, D12): RC 250, BT 5 (D12 272, the preverb restored, keeps `לוקחים [*מעלה*?]`); *wellu-* vocalized, `הַכַּר` (plain `הכר` reads "recognize!"): NG 9.12, 24.4. Confirmed by sense: *karš-* `כרת` (a tree, a vine) / `חתך` (a meadow, a field, an animal).
 
 ## K7. 2026-12-23 harmonization (after Round 12)
 2026-12-23 harmonization (after Round 12): by batch agent S (`../reports/round-12/harmonization-batch-S.md`); one Hebrew per source word across the corpora. Changed lines:
@@ -272,3 +271,9 @@ By batch agent B (`../reports/round-11/harmonization-batch-B.md`); one Hebrew pe
 - *ḫaḫḫal-* `ענף־שיח` of a twig used as a tool (was `זרד`, *waršamma-*'s in the Telipinu myths; `שיח` of the bush itself, SG, TP): RC 253, 259, 262.
 - GAL of an office `ראש` (was `שַׂר`): QV D2.4.
 - Confirmed: *uppa-* `העביר`; *šarā dā-* of a thing on the ground `הרים`.
+
+## K8. 2026-12-26 harmonization (after Round 15)
+2026-12-26 harmonization (after Round 15): by batch agent H (`../reports/round-15/harmonization-batch-H.md`). Changed lines:
+- The base read again: RC 250 and 285 have entries of their own; RC 249 ends at `ואני,`, RC 284 at `[אומרים],`.
+- *penna-* `נָהַג` (was `הסיע`): D10 5, DG 33.6. *kurtali-* `סלסלה` (was `סל`): D12 106, DG 27.6. *ambašši-* `אַמְבַּשִּׁי` (was `שְׂרֵפָה?`): NG 11.10, 14.4, 26.3, 26.12, 26.15.
+- MÁŠ.TUR "with a kid" `בַּגְּדִי` (`בִּגְדִי` is also "my garment"): NG 26.1. The traps for `הָאָח` and `בַּגְּדִי` now stand in the law file's H6, for every Hittite text.

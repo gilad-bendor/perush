@@ -27,7 +27,7 @@ Licence: CC BY-SA 4.0.
 **16** Der älteste Sohn [ ... ]“
 **17** [ ... ] begann, (zum?) Kaufmann zu sprechen:
 **18** „Wer [ ... ],
-**19** gibt der Wurzeln Land (und) Winde [ ... ]1
+**19** gibt der Wurzeln Land (und) Winde [ ... ]
 
 ## § 3'
 
@@ -45,7 +45,7 @@ Licence: CC BY-SA 4.0.
 
 **26** [ ... ]
 **27** [ ... ] solle[n?] ebenso sein!
-**28** [ ... ] seinem Seifenkraut2 [ ... ]
+**28** [ ... ] seinem Seifenkraut [ ... ]
 
 ## § 6''
 
@@ -87,7 +87,9 @@ Licence: CC BY-SA 4.0.
 ## Notes
 
 - § 2':1: Oder -an? Nach Kollation am Foto sieht das Zeichen weder wie -at- noch wie -an- aus.
+- § 2':T1: Unklar, vgl. HEG II 1209. Vielleicht auch als „gibt den [ ... ] und den Wurzeln das Land (und) die Winde“ zu verstehen.
 - § 5'':2: Nach Foto eindeutig Zeichen -kar-.
+- § 5'':T2: Vgl. dazu Haas, Mat.Mag. 2003, 304-306.
 - § 7''':3: Nach Kollation am Foto ist das Zeichen eindeutig -wa- (so wie in der Autographie) und kein -ki-.
 - T1: Unklar, vgl. HEG II 1209. Vielleicht auch als „gibt den [ ... ] und den Wurzeln das Land (und) die Winde“ zu verstehen.
 - T2: Vgl. dazu Haas, Mat.Mag. 2003, 304-306.

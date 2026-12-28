@@ -59,7 +59,7 @@
 "n": "1",
 "sec": "§ 1'",
 "hl": "",
-"master": "[appan=wa=mu=za=kan ēš]1",
+"master": "[appan=wa=mu=za=kan ēš]",
 "words": [],
 "mss": [
 [
@@ -68,23 +68,23 @@
 "[ ... ]"
 ]
 ],
-"tr": "[„Sei hinter mir!1]",
+"tr": "[„Sei hinter mir!]",
 "trlang": "DE"
 },
 {
 "n": "2",
 "sec": "§ 1'",
 "hl": "",
-"master": "[namm]a=wa=du=za=šan?2 ⸢tuk⸣ E[GIR-pa ēšmi]",
+"master": "[namm]a=wa=du=za=šan? ⸢tuk⸣ E[GIR-pa ēšmi]",
 "words": [],
 "mss": [
 [
 "A",
 "Vs. I 1'",
-"[nam-m]a?-⸢wa⸣-du-⸢za-ša3<-an> tu-uk⸣ E[GIR-pa ... ]"
+"[nam-m]a?-⸢wa⸣-du-⸢za-ša<-an> tu-uk⸣ E[GIR-pa ... ]"
 ]
 ],
-"tr": "[Dan]n [bin ich] für dich hi[nter] dir.2",
+"tr": "[Dan]n [bin ich] für dich hi[nter] dir.",
 "trlang": "DE"
 },
 {
@@ -113,7 +113,7 @@
 [
 "A",
 "Vs. I 3'",
-"[ ... {GIŠ}B]AL?.⸢TUR⸣-az4 ḫa-at-ta-ra-a-mi5"
+"[ ... {GIŠ}B]AL?.⸢TUR⸣-az ḫa-at-ta-ra-a-mi"
 ]
 ],
 "tr": "mit [meiner Sp]indel? [aber] steche ich [dich?].",
@@ -132,7 +132,7 @@
 "[ ... ]x-ma-wa-ta an-da ni-ni-ik-mi"
 ]
 ],
-"tr": "[Mit meinem ... ] aber treibe ich dich an.“3",
+"tr": "[Mit meinem ... ] aber treibe ich dich an.“",
 "trlang": "DE"
 },
 {
@@ -155,7 +155,7 @@
 "n": "7",
 "sec": "§ 1'",
 "hl": "",
-"master": "[n=aš6 šarā] tiyat",
+"master": "[n=aš šarā] tiyat",
 "words": [],
 "mss": [
 [
@@ -193,7 +193,7 @@
 [
 "A",
 "Vs. I 6'",
-"[ ... ]⸢{d}⸣el-ku-ni-ir-ša ŠA {d}a-še-er-tum {LÚ}MU-TI4-ŠU7 a-a[r-aš]"
+"[ ... ]⸢{d}⸣el-ku-ni-ir-ša ŠA {d}a-še-er-tum {LÚ}MU-TI4-ŠU a-a[r-aš]"
 ]
 ],
 "tr": "[und er] gel[angte zu] Elkunirša, Ašertus Ehemann.",
@@ -260,7 +260,7 @@
 "[ ... ] ⸢ú⸣-wa-aš"
 ]
 ],
-"tr": "„[Warum] kommst du her?“4",
+"tr": "„[Warum] kommst du her?“",
 "trlang": "DE"
 },
 {
@@ -289,7 +289,7 @@
 [
 "A",
 "Vs. I 9'",
-"ma-a-an-wa-ták-kán8 ŠÀ É-KA9-ya ú-wa-nu-u[n]"
+"ma-a-an-wa-ták-kán ŠÀ É-KA-ya ú-wa-nu-u[n]"
 ]
 ],
 "tr": "„Als ich zu dir und (ins) Innere deines Hauses ka[m],",
@@ -305,10 +305,10 @@
 [
 "A",
 "Vs. I 10'",
-"[_-_-10w]a-mu {d}a-še-er-du-uš DUMU.MUNUS{MEŠ} u-i-ya-at"
+"[_-_-w]a-mu {d}a-še-er-du-uš DUMU.MUNUS{MEŠ} u-i-ya-at"
 ]
 ],
-"tr": "[ ... ] schickte mir Ašertu (ihre) Töchter.5",
+"tr": "[ ... ] schickte mir Ašertu (ihre) Töchter.",
 "trlang": "DE"
 },
 {
@@ -337,7 +337,7 @@
 [
 "A",
 "Vs. I 11'",
-"[ ... Ú-U]L me-em-ma-aḫ-ḫu-un11"
+"[ ... Ú-U]L me-em-ma-aḫ-ḫu-un"
 ],
 [
 "B",
@@ -345,7 +345,7 @@
 "[ ... ]"
 ]
 ],
-"tr": "[Ich aber] sagte [ne]in.6",
+"tr": "[Ich aber] sagte [ne]in.",
 "trlang": "DE"
 },
 {
@@ -366,7 +366,7 @@
 "[a-pa-a-aš-ma-mu-z]a-kán ḫ[a?-la-an-za-at-ta]"
 ]
 ],
-"tr": "Die aber wurde mir böse?7",
+"tr": "Die aber wurde mir böse?",
 "trlang": "DE"
 },
 {
@@ -471,7 +471,7 @@
 "[ ... ḫa-at-t]a-ra-a-⸢mi⸣"
 ]
 ],
-"tr": "mit meiner [Spindel] aber [stec]he ich dich.‘8",
+"tr": "mit meiner [Spindel] aber [stec]he ich dich.‘",
 "trlang": "DE"
 },
 {
@@ -534,7 +534,7 @@
 "[ ... ]"
 ]
 ],
-"tr": "ich selbst [kam] zu dir.9",
+"tr": "ich selbst [kam] zu dir.",
 "trlang": "DE"
 },
 {
@@ -547,7 +547,7 @@
 [
 "A",
 "Vs. I 17'",
-"[{d}a-še-er-du-u]š-wa-za ⸢tu⸣-uk ⸢{LÚ}MU⸣-UT-KA12 mar-ki-ya-[zi]"
+"[{d}a-še-er-du-u]š-wa-za ⸢tu⸣-uk ⸢{LÚ}MU⸣-UT-KA mar-ki-ya-[zi]"
 ],
 [
 "B",
@@ -560,7 +560,7 @@
 "Ende von Vs. I."
 ]
 ],
-"tr": "Ašertu weis[t] dich (in) deiner (Eigenschaft als) Ehemann zurück.10",
+"tr": "Ašertu weis[t] dich (in) deiner (Eigenschaft als) Ehemann zurück.",
 "trlang": "DE"
 },
 {
@@ -576,7 +576,7 @@
 "[ ... DA]M-⸢KA⸣"
 ]
 ],
-"tr": "[ ... ] deine [Fra]u,11",
+"tr": "[ ... ] deine [Fra]u,",
 "trlang": "DE"
 },
 {
@@ -589,7 +589,7 @@
 [
 "A",
 "Vs. I 18'",
-"nu-wa ⸢am13⸣-mu-uk ú-i-⸢iš⸣-ke-ez-⸢zi⸣"
+"nu-wa ⸢am⸣-mu-uk ú-i-⸢iš⸣-ke-ez-⸢zi⸣"
 ]
 ],
 "tr": "sie jammert mich an:",
@@ -640,7 +640,7 @@
 "i-it-wa-ra-an :ša-aš-šu-u-ma-a-i :x-x [ ... DA]M-⸢YA⸣"
 ]
 ],
-"tr": "„Geh und ... [ ... ] sie, [Ašertu], meine [Fra]u!12",
+"tr": "„Geh und ... [ ... ] sie, [Ašertu], meine [Fra]u!",
 "trlang": "DE"
 },
 {
@@ -749,17 +749,17 @@
 [
 "A",
 "Vs. I 25'",
-"nu-uš-ši-kán ZI-za14 an-da ḪUL-u-⸢eš⸣-t[a]"
+"nu-uš-ši-kán ZI-za an-da ḪUL-u-⸢eš⸣-t[a]"
 ]
 ],
-"tr": "wurd[e] in [ihr] die Seele böse.13",
+"tr": "wurd[e] in [ihr] die Seele böse.",
 "trlang": "DE"
 },
 {
 "n": "41",
 "sec": "§ 3'",
 "hl": "",
-"master": "[nu15 MUNUS{ME]}Š taptaruš tittanut",
+"master": "[nu MUNUS{ME]}Š taptaruš tittanut",
 "words": [],
 "mss": [
 [
@@ -781,7 +781,7 @@
 [
 "A",
 "Vs. I 26'",
-"na-aš I-NA MU 7{KAM} ú-i-eš-⸢ke⸣-e[z-zi]16"
+"na-aš I-NA MU 7{KAM} ú-i-eš-⸢ke⸣-e[z-zi]"
 ]
 ],
 "tr": "und sie klag[t] sieben Jahre lang.",
@@ -973,6 +973,11 @@
 "B",
 "",
 "Rs. III bricht ab."
+],
+[
+"?",
+"",
+"Inhaltlich lässt sich nicht entscheiden, wie die Rückseiten IV der Exemplare A und B anzuordnen sind. Da Exemplar B jedoch die kürzeren Kolumnen zu haben scheint, folgt zunächst Exemplar B."
 ]
 ],
 "tr": "[ ... ]",
@@ -998,7 +1003,7 @@
 "n": "55",
 "sec": "§ 7'''",
 "hl": "",
-"master": "[ ... ] ḪUL-ni DAM-SU [DUMU{MEŠ} pāēr18]",
+"master": "[ ... ] ḪUL-ni DAM-SU [DUMU{MEŠ} pāēr]",
 "words": [],
 "mss": [
 [
@@ -1132,7 +1137,7 @@
 [
 "B",
 "Rs. IV 9",
-"[ ... ]-⸢ma⸣-aš-⸢kán⸣ ša-al?19-[ ... ]"
+"[ ... ]-⸢ma⸣-aš-⸢kán⸣ ša-al?-[ ... ]"
 ],
 [
 "B",
@@ -1476,7 +1481,7 @@
 "IŠ-T[U ... ] [ ... ] ⸢:mi⸣-iš-ti-in d[a-a-aš]"
 ]
 ],
-"tr": "Au[s ... ] n[ahm er] den [ ... ]14",
+"tr": "Au[s ... ] n[ahm er] den [ ... ]",
 "trlang": "DE"
 },
 {
@@ -1505,7 +1510,7 @@
 [
 "A",
 "Rs. IV 19",
-"[IŠ-T]U? NÍ.⸢TE⸣-ŠU-š[i-kán ... ] [ ... ]x[ _ ]x-u[š?20 ... ]"
+"[IŠ-T]U? NÍ.⸢TE⸣-ŠU-š[i-kán ... ] [ ... ]x[ _ ]x-u[š? ... ]"
 ],
 [
 "A",
@@ -1525,19 +1530,33 @@
 "§ 1':5": "-ra-a-mi über Rasur.",
 "§ 1':6": "Vgl. Trabazo 2002, 146. Laroche, RHA 26/82, 140: na-aš-kán; allerdings wird nach CHD Š 219b šara tiya- „aufstehen“ nicht mit -kan konstruiert.",
 "§ 1':7": "{d}a-še-er-tum {LÚ}MU-TI4-ŠU über Rasur.",
+"§ 1':T1": "Vgl. CHD L-N 443a: „Get behind me, and I will get behind you.“ Ebenso Beckman, CoS I,1997, 149. Hoffner, Myths2 1998, 90: [„Stay behind me, and I will stay] behind you.“ Anders Haas, Literatur 2006, 214: „Sei du hinter mir (her)! Dann bin auch ich hinter dir (her)!“",
+"§ 1':T2": "Die Doppelung des Personalpronomens dürfte verstärkende Funktion besitzen.",
+"§ 1':T3": "Vgl. CHD L-N 443a: „I will press you down with my 'word', I will pierce(?) you with my little spindle(?)/knife(?), I will rout(?)/remove(?) you.“ mit Hinweis auf ältere Übersetzungen und der Bemerkung, dass die Bedeutung von anda ninik- unklar sei. Beckman, CoS I, 1997, 149, übersetzt anda ninikmi mit „I will stimulate(?) you...“ Haas, Literatur 2006, 214: „Mit meinen Worten werde ich dich bedrängen, mit meiner Spindel werde ich dich ritzen! Mit meinem ... aber werde ich dir auflauern!“ Hoffner, Myths2 1998, 90, ergänzt am Anfang von Kolon 3: „[Else I] will...“",
 "§ 2':8": "-kán über Rasur.",
 "§ 2':9": "-KA- über Rasur.",
 "§ 2':10": "HED 3, 14, ergänzt [kāša-w]a-mu.",
 "§ 2':11": "me-em-ma-aḫ-ḫu-un über Rasur.",
 "§ 2':12": "CHD L-N 189a liest versehentlich: LÚ-UTKA mit einer Übersetzung „A. is impugning(?) your manhood(?).“",
 "§ 2':13": "Teilweise über Rasur.",
+"§ 2':T4": "Vgl. Beckman, CoS I, 1997, 149, und Hoffner, Myths2 1998, 91: „[Why] have you come?“ Ebenso Haas, Literatur 2006, 214: „[Warum] bist du gekommen?“",
+"§ 2':T5": "Vgl. HED 3, 14: „When I came to you and inside your house, lo and behold, Ašertu sent (her) maids to me (with the message):“ Anders Beckman, CoS I, 1997, 149, und Hoffner, Myths2 1998, 91: „When I came into your house, ...“; Haas, Literatur 2006, 214: „Als ich zu dir in dein Haus kam, ...“",
+"§ 2':T6": "Vgl. CHD L-N 261b: „I [re]fused“ mit Hinweis auf Literatur zur Bedeutung von natta mema- und der gelegentlichen Schreibung me/imma-. Vgl. auch CHD L-N 263f. Hier dürfte eine Kontamination von UL mema- und mimma- vorliegen.",
+"§ 2':T7": "So HED 3, 14f. („she threw herself at me (?)“ mit Diskussion. Vgl. CHD L-N 261b: „and she threatened(?) me“ und Haas, Literatur 2006, 214: „Jene aber wurde wütend auf mich“. Melchert (CLuvLex., 46) lässt es unübersetzt.",
+"§ 2':T8": "Vgl. HED 3, 14: „Get behind me, and I'll back you up as well! With my command I shall overpower you, and with my stiletto (?) I shall prick you.“ Siehe oben die Anmerkungen zu den Kola 1-5.",
+"§ 2':T9": "Anders Haas, Literatur 2006, 214: „Nicht bin ich als Bote zu dir gekommen; ich bin zu dir in eigener Sache gekommen.“ Ebenso Hoffner, Myths2 1998, 91: „I did not come to you [in the person] of a messenger; I myself [have come] to you.“ Ähnlich Beckman, CoS I 1997, 149.",
+"§ 2':T10": "Vgl. dazu Beckman, CoS I 1997, 149: „Ašertu ist rejecting your manhood.“ Anders Hoffner, Myths2, 1998, 91: „Ašertu is rejecting you, her own! husband.“",
+"§ 2':T11": "Vgl. zu einer Ergänzung „[Obwohl sie] deine Gema[hlin] (ist),...“ Haas, Literatur 2006, 214; ebenso Hoffner, Myths2, 1998, 91.",
+"§ 2':T12": "HHW 147 schlägt vor: „beschlafe“. Melchert (CLuvLex, 192) lässt eine Deutung offen. Anders Haas, Literatur 2006, 214: „Gehe, empöre sie, ängstige sie und demütige Ašertu, meine Gemahlin!“ Ähnlich Hoffner, Myths2 1998, 91: „Go threaten(?) her.“ Vgl. auch CHD L-N 87b: „Go! Bereave(?) her!“ Vgl. auch die Diskussion in CHD Š 310f.",
 "§ 3':14": "za über Rasur.",
 "§ 3':15": "Laroche, RHA 26/82, 141, schlägt [n=aš ... vor, was aber aufgrund des transitiven Verbs eher unwahrscheinlich ist. Siehe dazu Hoffner – Melchert 2008, 280.",
 "§ 3':16": "HEG III 136 ergänzt: ú-i-eš-⸢ki⸣-[u-wa-an da-a-iš] „[begann zu ] klag[en]“.",
+"§ 3':T13": "Siehe zu diesem Ausdruck Hoffner – Melchert 2008, 367 mit Anm. 13.",
 "§ 6'':17": "So auch Laroche, RHA 26/82, 141.",
 "§ 7''':18": "Ergänzungen nach KUB 36.37 Rs. III 15'ff.",
 "§ 7''':19": "Laroche, RHA 26/82, 142 Anm. 4: ša-r[a?-a?.",
 "§ 10'''':20": "Oder -i[š?.",
+"§ 10'''':T14": ":mišti- ist nach CHD L-N 300a ein Körperteil. Siehe dort auch zu diesem Abschnitt. Siehe auch HED 6, 15, mit Bedeutungsvorschlägen.",
 "T1": "Vgl. CHD L-N 443a: „Get behind me, and I will get behind you.“ Ebenso Beckman, CoS I,1997, 149. Hoffner, Myths2 1998, 90: [„Stay behind me, and I will stay] behind you.“ Anders Haas, Literatur 2006, 214: „Sei du hinter mir (her)! Dann bin auch ich hinter dir (her)!“",
 "T2": "Die Doppelung des Personalpronomens dürfte verstärkende Funktion besitzen.",
 "T3": "Vgl. CHD L-N 443a: „I will press you down with my 'word', I will pierce(?) you with my little spindle(?)/knife(?), I will rout(?)/remove(?) you.“ mit Hinweis auf ältere Übersetzungen und der Bemerkung, dass die Bedeutung von anda ninik- unklar sei. Beckman, CoS I, 1997, 149, übersetzt anda ninikmi mit „I will stimulate(?) you...“ Haas, Literatur 2006, 214: „Mit meinen Worten werde ich dich bedrängen, mit meiner Spindel werde ich dich ritzen! Mit meinem ... aber werde ich dir auflauern!“ Hoffner, Myths2 1998, 90, ergänzt am Anfang von Kolon 3: „[Else I] will...“",

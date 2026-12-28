@@ -10,7 +10,7 @@ Licence: CC BY-SA 4.0.
 **2** Und sich [ ... ] gu[t ... ]
 **3** Auch das Nahe [ ... ] nicht.
 **4** Naḫmizulen [ ... ] sich [ ... ]
-**5** und begann, zu sich selbst [z]u [sprechen]:1
+**5** und begann, zu sich selbst [z]u [sprechen]:
 
 ## § 2'
 
@@ -26,4 +26,5 @@ Licence: CC BY-SA 4.0.
 
 ## Notes
 
+- § 1':T1: Siehe dazu CHD L-N 260b.
 - T1: Siehe dazu CHD L-N 260b.

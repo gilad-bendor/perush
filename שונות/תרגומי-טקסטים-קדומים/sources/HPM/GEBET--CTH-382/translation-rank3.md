@@ -6,28 +6,28 @@ Licence: CC BY-SA 4.0.
 
 ## § 1
 
-**1** Den Wettergott, den Herrn des Himmel (und) der Erde, den König der Götter, haben wir1 angerufen.
-**2** V[o]r ihm [wollen wir] Anstoß und Frevel bek[ennen].2
+**1** Den Wettergott, den Herrn des Himmel (und) der Erde, den König der Götter, haben wir angerufen.
+**2** V[o]r ihm [wollen wir] Anstoß und Frevel bek[ennen].
 **3** Ḫepat aber, die Königin des Himmels, haben wir angerufen.
-**4** Vor (ihr) [wollen wir] den Zorn des Wettergottes lö[sen. ... ].3
-**5** Vor (ihm)4 wollen wir den Zorn des Wettergottes lösen.
-**6** Die Götter der Länder, die Berge, die Flüsse, die Qu[ellen (und) Brunnen ... ]5, Ḫuzzi (und) Ḫutanni haben wir angerufen.
-**7** Vor (ihnen) [wollen wir] den Zorn des Wettergottes l[ösen. ... ].6
-**8** Vor (ihnen)7 wollen wir den Zorn des Wettergottes lösen.
+**4** Vor (ihr) [wollen wir] den Zorn des Wettergottes lö[sen. ... ].
+**5** Vor (ihm) wollen wir den Zorn des Wettergottes lösen.
+**6** Die Götter der Länder, die Berge, die Flüsse, die Qu[ellen (und) Brunnen ... ], Ḫuzzi (und) Ḫutanni haben wir angerufen.
+**7** Vor (ihnen) [wollen wir] den Zorn des Wettergottes l[ösen. ... ].
+**8** Vor (ihnen) wollen wir den Zorn des Wettergottes lösen.
 **9** Himmel (und) Erde haben wir angerufen.
-**10** Der Himmel, d[er] dort [ ... ], [ ... ].8
-**11** Jetzt aber9 befindet sich eben jener Himmel oben.
-**12** Die Erde aber, die dort unten [ ... ], [ ... ].10
+**10** Der Himmel, d[er] dort [ ... ], [ ... ].
+**11** Jetzt aber befindet sich eben jener Himmel oben.
+**12** Die Erde aber, die dort unten [ ... ], [ ... ].
 **13** Der Sonnengott des Himmels, der dort oben im Himmel stand,
-**14** auch jetzt [ ... ] jener [ ... ].11
-**15** Er steh[t] in Zeugenschaft für das Lösen des Zorns des Wettergottes.12
+**14** auch jetzt [ ... ] jener [ ... ].
+**15** Er steh[t] in Zeugenschaft für das Lösen des Zorns des Wettergottes.
 **16** Wir haben [den Sonnengott?] gerufen.
 **17** Vor (ihnen, scil. Erde, Himmel und Sonnengott) wollen wir den Zorn des Wettergottes lösen.
-**18** Die Götter den Göttern [ ... ].13
+**18** Die Götter den Göttern [ ... ].
 **19** Der Sinn des Gottes soll (sich) mit dem Menschen (und) dem Land versöhnen!
 **20** Und [ ... ].
 **21** Jetzt aber schau mit versöhnlichen Augen darauf!
-**22** Ich hier, meine Majestät, Muwatalli, Herr der Länder, [ ... ] m[ache] für sie (scil. für die Länder) eine F[alldarlegun]g.14
+**22** Ich hier, meine Majestät, Muwatalli, Herr der Länder, [ ... ] m[ache] für sie (scil. für die Länder) eine F[alldarlegun]g.
 **23** Der Wettergott, mein Herr, soll es hören!
 **24** Wie ich die Frevel der Länder wieder löse
 **25** [und das] als diesen meinen Fall darleg[e],
@@ -36,53 +36,53 @@ Licence: CC BY-SA 4.0.
 ## § 2
 
 **27** Falls irgendein Gott des Landes den Wettergott erzürnt hat:
-**28** Jetzt aber sollen die Anunnake15(-Gottheiten) den Wettergott [mi]t jene[m] Gott versöhnen!
+**28** Jetzt aber sollen die Anunnake(-Gottheiten) den Wettergott [mi]t jene[m] Gott versöhnen!
 **29** Und (du), Wettergott, schau das Land wieder mit versöhnlichen Augen an!
-**30** Im Inneren des Landes [sollen] (materielles) Gut16, Friede, Güt[e, Wac]hstum, Fülle (und) tarawiya- [entstehen].17
+**30** Im Inneren des Landes [sollen] (materielles) Gut, Friede, Güt[e, Wac]hstum, Fülle (und) tarawiya- [entstehen].
 
 ## § 3
 
 **31** Falls aber Berge, Flüsse, Brunn[en (oder) Qu]ellen den Wettergott irgendwie erzürnt [haben]:
-**32** Jetzt aber sollen die Anun[nake]-Gottheiten den Wettergott mit den Bergen, Flüssen, Br[u]nn[en (und) Quellen] versöhnen.18
+**32** Jetzt aber sollen die Anun[nake]-Gottheiten den Wettergott mit den Bergen, Flüssen, Br[u]nn[en (und) Quellen] versöhnen.
 **33** Und (du), Wettergott, mein Herr, schau das Land wieder [mit] versöhn[lichen Auge]n an!
-**34** [Und] im Inneren des Landes soll desgleichen entstehen.19
+**34** [Und] im Inneren des Landes soll desgleichen entstehen.
 
 ## § 4
 
 **35** Falls irgendeine Gottheit des Landes aber geschädigt (ist)
 **36** und dem Wettergott den Fal[l dargelegt hat]:
 **37** [ ... worüb]er ich, Mu[wattalli,] die Falldarlegung mache,
-**38** der Wettergott, mein Herr, soll den Eid20 hören!21
+**38** der Wettergott, mein Herr, soll den Eid hören!
 **39** Das Land war groß gewesen
 **40** und es ist klei[n geworden].
 **41** [ ... ]
-**42** Wenn ich, meine Majestät, aber die Götter für22 das Land Kummanni benachrichtige,23
+**42** Wenn ich, meine Majestät, aber die Götter für das Land Kummanni benachrichtige,
 **43** [ ... ].
-**44** Und [was] nicht den Regeln24 der Götter entspricht,
+**44** Und [was] nicht den Regeln der Götter entspricht,
 **45** welche Bevölkerung aber (jetzt da) ist
 **46** und [ … ] unter meinem Vater (und) [meinem] Gro[ßvater] war,
-**47** was25 das betrifft, dass ich, meine Majestät, es jetz[t] auf [Holztaf]eln u[nd] Schreibtafeln26 finde,
+**47** was das betrifft, dass ich, meine Majestät, es jetz[t] auf [Holztaf]eln u[nd] Schreibtafeln finde,
 **48** das führe ich aus.
-**49** Und [was] ich [nicht] gemäß den [R]egeln27 [der Gött]er befördert habe,28
+**49** Und [was] ich [nicht] gemäß den [R]egeln [der Gött]er befördert habe,
 **50** das weißt du, Wettergott, mein Herr.
-**51** Auch was ich jeweils den großen greisen Mann29 frage,30
+**51** Auch was ich jeweils den großen greisen Mann frage,
 **52** [wenn] sie dann [(auch nur) eine (weitere)] Regel kennen,
 **53** Und sie sie nennen,
 **54** führe ich sie wirklich aus.
 **55** Während ich jetzt aber das Land besiedele,
-**56** erzeugst du für das Mensch[en ... ].31
-**57** Feld, Flur (und) Wein(garten) aber sollen Wachstum hervorbringen,32
-**58** bis33 das Land wieder in den alten Zustand tritt.
+**56** erzeugst du für das Mensch[en ... ].
+**57** Feld, Flur (und) Wein(garten) aber sollen Wachstum hervorbringen,
+**58** bis das Land wieder in den alten Zustand tritt.
 **59** Auch die Götter des Landes, wie sie es [frü]her gemacht haben,
 **60** ebenso werden sie ihren Platz wieder einnehmen,
 **61** solange ich aber das Land besiedele,
-**62** solange es ...34.
+**62** solange es ....
 **63** Was ich aber danach als Vertrag d[er Gött]er finde,
 **64** das führe ich wirklich aus,
-**65** und es entwickelt sich (auch) weiterhin (so).35
+**65** und es entwickelt sich (auch) weiterhin (so).
 **66** Der Wettergott, mein Herr, soll zu den Göttern [s]prechen!
 **67** Und die Götter sollen mit versöhnlichen Augen das Land anschauen!
-**68** Im Inneren des Landes sollen sie (materielles) Gut, tarawia-36, Frieden, Güte und Wach[stum] schaffen!
+**68** Im Inneren des Landes sollen sie (materielles) Gut, tarawia-, Frieden, Güte und Wach[stum] schaffen!
 
 ## § 5
 
@@ -98,7 +98,7 @@ Licence: CC BY-SA 4.0.
 **75** Jetzt aber mache ich h[ier] es wieder gut.
 **76** Die Städte, die besiedelt (sind),
 **77** die Städte (darunter), die einen šinapši-Tempelraum haben,
-**78** das untersucht37 man.
+**78** das untersucht man.
 **79** [ ... ].
 **80** Wie das Wiederreinigen (ansteht),
 **81** so machen sie sie wieder rein.
@@ -107,9 +107,9 @@ Licence: CC BY-SA 4.0.
 **84** so [machen] sie es wieder [r]ein.
 **85** Wenn (es) aber irgendwelche leeren Städte (gibt),
 **86** die Städte (darunter), die einen šinapši-Tempelraum haben,
-**87** denen [wird] man es [ ... ].38
-**88** Und so39 wird man auch jene gleichermaßen behandeln.
-**89** Falls igendeine einzelne Stadt aber oder (falls) irgendein einzelnes Haus [ ... ]40 schädigt,
+**87** denen [wird] man es [ ... ].
+**88** Und so wird man auch jene gleichermaßen behandeln.
+**89** Falls igendeine einzelne Stadt aber oder (falls) irgendein einzelnes Haus [ ... ] schädigt,
 **90** räche (du), Gott, es an jener einzelnen Stadt (oder an jenem) einzelnen Haus!
 **91** Und jenes [ ... ]!
 **92** Am (ganzen) Land aber räche es nicht!
@@ -117,18 +117,18 @@ Licence: CC BY-SA 4.0.
 
 ## § 7
 
-**94** Falls irgendjemand einen Thron des Wettergottes (oder) einen Kultstein umgeworfen41 hat
+**94** Falls irgendjemand einen Thron des Wettergottes (oder) einen Kultstein umgeworfen hat
 **95** oder irgendjemand eine reine Quelle verstopft hat,
 **96** [ ... !]
 **97** (Dann) werde ich es wieder gut machen.
-**98** Was ich aber (als Vertrag)42 nicht finde,
+**98** Was ich aber (als Vertrag) nicht finde,
 **99** (d.h.) ich finde es nicht auf den Schreibtafeln,
 **100** [da]s wird mir der große greise Mann sagen.
 **101** Gott, kläre mir diese Angelegenheit durch einen Traum!
 **102** Ich hi[er] mache (gerade) [ ... ] wieder gut .
 **103** Das Wort des Gottes führe ich (gerade) aus.
 **104** Und (du), Wettergott, mein Herr, [schau das Land wieder mit gütigen Augen an!]
-**105** [Im Inneren des Landes sollen] (materielles) Gut, Frieden, Güte, tar[ā]wi[y]a- und Wachstum [entstehen]!43
+**105** [Im Inneren des Landes sollen] (materielles) Gut, Frieden, Güte, tar[ā]wi[y]a- und Wachstum [entstehen]!
 
 ## § 8
 
@@ -147,11 +147,11 @@ Licence: CC BY-SA 4.0.
 
 **113** Falls irgendwelche (Leute) aber Waisenkinder geben, [ ... ]
 **114** und er dem Šarruma den Fall dargelegt hat,
-**115** Šarruma aber dem Wettergott [den Fall dargelegt hat]:44
+**115** Šarruma aber dem Wettergott [den Fall dargelegt hat]:
 **116** Sie werden es [wie]der gut machen.
 **117** Was aber verloren (ist) [und ... ],
 **118** auch dann werden sie (es) wieder gut machen.
-**119** Falls es [das Haus] eines Armen [ ... ],45
+**119** Falls es [das Haus] eines Armen [ ... ],
 **120** (dann) räche (du), Wettergott, mein Herr, es an jenem Haus!
 **121** Am (ganzen) Land aber [sollst du] es nicht [rächen]!
 
@@ -164,24 +164,24 @@ Licence: CC BY-SA 4.0.
 
 ## § 12'
 
-**126** Falls er46 diese guten Worte des Landes Kummanni (weiter/hin)gegeben hat,47
+**126** Falls er diese guten Worte des Landes Kummanni (weiter/hin)gegeben hat,
 **127** sei es, dass er sie [ge-...-t hat],
 **128** oder der Gottheit (der Stadt) Arušna zugerufen hat:
-**129** Jetzt hier in jener Angelegenheit des Vaters des Köni[gs] räche [ ... ]!48
+**129** Jetzt hier in jener Angelegenheit des Vaters des Köni[gs] räche [ ... ]!
 **130** Auch das arawanna-Opfer der Gottheit der Stadt Arušna werden sie libieren
 **131** und [sie werden] es [ ... ].
 **132** Weil wir aber (nur) Menschen (sind):
 **133** Welche Worte wir wissen,
-**134** [die sind] un[s] aus dem Mund [gekommen].49
+**134** [die sind] un[s] aus dem Mund [gekommen].
 **135** Welche (Worte) wir nicht wissen,
 **136** welche uns nicht aus dem Munde gekommen sind
-**137** und welche [ ... ],50
-**138** die sollen die Anunnake-Gottheiten in der dunklen Erde suchen!51
-**139** Es [ ... ] während dieses Tages52 [ ... ],
+**137** und welche [ ... ],
+**138** die sollen die Anunnake-Gottheiten in der dunklen Erde suchen!
+**139** Es [ ... ] während dieses Tages [ ... ],
 **140** und es soll gelöst werden!
-**141** Und der Wettergott, mein Herr, [soll] das Land von Kummanni [wieder] mit gütigen Aug[en] anschauen!53
+**141** Und der Wettergott, mein Herr, [soll] das Land von Kummanni [wieder] mit gütigen Aug[en] anschauen!
 **142** Wie der Wettergott uns zum Guten die Brüste der Mutter gefüllt [ ... , ... ]!
-**143** Wie wir aber Gesättigte mit kaltem Wasser (sind),54
+**143** Wie wir aber Gesättigte mit kaltem Wasser (sind),
 **144** [ebenso sollst (du)] Wettergott, mein Herr, [ ... ]!
 **145** Und es soll eine Sättigung des Mensch[e]n sein!
 **146** Für den Wettergott aber, meinen Herrn, soll es [eine Sache der Preisung sein]!
@@ -194,7 +194,7 @@ Licence: CC BY-SA 4.0.
 **150** Die erste Tafel des Vortrags der Falldarlegung vor dem Wettergott,
 **151** sie (ist) für die Majestät [ ... vo]llst[än]dig fertiggestellt.
 **152** Beendet.
-**153** Hand des Lūrma55, des jungen Opferschauers, Ausge[bildeter des ... ], Sohn des Aki-Tešup.
+**153** Hand des Lūrma, des jungen Opferschauers, Ausge[bildeter des ... ], Sohn des Aki-Tešup.
 
 ## Notes
 

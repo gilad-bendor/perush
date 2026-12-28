@@ -21,12 +21,12 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **4** `[ ... ] war-[ ... ]`
   - A re. Kol. 2': `[ ... ] wa-ar-x[ ... ]`
 **5** `n=at akku-[ ... ]`
-  - A re. Kol. 4': `na-at ⸢ak-ku⸣-x1[ ... ] ¬¬¬`
+  - A re. Kol. 4': `na-at ⸢ak-ku⸣-x[ ... ] ¬¬¬`
 
 ## § 3''
 
 **6** `GIM-an=ma=an {d}[ ... ]`
-  - A re. Kol. 5': `GIM-an-ma-an {d}G[IŠ?2.GIM.MAŠ?... ]`
+  - A re. Kol. 5': `GIM-an-ma-an {d}G[IŠ?.GIM.MAŠ?... ]`
 **7** `nu=šmaš {d}GIŠ.GIM.MA[Š-uš ... ]`
   - A re. Kol. 6': `nu-uš-ma-aš {d}GIŠ.GIM.MA[Š-uš ... ]`
 **8** `[ ... ] UR.SAG-in ÉRIN{MEŠ} [ ... ]`

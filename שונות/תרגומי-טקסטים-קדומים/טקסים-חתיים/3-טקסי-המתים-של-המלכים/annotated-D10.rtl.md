@@ -34,8 +34,8 @@
 
 ### 5
 `nu aggalan naš[šu 1?-ŠU naš]ma 3-ŠU pennāi`
-> ותלם או [פעם אחת? או] שלוש פעמים מסיע.
-- **פירוק:** `nu aggalan` – aggala- "furrow", acc. ("ותלם"); `naš[šu 1?-ŠU naš]ma 3-ŠU` – "either once or three times" ("או פעם אחת או שלוש פעמים"); `pennāi` – penna- "drive (away)", pres. 3sg ("מסיע").
+> ותלם או [פעם אחת? או] שלוש פעמים נוהג (בה).
+- **פירוק:** `nu aggalan` – aggala- "furrow", acc. ("ותלם"); `naš[šu 1?-ŠU naš]ma 3-ŠU` – "either once or three times" ("או פעם אחת או שלוש פעמים"); `pennāi` – penna- "drive (away)", pres. 3sg ("נוהג"); (בה) – במחרשה שבמשפט הקודם.
 - **הערות:** החריש נעשה כאן בממש ובקצרה: תלם, פעם אחת או שלוש. שור חרישה הוא גם הבהמה הראשונה שמקריבים בטקס (D1 7).
 
 ### 6

@@ -46,7 +46,7 @@
 [
 "A",
 "Vs. I 1'",
-"[ ... ] ⸢te?⸣-pa-⸢u-e?⸣-⸢eš-ke⸣-eḫ-ḫa-a-ri1"
+"[ ... ] ⸢te?⸣-pa-⸢u-e?⸣-⸢eš-ke⸣-eḫ-ḫa-a-ri"
 ]
 ],
 "tr": "Ich werde gering [ ... ]",
@@ -94,7 +94,7 @@
 [
 "A",
 "Vs. I 3'",
-"[ ... ] DINGIR{MEŠ}-aš at-ta-aš LÚ?2-aš (Rasur) ḫa-aš-ta"
+"[ ... ] DINGIR{MEŠ}-aš at-ta-aš LÚ?-aš (Rasur) ḫa-aš-ta"
 ]
 ],
 "tr": "Der Vater der Götter (und?) der Menschen zeugte [ ... ]",
@@ -254,7 +254,7 @@
 [
 "A",
 "Vs. I 10'",
-"[ ... ] ḫa-at-ta-a3-tar pí-i-e-er"
+"[ ... ] ḫa-at-ta-a-tar pí-i-e-er"
 ]
 ],
 "tr": "[ ... ] gaben [ ... ] Verstand.",
@@ -273,7 +273,7 @@
 "ḫar-mi-ma-at [ ... ] GALGA-tar-ra"
 ]
 ],
-"tr": "Ich habe sie aber, [ ... ] und Verstand.1",
+"tr": "Ich habe sie aber, [ ... ] und Verstand.",
 "trlang": "DE"
 },
 {
@@ -382,6 +382,7 @@
 "§ 1':1": "So liest auch Neu, StBoT 5, 1968, 172.",
 "§ 1':2": "Nach Kollation am Foto wohl über Rasur.",
 "§ 2':3": "Lesung des Zeichens -a- nach Kollation am Foto; es ist in der Autographie vergessen.",
+"§ 2':T1": "Vgl. Kolon 19.",
 "T1": "Vgl. Kolon 19."
 }
 }

@@ -53,7 +53,7 @@
 "⸢nu⸣ x [ … ]"
 ]
 ],
-"tr": "Und1 [ ... ].",
+"tr": "Und [ ... ].",
 "trlang": "DE"
 },
 {
@@ -76,7 +76,7 @@
 "n": "3",
 "sec": "§ 1'",
 "hl": "",
-"master": "kinuna1=tta [ … ]",
+"master": "kinuna=tta [ … ]",
 "words": [],
 "mss": [
 [
@@ -149,7 +149,7 @@
 "nu ŠA DUMU.MUNUS.GAL kar-tim-mi-ya-a[t-ta-an … ]"
 ]
 ],
-"tr": "Den Zor[n] auf die 'Große Tochter'2 [ ... ].",
+"tr": "Den Zor[n] auf die 'Große Tochter' [ ... ].",
 "trlang": "DE"
 },
 {
@@ -165,7 +165,7 @@
 "nu-za zi-ik DINGIR-LUM a-pé-el ŠA [{GU4}ÁB.NIGA ... ] {UZU}Ì e-et"
 ]
 ],
-"tr": "Iss DU3, Gottheit, von jener [Kuh (und) jenem Schaf] das Fett!4",
+"tr": "Iss DU, Gottheit, von jener [Kuh (und) jenem Schaf] das Fett!",
 "trlang": "DE"
 },
 {
@@ -249,7 +249,7 @@
 "nu m[a]-⸢a⸣-[an … ] [ … ŠA] ⸢{f}⸣ta-wa-an-n[a-an-na … ]"
 ]
 ],
-"tr": "Für den Fall, dass du, Gottheit, meine Herrin!,5 irgendetwas Böses gegen MICH, d[ie 'Große Tochter'], (ver)suchst,",
+"tr": "Für den Fall, dass du, Gottheit, meine Herrin!, irgendetwas Böses gegen MICH, d[ie 'Große Tochter'], (ver)suchst,",
 "trlang": "DE"
 },
 {
@@ -270,7 +270,7 @@
 "[ … am]-me-el :tar-pa-⸢a⸣-[aš-ša-an … ] [ … ]"
 ]
 ],
-"tr": "habe ich zu dir dort6 mein Substit[ut] (in) geschmückt(em Zustand) geschickt:",
+"tr": "habe ich zu dir dort mein Substit[ut] (in) geschmückt(em Zustand) geschickt:",
 "trlang": "DE"
 },
 {
@@ -312,7 +312,7 @@
 "[ … ]"
 ]
 ],
-"tr": "Es (ist) rein, jenes7!",
+"tr": "Es (ist) rein, jenes!",
 "trlang": "DE"
 },
 {
@@ -331,6 +331,11 @@
 "B",
 "5'",
 "[m]i-iš-ri-⸢wa-an⸣-[za … ]"
+],
+[
+"?",
+"",
+"Text in Exemplar B bricht ab."
 ]
 ],
 "tr": "Es (ist) glänzend, jenes!",
@@ -391,7 +396,7 @@
 "[ … ] [ … ]"
 ]
 ],
-"tr": "Gottheit, meine Herrin!,8 sieh jenem entgegen!",
+"tr": "Gottheit, meine Herrin!, sieh jenem entgegen!",
 "trlang": "DE"
 },
 {
@@ -412,7 +417,7 @@
 "[ _ P]A-NI DINGIR-⸢LIM⸣ EN-YA ⸢ka⸣-[a-aš … ]"
 ]
 ],
-"tr": "Vor (dir,) der Gottheit, meiner Herrin!,9 soll sich diese Frau10 drehen!",
+"tr": "Vor (dir,) der Gottheit, meiner Herrin!, soll sich diese Frau drehen!",
 "trlang": "DE"
 },
 {
@@ -446,7 +451,7 @@
 [
 "A",
 "Vs. 16'",
-"na-an ke-e-ez2 GIG-za TI-nu-ut"
+"na-an ke-e-ez GIG-za TI-nu-ut"
 ],
 [
 "C",
@@ -475,7 +480,7 @@
 "[ … a]r-ḫa nam-ma ti-it-t[a-nu-ut]"
 ]
 ],
-"tr": "Jene11 Krankheit entferne wieder von ihr!",
+"tr": "Jene Krankheit entferne wieder von ihr!",
 "trlang": "DE"
 },
 {
@@ -509,15 +514,20 @@
 [
 "A",
 "Vs. 18'",
-"nu ú-ez-zi DUMU.MUNUS.GAL zi-la3-ti-ya tu-uk DINGIR-LAM wa-al-li-iš-ke-ez-zi"
+"nu ú-ez-zi DUMU.MUNUS.GAL zi-la-ti-ya tu-uk DINGIR-LAM wa-al-li-iš-ke-ez-zi"
 ],
 [
 "C",
 "5'",
 "[ … zi-l]a-⸢ti-ya tu-uk DINGIR-LAM⸣ w[a-al-li-iš-ke-ez-zi]"
+],
+[
+"?",
+"",
+"Text in Exemplar C bricht ab."
 ]
 ],
-"tr": "Und später12, in Zukunft, wird die 'Große Tochter' DICH, die Gottheit, rühmen13",
+"tr": "Und später, in Zukunft, wird die 'Große Tochter' DICH, die Gottheit, rühmen",
 "trlang": "DE"
 },
 {
@@ -533,7 +543,7 @@
 "ŠUM-an-na tu-e-el-pát ŠA DINGIR-LAM me-mi-iš-ke-ez-zi ¬¬¬"
 ]
 ],
-"tr": "und DEINEN14, der Gottheit, Namen wird sie nennen.",
+"tr": "und DEINEN, der Gottheit, Namen wird sie nennen.",
 "trlang": "DE"
 },
 {
@@ -549,7 +559,7 @@
 "I-NA {URU}ša-mu-u-ḫa ku-wa-pí tu-uk {d}le-el-wa-ni-in {f}kaš-šu-li-ya-wi5-aš tu-e-el GÉME-TUM Ù-az a-uš-ta"
 ]
 ],
-"tr": "Als damals15 in Šamuḫa Gaššuliyawia, deine Dienerin, DICH, Lelwani, im Traum sah,",
+"tr": "Als damals in Šamuḫa Gaššuliyawia, deine Dienerin, DICH, Lelwani, im Traum sah,",
 "trlang": "DE"
 },
 {
@@ -565,7 +575,7 @@
 "nu tu-uk A-NA DINGIR-LIM a-pé-e-da-aš UD{KAM.ḪI.A}-aš [{f}]kaš-šu-la-wi5-aš tu-e-el GÉME-TUM SÍSKUR Ú-UL ku-it-ki pé-eš-ta"
 ]
 ],
-"tr": "gab Gaššuliyawia, deine Dienerin, DIR, der Gottheit, in jenen Tagen kein Opfer.16",
+"tr": "gab Gaššuliyawia, deine Dienerin, DIR, der Gottheit, in jenen Tagen kein Opfer.",
 "trlang": "DE"
 },
 {
@@ -692,7 +702,7 @@
 "[ … ] [ … ]"
 ]
 ],
-"tr": "Welche für [ ... ihre Pers]on festgelegt (sind),17",
+"tr": "Welche für [ ... ihre Pers]on festgelegt (sind),",
 "trlang": "DE"
 },
 {
@@ -713,7 +723,7 @@
 "[ … w]a-ar-nu-wa-[an-zi … ] ¬¬¬"
 ]
 ],
-"tr": "schickte sie [ ... zum V]erbrennen.18",
+"tr": "schickte sie [ ... zum V]erbrennen.",
 "trlang": "DE"
 },
 {
@@ -729,9 +739,19 @@
 "[ … {f}kaš-š]u-⸢la-wi5-aš tu-e-el⸣ GÉME-TUM [ … ] [ … ]-aš-ta"
 ],
 [
+"?",
+"",
+"Vorderseite von Exemplar A bricht ab."
+],
+[
 "E",
 "6'",
 "[ … x DINGIR-LU]M {f}kaš-šu-la-wi5-aš?] [ … UDU.“SÍ]G+MUNUS“ U[Z6 … ]"
+],
+[
+"?",
+"",
+"Text in Exemplar E bricht ab."
 ]
 ],
 "tr": "[ ... , Gotthei]t, [ ... ]-te Gaššuliyawia, deine Dienerin, [ein weibliches Schaf], eine Z[iege ... ].",
@@ -773,7 +793,7 @@
 "n": "40",
 "sec": "§ 6''",
 "hl": "",
-"master": "[ … ap]ūn [ … kartimmiya]ddan kāš [{GU4}ÁB.NIG]A UDU.“SÍG+MUNUS“ NIGA [ ... d]andu4",
+"master": "[ … ap]ūn [ … kartimmiya]ddan kāš [{GU4}ÁB.NIG]A UDU.“SÍG+MUNUS“ NIGA [ ... d]andu",
 "words": [],
 "mss": [
 [
@@ -816,7 +836,7 @@
 [
 "A",
 "Rs. 9'",
-"[ … ] a-pa-a-at e!-ku!5"
+"[ … ] a-pa-a-at e!-ku!"
 ],
 [
 "D",
@@ -824,7 +844,7 @@
 "[ … ] [ … ku]-⸢e⸣"
 ]
 ],
-"tr": "Jenes [Blut19] trinke",
+"tr": "Jenes [Blut] trinke",
 "trlang": "DE"
 },
 {
@@ -885,6 +905,11 @@
 "D",
 "5'",
 "[ … tu-e-e]l ⸢A-NA DINGIR⸣-LIM [ … ] [ … ] x [ … ]"
+],
+[
+"?",
+"",
+"Text in Exemplar D bricht ab."
 ]
 ],
 "tr": "[ ... schickte Gaššuliyaw]iya hier, deine Dienerin, diese Frau zu deiner Götterstatue.",
@@ -903,7 +928,7 @@
 "⸢IŠ⸣-TU {TÚG}NÍG.LÁM{MEŠ} wa-aš-ši-ya-at"
 ]
 ],
-"tr": "Mit kostbaren Gewändern kleidete sie20 (sie)",
+"tr": "Mit kostbaren Gewändern kleidete sie (sie)",
 "trlang": "DE"
 },
 {
@@ -951,7 +976,7 @@
 "nu-ut-ta ka-a-aš MUNUS-TUM pé-di ar-ta-ru"
 ]
 ],
-"tr": "(dann) soll dir diese Frau an (ihrer) Stelle stehen!21",
+"tr": "(dann) soll dir diese Frau an (ihrer) Stelle stehen!",
 "trlang": "DE"
 },
 {
@@ -967,7 +992,7 @@
 "DINGIR-LIM-ma-kán EN-YA ir-ma-an A-NA {f}kaš-šu-li-ya-wi5-ya EGIR-an ar-ḫa nam-ma kar-aš ¬¬¬"
 ]
 ],
-"tr": "(Du) Gottheit, aber, meine Herrin!,22 beseitige der Gaššuliyawia die Krankheit wieder!",
+"tr": "(Du) Gottheit, aber, meine Herrin!, beseitige der Gaššuliyawia die Krankheit wieder!",
 "trlang": "DE"
 },
 {
@@ -980,10 +1005,10 @@
 [
 "A",
 "Rs. 18'",
-"[a]r-ḫa-ya-an-ma-at-ta ⸢tu⸣-e-el A-NA DINGIR-LIM {f}kaš-šu-li-ya-wi5-aš tu-el GÉME-TUM na[m-m]a6 IŠ-TU {GU4}ÁB.NIGA UDU.NIGA NINDA KAŠ.GEŠTIN-ya aš-šu-li up-pé-eš-ta"
+"[a]r-ḫa-ya-an-ma-at-ta ⸢tu⸣-e-el A-NA DINGIR-LIM {f}kaš-šu-li-ya-wi5-aš tu-el GÉME-TUM na[m-m]a IŠ-TU {GU4}ÁB.NIGA UDU.NIGA NINDA KAŠ.GEŠTIN-ya aš-šu-li up-pé-eš-ta"
 ]
 ],
-"tr": "[G]esondert23 aber schickte dir zu deiner Götterstatue Gaššuliyawia, deine Dienerin, mit der fetten Kuh (und) dem fetten Schaf fe[rn]er Brot und Bier zum Wohle.",
+"tr": "[G]esondert aber schickte dir zu deiner Götterstatue Gaššuliyawia, deine Dienerin, mit der fetten Kuh (und) dem fetten Schaf fe[rn]er Brot und Bier zum Wohle.",
 "trlang": "DE"
 },
 {
@@ -1028,7 +1053,7 @@
 [
 "A",
 "Rs. 22'",
-"na-an e-de!-ez7 GIG-za TI-nu-ut8"
+"na-an e-de!-ez GIG-za TI-nu-ut"
 ]
 ],
 "tr": "Aus jener Krankheit lass sie zum Leben erstehen!",
@@ -1047,7 +1072,7 @@
 "na-at-ši ⸢kar⸣-ša-at-ti nam-ma da-a-i"
 ]
 ],
-"tr": "Beseitige sie (die Krankheit) ihr wieder!24",
+"tr": "Beseitige sie (die Krankheit) ihr wieder!",
 "trlang": "DE"
 },
 {
@@ -1079,7 +1104,7 @@
 "nam-ma ⸢ú-ez⸣-zi {f}kaš-šu-li!-ya-wi5-ya-aš zi-⸢la⸣-ti-ya tu-uk DINGIR-LAM wa-al-li-⸢iš⸣-ke-ez-zi"
 ]
 ],
-"tr": "Dann wird später25, in der Zukunft, Gaššuliyawia DICH, die Gottheit, rühmen",
+"tr": "Dann wird später, in der Zukunft, Gaššuliyawia DICH, die Gottheit, rühmen",
 "trlang": "DE"
 },
 {
@@ -1095,7 +1120,7 @@
 "ŠUM!-an-n[a] t[u-e-el-pát] ŠA DINGIR-LIM me-mi-iš-ke-⸢ez⸣-zi ==="
 ]
 ],
-"tr": "[und] D[EINEN26], der Gottheit, Namen wird sie nennen.",
+"tr": "[und] D[EINEN], der Gottheit, Namen wird sie nennen.",
 "trlang": "DE"
 }
 ],

@@ -28,3 +28,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 6: `[ ... k]u-i-e-eš [ ... ]`
 **7** `[ ... ]`
   - A Vs. 7: `[ ... ] x [ ... ]`
+  - ? : `Text bricht ab.`

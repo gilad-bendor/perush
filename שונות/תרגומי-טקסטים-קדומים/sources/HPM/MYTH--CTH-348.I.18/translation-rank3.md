@@ -10,7 +10,7 @@ Licence: CC BY-SA 4.0.
 **2** [ ... ] wen[d?- ... ]
 **3** [ ... ] zu Ḫed[ammu ... ]
 **4** [ ... ]
-**5** [ ... ] verschwind[-?1 ... ]
+**5** [ ... ] verschwind[-? ... ]
 
 ## § 2'
 
@@ -19,4 +19,5 @@ Licence: CC BY-SA 4.0.
 ## Notes
 
 - § 1':1: -iz- nach Kollation am Foto unwahrscheinlich.
+- § 1':T1: Vgl. CHD L-N 293ff. s.v. merr-, mirr-, mar-.
 - T1: Vgl. CHD L-N 293ff. s.v. merr-, mirr-, mar-.

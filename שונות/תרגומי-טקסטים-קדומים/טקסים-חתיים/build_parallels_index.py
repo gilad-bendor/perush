@@ -3,12 +3,12 @@
 
   python3 -I -B build_parallels_index.py
 
-1. For every annotated file of the five projects (PROJECTS) it reads the הקבלה bullets and writes one row per tagged
+1. For every annotated file of the nine projects (PROJECTS) it reads the הקבלה bullets and writes one row per tagged
    segment ("[tag] … (Book ch:v) …") into the project's `project.md`, section "## Part <KEY>: parallels index"
    (regenerated; everything else in project.md is kept).
 2. It merges all rows into this folder's `parallels-index.md`, grouped by Bible book and ordered by verse. Everything above
    the line "## The table" (the key findings) is kept.
-Written 2026-10-30 (Round 4 run 6 sub 4); projects 2–5 added 2026-12-23 (Round 11 run 4).
+Written 2026-10-30 (Round 4 run 6 sub 4); projects 2–5 added 2026-12-23 (Round 11 run 4), 6–9 2026-12-26 (Round 15 run 5).
 """
 import os, re
 
@@ -21,6 +21,10 @@ PROJECTS = {
                                ("D12", "days 12–13"), ("BT", "the bones, CTH 451"), ("JS", "the Journey of the Soul, CTH 457.7")],
     "4-האלים-הקדמונים-ואלת-הלילה": [("DG", "the primeval gods, CTH 446"), ("NG", "the Deity of the Night, CTH 481")],
     "5-כעס-האל-ונדרי-המלכה": [("OA", "the deity of Arušna, CTH 566"), ("QV", "dreams and vows, CTH 584")],
+    "6-משתיגה-נגד-ריב-במשפחה": [("MA1", "Maštigga, first version, CTH 404.1.I"), ("MA2", "second version, CTH 404.1.II"), ("MA3", "third version, CTH 404.1.III")],
+    "7-נשים-מרפאות": [("PK", "Paškuwatti, CTH 406"), ("AL", "Alli, CTH 402"), ("TU", "Tunnawiya, CTH 409.I")],
+    "8-לידה-וטהרה-בקיזוותנה": [("PN", "Papanikri, CTH 476"), ("BI", "a birth ritual, CTH 477"), ("AI1", "Ammiḫatna, CTH 471"), ("AI2", "Ammiḫatna, Tulbi and Mati, CTH 472")],
+    "9-מגפה-ולשון-רעה": [("ZR", "Zarpiya, CTH 757"), ("AB", "Ambazzi, CTH 429.1"), ("TA", "Tapalazunauli, CTH 424.1"), ("UR", "Uruwanda, CTH 411")],
 }
 KEYS = [kn for ks in PROJECTS.values() for kn in ks]
 FOLDER = {k: os.path.join(HERE, p) for p, ks in PROJECTS.items() for k, _ in ks}

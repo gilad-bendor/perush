@@ -9,7 +9,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 1'
 
 **1** `n=ašt[a ... takn]āš {d}UTU-i DINGIR{MEŠ}-ašš=a šipant[i]`
-  - A1 + 2 Vs. 1' /1': `⸢na⸣-aš-t[a ... ták-na]-⸢a⸣-aš {d}UTU-i ⸢DINGIR{MEŠ}⸣-aš-⸢ša1 ši-pa⸣-an-t[i]`
+  - A1 + 2 Vs. 1' /1': `⸢na⸣-aš-t[a ... ták-na]-⸢a⸣-aš {d}UTU-i ⸢DINGIR{MEŠ}⸣-aš-⸢ša ši-pa⸣-an-t[i]`
 **2** `nu kē [ ... ]`
   - A1 Vs. 2': `nu ke-⸢e⸣ [ ... ] ¬¬¬`
 
@@ -21,7 +21,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A1 + 2 Vs. 3'/2': `⸢ka-a-ša SAG⸣.DU-za LUGAL-uš mu-⸢ki⸣-iš-ke-ez-z[i]`
 **5** `nu=z(a) [ … ]`
   - A1 Vs. 4': `⸢nu⸣-za x-[ … ]`
-**6** `[ … ]x2-i šer=šit dārāi`
+**6** `[ … ]x-i šer=šit dārāi`
   - A1 + 2 Vs. 4'/3': `[ … ]-x-i še-er-ši-it da-⸢a⸣-ra-a-i`
 **7** `DINGIR-LAM=du=z(a) yēt`
   - A2 Vs. 3': `DINGIR-LAM-du-za i-e-et`
@@ -66,7 +66,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **24** `nu āššu uttar [i]štamaš`
   - A1 + 2 Vs. 12'/10': `nu a-aš-šu ut-⸢tar⸣ [i]š-⸢ta⸣-ma-aš`
 **25** `nu=ššan ANA MU{KAM}-[ … ] parā nanni`
-  - A1 Vs. 13': `nu-uš-ša-an A-NA MU⸢{KAM}⸣-x-x pa-ra-a na3-⸢an?⸣4-ni`
+  - A1 Vs. 13': `nu-uš-ša-an A-NA MU⸢{KAM}⸣-x-x pa-ra-a na-⸢an?⸣-ni`
 **26** `n=an=kan i[dālawaz] ⸢dā ⸣`
   - A1 Vs. 13': `na-an-kán i-[da-a-la-wa-az?] ⸢da-a⸣`
 **27** `[n]=an āššawi pēdi tittanut`
@@ -111,7 +111,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **42** `duwaddu taknāš {d}UTU-waš [AR]AD{MEŠ}-ŠU`
   - A1 Vs. 24': `⸢du⸣-wa-ad-du ták-na-a-aš {d}UTU-wa-aš [AR]AD{MEŠ}-ŠU`
 **43** `šašnušgatteni(y)=a[n] [t]ašnuškettani(y)=an kwiēš`
-  - A1 Vs. 24': `ša-aš-nu-uš-ga-at-te-ni-ya-a[n] [t]a5-aš-nu-uš-ke-⸢et⸣-ta-ni-ya-an ku-⸢i⸣-e-eš`
+  - A1 Vs. 24': `ša-aš-nu-uš-ga-at-te-ni-ya-a[n] [t]a-aš-nu-uš-ke-⸢et⸣-ta-ni-ya-an ku-⸢i⸣-e-eš`
 **44** `DI-ma šumenzan ēš[tu]`
   - A1 Vs. 25': `DI-ma ⸢šu⸣-me-en-za-an e-⸢eš⸣-[tu]`
 **45** `[ … ] ēzzašten ekutten`
@@ -236,3 +236,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 **90** ``
   - A1 Rs. 53': `x-[ … ] ¬¬¬`
+  - ? : `Text bricht ab.`

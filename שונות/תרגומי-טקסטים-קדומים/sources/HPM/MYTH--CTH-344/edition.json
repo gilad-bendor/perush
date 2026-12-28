@@ -205,7 +205,7 @@
 "[ ... ka-ru-ú-i-l]i-iš DINGIR{MEŠ}-iš da-aš-ša-u-⸢e-eš⸣ iš-ta-⸢ma-aš-kán!-du⸣"
 ]
 ],
-"tr": "[(diese) uralte]n1 Götter, die mächtigen, mögen zuhören.",
+"tr": "[(diese) uralte]n Götter, die mächtigen, mögen zuhören.",
 "trlang": "DE"
 },
 {
@@ -221,7 +221,7 @@
 "{d}na-[ra-aš] [ ... {d}mi-in-k]i-iš {d}am-mu-un-⸢ki⸣-iš iš-ta-⸢ma⸣-aš-⸢ke-ed-du⸣"
 ]
 ],
-"tr": "Na[ra, Napšara, Mink]i (und) Ammunki mögen2 zuhören.",
+"tr": "Na[ra, Napšara, Mink]i (und) Ammunki mögen zuhören.",
 "trlang": "DE"
 },
 {
@@ -237,7 +237,7 @@
 "{d}am-me-e[z]-za-du-u[š] [ ... ]x-aš at-ta-aš an-na-aš iš-ta-ma-aš-⸢kán-du⸣ ¬¬¬"
 ]
 ],
-"tr": "Amme[z]zadu [ ... ]3, Vater (und) Mutter der/s [ ... ]4 mögen zuhören.",
+"tr": "Amme[z]zadu [ ... ], Vater (und) Mutter der/s [ ... ] mögen zuhören.",
 "trlang": "DE"
 },
 {
@@ -253,7 +253,7 @@
 "[ ... ]-⸢uš⸣ {d}iš-[ḫ]a-ra-aš at-ta-aš an-na-aš iš-ta-ma-aš-⸢kán⸣-du"
 ]
 ],
-"tr": "[ ... ]5 Vater (und) Mutter der Iš[ḫ]ara mögen zuhören.",
+"tr": "[ ... ] Vater (und) Mutter der Iš[ḫ]ara mögen zuhören.",
 "trlang": "DE"
 },
 {
@@ -285,7 +285,7 @@
 "[ _ ]x x[ ... k]u-ul-ku-li-im-ma-aš-ša ⸢iš⸣-ta-ma-aš-⸢kán⸣-du"
 ]
 ],
-"tr": "[ ... ] und [R]uhe6 mögen zuhören.",
+"tr": "[ ... ] und [R]uhe mögen zuhören.",
 "trlang": "DE"
 },
 {
@@ -301,14 +301,14 @@
 "ka-⸢ru⸣-ú-uš-ša-an ⸢ka-ru-ú-i⸣-l[i-ya]-aš MU{ḪI.A}-aš {d}a-la-lu-uš AN-ši ⸢LUGAL⸣-uš ⸢e-eš⸣-ta"
 ]
 ],
-"tr": "Vormals, in früh[ere]n Jahren,7 war Alalu im Himmel König.",
+"tr": "Vormals, in früh[ere]n Jahren, war Alalu im Himmel König.",
 "trlang": "DE"
 },
 {
 "n": "10",
 "sec": "§ 2",
 "hl": "",
-"master": "{d}alaluš=šan ⸢{GIŠ}ŠÚ.A-ki1⸣ ēšzi",
+"master": "{d}alaluš=šan ⸢{GIŠ}ŠÚ.A-ki⸣ ēšzi",
 "words": [],
 "mss": [
 [
@@ -340,13 +340,13 @@
 "n": "12",
 "sec": "§ 2",
 "hl": "",
-"master": "GÌR{MEŠ}-aš[š]=a2 ⸢GAM-an⸣ ḫinkišketta",
+"master": "GÌR{MEŠ}-aš[š]=a ⸢GAM-an⸣ ḫinkišketta",
 "words": [],
 "mss": [
 [
 "A",
 "Vs. I 10",
-"GÌR{MEŠ}-aš-[š]a3 ⸢GAM-an⸣ ḫi-⸢in-ki-iš⸣-ke-[e]t-ta"
+"GÌR{MEŠ}-aš-[š]a ⸢GAM-an⸣ ḫi-⸢in-ki-iš⸣-ke-[e]t-ta"
 ]
 ],
 "tr": "und verneigt sich hinab zu (seinen) Füßen.",
@@ -365,7 +365,7 @@
 "NAG-na-ša-aš-ši-kán GAL{ḪI.A}-uš ŠU-iš-ši ⸢zi-ik⸣-ke-ez-zi ¬¬¬"
 ]
 ],
-"tr": "Trinkbecher8 aber gibt er ihm in seine Hand.",
+"tr": "Trinkbecher aber gibt er ihm in seine Hand.",
 "trlang": "DE"
 },
 {
@@ -381,7 +381,7 @@
 "⸢9⸣ MU{ḪI.A}-aš kap-pu-u-wa-an-ta-aš {d}a-⸢la⸣-lu-uš AN-ši ⸢LUGAL⸣-uš e-⸢eš-ta⸣"
 ]
 ],
-"tr": "Für neun gezählte Jahre9 war Alalu im Himmel König.",
+"tr": "Für neun gezählte Jahre war Alalu im Himmel König.",
 "trlang": "DE"
 },
 {
@@ -394,7 +394,7 @@
 [
 "A",
 "Vs. I 12",
-"⸢9⸣-ti-ma!4 MU-ti {d}a-la-lu-u-i {d}a-nu-uš me-na-aḫ-ḫa-an-da za-aḫ-ḫa-i[n p]a-⸢iš⸣"
+"⸢9⸣-ti-ma! MU-ti {d}a-la-lu-u-i {d}a-nu-uš me-na-aḫ-ḫa-an-da za-aḫ-ḫa-i[n p]a-⸢iš⸣"
 ]
 ],
 "tr": "Im neunten Jahr aber [lie]ferte Anu dem Alalu einen Kamp[f]",
@@ -436,7 +436,7 @@
 "n": "18",
 "sec": "§ 3",
 "hl": "",
-"master": "n=an5=kan GAM-tanda dankuwai taknī ⸢pait⸣",
+"master": "n=an=kan GAM-tanda dankuwai taknī ⸢pait⸣",
 "words": [],
 "mss": [
 [
@@ -506,7 +506,7 @@
 [
 "A",
 "Vs. I 16",
-"⸢da⸣-aš-šu-ša-aš-ši {d}ku-mar-bi-iš ⸢NAG⸣-na6 pé-eš-⸢ke⸣-ez-zi"
+"⸢da⸣-aš-šu-ša-aš-ši {d}ku-mar-bi-iš ⸢NAG⸣-na pé-eš-⸢ke⸣-ez-zi"
 ]
 ],
 "tr": "Der starke Kumarbi aber gibt ihm zu Trinken",
@@ -532,7 +532,7 @@
 "n": "24",
 "sec": "§ 3",
 "hl": "",
-"master": "NAG-naš=ši=⸢kan⸣7 GAL{ḪI.A}-uš ŠU-i=šši zikkezzi",
+"master": "NAG-naš=ši=⸢kan⸣ GAL{ḪI.A}-uš ŠU-i=šši zikkezzi",
 "words": [],
 "mss": [
 [
@@ -570,7 +570,7 @@
 [
 "A",
 "Vs. I 18",
-"⸢9⸣-ti-ma!8 ⸢MU⸣-ti {d}a-⸢nu⸣-uš {d}ku-mar-bi me-na-aḫ-ḫa-an-ta za-aḫ-ḫa-in pa-iš"
+"⸢9⸣-ti-ma! ⸢MU⸣-ti {d}a-⸢nu⸣-uš {d}ku-mar-bi me-na-aḫ-ḫa-an-ta za-aḫ-ḫa-in pa-iš"
 ]
 ],
 "tr": "Im neunten Jahr aber lieferte Anu dem Kumarbi einen Kampf.",
@@ -605,14 +605,14 @@
 "{d}ku-mar-bi-⸢ya⸣-aš ⸢IGI{ḪI⸣}.A-wa Ú-⸢UL⸣ nam-ma ma-an-za-az-zi {d}a-nu-uš"
 ]
 ],
-"tr": "Kumarbis Augen10 hält er nicht mehr stand, der Anu.",
+"tr": "Kumarbis Augen hält er nicht mehr stand, der Anu.",
 "trlang": "DE"
 },
 {
 "n": "29",
 "sec": "§ 4",
 "hl": "",
-"master": "{d}kumarbiya kiššarazza9=šit=ašta arḫa ḫwiellāet",
+"master": "{d}kumarbiya kiššarazza=šit=ašta arḫa ḫwiellāet",
 "words": [],
 "mss": [
 [
@@ -650,7 +650,7 @@
 [
 "A",
 "Vs. I 22",
-"na10-aš ⸢ne⸣-pí-ši ⸢i-ya⸣-an-ni-eš"
+"na-aš ⸢ne⸣-pí-ši ⸢i-ya⸣-an-ni-eš"
 ]
 ],
 "tr": "und er ging in den Himmel.",
@@ -669,7 +669,7 @@
 "EGIR-an-da-aš-ši ša-li-ga-aš {d}ku-mar-bi-iš"
 ]
 ],
-"tr": "Hinter ihm näherte er sich, der Kumarbi,11",
+"tr": "Hinter ihm näherte er sich, der Kumarbi,",
 "trlang": "DE"
 },
 {
@@ -685,7 +685,7 @@
 "na-an GÌR{MEŠ} e-ep-ta {d}a-nu-un"
 ]
 ],
-"tr": "ergriff ihn an den Füßen, den Anu,12",
+"tr": "ergriff ihn an den Füßen, den Anu,",
 "trlang": "DE"
 },
 {
@@ -717,7 +717,7 @@
 "pár-ši-nu-uš-šu-⸢uš⸣ wa-ak-ki-iš"
 ]
 ],
-"tr": "Er biss seine Genitalien?13 ab.",
+"tr": "Er biss seine Genitalien? ab.",
 "trlang": "DE"
 },
 {
@@ -733,7 +733,7 @@
 "⸢LÚ-na⸣-tar-še-et-kán A-NA {d}ku-mar-bi ŠÀ-⸢ŠU⸣ an-⸢da⸣ ZABAR ma-a-an ú-li-iš-ta"
 ]
 ],
-"tr": "Seine Männlichkeit vermischte sich in Kumarbis Innerem14 wie Bronze.15",
+"tr": "Seine Männlichkeit vermischte sich in Kumarbis Innerem wie Bronze.",
 "trlang": "DE"
 },
 {
@@ -765,7 +765,7 @@
 "na-aš-za du-uš-kit9-ta"
 ]
 ],
-"tr": "freute16 er sich",
+"tr": "freute er sich",
 "trlang": "DE"
 },
 {
@@ -781,7 +781,7 @@
 "na-aš-⸢za⸣ ḫa-aḫ-ḫar-aš-⸢ta⸣"
 ]
 ],
-"tr": "und lachte.17",
+"tr": "und lachte.",
 "trlang": "DE"
 },
 {
@@ -810,7 +810,7 @@
 [
 "A",
 "Vs. I 28",
-"<<x11>> ⸢{d}⸣ku-mar12-bi me-mi-iš-⸢ki-u⸣-wa13-an da-a-iš"
+"<<x>> ⸢{d}⸣ku-mar-bi me-mi-iš-⸢ki-u⸣-wa-an da-a-iš"
 ]
 ],
 "tr": "(und) begann, zu Kumarbi zu sprechen:",
@@ -845,7 +845,7 @@
 "LÚ-na-tar-mi-it-wa ⸢ku⸣-it pa-aš-ta ¬¬¬"
 ]
 ],
-"tr": "weil du meine Männlichkeit verschluckt hast?18",
+"tr": "weil du meine Männlichkeit verschluckt hast?",
 "trlang": "DE"
 },
 {
@@ -893,7 +893,7 @@
 "a-aš-ma-at-ta ar-ma-aḫ-ḫu-un ⸢{d}!IM⸣-ni-it na-⸢ak⸣-ki-⸢it⸣"
 ]
 ],
-"tr": "Dabei19 habe ich dich geschwängert mit dem Wettergott, dem Gewichtigen;",
+"tr": "Dabei habe ich dich geschwängert mit dem Wettergott, dem Gewichtigen;",
 "trlang": "DE"
 },
 {
@@ -938,7 +938,7 @@
 [
 "A",
 "Vs. I 33",
-"314 DINGIR{MEŠ}-ya-⸢ták-kán⸣ ḫa-tu-ga-uš I-NA ŠÀ-KA an-⸢da⸣ a-i-im-⸢pu⸣-uš te-eḫ-ḫu-⸢un⸣"
+"3 DINGIR{MEŠ}-ya-⸢ták-kán⸣ ḫa-tu-ga-uš I-NA ŠÀ-KA an-⸢da⸣ a-i-im-⸢pu⸣-uš te-eḫ-ḫu-⸢un⸣"
 ]
 ],
 "tr": "und dir drei schreckliche Götter in dein Inneres (als) Last gelegt.",
@@ -957,7 +957,7 @@
 "nu ú-wa-ši ŠA {ḪUR.SAG}ta-aš-ša {NA4}pé-ru-nu-uš IŠ-TU SAG.⸢DU-KA⸣ GUL-aḫ-ḫu-u-an-zi zi-⸢in⸣-ni-iš-ke-ši ¬¬¬"
 ]
 ],
-"tr": "Deshalb/Später wirst du (damit) enden, die Felsen des Taššaberges mit deinem Kopf zu schlagen.20",
+"tr": "Deshalb/Später wirst du (damit) enden, die Felsen des Taššaberges mit deinem Kopf zu schlagen.",
 "trlang": "DE"
 },
 {
@@ -1005,7 +1005,7 @@
 "na-aš-za mu-un-na-et-ta-at"
 ]
 ],
-"tr": "und versteckte sich.21",
+"tr": "und versteckte sich.",
 "trlang": "DE"
 },
 {
@@ -1034,10 +1034,10 @@
 [
 "A",
 "Vs. I 39",
-"⸢KAxU⸣-kán pa-ra-a al-la-pa-aḫ-ḫa-aš ⸢ŠA KAxU⸣ [ ... ]15 ⸢an-da⸣ im-⸢mi-ya⸣-an"
+"⸢KAxU⸣-kán pa-ra-a al-la-pa-aḫ-ḫa-aš ⸢ŠA KAxU⸣ [ ... ] ⸢an-da⸣ im-⸢mi-ya⸣-an"
 ]
 ],
-"tr": "aus dem Mund spuckte er des Mundes [ ... , (mit) ... ] vermischt aus.22",
+"tr": "aus dem Mund spuckte er des Mundes [ ... , (mit) ... ] vermischt aus.",
 "trlang": "DE"
 },
 {
@@ -1066,10 +1066,10 @@
 [
 "A",
 "Vs. I 41",
-"[ _ {Ḫ]}UR.SAGga!16-an-⸢zu-ra⸣-aš na-aḫ-šar-an-ta-an DINGIR-an17 ⸢da⸣-[a-aš] ¬¬¬"
+"[ _ {Ḫ]}UR.SAGga!-an-⸢zu-ra⸣-aš na-aḫ-šar-an-ta-an DINGIR-an ⸢da⸣-[a-aš] ¬¬¬"
 ]
 ],
-"tr": "na[hm] der Berg Kanzura den gefürchteten Gott auf.23",
+"tr": "na[hm] der Berg Kanzura den gefürchteten Gott auf.",
 "trlang": "DE"
 },
 {
@@ -1082,17 +1082,17 @@
 [
 "A",
 "Vs. I 42",
-"[{d}ku-ma]r-bi-⸢ša-kán x-x⸣18-u-wa-ni-⸢ya⸣-u-⸢an⸣-za19 {URU}ni-ip-p[u-ur ... ] [ _ _ ]x pa-it"
+"[{d}ku-ma]r-bi-⸢ša-kán x-x⸣-u-wa-ni-⸢ya⸣-u-⸢an⸣-za {URU}ni-ip-p[u-ur ... ] [ _ _ ]x pa-it"
 ]
 ],
-"tr": "[Kuma]rbi aber ging gesundet? [ ... nach] Nippur24",
+"tr": "[Kuma]rbi aber ging gesundet? [ ... nach] Nippur",
 "trlang": "DE"
 },
 {
 "n": "59",
 "sec": "§ 8",
 "hl": "",
-"master": "išḫaššarwanti=ya=an=z=šan20 i[š- ... ] ešat",
+"master": "išḫaššarwanti=ya=an=z=šan i[š- ... ] ešat",
 "words": [],
 "mss": [
 [
@@ -1101,7 +1101,7 @@
 "iš-ḫa-aš-šar-wa-an-ti-ya-an-za-an i[š- ... ] [ _ _ (_) ] e-ša-at!"
 ]
 ],
-"tr": "und setzte sich auf den herrschaftlichen [ ... ]25",
+"tr": "und setzte sich auf den herrschaftlichen [ ... ]",
 "trlang": "DE"
 },
 {
@@ -1186,7 +1186,7 @@
 "[ _ (_) ]x-⸢ta⸣-a-x ⸢{d}⸣ku-mar-bi ⸢in-na?-ra?-wa?-az?⸣-ši-⸢it⸣-ta x x[ ... ] [p]a-⸢ra⸣-a e-⸢ḫu⸣"
 ]
 ],
-"tr": "„Komm dem Kumarbi [h]eraus auch aus seinem kräftigen [ ... ],26",
+"tr": "„Komm dem Kumarbi [h]eraus auch aus seinem kräftigen [ ... ],",
 "trlang": "DE"
 },
 {
@@ -1202,7 +1202,7 @@
 "⸢na-aš-ma⸣-aš-ši-⸢kán ḫu⸣-[wa?]-⸢al?-pa?-an⸣-za-na-⸢az⸣ pa-ra-a ⸢e-ḫu⸣"
 ]
 ],
-"tr": "oder komm ihm aus der Sch[w]ellung?27 heraus,",
+"tr": "oder komm ihm aus der Sch[w]ellung? heraus,",
 "trlang": "DE"
 },
 {
@@ -1234,7 +1234,7 @@
 "{d}⸢A.GILIM!⸣-aš-kán ⸢INIM⸣{ḪI.A}-⸢ar {d}ku-mar-bi IGI-an-da ŠÁ⸣-ši me-⸢mi⸣-iš-⸢ki⸣-u-an ⸢da-iš⸣"
 ]
 ],
-"tr": "A.GILIM begann, die Worte gegenüber Kumarbi, (nämlich) seinem Inneren,28 zu sprechen:",
+"tr": "A.GILIM begann, die Worte gegenüber Kumarbi, (nämlich) seinem Inneren, zu sprechen:",
 "trlang": "DE"
 },
 {
@@ -1247,10 +1247,10 @@
 [
 "A",
 "Vs. II 5",
-"zi-ik-wa-za TI-an-za ⸢e⸣-eš ⸢ḫa-at?-ta?⸣-an-⸢na⸣-aš ⸢ḫar-šum?⸣-na-aš E[N?-a]š21"
+"zi-ik-wa-za TI-an-za ⸢e⸣-eš ⸢ḫa-at?-ta?⸣-an-⸢na⸣-aš ⸢ḫar-šum?⸣-na-aš E[N?-a]š"
 ]
 ],
-"tr": "„Du sollst leben, H[err?] der Quellen der Weisheit29!“",
+"tr": "„Du sollst leben, H[err?] der Quellen der Weisheit!“",
 "trlang": "DE"
 },
 {
@@ -1282,7 +1282,7 @@
 "x x kat-t[a _ (_) {d}k]u-⸢mar-bi⸣ wa-⸢ag-ga⸣-ta-⸢at-ta⸣"
 ]
 ],
-"tr": "er hat [dir], dem [K]umarbi, unte[n ... ] gebissen30.",
+"tr": "er hat [dir], dem [K]umarbi, unte[n ... ] gebissen.",
 "trlang": "DE"
 },
 {
@@ -1426,7 +1426,7 @@
 "⸢{d}EN.LÍL⸣-aš-mu ⸢GURUŠ-tar⸣-še-⸢et⸣ x-x-x-x x-x na-⸢ak⸣-ki-⸢ya-tar⸣-še-⸢et ḫa-at-ta-tar-še-et-ta⸣ pa-a-⸢i⸣"
 ]
 ],
-"tr": "Ellil gibt mir seine Mannhaftigkeit, [ ... ], seine Gewichtigkeit und seinen Verstand.31",
+"tr": "Ellil gibt mir seine Mannhaftigkeit, [ ... ], seine Gewichtigkeit und seinen Verstand.",
 "trlang": "DE"
 },
 {
@@ -1439,10 +1439,10 @@
 [
 "A",
 "Vs. II 12",
-"x x-ša x x ⸢ḫu-u-ma⸣-an-⸢da22⸣-aš ⸢ŠÀ-ta⸣-aš x-un-x-x x-ra-an x-x(-)ar-x-ra-an-ta-⸢an?⸣ x-x-x"
+"x x-ša x x ⸢ḫu-u-ma⸣-an-⸢da⸣-aš ⸢ŠÀ-ta⸣-aš x-un-x-x x-ra-an x-x(-)ar-x-ra-an-ta-⸢an?⸣ x-x-x"
 ]
 ],
-"tr": "[ ... ] des ganzen Inneren32 [ ... ]",
+"tr": "[ ... ] des ganzen Inneren [ ... ]",
 "trlang": "DE"
 },
 {
@@ -1631,7 +1631,7 @@
 [
 "A",
 "Vs. II 23",
-"{d}⸢a⸣-[nu-u]š ⸢me?-mi?⸣-iš-⸢ki⸣-u-an ⸢da!⸣-iš23"
+"{d}⸢a⸣-[nu-u]š ⸢me?-mi?⸣-iš-⸢ki⸣-u-an ⸢da!⸣-iš"
 ]
 ],
 "tr": "A[nu] begann zu sprechen?:",
@@ -1721,7 +1721,7 @@
 "n": "98",
 "sec": "§ 12'",
 "hl": "",
-"master": "MUNUS-an=war=an GIM-an [ ... ]-ašša [ ... ]-ain [ ... ]-anzi parā [ ... ]-it 24",
+"master": "MUNUS-an=war=an GIM-an [ ... ]-ašša [ ... ]-ain [ ... ]-anzi parā [ ... ]-it",
 "words": [],
 "mss": [
 [
@@ -1762,7 +1762,7 @@
 "{d}10 ⸢{URU}⸣x-x-x-x-⸢da?⸣-an ⸢e-ḫu⸣"
 ]
 ],
-"tr": "Wettergott der Stadt33 [ ... ], komm!",
+"tr": "Wettergott der Stadt [ ... ], komm!",
 "trlang": "DE"
 },
 {
@@ -1778,7 +1778,7 @@
 "x-x-x-⸢iš-na⸣-wa-aš-kán ⸢pa-ra⸣-a ⸢BÚN?-it⸣ e-ḫu"
 ]
 ],
-"tr": "Komm mit Donner? aus den [ ... ]!34",
+"tr": "Komm mit Donner? aus den [ ... ]!",
 "trlang": "DE"
 },
 {
@@ -1807,7 +1807,7 @@
 [
 "A",
 "Vs. II 28",
-"⸢ma⸣-a-⸢na⸣-aš-ta ⸢a⸣-aš-⸢šu⸣25"
+"⸢ma⸣-a-⸢na⸣-aš-ta ⸢a⸣-aš-⸢šu⸣"
 ]
 ],
 "tr": "Wenn es gut (ist),",
@@ -1842,7 +1842,7 @@
 "⸢nu-za-kán?⸣ {d}⸢ku-mar⸣-bi ⸢ŠÀ-ši an-da-an⸣ me-mi-iš-ki-u-wa-an da-iš"
 ]
 ],
-"tr": "Er begann, in Kumarbis Innerem35 zu sprechen:",
+"tr": "Er begann, in Kumarbis Innerem zu sprechen:",
 "trlang": "DE"
 },
 {
@@ -1858,7 +1858,7 @@
 "x[ _ _ _ ]x-x-an-wa-x x x x x x a-ra-an-⸢ta⸣ pé-da-an"
 ]
 ],
-"tr": "„[ ... ] die stehenden [ ... ] den Ort [ ... ]36",
+"tr": "„[ ... ] die stehenden [ ... ] den Ort [ ... ]",
 "trlang": "DE"
 },
 {
@@ -1913,7 +1913,7 @@
 "n": "110",
 "sec": "§ 13' ",
 "hl": "",
-"master": "nu=wa=mu apadda=ya26 anda papraḫḫi",
+"master": "nu=wa=mu apadda=ya anda papraḫḫi",
 "words": [],
 "mss": [
 [
@@ -1922,7 +1922,7 @@
 "nu-wa-mu a-pád-da-ya an-da pa-ap-ra-aḫ-⸢ḫi⸣"
 ]
 ],
-"tr": "wird es mich deswegen auch verunreinigen.37",
+"tr": "wird es mich deswegen auch verunreinigen.",
 "trlang": "DE"
 },
 {
@@ -1935,7 +1935,7 @@
 [
 "A",
 "Vs. II 32",
-"AN-ši27 ⸢KI?⸣-pí x[ ... ]"
+"AN-ši ⸢KI?⸣-pí x[ ... ]"
 ]
 ],
 "tr": "Im Himmel (und) auf der Erde [ ... ]",
@@ -1954,7 +1954,7 @@
 "nu-wa-⸢mu an-da iš-ta-mi⸣-ni-⸢it⸣ pa-ap-ra-aḫ-ḫi"
 ]
 ],
-"tr": "wird es mich mit dem Ohr38 verunreinigen.",
+"tr": "wird es mich mit dem Ohr verunreinigen.",
 "trlang": "DE"
 },
 {
@@ -1986,7 +1986,7 @@
 "nu-⸢mu⸣ x-x-x x-x MUNUS-za G[IM-an?] x x x še-⸢er túḫ?⸣-ḫu-iš-ke-ez-zi"
 ]
 ],
-"tr": "schreit es mir [ ... ] w[ie] eine Frau [ ... ]39",
+"tr": "schreit es mir [ ... ] w[ie] eine Frau [ ... ]",
 "trlang": "DE"
 },
 {
@@ -1999,7 +1999,7 @@
 [
 "A",
 "Vs. II 35",
-"nu ⸢uk⸣28 ku-wa-⸢pí ŠA AN-E⸣ {d}⸢IM⸣-an an-d[a ... ]"
+"nu ⸢uk⸣ ku-wa-⸢pí ŠA AN-E⸣ {d}⸢IM⸣-an an-d[a ... ]"
 ]
 ],
 "tr": "Als ich den Wettergott des Himmels hine[in- ... ],",
@@ -2015,10 +2015,10 @@
 [
 "A",
 "Vs. II 36",
-"<<x>> ⸢nu⸣-wa-⸢ra-at⸣29 an-da-an še-eš-ḫa-at-ta"
+"<<x>> ⸢nu⸣-wa-⸢ra-at⸣ an-da-an še-eš-ḫa-at-ta"
 ]
 ],
-"tr": "bestimmte ich es.40",
+"tr": "bestimmte ich es.",
 "trlang": "DE"
 },
 {
@@ -2047,10 +2047,10 @@
 [
 "A",
 "Vs. II 37",
-"nu-wa-ra-aš-ši-iš-⸢ta ša-ra⸣-a ⸢tar-na⸣-aš-ši-⸢it⸣ ú-et {d}KA.ZAL-aš30 UR.SAG-iš ⸢LUGAL-uš⸣ ¬¬¬"
+"nu-wa-ra-aš-ši-iš-⸢ta ša-ra⸣-a ⸢tar-na⸣-aš-ši-⸢it⸣ ú-et {d}KA.ZAL-aš UR.SAG-iš ⸢LUGAL-uš⸣ ¬¬¬"
 ]
 ],
-"tr": "und diesem oben aus seinem Kopf kam er, KA.ZAL, der heldenhafte König.“41",
+"tr": "und diesem oben aus seinem Kopf kam er, KA.ZAL, der heldenhafte König.“",
 "trlang": "DE"
 },
 {
@@ -2079,7 +2079,7 @@
 [
 "A",
 "Vs. II 39",
-"na-aš PA-NI {d}A.A31 ti-⸢ya-at⸣"
+"na-aš PA-NI {d}A.A ti-⸢ya-at⸣"
 ]
 ],
 "tr": "trat er vor Ea.",
@@ -2130,7 +2130,7 @@
 "{d}ku-mar-bi-⸢iš⸣ IŠ-T[U ... ]x [ta-am]-⸢me⸣-u-ma!-aḫ-ta"
 ]
 ],
-"tr": "Kumarbi [än]derte sich au[s ... ]42",
+"tr": "Kumarbi [än]derte sich au[s ... ]",
 "trlang": "DE"
 },
 {
@@ -2146,7 +2146,7 @@
 "nu {d}⸢NAM.ḪÉ⸣ EGIR-an ša-an-⸢ḫi⸣-i[š!-ke-et] ⸢{d}⸣[ku-mar-b]i-⸢iš⸣"
 ]
 ],
-"tr": "Er fra[gt]e nach NAM.ḪE, der [Kumarb]i,43",
+"tr": "Er fra[gt]e nach NAM.ḪE, der [Kumarb]i,",
 "trlang": "DE"
 },
 {
@@ -2271,10 +2271,10 @@
 [
 "A",
 "Vs. II 45",
-"[ ... G]I?-⸢in⸣ ma-aḫ-ḫa-an pu-uš-š[a]-⸢a-mi⸣32"
+"[ ... G]I?-⸢in⸣ ma-aḫ-ḫa-an pu-uš-š[a]-⸢a-mi⸣"
 ]
 ],
-"tr": "Ich werde [ihn] wie [dünnes? R]ohr zerbrechen.44",
+"tr": "Ich werde [ihn] wie [dünnes? R]ohr zerbrechen.",
 "trlang": "DE"
 },
 {
@@ -2338,7 +2338,7 @@
 "[ ... ]x zi-i[n-n]a-⸢ta-at!? {d}A⸣.A-aš"
 ]
 ],
-"tr": "Er h[ör]te auf zu [ ... ], Ea.45",
+"tr": "Er h[ör]te auf zu [ ... ], Ea.",
 "trlang": "DE"
 },
 {
@@ -2370,7 +2370,7 @@
 "ZI-⸢it⸣-wa-⸢ra⸣-an <<x>> an-⸢da⸣ [t]a-ru-up-ta"
 ]
 ],
-"tr": "[S]ammelte er ihn von selbst zusammen?“46",
+"tr": "[S]ammelte er ihn von selbst zusammen?“",
 "trlang": "DE"
 },
 {
@@ -2450,7 +2450,7 @@
 "[{NA4}ku-un-ku-nu-uz-z]i-iš-ma {d}ku-mar-bi KAxU-⸢iš-ši an-da?⸣ ZU9{ḪI.A}-uš [ ... ]"
 ]
 ],
-"tr": "Der [Diori]t aber [ ... 47] dem Kumarbi in seinem Mund die Zähne.",
+"tr": "Der [Diori]t aber [ ... ] dem Kumarbi in seinem Mund die Zähne.",
 "trlang": "DE"
 },
 {
@@ -2546,7 +2546,7 @@
 "[ ... ]-⸢e⸣-da-ni na-aḫ-šar-i-ya-aḫ-ḫa-at"
 ]
 ],
-"tr": "„Ich fürchtete [ ... ]48",
+"tr": "„Ich fürchtete [ ... ]",
 "trlang": "DE"
 },
 {
@@ -2639,7 +2639,7 @@
 [
 "A",
 "Vs. II 60",
-"{NA4}ku-un-ku-⸢nu-uz-zi⸣-in-ma [ ... ḫa?-at?-t]i?-⸢iš⸣-ni33 pé-eš-ši-ya-⸢at⸣"
+"{NA4}ku-un-ku-⸢nu-uz-zi⸣-in-ma [ ... ḫa?-at?-t]i?-⸢iš⸣-ni pé-eš-ši-ya-⸢at⸣"
 ]
 ],
 "tr": "Den Diorit aber warf [ ... ] in [eine Grube?].",
@@ -2674,7 +2674,7 @@
 "nu-wa-at-ta [{LÚ.MEŠ}ḫa-ap-pí-na]-a-an-te-eš UR.SAG{ḪI.A}-uš ⸢EN⸣{MEŠ}-uš GU4{ḪI.A}-uš [ ... ḫu-uk-ki]-iš-kán-du"
 ]
 ],
-"tr": "Die [Reich]en, die Helden (und) die Herren49 sollen dir Rinder (und) [Schafe schl]achten.",
+"tr": "Die [Reich]en, die Helden (und) die Herren sollen dir Rinder (und) [Schafe schl]achten.",
 "trlang": "DE"
 },
 {
@@ -2729,7 +2729,7 @@
 "n": "161",
 "sec": "§ 15'",
 "hl": "",
-"master": "[ ... ]-muwašitta34 EGIR-pa UL kwiški [ ... ]",
+"master": "[ ... ]-muwašitta EGIR-pa UL kwiški [ ... ]",
 "words": [],
 "mss": [
 [
@@ -2761,7 +2761,7 @@
 "n": "163",
 "sec": "§ 15'",
 "hl": "",
-"master": "[ ... ]x tekkui=šši35 kišat",
+"master": "[ ... ]x tekkui=šši kišat",
 "words": [],
 "mss": [
 [
@@ -2770,7 +2770,7 @@
 "[ ... ]x te-ek-ku-iš-ši ki-ša-at"
 ]
 ],
-"tr": "[ ... ] entstand in seinem Körper! 50[ ... ]",
+"tr": "[ ... ] entstand in seinem Körper! [ ... ]",
 "trlang": "DE"
 },
 {
@@ -2850,7 +2850,7 @@
 "nu tar-na-aš-še-et ⸢TÚG-an ma⸣-a-an [ ... ]x an-da še-e-ku-e-er tar-na-aš-ša!-an {d}ku-mar-bi-in"
 ]
 ],
-"tr": "Seinen Kopf verschlossen? sie [ ... ] wie ein Kleidungsstück, seinen Kopf, den Kumarbi.51",
+"tr": "Seinen Kopf verschlossen? sie [ ... ] wie ein Kleidungsstück, seinen Kopf, den Kumarbi.",
 "trlang": "DE"
 },
 {
@@ -2962,7 +2962,7 @@
 "ḫa-aš-ša-nu-e-ra-an [ ... ]"
 ]
 ],
-"tr": "[ ... ] ließen ihn gebären.52",
+"tr": "[ ... ] ließen ihn gebären.",
 "trlang": "DE"
 },
 {
@@ -2978,7 +2978,7 @@
 "[ ... GIŠ.N]Á-aš MUNUS-aš ⸢i-wa-⸣-ar ma-a-an {d}ku-⸢mar⸣-bi-in [ ... ]"
 ]
 ],
-"tr": "Als [ ... ] den Kumarbi wie eine Frau des B[ettes? ... ],53",
+"tr": "Als [ ... ] den Kumarbi wie eine Frau des B[ettes? ... ],",
 "trlang": "DE"
 },
 {
@@ -3010,7 +3010,7 @@
 "[ḫa-aš-ša-nu-e-r]a-an ⸢{ḪUR⸣}.SAGkán-zu-ra-an"
 ]
 ],
-"tr": "[Sie ließen] ihn [gebären], den Berg Kanzura.54",
+"tr": "[Sie ließen] ihn [gebären], den Berg Kanzura.",
 "trlang": "DE"
 },
 {
@@ -3023,7 +3023,7 @@
 [
 "A",
 "Vs. II 83",
-"[ ... -l]i?-⸢ya⸣-aš36 UR.SAG-iš ú-⸢et⸣"
+"[ ... -l]i?-⸢ya⸣-aš UR.SAG-iš ú-⸢et⸣"
 ]
 ],
 "tr": "[ ... ], der Held, kam (hervor).",
@@ -3335,7 +3335,7 @@
 "[ ... ]-ni-ik-x {d}IM-an"
 ]
 ],
-"tr": "[ ... ], den Wettergott.55",
+"tr": "[ ... ], den Wettergott.",
 "trlang": "DE"
 },
 {
@@ -3351,7 +3351,7 @@
 "⸢ma⸣-a-an-w[a] mi-ya-⸢ri?⸣-ma [ ... ]"
 ]
 ],
-"tr": "Wenn [ ... ] aber [ ... ] wächst56,",
+"tr": "Wenn [ ... ] aber [ ... ] wächst,",
 "trlang": "DE"
 },
 {
@@ -3383,7 +3383,7 @@
 "[ ... -t]i-im-ma da-a-⸢la⸣-a-i"
 ]
 ],
-"tr": "[ ... ] lässt [ ... ] los.57",
+"tr": "[ ... ] lässt [ ... ] los.",
 "trlang": "DE"
 },
 {
@@ -3431,7 +3431,7 @@
 "[ ... ]x-aš ḫa-at-ta-an-na-aš ḫar-šum-na-aš ⸢EN⸣-aš"
 ]
 ],
-"tr": "[ ... ] der Herr der Quellen der Weisheit.58",
+"tr": "[ ... ] der Herr der Quellen der Weisheit.",
 "trlang": "DE"
 },
 {
@@ -3447,7 +3447,7 @@
 "[ ... ]x-an LUGAL-un i-ya!"
 ]
 ],
-"tr": "Mach [ ... ] zum König!59",
+"tr": "Mach [ ... ] zum König!",
 "trlang": "DE"
 },
 {
@@ -3463,7 +3463,7 @@
 "[ ... ]-an ud-da-na-aš [ ... ]"
 ]
 ],
-"tr": "[ ... ] des Wortes60 [ ... ]",
+"tr": "[ ... ] des Wortes [ ... ]",
 "trlang": "DE"
 },
 {
@@ -3479,7 +3479,7 @@
 "[ ... ]x-an ⸢{GIŠ}?pa?-tal?⸣-ḫa-a-i [ ... ]"
 ]
 ],
-"tr": "[ ... ] auf der Fußsohle?61 [ ... ]",
+"tr": "[ ... ] auf der Fußsohle? [ ... ]",
 "trlang": "DE"
 },
 {
@@ -3495,7 +3495,7 @@
 "[ ... -a]l?-zi ⸢ma⸣-a-an {d}⸢IM⸣-aš [ ... ]"
 ]
 ],
-"tr": "Als der Wettergott [ ... ]62",
+"tr": "Als der Wettergott [ ... ]",
 "trlang": "DE"
 },
 {
@@ -3575,7 +3575,7 @@
 "{d}ku-mar-bi-⸢iš⸣-ša [ ... ša?-r]a-⸢a⸣ a-ra!-a-i"
 ]
 ],
-"tr": "Auch Kumarbi [ ... er]hebt sich,63",
+"tr": "Auch Kumarbi [ ... er]hebt sich,",
 "trlang": "DE"
 },
 {
@@ -3628,7 +3628,7 @@
 "[ ... ]-⸢ḫa-ti⸣ [ ... ]"
 ]
 ],
-"tr": "Ich jagte [ ... ] in der Zeit [ ... ]64",
+"tr": "Ich jagte [ ... ] in der Zeit [ ... ]",
 "trlang": "DE"
 },
 {
@@ -3670,7 +3670,7 @@
 "{d}ZA-BA4-BA4-an-na x[ ... ]"
 ]
 ],
-"tr": "Auch den Zababa [ ... ],65",
+"tr": "Auch den Zababa [ ... ],",
 "trlang": "DE"
 },
 {
@@ -3688,7 +3688,7 @@
 [
 "B",
 "r. Kol. 4'",
-"na-an ku-wa!-pí37 URU-⸢ri⸣ a[r-nu-nu-un]"
+"na-an ku-wa!-pí URU-⸢ri⸣ a[r-nu-nu-un]"
 ]
 ],
 "tr": "sobald ich ihn in die Stadt b[achte],",
@@ -3712,7 +3712,7 @@
 "[ ... ] ki-nu-un ⸢nam⸣-ma am-mu-uk [ ... ] ¬¬¬"
 ]
 ],
-"tr": "wer kämpft66 jetzt noch [ ... gege]n mich?",
+"tr": "wer kämpft jetzt noch [ ... gege]n mich?",
 "trlang": "DE"
 },
 {
@@ -3772,7 +3772,7 @@
 [
 "B",
 "r. Kol. 7'",
-"[ ... ] DINGIR{MEŠ}-iš38"
+"[ ... ] DINGIR{MEŠ}-iš"
 ]
 ],
 "tr": "[ ... ], die Götter.",
@@ -3824,7 +3824,7 @@
 "n": "226",
 "sec": "§ 21''",
 "hl": "",
-"master": "[ ... ] ištamašketta39",
+"master": "[ ... ] ištamašketta",
 "words": [],
 "mss": [
 [
@@ -3838,7 +3838,7 @@
 "[ ... ] ⸢iš-ta⸣-ma-aš-ke!-et-ta"
 ]
 ],
-"tr": "[ ... ] hört [ ... ]67",
+"tr": "[ ... ] hört [ ... ]",
 "trlang": "DE"
 },
 {
@@ -3859,7 +3859,7 @@
 "{d}É-A-aš [ ... ] [ _ ]x na-ya-an-ni-it Ú-UL QA-[TAM-MA ... ]"
 ]
 ],
-"tr": "Ea [ ... ] mit [ ...]68 nicht ebenso [ ... ]",
+"tr": "Ea [ ... ] mit [ ...] nicht ebenso [ ... ]",
 "trlang": "DE"
 },
 {
@@ -3880,7 +3880,7 @@
 "[ ...? ] [ku-i]t-ki šal-⸢li⸣ ma-a-⸢al⸣ KUR-e m[a-ši-wa-an]"
 ]
 ],
-"tr": "[ ... irgen]deine große Weisheit (ist) so groß wie das Land.69",
+"tr": "[ ... irgen]deine große Weisheit (ist) so groß wie das Land.",
 "trlang": "DE"
 },
 {
@@ -3901,7 +3901,7 @@
 "[ _ _ ]x ú-ez-zi"
 ]
 ],
-"tr": "Das kraftvolle? [ ... ] kommt zu dir [ ... ]70",
+"tr": "Das kraftvolle? [ ... ] kommt zu dir [ ... ]",
 "trlang": "DE"
 },
 {
@@ -4080,7 +4080,7 @@
 "⸢x{MUŠEN}⸣-wa-za ŠA K[Ù ... ]"
 ]
 ],
-"tr": "„[ ... ]-Vogel [ ... ] des [ ... ]71",
+"tr": "„[ ... ]-Vogel [ ... ] des [ ... ]",
 "trlang": "DE"
 },
 {
@@ -4096,7 +4096,7 @@
 "[ ... ]x-za-kán an-da la-a-⸢ú⸣"
 ]
 ],
-"tr": "[ ... ] soll sich in [ ... ] lösen.72",
+"tr": "[ ... ] soll sich in [ ... ] lösen.",
 "trlang": "DE"
 },
 {
@@ -4128,7 +4128,7 @@
 "[ ... ]x-li-iḫ-da-x-wa-za A-NA GUŠKIN i-ya-a[d]-⸢du⸣ ¬¬¬"
 ]
 ],
-"tr": "[ ... ] soll aus [ ... ] dem Gold [ ... ] machen.73",
+"tr": "[ ... ] soll aus [ ... ] dem Gold [ ... ] machen.",
 "trlang": "DE"
 },
 {
@@ -4176,7 +4176,7 @@
 "{d}⸢A⸣.A-aš-[ša INI]M⸢{ḪI.A} A-NA {d}LAMMA?⸣.LÍL-RI EGIR-⸢pa me⸣-mi-⸢iš-ki-u-an da⸣-a-iš"
 ]
 ],
-"tr": "[Und] Ea begann, die [Wor]te zur Schutzgottheit des Feldes?74 zu antworten:",
+"tr": "[Und] Ea begann, die [Wor]te zur Schutzgottheit des Feldes? zu antworten:",
 "trlang": "DE"
 },
 {
@@ -4224,7 +4224,7 @@
 "⸢nu-mu⸣ [ _ _ _ (_) ]x ḫur-za-ke-ez-zi"
 ]
 ],
-"tr": "verflucht mich [ ... ]75",
+"tr": "verflucht mich [ ... ]",
 "trlang": "DE"
 },
 {
@@ -4272,7 +4272,7 @@
 "{DUG}ÚTUL KAŠ GAM-an [ ... ]x-x"
 ]
 ],
-"tr": "Unter einem Topf Bier [ ... ]76,",
+"tr": "Unter einem Topf Bier [ ... ],",
 "trlang": "DE"
 },
 {
@@ -4293,7 +4293,7 @@
 "Ende von Rs. III."
 ]
 ],
-"tr": "und der Topf da schmilzt.“77",
+"tr": "und der Topf da schmilzt.“",
 "trlang": "DE"
 },
 {
@@ -4469,7 +4469,7 @@
 "[ _ ḫa-at-t]a-a-tar ⸢A⸣-NA ZI-ŠU da-a-aš"
 ]
 ],
-"tr": "Er nahm [Vers]tand für sich,78",
+"tr": "Er nahm [Vers]tand für sich,",
 "trlang": "DE"
 },
 {
@@ -4501,7 +4501,7 @@
 "{d}A.A-aš ḫa-at-ta-[na-aš ... ]"
 ]
 ],
-"tr": "Ea, [Herr der Weisheit ... ]79",
+"tr": "Ea, [Herr der Weisheit ... ]",
 "trlang": "DE"
 },
 {
@@ -4533,7 +4533,7 @@
 "[ ... ] [ša-a]k-ki"
 ]
 ],
-"tr": "[ ... we]iß er.80",
+"tr": "[ ... we]iß er.",
 "trlang": "DE"
 },
 {
@@ -4690,7 +4690,7 @@
 [
 "A",
 "Rs. IV 18'",
-"nu-u[š(-)?40 ... ] I-NA {GIŠ}GU.ZA-[Š]U? ma-la-a-et"
+"nu-u[š(-)? ... ] I-NA {GIŠ}GU.ZA-[Š]U? ma-la-a-et"
 ]
 ],
 "tr": "[ ... ] erkannte [ ... ] auf [sei]nem Thron an.",
@@ -4709,7 +4709,7 @@
 "{d}⸢É?-A?⸣[ ... ] ša-ne-ez-zi ⸢ut⸣-tar ⸢na-a-an-na⸣-i[t? ... ]"
 ]
 ],
-"tr": "Ea? sandte? das erstklassige Wort [ ... ] aus:81",
+"tr": "Ea? sandte? das erstklassige Wort [ ... ] aus:",
 "trlang": "DE"
 },
 {
@@ -4757,7 +4757,7 @@
 "nu-uš-š[i ... ] ⸢KAxU?⸣-da kat-ta {LÚ}ṬE4-[MU (_) ]x ku-iš pa-it"
 ]
 ],
-"tr": "Ihm [ ... ] mündlich der Bo[te ab]er, der hinab ging,82",
+"tr": "Ihm [ ... ] mündlich der Bo[te ab]er, der hinab ging,",
 "trlang": "DE"
 },
 {
@@ -4812,7 +4812,7 @@
 "n": "284",
 "sec": "§ 28''''",
 "hl": "",
-"master": "KÙ.BABBAR-aš I-PA-AN-TU41 AN[A {LÚ}Ṭ]ĒMI",
+"master": "KÙ.BABBAR-aš I-PA-AN-TU AN[A {LÚ}Ṭ]ĒMI",
 "words": [],
 "mss": [
 [
@@ -4837,14 +4837,14 @@
 "iš-tar-ni-i[š-mi ... ] ḫu-u-la-li-[z]i? ==="
 ]
 ],
-"tr": "zwischen [ihnen] umwindet er [ ... ].83",
+"tr": "zwischen [ihnen] umwindet er [ ... ].",
 "trlang": "DE"
 },
 {
 "n": "286",
 "sec": "§ 29''''",
 "hl": "",
-"master": "DUB 1{KAM} ŠÁ SÌR GÁxÈ.A ⸢NU.TIL⸣42",
+"master": "DUB 1{KAM} ŠÁ SÌR GÁxÈ.A ⸢NU.TIL⸣",
 "words": [],
 "mss": [
 [
@@ -4959,7 +4959,7 @@
 "Es folgt die linke Kolumne von Exemplar B, die sich nicht in den restlichen Text einordnen lässt."
 ]
 ],
-"tr": "und ich, Ašḫapala, habe84 sie vor Ziti (ab)geschrieben.",
+"tr": "und ich, Ašḫapala, habe sie vor Ziti (ab)geschrieben.",
 "trlang": "DE"
 },
 {
@@ -5088,28 +5088,87 @@
 "§ 8:20": "Syntaktisch schwierig. Vgl. HED 2, 387: „... and installed himself in a lordly [station?]“; Hoffner, Myths2 1998, 43: „He sat down on a lordly [throne].“ Der Gebrauch von -an statt des erwarteten -aš könnte die fehlerhafte Wiedergabe eines hurritischen Absolutivs sein.",
 "§ 8:T24": "Vgl. dazu HED 2, 353; vgl. Pecchioli Daddi – Polvani 1990, 131 mit Anm. 23. Anders Haas, Literatur 2006, 137: „zornig“ und Hoffner, Myths2 1998, 43: „wailing(?)“. Vgl. zur Lesung die Anmerkung der Transliteration.",
 "§ 8:T25": "Vgl. die Anmerkung der Transliteration.",
+"§ 9':T26": "Anders Haas, Literatur 2006, 137: „[ ] ... den Kumarbi; aus seinem Schädel, [aus dem] K[örper] komm heraus...“; Hoffner, Myths2 1998, 43: „... Kumarbi [Akk.]. From his ... from the body come out!“",
+"§ 9':T27": "Haas, Literatur 2006, 137, liest: „[hal]hanzana-Körperteil“. Hoffner, Myths2 1998, 43: „mind(?)“. Vgl. zu hu(wa)lpa(n)zina- u.ä. HED 3, 425.",
 "§ 10':21": "Trabazo 2002, 170: ḫa-at-ta-an-na-aš ḫar-šum-na-aš E[N-a]š. Haas, Fs Košak 2007, 347, liest hier ḫattannaš ḫaršumnaš E[N-a]š, wie dies auch in iii 15' steht und übersetzt: „Herr der Quellen (und) der Schlauheit / Weisheit“. Nach Kollation am Original ist diese Lesung möglich.",
 "§ 10':22": "Nach Kollation am Original ist hier sicher da zu lesen.",
+"§ 10':T28": "Vgl. Pecchioli Daddi – Polvani 1990, 119 mit Anm. 20 zur Ambivalenz des Ausdrucks.",
+"§ 10':T29": "So nach Pecchioli Daddi – Polvani 1990, 119, und Hoffner, Myths2 1998, 43. Anders Haas, Literatur 2006, 138_ „Herr der Quellen (und) der Weisheit“ - ebenso HED 3, 199.",
+"§ 10':T30": "Übersetzung von waggatatta: unsicher; Haas, Literatur 2006, 138: „du beißt ab [ ].“",
+"§ 10':T31": "Haas, Literatur 2006, 138, übersetzt in zwei Kola: „Enlil wird mir seine Kraft geben; [Aya] wird [mir] seine Gewichtigkeit und seine Weisheit geben.“ Vgl. ähnlich (ohne Nennung von Aya) Pecchioli Daddi – Polvani 1990, 119.",
+"§ 10':T32": "Zur Diskussion der Existenz eines Gen.Sg. kartaš siehe Hoffner – Melchert 2008, 131 Anm. 236. Hoffner, Myths2 1998, 43: „to all hearts“.",
 "§ 12':23": "Zu einer anderen unwahrscheinlicheren Lesung vgl. Pecchioli Daddi – Polvani 1990, 120 Anm. 24.",
 "§ 12':24": "Oder sind das hier zwei Kola mit der Klausengrenze vor QĀTAMMA?",
 "§ 12':25": "So gelesen nach CHD P, 337. Nach Kollation am Original ist diese Lesung möglich aber nicht sicher.",
+"§ 12':T33": "Möglicherweise handelt es sich hier um zwei Wörter, weil der Stadtname dort nur schlecht im Akk. stehen kann.",
+"§ 12':T34": "Vgl. abweichende Übersetzungen „komm heraus aus dem Mund“ bei Haas, Literatur 2006, 138; Pecchioli Daddi – Polvani 1990, 120; Hoffner, Myths2 1998, 43.",
 "§ 13' :26": "Vgl. Anmerkung der Übersetzung.",
 "§ 13' :27": "Meriggi: [ma]-an-ši (s. Trabazo 2002, 172 mit Anm. 79). Der Platz für eine solche Ergänzung ist nach Kollation am Original allerdings sehr knapp.",
 "§ 13' :28": "Vgl. dazu Pecchioli Daddi – Polvani 1990, 120 mit Anm. 27. Die Schreibung von uk anstelle von ú-uk ist ungewöhnlich. Vielleicht auch GÌR zu lesen?",
 "§ 13' :29": "HEG II 1012 liest: nu-wa {GIŠ}AB? andan šešḫatta. Ebenso wohl auch Pecchioli Daddi – Polvani 1990, 120.",
 "§ 13' :30": "Vgl. CHD L-N, 317a s.v. muwat(t)al(l)a-, muwatalli-.",
+"§ 13' :T35": "Vgl. oben Anm. 27.",
+"§ 13' :T36": "Syntaktisch unklar.",
+"§ 13' :T37": "Vgl. CHD P 103a, wo apaddaya als apat + aya „that too“ analysiert wird; ebenso Hoffner, Myths2 1998, 43. Haas, Literatur 2006, 138: „so werde ich mich auch dort verunreinigen.“ Vorliegende Übersetzung folgt Hoffner – Melchert , 2008, 151; ebenso Pecchioli Daddi – Polvani 1990, 120.",
+"§ 13' :T38": "CHD P 103a: „... it will defile me on the ear.“ Ebenso Hoffner, Myths2 1998, 43. Haas, Literatur 2006, 138: „Durch das Ohr werde ich mich verunreinigen.“ Ebenso Pecchioli Daddi – Polvani 1990, 120: „per l'orecchio“. Nach Hoffner – Melchert 2008, 77, instrumental „with the ear“.",
+"§ 13' :T39": "Siehe zur Ableitung des Verbs von tuḫḫāi- Pecchioli Daddi – Polvani 1990, 120 Anm. 26. Die dort angenommen Bedeutung „kreißen, Geburtswehen haben“ wird nach Tischler, HEG III 405f. heute mit „schreien, keuchen“ o.ä. angesetzt. Eventuell auch zu tuḫs- „abschneiden, beenden“ zu stellen.",
+"§ 13' :T40": "Mit anderer Lesung (vgl. Anmerkung der Transliteration) und der Bestimmung der Verbalform als 3.Sg.Prät. luw. übersetzt HEG II 1012: „und ein Fenster drinnen ist fest gemacht (= geschlossen?).“ Ähnlich Pecchioli Daddi – Polvani 1990, 120 mit Anm. 29. Anders Haas, Literatur 2006, 138: „Den Schädel bestimmte er.“",
+"§ 13' :T41": "Vgl. dazu HED III 191; Haas, Literatur 2006, 138; Pecchioli Daddi – Polvani 1990, 120; ähnlich Hoffner, Myths2 1998, 43.",
 "§ 14':31": "Vgl. zur Lesung des Gottesnamens als Sumerogramm Archi, Fs Özgüç, 1993, Anm. 3, und Starke, StBoT 31, 1990, 34 Anm. 31.",
 "§ 14':32": "Vgl. CHD P 398f. s.v. pussai-.",
+"§ 14':T42": "Vgl. HEG III 84; Haas, Literatur 2006, 139: „verfärbte sich“; ebenso Hoffner, Myths2 1998, 44. Vgl. Pecchioli Daddi – Polvani 1990, 121: „si riscosse“.",
+"§ 14':T43": "Haas, Literatur 2006, 139: „und er sucht die Namhe auf.“",
+"§ 14':T44": "Vgl. dazu Hoffner, Myths2 1998, 44; HED 3, 6f.",
+"§ 14':T45": "Oder: „Ea war fertig [ ... ].“ Vgl. dazu EHS 1966, 567.",
+"§ 14':T46": "Vgl. Hoffner, Myths2 1998, 44: „he intentionally gathered him.“",
+"§ 14':T47": "Hoffner, Myths2 1998, 44: „[injured(?)]“. Ebenso Pecchioli Daddi – Polvani 1990, 121.",
 "§ 15':33": "Lesung nach Haas AoF 29, 235.",
 "§ 15':34": "Form unklar.",
 "§ 15':35": "Siehe zu dieser Form als Schreibfehler für tuekki-si HEG III 302 und 403 mit Hinweis auf weitere Literatur.",
+"§ 15':T48": "Hoffner, Myths2 1998, 44, fasst den Satz als Frage auf: „Who was I afraid of?“ Ebenso CHD L-N 346a.",
+"§ 15':T49": "Anders Hoffner, Myths2 1998, 44: „the valiant lords“.",
+"§ 15':T50": "Haas, Literatur 2006, 139, und Hoffner, Myths2 1998, 44, lassen es unübersetzt. Vgl. Anm. der Transliteration.",
+"§ 16':T51": "Ähnlich Haas, Literatur 2006, 139: „Und seinen Schädel flickten sie wie einen (zerrissenen) Stoff [ ] zusammen, den Kumarbi, (und zwar) seinen Schädel.“ Vgl. auch HEG II 984f. mit anderer Kola-Aufteilung: „seinen Schädel verschloss? man nun wie ein (zusammengenähtes) Kleid. Man verließ ihn, den Kumarbi.“ So auch Hoffner, Myths2 1998, 44.",
 "§ 17':36": "Haas, SMEA 22, 99, liest hier [ ... {d}šuwal]iyaš?, was allerdings nach van Gessel als fraglich zu beurteilen ist, weil ein Stamm {d}šuwali- sonst wohl nicht vorkommt; stattdessen treten immer nur {d}šuwalla- und {d}šuwaliyatt- auf.",
+"§ 17':T52": "Vgl. Hoffner, Myths2 1998, 44: „They (i.e. the midwives) brought him to birth [.“",
+"§ 17':T53": "So nach Hoffner, Myths2 1998, 44, d.h. im Kindbett.",
+"§ 17':T54": "Vgl. Hoffner, Myths2 1998, 44.",
+"§ 19'':T55": "Hoffner, Myths2 1998, 44, zieht die beiden Kola zusammen: „Who [will] destroy Tessub for us?“",
+"§ 19'':T56": "Siehe dazu CHD L-N 115a sowie Hoffner, Myths2 1998, 44.",
+"§ 19'':T57": "Hoffner, Myths2 1998, 44: „[ ... ] will indeed/actually leave [“.",
+"§ 19'':T58": "Vgl. auch Haas, Fs Košak 2007, 347. Vgl. auch die Anmerkung zu Kolon 67.",
+"§ 19'':T59": "So nach Hoffner, Myths2 1998, 44, und Haas, Literatur 2006, 140.",
+"§ 19'':T60": "Oder Pl.",
+"§ 19'':T61": "Vgl. CHD P 238f., wo die Form allerdings nicht belegt ist.",
+"§ 19'':T62": "Vgl. zu einer Ergänzung „die Worte hörte“ Hoffner, Myths2 1998, 44.",
 "§ 20'':37": "Hoffner, Myths2 1998, 45, liest den Stadtnamen Banapi.",
+"§ 20'':T63": "Vgl. Hoffner, Myths2 1998, 44, für folgende Ergänzungen: „[Who] can come against [me any more] in battle? [Who can] defeat [me now]? Even Kumarbi [cannot(?)] arise [against me(?)]!“",
+"§ 20'':T64": "Vgl. zu einer Ergänzung „I drove [Kumarbi(?) from his throne(?)] at the time [of ...].“ Hoffner, Myths2 1998, 44f.",
+"§ 20'':T65": "Sowohl Hoffner, Myths2 1998, 45 also auch Haas, Literatur 2006, 140 übersetzen: „den Zababa verfluchte ich.“",
+"§ 20'':T66": "Formen sind Plural.",
 "§ 21'':38": "Nach Kollation am Foto über Rasur.",
 "§ 21'':39": "Vgl. HED 2, 457.",
+"§ 21'':T67": "Vgl. zu einer Ergänzung „Es hört dich Ea“ Haas, Literatur 2006, 141, und Hoffner, Myths2 1998, 45.",
+"§ 21'':T68": "nayannit ist ansonsten nicht belegt.",
+"§ 21'':T69": "Vgl. dazu CHD L-N 124b, 208b und Hoffner, Myths2 1998, 45, (beide mit anderer Kola-Aufteilung), HED 6, 21 – alle ohne eine Ergänzung des Anfangs zu kuitki.",
+"§ 21'':T70": "Vgl. CHD L-N 124b und 128b „powerful(?) for you [is ... ]“ jeweils mit Diskussion. Ebenso Hoffner, Myths2 1998, 45. Vgl. auch HED 6, 27 mit einer Übersetzung „agreeable“.",
+"§ 24''':T71": "Hoffner, Myths2 1998, 45, übersetzt: „... of the hand [...“",
+"§ 24''':T72": "Nach CHD und HED wird la-, lai- nicht mit anda gebildet. Für eine Kombination von anda mit dem Ablativ – allerdings nur althethitisch – vgl. Hoffner – Melchert 2008, 266.",
+"§ 24''':T73": "Vgl. Hoffner, Myths2 1998, 45: „May he make ... (of) silver (and) gold!“",
+"§ 25''':T74": "Hoffner, Myths2 1998, 45, nimmt einen Gott „Tauri(?)“ an; Haas, Literatur 2006, 141 „[S]auri“ mit Kommentar, Pecchioli Daddi – Polvani 1990, 124 „[...]-uri“.",
+"§ 25''':T75": "Vgl. folgende Ergänzungen: Hoffner, Myths2 1998, 45: „curses me [at great risk to himself(?)]“; Haas, Literatur 2006, 141: „verflucht mich [mit Gefahr gegen sich selbst].“",
+"§ 25''':T76": "„brennt Feuer“ o.ä.",
+"§ 25''':T77": "Haas, Literatur 2006, 141: „geht in Stücke (oder kocht über)“ mit Kommentar; Hoffner, Myhts2 1998, 45: „will boil over(?)“ mit Anm. 5 auf S. 77. Siehe auch CHD L-N180f. mit Diskussion; vgl. auch HED 6, 62: „matures [into lager?]“.",
+"§ 27'''':T78": "Hoffner, Myths2 1998, 45: „contrived a plan.“",
+"§ 27'''':T79": "Für die Ergänzung „Herr der Weisheit“ vgl. Hoffner, Myths2 1998, 45, und Haas, Literatur 2006, 141.",
+"§ 27'''':T80": "Hoffner, Myths2 1998, 45, ergänzt bei anderer Kolaaufteilung: „Ea, [lord of the source of] wisdom, knows what to do.“",
 "§ 28'''':40": "Corti, SMEA 49, 2007, 112: nu-u[š-ši oder nu-u[š-ma-aš?",
 "§ 28'''':41": "Form unklar – siehe dazu Corti, SMEA 49, 2007, 113 mit Anm. 34 mit Hinweis auf Hoffner, WZKM 86, 1996, 154-156.",
+"§ 28'''':T81": "Vgl. CHD L-N 393b.",
+"§ 28'''':T82": "Vgl. dazu zuletzt Corti, SMEA 49, 2007, 112f. mit weiteren Hinweisen.",
+"§ 28'''':T83": "Vgl. Corti, SMEA 49, 2007, 112, zu diesen Zeilen mit Hinweisen auf weitere Literatur.",
 "§ 29'''':42": "Zum Kolophon mehr bei Mascheroni, SMEA 24 1984, 153f. Siehe zur Lesung auch Carlo, SMEA 49 2007, 116f.",
+"§ 29'''':T84": "Form ist 3. Sg.",
 "T1": "So auch Haas, Literatur 2006, 134. Hoffner, Myths2 1998, 42, und Pecchioli Daddi – Polvani 1990, 128, ergänzen das nicht. Vgl. Pecchioli Daddi – Polvani 1990, 128 Anm. 2 mit Hinweisen auf ältere Übersetzungen und Ergänzungen.",
 "T2": "Form ist Singular. Vgl. Hoffner, Myths2 1998, 42, der die Kola anders aufteilt.",
 "T3": "Haas, Literatur 2006, 134, ergänzt: „[Alalu]“.",

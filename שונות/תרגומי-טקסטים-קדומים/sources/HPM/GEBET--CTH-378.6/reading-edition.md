@@ -31,8 +31,10 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. 11': `[ ... ]`
 **10** `[ ... ]-kiya-[ ... ]`
   - A Vs. 12': `[ ... ]-⸢ki-ya⸣-[ ... ]`
+  - ? : `Vorderseite bricht ab.`
 
 ## § 3''
 
 **11** `[ ... ] DINGIR{MEŠ} [{} {...} {}]`
   - A Rs. 1': `[ ... ] ⸢DINGIR?⸣{MEŠ} [{} {...} {}]`
+  - ? : `Text bricht ab.`

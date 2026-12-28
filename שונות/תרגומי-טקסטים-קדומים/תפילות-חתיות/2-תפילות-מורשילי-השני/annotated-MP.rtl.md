@@ -173,9 +173,9 @@
 - **פירוק:** `mā[n]` ("אם"); `apiya` – "there" ("בו"); `kwiški` ("מישהו"); `anda dai[š]` ("פנימה שָׂם").
 
 ### 30
-`našm(a)=[a]n4=[k]an arḫa dāš`
+`našm(a)=[a]n=[k]an arḫa dāš`
 > או שאותו הלאה לקח.
-- **פירוק:** `našm(a)=[a]n=[k]an` ("או שאותו"; HPM's footnote digit 4 is not text); `arḫa dāš` ("הלאה לקח").
+- **פירוק:** `našm(a)=[a]n=[k]an` ("או שאותו"); `arḫa dāš` ("הלאה לקח").
 
 ### 31
 `ammuk=ma UL kwitki šagg[aḫḫi]`

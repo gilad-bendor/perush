@@ -11,13 +11,13 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **1** `[ ... ]`
   - A Vs. I 1': `[ ... ]x x[ ... ]`
 **2** `[ ... ] tepawēškeḫḫāri`
-  - A Vs. I 1': `[ ... ] ⸢te?⸣-pa-⸢u-e?⸣-⸢eš-ke⸣-eḫ-ḫa-a-ri1`
+  - A Vs. I 1': `[ ... ] ⸢te?⸣-pa-⸢u-e?⸣-⸢eš-ke⸣-eḫ-ḫa-a-ri`
 **3** `[ ... ]`
   - A Vs. I 2': `x[ ... ]`
 **4** `LUGAL-uš=za? {URU}kummiy[a]š ANA {d}ANU[M ... ]`
   - A Vs. I 3': `⸢LUGAL?⸣-uš-za {URU}kum-mi-y[a-a]š A-NA ⸢{d}?A⸣-NU[M ... ]`
 **5** `[ ... ] DINGIR{MEŠ}-aš attaš LÚ-aš ḫašta`
-  - A Vs. I 3': `[ ... ] DINGIR{MEŠ}-aš at-ta-aš LÚ?2-aš (Rasur) ḫa-aš-ta`
+  - A Vs. I 3': `[ ... ] DINGIR{MEŠ}-aš at-ta-aš LÚ?-aš (Rasur) ḫa-aš-ta`
 **6** `šalla-[ ... ]`
   - A Vs. I 4': `šal-la-[ ... ]`
 **7** `7-anki=mu dankui KI-pi menaḫ[ḫanda ... ]`
@@ -40,7 +40,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **14** `piyēr=ma=mu ŠA {d}NARA ḫa[t]tā[tar]`
   - A Vs. I 10': `pí-i-e-er-ma-mu ŠA {d}NA-RA ḫa-[at]-⸢ta-a⸣-[tar]`
 **15** `[ ... ] ḫattātar piyēr`
-  - A Vs. I 10': `[ ... ] ḫa-at-ta-a3-tar pí-i-e-er`
+  - A Vs. I 10': `[ ... ] ḫa-at-ta-a-tar pí-i-e-er`
 **16** `ḫarmi=ma=at [ ... ] GALGA-tarr=a`
   - A Vs. I 11': `ḫar-mi-ma-at [ ... ] GALGA-tar-ra`
 **17** `ŠA {d}ANU LÚ-tar ḫarmi`

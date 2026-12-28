@@ -46,7 +46,7 @@
 [
 "A",
 "4'",
-"[iš-ša?-a]1z?-zi-⸢ya⸣-aš-ma-kán [ … ]"
+"[iš-ša?-a]z?-zi-⸢ya⸣-aš-ma-kán [ … ]"
 ]
 ],
 "tr": "[Er/sie führ]t sie (scil. die Opfer) aber [ ... ]",
@@ -81,7 +81,7 @@
 "[SÍSKUR{ḪI]}.⸢A⸣-aš-ma-aš pár-ku-⸢i⸣ [ … ]"
 ]
 ],
-"tr": "Eure1 [Opfe]r aber rein (und) [angenehm …].",
+"tr": "Eure [Opfe]r aber rein (und) [angenehm …].",
 "trlang": "DE"
 },
 {
@@ -97,7 +97,7 @@
 "[ … ] šu-ma-a-aš [ … ] ¬¬¬"
 ]
 ],
-"tr": "[ ... ] EUCH2 [ ... ]",
+"tr": "[ ... ] EUCH [ ... ]",
 "trlang": "DE"
 },
 {
@@ -111,6 +111,11 @@
 "A",
 "8'",
 "[ … šu]-ma-a-a[š … ] [ … ] x x [ … ]"
+],
+[
+"?",
+"",
+"Text bricht ab."
 ]
 ],
 "tr": "[ ... E]UC[H ... ]",

@@ -19,3 +19,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A 4': `ŠA {m}mur -ši-[li ...] [ ... DINGIR?]{MEŠ}-aš ar-ku-u-wa-a[r ...]`
 **4** `[ ... LU]GAL kuwapi karū [ ... ]`
   - A 6': `[ ... LU]GAL ku-wa-pí ka-ru-⸢ú⸣ [ ... ]`
+  - ? : `Text bricht ab.`

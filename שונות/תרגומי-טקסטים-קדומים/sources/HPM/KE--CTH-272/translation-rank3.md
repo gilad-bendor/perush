@@ -16,7 +16,7 @@ Licence: CC BY-SA 4.0.
 **5** Habt ihr so das Wort meines Vater bewahrt?
 **6** 
 **7** wird es hier (für euch) kein Greisenalter geben.
-**8** Für euch gilt2 das Wort meines Vaters!
+**8** Für euch gilt das Wort meines Vaters!
 
 ## § 3'
 
@@ -24,9 +24,9 @@ Licence: CC BY-SA 4.0.
 
 ## § 4'
 
-**10** Folgendes3 gehört aber zu seinem Geschenk:4 50 Brote - jeweils 10 (von jedem Lieferant),
+**10** Folgendes gehört aber zu seinem Geschenk: 50 Brote - jeweils 10 (von jedem Lieferant),
 **11** aus dem Haus(personal) gehen mit ihm ein Mann und eine Frau,
-**12** (nachdem)5 er 1 kapunu Feld noch hinzu genommen hat.
+**12** (nachdem) er 1 kapunu Feld noch hinzu genommen hat.
 
 ## § 5'
 
@@ -39,13 +39,13 @@ Licence: CC BY-SA 4.0.
 
 ## § 6'
 
-**19** „Du bist ein dienstpflichtiger Diener und jener ist ebenso ein dienstpflichtiger Diener!“6
+**19** „Du bist ein dienstpflichtiger Diener und jener ist ebenso ein dienstpflichtiger Diener!“
 **20** Wenn mein Vater euch (dann) zu euch nach Hause zurückließ,
 **21** - so wie er gewöhnlich für euch zu schreiben pflegte -
 **22** hatte er nicht für euch, DUGUD-Funktionäre, eine (Instruktions)tafel anfertigen lassen?
 **23** Und nun schau dir an (wie es bei euch zugeht)!
 **24** Ihr geht in das Land
-**25** und den Amen lasst ihr keine Gerechtigkeit widerfahren7.
+**25** und den Amen lasst ihr keine Gerechtigkeit widerfahren.
 
 ## § 7'
 
@@ -54,8 +54,8 @@ Licence: CC BY-SA 4.0.
 **28** Du gehst in sein Haus,
 **29** isst,
 **30** trinkst,
-**31** wirst beschenkt8,
-**32** nimmst des Armen das Seine,9
+**31** wirst beschenkt,
+**32** nimmst des Armen das Seine,
 **33** untersuchst aber seine Rechtssache nicht!
 **34** So habt ihr das Wort meines Vaters erfüllt?
 **35** Jetzt wird hier folgendermaßen verfahren:

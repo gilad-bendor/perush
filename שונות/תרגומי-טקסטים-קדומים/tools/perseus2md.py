@@ -15,6 +15,10 @@ A line = {"label": "116", "text": "ἦ τοι μὲν πρώτιστα Χάος 
     and tagged in the Hebrew, see the corpus's renderings.md);
   - mark "add": the whole line is in <add> (Th. 929a–t, the lines quoted by Galen: Evelyn-White prints them apart);
   - mark "part": <del> inside a line (WD 169a–d, a papyrus with restorations): the restored parts are printed in [ ].
+  The Homeric Hymns' files (Round 15 run 6) use other tags: a whole line in <supplied> → mark "supp" (an editor's
+  conjecture for a lost line), <supplied> or <add> inside a line → "torn"; both print the supplied words in [ ];
+  <surplus> → "del"; <gap/> → "[…]" where it stands; <choice> → its <corr>; <note>s are dropped.
+GLAUx files (alekkeersmaekers/glaux: the same AGDT format, NFD, with a `line` per word) are read by parse_tb as they are.
 A word = {"form", "lemma", "postag", "rel", "cite", "parse"} (artificial elliptic nodes and punctuation dropped).
 
 The treebank has no line numbers (WD) or a `cite` per word (Theogony, "…:1.<line>"); words are aligned to the lines
@@ -70,9 +74,21 @@ def parse_tei(path):
     for m in re.finditer(r"<l\b([^>]*)>(.*?)</l>", body, re.S):
         attrs, inner = m.group(1), m.group(2)
         n = re.search(r'\bn="([^"]+)"', attrs).group(1)
-        core = inner.strip()
+        core = re.sub(r"<!--.*?-->|<note\b.*?</note>", "", inner, flags=re.S).strip()
+        core = re.sub(r"<choice\b.*?<corr>(.*?)</corr>.*?</choice>", r"\1", core, flags=re.S)
+        core = re.sub(r"<milestone\b[^>]*/>", "", core).strip()
+        core = re.sub(r"<gap\b[^>]*/>\s*", "[…] ", core)
         mark = ""
-        if re.fullmatch(r"<del>.*</del>", core, re.S) and core.count("<del>") == 1:
+        if "<surplus" in core or "<supplied" in core or (core.count("<add>") and not core.startswith("<add>")):
+            if "<surplus" in core:
+                mark, text = "del", _clean(core.replace("[", "").replace("]", ""))
+            else:
+                whole = re.fullmatch(r"\[?\s*<supplied[^>]*>[^<]*</supplied>\s*\]?", core)
+                mark = "supp" if whole else "torn"
+                if whole:
+                    core = core.replace("[", "").replace("]", "").strip()
+                text = _clean(re.sub(r"</(?:supplied|add)>", "]", re.sub(r"<(?:supplied|add)\b[^>]*>", "[", core)))
+        elif re.fullmatch(r"<del>.*</del>", core, re.S) and core.count("<del>") == 1:
             mark = "del"
             text = _clean(core)
         elif re.fullmatch(r"<add>.*</add>", core, re.S) and core.count("<add>") == 1:
@@ -84,6 +100,8 @@ def parse_tei(path):
             text = re.sub(r"\]\s*\[", " ", text)
         else:
             text = _clean(core)
+        if not mark and re.fullmatch(r"\[[^\]…]+\]", text):
+            mark = "supp"  # square brackets typed as text (h.Hom. 31.15a)
         out.append({"label": n, "text": text, "mark": mark, "words": []})
     return out
 

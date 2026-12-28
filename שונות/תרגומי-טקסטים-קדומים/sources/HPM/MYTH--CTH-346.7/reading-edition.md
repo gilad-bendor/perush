@@ -34,7 +34,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **11** `na-[ ... p]ait?`
   - A Vs. 9': `na-x[ ... ] [ ... p]a?-it`
 **12** `MUNUS-aš=za {d}[ ... ]`
-  - A Vs. 10': `MUNUS-aš1-za (Rasur) {d}x[ ... ]`
+  - A Vs. 10': `MUNUS-aš-za (Rasur) {d}x[ ... ]`
 **13** `[ ... ] ḫu-[ ... ]`
   - A Vs. 11': `[ ... ]x x x ḫu-[ ... ]`
   - A : `Text bricht ab.`

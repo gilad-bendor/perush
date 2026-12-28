@@ -2,7 +2,7 @@
 
 נוסח הבסיס: המהדורה הביקורתית של A. Chrzanowska בפורטל ההיתיתולוגיה של מיינץ (HPM, "Beschwörungsrituale der Hethiter", 2016; CC BY-SA 4.0): נוסח משולב לכל משפט (kolon), ותחתיו כל כתבי היד. הטקס נשמר בכתב חתי חדש (המאה ה־13 לפנה"ס) במסורת קדומה יותר, מאַרְזַוָה שבמערב אנטוליה. כתב היד המוביל הוא A = KUB 9.31 (צד אחורי, טורים III–IV), לוח "מקובץ" שעליו שלושה טקסים נגד מגפה (ראו הקולופון); לצדו העותקים B (B1–B2), C (C1–C5, שברים מצורפים), D, E (E1–E2), F (F1–F3) ו־G, כפי שהם מופיעים במהדורה (מספרי הלוחות שלהם אינם נתונים בקבצי הבסיס שלנו). עותק C פותח בנוסח אחר ("אם השנה מקולקלת, ובמחנה מתים"), ובסופו קולופון משלו. מספרי השורות הם מספרי המשפטים של HPM (1–107, וגם 73a, 86a); הסעיף (§) בכותרת. התרגום מן הנוסח המשולב; הבדלי תוכן בין כתבי היד בשדה **נוסחים**.
 
-סימנים: `[ ]` – משוחזר (בידי העורכת, לפי העותקים המקבילים, או בידינו – ואז נאמר); `[…]` – שבור; `…` – מילה שלא נקראה; `( )` – הוסף לשם הבנה; `?` – קריאה או פירוש לא ודאיים; `*…*` – תרגום לא ודאי. מילה עברית מוקפת בסוגריים מרובעים כשגזע המילה החתית משוחזר. המילים הקבועות (כבחוקים החתיים ובהוראות לאנשי בית האל, `../../חוקים-ובריתות/renderings.md` §7, ו־`../renderings.md` §R1–§R1a): *UMMA X* = `כה (אומר) X`; *SÍSKUR* = `טקס`; *ÚŠ* = `מגפה`; *KARAŠ* = `מחנה`, *EN.MEŠ KARAŠ* = `אדוני המחנה`; *LÍL* / *gimra-* = `הבָּר`; *LÚ.KÚR* = `אויב`; *idālu-* = `רע`, `הרעה`; *UDU.ŠIR* = `אַיִל`; *MÁŠ.GAL* = `תיש`; *DINGIR-LUM* = `אֵל`; *dai-* = `שׂם`, *dā-* = `לקח`; *peda-* = `נשא`, *uda-* = `הביא`; *penna-* = `הסיע`, *unna-* = `נהג`; *tarna-* = `שילח`, *anda tarna-* = `הכניס`; *šipant-* = `הקריב` (במקורו: "ניסך, הקריב בניסוך או בשחיטה"); *kāša* = `הנה`; *namma* = `ועוד`; *kinuna* = `ועתה`; *kiššan memai* = `כך אומר`. הטקס מנוסח בהווה החתי, והוא מתורגם בבינוני, בגוף שבו הוא כתוב: אַשְׁחֶלָּה מדבר בגוף ראשון ("אני לוקח"), ואחר כך ההוראות עוברות לגוף שלישי ("לוקחים", "מקריב").
+סימנים: `[ ]` – משוחזר (בידי העורכת, לפי העותקים המקבילים, או בידינו – ואז נאמר); `[…]` – שבור; `…` – מילה שלא נקראה; `( )` – הוסף לשם הבנה; `?` – קריאה או פירוש לא ודאיים; `*…*` – תרגום לא ודאי. מילה עברית מוקפת בסוגריים מרובעים כשגזע המילה החתית משוחזר. המילים הקבועות (כבחוקים החתיים ובהוראות לאנשי בית האל, `../../חוקים-ובריתות/renderings.md` §7, ו־`../renderings.md` §R1–§R1a): *UMMA X* = `כה (אומר) X`; *SÍSKUR* = `טקס`; *ÚŠ* = `מגפה`; *KARAŠ* = `מחנה`, *EN.MEŠ KARAŠ* = `אדוני המחנה`; *LÍL* / *gimra-* = `הבָּר`; *LÚ.KÚR* = `אויב`; *idālu-* = `רע`, `הרעה`; *UDU.ŠIR* = `אַיִל`; *MÁŠ.GAL* = `תיש`; *DINGIR-LUM* = `אֵל`; *dai-* = `שׂם`, *dā-* = `לקח`; *peda-* = `נשא`, *uda-* = `הביא`; *penna-*, *unna-* = `נהג`; *tarna-* = `שילח`, *anda tarna-* = `הכניס`; *šipant-* = `הקריב` (במקורו: "ניסך, הקריב בניסוך או בשחיטה"); *kāša* = `הנה`; *namma* = `ועוד`; *kinuna* = `ועתה`; *kiššan memai* = `כך אומר`. הטקס מנוסח בהווה החתי, והוא מתורגם בבינוני, בגוף שבו הוא כתוב: אַשְׁחֶלָּה מדבר בגוף ראשון ("אני לוקח"), ואחר כך ההוראות עוברות לגוף שלישי ("לוקחים", "מקריב").
 
 ## §1 – הפתיחה: אם מגפה במחנה
 
@@ -165,8 +165,8 @@
 
 ### 20
 `lukkatti=ma=aš LÍL-ri pennaḫḫi`
-> ובשחר אני מסיע אותם אל הבָּר.
-- **פירוק:** `lukkatti=ma` – lukkatt- "dawn, next morning", d.-l. + =ma ("ובשחר"); `=aš` – =aš "them", acc. pl. c. ("אותם"); `LÍL-ri` – gimra- (LÍL) "open country, steppe", d.-l. ("אל הבָּר"); `pennaḫḫi` – penna- "drive (away)", pres. 1sg ("אני מסיע").
+> ובשחר אני נוהג אותם אל הבָּר.
+- **פירוק:** `lukkatti=ma` – lukkatt- "dawn, next morning", d.-l. + =ma ("ובשחר"); `=aš` – =aš "them", acc. pl. c. ("אותם"); `LÍL-ri` – gimra- (LÍL) "open country, steppe", d.-l. ("אל הבָּר"); `pennaḫḫi` – penna- "drive (away)", pres. 1sg ("אני נוהג").
 - **נוסחים:** D כותב `gimri` (המילה ש־LÍL כותב), על גבי מחיקה.
 - **תרגומים:** Chrzanowska (HPM): "Am nächsten Morgen aber treibe ich sie aufs (freie) Feld."
 - **הקבלה:** [equivalent] `וְשִׁלַּח אֶת הַצִּפֹּר הַחַיָּה עַל פְּנֵי הַשָּׂדֶה` (ויקרא יד:ז) – השדה הפתוח, מחוץ למקום היישוב. [divergence] `וְשִׁלַּח אֶת הַשָּׂעִיר בַּמִּדְבָּר` (ויקרא טז:כב) – כאן לא מדבר אלא "הבָּר", השטח הפתוח שבין המחנה ובין הגבול.
@@ -281,8 +281,8 @@
 
 ### 34
 `n=aš LÍL-ri pennianzi`
-> ואותם מסיעים אל הבָּר,
-- **פירוק:** `n=aš` – nu "and" + =aš "them", acc. pl. c. ("ואותם"); `LÍL-ri` – gimra- (LÍL) "open country", d.-l. ("אל הבָּר"); `pennianzi` – penna- "drive (away)", pres. 3pl ("מסיעים").
+> ואותם נוהגים אל הבָּר,
+- **פירוק:** `n=aš` – nu "and" + =aš "them", acc. pl. c. ("ואותם"); `LÍL-ri` – gimra- (LÍL) "open country", d.-l. ("אל הבָּר"); `pennianzi` – penna- "drive (away)", pres. 3pl ("נוהגים").
 - **תרגומים:** Chrzanowska (HPM): "Sie treiben sie auf das (freie) Feld"
 - **הערות:** כמו 20, אבל עכשיו כל המתנות יחד, ובגוף שלישי רבים.
 
@@ -357,8 +357,8 @@
 
 ### 43
 `n=aš LÍL-ri namma tamēdani AŠRI pennianzi`
-> ואותם מסיעים אל הבָּר, עוד אל מקום אחר;
-- **פירוק:** `n=aš` – nu "and" + =aš "them", acc. pl. c. ("ואותם"); `LÍL-ri` – gimra- "open country", d.-l. ("אל הבָּר"); `namma` – namma "further, again" ("עוד"); `tamēdani AŠRI` – tamai- "other" + AŠRU (Akk.) "place", d.-l. ("אל מקום אחר"); `pennianzi` – penna- "drive (away)", pres. 3pl ("מסיעים").
+> ואותם נוהגים אל הבָּר, עוד אל מקום אחר;
+- **פירוק:** `n=aš` – nu "and" + =aš "them", acc. pl. c. ("ואותם"); `LÍL-ri` – gimra- "open country", d.-l. ("אל הבָּר"); `namma` – namma "further, again" ("עוד"); `tamēdani AŠRI` – tamai- "other" + AŠRU (Akk.) "place", d.-l. ("אל מקום אחר"); `pennianzi` – penna- "drive (away)", pres. 3pl ("נוהגים").
 - **תרגומים:** Chrzanowska (HPM): "Sie treiben sie (sc. die Widder und die Ziegenböcke) auf das (freie) Feld an einen weiteren anderen Ort,"
 - **הערות:** "עוד אל מקום אחר": מקום אחר בבָּר, לא המקום של 20 ושל 34 – אין שבים אל המקום שבו נשלחה הרעה. הכינוי *=aš* "אותם" הוא האֵילִים והתישים; "כל אלה" (44) הם שאר הדברים.
 
@@ -436,7 +436,7 @@
 
 ### 54
 `kinuna=wa kāša t[uk(?) ANA DINGIR]-LIM zeiantaz namma IŠTU UZU NINDA KAŠ [ … ]-edani piyawēn`
-> ועתה – הנה, ל[ך?, לָאֵל], מן המבושל, ועוד מן הבשר, הלחם והשכר […] נתנו;
+> ועתה – הנה, ל[ך?, לָאֵל], מן המבושל, ועוד מן הבשר, הלחם והשכר […] נָתַנּוּ;
 - **פירוק:** `kinuna=wa` – kinun "now" + =wa(r) ("ועתה", F3); `kāša` – kāša "here, behold" ("הנה", F21); `t[uk(?)` – tuk "to you", dat. (restored; the edition's `?` kept: "ל[ך?]"); `ANA DINGIR]-LIM` – ANA "to" + DINGIR-LIM "god" (restored; "[לָאֵל]"); `zeiantaz` – zeyant- "cooked", ptcp., abl. ("מן המבושל"); `namma` – namma "further" ("ועוד"); `IŠTU UZU NINDA KAŠ` – IŠTU "from, with" + UZU "meat" + NINDA "bread" + KAŠ "beer" ("מן הבשר, הלחם והשכר"); `[ … ]-edani` – the end of a d.-l. ("[…]"); `piyawēn` – pai- "give", pret. 1pl ("נתנו").
 - **נוסחים:** C1 שונה: `ḫūišawaz` ("מן החי"? "מן הנא"?) לצד המבושל, ו־`SUM-en` (הסימן של *pai-*); הקריאה קשה.
 - **תרגומים:** Chrzanowska (HPM): "Jetzt haben wir d[ir, Gottheit,] hier vom Gegarten (und) außerdem Fleisch, Brot (und) Bier [ … ] … gegeben." – כמונו.
@@ -623,8 +623,8 @@
 
 ### 77
 `n=aš LÍL-ri namma tamēdani AŠRI pennianzi`
-> ואותם מסיעים אל הבָּר, עוד אל מקום אחר;
-- **פירוק:** `n=aš` – nu "and" + =aš "them", acc. pl. c. ("ואותם"); `LÍL-ri` – gimra- "open country", d.-l. ("אל הבָּר"); `namma` – "again, further" ("עוד"); `tamēdani AŠRI` – "another place", d.-l. ("אל מקום אחר"); `pennianzi` – penna- "drive (away)", pres. 3pl ("מסיעים").
+> ואותם נוהגים אל הבָּר, עוד אל מקום אחר;
+- **פירוק:** `n=aš` – nu "and" + =aš "them", acc. pl. c. ("ואותם"); `LÍL-ri` – gimra- "open country", d.-l. ("אל הבָּר"); `namma` – "again, further" ("עוד"); `tamēdani AŠRI` – "another place", d.-l. ("אל מקום אחר"); `pennianzi` – penna- "drive (away)", pres. 3pl ("נוהגים").
 - **נוסחים:** E1 בלי *LÍL-ri*.
 - **תרגומים:** Chrzanowska (HPM): "Sie treiben sie (sc. den Widder, das Schaf und das Schwein) auf das (freie) Feld an einen weiteren anderen Ort hin."
 - **הערות:** זהה ל־43.
@@ -727,8 +727,8 @@
 
 ### 90
 `n=at LÍL-ri namma tamēdani pedi pennianzi`
-> ואותם מסיעים אל הבָּר, עוד אל מקום אחר;
-- **פירוק:** `n=at` – nu "and" + =at "them", acc. pl. ("ואותם"); `LÍL-ri` – gimra- "open country", d.-l. ("אל הבָּר"); `namma` – "again, further" ("עוד"); `tamēdani pedi` – tamai- "other" + pedan- "place", d.-l. ("אל מקום אחר"); `pennianzi` – penna- "drive (away)", pres. 3pl ("מסיעים").
+> ואותם נוהגים אל הבָּר, עוד אל מקום אחר;
+- **פירוק:** `n=at` – nu "and" + =at "them", acc. pl. ("ואותם"); `LÍL-ri` – gimra- "open country", d.-l. ("אל הבָּר"); `namma` – "again, further" ("עוד"); `tamēdani pedi` – tamai- "other" + pedan- "place", d.-l. ("אל מקום אחר"); `pennianzi` – penna- "drive (away)", pres. 3pl ("נוהגים").
 - **נוסחים:** B1 בלי *namma*; E1 כותב `gimri`.
 - **תרגומים:** Chrzanowska (HPM): "Sie treiben sie (sc. den Stier, das Mutterschaf und die Schafe) auf das (freie) Feld an einen weiteren anderen Ort."
 - **הערות:** כמו 43 ו־77 (כאן `pedi` החתי במקום האכדוגרמה *AŠRI*, ו־*=at* במקום *=aš*: אותה עברית).
@@ -820,10 +820,10 @@
 
 ### 103
 `nu SISKUR kilāuwaš GIM-an DÙ-anzi`
-> וכיצד עושים את טקס הַקִּילָאוּוָה(?);
-- **פירוק:** `nu` – nu "and" ("ו־"); `SISKUR` – "ritual" ("טקס"); `kilāuwaš` – kilauwa-?, gen. (unclear; "הַקִּילָאוּוָה(?)"); `GIM-an` – maḫḫan (GIM-an) "how, as" ("כיצד"); `DÙ-anzi` – iya- (DÙ) "do", pres. 3pl ("עושים").
+> וכיצד עושים את טקס הקֵילוּאִים(?);
+- **פירוק:** `nu` – nu "and" ("ו־"); `SISKUR` – "ritual" ("טקס"); `kilāuwaš` – kelu-? (so HPM), gen. pl. ("הקֵילוּאִים(?)"); `GIM-an` – maḫḫan (GIM-an) "how, as" ("כיצד"); `DÙ-anzi` – iya- (DÙ) "do", pres. 3pl ("עושים").
 - **תרגומים:** Chrzanowska (HPM): "führen sie das Ritual des kelu durch“." – *kilāuwaš* מזוהה עם *kelu-*; אנו בתעתיק, עם סימן שאלה.
-- **הערות:** המילה *kilāuwaš* אינה ברורה (שם של טקס? של מקום?): היא נשארת בתעתיק.
+- **הערות:** אם *kilāuwaš* הוא *kēlu-*, זה הדבר שתולים בראשית הטקס של זרפייה (ZR 6, 25), הכתוב גם הוא בלוח של אשחלה; מהו – אינו נאמר.
 
 ### 104
 `1 SISKUR INIM {I}Uḫḫamūwa`

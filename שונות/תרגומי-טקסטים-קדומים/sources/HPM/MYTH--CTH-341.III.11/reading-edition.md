@@ -9,7 +9,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 1'
 
 **1** `[ ... {d}U]TU AN-E 1-aš zā-[ ... ]`
-  - A 1': `¬¬¬ [ ... {d}U]TU AN-E 1-aš za-⸢a⸣1-x[ ... ]`
+  - A 1': `¬¬¬ [ ... {d}U]TU AN-E 1-aš za-⸢a⸣-x[ ... ]`
 **2** `[ ... ]-ai`
   - A 2': `[ ... ]-⸢a⸣-i`
 **3** `nu {d}GIŠ.GIM.M[AŠ ... ]`

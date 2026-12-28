@@ -103,7 +103,7 @@
 > ו…[…]
 
 ### 18
-`[ ... ] ḫamankan2`
+`[ ... ] ḫamankan`
 > […] קשור,
 - **פירוק:** `ḫamankan` – ḫamenk- "bind", part. n. ("קשור"; HL1 156, AM 13).
 
@@ -211,7 +211,7 @@
 
 
 ### 38
-`⸢TÚG⸣ DINGIR-LIM4=wa=za=kan TŪDITTĪ{ḪI.A} EGIR-pa pašket`
+`⸢TÚG⸣ DINGIR-LIM=wa=za=kan TŪDITTĪ{ḪI.A} EGIR-pa pašket`
 > בבגד האלה – את הסיכות לאחור היתה תוקעת,
 - **פירוק:** `TÚG DINGIR-LIM=wa=za=kan` – "the garment of the deity" ("בבגד האלה"); `TŪDITTĪ{ḪI.A}` – Akk. tudittu "toggle pin" ("את הסיכות"); `EGIR-pa` ("לאחור"); `pašket` – pašk- "stick in, fasten", iter. pret. 3sg ("היתה תוקעת"; HPM "befestigte sie hinten").
 
@@ -257,8 +257,9 @@
 
 ### 46
 `A-NA ⸢GUNNI⸣=šan [{GIŠ}kalmišaniš wišuriy]andat`
-> על האח [נחנקו הגזרים],
-- **פירוק:** `A-NA GUNNI=šan` – "on the hearth" ("על האח", TE 21); `[{GIŠ}kalmišaniš wišuriy]andat` ("[נחנקו הגזרים]", TE 21).
+> על הָאָח [נחנקו הגזרים],
+- **פירוק:** `A-NA GUNNI=šan` – "on the hearth" ("על הָאָח", TE 21); `[{GIŠ}kalmišaniš wišuriy]andat` ("[נחנקו הגזרים]", TE 21).
+- **הערת שוליים:** הָאָח: מקום האש בבית.
 
 ### 47
 `INA TÙR=kan UDU!{ḪI.A} [wišuriyandat]`
@@ -271,7 +272,7 @@
 - **פירוק:** `[INA] É.GU4=kan` – "in the cattle-barn" ("[ברפת]", TE 24); `GU4{ḪI.A}` ("השוורים"); `wišuriandat` ("נחנקו").
 
 ### 49
-`[AMA-ŠU DUMU-ŠU=ya wišuria]ndat7`
+`[AMA-ŠU DUMU-ŠU=ya wišuria]ndat`
 > [הָאֵם וגם הילד שלה – נחנקו],
 - **פירוק:** `[AMA-ŠU DUMU-ŠU=ya wišuria]ndat` – "the mother and her child choked" ("[הָאֵם וגם הילד שלה – נחנקו]"; TE 251 `את הילד שלה`).
 
@@ -381,8 +382,8 @@
 
 ### 69
 `A-NA GU[NNI]-i=ššan!? {GIŠ}kalmišan[eš SIG5]-yantat`
-> על האח – הגזרים [החלימו],
-- **פירוק:** `A-NA GU[NNI]-i=ššan!?` ("על האח"); `{GIŠ}kalmišan[eš` ("הגזרים"); `SIG5]-yantat` ("[החלימו]").
+> על הָאָח – הגזרים [החלימו],
+- **פירוק:** `A-NA GU[NNI]-i=ššan!?` ("על הָאָח"); `{GIŠ}kalmišan[eš` ("הגזרים"); `SIG5]-yantat` ("[החלימו]").
 
 ## CTH 333, § 12″ – כל מה שנחנק – מחלים
 

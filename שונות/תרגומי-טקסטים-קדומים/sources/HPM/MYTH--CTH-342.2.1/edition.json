@@ -129,7 +129,7 @@
 [
 "B",
 "Vs. II 5''",
-"[ ... ]Ì-ŠU1 [ ... ]"
+"[ ... ]Ì-ŠU [ ... ]"
 ]
 ],
 "tr": "[ ... ] sein Öl [ ... ]",
@@ -161,7 +161,7 @@
 [
 "B",
 "Vs. II 7''",
-"[ ... ]x2"
+"[ ... ]x"
 ]
 ],
 "tr": "[ ... ]",
@@ -278,7 +278,7 @@
 [
 "B",
 "Vs. III 2'",
-"[ ...? ] ka-an-ti-ya ÉRIN{MEŠ}-⸢TI⸣ x3[ ... ]"
+"[ ...? ] ka-an-ti-ya ÉRIN{MEŠ}-⸢TI⸣ x[ ... ]"
 ]
 ],
 "tr": "[ ... ] und dem Getreide des Heeres [ ... ]",
@@ -426,15 +426,15 @@
 [
 "A",
 "Vs. 3'",
-"[ _ (_) ]x-x-aš-ša4 ⸢MUL⸣-a[š ... ]"
+"[ _ (_) ]x-x-aš-ša ⸢MUL⸣-a[š ... ]"
 ],
 [
 "B",
 "Vs. III 10'",
-"{d}ku-mar-bi-iš MUL!5-aš ú-[ez-zi]"
+"{d}ku-mar-bi-iš MUL!-aš ú-[ez-zi]"
 ]
 ],
-"tr": "Der Stern des Kumarbi1 k[ommt].",
+"tr": "Der Stern des Kumarbi k[ommt].",
 "trlang": "DE"
 },
 {
@@ -452,7 +452,7 @@
 [
 "B",
 "Vs. III 11'",
-"nu-za ke-e-da-an-ta ú-⸢i6⸣-[te-ni-it] ar-ra-at-ta-ru"
+"nu-za ke-e-da-an-ta ú-⸢i⸣-[te-ni-it] ar-ra-at-ta-ru"
 ]
 ],
 "tr": "Er soll sich mit diesem Wa[sser] waschen,",
@@ -520,7 +520,7 @@
 [
 "B",
 "Vs. III 13'",
-"GEŠTIN ⸢e⸣-[ku-ud-du7] ¬¬¬"
+"GEŠTIN ⸢e⸣-[ku-ud-du] ¬¬¬"
 ]
 ],
 "tr": "(und) Wein trinke[n]!",
@@ -717,7 +717,7 @@
 [
 "A",
 "Rs. 1",
-"[ḫu]-⸢u⸣-[m]a-an-da an-da l[a-g]a-⸢a!⸣-an8"
+"[ḫu]-⸢u⸣-[m]a-an-da an-da l[a-g]a-⸢a!⸣-an"
 ],
 [
 "B",
@@ -810,6 +810,7 @@
 "§ 7'':5": "Text: NAB.",
 "§ 7'':6": "Groddek, DBH 14, 2004, 114: -⸢e?⸣-.",
 "§ 7'':7": "Groddek, DBH 14, 2004, 114, liest: GEŠTIN-a[n e-ku-ud-du].",
+"§ 7'':T1": "Text A liefert wohl den notwendigen Genitiv Kumarbiyaš o.ä. Der Satz dürfte parallel zu Kolon 17 konstruiert sein.",
 "§ 9''':8": "Der Anfang des Kolon steht in der Kolumne davor, die komplett abgebrochen ist.",
 "T1": "Text A liefert wohl den notwendigen Genitiv Kumarbiyaš o.ä. Der Satz dürfte parallel zu Kolon 17 konstruiert sein."
 }

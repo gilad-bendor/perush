@@ -194,7 +194,7 @@
 [
 "A1",
 "Vs. I 9'",
-"na-aš NU.SIG51-ta"
+"na-aš NU.SIG5-ta"
 ]
 ],
 "tr": "(Die Antwort) war ungünstig.",
@@ -275,6 +275,11 @@
 "A1",
 "Vs. I 16'",
 "[ ... -y]a"
+],
+[
+"?",
+"",
+"Lücke von etwa fünf Zeilen."
 ]
 ],
 "tr": "[ ... ]",
@@ -357,7 +362,7 @@
 "[ ... a]m-me-e-da-az ZI-za [ …] x"
 ]
 ],
-"tr": "[ ... auf m]einen1 Wunsch [ ... ]",
+"tr": "[ ... auf m]einen Wunsch [ ... ]",
 "trlang": "DE"
 },
 {
@@ -499,6 +504,11 @@
 "A1",
 "Vs. I 31'",
 "[ ... ]-x x x x-⸢ma⸣ QA-TAM-MA"
+],
+[
+"?",
+"",
+"Vorderseite I bricht ab."
 ]
 ],
 "tr": "ebenso aber [ ... ].",
@@ -533,7 +543,7 @@
 "[ ... ] am-mu-uk EGIR-a[n _ ]-x-⸢ki?⸣ x [ ... ]"
 ]
 ],
-"tr": "[ ... ] hinte[r] MIR2 [ ... ].“",
+"tr": "[ ... ] hinte[r] MIR [ ... ].“",
 "trlang": "DE"
 },
 {
@@ -581,7 +591,7 @@
 "⸢nu-wa⸣-za ma-a-an [LUGAL-u]š DINGIR-LIM-iš ki-ša-ri"
 ]
 ],
-"tr": "Wenn ein [Köni]g Gott wird3,",
+"tr": "Wenn ein [Köni]g Gott wird,",
 "trlang": "DE"
 },
 {
@@ -597,7 +607,7 @@
 "ša-ra-a-m[a ku-i]š ku-iš LUGAL-uš iš-pár-za-zi"
 ]
 ],
-"tr": "welcher König ab[er auch im]mer (dann) hoch4 kommt",
+"tr": "welcher König ab[er auch im]mer (dann) hoch kommt",
 "trlang": "DE"
 },
 {
@@ -629,7 +639,7 @@
 "ki-i-wa-aš-ma-aš iš-ḫi-ú-ul i-ya-n[u-u]n"
 ]
 ],
-"tr": "'Diesen Vertrag habe ich euch gema[ch]t.'“5",
+"tr": "'Diesen Vertrag habe ich euch gema[ch]t.'“",
 "trlang": "DE"
 },
 {
@@ -645,7 +655,7 @@
 "GIM-an-ma-an-na-aš-kán ḪUL-u-wa A-WA-TE{MEŠ} iš-tar-ni-šum-mi ú-e-eḫ-ta-at"
 ]
 ],
-"tr": "Als aber unter ihnen6 böse Worte gegen uns7 umhergingen,",
+"tr": "Als aber unter ihnen böse Worte gegen uns umhergingen,",
 "trlang": "DE"
 },
 {
@@ -690,7 +700,7 @@
 [
 "A1",
 "Vs. II 14'",
-"A-BU-YA-wa-mu ke!2-e-⸢da⸣-ni me-ḫu-⸢ni⸣ Ú-UL uš-ke-ez-zi"
+"A-BU-YA-wa-mu ke!-e-⸢da⸣-ni me-ḫu-⸢ni⸣ Ú-UL uš-ke-ez-zi"
 ]
 ],
 "tr": "„Mein Vater beachtet mich nicht in dieser Zeit.",
@@ -741,7 +751,7 @@
 "A-BU-YA-mu-za pé-ra-an Ú-UL ⸢ku⸣-iš-ki mar-ki-⸢ya⸣-at"
 ]
 ],
-"tr": "Vor mir (i.e. in meiner Anwesenheit) missbilligte niemand meinen Vater.8",
+"tr": "Vor mir (i.e. in meiner Anwesenheit) missbilligte niemand meinen Vater.",
 "trlang": "DE"
 },
 {
@@ -805,7 +815,7 @@
 "nu [ku-u-u]n ŠA A-BI-YA me-mi-an ku-i-⸢e⸣-[eš pár-ra]-⸢an⸣-[da] me-mi-iš-ke-er"
 ]
 ],
-"tr": "– Di[e die]ses Wort meines Vaters [üb]e[r]mittelten,9",
+"tr": "– Di[e die]ses Wort meines Vaters [üb]e[r]mittelten,",
 "trlang": "DE"
 },
 {
@@ -821,7 +831,7 @@
 "EGIR-pa-ya-mu ⸢a?⸣-[pa-a-at] EME a-pu-u-uš-pát e-eš-še-er"
 ]
 ],
-"tr": "eben jene machten auch wieder j[ene] Nachrede10 (gegen) mich11",
+"tr": "eben jene machten auch wieder j[ene] Nachrede (gegen) mich",
 "trlang": "DE"
 },
 {
@@ -844,7 +854,7 @@
 "n": "51",
 "sec": "§ 2''",
 "hl": "",
-"master": "kuwat=wa=z(a) attaš3=ti[n … ] peran markiškanz[i]",
+"master": "kuwat=wa=z(a) attaš=ti[n … ] peran markiškanz[i]",
 "words": [],
 "mss": [
 [
@@ -885,7 +895,7 @@
 "ma-an-wa A-NA PA-AN A-BU-YA k[i?-i] am-me-el EME e-eš-ša-an [ _ _ _ ]"
 ]
 ],
-"tr": "„[Hätten sie] die[s] als meine Nachrede12 vor meinem Vater (i.e. in seiner Anwesenheit) gemacht,",
+"tr": "„[Hätten sie] die[s] als meine Nachrede vor meinem Vater (i.e. in seiner Anwesenheit) gemacht,",
 "trlang": "DE"
 },
 {
@@ -901,7 +911,7 @@
 "⸢nu⸣-wa ma-a-an A-BU-YA a-p[é-e-da-_ ] da-a-i"
 ]
 ],
-"tr": "wenn (dann) mein Vater je[ne- ... ] nimmt,13",
+"tr": "wenn (dann) mein Vater je[ne- ... ] nimmt,",
 "trlang": "DE"
 },
 {
@@ -947,6 +957,11 @@
 "A1",
 "Vs. II 33'",
 "nu-ká[n ... ]"
+],
+[
+"?",
+"",
+"Vorderseite II bricht ab."
 ]
 ],
 "tr": "Und [ ... ].",
@@ -1013,7 +1028,7 @@
 "ú-uq-⸢qa-at⸣-[za _ _ me]-⸢mi⸣-iš-ke-nu-⸢un⸣"
 ]
 ],
-"tr": "Und [sa]gte ICH [nicht] das (Folgende)?14",
+"tr": "Und [sa]gte ICH [nicht] das (Folgende)?",
 "trlang": "DE"
 },
 {
@@ -1061,7 +1076,7 @@
 "am-mu-uk-ma-an a-pé-e DI{ḪI.A} ku-wa-at ḫa-an-ne-iš-ke-nu-u[n]"
 ]
 ],
-"tr": "Warum hätte ICH jenen Prozess entscheide[n] sollen?15",
+"tr": "Warum hätte ICH jenen Prozess entscheide[n] sollen?",
 "trlang": "DE"
 },
 {
@@ -1090,7 +1105,7 @@
 [
 "A1",
 "Vs. III 12'",
-"nu ma-a-an A-BU-YA A-NA MUNUS.LUG[AL] IŠ-TU DI-NI ša-ra-a-z[i Ú-UL4] ku-it-ki e-eš-ta"
+"nu ma-a-an A-BU-YA A-NA MUNUS.LUG[AL] IŠ-TU DI-NI ša-ra-a-z[i Ú-UL] ku-it-ki e-eš-ta"
 ]
 ],
 "tr": "Und (selbst) wenn mein Vater (gegenüber) der König[in] durch den Prozess [nicht] irgendwie überlege[n] (gewesen) wäre,",
@@ -1106,10 +1121,10 @@
 [
 "A1",
 "Vs. III 14'",
-"am-mu-uk-m[a-na-an] A-NA {f}ta-nu-ḫé-pa MUNUS.⸢LUGAL IŠ⸣-TU D[I-NI]5 kat-te-er-ra-aḫ-ḫe-eš-ke-nu-un"
+"am-mu-uk-m[a-na-an] A-NA {f}ta-nu-ḫé-pa MUNUS.⸢LUGAL IŠ⸣-TU D[I-NI] kat-te-er-ra-aḫ-ḫe-eš-ke-nu-un"
 ]
 ],
-"tr": "hätte ICH [ihn] gegenüber der Danuḫepa, der Königin, durch den Prozess zum Unterlegenen gemacht?16",
+"tr": "hätte ICH [ihn] gegenüber der Danuḫepa, der Königin, durch den Prozess zum Unterlegenen gemacht?",
 "trlang": "DE"
 },
 {
@@ -1157,7 +1172,7 @@
 "i-ya-nu-un-ma-at-kán da-me-e-da-az ⸢IŠ⸣-TU KAxU p[a-r]a-a"
 ]
 ],
-"tr": "Ausgeführt aber habe ich es aus dem Mund (scil. auf Geheiß) eines anderen.17",
+"tr": "Ausgeführt aber habe ich es aus dem Mund (scil. auf Geheiß) eines anderen.",
 "trlang": "DE"
 },
 {
@@ -1173,7 +1188,7 @@
 "[a]m-mu-uk-ma-za-k[án Z]I-⸢za Ú-UL⸣ [ku-i]t-ki da-a[ḫ-ḫu-un]"
 ]
 ],
-"tr": "[I]CH aber habe ni[ch]ts aus meinen18 [G]edanken geno[mmen].19",
+"tr": "[I]CH aber habe ni[ch]ts aus meinen [G]edanken geno[mmen].",
 "trlang": "DE"
 },
 {
@@ -1219,6 +1234,11 @@
 "A1",
 "Vs. III 26'",
 "[ ... ] x x x [ ... ]"
+],
+[
+"?",
+"",
+"Vorderseite III bricht ab."
 ]
 ],
 "tr": "[ ... ]",
@@ -1269,7 +1289,7 @@
 "x-[ ... ka-a-a]š me-mi-⸢aš⸣ ŠA A-B[I-YA] ⸢TUKU.TUKU⸣-an a-ra-a-i"
 ]
 ],
-"tr": "[ ... die]ses Wort erregt den Zorn mei[nes] Vate[rs].20",
+"tr": "[ ... die]ses Wort erregt den Zorn mei[nes] Vate[rs].",
 "trlang": "DE"
 },
 {
@@ -1314,7 +1334,7 @@
 [
 "A1",
 "Rs. IV 8'",
-"nu-mu IŠ-TU ⸢ŠA A-BI⸣-YA le-e ku-it-ki ḪUL-u-e-eš-zi ¬¬¬6"
+"nu-mu IŠ-TU ⸢ŠA A-BI⸣-YA le-e ku-it-ki ḪUL-u-e-eš-zi ¬¬¬"
 ]
 ],
 "tr": "Nichts Böses soll mir von Seiten meines Vaters geschehen!",
@@ -1349,7 +1369,7 @@
 "ANŠE.KUR.RA-wa-kán le-e ku-in-ki da-a-li-ya-an-zi"
 ]
 ],
-"tr": "„Man soll keinen Pferdewagen (zurück)lassen!“,21",
+"tr": "„Man soll keinen Pferdewagen (zurück)lassen!“,",
 "trlang": "DE"
 },
 {
@@ -1394,7 +1414,7 @@
 [
 "A1",
 "Rs. IV 17'",
-"GIM-an-ma-an iš-ta-ma-aš!7-šu-⸢un⸣"
+"GIM-an-ma-an iš-ta-ma-aš!-šu-⸢un⸣"
 ]
 ],
 "tr": "Als ich aber von ihm erfuhr,",
@@ -1459,6 +1479,11 @@
 "A1",
 "Rs. IV 22'",
 "[ ... ] x x x x [ ... ]"
+],
+[
+"?",
+"",
+"Rückseite IV bricht ab."
 ]
 ],
 "tr": "[ ... ].",
@@ -1651,6 +1676,11 @@
 "A1",
 "Rs. V 13",
 "[ ... -ḫ]u-un"
+],
+[
+"?",
+"",
+"Lücke von etwa sieben Zeilen."
 ]
 ],
 "tr": "Ich [ ... ]-te [ ... ]",
@@ -1724,7 +1754,7 @@
 "n": "106",
 "sec": "§ 6'''''",
 "hl": "",
-"master": "[kwi]t=kan kwīzz(a)qa8 ša-[ ... ]",
+"master": "[kwi]t=kan kwīzz(a)qa ša-[ ... ]",
 "words": [],
 "mss": [
 [
@@ -1746,7 +1776,7 @@
 [
 "A2",
 "Rs. V 8",
-"[na]-at-ši šar-ni-ik-mi ¬¬¬9"
+"[na]-at-ši šar-ni-ik-mi ¬¬¬"
 ]
 ],
 "tr": "dafür werde ich ihm Entschädigung leisten.",
@@ -1765,7 +1795,7 @@
 "[ki-nu-n]a A-BI-YA ku-it [ ... ]"
 ]
 ],
-"tr": "Was das betrifft, dass [jetz]t aber22 mein Vater [ ... ]",
+"tr": "Was das betrifft, dass [jetz]t aber mein Vater [ ... ]",
 "trlang": "DE"
 },
 {
@@ -1827,6 +1857,11 @@
 "A2",
 "Rs. V 13'",
 "[ ... ]-x x [ ... ]"
+],
+[
+"?",
+"",
+"Rückseite V bricht ab."
 ]
 ],
 "tr": "[ ... ]",

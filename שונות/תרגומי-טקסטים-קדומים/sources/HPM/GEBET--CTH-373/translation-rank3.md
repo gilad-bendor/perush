@@ -8,63 +8,63 @@ Licence: CC BY-SA 4.0.
 
 **1** U[nd ... ].
 **2** D[er] Gott, der [ihm] schrecklich [ ... ] zürnte,
-**3** (er) hat [seine Augen zur Seite] woan[d]ershin gewendet.1
-**4** Dem Kantuzili2 (über)gibt3 er nicht das Handeln4.
+**3** (er) hat [seine Augen zur Seite] woan[d]ershin gewendet.
+**4** Dem Kantuzili (über)gibt er nicht das Handeln.
 **5** [Sei es], dass [jener] Gott (sich) [im Himmel] (befindet), oder dass er (sich) in der [E]rde (befindet),
 **6** DU aber, Sonnengott, gehst zu ihm.
 **7** Geh (und) sprich zu diesem meinem Gott!
-**8** Übermittle5 [ihm] seine, des Kantuzili, Worte!6
+**8** Übermittle [ihm] seine, des Kantuzili, Worte!
 
 ## § 2'
 
 **9** Mein Gott, was das betrifft, dass meine Mutter mich gebar:
-**10** du, mein Gott, zogst mich groß.7
-**11** DU8, mein Gott, (bist) [mein Name] und meine (soziale) Bindung9.10
-**12** DU[, mein Gott,] hast mich mit guten Menschen verbunden.11
-**13** An einen starken Ort aber hast DU, mein Gott, mein Handeln gelenkt.12
-**14** Mein Gott, du ha[st mich], den Kantuzili, zu deinem Diener, (Diener) deines Körpers (und) deiner Seele ernannt.13
-**15** Welche Gnade meines Gottes kenne ich sei[t (meiner) K]indheit nicht?14
+**10** du, mein Gott, zogst mich groß.
+**11** DU, mein Gott, (bist) [mein Name] und meine (soziale) Bindung.
+**12** DU[, mein Gott,] hast mich mit guten Menschen verbunden.
+**13** An einen starken Ort aber hast DU, mein Gott, mein Handeln gelenkt.
+**14** Mein Gott, du ha[st mich], den Kantuzili, zu deinem Diener, (Diener) deines Körpers (und) deiner Seele ernannt.
+**15** Welche Gnade meines Gottes kenne ich sei[t (meiner) K]indheit nicht?
 **16** Erkenn[e] ich sie ni[cht] an?
 
 ## § 3'
 
-**17** Was aber gar das betrifft, dass ich gedieh:15
+**17** Was aber gar das betrifft, dass ich gedieh:
 **18** Ich habe meines Gottes Gnade und Weisheit in allem kund getan.
-**19** Niemals habe ich bei meinem Gott einen Meineid geleistet.16
-**20** Einen Eid habe ich auch niemals verletzt.17
-**21** Was aber von dem meinem Gott Heiligen mir nicht zu essen erlaubt (ist),18
+**19** Niemals habe ich bei meinem Gott einen Meineid geleistet.
+**20** Einen Eid habe ich auch niemals verletzt.
+**21** Was aber von dem meinem Gott Heiligen mir nicht zu essen erlaubt (ist),
 **22** das habe ich niemals gegessen.
-**23** Ich habe mir meinen Körper nicht verunreinigt!19
+**23** Ich habe mir meinen Körper nicht verunreinigt!
 
 ## § 4'
 
-**24** Ein Rind aber20 habe ich nie von seiner Hürde wieder getrennt.21
+**24** Ein Rind aber habe ich nie von seiner Hürde wieder getrennt.
 **25** Auch ein Schaf von seinem Pferch wieder ditto.
 **26** Brot habe ich für mich gefunden
 **27** und habe es ich niemals für mich allein gegessen.
-**28** Wasser aber22 habe ich für mich gefunden
-**29** und habe ich es niemals für mich allein getrunken.23
+**28** Wasser aber habe ich für mich gefunden
+**29** und habe ich es niemals für mich allein getrunken.
 **30** Wenn ich aber jetzt gesunden würde,
-**31** würde ich da nicht durch dein, des Gottes, Wort gesunden?24
+**31** würde ich da nicht durch dein, des Gottes, Wort gesunden?
 **32** Wenn ich kräftig würde,
-**33** würde ich da nicht durch dein, des Gottes, Wort kräftig?25
+**33** würde ich da nicht durch dein, des Gottes, Wort kräftig?
 
 ## § 5'
 
 **34** Das Leben (ist) mir verbunden mit dem Tod.
-**35** Der Tod aber (ist) mir auch mit dem Leben verbunden.26
+**35** Der Tod aber (ist) mir auch mit dem Leben verbunden.
 **36** Ein Kind der Sterblichkeit lebt aber nicht ewig.
 **37** Die Tage seines Lebens (sind) gezählt.
 **38** Wenn aber ein Kind der Sterblichkeit ewig l[e]bte,
-**39** (selbst) wenn ein Übel27 für den [M]enschen, eine Krankheit, bestünde,
-**40** (dann wäre) das kein Gegenstand der Anklage für ihn.28
+**39** (selbst) wenn ein Übel für den [M]enschen, eine Krankheit, bestünde,
+**40** (dann wäre) das kein Gegenstand der Anklage für ihn.
 
 ## § 6'
 
-**41** [Jetzt]29 aber soll mein Gott mir sein Innerstes (und) seine Seele offenbaren mit ganzem Herzen!30
-**42** Er soll mir meine Vergehen31 [benenn]en,
-**43** so dass ich sie erkenne!32
-**44** Entweder soll mein Gott zu mir im Traum sprechen!33
+**41** [Jetzt] aber soll mein Gott mir sein Innerstes (und) seine Seele offenbaren mit ganzem Herzen!
+**42** Er soll mir meine Vergehen [benenn]en,
+**43** so dass ich sie erkenne!
+**44** Entweder soll mein Gott zu mir im Traum sprechen!
 **45** Mein Gott soll mir sein Innerstes offenbaren!
 **46** Er soll [mir] meine [Vergeh]en benennen,
 **47** so dass ich sie erkenne!
@@ -76,74 +76,74 @@ Licence: CC BY-SA 4.0.
 
 ## § 7'
 
-**53** [ … ] und [Stär]kung34 gib [mir] zurück, DU, mein Gott!
+**53** [ … ] und [Stär]kung gib [mir] zurück, DU, mein Gott!
 
 ## § 8'
 
-**54** [... ih]r [Hirte bist] DU.35
-**55** Deine36 Botschaft (ist) [angenehm] für jeden.
+**54** [... ih]r [Hirte bist] DU.
+**55** Deine Botschaft (ist) [angenehm] für jeden.
 **56** [Mein Gott aber, der auf mich] zornig geworden ist
-**57** und der mich vernachlässigt hat,37
+**57** und der mich vernachlässigt hat,
 **58** [der soll sich] auch wieder um mich [kümmern!]
 **59** [Er soll mich] am Leben erhalten!
 **60** Mein Gott, der mir (die) Krankheit gegeben hat,
 **61** [soll] mir gegenüber eine gütige Gesinnung [annehmen]!
-**62** [ … ] vor [Krank]heit bin ich müde geworden38 (und) leide.
-**63** Ich kann (sie, scil. die Krankheit) nicht mehr (aus eigener Kraft) bezwingen.39
-**64** Wie40 er [ ... ] abgeschabt hat,
-**65** hat er m[ir ... ] gewendet41.
+**62** [ … ] vor [Krank]heit bin ich müde geworden (und) leide.
+**63** Ich kann (sie, scil. die Krankheit) nicht mehr (aus eigener Kraft) bezwingen.
+**64** Wie er [ ... ] abgeschabt hat,
+**65** hat er m[ir ... ] gewendet.
 
 ## § 9'
 
-**66** [ ... 42] soll (sich) wieder legen!
+**66** [ ... ] soll (sich) wieder legen!
 **67** Er soll wied[er] verlöschen in seinem [He]rzen!
-**68** Entferne [ ... ] wieder aus der Krankheit!43
+**68** Entferne [ ... ] wieder aus der Krankheit!
 **69** [Sonnengot]t, der ganz erwachsene [Sohn von Sî]n und Ning[al] (bist) DU.
 **70** Ich hier, Kantuzili, dein Diener, habe d[ich ... ] gerufen:
 **71** Halte mich am Leben!
-**72** Ich h[ier] sage [dir] (jetzt)44:
+**72** Ich h[ier] sage [dir] (jetzt):
 
 ## § 10'
 
-**73** Sonnengott,45 mein Herr, ich hier, Kantuzili, stärk[e] für mich meinen Gott (gerade)46.
+**73** Sonnengott, mein Herr, ich hier, Kantuzili, stärk[e] für mich meinen Gott (gerade).
 **74** Mein [Got]t soll [mich] hören!
 **75** Habe ICH, Kan(tuzil)i, meinem Gott, etwas getan?
-**76** Worin [hab]e ich [gefrevelt]?47
+**76** Worin [hab]e ich [gefrevelt]?
 **77** Mein Gott, DU hast mich gemacht.
 **78** DU hast mich erschaffen.
-**79** Jetzt aber, [wa]s habe ich, K[an(tuzil)i], dir getan?48
+**79** Jetzt aber, [wa]s habe ich, K[an(tuzil)i], dir getan?
 **80** Der Kaufmann, der Mensch, hält (vor) dem Sonnengott die Waage,
-**81** und er verfälsch[t] die Waage.49
-**82** [ICH aber,] was habe ich mein[em] Gott getan?50
+**81** und er verfälsch[t] die Waage.
+**82** [ICH aber,] was habe ich mein[em] Gott getan?
 
 ## § 11'
 
 **83** Mein Haus ist für mich durch die Krankheit ein Haus der Angst geworden.
-**84** Vor Angst driftet mir meine Seele an einen anderen Ort.51
+**84** Vor Angst driftet mir meine Seele an einen anderen Ort.
 **85** Wie (einer, der) krank (ist) für den Zeitraum des (ganzen) Jahres,
 **86** ebenso bin auch ICH geworden.
 **87** Jetzt aber sind mir Krankheit und Angst (zu) viel geworden.
-**88** Mein Gott, ich sage es DIR (jetzt)52.
+**88** Mein Gott, ich sage es DIR (jetzt).
 
 ## § 12'
 
 **89** In der Nacht ergreift mich in meinem Bett kein angenehmer Traum.
 **90** Für mich wird Gutes nicht offenbar.
-**91** -- Jetzt aber spanne, [mei]n [Gott], für mich (deine) Kraft und die Schutzgottheit ein!53
-**92** -- Ob du mir vom Mutterleib an diese Krankheit (fest)geschrieben54 hast,
-**93** -- habe ICH aber (denn) niemals eine Seherin im Gegenzug befragt?55
+**91** -- Jetzt aber spanne, [mei]n [Gott], für mich (deine) Kraft und die Schutzgottheit ein!
+**92** -- Ob du mir vom Mutterleib an diese Krankheit (fest)geschrieben hast,
+**93** -- habe ICH aber (denn) niemals eine Seherin im Gegenzug befragt?
 
 ## § 13'
 
-**94** -- Jetzt aber rufe ich vor meinem Gott 'Gnade!' aus.56
+**94** -- Jetzt aber rufe ich vor meinem Gott 'Gnade!' aus.
 **95** -- Und du, mein Gott, hör[e] mich!
-**96** -- Mein Gott, mache [m]ich am Königstor57 nicht mehr zu einem nicht gut gestellten58 Menschen!
-**97** -- Lasse59 mir vor einem Kind der Ste[rblich]keit mein Re[ch]t60 nicht mehr erfolglos sein!
+**96** -- Mein Gott, mache [m]ich am Königstor nicht mehr zu einem nicht gut gestellten Menschen!
+**97** -- Lasse mir vor einem Kind der Ste[rblich]keit mein Re[ch]t nicht mehr erfolglos sein!
 **98** -- Welche ich gut behandel[t habe],
 **99** -- keine[r] (davon) hält (mich) am Leben.
 **100** -- [ ... ] mir, mein Gott, [ ... ]t.
 **101** -- Meine Mutter aber [ist] mir [nicht vorhand]en.
-**102** -- [D]U aber [bist] mir [ ... ].61
+**102** -- [D]U aber [bist] mir [ ... ].
 **103** 
 
 ## Notes

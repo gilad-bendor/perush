@@ -1,0 +1,7672 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 402",
+"citation": "A. Mouton (ed.), hethiter.net/: CTH 402 (TX 10.11.2014, TRfr 27.02.2013)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4",
+"title": "§ 4",
+"hl": ""
+},
+{
+"id": "§ 5",
+"title": "§ 5",
+"hl": ""
+},
+{
+"id": "§ 6",
+"title": "§ 6",
+"hl": ""
+},
+{
+"id": "§ 7",
+"title": "§ 7",
+"hl": ""
+},
+{
+"id": "§ 8",
+"title": "§ 8",
+"hl": ""
+},
+{
+"id": "§ 9",
+"title": "§ 9",
+"hl": ""
+},
+{
+"id": "§ 10",
+"title": "§ 10",
+"hl": ""
+},
+{
+"id": "§ 11",
+"title": "§ 11",
+"hl": ""
+},
+{
+"id": "§ 12",
+"title": "§ 12",
+"hl": ""
+},
+{
+"id": "§ 13",
+"title": "§ 13",
+"hl": ""
+},
+{
+"id": "§ 14",
+"title": "§ 14",
+"hl": ""
+},
+{
+"id": "§ 15",
+"title": "§ 15",
+"hl": ""
+},
+{
+"id": "§ 16",
+"title": "§ 16",
+"hl": ""
+},
+{
+"id": "§ 17",
+"title": "§ 17",
+"hl": ""
+},
+{
+"id": "§ 18",
+"title": "§ 18",
+"hl": ""
+},
+{
+"id": "§ 19",
+"title": "§ 19",
+"hl": ""
+},
+{
+"id": "§ 20",
+"title": "§ 20",
+"hl": ""
+},
+{
+"id": "§ 21",
+"title": "§ 21",
+"hl": ""
+},
+{
+"id": "§ 22",
+"title": "§ 22",
+"hl": ""
+},
+{
+"id": "§ 23",
+"title": "§ 23",
+"hl": ""
+},
+{
+"id": "§ 24",
+"title": "§ 24",
+"hl": ""
+},
+{
+"id": "§ 25",
+"title": "§ 25",
+"hl": ""
+},
+{
+"id": "§ 26",
+"title": "§ 26",
+"hl": ""
+},
+{
+"id": "§ 27",
+"title": "§ 27",
+"hl": ""
+},
+{
+"id": "§ 28",
+"title": "§ 28",
+"hl": ""
+},
+{
+"id": "§ 29",
+"title": "§ 29",
+"hl": ""
+},
+{
+"id": "§ 30",
+"title": "§ 30",
+"hl": ""
+},
+{
+"id": "§ 31",
+"title": "§ 31",
+"hl": ""
+},
+{
+"id": "§ 32",
+"title": "§ 32",
+"hl": ""
+},
+{
+"id": "§ 33",
+"title": "§ 33",
+"hl": ""
+},
+{
+"id": "§ 34",
+"title": "§ 34",
+"hl": ""
+},
+{
+"id": "§ 35",
+"title": "§ 35",
+"hl": ""
+},
+{
+"id": "§ 36",
+"title": "§ 36",
+"hl": ""
+},
+{
+"id": "§ 37'",
+"title": "§ 37'",
+"hl": ""
+},
+{
+"id": "§ 38'",
+"title": "§ 38'",
+"hl": ""
+},
+{
+"id": "§ 39'",
+"title": "§ 39'",
+"hl": ""
+},
+{
+"id": "§ 40'",
+"title": "§ 40'",
+"hl": ""
+},
+{
+"id": "§ 41'",
+"title": "§ 41'",
+"hl": ""
+},
+{
+"id": "§ 42'",
+"title": "§ 42'",
+"hl": ""
+},
+{
+"id": "§ 43'",
+"title": "§ 43'",
+"hl": ""
+},
+{
+"id": "§ 44'",
+"title": "§ 44'",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[U]MMA {f}Āllī MUNUS {URU}Arzauwa",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 1",
+"[ _ _ _ _ _ _ _ ] MUNUS {URU}Ar-za-u-wa"
+],
+[
+"C1",
+"Ro i 1",
+"[U]M-MA {f}Al-li-i MUNUS {URU}A[r-za-u-wa]"
+],
+[
+"D1",
+"Ro i 1",
+"[U]M-MA {f}⸢A⸣-al-li-i MUNUS {URU}Ar-za-wi5"
+],
+[
+"G1+2",
+"Ro i 1 / Ro i 1",
+"[ _ _ _ _ _ _ _ _ ] {URU}Ar-za-u-wa"
+]
+],
+"tr": "[A]insi (parle) Āllī, femme d'Arzawa :",
+"trlang": "FR"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "mān antuwahhaš alwanzahhanza",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 1",
+"ma-a-an UN-[aš] […]"
+],
+[
+"C1",
+"Ro i 1",
+"[…]"
+],
+[
+"D1",
+"Ro i 1",
+"ma-a-an an-tu-wa-a[h]-h[a]-aš al-wa-an-za-ah-ha-an-za"
+],
+[
+"G1+2",
+"Ro i 1 / Ro i 1",
+"ma-a-an [(UN-aš) U]H7-an-za"
+]
+],
+"tr": "si une personne (est) ensorcelée,",
+"trlang": "FR"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "n=an kiššan aniyami",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 2",
+"[…]"
+],
+[
+"C1",
+"Ro i 2",
+"na-an kiš-an a-ni-ya-mi"
+],
+[
+"D1",
+"Ro i 2",
+"na-an ki-iš-ša-an a-ni-ya-mi"
+],
+[
+"F1",
+"Ro i x+1",
+"[n]a-an ki-iš-ša-a[n …]"
+],
+[
+"G1+2",
+"Ro i 1 / Ro i 1",
+"na-an kiš-an [a-ni-ya-mi]"
+]
+],
+"tr": "je la traite ainsi :",
+"trlang": "FR"
+},
+{
+"n": "4",
+"sec": "§ 1",
+"hl": "",
+"master": "5 ALAM IM ŠÀ.BA 2 LÚ",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 2",
+"[ _ AL]AM IM ŠÀ.BA 2 LÚ"
+],
+[
+"C1",
+"Ro i 2",
+"[…]"
+],
+[
+"D1",
+"Ro i 3",
+"5 ALAM IM ŠÀ.BA 2 LÚ{MEŠ}"
+],
+[
+"F1",
+"Ro i 2",
+"[…]"
+],
+[
+"G1+2",
+"Ro i 2 / Ro i 2",
+"[ _ ALA]M IM ŠÀ.BA 2 LÚ"
+]
+],
+"tr": "cinq figurines d'argile dont deux masculines.",
+"trlang": "FR"
+},
+{
+"n": "5",
+"sec": "§ 1",
+"hl": "",
+"master": "nu {KUŠ}kuršu[š] karpan harkanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 2",
+"nu {KUŠ}[kur]-ša-[aš _ _ _ _ _ _ ]"
+],
+[
+"C1",
+"Ro i 2",
+"[ _ _ _ _ _ ] kar-ap-pa-an har-kán-zi"
+],
+[
+"D1",
+"Ro i 3",
+"nu kur-šu-uš kar-pa-an har-kán-⸢zi⸣"
+],
+[
+"F1",
+"Ro i 2'",
+"[nu] {KUŠ}kur-šu-uš kar-pa-an har-ká[n-zi]"
+],
+[
+"G1+2",
+"Ro i 2 / Ro i 2",
+"nu {KU}[({Š}kur-šu-u)]š kar-pa-an har-kán-zi"
+]
+],
+"tr": "Elles portent des kurša-",
+"trlang": "FR"
+},
+{
+"n": "6",
+"sec": "§ 1",
+"hl": "",
+"master": "n=ašta anda EME{MEŠ} kiantari",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 3",
+"[ _ _ _ _ _ ] EME{MEŠ} ki-an-ta-ri ¬¬¬"
+],
+[
+"C1",
+"Ro i 3",
+"[…] ¬¬¬"
+],
+[
+"D1",
+"Ro i 4",
+"na-aš-ta an-da EME{HÁ} IM"
+],
+[
+"F1",
+"Ro i 3'",
+"[ _ _ _ _ _ E]ME{HÁ} {x} ki-ya-an-ta-[ri] ¬¬¬"
+],
+[
+"G1+2",
+"Ro i 3 / Ro i 3",
+"[ _ _ _ _ _ EME]{MEŠ} ki-an-ta-ri ¬¬¬"
+]
+],
+"tr": "et des langues se trouvent dedans.",
+"trlang": "FR"
+},
+{
+"n": "7",
+"sec": "§ 2",
+"hl": "",
+"master": "3 MUNUS{MEŠ}",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 4",
+"[ _ _ _ ]"
+],
+[
+"C1",
+"Ro i 4",
+"3 MUNUS{MEŠ}"
+],
+[
+"D1",
+"Ro i 4",
+"3 MUNUS{MEŠ}"
+],
+[
+"F1",
+"Ro i 4'",
+"[ _ _ _ ]"
+],
+[
+"G3",
+"Ro i 4 (",
+"=1')[ _ _ _ ]"
+]
+],
+"tr": "Trois (figurines) féminines.",
+"trlang": "FR"
+},
+{
+"n": "8",
+"sec": "§ 2",
+"hl": "",
+"master": "n=at {TÚG}kurišnanteš",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 4",
+"[ _ _{TÚ]}Gku-ri-iš-na-an-te-eš"
+],
+[
+"C1",
+"Ro i 4",
+"na-at [ _ _ _ _ _ _ _ _ ]"
+],
+[
+"D1",
+"Ro i 4",
+"na-at {TÚG}ku-re-eš-na-an-te-eš ¬¬¬"
+],
+[
+"F1",
+"Ro i 4'",
+"[na-a]t {TÚG}ku-re-eš-na-an-te-eš"
+],
+[
+"G3",
+"Ro i 4 (",
+"=1') [na-at {TÚG}ku-ri?-iš?-na-an-t]e-eš"
+]
+],
+"tr": "Elles (sont) coiffées d'un kureššar.",
+"trlang": "FR"
+},
+{
+"n": "9",
+"sec": "§ 2",
+"hl": "",
+"master": "1 kurtali IM-aš",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 4",
+"1 kur!(HI)-ta-li IM-aš"
+],
+[
+"D1",
+"Ro i 5",
+"1 kur-ta-li IM EME{HÁ} IM šu-u"
+],
+[
+"F1",
+"Ro i 4'",
+"1 kur-t[a-li …]"
+],
+[
+"G3",
+"Ro i 4 (",
+"=1') 1 kur-ta-li IM-aš"
+]
+],
+"tr": "Un (modèle de) panier en argile.",
+"trlang": "FR"
+},
+{
+"n": "10",
+"sec": "§ 2",
+"hl": "",
+"master": "n=at IŠTU EME IM šū",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 4",
+"na-at IŠ-TU EME IM [ _ _ ]"
+],
+[
+"C1",
+"Ro i 4",
+"[ _ _ _ _ _ _ ] šu-u"
+],
+[
+"F1",
+"Ro i 5'",
+"[ _ _ _ _ ] EME{HÁ} IM šu-u"
+],
+[
+"G3",
+"Ro i 4 (",
+"=1') na-at IŠ-TU EME IM =2')[ _ _ ]"
+]
+],
+"tr": "Il (est) plein de langues d'argile.",
+"trlang": "FR"
+},
+{
+"n": "11",
+"sec": "§ 2",
+"hl": "",
+"master": "1 ANŠE IM",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 5",
+"[ _ _ I]M"
+],
+[
+"C1",
+"",
+"omis dans C"
+],
+[
+"D1",
+"Ro i 5",
+"1 ANŠE IM"
+],
+[
+"F1",
+"Ro i 5'",
+"1 ANŠE IM"
+],
+[
+"G3",
+"Ro i 5 (",
+"=2')[ _ _ _ ]"
+]
+],
+"tr": "Un âne en argile.",
+"trlang": "FR"
+},
+{
+"n": "12",
+"sec": "§ 2",
+"hl": "",
+"master": "n=at karpan harzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 5",
+"na-at kar-pa-an har-zi"
+],
+[
+"C1",
+"Ro i 5",
+"na-at [ _ _ _ _ _ ]"
+],
+[
+"D1",
+"Ro i 5",
+"nu a-pa-a-at kar-pa-an har-zi"
+],
+[
+"F1",
+"Ro i 6'",
+"[ _ _ _ _ _ _ _ ]"
+],
+[
+"G3",
+"Ro i 5 (",
+"=2') [… ha]r-zi"
+]
+],
+"tr": "Il porte cela.",
+"trlang": "FR"
+},
+{
+"n": "13",
+"sec": "§ 2",
+"hl": "",
+"master": "{GIŠ}intaluzi {GIŠ}hahhar IM 3 GAL IM TUR",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 5",
+"{GIŠ}in-ta-lu-zi {GIŠ}ha-ah-har IM […]"
+],
+[
+"C1",
+"Ro i 5",
+"[…] {GIŠ}ha-ah-[har …]"
+],
+[
+"D1",
+"Ro i 6",
+"1 in-ta-lu-uz-zi IM-aš 1 h[ar-h]a-ar IM-aš 3 GAL IM TUR"
+],
+[
+"F1",
+"Ro i 6'",
+"[1 {GIŠ}in-ta-l]u-uz-zi-iš IM 1 {GIŠ}ha-a[h-har IM …]"
+],
+[
+"G3",
+"Ro i 5 (",
+"=2') {GIŠ}in-ta-lu-uz-zi IM {GIŠ}ha-ah-har IM"
+]
+],
+"tr": "Une pelle (et) un râteau d'argile. Trois petites coupes d'argile.",
+"trlang": "FR"
+},
+{
+"n": "14",
+"sec": "§ 2",
+"hl": "",
+"master": "nu=(š)šan 3 {DUG}NAKDAM{HÁ} kuwapitta katta QĀTAMMA handāizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 6",
+"[n]u-uš-ša-an 3 {DUG}NA-AK-DAM{HÁ} ku-wa-pí-it-ta kat-ta QA-TAM-MA [ha-an-d]a-a-iz-zi ¬¬¬"
+],
+[
+"C1",
+"Ro i 6",
+"[…] ku-w[a-pí-it-ta _ _ _ _ _ _ _ _ _ _ _ _ ]"
+],
+[
+"D1",
+"Ro i 7",
+"nu-uš-ša-an I-NA 3 {DUG}NA-AK-TA-MI{HÁ} ku-wa-pí-it-[ta kat-ta] QA-TAM-MA ha-an-da-a-iz-zi ¬¬¬"
+],
+[
+"F1",
+"Ro i 7'",
+"[ _ _ _ _ I-N]A 3 {DUG}NA-AK-DAM-MI{HÁ} [ku-wa-pí-it-t]a kat-ta QA-TAM-MA ha-a[n-da-a-iz-zi] ¬¬¬"
+],
+[
+"G3",
+"Ro i 6 (",
+"=3') [… {DUG}NA-AK]-DAM{HÁ} ku-wa-pí-it-ta kat-ta QA-TAM-MA ha-an-da-[a-iz-zi] ¬¬¬"
+]
+],
+"tr": "Elle dispose un peu partout trois couvercles de la même manière.",
+"trlang": "FR"
+},
+{
+"n": "15",
+"sec": "§ 3",
+"hl": "",
+"master": "[nu] ALAM{HÁ} IM arahzanda iškari",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 8",
+"[ _ AL]AM IM a-ra-ah-za!(HA)-an-da iš-ka-ri"
+],
+[
+"D1",
+"Ro i 9",
+"ALAM{HÁ} a-ra-ah-za-an-da iš-ga-a-ri"
+],
+[
+"F1",
+"Ro i 9'",
+"[… a-r]a-ah-za-an-da iš-ga-a-r[i]"
+],
+[
+"G3",
+"Ro i 7 (",
+"=4') [… iš-ga]-⸢a⸣-ri"
+]
+],
+"tr": "Elle installe les figurines d'argile tout autour.",
+"trlang": "FR"
+},
+{
+"n": "16",
+"sec": "§ 3",
+"hl": "",
+"master": "kī=ma=šmaš hūman pera=šmit handāizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 8",
+"ki-i-ma-aš-ma-aš hu-u-ma-an pé-ra-aš-mi-it ⸢ha-a⸣-an-da-a-iz-zi"
+],
+[
+"D1",
+"Ro i 9",
+"ki-i-ma-aš-ma-aš hu-u-ma-a[n] pé-ra-aš-mi-it ki-⸢it-ta⸣ Ù EME{HÁ} IM ki-⸢it-ta⸣"
+],
+[
+"F1",
+"Ro i 9'",
+"[…] […] ha-an-da-a-iz-zi"
+],
+[
+"G3",
+"Ro i 7 (",
+"=4') ki-i-ma-aš-ma-aš hu-u-ma-an pé-ra-aš-mi-it =5') […]"
+]
+],
+"tr": "Elle dispose tout cela en face d'elles.",
+"trlang": "FR"
+},
+{
+"n": "17",
+"sec": "§ 3",
+"hl": "",
+"master": "nu antuwahhaš kuiš alwanzahhanza",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 9",
+"nu UN-aš ku-iš UH7-an-za"
+],
+[
+"D1",
+"Ro i 11",
+"nu-za an-tu-wa-ah-ha-aš ku-iš al-wa-an-za-ah-ha-an-za"
+],
+[
+"F1",
+"Ro i 10'",
+"nu a[n-tu-wa-ah-ha-aš …] […]"
+],
+[
+"G3",
+"Ro i 8 (",
+"=5')[ _ _ _ _ _ _ _ _ _ al-w]a-an-za-ah-ha-an-za"
+]
+],
+"tr": "La personne qui (est) ensorcelée,",
+"trlang": "FR"
+},
+{
+"n": "18",
+"sec": "§ 3",
+"hl": "",
+"master": "n=aš=za {D}UTU-i menahhanda ešari",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 9",
+"na-aš-za {D}UTU-i me-na-ah-ha-an-da e-ša-ri"
+],
+[
+"D1",
+"Ro i 11",
+"na-[aš-za {D}UTU-i] me-na-ah-ha-an-da e-ša-[ri] ¬¬¬"
+],
+[
+"F1",
+"Ro i 11'",
+"[…] ⸢e⸣-š[a-ri …]"
+],
+[
+"G3",
+"Ro i 8 (",
+"=5') na-aš-za {D}UTU-i me-na-ah-ha-an-d[a] =6')[ _ _ _ ]"
+]
+],
+"tr": "elle s'assied face à la divinité solaire.",
+"trlang": "FR"
+},
+{
+"n": "19",
+"sec": "§ 3",
+"hl": "",
+"master": "nu=za {MUNUS}ŠU.GI {DUG}NAKTAMA QADU ALAM IM dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 10",
+"nu-za {MUNUS}ŠU.GI {DUG}NA-AK-TA-MA QA-DU ALAM IM da-a-i"
+],
+[
+"D1",
+"Ro i 13",
+"nu {MUNUS}ŠU.GI 1 {DUG}NA-AK-TA-MA QA-DU ALAM{HÁ} {D}UTU-i [me-na-ah-ha-an-da] e-ep-zi"
+],
+[
+"G3",
+"Ro i 9 (",
+"=6') [… {DUG}NA-AK-TA-M]A QA-DU ALAM{HÁ} d[a]-⸢a-i⸣"
+]
+],
+"tr": "La Vieille Femme prend un couvercle ensemble avec une figurine d'argile",
+"trlang": "FR"
+},
+{
+"n": "20",
+"sec": "§ 3",
+"hl": "",
+"master": "n=at=kan {D}UTU-i menahhanda ēpzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 11",
+"na-at-kán {D}UTU-i me-na-ah-ha-an-da e-ep-zi ¬¬¬"
+],
+[
+"G3",
+"Ro i 10 (",
+"=7') [… e]-⸢ep⸣-zi ¬¬¬"
+]
+],
+"tr": "et elle les brandit face à la divinité solaire.",
+"trlang": "FR"
+},
+{
+"n": "21",
+"sec": "§ 4",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 12",
+"nu {MUNUS}ŠU.GI ki-iš-ša-an me-ma-i"
+],
+[
+"D1",
+"Ro i 14",
+"{MUNUS}ŠU.G[I k]i-iš-ša-an me-ma-i"
+]
+],
+"tr": "La Vieille Femme parle ainsi :",
+"trlang": "FR"
+},
+{
+"n": "22",
+"sec": "§ 4",
+"hl": "",
+"master": "kiššeraš {D}UTU-uš kāša alwanzinieš antuhšeš",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 12",
+"ki-iš-še-ra-aš {D}UTU-uš ka-a-ša al-wa-an-zi-ni-eš an-tu-uh-ši-iš"
+],
+[
+"D1",
+"Ro i 14",
+"ki-iš-ša-r[a-aš {D}UTU-uš] ka-a-ša al-wa-an-zé-ni-eš an-tu-uh-še-eš"
+],
+[
+"G3+4",
+"Ro i 11 (",
+"=8') / Ro i 11 […]x ⸢{D}UTU-uš⸣ ka-a-ša al-w[a-an-zi-ni-eš …]"
+]
+],
+"tr": "« Divinité solaire de la main, voici des ensorceleurs !",
+"trlang": "FR"
+},
+{
+"n": "23",
+"sec": "§ 4",
+"hl": "",
+"master": "nu kūn UN-an mān LÚ-iš iyan harzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Ro i 13",
+"nu ku-u-un UN-an ma-a-an LÚ-iš i-ya-an har-zi"
+],
+[
+"D1",
+"Ro i 15",
+"ku-u-un an-t[u-wa-ah-ha-an] ma-a-an LÚ-aš i-e-et"
+],
+[
+"G3+4",
+"Ro i 12 (",
+"=9') / Ro i 12 [… LÚ?-i]š i-ya-an har-zi"
+]
+],
+"tr": "Si (c'est) un homme (qui) a traité rituellement cette personne,",
+"trlang": "FR"
+},
+{
+"n": "24",
+"sec": "§ 4",
+"hl": "",
+"master": "n=at kāša iškišaz karpan harzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 14",
+"[n]a-at ka-a-ša iš-ki-ša-az kar-pa-an har-zi"
+],
+[
+"D1",
+"Ro i 16",
+"na-at ka-a-ša iš-ki-ša-az [kar-pa-an har-zi]"
+],
+[
+"G3+4",
+"Ro i 13 (",
+"=10') / Ro i 13 […]"
+]
+],
+"tr": "il est en train de porter (tout) cela sur le dos ;",
+"trlang": "FR"
+},
+{
+"n": "25",
+"sec": "§ 4",
+"hl": "",
+"master": "n=e=za EGIR-pa dāu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 14",
+"ne-za EGIR-pa ta!?(ŠA)-a-ú"
+],
+[
+"D1",
+"Ro i 17",
+"ne-za EGIR-pa da-⸢a-ú⸣"
+],
+[
+"G4",
+"Ro i 13",
+"[n]e-za EGIR-pa ta!?(ŠA)-a-ú"
+]
+],
+"tr": "qu'il les reprenne !",
+"trlang": "FR"
+},
+{
+"n": "26",
+"sec": "§ 4",
+"hl": "",
+"master": "n=at iškišaz karpan harzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 15",
+"[n]a-at iš-ki-ša-az kar-pa-an har-zi ¬¬¬"
+],
+[
+"D1",
+"Ro i 17",
+"na-at iš-ki-ša-az kar-pa-a[n har-zi] ¬¬¬"
+],
+[
+"G4",
+"Ro i 14",
+"[…] har-du ¬¬¬"
+]
+],
+"tr": "Il porte (tout) cela sur le dos.",
+"trlang": "FR"
+},
+{
+"n": "27",
+"sec": "§ 5",
+"hl": "",
+"master": "[m]ān=an [MUNUS-z]a?=[m]a iyan harzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 16",
+"[ma]-a-na-an [MUNUS-z]a?-[m]a i-ya-an har-zi"
+],
+[
+"D1",
+"Ro i 18",
+"[…]x ⸢i⸣-ya-an har-z[i]"
+]
+],
+"tr": "Mais si (c'est) une [femme] (qui) l'a traitée rituellement,",
+"trlang": "FR"
+},
+{
+"n": "28",
+"sec": "§ 5",
+"hl": "",
+"master": "n=an zik {D}UTU-uš šakti",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 16",
+"na-an zi-ik {D}UTU-uš ša-ak-ti"
+],
+[
+"D1",
+"Ro i 18",
+"[n]a-at zi-ik {D}U[TU-uš? _ _ _ ]"
+],
+[
+"G4",
+"Ro i 15",
+"[…] ⸢{D}UTU-uš ša-ak-ti⸣"
+]
+],
+"tr": "(et que) toi, divinité solaire, tu la reconnais (comme telle),",
+"trlang": "FR"
+},
+{
+"n": "29",
+"sec": "§ 5",
+"hl": "",
+"master": "[n]=at=ši {TÚG}kureššar ēšdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 17",
+"[na]-an<-ši> {TÚG}ku-re-eš-šar e-eš-du"
+],
+[
+"D1+2",
+"Ro i 19 / Ro i 2'",
+"[… {T]}ÚGku-re-eš-[šar e-eš-du]"
+],
+[
+"G4",
+"Ro i 15",
+"na-at […]"
+]
+],
+"tr": "que (tout) [c]ela soit <son> couvre-chef kureššar,",
+"trlang": "FR"
+},
+{
+"n": "30",
+"sec": "§ 5",
+"hl": "",
+"master": "n=at=šan INA SAG.DU=ŠU šiyan hardu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 17",
+"na-at-ša-an I-NA SAG.DU-ŠU ši-ya-an har-du"
+],
+[
+"D1+2",
+"Ro i 19",
+"[na-at-š]a-an x[…] [ši-y]a-an har-du"
+]
+],
+"tr": "qu'elle le porte sur sa tête !",
+"trlang": "FR"
+},
+{
+"n": "31",
+"sec": "§ 5",
+"hl": "",
+"master": "n=e=za EGIR-pa dāu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 18",
+"[ne-z]a EGIR-pa da-a-ú"
+],
+[
+"D2",
+"Ro i 20 (",
+"=3') ne-z[a …]"
+]
+],
+"tr": "Qu'elle les reprenne !",
+"trlang": "FR"
+},
+{
+"n": "32",
+"sec": "§ 5",
+"hl": "",
+"master": "išhuziš=at=ši ēšdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 18",
+"iš-hu-zi-ša-at-ši e-eš-du"
+],
+[
+"D2",
+"Ro i 21 (",
+"=4') [… e-eš]-tu"
+]
+],
+"tr": "Que (tout) cela soit sa ceinture,",
+"trlang": "FR"
+},
+{
+"n": "33",
+"sec": "§ 5",
+"hl": "",
+"master": "n=e=z išhuziddu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 19",
+"[ne]-ez iš-hu-zi-id-du"
+],
+[
+"D2",
+"Ro i 21 (",
+"=4') ne-za iš-hu-u[z-zi-id-du]"
+]
+],
+"tr": "qu'elle les ceigne !",
+"trlang": "FR"
+},
+{
+"n": "34",
+"sec": "§ 5",
+"hl": "",
+"master": "{KUŠ}E.SIR=ma=at=ši ēšdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 19",
+"{KUŠ}E.SIR!(MUŠ)-ma-at-ši e-eš-du"
+],
+[
+"D2",
+"Ro i 22 (",
+"=5') [… e-e]š-tu"
+]
+],
+"tr": "Que (tout) cela soit s(es) chaussure(s),",
+"trlang": "FR"
+},
+{
+"n": "35",
+"sec": "§ 5",
+"hl": "",
+"master": "n=at=za šarkuddu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 19",
+"na-at-za šar-ku-ud-du ¬¬¬"
+],
+[
+"D2",
+"Ro i 22 (",
+"=5') ne-za ša[r-ku-ud-du] ¬¬¬"
+]
+],
+"tr": "qu'elle les chausse !",
+"trlang": "FR"
+},
+{
+"n": "36",
+"sec": "§ 6",
+"hl": "",
+"master": "[nu a]lwanzata dukanzi x[…] ēšdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 20",
+"[ _ a]l-wa-an-za-ta du-kán-zi x [ _ ] e-eš-du"
+],
+[
+"D2",
+"Ro i 23",
+"[ _ a]l-wa-an-za-ta tu-kán-[zi …]"
+]
+],
+"tr": "Que [l'en]sorcellement soit … dukanzi !",
+"trlang": "FR"
+},
+{
+"n": "37",
+"sec": "§ 6",
+"hl": "",
+"master": "n=an haššannit dāu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 20",
+"na-an ha-aš-ša-an-ni-it da-a-ú"
+],
+[
+"C2",
+"Ro i 20' (",
+"=1') [… da-a]-⸢ú⸣"
+],
+[
+"D2",
+"Ro i 24",
+"[… da-a]-ú"
+]
+],
+"tr": "Qu'elle le prenne par (sa) matrice !",
+"trlang": "FR"
+},
+{
+"n": "38",
+"sec": "§ 6",
+"hl": "",
+"master": "ŠAH=ma=aš=kan {GIŠ}GAG-az išparzašdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 21",
+"[ŠA]H-ma-aš-kán {GIŠ}GAG-az iš-pár-za-aš-du"
+],
+[
+"C2",
+"Ro i 20' (",
+"=1') ŠAH-ma-aš-ká[n] =2') […]"
+],
+[
+"D2",
+"Ro i 24",
+"ŠAH-ša-at-kán […]"
+]
+],
+"tr": "Qu'il s'échappe du bâton du porc !",
+"trlang": "FR"
+},
+{
+"n": "39",
+"sec": "§ 6",
+"hl": "",
+"master": "n=at EGIR-pa BĒLĪ=ŠU paiddu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 21",
+"na-at EGIR-pa BE-LÍ-ŠU pa-id-du"
+],
+[
+"C2",
+"Ro i 21' (",
+"=2') […]"
+],
+[
+"D2",
+"Ro i 25",
+"[ _ _ _ _ ] BE-LÍ-ŠU ⸢pa⸣ -i[d-du]"
+]
+],
+"tr": "Qu'il retourne auprès de sa propriétaire ! »",
+"trlang": "FR"
+},
+{
+"n": "40",
+"sec": "§ 6",
+"hl": "",
+"master": "[nu] 2 {DUG}NAKDAMMA QĀTAMMA iyazi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 22",
+"[ _ ] 2 {DUG}NA-AK-DAM-MA QA-TAM-MA i-ya-zi ¬¬¬"
+],
+[
+"C2+3",
+"Ro i 21' (",
+"=2') / Ro i 1''[ _ _ {DUG}NA-AK-DA]M-MA QA-TAM-MA i-e-ez-zi ¬¬¬"
+]
+],
+"tr": "Elle traite (les) deux (autres) couvercles de la même manière.",
+"trlang": "FR"
+},
+{
+"n": "41",
+"sec": "§ 7",
+"hl": "",
+"master": "[nu {MUNUS}]ŠU.GI ANA ALAM{HÁ} tezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 23",
+"[nu {MUNUS}]ŠU.GI A-NA ALAM{HÁ} te-ez-zi"
+]
+],
+"tr": "La Vieille Femme dit pour les figurines :",
+"trlang": "FR"
+},
+{
+"n": "42",
+"sec": "§ 7",
+"hl": "",
+"master": "uwatten=wa iššūen=wa kue nu=wa=naš=at [EGIR]-pa pešten",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Ro i 23",
+"ú-wa-at-ti-en-wa iš-šu-u-en-wa ku-e nu-wa-na-ša-at [EGIR]-pa pé-eš-ti-en"
+],
+[
+"C2+3",
+"Ro i 22' (",
+"=3') / Ro i 2'' [… ku]-⸢e⸣ nu-wa-na-ša-at =4') […]"
+]
+],
+"tr": "« Venez nous redonner (les langues) que nous avons faites ! »",
+"trlang": "FR"
+},
+{
+"n": "43",
+"sec": "§ 7",
+"hl": "",
+"master": "UMMA DUMU.LÚ.U19.LU=MA",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 24",
+"UM-MA DUMU.LÚ.U19.LU-MA"
+]
+],
+"tr": "Ainsi (parle) le mortel :",
+"trlang": "FR"
+},
+{
+"n": "44",
+"sec": "§ 7",
+"hl": "",
+"master": "UL=wa namma mazzūeni",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 24",
+"Ú-UL-wa nam-ma ma-az-zu-u-e-ni"
+],
+[
+"C2+3",
+"Ro i 23' (",
+"=4') / Ro i 3'' [… ma-az-z]u-u-e-ni"
+]
+],
+"tr": "« Nous n'osons plus !",
+"trlang": "FR"
+},
+{
+"n": "45",
+"sec": "§ 7",
+"hl": "",
+"master": "kattan=wa dāriyauen",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 25",
+"[kat-t]a-an-wa da-a-ri-ya-u-en"
+],
+[
+"C2+3",
+"Ro i 23' (",
+"=4') / Ro i 3'' kat-ta-an-wa […]"
+]
+],
+"tr": "Nous nous sommes fatigués.",
+"trlang": "FR"
+},
+{
+"n": "46",
+"sec": "§ 7",
+"hl": "",
+"master": "nu=wa ina[n] aniyauēn",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 25",
+"nu-wa i-na-[an] ⸢a⸣-ni-ya-u-e-en"
+]
+],
+"tr": "Nous avons traité la maladie.",
+"trlang": "FR"
+},
+{
+"n": "47",
+"sec": "§ 7",
+"hl": "",
+"master": "nu=war=at=za EGIR-pa [n]amma dātten",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 25",
+"nu-wa-ra-at-za EGIR-pa [na]m-ma da-a-at-tén"
+],
+[
+"C2+3",
+"Ro i 24' (",
+"=5') / Ro i 4'' [… n]am-ma da-a-at-tén"
+]
+],
+"tr": "Reprenez (tout) cela,",
+"trlang": "FR"
+},
+{
+"n": "48",
+"sec": "§ 7",
+"hl": "",
+"master": "n=e=z pēdatten",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 26",
+"ne-ez pé-e-da-at-te-en ¬¬¬"
+],
+[
+"C2+3",
+"Ro i 25' (",
+"=6') / Ro i 5'' [… pé-e-da-at-te]-en ¬¬¬"
+]
+],
+"tr": "(r)emportez-les ! »",
+"trlang": "FR"
+},
+{
+"n": "49",
+"sec": "§ 8",
+"hl": "",
+"master": "[ki]ššeraš {D}UTU-uš {LÚ}UR.GI7-aš=(š)a LÚ-aš peran",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 27",
+"[ki-i]š-še-ra-aš {D}UTU-uš {LÚ}UR.GI7-aš-ša LÚ-aš pé-ra-an"
+],
+[
+"C3",
+"Ro i 26' (",
+"=6'') […]"
+]
+],
+"tr": "La divinité solaire de la main (est présente) et l'homme chasseur (est) en face (d'elle).",
+"trlang": "FR"
+},
+{
+"n": "50",
+"sec": "§ 8",
+"hl": "",
+"master": "nu=(š)ši {GIŠ}PAN=ŠU ēšz[i]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 27",
+"nu-uš-ši {GIŠ}PAN-ŠU e-eš-z[i]"
+],
+[
+"C3",
+"Ro i 26' (",
+"=6'') […]"
+]
+],
+"tr": "Il a son arc.",
+"trlang": "FR"
+},
+{
+"n": "51",
+"sec": "§ 8",
+"hl": "",
+"master": "[nu=(š)ši {GIŠ}G]I{HÁ}=ŠU ēšzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 28",
+"[nu-uš-ši {GIŠ}G]I{HÁ}-ŠU e-eš-zi"
+],
+[
+"C3",
+"Ro i 27' (",
+"=7'') […]"
+]
+],
+"tr": "Il a ses [fl]èches.",
+"trlang": "FR"
+},
+{
+"n": "52",
+"sec": "§ 8",
+"hl": "",
+"master": "nu=(š)ši ANA UR.GI7=ŠU 4 UR.GI7=ŠU ēšz[i]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 28",
+"nu-uš-ši A-NA UR.GI7-ŠU 4 UR.GI7-ŠU e-eš-z[i]"
+],
+[
+"C3",
+"Ro i 27' (",
+"=7'') […]"
+]
+],
+"tr": "Il a quatre de ses chiens.",
+"trlang": "FR"
+},
+{
+"n": "53",
+"sec": "§ 8",
+"hl": "",
+"master": "[ANA A]NŠE.KUR.RA{MEŠ} imiūl ēšdu",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 29",
+"[A-NA A]NŠE.KUR.RA{MEŠ} i-mi-ú-ul e-eš-du"
+],
+[
+"C3",
+"Ro i 27' (",
+"=7'')[ _ _ ANŠE.KUR].RA{MEŠ} =8'') […]"
+]
+],
+"tr": "Que ce soit du fourrage [pour les ch]evaux !",
+"trlang": "FR"
+},
+{
+"n": "54",
+"sec": "§ 8",
+"hl": "",
+"master": "nu UN-aš ALAM{HÁ} IM ē[šdu]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 29",
+"nu UN-aš ALAM{HÁ} IM ⸢e⸣-[eš-du]"
+]
+],
+"tr": "Que ce s[oit] les figurines d'argile de la personne !",
+"trlang": "FR"
+},
+{
+"n": "55",
+"sec": "§ 8",
+"hl": "",
+"master": "[n=at {MUNUS}Š]U.GI katta dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 30",
+"[na-at {MUNUS}Š]U.GI kat-ta da-a-i ¬¬¬"
+]
+],
+"tr": "La Vieille Femme les dépose.",
+"trlang": "FR"
+},
+{
+"n": "56",
+"sec": "§ 9",
+"hl": "",
+"master": "[nu=(š)š]an? {MUNUS}ŠU.GI UN-ši ginuwaš=šaš SÍG d[ankuin] dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 31",
+"[nu-uš-ša]-an? {MUNUS}ŠU.GI UN-ši gi-nu-wa-aš-ša-aš SÍG d[a-an-ku-in] da-a-⸢i⸣"
+]
+],
+"tr": "La Vieille Femme dépose de la laine n[oire] sur les genoux de la personne.",
+"trlang": "FR"
+},
+{
+"n": "57",
+"sec": "§ 9",
+"hl": "",
+"master": "[n=an? {MUNUS}Š]U.GI INA SAG.DU=ŠU šarā [dāi?]",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 32",
+"[na-an? {MUNUS}Š]U.GI I-NA SAG.DU-ŠU ša-ra-[a da-a-i?]"
+]
+],
+"tr": "La Vieille Femme [la] lui [place] sur la tête",
+"trlang": "FR"
+},
+{
+"n": "58",
+"sec": "§ 9",
+"hl": "",
+"master": "[nu kišan t]ezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 33",
+"[nu kiš-an t]e-ez-zi"
+]
+],
+"tr": "et elle dit :",
+"trlang": "FR"
+},
+{
+"n": "59",
+"sec": "§ 9",
+"hl": "",
+"master": "kuiš=war=an d[ankūyanuškizzi? alwa]nzahhiškizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 33",
+"ku-iš-wa-ra-an d[a-an-ku-ú-ya-nu-uš-ki-iz-zi?] [al-wa-a]n-za-ah-hi-iš-ki-iz-zi"
+]
+],
+"tr": "« Celui qui le [rend noir] (et) l'[enso]rcelle,",
+"trlang": "FR"
+},
+{
+"n": "60",
+"sec": "§ 9",
+"hl": "",
+"master": "kinun=a=(š)š[i=kan alwanzata dašk]imi",
+"words": [],
+"mss": [
+[
+"A1",
+"Ro i 34",
+"ki-nu-na-aš?-š[i?-kán al-wa-an-za-ta] [da-aš-k]i-mi"
+]
+],
+"tr": "maintenant, je lui [retire l'ensorcellement]",
+"trlang": "FR"
+},
+{
+"n": "61",
+"sec": "§ 9",
+"hl": "",
+"master": "n=at EGIR-pa išhi=(š)[š]i pe[škimi]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Ro i 35 / Ro i 33",
+"na-at EGIR-pa iš-hi-iš-[š]i pé-[eš-ki-mi]"
+]
+],
+"tr": "et je le ren[ds] à son propriétaire. »",
+"trlang": "FR"
+},
+{
+"n": "62",
+"sec": "§ 9",
+"hl": "",
+"master": "[k]āpinan ITTI ALAM{HÁ} hūla[lēzzi]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Ro i 36 / Ro i 34",
+"[ka]-a-pí-na-an IT-TI ALAM{HÁ} hu-u-la-[le-e-ez-zi] ¬¬¬"
+]
+],
+"tr": "Elle enroule le fil (de laine) autour des figurines.",
+"trlang": "FR"
+},
+{
+"n": "63",
+"sec": "§ 10",
+"hl": "",
+"master": "[EGIR-a]nda=ma ŠA SÍG SA5 kāpinan QĀTAMMA [iyazi]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Ro i 37 / Ro i 35",
+"[EGIR-a]n-da-ma ŠA SÍG SA5 ka-a-pí-na-an QA-TAM-MA [i-ya-zi]"
+]
+],
+"tr": "[Ens]uite, elle traite un fil de laine rouge de la même manière",
+"trlang": "FR"
+},
+{
+"n": "64",
+"sec": "§ 10",
+"hl": "",
+"master": "[nu tezzi]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Ro i 37 / Ro i 35",
+"[nu te-ez-zi]"
+]
+],
+"tr": "[et dit] :",
+"trlang": "FR"
+},
+{
+"n": "65",
+"sec": "§ 10",
+"hl": "",
+"master": "[kuiš]=an išharnuškit kuiš=an alwanza[hhiškit]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Ro i 38 / Ro i 36",
+"[ku-i-š]a-an iš-har-nu-uš-ki-it ku-i-ša-an ⸢al-wa-an-za⸣-a[h-hi-iš-ki-it]"
+]
+],
+"tr": "« [Celui qui] l'a rendu rouge sang, celui qui l'a ensorce[lé],",
+"trlang": "FR"
+},
+{
+"n": "66",
+"sec": "§ 10",
+"hl": "",
+"master": "[išha]rnuwanda alwanzata daškimi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Ro i 39 / Ro i 37",
+"[iš-ha]r-nu-wa-an-da al-wa-an-za-ta da-aš-ki-mi"
+]
+],
+"tr": "je (lui) retire les (choses) rouge sang (et) l'ensorcellement",
+"trlang": "FR"
+},
+{
+"n": "67",
+"sec": "§ 10",
+"hl": "",
+"master": "n=at [E]GIR-pa [išhi=(š)ši pi]škimi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Ro i 39 / Ro i 37",
+"na-at [E]GIR-pa [iš-hi-iš-ši] [pí-i]š-ki-mi"
+]
+],
+"tr": "et je les rends à leur [propriétaire]. »",
+"trlang": "FR"
+},
+{
+"n": "68",
+"sec": "§ 10",
+"hl": "",
+"master": "kāpinan ITTI ALAM{HÁ} hūlal[ēzzi]",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Ro i 40 / Ro i 38",
+"ka-a-pí-na-an IT-TI ALAM{HÁ} hu-u-la-l[e-e-ez-zi] ¬¬¬"
+]
+],
+"tr": "Elle enroule le fil (de laine) autour des figurines.",
+"trlang": "FR"
+},
+{
+"n": "69",
+"sec": "§ 11",
+"hl": "",
+"master": "[EGIR-and]a=ma SÍG SIG7.SIG7 kāpinan QĀTAMMA iyazi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 41 (",
+"=39) [EGIR-an-d]a-ma SÍG SIG7.SIG7 ka-a-pí-na-an QA-TAM-MA i-ya-zi"
+]
+],
+"tr": "[Ensuit]e, elle traite un fil de laine jaune/vert de la même manière",
+"trlang": "FR"
+},
+{
+"n": "70",
+"sec": "§ 11",
+"hl": "",
+"master": "nu kišan [tezzi]",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 41 (",
+"=39) nu kiš-an [te-ez-zi]"
+]
+],
+"tr": "et [dit] :",
+"trlang": "FR"
+},
+{
+"n": "71",
+"sec": "§ 11",
+"hl": "",
+"master": "[kuiš=a k]ūn UN-an alwanzahhīt kuiš=a hahlahhišk[et]",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 42 (",
+"=40) [ku-i-ša k]u-u-un UN-an al-wa-an-za-ah-hi-i-it ku-i-ša ha-ah-la-ah-hi-iš-k[e-et]"
+],
+[
+"C4",
+"Ro i 41'' (",
+"=1') [… ha-ah-la-ah-hi-iš-ke-ez-z]i"
+]
+],
+"tr": "« [Celui qui] a ensorcelé cette personne, celui qui (l')a rend[u] jaune/vert,",
+"trlang": "FR"
+},
+{
+"n": "72",
+"sec": "§ 11",
+"hl": "",
+"master": "kinun=a=(š)ši=kan alwanzata SIG7.SIG7-ta daškemi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 43 (",
+"=41) [ki-nu-na-a]š-ši-kán al-wa-an-za-ta SIG7.SIG7-ta da-aš-ke-mi"
+],
+[
+"C4",
+"Ro i 41'' (",
+"=1') ki-nu-na-⸢aš⸣-[ši-kán] =2') […]"
+]
+],
+"tr": "maintenant, je lui retire l'ensorcellement (et) le fait d'être jaune/vert",
+"trlang": "FR"
+},
+{
+"n": "73",
+"sec": "§ 11",
+"hl": "",
+"master": "n=at EGIR-pa [išhi]=(š)ši peškemi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 43 (",
+"=41) na-at EGIR-pa =42) [iš-hi-i]š-ši pé-eš-ke-mi"
+],
+[
+"C4",
+"Ro i 42'' (",
+"=2') [… iš-hi-iš-š]i pé-eš-ke-mi"
+],
+[
+"H",
+"Ro i x+1",
+"[… p]é-eš-ke-[mi]"
+]
+],
+"tr": "et je les rends à leur [propriétaire]. »",
+"trlang": "FR"
+},
+{
+"n": "74",
+"sec": "§ 11",
+"hl": "",
+"master": "kāpinan ITTI ALAM{HÁ} hūlalēzz[i]",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 44 (",
+"=42) ka-a-pí-na-an IT-TI ALAM{HÁ} hu-u-la-le-e-ez-z[i] ¬¬¬"
+],
+[
+"C4",
+"Ro i 43'' (",
+"=3') […]-zi ¬¬¬"
+],
+[
+"H",
+"Ro i 2'",
+"[…] ha-li-ya-an-z[i] ¬¬¬"
+]
+],
+"tr": "Elle enroule le fil (de laine) autour des figurines.",
+"trlang": "FR"
+},
+{
+"n": "75",
+"sec": "§ 12",
+"hl": "",
+"master": "[EGIR-a]nda=ma SÍG antarantan kāpinan QĀTAMMA iyazi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 45 (",
+"=43) [EGIR-a]n-da-ma SÍG an-ta-ra-an-ta-an ka-a-pí-na-an QA-TAM-MA i-ya-zi"
+],
+[
+"C4",
+"Ro i 44'' (",
+"=4') […]"
+],
+[
+"H",
+"Ro i 3'",
+"[… a]n-da-ra-an ka-a-pí-na<-an> QA-TAM-MA i-y[a-zi]"
+]
+],
+"tr": "[Ensui]te, elle traite un fil de laine bleue de la même manière",
+"trlang": "FR"
+},
+{
+"n": "76",
+"sec": "§ 12",
+"hl": "",
+"master": "[n=ašt]a kišan tezzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 46 (",
+"=44) [nu t]e-ez-zi"
+],
+[
+"C4",
+"Ro i 44'' (",
+"=4') [na-aš]-ta kiš-an te-ez-zi"
+],
+[
+"H",
+"Ro i 4'",
+"[…]"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "77",
+"sec": "§ 12",
+"hl": "",
+"master": "kuiš=an antarišket",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 46 (",
+"=44) ku-i-ša-an an!(QA)-ta-ri-iš-ke-et"
+],
+[
+"C4",
+"Ro i 45''(",
+"=5') […]"
+],
+[
+"H",
+"Ro i 4'",
+"[ku-iš-wa]-ra-an an-da-re-eš-ke-et"
+]
+],
+"tr": "« Celui qui l'a rendu bleu,",
+"trlang": "FR"
+},
+{
+"n": "78",
+"sec": "§ 12",
+"hl": "",
+"master": "kinun=a=(š)ši=kan kā[ša and]arandan U4-an hūmandaz tueggaz daškem[i]",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 46 (",
+"=44) ki-nu-na-aš-ši-kán ka-⸢a⸣-[ša] =45) [an-d]a-ra-an-da-an U4-an hu-u-ma-an-da-az tu-eg-ga-az da-aš-ke-m[i]"
+],
+[
+"C4",
+"Ro i 45'' (",
+"=5') [k]i-nu-na-aš-ši-kán =6') […]"
+],
+[
+"H",
+"Ro i 4'",
+"ki-nu-u[n-n]a-aš-ši-kán […] [an-d]a-ra-an U4.KAM-an NÍ.TE{MEŠ}-za hu-u-ma-[an-d]a-za da-aš-[ke-mi]"
+]
+],
+"tr": "Maintenant, je suis en train de retirer le 'jour bleu' de tout son corps",
+"trlang": "FR"
+},
+{
+"n": "79",
+"sec": "§ 12",
+"hl": "",
+"master": "n=at EGIR-pa išhi=(š)ši piškemi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 48 (",
+"=46) [na-a]t EGIR-pa iš-hi-iš-ši pí-iš-ke-mi"
+],
+[
+"C4",
+"Ro i 46'' (",
+"=6') […] ⸢pé-eš⸣-k[e-mi]"
+],
+[
+"H",
+"Ro i 6'",
+"[n]a-at EGIR-pa iš-he-eš-ši pé-eš-ke<-mi>"
+]
+],
+"tr": "et je le rends à son propriétaire. »",
+"trlang": "FR"
+},
+{
+"n": "80",
+"sec": "§ 12",
+"hl": "",
+"master": "SÍG kāpinan ITTI ALAM{HÁ} hūlalēzzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 48 (",
+"=46) SÍG ka-a-pí-na-an =47) IT-TI ALAM{HÁ} hu-u-la-le-e-ez-zi ¬¬¬"
+],
+[
+"H",
+"Ro i 6'",
+"ka-a-pí-na-an IT-[T]I ALAM[…] ¬¬¬"
+]
+],
+"tr": "Elle enroule le fil de laine autour des figurines.",
+"trlang": "FR"
+},
+{
+"n": "81",
+"sec": "§ 13",
+"hl": "",
+"master": "[EG]IR-[an]da=ma SÍG BABBAR kāpinan QĀTAMMA iyazi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 50 (",
+"=48) [EGIR-an]-da-ma SÍG BABBAR ka-a-pí-na-an QA-TAM-MA i-ya-zi"
+],
+[
+"H",
+"Ro i 7'",
+"[EGI]R-ŠÚ ŠA SÍG BABBAR ka-pí-na-an QA-TAM-MA i-ya-zi"
+]
+],
+"tr": "[Ensui]te, elle traite un fil de laine blanche de la même manière",
+"trlang": "FR"
+},
+{
+"n": "82",
+"sec": "§ 13",
+"hl": "",
+"master": "nu tezz[i]",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 50 (",
+"=48) nu te-ez-z[i]"
+],
+[
+"H",
+"Ro i 7'",
+"nu te-⸢ez⸣-z[i]"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "83",
+"sec": "§ 13",
+"hl": "",
+"master": "kuiš=(š)an alwanzahhišket kuiš=an ašarešket",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 51 (",
+"=49) [ku-iš-š]a-an al-wa-an-za-ah-hi-iš-ke-et ku-i-ša-an a-ša-re-eš-k[e-et]"
+],
+[
+"H",
+"Ro i 8'",
+"[k]u-iš-ša-an UH7-he-eš-ke-et ku-iš-ša-an a-ša-re-e[š]-ke-et"
+]
+],
+"tr": "« Celui qui l'a ensorcelé, celui qui l'a entravé,",
+"trlang": "FR"
+},
+{
+"n": "84",
+"sec": "§ 13",
+"hl": "",
+"master": "kinun=(n)a=(š)ši=kan kāša hūmandaz {UZU}ÚR-naz daškemi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 52 (",
+"=50) [ki-nu-na-a]š-ši-kán ka-a-ša hu-u-⸢ma⸣-an-da-az {UZU}ÚR-na-a[z …]"
+],
+[
+"H",
+"Ro i 8'",
+"⸢ki-nu⸣-un-na-š[i-kán] ka-a-ša A-NA EN SISKUR hu-u-ma-an-da-za NÍ.TE{MEŠ}-za da-aš-ke-⸢mi⸣"
+]
+],
+"tr": "maintenant, je suis en train de lui retirer (cela) de tous ses membres",
+"trlang": "FR"
+},
+{
+"n": "85",
+"sec": "§ 13",
+"hl": "",
+"master": "n=at EGIR-pa išha=(š)ši piškemi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 53 (",
+"=51) [na-at EGIR-p]a iš-ha-aš-ši pí-iš-⸢ke⸣-mi"
+],
+[
+"H",
+"Ro i 10'",
+"na-at EGIR-pa iš-he-eš-ši SUM-eš-ke-mi"
+]
+],
+"tr": "et je le rends à son propriétaire. »",
+"trlang": "FR"
+},
+{
+"n": "86",
+"sec": "§ 13",
+"hl": "",
+"master": "kāpinan ITTI ALAM{MEŠ} [hūlal]ēzz[i]",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro i 53 (",
+"=52) ka-a-pí-na-an IT-[TI ALAM{MEŠ}] =52) [hu-u-la-l]e-e-ez-z[i] ¬¬¬"
+],
+[
+"H",
+"Ro i 10'",
+"ka-a-pí-na-an IT-TI ALAM{MEŠ} ha-li-[ya-an-zi] ¬¬¬"
+]
+],
+"tr": "Elle enroule le fil (de laine) autour des figurines.",
+"trlang": "FR"
+},
+{
+"n": "87",
+"sec": "§ 14",
+"hl": "",
+"master": "[EGIR-Š]U=ma ŠA GADA kapinan QĀTAMMA iyanzi",
+"words": [],
+"mss": [
+[
+"H",
+"Ro i 11'",
+"[EGIR-Š]Ú-ma ŠA GADA ka-pí-na-an QA-TAM-MA i-ya-an-zi"
+],
+[
+"I",
+"Ro ii 1",
+"[… k]a-a-pí-na-an QA-TAM-MA i-e-ez-⸢zi⸣"
+]
+],
+"tr": "[Ensui]te, on traite le fil d'une étoffe de la même manière",
+"trlang": "FR"
+},
+{
+"n": "88",
+"sec": "§ 14",
+"hl": "",
+"master": "[nu kišša]n tēzzi",
+"words": [],
+"mss": [
+[
+"H",
+"Ro i 12'",
+"[nu ki-iš-ša-a]n te-e-ez-zi"
+],
+[
+"I",
+"Ro ii 2",
+"[… te-ez-z]i"
+]
+],
+"tr": "et elle dit :",
+"trlang": "FR"
+},
+{
+"n": "89",
+"sec": "§ 14",
+"hl": "",
+"master": "kuiš=war=an harganušket […]-ket",
+"words": [],
+"mss": [
+[
+"H",
+"Ro i 12'",
+"ku-iš-wa-ra-an har-ga-nu-uš-ke-et [… …]-ke-et"
+],
+[
+"I",
+"Ro ii 2",
+"{D}UTU-uš ka-a-ša ku-u-un LÚ.U19.LU [… …-i]t a-an-aš-ke-mi"
+]
+],
+"tr": "« Celui qui l'a rendu blanc (et l'a) …,",
+"trlang": "FR"
+},
+{
+"n": "90",
+"sec": "§ 14",
+"hl": "",
+"master": "kinun=(n)a=(š)ši=kan HUL-uwa da-[… daške]mi",
+"words": [],
+"mss": [
+[
+"H",
+"Ro i 13'",
+"ki-nu-un-na-aš-ši-kán HUL-u-wa da-[… …] [da-aš-ke]-mi"
+],
+[
+"I",
+"Ro ii 3",
+"zi-ga-an {D}UTU-uš […]x-ta-ni-it a-an-aš"
+]
+],
+"tr": "maintenant, je lui retire les mauvais …",
+"trlang": "FR"
+},
+{
+"n": "91",
+"sec": "§ 14",
+"hl": "",
+"master": "n=at EGIR-pa išhe=(š)ši pi[škemi]",
+"words": [],
+"mss": [
+[
+"H",
+"Ro i 14'",
+"na-at EGIR-pa iš-he-eš-ši pí-[iš-ke-mi]"
+],
+[
+"I",
+"Ro ii 4",
+"na-an pár-ku-wa-a-it"
+]
+],
+"tr": "et je les rends à leur propriétaire. »",
+"trlang": "FR"
+},
+{
+"n": "92",
+"sec": "§ 14",
+"hl": "",
+"master": "[nu {MUNUS}ŠU].GI kāpinan ITTI ALAM{MEŠ} h[ūlalēzzi]",
+"words": [],
+"mss": [
+[
+"H",
+"Ro i 15'",
+"[nu {MUNUS}ŠU].GI ka-a-pí-na-an IT-TI ALAM{MEŠ} h[u-u-la-le-e-ez-zi] ¬¬¬"
+],
+[
+"I",
+"Ro ii 5",
+"na-at ke-e-da-aš A-NA ALAM{HÁ} pa-i ¬¬¬"
+]
+],
+"tr": "La Vieille Femme enroule le fil (de l'étoffe) autour des figurines.",
+"trlang": "FR"
+},
+{
+"n": "93",
+"sec": "§ 15",
+"hl": "",
+"master": "[{MUNUS}ŠU.GI?] {SÍG}ēšrin GE6 dāi",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii x+1",
+"[…](-)na-an ⸢da-a-i⸣ […-y]a-aš ka-pí-na-a-iz-zi"
+],
+[
+"H",
+"Ro i 16'",
+"[{MUNUS}ŠU.GI?] {SÍG}e-eš-ri-in GE6 da-a-i"
+],
+[
+"I",
+"Ro ii 6",
+"[…] da-an-ku-i {SÍG}e-eš-ri da-a-i"
+]
+],
+"tr": "[La Vieille Femme] prend une bande de laine noire",
+"trlang": "FR"
+},
+{
+"n": "94",
+"sec": "§ 15",
+"hl": "",
+"master": "nu tēzi",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii 2'",
+"nu […]"
+],
+[
+"F2",
+"Ro ii x+1",
+"[… t]e-⸢ez-zi⸣"
+],
+[
+"H",
+"Ro i 16'",
+"nu te-e-zi"
+],
+[
+"I",
+"Ro ii 6",
+"nu ki-iš-ša-an [te-ez-zi]"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "95",
+"sec": "§ 15",
+"hl": "",
+"master": "[kā]ša SÍG dankuin harmi",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii 3'",
+"[…]"
+],
+[
+"H",
+"Ro i 17'",
+"[ka-a-ša …]-an SÍG da-an-ku-in har-mi"
+],
+[
+"I",
+"Ro ii 7",
+"[ka-a]-ša SÍG GE6 har-mi"
+]
+],
+"tr": "« Je suis en train de tenir un […] de laine noire.",
+"trlang": "FR"
+},
+{
+"n": "96",
+"sec": "§ 15",
+"hl": "",
+"master": "nu kuiš kūn UN-an [dankūy]anušket UH7-ahhešket",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii 3'",
+"[nu ku-iš ku-u-u]n LÚ.U19.LU-an da-an-ku-wa-nu-uš-k[e-et] […]"
+],
+[
+"F2",
+"Ro ii 2'",
+"[… an-tu-u]h-ša-an [… …-e]t"
+],
+[
+"H",
+"Ro i 17'",
+"nu ku-iš ku-u-un UN-a[n] [da-an-ku-ú-y]a-nu-uš-ke-et UH7-ah-he-eš-ke-et"
+],
+[
+"I",
+"Ro ii 7",
+"nu ku-iš ku-u-un LÚ.U19.LU […-k]e-et al-wa-an-za-ah-hi-iš-ke-et"
+]
+],
+"tr": "Celui qui a rendu cette personne [no]ire (et l'a) ensorcelée,",
+"trlang": "FR"
+},
+{
+"n": "97",
+"sec": "§ 15",
+"hl": "",
+"master": "kinun=(n)a=(š)ši=kan dankutar alwa[nzatar d]āškemi",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii 4'",
+"[ki-nu-n]a-aš-ši-kán da-an-ku-tar al-wa-a[n-za-tar da-a-aš-ke-mi]"
+],
+[
+"F2",
+"Ro ii 3'",
+"ki-nu-na-aš-ši-kán […]"
+],
+[
+"H",
+"Ro i 18'",
+"ki-nu-un-na-aš-ši-[kán] [GE6-ta UH7-ta da-a-aš]-ke-mi"
+],
+[
+"I",
+"Ro ii 8",
+"ki-nu-na-aš-ši-kán [… da]-a-aš-ke-mi"
+]
+],
+"tr": "maintenant, je lui retire la noirceur (et) l'ensorcellement.",
+"trlang": "FR"
+},
+{
+"n": "98",
+"sec": "§ 15",
+"hl": "",
+"master": "n=at=šan katta kēdani [dank]ūiyan ēštu",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii 5'",
+"[na-at A-NA A]LAM{HÁ} pí-iš-ke-mi SÍG […] [… ka-pí]-na-a-iz-zi ¬¬¬"
+],
+[
+"F2",
+"Ro ii 4'",
+"[… ke]-⸢e⸣-da-ni [… e-eš]-du ¬¬¬"
+],
+[
+"H",
+"Ro i 19'",
+"⸢na⸣-at-ša-a[n kat-ta k]e-⸢e-da⸣-n[i …]"
+],
+[
+"I",
+"Ro ii 9",
+"na-at-ša-an kat-ta ke-e-da-ni [da-an-ku]-ú-i-ya-an e-eš-tu ¬¬¬"
+]
+],
+"tr": "Que cela soit [no]irci chez lui ! »",
+"trlang": "FR"
+},
+{
+"n": "99",
+"sec": "§ 16",
+"hl": "",
+"master": "[nu {MUNUS}ŠU.G]I uiyanan dāi",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii 7'",
+"[…]x-ša SÍG SA5 ka-a-pí-[na-a-iz-zi]"
+],
+[
+"I",
+"Ro ii 11",
+"[nu {MUNUS}ŠU.G]I ú-i-ya-na-an da-a-i"
+]
+],
+"tr": "La [Vieille Femm]e prend du vin",
+"trlang": "FR"
+},
+{
+"n": "100",
+"sec": "§ 16",
+"hl": "",
+"master": "nu kiššan tezzi",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii 8'",
+"[nu ki-iš-š]a-an me-ma-i"
+],
+[
+"F2",
+"Ro ii 6'",
+"[… te]-ez-zi"
+],
+[
+"I",
+"Ro ii 11",
+"nu ki-iš-ša-an te-ez-zi"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "101",
+"sec": "§ 16",
+"hl": "",
+"master": "kuiš kūn [DUMU.LÚ.U]19.LU uiyanišket alwazahhišket",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii 8'",
+"ku-i-ša […] […]{MEŠ} x nu-⸢wa?⸣ li-iš-x[…]"
+],
+[
+"F2",
+"Ro ii 6'",
+"ku-iš ku-u-[u]n [… al-w]a-an-za-ah-he-eš-ke-et"
+],
+[
+"I",
+"Ro ii 12",
+"[… DUMU.LÚ.U]19.LU ú-i-ya-ni-iš-ke-et al-wa-za-ah-hi-iš-ke-et"
+]
+],
+"tr": "« Celui qui a enivré (et) a ensorcelé ce [morte]l,",
+"trlang": "FR"
+},
+{
+"n": "102",
+"sec": "§ 16",
+"hl": "",
+"master": "[kinun=a=(š)ši=ka]n arha uiyaniškemi",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii 10’",
+"[…]-mi […]"
+],
+[
+"I",
+"Ro ii 13",
+"[ki-nu-na-aš-ši-ká]n ar-ha ú-i-ya-ni-iš-ke-mi"
+]
+],
+"tr": "[maintenant,] je lui retire complètement son enivrement",
+"trlang": "FR"
+},
+{
+"n": "103",
+"sec": "§ 16",
+"hl": "",
+"master": "n=at=šan katta […] ANA ALAM{HÁ} uiyaniškemi",
+"words": [],
+"mss": [
+[
+"D3",
+"Ro ii 11’",
+"[…] ⸢ú⸣-[i-ya-ni-iš-ke-mi]"
+],
+[
+"F2",
+"Ro ii 8'",
+"[n]a-at-ša-an kat-ta […]"
+],
+[
+"I",
+"Ro ii 13",
+"na-at-ša-an […] A-NA ALAM{HÁ} ú-i-ya-ni-iš-ke-⸢mi⸣"
+]
+],
+"tr": "et j'enivre [la personne ensorceleuse] par (l'intermédiaire) des figurines.",
+"trlang": "FR"
+},
+{
+"n": "104",
+"sec": "§ 16",
+"hl": "",
+"master": "[… …]-e ALAM{HÁ} appandu",
+"words": [],
+"mss": [
+[
+"F2",
+"Ro ii 10'",
+"[… ap-pa]-an-du ¬¬¬"
+],
+[
+"I",
+"Ro ii 15",
+"[… …]x-e ALAM{HÁ} ap-pa-⸢an-du⸣ ¬¬¬"
+]
+],
+"tr": "Que les figurines attrapent […] ! »",
+"trlang": "FR"
+},
+{
+"n": "105",
+"sec": "§ 17",
+"hl": "",
+"master": "[…] kūn SA5 x[…]",
+"words": [],
+"mss": [
+[
+"F2",
+"Ro ii 11'",
+"[…]x ku-u-un S[A5 …] […] x […]"
+],
+[
+"I",
+"ii 16",
+"[… ku-u-u]n SA5 x[…]"
+]
+],
+"tr": "[…] ce […] rouge […]",
+"trlang": "FR"
+},
+{
+"n": "106",
+"sec": "§ 18",
+"hl": "",
+"master": "[… SÍG SIG7.SIG7] dāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 3'",
+"[… SÍG SIG7.SIG7 da-a-i]"
+],
+[
+"C5",
+"Ro ii x+1",
+"[…] ⸢da-a-i⸣"
+]
+],
+"tr": "Elle prend [de la laine jaune/verte et dit] :",
+"trlang": "FR"
+},
+{
+"n": "107",
+"sec": "§ 18",
+"hl": "",
+"master": "x alwanzah-[… …] hahlahhiš[ke-…]",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 4'",
+"x […] ⸢ha-ah-la-ah-hi-iš⸣-[ke-…]"
+],
+[
+"C5",
+"Ro ii 2'",
+"[…] al-wa-an-za-ah-[…]"
+]
+],
+"tr": "« (v. ensorceler) […] (v. rendre jaune/vert)",
+"trlang": "FR"
+},
+{
+"n": "108",
+"sec": "§ 18",
+"hl": "",
+"master": "n=e=z EGIR-pa LÚ-aš dāu",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 6'",
+"ne-ez EGIR-pa ⸢LÚ-aš da-a-ú⸣"
+],
+[
+"C5",
+"Ro ii 3'",
+"[…]-aš da-a-ú"
+]
+],
+"tr": "Que l'homme les reprenne !",
+"trlang": "FR"
+},
+{
+"n": "109",
+"sec": "§ 18",
+"hl": "",
+"master": "mā[n=(n)]aš MUNUS-za-ma",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 6'",
+"[…]"
+],
+[
+"C5",
+"Ro ii 3'",
+"ma-a!-a[n …]"
+],
+[
+"G5",
+"Ro ii x+1",
+"[… ma-a-an-na]-⸢aš MUNUS-za⸣-ma"
+]
+],
+"tr": "Mais si (c'est) une femme,",
+"trlang": "FR"
+},
+{
+"n": "110",
+"sec": "§ 18",
+"hl": "",
+"master": "MUNUS=za dāu",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 7'",
+"MUNUS-za da-a-ú ¬¬¬"
+],
+[
+"C5",
+"Ro ii 3'",
+"[…] ¬¬¬"
+],
+[
+"G5",
+"Ro ii x+1",
+"⸢MUNUS-za⸣ d[a-a-ú] ==="
+]
+],
+"tr": "que la femme (les) (re)prenne ! »",
+"trlang": "FR"
+},
+{
+"n": "111",
+"sec": "§ 19",
+"hl": "",
+"master": "EGIR-anda=ma SÍG BABBAR dāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 8'",
+"EGIR-an-da-ma SÍG BABBAR da-a-i"
+],
+[
+"C5",
+"Ro ii 4'",
+"[… SÍG BABBA]R da-a-i"
+],
+[
+"G5",
+"Ro ii 2'",
+"[…]"
+]
+],
+"tr": "Ensuite, elle prend de la laine blanche",
+"trlang": "FR"
+},
+{
+"n": "112",
+"sec": "§ 19",
+"hl": "",
+"master": "nu tezzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 8'",
+"nu te-ez-zi"
+],
+[
+"C5",
+"Ro ii 4'",
+"nu t[e-ez-zi]"
+],
+[
+"G5",
+"Ro ii 2'",
+"[… nu te-ez-z]i"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "113",
+"sec": "§ 19",
+"hl": "",
+"master": "kāš SÍG UDU GIM-an nakki kurur takšulaizzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 8'",
+"k[a-a-aš SÍG BABBAR?] GIM-an na-ak-ki ku-ru-ur ták-šu-la-iz-zi"
+],
+[
+"C5",
+"Ro ii 5'",
+"[… ták-šu-l]a-iz-zi"
+],
+[
+"G5",
+"Ro ii 2'",
+"ka-a-aš SÍG UDU GIM-ma-an […]"
+]
+],
+"tr": "« Tout comme cette laine de mouton apaise une vive hostilité,",
+"trlang": "FR"
+},
+{
+"n": "114",
+"sec": "§ 19",
+"hl": "",
+"master": "kī=ya alwanzata paprata kāš SÍG BABBAR QĀTAMMA parkunuddu",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 10'",
+"ki-i-ya al-wa-an-za-ta pa-ap-ra-ta ka-a-aš!(NI) SÍG BABBAR QA-TAM-MA pár-ku-nu-ud-du"
+],
+[
+"C5",
+"Ro ii 5'",
+"ki-i-y[a …] [… SÍG BABBA]R QA-TAM-MA pár-ku-nu-[ud-du]"
+],
+[
+"G5",
+"Ro ii 3'",
+"[…] al-wa-an-za-ta pa-ap-r[a-ta …]"
+]
+],
+"tr": "que de même cette laine blanche purifie cet ensorcellement (et cette) impureté !",
+"trlang": "FR"
+},
+{
+"n": "115",
+"sec": "§ 19",
+"hl": "",
+"master": "naššu=wa=an ANA P[ĀNI DINGIR{MEŠ}] kuiški idalu iēt",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 11'",
+"na-aš-šu-wa-an A-N[A PA-NI DINGIR{MEŠ}] ku-iš-ki i-da-lu i-e-et"
+],
+[
+"C5",
+"Ro ii 7'",
+"[… i-da-la-w]a!(LU)-ah-ta"
+],
+[
+"G5",
+"Ro ii 4'",
+"na-aš-šu-wa-an A-NA P[A-NI …]"
+]
+],
+"tr": "Soit que quelqu'un lui a nui dev[ant des dieux],",
+"trlang": "FR"
+},
+{
+"n": "116",
+"sec": "§ 19",
+"hl": "",
+"master": "našma=an ANA PĀNI DUMU.LÚ.U19.L[U{MEŠ} kuiški] HUL-lu iēt",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 12'",
+"na-aš-ma-an A-NA PA-NI DUMU.LÚ.U19.L[U{MEŠ} ku-iš-ki] HUL-lu i-e-et"
+],
+[
+"C5",
+"Ro ii 7'",
+"na-aš-ma-a[n …] ¬¬¬"
+],
+[
+"G5",
+"Ro ii 5'",
+"[… DUMU.LÚ.U19.L]U ku-iš-ki HU[L-lu …]"
+]
+],
+"tr": "soit que [quelqu'un] lui a nui devant un mortel,",
+"trlang": "FR"
+},
+{
+"n": "117",
+"sec": "§ 19",
+"hl": "",
+"master": "kinun=a=(š)ši=kan kāš SÍG BABBAR hūma[ndaz] {UZU}ÚR{HÁ}-az dāu",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 13'",
+"ki-nu-na-aš-ši-kán ka-a-aš SÍG BABBAR hu-u-ma-a[n-da-az] {UZU}ÚR{HÁ}-az da-a-ú"
+],
+[
+"C5",
+"Ro ii 8'",
+"[…] ka-a-aš SÍG BABBAR hu-u-m[a-an-da-az …]"
+],
+[
+"G5",
+"Ro ii 6'",
+"[… hu-u-ma-an]-da-az {UZ[}UÚR{HÁ} …]"
+]
+],
+"tr": "maintenant, que cette laine blanche lui retire (cela) de tous ses membres !",
+"trlang": "FR"
+},
+{
+"n": "118",
+"sec": "§ 19",
+"hl": "",
+"master": "n=at alwazeni UN-ši pāu",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 14'",
+"na-at al-wa-ze-ni UN-ši pa-a-⸢ú⸣"
+],
+[
+"C5",
+"Ro ii 9'",
+"[… al-wa-z]e-ni UN-ši pa-a-ú"
+],
+[
+"G5",
+"Ro ii 6'",
+"[…]"
+]
+],
+"tr": "Qu'elle le (re)donne à la personne ensorceleuse !",
+"trlang": "FR"
+},
+{
+"n": "119",
+"sec": "§ 19",
+"hl": "",
+"master": "kāš UN-aš peran parkuiš ēšdu",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 15'",
+"ka-a-aš UN-aš pé-ra-an pár-ku-iš e-eš-du ¬¬¬"
+],
+[
+"C5",
+"Ro ii 9'",
+"k[a-a-aš …] [… pár-k]u-i-iš e-eš-du ¬¬¬"
+],
+[
+"G5",
+"Ro ii 7’",
+"[…-a]š pé-[ra-an …]"
+]
+],
+"tr": "(Mais) que cette personne soit pure devant (tout le monde) ! »",
+"trlang": "FR"
+},
+{
+"n": "120",
+"sec": "§ 20",
+"hl": "",
+"master": "kī=ma dapian ANA ALAM{HÁ} šer piššīēzzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 16'",
+"ki-i-ma da-pí-an A-NA ALAM{HÁ} še-er pí-iš-ši-i-e-ez-zi"
+],
+[
+"K",
+"x+1",
+"[ki-i-ma da-pí-an A-NA ALA]M{MEŠ} še-er pé-eš-š[i-i-e-ez-zi]"
+]
+],
+"tr": "Elle jette tout cela sur les figurines.",
+"trlang": "FR"
+},
+{
+"n": "121",
+"sec": "§ 20",
+"hl": "",
+"master": "{MUNUS}ŠU.GI šarā dāi 5 NINDA{HÁ} 1 {DUG}KUKUB KAŠ {GIŠ}GAG {GIŠ}karšaniyaš",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 17'",
+"{MUNUS}ŠU.GI ša-ra-a da-a-i 5 NINDA{HÁ} 1 {DUG}KU-KU-UB KAŠ {GIŠ}GAG {GIŠ}kar-ša-ni-[ya-aš]"
+],
+[
+"K",
+"2'",
+"[… {GIŠ}]GAG {GIŠ}kar-ša-ni-ya-a[š]"
+]
+],
+"tr": "La Vieille Femme prend (les choses suivantes) : cinq pains, une cruche de bière, (des) piquet(s) en bois karšaniya-",
+"trlang": "FR"
+},
+{
+"n": "122",
+"sec": "§ 20",
+"hl": "",
+"master": "n=aš arahza paizzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 18'",
+"na-aš a-ra-ah-za pa-iz-zi"
+]
+],
+"tr": "et elle sort.",
+"trlang": "FR"
+},
+{
+"n": "123",
+"sec": "§ 20",
+"hl": "",
+"master": "manninkuwahhi tēkan paddāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 18'",
+"ma-an-ni-in-ku-wa-ah-hi <<GIŠ>> te-e-kán pád-da-a-i"
+],
+[
+"K",
+"3'",
+"[ma-an-ni-in-ku-w]a-ah-hi te-e-kán [ _ _ _ _ ]"
+]
+],
+"tr": "A proximité, elle creuse la terre",
+"trlang": "FR"
+},
+{
+"n": "124",
+"sec": "§ 20",
+"hl": "",
+"master": "nu=kan aniuraš KIN{HÁ} anda dāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 19'",
+"nu-kán a-ni-ur-aš KIN{HÁ} an-da da-a-i"
+]
+],
+"tr": "et elle place les objets du rituel dans (le trou).",
+"trlang": "FR"
+},
+{
+"n": "125",
+"sec": "§ 20",
+"hl": "",
+"master": "pūrut šer išhuwai",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 19'",
+"pu-u-ru-ut še-er iš-hu-wa-i"
+],
+[
+"K",
+"4'",
+"[pu-u-r]u-ut še-er i[š-hu-wa-i]"
+]
+],
+"tr": "Elle verse de l'argile par-dessus",
+"trlang": "FR"
+},
+{
+"n": "126",
+"sec": "§ 20",
+"hl": "",
+"master": "nu ištalakzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 20'",
+"nu iš-tal-ak-zi"
+],
+[
+"K",
+"5'",
+"[…]"
+]
+],
+"tr": "et elle aplanit (le tout).",
+"trlang": "FR"
+},
+{
+"n": "127",
+"sec": "§ 20",
+"hl": "",
+"master": "nu=za {GIŠ}GAG{HÁ} walahzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 20'",
+"nu-za {GIŠ}GAG{HÁ} wa-al-ah-zi"
+],
+[
+"C3",
+"Ro ii 15'' (",
+"=1') ⸢nu⸣-za {GIŠ}GAG[…]"
+],
+[
+"K",
+"5'",
+"[…]"
+]
+],
+"tr": "Elle enfonce les piquets",
+"trlang": "FR"
+},
+{
+"n": "128",
+"sec": "§ 20",
+"hl": "",
+"master": "nu kišan tezzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 20'",
+"nu kiš-an te-ez-zi"
+],
+[
+"C3",
+"Ro ii 15'' (",
+"=1') […]"
+],
+[
+"K",
+"5'",
+"[nu kiš-a]n te-ez-zi […] ¬¬¬"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "129",
+"sec": "§ 20",
+"hl": "",
+"master": "kuiš kūn alwanzahhišket",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 21'",
+"ku-iš ku-u-un al-wa-an-za-ah-hi-iš-ke-et"
+],
+[
+"C3",
+"Ro ii 16'' (",
+"=2') [ku-iš ku-u-un U]N-an al-wa-an-⸢za⸣-[ah-hi-iš-ke-et]"
+]
+],
+"tr": "« Celui qui a ensorcelé celui-ci,",
+"trlang": "FR"
+},
+{
+"n": "130",
+"sec": "§ 20",
+"hl": "",
+"master": "kinun=a apēl alwanzata EGIR-pa dahhun",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 21'",
+"ki-nu-na a-pé-e-el al-wa-an-za-ta EGIR-pa da-ah-hu-un"
+],
+[
+"C3",
+"Ro ii 16'' (",
+"=2') […] =3') [… da]-ah-hu-un"
+]
+],
+"tr": "maintenant, je lui ai retiré son ensorcellement,",
+"trlang": "FR"
+},
+{
+"n": "131",
+"sec": "§ 20",
+"hl": "",
+"master": "n=at=kan taknai kattanda tēhun",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 22'",
+"na-at-kán ták-na-i kat-ta-an-da te-e-hu-un"
+],
+[
+"C3",
+"Ro ii 17'' (",
+"=3') na-at-kán t[ák-na-i …]"
+]
+],
+"tr": "je l'ai placé dans la terre",
+"trlang": "FR"
+},
+{
+"n": "132",
+"sec": "§ 20",
+"hl": "",
+"master": "n=at tarmānun",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 23'",
+"na-at tar-ma-a-nu-un"
+],
+[
+"C3",
+"Ro ii 18'' (",
+"=4')[ _ _ tar-ma]-⸢a⸣-an-nu-un"
+]
+],
+"tr": "et je l'(y) ai fixé.",
+"trlang": "FR"
+},
+{
+"n": "133",
+"sec": "§ 20",
+"hl": "",
+"master": "nu alwanzata idalauēš tešhuš tarmānteš ašandu",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 23'",
+"nu al-wa-an-za-ta i-da-la-u-e-eš te-eš-hu-uš tar-ma-a-an-te-eš a-ša-an-du"
+],
+[
+"C3",
+"Ro ii 18'' (",
+"=4') nu al-wa-an-⸢za⸣-[ta …] =5') [tar-ma-a-an-t]e-eš a-ša-an-du"
+]
+],
+"tr": "Que l'ensorcellement (et) les mauvais rêves (y) soient fixés !",
+"trlang": "FR"
+},
+{
+"n": "134",
+"sec": "§ 20",
+"hl": "",
+"master": "n=at=kan namma šarā lē u[i]zzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 24'",
+"na-at-kán nam-ma ša-ra-a le-e ⸢ú⸣-[i]z-zi"
+],
+[
+"C3",
+"Ro ii 19'' (",
+"=5') na-at-kán nam-[ma …]"
+]
+],
+"tr": "Qu'ils ne remontent plus !",
+"trlang": "FR"
+},
+{
+"n": "135",
+"sec": "§ 20",
+"hl": "",
+"master": "n=at dankuīš daganzipaš hardu",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 25'",
+"na-at da-an-ku-i-iš da-ga-an-zi-pa-aš har-du ¬¬¬"
+],
+[
+"C3",
+"Ro ii 20'' (",
+"=6') ⸢na⸣-at da-an-ku-i-iš da-ga-an-zi-pa-a-aš [har-du] ¬¬¬"
+]
+],
+"tr": "Que la Terre Sombre les retienne ! »",
+"trlang": "FR"
+},
+{
+"n": "136",
+"sec": "§ 21",
+"hl": "",
+"master": "n=aš=kan apēz arha tepu uizzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 26'",
+"na-aš-kán a-pé-e-ez ar-ha te-pu ú-iz-zi"
+],
+[
+"C3",
+"Ro ii 21'' (",
+"=7') na-aš-kán a-pé-ez ar-ha te-pu ú-iz-zi"
+]
+],
+"tr": "Elle avance un peu de là",
+"trlang": "FR"
+},
+{
+"n": "137",
+"sec": "§ 21",
+"hl": "",
+"master": "nu pattešni tapušza 1 NINDA.SIG ANA {D}Marwayan paršiya",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 26'",
+"nu pát-te-eš-ni ta-pu-uš-⸢za⸣ 1 NINDA.SIG A-NA {D}Mar-wa-ya-an pár-ši-ya"
+],
+[
+"C3",
+"Ro ii 21'' (",
+"=7') nu x[…] =8') 1 NINDA.SIG A-NA {D}Mar-wa-ya-an-za pár-ši-ya"
+]
+],
+"tr": "et, à côté du trou, elle rompt un pain plat pour Marwayan.",
+"trlang": "FR"
+},
+{
+"n": "138",
+"sec": "§ 21",
+"hl": "",
+"master": "{LÚ}UR.GI7-aš LÚ-aš kuiē[š] peran uehanda 1 NINDA.SIG miyanit EME paršiya",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 27'",
+"{LÚ}UR.GI7-aš LÚ-aš ku-i-e-e[š] pé-ra-an ú-e-ha-an-da 1 NINDA.SIG mi-ya-ni-it EME pár-ši-ya"
+],
+[
+"C3",
+"Ro ii 22'' (",
+"=8') {LÚ}UR.[GI7 …] =9') pé-ra-an ú-e-ha-an-da 1 NINDA.SIG mi-ya-na-aš EME p[ár-ši-ya]"
+]
+],
+"tr": "L'homme chasseur rompt un pain plat avec la 'langue miyanit' (pour) ceux qui (sont) tournés vers lui.",
+"trlang": "FR"
+},
+{
+"n": "139",
+"sec": "§ 21",
+"hl": "",
+"master": "1 NINDA.SIG dankuwai taknī paršiya",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 29'",
+"1 NINDA.SIG da-an-ku-wa-i ták-ni-i pár-ši-ya"
+],
+[
+"C3",
+"Ro ii 24'' (",
+"=10') 1 NINDA.SIG da-an-ku-wa-i ták-ni-i pár-ši-ya"
+]
+],
+"tr": "Elle rompt un pain plat pour la Terre Sombre,",
+"trlang": "FR"
+},
+{
+"n": "140",
+"sec": "§ 21",
+"hl": "",
+"master": "1 NINDA.SIG {D}UTU-i paršiya",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 29'",
+"1 NINDA.SIG {D}UTU-i pár-ši-ya"
+],
+[
+"C3",
+"Ro ii 24'' (",
+"=10') 1 NINDA.SIG {D}UTU-i p[ár-ši-ya]"
+]
+],
+"tr": "elle rompt un pain plat pour la divinité solaire",
+"trlang": "FR"
+},
+{
+"n": "141",
+"sec": "§ 21",
+"hl": "",
+"master": "nu tezzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 30'",
+"nu te-ez-zi"
+],
+[
+"C3",
+"Ro ii 24'' (",
+"=10') […]"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "142",
+"sec": "§ 21",
+"hl": "",
+"master": "kī zik pahši",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 30'",
+"ki-i zi-ik pa-ah-ši"
+],
+[
+"C3",
+"ii 25'' (",
+"=11') ki-i zi-ik pa-ah-ši"
+]
+],
+"tr": "« Toi, garde cela ! »",
+"trlang": "FR"
+},
+{
+"n": "143",
+"sec": "§ 21",
+"hl": "",
+"master": "1 NINDA.SIG {D}UTU-i paršiya",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 30'",
+"1 NINDA.SIG {D}UTU-i pár-ši-ya"
+],
+[
+"C3",
+"ii 25'' (",
+"=11') 1 NINDA.SIG {D}UTU-i pár-ši-ya"
+]
+],
+"tr": "Elle rompt un pain plat pour la divinité solaire",
+"trlang": "FR"
+},
+{
+"n": "144",
+"sec": "§ 21",
+"hl": "",
+"master": "n=at dagan dāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 31'",
+"na-at da-ga-an da-a-i"
+],
+[
+"C3",
+"Ro ii 25'' (",
+"=11') na-at d[a-ga-an _ _ _ ]"
+]
+],
+"tr": "et le dépose par terre.",
+"trlang": "FR"
+},
+{
+"n": "145",
+"sec": "§ 21",
+"hl": "",
+"master": "nu EGIR=ŠU KAŠ ANA DINGIR{MEŠ} peran šipanti",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 31'",
+"KAŠ-ya hu-u-ma-an-te A-NA NINDA.SIG p[é-ra]-⸢an⸣ ši-pa-a[n-t]i"
+],
+[
+"C3",
+"Ro ii 26'' (",
+"=12') nu EGIR-ŠU KAŠ A-NA DINGIR{MEŠ} pé-ra-an ši-pa-an-ti"
+]
+],
+"tr": "Elle fait une libation de bière devant chaque pain plat",
+"trlang": "FR"
+},
+{
+"n": "146",
+"sec": "§ 21",
+"hl": "",
+"master": "nu tezzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 32'",
+"nu te-ez-zi"
+],
+[
+"C3",
+"Ro ii 26'' (",
+"=12') n[u …]"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "147",
+"sec": "§ 21",
+"hl": "",
+"master": "kī HUL-lu alwanzata šumeš tarman harten",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 32'",
+"ki-i HUL-lu al-wa-an-za-ta šu-me-eš [tar]-ma-an har-te-en ¬¬¬"
+],
+[
+"C3",
+"Ro ii 27'' (",
+"=13') ki-i HUL-lu al-wa-an-za-ta šu-meš tar-ma-an har-te-en ¬¬¬"
+]
+],
+"tr": "« Vous, maintenez fixé ce mauvais ensorcellement ! »",
+"trlang": "FR"
+},
+{
+"n": "148",
+"sec": "§ 22",
+"hl": "",
+"master": "n=aš EGIR-pa tepu uizzi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 34' / Ro ii 1'",
+"na-aš EGIR-pa te-pu ⸢ú⸣-[iz-zi]"
+],
+[
+"C3",
+"Ro ii 28'' (",
+"=14') na-aš EGIR-pa te-pu ú-iz-zi"
+]
+],
+"tr": "Elle recule un peu",
+"trlang": "FR"
+},
+{
+"n": "149",
+"sec": "§ 22",
+"hl": "",
+"master": "nu 1 NINDA.SIG ANA {D}Ariya paršiya",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 34' / Ro ii 1'",
+"[nu 1 NINDA].⸢SIG A-NA⸣ {D}⸢A-ri-ya pár⸣-[ši-ya]"
+],
+[
+"C3",
+"Ro ii 28'' (",
+"=14') nu 1 NINDA.SIG A-NA {D}A-ri-ya pár-ši-ya"
+]
+],
+"tr": "et elle rompt un pain plat pour Ariya.",
+"trlang": "FR"
+},
+{
+"n": "150",
+"sec": "§ 22",
+"hl": "",
+"master": "n=at=kan KASKAL-ši ZAG-naz dāi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 35' / Ro ii 2'",
+"na-at-kán KASKAL-ši ZAG-n[a-az] da-a-i"
+],
+[
+"C3",
+"Ro ii 29'' (",
+"=15') [n]a-at-kán KASKAL-ši ZAG-az da-a-i"
+]
+],
+"tr": "Elle le dépose à droite d'un chemin,",
+"trlang": "FR"
+},
+{
+"n": "151",
+"sec": "§ 22",
+"hl": "",
+"master": "nu KAŠ šipanti",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 35' / Ro ii 2'",
+"nu KAŠ ši-pa-an-ti"
+],
+[
+"C3",
+"Ro ii 29'' (",
+"=15') nu KAŠ ši-pa-an-ti"
+]
+],
+"tr": "elle fait une libation de bière",
+"trlang": "FR"
+},
+{
+"n": "152",
+"sec": "§ 22",
+"hl": "",
+"master": "nu tezzi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 35' / Ro ii 2'",
+"nu t[e-ez-zi]"
+],
+[
+"C3",
+"Ro ii 29'' (",
+"=15') nu te-ez-zi"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "153",
+"sec": "§ 22",
+"hl": "",
+"master": "kī idalu zik ēp",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 36' / Ro ii 3'",
+"ki-i i-da-lu zi-ik e-ep"
+],
+[
+"C3",
+"Ro ii 29'' (",
+"=15') ⸢HUL⸣-lu =16') [zi-ik] ⸢e⸣-ep"
+]
+],
+"tr": "« Toi, prends ce mal",
+"trlang": "FR"
+},
+{
+"n": "154",
+"sec": "§ 22",
+"hl": "",
+"master": "n=at EGIR-pa lē tarnatti",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 36' / Ro ii 3'",
+"na-at EGIR-pa le-e tar-[na-at-ti]"
+],
+[
+"C3",
+"Ro ii 30'' (",
+"=16') na-at EGIR-pa le-e tar-na-at-ti"
+]
+],
+"tr": "et ne le relâche plus ! »",
+"trlang": "FR"
+},
+{
+"n": "155",
+"sec": "§ 22",
+"hl": "",
+"master": "1 NINDA.SIG KASKAL-aš hattarišnaš paršiya",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 37' / Ro ii 4'",
+"⸢1 NINDA⸣.SIG KASKAL-aš ha-at-ta-ri-i[š-n]a-aš pár-ši-ya"
+],
+[
+"C3",
+"Ro ii 30'' (",
+"=16') 1 NINDA.SIG KASKAL-aš ha-at-ta-ri-iš-na-aš =17') [pár-ši-ya]"
+]
+],
+"tr": "Elle rompt un pain plat à la croisée des chemins",
+"trlang": "FR"
+},
+{
+"n": "156",
+"sec": "§ 22",
+"hl": "",
+"master": "KASKAL-ši GÙB-za dāi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 37' / Ro ii 4'",
+"KASKAL-ši GÙB-za [da-a-i]"
+],
+[
+"C3",
+"Ro ii 31'' (",
+"=17') [KASKAL]-⸢ši⸣ GÙB-za da-a-i"
+]
+],
+"tr": "et (le) dépose à gauche d'un chemin.",
+"trlang": "FR"
+},
+{
+"n": "157",
+"sec": "§ 22",
+"hl": "",
+"master": "KAŠ šipanti",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 38' / Ro ii 5'",
+"KAŠ ši-pa-an-ti"
+],
+[
+"C3",
+"Ro ii 31'' (",
+"=17') KAŠ ši-ip-pa-an-ti"
+]
+],
+"tr": "Elle fait une libation de bière",
+"trlang": "FR"
+},
+{
+"n": "158",
+"sec": "§ 22",
+"hl": "",
+"master": "nu tezzi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 38' / Ro ii 5'",
+"nu te-ez-z[i]"
+],
+[
+"C3",
+"Ro ii 31'' (",
+"=17') nu te-ez-zi"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "159",
+"sec": "§ 22",
+"hl": "",
+"master": "KASKAL-aš DINGIR{MEŠ} idalu šumeš n=at pahhaštien",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 38' / Ro ii 5'",
+"[KASKAL-a]š DINGIR{MEŠ} i-da-lu šu-me-eš na-at pa-ah-ha-aš-ti-en"
+],
+[
+"C3",
+"Ro ii 31'' (",
+"=17') KASKAL-aš DINGIR{MEŠ} =18') [… n]a-at pa-ah-ha-aš-ti-en"
+]
+],
+"tr": "« Vous, les dieux des chemins, le mal, gardez-le !",
+"trlang": "FR"
+},
+{
+"n": "160",
+"sec": "§ 22",
+"hl": "",
+"master": "n=at EGIR-pa lē uizzi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 39' / Ro ii 6'",
+"na-at [EGIR-p]a le-e ú-iz-zi ¬¬¬"
+],
+[
+"C3",
+"Ro ii 32'' (",
+"=18') na-at EGIR-pa le-e tar-na-at-te-ni ¬¬¬"
+],
+[
+"J",
+"x+1",
+"[…] ⸢EGIR-pa le-e⸣ x[…] ==="
+]
+],
+"tr": "Qu'il ne revienne pas ! »",
+"trlang": "FR"
+},
+{
+"n": "161",
+"sec": "§ 23",
+"hl": "",
+"master": "n=aš parā tepu paizzi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 40' / Ro ii 7'",
+"na-aš pa-ra-a te-pu pa-iz-zi"
+],
+[
+"C3",
+"Ro ii 33'' (",
+"=19') na-aš pa-ra-a te-pu pa-iz-zi"
+],
+[
+"J",
+"2'",
+"[…]"
+]
+],
+"tr": "Elle avance un peu",
+"trlang": "FR"
+},
+{
+"n": "162",
+"sec": "§ 23",
+"hl": "",
+"master": "nu 1 NINDA.SIG KÁ.GAL-aš {D}Šalawanaš par[šiy]a",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 40' / Ro ii 7'",
+"nu 1 NINDA.SIG ⸢KÁ.GAL⸣ -aš {D}Ša-la-wa-n[a-aš pár-ši-ya]"
+],
+[
+"C3",
+"Ro ii 33'' (",
+"=19') [nu 1 NIND]A.SIG KÁ.GAL-aš {D}Ša-la-u-wa-na-aš pár-[ši-y]a"
+],
+[
+"J",
+"2'",
+"[… KÁ.GAL]-aš {D}Ša-la-wa-a[n-na-aš pár-ši-ya]"
+]
+],
+"tr": "et rompt un pain plat pour les divinités Šalawaneš de la grand-porte.",
+"trlang": "FR"
+},
+{
+"n": "163",
+"sec": "§ 23",
+"hl": "",
+"master": "n=at katta dāi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 41' / Ro ii 8'",
+"na-at kat-ta da-a-i"
+],
+[
+"C3",
+"Ro ii 34'' (",
+"=20') na-at kat-ta da-a-i"
+],
+[
+"J",
+"3'",
+"[…]"
+]
+],
+"tr": "Elle le dépose,",
+"trlang": "FR"
+},
+{
+"n": "164",
+"sec": "§ 23",
+"hl": "",
+"master": "nu KAŠ BAL-ti",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 41' / Ro ii 8'",
+"nu KAŠ BAL-ti"
+],
+[
+"C3",
+"Ro ii 34'' (",
+"=20') nu KAŠ B[AL-t]i"
+],
+[
+"J",
+"3'",
+"[nu KAŠ ši-p]a-an-ti"
+]
+],
+"tr": "fait une libation de bière",
+"trlang": "FR"
+},
+{
+"n": "165",
+"sec": "§ 23",
+"hl": "",
+"master": "nu tezzi",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 41' / Ro ii 8'",
+"nu te-ez-⸢zi⸣"
+],
+[
+"C3",
+"Ro ii 34'' (",
+"=20') nu te-ez-zi"
+],
+[
+"J",
+"3'",
+"[…]"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "166",
+"sec": "§ 23",
+"hl": "",
+"master": "šarā=ašta šumeš SIG5-TIM taraškitten",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 41' / Ro ii 8'",
+"ša-r[a-a-]… šu-me-eš SIG5-TIM tar-aš-ki-it-tén"
+],
+[
+"C3",
+"Ro ii 34'' (",
+"=20') ša-ra-⸢a-aš-ta⸣ =21') šu-me-eš SIG5-TIM tar-aš-ki-it-tén"
+],
+[
+"J",
+"4'",
+"[… šu]-meš SIG5-TIM […]"
+]
+],
+"tr": "« Vous, dites du bien !",
+"trlang": "FR"
+},
+{
+"n": "167",
+"sec": "§ 23",
+"hl": "",
+"master": "idalamuš=ašta {LÚ.MEŠ}GALA […]x taraškiten",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Ro ii 42' / Ro ii 9'",
+"i-da-la-mu-ša-[aš-ta {LÚ.MEŠ}]GA[LA …]"
+],
+[
+"C3",
+"Ro ii 35'' (",
+"=21') ⸢i⸣-[da]-la-mu-ša-aš-ta {LÚ.MEŠ}GA[LA _ _ _ ]x tar-aš-ki-tén"
+],
+[
+"J",
+"5'",
+"[… i]š-tap-aš-ki-tén"
+]
+],
+"tr": "Dites les mauvaises (paroles) … les prêtres GALA … ! »",
+"trlang": "FR"
+},
+{
+"n": "168",
+"sec": "§ 23",
+"hl": "",
+"master": "1 {DUG}KUKUBU arha duwarnai",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 43'",
+"1 {DUG}KU-KU-BU ar-ha du-wa-ar-na-i"
+],
+[
+"B",
+"Ro ii 1'",
+"[… d]u-⸢wa-ar-na-a-i⸣"
+],
+[
+"C3",
+"Ro ii 36'' (",
+"=22') 1 {DUG}KU-KU-BU ar-ha du-wa-ar-na-a-i"
+],
+[
+"J",
+"6'",
+"[…]"
+]
+],
+"tr": "Elle brise une cruche",
+"trlang": "FR"
+},
+{
+"n": "169",
+"sec": "§ 23",
+"hl": "",
+"master": "n=at anda URU-ya uwanzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 43'",
+"na-a[t …] ¬¬¬"
+],
+[
+"B",
+"Ro ii 1'",
+"[…] ¬¬¬"
+],
+[
+"C3",
+"Ro ii 36'' (",
+"=22') na-at an-da URU-ya ú-wa-an-zi ¬¬¬"
+],
+[
+"J",
+"6'",
+"[…] an-da-an […]"
+]
+],
+"tr": "et ils entrent dans la ville.",
+"trlang": "FR"
+},
+{
+"n": "170",
+"sec": "§ 24",
+"hl": "",
+"master": "nu=(š)šan karaš halkin tepu {NINDA}paššuš {GIŠ}PAN 3 {GIŠ}GI{H[}Á] paddani anda dāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 44'",
+"nu-uš-ša-an kar-aš hal-ki-in {NINDA}pa-aš-šu-uš {GIŠ}[PAN 3 {GIŠ}GI{HÁ}] pád-da-ni an-da da-a-i"
+],
+[
+"B",
+"Ro ii 2'",
+"[… hal]-ki-in te-pu {NINDA}pár-šu-[uš] [… d]a-a-i"
+],
+[
+"C3",
+"Ro ii 37'' (",
+"=23') nu-uš-ša-an kar-aš hal-ki-in te-pu {NINDA}pa-aš-šu-uš {GIŠ}PAN 3 {GIŠ}GI{H[}Á] =24') pád-da-ni an-da da-a-i"
+],
+[
+"E",
+"Ro ii x+1",
+"[…]x ⸢te-pu {NINDA}pa-šu⸣ -[uš …] […] pád-da-a-ni da-a-i"
+]
+],
+"tr": "Elle dépose dans un panier du grain karaš, un peu d'orge, des pains pašša-, un arc (et) trois flèches",
+"trlang": "FR"
+},
+{
+"n": "171",
+"sec": "§ 24",
+"hl": "",
+"master": "n=at {GIŠ}NÁ-aš kattan dāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 45'",
+"na-at {GIŠ}NÁ-aš ka[t-ta-an da-a-i]"
+],
+[
+"B",
+"Ro ii 3'",
+"na-at {GIŠ}NÁ-aš kat-[ta-an da-a-i]"
+],
+[
+"C3",
+"Ro ii 38'' (",
+"=24') na-at {GIŠ}NÁ-aš kat-ta-an da-a-i"
+],
+[
+"E",
+"Ro ii 3'",
+"[… kat]-ta-an da-a-i"
+]
+],
+"tr": "et elle place cela sous le lit.",
+"trlang": "FR"
+},
+{
+"n": "172",
+"sec": "§ 24",
+"hl": "",
+"master": "n=at=ši kattan šešzi",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Ro ii 46' / Ro ii 1'",
+"[n]a-at-ši kat-ta-an še-eš-zi"
+],
+[
+"C3",
+"Ro ii 38'' (",
+"=24') na-a[t-ši] kat-ta-an še-eš-zi"
+],
+[
+"E",
+"Ro ii 4'",
+"[… š]e-eš-zi"
+]
+],
+"tr": "Cela passe la nuit en dessous.",
+"trlang": "FR"
+},
+{
+"n": "173",
+"sec": "§ 24",
+"hl": "",
+"master": "{GIŠ}NÁ-ša=(š)šan {SÍG}ešaran kitkarza : padummazzi=ya hamanki",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Ro ii 46' / Ro ii 1'",
+"{GIŠ}NÁ-ša-[aš]-ša-an {SÍG}⸢e-ša-ra⸣-[an …] Ù I-NA RA-AP-ŠI ha-ma-ak-zi ¬¬¬"
+],
+[
+"B",
+"Ro ii 4'",
+"[{GIŠ}NÁ-ša-aš-š]a-an {SÍG}e-ša-ra-an […] [: pa-du-um-ma-a]z-zi-ya ha-ma-an-k[i] ¬¬¬"
+]
+],
+"tr": "Elle attache une bande de laine au chevet et au pied du lit.",
+"trlang": "FR"
+},
+{
+"n": "172",
+"sec": "§ 24",
+"hl": "",
+"master": "",
+"words": [],
+"mss": [
+[
+"C3",
+"Ro ii 39'' (",
+"=25') {GIŠ}NÁ-ša-aš-ša-an {SÍG}e-ša-ra-an ki-it-kar-za =26') : pa-du-um-ma-az-zi-ya ha-ma-an-ki ¬¬¬"
+]
+],
+"tr": "Cela passe la nuit en dessous.",
+"trlang": "FR"
+},
+{
+"n": "173",
+"sec": "§ 24",
+"hl": "",
+"master": "",
+"words": [],
+"mss": [
+[
+"E",
+"Ro ii 4'",
+"{GIŠ}NÁ-ša-aš-š[a-an …] […] I-NA RA-AP-ŠI ha-ma-an-[ki] ¬¬¬"
+]
+],
+"tr": "Elle attache une bande de laine au chevet et au pied du lit.",
+"trlang": "FR"
+},
+{
+"n": "174",
+"sec": "§ 25",
+"hl": "",
+"master": "INA U4.2.KAM mān lukkatta",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Ro ii 48' / Ro ii 3'",
+"I-NA U4.2.KAM ma-a-an lu-uk-kat-ta"
+],
+[
+"B",
+"Ro ii 6'",
+"[…] ma-a-an lu-uk-kat-ta"
+],
+[
+"C3",
+"Ro ii 41'' (",
+"=27') I-NA U4.2.KAM ma-a-an lu-uk-kat-ta"
+],
+[
+"E",
+"Ro ii 6'",
+"[… ma]-⸢a⸣ -an lu-uq-qa-ta"
+]
+],
+"tr": "Le deuxième jour, quand (c'est) le matin,",
+"trlang": "FR"
+},
+{
+"n": "175",
+"sec": "§ 25",
+"hl": "",
+"master": "nu pattar {GIŠ}NÁ-az kattan arha dāi",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Ro ii 48' / Ro ii 3'",
+"nu pá[t]-tar {GIŠ}NÁ-az kat-t[a-an] ar-ha da-a-i"
+],
+[
+"B",
+"Ro ii 6'",
+"pát-tar {GIŠ}[NÁ-az] [… a]r-ha da-a-i"
+],
+[
+"C3",
+"Ro ii 41'' (",
+"=27') nu pát-tar {GIŠ}NÁ-az kat-ta-an =28') ar-ha da-a-i"
+],
+[
+"E",
+"Ro ii 6'",
+"nu pát-tar […] [… a]r-ha da-a-i"
+]
+],
+"tr": "elle prend le panier de dessous le lit,",
+"trlang": "FR"
+},
+{
+"n": "176",
+"sec": "§ 25",
+"hl": "",
+"master": "n=at=kan UN-ši šer arha wahnuzzi",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Ro ii 49' / Ro ii 4'",
+"na-at-kán UN-ši [š]e-er ar-ha wa-ah-nu-[uz-zi]"
+],
+[
+"B",
+"Ro ii 7'",
+"na-at-kán UN-ši še-er […] […]"
+],
+[
+"C3",
+"Ro ii 42'' (",
+"=28') na-at-kán UN-ši še-er ar-ha wa-ah-nu-uz-zi"
+],
+[
+"E",
+"Ro ii 7'",
+"na-at-kán an-t[u-uh-ši] [še-er ar-h]a wa-ah-nu-uz-zi"
+]
+],
+"tr": "le fait tourner au-dessus de la personne,",
+"trlang": "FR"
+},
+{
+"n": "177",
+"sec": "§ 25",
+"hl": "",
+"master": "nu memai",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Ro ii 50' / Ro ii 5'",
+"nu me-ma-i"
+],
+[
+"B",
+"Ro ii 8'",
+"nu me-ma-i"
+],
+[
+"C3",
+"Ro ii 43'' (",
+"=29') nu me-ma-i"
+],
+[
+"E",
+"Ro ii 8'",
+"nu me-ma-i"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "178",
+"sec": "§ 25",
+"hl": "",
+"master": "{LÚ}UR.GI7-aš LÚ-aš kē alwanzata alwanzeni UN-ši EGIR-pa zik pāi",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Ro ii 50' / Ro ii 5'",
+"{LÚ}UR.GI7-aš LÚ-aš ke-e al-wa-an-za-ta al-wa-an-ze-ni UN-ši EG[IR-pa zi-ik pa-a-i]"
+],
+[
+"B",
+"Ro ii 8'",
+"{LÚ}UR.GI7-aš LÚ-aš ke-e al-wa-an-[za-ta] […] EGIR-pa zi-ik pa-a-i"
+],
+[
+"C3",
+"Ro ii 43'' (",
+"=29') {LÚ}UR.GI7-aš LÚ-aš ke-e al-wa-an-za-ta al-wa-an-ze-⸢ni UN-ši⸣ =30') EGIR-pa zi-ik pa-a-i"
+],
+[
+"E",
+"Ro ii 8'",
+"[…] [… al]-wa-an-za-ta al-wa-an-ze-ni […] [… z]i-ik pa-a-i"
+]
+],
+"tr": "« (Toi), l'homme chasseur, rends cet ensorcellement à la personne ensorceleuse !",
+"trlang": "FR"
+},
+{
+"n": "179",
+"sec": "§ 25",
+"hl": "",
+"master": "n=at tuēl wašši{HÁ} ēšdu",
+"words": [],
+"mss": [
+[
+"A2",
+"Ro ii 52'",
+"⸢na-at tu-e-el wa⸣-[…]"
+],
+[
+"B",
+"Ro ii 9'",
+"na-at tu-e-el w[a-…]"
+],
+[
+"C3",
+"Ro ii 44'' (",
+"=30') na-at tu-e-el wa-aš-ši⸢{HÁ}⸣ ⸢e⸣-eš-du"
+],
+[
+"E",
+"Ro ii 10'",
+"na-an tu-e[l …] […]x"
+]
+],
+"tr": "Que cela soit tes remèdes ! »",
+"trlang": "FR"
+},
+{
+"n": "180",
+"sec": "§ 25",
+"hl": "",
+"master": "n=ašta {GIŠ}NÁ-az {SÍG}ašaran tuhš[ai]",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 10'",
+"na-aš-ta {GIŠ}NÁ-az {SÍG}a-ša-ra-an […]"
+],
+[
+"C3",
+"Ro ii 45'' (",
+"=31') na-aš-ta {GIŠ}NÁ-az {SÍG}a-ša-ra-a[n] túhuh-š[a-i]"
+],
+[
+"E",
+"Ro ii 11'",
+"na-aš-ta {GIŠ}NÁ-ga {SÍG}a-ša-ra-a[n …]"
+]
+],
+"tr": "Elle détache la bande de laine du lit",
+"trlang": "FR"
+},
+{
+"n": "181",
+"sec": "§ 25",
+"hl": "",
+"master": "n=an=šan paddāni dāi",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 11'",
+"na-an-ša-an pád-da-a-ni [da-a-i] ¬¬¬"
+],
+[
+"C3",
+"Ro ii 46'' (",
+"=32') [n]a-at-ša-an pád-da-a-ni da-a-{it}-⸢i⸣ ¬¬¬"
+],
+[
+"E",
+"Ro ii 12'",
+"na-at-ša-an pád-da-ni da-a-i ¬¬¬"
+]
+],
+"tr": "et la place dans le panier.",
+"trlang": "FR"
+},
+{
+"n": "182",
+"sec": "§ 26",
+"hl": "",
+"master": "[I]NA U4.2.KAM DUMU.U19.LU-ŪTTI=kan {D}UTU-i [Q]ĀTAMMA ašāši",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 12'",
+"[I]-NA U4.2.KAM DUMU.U19.LU-UT-TI-[kán …] [Q]A-TAM-MA a-ša-a-ši"
+],
+[
+"C3",
+"Ro ii 47'' (",
+"=33') [I-NA U]4.2.KAM DUMU.U19.LU-UT-TI-ká[n] {D}⸢UTU-i⸣ {x x x} =34') [QA-TAM-M]A a-ša-a-ši"
+],
+[
+"E",
+"Ro ii 13'",
+"[…] ⸢{D}⸣UTU-i a-ša-a-ši"
+]
+],
+"tr": "(Dans le courant du) deuxième jour, elle fait s'asseoir le mortel [face] à la divinité solaire de la même manière.",
+"trlang": "FR"
+},
+{
+"n": "183",
+"sec": "§ 26",
+"hl": "",
+"master": "aniūr QĀT[AMMA iyazi]",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 13'",
+"⸢a⸣-[ni-u-ur …]"
+],
+[
+"C3",
+"Ro ii 48'' (",
+"=34') a-ni-u-⸢ur⸣ […]"
+],
+[
+"E",
+"Ro ii 13'",
+"a-ni-u-ur QA-T[AM-MA …]"
+]
+],
+"tr": "[Elle pratique] le rituel de la même man[ière].",
+"trlang": "FR"
+},
+{
+"n": "184",
+"sec": "§ 26",
+"hl": "",
+"master": "[…] QĀTAMMA pēdai",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 13'",
+"[…] QA-[TA]M-MA pé-e-da-i"
+],
+[
+"C3",
+"Ro ii 49'' (",
+"=35') [… p]é-e-da-i"
+],
+[
+"E",
+"Ro ii 14'",
+"[… Q]A-TAM-MA pé-e-da-i ŠA U4.2.KAM […] [… …]-ha"
+]
+],
+"tr": "Elle apporte […] de la même manière,",
+"trlang": "FR"
+},
+{
+"n": "185",
+"sec": "§ 26",
+"hl": "",
+"master": "1 UDU 1 {DUG}KUKUB KAŠ 1 […]",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 14'",
+"1 UD[U …] ==="
+],
+[
+"C3",
+"Ro ii 49'' (",
+"=35') 1 UDU ⸢1⸣[…] ¬¬¬"
+],
+[
+"E",
+"Ro ii 15'",
+"nu-za 1 UDU 1 {DUG}KU-KU-UB KAŠ 1 […] fin de la col."
+]
+],
+"tr": "(à savoir) un mouton, une cruche de bière, un(e) […].",
+"trlang": "FR"
+},
+{
+"n": "186",
+"sec": "§ 27",
+"hl": "",
+"master": "[INA] U4.3.KAM nu=(š)šan {GIŠ}NÁ […]",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 15'",
+"[I-NA] U4.3.KAM nu-⸢uš-ša⸣-an {GIŠ}NÁ […]"
+]
+],
+"tr": "Le troisième jour, […] sur le lit",
+"trlang": "FR"
+},
+{
+"n": "187",
+"sec": "§ 27",
+"hl": "",
+"master": "nu=(š)šan kuwapit[ta …]",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 16'",
+"nu-uš-ša<-an> ku-wa-pí-it-[ta …]"
+]
+],
+"tr": "[…] partout […]",
+"trlang": "FR"
+},
+{
+"n": "188",
+"sec": "§ 27",
+"hl": "",
+"master": "3 MUNUS{MEŠ} aranda",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 17'",
+"3 MUNUS{MEŠ} a-ra-an-da"
+]
+],
+"tr": "Trois femmes se tenant debout",
+"trlang": "FR"
+},
+{
+"n": "189",
+"sec": "§ 27",
+"hl": "",
+"master": "{KUŠ}kuršu[š karpan harkanzi]",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 17'",
+"{KUŠ}kur-⸢šu⸣-u[š kar-pa-an har-kán-zi]"
+]
+],
+"tr": "[portent] des kurša-.",
+"trlang": "FR"
+},
+{
+"n": "190",
+"sec": "§ 27",
+"hl": "",
+"master": "n=ašta anda EME{HÁ} DUH.LÀL ki[tta?]",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 18'",
+"na-aš-ta an-da EME{HÁ} DUH.LÀL [ki-it-ta?]"
+],
+[
+"H",
+"Vo iii 1",
+"[… a]n-⸢da⸣ EME{HÁ} DUH.LÀL ki-[it-ta?]"
+]
+],
+"tr": "Des langues en cire s'y trouv[ent].",
+"trlang": "FR"
+},
+{
+"n": "191",
+"sec": "§ 27",
+"hl": "",
+"master": "nu=šmaš peran katta EME{MEŠ} [… š]ūwan kitta",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 19'",
+"nu-uš-ma-aš pé-ra-an kat-ta EME{MEŠ} […]"
+],
+[
+"H",
+"Vo iii 2",
+"[nu-u]š-ma-aš pé-ra-an kat-ta EME{H[}Á …] [… š]u-u-wa-an ki-it-ta"
+]
+],
+"tr": "En bas, devant elles, se trouvent des langues [r]emplies [de …].",
+"trlang": "FR"
+},
+{
+"n": "192",
+"sec": "§ 27",
+"hl": "",
+"master": "ŠA IM UNŪTĒ{MEŠ} U ŠA DUH.LÀL QĀTAMMA ha[ndāizzi?]",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 20'",
+"ŠA IM Ú-NU-UT-TE{MEŠ}!(EŠ) Ù ŠA DU[H.LÀL …] ¬¬¬"
+],
+[
+"H",
+"Vo iii 3",
+"ŠA GIR4 ⸢Ú⸣-[NU-UT-TE{MEŠ}] ⸢Ù⸣ ŠA DUH.LÀL QA-TAM-MA ha-[an-da-a-iz-zi?] ¬¬¬"
+]
+],
+"tr": "[Elle] apprête les objets en argile et ceux en cire de la même manière.",
+"trlang": "FR"
+},
+{
+"n": "193",
+"sec": "§ 28",
+"hl": "",
+"master": "1 {DUG}DÍLIM.GAL MUŠEN QADU ALAM{HÁ} DUH.[LÀL] {GIŠ}NÁ-aš kitkarza ME-i",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 21'",
+"1 {DUG}DÍLIM.GAL MUŠEN QA-DU ALAM{HÁ} DUH.[LÀL] {GIŠ}NÁ-aš ki-it-kar-za ME-i"
+],
+[
+"H",
+"Vo iii 5",
+"1 {DUG}DÍLIM.GAL MUŠEN QA-DU ALAM{MEŠ} ŠA D[UH.LÀL {GIŠ}NÁ-aš] ki-it-kar-za ke-ez-za ke-ez-zi-ya d[a-a-i]"
+]
+],
+"tr": "Elle place au chevet du lit un grand récipient DÍLIM (orné d'un) oiseau ensemble avec les figurines en cir[e].",
+"trlang": "FR"
+},
+{
+"n": "194",
+"sec": "§ 28",
+"hl": "",
+"master": "2 {DUG}[… …] {GIŠ}NÁ-aš kēz kezziya [da-a-i?]",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 22'",
+"2 {DUG}[… …] {GIŠ}NÁ-aš ke-e-ez ke-ez-zi-ya [da-a-i?]"
+]
+],
+"tr": "[Elle place] deux récipients […] d'un côté et de l'autre du lit.",
+"trlang": "FR"
+},
+{
+"n": "195",
+"sec": "§ 28",
+"hl": "",
+"master": "n=at GE6-ti {GIŠ}NÁ-aš kattan šešzi",
+"words": [],
+"mss": [
+[
+"B",
+"Ro ii 24'",
+"na-at GE6-ti {GIŠ}NÁ-aš kat-ta-an še-eš-[zi]"
+],
+[
+"H",
+"Vo iii 6",
+"[…] {GIŠ}NÁ-aš kat-ta-an še-eš-zi"
+]
+],
+"tr": "(Tout) cela passe la nuit sous le lit.",
+"trlang": "FR"
+},
+{
+"n": "196",
+"sec": "§ 28",
+"hl": "",
+"master": "nu tezzi",
+"words": [],
+"mss": [
+[
+"A4",
+"Vo iii 1'",
+"nu te-ez-zi"
+],
+[
+"B",
+"Ro ii 24'",
+"[nu te-ez-zi]"
+],
+[
+"H",
+"Vo iii 7",
+"nu t[e-ez-zi]"
+]
+],
+"tr": "Elle dit :",
+"trlang": "FR"
+},
+{
+"n": "197",
+"sec": "§ 28",
+"hl": "",
+"master": "kē=(š)ši=kan kēz karpandu",
+"words": [],
+"mss": [
+[
+"A4",
+"Vo iii 1'",
+"ke-e-iš-ši-k[án …]"
+],
+[
+"B",
+"Ro ii 25'",
+"⸢ke⸣-e-ši-kán ke-e-ez kar-pa-an-[du]"
+],
+[
+"H",
+"Vo iii 8",
+"[ki]-⸢i⸣-ši-kán ⸢ke-e-ez kar-pa⸣-an-du"
+]
+],
+"tr": "« Qu'on lui enlève ces (choses) de là !",
+"trlang": "FR"
+},
+{
+"n": "198",
+"sec": "§ 28",
+"hl": "",
+"master": "kē=(š)ši=kan kēz karappandu",
+"words": [],
+"mss": [
+[
+"A4",
+"Vo iii 2'",
+"ke-e-iš-ši-kán ke-e-ez ka[r-ap-pa-an-du]"
+],
+[
+"B",
+"Ro ii 25'",
+"[…] ke-e-ez kar-ap-pa-an-du"
+],
+[
+"H",
+"Vo iii 8",
+"ki-[i-ši-kán …] ¬¬¬"
+]
+],
+"tr": "Qu'on lui enlève ces (choses) de là !",
+"trlang": "FR"
+},
+{
+"n": "199",
+"sec": "§ 28",
+"hl": "",
+"master": "kē=[(š)ši=k]an SAG.DU-za karpandu",
+"words": [],
+"mss": [
+[
+"A4",
+"Vo iii 2'",
+"[…] kar-pa-an-du"
+],
+[
+"B",
+"Ro ii 26'",
+"ke-e-e[š-ši-kán …] kar-pa-an-du"
+],
+[
+"H",
+"Vo iii 9",
+"[ke-e-eš-ši-k]án SAG.DU-za kar-pa-[an-du]"
+]
+],
+"tr": "Qu'on [lui] enlève ces (choses) de la tête !",
+"trlang": "FR"
+},
+{
+"n": "200",
+"sec": "§ 28",
+"hl": "",
+"master": "kē=ma=(š)ši=kan šaštaza karappandu",
+"words": [],
+"mss": [
+[
+"A4",
+"Vo iii 3'",
+"ke-e<<-eš>>-ma-aš-ši-kán [š]a-[aš-ta-za …] ¬¬¬"
+],
+[
+"B",
+"Ro ii 27'",
+"ke-e-ma-aš-ši-ká[n …] kar-ap-pa-an-du ¬¬¬"
+],
+[
+"H",
+"Vo iii 10",
+"ki-aš-ma-aš-ši-kán ša-aš-ta-za […] ¬¬¬"
+]
+],
+"tr": "Qu'on lui enlève ces (choses) du lit ! »",
+"trlang": "FR"
+},
+{
+"n": "201",
+"sec": "§ 29",
+"hl": "",
+"master": "mān lukkatta=ma",
+"words": [],
+"mss": [
+[
+"A4",
+"Vo iii 4'",
+"ma-a-an lu-uk-kat-ta-ma"
+],
+[
+"B",
+"Ro ii 29'",
+"ma-a-an lu-uk-kat-ta-ma"
+],
+[
+"H",
+"Vo iii 11",
+"ma-a-an lu-kat-ta"
+]
+],
+"tr": "Quand (c'est) le lendemain,",
+"trlang": "FR"
+},
+{
+"n": "202",
+"sec": "§ 29",
+"hl": "",
+"master": "nu ALAM{HÁ} DÍLIM.GAL MUŠEN kattan arha dāi",
+"words": [],
+"mss": [
+[
+"A4",
+"Vo iii 4'",
+"nu ALAM{HÁ} DÍLIM.[GAL MUŠEN kat-ta-an] [a]r-ha da-a-i"
+],
+[
+"B",
+"Ro ii 29'",
+"nu-ká[n …] kat-ta-an ar-ha ⸢da-a-i⸣"
+],
+[
+"H",
+"Vo iii 11",
+"nu {DUG}DÍLIM.GAL MUŠEN k[at-ta-an …]"
+]
+],
+"tr": "elle retire de dessous les figurines et le grand récipient DÍLIM (orné d')un oiseau,",
+"trlang": "FR"
+},
+{
+"n": "203",
+"sec": "§ 29",
+"hl": "",
+"master": "GADA-aš šūel tuhša",
+"words": [],
+"mss": [
+[
+"A4",
+"Vo iii 5'",
+"GADA-aš šu-ú-el túhuh-[ša]"
+],
+[
+"B",
+"Ro ii 30'",
+"[…]"
+],
+[
+"H",
+"Vo iii 12",
+"GADA-aš-ša šu-i-el túhuh-ša"
+]
+],
+"tr": "elle détache un fil d'une étoffe",
+"trlang": "FR"
+},
+{
+"n": "204",
+"sec": "§ 29",
+"hl": "",
+"master": "n=at=šan ANA ALAM{HÁ} šer dāi",
+"words": [],
+"mss": [
+[
+"A4",
+"Vo iii 6'",
+"[na-a]t-ša-an A-NA ALAM{HÁ} še-er da-a-[i]"
+],
+[
+"B",
+"Ro ii 31'",
+"na-at-ša-an A-NA […]"
+],
+[
+"C3",
+"Vo iii 1'",
+"[…] ⸢ALAM{HÁ} še-er⸣ […]"
+],
+[
+"H",
+"Vo iii 12",
+"na-[at-ša-an …] še-er da-a-i"
+]
+],
+"tr": "et elle le place sur les figurines.",
+"trlang": "FR"
+},
+{
+"n": "205",
+"sec": "§ 29",
+"hl": "",
+"master": "nu=za ŠA {GIŠ}LAM.HAL SAHAR{HÁ}-aš dāluppan [dāi?]",
+"words": [],
+"mss": [
+[
+"A4",
+"Vo iii 7'",
+"[nu-za Š]A {GIŠ}LAM.HAL SAHAR{HÁ}-aš da-a-lu-up-pa-an [da-a-i?]"
+],
+[
+"B",
+"Ro ii 32'",
+"⸢nu-za⸣ ŠA {GIŠ}⸢LAM⸣.HA[L…]"
+],
+[
+"C3",
+"Vo iii 2'",
+"[… {GI]}ŠLAM.HAL SAHAR{HÁ}-aš ⸢ta-lu-up-pa-an⸣ [da-a-i?]"
+],
+[
+"H",
+"Vo iii 13",
+"nu-za ŠA {GIŠ}LAM.[HAL …]"
+]
+],
+"tr": "[Elle prend] une bande de tissu (remplie de) poussière de pistachier,",
+"trlang": "FR"
+},
+{
+"n": "206",
+"sec": "§ 29",
+"hl": "",
+"master": "n=at=ši=pa anda appiškezzi",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Vo iii 1' / Vo iii 8'",
+"[na-at]-ši-pa an-da ap-pí-iš-ke-ez-zi"
+],
+[
+"C3",
+"Vo iii 3'",
+"[…] an-da ap-pé-eš-ke-ez-zi"
+],
+[
+"H",
+"Vo iii 14",
+"na-at-ši-pa an-da ap-pé-eš-ke-ez-[zi]"
+]
+],
+"tr": "elle l'enroule autour de lui",
+"trlang": "FR"
+},
+{
+"n": "207",
+"sec": "§ 29",
+"hl": "",
+"master": "nu tez[zi]",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Vo iii 1' / Vo iii 8'",
+"nu te-ez-[zi]"
+],
+[
+"C3",
+"Vo iii 3'",
+"nu te-e[z-zi]"
+],
+[
+"H",
+"Vo iii 14",
+"[…]"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "208",
+"sec": "§ 29",
+"hl": "",
+"master": "kāš SAHAR{HÁ}-aš GIM-an katta parkunuz[i]",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Vo iii 2' / Vo iii 9'",
+"ka-a-aš SAHAR⸢{HÁ}⸣ GIM-an kat-ta pár-ku-nu-z[i]"
+],
+[
+"C3",
+"Vo iii 4'",
+"[ka-a-aš SAH]AR{HÁ}-aš GIM-an kat-ta pár-ku-nu-uz-zi"
+],
+[
+"H",
+"Vo iii 15",
+"ka-a-aš SAHAR{HÁ}-aš GIM-an pár-ku-nu-[uz-zi]"
+]
+],
+"tr": "« Tout comme cette poussière nettoie,",
+"trlang": "FR"
+},
+{
+"n": "209",
+"sec": "§ 29",
+"hl": "",
+"master": "nu kūn UN-an {UZU}ÚR{HÁ} hūmanda QĀTAMMA parkunud[du]",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Vo iii 3' / Vo iii 10'",
+"[nu k]u-u-un UN-an {U[}Z]UÚR{HÁ} hu-u-ma-an-da QA-TAM-MA […]"
+],
+[
+"C3",
+"Vo iii 5'",
+"[nu ku-u-un] UN-an {UZU}ÚR{HÁ} hu-u-ma-an-da QA-TAM-MA pár-ku-n[u-ud-du]"
+],
+[
+"H",
+"Vo iii 16",
+"nu ku-u-un EN SISKUR {UZU}ÚR-ni-eš […] QA-TAM-MA pár-ku-nu-ud-[du] ¬¬¬"
+]
+],
+"tr": "qu'elle nettoie de même cette personne (et) tous (ses) membres !",
+"trlang": "FR"
+},
+{
+"n": "210",
+"sec": "§ 29",
+"hl": "",
+"master": "nu=(š)ši É=ZU ištananan GUNNI QADU DAM=Š[U] {LÚ}MUDI=ŠU DUMU{MEŠ}=ŠU QĀTAMMA parkunuddu",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Vo iii 4' / Vo iii 11'",
+"nu-uš-ši É-ZU ⸢iš-ta⸣-[na-na-a]n ⸢GUNNI⸣ QA-DU DAM-[ŠU] {LÚ}MU-DI-ŠU DUMU{MEŠ}-ŠU Q[A-TAM-MA] pár-ku-nu-ud-du ¬¬¬"
+],
+[
+"C3",
+"Vo iii 6'",
+"[nu-uš-ši] ⸢É⸣-ZU {GIŠ}iš-ta-na-na-an GUNNI QA-DU DAM-Š[U] [ {LÚ}MU-DI-ŠU DUMU]{MEŠ}-ŠU QA-TAM-MA pár-ku-nu-ut ¬¬¬"
+],
+[
+"H",
+"Vo iii 18",
+"nu-uš-ši É-ZU {GIŠ}ZAG.GAR.RA-aš […] {LÚ}MU-DI-ŠU DUMU-ŠU QA-TAM-[M]A [pár-ku-nu-ud-du] ¬¬¬"
+]
+],
+"tr": "Qu'elle nettoie de même sa maison, (son) autel, son foyer, ensemble avec sa femme (ou) son mari (et) ses enfants ! »",
+"trlang": "FR"
+},
+{
+"n": "211",
+"sec": "§ 30",
+"hl": "",
+"master": "EGIR-anda ēššanaš dāluppin dāi",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Vo iii 6' / Vo iii 13'",
+"EGIR-an-da iš-ša!(TA)-na-aš da-a-[lu-up-pí-in?] ⸢da-a!-i!⸣"
+],
+[
+"C3",
+"Vo iii 8'",
+"[EGIR-an-d]a e-eš-ša!(TA)-na-aš ta-lu-up-pí-in da-a-i"
+],
+[
+"H",
+"Vo iii 20",
+"[EGIR-a]n-da-ma e-eš-ša-na-aš […]"
+]
+],
+"tr": "Ensuite elle prend une bande de tissu (remplie de) pâte,",
+"trlang": "FR"
+},
+{
+"n": "212",
+"sec": "§ 30",
+"hl": "",
+"master": "n=an=š[i=kan] anda appiškezzi",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Vo iii 6' / Vo iii 13'",
+"na-an-š[i-kán an-da] ap-pí-iš-ke-ez-zi"
+],
+[
+"C3",
+"Vo iii 9'",
+"[… a]n-da ap-pé-eš-ke-ez-zi"
+],
+[
+"H",
+"Vo iii 21",
+"[na-a]n-š[i-kán] an-da ap-p[é-eš-ke-ez-zi]"
+]
+],
+"tr": "elle l'enroule autour de lui",
+"trlang": "FR"
+},
+{
+"n": "213",
+"sec": "§ 30",
+"hl": "",
+"master": "nu tezzi",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Vo iii 7' / Vo iii 14'",
+"nu te-ez-[zi]"
+],
+[
+"C3",
+"Vo iii 9'",
+"nu te-ez-zi"
+],
+[
+"H",
+"Vo iii 21",
+"[…]"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "214",
+"sec": "§ 30",
+"hl": "",
+"master": "[…] GIM?-an UN-an huišnuškezzi",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Vo iii 7' / Vo iii 14'",
+"[…] ⸢GIM?⸣-an x[…] hu-iš-nu-uš!(IŠ)-ke-ez-zi"
+],
+[
+"C3",
+"Vo iii 10'",
+"[… GI]M?-an UN-an hu-iš-nu-uš-ke-ez-zi"
+],
+[
+"H",
+"Vo iii 22",
+"[…] UN-an"
+]
+],
+"tr": "« Tout comme [cette pâte] soigne une personne,",
+"trlang": "FR"
+},
+{
+"n": "215",
+"sec": "§ 30",
+"hl": "",
+"master": "kū[n DUMU.L]Ú.U19.LU-ŪTTI hūmanda {UZU}ÚR{HÁ}=ŠU […]{MEŠ}=ŠU QĀTAMMA huišnuddu",
+"words": [],
+"mss": [
+[
+"A2+4",
+"Vo iii 8' / Vo iii 15'",
+"ku-u-u[n …]x-an x[…] {UZU}ÚR{HÁ} QA-TAM-MA TI-ud-du [… QA]-⸢TAM⸣-[MA TI-ud-du] ¬¬¬"
+],
+[
+"B",
+"Vo iii 2'",
+"[… …{M]}EŠ-ŠU QA-TAM-M[A hu-iš-nu-ud-du] ¬¬¬"
+],
+[
+"C3",
+"Vo iii 11'",
+"[ku-u-un DUMU.L]Ú.U19.LU-UT-TI hu-u-ma-an-da {UZU}ÚR{HÁ}-ŠÚ […]{MEŠ}-ŠU QA-TAM-MA hu-iš-nu-ud-du ¬¬¬"
+]
+],
+"tr": "qu'elle soigne de même ce mortel (dans) tous (ses) membres, qu'elle le soigne (dans) ses […] ! »",
+"trlang": "FR"
+},
+{
+"n": "216",
+"sec": "§ 31",
+"hl": "",
+"master": "nu=kan UN-an {D}UTU-i IGI-anda a[šāši]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 17' (",
+"=10') nu-kán UN-an {D}UTU-i IGI-an-da ⸢a⸣-[ša-a-ši]"
+],
+[
+"B",
+"Vo iii 3'",
+"[nu-kán UN-a]n {D}UTU-i IGI-an-da […]"
+],
+[
+"C3",
+"",
+"phrase omise dans C"
+]
+],
+"tr": "Elle as[sied] la personne face à la divinité solaire.",
+"trlang": "FR"
+},
+{
+"n": "217",
+"sec": "§ 31",
+"hl": "",
+"master": "[n]u=(š)ši {MUNUS}ŠU.GI ALAM{HÁ} DUH.LÀL parā ap[peš]kezzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 17' (",
+"=10') […] =11') ALAM{HÁ} DUH.LÀL pa-ra-a ap-[pé-eš-ke-ez-zi]"
+],
+[
+"B",
+"Vo iii 4'",
+"[…] ALAM{HÁ} DUH.LÀL pa-ra-[a …]"
+],
+[
+"C3",
+"Vo iii 13'",
+"⸢nu-uš-ši {MUNUS}ŠU⸣.GI [… ap-pí-i]š-ke-ez-zi"
+]
+],
+"tr": "La Vieille Femme lui tend les figurines en cire",
+"trlang": "FR"
+},
+{
+"n": "218",
+"sec": "§ 31",
+"hl": "",
+"master": "nu memai",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 19' (",
+"=12') nu me-ma-i"
+],
+[
+"B",
+"Vo iii 5'",
+"nu me-ma-i"
+],
+[
+"C3",
+"Vo iii 14'",
+"nu me-ma-i"
+]
+],
+"tr": "et parle (ainsi) :",
+"trlang": "FR"
+},
+{
+"n": "219",
+"sec": "§ 31",
+"hl": "",
+"master": "kuiēš kuiēš al[wa]nzata ēššir",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 19' (",
+"=12') / Vo iii 2' ku-i-e-eš ku-i-e-e[š al-wa-a]n-za-ta […]"
+],
+[
+"B",
+"Vo iii 5'",
+"ku<-i>-e-eš ku-i-e-eš al-[wa-an-za-ta …]"
+],
+[
+"C3",
+"Vo iii 15'",
+"[… al-wa-an-z]a-ta e-eš-ši-ir"
+]
+],
+"tr": "« Quelles que soient (les personnes) qui ont fait (cet) ensorcellement,",
+"trlang": "FR"
+},
+{
+"n": "220",
+"sec": "§ 31",
+"hl": "",
+"master": "kinun=a=at iēr",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 20' (",
+"=13') / Vo iii 3' ki-nu-na-at i-e-er"
+],
+[
+"B",
+"Vo iii 6'",
+"ki-nu-na-at i-e-er"
+],
+[
+"C3",
+"Vo iii 16'",
+"ki-⸢nu-na-at⸣ […]"
+]
+],
+"tr": "maintenant, on les a traitées (rituellement).",
+"trlang": "FR"
+},
+{
+"n": "221",
+"sec": "§ 31",
+"hl": "",
+"master": "n=at kāša peran=ti aranta",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 20' (",
+"=13') / Vo iii 3' na-at k[a]-⸢a⸣-ša pé-ra-an-ti […]"
+],
+[
+"B",
+"Vo iii 6'",
+"ku-i-e-eš {x} na-a[t …] a-ra-an-ta"
+],
+[
+"C3",
+"Vo iii 16'",
+"[n]a-at ka-a-ša pé-ra-an-ti a-⸢ra⸣-an-[ta]"
+]
+],
+"tr": "Elles se tiennent actuellement devant toi. »",
+"trlang": "FR"
+},
+{
+"n": "222",
+"sec": "§ 31",
+"hl": "",
+"master": "UMMA DUMU.LÚ.U19.LU=MA",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 21' (",
+"=14') / Vo iii 4' UM-MA DUMU.LÚ.U19.LU-MA"
+],
+[
+"B",
+"Vo iii 7'",
+"UM-MA DUMU.LÚ.U19.LU-TI-MA"
+],
+[
+"C3",
+"Vo iii 17'",
+"[UM-M]A DUMU.LÚ.U19.LU-MA"
+]
+],
+"tr": "Ainsi (parle) le mortel :",
+"trlang": "FR"
+},
+{
+"n": "223",
+"sec": "§ 31",
+"hl": "",
+"master": "tāriyaueni",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 21' (",
+"=14') / Vo iii 4' ta-a-r[i-y]a-u-e-ni"
+],
+[
+"B",
+"Vo iii 7'",
+"[…]"
+],
+[
+"C3",
+"Vo iii 17'",
+"ta-ri-ya-u-en"
+]
+],
+"tr": "« Nous sommes fatigués. »",
+"trlang": "FR"
+},
+{
+"n": "224",
+"sec": "§ 31",
+"hl": "",
+"master": "UMMA ALAM{HÁ}",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 21' (",
+"=14') / Vo iii 4' UM-MA AL[AM{HÁ}]"
+],
+[
+"B",
+"Vo iii 8'",
+"UM-MA ALAM{HÁ}"
+],
+[
+"C3",
+"Vo iii 17'",
+"nam-ma UM-MA ALAM{HÁ}-MA"
+]
+],
+"tr": "Ainsi (parlent) les figurines :",
+"trlang": "FR"
+},
+{
+"n": "225",
+"sec": "§ 31",
+"hl": "",
+"master": "udatten",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 22' (",
+"=15') / Vo iii 5' ú-da-at!(TE)-tén"
+],
+[
+"B",
+"Vo iii 8'",
+"ú-da-at-tén"
+],
+[
+"C3",
+"Vo iii 18'",
+"ú-da-[te-e]n"
+]
+],
+"tr": "« Apportez (l'ensorcellement) !",
+"trlang": "FR"
+},
+{
+"n": "226",
+"sec": "§ 31",
+"hl": "",
+"master": "pēdumini",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 22' (",
+"=15') / Vo iii 5' pé-e-du-mi-ni"
+],
+[
+"B",
+"Vo iii 8'",
+"pé-e-[du-mi-ni]"
+]
+],
+"tr": "Nous allons (l')emporter.",
+"trlang": "FR"
+},
+{
+"n": "227",
+"sec": "§ 31",
+"hl": "",
+"master": "",
+"words": [],
+"mss": [
+[
+"C3",
+"Vo iii 18'",
+"pé-e-du-mi-ni"
+],
+[
+"--",
+"",
+"IGI-a[nd]a=ma=(š)ši {LÚ}UR.GI7-aš waššiddu"
+],
+[
+"A2+3",
+"Vo iii 22' (",
+"=15') / Vo iii 5' IGI-a[n-d]a-ma-aš-ši {LÚ}⸢UR.GI7⸣-a[š] =16') / Vo iii 6' wa-aš-ši-id-du"
+],
+[
+"B",
+"Vo iii 8'",
+"[…] [LÚ]-aš wa-aš-ši-ya-ad-du"
+],
+[
+"C3",
+"Vo iii 19'",
+"LÚ-aš wa-aš-ši-ya-ad-du"
+]
+],
+"tr": "Face à lui/elle, que le chasseur (s')habille (avec cela) !",
+"trlang": "FR"
+},
+{
+"n": "228",
+"sec": "§ 31",
+"hl": "",
+"master": "n=at=šamaš=apa šarkuyaddu",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 23' (",
+"=16') / Vo iii 6' na-at-ša-ma-š[a-p]a šar-⸢ku⸣-y[a-ad-du]"
+],
+[
+"B",
+"Vo iii 9'",
+"na-at-ša-ma-ša-[pa …]"
+],
+[
+"C3",
+"Vo iii 19'",
+"na-at-ša-ma-ša-pa šar-ku-ya-⸢ad-du⸣"
+]
+],
+"tr": "Qu'il chausse cela pour eux !",
+"trlang": "FR"
+},
+{
+"n": "229",
+"sec": "§ 31",
+"hl": "",
+"master": "n=at pahšanuddu",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 24' (",
+"=17') / Vo iii 7' na-an pa-ah-ša-nu-ud-du"
+],
+[
+"B",
+"Vo iii 10'",
+"[na]-at pa-ah-ša-nu-ud-du"
+],
+[
+"C3",
+"Vo iii 20'",
+"na-at pa-ah-ša-nu-ud-du"
+]
+],
+"tr": "Qu'il se charge de cela !",
+"trlang": "FR"
+},
+{
+"n": "230",
+"sec": "§ 31",
+"hl": "",
+"master": "n=at arha pēdau",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 24' (",
+"=17') / Vo iii 7' na-at [a]r-ha x[…] ¬¬¬"
+],
+[
+"B",
+"Vo iii 10'",
+"na-at ar-ha pé-⸢e⸣-[da-ú] ¬¬¬"
+],
+[
+"C3",
+"Vo iii 20'",
+"[n]a-at ar-ha pé-e-da-ú ¬¬¬"
+]
+],
+"tr": "Qu'il emporte cela !",
+"trlang": "FR"
+},
+{
+"n": "231",
+"sec": "§ 32",
+"hl": "",
+"master": "hahharitat EGIR-anda hahhariyaddu",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 25' (",
+"=18') / Vo iii 8' ha-ah-ha-ri-ta-at EGIR-an-[da ha-a]h-ha-ri-y[a-ad-du]"
+],
+[
+"B",
+"Vo iii 11'",
+"ha-ah-ha-ri-it EGIR-an-da ha-ah-ha-ri-ya-[ad-du]"
+],
+[
+"C3",
+"Vo iii 21'",
+"[ha-ah-ha-ri-i]t EGIR-an-da ha-ah-ha-ri-ya-ad-du"
+]
+],
+"tr": "Ensuite qu’il râtisse cela avec un râteau !",
+"trlang": "FR"
+},
+{
+"n": "232",
+"sec": "§ 32",
+"hl": "",
+"master": "[{GIŠ}]intaluzit EGIR-anda šuwāiddu",
+"words": [],
+"mss": [
+[
+"A2+3",
+"Vo iii 26' (",
+"=19') / Vo iii 9' [{GIŠ}in-t]a-lu-⸢zi⸣-[it EGIR-a]n-da šu-[wa-a-id-du]"
+],
+[
+"B",
+"Vo iii 12'",
+"[i]n-ta-lu-uz-zi-it EGIR-an-da šu-wa-a-i[d-du]"
+],
+[
+"C3",
+"Vo iii 22'",
+"[in-ta-lu-u]z-zi-it EGIR-an-da šu-wa-a-id-du"
+]
+],
+"tr": "Ensuite qu'il remplisse (cela) avec une pelle !",
+"trlang": "FR"
+},
+{
+"n": "233",
+"sec": "§ 32",
+"hl": "",
+"master": "ŠA {SÍG}marihšiwalit=ma=at SÍG-nit UGU x-utta[r …]",
+"words": [],
+"mss": [
+[
+"A3",
+"Vo iii 27' (",
+"=10') […] x-ut-ta-a[r …]"
+],
+[
+"B",
+"Vo iii 13'",
+"[ma-r]i-ih-ši-wa-li-it-ma-at SÍG-ni-it […]"
+],
+[
+"C3",
+"Vo iii 23'",
+"[ma-r]i-ih-ši-wa-li-it-ma-at SÍG-ni-it UGU […]"
+],
+[
+"I",
+"Vo iii x+1",
+"[…]-⸢li-it⸣-[…]"
+]
+],
+"tr": "… par la laine du marihšiwalit […] vers le haut,",
+"trlang": "FR"
+},
+{
+"n": "234",
+"sec": "§ 32",
+"hl": "",
+"master": "n=an=šan ēšdu",
+"words": [],
+"mss": [
+[
+"A3",
+"Vo iii 28' (",
+"=11') […] ¬¬¬"
+],
+[
+"B",
+"Vo iii 14'",
+"[na-an-š]a-an e-eš-du ¬¬¬"
+],
+[
+"C3",
+"Vo iii 24'",
+"[n]a-an-ša-an e-eš-du ¬¬¬"
+],
+[
+"I",
+"Vo iii 2'",
+"[…]x-du"
+]
+],
+"tr": "qu'il/elle soit dessus ! »",
+"trlang": "FR"
+},
+{
+"n": "235",
+"sec": "§ 32",
+"hl": "",
+"master": "ŠA SÍG […] QĀTAMMA memai",
+"words": [],
+"mss": [
+[
+"A3",
+"",
+"phrase omise dans A"
+],
+[
+"B",
+"",
+"phrase omise dans B"
+],
+[
+"C3",
+"",
+"phrase omise dans C"
+],
+[
+"F2",
+"Ro iii x+1",
+"[…] me-ma-i ¬¬¬"
+],
+[
+"I",
+"Vo iii 2'",
+"ŠA SÍG […] […]x QA-TAM-MA me-ma-⸢i⸣ ¬¬¬"
+]
+],
+"tr": "Elle parle de la même manière […] de laine.",
+"trlang": "FR"
+},
+{
+"n": "236",
+"sec": "§ 33",
+"hl": "",
+"master": "mān zinnizzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 29' (",
+"=22') [… zi-i]n-ni-iz-zi"
+],
+[
+"B",
+"Vo iii 15'",
+"[…] zi-in-⸢ni⸣-[i]z-zi"
+],
+[
+"C3",
+"Vo iii 25'",
+"ma-a-an zi-in-ni-iz-zi"
+],
+[
+"F2",
+"Ro iii 2'",
+"[…]"
+],
+[
+"I",
+"Vo iii 4'",
+"[… zi-i]n-ni-zi"
+]
+],
+"tr": "Quand elle a fini,",
+"trlang": "FR"
+},
+{
+"n": "237",
+"sec": "§ 33",
+"hl": "",
+"master": "nu=(š)šan wātar ANA 5 GAL GIR4 lāhuwai",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 29' (",
+"=22') nu-uš-ša-an {nu} ⸢wa-a-tar⸣ =23') […] la-a-hu-wa-i"
+],
+[
+"B",
+"Vo iii 15'",
+"⸢nu⸣-uš-ša-an wa-aš-ši […] [la-a-hu-u-w]a-i"
+],
+[
+"C3",
+"Vo iii 25'",
+"nu-uš-ša-an wa-aš-ši{HÁ} A-N[A …] la-a-hu-u-wa-i"
+],
+[
+"F2",
+"Vo iii 3'",
+"[…] I-NA 5 GAL GIR4 […]"
+],
+[
+"I",
+"Vo iii 4'",
+"nu-uš-ša-an wa-aš-ša{HÁ} I-NA ZA.H[UM] GIR4 […]"
+]
+],
+"tr": "Elle verse de l'eau dans cinq coupes en céramique.",
+"trlang": "FR"
+},
+{
+"n": "238",
+"sec": "§ 33",
+"hl": "",
+"master": "n=e=ta ŠÀ.BA ANA GAL GIR4 tariyattariyan 1 GAL GIR4 wardulēš 1 GAL GIR4 GEŠTIN mahlaš huelpiš 1 GAL GIR4 ašhaiūl 1 GAL GIR4 irhāiš=a",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 30' (",
+"=23') ne-ta ŠÀ.BA A-NA GAL G[IR4] =24') [ta-ri-ya-at-ta-r]i-ya-an 1 GAL GIR4 wa-ar-du-le-[e-eš] =25') [1 GAL GI]R4 GEŠTIN ma-ah-la-aš hu-el-pí-iš 1 GAL GIR4 =26') […] x x x"
+],
+[
+"B",
+"Vo iii 16'",
+"ŠÀ.BA 1 GAL GIR4 ta-ri-ya-at-[ta-ri-ya-an …] […] wa-ar-du-le-e-eš 1 GAL GIR4 GEŠTIN […] [… hu-el-p]í-iš ⸢1 GAL⸣ GIR4 aš-ha-i-ú-ul 1 GAL […]"
+],
+[
+"C3",
+"Vo iii 26'",
+"ŠÀ.BA 1 GAL GIR4 ta-ri-ya-at-t[a-ri-ya-an] 1 GAL GIR4 wa-ar-du-le-e-eš {x} 1 GAL GIR4 GEŠTIN ma-ah-la-aš hu-el-pí-iš 1 GAL GIR4 aš-ha-i-ú-ul 1 GAL GIR4 ir-ha-⸢a⸣-[i-ša]"
+],
+[
+"F2",
+"Vo iii 4'",
+"[… ta-ri-ya-at-t]a-a-ri-ya [… m]a-ah-la-aš hu-el-pí-iš […]x"
+],
+[
+"I",
+"Vo iii 5'",
+"[…]x 1 {DUG}GAL ta-ri-ya-ta-ri-ya-an 1 {DUG}GAL wa-ar-du-l[e-e-eš] [… ma]-ah-la-aš hu-el-pí-iš 1 {DUG}GAL aš-ha-i-ú-úr [… ir-ha]-a-i-ša ¬¬¬"
+]
+],
+"tr": "Parmi elles, (on verse) du tariyattariya- dans une coupe en céramique, du warduli- (dans) une (deuxième) coupe en céramique, du vin (provenant) d’une jeune branche de vigne (dans) une (troisième) coupe en céramique, de l'ašhaiūl (dans) une (quatrième) coupe en céramique et de l'irhāi- (dans) une (cinquième) coupe en céramique.",
+"trlang": "FR"
+},
+{
+"n": "239",
+"sec": "§ 33",
+"hl": "",
+"master": "nu kuitta arhaya šarranzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 33' (",
+"=26') nu ku-it-ta ar-ha-ya šar-ra-[an-zi]"
+],
+[
+"B",
+"Vo iii 19'",
+"[…] ar-ha-⸢ya⸣ -an ki-na-iz-zi"
+],
+[
+"C3",
+"Vo iii 30'",
+"nu ku-it-ta ar-ha-ya-an ki-na-iz-z[i]"
+],
+[
+"F2",
+"Vo iii 6'",
+"nu ku-it-[ta …]"
+],
+[
+"I",
+"Vo iii 8'",
+"[…]x ku-it-ta ar-ha ši-eš-šar-an-zi"
+]
+],
+"tr": "On répartit un peu de chaque",
+"trlang": "FR"
+},
+{
+"n": "240",
+"sec": "§ 33",
+"hl": "",
+"master": "n=at=šan ANA 5 GAL GIR4 lāhuwan",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 34' (",
+"=27') [… l]a-a-hu-wa-an"
+],
+[
+"B",
+"Vo iii 20'",
+"[na-at-š]a-an A-NA 5 GAL GIR4 la-hu-u-wa-i"
+],
+[
+"C3",
+"Vo iii 31'",
+"na-at-ša-an A-NA 5 GAL GIR4 la-a-[hu-u-wa-i]"
+],
+[
+"F2",
+"Vo iii 7'",
+"[na-at-ša-a]n I-NA 5 […]"
+],
+[
+"I",
+"Vo iii 9'",
+"[…] I-NA 5 {DUG}DÍLIM.GAL la-hu-u-wa-an"
+]
+],
+"tr": "et cela est versé dans les cinq coupes en céramique.",
+"trlang": "FR"
+},
+{
+"n": "241",
+"sec": "§ 33",
+"hl": "",
+"master": "nu kuedaniya ANA GAL GIR4 EGIR-anda kitta",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 34' (",
+"=27') <nu> ku-e-da-ni-ya =28') [… ki-it-t]a"
+],
+[
+"B",
+"Vo iii 21'",
+"[… ku-e-d]a-ni-ya A-NA GAL GIR4 EGIR-an-da [ki-it]-ta"
+],
+[
+"C3",
+"Vo iii 32'",
+"nu ku-e-da-ni-ya A-NA GAL GIR4 EG[IR-an-da] ki-it-ta"
+],
+[
+"F2",
+"Vo iii 8'",
+"[… an]-da EGIR-a[n-da …]"
+],
+[
+"I",
+"Vo iii 9'",
+"ku-e-da-ni-ya [A-NA K]À.SÚM ki-it-ta"
+]
+],
+"tr": "Derrière chaque coupe en céramique se trouve (quelque chose).",
+"trlang": "FR"
+},
+{
+"n": "242",
+"sec": "§ 33",
+"hl": "",
+"master": "nu LÚ.U19.LU INA É.DU10.ÚS.SA [paizzi]",
+"words": [],
+"mss": [
+[
+"A2",
+"",
+"phrase omise dans A"
+],
+[
+"B",
+"",
+"phrase omise dans B"
+],
+[
+"C3",
+"",
+"phrase omise dans C"
+],
+[
+"F2",
+"Vo iii 9'",
+"[…] ⸢I⸣-NA É.DU[10.ÚS.SA pa-iz-zi]"
+],
+[
+"I",
+"Vo iii 10'",
+"nu LÚ.U19.LU I-NA É.DU10.ÚS.SA [pa-iz-zi]"
+]
+],
+"tr": "[On emmène] le mortel dans le bâtiment des ablutions.",
+"trlang": "FR"
+},
+{
+"n": "243",
+"sec": "§ 33",
+"hl": "",
+"master": "nu UN-an IGI-zi palši NISABA-it warpanzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 35' (",
+"=28') nu DUMU.LÚ.U19 LU-an =29') […] NISABA-it wa-ar-pa-an-zi ¬¬¬"
+],
+[
+"B",
+"Vo iii 22'",
+"nu UN-an IGI-zi pal-ši NISABA-it […] ¬¬¬"
+],
+[
+"C3",
+"Vo iii 33'",
+"nu UN-an IGI-zi p[al-ši] NISABA-it wa-ar-ap-zi ¬¬¬"
+],
+[
+"F2",
+"Vo iii 10'",
+"[… wa-ar-a]p-⸢zi⸣ ¬¬¬"
+],
+[
+"I",
+"Vo iii 11'",
+"[IGI-z]i pal-ši NISABA-it wa-ar-ap-zi ¬¬¬"
+]
+],
+"tr": "En premier lieu, on baigne la personne dans du grain.",
+"trlang": "FR"
+},
+{
+"n": "244",
+"sec": "§ 34",
+"hl": "",
+"master": "EGIR-anda INA SAG.DU=ŠU tariyattariyan [pappa]rašzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 37' (",
+"=30') [… SAG].DU-ŠÚ ta-ri-y[a-at-ta-ri-ya-an …]"
+],
+[
+"B",
+"Vo iii 23'",
+"[EGIR-a]n-da I-NA SAG.DU-ŠU ta-ri-ya-at-[ta-ri-ya-an] [pa-ap-pá]r<-aš>-zi"
+],
+[
+"C3",
+"Vo iii 35'",
+"⸢EGIR⸣-an-da-ma I-NA SAG.D[U …] [pa]-⸢ap-pár?⸣-aš-zi"
+],
+[
+"I",
+"Vo iii 12'",
+"[EGIR-an-da]-ma I-NA SAG.DU-ŠU ta-ri-ya-ta-ri-ya-an […]"
+]
+],
+"tr": "Ensuite, elle asperge sa tête de tariyattariya-.",
+"trlang": "FR"
+},
+{
+"n": "245",
+"sec": "§ 34",
+"hl": "",
+"master": "[…]=ši kuezziya {GIŠ}GA.ZUM 1-ŠU šaliga",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 38' (",
+"=31') […]"
+],
+[
+"B",
+"Vo iii 24'",
+"A-NA {GIŠ}GA.ZUM ša-li-ga"
+],
+[
+"C3",
+"Vo iii 36'",
+"A-NA […]"
+],
+[
+"I",
+"Vo iii 13'",
+"[… …]-ši ku-e-ez-zi-ya {GIŠ}GA.ZUM 1-ŠU ša-li-ga"
+]
+],
+"tr": "Le peigne la touche une fois de chaque côté",
+"trlang": "FR"
+},
+{
+"n": "246",
+"sec": "§ 34",
+"hl": "",
+"master": "[nu tez]zi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 38' (",
+"=31') [nu te-ez-z]i"
+],
+[
+"B",
+"Vo iii 25'",
+"[nu te-ez]-zi"
+],
+[
+"C3",
+"Vo iii 37'",
+"[nu te-ez-z]i"
+],
+[
+"I",
+"Vo iii 14'",
+"[nu ki-iš-ša-a]n? me-ma-i"
+]
+],
+"tr": "[et elle d]it :",
+"trlang": "FR"
+},
+{
+"n": "247",
+"sec": "§ 34",
+"hl": "",
+"master": "kāša=(š)ši=kan HUL-un EM[E-an … HU]L hūllanzatar HUL UH7-tar […]x kartānun",
+"words": [],
+"mss": [
+[
+"B",
+"Vo iii 25'",
+"ka-a-ša-aš-ši-kán HUL-un EM[E-an …] [HU]L hu-u-ul-la-an-za-tar HUL UH7-tar […] […]x kar-ta-a-nu-un"
+],
+[
+"C3",
+"Vo iii 37'",
+"k[a-a-ša-aš-ši-kán …]"
+],
+[
+"I",
+"Vo iii 14'",
+"kat-ta-wa-kán ki-i-ša-a-id-du […]x-pí-ma-an al-wa-an-za-tar hu-ul-la-a-tar […] i-da-a-lu-un EME-an fin de la colonne iii"
+]
+],
+"tr": "« Je viens de lui enlever la langue mauvaise, […], la mauvaise défaite, le mauvais ensorcellement […].",
+"trlang": "FR"
+},
+{
+"n": "248",
+"sec": "§ 34",
+"hl": "",
+"master": "n=an DINGIR{MEŠ} pah[hašten]",
+"words": [],
+"mss": [
+[
+"B",
+"Vo iii 27'",
+"na-an DINGIR{MEŠ} pa-ah-[ha-aš-ti-en]"
+]
+],
+"tr": "(Vous), les dieux, proté[gez]-le !",
+"trlang": "FR"
+},
+{
+"n": "249",
+"sec": "§ 34",
+"hl": "",
+"master": "[nu=(š)š]i=kan HUL anda lē namma tarna[tteni]",
+"words": [],
+"mss": [
+[
+"B",
+"Vo iii 28'",
+"[nu-uš-š]i-kán ⸢HUL⸣ an-da le-e nam-ma tar-na-a[t-te-ni] ¬¬¬"
+]
+],
+"tr": "Ne laiss[ez] plus le mal en lui ! »",
+"trlang": "FR"
+},
+{
+"n": "250",
+"sec": "§ 35",
+"hl": "",
+"master": "[E]GIR-anda=ma wardulin lahūw[ai]",
+"words": [],
+"mss": [
+[
+"B",
+"Vo iii 29'",
+"[E]GIR-an-⸢da⸣-ma wa-ar-du-li-in la-hu-u-w[a-i]"
+]
+],
+"tr": "Ensuite, [elle] verse le warduli-",
+"trlang": "FR"
+},
+{
+"n": "251",
+"sec": "§ 35",
+"hl": "",
+"master": "[nu t]ezzi",
+"words": [],
+"mss": [
+[
+"B",
+"Vo iii 30'",
+"[nu t]e-ez-zi"
+]
+],
+"tr": "[et d]it :",
+"trlang": "FR"
+},
+{
+"n": "252",
+"sec": "§ 35",
+"hl": "",
+"master": "kūn UN-an DINGIR{MEŠ} wardulaš [… …-a]r āššulanni anda hūlali[yatten]",
+"words": [],
+"mss": [
+[
+"B",
+"Vo iii 30'",
+"ku-u-un UN-an DINGIR{MEŠ} wa-ar-du-la-aš […] [… …-a]r a-aš-šu<-la>-an-ni an-da hu-u-la-li-[ya-at-tén]"
+]
+],
+"tr": "« (Vous), les dieux, entour[ez] cette personne de bienveillance […] du warduli- !",
+"trlang": "FR"
+},
+{
+"n": "253",
+"sec": "§ 35",
+"hl": "",
+"master": "[…]x TI-nuan harten",
+"words": [],
+"mss": [
+[
+"B",
+"Vo iii 32'",
+"[…]x TI-nu-an har-tén"
+]
+],
+"tr": "Maintenez en vie […] !",
+"trlang": "FR"
+},
+{
+"n": "254",
+"sec": "§ 35",
+"hl": "",
+"master": "n=an anda DUMU{MEŠ} DUMU.DUMU{M[}EŠ haššuš ha]nzaššuš hulaliyan harkan[du]",
+"words": [],
+"mss": [
+[
+"B",
+"Vo iii 32'",
+"na-an an-da DUMU{MEŠ} DUMU.DUMU{M[}EŠ ha-aš-šu-uš] [ha-a]n-za-aš-šu-uš hu-la-li-ya-an har-kán-[du]"
+]
+],
+"tr": "Qu’on le maintienne entouré de (ses) enfants, (ses) petits-enfants, (et ses) descendants ! »",
+"trlang": "FR"
+},
+{
+"n": "255",
+"sec": "§ 36",
+"hl": "",
+"master": "[…] n=an? […]",
+"words": [],
+"mss": [
+[
+"B",
+"Vo iii 34'",
+"[…] ⸢na?⸣-an […]"
+]
+],
+"tr": "[…] … […]",
+"trlang": "FR"
+},
+{
+"n": "256",
+"sec": "§ 37'",
+"hl": "",
+"master": "te[zzi? …]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 47''",
+"te-e[z?-zi? …]"
+]
+],
+"tr": "Il/elle di[t …]",
+"trlang": "FR"
+},
+{
+"n": "257",
+"sec": "§ 37'",
+"hl": "",
+"master": "n=aš=za […]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 48''",
+"na-⸢aš-za⸣ […]"
+]
+],
+"tr": "[…]",
+"trlang": "FR"
+},
+{
+"n": "258",
+"sec": "§ 37'",
+"hl": "",
+"master": "1 LÚ-TUM an/{D}[…]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 49''",
+"1 LÚ-TUM an/{D}[…]"
+]
+],
+"tr": "Un homme […]",
+"trlang": "FR"
+},
+{
+"n": "259",
+"sec": "§ 37'",
+"hl": "",
+"master": "nu tezzi x x […]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 50''",
+"nu te-ez-zi x x […]"
+]
+],
+"tr": "Il/elle dit […]",
+"trlang": "FR"
+},
+{
+"n": "260",
+"sec": "§ 38'",
+"hl": "",
+"master": "kuptar INA x[…]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iii 51''",
+"ku-up-tar I-NA x[…] fin de la col. iii"
+]
+],
+"tr": "[…] le résidu dans […]",
+"trlang": "FR"
+},
+{
+"n": "261",
+"sec": "§ 39'",
+"hl": "",
+"master": "[… …]-ha ANA x-uš-[…]x-zi",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 1'",
+"[… …]-ha A-NA x-uš-[… ] […]x-zi"
+]
+],
+"tr": "[…] …",
+"trlang": "FR"
+},
+{
+"n": "262",
+"sec": "§ 39'",
+"hl": "",
+"master": "kāš x […]",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 2'",
+"ka-a-aš x […] ¬¬¬"
+]
+],
+"tr": "Ce […]",
+"trlang": "FR"
+},
+{
+"n": "263",
+"sec": "§ 40'",
+"hl": "",
+"master": "[…]x=kan ANA {DUG}GAL x[…]",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 3'",
+"[…]x-kán A-NA {DUG}GAL x[…]"
+]
+],
+"tr": "[…] dans une coupe […]",
+"trlang": "FR"
+},
+{
+"n": "264",
+"sec": "§ 40'",
+"hl": "",
+"master": "[… {MU]}NUSŠU.GI […] dāi",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 3'",
+"[… {MU]}NUS⸢ŠU.GI⸣ […] da-a-i"
+]
+],
+"tr": "La Vieille Femme prend […]",
+"trlang": "FR"
+},
+{
+"n": "265",
+"sec": "§ 40'",
+"hl": "",
+"master": "n=at arahza pēdai",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 4'",
+"na-at a-ra-ah-za pé-e-⸢da-i⸣"
+]
+],
+"tr": "Elle l'emporte.",
+"trlang": "FR"
+},
+{
+"n": "266",
+"sec": "§ 40'",
+"hl": "",
+"master": "5 x x 9 NINDA.SIG [… {DUG}KUKU]B KAŠ harzi",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 4'",
+"⸢5 {GIŠ}GAG⸣ 9 NINDA.SIG [… {DUG}KU-KU-U]B KAŠ har-zi"
+]
+],
+"tr": "Cinq piquets, neuf pains plats, […], elle tient une [cruc]he de bière.",
+"trlang": "FR"
+},
+{
+"n": "267",
+"sec": "§ 40'",
+"hl": "",
+"master": "nu tēkan paddāi",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 5'",
+"nu te-e-kán pád-da-a-i"
+]
+],
+"tr": "Elle creuse le sol",
+"trlang": "FR"
+},
+{
+"n": "268",
+"sec": "§ 40'",
+"hl": "",
+"master": "[…] hūman anda dāi",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 6'",
+"[…] hu-u-ma-an an-da da-a-i"
+]
+],
+"tr": "et place tout […] dans (le trou).",
+"trlang": "FR"
+},
+{
+"n": "269",
+"sec": "§ 40'",
+"hl": "",
+"master": "nu šer anda ēpzi",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 6'",
+"nu še-er an-da e-ep-zi"
+]
+],
+"tr": "Elle recouvre (le trou).",
+"trlang": "FR"
+},
+{
+"n": "270",
+"sec": "§ 40'",
+"hl": "",
+"master": "[… E]GIR-anda=kan tarmaizzi",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 7'",
+"[… E]GIR-an-da-⸢kán⸣ tar-ma-iz-zi"
+]
+],
+"tr": "Ensuite elle enfonce [les piquets].",
+"trlang": "FR"
+},
+{
+"n": "271",
+"sec": "§ 40'",
+"hl": "",
+"master": "nu NINDA.SIG{HÁ} ANA DINGIR{MEŠ} paršiya",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 7'",
+"nu NINDA.SIG{HÁ} A-NA DINGIR{MEŠ} pár-ši-ya"
+]
+],
+"tr": "Elle rompt les pains plats pour les dieux,",
+"trlang": "FR"
+},
+{
+"n": "272",
+"sec": "§ 40'",
+"hl": "",
+"master": "[nu KAŠ ši]panti",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 8'",
+"[nu KAŠ ši]-pa-an-ti <<TI>>"
+]
+],
+"tr": "elle fait une libation [de bière]",
+"trlang": "FR"
+},
+{
+"n": "273",
+"sec": "§ 40'",
+"hl": "",
+"master": "n=at arha uwanzi",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 8'",
+"na-at ar-ha ú-wa-an-zi ¬¬¬"
+]
+],
+"tr": "et on s'en va.",
+"trlang": "FR"
+},
+{
+"n": "274",
+"sec": "§ 41'",
+"hl": "",
+"master": "nu arahza kuēš ešešir",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 9'",
+"⸢nu a⸣-ra-ah-za ku-e-eš e-še-šir"
+]
+],
+"tr": "",
+"trlang": "FR"
+},
+{
+"n": "275",
+"sec": "§ 41'",
+"hl": "",
+"master": "nu=šmaš ŠE.NAGA-anzi",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 9'",
+"nu-uš-ma-aš ŠE.NAGA-an-zi"
+]
+],
+"tr": "",
+"trlang": "FR"
+},
+{
+"n": "276",
+"sec": "§ 41'",
+"hl": "",
+"master": "n=at=kan hilamni anda uwanzi",
+"words": [],
+"mss": [
+[
+"H",
+"Vo iv 10'",
+"na-at-kán hi-lam-ni an-da ú-wa-an-zi"
+]
+],
+"tr": "et vont dans le hilammar.",
+"trlang": "FR"
+},
+{
+"n": "277",
+"sec": "§ 41'",
+"hl": "",
+"master": "nu KIN-kanzi [k]uin UN-an n=ašta hilamni anda 1 SILA4 {D}UTU AN BAL-anti",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 1'",
+"[… an-n]i?-ki-iš-[kán-zi …]"
+],
+[
+"H",
+"Vo iv 10'",
+"nu KIN-kán-zi [k]u-in UN-an na-aš-ta hi-lam-ni an-da 1 SILA4 {D}UTU AN BAL-an-ti"
+]
+],
+"tr": "La personne qu’on traite (rituellement) sacrifie un agneau pour le dieu Soleil du ciel dans le hilammar.",
+"trlang": "FR"
+},
+{
+"n": "278",
+"sec": "§ 41'",
+"hl": "",
+"master": "[n=aš]ta {UZU}GEŠTU {UZU}NÍG.GIG {UZU}ŠÀ {UZU}kudur danzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 2'",
+"[na-aš-t]a {UZU}GEŠTU {UZU}[NÍG.GIG …]"
+],
+[
+"H",
+"Vo iv 12'",
+"[...]-⸢ta {UZU}⸣GEŠTU {UZU}NÍG.GIG {UZU}ŠÀ {UZU}ku-du-úr da-an-zi"
+]
+],
+"tr": "On prend une oreille, le foie, le cœur et une patte",
+"trlang": "FR"
+},
+{
+"n": "279",
+"sec": "§ 41'",
+"hl": "",
+"master": "[n=at ha]ppinit zanuwanzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 3'",
+"[na-at ha-a]p-pí-ni-it za-nu-w[a-an-zi]"
+],
+[
+"H",
+"Vo iv 13'",
+"[… za-nu-w]a-an-zi"
+]
+],
+"tr": "[et] on [les] fait cuire au [ha]ppina-.",
+"trlang": "FR"
+},
+{
+"n": "280",
+"sec": "§ 41'",
+"hl": "",
+"master": "n=at=šan ANA NINDA.SIG{HÁ} šer dāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 3'",
+"[…] [… NINDA.SIG{H]}Á še-er da-a-i"
+],
+[
+"H",
+"Vo iv 13'",
+"na-at-ša-an A-NA NINDA.SIG{HÁ} še-er da-a-i"
+]
+],
+"tr": "Elle les place sur des pains plats",
+"trlang": "FR"
+},
+{
+"n": "281",
+"sec": "§ 41'",
+"hl": "",
+"master": "nu tezzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 4'",
+"nu te-ez-z[i]"
+],
+[
+"H",
+"Vo iv 14'",
+"[nu t]e-e-zi"
+]
+],
+"tr": "et dit :",
+"trlang": "FR"
+},
+{
+"n": "282",
+"sec": "§ 41'",
+"hl": "",
+"master": "{D}UTU AN kēdani=za ANA SISKUR [kut]ruwaš ēš",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 4'",
+"[…]x ⸢{D}⸣UTU x-ta(-)[…]"
+],
+[
+"H",
+"Vo iv 14'",
+"{D}UTU AN ke-e-da-ni-za A-NA SISKUR [ku-ut]-⸢ru⸣-wa-aš e-eš"
+]
+],
+"tr": "« Dieu solaire du ciel, sois [té]moin de cette offrande ! »",
+"trlang": "FR"
+},
+{
+"n": "283",
+"sec": "§ 41'",
+"hl": "",
+"master": "[… h]appinit zanuwanzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 5'",
+"[… h]a-ap-pí-ni-it za-nu-wa-an-zi"
+],
+[
+"H",
+"Vo iv 15'",
+"nu-kán ki-i HUL-lu pé-di […] ú-iz-zi ¬¬¬"
+]
+],
+"tr": "On fait cuire […] au happina-",
+"trlang": "FR"
+},
+{
+"n": "284",
+"sec": "§ 41'",
+"hl": "",
+"master": "n=at arha adanzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 5'",
+"⸢na-at⸣ ar-ha a-da-an-zi ¬¬¬"
+]
+],
+"tr": "et on les mange entièrement.",
+"trlang": "FR"
+},
+{
+"n": "285",
+"sec": "§ 42'",
+"hl": "",
+"master": "[nu mahha]n ALAM{HÁ} DUH.LÀL aniyauwanzi zinanzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 6'",
+"[nu ma-ah-ha-a]n ALAM{HÁ} DUH.LÀL a-ni-ya-u-wa-an-zi zi-na-an-zi"
+],
+[
+"H",
+"Vo iv 17'",
+"[… DUH.L]ÀL a-ni-ya-u-wa-an-zi ⸢zi-in⸣-na-a[n-zi]"
+]
+],
+"tr": "[Quan]d on a fini de traiter (rituellement) les figurines en cire,",
+"trlang": "FR"
+},
+{
+"n": "286",
+"sec": "§ 42'",
+"hl": "",
+"master": "[nu UN]ŪTTĪ 1 UDU 5 NINDA.SIG{MEŠ} memal {DUG}KUKUB KAŠ dāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 7'",
+"[nu Ú-N]U-UT-TI 1 UDU 5 NINDA.SIG{MEŠ} me-ma-al {DUG}KU-KU-UB KAŠ da-⸢a-i⸣"
+],
+[
+"H",
+"Vo iv 18'",
+"[nu Ú-NU-UT]-TI 1 UDU 5 NINDA.SIG 1 {DUG}KU-K[U-UB …]"
+]
+],
+"tr": "elle prend les éléments (suivants) : un mouton, cinq pains plats, du memal et une cruche de bière.",
+"trlang": "FR"
+},
+{
+"n": "287",
+"sec": "§ 42'",
+"hl": "",
+"master": "[n=aš] katta I7-i paizzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 8'",
+"[na-aš] kat-ta I7-i pa-iz-zi"
+],
+[
+"H",
+"Vo iv 19'",
+"[… I7]-⸢i⸣ pa-iz-zi"
+]
+],
+"tr": "Elle descend au fleuve",
+"trlang": "FR"
+},
+{
+"n": "288",
+"sec": "§ 42'",
+"hl": "",
+"master": "n=aš=kan GE6-anti katta šešz[i]",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 8'",
+"na-aš-kán GE6-an-ti kat-⸢ta še-eš⸣-z[i]"
+],
+[
+"H",
+"Vo iv 19'",
+"⸢na-aš-kán⸣ […]"
+]
+],
+"tr": "et y passe la nuit.",
+"trlang": "FR"
+},
+{
+"n": "289",
+"sec": "§ 42'",
+"hl": "",
+"master": "[n=aš=ka]n I7-aš kurkišni 1 NINDA.SIG wappūwaš DINGIR.MAH-an[n]i paršiya",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 9'",
+"[na-aš-ká]n I7-aš kur-ki-iš-ni 1 NINDA.SIG wa-ap-pu-u-wa<-aš> DINGIR.MAH-an-[n]i <pár-ši-ya>"
+],
+[
+"H",
+"Vo iv 20'",
+"[…] NINDA.SIG […]"
+]
+],
+"tr": "Elle rompt un pain plat à la surface du fleuve pour la déesse-mère de la rive",
+"trlang": "FR"
+},
+{
+"n": "290",
+"sec": "§ 42'",
+"hl": "",
+"master": "[nu=ka]n I7-i 2 NINDA.SIG{MEŠ} I7-aš uēluilaš paršiya",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 10'",
+"[nu-ká]n I7-i 2 NINDA.SIG{MEŠ} I7-aš ú-e-el-ú-i-la-aš pár-ši-ya"
+]
+],
+"tr": "et elle rompt deux pains plats dans le fleuve pour les weluila- du fleuve.",
+"trlang": "FR"
+},
+{
+"n": "291",
+"sec": "§ 42'",
+"hl": "",
+"master": "[n=at k]atta dāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 11'",
+"[na-at k]at-ta da-a-i"
+]
+],
+"tr": "Elle [les] dépose",
+"trlang": "FR"
+},
+{
+"n": "292",
+"sec": "§ 42'",
+"hl": "",
+"master": "KAŠ šipanti",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 11'",
+"KAŠ ši-pa-an-ti"
+]
+],
+"tr": "et fait une libation de bière.",
+"trlang": "FR"
+},
+{
+"n": "293",
+"sec": "§ 42'",
+"hl": "",
+"master": "n=ašta 1 UDU kēdaš DINGIR{MEŠ}-aš [šip]anti",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 11'",
+"na-aš-ta 1 UDU ke-e-da-aš DINGIR{MEŠ}-aš [ši-pa]-⸢an⸣-ti"
+]
+],
+"tr": "Elle [sa]crifie un mouton à ces divinités.",
+"trlang": "FR"
+},
+{
+"n": "294",
+"sec": "§ 42'",
+"hl": "",
+"master": "n=an handandan",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 12'",
+"na-an ha-an-da-an-da<-an>"
+]
+],
+"tr": "(Une fois le mouton) apprêté,",
+"trlang": "FR"
+},
+{
+"n": "295",
+"sec": "§ 42'",
+"hl": "",
+"master": "n=ašta šuppa danzi {UZU}NÍG.GIG [{UZU}ŠÀ] manninkuwanda {UZU}TI",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 12'",
+"na-aš-ta šu-up-pa da-an-zi {UZU}NÍG.GIG [{UZU}ŠÀ] ma-an-ni-in-ku-wa-an-da {UZU}TI"
+]
+],
+"tr": "on prend les viandes consacrées, (à savoir) le foie, [le cœur], les côtes courtes,",
+"trlang": "FR"
+},
+{
+"n": "296",
+"sec": "§ 42'",
+"hl": "",
+"master": "n=at happinit zanuwanzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 13'",
+"na-at ha-ap-pí-ni-it za-nu-wa-an-zi"
+]
+],
+"tr": "et on les fait cuire au happina-.",
+"trlang": "FR"
+},
+{
+"n": "297",
+"sec": "§ 42'",
+"hl": "",
+"master": "[n=at] arha kuerzi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 14'",
+"[na-at] ar-ha ku-er-zi"
+]
+],
+"tr": "Elle [les] découpe",
+"trlang": "FR"
+},
+{
+"n": "298",
+"sec": "§ 42'",
+"hl": "",
+"master": "n=at=šan ANA NINDA.SIG{MEŠ} šer dāi",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 14'",
+"na-at-ša-an A-NA NINDA.SIG{MEŠ} še-er da-a-i ¬¬¬"
+]
+],
+"tr": "et elle les dépose sur des pains plats.",
+"trlang": "FR"
+},
+{
+"n": "299",
+"sec": "§ 43'",
+"hl": "",
+"master": "[{MUNUS}ŠU.GI mema]i",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 15'",
+"[{MUNUS}ŠU.GI me-ma]-⸢i⸣"
+]
+],
+"tr": "[La Vieille Femme parl]e (ainsi) :",
+"trlang": "FR"
+},
+{
+"n": "300",
+"sec": "§ 43'",
+"hl": "",
+"master": "wappūwaš DINGIR.MAH-aš I7-aš ŠUM=ŠU tez[z]i",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 15'",
+"wa-ap-pu-u-wa-aš DINGIR.MAH-aš I7-aš ŠUM-ŠU te-ez-[z]i"
+]
+],
+"tr": "« Ô déesse-mère de la rive du fleuve – elle prononce son nom !",
+"trlang": "FR"
+},
+{
+"n": "301",
+"sec": "§ 43'",
+"hl": "",
+"master": "I7-aš […]{MEŠ} šumeš azzikketen akkuške[t]ten",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 15'",
+"I7-aš […]{MEŠ} šu-me-eš az-zi-ik-ke-tén ak-ku-uš-ke-[et]-tén"
+]
+],
+"tr": "Vous, les [weluila-] du fleuve […], mangez (et) buvez !",
+"trlang": "FR"
+},
+{
+"n": "302",
+"sec": "§ 43'",
+"hl": "",
+"master": "kēdani […] x […]-neyan wātar peškitten",
+"words": [],
+"mss": [
+[
+"A2",
+"Vo iv 16'",
+"ke-e-da-ni […] x […]-ne-ya-an wa-a-tar pé-eš-kit9-tén"
+],
+[
+"D1",
+"Vo iv 1'",
+"[…]x ⸢nu-uš-ši-kán⸣ […]"
+]
+],
+"tr": "Donnez de l'eau […] à ce […] ! »",
+"trlang": "FR"
+},
+{
+"n": "303",
+"sec": "§ 43'",
+"hl": "",
+"master": "nu=(š)ši=kan A?{MEŠ} andan [… GA]L GEŠTIN [I]7-i anda lāhuwai",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vo iv 17' (",
+"=3') / Vo iv 17' nu-uš-ši-ká[n] ⸢A?⸣{MEŠ} an-da-an =4') / Vo iv 18' [… GA]L GEŠTIN [I]7-i an-da la-a-hu-wa-i"
+],
+[
+"D1",
+"Vo iv 2'",
+"[…] la-a-hu-i"
+]
+],
+"tr": "Dans l'eau […] elle verse [une cou]pe de vin dans le fleuve.",
+"trlang": "FR"
+},
+{
+"n": "304",
+"sec": "§ 43'",
+"hl": "",
+"master": "1 UDU {MUNUS}ŠU.G[I n]ēianzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vo iv 18' (",
+"=4') / Vo iv 18' 1 UDU {MUNUS}ŠU.G[I ne]-⸢e⸣-i-an-zi"
+],
+[
+"D1",
+"Vo iv 2'",
+"1 UDU […]"
+]
+],
+"tr": "On fait parvenir un mouton (à) la Vieille Femme.",
+"trlang": "FR"
+},
+{
+"n": "305",
+"sec": "§ 43'",
+"hl": "",
+"master": "[n]u 2 {DUG}GA[L GEŠTI]N haniyanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vo iv 19' (",
+"=5') / Vo iv 19' [n]u 2 {DUG}GA[L GEŠTI]N ha-ni-ya-an-zi"
+]
+],
+"tr": "On puise du [vi]n (de) deux coup[es]",
+"trlang": "FR"
+},
+{
+"n": "306",
+"sec": "§ 43'",
+"hl": "",
+"master": "n=at andan URU-ya uit",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vo iv 19' (",
+"=5') / Vo iv 19' na-at an-da-an U[RU-y]a ú-it"
+],
+[
+"D1",
+"Vo iv 3'",
+"[na-a]t? an-da URU-ya […]"
+]
+],
+"tr": "et elle est partie en ville.",
+"trlang": "FR"
+},
+{
+"n": "307",
+"sec": "§ 43'",
+"hl": "",
+"master": "[…]x ueteni IGI-anda lāhuwanzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vo iv 20' (",
+"=6') / Vo iv 20' […]x ú-e-te-ni IGI-an-da la-a-hu-wa-an-zi"
+],
+[
+"D1",
+"Vo iv 4'",
+"[… IGI-an-d]a la-hu-wa-an-zi"
+]
+],
+"tr": "On verse […] en face de l'eau",
+"trlang": "FR"
+},
+{
+"n": "308",
+"sec": "§ 43'",
+"hl": "",
+"master": "nu=za warapzi",
+"words": [],
+"mss": [
+[
+"A1+2",
+"Vo iv 20' (",
+"=6') / Vo iv 20' nu-za wa-[a]r-ap-zi ==="
+],
+[
+"D1",
+"Vo iv 5'",
+"[… …]-zi ==="
+]
+],
+"tr": "et il se lave.",
+"trlang": "FR"
+},
+{
+"n": "309",
+"sec": "§ 44'",
+"hl": "",
+"master": "DUB.1.KAM QATĪ",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo iv 21' (",
+"=7') DUB.1.KAM QA-TI"
+],
+[
+"D1",
+"Vo iv 6'",
+"[…] QA-TI"
+]
+],
+"tr": "Une tablette. Terminé.",
+"trlang": "FR"
+},
+{
+"n": "310",
+"sec": "§ 44'",
+"hl": "",
+"master": "[… …]-līš INA U4.3.KAM a-x[…]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo iv 22' (",
+"=8') [… …]-li-i-iš I-NA U4.3.KAM a-x[…]"
+]
+],
+"tr": "[…] … le troisième jour … […]",
+"trlang": "FR"
+},
+{
+"n": "311",
+"sec": "§ 44'",
+"hl": "",
+"master": "[… {TÚG}]kureššar 6 SÍG kā[pinan? …]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo iv 23' (",
+"=9') [… {TÚG}]ku-re-eš-šar 6 SÍG ka-a-[pí-na-an? …]"
+]
+],
+"tr": "[…] kureššar, six fils de laine […]",
+"trlang": "FR"
+},
+{
+"n": "312",
+"sec": "§ 44'",
+"hl": "",
+"master": "[1 {GIŠ}]PAN 3 GI{HÁ} 3 {DUG}NAKDAM […]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo iv 24' (",
+"=10') [1 {GIŠ}]PAN 3 GI{HÁ} 3 {DUG}NA<-AK>-DAM […]"
+]
+],
+"tr": "[un] arc, trois flèches, trois couvercles […]",
+"trlang": "FR"
+},
+{
+"n": "313",
+"sec": "§ 44'",
+"hl": "",
+"master": "[… DUH.L]ÀL 1 kurtāl 1 pattar x[…]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo iv 25' (",
+"=11') [… DUH.L]ÀL 1 kur-ta-a-al 1 pát-tar x[…]"
+]
+],
+"tr": "[… c]ire, un kurtāl, un panier […]",
+"trlang": "FR"
+},
+{
+"n": "314",
+"sec": "§ 44'",
+"hl": "",
+"master": "[…]x-ta 1 UPNI 2 UPNI memal […]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo iv 26' (",
+"=12') […]x-ta 1 UP-NI 2 UP-NI me-ma-al […]"
+]
+],
+"tr": "[…] … d'une poignée, deux poignées de memal […]",
+"trlang": "FR"
+},
+{
+"n": "315",
+"sec": "§ 44'",
+"hl": "",
+"master": "[… tar]iyatariyaš {GIŠ}GEŠTIN-aš […]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo iv 27' (",
+"=13') [… ta-r]i-ya-ta-ri-ya-aš {GIŠ}GEŠTIN-aš […]"
+]
+],
+"tr": "[… de tar]iyatariya-, de vin […]",
+"trlang": "FR"
+},
+{
+"n": "316",
+"sec": "§ 44'",
+"hl": "",
+"master": "[… w]artuliš āšhaū[l …]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo iv 28' (",
+"=14') [… w]a-ar-tu-li-iš a-aš-ha-ú-[ul …]"
+]
+],
+"tr": "[… du w]arduli-, du āšhaiu[l …]",
+"trlang": "FR"
+},
+{
+"n": "317",
+"sec": "§ 44'",
+"hl": "",
+"master": "[…] 1 UDU 1 SILA4 BABBAR 4 {DUG}KUKUB [K]AŠ […]",
+"words": [],
+"mss": [
+[
+"A1",
+"Vo iv 29' (",
+"=15') […] 1 UDU 1 SILA4 BABBAR 4 {DUG}KU-KU-UB [K]AŠ […]"
+]
+],
+"tr": "[…] un mouton, un agneau blanc, quatre cruches de [b]ière […]",
+"trlang": "FR"
+}
+],
+"notes": {
+"§ 1:1": "Il y a des traces de signes dans la partie abimée de la ligne, mais peut-être s'agit-il de signes érasés.",
+"§ 1:2": "La ligne 4 de D1 continue sans trait de paragraphe.",
+"§ 1:T1": "Mot à mot : « elles maintiennent soulevés »",
+"§ 2:3": "D1 i 5 donne une version abrégée de 9-10 : 1 kurtali IM EME{HÁ} IM šū.",
+"§ 2:4": "Inscrit sur un signe érasé.",
+"§ 2:T2": "Le duplicat D indique : « Un (modèle) de panier en argile plein de langues d'argile ».",
+"§ 2:T3": "Les duplicats D et F indiquent : « Elle (les) dispose un peu partout sur trois couvercles de la même manière. », ce qui fait plus sens que la version du duplicat A.",
+"§ 3:5": "Le duplicat D indique : kī=ma=šmaš hūman pera=šmit kitta Ù EME{HÁ} IM kitta.",
+"§ 3:6": "Il n'y a pas de ligne de paragraphe après la ligne 14 du duplicat D. La ligne 14 continue.",
+"§ 3:7": "Le duplicat D indique : nu {MUNUS}ŠU.GI 1 {DUG}NAKTAMA QADU ALAM{HÁ} {D}UTU-i [menahhanda] ēpzi.",
+"§ 3:T4": "Le duplicat D indique : « Toutes ces (autres choses) sont déposées en face d'elles et les langues d'argile sont déposées (au même endroit). »",
+"§ 3:T5": "Le duplicat D indique : « La Vieille Femme brandit [face] à la divinité solaire un couvercle ensemble avec une figurine d'argile. »",
+"§ 4:8": "Cette proposition suit la précédente sans trait séparateur de paragraphe.",
+"§ 4:9": "La version G indique karpan hardu.",
+"§ 4:T6": "C'est-à-dire les langues mauvaises.",
+"§ 4:T7": "La version G utilise un optatif, « qu'il porte cela sur son dos ! »",
+"§ 6:T8": "Etant donné l'allusion faite à la matrice, il paraît clair qu'on ne fait allusion qu'à la sorcière dans ce passage.",
+"§ 8:T9": "Pour la construction {LÚ}UR.GI7 LÚ, voir CHD P, 326.",
+"§ 9:10": "Inscrit sur érasure.",
+"§ 9:11": "Omis dans la copie de KBo 12.",
+"§ 9:12": "Miller 2007, 136, suggère de restituer plutôt iš-hi-iš-ke-ez-zi.",
+"§ 11:13": "Le duplicat C a la forme inaccomplie du verbe hahlahhišk-.",
+"§ 11:14": "Ce passage est attesté par KBo 57.28. Je suggère de le placer ici, plutôt qu'entre les propositions 59 et 67, comme le propose quant à lui Miller 2007, 136: le contenu de ce passage est, en effet, plus proche de A i 42-48.",
+"§ 11:15": "Le duplicat H indique : […] haliyanz[i?].",
+"§ 11:T10": "Le duplicat H indique haliyanz[i]? qui, d'après HW2 H, 36, serait une erreur pour hulaliya.",
+"§ 12:16": "Le duplicat A indique : [nu t]ezzi.",
+"§ 13:17": "Le duplicat H indique : ANA EN SISKUR hūmandaza NÍ.TE{MEŠ}-za daškimi.",
+"§ 13:18": "Le duplicat H indique hali[yanzi?]. Voir 74.",
+"§ 13:T11": "Le duplicat H indique : « Maintenant, je suis en train de lui retirer (cela) de tous ses membres (à lui), le commanditaire du rituel. »",
+"§ 13:T12": "Le duplicat H indique hali[yanzi?]. Voir 74.",
+"§ 14:19": "Le duplicat I indique : iēzzi.",
+"§ 14:20": "Le duplicat I indique : {D}UTU-uš kāša kūn LÚ.U19.LU […-i]t ānaškimi.",
+"§ 14:21": "Le duplicat I indique : zig=an {D}UTU-uš […]x-tanit ānaš.",
+"§ 14:22": "Le duplicat I indique : n=an parkuwāit.",
+"§ 14:23": "Le duplicat I indique : n=at kēdaš ANA ALAM{HÁ} pāi.",
+"§ 14:T13": "Le duplicat I indique : « elle traite ».",
+"§ 14:T14": "Le duplicat I indique : « Divinité solaire, je suis en train de nettoyer ce mortel (en le frottant) avec [ce fil d'étoffe]. »",
+"§ 14:T15": "Le duplicat I indique : « Toi, divinité solaire, nettoie-le (en le frottant) avec […] ! »",
+"§ 14:T16": "Le duplicat I indique : n=an parkuwāit. Cette forme verbale n'est, à ma connaissance, pas analysée dans Jakob-Rost 1972 et manque dans le CHD P. D'après le contexte, un sens « purifier » serait préférable. C'est pourquoi je suggère qu'il s'agit de la 3e pers. sg. accompli du verbe parkuwa- que le CHD P, 161 traduit par « to clear or discharge ». Une trace du sens « purifier » pour ce verbe parkuwa- pourrait se trouver dans le nom d'abstrait parkuyatar « purification » (voir les remarques de CHD P, 168). Le duplicat I se traduirait donc : « Il/elle l'a purifié. ».",
+"§ 14:T17": "Le duplicat I indique : « Donne cela à ces figurines ! »",
+"§ 15:T18": "Le duplicat I indique : « Je suis en train de tenir de la laine noire. »",
+"§ 21:24": "Inscrit sur des signes érasés.",
+"§ 21:25": "Le duplicat A indique : KAŠ=ya hūmante ANA NINDA.SIG p[er]an šipa[nt]i.",
+"§ 21:T19": "Voir à ce sujet CHD L-N, 235.",
+"§ 21:T20": "Le duplicat C indique : « Ensuite, elle fait une libation de bière devant les divinités. »",
+"§ 22:26": "Le duplicat C indique : n=at EGIR-pa lē tarnatteni.",
+"§ 22:T21": "Le duplicat C indique : « Ne le laissez plus (partir) ! »",
+"§ 23:27": "Le duplicat J indique : [… i]štapaškiten.",
+"§ 23:28": "Inscrit sur des signes érasés.",
+"§ 23:T22": "Le duplicat J indique : « Enfermez […] ! »",
+"§ 24:29": "Le duplicat A indique : Ù INA RAPŠI hamakzi. Le duplicat E indique : INA RAPŠI haman[ki].",
+"§ 24:T23": "Concernant le sens de : padumma- et celui de la variante INA RAPŠI apparaissant dans les duplicats A et E, voir CHD P, 247.",
+"§ 25:30": "D'après ma collation de la tablette.",
+"§ 26:31": "Le duplicat E ajoute : ŠA U4.2.KAM [… …]-ha.",
+"§ 26:T24": "Le duplicat E ajoute : « […] du deuxième jour ».",
+"§ 27:T25": "Le duplicat H indique « en céramique ».",
+"§ 28:32": "Le duplicat H ajoute : kezza kezziya.",
+"§ 28:33": "Inscrit sur des érasures.",
+"§ 28:T26": "Le duplicat H ajoute : « de part et d'autre ».",
+"§ 29:34": "Le duplicat H indique EN SISKUR à la place de UN-an.",
+"§ 29:35": "La fin de cette ligne, plusieurs signes ont été érasés.",
+"§ 29:36": "Un trait de paragraphe précède la ligne i 19'.",
+"§ 29:T27": "Le duplicat H indique « ce commanditaire du rituel » à la place de « cette personne ».",
+"§ 31:37": "Le duplicat C indique LÚ-aš à la place de {LÚ}UR.GI7-aš.",
+"§ 31:T28": "Le duplicat C indique « l'homme » à la place de « le chasseur ».",
+"§ 33:38": "Le duplicat I indique INA ZA.H[UM] GIR4 à la place de ANA 5 GAL GIR4.",
+"§ 33:39": "Les duplicats B et C indiquent : nu kuitta arhayan kinaizzi. Le duplicat I indique : […]x kuitta arha šieššaranzi.",
+"§ 33:40": "Le duplicat B indique : lahūwai.",
+"§ 33:41": "Le duplicat I indique : kuedaniya [ANA G]A.ZUM kitta.",
+"§ 33:42": "Les duplicats C et I indiquent : warapzi.",
+"§ 33:43": "Inscrit sur un signe érasé.",
+"§ 33:T29": "Les duplicats B, C et I indiquent « un remède ». D'après la description qui suit, il apparaît que « l'eau » ou « le remède » désigne cinq liquides répartis dans cinq coupes différentes.",
+"§ 33:T30": "Le duplicat I indique « dans un pichet » à la place de « dans cinq cruches ».",
+"§ 33:T31": "Les duplicats B et C indiquent : « Elle filtre chaque (élément) séparément. » Le duplicat I indique : « On filtre chaque (élément) séparément. »",
+"§ 33:T32": "Le duplicat B indique : « Elle verse ».",
+"§ 33:T33": "Le duplicat I indique : « Près de chaque coupe se trouve (quelque chose). »",
+"§ 33:T34": "Les duplicats C et I indique : « Elle baigne ».",
+"§ 34:44": "Les duplicats B et C indiquent : ANA {GIŠ}GA.ZUM šaliga.",
+"§ 34:45": "Le duplicat I indique : […]x memai.",
+"§ 34:46": "Le duplicat I indique : katta=wa=kan kīšāiddu […]x-piman alwanzatar hullātar […] idālun EME-an.",
+"§ 34:T35": "Les duplicats B et C indiquent : « Elle touche le peigne. »",
+"§ 34:T36": "Le duplicat I indique : « Qu'il/elle peigne l'ensorcellement […], l'infliction, […], la langue mauvaise ! »",
+"§ 36:47": "D'après la copie manuscrite. Cette section n'est plus visible sur la photographie de l'Académie de Mayence.",
+"§ 40':48": "Lecture Jakob-Rost 1972, 50.",
+"§ 40':T37": "La même expression šer anda ēp- se retrouve notamment dans le rituel de Maštigga contre des querelles domestiques, phrase n°107.",
+"§ 41':49": "Voir HED K, 298 pour des parallèles à cette expression",
+"§ 41':50": "Le duplicat H indique : nu=kan kī HUL-lu pedi […] uizzi.",
+"§ 41':T38": "Le duplicat H indique : « Ce mal ira dans un lieu [...]. »",
+"§ 42':51": "Le duplicat H omet memal.",
+"T1": "Mot à mot : « elles maintiennent soulevés »",
+"T2": "Le duplicat D indique : « Un (modèle) de panier en argile plein de langues d'argile ».",
+"T3": "Les duplicats D et F indiquent : « Elle (les) dispose un peu partout sur trois couvercles de la même manière. », ce qui fait plus sens que la version du duplicat A.",
+"T4": "Le duplicat D indique : « Toutes ces (autres choses) sont déposées en face d'elles et les langues d'argile sont déposées (au même endroit). »",
+"T5": "Le duplicat D indique : « La Vieille Femme brandit [face] à la divinité solaire un couvercle ensemble avec une figurine d'argile. »",
+"T6": "C'est-à-dire les langues mauvaises.",
+"T7": "La version G utilise un optatif, « qu'il porte cela sur son dos ! »",
+"T8": "Etant donné l'allusion faite à la matrice, il paraît clair qu'on ne fait allusion qu'à la sorcière dans ce passage.",
+"T9": "Pour la construction {LÚ}UR.GI7 LÚ, voir CHD P, 326.",
+"T10": "Le duplicat H indique haliyanz[i]? qui, d'après HW2 H, 36, serait une erreur pour hulaliya.",
+"T11": "Le duplicat H indique : « Maintenant, je suis en train de lui retirer (cela) de tous ses membres (à lui), le commanditaire du rituel. »",
+"T12": "Le duplicat H indique hali[yanzi?]. Voir 74.",
+"T13": "Le duplicat I indique : « elle traite ».",
+"T14": "Le duplicat I indique : « Divinité solaire, je suis en train de nettoyer ce mortel (en le frottant) avec [ce fil d'étoffe]. »",
+"T15": "Le duplicat I indique : « Toi, divinité solaire, nettoie-le (en le frottant) avec […] ! »",
+"T16": "Le duplicat I indique : n=an parkuwāit. Cette forme verbale n'est, à ma connaissance, pas analysée dans Jakob-Rost 1972 et manque dans le CHD P. D'après le contexte, un sens « purifier » serait préférable. C'est pourquoi je suggère qu'il s'agit de la 3e pers. sg. accompli du verbe parkuwa- que le CHD P, 161 traduit par « to clear or discharge ». Une trace du sens « purifier » pour ce verbe parkuwa- pourrait se trouver dans le nom d'abstrait parkuyatar « purification » (voir les remarques de CHD P, 168). Le duplicat I se traduirait donc : « Il/elle l'a purifié. ».",
+"T17": "Le duplicat I indique : « Donne cela à ces figurines ! »",
+"T18": "Le duplicat I indique : « Je suis en train de tenir de la laine noire. »",
+"T19": "Voir à ce sujet CHD L-N, 235.",
+"T20": "Le duplicat C indique : « Ensuite, elle fait une libation de bière devant les divinités. »",
+"T21": "Le duplicat C indique : « Ne le laissez plus (partir) ! »",
+"T22": "Le duplicat J indique : « Enfermez […] ! »",
+"T23": "Concernant le sens de : padumma- et celui de la variante INA RAPŠI apparaissant dans les duplicats A et E, voir CHD P, 247.",
+"T24": "Le duplicat E ajoute : « […] du deuxième jour ».",
+"T25": "Le duplicat H indique « en céramique ».",
+"T26": "Le duplicat H ajoute : « de part et d'autre ».",
+"T27": "Le duplicat H indique « ce commanditaire du rituel » à la place de « cette personne ».",
+"T28": "Le duplicat C indique « l'homme » à la place de « le chasseur ».",
+"T29": "Les duplicats B, C et I indiquent « un remède ». D'après la description qui suit, il apparaît que « l'eau » ou « le remède » désigne cinq liquides répartis dans cinq coupes différentes.",
+"T30": "Le duplicat I indique « dans un pichet » à la place de « dans cinq cruches ».",
+"T31": "Les duplicats B et C indiquent : « Elle filtre chaque (élément) séparément. » Le duplicat I indique : « On filtre chaque (élément) séparément. »",
+"T32": "Le duplicat B indique : « Elle verse ».",
+"T33": "Le duplicat I indique : « Près de chaque coupe se trouve (quelque chose). »",
+"T34": "Les duplicats C et I indique : « Elle baigne ».",
+"T35": "Les duplicats B et C indiquent : « Elle touche le peigne. »",
+"T36": "Le duplicat I indique : « Qu'il/elle peigne l'ensorcellement […], l'infliction, […], la langue mauvaise ! »",
+"T37": "La même expression šer anda ēp- se retrouve notamment dans le rituel de Maštigga contre des querelles domestiques, phrase n°107.",
+"T38": "Le duplicat H indique : « Ce mal ira dans un lieu [...]. »"
+}
+}

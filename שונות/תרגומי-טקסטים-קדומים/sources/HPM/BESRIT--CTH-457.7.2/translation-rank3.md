@@ -24,9 +24,9 @@ Licence: CC BY-SA 4.0.
 **13** sie essen nicht von dem [erst]klassigen Sche[mel];
 **14** sie trinken nicht aus dem [erst]klassigen Becher;
 **15** sie essen nicht das [gut]e Essen;
-**16** sie trinken [ni]cht mein1 gutes Getränk;
+**16** sie trinken [ni]cht mein gutes Getränk;
 **17** sie es[sen] Klumpen Schlamm;
-**18** sie [trink]en schlammige Wasser2.
+**18** sie [trink]en schlammige Wasser.
 
 ## § 3
 

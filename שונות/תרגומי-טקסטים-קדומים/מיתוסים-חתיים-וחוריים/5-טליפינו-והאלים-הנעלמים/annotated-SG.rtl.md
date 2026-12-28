@@ -165,7 +165,7 @@
 - **פירוק:** `MUNUS-za` – "woman", nom.-erg. ("האשה"); `ANA {d}IM` ("אל אֵל הַסְּעָרָה").
 
 ### 1:28
-`[ ... ] ⸢ḪUR.SAG⸣ [ ... kw]in šagain iya[nzi]2`
+`[ ... ] ⸢ḪUR.SAG⸣ [ ... kw]in šagain iya[nzi]`
 > […] ההר […] [איזה] אות עושים?
 - **פירוק:** `ḪUR.SAG` ("ההר"); `kw]in` – kui- "which", acc. ("[איזה]"); `šagain` – šakai- "sign, omen", acc. ("אות"); `iya[nzi]` – iya- "make", pres. 3pl ("עושים").
 - **הערות:** "אות" – *šakai-*, הסימן או האות המבשר (כבנבואות החתיות); השאלה חוזרת ב־1:39.
@@ -542,7 +542,7 @@
 - **פירוק:** `{d}IM-aš` ("אֵל הַסְּעָרָה"); `ḫaḫḫimmi` – dat. ("אל קִפָּאוֹן"); `[tar(a)škezz]i` ("[אומר]").
 
 ### 1:97
-`kišširaš9=miš=wa GAL-riya anda dame[nkanza]`
+`kišširaš=miš=wa GAL-riya anda dame[nkanza]`
 > "ידי – בתוך הכוס צמודה,
 - **פירוק:** `kišširaš=miš=wa` – keššar- "hand" + =miš "my" ("ידי"); `GAL-riya anda` – "in the cup" ("בתוך הכוס"); `dame[nkanza]` – damenk- "attach, stick", part. ("צמודה": the stem preserved).
 
@@ -552,7 +552,7 @@
 - **פירוק:** `[GÌR{MEŠ}]-YA` – "my feet" ("[רגליי]"); `damenker` – damenk-, pret. 3pl ("נצמדו"; HPM "haben sich festgeklebt").
 
 ### 1:99
-`takku=wa kūšš=a GÌR{MEŠ}-uš ŠU{ḪI.A}-u[š anda? ēpši?]10`
+`takku=wa kūšš=a GÌR{MEŠ}-uš ŠU{ḪI.A}-u[š anda? ēpši?]`
 > אם גם את הרגליים האלה, את הידיים [תתפוס?] –
 - **פירוק:** `takku=wa` ("אם", F1); `kūšš=a` – kā-, acc. pl. + =a ("גם … האלה"); `GÌR{MEŠ}-uš` ("את הרגליים"); `ŠU{ḪI.A}-u[š` ("את הידיים"); `[anda? ēpši?]` ("[תתפוס?]").
 
@@ -571,7 +571,7 @@
 - **פירוק:** `[ḫaḫḫimaš]` ("[קִפָּאוֹן]"); `{d}IM-ni` ("אל אֵל הַסְּעָרָה"); `tar(a)škezzi` ("אומר").
 
 ### 1:102
-`autti=wa DUMU{MEŠ}-aš=maš11 [ ... ]`
+`autti=wa DUMU{MEŠ}-aš=maš [ ... ]`
 > "אתה רואה […] לבניי? […]
 - **פירוק:** `autti=wa` – au(š)- "see", pres. 2sg ("אתה רואה"); `DUMU{MEŠ}-aš=maš` – "children", d.-l. pl. + a possessive ("לבניי?"; HPM "meinen Kindern").
 
@@ -713,7 +713,7 @@
 - **פירוק:** `DINGIR{MEŠ}-aš uddār` ("דברי הָאֵלִים"); `pāi[ddu]` – pai- "go", imp. 3sg ("ילכו": the stem preserved).
 
 ### 1:128
-`[tar]naz=miš=a ma(n)=wā15`
+`[tar]naz=miš=a ma(n)=wā`
 > [ו*מנתי*] – כיצד (היא)?"
 - **פירוק:** `[tar]naz=miš=a` – tarnatt- "ration, allotment" + =miš "my" + =a ("[ו*מנתי*]"); `ma(n)=wā` – "how?" ("כיצד (היא)"; HPM "wie (ist sie)?").
 
@@ -826,8 +826,8 @@
 
 ### 1:146
 `ANA 2 {GIŠ}BANŠUR=ma ištarna 9 NINDA.GUR4.RA GAL INA {GIŠ}MA.SÁ.AB d[āi]`
-> ואילו על השולחן השני – באמצע – תשעה לחמים עבים גדולים בסל שָׂמָה,
-- **פירוק:** `ANA 2 {GIŠ}BANŠUR=ma ištarna` – "on the second table, in the middle" + =ma ("ואילו על השולחן השני – באמצע"; HPM; our draft `בין שני השולחנות`); `9 NINDA.GUR4.RA GAL` ("תשעה לחמים עבים גדולים"); `INA {GIŠ}MA.SÁ.AB` – Akk. masabbu "basket" ("בסל"); `d[āi]` ("שָׂם").
+> ואילו על השולחן השני – באמצע – תשעה לחמים עבים גדולים בסלסלה שָׂמָה,
+- **פירוק:** `ANA 2 {GIŠ}BANŠUR=ma ištarna` – "on the second table, in the middle" + =ma ("ואילו על השולחן השני – באמצע"; HPM; our draft `בין שני השולחנות`); `9 NINDA.GUR4.RA GAL` ("תשעה לחמים עבים גדולים"); `INA {GIŠ}MA.SÁ.AB` – Akk. masabbu "basket" ("בסלסלה"); `d[āi]` ("שָׂם").
 
 ### 1:147
 `šerr=a=ššan EMṢU GA.KIN.AG=ya dāi`

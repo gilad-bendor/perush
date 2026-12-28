@@ -15,7 +15,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **3** `[ ... ]-pat? pai[zz]i?`
   - A Vs. I 3': `[ (_) ]x-⸢pát?⸣ pa-i[z?-z]i?`
 **4** `[ ...? ] zatran t[al- ... ] ḫaliyazi`
-  - A Vs. I 3': `za-at1-ra-an t[al?- ... ] ḫa-⸢li⸣-ya-zi`
+  - A Vs. I 3': `za-at-ra-an t[al?- ... ] ḫa-⸢li⸣-ya-zi`
 **5** `n=an gi[mra- ... ]`
   - A Vs. I 4': `na-an gi-i[m-ra- ... ] ¬¬¬`
 
@@ -43,7 +43,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **14** `nu=kan paḫḫur war-[ ... ]`
   - A Vs. I 11': `nu-kán pa-aḫ-ḫur wa-ar-x[ ... ]`
 **15** `nu NINDA-aš waršula-[ ... ]`
-  - A Vs. I 12': `nu NINDA-aš2 wa-ar-šu-⸢la⸣-[ ... ]`
+  - A Vs. I 12': `nu NINDA-aš wa-ar-šu-⸢la⸣-[ ... ]`
 **16** `[ ...? ] ā(n)daš NINDA-aš wa[ršula?- ... ]`
   - A Vs. I 12': `[ ... ] a-a-da-aš NINDA-aš wa-[ar-šu-la?- ... ]`
 **17** `n=at uwanzi? [ ...? ]`
@@ -84,6 +84,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. I 24': `⸢na⸣-ak-ki-i ŠUM-an-ma-d[u?-za? ... ]`
 **32** `[ ... ]-ni? {URU}itlaš UR[U-aš ... ]`
   - A Vs. I 25': `[ ... ]x-⸢ni?⸣ {URU}it-la-aš UR[U-aš ... ] ¬¬¬`
+  - ? : `Vs. I bricht ab.`
 
 ## § 6''
 
@@ -125,9 +126,9 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 
 ## § 8''
 
-**45** `5-an zandanatar3 šarā[ ... ]`
+**45** `5-an zandanatar šarā[ ... ]`
   - A Rs. IV 8': `5-an za-an-da-na-tar ša-ra-a[ ... ]`
-**46** `[ ... ] ambaššin zatraš4[ ... ]`
+**46** `[ ... ] ambaššin zatraš[ ... ]`
   - A Rs. IV 8': `[ ... ] am-ba-aš-ši-in za-at-ra-aš[ ... ]`
 **47** `nu {d}ulluya ŠU-an šar[ā ēpta?]`
   - A Rs. IV 10': `nu {d}ul-lu-ya ŠU-an ša-r[a-a ... ]`
@@ -151,7 +152,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **55** `6-an zandanatar šar[ā ... ]`
   - A Rs. IV 17': `⸢6?⸣-an za-an-da-na-tar ša-r[a-a ... ]`
 **56** `ambaššin anapāš[ ... ]`
-  - A Rs. IV 18': `⸢am⸣-ba-aš-ši-en a-na-pa-a-aš5[ ... ]`
+  - A Rs. IV 18': `⸢am⸣-ba-aš-ši-en a-na-pa-a-aš[ ... ]`
 **57** `[ ... ] šarā ēpt[a]`
   - A Rs. IV 19': `[ (_) ]x-x ša-ra-a e-ep-t[a]`
 **58** `[ ... ] {d}[ ... ]`

@@ -69,7 +69,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **21** `É.DINGIR{MEŠ}=ya šarwaer`
   - A2 Vs. 3': `É.DINGIR{MEŠ}-ya ša-ar-wa!-er`
 **22** `URU{ḪI.A}=m[a] ŠA {d}newašai[l] šanḫeškanzi`
-  - A2 Vs. 3': `URU{ḪI.A}-m[a?] ŠA!? {d}ne-wa-ša-i[l?] ša-an-ḫe-eš-kán-zi1 ¬¬¬`
+  - A2 Vs. 3': `URU{ḪI.A}-m[a?] ŠA!? {d}ne-wa-ša-i[l?] ša-an-ḫe-eš-kán-zi ¬¬¬`
 
 ## § 8''
 
@@ -130,3 +130,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A3 Vs. 11': `[ _ _ ] NINDA.GUR4.RA A-DAM-MA-ya ME-aš`
 **43** `n=at p[angawi pāiš]`
   - A3 Vs. 11': `na-at p[a-an-ga-u-i _ _ _ ] ¬¬¬`
+  - ? : `Text bricht ab.`

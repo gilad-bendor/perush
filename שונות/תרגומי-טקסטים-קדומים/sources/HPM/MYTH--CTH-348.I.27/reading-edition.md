@@ -11,19 +11,19 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **1** `[ ... ]`
   - A 1': `[ ... ]x[ ... ]`
 **2** `[ ... ]-tat`
-  - A 2': `[ ... ]x-ta-⸢at⸣1`
+  - A 2': `[ ... ]x-ta-⸢at⸣`
 **3** `n=a-[ ... ]`
-  - A 2': `na-2[ ... ]`
+  - A 2': `na-[ ... ]`
 **4** `[ ... MU]Š{ḪI.A}? šammanaz[ ... ]`
-  - A 3': `[ ... MU]Š?⸢{ḪI⸣}.A ša-am-ma-na-az3[ ... ]`
-**5** `[ ... ku]ttaz lalawan-[ ...4 arḫa wiy]a[t]`
+  - A 3': `[ ... MU]Š?⸢{ḪI⸣}.A ša-am-ma-na-az[ ... ]`
+**5** `[ ... ku]ttaz lalawan-[ ... arḫa wiy]a[t]`
   - A 4': `[ ... ku-u]t-ta-az la-la-wa-an-[ ... ] [u-i-y]a-a[t]`
 **6** `[ ... ]-az {GIŠ}GAG-za ḫuwimpa[z ... arḫa w]iya[t]`
   - A 5': `[ _ _ _ ]x-az {GIŠ}GAG-za ḫu-u-im-pa-[az ... ] [ ... u]-⸢i-ya⸣-a[t]`
 **7** `[ ... ]-naza=ma=kan ḫantezziya[za ... -e]r?`
   - A 6': `[ _ _ _ ]x-⸢na-za-ma-kán⸣ ḫa-an-⸢te⸣-ez-⸢zi-ya⸣-[za ... ] [ ... -e]r?`
 **8** `par[ā ...-m]a? azūpankuš? IŠTU GI[Š ... ]`
-  - A 7': `pa-r[a-a _ _ (_) -m]a? a-zu-u-⸢pa-an-ku?⸣-[u]š IŠ-TU GI[Š5 ... ]`
+  - A 7': `pa-r[a-a _ _ (_) -m]a? a-zu-u-⸢pa-an-ku?⸣-[u]š IŠ-TU GI[Š ... ]`
 **9** `[{URU}kum]miyaz=m[a kwiē]š {GIŠ}AB{MEŠ}-uš aranteš e[šer]`
   - A 8': `[{URU}kum]-mi-ya-⸢az⸣-m[a ku-i-e-e]š {GIŠ}AB{MEŠ}-uš a-ra-an-te-eš ⸢e⸣-[šir]`
 **10** `[n=aš=ka]n anda ⸢ištapper⸣`
@@ -63,7 +63,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **24** `[ ... -z]i?`
   - A 21': `[ ... -z]i?`
 **25** `ni-[ ... ]-a 1-anki [ ... ]`
-  - A 21': `ni-x[ _ _ ]-a 1-⸢an-ki⸣6 [ ... ]`
+  - A 21': `ni-x[ _ _ ]-a 1-⸢an-ki⸣ [ ... ]`
 **26** `[ ... ] ⸢EZEN4⸣ [ ...]-šitar? [ ... ]`
   - A 22': `[ ... ]x ⸢EZEN4⸣ x[ _ _ ]x-⸢ši?-tar⸣ x[ ... ]`
 **27** `[ ... ]{MEŠ}-ni[ ... ]`

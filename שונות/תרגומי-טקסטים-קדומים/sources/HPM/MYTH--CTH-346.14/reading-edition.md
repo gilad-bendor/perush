@@ -23,7 +23,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **7** `[ ... ]-anza IŠTU É [ ... ]`
   - A 5': `[ ... ]x-an-za IŠ-TU É [ ... ]`
 **8** `[ ... {URU}ku]mmiya? URU-ri an[da? ... ]`
-  - A 6': `[ ... {URU}?ku]m?-mi-ya1 URU-ri an-[da? ... ]`
+  - A 6': `[ ... {URU}?ku]m?-mi-ya URU-ri an-[da? ... ]`
 **9** `[ ... ] IGI-anda aušt[a?]`
   - A 7': `[ ... ]x IGI-an-da ⸢a-uš?⸣-t[a]`
 **10** `[ ... ]`

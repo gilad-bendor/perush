@@ -9,7 +9,7 @@
 ## CTH 374, § 1′ – (שבר)
 
 ### 1
-`[ ... aruwan]un1`
+`[ ... aruwan]un`
 > [… השתחוויתי].
 - **פירוק:** `aruwan]un` – aruwai- "bow", pret. 1sg, the stem restored ("[השתחוויתי]"; 1 is HPM's footnote).
 - **תרגומים:** HPM: "[Hier (vor) dir] habe ich[, der König, mich verneig]t".
@@ -23,7 +23,7 @@
 ## CTH 374, § 2′ – מקור האור
 
 ### 3
-`[ … t]aknāšš=a3 [ … ] {d}UTU-uš lal[ukimaš]`
+`[ … t]aknāšš=a [ … ] {d}UTU-uš lal[ukimaš]`
 > […] והארץ […] אֵל הַשֶּׁמֶשׁ, מקור האור.
 - **פירוק:** `t]aknāšš=a` – tekan, gen. + =a ("והארץ"; 3 is HPM's footnote); `{d}UTU-uš` ("אֵל הַשֶּׁמֶשׁ"); `lal[ukimaš]` – lalukima- "source of light" ("מקור האור"; the ending restored).
 - **נוסחים:** ≈ SH 14 (`בהיקף השמים והארץ אתה עצמך, אֵל הַשֶּׁמֶשׁ, מקור האור.`).
@@ -32,7 +32,7 @@
 ## CTH 374, § 3′ – עורך החובה והמנהג
 
 ### 4
-`[{d}UTU]-e4 šarku LUGAL-ue [D]UMU {d}NIN.GAL [i]š[ḫ]iūl šaklai[n … {d}UTU-u]š ḫanteškeši`
+`[{d}UTU]-e šarku LUGAL-ue [D]UMU {d}NIN.GAL [i]š[ḫ]iūl šaklai[n … {d}UTU-u]š ḫanteškeši`
 > [אֵל הַשֶּׁמֶשׁ], המלך הרם, בן נִינְגַּל – את החובה ואת המנהג [… אֵל הַשֶּׁמֶשׁ] עורך.
 - **פירוק:** `[{d}UTU]-e` – voc., restored ("[אֵל הַשֶּׁמֶשׁ]"; 4 is HPM's footnote); `šarku LUGAL-ue` ("המלך הרם"); `[D]UMU {d}NIN.GAL` ("בן נִינְגַּל"); `[i]š[ḫ]iūl` – išḫiul "obligation" ("את החובה"); `šaklai[n` – šaklai- "custom", acc. ("ואת המנהג"); `{d}UTU-u]š` – restored ("[אֵל הַשֶּׁמֶשׁ]"); `ḫanteškeši` – ḫandai- "arrange", iter. pres. 2sg ("עורך"; SH 15).
 - **נוסחים:** ≈ SH 15 (`… את המנהג ואת החובה של יושבי הארץ אתה עצמך עורך.`) – כאן החובה לפני המנהג.
@@ -44,7 +44,7 @@
 - **נוסחים:** ≈ SH 16 (`… בין הָאֵלִים אתה עצמך *המטופח*.`) – כאן "בתוך הארץ".
 
 ### 6
-`{d}UTU-uš <ḫa-an-da-an-za>6 DINGIR-uš zik`
+`{d}UTU-uš <ḫa-an-da-an-za> DINGIR-uš zik`
 > אֵל הַשֶּׁמֶשׁ, אֵל ⟨ישר⟩ – אתה.
 - **פירוק:** `{d}UTU-uš` ("אֵל הַשֶּׁמֶשׁ"); `<ḫa-an-da-an-za>` – ḫandant- "just", omitted by the scribe ("⟨ישר⟩"; 6 is HPM's footnote); `DINGIR-uš` ("אֵל"); `zik` ("אתה").
 - **נוסחים:** ≈ SH 3 (`אתה עצמך אֵל ישר.`).
@@ -52,7 +52,7 @@
 ## CTH 374, § 4′ – אב ואם לכל הארצות
 
 ### 7
-`[ ... t]uk=pat7 {d}UTU-i piyan`
+`[ ... t]uk=pat {d}UTU-i piyan`
 > […] לך עצמך, אֵל הַשֶּׁמֶשׁ, ניתן.
 - **פירוק:** `t]uk=pat` ("לך עצמך"; 7 is HPM's footnote); `{d}UTU-i` ("אֵל הַשֶּׁמֶשׁ"); `piyan` – pai-, part. ("ניתן").
 - **נוסחים:** ≈ SH 17 (`קשר עז – לך עצמך ניתן.`).
@@ -72,7 +72,7 @@
 ## CTH 374, § 5′ – ארבע הפינות בידו
 
 ### 10
-`[ … KUR]-e8 4 ḫalḫaltūmar tuk=pat kiššari=tti [ … ]`
+`[ … KUR]-e 4 ḫalḫaltūmar tuk=pat kiššari=tti [ … ]`
 > […] את ארבע פינות [הארץ] לך עצמך, בידך, […]
 - **פירוק:** `KUR]-e` – utne-, restored ("[הארץ]"; 8 is HPM's footnote); `4 ḫalḫaltūmar` ("את ארבע פינות"); `tuk=pat` ("לך עצמך"); `kiššari=tti` ("בידך").
 - **נוסחים:** ≈ SH 20.
@@ -98,7 +98,7 @@
 ## CTH 374, § 6′ – מנחת האלים
 
 ### 14
-`[ … SÍSK]UR9 {d}UTU-uš [ … ]`
+`[ … SÍSK]UR {d}UTU-uš [ … ]`
 > […] [מנחת …] אֵל הַשֶּׁמֶשׁ […]
 - **פירוק:** `SÍSK]UR` – restored ("[מנחת]"; 9 is HPM's footnote); `{d}UTU-uš` ("אֵל הַשֶּׁמֶשׁ").
 - **נוסחים:** ≈ SH 24.
@@ -112,7 +112,7 @@
 ## CTH 374, § 7′ – דלת השמים
 
 ### 16
-`[ … ] {GIŠ}IG10 āppa tuk=pat {d}UTU-i [ḫaškanz]i`
+`[ … ] {GIŠ}IG āppa tuk=pat {d}UTU-i [ḫaškanz]i`
 > […] את דלת […] בחזרה לך עצמך, אֵל הַשֶּׁמֶשׁ, [פותחים],
 - **פירוק:** `{GIŠ}IG` ("את דלת"; 10 is HPM's footnote); `āppa` ("בחזרה"); `tuk=pat` ("לך עצמך"); `{d}UTU-i` ("אֵל הַשֶּׁמֶשׁ"); `[ḫaškanz]i` – restored ("[פותחים]").
 - **נוסחים:** ≈ SH 26.
@@ -126,7 +126,7 @@
 ## CTH 374, § 8′ – האלים כפופים
 
 ### 18
-`[ … ne]pišaš11 taknāšš=a DINGIR{MEŠ}-eš tuk=pat [{d}U]TU-i kattan kanenanteš`
+`[ … ne]pišaš taknāšš=a DINGIR{MEŠ}-eš tuk=pat [{d}U]TU-i kattan kanenanteš`
 > […] ואֵלֵי השמים והארץ – לך עצמך, אֵל הַשֶּׁמֶשׁ, תחתיך, כפופים.
 - **פירוק:** `ne]pišaš` ("השמים"; 11 is HPM's footnote); `taknāšš=a` ("והארץ"); `DINGIR{MEŠ}-eš` ("ואֵלֵי"); `tuk=pat` ("לך עצמך"); `[{d}U]TU-i` ("אֵל הַשֶּׁמֶשׁ"); `kattan` ("תחתיך"); `kanenanteš` ("כפופים").
 - **נוסחים:** = SH 28–29 בשורה אחת.
@@ -134,7 +134,7 @@
 ## CTH 374, § 9′ – האלים משתחווים
 
 ### 19
-`[kwi]tt=a12 {d}UTU-uš memiškeši`
+`[kwi]tt=a {d}UTU-uš memiškeši`
 > וכל אשר אתה, אֵל הַשֶּׁמֶשׁ, אומר –
 - **פירוק:** = SH 30 (12 is HPM's footnote).
 
@@ -147,7 +147,7 @@
 ## CTH 374, § 10′ – אב ואם ליתום
 
 ### 21
-`{d}UTU-uš13 kurimmaš wannumiyašš=a attaš annaš zik`
+`{d}UTU-uš kurimmaš wannumiyašš=a attaš annaš zik`
 > אֵל הַשֶּׁמֶשׁ, של היתום והגלמוד – אב ואם אתה.
 - **פירוק:** `{d}UTU-uš` ("אֵל הַשֶּׁמֶשׁ"; 13 is HPM's footnote); `kurimmaš` – kurimma- "orphan", gen. ("של היתום"; SH 32); `wannumiyašš=a` – wannumiya- "solitary, bereaved", gen. + =a ("והגלמוד"); `attaš annaš zik` ("אב ואם אתה").
 - **נוסחים:** ≈ SH 32 (`אֵל הַשֶּׁמֶשׁ, של האדם העשוק והיתום – אב ואם אתה.`).
@@ -156,13 +156,13 @@
 ## CTH 374, § 11′ – הפיצוי ליתום; הזריחה
 
 ### 22
-`[ … ] {d}UTU14 kurimmaš dammešḫantašš=a antuḫšaš k[attawa]tar zik {d}UTU-uš šarninkiškeši`
+`[ … ] {d}UTU kurimmaš dammešḫantašš=a antuḫšaš k[attawa]tar zik {d}UTU-uš šarninkiškeši`
 > […] אֵל הַשֶּׁמֶשׁ, את [קובלנת] האדם היתום והעשוק אתה, אֵל הַשֶּׁמֶשׁ, מפצה.
 - **פירוק:** `{d}UTU` ("אֵל הַשֶּׁמֶשׁ"; 14 is HPM's footnote); `kurimmaš dammešḫantašš=a antuḫšaš` ("האדם היתום והעשוק"); `k[attawa]tar` – restored ("את [קובלנת]"); `zik` ("אתה"); `šarninkiškeši` ("מפצה"; P2).
 - **נוסחים:** ≈ SH 33 (`… אתה עצמך, אֵל הַשֶּׁמֶשׁ, מפצה.`).
 
 ### 23
-`mān=ašt[a15 ... karūwar]iwar [ … ] {d}UTU-uš nēpišaz šarā ūp[zi]`
+`mān=ašt[a ... karūwar]iwar [ … ] {d}UTU-uš nēpišaz šarā ūp[zi]`
 > כאשר […] [עם שחר] […] אֵל הַשֶּׁמֶשׁ מן השמים זורח מעלה,
 - **פירוק:** `mān=ašt[a` ("כאשר"; 15 is HPM's footnote); `karūwar]iwar` – restored ("[עם שחר]"); `{d}UTU-uš` ("אֵל הַשֶּׁמֶשׁ"); `nēpišaz` ("מן השמים"); `šarā` ("מעלה"); `ūp[zi]` ("זורח").
 - **נוסחים:** ≈ SH 34.
@@ -176,7 +176,7 @@
 ## CTH 374, § 12′ – דין הכלב והחזיר
 
 ### 25
-`nu16 ŠA UR.GI7 [Š]A ŠAḪ ḫanneššar zik [ḫ]annatta`
+`nu ŠA UR.GI7 [Š]A ŠAḪ ḫanneššar zik [ḫ]annatta`
 > ואת דין הכלב והחזיר אתה דן.
 - **פירוק:** `nu` ("ו"; 16 is HPM's footnote); `ŠA UR.GI7 [Š]A ŠAḪ` – "of the dog, of the pig" ("הכלב והחזיר"); `ḫanneššar` ("את דין"); `zik` ("אתה"); `[ḫ]annatta` – ḫanna-, pres. 2sg mid. ("דן").
 - **נוסחים:** ≈ SH 36 (`ודין הכלב והחזיר נדון,`) – כאן בגוף שני.
@@ -184,7 +184,7 @@
 ## CTH 374, § 13′ – דין הבהמות ודין האדם הרע
 
 ### 26
-`šuppalann=a18 ḫannešša iššit kwi[ē]š UL memiškanz[i]`
+`šuppalann=a ḫannešša iššit kwi[ē]š UL memiškanz[i]`
 > וגם דין הבהמות, אשר בפה אינן אומרות (דבר) –
 - **פירוק:** = SH 37 (18 is HPM's footnote).
 
@@ -202,7 +202,7 @@
 ## CTH 374, § 14′ – האדם שהאלים זועמים עליו
 
 ### 29
-`antuḫša[nn=a]=z20 kwin DINGIR{MEŠ} šānzi`
+`antuḫša[nn=a]=z kwin DINGIR{MEŠ} šānzi`
 > וגם אדם אשר הָאֵלִים זועמים עליו
 - **פירוק:** = SH 40 (20 is HPM's footnote).
 
@@ -220,7 +220,7 @@
 ## CTH 374, § 15′ – "ואותי, את המלך, אתה סועד"
 
 ### 32
-`ammug=a21 L[UGAL-un] {d}UTU-u[š l]uluwaiši`
+`ammug=a L[UGAL-un] {d}UTU-u[š l]uluwaiši`
 > ואותי, [את המלך], אֵל הַשֶּׁמֶשׁ, אתה סועד.
 - **פירוק:** `ammug=a` – "me" + =a ("ואותי"; 21 is HPM's footnote); `L[UGAL-un]` – restored ("[את המלך]"); `{d}UTU-u[š` ("אֵל הַשֶּׁמֶשׁ"); `l]uluwaiši` – luluwai- "support", pres. 2sg ("אתה סועד"; SH 44).
 - **נוסחים:** ≈ SH 44 (`וגם את בן־האדם הזה, עבדך, אֵל הַשֶּׁמֶשׁ, סעוד!`) – כאן המלך, ובהווה.
@@ -240,7 +240,7 @@
 ## CTH 374, § 16′ – הארבעה
 
 ### 35
-`[n]u22 mieyawu[š … {d}UT]U-uš tūr[iyan … ]`
+`[n]u mieyawu[š … {d}UT]U-uš tūr[iyan … ]`
 > ואת הארבעה […] אֵל הַשֶּׁמֶשׁ רתמת […]
 - **פירוק:** `mieyawu[š` ("ואת הארבעה"; 22 is HPM's footnote); `{d}UT]U-uš` ("אֵל הַשֶּׁמֶשׁ"); `tūr[iyan` ("רתמת").
 - **נוסחים:** ≈ SH 47.
@@ -248,7 +248,7 @@
 ## CTH 374, § 17′ – (שבר) התבואה לארבעה
 
 ### 36
-`[n]u=šmaš23 kāš[a ... ]`
+`[n]u=šmaš kāš[a ... ]`
 > ולהם, הנה, […]
 - **פירוק:** `[n]u=šmaš` ("ולהם"; 23 is HPM's footnote); `kāš[a` ("הנה").
 - **נוסחים:** ≈ SH 48.
@@ -262,7 +262,7 @@
 ## CTH 374, § 18′ – "שמע אותי"
 
 ### 38
-`[n]u24 kwitman miyawē[š=te]š ḫalkin k[arippanzi]`
+`[n]u kwitman miyawē[š=te]š ḫalkin k[arippanzi]`
 > וכל עוד הארבעה שלך את התבואה [זוללים],
 - **פירוק:** כמו SH 50 (24 is HPM's footnote); `k[arippanzi]` – restored ("[זוללים]").
 
@@ -280,7 +280,7 @@
 ## CTH 374, § 19′ – (שבר) ארבע הפינות
 
 ### 41
-`[ … ḫa]lḫaldum[arri … ]27`
+`[ … ḫa]lḫaldum[arri … ]`
 > […] הפינות […]
 - **פירוק:** `ḫa]lḫaldum[arri` ("הפינות"; 27 is HPM's footnote).
 - **נוסחים:** ≈ SH 54.
@@ -288,7 +288,7 @@
 ## CTH 374, § 20″ – האימות והבהלות
 
 ### 42
-`[ZA]G-a[z=t]e[t]28 naḫšar[att]eš [ḫuyant]eš`
+`[ZA]G-a[z=t]e[t] naḫšar[att]eš [ḫuyant]eš`
 > מימינך – אימות [רצות],
 - **פירוק:** `[ZA]G-a[z=t]e[t]` ("מימינך"; 28 is HPM's footnote); `naḫšar[att]eš` ("אימות"); `[ḫuyant]eš` – restored ("[רצות]").
 - **נוסחים:** ≈ SH 55.
@@ -301,7 +301,7 @@
 ## CTH 374, § 21″ – בּוּנֶנֶה ומִישָׁרוּ
 
 ### 44
-`{d}BUNENE30 SUKKAL-KA kunnaz=tet iyatta`
+`{d}BUNENE SUKKAL-KA kunnaz=tet iyatta`
 > בּוּנֶנֶה, וזירך, מימינך מתקדם,
 - **פירוק:** `{d}BUNENE` ("בּוּנֶנֶה"; 30 is HPM's footnote); `SUKKAL-KA` ("וזירך"); `kunnaz=tet` – kunna- "right", abl. + =tet ("מימינך"); `iyatta` ("מתקדם").
 - **נוסחים:** ≈ SH 60 (`ובּוּנֶנֶה, וזירך, מימינך מתקדם,`).
@@ -335,7 +335,7 @@
 - **נוסחים:** ≈ KZ 60 (`ואֵלִי, אשר לי חולי נתן,`).
 
 ### 49
-`nu=ššan31 DINGIR-LIM apāš mān nēpiši mān=aš taknī`
+`nu=ššan DINGIR-LIM apāš mān nēpiši mān=aš taknī`
 > בין שהָאֵל ההוא בשמים, בין שהוא בארץ –
 - **פירוק:** = SH 71 (31 is HPM's footnote).
 
@@ -347,7 +347,7 @@
 ## CTH 374, § 24″ – "לך, ואמור לו"
 
 ### 51
-`nu33 īt ANA DINGIR-LIM apēdani mēmi`
+`nu īt ANA DINGIR-LIM apēdani mēmi`
 > לֵךְ, ואֶל הָאֵל ההוא אמור:
 - **פירוק:** `nu` ("ו"; 33 is HPM's footnote); `īt` ("לֵךְ"); `ANA DINGIR-LIM apēdani` ("אֶל הָאֵל ההוא"); `mēmi` – memai-, imp. 2sg ("אמור").
 - **נוסחים:** ≈ SH 73.
@@ -389,7 +389,7 @@
 ## CTH 374, § 26″ – התַּגָּר ומאזני המרמה
 
 ### 57
-`{LÚ}DAM.GÀR36 LÚ-iš {d}UTU-i kattan GIŠ.ÉRIN ḫarzi`
+`{LÚ}DAM.GÀR LÚ-iš {d}UTU-i kattan GIŠ.ÉRIN ḫarzi`
 > התַּגָּר, האיש, תחת אֵל הַשֶּׁמֶשׁ את המאזניים מחזיק,
 - **פירוק:** `{LÚ}DAM.GÀR` ("התַּגָּר"; 36 is HPM's footnote); `LÚ-iš` ("האיש"); `{d}UTU-i kattan` ("תחת אֵל הַשֶּׁמֶשׁ"; SH 141); `GIŠ.ÉRIN` – "scales" ("את המאזניים"); `ḫarzi` ("מחזיק").
 - **נוסחים:** ≈ KZ 80 (`וגם התַּגָּר, האיש, לאֵל הַשֶּׁמֶשׁ את המאזניים מחזיק –`) – כאן *kattan*, כמו SH 141.
@@ -408,7 +408,7 @@
 ## CTH 374, § 27″ – הבית שנעשה בית של מצוקה
 
 ### 60
-`nu38 É-YA pittuliyaš É-YA kīšat`
+`nu É-YA pittuliyaš É-YA kīšat`
 > וביתי – בית של מצוקה, ביתי, נעשה.
 - **פירוק:** `nu` ("ו"; 38 is HPM's footnote); `É-YA` ("ביתי"); `pittuliyaš É-YA` – "my house of anguish" ("בית של מצוקה, ביתי"); `kīšat` ("נעשה").
 - **נוסחים:** ≈ KZ 83.
@@ -416,7 +416,7 @@
 ## CTH 374, § 28″ – הנפש הנוטפת
 
 ### 61
-`[ … pitt]uliškemi40`
+`[ … pitt]uliškemi`
 > […] במצוקה אני.
 - **פירוק:** `pitt]uliškemi` – pittuliya- "be anxious", iter. pres. 1sg ("במצוקה אני"; 40 is HPM's footnote).
 
@@ -430,7 +430,7 @@
 ## CTH 374, § 29″ – "החולי רב עליי"
 
 ### 63
-`nu41 MU-ti mēniaš armalaš maḫḫan`
+`nu MU-ti mēniaš armalaš maḫḫan`
 > וכמו חולה בשנה, במהלכה –
 - **פירוק:** = KZ 85 (41 is HPM's footnote).
 
@@ -446,7 +446,7 @@
 - **פירוק:** `nu=mu=ššan` ("ועליי"); `inan` ("החולי"); `makkešta` ("רב"; SH 148).
 
 ### 66
-`n=at tuk {d}UTU-i42 memiškemi`
+`n=at tuk {d}UTU-i memiškemi`
 > ואותו לך, אֵל הַשֶּׁמֶשׁ, אני אומר.
 - **פירוק:** `n=at` ("ואותו"); `tuk {d}UTU-i` ("לך, אֵל הַשֶּׁמֶשׁ"; 42 is HPM's footnote); `memiškemi` ("אני אומר").
 - **נוסחים:** ≈ SH 149, KZ 88 (`ואותו לאֵלִי, לך, אני אומר.`) – כאן הנמען אֵל הַשֶּׁמֶשׁ.
@@ -454,7 +454,7 @@
 ## CTH 374, § 30″ – בלילה, במשכבי
 
 ### 67
-`[na]mma=mu=ššan43 išpanti šašti=mi šanizziš t[ešḫaš nat]ta ēpzi`
+`[na]mma=mu=ššan išpanti šašti=mi šanizziš t[ešḫaš nat]ta ēpzi`
 > עוד – בלילה, במשכבי, [שינה] נעימה [אינה] תופסת אותי.
 - **פירוק:** `[na]mma=mu=ššan` – namma "(no) longer" ("עוד … אותי"; 43 is HPM's footnote); `išpanti` ("בלילה"); `šašti=mi` ("במשכבי"); `šanizziš` ("נעימה"); `t[ešḫaš` ("[שינה]": only the first sign preserved); `nat]ta` – restored ("[אינה]"); `ēpzi` ("תופסת").
 - **נוסחים:** ≈ SH 150, KZ 89 – כאן נוסף *namma*.
@@ -535,7 +535,7 @@
 ## CTH 374, § 34″ – "ימים ולילות"
 
 ### 79
-`annaš=[miš=a=m]u47 NU.GÁL`
+`annaš=[miš=a=m]u NU.GÁL`
 > [ואילו] אמי – [לי] אין.
 - **פירוק:** `annaš=[miš=a=m]u` – anna- + =miš "my", restored, + =a + =mu ("[ואילו] אמי … [לי]"; 47 is HPM's footnote); `NU.GÁL` ("אין").
 - **נוסחים:** ≈ SH 161–162, KZ 101.
@@ -556,7 +556,7 @@
 ## CTH 374, § 35″ – "התר אותי כמו איש הקשור בחטא"
 
 ### 82
-`nu=mu48 DINGIR-YA ḫwišnut`
+`nu=mu DINGIR-YA ḫwišnut`
 > ואותי, אֵלִי, הַחֲיֵה!
 - **פירוק:** `nu=mu` ("ואותי"; 48 is HPM's footnote); `DINGIR-YA` ("אֵלִי"); `ḫwišnut` ("הַחֲיֵה"; SH 165).
 

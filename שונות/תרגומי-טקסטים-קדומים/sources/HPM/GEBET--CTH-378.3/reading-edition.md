@@ -82,7 +82,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **30** `mān=ma=kan DINGIR{MEŠ}=ma BELU{MEŠ} ḫinkan IŠT[U ... ]`
   - A Rs. 7': `ma-a-an-ma-kán DINGIR{MEŠ}-ma BE-LU{MEŠ} ḫi-in-kán IŠ-T[U ... ]`
 **31** `ḫaršiyalliyaš=kan išpantuzziya-[ ... ]`
-  - A Rs. 8': `ḫar-ši-ya-al-li-ya-aš-kán1 iš-pa-an-tu-uz-zi-ya-a[l- ... ]`
+  - A Rs. 8': `ḫar-ši-ya-al-li-ya-aš-kán iš-pa-an-tu-uz-zi-ya-a[l- ... ]`
 **32** `nu mān apūšš=a arḫa akkanzi`
   - A Rs. 9': `nu ma-a-an a-pu-u-uš-ša ar-ḫa ak-kán-zi`
 **33** `nu ANA DINGIR{MEŠ} BE[LU{MEŠ} ... ] išpantuzzi kar(a)štari`
@@ -91,7 +91,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Rs. 10': `nu-mu ú-wa-at-te-ni DIN[GIR ... ] wa-aš-túl ḫar-te-e-ni`
 **35** `kuwat=wa=nnaš NINDA.GUR4.RA-in išpantu[zzi ... ]`
   - A Rs. 11': `ku-wa-⸢at⸣-wa-an-na-aš NINDA.GUR4.RA-in iš-pa-an-t[u]-u[z-zi- ... ]`
-**36** `[k]inuna2 DINGIR{MEŠ} EN{MEŠ}-YA ANA KUR {URU}ḫatti genzu namma da[tten]`
+**36** `[k]inuna DINGIR{MEŠ} EN{MEŠ}-YA ANA KUR {URU}ḫatti genzu namma da[tten]`
   - A Rs. 12': `[k]i-nu-na DINGIR{MEŠ} EN{MEŠ}-YA A-NA KUR {URU}ḫa-at-ti ge-en-zu nam-ma da-a[t-tén]`
 **37** `ḫinkan arḫa namma uiyatten`
   - A Rs. 13': `⸢ḫi⸣-in-kán ar-ḫa nam-ma u-i-ya-at-tén`

@@ -14,9 +14,10 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 ## § 2'
 
 **2** `[ … ]-aš URU-aš ḫū[manz(a) … ]-piš {m}[ … -t]u pitek[i- … ]`
-  - A 3': `[ … ]-x-aš URU-aš ḫu-u-[ma-an-za ] [ … ]-x-pí1-iš {m}[ … ] [ … -t]u? pí-te-k[i?-x ] ¬¬¬`
+  - A 3': `[ … ]-x-aš URU-aš ḫu-u-[ma-an-za ] [ … ]-x-pí-iš {m}[ … ] [ … -t]u? pí-te-k[i?-x ] ¬¬¬`
 
 ## § 3'
 
 **3** `[ … ]-zitaš U[RU-aš … ]`
-  - A 6': `[ … ]-zi2-ta-aš U[RU?-aš ] [ … ]-x x x [ … ]`
+  - A 6': `[ … ]-zi-ta-aš U[RU?-aš ] [ … ]-x x x [ … ]`
+  - ? : `Text bricht ab.`

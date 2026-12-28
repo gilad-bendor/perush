@@ -19,12 +19,12 @@ Licence: CC BY-SA 4.0.
 ## § 3''''
 
 **7** [F]erner, welche eure [ ... ]
-**8** WIR1, der König (und) die Königin, kü[mmern uns ... ].
+**8** WIR, der König (und) die Königin, kü[mmern uns ... ].
 
 ## § 4''''
 
-**9** Euren2 Tempeln [ ... ] Ehrfur[cht ... ]
-**10** Fer[n]er all[e] eure3 Häuser [ ... ]
+**9** Euren Tempeln [ ... ] Ehrfur[cht ... ]
+**10** Fer[n]er all[e] eure Häuser [ ... ]
 
 ## § 5''''
 

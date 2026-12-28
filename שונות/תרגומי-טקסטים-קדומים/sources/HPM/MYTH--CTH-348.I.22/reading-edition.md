@@ -25,7 +25,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **8** `[Š]ŪŠI {MUNUS.MEŠ}KI.SIKIL=ma=⸢kan⸣ {URU}duddulaz [ ... ]`
   - A 7: `[Š]U-ŠI {MUNUS.MEŠ}KI.SIKIL-ma-⸢kán {URU}du⸣-ud-du-la-⸢az⸣ x[ ... ]`
 **9** `[DU]G{ḪI.A} GEŠTIN=⸢ma=šmaš⸣ {NA4}ZA.GÌN-aš pāi`
-  - A 8: `[DU]G{ḪI.A}1 GEŠTIN-⸢ma-aš-ma-aš⸣ {NA4}ZA.GÌN-aš pa-a-i`
+  - A 8: `[DU]G{ḪI.A} GEŠTIN-⸢ma-aš-ma-aš⸣ {NA4}ZA.GÌN-aš pa-a-i`
 **10** `:pūri=š[i ... ]-yanteš ašandu`
   - A 8: `:pu-u-ri-š[i ... ] [ _ ]x-⸢ya⸣-an-te-eš a-ša-an-du`
 **11** `ŠŪŠI {MUNUS.MEŠ}KI.SIKIL=m[a ... ]-it ⸢anda⸣ [a]ppanteš ašan[du]`
@@ -33,5 +33,5 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **12** `[ ... ]-ait`
   - A 10: `[ ... ] [ _ ]x-a-⸢it⸣`
 **13** `⸢šalli?⸣ aruni pē-[ ... ]`
-  - A 11: `⸢šal?-li?⸣ a-⸢ru⸣-ni pé-⸢e⸣-[ ... ]2`
+  - A 11: `⸢šal?-li?⸣ a-⸢ru⸣-ni pé-⸢e⸣-[ ... ]`
   - A : `Text bricht ab.`

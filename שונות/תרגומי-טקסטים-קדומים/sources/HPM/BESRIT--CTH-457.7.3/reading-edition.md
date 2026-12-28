@@ -23,7 +23,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. I 3': `a[ … ]`
   - B 3': `[ … ] [ … ]`
 **6** `[dā]šana=šsan pāi[mi]`
-  - A Vs. I 4': `[da-]⸢a-ša-na-aš⸣-ša-an1 pa-a-i[- _ ]`
+  - A Vs. I 4': `[da-]⸢a-ša-na-aš⸣-ša-an pa-a-i[- _ ]`
   - B 4': `[ … -n]a-ša-an [ … ]`
 **7** `[ … ] UR.BAR.RA-aš ārrašḫi`
   - A Vs. I 4': `[ … ] ⸢UR⸣.BAR.RA-aš a-ar-ra-aš-ḫi`
@@ -35,19 +35,19 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. I 6': `⸢te⸣-e-na-u-wa-aš-ša-an pa-a-i-m[i]`
   - B 6': `[ … pa-]a-i-mi ¬¬¬`
 **10** `[ … ] tēnauwaš ḪUL-lun K[ASKAL-an … ]`
-  - A Vs. I 6': `[ … ] ⸢te-e⸣-na-u-wa-aš ḪUL-lu-un K[ASKAL-an … ]2`
+  - A Vs. I 6': `[ … ] ⸢te-e⸣-na-u-wa-aš ḪUL-lu-un K[ASKAL-an … ]`
 **11** `[ … ] ḪUL-luš KASKAL-aš kulalit[a-(…)] … -yaš … pa[- … ]`
   - A Vs. I 7': `[ … ] ḪUL-lu-uš KASKAL-aš ku-la-li-t[a?- … ]`
   - B 7': `[ … ]x x -ia-aš x x ⸢pa⸣[- … ]`
 **12** `{NA4}ZÚ-aš=kan waršanza`
   - A Vs. I 9': `⸢{NA4}ZÚ⸣-aš-kán <wa->ar-ša-an-za`
-  - B 8': `[{NA4}Z]Ú!?-aš-kán wa-ar-⸢ša-an⸣[-za]3`
+  - B 8': `[{NA4}Z]Ú!?-aš-kán wa-ar-⸢ša-an⸣[-za]`
 **13** `[ … ] papparšanza`
   - A Vs. I 9': `[ … ] ⸢pa-ap⸣-pa-ar-ša-an-za`
   - B 9': `[ … -z]a`
 **14** `n=an ḫu[l- … ] ēšḫanta- … [(… )]`
   - A Vs. I 10': `na-an ḫu-u[l- … ]`
-  - B 9': `e-eš-ḫa-an-ta-x[(… )]4`
+  - B 9': `e-eš-ḫa-an-ta-x[(… )]`
 **15** `[ … ] ANA šēliyaš ašanz[a]`
   - A Vs. I 10': `[ … ] še-e-li-ia-aš a-ša-an-z[a?] ¬¬¬`
   - B 10': `[ … ] ⸢A?-NA?⸣ še-e-li-ia-⸢aš⸣ [ … ]`
@@ -59,7 +59,7 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - B 12': `[ … ]`
 **18** `[š]uppiš {D}U[TU ... ]`
   - A Vs. I 13': `šu-up-pí-i[š … ]`
-  - B 12': `[šu-]up-pí-iš {D}U[TU? … ]5`
+  - B 12': `[šu-]up-pí-iš {D}U[TU? … ]`
 **19** `[Z]I-anza dandukišš=a[ … ]`
   - A Vs. I 14': `[Z]I-an-za da-an-du-ki-iš-⸢ša⸣ [ … ]`
 **20** `[ … ]-tan ḫarzi`
@@ -80,3 +80,4 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
   - A Vs. I 20': `[ _ _ -š]a-pa x[ … ]`
 **28** `[ … ] … [ … ]`
   - A Vs. I 20': `[ _ _ (_ )]x x[ … ]`
+  - ? : `(Bruch)`

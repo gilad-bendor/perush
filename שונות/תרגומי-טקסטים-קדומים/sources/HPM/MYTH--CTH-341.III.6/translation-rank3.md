@@ -15,8 +15,8 @@ Licence: CC BY-SA 4.0.
 ## § 2'
 
 **6** [Das Wild?] der ge[s]amten Steppe [ ... ]
-**7** [ ... ] den tarla-Vogel (und) de[n] tarumaki-Vogel [ ... ]1
-**8** [ ... ] bei Ullu2 [ ... ]
+**7** [ ... ] den tarla-Vogel (und) de[n] tarumaki-Vogel [ ... ]
+**8** [ ... ] bei Ullu [ ... ]
 
 ## § 3'
 
@@ -25,9 +25,9 @@ Licence: CC BY-SA 4.0.
 **11** und [ ... ] sich [ ... ]
 **12** Komm!
 **13** Und [ ... ] Schal[e ... ] sich [ ... ]
-**14** [ ... ] das Feuer [ ... ]3
+**14** [ ... ] das Feuer [ ... ]
 **15** [ ... ] Du[ft] des Brotes [ ... ]
-**16** [ ... ] D[uft] des warmen Brotes4 [ ... ]
+**16** [ ... ] D[uft] des warmen Brotes [ ... ]
 **17** Sie kommen [ ... ]
 
 ## § 4'
@@ -62,7 +62,7 @@ Licence: CC BY-SA 4.0.
 
 **37** [ ... ]
 **38** Der Adler [ ... ] das Lamm [ ... ]
-**39** Der Wettergott ga[b] ihm eine Familie.5
+**39** Der Wettergott ga[b] ihm eine Familie.
 **40** Šušḫaruwa? [ ... ]
 **41** [ ... ] war Leben.
 **42** Ullu [ ... ] soll lebendig sein,
@@ -93,7 +93,12 @@ Licence: CC BY-SA 4.0.
 ## Notes
 
 - § 1':1: Das Zeichen ist nach Kollation am Foto at und nicht du.
+- § 2':T1: Vgl. HEG III 184.
+- § 2':T2: Laroche, Noms des Dieux 1947, 62, zieht für diesen Namen eine hurritische Graphie für Ellil in Erwägung. Wahrscheinlicher ist allerdings, dass sich dahinter der babylonische Utnapištim verbirgt, siehe Beckman 2001, 165.
 - § 3':2: Diese Lesung nach Kollation am Foto.
+- § 3':T3: Eventuell könnte warani „brennt“ oder ähnliches ergänzt werden. Die Zeichenreste lassen aber keine eindeutige Aussage zu.
+- § 3':T4: Vgl. HED 1 10.
+- § 7'':T5: Vgl. HZL sub Nr. 38.
 - § 8'':3: Wort unbekannter Bedeutung. Vgl. auch Kolon 55.
 - § 8'':4: Wort unbekannter Bedeutung.
 - § 9'':5: Wort unbekannter Bedeutung.

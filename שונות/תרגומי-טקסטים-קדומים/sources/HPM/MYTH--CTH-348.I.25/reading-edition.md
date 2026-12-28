@@ -20,13 +20,13 @@ Per clause: the editor's composite (`--`), then every manuscript (siglum, tablet
 **4** `kwedan[i=w]ar=aš=kan [ ... ]`
   - A 3': `ku-e-da-n[i-w]a-ra-⸢aš-kán⸣ [ ... ] [ ... ]`
 **5** `[kw]edani=war=aš=⸢kan⸣ minu ti-[ ... ]`
-  - A 4': `[ku]-⸢e⸣-da-ni-wa-ra-aš-⸢kán⸣ mi-nu ⸢ti⸣-1[ ... ]`
+  - A 4': `[ku]-⸢e⸣-da-ni-wa-ra-aš-⸢kán⸣ mi-nu ⸢ti⸣-[ ... ]`
 **6** `[ ... ]anda dāiš`
   - A 5': `[ ... ]⸢an⸣-da da-a-iš`
 **7** `anda=war=an=kan ī[t?- ... ]`
-  - A 5': `an-da-wa-ra-an-kán i-i[t?-2 ... ] [ ... ]`
+  - A 5': `an-da-wa-ra-an-kán i-i[t?- ... ] [ ... ]`
 **8** `{d}10-aš ḫalugan IŠME`
-  - A 6': `⸢{d}⸣10-aš ḫa-lu-⸢ga⸣-an IŠ-ME3`
+  - A 6': `⸢{d}⸣10-aš ḫa-lu-⸢ga⸣-an IŠ-ME`
 **9** `n=aš katti[=šši? ... ]`
   - A 6': `na-aš kat-ti-i[š-ši? ... ]`
 **10** `[ ... ] dāiš`

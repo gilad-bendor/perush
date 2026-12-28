@@ -6,7 +6,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 1'
 
-**1** Mein1 [ ... ] aber [ ... ]
+**1** Mein [ ... ] aber [ ... ]
 **2** [ ... ] ihnen rich[te<t?>!]
 **3** [ ...] irgenwie die Zunge weg [ ... ]
 **4** [ ... ma]cht eine Falldarlegung.
@@ -23,9 +23,9 @@ Licence: CC BY-SA 4.0.
 
 ## § 2'
 
-**15** Ihr legtet den Fall vor2 [ ... ] dar / Legt den Fall vor [ ... ] dar!
+**15** Ihr legtet den Fall vor [ ... ] dar / Legt den Fall vor [ ... ] dar!
 **16** [ ... ] Bedrängung [ ... ]
-**17** Als ICH3 ihn [ ... ],
+**17** Als ICH ihn [ ... ],
 **18** bedrängte jener [ ... ].
 **19** Jene war mir meine Mutter (und) mein [ ... ].
 **20** Dem Bierbrot war zusammen [ ... ].
@@ -41,10 +41,10 @@ Licence: CC BY-SA 4.0.
 **30** Und ihn schädigte ICH [ ... ni]cht irgendwie.
 **31** [ ... ]-te [ ... ]
 **32** Und mir/mich meine Frau vor den Göttern [ ... ]
-**33** [ ... ] mich der Blutsverwandte4
+**33** [ ... ] mich der Blutsverwandte
 **34** Ihr legtet vor. / Legt vor!
 **35** Mit [ ... ] tötete er.
-**36** [ ... ] nicht jener5 starb.
+**36** [ ... ] nicht jener starb.
 
 ## Notes
 

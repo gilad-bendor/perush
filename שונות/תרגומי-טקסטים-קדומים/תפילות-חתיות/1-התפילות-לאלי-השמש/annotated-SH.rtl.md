@@ -18,7 +18,7 @@
 - **הערות:** הפתיחה היא הפנייה הבבלית לשַׁמַשׁ, *bēl dīni* "אדון הדין": אֵל הַשֶּׁמֶשׁ, הרואה הכל, הוא הדיין של שמים וארץ. מכאן הדימוי של כל החיבור – הפנייה אל האל כטענה בבית דין. *duddu-* (מאותו שורש כקריאה *duwaddu* "אָנָּא!") מתורגם `חמל`, כדי ש־`רחמים` יישאר ל־*genzu-*.
 
 ### 2
-`tarḫuwilatar zik=pat peškeši2`
+`tarḫuwilatar zik=pat peškeši`
 > אדירות – אתה עצמך נותן.
 - **פירוק:** `tarḫuwilatar` – tarḫuwilatar "might, valour" ("אדירות"; *tarḫuili-* `אדיר`, HE 4:14); `zik=pat` – zik + -pat ("אתה עצמך"); `peškeši` – pai- "give", iter. pres. 2sg ("נותן"; הספרה 2 – הערת שוליים של המהדורה).
 - **נוסחים:** עותק B: `irḫūš=kan zik=pat zikkeši` "את הגבולות אתה עצמך שם".
@@ -412,7 +412,7 @@
 - **פירוק:** `n=an` ("ואותו"); `{d}UTU-uš` ("אֵל הַשֶּׁמֶשׁ").
 
 ### 68
-`DINGIR<{MEŠ}>-uš23 ḫaduki-[ … ]`
+`DINGIR<{MEŠ}>-uš ḫaduki-[ … ]`
 > הָאֵלִים הנוראים? […]
 - **פירוק:** `DINGIR<{MEŠ}>-uš` – acc. pl. ("הָאֵלִים"; the plural marker restored by the editors; 23 is HPM's footnote); `ḫaduki-[` – ḫatuki- "terrible" ("הנוראים?"; HE 4:38).
 
@@ -434,7 +434,7 @@
 - **פירוק:** `nu=ššan` ("ו"); `DINGIR-LIM-iš apāš` ("הָאֵל ההוא"); `mān … mān=aš` – "whether … or he" ("בין ש… בין שהוא"); `nepiši` ("בשמים"); `taknī` – tekan, d.-l. ("בארץ").
 
 ### 72
-`zigg24=a=šši {d}UTU-uš katte=šši pāiši`
+`zigg=a=šši {d}UTU-uš katte=šši pāiši`
 > אתה, אֵל הַשֶּׁמֶשׁ, אליו הולך.
 - **פירוק:** `zigg=a=šši` – zik + =a + =šši "to him" ("אתה … אליו"; 24 is HPM's footnote); `{d}UTU-uš` ("אֵל הַשֶּׁמֶשׁ"); `katte=šši` – "beside him" ("אליו"); `pāiši` – pai- "go", pres. 2sg ("הולך").
 
@@ -632,7 +632,7 @@
 - **פירוק:** `man=ašta` – irrealis ("אילו"); `mān` ("כאשר"); `artari` – ar- mid. "stand", pres. 3sg ("עומד"; M3).
 
 ### 107
-`mān=[at=ši40 … ]`
+`mān=[at=ši … ]`
 > אזי […]
 - **פירוק:** `mān=[at=ši` – mān (irrealis apodosis) + =at "it" + =ši "to him" ("אזי"; 40 is HPM's footnote).
 
@@ -890,11 +890,10 @@
 - **הקבלה:** [equivalent] `כִּי אָמַרְתִּי תְּנַחֲמֵנִי עַרְשִׂי … וְחִתַּתַּנִי בַחֲלֹמוֹת` (איוב ז:יג–יד).
 
 ### 151
-``
+`lamman=ma=m[u=ššan] šer aššulli UL išduwari`
 > ואילו שמי – בטובה אינו נִגְלֶה לי.
-- **פירוק:** (the composite is empty in HPM; the line from ms A1 Rs. III 6′: `lam-ma-an-ma-m[u-uš-ša-an] še-er aš-šu-ul-li Ú-UL iš-du-wa-ri`) `lamman=ma=m[u=ššan]` – laman "name" + -ma + =mu ("ואילו שמי … לי"); `šer` – "above, on"; `aššulli` – aššul "favour", d.-l. ("בטובה"; F18); `UL` ("אינו"); `išduwari` – ištu- / išduwa- "become visible, be revealed", pres. 3sg mid. ("נִגְלֶה").
+- **פירוק:** `lamman=ma=m[u=ššan]` – laman "name" + -ma + =mu ("ואילו שמי … לי"); `šer` – "above, on"; `aššulli` – aššul "favour", d.-l. ("בטובה"; F18); `UL` ("אינו"); `išduwari` – ištu- / išduwa- "become visible, be revealed", pres. 3sg mid. ("נִגְלֶה").
 - **תרגומים:** HPM: "(Mein) Name aber erscheint mi[r] (scil. im Traum) nicht im Guten." – השם אינו מופיע לו בחלום לטובה.
-- **הערות:** במהדורת HPM שדה הנוסח המשולב של המשפט הזה ריק; התרגום לפי כתב היד A1.
 
 ### 152
 `innarawatar=ma=mu uddār {d}[LAMMA] UL iyazi`

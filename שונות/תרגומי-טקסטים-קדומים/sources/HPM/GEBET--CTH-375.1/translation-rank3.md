@@ -7,18 +7,18 @@ Licence: CC BY-SA 4.0.
 ## § 1'
 
 **1** [ ... ]
-**2** Auch eure1 Tempel [ ... ] nirgendwo [ ... ].
+**2** Auch eure Tempel [ ... ] nirgendwo [ ... ].
 
 ## § 2'
 
-**3** Für EUCH2, die Götter, ist nur Ḫattuša ein wahrhaft reines Land.
-**4** Opfer aber geben wir euch nur im Land von Ḫattuša rein, groß (und) angenehm.3
+**3** Für EUCH, die Götter, ist nur Ḫattuša ein wahrhaft reines Land.
+**4** Opfer aber geben wir euch nur im Land von Ḫattuša rein, groß (und) angenehm.
 **5** EUCH, Göttern, bringen wir nur im Land von Ḫattuša Ehrerbietung (entgegen).
 
 ## § 3'
 
-**6** Und IHR, Götter, wisst durch (euren) göttlichen S[i]nn:4
-**7** Früher hat sich niemand um E[UR]E Tempel gekümmert [wi]e wir.5
+**6** Und IHR, Götter, wisst durch (euren) göttlichen S[i]nn:
+**7** Früher hat sich niemand um E[UR]E Tempel gekümmert [wi]e wir.
 
 ## § 4'
 
@@ -27,52 +27,52 @@ Licence: CC BY-SA 4.0.
 
 ## § 5'
 
-**10** Ferner, welche Statuen aus Silber (und) Gold von EUCH6, den Göttern, (existieren),
+**10** Ferner, welche Statuen aus Silber (und) Gold von EUCH, den Göttern, (existieren),
 **11** und an welcher Gottheit etwas an ihrem Körper alt (ist),
 **12** welche Utensilien der Götter aber alt (sind),
 **13** niemand hat sie wie wir wieder neu gemacht.
 
 ## § 6'
 
-**14** Ferner hat euch niemand Ehrfurcht in der Angelegenheit der Reinheit bei den [Op]fern7 so8 entgegengebracht
-**15** und niemand hat eure9 Opfer (und) Feste des Tages, des Monats, des Jahresverlaufs10 so zur Verfügung gestellt.
+**14** Ferner hat euch niemand Ehrfurcht in der Angelegenheit der Reinheit bei den [Op]fern so entgegengebracht
+**15** und niemand hat eure Opfer (und) Feste des Tages, des Monats, des Jahresverlaufs so zur Verfügung gestellt.
 
 ## § 7'
 
-**16** Ferner bedrängte man11 euer, der Götter, Gesinde (und) eure Städte mit šaḫḫan- und luzzi-Diensten,
+**16** Ferner bedrängte man euer, der Götter, Gesinde (und) eure Städte mit šaḫḫan- und luzzi-Diensten,
 **17** auch nahm man eure, der Götter, Diener und Dienerinnen (fort)
-**18** und machte sie sich zu (eigenen) Dienern und Dienerinnen.12
+**18** und machte sie sich zu (eigenen) Dienern und Dienerinnen.
 **19** [ ... ]
 
 ## § 8''
 
-**20** ICH, Arnuwanda, der Großkönig, (und) Ašmun[ikkal ... ] in jeder Hinsicht13 [ ... ].14
-**21** Und ihr kennt in eurem15 Her[zen ... mit/durch Dickbrot]e(n) und Gussopfer(n).16
+**20** ICH, Arnuwanda, der Großkönig, (und) Ašmun[ikkal ... ] in jeder Hinsicht [ ... ].
+**21** Und ihr kennt in eurem Her[zen ... mit/durch Dickbrot]e(n) und Gussopfer(n).
 
 ## § 9''
 
-**22** IHR aber [ ... ] Ašmunikkal, Großkönigin, [ ... ,] Thronfolg[er, ... ] gute [ ... ] und [Gussopfe]r, gute [ ... ].17
+**22** IHR aber [ ... ] Ašmunikkal, Großkönigin, [ ... ,] Thronfolg[er, ... ] gute [ ... ] und [Gussopfe]r, gute [ ... ].
 **23** [ ... ] Sohn, Priester [ ... ].
 **24** [ ... ]
-**25** [ ... s]teht [ ... ]!18
+**25** [ ... s]teht [ ... ]!
 
 ## § 10''
 
 **26** Wie die Feind[e ... ] aber das Land Ḫatti [ ... ]
 **27** [und ... ] das Land plünderten,
-**28** (wie) sie es sich nahmen,19
-**29** das sagen20 wir [ ... ] EUCH, den Göttern, (gerade)21
+**28** (wie) sie es sich nahmen,
+**29** das sagen wir [ ... ] EUCH, den Göttern, (gerade)
 **30** und bringen es euch (gerade) als Rechtssache vor.
 
 ## § 11''
 
-**31** Welche eure, der Götter des Himmels, Länder (solche) von Dickbrot, Gussopfer und Tributzahlung waren,22
-**32** [aus] einigen sind die Priester, die Gottesmütter, die reinen Pries[ter], die Gesalbten, die Musiker (und) Sänger fort gegangen (scil. hervorgegangen),23
+**31** Welche eure, der Götter des Himmels, Länder (solche) von Dickbrot, Gussopfer und Tributzahlung waren,
+**32** [aus] einigen sind die Priester, die Gottesmütter, die reinen Pries[ter], die Gesalbten, die Musiker (und) Sänger fort gegangen (scil. hervorgegangen),
 **33** aus einigen haben sie die Tributzahlungen und Kulthandlungen der Götter aber entrichtet,
 
 ## § 12''
 
-**34** aus einigen haben sie der Sonnengöttin von Arinna Sonnenscheiben und Mondsicheln aus Silber, Gold, Bronze (und) Kupfer, die feinen Gewänder, das (königliche) adupli-Festgewand (und) den Mantel des kušiši-Festtagsgewandes24, die Dickbrote und Gussopfer entrichtet,
+**34** aus einigen haben sie der Sonnengöttin von Arinna Sonnenscheiben und Mondsicheln aus Silber, Gold, Bronze (und) Kupfer, die feinen Gewänder, das (königliche) adupli-Festgewand (und) den Mantel des kušiši-Festtagsgewandes, die Dickbrote und Gussopfer entrichtet,
 
 ## § 13''
 
@@ -95,29 +95,29 @@ Licence: CC BY-SA 4.0.
 
 ## § 17''
 
-**42** Die reinen Priester aber25, die Priester, die Gottesmütter, die Gesalbten, die Musiker (und) die Sänger, die Köche, Bäcker, Pflüger (und) Gärtner teilten sie (unter) sich auf
+**42** Die reinen Priester aber, die Priester, die Gottesmütter, die Gesalbten, die Musiker (und) die Sänger, die Köche, Bäcker, Pflüger (und) Gärtner teilten sie (unter) sich auf
 **43** und machten sie sich zu (ihren) Dienern.
 
 ## § 18''
 
 **44** Auch eure Rinder (und) eure Schafe teilten sie (unter) sich auf.
-**45** Die kultivierten Ländereien aber (für die Produktion) des Dickbrots (und) die Weingärten (für die Produktion) der Gussopfer teilten sie (unter) sich auf,26
+**45** Die kultivierten Ländereien aber (für die Produktion) des Dickbrots (und) die Weingärten (für die Produktion) der Gussopfer teilten sie (unter) sich auf,
 **46** und die Leute von K[aška nah]men sie sich.
 
 ## § 19''
 
-**47** EUCH, Götter, ruft in jenen Ländern niemand mehr auch (nur) beim Namen.27
+**47** EUCH, Götter, ruft in jenen Ländern niemand mehr auch (nur) beim Namen.
 **48** Niemand gibt euch die Opfer des T[ag]es, des Monats (und) des Jahresverlaufs.
-**49** Auch28 Feste und Kulthandlungen begeht niemand für euch.
+**49** Auch Feste und Kulthandlungen begeht niemand für euch.
 
 ## § 20''
 
 **50** Auch hierher ins Land Ḫatti bringt euch keiner mehr Trib[utzahl]ungen und Kulthandlungen.
-**51** Auch die reinen Priester29, die Priester, die Gottesmütter, Musiker (und) Sän[ge]r werden nicht mehr von irgendwo hervor kommen.
+**51** Auch die reinen Priester, die Priester, die Gottesmütter, Musiker (und) Sän[ge]r werden nicht mehr von irgendwo hervor kommen.
 
 ## § 21''
 
-**52** Keiner bringt EUCH, den Göttern (und) der Sonnengöttin von Arinna, [S]onnenscheiben und Mondsicheln aus Silber, G[old], Bronze (und) [K]upfererz, die feinen Gewänder, das (königliche) adu[pli]-Festgewand (und) den Mantel des ku[š]iši-Festtagsgewandes30.
+**52** Keiner bringt EUCH, den Göttern (und) der Sonnengöttin von Arinna, [S]onnenscheiben und Mondsicheln aus Silber, G[old], Bronze (und) [K]upfererz, die feinen Gewänder, das (königliche) adu[pli]-Festgewand (und) den Mantel des ku[š]iši-Festtagsgewandes.
 **53** K[einer] aber schickt E[UC]H, den Göttern, Dickbrote und Gus[sopfer] und Opfertiere von fetten Stieren, fetten Kühen, [ ... ] fette Schafe (und) [fette] Ziegenbö[cke] her .
 
 ## § 22''
@@ -127,7 +127,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 23'''
 
-**56** [Und sp]äter31 [ ... -ten] hierher nach Ḫattuš[a ... ].
+**56** [Und sp]äter [ ... -ten] hierher nach Ḫattuš[a ... ].
 **57** Sie schlugen [T]uḫašuna [ ... ].
 **58** Sie sch[lugen] Taḫatariya [ ... ].
 **59** Sie kamen unten zum Stadttor [ ... ].
@@ -136,9 +136,9 @@ Licence: CC BY-SA 4.0.
 ## § 24'''
 
 **61** Weil WIR den Göttern (gegenüber) eh[rerbiet]ig (sind),
-**62** kümmern32 wir uns um die Feste der Götter.
+**62** kümmern wir uns um die Feste der Götter.
 **63** Weil sich aber die Leute von Kaška das L[and] von Nerik genommen haben,
-**64** sch[ick]en WIR aber (jetzt)33 de[m] Wettergott von Nerik und den (anderen) Göttern von Nerik die Opf[er(gaben) a]us Ḫattuša nach Ḫakmišša34: Dickbrot, Gussopfer, Rinder (und) Schafe.
+**64** sch[ick]en WIR aber (jetzt) de[m] Wettergott von Nerik und den (anderen) Göttern von Nerik die Opf[er(gaben) a]us Ḫattuša nach Ḫakmišša: Dickbrot, Gussopfer, Rinder (und) Schafe.
 
 ## § 25'''
 
@@ -151,7 +151,7 @@ Licence: CC BY-SA 4.0.
 
 ## § 26'''
 
-**71** Und danach35 nehmen sie die Geschenke
+**71** Und danach nehmen sie die Geschenke
 **72** und ferner schwören sie.
 **73** Sobald sie aber zurückkehren,
 **74** übertreten sie die Eide

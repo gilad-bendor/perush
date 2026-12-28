@@ -1,0 +1,5320 @@
+{
+"kind": "BESRIT",
+"cth": "CTH 404.1.II",
+"citation": "A. Mouton (ed.), hethiter.net/: CTH 404.1.II (TX 07.05.2012, TRfr 21.03.2012)",
+"sections": [
+{
+"id": "§ 1",
+"title": "§ 1",
+"hl": ""
+},
+{
+"id": "§ 2",
+"title": "§ 2",
+"hl": ""
+},
+{
+"id": "§ 3",
+"title": "§ 3",
+"hl": ""
+},
+{
+"id": "§ 4",
+"title": "§ 4",
+"hl": ""
+},
+{
+"id": "§ 5",
+"title": "§ 5",
+"hl": ""
+},
+{
+"id": "§ 6",
+"title": "§ 6",
+"hl": ""
+},
+{
+"id": "§ 7",
+"title": "§ 7",
+"hl": ""
+},
+{
+"id": "§ 8",
+"title": "§ 8",
+"hl": ""
+},
+{
+"id": "§ 9",
+"title": "§ 9",
+"hl": ""
+},
+{
+"id": "§ 10",
+"title": "§ 10",
+"hl": ""
+},
+{
+"id": "§ 11",
+"title": "§ 11",
+"hl": ""
+},
+{
+"id": "§ 12",
+"title": "§ 12",
+"hl": ""
+},
+{
+"id": "§ 13",
+"title": "§ 13",
+"hl": ""
+},
+{
+"id": "§ 14",
+"title": "§ 14",
+"hl": ""
+},
+{
+"id": "§ 15",
+"title": "§ 15",
+"hl": ""
+},
+{
+"id": "§ 16",
+"title": "§ 16",
+"hl": ""
+},
+{
+"id": "§ 17",
+"title": "§ 17",
+"hl": ""
+},
+{
+"id": "§ 18",
+"title": "§ 18",
+"hl": ""
+},
+{
+"id": "§ 19",
+"title": "§ 19",
+"hl": ""
+},
+{
+"id": "§ 20",
+"title": "§ 20",
+"hl": ""
+},
+{
+"id": "§ 21",
+"title": "§ 21",
+"hl": ""
+},
+{
+"id": "§ 22",
+"title": "§ 22",
+"hl": ""
+},
+{
+"id": "§ 23",
+"title": "§ 23",
+"hl": ""
+},
+{
+"id": "§ 24",
+"title": "§ 24",
+"hl": ""
+},
+{
+"id": "§ 25",
+"title": "§ 25",
+"hl": ""
+},
+{
+"id": "§ 26",
+"title": "§ 26",
+"hl": ""
+},
+{
+"id": "§ 27",
+"title": "§ 27",
+"hl": ""
+},
+{
+"id": "§ 28",
+"title": "§ 28",
+"hl": ""
+},
+{
+"id": "§ 29",
+"title": "§ 29",
+"hl": ""
+},
+{
+"id": "§ 30",
+"title": "§ 30",
+"hl": ""
+},
+{
+"id": "§ 31",
+"title": "§ 31",
+"hl": ""
+},
+{
+"id": "§ 32",
+"title": "§ 32",
+"hl": ""
+},
+{
+"id": "§ 33",
+"title": "§ 33",
+"hl": ""
+},
+{
+"id": "§ 34",
+"title": "§ 34",
+"hl": ""
+},
+{
+"id": "§ 35",
+"title": "§ 35",
+"hl": ""
+},
+{
+"id": "§ 36",
+"title": "§ 36",
+"hl": ""
+},
+{
+"id": "§ 37",
+"title": "§ 37",
+"hl": ""
+},
+{
+"id": "§ 38",
+"title": "§ 38",
+"hl": ""
+},
+{
+"id": "§ 39",
+"title": "§ 39",
+"hl": ""
+},
+{
+"id": "§ 40",
+"title": "§ 40",
+"hl": ""
+},
+{
+"id": "§ 41",
+"title": "§ 41",
+"hl": ""
+},
+{
+"id": "§ 42",
+"title": "§ 42",
+"hl": ""
+},
+{
+"id": "§ 43",
+"title": "§ 43",
+"hl": ""
+},
+{
+"id": "§ 44",
+"title": "§ 44",
+"hl": ""
+}
+],
+"clauses": [
+{
+"n": "1",
+"sec": "§ 1",
+"hl": "",
+"master": "[U]MMA {f}Maštigga MUNUS {URU}Kizzuwatna",
+"words": [],
+"mss": [
+[
+"A1",
+"I 1",
+"[UM-M]A {f}Ma-aš-ti-ig-ga MUNUS [{URU}K]i-⸢iz⸣-zu-wa-at-na"
+],
+[
+"B1",
+"I 1",
+"[U]M-MA {f}Ma-aš-ti-ig-⸢ga⸣ MUNUS {URU}Ki-iz-zu-wa-at-na"
+],
+[
+"C1",
+"I 1",
+"[UM]-MA {f}Ma-aš-ti-i[g-ga _ _ _ _ _ _ _ _ ]"
+]
+],
+"tr": "[A]insi (parle) Maštigga, femme de la ville de Kizzuwatna.",
+"trlang": "FR"
+},
+{
+"n": "2",
+"sec": "§ 1",
+"hl": "",
+"master": "mān=kan ABU DUMU-RU=ya našma {LÚ}MUDU DAM=ZU=ya našma ŠEŠ NIN=ya ḫalluwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 2",
+"[ma-a]-an-kán A-BU DUMU-RU-ia [na-aš-ma] {LÚ}MU-DU ⸢DAM⸣-ZU-ia na-aš-ma ŠEŠ NIN-ia ḫal-lu-w[a-an-zi]"
+],
+[
+"B1",
+"I 2",
+"ma-a-an-kán A-BU DUMU-RU-ia na-aš-ma {LÚ}MU-DU DAM-ZU-ia na-aš-ma ŠEŠ NIN-ia ḫal-lu-wa-an-zi"
+],
+[
+"C1",
+"I 2",
+"[ma]-⸢a⸣-an-kán A-BU DUMU-RU n[a-aš-ma _ _ _ _ _ ] [na-aš-m]a ŠEŠ NIN-ia ḫal-⸢lu-wa⸣-a[n-zi]"
+]
+],
+"tr": "Si un père et un fils, un mari et sa femme ou un frère et une sœur se disputent,",
+"trlang": "FR"
+},
+{
+"n": "3",
+"sec": "§ 1",
+"hl": "",
+"master": "nu=uš takšan kuwapi anda tittanumi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 3",
+"nu-uš ták-ša-an ku-wa-pí an-da ti-it-ta-nu-mi"
+],
+[
+"B1",
+"I 3",
+"nu-uš ták-ša-an ku-wa-pí an-da ti-it-ta-nu-mi"
+],
+[
+"C1",
+"I 3",
+"[ _ _ _ _ _ _ _ ] [an-d]a ti-it-ta-nu-mi"
+]
+],
+"tr": "quand je les mets ensemble,",
+"trlang": "FR"
+},
+{
+"n": "4",
+"sec": "§ 1",
+"hl": "",
+"master": "n=aš kiššan aniyami",
+"words": [],
+"mss": [
+[
+"A1",
+"I 4",
+"nu-uš [ _ _ _ _ ] ⸢a⸣-[ni-i]a-⸢mi⸣ ¬¬¬"
+],
+[
+"B1",
+"I 4",
+"nu-uš ki-iš-ša-an a-ni-ia-mi ¬¬¬"
+],
+[
+"C1",
+"I 4",
+"nu-uš [k]i-[iš-ša-an _ _ _ _ ] ¬¬¬"
+]
+],
+"tr": "je les traite de la manière suivante.",
+"trlang": "FR"
+},
+{
+"n": "5",
+"sec": "§ 2",
+"hl": "",
+"master": "nu SÍG GE6 dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 5",
+"[ _ _ _ _ _ _ _ _ ]"
+],
+[
+"B1",
+"I 5",
+"nu SÍG GE6 da-a-i"
+],
+[
+"C1",
+"I 5",
+"[ _ _ ] GE6 da-a-i"
+]
+],
+"tr": "Elle prend de la laine noire",
+"trlang": "FR"
+},
+{
+"n": "6",
+"sec": "§ 2",
+"hl": "",
+"master": "n=at {UZU}Ì.UDU-it [a]nda ḫūlaliyazi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 5",
+"[ _ _ _ _ _ _ _ _ _ ḫ]u-u-[l]a-li-ia-zi"
+],
+[
+"B1",
+"I 5",
+"na-at {UZU}Ì.UDU-it [a]n-da ḫu-u-la-li-ia-zi"
+],
+[
+"C1",
+"I 5",
+"na-at {UZU}Ì.UDU-i[t _ _ _ _ _ _ _ _ ]"
+]
+],
+"tr": "et elle (l')enroule dans la graisse animale.",
+"trlang": "FR"
+},
+{
+"n": "7",
+"sec": "§ 2",
+"hl": "",
+"master": "n=at=za tiššatwa ḫalziššanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 6",
+"[ _ _ _ _ _ _ _ _ _ _ _ _ ]"
+],
+[
+"B1",
+"I 6",
+"na-at-za ti-iš-ša-at-wa ḫal-zi-iš-ša-an-zi"
+],
+[
+"C1",
+"I 6",
+"[na-at-z]a ti-iš-ša-at-wa ḫal-z[i-iš-ša-an-zi]"
+]
+],
+"tr": "On appelle cela « tiššatwa ».",
+"trlang": "FR"
+},
+{
+"n": "8",
+"sec": "§ 2",
+"hl": "",
+"master": "n=at=kan EN SISKUR šer ēpzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 6",
+"[n]a-at-kán EN ⸢SISKUR⸣ [ _ _ _ _ _ ]"
+],
+[
+"B1",
+"I 6",
+"na-at-kán EN SISKUR še-er e-ep-zi"
+],
+[
+"C1",
+"I 7",
+"[ _ _ _ ] ⸢EN⸣ SISKUR še-er [ _ _ _ ]"
+]
+],
+"tr": "Elle le brandit au-dessus du patient",
+"trlang": "FR"
+},
+{
+"n": "9",
+"sec": "§ 2",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"I 7",
+"[ _ _ _ _ _ _ _ _ ]"
+],
+[
+"B1",
+"I 7",
+"nu ki-iš-ša-an me-ma-i"
+]
+],
+"tr": "et elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "10",
+"sec": "§ 2",
+"hl": "",
+"master": "KAxU-it EME-it kuit memiškeš",
+"words": [],
+"mss": [
+[
+"A1",
+"I 7",
+"[KAx]U-it ⸢EME⸣-[it] [ _ _ _ _ _ _ _ _ ]"
+],
+[
+"B1",
+"I 7",
+"KAxU-it EME-it ku-it me-mi-iš-ke-eš ¬¬¬"
+]
+],
+"tr": "« Ce que tu as dit par la bouche (et) la langue,",
+"trlang": "FR"
+},
+{
+"n": "11",
+"sec": "§ 2",
+"hl": "",
+"master": "kinun=a=wa kāša tiššatwa",
+"words": [],
+"mss": [
+[
+"A1",
+"I 8",
+"[ _ _ _ _ _ _ _ _ _ _ _ ] ¬¬¬"
+],
+[
+"B1",
+"I 9",
+"ki-nu-na ka-a-ša ti-iš-ša-at-wa"
+]
+],
+"tr": "maintenant, voici le tiššatwa.",
+"trlang": "FR"
+},
+{
+"n": "12",
+"sec": "§ 2",
+"hl": "",
+"master": "nu=wa=at=kan tuḫšan ēštu NÍ.TE-aš apēdaš U4.KAM-aš EME{ḪÁ}",
+"words": [],
+"mss": [
+[
+"A1",
+"I 9",
+"[ _ _ _ _ _ _ tú]ḫ-⸢ša-an⸣ [ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ]"
+],
+[
+"B1",
+"I 9",
+"nu-⸢wa-at⸣-kán túḫ-ša-an e-eš-tu NÍ.TE-aš a-pé-e-da-aš U4.KAM-aš EME{ḪÁ}"
+]
+],
+"tr": "Que les langues de ces jours soient séparées de votre personne ! »",
+"trlang": "FR"
+},
+{
+"n": "13",
+"sec": "§ 2",
+"hl": "",
+"master": "n=[at=kan GUN]NI-i peššiyaz[i]",
+"words": [],
+"mss": [
+[
+"B1",
+"I 10",
+"n[a-at-kán GUN]NI-i pé-eš-ši-ia-z[i] ¬¬¬"
+]
+],
+"tr": "Elle [le] jette dans le [fo]yer.",
+"trlang": "FR"
+},
+{
+"n": "14",
+"sec": "§ 3",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI EGIR-anda MUN {UZ[}USA {UZU}Ì.UDU] ŠE.LÚ{S[}AR] DUḪ.LÀL dāi",
+"words": [],
+"mss": [
+[
+"B1+2",
+"I 11 / I 11",
+"nu {MUNUS}ŠU.GI EGIR-an-da MUN {UZ[}USA {UZU}Ì.UDU] ŠE.LÚ{S[}AR] ⸢DUḪ.LÀL⸣ da-a-i"
+]
+],
+"tr": "Ensuite, la Vieille Femme prend du sel, [de la graisse animale], un [tendon], de la coriandre (et) de la cire.",
+"trlang": "FR"
+},
+{
+"n": "15",
+"sec": "§ 3",
+"hl": "",
+"master": "nu DUḪ.LÀL EME{ḪÁ} iyaz[i]",
+"words": [],
+"mss": [
+[
+"B1+2",
+"I 12 / I 12",
+"nu DUḪ.LÀL EME{ḪÁ} i-ia-z[i]"
+]
+],
+"tr": "Elle confectionn[e] des langues (de) cire.",
+"trlang": "FR"
+},
+{
+"n": "16",
+"sec": "§ 3",
+"hl": "",
+"master": "[n=at=kan SAG.DU] EN S[ISK]UR šer arḫa waḫnuzi",
+"words": [],
+"mss": [
+[
+"B1+2",
+"I 12 / I 12",
+"[ _ _ _ _ _ _ ] EN S[ISK]UR še-er ar-ḫa wa-aḫ-nu-zi"
+]
+],
+"tr": "Elle [les] fait tourner au-dessus [de la tête] de (chacun des) patient(s).",
+"trlang": "FR"
+},
+{
+"n": "17",
+"sec": "§ 3",
+"hl": "",
+"master": "MUN=ya=šmaš=k[an {UZU}Ì.UDU ŠE.LÚ{S]}AR-ia {UZU}SA šer arḫa waḫnuzi",
+"words": [],
+"mss": [
+[
+"B1+2",
+"I 13 / I 13",
+"MUN-ia-aš-ma-aš-k[án {UZU}Ì.UDU ŠE.LÚ{S]}AR-ia {UZU}SA še-er ar-ḫa wa-aḫ-nu-zi"
+]
+],
+"tr": "Elle fait tourner le sel, [la graisse animale, la coriandre] et le tendon au-dessus d'eux.",
+"trlang": "FR"
+},
+{
+"n": "18",
+"sec": "§ 3",
+"hl": "",
+"master": "nu=šmaš=at [parā ēpz]i",
+"words": [],
+"mss": [
+[
+"B1+2",
+"I 14 / I 14",
+"nu-uš-ma-ša-a[t pa-ra-a e-ep-z]i"
+]
+],
+"tr": "Puis elle les [tend vers] eux",
+"trlang": "FR"
+},
+{
+"n": "19",
+"sec": "§ 3",
+"hl": "",
+"master": "n=at GÙB-laz kiššaraz and[a waḫnuwanz]i",
+"words": [],
+"mss": [
+[
+"B1+2",
+"I 14 / I 14",
+"na-at GÙB-laz ki-iš-ša-ra-az an-d[a wa-aḫ-nu-wa-an-z]i ¬¬¬"
+]
+],
+"tr": "et ils les [font tourner] de la main gauche.",
+"trlang": "FR"
+},
+{
+"n": "20",
+"sec": "§ 4",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI kiššan me[ma]i",
+"words": [],
+"mss": [
+[
+"A2+1",
+"I 17 / I 17",
+"[ _ _ _ _ ] ⸢ki⸣-iš-ša-an [ _ _ _ ]"
+],
+[
+"B1+2",
+"I 16 / I 16",
+"nu {MUNUS}ŠU.GI ki-iš-ša-an me-[ma]-i"
+]
+],
+"tr": "La Vieille Femme pa[rl]e de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "21",
+"sec": "§ 4",
+"hl": "",
+"master": "kuit=wa=za=kan kuit ištarna ḫurzaketten",
+"words": [],
+"mss": [
+[
+"A2+1",
+"I 17 / I 17",
+"[ku-i]t-w[a]-⸢za-kán ku-it⸣ [iš-tar-n]a [ḫur-za-ke-et]-tén"
+],
+[
+"B1+2",
+"I 16 / I 16",
+"ku-it-wa-za-kán ku-it iš-tar-na ḫur-za-ke-et-tén"
+]
+],
+"tr": "« Quelles que soient les malédictions que vous avez prononcées entre (vous),",
+"trlang": "FR"
+},
+{
+"n": "22",
+"sec": "§ 4",
+"hl": "",
+"master": "kinun=a=wa apūš ḫurdāuš EME{ḪÁ} {D}UTU-uš GÙB-la waḫnuddu",
+"words": [],
+"mss": [
+[
+"A2+1",
+"I 18 / I 18",
+"ki-nu-na a-pu-u-[uš ḫur-d]a-a-uš EME{ḪÁ} {D}UTU-uš [GÙB-la wa]-aḫ-nu-ud<-du>"
+],
+[
+"B1+2",
+"I 17 / I 17",
+"ki-nu-na-wa a-pu-u-[u]š ḫur-da-a-uš EME{ḪÁ} {D}UTU-uš GÙB-la wa-aḫ-nu-ud-du"
+]
+],
+"tr": "que maintenant le dieu Soleil tourne ces malédictions (et) langues vers la gauche ! »",
+"trlang": "FR"
+},
+{
+"n": "23",
+"sec": "§ 4",
+"hl": "",
+"master": "n=at=kan ḫaššī peššeyazi",
+"words": [],
+"mss": [
+[
+"A2+1",
+"I 19 / I 19",
+"na-⸢at⸣-ká[n ḫa-aš]-ši-i pé-eš-še-ia-zi ¬¬¬"
+],
+[
+"B1+2",
+"I 18 / I 18",
+"na!-at-kán ḫa-aš-ši-i pé-eš-še-ia-zi ¬¬¬"
+]
+],
+"tr": "Elle jette cela dans le foyer.",
+"trlang": "FR"
+},
+{
+"n": "24",
+"sec": "§ 5",
+"hl": "",
+"master": "nu=kan ANA EN SISKUR kuit SÍG SA5 SÍG ZA.GÌN NÍ.TE-aš kitta",
+"words": [],
+"mss": [
+[
+"A2+1",
+"I 20 / I 20",
+"[nu-ká]n A-NA EN SISKUR ku-it [S]ÍG SA5 SÍG ZA.GÌN NÍ.TE-aš ⸢ki-it⸣-[ta]"
+],
+[
+"B1+2",
+"I 19 / I 19",
+"nu-uš-ša-an A-NA EN SISKUR ku-it SÍG SA5 SÍG ZA.GÌN NÍ.TE-aš ki-it-ta"
+]
+],
+"tr": "Le fil de laine rouge et de laine bleue qui se trouve sur le corps de(s) patient(s),",
+"trlang": "FR"
+},
+{
+"n": "25",
+"sec": "§ 5",
+"hl": "",
+"master": "išnaš=ma=ašmaš kue 2 ALAM peran katta kitta",
+"words": [],
+"mss": [
+[
+"A2+1",
+"I 21 / I 21",
+"[iš-ša-n]a-aš-ma-aš-ma-aš ku-e 2 ALAM pé-ra-an kat-ta ⸢ki⸣-[y]a-⸢ta⸣"
+],
+[
+"B1+2",
+"I 20 / I 20",
+"iš-na-aš-ma-aš-ma-aš ku-e 2 ALAM pé-ra-an kat-ta ki-it-ta"
+]
+],
+"tr": "les deux figurines de pâte qui sont posées devant eux,",
+"trlang": "FR"
+},
+{
+"n": "26",
+"sec": "§ 5",
+"hl": "",
+"master": "[iš]naš=ma=šmaš QATU EME{ḪÁ}=ya kue INA SAG.DU=ZUNU kianta",
+"words": [],
+"mss": [
+[
+"A2+1",
+"I 22 / I 22",
+"[iš]-ša-n[a-aš]-ma-aš-ma-aš QA-TÙ EME{ḪÁ}-ia ⸢ku-e⸣ I-NA ⸢SAG⸣.[D]U-⸢ZU⸣-[NU] [ki-a]n-ta"
+],
+[
+"B1+2",
+"I 21 / I 21",
+"[iš-n]a-aš-ma-aš-ma-aš QA-TÙ EME{ḪÁ}-ia ku-e I-NA SAG.DU-[Z]U-NU ki-an-ta"
+]
+],
+"tr": "les mains et les langues de pâte qui sont posées sur leurs têtes,",
+"trlang": "FR"
+},
+{
+"n": "27",
+"sec": "§ 5",
+"hl": "",
+"master": "n=at=šamaš=kan {MUNUS}ŠU.GI arḫa dāi",
+"words": [],
+"mss": [
+[
+"A2+1",
+"I 23 / I 23",
+"na-at-ša-ma-aš-kán {MUNUS}ŠU.[GI _ _ _ _ _ ]"
+],
+[
+"B1+2",
+"I 22 / I 22",
+"[na-at-ša]-ma-aš-kán {MUNUS}ŠU.GI ar-ḫa da-a-i"
+]
+],
+"tr": "la Vieille Femme les leur retire.",
+"trlang": "FR"
+},
+{
+"n": "28",
+"sec": "§ 5",
+"hl": "",
+"master": "nu=šmaš=kan šūil arḫa tuḫšari",
+"words": [],
+"mss": [
+[
+"A2+1",
+"I 24 / I 24",
+"[nu-uš-m]a-aš-kán šu-[ú]-⸢il ar-ḫa⸣ [túḫ]-⸢ša⸣-ri"
+],
+[
+"B1+2",
+"I 23 / I 23",
+"[n]u-uš-ma-[aš-kán šu]-⸢ú⸣-il ar-ḫa túḫ-ša-ri"
+]
+],
+"tr": "Elle leur retire le fil.",
+"trlang": "FR"
+},
+{
+"n": "29",
+"sec": "§ 5",
+"hl": "",
+"master": "išnaš=a 2 ŠU{ḪÁ} EME{ḪÁ} {MUNUS}ŠU.GI duwarnizzi",
+"words": [],
+"mss": [
+[
+"A2+1",
+"I 24 / I 24",
+"⸢iš-ša-na-ša 2⸣ ŠU{ḪÁ} EME{ḪÁ} {MUNUS}ŠU.GI [du-wa]-ar-ni-iz-⸢zi⸣ ¬¬¬"
+],
+[
+"B1+2",
+"I 23 / I 23",
+"iš-ša-na-ša 2 QA-TÙ [ _ _ _ _ _ ] ar-ḫa du-wa-ar-ni-iz-zi ¬¬¬"
+]
+],
+"tr": "La Vieille Femme casse les deux mains (et) les langues de pâte.",
+"trlang": "FR"
+},
+{
+"n": "30",
+"sec": "§ 6",
+"hl": "",
+"master": "nu=šmaš=kan š[e]r arḫa waḫnuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 26",
+"⸢nu-uš-ma⸣-aš-⸢kán⸣ š[e-er _ _ wa-aḫ-nu]-zi"
+],
+[
+"B2",
+"I 25",
+"[ _ _ _ _ _ še-e]r ar-ḫa wa-aḫ-nu-zi"
+]
+],
+"tr": "Puis elle les fait tourner au-dessus d'eux",
+"trlang": "FR"
+},
+{
+"n": "31",
+"sec": "§ 6",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"I 26",
+"nu ⸢ki-iš⸣-ša-[a]n me-⸢ma⸣-[i]"
+],
+[
+"B2",
+"I 25",
+"nu ki-iš-ša-an me-ma-i"
+]
+],
+"tr": "et parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "32",
+"sec": "§ 6",
+"hl": "",
+"master": "[tu]ḫšaru apel [U]4-aš EME{ḪÁ}",
+"words": [],
+"mss": [
+[
+"A1",
+"I 27",
+"[tú]ḫ-ša-⸢ru⸣ a-pé-el [ _ _ _ _ _ ]"
+],
+[
+"B2",
+"I 26",
+"[ _ _ _ _ _ _U]4-aš EME{ḪÁ}"
+]
+],
+"tr": "« Que les langues de ce [jou]r soient [en]levées !",
+"trlang": "FR"
+},
+{
+"n": "33",
+"sec": "§ 6",
+"hl": "",
+"master": "tuḫšaru=wa apel U4.KAM-aš uddā[r]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 27",
+"[túḫ]-ša-⸢ru⸣ a-pé-el U4.KAM-aš ud-da-a-a[r]"
+],
+[
+"B2",
+"I 26",
+"túḫ-ša-an-wa a-pé-el U4-aš [ _ _ _ _ ]"
+]
+],
+"tr": "Que les (mauvaises) paroles de ce jour soient enlevées ! »",
+"trlang": "FR"
+},
+{
+"n": "34",
+"sec": "§ 6",
+"hl": "",
+"master": "n=at=kan [ḫaššī peš]šiyazi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 28",
+"na-at-kán [ _ _ _ pé-eš-ši-i]a-zi ¬¬¬"
+],
+[
+"B2",
+"I 27",
+"[ _ _ _ _ _ _ pé-e]š-⸢ši-ia⸣-zi ¬¬¬"
+]
+],
+"tr": "Elle [je]tte cela [dans le foyer].",
+"trlang": "FR"
+},
+{
+"n": "35",
+"sec": "§ 7",
+"hl": "",
+"master": "EGIR-anda=ma {MUNUS}ŠU.GI [IM?-a]n dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 29",
+"⸢EGIR⸣-an-da-ma {MUNUS}⸢ŠU⸣.G[I _ _ _ ] da-a-i"
+],
+[
+"B2",
+"I 28",
+"[ _ _ _ _ _ _ _ _ _ _ _ _ ]"
+]
+],
+"tr": "Ensuite, la Vieille Femme prend [de l'argile].",
+"trlang": "FR"
+},
+{
+"n": "36",
+"sec": "§ 7",
+"hl": "",
+"master": "nu=(š)šan šer arḫa 7 EME{ḪÁ} [iyazzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 29",
+"nu-uš-ša-an še-er ⸢ar-ḫa⸣ 7 EME{ḪÁ} [ _ _ _ _ ]"
+],
+[
+"B2",
+"I 28",
+"[nu-uš-š]a-an še-er [ _ _ _ _ _ _ _ _ _ ]"
+]
+],
+"tr": "[Elle confectionne] sept langues",
+"trlang": "FR"
+},
+{
+"n": "37",
+"sec": "§ 7",
+"hl": "",
+"master": "[n=aš]=kan ANA 2 BĒL SÍSKUR [š]er arḫa waḫnuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 30",
+"[na-aš]-kán A-NA 2 ⸢EN SISKUR⸣ [š]e-er ar-ḫa wa-aḫ-nu-zi"
+],
+[
+"B2",
+"I 29",
+"[ _ _ _ _ _ _ _ _ _ _ ] ⸢ar⸣-ḫa [ _ _ _ _ ]"
+]
+],
+"tr": "puis elle [les] fait tourner au-dessus des deux patients",
+"trlang": "FR"
+},
+{
+"n": "38",
+"sec": "§ 7",
+"hl": "",
+"master": "nu kišša[n memai]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 31",
+"nu ⸢ki⸣-iš-ša-[an me-ma-i]"
+]
+],
+"tr": "et [elle parle] de la manière suivan[te] :",
+"trlang": "FR"
+},
+{
+"n": "39",
+"sec": "§ 7",
+"hl": "",
+"master": "[ḫ]aššikke[tt]en [ku]edani U4-ti",
+"words": [],
+"mss": [
+[
+"A1",
+"I 31",
+"[ḫ]a-aš-ši-ik-ke-e[t-t]e-e[n ku]-⸢e⸣-da-ni U4-ti"
+]
+],
+"tr": "« Le jour où vous vous êtes [q]uerellés,",
+"trlang": "FR"
+},
+{
+"n": "40",
+"sec": "§ 7",
+"hl": "",
+"master": "nu=wa kāša [apel U4].KAM-aš EME{ḪÁ} šumāš",
+"words": [],
+"mss": [
+[
+"A1",
+"I 32",
+"nu-wa ⸢ka⸣-a-ša [ _ _ _ U4].KAM-aš EME{ḪÁ} šu-ma?-a-aš"
+]
+],
+"tr": "voici les langues [de ce jo]ur pour vous.",
+"trlang": "FR"
+},
+{
+"n": "41",
+"sec": "§ 7",
+"hl": "",
+"master": "kāša addāš {D}UTU-u[š tarmāi]t",
+"words": [],
+"mss": [
+[
+"A1",
+"I 33",
+"ka-a-ša ⸢ad⸣-da-a-aš {D}UTU-u[š tar-ma-a-i]t"
+]
+],
+"tr": "Le père, le dieu Soleil, vient de les [plante]r (dans le sol). »",
+"trlang": "FR"
+},
+{
+"n": "42",
+"sec": "§ 7",
+"hl": "",
+"master": "n=at=kan ḫaššī dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 33",
+"na-at-kán ḫa-aš-ši-i da-a-⸢i⸣ ¬¬¬"
+]
+],
+"tr": "Elle les place dans le foyer.",
+"trlang": "FR"
+},
+{
+"n": "43",
+"sec": "§ 8",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI wā[tar išn]an=[(n)a d]āi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 34",
+"nu {MUNUS}ŠU.GI ⸢wa⸣-[a-tar iš-n]a-an-[na d]a-a-i"
+]
+],
+"tr": "La Vieille Femme [pr]end de l'ea[u et de la pâ]te",
+"trlang": "FR"
+},
+{
+"n": "44",
+"sec": "§ 8",
+"hl": "",
+"master": "nu=šmaš=kan wātar [š]a[r]ā papparašz[i]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 34",
+"nu-uš-ma-aš-⸢kán⸣ wa-a-tar [š]a-[ra]-⸢a⸣ pa-ap-pár-aš-z[i]"
+]
+],
+"tr": "et elle les asperg[e] d'eau.",
+"trlang": "FR"
+},
+{
+"n": "45",
+"sec": "§ 8",
+"hl": "",
+"master": "n=u[š šupp]iyaḫḫi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 35",
+"nu-u[š šu-up-p]í-⸢ya⸣-aḫ-ḫi"
+]
+],
+"tr": "Elle le[s pur]ifie.",
+"trlang": "FR"
+},
+{
+"n": "46",
+"sec": "§ 8",
+"hl": "",
+"master": "[na]mma=šmaš=kan iššanan=(n)a šer ar[ḫ]a waḫnu[zi]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 35",
+"[na]m-ma-aš-⸢ma⸣-aš-kán iš-ša-na-an-na še-er ar-[ḫ]a wa-aḫ-nu-[zi]"
+]
+],
+"tr": "[En]suite, elle fait tourner la pâte au-dessus d'eux",
+"trlang": "FR"
+},
+{
+"n": "47",
+"sec": "§ 8",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"I 36",
+"nu ki-iš-ša-⸢an⸣ me-ma-i"
+]
+],
+"tr": "et elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "48",
+"sec": "§ 8",
+"hl": "",
+"master": "parkuēš=wa=za namma ēšten K[AxU-i]t EME-it",
+"words": [],
+"mss": [
+[
+"A1",
+"I 36",
+"pár-ku-e-eš-wa-za nam-ma ⸢e⸣-eš-tén K[AxU-i]t EME-it"
+]
+],
+"tr": "« Soyez à nouveau purs de la bou[che] (et) de la langue ! »",
+"trlang": "FR"
+},
+{
+"n": "49",
+"sec": "§ 8",
+"hl": "",
+"master": "nu=kan iššanan ḫaššī dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 37",
+"nu-kán ⸢iš⸣-ša-na-an ḫa-aš-ši-i da-a-i ¬¬¬"
+]
+],
+"tr": "Elle place la pâte dans le foyer.",
+"trlang": "FR"
+},
+{
+"n": "50",
+"sec": "§ 9",
+"hl": "",
+"master": "nu UDU uniyanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 38",
+"nu UDU u-ni-ia-an-zi"
+]
+],
+"tr": "On amène un mouton.",
+"trlang": "FR"
+},
+{
+"n": "51",
+"sec": "§ 9",
+"hl": "",
+"master": "n=an=kan {MUNUS}ŠU.GI ANA 2 EN SISKUR šer ēpzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 38",
+"na-an-kán {MUNUS}ŠU.GI A-NA 2 EN SISKUR še-er [e]-ep-zi"
+]
+],
+"tr": "La Vieille Femme le tend au-dessus des deux patients",
+"trlang": "FR"
+},
+{
+"n": "52",
+"sec": "§ 9",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"I 39",
+"nu ki-iš-ša-an me-⸢ma⸣-i"
+]
+],
+"tr": "et elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "53",
+"sec": "§ 9",
+"hl": "",
+"master": "kāša=wa=šmaš tarpalliš",
+"words": [],
+"mss": [
+[
+"A1",
+"I 39",
+"ka-a-ša-wa-aš-ma-aš tar-pa-al-li-iš"
+]
+],
+"tr": "« Voici votre substitut.",
+"trlang": "FR"
+},
+{
+"n": "54",
+"sec": "§ 9",
+"hl": "",
+"master": "nu=wa=šma[š] NÍ.TE-aš tarpalliš ēšdu",
+"words": [],
+"mss": [
+[
+"A1",
+"I 40",
+"nu-wa-aš-ma-[aš] NÍ.TE-aš tar-pa-al-li-iš e-eš-du"
+]
+],
+"tr": "Qu'il soit le substitut de votre personne !",
+"trlang": "FR"
+},
+{
+"n": "55",
+"sec": "§ 9",
+"hl": "",
+"master": "KAxU-i EME-[i] ḫurdāuš",
+"words": [],
+"mss": [
+[
+"A1",
+"I 40",
+"KAxU-i ⸢EME⸣-[i] ḫur-⸢da-a-uš⸣"
+]
+],
+"tr": "(Que) les malédictions (soient) dans (sa) bouche (et sa) langue ! »",
+"trlang": "FR"
+},
+{
+"n": "56",
+"sec": "§ 9",
+"hl": "",
+"master": "nu=(š)ši=ka[n] KAxU-i anda allapaḫḫanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 41",
+"nu-uš-ši-ká[n] KAxU-i an-da al-la-pa-aḫ-ḫa-an-zi ¬¬¬"
+]
+],
+"tr": "Ils crachent dans sa bouche",
+"trlang": "FR"
+},
+{
+"n": "57",
+"sec": "§ 10",
+"hl": "",
+"master": "nu kiš[šan memai]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 42",
+"nu ki-iš-[ša-an me-ma-i]"
+]
+],
+"tr": "et elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "58",
+"sec": "§ 10",
+"hl": "",
+"master": "idalauēš=wa=kan ḫurdāuš pa[r]ā al[l]apaḫten",
+"words": [],
+"mss": [
+[
+"A1",
+"I 42",
+"⸢i⸣-da-la-u-e-eš-wa-kán ḫur-da-a-uš pa-[ra]-⸢a⸣ al-[l]a-⸢pa-aḫ⸣-tén"
+]
+],
+"tr": "« Vous avez craché les mauvaises malédictions. »",
+"trlang": "FR"
+},
+{
+"n": "59",
+"sec": "§ 10",
+"hl": "",
+"master": "nu tēkan [paddanzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 43",
+"nu te-kán [pád-da-an-zi]"
+]
+],
+"tr": "[On creuse] la terre",
+"trlang": "FR"
+},
+{
+"n": "60",
+"sec": "§ 10",
+"hl": "",
+"master": "[nu=ka]n UDU kattanda ḫattanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 43",
+"[nu-ká]n UDU kat-ta-an-ta ḫa-ad-da-⸢an⸣-zi"
+]
+],
+"tr": "[et] on abat le mouton dans (le trou).",
+"trlang": "FR"
+},
+{
+"n": "61",
+"sec": "§ 10",
+"hl": "",
+"master": "[n]amma=an=ka[n kattanda] tianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 44",
+"[n]am-ma-an-ká[n kat-ta-an-da] ⸢ti-an⸣-zi ¬¬¬"
+]
+],
+"tr": "[E]nsuite, on le place [dedans].",
+"trlang": "FR"
+},
+{
+"n": "62",
+"sec": "§ 11",
+"hl": "",
+"master": "nu=(š)ši NINDA.GUR4.RA KU7 awan katta [tianz]i",
+"words": [],
+"mss": [
+[
+"A1",
+"I 45",
+"nu-⸢uš⸣-ši 1 NINDA.GUR4.RA KU7 a-wa-an kat-ta [ti-an-z]i"
+]
+],
+"tr": "On [dépos]e avec lui un gros pain sucré",
+"trlang": "FR"
+},
+{
+"n": "63",
+"sec": "§ 11",
+"hl": "",
+"master": "GEŠTIN=ya [š]ipanti",
+"words": [],
+"mss": [
+[
+"A1",
+"I 45",
+"GEŠTIN-ia [š]i-pa-an-ti"
+]
+],
+"tr": "et elle fait une libation de vin.",
+"trlang": "FR"
+},
+{
+"n": "64",
+"sec": "§ 11",
+"hl": "",
+"master": "nu šer anda appan[zi]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 46",
+"nu še-er an-da ap-pa-an-[zi] ¬¬¬"
+]
+],
+"tr": "[On] recouvre (le tout).",
+"trlang": "FR"
+},
+{
+"n": "65",
+"sec": "§ 12",
+"hl": "",
+"master": "nu UDU GE6 [ū]nniyanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 47",
+"nu UDU GE6 [u-u]n-ni-ia-an-zi"
+]
+],
+"tr": "On [a]mène un mouton noir.",
+"trlang": "FR"
+},
+{
+"n": "66",
+"sec": "§ 12",
+"hl": "",
+"master": "n=an=šam[aš=š]an {MUNUS}ŠU.GI šer ēpzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 47",
+"na-an-ša-m[a-aš-ša]-an {MUNUS}ŠU.GI še-er ⸢e⸣-ep-zi"
+]
+],
+"tr": "La Vieille Femme le tend au-dessus d'eu[x]",
+"trlang": "FR"
+},
+{
+"n": "67",
+"sec": "§ 12",
+"hl": "",
+"master": "[nu k]iššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"I 48",
+"[nu k]i-iš-ša-an me-ma-i"
+]
+],
+"tr": "[et] elle parle [de la m]anière suivante :",
+"trlang": "FR"
+},
+{
+"n": "68",
+"sec": "§ 12",
+"hl": "",
+"master": "SAG.D[U{MEŠ}=w]a=šmaš NÍ.TE-aš [ḫ]ūmand[aš] tarpalliš UDU GE6",
+"words": [],
+"mss": [
+[
+"A1",
+"I 48",
+"SAG.D[U{MEŠ}-w]a-aš-ma-aš NÍ.TE-aš [ḫ]u-u-ma-an-d[a-aš] tar-pa-al-li-iš UDU GE6"
+]
+],
+"tr": "« Pour vos têt[es] et votre personne toutes entièr[es], le substitut (est) un mouton noir.",
+"trlang": "FR"
+},
+{
+"n": "69",
+"sec": "§ 12",
+"hl": "",
+"master": "KA[×U-i] EME-i [ḫ]urtiyaš=(š)a EGIR-an",
+"words": [],
+"mss": [
+[
+"A1",
+"I 49",
+"KA[×U-i] EME-i [ḫ]ur-ti-ia-aš-ša EGIR!(EME)-an"
+]
+],
+"tr": "Les [m]alédictions aussi (sont) derrière (sa) bou[che] (et sa) langue ! »",
+"trlang": "FR"
+},
+{
+"n": "70",
+"sec": "§ 12",
+"hl": "",
+"master": "n=an=šamaš=šan [še]r arḫa waḫ[nuzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 50",
+"na-an-ša-ma-aš-ša-an [še-e]r ar-ḫa wa-aḫ-[nu-zi] ¬¬¬"
+]
+],
+"tr": "Elle le fait tourner [au-des]sus d'eux.",
+"trlang": "FR"
+},
+{
+"n": "71",
+"sec": "§ 13",
+"hl": "",
+"master": "[nu]=(š)ši=kan 2 [E]N SISKUR KAxU-i anda al[lapaḫ]ḫanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 51",
+"[nu-u]š-ši-⸢kán⸣ 2 [E]N SISKUR KAxU-i an-da al-[la-pa-aḫ]-ḫa-an-zi"
+]
+],
+"tr": "Les deux patients cr[ac]hent dans sa bouche",
+"trlang": "FR"
+},
+{
+"n": "72",
+"sec": "§ 13",
+"hl": "",
+"master": "nu UDU ḫadd[a]nzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 52",
+"nu UDU ḫa-ad-d[a-a]n-zi"
+]
+],
+"tr": "(puis) on abat le mouton.",
+"trlang": "FR"
+},
+{
+"n": "73",
+"sec": "§ 13",
+"hl": "",
+"master": "namma=an arḫ[a ḫap]pešša[nanzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 52",
+"nam-ma-an ar-ḫ[a ḫa-ap]-pé-eš-ša-[na-an-zi]"
+]
+],
+"tr": "Ensuite, [on] le [dé]membre.",
+"trlang": "FR"
+},
+{
+"n": "74",
+"sec": "§ 13",
+"hl": "",
+"master": "nu GUNNI i[a]n[z]i",
+"words": [],
+"mss": [
+[
+"A1",
+"I 53",
+"nu GUNNI ⸢i⸣-[a]n-[z]i"
+]
+],
+"tr": "On fabrique un foyer",
+"trlang": "FR"
+},
+{
+"n": "75",
+"sec": "§ 13",
+"hl": "",
+"master": "n=an arḫa [warnuwanzi]",
+"words": [],
+"mss": [
+[
+"A1",
+"I 53",
+"na-an ar-ḫa [ _ _ _ _ _ _ ] ¬¬¬"
+]
+],
+"tr": "et on le (= le mouton) [fait brûler] entièrement.",
+"trlang": "FR"
+},
+{
+"n": "76",
+"sec": "§ 14",
+"hl": "",
+"master": "LÀL=ya=(š)ši=kan Ì {GIŠ}[S]ERTUM šer lāḫuwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 54",
+"LÀL-ia-aš-ši-kán Ì {GIŠ}[S]E20-ER-TUM še-er l[a-a-ḫu]-wa-an-zi"
+],
+[
+"D1",
+"II 1",
+"[ _ _ _ _ _ _ {GIŠ}SE20-E]R-TUM še-er la-a-ḫu-wa-an-zi"
+]
+],
+"tr": "On verse sur lui du miel (et) de l'huile d'olive.",
+"trlang": "FR"
+},
+{
+"n": "77",
+"sec": "§ 14",
+"hl": "",
+"master": "[NINDA.GUR4.RA KU7 parš]iya",
+"words": [],
+"mss": [
+[
+"A1",
+"I 54",
+"[ _ _ _ _ pár-š]i-ia"
+],
+[
+"D1",
+"II 2",
+"[ _ _ _ _ _ _ ]"
+]
+],
+"tr": "Elle [rom]pt [un gros pain sucré],",
+"trlang": "FR"
+},
+{
+"n": "78",
+"sec": "§ 14",
+"hl": "",
+"master": "n=an=kan ḫaššī anda peššiyazi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 55",
+"na-an-kán ḫa-aš-ši-i an-⸢da pé-eš-ši-ia-zi⸣"
+],
+[
+"D1",
+"II 2",
+"[n]a-an-kán IZI-i pé-eš-ši-ia-zi"
+]
+],
+"tr": "le jette dans le foyer",
+"trlang": "FR"
+},
+{
+"n": "79",
+"sec": "§ 14",
+"hl": "",
+"master": "GEŠTIN=ya šipanti",
+"words": [],
+"mss": [
+[
+"A1",
+"I 55",
+"GEŠTIN-ia ši-pa-an-ti ¬¬¬"
+],
+[
+"D1",
+"II 3",
+"[ _ _ _ _ _ _ ] ¬¬¬"
+]
+],
+"tr": "et fait une libation de vin.",
+"trlang": "FR"
+},
+{
+"n": "80",
+"sec": "§ 15",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI ŠAḪ.TUR dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 56",
+"nu {MUNUS}ŠU.GI ŠAḪ.TUR da-a-i"
+],
+[
+"D1",
+"II 4",
+"[ _ _ _ _ _ _ _ _ _ ]"
+]
+],
+"tr": "La Vieille Femme prend le porcelet",
+"trlang": "FR"
+},
+{
+"n": "81",
+"sec": "§ 15",
+"hl": "",
+"master": "n=an=šamaš=kan šer ēpzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 56'",
+"na-an-ša-ma-aš-kán še-er e-ep-zi"
+],
+[
+"D1",
+"II 4",
+"[na-an-ša]-ma-aš-kán še-er e-ep-⸢zi⸣"
+]
+],
+"tr": "et le tend au-dessus d'eux.",
+"trlang": "FR"
+},
+{
+"n": "82",
+"sec": "§ 15",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"I 57",
+"nu ki-iš-ša-an me-ma-⸢i⸣"
+],
+[
+"D1",
+"II 5",
+"[ _ _ _ _ _ _ _ _ ]"
+]
+],
+"tr": "Elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "83",
+"sec": "§ 15",
+"hl": "",
+"master": "kāša=war=aš Ú-it ḫalkit warkanza",
+"words": [],
+"mss": [
+[
+"A1",
+"I 57",
+"ka-a-ša-wa-ra-aš Ú-it ḫal-ki-it wa-ar-kán-za"
+],
+[
+"D1",
+"II 5",
+"[ _ _ _ _ _ _ Ú-i]t ḫal-ki-it wa-ar-kán-za ¬¬¬"
+]
+],
+"tr": "« Voici, il (est) engraissé avec de l'herbe (et) du grain.",
+"trlang": "FR"
+},
+{
+"n": "84",
+"sec": "§ 15",
+"hl": "",
+"master": "nu=wa kāš EGIR-an UL nepiš aušzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 58",
+"nu-wa ka-a-aš ⸢EGIR⸣-an Ú-UL ne-pí-iš a-uš-zi"
+],
+[
+"B3",
+"II 1",
+"[ _ _ _ _ _ _ _ _ _ ] ne-pí-iš a-uš-zi"
+],
+[
+"D1",
+"II 6",
+"[ _ _ _ _ _ _ _ _ _ ne-pí-i]š a-uš-zi"
+]
+],
+"tr": "Ce (porcelet) ne reverra plus le ciel !",
+"trlang": "FR"
+},
+{
+"n": "85",
+"sec": "§ 15",
+"hl": "",
+"master": "EGIR-pa=ma=wa=za=kan ŠAḪ.TUR{ḪÁ} UL aušzi",
+"words": [],
+"mss": [
+[
+"A1",
+"I 59",
+"EGIR-pa-ma-wa-za-⸢kán⸣ ŠAḪ.TUR{ḪÁ} Ú-UL ⸢a⸣-uš-zi === fin col. i"
+],
+[
+"B3",
+"II 2",
+"[ _ _ _ _ _ _ ŠAḪ.TU]R{ḪÁ} Ú-UL a-uš-zi"
+],
+[
+"D1",
+"II 7",
+"[ _ _ _ _ _ _ _ _ _ _ _ a-u]š-zi"
+]
+],
+"tr": "Il ne reverra plus (les autres) porcelets !",
+"trlang": "FR"
+},
+{
+"n": "86",
+"sec": "§ 15",
+"hl": "",
+"master": "nu kūš EN{MEŠ} SISKUR idālauēš ḫurdāēš QĀTAMMA lē uwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 1",
+"nu ku-u-uš EN{MEŠ} SISKUR i-da-a-la-u-e-eš ḫur-da-a-e-eš QA-TAM-MA le-e ú-wa-an-zi ¬¬¬"
+],
+[
+"B3",
+"II 3",
+"[ _ _ _ _ _ _ _ ] i-da-a-la-u-e-eš [ _ _ _ _ _QA-TAM-M]A le-e ⸢ú-wa⸣-an-zi ¬¬¬"
+],
+[
+"C2",
+"II 1",
+"[…] QA-TAM-MA le-e ⸢ú⸣-[wa-an-zi] ¬¬¬"
+],
+[
+"D1",
+"II 8",
+"[ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ḫur-da]-⸢a-e⸣-eš QA-TAM-MA le-e ú-wa-an-zi ¬¬¬"
+]
+],
+"tr": "Que de même les mauvaises malédictions ne revoient plus ces patients ! »",
+"trlang": "FR"
+},
+{
+"n": "87",
+"sec": "§ 16",
+"hl": "",
+"master": "nu=šmaš=kan ŠAḪ.TUR šer arḫa waḫnuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 3",
+"nu-uš-ma-aš-kán ŠAḪ.TUR še-er ar-ḫa wa-aḫ-nu-zi"
+],
+[
+"B3",
+"II 5",
+"[nu-uš-ma-aš-ká]n ŠAḪ.TUR še-er ar-ḫa wa-aḫ-nu-zi"
+],
+[
+"C2",
+"II 2",
+"[nu-uš-m]a-aš-kán ŠAḪ.TUR še-er ar-ḫa [ _ _ _ _ ]"
+]
+],
+"tr": "Elle fait tourner le porcelet au-dessus d'eux",
+"trlang": "FR"
+},
+{
+"n": "88",
+"sec": "§ 16",
+"hl": "",
+"master": "namma=an=kan kunanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 4",
+"nam-ma-an-kán ku-na-an-zi"
+],
+[
+"B3",
+"II 6",
+"[nam-ma-an-k]án ku-na-an-zi"
+],
+[
+"C2",
+"II 3",
+"[nam-m]a-⸢an⸣-kán ku-na-an-zi"
+]
+],
+"tr": "puis on le tue.",
+"trlang": "FR"
+},
+{
+"n": "89",
+"sec": "§ 16",
+"hl": "",
+"master": "nu tekan paddānzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 4",
+"nu te-kán pád-da-a-an-zi"
+],
+[
+"B3",
+"II 6",
+"nu te-kán pád-da-an-zi"
+],
+[
+"C2",
+"II 3",
+"nu te-kán [ _ _ _ _ ]"
+]
+],
+"tr": "On creuse la terre",
+"trlang": "FR"
+},
+{
+"n": "90",
+"sec": "§ 16",
+"hl": "",
+"master": "n=an=kan kattanda tianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 5",
+"na-an-kán kat-ta-an-ta ti-an-zi"
+],
+[
+"B3",
+"II 7",
+"[na-an-kán kat]-ta-an-ta ti-an-zi"
+],
+[
+"C2",
+"II 4",
+"[na-an-kán] kat-ta-an-da ti-ia-an-zi"
+]
+],
+"tr": "et on le (= le porcelet) place dans (le trou).",
+"trlang": "FR"
+},
+{
+"n": "91",
+"sec": "§ 16",
+"hl": "",
+"master": "NINDA.GUR4.RA=ya awan katta tianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 5",
+"NINDA.GUR4.RA-ia a-wa-an kat-t[a] [t]i-an-zi"
+],
+[
+"B3+2",
+"II 7",
+"NINDA.GUR4.RA-ia [a-wa-an kat-t]a ti-an-zi"
+],
+[
+"C2",
+"II 4",
+"NINDA.G[UR4.RA-ia a-wa-an] [kat-t]a ti-ia-an-zi"
+]
+],
+"tr": "On dépose un gros pain sucré",
+"trlang": "FR"
+},
+{
+"n": "92",
+"sec": "§ 16",
+"hl": "",
+"master": "GEŠTIN=ya šipanti",
+"words": [],
+"mss": [
+[
+"A1",
+"II 6",
+"⸢GEŠTIN⸣-[y]a ši-pa-an-ti"
+],
+[
+"B3+2",
+"II 8 / II 8",
+"GEŠTIN-ia ši-pa-an-ti"
+],
+[
+"C2",
+"II 5",
+"GEŠTIN ši-i[p-pa-an-ti]"
+]
+],
+"tr": "et elle fait une libation de vin.",
+"trlang": "FR"
+},
+{
+"n": "93",
+"sec": "§ 16",
+"hl": "",
+"master": "nu tekan anda appanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 6",
+"nu te-kán an-da ap-pa-an-zi ¬¬¬"
+],
+[
+"B3+2",
+"II 9 / II 9",
+"nu te-kán an-da ap-pa-an-zi ¬¬¬"
+],
+[
+"C2",
+"II 6",
+"[ _ te-ká]n an-da ap-pa-an-z[i] ¬¬¬"
+]
+],
+"tr": "On recouvre (le tout) de terre.",
+"trlang": "FR"
+},
+{
+"n": "94",
+"sec": "§ 17",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI IM {DUG}išnūran iēzzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 7",
+"[n]u {MUNUS}⸢ŠU.GI⸣ [IM] ⸢{DUG}⸣iš-nu-u-ra-an i-ia-iz-zi"
+],
+[
+"B3+2",
+"II 10 / II 10",
+"nu {MUNUS}ŠU.GI IM-a[š] {DUG}iš-nu-u-ra-an i-e-ez-zi"
+],
+[
+"C2",
+"II 7",
+"[ _ _ _ _ _ _ ] {DUG}iš-nu-ra-an i-e-ez-zi"
+]
+],
+"tr": "La Vieille Femme confectionne un récipient išnuri- en argile.",
+"trlang": "FR"
+},
+{
+"n": "95",
+"sec": "§ 17",
+"hl": "",
+"master": "nu=kan iššanan tepu anda dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 8",
+"nu-kán ⸢iš-ša⸣-na-an ⸢te⸣-pu an-⸢da⸣ da-a-i"
+],
+[
+"B3+2",
+"II 11 / II 11",
+"nu-kán iš-ša-na-[a]n te-pu an-da da-a-i"
+],
+[
+"C2",
+"II 8",
+"[ _ _ iš-ša-na-a]n te-pu an-da da-a-i"
+]
+],
+"tr": "Elle place un peu de pâte dedans",
+"trlang": "FR"
+},
+{
+"n": "96",
+"sec": "§ 17",
+"hl": "",
+"master": "kappani=ya=kan GE6 anda peššiyazzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 8",
+"kap-pa-ni-ia-⸢kán⸣ G[E6] ⸢an-da⸣ [pé-eš-ši-i]a-⸢zi⸣"
+],
+[
+"B3+2",
+"II 12 / II 12",
+"kap-pa-ni-ia-kán GE6 an-da pé-eš-ši-ia-zi"
+],
+[
+"C2",
+"II 9",
+"[ _ _ _ _ _ _ ] an-da pé-eš-ši-ia-zi"
+]
+],
+"tr": "et elle jette du cumin noir dedans.",
+"trlang": "FR"
+},
+{
+"n": "97",
+"sec": "§ 17",
+"hl": "",
+"master": "n=at=kan ANA 2 EN SÍSKUR šer arḫa waḫnuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 9",
+"na-at-kán A-NA 2 EN SISKUR še-er [ _ _ _ _ _ _ ]"
+],
+[
+"B3+2",
+"II 13 / II 13",
+"na-at-kán A-NA 2 EN SÍSKUR še-er ar-ḫa wa-aḫ-nu-zi"
+],
+[
+"C2",
+"II 10",
+"[ _ _ _ _ _ _ ] EN SÍSKUR še-er ar-ḫa [ _ _ _ _ ]"
+]
+],
+"tr": "Elle fait tourner cela au-dessus des deux patients",
+"trlang": "FR"
+},
+{
+"n": "98",
+"sec": "§ 17",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"II 10",
+"[ _ k]i-[i]š-ša-an me-ma-i ¬¬¬"
+],
+[
+"B3+2",
+"II 14 / II 14",
+"nu ki-iš-ša-an me-ma-i ¬¬¬"
+],
+[
+"C2",
+"II 11",
+"[nu ki]-iš-ša-an me-ma-i ¬¬¬"
+]
+],
+"tr": "et elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "99",
+"sec": "§ 18",
+"hl": "",
+"master": "kāš=wa IM-aš maḫḫan wappui EGIR-pa UL paizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 11",
+"[ _ _ _ _ _ _ _ _ _ _ w]a-[a]p-pu-u-i ⸢EGIR⸣-pa Ú-UL [ _ _ _ ]"
+],
+[
+"B3+2",
+"II 15 / II 15",
+"ka-a-aš-wa IM-aš ma-aḫ-ḫa-an wa-ap-pu-i EGIR-pa Ú-UL pa-iz-zi"
+],
+[
+"C2",
+"II 12",
+"[ _ _ _ _ _ _ _ _ _ _ w]a-ap-pu-u-i EGIR-pa Ú-UL [ _ _ _ ]"
+]
+],
+"tr": "« Tout comme cette argile ne retournera pas au rivage,",
+"trlang": "FR"
+},
+{
+"n": "100",
+"sec": "§ 18",
+"hl": "",
+"master": "kappani=ma=wa ḫarkēšzi UL",
+"words": [],
+"mss": [
+[
+"A1",
+"II 12",
+"[ _ _ _ _ _ ḫar-ke-e-eš]-zi Ú-UL{x}"
+],
+[
+"B3+2",
+"II 16 / II 16",
+"kap-pa-ni-ma-wa ḫar-ke-e-eš-zi Ú-UL"
+],
+[
+"C2",
+"II 13",
+"[ _ _ _ _ _ ḫar-k]e-e-eš-zi Ú-UL"
+]
+],
+"tr": "et (tout comme) le cumin (noir) ne blanchira pas",
+"trlang": "FR"
+},
+{
+"n": "101",
+"sec": "§ 18",
+"hl": "",
+"master": "nu=war=at=za damai NUMUN-an UL kišari",
+"words": [],
+"mss": [
+[
+"A1",
+"II 13",
+"[ _ _ _ _ _ _ _ _ _ _ _ _ ] ki-ša-ri ¬¬¬"
+],
+[
+"B3+2",
+"II 17 / II 17",
+"nu-wa-ra-at-za ta-ma-i NUMUN-an ⸢Ú⸣-UL ki-ša-ri ¬¬¬"
+],
+[
+"C2",
+"II 14",
+"[ _ _ _ _ _ _ _ _ NUMUN]-an Ú-UL ki-ša-ri ¬¬¬"
+]
+],
+"tr": "et ne deviendra pas une autre graine,",
+"trlang": "FR"
+},
+{
+"n": "102",
+"sec": "§ 19",
+"hl": "",
+"master": "iššanaš=ma=wa=kan kāš DINGIR{MEŠ}-aš {NINDA}ḫarši UL paizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 14",
+"[ _ _ _ _ _ _ _ _ _ _ _ _ _ {NINDA}ḫa]r-[š]i Ú-UL [ _ _ _ ]"
+],
+[
+"B3+2",
+"II 18 / II 18",
+"iš-ša-na-aš-ma-wa-kán ka-a-aš DINGIR!{MEŠ}-aš {NINDA}ḫar-ši Ú-UL pa-iz-zi"
+],
+[
+"C2",
+"II 15",
+"[ _ _ _ _ _ _ _ _ _ DINGIR{ME]}Š-aš {NINDA}ḫar-ši Ú-UL pa-iz-zi"
+]
+],
+"tr": "(tout comme) cette pâte n'ira pas dans le pain des dieux,",
+"trlang": "FR"
+},
+{
+"n": "103",
+"sec": "§ 19",
+"hl": "",
+"master": "kēdaš=a=wa=kan ANA 2 EN SÍSKUR idāluš EME-aš NÍ.TE-aš QĀTAMMA lē paizzi",
+"words": [],
+"mss": [
+[
+"B3+2",
+"II 19 / II 19",
+"ke-e-da-ša-wa-kán A-NA 2 EN SÍSKUR i-da-a-lu-uš EME-aš NÍ.TE-aš QA-TAM-MA le-e pa-iz-⸢zi⸣ ¬¬¬"
+],
+[
+"C2",
+"II 16",
+"[… E] N SÍSKUR{MEŠ} […] QA-TAM-MA le-e pa-iz-zi ¬¬¬"
+],
+[
+"D2",
+"II 1'",
+"[ _ _ _ _ _ _ _ _ _ _ i-da-a-lu-u]š ⸢EME⸣-[aš _ _ _ ] [ _ _ pa-i]z-zi ¬¬¬"
+]
+],
+"tr": "que de même la langue mauvaise n'aille pas dans le corps de ces deux patients ! »",
+"trlang": "FR"
+},
+{
+"n": "104",
+"sec": "§ 20",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI ḫarziyallan dāi",
+"words": [],
+"mss": [
+[
+"B2+9",
+"II 21 / 1'",
+"nu {MUNUS}ŠU.GI ḫar-zi-ia-al-la-an da-a-i"
+],
+[
+"C2",
+"II 18",
+"[…] da-a-i"
+],
+[
+"D2",
+"II 3'",
+"[ _ _ _ _ ḫar-zi-i]a-al-la-an ⸢da⸣-[a-i]"
+]
+],
+"tr": "La Vieille Femme prend une salamandre",
+"trlang": "FR"
+},
+{
+"n": "105",
+"sec": "§ 20",
+"hl": "",
+"master": "nu=(š)ši=kan SÍG SA5 SÍG ZA.GÌN anda ḫulaliyazi",
+"words": [],
+"mss": [
+[
+"B2+9",
+"II 22 / 2'",
+"nu-uš-ši-kán SÍG SA5 SÍG ZA.GÌN an-da ḫu-u-la-⸢li-ia-zi⸣"
+],
+[
+"C2",
+"II 19",
+"[…] an-da ḫu-la-li-ia-zi"
+],
+[
+"D2",
+"II 4'",
+"[ _ _ _ _ SÍG] SA5 an-da ḫu-u-l[a-li-ia-az-zi]"
+]
+],
+"tr": "et elle enroule de la laine rouge (et de) la laine bleue autour d'elle.",
+"trlang": "FR"
+},
+{
+"n": "106",
+"sec": "§ 20",
+"hl": "",
+"master": "n=an=kan ANA 2 EN SÍSKUR šer arḫa waḫnuzi",
+"words": [],
+"mss": [
+[
+"B2+4+9",
+"II 23 / II 23 / 3'",
+"na-an-kán A-NA 2 EN SÍSKUR še-er ar-ḫa wa-aḫ-nu-zi"
+],
+[
+"C2",
+"II 20",
+"[ _ _ _ _ _ _ _ _ _ ] še-er ar-ḫa [ _ _ _ _ ]"
+],
+[
+"D2",
+"II 5'",
+"na-an-[kán _ _ _ _ SISKU]R še-er ar-ḫa wa-[aḫ-nu-zi]"
+]
+],
+"tr": "Elle la fait tourner au-dessus des deux patients",
+"trlang": "FR"
+},
+{
+"n": "107",
+"sec": "§ 20",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"B2+4+9",
+"II 24 / II 24 / 4'",
+"nu ki-iš-ša-an me-ma-i ¬¬¬"
+],
+[
+"C2",
+"II 21",
+"[ _ _ _ _ _ ] me-ma-i ¬¬¬"
+],
+[
+"D2",
+"II 6'",
+"nu ki-i[š-ša-an _ _ _ ]"
+]
+],
+"tr": "et parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "108",
+"sec": "§ 21",
+"hl": "",
+"master": "karapdu=wa piddālliš GÌR-aš idālun EME-an",
+"words": [],
+"mss": [
+[
+"B2+4+9",
+"II 25 / II 25 / 5'",
+"kar-ap-⸢du-wa⸣ pít-ti-ia-li-iš ⸢GÌR⸣-aš i-da-a-lu-[un] EME-an"
+],
+[
+"C2",
+"II 22",
+"[ _ _ _ _ _ _ _ _ _ GÌR]-aš i-da-a-lu-un [ _ _ ]"
+],
+[
+"D2",
+"II 6'",
+"kar-ap-du-wa píd-da-a-li-[iš _ _ i-d]a-a-lu-un EME-an"
+]
+],
+"tr": "« Que (son) pied rapide emporte la langue mauvaise !",
+"trlang": "FR"
+},
+{
+"n": "109",
+"sec": "§ 21",
+"hl": "",
+"master": "nu=war=an iškišaz karapdu",
+"words": [],
+"mss": [
+[
+"B2+4+9",
+"II 26 / II 26 / 6'",
+"nu-wa-ra-an iš-ki-ša-az [k]ar-ap-du"
+],
+[
+"C2",
+"II 23",
+"[ _ _ _ _ _ _ _ _ ] kar-ap-du"
+],
+[
+"D2",
+"II 8'",
+"nu-wa-ra-an i[š-ki-ša-a]z kar-ap-du"
+]
+],
+"tr": "Qu'elle la porte sur le dos !",
+"trlang": "FR"
+},
+{
+"n": "110",
+"sec": "§ 21",
+"hl": "",
+"master": "ZU9-az=(zi)ya=wa[r=at] karapdu idālu KAxU-iš idālun EME-an",
+"words": [],
+"mss": [
+[
+"B2+4",
+"II 27 / II 27",
+"[IŠ-T]U EME{ḪÁ}-ŠU-ia-wa-ra-an kar-ap-du [i-da-a-l]u KAxU-iš i-da-a-lu-un EME-an ¬¬¬"
+],
+[
+"C2",
+"II 24",
+"[ _ _ _ _ _ ] ⸢kar-ap⸣-du"
+],
+[
+"D2",
+"II 9'",
+"ZU9-az-zi-ia-wa-[ra-at kar-a]p-⸢du⸣ i-da-a-lu [ _ _ ] i-da-lu-un EME-⸢an⸣"
+],
+[
+"H3",
+"II 1'",
+"[…]-du? […]-an ¬¬¬"
+]
+],
+"tr": "Que (ses) dent(s) emportent cela, la mauvaise bouche (et) la langue mauvaise ! »",
+"trlang": "FR"
+},
+{
+"n": "111",
+"sec": "§ 22",
+"hl": "",
+"master": "EGIR-anda=ma=za {MUNUS}Š[U.GI] UR.TUR dāi",
+"words": [],
+"mss": [
+[
+"B2+4",
+"II 29 / II 29",
+"[ _ _ _ _ _ _ _ _ _ _ ]"
+],
+[
+"D2",
+"II 10'",
+"⸢EGIR⸣-an-da-ma-za ⸢{MUNUS}⸣Š[U.GI] UR.TUR da-a-i"
+],
+[
+"H3",
+"II 3'",
+"[ _ _ _ _ _ _ _ _ _ _ ]"
+]
+],
+"tr": "Ensuite, la Vie[ille Femme] prend le chiot",
+"trlang": "FR"
+},
+{
+"n": "112",
+"sec": "§ 22",
+"hl": "",
+"master": "n=an=kan ANA 2 EN SISKUR š[er arḫa] waḫnuzi",
+"words": [],
+"mss": [
+[
+"B2+4",
+"II 29 / II 29",
+"na-an-kán A-NA 2 EN SISKUR [ _ _ _ _ _ _ _ _ ]"
+],
+[
+"D2",
+"II 11'",
+"na-an-kán A-NA EN SISKUR š[e-er ar-ḫa] wa-aḫ-nu-zi"
+],
+[
+"H3",
+"II 3'",
+"[ _ _ _ _ _ ] 2 EN SISKUR [ _ _ _ _ _ _ _ _ ]"
+]
+],
+"tr": "et elle le fait tourner au-[dessus] des deux patients.",
+"trlang": "FR"
+},
+{
+"n": "113",
+"sec": "§ 22",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"B4",
+"II 30",
+"[ _ ki-iš]-ša-an me-ma-i"
+],
+[
+"D2",
+"II 12'",
+"nu ki-iš-ša-an me-ma-i"
+],
+[
+"H3",
+"II 4'",
+"[nu ki-iš-š]a-an me-ma-i"
+]
+],
+"tr": "Elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "114",
+"sec": "§ 22",
+"hl": "",
+"master": "tarpalliš=wa NÍ.TE{MEŠ}-aš ḫūmandaš",
+"words": [],
+"mss": [
+[
+"B4",
+"II 31",
+"[…-d]a-aš ¬¬¬"
+],
+[
+"D2",
+"II 13'",
+"tar-pa-al-li-iš-wa NÍ.TE{MEŠ}-aš ḫu-u-ma-an-[da-aš]"
+],
+[
+"H2+3",
+"II 5' (",
+"=1') / II 5' [ _ _ _ _ _ _ ] NÍ.TE-aš ḫu-⸢u⸣-ma-an-da-aš ¬¬¬"
+]
+],
+"tr": "« (Il est) le substitut pour vos personnes toutes entières. »",
+"trlang": "FR"
+},
+{
+"n": "115",
+"sec": "§ 23",
+"hl": "",
+"master": "nu=(š)ši=kan iššī anda allapaḫḫanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 24'",
+"[n]u-⸢uš-ši-kán⸣ [ _ _ _ _ _ _ _ _ _ _ _ _ ]"
+],
+[
+"D2",
+"II 14'",
+"nu-uš-ši-kán iš-ši-i an-da al-la-pa-aḫ-ḫa-[an-zi]"
+],
+[
+"H2+3",
+"II 6' (",
+"=2') / II 6' [ _ _ _ _ i]š-ši-i an-da al-la-pa-aḫ-ḫa-an-zi"
+]
+],
+"tr": "Ils crachent dans sa bouche",
+"trlang": "FR"
+},
+{
+"n": "116",
+"sec": "§ 23",
+"hl": "",
+"master": "nu kiššan tezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 25'",
+"nu ki-iš-ša-[an _ _ _ ]"
+],
+[
+"D2",
+"II 15'",
+"nu ki-iš-ša-an te-ez-zi"
+],
+[
+"H2+3",
+"II 7' (",
+"=3') / II 7' [nu ki-iš-š]a-an me-ma-i"
+]
+],
+"tr": "et elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "117",
+"sec": "§ 23",
+"hl": "",
+"master": "parā=war=an=kan allapaḫten apel U4.KAM-aš ḫurtauš",
+"words": [],
+"mss": [
+[
+"A1",
+"II 25'",
+"[ _ _ _ _ _ _ _ _ _ _ _ _ _ ] a-pé-e-el [ _ _ _ _ _ _ _ ]"
+],
+[
+"D2",
+"II 15'",
+"pa-ra-a-wa-kán al-la-pa-aḫ-tén a-pé-el U4.KAM-aš ḫu-ur-ta-uš"
+],
+[
+"H2+3",
+"II 7' (",
+"=3') / II 7' pa-ra-a-wa-ra-an-kán al-la-pa-aḫ-tén =4') / II 8'[ _ _ _ U]4.KAM-aš ḫur-ti-ia-aš ⸢EME⸣-an"
+]
+],
+"tr": "« Vous avez craché les malédictions de ce jour. »",
+"trlang": "FR"
+},
+{
+"n": "118",
+"sec": "§ 23",
+"hl": "",
+"master": "nu=kan UR.TUR kunanzi",
+"words": [],
+"mss": [
+[
+"D2",
+"II 17'",
+"nu-kán UR.TUR ku-na-an-zi"
+],
+[
+"H1+2+3",
+"II 9' (",
+"=8') / 5' / II 9' ⸢nu⸣-kán ⸢UR⸣.TUR ku-na-an-zi"
+]
+],
+"tr": "On tue le chiot.",
+"trlang": "FR"
+},
+{
+"n": "119",
+"sec": "§ 23",
+"hl": "",
+"master": "namma=an ḫāriyanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 27'",
+"[n]am-ma-an [ _ _ _ _ _ ] ¬¬¬"
+],
+[
+"C3",
+"II 32'",
+"nam-m[a-an …] ¬¬¬"
+],
+[
+"D2",
+"II 18'",
+"nam-ma-an ḫa-a-ri-ia-an-zi ¬¬¬"
+],
+[
+"H1+2+3",
+"II 9' (",
+"=8') / 5' / II 9' nam-ma-an ḫa-a-ri-ia-an-zi ¬¬¬"
+]
+],
+"tr": "Ensuite, on l'enterre.",
+"trlang": "FR"
+},
+{
+"n": "120",
+"sec": "§ 24",
+"hl": "",
+"master": "nu=kan {MUNUS}ŠU.GI ANA 2 EN SISKUR wātar šarā papparašzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 28'",
+"[nu-ká]n {MUNUS}ŠU.GI [A-N]A 2 EN SISKUR wa-a-tar še-er ar-ḫa [ _ _ _ _ _ ]"
+],
+[
+"C3",
+"II 33'",
+"[…] wa-a-[tar …]"
+],
+[
+"D2",
+"II 19'",
+"[ _ _ ] {MUNUS}ŠU.GI A-NA 2 EN{MEŠ} SISKUR wa-a-tar ša-ra-a [pa]-ap-pár-aš-zi"
+],
+[
+"H1+2",
+"II 10 (",
+"=9') / 6' nu-kán {MUNUS}ŠU.[G]I A-NA 2 EN SÍSKUR [ _ _ _ _ _ ] =10') / 7' ša-ra-a pa-a[p-pár-aš-zi]"
+]
+],
+"tr": "La Vieille Femme asperge d'eau les deux patients",
+"trlang": "FR"
+},
+{
+"n": "121",
+"sec": "§ 24",
+"hl": "",
+"master": "n=aš parkunuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 29'",
+"[nu-u]š pár-⸢ku⸣-nu-⸢zi⸣"
+],
+[
+"C3",
+"II 34'",
+"[… pár-k]u-nu-[zi]"
+],
+[
+"D2",
+"II 20'",
+"na-aš pár-ku-nu-uz-zi"
+],
+[
+"H1",
+"II 11' (",
+"=10') […]"
+]
+],
+"tr": "et elle les purifie.",
+"trlang": "FR"
+},
+{
+"n": "122",
+"sec": "§ 24",
+"hl": "",
+"master": "iššanan=a=šmaš=kan šer arḫa waḫ[nu]zi",
+"words": [],
+"mss": [
+[
+"A1+3",
+"II 29' / Ro 1'",
+"iš-ša-na-an-na-aš-⸢ma⸣-aš-kán [še-e]r a[r-ḫa wa-aḫ-nu]-zi ¬¬¬"
+],
+[
+"C3",
+"II 35'",
+"[… ar-ḫ]a wa-a[ḫ-nu-zi] ¬¬¬"
+],
+[
+"D2",
+"II 21'",
+"[i]š-na-an-na-aš-ma-aš-kán še-er ar-ḫa ⸢wa-aḫ⸣-[nu-u]z-zi ¬¬¬"
+],
+[
+"H1",
+"II 12' (",
+"=11') iš-ša-na-an-na-[aš-ma-aš-kán …] ¬¬¬"
+]
+],
+"tr": "Elle fait tou[rn]er de la pâte au-dessus d'eux.",
+"trlang": "FR"
+},
+{
+"n": "123",
+"sec": "§ 25",
+"hl": "",
+"master": "EGIR-anda=ma IM-aš išnuran iē[z]zi",
+"words": [],
+"mss": [
+[
+"A1+3",
+"II 30'",
+"EGIR-an-da-ma IM-[aš] ⸢{DUG}⸣iš-nu-⸢ra⸣-an i-⸢e⸣-[ez]-zi"
+],
+[
+"C3",
+"II 36'",
+"[… i-i]a-zi"
+],
+[
+"D2",
+"II 22'",
+"[EGI]R-[an-da-ma {MUNU]}SŠU.GI I[M-aš _ _ _ _ _ ] [ _ _ _ _ ]"
+],
+[
+"H1",
+"II 13' (",
+"=12') nu EGIR-an-da IM-a[š …]"
+]
+],
+"tr": "Ensuite, elle fabrique un récipient išnūri- en argile,",
+"trlang": "FR"
+},
+{
+"n": "124",
+"sec": "§ 25",
+"hl": "",
+"master": "[n=a]š[t]a Ì-an anda lāḫuwai",
+"words": [],
+"mss": [
+[
+"A1+3",
+"II 31' / Ro 3''",
+"[na-a]š-[t]a Ì-an an-da la-a-ḫu-wa-i"
+],
+[
+"H1",
+"II 14' (",
+"=13') nu-kán Ì-an an-da […]"
+]
+],
+"tr": "elle verse de l'huile dedans,",
+"trlang": "FR"
+},
+{
+"n": "125",
+"sec": "§ 25",
+"hl": "",
+"master": "SÍG ZA.GÌN=ya=kan anda peššiyazi",
+"words": [],
+"mss": [
+[
+"A1+3",
+"II 31' / Ro 3''",
+"SÍG ZA.G[ÌN-i]a-kán [an-d]a ⸢pé⸣-eš-ši-ia-zi"
+],
+[
+"C3",
+"II 37'",
+"[… SÍ]G ZA.GÌN-ia-[kán …]"
+],
+[
+"H1",
+"II 15' (",
+"=14') [… a]n-da pé-eš-ši-ia-z[i]"
+]
+],
+"tr": "elle y jette de la laine bleue",
+"trlang": "FR"
+},
+{
+"n": "126",
+"sec": "§ 25",
+"hl": "",
+"master": "karšan=(n)a=kan anda išḫui",
+"words": [],
+"mss": [
+[
+"A1+3",
+"II 32' / Ro 4''",
+"kar-ša-an-na-kán an-da iš-ḫu-i"
+],
+[
+"C3",
+"II 38'",
+"[…]-kán an-d[a …]"
+],
+[
+"H1",
+"II 15' (",
+"=14') […]"
+]
+],
+"tr": "et elle y verse de l'orge.",
+"trlang": "FR"
+},
+{
+"n": "127",
+"sec": "§ 25",
+"hl": "",
+"master": "n=at {MUNUS}ŠU.GI ANA 2 EN SISKUR {TÚG}še[kn]uš kattan ēpzi",
+"words": [],
+"mss": [
+[
+"A1+3",
+"II 33' / Ro 5''",
+"na-⸢at⸣ {MUNUS}ŠU.GI A-NA 2 EN SISKUR {TÚG}še-e[k-n]u-uš kat-ta-⸢an⸣ e-ep-zi ¬¬¬"
+],
+[
+"C3",
+"II 39'",
+"[…] SISKUR x[…] […] e-ep-z[i] ¬¬¬"
+],
+[
+"H1",
+"II 16' (",
+"=15') na-⸢at {MUNUS}ŠU.GI⸣ A-NA […] =16') ⸢kat⸣-ta-an e-⸢ep⸣-z[i] ¬¬¬"
+]
+],
+"tr": "La Vieille Femme tient les deux patients par dessous (leur) vêtement šeknu-",
+"trlang": "FR"
+},
+{
+"n": "128",
+"sec": "§ 26",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1+3",
+"II 34' / Ro 6''",
+"nu ki-iš-ša-an me-ma-i"
+],
+[
+"H1",
+"II 18' (",
+"=17') ⸢nu ki-iš-ša⸣-an me-m[a-i]"
+]
+],
+"tr": "et parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "129",
+"sec": "§ 26",
+"hl": "",
+"master": "k[āša=wa] ŠA {D}IŠTAR {DUG}išnuraš",
+"words": [],
+"mss": [
+[
+"A1+3",
+"II 34' / Ro 6''",
+"k[a-a-ša-wa] ŠA {D}IŠTAR {DUG}iš-nu-ra-aš"
+],
+[
+"C3",
+"II 41'",
+"[…] ŠA {D}IŠTAR […]"
+],
+[
+"H1",
+"II 18' (",
+"=17') […] =18') […]"
+]
+],
+"tr": "« V[oici] le récipient išnuri- de Šaušga.",
+"trlang": "FR"
+},
+{
+"n": "130",
+"sec": "§ 26",
+"hl": "",
+"master": "nu=wa=šmaš [āšš]ui TI-anni parā tarnan ḫardu",
+"words": [],
+"mss": [
+[
+"A1+3",
+"II 35' / Ro 7''",
+"n[u]-wa-aš-ma-aš [ _ _ _ _ T]I-an-ni pa-ra-a tar-na-[a]n ḫar-du"
+],
+[
+"C3",
+"II 42'",
+"[… a-aš-š]u-i TI-an-ni […]"
+],
+[
+"H1",
+"II 19' (",
+"=18') nu-wa-[…] =19') […] x x […]"
+]
+],
+"tr": "Qu'il libère (le mal loin de) vous, pour (votre) [bien-êt]re (et votre) vie.",
+"trlang": "FR"
+},
+{
+"n": "131",
+"sec": "§ 26",
+"hl": "",
+"master": "idālaue=ma=wa=šma[š=kan u]d[d]āni QĀTAMMA munnāid[du]",
+"words": [],
+"mss": [
+[
+"A1+3",
+"II 36' / Ro 8''",
+"i-da-a-la-u-e-m[a]-⸢wa-aš-ma⸣-[aš-kán u]d-[d]a-a-ni QA-TAM-MA mu-⸢un-na-a⸣-i[d]-⸢du⸣ ¬¬¬"
+],
+[
+"C3",
+"II 43'",
+"[i-da]-⸢a⸣-la-u-e-ma-wa-aš-m[a-aš-kán …] […] mu-un-na-a-id-[du] ¬¬¬"
+]
+],
+"tr": "Que, de même, [il] (le) cache (loin de) vous, dans une mauvaise chose ! »",
+"trlang": "FR"
+},
+{
+"n": "132",
+"sec": "§ 27",
+"hl": "",
+"master": "EGIR-anda=ma [7 {DUG}ḫupuwai] dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 37'",
+"EGIR-an-da-ma [7 {DUG}ḫu-pu-wa-i] ⸢da-a⸣-i"
+],
+[
+"C3",
+"II 45'",
+"[…] da-a-i"
+],
+[
+"D2",
+"III 1'",
+"[ _ _ _ _ _ _ _ _ _ d]a-a-i"
+]
+],
+"tr": "Ensuite, elle prend [sept récipients hupuwai-]",
+"trlang": "FR"
+},
+{
+"n": "133",
+"sec": "§ 27",
+"hl": "",
+"master": "n=at=kan GEŠTIN-it Ì SERTUM pittalwanit [LÀ]L-it šun[nai]",
+"words": [],
+"mss": [
+[
+"A1",
+"II 37'",
+"na-at-kán ⸢GEŠTIN⸣-it {x} Ì {GIŠ}SE20-ER-[TUM LÀ]L-it šu-[u]n-[na-i]"
+],
+[
+"C3",
+"II 46'",
+"[…] {GIŠ}SE20-ER-TI pí-[it-tal-wa-ni-it] […]"
+],
+[
+"D2",
+"III 2'",
+"[ _ _ _ _ _ _ _ SE20-ER-TU]M pít-ta[l-wa-ni-it] [ _ _ _ _ _ ]"
+]
+],
+"tr": "et [elle] les remplit de vin, d'huile d'olive vierge (et) de [mi]el.",
+"trlang": "FR"
+},
+{
+"n": "134",
+"sec": "§ 27",
+"hl": "",
+"master": "{GIŠ}INBI{ḪÁ}=ya=(š)ša[n] {GIŠ}PÈŠ {GIŠ}GEŠTIN ḪÁD.D[U.A] {UZU}SA MUN {UZU}Ì.UDU anda dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 38'",
+"[{GIŠ}]IN-BI{ḪÁ}-[ia-aš]-ša-an {GIŠ}PÈŠ {GIŠ}GEŠT[IN ḪÁD.DU.A] {UZU}SA MUN {UZU}Ì.UDU an-da ⸢da-a-i⸣ ¬¬¬"
+],
+[
+"C3",
+"II 47'",
+"{GIŠ}IN-BI{ḪÁ}-ia-aš-ša-[an …] […] {UZU}SA MUN-an […] an-da da-a-i ¬¬¬"
+],
+[
+"D2",
+"III 3'",
+"[ _ _ _ _ _ _ _ _ _ _ ] {GIŠ}GEŠTIN ḪÁD.D[U.A] [ _ _ _ _ _ _ an]-da da-a-[i]"
+]
+],
+"tr": "Elle y place des fruits, (à savoir) de(s) figue(s), des raisins secs, un tendon, du sel et de la graisse animale.",
+"trlang": "FR"
+},
+{
+"n": "135",
+"sec": "§ 28",
+"hl": "",
+"master": "[nu=kan {MUNUS}ŠU.G]I {DUG}ḫupuwai ḫaššī anda [laḫu]škezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 40'",
+"[ _ _ _ _ _ {DUG}ḫu]-pu-wa-i ḫa-aš-ši-i an-da [ _ _ _ _ _ _ ]"
+],
+[
+"C3",
+"II 50'",
+"[ _ _ {MUNUS}ŠU.G]I {DUG}ḫu-pu-wa-i ḫa-aš-ši-i an-da [la-ḫu-u]š-ke-ez-zi"
+],
+[
+"D2",
+"III 5'",
+"[ _ _ _ _ _ {DUG}ḫu-pu-wa]-i ḫa-aš-ši-i [ _ _ ] [ _ _ _ _ _ _ ]"
+]
+],
+"tr": "[La Vieille Femm]e [v]ide les récipients hupuwai- dans le foyer un par un",
+"trlang": "FR"
+},
+{
+"n": "136",
+"sec": "§ 28",
+"hl": "",
+"master": "{DUG}ḫūpuwaya=ma duwarnieškezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 41'",
+"[{DU]}Gḫu-u-pu-wa-ia-ma du-wa-ar-n[i]<-iš>-ke-ez-zi"
+],
+[
+"C3",
+"II 51'",
+"{DUG}ḫu-pu-wa-ia-ma du-wa-ar-ni-eš-ke-ez-zi"
+],
+[
+"D2",
+"III 6'",
+"[{DUG}]ḫu-u-pu-wa-ia du-[wa-ar-ni-iš-ke-ez-zi] ¬¬¬"
+]
+],
+"tr": "(puis) elle casse les récipients hupuwai- un par un.",
+"trlang": "FR"
+},
+{
+"n": "137",
+"sec": "§ 28",
+"hl": "",
+"master": "nu memiškezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 42'",
+"[ _ _ _ _ _ _ _ _ ]"
+],
+[
+"C3",
+"II 52'",
+"nu me-mi-iš-ke-ez-z[i]"
+],
+[
+"D2",
+"III 7'",
+"[ _ _ _ _ _ me-mi-iš-k]e-ez-zi"
+]
+],
+"tr": "Elle parle à chaque fois de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "138",
+"sec": "§ 28",
+"hl": "",
+"master": "duwarnadu=war=at {DUG}ḫupuwai KAxU-it EME-it",
+"words": [],
+"mss": [
+[
+"A1",
+"II 42'",
+"du-wa-ar-na-du-wa-ra-at [ _ _ _ _ _ KA]xU-it EME-it ¬¬¬"
+],
+[
+"C3",
+"II 53'",
+"du-wa-ar-na-ad-du-wa-ra-at {DUG}ḫu-pu-wa-i KAxU-it EME-it ¬¬¬"
+],
+[
+"D2",
+"III 7'",
+"du-wa-ar-na-⸢du⸣-[wa-r]a-⸢at⸣ [ _ _ _ _ _ KAxU-i]t EME-it"
+]
+],
+"tr": "« Que cela, le récipient hupuwai-, se casse avec la bouche (et) la langue ! »",
+"trlang": "FR"
+},
+{
+"n": "139",
+"sec": "§ 29",
+"hl": "",
+"master": "nu maḫḫan {DUG}ḫupuwai duwarnizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 44'",
+"[ _ _ _ _ _ {DUG}ḫ]u-pu-wa-i du-wa-ar-ni-iz-⸢zi⸣"
+],
+[
+"C3",
+"II 55'",
+"nu ma-aḫ-ḫa-an {DUG}ḫu-u-pu-wa-ia du-wa-ar-ni-iz-zi"
+],
+[
+"D2",
+"III 9'",
+"[ _ _ _ _ _{DUG}ḫ]u-pu-wa-i du-wa-ar-ni-eš-ke-[ez-zi]"
+]
+],
+"tr": "Quand elle casse les récipients hupuwai- (un par un),",
+"trlang": "FR"
+},
+{
+"n": "140",
+"sec": "§ 29",
+"hl": "",
+"master": "6 NINDA.SIG{MEŠ}=ya paršiyannai",
+"words": [],
+"mss": [
+[
+"A1",
+"II 45'",
+"[_ _ _ _ pár-ši-i]a-an-na-i"
+],
+[
+"C3",
+"II 56'",
+"6 NINDA.SIG{MEŠ}-ia pár-ši-ia-an-na-i"
+],
+[
+"D2",
+"III 10'",
+"[ _ NINDA.SIG-i]a pár-ši-ia-an-na-i"
+]
+],
+"tr": "elle rompt six pains plats",
+"trlang": "FR"
+},
+{
+"n": "141",
+"sec": "§ 29",
+"hl": "",
+"master": "n=at=kan ḫaššī anda peššiškezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 45'",
+"na-at-kán ḫa-a[š-š]i-⸢i⸣ [ _ _ pé-eš-ši-i]š-ke-ez-zi ¬¬¬"
+],
+[
+"C3",
+"II 56'",
+"na-at-kán [ _ _ _ _ ] an-da pé-eš-še-eš-ke-ez-⸢zi⸣ ¬¬¬"
+],
+[
+"D2",
+"III 11'",
+"[ _ _ _ ḫ]a-aš-ši-i pé-eš-ši-iš-ke-ez-zi ¬¬¬"
+]
+],
+"tr": "et les jette un par un dans le foyer.",
+"trlang": "FR"
+},
+{
+"n": "142",
+"sec": "§ 30",
+"hl": "",
+"master": "[nu] UDU ūnniyanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 47'",
+"[ _ _ u-un-na]-an-zi"
+],
+[
+"C3",
+"II 58'",
+"[nu] UDU u-un-ni-ia-an-zi"
+],
+[
+"D2",
+"III 12'",
+"[ _ _ ] u-un-ni-ia-⸢an-zi⸣"
+]
+],
+"tr": "On amène un mouton",
+"trlang": "FR"
+},
+{
+"n": "143",
+"sec": "§ 30",
+"hl": "",
+"master": "n=an=za nakkuššin ḫalzeššai",
+"words": [],
+"mss": [
+[
+"A1",
+"II 47'",
+"na-an-za ⸢na⸣-ak-ku-uš-ši-in ⸢ḫal-ze⸣-[eš-ša-i]"
+],
+[
+"C3",
+"II 58'",
+"na-an-za na-[ak-ku-uš-ši-in] [ḫal-z]e-eš-ša-i"
+],
+[
+"D2",
+"III 13'",
+"[na-an-z]a na-ak-ku-uš-[ši-in _ _ _ _ _ ]"
+]
+],
+"tr": "et elle le désigne comme bouc émissaire.",
+"trlang": "FR"
+},
+{
+"n": "144",
+"sec": "§ 30",
+"hl": "",
+"master": "nu=za {MUNUS}ŠU.GI NINDA.GUR4.RA KU7 1 {DUG}KUKUB GEŠTIN=ya dā[i]",
+"words": [],
+"mss": [
+[
+"A1",
+"II 48'",
+"nu-za {MUNUS}ŠU.GI 1 [NINDA.G]UR4.RA KU7 1 {DUG}KU-KU-UB GEŠTIN da-a-[i] ¬¬¬"
+],
+[
+"C3",
+"II 59'",
+"nu-za {MUNUS}ŠU.GI 1 NINDA.GUR4.[RA _ ] [1 {DUG}K]U-KU-UB GEŠTIN-ia da-⸢a⸣-[i] === fin de la col. ii"
+],
+[
+"D2",
+"III 14'",
+"[ _ _ _ _ _ _ ] NINDA.GUR4.RA x [ _ _ _ _ _ _ _ _ ]"
+]
+],
+"tr": "La Vieille Femme pren[d] un gros pain sucré et (une) cruche de vin.",
+"trlang": "FR"
+},
+{
+"n": "145",
+"sec": "§ 31",
+"hl": "",
+"master": "nu UDU {D}UTU-i ḫikzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 49'",
+"nu UDU {D}⸢UTU⸣-i ḫi-ik-zi"
+],
+[
+"C3",
+"III 1",
+"nu ⸢UDU⸣ {D}UTU-i ḫi-in-ik-zi"
+],
+[
+"D2",
+"II 15'",
+"[ _ _ _ ] x-un [ _ _ _ _ _ _ ]"
+]
+],
+"tr": "Elle présente le mouton au dieu Soleil.",
+"trlang": "FR"
+},
+{
+"n": "146",
+"sec": "§ 31",
+"hl": "",
+"master": "nu [{MUNUS}Š]U.GI kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"II 49'",
+"nu [{MUNUS}Š]U.⸢GI⸣ ki-iš-ša-an ⸢me-ma-i⸣"
+],
+[
+"C3",
+"III 1",
+"[_ _ _ _ ] ki-iš-ša-an me-ma-i"
+],
+[
+"D3",
+"1'",
+"[… ki-iš-š]a-an me-m[a-i]"
+]
+],
+"tr": "Puis [la Viei]lle Femme parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "147",
+"sec": "§ 31",
+"hl": "",
+"master": "{D}UTU-i kāša=wa=šmaš nakkuššiš KAxU-it EME-it",
+"words": [],
+"mss": [
+[
+"A1",
+"II 50'",
+"{D}UTU-i k[a]-⸢a⸣-ša-wa-aš-ma-aš [n]a-ak-ku-uš-ši-iš KAxU-i[t] EME-it-ta"
+],
+[
+"C3",
+"III 2",
+"{D}UTU-i [ _ _ _ _ _ _ _ ] na-ak-ku-uš-ši-iš EME-it"
+],
+[
+"D3",
+"2'",
+"[… ka]-⸢a-ša-wa⸣-aš-ma-aš na-ak-ku-u[š-ši-iš] KAxU{ḪÁ}-aš ⸢EME⸣{MEŠ}-aš"
+]
+],
+"tr": "« Dieu Soleil ! Voici votre (= les patients) bouc émissaire, avec bouche (et) langue ! »",
+"trlang": "FR"
+},
+{
+"n": "148",
+"sec": "§ 31",
+"hl": "",
+"master": "nu=kan UDU šipanti",
+"words": [],
+"mss": [
+[
+"A1",
+"II 51'",
+"nu-kán UDU ⸢ši⸣-[p]a-an-ti"
+],
+[
+"C3",
+"III 4",
+"nu-kán UDU ši-ip-pa-an-ti"
+],
+[
+"D3",
+"3'",
+"nu-kán UDU ši-[pa-an-ti]"
+]
+],
+"tr": "Elle dédie le mouton (au dieu),",
+"trlang": "FR"
+},
+{
+"n": "149",
+"sec": "§ 31",
+"hl": "",
+"master": "NINDA.GUR4.RA=ya paršiy[a]",
+"words": [],
+"mss": [
+[
+"A1",
+"II 51'",
+"NINDA.GUR4.RA-ia pár-ši-i[a]"
+],
+[
+"C3",
+"III 4",
+"[ _ _ _ _ _ _ _ ]"
+],
+[
+"D3",
+"4'",
+"[NIND]A.GUR4.RA-[ia _ _ _ ]"
+]
+],
+"tr": "[el]le rompt un gros pain",
+"trlang": "FR"
+},
+{
+"n": "150",
+"sec": "§ 31",
+"hl": "",
+"master": "GEŠTIN=ya šipanti",
+"words": [],
+"mss": [
+[
+"A1",
+"II 52'",
+"GEŠTIN-ia ši-pa-[a]n-ti"
+],
+[
+"C3",
+"III 5",
+"GEŠTIN-ia ši-ip-pa-an-ti"
+],
+[
+"D3",
+"4'",
+"[ _ _ _ _ _ _ ]"
+]
+],
+"tr": "et elle fait une libation de vin.",
+"trlang": "FR"
+},
+{
+"n": "151",
+"sec": "§ 31",
+"hl": "",
+"master": "UDU=ma=kan UL namma kunanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 52'",
+"UDU-[m]a-kán Ú-UL nam-ma ku-na-an-[zi]"
+],
+[
+"C3",
+"III 5",
+"[ _ _ _ _ _ _ _ ] ku-na-an-zi"
+],
+[
+"D3",
+"4'",
+"UDU-ma-kán ⸢Ú⸣-[UL _ _ _ _ ]"
+]
+],
+"tr": "Mais [on] ne tue pas le mouton.",
+"trlang": "FR"
+},
+{
+"n": "152",
+"sec": "§ 31",
+"hl": "",
+"master": "n=an=za {MUNUS}ŠU.GI=[p]at dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 53'",
+"na-an-za {MUNUS}[ŠU].GI-[p]át da-a-i ¬¬¬"
+],
+[
+"C3",
+"III 6",
+"na-an-za-an {MUNUS}ŠU.[GI _ _ _ _ ] ¬¬¬"
+],
+[
+"D3",
+"5'",
+"[n]a-an-[za-an _ _ _ _ ] da-a-i"
+]
+],
+"tr": "La Vieille Femme le prend pour elle.",
+"trlang": "FR"
+},
+{
+"n": "153",
+"sec": "§ 32",
+"hl": "",
+"master": "nu=za {MUNUS}ŠU.GI 7 GAG URUDU dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 54'",
+"nu {MUNUS}⸢ŠU⸣.GI 7 GA[G URUDU]{ḪÁ} da-a-i"
+],
+[
+"C3",
+"III 7",
+"[ _ _ ] {MUNUS}ŠU.GI 7 GAG URUDU{ḪÁ} [da-a-i]"
+],
+[
+"D3",
+"6'",
+"nu-za {MUNUS}Š[U.GI _ _ _ _ ] URUDU da-a-i"
+],
+[
+"G",
+"1'",
+"[… {MUNUS}ŠU.G]I […]"
+]
+],
+"tr": "La Vieille Femme prend sept clous en cuivre.",
+"trlang": "FR"
+},
+{
+"n": "154",
+"sec": "§ 32",
+"hl": "",
+"master": "NINDA.GUR4.RA KU7=ya=za tarnaš 1 GA.KIN.AK 1 {DUG}KUKUB GEŠTIN dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"II 54'",
+"NINDA.GUR4.RA KU7-i[a-za] 1 GA.KIN.AK 1 {DU[}GKU]-KU GEŠTIN da-a-i"
+],
+[
+"C3",
+"III 8",
+"NINDA.GUR4.RA KU7-ia-za tar-na-aš 1 GA.[KIN.AK] 1 {DUG}KU-KU-UB GEŠTIN-ia da-a-i"
+],
+[
+"D3",
+"6'",
+"NINDA.GUR4.RA [ _ _ _ ] 1 GA.KIN.AK [ _ {DUG}KU-KU]-UB GEŠTIN da-a-i"
+],
+[
+"G",
+"2'",
+"[1] GA.KIN.AK 1 {DUG}[…]"
+]
+],
+"tr": "Elle prend un gros pain sucré (d'un) tarna-, un fromage (et) une cruche de vin.",
+"trlang": "FR"
+},
+{
+"n": "155",
+"sec": "§ 32",
+"hl": "",
+"master": "nu NINDA.GUR4.RA GA.KIN.AK=ya {D}UTU-i paršiya",
+"words": [],
+"mss": [
+[
+"A1",
+"II 55'",
+"nu NINDA.GUR4.RA [ _ _ _ _ ] {D}UTU-i pár-ši-i[a]"
+],
+[
+"C3",
+"III 9",
+"nu NINDA.G[UR4.RA _ _ _ _ ] {D}UTU-i pár-ši-ia"
+],
+[
+"D3",
+"7'",
+"nu NINDA.GUR4.R[A] GA.KIN.AK-ia ⸢{D}UTU-i pár-ši⸣-ia"
+],
+[
+"G",
+"3'",
+"GA.KIN.AK-ia ⸢{D}⸣[UTU-i …]"
+]
+],
+"tr": "Elle rompt le gros pain et le fromage pour le dieu Soleil",
+"trlang": "FR"
+},
+{
+"n": "156",
+"sec": "§ 32",
+"hl": "",
+"master": "GEŠTIN=ya šipanti",
+"words": [],
+"mss": [
+[
+"A1",
+"II 56'",
+"GEŠTIN-ia ši-pa-an-ti === fin col. ii"
+],
+[
+"C3",
+"III 10",
+"GEŠTIN-ia ši-ip-pa-[an]-⸢ti⸣ ¬¬¬"
+],
+[
+"D3",
+"8'",
+"GEŠTIN-ia ši!(PÁR)-pa!(ŠI)-[an-ti]"
+]
+],
+"tr": "et elle fait une libation de vin.",
+"trlang": "FR"
+},
+{
+"n": "157",
+"sec": "§ 33",
+"hl": "",
+"master": "namma {MUNUS}ŠU.GI 7 GAG{ḪÁ} URUDU dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 1",
+"nam-ma {MUNUS}ŠU.GI [ _ _ _ _ d]a-a-i"
+],
+[
+"C3",
+"III 11",
+"nam-ma {MUNUS}ŠU.GI 7 GAG{ḪÁ} URUDU da-a-i"
+],
+[
+"D3",
+"9'",
+"nam-ma ⸢7⸣ G[AG{ḪÁ} URUDU da]-a-i"
+],
+[
+"G",
+"4'",
+"nam-ma 7 GAG{ḪÁ} […]"
+]
+],
+"tr": "Ensuite, la Vieille Femme prend les sept clous de cuivre",
+"trlang": "FR"
+},
+{
+"n": "158",
+"sec": "§ 33",
+"hl": "",
+"master": "nu tekan tarmāizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 1",
+"nu [t]e-[kán _ _ _ _ _ ]"
+],
+[
+"C3",
+"III 11",
+"nu te-kán tar-ma-a-iz-zi"
+],
+[
+"D3",
+"9'",
+"nu te-e-kán [t]ar-ma-a-i[z-zi]"
+],
+[
+"F1",
+"1'",
+"[… tar-ma-a-iz-z]i"
+]
+],
+"tr": "et (les) cloue au sol.",
+"trlang": "FR"
+},
+{
+"n": "159",
+"sec": "§ 33",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"III 2",
+"nu ki-iš-ša-⸢an⸣ [ _ _ _ ]"
+],
+[
+"C3",
+"III 12",
+"nu ki-iš-ša-an te-ez-zi"
+],
+[
+"D3",
+"10'",
+"[nu ki-iš-š]a-an me-ma-i"
+],
+[
+"F1",
+"1'",
+"⸢nu ki⸣-[iš-ša-an _ _ _ ]"
+],
+[
+"G",
+"5'",
+"nu kiš-an me-ma-i"
+]
+],
+"tr": "Elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "160",
+"sec": "§ 33",
+"hl": "",
+"master": "tarmān=war=at ēšdu KAxU-it EME-it {D}UTU-i kattan",
+"words": [],
+"mss": [
+[
+"A1",
+"III 2",
+"[tar-m]a-an-wa-ra-at ⸢e⸣-[eš-du] KAxU-aš EME-[aš] ⸢{D}UTU-i⸣ [kat-t]a-an ¬¬¬"
+],
+[
+"C3",
+"III 13",
+"tar-ma-a-an-wa-ra-at e-eš-du KAxU-aš EME-aš {D}[UTU-i _ _ _ ] ¬¬¬"
+],
+[
+"D3",
+"11'",
+"[tar]-ma-a-an-[wa-ra-at e-eš]-du [KAxU-it EME]-it ⸢{D}⸣[UTU-i] kat-ta-an"
+],
+[
+"F1+2",
+"2'",
+"[…] e-eš-tu KAxU-x[…] […] ¬¬¬"
+],
+[
+"G",
+"5'",
+"⸢tar⸣-ma-an […] KAxU-it EME-it {D}[UTU-i _ _ _ ]"
+]
+],
+"tr": "« Que cela soit cloué avec (sa) bouche (et sa) langue (et) avec (ton aide), dieu Soleil ! »",
+"trlang": "FR"
+},
+{
+"n": "161",
+"sec": "§ 34",
+"hl": "",
+"master": "EGIR-anda=ma {MUNUS}ŠU.GI NINDA.GUR4.RA GA.KIN.AK GAL GEŠTIN=ya dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 4",
+"EGIR-an-da-m[a] {MUNUS}⸢ŠU⸣.GI [NINDA.GUR4.R]A GA.KIN.AK GAL GIR4 GEŠTI[N-i]a A-NA 2 EN [SISKUR p]a-ra-a e-ep-z[i]"
+],
+[
+"B4+5",
+"III 2'",
+"[ _ _ _ _ _ _ _ ] ⸢NINDA.GUR4.RA⸣ GA.⸢KIN⸣.AK ⸢da-a-i⸣"
+],
+[
+"C3",
+"III 14",
+"EGIR-an-da-ma {MUNUS}ŠU.GI 1 NINDA.GUR4.RA {1} GA.KIN.AK GAL GEŠTIN-ia da-a-i"
+],
+[
+"D3",
+"13'",
+"[EGIR-an-d]a-ma-za ⸢{MUNUS}ŠU.GI NINDA.GUR4.RA KU7 GA.KIN.[AK] […] da-a-i"
+],
+[
+"F1+2",
+"4' / 1'",
+"[ _ _ _ _ {MUNUS}ŠU].GI 1 NINDA.GUR4.RA GA.KIN.AK [da-a]-i"
+],
+[
+"G",
+"7'",
+"EGIR-an-da-ma-za {MUNUS}ŠU.G[I …] GA.KIN.AK GAL GEŠTIN da-[a-i]"
+]
+],
+"tr": "Ensuite, la Vieille Femme prend un gros pain, un fromage et une coupe de vin",
+"trlang": "FR"
+},
+{
+"n": "162",
+"sec": "§ 34",
+"hl": "",
+"master": "nu ANA 2 EN SÍSKUR parā ēpzi",
+"words": [],
+"mss": [
+[
+"B4+5+6",
+"III 3' / III 3'",
+"⸢nu⸣ [A-N]A 2 EN SISKUR ⸢pa⸣-ra-a e-ep-zi"
+],
+[
+"C3",
+"III 15",
+"nu A-NA 2 EN SÍSKUR pa-ra-a e-ep-zi"
+],
+[
+"D3",
+"14'",
+"nu A-NA 2 EN{MEŠ} SISKUR pa-r[a-a _ _ _ ]"
+],
+[
+"F1+2",
+"5' / 2'",
+"nu A-NA 2 EN SÍSKUR [ _ _ _ e-ep-z]i"
+],
+[
+"G",
+"8'",
+"[…] [p]a-ra-a e-ep-zi"
+]
+],
+"tr": "et elle (les) tend aux deux patients.",
+"trlang": "FR"
+},
+{
+"n": "163",
+"sec": "§ 34",
+"hl": "",
+"master": "nu=(š)šan QATAM tianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 6",
+"nu-uš-ša-an QA-T[AM t]i-an-zi ¬¬¬"
+],
+[
+"B4+5+6",
+"III 4' / III 4' / III 1'",
+"nu-uš-ša-an QA-TAM ti-an-zi ¬¬¬"
+],
+[
+"C3",
+"III 16",
+"nu-uš-ša-an QA-TAM ti-an-zi ¬¬¬"
+],
+[
+"D3",
+"15'",
+"[ _ _ _ _ ] ⸢QA-TAM⸣ ti-an-zi"
+],
+[
+"F1+2",
+"6' / 3'",
+"nu-uš-ša-an QA-TAM ti-an-zi ¬¬¬"
+],
+[
+"G",
+"9'",
+"nu-u[š-ša-an …]"
+]
+],
+"tr": "Ils placent la main dessus.",
+"trlang": "FR"
+},
+{
+"n": "164",
+"sec": "§ 35",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI NINDA.GUR4.RA GA.KIN.AK=ya {D}UTU-i paršiya",
+"words": [],
+"mss": [
+[
+"A1",
+"III 7",
+"nu {MU[}NUSŠ]U.GI NINDA.GUR4.RA GA.KIN.AK-i[a {D}UTU]-i pár-ši-⸢ya⸣"
+],
+[
+"B4+5+6",
+"III 5' / III 5' / III 2'",
+"nu {MUNU[}S]ŠU.GI GA.KIN.AK NINDA.GUR4.RA-ia {D}UTU-i pár-ši-ia"
+],
+[
+"C3",
+"III 17",
+"nu {MUNUS}ŠU.GI NINDA.GUR4.RA GA.KIN.AK-ia {D}UTU-i pár-ši-i[a]"
+],
+[
+"D3",
+"16'",
+"[ _ _ _ _ ] GA.KIN.AK!(GA)-ia {D}[UTU-i _ _ _ ]"
+],
+[
+"F1+2",
+"7' / 4'",
+"[ _ _ _ _ GA].KIN.[AK] NINDA.GUR4.RA-ia {D}UTU-i [ _ _ _ ]"
+],
+[
+"G",
+"10'",
+"[n]u ⸢{MUNUS}ŠU⸣.GI NINDA.GUR4.R[A …]"
+]
+],
+"tr": "La Vieille Femme rompt le gros pain et le fromage pour le dieu Soleil",
+"trlang": "FR"
+},
+{
+"n": "165",
+"sec": "§ 35",
+"hl": "",
+"master": "GEŠTIN=ya šipanti",
+"words": [],
+"mss": [
+[
+"A1",
+"III 8",
+"[GEŠTIN-i]a ši-pa-an-ti"
+],
+[
+"B4+5+6",
+"III 6' / III 6' / III 3'",
+"GEŠTIN-ia ši-pa-an-ti"
+],
+[
+"C3",
+"III 18",
+"GEŠTIN-ia ši-ip-pa-an-ti"
+],
+[
+"F1+2",
+"8' / 5'",
+"[ _ _ ši-pa-a]n-t[i]"
+],
+[
+"G",
+"11'",
+"[GEŠTIN-i]a ⸢BAL⸣-an-ti"
+]
+],
+"tr": "et elle fait une libation de vin.",
+"trlang": "FR"
+},
+{
+"n": "166",
+"sec": "§ 35",
+"hl": "",
+"master": "nu kiššan tezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 8",
+"nu ki-iš-ša-⸢an⸣ [te-e]z-zi"
+],
+[
+"B4+5+6",
+"III 6' / III 6' / III 3'",
+"nu ki-iš-ša-an te-ez-z[i]"
+],
+[
+"C3",
+"III 18",
+"nu ki-iš-ša-an te-ez-z[i]"
+],
+[
+"D3",
+"17'",
+"[nu ki-iš]-⸢ša⸣-an t[e-ez-zi]"
+],
+[
+"F1+2",
+"9' / 6'",
+"[ _ _ _ _ _ _ _ _ ]"
+],
+[
+"G",
+"11'",
+"nu […]"
+]
+],
+"tr": "Elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "167",
+"sec": "§ 35",
+"hl": "",
+"master": "šarlānza=wa {D}UTU-uš KAxU-i EME-i EGIR-[Š]U",
+"words": [],
+"mss": [
+[
+"A1",
+"III 9",
+"[šar-l]a-a-an-za-wa {D}UTU-i KAxU-i EME-⸢i⸣ [EGIR-Š]U ¬¬¬"
+],
+[
+"B4+5+6",
+"III 7' / III 7' / III 4'",
+"šar-la-a-an-za-wa {D}UTU-uš KAxU-i EME-i E[GIR-ŠU] ¬¬¬"
+],
+[
+"C3",
+"III 19",
+"šar-la-a-an-za-wa {D}UTU-uš KAxU-i EME-i EGIR-[ŠU] ¬¬¬"
+],
+[
+"F1+2",
+"9' / 6'",
+"[šar-la]-⸢a-an⸣-za-[wa] [ _ _ _ _ _ _ _ _ _ ]"
+]
+],
+"tr": "« Le grandiose dieu Soleil (est) derrière la bouche (et) la langue. »",
+"trlang": "FR"
+},
+{
+"n": "168",
+"sec": "§ 36",
+"hl": "",
+"master": "nu paḫḫur ZAG-az GÙB-laz=(zi)ya BIL-anzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 10",
+"[ _ pa]-aḫ-ḫur ZAG-az GÙB-la-az-zi-ia BIL-⸢an⸣-z[i]"
+],
+[
+"B4+5+6",
+"III 8' / III 8' / III 5'",
+"nu pa-aḫ-ḫur ZAG-az GÙB-la-az-zi-ia B[IL-an-zi]"
+],
+[
+"C3",
+"III 20",
+"[n]u pa-aḫ-ḫur ZAG-az GÙB-la-az-zi-ia BIL-an-z[i]"
+]
+],
+"tr": "On allume un feu à droite et à gauche.",
+"trlang": "FR"
+},
+{
+"n": "169",
+"sec": "§ 36",
+"hl": "",
+"master": "ištarna=ma=kan 7 {NA4}ḫuwaši išgaranzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 11",
+"iš-tar-na-ma-kán 7 {NA4}ḫu-wa-ši iš-ga-ra-an-zi"
+],
+[
+"B4+5+3+6",
+"III 9' / III 9' / III 1' / III 6'",
+"iš-tar-na-ma-kán 7 {NA4}ḫu-wa-ši iš-ga-⸢ra⸣-[an-zi]"
+],
+[
+"C3",
+"III 21",
+"[i]š-tar-na-ma-kán 7 {NA4}ḫu-wa-ši-ia iš-ga-ra-a-an-z[i]"
+]
+],
+"tr": "On installe sept huwaši- au milieu.",
+"trlang": "FR"
+},
+{
+"n": "170",
+"sec": "§ 36",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI 1 NINDA.GUR4.RA tarnaš GA.KIN.AK=ya ANA 2 EN SISKUR parā ēpzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 12",
+"[ _ {M]}UNUSŠU.GI 1 NINDA.GUR4.RA tar-na-aš GA.KIN.AK-ia [A-NA] ⸢2⸣ EN SISKUR pa-ra-a e-ep-zi"
+],
+[
+"B4+5+3+6+8",
+"III 10' / III 10' / III 2' / III 7'",
+"nu {MUNUS}ŠU.GI 1 NINDA.GUR4.RA tar-na-aš ⸢GA.KIN⸣.AK-i[a] A-NA 2 EN SÍSKUR pa-ra-⸢a⸣ e-ep-zi"
+],
+[
+"C3",
+"III 22",
+"[nu] {MUNUS}ŠU.GI 1 NINDA.GUR4.RA tar-na-aš GA.KIN.AK-ia [A-N]A 2 EN SISKUR{MEŠ} pa-ra-a e-ep-zi"
+]
+],
+"tr": "La Vieille Femme tend un gros pain sucré (d'un) tarna- et du fromage aux deux patients.",
+"trlang": "FR"
+},
+{
+"n": "171",
+"sec": "§ 36",
+"hl": "",
+"master": "nu=(š)šan QATAM tianzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 14",
+"[nu-uš-š]a-an QA-TAM ti-an-zi ¬¬¬"
+],
+[
+"B3+6+8",
+"III 12' (",
+"=4') / III 9' / 2' nu-uš-ša-an QA-TAM ti-an-zi ¬¬¬"
+],
+[
+"C3",
+"III 24",
+"nu-[uš]-ša-an QA-TAM ti-an-zi ¬¬¬"
+]
+],
+"tr": "Ils posent la main dessus.",
+"trlang": "FR"
+},
+{
+"n": "172",
+"sec": "§ 37",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI NINDA.GUR4.RA paršiya",
+"words": [],
+"mss": [
+[
+"A1",
+"III 15",
+"[ _ ] {MUNUS}ŠU.GI NINDA.GUR4.RA pár-ši-ia"
+],
+[
+"B3+8",
+"III 13' (",
+"=5') / 3' [nu] {MUNUS}ŠU.GI NINDA.GUR4.RA pár-ši-ia"
+],
+[
+"C3",
+"III 25",
+"nu [{MUNUS}Š]U.GI 1 NINDA.GUR4.RA pár-ši-ia"
+]
+],
+"tr": "La Vieille Femme rompt le gros pain",
+"trlang": "FR"
+},
+{
+"n": "173",
+"sec": "§ 37",
+"hl": "",
+"master": "GEŠTIN=ya šipanti",
+"words": [],
+"mss": [
+[
+"A1",
+"III 15",
+"GEŠTIN-ia ši-pa-an-ti"
+],
+[
+"B3+8",
+"III 13' (",
+"=5') / 3' GEŠTIN-ia =6') / 4' ši-pa-an-ti"
+],
+[
+"C3",
+"III 25",
+"GEŠTIN-ia ši-i[p-pa]-an-ti"
+]
+],
+"tr": "et elle fait une libation de vin.",
+"trlang": "FR"
+},
+{
+"n": "174",
+"sec": "§ 37",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"III 16",
+"[nu] ki-iš-ša-an me-ma-i ¬¬¬"
+],
+[
+"B3+8",
+"III 14' (",
+"=6') / 4' nu ki-iš-ša-an me-ma-i ¬¬¬"
+],
+[
+"C3",
+"III 26",
+"nu ki-iš-ša-an me-ma-i ¬¬¬"
+]
+],
+"tr": "Elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "175",
+"sec": "§ 38",
+"hl": "",
+"master": "kuiš=war=at uetešket {NA4}ḫuwāši{ḪÁ} tānita",
+"words": [],
+"mss": [
+[
+"A1",
+"III 17",
+"[ku-i]š-wa-ra-at ú-e-te-eš-ke-et [{NA]}4ḫu-wa-a-ši{ḪÁ} ta-a-ni-ta"
+],
+[
+"B3+8",
+"III 15' (",
+"=7') / 5' ku-iš-wa-ra-at ú-e-te-eš-ke-et =8') / 6' {NA4}ḫu-wa-a-ši{ḪÁ} ta-a-ni-ta"
+],
+[
+"C3",
+"III 27",
+"⸢ku⸣-i[š-wa-r]a-at ú-e-te-eš-ke-et {N[}A4ḫu-wa]-⸢a⸣-ši{ḪÁ} ta-a-ni-ta"
+]
+],
+"tr": "« Celui qui a érigé et installé les huwāši-,",
+"trlang": "FR"
+},
+{
+"n": "176",
+"sec": "§ 38",
+"hl": "",
+"master": "kinun=a=war=at=kan kāša lagāri",
+"words": [],
+"mss": [
+[
+"A1",
+"III 18",
+"ki-nu-un-na-[wa-ra-at-kán] ka-a-ša la-ga-a-ri"
+],
+[
+"B3+8",
+"III 16' (",
+"=8') / 6' ki-nu-na-wa-ra-at-kán =9') / 7' ka-a-ša la-ga-a-ri"
+],
+[
+"C3",
+"III 28",
+"ki-nu-na-wa-[ra-at-kán] [ _ _ _ ] la-ga-a-ri"
+]
+],
+"tr": "maintenant, elles sont en train de tomber.",
+"trlang": "FR"
+},
+{
+"n": "177",
+"sec": "§ 38",
+"hl": "",
+"master": "nu=wa=kan ANA 2 EN SISKUR kuit apēdani U4-ti KAxU-az EME-az uit",
+"words": [],
+"mss": [
+[
+"A1+3",
+"III 19",
+"nu-wa-kán A-NA 2 E[N SISKUR _ _ ]x [k]u-it a-pé-e-da-ni U4-ti KAxU-az E[ME-a]z ú-it"
+],
+[
+"B3+8",
+"III 17' (",
+"=9') / 7' nu-wa-kán A-NA 2 EN SISKUR ku-it =10') / 8' a-pé-e-da-ni U4-ti KAxU-az EME-az ú-it"
+],
+[
+"C3",
+"III 29",
+"nu-wa-kán A-NA 2 [ _ _ ] / [ku-it a-pé]-⸢e⸣-da-ni U4-ti KAxU-az E[ME-az _ _]"
+]
+],
+"tr": "(Que) ce qui est venu sur les deux patients de la bouche (et) de la langue de ce jour,",
+"trlang": "FR"
+},
+{
+"n": "178",
+"sec": "§ 38",
+"hl": "",
+"master": "nu=wa=kan apē=ya uddār QĀTAMMA lagāru",
+"words": [],
+"mss": [
+[
+"A1+3",
+"III 21 / Vo 3'",
+"nu-wa-kán a-pé-e-ia ud-da-⸢a⸣-ar QA-TAM-MA la-ga-a-ru ¬¬¬"
+],
+[
+"B3+8",
+"III 19' (",
+"=11') / 9' nu-wa-kán a-pé-e-ia ud-da-a-ar =12') / 10' [ _ _ _ ] la-ga-a-ru ¬¬¬"
+],
+[
+"C3",
+"III 31",
+"[ _ _ _ a-pé]-e-ia ud-da-a-a[r] [ _ _ _ ] la-ga-a-ru ¬¬¬"
+]
+],
+"tr": "que ces paroles tombent de même ! »",
+"trlang": "FR"
+},
+{
+"n": "179",
+"sec": "§ 39",
+"hl": "",
+"master": "[nu=ka]n 2 EN SISKUR {NA4}ḫuwāši{ḪÁ} GÌR{ḪÁ}-az [šuen]zi",
+"words": [],
+"mss": [
+[
+"A1+3",
+"III 23 / Vo 6''",
+"[nu-ká]n 2 EN SISKUR {NA4}ḫu-wa-a-ši{ḪÁ} GÌR{ḪÁ}-az [šu-en]-zi"
+],
+[
+"B3",
+"III 21' (",
+"=13') [ _ _ _ E]N SISKUR {NA4}ḫu-u-wa-ši{ḪÁ} GÌR{ḪÁ}-az =14') [ _ _ _ ]"
+],
+[
+"C3",
+"III 33",
+"[ _ _ _ _ _ ] {NA4}ḫu-wa-ši{ḪÁ} […]"
+]
+],
+"tr": "Les deux patients [frap]pent des pieds les huwāši-",
+"trlang": "FR"
+},
+{
+"n": "180",
+"sec": "§ 39",
+"hl": "",
+"master": "n=aš=kan paḫḫur ištarna arḫa paizzi",
+"words": [],
+"mss": [
+[
+"A1+3",
+"III 24 / Vo 7''",
+"na-at-kán pa-aḫ-ḫur iš-tar-na [ar-ḫa pa]-⸢a-an-zi⸣"
+],
+[
+"B3",
+"III 22' (",
+"=14') [na]-at-kán pa-aḫ-ḫur iš-tar-na =15') [_ _ pa-a-an-z]i"
+],
+[
+"C3",
+"III 34",
+"[… pa-aḫ]-⸢ḫur⸣ i[š-tar-na …]"
+]
+],
+"tr": "et il(s) passe(nt) au milieu du feu.",
+"trlang": "FR"
+},
+{
+"n": "181",
+"sec": "§ 39",
+"hl": "",
+"master": "nu {TÚG}NÍG.LÀM{MEŠ} kue [wašš]an ḫarkanzi",
+"words": [],
+"mss": [
+[
+"A1+3",
+"III 25 / Vo 8''",
+"nu {TÚG}NÍG.LÀM{MEŠ} ku-i-[y]a [wa-aš-š]a-an ḫar-kán-zi"
+],
+[
+"B3",
+"III 23' (",
+"=15') nu {TÚG}NÍG.LÀM{MEŠ} ku-e =16') [ _ _ _ _ ḫar-kán]-zi"
+]
+],
+"tr": "Les luxueux vêtements qu'ils ont [m]is,",
+"trlang": "FR"
+},
+{
+"n": "182",
+"sec": "§ 39",
+"hl": "",
+"master": "n=at=za arḫa [p]eššiyanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 26",
+"na-[at-za _ _ ] [p]é-eš-ši-ia-an-zi"
+],
+[
+"B3",
+"III 24' (",
+"=16') na-at-za ar-ḫa =17') [_ _ _ _ _ _ ]"
+],
+[
+"C2",
+"III 36",
+"⸢ar-ḫa⸣ […]"
+]
+],
+"tr": "ils les jettent.",
+"trlang": "FR"
+},
+{
+"n": "183",
+"sec": "§ 39",
+"hl": "",
+"master": "n=at=za {MUNUS}ŠU.GI dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 27",
+"na-at-za [ _ _ _ _ _ _ ] ¬¬¬"
+],
+[
+"B3",
+"III 25' (",
+"=17') na-at-za {MUNUS}ŠU.GI =18') [d]a-a-i === fin de la col. iii"
+],
+[
+"C2",
+"III 37",
+"[na-a]t-za {MUNUS}ŠU.GI da-a-i ¬¬¬"
+]
+],
+"tr": "La Vieille Femme les prend pour elle.",
+"trlang": "FR"
+},
+{
+"n": "184",
+"sec": "§ 40",
+"hl": "",
+"master": "nu=šmaš=kan {DUG}ÚTUL šer arḫa waḫnuzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 28",
+"nu-uš-ma-aš-kán {DUG}ÚTUL še-⸢er⸣ [ar-ḫa] wa-aḫ-nu-zi"
+],
+[
+"C2",
+"III 38",
+"[… {DUG}ÚT]UL še-er ar-ḫa wa-aḫ-nu-zi"
+]
+],
+"tr": "Elle fait tourner un vase ÚTUL au-dessus d'eux.",
+"trlang": "FR"
+},
+{
+"n": "185",
+"sec": "§ 40",
+"hl": "",
+"master": "{DUG}DÍLIM.GAL=ma=šma[š] GÌR{ḪÁ}-aš kattan dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 29",
+"{DUG}DÍLIM.GAL-ma-aš-ma-[aš _ _ _ _ _ _ ] da-a-i"
+],
+[
+"C2",
+"III 39",
+"[…] GÌR-aš kat-ta-an da-a-i"
+]
+],
+"tr": "Elle dépose à leurs pieds un grand récipient DÍLIM",
+"trlang": "FR"
+},
+{
+"n": "186",
+"sec": "§ 40",
+"hl": "",
+"master": "nu kiššan memai",
+"words": [],
+"mss": [
+[
+"A1",
+"III 30",
+"nu ki-iš-ša-an me-[ma-i]"
+],
+[
+"C2",
+"III 40",
+"[nu ki-iš-ša-a]n me-ma-i"
+]
+],
+"tr": "et parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "187",
+"sec": "§ 40",
+"hl": "",
+"master": "kāša=wa=šmaš=ma=aš š[umaš] ŠA SAG.DU{MEŠ}=KUNU tarpalliš",
+"words": [],
+"mss": [
+[
+"A1",
+"III 31",
+"ka-a-ša-wa-aš-ma-aš-⸢ma⸣-aš š[u-ma-aš] ŠA SAG.DU{MEŠ}-K[U-NU _ _ _ _ _ ]"
+],
+[
+"C2",
+"III 40",
+"ka-a-ša-wa-aš-ma-aš-ma-aš […] SAG.DU{MEŠ}-KU-NU tar-pa-al-li-iš ¬¬¬"
+]
+],
+"tr": "« Voici, (ce) vase ÚTUL (est) un substitut de vos personnes.",
+"trlang": "FR"
+},
+{
+"n": "188",
+"sec": "§ 40",
+"hl": "",
+"master": "kāša=wa {DUG}DÍLIM.GAL",
+"words": [],
+"mss": [
+[
+"A1",
+"III 33",
+"⸢ka-a-ša-wa⸣ [ _ _ _ ]"
+],
+[
+"C2",
+"III 42",
+"[…] {DUG}DÍLIM.GAL"
+]
+],
+"tr": "Voici un grand récipient DÍLIM.",
+"trlang": "FR"
+},
+{
+"n": "189",
+"sec": "§ 40",
+"hl": "",
+"master": "nu=wa=(š)šan ḫūmanda uddār IŠTU GÌR{MEŠ}=KUNU arteni",
+"words": [],
+"mss": [
+[
+"A1",
+"III 33",
+"[ _ _ _ _ _ _ _ _ _ _ ] ud-da-a-⸢ar⸣ [ _ _ _ _ _ _ _ _ _ ]"
+],
+[
+"C2",
+"III 42",
+"nu-wa-aš-ša-an ḫu-u-ma-an-da […] IŠ-TU GÌR{MEŠ}-KU-NU ar-te-ni"
+],
+[
+"E",
+"IV 1'",
+"[… ud]-da-a-ar […]"
+]
+],
+"tr": "Vous allez briser toutes les (mauvaises) paroles avec vos pieds ! »",
+"trlang": "FR"
+},
+{
+"n": "190",
+"sec": "§ 40",
+"hl": "",
+"master": "nu {DUG}[ÚTUL] {MUNUS}ŠU.GI duwarnizzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 35",
+"nu ⸢{DUG}⸣[ÚTUL _ _ _ _ _ _ _ _ _ ]"
+],
+[
+"C2",
+"III 44",
+"[…] {MUNUS}ŠU.GI du-wa-ar-ni-iz-zi"
+],
+[
+"E",
+"IV 2'",
+"[… d]u-wa-ar-ni-ia-[zi]"
+]
+],
+"tr": "La Vieille Femme casse le vase [ÚTUL]",
+"trlang": "FR"
+},
+{
+"n": "191",
+"sec": "§ 40",
+"hl": "",
+"master": "{DUG}DÍLIM.GAL=ma 2 EN SÍSKUR IŠTU GÌR{MEŠ}=ŠUNU duwarnanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 36",
+"⸢{DUG}DÍLIM.GAL-ma⸣ 2 EN SIS[KUR] I[Š-T]U GÌR{MEŠ}-Š[U-NU] du-wa-ar-na-an-zi"
+],
+[
+"C2",
+"III 45",
+"[{DUG}DÍLIM.GAL-m]a 2 EN SÍSKUR IŠ-TU GÌR{MEŠ}-ŠU-NU [du-wa-a]r-na-an-zi"
+],
+[
+"E",
+"IV 3'",
+"[… du-wa-ar-n]a-an-zi"
+]
+],
+"tr": "tandis que les deux patients cassent le grand récipient DÍLIM avec l[eurs] pieds.",
+"trlang": "FR"
+},
+{
+"n": "192",
+"sec": "§ 40",
+"hl": "",
+"master": "nu kiššan tezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 37",
+"nu k[i-iš-ša-an _ _ _ ]"
+],
+[
+"C2",
+"III 46",
+"nu ki-iš-ša-an te-ez-zi"
+]
+],
+"tr": "Elle parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "193",
+"sec": "§ 40",
+"hl": "",
+"master": "[duwarnattar]u=war=at ḫūmanda uddār [ḫurtāu]š=(š)a",
+"words": [],
+"mss": [
+[
+"A1",
+"III 37",
+"[ _ _ _ _ _ _ _ _ _ _ ] ḫu-u-ma-an-da ud-da-a-ar [ _ _ _ _ _ _ ] ¬¬¬"
+],
+[
+"C2",
+"III 47",
+"[… ḫu-u-ma]-an-da ud-da-a-ar du-wa-ar-na-at-ta-ru ¬¬¬"
+],
+[
+"D1",
+"III 1'",
+"[… du-wa-ar-na-at]-⸢ta⸣-ru […] ¬¬¬"
+],
+[
+"E",
+"IV 4'",
+"[du-wa-ar-na-at-ta-r]u-wa-ra-at [… ḫu-ur-ta-a-u]š-ša ¬¬¬"
+]
+],
+"tr": "« Que toutes les (mauvaises) paroles et malédictions se [casse]nt ! »",
+"trlang": "FR"
+},
+{
+"n": "194",
+"sec": "§ 41",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI {D}UTU-waš uelku dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 39",
+"nu {MUNUS}ŠU.GI {D}UTU-wa-aš ú-el-⸢ku⸣ da-⸢a⸣-[i]"
+],
+[
+"C2",
+"III 48",
+"[… {MUN]}USŠU.GI {D}UTU-u-aš ú-el-ku da-a-i"
+],
+[
+"D1",
+"III 3'",
+"[nu] {MUNUS}ŠU.GI {D}⸢UTU⸣-w[a-aš ú-e]l-⸢ku⸣ da-a-i"
+]
+],
+"tr": "La Vieille Femme prend une plante du dieu Soleil",
+"trlang": "FR"
+},
+{
+"n": "195",
+"sec": "§ 41",
+"hl": "",
+"master": "n=at=za tiwariya ḫalziššai",
+"words": [],
+"mss": [
+[
+"A1",
+"III 40",
+"na-at-za ti-wa-ri-ia ḫal-zi-iš-ša-i"
+],
+[
+"C2",
+"III 49",
+"[na-a]t-za ti-wa-ri-ia ḫal-ze-eš-ša-i"
+],
+[
+"D1",
+"III 4'",
+"[na]-at-za ti-wa-ri-ia ḫal-zi-iš-ša-i"
+],
+[
+"E",
+"IV 6'",
+"[na-a]t-za ti-eš-ša-d[u?]"
+]
+],
+"tr": "et l'appelle « tiwariya ».",
+"trlang": "FR"
+},
+{
+"n": "196",
+"sec": "§ 41",
+"hl": "",
+"master": "nu 2 EN SISKUR NÍ.TE{ḪÁ}-uš warši",
+"words": [],
+"mss": [
+[
+"A1",
+"III 41",
+"nu 2 EN SISKUR NÍ.TE{ḪÁ}-uš wa-ar-ši ¬¬¬"
+],
+[
+"C2",
+"III 50",
+"[nu 2] EN SÍSKUR NÍ.TE{ḪÁ}-uš wa-ar-ši ¬¬¬"
+],
+[
+"D1",
+"III 5'",
+"[nu] ⸢2⸣ EN SISKUR NÍ.TE{MEŠ}-uš wa-ar-ši === fin col. iii"
+],
+[
+"E",
+"IV 7'",
+"[… tu-ek-k]u-uš wa-ar-š[i]"
+]
+],
+"tr": "Elle essuie le corps des deux patients (avec)",
+"trlang": "FR"
+},
+{
+"n": "197",
+"sec": "§ 41",
+"hl": "",
+"master": "nu kiššan tezzi",
+"words": [],
+"mss": [
+[
+"A1",
+"III 42",
+"nu ki-iš-ša-an te-ez-zi"
+],
+[
+"C2",
+"III 51",
+"[nu ki]-iš-ša-an te-ez-zi"
+]
+],
+"tr": "et parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "198",
+"sec": "§ 41",
+"hl": "",
+"master": "katta=war=ašma[š=kan] waršan ēštu idālauwa uddār KAxU-aš EME-aš",
+"words": [],
+"mss": [
+[
+"A1",
+"III 42",
+"kat-ta-wa-ra-aš-ma-[aš-kán] wa-ar-ša-an e-eš-tu i-da-a-la-u-wa ud-da-⸢a⸣-[ar] KAxU-aš EME-aš === fin col. iii"
+],
+[
+"C2",
+"III 51",
+"kat-ta-w[a-ra-aš-ma-aš-kán] [wa-a]r-ša-an e-eš-du i-da-la-[u-wa] [ud-da]-⸢a⸣-ar KAxU-aš EME-a[š] === fin col. iii"
+],
+[
+"E",
+"IV 8'",
+"[… i]-⸢da⸣-lu ud!(NA)-da-a-ar ¬¬¬"
+]
+],
+"tr": "« Que les mauvaises paroles de la bouche (et) de la langue soient enlevées de vous ! »",
+"trlang": "FR"
+},
+{
+"n": "199",
+"sec": "§ 42",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI wātar IŠTU GAL našma [ḫ]ūpparaza dāi",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 1",
+"nu {MUNUS}ŠU.GI ⸢wa-a-tar⸣ IŠ-TU GAL na-aš-ma [ḫ]u-u-up-pa-ra-za da-a-i"
+],
+[
+"E",
+"IV 9'",
+"[… ḫu]-u-up-pár-az […]"
+]
+],
+"tr": "La Vieille Femme prend de l'eau d'une coupe ou d'un récipient [h]ūppar-",
+"trlang": "FR"
+},
+{
+"n": "200",
+"sec": "§ 42",
+"hl": "",
+"master": "n=at ANA 2 EN SISKUR parā ēp[z]i",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 2",
+"na-at A-NA 2 EN SISKUR pa-ra-⸢a⸣ e-ep-[z]i"
+],
+[
+"E",
+"IV 10'",
+"[… e-ep-z]i"
+]
+],
+"tr": "et la tend vers les deux patients",
+"trlang": "FR"
+},
+{
+"n": "201",
+"sec": "§ 42",
+"hl": "",
+"master": "{NA4}nitri=ya=kan anda šuḫḫan",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 3",
+"{NA4}!ni-it-ri-ia-kán an-da šu-uḫ-ḫa-an"
+],
+[
+"E",
+"IV 10'",
+"{NA4}ni-it-ri-ia-k[án] [ _ _ _ _ _ _ ]"
+]
+],
+"tr": "- du natron (a) aussi (été) versé dedans.",
+"trlang": "FR"
+},
+{
+"n": "202",
+"sec": "§ 42",
+"hl": "",
+"master": "nu=za=kan 2 EN SISKUR wātar INA SAG.DU{MEŠ}=ŠUNU šarā laḫuwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 4",
+"nu-za-kán 2 EN SISKUR [w]a-a-tar I-NA SAG.DU{MEŠ}-ŠU-⸢NU⸣ ša-ra-a la-ḫu-wa-an-zi"
+],
+[
+"E",
+"IV 11'",
+"[… EN SÍ]SKUR wa-a-tar [… la-ḫu-w]a-a-an-zi"
+]
+],
+"tr": "Les deux patients versent l'eau sur leurs têtes.",
+"trlang": "FR"
+},
+{
+"n": "203",
+"sec": "§ 42",
+"hl": "",
+"master": "QATITE{MEŠ}=ŠUNU=ya=za=kan IGI{ḪÁ}=ŠUNU arranzi",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 5",
+"QA-TI-TE{MEŠ}-ŠU-NU-ia-za-kán IGI{ḪÁ}-ŠU-NU ar-ra-an-zi ¬¬¬"
+],
+[
+"E",
+"IV 13'",
+"[… a]r-ra-an-zi ¬¬¬"
+]
+],
+"tr": "Ils se lavent aussi les mains et les yeux.",
+"trlang": "FR"
+},
+{
+"n": "204",
+"sec": "§ 43",
+"hl": "",
+"master": "namma=kan ANA SI.GU4 anda laḫuwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 7",
+"nam-ma-kán A-NA SI.GU4 an-da la-ḫu-wa-an-⸢zi⸣"
+],
+[
+"E",
+"IV 14'",
+"[…]x la-a-ḫu-wa-a-i"
+]
+],
+"tr": "Ensuite, on verse de l'eau dans une corne de bœuf.",
+"trlang": "FR"
+},
+{
+"n": "205",
+"sec": "§ 43",
+"hl": "",
+"master": "n=at 2 EN SISKUR šer šiyanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 8",
+"na-at 2 EN SISKUR še-er ši-ia-an-zi"
+],
+[
+"E",
+"IV 15'",
+"[… ši-ia-a]n-zi"
+]
+],
+"tr": "Les deux patients la scellent",
+"trlang": "FR"
+},
+{
+"n": "206",
+"sec": "§ 43",
+"hl": "",
+"master": "nu {MUNUS}ŠU.GI kiššan me[m]ai",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 9",
+"nu {MUNUS}ŠU.GI ki-iš-ša-an m[e-m]a-i ¬¬¬"
+],
+[
+"E",
+"IV 15'",
+"nu {MUNUS}ŠU.GI […]"
+]
+],
+"tr": "et la Vieille Femme parle de la manière suivante :",
+"trlang": "FR"
+},
+{
+"n": "207",
+"sec": "§ 43",
+"hl": "",
+"master": "kuwapi=wa karūilēš LUGAL{MEŠ} EGIR-pa uwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 10",
+"ku-wa-pí-wa ka-ru-ú-le-e-eš LUGAL{MEŠ} EGIR-pa ú-wa-an-zi"
+],
+[
+"E",
+"IV 16'",
+"[ _ _ _ _ k]a-ru-ú-i-le-e-eš […]"
+]
+],
+"tr": "« Lorsque les anciens rois reviendront",
+"trlang": "FR"
+},
+{
+"n": "208",
+"sec": "§ 43",
+"hl": "",
+"master": "nu=wa=za KUR-iaš šaklāin EGIR-an kappuwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 11",
+"nu-wa-za KUR-ia-aš ša-ak-la-a-in EGIR-an kap-pu-wa-an-zi"
+],
+[
+"E",
+"IV 17'",
+"[nu-wa-z]a KUR-TUM ša-ak-la-in-na […]"
+]
+],
+"tr": "et (qu')ils examineront les pays et les coutumes,",
+"trlang": "FR"
+},
+{
+"n": "209",
+"sec": "§ 43",
+"hl": "",
+"master": "kī=ya=wa {NA4}KIŠIB apiyakku kinutta[r]u",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 12",
+"ki-i-ia-wa {NA4}KIŠIB a-pí-ia-ak-ku ki-nu-ut-ta-[r]u ==="
+],
+[
+"E",
+"IV 18'",
+"[ki-i-i]a-wa {NA4}KIŠIB [… ni-ni-i]k-ta-ru ¬¬¬"
+]
+],
+"tr": "qu'à ce moment-là (seulement) ce sceau soit défait. »",
+"trlang": "FR"
+},
+{
+"n": "210",
+"sec": "§ 44",
+"hl": "",
+"master": "DUB.1.KAM AWAT {f}Maštigga MUNUS {URU}Kummanni",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 14",
+"DUB.1.KAM A-WA-AT {f}Ma-aš-ti-ik-ka MUNUS {URU}Kum-ma-ni"
+],
+[
+"B1+6+7",
+"IV 1' / IV 1' / IV 1'",
+"DUB.1.KAM ⸢A-WA⸣-A[T {f}Ma-aš-t]i-ig-ga MUNUS {URU}Kum-ma-an-ni"
+],
+[
+"C3",
+"IV 3''",
+"[ _ _ _ _ _ _ _ _ _ _ _ _ _ ] MUNUS? CḪECK {URU}Kum-ma-an-ni"
+]
+],
+"tr": "Première tablette, terminée. Parole(s) de Maštigga, femme de la ville de Kummanni.",
+"trlang": "FR"
+},
+{
+"n": "211",
+"sec": "§ 44",
+"hl": "",
+"master": "mān=kan ABU DUMU-RU=ya {LÚ}MUTU DAM=ZU=ya našma ŠEŠ NIN=ya ḫallūwanzi",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 15",
+"ma-a-an-kán A-BU DUMU-RU-ia {LÚ}MU-TÙ DAM-ZU-i[a] na-aš<-ma> ŠEŠ NIN-ia ḫal-lu-u-wa-an-zi"
+],
+[
+"B1+6+7",
+"IV 2' / IV 2' / IV 2'",
+"ma-a-an-kán A-B[U DUMU-RU-i]a {LÚ}MU-TÙ DAM-ZU-ia na-aš-ma ŠEŠ NIN-i[a ḫal-l]u-u-wa-an-zi"
+],
+[
+"C3",
+"IV 4''",
+"[ _ _ _ _ _ _ _ _ _ _ _ _ ] DAM-ZU-ia [ _ _ _ _ _ _ ḫal-lu-u-w]a-an-zi"
+]
+],
+"tr": "Si un père et un fils, un mari et sa femme ou un frère et une sœur se disputent,",
+"trlang": "FR"
+},
+{
+"n": "212",
+"sec": "§ 44",
+"hl": "",
+"master": "n=uš takšan kuwāpi anda tittanumi",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 16",
+"nu-uš ták-ša-an ku-wa-pí an-da ti-it-⸢ta-nu⸣-mi"
+],
+[
+"B1+6+7",
+"IV 4' / IV 4' / IV 4'",
+"nu-uš ták-ša-an ku-w[a-pí] an-da ti-it-ta-nu-mi"
+],
+[
+"C3",
+"IV 6''",
+"[ _ _ _ _ _ _ _ _ an-d]a ti-it-ta-nu-mi"
+]
+],
+"tr": "lorsque je les mets ensemble,",
+"trlang": "FR"
+},
+{
+"n": "213",
+"sec": "§ 44",
+"hl": "",
+"master": "n=uš kiššan aniyami QATI",
+"words": [],
+"mss": [
+[
+"A1",
+"IV 17",
+"nu-uš ki-iš-ša-an a-ni-ia-mi QA-TI"
+],
+[
+"B1+6+7",
+"IV 5' / IV 5' / IV 5'",
+"nu-uš ki-iš-ša-[an a-ni-i]a-mi QA-TI"
+],
+[
+"C3",
+"IV 7''",
+"[ _ _ _ _ _ _ a-ni-ia-m]i QA-TI"
+]
+],
+"tr": "je les traite de cette façon. (C'est) fini.",
+"trlang": "FR"
+},
+{
+"n": "214",
+"sec": "§ 44",
+"hl": "",
+"master": "ŠU {I}Ḫan[ikku-DINGIR-LIM DUB].SAR",
+"words": [],
+"mss": [
+[
+"B6+7",
+"IV 6' / IV 6'",
+"ŠU {I}Ḫa-n[i-ik-ku-DINGIR-LIM DUB].⸢SAR⸣"
+]
+],
+"tr": "Main de Han[ikkuili, scri]be",
+"trlang": "FR"
+},
+{
+"n": "215",
+"sec": "§ 44",
+"hl": "",
+"master": "DUMU {I}NU.[{GIŠ}KIRI6]",
+"words": [],
+"mss": [
+[
+"B7",
+"IV 7'",
+"DUMU {I}NU.[{GIŠ}KIRI6]"
+]
+],
+"tr": "fils de NU.[{GIŠ}KIRI6]",
+"trlang": "FR"
+}
+],
+"notes": {
+"§ 5:1": "B : nu=(š)šan.",
+"§ 5:2": "A : ki[y]ata.",
+"§ 6:3": "B : tuḫšan=wa.",
+"§ 16:4": "-ia est omis dans C.",
+"§ 20:5": "Pas de trait de paragraphe après ce mot.",
+"§ 21:6": "B : [IŠT]U EME{ḪÁ}=ŠU=ya=war=an.",
+"§ 21:7": "Pas de trait de paragraphe après ce mot.",
+"§ 21:T1": "C'est-à-dire la salamandre.",
+"§ 21:T2": "B : « Qu'elle emporte cela par ses langues ».",
+"§ 22:8": "Pas de trait de paragrapḫe dans D.",
+"§ 23:9": "H : memai.",
+"§ 23:10": "D : parā=wa=kan.",
+"§ 23:11": "H ajoute EME-an.",
+"§ 23:12": "Miller 2007, 137 transcrit le dernier signe -ḫi mais étant donné la ressemblance du signe ḪI avec TÉN d'une part, et le contenu des duplicats d'autre part, je pense que l'on peut transcrire -tén en confiance. Je n'ai malheureusement pas eu la possibilité de collationner la tablette Privat 57 qui atteste de ce passage dans H.",
+"§ 23:T3": "H ajoute : « (et) la langue (mauvaise) ».",
+"§ 24:13": "A : šer arḫa […].",
+"§ 25:14": "D ajoute [{MUNU]S}ŠU.GI.",
+"§ 25:15": "H : nu=kan.",
+"§ 27:16": "Omis dans A.",
+"§ 27:17": "Pas de trait de paragraphe dans D.",
+"§ 28:18": "Pas de trait de paragraphe dans D.",
+"§ 29:19": "D : duwarnieške[zzi].",
+"§ 29:20": "Omis dans D.",
+"§ 30:21": "Pas de trait de paragraphe dans D.",
+"§ 31:22": "C : ḫinikzi.",
+"§ 31:23": "Omis dans C. D : KA×U{ḪÁ}-aš ⸢EME⸣{MEŠ}-aš.",
+"§ 32:24": "-za omis dans A.",
+"§ 32:25": "Le scribe a manifestement répété à tort paršiya.",
+"§ 33:26": "Omis dans D et G.",
+"§ 33:27": "C : tezzi.",
+"§ 33:28": "A et C : KA×U-aš EME-aš.",
+"§ 34:29": "D ajoute KU7.",
+"§ 34:30": "A ajoute GIR4.",
+"§ 34:31": "A condense 161 et 162 en une seule phrase : EGIR-anda=m[a] {MUNUS}⸢ŠU⸣.GI [NINDA.GUR4.R]A GA.KIN.AK GAL GIR4 GEŠTI[N=y]a ANA 2 EN [SISKUR p]arā ēpz[i].",
+"§ 34:T4": "A ajoute « en céramique ».",
+"§ 34:T5": "A condense les propositions 161 et 162 en une seule phrase : « Ensuite, la Vieille Femme brandit vers les deux pa[tients un gros p]ain, un fromage et une coupe en céramique de vin. »",
+"§ 39:T6": "A : « ils passent ». Comme le montre A, ce sont les patients qui traversent le feu, et non pas la Vieille Femme. En effet, ce sont les patients qui ont besoin d'être purifiés par cette traversée ritualisée.",
+"§ 40:T7": "Voir Miller 2004, 123.",
+"§ 41:T8": "On retrouve le même verbe warš- « nettoyer en essuyant ».",
+"§ 43:32": "E : lāḫuwāi.",
+"§ 43:33": "E : KUR-TUM šaklain=(n)a.",
+"§ 43:34": "E : [nini]ktaru.",
+"§ 43:T9": "E : « elle verse ».",
+"§ 43:T10": "A : « qu'il soit ouvert ».",
+"T1": "C'est-à-dire la salamandre.",
+"T2": "B : « Qu'elle emporte cela par ses langues ».",
+"T3": "H ajoute : « (et) la langue (mauvaise) ».",
+"T4": "A ajoute « en céramique ».",
+"T5": "A condense les propositions 161 et 162 en une seule phrase : « Ensuite, la Vieille Femme brandit vers les deux pa[tients un gros p]ain, un fromage et une coupe en céramique de vin. »",
+"T6": "A : « ils passent ». Comme le montre A, ce sont les patients qui traversent le feu, et non pas la Vieille Femme. En effet, ce sont les patients qui ont besoin d'être purifiés par cette traversée ritualisée.",
+"T7": "Voir Miller 2004, 123.",
+"T8": "On retrouve le même verbe warš- « nettoyer en essuyant ».",
+"T9": "E : « elle verse ».",
+"T10": "A : « qu'il soit ouvert »."
+}
+}
