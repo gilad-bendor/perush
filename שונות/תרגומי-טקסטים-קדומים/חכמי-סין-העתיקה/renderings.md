@@ -41,7 +41,7 @@ The tables marked `[checked]` are read by `masters_tools.py verify`: the Chinese
 | 命 | `צו`, `ציווה` | charge, fate: as the bronzes |
 | 仁, 義, 禮, 樂 | `אנושיות`, `יושר`, `טקס`, `נגינה` | 仁 contains 人 "man"; never `חסד`, `צדק` |
 | 情 | `אמת הדבר` / `רגש` | a split: what a thing really is (2.95, 4.244, 6.123, 6.164), and men's feelings (5.274–295) |
-| 才, 材 | `כישרון`, `חומר` | 不材之木 `עץ שאין בו חומר` |
+| 才, 材 | `כישרון`, `חומר` | 不材之木 `עץ לא־יוצלח`; 散木, 散人 `של כלום`; both colloquial, as the scolding is |
 | 用, 無用 | `תועלת`, `שימוש`; `חסר תועלת` | 無用之用 `התועלת שבחוסר התועלת` |
 | 虛 | `ריק` | 心齋 `צום הלב` |
 | 忘, 坐忘 | `לשכוח`; `לשבת ולשכוח` | |
@@ -57,6 +57,18 @@ The tables marked `[checked]` are read by `masters_tools.py verify`: the Chinese
 | 彈 | `אבן של קלע` | 2.437, 6.288 |
 | 圖 | the root כוון | |
 | 笑之 | `צחק על` | |
+| 順 | the root סכם; of animals and men `הלך איתו` (4.350) | R2 found it sharing the root ענה with 應: split |
+| 應 | the root ענה: `להיענות` | the title of chapter 7 |
+| 機 | `הדק` | the crossbow's trigger: 2.55, 6.41, 7.115–138; `מנגנון` was bureaucratic |
+| 戒 | `אזהרה`, `נזהר` | |
+| 不肖 | `חסר ערך` | against 賢 `איש ערך` |
+| 恃 | `תלוי ב` | `נשען` is 待's |
+| 必 / 唯 / 殆 | `בהכרח` (of what must happen), `בוודאי` (a guess) / `רק` / `עומד ל`, `כמעט`, `כנראה` | small words that carry the argument: never dropped |
+| X氏 | `איש בית X` | but 孟孫氏 and 狶韋氏 are names |
+| 旬, 仞 | `עשרה ימים`, `קומת איש` | |
+| 不祥 | `סימן רע` | 4.461, 6.332, 6.335 |
+| 相 (faces) | `לקרוא את פניו` | |
+| 名 | `שֵׁם`, vocalized and without the article where it could be heard as God or as "there" | |
 | 子 after a surname; 夫子, 先生 | `המורה X`; `המורה`, to his face `אדוני` | 師 is `מורה` too |
 
 ## 3. Persons and places [checked]

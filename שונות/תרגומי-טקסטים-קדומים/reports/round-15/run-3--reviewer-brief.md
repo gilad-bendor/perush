@@ -40,3 +40,13 @@ From the last runs: bare forms heard as other words; small additions without `( 
 - A note that credits a commentator with what another says; a fact in a note that no source on disk has.
 - Heard as other words: `מילים` (miles / words), `הביצות` (marshes / eggs), `כפה`, `בערותם`, `משכן`, `מאין יש`, `אין־סוף`, `ערב`, `בגדה`, `כמו רוח`, `אתה` (with her / you).
 - New rows in `renderings.md` §2 from this review: 寓, 達, 待, 成 / 虧 / 毀, 正, 天倪, 彈, 圖, 笑之. They bind your chapters too (after pass 0).
+
+**From R2 (ZZ3, ZZ4, ZZ7: 219 of 812 lines changed):**
+- 必, 唯, 殆, 蓋, 果 dropped or blurred ("of necessity" is not "always"; "only" carries a joke). "Why" told for "that it is so".
+- A direction turned round (出於 "out of", not "out to"). 惡 "to hate" told as "bad".
+- Eno's (modern) reading in the line where all the old commentators agree on another: the line follows them, the note names Eno.
+- `נשען` used for words other than 待; `מגיע` for words other than 至.
+- A commentator's gloss in the line ("small", "deep"); unsourced facts in notes.
+- Heard as other words: `השם` (God), `שם` (there), `אחד את`, `ביצה`, `ולהבה`, `צומת`, `ערומים`, `הפיכה`, `הקרבה`, `כלה`, `נושא`, `היה ריק`, `פרחה רוחו`.
+- Rows new in `renderings.md` §2: 順, 應, 機, 戒, 不肖, 恃, 必, 氏, 旬, 不祥, 名.
+- `modern KEY … eno` prints only fragments and `mair` finds no chapters: after pass 0 read Eno and Giles from their own text files.
