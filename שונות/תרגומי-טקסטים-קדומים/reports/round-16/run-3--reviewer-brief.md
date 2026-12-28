@@ -30,3 +30,5 @@ Fix what you find in place in `annotated-<KEY>.rtl.md` (exact edits of the `>` l
 
 ## The commonest slips so far (from the last runs)
 Bare forms heard as other words; small additions without `( )`; a particle dropped; one lemma in two Hebrew words; subject and object exchanged; a wish that sounds like a prediction; notes, headings and introductions that say more than the lines or supply a motive.
+**R1 (DB, DC; 64 of 501 units: fidelity 49, consistency 2, the Hebrew 13):** small words dropped ("me", *citā*, *yaϑā*); an added `ו`, `לי`, `שוב`, `הוא` without `( )`; a restored negation left outside the brackets; two verbs in one Hebrew word (`ניטל` for *dī-* and for *para-bar-*, now `נלקח`); commands heard as past (`ייסר` → `יַסֵּר`); `אם …, לא תהרוס` heard as an order inside the condition; `מדי` for "too much" (`מִדַּי`); bare names; notes and introductions that claim more than the lines.
+**Ruled since:** the passive "done by them" is `נעשה בידיהם`, as `נעשה בידי`; the subjunctive of *gaub-* `לא יקרא לעצמו שלי`; *var-* with an accusative "convince".

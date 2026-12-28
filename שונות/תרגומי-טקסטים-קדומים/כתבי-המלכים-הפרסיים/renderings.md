@@ -240,6 +240,7 @@ These kings are the Bible's own (Ezra, Esther, Daniel, Isaiah 44–45). The shar
 | `הכו` | "they struck": the command is `הַכּוּ` |
 | `צאו` | |
 | `מכה` | "a blow": `מַכֶּה` |
+| `שמי` | "my name" / "whoever": write otherwise |
 
 ## 8. Formulas (regex on the folded text → regex on the unvocalized Hebrew, no punctuation)
 | F | Old Persian (folded) | Hebrew | Note |
@@ -248,13 +249,13 @@ These kings are the Bible's own (Ezra, Esther, Daniel, Isaiah 44–45). The shar
 | F2 | `thatiy xsayarsa xsayathiya` | `אומר אחשורוש המלך` | |
 | F3 | `vasna auramazda?ha` | `ברצון אהורמזדה` | |
 | F4 | `auramazdamaiy upastam abara` | `אהורמזדה הביא לי עזרה` | |
-| F5 | `avathasam hamaranam kartam` | `כך נעשה להם הקרב` | |
+| F5 | `avathasam hamaranam kartam` | `כך נעשה בידיהם הקרב` | the passive "done by them", as *manā kartam* `נעשה בידי` (R1) |
 | F6 | `avatha hamaranam akuma` | `כך עשינו את הקרב` | |
 | F7 | `raucabis thakata aha` | `[0-9]+ ימים תמו` | |
 | F8 | `hamaranam cartanaiy` | `לעשות קרב` | |
 | F9 | `manā? bandaka ` | `עבדי` | |
 | F10 | `avamsam mathistam akunavam` | `אותו עשיתי לגדול שבהם` | |
-| F11 | `hya mana naiy gaub` | `אינו קורא לעצמו שלי` | |
+| F11 | `hya mana naiy gaub` | `(אינו קורא\|לא יקרא) לעצמו שלי` | `לא יקרא` for the subjunctive *gaubātaiy* (R1) |
 | F12 | `ajan vasiy` | `היכה [\s\S]*עד מאוד` | |
 | F13 | `ajanam vasiy` | `היכיתי [\s\S]*עד מאוד` | |
 | F14 | `uzmayapatiy` | `על עמודי? ההוקעה` | |
