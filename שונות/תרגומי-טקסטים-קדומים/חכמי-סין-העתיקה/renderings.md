@@ -184,3 +184,37 @@ Bound by §1–§4. Sources: W = Wang Bi (3rd c.), H = Heshang Gong, F = Fu Yi's
 | 士, 大丈夫, 君子 | by its place `מלומד` / `לוחם`; `הגבר הגדול`; `האציל` | |
 | 芻狗, 橐籥 | `כלבי קש`, `מפוח` | |
 **Never:** §4, and `ראשית`, `בראשית`, `תשוקה`, `נסתר`, `אשרי`, `ענווה` as the text's own word (the Beatitudes and Num 12:3 stay out).
+
+## 7. The Tan gong of the Liji (Round 16 run 5, 2026-12-28)
+Bound by §1–§4 and by the Western Zhou renderings. Sources: Z = Zheng Xuan (2nd c.), K = Kong Yingda (7th c.), Ch = Chen Hao (14th c.), U = Unihan.
+**It is prose about real people:** who speaks and who is dead stands in `3-טאן־גונג/project.md`; the line names a speaker in `( )` only where a bare 曰 could be given to the wrong one.
+**Jewish mourning's own words are reserved:** `שבעה`, `שלושים` (as a noun), `קריעה`, `קדיש`, `אבלות`, `הלוויה`, `שכול`, `מנוחה נכונה`, `הלין` / `הלנה`, `תכריכים`. The common words are free: `אבל`, `ניחם`, `קבר`, `ארון`, `בגדי אבל`.
+### 7.1 Death, burial, mourning
+| Chinese | Hebrew | Why; what is rejected |
+|---|---|---|
+| 喪 | `אבל`; X之喪 `באבל על X`; 居喪, 執喪 `נהג אבל`; 除喪 `הסיר את האבל`; 喪 "to lose" `איבד` | one word for the time, the rites and the grief |
+| 哭 / 泣, 涕 | `בכה` / `הזיל דמעות`, `דמעות` | 哭 is the loud weeping that the rite asks for (a footnote at its first place). Never `קונן`, `קינה` (Lamentations) |
+| 弔 | `ניחם`, `בא לנחם` | as ZZ3, ZZ6 |
+| 死, 卒, 沒, 崩, 薨 | `מת` | the ranks of the dead man in the note |
+| 殯 | `העמיד את הארון (בבית)` | the dead lies in his coffin in the house, for days or months. Not `הלין` (Deut 21:23, and Jewish law) |
+| 葬, 合葬, 墓, 墳, 封 | `קבר`, `קבורה משותפת`, `קבר`, `תל`, `ערם תל` | |
+| 斂, 小斂, 大斂, 襲 | `עטף את המת`, `העטיפה הקטנה`, `העטיפה הגדולה`, `ההלבשה` | never `תכריכים` |
+| 棺, 椁, 柩 | `ארון`, `ארון חיצוני`, `ארון המת` | |
+| 奠 / 祭 | `מנחה` / `קורבן` | what is set down beside the dead before the burial / a sacrifice |
+| 虞, 卒哭, 祔, 練, 祥, 禫 | `קורבן ההרגעה`, `סוף הבכי`, `הצירוף`, `טקס המשי השלוק`, `טקס הסימן הטוב`, `טקס ההקלה` | the stations of three years' mourning; each has its footnote |
+| 稽顙, 拜, 踊, 辟 | `הצמיד את מצחו לקרקע`, `השתחווה`, `קפץ`, `הכה על חזהו` | |
+| 袒, 括髮, 免, 髽 | `חשף את כתפו`, `קשר את שערו`, `סרט האבל`, `שיער האבל` | never `קריעה` |
+| 明器 | `כלי הבהירות` | 69: "they are treated as bright spirits" |
+| 殤 | `מת צעיר` | dead before adulthood |
+### 7.2 The five grades of mourning dress
+| Chinese | Hebrew | |
+|---|---|---|
+| 衰 | `בגדי אבל` | |
+| 斬 | `בגדי האבל הגזורים` | unhemmed; for a father, a lord: three years |
+| 齊 (齊衰) | `בגדי האבל התפורים` | hemmed: a mother, a brother |
+| 大功 | `בגדי האבל הגסים` | "the greater work" of the cloth: nine months |
+| 小功 | `בגדי האבל העדינים` | "the lesser work": five months |
+| 緦 | `בגדי האבל הדקים` | three months |
+| 絰, 麻, 葛 | `חבל הקנבוס` (on head and waist), `קנבוס`, `סיבי מטפס` | |
+### 7.3 People and ranks
+仁, 義, 禮 as §2: `אנושיות`, `יושר`, `טקס` (禮也 `זה הטקס`, 非禮也 `אין זה הטקס`). 夫子 `המורה` (Confucius, by his pupils). **君子 stays `האציל`**: weighed again; the Hebrew word made the same way as the Chinese one, from a rank to a character, and the text plays on both. 小人 `האיש הקטן`. 天子 `בן השמים`, 諸侯 `המושלים`, 公 `האדון`, 君 `השליט`, 大夫 `שר`, 士 `מלומד` / `לוחם`, 臣 `עבד`, 有司 `פקיד`, 寡人 `אני, האיש הבודד`. 先王 `המלכים הקודמים`.

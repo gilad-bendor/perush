@@ -285,13 +285,15 @@ def cmd_modern2(key, a, b):
         print(t[:t.index("Section II. Part I")] if key == "TG1" else t[t.index("Section II. Part I"):])
         return
     t = one(SRC / "Legge-1891--Tao-Teh-King" / "pg216.txt")
-    at = {}
-    for m in re.finditer(r"(?m)^(\d+)\. ", t):
-        n = int(m.group(1))
-        if n == len(at) + 1 and (n == 1 or re.match(r"\d+\. (1\. )?", t[m.start():])) and (t[m.start() - 2:m.start()] == "\n\n" or t[m.start() - 4:m.start()] == "\r\n\r\n"):
-            at[n] = m.start()
+    at, last = {}, 0
+    for n in range(1, 82):
+        for r in (rf"(?m)^(?:Ch\. )?{n}\. 1\. ?", rf"(?m)^{n}\. "):
+            m = re.compile(r).search(t, last)
+            if m:
+                at[n] = last = m.start()
+                break
     for n in range(int(a), int(b or a) + 1):
-        print(t[at[n]:at.get(n + 1, at[n] + 3000)] if n in at else f"{n}: not found")
+        print(t[at[n]:min([v for k, v in at.items() if k > n] or [at[n] + 1500])] if n in at else f"{n}: not found")
 
 
 def cmd_modern(key, a, b, who):
@@ -337,13 +339,14 @@ ONEWAY = [("是非", "是非", r"זה.*לא זה"),   # the Chinese word demands
     ("名", "名", r"שמ(?:[והםןך]|ות(?:יהם|יו)?|ו|ה)?(?![א-ת])|(?<![א-ת])ו?[בהלכמש]?ה?שם(?![א-ת])"), ("實", "實", r"ממש|פרי|פירות"), ("用", "用", r"תועלת|שימוש|שתמש|לשמש|משמש|מועיל"), ("虛", "虛", r"ריק|רוקנ|רוקן"),
     ("死", "死", r"מת|מות|מית|מוו"), ("物", "(?<![萬生])物", r"דבר"), ("明", "明(?!日)", r"בהיר"), ("吾喪我", "吾喪我", r"איבדתי אותי"), ("大塊", "大塊", r"הגוש הגדול"),
 ]
+LIJI_WORDS = {"天下", "仁", "義", "禮", "心", "死", "聖", "忘", "夢", "真"}   # the only key words of the Zhuangzi that bind the Tan gong too: there 名, 用, 明, 命, 道 ... are everyday words
 NEVER = [r for r in chu.NEVER if "ארבעת" not in r[0]] + [
     (P + r"(?:הבל|הבלים|הבלי)" + E, "Ecclesiastes' word"), (r"רעות רוח|רעיון רוח|תחת השמש|יתרון", "Ecclesiastes' words"),
-    (W + r"ו?[בהלמ]?ה?(?:זן|זרימה|אנרגיות?|הרמוניה|הרמוני|מודעות|ספונטני|ספונטניות|טאו|דאו|מדיטציה|הארה|איזון|אגו|קוסמוס|יקום|טבעיות)" + E, "the modern lexicon of \"Taoism\""),
+    (W + r"ו?[בהלמ]?ה?(?:זן|זרימה|אנרגיות?|הרמוניה|הרמוני|מודעות|ספונטני|ספונטניות|(?<!גונג )טאו|דאו|מדיטציה|הארה|איזון|אגו|קוסמוס|יקום|טבעיות)" + E, "the modern lexicon of \"Taoism\""),
     (W + r"ו?[בלמ]?ה(?:אני|עצמי|טבע)" + E, "never: 我 is `אני`, `אותי`; 天 is `השמים`"), (r"איש רוח(?![א-ת])|איש הרוח(?![א-ת])|אנשי הרוח", "'an intellectual' / Hosea 9:7"),
     (P + r"(?:תוהו|תהו|כאוס)" + E, "never: 渾沌 is a name"), (P + r"(?:תכלית)" + E, "Job's word"),
 ]
-GATED = [(P + r"(?:נחש|נחשים|נחשי)" + E, "蛇", "נחש only for 蛇"), (P + r"(?:קורבן|קרבן|זבח)" + E, "祭|祀|尸祝", "only for a sacrifice word"), (P + r"סגולה" + E, "(?!)", "never: 德 is `מעלה`")]
+GATED = [(P + r"(?:נחש|נחשים|נחשי)" + E, "蛇", "נחש only for 蛇"), (P + r"(?:קורבן|קרבן|זבח)" + E, "祭|祀|尸祝|牲|虞|禘|郊|禱", "only for a sacrifice word"), (P + r"סגולה" + E, "(?!)", "never: 德 is `מעלה`")]
 TRAPS = [t for t in chu.TRAPS if "לאן" not in t[0] and "misheard" not in (t[1] or "") and "one-syllable" not in (t[1] or "")] + [
     (r"(?<![א-ת֑-ׇ])(?:יו|יי|הו|יאו|שון|לו־|לינג|וו|וויי|יהה|יה)(?![א-ת֑-ׇ])", "a one-syllable name: vocalize"),
     (r"שלוש בבוקר|(?<![א-ת])קו השמים|(?<![א-ת])קו הרקיע", "'3 a.m.' / 'the skyline'"),
@@ -360,6 +363,8 @@ def check(key, e, tabs):
     t, h = cj(e["src"] or ""), re.sub(r"[\[\]*?()]", "", bare(e["heb"]))
     ok = {x for l in e["body"] for x in re.findall(r"\[היתר: ([^\]]+)\]", l)}
     for name, zh, he in ONEWAY:
+        if key[:2] == "TG" and name not in LIJI_WORDS:
+            continue
         if name not in ok and re.search(zh, t) and not re.search(he, h):
             out.append(f"key word {name}: its Hebrew is missing")
     return out
