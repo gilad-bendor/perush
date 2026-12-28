@@ -28288,6 +28288,58 @@
      "bb54febd32a075bb2b496d8ae43caebfac01d59a7a41f5f41bddf650572e650c"
     ]
    }
+  },
+  {
+   "id": "Eno-2019--Zhuangzi-Inner-Chapters/eno.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "https://scholarworks.iu.edu/bitstreams/5dc89a23-c6bf-4190-a1e4-6762dc5359cc/download",
+   "note": "Eno 2019, Zhuangzi: The Inner Chapters (© the author, free for teaching)",
+   "files": {
+    "Eno-2019--Zhuangzi-Inner-Chapters/eno.pdf": [
+     1085062,
+     "a53ab3beda6f8e2514163a3d6eff54f28a131f82c7d04bb58c32e91536411eb3"
+    ]
+   }
+  },
+  {
+   "id": "Eno-2019--Zhuangzi-Inner-Chapters/eno.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Eno-2019--Zhuangzi-Inner-Chapters/eno.pdf",
+   "note": "pdftotext -layout",
+   "files": {
+    "Eno-2019--Zhuangzi-Inner-Chapters/eno.txt": [
+     172123,
+     "103e212320456d28562aace5d219bac61b7260384f62b05f86fb4bc356012fc6"
+    ]
+   }
+  },
+  {
+   "id": "Mair-1994--Zhuangzi-notes/spp048.pdf",
+   "kind": "url",
+   "tier": "work",
+   "source": "http://sino-platonic.org/complete/spp048_chuangtzu_zhuangzi.pdf",
+   "note": "Mair 1994, Sino-Platonic Papers 48 (CC BY-NC-ND)",
+   "files": {
+    "Mair-1994--Zhuangzi-notes/spp048.pdf": [
+     8487491,
+     "12f6c83a650bb23d1d24231b1bfba8c8bfd47232c153175cd2108d98f8537a9d"
+    ]
+   }
+  },
+  {
+   "id": "Mair-1994--Zhuangzi-notes/spp048.txt",
+   "kind": "pdftotext",
+   "tier": "work",
+   "source": "Mair-1994--Zhuangzi-notes/spp048.pdf",
+   "note": "pdftotext -layout",
+   "files": {
+    "Mair-1994--Zhuangzi-notes/spp048.txt": [
+     343099,
+     "4c61b0bc942c56d5d317009091d2bbc87f11f5c4ade0d5f8f867c2bf5c63ff75"
+    ]
+   }
   }
  ]
 }
