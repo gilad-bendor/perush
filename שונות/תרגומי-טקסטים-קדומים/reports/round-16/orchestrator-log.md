@@ -7,9 +7,9 @@ Started by the Round 15 session. Plan: `translation-program.md`, "Round 16". The
 |---|---|---|---|---|---|
 | 1 (GR2) | the Linear B religious tablets | – | – | – | waits for a slot (last: its base answers unevenly) |
 | 2 (AK9) | the Amarna letters of the great kings | – | – | – | **waits for the user's approval** |
-| 3 (OP1) | the Old Persian royal inscriptions | – | `translation-round-16-run-3` | – | – |
-| 4 (HI8) | the Hittite kings speak (II) | – | `translation-round-16-run-4` | – | – |
-| 5 (ZH9) | the Daodejing, the Tan gong | – | `translation-round-16-run-5` | – | – |
+| 3 (OP1) | the Old Persian royal inscriptions | `session_01UnH1L4kPmssG4dBaJugGJC` | `translation-round-16-run-3` | 2026-12-28 01:35 UTC | running |
+| 4 (HI8) | the Hittite kings speak (II) | `session_01UnH1L1ruMAd2uXqWUfC5Gi` | `translation-round-16-run-4` | 2026-12-28 01:35 UTC | running |
+| 5 (ZH9) | the Daodejing, the Tan gong | `session_01UnH1L4QbQ559wXTySA4img` | `translation-round-16-run-5` | 2026-12-28 01:35 UTC | running |
 | 6 (LE3) | words in stone II | – | – | – | waits for the first free slot |
 
 **The schedule:** guidelines §5.1 in full. Range A: one agent over the whole tree, this session included. Range B: up to three.
@@ -19,3 +19,4 @@ Started by the Round 15 session. Plan: `translation-program.md`, "Round 16". The
 ## Log
 - 2026-12-28 01:30 UTC: the round started in range B (until 07:00 UTC), three agents, a weekly warning since the range's first minute.
 - Bases looked at and saved on this machine (scratchpad `bases/`): TITUS's Old Persian pages, the OCR of Tolman 1908, King–Thompson 1907, Weissbach 1911, Cooke 1903; the Daodejing (TLS), Wang Bi's text, the Liji (TLS) and its print with Zheng Xuan's notes. Findings: the TLS Daodejing prints an emended text (恒 for 常 in chapter 1); there are public-domain editions beside TITUS for Old Persian; HPM's historical index has none of run 4's texts; DAMOS refuses some pages to a script (403) and answered one named item.
+- 2026-12-28 01:35 UTC: runs 4, 5 and 3 launched side by side, one agent each. The next free slots: run 6, then run 1, then the finalization batches.
