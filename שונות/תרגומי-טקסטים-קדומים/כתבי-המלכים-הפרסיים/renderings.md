@@ -246,6 +246,18 @@ These kings are the Bible's own (Ezra, Esther, Daniel, Isaiah 44–45). The shar
 | `נעלה` | "we shall raise": `נַעֲלֶה` |
 | `הודע` | "was made known" |
 | `העמל` | "the toil" |
+| `בשער` | "by my hair": `בַּשַּׁעַר` |
+| `הסכים` | "agreed": `הסַכִּים` |
+| `סכה` | "a pin": `סַכָּה` |
+| `השבתי` | "I stopped": `הֵשַׁבְתִּי` |
+| `הושבתי` | "I was seated": `הוֹשַׁבְתִּי` |
+| `מתת` | from "die": `מַתָּת` |
+| `ארצי` | "earthly": `אַרְצִי` |
+| `הבא` | "bring!": `הַבָּא` |
+| `בקרב` | "in the midst of": `בַּקְּרָב` |
+| `טובת סוסים` | "for the good of horses": `טובת־סוסים` |
+| `הדיווים` | "reports": `הדַּיְוִים` |
+| `האפדנה` | unreadable bare |
 | `שמי` | "my name" / "whoever": write otherwise |
 
 ## 8. Formulas (regex on the folded text → regex on the unvocalized Hebrew, no punctuation)
