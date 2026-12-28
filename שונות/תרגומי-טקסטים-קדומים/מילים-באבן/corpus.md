@@ -24,6 +24,14 @@ a silver amulet, a potsherd, a limestone tablet.
 | GZ | `3-קול-הקוצר-ולוח-השנה/` (`annotated-gezer`) | The Gezer calendar (KAI 182), 10th c. BCE | Hebrew / "Canaanite" | 7 + margin | English Wikipedia (CC BY-SA) | first draft, reviewed |
 | MT | `4-תעריף-הקורבנות/` (`annotated`) | The Marseille tariff (CIS I 165, KAI 69), 4th–3rd c. BCE | Punic | 21 | Cooke 1903 no. 42 (PD) | first draft, reviewed |
 | CT | `4-תעריף-הקורבנות/` (`annotated-carthage`) | The Carthage tariff (CIS I 167, KAI 74), 4th–3rd c. BCE | Punic | 11 | Cooke 1903 no. 43 (PD) | first draft (self-reviewed; its Hebrew copies the reviewed MT) |
+| AH, YH, BE, BS, YM | `5-מלכי-גבל/` | Aḥiram, Yeḥimilk, Elibaʿal, Shipiṭbaʿal, Yeḥawmilk of Byblos, c. 1000–450 BCE | Phoenician | 2 + 7 + 3 + 5 + 15 | Dussaud 1924; Wikipedia (CC BY-SA); Cooke 1903 | Round 16 run 6 |
+| TB, ES | `6-מלכי-צידון/` | Tabnit, Eshmunazar II of Sidon, c. 525–475 BCE | Phoenician | 8 + 22 | Cooke 1903 | Round 16 run 6 |
+| KL, HD, PN, BR | `7-מלכי-שמאל/` | Kilamuwa; Panamuwa I to Hadad; Bar-Rakib for his father; Bar-Rakib's palace, c. 825–730 BCE | Phoenician; Samʾalian; Aramaic | 16 + 34 + 23 + 20 | Lidzbarski, *Ephemeris* III; Cooke 1903 | Round 16 run 6 |
+| ZK | `8-זכור-מלך-חמת/` | Zakkur of Hamath, c. 785 BCE | Old Aramaic | 17 + 29 | Lidzbarski, *Ephemeris* III | Round 16 run 6 |
+| NA, NB, TM | `9-כומרי-נרב-ותימא/` | the priests Sin-zer-ibni and Si-gabbari of Nerab; Ṣalm-šezib of Taymāʾ, 7th–5th c. BCE | Aramaic | 14 + 10 + 25 | Cooke 1903 | Round 16 run 6 |
+
+**Projects 5–9 (words in stone II):** all translated, all from public-domain editions but for three short stones (Wikipedia). Taken by a measured rule: a text is in when at least 60 % of its lines keep two whole words
+(`stone_tools.py damage`; Zakkur, 60 %, is the border). Left out: Karatepe's Phoenician side (no open edition), Tell Fekheriye and Sefire (Round 27), and the small stones named in each `project.md`.
 
 **2026-11-02:** the lead's rule for the echo tag on a proper name (`[cognate]` for the Bible's own name, `[equivalent]`
 only for another name of the same thing) applied to every annotated file (7 tags; `renderings.md` §3).
@@ -35,6 +43,7 @@ only for another name of the same thing) applied to every annotated file (7 tags
 ## Reading order
 1. Mesha (the Torah's Transjordan from the other side; *ḥerem*). 2. The blessings (Num 6:24–26; Deut 33:2; 16:21).
 3. The reaper's plea and the calendar (Ex 22:25–26; Ex 23:16). 4. The Punic tariff (Lev 1–7).
+5. The graves of Sidon (project 6) and Aḥiram (5): one curse, three kings. 6. Kilamuwa, then Hadad, Panamuwa and Bar-Rakib (7): four generations of one house. 7. Zakkur (8): a siege and an answer. 8. The priests (9).
 
 ## Key findings (for the commentary)
 - **Mesha and the Torah's Transjordan:** Gad "dwelt in the land of Ataroth from of old" (10; Num 32:34), Nebo, Baal-meon,
@@ -63,6 +72,16 @@ only for another name of the same thing) applied to every annotated file (7 tags
   2:13–16); no `חַטָּאת`, no `אָשָׁם`, no breast and thigh, no atonement [absent]. **The Carthage tariff decides the hide the other way:**
   the skin goes to the priests, as in Lev 7:8 – two temples of one culture split on one item, and the Torah sides with
   one of them.
+
+### Projects 5–9
+- **The curse shows what each man had to lose.** Aḥiram's son threatens a king with his staff, his throne and his peace, and says nothing of the body. Tabnit takes seed under the sun and a bed with the *rpʾm*. Eshmunazar, who died young and childless as far as he tells, adds root and fruit, and lets the gods hand the offender to a mightier king.
+  Kilamuwa breaks the concord of his two peoples, and the gods the offender's head. The priests of Nerab take name, place and seed, and Sin-zer-ibni alone adds a blessing: who guards mine, may his be guarded.
+- **The grave speaks to a finder, "whoever you are"** (TB 3, NA 5), and its defence is poverty: "no silver with me" (TB 4), "they laid nothing with us" (ES 5), "no vessel of silver or bronze" (NB 6–7).
+- **The dead sleep and may be disturbed** (*rgz*, TB 4 = 1 Sam 28:15 [cognate]); they lie with the *rpʾm* (Isa 14:9 [cognate]); or they eat: Panamuwa asks that his son say "may the soul of Panamuwa eat with you" to Hadad (HD 17, 21; against Deut 26:14 [divergence]).
+- **Zakkur's answer in a siege** (ZK A11–A14): hands lifted, "and he answered me", by seers (*ḥzyn*, Amos 7:12 [cognate]), "do not fear, for I …, and I will stand with you, and I will deliver you": the order of Jer 42:11 and Isa 7:4 [equivalent], from another god to another king. The enemy is the Bible's own: Ben-Hadad son of Hazael (2 Kgs 13:3).
+- **"By my father's *ṣdq* and my own"** (PN 19, BR 4) is the claim that Deut 9:5 denies in the same word [divergence].
+- **Shared idioms, word for word:** root below and fruit above (ES 11–12; Isa 37:31, a promise there, a curse here); *ṣēʾt* and west (PN 13; Ps 75:7); wheat, *śrh* and barley (PN 6, 9; Isa 28:25, where *śôrāh* is a hapax); a winter house and a summer house (BR 18–19; Amos 3:15); a good name and the day of death (NB 3–4; Qoh 7:1); to hold the hem (PN 11; Zech 8:23).
+- **Seventy of one house killed** (PN 3) stands beside Judg 9:5 and 2 Kgs 10:1 [equivalent].
 
 ## For the ancient mind
 Royal piety that is also massacre, told as gratitude; a god who is angry and then "returns" a town "in my days"; a king

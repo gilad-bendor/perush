@@ -77,3 +77,68 @@ names transcribed (`הַדַּד` as in the Ugaritic corpus).
 `מזרח` (guild / east), `שאר` (flesh / rest), `חלב` (milk / fat), `אמר` (lamb / said), `איל` / `אייל`, `פעמים`
 (feet / times), `יובל` (ram / jubilee), `זר` (coin / stranger) – checked by the tool in translation lines. In readings:
 `קר` / `קִר` "town" (not "cold"), `הא` = `הֻא` (not the interjection), `ימה` = `יָמֵהֻ` "his days" (not "seaward").
+
+## 7. Phoenician and Old Aramaic, projects 5–9 (Round 16 run 6, 2026-12-28; `RESERVED_NEW`, `TRAPS_NEW`, `FORMULAS` in the tool)
+A cousin language beside Hebrew: the cognate where the meaning matches; the meaning first where it does not. `ארמית-מיב/renderings.md` binds the Aramaic (*ḥṭr* `חֹטֶר`, *kmr* `כּוֹמֶר`, *rḥm* `אָהַב`, *qṭl* `הָרַג`, *bʾyš* `רַע`, `בַּר` → `בֶּן`, except inside a name), §4 above the Phoenician.
+Unit: the line of the stone. A word cut by the end of a line stands whole on the line where it begins. The base has the old editor's words; where the reading of today is another (`sources/Cooke-1903--North-Semitic-Inscriptions/corrections--phoenician-aramaic.tsv`), the base and the Hebrew follow it and the note says so.
+
+### 7.1 Names (★ = always vocalized)
+| On the stone | Hebrew | Note |
+|---|---|---|
+| gbl | גְּבַל ★ | Byblos [cognate, Ezek 27:9] |
+| ʾḥrm; [ʾ]tbʿl | אֲחִירָם; אֶתְבַּעַל | [cognates: Num 26:38; 1 Kgs 16:31] |
+| yḥmlk; ʾlbʿl; špṭbʿl; yḥwmlk; yḥrbʿl; ʾrmlk | יְחִימִלְךְ; אֱלִיבַּעַל; שִׁפִטְבַּעַל; יְחַוְמִלְךְ; יַחַרְבַּעַל; אוּרִימִלְךְ | vowels are ours |
+| bʿlt gbl; bʿl šmm / bʿlšmyn | בַּעֲלַת גְּבַל; בַּעַל־שָׁמֵם / בַּעַל־שְׁמַיִן | names, not translated: "Lord of the heavens" in a footnote |
+| tbnt; ʾšmnʿzr; ʾmʿštrt; ʾšmn; ʿštrt | תַּבְּנִת; אֶשְׁמוּנְעֶזֶר; אֵמְעַשְׁתַּרְת; אֶשְׁמוּן; עַשְׁתַּרְת ★ | never `תבנית`, never `עשתורת` |
+| ṣdn, ṣdnm; dʾr, ypy, šrn | צִידוֹן, הַצִּידוֹנִים; דֹּאר, יָפוֹ, הַשָּׁרוֹן | [cognates] |
+| klmw; ḥyʾ; gbr; bmh; šʾl | כִּלַמוּוָה; חַיָּא; גַּבָּר ★; בַּמָה ★; שָׁאִיל | Kilamuwa's line |
+| pnmw; qrl; brṣr; brrkb | פָּנַמוּוָה; קָרַל; בַּר־צוּר; בַּר־רָכִב | |
+| yʾdy; šmʾl | יַאְדִי; שַׂמְאַל | the kingdom and its town (Zincirli) |
+| hdd; ʾl; rkbʾl; šmš; ršp; ʾrqršp | הַדַּד; אֵל ★; רָכִּבְאֵל; שַׁמַשׁ ★; רֶשֶׁף ★; אַרְק־רֶשֶׁף | |
+| bʿl ṣmd; bʿl ḥmn | בַּעַל־צֶמֶד; בַּעַל־חַמּוֹן | |
+| zkr; ḥmt; lʿš; ḥzrk; ʾlwr; brhdd; ḥzʾl | זַכּוּר; חֲמָת ★; לֻעָשׁ; חַזְרָךְ; אִלּוּוֵר; בַּר־הֲדַד; חֲזָאֵל | [cognates: Zech 9:1 `חַדְרָךְ`; `בֶּן הֲדַד`] |
+| tgltplysr, tgltplsr; ʾšwr; dmšq | תִּגְלַת פִּלְאֶסֶר; אַשּׁוּר ★; דַּמֶּשֶׂק | biblical forms |
+| ššnzrbn; šʾgbr; nrb; šhr; nkl; nšk | סִין־זֵר־אִבְּנִי; סִיא־גַּבָּרִי; נֵרַב; שַׂהַר; נִכַּל ★; נוּסְכּוּ | |
+| ṣlm (the god); ṣlm zy hgm, zy mḥrm; šnglʾ; ʾšyrʾ; ṣlmšzb; pṭsry | צַלְם ★; צַלְם אֲשֶׁר לְהַגָּם, אֲשֶׁר לְמַחְרָם; שִׁנְגָּלָא; אֲשִׁירָא; צַלְמְשֵׁזִב; פֶּטוֹסִירִי | the god is never `צֶלֶם`; `אשרה` never |
+
+### 7.2 Words
+| On the stone | Hebrew | Note |
+|---|---|---|
+| ʾrn / ḥlt / ʾrṣth | אָרוֹן, all three | *ḥlt* never stands beside *ʾrn*: a shared word, noted; *ʾrṣth* `*ארונו*` is a guess |
+| mškb | מִשְׁכָּב | [cognate, Isa 57:2] |
+| rpʾm; nbš; ṣlm; ḥzyn; ʿddn | רְפָאִים; נֶפֶשׁ; צֶלֶם; חוֹזִים; `*מַגִּידִים*` | reserved |
+| nṣb, nṣbʾ | מַצֵּבָה | as Ugaritic *nṣb* |
+| mmlkt (a person) | בֶּן־מְלוּכָה | not "kingdom" |
+| rbt, rbty; ʾdt; mrʾ, ʾdn | הַגְּבִירָה, גְּבִרְתִּי; אֲדוֹנָתוֹ; אָדוֹן | |
+| pʿl | עָשָׂה | the ordinary word for "make" here |
+| ḥrṣ / zhb | חָרוּץ ★ / זָהָב | [cognate, Ps 68:14] |
+| ṣdq (n.), bṣdq | צֶדֶק, בְּצֶדֶק | loyalty and right together: a footnote once |
+| ʿlt | עַל, מֵעַל | |
+| spr | סֵפֶר | an inscription; a footnote once |
+| ḥṭr | חֹטֶר ★ | the king's staff; `שבט` never |
+| ʾšr (Aram.) | מָקוֹם; `ʾšr ydy` "the work of my hands" | |
+| šwr / šwrʾ; ḥrṣ (a ditch) | שׁוּר ★; חָרִיץ ★ | [cognate, Ps 18:30] |
+| mṣʿt | קֶרֶב (`בקרב`) | |
+| ʾyḥ; mwdd | `*קרוביו*`; יְדִידָיו | |
+| ḥlbbh | `*חֲלַבָּבָה*` | unknown: "rule"?; transcribed |
+| mškbm; bʿrrm | `*מֻשְׁכָּבִים*`; `*בְּעִרִירִים*` | two classes of people in Samʾal |
+
+### 7.3 The curses on whoever opens the grave or harms the stone (one verb, one Hebrew)
+| On the stone | Hebrew | Where |
+|---|---|---|
+| ptḥ ʿlt / ygl | פָּתַח (מ)עַל / גִּלָּה | TB, ES / AH |
+| rgz | הִרְגִּיז | TB [cognate, 1 Sam 28:15] |
+| ʾl ykn l… zrʿ / bn wzrʿ | אַל יִהְיֶה לְ… זֶרַע / בֵּן וָזֶרַע | TB, ES |
+| mškb ʾt rpʾm | מִשְׁכָּב עִם הָרְפָאִים | TB, ES |
+| šrš lmṭ wpr lmʿl | שֹׁרֶשׁ לְמַטָּה וּפְרִי לְמַעְלָה | ES [cognate, Isa 37:31] |
+| sgr | הִסְגִּיר | ES [cognate, Deut 23:16] |
+| qṣy | קִצָּה (`לְקַצּוֹת`) | ES [cognate, 2 Kgs 10:32] |
+| nsḥ | נָסַח (`יִנְסְחוּ`) | NA, TM [cognate, Ezra 6:11; Akk. *lissuḫū*] |
+| hʾbd / tʾbd | הֶאֱבִיד / תֹּאבַד | NA / NB |
+| hbʾš | הֵרַע (*bʾyš* = `רע`) | NB |
+| ymḥ | יִמָּחֶה | AH [cognate, Exod 32:32–33] |
+| yšḥt (spr / rʾš) | יַשְׁחִית | KL |
+| hns; hgʿ | הֵסִיר; הֶעֱלִים | NA, NB, ZK; ZK |
+
+### 7.4 Never in a line
+`אֱלֹהִים` (the gods are `הָאֵלִים`), `ברית`, `תורה`, `חסד`, `נביא`, `נבואה`, `משיח`, `מלאך`, `שאול`, `כבוד`, `שבט`, `אשרה`, `תפילה`, `תבנית`, `דמות`, `קטל`.

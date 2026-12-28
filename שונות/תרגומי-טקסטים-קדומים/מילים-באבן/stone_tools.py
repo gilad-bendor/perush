@@ -6,6 +6,9 @@ Usage (from the folder `שונות/תרגומי-טקסטים-קדומים/`):
     python3 -I -B מילים-באבן/stone_tools.py verify [KEY ...] [--strict]
     python3 -I -B מילים-באבן/stone_tools.py build  [KEY ...]   # translation.rtl.md + parallels-index.md
     python3 -I -B מילים-באבן/stone_tools.py translit KEY        # print the Latin transliteration of the base
+    python3 -I -B מילים-באבן/stone_tools.py blind  KEY          # the base alone (no Hebrew of ours), for a blind reader
+    python3 -I -B מילים-באבן/stone_tools.py damage [KEY ...]    # whole words per line; the rule for taking a text
+    python3 -I -B מילים-באבן/stone_tools.py grep REGEX [--src]  # over the `>` lines (niqqud ignored) or the base lines
     python3 -I -B מילים-באבן/stone_tools.py selftest
 
 Two products (guidelines §6.7, 2026-10-22):
@@ -21,7 +24,7 @@ Entry format in annotated*.rtl.md:
     `<square-script base line>`
     `<Latin transliteration>`
     > <reading or translation>
-    - **פירוק:** …   - **הקבלה:** …   - **הערות:** …
+    - **פירוק:** …   - **הקבלה:** …   - **הערות:** …   - **הערת שוליים:** … (a footnote of the clean file)
 A `## …` line between entries is a section heading (copied to the clean file). Write `@` as the two base lines of a
 new entry (`fill` replaces them). Lines of entries not yet drafted are `> …` (a note; an error only with --strict).
 """
@@ -33,6 +36,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 SRC = ROOT / "sources"
+
+CK, EP3 = "Cooke-1903--North-Semitic-Inscriptions/", "Lidzbarski-1915--Ephemeris-III/"
+WPH = "Wikipedia--Phoenician-inscriptions/"
+P5, P6, P7, P8, P9 = "5-מלכי-גבל/", "6-מלכי-צידון/", "7-מלכי-שמאל/", "8-זכור-מלך-חמת/", "9-כומרי-נרב-ותימא/"
 
 # key: (base file, annotated file, translation file, mode, title)
 TEXTS = {
@@ -50,12 +57,34 @@ TEXTS = {
            "4-תעריף-הקורבנות/translation-marseille.rtl.md", "translation", "תעריף הקורבנות ממרסיי"),
     "CT": ("Cooke-1903--North-Semitic-Inscriptions/carthage-tariff.tsv", "4-תעריף-הקורבנות/annotated-carthage.rtl.md",
            "4-תעריף-הקורבנות/translation-carthage.rtl.md", "translation", "תעריף הקורבנות מקרתגו"),
+    # Round 16 run 6: Phoenician and Old Aramaic (projects 5-9)
+    "AH": ("Dussaud-1924--Ahiram/ahiram.tsv", P5 + "annotated-ahiram.rtl.md", P5 + "translation-ahiram.rtl.md", "translation", "ארון אחירם"),
+    "YH": (WPH + "yehimilk.tsv", P5 + "annotated-yehimilk.rtl.md", P5 + "translation-yehimilk.rtl.md", "translation", "יחימלך בונה בית"),
+    "BE": (WPH + "elibaal.tsv", P5 + "annotated-elibaal.rtl.md", P5 + "translation-elibaal.rtl.md", "translation", "הפסל של אליבעל"),
+    "BS": (WPH + "shipitbaal.tsv", P5 + "annotated-shipitbaal.rtl.md", P5 + "translation-shipitbaal.rtl.md", "translation", "הקיר של שפטבעל"),
+    "YM": (CK + "yehawmilk.tsv", P5 + "annotated-yehawmilk.rtl.md", P5 + "translation-yehawmilk.rtl.md", "translation", "יחומלך וגבירת גבל"),
+    "TB": (CK + "tabnit.tsv", P6 + "annotated-tabnit.rtl.md", P6 + "translation-tabnit.rtl.md", "translation", "ארון תבנת"),
+    "ES": (CK + "eshmunazar.tsv", P6 + "annotated-eshmunazar.rtl.md", P6 + "translation-eshmunazar.rtl.md", "translation", "ארון אשמונעזר"),
+    "KL": (EP3 + "kilamuwa.tsv", P7 + "annotated-kilamuwa.rtl.md", P7 + "translation-kilamuwa.rtl.md", "translation", "כלמוה"),
+    "HD": (CK + "hadad.tsv", P7 + "annotated-hadad.rtl.md", P7 + "translation-hadad.rtl.md", "translation", "פנמוה בן קרל מקים פסל להדד"),
+    "PN": (CK + "panamuwa.tsv", P7 + "annotated-panamuwa.rtl.md", P7 + "translation-panamuwa.rtl.md", "translation", "בר־רכב לזכר אביו פנמוה"),
+    "BR": (CK + "bar-rakib.tsv", P7 + "annotated-bar-rakib.rtl.md", P7 + "translation-bar-rakib.rtl.md", "translation", "בר־רכב בונה את ביתו"),
+    "ZK": (EP3 + "zakkur.tsv", P8 + "annotated.rtl.md", P8 + "translation-zakkur.rtl.md", "translation", "זכור מלך חמת"),
+    "NA": (CK + "nerab-1.tsv", P9 + "annotated-nerab-1.rtl.md", P9 + "translation-nerab-1.rtl.md", "translation", "סין־זר־אבני, כומר בנרב"),
+    "NB": (CK + "nerab-2.tsv", P9 + "annotated-nerab-2.rtl.md", P9 + "translation-nerab-2.rtl.md", "translation", "סיא־גברי, כומר בנרב"),
+    "TM": (CK + "tayma.tsv", P9 + "annotated-tayma.rtl.md", P9 + "translation-tayma.rtl.md", "translation", "צלמשזב, כומר בתימא"),
 }
+NEW = ["AH", "YH", "BE", "BS", "YM", "TB", "ES", "KL", "HD", "PN", "BR", "ZK", "NA", "NB", "TM"]
 # The combined clean files of the projects with several texts (built from the per-text files, in this order).
 COMBINED = {
     "2-ברכות-באבן-ובכסף/translation.rtl.md": ["AJ", "KH"],
     "3-קול-הקוצר-ולוח-השנה/translation.rtl.md": ["MH", "GZ"],
     "4-תעריף-הקורבנות/translation.rtl.md": ["MT", "CT"],
+    P5 + "translation.rtl.md": ["AH", "YH", "BE", "BS", "YM"],
+    P6 + "translation.rtl.md": ["TB", "ES"],
+    P7 + "translation.rtl.md": ["KL", "HD", "PN", "BR"],
+    P8 + "translation.rtl.md": ["ZK"],
+    P9 + "translation.rtl.md": ["NA", "NB", "TM"],
 }
 
 NIQQUD = re.compile(r"[֑-ֽֿ-ׇ]")  # keeps the maqaf (U+05BE)
@@ -123,6 +152,77 @@ TRAPS_PUN = [
     (re.compile(PFX + r"(?:פעמים)" + END), "פְּעָמִים (feet) reads 'times': vocalize"),
     (re.compile(PFX + r"(?:יובל)" + END), "יוֹבֵל (ram) reads 'jubilee': vocalize"),
 ]
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Phoenician and Old Aramaic (projects 5-9): renderings.md §7-§9.
+def N(stem, note):  # never in a line
+    return (W(stem), r"(?!)", note)
+
+
+RESERVED_NEW = [
+    (W(r"רפאים"), r"רפאמ", "רפאים only for rpʾm (Isa 14:9, Ps 88:11)"),
+    (W(r"נפש|נפשו|נפשי|נפשות"), r"נבש", "נפש only for nbš"),
+    (W(r"צלם|צלמו|צלמי"), r"צלמ", "צלם only for ṣlm (Gen 1:26)"),
+    (W(r"חוזים|חוזה"), r"חזינ", "חוזים only for ḥzyn (Amos 7:12)"),
+    (W(r"צדק|צדקו|צדקי|צדקתי|צדקה|צדיק"), r"צדק", "the root צדק only for ṣdq"),
+    (W(r"ישר"), r"ישר", "יָשָׁר only for yšr"),
+    (W(r"חן"), r"חנ", "חן only for ḥn"),
+    (W(r"משכב|משכבי|משכבו"), r"משכב", "מִשְׁכָּב only for mškb (Isa 57:2)"),
+    (W(r"ארון|ארונו|ארוני"), r"ארנ|חלת|ארצת", "ארון only for ʾrn, ḥlt and the Nerab ʾrṣth"),
+    (W(r"חוטר|חטר"), r"חטר", "חֹטֶר only for ḥṭr; שבט never"),
+    (W(r"כומר|כומרים"), r"כמר", "כומר only for kmr (2 Kgs 23:5)"),
+    (W(r"כוהן|כוהנת|כהן|כהנת"), r"כהנ", "כהן only for khn"),
+    (W(r"מזבח"), r"מזבח| מז$", "מזבח only for mzbḥ"),
+    (W(r"זבח|זבחו|יזבח|ויזבח|לזבוח"), r"זבח", "זבח only for zbḥ"),
+    (W(r"תועבת|תועבה"), r"תעבת", "תועבה only for tʿbt (Deut 7:25)"),
+    (W(r"קדוש|קדושים|קודש|קדש"), r"קדש", "the root קדש only for qdš"),
+    (W(r"עולם"), r"עלמ", "עולם only for ʿlm"),
+    (W(r"שרש|שורש"), r"שרש|ש\[?ר\]?שה", "שורש only for šrš"),
+    (W(r"פרי"), r"פ.?ר", "פרי only for pr"),
+    (W(r"אחרית|אחריתו"), r"אחרת", "אחרית only for ʾḥrt (Ps 109:13)"),
+    (W(r"סוכן|סוכנים"), r"סכנ", "סוכן only for skn (Isa 22:15)"),
+    (W(r"חרוץ"), r"חרצ", "חָרוּץ (gold) only for ḥrṣ"),
+    (W(r"(?<!מ)ספר|ספרו"), r"ספר", "ספר (an inscription) only for spr (Exod 32:32)"),
+    (W(r"בוץ"), r"^צ ", "בוץ only for bṣ (KL 12-13: b|ṣ, cut by the line's end)"),
+    (W(r"ברך|יברך|תברך|ברכה"), r"ברכ", "the root ברך only for brk"),
+    N(r"אלוהים|אלהים|אלוהי|אלהי", "אֱלֹהִים never: ʾlhy, ʾlnm = הָאֵלִים"),
+    N(r"ברית|תורה|חסד|נביא|נביאים|נבואה|משיח|מלאך|שאול|כבוד|אשרה|מלך המשיח", "the Bible's own words the stones do not have"),
+    N(r"שבט|שבטו", "שבט never (Gen 49:10 stays in the apparatus)"),
+    N(r"קטל|קטלו|יקטלו", "qṭl / kṭl = הרג"),
+    N(r"תבנית|דמות|פסלו", "תבנית / דמות never (Gen 1:26; Exod 25:9)"),
+    N(r"תפילה|התפלל|תפילתי", "no word of prayer stands on these stones"),
+]
+TRAPS_NEW = [
+    (re.compile(PFX + r"(?:גבל)" + END), "גְּבַל (Byblos) reads 'border': vocalize"),
+    (re.compile(PFX + r"(?:אלים)" + END), "אֵלִים reads 'violent ones': vocalize"),
+    (re.compile(PFX + r"(?:אלי|אל)" + END), "אֵל / אֶל / אַל / אֵלֵי: vocalize"),
+    (re.compile(PFX + r"(?:שמש)" + END), "שֶׁמֶשׁ / שַׁמַשׁ: vocalize"),
+    (re.compile(PFX + r"(?:שור)" + END), "שׁוּר (a wall) reads 'ox': vocalize"),
+    (re.compile(PFX + r"(?:חרוץ|חריץ)" + END), "חָרוּץ (gold; 'diligent') / חָרִיץ: vocalize"),
+    (re.compile(PFX + r"(?:חוטר|חטר)" + END), "חֹטֶר: vocalize"),
+    (re.compile(PFX + r"(?:שורה)" + END), "שׂוֹרָה (a grain, Isa 28:25) reads 'line': vocalize"),
+    (re.compile(PFX + r"(?:בעל)" + END), "בַּעַל: vocalize"),
+    (re.compile(PFX + r"(?:מסגרות)" + END), "מַסְגְּרוֹת (prisons) reads 'frames': vocalize"),
+    (re.compile(PFX + r"(?:אם)" + END), "אִם / אֵם: vocalize"),
+    (re.compile(PFX + r"(?:רשף|עמק|קוה|חמת|ארם|אשור|יפו|תימא|גבר|במה|דגן|נכל)" + END), "a name that reads as a common word: vocalize"),
+]
+FORMULAS = [  # (base regex, Hebrew regex on the plain line, note): identical words on the stones get identical Hebrew
+    (r"ש?מלכ גבל", r"מלך גבל", "mlk gbl"),
+    (r"מלכ צדנמ", r"מלך הצידונים", "mlk ṣdnm"),
+    (r"רבתי בעלת", r"גבירתי, בעלת", "rbty bʿlt gbl"),
+    (r"את רפאמ", r"עם הרפאים", "ʾt rpʾm"),
+    (r"תחת שמ?ש", r"תחת השמש", "tḥt šmš"),
+    (r"בל עתי", r"לא בעיתי", "bl ʿty"),
+    (r"יתמ בנ אלמת", r"יתום בן אלמנה", "ytm bn ʾlmt"),
+    (r"בצדק · אבי", r"בצדק אבי", "bṣdq ʾby"),
+    (r"רכבאל · בעל · בי?ת", r"רכבאל בעל הבית", "rkbʾl bʿl b(y)t"),
+    (r"בעלשמינ", r"בעל שמין", "bʿlšmyn"),
+]
+
+
+def gates_of(key):
+    return (RESERVED_NEW, TRAPS_NEW, FORMULAS) if key in NEW else (RESERVED_PUN, TRAPS_PUN, [])
 
 
 def strip_niqqud(s):
@@ -247,14 +347,17 @@ def check_reading(key, base_rows, entries, problems):
 
 
 def check_translation(key, base_rows, entries, problems):
+    reserved, traps, formulas = gates_of(key)
     by_label = {e["label"]: e for e in entries}
     for label, text in base_rows:
         e = by_label.get(label)
         if not e or not e["tr"] or e["tr"].startswith("…"):
             continue
-        heb = plain_word_text(e["tr"]).replace("[", " ").replace("]", " ")
-        lic = text.replace("[", "").replace("]", "")
-        for rx, licence, note in RESERVED_PUN:
+        new = key in NEW  # a word half in brackets is read whole; the Punic texts keep their older rule
+        heb = plain_word_text(e["tr"]).replace("*", "")
+        heb = heb.replace("[", "" if new else " ").replace("]", "" if new else " ")
+        lic = text.replace("[", "").replace("]", "").replace("ׄ", "")
+        for rx, licence, note in reserved:
             for m in rx.finditer(heb):
                 if not re.search(licence, lic):
                     problems.append(f"{key} {label}: reserved word `{m.group(0).strip()}` without its source word – {note}")
@@ -262,9 +365,14 @@ def check_translation(key, base_rows, entries, problems):
         for tok in re.findall(r"[א-ת֑-ׇ]+", raw):
             if NIQQUD.search(tok):
                 continue
-            for rx, note in TRAPS_PUN:
+            for rx, note in traps:
                 if rx.fullmatch(tok) or rx.search(" " + tok + " "):
                     problems.append(f"{key} {label}: trap `{tok}` – {note}")
+        one = re.sub(r"[,;:.!?]", "", heb)
+        one = re.sub(r"\s+", " ", one)
+        for src, hb, note in formulas:
+            if re.search(src, lic) and not re.search(re.sub(r"[,;:]", "", hb), one):
+                problems.append(f"{key} {label}: formula {note} – its fixed Hebrew `{hb}` is not in the line")
         for num in re.findall(r"\{(\d+)\}", text):
             if num not in re.findall(r"\d+", e["tr"]):
                 problems.append(f"{key} {label}: the numeral {num} of the base is not in the translation")
@@ -273,7 +381,7 @@ def check_translation(key, base_rows, entries, problems):
 def build_clean(key, entries):
     title = TEXTS[key][4]
     intro_path = HERE / Path(TEXTS[key][2]).parent / ("translation--intro-" + key + ".rtl.md")
-    out = [f"# {title}", ""]
+    out, notes = [f"# {title}", ""], []
     if intro_path.exists():
         out += intro_path.read_text(encoding="utf-8").rstrip().splitlines() + [""]
     for e in entries:
@@ -282,9 +390,16 @@ def build_clean(key, entries):
         if not e["tr"]:
             continue
         sq = e["base"][0] if e["base"] else ""
-        out.append(f"**{e['label']}** {e['tr']}  ")
+        note = next((l[len(FN):].strip() for l in e["body"] if l.startswith(FN)), None)
+        ref = ""
+        if note:
+            ref = f"[^{key}-{e['label']}]"
+            notes.append(f"{ref}: {note}")
+        out.append(f"**{e['label']}** {e['tr']}{ref}  ")
         out.append(f"<span dir=\"rtl\" style=\"color:#777\">{sq}</span>")
         out.append("")
+    if notes:
+        out += notes
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -347,6 +462,7 @@ def combined_text(ks):
     return "\n\n".join(parts) + "\n"
 
 
+FN = "- **הערת שוליים:**"
 TAG = re.compile(r"\[(cognate|equivalent|divergence|absent)\]")
 
 
@@ -371,7 +487,7 @@ def build_parallels():
 def cmd_build(keys):
     for key in keys:
         _, entries = parse_annotated(key)
-        if entries is None or not entries:
+        if not entries:
             continue
         p = HERE / TEXTS[key][2]
         p.write_text(build_clean(key, entries), encoding="utf-8")
@@ -381,6 +497,45 @@ def cmd_build(keys):
             (HERE / comb).write_text(combined_text(ks), encoding="utf-8")
             print(f"wrote {comb}")
     build_parallels()
+
+
+def whole_words(text, state=False):
+    """The number of words of a base line that have no lost, restored or doubtful letter."""
+    n, word, bad = 0, 0, False
+    for ch in text + " ":
+        if ch == "[":
+            state = bad = True
+        elif ch == "]":
+            state = False
+        elif ch == "ׄ":
+            bad = True
+        elif "א" <= ch <= "ת":
+            word += 1
+            bad = bad or state
+        elif ch in " ·":
+            n += bool(word and not bad)
+            word, bad = 0, state
+    return n, state
+
+
+def cmd_damage(keys):
+    print("rule: a text is taken when at least 60% of its lines keep two whole words")
+    for key in keys:
+        state, counts = False, []
+        for label, text in read_base(key):
+            n, state = whole_words(text, state)
+            counts.append((label, n))
+        good = sum(n >= 2 for _, n in counts)
+        print(f"{key}: {len(counts)} lines, {sum(n for _, n in counts)} whole words, {good} lines ({100 * good // len(counts)}%) "
+              f"with two or more; under two: {', '.join(l for l, n in counts if n < 2) or '-'}")
+
+
+def cmd_grep(rx, src):
+    for key in TEXTS:
+        for e in parse_annotated(key)[1]:
+            line = (e["base"] or [""])[0] if src else (e["tr"] or "")
+            if re.search(rx, line if src else strip_niqqud(line).replace("[", "").replace("]", "")):
+                print(f"{key} {e['label']}: {line}")
 
 
 def cmd_selftest():
@@ -419,6 +574,21 @@ def cmd_selftest():
     expect(hits("בְּשֻׁלְחָנוֹ", "שלמ") == [], "a word containing שלם letters is not a hit")
     expect(hits("וּלְזֶבַח", "זבח") == [], "prefixes ול")
     expect(hits("שֶׁבַּמִּזְבֵּחַ", "") == [], "מזבח is not זבח")
+    # 3. the Phoenician and Aramaic gates: one line that must fail for each kind
+    def hits2(heb, base):
+        p = []
+        check_translation("AH", [("1", base)], [{"label": "1", "tr": heb, "base": []}], p)
+        return p
+    expect(hits2("עם הרפאים", "את רפאמ") == [], "rephaim licensed")
+    expect(hits2("עם המתים", "את רפאמ") != [], "the formula of the rephaim must fail")
+    expect(hits2("הרפאים", "מת") != [], "rephaim unlicensed fails")
+    expect(hits2("שבט", "חטר") != [], "שבט never")
+    expect(hits2("לִפְנֵי הָאֵלִים", "לפנ אל") == [], "vocalized gods pass")
+    expect(hits2("לפני האלים", "לפנ אל") != [], "unvocalized gods are a trap")
+    expect(hits2("הָאָרוֹן", "ארנ ז") == [], "ארון licensed")
+    expect(whole_words("אנכ [תב]נת כהׄנ מלכ")[0] == 2, "whole words")
+    for rx, _, note in RESERVED_NEW:
+        expect(rx.pattern.count("(") == rx.pattern.count(")"), note)
     print(f"selftest: {fails} failures")
     return 1 if fails else 0
 
@@ -439,6 +609,13 @@ def main(argv):
     elif cmd == "translit":
         for l, t in read_base(keys[0]):
             print(l, translit(t))
+    elif cmd == "blind":
+        for l, x in read_base(keys[0]):
+            print(l, x, "|", translit(x))
+    elif cmd == "damage":
+        cmd_damage([k for k in keys if k in NEW] or NEW)
+    elif cmd == "grep":
+        cmd_grep(keys[0], "--src" in rest)
     elif cmd == "selftest":
         return cmd_selftest()
     else:
