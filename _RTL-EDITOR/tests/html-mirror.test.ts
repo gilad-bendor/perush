@@ -362,23 +362,30 @@ export default () => ({ sourceMd5: "${md5Of(text)}", page: { fontSize: 10 }, pdf
         expect(existsSync(join(root, "docs/_HTML-FROM-MD/index.html"))).toBe(true);
     });
 
-    test("the indexes list only the files git does not ignore - when there is a git to ask", async () => {
+    test("the indexes list only the files git tracks - when there is a git to ask", async () => {
         await write("a.md", "a");
         await write("kept/b.md", "b");
         await write("ignored/c.md", "c");
-        const tree = ["a.md", "kept/", "kept/b.md", "ignored/", "ignored/c.md"];
+        await write("private.md", "p");
+        const tree = ["a.md", "kept/", "kept/b.md", "ignored/", "ignored/c.md", "private.md"];
         const rootIndex = () => readFile(join(root, "docs/_HTML-FROM-MD/index.html"), "utf-8");
         await mirror().syncTree(tree);
         expect(await rootIndex()).toContain("ignored");            // no git: everything
 
         git("init", "-q");
         await writeFile(join(root, ".gitignore"), "/ignored/\n");
-        git("add", "a.md");                                       // tracked or not makes no difference
+        git("add", "a.md", "kept/b.md");
         await mirror().syncTree(tree);
         expect(await rootIndex()).toContain('href="kept/index.html"');
         expect(await rootIndex()).not.toContain("ignored");
         expect(existsSync(join(root, "docs/_HTML-FROM-MD/ignored/index.html"))).toBe(false);
-        expect(existsSync(page("ignored/c.md"))).toBe(true);      // the page itself is still made
+        expect(await rootIndex()).not.toContain("private");        // new, and not added: its name stays private, too
+        expect(existsSync(page("ignored/c.md"))).toBe(true);      // the pages themselves are still made
+        expect(existsSync(page("private.md"))).toBe(true);
+
+        git("add", "private.md");
+        await mirror().syncTree(tree);
+        expect(await rootIndex()).toContain("private");
     });
 
     test("a file its layout gives no output gets no page - nor, through the PDF mirror, a PDF - and is not listed", async () => {

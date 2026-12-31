@@ -735,10 +735,11 @@ as in the file tree, each linking to its own index. Nothing deeper is listed. A 
 A file named `index.md` would take its folder's index, so its page is `index.md.html` (`htmlPathFor()`) - and
 so is an `INDEX.md`'s, in any case: macOS's disk ignores case, and takes `INDEX.html` for `index.html`.
 
-**What an index lists is what git would.** Only pages whose `.md` file git does not ignore - tracked, or
-new and not yet added (`git ls-files --cached --others --exclude-standard`) - and only the folders holding
-one; a folder with none gets no index. The pages of ignored files are still made, just not listed. When
-git cannot be asked (not a work tree) everything is listed.
+**Only what is in git is published, or listed.** Every file gets its page and its PDF on disk, for the print and
+HTML buttons - but `../scripts/commit-auto-docs.sh` publishes only those whose `.md` file git tracks, or that were at
+least `git add`-ed (`find_private_pages()` there; it names the ones it keeps private). It takes a page that was published
+before off the site, too. An index lists the same files (`git ls-files --cached`), as a file's name may be as private as the file - and only the folders
+holding one; a folder with none gets no index. When git cannot be asked (not a work tree) everything is listed.
 
 **A file its layout publishes only in a book** (`publish: "embedded-only"`) gets no page and no PDF, and is in no
 index - but is embedded, and laid out, as ever: every file of `../שונות/תרגומי-טקסטים-קדומים/` but its `הדפסה/`,
@@ -750,7 +751,7 @@ mirror's indexes too. The print and HTML buttons say why there is nothing to sho
 **A file its layout gives no output** (`output: "none"` - see "A file's layout") gets no page and no PDF, and so
 is in no index: the editor's own folders (`_RTL-EDITOR/` and the like), by the root's `.layout.ts`. That replaced a
 `.printignore`, whose *technical* files were listed hidden behind a toggle. No index shows how many pages a folder
-holds. A `.gitignore` is no Markdown file, so an edit to one reaches the indexes through the 15 s sweep.
+holds. A `git add` changes no Markdown file, so it reaches the indexes through the 15 s sweep.
 
 **`docs/index.html`** - the page GitHub Pages opens with - is the index of `docs/` itself (`SITE_INDEX_PATH`,
 `siteIndexPage()`): the two mirrors, each linking to its own index, and any other page

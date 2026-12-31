@@ -22,7 +22,7 @@
 // Every folder of the mirror, the root included, also gets an index.html listing its pages (see
 // folder-index.ts). An index depends only on which pages exist, so it is rewritten whenever its
 // content would change, rather than by date - and removed, with its folder, once no page is left under it.
-// The indexes list only the pages whose file git does not ignore. A file whose layout says `output: "none"`
+// The indexes list only the pages whose file git tracks - as only those are published (../scripts/commit-auto-docs.sh). A file whose layout says `output: "none"`
 // (layout-schema.ts) - a technical one - or `publish: "embedded-only"` gets no page at all. docs/index.html, the page GitHub Pages
 // opens with, is the root's index again.
 //
@@ -500,9 +500,8 @@ export class HtmlMirror {
      * Writes every folder's index whose content changed, and removes the indexes - and so the
      * folders - that no page is left under. @returns how many were written or removed.
      *
-     * An index lists only the pages whose file git does not ignore - tracked, or new and not yet
-     * added (see gitListing()). A .gitignore is no Markdown file, so an edit to one reaches here
-     * through the periodic sweep, within 15 s.
+     * An index lists only the pages whose file git tracks (see gitListing()). A `git add` changes no
+     * Markdown file, so it reaches here through the periodic sweep, within 15 s.
      */
     async syncIndexes(): Promise<number> {
         if (!this.pagedFiles?.size) return 0;
@@ -631,14 +630,13 @@ export class HtmlMirror {
 }
 
 /**
- * Which files of the tree the indexes list, as git sees them - every file git does not ignore: the
- * tracked ones, and the untracked ones not ignored. Null when `root` is not in a git work tree, and git
- * cannot be asked.
+ * Which files of the tree the indexes list: those git tracks, or that were at least `git add`-ed. Only their
+ * pages are published (../scripts/commit-auto-docs.sh) - and the name of any other file may be as private as
+ * the file. Null when `root` is not in a git work tree, and git cannot be asked.
  */
 async function gitListing(root: string): Promise<Set<string> | null> {
     // -z: names as they are, where the default would quote every Hebrew one in octal escapes.
-    // --others: the untracked files too.
-    return await gitLsFiles(root, ["--cached", "--others", "--exclude-standard"]);
+    return await gitLsFiles(root, ["--cached"]);
 }
 
 async function gitLsFiles(root: string, args: string[]): Promise<Set<string> | null> {

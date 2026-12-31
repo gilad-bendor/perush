@@ -6,6 +6,8 @@
 #
 # It first rebuilds docs/bible-viewer.html (_BIBLE-VIEWER/build-bible-viewer.js), and then the HTML and PDF mirrors
 # with their indexes (_RTL-EDITOR's rebuild-whole-html-folder) - and stops if either fails.
+# Only the pages whose Markdown file is in git (tracked, or at least "git add"-ed) are published: the mirrors on disk
+# hold a page and a PDF of every file, a private note never meant for git included - see find_private_pages().
 # It then shows where things stand - the last commit, whether origin has it, what changed since, and how long ago
 # an HTML or a PDF was last written (after the build above: the editor's server may still be printing) - and, when there
 # is anything to push, asks before pushing it: one key - Y(es), N(o), or R(echeck), which shows it all again and
@@ -26,6 +28,8 @@ done
 
 REPO_ROOT="$( cd "$( dirname "${BASH_SOURCE[0]}" )/.." && pwd )"
 
+( set -x ; cd "$REPO_ROOT" ; git pull ) || exit $?
+
 echo "Building docs/bible-viewer.html..."
 "$REPO_ROOT/scripts/build-bible-viewer.sh" || { echo "The Bible viewer's build failed - nothing pushed." >&2 ; exit 1 ; }
 
@@ -42,6 +46,46 @@ BUILT_AT=$( date +%s )      # whatever is written after it, is written by someon
 
 WORKTREE="$( dirname "$REPO_ROOT" )/$( basename "$REPO_ROOT" )-auto-docs"
 cd "$WORKTREE" || exit 1
+
+# ------------------------------------------------------------------------------------------------
+# What is not to be published
+
+TMP="$( mktemp -d )" || exit 1
+trap 'rm -rf "$TMP"' EXIT
+
+# Finds the pages and the PDFs whose Markdown file git does not track, and sets
+#   PRIVATE_PAGES   all of them (but those that the branch's own .gitignore leaves out anyway), one a line
+#   LEAVING         those of them that are published now, and so have to go
+# and writes "$TMP/exclude", for git_docs() below. Stops if git cannot tell what is tracked - rather than guess.
+find_private_pages() {
+    # The paths of a file's page and PDF: as htmlPathFor() and pdfPathFor() in _RTL-EDITOR/src/html/html-mirror.ts say.
+    git -C "$REPO_ROOT" ls-files -z > "$TMP/tracked" && [[ -s "$TMP/tracked" ]] \
+        || { echo "Cannot list the files that git tracks in $REPO_ROOT - nothing pushed." >&2 ; exit 1 ; }
+    tr '\0' '\n' < "$TMP/tracked" | LC_ALL=C awk '/\.md$/ {
+        name = $0 ; sub(/.*\//, "", name)
+        page = tolower(name) == "index.md" ? $0 : substr($0, 1, length($0) - 3)
+        print "docs/_HTML-FROM-MD/" page ".html"
+        print "docs/_PDF-FROM-MD/" page ".pdf"
+    }' | LC_ALL=C sort -u > "$TMP/public"
+
+    # The folders' indexes (index.html) belong to no file: they list only what is tracked (gitListing(), html-mirror.ts).
+    pages() {
+        git ls-files -z "$@" -- docs/_HTML-FROM-MD docs/_PDF-FROM-MD | tr '\0' '\n' \
+            | grep '\.\(html\|pdf\)$' | grep -v '/index\.html$' | LC_ALL=C sort -u
+    }
+    pages --cached --others --exclude-standard | LC_ALL=C comm -23 - "$TMP/public" > "$TMP/private"
+    pages --cached | LC_ALL=C comm -12 - "$TMP/private" > "$TMP/leaving"
+    PRIVATE_PAGES="$( cat "$TMP/private" )"
+    LEAVING="$( cat "$TMP/leaving" )"
+
+    # What the user's own global excludes say (this file takes their place), and each private page by its full path.
+    local own
+    own="$( git config --path core.excludesFile || echo "${XDG_CONFIG_HOME:-$HOME/.config}/git/ignore" )"
+    { cat "$own" 2>/dev/null ; echo ; sed -e 's/[][\\*?]/\\&/g' -e 's#^#/#' "$TMP/private" ; } > "$TMP/exclude"
+}
+
+# git in docs/'s worktree, blind to the private pages it does not hold yet.
+git_docs() { git -c core.excludesFile="$TMP/exclude" "$@" ; }
 
 # ------------------------------------------------------------------------------------------------
 # Where things stand
@@ -65,8 +109,10 @@ html_and_pdf_mtimes() {
     fi
 }
 
-# Shows where docs/ stands - and sets HEAD_COMMIT, ORIGIN_COMMIT and CHANGES for what follows.
+# Shows where docs/ stands - and sets HEAD_COMMIT, ORIGIN_COMMIT and CHANGES (and what find_private_pages() sets) for
+# what follows.
 show_state() {
+    find_private_pages
     echo "docs/ - the worktree $WORKTREE, branch auto-docs"
 
     # What origin has - fetched now, as another machine may have pushed meanwhile.
@@ -87,7 +133,7 @@ show_state() {
     fi
 
     # What changed since the last commit, by kind of change and of file.
-    CHANGES="$( git status --porcelain --untracked-files=all )"
+    CHANGES="$( git_docs status --porcelain --untracked-files=all )"
     if [[ -n "$CHANGES" ]] ; then
         count() { grep -c "$1" <<< "$CHANGES" ; }
         echo "  Changed since: $( wc -l <<< "$CHANGES" | tr -d ' ' ) files" \
@@ -96,6 +142,12 @@ show_state() {
     else
         echo "  Changed since: nothing"
     fi
+
+    if [[ -n "$PRIVATE_PAGES" ]] ; then
+        echo "  Kept private: $( wc -l <<< "$PRIVATE_PAGES" | tr -d ' ' ) files - their Markdown is not in git (\"git add\" it to publish it):"
+        sed 's/^/                /' <<< "$PRIVATE_PAGES"
+    fi
+    [[ -n "$LEAVING" ]] && echo "  To be removed from the site: $( wc -l <<< "$LEAVING" | tr -d ' ' ) of these, published until now"
 
     # How long ago an HTML or a PDF was last written - if after the build above, the editor's server is at it.
     NEWEST="$( html_and_pdf_mtimes | sort -n | tail -1 )"
@@ -112,7 +164,7 @@ show_state
 # Push - if there is anything to push, and the answer is yes
 
 nothing_to_push() {
-    [[ -z "$CHANGES" && ( -z "$HEAD_COMMIT" || "$HEAD_COMMIT" == "$ORIGIN_COMMIT" ) ]]
+    [[ -z "$CHANGES" && -z "$LEAVING" && ( -z "$HEAD_COMMIT" || "$HEAD_COMMIT" == "$ORIGIN_COMMIT" ) ]]
 }
 if nothing_to_push ; then
     echo "Nothing to push: docs/ is as committed, and origin has it."
@@ -153,7 +205,11 @@ fi
 MESSAGE="docs: the site GitHub Pages serves - the HTML/PDF mirrors and bible-viewer.html
 
 Generated (by _RTL-EDITOR and _BIBLE-VIEWER), and kept at a single commit by scripts/commit-auto-docs.sh on main."
-git add -A
+git_docs add -A || exit 1
+if [[ -n "$LEAVING" ]] ; then
+    # From the branch only - the files stay on disk, for the editor's print and HTML buttons.
+    tr '\n' '\0' < "$TMP/leaving" | git --literal-pathspecs rm --cached --quiet --pathspec-from-file=- --pathspec-file-nul || exit 1
+fi
 if ! git diff --cached --quiet ; then
     git diff --cached --stat | tail -1
     if [[ -n "$HEAD_COMMIT" ]] ; then
